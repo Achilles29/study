@@ -18,3 +18,15 @@ Opsi dan pembahasan diperiksa konsistensinya dengan kunci; seluruh soal memakai 
 
 1. [Panduan Mata Pelajaran Seni Rupa Fase A–F, Pusat Kurikulum dan Pembelajaran, 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/18.%20Panduan%20Mata%20Pelajaran%20Seni%20Rupa.pdf).
 2. [Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran](https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf).
+
+
+<!-- language-review-20261204-53 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 12 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-53.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+5. Tiga belas rujukan visual: satu kartu asal dipertahankan dan dua belas rancangan kolase geometris orisinal. Soal melatih bentuk, lapisan, tepi, pola, kontras, pengaturan bahan dan uji perbandingan sederhana, bukan aturan mutlak bahwa bentuk besar selalu ditempel dulu. Guru tetap memastikan bahan dan perekat aman. [Desain gambar](../../../../audit-bahasa-20261204/tahap-53/MEDIA-DESIGN.json).

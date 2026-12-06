@@ -1,1504 +1,1403 @@
-# Menyimak cerita dan menemukan tokoh — kelas 2 SD
+# Menyimak cerita dan menemukan tokoh — revisi bahasa 5 Desember 2026
 
-1. Naskah ini untuk peninjau. Pada aplikasi, siswa memperoleh pertanyaan dan pemutar rekaman; cerita tidak dimasukkan ke prompt.
-2. Seratus soal: 30 mudah, 30 sedang dan 40 sulit; setiap soal empat pilihan, satu kunci dan pembahasan.
+Latihan menyimak Fase A dengan 100 cerita dan rekaman asli paket sebelumnya. Pertanyaan, pilihan dan pembahasan dikurasi ulang; isi rekaman tidak diubah. Naskah ditampilkan di berkas pemeriksa saja, bukan di prompt latihan. Kesulitan belum dikalibrasi secara empiris.
 
-## 1. Mudah
+## 1. Mudah — ID 64842
 
-[Putar rekaman cerita](rekaman-final/5be988ec09273af1b17c13dee051d7c32e968aec560b766af574ab695448596c.mp3)
+Siapa yang membawa payung merah sejak awal cerita?
+[Putar rekaman](rekaman-revisi-20261204/5be988ec09273af1b17c13dee051d7c32e968aec560b766af574ab695448596c.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Pagi itu Dira membawa payung merah ketika berangkat ke perpustakaan. Saat hujan turun, ia mengajak Wulan berjalan di bawah payungnya. Mereka tiba tanpa harus berlari.
+**Naskah untuk kurator:** Pagi itu Dira membawa payung merah ketika berangkat ke perpustakaan. Saat hujan turun, ia mengajak Wulan berjalan di bawah payungnya. Mereka tiba tanpa harus berlari.
 
-Siapa yang membawa payung merah?
+- **A.** Wulan
+- **B.** Dira
+- **C.** Dira dan Wulan
+- **D.** tidak disebutkan
 
-A. Tidak disebutkan
-B. Dira
-C. Dira dan Wulan
-D. Wulan
+**Kunci: B.** Dira membawa payungnya, lalu mengajak Wulan berteduh bersama di bawah payung itu.
 
-**Kunci: B.** Cerita menyebut Dira membawa payung; Wulan diajak berjalan bersamanya.
+## 2. Mudah — ID 64844
 
-## 2. Mudah
+Setelah dipanggil Rafi, Bu Sari membuka apa?
+[Putar rekaman](rekaman-revisi-20261204/7648357d94fcc12f5b404f79a1db5b06deb1be7a8b1e7f5c936bafb4865bb2a3.mp3)
 
-[Putar rekaman cerita](rekaman-final/7648357d94fcc12f5b404f79a1db5b06deb1be7a8b1e7f5c936bafb4865bb2a3.mp3)
+**Naskah untuk kurator:** Kucing kecil terjebak di halaman berpagar. Rafi memanggil Bu Sari, lalu Bu Sari membuka pagar agar kucing itu dapat keluar dengan leluasa.
 
-**Naskah rekaman untuk pemeriksa:** Kucing kecil terjebak di halaman berpagar. Rafi memanggil Bu Sari, lalu Bu Sari membuka pagar agar kucing itu dapat keluar dengan leluasa.
+- **A.** pintu kelas
+- **B.** jendela
+- **C.** pagar
+- **D.** kotak
 
-Apa yang dibuka Bu Sari agar anak kucing itu bisa keluar?
+**Kunci: C.** Bu Sari membuka pagar supaya kucing kecil bisa keluar dari halaman.
 
-A. Pintu kelas
-B. Kotak
-C. Pagar
-D. Jendela
+## 3. Mudah — ID 64846
 
-**Kunci: C.** Rafi memanggil Bu Sari, lalu Bu Sari membuka pagar untuk anak kucing.
+Siapa yang mengajari Nino dalam cerita tadi?
+[Putar rekaman](rekaman-revisi-20261204/9a230bcf96006ed08698128c654ae1dd55132f01aab23c9283a405b4cae2c028.mp3)
 
-## 3. Mudah
+**Naskah untuk kurator:** Nenek mengajari Nino menanam biji. “Tanam bijinya pelan-pelan, ya,” kata Nenek kepada Nino. Nino menggali lubang kecil lalu memasukkan biji kacang ke dalamnya.
 
-[Putar rekaman cerita](rekaman-final/9a230bcf96006ed08698128c654ae1dd55132f01aab23c9283a405b4cae2c028.mp3)
+- **A.** Nino sendiri
+- **B.** tetangga
+- **C.** Nenek
+- **D.** penjual kacang
 
-**Naskah rekaman untuk pemeriksa:** Nenek mengajari Nino menanam biji. “Tanam bijinya pelan-pelan, ya,” kata Nenek kepada Nino. Nino menggali lubang kecil lalu memasukkan biji kacang ke dalamnya.
+**Kunci: C.** Nenek yang memberikan nasihat; Nino mendengarkannya dan kemudian melakukan tugasnya.
 
-Siapa yang memberi nasihat kepada Nino?
+## 4. Mudah — ID 64848
 
-A. Tetangga
-B. Nino
-C. Nenek
-D. Penjual kacang
+Sasa akhirnya mendapatkan kembali pitanya. Siapa yang menemukan pita tersebut?
+[Putar rekaman](rekaman-revisi-20261204/e6a09cb23eabe996f6ae6a04cda643b8ecb11264ccf5356d8665c52890389392.mp3)
 
-**Kunci: C.** Kalimat nasihat diucapkan oleh Nenek.
+**Naskah untuk kurator:** Sasa mencari pita birunya sejak pagi. Di bawah meja, Tio melihat sesuatu yang biru. Ia mengangkatnya dan menyerahkannya kepada Sasa. Ternyata itulah pita yang dicari.
 
-## 4. Mudah
+- **A.** Sasa
+- **B.** Tio
+- **C.** Ibu Sasa
+- **D.** penjaga kelas
 
-[Putar rekaman cerita](rekaman-final/e6a09cb23eabe996f6ae6a04cda643b8ecb11264ccf5356d8665c52890389392.mp3)
+**Kunci: B.** Tio melihat pita di bawah meja dan menyerahkannya kepada Sasa.
 
-**Naskah rekaman untuk pemeriksa:** Sasa mencari pita birunya sejak pagi. Di bawah meja, Tio melihat sesuatu yang biru. Ia mengangkatnya dan menyerahkannya kepada Sasa. Ternyata itulah pita yang dicari.
+## 5. Mudah — ID 64850
 
-Siapa yang menemukan pita itu?
+Hewan apa yang diberi makan Maya sebelum berangkat sekolah?
+[Putar rekaman](rekaman-revisi-20261204/95aa85a998e96caf8902d4a1776c20588946a7d38bab8ad66eabaaa6ae3048e2.mp3)
 
-A. Penjaga kelas
-B. Tio
-C. Ibu Sasa
-D. Sasa
+**Naskah untuk kurator:** Sebelum berangkat sekolah, Maya memberi makan ikannya di akuarium kecil. Kakaknya mengisi air minum untuk burung. Ayah membuka jendela agar ruang tamu mendapat udara segar.
 
-**Kunci: B.** Tio melihat benda biru di bawah meja dan mengambilnya; benda itu adalah pita Sasa.
+- **A.** ikan
+- **B.** burung
+- **C.** kelinci
+- **D.** kucing
 
-## 5. Mudah
+**Kunci: A.** Maya memberi makan ikan. Kakaknya yang mengisi air minum burung.
 
-[Putar rekaman cerita](rekaman-final/95aa85a998e96caf8902d4a1776c20588946a7d38bab8ad66eabaaa6ae3048e2.mp3)
+## 6. Mudah — ID 64852
 
-**Naskah rekaman untuk pemeriksa:** Sebelum berangkat sekolah, Maya memberi makan ikannya di akuarium kecil. Kakaknya mengisi air minum untuk burung. Ayah membuka jendela agar ruang tamu mendapat udara segar.
+Buku tertinggal di meja perpustakaan. Dari jawaban yang didengar petugas, siapa pemiliknya?
+[Putar rekaman](rekaman-revisi-20261204/eca6a13160690aeac660dee631b172b6d395c646b77d0262ac3858108bbf1f2f.mp3)
 
-Hewan apa yang diberi makan oleh Maya?
+**Naskah untuk kurator:** “Buku ini milik siapa?” tanya petugas perpustakaan sambil menunjukkan buku yang tertinggal di meja. “Punyaku, Bu,” jawab Edo. Ia mengambil buku itu dan menyimpannya dalam tas.
 
-A. Ikan
-B. Burung
-C. Kelinci
-D. Kucing
+- **A.** petugas perpustakaan
+- **B.** Edo
+- **C.** teman Edo
+- **D.** guru Edo
 
-**Kunci: A.** Maya memberi makan ikan, sementara kakaknya mengurus air minum burung.
+**Kunci: B.** Jawaban “Punyaku, Bu” diucapkan Edo. Kata punyaku merujuk kepada orang yang mengucapkannya.
 
-## 6. Mudah
+## 7. Mudah — ID 64854
 
-[Putar rekaman cerita](rekaman-final/eca6a13160690aeac660dee631b172b6d395c646b77d0262ac3858108bbf1f2f.mp3)
+Di antara tiga gambar yang dipajang, karya Lio bergambar apa?
+[Putar rekaman](rekaman-revisi-20261204/ced47a1384c2f2aa78cc84c938730fb5c3d42b73c239cae05b5311851e08a6ee.mp3)
 
-**Naskah rekaman untuk pemeriksa:** “Buku ini milik siapa?” tanya petugas perpustakaan sambil menunjukkan buku yang tertinggal di meja. “Punyaku, Bu,” jawab Edo. Ia mengambil buku itu dan menyimpannya dalam tas.
+**Naskah untuk kurator:** Arin ingin menggambar taman dengan jalan berliku. Lio membuat gambar sungai, sedangkan Puti memilih menggambar gunung. Mereka memajang ketiga gambar itu berdekatan di dinding kelas.
 
-Siapa pemilik buku itu?
+- **A.** sungai
+- **B.** taman
+- **C.** gunung
+- **D.** pantai
 
-A. Teman Edo
-B. Edo
-C. Petugas
-D. Guru Edo
+**Kunci: A.** Lio menggambar sungai. Taman dipilih Arin, sementara gunung dipilih Puti.
 
-**Kunci: B.** Edo menjawab bahwa buku itu miliknya.
+## 8. Mudah — ID 64856
 
-## 7. Mudah
+Bola melewati kaki Bimo. Siapa yang mengejarnya lalu membawa bola kembali?
+[Putar rekaman](rekaman-revisi-20261204/faff49cff2c54de7a45a334b346fdb9ffdf3f4cd7ac34ab64ebcd8bd4c8fe7a2.mp3)
 
-[Putar rekaman cerita](rekaman-final/ced47a1384c2f2aa78cc84c938730fb5c3d42b73c239cae05b5311851e08a6ee.mp3)
+**Naskah untuk kurator:** Bola kain bergulir melewati kaki Bimo yang sedang mengikat tali sepatu. Lala mengejarnya sampai halaman, lalu mengembalikan bola itu kepada Bimo. Mereka meneruskan permainan bersama.
 
-**Naskah rekaman untuk pemeriksa:** Arin ingin menggambar taman dengan jalan berliku. Lio membuat gambar sungai, sedangkan Puti memilih menggambar gunung. Mereka memajang ketiga gambar itu berdekatan di dinding kelas.
+- **A.** Bimo
+- **B.** Bimo dan Lala
+- **C.** Lala
+- **D.** tidak disebutkan
 
-Gambar apa yang dibuat Lio?
+**Kunci: C.** Lala mengejar bola dan mengembalikannya kepada Bimo, yang sedang mengikat tali sepatu.
 
-A. Sungai
-B. Pantai
-C. Gunung
-D. Taman
+## 9. Mudah — ID 64858
 
-**Kunci: A.** Lio membuat gambar sungai, sedangkan Arin ingin menggambar taman dan Puti memilih gunung.
+Selagi kue dibuat, apa tugas Nisa?
+[Putar rekaman](rekaman-revisi-20261204/d1dab66fb3ad9ffb4bd880862a2746ecb196a6d50b0597a96cd5f4bae599a8a0.mp3)
 
-## 8. Mudah
+**Naskah untuk kurator:** Ibu menyiapkan adonan kue di dapur. Setelah itu, Paman memasukkan loyang ke dalam oven. Nisa menunggu di meja sambil menyusun piring untuk menyajikan kue nanti.
 
-[Putar rekaman cerita](rekaman-final/faff49cff2c54de7a45a334b346fdb9ffdf3f4cd7ac34ab64ebcd8bd4c8fe7a2.mp3)
+- **A.** menyiapkan adonan
+- **B.** memasukkan loyang
+- **C.** menghidangkan kue yang sudah matang
+- **D.** menyusun piring
 
-**Naskah rekaman untuk pemeriksa:** Bola kain bergulir melewati kaki Bimo yang sedang mengikat tali sepatu. Lala mengejarnya sampai halaman, lalu mengembalikan bola itu kepada Bimo. Mereka meneruskan permainan bersama.
+**Kunci: D.** Nisa menata piring di meja agar siap dipakai nanti. Kuenya masih dibuat.
 
-Siapa yang mengejar bola?
+## 10. Mudah — ID 64860
 
-A. Bimo
-B. Tidak ada yang mengejar
-C. Lala
-D. Bimo dan Lala
+Apa yang dikeluhkan Aji kepada Rani ketika sampai di teras?
+[Putar rekaman](rekaman-revisi-20261204/b8b102372abee09eb8b46ce2608ff9affaf7a60e259eac5d48bd0c88edce1bda.mp3)
 
-**Kunci: C.** Bola melewati Bimo, kemudian Lala mengejar dan mengembalikannya.
+**Naskah untuk kurator:** “Sepatuku basah,” kata Aji kepada Rani saat tiba di teras. Rani menggeser keset agar Aji bisa mengelap sepatunya sebelum masuk. Aji berterima kasih atas bantuannya.
 
-## 9. Mudah
+- **A.** tasnya rusak
+- **B.** payungnya hilang
+- **C.** sepatunya basah
+- **D.** bukunya tertinggal
 
-[Putar rekaman cerita](rekaman-final/d1dab66fb3ad9ffb4bd880862a2746ecb196a6d50b0597a96cd5f4bae599a8a0.mp3)
+**Kunci: C.** Aji mengatakan sepatunya basah, lalu Rani membantunya dengan menggeser keset.
 
-**Naskah rekaman untuk pemeriksa:** Ibu menyiapkan adonan kue di dapur. Setelah itu, Paman memasukkan loyang ke dalam oven. Nisa menunggu di meja sambil menyusun piring untuk menyajikan kue nanti.
+## 11. Mudah — ID 64862
 
-Sambil menunggu, apa yang dilakukan Nisa?
+Di kebun sekolah, tanaman apa yang disiram Udin?
+[Putar rekaman](rekaman-revisi-20261204/d196bf7a46dfb448ec82a03647ce2908dd102bfc88ac5f25acd167d01872f30d.mp3)
 
-A. Membeli kue
-B. Memasukkan loyang
-C. Menyiapkan adonan
-D. Menyusun piring
+**Naskah untuk kurator:** Di kebun sekolah, guru membagikan penyiram tanaman. Dinda menyiram cabai. Udin menyiram bunga matahari. Setelah selesai, mereka meletakkan alat di rak.
 
-**Kunci: D.** Ibu menyiapkan adonan, Paman memasukkan loyang, dan Nisa menyusun piring sambil menunggu.
+- **A.** bunga matahari
+- **B.** cabai
+- **C.** bunga melati
+- **D.** bunga mawar
 
-## 10. Mudah
+**Kunci: A.** Udin menyiram bunga matahari, bukan cabai yang menjadi bagian Dinda.
 
-[Putar rekaman cerita](rekaman-final/b8b102372abee09eb8b46ce2608ff9affaf7a60e259eac5d48bd0c88edce1bda.mp3)
+## 12. Mudah — ID 64864
 
-**Naskah rekaman untuk pemeriksa:** “Sepatuku basah,” kata Aji kepada Rani saat tiba di teras. Rani menggeser keset agar Aji bisa mengelap sepatunya sebelum masuk. Aji berterima kasih atas bantuannya.
+Lani lupa membawa pensil. Siapa yang meminjamkan pensil cadangan?
+[Putar rekaman](rekaman-revisi-20261204/ab99df0d1e61e1557459f16e76401b9274bda3a99b73b7bc9713f64e3a167dcf.mp3)
 
-Apa yang Aji katakan kepada Rani?
+**Naskah untuk kurator:** Lani lupa membawa pensil saat akan menulis nama pada kartu. “Pakai pensilku saja,” ujar Bagas sambil menyerahkan pensil cadangannya. Lani pun dapat melanjutkan tugasnya bersama teman-teman.
 
-A. Tasnya rusak
-B. Payungnya hilang
-C. Sepatunya basah
-D. Bukunya tertinggal
+- **A.** Bagas
+- **B.** Lani
+- **C.** guru
+- **D.** teman lain yang tidak disebutkan
 
-**Kunci: C.** Aji mengatakan bahwa sepatunya basah. Rani lalu menggeser keset agar Aji dapat mengelap sepatu.
+**Kunci: A.** Bagas menawarkan pensil miliknya, sehingga Lani dapat melanjutkan tugas.
 
-## 11. Mudah
+## 13. Mudah — ID 64866
 
-[Putar rekaman cerita](rekaman-final/d196bf7a46dfb448ec82a03647ce2908dd102bfc88ac5f25acd167d01872f30d.mp3)
+Saat bus tiba, Nenek berdiri terlebih dahulu. Siapa yang membantu membawa tas Nenek?
+[Putar rekaman](rekaman-revisi-20261204/5569b0c7cb3bf1d09eb4eda4af7313e6e5f27e66c13d3d22bf3d842e3b66e0a8.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Di kebun sekolah, guru membagikan penyiram tanaman. Dinda menyiram cabai. Udin menyiram bunga matahari. Setelah selesai, mereka meletakkan alat di rak.
+**Naskah untuk kurator:** Di halte, Rina duduk di samping neneknya. Bus datang tak lama kemudian. Nenek berdiri lebih dulu, dan Rina membantu membawa tas Nenek.
 
-Tanaman apa yang disiram Udin?
+- **A.** Rina
+- **B.** Nenek sendiri
+- **C.** sopir bus
+- **D.** petugas halte
 
-A. Bunga matahari
-B. Cabai
-C. Bayam
-D. Tomat
+**Kunci: A.** Rina membantu membawa tas neneknya sesudah bus datang.
 
-**Kunci: A.** Udin menyiram bunga matahari, sedangkan Dinda menyiram cabai.
+## 14. Mudah — ID 64868
 
-## 12. Mudah
+Kiki menempel gambar bintang. Apa yang kemudian ditulis Tono?
+[Putar rekaman](rekaman-revisi-20261204/96a1e565253f2d214904a06d11acb0327a0ab11fcfb15a1e0f0fce92a6ee68d1.mp3)
 
-[Putar rekaman cerita](rekaman-final/ab99df0d1e61e1557459f16e76401b9274bda3a99b73b7bc9713f64e3a167dcf.mp3)
+**Naskah untuk kurator:** Kiki menempel gambar bintang pada kartu. Setelah itu, Tono menuliskan nama penerima di bagian depan kartu. Mereka membuat kartu untuk Pak Amir.
 
-**Naskah rekaman untuk pemeriksa:** Lani lupa membawa pensil saat akan menulis nama pada kartu. “Pakai pensilku saja,” ujar Bagas sambil menyerahkan pensil cadangannya. Lani pun dapat melanjutkan tugasnya bersama teman-teman.
+- **A.** nama Kiki
+- **B.** judul cerita
+- **C.** daftar barang
+- **D.** nama penerima
 
-Siapa yang meminjamkan pensil?
+**Kunci: D.** Tono menulis nama penerima pada kartu yang dibuat untuk Pak Amir.
 
-A. Bagas
-B. Penjual pensil
-C. Guru
-D. Lani
+## 15. Mudah — ID 64870
 
-**Kunci: A.** Bagas menyerahkan pensil cadangannya kepada Lani.
+Sinta sudah menyapu. Pekerjaan apa yang akan dilakukan Reno?
+[Putar rekaman](rekaman-revisi-20261204/ac13f59dba9fd306af97d67b0004b57fe6adb49feacfceb150321197c73a7f16.mp3)
 
-## 13. Mudah
+**Naskah untuk kurator:** “Aku sudah selesai menyapu,” kata Sinta sambil mengumpulkan sisa kertas di dekat pintu. “Kalau begitu, aku akan membuang sampahnya,” jawab Reno. Mereka segera merapikan alat kebersihan.
 
-[Putar rekaman cerita](rekaman-final/5569b0c7cb3bf1d09eb4eda4af7313e6e5f27e66c13d3d22bf3d842e3b66e0a8.mp3)
+- **A.** menyapu halaman lagi
+- **B.** menyusun kertas untuk menggambar
+- **C.** mengumpulkan daun di kebun
+- **D.** membuang sampah
 
-**Naskah rekaman untuk pemeriksa:** Di halte, Rina duduk di samping neneknya. Bus datang tak lama kemudian. Nenek berdiri lebih dulu, dan Rina membantu membawa tas Nenek.
+**Kunci: D.** Reno mengatakan ia akan membuang sampah setelah Sinta selesai menyapu.
 
-Siapa yang membantu membawa tas?
+## 16. Mudah — ID 64872
 
-A. Rina
-B. Sopir bus
-C. Nenek
-D. Petugas halte
+Bebek sedang mencari anaknya. Siapa yang menunjukkan tempat anak bebek tertidur?
+[Putar rekaman](rekaman-revisi-20261204/a711b7b9b00ff55c30f21e7c8d750ae0ab08abf7027e4de8d532fd5e70e57357.mp3)
 
-**Kunci: A.** Rina membantu membawa tas neneknya.
+**Naskah untuk kurator:** Di tepi kolam, seekor bebek mencari anaknya. Katak menunjuk ke balik rumpun rumput. Anak bebek itu ternyata sedang tidur di sana.
 
-## 14. Mudah
+- **A.** Bebek
+- **B.** Katak
+- **C.** Anak bebek
+- **D.** Ikan
 
-[Putar rekaman cerita](rekaman-final/96a1e565253f2d214904a06d11acb0327a0ab11fcfb15a1e0f0fce92a6ee68d1.mp3)
+**Kunci: B.** Katak menunjuk ke balik rumput. Anak bebek ditemukan sedang tidur di sana.
 
-**Naskah rekaman untuk pemeriksa:** Kiki menempel gambar bintang pada kartu. Setelah itu, Tono menuliskan nama penerima di bagian depan kartu. Mereka membuat kartu untuk Pak Amir.
+## 17. Mudah — ID 64874
 
-Apa yang ditulis Tono pada bagian depan kartu?
+Ayah mencicipi sup untuk pertama kali. Bagaimana pendapatnya tentang rasa sup?
+[Putar rekaman](rekaman-revisi-20261204/d397d75ce972585734dbc6bfa7aa4cdb68487ce979b232d752e5e6e1e56c29ed.mp3)
 
-A. Daftar belanja
-B. Judul cerita
-C. Nama jalan
-D. Nama penerima
+**Naskah untuk kurator:** “Rasanya terlalu asin,” kata Ayah setelah mencicipi sup. Ibu menambahkan sedikit air, lalu mengaduknya lagi. Sebelum disajikan, Ibu meminta Ayah mencicipi sup itu sekali lagi.
 
-**Kunci: D.** Kiki menempel gambar bintang; Tono menulis nama penerima di depan kartu.
+- **A.** terlalu manis
+- **B.** terlalu asam
+- **C.** sangat pedas
+- **D.** terlalu asin
 
-## 15. Mudah
+**Kunci: D.** Ayah menyebut rasa sup terlalu asin. Pernyataan itu disampaikan sebelum Ibu memperbaiki sup.
 
-[Putar rekaman cerita](rekaman-final/ac13f59dba9fd306af97d67b0004b57fe6adb49feacfceb150321197c73a7f16.mp3)
+## 18. Mudah — ID 64876
 
-**Naskah rekaman untuk pemeriksa:** “Aku sudah selesai menyapu,” kata Sinta sambil mengumpulkan sisa kertas di dekat pintu. “Kalau begitu, aku akan membuang sampahnya,” jawab Reno. Mereka segera merapikan alat kebersihan.
+Saat beberapa anak bersiap untuk latihan, bagian mana yang dikerjakan Joni?
+[Putar rekaman](rekaman-revisi-20261204/e69616b4178bbbca498a3bb47a20cc4339c1ff43840feb077c3a6e259b6eded9.mp3)
 
-Apa yang akan dilakukan Reno setelah Sinta selesai menyapu?
+**Naskah untuk kurator:** Sebelum latihan, Bela mengikat rambutnya. Joni memompa bola, sedangkan Sari mengambil botol minum untuk tim. Mereka siap bermain di halaman.
 
-A. Membuka pagar
-B. Mencuci piring
-C. Menanam bunga
-D. Membuang sampah
+- **A.** mengikat rambut
+- **B.** mengambil botol minum
+- **C.** memompa bola
+- **D.** menata botol di rak
 
-**Kunci: D.** Sinta mengatakan ia sudah selesai menyapu. Reno menjawab bahwa ia akan membuang sampah.
+**Kunci: C.** Joni memompa bola, sementara Bela mengikat rambut dan Sari mengambil botol minum.
 
-## 16. Mudah
+## 19. Mudah — ID 64878
 
-[Putar rekaman cerita](rekaman-final/a711b7b9b00ff55c30f21e7c8d750ae0ab08abf7027e4de8d532fd5e70e57357.mp3)
+Nuri si semut akhirnya berhasil menyeberang dengan bantuan siapa?
+[Putar rekaman](rekaman-revisi-20261204/4aa241c15292a0e05e9dace0082d77b73420b36e5d2af542765c4e5b8986c3cc.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Di tepi kolam, seekor bebek mencari anaknya. Katak menunjuk ke balik rumpun rumput. Anak bebek itu ternyata sedang tidur di sana.
+**Naskah untuk kurator:** Seekor semut kecil bernama Nuri ingin menyeberangi genangan. Kura-kura datang membawa daun lebar, lalu mendorong daun itu ke dekat Nuri. Nuri naik ke atas daun dan berhasil menyeberang.
 
-Tokoh mana yang menunjukkan tempat anak bebek?
+- **A.** Kelinci
+- **B.** Ikan
+- **C.** Kucing
+- **D.** Kura-kura
 
-A. Anak bebek
-B. Katak
-C. Ikan
-D. Bebek
+**Kunci: D.** Kura-kura membawa daun yang membantu Nuri menyeberangi genangan dalam fabel tersebut.
 
-**Kunci: B.** Katak menunjuk ke balik rumput, tempat anak bebek tertidur.
+## 20. Mudah — ID 64880
 
-## 17. Mudah
+Riko membawa spidol untuk membantu Nanda. Tulisan apa yang dibuatnya pada label?
+[Putar rekaman](rekaman-revisi-20261204/4ff186cf92b9dab0a69f9fc05304f12edc001b575e3a94d33a0ef193f9d8f1e9.mp3)
 
-[Putar rekaman cerita](rekaman-final/d397d75ce972585734dbc6bfa7aa4cdb68487ce979b232d752e5e6e1e56c29ed.mp3)
+**Naskah untuk kurator:** “Aku membuat label untuk pot-pot ini,” ujar Nanda sambil menunjukkan lembar label kosong. Riko membawa spidol, lalu membantu menuliskan nama tanaman pada label sebelum dipasang.
 
-**Naskah rekaman untuk pemeriksa:** “Rasanya terlalu asin,” kata Ayah setelah mencicipi sup. Ibu menambahkan sedikit air, lalu mengaduknya lagi. Sebelum disajikan, Ibu meminta Ayah mencicipi sup itu sekali lagi.
+- **A.** nama Riko
+- **B.** nama tanaman
+- **C.** nama jalan
+- **D.** judul buku
 
-Bagaimana rasa sup menurut Ayah ketika pertama kali mencicipinya?
+**Kunci: B.** Nanda menyiapkan label, dan Riko membantu menuliskan nama tanaman pada label itu.
 
-A. Terlalu asam
-B. Sangat pedas
-C. Terlalu manis
-D. Terlalu asin
+## 21. Mudah — ID 64882
 
-**Kunci: D.** Ayah mengatakan sup terasa terlalu asin. Ibu kemudian menambahkan sedikit air dan mengaduknya.
+Putri menemukan tas tertinggal. Tas siapa yang dimaksud dalam cerita?
+[Putar rekaman](rekaman-revisi-20261204/04d217478eeadbb94c2be0227428efd8bf3d33f6701a76c19e03a21247e106bc.mp3)
 
-## 18. Mudah
+**Naskah untuk kurator:** Tas milik Soni tertinggal di kelas. Putri melihat tas itu setelah pelajaran usai. Ia memberi tahu Pak Rudi agar tas itu disimpan di ruang guru.
 
-[Putar rekaman cerita](rekaman-final/e69616b4178bbbca498a3bb47a20cc4339c1ff43840feb077c3a6e259b6eded9.mp3)
+- **A.** Putri
+- **B.** Pak Rudi
+- **C.** Soni
+- **D.** petugas kebersihan
 
-**Naskah rekaman untuk pemeriksa:** Sebelum latihan, Bela mengikat rambutnya. Joni memompa bola, sedangkan Sari mengambil botol minum untuk tim. Mereka siap bermain di halaman.
+**Kunci: C.** Sejak awal tas disebut milik Soni. Putri menemukannya dan melapor kepada Pak Rudi.
 
-Joni melakukan apa sebelum latihan?
+## 22. Mudah — ID 64884
 
-A. Mengambil botol minum
-B. Menutup gerbang
-C. Memompa bola
-D. Mengikat rambut
+Awan membuat kapal kertas. Bentuk apa yang dibuat Mika?
+[Putar rekaman](rekaman-revisi-20261204/f9f6a90da2efffa9bffc5a0d3c8f0b71b76ff7f299f68b0b3b74612157396b8b.mp3)
 
-**Kunci: C.** Joni memompa bola. Bela mengikat rambut dan Sari mengambil botol minum.
+**Naskah untuk kurator:** Pagi ini Awan membuat kapal dari kertas. Mika melipat pesawat kertas. Adik mereka mengamati kedua hasil lipatan itu di atas meja.
 
-## 19. Mudah
+- **A.** kapal
+- **B.** pesawat
+- **C.** burung
+- **D.** bunga
 
-[Putar rekaman cerita](rekaman-final/4aa241c15292a0e05e9dace0082d77b73420b36e5d2af542765c4e5b8986c3cc.mp3)
+**Kunci: B.** Mika melipat pesawat kertas, berbeda dari kapal kertas karya Awan.
 
-**Naskah rekaman untuk pemeriksa:** Seekor semut kecil bernama Nuri ingin menyeberangi genangan. Kura-kura datang membawa daun lebar, lalu mendorong daun itu ke dekat Nuri. Nuri naik ke atas daun dan berhasil menyeberang.
+## 23. Mudah — ID 64886
 
-Siapa yang membantu Nuri?
+Nino menyediakan tempat duduk untuk Caca dengan memindahkan benda apa?
+[Putar rekaman](rekaman-revisi-20261204/0eb4ce418961d92d902bbe7235500fe8e3c5367fcdcfc8c238b2747fc6b3bd1e.mp3)
 
-A. Kucing
-B. Kelinci
-C. Ikan
-D. Kura-kura
+**Naskah untuk kurator:** “Bolehkah aku duduk di sini?” tanya Caca kepada Nino di ruang tunggu. Nino menggeser tasnya dari kursi ke pangkuan. Caca pun duduk di sebelahnya sambil menunggu panggilan.
 
-**Kunci: D.** Kura-kura membawa daun lebar dan mendorongnya ke dekat Nuri.
+- **A.** buku
+- **B.** botol
+- **C.** sepatu
+- **D.** tas
 
-## 20. Mudah
+**Kunci: D.** Nino menggeser tasnya dari kursi ke pangkuan, sehingga Caca dapat duduk.
 
-[Putar rekaman cerita](rekaman-final/4ff186cf92b9dab0a69f9fc05304f12edc001b575e3a94d33a0ef193f9d8f1e9.mp3)
+## 24. Mudah — ID 64888
 
-**Naskah rekaman untuk pemeriksa:** “Aku membuat label untuk pot-pot ini,” ujar Nanda sambil menunjukkan lembar label kosong. Riko membawa spidol, lalu membantu menuliskan nama tanaman pada label sebelum dipasang.
+Ketika lampu padam, benda apa yang dinyalakan Bibi agar gambar pada buku tetap terlihat?
+[Putar rekaman](rekaman-revisi-20261204/321914bd07ba14dafd4a01dc144380c64178d46f60f82e98375730c9d7eb078e.mp3)
 
-Riko membantu Nanda melakukan apa pada label?
+**Naskah untuk kurator:** Ketika lampu padam, Bibi menyalakan senter dari laci. Faris memegang buku, sedangkan Lala mendekat agar dapat melihat gambar di dalamnya. Mereka melanjutkan cerita dengan tenang.
 
-A. Menempel gambar hewan
-B. Menuliskan nama tanaman
-C. Memotong pita merah
-D. Menghapus nama jalan
+- **A.** lampu meja
+- **B.** televisi
+- **C.** kompor
+- **D.** senter
 
-**Kunci: B.** Nanda membuat label, sedangkan Riko membawa spidol dan membantu menuliskan nama tanaman.
+**Kunci: D.** Bibi menyalakan senter. Faris tetap memegang buku dan Lala mendekat untuk melihat gambar.
 
-## 21. Mudah
+## 25. Mudah — ID 64890
 
-[Putar rekaman cerita](rekaman-final/04d217478eeadbb94c2be0227428efd8bf3d33f6701a76c19e03a21247e106bc.mp3)
+Pak Tono memberikan benih bunga kepada siapa?
+[Putar rekaman](rekaman-revisi-20261204/b95c12e8c6b00bbdf11a9c03cd6a7f9fda5849fd847ff196fd12a3e623c9a524.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Tas milik Soni tertinggal di kelas. Putri melihat tas itu setelah pelajaran usai. Ia memberi tahu Pak Rudi agar tas itu disimpan di ruang guru.
+**Naskah untuk kurator:** Pak Tono memberi Mira benih bunga saat mereka bertemu di kebun. Sesampainya di rumah, Mira menanam benih itu dalam pot kecil. Ia menyiramnya setiap pagi.
 
-Tas yang tertinggal itu milik siapa?
+- **A.** Pak Tono sendiri
+- **B.** teman Mira
+- **C.** Mira
+- **D.** Ibu Mira
 
-A. Pak Rudi
-B. Petugas kebersihan
-C. Soni
-D. Putri
+**Kunci: C.** Mira menerima benih dari Pak Tono, lalu membawanya pulang.
 
-**Kunci: C.** Sejak awal cerita dijelaskan bahwa tas itu milik Soni.
+## 26. Mudah — ID 64892
 
-## 22. Mudah
+Siapa yang mendapat giliran memilih lagu dari Salma?
+[Putar rekaman](rekaman-revisi-20261204/b8b3219d2cfb14c796692164673d361fc29551cef7ebafe8640d9e2f50c48015.mp3)
 
-[Putar rekaman cerita](rekaman-final/f9f6a90da2efffa9bffc5a0d3c8f0b71b76ff7f299f68b0b3b74612157396b8b.mp3)
+**Naskah untuk kurator:** “Hari ini giliranmu memilih lagu,” kata Salma kepada Dito. Dito memilih lagu tentang pelangi. Mereka menyanyikannya sambil bertepuk tangan, lalu bergantian memilih lagu untuk permainan berikutnya.
 
-**Naskah rekaman untuk pemeriksa:** Pagi ini Awan membuat kapal dari kertas. Mika melipat pesawat kertas. Adik mereka mengamati kedua hasil lipatan itu di atas meja.
+- **A.** Dito
+- **B.** Salma
+- **C.** keduanya bersamaan
+- **D.** tidak disebutkan
 
-Mika melipat kertas menjadi bentuk apa?
+**Kunci: A.** Salma mengatakan bahwa hari itu giliran Dito. Dito kemudian memilih lagu pelangi.
 
-A. Kupu-kupu
-B. Pesawat
-C. Bunga
-D. Kapal
+## 27. Mudah — ID 64894
 
-**Kunci: B.** Mika melipat pesawat kertas. Awan membuat kapal dari kertas.
+Kak Niko memperbaiki sepeda. Bagaimana Dina membantu saat itu?
+[Putar rekaman](rekaman-revisi-20261204/c77ee02a721b5496cbfc4b148e4c6239e78c9b245e4555ce338f736a615932a6.mp3)
 
-## 23. Mudah
+**Naskah untuk kurator:** Sepeda Dina berhenti karena rantainya lepas saat akan dipakai di halaman. Kak Niko membantunya memasang kembali rantai itu. Dina memegang sepeda agar tidak jatuh selama diperbaiki.
 
-[Putar rekaman cerita](rekaman-final/0eb4ce418961d92d902bbe7235500fe8e3c5367fcdcfc8c238b2747fc6b3bd1e.mp3)
+- **A.** memompa ban
+- **B.** memegang sepeda
+- **C.** mencari helm
+- **D.** membawa sepeda pulang
 
-**Naskah rekaman untuk pemeriksa:** “Bolehkah aku duduk di sini?” tanya Caca kepada Nino di ruang tunggu. Nino menggeser tasnya dari kursi ke pangkuan. Caca pun duduk di sebelahnya sambil menunggu panggilan.
+**Kunci: B.** Dalam cerita, Dina memegang sepedanya agar tidak jatuh. Perbaikan dilakukan Kak Niko.
 
-Apa yang dipindahkan Nino agar Caca dapat duduk?
+## 28. Mudah — ID 64896
 
-A. Sepatu
-B. Botol
-C. Buku
-D. Tas
+Umi menemukan buku tentang hewan laut yang menarik bagi Arga. Hewan apa yang dibahas buku itu?
+[Putar rekaman](rekaman-revisi-20261204/e5d930c4bdae4a222d5ef6c25674095f37ad218a4b4f7a2a00c268d6779085c6.mp3)
 
-**Kunci: D.** Nino menggeser tasnya dari kursi sehingga Caca bisa duduk.
+**Naskah untuk kurator:** Di perpustakaan, Umi menemukan buku tentang paus. Ia ingin menunjukkannya kepada Arga yang menyukai hewan laut. Arga membacanya bersama Umi.
 
-## 24. Mudah
+- **A.** burung
+- **B.** harimau
+- **C.** kelinci
+- **D.** paus
 
-[Putar rekaman cerita](rekaman-final/321914bd07ba14dafd4a01dc144380c64178d46f60f82e98375730c9d7eb078e.mp3)
+**Kunci: D.** Buku yang ditemukan Umi membahas paus, bukan hewan lain.
 
-**Naskah rekaman untuk pemeriksa:** Ketika lampu padam, Bibi menyalakan senter dari laci. Faris memegang buku, sedangkan Lala mendekat agar dapat melihat gambar di dalamnya. Mereka melanjutkan cerita dengan tenang.
+## 29. Mudah — ID 64898
 
-Ketika lampu padam, apa yang dinyalakan Bibi?
+Nala mengambil biskuit. Apa yang dibawa Jihan ke teras?
+[Putar rekaman](rekaman-revisi-20261204/832c80ed0db0ac5af4862b6c2cecc4335c0ce3772293e5949d24c9612bb68b88.mp3)
 
-A. Televisi
-B. Kompor
-C. Kipas
-D. Senter
+**Naskah untuk kurator:** Sore itu, Nala dan Jihan melihat hujan dari teras. Jihan membawa dua cangkir teh hangat. Nala mengambil piring kecil berisi biskuit.
 
-**Kunci: D.** Bibi menyalakan senter. Faris memegang buku dan Lala mendekat untuk melihat gambar.
+- **A.** dua cangkir teh
+- **B.** sepiring biskuit
+- **C.** satu teko air
+- **D.** dua payung
 
-## 25. Mudah
+**Kunci: A.** Jihan membawa dua cangkir teh, sedangkan Nala membawa biskuit.
 
-[Putar rekaman cerita](rekaman-final/b95c12e8c6b00bbdf11a9c03cd6a7f9fda5849fd847ff196fd12a3e623c9a524.mp3)
+## 30. Mudah — ID 64900
 
-**Naskah rekaman untuk pemeriksa:** Pak Tono memberi Mira benih bunga saat mereka bertemu di kebun. Sesampainya di rumah, Mira menanam benih itu dalam pot kecil. Ia menyiramnya setiap pagi.
+Doni menghitung di dekat pohon. Di mana Rere bersembunyi?
+[Putar rekaman](rekaman-revisi-20261204/a2f6aac163b73f3c53a7633212b9cbd0a06fe4ebaa9eeef582afe39d7ffc872f.mp3)
 
-Siapa yang menerima benih dari Pak Tono?
+**Naskah untuk kurator:** Doni dan Rere bermain petak umpet. Doni menghitung di dekat pohon, sedangkan Rere bersembunyi di belakang bangku. Setelah menghitung, Doni mulai mencari.
 
-A. Teman Mira
-B. Pak Tono
-C. Mira
-D. Ibu Mira
+- **A.** di dekat pohon
+- **B.** di balik pintu
+- **C.** di bawah meja
+- **D.** di belakang bangku
 
-**Kunci: C.** Pak Tono memberikan benih kepada Mira, lalu Mira menanamnya.
+**Kunci: D.** Rere bersembunyi di belakang bangku, berbeda dari tempat Doni menghitung.
 
-## 26. Mudah
+## 31. Sedang — ID 64902
 
-[Putar rekaman cerita](rekaman-final/b8b3219d2cfb14c796692164673d361fc29551cef7ebafe8640d9e2f50c48015.mp3)
+Rani menemukan satu sarung tangan di kebun, lalu mengambil sarung tangannya sendiri. Siapa pemilik kedua sarung tangan itu?
+[Putar rekaman](rekaman-revisi-20261204/903b9817f963d6a8c198ebc005667344086ceb1d31c41cd76079d62f5da5df89.mp3)
 
-**Naskah rekaman untuk pemeriksa:** “Hari ini giliranmu memilih lagu,” kata Salma kepada Dito. Dito memilih lagu tentang pelangi. Mereka menyanyikannya sambil bertepuk tangan, lalu bergantian memilih lagu untuk permainan berikutnya.
+**Naskah untuk kurator:** Di kebun, Rani menemukan sarung tangan merah di dekat pot. Ia menunjukkannya kepada Dito. “Itu milikku,” kata Dito. Rani lalu mengambil sarung tangan birunya sendiri dari bangku.
 
-Dito memilih lagu tentang apa?
+- **A.** merah milik Rani, biru milik Dito
+- **B.** keduanya milik Dito
+- **C.** keduanya milik Rani
+- **D.** merah milik Dito, biru milik Rani
 
-A. Pelangi
-B. Hujan
-C. Kereta
-D. Pantai
+**Kunci: D.** Dito berkata sarung tangan merah itu miliknya. Sarung tangan biru di bangku adalah milik Rani sendiri.
 
-**Kunci: A.** Salma memberi giliran memilih lagu kepada Dito, dan Dito memilih lagu tentang pelangi.
+## 32. Sedang — ID 64904
 
-## 27. Mudah
+Mira tidak membawa buku itu pulang untuk dirinya sendiri. Apa yang dilakukan Mira setelah menerima titipan Bima?
+[Putar rekaman](rekaman-revisi-20261204/e458ff46d1bec7cbcddfe3f451c76af2b49883da2b935db658ecb713b07973a3.mp3)
 
-[Putar rekaman cerita](rekaman-final/c77ee02a721b5496cbfc4b148e4c6239e78c9b245e4555ce338f736a615932a6.mp3)
+**Naskah untuk kurator:** Bima hendak mengembalikan buku milik Lia. Ia bertemu Mira di gerbang dan menitipkan buku itu. Setelah sampai di kelas, Mira menyerahkannya kepada Lia.
 
-**Naskah rekaman untuk pemeriksa:** Sepeda Dina berhenti karena rantainya lepas saat akan dipakai di halaman. Kak Niko membantunya memasang kembali rantai itu. Dina memegang sepeda agar tidak jatuh selama diperbaiki.
+- **A.** menyerahkan buku kepada Lia di kelas
+- **B.** mengembalikan buku kepada Bima di gerbang
+- **C.** menitipkan buku kepada petugas perpustakaan
+- **D.** menyimpan buku milik Lia dalam tasnya
 
-Apa yang dilakukan Dina saat rantai dipasang?
+**Kunci: A.** Bima menitipkan buku Lia kepada Mira. Mira menyampaikan titipan itu langsung kepada Lia saat sampai di kelas.
 
-A. Mencari helm
-B. Memegang sepeda
-C. Memompa ban
-D. Membawa sepeda pulang
+## 33. Sedang — ID 64906
 
-**Kunci: B.** Dina memegang sepeda supaya tidak jatuh ketika Kak Niko memasang rantai.
+Kakek berterima kasih kepada Seno. Dari percakapan itu, pekerjaan mana yang telah selesai dan mana yang masih direncanakan?
+[Putar rekaman](rekaman-revisi-20261204/e3776fcbf15f1d97b37e1bae0b1f5634bf7390b2fda2d14d0a228c622739433b.mp3)
 
-## 28. Mudah
+**Naskah untuk kurator:** “Terima kasih sudah mengambilkan sapuku, Nak,” kata Kakek kepada Seno. “Sama-sama, Kek. Nanti Dina akan membantuku menyapu halaman,” jawab Seno.
 
-[Putar rekaman cerita](rekaman-final/e5d930c4bdae4a222d5ef6c25674095f37ad218a4b4f7a2a00c268d6779085c6.mp3)
+- **A.** Seno sudah mengambilkan sapu, Dina akan membantu menyapu
+- **B.** Dina sudah mengambil sapu, Seno akan menyapu sendiri
+- **C.** Seno dan Dina sudah selesai menyapu, Kakek baru mencari sapu
+- **D.** Kakek sudah menyapu, Dina akan membawa sapu
 
-**Naskah rekaman untuk pemeriksa:** Di perpustakaan, Umi menemukan buku tentang paus. Ia ingin menunjukkannya kepada Arga yang menyukai hewan laut. Arga membacanya bersama Umi.
+**Kunci: A.** Ucapan terima kasih menunjukkan sapu telah diambil. Perkataan Seno tentang Dina memakai kata “nanti”, sehingga bantuannya belum dilakukan.
 
-Buku yang ditemukan Umi bercerita tentang hewan apa?
+## 34. Sedang — ID 64908
 
-A. Burung
-B. Harimau
-C. Kelinci
-D. Paus
+Siapa yang memilih buku tentang burung, dan siapa yang menemukan gambar burung berekor panjang di dalamnya?
+[Putar rekaman](rekaman-revisi-20261204/2d0c3395fbaeae0b8ee32e28c846ae2f14f22c55b413b594671b0ad9b774250d.mp3)
 
-**Kunci: D.** Umi menemukan buku tentang paus dan menunjukkannya kepada Arga yang menyukai hewan laut.
+**Naskah untuk kurator:** Di perpustakaan, Nisa memilih buku tentang burung, lalu meminjamkannya kepada Fina untuk dilihat sebentar. Fina menemukan gambar burung dengan ekor panjang dan menunjukkannya kepada Nisa.
 
-## 29. Mudah
+- **A.** Fina memilih buku, Nisa menemukan gambar
+- **B.** Fina memilih buku dan menemukan gambar
+- **C.** Nisa memilih buku dan menemukan gambar
+- **D.** Nisa memilih buku, Fina menemukan gambar
 
-[Putar rekaman cerita](rekaman-final/832c80ed0db0ac5af4862b6c2cecc4335c0ce3772293e5949d24c9612bb68b88.mp3)
+**Kunci: D.** Nisa memilih bukunya. Setelah melihat isi buku, Fina menunjukkan gambar burung berekor panjang kepada Nisa.
 
-**Naskah rekaman untuk pemeriksa:** Sore itu, Nala dan Jihan melihat hujan dari teras. Jihan membawa dua cangkir teh hangat. Nala mengambil piring kecil berisi biskuit.
+## 35. Sedang — ID 64910
 
-Apa yang dibawa Jihan?
+Riko dan Dela pulang bersama saat hujan. Payung siapa yang dipakai, dan payung siapa yang tertinggal di kelas?
+[Putar rekaman](rekaman-revisi-20261204/13cde86d4e38a2a3f7fe6fe2d57b87fb9a067f072ea5fd27acaf5696de6c4b25.mp3)
 
-A. Dua cangkir teh
-B. Dua payung
-C. Satu teko air
-D. Sepiring biskuit
+**Naskah untuk kurator:** Payung Riko tertinggal di kelas. Ketika hujan turun, Dela menawarkan payungnya agar Riko bisa pulang bersamanya. Riko menerima tawaran itu. Mereka pulang bersama sambil memegang payung Dela.
 
-**Kunci: A.** Jihan membawa dua cangkir teh. Piring biskuit diambil oleh Nala.
+- **A.** payung Riko dipakai, payung Dela tertinggal
+- **B.** mereka memakai dua payung, tidak ada yang tertinggal
+- **C.** dua payung tertinggal dan mereka pulang tanpa payung
+- **D.** payung Dela dipakai, payung Riko tertinggal
 
-## 30. Mudah
+**Kunci: D.** Riko tidak membawa payungnya karena tertinggal. Dela menawarkan payung miliknya untuk dipakai bersama.
 
-[Putar rekaman cerita](rekaman-final/a2f6aac163b73f3c53a7633212b9cbd0a06fe4ebaa9eeef582afe39d7ffc872f.mp3)
+## 36. Sedang — ID 64912
 
-**Naskah rekaman untuk pemeriksa:** Doni dan Rere bermain petak umpet. Doni menghitung di dekat pohon, sedangkan Rere bersembunyi di belakang bangku. Setelah menghitung, Doni mulai mencari.
+Apa pekerjaan Lala sebelum berangkat dan setelah pulang sekolah?
+[Putar rekaman](rekaman-revisi-20261204/716ffc458ccd6c2ff408dcd50bb26dd56b46203b9244c254c406b3fe1648912a.mp3)
 
-Di mana Rere bersembunyi?
+**Naskah untuk kurator:** Lala menyiram tanaman sebelum berangkat. Sepulang sekolah, ia melihat daun yang jatuh di sekitar pot. Kakaknya, Budi, mengumpulkan daun-daun itu, dan Lala membawa keranjangnya.
 
-A. Di bawah meja
-B. Di balik pintu
-C. Di dekat pohon
-D. Di belakang bangku
+- **A.** sebelum berangkat membawa keranjang, setelah sekolah menyiram tanaman
+- **B.** sebelum berangkat menyiram tanaman, setelah sekolah membawa keranjang ketika Budi mengumpulkan daun
+- **C.** pada kedua waktu mengumpulkan daun sendiri
+- **D.** sebelum berangkat Budi menyiram, setelah sekolah Lala menyiram lagi
 
-**Kunci: D.** Rere bersembunyi di belakang bangku. Doni menghitung di dekat pohon.
+**Kunci: B.** Sebelum berangkat Lala menyiram tanaman. Setelah pulang sekolah, ia membawa keranjang dan Budi mengumpulkan daun.
 
-## 31. Sedang
+## 37. Sedang — ID 64914
 
-[Putar rekaman cerita](rekaman-final/903b9817f963d6a8c198ebc005667344086ceb1d31c41cd76079d62f5da5df89.mp3)
+Seorang tokoh telah selesai menggunting bentuk. Apa tugas yang diberikan kepada temannya, yang menyiapkan lem?
+[Putar rekaman](rekaman-revisi-20261204/aa5d161e0a416f6c0eb3738fd89ed428577154abf1b9d21b6dc0a3c727dd2adc.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Di kebun, Rani menemukan sarung tangan merah di dekat pot. Ia menunjukkannya kepada Dito. “Itu milikku,” kata Dito. Rani lalu mengambil sarung tangan birunya sendiri dari bangku.
+**Naskah untuk kurator:** Saat membuat kartu, Feri menggunting kertas. Tia menyiapkan lem. Setelah Feri selesai, ia meminta Tia menempelkan bentuk yang telah diguntingnya.
 
-Pemilik sarung tangan merah dan pemilik sarung tangan biru perlu dibedakan. Catatan mana yang sesuai cerita?
+- **A.** menggunting semua bentuk dari awal
+- **B.** menempelkan bentuk yang telah digunting
+- **C.** menyiapkan kertas baru untuk digambar
+- **D.** menyimpan lem sebelum bentuk ditempel
 
-A. Biru milik penjaga kebun; merah belum diketahui pemiliknya.
-B. Kedua sarung tangan milik Dito karena ia berkata itu milikku.
-C. Merah milik Rani karena ia menemukannya; biru milik Dito.
-D. Merah milik Dito ditemukan Rani; biru milik Rani diambil dari bangku.
+**Kunci: B.** Feri memotong bentuk kertas. Tia, yang telah menyediakan lem, diminta menempelkan bentuk itu.
 
-**Kunci: D.** Dito mengaku memiliki sarung tangan merah yang ditunjukkan Rani. Rani kemudian mengambil sarung tangan birunya sendiri, sehingga penemu tidak otomatis menjadi pemilik benda temuan.
+## 38. Sedang — ID 64916
 
-## 32. Sedang
+Sari dan Vino sama-sama mencari anak kucing. Siapa yang pertama mendengar suaranya, lalu siapa yang menemukan letaknya?
+[Putar rekaman](rekaman-revisi-20261204/47cffb4d76371b847911c3b2d3782d37ac6b4bbaf8840ce5586e2210dc3bd83a.mp3)
 
-[Putar rekaman cerita](rekaman-final/e458ff46d1bec7cbcddfe3f451c76af2b49883da2b935db658ecb713b07973a3.mp3)
+**Naskah untuk kurator:** “Aku mendengar suara anak kucing di belakang rumahmu,” kata Sari kepada Vino. Mereka memeriksa tempat itu. Vino melihat anak kucing di bawah bangku dan menunjukkannya kepada Sari.
 
-**Naskah rekaman untuk pemeriksa:** Bima hendak mengembalikan buku milik Lia. Ia bertemu Mira di gerbang dan menitipkan buku itu. Setelah sampai di kelas, Mira menyerahkannya kepada Lia.
+- **A.** Sari mendengar suara, Vino menunjukkan tempatnya
+- **B.** Vino mendengar suara, Sari menunjukkan tempatnya
+- **C.** Sari mendengar suara dan menunjukkan tempat tanpa Vino
+- **D.** Vino melihat anak kucing sebelum Sari mendengar suara
 
-Apa peran Mira dalam perjalanan buku dari Bima sampai kepada Lia?
+**Kunci: A.** Sari menceritakan suara di belakang rumah Vino. Ketika mereka memeriksa tempat itu, Vino melihat kucing di bawah bangku dan menunjukkannya kepada Sari.
 
-A. Mira menjadi perantara yang menerima titipan Bima lalu menyerahkannya kepada Lia.
-B. Mira penerima terakhir yang tetap menyimpan buku itu sendiri.
-C. Mira orang yang diminta Lia mencari buku di perpustakaan.
-D. Mira pemilik buku yang menyerahkannya kepada Bima.
+## 39. Sedang — ID 64918
 
-**Kunci: A.** Bima menitipkan buku untuk Lia kepada Mira. Penyerahan di kelas menunjukkan Mira menghubungkan pemberi titipan dan penerima, bukan menjadi pemilik atau penerima terakhir.
+Sebelum congklak dapat dimainkan, dua tokoh menyiapkan perlengkapannya. Urutan mana yang sesuai?
+[Putar rekaman](rekaman-revisi-20261204/18c2b461c6293b5a040e44870770f653495201176e729fe33fff6ad82b94bb41.mp3)
 
-## 33. Sedang
+**Naskah untuk kurator:** Adik ingin bermain congklak, tetapi papan congklaknya berada di rak atas. Kakak menurunkannya dan meletakkannya di meja. Setelah itu Adik mengambil biji-bijinya dari kotak.
 
-[Putar rekaman cerita](rekaman-final/e3776fcbf15f1d97b37e1bae0b1f5634bf7390b2fda2d14d0a228c622739433b.mp3)
+- **A.** Adik mengambil biji, baru Kakak mengambil papan
+- **B.** Kakak mengambil biji, lalu Adik menaruh papan
+- **C.** Kakak menaruh papan di meja, lalu Adik mengambil biji
+- **D.** Adik menaruh papan dan Kakak mengumpulkan biji
 
-**Naskah rekaman untuk pemeriksa:** “Terima kasih sudah mengambilkan sapuku, Nak,” kata Kakek kepada Seno. “Sama-sama, Kek. Nanti Dina akan membantuku menyapu halaman,” jawab Seno.
+**Kunci: C.** Papan yang awalnya berada di rak diturunkan Kakak. Setelah papan tersedia di meja, Adik mengambil bijinya dari kotak.
 
-Tindakan apa yang sudah dilakukan Seno, dan bantuan apa yang baru direncanakan Dina?
+## 40. Sedang — ID 64920
 
-A. Seno sudah mengambilkan sapu; Dina akan membantu menyapu.
-B. Dina sudah mengambil sapu; Seno akan mengantar Kakek.
-C. Seno sudah menyapu bersama Dina; sapu belum diambil.
-D. Kakek sudah membantu Dina; Seno belum melakukan apa pun.
+Raka membentangkan selimut kecil di kursi. Apa bukti bahwa selimut itu bukan milik Raka?
+[Putar rekaman](rekaman-revisi-20261204/a0b74063354d214de2a6928ea1904570accbc0c1b9dc281af55ec0660b898f26.mp3)
 
-**Kunci: A.** Ucapan terima kasih Kakek merujuk pengambilan sapu yang sudah terjadi. Seno menyebut bantuan Dina dengan kata nanti, sehingga belum menjadi laporan bahwa mereka sudah menyapu bersama.
+**Naskah untuk kurator:** Raka dan Meli menyiapkan acara baca cerita. Raka mengatur kursi. Meli memilih buku yang akan dibacakan. Sebelum teman-teman datang, Raka meminjam selimut kecil milik Meli untuk diletakkan di atas kursi. Raka membentangkannya pada kursi yang telah diatur.
 
-## 34. Sedang
+- **A.** Raka mengatur kursi sebelum teman datang
+- **B.** Meli memilih buku cerita
+- **C.** kursi disiapkan untuk acara baca cerita
+- **D.** Raka meminjam selimut milik Meli
 
-[Putar rekaman cerita](rekaman-final/2d0c3395fbaeae0b8ee32e28c846ae2f14f22c55b413b594671b0ad9b774250d.mp3)
+**Kunci: D.** Cerita menyebut selimut itu milik Meli dan dipinjam oleh Raka. Menggunakan benda pinjaman tidak berarti menjadi pemiliknya.
 
-**Naskah rekaman untuk pemeriksa:** Di perpustakaan, Nisa memilih buku tentang burung, lalu meminjamkannya kepada Fina untuk dilihat sebentar. Fina menemukan gambar burung dengan ekor panjang dan menunjukkannya kepada Nisa.
+## 41. Sedang — ID 64922
 
-Ringkasan mana menjaga peran Nisa dan Fina dalam cerita?
+Anak yang pertama kali melihat kacamata Bu Tini tidak langsung mengambilnya. Mengapa ia memberi tahu Nara?
+[Putar rekaman](rekaman-revisi-20261204/add459ab9de94d64ebd44df4203dbe5eb8ab0d3efd58e7dc9824cb9ec01ef415.mp3)
 
-A. Fina memilih buku, lalu Nisa menunjukkan gambar ikan di dalamnya.
-B. Fina menemukan gambar burung di buku lain yang tidak pernah dilihat Nisa.
-C. Nisa meminjam buku pilihan Fina dan menutupnya tanpa melihat gambar.
-D. Nisa memilih buku, lalu Fina menunjukkan gambar burung berekor panjang di dalamnya.
+**Naskah untuk kurator:** Bu Tini kehilangan kacamatanya. Tio melihat kacamata itu di samping buku resep, tetapi tangannya sedang penuh. Ia memberi tahu Nara. Nara mengambil kacamata itu dan menyerahkannya kepada Bu Tini.
 
-**Kunci: D.** Pilihan buku berasal dari Nisa, sedangkan Fina menemukan dan menunjukkan gambar di buku tersebut. Dua peran berbeda perlu dipertahankan dalam ringkasan.
+- **A.** ia belum tahu letak kacamata
+- **B.** tangannya sedang penuh, sehingga Nara dapat mengambil kacamata
+- **C.** ia ingin memakai kacamata itu sendiri
+- **D.** kacamata berada di tempat yang tak diketahui Nara dan dirinya
 
-## 35. Sedang
+**Kunci: B.** Tio sudah menemukan letaknya tetapi tangannya penuh. Ia memberi tahu Nara, lalu Nara mengambil dan menyerahkan kacamata kepada Bu Tini.
 
-[Putar rekaman cerita](rekaman-final/13cde86d4e38a2a3f7fe6fe2d57b87fb9a067f072ea5fd27acaf5696de6c4b25.mp3)
+## 42. Sedang — ID 64924
 
-**Naskah rekaman untuk pemeriksa:** Payung Riko tertinggal di kelas. Ketika hujan turun, Dela menawarkan payungnya agar Riko bisa pulang bersamanya. Riko menerima tawaran itu. Mereka pulang bersama sambil memegang payung Dela.
+Cerita tentang pagar menyebut beberapa tindakan. Tindakan mana yang tidak disebutkan siapa pelakunya?
+[Putar rekaman](rekaman-revisi-20261204/e1bdcb31e6085877560e2393c39143f1d1d4c6f900eb4ecbe1bcbd308ba14b77.mp3)
 
-Apa perbedaan keadaan dua payung saat Riko dan Dela pulang?
+**Naskah untuk kurator:** Pintu pagar berderit saat Nino membukanya. Ayah mengambil minyak untuk engsel, lalu meminta Nino menggerakkan pagar perlahan. Setelah engsel diberi minyak, bunyinya berkurang.
 
-A. Kedua payung dibawa pulang dan masing-masing memakai satu.
-B. Payung Dela tertinggal, sedangkan payung Riko digunakan bersama.
-C. Kedua payung tertinggal sehingga mereka tidak memakai payung apa pun.
-D. Payung Riko tertinggal, sedangkan payung Dela digunakan bersama.
+- **A.** membuka pagar pada awal cerita
+- **B.** memberi minyak pada engsel
+- **C.** mengambil minyak
+- **D.** diminta menggerakkan pagar
 
-**Kunci: D.** Cerita membedakan payung Riko yang tertinggal dari payung Dela yang ditawarkan. Menerima tawaran membuat mereka pulang bersama dengan payung Dela, bukan mengambil payung Riko.
+**Kunci: B.** Ayah disebut mengambil minyak dan Nino membuka pagar. Namun kalimat tentang engsel yang diberi minyak tidak menyebut siapa yang menuangkannya.
 
-## 36. Sedang
+## 43. Sedang — ID 64926
 
-[Putar rekaman cerita](rekaman-final/716ffc458ccd6c2ff408dcd50bb26dd56b46203b9244c254c406b3fe1648912a.mp3)
+Kiki membawa apel dan jeruk dalam tas yang sama. Dari mana kedua buah itu berasal?
+[Putar rekaman](rekaman-revisi-20261204/5c1d894d1b72bbfc87b88a43e9523e8e9b072bdca339a3346869d6e73f8af685.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Lala menyiram tanaman sebelum berangkat. Sepulang sekolah, ia melihat daun yang jatuh di sekitar pot. Kakaknya, Budi, mengumpulkan daun-daun itu, dan Lala membawa keranjangnya.
+**Naskah untuk kurator:** Di meja ada jeruk milik Dini dan apel milik Kiki. Dini menyerahkan jeruknya kepada Kiki sebagai bekal. Kiki memasukkan apel dan jeruk itu ke dalam tasnya.
 
-Bagaimana bantuan Lala berubah antara sebelum dan sesudah sekolah?
+- **A.** apel pemberian Dini, jeruk milik Kiki
+- **B.** apel milik Kiki, jeruk pemberian Dini
+- **C.** kedua buah semula milik Dini
+- **D.** kedua buah semula milik Kiki
 
-A. Pada kedua waktu Lala hanya membawa keranjang tanpa menyiram.
-B. Sebelum berangkat ia menyiram; sesudah sekolah ia membawa keranjang ketika Budi mengumpulkan daun.
-C. Pagi Budi menyiram dan sesudah sekolah Lala mengumpulkan daun sendiri.
-D. Pagi ia mengumpulkan daun; sesudah sekolah ia menyiram bersama Budi.
+**Kunci: B.** Awalnya apel adalah milik Kiki dan jeruk milik Dini. Dini memberikan jeruknya kepada Kiki.
 
-**Kunci: B.** Dua waktu memuat tindakan berbeda. Lala menyiram sebelum berangkat, lalu membawa keranjang setelah sekolah, sedangkan pengumpul daun ialah Budi.
+## 44. Sedang — ID 64928
 
-## 37. Sedang
+Maya menjawab “Sudah” sambil mengangkat sebuah kotak. Tutup benda apa yang sedang ditanyakan Raka?
+[Putar rekaman](rekaman-revisi-20261204/81108793d11400f1b4d5d64095e379e4037d738353b56421c904211788a55eb1.mp3)
 
-[Putar rekaman cerita](rekaman-final/aa5d161e0a416f6c0eb3738fd89ed428577154abf1b9d21b6dc0a3c727dd2adc.mp3)
+**Naskah untuk kurator:** “Apakah tutupnya sudah rapat?” tanya Raka. “Sudah,” jawab Maya sambil mengangkat kotak bekal. Raka lalu memasukkan botol minum ke dalam tasnya sendiri.
 
-**Naskah rekaman untuk pemeriksa:** Saat membuat kartu, Feri menggunting kertas. Tia menyiapkan lem. Setelah Feri selesai, ia meminta Tia menempelkan bentuk yang telah diguntingnya.
+- **A.** tutup botol minum Raka
+- **B.** tutup kotak bekal
+- **C.** tutup tas Raka
+- **D.** tutup kotak mainan
 
-Sesudah kertas digunting, siapa yang diminta mengerjakan tahap berikutnya dan bahan apa yang telah ia siapkan?
+**Kunci: B.** Gerakan Maya menunjukkan kotak bekal. Botol minum baru disebut sesudah percakapan tentang tutup tersebut.
 
-A. Feri, yang telah menyiapkan kain untuk menghapus gambar.
-B. Tia, yang telah menyiapkan lem untuk menempelkan bentuk.
-C. Feri, yang telah mengambil buku dari rak untuk menempel.
-D. Tia, yang telah membeli kertas lagi di toko.
+## 45. Sedang — ID 64930
 
-**Kunci: B.** Feri menyelesaikan pengguntingan dan meminta Tia menempelkan bentuk. Persiapan lem oleh Tia sesuai dengan tugas lanjutan tersebut.
+Semut membawa remah yang tersangkut. Bagaimana bantuan tokoh Belalang membuat Semut bisa melanjutkan perjalanan?
+[Putar rekaman](rekaman-revisi-20261204/67962b59b464496e5307cedc8dc6a87bcb89ede308c6c3f6dee33e0ec0922456.mp3)
 
-## 38. Sedang
+**Naskah untuk kurator:** Seekor semut membawa remah ke sarang. Di tengah jalan, remah itu tersangkut ranting. Belalang mengangkat ranting, sehingga semut dapat melanjutkan perjalanan.
 
-[Putar rekaman cerita](rekaman-final/47cffb4d76371b847911c3b2d3782d37ac6b4bbaf8840ce5586e2210dc3bd83a.mp3)
+- **A.** Belalang mengangkat ranting yang menghalangi remah
+- **B.** Belalang membawa remah ke sarang menggantikan Semut
+- **C.** Belalang memberikan remah baru kepada Semut
+- **D.** Belalang mengantar Semut ke tempat lain
 
-**Naskah rekaman untuk pemeriksa:** “Aku mendengar suara anak kucing di belakang rumahmu,” kata Sari kepada Vino. Mereka memeriksa tempat itu. Vino melihat anak kucing di bawah bangku dan menunjukkannya kepada Sari.
+**Kunci: A.** Ranting adalah penghalang dalam cerita. Belalang mengangkatnya, sehingga Semut tetap membawa remah sendiri.
 
-Pencatat menulis “Vino mendengar suara, lalu Sari menunjukkan letak anak kucing kepadanya.” Bagian mana yang tertukar?
+## 46. Sedang — ID 64932
 
-A. Sari lebih dahulu mendengar suara, sedangkan Vino yang melihat letaknya lalu menunjukkannya.
-B. anak kucing tidak pernah terlihat oleh siapa pun dalam cerita.
-C. Vino mendengar suara di dalam rumah Sari lalu memindahkan bangku.
-D. Sari mendengar suara dari rumahnya sendiri dan tidak pernah menemui Vino.
+Tiga orang terlibat ketika kartu Maya dikirimkan kepada Nenek. Bagaimana urutan tugas mereka?
+[Putar rekaman](rekaman-revisi-20261204/a4ab369da2f05e1f30c89b10ab72f52565373c36f41df3f1876b1a751992521e.mp3)
 
-**Kunci: A.** Dalam kejadian yang diceritakan, Sari lebih dahulu mendengar suara. Vino kemudian melihat letak anak kucing dan menunjukkannya kepada Sari. Dua peran dalam catatan tertukar, bukan bukti bahwa Sari tidak pernah ikut melihat sesudah ditunjukkan.
+**Naskah untuk kurator:** Maya ingin mengirim kartu kepada Nenek. Ia meminta Ayah menuliskan alamat. Ayah menuliskan alamat pada kartu. Maya lalu memberikan kartu itu kepada petugas pos. Petugas itu menempelkan cap pada kartu.
 
-## 39. Sedang
+- **A.** Maya menulis alamat, petugas memberi cap, Ayah membawa kartu
+- **B.** petugas menulis alamat, Ayah memberi cap, Maya menerima kartu
+- **C.** Ayah menulis alamat, petugas menyerahkan kartu kepada Maya, Maya memberi cap
+- **D.** Ayah menulis alamat, Maya menyerahkan kartu, petugas pos memberi cap
 
-[Putar rekaman cerita](rekaman-final/18c2b461c6293b5a040e44870770f653495201176e729fe33fff6ad82b94bb41.mp3)
+**Kunci: D.** Ayah menuliskan alamat, lalu Maya memberikan kartu kepada petugas pos. Petugas menempelkan cap pada kartu.
 
-**Naskah rekaman untuk pemeriksa:** Adik ingin bermain congklak, tetapi papan congklaknya berada di rak atas. Kakak menurunkannya dan meletakkannya di meja. Setelah itu Adik mengambil biji-bijinya dari kotak.
+## 47. Sedang — ID 64934
 
-Urutan persiapan permainan yang sesuai ialah ....
+Ibu mengatakan akan mencuci apel. Kalimat mana menunjukkan rencananya telah dilakukan?
+[Putar rekaman](rekaman-revisi-20261204/4f3610fd863cf8c214a96b264553acd88ebac6cbf9b6c16a0b9fd9f4d0d8695b.mp3)
 
-A. Kakak mengambil biji dahulu, lalu Adik menaruh papan di rak atas.
-B. Adik mengambil papan dari meja lalu mengembalikan biji sebelum permainan.
-C. Kakak menurunkan papan ke meja, lalu Adik mengambil biji dari kotak.
-D. Adik menurunkan papan ke lantai, lalu Kakak menyimpan biji.
+**Naskah untuk kurator:** “Aku akan mencuci apel ini,” ujar Ibu. Dina mengambil pisau plastik dan menunggu. Ibu mencuci apel itu, lalu Dina memotongnya bersama Ibu.
 
-**Kunci: C.** Papan awalnya berada di rak atas dan Kakak menurunkannya ke meja. Kata setelah itu menempatkan tindakan Adik mengambil biji pada tahap berikutnya.
+- **A.** Ibu kemudian mencuci apel sebelum Dina memotongnya bersama Ibu
+- **B.** Dina mengambil peralatan, lalu menunggu
+- **C.** Ibu mengatakan bahwa ia akan mencuci apel
+- **D.** Dina mendengar ucapan Ibu sebelum mulai bekerja
 
-## 40. Sedang
+**Kunci: A.** Kata “akan” menyatakan rencana. Kalimat berikutnya secara jelas menyebut Ibu sudah mencuci apel sebelum tahap berikutnya.
 
-[Putar rekaman cerita](rekaman-final/a0b74063354d214de2a6928ea1904570accbc0c1b9dc281af55ec0660b898f26.mp3)
+## 48. Sedang — ID 64936
 
-**Naskah rekaman untuk pemeriksa:** Raka dan Meli menyiapkan acara baca cerita. Raka mengatur kursi. Meli memilih buku yang akan dibacakan. Sebelum teman-teman datang, Raka meminjam selimut kecil milik Meli untuk diletakkan di atas kursi. Raka membentangkannya pada kursi yang telah diatur.
+Jaya sempat mengambil kotak bergambar bunga. Apa yang membuatnya mengembalikan kotak itu?
+[Putar rekaman](rekaman-revisi-20261204/a3f214fdf9bcb1abf2f7d2c1e4b8780f9039542797eb9897c4a5a414bcc451ff.mp3)
 
-Raka menata kursi dengan memakai selimut kecil. Informasi apa yang mencegah kita menganggap selimut itu pasti miliknya?
+**Naskah untuk kurator:** Jaya menulis namanya pada kotak bekal. Arum menghias kotaknya sendiri dengan gambar bunga. Saat berkemas, Jaya sempat mengangkat kotak Arum, lalu mengembalikannya karena melihat gambar bunga itu.
 
-A. Acara yang disiapkan melibatkan Raka dan Meli.
-B. Ia mengatur kursi sebelum teman-teman datang.
-C. Meli memilih buku untuk acara baca cerita.
-D. Ia meminjam selimut tersebut dari Meli, meski Raka yang memakainya di kursi.
+- **A.** namanya tertulis pada kotak bunga itu
+- **B.** gambar bunga menandai kotak yang dihias Arum sendiri
+- **C.** ia tahu semua kotak bekal adalah miliknya
+- **D.** Arum telah membawa kotak bernama Jaya
 
-**Kunci: D.** Cerita secara khusus menyebut selimut milik Meli dan dipinjam Raka. Pemakaian oleh Raka tidak mengubah informasi kepemilikan; rincian acara lain tidak menjawab siapa pemiliknya.
+**Kunci: B.** Arum menghias kotaknya sendiri dengan gambar bunga. Jaya melihat gambar itu dan menyadari kotak tersebut bukan miliknya.
 
-## 41. Sedang
+## 49. Sedang — ID 64938
 
-[Putar rekaman cerita](rekaman-final/add459ab9de94d64ebd44df4203dbe5eb8ab0d3efd58e7dc9824cb9ec01ef415.mp3)
+Luki menemukan buku resep. Apa yang dilakukan Nita setelahnya?
+[Putar rekaman](rekaman-revisi-20261204/302fe5fb2d0d87e036bc4e2a6243bf79133eebefa9e762663d3acb54a6f2306c.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Bu Tini kehilangan kacamatanya. Tio melihat kacamata itu di samping buku resep, tetapi tangannya sedang penuh. Ia memberi tahu Nara. Nara mengambil kacamata itu dan menyerahkannya kepada Bu Tini.
+**Naskah untuk kurator:** Nita dan Luki mencari buku resep. “Aku menemukan buku bersampul hijau,” kata Luki. Nita membuka buku itu dan melihat gambar kue pada halaman pertama.
 
-Mengapa Tio memberi tahu Nara setelah melihat kacamata Bu Tini?
+- **A.** menemukan buku lain bersampul hijau
+- **B.** membuka buku dan melihat gambar kue
+- **C.** menggambar kue pada sampul buku
+- **D.** menyerahkan buku kepada guru
 
-A. Ia hendak meminjam kacamata untuk dirinya sendiri.
-B. Tangannya penuh sehingga Nara yang mengambil dan menyerahkan kacamata itu.
-C. Ia tidak melihat tempat kacamata dan hanya menebak letaknya.
-D. Ia ingin Nara mencari di warung meski kacamata ada di samping buku resep.
+**Kunci: B.** Luki menemukan buku hijau. Nita membuka buku tersebut dan melihat gambar kue di halaman pertama.
 
-**Kunci: B.** Tio mengetahui letaknya tetapi tangannya penuh. Pemberitahuan membuat Nara dapat mengambil benda itu dan menyerahkannya kepada pemilik, sesuai rangkaian yang diceritakan.
+## 50. Sedang — ID 64940
 
-## 42. Sedang
+Riri dan Adi mendengar suara burung. Ke mana mereka masing-masing melihat atau mencari?
+[Putar rekaman](rekaman-revisi-20261204/d73b6cc0c404925e19b8609006c10c3a9589a41c233fc25d66282d6285f72cd1.mp3)
 
-[Putar rekaman cerita](rekaman-final/e1bdcb31e6085877560e2393c39143f1d1d4c6f900eb4ecbe1bcbd308ba14b77.mp3)
+**Naskah untuk kurator:** Saat jalan-jalan, Riri dan Adi mendengar suara burung. Riri melihat ke atas pohon, sedangkan Adi mencari di semak. Seekor burung kecil ternyata hinggap di cabang yang ditunjuk Riri.
 
-**Naskah rekaman untuk pemeriksa:** Pintu pagar berderit saat Nino membukanya. Ayah mengambil minyak untuk engsel, lalu meminta Nino menggerakkan pagar perlahan. Setelah engsel diberi minyak, bunyinya berkurang.
+- **A.** Riri mencari di semak, Adi melihat ke pohon
+- **B.** keduanya mencari di semak
+- **C.** Riri melihat ke pohon, Adi mencari di semak
+- **D.** keduanya hanya melihat ke pohon
 
-Informasi mana yang belum dinyatakan langsung dalam cerita?
+**Kunci: C.** Riri melihat ke atas dan menunjuk cabang tempat burung hinggap. Adi mencari di semak.
 
-A. Siapa yang membuka pagar pada awal cerita.
-B. Siapa yang menuangkan minyak pada engsel.
-C. Siapa yang diminta menggerakkan pagar perlahan.
-D. Bagaimana perubahan bunyi setelah engsel diberi minyak.
+## 51. Sedang — ID 64942
 
-**Kunci: B.** Ayah disebut mengambil minyak, tetapi kalimat engsel diberi minyak tidak menyebut pelakunya. Nino membuka dan diminta menggerakkan pagar; berkurangnya bunyi juga dinyatakan.
+Ketika Edo sedang membuat kue, Kak Sari dan Ibu membantunya dengan cara yang berbeda. Mana yang sesuai?
+[Putar rekaman](rekaman-revisi-20261204/2f26346b94f6403e1767cc1a3d14eb7790de140315a23e5689ad69737ee3b29e.mp3)
 
-## 43. Sedang
+**Naskah untuk kurator:** Edo menyiapkan adonan kue bersama Kak Sari. Saat tangan Edo berlumur tepung, Kak Sari membuka pintu untuk menerima paket. Ibu yang baru datang membantu Edo membilas tangannya.
 
-[Putar rekaman cerita](rekaman-final/5c1d894d1b72bbfc87b88a43e9523e8e9b072bdca339a3346869d6e73f8af685.mp3)
+- **A.** Kak Sari membuka pintu untuk paket, Ibu membantu membilas tangan Edo
+- **B.** Ibu membuka pintu untuk paket, Kak Sari membantu membilas tangan Edo
+- **C.** Kak Sari dan Ibu sama-sama membilas tangan Edo
+- **D.** Edo menerima paket, Ibu dan Kak Sari hanya menunggu
 
-**Naskah rekaman untuk pemeriksa:** Di meja ada jeruk milik Dini dan apel milik Kiki. Dini menyerahkan jeruknya kepada Kiki sebagai bekal. Kiki memasukkan apel dan jeruk itu ke dalam tasnya.
+**Kunci: A.** Kak Sari membuka pintu untuk paket. Ibu yang baru datang membantu Edo membersihkan tangannya.
 
-Ketika apel dan jeruk sudah berada dalam tas Kiki, asal kedua buah itu ialah ....
+## 52. Sedang — ID 64944
 
-A. kedua buah diberikan Ayah Kiki di warung.
-B. apel Kiki sendiri dan jeruk pemberian Dini.
-C. kedua buah semula milik Kiki tanpa pemberian.
-D. apel pemberian Dini dan jeruk Kiki sendiri.
+Beni dan Lita saling meminjam barang. Jika keduanya menepati janji, kepada siapa masing-masing mengembalikan barang?
+[Putar rekaman](rekaman-revisi-20261204/c397a56499431ea84d52f51be4272e7f6928ddd7fd97f185b12fdbed5f2e1a02.mp3)
 
-**Kunci: B.** Awal cerita membedakan apel milik Kiki dan jeruk milik Dini. Jeruk berpindah sebagai bekal dari Dini, sehingga berada dalam tas sama tidak berarti asalnya sama.
+**Naskah untuk kurator:** “Aku akan mengembalikan guntingmu setelah pelajaran,” kata Beni kepada Lita. Pada waktu istirahat, Lita meminjam pensil Beni. Keduanya berjanji mengembalikan barang yang mereka pinjam.
 
-## 44. Sedang
+- **A.** Beni mengembalikan pensil kepada Lita, Lita mengembalikan gunting kepada Beni
+- **B.** Beni mengembalikan gunting kepada Lita, Lita mengembalikan pensil kepada Beni
+- **C.** Beni mengembalikan kedua barang kepada Lita
+- **D.** Lita mengembalikan kedua barang kepada Beni
 
-[Putar rekaman cerita](rekaman-final/81108793d11400f1b4d5d64095e379e4037d738353b56421c904211788a55eb1.mp3)
+**Kunci: B.** Gunting milik Lita dipinjam Beni, sementara pensil milik Beni dipinjam Lita. Masing-masing mengembalikan kepada pemilik barangnya.
 
-**Naskah rekaman untuk pemeriksa:** “Apakah tutupnya sudah rapat?” tanya Raka. “Sudah,” jawab Maya sambil mengangkat kotak bekal. Raka lalu memasukkan botol minum ke dalam tasnya sendiri.
+## 53. Sedang — ID 64946
 
-Ucapan “Sudah” dari Maya menjawab keadaan benda yang mana?
+Tupai membantu Kelinci menemukan wortel. Apa yang sebenarnya dilakukan Tupai?
+[Putar rekaman](rekaman-revisi-20261204/ce3562f8df6137867e2ec1e6802ea95a6ab9785977a2a16cd5146b31bacb56d7.mp3)
 
-A. Tutup botol Raka karena botol adalah satu-satunya benda yang disebut.
-B. Tutup kotak bekal, bukan botol minum yang dimasukkan Raka ke tas.
-C. Botol Maya yang diisi sebelum Raka bertanya.
-D. Kotak bekal yang tertinggal di rumah dan belum diangkat.
+**Naskah untuk kurator:** Di halaman rumah, seekor kelinci mencari wortelnya. Tupai melihatnya di dekat batu dan memberi tahu kelinci. Kelinci mengambil wortel itu sendiri lalu berterima kasih.
 
-**Kunci: B.** Jawaban Maya disertai tindakan mengangkat kotak bekal. Botol baru disebut dalam tindakan Raka setelahnya, sehingga tidak menjadi benda yang tutupnya ditanyakan.
+- **A.** memberi tahu letak wortel, lalu Kelinci mengambilnya sendiri
+- **B.** mengambil wortel dan membawanya ke sarang
+- **C.** mengambil batu agar wortel muncul
+- **D.** menanam wortel baru untuk Kelinci
 
-## 45. Sedang
+**Kunci: A.** Tupai hanya menunjukkan tempat wortel ditemukan. Kelinci sendiri yang mengambil wortelnya dan berterima kasih.
 
-[Putar rekaman cerita](rekaman-final/67962b59b464496e5307cedc8dc6a87bcb89ede308c6c3f6dee33e0ec0922456.mp3)
+## 54. Sedang — ID 64948
 
-**Naskah rekaman untuk pemeriksa:** Seekor semut membawa remah ke sarang. Di tengah jalan, remah itu tersangkut ranting. Belalang mengangkat ranting, sehingga semut dapat melanjutkan perjalanan.
+Mengapa sandal yang hampir dipakai Tami disebut milik Rena?
+[Putar rekaman](rekaman-revisi-20261204/12957ae855e1c73e5400585d0be515812b2f596f982b6e9bc0718a233d7a51ba.mp3)
 
-Bantuan Belalang membuat perjalanan Semut dapat berlanjut dengan cara ....
+**Naskah untuk kurator:** Tami menaruh sepatunya di teras sebelum masuk. Rena menaruh sandalnya di samping sepatu Tami. Setelah bermain, Tami hampir memakai sandal itu, tetapi Rena mengingatkannya.
 
-A. mengangkat ranting yang menghalangi remah, bukan membawa remah menggantikan Semut.
-B. membawa remah ke sarang sementara Semut meninggalkannya.
-C. mengganti remah dengan makanan lain lalu mengantar Semut pulang.
-D. menyembunyikan remah di bawah ranting agar Semut berhenti.
+- **A.** cerita menyebut Rena meletakkan sandalnya di samping sepatu Tami
+- **B.** Tami meletakkan sepatu terlebih dahulu
+- **C.** kedua tokoh baru selesai bermain
+- **D.** teras menjadi tempat alas kaki mereka
 
-**Kunci: A.** Hambatan yang diceritakan ialah remah tersangkut ranting. Belalang mengangkat ranting sehingga Semut tetap dapat membawa remahnya sendiri, bukan menyerahkan seluruh pekerjaan kepadanya.
+**Kunci: A.** Kata “sandalnya” merujuk kepada Rena, yang sedang diceritakan meletakkan sandal. Benda tidak menjadi milik Tami karena hampir dipakainya.
 
-## 46. Sedang
+## 55. Sedang — ID 64950
 
-[Putar rekaman cerita](rekaman-final/a4ab369da2f05e1f30c89b10ab72f52565373c36f41df3f1876b1a751992521e.mp3)
+Wira mengantar buku ke ruang seni. Siapa yang memintanya dan siapa yang menerima buku itu?
+[Putar rekaman](rekaman-revisi-20261204/57839649c48c84732c5cf4ef9dddd4a2731310afa1f8a304ef92bd59dae03bde.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Maya ingin mengirim kartu kepada Nenek. Ia meminta Ayah menuliskan alamat. Ayah menuliskan alamat pada kartu. Maya lalu memberikan kartu itu kepada petugas pos. Petugas itu menempelkan cap pada kartu.
+**Naskah untuk kurator:** “Bisakah kamu membawa buku ini ke ruang seni?” tanya Pak Bima kepada Wira. Wira mengangguk dan membawanya. Di ruang seni, ia menyerahkan buku itu kepada Bu Dian.
 
-Urutan peran pada kartu untuk Nenek yang sesuai ialah ....
+- **A.** Bu Dian meminta, Pak Bima menerima
+- **B.** Pak Bima meminta dan menerima sendiri
+- **C.** Pak Bima meminta, Bu Dian menerima
+- **D.** Bu Dian meminta dan Wira membawa buku pulang
 
-A. Ayah menyerahkan kepada Nenek, lalu Maya menulis alamat di kantor pos.
-B. Maya memberi cap, Nenek menulis alamat, Ayah menerima di kantor pos.
-C. Petugas menulis alamat, Ayah mengirim kepada Maya, Nenek memberi cap.
-D. Ayah menulis alamat, Maya menyerahkan kepada petugas, petugas memberi cap.
+**Kunci: C.** Pak Bima meminta Wira membawa buku. Di ruang seni, Wira menyerahkannya kepada Bu Dian.
 
-**Kunci: D.** Cerita menyebut tindakan nyata tiga pelaksana pada tahap berbeda. Permintaan Maya diikuti Ayah menulis, penyerahan oleh Maya, dan pemberian cap oleh petugas.
+## 56. Sedang — ID 64952
 
-## 47. Sedang
+Vina kembali melihat pot pada sore hari. Mengapa salah jika dikatakan Vina menyiram lagi ketika itu?
+[Putar rekaman](rekaman-revisi-20261204/7c7672d7af928e97c9412d1f06edc25b61b31860cfdb252d9e41e7d65db34d57.mp3)
 
-[Putar rekaman cerita](rekaman-final/4f3610fd863cf8c214a96b264553acd88ebac6cbf9b6c16a0b9fd9f4d0d8695b.mp3)
+**Naskah untuk kurator:** Pada pagi hari, Vina menanam biji kacang. Setelah itu Riko menyiram tanahnya. Sore hari, Vina kembali untuk melihat pot itu; tanahnya masih basah sehingga ia tidak menyiram lagi.
 
-**Naskah rekaman untuk pemeriksa:** “Aku akan mencuci apel ini,” ujar Ibu. Dina mengambil pisau plastik dan menunggu. Ibu mencuci apel itu, lalu Dina memotongnya bersama Ibu.
+- **A.** cerita menyebut Vina menanam biji pada pagi hari
+- **B.** Riko sudah menyiram sebelum Vina pulang
+- **C.** Vina datang ke pot untuk melihatnya
+- **D.** cerita menyebut ia melihat tanah masih basah dan tidak menyiram lagi
 
-Ucapan Ibu semula berupa rencana mencuci apel. Bagian mana menunjukkan rencana itu benar-benar dilaksanakan?
+**Kunci: D.** Kembali melihat pot bukan berarti kembali menyiram. Cerita secara langsung mengatakan Vina tidak menyiram lagi sore itu.
 
-A. Ibu mencuci apel sebelum Dina memotongnya bersama Ibu.
-B. Dina mengambil pisau plastik ketika Ibu berbicara.
-C. Dina menunggu setelah mendengar ucapan Ibu.
-D. Ada apel yang akan dipotong dalam kegiatan tersebut.
+## 57. Sedang — ID 64954
 
-**Kunci: A.** Ucapan akan saja belum menjadi pelaksanaan. Cerita kemudian menyebut Ibu benar-benar mencuci apel, sebelum pemotongan bersama Dina.
+Rina dan Danu bermain toko-tokoan. Apa yang dapat kita katakan tentang Danu dari cerita itu?
+[Putar rekaman](rekaman-revisi-20261204/07e654e21081a214212cbae88cfd55908d6bb02909fd4efacc0657783f588947.mp3)
 
-## 48. Sedang
+**Naskah untuk kurator:** Saat bermain toko-tokoan, Rina menjadi pembeli dan Danu menjadi penjual. Rina memilih roti mainan. Danu membungkusnya, lalu Rina memasukkannya ke keranjang.
 
-[Putar rekaman cerita](rekaman-final/a3f214fdf9bcb1abf2f7d2c1e4b8780f9039542797eb9897c4a5a414bcc451ff.mp3)
+- **A.** Danu pasti bekerja sebagai penjual setiap hari
+- **B.** Danu sebenarnya pembeli karena memegang roti
+- **C.** Danu menjadi penjual dalam permainan, bukan pasti penjual dalam kehidupan nyata
+- **D.** Danu menjadi pembeli dan Rina menjadi penjual
 
-**Naskah rekaman untuk pemeriksa:** Jaya menulis namanya pada kotak bekal. Arum menghias kotaknya sendiri dengan gambar bunga. Saat berkemas, Jaya sempat mengangkat kotak Arum, lalu mengembalikannya karena melihat gambar bunga itu.
+**Kunci: C.** Cerita hanya menerangkan peran Danu dalam bermain toko-tokoan. Pekerjaan sehari-harinya tidak disebutkan.
 
-Mengapa tindakan Jaya mengangkat kotak tidak cukup untuk menyebut kotak bunga miliknya?
+## 58. Sedang — ID 64956
 
-A. Kotak bunga tidak pernah dipegang Jaya.
-B. Arum menghias kotaknya sendiri dengan bunga, dan Jaya mengembalikan kotak itu setelah melihat tandanya.
-C. Jaya menulis nama pada kotak Arum sehingga semua kotak menjadi miliknya.
-D. Gambar bunga selalu menjadi nama pemilik tanpa perlu cerita.
+Tasya mencari penggaris kuning dan bertanya kepada Irfan. Siapa yang menunjukkan tempat, lalu siapa yang menemukan barangnya?
+[Putar rekaman](rekaman-revisi-20261204/023bfd9598c6eecb5a8097a814bc2ba9f2a01fc261aa8c4ca14b15c2c0cf4699.mp3)
 
-**Kunci: B.** Cerita menyatakan Arum menghias kotaknya sendiri, sedangkan Jaya hanya sempat mengangkat lalu mengembalikan. Perbuatan memegang tidak mengalahkan keterangan kepemilikan yang jelas.
+**Naskah untuk kurator:** Tasya bertanya kepada Irfan apakah ia telah melihat penggaris kuning. Irfan menunjuk kotak pensil Tasya. Di dalam kotak itu, Tasya menemukan penggaris yang dicarinya.
 
-## 49. Sedang
+- **A.** Tasya menunjukkan kotak pensil, Irfan menemukan penggaris
+- **B.** Irfan menunjukkan kotak pensil, Tasya menemukan penggaris
+- **C.** Irfan menemukan penggaris sebelum ditanya
+- **D.** Tasya menemukan penggaris sebelum Irfan menunjukkan tempat
 
-[Putar rekaman cerita](rekaman-final/302fe5fb2d0d87e036bc4e2a6243bf79133eebefa9e762663d3acb54a6f2306c.mp3)
+**Kunci: B.** Irfan menunjuk kotak pensil Tasya. Tasya lalu melihat ke dalamnya dan menemukan penggaris.
 
-**Naskah rekaman untuk pemeriksa:** Nita dan Luki mencari buku resep. “Aku menemukan buku bersampul hijau,” kata Luki. Nita membuka buku itu dan melihat gambar kue pada halaman pertama.
+## 59. Sedang — ID 64958
 
-Dua peran apa yang dibedakan dalam penemuan buku resep itu?
+Bibi membagi persiapan menjadi dua sebelum mulai membuat jus. Siapa mendapat tugas mencuci buah, dan siapa mengambil gelas?
+[Putar rekaman](rekaman-revisi-20261204/7f077694e66fd0ba009b3a4aa1cb0c460083ccbf1f1b7814b78adea3da9985cc.mp3)
 
-A. Luki membuat gambar kue, lalu Nita mengecat sampulnya hijau.
-B. Luki menemukan buku hijau, lalu Nita membukanya dan melihat gambar kue.
-C. Ibu Nita menemukan buku, lalu keduanya hanya mendengar cerita.
-D. Nita menemukan buku hijau, lalu Luki membukanya di toko.
+**Naskah untuk kurator:** Bibi akan membuat jus. Ia meminta Lani mencuci mangga dan Riko mengambil gelas. Sesudah gelas tersedia dan mangga bersih, Bibi mulai membuat jus.
 
-**Kunci: B.** Ucapan Luki menjelaskan penemu buku. Tindakan berikutnya oleh Nita ialah membuka dan melihat isinya, bukan menemukan atau membuat gambar buku tersebut.
+- **A.** Lani mencuci mangga, Riko mengambil gelas
+- **B.** Riko mencuci mangga, Lani mengambil gelas
+- **C.** Lani mencuci mangga dan mengambil gelas
+- **D.** Bibi mencuci mangga, Riko dan Lani mengambil gelas
 
-## 50. Sedang
+**Kunci: A.** Lani diminta mencuci mangga, Riko diminta mengambil gelas. Bibi mulai setelah kedua bagian siap.
 
-[Putar rekaman cerita](rekaman-final/d73b6cc0c404925e19b8609006c10c3a9589a41c233fc25d66282d6285f72cd1.mp3)
+## 60. Sedang — ID 64960
 
-**Naskah rekaman untuk pemeriksa:** Saat jalan-jalan, Riri dan Adi mendengar suara burung. Riri melihat ke atas pohon, sedangkan Adi mencari di semak. Seekor burung kecil ternyata hinggap di cabang yang ditunjuk Riri.
+Setelah lomba, Tono memberikan botol kepada Adi. Bagaimana perpindahan botol sampai akhir cerita?
+[Putar rekaman](rekaman-revisi-20261204/ab52ffec7d680d5ed581651e0f490fb935a6bcb8d59cc9653fdeca06cc14de17.mp3)
 
-Apa perbedaan arah pencarian Riri dan Adi sebelum burung ditemukan?
+**Naskah untuk kurator:** Setelah lomba lari, Tono memberikan botol berisi air kepada Adi yang kehausan. Adi menuangkan air ke gelasnya sendiri, lalu mengembalikan botol itu kepada Tono.
 
-A. Riri mencari di semak, sedangkan Adi melihat ke pohon.
-B. Keduanya hanya mencari di semak tanpa melihat pohon.
-C. Riri melihat ke pohon, sedangkan Adi mencari di semak.
-D. Riri melihat cabang di tanah dan Adi mencari dalam rumah.
+- **A.** dari Adi ke Tono, lalu dikembalikan kepada Adi
+- **B.** dari pelatih ke Adi, lalu diberikan kepada Tono
+- **C.** dari Tono ke Adi dan tetap dibawa Adi
+- **D.** dari Tono ke Adi, lalu dikembalikan kepada Tono
 
-**Kunci: C.** Mereka mendengar suara yang sama tetapi mencari ke arah berbeda. Burung berada pada cabang yang ditunjuk Riri; itu sesuai arah pencariannya ke pohon.
+**Kunci: D.** Adi memakai air dari botol yang diberikan Tono, kemudian mengembalikan botol itu kepada Tono. Cerita tidak menyebut kepemilikan tetap botol tersebut.
 
-## 51. Sedang
+## 61. Sulit — ID 64962
 
-[Putar rekaman cerita](rekaman-final/2f26346b94f6403e1767cc1a3d14eb7790de140315a23e5689ad69737ee3b29e.mp3)
+Lila kembali untuk mengambil kotak pensil. Mengapa Beni perlu menjelaskan letaknya sebelum Lila mencari?
+[Putar rekaman](rekaman-revisi-20261204/c8ff06df2b3b31feaa31f69c984b9f34a6271f080c66edfe5cce70d89109d9e9.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Edo menyiapkan adonan kue bersama Kak Sari. Saat tangan Edo berlumur tepung, Kak Sari membuka pintu untuk menerima paket. Ibu yang baru datang membantu Edo membilas tangannya.
+**Naskah untuk kurator:** Lila menitipkan kotak pensil kepada Beni, yang menaruhnya di meja. Lila kemudian pergi mengambil air. Nara memindahkan kotak ke rak agar meja dibersihkan. Beni melihat perpindahan itu, tetapi Lila tidak. Saat kembali, Lila berkata, “Aku akan mengambil kotakku di meja.” Beni segera menjelaskan tempat yang baru.
 
-Ringkasan mana mempertahankan peran Kak Sari dan Ibu?
+- **A.** Lila sendiri yang memindahkan kotak, Beni ingin mengingatkan tempat lama
+- **B.** Beni belum pernah melihat kotak, Lila harus memberitahunya
+- **C.** Nara mengganti pemilik kotak menjadi Beni
+- **D.** Beni melihat kotak dipindahkan, sedangkan Lila masih mengira kotaknya di meja
 
-A. Kak Sari membuka pintu menerima paket; Ibu membantu membilas tangan Edo.
-B. Edo menerima paket, sedangkan Ibu dan Kak Sari sama-sama meninggalkan dapur.
-C. Ibu membuka pintu menerima paket; Kak Sari membilas tangan Edo.
-D. Kak Sari membilas tangan Edo sebelum Ibu datang membawa paket.
+**Kunci: D.** Lila pergi sebelum kotak dipindahkan Nara. Beni melihat perpindahan dan dapat memberi tahu Lila bahwa tempatnya sudah berubah.
 
-**Kunci: A.** Dua orang membantu pada hal berbeda. Kak Sari berurusan dengan pintu/paket, sementara Ibu yang baru datang membantu Edo membilas tangan.
+## 62. Sulit — ID 64964
 
-## 52. Sedang
+Pada sore hari Seno menyerahkan sebuah payung. Apakah payung itu berasal dari tawaran Tia atau memang payung Rara?
+[Putar rekaman](rekaman-revisi-20261204/69b14b7b8a07bb39e4c0f0235a8d5da34cfd3efc2414c7de8a1f40b417d658cb.mp3)
 
-[Putar rekaman cerita](rekaman-final/c397a56499431ea84d52f51be4272e7f6928ddd7fd97f185b12fdbed5f2e1a02.mp3)
+**Naskah untuk kurator:** “Payungmu akan kukembalikan sore,” kata Seno kepada Rara. Siang itu Tia menawarkan payung cadangan kepada Rara. Rara menolak karena akan pulang sebelum hujan dan menunggu payungnya sendiri kembali. Sore hari Seno datang ke rumah Rara dan menyerahkan payung pinjaman itu kepadanya. Tia sudah pulang dengan payung cadangannya.
 
-**Naskah rekaman untuk pemeriksa:** “Aku akan mengembalikan guntingmu setelah pelajaran,” kata Beni kepada Lita. Pada waktu istirahat, Lita meminjam pensil Beni. Keduanya berjanji mengembalikan barang yang mereka pinjam.
+- **A.** payung cadangan Tia yang dipinjam Rara pada siang hari
+- **B.** payung milik Seno yang baru dibeli untuk Tia
+- **C.** dua payung yang dipinjam Rara sekaligus
+- **D.** payung Rara yang dipinjam Seno; tawaran Tia sebelumnya ditolak
 
-Jika janji keduanya dilaksanakan, rencana pengembalian yang sesuai ialah ....
+**Kunci: D.** Seno menyebut payung Rara ketika berjanji mengembalikan. Rara tidak menerima tawaran Tia, sehingga tidak terjadi peminjaman payung kedua.
 
-A. Lita menyimpan kedua benda karena ia peminjam terakhir yang disebut.
-B. Beni mengembalikan gunting kepada Lita dan Lita mengembalikan pensil kepada Beni.
-C. Beni mengembalikan kedua benda kepada guru karena sama-sama dipinjam.
-D. Lita mengembalikan gunting kepada Beni dan Beni mengembalikan pensil kepada Lita.
+## 63. Sulit — ID 64966
 
-**Kunci: B.** Kata guntingmu ditujukan Beni kepada Lita, sedangkan Lita meminjam pensil milik Beni. Masing-masing mengembalikan benda yang dipinjam kepada pemilik, bukan saling menukar kepemilikan.
+Adi mendengar kabar dari Sasa bahwa Luki masih membetulkan gambar. Mengapa Adi belum menjalankan tugas terakhir yang diberikan guru?
+[Putar rekaman](rekaman-revisi-20261204/b84a90b40b60b6899718d9596867da87530c14449bac18a1fded18cf6e1d8e19.mp3)
 
-## 53. Sedang
+**Naskah untuk kurator:** Adi menata buku, Sasa menggelar karpet, dan Luki memasang gambar di pojok baca. Guru lalu meminta penata buku mematikan lampu setelah semua keluar. Saat hendak pergi, Sasa melihat Luki masih membetulkan gambar. Ia memberi tahu Adi, yang kemudian menunggu di pintu sebelum menyentuh sakelar.
 
-[Putar rekaman cerita](rekaman-final/ce3562f8df6137867e2ec1e6802ea95a6ab9785977a2a16cd5146b31bacb56d7.mp3)
+- **A.** Adi penata karpet dan harus menunggu Sasa meninggalkan pojok baca
+- **B.** Adi pemasang gambar dan baru bisa selesai jika Luki menata buku
+- **C.** tugas akhir diserahkan kepada Sasa, sehingga Adi menunggu penata karpet
+- **D.** Adi penata buku dan tugas terakhirnya baru boleh dilakukan setelah semua keluar; Luki masih di dalam
 
-**Naskah rekaman untuk pemeriksa:** Di halaman rumah, seekor kelinci mencari wortelnya. Tupai melihatnya di dekat batu dan memberi tahu kelinci. Kelinci mengambil wortel itu sendiri lalu berterima kasih.
+**Kunci: D.** Guru memberi tugas terakhir kepada penata buku, yaitu Adi. Kabar Sasa menunjukkan bahwa syarat semua orang sudah keluar belum terpenuhi.
 
-Kelinci berterima kasih kepada Tupai terutama atas bantuan apa yang diceritakan?
+## 64. Sulit — ID 64968
 
-A. Memberi tahu lokasi wortel sehingga Kelinci dapat mengambilnya sendiri.
-B. Memindahkan seluruh batu supaya halaman menjadi lapang.
-C. Membawa wortel ke sarang Kelinci ketika Kelinci pergi.
-D. Menanam wortel baru di dekat batu.
+Dito sudah menunggu Tami pulang. Mengapa ia belum langsung memakai sepeda saat Tami tiba?
+[Putar rekaman](rekaman-revisi-20261204/db0850023287a9e7eeb2ad4ce8259a65375025c1fb11ce31c6e07a01edb6f176.mp3)
 
-**Kunci: A.** Tupai melihat dan memberi tahu letaknya. Kelinci mengambil sendiri, sehingga bantuan yang didukung cerita ialah informasi tempat, bukan mengantar, menanam, atau memindahkan batu.
+**Naskah untuk kurator:** Tami berkata kepada Dito, “Pakai sepedaku setelah aku pulang dari pasar, ya.” Dito menunggu. Ketika Tami pulang, rantai sepeda ternyata lepas. Dito membantu Tami mendorongnya kepada Ayah. Ayah memperbaiki rantai. Tami menyerahkan sepeda itu, lalu Dito memakainya mengelilingi halaman.
 
-## 54. Sedang
+- **A.** Tami membatalkan izin bersepeda setelah pulang
+- **B.** Dito sudah memakai sepeda sebelum Tami tiba
+- **C.** Ayah belum mengizinkan Tami pergi ke pasar
+- **D.** rantainya lepas sehingga Ayah perlu memperbaikinya dahulu
 
-[Putar rekaman cerita](rekaman-final/12957ae855e1c73e5400585d0be515812b2f596f982b6e9bc0718a233d7a51ba.mp3)
+**Kunci: D.** Setelah Tami pulang, muncul kendala rantai. Dito dan Tami membawa sepeda kepada Ayah, dan Dito memakainya setelah perbaikan selesai.
 
-**Naskah rekaman untuk pemeriksa:** Tami menaruh sepatunya di teras sebelum masuk. Rena menaruh sandalnya di samping sepatu Tami. Setelah bermain, Tami hampir memakai sandal itu, tetapi Rena mengingatkannya.
+## 65. Sulit — ID 64970
 
-Keterangan mana paling langsung membuktikan sandal yang hampir dipakai Tami milik Rena?
+Kartu dari Mila disimpan Riko di dalam sebuah buku. Malam hari, Pak Danu mengambil kartu itu. Siapa penerima kartu dan siapa pemilik buku?
+[Putar rekaman](rekaman-revisi-20261204/4ea534aa666a332f83bbeef8a3b8b71993e2094129978ed0b728098ac873c363.mp3)
 
-A. Rena sebelumnya meletakkan sandalnya sendiri di samping sepatu Tami.
-B. Tami menaruh sepatu sebelum masuk.
-C. Teras menjadi tempat mereka menaruh alas kaki.
-D. Kedua anak selesai bermain sebelum memakai alas kaki.
+**Naskah untuk kurator:** Mila menunjukkan kartu kepada Riko. “Ini untuk ayahmu, tetapi jangan dibaca dulu,” bisiknya. Riko memasukkannya ke buku miliknya. Malam hari ia menyerahkan buku itu kepada ayahnya, Pak Danu, sambil menunjukkan halaman tempat kartu disimpan. Pak Danu mengambil dan membaca kartu, lalu mengembalikan buku kepada Riko.
 
-**Kunci: A.** Keterangan sandalnya sendiri menghubungkan benda dengan Rena. Tempat yang sama dan orang yang hampir memakai tidak mengubah siapa pemilik yang disebut cerita.
+- **A.** Pak Danu menerima kartu, buku tetap milik Riko
+- **B.** Pak Danu menerima kartu dan buku sebagai miliknya
+- **C.** Riko menerima kartu, buku milik Pak Danu
+- **D.** Mila menerima kartu, buku milik Riko
 
-## 55. Sedang
+**Kunci: A.** Mila mengatakan kartu itu untuk ayah Riko, yaitu Pak Danu. Buku yang dipakai menyimpan kartu tetap milik Riko dan dikembalikan kepadanya.
 
-[Putar rekaman cerita](rekaman-final/57839649c48c84732c5cf4ef9dddd4a2731310afa1f8a304ef92bd59dae03bde.mp3)
+## 66. Sulit — ID 64972
 
-**Naskah rekaman untuk pemeriksa:** “Bisakah kamu membawa buku ini ke ruang seni?” tanya Pak Bima kepada Wira. Wira mengangguk dan membawanya. Di ruang seni, ia menyerahkan buku itu kepada Bu Dian.
+Tupai, Kelinci, dan Kura-kura dua kali bertukar buah. Pada akhir cerita, buah apa yang dipegang Tupai dan Kelinci?
+[Putar rekaman](rekaman-revisi-20261204/2d609b0443c64c0cc1052b48f81ab46dc803f21cfe571b45f17526f3b9537fdd.mp3)
 
-Peran Pak Bima dan Bu Dian dalam pengiriman buku ialah ....
+**Naskah untuk kurator:** Tupai membawa apel, Kelinci membawa pir, dan Kura-kura membawa jambu. Kelinci menukar pirnya dengan jambu Kura-kura. Sesudah itu Kura-kura menukar buah yang baru diterimanya dengan apel Tupai. Kelinci menunggu di bawah pohon sambil menjaga buah hasil pertukaran pertamanya.
 
-A. Keduanya sama-sama menerima buku dari Wira di perpustakaan.
-B. Pak Bima membawa buku sendiri; Bu Dian hanya melihat dari halaman.
-C. Pak Bima memberi tugas kepada Wira; Bu Dian menerima buku di ruang seni.
-D. Bu Dian memberi tugas kepada Wira; Pak Bima menerima di ruang seni.
+- **A.** Tupai memegang pir, Kelinci memegang jambu
+- **B.** Tupai memegang jambu, Kelinci memegang apel
+- **C.** Tupai memegang apel, Kelinci memegang pir
+- **D.** Tupai memegang pir, Kelinci memegang apel
 
-**Kunci: C.** Ucapan meminta berasal dari Pak Bima, sedangkan penyerahan Wira di ruang seni ditujukan kepada Bu Dian. Pengarah dan penerima merupakan dua peran berbeda.
+**Kunci: A.** Kelinci menukar pir dengan jambu Kura-kura. Kura-kura lalu menukar pir itu dengan apel Tupai. Tupai mendapat pir, sedangkan jambu tetap dibawa Kelinci.
 
-## 56. Sedang
+## 67. Sulit — ID 64974
 
-[Putar rekaman cerita](rekaman-final/7c7672d7af928e97c9412d1f06edc25b61b31860cfdb252d9e41e7d65db34d57.mp3)
+Sari meminta bantuan Pak Hasan melalui Wawan. Mengapa catatan Pak Hasan perlu dikoreksi sebelum ia bekerja?
+[Putar rekaman](rekaman-revisi-20261204/69ff1bcceeba7af0950a3f177bd8129ad73cd19864ca446a15e16c6426012e26.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Pada pagi hari, Vina menanam biji kacang. Setelah itu Riko menyiram tanahnya. Sore hari, Vina kembali untuk melihat pot itu; tanahnya masih basah sehingga ia tidak menyiram lagi.
+**Naskah untuk kurator:** Sari meminta Wawan memanggil petugas karena keran menetes. Wawan menemui Pak Hasan dan berkata keran sudah berhenti mengalir sama sekali. Pak Hasan membawa catatan untuk memeriksa aliran yang tersumbat. Ketika tiba, Sari menunjukkan tetesan air dan mengulangi keluhannya. Pak Hasan mengoreksi catatan sebelum bekerja.
 
-Kalimat “Vina menyiram lagi pada sore hari” bertentangan dengan bagian cerita yang mana?
+- **A.** Sari meminta pekerjaan berbeda sesudah Pak Hasan selesai
+- **B.** Sari mengeluhkan keran yang menetes, tetapi Wawan menyampaikan bahwa air tidak mengalir
+- **C.** Wawan melaporkan tetesan, sedangkan Sari mengatakan tidak ada aliran
+- **D.** Pak Hasan belum pernah mendengar pesan dari Wawan
 
-A. Ia menanam biji kacang pada pagi hari.
-B. Riko menyiram tanah sesudah penanaman pagi.
-C. Vina kembali melihat pot pada sore hari.
-D. Ia melihat tanah masih basah dan tidak menyiram lagi.
+**Kunci: B.** Wawan mengubah isi keluhan ketika menyampaikan pesan. Sari memperlihatkan bahwa sebenarnya air menetes dan mengulangi informasi awal.
 
-**Kunci: D.** Datang kembali tidak otomatis melakukan tindakan yang sama. Cerita secara jelas menghubungkan tanah masih basah dengan Vina tidak menyiram lagi sore itu.
+## 68. Sulit — ID 64976
 
-## 57. Sedang
+Buku hijau milik Bima kembali berada di tangan Andin. Apakah hal itu berarti buku yang tertukar tadi belum dibetulkan?
+[Putar rekaman](rekaman-revisi-20261204/52e85054b7353a0a31c7ae0821f56374a4ae14a1550e816829f3b27fdc21b640.mp3)
 
-[Putar rekaman cerita](rekaman-final/07e654e21081a214212cbae88cfd55908d6bb02909fd4efacc0657783f588947.mp3)
+**Naskah untuk kurator:** Buku gambar Bima bersampul hijau, milik Andin bersampul cokelat. Saat berkemas mereka tertukar. Andin melihat nama Bima di buku hijau lalu mengembalikannya. Bima menyerahkan buku cokelat kepada Andin. Setelah itu Andin meminjam buku hijau sebentar untuk mencontoh bentuk daun, dengan izin Bima.
 
-**Naskah rekaman untuk pemeriksa:** Saat bermain toko-tokoan, Rina menjadi pembeli dan Danu menjadi penjual. Rina memilih roti mainan. Danu membungkusnya, lalu Rina memasukkannya ke keranjang.
+- **A.** ya, Andin tidak pernah mengembalikan buku hijau kepada Bima
+- **B.** ya, Andin mengembalikan buku cokelat dan tetap menyimpan hijau sebagai miliknya
+- **C.** tidak, Andin sudah mengembalikannya lalu meminjamnya lagi dengan izin Bima
+- **D.** tidak, Bima memberikan kedua buku kepada Andin
 
-Kalimat mana menjaga batas antara peran permainan dan pekerjaan yang sebenarnya?
+**Kunci: C.** Barang yang tertukar sudah dikembalikan kepada masing-masing pemilik. Andin kemudian meminjam buku hijau dari Bima untuk melihat bentuk daun.
 
-A. Danu pasti bekerja sebagai penjual roti setiap hari karena membungkus roti mainan.
-B. Rina menjadi penjual karena ia memilih barang yang akan dibeli.
-C. Danu menjadi penjual dalam permainan toko-tokoan; cerita tidak menyebut itu pekerjaannya sehari-hari.
-D. Danu menjadi pembeli karena ia memegang roti sebelum diberikan.
+## 69. Sulit — ID 64978
 
-**Kunci: C.** Pembuka cerita menentukan konteks bermain peran. Tindakan membungkus sesuai penjual pada permainan, tetapi belum bukti pekerjaan nyata sehari-hari atau perubahan peran Rina.
+Rini berkata bahwa ia sudah bisa membaca di barisan belakang. Apakah Rini yang melakukan semua pekerjaan hingga kelas menjadi lebih terang?
+[Putar rekaman](rekaman-revisi-20261204/db2655c8f70932c6fb8045623cf46cc762825738e7953ba4dbb5ade178acd6c9.mp3)
 
-## 58. Sedang
+**Naskah untuk kurator:** Dara membuka tirai ketika kelas belum terang. Cahaya masuk, tetapi barisan belakang masih gelap. Guru meminta Fajar yang duduk dekat sakelar menyalakan lampu. Fajar melakukannya, lalu Rini berkata kini ia dapat membaca dari kursi belakang. Seorang pencatat hanya menulis Rini yang menerangi kelas.
 
-[Putar rekaman cerita](rekaman-final/023bfd9598c6eecb5a8097a814bc2ba9f2a01fc261aa8c4ca14b15c2c0cf4699.mp3)
+- **A.** tidak, Dara membuka tirai, Fajar menyalakan lampu, Rini melaporkan hasilnya
+- **B.** ya, Rini membuka tirai lalu menyalakan lampu
+- **C.** tidak, Fajar membuka tirai dan Dara melaporkan hasilnya
+- **D.** ya, Dara dan Fajar hanya melihat dari belakang
 
-**Naskah rekaman untuk pemeriksa:** Tasya bertanya kepada Irfan apakah ia telah melihat penggaris kuning. Irfan menunjuk kotak pensil Tasya. Di dalam kotak itu, Tasya menemukan penggaris yang dicarinya.
+**Kunci: A.** Dara membantu dengan membuka tirai. Fajar menyalakan lampu atas permintaan guru. Rini menyampaikan bahwa hasilnya membantu ia membaca dari tempat duduknya.
 
-Apa perbedaan tindakan Irfan dan Tasya saat penggaris dicari?
+## 70. Sulit — ID 64980
 
-A. Irfan mengambil penggaris dari laci meja makan dan menyerahkannya.
-B. Irfan menunjukkan kotak pensil, kemudian Tasya menemukan penggaris di dalamnya.
-C. Tasya menunjukkan tas guru, kemudian Irfan menemukan penggaris.
-D. Tasya menemukan penggaris sebelum Irfan menunjukkan kotak.
+Sela berjanji mengembalikan gunting Nisa. Ketika cerita berakhir, Rudi masih dalam perjalanan membawa barang itu. Apa yang sudah terjadi dan apa yang belum diketahui?
+[Putar rekaman](rekaman-revisi-20261204/7c5b21b2c3a24ec538e8235e7a13d026c8e7860e0f01495f20e7f619247c54ca.mp3)
 
-**Kunci: B.** Irfan memberi petunjuk tempat melalui gerakan menunjuk. Tasya sendiri menemukan benda di dalam tempat yang ditunjuk, sesuai urutan cerita.
+**Naskah untuk kurator:** “Guntingku masih dipakai kakakmu,” kata Nisa kepada Rudi. Kakak Rudi bernama Sela. Rudi menyampaikan pesan kepada Sela, lalu Sela menjawab, “Sore ini aku akan mengembalikannya.” Sebelum sore Sela menitipkan gunting kepada Rudi agar diserahkan kepada Nisa. Rudi baru berangkat menuju rumah Nisa sambil membawa gunting dalam tempatnya.
 
-## 59. Sedang
+- **A.** Sela baru berjanji dan belum menitipkan apa pun
+- **B.** Rudi sudah menyerahkannya langsung kepada Nisa
+- **C.** Nisa sudah menerima kembali karena Sela pernah berjanji
+- **D.** Sela telah menitipkannya kepada Rudi, tetapi Nisa belum diceritakan menerima kembali
 
-[Putar rekaman cerita](rekaman-final/7f077694e66fd0ba009b3a4aa1cb0c460083ccbf1f1b7814b78adea3da9985cc.mp3)
+**Kunci: D.** Cerita berhenti pada saat Rudi berangkat membawa titipan. Sela sudah melakukan langkah penyerahan kepada Rudi, tetapi penerimaan oleh Nisa belum diceritakan.
 
-**Naskah rekaman untuk pemeriksa:** Bibi akan membuat jus. Ia meminta Lani mencuci mangga dan Riko mengambil gelas. Sesudah gelas tersedia dan mangga bersih, Bibi mulai membuat jus.
+## 71. Sulit — ID 64982
 
-Dalam persiapan yang diminta Bibi, mengapa tersedianya gelas saja belum cukup untuk mulai membuat jus?
+Farah menerima layang-layang merah, tetapi masih membawa layang-layang biru yang talinya putus. Usaha apa yang ingin ia lakukan terhadap keduanya?
+[Putar rekaman](rekaman-revisi-20261204/4873462feedaf438a3c096da0c4633f5a6eaf2fbfb62d336dfb28430db220b60.mp3)
 
-A. Mangga juga harus sudah dicuci, dan tugas mencucinya diberikan kepada Lani.
-B. Bibi harus membeli jeruk sebab mangga tidak pernah disebut.
-C. Lani harus mengambil gelas kedua karena gelas pertama milik Riko.
-D. Riko harus menanam mangga lebih dahulu meskipun tugasnya mengambil gelas.
+**Naskah untuk kurator:** Layang-layang biru Farah putus talinya. Di toko, Ayah membelikan yang merah. Farah tersenyum menerimanya, tetapi tetap membawa layang-layang biru pulang. Ia mengumpulkan benang yang tercecer dan meminta Ayah mengajarinya menyambung tali esok hari. Yang merah disimpan baik-baik di kamar.
 
-**Kunci: A.** Bibi membagi dua persiapan dan mulai sesudah keduanya terpenuhi. Gelas berasal dari tugas Riko, sedangkan kebersihan mangga adalah persiapan lain yang diminta kepada Lani.
+- **A.** mengembalikan yang merah karena tidak menyukainya
+- **B.** menyimpan yang merah dan belajar memperbaiki tali yang biru
+- **C.** langsung memperbaiki yang biru hingga selesai hari itu
+- **D.** membuang yang biru karena sudah memperoleh pengganti
 
-## 60. Sedang
+**Kunci: B.** Farah tersenyum menerima yang merah dan menyimpannya. Ia juga membawa pulang yang biru serta meminta Ayah mengajari memperbaikinya esok hari.
 
-[Putar rekaman cerita](rekaman-final/ab52ffec7d680d5ed581651e0f490fb935a6bcb8d59cc9653fdeca06cc14de17.mp3)
+## 72. Sulit — ID 64984
 
-**Naskah rekaman untuk pemeriksa:** Setelah lomba lari, Tono memberikan botol berisi air kepada Adi yang kehausan. Adi menuangkan air ke gelasnya sendiri, lalu mengembalikan botol itu kepada Tono.
+Daftar Roni mencatat Siska sebagai peminjam kertas. Mengapa Deni juga mempunyai peran dalam pengembalian?
+[Putar rekaman](rekaman-revisi-20261204/62fa29d4f33cb011f06b5a7c1ce395edca22859a659ece13973f6e5cdbe21450.mp3)
 
-Alur peminjaman botol yang sesuai cerita ialah ....
+**Naskah untuk kurator:** Kertas Deni habis ketika ia membuat cap daun bersama Siska. Siska meminta beberapa lembar kepada Roni dan berjanji mengembalikan sisanya. Roni mencatat Siska sebagai peminjam pada daftar. Seusai kegiatan, Deni membawa sisa kertas dan menyerahkannya kepada Roni, sedangkan Siska membawa daun ke halaman.
 
-A. Adi meminjam dari petugas lalu mengembalikan kepada pelatih.
-B. Adi memberikan kepada Tono untuk dipakai, kemudian Tono mengembalikan kepada Adi.
-C. Tono memberikan kepada pelatih, lalu Adi menerimanya dari petugas.
-D. Tono memberikan kepada Adi untuk dipakai, kemudian Adi mengembalikan kepada Tono.
+- **A.** Deni mencatat nama Siska padahal tidak ada kertas yang dipinjam
+- **B.** Deni menyerahkan sisa kertas kepada Roni setelah Siska mengurus peminjaman
+- **C.** Deni meminta kertas dari Roni dan menyimpannya tanpa kembali
+- **D.** Deni membuat daftar sedangkan Siska menyerahkan sisa kertas
 
-**Kunci: D.** Arah awal dan pengembalian berlawanan karena peminjam mengembalikan benda kepada pemberi/pemilik. Tono memberi kepada Adi; setelah dipakai, Adi mengembalikan kepada Tono.
+**Kunci: B.** Siska meminta beberapa lembar kepada Roni. Sesudah kegiatan, Deni membawa sisa lembar dan menyerahkannya kepada Roni; kedua tokoh membantu pada tahap berbeda.
 
-## 61. Sulit
+## 73. Sulit — ID 64986
 
-[Putar rekaman cerita](rekaman-final/c8ff06df2b3b31feaa31f69c984b9f34a6271f080c66edfe5cce70d89109d9e9.mp3)
+Dafa mengira Rina tidak ingin dibantu ketika ia ditahan di depan pintu. Tindakan berikutnya menunjukkan alasan yang berbeda. Apa alasannya?
+[Putar rekaman](rekaman-revisi-20261204/1827364baa83f86ffa403a5076dabb61166925018ee3296930a226d9c61e2433.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Lila menitipkan kotak pensil kepada Beni, yang menaruhnya di meja. Lila kemudian pergi mengambil air. Nara memindahkan kotak ke rak agar meja dibersihkan. Beni melihat perpindahan itu, tetapi Lila tidak. Saat kembali, Lila berkata, “Aku akan mengambil kotakku di meja.” Beni segera menjelaskan tempat yang baru.
+**Naskah untuk kurator:** Ibu baru membersihkan dapur dan meminta sapu yang bersih. Dafa membawa sapu teras yang masih tersangkut daun kering. Rina menahannya di depan pintu, lalu melepaskan daun dari sapu di halaman. Sesudah itu ia mempersilakan Dafa masuk. Dafa sempat mengira Rina tidak mau ia membantu.
 
-Mengapa Beni perlu memberi penjelasan sebelum Lila mencari kotaknya?
+- **A.** Rina ingin sapu dibersihkan dari daun sebelum masuk, lalu tetap mempersilakan Dafa membantu
+- **B.** Rina ingin Dafa pulang tanpa melakukan pekerjaan
+- **C.** Rina menolak sapu teras dan meminta Dafa membeli sapu baru
+- **D.** Rina ingin menyapu sendiri sehingga Dafa harus pergi
 
-A. Nara mengubah pemilik kotak menjadi Beni ketika membersihkan meja.
-B. Beni tidak pernah melihat kotak sehingga perlu meminta Lila menunjukkan rak.
-C. Lila sudah memindahkan kotaknya ke rak sendiri, lalu Beni lupa tempatnya.
-D. Lila masih memakai informasi sebelum perpindahan, sedangkan Beni mengetahui kotak kini di rak.
+**Kunci: A.** Ibu meminta sapu yang bersih. Rina melepas daun yang menempel, kemudian mempersilakan Dafa masuk. Ia mempersiapkan alat, bukan menolak bantuan.
 
-**Kunci: D.** Ucapan Lila menunjukkan ia masih mencari di meja, tempat yang diketahuinya sebelum pergi. Beni melihat kotak dipindahkan Nara, sehingga penjelasannya menyambungkan informasi lama Lila dengan keadaan terbaru.
+## 74. Sulit — ID 64988
 
-## 62. Sulit
+Wina menyerahkan boneka kelinci, kemudian Rosa meminjamnya. Ketika Rosa berkata akan mengembalikan boneka, kepada siapa janji itu ditujukan?
+[Putar rekaman](rekaman-revisi-20261204/968f3dbc5b857907109d1a4a78844a11c3147fc9d702614939348ba310a88019.mp3)
 
-[Putar rekaman cerita](rekaman-final/69b14b7b8a07bb39e4c0f0235a8d5da34cfd3efc2414c7de8a1f40b417d658cb.mp3)
+**Naskah untuk kurator:** Wina menyerahkan boneka kelinci kepada Nala. “Ini punyamu, yang beruang punyaku,” katanya. Nala lalu meminjamkan kelinci kepada Rosa. “Nanti kukembalikan kepadamu,” kata Rosa kepada Nala. Wina menunggu sambil memegang beruang, sedangkan Rosa masih bermain dengan kelinci.
 
-**Naskah rekaman untuk pemeriksa:** “Payungmu akan kukembalikan sore,” kata Seno kepada Rara. Siang itu Tia menawarkan payung cadangan kepada Rara. Rara menolak karena akan pulang sebelum hujan dan menunggu payungnya sendiri kembali. Sore hari Seno datang ke rumah Rara dan menyerahkan payung pinjaman itu kepadanya. Tia sudah pulang dengan payung cadangannya.
+- **A.** Wina, karena ia memegang kelinci pada awal cerita
+- **B.** Rosa sendiri, karena sedang meminjam kelinci
+- **C.** Nala, karena kelinci miliknya dan Rosa berbicara kepadanya
+- **D.** Wina, karena ia memiliki kedua boneka
 
-Catatan mana tidak mencampur tawaran Tia dengan peminjaman yang benar-benar terjadi?
+**Kunci: C.** Wina menyebut kelinci sebagai milik Nala. Nala meminjamkannya kepada Rosa, yang berjanji mengembalikannya kepada Nala.
 
-A. Seno mengembalikan payung Tia karena Tia pernah menawarkan payung kepada Rara.
-B. Tia menerima payung Rara dari Seno ketika masih menunggu sore itu.
-C. Rara meminjam dua payung sekaligus, lalu Seno mengembalikan keduanya.
-D. Seno mengembalikan payung Rara; tawaran payung Tia tidak diterima Rara.
+## 75. Sulit — ID 64990
 
-**Kunci: D.** Kata payungmu diucapkan Seno kepada Rara dan menunjukkan payung pinjaman milik Rara. Tawaran Tia ditolak, jadi tidak menjadi peminjaman kedua atau mengubah asal payung yang dibawa Seno.
+Bela sempat memegang kain lap Seno. Mengapa tidak tepat jika seluruh pekerjaan menghapus papan dicatat sebagai tugas Bela?
+[Putar rekaman](rekaman-revisi-20261204/56a39d933dca7a93f6ac3a45634d924b4ef4695c4860e259146ae4b50a6703a7.mp3)
 
-## 63. Sulit
+**Naskah untuk kurator:** Pak Arif meminta pembawa kain lap menghapus papan. Dini membawa penghapus, Seno kain lap, dan Bela kapur. Seno mulai menghapus, tetapi kainnya jatuh ke lantai. Bela mengambil kain dan menyerahkannya kembali. Seno melanjutkan sampai papan bersih, sementara Dini membuka buku.
 
-[Putar rekaman cerita](rekaman-final/b84a90b40b60b6899718d9596867da87530c14449bac18a1fded18cf6e1d8e19.mp3)
+- **A.** Bela menghapus papan, lalu Seno membawa kain untuk disimpan
+- **B.** Dini menghapus papan karena ia membawa penghapus
+- **C.** Seno mengambil kain dari Bela tetapi belum pernah mulai menghapus
+- **D.** Seno menghapus papan; Bela hanya membantu mengambil kain yang jatuh
 
-**Naskah rekaman untuk pemeriksa:** Adi menata buku, Sasa menggelar karpet, dan Luki memasang gambar di pojok baca. Guru lalu meminta penata buku mematikan lampu setelah semua keluar. Saat hendak pergi, Sasa melihat Luki masih membetulkan gambar. Ia memberi tahu Adi, yang kemudian menunggu di pintu sebelum menyentuh sakelar.
+**Kunci: D.** Guru meminta pembawa kain lap menghapus papan. Seno mulai dan melanjutkannya hingga bersih. Bela membantu mengambil dan menyerahkan kembali kain yang jatuh.
 
-Mengapa Adi menunggu setelah mendengar Sasa?
+## 76. Sulit — ID 64992
 
-A. Ia menunggu Sasa mematikan lampu karena tugas penata buku sudah dipindahkan kepada Sasa.
-B. Ia harus memasang gambar menggantikan Luki sebelum karpet dapat digelar.
-C. Ia belum pernah mendengar permintaan guru dan sedang mencari buku di halaman.
-D. Ia bertugas mematikan lampu, tetapi syarat semua sudah keluar belum terpenuhi karena Luki masih di dalam.
+Topi Cici telah dipindah Lusi. Siapa sudah diberi tahu tempat yang baru, tetapi belum sempat menyampaikan kabar kepada Cici?
+[Putar rekaman](rekaman-revisi-20261204/342d66cf6f3276024f24922eca402b93281467fe3a30af16e5ed6a07be8a5587.mp3)
 
-**Kunci: D.** Adi ialah penata buku sehingga menerima tugas lampu. Tugas itu baru dilakukan setelah semua keluar; kabar Sasa tentang Luki menjelaskan alasan Adi belum melakukan tugas penutupan.
+**Naskah untuk kurator:** Cici meninggalkan topi di bangku. Rino melihatnya, lalu memberi tahu Lusi. Lusi membawa topi ke meja guru dan memberi tahu Rino tempat yang baru. Saat Cici kembali, Rino baru hendak menjelaskan, tetapi Cici langsung berlari ke bangku karena masih mengira topinya ada di sana.
 
-## 64. Sulit
+- **A.** Lusi
+- **B.** Cici
+- **C.** Rino
+- **D.** guru
 
-[Putar rekaman cerita](rekaman-final/db0850023287a9e7eeb2ad4ce8259a65375025c1fb11ce31c6e07a01edb6f176.mp3)
+**Kunci: C.** Lusi memindahkan topi lalu memberi tahu Rino. Cici keburu menuju tempat lama sebelum Rino menjelaskan perubahan tempat.
 
-**Naskah rekaman untuk pemeriksa:** Tami berkata kepada Dito, “Pakai sepedaku setelah aku pulang dari pasar, ya.” Dito menunggu. Ketika Tami pulang, rantai sepeda ternyata lepas. Dito membantu Tami mendorongnya kepada Ayah. Ayah memperbaiki rantai. Tami menyerahkan sepeda itu, lalu Dito memakainya mengelilingi halaman.
+## 77. Sulit — ID 64994
 
-Ringkasan mana menunjukkan bahwa kepulangan Tami bukan satu-satunya kejadian sebelum Dito bersepeda?
+Dira sempat keluar ruang latihan. Mengapa Ibu masih mengajak Kinan menunggu sebelum berangkat?
+[Putar rekaman](rekaman-revisi-20261204/3e1ab5c68d6e8a3bcd98323584cd9dff09c05749abd53bb0fcda8071aea2560f.mp3)
 
-A. Ayah meminjam sepeda Dito dan membawanya ke pasar sebelum memperbaiki.
-B. Tami pulang lalu Dito memakai sepeda tanpa ada perbaikan di antaranya.
-C. Dito langsung bersepeda sebelum Tami pulang karena ia sudah menunggu.
-D. Tami pulang, sepeda diperbaiki Ayah setelah didorong bersama, lalu Dito memakainya.
+**Naskah untuk kurator:** Ibu akan mengajak Kinan ke perpustakaan setelah Dira selesai menari. Kinan menunggu sambil membaca. Dira keluar ruang latihan untuk mengambil minum, lalu masuk lagi berlatih. Kinan mulai membereskan buku, tetapi Ibu menggeleng dan menunjuk Dira yang kembali menari.
 
-**Kunci: D.** Kepulangan memenuhi batas waktu yang disebut Tami, tetapi cerita menambahkan kendala rantai dan perbaikan Ayah. Urutan itu perlu dipertahankan agar menunggu tidak disamakan dengan sepeda langsung dipakai.
+- **A.** Dira telah berangkat sendiri ke perpustakaan
+- **B.** Dira hanya mengambil minum dan kembali berlatih, padahal syaratnya latihan selesai
+- **C.** Ibu menunggu Kinan menuntaskan semua bacaan
+- **D.** Ibu telah memindahkan tujuan kunjungan ke hari lain
 
-## 65. Sulit
+**Kunci: B.** Ibu merencanakan pergi setelah Dira selesai menari. Keluarnya Dira hanya jeda untuk mengambil minum; ia masih melanjutkan latihan.
 
-[Putar rekaman cerita](rekaman-final/4ea534aa666a332f83bbeef8a3b8b71993e2094129978ed0b728098ac873c363.mp3)
+## 78. Sulit — ID 64996
 
-**Naskah rekaman untuk pemeriksa:** Mila menunjukkan kartu kepada Riko. “Ini untuk ayahmu, tetapi jangan dibaca dulu,” bisiknya. Riko memasukkannya ke buku miliknya. Malam hari ia menyerahkan buku itu kepada ayahnya, Pak Danu, sambil menunjukkan halaman tempat kartu disimpan. Pak Danu mengambil dan membaca kartu, lalu mengembalikan buku kepada Riko.
+Bimo mengira jeruk belum dicuci ketika ia kembali. Apa yang dilakukan Sinta saat Bimo pergi, dan apa yang dilakukan Bimo setelah kembali?
+[Putar rekaman](rekaman-revisi-20261204/d58f873d06b1448ac13264fa74e19a984353d4fa1934190928af1ed7f9ed8e54.mp3)
 
-Siapa menerima kartu dan siapa tetap memiliki buku yang dipakai menyimpannya?
+**Naskah untuk kurator:** Bimo membawa mangga, Sinta membawa jeruk untuk membuat jus. Bimo meminta Sinta menunggu sementara ia mengambil wadah. Sinta kemudian mencuci jeruk. Ketika Bimo kembali, ia mencuci mangga dan menyangka jeruk belum dicuci. Sinta menunjukkan wadah tirisan yang berisi jeruk basah sambil menjelaskan tindakannya tadi.
 
-A. Pak Danu menerima kartu; buku tetap milik Riko.
-B. Pak Danu menerima kartu dan menjadi pemilik kedua benda karena memegangnya terakhir.
-C. Mila menerima kartu; buku tetap milik Pak Danu.
-D. Riko menerima kartu; buku menjadi milik Pak Danu karena sempat dibaca.
+- **A.** Bimo telah mencuci jeruk sebelum mengambil wadah
+- **B.** Sinta mencuci mangga dan jeruk sekaligus
+- **C.** Sinta menunggu tanpa mengerjakan apa pun
+- **D.** Sinta mencuci jeruk, lalu Bimo mencuci mangga sesudah kembali
 
-**Kunci: A.** Kata ayahmu ditujukan Mila kepada Riko, sehingga penerima kartu ialah Pak Danu. Buku sejak awal milik Riko dan dikembalikan kepadanya; tempat penyimpanan dan penerima kartu tidak mengubah pemilik buku.
+**Kunci: D.** Sinta mencuci jeruk ketika Bimo tidak berada di tempat itu. Setelah kembali, Bimo mencuci mangga. Sinta menjelaskan pekerjaannya dan menunjukkan wadah berisi jeruk basah.
 
-## 66. Sulit
+## 79. Sulit — ID 64998
 
-[Putar rekaman cerita](rekaman-final/2d609b0443c64c0cc1052b48f81ab46dc803f21cfe571b45f17526f3b9537fdd.mp3)
+Jihan bercerita kepada Ibu pada Selasa sore. Manakah kalimat Jihan yang cocok dengan janji dan kunjungannya?
+[Putar rekaman](rekaman-revisi-20261204/c661751276e385599fdd3467cc4a7e0f3534ab3c6e9522f1ef318db0d2760de9.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Tupai membawa apel, Kelinci membawa pir, dan Kura-kura membawa jambu. Kelinci menukar pirnya dengan jambu Kura-kura. Sesudah itu Kura-kura menukar buah yang baru diterimanya dengan apel Tupai. Kelinci menunggu di bawah pohon sambil menjaga buah hasil pertukaran pertamanya.
+**Naskah untuk kurator:** “Besok aku menunggumu di rumah Riko,” kata Nala kepada Jihan pada Senin. Selasa pagi Nala datang lebih dahulu. Riko pergi sebentar membeli roti, lalu kembali sebelum Jihan tiba. Saat Jihan mengetuk pintu, Riko membukakan pintu dan menyambutnya. Nala melambai dari ruang tamu.
 
-Pada akhir cerita, buah apa yang dibawa Tupai dan Kelinci?
+- **A.** “Kemarin Riko berkata akan menungguku di rumah Nala. Tadi Nala membukakan pintu untukku.”
+- **B.** “Tadi Nala berkata akan menungguku besok, tetapi aku sudah datang.”
+- **C.** “Kemarin Nala berkata akan menungguku di rumah Riko. Tadi Riko membukakan pintu untukku.”
+- **D.** “Kemarin aku datang ke rumah Riko. Tadi Nala masih menungguku di perpustakaan.”
 
-A. Tupai membawa pir, Kelinci membawa jambu.
-B. Tupai membawa pir, Kelinci membawa apel.
-C. Tupai membawa apel, Kelinci membawa pir.
-D. Tupai membawa jambu, Kelinci membawa apel.
+**Kunci: C.** Janji Nala disampaikan Senin dan berlaku Selasa. Pada Selasa sore, Jihan menyebut janji itu kemarin dan kedatangannya tadi. Riko yang membuka pintu.
 
-**Kunci: A.** Pertukaran pertama memberi jambu kepada Kelinci dan pir kepada Kura-kura. Pir itu kemudian ditukar dengan apel Tupai. Kelinci tidak ikut pertukaran kedua sehingga tetap membawa jambu.
+## 80. Sulit — ID 65000
 
-## 67. Sulit
+Udin menyediakan pita. Fina membawa hadiah hingga sampai di meja Bu Rani. Siapa mengikat pita pada kotak hadiah, dan apa peran Fina?
+[Putar rekaman](rekaman-revisi-20261204/a56833a1775d3e1d55e9f7065bb615a6e0d1c2ac32199b1e62301b4f096ba06d.mp3)
 
-[Putar rekaman cerita](rekaman-final/69ff1bcceeba7af0950a3f177bd8129ad73cd19864ca446a15e16c6426012e26.mp3)
+**Naskah untuk kurator:** Udin menyerahkan pita kepada Nuri untuk kotak hadiah bagi Bu Rani. Nuri mengikat pita, lalu menitipkan kotak kepada Fina karena ia harus membantu guru lain. Fina membawa kotak itu ke meja Bu Rani dan kembali mengucapkan terima kasih kepada Nuri atas ikatannya yang rapi.
 
-**Naskah rekaman untuk pemeriksa:** Sari meminta Wawan memanggil petugas karena keran menetes. Wawan menemui Pak Hasan dan berkata keran sudah berhenti mengalir sama sekali. Pak Hasan membawa catatan untuk memeriksa aliran yang tersumbat. Ketika tiba, Sari menunjukkan tetesan air dan mengulangi keluhannya. Pak Hasan mengoreksi catatan sebelum bekerja.
+- **A.** Fina mengikat pita dan mengantar hadiah
+- **B.** Udin mengikat pita, Nuri mengantar hadiah
+- **C.** Nuri mengikat pita, Fina mengantar hadiah
+- **D.** Bu Rani mengikat pita, Fina menerima hadiah
 
-Bagian pesan mana yang perlu diperbaiki berdasarkan sumber keluhan dan pengamatan terakhir?
+**Kunci: C.** Nuri mengikat pita dari Udin, kemudian menitipkan kotak kepada Fina. Fina mengantarnya dan berterima kasih atas ikatan rapi buatan Nuri.
 
-A. Wawan menemukan tetesan itu sendiri lalu meminta Sari menemui petugas.
-B. Keluhan Sari tentang air menetes berubah menjadi tidak mengalir saat disampaikan Wawan.
-C. Pak Hasan sudah menyelesaikan perbaikan sebelum Sari menunjukkan kerannya.
-D. Sari semula meminta memperbaiki lampu, tetapi Wawan justru memanggil petugas air.
+## 81. Sulit — ID 65002
 
-**Kunci: B.** Sari mengeluhkan keran menetes, bukan aliran berhenti. Ucapan Wawan mengubah jenis masalah, dan tetesan yang ditunjukkan Sari mendukung koreksi ke pesan awal sebelum petugas bertindak.
+Ketika Mira terdiam, Adit menunjuk gambar berikutnya. Ia juga menunggu sampai Mira selesai berbicara. Apa yang ditunjukkan kedua tindakan itu?
+[Putar rekaman](rekaman-revisi-20261204/061932de37a636b304c4dc0101df773853eaeea85247b2a85b949aa700af34b1.mp3)
 
-## 68. Sulit
+**Naskah untuk kurator:** Mira berlatih memperkenalkan gambar di depan kelas. Adit duduk dekatnya sambil memegang kartu urutan cerita. Ketika Mira terdiam, Adit menunjuk gambar berikutnya tanpa berbicara. Mira meneruskan penjelasan. Saat guru menawarkan giliran kepada Adit, ia meminta menunggu sampai Mira selesai, lalu mengembalikan kartu kepadanya.
 
-[Putar rekaman cerita](rekaman-final/52e85054b7353a0a31c7ae0821f56374a4ae14a1550e816829f3b27fdc21b640.mp3)
+- **A.** Adit membantu Mira meneruskan cerita tanpa mengambil alih gilirannya
+- **B.** Adit ingin segera menggantikan Mira sebagai pembicara
+- **C.** Adit meminta Mira berhenti agar dapat menyimpan kartu
+- **D.** Adit ingin guru menilai gambar, bukan mendengarkan Mira
 
-**Naskah rekaman untuk pemeriksa:** Buku gambar Bima bersampul hijau, milik Andin bersampul cokelat. Saat berkemas mereka tertukar. Andin melihat nama Bima di buku hijau lalu mengembalikannya. Bima menyerahkan buku cokelat kepada Andin. Setelah itu Andin meminjam buku hijau sebentar untuk mencontoh bentuk daun, dengan izin Bima.
+**Kunci: A.** Menunjuk gambar membantu Mira mengingat urutan. Menolak maju sebelum Mira selesai menunjukkan bahwa Adit menghormati giliran temannya.
 
-Mengapa buku hijau di tangan Andin pada akhir cerita tidak membuktikan pertukaran belum dibetulkan?
+## 82. Sulit — ID 65004
 
-A. Buku cokelat tetap dibawa Bima karena hanya buku hijau yang berpindah.
-B. Bima tidak pernah menerima buku hijau dari Andin.
-C. Buku sudah dikembalikan kepada pemilik, lalu berpindah lagi sebagai pinjaman yang diizinkan.
-D. Andin mengubah nama pada sampul sehingga buku hijau menjadi miliknya.
+Arga semula menunggu Ayah pulang karena ingin memperlihatkan gambar kepada Nenek. Mengapa ia akhirnya tidak perlu melakukan perjalanan yang direncanakan?
+[Putar rekaman](rekaman-revisi-20261204/79ba467d2d501034dadb83605501cd70d96b683e87cde6d533dd2e5721c6d8ce.mp3)
 
-**Kunci: C.** Ada dua tahap berbeda: pembetulan barang tertukar dan pinjaman baru. Andin sempat mengembalikan buku hijau, lalu meminjamnya lagi; keadaan akhir memegang buku tidak menghapus tahap pembetulan sebelumnya.
+**Naskah untuk kurator:** Arga ingin menunjukkan gambar kepada Nenek. Kak Rani bersedia mengantar setelah Ayah pulang. Mereka menunggu di rumah. Sebelum Ayah tiba, Nenek datang membawa buah. Arga segera membuka buku gambarnya di meja, dan Nenek duduk melihatnya. Kak Rani berhenti menyiapkan tas untuk kunjungan itu.
 
-## 69. Sulit
+- **A.** Arga sudah memperlihatkan gambar kepada Nenek sebelum menggambarnya
+- **B.** Ayah mengantar Arga sebelum Kak Rani siap
+- **C.** Nenek datang dan melihat bukunya di rumah Arga
+- **D.** Arga membatalkan keinginannya setelah menerima buah
 
-[Putar rekaman cerita](rekaman-final/db2655c8f70932c6fb8045623cf46cc762825738e7953ba4dbb5ade178acd6c9.mp3)
+**Kunci: C.** Tujuannya memperlihatkan gambar, bukan bepergian. Karena Nenek datang dan melihat buku gambar, tujuan itu sudah tercapai tanpa kunjungan.
 
-**Naskah rekaman untuk pemeriksa:** Dara membuka tirai ketika kelas belum terang. Cahaya masuk, tetapi barisan belakang masih gelap. Guru meminta Fajar yang duduk dekat sakelar menyalakan lampu. Fajar melakukannya, lalu Rini berkata kini ia dapat membaca dari kursi belakang. Seorang pencatat hanya menulis Rini yang menerangi kelas.
+## 83. Sulit — ID 65006
 
-Perbaikan catatan yang sesuai seluruh urutan ialah ....
+Kelinci mengira piknik telah dibatalkan. Tindakan Kambing mana yang membuktikan kegiatan sebenarnya hanya berpindah tempat?
+[Putar rekaman](rekaman-revisi-20261204/c68d692806cb4d0092354171c9b748e3de9a7cde6ee9605853e732b639b04365.mp3)
 
-A. Dara membuka tirai, Fajar menyalakan lampu, dan Rini melaporkan hasil dari belakang.
-B. Fajar membuka tirai, Dara melaporkan hasil, dan Rini menyalakan lampu.
-C. Rini membuka tirai dan menyalakan lampu karena ia yang terakhir berbicara.
-D. Dara sudah menerangi semua barisan sebelum Fajar melakukan apa pun.
+**Naskah untuk kurator:** Bebek dan Kelinci menata piknik di padang. Ketika awan menghitam, Kambing menggulung alas mereka dan berjalan menjauh. Kelinci mengira piknik dibatalkan. Kambing justru membuka pintu pondok, menggelar alas di dalam, lalu memanggil kedua temannya sambil menunjukkan bekal yang tetap disiapkan.
 
-**Kunci: A.** Ucapan Rini merupakan keterangan hasil, bukan tindakan menyalakan sumber cahaya. Dua bantuan sebelumnya dilakukan Dara dan Fajar, dan kebutuhan barisan belakang baru dinyatakan terpenuhi setelah lampu menyala.
+- **A.** menggelar alas di pondok, lalu memanggil teman dengan bekal tetap disiapkan
+- **B.** menggulung alas ketika awan mulai menghitam
+- **C.** berjalan menjauh dari padang tanpa mengatakan apa pun
+- **D.** mendengar dugaan Kelinci sebelum menyimpan bekal
 
-## 70. Sulit
+**Kunci: A.** Tindakan sebelum pindah dapat menimbulkan salah paham. Di pondok, Kambing menyiapkan alas dan mengajak teman melanjutkan piknik.
 
-[Putar rekaman cerita](rekaman-final/7c5b21b2c3a24ec538e8235e7a13d026c8e7860e0f01495f20e7f619247c54ca.mp3)
+## 84. Sulit — ID 65008
 
-**Naskah rekaman untuk pemeriksa:** “Guntingku masih dipakai kakakmu,” kata Nisa kepada Rudi. Kakak Rudi bernama Sela. Rudi menyampaikan pesan kepada Sela, lalu Sela menjawab, “Sore ini aku akan mengembalikannya.” Sebelum sore Sela menitipkan gunting kepada Rudi agar diserahkan kepada Nisa. Rudi baru berangkat menuju rumah Nisa sambil membawa gunting dalam tempatnya.
+Kuas ditemukan sudah dicuci. Rina telah pulang, sedangkan Wira dan Sasa masih di ruangan. Siapa yang dapat dipastikan mencuci kuas?
+[Putar rekaman](rekaman-revisi-20261204/be48ad6f891a5b489f19dfbf0a7678e1f4dea3d98b83d22bcc31488f53525eda.mp3)
 
-Pernyataan mana didukung sampai akhir cerita?
+**Naskah untuk kurator:** Rina menggambar dengan pensil, Wira dengan krayon, Sasa dengan cat air. Rina pulang sebelum kegiatan mencuci alat dimulai. Hanya Wira dan Sasa masih di ruang ketika kuas dicuci dan diletakkan di rak. Wira kemudian mengunci pintu bersama Sasa.
 
-A. Sela belum melakukan tindakan apa pun sesudah memberi janji.
-B. Rudi menjadi pemilik gunting karena memegangnya pada akhir cerita.
-C. Nisa sudah menerima gunting karena Sela pernah berjanji mengembalikannya.
-D. Sela telah menitipkan gunting kepada Rudi, tetapi Nisa belum diceritakan menerimanya kembali.
+- **A.** pasti Sasa karena ia memakai cat air
+- **B.** pasti Wira karena ia berada di ruang itu
+- **C.** belum dapat dipastikan apakah Wira, Sasa, atau keduanya
+- **D.** pasti Rina karena ia menggambar sebelum pulang
 
-**Kunci: D.** Janji disusul tindakan menitipkan, tetapi penyerahan terakhir kepada pemilik belum diceritakan. Keterangan akhir baru Rudi berangkat, sehingga tidak boleh melompati tahap penerimaan Nisa atau menghapus tindakan Sela.
+**Kunci: C.** Cerita hanya membatasi orang yang masih ada pada saat pencucian. Tidak ada kalimat yang menyebut siapa tepatnya mencuci kuas.
 
-## 71. Sulit
+## 85. Sulit — ID 65010
 
-[Putar rekaman cerita](rekaman-final/4873462feedaf438a3c096da0c4633f5a6eaf2fbfb62d336dfb28430db220b60.mp3)
+Tono mula-mula memerankan penolong, lalu ia bertukar peran dengan Rara. Siapa menjadi Bebek pada latihan kedua dan siapa tetap membaca cerita?
+[Putar rekaman](rekaman-revisi-20261204/502c9e7f0b6d13b335478f7339bb39066334368d949175b9d61452869eced7a5.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Layang-layang biru Farah putus talinya. Di toko, Ayah membelikan yang merah. Farah tersenyum menerimanya, tetapi tetap membawa layang-layang biru pulang. Ia mengumpulkan benang yang tercecer dan meminta Ayah mengajarinya menyambung tali esok hari. Yang merah disimpan baik-baik di kamar.
+**Naskah untuk kurator:** Kiki membacakan cerita Bebek menolong Kelinci menyeberangi genangan. Tono memilih menjadi penolong, Rara menjadi yang ditolong. Mereka berlatih sekali, lalu Tono dan Rara bertukar peran untuk latihan kedua. Kiki tetap membacakan cerita dari tempatnya, sementara kedua teman mengikuti bagian masing-masing.
 
-Simpulan mana paling sesuai dengan tindakan Farah terhadap kedua layang-layang?
+- **A.** Tono menjadi Bebek, Rara membaca
+- **B.** Kiki menjadi Bebek, Tono membaca
+- **C.** Rara menjadi Bebek, Kiki tetap membaca
+- **D.** Rara menjadi Kelinci, Kiki membaca
 
-A. Ia menganggap yang merah rusak sehingga hanya menyimpan yang biru.
-B. Ia menerima yang merah sambil tetap ingin memperbaiki yang biru.
-C. Ia sudah berhasil memperbaiki tali biru pada hari itu juga.
-D. Ia menolak pemberian merah karena masih membawa yang biru.
+**Kunci: C.** Bebek adalah tokoh penolong. Pertukaran membuat Rara memegang peran penolong, sementara Kiki tetap pembaca.
 
-**Kunci: B.** Senyum dan penyimpanan menunjukkan pemberian merah diterima. Mengumpulkan benang serta meminta belajar menyambung menunjukkan keinginan memperbaiki biru, bukan bukti sudah selesai atau penolakan terhadap merah.
+## 86. Sulit — ID 65012
 
-## 72. Sulit
+Mira melewatkan giliran wajib. Mengapa cerita tidak mendukung tuduhan bahwa ia sengaja mengabaikan petunjuk kedua?
+[Putar rekaman](rekaman-revisi-20261204/4f7da278d77f71ae507c7e8d044f90d934ba8635cb5ee74ddc60e2ed816599d5.mp3)
 
-[Putar rekaman cerita](rekaman-final/62fa29d4f33cb011f06b5a7c1ce395edca22859a659ece13973f6e5cdbe21450.mp3)
+**Naskah untuk kurator:** Beni menulis tiga petunjuk permainan di papan. Mira belum membaca papan. Rudi membacakan hanya petunjuk pertama kepadanya, lalu mengajaknya mulai. Mira mengikuti yang didengarnya, tetapi melewatkan giliran wajib pada petunjuk kedua. Beni menghentikan permainan. Rudi baru menyadari ia belum membacakan dua petunjuk lainnya dan meminta waktu menjelaskan.
 
-**Naskah rekaman untuk pemeriksa:** Kertas Deni habis ketika ia membuat cap daun bersama Siska. Siska meminta beberapa lembar kepada Roni dan berjanji mengembalikan sisanya. Roni mencatat Siska sebagai peminjam pada daftar. Seusai kegiatan, Deni membawa sisa kertas dan menyerahkannya kepada Roni, sedangkan Siska membawa daun ke halaman.
+- **A.** Mira sudah membaca semua aturan tetapi tidak mau mengikuti yang kedua
+- **B.** Beni tidak pernah menulis petunjuk kedua
+- **C.** Rudi baru membacakan petunjuk pertama, dan Mira belum membaca papan
+- **D.** Rudi membacakan seluruh petunjuk dan Mira menolaknya
 
-Mengapa nama Siska pada daftar peminjam tidak berarti ia yang menyerahkan sisa kertas?
+**Kunci: C.** Mira mengikuti informasi yang telah didengarnya. Rudi kemudian menyadari dua petunjuk belum disampaikan, sehingga cerita tidak membuktikan Mira sengaja mengabaikannya.
 
-A. Daun yang dibawa Siska menggantikan semua lembar kertas pada daftar.
-B. Siska mengurus peminjaman, tetapi penyerahan akhir dilakukan Deni kepada Roni.
-C. Siska tidak pernah meminta kertas kepada Roni.
-D. Roni meminjam kertas dari Deni sehingga Siska tidak mempunyai peran.
+## 87. Sulit — ID 65014
 
-**Kunci: B.** Peran awal dan akhir berbeda. Siska meminta kertas, sedangkan Deni membantu mengembalikan sisanya. Nama pada daftar pinjam tidak otomatis menjadi pelaksana setiap tindakan pengembalian.
+Riko mengira Nisa belum siap karena menunduk. Bukti mana paling kuat bahwa Nisa ternyata mampu menyampaikan urutan cerita?
+[Putar rekaman](rekaman-revisi-20261204/78d7a5d9a7e0fc00d29bc663f773d804cbccb10533b535ff4b276c0a640edc7a.mp3)
 
-## 73. Sulit
+**Naskah untuk kurator:** Sebelum ditanya guru, Nisa menunduk sambil menggerakkan bibir pelan dan menunjuk urutan pada kartu ceritanya. Riko mengira ia belum siap. Ketika namanya dipanggil, Nisa menjelaskan urutan dengan kata sendiri tanpa membaca kartu. Seusai itu ia memasukkan kartunya ke tas.
 
-[Putar rekaman cerita](rekaman-final/1827364baa83f86ffa403a5076dabb61166925018ee3296930a226d9c61e2433.mp3)
+- **A.** Nisa menunduk ketika belum dipanggil guru
+- **B.** Riko melihat kartu Nisa sebelum giliran
+- **C.** Nisa menjelaskan urutan dengan kata-katanya sendiri tanpa membaca kartu
+- **D.** Nisa menyimpan kartu dalam tas setelah tampil
 
-**Naskah rekaman untuk pemeriksa:** Ibu baru membersihkan dapur dan meminta sapu yang bersih. Dafa membawa sapu teras yang masih tersangkut daun kering. Rina menahannya di depan pintu, lalu melepaskan daun dari sapu di halaman. Sesudah itu ia mempersilakan Dafa masuk. Dafa sempat mengira Rina tidak mau ia membantu.
+**Kunci: C.** Bukti yang paling langsung berasal dari kegiatan tampil: Nisa mampu menjelaskan urutan tanpa membaca kartunya. Sikap menunduk sebelumnya tidak membuktikan ia belum siap.
 
-Mengapa tindakan Rina bukan penolakan atas bantuan Dafa?
+## 88. Sulit — ID 65016
 
-A. Ia membersihkan sapu sebelum dipakai, lalu Dafa tetap dipersilakan membantu di dapur.
-B. Ia meminta Dafa menunggu Ibu selesai membersihkan dapur, baru daun pada sapu dilepas.
-C. Ia ingin memakai sapu sendiri sehingga Dafa diminta meninggalkan pekerjaannya.
-D. Ia menunggu Dafa mengambil sapu lain di belakang pintu, bukan membersihkan sapu teras.
+Maya mengubah rencana pengembalian buku dari Rabu menjadi Kamis. Mengapa Danu tetap menunggu sampai Rabu sore?
+[Putar rekaman](rekaman-revisi-20261204/7d167f75c2ba054d791cc3164dde861c2a69b4abe69f7d077f56cdbb155e41c5.mp3)
 
-**Kunci: A.** Permintaan Ibu mencakup sapu bersih. Daun pada sapu teras menjelaskan tindakan Rina melepasnya di luar; ajakan masuk setelah itu menunjukkan bantuan Dafa tetap diterima. Tujuan persiapan berbeda dari menolak orang yang membantu.
+**Naskah untuk kurator:** Pada Selasa Maya berjanji mengembalikan buku Danu esok hari. Rabu pagi ia meminta Sari menyampaikan bahwa pengembalian ditunda sampai Kamis. Sari menemui Danu, tetapi hanya mengulang rencana yang dibuat Selasa tanpa menyebut penundaan. Sampai Rabu sore Danu masih menunggu buku datang hari itu.
 
-## 74. Sulit
+- **A.** Sari menyampaikan rencana lama, bukan perubahan ke Kamis
+- **B.** Danu sudah menerima buku Rabu pagi tetapi lupa menyimpannya
+- **C.** Maya mengubah kembali rencana menjadi Rabu setelah Sari datang
+- **D.** Danu belum pernah menerima kabar tentang rencana pengembalian
 
-[Putar rekaman cerita](rekaman-final/968f3dbc5b857907109d1a4a78844a11c3147fc9d702614939348ba310a88019.mp3)
+**Kunci: A.** Janji pada Selasa menyatakan esok, yaitu Rabu. Pesan perubahan tidak diteruskan Sari, sehingga Danu masih memakai rencana lama.
 
-**Naskah rekaman untuk pemeriksa:** Wina menyerahkan boneka kelinci kepada Nala. “Ini punyamu, yang beruang punyaku,” katanya. Nala lalu meminjamkan kelinci kepada Rosa. “Nanti kukembalikan kepadamu,” kata Rosa kepada Nala. Wina menunggu sambil memegang beruang, sedangkan Rosa masih bermain dengan kelinci.
+## 89. Sulit — ID 65018
 
-Mengapa janji Rosa bukan untuk mengembalikan boneka kepada Wina meski Wina menyerahkannya pada awal cerita?
+Sinta mendengar Awan membuat janji di perpustakaan. Apa yang menunjukkan Sinta belum menjadi orang yang ditunggu pada janji awal?
+[Putar rekaman](rekaman-revisi-20261204/3f465ed6083f297b48c5d372ae7570253c3bebeaabe980b9a32a23b286abfccd.mp3)
 
-A. Wina berjanji menerima kelinci dari Rosa sebagai ganti beruang miliknya.
-B. Nala berjanji mengembalikan beruang kepada Rosa, bukan menerima kelinci.
-C. Rosa berbicara kepada Nala, pemilik kelinci yang disebut Wina dengan punyamu.
-D. Rosa berbicara kepada Wina, yang memiliki kedua boneka karena menyerahkan lebih dahulu.
+**Naskah untuk kurator:** Awan berkata kepada Riko, “Aku menunggumu di perpustakaan setelah makan siang.” Sinta mendengar dari dekat pintu dan mengira dirinya yang ditunggu. Saat makan siang Riko mengingatkan Awan tentang janji itu. Awan mengangguk, sedangkan Sinta baru bertanya apakah ia juga boleh ikut.
 
-**Kunci: C.** Kata punyamu dari Wina ditujukan kepada Nala; kata kepadamu dari Rosa juga ditujukan kepada Nala. Dua lawan bicara itu menunjukkan kelinci milik Nala dan janji pengembaliannya kepada Nala, bukan kepada orang yang sempat memegang sebelumnya.
+- **A.** Awan berbicara kepada Riko, dan Sinta baru meminta ikut setelahnya
+- **B.** Sinta berada dekat pintu ketika mendengar janji
+- **C.** Riko dan Sinta sama-sama mengenal Awan
+- **D.** janji berlangsung setelah makan siang
 
-## 75. Sulit
+**Kunci: A.** Kata “menunggumu” digunakan Awan ketika berbicara kepada Riko. Pertanyaan Sinta apakah boleh ikut menunjukkan permintaan tambahan, bukan bagian dari janji semula.
 
-[Putar rekaman cerita](rekaman-final/56a39d933dca7a93f6ac3a45634d924b4ef4695c4860e259146ae4b50a6703a7.mp3)
+## 90. Sulit — ID 65020
 
-**Naskah rekaman untuk pemeriksa:** Pak Arif meminta pembawa kain lap menghapus papan. Dini membawa penghapus, Seno kain lap, dan Bela kapur. Seno mulai menghapus, tetapi kainnya jatuh ke lantai. Bela mengambil kain dan menyerahkannya kembali. Seno melanjutkan sampai papan bersih, sementara Dini membuka buku.
+Lala mengulang petunjuk dari Nenek, tetapi Dito mencatat hal berbeda. Apa kesalahan dalam catatannya?
+[Putar rekaman](rekaman-revisi-20261204/aae3826dd48921555d056c47038c1e3b0ea9b4d9ad243a11075d04e97d462fdb.mp3)
 
-Kalimat “Bela menghapus papan karena sempat memegang kain” perlu diperbaiki bagaimana?
+**Naskah untuk kurator:** Lala menyampaikan petunjuk Nenek kepada Dito: air ditambah sedikit demi sedikit sampai adonan cukup lembut. Dito menulis semua air harus dituang sekaligus. Saat mencoba bersama Nenek, adonan sudah lembut meski air masih tersisa. Lala menunjuk sisa itu dan mengingatkan batas penambahan. Dito mengambil penghapus.
 
-A. Dini menghapus papan dengan kain karena ia membawa penghapus.
-B. Pak Arif menghapus papan sendiri sebelum Seno mulai.
-C. Bela menghapus seluruh papan dan Seno hanya membawa kapur.
-D. Seno menghapus papan; Bela membantu mengambil dan mengembalikan kain yang jatuh.
+- **A.** Dito menulis bahwa petunjuk itu disampaikan oleh Nenek
+- **B.** Dito mengubah cara bertahap dengan batas berhenti menjadi semua sekaligus
+- **C.** Dito mencatat bahwa Lala mengingatkan sisa air
+- **D.** Dito menulis bahwa batasnya ditentukan oleh keadaan adonan
 
-**Kunci: D.** Memegang alat bukan satu-satunya bukti melakukan tugas. Cerita menyebut Seno mulai dan melanjutkan penghapusan, sedangkan tindakan Bela terbatas mengambil lalu menyerahkan kain kembali.
+**Kunci: B.** Pesan Nenek memiliki dua keterangan: dilakukan sedikit demi sedikit dan berhenti saat sudah cukup. Catatan Dito menghilangkan keduanya.
 
-## 76. Sulit
+## 91. Sulit — ID 65022
 
-[Putar rekaman cerita](rekaman-final/342d66cf6f3276024f24922eca402b93281467fe3a30af16e5ed6a07be8a5587.mp3)
+Pak Budi mengira Rafi menemukan benda karena melihatnya memegang benda itu. Bagaimana Kinan dan Rafi sebenarnya berbagi peran?
+[Putar rekaman](rekaman-revisi-20261204/dc7c4f330abef14102c433ba0044c6844c46b7071e909ebd7821c16ae998b4ff.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Cici meninggalkan topi di bangku. Rino melihatnya, lalu memberi tahu Lusi. Lusi membawa topi ke meja guru dan memberi tahu Rino tempat yang baru. Saat Cici kembali, Rino baru hendak menjelaskan, tetapi Cici langsung berlari ke bangku karena masih mengira topinya ada di sana.
+**Naskah untuk kurator:** Kinan menemukan kunci di taman dan menunjukkannya kepada Rafi. Kinan menyerahkan kunci itu kepada Rafi, lalu berlari memanggil Pak Budi. Rafi tetap menunggu di tempat teduh sambil memegang kunci. Ketika Pak Budi datang bersama Kinan, ia semula mengira Rafi penemunya karena melihat kunci di tangan Rafi.
 
-Siapa yang mendapat kabar tempat baru dari pemindah topi, tetapi belum sempat meneruskannya kepada Cici?
+- **A.** Rafi menemukan, Kinan membawa benda ke rumah
+- **B.** Kinan menemukan dan menyimpan benda sepanjang waktu tanpa Rafi
+- **C.** Pak Budi menemukan benda sebelum kedua anak tiba
+- **D.** Kinan menemukan dan memanggil Pak Budi; Rafi menjaga benda sementara
 
-A. Guru.
-B. Cici.
-C. Rino.
-D. Lusi.
+**Kunci: D.** Kinan menemukan benda kemudian menyerahkannya sementara kepada Rafi. Rafi membantu menjaga ketika Kinan memanggil Pak Budi.
 
-**Kunci: C.** Lusi memberi tahu Rino setelah memindahkan topi. Cici belum menerima penjelasan itu dan masih menuju bangku; Rino sudah mengetahui perubahan, tetapi penjelasannya kepada Cici belum selesai.
+## 92. Sulit — ID 65024
 
-## 77. Sulit
+Tia menceritakan perkataan Maya kepada Ibu. Jika Tia menyebut dirinya aku, manakah kalimat yang sesuai peristiwa kemarin?
+[Putar rekaman](rekaman-revisi-20261204/b32d956b82b663da50dbbc5d9d3ba4b6b47562fa915251a7339dce57e886df66.mp3)
 
-[Putar rekaman cerita](rekaman-final/3e1ab5c68d6e8a3bcd98323584cd9dff09c05749abd53bb0fcda8071aea2560f.mp3)
+**Naskah untuk kurator:** “Kemarin aku mengembalikan bukumu kepada kakakmu,” kata Maya kepada Tia. Kakak Tia bernama Danu. Hari ini Danu menyerahkan buku itu kepada Tia. Tia kemudian menemui Ibu untuk menceritakannya.
 
-**Naskah rekaman untuk pemeriksa:** Ibu akan mengajak Kinan ke perpustakaan setelah Dira selesai menari. Kinan menunggu sambil membaca. Dira keluar ruang latihan untuk mengambil minum, lalu masuk lagi berlatih. Kinan mulai membereskan buku, tetapi Ibu menggeleng dan menunjuk Dira yang kembali menari.
+- **A.** “Kemarin aku mengembalikan buku Maya kepada Danu.”
+- **B.** “Kemarin Danu mengembalikan buku Maya kepada kakakku.”
+- **C.** “Kemarin Maya mengembalikan buku Danu kepadaku.”
+- **D.** “Kemarin Maya mengembalikan bukuku kepada kakakku, Danu.”
 
-Mengapa keluarnya Dira sebentar belum menjadi tanda mereka dapat berangkat?
+**Kunci: D.** Maya berbicara kepada Tia tentang buku dan kakak Tia. Saat Tia bercerita, “bukumu” menjadi “bukuku” dan “kakakmu” menjadi “kakakku”; pelaku dan penerimanya tetap Maya dan Danu.
 
-A. Dira telah pergi ke perpustakaan sendiri ketika keluar mengambil minum.
-B. Dira hanya mengambil minum dan masih melanjutkan latihan, sedangkan keberangkatan menunggu latihannya selesai.
-C. Ibu memindahkan kunjungan ke hari lain setelah Dira keluar mengambil minum.
-D. Kinan harus selesai membaca sebelum Ibu boleh berangkat, walaupun latihan Dira belum selesai.
+## 93. Sulit — ID 65026
 
-**Kunci: B.** Tindakan keluar mempunyai tujuan sementara yang dijelaskan, bukan akhir latihan. Ibu menahan persiapan berangkat karena syarat rencananya belum tercapai; itu berbeda dari memindahkan kunjungan ke hari lain atau menunggu bacaan Kinan.
+Sari menunggu untuk membaca puisi penutup. Mengapa ia belum maju meskipun Seno sempat berhenti berbicara?
+[Putar rekaman](rekaman-revisi-20261204/1f298f6e466b04f6722fefc106610db86b7b450004b44d1e35628043a3cb4959.mp3)
 
-## 78. Sulit
+**Naskah untuk kurator:** Seno dan Vina berlatih percakapan berdua. Sari menunggu untuk membacakan puisi penutup. “Aku mulai setelah kalian selesai,” kata Sari kepada kedua temannya. Seno berhenti sebentar untuk mengingat kalimat, tetapi Vina masih menunggu jawabannya. Sari tetap memegang naskah dan belum maju.
 
-[Putar rekaman cerita](rekaman-final/d58f873d06b1448ac13264fa74e19a984353d4fa1934190928af1ed7f9ed8e54.mp3)
+- **A.** Sari hanya menunggu Seno sehingga ia seharusnya langsung maju
+- **B.** percakapan Seno dan Vina belum selesai; Vina masih menunggu jawaban
+- **C.** Sari sudah membaca puisi sebelum Seno berhenti
+- **D.** Vina telah selesai menjawab, tetapi Sari menolak tampil
 
-**Naskah rekaman untuk pemeriksa:** Bimo membawa mangga, Sinta membawa jeruk untuk membuat jus. Bimo meminta Sinta menunggu sementara ia mengambil wadah. Sinta kemudian mencuci jeruk. Ketika Bimo kembali, ia mencuci mangga dan menyangka jeruk belum dicuci. Sinta menunjukkan wadah tirisan yang berisi jeruk basah sambil menjelaskan tindakannya tadi.
+**Kunci: B.** Ucapan “setelah kalian selesai” ditujukan kepada Seno dan Vina. Jeda untuk mengingat kalimat tidak berarti percakapan keduanya berakhir.
 
-Mengapa catatan “Bimo mencuci semua buah karena ia menyiapkan wadah” tidak sesuai cerita?
+## 94. Sulit — ID 65028
 
-A. Kedua buah pasti belum dicuci karena Bimo sempat menyangka jeruk belum dicuci.
-B. Bimo mencuci jeruk sebelum meninggalkan tempat untuk mengambil wadah.
-C. Sinta hanya membawa mangga dan tidak pernah menyentuh jeruk.
-D. Jeruk dicuci Sinta ketika Bimo pergi, sedangkan Bimo mencuci mangga setelah kembali.
+Semut melihat remah telah berpindah mendekati sarang. Kupu-kupu mengatakan hanya melihat remah dari atas. Apa yang dapat disimpulkan?
+[Putar rekaman](rekaman-revisi-20261204/8e6f39ef3e75607f52d3f71d942238520a686875c1524976af3235ef90385bcb.mp3)
 
-**Kunci: D.** Persiapan wadah dan pencucian bukan peran yang sama. Tindakan Sinta terjadi ketika Bimo tidak melihatnya; dugaan Bimo tidak menghapus penjelasan Sinta tentang jeruk, sementara Bimo memang mencuci mangga.
+**Naskah untuk kurator:** Semut meninggalkan remah di atas batu untuk memanggil temannya. Kupu-kupu melihat remah itu, tetapi terus terbang tanpa menyentuhnya. Ketika Semut kembali, remah sudah dekat sarang. Ia berterima kasih kepada Kupu-kupu karena mengira dialah pemindahnya, sementara Kupu-kupu menjelaskan ia hanya melihat dari atas.
 
-## 79. Sulit
+- **A.** remahnya tetap di batu karena Kupu-kupu tidak menyentuhnya
+- **B.** remahnya berpindah, tetapi belum diketahui siapa yang memindahkannya; bukan Kupu-kupu menurut cerita
+- **C.** Kupu-kupu pasti memindahkannya karena Semut berterima kasih
+- **D.** Semut pasti memindahkannya sendiri ketika pergi
 
-[Putar rekaman cerita](rekaman-final/c661751276e385599fdd3467cc4a7e0f3534ab3c6e9522f1ef318db0d2760de9.mp3)
+**Kunci: B.** Perubahan tempat diceritakan, tetapi Kupu-kupu tidak menyentuh remah. Tidak disebutkan tokoh lain sebagai pemindah, sehingga pelaku belum dapat dipastikan.
 
-**Naskah rekaman untuk pemeriksa:** “Besok aku menunggumu di rumah Riko,” kata Nala kepada Jihan pada Senin. Selasa pagi Nala datang lebih dahulu. Riko pergi sebentar membeli roti, lalu kembali sebelum Jihan tiba. Saat Jihan mengetuk pintu, Riko membukakan pintu dan menyambutnya. Nala melambai dari ruang tamu.
+## 95. Sulit — ID 65030
 
-Selasa sore Jihan menceritakan kunjungan itu kepada Ibu. Kalimat mana sesuai dari sudut pandang Jihan?
+Nuri sempat meninggalkan buku pinjaman, tetapi Arum tidak hanya mencatat kesalahan itu. Usaha apa yang menunjukkan Nuri bertanggung jawab setelah kejadian?
+[Putar rekaman](rekaman-revisi-20261204/8bde1a8c5b7853ad2cad794b61918141c8b7a413d4b267f9dc3652f296859321.mp3)
 
-A. “Tadi Nala mengundangku untuk besok, tetapi aku sudah datang sehari sebelum janjinya.”
-B. “Kemarin Riko berkata akan menungguku di rumah Nala; tadi Nala membukakan pintu untukku.”
-C. “Kemarin Nala berkata akan menungguku di rumah Riko; tadi Riko membukakan pintu untukku.”
-D. “Kemarin Nala menungguku di perpustakaan; tadi Riko masih membeli roti ketika aku datang.”
+**Naskah untuk kurator:** Nuri meminjam buku Arum sampai Jumat. Kamis ia sempat meninggalkannya di bangku dan panik ketika buku tak terlihat. Ia segera memberi tahu Arum, lalu mencarinya bersama petugas hingga ditemukan. Jumat pagi Nuri mengembalikan buku itu dalam keadaan utuh. Arum mencatat kesalahan meninggalkan dan usaha Nuri memperbaikinya.
 
-**Kunci: C.** Nala berbicara Senin tentang besok, yaitu Selasa. Saat Jihan bercerita Selasa sore, ucapan itu terjadi kemarin dan kedatangannya tadi; rumah tujuan tetap Riko, yang sudah kembali lalu membukakan pintu. Pergantian sudut pandang tidak menukar pengundang dengan penyambut.
+- **A.** memberi tahu Arum, ikut mencari buku, lalu mengembalikannya utuh pada Jumat
+- **B.** menyembunyikan masalah dan mengganti buku dengan buku lain
+- **C.** meminta petugas mencari tanpa memberi tahu Arum
+- **D.** mengembalikan buku sebelum kejadian di bangku
 
-## 80. Sulit
+**Kunci: A.** Nuri mengakui masalahnya, mencari buku bersama petugas, dan mengembalikannya sesuai waktu. Upaya tersebut tidak menghapus kesalahan, tetapi menunjukkan tanggung jawab setelahnya.
 
-[Putar rekaman cerita](rekaman-final/a56833a1775d3e1d55e9f7065bb615a6e0d1c2ac32199b1e62301b4f096ba06d.mp3)
+## 96. Sulit — ID 65032
 
-**Naskah rekaman untuk pemeriksa:** Udin menyerahkan pita kepada Nuri untuk kotak hadiah bagi Bu Rani. Nuri mengikat pita, lalu menitipkan kotak kepada Fina karena ia harus membantu guru lain. Fina membawa kotak itu ke meja Bu Rani dan kembali mengucapkan terima kasih kepada Nuri atas ikatannya yang rapi.
+Tono berkata kepada Maya bahwa ia akan mengembalikan buku yang dipinjam darinya. Buku apa yang dimaksud, dan milik siapa?
+[Putar rekaman](rekaman-revisi-20261204/78ca0dbb16e6438331a94ee5934778faa9170553b374d5e264edfce5b14d5d04.mp3)
 
-Apa yang keliru jika orang menyebut Fina pembuat ikatan hanya karena ia mengantar hadiah?
+**Naskah untuk kurator:** Maya meminjam buku kereta milik Tono, sedangkan Tono meminjam buku kapal milik Maya. “Besok kukembalikan buku keretamu,” kata Maya. “Aku juga akan mengembalikan yang kupinjam darimu,” jawab Tono sambil menunjukkan gambar kapal. Mereka lalu menyimpan buku pinjaman masing-masing di tas berbeda.
 
-A. Nuri hanya menerima ucapan terima kasih tanpa melakukan bagian pekerjaan apa pun.
-B. Udin menerima kotak dari Bu Rani sebelum Nuri mengikatnya.
-C. Pengantar terakhir berbeda dari pengikat: Fina mengantar, sedangkan Nuri mengikat pita dari Udin.
-D. Fina tidak pernah membawa hadiah ke meja Bu Rani.
+- **A.** buku kereta, milik Maya
+- **B.** buku kapal, milik Tono
+- **C.** buku kapal, milik Maya
+- **D.** buku kereta, milik Tono
 
-**Kunci: C.** Rangkaian memisahkan penyedia pita, pengikat, dan pengantar. Ucapan Fina juga mengakui hasil Nuri, sehingga tindakan membawa hadiah tidak cukup untuk memindahkan peran pengikat kepadanya.
+**Kunci: C.** Maya meminjam buku kereta dari Tono. Tono meminjam buku kapal dari Maya, lawan bicaranya saat mengatakan “darimu”.
 
-## 81. Sulit
+## 97. Sulit — ID 65034
 
-[Putar rekaman cerita](rekaman-final/061932de37a636b304c4dc0101df773853eaeea85247b2a85b949aa700af34b1.mp3)
+Jodi mengira Rika menolak ajakan menggambar. Dua bagian pesan mana menunjukkan bahwa Rika sebenarnya berniat datang kemudian?
+[Putar rekaman](rekaman-revisi-20261204/742d0e813a1e4a2c931d8658863e0c9b6786f1bca3978f25aa797e58b578a491.mp3)
 
-**Naskah rekaman untuk pemeriksa:** Mira berlatih memperkenalkan gambar di depan kelas. Adit duduk dekatnya sambil memegang kartu urutan cerita. Ketika Mira terdiam, Adit menunjuk gambar berikutnya tanpa berbicara. Mira meneruskan penjelasan. Saat guru menawarkan giliran kepada Adit, ia meminta menunggu sampai Mira selesai, lalu mengembalikan kartu kepadanya.
+**Naskah untuk kurator:** Jodi menyampaikan ajakan Sela agar Rika ikut menggambar bersama Lala. Rika masih menyelesaikan latihan musik. “Sampaikan aku datang setelah latihan, dan minta Lala menyisakan kertas,” kata Rika kepada Jodi. Jodi semula mengira Rika menolak karena belum bergerak menuju ruang gambar.
 
-Apa tujuan tindakan Adit yang paling didukung rangkaian cerita?
+- **A.** Rika masih berada di ruang musik dan Jodi belum pergi
+- **B.** Rika menyebut akan datang setelah latihan dan meminta Lala menyisakan kertas
+- **C.** Sela menyampaikan ajakan melalui Jodi dan Rika tetap berlatih
+- **D.** Lala akan menggambar dan Jodi sempat mengira Rika tidak ikut
 
-A. Membantu Mira melanjutkan penjelasan tanpa mengambil alih gilirannya.
-B. Mengganti Mira sebagai pembicara segera setelah Mira terdiam.
-C. Meminta Mira berhenti agar ia dapat membawa pulang gambar.
-D. Menguji apakah guru mengetahui siapa pemilik semua gambar.
+**Kunci: B.** Rika memberikan waktu kedatangannya serta meminta bahan untuk kegiatan nanti. Pesannya menunjukkan penundaan, bukan penolakan.
 
-**Kunci: A.** Gerakan menunjuk membantu Mira meneruskan urutan, sedangkan permintaan menunggu menjaga giliran Mira. Kedua bukti bersama lebih mendukung bantuan yang tidak mengambil alih daripada perebutan giliran atau urusan kepemilikan.
+## 98. Sulit — ID 65036
 
-## 82. Sulit
+Bima bertopi hijau, Arum bertopi biru. Ketika topi merah Dini tertiup angin, bagaimana kedua teman membantunya?
+[Putar rekaman](rekaman-revisi-20261204/40a1e5e5d0c283cc2b4f3d42bbb45ce2df24fccfaf16dde974596f1a7f8a4f82.mp3)
 
-[Putar rekaman cerita](rekaman-final/79ba467d2d501034dadb83605501cd70d96b683e87cde6d533dd2e5721c6d8ce.mp3)
+**Naskah untuk kurator:** Topi merah Dini tertiup angin ketika ia memegang buku. Bima, yang memakai topi hijau, berkata kepadanya, “Biar kuambilkan topimu.” Ia mengejar topi merah sampai dekat bangku. Arum menjaga buku Dini sambil tetap memakai topi birunya. Sesudah Bima kembali, Dini menerima topi dan buku dari dua teman itu.
 
-**Naskah rekaman untuk pemeriksa:** Arga ingin menunjukkan gambar kepada Nenek. Kak Rani bersedia mengantar setelah Ayah pulang. Mereka menunggu di rumah. Sebelum Ayah tiba, Nenek datang membawa buah. Arga segera membuka buku gambarnya di meja, dan Nenek duduk melihatnya. Kak Rani berhenti menyiapkan tas untuk kunjungan itu.
+- **A.** Arum mengejar topi merah Dini, Bima menjaga bukunya
+- **B.** Bima mengejar topi hijau miliknya dan Arum mencari topi biru
+- **C.** Bima mengejar topi merah Dini, Arum menjaga buku Dini
+- **D.** Dini mengejar topi sendiri, Bima dan Arum hanya menjaga buku
 
-Mengapa tujuan awal Arga dapat tercapai sebelum rencana perjalanan dilaksanakan?
+**Kunci: C.** Bima menawarkan untuk mengambil topi merah Dini. Arum sementara menjaga bukunya. Keduanya tetap memiliki peran dan topi masing-masing, bukan mengambil topi yang mereka pakai sendiri.
 
-A. Ayah sudah mengantar Arga lebih dahulu sehingga Kak Rani tidak perlu ikut.
-B. Nenek sudah melihat gambar itu sebelum Arga membuatnya.
-C. Nenek sudah datang dan melihat gambar di rumah Arga, sehingga perjalanan untuk menunjukkan gambar tidak diperlukan lagi.
-D. Arga membatalkan keinginan memperlihatkan gambar ketika menerima buah.
+## 99. Sulit — ID 65038
 
-**Kunci: C.** Tujuan Arga ialah memperlihatkan gambar kepada Nenek, bukan sekadar bepergian. Kedatangan Nenek dan tindakan melihat buku memenuhi tujuan itu di tempat berbeda, tanpa menunggu perjalanan bersama Kak Rani.
+Undangan Ratna dibawa Ayah ke kantor pos, sedangkan kartu Ari dibawa Ibu kepada Nenek. Penerimaan mana yang sudah pasti pada akhir cerita?
+[Putar rekaman](rekaman-revisi-20261204/98526a11ca2d66ca07ecb9a4ac2e5976a0557d7cbf153bf706cb223794667bf2.mp3)
 
-## 83. Sulit
+**Naskah untuk kurator:** Ratna membuat undangan untuk Kakek, Ari membuat kartu untuk Nenek. Ibu menulis alamat pada keduanya. Ayah membawa undangan Kakek ke kantor pos. Ibu membawa kartu Ari saat mengunjungi Nenek, yang langsung membacanya. Ratna menyimpan bukti pengiriman, sementara Ari bertanya bagian kartu mana yang disukai Nenek.
 
-[Putar rekaman cerita](rekaman-final/c68d692806cb4d0092354171c9b748e3de9a7cde6ee9605853e732b639b04365.mp3)
+- **A.** Kakek sudah menerima undangan, Nenek belum melihat kartunya
+- **B.** keduanya sudah menerima karena kedua benda dibawa keluar rumah
+- **C.** Nenek sudah menerima kartu Ari; penerimaan undangan oleh Kakek belum diketahui
+- **D.** keduanya belum menerima karena tidak ada yang membaca
 
-**Naskah rekaman untuk pemeriksa:** Bebek dan Kelinci menata piknik di padang. Ketika awan menghitam, Kambing menggulung alas mereka dan berjalan menjauh. Kelinci mengira piknik dibatalkan. Kambing justru membuka pintu pondok, menggelar alas di dalam, lalu memanggil kedua temannya sambil menunjukkan bekal yang tetap disiapkan.
+**Kunci: C.** Nenek langsung membaca kartu yang dibawa Ibu. Undangan Kakek baru diceritakan sampai kantor pos; penerimaannya belum disebutkan.
 
-Tindakan mana paling kuat menunjukkan Kambing mengubah tempat, bukan membatalkan piknik?
+## 100. Sulit — ID 65040
 
-A. Ia menggelar alas di pondok dan memanggil teman dengan bekal tetap disiapkan.
-B. Kelinci sempat mengira piknik dibatalkan ketika melihatnya pergi.
-C. Ia berjalan menjauh dari padang setelah menggulung alas.
-D. Awan menghitam sebelum Kambing memegang alas.
+Ani akhirnya dapat melanjutkan cerita dengan suaranya sendiri. Bagaimana Beni dan Caca membantu tanpa mengambil peran Ani sebagai pencerita?
+[Putar rekaman](rekaman-revisi-20261204/40602d48c528194ed2229ab393858feff9fc0af05cbefe02b8e56f699dacbc23.mp3)
 
-**Kunci: A.** Bagian awal dapat disalahpahami, tetapi tindakan selanjutnya menyediakan tempat dan mengajak melanjutkan dengan bekal. Bukti akhir menjelaskan tujuan perpindahan; dugaan Kelinci bukan fakta bahwa piknik dibatalkan.
+**Naskah untuk kurator:** Ani lupa urutan cerita saat latihan tampil. Beni menggambar tiga adegan lalu menaruhnya agar terlihat Ani. Caca memperlambat musik ketika Ani mengambil napas. Ani melihat gambar, lalu meneruskan cerita dengan suaranya sendiri. Guru memuji cara ketiganya bekerja, bukan hanya siapa yang mengucapkan kalimat.
 
-## 84. Sulit
+- **A.** Beni menggantikan semua ucapan Ani, Caca membaca naskah
+- **B.** Caca menyiapkan gambar, Beni menjadi pembaca utama
+- **C.** Beni menyiapkan gambar urutan, Caca memperlambat musik, Ani tetap bercerita
+- **D.** Beni dan Caca menunggu tanpa memberikan bantuan
 
-[Putar rekaman cerita](rekaman-final/be48ad6f891a5b489f19dfbf0a7678e1f4dea3d98b83d22bcc31488f53525eda.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Rina menggambar dengan pensil, Wira dengan krayon, Sasa dengan cat air. Rina pulang sebelum kegiatan mencuci alat dimulai. Hanya Wira dan Sasa masih di ruang ketika kuas dicuci dan diletakkan di rak. Wira kemudian mengunci pintu bersama Sasa.
-
-Apa batas simpulan tentang pencuci kuas?
-
-A. Sasa pasti mencuci sendiri karena ia menggunakan cat air.
-B. Wira pasti mencuci sendiri karena ia yang mengunci pintu.
-C. Rina sudah pulang; cerita belum memastikan apakah Wira, Sasa, atau keduanya yang mencuci.
-D. Rina pasti mencuci setelah pulang karena kuas sudah bersih.
-
-**Kunci: C.** Kepulangan Rina sebelum pencucian dan dua orang yang masih berada di ruang membatasi kemungkinan. Memakai cat air atau mengunci pintu belum menunjukkan pencuci: dapat salah satunya atau keduanya. Jadi tidak ada dasar memilih satu nama secara pasti.
-
-## 85. Sulit
-
-[Putar rekaman cerita](rekaman-final/502c9e7f0b6d13b335478f7339bb39066334368d949175b9d61452869eced7a5.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Kiki membacakan cerita Bebek menolong Kelinci menyeberangi genangan. Tono memilih menjadi penolong, Rara menjadi yang ditolong. Mereka berlatih sekali, lalu Tono dan Rara bertukar peran untuk latihan kedua. Kiki tetap membacakan cerita dari tempatnya, sementara kedua teman mengikuti bagian masing-masing.
-
-Pada latihan kedua, siapa memerankan Bebek dan siapa membacakan cerita?
-
-A. Rara memerankan Kelinci; Tono membacakan cerita.
-B. Kiki memerankan Bebek; Tono membacakan cerita.
-C. Rara memerankan Bebek; Kiki membacakan cerita.
-D. Tono memerankan Bebek; Rara membacakan cerita.
-
-**Kunci: C.** Penolong dalam cerita ialah Bebek sehingga awalnya dimainkan Tono. Pertukaran membuat Rara memerankan Bebek pada latihan kedua, sedangkan peran pembaca Kiki tidak ikut ditukar.
-
-## 86. Sulit
-
-[Putar rekaman cerita](rekaman-final/4f7da278d77f71ae507c7e8d044f90d934ba8635cb5ee74ddc60e2ed816599d5.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Beni menulis tiga petunjuk permainan di papan. Mira belum membaca papan. Rudi membacakan hanya petunjuk pertama kepadanya, lalu mengajaknya mulai. Mira mengikuti yang didengarnya, tetapi melewatkan giliran wajib pada petunjuk kedua. Beni menghentikan permainan. Rudi baru menyadari ia belum membacakan dua petunjuk lainnya dan meminta waktu menjelaskan.
-
-Mengapa menyebut Mira sengaja mengabaikan petunjuk kedua belum didukung cerita?
-
-A. Ia sudah membaca seluruh papan sendiri lalu menolak menjelaskan kepada Beni.
-B. Rudi sudah membacakan semua bagian dan Mira mengaku tidak mau mendengar.
-C. Ia belum menerima bagian itu dari Rudi; mengikuti satu petunjuk yang didengar belum berarti mengetahui dua lainnya.
-D. Beni belum pernah menulis petunjuk kedua sebelum permainan dimulai.
-
-**Kunci: C.** Informasi dari bacaan Rudi baru bagian pertama; Mira belum membaca papan yang memuat dua bagian lain. Pengakuan Rudi menunjukkan kekurangan penyampaian, bukan bukti Mira sudah mengetahui lalu sengaja mengabaikan petunjuk kedua.
-
-## 87. Sulit
-
-[Putar rekaman cerita](rekaman-final/78d7a5d9a7e0fc00d29bc663f773d804cbccb10533b535ff4b276c0a640edc7a.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Sebelum ditanya guru, Nisa menunduk sambil menggerakkan bibir pelan dan menunjuk urutan pada kartu ceritanya. Riko mengira ia belum siap. Ketika namanya dipanggil, Nisa menjelaskan urutan dengan kata sendiri tanpa membaca kartu. Seusai itu ia memasukkan kartunya ke tas.
-
-Dua bukti apa yang paling langsung melemahkan dugaan Riko?
-
-A. Riko melihat Nisa, lalu Nisa tetap mempunyai kartu.
-B. Guru memanggil nama dan kartu akhirnya disimpan.
-C. Nisa mengikuti urutan kartu dengan gerak bibir, lalu menjelaskan tanpa membaca kartu.
-D. Nisa menunduk dan Riko mempunyai dugaan tentangnya.
-
-**Kunci: C.** Menunduk atau suara pelan saja tidak menentukan kesiapan. Gerak mengikuti urutan kartu dan penjelasan mandiri sesudah dipanggil merupakan dua bukti yang lebih relevan daripada kehadiran kartu atau dugaan Riko.
-
-## 88. Sulit
-
-[Putar rekaman cerita](rekaman-final/7d167f75c2ba054d791cc3164dde861c2a69b4abe69f7d077f56cdbb155e41c5.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Pada Selasa Maya berjanji mengembalikan buku Danu esok hari. Rabu pagi ia meminta Sari menyampaikan bahwa pengembalian ditunda sampai Kamis. Sari menemui Danu, tetapi hanya mengulang rencana yang dibuat Selasa tanpa menyebut penundaan. Sampai Rabu sore Danu masih menunggu buku datang hari itu.
-
-Mengapa Danu menunggu pada hari yang berbeda dari rencana terbaru Maya?
-
-A. Ia menerima rencana Selasa yang menunjuk Rabu, tetapi belum mendapat perubahan ke Kamis.
-B. Ia sudah menyetujui Kamis, lalu Maya menggantinya kembali ke Selasa.
-C. Sari mengaku menjadi pemilik buku sehingga Danu tidak boleh menerimanya.
-D. Maya sudah menyerahkan buku kepada Danu pada Rabu pagi.
-
-**Kunci: A.** Kata esok pada Selasa merujuk Rabu. Maya kemudian mengubahnya menjadi Kamis, tetapi perubahan tidak tersampaikan. Harapan Danu mengikuti pesan lama, bukan bukti buku sudah diserahkan atau pemilik berganti.
-
-## 89. Sulit
-
-[Putar rekaman cerita](rekaman-final/3f465ed6083f297b48c5d372ae7570253c3bebeaabe980b9a32a23b286abfccd.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Awan berkata kepada Riko, “Aku menunggumu di perpustakaan setelah makan siang.” Sinta mendengar dari dekat pintu dan mengira dirinya yang ditunggu. Saat makan siang Riko mengingatkan Awan tentang janji itu. Awan mengangguk, sedangkan Sinta baru bertanya apakah ia juga boleh ikut.
-
-Apa yang menunjukkan bahwa Sinta belum termasuk dalam janji awal?
-
-A. Ucapan Awan ditujukan kepada Riko, dan Sinta kemudian baru meminta ikut.
-B. Riko dan Sinta sama-sama mengenal Awan di sekolah.
-C. Awan akan datang ke perpustakaan sesudah makan siang.
-D. Sinta berada dekat pintu ketika mendengar suara Awan.
-
-**Kunci: A.** Lawan bicara menentukan rujukan mu pada menunggumu. Permintaan Sinta untuk ikut merupakan langkah baru, bukan bukti ia sudah menjadi orang yang dituju dalam janji Awan kepada Riko.
-
-## 90. Sulit
-
-[Putar rekaman cerita](rekaman-final/aae3826dd48921555d056c47038c1e3b0ea9b4d9ad243a11075d04e97d462fdb.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Lala menyampaikan petunjuk Nenek kepada Dito: air ditambah sedikit demi sedikit sampai adonan cukup lembut. Dito menulis semua air harus dituang sekaligus. Saat mencoba bersama Nenek, adonan sudah lembut meski air masih tersisa. Lala menunjuk sisa itu dan mengingatkan batas penambahan. Dito mengambil penghapus.
-
-Bagian catatan Dito mana yang mengubah maksud petunjuk?
-
-A. Menyebut air membuat petunjuk berubah menjadi larangan menggunakan air.
-B. Menuang semua sekaligus menghapus cara bertahap dan batas berhenti saat adonan sudah cukup.
-C. Mengambil penghapus membuktikan Dito sudah memasak adonan sendiri.
-D. Petunjuk Nenek meminta air tidak pernah ditambah meski adonan belum lembut.
-
-**Kunci: B.** Petunjuk mempunyai cara dan batas: bertahap, berhenti ketika cukup. Tulisan Dito menghilangkan keduanya. Penjelasan Lala tentang sisa air menegaskan bahwa tidak semua air harus masuk untuk mengikuti maksud Nenek.
-
-## 91. Sulit
-
-[Putar rekaman cerita](rekaman-final/dc7c4f330abef14102c433ba0044c6844c46b7071e909ebd7821c16ae998b4ff.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Kinan menemukan kunci di taman dan menunjukkannya kepada Rafi. Kinan menyerahkan kunci itu kepada Rafi, lalu berlari memanggil Pak Budi. Rafi tetap menunggu di tempat teduh sambil memegang kunci. Ketika Pak Budi datang bersama Kinan, ia semula mengira Rafi penemunya karena melihat kunci di tangan Rafi.
-
-Penjelasan apa yang membetulkan dugaan Pak Budi tanpa menghapus bantuan Rafi?
-
-A. Rafi menemukan dan Kinan hanya lewat karena kunci terakhir dipegang Rafi.
-B. Pak Budi menemukan kunci sebelum kedua anak datang ke taman.
-C. Kinan menjaga kunci sepanjang waktu sehingga Rafi tidak pernah membantu.
-D. Kinan menemukan, sedangkan Rafi menjaga selama Kinan pergi memanggil Pak Budi.
-
-**Kunci: D.** Pemegang saat petugas datang tidak otomatis penemu. Urutan menunjukkan penemuan oleh Kinan lalu pembagian peran: Kinan mencari bantuan, Rafi menjaga benda. Keduanya membantu dengan cara berbeda.
-
-## 92. Sulit
-
-[Putar rekaman cerita](rekaman-final/b32d956b82b663da50dbbc5d9d3ba4b6b47562fa915251a7339dce57e886df66.mp3)
-
-**Naskah rekaman untuk pemeriksa:** “Kemarin aku mengembalikan bukumu kepada kakakmu,” kata Maya kepada Tia. Kakak Tia bernama Danu. Hari ini Danu menyerahkan buku itu kepada Tia. Tia kemudian menemui Ibu untuk menceritakannya.
-
-Saat bercerita kepada Ibu, Tia menyebut dirinya aku. Kalimat mana tetap sesuai kejadian kemarin?
-
-A. “Kemarin Danu mengembalikan buku Maya kepada kakakku.”
-B. “Kemarin kakakku Maya mengembalikan buku Danu kepadaku.”
-C. “Kemarin aku mengembalikan buku Maya kepada Danu.”
-D. “Kemarin Maya mengembalikan bukuku kepada kakakku, Danu.”
-
-**Kunci: D.** Maya semula berbicara kepada Tia, sehingga bukumu dan kakakmu merujuk milik serta kakak Tia. Saat Tia yang bercerita, rujukan berubah menjadi bukuku/kakakku, sedangkan pelaku Maya dan penerima kemarin Danu tetap.
-
-## 93. Sulit
-
-[Putar rekaman cerita](rekaman-final/1f298f6e466b04f6722fefc106610db86b7b450004b44d1e35628043a3cb4959.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Seno dan Vina berlatih percakapan berdua. Sari menunggu untuk membacakan puisi penutup. “Aku mulai setelah kalian selesai,” kata Sari kepada kedua temannya. Seno berhenti sebentar untuk mengingat kalimat, tetapi Vina masih menunggu jawabannya. Sari tetap memegang naskah dan belum maju.
-
-Mengapa berhentinya Seno sebentar belum menjadi saat Sari mulai?
-
-A. Kalian hanya merujuk Seno, sehingga Vina tidak perlu menyelesaikan percakapannya.
-B. Kalian merujuk Seno dan Vina; percakapan keduanya belum selesai karena Vina masih menunggu jawaban.
-C. Kalian merujuk Seno dan Vina, tetapi setiap berhenti sebentar berarti seluruh percakapan selesai.
-D. Sari menolak membacakan puisi penutup karena tidak segera maju.
-
-**Kunci: B.** Sari memberi batas sesudah dua temannya selesai, bukan sekadar setelah ada jeda suara. Vina masih menunggu jawaban menunjukkan percakapan belum berakhir; menunggu sesuai batas itu bukan penolakan tampil.
-
-## 94. Sulit
-
-[Putar rekaman cerita](rekaman-final/8e6f39ef3e75607f52d3f71d942238520a686875c1524976af3235ef90385bcb.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Semut meninggalkan remah di atas batu untuk memanggil temannya. Kupu-kupu melihat remah itu, tetapi terus terbang tanpa menyentuhnya. Ketika Semut kembali, remah sudah dekat sarang. Ia berterima kasih kepada Kupu-kupu karena mengira dialah pemindahnya, sementara Kupu-kupu menjelaskan ia hanya melihat dari atas.
-
-Kesimpulan mana menjaga apa yang diketahui dan apa yang masih belum jelas?
-
-A. Remah tidak pernah berpindah karena Kupu-kupu tidak menyentuhnya.
-B. Kupu-kupu bukan pemindah menurut cerita; siapa yang memindahkan belum diceritakan, meski remah sudah berpindah.
-C. Semut pasti memindahkan ketika sedang pergi memanggil teman.
-D. Kupu-kupu pasti memindahkan karena Semut mengucapkan terima kasih kepadanya.
-
-**Kunci: B.** Perpindahan benda terbukti dari dua tempat, tetapi ucapan terima kasih Semut berangkat dari dugaan. Kupu-kupu tidak menyentuh remah dan tidak ada pelaku lain disebut, sehingga identitas pemindah belum dapat ditetapkan tanpa menghapus peristiwa perpindahannya.
-
-## 95. Sulit
-
-[Putar rekaman cerita](rekaman-final/8bde1a8c5b7853ad2cad794b61918141c8b7a413d4b267f9dc3652f296859321.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Nuri meminjam buku Arum sampai Jumat. Kamis ia sempat meninggalkannya di bangku dan panik ketika buku tak terlihat. Ia segera memberi tahu Arum, lalu mencarinya bersama petugas hingga ditemukan. Jumat pagi Nuri mengembalikan buku itu dalam keadaan utuh. Arum mencatat kesalahan meninggalkan dan usaha Nuri memperbaikinya.
-
-Mengapa penilaian “Nuri sama sekali tidak peduli pada buku” terlalu jauh dari seluruh cerita?
-
-A. Selain melakukan kesalahan, Nuri melapor, ikut mencari, dan mengembalikan utuh sesuai waktu.
-B. Karena buku milik Arum, semua tindakan Nuri tidak berkaitan dengan tanggung jawab pinjaman.
-C. Karena buku akhirnya ditemukan, kejadian meninggalkannya pasti tidak pernah terjadi.
-D. Karena petugas membantu, Nuri tidak melakukan bagian pencarian apa pun.
-
-**Kunci: A.** Penilaian menyeluruh mengabaikan beberapa tindakan setelah kesalahan: melapor, mencari, dan mengembalikan. Mengakui upaya itu tidak menghapus kesalahan, tetapi membuat klaim sama sekali tidak peduli tidak sesuai seluruh bukti.
-
-## 96. Sulit
-
-[Putar rekaman cerita](rekaman-final/78ca0dbb16e6438331a94ee5934778faa9170553b374d5e264edfce5b14d5d04.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Maya meminjam buku kereta milik Tono, sedangkan Tono meminjam buku kapal milik Maya. “Besok kukembalikan buku keretamu,” kata Maya. “Aku juga akan mengembalikan yang kupinjam darimu,” jawab Tono sambil menunjukkan gambar kapal. Mereka lalu menyimpan buku pinjaman masing-masing di tas berbeda.
-
-Saat Tono menyebut yang kupinjam darimu, buku dan tujuan pengembalian yang dimaksud ialah ....
-
-A. buku kapal, dikembalikan kepada Tono sendiri.
-B. buku kereta, dikembalikan kepada Maya.
-C. buku kapal, dikembalikan kepada Maya.
-D. buku kereta, dikembalikan kepada Tono sendiri.
-
-**Kunci: C.** Tono berbicara kepada Maya, sehingga darimu menunjuk Maya. Buku yang dipinjam Tono dari Maya ialah buku kapal, sesuai gambar yang ditunjukkan; buku kereta justru dipinjam Maya dari Tono.
-
-## 97. Sulit
-
-[Putar rekaman cerita](rekaman-final/742d0e813a1e4a2c931d8658863e0c9b6786f1bca3978f25aa797e58b578a491.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Jodi menyampaikan ajakan Sela agar Rika ikut menggambar bersama Lala. Rika masih menyelesaikan latihan musik. “Sampaikan aku datang setelah latihan, dan minta Lala menyisakan kertas,” kata Rika kepada Jodi. Jodi semula mengira Rika menolak karena belum bergerak menuju ruang gambar.
-
-Apa yang paling kuat menunjukkan Rika menunda kedatangan, bukan menolak ajakan?
-
-A. Sela meminta Jodi menjadi pembawa pesan kepada Rika.
-B. Ia menentukan waktu sesudah latihan dan meminta kertas disisakan untuk dipakai nanti.
-C. Ia berada di ruang musik ketika Jodi menyampaikan ajakan.
-D. Jodi sempat menduga ia menolak karena belum pergi.
-
-**Kunci: B.** Dua tindakan Rika merujuk keterlibatan mendatang: menyebut waktu datang dan menyiapkan bagian bahan. Tempatnya sekarang atau dugaan Jodi tidak cukup menentukan penolakan; keterlambatan bergerak mempunyai alasan yang dijelaskan.
-
-## 98. Sulit
-
-[Putar rekaman cerita](rekaman-final/40a1e5e5d0c283cc2b4f3d42bbb45ce2df24fccfaf16dde974596f1a7f8a4f82.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Topi merah Dini tertiup angin ketika ia memegang buku. Bima, yang memakai topi hijau, berkata kepadanya, “Biar kuambilkan topimu.” Ia mengejar topi merah sampai dekat bangku. Arum menjaga buku Dini sambil tetap memakai topi birunya. Sesudah Bima kembali, Dini menerima topi dan buku dari dua teman itu.
-
-Siapa membantu mengambil topi dan siapa menjaga buku, tanpa menukar warna topi mereka sendiri?
-
-A. Arum mengambil topi merah; Bima menjaga buku sambil memakai topi biru.
-B. Bima mengambil topi hijau miliknya; Dini menjaga buku Arum.
-C. Bima mengambil topi merah Dini; Arum menjaga buku sambil memakai topi biru.
-D. Dini mengambil topi biru; Arum memakai topi merah Bima.
-
-**Kunci: C.** Ucapan topimu oleh Bima ditujukan kepada Dini dan diikuti pengejaran topi merah. Bima tetap pemakai hijau, sedangkan Arum berperan menjaga buku dengan topi biru; penolong tidak harus menjadi pemilik benda yang diambilkan.
-
-## 99. Sulit
-
-[Putar rekaman cerita](rekaman-final/98526a11ca2d66ca07ecb9a4ac2e5976a0557d7cbf153bf706cb223794667bf2.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Ratna membuat undangan untuk Kakek, Ari membuat kartu untuk Nenek. Ibu menulis alamat pada keduanya. Ayah membawa undangan Kakek ke kantor pos. Ibu membawa kartu Ari saat mengunjungi Nenek, yang langsung membacanya. Ratna menyimpan bukti pengiriman, sementara Ari bertanya bagian kartu mana yang disukai Nenek.
-
-Penerimaan mana sudah dipastikan, dan penerimaan mana belum?
-
-A. Nenek belum menerima apa pun karena hanya petugas pos yang dapat menyerahkan kartu.
-B. Kakek sudah menerima kartu Ari; Nenek belum menerima undangan Ratna.
-C. Nenek sudah menerima kartu Ari; penerimaan undangan Ratna oleh Kakek belum diketahui.
-D. Kakek dan Nenek pasti sudah menerima karena dua benda telah dibawa keluar rumah.
-
-**Kunci: C.** Nenek langsung membaca kartu yang dibawa Ibu, sehingga penerimaannya nyata. Membawa undangan ke kantor pos baru tahap pengiriman dan belum membuktikan Kakek sudah menerimanya; pembuat kedua benda juga perlu tetap dibedakan.
-
-## 100. Sulit
-
-[Putar rekaman cerita](rekaman-final/40602d48c528194ed2229ab393858feff9fc0af05cbefe02b8e56f699dacbc23.mp3)
-
-**Naskah rekaman untuk pemeriksa:** Ani lupa urutan cerita saat latihan tampil. Beni menggambar tiga adegan lalu menaruhnya agar terlihat Ani. Caca memperlambat musik ketika Ani mengambil napas. Ani melihat gambar, lalu meneruskan cerita dengan suaranya sendiri. Guru memuji cara ketiganya bekerja, bukan hanya siapa yang mengucapkan kalimat.
-
-Mengapa menyebut Ani menyelesaikan penampilan tanpa bantuan kurang tepat?
-
-A. Caca menjadi pembaca cerita utama setelah musik diperlambat.
-B. Beni mengucapkan semua kalimat Ani sehingga Ani tidak pernah berbicara.
-C. Beni memberi pengingat melalui gambar dan Caca menyesuaikan musik, meski Ani tetap yang bercerita.
-D. Guru menggambar adegan dan memainkan musik menggantikan ketiga anak.
-
-**Kunci: C.** Tindakan dua teman membantu Ani mengingat dan mendapat waktu melanjutkan. Bantuan tidak harus berupa mengucapkan kalimat menggantikannya; cerita mempertahankan peran Ani sebagai pembicara sekaligus kontribusi Beni/Caca.
+**Kunci: C.** Gambar Beni membantu Ani mengingat urutan adegan. Caca memberikan waktu dengan memperlambat musik. Ani sendiri yang meneruskan cerita.

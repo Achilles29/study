@@ -1,1341 +1,1143 @@
-# Atletik dasar — kelas 4 SD
+# Atletik dasar — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Pilihan ganda ini melatih pemahaman dan penalaran atas teks. Keterampilan menulis atau menceritakan kembali secara mandiri tetap memerlukan tugas praktik.
 
-Pada pengenalan atletik, guru menyiapkan tiga pos: berlari pada lintasan, melompat ke area pendaratan yang diperiksa, dan melempar bola lunak ke sektor kosong. Tugas dilakukan bergiliran dengan pendampingan. Bola lunak menjadi alat lempar untuk tugas yang diarahkan guru.
+## 1. Mudah — ID 71860
 
-Tiga jenis aktivitas yang dikenalkan ialah ...
+Saat pengenalan atletik, guru menyediakan pos lari, pos lompat, dan pos lempar bola lunak. Persamaan ketiga kegiatan itu ialah ...
 
-A. menangkap, memasak dan menulis
-B. menggiring, menyundul dan menyelam
-C. memukul, berenang dan mendayung
-D. lari, lompat dan lempar
+- **A.** Ketiganya harus dilakukan sambil membawa bola.
+- **B.** Ketiganya merupakan permainan yang memakai raket.
+- **C.** Ketiganya mempunyai hasil yang selalu diukur dengan kilogram.
+- **D.** Ketiganya termasuk kelompok keterampilan gerak dasar atletik.
 
-**Kunci: D.** Tiga pos secara langsung memuat lari, lompat dan lempar sebagai pengenalan atletik.
+**Kunci: D.** Lari, lompat, dan lempar merupakan kelompok gerak dasar yang dikenalkan dalam atletik.
 
-## 2. Mudah
+## 2. Mudah — ID 71862
 
-Pada pengenalan atletik, guru menyiapkan tiga pos: berlari pada lintasan, melompat ke area pendaratan yang diperiksa, dan melempar bola lunak ke sektor kosong. Tugas dilakukan bergiliran dengan pendampingan. Bola lunak menjadi alat lempar untuk tugas yang diarahkan guru.
+Rani akan mengikuti lomba lari pendek kelas. Tempat yang digunakan untuk bergerak dari garis mulai hingga garis akhir disebut ...
 
-Alat lempar yang disebut pada kegiatan ialah ...
+- **A.** Lintasan lari.
+- **B.** Area pendaratan lompat.
+- **C.** Sektor lempar.
+- **D.** Ruang penyimpanan alat.
 
-A. bola lunak
-B. batu tajam
-C. semua benda di halaman
-D. alat lempar berat
+**Kunci: A.** Lintasan lari adalah jalur yang digunakan pelari sampai garis akhir.
 
-**Kunci: A.** Guru menetapkan bola lunak untuk tugas ini. Nama pos lempar tidak menjadi izin menggunakan benda apa saja.
+## 3. Mudah — ID 71864
 
-## 3. Mudah
+Dalam kegiatan lompat dengan pengawasan guru, tempat yang telah diperiksa dan disiapkan untuk akhir gerakan lompat disebut ...
 
-Pada pengenalan atletik, guru menyiapkan tiga pos: berlari pada lintasan, melompat ke area pendaratan yang diperiksa, dan melempar bola lunak ke sektor kosong. Tugas dilakukan bergiliran dengan pendampingan. Bola lunak menjadi alat lempar untuk tugas yang diarahkan guru.
+- **A.** Garis mulai lari.
+- **B.** Pos penyimpanan bola.
+- **C.** Lintasan estafet.
+- **D.** Area pendaratan.
 
-Area pendaratan digunakan pada pos ...
+**Kunci: D.** Area pendaratan merupakan ruang yang ditetapkan untuk menerima akhir lompatan.
 
-A. menulis saja
-B. lari saja
-C. menggambar saja
-D. lompat
+## 4. Mudah — ID 71866
 
-**Kunci: D.** Pendaratan adalah bagian kegiatan lompat pada rancangan yang disebut.
+Guru akan memulai latihan lempar bola lunak. Seorang peserta masih berada di area sasaran. Apa yang harus dilakukan?
 
-## 4. Mudah
+- **A.** Menunggu arahan guru sampai area kosong.
+- **B.** Memulai lemparan karena gilirannya sudah tiba.
+- **C.** Meminta peserta mengambil bola saat ia mulai melempar.
+- **D.** Mengubah sasaran ke arah teman yang menunggu.
 
-Pada pengenalan atletik, guru menyiapkan tiga pos: berlari pada lintasan, melompat ke area pendaratan yang diperiksa, dan melempar bola lunak ke sektor kosong. Tugas dilakukan bergiliran dengan pendampingan. Bola lunak menjadi alat lempar untuk tugas yang diarahkan guru.
+**Kunci: A.** Area harus bebas dari orang ketika latihan lempar berlangsung; tunggu sampai guru menyatakan aman.
 
-Sektor kosong penting pada pos lempar agar ...
+## 5. Mudah — ID 71868
 
-A. jalur benda tidak diarahkan kepada orang
-B. semua anak mengambil alat bersamaan
-C. giliran tidak perlu diatur
-D. bola selalu dilempar paling kuat
+Dua peserta mendapat giliran lompat secara berurutan. Bagaimana peserta kedua menghormati giliran pertama?
 
-**Kunci: A.** Ruang kosong mendukung penggunaan yang aman sesuai arahan, bukan tuntutan kekuatan tertinggi.
+- **A.** Maju ke area pendaratan sebelum peserta pertama selesai.
+- **B.** Menunggu di tempat yang ditetapkan sampai dipanggil guru.
+- **C.** Memindahkan tanda peserta pertama agar gilirannya lebih dekat.
+- **D.** Mencatat hasil sendiri sebelum mencoba.
 
-## 5. Mudah
+**Kunci: B.** Menunggu giliran menjaga kelancaran, keadilan dan keamanan bagi kedua peserta.
 
-Pada pengenalan atletik, guru menyiapkan tiga pos: berlari pada lintasan, melompat ke area pendaratan yang diperiksa, dan melempar bola lunak ke sektor kosong. Tugas dilakukan bergiliran dengan pendampingan. Bola lunak menjadi alat lempar untuk tugas yang diarahkan guru.
+## 6. Mudah — ID 71870
 
-Cara mengikuti pos dalam cerita ialah ...
 
-A. memulai saat teman masih di jalur
-B. bergiliran dengan pendampingan
-C. mengambil semua alat lalu berlari
-D. berpencar sendiri tanpa arahan
 
-**Kunci: B.** Rencana menegaskan giliran serta pendampingan sebagai bagian pelaksanaan ketiga pos.
+![Kartu pengalaman](gambar/atletik-posisi-start.png)
 
-## 6. Mudah
+ Tiga posisi kaki P, Q, R digambarkan sebelum tanda mulai. Aturan permainan menyatakan seluruh bagian kedua kaki harus berada di belakang garis merah. Posisi siapa yang memenuhi aturan?
 
+- **A.** P.
+- **B.** Q.
+- **C.** R.
+- **D.** P dan Q.
 
+**Kunci: A.** Kedua kaki P berada seluruhnya di kiri garis, yaitu sisi belakang. Kaki Q melintasi garis dan R berada di depan.
 
-![Ilustrasi soal](gambar/atletik-posisi-start.png)
+## 7. Mudah — ID 71872
 
- Pada permainan start, seluruh kaki harus berada di belakang garis sebelum tanda mulai. Posisi P seluruhnya di belakang; Q menyentuh dan melewati garis; R seluruhnya di depan. Guru memberi tanda mulai dengan kartu hijau setelah semua siap. Gambar menunjukkan posisi contoh sebelum tanda.
+Dalam gambar, garis merah memisahkan bagian belakang dan depan. Posisi manakah yang memperlihatkan kedua kaki seluruhnya di depan garis? 
 
-Posisi yang sudah memenuhi batas kaki ialah ...
+![Kartu pengalaman](gambar/atletik-posisi-start.png)
 
-A. P
-B. Q
-C. R
-D. Q dan R
 
-**Kunci: A.** P seluruhnya di belakang garis sesuai ketentuan. Q dan R mempunyai bagian kaki di depan garis.
 
-## 7. Mudah
+- **A.** P.
+- **B.** Q.
+- **C.** P dan R.
+- **D.** R.
 
+**Kunci: D.** Bentuk kaki R berada di kanan garis seluruhnya, sesuai keterangan depan garis.
 
+## 8. Mudah — ID 71874
 
-![Ilustrasi soal](gambar/atletik-posisi-start.png)
 
- Pada permainan start, seluruh kaki harus berada di belakang garis sebelum tanda mulai. Posisi P seluruhnya di belakang; Q menyentuh dan melewati garis; R seluruhnya di depan. Guru memberi tanda mulai dengan kartu hijau setelah semua siap. Gambar menunjukkan posisi contoh sebelum tanda.
 
-Tanda mulai pada permainan ini ialah ...
+![Kartu pengalaman](gambar/atletik-posisi-start.png)
 
-A. siapa yang paling cepat bersuara
-B. kartu yang dipilih pemain sendiri
-C. warna sepatu pemain
-D. kartu hijau dari guru
+ Sebelum mulai, guru meminta peserta yang posisinya tepat melintasi garis merah untuk bergerak kembali ke belakang garis. Contoh posisi mana yang perlu mendapat petunjuk tersebut?
 
-**Kunci: D.** Aturan contoh menyebut kartu hijau dari guru, bukan tanda umum semua cabang atau pilihan sepihak.
+- **A.** P.
+- **B.** Q.
+- **C.** R.
+- **D.** P dan Q.
 
-## 8. Mudah
+**Kunci: B.** Gambar menunjukkan kaki Q menutupi atau melewati garis merah. R seluruhnya di depan, bukan tepat melintasi garis; P di belakang.
 
+## 9. Mudah — ID 71876
 
+Panah pada gambar menunjukkan arah lari setelah tanda mulai. Jika pemain bergeser dari depan garis menuju belakang garis untuk menyiapkan posisi, arah perpindahannya adalah ... 
 
-![Ilustrasi soal](gambar/atletik-posisi-start.png)
+![Kartu pengalaman](gambar/atletik-posisi-start.png)
 
- Pada permainan start, seluruh kaki harus berada di belakang garis sebelum tanda mulai. Posisi P seluruhnya di belakang; Q menyentuh dan melewati garis; R seluruhnya di depan. Guru memberi tanda mulai dengan kartu hijau setelah semua siap. Gambar menunjukkan posisi contoh sebelum tanda.
 
-Posisi Q perlu diperbaiki karena ...
 
-A. Q tidak mempunyai nama
-B. kaki belum seluruhnya di belakang garis
-C. Q selalu dilarang ikut selamanya
-D. garis hanya berlaku untuk P
+- **A.** Ke kanan pada gambar.
+- **B.** Ke atas pada gambar.
+- **C.** Ke bawah pada gambar.
+- **D.** Ke kiri pada gambar.
 
-**Kunci: B.** Kesalahan ada pada posisi saat persiapan. Perbaikan tidak berarti larangan ikut selamanya atau penghapusan giliran.
+**Kunci: D.** Keterangan depan berada di kanan dan belakang di kiri. Berpindah dari depan ke belakang berarti ke kiri.
 
-## 9. Mudah
+## 10. Mudah — ID 71878
 
 
 
-![Ilustrasi soal](gambar/atletik-posisi-start.png)
+![Kartu pengalaman](gambar/atletik-posisi-start.png)
 
- Pada permainan start, seluruh kaki harus berada di belakang garis sebelum tanda mulai. Posisi P seluruhnya di belakang; Q menyentuh dan melewati garis; R seluruhnya di depan. Guru memberi tanda mulai dengan kartu hijau setelah semua siap. Gambar menunjukkan posisi contoh sebelum tanda.
+ Dari ilustrasi posisi P, Q, dan R, informasi manakah yang tidak dapat diketahui?
 
-Sebelum tanda, anak perlu ...
+- **A.** Letak garis batas berwarna merah.
+- **B.** Posisi kaki R terhadap garis.
+- **C.** Arah lari yang ditunjukkan panah.
+- **D.** Siapa yang akan menempuh lintasan paling cepat setelah tanda mulai.
 
-A. menutup garis dengan alat
-B. berlari mendahului semua teman
-C. mengubah warna kartu guru
-D. menyiapkan posisi sesuai batas dan arahan
+**Kunci: D.** Ilustrasi hanya menggambarkan posisi sebelum mulai. Tidak ada hasil pengukuran waktu atau kemampuan lari ketiga peserta.
 
-**Kunci: D.** Kesiapan sebelum mulai mencakup posisi serta pemahaman petunjuk, bukan bergerak sebelum tanda.
+## 11. Mudah — ID 71880
 
-## 10. Mudah
+Sebuah kelompok berlari bergantian. Pelari pertama menyerahkan penanda kepada pelari berikutnya sesuai aturan. Kegiatan ini dikenal sebagai ...
 
+- **A.** Estafet.
+- **B.** Lompat jauh.
+- **C.** Lempar sasaran.
+- **D.** Senam lantai.
 
+**Kunci: A.** Estafet melibatkan peserta yang melakukan bagian tugas secara bergiliran dan meneruskan penanda menurut aturan.
 
-![Ilustrasi soal](gambar/atletik-posisi-start.png)
+## 12. Mudah — ID 71882
 
- Pada permainan start, seluruh kaki harus berada di belakang garis sebelum tanda mulai. Posisi P seluruhnya di belakang; Q menyentuh dan melewati garis; R seluruhnya di depan. Guru memberi tanda mulai dengan kartu hijau setelah semua siap. Gambar menunjukkan posisi contoh sebelum tanda.
+Guru mencatat lama perjalanan dari garis awal ke garis akhir menggunakan stopwatch. Satuan yang sesuai untuk lama perjalanan adalah ...
 
-Gambar ini paling langsung memberi informasi tentang ...
+- **A.** Sentimeter.
+- **B.** Detik.
+- **C.** Liter.
+- **D.** Kilogram.
 
-A. kecepatan semua anak sepanjang lomba
-B. kesehatan semua peserta
-C. hasil seluruh pertandingan nyata
-D. posisi kaki terhadap garis sebelum mulai
+**Kunci: B.** Stopwatch mengukur selang waktu, yang dapat dinyatakan dalam detik.
 
-**Kunci: D.** Satu gambar posisi tidak memberikan data kecepatan atau penilaian menyeluruh di luar bagian yang ditunjukkan.
+## 13. Mudah — ID 71884
 
-## 11. Mudah
+Pada data satu lintasan yang sama, P selesai dalam 12 detik dan Q dalam 14 detik dengan cara ukur sama. Siapa lebih cepat pada percobaan tersebut?
 
-Pada latihan menempuh lintasan sama, A mencatat 8 detik dan B 10 detik. Pengukuran memakai awal dan akhir yang sama. Dalam tugas ini, waktu lebih sedikit berarti menempuh lintasan lebih cepat. Catatan hanya untuk percobaan tersebut.
+- **A.** P.
+- **B.** Q.
+- **C.** Keduanya sama.
+- **D.** Tidak ada data waktu.
 
-Siapa menempuh lintasan lebih cepat pada data itu?
+**Kunci: A.** P memerlukan waktu lebih sedikit, 12 dibanding 14 detik, untuk lintasan dan cara ukur yang sama.
 
-A. A
-B. tidak ada waktu yang diberikan
-C. B
-D. keduanya sama
+## 14. Mudah — ID 71886
 
-**Kunci: A.** A membutuhkan8 detik, lebih sedikit daripada10 untuk jarak serta cara ukur yang sama.
+Ketika menilai hasil lompat jauh dalam permainan modifikasi, guru mencatat seberapa jauh tanda pendaratan dari garis awal yang ditetapkan. Alat ukur yang sesuai ialah ...
 
-## 12. Mudah
+- **A.** Stopwatch.
+- **B.** Meteran.
+- **C.** Timbangan.
+- **D.** Gelas ukur.
 
-Pada latihan menempuh lintasan sama, A mencatat 8 detik dan B 10 detik. Pengukuran memakai awal dan akhir yang sama. Dalam tugas ini, waktu lebih sedikit berarti menempuh lintasan lebih cepat. Catatan hanya untuk percobaan tersebut.
+**Kunci: B.** Meteran mengukur panjang atau jarak antara dua titik. Hasil lompat dalam contoh dinilai berdasarkan jarak.
 
-Selisih waktu kedua hasil ialah ...
+## 15. Mudah — ID 71888
 
-A. 8 detik
-B. 2 detik
-C. 18 detik
-D. 10 detik
+Lompatan Rika pada percobaan kedua masih lebih pendek daripada yang ia harapkan. Tindakan yang menunjukkan semangat belajar adalah ...
 
-**Kunci: B.** Perbedaan10−8=2 detik. Menjumlah dua waktu tidak memberikan selisih.
+- **A.** Menghapus hasil teman dari catatan.
+- **B.** Meminta teman sengaja mengurangi hasilnya.
+- **C.** Menolak semua giliran berikut karena belum berhasil sekali.
+- **D.** Mendengarkan masukan guru dan mencoba lagi bila sudah siap.
 
-## 13. Mudah
+**Kunci: D.** Keterampilan dipelajari melalui kesempatan, masukan dan percobaan yang aman, bukan mengubah hasil orang lain.
 
-Pada latihan menempuh lintasan sama, A mencatat 8 detik dan B 10 detik. Pengukuran memakai awal dan akhir yang sama. Dalam tugas ini, waktu lebih sedikit berarti menempuh lintasan lebih cepat. Catatan hanya untuk percobaan tersebut.
+## 16. Mudah — ID 71890
 
-Satuan pada catatan ini ialah ...
+Pada pembelajaran lompat, guru menjelaskan istilah tolakan dan pendaratan. Pendaratan terjadi ketika ...
 
-A. detik
-B. kilogram
-C. liter
-D. meter
+- **A.** Tubuh kembali menyentuh area yang disiapkan setelah melompat.
+- **B.** Peserta baru mendengarkan petunjuk di ruang tunggu.
+- **C.** Peserta mengambil penanda estafet.
+- **D.** Guru menyiapkan meteran sebelum kegiatan.
 
-**Kunci: A.** Data menyebut lama tempuh dengan detik, berbeda dari jarak atau ukuran bahan.
+**Kunci: A.** Pendaratan merupakan bagian akhir gerak melompat ketika tubuh kembali menyentuh permukaan.
 
-## 14. Mudah
+## 17. Mudah — ID 71892
 
-Pada latihan menempuh lintasan sama, A mencatat 8 detik dan B 10 detik. Pengukuran memakai awal dan akhir yang sama. Dalam tugas ini, waktu lebih sedikit berarti menempuh lintasan lebih cepat. Catatan hanya untuk percobaan tersebut.
+Sebelum latihan lari dimulai, guru meminta murid memeriksa tali sepatu dan memperhatikan kondisi lintasan. Tujuan langkah itu adalah ...
 
-Apa yang dibuat sama untuk membantu perbandingan?
+- **A.** Menentukan pemenang sebelum berlari.
+- **B.** Membuat semua peserta mempunyai waktu yang sama.
+- **C.** Mengganti garis akhir dengan sepatu peserta.
+- **D.** Membantu mempersiapkan kegiatan yang aman.
 
-A. semua nama peserta
-B. lintasan dan batas awal/akhir ukur
-C. jumlah keluarga setiap anak
-D. semua kondisi pada seluruh hari di dunia
+**Kunci: D.** Perlengkapan dan ruang yang sesuai membantu kegiatan berlangsung aman; pemenang tidak dapat ditentukan dari persiapan saja.
 
-**Kunci: B.** Kesamaan lintasan serta cara ukur memberikan dasar perbandingan percobaan yang disebut, bukan jaminan semua kondisi selamanya sama.
+## 18. Mudah — ID 71894
 
-## 15. Mudah
+Dalam lari pendek, Rafi berangkat dari garis yang telah ditentukan dan berhenti setelah mencapai akhir lintasan sesuai arahan. Apa sebutan garis awal dan akhir itu secara berurutan?
 
-Pada latihan menempuh lintasan sama, A mencatat 8 detik dan B 10 detik. Pengukuran memakai awal dan akhir yang sama. Dalam tugas ini, waktu lebih sedikit berarti menempuh lintasan lebih cepat. Catatan hanya untuk percobaan tersebut.
+- **A.** Start dan finis.
+- **B.** Finis dan start.
+- **C.** Sasaran dan pendaratan.
+- **D.** Tolakan dan sektor.
 
-Laporan yang mengikuti batas data ialah ...
+**Kunci: A.** Start menandai awal, sedangkan finis menandai akhir lintasan yang dinilai.
 
-A. B tidak boleh berlatih lagi
-B. A pasti paling cepat dalam semua kegiatan
-C. semua hasil berikut pasti tetap
-D. A lebih cepat pada percobaan yang dicatat
+## 19. Mudah — ID 71896
 
-**Kunci: D.** Hasil satu percobaan tidak menetapkan seluruh kemampuan atau menutup kesempatan belajar berikutnya.
+Jalan cepat dan lari dalam atletik mempunyai kesamaan berupa perpindahan tubuh dari satu tempat ke tempat lain. Kelompok gerak dasar itu disebut ...
 
-## 16. Mudah
+- **A.** Lokomotor.
+- **B.** Nonlokomotor saja.
+- **C.** Manipulatif saja.
+- **D.** Gerak tanpa perpindahan.
 
-Guru mengukur lompatan pada latihan modifikasi dari garis nol sampai tanda pendaratan yang disepakati. Meteran harus dibaca dari titik awal yang benar. Murid menunggu di luar area pendaratan, dan giliran berikut dimulai sesudah guru menyatakan siap.
+**Kunci: A.** Gerak lokomotor memindahkan posisi tubuh dalam ruang, seperti berjalan atau berlari.
 
-Jarak pada tugas diukur dari ...
+## 20. Mudah — ID 71898
 
-A. garis nol yang ditetapkan
-B. nama peserta pada daftar
-C. semua tanda yang paling jauh
-D. ujung sepatu penonton
+Sebelum latihan, sebuah tali tergeletak melintang di jalur lari. Apa tindakan yang bijak bagi murid?
 
-**Kunci: A.** Titik awal ukur dinyatakan pada garis nol, sehingga pembacaan tidak dipilih sesuka hati.
+- **A.** Melewati tali secepat mungkin untuk membuktikan kemampuan.
+- **B.** Membiarkan kelompok berikutnya menemukan tali sendiri.
+- **C.** Memindahkan tanda akhir agar tali tidak terlihat dari jauh.
+- **D.** Memberi tahu guru dan menunggu lintasan dinyatakan siap.
 
-## 17. Mudah
+**Kunci: D.** Benda di lintasan dapat mengganggu gerak. Guru perlu mengetahui dan memastikan jalur aman sebelum kegiatan.
 
-Guru mengukur lompatan pada latihan modifikasi dari garis nol sampai tanda pendaratan yang disepakati. Meteran harus dibaca dari titik awal yang benar. Murid menunggu di luar area pendaratan, dan giliran berikut dimulai sesudah guru menyatakan siap.
+## 21. Mudah — ID 71900
 
-Tempat menunggu yang sesuai ialah ...
+Dalam permainan atletik menggunakan bola busa, peserta menggerakkan benda menjauhi tubuhnya menuju sasaran yang aman. Gerak yang sedang dilatih ialah ...
 
-A. di atas meteran yang sedang dipakai
-B. di depan anak yang melompat
-C. di tengah area pendaratan
-D. di luar area pendaratan
+- **A.** Menangkap.
+- **B.** Mendarat.
+- **C.** Melempar.
+- **D.** Berjalan.
 
-**Kunci: D.** Pemisahan ruang tunggu memberi area bagi peserta aktif dan pemeriksaan pendamping.
+**Kunci: C.** Melempar memindahkan benda dari tangan menuju arah tertentu sesuai sasaran.
 
-## 18. Mudah
+## 22. Mudah — ID 71902
 
-Guru mengukur lompatan pada latihan modifikasi dari garis nol sampai tanda pendaratan yang disepakati. Meteran harus dibaca dari titik awal yang benar. Murid menunggu di luar area pendaratan, dan giliran berikut dimulai sesudah guru menyatakan siap.
+Bola busa sudah berhenti di sektor lempar. Guru belum memberi tanda bahwa bola boleh diambil. Peserta berikut sebaiknya ...
 
-Kapan giliran berikut dimulai?
+- **A.** Langsung masuk karena bola tampak diam.
+- **B.** Melempar bola lain dari ruang tunggu.
+- **C.** Meminta semua teman masuk bersamaan.
+- **D.** Tetap menunggu arahan mengambil bola.
 
-A. setelah guru menyatakan siap
-B. sebelum tanda dibaca
-C. saat peserta sebelumnya masih mendarat
-D. ketika alat belum kembali
+**Kunci: D.** Aturan ruang lempar mencakup berhentinya benda dan izin pengambilan; keduanya penting untuk keselamatan.
 
-**Kunci: A.** Tanda kesiapan guru menjadi syarat giliran berikut, bukan keinginan menyelesaikan cepat.
+## 23. Mudah — ID 71904
 
-## 19. Mudah
+Dalam lomba lempar jarak modifikasi, guru akan mencatat jarak bola mendarat dari garis ukur. Informasi yang digunakan untuk menentukan lemparan terjauh adalah ...
 
-Guru mengukur lompatan pada latihan modifikasi dari garis nol sampai tanda pendaratan yang disepakati. Meteran harus dibaca dari titik awal yang benar. Murid menunggu di luar area pendaratan, dan giliran berikut dimulai sesudah guru menyatakan siap.
+- **A.** Waktu peserta menunggu di antrean.
+- **B.** Warna bola yang dipakai.
+- **C.** Jarak hasil yang sah.
+- **D.** Jumlah huruf nama peserta.
 
-Mengapa titik nol perlu diperhatikan?
+**Kunci: C.** Jika tujuan permainan lempar jarak, perbandingan didasarkan pada jarak hasil sah sesuai aturan, bukan warna atau waktu tunggu.
 
-A. agar hasil dibaca dari awal ukur yang sama
-B. agar meteran menjadi milik satu peserta
-C. agar semua hasil harus bernilai nol
-D. agar nama anak tidak perlu dicatat
+## 24. Mudah — ID 71906
 
-**Kunci: A.** Awal ukur yang sama membantu makna jarak konsisten. Itu tidak menentukan semua hasil menjadi angka sama.
+Untuk latihan lempar pemula di sekolah, guru sudah memberikan bola busa yang sesuai kegiatan. Murid sebaiknya memakai ...
 
-## 20. Mudah
+- **A.** Bola busa yang diberikan guru.
+- **B.** Benda lain yang ditemukan tanpa diperiksa.
+- **C.** Bola yang ditukar diam-diam dari kelompok lain.
+- **D.** Peralatan yang dilarang pada kegiatan itu.
 
-Guru mengukur lompatan pada latihan modifikasi dari garis nol sampai tanda pendaratan yang disepakati. Meteran harus dibaca dari titik awal yang benar. Murid menunggu di luar area pendaratan, dan giliran berikut dimulai sesudah guru menyatakan siap.
+**Kunci: A.** Peralatan harus sesuai arahan dan kondisi belajar. Bola busa yang telah disediakan merupakan pilihan yang ditetapkan.
 
-Ukuran yang paling berkaitan dengan hasil lompatan pada tugas ini ialah ...
+## 25. Mudah — ID 71908
 
-A. harga sepatu
-B. panjang nama
-C. warna papan
-D. jarak
+Seorang murid menjadi pencatat hasil lempar kelompoknya. Ia melihat hasil temannya lebih jauh daripada hasilnya sendiri. Apa yang patut dicatat?
 
-**Kunci: D.** Tugas menyebut mengukur dari garis ke tanda pendaratan, yaitu ukuran jarak, bukan ciri peserta yang tidak terkait.
+- **A.** Hasil teman dikurangi agar sama dengan miliknya.
+- **B.** Hanya hasil dirinya sendiri.
+- **C.** Nama temannya tanpa hasil yang telah diukur.
+- **D.** Hasil sah teman sesuai yang ditunjukkan pengukuran.
 
-## 21. Mudah
+**Kunci: D.** Pencatatan sportif mempertahankan hasil sebenarnya bagi semua peserta.
 
-Lemparan latihan memakai satu bola lunak. Pengirim melempar setelah sektor kosong dan guru memberi izin. Pengambilan bola dilakukan setelah bola berhenti sesuai arahan. Sebelum itu peserta menunggu di tempat yang ditetapkan.
+## 26. Mudah — ID 71910
 
-Dua syarat sebelum lempar ialah ...
+Pada estafet permainan, Nisa berlari bagian pertama, Ari kedua, Ema terakhir. Siapa yang menerima penanda langsung dari Nisa?
 
-A. bola paling berat dan penonton banyak
-B. semua anak masuk sektor
-C. sektor kosong dan izin guru
-D. pemain paling keras dan garis dihapus
+- **A.** Ema.
+- **B.** Guru pencatat waktu.
+- **C.** Keduanya sekaligus.
+- **D.** Ari.
 
-**Kunci: C.** Dua syarat yang disebut berlaku bersama sebelum benda dikirim.
+**Kunci: D.** Urutan Nisa–Ari–Ema menetapkan penyerahan pertama dari Nisa kepada Ari.
 
-## 22. Mudah
+## 27. Mudah — ID 71912
 
-Lemparan latihan memakai satu bola lunak. Pengirim melempar setelah sektor kosong dan guru memberi izin. Pengambilan bola dilakukan setelah bola berhenti sesuai arahan. Sebelum itu peserta menunggu di tempat yang ditetapkan.
+Di pos penyerahan penanda, pelari berikut belum mengetahui kapan harus siap menurut aturan kelas. Bagaimana mengatasinya sebelum lomba?
 
-Kapan bola diambil dalam rencana?
+- **A.** Mengganti urutan saat lomba tanpa memberi kabar.
+- **B.** Mulai lebih awal meski aturan belum dipahami.
+- **C.** Mendengarkan petunjuk bersama dan berlatih penyerahan sesuai arahan guru.
+- **D.** Membiarkan pelari pertama menebak sendiri semua giliran.
 
-A. ketika teman masih melempar di jalur sama
-B. sebelum lemparan dimulai tanpa izin
-C. saat bola masih bergerak menuju sektor
-D. setelah berhenti dan sesuai arahan
+**Kunci: C.** Kesepahaman dan latihan sesuai petunjuk membantu koordinasi pergantian estafet.
 
-**Kunci: D.** Urutan memisahkan pengiriman dan pengambilan untuk mengikuti arahan ruang yang aman.
+## 28. Mudah — ID 71914
 
-## 23. Mudah
+Guru mengawali pembelajaran atletik dengan aktivitas pemanasan yang sesuai. Apa tujuan umum pemanasan?
 
-Lemparan latihan memakai satu bola lunak. Pengirim melempar setelah sektor kosong dan guru memberi izin. Pengambilan bola dilakukan setelah bola berhenti sesuai arahan. Sebelum itu peserta menunggu di tempat yang ditetapkan.
+- **A.** Mempersiapkan tubuh secara bertahap sebelum kegiatan utama.
+- **B.** Menggantikan semua keterampilan atletik.
+- **C.** Membuat peserta langsung mengetahui hasil lomba.
+- **D.** Memaksa semua peserta bergerak pada kecepatan yang sama.
 
-Alat yang sedang dipakai berjumlah ...
+**Kunci: A.** Pemanasan membantu menyiapkan tubuh untuk aktivitas utama. Intensitas dan bentuk mengikuti arahan serta kebutuhan murid.
 
-A. dua batu
-B. empat bola sekaligus
-C. satu bola
-D. tiga tongkat berat
+## 29. Mudah — ID 71916
 
-**Kunci: C.** Cerita menetapkan satu bola lunak. Jumlah itu tidak boleh ditambah dari alat yang tidak disebut.
+Dua teman sama-sama berusaha menyelesaikan permainan lari, tetapi kecepatan mereka berbeda. Sikap kelompok yang mendukung keduanya adalah ...
 
-## 24. Mudah
+- **A.** Memberi semangat tanpa mengejek atau memaksa melampaui kemampuan.
+- **B.** Memberi nilai buruk hanya dari siapa yang lebih lambat.
+- **C.** Melarang teman yang lebih lambat ikut kesempatan berikut.
+- **D.** Meminta teman berlari terus walau mengeluhkan sakit.
 
-Lemparan latihan memakai satu bola lunak. Pengirim melempar setelah sektor kosong dan guru memberi izin. Pengambilan bola dilakukan setelah bola berhenti sesuai arahan. Sebelum itu peserta menunggu di tempat yang ditetapkan.
+**Kunci: A.** Kesempatan belajar perlu menghargai perbedaan kemampuan dan keselamatan masing-masing.
 
-Anak yang belum mendapat giliran berada ...
+## 30. Mudah — ID 71918
 
-A. di tempat menunggu yang ditetapkan
-B. tepat di depan pengirim
-C. di jalur pengambilan saat lempar
-D. di sektor sasaran
+Ketika berlatih dengan guru, Seno merasa sakit dan tidak nyaman. Ia ingin tetap membantu tim. Tindakan yang tepat adalah ...
 
-**Kunci: A.** Ruang tunggu dinyatakan sebagai tempat peserta yang belum melakukan tugas.
+- **A.** Menyembunyikan keluhan agar tim tidak kecewa.
+- **B.** Memakai obat milik teman tanpa izin.
+- **C.** Memaksa menyelesaikan semua kegiatan saat itu juga.
+- **D.** Berhenti, memberi tahu guru, dan mengikuti arahan sebelum melanjutkan.
 
-## 25. Mudah
+**Kunci: D.** Keluhan perlu disampaikan kepada orang dewasa agar tindakan aman dapat ditentukan. Semangat tim bukan alasan mengabaikan rasa sakit.
 
-Lemparan latihan memakai satu bola lunak. Pengirim melempar setelah sektor kosong dan guru memberi izin. Pengambilan bola dilakukan setelah bola berhenti sesuai arahan. Sebelum itu peserta menunggu di tempat yang ditetapkan.
+## 31. Sedang — ID 71920
 
-Aturan pengambilan membantu ...
+Pada permainan lari dua ruas, Dedi mencatat 6 detik pada ruas pertama dan 9 detik pada ruas kedua. Tidak ada waktu lain yang perlu ditambahkan. Berapa total waktu yang tercatat?
 
-A. menilai kesehatan dari jauh lemparan
-B. membolehkan semua orang masuk sewaktu-waktu
-C. menghapus kebutuhan memberi izin
-D. memisahkan waktu benda dilempar dan orang masuk mengambil
+- **A.** 3 detik.
+- **B.** 9 detik.
+- **C.** 16 detik.
+- **D.** 15 detik.
 
-**Kunci: D.** Pemisahan waktu merupakan tujuan langsung aturan pada cerita, bukan penilaian kesehatan atau kebebasan masuk sektor.
+**Kunci: D.** Dua bagian berurutan dijumlahkan: 6+9=15 detik.
 
-## 26. Mudah
+## 32. Sedang — ID 71922
 
-Permainan estafet kelas memakai tiga pelari A, B dan C. Urutannya A–B–C. B baru berangkat setelah menerima penanda dari A, dan C sesudah menerima dari B. Penanda adalah benda lunak yang dipakai sesuai arahan guru.
+Dua regu menempuh lintasan estafet yang sama menurut aturan kelas. Regu Merah tercatat 28 detik, Biru 31 detik. Berapa selisih waktu kedua regu?
 
-Siapa memulai urutan?
+- **A.** 2 detik.
+- **B.** 3 detik.
+- **C.** 28 detik.
+- **D.** 59 detik.
 
-A. C
-B. B
-C. ketiganya harus bersamaan
-D. A
+**Kunci: B.** Selisih kedua hasil adalah 31−28=3 detik.
 
-**Kunci: D.** Urutan yang ditetapkan dimulai A, diikuti B dan C sesuai perpindahan penanda.
+## 33. Sedang — ID 71924
 
-## 27. Mudah
+Catatan satu percobaan lari A menunjukkan ruas pertama 7 detik dan kedua 10 detik. Catatan B adalah 8 dan 8 detik. Ruas dan aturan ukur sama. Siapa mempunyai waktu total lebih kecil?
 
-Permainan estafet kelas memakai tiga pelari A, B dan C. Urutannya A–B–C. B baru berangkat setelah menerima penanda dari A, dan C sesudah menerima dari B. Penanda adalah benda lunak yang dipakai sesuai arahan guru.
+- **A.** A, lebih kecil satu detik.
+- **B.** A, lebih kecil dua detik.
+- **C.** B, lebih kecil satu detik.
+- **D.** Keduanya sama.
 
-Dari siapa B menerima penanda?
+**Kunci: C.** A total 17 detik, B total 16. B memiliki waktu total satu detik lebih kecil meskipun A lebih cepat pada ruas pertama.
 
-A. dirinya sendiri
-B. C
-C. A
-D. semua penonton
+## 34. Sedang — ID 71926
 
-**Kunci: C.** Rantai perpindahan menyebut A kepada B, kemudian B kepada C.
+Tono berlari menempuh satu putaran dan Lia menempuh dua putaran pada lintasan yang sama. Mereka ingin membandingkan siapa yang lebih cepat berdasarkan waktu total saja. Apa masalah perbandingannya?
 
-## 28. Mudah
+- **A.** Jarak yang ditempuh berbeda.
+- **B.** Nama kedua peserta berbeda.
+- **C.** Keduanya menggunakan satuan waktu yang sama.
+- **D.** Putaran lari tidak dapat diukur.
 
-Permainan estafet kelas memakai tiga pelari A, B dan C. Urutannya A–B–C. B baru berangkat setelah menerima penanda dari A, dan C sesudah menerima dari B. Penanda adalah benda lunak yang dipakai sesuai arahan guru.
+**Kunci: A.** Waktu total untuk jarak berbeda tidak langsung menunjukkan siapa lebih cepat. Perbandingan membutuhkan jarak dan prosedur yang sepadan atau ukuran lain yang sesuai.
 
-Apa yang ditunggu C sebelum berangkat?
+## 35. Sedang — ID 71928
 
-A. penanda dari B sesuai arahan
-B. penonton memilih warna baru
-C. garis batas dihapus
-D. A menyelesaikan semua putaran sendirian
+Seorang murid mencatat waktu lari 9 detik untuk percobaan pertama dan 8 detik untuk percobaan kedua pada lintasan sama. Kedua pengukuran dilakukan dengan cara sama. Apa yang dapat disimpulkan?
 
-**Kunci: A.** Kesiapan tahap C berkaitan dengan penerimaan dari B, bukan syarat lain yang tidak ada dalam permainan.
+- **A.** Pada dua percobaan itu, waktu kedua lebih kecil satu detik.
+- **B.** Murid pasti akan semakin cepat pada setiap percobaan berikutnya.
+- **C.** Percobaan kedua memiliki jarak dua kali lebih jauh.
+- **D.** Murid tersebut pasti lebih cepat daripada semua temannya.
 
-## 29. Mudah
+**Kunci: A.** Data dua percobaan membuktikan selisih satu detik, bukan perkembangan pasti pada masa depan atau hasil semua peserta.
 
-Permainan estafet kelas memakai tiga pelari A, B dan C. Urutannya A–B–C. B baru berangkat setelah menerima penanda dari A, dan C sesudah menerima dari B. Penanda adalah benda lunak yang dipakai sesuai arahan guru.
+## 36. Sedang — ID 71930
 
-Berapa perpindahan penanda antara pelari untuk satu urutan lengkap?
+Dalam model pengukuran lompatan, garis awal berada pada tanda 15 cm dan pendaratan di tanda 130 cm. Berapa jarak di antara kedua tanda?
 
-A. dua
-B. tiga
-C. enam
-D. satu
+- **A.** 130 cm.
+- **B.** 145 cm.
+- **C.** 115 cm.
+- **D.** 15 cm.
 
-**Kunci: A.** Perpindahan antarorang terjadi A ke B dan B ke C. Banyak pelari tiga tidak sama dengan banyak pergantian dua.
+**Kunci: C.** Jarak antara tanda bukan angka akhir saja. Kurangi 130−15=115 cm.
 
-## 30. Mudah
+## 37. Sedang — ID 71932
 
-Permainan estafet kelas memakai tiga pelari A, B dan C. Urutannya A–B–C. B baru berangkat setelah menerima penanda dari A, dan C sesudah menerima dari B. Penanda adalah benda lunak yang dipakai sesuai arahan guru.
+Pada dua hasil lompat sah, tanda pendaratan P berada 105 cm dari garis nol dan Q berada 125 cm. Berapa selisih hasil keduanya?
 
-Laporan yang cocok dengan urutan ialah ...
+- **A.** 20 cm.
+- **B.** 30 cm.
+- **C.** 105 cm.
+- **D.** 230 cm.
 
-A. B langsung memulai tanpa menerima
-B. semua membawa penanda yang sama sekaligus
-C. C menyerahkan ke A dahulu
-D. A menyerahkan ke B, lalu B ke C
+**Kunci: A.** Selisih jarak adalah 125−105=20 cm.
 
-**Kunci: D.** Laporan perlu mempertahankan arah dan ketergantungan perpindahan yang disepakati.
+## 38. Sedang — ID 71934
 
-## 31. Sedang
+Kelompok A mencatat awal pada 20 cm dan akhir 150 cm. Kelompok B mencatat awal 0 cm dan akhir 135 cm. Mana hasil lompatan yang lebih jauh jika metode dan status sah sama?
 
-Dua pelari menempuh lintasan sama dalam dua bagian. P mencatat 9 detik lalu 13; Q 10 detik lalu 10. Tidak ada jeda yang dihitung di antara bagian dan waktu total adalah penjumlahan keduanya. Ini data model satu percobaan.
+- **A.** A, lebih jauh 15 cm.
+- **B.** A, lebih jauh 5 cm.
+- **C.** Keduanya sama.
+- **D.** B, lebih jauh 5 cm.
 
-Waktu total P ialah ...
+**Kunci: D.** Jarak A 150−20=130 cm. Jarak B 135−0=135 cm, sehingga B lebih jauh lima sentimeter.
 
-A. 13 detik
-B. 4 detik
-C. 9 detik
-D. 22 detik
+## 39. Sedang — ID 71936
 
-**Kunci: D.** Dua bagian P berjumlah9+13=22; memilih bagian paling cepat saja bukan waktu total.
+Guru menjelaskan bahwa jarak lompatan pada permainan diukur dari garis awal hingga jejak pendaratan terdekat dengan garis awal. Pada model, dua jejak pendaratan berada pada 115 cm dan 124 cm dari garis nol. Angka mana yang dicatat?
 
-## 32. Sedang
+- **A.** 124 cm.
+- **B.** 115 cm.
+- **C.** 239 cm.
+- **D.** 9 cm.
 
-Dua pelari menempuh lintasan sama dalam dua bagian. P mencatat 9 detik lalu 13; Q 10 detik lalu 10. Tidak ada jeda yang dihitung di antara bagian dan waktu total adalah penjumlahan keduanya. Ini data model satu percobaan.
+**Kunci: B.** Aturan contoh menggunakan jejak terdekat ke garis awal, yakni 115 cm, bukan yang paling jauh.
 
-Waktu total Q ialah ...
+## 40. Sedang — ID 71938
 
-A. 10 detik
-B. 20 detik
-C. 22 detik
-D. 12 detik
+Satu catatan pengukuran berbunyi “akhir 170 cm”. Pencatat baru sadar meteran mungkin dimulai bukan dari nol dan posisi awal belum diketahui. Informasi manakah yang diperlukan untuk memeriksa jaraknya?
 
-**Kunci: B.** Dua bagian Q masing-masing10, sehingga total20 detik.
+- **A.** Jumlah peserta di ruang tunggu.
+- **B.** Warna meteran.
+- **C.** Waktu istirahat setelah kegiatan.
+- **D.** Angka pada meteran di garis awal.
 
-## 33. Sedang
+**Kunci: D.** Jarak adalah angka akhir dikurangi angka awal. Tanpa angka awal, jaraknya belum dapat dipastikan.
 
-Dua pelari menempuh lintasan sama dalam dua bagian. P mencatat 9 detik lalu 13; Q 10 detik lalu 10. Tidak ada jeda yang dihitung di antara bagian dan waktu total adalah penjumlahan keduanya. Ini data model satu percobaan.
+## 41. Sedang — ID 71940
 
-Siapa lebih cepat secara total?
+Permainan lempar bola busa memberi satu tanda keberhasilan jika bola masuk sasaran dan pelempar mengikuti batas garis. Rani masuk sasaran dan mengikuti garis; Beni masuk tetapi melewati batas; Nia meleset dan mengikuti garis. Siapa memperoleh tanda keberhasilan?
 
-A. P, dengan selisih 1 detik
-B. P, sebab bagian pertama paling cepat
-C. Q, dengan selisih 2 detik
-D. keduanya sama
+- **A.** Rani dan Beni.
+- **B.** Beni dan Nia.
+- **C.** Ketiganya.
+- **D.** Rani saja.
 
-**Kunci: C.** Total P22 dan Q20. Keunggulan P pada bagian pertama belum membuktikan totalnya lebih cepat.
+**Kunci: D.** Kedua syarat wajib dipenuhi. Hanya Rani berhasil memasukkan bola sekaligus mengikuti batas garis.
 
-## 34. Sedang
+## 42. Sedang — ID 71942
 
-Dua pelari menempuh lintasan sama dalam dua bagian. P mencatat 9 detik lalu 13; Q 10 detik lalu 10. Tidak ada jeda yang dihitung di antara bagian dan waktu total adalah penjumlahan keduanya. Ini data model satu percobaan.
+Pada permainan lempar modifikasi, bola yang mengenai lingkaran luar bernilai 1 poin dan lingkaran dalam 3 poin. Setiap lemparan sah hanya dihitung satu kali. Tiga lemparan Dika mengenai luar, dalam, luar. Berapa poinnya?
 
-Laporan “P pasti lebih cepat karena 9 lebih kecil dari 10” melewatkan ...
+- **A.** 5 poin.
+- **B.** 3 poin.
+- **C.** 4 poin.
+- **D.** 7 poin.
 
-A. bagian kedua lintasan
-B. bahwa detik adalah satuan waktu
-C. adanya bagian pertama
-D. nama pelari
+**Kunci: A.** Hasil tiga lemparan dijumlahkan 1+3+1=5 poin sesuai aturan contoh.
 
-**Kunci: A.** Keputusan total perlu seluruh bagian, bukan satu hasil awal yang menguntungkan P.
+## 43. Sedang — ID 71944
 
-## 35. Sedang
+Hasil lempar A jauh, tetapi guru menandainya tidak sah karena dimulai sebelum izin. B lebih dekat dan ditandai sah. Jika aturan memilih hasil terjauh hanya dari lemparan sah, hasil siapa digunakan?
 
-Dua pelari menempuh lintasan sama dalam dua bagian. P mencatat 9 detik lalu 13; Q 10 detik lalu 10. Tidak ada jeda yang dihitung di antara bagian dan waktu total adalah penjumlahan keduanya. Ini data model satu percobaan.
+- **A.** A, karena jaraknya lebih jauh.
+- **B.** A dan B ditambahkan menjadi satu hasil sah.
+- **C.** B, satu-satunya hasil sah di antara keduanya.
+- **D.** Tidak ada yang sah karena keduanya memiliki jarak berbeda.
 
-Apa yang dapat disebut lebih merata pada angka Q?
+**Kunci: C.** Status sah merupakan syarat pemilihan. Jarak A tidak boleh masuk perbandingan hasil sah.
 
-A. dua bagian mempunyai waktu sama
-B. kedua bagian P sama
-C. Q pasti paling bugar selamanya
-D. jumlah penonton pasti sama
+## 44. Sedang — ID 71946
 
-**Kunci: A.** Istilah merata di sini dibatasi pada10/10 yang sama pada dua bagian, bukan penilaian seluruh kebugaran peserta.
+Dalam dua permainan lempar yang berbeda, satu memberi poin jika mengenai sasaran dan satu menilai jarak lemparan sah. Apa perbedaan pokok penilaiannya?
 
-## 36. Sedang
+- **A.** Yang pertama mengutamakan ketepatan sasaran, yang kedua jarak.
+- **B.** Keduanya selalu menilai jumlah langkah pelaku.
+- **C.** Yang pertama menilai waktu lari, kedua warna bola.
+- **D.** Keduanya pasti mempunyai aturan poin yang sama.
 
-Tanda pendaratan berada pada angka 145 cm di meteran. Garis awal yang dipakai ternyata berada di angka 20 cm, bukan nol. Guru meminta jarak antara awal dan tanda, bukan angka akhir meteran saja. Tidak ada perpindahan titik setelah diukur.
+**Kunci: A.** Tujuan sasaran dan jarak menggunakan ukuran hasil berbeda; aturan masing-masing perlu diperhatikan.
 
-Jarak sebenarnya pada model ialah ...
+## 45. Sedang — ID 71948
 
-A. 165 cm
-B. 20 cm
-C. 125 cm
-D. 145 cm
+Catatan lempar menunjukkan dua bola mencapai jarak sama. Salah satu dinilai sah, satu lagi belum diperiksa. Apa pernyataan yang tepat untuk laporan sementara?
 
-**Kunci: C.** Selisih145−20=125 cm. Titik awal yang bukan nol harus diperhitungkan.
+- **A.** Keduanya pasti sah karena jaraknya sama.
+- **B.** Keduanya pasti gagal karena satu belum diperiksa.
+- **C.** Jarak tercatat sama, status sah kedua hasil belum sama-sama diketahui.
+- **D.** Kedua hasil harus dianggap satu lemparan.
 
-## 37. Sedang
+**Kunci: C.** Jarak sama tidak membuktikan pemenuhan aturan. Satu status masih menunggu pemeriksaan.
 
-Tanda pendaratan berada pada angka 145 cm di meteran. Garis awal yang dipakai ternyata berada di angka 20 cm, bukan nol. Guru meminta jarak antara awal dan tanda, bukan angka akhir meteran saja. Tidak ada perpindahan titik setelah diukur.
+## 46. Sedang — ID 71950
 
-Mengapa jawaban 145 cm belum tepat?
+Pada model estafet, K selesai berlari pada detik 7. Penyerahan penanda kepada L memerlukan dua detik, dan L baru mulai sesudah penyerahan selesai. Pada detik berapa L mulai?
 
-A. angka itu posisi akhir meteran, belum dikurangi awal20
-B. titik awal harus dianggap hilang
-C. setiap pengukuran selalu harus ditambah20
-D. 145 tidak dapat menjadi angka pada meteran
+- **A.** Detik 7.
+- **B.** Detik 5.
+- **C.** Detik 9.
+- **D.** Detik 11.
 
-**Kunci: A.** Soal membedakan posisi angka akhir dan panjang rentang yang diminta.
+**Kunci: C.** Penyerahan berakhir dua detik setelah lari K, yakni 7+2=9.
 
-## 38. Sedang
+## 47. Sedang — ID 71952
 
-Tanda pendaratan berada pada angka 145 cm di meteran. Garis awal yang dipakai ternyata berada di angka 20 cm, bukan nol. Guru meminta jarak antara awal dan tanda, bukan angka akhir meteran saja. Tidak ada perpindahan titik setelah diukur.
+Tiga peserta estafet model berlari masing-masing selama 8, 9, dan 7 detik. Dua penyerahan antarpeserta masing-masing satu detik; waktu tidak tumpang tindih. Berapa waktu total?
 
-Jika awal berada di nol dengan tanda tetap145, jaraknya menjadi ...
+- **A.** 26 detik.
+- **B.** 24 detik.
+- **C.** 27 detik.
+- **D.** 25 detik.
 
-A. 165 cm
-B. 125 cm
-C. 20 cm
-D. 145 cm
+**Kunci: A.** Tiga bagian lari berjumlah 24 detik. Dua penyerahan menambah dua, total 26.
 
-**Kunci: D.** Dalam perubahan itu rentang dari0 ke145 adalah145. Hasil berbeda karena titik awal diubah, bukan karena tanda bergeser.
+## 48. Sedang — ID 71954
 
-## 39. Sedang
+Estafet kelompok memakai urutan Mira, Danu, dan Sita. Danu telah menerima penanda dari Mira tetapi belum sampai ke tempat penyerahan bagi Sita. Menurut aturan bahwa peserta hanya mulai setelah menerima penanda, apa status Sita?
 
-Tanda pendaratan berada pada angka 145 cm di meteran. Garis awal yang dipakai ternyata berada di angka 20 cm, bukan nol. Guru meminta jarak antara awal dan tanda, bukan angka akhir meteran saja. Tidak ada perpindahan titik setelah diukur.
+- **A.** Sita sudah dianggap selesai karena Mira telah berlari.
+- **B.** Sita boleh mulai karena giliran Danu telah dimulai.
+- **C.** Sita masih menunggu penyerahan dari Danu.
+- **D.** Sita harus mengambil penanda langsung dari Mira.
 
-Catatan yang paling jelas untuk pengukuran awal ialah ...
+**Kunci: C.** Tahap Danu belum berakhir dan penanda belum diterima Sita, sehingga Sita belum boleh memulai menurut aturan.
 
-A. awal0, akhir145, jarak125 cm
-B. awal20, akhir145, jarak125 cm
-C. awal20, akhir125, jarak145 cm
-D. hanya nama peserta tanpa angka
+## 49. Sedang — ID 71956
 
-**Kunci: B.** Catatan tiga bagian menjaga asal angka serta hasil selisih sehingga dapat diperiksa.
+Dua regu masing-masing menyelesaikan tiga ruas. Total waktu berlari kedua regu sama. Regu P memakai dua penyerahan masing-masing satu detik; regu Q dua penyerahan masing-masing dua detik. Semua tahap berurutan. Bagaimana waktu total keduanya?
 
-## 40. Sedang
+- **A.** Q lebih singkat dua detik.
+- **B.** P lebih singkat dua detik.
+- **C.** P lebih singkat satu detik.
+- **D.** Keduanya sama karena jumlah pelari sama.
 
-Tanda pendaratan berada pada angka 145 cm di meteran. Garis awal yang dipakai ternyata berada di angka 20 cm, bukan nol. Guru meminta jarak antara awal dan tanda, bukan angka akhir meteran saja. Tidak ada perpindahan titik setelah diukur.
+**Kunci: B.** P menambah 1+1=2 detik penyerahan; Q menambah 2+2=4. Selisih total dua detik.
 
-Kesamaan angka akhir dua percobaan belum memastikan jaraknya sama jika ...
+## 50. Sedang — ID 71958
 
-A. nama peserta ditulis
-B. keduanya memakai sentimeter
-C. tanda meteran dibaca
-D. titik awalnya berbeda
+Pencatat waktu estafet menulis “lari 24 detik; penyerahan pertama 2 detik, kedua 1 detik”. Semua tahap berlangsung berurutan. Jika kolom total tertulis 24 detik, apa perbaikan yang tepat?
 
-**Kunci: D.** Panjang rentang tergantung kedua ujung. Akhir sama dengan awal berbeda dapat memberikan jarak berbeda.
+- **A.** Total diubah menjadi 25 detik dan penyerahan pertama dihapus.
+- **B.** Total tetap 24 karena penyerahan dilakukan dua kali.
+- **C.** Total diubah menjadi 48 karena tiga pelari.
+- **D.** Total diubah menjadi 27 detik; rincian tetap.
 
-## 41. Sedang
+**Kunci: D.** Lari 24 ditambah waktu penyerahan 2+1 menjadi 27 detik. Rincian yang sudah benar tetap dipertahankan.
 
-Dalam lempar sasaran modifikasi, satu hasil sah bernilai 2 poin jika bola mengenai sasaran dan pengirim tetap pada area yang ditetapkan. P mengenai/dalam area; Q meleset/dalam; R mengenai/di luar; S mengenai/dalam. Aturan ini hanya untuk permainan contoh.
+## 51. Sedang — ID 71960
 
-Catatan yang memenuhi dua syarat ialah ...
+Kelompok ingin membandingkan waktu tempuh berjalan pada dua permukaan lintasan yang sudah dinyatakan aman oleh guru. Dalam catatan pertama jarak 15 m, catatan kedua 20 m. Faktor apa yang perlu dibuat sama agar perbandingan lebih berfokus pada permukaan?
 
-A. Q dan S
-B. P, R dan S
-C. P dan R
-D. P dan S
+- **A.** Warna kartu nama saja.
+- **B.** Permukaan, sementara jarak dibiarkan berbeda.
+- **C.** Jarak lintasan dan kondisi penting lain.
+- **D.** Jumlah huruf nama pencatat.
 
-**Kunci: D.** Hanya P/S memenuhi mengenai sasaran serta tetap dalam area. R gagal area dan Q gagal mengenai.
+**Kunci: C.** Perubahan jarak dapat ikut mengubah waktu. Menyamakan jarak serta kondisi lain membantu menilai pengaruh permukaan dalam kegiatan yang aman.
 
-## 42. Sedang
+## 52. Sedang — ID 71962
 
-Dalam lempar sasaran modifikasi, satu hasil sah bernilai 2 poin jika bola mengenai sasaran dan pengirim tetap pada area yang ditetapkan. P mengenai/dalam area; Q meleset/dalam; R mengenai/di luar; S mengenai/dalam. Aturan ini hanya untuk permainan contoh.
+Dua petugas mengukur lari yang sama. Petugas P menekan stopwatch tepat saat tanda mulai; Q menekan setelah pelari bergerak. Keduanya berhenti pada waktu yang sama. Mengapa angka Q dapat lebih kecil?
 
-Total poin dari empat catatan itu ialah ...
+- **A.** Q mengukur lintasan yang lebih panjang.
+- **B.** Pelari melakukan percobaan kedua khusus untuk Q.
+- **C.** Q tidak memasukkan selang awal yang dihitung P.
+- **D.** Stopwatch Q mengukur jarak, bukan waktu.
 
-A. 4
-B. 8
-C. 2
-D. 6
+**Kunci: C.** Perbedaan waktu awal pencatatan menyebabkan selang yang dihitung berbeda walaupun peristiwanya sama.
 
-**Kunci: A.** Dua hasil sah masing-masing2 poin memberikan4, bukan tiga hasil yang hanya mengenai sasaran.
+## 53. Sedang — ID 71964
 
-## 43. Sedang
+Nia melompat menggunakan satu garis awal, lalu giliran Rafi memakai garis lain yang jaraknya lebih dekat ke tanda pendaratan. Keduanya ingin membandingkan hasil dalam permainan yang hanya memperbolehkan satu garis awal. Apa yang harus dilakukan sebelum mencatat hasil sebagai pembanding?
 
-Dalam lempar sasaran modifikasi, satu hasil sah bernilai 2 poin jika bola mengenai sasaran dan pengirim tetap pada area yang ditetapkan. P mengenai/dalam area; Q meleset/dalam; R mengenai/di luar; S mengenai/dalam. Aturan ini hanya untuk permainan contoh.
+- **A.** Mengganti semua hasil menjadi angka terbesar.
+- **B.** Menganggap garis mana pun selalu sama.
+- **C.** Mengikuti garis awal yang sama sesuai aturan dan mencatat ulang jika diperlukan.
+- **D.** Menilai dari siapa yang melakukan percobaan lebih dahulu.
 
-Mengapa R belum mendapat poin menurut aturan?
+**Kunci: C.** Cara awal ukur harus mengikuti aturan yang sama. Perbedaan garis tidak boleh diabaikan pada pembandingan.
 
-A. semua peserta bernilai nol
-B. R tidak mengenai sasaran
-C. mengenai sasaran tetapi berada di luar area
-D. poin ditentukan warna bola
+## 54. Sedang — ID 71966
 
-**Kunci: C.** Aturan memakai dua kondisi bersama. Keberhasilan sasaran tidak menutup pelanggaran area.
+Pada pagi yang satu, latihan lari dilakukan di lintasan A. Pada hari lain, lintasan B digunakan dan waktu ukur dimulai dengan cara berbeda. Hasil waktunya tidak sama. Apakah perbedaan itu membuktikan permukaan lintasan sebagai penyebab tunggal?
 
-## 44. Sedang
+- **A.** Ya, semua selisih waktu pasti disebabkan permukaan.
+- **B.** Tidak, permukaan sama sekali tidak mungkin berpengaruh.
+- **C.** Belum; cara ukur juga berubah, dan keadaan lain belum tentu sama.
+- **D.** Ya, asalkan hasil kedua lebih kecil.
 
-Dalam lempar sasaran modifikasi, satu hasil sah bernilai 2 poin jika bola mengenai sasaran dan pengirim tetap pada area yang ditetapkan. P mengenai/dalam area; Q meleset/dalam; R mengenai/di luar; S mengenai/dalam. Aturan ini hanya untuk permainan contoh.
+**Kunci: C.** Perbedaan prosedur merupakan penjelasan lain. Data tidak cukup memisahkan pengaruh permukaan saja atau membuktikan bahwa permukaan tidak berpengaruh.
 
-Apakah aturan contoh otomatis aturan semua pertandingan atletik?
+## 55. Sedang — ID 71968
 
-A. tidak, ini permainan modifikasi yang dijelaskan dalam soal
-B. ya, jika bola lunak
-C. tidak, sehingga tidak dapat dipakai pada contoh
-D. ya, semua pertandingan memakai2 poin ini
+Dalam pembelajaran, model catatan A menunjukkan enam lemparan sah dan empat belum sah. B menunjukkan empat lemparan sah dan satu belum sah. Guru hendak membandingkan bagian lemparan yang sah dari percobaan masing-masing. Pernyataan mana yang tepat?
 
-**Kunci: A.** Lingkup aturan dibatasi permainan contoh. Ia tetap sah untuk menyelesaikan kasus tanpa diklaim sebagai peraturan universal.
+- **A.** A lebih besar karena enam lebih besar daripada empat.
+- **B.** B memiliki bagian lebih besar: 4 dari 5 dibanding 6 dari 10.
+- **C.** Keduanya sama karena sama-sama memiliki lemparan sah.
+- **D.** B lebih kecil karena percobaannya lebih sedikit.
 
-## 45. Sedang
+**Kunci: B.** A memiliki 6/10, B 4/5=8/10. Proporsi B lebih besar walau jumlah hasil sah A lebih banyak.
 
-Dalam lempar sasaran modifikasi, satu hasil sah bernilai 2 poin jika bola mengenai sasaran dan pengirim tetap pada area yang ditetapkan. P mengenai/dalam area; Q meleset/dalam; R mengenai/di luar; S mengenai/dalam. Aturan ini hanya untuk permainan contoh.
+## 56. Sedang — ID 71970
 
-Jika Q pada percobaan berikut mengenai dan tetap di area, nilai percobaan baru itu ialah ...
+Pada denah latihan, satu peserta menempuh 12 langkah model pendek, sementara peserta lain 10 langkah model panjang. Ukuran langkah panjang dan pendek tidak diberikan. Informasi apa yang belum dapat diketahui?
 
-A. 0 karena hasil lamanya meleset
-B. 4 karena digabung dua catatan otomatis
-C. 2 poin
-D. 6 karena ada empat huruf
+- **A.** Siapa yang mengambil 12 langkah.
+- **B.** Jumlah langkah model kedua.
+- **C.** Bahwa 12 lebih besar daripada 10.
+- **D.** Siapa yang menempuh jarak lebih jauh.
 
-**Kunci: C.** Kondisi baru memenuhi dua syarat sehingga mendapat2. Catatan lama tidak menghalangi penilaian percobaan baru yang berbeda.
+**Kunci: D.** Jumlah langkah saja tidak menentukan jarak jika panjang tiap langkah berbeda.
 
-## 46. Sedang
+## 57. Sedang — ID 71972
 
-Tim menyiapkan estafet urutan R–S–T. R selesai pada detik8 dan menyerahkan penanda selama1 detik. S kemudian berlari7 detik dan penyerahannya1 detik. T berlari9 detik. Waktu dimulai saat R berangkat dan berhenti saat T selesai; semua bagian berurutan.
+Dalam permainan petak, setiap langkah simbolis A mewakili satu petak dan B dua petak. A bergerak delapan langkah, B lima langkah. Siapa menempuh jarak model lebih jauh?
 
-Kapan S mulai berlari?
+- **A.** A, sejauh delapan petak dibanding B lima petak.
+- **B.** Keduanya 13 petak.
+- **C.** B, sejauh 10 petak dibanding A delapan petak.
+- **D.** A, karena delapan langkah selalu lebih jauh dari lima.
 
-A. detik16
-B. detik8
-C. detik9
-D. detik7
+**Kunci: C.** A menempuh 8×1=8, B 5×2=10 petak. Ini bergantung ukuran langkah yang ditetapkan dalam model.
 
-**Kunci: C.** R selesai8, tetapi penyerahan perlu1 lagi. S baru mulai pada9.
+## 58. Sedang — ID 71974
 
-## 47. Sedang
+Pada maket lintasan, seorang pemain berjalan empat petak ke depan lalu kembali dua petak mengikuti jalur yang sama. Berapa jarak total yang ditempuh pada maket?
 
-Tim menyiapkan estafet urutan R–S–T. R selesai pada detik8 dan menyerahkan penanda selama1 detik. S kemudian berlari7 detik dan penyerahannya1 detik. T berlari9 detik. Waktu dimulai saat R berangkat dan berhenti saat T selesai; semua bagian berurutan.
+- **A.** Dua petak.
+- **B.** Empat petak.
+- **C.** Delapan petak.
+- **D.** Enam petak.
 
-Kapan T mulai berlari?
+**Kunci: D.** Jarak menambahkan semua gerakan, baik maju empat maupun kembali dua, sehingga total enam petak. Posisi akhir hanya dua petak dari awal.
 
-A. detik17
-B. detik9
-C. detik16
-D. detik25
+## 59. Sedang — ID 71976
 
-**Kunci: A.** S mulai9 dan berlari7 sampai16, lalu penyerahan1 membuat T mulai17.
+Ada tiga kelompok yang akan memakai pos lompat. Setiap kelompok menggunakan pos selama satu putaran, dan hanya satu kelompok boleh berada di pos tiap putaran. Berapa paling sedikit putaran agar semua mendapat giliran?
 
-## 48. Sedang
+- **A.** Satu putaran.
+- **B.** Dua putaran.
+- **C.** Tiga putaran.
+- **D.** Enam putaran.
 
-Tim menyiapkan estafet urutan R–S–T. R selesai pada detik8 dan menyerahkan penanda selama1 detik. S kemudian berlari7 detik dan penyerahannya1 detik. T berlari9 detik. Waktu dimulai saat R berangkat dan berhenti saat T selesai; semua bagian berurutan.
+**Kunci: C.** Tiga kelompok harus mendapat tiga giliran dengan kapasitas satu kelompok per putaran.
 
-Waktu total seluruh tim ialah ...
+## 60. Sedang — ID 71978
 
-A. 25 detik
-B. 17 detik
-C. 26 detik
-D. 24 detik
+Dalam kegiatan estafet kelas, satu anggota belum menerima penjelasan aturan penyerahan, sedangkan temannya sudah mengetahuinya. Sebelum mulai, apa yang sebaiknya dilakukan kelompok?
 
-**Kunci: C.** T selesai17+9=26. Jumlah lari8+7+9=24 perlu ditambah dua penyerahan.
+- **A.** Memulai lebih dahulu dan berharap ia menebak aturan.
+- **B.** Memastikan anggota itu mendapat petunjuk yang sama dari guru dan dapat mencoba sesuai arahan.
+- **C.** Menghapus namanya dari tim tanpa berdiskusi.
+- **D.** Membiarkan aturan berbeda bagi setiap peserta tanpa kesepakatan.
 
-## 49. Sedang
+**Kunci: B.** Komunikasi yang jelas membantu semua anggota berpartisipasi dengan aturan yang dipahami dan keselamatan terjaga.
 
-Tim menyiapkan estafet urutan R–S–T. R selesai pada detik8 dan menyerahkan penanda selama1 detik. S kemudian berlari7 detik dan penyerahannya1 detik. T berlari9 detik. Waktu dimulai saat R berangkat dan berhenti saat T selesai; semua bagian berurutan.
+## 61. Sulit — ID 71980
 
-Apa yang hilang dari catatan 24 detik?
+Dalam permainan catatan waktu lari, lima kartu ruas masing-masing bertuliskan 4 atau 6 detik. Jumlah kelima kartu harus tepat 26 detik. Berapa kartu 4 detik yang diperlukan?
 
-A. nama tim saja
-B. dua waktu penyerahan masing-masing1
-C. jarak yang tidak pernah dihitung sebagai waktu
-D. seluruh lari T
+- **A.** Dua kartu.
+- **B.** Satu kartu.
+- **C.** Tiga kartu.
+- **D.** Empat kartu.
 
-**Kunci: B.** 24 hanya jumlah durasi tiga lari. Dua penyerahan merupakan bagian waktu yang disepakati tetapi terlewat.
+**Kunci: A.** Jika kelima kartu bernilai 6, total 30. Setiap kartu yang diganti menjadi 4 mengurangi dua detik. Agar 26, perlu dua penggantian, sehingga ada dua kartu 4 dan tiga kartu 6.
 
-## 50. Sedang
+## 62. Sulit — ID 71982
 
-Tim menyiapkan estafet urutan R–S–T. R selesai pada detik8 dan menyerahkan penanda selama1 detik. S kemudian berlari7 detik dan penyerahannya1 detik. T berlari9 detik. Waktu dimulai saat R berangkat dan berhenti saat T selesai; semua bagian berurutan.
+Empat kartu waktu estafet model terdiri atas dua kartu 5 detik dan dua kartu 7 detik. Catatan antarpenyerahan sudah ditiadakan dalam model ini. Jika dua kartu bernilai sama tidak boleh berdampingan, berapa susunan yang mungkin?
 
-Mengapa T tidak boleh mulai pada detik16 dalam model ini?
+- **A.** Empat susunan.
+- **B.** Dua susunan.
+- **C.** Enam susunan.
+- **D.** Satu susunan.
 
-A. T selalu harus menunggu sampai26
-B. S belum mulai sama sekali
-C. R tidak pernah menyerahkan
-D. penyerahan kedua masih perlu satu detik
+**Kunci: B.** Agar tidak ada dua angka sama bersebelahan, angka harus berselang-seling. Hanya 5–7–5–7 dan 7–5–7–5 yang memenuhi.
 
-**Kunci: D.** Awal T ditentukan selesai lari S dan penyerahan, bukan hanya salah satunya.
+## 63. Sulit — ID 71984
 
-## 51. Sedang
+Tiga regu model mempunyai dua ruas sama panjang. P tercatat 8 detik dan 11 detik; Q 9 dan 9; R 7 dan 12. Guru memberi penghargaan untuk waktu total paling kecil serta selisih waktu antar-ruas paling kecil. Siapa memenuhi kedua kriteria?
 
-Guru membandingkan dua percobaan lari pada model. Hari pertama lintasan20 meter dengan permukaan A; hari kedua25 meter dengan permukaan B. Waktu kedua berbeda. Kondisi lain belum dinyatakan sama. Murid ingin menyebut penyebabnya hanya perubahan permukaan.
+- **A.** Q.
+- **B.** P.
+- **C.** R.
+- **D.** P dan R.
 
-Perubahan lain yang sudah diketahui selain permukaan ialah ...
+**Kunci: A.** Total P=19, Q=18, R=19. Selisih dalam tiap regu P=3, Q=0, R=5. Q paling kecil pada kedua ukuran.
 
-A. jumlah jam tidur semua peserta
-B. nama semua murid
-C. panjang lintasan
-D. warna garis yang pasti berubah
+## 64. Sulit — ID 71986
 
-**Kunci: C.** Data secara jelas mengubah20 menjadi25 meter, sehingga jarak juga berbeda.
+Dalam permainan estafet, tiga ruas harus diisi tiga kartu waktu berbeda dari 5, 6, 7, dan 8 detik. Kartu 5 dan 6 tidak boleh dipakai bersama karena kode peragaannya sama. Dua penyerahan masing-masing 1 detik. Berapa total terkecil yang mungkin?
 
-## 52. Sedang
+- **A.** 20 detik.
+- **B.** 21 detik.
+- **C.** 23 detik.
+- **D.** 22 detik.
 
-Guru membandingkan dua percobaan lari pada model. Hari pertama lintasan20 meter dengan permukaan A; hari kedua25 meter dengan permukaan B. Waktu kedua berbeda. Kondisi lain belum dinyatakan sama. Murid ingin menyebut penyebabnya hanya perubahan permukaan.
+**Kunci: D.** Tiga kartu terkecil 5, 6, 7 tidak boleh bersama. Pilihan terkecil yang memenuhi adalah 5, 7, 8 dengan jumlah20. Dua penyerahan menambah dua, menjadi22. Pilihan 6,7,8 menghasilkan23.
 
-Mengapa penyebab tunggal belum dapat dipastikan?
+## 65. Sulit — ID 71988
 
-A. permukaan tidak mungkin berpengaruh
-B. semua data harus dianggap palsu
-C. jarak serta keadaan lain belum dibuat sepadan
-D. waktu tidak pernah dapat dicatat
+Empat bagian lintasan model dicatat 4, 6, 8, dan 10 detik, tetapi urutannya hilang. Catatan lain menyebut bagian pertama lebih cepat daripada kedua, bagian ketiga tepat dua detik lebih lama daripada pertama, dan bagian keempat 10 detik. Mana susunan yang masih mungkin?
 
-**Kunci: C.** Beberapa perubahan bercampur sehingga belum memisahkan pengaruh permukaan saja. Itu tidak membuktikan permukaan tidak berpengaruh.
+- **A.** 4, 6, 8, 10.
+- **B.** 6, 4, 8, 10.
+- **C.** 4, 8, 6, 10.
+- **D.** 8, 6, 4, 10.
 
-## 53. Sedang
+**Kunci: C.** Karena keempat bernilai10, tiga nilai lain 4,6,8. Jika pertama4, ketiga6 dan kedua8 memenuhi syarat. Jika pertama6, ketiga8 dan kedua4 melanggar syarat pertama lebih cepat. Pertama8 akan membutuhkan ketiga10, yang sudah menjadi keempat.
 
-Guru membandingkan dua percobaan lari pada model. Hari pertama lintasan20 meter dengan permukaan A; hari kedua25 meter dengan permukaan B. Waktu kedua berbeda. Kondisi lain belum dinyatakan sama. Murid ingin menyebut penyebabnya hanya perubahan permukaan.
+## 66. Sulit — ID 71990
 
-Untuk membandingkan permukaan lebih jelas, rencana berikut sebaiknya ...
+Catatan lima lemparan model: P 4,2 m sah; Q 4,8 m tidak sah; R 4,6 m belum diperiksa; S 4,4 m sah; T 4,1 m sah. Apa hasil terbaik yang sudah dapat diumumkan sekarang, dan apa maksimum yang mungkin setelah R diperiksa jika tidak ada hasil baru?
 
-A. menetapkan hasil sebelum mencoba
-B. mengabaikan panjang lintasan
-C. menyamakan jarak dan keadaan penting lain sejauh memungkinkan
-D. mengganti semua keadaan sekaligus
+- **A.** 4,8 m sekarang; paling tinggi mungkin 4,8 m.
+- **B.** 4,6 m sekarang; paling tinggi mungkin 4,8 m.
+- **C.** 4,2 m sekarang; paling tinggi mungkin 4,4 m.
+- **D.** 4,4 m sekarang; paling tinggi mungkin 4,6 m.
 
-**Kunci: C.** Pembanding yang sepadan membantu mengurangi penjelasan lain terhadap perbedaan hasil.
+**Kunci: D.** Hasil sah yang diketahui paling besar adalah S=4,4. Q tetap tidak sah. Jika R kemudian dinyatakan sah, 4,6 menjadi hasil terbaik; jika tidak, tetap4,4.
 
-## 54. Sedang
+## 67. Sulit — ID 71992
 
-Guru membandingkan dua percobaan lari pada model. Hari pertama lintasan20 meter dengan permukaan A; hari kedua25 meter dengan permukaan B. Waktu kedua berbeda. Kondisi lain belum dinyatakan sama. Murid ingin menyebut penyebabnya hanya perubahan permukaan.
+Pada permainan lempar sasaran, regu A mempunyai 9 percobaan sah dari 12, regu B 8 dari 10, regu C 6 dari 8. Jika penghargaan diberikan untuk proporsi keberhasilan terbesar, siapa yang terpilih?
 
-Laporan yang sesuai data saat ini ialah ...
+- **A.** A saja.
+- **B.** A dan C.
+- **C.** B saja.
+- **D.** A dan B.
 
-A. permukaan pasti satu-satunya penyebab
-B. jarak kedua percobaan sama
-C. waktu berbeda pada lintasan dan permukaan yang juga berbeda
-D. semua anak pasti berubah kebugarannya
+**Kunci: C.** A dan C masing-masing 3/4 atau 15/20. B 8/10=16/20, lebih besar. Jumlah sah A lebih banyak, tetapi ukuran yang dipakai adalah proporsi.
 
-**Kunci: C.** Laporan dibatasi pengamatan yang benar-benar ada, tanpa klaim penyebab tunggal atau diagnosis kemampuan seluruh peserta.
+## 68. Sulit — ID 71994
 
-## 55. Sedang
+Aturan lempar modifikasi memberi 3 poin untuk sasaran tengah dan 1 untuk sasaran luar, hanya jika batas garis dipatuhi. P tercatat dua sasaran tengah sah dan satu luar sah; Q tiga sasaran tengah, tetapi satu melewati garis; R satu tengah sah dan tiga luar sah. Siapa mempunyai nilai tertinggi?
 
-Guru membandingkan dua percobaan lari pada model. Hari pertama lintasan20 meter dengan permukaan A; hari kedua25 meter dengan permukaan B. Waktu kedua berbeda. Kondisi lain belum dinyatakan sama. Murid ingin menyebut penyebabnya hanya perubahan permukaan.
+- **A.** P.
+- **B.** Q.
+- **C.** R.
+- **D.** P dan R.
 
-Apakah belum mengetahui penyebab tunggal berarti waktu yang dicatat tidak pernah terjadi?
+**Kunci: A.** P mendapat 2×3+1=7. Q mendapat 2×3=6 karena satu percobaan tidak sah; R mendapat3+3=6. P tertinggi.
 
-A. ya, karena ada dua permukaan
-B. tidak, hasil teramati berbeda dari penjelasan penyebabnya
-C. ya, semua hasil tanpa penyebab tunggal harus dihapus
-D. tidak, sehingga semua dugaan pasti benar
+## 69. Sulit — ID 71996
 
-**Kunci: B.** Fakta pengukuran dan penentuan penyebab adalah dua tahap berbeda. Kekurangan penjelasan tidak otomatis membatalkan pengamatan.
+Regu P sudah mempunyai 6 poin dari percobaan sah. Regu Q 5 poin. Masing-masing masih mempunyai satu percobaan untuk dicatat. Aturan contoh memberi nilai 0, 1, atau 3; semua nilai tersebut mungkin. Mana pernyataan benar tentang hasil akhir?
 
-## 56. Sedang
+- **A.** P pasti unggul karena sekarang lebih besar.
+- **B.** Q pasti menang jika mendapat satu poin.
+- **C.** Hasil akhir pasti sama karena kesempatan tersisa sama.
+- **D.** Q masih dapat mengungguli P, tetapi tidak pasti.
 
-Catatan langkah A menyebut10 langkah, B8. Panjang langkah A/B belum diukur. Keduanya berjalan pada rute yang dapat berbeda. Guru ingin membandingkan jarak tempuh, bukan menilai dari jumlah langkah saja.
+**Kunci: D.** Jika P mendapat0 dan Q mendapat3, total P6 dan Q8, maka Q dapat menang. Jika P mendapat3 dan Q mendapat0, P9 dan Q5. Jadi kemenangan Q mungkin, bukan pasti.
 
-Apa yang belum dapat dipastikan dari10 dan8 saja?
+## 70. Sulit — ID 71998
 
-A. bahwa A mencatat lebih banyak langkah
-B. bahwa angka berbeda
-C. bahwa B mencatat delapan
-D. siapa menempuh jarak lebih jauh
+Sebuah regu harus mencapai sekurangnya 10 poin dari empat lemparan sah. Nilai setiap lemparan sah adalah 1 atau 3 poin. Berapa paling sedikit lemparan bernilai 3 yang diperlukan?
 
-**Kunci: D.** Jarak bergantung panjang langkah serta rute. Jumlah lebih banyak belum cukup tanpa informasi itu.
+- **A.** Dua.
+- **B.** Tiga.
+- **C.** Empat.
+- **D.** Satu.
 
-## 57. Sedang
+**Kunci: B.** Empat nilai1 hanya memberi4. Mengganti satu nilai1 menjadi3 menambah2. Untuk mencapai10, perlu sedikitnya tiga penggantian, yaitu 3+3+3+1=10.
 
-Catatan langkah A menyebut10 langkah, B8. Panjang langkah A/B belum diukur. Keduanya berjalan pada rute yang dapat berbeda. Guru ingin membandingkan jarak tempuh, bukan menilai dari jumlah langkah saja.
+## 71. Sulit — ID 72000
 
-Informasi tambahan yang langsung membantu mengukur jarak ialah ...
+Empat kartu peserta A, B, C, D ditempatkan pada empat posisi estafet. A harus sebelum C, B harus setelah D, dan D tidak boleh pertama. Berapa urutan berbeda memenuhi semuanya?
 
-A. jumlah penonton
-B. warna kartu nama
-C. panjang langkah atau ukuran rute yang ditempuh
-D. nama kegiatan kemarin saja
+- **A.** Tiga.
+- **B.** Dua.
+- **C.** Empat.
+- **D.** Enam.
 
-**Kunci: C.** Ukuran langkah/rute berhubungan dengan jarak. Ciri tampilan tidak mengisi data yang masih kurang.
+**Kunci: A.** Jika D bukan pertama, B tidak mungkin pertama karena harus sesudah D. C juga tidak bisa pertama karena A harus mendahuluinya. A pertama; pada tiga posisi berikutnya, D sebelum B, sedangkan C bebas. Susunannya A–C–D–B, A–D–C–B, A–D–B–C.
 
-## 58. Sedang
+## 72. Sulit — ID 72002
 
-Catatan langkah A menyebut10 langkah, B8. Panjang langkah A/B belum diukur. Keduanya berjalan pada rute yang dapat berbeda. Guru ingin membandingkan jarak tempuh, bukan menilai dari jumlah langkah saja.
+Dalam model estafet empat kartu A, B, C, D, pelari A harus pertama dan C harus tepat sebelum D. Setiap kartu digunakan sekali. Berapa urutan sah yang mungkin?
 
-Jika pada model lanjutan tiap langkah A/B sama panjang satu petak, jarak masing-masing ialah ...
+- **A.** Dua.
+- **B.** Satu.
+- **C.** Tiga.
+- **D.** Empat.
 
-A. A8 petak, B10 petak
-B. keduanya1 petak
-C. keduanya18 petak
-D. A10 petak, B8 petak
+**Kunci: A.** Setelah A, pasangan C–D berurutan dapat berada pada posisi2–3 (B terakhir) atau posisi3–4 (B kedua). Jadi ada dua susunan.
 
-**Kunci: D.** Dengan panjang seragam satu petak, jumlah langkah langsung memberi jarak per peserta;18 adalah jumlah dua peserta, bukan masing-masing.
+## 73. Sulit — ID 72004
 
-## 59. Sedang
+Pada model estafet, tiga kartu A, B, C memiliki lama lari tetap, masing-masing 6, 7, 8 detik tanpa dipengaruhi urutan. Penyerahan A dengan B, dalam arah mana pun, memerlukan dua detik; pasangan lain satu detik. Di antara pilihan berikut, urutan mana memberi waktu minimum?
 
-Catatan langkah A menyebut10 langkah, B8. Panjang langkah A/B belum diukur. Keduanya berjalan pada rute yang dapat berbeda. Guru ingin membandingkan jarak tempuh, bukan menilai dari jumlah langkah saja.
+- **A.** A–B–C.
+- **B.** C–A–B.
+- **C.** A–C–B.
+- **D.** B–A–C.
 
-Pada model satu petak itu, selisih jaraknya ialah ...
+**Kunci: C.** Jumlah lari selalu21. Urutan A–C–B menghindari pergantian A/B langsung, sehingga hanya menambah1+1=2 dan total23. Ketiga pilihan lain memerlukan satu pergantian A/B dan total24.
 
-A. 10 petak
-B. 8 petak
-C. 2 petak
-D. 18 petak
+## 74. Sulit — ID 72006
 
-**Kunci: C.** Sepuluh dikurangi delapan menghasilkan dua petak sebagai selisih.
+Tiga penanda tim pada permainan estafet model berwarna merah, kuning, biru. Aturan menempatkan merah sebelum biru, kuning sesudah merah, dan biru tidak boleh terakhir. Urutan penanda yang memenuhi adalah ...
 
-## 60. Sedang
+- **A.** Merah–kuning–biru.
+- **B.** Kuning–merah–biru.
+- **C.** Biru–merah–kuning.
+- **D.** Merah–biru–kuning.
 
-Catatan langkah A menyebut10 langkah, B8. Panjang langkah A/B belum diukur. Keduanya berjalan pada rute yang dapat berbeda. Guru ingin membandingkan jarak tempuh, bukan menilai dari jumlah langkah saja.
+**Kunci: D.** Merah harus mendahului dua warna lain, sehingga pertama. Biru tidak boleh terakhir, maka posisi kedua; kuning terakhir.
 
-Mengapa tambahan “satu petak tiap langkah” penting?
+## 75. Sulit — ID 72008
 
-A. menjamin semua langkah nyata setiap anak selalu sama
-B. membuat hubungan langkah dan jarak jelas pada model
-C. meniadakan kebutuhan rute
-D. mengubah nama peserta
+Tiga regu A, B, C masing-masing mengirim satu kartu peserta ke pos lari dan satu kartu ke pos lompat. Pada tiap putaran hanya satu regu boleh memakai satu pos, dan satu regu tidak dapat berada pada kedua pos di putaran sama. Dalam tiga putaran, tipe jadwal mana mungkin?
 
-**Kunci: B.** Asumsi ukuran dinyatakan untuk model, bukan aturan bahwa semua langkah orang di dunia nyata identik.
+- **A.** Lari: A, B, C; lompat: A, C, B.
+- **B.** Lari: A, B, C; lompat: B, C, A.
+- **C.** Lari: A, B, B; lompat: B, C, A.
+- **D.** Lari: A, B, C; lompat: C, B, A.
 
-## 61. Sulit
+**Kunci: B.** Pilihan benar memberi ketiga regu setiap pos satu kali dan pasangan pada setiap putaran berbeda. Pilihan kedua menggandakan A pada putaran pertama, ketiga tidak memberi C pos lari, keempat menggandakan B pada putaran kedua.
 
-Latihan model empat bagian memakai waktu6 atau8 detik pada setiap bagian. Guru meminta total tepat28 detik. Tidak ada jeda yang masuk hitungan. Dua bagian berwaktu6 dan dua berwaktu8 dapat diatur; angka hanya data model, bukan tuntutan semua murid mencapai waktu tertentu.
+## 76. Sulit — ID 72010
 
-Berapa bagian yang harus memakai6 detik agar total28?
+Pada permainan atletik kelas, tiga regu mendapat peringkat lari dan lompat. Lari dinilai dari waktu lebih kecil, lompat dari jarak sah lebih besar. Setiap juara pertama mendapat 3 poin, kedua 2, ketiga 1. Data: P 7 detik dan 110 cm; Q 8 detik dan 130 cm; R 9 detik dan 120 cm. Siapa mendapat poin gabungan tertinggi?
 
-A. dua
-B. tiga
-C. empat
-D. satu
+- **A.** P.
+- **B.** R.
+- **C.** P dan Q sama.
+- **D.** Q.
 
-**Kunci: A.** Empat bagian8 detik memberi32. Setiap mengganti8 menjadi6 mengurangi2; perlu mengurangi4, jadi dua bagian6.
+**Kunci: D.** P pertama lari (3) dan ketiga lompat (1), total4. Q kedua lari (2) dan pertama lompat (3), total5. R ketiga lari (1) dan kedua lompat (2), total3. Q tertinggi.
 
-## 62. Sulit
+## 77. Sulit — ID 72012
 
-Latihan model empat bagian memakai waktu6 atau8 detik pada setiap bagian. Guru meminta total tepat28 detik. Tidak ada jeda yang masuk hitungan. Dua bagian berwaktu6 dan dua berwaktu8 dapat diatur; angka hanya data model, bukan tuntutan semua murid mencapai waktu tertentu.
+Dalam dua pos atletik, tim mendapat 2 poin jika menang lari dan 2 jika menang lompat. Seri satu pos memberi satu poin kepada masing-masing dari dua tim. P menang lari; hasil lompat belum dinilai dan hanya ada dua tim, P dan Q. Apa hasil yang mungkin setelah penilaian lompat?
 
-Berapa susunan berbeda dari dua bagian6 dan dua bagian8?
+- **A.** Q pasti menang gabungan.
+- **B.** P pasti menang gabungan tanpa kemungkinan seri.
+- **C.** P dan Q selalu seri.
+- **D.** P menang gabungan atau seri; Q tidak mungkin unggul gabungan.
 
-A. dua
-B. enam
-C. empat
-D. delapan
+**Kunci: D.** P sudah unggul 2–0. Jika P menang lompat, skor4–0; jika lompat seri, skor3–1; jika Q menang lompat, skor2–2. Q tidak dapat unggul, tetapi seri mungkin.
 
-**Kunci: B.** Posisi untuk dua angka6 dapat dipilih1/2,1/3,1/4,2/3,2/4,3/4. Enam pilihan menentukan dua angka8 sisanya.
+## 78. Sulit — ID 72014
 
-## 63. Sulit
+Pada pertandingan rekaan, tim ingin memperoleh satu penghargaan untuk lari dan satu untuk lempar. Lari dinilai dari waktu paling kecil; lempar dari jarak paling jauh dari hasil sah. Catatan P: lari8 detik, lempar5 m tidak sah; Q: lari7 detik, lempar4 m sah; R: lari9 detik, lempar4,5 m sah. Pembagian penghargaan yang tepat adalah ...
 
-Latihan model empat bagian memakai waktu6 atau8 detik pada setiap bagian. Guru meminta total tepat28 detik. Tidak ada jeda yang masuk hitungan. Dua bagian berwaktu6 dan dua berwaktu8 dapat diatur; angka hanya data model, bukan tuntutan semua murid mencapai waktu tertentu.
+- **A.** Lari P, lempar P.
+- **B.** Lari Q, lempar P.
+- **C.** Lari Q, lempar R.
+- **D.** Lari R, lempar Q.
 
-Jika bagian pertama wajib6, berapa susunan yang masih mungkin?
+**Kunci: C.** Q mempunyai waktu lari terkecil 7 detik. R mempunyai jarak lemparan sah terjauh 4,5 m; jarak P tidak dipertimbangkan karena tidak sah.
 
-A. tiga
-B. satu
-C. enam
-D. dua
+## 79. Sulit — ID 72016
 
-**Kunci: A.** Satu angka6 sudah di posisi pertama. Angka6 kedua dapat pada posisi2,3,atau4, menghasilkan tiga susunan.
+Sistem poin model memberi dua poin jika waktu lari di bawah 10 detik, dan tiga jika lompatan sah mencapai sekurangnya 120 cm. P 9 detik dan 118 cm sah; Q 10 detik dan 125 cm sah; R 8 detik dan 120 cm tidak sah. Jika hanya status lompatan R kemudian diperiksa ulang dan dinyatakan sah, siapa mempunyai skor tertinggi terbaru?
 
-## 64. Sulit
+- **A.** R dengan lima poin.
+- **B.** Q dengan tiga poin.
+- **C.** P dengan lima poin.
+- **D.** Q dan R masing-masing tiga poin.
 
-Latihan model empat bagian memakai waktu6 atau8 detik pada setiap bagian. Guru meminta total tepat28 detik. Tidak ada jeda yang masuk hitungan. Dua bagian berwaktu6 dan dua berwaktu8 dapat diatur; angka hanya data model, bukan tuntutan semua murid mencapai waktu tertentu.
+**Kunci: A.** P mendapat dua poin dari lari, bukan lompat. Q mendapat tiga dari lompat, waktu 10 tidak memenuhi “di bawah10”. R mendapat dua dari lari dan kini tiga dari lompat sah, total lima.
 
-Apakah empat bagian6 memenuhi target tepat28?
+## 80. Sulit — ID 72018
 
-A. ya, totalnya28
-B. tidak, totalnya32
-C. ya, sebab6 adalah waktu lebih kecil
-D. tidak, totalnya24
+Pada model dua tugas atletik, lari P ke T menempuh 20 m dalam 10 detik dan Q menempuh 30 m dalam 12 detik. Jarak lompatan sah P 125 cm, Q 115 cm. Jika kecepatan rata-rata lari dibandingkan berdasarkan jarak per detik dan lompat berdasarkan jarak, kesimpulan mana tepat?
 
-**Kunci: D.** Empat kali6=24. Lebih kecil tidak sama dengan target tepat yang dinyatakan.
+- **A.** P unggul pada keduanya karena waktu larinya lebih kecil.
+- **B.** Q lebih cepat rata-rata dalam model lari; P lebih jauh dalam lompat.
+- **C.** Q unggul pada keduanya karena jarak larinya lebih panjang.
+- **D.** Keduanya sama pada dua ukuran.
 
-## 65. Sulit
+**Kunci: B.** P rata-rata 20/10=2 m per detik, Q 30/12=2,5 m per detik. Q lebih cepat dalam model. Pada lompat,125 cm lebih jauh daripada115, sehingga P unggul ukuran itu.
 
-Latihan model empat bagian memakai waktu6 atau8 detik pada setiap bagian. Guru meminta total tepat28 detik. Tidak ada jeda yang masuk hitungan. Dua bagian berwaktu6 dan dua berwaktu8 dapat diatur; angka hanya data model, bukan tuntutan semua murid mencapai waktu tertentu.
+## 81. Sulit — ID 72020
 
-Catatan 6–8–8–6 dan 8–6–6–8 menunjukkan ...
 
-A. urutan sama karena angka sama
-B. total pertama lebih besar
-C. total sama28, urutan berbeda
-D. total kedua24
 
-**Kunci: C.** Keduanya memiliki dua6 dan dua8, tetapi posisi tiap bagian berbeda. Kesamaan total tidak membuat urutan identik.
+![Kartu pengalaman](gambar/atletik-peta-jalur.png)
 
-## 66. Sulit
+ Pada peta lintasan rekaan, peserta model bergerak satu putaran lengkap A–B–C–D–A, lalu dari A ke B sebagai titik akhir. Tidak ada diagonal. Berapa total jarak model?
 
-Dalam model lempar jarak, hasil terbaik dipilih dari percobaan sah, bukan jumlah semua jarak. P4 meter sah; Q5 meter tidak sah karena melewati garis; R3,8 meter sah; S4,5 meter sah. Angka dicatat dengan cara ukur sama.
+- **A.** 12 petak.
+- **B.** 10 petak.
+- **C.** 7 petak.
+- **D.** 14 petak.
 
-Hasil terbaik menurut aturan model ialah ...
+**Kunci: A.** Satu putaran panjangnya 2+3+2+3=10 petak. Ruas tambahan A–B adalah2, jadi total12 petak.
 
-A. 12,3 meter dari jumlah sah
-B. 4 meter dari P
-C. 5 meter dari Q
-D. 4,5 meter dari S
+## 82. Sulit — ID 72022
 
-**Kunci: D.** Di antara hasil sah4/3,8/4,5, yang terbesar4,5. Lima meter Q tidak masuk pemilihan karena tidak sah.
+Panitia permainan pada gambar mengharuskan pemain mulai di A, pertama mengunjungi C sebelum B, lalu berakhir di D. D boleh dilewati sebelum akhir. Ruas dapat diulang dan tidak ada diagonal. Berapa panjang rute minimum? 
 
-## 67. Sulit
+![Kartu pengalaman](gambar/atletik-peta-jalur.png)
 
-Dalam model lempar jarak, hasil terbaik dipilih dari percobaan sah, bukan jumlah semua jarak. P4 meter sah; Q5 meter tidak sah karena melewati garis; R3,8 meter sah; S4,5 meter sah. Angka dicatat dengan cara ukur sama.
 
-Berapa percobaan sah yang tercatat?
 
-A. dua
-B. satu
-C. tiga
-D. empat
+- **A.** 10 petak.
+- **B.** 15 petak.
+- **C.** 7 petak.
+- **D.** 13 petak.
 
-**Kunci: C.** P, R dan S mempunyai status sah, sedangkan Q tidak. Status tidak ditentukan hanya oleh besarnya angka.
+**Kunci: D.** Untuk mencapai C tanpa B terlebih dahulu, rute A–D–C berjarak5. C ke B minimal3, lalu B ke D minimal5 melalui A atau C. Total5+3+5=13 petak.
 
-## 68. Sulit
+## 83. Sulit — ID 72024
 
-Dalam model lempar jarak, hasil terbaik dipilih dari percobaan sah, bukan jumlah semua jarak. P4 meter sah; Q5 meter tidak sah karena melewati garis; R3,8 meter sah; S4,5 meter sah. Angka dicatat dengan cara ukur sama.
 
-Mengapa memilih Q hanya karena jaraknya paling jauh keliru?
 
-A. kriteria sah juga wajib dipenuhi
-B. jarak5 selalu lebih kecil dari4,5
-C. semua jarak tidak boleh dibandingkan
-D. hasil tidak sah selalu harus ditambah
+![Kartu pengalaman](gambar/atletik-peta-jalur.png)
 
-**Kunci: A.** Pemilihan maksimum dibatasi pada hasil sah. Mengambil nilai terbesar dari seluruh catatan mengabaikan pembatas itu.
+ Ruas A–B pada peta model ditutup. Pemain mulai A dan wajib mencapai B sebelum berakhir di C. Ruas lain dapat digunakan dalam dua arah dan diulang. Berapa total jarak minimum?
 
-## 69. Sulit
+- **A.** 5 petak.
+- **B.** 8 petak.
+- **C.** 10 petak.
+- **D.** 11 petak.
 
-Dalam model lempar jarak, hasil terbaik dipilih dari percobaan sah, bukan jumlah semua jarak. P4 meter sah; Q5 meter tidak sah karena melewati garis; R3,8 meter sah; S4,5 meter sah. Angka dicatat dengan cara ukur sama.
+**Kunci: D.** Dari A satu-satunya jalan menuju B ialah A–D–C–B dengan panjang3+2+3=8. Lalu kembali B–C tiga petak, sehingga total11.
 
-Selisih hasil terbaik dengan P ialah ...
+## 84. Sulit — ID 72026
 
-A. 0,2 meter
-B. 4,5 meter
-C. 1 meter
-D. 0,5 meter
+Dalam peta model, dua regu mempunyai ketentuan berbeda. Regu P mulai A, singgah B, berakhir D; regu Q mulai A, singgah C, berakhir B. Setiap regu memakai jarak paling pendek, boleh melewati titik akhir sebelum singgah, dan ruas dapat diulang. Berapa selisih dua rute minimum? 
 
-**Kunci: D.** Hasil S4,5 dikurangi P4 menghasilkan0,5 meter, bukan selisih terhadap Q yang tidak sah.
+![Kartu pengalaman](gambar/atletik-peta-jalur.png)
 
-## 70. Sulit
 
-Dalam model lempar jarak, hasil terbaik dipilih dari percobaan sah, bukan jumlah semua jarak. P4 meter sah; Q5 meter tidak sah karena melewati garis; R3,8 meter sah; S4,5 meter sah. Angka dicatat dengan cara ukur sama.
 
-Jika percobaan baru T4,7 meter sah ditambahkan, hasil terbaik menjadi ...
+- **A.** Satu petak; P lebih jauh.
+- **B.** Satu petak; Q lebih jauh.
+- **C.** Dua petak; Q lebih jauh.
+- **D.** Keduanya sama panjang.
 
-A. 5 meter
-B. 4,7 meter
-C. 9,2 meter
-D. 4 meter
+**Kunci: B.** P memerlukan A–B 2 dan B–D minimal5, total7. Q memerlukan A–C minimal5 dan C–B 3, total8. Q lebih panjang satu petak.
 
-**Kunci: B.** Hasil baru sah4,7 melebihi4,5 dan menjadi maksimum sah. Nilai tidak dijumlahkan dengan hasil terbaik lama.
+## 85. Sulit — ID 72028
 
-## 71. Sulit
 
-Tiga kartu pelari A/B/C akan dipakai sekali pada urutan estafet model. A tidak boleh pertama; C harus sebelum B. Lama lari A7 detik, B8, C9 dan tidak dipengaruhi urutan pada model ini. Tiap penyerahan antar pelari1 detik.
 
-Mana semua urutan yang memenuhi dua syarat?
+![Kartu pengalaman](gambar/atletik-peta-jalur.png)
 
-A. C–A–B dan C–B–A
-B. B–C–A dan C–B–A
-C. semua enam susunan
-D. A–C–B dan C–A–B
+ Untuk satu permainan lintasan, pemain model harus mulai A, melewati B dan D, lalu kembali A. B dan D boleh dalam urutan mana pun, ruas boleh diulang. Di antara jalur minimum, berapa urutan simpul berbeda yang mungkin?
 
-**Kunci: A.** A dilarang pertama, B juga tidak dapat pertama karena C harus mendahuluinya. C harus pertama; A/B boleh bertukar sesudahnya.
+- **A.** Dua.
+- **B.** Satu.
+- **C.** Empat.
+- **D.** Enam.
 
-## 72. Sulit
+**Kunci: C.** Minimum adalah A–B (2), B–D (5), D–A (3) atau kebalikannya, total10. B–D mempunyai dua jalur minimum, melalui A atau C. Untuk tiap urutan singgah ada dua rute, yaitu A–B–A–D–A; A–B–C–D–A; A–D–A–B–A; A–D–C–B–A. Total empat.
 
-Tiga kartu pelari A/B/C akan dipakai sekali pada urutan estafet model. A tidak boleh pertama; C harus sebelum B. Lama lari A7 detik, B8, C9 dan tidak dipengaruhi urutan pada model ini. Tiap penyerahan antar pelari1 detik.
+## 86. Sulit — ID 72030
 
-Jika syarat tambahan A sebelum B berlaku, urutan yang tersisa ialah ...
+Empat regu memakai satu pos lempar model. Setiap regu mendapat dua percobaan berurutan, tiap percobaan 30 detik sudah mencakup pencatatan dan pengembalian alat. Pergantian antartim memerlukan 15 detik, tidak ada waktu pergantian setelah tim terakhir. Berapa waktu minimal seluruh kegiatan?
 
-A. C–A–B
-B. A–B–C
-C. C–B–A
-D. B–A–C
+- **A.** 4 menit 45 detik.
+- **B.** 4 menit.
+- **C.** 5 menit.
+- **D.** 5 menit 15 detik.
 
-**Kunci: A.** Dari dua urutan semula, hanya C–A–B menempatkan A sebelum B tanpa menjadikan A pertama.
+**Kunci: A.** Delapan percobaan membutuhkan 8×30=240 detik. Tiga pergantian menambah45 detik. Total285 detik, yaitu 4 menit45 detik.
 
-## 73. Sulit
+## 87. Sulit — ID 72032
 
-Tiga kartu pelari A/B/C akan dipakai sekali pada urutan estafet model. A tidak boleh pertama; C harus sebelum B. Lama lari A7 detik, B8, C9 dan tidak dipengaruhi urutan pada model ini. Tiap penyerahan antar pelari1 detik.
+Dua pos lompat model dapat dipakai bersamaan, tetapi tiap pos hanya oleh satu kelompok per putaran. Lima kelompok A–E masing-masing membutuhkan dua giliran pada pos mana pun; kelompok sama tidak boleh memakai kedua pos pada satu putaran. Berapa putaran minimum agar semua mendapat giliran?
 
-Berapa waktu total setiap urutan sah pada model awal?
+- **A.** Empat.
+- **B.** Enam.
+- **C.** Lima.
+- **D.** Sepuluh.
 
-A. 24 detik
-B. 27 detik
-C. 26 detik
-D. 25 detik
+**Kunci: C.** Dibutuhkan10 giliran, dua pos menyediakan paling banyak2 tiap putaran, sehingga perlu sedikitnya5. Jadwal lima pasangan AB, CD, EA, BC, DE memberi tiap kelompok dua giliran berbeda putaran.
 
-**Kunci: C.** Tiga lari7+8+9=24 dan dua penyerahan masing-masing1 memberi26. Tidak ada penyerahan tambahan setelah pelari terakhir.
+## 88. Sulit — ID 72034
 
-## 74. Sulit
+Tiga regu harus menggunakan pos lempar sekali dalam permainan jadwal. Setiap giliran memakan 2 menit. Sebelum setiap giliran, termasuk yang pertama, guru memerlukan satu menit pemeriksaan pos. Pos tidak dapat dipakai saat pemeriksaan. Berapa menit paling sedikit untuk menyelesaikan seluruh giliran?
 
-Tiga kartu pelari A/B/C akan dipakai sekali pada urutan estafet model. A tidak boleh pertama; C harus sebelum B. Lama lari A7 detik, B8, C9 dan tidak dipengaruhi urutan pada model ini. Tiap penyerahan antar pelari1 detik.
+- **A.** Sembilan menit.
+- **B.** Delapan menit.
+- **C.** Enam menit.
+- **D.** Tujuh menit.
 
-Mengapa C harus pertama pada aturan awal?
+**Kunci: A.** Ada tiga giliran masing-masing2 menit dan tiga pemeriksaan masing-masing1 menit. Karena semua berurutan dan tidak tumpang tindih, total3×(2+1)=9 menit.
 
-A. nama C selalu nomor pertama dalam alfabet
-B. A dan B tidak boleh ikut
-C. C paling lama sehingga semua lomba wajib begitu
-D. A dilarang pertama dan B harus didahului C
+## 89. Sulit — ID 72036
 
-**Kunci: D.** Alasan berasal dari gabungan dua syarat urutan, bukan aturan universal memilih pelari menurut waktu atau huruf nama.
+Dalam simulasi, pos lari L, lompat J, dan lempar T masing-masing harus dikunjungi sekali oleh kelompok P dan Q. Hanya satu kelompok per pos per putaran. T ditutup pada putaran 2; setiap kelompok tidak boleh berada di dua pos pada putaran sama. Jadwal selesai dalam tiga putaran yang sah adalah ...
 
-## 75. Sulit
+- **A.** P: T–L–J; Q: L–J–T.
+- **B.** P: T–J–L; Q: L–T–J.
+- **C.** P: L–T–J; Q: T–J–L.
+- **D.** P: T–L–J; Q: J–L–T.
 
-Tiga kartu pelari A/B/C akan dipakai sekali pada urutan estafet model. A tidak boleh pertama; C harus sebelum B. Lama lari A7 detik, B8, C9 dan tidak dipengaruhi urutan pada model ini. Tiap penyerahan antar pelari1 detik.
+**Kunci: A.** Pilihan benar memberi P dan Q tiga pos berbeda masing-masing, tidak ada T pada putaran kedua, dan kedua kelompok tidak menggunakan pos sama pada satu putaran. Pilihan kedua dan ketiga menggunakan T pada putaran kedua; pilihan keempat menabrakkan L pada putaran kedua.
 
-Laporan “C–A–B pasti lebih cepat dari C–B–A” tidak didukung model karena ...
+## 90. Sulit — ID 72038
 
-A. kedua urutan sebenarnya tidak sah
-B. durasi tiap lari tetap dan keduanya mempunyai dua penyerahan yang sama
-C. semua estafet nyata selalu sama waktunya
-D. C tidak mempunyai waktu
+Enam percobaan model diproyeksikan: masing-masing 25 detik untuk persiapan, gerak dan pencatatan; sesudah percobaan terakhir setiap regu diperlukan 10 detik pengembalian alat. Dua regu mendapat tiga percobaan berturut-turut masing-masing. Pencatat mengira setiap percobaan harus ditambah 10 detik lagi. Berapa selisih antara hitungan salah itu dan waktu yang sebenarnya, jika seluruh tahap berurutan?
 
-**Kunci: B.** Model memberi durasi tetap serta jumlah pergantian sama sehingga totalnya sama. Ini tidak digeneralisasi sebagai kepastian pada semua pertandingan nyata.
+- **A.** 20 detik.
+- **B.** 50 detik.
+- **C.** 40 detik.
+- **D.** 60 detik.
 
-## 76. Sulit
+**Kunci: C.** Benar: 6×25+2×10=170 detik karena pengembalian tambahan hanya dua kali. Salah: 6×(25+10)=210 detik. Selisih40 detik.
 
-Dua tugas memakai ukuran berbeda. Lari pada lintasan sama: Ana6 detik, Beni7. Lompat sah: Ana1,2 meter, Beni1,5. Untuk lari, waktu lebih kecil lebih cepat; untuk lompat, jarak sah lebih besar lebih jauh. Tidak ada aturan skor gabungan yang ditetapkan.
+## 91. Sulit — ID 72040
 
-Ringkasan yang tepat ialah ...
+Pada video model, tanda mulai terjadi pada detik 3 rekaman dan peserta P mencapai akhir pada detik 15. Stopwatch Q mulai satu detik sesudah tanda dan berhenti pada akhir sama. Berapa durasi sejak tanda dan angka stopwatch Q?
 
-A. Ana unggul pada keduanya
-B. keduanya sama pada semua ukuran
-C. Beni unggul pada keduanya
-D. Ana lebih cepat pada lari, Beni lebih jauh pada lompat
+- **A.** 15 detik dan 14 detik.
+- **B.** 12 detik dan 11 detik.
+- **C.** 12 detik dan 13 detik.
+- **D.** 11 detik dan 12 detik.
 
-**Kunci: D.** Dua ukuran dibaca menurut arah penilaian masing-masing:6 lebih cepat dari7, sedangkan1,5 lebih jauh dari1,2.
+**Kunci: B.** Durasi sejak tanda adalah15−3=12 detik. Stopwatch Q mulai detik4, sehingga15−4=11 detik.
 
-## 77. Sulit
+## 92. Sulit — ID 72042
 
-Dua tugas memakai ukuran berbeda. Lari pada lintasan sama: Ana6 detik, Beni7. Lompat sah: Ana1,2 meter, Beni1,5. Untuk lari, waktu lebih kecil lebih cepat; untuk lompat, jarak sah lebih besar lebih jauh. Tidak ada aturan skor gabungan yang ditetapkan.
+Dua petugas mencatat peristiwa lari model sama. Jam P menunjukkan mulai 5 detik dan akhir 19 detik. Jam Q selalu lebih maju 4 detik terhadap jam P. Petugas Q harus menggunakan awal dan akhir yang sama. Catatan Q yang benar adalah ...
 
-Selisih jarak lompat Beni dan Ana ialah ...
+- **A.** Mulai 9, akhir 19, durasi 10 detik.
+- **B.** Mulai 9, akhir 23, durasi 14 detik.
+- **C.** Mulai 5, akhir 23, durasi 18 detik.
+- **D.** Mulai 1, akhir 15, durasi 14 detik.
 
-A. 2,7 meter
-B. 0,2 meter
-C. 1,3 meter
-D. 0,3 meter
+**Kunci: B.** Kedua waktu pada jam Q masing-masing empat detik lebih besar:9 dan23. Selisihnya tetap23−9=14, sama seperti19−5.
 
-**Kunci: D.** 1,5−1,2=0,3 meter. Menjumlahkan hasil tidak memberi selisih.
+## 93. Sulit — ID 72044
 
-## 78. Sulit
+Pencatat A selalu memulai stopwatch tepat pada tanda. B selalu mulai dua detik kemudian, tetapi berhenti pada akhir yang sama. Untuk dua lintasan yang sebanding, catatan A pada pelari P adalah 13 detik; catatan B pada pelari Q adalah 12 detik. Setelah disamakan ke cara A, apa pembandingan yang benar?
 
-Dua tugas memakai ukuran berbeda. Lari pada lintasan sama: Ana6 detik, Beni7. Lompat sah: Ana1,2 meter, Beni1,5. Untuk lari, waktu lebih kecil lebih cepat; untuk lompat, jarak sah lebih besar lebih jauh. Tidak ada aturan skor gabungan yang ditetapkan.
+- **A.** Q lebih cepat satu detik.
+- **B.** P lebih cepat satu detik.
+- **C.** Keduanya sama.
+- **D.** P lebih cepat tiga detik.
 
-Mengapa aturan “angka lebih besar selalu lebih baik” tidak cocok untuk dua tugas ini?
+**Kunci: B.** Waktu Q sejak tanda adalah12+2=14 detik, sedangkan P13. P lebih cepat satu detik pada percobaan yang dibandingkan.
 
-A. hasil lompat tidak boleh dibandingkan
-B. detik dan meter selalu dapat dijumlahkan langsung
-C. arah penilaian waktu lari berbeda dari jarak lompat
-D. Ana tidak mempunyai hasil
+## 94. Sulit — ID 72046
 
-**Kunci: C.** Pada lari lebih kecil waktunya lebih cepat, pada lompat lebih besar jaraknya lebih jauh. Satu arah perbandingan tidak berlaku untuk semua ukuran.
+Tiga video model memiliki durasi sebenarnya 9, 12, dan 15 detik. Pencatat A merekam 9, 12, 15; B merekam 8, 11, 14; C merekam 10, 12, 13. Pencatat mana yang selalu kurang tepat satu detik pada ketiga video sehingga dapat dikoreksi dengan penambahan satu detik tiap catatan?
 
-## 79. Sulit
+- **A.** A.
+- **B.** B.
+- **C.** C.
+- **D.** A dan C.
 
-Dua tugas memakai ukuran berbeda. Lari pada lintasan sama: Ana6 detik, Beni7. Lompat sah: Ana1,2 meter, Beni1,5. Untuk lari, waktu lebih kecil lebih cepat; untuk lompat, jarak sah lebih besar lebih jauh. Tidak ada aturan skor gabungan yang ditetapkan.
+**Kunci: B.** Selisih sebenarnya dikurangi catatan B selalu 1. A tidak memiliki selisih, sementara C memiliki selisih −1,0,2. Hanya B mempunyai kesalahan tetap satu detik kurang.
 
-Siapa pemenang gabungan yang dapat dipastikan?
+## 95. Sulit — ID 72048
 
-A. belum dapat ditentukan tanpa aturan gabungan
-B. Beni karena7 paling besar
-C. Ana karena6 lebih besar dari1,5
-D. keduanya pasti kalah
+Pada dua percobaan lari dalam data model, P menempuh lintasan pendek selama 8 detik. Q menempuh lintasan lebih panjang selama 10 detik. Panjang kedua lintasan tidak diberikan. Pernyataan mana pasti didukung?
 
-**Kunci: A.** Belum ada cara menggabungkan dua ukuran berbeda. Keunggulan pada masing-masing tugas tidak menetapkan satu peringkat gabungan secara otomatis.
+- **A.** P pasti berlari lebih cepat karena waktunya lebih sedikit.
+- **B.** Q pasti lebih cepat karena lintasannya lebih panjang.
+- **C.** P selesai dalam waktu lebih sedikit, tetapi urutan kecepatan rata-rata belum dapat ditentukan.
+- **D.** Keduanya berlari pada kecepatan sama.
 
-## 80. Sulit
+**Kunci: C.** Waktu dan panjang lintasan memengaruhi kecepatan rata-rata. Hanya urutan waktu diketahui; rasio jarak per waktu tidak dapat dihitung tanpa jarak.
 
-Dua tugas memakai ukuran berbeda. Lari pada lintasan sama: Ana6 detik, Beni7. Lompat sah: Ana1,2 meter, Beni1,5. Untuk lari, waktu lebih kecil lebih cepat; untuk lompat, jarak sah lebih besar lebih jauh. Tidak ada aturan skor gabungan yang ditetapkan.
+## 96. Sulit — ID 72050
 
-Catatan yang tidak mencampur satuan ialah ...
+Tiga kelompok merencanakan empat percobaan masing-masing. A telah melakukan tiga dan semuanya sah, B melakukan empat dengan dua sah, C melakukan dua dengan satu sah. Berapa jumlah percobaan yang masih belum dilakukan dan jumlah hasil sah sementara?
 
-A. ubah semua nama satuan menjadi poin tanpa aturan
-B. lari dalam detik dan lompat dalam meter pada kolom terpisah
-C. jumlahkan6 detik dengan1,2 meter menjadi7,2 meter
-D. anggap1,5 meter sama dengan1,5 detik
+- **A.** Dua belum dilakukan, sembilan sah.
+- **B.** Enam belum dilakukan, tiga sah.
+- **C.** Tiga belum dilakukan, sembilan sah.
+- **D.** Tiga belum dilakukan, enam sah.
 
-**Kunci: B.** Pemisahan ukuran menjaga makna hasil. Penggabungan atau pergantian satuan membutuhkan aturan yang belum diberikan.
+**Kunci: D.** Rencana total12, terlaksana3+4+2=9, jadi tiga belum dilakukan. Hasil sah3+2+1=6.
 
-## 81. Sulit
+## 97. Sulit — ID 72052
 
+Dalam permainan target, regu P telah mencatat lima percobaan: tiga sah dan dua tidak sah. Tiga percobaan tersisa semuanya akan dilakukan, dan sekurangnya enam hasil sah dibutuhkan untuk memenuhi target regu. Apa syarat agar target tercapai?
 
+- **A.** Ketiga percobaan tersisa harus sah.
+- **B.** Dua percobaan tersisa sah sudah cukup.
+- **C.** Satu percobaan tersisa sah sudah cukup.
+- **D.** Target sudah pasti tercapai dari catatan sekarang.
 
-![Ilustrasi soal](gambar/atletik-peta-jalur.png)
+**Kunci: A.** P mempunyai tiga hasil sah dan perlu tiga lagi. Hanya tiga percobaan tersisa, sehingga semuanya harus sah.
 
- Peta latihan rekaan berbentuk persegi panjang. A kiri bawah, B kiri atas, C kanan atas, D kanan bawah. Ruas A–B dan C–D masing-masing2 petak; B–C serta A–D masing-masing3. Perjalanan hanya di tepi, tanpa diagonal. Mulai A, kunjungan wajib pertama B lalu C, dan akhir D. Ruas boleh diulang; D boleh dilewati sebelum akhir tetapi harus menjadi titik terakhir sesudah B/C.
+## 98. Sulit — ID 72054
 
-Rute terpendek yang memenuhi urutan wajib ialah ...
+Tiga peserta masing-masing memiliki tiga hasil lompat model. P: 110, 125, 140 cm, yang terakhir tidak sah. Q: 118, 130, 122 cm, semuanya sah. R: 135, 128, 120 cm, yang pertama tidak sah. Aturan memilih peserta dengan hasil sah terbaik, bukan rata-rata. Siapa menang?
 
-A. A–B–C–D,7 petak
-B. A–B–A–D,7 petak
-C. A–D–C,5 petak
-D. A–D,3 petak
+- **A.** Q dengan 130 cm.
+- **B.** P dengan 140 cm.
+- **C.** R dengan 135 cm.
+- **D.** R dengan 128 cm.
 
-**Kunci: A.** A–B–C–D melalui urutan B/C dan berakhir D, panjang2+3+2=7. Pilihan lain melewatkan pos atau berakhir salah.
+**Kunci: A.** Hasil terbaik sah P=125, Q=130, R=128. Q unggul. Angka lebih tinggi yang tidak sah dikeluarkan dari penilaian.
 
-## 82. Sulit
+## 99. Sulit — ID 72056
 
+Rekap satu pos atletik berisi 12 entri percobaan, delapan berstatus sah. Pemeriksaan menunjukkan satu entri sah merupakan duplikat dari satu percobaan sah lain; satu entri tidak sah juga merupakan duplikat dari percobaan tidak sah lain. Tidak ada entri lain yang perlu diubah. Berapa hasil koreksi?
 
+- **A.** 10 percobaan berbeda, enam sah.
+- **B.** 11 percobaan berbeda, tujuh sah.
+- **C.** 10 percobaan berbeda, tujuh sah.
+- **D.** 12 percobaan berbeda, delapan sah.
 
-![Ilustrasi soal](gambar/atletik-peta-jalur.png)
+**Kunci: C.** Hapus dua entri ganda sehingga 12−2=10 percobaan berbeda. Hanya satu duplikat berstatus sah, sehingga 8−1=7 hasil sah.
 
- Peta latihan rekaan berbentuk persegi panjang. A kiri bawah, B kiri atas, C kanan atas, D kanan bawah. Ruas A–B dan C–D masing-masing2 petak; B–C serta A–D masing-masing3. Perjalanan hanya di tepi, tanpa diagonal. Mulai A, kunjungan wajib pertama B lalu C, dan akhir D. Ruas boleh diulang; D boleh dilewati sebelum akhir tetapi harus menjadi titik terakhir sesudah B/C.
+## 100. Sulit — ID 72058
 
-Mengapa A–D bukan jawaban meski lebih pendek?
+Target model atletik adalah tiap regu memperoleh tepat dua kesempatan pada masing-masing dari tiga pos, sehingga total enam kesempatan per regu. Regu A sudah tercatat dua di lari, dua di lompat, satu di lempar; B dua lari, satu lompat, dua lempar; C satu lari, dua lompat, dua lempar. Ketiga pos tersedia untuk satu putaran lagi. Maksimal satu regu tiap pos pada putaran itu. Bagaimana membagi putaran terakhir agar semua target terpenuhi?
 
-A. A–D panjangnya selalu lebih besar
-B. semua sisi bawah tertutup
-C. D bukan tempat akhir pada soal
-D. tidak mengunjungi B dan C yang diwajibkan
+- **A.** A ke lari, B ke lempar, C ke lompat.
+- **B.** A ke lempar, B ke lompat, C ke lari.
+- **C.** A ke lompat, B ke lari, C ke lempar.
+- **D.** A dan B ke lempar, C ke lari.
 
-**Kunci: D.** Jarak terpendek harus memenuhi seluruh tugas. Mengabaikan kunjungan tidak menjadi solusi hanya karena jaraknya pendek.
-
-## 83. Sulit
-
-
-
-![Ilustrasi soal](gambar/atletik-peta-jalur.png)
-
- Peta latihan rekaan berbentuk persegi panjang. A kiri bawah, B kiri atas, C kanan atas, D kanan bawah. Ruas A–B dan C–D masing-masing2 petak; B–C serta A–D masing-masing3. Perjalanan hanya di tepi, tanpa diagonal. Mulai A, kunjungan wajib pertama B lalu C, dan akhir D. Ruas boleh diulang; D boleh dilewati sebelum akhir tetapi harus menjadi titik terakhir sesudah B/C.
-
-Jika ruas B–C ditutup, rute sah terpendek dengan urutan kunjungan tetap ialah ...
-
-A. A–B–A,4 petak
-B. A–B–C–D,7 petak
-C. A–D,3 petak
-D. A–B–A–D–C–D,11 petak
-
-**Kunci: D.** Dari B harus kembali ke A lalu D menuju C, kemudian kembali D sebagai penutup. Panjang2+2+3+2+2=11. Kunjungan D sebelum C tidak dilarang, yang diwajibkan akhir D sesudah C.
-
-## 84. Sulit
-
-
-
-![Ilustrasi soal](gambar/atletik-peta-jalur.png)
-
- Peta latihan rekaan berbentuk persegi panjang. A kiri bawah, B kiri atas, C kanan atas, D kanan bawah. Ruas A–B dan C–D masing-masing2 petak; B–C serta A–D masing-masing3. Perjalanan hanya di tepi, tanpa diagonal. Mulai A, kunjungan wajib pertama B lalu C, dan akhir D. Ruas boleh diulang; D boleh dilewati sebelum akhir tetapi harus menjadi titik terakhir sesudah B/C.
-
-Pada rute awal7 petak, perpindahan lurus dari titik awal A ke akhir D berbeda dari total perjalanan karena ...
-
-A. A/D sebenarnya titik sama
-B. A/D hanya terpisah3 petak pada sisi bawah, sedangkan rute juga melewati B/C
-C. total perjalanan selalu sama dengan jarak awal/akhir
-D. tidak ada rute yang dapat kembali arah
-
-**Kunci: B.** Panjang lintasan menjumlah semua sisi yang ditempuh. Hubungan lokasi awal/akhir tidak mencakup kunjungan wajib di sisi lainnya.
-
-## 85. Sulit
-
-
-
-![Ilustrasi soal](gambar/atletik-peta-jalur.png)
-
- Peta latihan rekaan berbentuk persegi panjang. A kiri bawah, B kiri atas, C kanan atas, D kanan bawah. Ruas A–B dan C–D masing-masing2 petak; B–C serta A–D masing-masing3. Perjalanan hanya di tepi, tanpa diagonal. Mulai A, kunjungan wajib pertama B lalu C, dan akhir D. Ruas boleh diulang; D boleh dilewati sebelum akhir tetapi harus menjadi titik terakhir sesudah B/C.
-
-Jika aturan baru hanya meminta B dikunjungi sebelum akhir D dan tidak lagi mewajibkan C, mana semua rute terpendek?
-
-A. A–D saja,3 petak
-B. A–B–A–D saja
-C. A–B–A–D dan A–B–C–D, keduanya7 petak
-D. A–B–C–D saja
-
-**Kunci: C.** Dari A ke B perlu2 petak. Dari B ke D paling sedikit5, melalui A atau C, sehingga total7. Kedua rute yang disebut mencapai batas itu. A–D melewatkan B dan pilihan hanya satu rute tidak lengkap.
-
-## 86. Sulit
-
-Tiga anak masing-masing perlu dua percobaan lempar dengan satu bola di satu jalur. Setiap percobaan40 detik sudah mencakup lempar, berhenti, pencatatan dan pengembalian sesuai arahan. Dua percobaan tiap anak berurutan. Pemeriksaan pergantian anak20 detik hanya di antara anak. Semua angka merupakan data model jadwal latihan.
-
-Berapa percobaan seluruhnya?
-
-A. enam
-B. dua
-C. delapan
-D. tiga
-
-**Kunci: A.** Tiga anak masing-masing dua memberi6 percobaan. Jumlah anak tidak sama dengan banyak percobaan.
-
-## 87. Sulit
-
-Tiga anak masing-masing perlu dua percobaan lempar dengan satu bola di satu jalur. Setiap percobaan40 detik sudah mencakup lempar, berhenti, pencatatan dan pengembalian sesuai arahan. Dua percobaan tiap anak berurutan. Pemeriksaan pergantian anak20 detik hanya di antara anak. Semua angka merupakan data model jadwal latihan.
-
-Lama enam percobaan tanpa pergantian anak ialah ...
-
-A. 280 detik
-B. 200 detik
-C. 240 detik
-D. 120 detik
-
-**Kunci: C.** Enam kali40 detik=240. Pemeriksaan pergantian belum dimasukkan pada pertanyaan ini.
-
-## 88. Sulit
-
-Tiga anak masing-masing perlu dua percobaan lempar dengan satu bola di satu jalur. Setiap percobaan40 detik sudah mencakup lempar, berhenti, pencatatan dan pengembalian sesuai arahan. Dua percobaan tiap anak berurutan. Pemeriksaan pergantian anak20 detik hanya di antara anak. Semua angka merupakan data model jadwal latihan.
-
-Berapa kali pemeriksaan pergantian anak diperlukan?
-
-A. dua
-B. tiga
-C. satu
-D. enam
-
-**Kunci: A.** Tiga pemakai memberi dua pergantian di antaranya. Tidak ada pemeriksaan tambahan sesudah anak terakhir menurut ketentuan.
-
-## 89. Sulit
-
-Tiga anak masing-masing perlu dua percobaan lempar dengan satu bola di satu jalur. Setiap percobaan40 detik sudah mencakup lempar, berhenti, pencatatan dan pengembalian sesuai arahan. Dua percobaan tiap anak berurutan. Pemeriksaan pergantian anak20 detik hanya di antara anak. Semua angka merupakan data model jadwal latihan.
-
-Waktu minimum seluruh rencana ialah ...
-
-A. 280 detik atau4 menit40 detik
-B. 300 detik atau5 menit
-C. 260 detik atau4 menit20 detik
-D. 240 detik atau4 menit
-
-**Kunci: A.** 240 detik percobaan ditambah2×20=40 detik pergantian menghasilkan280 detik, yaitu4 menit40.
-
-## 90. Sulit
-
-Tiga anak masing-masing perlu dua percobaan lempar dengan satu bola di satu jalur. Setiap percobaan40 detik sudah mencakup lempar, berhenti, pencatatan dan pengembalian sesuai arahan. Dua percobaan tiap anak berurutan. Pemeriksaan pergantian anak20 detik hanya di antara anak. Semua angka merupakan data model jadwal latihan.
-
-Mengapa tidak boleh menambah waktu pengembalian sekali lagi pada tiap percobaan?
-
-A. semua bagian selain lempar selalu nol
-B. bola tidak pernah dikembalikan
-C. 40 detik sudah mencakup pengembalian yang disebut
-D. pemeriksaan antar anak dilarang
-
-**Kunci: C.** Definisi satu percobaan sudah memuat empat tahap. Menambahkan pengembalian lagi menggandakan bagian waktu yang telah dihitung.
-
-## 91. Sulit
-
-Dua petugas mencatat lari yang sama. P mulai menghitung saat tanda guru, Q mulai saat kaki pelari melewati garis beberapa saat kemudian. Keduanya berhenti pada akhir yang sama. Guru ingin catatan yang mencakup waktu sejak tanda. Tidak ada angka reaksi yang diberikan.
-
-Catatan yang mengikuti awal ukur yang diminta ialah ...
-
-A. tidak ada karena keduanya berhenti di akhir
-B. P
-C. Q
-D. keduanya dengan definisi awal identik
-
-**Kunci: B.** Awal yang diminta sejak tanda dipakai P. Q menunda awal sampai kejadian lain, meskipun akhir sama.
-
-## 92. Sulit
-
-Dua petugas mencatat lari yang sama. P mulai menghitung saat tanda guru, Q mulai saat kaki pelari melewati garis beberapa saat kemudian. Keduanya berhenti pada akhir yang sama. Guru ingin catatan yang mencakup waktu sejak tanda. Tidak ada angka reaksi yang diberikan.
-
-Mengapa waktu Q dapat lebih kecil tanpa membuktikan pelari melakukan lari kedua yang lebih cepat?
-
-A. P tidak pernah menghitung
-B. Q melewatkan bagian awal dari tanda sampai melewati garis
-C. ada dua pelari berbeda yang disebut
-D. Q selalu mengukur jarak lebih pendek secara fisik
-
-**Kunci: B.** Perbedaan batas ukur mengubah durasi tercatat pada peristiwa sama. Itu berbeda dari perbandingan dua kemampuan lari yang terpisah.
-
-## 93. Sulit
-
-Dua petugas mencatat lari yang sama. P mulai menghitung saat tanda guru, Q mulai saat kaki pelari melewati garis beberapa saat kemudian. Keduanya berhenti pada akhir yang sama. Guru ingin catatan yang mencakup waktu sejak tanda. Tidak ada angka reaksi yang diberikan.
-
-Dapatkah selisih tepat P/Q dihitung dari teks?
-
-A. ya, selalu2 detik
-B. belum, lama bagian awal yang dilewati tidak diberikan
-C. ya, sama dengan jumlah peserta
-D. ya, selalu1 detik
-
-**Kunci: B.** Teks menjelaskan hubungan tetapi tidak angka selang awal. Hubungan lebih kecil tidak otomatis memberi nilai selisih tertentu.
-
-## 94. Sulit
-
-Dua petugas mencatat lari yang sama. P mulai menghitung saat tanda guru, Q mulai saat kaki pelari melewati garis beberapa saat kemudian. Keduanya berhenti pada akhir yang sama. Guru ingin catatan yang mencakup waktu sejak tanda. Tidak ada angka reaksi yang diberikan.
-
-Untuk membandingkan percobaan berikut dengan P, petugas perlu ...
-
-A. memilih awal paling terlambat agar angka kecil
-B. memakai tanda mulai dan akhir yang sama sesuai definisi
-C. menghapus semua catatan yang lebih lama
-D. mengubah nama satuan saja
-
-**Kunci: B.** Kesamaan prosedur ukur membantu perbandingan. Mengejar angka kecil melalui perubahan awal tidak menilai hal yang sama.
-
-## 95. Sulit
-
-Dua petugas mencatat lari yang sama. P mulai menghitung saat tanda guru, Q mulai saat kaki pelari melewati garis beberapa saat kemudian. Keduanya berhenti pada akhir yang sama. Guru ingin catatan yang mencakup waktu sejak tanda. Tidak ada angka reaksi yang diberikan.
-
-Laporan yang tepat tentang dua sumber ialah ...
-
-A. dua catatan otomatis dua perlombaan berbeda
-B. akhir sama menjamin durasi sama
-C. keduanya mengamati kejadian sama dengan batas awal berbeda
-D. waktu lebih kecil selalu bukti lebih bugar
-
-**Kunci: C.** Identitas kejadian dan definisi pengukuran perlu dibedakan. Batas akhir sama belum cukup menyamakan durasi bila awalnya berbeda.
-
-## 96. Sulit
-
-Tiga tim merencanakan tiga percobaan masing-masing. Pelaksanaan tercatat A3 percobaan dengan2 sah, B2 dengan2 sah, C3 dengan1 sah. Guru memisahkan jumlah rencana, percobaan terlaksana dan hasil sah. Satu percobaan tambahan untuk B masih akan dijadwalkan.
-
-Banyak percobaan yang sudah terlaksana ialah ...
-
-A. lima
-B. enam
-C. sembilan
-D. delapan
-
-**Kunci: D.** Pelaksanaan3+2+3=8, sedangkan rencana tiga per tim berjumlah9 belum seluruhnya terjadi.
-
-## 97. Sulit
-
-Tiga tim merencanakan tiga percobaan masing-masing. Pelaksanaan tercatat A3 percobaan dengan2 sah, B2 dengan2 sah, C3 dengan1 sah. Guru memisahkan jumlah rencana, percobaan terlaksana dan hasil sah. Satu percobaan tambahan untuk B masih akan dijadwalkan.
-
-Banyak hasil sah yang sudah tercatat ialah ...
-
-A. lima
-B. tiga
-C. sembilan
-D. delapan
-
-**Kunci: A.** Hasil sah2+2+1=5 berbeda dari seluruh percobaan8.
-
-## 98. Sulit
-
-Tiga tim merencanakan tiga percobaan masing-masing. Pelaksanaan tercatat A3 percobaan dengan2 sah, B2 dengan2 sah, C3 dengan1 sah. Guru memisahkan jumlah rencana, percobaan terlaksana dan hasil sah. Satu percobaan tambahan untuk B masih akan dijadwalkan.
-
-Tim dengan semua percobaan terlaksananya sah saat ini ialah ...
-
-A. B
-B. C
-C. A
-D. ketiganya
-
-**Kunci: A.** B mempunyai2 sah dari2 yang terlaksana. A2 dari3 dan C1 dari3, tanpa menyimpulkan seluruh kemampuan tim selamanya.
-
-## 99. Sulit
-
-Tiga tim merencanakan tiga percobaan masing-masing. Pelaksanaan tercatat A3 percobaan dengan2 sah, B2 dengan2 sah, C3 dengan1 sah. Guru memisahkan jumlah rencana, percobaan terlaksana dan hasil sah. Satu percobaan tambahan untuk B masih akan dijadwalkan.
-
-Menjadwalkan tambahan B belum membuat jumlah hasil sah menjadi6 karena ...
-
-A. semua percobaan B pasti tidak sah
-B. data A dan C harus dihapus
-C. rencana belum menjadi pelaksanaan atau hasil sah
-D. satu tambahan selalu memberi dua hasil
-
-**Kunci: C.** Tiga status perlu dibedakan. Jadwal saja belum membuktikan percobaan terjadi atau memenuhi kriteria.
-
-## 100. Sulit
-
-Tiga tim merencanakan tiga percobaan masing-masing. Pelaksanaan tercatat A3 percobaan dengan2 sah, B2 dengan2 sah, C3 dengan1 sah. Guru memisahkan jumlah rencana, percobaan terlaksana dan hasil sah. Satu percobaan tambahan untuk B masih akan dijadwalkan.
-
-Ringkasan yang sesuai ialah ...
-
-A. seluruh9 sudah sah karena tercantum rencana
-B. direncanakan9, terlaksana8, sah5; satu kesempatan B masih ditindaklanjuti
-C. hanya5 percobaan pernah dilakukan
-D. delapan rencana dan sembilan hasil sah
-
-**Kunci: B.** Laporan mempertahankan tiga ukuran dan status sisa kesempatan, tanpa menyamakan jumlah yang direncanakan dengan hasil nyata.
+**Kunci: B.** Setiap regu kurang satu kesempatan pada pos berbeda: A kurang lempar, B kurang lompat, C kurang lari. Menempatkan mereka pada pos yang kurang memenuhi setiap target tanpa tabrakan kapasitas.

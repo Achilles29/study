@@ -17,7 +17,23 @@
     "C": 25,
     "A": 25
   },
-  "gambar": {
+  "gambar": [
+    "revisi-sains3-gaya-013-v1.png",
+    "07-data-percobaan.png",
+    "revisi-sains3-gaya-072-v1.png",
+    "07-grafik-posisi.png",
+    "revisi-sains3-gaya-093-v1.png"
+  ],
+  "review_status": "Menunggu audit silang pengelola utama sebelum impor.",
+  "sha256_csv": "c253422a061fed901ef828e04ca171b2b62ea27e95a3463310c43315237a0d1e",
+  "sha256_images": {
+    "07-data-percobaan.png": "63f9bb9796792cd0b654c6f4d43fdd8b18080ea73430150abe708f440032afd3",
+    "07-grafik-posisi.png": "e1b6a9650fde624113af71ae97e5ca48b47ad5306ccbdeb7200bf3aeab30c2a4"
+  },
+  "review_rounds": 3,
+  "model_checks": 33,
+  "semantic_review": "Tiga putaran penulis dan tindak lanjut peer dirinci pada review.json; audit struktur bukan bukti semantik.",
+  "original_image_references": {
     "jumlah_aset_png": 2,
     "butir": [
       61,
@@ -25,13 +41,5 @@
     ],
     "sumber": "Dua diagram SVG baru dirender menjadi PNG; pemeriksaan visual dicatat setelah benar-benar dilakukan."
   },
-  "review_status": "Menunggu audit silang pengelola utama sebelum impor.",
-  "sha256_csv": "061cd4f47bbd3f14ec364a0f8528f545460d65b6bf10d48d3140b0dcbacd3347",
-  "sha256_images": {
-    "07-data-percobaan.png": "63f9bb9796792cd0b654c6f4d43fdd8b18080ea73430150abe708f440032afd3",
-    "07-grafik-posisi.png": "e1b6a9650fde624113af71ae97e5ca48b47ad5306ccbdeb7200bf3aeab30c2a4"
-  },
-  "review_rounds": 3,
-  "model_checks": 33,
-  "semantic_review": "Tiga putaran penulis dan tindak lanjut peer dirinci pada review.json; audit struktur bukan bukti semantik."
+  "latest_revision": "REVISION-LANGUAGE-20261204-303.json"
 }

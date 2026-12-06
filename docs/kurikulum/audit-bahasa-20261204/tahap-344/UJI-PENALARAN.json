@@ -1,0 +1,232 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 12,
+  "plan_sha256": "daed50d3b1adddd59e0c20c8d4450be8988da79243ab3bb344cf90eca88967b9",
+  "scope": "30 individually reasoned keys, bounded sequence, safe-use availability, timing, evidence and coverage models. No risky gymnastics instruction. Prior70 unchanged.",
+  "records": [
+    {
+      "number": 22,
+      "id": 72060,
+      "answer": "Menyediakan permukaan latihan yang sesuai untuk gerak lantai dengan pendampingan.",
+      "key": "A",
+      "reason": "Mat provides suitable supported surface, not unlimited safety or teacher substitute."
+    },
+    {
+      "number": 23,
+      "id": 72062,
+      "answer": "Di tempat tunggu yang berada di luar jalur gerak.",
+      "key": "B",
+      "reason": "Image labels one mat user, teacher accompanies, others wait outside motion path."
+    },
+    {
+      "number": 24,
+      "id": 72064,
+      "answer": "Berguling.",
+      "key": "C",
+      "reason": "Rolling of whole body in demonstrated floor exercise is named berguling."
+    },
+    {
+      "number": 25,
+      "id": 72066,
+      "answer": "Hentikan gerak dengan aman dan beri tahu guru mengenai keluhannya.",
+      "key": "D",
+      "reason": "Safely stop discomfort and inform adult, do not force or have peer manipulate body."
+    },
+    {
+      "number": 26,
+      "id": 72068,
+      "answer": "Gerak kedua karena peralihannya dilakukan dengan kendali.",
+      "key": "D",
+      "reason": "Controlled transition matches stated learning objective."
+    },
+    {
+      "number": 27,
+      "id": 72070,
+      "answer": "Agar jalur bola tidak mengganggu ruang gerak senam lantai.",
+      "key": "B",
+      "reason": "Separate areas prevent ball path interfering with floor movements."
+    },
+    {
+      "number": 28,
+      "id": 72072,
+      "answer": "Sesudah guru menyatakan matras siap untuk giliran berikut.",
+      "key": "D",
+      "reason": "Wait until teacher confirms readiness, not just empty surface."
+    },
+    {
+      "number": 29,
+      "id": 72074,
+      "answer": "Menjelaskan bagian matras yang berubah agar guru dapat memeriksanya.",
+      "key": "D",
+      "reason": "Report observed changed surface, don't infer cause or other mats."
+    },
+    {
+      "number": 30,
+      "id": 72076,
+      "answer": "Mencatat tahap sesuai petunjuk guru dan menyampaikan pengamatan setelah giliran selesai.",
+      "key": "B",
+      "reason": "Observation role involves recording and reporting, not physical manipulation."
+    },
+    {
+      "number": 52,
+      "id": 72078,
+      "answer": "Kesamaan dua bentuk tidak memastikan tahap peralihan yang dijalani sama.",
+      "key": "C",
+      "reason": "Q omits required transition; matching endpoints insufficient."
+    },
+    {
+      "number": 53,
+      "id": 72080,
+      "answer": "Q, karena sarana dan ruang geraknya sudah diperiksa serta dinyatakan siap.",
+      "key": "A",
+      "reason": "Only Q has both checked mat and unobstructed space declared ready."
+    },
+    {
+      "number": 54,
+      "id": 72082,
+      "answer": "Arah hadap.",
+      "key": "A",
+      "reason": "Same grid cell but opposite facing direction."
+    },
+    {
+      "number": 55,
+      "id": 72084,
+      "answer": "Posisi akhir hanyalah satu kriteria; urutan juga harus terpenuhi.",
+      "key": "B",
+      "reason": "Final position alone cannot certify complete sequences; order must also pass."
+    },
+    {
+      "number": 56,
+      "id": 72086,
+      "answer": "Memeriksa pencapaian kendali sesuai versi dan tujuan yang disepakati.",
+      "key": "C",
+      "reason": "Approved adaptation can satisfy stated control criteria."
+    },
+    {
+      "number": 57,
+      "id": 72088,
+      "answer": "Pengamatan tambahan yang memperlihatkan kaki dan tanda lantai.",
+      "key": "B",
+      "reason": "Feet and floor markers are outside camera view; need relevant observation."
+    },
+    {
+      "number": 58,
+      "id": 72090,
+      "answer": "Belum, hanya tiga hitungan penuh yang tercatat mantap.",
+      "key": "A",
+      "reason": "Full counts2,3,4 are three, fewer than required4.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 59,
+      "id": 72092,
+      "answer": "Tidak. Urutan dan kebutuhan bantuan pada posisi akhir adalah dua hal yang dapat dinilai terpisah.",
+      "key": "D",
+      "reason": "Sequence correctness and support at end independent; no contradiction."
+    },
+    {
+      "number": 60,
+      "id": 72094,
+      "answer": "Memastikan arti penanda kepada guru dan mengamati contoh yang sesuai.",
+      "key": "B",
+      "reason": "Clarify left/right reference with teacher before practice."
+    },
+    {
+      "number": 89,
+      "id": 72096,
+      "answer": "Dua.",
+      "key": "C",
+      "reason": "A first D last, either B/C or C/B in middle, both valid.",
+      "bounded_model": "[('A', 'B', 'C', 'D'), ('A', 'C', 'B', 'D')]"
+    },
+    {
+      "number": 90,
+      "id": 72098,
+      "answer": "Lima putaran.",
+      "key": "D",
+      "reason": "Four groups across two mats requires at least two on one:2+1+2=5; two each feasible.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 91,
+      "id": 72100,
+      "answer": "Belum memenuhi; hitungan mantap terpanjang berturut-turut hanya tiga.",
+      "key": "D",
+      "reason": "Runs of stable K length2 and3 separated, longest3<4.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 92,
+      "id": 72102,
+      "answer": "Tiga.",
+      "key": "D",
+      "reason": "A<C, B<D, C<D implies D last and first-three possibilities ABC,ACB,BAC.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 93,
+      "id": 72104,
+      "answer": "Tiga rekaman.",
+      "key": "C",
+      "reason": "Minimum intersection max(0,6+5−8)=3, feasible.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 94,
+      "id": 72106,
+      "answer": "Empat.",
+      "key": "D",
+      "reason": "Union=6−2=4; intersection=4+4−4=4.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 95,
+      "id": 72108,
+      "answer": "A, karena 4/6 lebih besar daripada 5/8.",
+      "key": "D",
+      "reason": "4/6=16/24 exceeds5/8=15/24.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 96,
+      "id": 72110,
+      "answer": "S dapat dipakai, dan salah satu P/Q/R dapat dipakai setelah kekurangannya dilengkapi serta dinyatakan siap.",
+      "key": "C",
+      "reason": "S ready, each of P/Q/R has exactly one missing condition; one can be made ready after review.",
+      "bounded_model": "['P', 'Q', 'R']"
+    },
+    {
+      "number": 97,
+      "id": 72112,
+      "answer": "P lebih lama dua hitungan.",
+      "key": "C",
+      "reason": "Both length6 but stable P4 vs Q2, difference2.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 98,
+      "id": 72114,
+      "answer": "Lima perlu ditinjau, satu tanpa kesalahan tercatat.",
+      "key": "A",
+      "reason": "Union of error types3+4−2=5; one of six has no recorded error.",
+      "bounded_model": "(5, 1)"
+    },
+    {
+      "number": 99,
+      "id": 72116,
+      "answer": "Menukar posisi D dan C.",
+      "key": "D",
+      "reason": "Only swap D and C to make AECD.",
+      "bounded_model": "[(2, 3)]"
+    },
+    {
+      "number": 100,
+      "id": 72118,
+      "answer": "Tiga hitungan tercatat sesuai; dua hitungan lain perlu bukti sebelum menyatakan seluruh tugas terpenuhi.",
+      "key": "A",
+      "reason": "Evidence only at counts1,3,5; missing2/4 neither prove nor disprove full condition."
+    }
+  ]
+}

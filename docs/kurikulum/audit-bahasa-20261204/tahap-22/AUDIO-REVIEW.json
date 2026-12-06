@@ -1,0 +1,214 @@
+{
+  "status": "semantic_review_passed",
+  "audio_manifest_sha256": "97ac6ecd347e57b55705455684ef8751c6f8a370276ee1d08e0b0d285783aef1",
+  "transcript_sha256": "19941fa72639526aa4884caaafb470fd3b6639e4fd47d6a038aecf3cf67a7aaa",
+  "clips": 24,
+  "reviewed_all_transcripts": true,
+  "human_listening_claim": false,
+  "refined_numbers": [
+    32,
+    61
+  ],
+  "refined_again": [],
+  "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+  "voice_license": {
+    "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+    "trainer_url": "https://brycebeattie.com/files/tts/",
+    "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+    "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Same LJSpeech medium model as stage17; no Lessac clips used."
+  },
+  "checks": [
+    {
+      "number": 1,
+      "sha256": "aa56e1892a2c311346138fb2485dd6ed98379490df49068c3e124f8922b88c89",
+      "transcript": "Find the butterfly.",
+      "answer": "Picture B",
+      "note": "Find butterfly: visual card B.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 4,
+      "sha256": "23563d37a519e2e0f7ba247d03a781e4559a80294455bfa5c50a429f92f87698",
+      "transcript": "Look for the rabbit.",
+      "answer": "A",
+      "note": "Look for rabbit: visual card A.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 7,
+      "sha256": "ee0c223d21060b4d1bdd00fd9979295c55a7613f6852ff42143bc45f43dc4265",
+      "transcript": "a fish and a butterfly.",
+      "answer": "B, C",
+      "note": "Fish then butterfly: visible B then C.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 10,
+      "sha256": "7dd83fa1cc0779f726bb94def7250d44afa4ed1a4c4fe008df84b32fdcee2552",
+      "transcript": "point to the fish.",
+      "answer": "Picture A",
+      "note": "Point to fish: visible A.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 13,
+      "sha256": "8db3c386cd3f127b5c800629297d1a7706e745554062e9639e2d262f88d18776",
+      "transcript": "I can see a cat.",
+      "answer": "kucing",
+      "note": "Can see a cat: cat.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 16,
+      "sha256": "d3b2f2e05be08b02891b6dd1a7dfe41bf03a148295be61b1f87d4cef473f7198",
+      "transcript": "There is a ball in the basket.",
+      "answer": "bola",
+      "note": "Ball in basket: ball.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 20,
+      "sha256": "95a0d9feac178a73292a13c17eb77b9ebc3073a99555cca0c18c60a6d625d046",
+      "transcript": "The rabbit is white.",
+      "answer": "putih",
+      "note": "Rabbit white.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 24,
+      "sha256": "9a97a478d155bf88ed0309dc54ff96f4323e3c23254d1e1c9260434e3ef3af75",
+      "transcript": "I can see two ducks.",
+      "answer": "2",
+      "note": "Two ducks.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 28,
+      "sha256": "7cecb93565f81267308124d27c0a43d1413435cd667068e93ba239f1ade3a8ef",
+      "transcript": "the bird is in the tree.",
+      "answer": "di pohon",
+      "note": "Bird in tree.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 32,
+      "sha256": "2b9a6455aaeeb350b36fd7745ca086285adda07bdbaf024184ec3d7d38da3cb0",
+      "transcript": "I see a dog and a ball. The ball is red.",
+      "answer": "ball",
+      "note": "Dog and ball; ball red, final transcription corrected from bull.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 38,
+      "sha256": "3414c95284aac1186f79a7c91d7f05bae660be9de14bb49a322e929f123f3451",
+      "transcript": "It is not a cow. It is a goat.",
+      "answer": "goat",
+      "note": "Not cow, is goat: correction.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 44,
+      "sha256": "6f5fe143611feafbf88902df257d0373db0f09c39777504859c395a49e345f58",
+      "transcript": "Look at the butterfly, not the bird.",
+      "answer": "kupu-kupu",
+      "note": "Look at butterfly, not bird.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 50,
+      "sha256": "1bf696c7a992d6afbd9dcb89b64fa8f09263a7f5f0f37e9a3aa0ceb43dd35886",
+      "transcript": "put the ball next to the tree.",
+      "answer": "di samping pohon",
+      "note": "Ball next to tree.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 56,
+      "sha256": "17ee4822d7bace8129e140544fb565607b4946e349717f116aba36c6c5593570",
+      "transcript": "I have a toy cat and a real dog.",
+      "answer": "cat",
+      "note": "Toy cat and real dog.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 61,
+      "sha256": "e325fe3dfdaa8fcd8d52409fc2ce60ac368d4ce06029df0fe4eb96e66c239f1f",
+      "transcript": "The cat is under the bench. The red ball is on the bench.",
+      "answer": "kucing di bawah, bola merah di atas",
+      "note": "Cat under bench, red ball on bench; final cat recognized after cap error.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 65,
+      "sha256": "86d7f7b449d2c88a6ff43135fabb5e3a0a0bf51706ec23175f4f1bfb6e37aa45",
+      "transcript": "I see a white cat. Sorry. It is a black cat. The dog is white.",
+      "answer": "cat: black; dog: white",
+      "note": "White cat corrected to black; dog white.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 69,
+      "sha256": "7b36abc9bda3f60c0bc56c1902d088158d77d43f2b0c60fa1f157d6563422d92",
+      "transcript": "Take the red kite. Leave the blue ball under the tree.",
+      "answer": "layang-layang merah dibawa, bola biru tetap di bawah pohon",
+      "note": "Red kite taken; blue ball under tree left.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 73,
+      "sha256": "161405a77271cc4351f2ff3ac177abf1dadbd80154fcffa6a63f7c1f184d69b9",
+      "transcript": "The duck is near the pond. The dog is near the bench. Please look at the animal near the bench.",
+      "answer": "dog",
+      "note": "Duck near pond, dog near bench, animal near bench requested.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 77,
+      "sha256": "c4b7b152491184ed74da834d7a0483c9a382bc41cd63922ac17ce0de33bfff21",
+      "transcript": "My rabbit is brown, your rabbit is white, my name is Anna.",
+      "answer": "Anna: brown; Ben: white",
+      "note": "Speaker Anna brown rabbit, addressed person white rabbit.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 81,
+      "sha256": "4dca2f2909a51af0cf4b3e4aac3ca436409c740c73b6bbda15f9b5996ce135d8",
+      "transcript": "Draw a cat. Next, draw a dog. Wait. Do not draw the dog. Draw a rabbit instead. Draw a flower next to the cat.",
+      "answer": "kucing, kelinci, dan bunga di samping kucing",
+      "note": "Draw cat; dog cancelled; rabbit instead; flower next to cat. Prompt says listen all before drawing.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 85,
+      "sha256": "48ff1af657a4addb7db18ce13a561498ef921ad7e9aec0f9f60907ca5e5af652",
+      "transcript": "I have three toy dogs and one real cat. I also have two toy cats.",
+      "answer": "5 mainan; seekor kucing",
+      "note": "Three toy dogs, two toy cats, one real cat; five toys.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 89,
+      "sha256": "6a3d51d2d45ec954b35ab7ad38c2ae564fd3410a962acb0efa02582bf0b1b17a",
+      "transcript": "I want the picture of a cow. Sorry, I want the picture of a goat and the green leaf card.",
+      "answer": "gambar kambing dan kartu daun hijau",
+      "note": "Cow picture corrected to goat; green leaf card.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 93,
+      "sha256": "cd79f741a71ce666c5236bdb70ad96a6f2baa713fed2db7aabb294abc3945815",
+      "transcript": "The flower is yellow, the butterfly is yellow and pink. Please choose the animal.",
+      "answer": "butterfly — yellow and pink",
+      "note": "Flower yellow; butterfly yellow and pink; animal requested.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 97,
+      "sha256": "84093331da19bc1f41da6dc57c7448c56c682361dbd4cfdc2fd446667935dd75",
+      "transcript": "Draw a tree, draw a bird in the tree, draw a ball under the tree.",
+      "answer": "burung di pohon, bola di bawah pohon",
+      "note": "Tree with bird in tree and ball beneath tree.",
+      "semantic_key_supported": true
+    }
+  ]
+}

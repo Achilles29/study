@@ -1,0 +1,98 @@
+{
+  "take": "B",
+  "source": "explicit user preference",
+  "userQuote": "saya prefer B yang lebih natural",
+  "nativeRates": {
+    "bima": "+3%",
+    "nara": "+2%",
+    "pijar": "+2%"
+  },
+  "previousProvisionalRecommendationOverridden": true,
+  "provider": "Microsoft Edge consumer TTS",
+  "spokenPunctuationChanges": [
+    "shot-2 joins the address and question with commas",
+    "shot-4 joins the follow-up question with a comma"
+  ],
+  "subtitleChanges": false,
+  "wordTokensChanged": false,
+  "pitchChanged": false,
+  "interiorSilenceCuts": 0,
+  "readingHoldNote": "Raw staging preserves its original holds. The parent enrichment step owns the additional 0.6 second hold after shot-6.",
+  "sourceStagingSha256": "b35795784c969ed4f15a5de0ba33ff8d519b285d1367ee6ef9791710a6d142df",
+  "generatedAtUTC": "2026-12-04T16:57:22.320525+00:00",
+  "originalStagedFile": "/www/backup/project-pintar-studio-20261204/work/docs/studio-animasi/revision-4/diskon-staged-before-b-selection.json",
+  "assets": [
+    {
+      "shot": "shot-1",
+      "audio": "assets/audio/conversation-v4-bima-8ab1d9cd037c.wav",
+      "rate": "+3%",
+      "voiceDuration": 5.24,
+      "duration": 5.87,
+      "reusedCachedAudio": false
+    },
+    {
+      "shot": "shot-2",
+      "audio": "assets/audio/conversation-v4-nara-132ae0e4ca2e.wav",
+      "rate": "+2%",
+      "voiceDuration": 4.36,
+      "duration": 5.03,
+      "reusedCachedAudio": false
+    },
+    {
+      "shot": "shot-3",
+      "audio": "assets/audio/conversation-v4-pijar-cf04735922d5.wav",
+      "rate": "+2%",
+      "voiceDuration": 3.66,
+      "duration": 4.54,
+      "reusedCachedAudio": false
+    },
+    {
+      "shot": "shot-4",
+      "audio": "assets/audio/conversation-v4-bima-71ecd44afe6b.wav",
+      "rate": "+3%",
+      "voiceDuration": 3.06,
+      "duration": 3.63,
+      "reusedCachedAudio": false
+    },
+    {
+      "shot": "shot-5",
+      "audio": "assets/audio/conversation-v4-nara-d8eaade7ff97.wav",
+      "rate": "+2%",
+      "voiceDuration": 4.39,
+      "duration": 5.24,
+      "reusedCachedAudio": false
+    },
+    {
+      "shot": "shot-6",
+      "audio": "assets/audio/conversation-v4-bima-001137a78b15.wav",
+      "rate": "+3%",
+      "voiceDuration": 2.2,
+      "duration": 3.0,
+      "reusedCachedAudio": false
+    },
+    {
+      "shot": "shot-7",
+      "audio": "assets/audio/conversation-v4-pijar-d2a9a9090654.wav",
+      "rate": "+2%",
+      "voiceDuration": 5.83,
+      "duration": 6.58,
+      "reusedCachedAudio": false
+    },
+    {
+      "shot": "shot-8",
+      "audio": "assets/audio/conversation-v4-bima-15edaa9756ab.wav",
+      "rate": "+3%",
+      "voiceDuration": 2.34,
+      "duration": 2.86,
+      "reusedCachedAudio": false
+    },
+    {
+      "shot": "shot-9",
+      "audio": "assets/audio/conversation-v4-nara-0d4e77ae97d5.wav",
+      "rate": "+2%",
+      "voiceDuration": 5.86,
+      "duration": 6.71,
+      "reusedCachedAudio": false
+    }
+  ]
+}

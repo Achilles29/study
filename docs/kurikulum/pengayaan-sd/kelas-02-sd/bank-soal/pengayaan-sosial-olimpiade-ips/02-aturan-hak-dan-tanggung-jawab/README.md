@@ -7,3 +7,13 @@
 5. **Status: aktif.** Sebanyak 100 soal sudah diimpor dan diaktifkan; isi, pilihan, kunci serta pembahasan cocok 100/100 saat pemeriksaan baca balik. Lihat [hasil pemeriksaan](review.json) dan [bukti impor](import-receipt.json).
 6. SHA-256 CSV: `430a2e60234d6a174149656ec17e379fe52440a97a6bd94a0de0e4845dba4ec1`. Manifest raw PNG pada review/audit. Perubahan CSV atau gambar perlu ditinjau sebelum impor.
 7. Seluruh nama dan kegiatan rekaan. Tulisan/alat/bantuan dapat disesuaikan agar akses terjaga; cara berbeda tidak otomatis berarti kesempatan tidak adil. Aturan dinilai dari tujuan serta dampak, bukan karena jumlah pendukung saja.
+
+
+<!-- language-review-20261204-194 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 30 soal direvisi dan 70 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 3 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-194.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

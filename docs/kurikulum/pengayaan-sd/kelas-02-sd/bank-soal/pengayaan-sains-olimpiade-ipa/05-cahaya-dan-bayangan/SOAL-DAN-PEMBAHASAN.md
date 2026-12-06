@@ -1,1131 +1,1135 @@
-## 1. Mudah
+# Cahaya dan bayangan — revisi bahasa 4 Desember 2026
+
+Materi ini melatih pengenalan sumber cahaya alami dan buatan, pemantulan, sifat bening dan tembus cahaya, siluet, serta pembacaan bukti dari gambar dan keterangan.
+
+## 1. Mudah — ID 60842
 
 Saat listrik padam, alat yang dapat menghasilkan cahaya sendiri ketika dinyalakan ialah ....
 
-A. senter
-B. kertas putih
-C. sendok mengilap
-D. cermin
+- **A.** senter
+- **B.** kertas putih
+- **C.** sendok mengilap
+- **D.** cermin
 
 **Kunci: A.** Senter yang menyala menghasilkan cahaya. Cermin, kertas, dan sendok dapat memantulkan cahaya yang datang, tetapi bukan sumber cahaya sendiri dalam contoh ini.
 
-## 2. Mudah
+## 2. Mudah — ID 60844
 
 Bulan tampak terang pada malam hari. Penjelasan yang sesuai ialah ....
 
-A. Bulan hanya terang jika tidak menerima cahaya
-B. Bulan menyala seperti lampu listrik
-C. Bulan membuat cahaya dari bayangan Bumi
-D. Bulan memantulkan cahaya Matahari
+- **A.** Bulan hanya terang jika tidak menerima cahaya
+- **B.** Bulan menyala seperti lampu listrik
+- **C.** Bulan membuat cahaya dari bayangan Bumi
+- **D.** Bulan memantulkan cahaya Matahari
 
 **Kunci: D.** Bulan terlihat karena cahaya Matahari dipantulkannya. Terang terlihat tidak selalu berarti benda menghasilkan cahaya sendiri.
 
-## 3. Mudah
+## 3. Mudah — ID 60846
 
 Siluet tangan muncul pada dinding ketika senter diarahkan ke tangan. Tangan berperan sebagai ....
 
-A. penghalang sebagian cahaya
-B. layar tempat gambar ditangkap
-C. pengganti baterai senter
-D. sumber cahaya utama
+- **A.** penghalang sebagian cahaya
+- **B.** layar tempat gambar ditangkap
+- **C.** pengganti baterai senter
+- **D.** sumber cahaya utama
 
 **Kunci: A.** Tangan berada di antara senter dan dinding, sehingga sebagian arah cahaya terhalang. Bagian dinding itu menjadi lebih gelap.
 
-## 4. Mudah
+## 4. Mudah — ID 60848
 
 Pada pertunjukan bayangan, kain putih dipasang agar penonton melihat bentuk gelap. Kain itu berfungsi sebagai ....
 
-A. layar tempat bayangan terlihat
-B. benda yang menghasilkan cahaya
-C. baterai untuk lampu
-D. penghalang yang harus selalu di belakang lampu
+- **A.** layar tempat bayangan terlihat
+- **B.** benda yang menghasilkan cahaya
+- **C.** baterai untuk lampu
+- **D.** penghalang yang harus selalu di belakang lampu
 
 **Kunci: A.** Layar menerima cahaya dan memperlihatkan daerah yang kurang terkena cahaya. Bentuk gelap pada layar berbeda dari benda penghalangnya.
 
-## 5. Mudah
+## 5. Mudah — ID 60850
 
-Urutan yang dapat menghasilkan bayangan boneka pada layar ialah ....
+Apa yang diperlukan agar bayangan pohon dapat terlihat di tanah pada siang hari?
 
-A. layar–lampu–boneka dengan layar di sisi berlawanan
-B. boneka–lampu–layar tanpa penghalang lain
-C. lampu–boneka–layar
-D. lampu–layar–boneka di luar layar
+- **A.** Cat hitam di atas tanah.
+- **B.** Pohon yang menghasilkan cahaya sendiri.
+- **C.** Cahaya yang sebagian terhalang oleh pohon.
+- **D.** Tanah yang berubah menjadi cermin.
 
-**Kunci: C.** Agar boneka menghalangi cahaya menuju layar, boneka perlu berada di antara lampu dan layar. Arah susunannya mengikuti lampu menuju layar.
+**Kunci: C.** Bayangan merupakan daerah yang menerima lebih sedikit cahaya karena adanya penghalang.
 
-## 6. Mudah
+## 6. Mudah — ID 60852
 
-Senter berada di kiri sebuah balok dan menyinari balok ke kanan. Bayangan pada layar di belakang balok berada di sisi ....
+Lampu jalan terlihat menyala, sedangkan daun di dekatnya tampak terang. Manakah yang merupakan sumber cahaya pada contoh ini?
 
-A. tepat di bawah sumber, tanpa mempertimbangkan sisi balok
-B. kiri balok, ke arah senter
-C. kanan balok
-D. atas senter saja
+- **A.** Daun.
+- **B.** Bayangan daun.
+- **C.** Lampu jalan.
+- **D.** Warna daun.
 
-**Kunci: C.** Bayangan terbentuk pada sisi yang terhalang dari sumber cahaya. Jika cahaya datang dari kiri, bagian di belakang balok ke kanan dapat menjadi bayangan.
+**Kunci: C.** Lampu memancarkan cahaya. Daun terlihat karena menerima dan memantulkan sebagian cahaya.
 
-## 7. Mudah
+## 7. Mudah — ID 60854
 
 Selembar plastik bening dipakai untuk melihat tulisan di baliknya dengan jelas. Sifat yang paling sesuai ialah ....
 
-A. menahan seluruh cahaya
-B. menghasilkan cahaya sendiri
-C. selalu mengubah cahaya menjadi hitam
-D. meloloskan banyak cahaya
+- **A.** menahan seluruh cahaya
+- **B.** menghasilkan cahaya sendiri
+- **C.** selalu mengubah cahaya menjadi hitam
+- **D.** meloloskan banyak cahaya
 
 **Kunci: D.** Bahan bening meloloskan banyak cahaya sehingga bentuk di belakangnya dapat terlihat jelas. Ini tidak berarti sama sekali tidak memantulkan atau menghalangi cahaya.
 
-## 8. Mudah
+## 8. Mudah — ID 60856
 
 Tulisan di balik kertas tipis tampak samar meskipun kertasnya tampak terang. Kertas itu ....
 
-A. menghasilkan cahaya sendiri
-B. meloloskan sebagian cahaya tanpa memperlihatkan tulisan dengan jelas
-C. pasti meloloskan semua cahaya seperti ruang kosong
-D. tidak menerima cahaya sedikit pun
+- **A.** menghasilkan cahaya sendiri
+- **B.** meloloskan sebagian cahaya tanpa memperlihatkan tulisan dengan jelas
+- **C.** pasti meloloskan semua cahaya seperti ruang kosong
+- **D.** tidak menerima cahaya sedikit pun
 
 **Kunci: B.** Bahan yang tembus sebagian dapat meneruskan cahaya tetapi membuat bentuk di belakangnya tidak jelas. Terang dan bening bukan hal yang selalu sama.
 
-## 9. Mudah
+## 9. Mudah — ID 60858
 
-Pada gambar, penghalang yang lebih dekat lampu terdapat pada uji .... 
+Manakah dari empat gambar berikut yang memperlihatkan sumber cahaya alami? 
 
-![Ilustrasi soal](gambar/jarak-bayangan.png)
-
-
-
-A. tidak ada penghalang pada kedua uji
-B. P
-C. Q
-D. keduanya sama dekat
-
-**Kunci: B.** Lampu berada di kiri dan layar di kanan. Penghalang P berada lebih dekat ke lampu dibanding penghalang Q; kedua uji dilakukan terpisah.
-
-## 10. Mudah
-
-Penghalang pada kedua uji berukuran sama. Bayangan yang lebih panjang pada layar tampak pada .... 
-
-![Ilustrasi soal](gambar/jarak-bayangan.png)
+![Ilustrasi cahaya dan siluet](gambar/revisi-sains2-cahaya-009.png)
 
 
 
-A. uji Q
-B. keduanya sama panjang
-C. lampunya, bukan layarnya
-D. uji P
+- **A.** Bulan.
+- **B.** Matahari.
+- **C.** Cermin.
+- **D.** Buku.
 
-**Kunci: D.** Garis gelap pada layar uji P lebih panjang. Pada susunan ini penghalang yang lebih dekat lampu menghalangi rentang arah cahaya lebih lebar.
+**Kunci: B.** Matahari memancarkan cahaya sendiri. Bulan terlihat terang karena memantulkan cahaya Matahari; benda lain bukan sumber cahaya.
 
-## 11. Mudah
+## 10. Mudah — ID 60860
+
+Pada gambar cerita, Rara melihat bayangan bunga di tanah. Apakah bayangan itu merupakan bagian bunga yang terlepas? 
+
+![Ilustrasi cahaya dan siluet](gambar/revisi-sains2-cahaya-010.png)
+
+
+
+- **A.** Ya, bentuk gelap itu kelopak yang jatuh.
+- **B.** Ya, bayangan merupakan bunga baru.
+- **C.** Tidak, karena bunga tidak pernah menghalangi cahaya.
+- **D.** Tidak, bayangan adalah daerah yang kurang mendapat cahaya.
+
+**Kunci: D.** Bayangan bukan bagian fisik benda. Cahaya yang terhalang menyebabkan daerah tampak lebih gelap.
+
+## 11. Mudah — ID 60862
 
 Lampu kelas yang menyala merupakan sumber cahaya, sedangkan meja yang terlihat terang ....
 
-A. tidak berhubungan dengan cahaya
-B. selalu menjadi transparan
-C. pasti menghasilkan cahaya seperti lampu
-D. menerima dan memantulkan cahaya
+- **A.** tidak berhubungan dengan cahaya
+- **B.** selalu menjadi transparan
+- **C.** pasti menghasilkan cahaya seperti lampu
+- **D.** menerima dan memantulkan cahaya
 
 **Kunci: D.** Cahaya dari lampu dapat mengenai meja dan dipantulkan ke mata. Meja tidak perlu menghasilkan cahaya sendiri agar dapat terlihat.
 
-## 12. Mudah
+## 12. Mudah — ID 60864
 
-Sebuah kartu menutup seluruh lubang kecil tempat cahaya senter melewati kotak. Bagian dalam menjadi lebih gelap karena ....
+Apa arti “tidak tembus cahaya” pada keterangan sebuah papan kayu?
 
-A. bayangan berubah menjadi lampu baru
-B. kartu menambah cahaya di dalam
-C. cahaya yang melalui lubang terhalang kartu
-D. kartu membuat baterai habis seketika
+- **A.** Papan menghasilkan cahaya sendiri.
+- **B.** Papan selalu terlihat bening.
+- **C.** Cahaya tidak dapat melewati papan dalam contoh itu.
+- **D.** Papan hanya terdiri dari cahaya.
 
-**Kunci: C.** Menutup jalur masuk cahaya mengurangi cahaya yang sampai ke dalam kotak. Penyebabnya penghalangan, bukan otomatis baterai habis.
+**Kunci: C.** Bahan tidak tembus cahaya tidak meneruskan cahaya yang mengenai bagian bahannya.
 
-## 13. Mudah
+## 13. Mudah — ID 60866
 
-Untuk kegiatan bayangan di kelas, pilihan yang sesuai ialah ....
+Dika sedang mempelajari cahaya di kelas. Buku menyediakan ilustrasi sumber cahaya serta penjelasan guru. Manakah sikap belajar yang tepat?
 
-A. memakai laser ke arah wajah
-B. menatap Matahari untuk mencari bayangan
-C. menyorot mata teman agar melihat sumbernya
-D. mengarahkan senter biasa ke layar, jauh dari mata
+- **A.** Menebak jawaban tanpa membaca.
+- **B.** Mengabaikan penjelasan tentang keselamatan.
+- **C.** Menganggap semua alat di kelas sama.
+- **D.** Memperhatikan ilustrasi dan mengikuti petunjuk guru.
 
-**Kunci: D.** Cahaya diarahkan ke layar, bukan ke mata. Senter biasa cukup untuk pengamatan sederhana tanpa memakai sumber yang membahayakan pandangan.
+**Kunci: D.** Ilustrasi dan panduan guru membantu memahami cahaya tanpa melakukan percobaan berisiko.
 
-## 14. Mudah
+## 14. Mudah — ID 60868
 
 Pada hari cerah, pohon dapat memiliki bayangan karena ....
 
-A. pohon membuat cahaya hitam
-B. tanah selalu mengeluarkan gambar pohon
-C. pohon menghalangi sebagian cahaya Matahari
-D. Matahari berada di dalam batang
+- **A.** pohon membuat cahaya hitam
+- **B.** tanah selalu mengeluarkan gambar pohon
+- **C.** pohon menghalangi sebagian cahaya Matahari
+- **D.** Matahari berada di dalam batang
 
 **Kunci: C.** Daerah di belakang pohon terhadap datangnya cahaya menerima lebih sedikit cahaya. Bayangan bukan zat hitam yang keluar dari pohon.
 
-## 15. Mudah
+## 15. Mudah — ID 60870
 
-Senter tetap menyala, tetapi kartu penghalang diambil dari depan layar. Bagian layar yang sebelumnya gelap biasanya ....
+Mengapa mata dapat melihat halaman buku yang mendapat cahaya?
 
-A. menerima cahaya kembali
-B. tidak mungkin berubah
-C. tetap harus berbentuk kartu selamanya
-D. berubah menjadi sumber cahaya sendiri
+- **A.** Sebagian cahaya dari halaman sampai ke mata.
+- **B.** Buku berubah menjadi lampu.
+- **C.** Mata mengubah huruf menjadi cahaya sendiri.
+- **D.** Buku harus menyimpan cahaya di dalam huruf.
 
-**Kunci: A.** Jika tidak ada penghalang lain, cahaya kembali mencapai daerah yang semula terhalang. Bayangan bergantung pada susunan saat itu.
+**Kunci: A.** Cahaya yang mengenai halaman dapat dipantulkan ke mata, sehingga huruf dan gambar terlihat.
 
-## 16. Mudah
+## 16. Mudah — ID 60872
 
 Cermin memantulkan cahaya. Ketika tidak ada cahaya yang datang sama sekali, cermin biasa ....
 
-A. membuat bayangan menjadi sumber cahaya
-B. tidak menjadi lampu yang menyala sendiri
-C. selalu lebih terang daripada lampu
-D. tetap menghasilkan cahaya dari baterai tersembunyi
+- **A.** membuat bayangan menjadi sumber cahaya
+- **B.** tidak menjadi lampu yang menyala sendiri
+- **C.** selalu lebih terang daripada lampu
+- **D.** tetap menghasilkan cahaya dari baterai tersembunyi
 
 **Kunci: B.** Cermin biasa memerlukan cahaya yang datang agar memantulkannya. Sifat memantulkan berbeda dari menghasilkan cahaya.
 
-## 17. Mudah
+## 17. Mudah — ID 60874
 
-Bayangan sebuah benda tampak memanjang ke barat pada tanah datar. Cahaya yang membentuknya datang dari arah ....
+Bintang di langit malam tampak seperti titik terang dari Bumi. Termasuk apakah bintang yang memancarkan cahayanya sendiri?
 
-A. timur
-B. dari ujung bayangan menuju benda saja
-C. tepat dari bawah tanah
-D. barat
+- **A.** Sumber cahaya alami.
+- **B.** Sumber cahaya buatan.
+- **C.** Benda tembus sebagian.
+- **D.** Bayangan benda.
 
-**Kunci: A.** Bayangan menjauhi arah sumber cahaya. Jika bayangan menuju barat, sumber cahaya berada pada sisi timur benda.
+**Kunci: A.** Bintang menghasilkan cahaya sendiri; sumber alami bukan hasil pembuatan manusia.
 
-## 18. Mudah
+## 18. Mudah — ID 60876
 
-Gambar menunjukkan bayangan pada .... 
+Perhatikan tiga contoh pada gambar. Manakah benda yang tampak terang karena memantulkan cahaya tetapi bukan sumber cahaya? 
 
-![Ilustrasi soal](gambar/jarak-bayangan.png)
+![Ilustrasi cahaya dan siluet](gambar/revisi-sains2-cahaya-018.png)
 
 
 
-A. lampu bulat di kiri
-B. layar di kanan
-C. teks nama uji saja
-D. ruang di dalam baterai
+- **A.** Lampu menyala.
+- **B.** Cermin.
+- **C.** Matahari.
+- **D.** Keduanya, lampu dan Matahari.
 
-**Kunci: B.** Garis gelap pada layar menunjukkan bagian yang terhalang. Lampu di kiri adalah sumber, bukan tempat bayangan yang ditanyakan.
+**Kunci: B.** Cermin memantulkan cahaya yang datang; Matahari dan lampu menyala memancarkan cahaya sendiri.
 
-## 19. Mudah
+## 19. Mudah — ID 60878
 
 Buku tebal dan lembar plastik bening diuji dengan senter yang sama. Benda yang umumnya menghalangi lebih banyak cahaya ialah ....
 
-A. buku tebal
-B. keduanya pasti sumber cahaya
-C. keduanya pasti meloloskan semua cahaya
-D. lembar plastik bening
+- **A.** buku tebal
+- **B.** keduanya pasti sumber cahaya
+- **C.** keduanya pasti meloloskan semua cahaya
+- **D.** lembar plastik bening
 
 **Kunci: A.** Buku tebal pada contoh merupakan penghalang yang tidak tembus cahaya. Plastik bening meloloskan banyak cahaya, walaupun tetap dapat menimbulkan bayangan samar.
 
-## 20. Mudah
+## 20. Mudah — ID 60880
 
 Bayangan kaki tampak pada lantai, tetapi kaki tidak meninggalkan noda. Ini menunjukkan bahwa bayangan ....
 
-A. hanya dapat terbentuk pada kertas
-B. adalah bagian kaki yang terlepas
-C. merupakan daerah kurang terkena cahaya, bukan cat yang menempel
-D. selalu berupa cairan hitam
+- **A.** hanya dapat terbentuk pada kertas
+- **B.** adalah bagian kaki yang terlepas
+- **C.** merupakan daerah kurang terkena cahaya, bukan cat yang menempel
+- **D.** selalu berupa cairan hitam
 
 **Kunci: C.** Bayangan dapat berpindah atau hilang saat susunan berubah tanpa mengotori permukaan. Penyebabnya perbedaan cahaya yang sampai ke permukaan itu.
 
-## 21. Mudah
+## 21. Mudah — ID 60882
 
-Dua anak ingin membandingkan bayangan dari dua bahan. Agar ukuran bahan tidak ikut membedakan hasil, mereka memilih ....
+Risa membaca tiga kata dalam buku: bening, tembus sebagian, dan tidak tembus. Ketiganya menjelaskan hubungan bahan dengan ...
 
-A. senter yang berbeda kekuatannya tanpa dicatat
-B. satu potongan sangat besar dan satu sangat kecil
-C. potongan bahan dengan ukuran dan bentuk sama
-D. jarak layar berbeda untuk setiap bahan
+- **A.** bunyi
+- **B.** rasa
+- **C.** cahaya
+- **D.** berat
 
-**Kunci: C.** Ukuran dan bentuk yang sama membantu memusatkan perbandingan pada bahan. Perubahan beberapa faktor sekaligus menyulitkan penjelasan hasil.
+**Kunci: C.** Istilah tersebut menjelaskan kemampuan bahan meneruskan cahaya.
 
-## 22. Mudah
+## 22. Mudah — ID 60884
 
 Ketika penutup kardus tidak tembus cahaya dipasang, cahaya tidak menembus bagian yang tertutup. Istilah yang sesuai untuk kardus tersebut ialah ....
 
-A. sumber cahaya
-B. layar yang selalu bercahaya sendiri
-C. bening seperti udara
-D. tidak tembus cahaya
+- **A.** sumber cahaya
+- **B.** layar yang selalu bercahaya sendiri
+- **C.** bening seperti udara
+- **D.** tidak tembus cahaya
 
 **Kunci: D.** Bahan tidak tembus menghalangi cahaya yang hendak melewatinya. Ini berbeda dari bahan bening yang meneruskan banyak cahaya.
 
-## 23. Mudah
+## 23. Mudah — ID 60886
 
-Lampu berada di depan boneka. Layar bayangannya sebaiknya dipasang ....
+Pada pertunjukan siluet, kain tempat bentuk gelap terlihat disebut ...
 
-A. di belakang lampu, tanpa penghalang di antaranya
-B. di antara baterai dan sakelar lampu saja
-C. di samping boneka, keluar dari jalur cahaya
-D. di belakang boneka, menjauhi lampu
+- **A.** sumber cahaya alami
+- **B.** lampu
+- **C.** pantulan cermin
+- **D.** layar
 
-**Kunci: D.** Layar ditempatkan pada daerah yang jalur cahayanya dapat terhalang boneka. Pada susunan lurus lampu–boneka–layar, bayangan dapat diamati.
+**Kunci: D.** Layar adalah permukaan tempat gambar atau bayangan terlihat.
 
-## 24. Mudah
+## 24. Mudah — ID 60888
 
-Jika cahaya datang dari sebelah utara tiang, bayangan pada tanah menjulur ke ....
+Gambar gelap berbentuk kelinci tidak memperlihatkan warna bulu. Gambar seperti itu disebut ...
 
-A. barat saja pada setiap keadaan
-B. utara menuju sumber
-C. selatan
-D. timur saja pada setiap keadaan
+- **A.** pelangi
+- **B.** sumber cahaya
+- **C.** siluet
+- **D.** cermin
 
-**Kunci: C.** Arah bayangan berlawanan dengan sisi datangnya cahaya pada contoh tanah datar. Istilah utara dan selatan menunjukkan pasangan arah berlawanan.
+**Kunci: C.** Siluet memperlihatkan bentuk luar, tanpa harus menampilkan warna atau rincian.
 
-## 25. Mudah
+## 25. Mudah — ID 60890
 
 Kertas merah disinari lampu putih dan tampak terang. Dari kejadian itu saja, kertas ....
 
-A. pasti memancarkan cahaya walau lampu luar dimatikan
-B. belum dapat disebut menghasilkan cahaya sendiri
-C. pasti memiliki lampu di dalamnya
-D. pasti tidak memantulkan cahaya
+- **A.** pasti memancarkan cahaya walau lampu luar dimatikan
+- **B.** belum dapat disebut menghasilkan cahaya sendiri
+- **C.** pasti memiliki lampu di dalamnya
+- **D.** pasti tidak memantulkan cahaya
 
 **Kunci: B.** Benda yang menerima cahaya dapat terlihat terang melalui pemantulan. Untuk menyebutnya sumber cahaya diperlukan bukti bahwa benda menghasilkan cahaya sendiri.
 
-## 26. Mudah
+## 26. Mudah — ID 60892
 
-Bayangan tangan dapat berubah bentuk saat jari dibuka, meskipun senter tetap. Hal yang diubah ialah ....
+Dua siluet daun dalam buku punya bentuk berbeda. Bagian apa yang langsung dapat dibandingkan?
 
-A. jumlah baterai secara otomatis
-B. tempat layar yang harus hilang
-C. arah cahaya Matahari
-D. bentuk penghalang yang menghadap cahaya
+- **A.** Aroma daun.
+- **B.** Massa daun.
+- **C.** Jenis pohon dengan pasti.
+- **D.** Bentuk garis luarnya.
 
-**Kunci: D.** Susunan jari mengubah bagian cahaya yang terhalang. Karena itu bentuk bayangan dapat berubah tanpa mengganti lampu atau layar.
+**Kunci: D.** Siluet memperlihatkan bentuk tepi, tidak memberi semua informasi mengenai benda.
 
-## 27. Mudah
+## 27. Mudah — ID 60894
 
-Pada kedua uji gambar, yang dipindahkan mendekati atau menjauhi lampu ialah .... 
+Tiga contoh bahan mempunyai keterangan pada gambar. Manakah yang bening? 
 
-![Ilustrasi soal](gambar/jarak-bayangan.png)
+![Ilustrasi cahaya dan siluet](gambar/revisi-sains2-cahaya-027.png)
 
 
 
-A. penghalang
-B. layar dan lampu bersama-sama
-C. warna cahaya lampu
-D. ukuran penghalang
+- **A.** P.
+- **B.** Q.
+- **C.** R.
+- **D.** Q dan R.
 
-**Kunci: A.** Keterangan gambar menyatakan ukuran penghalang serta tempat lampu dan layar tetap. Posisi penghalang merupakan faktor yang dibandingkan.
+**Kunci: A.** P diterangkan meneruskan cahaya dan memperlihatkan gambar dengan jelas; Q samar, R tidak tembus.
 
-## 28. Mudah
+## 28. Mudah — ID 60896
 
 Sebuah benda terlihat melalui kaca jendela bersih. Cahaya dari benda dapat sampai ke mata karena kaca ....
 
-A. menghalangi seluruh cahaya
-B. meneruskan banyak cahaya
-C. harus menyala seperti lampu
-D. mengubah mata menjadi sumber cahaya
+- **A.** menghalangi seluruh cahaya
+- **B.** meneruskan banyak cahaya
+- **C.** harus menyala seperti lampu
+- **D.** mengubah mata menjadi sumber cahaya
 
 **Kunci: B.** Kaca bening memungkinkan banyak cahaya melewatinya. Penglihatan melalui kaca tidak memerlukan kaca menjadi lampu.
 
-## 29. Mudah
+## 29. Mudah — ID 60898
 
-Untuk mencatat panjang bayangan, alat yang paling sesuai ialah ....
+Ketika sinar mengenai cermin dan sebagian dikembalikan, peristiwa itu disebut ...
 
-A. jam tanpa catatan panjang
-B. timbangan untuk membaca sentimeter
-C. termometer sebagai pengganti penggaris
-D. penggaris pada permukaan tempat bayangan terbentuk
+- **A.** pembekuan
+- **B.** penguapan
+- **C.** penyerapan air
+- **D.** pemantulan
 
-**Kunci: D.** Panjang merupakan besaran yang dapat diukur dengan penggaris. Jam, termometer, dan timbangan mengukur hal yang berbeda.
+**Kunci: D.** Pemantulan adalah pengembalian cahaya yang mengenai permukaan.
 
-## 30. Mudah
+## 30. Mudah — ID 60900
 
 Sesaat setelah awan menutupi Matahari, bayangan pohon menjadi kurang tegas. Kesimpulan yang wajar ialah ....
 
-A. pohon pasti menjadi bening
-B. tanah pasti kehilangan seluruh cahaya
-C. pohon pasti bertambah pendek seketika
-D. pencahayaan yang membentuk bayangan berubah
+- **A.** pohon pasti menjadi bening
+- **B.** tanah pasti kehilangan seluruh cahaya
+- **C.** pohon pasti bertambah pendek seketika
+- **D.** pencahayaan yang membentuk bayangan berubah
 
 **Kunci: D.** Awan mengubah cahaya yang mencapai sekitar pohon. Perubahan tegasnya bayangan tidak cukup untuk menyatakan pohon berubah ukuran atau bahan.
 
-## 31. Sedang
+## 31. Sedang — ID 60902
 
 Tiga catatan menyebut L menghasilkan cahaya ketika dinyalakan, M hanya terang jika disinari, N memantulkan gambar. Yang pasti merupakan sumber cahaya dari catatan ialah ....
 
-A. L saja
-B. L dan M
-C. M dan N
-D. M saja
+- **A.** L saja
+- **B.** L dan M
+- **C.** M dan N
+- **D.** M saja
 
 **Kunci: A.** L secara langsung dinyatakan menghasilkan cahaya. Terlihat terang atau memantulkan gambar tidak membuktikan M dan N menghasilkan cahaya sendiri.
 
-## 32. Sedang
+## 32. Sedang — ID 60904
 
-Penghalang pada uji P dipindah ke tempat Q tanpa mengubah lampu, layar, atau ukurannya. Perubahan yang diperkirakan dari gambar ialah .... 
+Tiga ilustrasi memuat benda yang tampak terang. Pasangan yang sama-sama menghasilkan cahaya sendiri dalam contoh itu ialah ... 
 
-![Ilustrasi soal](gambar/jarak-bayangan.png)
+![Ilustrasi cahaya dan siluet](gambar/revisi-sains2-cahaya-032.png)
 
 
 
-A. lampu harus berpindah ke kanan
-B. bayangan membesar
-C. bayangan mengecil
-D. bayangan pasti tetap sepanjang semula
+- **A.** Bulan dan lampu menyala.
+- **B.** Bulan dan Matahari.
+- **C.** Matahari dan lampu menyala.
+- **D.** Bulan saja.
 
-**Kunci: C.** Kedua uji memperlihatkan posisi lebih jauh dari lampu menghasilkan bayangan lebih kecil pada susunan ini. Perpindahan P ke Q tidak sama dengan mengecilkan benda aslinya.
+**Kunci: C.** Matahari dan lampu menyala memancarkan cahaya sendiri. Bulan memantulkan cahaya Matahari.
 
-## 33. Sedang
+## 33. Sedang — ID 60906
 
-Senter di kiri balok membentuk bayangan di kanan. Senter dipindah ke kanan balok dan diarahkan kembali ke balok. Layar dipasang pada sisi yang sesuai. Bayangan kini berada ....
+Pada majalah sains, Matahari dan Bulan sama-sama digambar terang. Apa yang membedakan keduanya?
 
-A. tetap wajib di kanan balok
-B. di kiri balok
-C. pada kedua baterai
-D. tepat di tempat senter saja
+- **A.** Keduanya menghasilkan sinar sendiri.
+- **B.** Matahari menghasilkan cahaya, Bulan memantulkan cahaya.
+- **C.** Matahari memantulkan cahaya Bulan.
+- **D.** Keduanya tidak berhubungan dengan cahaya.
 
-**Kunci: B.** Sisi yang terhalang berubah ketika sumber berpindah. Dengan sumber di kanan, layar di sisi kiri dapat menerima bayangan.
+**Kunci: B.** Matahari adalah sumber cahaya; Bulan tampak terang karena cahaya Matahari dipantulkan.
 
-## 34. Sedang
+## 34. Sedang — ID 60908
 
 Plastik P membuat tulisan di belakangnya jelas, Q membuat tulisan kabur, dan R tidak memperlihatkan tulisan maupun meneruskan cahaya pada uji. Urutan paling bening menuju tidak tembus ialah ....
 
-A. Q–P–R
-B. R–Q–P
-C. P–Q–R
-D. P–R–Q
+- **A.** Q–P–R
+- **B.** R–Q–P
+- **C.** P–Q–R
+- **D.** P–R–Q
 
 **Kunci: C.** P meloloskan cahaya sambil mempertahankan gambar jelas. Q meneruskan sebagian tetapi mengaburkan, sedangkan R pada uji tidak meneruskan cahaya.
 
-## 35. Sedang
+## 35. Sedang — ID 60910
 
-Bayangan berukuran 9 petak pada percobaan awal dan 6 petak setelah penghalang digeser. Banyak petak yang berkurang ialah ....
+Ada enam gambar benda dalam katalog. Tiga berlabel “menghasilkan cahaya”, dua “hanya memantulkan cahaya”, dan satu belum berlabel. Berapa benda yang pasti diketahui bukan sumber cahaya berdasarkan label?
 
-A. 15 petak
-B. 9 petak
-C. 6 petak
-D. 3 petak
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-**Kunci: D.** Selisih sembilan dan enam ialah tiga. Ini perubahan ukuran bayangan, bukan bukti benda kehilangan bagian fisiknya.
+**Kunci: D.** Dua label secara jelas menyatakan benda hanya memantulkan. Gambar tanpa label belum dapat ditentukan.
 
-## 36. Sedang
+## 36. Sedang — ID 60912
 
-Dua pengamatan memakai lampu serta benda sama. Pada uji I layar dekat benda, pada uji II layar lebih jauh dari benda sementara lampu dan benda tetap. Agar perbandingan tentang layar adil, yang tidak ikut diubah ialah ....
+Kaca bening dan kertas tembus sebagian sama-sama dapat meneruskan cahaya. Apa yang membedakan deskripsi keduanya?
 
-A. tempat lampu dan benda
-B. jarak layar dari benda
-C. batas ujung bayangan yang dicatat
-D. tempat layar
+- **A.** Kaca bening memungkinkan bentuk terlihat jelas; kertas tembus sebagian membuat bentuk samar.
+- **B.** Keduanya pasti memperlihatkan bentuk sama jelas.
+- **C.** Kaca menghasilkan cahaya dan kertas tidak menerima cahaya.
+- **D.** Kertas tembus sebagian tidak meneruskan cahaya sedikit pun.
 
-**Kunci: A.** Jarak layar adalah faktor yang sengaja dibandingkan. Lampu dan benda perlu tetap agar perubahan tidak tercampur penyebab lain.
+**Kunci: A.** Tembus sebagian berarti cahaya dapat lewat, tetapi rincian di balik bahan tidak terlihat jelas seperti pada bahan bening.
 
-## 37. Sedang
+## 37. Sedang — ID 60914
 
-Tiga foto dari satu tongkat memperlihatkan bayangan ke utara, timur, lalu selatan. Posisi sumber cahaya relatif terhadap tongkat pada ketiga foto ialah ....
+Di perpustakaan ada dua keterangan tentang cahaya: “dipantulkan oleh cermin” dan “diteruskan oleh kaca bening”. Bagaimana perbedaan makna keduanya?
 
-A. utara, timur, selatan
-B. timur, utara, barat
-C. selatan, barat, utara
-D. barat, selatan, timur
+- **A.** Keduanya berarti cahaya dibuat oleh kaca.
+- **B.** Dipantulkan berarti tidak ada cahaya sama sekali.
+- **C.** Dipantulkan berarti dikembalikan dari permukaan; diteruskan berarti melewati bahan.
+- **D.** Diteruskan berarti selalu berubah menjadi bayangan.
 
-**Kunci: C.** Sumber berada pada sisi berlawanan dari arah bayangan: utara berpasangan selatan dan timur berpasangan barat. Urutan foto tetap dipertahankan.
+**Kunci: C.** Pemantulan dan penerusan adalah dua peristiwa berbeda ketika cahaya mengenai suatu bahan. Sebuah bahan juga dapat memantulkan sebagian sekaligus meneruskan sebagian cahaya.
 
-## 38. Sedang
+## 38. Sedang — ID 60916
 
 Pada layar, kartu bulat menimbulkan bentuk oval setelah kartu dimiringkan. Dugaan bahwa kartu pasti berubah menjadi benda oval ....
 
-A. belum terbukti karena arah hadap kartu juga berubah
-B. pasti benar karena lampu menggunting kartu
-C. pasti benar karena bayangan selalu sama persis dengan bentuk benda dari segala arah
-D. pasti benar karena bentuk bayangan tidak dipengaruhi arah hadap
+- **A.** belum terbukti karena arah hadap kartu juga berubah
+- **B.** pasti benar karena lampu menggunting kartu
+- **C.** pasti benar karena bayangan selalu sama persis dengan bentuk benda dari segala arah
+- **D.** pasti benar karena bentuk bayangan tidak dipengaruhi arah hadap
 
 **Kunci: A.** Satu benda dapat memberi bentuk proyeksi berbeda ketika arah hadapnya berubah. Bayangan bukan bukti tunggal bahwa bahan bendanya berubah bentuk.
 
-## 39. Sedang
+## 39. Sedang — ID 60918
 
-Lina melihat dua bayangan dari satu boneka. Ada dua senter menyala dari arah berbeda. Pemeriksaan yang paling langsung untuk menelusuri sumber tiap bayangan ialah ....
+Pada sebuah ilustrasi seni, satu siluet tampak seperti bebek, tetapi Sari mengusulkan angsa. Apakah siluet itu saja pasti menentukan jenis burung?
 
-A. mengganti boneka sekaligus memindahkan layar
-B. mengubah semua jarak tanpa mencatat
-C. mematikan satu senter bergantian sambil mencatat bayangan yang hilang
-D. menutup kedua senter lalu menyimpulkan arah masing-masing
+- **A.** Ya, semua siluet burung berarti bebek.
+- **B.** Ya, warna burung dapat dibaca dari siluet.
+- **C.** Tidak, beberapa benda atau hewan dapat memiliki bentuk luar yang mirip.
+- **D.** Tidak, karena siluet tidak memiliki bentuk.
 
-**Kunci: C.** Mengubah satu sumber bergantian memungkinkan hubungan sumber dan bayangan ditelusuri. Mengubah banyak hal bersama-sama tidak memisahkan pengaruh tiap senter.
+**Kunci: C.** Siluet mengandung informasi bentuk luar, bukan semua ciri yang diperlukan untuk membedakan jenis.
 
-## 40. Sedang
+## 40. Sedang — ID 60920
 
 Bahan X menghasilkan bayangan samar. Teman menyatakan X pasti tidak menghalangi cahaya sama sekali. Catatan yang paling tepat ialah ....
 
-A. bahan hanya dapat seluruhnya bening atau seluruhnya tidak tembus
-B. semua bayangan samar berarti tidak ada cahaya di seluruh ruangan
-C. bayangan samar membuktikan X menghasilkan cahaya
-D. bayangan samar menunjukkan cahaya pada daerah itu berbeda; X masih dapat menghalangi sebagian cahaya
+- **A.** bahan hanya dapat seluruhnya bening atau seluruhnya tidak tembus
+- **B.** semua bayangan samar berarti tidak ada cahaya di seluruh ruangan
+- **C.** bayangan samar membuktikan X menghasilkan cahaya
+- **D.** bayangan samar menunjukkan cahaya pada daerah itu berbeda; X masih dapat menghalangi sebagian cahaya
 
 **Kunci: D.** Bahan dapat meneruskan sebagian cahaya dan tetap menghasilkan daerah lebih redup. Kategori meneruskan sebagian tidak boleh dihapus dari penjelasan.
 
-## 41. Sedang
+## 41. Sedang — ID 60922
 
-Tiga penghalang sama diuji satu per satu. Bayangan pada posisi A 12 cm, B 8 cm, C 6 cm. Lampu dan layar tetap. Menurut data ukuran, posisi yang memberi bayangan terkecil ialah ....
+Empat keterangan bahan adalah P tulisan di baliknya jelas, Q tulisan di baliknya samar, R tidak tembus cahaya, S tulisan di baliknya jelas. Pasangan bahan yang sama-sama bening ialah ...
 
-A. A dan B sama kecil
-B. B
-C. A
-D. C
+- **A.** P dan Q
+- **B.** Q dan R
+- **C.** R dan S
+- **D.** P dan S
 
-**Kunci: D.** Enam sentimeter lebih kecil daripada delapan dan dua belas. Jawaban memakai data ukuran, bukan urutan huruf posisi.
+**Kunci: D.** P serta S memungkinkan tulisan di belakangnya terlihat jelas. Q tembus sebagian dan R tidak tembus.
 
-## 42. Sedang
+## 42. Sedang — ID 60924
 
 Warna bayangan boneka tampak gelap pada layar putih. Teman ingin mengetahui warna asli boneka hanya dari gambar gelap itu. Kesimpulan yang sesuai ialah ....
 
-A. warna asli selalu sama dengan warna layar
-B. warna asli belum dapat dipastikan dari siluet itu saja
-C. boneka pasti putih
-D. boneka pasti hitam
+- **A.** warna asli selalu sama dengan warna layar
+- **B.** warna asli belum dapat dipastikan dari siluet itu saja
+- **C.** boneka pasti putih
+- **D.** boneka pasti hitam
 
 **Kunci: B.** Siluet menonjolkan daerah yang terhalang dan bentuk tepi. Banyak benda berbeda warna dapat menghasilkan siluet gelap yang serupa.
 
-## 43. Sedang
+## 43. Sedang — ID 60926
 
-Senter, penghalang, dan layar sejajar. Bayangan tidak terlihat setelah layar digeser jauh ke samping, tetapi penghalang tidak berubah. Hal yang perlu diperiksa dahulu ialah ....
+Dalam buku, dua gambar lampu tampak sama terang. Tidak ada keterangan jenis atau daya lampu. Kesimpulan manakah yang hanya berdasarkan gambar?
 
-A. apakah warna layar otomatis berubah menjadi bening
-B. apakah ukuran penghalang ikut berubah
-C. apakah posisi senter ikut berubah
-D. apakah layar masih berada pada daerah bayangan
+- **A.** Kedua lampu pasti sama jenis dan daya.
+- **B.** Salah satu pasti tidak menghasilkan cahaya.
+- **C.** Keduanya sama persis dalam semua sifat.
+- **D.** Kedua gambar terlihat terang; jenis lampu belum dapat diketahui.
 
-**Kunci: D.** Daerah bayangan memiliki letak tertentu. Layar yang keluar dari daerah itu dapat tidak memperlihatkan bayangan, sehingga benda tidak harus berubah.
+**Kunci: D.** Kesan terang pada gambar tidak membuktikan jenis atau sifat fisik sumbernya.
 
-## 44. Sedang
+## 44. Sedang — ID 60928
 
-Hasil uji memakai kartu sama: dekat lampu bayangan besar, dekat layar bayangan kecil. Pernyataan yang didukung ialah ....
+Dalam komik, halaman pertama memperlihatkan siluet pohon, tetapi halaman berikutnya tidak memperlihatkan bayangan yang tegas. Pohon tetap berada pada kedua gambar. Kesimpulan mana yang tepat?
 
-A. kartu selalu membesar saat didekati lampu
-B. bayangan tidak dipengaruhi susunan alat
-C. semua lampu menghasilkan panjang bayangan yang sama
-D. besar bayangan dapat berubah tanpa mengganti besar kartu
+- **A.** Pohon pada halaman kedua pasti telah berubah menjadi cahaya.
+- **B.** Siluet adalah bagian fisik pohon yang tidak bisa berubah.
+- **C.** Pohon harus menghasilkan cahaya sendiri agar tetap terlihat.
+- **D.** Perubahan tampilan bayangan tidak berarti pohon hilang.
 
-**Kunci: D.** Ukuran kartu sengaja tetap, sedangkan posisinya berubah. Bukti itu memisahkan ukuran benda dari ukuran bayangan.
+**Kunci: D.** Bayangan bergantung pada cahaya yang sampai ke daerah sekitarnya. Tampilan bayangan dapat berubah meskipun benda masih ada.
 
-## 45. Sedang
+## 45. Sedang — ID 60930
 
-Dua potongan sama besar diuji pada tempat sama. A menghasilkan bayangan pekat, B samar. Untuk menyelidiki apakah perbedaan berasal dari bahan, percobaan berikutnya sebaiknya ....
+Kartu P menyebut suatu bahan membuat tulisan samar; Q menyebut tulisan terlihat jelas; R menyebut cahaya tidak tembus. Jenis bahan Q dan P berturut-turut adalah ...
 
-A. menjauhkan hanya B lalu membandingkan langsung
-B. mengganti lampu untuk A saja tanpa catatan
-C. mengulangi dengan lampu, jarak, layar, dan arah hadap tetap
-D. menumpuk A dengan bahan lain sementara B sendiri
+- **A.** tidak tembus dan bening
+- **B.** tembus sebagian dan tidak tembus
+- **C.** bening dan tembus sebagian
+- **D.** bening dan tidak tembus
 
-**Kunci: C.** Faktor lain yang tetap membuat perbandingan bahan lebih jelas. Pengecoh menambah perubahan yang dapat ikut memengaruhi hasil.
+**Kunci: C.** Tulisan jelas menunjukkan bahan bening; tulisan samar menunjukkan bahan tembus sebagian pada keterangan tersebut.
 
-## 46. Sedang
+## 46. Sedang — ID 60932
 
-Pada diagram, bayangan P lebih besar walaupun penghalangnya sama. Jika ada yang menyatakan “P pasti bendanya lebih besar”, sanggahan yang sesuai ialah .... 
+Dua siluet tumbuhan pada gambar sama-sama berbentuk daun runcing. Apa yang belum dapat ditentukan? 
 
-![Ilustrasi soal](gambar/jarak-bayangan.png)
+![Ilustrasi cahaya dan siluet](gambar/revisi-sains2-cahaya-046.png)
 
 
 
-A. layar Q pasti lebih besar secara fisik
-B. keterangan menyatakan ukuran benda sama; jaraknya berbeda
-C. semua bayangan lebih kecil daripada bendanya
-D. lampu P tidak ada pada gambar
+- **A.** Bahwa kedua gambar berbentuk daun.
+- **B.** Warna daun asli.
+- **C.** Bahwa siluet memiliki ujung runcing.
+- **D.** Bahwa ada dua siluet.
 
-**Kunci: B.** Gambar memisahkan ukuran benda yang tetap dari posisi yang berbeda. Karena itu perbedaan bayangan tidak membuktikan benda P lebih besar.
+**Kunci: B.** Siluet menunjukkan bentuk luar, sedangkan warna asli tidak diperlihatkan.
 
-## 47. Sedang
+## 47. Sedang — ID 60934
 
-Tiga bayangan tercatat panjangnya 4, 7, dan 5 cm. Batas untuk muat di bingkai ialah paling panjang 5 cm. Yang memenuhi ialah ....
+Buku menggolongkan bintang sebagai sumber alami dan lampu sebagai sumber buatan. Dalam hal apa keduanya sama?
 
-A. bayangan 5 dan 7 cm
-B. bayangan 4 dan 5 cm
-C. ketiganya
-D. bayangan 7 cm saja
+- **A.** Keduanya dibuat manusia.
+- **B.** Keduanya dapat memancarkan cahaya sendiri.
+- **C.** Keduanya hanya memantulkan cahaya Matahari.
+- **D.** Keduanya merupakan bahan bening.
 
-**Kunci: B.** Paling panjang lima mencakup empat serta lima, tetapi tidak tujuh. Batas tepat lima masih diperbolehkan.
+**Kunci: B.** Alami dan buatan adalah kategori asal; keduanya dapat menjadi sumber cahaya.
 
-## 48. Sedang
+## 48. Sedang — ID 60936
 
-Guru mencatat bayangan sebuah tongkat pada dua jam berbeda. Tinggi tongkat tetap, tempatnya sama, panjang bayangannya berubah. Penjelasan yang sesuai ialah ....
+Saat membaca cerita tentang malam hari, Ani menemukan benda terang: lampu menyala, bintang, dan cermin yang terkena cahaya. Yang berbeda perannya adalah ...
 
-A. semua perubahan panjang hanya karena penggaris rusak
-B. arah datang cahaya dapat berubah sementara tongkat tetap
-C. bayangan merupakan bagian tongkat yang jatuh
-D. tongkat pasti bertambah dan berkurang tinggi
+- **A.** bintang
+- **B.** cermin
+- **C.** lampu menyala
+- **D.** bintang dan lampu
 
-**Kunci: B.** Perubahan letak sumber relatif terhadap benda dapat mengubah bayangan. Tinggi tongkat yang tetap tidak menuntut panjang bayangan selalu tetap.
+**Kunci: B.** Cermin memantulkan cahaya; bintang dan lampu menyala mengeluarkan cahaya sendiri.
 
-## 49. Sedang
+## 49. Sedang — ID 60938
 
-Tutup lubang P membuat bercak cahaya A hilang; tutup lubang Q membuat B hilang. Jika kedua lubang ditutup, dengan tidak ada jalan cahaya lain, bercak yang hilang ialah ....
+Lina menyangka hanya cermin yang dapat memantulkan cahaya. Meja dan buku di ruang terang bisa terlihat walau bukan benda menyala. Mengapa contoh itu penting?
 
-A. tidak ada karena lubang tertutup menambah cahaya
-B. B saja
-C. A saja
-D. A dan B
+- **A.** Semua meja berubah menjadi cermin.
+- **B.** Buku menghasilkan cahaya seperti bintang.
+- **C.** Benda hanya terlihat jika tembus cahaya.
+- **D.** Benda biasa juga dapat memantulkan sebagian cahaya ke mata.
 
-**Kunci: D.** Setiap lubang mempunyai jalur ke bercak tertentu. Menutup keduanya menghentikan kedua jalur yang telah diuji.
+**Kunci: D.** Benda biasa tidak harus mengilap untuk memantulkan cahaya. Cahaya pantul yang sampai ke mata memungkinkan benda terlihat.
 
-## 50. Sedang
+## 50. Sedang — ID 60940
 
-Kartu memiliki lubang berbentuk bintang. Cahaya senter melewati lubang menuju layar. Daerah yang berbentuk bintang pada layar dapat tampak ....
+Dalam majalah seni, gambar sepeda mempunyai garis luar gelap yang datar. Di sampingnya ada foto sepeda berwarna dengan rincian ban, rantai dan sadel. Informasi apa yang lebih lengkap pada foto berwarna?
 
-A. lebih terang karena cahaya melewati lubang
-B. selalu sama gelap dengan seluruh kartu
-C. sebagai sumber cahaya baru tanpa senter
-D. lebih gelap karena lubang pasti menahan semua cahaya
+- **A.** Warna dan rincian bagian sepeda.
+- **B.** Jumlah gambar yang dicetak.
+- **C.** Judul halaman.
+- **D.** Bentuk umum kedua gambar saja.
 
-**Kunci: A.** Lubang adalah bagian yang dilalui cahaya, sedangkan kartu di sekelilingnya menghalangi. Bentuk terang melalui lubang tidak sama dengan siluet penghalang padat.
+**Kunci: A.** Foto berwarna menampilkan rincian yang tidak selalu terlihat dalam siluet. Siluet terutama memperlihatkan bentuk luar.
 
-## 51. Sedang
+## 51. Sedang — ID 60942
 
-Uji pertama memakai kartu 2 cm dekat lampu; uji kedua kartu 4 cm dekat layar. Bayangan kedua lebih kecil. Apakah dapat dipastikan jarak tidak berpengaruh?
+Katalog bahan memiliki tiga bagian: bening, tembus sebagian, dan tidak tembus cahaya. Di bagian pertama ada 5 gambar, kedua 4, ketiga 3. Berapa gambar bahan yang masih meneruskan cahaya?
 
-A. tidak; ukuran kartu dan jarak sama-sama berubah
-B. tidak, sebab hanya warna kartu yang berubah
-C. ya; semua benda besar pasti berbayangan kecil
-D. ya; jarak selalu tidak berpengaruh
+- **A.** 9
+- **B.** 5
+- **C.** 7
+- **D.** 12
 
-**Kunci: A.** Dua faktor berubah sekaligus sehingga hasil tidak memisahkan pengaruh tiap faktor. Percobaan adil perlu menahan satu faktor ketika menguji faktor lain.
+**Kunci: A.** Bahan bening dan tembus sebagian meneruskan cahaya. Jumlah kedua bagian 5 + 4 = 9.
 
-## 52. Sedang
+## 52. Sedang — ID 60944
 
 Satu lampu kecil diarahkan ke kubus. Kubus diputar tanpa dipindah. Jika siluet berubah, hasil tersebut menunjukkan ....
 
-A. lampu pasti ikut berputar
-B. arah hadap dapat memengaruhi bentuk yang terhalang
-C. kubus pasti berubah menjadi bahan lain
-D. setiap sisi kubus kini menjadi sumber cahaya
+- **A.** lampu pasti ikut berputar
+- **B.** arah hadap dapat memengaruhi bentuk yang terhalang
+- **C.** kubus pasti berubah menjadi bahan lain
+- **D.** setiap sisi kubus kini menjadi sumber cahaya
 
 **Kunci: B.** Perputaran mengubah sisi dan tepi yang menghadap cahaya. Proyeksi dapat berubah meskipun bentuk benda sebagai keseluruhan tetap.
 
-## 53. Sedang
+## 53. Sedang — ID 60946
 
-Pada catatan uji, arah bayangan selalu berlawanan dengan sisi lampu: lampu kiri–bayangan kanan dan lampu depan–bayangan belakang. Untuk lampu belakang, perkiraan yang sesuai ialah ....
+Pada gambar buku, lilin menyala dan kertas putih terlihat terang. Apakah sama-sama terang berarti keduanya merupakan sumber cahaya?
 
-A. bayangan ke depan
-B. bayangan wajib hilang
-C. bayangan ke belakang menuju lampu
-D. bayangan ke kiri untuk semua posisi
+- **A.** Tidak, kertas putih dapat hanya memantulkan cahaya.
+- **B.** Ya, semua benda putih menghasilkan cahaya.
+- **C.** Ya, semua benda terang sama sifatnya.
+- **D.** Tidak, karena lilin menyala tidak memancarkan cahaya.
 
-**Kunci: A.** Pola data menghubungkan sumber dan sisi yang terhalang. Lampu belakang membuat daerah di depan benda berada di sisi menjauhi sumber.
+**Kunci: A.** Lilin menyala memancarkan cahaya; kertas tampak karena cahaya yang dipantulkan.
 
-## 54. Sedang
+## 54. Sedang — ID 60948
 
 Di ruang redup, layar hanya tampak bercahaya ketika senter diarahkan kepadanya. Ketika senter dimatikan, layar gelap. Bukti ini paling mendukung bahwa ....
 
-A. layar memantulkan cahaya dari senter
-B. layar tidak berhubungan dengan cahaya
-C. senter hanya berfungsi sebagai penghalang
-D. layar terus menghasilkan cahaya sendiri dengan kekuatan sama
+- **A.** layar memantulkan cahaya dari senter
+- **B.** layar tidak berhubungan dengan cahaya
+- **C.** senter hanya berfungsi sebagai penghalang
+- **D.** layar terus menghasilkan cahaya sendiri dengan kekuatan sama
 
 **Kunci: A.** Perubahan terang mengikuti ada atau tidaknya cahaya dari senter. Data itu cocok dengan permukaan penerima/pemantul, bukan sumber yang tetap menyala sendiri.
 
-## 55. Sedang
+## 55. Sedang — ID 60950
 
-Bahan yang sama diperlihatkan satu lapis dan empat lapis. Empat lapis menghasilkan bayangan lebih gelap. Kesimpulan yang sesuai data ialah ....
+Pada label benda P tertulis “meneruskan sebagian cahaya, tulisan samar”. R tertulis “tidak tembus cahaya”. Apakah keduanya mempunyai sifat cahaya yang sama?
 
-A. setiap bahan satu lapis selalu sama beningnya
-B. jumlah lapisan dapat memengaruhi banyak cahaya yang lolos
-C. bahan empat lapis pasti berubah menjadi lampu
-D. warna asli bahan pasti menjadi hitam
+- **A.** Ya, keduanya bening.
+- **B.** Tidak, P meneruskan sebagian cahaya, sedangkan R tidak tembus.
+- **C.** Ya, keduanya merupakan sumber cahaya.
+- **D.** Tidak, karena R pasti memancarkan cahaya.
 
-**Kunci: B.** Menumpuk lapisan dapat mengubah cahaya yang diteruskan. Hasil untuk sampel ini tidak otomatis menjadi aturan yang sama persis untuk semua bahan.
+**Kunci: B.** Tembus sebagian berbeda dari tidak tembus. Sebagian cahaya masih dapat melalui bahan tembus sebagian.
 
-## 56. Sedang
+## 56. Sedang — ID 60952
 
-Bayangan sepanjang 8 cm akan dibandingkan dengan hasil uji berikutnya. Agar catatan mudah dibandingkan, panjang berikutnya ditulis ....
+Dua foto siluet memperlihatkan bentuk yang sama. Keterangan gambar pertama menyebut daun merah; gambar kedua daun hijau. Apa yang dipelajari dari contoh ini?
 
-A. hanya dengan kata bagus
-B. dalam gram tanpa panjang
-C. dengan jumlah baterai sebagai satuan panjang
-D. dalam sentimeter juga
+- **A.** Warna berbeda selalu berarti siluet berbeda bentuk.
+- **B.** Siluet selalu memperlihatkan warna asli.
+- **C.** Daun merah dan hijau pasti bukan tumbuhan.
+- **D.** Benda dengan warna berbeda dapat memiliki siluet yang sama bentuknya.
 
-**Kunci: D.** Satuan yang sama membuat ukuran dapat dibandingkan langsung. Penilaian bagus atau massa benda tidak menggantikan ukuran panjang.
+**Kunci: D.** Siluet menonjolkan batas bentuk, bukan warna asli benda.
 
-## 57. Sedang
+## 57. Sedang — ID 60954
 
 Di halaman, bayangan bendera bergerak ketika bendera tertiup angin, sementara tiangnya tetap. Kesimpulan yang paling sesuai ialah ....
 
-A. tiang harus bergerak agar bayangan berubah
-B. gerak penghalang dapat mengubah bayangan
-C. bendera harus menghasilkan cahaya sendiri
-D. bayangan pasti tidak berhubungan dengan bendera
+- **A.** tiang harus bergerak agar bayangan berubah
+- **B.** gerak penghalang dapat mengubah bayangan
+- **C.** bendera harus menghasilkan cahaya sendiri
+- **D.** bayangan pasti tidak berhubungan dengan bendera
 
 **Kunci: B.** Bendera merupakan bagian penghalang yang bergerak. Tidak semua bagian susunan harus bergerak agar bentuk bayangan berubah.
 
-## 58. Sedang
+## 58. Sedang — ID 60956
 
-Dalam gambar, lampu serta layar tidak dipindah. Untuk memperoleh bayangan di antara ukuran P dan Q, percobaan yang masuk akal ialah .... 
+Dua gambar pada kartu memiliki garis luar berbeda. Manakah kesimpulan yang langsung didukung gambar? 
 
-![Ilustrasi soal](gambar/jarak-bayangan.png)
+![Ilustrasi cahaya dan siluet](gambar/revisi-sains2-cahaya-058.png)
 
 
 
-A. menaruh penghalang sama di antara posisi P dan Q
-B. meletakkan penghalang di belakang layar
-C. memperbesar penghalang tanpa mencatat
-D. mematikan lampu dan memakai panjang semula
+- **A.** Garis luar pertama berbentuk lingkaran, kedua berbentuk segitiga.
+- **B.** Benda pertama pasti lebih berat.
+- **C.** Benda kedua pasti menghasilkan cahaya.
+- **D.** Kedua benda pasti memiliki bahan yang sama.
 
-**Kunci: A.** Pada susunan yang sama, posisi antara keduanya dapat diuji untuk memperoleh ukuran antara. Mengganti ukuran benda menambah faktor lain yang tidak diminta.
+**Kunci: A.** Gambar menunjukkan bentuk garis luar. Massa, bahan, dan sifat pancaran cahaya tidak dinyatakan.
 
-## 59. Sedang
+## 59. Sedang — ID 60958
 
 Foto hanya memperlihatkan sebuah siluet bundar. Benda asalnya dapat berupa bola atau cakram yang menghadap lampu. Yang dapat disimpulkan ialah ....
 
-A. benda pasti bola karena semua cakram bersiluet persegi
-B. bentuk siluet itu belum cukup membedakan bola dan cakram
-C. benda pasti cakram karena bola tidak menghalangi cahaya
-D. kedua benda pasti mempunyai massa sama
+- **A.** benda pasti bola karena semua cakram bersiluet persegi
+- **B.** bentuk siluet itu belum cukup membedakan bola dan cakram
+- **C.** benda pasti cakram karena bola tidak menghalangi cahaya
+- **D.** kedua benda pasti mempunyai massa sama
 
 **Kunci: B.** Benda berbeda dapat memiliki proyeksi yang sama dari satu arah. Diperlukan pengamatan tambahan yang dapat membedakan kandidat.
 
-## 60. Sedang
+## 60. Sedang — ID 60960
 
-Seorang anak menilai bayangan P lebih panjang karena membandingkan foto dengan pembesaran berbeda. Agar ukuran fisiknya dapat dibandingkan, yang dibutuhkan ialah ....
+Dua gambar benda sama-sama tampak terang; satu disebut “lampu menyala”, satunya “cermin terkena cahaya”. Mengapa label tersebut berguna?
 
-A. warna bingkai kedua foto saja
-B. skala ukuran yang sama atau pengukuran langsung pada layar
-C. jumlah foto yang dicetak tanpa keterangan skala
-D. ukuran kertas tanpa memperhatikan pembesarannya
+- **A.** Label membuat kedua benda menjadi lampu.
+- **B.** Label membedakan sumber cahaya dari pemantul.
+- **C.** Label mengubah warna semua gambar.
+- **D.** Label membuktikan semua benda terang adalah sumber.
 
-**Kunci: B.** Pembesaran foto dapat mengubah ukuran tampilan tanpa mengubah bayangan asli. Skala yang sebanding diperlukan untuk membandingkan panjang fisiknya.
+**Kunci: B.** Keterangan memberi informasi peran cahaya yang tidak selalu bisa dipastikan dari tampilan terang saja.
 
-## 61. Sulit
+## 61. Sulit — ID 60962
 
-Dalam susunan gambar, tempat P memberi bayangan lebih besar daripada Q untuk benda sama. Dua kartu berbentuk persegi dan selalu sejajar layar; sisi kartu X lebih panjang daripada sisi Y. Jika X diletakkan di P dan Y di Q, lalu keduanya ditukar tempat, kesimpulan yang dapat dijamin ialah .... 
+Empat gambar langit dan benda sehari-hari ditampilkan. Pada lembar jawaban, dua contoh harus dipilih: satu benda alami yang bukan sumber cahaya dan satu sumber cahaya buatan. Pasangan mana yang memenuhi kedua syarat? 
 
-![Ilustrasi soal](gambar/jarak-bayangan.png)
+![Ilustrasi cahaya dan siluet](gambar/revisi-sains2-cahaya-061.png)
 
 
 
-A. sebelum ditukar bayangan X lebih besar; sesudah ditukar urutannya belum pasti
-B. sebelum ditukar keduanya sama besar; sesudahnya Y pasti lebih besar
-C. sebelum ditukar urutan belum pasti; sesudahnya Y pasti lebih besar
-D. sebelum dan sesudah ditukar bayangan X pasti lebih besar
+- **A.** Bulan dan lampu.
+- **B.** Matahari dan lampu.
+- **C.** Bulan dan cermin.
+- **D.** Matahari dan cermin.
 
-**Kunci: A.** Pada penempatan awal, ukuran X yang lebih besar dan posisi P sama-sama memperbesar bayangannya dibanding Y. Sesudah ditukar, X yang lebih besar berada di Q yang mengecilkan bayangan, sedangkan Y di P. Dua pengaruh kini bersaing dan besarnya belum diukur, sehingga urutan baru tidak pasti.
+**Kunci: A.** Bulan benda alami yang memantulkan cahaya, sedangkan lampu menyala merupakan sumber buatan.
 
-## 62. Sulit
+## 62. Sulit — ID 60964
 
-Pada layar petak, bayangan kartu A menutup 6 petak dan B menutup 5 petak. Ketika keduanya dipasang, gabungan daerah gelap tepat 8 petak. Banyak petak yang tertutup oleh KEDUA bayangan ialah ....
+Di perpustakaan, enam halaman membahas cahaya dan lima membahas warna. Tiga halaman membahas kedua topik. Berapa halaman berbeda yang membahas sedikitnya salah satu topik?
 
-A. 2 petak
-B. 11 petak
-C. 3 petak
-D. 5 petak
+- **A.** 11
+- **B.** 3
+- **C.** 8
+- **D.** 6
 
-**Kunci: C.** Jumlah enam dan lima adalah sebelas hitungan. Daerah gabungan hanya delapan karena petak pertemuan dihitung dua kali pada penjumlahan pertama. Tiga hitungan berlebih berarti tiga petak merupakan pertemuan kedua bayangan.
+**Kunci: C.** Jumlah 6 + 5 menghitung tiga halaman dua kali. Jadi halaman berbeda berjumlah 11 - 3 = 8.
 
-## 63. Sulit
+## 63. Sulit — ID 60966
 
-Ada tiga senter A/B/C. Uji pendahuluan memastikan tepat satu senter membentuk bercak X, dua lainnya tidak; masing-masing dapat dimatikan sendiri. Mula-mula ketiganya menyala. Cara yang menjamin menemukan sumber X dengan paling banyak DUA percobaan ialah ....
+Sebuah kartu tanpa nama berisi dua keterangan: “tidak menghasilkan cahaya sendiri” dan “tampak terang saat menerima cahaya”. Kandidat P lampu menyala, Q Bulan, R cermin. Dari keterangan itu, mana yang masih mungkin?
 
-A. matikan ketiganya bersama-sama lalu pilih yang paling dekat
-B. matikan A sendiri; jika X tetap ada langsung pilih C
-C. matikan A sendiri; bila X tetap ada, nyalakan A kembali lalu matikan B sendiri
-D. matikan A dan B bersamaan; jika X hilang langsung pilih A
+- **A.** P saja.
+- **B.** P atau Q.
+- **C.** Q atau R.
+- **D.** R saja.
 
-**Kunci: C.** Jika mematikan A menghilangkan X, sumbernya A. Jika tidak, sumber tinggal B atau C; mematikan B pada keadaan awal membedakan keduanya. Satu percobaan dengan hasil ada/hilang tidak cukup memisahkan ketiga kandidat dalam semua keadaan.
+**Kunci: C.** Bulan maupun cermin dapat memantulkan cahaya tanpa memancarkan cahaya sendiri. Lampu yang menyala tidak cocok.
 
-## 64. Sulit
+## 64. Sulit — ID 60968
 
-Tiga benda menghasilkan catatan berikut ketika diputar sesuai petunjuk: P selalu bersiluet bundar, Q mula-mula bundar lalu menjadi garis tipis jika diputar seperempat putaran, R mula-mula persegi lalu tetap tidak bundar. Benda tersembunyi memberi siluet bundar pada dua posisi, dengan posisi kedua tepat seperempat putaran dari pertama. Kandidat yang sesuai dengan catatan ialah ....
+Tiga bahan P, Q, R memiliki tiga sifat berbeda: bening, tembus sebagian, tidak tembus. Pada tabel lama P ditulis tidak tembus, Q bening, R tembus sebagian. Tidak satu label pun benar. Catatan yang benar menyebut P memperlihatkan tulisan jelas. Apa label Q dan R?
 
-A. Q saja
-B. Q dan R
-C. P saja
-D. P dan Q
+- **A.** Q tidak tembus, R tembus sebagian.
+- **B.** Q bening, R tidak tembus.
+- **C.** Q tembus sebagian, R tidak tembus.
+- **D.** Q tembus sebagian, R bening.
 
-**Kunci: C.** Posisi pertama menyingkirkan R tetapi belum membedakan P dan Q. Posisi kedua yang ditentukan seperempat putaran menyingkirkan Q, karena pada catatan Q seharusnya tampak tipis. Kedua bukti bersama mengarah pada P.
+**Kunci: C.** P benar-benar bening. R tidak boleh tembus sebagian karena label lama salah; tersisa tidak tembus untuk R dan tembus sebagian untuk Q.
 
-## 65. Sulit
+## 65. Sulit — ID 60970
 
-Panjang bayangan P belum diketahui tepat, tetapi dipastikan 5–7 cm. Bayangan Q pasti 3–4 cm. Keduanya ditempatkan berjajar tanpa tumpang tindih pada bingkai. Lebar bingkai PALING KECIL yang menjamin keduanya selalu muat ialah ....
+Di buku P ada 10 gambar, 7 menunjukkan sumber cahaya. Di buku Q ada 8 gambar, 7 menunjukkan sumber cahaya. Semua gambar lain menunjukkan benda pemantul. Bagaimana perbandingannya?
 
-A. 10 cm
-B. 9 cm
-C. 8 cm
-D. 11 cm
+- **A.** Q memiliki lebih banyak sumber cahaya.
+- **B.** P dan Q memiliki jumlah pemantul sama.
+- **C.** P memiliki dua sumber cahaya lebih banyak.
+- **D.** Sumber cahaya sama banyak; P punya dua gambar pemantul lebih banyak.
 
-**Kunci: D.** Kasus terpanjang yang masih sesuai data adalah P tujuh dan Q empat, jumlah sebelas. Bingkai sepuluh gagal pada kemungkinan itu. Memakai jumlah batas bawah delapan tidak menjamin muat untuk seluruh kemungkinan.
+**Kunci: D.** P mempunyai 3 pemantul; Q mempunyai 1. Sumber cahaya sama-sama 7.
 
-## 66. Sulit
+## 66. Sulit — ID 60972
 
-Bingkai adegan pertama muat bayangan paling panjang 5 cm; adegan kedua semula memerlukan sedikitnya 8 cm. Tempat boneka tidak boleh diganti di tengah acara. Data uji: tempat A menghasilkan 3–5 cm pada adegan pertama dan DUA KALI panjang itu pada kedua; B tepat 4 cm lalu 7 cm; C tepat 6 cm lalu 9 cm. Hanya batas minimum bingkai kedua boleh diturunkan. Penurunan paling kecil yang menjamin ada satu tempat memenuhi ialah ....
+Reno menemukan tiga foto: P lampu menyala, Q Bulan terang, R benda putih tanpa keterangan. Ia menyatakan semua benda pada foto menghasilkan cahaya sendiri. Apa penilaian paling teliti?
 
-A. turunkan dari 8 ke 7 cm dan pilih A untuk semua kemungkinan
-B. tetap 8 cm dan pilih C
-C. turunkan dari 8 ke 7 cm dan pilih B
-D. tetap 8 cm dan pilih A untuk semua kemungkinan
+- **A.** P dan Q sumber; R pasti pemantul.
+- **B.** Ketiganya pasti sumber cahaya.
+- **C.** P memang sumber; Q bukan sumber; R belum cukup dijelaskan.
+- **D.** P dan R pasti bukan sumber; Q sumber.
 
-**Kunci: C.** A dapat memberi tiga pada pertama dan enam pada kedua, jadi belum menjamin delapan atau tujuh. B sudah muat pada pertama dan hanya kurang satu dari kebutuhan kedua. C gagal pada bingkai pertama yang tidak boleh diubah. Penurunan satu menjadi tujuh dengan B cukup, sedangkan tanpa penurunan belum ada tempat yang dijamin sesuai.
+**Kunci: C.** Lampu menyala memancarkan cahaya; Bulan memantulkan cahaya Matahari. Untuk R, warna putih saja belum cukup menentukan peran cahaya.
 
-## 67. Sulit
+## 67. Sulit — ID 60974
 
-Enam petak bernomor 1–6 harus menjadi gelap. Kartu P menutup 1/2/3, Q menutup 3/4, R menutup 4/5/6. Hanya dua kartu boleh dipasang, dan tidak boleh menambah lubang. Pasangan yang menutup semua petak ialah ....
+Bacaan A membahas sumber alami dan buatan. B membahas pemantulan. C membahas bahan bening dan pemantulan. D membahas bahan tembus sebagian dan sumber buatan. Jika pembaca memilih dua bacaan yang mencakup sumber alami, bahan bening, serta pemantulan, pasangan mana yang memenuhi?
 
-A. P dan Q
-B. Q dan R
-C. P dan R
-D. dua kartu Q
+- **A.** A dan B
+- **B.** B dan D
+- **C.** A dan C
+- **D.** C dan D
 
-**Kunci: C.** Petak satu dan dua hanya ditutup P, sehingga P perlu dipilih. Petak lima dan enam hanya ditutup R, sehingga R juga perlu. Gabungannya menutup seluruh satu sampai enam; tumpukan Q tidak menggantikan kedua ujung itu.
+**Kunci: C.** Sumber alami hanya ada pada A, bahan bening hanya pada C. C sekaligus membahas pemantulan.
 
-## 68. Sulit
+## 68. Sulit — ID 60976
 
-Pada layar terlihat satu daerah gelap berbentuk persegi. Guru mengangkat kartu A dan bentuk itu tetap sama; setelah A dikembalikan, guru mengangkat kartu B dan bentuk tetap sama juga. Tidak ada penghalang lain. Rencana yang membedakan dugaan “hanya A yang menghalangi” dari “A dan B menutup daerah yang sama” ialah ....
+Dua dugaan muncul: “semua benda mengilap menghasilkan cahaya” dan “semua sumber cahaya berasal dari alam”. Pasangan contoh yang membantah keduanya adalah ...
 
-A. gunakan hasil angkat B saja untuk memastikan B satu-satunya penghalang
-B. gunakan hasil ketika A diangkat: daerah tetap gelap menunjukkan B juga menghalangi; hasil angkat B memastikan A juga menghalangi
-C. anggap kedua pengangkatan membuktikan A dan B sama-sama bening
-D. gunakan jumlah bentuk gelap saja, sehingga satu bentuk pasti berasal dari satu kartu
+- **A.** Matahari dan bintang
+- **B.** cermin biasa dan lampu listrik menyala
+- **C.** Bulan dan cermin biasa
+- **D.** lampu listrik menyala dan Matahari
 
-**Kunci: B.** Saat A diangkat, B masih ada dan daerah tetap gelap, sehingga dugaan hanya A tidak cocok. Saat B diangkat, A masih mampu menghalangi daerah itu. Kedua percobaan menunjukkan penutupan yang saling menggantikan, meskipun satu foto awal tidak memperlihatkan dua bentuk terpisah.
+**Kunci: B.** Cermin mengilap tetapi bukan sumber cahaya. Lampu listrik menyala merupakan sumber buatan.
 
-## 69. Sulit
+## 69. Sulit — ID 60978
 
-Empat jenis sampel dalam permainan mempunyai tiga ciri berurutan: meloloskan cahaya/tulisan jelas/menyala tanpa lampu luar. P: ya/ya/tidak; Q: ya/tidak/tidak; R: tidak/tidak/tidak; S: tidak/tidak/ya. Catatan X berbunyi ya/ya/ya, tetapi tepat SATU hasil salah. Jenis X dan hasil yang perlu diperbaiki ialah ....
+Empat kartu katalog diberi kode: P bening/bukan sumber, Q tembus sebagian/bukan sumber, R tidak tembus/bukan sumber, S tidak tembus/sumber. Label X adalah “tidak tembus, sumber”. Tetapi catatan asli menyebut X meneruskan cahaya dengan tulisan jelas. Kedua label X harus diperbaiki. Kode yang sesuai ialah ...
 
-A. R; hasil meloloskan cahaya harus tidak
-B. Q; hasil tulisan jelas harus tidak
-C. P; hasil menyala tanpa lampu luar harus tidak
-D. S; hasil tulisan jelas harus tidak
+- **A.** Q
+- **B.** R
+- **C.** P
+- **D.** S
 
-**Kunci: C.** P berbeda dari catatan hanya pada ciri ketiga. Q berbeda pada ciri kedua dan ketiga; R pada ketiganya; S pada ciri pertama dan kedua. Karena tepat satu salah, hanya P cocok setelah satu koreksi. Melihat satu ciri saja tidak cukup mengaudit seluruh catatan.
+**Kunci: C.** Tulisan jelas menunjukkan bening. Mengubah dua label berarti X bukan sumber dan bukan tidak tembus. Hanya P cocok.
 
-## 70. Sulit
+## 70. Sulit — ID 60980
 
-Denah menggunakan utara di atas. Lampu mula-mula di barat tiang sehingga bayangan ke timur. Lampu kemudian dipindah seperempat putaran SEARAH jarum jam mengelilingi tiang, dan tetap mengarah ke tiang. Arah bayangan yang baru ialah ....
+Gambar pertama diberi keterangan “daun mangga”; gambar kedua “daun jambu”; keduanya mempunyai siluet oval. Gambar ketiga berwarna hitam saja dan tanpa nama. Dua klaim muncul: I siluet oval selalu daun mangga; II semua siluet hitam selalu berasal dari benda hitam. Penilaian yang tepat?
 
-A. barat
-B. selatan
-C. timur
-D. utara
+- **A.** I benar dan II benar.
+- **B.** I terbantah oleh daun jambu; II tidak terbukti dari warna siluet.
+- **C.** I benar tetapi II tidak terbukti.
+- **D.** I tidak terbantah dan II pasti salah karena gambar ketiga hitam.
 
-**Kunci: B.** Urutan searah jarum jam dari barat menuju utara. Setelah lampu di utara, bayangan menjauhi lampu menuju selatan. Memutar posisi lampu perlu diikuti dengan mencari arah yang berlawanan, bukan menyamakan arah keduanya.
+**Kunci: B.** Daun jambu pada contoh mempunyai siluet oval, membantah I. Siluet tidak menunjukkan warna asli, sehingga II tidak dapat disimpulkan dari tiga gambar itu.
 
-## 71. Sulit
+## 71. Sulit — ID 60982
 
-Pada dua uji awal, kartu dan layar tetap. Ada dua lampu P dan Q, dan jaraknya dapat berbeda. Uji 1: P pada tanda dekat memberi bayangan 8; uji 2: Q pada tanda jauh memberi bayangan 5. Untuk memisahkan pengaruh lampu yang dipakai dari jarak, satu uji tambahan yang paling berguna ialah ....
+Santi mempunyai lima kartu benda: Matahari, lampu menyala, Bulan, cermin, dan sendok. Ia memilih satu sumber cahaya dan satu benda bukan sumber. Berapa pasangan berbeda yang dapat dipilih?
 
-A. Q pada tanda jauh tetapi kartu diperbesar
-B. P pada tanda dekat tetapi layar digeser
-C. P dan Q dinyalakan bersama pada dua tanda
-D. Q pada tanda dekat, dengan keadaan lain sama
+- **A.** 5 pasangan
+- **B.** 4 pasangan
+- **C.** 10 pasangan
+- **D.** 6 pasangan
 
-**Kunci: D.** Q pada tanda dekat dapat dibandingkan dengan P dekat untuk membandingkan lampu pada jarak sama, dan dengan Q jauh untuk membandingkan jarak pada lampu sama. Mengubah ukuran kartu atau layar tidak memberi pasangan pembanding tersebut.
+**Kunci: D.** Sumber ada dua; bukan sumber ada tiga. Setiap sumber dapat dipasangkan dengan tiga lainnya, sehingga 2 × 3 = 6.
 
-## 72. Sulit
+## 72. Sulit — ID 60984
 
-Rekaman menampilkan dua foto boneka pada layar: bentuk gelap berada di kiri, kemudian kanan. Di sela kedua foto, lampu dimatikan dan boneka boleh dipindah. Pernyataan yang dapat dipastikan dari dua foto itu ialah ....
+Siluet P dan Q sama-sama berbentuk bundar. Keterangan P menyebut cakram; Q menyebut bola. R hanya menunjukkan siluet bundar tanpa keterangan. Manakah yang diketahui dari tiga gambar itu?
 
-A. boneka pasti tidak berpindah karena lampu sempat mati
-B. letak bayangan pada dua saat berbeda, tetapi jalur bayangan selama lampu mati tidak terekam
-C. bayangan pasti bergerak terus melewati semua titik di antara keduanya
-D. bayangan pasti melompati ruang saat lampu menyala
+- **A.** R pasti bola karena siluet bundar.
+- **B.** P dan Q berbeda bentuk benda meski siluetnya sama; bentuk benda R belum pasti.
+- **C.** Ketiga benda pasti cakram.
+- **D.** P dan Q pasti memiliki massa sama.
 
-**Kunci: B.** Foto memberikan posisi pada dua saat saja. Ketika sumber mati, bayangan yang dibentuk sumber itu tidak tampak sehingga jalur pergerakan tidak dapat dipastikan. Dua posisi bukan rekaman seluruh kejadian di antaranya.
+**Kunci: B.** Cakram dan bola merupakan benda berbeda yang dapat tampak bundar. Siluet R belum cukup untuk membedakan bentuk asal.
 
-## 73. Sulit
+## 73. Sulit — ID 60986
 
-Dalam satu putaran uji, bayangan memanjang dari 4 menjadi 9 cm lalu memendek menjadi 6 cm. Jika yang dihitung adalah seluruh perubahan panjang tanpa saling menghapus, hasil dan perubahan bersihnya ialah ....
+Di galeri, setiap gambar sumber cahaya mendapat dua bintang kecil pada judul, sedangkan gambar pemantul mendapat satu. Ada enam gambar dan sepuluh bintang kecil. Berapa gambar sumber cahaya?
 
-A. seluruh perubahan 8 cm, perubahan bersih bertambah 2 cm
-B. seluruh perubahan 2 cm, perubahan bersih bertambah 8 cm
-C. seluruh perubahan 8 cm, perubahan bersih berkurang 2 cm
-D. seluruh perubahan 15 cm, perubahan bersih bertambah 2 cm
+- **A.** 4
+- **B.** 2
+- **C.** 3
+- **D.** 5
 
-**Kunci: A.** Pertama panjang bertambah lima, kemudian berkurang tiga. Seluruh besar perubahan adalah lima ditambah tiga, yaitu delapan. Dari awal empat ke akhir enam, perubahan bersihnya hanya bertambah dua.
+**Kunci: A.** Enam gambar masing-masing memberi sedikitnya satu bintang. Empat bintang tambahan berasal dari empat gambar sumber.
 
-## 74. Sulit
+## 74. Sulit — ID 60988
 
-Layar memiliki sasaran A/B/C/D yang harus ditutup. P menutup A/B dengan biaya 3 token, Q menutup C/D biaya 3, R menutup A/C biaya 2, S menutup B/D biaya 5. Hanya DUA kartu dipilih. Pasangan penutup lengkap berbiaya paling kecil ialah ....
+Ada tujuh kartu benda. Tiga kartu menunjukkan sumber cahaya alami; dua sumber buatan; satu benda yang hanya memantulkan cahaya; satu tanpa keterangan. Berapa banyak kartu yang mungkin menunjukkan sumber cahaya, bergantung pada kartu tanpa keterangan itu?
 
-A. Q dan S, 8 token
-B. P dan Q, 6 token
-C. R dan S, 7 token
-D. P dan R, 5 token
+- **A.** 4 atau 5 kartu
+- **B.** 5 atau 6 kartu
+- **C.** 6 atau 7 kartu
+- **D.** Tepat 7 kartu
 
-**Kunci: B.** P/Q serta R/S sama-sama menutup empat sasaran, tetapi biayanya enam dan tujuh. P/R tidak menutup D meskipun lebih murah; Q/S tidak menutup A. Membandingkan biaya perlu dilakukan setelah memeriksa cakupan lengkap.
+**Kunci: B.** Lima kartu pasti sumber. Kartu terakhir dapat merupakan sumber atau bukan, sehingga jumlahnya paling sedikit lima dan paling banyak enam.
 
-## 75. Sulit
+## 75. Sulit — ID 60990
 
-Dua kartu datar diuji terpisah dengan lampu dan layar sama. A dan B masing-masing membentuk bayangan persegi panjang. Ketika diputar seperempat putaran pada bidangnya, A tetap berbayangan panjang 6 cm dan lebar 3 cm tetapi bertukar arah; B juga bertukar arah dengan ukuran 4 cm dan 2 cm. Guru ingin menempatkan dua bayangan tanpa bertumpuk dalam bingkai lebar 5 cm, tinggi 6 cm. Susunan yang pasti muat dari data ini ialah ....
+Di album, tiga kelompok sudah diberi judul alami, buatan, dan pemantul. Namun semua label salah pada tiga gambar: Matahari, lampu menyala, Bulan. Urutan label lama adalah pemantul, alami, buatan. Apa urutan label yang benar?
 
-A. A tegak lebar 3 tinggi 6, B mendatar lebar 4 tinggi 2, berjajar
-B. A tegak lebar 3 tinggi 6, B tegak lebar 2 tinggi 4, ditumpuk atas–bawah
-C. A mendatar lebar 6 tinggi 3, B tegak lebar 2 tinggi 4, berjajar
-D. A tegak berukuran lebar 3 tinggi 6, B tegak lebar 2 tinggi 4, berjajar
+- **A.** buatan, pemantul, alami
+- **B.** pemantul, buatan, alami
+- **C.** alami, pemantul, buatan
+- **D.** alami, buatan, pemantul
 
-**Kunci: D.** Berjajar dua bayangan tegak memerlukan lebar tiga ditambah dua, tepat lima, dan tinggi terbesar enam. Memiringkan A hingga lebar enam langsung melampaui bingkai; memendatarkan B membuat jumlah lebar tujuh. Menumpuk atas–bawah dua bayangan tegak perlu tinggi sepuluh. Dua ukuran dan cara penyusunan sama-sama perlu dicek.
+**Kunci: D.** Matahari sumber alami, lampu menyala sumber buatan, Bulan pemantul.
 
-## 76. Sulit
+## 76. Sulit — ID 60992
 
-Dua lampu kecil L dan M masing-masing membentuk satu bayangan pada dua layar terpisah, satu di kiri dan satu di kanan. Percobaan mematikan L membuat bayangan kiri hilang; mematikan M membuat bayangan kanan hilang. Ketika hanya bayangan kanan terlihat, rencana menampilkan hanya bayangan kiri ialah ....
+Ada empat keterangan: K “menghasilkan cahaya”, L “mengembalikan cahaya yang datang”, M “meneruskan cahaya dengan gambar jelas”, N “meneruskan cahaya tetapi gambar samar”. Urutan label bagi L, N, K adalah ...
 
-A. nyalakan L dan matikan M
-B. matikan keduanya
-C. nyalakan M dan matikan L
-D. nyalakan L tanpa mematikan M
+- **A.** pemantulan, tembus sebagian, sumber cahaya
+- **B.** sumber cahaya, bening, pemantulan
+- **C.** pemantulan, bening, sumber cahaya
+- **D.** tembus sebagian, sumber cahaya, bening
 
-**Kunci: A.** Data menghubungkan L dengan bayangan kiri, M dengan kanan. Keadaan awal berarti M menyala dan L tidak. Menukar bayangan tunggal perlu menyalakan L sekaligus mematikan M; satu perubahan saja dapat memberi dua bayangan atau tidak ada.
+**Kunci: A.** L mendefinisikan pantulan, N sifat tembus sebagian, K sumber cahaya.
 
-## 77. Sulit
+## 77. Sulit — ID 60994
 
-Penghalang yang sama dengan lampu dan layar tetap diuji di tiga tempat. Catatan asli menyebut A lebih dekat lampu daripada B, dan B lebih dekat daripada C. Panjang bayangan ditulis A 4 cm, B 7 cm, C 10 cm. Tepat DUA label tempat pada angka tertukar. Perbaikan yang sesuai dengan pengaruh jarak ialah ....
+Sebuah tabel mencatat 7 gambar sumber alami, 4 sumber buatan, 3 pemantul. Pemeriksa menemukan dua dari tujuh gambar alami sebenarnya lampu buatan. Setelah diperbaiki, jumlah tiap kelompok adalah ...
 
-A. tukar label B dan C, sehingga A 4, B 10, C 7
-B. tukar label A dan C, sehingga A 10, B 7, C 4
-C. biarkan semua label karena jumlah ketiga panjang sama
-D. tukar label A dan B, sehingga A 7, B 4, C 10
+- **A.** 7, 6, 1
+- **B.** 5, 6, 3
+- **C.** 5, 4, 5
+- **D.** 6, 5, 3
 
-**Kunci: B.** Urutan tempat dari dekat lampu adalah A/B/C, sehingga bayangan seharusnya berurutan besar ke kecil. Menukar A dan C memberi sepuluh, tujuh, empat yang sesuai. Dua pertukaran lain masih melanggar urutan, walaupun jumlah ukurannya tidak berubah.
+**Kunci: B.** Dua gambar beralih dari alami ke buatan. Pemantul tetap tiga; total empat belas tidak berubah.
 
-## 78. Sulit
+## 78. Sulit — ID 60996
 
-Pada model rancangan boneka kertas, setiap 1 petak tinggi benda memberi 3 petak bayangan di tempat P, atau 2 petak bayangan di Q. X tinggi 2 petak tetap di P, Y tinggi 4 petak tetap di Q. Keduanya ingin dibuat berbayangan sama panjang dengan hanya MENAMBAH tinggi dalam petak utuh, tanpa mengurangi atau memindahkan. Penambahan paling sedikit ialah ....
+Tiga kartu tidak bernama: P “memantulkan cahaya”, Q “menghasilkan cahaya”, R “berwarna putih”. Dalam katalog, syarat untuk disebut pemantul saja ialah tidak menghasilkan cahaya sendiri. Mana yang sudah pasti tidak memenuhi syarat pemantul saja?
 
-A. X 2 petak dan Y 2 petak, total 4
-B. X 2 petak dan Y 1 petak, total 3
-C. X 1 petak dan Y 2 petak, total 3
-D. X 0 petak dan Y 1 petak, total 1
+- **A.** Q saja
+- **B.** P dan Q
+- **C.** Q dan R
+- **D.** P dan R
 
-**Kunci: A.** Bayangan X mula-mula enam, lalu dapat menjadi sembilan, dua belas, lima belas dengan menambah tinggi. Bayangan Y mula-mula delapan, lalu dapat menjadi sepuluh, dua belas, empat belas. Panjang bersama pertama yang dapat dicapai tanpa mengurangi ialah dua belas. Tinggi X menjadi empat dan Y menjadi enam, sehingga masing-masing perlu ditambah dua petak, total empat.
+**Kunci: A.** Q jelas memancarkan cahaya, sehingga bukan pemantul saja. P belum menyatakan apakah juga memancarkan, R hanya menyatakan warna.
 
-## 79. Sulit
+## 79. Sulit — ID 60998
 
-Dalam permainan cahaya, dua layar kecil menampilkan huruf dari sisi berbeda. Kartu dibalik sehingga urutan kiri–kanan huruf terbalik, lalu guru menutup satu huruf PALING KIRI dari tampilan baru. Tampilan awal ABCD. Tampilan akhir ialah ....
+Di pameran terdapat contoh P bening, Q tembus sebagian, R tidak tembus, S bening. Seorang anak memilih dua contoh dari kelompok berbeda tetapi keduanya masih meneruskan cahaya. Berapa pasangan yang memenuhi?
 
-A. BCA
-B. DCB
-C. CBA
-D. ABC
+- **A.** 1 pasangan
+- **B.** 3 pasangan
+- **C.** 2 pasangan
+- **D.** 4 pasangan
 
-**Kunci: C.** Membalik urutan kiri–kanan ABCD memberi DCBA. Huruf paling kiri pada tampilan baru adalah D. Menutup D menyisakan CBA; menutup A sebelum pembalikan akan memberi hasil lain.
+**Kunci: C.** P atau S dapat dipasangkan dengan Q. P-S satu kelompok; R tidak tembus. Ada dua pasangan.
 
-## 80. Sulit
+## 80. Sulit — ID 61000
 
-Pada kotak model ada empat jalur cahaya sejajar A/B/C/D. Kartu P berlubang pada A/B/C; Q pada A/B/D; R pada B/C/D. Semua lubang tepat sejajar dengan jalur bernama sama. Jika dua kartu ditumpuk, cahaya hanya lolos pada jalur yang berlubang pada KEDUANYA. Untuk menyisakan tepat A dan B terang, pasangan yang dipilih ialah ....
+Dua pernyataan ialah I “semua bahan yang meneruskan cahaya memperlihatkan tulisan jelas”, II “semua benda terang merupakan sumber cahaya”. Mana contoh yang membantah masing-masing secara berurutan?
 
-A. P dan Q
-B. Q dan R
-C. P dan R
-D. dua kartu P
+- **A.** Kertas tembus sebagian dan Bulan.
+- **B.** Kaca bening dan Matahari.
+- **C.** Bulan dan lampu menyala.
+- **D.** Kertas tidak tembus cahaya dan Matahari.
 
-**Kunci: A.** P dan Q memiliki lubang bersama A/B saja. P dan R menyisakan B/C, Q dan R B/D, sedangkan dua P tetap meloloskan A/B/C. Tumpukan ini memakai pertemuan lubang, bukan gabungan semua lubang yang ada pada satu kartu.
+**Kunci: A.** Bahan tembus sebagian dapat meneruskan cahaya tetapi tulisan samar. Bulan terlihat terang karena pantulan, bukan sumber cahaya sendiri.
 
-## 81. Sulit
+## 81. Sulit — ID 61002
 
-Batas sebuah bingkai adalah 8 cm. Penggaris uji dilaporkan memberi panjang bayangan P 6 cm, Q 9 cm, R 7 cm. Kemudian diketahui semua angka pada penggaris itu terbaca 2 cm LEBIH BESAR daripada panjang sebenarnya. Bayangan yang sebenarnya muat ialah ....
+Ada lima gambar benda: dua bening, satu tembus sebagian, satu tidak tembus, satu tanpa label. Setelah gambar tanpa label ditambahkan ke salah satu kelompok, jumlah benda yang meneruskan cahaya menjadi empat. Gambar itu mungkin memiliki sifat apa?
 
-A. P dan R saja
-B. P saja
-C. P,Q,dan R
-D. Q saja
+- **A.** Tidak tembus saja.
+- **B.** Bening saja.
+- **C.** Bening atau tembus sebagian.
+- **D.** Tembus sebagian saja.
 
-**Kunci: C.** Panjang benar diperoleh dengan mengurangi dua: P empat, Q tujuh, R lima. Ketiganya tidak melebihi delapan. Q yang semula terlihat gagal ternyata memenuhi setelah kesalahan ukur yang sama diperbaiki.
+**Kunci: C.** Tiga gambar awal meneruskan cahaya. Agar menjadi empat, gambar terakhir juga harus meneruskan cahaya, tetapi belum diketahui kelas bening atau tembus sebagian.
 
-## 82. Sulit
+## 82. Sulit — ID 61004
 
-Seorang anak melaporkan layar 12 petak seluruhnya gelap. Kartu A pasti menutup 6 petak dan B 4 petak; tidak ada penghalang lain, serta setiap kartu hanya menutup jumlah itu. Penilaian yang benar ialah ....
+Tujuh gambar dalam majalah menunjukkan sumber cahaya, lima menunjukkan pemantul biasa. Keterangan menyatakan semua gambar berada pada tepat satu dari dua kelompok. Jika ada klaim 14 gambar seluruhnya, apa yang perlu diperiksa?
 
-A. laporan 12 petak pasti benar karena 6 lebih besar daripada 4
-B. laporan tidak dapat diperiksa walaupun batas jumlah kedua kartu diketahui
-C. laporan 12 petak pasti benar jika dua kartu bertumpuk tepat
-D. laporan 12 petak tidak mungkin; bahkan tanpa tumpang tindih jumlahnya paling banyak 10
+- **A.** Klaim kelompok sumber, sebab harus selalu lebih banyak dari 7.
+- **B.** Tidak ada yang perlu diperiksa, 7 dan 5 berarti 14.
+- **C.** Jumlah pemantul pasti juga 7.
+- **D.** Klaim total, sebab dua kelompok hanya berjumlah 12.
 
-**Kunci: D.** Jumlah gabungan tidak dapat melebihi enam ditambah empat. Tumpang tindih justru mengurangi banyak petak berbeda yang tertutup. Jadi dua belas tidak sesuai data bahkan pada keadaan paling luas.
+**Kunci: D.** Tujuh ditambah lima adalah dua belas. Karena dua kelompok mencakup semua gambar, klaim empat belas tidak konsisten.
 
-## 83. Sulit
+## 83. Sulit — ID 61006
 
-Bayangan harus berpindah dari petak 1 ke petak 7. Satu perubahan posisi alat pada model menggeser bayangan tepat 2 petak ke kanan atau tepat 1 petak ke kiri. Tidak boleh keluar petak 1–7. Penilaian tentang mencapai tujuan sesudah tepat 4 perubahan ialah ....
+Nama Matahari, cermin, dan lampu menyala akan dipasangkan dengan label alami, buatan, dan pemantul saja. Dua dari tiga label lama tertukar. Matahari telah berlabel alami, cermin berlabel buatan. Pertukaran yang dibutuhkan ialah ...
 
-A. empat gerak kanan 2 mencapai 7 tanpa keluar batas
-B. dua gerak kanan 2 dan dua kiri 1 mencapai 7
-C. tidak ada susunan tepat 4 perubahan yang mencapai 7
-D. tiga gerak kanan 2 dan satu kiri 1 mencapai 7
+- **A.** Tukar label Matahari dan cermin.
+- **B.** Tukar label Matahari dan lampu menyala.
+- **C.** Tukar label cermin dan lampu menyala.
+- **D.** Ketiga label harus berputar.
 
-**Kunci: C.** Dua gerak kanan dan dua kiri hanya menggeser dua petak ke kanan. Tiga gerak kanan dan satu kiri menggeser lima petak, masih kurang satu dari kebutuhan enam. Empat gerak kanan menggeser delapan, terlalu jauh. Dengan kanan lebih sedikit hasilnya lebih ke kiri, sehingga tidak ada susunan tepat empat yang menggeser enam. Tiga gerak kanan saja mencapai tujuh, tetapi jumlahnya bukan empat.
+**Kunci: C.** Matahari sudah benar. Cermin adalah pemantul, sehingga label buatan miliknya harus ditukar dengan label pemantul milik lampu.
 
-## 84. Sulit
+## 84. Sulit — ID 61008
 
-Dua bayangan bertumpuk. A menutup 7 petak, B 5 petak, dan pertemuannya belum terlihat jelas tetapi diketahui sedikitnya 2 dan paling banyak 4 petak. Banyak petak gelap berbeda yang mungkin ialah ....
+Album memuat 8 gambar benda langit dan 6 gambar sumber cahaya alami. Di antara kedua kelompok, 4 gambar masuk keduanya. Berapa gambar berbeda yang terhitung dalam gabungan kedua kelompok?
 
-A. 2 sampai 4 petak
-B. 12 sampai 16 petak
-C. tepat 12 petak
-D. 8 sampai 10 petak
+- **A.** 14
+- **B.** 8
+- **C.** 12
+- **D.** 10
 
-**Kunci: D.** Jumlah dua hitungan dua belas, lalu kurangi pertemuan yang terhitung dua kali. Jika pertemuan empat, gabungannya delapan; jika dua, gabungannya sepuluh. Tidak diketahui satu angka pasti, tetapi rentangnya dapat dibatasi.
+**Kunci: D.** Delapan tambah enam kurang empat gambar yang terhitung ganda menghasilkan sepuluh.
 
-## 85. Sulit
+## 85. Sulit — ID 61010
 
-Hipotesis H menyebut ukuran bayangan hanya bergantung besar benda, bukan jaraknya. Hipotesis J menyebut jarak juga dapat berpengaruh. Uji mana yang benar-benar dapat membedakan H dan J?
+Dua bentuk dalam ensiklopedia sama-sama siluet bundar. Satu merupakan gambar kelereng biru, yang lain cakram hijau. Dapatkah kedua contoh membantah aturan “benda dengan siluet sama selalu memiliki bentuk dan warna asli sama”?
 
-A. satu benda difoto dua kali pada posisi sama tanpa perubahan
-B. benda sama dipindah antara dua tempat dengan lampu dan layar tetap; bandingkan ukurannya
-C. lampu dimatikan sebelum semua pengukuran
-D. dua benda berbeda diuji pada dua jarak berbeda lalu hasilnya disatukan
+- **A.** Tidak, karena keduanya pasti berbentuk bola.
+- **B.** Ya, bentuk serta warnanya berbeda meski siluet sama.
+- **C.** Tidak, karena warna siluet selalu menentukan warna asli.
+- **D.** Ya, tetapi hanya karena keduanya memiliki massa yang sama.
 
-**Kunci: B.** Ukuran benda yang sama mengendalikan faktor yang disebut H. Jika ukuran bayangan berubah ketika jarak saja berubah, hasil menentang H dan mendukung adanya pengaruh jarak seperti J. Dua benda berbeda pada dua jarak membuat kedua penyebab tercampur.
+**Kunci: B.** Kelereng dan cakram berbeda bentuk, biru dan hijau berbeda warna. Keduanya tetap bisa digambarkan dengan siluet bundar.
 
-## 86. Sulit
+## 86. Sulit — ID 61012
 
-Ada empat calon benda dengan tampilan depan/samping: P bulat/bulat,Q bulat/kotak,R kotak/bulat,S kotak/kotak. Setiap pengamatan hanya dari SATU arah dan hasilnya salah satu bentuk tersebut. Banyak pengamatan paling sedikit untuk selalu mengenali benda ialah ....
+Empat kartu P, Q, R, S memiliki dua ciri pada katalog. P alami dan sumber, Q buatan dan sumber, R alami dan pemantul, S buatan dan pemantul. Nisa tahu sebuah kartu bertuliskan “buatan”; setelah membaca bagian perannya ia menemukan “pemantul”. Kartu mana cocok?
 
-A. 2, satu dari depan dan satu dari samping
-B. 3 karena ada empat benda
-C. 1 dari depan untuk semua benda
-D. 1 dari samping untuk semua benda
+- **A.** S
+- **B.** P
+- **C.** Q
+- **D.** R
 
-**Kunci: A.** Satu arah membagi kandidat menjadi dua pasangan yang belum terpisah. Gabungan dua arah memberi empat pasangan berbeda, sehingga setiap benda dapat dikenali. Tidak perlu tiga ketika dua hasil sudah membedakan semuanya.
+**Kunci: A.** Ciri pertama menyisakan Q dan S. Ciri kedua menyingkirkan Q karena ia sumber cahaya.
 
-## 87. Sulit
+## 87. Sulit — ID 61014
 
-Sebuah layar menerima cahaya dari lampu L dan M. Pada petak X, kartu hanya menghalangi L; pada petak Y, kartu menghalangi keduanya. Dalam model, satu lampu yang sampai memberi 1 tanda terang. Saat kedua lampu hidup, lalu M dimatikan, perubahan pada X/Y ialah ....
+Dua panah pada bagan diberi keterangan: Matahari menghasilkan cahaya; Bulan memantulkan cahaya Matahari. Di bawah bagan, ada kalimat “Bulan merupakan sumber cahaya seperti Matahari”. Manakah bagian yang harus diperbaiki?
 
-A. X tetap 1, Y dari 0 ke 1
-B. X dari 2 ke 1, Y tetap 2
-C. X dari 1 ke 0, Y tetap 0
-D. X tetap 0, Y dari 1 ke 0
+- **A.** Keterangan Matahari saja.
+- **B.** Keterangan Bulan saja.
+- **C.** Kalimat di bawah bagan saja.
+- **D.** Seluruh bagan karena Bulan tidak memantulkan cahaya.
 
-**Kunci: C.** X semula hanya menerima M sehingga bertanda satu. Ketika M mati, X tidak menerima sumber lain. Y sudah tidak menerima kedua lampu sejak awal, sehingga tetap nol. Daerah kurang terang tidak selalu mempunyai penyebab jalur yang sama.
+**Kunci: C.** Kedua keterangan bagan sudah benar. Kesalahan hanya ada pada kalimat yang menyamakan sumber dan pemantul.
 
-## 88. Sulit
+## 88. Sulit — ID 61016
 
-Empat foto menunjukkan bayangan sebuah boneka pada posisi yang diketahui: P kecil di kiri, Q besar di kiri, R besar di kanan, S kecil di kanan. Sumber dipindah ke sisi berlawanan tepat SEKALI, dan sesudah itu ukuran hanya mengecil tanpa membesar lagi. Urutan yang cocok dimulai dari P ialah ....
+Empat contoh mempunyai keterangan: P lampu menyala, Q kaca bening, R cermin, S kertas tembus sebagian. Urutan yang diminta adalah sumber, pemantul, bahan bening, bahan tembus sebagian. Urutannya ...
 
-A. P–Q–R–S
-B. P–S–Q–R
-C. P–R–S–Q
-D. P–Q–S–R
+- **A.** P-R-Q-S
+- **B.** P-Q-R-S
+- **C.** R-P-S-Q
+- **D.** Q-R-S-P
 
-**Kunci: A.** Dari P ke Q ukuran membesar tetapi sisi tetap kiri, sehingga dapat terjadi sebelum pemindahan sumber. Q ke R mengubah sisi sekali. R ke S hanya mengecil. Urutan lain membuat sisi berubah lebih dari sekali atau membesar lagi sesudah perpindahan.
+**Kunci: A.** P mengeluarkan cahaya; R memantulkan; Q meneruskan dengan jelas; S meneruskan dengan gambar samar.
 
-## 89. Sulit
+## 89. Sulit — ID 61018
 
-Bayangan P berukuran 4 petak, Q 6 petak, R 8 petak. Bingkai pertama hanya muat paling banyak 6, bingkai kedua perlu sedikitnya 6. Setiap boneka hanya boleh dipakai sekali. Banyak pasangan terurut boneka untuk bingkai pertama/kedua yang memenuhi ialah ....
+Ada tiga kelompok gambar: dua sumber alami, dua sumber buatan, dan satu pemantul. Satu set pameran berisi tiga gambar, masing-masing tepat satu dari tiap kelompok. Berapa set berbeda yang mungkin?
 
-A. 4 pasangan: P/Q,P/R,Q/Q,Q/R
-B. 2 pasangan: P/Q,Q/R
-C. 3 pasangan: P/Q,P/R,Q/R
-D. 1 pasangan: Q/Q
+- **A.** 5 set
+- **B.** 6 set
+- **C.** 4 set
+- **D.** 8 set
 
-**Kunci: C.** Bingkai pertama dapat memakai P atau Q, bingkai kedua Q atau R. Dari empat pasangan, Q/Q terlarang karena mengulang boneka sama. Tiga pasangan lainnya memenuhi kedua batas dan tidak mengulang.
+**Kunci: C.** Ada dua pilihan sumber alami dan dua sumber buatan, sedangkan pemantul hanya satu. Total 2 × 2 × 1 = 4 set.
 
-## 90. Sulit
+## 90. Sulit — ID 61020
 
-Dalam model, bercak pertama muncul tepat ketika lubang A dan B sama-sama terbuka, selain itu padam. Bercak kedua muncul tepat ketika sedikitnya satu lubang B/C terbuka, selain itu padam. Guru ingin bercak pertama hilang tetapi bercak kedua tetap ada. Semua lubang mula-mula terbuka. Menutup tepat SATU lubang yang memenuhi ialah ....
+Foto pertama “lampu menyala, tampak terang”, kedua “lampu padam, tampak gelap”, ketiga “cermin terkena cahaya, tampak terang”. Dina menyamakan semua benda yang tampak terang dengan sumber cahaya. Foto mana yang menjadi contoh lawan langsung?
 
-A. tidak ada satu lubang yang dapat memenuhi
-B. A saja
-C. A saja atau B saja
-D. C saja
+- **A.** Foto pertama.
+- **B.** Foto kedua.
+- **C.** Foto ketiga.
+- **D.** Foto pertama dan kedua.
 
-**Kunci: C.** Menutup A memutus syarat bercak pertama, sementara B tetap menyalakan kedua. Menutup B juga memutus pertama, tetapi C menjaga kedua. Menutup C membiarkan A/B terbuka sehingga bercak pertama masih muncul. Ada dua cara, bukan satu.
+**Kunci: C.** Cermin tampak terang karena cahaya yang dipantulkan, bukan cahaya yang dihasilkannya. Foto ketiga membantah klaim.
 
-## 91. Sulit
+## 91. Sulit — ID 61022
 
-Pada dua uji terpisah, layar yang sama difoto. Foto P dicetak dua kali lebih besar daripada ukuran asli, foto Q dicetak tanpa pembesaran. Di kertas, bayangan P panjang 10 cm dan Q 7 cm. Perbandingan panjang bayangan ASLI ialah ....
+Tabel galeri memuat tiga kolom: sumber alami 3, buatan 5, pemantul 4. Dua gambar dari sumber buatan ternyata kartu cermin; satu gambar pemantul ternyata lampu menyala. Setelah koreksi dua jenis kesalahan, jumlah sumber alami, buatan, pemantul adalah ...
 
-A. P lebih panjang 3 cm daripada Q
-B. Q lebih panjang 2 cm daripada P
-C. Q lebih panjang 5 cm daripada P
-D. P dan Q sama panjang
+- **A.** 3, 3, 6
+- **B.** 3, 4, 5
+- **C.** 2, 6, 4
+- **D.** 4, 5, 3
 
-**Kunci: B.** P asli lima sentimeter karena cetaknya dua kali lebih besar. Q asli tujuh karena tanpa pembesaran. Selisih fisiknya dua dan urutannya berlawanan dengan panjang pada kertas yang belum dikoreksi.
+**Kunci: B.** Sumber buatan berkurang dua lalu bertambah satu, menjadi empat. Pemantul bertambah dua lalu berkurang satu, menjadi lima. Alami tetap tiga.
 
-## 92. Sulit
+## 92. Sulit — ID 61024
 
-Dalam uji, lampu berada bergiliran di utara/timur/selatan/barat tiang. Empat label arah bayangan A/B/C/D belum terpasang. Catatan memastikan A berlawanan dengan B, C berlawanan dengan D, A bukan timur/barat, dan C bukan utara/selatan. Ketika lampu di utara, label bayangannya B; ketika lampu di timur, labelnya D. Pasangan A/C ialah ....
+Buku menyebut bahan X meneruskan cahaya, Y tidak meneruskan cahaya, Z meneruskan cahaya tetapi membuat rincian samar. Pasangan mana yang sudah pasti berbeda kategori?
 
-A. A selatan, C timur
-B. A utara, C barat
-C. A selatan, C barat
-D. A utara, C timur
+- **A.** X-Z saja
+- **B.** X-Y saja
+- **C.** Semua pasangan pasti berbeda
+- **D.** X-Y dan Y-Z
 
-**Kunci: D.** Lampu utara memberi bayangan selatan sehingga B selatan, maka A utara. Lampu timur memberi bayangan barat sehingga D barat, maka C timur. Petunjuk pasangan berlawanan dan hasil uji harus digabung; tidak cukup menempel nama arah lampu pada label bayangannya.
+**Kunci: D.** Y tidak tembus, Z tembus sebagian. X meneruskan cahaya sehingga berbeda dari Y, tetapi X mungkin tembus sebagian seperti Z.
 
-## 93. Sulit
+## 93. Sulit — ID 61026
 
-Pada layar terdapat dua garis bayangan. Lampu L menghasilkan garis P; lampu M menghasilkan garis Q pada dua layar terpisah. Kedua garis mula-mula panjang 6 cm. Setiap perubahan posisi penghalang pada alat L menambah panjang P 2 cm; pada alat M menambah Q 1 cm. Hanya TIGA perubahan dibagi antara kedua alat. Guru ingin kedua garis sama panjang lagi dan keduanya lebih panjang dari awal. Pembagian perubahan yang memenuhi ialah ....
+Tiga kartu punya dua kolom nama benda dan peran cahaya. P: Matahari, kosong; Q: kosong, pemantul; R: lampu menyala, sumber. Manakah yang dapat dilengkapi dengan pasti tanpa memilih sembarang contoh?
 
-A. dua perubahan L dan satu perubahan M, sehingga keduanya 8 cm
-B. satu perubahan L dan dua perubahan M, sehingga keduanya 8 cm
-C. tiga perubahan L dan nol pada M, sehingga keduanya 12 cm
-D. nol pada L dan tiga pada M, sehingga keduanya 9 cm
+- **A.** Nama Q pasti cermin; peran P belum pasti.
+- **B.** Peran P sebagai sumber; nama Q belum pasti.
+- **C.** P dan Q tidak perlu dilengkapi.
+- **D.** Peran P pemantul; nama Q Matahari.
 
-**Kunci: B.** Kenaikan P per perubahan adalah dua, sehingga satu perubahan L perlu diimbangi dua perubahan M. Itu memakai tepat tiga dan menambah keduanya dua, menjadi delapan. Dua perubahan L menambah empat, tetapi satu M hanya menambah satu, sehingga tidak sama.
+**Kunci: B.** Matahari pasti merupakan sumber, tetapi banyak benda dapat berperan sebagai pemantul; nama Q belum ditentukan.
 
-## 94. Sulit
+## 94. Sulit — ID 61028
 
-Delapan petak harus ditutup. Kartu P menutup 1–4,Q menutup 3–6,R menutup 5–8. Karena satu kartu mungkin dilepas, tiap petak harus tetap tertutup setelah sembarang SATU kartu dilepas. Dengan persediaan tak terbatas untuk tiap jenis, jumlah kartu paling sedikit ialah ....
+Rani membuat tiga halaman: P menjelaskan sumber alami dan pemantul, Q menjelaskan sumber buatan, R menjelaskan sumber buatan dan pemantul. Berapa pilihan pasangan halaman yang bersama-sama membahas sumber alami, sumber buatan, dan pemantul?
 
-A. 5 kartu karena semua jenis wajib dipakai
-B. 2 kartu: P,R
-C. 3 kartu: P,Q,R
-D. 4 kartu: dua P dan dua R
+- **A.** 1 pasangan
+- **B.** 3 pasangan
+- **C.** Tidak ada
+- **D.** 2 pasangan
 
-**Kunci: D.** Petak satu dan dua hanya dapat ditutup P, maka perlu sedikitnya dua P agar masih ada sesudah satu dilepas. Petak tujuh dan delapan hanya dapat ditutup R, maka perlu dua R juga. Empat kartu itu sudah menutup setiap petak sedikitnya dua kali; Q tidak wajib.
+**Kunci: D.** Sumber alami hanya dibahas P. P-Q memenuhi semua, demikian pula P-R. Q-R tidak membahas sumber alami.
 
-## 95. Sulit
+## 95. Sulit — ID 61030
 
-Sumber cahaya belum diketahui berada di salah satu empat arah. Dua catatan dibuat pada saat SAMA dari dua pengamat. Catatan 1: bayangan tidak ke utara dan tidak ke timur. Catatan 2: sumber tidak di utara. Jika kedua catatan benar, arah sumber ialah ....
+Dua tulisan di bawah gambar kaca bening ialah I “dapat meneruskan banyak cahaya”, II “tidak meneruskan cahaya sedikit pun”. Mana penilaian paling tepat?
 
-A. selatan
-B. utara
-C. barat
-D. timur
+- **A.** Keduanya benar sebagai definisi bening.
+- **B.** I salah karena kaca tidak meneruskan cahaya.
+- **C.** II benar untuk semua bahan, termasuk kaca bening.
+- **D.** I sesuai sifat bening, II bertentangan dengan I.
 
-**Kunci: D.** Catatan pertama menyisakan bayangan selatan atau barat, berarti sumber utara atau timur. Catatan kedua menyingkirkan utara. Sumber tinggal timur, dengan bayangan ke barat. Keterangan tentang sumber harus dibalik sebelum digabung dengan arah bayangan.
+**Kunci: D.** Kaca bening meneruskan banyak cahaya. Kedua pernyataan tidak bisa benar dalam contoh yang sama.
 
-## 96. Sulit
+## 96. Sulit — ID 61032
 
-Untuk dua kartu, dugaan I menyatakan semua perbedaan bayangan berasal dari bahan; dugaan II menyatakan ketebalan juga dapat berpengaruh. Uji awal membandingkan plastik satu lapis dan kertas tiga lapis, lalu kertas lebih gelap. Guru hanya boleh menambah SATU uji. Uji yang memberi dua perbandingan terkendali sekaligus ialah ....
+Empat kartu memiliki label bahan: P kaca bening, Q plastik bening, R kertas tembus sebagian, S papan tidak tembus. P dan Q punya kategori cahaya sama. Berapa pasangan kartu yang memiliki kategori berbeda jika dipilih tepat dua?
 
-A. kertas satu lapis, pada susunan lampu dan layar yang sama
-B. plastik dua lapis, sambil mengganti lampu
-C. kertas tiga lapis pada tempat lebih dekat lampu
-D. plastik satu lapis dengan layar lebih jauh
+- **A.** 5 pasangan
+- **B.** 6 pasangan
+- **C.** 4 pasangan
+- **D.** 3 pasangan
 
-**Kunci: A.** Kertas satu lapis dapat dibandingkan dengan plastik satu lapis untuk menilai bahan pada jumlah lapisan sama. Ia juga dapat dibandingkan dengan kertas tiga lapis untuk menilai jumlah lapisan pada bahan sama. Tiga kondisi membentuk dua pembanding yang tidak mencampurkan kedua faktor.
+**Kunci: A.** Empat kartu menghasilkan enam pasangan. Satu pasangan, P-Q, berkategori sama. Lima sisanya berbeda kategori.
 
-## 97. Sulit
+## 97. Sulit — ID 61034
 
-Model memberi ukuran bayangan pada posisi tertentu: kartu X di P 8 cm, di Q 4 cm; kartu Y di P 6 cm, di Q 3 cm. Dua kartu harus dipasang satu per satu pada posisi BERBEDA. Jumlah kedua ukuran harus tepat 10 cm. Penempatan beserta jumlah yang memenuhi ialah ....
+Sebuah buku berisi 9 gambar benda yang masing-masing masuk satu kategori. Empat merupakan sumber alami, tiga sumber buatan, lainnya pemantul. Jika dua gambar sumber alami dihapus dari buku, berapa gambar sumber cahaya masih tersisa dan berapa pemantul tetap ada?
 
-A. X di Q dan Y di P, jumlah 10 cm
-B. X di Q dan Y di P, jumlah 11 cm
-C. X di P dan Y di Q, jumlah 10 cm
-D. X di P dan Y di Q, jumlah 11 cm
+- **A.** 5 sumber dan 2 pemantul
+- **B.** 7 sumber dan 2 pemantul
+- **C.** 5 sumber dan 4 pemantul
+- **D.** 4 sumber dan 3 pemantul
 
-**Kunci: A.** Dua penempatan berbeda yang mungkin adalah X di P/Y di Q dengan jumlah sebelas, atau X di Q/Y di P dengan jumlah sepuluh. Menjumlah delapan dan enam memakai posisi sama, sehingga melanggar syarat walaupun keduanya merupakan angka yang tercatat.
+**Kunci: A.** Awalnya ada tujuh sumber dan dua pemantul. Dua sumber dihapus, sehingga lima sumber tersisa dan pemantul tetap dua.
 
-## 98. Sulit
+## 98. Sulit — ID 61036
 
-Lampu L dan M masing-masing dapat membentuk satu bayangan pada layar terpisah. Pada awal, L menyala dan M mati. Satu tindakan hanya boleh menukar keadaan satu lampu: menyala menjadi mati atau sebaliknya. Setelah tepat TIGA tindakan, apakah mungkin kedua bayangan terlihat bersama?
+Tiga keterangan pada katalog ialah A “bening, bukan sumber”, B “tembus sebagian, bukan sumber”, C “tidak tembus, bukan sumber”. Pembaca ingin membandingkan dua contoh yang sama-sama bukan sumber tetapi tidak sama dalam kejernihan, dan keduanya meneruskan cahaya. Pasangannya ialah ...
 
-A. tidak; karena hanya satu lampu menyala pada awal
-B. tidak; tiga tindakan selalu mematikan kedua lampu
-C. ya; nyalakan M, matikan L, lalu nyalakan L
-D. ya; matikan L, nyalakan M, lalu matikan M
+- **A.** A dan C
+- **B.** B dan C
+- **C.** A dan B
+- **D.** Ketiga pasangan memenuhi
 
-**Kunci: C.** Menyalakan M membuat kedua sumber menyala setelah tindakan pertama. Mematikan lalu menyalakan L menambah dua tindakan tanpa mengubah hasil akhir. Dengan demikian tiga tindakan memungkinkan kedua bayangan. Perlu menelusuri keadaan setelah tiap tindakan, bukan hanya menghitung banyak lampu.
+**Kunci: C.** A dan B bukan sumber serta masih meneruskan cahaya, tetapi A bening dan B hanya tembus sebagian. C tidak meneruskan cahaya.
 
-## 99. Sulit
+## 99. Sulit — ID 61038
 
-Sebuah boneka dapat menghasilkan tiga bentuk bayangan P/Q/R pada tiga arah hadap. Kartu petunjuk menyebut satu gerakan memutar memberi P ke Q,Q ke R,R ke P. Mula-mula tampil P. Saat tirai ditutup, guru memutar boneka beberapa kali sesuai aturan itu, lalu saat dibuka tampil R. Dari pilihan jumlah putaran 1/2/3/5, yang masih mungkin ialah ....
+Di buku seni terdapat siluet lingkaran, persegi, lingkaran, segitiga, persegi. Setiap bentuk mempunyai satu label nama bentuk. Jika semua label lingkaran pernah hilang dan label lainnya masih ada, berapa label harus ditambahkan dan berapa nama bentuk berbeda yang tampak?
 
-A. 2 atau 5 putaran
-B. 3 atau 5 putaran
-C. 1 atau 3 putaran
-D. 2 putaran saja
+- **A.** 2 label dan 3 nama bentuk
+- **B.** 3 label dan 2 nama bentuk
+- **C.** 2 label dan 5 nama bentuk
+- **D.** 5 label dan 3 nama bentuk
 
-**Kunci: A.** Dari P, urutan setelah satu sampai lima putaran adalah Q,R,P,Q,R. Jadi hasil R cocok dengan dua dan lima, bukan satu atau tiga. Satu tampilan akhir tidak selalu menentukan berapa kali tindakan terjadi karena pola dapat kembali berulang.
+**Kunci: A.** Dua gambar lingkaran kehilangan label. Ada tiga jenis bentuk: lingkaran, persegi, segitiga.
 
-## 100. Sulit
+## 100. Sulit — ID 61040
 
-Pada layar 8 petak, kartu P menutup 4 petak dan Q menutup 4 petak. Saat keduanya dipasang seluruh 8 petak gelap. Kartu R kemudian ditambah dan menutup 3 petak. Banyak petak gelap serta pertemuan P/Q yang dapat dipastikan ialah ....
+Tiga gambar P, Q, R masing-masing mengikuti keterangan berbeda: sumber alami, sumber buatan, atau pemantul. P dan Q sama-sama sumber cahaya. Q bukan sumber alami. Jika sebuah catatan mengklaim R sumber buatan, berapa keterangan dalam catatan itu yang harus diubah agar cocok?
 
-A. tetap 8 petak; pertemuan P/Q pasti empat
-B. tetap 8 petak; P dan Q tidak bertumpuk pada petak mana pun
-C. menjadi 12 petak; pertemuan P/Q empat
-D. menjadi 11 petak; pertemuan P/Q tiga
+- **A.** Satu, ubah R menjadi sumber alami.
+- **B.** Satu, ubah R menjadi pemantul.
+- **C.** Dua, ubah P dan Q menjadi pemantul.
+- **D.** Tidak ada, R memang sumber buatan.
 
-**Kunci: B.** P dan Q masing-masing empat dan gabungannya delapan, sehingga tidak ada petak yang dihitung bersama. R tidak dapat menambah jumlah petak berbeda di luar delapan karena layar yang dicatat hanya delapan dan semuanya sudah gelap. Tambahan hitungan kartu tidak otomatis menambah luas gabungan.
+**Kunci: B.** Q adalah sumber buatan, P sumber alami, dan R satu-satunya pemantul. Klaim tentang R cukup dikoreksi menjadi pemantul.

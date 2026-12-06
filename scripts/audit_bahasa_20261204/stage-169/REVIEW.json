@@ -1,0 +1,55 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "2f1873ac656da553a25486b74f050ea5e8efd63e4e4174160cfd64caa1a7667c",
+  "questions_read": 100,
+  "questions_reauthored": 67,
+  "questions_retained": 33,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "5e7bd8999ec238ab4799ec1f66ee1459de3d242ccc317347a9108ebc7b75dff3",
+  "findings": "All 100 originals and options, keys, explanations individually examined; original two PNGs viewed. 67 revised,33 retained per ID. Distinguish verified fact, testable but possibly false claim, subjective preference, report of a preference, question and incomplete evidence. #13 actual vs scheduled activity, #18 color preference wording, #20/#39/#70/#78 static illustration or fictional records rather than access/site states or optimization. #42/#73 premises of questions; #64 counterexample to guaranteed plurality, #65 single counterexample suffices, #69 tie criterion clarified, #71 exact two truths, #84 impossible exact-two condition, #85 guaranteed plurality, #88 common units, #91 hidden part unknown, #94 minimum sources, #97 binary questions on toy book count. Fictional choices and safe age-appropriate illustrations, no pupil records or collection instructions.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      8,
+      35,
+      74,
+      96
+    ],
+    "new_numbers": [
+      10,
+      25,
+      38,
+      54,
+      61,
+      68,
+      88,
+      91
+    ],
+    "new_source_count": 8,
+    "retained_media_sha256": "407352adf42030c254f7e0f845ea52f8d26a553cab51270c9b392c99059fdcbf",
+    "media_source_sha256": "3ddcd72ce0590d82740caf165b0693a9b6c887ca098b7615a0c96f5bb9e29f59",
+    "media_native_sha256": "2249d38fb36a8cd68c0e0c8f8dafb9365003eefa0b4f9961c80a7f927cc19fcb",
+    "media_design_sha256": "e1bf9eb31f78baf049b9bda3ec5a5687f6884f4dd39873751adc01633d5774e7",
+    "visual_review": "Both original PNGs and eight new original drawings examined individually; #25 umbrella hook corrected before publication, prior version retained. Intentionally wrong count labels #10/#25 are clearly the claims being examined. #91 opaque cover communicates incomplete observation. Source/native pixels matched.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://www.commonsense.org/education/digital-literacy/fact-vs-opinion",
+    "guide_read": "Local enrichment unit1 Fase A semester1 and original RESEARCH.md reviewed. Earlier source research Common Sense grade1 Fact vs Opinion, National Geographic Education https://education.nationalgeographic.org/resource/news-literacy/ older grade6–12, used only editorial principle claims can be checked, opinions differ; no content copied, no current curriculum claims or live user data. Not a mandated standalone national subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic fact/preference/question recognition;30 evidence choice, comparison and context;40 combined constraints, incomplete data, counterexamples, source selection and factual claims",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited,67 revised,33 retained. No new IDs.",
+    "Four original references and eight original new diagrams; prior source versions preserved.",
+    "All examples fictional; no collection of personal data. This is local enrichment, not a standalone compulsory subject.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

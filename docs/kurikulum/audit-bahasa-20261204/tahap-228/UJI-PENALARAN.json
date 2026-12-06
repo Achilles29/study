@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "a509b4ebec9e9438753d7429dac8db383107cb73c45192c868d8ac902ce73789",
+  "scope": "Separate semantic rereading of all40 difficult items; preference/ability separation, ranking, set intersections, survey transitions, shared selections, conditions, old poster and new visual facts, limited inference. Manual reasoned checks, not empirical Olympiad calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 34562,
+      "key": "A",
+      "answer": "reading",
+      "reason": "Intersect explicit sets Lina{reading,drawing},Beni{reading,singing},Nara{reading}; reading is sole common element."
+    },
+    {
+      "number": 62,
+      "id": 34564,
+      "key": "C",
+      "answer": "I can play chess. My favourite is drawing; I also enjoy reading.",
+      "reason": "Can chess is skill, drawing favourite, reading also enjoyed. No stated inability to draw or chess favourite."
+    },
+    {
+      "number": 63,
+      "id": 34566,
+      "key": "B",
+      "answer": "Yes, she does. No, she can't.",
+      "reason": "Question1 does/positive liking singing => yes she does. Question2 can/negative cannot piano => no she can't."
+    },
+    {
+      "number": 64,
+      "id": 34568,
+      "key": "C",
+      "answer": "MUSIC CLUB on Friday",
+      "reason": "Both explicit likes singing, original poster MUSIC singing Friday. Beni only Friday; ART and BOOK Thursday fail."
+    },
+    {
+      "number": 65,
+      "id": 34570,
+      "key": "A",
+      "answer": "drawing–painting–reading–singing",
+      "reason": "Above/below constraints drawing>painting>reading>singing plus drawing>reading. No ties, unique ordered row."
+    },
+    {
+      "number": 66,
+      "id": 34572,
+      "key": "B",
+      "answer": "suka menggambar bersama teman; tidak suka menggambar sendirian",
+      "reason": "Same activity has positive condition shared and negative alone. At all erases conditional scope."
+    },
+    {
+      "number": 67,
+      "id": 34574,
+      "key": "B",
+      "answer": "favorit drawing; reading tetap disukai; singing kini tidak disukai",
+      "reason": "Latest card sets favourite drawing; still keeps reading positive; don't like singing now replaces prior positive."
+    },
+    {
+      "number": 68,
+      "id": 34576,
+      "key": "A",
+      "answer": "Can you play chess? What kind of stories do you like most?",
+      "reason": "Known likes stories/read with cousin after school. Unknown chess ability and favourite story type; both questions target missing."
+    },
+    {
+      "number": 69,
+      "id": 34578,
+      "key": "D",
+      "answer": "reading dan drawing disukai; singing ditolak; hobi lain belum dijelaskan",
+      "reason": "Of these three confines universe to listed activities; two positive one negative; nothing about other hobbies or actions."
+    },
+    {
+      "number": 70,
+      "id": 34580,
+      "key": "A",
+      "answer": "My favourite is drawing. Nala's favourite is reading.",
+      "reason": "Your in Nala utterance refers Rafi receiving. When Rafi reports, his drawing becomes my; Nala reading remains."
+    },
+    {
+      "number": 71,
+      "id": 34582,
+      "key": "C",
+      "answer": "watch a football match together on Sunday",
+      "reason": "Common explicitly liked watching; speaker rejects playing; both free Sunday and require together. Only matching choice."
+    },
+    {
+      "number": 72,
+      "id": 34584,
+      "key": "B",
+      "answer": "B; likes menyatakan kesukaan, can hanya menyatakan kemampuan",
+      "reason": "Need likes predicates for both; B supplies, A gives skill only. Neither provides ranking or favourite."
+    },
+    {
+      "number": 73,
+      "id": 34586,
+      "key": "A",
+      "answer": "Which do you prefer, reading or drawing?",
+      "reason": "Both activities liked and Thursday available; choose one requires ranking. Other questions repeat known or irrelevant data."
+    },
+    {
+      "number": 74,
+      "id": 34588,
+      "key": "A",
+      "answer": "menggambar melayani tujuan hari ini; favorit singing belum dinyatakan berubah",
+      "reason": "Purpose card for grandmother explains current drawing, but prior favourite singing and drawing also liked can coexist."
+    },
+    {
+      "number": 75,
+      "id": 34590,
+      "key": "C",
+      "answer": "drawing tetap lebih disukai; music club dipilih karena tersedia dan singing juga disukai",
+      "reason": "Preference drawing>singing; art full and music available. Feasible choice differs from highest preference, no update stated."
+    },
+    {
+      "number": 76,
+      "id": 34592,
+      "key": "A",
+      "answer": "Dina likes listening to music but cannot play the guitar; Bimo likes playing the guitar but not singing.",
+      "reason": "Preserve listening vs playing vs singing. Dina explicit inability, Bimo stated liking guitar and disliking singing, no swapped roles."
+    },
+    {
+      "number": 77,
+      "id": 34594,
+      "key": "B",
+      "answer": "Do you like drawing?",
+      "reason": "Club drawing known; Ali attendance known; missing interest directly drawing, not singing or reading."
+    },
+    {
+      "number": 78,
+      "id": 34596,
+      "key": "D",
+      "answer": "favourite bukan berarti satu-satunya minat; penolakan minat lain belum diketahui",
+      "reason": "Maximum preference does not imply unique positive item. Only interest excludes all others, not entailed."
+    },
+    {
+      "number": 79,
+      "id": 34598,
+      "key": "C",
+      "answer": "a storybook and a pencil",
+      "reason": "Initial two {storybook,ball}; replace ball by pencil, keep storybook, set size2 and supports both activities."
+    },
+    {
+      "number": 80,
+      "id": 34600,
+      "key": "D",
+      "answer": "dua kegiatan disukai; kedua jadwal terhalang; klub lain belum dijelaskan",
+      "reason": "Positive painting and singing; unavailable Thu/Fri respectively. Time constraints not equivalent to dislike of activity."
+    },
+    {
+      "number": 81,
+      "id": 34602,
+      "key": "B",
+      "answer": "reading together today, without claiming reading is Tia's favourite",
+      "reason": "Reading positive for Nala and Rafi; Tia consents today, not asserted favourite. Other options claim unmentioned interests."
+    },
+    {
+      "number": 82,
+      "id": 34604,
+      "key": "B",
+      "answer": "animals in a forest, with no space topic",
+      "reason": "Conjunction animals topic and exclusion space. Animals in space fails exclusion, flowers/rockets fail first condition."
+    },
+    {
+      "number": 83,
+      "id": 34606,
+      "key": "D",
+      "answer": "Nino gets A; Ali gets B",
+      "reason": "Image A paper+pencil, B paper+brush, C two tools. Nino needs pencil, Ali brush, exactly1 tool each rules out C."
+    },
+    {
+      "number": 84,
+      "id": 34608,
+      "key": "D",
+      "answer": "two only reading; one only drawing",
+      "reason": "Set counts5 reading,4 drawing,3 intersection: only reading2, only drawing1; union6 consistent with total."
+    },
+    {
+      "number": 85,
+      "id": 34610,
+      "key": "C",
+      "answer": "Lina draws a card; her favourite hobby is not given.",
+      "reason": "Observed act one card. No stated preference or rank, so report behaviour only and note missing favourite."
+    },
+    {
+      "number": 86,
+      "id": 34612,
+      "key": "C",
+      "answer": "kemampuan kini can; ketidaksukaan tetap",
+      "reason": "Can't→can changes ability. Still don't like refers continued negative preference; not new favourite."
+    },
+    {
+      "number": 87,
+      "id": 34614,
+      "key": "D",
+      "answer": "ketidaksukaan kini khusus membaca sendirian; sikap terhadap membaca bersama belum disebut",
+      "reason": "Adding alone restricts predicate to solo reading; doesn't entail positive group reading or dislike all solitary activity."
+    },
+    {
+      "number": 88,
+      "id": 34616,
+      "key": "B",
+      "answer": "membaca dipilih karena cat tidak tersedia hari ini; melukis dan membaca sama-sama disukai",
+      "reason": "Because no paints left explains decision today; both liked explicitly, temporary availability not preference switch."
+    },
+    {
+      "number": 89,
+      "id": 34618,
+      "key": "D",
+      "answer": "Lina",
+      "reason": "After update Lina singing yes, guitar can, can join; Bimo singing no; Tono unavailable. Unique conjunction all3."
+    },
+    {
+      "number": 90,
+      "id": 34620,
+      "key": "C",
+      "answer": "3 characters",
+      "reason": "Equivalence classes {Farah,Ara},{Beni},{Nino,Nin}; count3, not five cards."
+    },
+    {
+      "number": 91,
+      "id": 34622,
+      "key": "B",
+      "answer": "tidak; only memberi batas yang belum dinyatakan, sedangkan reading tetap disukai keduanya",
+      "reason": "Only asserts Nino not singing and Lina not painting; neither negative given. Both reading remains shared."
+    },
+    {
+      "number": 92,
+      "id": 34624,
+      "key": "B",
+      "answer": "dua sesi kini berbenturan Kamis 3.30–4.00; perlu jadwal lain yang belum diberikan untuk mengikuti keduanya penuh",
+      "reason": "Poster art Thu15:30–16:00, music Fri same interval. Moving music to Thu produces exact overlap, cannot attend both full."
+    },
+    {
+      "number": 93,
+      "id": 34626,
+      "key": "A",
+      "answer": "dua suka cerita hewan; sikap dua tokoh lain terhadap cerita hewan belum diketahui",
+      "reason": "Travel preference doesn't reject animal stories; no answer is unknown. Only two positives observed."
+    },
+    {
+      "number": 94,
+      "id": 34628,
+      "key": "C",
+      "answer": "reading tetap disukai; favourite drawing tidak menjadikan jawaban do you like reading harus negatif",
+      "reason": "Both likes stated and drawing ranked higher. Do you like reading yes/no tests positive, not whether it ranks first."
+    },
+    {
+      "number": 95,
+      "id": 34630,
+      "key": "D",
+      "answer": "three like; two do not like; one has not answered",
+      "reason": "Image state (3,1,2); one like→dislike =>(2,2,2); one unanswered→like =>(3,2,1). Total6."
+    },
+    {
+      "number": 96,
+      "id": 34632,
+      "key": "A",
+      "answer": "Do you also like painting?",
+      "reason": "Friend rejects reading, likes painting. Speaker's prefer reading doesn't guarantee liking painting; need positive preference in second."
+    },
+    {
+      "number": 97,
+      "id": 34634,
+      "key": "C",
+      "answer": "Do you like playing drums?",
+      "reason": "Change activity singing to playing drums, prior singing liked no proof about drums. Ask new activity preference."
+    },
+    {
+      "number": 98,
+      "id": 34636,
+      "key": "D",
+      "answer": "ubah all books menjadi stories; animals menjadi cats",
+      "reason": "Original reading/stories/cats; broadening to all books/animals unsupported. Keep read and restore both constraints."
+    },
+    {
+      "number": 99,
+      "id": 34638,
+      "key": "D",
+      "answer": "Rina: reading; Dito: painting; Nala: painting",
+      "reason": "Initial (sing,read,paint), swap first two ->(read,sing,paint); copy Nala to Dito ->(read,paint,paint)."
+    },
+    {
+      "number": 100,
+      "id": 34640,
+      "key": "A",
+      "answer": "finish homework, then draw animals with paper and pencil",
+      "reason": "Homework prerequisite, draw animals liked and skill stated, paper+pencil available. Paints/storybook absent; only option feasible and ordered."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "2f959acb82a497377957831a2d320e36406286501acfc2340f407159e74b3218",
+  "questions_read": 100,
+  "questions_reauthored": 33,
+  "questions_retained": 67,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "e2197b92b55159a9100b1a371e5ea8e232481fc4b20611630380220df13f28c9",
+  "findings": "All 100 originals individually read. 67 retained with specific rationale; 33 revised for visual patterns, missing and incorrect positions, model equality, compensation, count of repeated blocks, pairwise conditions, impossibility and alternating motion. #79 explicitly same value, #72 derives both shape values, #86 alternating moves, #89 extends to49 beyond visible example. All100 mathematical keys including40 hard independently checked.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "new_numbers": [
+      3,
+      4,
+      5,
+      7,
+      11,
+      13,
+      20,
+      23,
+      28,
+      31,
+      42,
+      44,
+      53,
+      56,
+      72,
+      80,
+      83,
+      86,
+      89
+    ],
+    "new_source_count": 19,
+    "media_design_sha256": "65e96a59b22f443f3e801b2f163afc162304aa9cb07105ab50a59181f45c9c58",
+    "media_source_sha256": "c0a3a2431591c537ff7efba2b590971c1d6aada763e04a858948f3996cb59a09",
+    "media_native_sha256": "3ea43b184c18d90e15bd6f3b595185aa159a797fb2d42e84ec6191acbdd7b587",
+    "visual_review": "All 19 illustrations viewed across five sheets; revised sheets4/5 re-viewed. Verified exact repeating colors and shape sequence, crossed counters, equal-group quantities, hidden positions, balanced labels, symbolic equations, grid dimensions, line direction and start positions, two aligned pattern examples.",
+    "cards": {
+      "3": {
+        "file": "revisi-mat2-pola-003.png",
+        "answer": "lingkaran",
+        "description": "position4 circle"
+      },
+      "4": {
+        "file": "revisi-mat2-pola-004.png",
+        "answer": "6",
+        "description": "position6 should be red"
+      },
+      "5": {
+        "file": "revisi-mat2-pola-005.png",
+        "answer": "merah",
+        "description": "red completes second cycle"
+      },
+      "7": {
+        "file": "revisi-mat2-pola-007.png",
+        "answer": "bintang, hati",
+        "description": "star heart at5,6"
+      },
+      "11": {
+        "file": "revisi-mat2-pola-011.png",
+        "answer": "10",
+        "description": "12 minus2 equals10"
+      },
+      "13": {
+        "file": "revisi-mat2-pola-013.png",
+        "answer": "4",
+        "description": "P5 red2white, Q3red missing4 white"
+      },
+      "20": {
+        "file": "revisi-mat2-pola-020.png",
+        "answer": "10",
+        "description": "P7 Q7 R4 need10"
+      },
+      "23": {
+        "file": "revisi-mat2-pola-023.png",
+        "answer": "besar",
+        "description": "large position6"
+      },
+      "28": {
+        "file": "revisi-mat2-pola-028.png",
+        "answer": "3",
+        "description": "another full cycle adds third red"
+      },
+      "31": {
+        "file": "revisi-mat2-pola-031.png",
+        "answer": "7",
+        "description": "left unknown plus7, right5+9"
+      },
+      "42": {
+        "file": "revisi-mat2-pola-042.png",
+        "answer": "hijau, kuning",
+        "description": "positions10 green11 yellow"
+      },
+      "44": {
+        "file": "revisi-mat2-pola-044.png",
+        "answer": "persegi",
+        "description": "square twice other shapes thrice"
+      },
+      "53": {
+        "file": "revisi-mat2-pola-053.png",
+        "answer": "6",
+        "description": "six circles"
+      },
+      "56": {
+        "file": "revisi-mat2-pola-056.png",
+        "answer": "7",
+        "description": "3+6=2+unknown"
+      },
+      "72": {
+        "file": "revisi-mat2-pola-072.png",
+        "answer": "19",
+        "description": "2 circles+square20, circle+square13"
+      },
+      "80": {
+        "file": "revisi-mat2-pola-080.png",
+        "answer": "15",
+        "description": "2 equal bags+4=one bag+11"
+      },
+      "83": {
+        "file": "revisi-mat2-pola-083.png",
+        "answer": "tidak ada susunan",
+        "description": "2x2 empty rows/cols target5; distinct cards1..4"
+      },
+      "86": {
+        "file": "revisi-mat2-pola-086.png",
+        "answer": "4",
+        "description": "P starts0 +3, Q starts18 alternates−1,−2"
+      },
+      "89": {
+        "file": "revisi-mat2-pola-089.png",
+        "answer": "17",
+        "description": "first12 shows recurring pairs within each six; question extends to49"
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/matematika.md",
+    "guide_sha256": "0b35d66142f98d3d3c3afa299cfb30085bc8e314e2b2086964ae216e2045f306",
+    "guide_read": "Official Panduan Matematika Fase A lines668–698, number sense to100, reading, writing, place value, ordering, composition/decomposition; concrete formal operations to20. Local semester2 unit06; non-number patterns and concrete addition/subtraction equality through20 directly Fase A. Number patterns, symbolic inequalities, beyond20 and complex constraints are enrichment, not a claim of compulsory Fase A arithmetic beyond20."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 repeating patterns and equality;30 missing/incorrect positions, compensations and models;40 overlapping periods, inverse, multiple equations, ranges, finite possibilities",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 33 revised and 67 retained with exact original content and versions; no new questions.",
+    "19 new illustrations; none removed.",
+    "Non-number patterns and concrete equality within Fase A, numerical patterns and advanced constraints as local enrichment; no empirical Olympiad calibration.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

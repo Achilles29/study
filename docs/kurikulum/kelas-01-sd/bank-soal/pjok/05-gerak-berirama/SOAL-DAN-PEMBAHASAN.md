@@ -1,1106 +1,1108 @@
-# Soal dan pembahasan — 05-gerak-berirama
+# Gerak berirama — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Soal ini melatih konsep gerak berirama, ketukan, tempo, jenis dan urutan gerak, jeda, ruang, koordinasi, serta penilaian hasil pengamatan. Kemampuan bergerak mengikuti irama perlu dinilai melalui praktik yang dipandu guru.
 
-Guru memperagakan ayun, tepuk, dan kembali berdiri. Bagaimana mengikuti rangkaian yang sudah dicontohkan?
+## 1. Mudah — ID 68402
 
-A. melompat terus sampai musik berhenti
-B. mengikuti gerak teman tanpa memperhatikan urutan
-C. melakukan gerak sesuai urutan yang disepakati
-D. menukar semua gerak tanpa aba-aba
+Guru bertepuk dengan ketukan teratur. Sari melangkah di tempat satu kali pada tiap ketukan, sesuai contoh. Kegiatan Sari melatih ...
 
-**Kunci: C.** Urutan membantu gerak bersama tampak teratur dan mudah diikuti.
+- **A.** lempar ke keranjang
+- **B.** menangkap bola
+- **C.** gerak berirama
+- **D.** menentukan pemenang lari
 
-## 2. Mudah
+**Kunci: C.** Langkah Sari disesuaikan dengan ketukan yang menjadi pedoman waktunya.
 
-Satu gerak dilakukan tiap ketukan. Apa pilihan yang menjaga urutan gerak?
+## 2. Mudah — ID 68404
 
-A. melakukan gerak sesuai urutan yang disepakati
-B. menukar semua gerak tanpa aba-aba
-C. melompat terus sampai musik berhenti
-D. mengikuti gerak teman tanpa memperhatikan urutan
+Pada latihan, setiap bunyi drum kecil menandai satu ayunan lengan. Apa fungsi bunyi drum dalam kegiatan itu?
 
-**Kunci: A.** Urutan membantu gerak bersama tampak teratur dan mudah diikuti.
+- **A.** memberi tanda waktu untuk mengayun
+- **B.** mengubah tempat kaki dengan sendirinya
+- **C.** mengukur panjang lengan
+- **D.** menentukan jumlah peserta
 
-## 3. Mudah
+**Kunci: A.** Bunyi menjadi pedoman kapan gerakan dilakukan.
 
-Anak mengingat tiga gerak yang baru dicontohkan. Bagaimana mengikuti rangkaian yang sudah dicontohkan?
+## 3. Mudah — ID 68406
 
-A. melompat terus sampai musik berhenti
-B. mengikuti gerak teman tanpa memperhatikan urutan
-C. melakukan gerak sesuai urutan yang disepakati
-D. menukar semua gerak tanpa aba-aba
+Kartu guru berbunyi “tepuk, ayun, langkah”. Gerak yang dilakukan sesudah tepuk ialah ...
 
-**Kunci: C.** Urutan membantu gerak bersama tampak teratur dan mudah diikuti.
+- **A.** langkah
+- **B.** diam
+- **C.** ayun
+- **D.** tepuk lagi
 
-## 4. Mudah
+**Kunci: C.** Ayun berada pada posisi kedua dalam urutan kartu.
 
-Kelompok sepakat menepuk dua kali sebelum melangkah. Apa pilihan yang menjaga urutan gerak?
+## 4. Mudah — ID 68408
 
-A. melompat terus sampai musik berhenti
-B. mengikuti gerak teman tanpa memperhatikan urutan
-C. melakukan gerak sesuai urutan yang disepakati
-D. menukar semua gerak tanpa aba-aba
+Guru memperdengarkan dua rangkaian ketukan. Jarak waktu antarketukan A lebih panjang daripada B. Keduanya teratur. Tempo yang lebih lambat adalah ...
 
-**Kunci: C.** Urutan membantu gerak bersama tampak teratur dan mudah diikuti.
+- **A.** B
+- **B.** keduanya pasti sama
+- **C.** A
+- **D.** tempo tidak dapat dibandingkan dari jarak bunyi
 
-## 5. Mudah
+**Kunci: C.** Jika ketukan lebih berjauhan waktunya, tempo ketukannya lebih lambat.
 
-Kartu gerak disusun dari kiri ke kanan. Bagaimana mengikuti rangkaian yang sudah dicontohkan?
+## 5. Mudah — ID 68410
 
-A. melakukan gerak sesuai urutan yang disepakati
-B. menukar semua gerak tanpa aba-aba
-C. melompat terus sampai musik berhenti
-D. mengikuti gerak teman tanpa memperhatikan urutan
+Dina mengikuti satu langkah ringan di tempat untuk setiap ketukan. Guru memperlambat ketukan. Apa perubahan pada langkah Dina agar tetap sesuai?
 
-**Kunci: A.** Urutan membantu gerak bersama tampak teratur dan mudah diikuti.
+- **A.** jarak waktu antarlangkah menjadi lebih panjang
+- **B.** langkah menjadi dua kali tiap ketukan
+- **C.** langkah harus menjadi lari
+- **D.** langkah berhenti mengikuti bunyi sama sekali
 
-## 6. Mudah
+**Kunci: A.** Satu langkah setiap ketukan tetap berlaku. Ketukan lebih lambat berarti jarak waktu antar langkah lebih panjang.
 
-Semua anak kembali ke posisi awal di akhir lagu. Apa pilihan yang menjaga urutan gerak?
+## 6. Mudah — ID 68412
 
-A. melompat terus sampai musik berhenti
-B. mengikuti gerak teman tanpa memperhatikan urutan
-C. melakukan gerak sesuai urutan yang disepakati
-D. menukar semua gerak tanpa aba-aba
+Pada rangkaian satu ketukan satu tepuk, Raka bertepuk sambil duduk. Tempat duduk tidak berubah. Apa yang bergerak mengikuti irama?
 
-**Kunci: C.** Urutan membantu gerak bersama tampak teratur dan mudah diikuti.
+- **A.** tempat duduk yang berpindah
+- **B.** kaki yang berlari
+- **C.** tangan
+- **D.** keranjang sasaran
 
-## 7. Mudah
+**Kunci: C.** Tepukan tangan merupakan gerak bagian tubuh yang dapat mengikuti ketukan tanpa berpindah lokasi.
 
-Tepuk tangan lalu langkah kecil lalu diam. Bagaimana mengikuti rangkaian yang sudah dicontohkan?
+## 7. Mudah — ID 68414
 
-A. melakukan gerak sesuai urutan yang disepakati
-B. menukar semua gerak tanpa aba-aba
-C. melompat terus sampai musik berhenti
-D. mengikuti gerak teman tanpa memperhatikan urutan
+Dalam ruang yang diperiksa guru, Nia melangkah mengikuti hitungan dari tanda pertama ke tanda kedua. Apa yang selain mengikuti hitungan terjadi pada tubuh Nia?
 
-**Kunci: A.** Urutan membantu gerak bersama tampak teratur dan mudah diikuti.
+- **A.** tubuh berpindah tempat
+- **B.** tubuh tetap pada titik awal sepanjang kegiatan
+- **C.** hanya warna pakaian berubah
+- **D.** gerak bola mendahului tubuh
 
-## 8. Mudah
+**Kunci: A.** Langkah dari satu tanda ke tanda lain mengubah lokasi tubuh.
 
-Rangkaian pendek perlu diulang dengan urutan tetap. Apa pilihan yang menjaga urutan gerak?
+## 8. Mudah — ID 68416
 
-A. melakukan gerak sesuai urutan yang disepakati
-B. menukar semua gerak tanpa aba-aba
-C. melompat terus sampai musik berhenti
-D. mengikuti gerak teman tanpa memperhatikan urutan
+Dalam rangkaian tepuk–langkah, satu pasangan itu diulang dengan urutan sama. Sesudah tepuk dan langkah, gerak berikutnya adalah ...
 
-**Kunci: A.** Urutan membantu gerak bersama tampak teratur dan mudah diikuti.
+- **A.** tepuk
+- **B.** langkah lagi
+- **C.** ayun
+- **D.** berlari
 
-## 9. Mudah
+**Kunci: A.** Pengulangan dimulai kembali dari gerak pertama, yaitu tepuk.
 
-Teman memberi aba-aba untuk gerak berikutnya. Bagaimana mengikuti rangkaian yang sudah dicontohkan?
+## 9. Mudah — ID 68418
 
-A. melompat terus sampai musik berhenti
-B. mengikuti gerak teman tanpa memperhatikan urutan
-C. melakukan gerak sesuai urutan yang disepakati
-D. menukar semua gerak tanpa aba-aba
+Pada kegiatan ini, berhentinya bunyi menjadi tanda akhir gerak. Ketukan berhenti saat Nisa mengayun lengan. Apa respons sesuai aturan?
 
-**Kunci: C.** Urutan membantu gerak bersama tampak teratur dan mudah diikuti.
+- **A.** ayunkan lengan terus sampai semua kartu selesai
+- **B.** ganti gerak menjadi lari tanpa petunjuk
+- **C.** hentikan gerak dengan nyaman sesuai arahan
+- **D.** abaikan tanda akhir
 
-## 10. Mudah
+**Kunci: C.** Tanda akhir berlaku ketika diberikan, meskipun masih ada rangkaian yang belum dilakukan.
 
-Musik memiliki bagian awal dan bagian akhir. Apa pilihan yang menjaga urutan gerak?
+## 10. Mudah — ID 68420
 
-A. melakukan gerak sesuai urutan yang disepakati
-B. menukar semua gerak tanpa aba-aba
-C. melompat terus sampai musik berhenti
-D. mengikuti gerak teman tanpa memperhatikan urutan
+Guru menuliskan empat ketukan: tepuk, diam, tepuk, diam. Pada ketukan kedua, murid ...
 
-**Kunci: A.** Urutan membantu gerak bersama tampak teratur dan mudah diikuti.
+- **A.** diam sesuai kartu
+- **B.** menepuk
+- **C.** melangkah
+- **D.** mengayun
 
-## 11. Mudah
+**Kunci: A.** Diam adalah bagian yang disengaja pada ketukan kedua, bukan berarti ketukannya hilang.
 
-Musik baru dimulai dengan bunyi yang lambat. Bagaimana menyesuaikan gerak dengan tempo pelan?
+## 11. Mudah — ID 68422
 
-A. mengabaikan perubahan bunyi
-B. menabrak teman agar sesuai irama
-C. menggerakkan tubuh lebih pelan saat ketukan lambat
-D. memaksa gerak cepat saat musik pelan
+Anak-anak bergerak pada hitungan satu, dua, tiga, empat yang diucapkan guru. Mengapa mereka memakai hitungan yang sama?
 
-**Kunci: C.** Gerak dapat disesuaikan dengan cepat-lambatnya ketukan dan kemampuan anak.
+- **A.** agar semua langkah harus sama panjang
+- **B.** agar tidak perlu memahami gerak
+- **C.** agar waktu gerak mudah diselaraskan
+- **D.** agar setiap kelompok menentukan tempo sendiri
 
-## 12. Mudah
+**Kunci: C.** Hitungan bersama memberikan pedoman waktu yang sama.
 
-Ketukan saat ini lambat, tetapi teman bergerak terlalu cepat untuk mengikutinya. Apa perubahan gerak yang sesuai ketukan lambat?
+## 12. Mudah — ID 68424
 
-A. mengabaikan perubahan bunyi
-B. menabrak teman agar sesuai irama
-C. menggerakkan tubuh lebih pelan saat ketukan lambat
-D. memaksa gerak cepat saat musik pelan
+Gerak ronde ini adalah langkah kecil ke kanan pada hitungan 1, lalu kembali pada hitungan 2 sesuai contoh guru. Pada hitungan 1, arah langkah menuju ...
 
-**Kunci: C.** Gerak dapat disesuaikan dengan cepat-lambatnya ketukan dan kemampuan anak.
+- **A.** kiri
+- **B.** depan
+- **C.** kanan
+- **D.** belakang
 
-## 13. Mudah
+**Kunci: C.** Petunjuk hitungan 1 menyebut langkah ke kanan.
 
-Sesudah jeda, musik dimulai kembali dengan ketukan lambat. Bagaimana menyesuaikan gerak dengan tempo pelan?
+## 13. Mudah — ID 68426
 
-A. mengabaikan perubahan bunyi
-B. menabrak teman agar sesuai irama
-C. menggerakkan tubuh lebih pelan saat ketukan lambat
-D. memaksa gerak cepat saat musik pelan
+Tepukan guru menjadi lebih pelan bunyinya, tetapi jarak waktu antar ketukan tetap sama. Apa yang berubah?
 
-**Kunci: C.** Gerak dapat disesuaikan dengan cepat-lambatnya ketukan dan kemampuan anak.
+- **A.** tempo menjadi lambat
+- **B.** urutan gerak menjadi terbalik
+- **C.** keras-lembut bunyi, bukan tempo
+- **D.** semua ketukan menghilang
 
-## 14. Mudah
+**Kunci: C.** Volume berkaitan dengan keras-lembut bunyi, sedangkan tempo berkaitan dengan cepat-lambatnya ketukan.
 
-Ketukan menjadi lebih pelan. Kelompok perlu menurunkan kecepatan langkah. Apa perubahan gerak yang sesuai ketukan lambat?
+## 14. Mudah — ID 68428
 
-A. menggerakkan tubuh lebih pelan saat ketukan lambat
-B. memaksa gerak cepat saat musik pelan
-C. mengabaikan perubahan bunyi
-D. menabrak teman agar sesuai irama
+Papan latihan berisi ayun, tepuk, lalu diam. Apa posisi kegiatan pada ketukan terakhir?
 
-**Kunci: A.** Gerak dapat disesuaikan dengan cepat-lambatnya ketukan dan kemampuan anak.
+- **A.** diam
+- **B.** tepuk
+- **C.** ayun
+- **D.** jalan
 
-## 15. Mudah
+**Kunci: A.** Urutan berakhir pada diam sebagaimana kartu terakhir.
 
-Guru meminta gerak lembut mengikuti tempo pelan. Bagaimana menyesuaikan gerak dengan tempo pelan?
+## 15. Mudah — ID 68430
 
-A. mengabaikan perubahan bunyi
-B. menabrak teman agar sesuai irama
-C. menggerakkan tubuh lebih pelan saat ketukan lambat
-D. memaksa gerak cepat saat musik pelan
+Guru mengangkat kartu bulat sebagai tanda bersiap, lalu kartu bintang sebagai tanda mulai gerak. Baru kartu bulat terlihat. Peserta melakukan ...
 
-**Kunci: C.** Gerak dapat disesuaikan dengan cepat-lambatnya ketukan dan kemampuan anak.
+- **A.** mulai seluruh rangkaian
+- **B.** berhenti karena kegiatan sudah selesai
+- **C.** bersiap dan menunggu kartu bintang
+- **D.** berganti tempat tanpa arahan
 
-## 16. Mudah
+**Kunci: C.** Bulat memberi tanda kesiapan saja. Mulai ditandai oleh kartu bintang.
 
-Ketukan berubah dari cepat menjadi lambat. Apa perubahan gerak yang sesuai ketukan lambat?
+## 16. Mudah — ID 68432
 
-A. menggerakkan tubuh lebih pelan saat ketukan lambat
-B. memaksa gerak cepat saat musik pelan
-C. mengabaikan perubahan bunyi
-D. menabrak teman agar sesuai irama
+Gerakan lengan mengikuti ketukan di tempat masing-masing. Guru menentukan jarak antar peserta sebelum mulai agar ...
 
-**Kunci: A.** Gerak dapat disesuaikan dengan cepat-lambatnya ketukan dan kemampuan anak.
+- **A.** gerak lengan memiliki ruang yang tidak mengganggu teman
+- **B.** semua anak harus menepuk dengan kekuatan sama
+- **C.** setiap anak mendapat tempo sendiri
+- **D.** jumlah ketukan menjadi lebih banyak
 
-## 17. Mudah
+**Kunci: A.** Ruang gerak diperlukan meskipun kaki tetap di tempat.
 
-Anak mengikuti hitungan yang tidak terburu-buru. Bagaimana menyesuaikan gerak dengan tempo pelan?
+## 17. Mudah — ID 68434
 
-A. menggerakkan tubuh lebih pelan saat ketukan lambat
-B. memaksa gerak cepat saat musik pelan
-C. mengabaikan perubahan bunyi
-D. menabrak teman agar sesuai irama
+Guru mengizinkan Sinta mengikuti ketukan dengan tepuk ringan sambil duduk, sedangkan teman lain mengikuti langkah di tempat. Apa yang dapat sama dari gerak mereka?
 
-**Kunci: A.** Gerak dapat disesuaikan dengan cepat-lambatnya ketukan dan kemampuan anak.
+- **A.** waktu gerak mengikuti ketukan bersama
+- **B.** jenis gerak harus sama persis
+- **C.** cara menumpu tubuh harus sama
+- **D.** jumlah kaki yang bergerak wajib sama
 
-## 18. Mudah
+**Kunci: A.** Dua bentuk gerak berbeda dapat memakai pedoman ketukan yang sama.
 
-Musik terdengar tenang dan berjarak. Apa perubahan gerak yang sesuai ketukan lambat?
+## 18. Mudah — ID 68436
 
-A. mengabaikan perubahan bunyi
-B. menabrak teman agar sesuai irama
-C. menggerakkan tubuh lebih pelan saat ketukan lambat
-D. memaksa gerak cepat saat musik pelan
+Pada latihan, guru mengangkat satu kartu kecil setiap ketukan agar murid dapat mengikuti isyarat dengan melihatnya. Apa yang ditunjukkan kartu itu?
 
-**Kunci: C.** Gerak dapat disesuaikan dengan cepat-lambatnya ketukan dan kemampuan anak.
+- **A.** nama murid yang menang
+- **B.** arah tempat pulang
+- **C.** waktu melakukan gerak sesuai ketukan
+- **D.** ukuran sepatu peserta
 
-## 19. Mudah
+**Kunci: C.** Kartu menjadi tanda visual yang mewakili waktu ketukan.
 
-Anak diminta memilih tepukan yang nyaman untuk mengikuti ketukan lambat. Bagaimana menyesuaikan gerak dengan tempo pelan?
+## 19. Mudah — ID 68438
 
-A. menggerakkan tubuh lebih pelan saat ketukan lambat
-B. memaksa gerak cepat saat musik pelan
-C. mengabaikan perubahan bunyi
-D. menabrak teman agar sesuai irama
+Aturan menyebut satu tepuk untuk satu ketukan. Guru memberi satu ketukan. Apa yang sesuai?
 
-**Kunci: A.** Gerak dapat disesuaikan dengan cepat-lambatnya ketukan dan kemampuan anak.
+- **A.** tepuk sekali
+- **B.** tepuk dua kali
+- **C.** langkah dua kali
+- **D.** diam sepanjang kegiatan
 
-## 20. Mudah
+**Kunci: A.** Satu ketukan diikuti satu tepuk sesuai petunjuk.
 
-Ketukan berubah menjadi lebih pelan. Apa perubahan gerak yang sesuai ketukan lambat?
+## 20. Mudah — ID 68440
 
-A. menggerakkan tubuh lebih pelan saat ketukan lambat
-B. memaksa gerak cepat saat musik pelan
-C. mengabaikan perubahan bunyi
-D. menabrak teman agar sesuai irama
+Guru memperagakan pola tepuk–ayun dalam tempo pelan. Kemudian pola yang sama diperagakan sedikit lebih cepat dalam batas nyaman. Apa yang tetap sama?
 
-**Kunci: A.** Gerak dapat disesuaikan dengan cepat-lambatnya ketukan dan kemampuan anak.
+- **A.** urutan tepuk lalu ayun
+- **B.** jarak waktu antarketukan
+- **C.** cepat-lambatnya pola
+- **D.** kedua gerak harus diganti
 
-## 21. Mudah
+**Kunci: A.** Urutan tidak berubah; tempo dapat disesuaikan tanpa mengganti bentuk geraknya.
 
-Kelompok melakukan langkah ringan mengikuti musik. Apa yang membantu gerak mengikuti irama?
+## 21. Mudah — ID 68442
 
-A. mengikuti ketukan yang berulang dengan gerak sederhana
-B. bergerak tanpa mendengar ketukan
-C. berlari secepat mungkin
-D. menghentikan musik dengan berteriak
+Pada papan, simbol T berarti tepuk dan L berarti langkah. Rangkaian pertama L–T dimulai dengan ...
 
-**Kunci: A.** Irama teratur memiliki ketukan yang dapat diikuti dengan tepukan atau langkah ringan.
+- **A.** langkah
+- **B.** tepuk
+- **C.** ayun
+- **D.** diam
 
-## 22. Mudah
+**Kunci: A.** L pada posisi pertama berarti langkah.
 
-Guru menepuk tangan dengan jarak ketukan yang sama. Bagaimana menjadikan ketukan sebagai panduan gerak?
+## 22. Mudah — ID 68444
 
-A. mengikuti ketukan yang berulang dengan gerak sederhana
-B. bergerak tanpa mendengar ketukan
-C. berlari secepat mungkin
-D. menghentikan musik dengan berteriak
+Di antara dua bagian latihan terdapat satu ketukan diam. Anak-anak kembali pada posisi nyaman dan menunggu gerak berikutnya. Apa fungsi bagian itu menurut aturan?
 
-**Kunci: A.** Irama teratur memiliki ketukan yang dapat diikuti dengan tepukan atau langkah ringan.
+- **A.** memberi jeda dalam rangkaian gerak
+- **B.** menghapus seluruh ketukan sebelumnya
+- **C.** menjadi izin untuk meninggalkan ruang
+- **D.** menambah gerak tanpa petunjuk
 
-## 23. Mudah
+**Kunci: A.** Jeda tetap merupakan bagian rangkaian yang diikuti sesuai waktu.
 
-Guru memberi tanda setiap satu ketukan. Apa yang membantu gerak mengikuti irama?
+## 23. Mudah — ID 68446
 
-A. berlari secepat mungkin
-B. menghentikan musik dengan berteriak
-C. mengikuti ketukan yang berulang dengan gerak sederhana
-D. bergerak tanpa mendengar ketukan
+Riko mengangkat lengan pada hitungan satu, lalu menurunkannya ke samping pada hitungan dua. Pada akhir hitungan dua, tangannya berada ...
 
-**Kunci: C.** Irama teratur memiliki ketukan yang dapat diikuti dengan tepukan atau langkah ringan.
+- **A.** tetap terangkat
+- **B.** di belakang kepala
+- **C.** di samping badan
+- **D.** memegang lutut
 
-## 24. Mudah
+**Kunci: C.** Hitungan kedua meminta lengan kembali ke samping.
 
-Ketukan terdengar berulang dalam tempo nyaman. Bagaimana menjadikan ketukan sebagai panduan gerak?
+## 24. Mudah — ID 68448
 
-A. berlari secepat mungkin
-B. menghentikan musik dengan berteriak
-C. mengikuti ketukan yang berulang dengan gerak sederhana
-D. bergerak tanpa mendengar ketukan
+Saat mengikuti ayunan ringan, lengan Rina terasa sakit. Apa yang perlu dilakukan?
 
-**Kunci: C.** Irama teratur memiliki ketukan yang dapat diikuti dengan tepukan atau langkah ringan.
+- **A.** menambah jangkauan ayun agar mengejar ketukan
+- **B.** mengabaikan keluhan sampai semua selesai
+- **C.** berhenti dan memberi tahu guru
+- **D.** mengganti gerak sendiri tanpa menyampaikan keluhan
 
-## 25. Mudah
+**Kunci: C.** Kenyamanan dan keselamatan didahulukan. Keluhan perlu disampaikan kepada pendamping.
 
-Anak memilih gerak yang sederhana untuk mengikuti bunyi. Apa yang membantu gerak mengikuti irama?
+## 25. Mudah — ID 68450
 
-A. mengikuti ketukan yang berulang dengan gerak sederhana
-B. bergerak tanpa mendengar ketukan
-C. berlari secepat mungkin
-D. menghentikan musik dengan berteriak
+Bagian pertama menggunakan tepuk ringan, bagian kedua memakai ayunan lengan sesuai hitungan. Guru menyatakan bagian kedua mulai. Apa yang dilakukan peserta?
 
-**Kunci: A.** Irama teratur memiliki ketukan yang dapat diikuti dengan tepukan atau langkah ringan.
+- **A.** berganti ke ayunan sesuai contoh
+- **B.** tetap tepuk tanpa memperhatikan tanda baru
+- **C.** berlari ke tempat lain
+- **D.** mengubah hitungan sendiri
 
-## 26. Mudah
+**Kunci: A.** Tanda bagian kedua meminta jenis gerak yang baru.
 
-Ketukan menjadi panduan kapan gerak dimulai. Bagaimana menjadikan ketukan sebagai panduan gerak?
+## 26. Mudah — ID 68452
 
-A. berlari secepat mungkin
-B. menghentikan musik dengan berteriak
-C. mengikuti ketukan yang berulang dengan gerak sederhana
-D. bergerak tanpa mendengar ketukan
+Kelompok Sari melakukan dua tepuk ringan mengikuti hitungan bersama. Tujuan latihan bukan menjadi yang paling cepat. Apa yang dinilai?
 
-**Kunci: C.** Irama teratur memiliki ketukan yang dapat diikuti dengan tepukan atau langkah ringan.
+- **A.** jumlah tepukan terbanyak tanpa melihat hitungan
+- **B.** siapa memiliki tangan paling besar
+- **C.** tepukan sesuai waktu yang ditetapkan
+- **D.** siapa berlari paling jauh
 
-## 27. Mudah
+**Kunci: C.** Gerak berirama dinilai dari kesesuaian terhadap ketukan, bukan kecepatan maksimum.
 
-Anak diminta menepuk mengikuti hitungan satu sampai empat. Apa yang membantu gerak mengikuti irama?
+## 27. Mudah — ID 68454
 
-A. mengikuti ketukan yang berulang dengan gerak sederhana
-B. bergerak tanpa mendengar ketukan
-C. berlari secepat mungkin
-D. menghentikan musik dengan berteriak
+Sebelum bunyi dimulai, guru menunjukkan urutan gerak pendek. Mengapa murid perlu memperhatikan contoh?
 
-**Kunci: A.** Irama teratur memiliki ketukan yang dapat diikuti dengan tepukan atau langkah ringan.
+- **A.** agar tahu bentuk dan urutan gerakan yang akan diikuti
+- **B.** agar dapat mengganti semua urutan sendiri
+- **C.** agar tidak perlu memperhatikan waktu
+- **D.** agar dapat memilih pemenang sebelum mencoba
 
-## 28. Mudah
+**Kunci: A.** Contoh menjelaskan bentuk gerak dan urutannya; bunyi kemudian menjadi pedoman waktu.
 
-Teman menggerakkan tangan mengikuti bunyi drum kecil. Bagaimana menjadikan ketukan sebagai panduan gerak?
+## 28. Mudah — ID 68456
 
-A. mengikuti ketukan yang berulang dengan gerak sederhana
-B. bergerak tanpa mendengar ketukan
-C. berlari secepat mungkin
-D. menghentikan musik dengan berteriak
+Pada latihan bertiga, Dara memberi hitungan sesuai arahan guru, sedangkan dua teman bertepuk mengikuti hitungan. Peran Dara adalah ...
 
-**Kunci: A.** Irama teratur memiliki ketukan yang dapat diikuti dengan tepukan atau langkah ringan.
+- **A.** pemberi aba-aba waktu
+- **B.** pemain yang mendapat nilai lemparan
+- **C.** pengambil alat di jalur aktif
+- **D.** penentu pemenang lari
 
-## 29. Mudah
+**Kunci: A.** Dara membantu menyediakan pedoman waktu yang sama bagi dua temannya.
 
-Suara ketukan tetap sama dari awal hingga akhir. Apa yang membantu gerak mengikuti irama?
+## 29. Mudah — ID 68458
 
-A. berlari secepat mungkin
-B. menghentikan musik dengan berteriak
-C. mengikuti ketukan yang berulang dengan gerak sederhana
-D. bergerak tanpa mendengar ketukan
+Lala kehilangan satu hitungan. Guru meminta ia menunggu sampai tanda awal berikut agar dapat kembali mengikuti kelompok. Apa yang dilakukan Lala?
 
-**Kunci: C.** Irama teratur memiliki ketukan yang dapat diikuti dengan tepukan atau langkah ringan.
+- **A.** menambah beberapa gerak sekaligus tanpa arahan
+- **B.** mengubah irama semua teman
+- **C.** menunggu tanda masuk kembali yang ditetapkan
+- **D.** melanjutkan dengan hitungan lama sendiri
 
-## 30. Mudah
+**Kunci: C.** Menunggu tanda yang disepakati membantu Lala bergabung kembali dengan kendali.
 
-Musik pelan terdengar dari pengeras suara. Bagaimana menjadikan ketukan sebagai panduan gerak?
+## 30. Mudah — ID 68460
 
-A. berlari secepat mungkin
-B. menghentikan musik dengan berteriak
-C. mengikuti ketukan yang berulang dengan gerak sederhana
-D. bergerak tanpa mendengar ketukan
+Setelah tanda akhir, guru meminta semua kembali pada posisi nyaman dan menunggu arahan. Apa yang dilakukan?
 
-**Kunci: C.** Irama teratur memiliki ketukan yang dapat diikuti dengan tepukan atau langkah ringan.
+- **A.** mulai pola baru tanpa tanda
+- **B.** mencoba gerak yang tidak diajarkan agar lebih cepat
+- **C.** selesaikan gerak dan ikuti arahan akhir
+- **D.** memindahkan batas ruang sendiri
 
-## 31. Sedang
+**Kunci: C.** Penutup kegiatan mengikuti tanda akhir dan arahan guru.
 
-Anak tertinggal satu gerak. Pendamping mengulang hitungan awal agar ia dapat mengikuti kembali. Bagaimana kembali mengikuti irama setelah tertinggal?
+## 31. Sedang — ID 68462
 
-A. kembali mendengar ketukan lalu mulai pada hitungan berikutnya
-B. bergegas hingga menabrak teman
-C. menghentikan teman yang masih bergerak
-D. mengulang gerak asal-asalan sambil berlari
+Dalam latihan, guru meminta hanya satu tepuk pada setiap ketukan, tanpa gerak tambahan. Rino bertepuk pada tiap ketukan tetapi menambahkan ayun di antara ketukan tanpa petunjuk. Apa yang perlu diperbaiki?
 
-**Kunci: A.** Mendengar ketukan berikutnya dan kembali mengikuti dari sana lebih aman daripada terburu-buru.
+- **A.** hilangkan ayun tambahan agar bentuk gerak sesuai tugas
+- **B.** ganti semua tepuk dengan langkah
+- **C.** ubah tempo guru agar sesuai ayun
+- **D.** anggap semua tambahan pasti memenuhi tugas
 
-## 32. Sedang
+**Kunci: A.** Tepuk pada ketukan sudah sesuai, tetapi ayunan tambahan bukan bagian rangkaian yang diminta.
 
-Ketukan tetap terdengar jelas setelah ia keliru. Apa langkah untuk bergabung lagi tanpa terburu-buru?
+## 32. Sedang — ID 68464
 
-A. menghentikan teman yang masih bergerak
-B. mengulang gerak asal-asalan sambil berlari
-C. kembali mendengar ketukan lalu mulai pada hitungan berikutnya
-D. bergegas hingga menabrak teman
+Satu kelompok melakukan pola langkah di tempat–tepuk. Guru mengulang pola yang sama dengan ketukan lebih lambat. Apa yang berubah dalam pelaksanaan?
 
-**Kunci: C.** Mendengar ketukan berikutnya dan kembali mengikuti dari sana lebih aman daripada terburu-buru.
+- **A.** pola berubah menjadi tepuk–langkah
+- **B.** langkah dan tepuk dilakukan bersamaan
+- **C.** gerak tetap langkah–tepuk, tetapi waktunya lebih renggang
+- **D.** ketukan menjadi lebih keras tanpa perubahan waktu
 
-## 33. Sedang
+**Kunci: C.** Tempo berubah tanpa perintah mengganti urutan gerakan.
 
-Gerakan teman mulai tidak serempak. Bagaimana kembali mengikuti irama setelah tertinggal?
+## 33. Sedang — ID 68466
 
-A. kembali mendengar ketukan lalu mulai pada hitungan berikutnya
-B. bergegas hingga menabrak teman
-C. menghentikan teman yang masih bergerak
-D. mengulang gerak asal-asalan sambil berlari
+Dina mengayun tangan saat hitungan satu dan dua sambil duduk. Raka mengayun tangan pada hitungan yang sama sambil berdiri. Guru mengizinkan kedua posisi. Apa persamaan geraknya?
 
-**Kunci: A.** Mendengar ketukan berikutnya dan kembali mengikuti dari sana lebih aman daripada terburu-buru.
+- **A.** keduanya mengikuti urutan waktu ayunan lengan
+- **B.** keduanya menggunakan tumpuan tubuh yang sama
+- **C.** keduanya berjalan ke tempat lain
+- **D.** keduanya harus berpindah kursi
 
-## 34. Sedang
+**Kunci: A.** Bentuk ayunan dan waktu dapat sama walaupun posisi duduk dan berdiri berbeda.
 
-Satu anak tertinggal. Guru meminta kelompok tenang dan mendengarkan ketukan yang masih berjalan. Apa langkah untuk bergabung lagi tanpa terburu-buru?
+## 34. Sedang — ID 68468
 
-A. kembali mendengar ketukan lalu mulai pada hitungan berikutnya
-B. bergegas hingga menabrak teman
-C. menghentikan teman yang masih bergerak
-D. mengulang gerak asal-asalan sambil berlari
+Tia dan Sari diminta bertepuk pada bunyi pertama. Tia menepuk ketika bunyi muncul; Sari menepuk sebelum bunyi. Apa yang perlu diperbaiki Sari?
 
-**Kunci: A.** Mendengar ketukan berikutnya dan kembali mengikuti dari sana lebih aman daripada terburu-buru.
+- **A.** menunggu ketukan sebelum melakukan tepuk
+- **B.** mengubah tepuk menjadi langkah
+- **C.** menambah jumlah tepuk pada setiap bunyi
+- **D.** mengubah arah hadap Tia
 
-## 35. Sedang
+**Kunci: A.** Tujuannya menyesuaikan waktu tepukan dengan bunyi pertama, bukan mendahuluinya.
 
-Kelompok berhenti sebentar lalu mulai lagi bersama. Bagaimana kembali mengikuti irama setelah tertinggal?
+## 35. Sedang — ID 68470
 
-A. kembali mendengar ketukan lalu mulai pada hitungan berikutnya
-B. bergegas hingga menabrak teman
-C. menghentikan teman yang masih bergerak
-D. mengulang gerak asal-asalan sambil berlari
+Kartu berisi tepuk–diam–ayun. Setiap kartu memakai satu ketukan. Dina justru berayun segera setelah tepuk tanpa menunggu bagian diam. Apa yang belum sesuai?
 
-**Kunci: A.** Mendengar ketukan berikutnya dan kembali mengikuti dari sana lebih aman daripada terburu-buru.
+- **A.** satu ketukan jeda di antara tepuk dan ayun terlewat
+- **B.** tepuk seharusnya dilakukan paling akhir
+- **C.** ayun tidak boleh muncul sama sekali
+- **D.** semua ketukan harus diganti menjadi langkah
 
-## 36. Sedang
+**Kunci: A.** Diam merupakan bagian rangkaian yang memakai waktu satu ketukan.
 
-Irama berlangsung lambat dan mudah diikuti kembali. Apa langkah untuk bergabung lagi tanpa terburu-buru?
+## 36. Sedang — ID 68472
 
-A. menghentikan teman yang masih bergerak
-B. mengulang gerak asal-asalan sambil berlari
-C. kembali mendengar ketukan lalu mulai pada hitungan berikutnya
-D. bergegas hingga menabrak teman
+Guru meminta ayunan kecil sesuai ruang. Pada bagian kedua ketukan menjadi lebih cepat, tetapi batas jangkauan ayun tetap sama. Apa yang disesuaikan murid?
 
-**Kunci: C.** Mendengar ketukan berikutnya dan kembali mengikuti dari sana lebih aman daripada terburu-buru.
+- **A.** jangkauan pasti menjadi lebih lebar
+- **B.** arah ayunan pasti terbalik
+- **C.** waktu ayunan, sementara jangkauan tetap dalam batas yang ditetapkan
+- **D.** tanda kaki dipindahkan setiap ketukan
 
-## 37. Sedang
+**Kunci: C.** Perubahan tempo tidak mengharuskan gerak menjadi lebih besar atau mengubah tempat.
 
-Anak melewatkan satu tepukan saat lagu berjalan. Bagaimana kembali mengikuti irama setelah tertinggal?
+## 37. Sedang — ID 68474
 
-A. menghentikan teman yang masih bergerak
-B. mengulang gerak asal-asalan sambil berlari
-C. kembali mendengar ketukan lalu mulai pada hitungan berikutnya
-D. bergegas hingga menabrak teman
+Dari kedua lengan di samping, Dira mengikuti hitungan satu: angkat ke depan; dua: turunkan ke samping; tiga: rentangkan ke samping sesuai contoh. Pada ketukan mana lengan berada di posisi depan?
 
-**Kunci: C.** Mendengar ketukan berikutnya dan kembali mengikuti dari sana lebih aman daripada terburu-buru.
+- **A.** ketukan dua
+- **B.** ketukan tiga
+- **C.** ketukan satu
+- **D.** semua ketukan
 
-## 38. Sedang
+**Kunci: C.** Posisi depan hanya disebut pada hitungan satu. Kemudian lengan turun dan direntangkan ke sisi badan.
 
-Anak lupa urutan gerak pada bagian tengah. Apa langkah untuk bergabung lagi tanpa terburu-buru?
+## 38. Sedang — ID 68476
 
-A. menghentikan teman yang masih bergerak
-B. mengulang gerak asal-asalan sambil berlari
-C. kembali mendengar ketukan lalu mulai pada hitungan berikutnya
-D. bergegas hingga menabrak teman
+Saat kelompok mencoba gerak berirama, Dodi kehilangan urutan. Guru memberikan tanda khusus untuk memulai lagi bersama. Mengapa Dodi perlu menunggu tanda tersebut?
 
-**Kunci: C.** Mendengar ketukan berikutnya dan kembali mengikuti dari sana lebih aman daripada terburu-buru.
+- **A.** agar semua teman harus mengulang tanpa izin
+- **B.** agar urutan gerak dapat diabaikan
+- **C.** agar kembali mengikuti waktu kelompok dengan kendali
+- **D.** agar Dodi mengambil seluruh giliran teman
 
-## 39. Sedang
+**Kunci: C.** Tanda masuk kembali menyelaraskan waktu tanpa membuat Dodi terburu-buru.
 
-Anak kehilangan hitungan dan ingin bergabung kembali tanpa gerak terburu-buru. Bagaimana kembali mengikuti irama setelah tertinggal?
+## 39. Sedang — ID 68478
 
-A. menghentikan teman yang masih bergerak
-B. mengulang gerak asal-asalan sambil berlari
-C. kembali mendengar ketukan lalu mulai pada hitungan berikutnya
-D. bergegas hingga menabrak teman
+Nia diminta bergerak ke kanan pada hitungan pertama dan kembali pada hitungan kedua. Ia bergerak ke kiri pada hitungan pertama, lalu kembali tepat hitungan kedua. Apa yang belum sesuai?
 
-**Kunci: C.** Mendengar ketukan berikutnya dan kembali mengikuti dari sana lebih aman daripada terburu-buru.
+- **A.** jumlah hitungan yang dilalui
+- **B.** waktu kembali pada hitungan kedua
+- **C.** arah pada hitungan pertama
+- **D.** posisi akhir yang kembali
 
-## 40. Sedang
+**Kunci: C.** Nia mengikuti kedua waktu, tetapi arah awal berbeda dari petunjuk.
 
-Temannya sudah memulai bagian gerak berikutnya. Apa langkah untuk bergabung lagi tanpa terburu-buru?
+## 40. Sedang — ID 68480
 
-A. kembali mendengar ketukan lalu mulai pada hitungan berikutnya
-B. bergegas hingga menabrak teman
-C. menghentikan teman yang masih bergerak
-D. mengulang gerak asal-asalan sambil berlari
+Pada contoh, bunyi ketukan berlangsung singkat. Guru mengulangnya dengan jarak waktu teratur yang lebih panjang. Apa pedoman perubahan gerak satu kali tiap ketukan?
 
-**Kunci: A.** Mendengar ketukan berikutnya dan kembali mengikuti dari sana lebih aman daripada terburu-buru.
+- **A.** gerak dilakukan dengan jarak waktu lebih panjang
+- **B.** gerak dilakukan lebih banyak tiap ketukan
+- **C.** gerak selalu menjadi lebih lebar
+- **D.** gerak harus lebih keras
 
-## 41. Sedang
+**Kunci: A.** Cepat-lambat gerak yang mengikuti satu ketukan bergantung pada jarak waktu ketukan, bukan keras atau panjang bunyi semata.
 
-Ruang gerak terbatas tetapi cukup untuk tepuk ringan. Bagaimana menyesuaikan besar gerak dengan ruang yang tersedia?
+## 41. Sedang — ID 68482
 
-A. membuat gerak yang lebih kecil ketika teman dekat
-B. merentangkan tangan penuh di barisan rapat
-C. berputar cepat ke arah teman
-D. berlari mengelilingi kelompok
+Guru menyebut T untuk tepuk, A untuk ayun, dan D untuk diam satu ketukan. Pola ditulis A–D–T. Bagaimana geraknya?
 
-**Kunci: A.** Gerak berirama tetap perlu ruang pribadi; besar gerak dapat disesuaikan.
+- **A.** ayun, diam satu ketukan, kemudian tepuk
+- **B.** tepuk, ayun, kemudian diam
+- **C.** diam, tepuk, kemudian ayun
+- **D.** ayun, tepuk, lalu diam
 
-## 42. Sedang
+**Kunci: A.** Setiap huruf dibaca dari kiri ke kanan sesuai arti yang diberikan.
 
-Teman di kanan dan kiri melakukan ayunan tangan. Apa penyesuaian yang mencegah ayunan mengenai teman?
+## 42. Sedang — ID 68484
 
-A. berputar cepat ke arah teman
-B. berlari mengelilingi kelompok
-C. membuat gerak yang lebih kecil ketika teman dekat
-D. merentangkan tangan penuh di barisan rapat
+Pada barisan, Rara mengikuti ketukan dengan rentangan lengan. Lengan hampir menyentuh teman di sebelahnya. Guru mengizinkan ayunan kecil di tempat yang sudah dinyatakan sesuai. Apa tujuan penyesuaian itu?
 
-**Kunci: C.** Gerak berirama tetap perlu ruang pribadi; besar gerak dapat disesuaikan.
+- **A.** mengganti setiap ketukan menjadi lomba cepat
+- **B.** menjadikan semua peserta sama tinggi
+- **C.** mempertahankan gerak mengikuti ketukan dengan ruang yang sesuai
+- **D.** menghapus tanda berhenti
 
-## 43. Sedang
+**Kunci: C.** Gerak dapat disesuaikan agar tetap mengikuti waktu dan tidak mengganggu ruang teman.
 
-Semua tetap di titik masing-masing. Ayunan lebar hampir mengenai teman, tetapi gerak kecil masih aman. Bagaimana menyesuaikan besar gerak dengan ruang yang tersedia?
+## 43. Sedang — ID 68486
 
-A. membuat gerak yang lebih kecil ketika teman dekat
-B. merentangkan tangan penuh di barisan rapat
-C. berputar cepat ke arah teman
-D. berlari mengelilingi kelompok
+Rina berjalan menuju tanda awal sebelum kegiatan, kemudian bertepuk mengikuti semua ketukan sambil tetap di tanda. Gerak berirama yang diminta pada tanda adalah ...
 
-**Kunci: A.** Gerak berirama tetap perlu ruang pribadi; besar gerak dapat disesuaikan.
+- **A.** tepukan tangan mengikuti ketukan
+- **B.** jalan menuju tanda sebelum bunyi dimulai
+- **C.** semua langkah dari pintu ke tempat latihan
+- **D.** gerak keluar dari tanda
 
-## 44. Sedang
+**Kunci: A.** Tugas berirama berlangsung pada bagian tepuk saat ketukan terdengar, bukan persiapan menuju tanda.
 
-Ayunan lebar melampaui jarak barisan. Guru meminta menyesuaikan gerak pada ruang yang tersedia. Apa penyesuaian yang mencegah ayunan mengenai teman?
+## 44. Sedang — ID 68488
 
-A. berputar cepat ke arah teman
-B. berlari mengelilingi kelompok
-C. membuat gerak yang lebih kecil ketika teman dekat
-D. merentangkan tangan penuh di barisan rapat
+Catatan guru menyebut empat ketukan. Nia bertepuk pada ketukan 1, 2 dan 4, sedangkan tugasnya bertepuk pada semua ketukan. Bagian yang terlewat adalah ...
 
-**Kunci: C.** Gerak berirama tetap perlu ruang pribadi; besar gerak dapat disesuaikan.
+- **A.** tepuk pada ketukan 1
+- **B.** tepuk pada ketukan 2
+- **C.** tepuk pada ketukan 3
+- **D.** tepuk pada ketukan 4
 
-## 45. Sedang
+**Kunci: C.** Ketukan ketiga tidak muncul dalam catatan tepukan Nia.
 
-Ruang aula sedang digunakan beberapa kelompok. Bagaimana menyesuaikan besar gerak dengan ruang yang tersedia?
+## 45. Sedang — ID 68490
 
-A. membuat gerak yang lebih kecil ketika teman dekat
-B. merentangkan tangan penuh di barisan rapat
-C. berputar cepat ke arah teman
-D. berlari mengelilingi kelompok
+Pada latihan kelompok, Dita membaca hitungan sesuai tempo yang diberikan guru dan teman-teman mengayun lengan mengikuti hitungan. Dita kemudian mengganti hitungan lebih cepat tanpa persetujuan. Apa masalahnya?
 
-**Kunci: A.** Gerak berirama tetap perlu ruang pribadi; besar gerak dapat disesuaikan.
+- **A.** pedoman waktu kelompok berubah tanpa kesepakatan
+- **B.** Dita memberi aba-aba karena tugasnya memang berbeda
+- **C.** ayunan pasti tidak dapat dilakukan bersama penghitungan
+- **D.** semua anggota selalu harus memberi hitungan berbeda
 
-## 46. Sedang
+**Kunci: A.** Pemberi hitungan menjaga pedoman waktu yang ditetapkan bersama, bukan mengubahnya sepihak.
 
-Teman di sebelah membutuhkan ruang lebih. Guru mengizinkan gerak tangan kecil di tempat. Apa penyesuaian yang mencegah ayunan mengenai teman?
+## 46. Sedang — ID 68492
 
-A. berputar cepat ke arah teman
-B. berlari mengelilingi kelompok
-C. membuat gerak yang lebih kecil ketika teman dekat
-D. merentangkan tangan penuh di barisan rapat
+Nia lebih nyaman mengikuti ketukan dengan tepuk ringan sambil duduk. Guru memperbolehkan gerak tersebut. Teman lain memilih langkah di tempat. Apa yang dapat dinilai dengan kriteria sama?
 
-**Kunci: C.** Gerak berirama tetap perlu ruang pribadi; besar gerak dapat disesuaikan.
+- **A.** jumlah langkah kaki Nia harus sama dengan teman
+- **B.** semua harus mempertahankan posisi berdiri
+- **C.** ketepatan melakukan gerak pada waktu ketukan
+- **D.** ukuran setiap gerakan harus sama
 
-## 47. Sedang
+**Kunci: C.** Cara gerak dapat berbeda sambil mengikuti waktu yang sama.
 
-Kelompok mengikuti gerak tangan saja di ruang yang tidak cukup untuk ayunan besar. Bagaimana menyesuaikan besar gerak dengan ruang yang tersedia?
+## 47. Sedang — ID 68494
 
-A. membuat gerak yang lebih kecil ketika teman dekat
-B. merentangkan tangan penuh di barisan rapat
-C. berputar cepat ke arah teman
-D. berlari mengelilingi kelompok
+Pada hitungan satu, Arga mengangkat tangan kanan. Pada hitungan dua ia menurunkan tangan kanan dan mengangkat tangan kiri sesuai contoh. Tangan mana yang terangkat pada akhir hitungan dua?
 
-**Kunci: A.** Gerak berirama tetap perlu ruang pribadi; besar gerak dapat disesuaikan.
+- **A.** kiri
+- **B.** kanan
+- **C.** keduanya
+- **D.** tidak ada
 
-## 48. Sedang
+**Kunci: A.** Tangan kanan sudah diturunkan, sedangkan tangan kiri diangkat pada ketukan kedua.
 
-Barisan berada dekat dinding. Apa penyesuaian yang mencegah ayunan mengenai teman?
+## 48. Sedang — ID 68496
 
-A. berputar cepat ke arah teman
-B. berlari mengelilingi kelompok
-C. membuat gerak yang lebih kecil ketika teman dekat
-D. merentangkan tangan penuh di barisan rapat
+Guru mengizinkan seorang murid mengikuti ketukan melalui kartu yang diangkat sesuai bunyi. Murid itu tidak mendengar seluruh ketukan, tetapi melakukan gerak tepat setiap kartu. Apa yang dicapai?
 
-**Kunci: C.** Gerak berirama tetap perlu ruang pribadi; besar gerak dapat disesuaikan.
+- **A.** ia tidak dapat mengikuti irama karena tidak memakai bunyi
+- **B.** ia pasti harus pindah tempat setiap kartu
+- **C.** ia mengikuti pedoman waktu melalui isyarat visual yang disepakati
+- **D.** ia harus mengganti tempo untuk semua peserta
 
-## 49. Sedang
+**Kunci: C.** Isyarat visual dapat mewakili waktu ketukan sehingga murid tetap berpartisipasi.
 
-Anak harus tetap berada dalam tanda lantai. Bagaimana menyesuaikan besar gerak dengan ruang yang tersedia?
+## 49. Sedang — ID 68498
 
-A. berputar cepat ke arah teman
-B. berlari mengelilingi kelompok
-C. membuat gerak yang lebih kecil ketika teman dekat
-D. merentangkan tangan penuh di barisan rapat
+Pola terdiri dari tiga gerak. Pada gerak kedua, guru memberi tanda berhenti karena ruang akan diperiksa. Riko belum mencapai gerak ketiga. Apa yang harus diikuti?
 
-**Kunci: C.** Gerak berirama tetap perlu ruang pribadi; besar gerak dapat disesuaikan.
+- **A.** selesaikan gerak ketiga dahulu karena pola lebih penting
+- **B.** ubah pola menjadi gerak lebih cepat
+- **C.** tanda berhenti; tunggu arahan sebelum menyelesaikan pola
+- **D.** lanjutkan sendiri di area lain
 
-## 50. Sedang
+**Kunci: C.** Tanda berhenti berlaku juga di tengah rangkaian. Kelanjutan menunggu arahan.
 
-Kelas sudah dirapikan, tetapi jarak antaranak hanya cukup untuk gerak ringan. Apa penyesuaian yang mencegah ayunan mengenai teman?
+## 50. Sedang — ID 68500
 
-A. membuat gerak yang lebih kecil ketika teman dekat
-B. merentangkan tangan penuh di barisan rapat
-C. berputar cepat ke arah teman
-D. berlari mengelilingi kelompok
+Rangkaian pertama meminta tepuk tangan, rangkaian kedua langkah di tempat. Keduanya mempunyai empat hitungan dengan tempo yang sama. Apa yang berbeda?
 
-**Kunci: A.** Gerak berirama tetap perlu ruang pribadi; besar gerak dapat disesuaikan.
+- **A.** jenis gerak anggota tubuh, bukan jumlah hitungan
+- **B.** jumlah hitungan menjadi delapan pada setiap rangkaian
+- **C.** tempo pasti menjadi berbeda
+- **D.** tempat latihan harus berubah
 
-## 51. Sedang
+**Kunci: A.** Tepuk menggunakan tangan, langkah menggunakan kaki. Tempo dan jumlah hitungan sudah dinyatakan sama.
 
+## 51. Sedang — ID 68502
 
 
-![Ilustrasi soal](gambar/05-ilustrasi-ditinjau.png)
 
+![Kartu pengalaman](gambar/05-ilustrasi-ditinjau.png)
 
-Tiga simbol dibaca dari kiri: telapak, telapak, jejak. Telapak berarti tepuk dan jejak berarti satu langkah. Urutan gerak mana yang sesuai dua tepuk diikuti satu langkah?
 
-A. bertepuk terus tanpa mengikuti tanda
-B. melompat tinggi pada setiap bunyi
-C. menepuk dua kali lalu melangkah satu kali
-D. melangkah tiga kali lalu menepuk keras
+Satu kartu dilakukan pada tiap ketukan. Lala telah mengikuti kartu pertama dan kedua dengan benar. Gerak apa yang dilakukan saat ketukan ketiga?
 
-**Kunci: C.** Pola gerak mengikuti urutan tanda; setiap simbol atau aba-aba memiliki arti.
+- **A.** tepuk lagi untuk ketiga kalinya
+- **B.** ayun lengan tanpa petunjuk
+- **C.** langkah sesuai kartu ketiga
+- **D.** diam tanpa mengikuti kartu
 
-## 52. Sedang
+**Kunci: C.** Gambar memuat urutan TEPUK, TEPUK, LANGKAH. Kartu ketiga meminta langkah.
 
-Kartu dari kiri ke kanan menunjukkan tepuk, tepuk, langkah. Bagaimana menjalankan pola tepuk–tepuk–langkah?
+## 52. Sedang — ID 68504
 
-A. bertepuk terus tanpa mengikuti tanda
-B. melompat tinggi pada setiap bunyi
-C. menepuk dua kali lalu melangkah satu kali
-D. melangkah tiga kali lalu menepuk keras
+Satu bagian berisi tepuk lalu ayun. Guru menetapkan mengulang bagian itu sekali lagi sesudah bagian pertama selesai. Apa yang dilakukan setelah ayun pertama?
 
-**Kunci: C.** Pola gerak mengikuti urutan tanda; setiap simbol atau aba-aba memiliki arti.
+- **A.** ayun kedua sebagai awal pola baru
+- **B.** diam sampai seluruh kegiatan selesai
+- **C.** kembali ke tepuk sebagai awal pengulangan
+- **D.** langkah menuju tanda lain
 
-## 53. Sedang
+**Kunci: C.** Pengulangan memulai kembali urutan yang sudah ditentukan.
 
-Guru memperagakan dua bunyi pendek dan satu langkah. Urutan gerak mana yang sesuai dua tepuk diikuti satu langkah?
+## 53. Sedang — ID 68506
 
-A. bertepuk terus tanpa mengikuti tanda
-B. melompat tinggi pada setiap bunyi
-C. menepuk dua kali lalu melangkah satu kali
-D. melangkah tiga kali lalu menepuk keras
+Guru menyebut “siap” sebelum rangkaian empat hitungan. Peserta hanya mulai bertepuk ketika hitungan satu dimulai. Tia bertepuk saat “siap”. Apa yang perlu diperbaiki?
 
-**Kunci: C.** Pola gerak mengikuti urutan tanda; setiap simbol atau aba-aba memiliki arti.
+- **A.** jumlah anggota kelompok
+- **B.** jenis alat yang dipakai guru
+- **C.** waktu mulai; tepuk pertama dilakukan pada hitungan satu
+- **D.** arah tepukan teman
 
-## 54. Sedang
+**Kunci: C.** Kata siap belum menjadi ketukan pertama. Gerak mulai sesuai tanda yang ditetapkan.
 
-Anak melihat simbol tangan, tangan, lalu kaki. Bagaimana menjalankan pola tepuk–tepuk–langkah?
+## 54. Sedang — ID 68508
 
-A. menepuk dua kali lalu melangkah satu kali
-B. melangkah tiga kali lalu menepuk keras
-C. bertepuk terus tanpa mengikuti tanda
-D. melompat tinggi pada setiap bunyi
+Seno menepuk pada setiap ketukan yang bertanda tepuk. Pada bagian diam, ia berhenti menepuk sesuai kartu. Apakah diam itu selalu berarti salah mengikuti irama?
 
-**Kunci: A.** Pola gerak mengikuti urutan tanda; setiap simbol atau aba-aba memiliki arti.
+- **A.** tidak, karena diam pada kartu merupakan bagian waktu yang memang diminta
+- **B.** ya, karena irama hanya ada ketika tangan terus bergerak
+- **C.** ya, semua ketukan wajib berisi tepuk
+- **D.** tidak, karena tidak ada aturan urutan
 
-## 55. Sedang
+**Kunci: A.** Ketepatan mengikuti irama mencakup gerakan maupun jeda yang telah ditetapkan.
 
-Pola dua tepuk lalu satu langkah akan diulang tiga kali. Urutan gerak mana yang sesuai dua tepuk diikuti satu langkah?
+## 55. Sedang — ID 68510
 
-A. menepuk dua kali lalu melangkah satu kali
-B. melangkah tiga kali lalu menepuk keras
-C. bertepuk terus tanpa mengikuti tanda
-D. melompat tinggi pada setiap bunyi
+Mira sudah hafal pola gerak. Sebelum mengulang, ia merasa tidak nyaman pada kaki dan memberi tahu guru. Apa yang perlu didahulukan?
 
-**Kunci: A.** Pola gerak mengikuti urutan tanda; setiap simbol atau aba-aba memiliki arti.
+- **A.** penilaian guru dan penyesuaian atau jeda sesuai kondisi Mira
+- **B.** menyelesaikan semua langkah karena sudah hafal
+- **C.** mengulang dengan tempo lebih cepat sebelum beristirahat
+- **D.** mengganti pola tanpa memberi tahu guru
 
-## 56. Sedang
+**Kunci: A.** Hafal rangkaian tidak memastikan tubuh nyaman. Keluhan perlu ditangani terlebih dahulu.
 
-Kartu meminta dua tepuk diikuti satu langkah; jumlah tepuk tidak boleh tertukar dengan langkah. Bagaimana menjalankan pola tepuk–tepuk–langkah?
+## 56. Sedang — ID 68512
 
-A. menepuk dua kali lalu melangkah satu kali
-B. melangkah tiga kali lalu menepuk keras
-C. bertepuk terus tanpa mengikuti tanda
-D. melompat tinggi pada setiap bunyi
+Awalnya guru memakai rentangan lengan sesuai ruang aula. Setelah berpindah ke tempat lebih kecil, guru mengizinkan tepuk ringan di tempat dengan hitungan sama. Apa yang berubah dan tetap?
 
-**Kunci: A.** Pola gerak mengikuti urutan tanda; setiap simbol atau aba-aba memiliki arti.
+- **A.** bentuk gerak berubah; pedoman waktu tetap
+- **B.** pedoman waktu berubah; rentangan tetap
+- **C.** keduanya selalu harus sama
+- **D.** jumlah peserta pasti bertambah
 
-## 57. Sedang
+**Kunci: A.** Pergantian bentuk gerak dapat menyesuaikan ruang, sementara ketukan yang digunakan tetap.
 
-Setelah satu langkah, pola kembali ke dua tepuk lalu satu langkah. Urutan gerak mana yang sesuai dua tepuk diikuti satu langkah?
+## 57. Sedang — ID 68514
 
-A. bertepuk terus tanpa mengikuti tanda
-B. melompat tinggi pada setiap bunyi
-C. menepuk dua kali lalu melangkah satu kali
-D. melangkah tiga kali lalu menepuk keras
+Guru melihat Beni berhasil mengikuti tiap ketukan, tetapi menukar tepuk dan ayun. Apa latihan perbaikan yang relevan?
 
-**Kunci: C.** Pola gerak mengikuti urutan tanda; setiap simbol atau aba-aba memiliki arti.
+- **A.** ganti seluruh tempo tanpa memperjelas urutan
+- **B.** pilih pemenang dari jumlah gerak terbanyak
+- **C.** pelajari ulang urutan kartu sambil mempertahankan ketepatan waktu
+- **D.** berlari mengikuti hitungan baru
 
-## 58. Sedang
+**Kunci: C.** Ketepatan waktu sudah sesuai; bentuk gerak pada tiap ketukan perlu diperbaiki.
 
-Gambar menunjukkan dua telapak lalu satu jejak kaki. Bagaimana menjalankan pola tepuk–tepuk–langkah?
+## 58. Sedang — ID 68516
 
-A. bertepuk terus tanpa mengikuti tanda
-B. melompat tinggi pada setiap bunyi
-C. menepuk dua kali lalu melangkah satu kali
-D. melangkah tiga kali lalu menepuk keras
+Dalam contoh A, satu langkah dilakukan tiap ketukan. Contoh B juga satu langkah tiap ketukan, tetapi ketukannya lebih rapat. Jika keduanya dilakukan sesuai batas guru, apa perbedaannya?
 
-**Kunci: C.** Pola gerak mengikuti urutan tanda; setiap simbol atau aba-aba memiliki arti.
+- **A.** contoh B selalu berpindah lebih jauh
+- **B.** contoh A memerlukan lebih banyak gerak tiap ketukan
+- **C.** langkah contoh B berlangsung dengan tempo lebih cepat
+- **D.** kedua tempo sama karena geraknya sama
 
-## 59. Sedang
+**Kunci: C.** Jarak ketukan yang lebih rapat membuat waktu antara langkah lebih singkat.
 
-Urutan kartu adalah tepuk-tepuk-langkah. Urutan gerak mana yang sesuai dua tepuk diikuti satu langkah?
+## 59. Sedang — ID 68518
 
-A. menepuk dua kali lalu melangkah satu kali
-B. melangkah tiga kali lalu menepuk keras
-C. bertepuk terus tanpa mengikuti tanda
-D. melompat tinggi pada setiap bunyi
+Pengamat melihat dua tepuk Rina pada awal dan akhir rangkaian, tetapi tidak mendengar hitungan. Guru ingin menilai apakah setiap tepuk tepat waktunya. Apa yang belum diketahui pengamat?
 
-**Kunci: A.** Pola gerak mengikuti urutan tanda; setiap simbol atau aba-aba memiliki arti.
+- **A.** hubungan waktu tepuk dengan hitungan yang ditetapkan
+- **B.** bahwa Rina melakukan tepuk
+- **C.** bagian tubuh yang bergerak
+- **D.** bahwa ada dua tepuk yang terlihat
 
-## 60. Sedang
+**Kunci: A.** Ketepatan waktu memerlukan pengamatan tepuk sekaligus ketukan sebagai pembanding.
 
-Tanda bulat berarti tepuk dan jejak berarti langkah. Kartu berurutan bulat, bulat, jejak. Bagaimana menjalankan pola tepuk–tepuk–langkah?
+## 60. Sedang — ID 68520
 
-A. menepuk dua kali lalu melangkah satu kali
-B. melangkah tiga kali lalu menepuk keras
-C. bertepuk terus tanpa mengikuti tanda
-D. melompat tinggi pada setiap bunyi
+Dua murid menepuk dengan urutan benar, tetapi salah satunya bergerak lebih awal dari hitungan bersama. Guru memperjelas tanda tiap ketukan. Apa tujuan perubahan itu?
 
-**Kunci: A.** Pola gerak mengikuti urutan tanda; setiap simbol atau aba-aba memiliki arti.
+- **A.** membantu keduanya menyelaraskan waktu tepuk
+- **B.** mengubah seluruh bentuk gerak menjadi lari
+- **C.** menambah jumlah tepuk tanpa batas
+- **D.** membuat hanya satu murid mengikuti kegiatan
 
-## 61. Sulit
+**Kunci: A.** Tanda tiap ketukan membantu peserta mengikuti pedoman waktu yang sama.
 
-Pola gerak ialah tepuk–langkah–tepuk–langkah. Dua gerak berikutnya yang mempertahankan pola ialah ...
+## 61. Sulit — ID 68522
 
-A. tepuk–langkah
-B. tepuk–tepuk
-C. langkah–tepuk
-D. langkah–langkah
+Satu pola berisi tepuk, diam satu ketukan, dan ayun. Pola dilakukan dua kali lengkap, satu kartu tiap ketukan. Pada ketukan keempat dan kelima, apa gerak yang diminta?
 
-**Kunci: A.** Pasangan tepuk–langkah diulang. Sesudah langkah pada akhir pola, gerak kembali ke tepuk lalu langkah.
+- **A.** tepuk lalu diam
+- **B.** ayun lalu tepuk
+- **C.** diam lalu ayun
+- **D.** tepuk lalu ayun
 
-## 62. Sulit
+**Kunci: A.** Ketukan 1–3 membentuk tepuk–diam–ayun. Ketukan 4–6 mengulang urutan tersebut.
 
-Satu rangkaian berisi dua tepuk lalu satu ayun. Jika dilakukan dua rangkaian lengkap, jumlah tepuk ialah ...
+## 62. Sulit — ID 68524
 
-A. dua
-B. tiga
-C. empat
-D. enam
+Tugas guru adalah tepuk pada hitungan satu, ayun pada dua, dan diam pada tiga. Rani melakukan jenis gerak tepat, tetapi setiap gerak aktif lebih awal dari ketukan. Bayu mengikuti waktu, tetapi menukar tepuk dan ayun. Apa masukan untuk masing-masing?
 
-**Kunci: C.** Setiap rangkaian memuat dua tepuk. Dua rangkaian memberi 2+2=4 tepuk; enam adalah jumlah semua geraknya.
+- **A.** Rani memperbaiki urutan; Bayu memperbaiki waktu
+- **B.** keduanya hanya perlu memperlebar ayun
+- **C.** Rani memperbaiki waktu gerak; Bayu memperbaiki urutan jenis gerak
+- **D.** keduanya sudah tepat pada seluruh tugas
 
-## 63. Sulit
+**Kunci: C.** Kesalahan Rani berkaitan dengan waktu. Bayu mengikuti waktu, tetapi jenis gerak pada ketukan pertama dan kedua tertukar.
 
-Guru memberi empat ketukan. Anak bergerak pada ketukan pertama dan ketiga, lalu diam pada kedua dan keempat. Berapa ketukan tanpa gerak?
+## 63. Sulit — ID 68526
 
-A. empat
-B. tiga
-C. dua
-D. satu
+Bagian A menggunakan tepuk–langkah, bagian B memakai ayun–diam. Guru meminta A dua kali, lalu B sekali. Setiap gerak atau diam memakai satu ketukan. Apa yang dilakukan pada ketukan keempat dan kelima?
 
-**Kunci: C.** Ketukan kedua dan keempat tetap dihitung tetapi berisi diam. Jadi ada dua ketukan tanpa gerak.
+- **A.** tepuk lalu langkah
+- **B.** ayun lalu diam
+- **C.** langkah lalu ayun
+- **D.** diam lalu tepuk
 
-## 64. Sulit
+**Kunci: C.** A dua kali menjadi tepuk, langkah, tepuk, langkah. B mulai pada ketukan kelima dengan ayun.
 
-Urutan kartu ialah ayun–tepuk–langkah. Beni menepuk lalu melangkah, tetapi belum melakukan awal rangkaian. Gerak awal yang terlewat ialah ...
+## 64. Sulit — ID 68528
 
-A. jongkok
-B. ayun
-C. langkah
-D. tepuk
+Awalnya kedua lengan berada di samping. Pada hitungan satu, tangan kanan naik; dua, tangan kiri naik; tiga, tangan kanan turun kembali ke samping. Pada hitungan empat, tangan kiri turun ke samping. Pada hitungan mana kedua tangan pertama kali terangkat bersama?
 
-**Kunci: B.** Ayun ditempatkan sebelum tepuk dan langkah. Dua gerak yang sudah dilakukan tidak menggantikan bagian pembuka.
+- **A.** setelah hitungan satu
+- **B.** setelah hitungan dua
+- **C.** setelah hitungan tiga
+- **D.** setelah hitungan empat
 
-## 65. Sulit
+**Kunci: B.** Pada satu hanya kanan terangkat. Pada dua, kiri naik sementara kanan tetap terangkat. Setelah itu keduanya diturunkan bergantian.
 
-Saat musik berhenti, aturan meminta semua menghentikan gerak dengan aman. Musik berhenti ketika rangkaian baru setengah. Apa yang diikuti?
+## 65. Sulit — ID 68530
 
-A. tempo paling cepat agar segera selesai
-B. keinginan menuntaskan seluruh kartu dahulu
-C. tanda berhenti meski rangkaian belum lengkap
-D. gerak teman yang belum mendengar tanda
+Pola awal adalah langkah kecil ke kanan lalu kembali ke tanda, satu gerak tiap ketukan. Guru mengubah pola menjadi langkah kecil ke kiri lalu kembali, dengan tempo yang sama. Apa yang berubah?
 
-**Kunci: C.** Tanda berhenti berlaku di tengah rangkaian juga. Anak tidak perlu memaksakan penyelesaian setelah tanda tersebut.
+- **A.** tempo gerak menjadi lebih cepat, arah tetap
+- **B.** posisi akhir berubah menjadi tempat lain
+- **C.** arah langkah pertama, sementara waktu gerak tetap
+- **D.** ketukan harus diulang dua kali
 
-## 66. Sulit
+**Kunci: C.** Sisi langkah awal berganti dari kanan ke kiri. Keduanya kembali ke tanda dan memakai tempo yang sama.
 
-Kartu A berarti tepuk, B berarti ayun. Urutan A–B–B–A berakhir dengan ...
+## 66. Sulit — ID 68532
 
-A. langkah maju
-B. diam tanpa petunjuk
-C. ayun
-D. tepuk
+Dalam ronde pertama, guru mengetuk pelan bunyinya dan jarak ketukan renggang. Ronde kedua bunyi lebih keras tetapi jarak antarketukan tetap renggang. Satu ayun diminta pada tiap ketukan. Apakah waktu ayun perlu menjadi lebih cepat?
 
-**Kunci: D.** Huruf terakhir A mempunyai arti tepuk. Banyaknya B di tengah tidak mengubah arti kartu penutup.
+- **A.** ya; bunyi keras selalu berarti ketukan cepat
+- **B.** ya; ayun harus dilakukan dua kali pada tiap ketukan
+- **C.** tidak; karena ronde kedua tidak memerlukan ayun
+- **D.** tidak; volume berubah, tetapi tempo tetap
 
-## 67. Sulit
+**Kunci: D.** Keras-lembut bunyi berbeda dari cepat-lambat ketukan. Jika jarak waktu ketukan tetap, tempo gerak tetap.
 
-Pola pendek berulang: langkah–tepuk–tepuk. Enam gerak pertama memuat berapa langkah?
+## 67. Sulit — ID 68534
 
-A. tiga
-B. dua
-C. satu
-D. empat
+Pada tugas tepuk–diam–tepuk, satu kartu tiap ketukan, pencatat A hanya menyebut dua tepuk. Pencatat B menyebut tepuk tepat pada ketukan pertama dan ketiga serta diam pada kedua. Mana yang cukup untuk menilai urutan dan waktu?
 
-**Kunci: B.** Enam gerak berisi dua pola lengkap yang panjangnya tiga gerak. Tiap pola mempunyai satu langkah, jadi seluruhnya dua.
+- **A.** A, karena dua tepuk membuktikan semuanya tepat waktu
+- **B.** B, karena mencatat gerak dan jeda pada ketukan yang ditetapkan
+- **C.** keduanya sama karena jumlah tepuk sama
+- **D.** A, karena jeda tidak pernah dihitung
 
-## 68. Sulit
+**Kunci: B.** Tugas memuat dua tepuk dan satu jeda pada posisi tertentu. B mencatat semua hubungan waktu itu.
 
-Anak diminta gerak kecil di tempat agar tidak memasuki ruang teman. Ia sudah mengikuti ketukan, tetapi langkahnya keluar tanda. Apa yang perlu disesuaikan?
+## 68. Sulit — ID 68536
 
-A. teman didorong menjauh
-B. ukuran langkah agar tetap di ruangnya
-C. ketukan dibuat hilang
-D. semua gerak dibuat lebih cepat
+Guru ingin melihat apakah pola tepuk–ayun lebih mudah diikuti pada tempo pelan atau tempo lain yang nyaman. Apa rancangan pengamatan yang membantu?
 
-**Kunci: B.** Mengikuti irama adalah satu kebutuhan, menjaga ruang aman kebutuhan lain. Yang belum sesuai ialah besar langkahnya.
+- **A.** bandingkan tepuk dari satu peserta dan lari dari peserta lain tanpa mencatat waktu
+- **B.** minta peserta yang sama mencoba pola dan bentuk gerak sama pada kedua tempo yang disetujui; catat ketepatan waktu dan urutan
+- **C.** ubah pola dan tempo sekaligus lalu anggap perbedaan hanya karena tempo
+- **D.** hanya amati satu tempo dan simpulkan keduanya sama
 
-## 69. Sulit
+**Kunci: B.** Untuk membandingkan tempo, pola serta peserta dibuat sebanding. Hasil dinilai dari urutan dan waktu sesuai tujuan.
 
-Guru menaruh kartu dari kiri: tepuk, ayun, diam. Kartu dibaca dari kanan untuk putaran berikutnya. Urutan baru ialah ...
+## 69. Sulit — ID 68538
 
-A. diam–tepuk–ayun
-B. tepuk–ayun–diam
-C. ayun–diam–tepuk
-D. diam–ayun–tepuk
+Kelompok sedang bergerak dengan pola tepuk–ayun–diam berulang. Rino tertinggal dan guru memintanya masuk kembali pada awal pola berikut. Kelompok baru menyelesaikan ayun pada pola sekarang. Kapan Rino bergabung?
 
-**Kunci: D.** Membaca dari kanan mengambil kartu diam dahulu, lalu ayun, dan terakhir tepuk. Isi kartu tidak berubah, hanya arah membacanya.
+- **A.** sekarang juga pada ayun yang telah selesai
+- **B.** pada ketukan diam dengan menambah ayun
+- **C.** setelah semua kegiatan selesai tanpa arahan
+- **D.** setelah ketukan diam berikut selesai, saat tepuk awal pola baru
 
-## 70. Sulit
+**Kunci: D.** Setelah ayun masih ada satu ketukan diam. Awal pola baru adalah tepuk berikutnya.
 
-Empat anak memulai bersama setelah tanda. Satu belum siap. Guru menetapkan semua harus siap sebelum mulai. Apa yang masih diperlukan?
+## 70. Sulit — ID 68540
 
-A. menunggu anak itu siap dengan bantuan guru
-B. memulai karena sebagian besar sudah siap
-C. mengeluarkan anak itu tanpa bertanya
-D. meminta tiga anak bergerak makin cepat
+Kelompok A mengikuti satu langkah di tempat tiap hitungan; kelompok B melakukan satu tepuk tiap hitungan sesuai pilihan yang diizinkan guru. Guru ingin keduanya mulai dan selesai bersamaan pada empat hitungan. Apa yang perlu disamakan?
 
-**Kunci: A.** Syaratnya semua siap, bukan sebagian besar. Anak yang belum siap perlu bantuan atau penyesuaian sebelum tanda mulai diberikan.
+- **A.** tanda mulai, tempo hitungan dan tanda akhir
+- **B.** bentuk semua gerakan walau kebutuhan berbeda
+- **C.** jumlah kaki yang menumpu sepanjang latihan
+- **D.** warna pakaian dan tinggi peserta
 
-## 71. Sulit
+**Kunci: A.** Kedua bentuk gerak dapat berlangsung serempak bila berbagi pedoman waktu yang sama.
 
-Pola ayun–tepuk diulang tiga kali. Gerak kelima ialah ...
+## 71. Sulit — ID 68542
 
-A. langkah
-B. ayun
-C. diam
-D. tepuk
+Susunan empat ketukan: T–J–T–A. T adalah tepuk, J jeda satu ketukan, A ayun. Setelah seluruh susunan dilakukan dua kali, pada ketukan berapa jeda muncul?
 
-**Kunci: B.** Urutannya ayun, tepuk, ayun, tepuk, ayun, tepuk. Gerak kelima adalah awal pasangan ketiga.
+- **A.** ketukan 2 dan 4
+- **B.** ketukan 2 dan 6
+- **C.** ketukan 4 dan 8
+- **D.** ketukan 1 dan 5
 
-## 72. Sulit
+**Kunci: B.** Dalam pola berisi empat ketukan, jeda ada pada urutan kedua. Pada pengulangan kedua, urutan kedua jatuh pada ketukan keenam.
 
-Satu kartu diam tetap memakai satu ketukan. Susunan tepuk–diam–tepuk–diam memerlukan ...
+## 72. Sulit — ID 68544
 
-A. dua ketukan dan empat tepuk
-B. dua ketukan dan dua tepuk
-C. empat ketukan dan dua tepuk
-D. empat ketukan dan empat tepuk
+Guru meminta gerak tepuk pada ketukan satu, kemudian ayun kecil di tempat pada dua, tanpa memindahkan kaki. Dodi menepuk dan mengayun tepat waktu, tetapi melangkah ke tanda lain pada dua. Apa laporan yang tepat?
 
-**Kunci: C.** Ada empat kartu sehingga empat ketukan. Dua kartu berisi diam, bukan tepuk; hanya kartu pertama dan ketiga berisi tepuk.
+- **A.** semua sesuai karena dua gerak tepat waktu
+- **B.** tempat sesuai, tetapi waktu pasti salah
+- **C.** urutan dan waktu sesuai; syarat tetap di tempat belum terpenuhi
+- **D.** Dodi belum melakukan tepuk sama sekali
 
-## 73. Sulit
+**Kunci: C.** Ketepatan waktu tidak menggantikan syarat ruang. Langkah ke tanda lain merupakan perpindahan yang tidak diminta.
 
-Dina keliru pada gerak kedua. Guru meminta berhenti, melihat contoh lagi, lalu mulai pada tanda berikut. Langkah sesudah melihat contoh ialah ...
+## 73. Sulit — ID 68546
 
-A. mengulang paling cepat tanpa melihat ruang
-B. meminta semua teman mengaku salah
-C. menunggu tanda berikut untuk mulai
-D. bergerak sendiri sebelum tanda
+Pola lama berbunyi tepuk–tepuk–ayun–diam. Guru meminta dua tepuk tetap di awal, tetapi ayun dipindah ke setelah diam. Urutan baru menjadi ...
 
-**Kunci: C.** Rencana pemulihan mempunyai urutan tertentu. Sesudah melihat contoh, anak menunggu tanda agar masuk kembali sesuai arahan.
+- **A.** tepuk–diam–tepuk–ayun
+- **B.** diam–ayun–tepuk–tepuk
+- **C.** tepuk–tepuk–diam–ayun
+- **D.** tepuk–ayun–tepuk–diam
 
-## 74. Sulit
+**Kunci: C.** Dua tepuk tetap pertama dan kedua. Urutan ketiga dan keempat bertukar.
 
-Tepuk pertama pelan dan tepuk kedua sedikit lebih kuat sesuai contoh. Jika pasangan itu diulang, tepuk ketiga seharusnya ...
+## 74. Sulit — ID 68548
 
-A. kembali pelan
-B. lebih kuat lagi tanpa batas
-C. tidak perlu mengikuti contoh
-D. selalu paling keras
+Rani menampilkan tepuk–ayun–tepuk–ayun pada empat ketukan. Dira menampilkan langkah di tempat–diam–langkah di tempat–diam pada empat ketukan yang sama. Keduanya tepat waktu sesuai pilihan guru. Apa yang sama dan berbeda?
 
-**Kunci: A.** Pengulangan memulai kembali pasangan pelan–lebih kuat. Gerak ketiga bukan perintah terus menaikkan kekuatan.
+- **A.** tempo dan jumlah ketukan sama, bentuk serta urutan gerak berbeda
+- **B.** bentuk gerak sama, tempo pasti berbeda
+- **C.** keduanya mempunyai jumlah gerak aktif sama
+- **D.** Rani memakai waktu lebih lama karena tidak ada jeda
 
-## 75. Sulit
+**Kunci: A.** Kedua peserta memakai empat ketukan bersama. Rani memiliki empat gerak aktif; Dira memiliki dua langkah dan dua jeda.
 
-Dua gerak awal ialah langkah kanan lalu langkah kiri. Setiap langkah dilakukan pada tanda sendiri sesuai contoh guru. Untuk dua pasangan lengkap, urutannya ...
+## 75. Sulit — ID 68550
 
-A. kanan–kiri–kiri–kanan
-B. kiri–kanan–kanan–kiri
-C. kanan–kanan–kiri–kiri
-D. kanan–kiri–kanan–kiri
+Papan tugas berisi 1 tepuk, 2 ayun, 3 diam, 4 langkah di tempat. Catatan Seno menunjukkan 1 tepuk, 2 ayun, 3 langkah di tempat, 4 diam. Apa perlu diperbaiki?
 
-**Kunci: D.** Pasangan kanan–kiri harus tetap utuh pada tiap pengulangan. Mengelompokkan dua kanan lebih dahulu mengubah pola.
+- **A.** ubah ketukan 1 menjadi ayun
+- **B.** hapus ketukan 2
+- **C.** semua sudah tepat karena jumlah geraknya sama
+- **D.** tukar gerak pada ketukan 3 dan 4
 
-## 76. Sulit
+**Kunci: D.** Ketukan ketiga dan keempat tertukar. Jumlah gerak yang sama tidak menjamin urutannya benar.
 
-Guru memberi pilihan gerak ringan yang nyaman dan tetap mengikuti aba-aba. Lia memilih ayun kecil karena ayun lebar tidak nyaman. Penilaian yang tepat ialah ...
+## 76. Sulit — ID 68552
 
-A. pilihan Lia dapat mengikuti aturan penyesuaian yang diberikan
-B. Lia harus selalu mengayun selebar teman
-C. semua anak harus mempunyai jangkauan sama
-D. gerak kecil berarti pasti tidak mengikuti aba-aba
+Satu pola meminta dua tepuk di tempat lalu satu langkah menuju tanda lain, setiap bagian satu ketukan. Rina menyelesaikan semuanya sesuai contoh. Bagian mana termasuk gerak berpindah tempat dan pada ketukan mana?
 
-**Kunci: A.** Petunjuk memperbolehkan penyesuaian gerak. Ukuran ayun dapat berbeda sementara aba-aba bersama tetap diikuti.
+- **A.** langkah pada ketukan ketiga
+- **B.** tepuk pada ketukan pertama
+- **C.** tepuk pada ketukan kedua
+- **D.** semua bagian karena mengikuti ketukan
 
-## 77. Sulit
+**Kunci: A.** Tepuk terjadi di tempat. Langkah menuju tanda lain membuat tubuh berpindah pada ketukan ketiga.
 
-Rangkaian pertama berisi tepuk–ayun. Rangkaian kedua ayun–tepuk. Jika keduanya dilakukan berurutan sekali, dua gerak di tengah ialah ...
+## 77. Sulit — ID 68554
 
-A. tepuk–tepuk
-B. ayun–tepuk
-C. ayun–ayun
-D. tepuk–ayun
+Dua kelompok mempunyai tugas berbeda. A tepuk pada hitungan 1 dan 3 serta diam pada 2 dan 4. B diam pada 1 dan 3 serta ayun pada 2 dan 4. Jika kedua kelompok tepat waktu, apa terjadi pada ketukan kedua?
 
-**Kunci: C.** Gabungannya tepuk, ayun, ayun, tepuk. Gerak kedua dan ketiga sama-sama ayun karena berasal dari dua rangkaian berbeda.
+- **A.** A tepuk, B diam
+- **B.** keduanya tepuk
+- **C.** A diam, B ayun
+- **D.** keduanya diam
 
-## 78. Sulit
+**Kunci: C.** Ketukan kedua merupakan jeda bagi A dan waktu ayunan bagi B. Keduanya tetap mengikuti hitungan bersama.
 
-Satu gerak dilakukan setiap ketukan. Musik memberi lima ketukan, lalu berhenti. Anak baru melakukan empat gerak. Menurut aturan tanda berhenti, ia perlu ...
+## 78. Sulit — ID 68556
 
-A. menyuruh guru mengulang semua ketukan
-B. terus bergerak sampai musik menyala lagi
-C. berhenti dengan aman tanpa menambah gerak sendiri
-D. menambah lima gerak agar sama banyak
+Ayu tepat mengikuti waktu ayunan, tetapi jangkauannya melewati batas ruang yang ditetapkan. Bima menjaga batas ruang, tetapi sering mulai sebelum ketukan. Apa masukan yang sesuai?
 
-**Kunci: C.** Ketika tanda berhenti muncul, anak mengikuti penghentian. Selisih hitungan tidak menjadi izin bergerak sendiri setelahnya.
+- **A.** Ayu memperbaiki waktu; Bima memperbesar jangkauan
+- **B.** keduanya harus melakukan gerak secepat mungkin
+- **C.** Ayu menyesuaikan jangkauan; Bima memperbaiki waktu sesuai tanda
+- **D.** keduanya sudah memenuhi seluruh tujuan
 
-## 79. Sulit
+**Kunci: C.** Ketepatan waktu dan ruang merupakan kriteria berbeda. Masing-masing perlu memperbaiki kriteria yang belum sesuai.
 
-Kartu pertama sampai keempat ialah tepuk–langkah–ayun–diam. Guru hanya meminta dua kartu tengah. Gerak yang diminta ialah ...
+## 79. Sulit — ID 68558
 
-A. ayun–diam
-B. langkah–ayun
-C. tepuk–langkah
-D. tepuk–diam
+Pola terdiri dari empat ketukan. Guru memberi tanda berhenti sebelum ketukan ketiga karena lantai perlu diperiksa. Dua gerak awal sudah dilakukan. Bagaimana catatan dan tindakan yang benar?
 
-**Kunci: B.** Dua kartu tengah pada susunan empat kartu adalah posisi kedua dan ketiga, yaitu langkah dan ayun.
+- **A.** empat gerak dianggap selesai karena dua kartu tersisa
+- **B.** dua gerak telah dilakukan; hentikan kegiatan dan tunggu arahan untuk kelanjutan
+- **C.** tetap lakukan dua gerak tersisa sebelum berhenti
+- **D.** pola dianggap tidak pernah dimulai
 
-## 80. Sulit
+**Kunci: B.** Catatan menunjukkan dua gerak selesai. Tanda berhenti berlaku saat diberikan dan sisa kegiatan menunggu keputusan guru.
 
-Aba-aba satu berarti bersiap, dua berarti mulai, tiga berarti selesai. Guru baru memberi satu. Apa yang sesuai?
+## 80. Sulit — ID 68560
 
-A. memilih aba-aba sendiri
-B. bersiap tanpa memulai rangkaian
-C. langsung memulai semua gerak
-D. menganggap kegiatan selesai
+Guru ingin pola empat ketukan dengan satu tepuk pada awal, satu ayun pada akhir, dan dua jeda di antaranya. Apa susunan yang tepat?
 
-**Kunci: B.** Satu hanya meminta kesiapan. Izin memulai baru diberikan lewat aba-aba dua yang belum muncul.
+- **A.** tepuk–ayun–diam–diam
+- **B.** tepuk–diam–diam–ayun
+- **C.** diam–tepuk–diam–ayun
+- **D.** tepuk–diam–ayun–diam
 
-## 81. Sulit
+**Kunci: B.** Awal dan akhir telah ditetapkan. Dua ketukan tengah diisi jeda.
 
-Pada enam ketukan, anak menepuk pada 1, 3, dan 5. Pada ketukan lain ia mengayun ringan. Berapa ayunan yang dilakukan?
+## 81. Sulit — ID 68562
 
-A. dua
-B. tiga
-C. enam
-D. empat
+Ronde pertama terdiri dari dua ketukan tepuk yang dipandu Rani dan dua ketukan ayun dipandu Dodi. Setelah kedua bagian selesai, mereka bertukar tugas. Pada ketukan ketiga ronde baru, siapa yang memandu dan apa geraknya?
 
-**Kunci: B.** Ketukan yang tersisa adalah 2, 4, dan 6. Masing-masing berisi satu ayunan sehingga ada tiga ayunan.
+- **A.** Dodi memandu ayun
+- **B.** Rani memandu ayun
+- **C.** Rani memandu tepuk
+- **D.** Dodi memandu tepuk
 
-## 82. Sulit
+**Kunci: B.** Pada ronde baru, Dodi memandu dua tepuk awal dan Rani memandu bagian ayun. Ketukan ketiga adalah awal bagian ayun.
 
-Kartu tepuk–tepuk–ayun diulang. Satu kartu hilang pada susunan tepuk–tepuk–ayun–tepuk–...–ayun. Kartu yang hilang ialah ...
+## 82. Sulit — ID 68564
 
-A. tepuk
-B. diam
-C. ayun
-D. langkah
+Guru meminta dua murid bergerak secara bergantian pada empat hitungan: A tepuk pada hitungan pertama, B ayun pada kedua, lalu ulang. Apa catatan yang sesuai jika hanya murid yang mendapat giliran bergerak?
 
-**Kunci: A.** Tiga kartu pertama membentuk satu pola. Tiga berikutnya harus sama, sehingga kartu tengah pengulangan kedua adalah tepuk.
+- **A.** A tepuk, B ayun, A tepuk, B ayun
+- **B.** A dan B bergerak bersama pada semua hitungan
+- **C.** B ayun, A tepuk, B ayun, A tepuk
+- **D.** A tepuk, A tepuk, B ayun, B ayun
 
-## 83. Sulit
+**Kunci: A.** Setiap pasangan terdiri dari gerak A lalu B. Pengulangan mempertahankan susunan itu.
 
-Dua anak sudah mengikuti ketukan yang sama. Lengan mereka hampir bersentuhan. Apa yang perlu diperiksa sebelum melanjutkan?
+## 83. Sulit — ID 68566
 
-A. jarak serta ruang gerak dengan bantuan guru
-B. siapa paling banyak menepuk
-C. warna pakaian agar menjadi sama
-D. siapa mulai lebih dahulu kemarin
+Kelompok awal sering tidak memulai pada waktu yang sama saat melihat kartu urutan saja. Guru kemudian mengangkat satu tanda visual pada setiap ketukan, tanpa mengubah pola. Hasil kelompok lebih serempak. Apa simpulan sesuai bukti?
 
-**Kunci: A.** Ketepatan ketukan tidak menjamin ruang aman. Kedekatan lengan menunjukkan jarak atau ukuran gerak perlu disesuaikan.
+- **A.** tanda waktu membantu keselarasan pada percobaan itu
+- **B.** kartu urutan tidak pernah diperlukan untuk gerak berirama
+- **C.** semua murid pasti akan serempak pada semua pola
+- **D.** tempo pasti berubah menjadi jauh lebih lambat
 
-## 84. Sulit
+**Kunci: A.** Pengamatan mendukung tanda visual sebagai pedoman waktu. Tidak ada bukti tentang semua pola atau perubahan tempo.
 
-Guru mengubah penutup dari tepuk menjadi diam. Dua kartu sebelumnya tetap langkah–ayun. Rangkaian baru ialah ...
+## 84. Sulit — ID 68568
 
-A. langkah–ayun–diam
-B. tepuk–ayun–langkah
-C. diam–langkah–ayun
-D. langkah–diam–tepuk
+Guru memberi dua pilihan satu gerak per ketukan. P memakai tepuk ringan sambil duduk, Q langkah di tempat. Tugas memerlukan gerak pada 1 dan 3, diam pada 2 dan 4. Nia memilih P dan mengikuti seluruh empat ketukan. Teman berkata Nia belum memenuhi tugas karena tidak melangkah. Apa yang tepat?
 
-**Kunci: A.** Hanya kartu penutup yang diganti. Dua kartu awal tetap pada urutan semula, lalu diikuti diam.
+- **A.** Nia memenuhi pola waktu melalui pilihan P yang diizinkan
+- **B.** Nia hanya berhasil jika mengubah tepuk menjadi langkah
+- **C.** ketukan diam Nia dianggap hilang karena duduk
+- **D.** semua peserta harus memakai pilihan Q
 
-## 85. Sulit
+**Kunci: A.** Aturan mengizinkan dua bentuk gerak. Nia tepat mengikuti waktu gerak dan jeda yang ditetapkan.
 
-Pola A ialah tepuk–diam; B ialah ayun–diam. Jika A lalu B dilakukan sekali, jumlah kartu diam ialah ...
+## 85. Sulit — ID 68570
 
-A. tiga
-B. dua
-C. empat
-D. satu
+Satu pola menggunakan satu ketukan tepuk, satu ketukan ayun dan dua ketukan diam. Guru ingin dua pola lengkap. Berapa jumlah ketukan dan berapa gerak aktif yang dilakukan?
 
-**Kunci: B.** Masing-masing pola mempunyai satu diam. Dua pola yang digabung memberikan dua diam, meskipun gerak sebelumnya berbeda.
+- **A.** empat ketukan dan delapan gerak aktif
+- **B.** delapan ketukan dan empat gerak aktif
+- **C.** enam ketukan dan empat gerak aktif
+- **D.** delapan ketukan dan delapan gerak aktif
 
-## 86. Sulit
+**Kunci: B.** Tiap pola memiliki empat ketukan, dua aktif dan dua diam. Dua pola berarti delapan ketukan dan empat gerak aktif.
 
-Dodi ingin mengejar ketukan yang terlewat dengan bergerak dua kali sekaligus di ruang sempit. Guru meminta gerak tetap terkendali. Pilihan lebih tepat ialah ...
+## 86. Sulit — ID 68572
 
-A. memaksa dua gerak cepat walau ruang tidak cukup
-B. menganggap ketukan tidak perlu didengar lagi
-C. meminta contoh atau menunggu titik masuk sesuai arahan guru
-D. menggeser teman tanpa memberi tahu
+Rangkaian A adalah langkah kanan–kembali–tepuk–diam. Guru mengoreksi bahwa langkah pertama seharusnya ke kiri, dan tiga bagian lain sudah tepat. Apa pola yang perlu diikuti?
 
-**Kunci: C.** Mengejar hitungan tidak boleh menghilangkan kendali dan ruang aman. Guru dapat membantu anak masuk kembali pada bagian yang sesuai.
+- **A.** langkah kanan–tepuk–kembali–diam
+- **B.** tepuk–langkah kiri–diam–kembali
+- **C.** langkah kiri–kembali–tepuk–diam
+- **D.** langkah kiri–kembali–diam–tepuk
 
-## 87. Sulit
+**Kunci: C.** Koreksi hanya mengganti arah bagian pertama. Bagian kembali, tepuk dan diam tetap pada posisi awal.
 
-Urutan berakhir ayun jika kartu terakhir B; kartu A berarti tepuk. Dari pilihan berikut, mana yang memenuhi awal tepuk dan akhir ayun?
+## 87. Sulit — ID 68574
 
-A. B–A–A
-B. A–B–A
-C. B–A–B
-D. A–B–B
+Pada percobaan awal, kelompok memakai pola yang lebih panjang dengan tempo agak cepat. Setelah guru menyederhanakan pola dan memperlambat ketukan, peserta lebih tepat mengikuti gerak. Apa yang belum diketahui?
 
-**Kunci: D.** Awal tepuk memerlukan A pada tempat pertama dan akhir ayun memerlukan B terakhir. Hanya A–B–B memenuhi keduanya.
+- **A.** bahwa kedua perubahan dilakukan
+- **B.** bahwa ketepatan dilaporkan membaik
+- **C.** bahwa guru telah menyesuaikan kegiatan
+- **D.** apakah penyederhanaan pola atau perlambatan tempo sendiri paling berpengaruh
 
-## 88. Sulit
+**Kunci: D.** Dua unsur berubah bersamaan, sehingga pengamatan baru tidak memisahkan pengaruh masing-masing.
 
-Tiga gerak berbeda disusun sekali: tepuk, ayun, langkah. Ayun harus di tengah dan tepuk sebelum ayun. Urutan yang mungkin ialah ...
+## 88. Sulit — ID 68576
 
-A. langkah–ayun–tepuk
-B. ayun–tepuk–langkah
-C. tepuk–ayun–langkah
-D. tepuk–langkah–ayun
+Untuk latihan empat ketukan, guru menyiapkan dua kartu tepuk, satu ayun, satu diam. Ayun harus pada ketukan terakhir dan dua tepuk tidak boleh berdampingan. Susunan mana memenuhi semua syarat?
 
-**Kunci: C.** Ayun berada kedua dan tepuk harus mendahuluinya, sehingga tepuk pertama. Langkah menjadi kartu terakhir.
+- **A.** tepuk–tepuk–diam–ayun
+- **B.** diam–tepuk–tepuk–ayun
+- **C.** tepuk–diam–tepuk–ayun
+- **D.** tepuk–ayun–diam–tepuk
 
-## 89. Sulit
+**Kunci: C.** Ayun harus terakhir. Agar dua kartu tepuk terpisah, kartu diam berada di antara keduanya.
 
-Setiap kali guru mengetuk satu kali, anak berganti dari tangan di samping ke atas atau dari atas ke samping. Awalnya di samping. Sesudah empat ketukan, tangannya ...
+## 89. Sulit — ID 68578
 
-A. pasti memegang kepala
-B. kembali di samping
-C. tetap di atas
-D. pasti di depan
+Pola tepuk–ayun diulang dua kali dalam tempo pelan, kemudian dua kali dalam tempo lebih cepat yang diizinkan. Setiap pola memuat dua ketukan. Pada ketukan kelima, apa bentuk gerak serta tempo yang digunakan?
 
-**Kunci: B.** Dua ketukan mengembalikan posisi awal: atas lalu samping. Empat ketukan adalah dua pasangan perubahan, sehingga kembali di samping.
+- **A.** ayun pada tempo pelan
+- **B.** tepuk pada tempo lebih cepat
+- **C.** tepuk pada tempo pelan
+- **D.** ayun pada tempo lebih cepat
 
-## 90. Sulit
+**Kunci: B.** Empat ketukan pertama terdiri dari dua pola pelan. Ketukan kelima mengawali pola pertama pada tempo baru, yaitu tepuk.
 
-Gerak dimulai setelah semua siap dan musik memberi tanda. Semua sudah siap, tetapi tanda belum terdengar. Apa yang belum terpenuhi?
+## 90. Sulit — ID 68580
 
-A. jumlah kartu diam
-B. kesamaan tinggi badan
-C. kesiapan semua anak
-D. tanda mulai
+Guru meminta gerak sesuai urutan tepuk–ayun–diam, tepat pada tiga ketukan, dan tetap di tanda. Rani tepat urutan serta waktu tetapi melangkah keluar. Dodi tetap di tanda dan tepat waktu tetapi menukar dua gerakan aktif. Nia bertepuk pada satu, mengayun pada dua, diam pada tiga, dan tetap di tanda. Siapa memenuhi seluruh tugas?
 
-**Kunci: D.** Kesiapan dan tanda merupakan syarat terpisah. Kesiapan yang lengkap tidak menggantikan tanda yang ditetapkan guru.
+- **A.** Rani dan Nia
+- **B.** Dodi dan Nia
+- **C.** Rani dan Dodi
+- **D.** Nia
 
-## 91. Sulit
+**Kunci: D.** Rani belum memenuhi batas tempat. Dodi salah urutan. Hanya Nia memenuhi tiga kriteria.
 
-Kelompok ingin enam gerak dari pola dua kartu tepuk–ayun. Berapa kali pola perlu diulang lengkap?
+## 91. Sulit — ID 68582
 
-A. enam kali
-B. dua kali
-C. tiga kali
-D. empat kali
+Guru ingin mengetahui apakah kelompok mengikuti waktu serta urutan tepuk–ayun–diam. Catatan P berisi jumlah tepuk total. Catatan Q berisi gerakan pada tiap ketukan berikut waktu jedanya. Mana lebih sesuai tujuan?
 
-**Kunci: C.** Setiap pengulangan memberi dua gerak. Tiga pengulangan menghasilkan 2+2+2=6 gerak.
+- **A.** P, karena jumlah tepuk membuktikan seluruh urutan
+- **B.** keduanya pasti sama lengkap
+- **C.** Q, karena merekam bentuk gerak dan waktu tiap bagian
+- **D.** P, karena jeda tidak berhubungan dengan ketukan
 
-## 92. Sulit
+**Kunci: C.** Catatan Q dapat dibandingkan dengan semua bagian pola. Jumlah tepuk saja tidak menunjukkan ayunan, jeda atau ketepatan waktunya.
 
-Tanda berhenti datang sebelum giliran kelompok kedua. Kelompok pertama sudah bergerak. Apakah kelompok kedua harus segera menyusul tanpa izin?
+## 92. Sulit — ID 68584
 
-A. tidak, tunggu arahan setelah penghentian
-B. ya, jika musik masih diingat
-C. ya, agar jumlah geraknya sama saat itu juga
-D. tidak, sehingga kelompok kedua tidak boleh ikut lagi selamanya
+Pada latihan berirama, semua mulai setelah area dinyatakan siap dan guru menampilkan kartu mulai. Area semula siap, tetapi tanda berhenti diberikan untuk pemeriksaan ulang. Guru kemudian menyatakan area siap lagi, belum menampilkan kartu mulai. Apa yang dilakukan?
 
-**Kunci: A.** Kesamaan kesempatan dapat diatur kemudian. Tanda berhenti perlu diikuti sekarang dan bukan berarti kesempatan berikut dihapus selamanya.
+- **A.** tetap menunggu kartu mulai baru
+- **B.** mulai karena kartu lama masih berlaku
+- **C.** lanjutkan pola sendiri tanpa tanda
+- **D.** mulai hanya karena semua ingat hitungan
 
-## 93. Sulit
+**Kunci: A.** Kesiapan tempat dan tanda mulai merupakan dua syarat. Setelah penghentian, peserta mengikuti izin mulai yang baru.
 
-Kartu ayun diberi lingkaran, tepuk diberi bintang. Susunan bintang–lingkaran–bintang berarti ...
+## 93. Sulit — ID 68586
 
-A. tepuk–tepuk–ayun
-B. ayun–tepuk–ayun
-C. ayun–ayun–tepuk
-D. tepuk–ayun–tepuk
+Guru merencanakan dua pengulangan pola tepuk–diam–ayun, satu kartu tiap ketukan. Pencatat menulis tepuk–diam–ayun–tepuk–ayun–ayun. Hanya satu kartu salah. Kartu mana harus diganti dan dengan apa?
 
-**Kunci: D.** Makna simbol digunakan pada tiap tempat: bintang tepuk, lingkaran ayun, lalu bintang tepuk lagi.
+- **A.** kartu keempat diganti ayun
+- **B.** kartu ketiga diganti diam
+- **C.** kartu keenam diganti tepuk
+- **D.** kartu kelima diganti diam
 
-## 94. Sulit
+**Kunci: D.** Pola kedua harus sama dengan pertama: tepuk, diam, ayun. Kesalahan berada pada kartu kelima.
 
-Guru meminta urutan kecil–kecil–diam untuk langkah di tempat. Pada pengulangan kedua, dua langkah kecil sudah selesai. Gerak berikutnya ialah ...
+## 94. Sulit — ID 68588
 
-A. langkah paling lebar
-B. diam satu ketukan
-C. berlari ke depan
-D. langkah kecil lagi
+Foto awal dan foto akhir menunjukkan kedua lengan Nia di samping badan. Catatan guru menyebut pada hitungan satu lengan diangkat dan pada dua diturunkan kembali. Kaki tetap di tanda. Apa yang dapat disimpulkan?
 
-**Kunci: B.** Pengulangan kedua tetap memakai tiga bagian yang sama. Sesudah dua langkah kecil, bagian diam masih diperlukan.
+- **A.** tidak terjadi gerak karena foto awal dan akhir sama
+- **B.** ada dua perubahan posisi lengan sesuai hitungan, walau posisi awal dan akhir sama
+- **C.** Nia pasti berjalan selama dua hitungan
+- **D.** kedua lengan tidak pernah diangkat
 
-## 95. Sulit
+**Kunci: B.** Catatan hitungan membuktikan gerak di antara dua foto. Kembali ke posisi awal tidak menghilangkan gerakan tersebut.
 
-Lima kartu disusun tepuk–ayun–tepuk–ayun–tepuk. Jika kartu pertama diambil tanpa mengubah sisanya, susunan yang tertinggal diawali ...
+## 95. Sulit — ID 68590
 
-A. tepuk–tepuk
-B. tepuk–ayun
-C. ayun–ayun
-D. ayun–tepuk
+Tugas pertama mengikuti pola tepuk–diam–tepuk. Tugas kedua mengikuti ayun–tepuk pada tempo sama. Rino menepuk tiga kali pada tugas pertama. Sari melakukan tepuk–ayun pada tugas kedua. Apa yang perlu diperbaiki?
 
-**Kunci: D.** Kartu kedua yang lama menjadi kartu pertama yang baru. Setelah satu tepuk di depan diambil, tersisa ayun–tepuk–ayun–tepuk.
+- **A.** Rino mengubah semua tepuk menjadi langkah; Sari mempercepat tempo
+- **B.** Rino dan Sari hanya perlu mengubah tempat berdiri
+- **C.** keduanya sudah benar karena melakukan gerak aktif
+- **D.** Rino mempertahankan jeda pada ketukan kedua; Sari menukar urutan kembali sesuai tugas
 
-## 96. Sulit
+**Kunci: D.** Rino menghilangkan jeda yang diminta. Sari menukar dua jenis gerak. Umpan balik harus sesuai kesalahan masing-masing.
 
-Ayu menepuk sesuai irama, Beni mengayun sesuai irama. Guru memang memberi pilihan dua gerak itu. Apa yang dapat disimpulkan?
+## 96. Sulit — ID 68592
 
-A. geraknya berbeda tetapi keduanya dapat mengikuti pilihan guru
-B. hanya Ayu yang pasti mengikuti karena menepuk
-C. Beni pasti salah karena tidak meniru Ayu
-D. gerak yang berbeda selalu berarti irama berbeda
+Sari berhasil mengikuti empat ketukan pelan pada satu pola. Dodi berhasil pada empat ketukan dengan tempo lain. Keduanya belum mencoba pola yang lebih panjang. Apa kesimpulan yang didukung?
 
-**Kunci: A.** Petunjuk mengizinkan dua bentuk gerak. Kesamaan irama tidak mengharuskan jenis gerak semua anak sama.
+- **A.** masing-masing berhasil pada pola yang diamati; kemampuan mengikuti pola panjang belum diketahui
+- **B.** Sari pasti gagal pada setiap tempo lain
+- **C.** Dodi pasti bisa semua pola panjang
+- **D.** keduanya memiliki kemampuan sama pada semua gerak
 
-## 97. Sulit
+**Kunci: A.** Hasil pengamatan terbatas pada pola dan tempo yang telah dicoba.
 
-Rangkaian harus memakai satu tepuk dan satu ayun, tanpa menambah kartu. Ada berapa urutan berbeda?
+## 97. Sulit — ID 68594
 
-A. satu: tepuk–ayun saja
-B. empat, termasuk ayun–ayun
-C. tiga, termasuk tepuk–tepuk
-D. dua: tepuk–ayun atau ayun–tepuk
+Kelompok A telah memahami kartu pola tetapi belum mulai. B telah bergerak sesuai ketukan dan urutan. C masih memerlukan contoh dari guru. Apa laporan yang tepat?
 
-**Kunci: D.** Dua kartu berbeda bisa saling bertukar urutan. Tepuk–tepuk atau ayun–ayun tidak memakai kedua kartu yang tersedia.
+- **A.** A dan B pasti telah menyelesaikan pola
+- **B.** C sudah berhasil karena belum melakukan kesalahan
+- **C.** ketiganya pasti gagal karena hasil berbeda
+- **D.** hanya B tercatat memenuhi tugas; A memahami kartu tetapi belum mencoba; C memerlukan contoh
 
-## 98. Sulit
+**Kunci: D.** Memahami petunjuk, melaksanakan gerak dan masih membutuhkan penjelasan merupakan keadaan berbeda.
 
-Kartu penutup selalu diam. Anak membuat tepuk–ayun–tepuk lalu langsung meninggalkan tanda. Bagian yang belum ditampilkan ialah ...
+## 98. Sulit — ID 68596
 
-A. ayun di tengah
-B. tepuk kedua
-C. tepuk pertama
-D. diam sebagai penutup
+Guru meminta dua gerak berbeda di tempat dan satu jeda, masing-masing pada satu ketukan. P tepuk–tepuk–diam. Q tepuk–ayun–diam tanpa melangkah. R langkah menuju tanda lain–tepuk–diam. Mana memenuhi semua syarat?
 
-**Kunci: D.** Tiga gerak yang disebut sudah dilakukan, tetapi aturan masih meminta diam pada penutup sebelum keluar sesuai arahan.
+- **A.** P
+- **B.** R
+- **C.** P dan R
+- **D.** Q
 
-## 99. Sulit
+**Kunci: D.** P hanya memakai satu jenis gerak aktif. R mengubah tempat tubuh. Q memiliki dua gerak berbeda di tempat serta jeda.
 
-Kelompok berlatih dua bagian, masing-masing empat ketukan. Bagian kedua belum dimulai. Berapa ketukan dalam seluruh rencana, termasuk yang belum dilakukan?
+## 99. Sulit — ID 68598
 
-A. delapan
-B. empat
-C. enam
-D. dua
+Petunjuk awal hanya berbunyi “Tepuk, lalu ayun”. Guru ingin satu tepuk pada hitungan satu, diam pada dua, ayun pada tiga, kemudian berhenti. Petunjuk yang tepat adalah ...
 
-**Kunci: A.** Rencana lengkap berisi 4+4=8 ketukan. Empat adalah bagian yang sudah dilakukan, bukan seluruh rencana.
+- **A.** tepuk pada satu, diam pada dua, ayun pada tiga, lalu hentikan gerak sesuai tanda
+- **B.** tepuk dua kali tanpa jeda, ayun kapan saja
+- **C.** ayun pada satu, tepuk pada dua, lalu terus bergerak
+- **D.** tepuk dan ayun bersamaan tanpa memperhatikan tanda
 
-## 100. Sulit
+**Kunci: A.** Petunjuk lengkap menentukan bentuk gerak, waktu, jeda dan akhir rangkaian.
 
-Pada awal kegiatan guru memastikan lantai kering. Saat latihan, air minum tumpah dekat tanda kaki. Apa yang paling tepat sebelum melanjutkan pola?
+## 100. Sulit — ID 68600
 
-A. menginjak air mengikuti ketukan
-B. tetap bergerak karena pola belum selesai
-C. meminta teman bergeser mendadak sambil bergerak
-D. berhenti dengan aman dan memberi tahu guru agar area diperiksa
+Pada percobaan awal, murid mengikuti urutan dan tetap pada tanda tetapi beberapa gerak mendahului ketukan. Guru memperjelas hitungan. Catatan percobaan baru hanya menyebut waktu gerak kini tepat. Apa laporan yang dapat dibuat?
 
-**Kunci: D.** Tumpahan mengubah kondisi lantai. Urutan gerak tidak lebih penting daripada memeriksa perubahan yang dapat membuat area licin.
+- **A.** semua tujuan pasti tercapai karena ketukan sudah jelas
+- **B.** hasil percobaan awal berlaku sebagai bukti semua gerak terbaru
+- **C.** tidak ada perbaikan karena catatan belum mencakup semua tujuan
+- **D.** ketepatan waktu membaik; urutan dan batas tempat pada percobaan baru masih perlu diamati
+
+**Kunci: D.** Catatan terbaru membuktikan satu perbaikan. Dua kriteria lain masih perlu dibuktikan untuk percobaan yang sama.

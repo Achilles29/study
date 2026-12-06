@@ -1,0 +1,55 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "36ca515a0c874912227194da602cd63df0402f08edd2802e26b582f0e56802ae",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 originals use 10-item blocks of identical choices/explanations and repeated questions. Old #43 options mention objects not listed, #38 changes distance although observed issue is speed, #57 repeats readiness already stated, #53/#60 neglect start signal. Hard section includes rote arithmetic with weak relation to object control. New questions expand forms of object control, receiving versus reaching, roles and directions, observations and results, equipment and space, communication, feedback, inclusive adaptations, teacher-supervised soft-ball play. No instructions for violence, throwing force optimization or dangerous techniques.",
+  "selected_post_reading_corrections": {
+    "1": "Explicit soft-ball toss through air to basket, not generalized technical instruction.",
+    "2": "Receiving and controlling, not just touching.",
+    "19": "Teacher-guided retrieval only.",
+    "28": "Approved adapted rolling position.",
+    "32": "Arrival and controlled catch distinct.",
+    "35": "Manipulative versus locomotor.",
+    "38": "Readiness and start signal distinct.",
+    "48": "Unknown reception when observation obstructed.",
+    "58": "Distinct signs for send and retrieve.",
+    "60": "Trajectory type and target both needed.",
+    "61": "Pickup before target not evidence of successful reception.",
+    "67": "Full path observation rather than endpoints.",
+    "68": "Compare gentle approved modes and participant comfort.",
+    "71": "Classify movement of body and control of object separately.",
+    "73": "Track receiver and next role.",
+    "79": "Delay activity if pain; notify adult.",
+    "81": "Read actual map arrow and waiting zone, not inferred distance.",
+    "84": "Arrival and readiness explicitly confirmed.",
+    "87": "Two changes cannot isolate effect.",
+    "88": "Third card explicitly uses same soft ball.",
+    "89": "Counts arrival and successful receiving separately.",
+    "90": "Explicit crossing of line for all examples.",
+    "95": "Ball, not pupil, stops outside target.",
+    "97": "Preparation and completed outcome separate.",
+    "100": "New observation limited to one criterion."
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      81
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original 1000x400 source opened: Ruang pengiriman bola dan tempat menunggu, green waiting box above blue JALUR BOLA, Pengirim left, orange circle, arrow right to Sasaran circle. Source/native pixels matched. New question reads actual arrow and waiting area. No real dimensions or technique inferred."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/pjok.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33612/1/6.%20Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "PDF layout extraction previously read, lines774–797,1028–1056,1215–1290: Fase A locomotor/nonlocomotor/manipulative movements, fundamental skills, body/space/effort/relationship, exploration of strategies, authentic/formative observation and reflection, fair play, collaboration and safe help. Project Pintar local grade1 grouping.",
+    "limits": "Written questions assess concepts and decisions, not physical performance. Only supervised soft-ball activities, not risky skills or medical advice. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. One original image retained, no files removed."
+  ]
+}

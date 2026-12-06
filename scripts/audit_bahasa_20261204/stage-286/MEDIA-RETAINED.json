@@ -1,0 +1,25 @@
+{
+  "status": "original_image_read_and_native_pixels_matched",
+  "count": 2,
+  "records": [
+    {
+      "number": 62,
+      "id": 42364,
+      "source": "62-jalur-terpisah.png",
+      "source_sha256": "3f1241c8f24e37625dda6f47697f2e653e53e95390a1693090167f55163ffc5a",
+      "native_sha256": "228f4e1c45aa74f5f878f266a06352fb8afdd39da3f703d56d03d516db2715d7",
+      "pixels_match": true,
+      "disposition": "kept"
+    },
+    {
+      "number": 71,
+      "id": 42382,
+      "source": "71-salinan-tertunda.png",
+      "source_sha256": "631bf2afe188c85271b3ac27310408b43c4863e36604953ce6b1e7ed8c707dcd",
+      "native_sha256": "9acff0f147826650673bca2388b0d23855c84f566761f198795f81aa0210c09c",
+      "pixels_match": true,
+      "disposition": "kept"
+    }
+  ],
+  "visual": "Two original diagrams #62 common cause and #71 delayed copying visually inspected; exact native pixels matched."
+}

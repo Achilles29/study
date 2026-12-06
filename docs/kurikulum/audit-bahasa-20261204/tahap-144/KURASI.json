@@ -1,0 +1,62 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "143891be42442ecee3fce62c02d11714b679a442299f654974816641cde05a4c",
+  "questions_read": 100,
+  "questions_reauthored": 53,
+  "questions_retained": 47,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "8e98c372b070b9c475ff133a973ccbb59d1fb0ac82cfc88a9a9949899ac1ce33",
+  "findings": "All 100 original prompts, choices, explanations and keys read. 47 retained,53 revised. Focus safe space/equipment, readiness and stop cues, adult assistance, respect, fair adjustments, truthful scoring and evidence. All 12 existing board references retained but route math/shortest path/time/bypasses removed; prompts instead address rule labels, accurate evidence, supervision, versioning and compliance. Seven new diagrams viewed. Removed dangerous distractors and overgeneralized scoring.",
+  "images": {
+    "source_image_references": 12,
+    "kept_numbers": [
+      3,
+      18,
+      29,
+      31,
+      44,
+      58,
+      63,
+      73,
+      83,
+      84,
+      93,
+      94
+    ],
+    "new_numbers": [
+      13,
+      35,
+      39,
+      47,
+      72,
+      80,
+      100
+    ],
+    "new_source_count": 7,
+    "retained_media_sha256": "75a9c07921bdfd0b4235ede1187a17935582446c25c46523875c4b70068135f2",
+    "media_source_sha256": "4f49a38c67c7259eb97f85029a0cbe6517fd7f37e8355f6d9e725cf913260200",
+    "media_native_sha256": "3717a3ff2118fb52f614c2685f7f4563a1b4034ab496ca4ef14a9ee34fa610da",
+    "media_design_sha256": "8ba03df4b9c51fddb4d2051e3e44bd6fa4c3cd336aab9a61da5e5b5d009cf7bf",
+    "visual_review": "Original abstract board (not real location) and seven new diagrams read on two contact sheets. Exact source/native pixels matched; no original files removed. No path optimization or bypass instruction.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/pjok.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "PJOK Fase A printed pp15,26–27 and local semester2 unit08, original RESEARCH.md Fair Play Committee https://www.fairplayinternational.org/what-is-fair-play- and Victoria Fair Play Code https://sport.vic.gov.au/resources/fair-play-code, NSW physical education environment and Healthdirect (also rechecked for stage142), age-appropriate fair play, respect, safety, responsibility, inclusion, honest evidence. No adult competition rule, video playback, diagnosis or emergency procedure claims."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic safety, fairness, respect and rules;30 applied observations, readiness, score corrections, participation;40 multi-condition rules and evidence, fair allocation, data correction and safety decisions",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited,53 revised and47 retained without version change. No new IDs.",
+    "12 original refs and seven new illustrations; no originals removed.",
+    "Written tasks support understanding and reflection. Adult teacher directs safe practical activity. No real route/evasion, weapons, injury treatment or attack methods.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

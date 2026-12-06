@@ -9,3 +9,13 @@
 7. Sifat aplikasi pada soal dinyatakan sebagai model: penolakan benturan, URUNG, tempat sampah, aturan nama, cara salin pintasan, cara urut, serta pintasan yang mengikuti identitas. Tidak dijadikan ketentuan semua aplikasi. Nomor versi juga bukan bukti isi sudah diperiksa.
 8. Tiga tahap kurasi mencakup dua pembacaan penuh hasil ekspor dan pembacaan ulang semua 40 set sulit. Tiga puluh tujuh pemeriksaan model terbatas mendukung hitungan/status; tiga sulit lain memerlukan pembacaan semantik. Pemeriksaan tidak menjadi jaminan psikometrik atau pengesahan lomba.
 9. Status pemeriksaan silang dan impor dicatat terpisah pada review.json. Keberadaan CSV belum menyatakan soal sudah aktif.
+
+
+<!-- language-review-20261204-290 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 81 soal direvisi dan 19 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 3 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-290.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

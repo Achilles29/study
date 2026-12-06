@@ -24,3 +24,18 @@ Materi diambil dari capaian Fase A dengan bahasa, situasi, dan penalaran yang di
 1. [Baca soal dan pembahasan terkini](SOAL-DAN-PEMBAHASAN.md).
 2. `review.json` dan `import-receipt.json` mencatat checksum serta ID soal aktif yang sudah dicocokkan dengan database.
 3. Berkas `audit.json` lama merupakan catatan penyusunan awal; hasil rekonsiliasi terkini tersedia pada [laporan kelas 1](../../AUDIT-REKONSILIASI-20261117.json).
+
+
+<!-- language-review-20261204-25 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 1 rujukan gambar yang tidak membantu dilepas; berkas gambar asli tetap disimpan.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-25.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+
+### Catatan ketepatan materi dan gambar (revisi tahap 25)
+
+Ciri bendera kain resmi dibedakan dari ilustrasi/representasi; kartu #2 digunakan sebagai kartu belajar berlabel, bukan contoh ukuran resmi. Gambar #7 yang berulang tidak dirujuk lagi; berkas asli tidak dihapus. Acuan fakta: [UU Nomor 24 Tahun 2009](https://www.peraturan.go.id/files/UU%2024%20Tahun%202009.pdf), khususnya Pasal 4, 5, 7, 13–15, dan 24. Acuan pengenalan bendera pada kelas I: [Panduan Mata Pelajaran Pendidikan Pancasila 2025](https://repositori.kemendikdasmen.go.id/33626/1/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf). Materi dirancang konkret untuk Fase A, bukan hafalan nomor pasal atau sanksi hukum.

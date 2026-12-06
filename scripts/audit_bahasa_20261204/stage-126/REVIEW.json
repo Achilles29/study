@@ -1,0 +1,177 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "e703816f318e7c66019ec1a8d910d0900dce6aa44ede1337902efb3b78a3c204",
+  "questions_read": 100,
+  "questions_reauthored": 58,
+  "questions_retained": 42,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "23fd4dfea32bcd28d6b4e80bb8dc508f09671995576ee6be94b76da635aa4d88",
+  "findings": "All100 original prompts, options, keys and explanations individually read. 42 valid prior items retained, 58 revised for natural English vocabulary/dialogue, oral input, multi-feature image comparison, adjective and noun distinction, missing evidence, changes of description, logical filters. #32 now combines three image properties; #13 uses ordinary box, #56 compares box and bag rather than lid size, #87 uses an abstract sticker rule. 13 final oral stimuli reviewed against transcripts.",
+  "audio": {
+    "manifest_sha256": "b346073ba187c951465ca02d8cd0523aa9dcfb4db3eab93eddb2da2b7fc22760",
+    "review_sha256": "e85283cc35330f6d265edaf3964441d67e3b5ead10e822faa4a16c493d74bc20",
+    "mp3_files": 13,
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "recognizer_review": {
+      "status": "semantic_review_passed",
+      "audio_manifest_sha256": "b346073ba187c951465ca02d8cd0523aa9dcfb4db3eab93eddb2da2b7fc22760",
+      "transcript_sha256": "f5905d7eb8725bc934911a8615766a7d842df6ca3e0fbe9c733a111754da0b34",
+      "clips": 13,
+      "reviewed_all_transcripts": true,
+      "human_listening_claim": false,
+      "refined_numbers": [
+        33
+      ],
+      "refined_again": [],
+      "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+      "voice_license": {
+        "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+        "trainer_url": "https://brycebeattie.com/files/tts/",
+        "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+        "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Lessac model considered but rejected due to restrictive underlying dataset terms; none of its clips published."
+      },
+      "checks": [
+        {
+          "number": 1,
+          "sha256": "8bbefba46d1b329aa645d5c0e5d0735133e21e25d9cab4adb42159a96753441a",
+          "transcript": "The box is red.",
+          "answer": "Merah",
+          "note": "Box is red.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 5,
+          "sha256": "d09686966f204d9ac376b7588ee36fd1faf9e01d99bd8b762b9a35c27783b524",
+          "transcript": "I have a big box.",
+          "answer": "Sebuah kotak besar",
+          "note": "A big box; singular and size.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 8,
+          "sha256": "7a5bcf7e14e338b8787b9a0b85a21a9dcf2ed9b3ab142be85fba917e2494c567",
+          "transcript": "this is a green bag.",
+          "answer": "Hijau",
+          "note": "A green bag.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 11,
+          "sha256": "3c54bfa32b2d4f2d462555aa08cdd9e68163ce93b942a885e19b4a482a266939",
+          "transcript": "This is a soft pillow.",
+          "answer": "soft",
+          "note": "Soft pillow; soft adjective.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 13,
+          "sha256": "4a38cc35db9f0d6fb42c9689f3ec097379128b1bcfe5d1f47f1457ccffd94acc",
+          "transcript": "The box is open.",
+          "answer": "Terbuka",
+          "note": "Box is open.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 16,
+          "sha256": "7ba31fd99253612da914453252071b0cbe99ba34ca9f9ba9b1d190eb76d0a6df",
+          "transcript": "I have a black bag.",
+          "answer": "Hitam",
+          "note": "Black bag.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 18,
+          "sha256": "963fcb6628b8985ed2b9f0fa61cd8e4418f8be76bd75eb975339254824ecc8bd",
+          "transcript": "This is a short pencil.",
+          "answer": "Sebatang pensil pendek",
+          "note": "Short pencil.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 24,
+          "sha256": "e3d6b517d198841c7cdb13a0293e8b07c8cb1f3ac1fa4ebb493a13ded5e8a11b",
+          "transcript": "I see a brown chair.",
+          "answer": "Cokelat",
+          "note": "Brown chair.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 26,
+          "sha256": "601135f6870a29b72cdad31110c370dd0b056854bb0909c8d427ba0038f4b5b1",
+          "transcript": "It is small.",
+          "answer": "kecil",
+          "note": "It is small.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 30,
+          "sha256": "fe8156917be14b900bbaa99d1df5b125daba9584d0ee1739934e410cbf6c2dcc",
+          "transcript": "The ruler is long and green.",
+          "answer": "Panjang dan hijau",
+          "note": "Ruler long and green.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 33,
+          "sha256": "b1f3195efd942aba0254e461d8df8148b75b7cb9c40420f67d35c59b644f3186",
+          "transcript": "My toy is big. Its color is blue, not red.",
+          "answer": "Benda besar dan biru",
+          "note": "Final redo my toy is big and color blue not red; first ASR did not recognize target words and not installed.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 47,
+          "sha256": "88663a2f0b30cbac5d5180ca3c190cadbe6e6391f665ca40e75b842a576baf47",
+          "transcript": "I have a small green bag with a yellow star.",
+          "answer": "Tas hijau kecil dengan bintang kuning",
+          "note": "Small green bag with yellow star, all three descriptors.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 54,
+          "sha256": "2147ca972596f7f90ab05af7fab2d8a8b0bfee50d71b7dc40c74788649e91826",
+          "transcript": "My bag is bigger than this one.",
+          "answer": "Tas Rani lebih besar dari L; warnanya belum disebut.",
+          "note": "My bag is bigger than this one.",
+          "semantic_key_supported": true
+        }
+      ]
+    }
+  },
+  "images": {
+    "source_image_references": 6,
+    "kept_numbers": [
+      32,
+      41,
+      51,
+      61,
+      70,
+      78
+    ],
+    "new_numbers": [],
+    "new_source_count": 0,
+    "retained_media_sha256": "dde0cbbcb08c1d6fbba3ce327fd6592a61db0bb56504ebd67bdbb384f0f1f3c9",
+    "visual_review": "Original shape card diagram viewed; A small red circle, B big red circle, C small blue circle, D small red square, E big blue square, F big blue circle. Six references check combined traits, contrasts, pairs and counterexamples. Source/native pixels identical.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/1/3.%20Final%20Panduan%20Mata%20Pelajaran%20Bahasa%20Inggris_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Earlier stage17 official English guide lines551–577,918–941: optional Fase A oral introduction to English; local semester2 unit06 simple object descriptions. Compounded constraints are local enrichment, not a compulsory separate Fase A CP."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 colour, size, shape and adjective vocabulary;30 multi-feature description, correction, comparison and referent;40 finite trait constraints, changing state, uncertainty, logical contradiction and word formation",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 58 revised and 42 retained without version change. No new questions.",
+    "Six original image references retained and 13 synthetic English clips added; recognition and semantic verification, not human auditory assessment.",
+    "Fase A optional enrichment; MCQ does not measure productive speaking.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

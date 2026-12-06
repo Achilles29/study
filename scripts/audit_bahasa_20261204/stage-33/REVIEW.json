@@ -1,0 +1,51 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "b4c2c9347c7e7908edeed4960ed06e30227feb26cd16b0d6c5bcc52ed60db5bb",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "Old questions mostly repeat safety prohibitions, route checks and obvious distractors, especially at difficult level; little variation in actual locomotor concepts. Old #3 jumping not necessarily horizontal displacement, #2 speed alone insufficient to distinguish running from walking, #91 adds time when teacher did not require speed. Revisions emphasize actual displacement, type versus direction, path shape, speed, ordinary gait, task sequences, controlled movement, observation and evidence, inclusion, teacher-supervised safety; retain and meaningfully use original image #61.",
+  "selected_post_reading_corrections": {
+    "2": "Ordinary run has flight phase; not only faster than walking.",
+    "3": "Explicit jump to different location.",
+    "13": "Forward direction stated.",
+    "17": "Same movement, change tempo.",
+    "26": "Explicit landing target.",
+    "33": "Distinguish jumping in place from reaching different marker.",
+    "37": "Teacher-approved adapted movement, no inference of ability.",
+    "43": "Walking indoors still locomotor if displacement.",
+    "49": "Two photos establish location, not gait.",
+    "52": "Task goal, not maximum distance.",
+    "58": "Approved outside route explicitly leads to drinking place.",
+    "61": "Read text on actual card; not repeat all contents in stem.",
+    "68": "Comparable participants, same length, tempo, observations.",
+    "70": "Separate turns, no use of B before opened.",
+    "76": "Return to start does not erase displacement during movement.",
+    "81": "Both permitted route segments explicitly two-way.",
+    "87": "Two variables change together; no isolated causal claim.",
+    "88": "Different movement supports with explicit ordinary crawling example.",
+    "91": "Observations correspond to aim, not speed unless specified.",
+    "93": "Repeated long sound does not mean restart while moving.",
+    "100": "Later evidence covers one criterion; other two need reassessment."
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      61
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original 1000x400 source opened: Jalur latihan, A Kering, ada tas; B Basah, kosong; C Kering, kosong, diizinkan. Source/native pixels matched. The stem requires reading the conditions from the card, not duplicated labels in text."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/pjok.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33612/1/6.%20Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "PDF layout extraction lines774–797,1028–1056,1215–1290: Fase A fundamental locomotor/nonlocomotor/manipulative movement, body/space/effort/relationship, simple strategies, authentic/formative observation, symbols/images, reflection, fair play and finding trusted adult help. Project Pintar local grade1 grouping.",
+    "limits": "Written questions assess conceptual knowledge, strategy and reflection, not actual performance or clinical health. All movement under teacher guidance; no exercise plans or hazardous procedures. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. One original image retained, no files removed."
+  ]
+}

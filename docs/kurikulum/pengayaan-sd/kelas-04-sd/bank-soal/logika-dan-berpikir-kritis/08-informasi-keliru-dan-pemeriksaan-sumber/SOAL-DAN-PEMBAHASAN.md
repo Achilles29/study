@@ -1,1111 +1,1124 @@
-# Informasi keliru dan pemeriksaan sumber — kelas 4 SD
+# Informasi keliru dan pemeriksaan sumber — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Lala membaca dua buku humor yang ia sukai, lalu berkata, “Semua buku di perpustakaan pasti lucu.” Apa yang belum didukung pengalamannya?
+## 1. Mudah — ID 43842
 
-A. kesimpulan tentang seluruh buku, karena yang dibaca baru dua
-B. bahwa ada dua buku dalam pengalamannya
-C. bahwa ia pernah membaca buku humor
-D. bahwa dua buku yang dibacanya ia sukai
+Lala membaca dua buku humor yang membuatnya tertawa. Ia berkata, “Semua buku di perpustakaan ini lucu.” Apa kelemahan kesimpulannya?
 
-**Kunci: A.** Dua pengalaman memberi informasi tentang dua buku itu. Jenis dan isi buku lain belum diketahui, sehingga kata semua melampaui bukti yang disampaikan.
+- **A.** Ia baru mengetahui isi dua buku, bukan seluruh koleksi.
+- **B.** Kedua buku humor itu pasti tidak lucu karena belum membaca buku lain.
+- **C.** Dua buku cukup menunjukkan semua buku sejenis.
+- **D.** Ia belum membuktikan bahwa perpustakaan mempunyai buku apa pun.
 
-## 2. Mudah
+**Kunci: A.** Pengalaman Lala mendukung penilaian terhadap buku yang telah dibaca. Kata semua mencakup koleksi lain yang belum diperiksa.
 
-Delapan teman memilih penggaris P karena menyukai gambarnya. “Berarti P pasti paling kuat,” kata Beni. Mengapa alasan itu belum cukup?
+## 2. Mudah — ID 43844
 
-A. penggaris yang disukai pasti selalu paling lemah
-B. selera gambar belum menguji kekuatan penggaris
-C. delapan pilihan membuktikan tidak seorang pun menyukai gambarnya
-D. pilihan teman otomatis merupakan uji kekuatan bahan
+Delapan teman memilih sampul buku P karena gambarnya paling disukai. Beni mengira pilihan itu membuktikan P memiliki halaman paling banyak. Apa yang belum tepat?
 
-**Kunci: B.** Dukungan itu relevan untuk mengetahui gambar yang disukai pada kelompok tersebut. Kekuatan adalah sifat lain yang memerlukan bukti yang sesuai.
+- **A.** Buku yang banyak disukai pasti memiliki halaman paling sedikit.
+- **B.** Selera gambar tidak menunjukkan jumlah halaman buku.
+- **C.** Delapan pemilih berarti P mempunyai delapan halaman.
+- **D.** Jika sampul disukai, jumlah halaman tidak perlu diperiksa.
 
-## 3. Mudah
+**Kunci: B.** Data pilihan menunjukkan selera pada sampul. Untuk membandingkan jumlah halaman, diperlukan informasi jumlah halaman tiap buku.
 
-Sebuah usul rak ditolak hanya karena pengusul memakai sepatu kusam. Hal yang seharusnya diperiksa untuk menilai usul ialah ...
+## 3. Mudah — ID 43846
 
-A. rancangan rak dan alasan yang berkaitan dengan kegunaannya
-B. selera sepatu sebagai pengganti ukuran rak
-C. kepastian semua pemakai sepatu serupa selalu keliru
-D. kekusaman sepatu sebagai bukti rak tidak muat
+Usul menata buku berdasarkan tinggi ditolak hanya karena pengusul memakai sepatu lama. Apa yang seharusnya dinilai dalam diskusi?
 
-**Kunci: A.** Ciri sepatu tidak menunjukkan apakah ukuran atau susunan rak sesuai. Kritik perlu menanggapi isi usul serta bukti yang relevan, bukan memberi cap kepada orangnya.
+- **A.** Apakah susunan buku sesuai tujuan serta didukung alasan yang relevan.
+- **B.** Apakah sepatu pengusul terlihat sama dengan sepatu peserta lain.
+- **C.** Apakah usul berasal dari orang yang memakai sepatu paling baru.
+- **D.** Apakah warna sepatunya cocok dengan warna buku.
 
-## 4. Mudah
+**Kunci: A.** Ciri sepatu tidak menunjukkan manfaat atau kelemahan susunan buku. Diskusi perlu menanggapi isi usul.
 
-“Kalau tidak membeli lemari baru, buku pasti dibiarkan berserakan.” Padahal ada rak lama yang masih dapat diperbaiki. Apa yang terlewat?
+## 4. Mudah — ID 43848
 
-A. membeli baru selalu satu-satunya tindakan yang mungkin
-B. rak lama sudah pasti tidak ada
-C. ada pilihan lain di luar membeli baru atau membiarkan berserakan
-D. setiap lemari baru pasti membuat buku berserakan
+“Kalau tidak membeli kotak baru, semua kartu harus berserakan.” Padahal masih tersedia kotak lama yang kosong dan dapat dipakai. Apa yang keliru pada pernyataan pertama?
 
-**Kunci: C.** Perbaikan rak merupakan pilihan ketiga yang perlu dinilai. Dua pilihan awal belum terbukti mencakup seluruh cara menangani buku.
+- **A.** Kotak baru selalu merupakan pilihan yang dilarang.
+- **B.** Kotak lama membuktikan seluruh kartu sudah rapi tanpa penataan.
+- **C.** Ada pilihan lain selain membeli kotak baru atau membiarkan kartu berserakan.
+- **D.** Membeli kotak baru pasti membuat kartu berserakan.
 
-## 5. Mudah
+**Kunci: C.** Kotak lama yang tersedia menawarkan alternatif. Dua pilihan pertama belum mencakup seluruh cara yang mungkin.
 
-“Buku ini paling menarik karena tidak ada buku yang lebih menarik daripada buku ini.” Alasan itu ...
+## 5. Mudah — ID 43850
 
-A. sudah memberi contoh isi dari semua buku
-B. membuktikan seluruh pembaca mempunyai selera sama
-C. mengulang penilaian awal tanpa memberi bukti pembanding baru
-D. menyebut hasil uji yang lengkap beserta pesertanya
+Rafi berkata, “Ini teka-teki terbaik karena tidak ada teka-teki yang lebih baik.” Apakah alasannya menjelaskan mengapa teka-teki itu terbaik?
 
-**Kunci: C.** Ungkapan kedua menyatakan kembali bahwa buku itu paling menarik. Bukti pembanding yang relevan masih perlu diberikan, sesuai arti menarik yang dipakai.
+- **A.** Sudah; pengulangan kalimat menjadi bukti bahwa semua teka-teki lain kalah.
+- **B.** Sudah; setiap alasan yang memakai karena pasti memberi bukti baru.
+- **C.** Belum; ia mengulangi penilaian yang sama tanpa bukti pembanding baru.
+- **D.** Belum; berarti teka-teki itu pasti yang terburuk.
 
-## 6. Mudah
+**Kunci: C.** Kalimat kedua hanya menyatakan kembali klaim terbaik. Perlu kriteria dan bukti pembanding agar penilaian dapat diperiksa.
 
-Dalam permainan, setiap kartu bintang diberi bingkai merah. Sebuah kartu diketahui berbingkai merah. Bolehkah langsung disebut pasti bintang?
+## 6. Mudah — ID 43852
 
-A. boleh, karena arah aturan selalu dapat dibalik
-B. boleh, karena bingkai menentukan seluruh bentuk tanpa aturan lain
-C. belum, karena kartu bentuk lain juga mungkin berbingkai merah
-D. tidak mungkin ada kartu merah yang berbentuk bintang
+Setiap kartu bintang diberi bingkai merah. Sebuah kartu terlihat memiliki bingkai merah; bentuknya masih tertutup. Apakah pasti bintang?
 
-**Kunci: C.** Aturan menjamin bintang menuju merah, bukan semua merah menuju bintang. Dibutuhkan keterangan tambahan untuk memastikan arah sebaliknya.
+- **A.** Ya; semua bingkai merah pasti hanya dipakai kartu bintang.
+- **B.** Tidak; kartu berbingkai merah tidak mungkin bintang.
+- **C.** Belum; bentuk lain juga mungkin mempunyai bingkai merah.
+- **D.** Ya; warna merah menggantikan ciri bentuk apa pun.
 
-## 7. Mudah
+**Kunci: C.** Aturan bergerak dari bintang ke bingkai merah, bukan dari merah ke bintang. Belum ada aturan bahwa hanya bintang boleh merah.
 
-“Belum ada teman yang memeriksa isi kotak, jadi kotak itu pasti kosong.” Kesimpulan yang tepat tentang bukti itu ialah ...
+## 7. Mudah — ID 43854
 
-A. isi kotak berubah menjadi kosong saat orang belum tahu
-B. isinya belum diperiksa; belum diketahui bukan sama dengan kosong
-C. kotak pasti penuh karena belum diperiksa
-D. kotak pasti kosong karena tidak ada laporan isi
+Belum ada yang membuka kotak kartu hari ini. Seorang murid mengatakan kotak itu kosong karena belum ada yang melihat isinya. Apa kesalahan alasannya?
 
-**Kunci: B.** Keadaan pengetahuan berbeda dari keadaan isi kotak. Pemeriksaan yang sesuai dapat memberi informasi; ketidaktahuan saja belum menentukan kosong atau penuh.
+- **A.** Kotak pasti penuh karena belum dibuka.
+- **B.** Isi belum diketahui, bukan berarti kotak sudah terbukti kosong.
+- **C.** Kotak pasti kosong sampai seseorang membukanya.
+- **D.** Membuka kotak hari ini tidak dapat memberi informasi tentang isinya.
 
-## 8. Mudah
+**Kunci: B.** Tidak memiliki informasi berbeda dari memiliki informasi bahwa tidak ada benda. Pemeriksaan isi dapat membedakan keadaan tersebut.
+
+## 8. Mudah — ID 43856
 
 Setelah pensilnya diganti, hasil latihan Eko meningkat. Ia juga berlatih lebih lama pada minggu itu. Klaim “seluruh kenaikan pasti karena pensil” ...
 
-A. membuktikan latihan tambahan tidak pernah berpengaruh
-B. belum memisahkan peran latihan tambahan dan faktor lain
-C. membuktikan pensil baru selalu menurunkan semua hasil
-D. pasti benar karena pensil diganti sebelum hasil naik
+- **A.** membuktikan latihan tambahan tidak pernah berpengaruh
+- **B.** belum memisahkan peran latihan tambahan dan faktor lain
+- **C.** membuktikan pensil baru selalu menurunkan semua hasil
+- **D.** pasti benar karena pensil diganti sebelum hasil naik
 
 **Kunci: B.** Urutan perubahan belum menetapkan satu sebab tunggal. Latihan yang ikut bertambah menjadi penjelasan lain yang patut diperiksa.
 
-## 9. Mudah
+## 9. Mudah — ID 43858
 
-Pertanyaan rapat ialah apakah rak menutup jalan. Jawaban “rak ini sangat populer” ...
+Dalam rapat, pertanyaan yang sedang dibahas adalah apakah rak menghalangi ruang lewat. Seorang peserta menjawab, “Rak ini mendapat banyak pilihan.” Apakah jawaban itu cukup?
 
-A. belum menjawab ruang jalan yang ditanyakan
-B. langsung membuktikan jalan tetap lebar
-C. membuktikan rak tidak mempunyai ukuran
-D. membuat jalan tidak perlu diperiksa lagi
+- **A.** Belum, jumlah pilihan tidak menunjukkan ruang lewat yang tersisa.
+- **B.** Cukup karena rak dengan banyak pemilih pasti tidak menghalangi jalur.
+- **C.** Cukup karena popularitas menghapus kebutuhan mengukur ruang.
+- **D.** Belum, karena rak yang populer pasti tidak dapat digunakan.
 
-**Kunci: A.** Popularitas mungkin penting pada pertanyaan lain, tetapi tidak menentukan ukuran jalan yang tersisa. Bukti perlu cocok dengan persoalan.
+**Kunci: A.** Banyaknya pilihan menjawab pertanyaan tentang dukungan. Ruang lewat memerlukan bukti tentang penataan dan ukuran yang relevan.
 
-## 10. Mudah
+## 10. Mudah — ID 43860
 
-Sita meminta pengeras suara dipelankan saat membaca. Temannya berkata, “Sita melarang semua musik untuk selamanya.” Apa yang berubah dalam ringkasan itu?
+Lia meminta satu sesi tambahan untuk membaca tenang. Temannya meringkas, “Lia ingin mengganti semua sesi musik dengan membaca.” Apa yang telah berubah?
 
-A. permintaan Sita disalin dengan cakupan sama
-B. waktu membaca tetap menjadi satu-satunya batas pada ringkasan
-C. tidak ada perbedaan antara lebih pelan dan melarang semua
-D. permintaan terbatas diperluas menjadi larangan semua musik selamanya
+- **A.** Ringkasan masih sama karena keduanya membicarakan membaca.
+- **B.** Ringkasan hanya memperjelas waktu sesi tanpa mengubah isi.
+- **C.** Lia telah meminta pembatalan semua kegiatan sekolah.
+- **D.** Usul satu sesi tambahan diubah menjadi penggantian seluruh sesi musik.
 
-**Kunci: D.** Isi yang diperluas bukan lagi permintaan awal Sita. Tanggapan perlu memeriksa usul sebenarnya, bukan versi yang lebih mudah diserang.
+**Kunci: D.** Lia meminta tambahan satu sesi, bukan mengganti seluruh musik. Menilai usul berarti menanggapi permintaan yang benar-benar disampaikan.
 
-## 11. Mudah
+## 11. Mudah — ID 43862
 
-Satu perjalanan bus terlambat. “Semua bus selalu terlambat,” kata Damar. Bukti yang tersedia baru tentang ...
+Pada satu perjalanan, Damar menunggu bus yang datang terlambat. Ia berkata semua bus selalu terlambat. Kesimpulan apa yang sudah didukung?
 
-A. seluruh perjalanan semua bus
-B. satu perjalanan yang ia amati
-C. semua hari pada semua rute
-D. setiap kendaraan yang pernah dibuat
+- **A.** Semua bus pada setiap rute selalu terlambat.
+- **B.** Satu perjalanan yang diamati Damar terlambat.
+- **C.** Semua perjalanan pada hari itu terlambat.
+- **D.** Tidak ada bus yang pernah tiba tepat waktu.
 
-**Kunci: B.** Kata semua dan selalu meliputi jauh lebih banyak kejadian. Pengalaman yang disebut tidak memuat pemeriksaan seluruh cakupan itu.
+**Kunci: B.** Satu kejadian menunjukkan keterlambatan pada perjalanan itu. Kata semua dan selalu meliputi jauh lebih banyak keadaan yang belum diperiksa.
 
-## 12. Mudah
+## 12. Mudah — ID 43864
 
-Rudi pernah salah menghitung. Hari ini ia menunjukkan 3 kelompok, masing-masing 4 kancing, untuk menjelaskan 3×4=12. Cara menilai penjelasan hari ini ialah ...
+Rudi pernah keliru menghitung. Hari ini ia menunjukkan tiga kelompok yang masing-masing berisi empat kancing dan menyatakan totalnya 12. Cara menilai pernyataan hari ini adalah ...
 
-A. anggap 12 pasti salah sebelum melihat kancing
-B. abaikan bukti kancing karena satu kesalahan lama menghapus semua bukti baru
-C. periksa kelompok dan hitungannya, bukan langsung menolak karena kesalahan lama
-D. pastikan semua hitungan Rudi selamanya salah
+- **A.** Tolak 12 karena Rudi pernah salah menghitung.
+- **B.** Terima 12 tanpa melihat kancing karena ia sudah belajar dari kesalahan.
+- **C.** Periksa tiga kelompok dan jumlahnya; kesalahan sebelumnya tidak menentukan hasil baru.
+- **D.** Anggap semua hasil hitung Rudi sebelumnya juga pasti benar.
 
-**Kunci: C.** Kesalahan sebelumnya memberi alasan untuk teliti, tetapi tidak menentukan benar/salah setiap pernyataan berikutnya. Bukti yang ditampilkan sekarang tetap dapat diperiksa.
+**Kunci: C.** Tiga kali empat sama dengan 12 jika isi kelompok benar. Riwayat dapat mendorong kehati-hatian, tetapi bukti sekarang tetap perlu dinilai.
 
-## 13. Mudah
+## 13. Mudah — ID 43866
 
-Seorang penyanyi terkenal menyebut tas P pasti tahan hujan, tanpa menunjukkan uji atau pengetahuan tentang bahannya. Kesimpulan yang hati-hati ialah ...
+Seorang penyanyi terkenal berkata buku P memiliki 100 halaman, tetapi ia belum membuka atau menunjukkan catatan jumlah halaman. Apa yang dapat disimpulkan?
 
-A. setiap ucapan penyanyi pasti salah
-B. ketenaran dapat menggantikan setiap pemeriksaan bahan
-C. tas itu pasti bocor hanya karena tidak ada uji pada ucapan itu
-D. ketenaran menyanyi saja belum membuktikan sifat tahan hujan tas
+- **A.** Jumlah halaman pasti 100 karena penyanyi terkenal mengucapkannya.
+- **B.** Jumlah halaman pasti bukan 100 karena belum ditunjukkan.
+- **C.** Setiap ucapan penyanyi tentang buku pasti salah.
+- **D.** Ketenaran bernyanyi tidak membuktikan jumlah halaman buku; klaim perlu diperiksa.
 
-**Kunci: D.** Keahlian dan bukti perlu sesuai dengan klaim. Kurangnya dukungan pada ucapan itu tidak otomatis membuktikan tas bocor atau semua ucapan orang tersebut salah.
+**Kunci: D.** Bukti harus sesuai isi klaim. Jumlah halaman dapat diperiksa dari buku atau sumber yang tepat. Kurang bukti bukan berarti otomatis salah.
 
-## 14. Mudah
+## 14. Mudah — ID 43868
 
-Alasan pembuktian suatu klaim ternyata lemah. Apakah itu sendiri memastikan klaimnya salah?
+Seseorang memberi alasan yang tidak berhubungan dengan suatu klaim. Apakah klaim itu otomatis salah?
 
-A. tidak perlu dinilai lagi karena alasan apa pun sama kuat
-B. tidak; klaim masih perlu dinilai dengan bukti yang sesuai
-C. ya; kebenaran hanya bergantung pada cara orang mengucapkan alasan
-D. ya; satu alasan lemah selalu membuat setiap kesimpulan salah
+- **A.** Ya; setiap alasan lemah membuat semua simpulan pasti salah.
+- **B.** Tidak; alasan itu belum mendukung klaim, tetapi klaim masih dapat dinilai dengan bukti lain.
+- **C.** Tidak; alasan apa pun otomatis membuktikan klaim.
+- **D.** Ya; klaim harus salah apabila orang lain tidak setuju.
 
-**Kunci: B.** Dukungan yang gagal menunjukkan klaim belum terbukti melalui alasan itu. Klaim bisa benar atau salah; bukti lain serta isi klaim tetap perlu diperiksa.
+**Kunci: B.** Alasan lemah menunjukkan kesimpulan belum didukung melalui alasan itu. Kebenaran kesimpulan memerlukan bukti yang relevan.
 
-## 15. Mudah
+## 15. Mudah — ID 43870
 
-Dua rak dinilai dari kemampuan menampung buku. Saat hasil P lebih sedikit, penilainya tiba-tiba menyebut P menang karena warnanya. Masalahnya ialah ...
+Dua kotak dibandingkan berdasarkan jumlah buku yang muat. Setelah diketahui P memuat lebih sedikit daripada Q, penilai menyebut P menang karena warnanya lebih menarik. Apa masalahnya?
 
-A. jumlah buku berubah otomatis karena penilai menyebut warna
-B. kedua ukuran selalu mempunyai arti persis sama
-C. warna sudah menjadi ukuran kapasitas yang sama sejak awal
-D. ukuran menang bergeser dari kapasitas menjadi warna setelah hasil terlihat
+- **A.** Warna dan kapasitas merupakan ukuran yang selalu sama.
+- **B.** Kotak P memperoleh lebih banyak ruang karena penilai memilih warnanya.
+- **C.** Kapasitas Q menjadi tidak relevan meskipun itu tujuan awal.
+- **D.** Ia mengganti kriteria dari kapasitas menjadi selera warna setelah melihat hasil.
 
-**Kunci: D.** Warna dapat dinilai untuk tujuan lain, tetapi tidak menggantikan ukuran kapasitas yang sedang dibandingkan tanpa penjelasan. Mengganti pertanyaan dapat menyamarkan hasil awal.
+**Kunci: D.** Warna dapat menjadi kriteria berbeda jika disepakati. Ia tidak menggantikan data kapasitas dalam pertanyaan awal tanpa penjelasan.
 
-## 16. Mudah
+## 16. Mudah — ID 43872
 
-Dua benda sama-sama merah. Tanpa data lain, seseorang menyimpulkan keduanya pasti menyerap air sama banyak. Apa yang perlu ditinjau?
+Dua buku bersampul merah. Rina mengira keduanya pasti memuat jumlah halaman sama. Apa yang perlu diperiksa?
 
-A. kesamaan warna belum menetapkan kesamaan daya serap
-B. daya serap tidak pernah dapat diamati pada bahan
-C. warna sama membuktikan seluruh sifat sama
-D. kedua benda pasti berbeda warna karena daya serap belum diketahui
+- **A.** Jumlah halaman masing-masing; warna sama tidak menentukan jumlah halaman.
+- **B.** Kedua buku pasti merah karena jumlah halamannya sama.
+- **C.** Salah satu buku pasti bukan merah jika jumlahnya berbeda.
+- **D.** Warna sama membuktikan semua ciri kedua buku sama.
 
-**Kunci: A.** Sifat yang sama pada satu hal tidak menjamin semua sifat lain sama. Perbandingan perlu memeriksa ciri yang berkaitan dengan pertanyaan daya serap.
+**Kunci: A.** Kesamaan pada satu ciri tidak menjamin seluruh sifat lainnya sama. Jumlah halaman perlu diketahui secara terpisah.
 
-## 17. Mudah
+## 17. Mudah — ID 43874
 
 Petugas memeriksa SEMUA enam buku dalam satu kotak. Seluruhnya mempunyai sampul biru. Kesimpulan mana tepat sesuai cakupan itu?
 
-A. setiap buku baru yang masuk besok pasti biru
-B. seluruh buku di semua kotak pasti biru
-C. keenam buku dalam kotak yang diperiksa bersampul biru
-D. tidak boleh menyimpulkan apa pun tentang enam buku yang sudah diperiksa
+- **A.** setiap buku baru yang masuk besok pasti biru
+- **B.** seluruh buku di semua kotak pasti biru
+- **C.** keenam buku dalam kotak yang diperiksa bersampul biru
+- **D.** tidak boleh menyimpulkan apa pun tentang enam buku yang sudah diperiksa
 
 **Kunci: C.** Pemeriksaan lengkap pada enam buku mendukung klaim terbatas tentang keenamnya pada pemeriksaan itu. Yang tidak didukung adalah perluasan ke kotak lain atau masa depan tanpa data.
 
-## 18. Mudah
+## 18. Mudah — ID 43876
 
-Klaim berbunyi, “Setiap kartu di kantong ini berbentuk segitiga.” Satu kartu dari kantong telah diperiksa dan ternyata lingkaran. Yang dapat disimpulkan ialah ...
+Seorang murid berkata semua keping dalam kotak bernomor genap. Satu keping yang diperiksa bernomor 7. Apa akibat temuan itu terhadap ucapannya?
 
-A. kantong pasti tidak mempunyai satu pun segitiga
-B. semua kartu lain pasti lingkaran
-C. kartu lingkaran tidak relevan karena hanya satu
-D. klaim setiap kartu segitiga terbantah oleh contoh itu
+- **A.** Seluruh keping dalam kotak pasti bernomor ganjil.
+- **B.** Tidak ada keping lain yang boleh diperiksa.
+- **C.** Klaim tetap benar karena hanya satu keping bernomor ganjil.
+- **D.** Klaim semua keping bernomor genap terbantah.
 
-**Kunci: D.** Satu contoh yang berada dalam cakupan tetapi tidak memenuhi sifat cukup menentang kata setiap. Ia belum menetapkan bentuk semua kartu lain.
+**Kunci: D.** Nomor 7 adalah ganjil dan termasuk kotak yang dibahas. Satu anggota yang tidak memenuhi sifat cukup membantah kata semua, tetapi tidak menentukan nomor anggota lain.
 
-## 19. Mudah
+## 19. Mudah — ID 43878
 
-Satu kartu merah dari tumpukan ditemukan robek. Laporan lalu menyebut semua kartu merah di tumpukan robek. Perbaikannya ialah ...
+Satu kartu merah ditemukan robek. Laporan menyatakan seluruh kartu merah dalam tumpukan robek. Bagaimana memperbaiki laporan berdasarkan temuan itu?
 
-A. tidak ada kartu robek karena belum diperiksa semuanya
-B. satu kartu merah ditemukan robek; keadaan yang lain belum ditetapkan
-C. seluruh kartu selain merah pasti robek
-D. semua kartu merah pasti utuh karena hanya satu robek
+- **A.** Seluruh kartu merah pasti utuh karena hanya satu yang diperiksa.
+- **B.** Satu kartu merah ditemukan robek; keadaan kartu lain belum diketahui.
+- **C.** Seluruh kartu selain merah pasti robek.
+- **D.** Tidak ada kartu robek karena pemeriksaan belum selesai.
 
-**Kunci: B.** Bukti cukup untuk kejadian yang benar-benar diamati, bukan seluruh kategori. Koreksi tidak perlu membaliknya menjadi klaim universal baru yang juga tidak didukung.
+**Kunci: B.** Temuan satu kartu tetap merupakan bukti yang sah. Yang perlu diperbaiki adalah cakupan pernyataan, bukan mengubah keadaan kartu yang sudah diamati.
 
-## 20. Mudah
+## 20. Mudah — ID 43880
 
-“Beban ini ringan, jadi tugas membawanya pasti mudah bagi semua orang.” Pada alasan itu, arti ringan sebagai massa ...
+Seseorang berkata, “Petunjuk ini pendek, jadi tugasnya pasti mudah bagi semua peserta.” Apa kelemahan alasannya?
 
-A. menentukan seluruh kebutuhan orang tanpa ditanya
-B. selalu sama persis dengan mudah bagi semua orang
-C. membuktikan tugas tidak memerlukan jalan atau pegangan
-D. belum menjamin kemudahan tugas bagi setiap orang dan keadaan
+- **A.** Petunjuk pendek pasti membuat semua tugas lebih sukar.
+- **B.** Panjang petunjuk sama dengan waktu yang dibutuhkan setiap peserta.
+- **C.** Tugas dengan sedikit kata tidak perlu dipahami untuk dikerjakan.
+- **D.** Panjang petunjuk belum menjamin setiap peserta memahami atau dapat melakukan tugas.
 
-**Kunci: D.** Massa beban merupakan satu faktor. Kemudahan juga dapat bergantung pada pegangan, jarak, kemampuan, serta keadaan; satu kata tidak menggantikan semua informasi itu.
+**Kunci: D.** Mudah bergantung pada isi, kejelasan, pengalaman dan kebutuhan pembaca. Sedikit kata merupakan satu ciri, bukan penentu seluruh kemudahan.
 
-## 21. Mudah
+## 21. Mudah — ID 43882
 
 Dalam survei yang sah, semua 10 peserta memilih satu dari dua gambar, dan 7 memilih A. Kesimpulan “A paling banyak dipilih oleh 10 peserta itu” ...
 
-A. membuktikan A paling kuat bahannya
-B. membuktikan seluruh orang di luar kelompok juga memilih A
-C. didukung oleh jumlah pilihan pada kelompok tersebut
-D. salah hanya karena memakai jumlah suara
+- **A.** membuktikan A paling kuat bahannya
+- **B.** membuktikan seluruh orang di luar kelompok juga memilih A
+- **C.** didukung oleh jumlah pilihan pada kelompok tersebut
+- **D.** salah hanya karena memakai jumlah suara
 
 **Kunci: C.** Jumlah pilihan relevan ketika pertanyaannya memang pilihan terbanyak dalam kelompok yang disurvei. Itu berbeda dari menyimpulkan sifat bahan atau selera seluruh orang.
 
-## 22. Mudah
+## 22. Mudah — ID 43884
 
-Usul cara menyusun buku ditolak hanya karena cara itu baru. Yang perlu diperiksa ialah ...
+Cara menyusun kartu ditolak hanya karena baru digunakan minggu ini. Apa yang membantu menilai layak tidaknya cara itu?
 
-A. kepastian semua cara lama selalu paling sesuai
-B. kegunaan, batas, dan bukti tentang cara tersebut
-C. umur cara sebagai satu-satunya ukuran keberhasilan
-D. kepastian semua cara baru salah
+- **A.** Anggap semua cara lama paling tepat karena lebih dahulu digunakan.
+- **B.** Periksa hasil, kegunaan, dan batas cara tersebut terhadap tujuan.
+- **C.** Anggap semua cara baru salah tanpa memeriksa hasilnya.
+- **D.** Terima cara baru hanya karena belum pernah dicoba orang lain.
 
-**Kunci: B.** Baru atau lama dapat menjadi konteks, tetapi tidak sendiri menunjukkan cara bekerja sesuai tujuan. Nilai bukti dan kebutuhan yang berkaitan dengan penggunaannya.
+**Kunci: B.** Umur cara bukan satu-satunya kriteria keberhasilan. Bukti tentang cara bekerja dan tujuan penggunaan perlu ditinjau.
 
-## 23. Mudah
+## 23. Mudah — ID 43886
 
-Kotak P lebih mahal daripada Q. “Berarti P pasti memuat lebih banyak buku,” kata Ina. Apa yang masih perlu diketahui?
+Kotak P lebih mahal daripada Q. Ina menyatakan P pasti dapat memuat lebih banyak kartu. Bukti apa paling langsung memeriksa klaimnya?
 
-A. bahwa kotak Q tidak mempunyai ruang sama sekali
-B. kepastian harga sama dengan banyak ruang pada setiap kotak
-C. ukuran atau hasil pemeriksaan kapasitasnya
-D. bahwa semua kotak mahal pasti berukuran sama
+- **A.** Harga kotak lain yang tidak dibandingkan.
+- **B.** Jumlah orang yang menyukai warna P.
+- **C.** Kapasitas tiap kotak dari ukuran yang sesuai atau hasil penataan kartu yang aman.
+- **D.** Panjang nama toko yang menjual tiap kotak.
 
-**Kunci: C.** Harga dapat dipengaruhi berbagai hal. Untuk menilai kapasitas, bukti ruang atau jumlah buku yang muat lebih langsung daripada harga saja.
+**Kunci: C.** Harga dapat mencerminkan banyak hal. Untuk menilai kapasitas, periksa informasi ruang atau jumlah kartu yang dapat dimasukkan.
 
-## 24. Mudah
+## 24. Mudah — ID 43888
 
-Dua orang menyampaikan klaim yang sama. Satu berbicara sangat yakin, satu ragu-ragu. Belum ada bukti isi klaim yang diberikan. Suara paling yakin ...
+Dua orang mengucapkan klaim yang sama. Satu mengatakannya dengan yakin, yang lain ragu-ragu. Belum ada alasan dari keduanya. Apakah cara berbicara cukup menetapkan kebenaran klaim?
 
-A. selalu memastikan klaim benar
-B. selalu memastikan klaim salah
-C. membuat klaim pembicara ragu pasti berbeda meski kalimatnya sama
-D. belum sendirinya membuktikan isi klaim; perlu alasan atau bukti yang sesuai
+- **A.** Ya; semakin yakin seseorang berbicara, semakin pasti benar isi klaimnya.
+- **B.** Ya; keraguan membuat isi klaim pasti benar.
+- **C.** Tidak; semua klaim yang disampaikan dengan yakin pasti salah.
+- **D.** Belum; isi klaim perlu diperiksa menggunakan alasan dan bukti yang sesuai.
 
-**Kunci: D.** Keyakinan penyampaian bukan pemeriksaan isi klaim. Orang yakin dapat keliru dan orang ragu dapat benar; alasan serta bukti yang relevan masih perlu ditelaah.
+**Kunci: D.** Keyakinan ketika berbicara tidak menggantikan pemeriksaan isi. Orang yang yakin dapat keliru, dan orang yang ragu dapat benar.
 
-## 25. Mudah
+## 25. Mudah — ID 43890
 
-Lima kabar ternyata menyalin satu pesan yang belum diperiksa. Apa yang diketahui tentang asal kabar itu?
+Lima selebaran memiliki isi sama karena semuanya menyalin satu catatan yang belum diperiksa. Berapa pengamatan mandiri tambahan yang dibuktikan hanya oleh kelima salinan itu?
 
-A. pesan awal pasti benar sebab banyak yang menyalin
-B. ada satu sumber awal yang diulang, bukan lima bukti terpisah yang sudah diuji
-C. ada lima pemeriksaan mandiri karena ada lima salinan
-D. semua kabar pasti salah hanya karena berasal dari satu pesan
+- **A.** Lima, karena setiap lembar menjadi pengamatan mandiri.
+- **B.** Nol; salinan menunjukkan penyebaran satu informasi, belum ada pengamatan tambahan.
+- **C.** Empat, karena salah satu lembar dianggap asli dan sisanya pengamatan.
+- **D.** Satu, karena satu salinan selalu membuktikan isi catatan benar.
 
-**Kunci: B.** Sumber yang sama dapat tersebar melalui banyak salinan. Itu belum menambah bukti mandiri; isi awal masih perlu diperiksa tanpa menganggapnya otomatis salah.
+**Kunci: B.** Menyalin informasi tidak melakukan pengamatan baru. Asal satu catatan perlu diperiksa untuk menilai ketepatan isinya.
 
-## 26. Mudah
+## 26. Mudah — ID 43892
 
-Arga menyatakan kotak kelas hilang karena tidak terlihat dari tempat duduknya. Ternyata ia belum memeriksa rak belakang. Yang perlu ditinjau ialah ...
+Arga tidak melihat kotak kartu dari tempat duduknya, lalu menyatakan kotak hilang. Ia belum memeriksa bagian penyimpanan yang lain. Apa yang perlu dikoreksi?
 
-A. bahwa kotak harus selalu berada di rak belakang meskipun belum dicek
-B. bahwa rak belakang pasti kosong tanpa perlu diperiksa
-C. cakupan pencarian sebelum menyimpulkan kotak hilang
-D. bahwa tidak terlihat dari kursi sama dengan tidak ada di mana pun
+- **A.** Kotak pasti berada di bagian penyimpanan yang belum diperiksa.
+- **B.** Kotak pasti hilang karena tidak tampak dari kursi.
+- **C.** Belum terlihat dari kursi tidak membuktikan kotak hilang; cakupan pencarian masih terbatas.
+- **D.** Seluruh bagian penyimpanan harus dianggap kosong.
 
-**Kunci: C.** Pencarian yang terbatas belum menutup kemungkinan tempat lain. Pemeriksaan berikut perlu relevan dengan lokasi yang mungkin, bukan mengganti satu kepastian lemah dengan kepastian baru.
+**Kunci: C.** Pencarian yang belum mencakup lokasi lain tidak menentukan bahwa benda hilang. Bukti tambahan diperlukan, tanpa menebak tempat pastinya.
 
-## 27. Mudah
+## 27. Mudah — ID 43894
 
 Dalam permainan tertutup, hadiah pasti ada tepat di kotak A atau B, dan tidak ada tempat lain. A sudah diperiksa kosong. Kesimpulan hadiah di B ...
 
-A. sah menurut batas lengkap permainan itu
-B. membuktikan kedua kotak sama-sama berisi hadiah
-C. belum dapat dipakai meskipun seluruh tempat sudah dibatasi
-D. selalu salah karena hanya ada dua pilihan
+- **A.** sah menurut batas lengkap permainan itu
+- **B.** membuktikan kedua kotak sama-sama berisi hadiah
+- **C.** belum dapat dipakai meskipun seluruh tempat sudah dibatasi
+- **D.** selalu salah karena hanya ada dua pilihan
 
 **Kunci: A.** Dua pilihan tidak otomatis keliru bila benar-benar lengkap sesuai aturan yang diberikan. Mengeliminasi A menyisakan B dalam model ini; masalah muncul jika pilihan lain di dunia nyata diabaikan tanpa dasar.
 
-## 28. Mudah
+## 28. Mudah — ID 43896
 
-Satu anak kelompok X datang terlambat. Teman menganggap semua anak X tidak bisa tepat waktu. Kelemahan simpulan itu ialah ...
+Seorang anak dari kelompok X terlambat satu kali. Temannya menyebut seluruh anggota X selalu terlambat. Apa celah kesimpulan itu?
 
-A. nama kelompok sudah cukup untuk menjelaskan setiap kebiasaan
-B. setiap kelompok pasti mempunyai sifat sama pada semua anggotanya
-C. anak yang terlambat membuktikan tidak pernah ada yang tepat waktu
-D. satu kejadian tidak menetapkan sifat seluruh anggota kelompok
+- **A.** Nama kelompok X cukup membuktikan kebiasaan semua anggotanya.
+- **B.** Ketepatan waktu anggota lain pasti ditentukan oleh kejadian tersebut.
+- **C.** Semua anggota X pasti selalu tepat waktu karena baru satu yang terlambat.
+- **D.** Satu kejadian pada satu anggota belum menetapkan kebiasaan seluruh kelompok.
 
-**Kunci: D.** Pengamatan satu anggota serta satu kejadian mempunyai cakupan terbatas. Menempelkan sifat kepada semua anggota melampaui bukti dan mengabaikan perbedaan individu serta keadaan.
+**Kunci: D.** Pengamatan satu individu dan satu waktu memiliki cakupan terbatas. Keadaan anggota lain dan kesempatan lain belum ditunjukkan.
 
-## 29. Mudah
+## 29. Mudah — ID 43898
 
-Sesudah memeriksa tiga hasil uji, laporan menulis “pada tiga uji ini, P menahan sedikitnya lima kartu”. Mengapa batas kata itu penting?
+Tiga percobaan permainan P menghasilkan 5, 6, dan 5 pasangan gambar benar. Ringkasan berbunyi, “Pada tiga percobaan ini, P menghasilkan sedikitnya lima pasangan benar.” Mengapa batas tiga percobaan penting?
 
-A. menunjukkan cakupan yang benar-benar diperiksa
-B. mengubah tiga uji menjadi seluruh percobaan yang mungkin
-C. membuat hasil tiga uji tidak dapat diketahui
-D. menjamin semua uji masa depan persis sama
+- **A.** Klaim hanya mencakup hasil yang benar-benar dicatat, bukan semua percobaan masa depan.
+- **B.** Ketiga percobaan otomatis mewakili seluruh kemungkinan tanpa batas.
+- **C.** Batas itu menjamin hasil berikutnya pasti enam.
+- **D.** Dengan menyebut tiga percobaan, data lama tidak dapat diketahui.
 
-**Kunci: A.** Klaim yang menyebut waktu atau percobaan yang diamati lebih tepat daripada perluasan tanpa batas. Pembaca tetap perlu melihat data tiga uji, tetapi tidak harus menganggapnya mewakili semua keadaan.
+**Kunci: A.** Ketiga hasil memang minimal lima. Menyebut cakupan mencegah generalisasi ke kondisi dan ulangan lain yang belum diuji.
 
-## 30. Mudah
+## 30. Mudah — ID 43900
 
-Saat mendukung suatu dugaan, tindakan yang membantu menilainya ialah ...
+Rina sudah memiliki dugaan pola. Saat menemukan data yang mungkin menentangnya, apa yang membantu ia menilai dugaan?
 
-A. mencari bukti relevan termasuk kemungkinan yang menentang dugaan
-B. mengulang nama dugaan sebagai pengganti pemeriksaan
-C. menghapus setiap pertanyaan agar tampak pasti
-D. hanya menyimpan hasil yang cocok dengan keinginan
+- **A.** Periksa bukti yang mendukung maupun kemungkinan yang menentang dugaan.
+- **B.** Simpan hanya hasil yang cocok, karena hasil lain tidak perlu diuji.
+- **C.** Ulangi kalimat dugaan sebagai pengganti pemeriksaan.
+- **D.** Tetapkan dugaan benar hanya karena dibuat sebelum pengamatan.
 
-**Kunci: A.** Penilaian yang teliti mempertimbangkan dukungan dan bukti berlawanan yang relevan. Menolak menelaah hasil yang tidak cocok dapat mempertahankan keyakinan tanpa dukungan yang memadai.
+**Kunci: A.** Bukti yang relevan dapat mendukung, mempersempit, atau menyangkal suatu dugaan. Memeriksa kedua arah lebih teliti daripada memilih data yang disukai saja.
 
-## 31. Sedang
+## 31. Sedang — ID 43902
 
-Pemeriksa hanya mengambil empat kartu teratas dari tumpukan yang telah diurutkan menurut warna. Keempatnya biru. Ia menyebut semua kartu di tumpukan biru. Mengapa menambah banyak kartu dari bagian biru saja belum tentu menyelesaikan masalah?
+Tumpukan kartu sudah disusun menurut warna. Empat kartu teratas yang diambil semuanya biru. 
 
-A. banyak kartu biru otomatis menjadikan bagian bawah biru
-B. urutan warna tidak pernah berkaitan dengan bagian yang terambil
-C. cara mengambil tetap dapat melewatkan bagian warna lain
-D. setiap pengambilan empat kartu pasti sudah memeriksa seluruh tumpukan
+![Ilustrasi soal](gambar/revisi-logika3-nalar-031-v1.png)
 
-**Kunci: C.** Bukan hanya jumlah contoh, tetapi cakupannya penting. Mengambil dari bagian serupa terus-menerus dapat mempertahankan contoh yang tidak mewakili seluruh tumpukan.
+ Mengapa mengambil kartu dari bagian biru saja berulang kali belum cukup untuk menyimpulkan seluruh tumpukan biru?
 
-## 32. Sedang
+- **A.** Semakin banyak kartu biru diambil, warna kartu lain otomatis menjadi biru.
+- **B.** Empat kartu paling atas selalu merupakan seluruh isi tumpukan.
+- **C.** Cara mengambil masih dapat melewatkan bagian tumpukan yang berwarna lain.
+- **D.** Penyusunan menurut warna tidak pernah memengaruhi kartu mana yang terambil.
 
-Sembilan dari dua belas murid memilih desain A. Penulis membuat dua simpulan: A paling banyak dipilih oleh kelompok itu; A pasti paling tahan air. Penilaian yang tepat ialah ...
+**Kunci: C.** Jumlah pengamatan bertambah, tetapi cakupan tetap terbatas jika hanya mengambil pada bagian yang sama. Bagian lain perlu dipertimbangkan.
 
-A. kedua simpulan salah karena semua penggunaan suara merupakan kesalahan
-B. simpulan pilihan didukung, sedangkan ketahanan air belum diuji oleh angka pilihan
-C. ketahanan air didukung, tetapi pilihan terbanyak tidak dapat diketahui
-D. kedua simpulan benar karena sembilan lebih banyak daripada tiga
+## 32. Sedang — ID 43904
 
-**Kunci: B.** Angka 9 dari 12 langsung menjawab pilihan terbanyak pada kelompok itu. Sifat tahan air memerlukan bukti lain; satu data tidak otomatis menjawab semua pertanyaan.
+Sembilan dari 12 murid memilih desain poster A. Laporan menyatakan A paling banyak dipilih dan tulisannya paling mudah dibaca dari jauh. Apa yang benar-benar didukung oleh survei pilihan itu?
 
-## 33. Sedang
+- **A.** Kedua klaim terbukti karena sembilan melebihi tiga.
+- **B.** A paling banyak dipilih di antara 12 murid; keterbacaan dari jauh belum diuji.
+- **C.** Keterbacaan terbukti, tetapi pilihan terbanyak tidak dapat diketahui.
+- **D.** Kedua klaim tidak didukung karena data pilihan tidak pernah berguna.
 
-Nara pernah memecahkan penggaris. Ia kini mengusulkan rak setinggi 80 cm dan menunjukkan ruang kosong setinggi 90 cm. Teman menolak usul hanya karena penggaris dulu pecah. Pemeriksaan yang lebih tepat ialah ...
+**Kunci: B.** Survei memberi informasi dukungan pilihan. Keterbacaan dari jarak tertentu memerlukan pengamatan atau perbandingan yang sesuai, bukan jumlah pilihan saja.
 
-A. anggap usul Nara pasti benar karena kini menyebut angka
-B. telaah ukuran rak dan ruang serta kebutuhan lain yang relevan, bukan menjadikan kejadian lama sebagai penentu tunggal
-C. abaikan ukuran ruang karena siapa pengusul selalu menentukan muat atau tidak
-D. anggap seluruh angka Nara salah sebelum memeriksa ukurannya
+## 33. Sedang — ID 43906
 
-**Kunci: B.** Riwayat dapat mendorong pemeriksaan teliti, tetapi data ukuran sekarang masih perlu dinilai. Jarak 10 cm menurut dua angka itu juga belum menyelesaikan kebutuhan lain seperti akses atau kestabilan.
+Nara pernah keliru mencatat panjang suatu gambar. Kini pada model kertas ia mengusulkan persegi panjang setinggi 8 petak untuk ruang setinggi 9 petak. Teman menolak hanya karena kesalahan lamanya. Apa tanggapan paling tepat?
 
-## 34. Sedang
+- **A.** Terima semua usul Nara karena ia kini menyebut angka.
+- **B.** Periksa ukuran pada model dan kebutuhan lain; kesalahan lama tidak langsung menentukan usul sekarang.
+- **C.** Tolak seluruh angka yang disampaikan Nara tanpa melihat model.
+- **D.** Anggap ukuran ruang tidak penting karena identitas pengusul menentukan muat tidaknya.
 
-Buku P menyatakan aturan permainan benar karena disebut buku Q. Buku Q hanya menyatakan benar karena disebut P. Tidak ada dasar lain yang diberikan. Mengapa dua rujukan itu belum memberi dasar pemeriksaan yang mandiri?
+**Kunci: B.** Delapan petak dapat berada dalam batas tinggi sembilan pada model itu jika pengukuran benar. Hal itu masih perlu diperiksa bersama batas lain. Riwayat kesalahan bukan bukti bahwa seluruh usul berikutnya salah.
 
-A. karena aturan pasti benar begitu disebut dua kali
-B. karena keduanya hanya saling mengulang tanpa menyajikan bukti di luar lingkaran itu
-C. karena dua judul berbeda selalu berarti dua pemeriksaan terpisah
-D. karena mengutip buku apa pun langsung membuktikan aturan salah
+## 34. Sedang — ID 43908
 
-**Kunci: B.** Rujukan yang berputar belum memberi dasar mandiri bagi klaim itu. Hal ini tidak otomatis membuat aturan salah; aturan masih dapat diperiksa dengan sumber atau bukti yang sesuai.
+Buku P mengatakan suatu aturan benar karena dikutip dari Q. Buku Q menyatakan aturan benar karena dikutip dari P. Tidak ada dasar lain yang diberikan. Apakah dua rujukan sudah menjadi bukti mandiri?
 
-## 35. Sedang
+- **A.** Sudah; dua judul buku selalu berarti dua pengujian mandiri.
+- **B.** Belum; keduanya saling menunjuk tanpa menyajikan dasar di luar lingkaran itu.
+- **C.** Sudah; aturan menjadi benar jika disebut dua kali.
+- **D.** Belum; berarti aturan pasti salah.
 
-“Tidak ada dana membeli rak, jadi buku harus tetap di lantai.” Tersedia bahan sisa yang cukup membuat rak aman dengan pendamping dan telah diizinkan. Bukti apa menentang pembatasan dua pilihan itu?
+**Kunci: B.** Rantai kutipan yang berputar tidak menyediakan bukti baru. Klaimnya masih bisa benar atau salah; diperlukan sumber atau pemeriksaan yang sesuai.
 
-A. ada cara ketiga yang memenuhi kebutuhan tanpa membeli rak baru
-B. tidak tersedia bahan apa pun untuk dipakai
-C. semua buku wajib berada di lantai meski ada tempat lain
-D. setiap rak buatan pasti sama dengan membeli rak baru
+## 35. Sedang — ID 43910
 
-**Kunci: A.** Keterangan bahan serta pendamping membuka pilihan lain yang layak pada kasus. Menunjukkan alternatif tidak berarti semua cara buatan selalu aman atau pasti lebih murah pada keadaan lain.
+Kelas tidak memiliki dana untuk membeli kotak buku. Seorang murid menyebut buku harus dibiarkan berserakan. Guru memastikan ada beberapa kotak lama yang layak digunakan dan cukup menampung buku. Apa yang ditunjukkan informasi ini?
 
-## 36. Sedang
+- **A.** Ada alternatif menata buku dengan kotak lama tanpa membeli kotak baru.
+- **B.** Kelas tidak mempunyai tempat penyimpanan apa pun.
+- **C.** Kotak lama hanya boleh dipakai jika buku tetap berserakan.
+- **D.** Seluruh kotak baru pasti lebih murah daripada kotak lama.
+
+**Kunci: A.** Dua pilihan semula bukan daftar lengkap. Menggunakan kotak yang tersedia merupakan pilihan ketiga yang sesuai kondisi kasus.
+
+## 36. Sedang — ID 43912
 
 Dua cara merapikan dinilai dari waktu sejak mulai sampai seluruh buku selesai. Cara A selesai 6 menit, B 8 menit. Pembela B hanya menunjukkan satu bagian kerjanya paling cepat. Kesimpulan mana sesuai ukuran awal?
 
-A. kedua cara pasti sama karena sama-sama mempunyai beberapa bagian
-B. B pasti paling cepat total karena salah satu bagiannya cepat
-C. A lebih cepat selesai seluruhnya pada data itu; satu bagian cepat B belum mengganti waktu total
-D. waktu total tidak boleh dipakai setelah ada bagian yang menarik
+- **A.** kedua cara pasti sama karena sama-sama mempunyai beberapa bagian
+- **B.** B pasti paling cepat total karena salah satu bagiannya cepat
+- **C.** A lebih cepat selesai seluruhnya pada data itu; satu bagian cepat B belum mengganti waktu total
+- **D.** waktu total tidak boleh dipakai setelah ada bagian yang menarik
 
 **Kunci: C.** Ukuran awal adalah penyelesaian seluruh proses, bukan tahap tercepat. Tahap tertentu dapat menjadi bahan perbaikan, tetapi tidak mengubah catatan total 6 dan 8.
 
-## 37. Sedang
+## 37. Sedang — ID 43914
 
-Sebuah argumen berkata, “Jika tidak menyetujui warna poster ini, berarti tidak ingin kegiatan membaca.” Tia mendukung kegiatan membaca tetapi menawarkan warna lain yang tulisannya lebih terbaca. Bagaimana tanggapan Tia berfungsi?
+Seorang murid berkata, “Siapa yang tidak setuju warna poster ini berarti tidak mendukung kegiatan membaca.” Tia mendukung kegiatan membaca dan mengusulkan warna lain agar tulisan terbaca. Apa yang ditunjukkan sikap Tia?
 
-A. menjadi contoh bahwa mendukung tujuan dan menolak satu warna dapat terjadi bersama
-B. membuktikan seluruh warna poster pasti buruk
-C. membuktikan Tia tidak pernah membaca
-D. membuat persetujuan warna sama dengan tujuan membaca pada semua keadaan
+- **A.** Mendukung kegiatan membaca dapat terjadi bersama keberatan terhadap satu warna poster.
+- **B.** Setiap warna poster pasti tidak cocok untuk kegiatan membaca.
+- **C.** Tia tidak mendukung kegiatan membaca karena memilih warna berbeda.
+- **D.** Mendukung tujuan harus selalu berarti menerima semua rincian usul pertama.
 
-**Kunci: A.** Tanggapan itu menentang pembatasan yang tidak memberi ruang pada sikap gabungan. Pilihan cara berbeda belum berarti menolak tujuannya.
+**Kunci: A.** Tujuan dan cara berbeda. Tia dapat mendukung tujuan sambil menilai pilihan warna, sehingga dua sikap yang dianggap saling meniadakan ternyata bisa berjalan bersama.
 
-## 38. Sedang
+## 38. Sedang — ID 43916
 
-Aturan model menyatakan semua pemegang kartu P boleh masuk ruang R. Ari boleh masuk R, tetapi kartu yang dipegang belum terlihat. Dua kemungkinan yang masih cocok ialah ...
+Aturan permainan menyebut setiap kartu bertanda P mendapat satu bintang. Ari memperoleh bintang, tetapi tanda kartunya belum terlihat. Apa yang masih mungkin?
 
-A. Ari pasti memegang P, dan tidak ada izin lain pada semua keadaan
-B. semua pemegang P justru dilarang masuk
-C. Ari tidak mungkin memegang P karena sudah boleh masuk
-D. Ari memegang P, atau memakai izin lain yang juga membolehkan masuk
+- **A.** Ari pasti bertanda P karena aturan pasti dapat dibalik.
+- **B.** Ari pasti tidak bertanda P karena telah mendapat bintang.
+- **C.** Semua kartu bertanda P sebenarnya tidak memperoleh bintang.
+- **D.** Kartu Ari bertanda P, atau memiliki tanda lain yang juga dapat memperoleh bintang.
 
-**Kunci: D.** Arah aturan hanya memastikan P cukup untuk masuk. Tanpa keterangan bahwa P satu-satunya izin, kebolehan masuk belum menentukan kartu Ari.
+**Kunci: D.** Aturan hanya mengatakan P cukup untuk mendapatkan bintang. Tanpa keterangan bahwa P satu-satunya tanda yang mendapat bintang, arah sebaliknya belum terbukti.
 
-## 39. Sedang
+## 39. Sedang — ID 43918
 
-Tiga orang melaporkan jendela terbuka, tetapi semuanya hanya membaca pesan Dito. Keadaan jendela belum diperiksa lagi. Ringkasan kekuatan buktinya ialah ...
+Tiga teman melaporkan angka yang sama karena membaca satu pesan Dito; tidak seorang pun melakukan penghitungan sendiri. Bagaimana menjelaskan kekuatan data itu?
 
-A. tiga pengulang pesan berbagi satu asal keterangan; belum tiga pengamatan langsung
-B. tiga orang otomatis berarti tiga pengamatan terpisah
-C. keadaan jendela pasti berubah menjadi tertutup saat disalin
-D. keterangan Dito pasti salah karena disalin
+- **A.** Tiga penyampai berasal dari satu keterangan; belum ada tiga pengamatan mandiri.
+- **B.** Tiga penyampai membuktikan tiga hitungan berbeda sudah dilakukan.
+- **C.** Isi pesan pasti salah karena banyak orang menyalinnya.
+- **D.** Angka menjadi lebih besar ketika pesan diteruskan.
 
-**Kunci: A.** Perlu dibedakan orang yang menyaksikan dari orang yang mengulang. Penelusuran asal tidak otomatis menentukan benar/salah, tetapi mencegah jumlah dukungan dibesar-besarkan.
+**Kunci: A.** Jumlah penyampai berbeda dari jumlah sumber pengamatan. Pesan asal masih bisa diperiksa, tetapi salinan tidak otomatis menambah dukungan mandiri.
 
-## 40. Sedang
+## 40. Sedang — ID 43920
 
-“Usul menambah rak tidak baik sebab pengusulnya pernah memilih warna yang tidak kusukai.” Jika hasil pengukuran menunjukkan rak muat, hal yang tetap perlu dilakukan ialah ...
+Dua rancangan permainan dibandingkan oleh kelompok. Seorang peserta menolak rancangan P karena pembuatnya pernah memilih warna yang tidak ia sukai. Catatan permainan menunjukkan P memenuhi satu syarat skor. Apa yang perlu dilakukan?
 
-A. nilai manfaat serta batas rancangan berdasarkan bukti yang relevan
-B. anggap setiap usul pengusul berikutnya pasti benar karena satu ukuran cocok
-C. hapus bukti ukuran karena tidak menyukai pilihan warna pengusul
-D. anggap rak pasti tidak muat karena pengusul pernah mengecewakan
+- **A.** Nilai seluruh syarat rancangan dari bukti yang relevan, bukan dari selera terhadap pembuatnya.
+- **B.** Terima setiap rancangan pembuat P karena satu syaratnya terpenuhi.
+- **C.** Tolak bukti skor karena warna yang dipilih pembuat P tidak disukai.
+- **D.** Anggap seluruh syarat P terpenuhi tanpa memeriksa sisanya.
 
-**Kunci: A.** Penilaian perasaan pada pilihan terdahulu tidak menggantikan pengukuran rancangan sekarang. Muat pun bukan satu-satunya syarat; bukti perlu terus sesuai pertanyaan yang dinilai.
+**Kunci: A.** Perasaan terhadap pilihan warna masa lalu tidak menunjukkan mutu permainan. Satu syarat yang terpenuhi juga belum menjamin semua syarat terpenuhi.
 
-## 41. Sedang
+## 41. Sedang — ID 43922
 
-Dua klaim berbeda: K “P membantu pada uji ini”; L “P selalu satu-satunya cara yang membantu di semua tempat”. Data hanya membandingkan P dan tanpa P pada satu meja. Yang harus dibatasi terutama ialah ...
+Klaim K berbunyi “Petunjuk P membantu dalam uji ini.” Klaim L berbunyi “Petunjuk P selalu satu-satunya cara yang membantu di semua kelas.” Data hanya membandingkan dengan dan tanpa P pada satu permainan kelas. Bagian mana paling perlu dibatasi?
 
-A. seluruh laporan hasil pada meja yang benar-benar diamati
-B. kemungkinan menyebut ada perbedaan pada uji yang dicatat
-C. perluasan ke satu-satunya cara dan semua tempat pada L
-D. setiap pertanyaan tambahan tentang cara lain
+- **A.** Seluruh data uji yang benar-benar dilakukan harus dihapus.
+- **B.** Klaim K pasti tidak dapat dibahas walau data uji tersedia.
+- **C.** Klaim L, terutama “satu-satunya” dan “di semua kelas”.
+- **D.** Klaim L cukup didukung hanya karena menyebut petunjuk yang sama.
 
-**Kunci: C.** Klaim lebih luas memerlukan dukungan lebih luas. Satu pembandingan dapat berguna bagi keadaan itu, tetapi belum memeriksa semua tempat serta seluruh cara alternatif.
+**Kunci: C.** Satu pembandingan memberikan data pada kondisi tertentu. Keadaan semua kelas serta pilihan cara lain belum diperiksa, sehingga klaim luas belum didukung.
 
-## 42. Sedang
+## 42. Sedang — ID 43924
 
-Tiga kartu dari kantong tidak mempunyai tanda. Pemeriksa sudah memastikan isi kantong tepat tiga kartu itu, tidak ada yang tersembunyi. Simpulan “kantong ini tidak mempunyai kartu bertanda saat diperiksa” ...
+Sebuah amplop berisi tepat tiga kartu. Pemeriksa telah melihat seluruh isi dan tidak satu pun bertanda bintang. Apa simpulan yang didukung?
 
-A. pasti keliru karena setiap simpulan tidak-ada selalu salah
-B. belum didukung meski tidak ada kartu lain pada model
-C. didukung karena seluruh isi yang dibatasi telah diperiksa
-D. membuktikan semua kantong lain tidak mempunyai tanda
+- **A.** Tidak ada kartu bertanda bintang di semua amplop lain.
+- **B.** Isi amplop belum diketahui meskipun ketiganya telah diperiksa.
+- **C.** Tidak ada kartu bertanda bintang dalam amplop saat diperiksa.
+- **D.** Kartu bintang tidak mungkin dibuat untuk permainan apa pun.
 
-**Kunci: C.** Kelengkapan pemeriksaan pada cakupan yang jelas dapat mendukung simpulan tidak ada. Ini berbeda dari belum melihat karena belum mencari atau hanya mengambil sebagian.
+**Kunci: C.** Klaim tentang tiga kartu didukung pemeriksaan lengkap. Cakupan tidak boleh diperluas ke kartu lain atau keadaan setelah isi berubah.
 
-## 43. Sedang
+## 43. Sedang — ID 43926
 
-Seorang berkata semua wadah besar pasti berat. Satu wadah besar yang ringan ditemukan. Ia menjawab, “Kalau ringan, pasti bukan wadah besar,” tanpa mengubah ukuran yang sudah diukur. Masalahnya ialah ...
+Dugaan awal berbunyi semua wadah dengan tinggi lebih dari 8 cm berwarna biru. Satu wadah setinggi 10 cm ternyata merah. Pengusul kemudian berkata “Kalau merah, saya anggap tingginya tidak masuk kelompok lebih dari 8 cm,” tanpa pengukuran baru. Apa masalahnya?
 
-A. contoh berlawanan memang tidak pernah boleh dipakai
-B. ukuran yang terukur otomatis mengecil saat beratnya kecil
-C. klaim awal terbukti benar oleh semua kemungkinan contoh
-D. ia mengubah keanggotaan contoh hanya agar klaim awal tidak diuji oleh contoh berlawanan
+- **A.** Wadah merah pasti berubah tinggi saat diamati.
+- **B.** Contoh berlawanan tidak perlu memenuhi batas awal.
+- **C.** Dugaan semua wadah tinggi biru sudah terbukti oleh wadah merah.
+- **D.** Ia mengubah keanggotaan contoh tanpa dasar agar dugaan tidak terbantah.
 
-**Kunci: D.** Besar dan berat adalah sifat yang dibedakan dalam data. Menolak status besar tanpa dasar pengukuran baru menyelamatkan klaim dengan mengubah arti, bukan menjawab bukti.
+**Kunci: D.** Tinggi 10 melebihi 8; warna merah tidak mengubah ukuran yang diperiksa. Contoh itu memenuhi syarat awal dan menyangkal dugaan, sehingga tidak boleh dikeluarkan hanya untuk menjaga klaim lama.
 
-## 44. Sedang
+## 44. Sedang — ID 43928
 
-Buku dianggap mudah karena semua kata pada halamannya pendek. Padahal petunjuk urutan dan arti kalimat belum diperiksa. Apa celah alasannya?
+Ari membaca satu halaman pembuka sebuah buku dengan mudah. Ia menyimpulkan bahwa seluruh buku pasti mudah dipahami oleh setiap pembaca. Bagaimana bentuk kesimpulan yang lebih tepat?
 
-A. kata pendek membuktikan seluruh pembaca pasti paham
-B. satu ciri kata belum menentukan seluruh kemudahan memahami buku
-C. buku itu pasti sulit karena katanya pendek
-D. urutan kalimat tidak pernah berkaitan dengan pemahaman
+- **A.** Seluruh buku mudah bagi semua pembaca karena satu halaman telah dipahami.
+- **B.** Halaman pembuka mudah dipahami oleh Ari pada pembacaan itu; halaman lain dan pengalaman pembaca lain belum diketahui.
+- **C.** Buku pasti sulit bagi setiap pembaca lain karena Ari membacanya sendiri.
+- **D.** Tidak ada informasi dari pengalaman Ari karena belum selesai membaca semuanya.
 
-**Kunci: B.** Kemudahan dapat berkaitan dengan lebih dari panjang kata. Kekurangan bukti tidak otomatis membuktikan buku sulit; perlu memeriksa unsur yang sesuai tujuan dan pembacanya.
+**Kunci: B.** Pengamatan mencakup satu halaman dan satu pembaca. Halaman berikutnya mungkin berbeda, dan kebutuhan pembaca tidak selalu sama. Pengalaman Ari tetap dapat dilaporkan pada cakupannya.
 
-## 45. Sedang
+## 45. Sedang — ID 43930
 
-Pelapor menulis, “Dua kelas yang kami kunjungi memiliki pojok baca, maka semua kelas sekolah ini memilikinya.” Sekolah mempunyai delapan kelas. Revisi mana tetap menjaga data tanpa menambah kepastian?
+Sekolah memiliki delapan ruang kelas. Dua ruang yang dikunjungi memiliki sudut baca. Laporan menyebut seluruh kelas sekolah mempunyai sudut baca. Bagaimana merevisi laporan tanpa menghapus pengamatan yang sah?
 
-A. seluruh delapan kelas pasti mempunyai pojok baca
-B. enam kelas lainnya pasti tidak mempunyai pojok baca
-C. tidak ada kelas mempunyai pojok baca karena belum semuanya dikunjungi
-D. dua kelas yang dikunjungi memiliki pojok baca; keadaan enam lainnya belum ditetapkan
+- **A.** Seluruh delapan kelas pasti memiliki sudut baca.
+- **B.** Enam kelas lainnya pasti tidak memiliki sudut baca.
+- **C.** Tidak ada bukti bahwa dua kelas yang dikunjungi memiliki sudut baca.
+- **D.** Dua kelas yang dikunjungi memiliki sudut baca; keadaan enam kelas lainnya belum diperiksa.
 
-**Kunci: D.** Data dua kelas tetap berguna dan perlu dipertahankan. Yang diperbaiki adalah cakupan klaim universal, bukan membuang pengamatan atau menggantinya dengan penolakan universal.
+**Kunci: D.** Dua pengamatan tetap benar pada cakupannya. Enam ruang lain belum diketahui, sehingga laporan perlu berhenti pada dua ruang yang diperiksa.
 
-## 46. Sedang
+## 46. Sedang — ID 43932
 
-Sebuah petunjuk ditolak hanya karena penulisnya berasal dari sekolah lain. Petunjuk itu sebenarnya memuat ukuran yang dapat diperiksa pada rak kelas. Cara menanggapi yang sesuai ialah ...
+Petunjuk penyusunan buku ditolak hanya karena penulisnya berasal dari sekolah lain. Isi petunjuk mencantumkan ukuran yang dapat dicocokkan dengan rak kelas. Bagaimana menilainya?
 
-A. abaikan ukuran karena hanya kesamaan sekolah yang boleh dinilai
-B. anggap asal sekolah selalu menentukan semua ukuran salah
-C. periksa ukuran dan alasan petunjuk, sambil menilai asal sumber sesuai relevansinya
-D. anggap semua petunjuk dari luar pasti benar tanpa memeriksa
+- **A.** Terima semua petunjuk dari sekolah lain tanpa memeriksa kecocokan.
+- **B.** Tolak ukuran hanya karena nama sekolah penulis berbeda.
+- **C.** Periksa ukuran dan alasan petunjuk, serta telusuri sumber sesuai relevansinya.
+- **D.** Gunakan nama sekolah sebagai ukuran ruang yang tersedia.
 
-**Kunci: C.** Asal penulis bukan pengganti pemeriksaan ukuran. Sumber tetap dapat ditelusuri, tetapi kesimpulan tentang isi perlu ditopang alasan yang berkaitan.
+**Kunci: C.** Asal penulis dapat menjadi konteks, tetapi tidak menentukan apakah isi petunjuk sesuai. Bukti yang berkaitan langsung dengan penggunaan perlu ditinjau.
 
-## 47. Sedang
+## 47. Sedang — ID 43934
 
-Laporan menyebut jendela rusak. Orang menolak laporan hanya karena biaya memperbaikinya akan mahal. Apa yang perlu dibedakan?
+Catatan menyebut satu jendela rusak. Seseorang menolak catatan itu semata karena biaya perbaikannya diperkirakan besar. Apa yang perlu dibedakan?
 
-A. kerusakan yang pasti hilang bila tidak ditulis
-B. benar tidaknya kerusakan dan biaya menangani kerusakan
-C. keinginan menghemat yang selalu menjadi pemeriksaan keadaan jendela
-D. biaya mahal yang otomatis membuat jendela utuh
+- **A.** Apakah biaya tinggi membuat jendela otomatis utuh.
+- **B.** Apakah jendela rusak dan berapa biaya menangani kerusakannya.
+- **C.** Apakah menghapus laporan dapat menghilangkan kerusakan.
+- **D.** Apakah semua jendela harus dianggap rusak karena satu perbaikan mahal.
 
-**Kunci: B.** Biaya merupakan pertimbangan penanganan, tetapi tidak menentukan keadaan jendela. Kedua persoalan dapat sama-sama penting tanpa yang satu menggantikan bukti bagi yang lain.
+**Kunci: B.** Biaya penting untuk keputusan penanganan, tetapi bukan bukti keadaan jendela. Keduanya perlu dinilai dengan informasi masing-masing.
 
-## 48. Sedang
+## 48. Sedang — ID 43936
 
-Murid mengusulkan tiga pot tanaman di tepi halaman. Penolak menjawab, “Kalau seluruh halaman ditutup tanaman, kita tidak bisa bermain.” Bagian yang belum menanggapi usul asli ialah ...
+Murid mengusulkan tiga pot tanaman di tepi halaman. Penolak menjawab, “Menutup seluruh halaman dengan tanaman akan menghilangkan ruang bermain.” Di bagian mana tanggapan itu berbeda dari usul awal?
 
-A. ia memakai kata tanaman yang memang ada dalam usul
-B. ia menyadari ruang bermain perlu diperhatikan
-C. ia menyebut halaman yang juga menjadi tempat usul
-D. ia mengganti tiga pot di tepi menjadi seluruh halaman tertutup
+- **A.** Penolak menyebut tanaman, sama seperti pengusul.
+- **B.** Penolak menyebut halaman, tempat yang sama dengan usul.
+- **C.** Penolak memperhatikan ruang bermain, salah satu kebutuhan pengguna.
+- **D.** Tiga pot di tepi diubah menjadi seluruh halaman tertutup tanaman.
 
-**Kunci: D.** Kekhawatiran ruang bermain dapat relevan, tetapi perlu dinilai terhadap tiga pot di tepi yang benar-benar diusulkan. Menanggapi versi yang jauh lebih luas belum menunjukkan kekurangan usul awal.
+**Kunci: D.** Kebutuhan ruang bermain memang relevan. Namun tanggapan perlu menilai dampak tiga pot di tepi, bukan menganggap seluruh halaman akan ditutup.
 
-## 49. Sedang
+## 49. Sedang — ID 43938
 
-“Sejak kapan kamu berhenti menyembunyikan penghapus?” ditanyakan kepada anak yang belum terbukti pernah menyembunyikannya. Mengapa pertanyaan itu perlu diperbaiki?
+Penghapus kelas belum ditemukan. Seseorang bertanya, “Sejak kapan kamu berhenti menyembunyikan penghapus?” Padahal belum ada bukti anak yang ditanya pernah menyembunyikannya. Apa yang tidak tepat?
 
-A. belum ada bukti berarti anak itu pasti melakukan perbuatan tersebut
-B. pertanyaan sudah mengandaikan perbuatan yang belum ditetapkan
-C. semua pertanyaan tentang penghapus pasti dilarang
-D. jawaban tanggal selalu membuktikan tidak pernah ada penghapus
+- **A.** Pertanyaan tentang benda hilang selalu harus dijawab dengan tanggal.
+- **B.** Pertanyaan menganggap perbuatan itu sudah pernah terjadi sebelum dibuktikan.
+- **C.** Pertanyaan membuktikan penghapus sudah ditemukan.
+- **D.** Anak yang ditanya tidak boleh menyampaikan apa yang ia ketahui.
 
-**Kunci: B.** Menjawab sejak kapan seolah menerima anggapan pernah menyembunyikan. Pertanyaan lebih netral dapat meminta apa yang diketahui tentang penghapus tanpa menetapkan kesalahan seseorang lebih dahulu.
+**Kunci: B.** Menjawab sejak kapan dapat mengandaikan pernah menyembunyikan. Pertanyaan netral seperti apa yang diketahui tentang penghapus lebih sesuai tanpa menetapkan kesalahan seseorang.
 
-## 50. Sedang
+## 50. Sedang — ID 43940
 
-Satu perubahan aturan mengizinkan membaca sambil duduk di alas pada jam tertentu. Orang berkata, “Nanti semua aturan pasti hilang.” Bukti yang masih dibutuhkan terutama ialah ...
+Aturan baru mengizinkan membaca di atas alas pada jam tertentu. Seorang peserta berkata, “Nanti seluruh aturan kelas pasti hilang.” Apa yang belum diberikan sebagai alasan?
 
-A. kepastian satu perubahan sama dengan seluruh aturan hilang
-B. hubungan yang mendukung lompatan dari satu perubahan terbatas ke hilangnya semua aturan
-C. bahwa jam tertentu berarti setiap jam tanpa batas
-D. bahwa menyebut akibat buruk sudah membuktikan akibat itu pasti terjadi
+- **A.** Jumlah semua aturan yang tertulis tanpa menilai kaitan perubahan itu.
+- **B.** Hubungan yang menunjukkan bagaimana satu perubahan terbatas akan menyebabkan semua aturan hilang.
+- **C.** Bukti bahwa jam tertentu otomatis berarti semua jam.
+- **D.** Pengulangan akibat yang dikhawatirkan tanpa pemeriksaan.
 
-**Kunci: B.** Kemungkinan akibat dapat ditelaah, tetapi rangkaian menuju akibat luas perlu alasan. Perubahan yang dibatasi belum sendiri menunjukkan semua batas akan lenyap.
+**Kunci: B.** Akibat yang dikhawatirkan dapat dibahas, tetapi perlu bukti hubungan antarperubahan. Satu perubahan pada waktu terbatas belum membuktikan semua aturan akan lenyap.
 
-## 51. Sedang
+## 51. Sedang — ID 43942
 
 Setiap persegi mempunyai empat sisi. Pada kartu gambar hanya terlihat bahwa suatu bangun mempunyai empat sisi; sudut serta panjangnya belum diperiksa. Kesimpulan “pasti persegi” ...
 
-A. belum didukung, sebab empat sisi juga dapat dimiliki bangun lain
-B. sudah pasti karena setiap sifat selalu menentukan satu bentuk saja
-C. membuktikan bangun pasti mempunyai lima sisi
-D. membuktikan bangun tidak mungkin persegi
+- **A.** belum didukung, sebab empat sisi juga dapat dimiliki bangun lain
+- **B.** sudah pasti karena setiap sifat selalu menentukan satu bentuk saja
+- **C.** membuktikan bangun pasti mempunyai lima sisi
+- **D.** membuktikan bangun tidak mungkin persegi
 
 **Kunci: A.** Sifat empat sisi diperlukan pada persegi, tetapi belum cukup sendirian memastikan persegi. Perlu ciri lain yang sesuai; belum pasti persegi tidak sama dengan pasti bukan persegi.
 
-## 52. Sedang
+## 52. Sedang — ID 43944
 
 Semua buku kotak A bersampul hijau. Sebagian buku hijau di perpustakaan berasal dari kotak B. Apakah warna hijau saja dapat memastikan buku berasal dari A?
 
-A. ya, karena semua yang hijau pasti hanya boleh dari satu kotak
-B. tidak, sehingga tidak ada satu pun buku hijau dari A
-C. ya, karena kotak B tidak boleh mempunyai warna yang sama
-D. tidak, karena data menyebut buku hijau yang berasal dari B juga
+- **A.** ya, karena semua yang hijau pasti hanya boleh dari satu kotak
+- **B.** tidak, sehingga tidak ada satu pun buku hijau dari A
+- **C.** ya, karena kotak B tidak boleh mempunyai warna yang sama
+- **D.** tidak, karena data menyebut buku hijau yang berasal dari B juga
 
 **Kunci: D.** Klaim pertama hanya memberi sifat buku A, bukan asal tunggal bagi semua yang hijau. Data kotak B bahkan memberi alasan langsung untuk menolak kepastian arah sebaliknya.
 
-## 53. Sedang
+## 53. Sedang — ID 43946
 
-Dua orang sama-sama berkata “tidak ada kartu kuning”. Satu memeriksa seluruh lima kartu dalam kotak tertutup yang isinya sudah lengkap. Satu lagi belum membuka kotaknya. Penilaian yang tepat ialah ...
+P menyatakan tidak ada kartu kuning setelah memeriksa seluruh lima kartu pada kotaknya. Q mengatakan hal sama tentang kotaknya, tetapi belum membukanya. Apa perbedaan dukungan kedua klaim?
 
-A. orang yang belum membuka otomatis lebih teliti karena tidak menyentuh kartu
-B. keduanya sama kuat hanya karena kata-katanya sama
-C. kata simpulan sama, tetapi dukungan pemeriksa lengkap berbeda dari orang yang belum membuka
-D. keduanya pasti salah sebab semua simpulan tidak-ada keliru
+- **A.** Keduanya sama kuat karena mengucapkan kesimpulan yang sama.
+- **B.** Q lebih kuat karena tidak mengubah posisi kartu.
+- **C.** P memiliki pemeriksaan lengkap, sedangkan Q belum memeriksa isi kotaknya.
+- **D.** Kedua klaim pasti salah karena menyatakan tidak ada kartu kuning.
 
-**Kunci: C.** Bukti dinilai dari proses dan cakupannya, bukan hanya bunyi simpulan. Pemeriksaan lengkap pada batas yang jelas dapat memberi dukungan yang tidak dimiliki dugaan tanpa pemeriksaan.
+**Kunci: C.** Klaim P dibatasi oleh lima kartu yang diperiksa. Klaim Q belum didukung pengamatan isi. Kesamaan bunyi kalimat tidak menjadikan mutu bukti sama.
 
-## 54. Sedang
+## 54. Sedang — ID 43948
 
-Enam hasil permainan sudah dicatat: P menang pada dua kesempatan, kalah pada empat. Pelapor menampilkan dua kemenangan saja dan menyebut P selalu menang. Ringkasan yang jujur ialah ...
+Dalam enam ulangan permainan, P menang dua kali dan kalah empat kali. Laporan hanya menampilkan dua kemenangan lalu menyebut P selalu menang. Bagaimana laporan yang sesuai data?
 
-A. P tidak pernah menang karena jumlah kalah lebih banyak
-B. P menang enam karena catatan yang ditampilkan hanya kemenangan
-C. P menang dua dari enam kesempatan yang dicatat, bukan selalu
-D. empat kekalahan boleh dianggap tidak pernah dimainkan
+- **A.** P tidak pernah menang karena kekalahannya lebih banyak.
+- **B.** P menang enam kali karena catatan yang ditampilkan hanya kemenangan.
+- **C.** P menang dua dari enam ulangan, sehingga klaim selalu menang tidak tepat.
+- **D.** Empat kekalahan tidak perlu masuk hitungan sebab tidak sesuai kesimpulan.
 
-**Kunci: C.** Memilih hasil yang cocok menghilangkan bukti berlawanan. Laporan perlu mempertahankan kedua jenis hasil serta cakupan enam permainan yang memang terjadi.
+**Kunci: C.** Setiap ulangan merupakan bagian data. Menghapus kekalahan membuat ringkasan kehilangan contoh penyangkal terhadap kata selalu.
 
-## 55. Sedang
+## 55. Sedang — ID 43950
 
-Tiga peserta mengumpulkan seluruhnya 12 kartu. Jika dibagi rata, masing-masing mendapat 4. Belum diketahui pembagian yang sebenarnya. Klaim “berarti tiap peserta memang mengumpulkan 4” ...
+Tiga tim mengumpulkan 12 kartu secara keseluruhan. Seseorang membaginya secara hitung menjadi empat untuk tiap tim lalu menyatakan setiap tim benar-benar mengumpulkan empat. Apa masalahnya?
 
-A. membuktikan ketiganya tidak mungkin mempunyai empat
-B. membuat jumlah total berubah menjadi empat
-C. mencampur pembagian rata yang dihitung dengan pembagian nyata yang belum diketahui
-D. didukung karena setiap total hanya mempunyai satu cara pembagian
+- **A.** Total 12 hanya dapat dibentuk dari 4+4+4.
+- **B.** Tidak satu tim pun mungkin mengumpulkan empat kartu.
+- **C.** Pembagian rata belum menunjukkan jumlah nyata yang dikumpulkan setiap tim.
+- **D.** Membagi 12 dengan tiga membuat total keseluruhan menjadi empat.
 
-**Kunci: C.** Total 12 cocok dengan 4/4/4, tetapi juga dengan pembagian lain seperti 2/4/6. Perhitungan rata tidak membuktikan distribusi nyata tanpa informasi tambahan.
+**Kunci: C.** Total 12 sesuai dengan 4/4/4, tetapi juga dengan 2/4/6 atau susunan lain. Distribusi nyata membutuhkan data setiap tim.
 
-## 56. Sedang
+## 56. Sedang — ID 43952
 
-Sebuah gambar dipilih karena menurut murid paling indah. Penulis menyebutnya pasti paling jelas dibaca dari jauh. Bukti mana paling langsung menilai klaim tambahan itu?
+Murid memilih gambar A karena dianggap paling indah. Penulis menyatakan tulisan pada A pasti paling jelas terbaca dari jauh. Pemeriksaan mana paling menjawab klaim kedua?
 
-A. menyatakan indah selalu berarti tulisan besar
-B. menyebut warna favorit pembuat gambar sebagai ukuran jarak
-C. mengulang jumlah yang memilih karena indah tanpa menguji baca
-D. uji keterbacaan dari jarak yang dimaksud dengan kondisi yang sesuai
+- **A.** Hitung ulang semua suara yang memilih karena indah saja.
+- **B.** Bandingkan warna kesukaan pembuat gambar.
+- **C.** Tanyakan apakah judul A lebih panjang daripada judul gambar lain.
+- **D.** Bandingkan keterbacaan tulisan dari jarak yang dimaksud dengan kondisi pengamatan yang sebanding.
 
-**Kunci: D.** Indah dan terbaca dari jauh merupakan ukuran berbeda. Pilihan selera tidak salah sebagai selera, tetapi klaim keterbacaan membutuhkan pengamatan yang sesuai.
+**Kunci: D.** Indah dan terbaca merupakan kriteria berbeda. Untuk klaim keterbacaan, diperlukan bukti keterbacaan pada kondisi yang ditentukan.
 
-## 57. Sedang
+## 57. Sedang — ID 43954
 
-Selebaran lama ternyata salah tanggal dan sudah diperbaiki pada selebaran baru. Orang menolak selebaran baru tanpa melihatnya karena “sekali salah, semua versi pasti salah”. Yang perlu dilakukan ialah ...
+Selebaran lama salah tanggal dan selebaran baru telah diterbitkan setelah koreksi. Orang menolak membaca versi baru karena menganggap semua versi pasti salah. Apa langkah yang lebih teliti?
 
-A. periksa tanggal dan sumber versi baru, tanpa menganggap semua versi sama dengan yang salah
-B. hapus semua kemungkinan membaca informasi apa pun
-C. anggap tanggal salah tidak pernah dapat diperbaiki
-D. terima versi baru pasti benar hanya karena lebih baru
+- **A.** Periksa tanggal dan sumber versi baru sambil mengingat adanya kesalahan lama.
+- **B.** Tolak semua versi tanpa memeriksa bagian yang diperbaiki.
+- **C.** Terima versi baru pasti benar hanya karena baru dicetak.
+- **D.** Anggap tanggal yang sudah salah tidak pernah mungkin dikoreksi.
 
-**Kunci: A.** Kesalahan lama perlu dicatat dan menjadi alasan waspada. Namun informasi dapat diperbaiki; penilaian baru harus melihat isi serta jejak perbaikannya, bukan kepastian otomatis pada salah satu arah.
+**Kunci: A.** Kesalahan lama perlu diingat, tetapi isi baru dapat ditinjau melalui sumber dan jejak perbaikan. Tidak ada kepastian otomatis bahwa versi baru benar atau salah.
 
-## 58. Sedang
+## 58. Sedang — ID 43956
 
-Dari 10 peserta, 6 memberi ulasan “jelas”, 1 “belum jelas”, dan 3 belum mengirim ulasan. Laporan menulis “tidak ada peserta yang kesulitan”. Apa perbaikan yang didukung?
+Dari sepuluh peserta, enam memberi ulasan “jelas”, satu “belum jelas”, dan tiga belum memberi ulasan. Laporan menulis bahwa tidak ada peserta yang kesulitan memahami. Apa koreksi berdasarkan data?
 
-A. ada satu ulasan belum jelas, enam jelas, dan tiga belum memberi keterangan
-B. tiga yang belum mengirim pasti belum jelas
-C. kesepuluhnya jelas karena enam merupakan jumlah terbesar
-D. ulasan satu orang tidak termasuk data karena berbeda dari enam
+- **A.** Enam jelas, satu belum jelas, tiga belum diketahui tanggapannya.
+- **B.** Sepuluh jelas karena enam merupakan jumlah terbanyak.
+- **C.** Tiga yang belum mengirim ulasan pasti belum jelas.
+- **D.** Tujuh jelas karena satu ulasan berbeda tidak perlu dihitung.
 
-**Kunci: A.** Ulasan yang berbeda tetap bagian data. Tidak menjawab juga tidak otomatis masuk kategori jelas atau belum jelas. Ringkasan perlu menjaga tiga keadaan itu.
+**Kunci: A.** Satu tanggapan belum jelas adalah bagian data, dan tiga yang belum menjawab tidak dapat digolongkan secara otomatis. Ketiga status harus dipertahankan.
 
-## 59. Sedang
+## 59. Sedang — ID 43958
 
 Satu sampul buatan dapat menutup buku tipis A. Seorang menganggap semua buku kelas pasti muat, meskipun buku lain berbeda ketebalan dan ukuran. Apa yang perlu ditinjau?
 
-A. keberhasilan pada A membuktikan semua ukuran buku sama
-B. kecocokan ukuran sampul dengan buku lain sebelum memperluas klaim
-C. sampul pasti berubah ukuran agar sesuai setiap buku
-D. buku lain pasti tidak mempunyai ketebalan
+- **A.** keberhasilan pada A membuktikan semua ukuran buku sama
+- **B.** kecocokan ukuran sampul dengan buku lain sebelum memperluas klaim
+- **C.** sampul pasti berubah ukuran agar sesuai setiap buku
+- **D.** buku lain pasti tidak mempunyai ketebalan
 
 **Kunci: B.** Contoh berhasil pada satu buku memberi informasi terbatas. Analogi memerlukan kesamaan ciri yang relevan; ukuran serta ketebalan yang berbeda dapat menentukan kecocokan.
 
-## 60. Sedang
+## 60. Sedang — ID 43960
 
-Dalam diskusi, kritik menunjukkan bahwa alasan Rina belum membuktikan usulnya. Teman membalas, “Kalau begitu semua yang Rina katakan pasti salah.” Kesimpulan yang lebih tepat ialah ...
+Satu alasan yang diajukan Rina ternyata tidak cukup mendukung usulnya. Teman lalu menyatakan semua hal yang pernah dikatakan Rina pasti salah. Kesimpulan yang lebih tepat ialah ...
 
-A. kritik pada satu dukungan belum menetapkan seluruh ucapan Rina salah
-B. semua ucapan Rina salah karena satu alasan dipersoalkan
-C. tidak boleh ada pemeriksaan lanjutan karena kritik sudah muncul
-D. usul Rina pasti benar sebab ada orang yang mengkritik
+- **A.** Alasan yang diperiksa belum memadai; ucapan lain dan usulnya masih perlu dinilai dengan bukti masing-masing.
+- **B.** Semua ucapan Rina salah karena satu alasan telah dipersoalkan.
+- **C.** Usul Rina pasti benar karena mendapatkan kritik.
+- **D.** Tidak perlu memeriksa bukti lain setelah ditemukan satu kelemahan.
 
-**Kunci: A.** Dukungan, satu usul, dan seluruh ucapan seseorang mempunyai cakupan berbeda. Penilaian perlu membatasi hasil kritik pada hal yang diperiksa serta tetap membuka bukti tambahan.
+**Kunci: A.** Kritik terhadap satu dukungan tidak otomatis menetapkan nilai semua ucapan seseorang. Bahkan usul itu sendiri masih bisa benar atau salah berdasarkan bukti lain.
 
-## 61. Sulit
+## 61. Sulit — ID 43962
 
-Setiap kartu permainan mempunyai satu sisi warna merah atau biru dan satu sisi angka bulat. Aturan yang diuji: SETIAP kartu merah mempunyai angka genap. Empat kartu memperlihatkan sisi yang berbeda: merah, biru, 4, dan 5. Sisi lain tertutup. Kartu mana paling sedikit perlu dibalik agar pelanggaran aturan dapat ditemukan bila ada pada empat kartu itu?
+Setiap kartu mempunyai sisi merah atau biru dan sisi bilangan bulat. 
 
+![Ilustrasi soal](gambar/61-kartu-pemeriksaan.png)
 
-![Ilustrasi soal](gambar/061-1.png)
+ Aturan I: setiap kartu merah bernomor genap. Aturan II: setiap kartu bernomor genap berwarna merah. Penguji membalik kartu merah dan menemukan angka 6; ia juga membalik kartu 5 dan menemukan warna biru. Dua kartu lain (biru dan 4) belum dibalik. Apa yang sudah bisa dinilai?
 
+- **A.** I dan II sudah terpenuhi karena kartu merah bernomor 6 dan kartu 5 berwarna biru.
+- **B.** II sudah terpenuhi, tetapi I belum dapat dinilai meskipun semua kemungkinan pelanggarannya telah diperiksa.
+- **C.** I pasti dilanggar oleh kartu 5 meskipun warnanya biru.
+- **D.** I terpenuhi pada keempat kartu; II belum dapat dipastikan karena sisi belakang kartu biru dan 4 belum diketahui.
 
+**Kunci: D.** Untuk I, kartu merah teruji genap dan kartu ganjil 5 teruji biru. Kartu biru tidak terkena syarat merah; kartu 4 sudah genap apa pun warnanya. Jadi I terpenuhi pada semua empat kartu. Untuk II, kartu biru mungkin bernomor genap, dan kartu 4 mungkin biru. Membalik keduanya diperlukan untuk memastikan apakah II juga berlaku. Arah aturan tidak otomatis dapat dibalik.
 
-A. keempat kartu selalu harus dibalik
-B. kartu biru dan kartu 4
-C. kartu merah dan kartu 4
-D. kartu merah dan kartu 5
+## 62. Sulit — ID 43964
 
-**Kunci: D.** Kartu merah perlu diperiksa agar angkanya tidak ganjil. Kartu 5 perlu diperiksa agar sisi warnanya bukan merah. Kartu biru tidak membatasi angkanya menurut aturan, sedangkan kartu 4 genap tetap cocok bila merah maupun biru. Jadi dua kartu sasaran itu perlu dan cukup; membalik kartu yang hanya dapat meneguhkan contoh belum mencakup pencarian pelanggaran.
+Koleksi 12 kartu memuat delapan bergaris dan tujuh bertanda bintang. Satu kartu bisa memiliki kedua ciri. Seorang murid mengira semua kartu bergaris pasti bertanda bintang. Apa yang dapat ditunjukkan bahkan tanpa melihat semua kartu?
 
-## 62. Sulit
+- **A.** Tepat satu kartu bergaris tanpa bintang pada setiap susunan.
+- **B.** Pasti ada kartu bergaris tanpa bintang; jumlahnya mungkin dari satu sampai lima.
+- **C.** Kedelapan kartu bergaris pasti masuk tujuh kartu bintang.
+- **D.** Tidak mungkin ada kartu yang sekaligus bergaris dan bintang.
 
-Ada 12 kartu. Delapan bergaris dan tujuh bertanda bintang; satu kartu dapat mempunyai kedua ciri. Seorang berkata, “Semua kartu bergaris pasti bintang karena bintang ada tujuh.” Tanpa membuka kartu satu per satu, apa yang sudah PASTI menentang simpulan itu?
+**Kunci: B.** Tujuh kartu bintang tidak bisa mencakup seluruh delapan kartu bergaris. Jika ketujuh bintang semuanya bergaris, satu kartu bergaris tanpa bintang. Karena hanya empat kartu bukan bergaris, sedikitnya tiga dari tujuh bintang harus bergaris. Jadi bergaris tanpa bintang maksimal delapan dikurangi tiga, yaitu lima. Kedua batas dapat dicapai.
 
-A. tepat satu kartu bergaris bukan bintang pada setiap susunan
-B. sedikitnya satu kartu bergaris bukan bintang; jumlah yang demikian mungkin 1 sampai 5
-C. semua delapan kartu bergaris pasti termasuk tujuh kartu bintang
-D. tidak ada kartu bergaris yang bintang karena jumlah kedua kelompok berbeda
-
-**Kunci: B.** Tujuh kartu bintang tidak dapat mencakup seluruh delapan kartu bergaris, jadi sedikitnya satu bergaris bukan bintang. Jumlah itu dapat satu jika tujuh bintang semuanya bergaris. Karena hanya empat kartu tidak bergaris, dari tujuh bintang sedikitnya tiga bergaris; jadi bergaris tanpa bintang paling banyak 8−3=5. Batas 1–5 menjaga semua kemungkinan, bukan memaksa satu susunan.
-
-## 63. Sulit
+## 63. Sulit — ID 43966
 
 Tiga klaim pada kumpulan kartu hendak dibantah semuanya: I setiap merah berbentuk segitiga; II setiap segitiga berukuran besar; III setiap kartu besar berwarna merah. Kartu boleh merah/biru, segitiga/persegi, besar/kecil. Berapa kartu paling sedikit dapat menjadi kumpulan contoh yang membantah KETIGA klaim sekaligus?
 
-A. 3 kartu
-B. 2 kartu
-C. 4 kartu
-D. 1 kartu
+- **A.** 3 kartu
+- **B.** 2 kartu
+- **C.** 4 kartu
+- **D.** 1 kartu
 
 **Kunci: A.** Untuk membantah I perlu merah tetapi bukan segitiga; kartu itu tidak dapat sekaligus membantah II yang memerlukan segitiga, atau III yang memerlukan bukan merah. Untuk membantah II perlu segitiga kecil; ia tidak dapat membantah III yang memerlukan besar. Jadi satu kartu tidak dapat membantah dua klaim ini, sehingga sedikitnya tiga. Contoh: merah/persegi/kecil untuk I, biru/segitiga/kecil untuk II, biru/persegi/besar untuk III. Ketiganya cukup.
 
-## 64. Sulit
+## 64. Sulit — ID 43968
 
-Tiga laporan tentang isi kotak dibuat pada keadaan yang sama, tanpa perpindahan. P menyebut 8 benda karena menyalin Q. Q menyebut 8 karena hanya menyalin P, bukan menghitung. R membuka kotak dan menghitung seluruh isinya 6 dengan benar. Empat salinan tambahan menyalin P. Pernyataan mana membedakan banyak tulisan dari dasar bukti?
+P menyebut sebuah kotak berisi delapan benda karena menyalin Q. Q hanya mengutip P, tidak menghitung. Empat tulisan lain menyalin P. Pada keadaan sama, R menghitung seluruh isi kotak dengan tepat dan mendapat enam. Bagaimana menilai kedua angka?
 
-A. satu hitungan R tidak dapat membantah angka 8 meskipun mencakup seluruh isi dan dipastikan benar
-B. enam tulisan berangka 8 berarti enam hitungan mandiri yang mengalahkan satu hitungan R
-C. enam tulisan berangka 8 berasal dari lingkaran salin tanpa hitungan mandiri; hitungan lengkap R justru menunjukkan 6
-D. karena P dan Q saling mengutip, hitungan 8 sudah mempunyai dasar lengkap
+- **A.** Enam tulisan berangka delapan merupakan enam penghitungan mandiri sehingga mengalahkan R.
+- **B.** Satu hitungan R tidak bisa membantah angka delapan meskipun isinya lengkap dan tepat.
+- **C.** Enam tulisan berangka delapan berasal dari kutipan berputar, bukan hitungan mandiri; pemeriksaan lengkap R menetapkan enam.
+- **D.** Kutipan P dan Q sudah menjadi bukti mandiri karena sumbernya berbeda nama.
 
-**Kunci: C.** P/Q tidak mempunyai hitungan awal yang mendasari angka 8; masing-masing hanya menunjuk salinan lain. Empat salinan P menambah tulisan menjadi enam, bukan pemeriksaan. R mempunyai pengamatan lengkap yang pada soal dipastikan benar, sehingga jumlah kotak enam. Ini tidak menganggap satu sumber selalu mengalahkan banyak sumber; yang diperiksa asal dan cakupan bukti sebenarnya.
+**Kunci: C.** P/Q tidak memiliki penghitungan yang mendasari angka delapan; empat salinan tidak mengubah hal itu. R memberi hitungan langsung seluruh isi yang dijamin tepat. Jumlah tulisan tidak menggantikan asal dan mutu bukti.
 
-## 65. Sulit
+## 65. Sulit — ID 43970
 
 Argumen menyebut: semua kartu bergaris mempunyai titik; ada kartu bergaris; dan ada kartu bertitik yang berwarna biru. Kesimpulannya “ada kartu bergaris yang biru”. Untuk menunjukkan kesimpulan itu BELUM mengikuti tiga informasi tersebut, berapa kartu paling sedikit dapat dibuat sebagai contoh yang memenuhi semua informasi tetapi tidak mempunyai kartu bergaris biru?
 
-A. 2 kartu: satu bergaris/bertitik/merah dan satu polos/bertitik/biru
-B. 3 kartu wajib, karena tiga informasi selalu memerlukan tiga benda berbeda
-C. tidak mungkin ada contoh, sebab semua yang bertitik harus bergaris
-D. 1 kartu, karena satu kartu dapat sekaligus ada dan tidak ada sebagai kartu bergaris biru
+- **A.** 2 kartu: satu bergaris/bertitik/merah dan satu polos/bertitik/biru
+- **B.** 3 kartu wajib, karena tiga informasi selalu memerlukan tiga benda berbeda
+- **C.** tidak mungkin ada contoh, sebab semua yang bertitik harus bergaris
+- **D.** 1 kartu, karena satu kartu dapat sekaligus ada dan tidak ada sebagai kartu bergaris biru
 
 **Kunci: A.** Dua kartu pada kunci memenuhi ada yang bergaris, seluruh yang bergaris bertitik, serta ada bertitik biru. Namun kartu biru polos, jadi tidak ada bergaris biru. Satu kartu tidak cukup sebagai contoh tandingan: ia harus bergaris untuk memenuhi keberadaan pertama dan biru untuk memenuhi keberadaan kedua, sehingga justru menjadi bergaris biru. Maka dua minimal. Arah semua bergaris→bertitik tidak boleh dibalik begitu saja.
 
-## 66. Sulit
+## 66. Sulit — ID 43972
 
 Tujuh kartu bernama A sampai G semuanya perlu diperiksa sebelum mengklaim seluruhnya bertanda lingkaran. Catatan pertama benar-benar memeriksa A/B/C/D, catatan kedua C/D/E/F; seluruh yang diperiksa bertanda lingkaran. Pelapor berkata, “Sudah ada delapan pemeriksaan, melebihi tujuh kartu, jadi semuanya lingkaran.” Pemeriksaan tambahan paling sedikit yang masih diperlukan ialah ...
 
-A. dua, ulangi A/B sehingga jumlah pemeriksaan menjadi sepuluh
-B. tujuh, karena tidak satu pun data kedua catatan boleh dipakai
-C. satu, pada G; dua pemeriksaan C/D adalah pengulangan kartu yang sudah diperiksa
-D. tidak ada, karena delapan selalu lebih besar daripada tujuh
+- **A.** dua, ulangi A/B sehingga jumlah pemeriksaan menjadi sepuluh
+- **B.** tujuh, karena tidak satu pun data kedua catatan boleh dipakai
+- **C.** satu, pada G; dua pemeriksaan C/D adalah pengulangan kartu yang sudah diperiksa
+- **D.** tidak ada, karena delapan selalu lebih besar daripada tujuh
 
 **Kunci: C.** Gabungan nama yang diperiksa A/B/C/D/E/F, enam kartu berbeda. C/D berada di kedua catatan sehingga jumlah kegiatan delapan tidak sama dengan cakupan delapan kartu. G masih belum ditetapkan; satu pemeriksaan G melengkapi seluruh tujuh pada model. Catatan yang sudah benar tetap berguna dan tidak perlu dibuang.
 
-## 67. Sulit
+## 67. Sulit — ID 43974
 
-Ada 6 buku dan anggaran 3 kupon. Seseorang berkata hanya ada dua pilihan: lemari baru seharga 6 kupon atau buku di lantai. Meja lama yang boleh dipakai menyediakan 3 petak. Wadah kecil memuat 2 buku, berharga 1 kupon dan memakai 1 petak. Wadah besar memuat 5 buku, berharga 2 kupon dan memakai 2 petak. Wadah tidak dapat ditumpuk; ukuran serta harga berlaku tepat. Alternatif di meja yang menampung SEMUA buku dan menyisakan kapasitas kosong PALING BANYAK ialah ...
+Enam kartu buku perlu disimpan pada papan rekaan dengan tiga petak dan anggaran tiga kupon. Seseorang menganggap hanya kotak baru berharga enam kupon atau membiarkan kartu berserakan. Ada pilihan wadah model: kecil kapasitas2, biaya1, memakai1 petak; besar kapasitas5, biaya2, memakai2 petak. Wadah tidak boleh ditumpuk. 
 
-A. satu wadah besar saja; kapasitas 5 sudah cukup untuk 6 buku
-B. dua wadah besar; biaya 4 dan memakai 4 petak, tetap sah karena kapasitasnya 10
-C. satu wadah besar dan satu kecil; biaya 3, memakai 3 petak, sisa kapasitas 1 buku
-D. tiga wadah kecil; biaya 3, memakai 3 petak, sisa kapasitas 1 buku
+![Ilustrasi soal](gambar/revisi-logika3-nalar-067-v1.png)
 
-**Kunci: C.** Wadah besar ditambah kecil memuat 5+2=7, biaya 2+1=3 dan memakai 2+1=3 petak: sah dengan satu tempat buku tersisa. Tiga kecil juga sah tetapi tepat memuat 6 sehingga tidak menyisakan kapasitas. Dua besar melampaui anggaran dan petak; satu besar tidak cukup. Semua pilihan sah lain merupakan satu atau dua kecil yang kapasitasnya kurang. Ada alternatif layak di luar lemari baru atau lantai, dan sasaran kapasitas sisa membedakan dua cara yang memenuhi kebutuhan.
+ Pilihan mana menampung semua kartu dan menyisakan ruang kosong paling banyak?
 
-## 68. Sulit
+- **A.** Satu besar saja; ruang lima cukup untuk enam kartu.
+- **B.** Dua besar; kapasitas10 meski biaya4 dan empat petak.
+- **C.** Satu besar dan satu kecil; biaya3, tiga petak, tersisa ruang satu kartu.
+- **D.** Tiga kecil; biaya3, tiga petak, sisa ruang satu kartu.
+
+**Kunci: C.** Satu besar dan satu kecil memberi kapasitas7 dengan biaya dan petak masing-masing3. Tiga kecil memberi kapasitas6, tanpa ruang sisa. Satu besar atau paling banyak dua kecil tidak cukup. Dua besar melampaui kedua batas. Maka tersedia alternatif yang sah dengan ruang sisa satu, menurut model yang diberikan.
+
+## 68. Sulit — ID 43976
 
 Tujuh laporan pada diagram membahas jendela yang sama pada waktu sama. A mengamati klaim K “bingkainya putih”; F mengamati klaim L “jendelanya terbuka”. B menyalin K dari A, C dari B, D dari C; E menyalin L dari F. G merangkum “K DAN L benar”. Salinan setia tanpa tambahan. Audit memastikan tepat SATU dari K/L sebenarnya benar, belum tahu yang mana. Laporan dinilai seluruhnya benar hanya jika SEMUA isi klaimnya benar. Banyak laporan yang seluruhnya benar masih mungkin ...
 
 
-![Ilustrasi soal](gambar/068-1.png)
+![Ilustrasi soal](gambar/68-asal-laporan.png)
 
 
 
-A. selalu 4 karena jalur salinan K lebih banyak
-B. 2, 3, atau 4; setiap jumlah di antaranya pasti mungkin
-C. 3 atau 5 karena G tetap dihitung benar bila salah satu bagiannya benar
-D. hanya 2 atau 4; laporan G tidak pernah seluruhnya benar
+- **A.** selalu 4 karena jalur salinan K lebih banyak
+- **B.** 2, 3, atau 4; setiap jumlah di antaranya pasti mungkin
+- **C.** 3 atau 5 karena G tetap dihitung benar bila salah satu bagiannya benar
+- **D.** hanya 2 atau 4; laporan G tidak pernah seluruhnya benar
 
 **Kunci: D.** Jika K benar, L salah, A/B/C/D benar: empat laporan. F/E salah dan G gagal karena memerlukan keduanya benar. Jika K salah, L benar, hanya F/E yang benar: dua. Tidak ada keadaan ketiga karena tepat satu klaim asal benar. Banyak pengulang tidak menentukan klaim asal mana benar, dan benar sebagian tidak sama dengan seluruh isi G benar.
 
-## 69. Sulit
+## 69. Sulit — ID 43978
 
 Tiga kalimat diajukan sebagai rangkaian alasan: I semua buku berkode P disimpan di rak R; II beberapa buku di R bersampul biru; III jadi beberapa buku berkode P bersampul biru. Pernyataan tambahan mana cukup membuat III mengikuti informasi, tanpa memakai III sendiri sebagai alasan?
 
-A. beberapa buku biru ada di perpustakaan, tetapi letaknya belum diketahui
-B. setiap buku di rak R berkode P
-C. rak R mempunyai beberapa buku yang bukan biru
-D. semua buku berkode P mempunyai kode, yang sudah benar dari namanya
+- **A.** beberapa buku biru ada di perpustakaan, tetapi letaknya belum diketahui
+- **B.** setiap buku di rak R berkode P
+- **C.** rak R mempunyai beberapa buku yang bukan biru
+- **D.** semua buku berkode P mempunyai kode, yang sudah benar dari namanya
 
 **Kunci: B.** II memberi sedikitnya satu buku biru di R. Tambahan setiap buku di R berkode P memastikan buku biru itu P, sehingga III didukung. Tambahan bukan-biru atau biru di tempat yang belum diketahui tidak menghubungkan buku biru dengan kode P. Menegaskan P mempunyai kode hanya mengulang nama, bukan informasi penghubung yang dibutuhkan.
 
-## 70. Sulit
+## 70. Sulit — ID 43980
 
-Pada kartu aturan rekaan, masuk ruang hanya boleh jika mempunyai izin A ATAU izin B; masing-masing izin itu cukup dan tidak ada jalur izin lain. Bukti menyebut Nia tidak mempunyai A, tetapi belum menyebut B. Pelapor menyimpulkan Nia pasti tidak boleh masuk. Empat keadaan tambahan ditawarkan: K Nia mempunyai B; L Nia tidak mempunyai B; M seseorang lain mempunyai B; N izin A ada pada seseorang lain. Manakah daftar SEMUA tambahan yang masing-masing sendirian menentukan boleh/tidaknya Nia menurut aturan?
+Dalam permainan kartu, satu simbol mendapat tanda lulus jika memiliki label A atau B, boleh keduanya. Tidak ada aturan lain. Simbol N dipastikan tidak memiliki A, tetapi label B belum diketahui. Empat tambahan informasi: K N memiliki B; L N tidak memiliki B; M simbol lain memiliki B; N2 simbol lain memiliki A. Tambahan mana saja yang masing-masing sendirian menentukan status simbol N?
 
-A. K saja; L tidak memberi informasi apa pun
-B. K, L, M, dan N karena setiap keterangan izin berlaku bagi semua orang
-C. L dan M; M memberi izin kepada Nia lewat orang lain
-D. K dan L; K membuat boleh, L membuat tidak boleh
+- **A.** K saja, sebab tidak adanya B tidak menambah informasi.
+- **B.** K, L, M, dan N2 karena label satu simbol berlaku untuk seluruh simbol.
+- **C.** L dan M; label B pada simbol lain membuat N lulus.
+- **D.** K dan L; K membuat lulus, L membuat tidak lulus.
 
-**Kunci: D.** Karena A Nia sudah tidak ada, keadaan B dirinya menjadi penentu. K memenuhi salah satu jalur; L menutup keduanya. M/N tentang orang lain tidak menentukan izin Nia tanpa aturan pengalihan. Jadi kesimpulan awal belum terjamin, tetapi dua tambahan tertentu masing-masing dapat menyelesaikan pertanyaannya. Ini aturan permainan, bukan peraturan akses umum semua tempat.
+**Kunci: D.** Karena N tidak memiliki A, statusnya hanya bergantung pada B miliknya. K memastikan lulus; L memastikan gagal. Informasi label simbol lain tidak menentukan label N tanpa hubungan tambahan.
 
-## 71. Sulit
+## 71. Sulit — ID 43982
 
 Tiga klaim pada kartu hendak dibantah: I setiap merah berukuran besar; II setiap segitiga berukuran besar; III setiap merah berbentuk segitiga. Contoh yang tersedia: A merah/segitiga/kecil; B merah/persegi/besar; C biru/segitiga/besar; D biru/persegi/kecil. Kumpulan contoh paling sedikit yang bersama-sama menentang ketiga klaim ialah ...
 
-A. A saja
-B. C dan D
-C. B dan C
-D. A dan B
+- **A.** A saja
+- **B.** C dan D
+- **C.** B dan C
+- **D.** A dan B
 
 **Kunci: D.** A kecil walaupun merah serta segitiga, sehingga sekaligus menentang I dan II. B merah tetapi persegi, menentang III. A sendiri tidak menentang III karena ia segitiga; B/C tidak memberi contoh kecil untuk I/II; C/D bukan merah dan tidak memberi segitiga kecil. Dua cukup, satu belum. Satu contoh dapat menentang dua klaim bila syarat keduanya cocok, berbeda dari menganggap setiap klaim wajib selalu contoh tersendiri.
 
-## 72. Sulit
+## 72. Sulit — ID 43984
 
 Permainan rekaan menempatkan tepat satu hadiah di P/Q/R/S, tanpa tempat lain. Alat boleh memeriksa satu kelompok kotak sekaligus dan menjawab ya jika hadiah berada pada salah satu anggota kelompok itu, tidak jika tidak. Satu pemeriksaan tidak membuka posisi lebih rinci. Panitia ingin menentukan SATU kotak hadiah dengan pemeriksaan paling sedikit, apa pun letaknya. Pilihan rancangan yang cukup ialah ....
 
-A. periksa kelompok P/Q lalu R/S; kedua pemeriksaan pasti menentukan kotak tunggal di dalam kelompok yang berisi hadiah
-B. periksa P saja lalu Q saja; bila keduanya tidak, R dan S otomatis sudah dapat dibedakan
-C. periksa kelompok P/Q lalu Q/R; dua jawaban itu membedakan keempat letak dan dua pemeriksaan merupakan minimum
-D. periksa kelompok P/Q sekali saja; jawaban ya atau tidak sudah membedakan empat kotak satu per satu
+- **A.** periksa kelompok P/Q lalu R/S; kedua pemeriksaan pasti menentukan kotak tunggal di dalam kelompok yang berisi hadiah
+- **B.** periksa P saja lalu Q saja; bila keduanya tidak, R dan S otomatis sudah dapat dibedakan
+- **C.** periksa kelompok P/Q lalu Q/R; dua jawaban itu membedakan keempat letak dan dua pemeriksaan merupakan minimum
+- **D.** periksa kelompok P/Q sekali saja; jawaban ya atau tidak sudah membedakan empat kotak satu per satu
 
 **Kunci: C.** Untuk pemeriksaan P/Q dan Q/R, letak P memberi ya/tidak, Q ya/ya, R tidak/ya, S tidak/tidak. Empat pola berbeda menentukan satu kotak. Satu pemeriksaan hanya mempunyai dua hasil, sehingga belum dapat membedakan empat letak pada semua kemungkinan. P lalu Q menyisakan R/S bila keduanya tidak; dua kelompok yang saling melengkapi hanya mengulang informasi kelompok tanpa membedakan anggotanya.
 
-## 73. Sulit
+## 73. Sulit — ID 43986
 
-Setiap buku dalam lemari terdapat di kotak P atau Q, dan tidak ada tempat lain di lemari. Pemeriksaan lengkap kotak P menunjukkan semua bukunya bertanda; pemeriksaan lengkap Q juga semua bertanda. Satu buku bisa tercatat pada kedua daftar karena pernah dipindah, tetapi saat pemeriksaan tidak ada pemindahan lagi. Klaim “semua buku di lemari bertanda” ...
+Seluruh buku dalam lemari berada pada kotak P atau Q, tanpa lokasi lain. Kedua kotak diperiksa lengkap pada waktu yang sama; semua buku pada masing-masing kotak bertanda bintang. Saat catatan digabung, ada entri yang tersalin dua kali. Apakah klaim “seluruh buku dalam lemari bertanda bintang” masih didukung?
 
-A. berarti semua buku di luar lemari juga pasti bertanda
-B. didukung karena seluruh tempat isi lemari tercakup; kemungkinan daftar berulang tidak menciptakan buku tanpa tanda
-C. selalu salah sebab dua laporan tidak pernah boleh digabung
-D. belum dapat diketahui hanya karena ada nama yang mungkin berulang
+- **A.** Tidak; dua catatan tidak pernah bisa digabung walaupun cakupannya jelas.
+- **B.** Ya; kedua kotak telah diperiksa lengkap, dan salinan tambahan tidak menciptakan buku tak bertanda.
+- **C.** Ya; artinya semua buku di luar lemari juga bertanda bintang.
+- **D.** Tidak; adanya entri ganda berarti ada buku tak bertanda.
 
-**Kunci: B.** Setiap buku dalam cakupan lemari harus berada di P/Q. Kedua isi lengkap telah diperiksa dan seluruhnya bertanda, sehingga tidak ada buku lemari yang tersisa di luar bukti tersebut. Duplikasi nama memengaruhi hitungan jumlah berbeda, tetapi tidak membatalkan sifat yang benar bagi semua isi kedua tempat. Perluasan ke luar lemari belum didukung.
+**Kunci: B.** Setiap buku dalam lemari termasuk salah satu kotak dan diperiksa. Semua hasil menyatakan bertanda, sehingga sifat seluruh isi didukung. Entri ganda perlu dikoreksi jika menghitung jumlah buku berbeda, tetapi tidak membatalkan pemeriksaan sifat seluruh isi.
 
-## 74. Sulit
+## 74. Sulit — ID 43988
 
-Empat hari rekaan menjadi SELURUH cakupan laporan: Senin hujan/jalan basah; Selasa tidak hujan/jalan basah karena penyiraman; Rabu tidak hujan/jalan kering; Kamis hujan/jalan basah. Laporan mengajukan empat simpulan: I setiap hari hujan jalannya basah; II setiap hari jalan basah pasti hujan; III ada hari jalan basah tanpa hujan; IV jalan pasti basah pada semua hari berikutnya. Daftar SEMUA simpulan yang didukung ialah ...
+Data rekaan empat hari lengkap: Senin hujan dan jalan basah; Selasa tidak hujan tetapi jalan basah setelah disiram; Rabu tidak hujan dan jalan kering; Kamis hujan dan jalan basah. Klaim I setiap hari hujan dalam data jalan basah; II setiap hari jalan basah dalam data pasti hujan; III ada hari basah tanpa hujan; IV jalan akan selalu basah pada hari berikutnya. Klaim mana saja didukung?
 
-A. II dan IV
-B. I, III, dan IV
-C. I dan III
-D. I dan II
+- **A.** II dan IV.
+- **B.** I, III, dan IV.
+- **C.** I dan III.
+- **D.** I dan II.
 
-**Kunci: C.** Senin/Kamis menunjukkan setiap hari hujan pada cakupan itu basah, sehingga I sesuai. Selasa basah tanpa hujan, menentang II dan mendukung III. Tidak ada data seluruh hari berikutnya untuk IV. Batas empat hari perlu dipertahankan; I tidak dijadikan hukum cuaca universal dan adanya penyiraman menjelaskan mengapa arah kebalikannya gagal.
+**Kunci: C.** Senin dan Kamis (semua hari hujan dalam cakupan) jalan basah, sehingga I sesuai. Selasa basah tanpa hujan, mendukung III sekaligus menyangkal II. Data empat hari belum menentukan hari-hari berikutnya, jadi IV belum didukung.
 
-## 75. Sulit
+## 75. Sulit — ID 43990
 
 Empat kartu di kotak tertutup berwarna merah atau biru, masing-masing tepat satu warna. Tiga catatan menyebut I “merah sedikitnya tiga”; II “biru sedikitnya dua”; III “kedua warna ada”. Tepat DUA catatan benar. Seseorang menyimpulkan merah pasti dua karena kata kedua. Daftar seluruh jumlah merah yang masih mungkin ialah ...
 
-A. 1, 2, atau 3
-B. 2 saja
-C. 3 atau 4 saja
-D. 0 atau 4
+- **A.** 1, 2, atau 3
+- **B.** 2 saja
+- **C.** 3 atau 4 saja
+- **D.** 0 atau 4
 
 **Kunci: A.** Jika merah 1, biru 3: I salah, II/III benar. Jika merah 2, biru 2: I salah, II/III benar. Jika merah 3, biru 1: I/III benar, II salah. Merah 0 atau 4 membuat III salah dan hanya satu dari I/II benar, sehingga tidak cocok. Jadi kata kedua warna menyatakan keberadaan dua jenis, bukan pembagian sama banyak.
 
-## 76. Sulit
+## 76. Sulit — ID 43992
 
-Lima pensil pasti berada seluruhnya di kotak A/B/C. A dapat memuat paling banyak dua dan B paling banyak dua; tidak ada pensil di luar ketiga kotak. C belum dibuka. “Karena belum melihat isinya, C pasti kosong,” kata penonton. Apa yang justru dapat dipastikan dari batas model?
+Lima pensil seluruhnya berada di kotak A, B, C. A dan B masing-masing hanya muat paling banyak dua. C belum dibuka. Seorang murid mengatakan C pasti kosong karena belum terlihat. Apa yang dapat ditentukan dari batas tersebut?
 
-A. C berisi sedikitnya satu pensil, meskipun belum dilihat langsung
-B. C pasti kosong karena tidak ada pengamatan langsung
-C. C pasti tepat tiga karena ada tiga nama kotak
-D. C mungkin kosong jika A/B bersama-sama menampung semua lima
+- **A.** C berisi minimal satu pensil; jumlah tepatnya belum diketahui.
+- **B.** C pasti kosong karena belum dilihat.
+- **C.** C pasti berisi tepat tiga pensil karena ada tiga kotak.
+- **D.** C bisa kosong jika A dan B menampung seluruh lima pensil.
 
-**Kunci: A.** A/B bersama paling banyak 2+2=4. Dari lima pensil, sedikitnya satu perlu C. Kesimpulan ini berasal dari cakupan lengkap dan batas kapasitas, bukan menebak isi dari ketidaktahuan. Jumlah tepat C belum diketahui karena isi A/B juga belum ditetapkan.
+**Kunci: A.** A dan B bersama hanya dapat memuat paling banyak empat. Karena ada lima pensil dan tidak ada tempat lain, sedikitnya satu harus di C. Kesimpulan mengikuti batas lengkap, bukan tebakan atas isi yang tidak terlihat.
 
-## 77. Sulit
+## 77. Sulit — ID 43994
 
 Aturan model yang akan diuji menyatakan setiap kartu berlingkaran mempunyai nomor genap. Jika aturan itu benar, kartu ganjil harus tanpa lingkaran; arah tanpa lingkaran menjadi ganjil belum tentu berlaku. Empat contoh: P lingkaran/6; Q tanpa lingkaran/4; R tanpa lingkaran/5; S lingkaran/3. Contoh mana menentang aturan utama, dan contoh mana menentang pembalikan “tanpa lingkaran pasti ganjil”?
 
-A. R menentang keduanya karena nomor 5 ganjil
-B. P menentang keduanya karena lingkaran memiliki nomor 6
-C. S menentang aturan utama, Q menentang pembalikannya
-D. Q menentang aturan utama, S menentang pembalikannya
+- **A.** R menentang keduanya karena nomor 5 ganjil
+- **B.** P menentang keduanya karena lingkaran memiliki nomor 6
+- **C.** S menentang aturan utama, Q menentang pembalikannya
+- **D.** Q menentang aturan utama, S menentang pembalikannya
 
 **Kunci: C.** S berlingkaran tetapi 3 ganjil, sehingga melanggar aturan lingkaran→genap. Q tanpa lingkaran tetapi 4 genap, menentang klaim semua tanpa lingkaran ganjil. P/R cocok dengan aturan utama. Pernyataan ganjil→tanpa lingkaran mengikuti larangan lingkaran ganjil, sedangkan tanpa lingkaran→ganjil tidak otomatis mengikuti.
 
-## 78. Sulit
+## 78. Sulit — ID 43996
 
-Dua laporan memakai kata ringan untuk ukuran berbeda. Pada neraca, massa benda A dan B bersama-sama 8 satuan; B dua satuan lebih berat daripada A. Pada laporan lain, nilai kemudahan membawa A adalah 6 dan C adalah 8; nilai lebih tinggi berarti tugas terasa lebih mudah bagi peserta itu, bukan angka massa. Orang menyimpulkan massa C pasti lebih besar daripada A hanya dari nilai 8. Bukti tambahan mana sendiri cukup memastikan A lebih ringan MASSANYA daripada C?
+Pada neraca model, massa A dan B berjumlah delapan satuan, B dua satuan lebih berat daripada A. Pada kartu penilaian terpisah, A mendapat skor kemudahan penggunaan 6 dan C skor 8; lebih tinggi berarti lebih mudah menurut peserta, bukan ukuran massa. Orang menduga C lebih berat daripada A hanya dari skor itu. Bukti tambahan mana cukup memastikan massa A lebih kecil daripada C?
 
-A. penjelasan bahwa peserta memang memakai kata ringan saat memberi nilai kemudahan
-B. hasil pengukuran massa C tepat 2 satuan pada neraca yang sama
-C. nilai kemudahan membawa C dinaikkan dari 8 menjadi 9
-D. hasil pengukuran massa C tepat 4 satuan pada neraca yang sama
+- **A.** Pengukuran massa C tepat dua satuan pada neraca yang sama.
+- **B.** Penjelasan bahwa peserta menggunakan kata ringan ketika memberi skor.
+- **C.** Perubahan skor kemudahan C dari delapan menjadi sembilan.
+- **D.** Pengukuran massa C tepat empat satuan pada neraca yang sama.
 
-**Kunci: D.** Dari jumlah massa 8 dan selisih 2, A bermassa 3 dan B 5: kurangi kelebihan 2 dari 8, sisanya 6 untuk dua bagian sama, masing-masing 3. Massa C 4 lalu memastikan 3<4. Massa C 2 justru lebih kecil daripada A 3. Nilai kemudahan 6/8 atau 9 tetap ukuran pengalaman tugas, bukan massa, sehingga tidak sendiri membuktikan urutan neraca. Bukti perlu sesuai ukuran yang sedang disimpulkan.
+**Kunci: D.** Jumlah A+B=8 dan B lebih berat2. Jika kelebihan2 dikurangi, tersisa6 untuk dua bagian sama, sehingga A3 dan B5. C bermassa4 memang lebih berat daripada A3. Massa C2 justru lebih ringan. Skor kemudahan tidak mengukur massa, walaupun orang menggunakan kata yang serupa.
 
-## 79. Sulit
+## 79. Sulit — ID 43998
 
 Delapan kartu masing-masing hanya mungkin bernilai 1 atau 2. Enam kartu yang dibuka semuanya 1; dua lain tertutup. Catatan timbangan kode yang sudah dipastikan tepat memberi JUMLAH seluruh nilai delapan kartu 8. Orang menolak simpulan “semuanya 1” karena belum semua dilihat. Penilaian yang tepat ialah ...
 
-A. simpulan pasti salah karena setiap bagian yang tertutup selalu dapat bernilai apa saja
-B. simpulan semuanya 1 didukung oleh batas nilai dan jumlah 8; dua nilai tertutup harus 1 dan 1
-C. dua kartu tertutup pasti 2 karena belum pernah dibuka
-D. jumlah 8 tidak memberi informasi apa pun setelah enam kartu dibuka
+- **A.** simpulan pasti salah karena setiap bagian yang tertutup selalu dapat bernilai apa saja
+- **B.** simpulan semuanya 1 didukung oleh batas nilai dan jumlah 8; dua nilai tertutup harus 1 dan 1
+- **C.** dua kartu tertutup pasti 2 karena belum pernah dibuka
+- **D.** jumlah 8 tidak memberi informasi apa pun setelah enam kartu dibuka
 
 **Kunci: B.** Enam yang terlihat berjumlah 6, tersisa 2 untuk dua kartu. Karena masing-masing paling sedikit 1, keduanya tepat 1. Bahkan jumlah minimum delapan kartu sudah 8, sehingga satu 2 saja akan membuat total lebih dari 8. Pemeriksaan langsung sebagian dapat dilengkapi batas serta data total yang sah; tidak perlu menganggap setiap simpulan dari bagian terlihat pasti tergesa-gesa.
 
-## 80. Sulit
+## 80. Sulit — ID 44000
 
-Tiga buku A/B/C masing-masing mempunyai satu nomor. Laporan 1 menyebut A lebih besar B; laporan 2 B lebih besar C; laporan 3 A lebih besar C. Tepat SATU laporan salah dan ketiga nomor berbeda. Seseorang menganggap kesalahan itu pasti laporan 3 karena hanya kesimpulan akhir. Apa yang benar?
+Tiga kartu A, B, C punya nomor berbeda. Tiga laporan: I A>B; II B>C; III A>C. Tepat satu laporan salah. Seorang murid menduga III pasti salah karena letaknya sebagai kesimpulan terakhir. Apa yang perlu dikoreksi?
 
-A. laporan 3 pasti salah karena tercantum paling akhir
-B. laporan 3 tidak mungkin satu-satunya yang salah; yang salah mungkin 1 atau 2
-C. laporan 1 dan 2 pasti sama-sama benar pada setiap kemungkinan
-D. ketiganya pasti salah karena ada satu kesalahan
+- **A.** III pasti salah karena ditulis terakhir.
+- **B.** III tidak mungkin satu-satunya yang salah; I atau II masing-masing masih mungkin salah.
+- **C.** I dan II pasti benar untuk semua susunan yang mungkin.
+- **D.** Ketiganya pasti salah karena ada satu catatan keliru.
 
-**Kunci: B.** Jika 1 dan 2 benar, A>B>C sehingga 3 juga benar; tidak mungkin hanya 3 salah. Jika 1 salah, urutan B>A>C membuat 2/3 benar. Jika 2 salah, urutan A>C>B membuat 1/3 benar. Jadi 1 atau 2 masih mungkin. Tempat kalimat dalam daftar bukan bukti letak kesalahannya; hubungan antarnomor yang membatasi.
+**Kunci: B.** Jika I serta II benar, A>B>C sehingga III juga benar. Maka III tidak mungkin satu-satunya salah. Contoh B>A>C membuat I salah saja; A>C>B membuat II salah saja. Urutan penulisan bukan bukti letak kekeliruan.
 
-## 81. Sulit
+## 81. Sulit — ID 44002
 
-Tiga rak dibandingkan: A muat 12 buku/biaya 6 kupon; B muat 8/biaya 3; C muat 10/biaya 4. “A terbaik,” kata Rina, hanya menurut kapasitas. “B terbaik,” kata Oki, hanya menurut biaya paling rendah. Kelas membutuhkan sedikitnya 10 buku dan hanya 4 kupon. Pernyataan yang menilai kedua ucapan serta kebutuhan kelas dengan tepat ialah ...
+Tiga pilihan penyimpanan pada skema kertas memiliki kapasitas kartu/biaya: A12/6, B8/3, C10/4. Rina menyebut A terbaik karena kapasitas; Oki menyebut B terbaik karena harga. Kelas memerlukan kapasitas minimal sepuluh dengan anggaran maksimal empat. Penilaian mana paling lengkap?
 
-A. A terbesar dan B termurah menurut ukuran masing-masing, tetapi C memenuhi batas kelas; kata terbaik memerlukan tujuan yang jelas
-B. karena dua orang berbeda pendapat, salah satu ukuran pasti tidak mempunyai data
-C. A harus dipilih untuk kelas karena kapasitas tertingginya menghapus batas 4 kupon
-D. B harus dipilih untuk kelas karena harga termurah otomatis menampung 10 buku
+- **A.** A paling besar dan B paling murah menurut ukuran masing-masing; C memenuhi kedua kebutuhan kelas.
+- **B.** A harus dipilih karena kapasitas terbesar menghapus batas biaya.
+- **C.** B harus dipilih karena harga paling murah otomatis memenuhi kapasitas.
+- **D.** Perbedaan pendapat berarti salah satu dari dua ukuran tidak mempunyai data.
 
-**Kunci: A.** A 12 terbesar, B 3 kupon termurah; keduanya benar pada ukuran yang mereka sebut. Namun A kurang dana 2 dan B kurang kapasitas 2 untuk tujuan kelas. C 10/4 memenuhi keduanya. Perbedaan arti terbaik tidak harus berarti angka salah, dan membatasi pilihan hanya A/B akan melewatkan cara C yang relevan.
+**Kunci: A.** A memang berkapasitas terbesar tetapi biaya enam melampaui empat. B berbiaya paling kecil tetapi kapasitas delapan tidak cukup. C memuat sepuluh dengan biaya empat. Kata terbaik perlu dikaitkan dengan tujuan dan semua batas.
 
-## 82. Sulit
+## 82. Sulit — ID 44004
 
 Ada enam benda bernomor 1 sampai 6, masing-masing diperiksa sekali. Ringkasan menyebut tiga benda merah, tiga berbentuk bulat, dan tidak ada benda yang sekaligus merah DAN bulat. Penulis lalu berkata, “Semua benda pasti merah ATAU bulat, boleh keduanya.” Mengapa simpulan itu pada kasus ini justru didukung?
 
-A. karena tidak ada irisan, tidak satu pun benda mempunyai dua sifat apa pun
-B. setiap kali dua sifat disebut, seluruh benda otomatis mempunyai salah satunya tanpa menghitung
-C. jumlah enam membuktikan semua benda merah sekaligus bulat
-D. dua kelompok tidak beririsan dan jumlahnya 3+3=6, sama dengan seluruh benda, sehingga tidak tersisa benda di luar keduanya
+- **A.** karena tidak ada irisan, tidak satu pun benda mempunyai dua sifat apa pun
+- **B.** setiap kali dua sifat disebut, seluruh benda otomatis mempunyai salah satunya tanpa menghitung
+- **C.** jumlah enam membuktikan semua benda merah sekaligus bulat
+- **D.** dua kelompok tidak beririsan dan jumlahnya 3+3=6, sama dengan seluruh benda, sehingga tidak tersisa benda di luar keduanya
 
 **Kunci: D.** Tiga merah dan tiga bulat merupakan enam benda berbeda karena tidak ada irisan. Seluruh cakupan juga enam, sehingga gabungan itu lengkap. Kesimpulan bukan sekadar menganggap dua pilihan lengkap; kelengkapannya didukung hitungan serta ketiadaan irisan yang diberikan. Bila irisan atau total berbeda, penilaian perlu diperiksa lagi.
 
-## 83. Sulit
+## 83. Sulit — ID 44006
 
-Instruksi rekaan menerima cara A ATAU B, dan memakai keduanya juga diperbolehkan. Delapan peserta telah diperiksa lengkap. Lima memakai A, empat memakai B, dan satu tidak memakai A maupun B sama sekali. Tidak ada peserta lain; tiap orang dapat tercatat pada dua cara. Pelapor menolak semua pemakai dua cara karena mengira atau berarti tepat satu. Koreksi jumlah yang sesuai ialah ....
+Aturan permainan menerima cara A atau B, termasuk memakai keduanya. Delapan peserta telah diperiksa lengkap: lima memakai A, empat B, satu tidak memakai A maupun B. Pelapor menolak semua peserta yang menggunakan dua cara karena mengira atau berarti tepat satu. Bagaimana hasil koreksi?
 
-A. lima peserta memenuhi, karena dua pemakai keduanya harus dicoret dari tujuh yang memakai setidaknya satu
-B. sembilan peserta memenuhi, karena lima ditambah empat selalu sembilan orang berbeda
-C. delapan peserta memenuhi, karena peserta yang tidak memakai satu pun otomatis termasuk pilihan A atau B
-D. tujuh peserta memenuhi instruksi, termasuk dua pemakai A dan B yang tidak boleh dicoret hanya karena memakai keduanya
+- **A.** Lima peserta memenuhi karena dua pemakai kedua cara harus dikeluarkan.
+- **B.** Sembilan peserta memenuhi karena 5+4 selalu menunjukkan orang berbeda.
+- **C.** Delapan peserta memenuhi karena yang tidak memakai cara pun termasuk aturan.
+- **D.** Tujuh peserta memenuhi, termasuk dua yang memakai kedua cara.
 
-**Kunci: D.** Dari delapan, satu tidak memakai satu pun cara, sehingga tujuh memakai setidaknya satu dan memenuhi instruksi. Jumlah catatan A+B ialah 9; kelebihan 9−7=2 berasal dari dua orang yang masuk kedua daftar. Aturan mengizinkan dua cara bersama, sehingga kedua orang itu tetap sah, dihitung satu orang masing-masing. Kata atau tidak boleh diubah menjadi tepat satu, dan catatan dua cara bukan dua individu.
+**Kunci: D.** Dari delapan, satu tidak memakai A maupun B, sehingga tujuh memakai minimal satu. Jumlah entri A+B sembilan, dua lebih besar daripada tujuh individu, berarti dua memakai keduanya. Mereka tetap sah menurut aturan atau yang mengizinkan kedua cara.
 
-## 84. Sulit
+## 84. Sulit — ID 44008
 
-Mula-mula tiga kotak P/Q/R seluruhnya berisi 14 buku. Catatan pertama menyebut P+Q=10 buku. Sesudah itu tepat 2 buku dipindahkan dari P ke Q, tanpa perpindahan lain. Catatan kedua, dibuat SESUDAH pemindahan, menyebut Q+R=10 buku. Pelapor berkata, “Kedua total sama-sama 10 dan berbagi Q, jadi isi P dan R mula-mula pasti sama.” Rincian yang cocok dengan kedua waktu itu ialah ...
+Mula-mula kotak P/Q/R berisi total 14 buku, dengan P+Q=10. Kemudian dua buku dipindahkan dari P ke Q, tanpa perubahan lain. Sesudah perpindahan, Q+R=10. 
 
-A. mula-mula P 6, Q 4, R 4; sesudahnya P 4, Q 6, R 4, sehingga alasan tentang isi mula-mula keliru
-B. mula-mula P 5, Q 5, R 4; kedua total sama berarti setiap kotak mula-mula 5
-C. mula-mula P 6, Q 4, R 4; sesudah pemindahan Q tetap 4 karena nama kotaknya sama
-D. mula-mula P 4, Q 6, R 4; sesudahnya P 2, Q 8, R 4, jadi kedua catatan tetap cocok
+![Ilustrasi soal](gambar/revisi-logika3-nalar-084-v1.png)
 
-**Kunci: A.** Total awal 14 dikurangi P+Q awal 10 memberi R awal 4. R tidak berubah. Catatan kedua Q sesudah+R=10 memberi Q sesudah 6. Karena Q menerima 2, Q awal 4. P awal 10−4=6, lalu menjadi 4. Dua catatan memakai isi Q pada waktu berbeda, sehingga nama Q yang sama belum berarti bilangan yang sama. Rincian awal 6/4/4 dan akhir 4/6/4 memenuhi seluruh data; P awal tidak sama dengan R awal.
+ Seorang murid berkata isi awal P dan R pasti sama karena kedua jumlah sama-sama melibatkan Q. Rincian mana sesuai kedua waktu?
 
-## 85. Sulit
+- **A.** Awal P6/Q4/R4; sesudah P4/Q6/R4. Isi awal P dan R berbeda.
+- **B.** Awal P5/Q5/R4; lalu kedua total tetap10.
+- **C.** Awal P6/Q4/R4; sesudah Q tetap4 karena nama kotak sama.
+- **D.** Awal P4/Q6/R4; sesudah P2/Q8/R4, kedua catatan tetap benar.
 
-Perpustakaan model mempunyai 6 buku. Aturannya bekerja tepat: setiap saat paling banyak 2 buku berada di luar lemari; setiap peminjaman baru hanya dapat dilakukan jika batas itu tetap dipenuhi. Batas tidak berubah saat buku dikembalikan. Orang memprediksi, “Setelah satu anak boleh meminjam, lama-lama keenamnya pasti berada di luar lemari pada saat yang sama.” Apa penilaian yang sesuai?
+**Kunci: A.** R awal=14−10=4 dan tidak berubah. Q akhir=10−4=6, maka Q awal=6−2=4. P awal=10−4=6 dan akhir empat. Nilai Q berbeda pada dua waktu, sehingga tidak bisa dicoret sebagai besaran sama ketika membandingkan jumlah awal dan akhir.
 
-A. maksimum 2 di luar berarti hanya 2 buku berbeda boleh pernah dipinjam sepanjang tahun
-B. prediksi melampaui aturan; setiap saat sedikitnya 4 buku tetap di lemari, walau keenamnya mungkin pernah dipinjam pada waktu berbeda
-C. prediksi pasti benar karena peristiwa yang terjadi sekali selalu bertambah tanpa batas
-D. pengembalian otomatis menghapus batas sehingga 6 di luar menjadi wajib
+## 85. Sulit — ID 44010
 
-**Kunci: B.** Enam total dikurangi paling banyak dua di luar menyisakan sedikitnya empat di lemari pada setiap saat. Aturan tidak melarang pergantian buku yang dipinjam dari waktu ke waktu, jadi pernah dipinjam berbeda dari keluar bersamaan. Prediksi rangkaian buruk tidak mengikuti hanya dari izin satu peminjaman ketika batas setiap tahap masih berlaku.
+Dalam perpustakaan model terdapat enam buku. Aturan memastikan setiap saat maksimal dua buku boleh berada di luar lemari, termasuk sesudah setiap peminjaman. Seorang murid menduga setelah satu peminjaman diizinkan, akhirnya semua enam buku pasti di luar pada waktu yang sama. Apa penilaian yang tepat?
 
-## 86. Sulit
+- **A.** Maksimal dua di luar berarti hanya dua buku berbeda boleh dipinjam sepanjang tahun.
+- **B.** Tidak mengikuti aturan; setiap saat minimal empat buku di lemari, meskipun keenamnya mungkin pernah dipinjam pada waktu berbeda.
+- **C.** Satu peminjaman pasti menyebabkan jumlah di luar terus naik tanpa batas.
+- **D.** Buku dikembalikan membuat batas dua otomatis hilang.
+
+**Kunci: B.** Total enam dan batas di luar dua menghasilkan minimal empat di dalam setiap saat. Pergantian buku yang dipinjam tidak menghapus batas serentak. Pernah dipinjam dan berada di luar bersamaan berbeda.
+
+## 86. Sulit — ID 44012
 
 Catatan kelas memastikan buku K dipindahkan pada Selasa dengan izin I 1 dan dikembalikan pada Rabu. Izin I 1 tidak berubah. Tidak ada informasi bahwa perpindahan serupa pernah terjadi sebelumnya atau bahwa anak berniat menyembunyikan buku. Panitia ingin menanyakan urutan kejadian sambil mempertahankan dua hari dan izin yang sudah diketahui, tanpa menambahkan kejadian atau niat. Pertanyaan mana memenuhi semuanya?
 
-A. ‘Bisa kamu jelaskan mengapa kamu kembali memindahkan K pada Selasa dengan izin I 1 lalu mengembalikannya Rabu?’
-B. ‘Mengapa kamu membatalkan niat menyembunyikan K pada Selasa dan mengembalikannya Rabu dengan izin I 1?’
-C. ‘Bagaimana izin I 1 berubah ketika K dipindahkan Selasa lalu dikembalikan Rabu?’
-D. ‘Bisa kamu jelaskan pemindahan K pada Selasa dengan izin I 1 dan pengembaliannya pada Rabu?’
+- **A.** ‘Bisa kamu jelaskan mengapa kamu kembali memindahkan K pada Selasa dengan izin I 1 lalu mengembalikannya Rabu?’
+- **B.** ‘Mengapa kamu membatalkan niat menyembunyikan K pada Selasa dan mengembalikannya Rabu dengan izin I 1?’
+- **C.** ‘Bagaimana izin I 1 berubah ketika K dipindahkan Selasa lalu dikembalikan Rabu?’
+- **D.** ‘Bisa kamu jelaskan pemindahan K pada Selasa dengan izin I 1 dan pengembaliannya pada Rabu?’
 
 **Kunci: D.** Pertanyaan yang sesuai menyebut perpindahan Selasa, izin I 1, serta pengembalian Rabu, tanpa mengarang kejadian lain. Kata kembali pada pertanyaan pemindahan menambahkan pengulangan yang belum diketahui. Pertanyaan tentang izin berubah bertentangan dengan catatan izin tetap. Pertanyaan niat menyembunyikan menambahkan niat yang belum ditetapkan. Bentuk kalimat yang sopan tetap perlu diperiksa anggapan isinya.
 
-## 87. Sulit
+## 87. Sulit — ID 44014
 
 Kertas A dipotong tanpa kehilangan bagian menjadi tiga potong berurutan. Dua potong yang diukur panjangnya 4 dan 5 cm. Potong ketiga belum diukur, tetapi sudah dipastikan panjangnya bilangan bulat 1 sampai 5 cm. Kertas B utuh panjang 12 cm. Semua potong A lebih pendek daripada B. Tentang TOTAL panjang A dibanding B, daftar kemungkinan yang lengkap ialah ....
 
-A. A pasti lebih panjang karena mempunyai tiga potong sedangkan B satu lembar
-B. A pasti lebih pendek karena setiap potongnya lebih pendek daripada B
-C. A pasti sama dengan B karena potong ketiga harus bernilai rata-rata dari batas 1 sampai 5
-D. A dapat lebih pendek, sama, atau lebih panjang; ketiga keadaan masih cocok dengan batas potong ketiga
+- **A.** A pasti lebih panjang karena mempunyai tiga potong sedangkan B satu lembar
+- **B.** A pasti lebih pendek karena setiap potongnya lebih pendek daripada B
+- **C.** A pasti sama dengan B karena potong ketiga harus bernilai rata-rata dari batas 1 sampai 5
+- **D.** A dapat lebih pendek, sama, atau lebih panjang; ketiga keadaan masih cocok dengan batas potong ketiga
 
 **Kunci: D.** Dua potong diketahui berjumlah 9. Jika potong ketiga 1, total A 10 lebih pendek daripada B 12; jika 3, A 12 sama; jika 5, A 14 lebih panjang. Seluruh contoh memenuhi batas 1–5 dan setiap potong tetap di bawah 12. Jadi sifat tiap bagian tidak menentukan satu arah perbandingan keseluruhan; titik tengah batas juga bukan hasil pengukuran yang sudah diketahui.
 
-## 88. Sulit
+## 88. Sulit — ID 44016
 
-Empat klaim diberi tingkat keyakinan SUARA pembicara: K diucapkan keras dan terbukti salah; L pelan dan terbukti benar; M keras dan terbukti benar; N pelan dan belum diperiksa. Semua pemeriksaan yang disebut sudah tepat. Seseorang berkata, “Yang keras pasti benar; yang pelan pasti salah.” Penilaian yang ditopang data ialah ...
+Empat klaim tercatat: K diucapkan keras dan terbukti salah; L diucapkan pelan dan terbukti benar; M diucapkan keras dan terbukti benar; N pelan dan belum diperiksa. Ada yang mengatakan semua ucapan keras benar dan semua ucapan pelan salah. Mana penilaian sesuai data?
 
-A. M sendiri membuktikan semua suara keras benar meskipun K salah
-B. N belum diperiksa cukup membuktikan semua suara pelan salah
-C. K/L boleh dikeluarkan agar pernyataan tentang suara menjadi pasti benar
-D. K membantah bagian pertama, L membantah bagian kedua; N belum diperiksa tidak boleh otomatis dimasukkan benar atau salah
+- **A.** M membuktikan semua ucapan keras benar walaupun K salah.
+- **B.** N yang belum diperiksa membuktikan semua ucapan pelan salah.
+- **C.** K dan L boleh dihapus agar kedua klaim tetap benar.
+- **D.** K menyangkal bagian pertama, L bagian kedua; status N belum diketahui.
 
-**Kunci: D.** K keras tetapi salah adalah contoh berlawanan untuk setiap keras benar. L pelan tetapi benar menentang setiap pelan salah. M contoh yang cocok tidak menghapus K; status N masih belum diketahui. Dua klaim universal perlu diuji pada contoh yang relevan, bukan dipertahankan dengan membuang hasil yang berlawanan.
+**Kunci: D.** K keras tetapi salah; L pelan tetapi benar. Keduanya menjadi contoh penyangkal bagi masing-masing klaim universal. M tidak menghapus contoh K, dan N tidak boleh dinilai tanpa pemeriksaan.
 
-## 89. Sulit
+## 89. Sulit — ID 44018
 
-Nia mempunyai buku K, Oki buku L, Rafi buku M. Nia menyerahkan K kepada Oki, Oki menyerahkan L kepada Rafi, Rafi menyerahkan M kepada Nia. Tidak ada penyerahan lain. Orang berkata, “Karena Nia memberi ke Oki lalu Oki ke Rafi, Rafi sekarang memegang buku K.” Apa koreksi serta satu kejadian tambahan yang dapat membuat keadaan Rafi memegang K benar, menurut model semua penyerahan telah diizinkan?
+Tiga anak pada model bertukar kartu buku. Nia memberi K kepada Oki, Oki memberi L kepada Rafi, Rafi memberi M kepada Nia. Awal K pada Nia, L pada Oki, M pada Rafi; tidak ada pertukaran lain. Seorang murid menyimpulkan K sudah sampai ke Rafi karena hubungan Nia–Oki–Rafi. Apa koreksinya?
 
-A. sekarang K masih pada Oki; Oki perlu menyerahkan K kepada Rafi, bukan menganggap dua buku berbeda satu rantai
-B. sekarang K sudah pada Rafi karena semua penyerahan antarorang selalu meneruskan benda yang sama
-C. K berada pada Nia karena buku tidak bisa berpindah pemegang
-D. cukup Rafi menyerahkan M kepada Oki agar Rafi otomatis memperoleh K
+- **A.** K kini di Oki; agar K sampai Rafi perlu pertukaran K dari Oki ke Rafi sesuai aturan model.
+- **B.** K sudah di Rafi karena dua anak yang menerima buku selalu meneruskan buku yang sama.
+- **C.** K tetap di Nia karena pertukaran nama tidak mengubah pemegang.
+- **D.** Rafi memiliki K jika ia memberi M kepada Oki saja.
 
-**Kunci: A.** Alur K baru Nia→Oki, alur L Oki→Rafi, alur M Rafi→Nia. Hubungan orang yang bersambung tidak berarti token buku sama telah melewati semua orang itu. Satu penyerahan K oleh Oki ke Rafi akan mencapai keadaan yang disebut, tetapi belum terjadi pada data. Ini pelacakan benda pada model, bukan penambahan kejadian diam-diam ke laporan awal.
+**Kunci: A.** Alur benda K hanya dari Nia ke Oki. Alur Oki ke Rafi adalah benda L, bukan K. Hubungan orang tersambung belum berarti benda yang sama berpindah sepanjang rantai. Perpindahan K tambahan belum terjadi.
 
-## 90. Sulit
+## 90. Sulit — ID 44020
 
-Tiga tulisan saling memberi alasan: A “kotak P berisi 4 buku, karena B benar”; B “kotak Q berisi 5 buku, karena C benar”; C “jendela R terbuka, karena A benar”. Tidak ada aturan yang menghubungkan isi kotak dengan jendela; hanya rujukan itu. Kemudian petugas menghitung seluruh isi P dan memastikan 4. Simpulan yang aman ialah ...
+A menulis “Kotak P berisi empat buku” dengan alasan tulisan B benar. B menyatakan Q berisi lima buku karena C benar. C menyatakan kartu R berwarna merah karena A benar. Tidak ada aturan yang menghubungkan tiga klaim itu. Guru kemudian menghitung P dan memastikan empat. Apa yang sekarang didukung?
 
-A. A tetap tidak dapat diketahui meskipun seluruh isi P baru dihitung dengan benar
-B. ketiganya langsung terbukti sebab lingkaran rujukan menjadi benar setelah satu bagian dicek
-C. A mendapat bukti langsung tentang 4 buku P; B/C belum otomatis terbukti hanya karena kini A benar
-D. B/C pasti salah karena A telah benar
+- **A.** Ketiga klaim langsung terbukti karena lingkaran kutipan memiliki satu klaim benar.
+- **B.** A tetap tidak diketahui meskipun seluruh isi P sudah dihitung tepat.
+- **C.** Klaim A mendapat bukti langsung; klaim B dan C belum terbukti hanya dari hitungan P.
+- **D.** B dan C pasti salah karena klaim A terbukti.
 
-**Kunci: C.** Bukti baru memeriksa isi P, tepat klaim A. Ia tidak menghitung Q atau mengamati R, dan tidak ada hubungan tambahan yang menjadikan A→B atau A→C benar. Lingkaran kutipan bukan hubungan sebab atau implikasi yang sudah dibuktikan. Menguatkan satu klaim tidak otomatis menguatkan semua klaim berbeda yang saling menyebut.
+**Kunci: C.** Hitungan P memeriksa A secara langsung. Ia tidak mengukur isi Q atau warna R. Kutipan berputar bukan hubungan logis yang memastikan kebenaran klaim lain.
 
-## 91. Sulit
+## 91. Sulit — ID 44022
 
 Empat benda A/B/C/D mempunyai nomor berbeda. Empat laporan menyebut A lebih besar B, B lebih besar C, C lebih besar D, D lebih besar A. Pelapor menganggap keempatnya benar karena masing-masing mengutip laporan berikut. Berapa banyak laporan benar yang masih mungkin jika nomor benar-benar dapat diurutkan?
 
-A. tepat 2 saja karena empat laporan harus dibagi rata benar/salah
-B. 1, 2, atau 3; tidak mungkin keempatnya benar atau keempatnya salah
-C. tepat 0 karena satu lingkaran membuat seluruh angka tidak mungkin ada
-D. tepat 4 karena saling mengutip cukup membuktikan semua
+- **A.** tepat 2 saja karena empat laporan harus dibagi rata benar/salah
+- **B.** 1, 2, atau 3; tidak mungkin keempatnya benar atau keempatnya salah
+- **C.** tepat 0 karena satu lingkaran membuat seluruh angka tidak mungkin ada
+- **D.** tepat 4 karena saling mengutip cukup membuktikan semua
 
 **Kunci: B.** Keempat benar membentuk A>B>C>D>A yang mustahil. Keempat salah akan memaksa A<B<C<D<A karena nomor berbeda, juga mustahil. Satu benar dapat terjadi pada nomor A 1/B 2/C 3/D 4: hanya D>A benar. Tiga benar pada A 4/B 3/C 2/D 1: hanya D>A salah. Dua benar pada A 1/B 3/C 2/D 4. Jadi 1/2/3 mungkin, dan lingkaran kutipan tidak menentukan mana yang benar.
 
-## 92. Sulit
+## 92. Sulit — ID 44024
 
-Aturan arsip rekaan: setiap buku yang DIPINJAM DAN DIBAWA PULANG harus dicatat. Empat kartu data: A dipinjam/ke rumah/status catat belum diketahui; B dipinjam/tetap di kelas/status belum diketahui; C status pinjam belum diketahui/ke rumah/tidak dicatat; D tidak dipinjam/ke rumah/status belum diketahui. Satu pemeriksaan membuka satu bidang yang belum diketahui. Rancangan pemeriksaan paling sedikit yang menjamin jawaban tentang ada atau tidaknya pelanggaran pada SEMUA kemungkinan isi bidang tersembunyi ialah ...
+Aturan permainan arsip menyatakan setiap kartu yang bertanda pinjam dan bawa pulang wajib mendapat catatan. Data: A pinjam/bawa pulang/status catat belum diketahui; B pinjam/tidak bawa pulang/status belum diketahui; C status pinjam belum diketahui/bawa pulang/tidak dicatat; D tidak pinjam/bawa pulang/status catat belum diketahui. Satu pemeriksaan membuka satu bidang tersembunyi. Pemeriksaan minimum mana menjamin ada atau tidaknya pelanggaran pada semua kemungkinan?
 
-A. satu: status catat A saja
-B. empat: semua bidang yang belum diketahui selalu wajib diperiksa untuk aturan itu
-C. dua: status catat A dan status pinjam C
-D. dua: status catat B dan D
+- **A.** Satu: hanya status catat A.
+- **B.** Empat: semua bidang tersembunyi selalu wajib dilihat.
+- **C.** Dua: status catat A dan status pinjam C.
+- **D.** Dua: status catat B dan D.
 
-**Kunci: C.** A memenuhi dua syarat sehingga wajib dicatat; bidang catatnya menentukan pelanggaran. C sudah tidak dicatat dan dibawa pulang, sehingga perlu tahu dipinjam atau tidak. B tidak dibawa pulang, D tidak dipinjam, keduanya di luar gabungan syarat aturan ini. Membaca semua bidang mungkin menambah informasi, tetapi hanya dua sasaran itu perlu dan cukup untuk klaim khusus yang diuji.
+**Kunci: C.** A memenuhi kedua syarat wajib catat sehingga statusnya perlu diketahui. C tidak tercatat dan dibawa pulang; jika juga pinjam, melanggar aturan. B tidak dibawa pulang dan D tidak pinjam, sehingga keduanya tidak terkena syarat gabungan. Dua pemeriksaan A/C perlu dan cukup.
 
-## 93. Sulit
+## 93. Sulit — ID 44026
 
 Tiga regu masing-masing berisi tepat DUA anak berbeda. Setiap pasangan regu mempunyai setidaknya satu anggota yang sama. Ketua menyimpulkan pasti ada satu anak yang menjadi anggota KETIGA regu. Untuk memperlihatkan bahwa simpulan itu belum selalu benar, berapa anak berbeda paling sedikit dapat dipakai dalam contoh tandingan?
 
-A. 2 anak: dengan ketiga regu seluruhnya A/B
-B. 4 anak selalu wajib karena ada tiga regu
-C. 6 anak terpisah tanpa anggota sama
-D. 3 anak: dengan regu A/B, B/C, A/C
+- **A.** 2 anak: dengan ketiga regu seluruhnya A/B
+- **B.** 4 anak selalu wajib karena ada tiga regu
+- **C.** 6 anak terpisah tanpa anggota sama
+- **D.** 3 anak: dengan regu A/B, B/C, A/C
 
 **Kunci: D.** Regu A/B dan B/C bertemu di B; A/B dan A/C di A; B/C dan A/C di C. Tidak ada satu anak dalam seluruh tiga regu. Dengan hanya dua anak, tiap regu yang berisi dua anak berbeda harus A/B, sehingga justru keduanya masuk semua regu. Jadi 3 minimal. Kesamaan pada setiap pasangan belum sama dengan satu anggota bersama untuk seluruh regu.
 
-## 94. Sulit
+## 94. Sulit — ID 44028
 
-Sebuah potongan kertas panjang 12 cm dibagi tanpa kehilangan bagian menjadi dua potong. Setiap potong harus paling sedikit 4 cm dan panjangnya bilangan bulat. Pengamat hanya diberi tahu “salah satu potong tidak mencapai 6 cm”, lalu menyimpulkan “keduanya di bawah 6 cm”. Pernyataan yang cocok dengan semua batas ialah ...
+Kertas sepanjang 12 cm dibagi menjadi dua potong tanpa bagian hilang. Tiap potong panjang bilangan bulat minimal 4 cm. Diketahui salah satu potong kurang dari 6 cm. Seorang murid mengira keduanya di bawah 6 cm. Apa yang pasti sesuai batas?
 
-A. kedua potong pasti 4 cm karena batas paling sedikit selalu menjadi nilai tepat
-B. potong pendek 4 atau 5 cm, dan pasangan 8 atau 7 cm; jadi justru pasangan lainnya di atas 6
-C. kedua potong pasti 5 cm sehingga jumlahnya tetap 12
-D. potong yang tidak mencapai 6 mungkin 7 cm karena panjangnya belum terlihat
+- **A.** Keduanya tepat 4 cm karena itu batas paling kecil.
+- **B.** Potong pendek 4 atau 5 cm, dengan pasangan 8 atau 7 cm; pasangan lain justru di atas 6.
+- **C.** Keduanya tepat 5 cm sehingga totalnya 12.
+- **D.** Potong di bawah 6 mungkin panjangnya 7 cm.
 
-**Kunci: B.** Potong yang di bawah 6 namun sedikitnya 4 hanya 4 atau 5. Karena total 12, pasangannya 8 atau 7. Dua potong sama-sama di bawah 6 tidak mungkin berjumlah 12; masing-masing paling banyak 5 akan total paling banyak 10. Kata salah satu tidak boleh diganti keduanya, dan syarat total memberi bukti langsung tentang potong lain.
+**Kunci: B.** Potong pendek hanya bisa 4 atau 5. Mengurangi dari total12 memberi 8 atau7 untuk pasangannya. Dua potong di bawah6 hanya bisa berjumlah maksimal10, sehingga tidak cocok total12.
 
-## 95. Sulit
+## 95. Sulit — ID 44030
 
 Petugas telah memeriksa jumlah buku pada kotak P/Q/R/S, berturut-turut 4/5/6/7. Empat orang mengajukan ALASAN berikut untuk jumlah yang memang benar itu. I P berisi 4 karena label harganya 4 kupon; II Q berisi 5 karena seluruh isinya dihitung satu per satu dan hasilnya 5; III R berisi 6 karena catatan J menyebut 6, sedangkan J hanya mengutip K dan K hanya mengutip J; IV S berisi 7 karena nama raknya “Tujuh”. Alasan mana sendiri memberi dukungan hitungan yang sesuai, bukan hanya kesimpulan yang kebetulan benar?
 
-A. II
-B. III dan IV
-C. semuanya sama kuat karena seluruh jumlah akhirnya benar
-D. I dan II
+- **A.** II
+- **B.** III dan IV
+- **C.** semuanya sama kuat karena seluruh jumlah akhirnya benar
+- **D.** I dan II
 
 **Kunci: A.** II menyebut pemeriksaan langsung seluruh isi yang relevan dengan jumlah. Harga, nama, serta kutipan berputar belum mengukur jumlah buku. Fakta bahwa hasil akhir empat klaim cocok dengan pemeriksaan petugas tidak mengubah mutu tiap alasan yang diajukan. Kesimpulan benar dapat disertai alasan yang belum memadai; yang dinilai di sini dukungannya sendiri.
 
-## 96. Sulit
+## 96. Sulit — ID 44032
 
 Dua rangkaian dibandingkan. Pertama: panjang A dua kali B, panjang B dua kali C; semua memakai satuan sama. Kedua: Nia mengenal Oki, Oki mengenal Rafi; tidak ada keterangan hubungan lain. Simpulan mana membedakan hubungan yang boleh dan belum boleh diteruskan?
 
-A. panjang A empat kali C mengikuti dua perbandingan; Nia mengenal Rafi belum mengikuti hanya dari dua hubungan kenal
-B. tidak ada simpulan tentang panjang A yang mungkin meskipun perbandingannya tepat
-C. hanya hubungan kenal pasti berlanjut, sedangkan dua kali dua tidak dapat dihitung
-D. kedua rangkaian pasti berlanjut karena semua hubungan selalu dapat diteruskan
+- **A.** panjang A empat kali C mengikuti dua perbandingan; Nia mengenal Rafi belum mengikuti hanya dari dua hubungan kenal
+- **B.** tidak ada simpulan tentang panjang A yang mungkin meskipun perbandingannya tepat
+- **C.** hanya hubungan kenal pasti berlanjut, sedangkan dua kali dua tidak dapat dihitung
+- **D.** kedua rangkaian pasti berlanjut karena semua hubungan selalu dapat diteruskan
 
 **Kunci: A.** Jika C 1 bagian, B 2 bagian, A 4 bagian, sehingga A empat kali C menurut perbandingan yang diberikan. Seseorang dapat mengenal dua orang yang belum saling kenal; jadi Nia–Oki–Rafi tidak memastikan Nia–Rafi. Bentuk rangkaian serupa tidak membuat semua jenis hubungan mempunyai aturan yang sama.
 
-## 97. Sulit
+## 97. Sulit — ID 44034
 
 Hadiah pasti tepat di salah satu empat kotak P/Q/R/S. Empat catatan menyebut: I hadiah di P atau Q; II di Q atau R; III di R atau S; IV di S atau P. Kata atau boleh mencakup salah satu, dan hadiah hanya satu. Pelapor menambah bahwa tepat TIGA catatan benar. Penilaian pemeriksaan yang tepat ialah ...
 
-A. hadiah pasti Q karena Q muncul pada dua catatan pertama
-B. tambahan tiga benar tidak cocok dengan pilihan mana pun; setiap kotak membuat tepat dua catatan benar
-C. hadiah pasti P karena huruf P diulang pada awal dan akhir
-D. semua empat kotak berisi hadiah agar tiga catatan dapat dipilih benar
+- **A.** hadiah pasti Q karena Q muncul pada dua catatan pertama
+- **B.** tambahan tiga benar tidak cocok dengan pilihan mana pun; setiap kotak membuat tepat dua catatan benar
+- **C.** hadiah pasti P karena huruf P diulang pada awal dan akhir
+- **D.** semua empat kotak berisi hadiah agar tiga catatan dapat dipilih benar
 
 **Kunci: B.** Jika P, catatan I/IV benar; Q membuat I/II benar; R membuat II/III benar; S membuat III/IV benar. Semuanya tepat dua, bukan tiga. Maka data tambahan perlu diperiksa, bukan memaksa memilih satu kotak. Soal meminta audit kesesuaian laporan, dan pilihan penilaian ini tetap tunggal meskipun tidak ada lokasi yang memenuhi catatan tambahan.
 
-## 98. Sulit
+## 98. Sulit — ID 44036
 
 Empat kegiatan A/B/C/D masing-masing terjadi sekali. Diketahui A sebelum B, B sebelum D, C sebelum D; tidak ada hubungan waktu lain. Penulis menambahkan, “Karena A sebelum B, maka A pasti kegiatan pertama.” Daftar SEMUA urutan yang masih cocok dengan informasi awal ialah ...
 
-A. A–B–D–C dan C–A–D–B
-B. A–B–C–D saja
-C. C–A–B–D saja, karena C wajib selalu pertama
-D. A–B–C–D, A–C–B–D, C–A–B–D; urutan terakhir menentang kepastian A pertama
+- **A.** A–B–D–C dan C–A–D–B
+- **B.** A–B–C–D saja
+- **C.** C–A–B–D saja, karena C wajib selalu pertama
+- **D.** A–B–C–D, A–C–B–D, C–A–B–D; urutan terakhir menentang kepastian A pertama
 
 **Kunci: D.** D harus sesudah A/B/C sehingga terakhir. Pada tiga tempat awal, A harus sebelum B, sementara C bisa sebelum A, di antara A/B, atau sesudah B. Tiga urutan pada kunci mencakup seluruhnya. C–A–B–D menunjukkan A dapat kedua; jadi benar A sebelum B belum menetapkan A sebelum setiap kegiatan lain.
 
-## 99. Sulit
+## 99. Sulit — ID 44038
 
 Dua alat memberi batas panjang, bukan angka tepat. Untuk benda P, panjang sebenarnya salah satu 9/10/11 cm. Untuk Q, salah satu 11/12/13 cm. Semua pilihan dalam rentang mungkin, tidak ada hubungan tambahan. Pengamat menyimpulkan “Q PASTI lebih panjang daripada P karena angka tengah 12 lebih besar 10”. Pernyataan terkuat yang selalu benar ialah ...
 
-A. Q tidak lebih pendek daripada P, tetapi mungkin sama 11 cm; selisih Q atas P berkisar 0 sampai 4 cm
-B. kedua panjang pasti sama karena rentangnya bertemu pada 11
-C. P masih mungkin lebih panjang daripada Q
-D. Q pasti lebih panjang tepat 2 cm
+- **A.** Q tidak lebih pendek daripada P, tetapi mungkin sama 11 cm; selisih Q atas P berkisar 0 sampai 4 cm
+- **B.** kedua panjang pasti sama karena rentangnya bertemu pada 11
+- **C.** P masih mungkin lebih panjang daripada Q
+- **D.** Q pasti lebih panjang tepat 2 cm
 
 **Kunci: A.** Q paling kecil 11, P paling besar 11, sehingga Q tidak dapat lebih pendek. Kasus 11/11 memberi sama, menentang kepastian lebih panjang secara ketat. Selisih terkecil 0 dan terbesar 13−9=4, keduanya mungkin. Membandingkan angka tengah saja memberi contoh perbedaan, bukan seluruh kepastian yang tersedia dari batas alat.
 
-## 100. Sulit
+## 100. Sulit — ID 44040
 
-Tiga pemeriksaan terpisah dilakukan. Seluruh 6 buku dalam kotak L bersampul biru; satu buku merah terlihat di kotak M; survei 12 peserta memberi pilihan poster X 7 suara dan Y 5. Ketahanan bahan poster belum diuji. Empat laporan: I semua buku L biru; II semua buku L dan M biru; III X paling banyak dipilih 12 peserta itu; IV X pasti lebih tahan air karena lebih populer. Penilaian lengkap yang tepat ialah ...
+Tiga pemeriksaan terpisah: seluruh enam buku di kotak L bersampul biru; satu buku merah terlihat di kotak M; survei 12 peserta memilih poster X tujuh suara dan Y lima suara. Keterbacaan poster belum diuji. Empat laporan: I semua buku L biru; II semua buku L dan M biru; III X paling banyak dipilih oleh kelompok itu; IV X pasti lebih mudah dibaca karena lebih populer. Penilaian lengkap apa yang tepat?
 
-A. hanya I benar; III pasti salah sebab angka suara tidak pernah boleh dipakai untuk pilihan terbanyak
-B. I/III/IV didukung, II belum diketahui meskipun buku merah M terlihat
-C. I/III didukung, II terbantah buku merah M, IV belum didukung maupun dipastikan salah hanya dari survei
-D. keempat laporan terbantah karena setiap simpulan dari pemeriksaan selalu tergesa-gesa
+- **A.** Hanya I benar; III salah karena suara tidak boleh dipakai untuk menilai pilihan terbanyak.
+- **B.** I, III, dan IV didukung; II belum diketahui meski buku merah M terlihat.
+- **C.** I dan III didukung; II disangkal buku merah M; IV belum didukung maupun terbantah hanya dari jumlah pilihan.
+- **D.** Keempatnya terbantah karena pemeriksaan tidak pernah cukup untuk menarik kesimpulan.
 
-**Kunci: C.** I mencakup seluruh enam buku yang memang diperiksa. Buku merah M menentang II. Survei 12 dengan 7 vs 5 mendukung III pada kelompok itu. Popularitas tidak menguji ketahanan bahan, sehingga IV belum didukung; tidak menguji bukan otomatis bukti kebalikannya. Empat laporan memerlukan tiga penilaian berbeda: didukung, terbantah, dan belum ditentukan oleh bukti yang ada.
+**Kunci: C.** I mencakup seluruh enam buku yang telah diperiksa. Buku merah M menjadi contoh penyangkal II. Survei 7 lawan 5 mendukung III pada 12 peserta itu. IV memerlukan pengukuran keterbacaan; belum diuji bukan berarti pasti salah. Ketiga status berbeda perlu dipertahankan.

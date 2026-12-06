@@ -1,0 +1,186 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "990b2e3e213b2a741cdd51654d14786d14a1d79a6a0292cc3cf5d74759fc95d7",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "Original questions and answers repeated generic response. Old #2/#5/#8 ask body part but key generic. Five image references show identical torso positions with varying arm directions wrongly labeled levels. Old #41 floor wet, #63/#65 low lamp require adult guidance. Old #68/#72/#79 conflate hand and body height; #73 compares different people without anchor; #76 conflates body size and level; #80 standing ambiguous; #82 no clear first mover; #88 automatic turn taking; #92 direction vs displacement. Rewritten with body height relative to floor and own starting pose, arm shapes, sequence, timing, spatial and creative interpretation, inclusion.",
+  "selected_post_reading_corrections_draft_numbers": {
+    "7": "Changed repeated sitting example to variation in arm reach.",
+    "23": "Changed repeated single pose identification to repeated mid-height pose.",
+    "29": "Removed unsupported viewing angle.",
+    "35": "Compare before and after, allowing any change.",
+    "39": "Stop and tell teacher; adult checks alternate location.",
+    "52": "Removed right direction clue from question.",
+    "54": "Same number of beats explicitly fixed.",
+    "63": "Stop, report low lamp; no physical work around obstruction.",
+    "64": "Unique multiple-condition image.",
+    "74": "Fixed option delimiter; body rather than arm height.",
+    "75": "Accessible motif, not forced standing.",
+    "84": "Three distinct choices and relative order, single solution.",
+    "95": "Replaced repeated H-M-L-H sequence with comparison of two patterns.",
+    "96": "Check exact cards AAB vs other options.",
+    "100": "Check all constraints together."
+  },
+  "images": {
+    "source_image_references": 5,
+    "kept_numbers": [],
+    "new_numbers": [
+      4,
+      8,
+      13,
+      16,
+      20,
+      23,
+      26,
+      29,
+      34,
+      41,
+      46,
+      52,
+      60,
+      64,
+      73,
+      82,
+      91,
+      96
+    ],
+    "new_source_count": 18,
+    "media_design_sha256": "4e912e748f2a5506b88f4e9a0c9da18147b444e4df157ef9664305852bdb8dde",
+    "media_source_sha256": "f742beea5c9e881e5920f7bc9cbbf36da0878dc782fd76a5dc9b7e7546194e02",
+    "media_native_sha256": "13cbca5c5259600ee008697e70cfea7147a039d14c59428f7c6dd37c67e488bd",
+    "visual_review": "Old single illustration reviewed: same bodies with different arm directions; all five references detached, old file retained. New 18 diagrams visually reviewed and rechecked after revising seated leg rendering. Actual pose, sequence and direction checked against the text, answer, and explanation. Native pixel equality and manifest hashes checked.",
+    "cards": {
+      "4": {
+        "file": "revisi-tari-level-004.png",
+        "description": "P tinggi, Q sedang, R rendah, garis lantai sama.",
+        "answer": "P",
+        "authored_number": 4
+      },
+      "8": {
+        "file": "revisi-tari-level-008.png",
+        "description": "Awal duduk, akhir tegak.",
+        "answer": "lebih tinggi",
+        "authored_number": 8
+      },
+      "13": {
+        "file": "revisi-tari-level-013.png",
+        "description": "P sedang, Q rendah, R tinggi.",
+        "answer": "Q",
+        "authored_number": 13
+      },
+      "16": {
+        "file": "revisi-tari-level-016.png",
+        "description": "Q panah turun; P atas, R kanan, S titik tetap.",
+        "answer": "Q",
+        "authored_number": 16
+      },
+      "20": {
+        "file": "revisi-tari-level-020.png",
+        "description": "P duduk tangan atas, Q tegak tangan dekat tubuh.",
+        "answer": "P",
+        "authored_number": 20
+      },
+      "23": {
+        "file": "revisi-tari-level-023.png",
+        "description": "1 dan 3 sedang, 2 tinggi, 4 rendah.",
+        "answer": "pose sedang",
+        "authored_number": 23
+      },
+      "26": {
+        "file": "revisi-tari-level-026.png",
+        "description": "A tetap, tinggi dan tangan berubah.",
+        "answer": "tanda tempat penari",
+        "authored_number": 26
+      },
+      "29": {
+        "file": "revisi-tari-level-029.png",
+        "description": "P posisi badan sama; Q badan merendah. Keduanya tangan berubah.",
+        "answer": "P",
+        "authored_number": 29
+      },
+      "34": {
+        "file": "revisi-tari-level-034.png",
+        "description": "1 tinggi, 2 rendah, 3 sedang.",
+        "answer": "tinggi, rendah, sedang",
+        "authored_number": 34
+      },
+      "41": {
+        "file": "revisi-tari-level-041.png",
+        "description": "Q kiri rendah; P kanan rendah; R kiri tinggi; S kanan sedang.",
+        "answer": "Q",
+        "authored_number": 41
+      },
+      "46": {
+        "file": "revisi-tari-level-046.png",
+        "description": "P tinggi rendah tinggi; Q tinggi rendah rendah.",
+        "answer": "P",
+        "authored_number": 46
+      },
+      "52": {
+        "file": "revisi-tari-level-052.png",
+        "description": "Kedua panah kanan; P tinggi, Q rendah.",
+        "answer": "Arah langkah sama; posisi badan pada akhir berbeda.",
+        "authored_number": 52
+      },
+      "60": {
+        "file": "revisi-tari-level-060.png",
+        "description": "Pertama kali rendah pada 3; tetap rendah pada 4.",
+        "answer": "3",
+        "authored_number": 60
+      },
+      "64": {
+        "file": "revisi-tari-level-064.png",
+        "description": "Hanya S badan tinggi rendah tinggi dan semua tangan terbuka.",
+        "answer": "S",
+        "authored_number": 64
+      },
+      "73": {
+        "file": "revisi-tari-level-073.png",
+        "description": "P tinggi terbuka, Q tinggi dekat, R rendah terbuka, S rendah dekat.",
+        "answer": "P dan R",
+        "authored_number": 73
+      },
+      "82": {
+        "file": "revisi-tari-level-082.png",
+        "description": "R H-M-L-M terbuka; P tidak turun dua kali; Q akhir sama rendah; S tangan berubah.",
+        "answer": "R",
+        "authored_number": 82
+      },
+      "91": {
+        "file": "revisi-tari-level-091.png",
+        "description": "1 A tinggi B rendah; 2 A rendah B tinggi; 3 keduanya sedang.",
+        "answer": "2",
+        "authored_number": 91
+      },
+      "96": {
+        "file": "revisi-tari-level-096.png",
+        "description": "Q H di A, L di A, L di B; P awal B, R pose kedua sedang, S akhir tinggi.",
+        "answer": "Q",
+        "authored_number": 96
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-tari.md",
+    "official_guide_2025": "https://repositori.kemendikdasmen.go.id/33632/1/21.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Tari_12_09_2025_Revisi%203.pdf",
+    "teacher_guide": "https://repositori.kemendikdasmen.go.id/35924/1/Seni_Tari_BG_KLS_I_Rev.pdf",
+    "guide_read": "Official guide actual text lines639–656,968–1006 Fase A movement and space. Formal terminology level gerak appears in Fase B lines670–694,1270–1299. Grade1 material is local introductory exploration of relative high and low space, not a mandatory Fase A national chapter.",
+    "limits": "Written questions cannot assess actual physical performance or guarantee room safety. Adult guidance, accessible alternatives. Hard tag editorial challenge for grade1, not national competition calibration."
+  },
+  "difficulty_alignment": {
+    "status": "verified",
+    "ordering_sha256": "5827f88bfcb802729f3982d3a7f9147d8ff1609f50151dae1f4d7756fa1d495c",
+    "draft_tiers": "30 recognition,30 intermediate,40 reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; remaining bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. 18 original diagrams added.",
+    "No previous original or unrelated image files removed."
+  ]
+}

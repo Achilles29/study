@@ -1,0 +1,220 @@
+{
+  "status": "passed",
+  "count": 53,
+  "plan_sha256": "36c267d2d435589c12c4ba7b2f4bd8c7c8579ae102c1fff0f3300a0d1c1be6f4",
+  "scope": "Selected fictional map symbols, orientation, relative direction, grid coordinates, lengths and network game rules.",
+  "checks": {
+    "2": {
+      "answer": "rak buku",
+      "proof": "right of chair"
+    },
+    "4": {
+      "answer": "bola hijau",
+      "proof": "inside box"
+    },
+    "6": {
+      "answer": "persegi panjang cokelat",
+      "proof": "legend bench"
+    },
+    "9": {
+      "answer": "B",
+      "proof": "west abbreviation"
+    },
+    "11": {
+      "answer": "pohon",
+      "proof": "higher on paper"
+    },
+    "13": {
+      "answer": "B2",
+      "proof": "column B row2"
+    },
+    "16": {
+      "answer": "S",
+      "proof": "all straight"
+    },
+    "19": {
+      "answer": "bangku",
+      "proof": "direct edge garden-bench"
+    },
+    "22": {
+      "answer": "C",
+      "proof": "end of arrow"
+    },
+    "25": {
+      "answer": "kotak biru",
+      "proof": "A2 left of B2"
+    },
+    "26": {
+      "answer": "timur",
+      "proof": "north right quarter"
+    },
+    "31": {
+      "answer": "kolam",
+      "proof": "right of B2"
+    },
+    "34": {
+      "answer": "barat",
+      "proof": "N page right implies west page up"
+    },
+    "38": {
+      "answer": "empat langkah",
+      "proof": "4"
+    },
+    "40": {
+      "answer": "bangku",
+      "proof": "A2"
+    },
+    "43": {
+      "answer": "selatan",
+      "proof": "E turn right S"
+    },
+    "46": {
+      "answer": "pohon",
+      "proof": "last before pool"
+    },
+    "48": {
+      "answer": "bangku",
+      "proof": "B2 east of A2"
+    },
+    "51": {
+      "answer": "tidak, A terhubung ke B dan C, tetapi tidak langsung ke D",
+      "proof": "no A-D edge"
+    },
+    "52": {
+      "answer": "selatan",
+      "proof": "north left opposite right"
+    },
+    "54": {
+      "answer": "A, B, C",
+      "proof": "solid both edges"
+    },
+    "57": {
+      "answer": "selatan",
+      "proof": "N right right"
+    },
+    "59": {
+      "answer": "pohon",
+      "proof": "1 vs3 steps"
+    },
+    "61": {
+      "answer": "A, B, C, D",
+      "proof": "ordered edges"
+    },
+    "62": {
+      "answer": "dua petak ke timur dan satu petak ke utara",
+      "proof": "(2, -1)"
+    },
+    "63": {
+      "answer": "barat dan selatan",
+      "proof": "N down W right S up"
+    },
+    "65": {
+      "answer": "kanan P dan kiri Q",
+      "proof": "east relative to opposite orientations"
+    },
+    "66": {
+      "answer": "satu petak ke barat",
+      "proof": "(1, 0)"
+    },
+    "67": {
+      "answer": "kolam",
+      "proof": "B2 aligns N of B3 and E of A2"
+    },
+    "68": {
+      "answer": "utara, timur, utara",
+      "proof": "vertical up, horizontal right, vertical up"
+    },
+    "70": {
+      "answer": "empat langkah",
+      "proof": "path length4, position2"
+    },
+    "72": {
+      "answer": "tetap B2 dan menghadap timur",
+      "proof": "W right=N right=E no displacement"
+    },
+    "73": {
+      "answer": "B3",
+      "proof": "south of B2 west of C3"
+    },
+    "74": {
+      "answer": "satu petak ke selatan menuju Q, lalu satu ke barat menuju P",
+      "proof": "reverse N then E"
+    },
+    "77": {
+      "answer": "selatan",
+      "proof": "N left E up S right"
+    },
+    "78": {
+      "answer": "ya, keduanya menempatkan bangku di timur taman",
+      "proof": "N up E right; N right E down"
+    },
+    "79": {
+      "answer": "Q",
+      "proof": "B2 west C2 north B3"
+    },
+    "81": {
+      "answer": "B2",
+      "proof": "(2, 2)"
+    },
+    "83": {
+      "answer": "pojok baca",
+      "proof": "(3, 1)"
+    },
+    "84": {
+      "answer": "enam langkah; posisi akhir satu petak barat dan tiga petak utara",
+      "proof": "(-1, -3)"
+    },
+    "85": {
+      "answer": "S",
+      "proof": "N W E"
+    },
+    "86": {
+      "answer": "satu petak ke barat",
+      "proof": "E half-turn W then one"
+    },
+    "89": {
+      "answer": "ya, keduanya di utara",
+      "proof": "tree aligned north on both"
+    },
+    "91": {
+      "answer": "B ke C",
+      "proof": "removed edge"
+    },
+    "93": {
+      "answer": "C3",
+      "proof": "(3, 3)"
+    },
+    "94": {
+      "answer": "A–C–D",
+      "proof": "counterexample route"
+    },
+    "95": {
+      "answer": "timur; taman berada di depan",
+      "proof": "A2→C2, B2 between"
+    },
+    "97": {
+      "answer": "barat, selatan, barat",
+      "proof": "reverse E N E"
+    },
+    "99": {
+      "answer": "keduanya mewakili empat langkah model",
+      "proof": "2*2=4*1"
+    },
+    "71": {
+      "answer": "P dan R",
+      "proof": "valid same endpoint unequal edge counts"
+    },
+    "75": {
+      "answer": "R",
+      "proof": "via B no X all edges"
+    },
+    "87": {
+      "answer": "Q",
+      "proof": "exact3 edges end F via C distinct"
+    },
+    "100": {
+      "answer": "S",
+      "proof": "3 moves via B2 not B1 ends C1"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "original_image_read_and_native_pixels_matched",
+  "count": 2,
+  "records": [
+    {
+      "number": 87,
+      "id": 34214,
+      "source": "87-sambungan.png",
+      "source_sha256": "be1455710a0dbdde89ca2a7c5081e2a4e03ba288465170c9ddef98c4ba407b4b",
+      "native_sha256": "95166d9d7f41afcbfa522311a3233d6a2d2fa53b016f2fef090706663a81ed11",
+      "pixels_match": true,
+      "disposition": "kept"
+    },
+    {
+      "number": 97,
+      "id": 34234,
+      "source": "97-dua-sumbu.png",
+      "source_sha256": "303915c14d63dd6d6133619e7e7221660c8cad187baaeea7d1e68faf70183e97",
+      "native_sha256": "138340c645bcea78a32c8e6a7db678db254f44b5dedaacb45badd7b12ebfa35c",
+      "pixels_match": true,
+      "disposition": "kept"
+    }
+  ],
+  "visual": "Two originals #87 line-pair mismatch and #97 missing corner axes inspected and retained; exact native pixels."
+}

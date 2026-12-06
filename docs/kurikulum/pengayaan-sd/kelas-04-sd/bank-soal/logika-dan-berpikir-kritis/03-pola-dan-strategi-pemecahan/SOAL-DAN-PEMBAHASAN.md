@@ -1,1111 +1,1124 @@
-# Pola dan strategi pemecahan — kelas 4 SD
+# Pola dan strategi pemecahan — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 70 ID telah diperiksa melalui paket sumber sebelumnya dan 30 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
+
+## 1. Mudah — ID 44642
 
 Kartu dimulai dari angka 4. Aturan tertulis menambah 3 untuk setiap kartu berikutnya. Angka pada kartu ketiga ialah ...
 
-A. 12
-B. 7
-C. 10
-D. 9
+- **A.** 12
+- **B.** 7
+- **C.** 10
+- **D.** 9
 
 **Kunci: C.** Kartu pertama 4, kedua 4+3=7, ketiga 7+3=10. Tiga kartu mempunyai dua perpindahan dari kartu pertama, bukan tiga penambahan.
 
-## 2. Mudah
+## 2. Mudah — ID 44644
 
-Pita disusun dengan mengulang merah–putih–putih, mulai dari merah. Setelah merah–putih–putih–merah, dua warna berikutnya ialah ...
+Pita memakai pola merah–putih–putih, diulang dari kiri. Empat manik pertama tampak pada gambar. 
 
-A. putih–putih
-B. merah–merah
-C. merah–putih
-D. putih–merah
+![Ilustrasi soal](gambar/revisi-logika3-pola-002-v1.png)
 
-**Kunci: A.** Setelah merah kedua, pola sedang berada pada awal unit baru. Dua tempat sisa dalam unit itu putih dan putih; pengulangan berlaku pada seluruh tiga warna.
+ Apa warna dua manik berikutnya?
 
-## 3. Mudah
+- **A.** Putih–putih.
+- **B.** Merah–merah.
+- **C.** Merah–putih.
+- **D.** Putih–merah.
+
+**Kunci: A.** Urutan pertama merah, putih, putih. Manik keempat adalah awal pengulangan berikutnya, maka manik kelima dan keenam putih.
+
+## 3. Mudah — ID 44646
 
 Rancangan menambah tepat dua kotak pada setiap tahap. Tahap pertama 2 kotak, kedua 4, ketiga 6. Tahap keempat memakai ...
 
-A. 8 kotak
-B. 7 kotak
-C. 10 kotak
-D. 12 kotak
+- **A.** 8 kotak
+- **B.** 7 kotak
+- **C.** 10 kotak
+- **D.** 12 kotak
 
 **Kunci: A.** Aturan menambah dua berlaku pada tiap perpindahan tahap. Dari enam menjadi delapan; bukan menggandakan enam atau menghitung banyak tahap sebagai jumlah kotak.
 
-## 4. Mudah
+## 4. Mudah — ID 44648
 
-Tiga contoh pertama cocok dengan suatu dugaan aturan. Agar menilai apakah dugaan itu berlaku lebih luas, langkah yang berguna ialah ...
+Tiga contoh pertama cocok dengan dugaan Nia tentang suatu pola. Apa yang dapat dilakukan untuk menguji apakah dugaan itu berlaku lebih luas?
 
-A. menghapus semua contoh yang tidak sesuai dugaan
-B. mencoba contoh lain yang relevan, termasuk yang mungkin tidak cocok
-C. menganggap contoh keempat pasti sama tanpa batas aturan
-D. mengganti data agar tiga contoh tampak lebih banyak
+- **A.** Mengulang tiga contoh yang sama lalu menganggap semua contoh lain pasti cocok.
+- **B.** Mencoba contoh relevan lain, terutama yang dapat membedakan aturan yang mungkin.
+- **C.** Memilih aturan hanya karena kalimatnya paling pendek.
+- **D.** Menyatakan pola sudah pasti salah karena baru tiga contoh dicoba.
 
-**Kunci: B.** Contoh cocok memberi alasan menyelidiki, tetapi belum selalu membuktikan seluruh cakupan. Contoh yang menentang dapat menunjukkan batas atau kekeliruan dugaan.
+**Kunci: B.** Contoh sesuai mendukung dugaan, namun belum membuktikan cakupan lebih luas. Pengujian contoh yang berbeda dapat memperlihatkan batas atau menyingkap kekeliruan.
 
-## 5. Mudah
+## 5. Mudah — ID 44650
 
 Seseorang berkata, “Menjumlah dua bilangan ganjil selalu menghasilkan ganjil.” Pasangan mana langsung menunjukkan kekeliruannya?
 
-A. 4+5=9
-B. 2+3=5
-C. 2+4=6
-D. 3+5=8
+- **A.** 4+5=9
+- **B.** 2+3=5
+- **C.** 2+4=6
+- **D.** 3+5=8
 
 **Kunci: D.** 3 dan 5 keduanya ganjil tetapi jumlah 8 genap. Contoh tandingan harus memenuhi syarat awal dua bilangan ganjil, lalu tidak memenuhi hasil yang diklaim. Pasangan dengan bilangan genap tidak menguji klaim tersebut.
 
-## 6. Mudah
+## 6. Mudah — ID 44652
 
-Penanda berulang biru–kuning, mulai dari biru pada tempat 1. Warna pada tempat 6 ialah ...
+Keping disusun biru, kuning, biru, kuning, dan seterusnya dengan aturan bergantian. Setelah enam keping diletakkan, berapa banyak keping kuning?
 
-A. merah
-B. belum ada pola yang diberikan
-C. kuning
-D. biru
+- **A.** 2 keping.
+- **B.** 4 keping.
+- **C.** 3 keping.
+- **D.** 6 keping.
 
-**Kunci: C.** Pasangan biru–kuning menempati 1–2, 3–4, 5–6. Tempat keenam adalah akhir pasangan ketiga sehingga kuning. Aturan pengulangan serta titik awal sudah dinyatakan.
+**Kunci: C.** Keping pada posisi 2, 4, dan 6 berwarna kuning. Ketiganya merupakan setengah dari enam keping yang berselang-seling.
 
-## 7. Mudah
+## 7. Mudah — ID 44654
 
 Dua calon mesin: P menambah 2, Q menggandakan masukan. Pada masukan 2 keduanya memberi 4. Jika masukan diganti 3, pasangan hasil P dan Q ialah ...
 
-A. P 6 dan Q 5
-B. P 5 dan Q 6
-C. keduanya 5
-D. keduanya 6
+- **A.** P 6 dan Q 5
+- **B.** P 5 dan Q 6
+- **C.** keduanya 5
+- **D.** keduanya 6
 
 **Kunci: B.** Pada 3, P memberi 5 dan Q memberi 6. Mengulang masukan 2 hanya mengulang hasil yang sama. Satu contoh cocok untuk dua aturan belum memilih salah satunya.
 
-## 8. Mudah
+## 8. Mudah — ID 44656
 
-Unit hiasan selalu lingkaran–segitiga–segitiga. Satu unit ditulis lingkaran–?–segitiga. Tanda yang hilang ialah ...
+Setiap unit hiasan memakai lingkaran–segitiga–segitiga. Potongan ini kehilangan satu tanda di tempat kedua: lingkaran–?–segitiga. Apa bentuk yang perlu ditambahkan?
 
-A. tidak boleh ada tanda
-B. persegi
-C. lingkaran
-D. segitiga
+- **A.** Lingkaran.
+- **B.** Persegi.
+- **C.** Persegi panjang.
+- **D.** Segitiga.
 
-**Kunci: D.** Tempat kedua pada unit yang diberikan adalah segitiga. Kita mengikuti aturan tertulis, bukan menebak aturan dari potongan yang belum lengkap.
+**Kunci: D.** Tanda kedua pada unit tiga bentuk yang ditetapkan adalah segitiga, sama seperti tanda ketiga.
 
-## 9. Mudah
+## 9. Mudah — ID 44658
 
 Catatan hanya menunjukkan 7, 9, 11. Tidak ada aturan lanjutan yang diberikan. Pernyataan mana paling hati-hati?
 
-A. tidak ada aturan apa pun yang dapat cocok dengan tiga angka itu
-B. menambah 2 cocok dengan tiga angka itu, tetapi lanjutan belum dipastikan hanya dari catatan ini
-C. angka berikut pasti 12 karena tiga angka sudah cukup untuk semua aturan
-D. angka berikut pasti 13 pada semua aturan yang mungkin
+- **A.** tidak ada aturan apa pun yang dapat cocok dengan tiga angka itu
+- **B.** menambah 2 cocok dengan tiga angka itu, tetapi lanjutan belum dipastikan hanya dari catatan ini
+- **C.** angka berikut pasti 12 karena tiga angka sudah cukup untuk semua aturan
+- **D.** angka berikut pasti 13 pada semua aturan yang mungkin
 
 **Kunci: B.** Aturan tambah 2 adalah satu dugaan yang sesuai. Aturan lain dapat sama pada tiga tempat pertama lalu berbeda sesudahnya. Tanpa batas aturan, pola yang tampak belum menjadi satu-satunya kemungkinan.
 
-## 10. Mudah
+## 10. Mudah — ID 44660
 
-Aturan permainan menerima masukan 0 sampai 5. Teman berkata hasil menggandakan SELALU lebih besar daripada masukannya. Masukan mana membantah kata selalu?
+Dalam permainan, angka masukan boleh dari 0 sampai 5. Rafi menyatakan hasil menggandakan angka pasti lebih besar daripada angka semula. Masukan mana membuat pernyataan itu salah?
 
-A. 0
-B. 2
-C. 1
-D. 5
+- **A.** 0.
+- **B.** 1.
+- **C.** 2.
+- **D.** 5.
 
-**Kunci: A.** Pada 0, dua kali 0 tetap 0, tidak lebih besar. Masukan 0 berada dalam cakupan yang diberikan. Contoh 1/2/5 memang menghasilkan lebih besar, tetapi tidak menghapus contoh 0.
+**Kunci: A.** Dua kali nol masih nol, bukan lebih besar daripada nol. Masukan itu termasuk rentang yang diizinkan sehingga menjadi contoh penyangkal.
 
-## 11. Mudah
+## 11. Mudah — ID 44662
 
 Satu susunan dimulai dengan 1 keping hijau. Tiap tahap berikutnya hanya menambah 1 keping merah, tanpa membuang atau mengubah keping. Yang tetap sama ialah ...
 
-A. banyak keping merah
-B. banyak keping hijau
-C. jumlah seluruh keping
-D. panjang susunan jika tiap keping berjajar
+- **A.** banyak keping merah
+- **B.** banyak keping hijau
+- **C.** jumlah seluruh keping
+- **D.** panjang susunan jika tiap keping berjajar
 
 **Kunci: B.** Hanya keping merah ditambahkan. Keping hijau semula tidak diubah atau diambil sehingga tetap satu; total serta banyak merah bertambah.
 
-## 12. Mudah
+## 12. Mudah — ID 44664
 
 Enam tanda tertulis A–B–A–B–A–B. Jika pola ini dibuat dengan mengulang unit paling pendek dari awal, unitnya ialah ...
 
-A. A–B–A
-B. B–B
-C. A–B
-D. A–A
+- **A.** A–B–A
+- **B.** B–B
+- **C.** A–B
+- **D.** A–A
 
 **Kunci: C.** AB diulang tiga kali menghasilkan persis enam tanda. Satu huruf saja tidak menghasilkan dua jenis tanda. ABA yang diulang memberi ABAABA, berbeda dari catatan.
 
-## 13. Mudah
+## 13. Mudah — ID 44666
 
 Tabel mesin menunjukkan masukan 1 hasil 4 dan masukan 2 hasil 5. Pernyataan yang pasti sesuai dua catatan itu ialah ...
 
-A. semua masukan berapa pun pasti ditambah 3
-B. mesin pasti tidak dapat menerima masukan lain
-C. hasil pada masukan 2 lebih besar 1 daripada hasil pada masukan 1
-D. hasil pada masukan 3 sudah diketahui pasti 6
+- **A.** semua masukan berapa pun pasti ditambah 3
+- **B.** mesin pasti tidak dapat menerima masukan lain
+- **C.** hasil pada masukan 2 lebih besar 1 daripada hasil pada masukan 1
+- **D.** hasil pada masukan 3 sudah diketahui pasti 6
 
 **Kunci: C.** Dua hasil yang benar-benar dicatat berbeda 5−4=1. Aturan tambah 3 mungkin cocok, tetapi tabel dua baris saja belum menetapkan perilaku mesin pada seluruh masukan lain.
 
-## 14. Mudah
+## 14. Mudah — ID 44668
 
-Rangkaian mempunyai bentuk tetap lingkaran, tetapi warna bergantian putih–hitam sesuai aturan. Sifat yang sedang berubah ialah ...
+Pada pita hias, setiap simbol berbentuk lingkaran. Warnanya bergantian putih dan hitam. Ciri apa yang mengikuti pola pergantian itu?
 
-A. warna
-B. nama bentuk menjadi segitiga
-C. jenis bentuk
-D. banyak sisi lingkaran
+- **A.** Warna simbol.
+- **B.** Bentuk simbol.
+- **C.** Jumlah simbol yang disusun tiap tempat.
+- **D.** Ukuran simbol.
 
-**Kunci: A.** Aturan menyebut perubahan warna, sementara bentuk tetap lingkaran. Menemukan pola perlu membedakan sifat yang berubah dari yang dipertahankan.
+**Kunci: A.** Bentuk tetap lingkaran, sementara warna berulang putih dan hitam. Ukuran tidak menjadi bagian aturan yang disebut.
 
-## 15. Mudah
+## 15. Mudah — ID 44670
 
-Tahap 1, 2, 3 memakai 2, 4, 6 batang karena setiap tahap menambah 2. Catatan tahap 2 hilang sehingga yang terlihat hanya 2 lalu 6. Apa yang tepat?
+Banyak batang bertambah tepat dua setiap naik satu tahap. Catatan tahap pertama menunjukkan dua batang, tahap ketiga enam batang. Berapa batang tahap kedua yang catatannya hilang?
 
-A. aturan harus menjadi tambah 4 karena hanya dua angka terlihat
-B. tidak boleh memakai informasi aturan yang telah diberikan
-C. catatan yang hilang tidak mengubah aturan; tahap 2 memakai 4
-D. tahap 2 memakai 6 karena sama dengan angka sesudahnya
+- **A.** 3 batang.
+- **B.** 5 batang.
+- **C.** 4 batang.
+- **D.** 6 batang.
 
-**Kunci: C.** Label tahap serta aturan tetap tersedia. Jarak dua tahap berbeda dari satu tahap; hilangnya catatan tidak membuat perubahan tiap tahap menjadi empat.
+**Kunci: C.** Dua tahap terpisah oleh satu tahap yang hilang. Dari tahap pertama ke kedua, tambahkan dua sehingga menjadi empat; tahap ketiga kemudian menjadi enam.
 
-## 16. Mudah
+## 16. Mudah — ID 44672
 
 Sebuah aturan menyebut setiap paket berisi dua kartu. Tiga paket memberi 6 kartu. Untuk menghitung empat paket menurut aturan itu, alasan yang tepat ialah ...
 
-A. tambah satu paket berarti tambah 1 kartu, menjadi 7
-B. tambah satu paket berarti tambah 2 kartu, menjadi 8
-C. empat paket pasti menggandakan semua isi tiga paket menjadi 12
-D. banyak paket tidak berkaitan dengan banyak kartu walau isi tiapnya tetap
+- **A.** tambah satu paket berarti tambah 1 kartu, menjadi 7
+- **B.** tambah satu paket berarti tambah 2 kartu, menjadi 8
+- **C.** empat paket pasti menggandakan semua isi tiga paket menjadi 12
+- **D.** banyak paket tidak berkaitan dengan banyak kartu walau isi tiapnya tetap
 
 **Kunci: B.** Dua kartu per paket adalah struktur yang diberikan. Paket tambahan membawa dua kartu lagi; bukan semua jumlah lama digandakan atau satu kartu saja ditambah.
 
-## 17. Mudah
+## 17. Mudah — ID 44674
 
 Dua kelompok masing-masing memulai barisan dari 1. Kelompok P menambah 1 setiap langkah, Q menambah 2. Setelah SATU langkah, pasangan angka P/Q ialah ...
 
-A. 2 dan 3
-B. 2 dan 2
-C. 1 dan 2
-D. 3 dan 2
+- **A.** 2 dan 3
+- **B.** 2 dan 2
+- **C.** 1 dan 2
+- **D.** 3 dan 2
 
 **Kunci: A.** Keduanya mempunyai awal 1. Satu langkah memberi P 1+1=2 dan Q 1+2=3. Awal bukan langkah yang sudah dilakukan, dan aturan kedua kelompok berbeda.
 
-## 18. Mudah
+## 18. Mudah — ID 44676
 
 Urutan tetap tiap putaran adalah tepuk–diam–tepuk. Setelah dua putaran UTUH, berapa kejadian diam?
 
-A. 4
-B. 1
-C. 2
-D. 3
+- **A.** 4
+- **B.** 1
+- **C.** 2
+- **D.** 3
 
 **Kunci: C.** Satu putaran mempunyai satu diam. Dua putaran utuh memuat dua diam meskipun ada tepuk bersebelahan pada batas putaran. Diam dihitung sebagai kejadian yang memang tercatat.
 
-## 19. Mudah
+## 19. Mudah — ID 44678
 
-Seorang anak mengganti aturan dari tambah 2 menjadi tambah 3 setelah hasilnya tidak sesuai tebakannya, tanpa memberi tahu pembaca. Yang perlu diperbaiki pada laporan ialah ...
+Mula-mula Sani membentuk barisan dengan menambah dua. Pada tahap keempat ia mengubah aturannya menjadi menambah tiga. Bagaimana ia melaporkan kedua bagian barisan agar pembaca tidak salah mengira?
 
-A. jelaskan perubahan aturan serta tahap berlakunya
-B. sebut aturan baru sudah berlaku sejak awal tanpa bukti
-C. anggap semua hasil memakai aturan sama walau sudah diganti
-D. hapus catatan awal agar tidak terlihat perubahan
+- **A.** Jelaskan aturan awal, aturan baru, dan kapan perubahan dimulai.
+- **B.** Tulis bahwa seluruh barisan sejak awal menambah tiga.
+- **C.** Tulis bahwa semua tahap menambah dua karena itu aturan pertama.
+- **D.** Cantumkan angka akhirnya tanpa keterangan bagian yang berubah.
 
-**Kunci: A.** Pembaca perlu mengetahui aturan yang dipakai pada setiap bagian. Aturan boleh ditinjau ulang, tetapi perubahan tidak boleh disamarkan sebagai kesamaan proses dari awal.
+**Kunci: A.** Jika aturan berubah, laporan perlu menunjukkan tahap berlakunya setiap aturan agar angka dapat ditelusuri.
 
-## 20. Mudah
+## 20. Mudah — ID 44680
 
-Papan memuat empat bentuk: segitiga, segitiga, persegi, segitiga. Klaim semua bentuk pada PAPAN INI segitiga ...
+Pada sebuah papan terdapat tiga segitiga dan satu persegi. Rina mengatakan semua bentuk pada papan tersebut segitiga. Bentuk mana menyangkal pernyataannya?
 
-A. baru terbantah jika persegi lebih dari dua
-B. terbukti karena segitiga lebih banyak
-C. tetap benar karena hanya satu persegi
-D. terbantah oleh persegi yang berada pada papan itu
+- **A.** Segitiga pertama.
+- **B.** Ketiga segitiga bersama-sama.
+- **C.** Persegi di papan lain yang tidak diperiksa.
+- **D.** Persegi pada papan itu.
 
-**Kunci: D.** Satu contoh dalam cakupan yang bukan segitiga sudah menentang kata semua. Banyak contoh yang cocok tidak mengubah persegi menjadi segitiga.
+**Kunci: D.** Satu persegi pada papan yang dibahas sudah cukup membantah semua bentuk adalah segitiga. Persegi di papan lain tidak diperlukan untuk klaim ini.
 
-## 21. Mudah
+## 21. Mudah — ID 44682
 
 Gelang mengulang merah–biru–hijau. Untuk mencocokkan potongan gelang dengan NOMOR TEMPAT sejak awal seluruh gelang, titik acuan apa yang perlu diketahui?
 
-A. warna yang jumlahnya paling banyak saja
-B. letak awal pengulangan pada gelang
-C. banyak seluruh manik saja tanpa penanda awal
-D. jumlah tiap warna saja tanpa letak awal
+- **A.** warna yang jumlahnya paling banyak saja
+- **B.** letak awal pengulangan pada gelang
+- **C.** banyak seluruh manik saja tanpa penanda awal
+- **D.** jumlah tiap warna saja tanpa letak awal
 
 **Kunci: B.** Unit yang sama dapat terlihat berbeda jika potongan dimulai pada tahap berbeda. Mengetahui awal membantu mencocokkan posisi, bukan hanya melihat daftar warna yang muncul.
 
-## 22. Mudah
+## 22. Mudah — ID 73740
 
-Masalah rute mempunyai tujuan dan beberapa larangan. Langkah awal yang membantu ialah ....
+Rute pada permainan papan harus dimulai di A, singgah di C, dan tidak boleh melewati petak merah. Fikri hendak mencari rute yang sah. Apa yang sebaiknya ia tandai dahulu pada denah?
 
-A. hapus larangan yang menyulitkan
-B. menganggap semua jalan sama
-C. pilih garis paling menarik tanpa membaca
-D. catat tujuan serta larangan sebelum mencoba jalur
+- **A.** Hanya petak yang paling dekat tujuan
+- **B.** Semua petak dengan warna kesukaannya
+- **C.** Hanya rute yang pernah ia gunakan tanpa mencocokkan aturan
+- **D.** A, C, tujuan akhir, dan petak merah
 
-**Kunci: D.** Strategi perlu memenuhi tujuan dan batas yang benar, bukan hanya menghasilkan sembarang jalan.
+**Kunci: D.** Tanda awal, tujuan, titik wajib, dan petak terlarang membantu memastikan setiap calon rute memenuhi syarat soal.
 
-## 23. Mudah
+## 23. Mudah — ID 73742
 
-Daftar kemungkinan disusun teratur untuk membantu ....
+Rara harus mencoba semua pasangan satu kartu angka 1–3 dan satu kartu huruf A–B. Bagaimana ia menulis daftar agar mudah melihat pasangan yang terlewat?
 
-A. melihat yang sudah dicoba dan yang belum
-B. mengganti bukti dengan tebakan
-C. menjamin pilihan pertama benar
-D. menghapus semua petunjuk
+- **A.** Kelompokkan berdasarkan angka: 1A, 1B, lalu 2A, 2B, dan seterusnya.
+- **B.** Tulis pasangan acak tanpa memeriksa ulang.
+- **C.** Ulangi pasangan dengan angka 1 sebanyak enam kali.
+- **D.** Tulis semua angka dan huruf tanpa memasangkannya.
 
-**Kunci: A.** Susunan teratur membantu memeriksa kelengkapan, pengulangan dan status kandidat.
+**Kunci: A.** Daftar menurut angka menempatkan dua kemungkinan huruf pada setiap angka sehingga keenam pasangan mudah diperiksa.
 
-## 24. Mudah
+## 24. Mudah — ID 73744
 
-Setelah mencoba satu cara dan gagal, catatan bagian yang gagal berguna untuk ....
+Menara balok pertama yang dibuat Arman tidak memenuhi syarat karena menggunakan empat balok merah, padahal maksimal tiga. Apa yang dapat ia lakukan pada rancangan berikutnya?
 
-A. memilih perbaikan yang beralasan
-B. menyalahkan orang yang mengusul
-C. membuktikan semua cara mustahil
-D. menghapus tujuan
+- **A.** Kurangi balok merah dan periksa kembali syarat lainnya.
+- **B.** Hapus batas maksimal tiga tanpa persetujuan.
+- **C.** Ulangi rancangan persis sama dan anggap batas berubah.
+- **D.** Simpulkan semua menara tidak mungkin dibuat.
 
-**Kunci: A.** Satu kegagalan memberi informasi tentang cara atau syarat tertentu, belum membuktikan semua pilihan gagal.
+**Kunci: A.** Percobaan pertama menunjukkan bagian yang gagal. Rancangan baru dapat memperbaiki jumlah merah, kemudian diperiksa terhadap seluruh syarat.
 
-## 25. Mudah
+## 25. Mudah — ID 73746
 
-Dua strategi memberi hasil sama. Untuk membandingkan kemudahan pemeriksaan, yang relevan ialah ....
+Dua murid menemukan hasil sama dalam teka-teki angka. Cara Wulan menuliskan setiap perubahan, cara Rudi hanya menuliskan hasil akhir. Manakah lebih mudah diperiksa jika guru ingin menemukan letak kesalahan langkah?
 
-A. kejelasan langkah dan jejaknya terhadap aturan
-B. warna kertas
-C. jumlah tepuk tangan
-D. panjang nama pengusul
+- **A.** Cara Wulan, karena perubahan dari awal sampai akhir terlihat.
+- **B.** Cara Rudi, karena tidak ada langkah yang dapat diperiksa.
+- **C.** Keduanya sama terperinci karena hasilnya sama.
+- **D.** Cara Rudi, karena jawaban akhir membuktikan setiap langkah benar.
 
-**Kunci: A.** Hasil sama masih dapat dicapai lewat langkah yang berbeda keterlacakan. Pembandingan menggunakan kriteria yang disebut.
+**Kunci: A.** Jejak setiap perubahan memungkinkan pemeriksa meninjau syarat dan perhitungan. Hasil sama belum membuktikan setiap langkah benar.
 
-## 26. Mudah
+## 26. Mudah — ID 73748
 
-Masalah besar dibagi menjadi rute pergi dan rute kembali. Tindakan itu disebut ....
+Beni hendak memasang kartu nama pada enam map. Ia memilih mengurutkan kartu dahulu, lalu memasangkannya pada map yang sudah diurutkan. Strategi apa yang ia gunakan?
 
-A. mengganti peta dengan selera
-B. memecah masalah menjadi bagian
-C. menambah larangan secara acak
-D. menghapus tujuan perjalanan
+- **A.** Menghilangkan tujuan awal.
+- **B.** Membagi tugas menjadi bagian yang lebih kecil.
+- **C.** Mencoba semua kartu secara acak tanpa urutan.
+- **D.** Mengganti aturan nama pada map.
 
-**Kunci: B.** Pembagian membantu menangani submasalah, lalu hasilnya tetap perlu disambungkan sesuai tujuan keseluruhan.
+**Kunci: B.** Mengurutkan dan memasangkan merupakan dua submasalah yang dapat dikerjakan bergiliran untuk menyelesaikan tugas.
 
-## 27. Mudah
+## 27. Mudah — ID 73750
 
-Satu jalan sudah terbukti tertutup pada model. Saat menyusun rute, jalan itu ....
+Pada denah teka-teki, jalan A–B ditutup. Jalan itu paling pendek dari A ke B. Bolehkah rute sah menggunakan jalan tersebut?
 
-A. tidak boleh dipakai selama kondisi tersebut berlaku
-B. harus dipakai dulu
-C. boleh dianggap terbuka karena pendek
-D. tidak berpengaruh pada apa pun
+- **A.** Tidak selama tanda tutup masih berlaku.
+- **B.** Boleh karena panjangnya paling pendek.
+- **C.** Boleh jika rute lain lebih panjang dua langkah.
+- **D.** Boleh asalkan pemain belum melihat tanda tutup.
 
-**Kunci: A.** Batas yang sudah diketahui menjadi bagian syarat rancangan. Jalan pendek tidak menghapus status tertutup.
+**Kunci: A.** Rute sah mengikuti batas dalam model. Jalan pendek tetap tidak dapat dipakai bila ditandai tertutup.
 
-## 28. Mudah
+## 28. Mudah — ID 73752
 
-Sebelum mengaku rute paling singkat, perlu ....
+Tio menemukan rute dari P ke Q dengan tiga langkah. Ia belum memeriksa rute satu atau dua langkah. Apakah sudah terbukti tiga adalah minimum?
 
-A. membandingkan dengan pilihan yang diizinkan atau memberi batas minimum
-B. hanya melihat warna garis
-C. bertanya mana nama rute paling pendek
-D. memilih yang pertama ditemukan
+- **A.** Belum; rute satu atau dua langkah masih perlu diperiksa atau dibuktikan tidak mungkin.
+- **B.** Sudah karena rute tiga langkah ditemukan lebih dahulu.
+- **C.** Sudah karena semua rute memiliki tiga langkah.
+- **D.** Belum karena setiap rute harus mempunyai lebih dari tiga langkah.
 
-**Kunci: A.** Menemukan satu rute membuktikan bisa, belum membuktikan paling singkat. Perlu pembanding atau alasan batas bawah.
+**Kunci: A.** Tiga langkah terbukti dapat dicapai, tetapi belum terbukti terkecil. Rute yang lebih pendek perlu disingkirkan dengan bukti.
 
-## 29. Mudah
+## 29. Mudah — ID 73754
 
-Pola contoh cocok dengan dua aturan yang berbeda. Langkah berikut yang membantu ialah ....
+Tiga angka pertama ialah 2, 4, 8. P menduga angka berikutnya adalah dua kali angka terakhir. Q menduga bahwa selisih yang semula 2, lalu 4, akan bertambah menjadi 6. Angka berikut untuk membedakan dugaan keduanya ialah ...
 
-A. cari kasus yang menghasilkan prediksi berbeda
-B. hapus contoh lama
-C. tambah contoh yang selalu sama pada keduanya saja
-D. menganggap aturan pertama pasti satu-satunya
+- **A.** 16 menurut P, 14 menurut Q
+- **B.** 10 menurut P, 10 menurut Q
+- **C.** 14 menurut P, 16 menurut Q
+- **D.** 12 menurut P, 12 menurut Q
 
-**Kunci: A.** Kasus pembeda dapat memilih di antara dua aturan yang masih cocok. Contoh sama tidak menghilangkan perbedaan dugaan.
+**Kunci: A.** Dengan angka terakhir 8, P menghasilkan 16 dan Q menghasilkan 14. Perbedaan prediksi dapat diuji dengan contoh berikutnya.
 
-## 30. Mudah
+## 30. Mudah — ID 73756
 
-Mencoba dari sasaran menuju awal dapat menjadi strategi jika ....
+Sebuah permainan mengubah angka awal menjadi angka akhir dengan menambah dua. Jika angka akhir 9, cara menemukan angka awal ialah ...
 
-A. semua larangan dihapus
-B. hubungan langkah dapat ditelusuri sesuai aturan
-C. semua panah boleh dibalik tanpa izin
-D. tujuan tidak diketahui
+- **A.** 9 ditambah 2
+- **B.** 9 dikurangi 2
+- **C.** 9 dikali 2
+- **D.** 9 dibagi 2
 
-**Kunci: B.** Menelusuri mundur tetap menghormati arah serta syarat. Cara berpikir mundur bukan izin berjalan melawan panah pada model.
+**Kunci: B.** Operasi kebalikan dari menambah dua adalah mengurangi dua. Hasil awal 7, diperiksa dengan 7+2=9.
 
-## 31. Sedang
+## 31. Sedang — ID 44702
 
-Barisan mulai 5 dan selalu bertambah 3. Setelah dua kali penambahan, teman menyebut hasilnya pasti genap karena 3 ganjil. Penilaian yang tepat ialah ...
+Barisan dimulai dari 5 dan selalu bertambah 3. Bima menduga hasil sesudah dua langkah menjadi genap. Apakah dugaan itu tepat?
 
-A. hasil 11 genap karena semua bilangan dua angka genap
-B. hasil 11 ganjil; dua tambahan 3 berjumlah 6 yang genap
-C. hasil 8 genap karena langkah kedua selalu diabaikan
-D. hasil 10 karena 5 harus digandakan
+- **A.** Ya; hasilnya 8 karena tambahan tiga cukup satu kali.
+- **B.** Tidak; hasilnya 11, ganjil. Dua tambahan tiga berjumlah enam.
+- **C.** Ya; hasilnya 10 karena 5 digandakan.
+- **D.** Ya; hasil 11 termasuk bilangan genap.
 
-**Kunci: B.** Urutan 5→8→11. Menambah ganjil sekali mengubah ganjil menjadi genap, tetapi dua tambahan ganjil memberi tambahan genap sehingga kembali ganjil. Sifat 3 sendirian tidak menentukan hasil tanpa menghitung banyak langkah.
+**Kunci: B.** Langkah pertama 5+3=8, langkah kedua 8+3=11. Dua tambahan ganjil berjumlah genap, sehingga bilangan awal ganjil kembali menjadi ganjil.
 
-## 32. Sedang
+## 32. Sedang — ID 44704
 
 Dua rancangan mengulang unit dari awal: P memakai A–B, Q memakai A–B–A. Tiga tanda pertama keduanya A–B–A. Tempat pertama yang membedakannya ialah ...
 
-A. tempat 3 karena dua aturan tidak mungkin cocok
-B. tempat 4: P berisi B, Q berisi A
-C. tempat 5: P berisi A, Q berisi B
-D. tidak ada, sebab tiga tanda sama berarti unitnya pasti sama
+- **A.** tempat 3 karena dua aturan tidak mungkin cocok
+- **B.** tempat 4: P berisi B, Q berisi A
+- **C.** tempat 5: P berisi A, Q berisi B
+- **D.** tidak ada, sebab tiga tanda sama berarti unitnya pasti sama
 
 **Kunci: B.** P dimulai ABAB..., Q ABAABA.... Tiga tempat awal sama, tetapi 4 adalah B untuk P dan A untuk Q. Potongan yang belum mencapai perbedaan dapat cocok dengan dua pola berulang.
 
-## 33. Sedang
+## 33. Sedang — ID 44706
 
 Banyak keping bertambah tetap pada tiap tahap. Tahap 2 berisi 9, tahap 5 berisi 18. Berapa keping tahap 4?
 
-A. 17
-B. 16
-C. 15
-D. 12
+- **A.** 17
+- **B.** 16
+- **C.** 15
+- **D.** 12
 
 **Kunci: C.** Dari tahap 2 ke 5 ada tiga penambahan sama, total 18−9=9, jadi tiapnya 3. Tahap 4 dua langkah sesudah 2: 9+3+3=15. Selisih nomor tahap perlu diperhatikan, bukan membagi 9 dengan banyak catatan yang terlihat.
 
-## 34. Sedang
+## 34. Sedang — ID 44708
 
-Dua aturan calon untuk jumlah kartu: P memberi dua kali nomor tahap ditambah 1; Q memberi nomor tahap ditambah 3. Keduanya memberi 5 pada tahap 2. Untuk tahap 4, pernyataan mana tepat?
+Rancangan P menghasilkan dua kali nomor tahap ditambah satu kartu. Rancangan Q menghasilkan nomor tahap ditambah tiga kartu. Keduanya berisi lima kartu pada tahap 2. Apa prediksi pada tahap 4?
 
-A. keduanya wajib memberi 9 karena aturan pertama ditulis lebih dahulu
-B. keduanya memberi 5 karena pernah sama pada tahap 2
-C. P memberi 9 dan Q memberi 7, sehingga pengamatan itu membedakan kedua calon
-D. P memberi 7 dan Q memberi 9
+- **A.** P 7 dan Q 9; hasilnya berbeda.
+- **B.** Keduanya 9; hasilnya sama.
+- **C.** P 9 dan Q 7; hasilnya berbeda.
+- **D.** Keduanya 7; hasilnya sama.
 
-**Kunci: C.** P pada 4 ialah 2×4+1=9; Q pada 4 ialah 4+3=7. Kesamaan hasil pada satu tahap belum menyamakan aturan, sementara dua calon yang disebut memberi prediksi berbeda pada 4.
+**Kunci: C.** P menghasilkan 2×4+1=9, Q 4+3=7. Satu tahap dengan hasil sama belum membuktikan kedua aturan sama.
 
-## 35. Sedang
+## 35. Sedang — ID 44710
 
 Satu rantai gambar dimulai dengan satu lingkaran. Setiap lingkaran baru dihubungkan ke lingkaran terakhir dengan SATU garis baru, tanpa lingkaran atau garis lain. Saat ada 6 lingkaran, berapa garis penghubung?
 
-A. 7
-B. 6
-C. 5
-D. 12
+- **A.** 7
+- **B.** 6
+- **C.** 5
+- **D.** 12
 
 **Kunci: C.** Lingkaran pertama belum memerlukan garis. Lima lingkaran berikutnya masing-masing menambah satu garis sehingga 5. Menghitung sambungan dari struktur lebih kuat daripada menganggap jumlah benda dan penghubung selalu sama.
 
-## 36. Sedang
+## 36. Sedang — ID 44712
 
-Warna kartu mengulang merah–biru dari tempat 1. Bentuknya mengulang lingkaran–persegi–segitiga dari tempat 1. Pasangan pada tempat 5 ialah ...
+Warna kartu mengulang merah–biru, sedangkan bentuk mengulang lingkaran–persegi–segitiga, masing-masing dari tempat pertama. Empat kartu awal tergambar di bawah. 
 
-A. biru-persegi
-B. merah-segitiga
-C. biru-lingkaran
-D. merah-persegi
+![Ilustrasi soal](gambar/revisi-logika3-pola-036-v1.png)
 
-**Kunci: D.** Warna pada tempat ganjil 1/3/5 merah. Bentuk 1 lingkaran, 2 persegi, 3 segitiga, 4 lingkaran, 5 persegi. Kedua aturan harus diikuti terpisah lalu dipasangkan pada tempat sama.
+ Bagaimana kartu kelima?
 
-## 37. Sedang
+- **A.** Biru berbentuk persegi.
+- **B.** Merah berbentuk segitiga.
+- **C.** Biru berbentuk lingkaran.
+- **D.** Merah berbentuk persegi.
 
-Tabel bertambah tetap memuat tahap 0 sebanyak 3 titik, tahap 1 sebanyak 5, tahap 2 sebanyak 7. Aturan menambah 2 ditetapkan untuk semua tahap. Banyak titik pada tahap 4 ialah ...
+**Kunci: D.** Warna pada tempat ganjil merah. Setelah lingkaran, persegi, segitiga, lingkaran, bentuk kelima kembali persegi. Gabungkan kedua hasil.
 
-A. 11
-B. 13
-C. 9
-D. 8
+## 37. Sedang — ID 44714
 
-**Kunci: A.** Tahap 0 sudah mempunyai 3, bukan kosong. Ke tahap 4 ada empat penambahan 2 sehingga 3+8=11. Menganggap catatan pertama tahap 1 akan menggeser hitungan satu tahap.
+Sebuah papan mulai dari tahap 0 dengan tiga titik. Setiap tahap berikut menambah dua titik. Berapa jumlah titik pada tahap 4?
 
-## 38. Sedang
+- **A.** 11 titik.
+- **B.** 9 titik.
+- **C.** 8 titik.
+- **D.** 13 titik.
+
+**Kunci: A.** Ada empat perpindahan dari tahap 0 ke tahap 4. Jumlahnya 3+2+2+2+2=11.
+
+## 38. Sedang — ID 44716
 
 Hanya ada dua calon aturan barisan. P mulai 2 lalu selalu tambah 2. Q mulai 2 dan sampai tempat 3 mengikuti P, tetapi mulai tempat 4 selalu tambah 3. Tiga angka awal 2, 4, 6 sudah terlihat. Angka tempat 4 ...
 
-A. pasti 9 karena Q ditulis terakhir
-B. mungkin 8 atau 9; belum memilih P/Q hanya dari tiga tempat awal
-C. tidak mungkin ditentukan bahkan sebagai dua kemungkinan
-D. pasti 8 karena kedua calon sudah sama pada tiga tempat
+- **A.** pasti 9 karena Q ditulis terakhir
+- **B.** mungkin 8 atau 9; belum memilih P/Q hanya dari tiga tempat awal
+- **C.** tidak mungkin ditentukan bahkan sebagai dua kemungkinan
+- **D.** pasti 8 karena kedua calon sudah sama pada tiga tempat
 
 **Kunci: B.** Menurut P, 6+2=8. Menurut Q, perubahan mulai tempat 4 memberi 6+3=9. Tiga hasil awal sengaja cocok dengan keduanya. Karena calon dibatasi pada P/Q, daftar 8/9 lengkap; tanpa memilih aturan belum tepat satu nilai.
 
-## 39. Sedang
+## 39. Sedang — ID 44718
 
-Pita mengulang unit A–B–B–A. Pembuat menyambung dua unit utuh. Di tengah sambungan tampak A–A. Penilaian yang tepat ialah ...
+Pita mengulang A–B–B–A. Saat dua unit utuh disambung, di tengah tampak A–A. Apakah ini suatu kesalahan?
 
-A. pola berubah menjadi mengulang A–A sejak sambungan
-B. A–A itu sesuai, berasal dari akhir unit pertama dan awal unit kedua
-C. A–A itu pasti salah karena setiap A harus selalu diikuti B
-D. dua unit harus disambung dengan menghapus salah satu A secara otomatis
+- **A.** Ya; dua A berdekatan tidak pernah terjadi dalam pengulangan unit ini.
+- **B.** Tidak; A terakhir dari unit pertama bertemu A pertama dari unit berikutnya.
+- **C.** Ya; salah satu A pada sambungan harus dihapus agar unit utuh.
+- **D.** Tidak; sejak sambungan aturan berubah menjadi A–A berulang.
 
-**Kunci: B.** Dua unit menjadi ABBAABBA. Batas memberi AA walaupun di dalam satu unit tidak ada AA. Memeriksa pola perlu menyertakan sambungan unit; tidak ada aturan menggabungkan dua tanda batas.
+**Kunci: B.** Dua unit utuh menghasilkan ABBAABBA. Dua A bersebelahan memang muncul pada sambungan antarsatuan.
 
-## 40. Sedang
+## 40. Sedang — ID 44720
 
 Dua daftar memakai jumlah sama, 12 keping. Daftar P berisi 3 kelompok 4, Q berisi 4 kelompok 3. Jika tahap berikut selalu menambah SATU kelompok dengan ukuran tetap masing-masing, banyak keping berikutnya ialah ...
 
-A. keduanya 15
-B. P 16 dan Q 15
-C. P 15 dan Q 16
-D. keduanya 16
+- **A.** keduanya 15
+- **B.** P 16 dan Q 15
+- **C.** P 15 dan Q 16
+- **D.** keduanya 16
 
 **Kunci: B.** Kesamaan total 12 tidak menyamakan cara pertumbuhan. P menambah 4 menjadi 16, Q menambah 3 menjadi 15. Aturan perlu dibaca bersama struktur kelompok, bukan hanya nilai awal yang kebetulan sama.
 
-## 41. Sedang
+## 41. Sedang — ID 44722
 
 Satu motif tanda mengulang merah–biru–hijau. Potongan tiga tanda dimulai dari tempat yang belum diketahui dan terlihat biru–hijau–merah. Apakah itu cocok dengan aturan?
 
-A. tidak, sebab potongan sah wajib selalu mulai merah walau letaknya bebas
-B. cocok hanya bila warna hijau dibuang
-C. cocok, bila potongan mulai pada tanda kedua dalam unit
-D. tidak, karena tiga warna tidak boleh berulang pada potongan
+- **A.** tidak, sebab potongan sah wajib selalu mulai merah walau letaknya bebas
+- **B.** cocok hanya bila warna hijau dibuang
+- **C.** cocok, bila potongan mulai pada tanda kedua dalam unit
+- **D.** tidak, karena tiga warna tidak boleh berulang pada potongan
 
 **Kunci: C.** Pada rangkaian merah-biru-hijau-merah-biru-hijau, potongan mulai tempat 2 ialah biru-hijau-merah. Awal potongan berbeda dari awal seluruh pola; membedakan keduanya mencegah menganggap pola bergeser sebagai kesalahan.
 
-## 42. Sedang
+## 42. Sedang — ID 44724
 
 Mesin menerima masukan 0 sampai 5 dan pasti salah satu dua calon. P selalu menggandakan masukan; Q juga menggandakan, tetapi menambah 1 lagi HANYA pada masukan ganjil. Tiga hasil yang terlihat ialah 0→0, 2→4, 4→8. Uji tambahan mana membedakan P dan Q?
 
-A. masukan 4 lagi
-B. masukan 2 lagi
-C. masukan 0 lagi
-D. masukan 1
+- **A.** masukan 4 lagi
+- **B.** masukan 2 lagi
+- **C.** masukan 0 lagi
+- **D.** masukan 1
 
 **Kunci: D.** Ketiga contoh yang terlihat semuanya genap, sehingga kedua calon memberi hasil sama. Pada masukan 1 yang ganjil, P memberi 2 dan Q memberi 3. Memperbanyak contoh dari bagian genap saja tetap tidak membedakan dua aturan yang berbeda hanya pada masukan ganjil.
 
-## 43. Sedang
+## 43. Sedang — ID 44726
 
-Dua gambar tiap tahap selalu memakai 5 keping, tetapi posisinya berubah. Satu pembaca menyebut jumlah keping bertambah karena gambar kedua tampak lebih lebar. Pemeriksaan yang sesuai ialah ...
+Dua gambar memakai lima keping yang sama. Gambar kedua lebih lebar karena jarak antarkeping diperbesar. Apakah jumlah keping bertambah?
 
-A. hitung keping dan bedakan jumlah dari jarak penataannya
-B. anggap semua perubahan posisi dilarang karena jumlah tetap
-C. anggap gambar lebih lebar selalu berisi lebih banyak keping
-D. hitung luas meja sebagai pengganti banyak keping
+- **A.** Tidak; jumlah tetap lima meskipun bentang gambar lebih lebar.
+- **B.** Ya; penambahan jarak selalu menambah jumlah keping.
+- **C.** Ya; gambar kedua pasti memiliki enam keping.
+- **D.** Belum diketahui karena keping yang sama tidak bisa dihitung pada dua gambar.
 
-**Kunci: A.** Penataan lebih renggang dapat membuat tampilan lebih lebar tanpa menambah benda. Jumlah tetap 5 menurut aturan; perubahan ukuran bentang bukan otomatis pertumbuhan jumlah.
+**Kunci: A.** Jarak dan jumlah benda adalah ukuran berbeda. Menata ulang lima keping tidak menambah atau menghapusnya.
 
-## 44. Sedang
+## 44. Sedang — ID 44728
 
 Rangkaian tertulis A–B–A–A–B–A. Calon unit berulang paling pendek yang menghasilkan persis rangkaian itu dari awal ialah ...
 
-A. A–B–A
-B. A–A–B
-C. B–A
-D. A–B
+- **A.** A–B–A
+- **B.** A–A–B
+- **C.** B–A
+- **D.** A–B
 
 **Kunci: A.** ABA dua kali menghasilkan ABAABA. AB tiga kali menghasilkan ABABAB, berbeda pada tempat 4. AAB dua kali memberi AABAAB, juga berbeda. Unit perlu cocok pada sambungan, bukan hanya dua tanda pertama.
 
-## 45. Sedang
+## 45. Sedang — ID 44730
 
 Pertukaran kartu pada permainan mengganti tepat 1 kartu merah dengan 2 kartu biru. Mulai 3 merah dan 0 biru, lalu dua pertukaran dilakukan. Isi akhirnya ialah ...
 
-A. 1 merah dan 2 biru
-B. 0 merah dan 6 biru
-C. 2 merah dan 4 biru
-D. 1 merah dan 4 biru
+- **A.** 1 merah dan 2 biru
+- **B.** 0 merah dan 6 biru
+- **C.** 2 merah dan 4 biru
+- **D.** 1 merah dan 4 biru
 
 **Kunci: D.** Setiap pertukaran mengurangi merah 1 dan menambah biru 2. Setelah dua kali, merah 3−2=1, biru 0+4=4. Satu aturan dapat mengubah dua jumlah dengan langkah berbeda; total kartu pun tidak tetap.
 
-## 46. Sedang
+## 46. Sedang — ID 44732
 
-Angka pada tahap 1 sampai 4 ialah 3, 6, 9, 12 sesuai aturan tambah 3. Catatan baru menamai tahap terakhir sebagai tahap 5 tanpa mengubah angka. Apa masalahnya?
+Catatan tahap 1 sampai 4 adalah 3, 6, 9, 12. Aturannya menambah tiga setiap tahap. Satu salinan memberi label tahap 5 pada angka 12. Bagaimana koreksi label jika angka pada salinan tidak diubah?
 
-A. aturan tambah 3 otomatis berubah menjadi tambah 4
-B. setiap nomor tahap boleh diganti tanpa memengaruhi arti data
-C. angka 12 pasti bukan kelipatan 3
-D. label tahap berubah tanpa penambahan langkah yang semestinya
+- **A.** Angka 12 benar berlabel tahap 5 karena angkanya genap.
+- **B.** Angka 12 harus berlabel tahap 3.
+- **C.** Angka 12 harus berlabel tahap 6.
+- **D.** Angka 12 seharusnya berlabel tahap 4.
 
-**Kunci: D.** Pada awal dan aturan tetap, tahap 5 semestinya 15. Angka 12 masih sesuai tahap 4. Nomor tahap adalah bagian informasi pola; mengganti label berbeda dari menjalankan satu tahap tambahan.
+**Kunci: D.** Tahap 4 adalah 12. Jika benar-benar tahap 5, diperlukan satu penambahan tiga menjadi 15. Mengubah label saja tidak menjalankan tahap tambahan.
 
-## 47. Sedang
+## 47. Sedang — ID 44734
 
 Satu mesin menambah 5 kemudian mengurangi 5 pada setiap masukan bilangan 0 sampai 10. Hasil akhirnya terhadap masukan ialah ...
 
-A. sama, karena penambahan dan pengurangan 5 saling mengembalikan
-B. selalu 10 tanpa bergantung masukan
-C. selalu 5 lebih kecil
-D. selalu 5 lebih besar
+- **A.** sama, karena penambahan dan pengurangan 5 saling mengembalikan
+- **B.** selalu 10 tanpa bergantung masukan
+- **C.** selalu 5 lebih kecil
+- **D.** selalu 5 lebih besar
 
 **Kunci: A.** Jika mulai suatu jumlah, menambah lima lalu mengambil kembali lima menyisakan jumlah awal. Ini alasan yang berlaku pada semua masukan yang diberikan, bukan hanya daftar beberapa contoh.
 
-## 48. Sedang
+## 48. Sedang — ID 44736
 
 Dugaan menyebut setiap bilangan genap pada daftar 2/4/6/8 lebih kecil daripada 7. Contoh tandingan yang memenuhi syarat daftar ialah ...
 
-A. 8
-B. 5
-C. 10
-D. 7
+- **A.** 8
+- **B.** 5
+- **C.** 10
+- **D.** 7
 
 **Kunci: A.** Angka 8 ada dalam daftar dan genap, tetapi tidak kurang dari 7. Angka 10 juga genap, namun di luar daftar sehingga bukan tandingan untuk klaim yang dibatasi itu. Angka 7 dan 5 tidak genap. Tandingan perlu memenuhi syarat awal sekaligus tidak memenuhi hasil yang diklaim.
 
-## 49. Sedang
+## 49. Sedang — ID 44738
 
 Dua kelompok kancing masing-masing dapat dipasangkan dua-dua tanpa sisa. Bila digabung tanpa mengubah isinya, mengapa totalnya tetap genap?
 
-A. pasangan dari kedua kelompok tetap lengkap, jadi seluruh gabungan juga berpasangan
-B. dua nama kelompok selalu membuat jumlah 2
-C. jumlah genap hanya dapat diperiksa dengan menghafal satu contoh
-D. semua gabungan benda selalu genap walau ada satu benda tersisa
+- **A.** pasangan dari kedua kelompok tetap lengkap, jadi seluruh gabungan juga berpasangan
+- **B.** dua nama kelompok selalu membuat jumlah 2
+- **C.** jumlah genap hanya dapat diperiksa dengan menghafal satu contoh
+- **D.** semua gabungan benda selalu genap walau ada satu benda tersisa
 
 **Kunci: A.** Kita dapat mempertahankan pasangan dalam tiap kelompok dan mengumpulkannya. Tidak ada kancing tunggal baru. Struktur pasangan menjelaskan sifat seluruh gabungan, bukan sekadar menyebut hasil satu penjumlahan tertentu.
 
-## 50. Sedang
+## 50. Sedang — ID 44740
 
 Aturan tetap menambah 2 dari awal 1. Catatan lima tempat ditulis 1, 3, 5, 8, 9. Tepat satu angka salah salin. Angka mana perlu diperbaiki?
 
-A. tempat 2 seharusnya 4
-B. tempat 3 seharusnya 6
-C. tempat 5 seharusnya 10
-D. tempat 4 seharusnya 7
+- **A.** tempat 2 seharusnya 4
+- **B.** tempat 3 seharusnya 6
+- **C.** tempat 5 seharusnya 10
+- **D.** tempat 4 seharusnya 7
 
 **Kunci: D.** Urutan yang dihasilkan aturan ialah 1, 3, 5, 7, 9. Hanya tempat 4 berbeda dari catatan, sehingga 8 diganti 7. Aturan dan awal sudah diketahui; tidak perlu mengubah keduanya untuk menyelamatkan salah salin.
 
-## 51. Sedang
+## 51. Sedang — ID 44742
 
-Tanda bergantian A–B tanpa putus. Dua tanda berurutan yang teramati ialah B–A, tetapi nomor tempatnya hilang. Yang dapat dipastikan tentang tanda setelahnya ialah ...
+Pola hanya memakai A dan B secara bergantian. Potongan dua tanda yang masih tersisa adalah B–A. Apa tanda tepat setelah potongan itu?
 
-A. B
-B. A
-C. tidak ada prediksi walau aturan sudah lengkap
-D. C
+- **A.** B.
+- **B.** A.
+- **C.** A dan B sekaligus.
+- **D.** Tidak dapat diketahui tanpa nomor tempat.
 
-**Kunci: A.** Dalam pola selang-seling, sesudah A harus B, apa pun nomor tempatnya. Kita tidak mengetahui nomor absolutnya, tetapi fase dua tanda yang terlihat cukup memprediksi kelanjutan ini.
+**Kunci: A.** Aturan selang-seling menentukan B sesudah A. Nomor posisi pertama potongan tidak diperlukan untuk menentukan tanda berikut.
 
-## 52. Sedang
+## 52. Sedang — ID 73758
 
-Jalur tersedia A→B, B→D, A→C, C→D. Tiap ruas satu langkah. Untuk sampai D dari A, minimum ialah ....
+Pada model satu arah, tersedia A→B, A→C, B→D, C→E, E→D. Tiap panah satu langkah. Jika mulai A dan ingin sampai D, berapa langkah minimum dan melalui simpul mana?
 
-A. 3 langkah wajib
-B. 1 langkah langsung
-C. 4 langkah karena empat ruas tersedia
-D. 2 langkah, lewat B atau C
+- **A.** 2 langkah, melalui C
+- **B.** 3 langkah, melalui E wajib
+- **C.** 1 langkah, langsung ke D
+- **D.** 2 langkah, melalui B
 
-**Kunci: D.** Tidak ada A→D. Dua rute A-B-D dan A-C-D masing-masing dua ruas, sehingga minimum dua.
+**Kunci: D.** Rute A-B-D memakai dua panah. A-C-E-D memakai tiga. Tidak ada panah langsung A-D sehingga dua minimum.
 
-## 53. Sedang
+## 53. Sedang — ID 73760
 
-Empat kemungkinan sudah dicatat; dua melanggar syarat warna, satu melanggar jumlah. Satu sisanya memenuhi semua yang diperiksa. Laporan yang tepat ialah ....
+Ada empat kartu calon. A dan B gagal syarat warna, C gagal syarat bentuk, D lolos kedua syarat itu. Syarat ukuran belum diperiksa pada D. Catatan apa yang benar?
 
-A. semua empat salah
-B. pasti satu jawaban pada semua syarat yang belum dibaca
-C. tiga kandidat tetap diterima
-D. satu kandidat tersisa menurut syarat yang sudah diperiksa
+- **A.** D pasti memenuhi semua syarat, termasuk ukuran yang belum dilihat.
+- **B.** A dan B dapat dipilih sebelum ukuran diperiksa.
+- **C.** C memenuhi kedua syarat warna dan bentuk.
+- **D.** D satu-satunya calon tersisa, tetapi ukurannya masih perlu diperiksa.
 
-**Kunci: D.** Eliminasi menyisakan satu berdasarkan pemeriksaan yang dilakukan. Syarat tambahan yang belum diperiksa tidak boleh dianggap otomatis terpenuhi.
+**Kunci: D.** Tiga kartu sudah gugur. D baru lolos warna dan bentuk; pemeriksaan ukuran masih menentukan apakah D sah.
 
-## 54. Sedang
+## 54. Sedang — ID 73762
 
-Masalah mencari pasangan genap berjumlah 10 dari angka 1–8 dapat dipersempit dahulu dengan ....
+Pilih dua angka berbeda dari 1–9 yang keduanya ganjil dan berjumlah 10. Pasangan mana yang lolos setelah calon dibatasi pada angka ganjil?
 
-A. memilih angka terbesar dua kali tanpa izin
-B. daftar angka genap 2,4,6,8 lalu uji pasangannya
-C. membuang semua angka genap
-D. mengubah jumlah target
+- **A.** 1 dan 9; 5 dan 5
+- **B.** 1 dan 9; 3 dan 7
+- **C.** 2 dan 8; 4 dan 6
+- **D.** 3 dan 7; 5 dan 5
 
-**Kunci: B.** Syarat genap mengurangi kandidat tanpa mengubah masalah. Syarat pasangan, jumlah dan boleh/tidak pengulangan masih diperiksa.
+**Kunci: B.** Daftar ganjil 1,3,5,7,9 memberi pasangan jumlah sepuluh: 1+9 dan 3+7. 5+5 tidak memakai angka berbeda.
 
-## 55. Sedang
+## 55. Sedang — ID 73764
 
-Rute P tiga ruas masing-masing 2 menit, Q empat ruas masing-masing 1 menit. Jika sasaran waktu tercepat, pilihan yang sesuai ialah ....
+Rute A terdiri atas dua ruas masing-masing 4 menit. Rute B tiga ruas masing-masing 2 menit. Rute C empat ruas masing-masing 2 menit. Jika hanya waktu yang dinilai, mana dipilih?
 
-A. keduanya sama tiga menit
-B. tidak bisa dibandingkan meski durasi diberi
-C. P karena ruas lebih sedikit selalu lebih cepat
-D. Q empat menit, meski ruasnya lebih banyak
+- **A.** Rute A
+- **B.** Rute C
+- **C.** A dan C karena waktu keduanya lebih singkat
+- **D.** Rute B
 
-**Kunci: D.** Total P enam dan Q empat. Banyak ruas saja tidak menentukan waktu ketika durasi setiap ruas berbeda.
+**Kunci: D.** A membutuhkan 8 menit, B 6, C 8. B tercepat walaupun A memiliki ruas lebih sedikit.
 
-## 56. Sedang
+## 56. Sedang — ID 73766
 
-Tiga kartu A/B/C disusun, A harus sebelum B. Cara yang menjaga kelengkapan ialah ....
+Tiga kartu H, I, J disusun satu kali masing-masing. I tidak boleh pertama. Daftar lengkap susunan sah ialah ...
 
-A. hitung warna kartu
-B. daftar enam urutan lalu coret yang menaruh B sebelum A
-C. ubah A harus sesudah B
-D. hanya coba A-B-C lalu nyatakan selesai
+- **A.** HIJ, HJI, IJH, JIH
+- **B.** HIJ, HJI, JHI, JIH
+- **C.** HIJ, HJI, JHI
+- **D.** IHJ, IJH, JHI, JIH
 
-**Kunci: B.** Daftar semua urutan lalu uji syarat memberi jejak yang dapat diperiksa. Menemukan satu contoh belum membuktikan semua kemungkinan sudah terdaftar.
+**Kunci: B.** Enam susunan dapat dibentuk. Dua yang berawal I, yaitu IHJ dan IJH, dilarang; empat lainnya sah.
 
-## 57. Sedang
+## 57. Sedang — ID 73768
 
-Dua strategi sama-sama menghasilkan 12. Cara P mempunyai empat langkah yang dicatat, Q dua langkah tetapi satu mengubah aturan tanpa izin. Penilaian tepat ialah ....
+Dalam permainan, setiap angka hanya boleh dipakai sekali. Cara A memakai 2+3+4=9. Cara B memakai 3+3+3=9. Keduanya mencapai target 9. Apa perbedaan pentingnya?
 
-A. keduanya setara karena angka akhir sama
-B. P salah karena terlalu banyak langkah
-C. P dapat ditelusuri sesuai aturan; hasil Q sama belum membenarkan langkah terlarang
-D. Q selalu lebih baik karena lebih pendek
+- **A.** Keduanya sah karena hasil sama.
+- **B.** Cara B sah karena penjumlahannya lebih pendek.
+- **C.** Cara A sah; cara B mengulang angka 3.
+- **D.** Cara A salah karena tidak mengulang angka.
 
-**Kunci: C.** Keabsahan langkah perlu diperiksa selain hasil dan jumlah langkah. Jalan pintas yang melanggar tidak menjadi strategi sah.
+**Kunci: C.** Hasil hitungan kedua cara memang sembilan. Namun aturan penggunaan angka melarang pengulangan, sehingga hanya A sah.
 
-## 58. Sedang
+## 58. Sedang — ID 73770
 
-Kelompok menggabungkan dua hasil submasalah, tetapi memakai satu alat pada waktu bersamaan untuk dua tugas yang harus bergantian. Yang perlu diperiksa ialah ....
+Dua tugas masing-masing perlu tiga menit dan alat ukur yang sama. Ada dua anak tetapi hanya satu alat, dan masing-masing harus memegang alat sepanjang tugas. Berapa waktu minimum untuk menyelesaikan keduanya?
 
-A. nama tugas saja
-B. hubungan sumber daya ketika bagian digabung
-C. warna lembar jawaban saja
-D. apakah hasil tiap bagian ditulis rapi saja
+- **A.** 3 menit
+- **B.** 6 menit
+- **C.** 4 menit
+- **D.** 5 menit
 
-**Kunci: B.** Keberhasilan terpisah belum menjamin gabungan dapat dijalankan. Sumber daya bersama menambah batas hubungan antarbagiannya.
+**Kunci: B.** Alat hanya dapat dipakai satu anak pada suatu waktu. Dua tugas tiga menit harus berurutan; total enam menit.
 
-## 59. Sedang
+## 59. Sedang — ID 73772
 
-Satu pola mengharuskan jumlah bertambah tiga tiap tahap. Ditemukan tahap 2 berisi 7 dan tahap 3 berisi 11. Kesimpulan awal ialah ....
+Barisan 4, 7, 10, 14 diklaim bertambah tiga setiap langkah. Di bagian mana klaim tersebut tidak cocok?
 
-A. pola harus diganti kali dua
-B. aturan pasti benar dan 11 dianggap 10 tanpa cek
-C. semua tahap lain pasti salah
-D. dua data itu tidak cocok dengan tambahan tiga; periksa aturan atau catatan
+- **A.** Perubahan 4 ke 7
+- **B.** Perubahan 7 ke 10
+- **C.** Semua perubahan cocok
+- **D.** Perubahan 10 ke 14
 
-**Kunci: D.** Selisih 11−7=4 tidak sesuai tiga. Perlu pemeriksaan sumber kesalahan sebelum mengarang aturan atau membetulkan angka tanpa dasar.
+**Kunci: D.** Selisih berturut-turut 3, 3, dan 4. Hanya perubahan terakhir tidak sesuai tambahan tiga.
 
-## 60. Sedang
+## 60. Sedang — ID 73774
 
-Strategi mundur dimulai dari total 20 setelah langkah terakhir “tambah 4”. Nilai sebelum langkah itu ialah ....
+Nilai akhir pada sebuah mesin angka adalah 18. Langkah terakhir mesin mengurangi 5. Berapa angka yang masuk pada langkah terakhir itu?
 
-A. 16
-B. 24
-C. 5
-D. 80
+- **A.** 23
+- **B.** 13
+- **C.** 90
+- **D.** 18
 
-**Kunci: A.** Membatalkan tambahan empat dilakukan dengan mengurangi empat. Langkah balik mengikuti operasi yang sebenarnya.
+**Kunci: A.** Sebelum pengurangan lima, nilai harus lima lebih besar: 18+5=23. Periksa 23−5=18.
 
-## 61. Sulit
+## 61. Sulit — ID 44762
 
 Dua jenis blok pita pada gambar mempunyai tepat empat manik. P berisi tiga merah/satu biru, Q dua merah/dua biru. Enam blok utuh dipakai, seluruhnya 15 merah dan 9 biru. Blok pertama P dan tidak boleh ada dua P berdampingan. Semua urutan blok yang memenuhi ialah ...
 
 
-![Ilustrasi soal](gambar/061-1.png)
+![Ilustrasi soal](gambar/61-dua-blok-manik.png)
 
 
 
-A. P–Q–P–Q–P–Q dan P–P–Q–Q–P–Q
-B. P–Q–P–Q–P–Q saja
-C. semua urutan tiga P dan tiga Q, termasuk P–P–P–Q–Q–Q
-D. P–Q–P–Q–P–Q, P–Q–P–Q–Q–P, P–Q–Q–P–Q–P
+- **A.** P–Q–P–Q–P–Q dan P–P–Q–Q–P–Q
+- **B.** P–Q–P–Q–P–Q saja
+- **C.** semua urutan tiga P dan tiga Q, termasuk P–P–P–Q–Q–Q
+- **D.** P–Q–P–Q–P–Q, P–Q–P–Q–Q–P, P–Q–Q–P–Q–P
 
 **Kunci: D.** Jika semua enam blok P, jumlah biru 6. Mengganti satu P menjadi Q menambah satu biru; untuk menjadi 9 perlu tiga Q, sehingga P juga tiga. Setelah P pertama, dua P lain perlu dipisahkan. Letak dua P tambahan yang tidak bertetangga pada tempat 3–6 hanya 3/5, 3/6, atau 4/6. Ketiganya memberi urutan pada kunci. Jumlah warna saja belum menyelesaikan batas susunan.
 
-## 62. Sulit
+## 62. Sulit — ID 44764
 
-Lima jumlah pada tahap 1–5 disalin sebagai 3, 7, 11, 16, 19. Sumber memastikan jumlah bertambah TETAP pada setiap tahap, kenaikannya bilangan bulat 1–5 dan jumlah tahap pertama 0–10. Tepat SATU catatan salah. Perbaikan yang sesuai ialah ...
+Catatan lima tahap adalah 3, 7, 11, 16, 19. Jumlah sebenarnya bertambah tetap dengan tambahan bilangan bulat dari 1 sampai 5, dan angka pertama antara 0 sampai 10. Tepat satu angka catatan salah. Manakah koreksi yang sesuai?
 
-A. tahap 1 menjadi 4; tambahan tetap 3
-B. tahap 5 menjadi 21; awal 3 dan tambahan tetap 4
-C. tahap 4 menjadi 15; awal 3 dan tambahan tetap 4
-D. tahap 3 menjadi 12; catatan lain tidak berubah
+- **A.** Tahap 1 seharusnya 4, dengan tambahan tetap 3.
+- **B.** Tahap 5 seharusnya 21, dengan tambahan tetap 4.
+- **C.** Tahap 4 seharusnya 15, dengan tambahan tetap 4.
+- **D.** Tahap 3 seharusnya 12, catatan lain tetap.
 
-**Kunci: C.** Selisih empat pasangan bertetangga pada catatan ialah 4, 4, 5, 3. Satu angka salah hanya dapat merusak paling banyak dua selisih, sehingga sedikitnya dua selisih harus menunjukkan tambahan benar yang sama. Satu-satunya nilai berulang pada daftar itu ialah 4. Awal 3 dan tambahan 4 memberi 3/7/11/15/19, tepat berbeda satu tempat dari catatan: tempat 4. Angka 3, 7, 11, 19 selaras pada awal yang sama, sedangkan mengubah satu tempat lain tidak menghilangkan seluruh pertentangan selisih.
+**Kunci: C.** Selisih yang tercatat 4, 4, 5, 3. Satu angka salah dapat mengubah paling banyak dua selisih. Jadi sedikitnya dua selisih benar sama; hanya empat yang muncul dua kali. Awal tiga dan tambahan empat membentuk 3,7,11,15,19, tepat satu berbeda pada tahap 4.
 
-## 63. Sulit
+## 63. Sulit — ID 44766
 
-Delapan kartu mempunyai dua jalur pola. Tempat GANJIL mulai 2 dan bertambah 3 pada setiap tempat ganjil berikutnya. Tempat GENAP mulai 16 dan berkurang 2 pada setiap tempat genap berikutnya. Angka pada tempat 1–8 digabung menurut urutan tempat. Jumlah seluruh delapan angka serta penilaian “barisan selalu membesar” ialah ...
+Pada posisi ganjil, angka dimulai 2 lalu bertambah 3 setiap posisi ganjil berikutnya. Pada posisi genap, angka dimulai 16 lalu berkurang 2 setiap posisi genap berikutnya. Susun keduanya menurut posisi 1–8. Berapa jumlah semua angka dan apakah setiap angka lebih besar dari angka sebelumnya?
 
-A. jumlah 26; hanya empat tempat ganjil yang dihitung
-B. jumlah 108; aturan genap juga menambah 3 dari 16
-C. jumlah 78; selalu membesar karena jalur ganjil membesar
-D. jumlah 78; klaim selalu membesar gagal, misalnya dari tempat 2 ke 3 turun 16 menjadi 5
+- **A.** Jumlah 26; hanya angka posisi ganjil yang termasuk pola.
+- **B.** Jumlah 108; setiap posisi genap ikut bertambah tiga.
+- **C.** Jumlah 78; selalu membesar karena pola ganjil bertambah.
+- **D.** Jumlah 78; tidak selalu membesar, misalnya posisi 2 ke 3 turun dari 16 menjadi 5.
 
-**Kunci: D.** Ganjil memberi 2/5/8/11, total 26. Genap memberi 16/14/12/10, total 52. Gabungannya 2/16/5/14/8/12/11/10, total 78. Pertumbuhan satu jalur tidak menjadikan semua perpindahan barisan gabungan membesar. Menilai aturan gabungan perlu menjaga kedua jalur serta posisi masing-masing.
+**Kunci: D.** Posisi ganjil 2,5,8,11 berjumlah 26; posisi genap 16,14,12,10 berjumlah 52. Total 78. Barisan gabungannya 2,16,5,14,8,12,11,10 tidak selalu naik.
 
-## 64. Sulit
+## 64. Sulit — ID 44768
 
-Tiga calon pola diulang dari tempat 1: P unit A–A–B, Q unit A–A–B–A, R unit A–A–B–B. Pemeriksa boleh membaca huruf pada tempat yang dipilih, tanpa kesalahan. Agar tahu satu calon yang dipakai pada SEMUA kemungkinan, rancangan pembacaan paling sedikit yang cukup ialah ...
+Tiga pita dibuat dengan mengulang unit dari kiri. P: AAB, Q: AABA, R: AABB. Huruf pada suatu posisi boleh diperiksa. Pilih pemeriksaan dengan jumlah posisi paling sedikit yang pasti dapat membedakan ketiga pita.
 
-A. baca tempat 4 dan 6; dua huruf bersama membedakan P/Q/R
-B. baca tempat 6 saja karena tempat lebih jauh otomatis membedakan semua pola
-C. baca tempat 4 saja; semua hasilnya pasti berbeda
-D. baca tempat 1 dan 2; dua tempat selalu cukup apa pun isinya
+- **A.** Posisi 4 dan 6.
+- **B.** Posisi 6 saja.
+- **C.** Posisi 4 saja.
+- **D.** Posisi 1 dan 2.
 
-**Kunci: A.** Tempat 4/6 memberi P=A/B, Q=A/A, R=B/A, tiga pasangan berbeda. Satu tempat hanya dapat memberi A atau B, dua hasil untuk tiga calon, sehingga tidak dapat menjamin pemisahan semuanya. Tempat 4 sendiri menyisakan P/Q sama; tempat 6 menyisakan Q/R sama. Dua tempat awal semuanya A/A sehingga tidak membantu membedakan.
+**Kunci: A.** P pada posisi 4/6 memberi A/B; Q A/A; R B/A. Ketiga pasangan berbeda. Satu posisi hanya memberikan dua kemungkinan huruf, sehingga tidak bisa membedakan tiga calon. Posisi 1/2 justru sama bagi semua.
 
-## 65. Sulit
+## 65. Sulit — ID 44770
 
-Sembilan tanda disalin A–B–A–A–B–B–A–B–A. Sumber memastikan pola mengulang satu unit TIGA tanda dari awal dan tepat SATU tanda salah salin. Semua tanda hanya A/B. Perbaikan tunggal yang memulihkan pola ialah ...
+Rangkaian sembilan tanda tersalin A–B–A–A–B–B–A–B–A. Sumbernya mengulang unit tepat tiga tanda dari awal, dengan satu salah salin. Koreksi mana memulihkan rangkaian?
 
-A. tempat 3 menjadi B, sehingga seluruh unit menjadi A–B–B
-B. tempat 8 menjadi A, sehingga unitnya A–A–A
-C. tempat 6 menjadi A, sehingga unitnya A–B–A
-D. tempat 4 menjadi B, sementara semua tanda lain tetap
+- **A.** Ganti tanda ketiga menjadi B; unitnya ABB.
+- **B.** Ganti tanda kedelapan menjadi A; unitnya AAA.
+- **C.** Ganti tanda keenam menjadi A; unitnya ABA.
+- **D.** Ganti tanda keempat menjadi B tanpa perubahan lain.
 
-**Kunci: C.** Kelompokkan posisi yang seharusnya sama: 1/4/7 semuanya A; 2/5/8 semuanya B; 3/6/9 adalah A/B/A. Dengan satu kesalahan, dua A pada kelompok terakhir memastikan B di tempat 6 yang salah. Memperbaikinya memberi ABA tiga kali. Memilih ABB memerlukan perubahan pada tempat 3 dan 9 sekaligus, bukan satu.
+**Kunci: C.** Posisi 1/4/7 sama-sama A, 2/5/8 sama-sama B, dan 3/6/9 adalah A/B/A. Karena hanya satu salah salin, B pada posisi 6 harus A. Hasilnya ABA diulang tiga kali.
 
-## 66. Sulit
+## 66. Sulit — ID 44772
 
-Penunjuk bergerak di lintasan melingkar A→B→C→D→A. Mulai A pada waktu 0. Tiap hitungan maju jumlah tempat yang SAMA, salah satu 1, 2, atau 3; tidak ada pilihan lain. Tiga catatan menyebut waktu 2 di C, waktu 3 di B, waktu 4 di A. Tepat SATU catatan salah. Jumlah langkah per hitungan serta pembetulan ialah ...
+Penunjuk model berangkat dari A pada hitungan nol dan mengikuti arah panah. 
 
+![Ilustrasi soal](gambar/66-lintasan-putar.png)
 
-![Ilustrasi soal](gambar/066-1.png)
+ Setiap hitungan maju tetap 1, 2, atau 3 tempat, tidak berubah selama permainan. Catatan: hitungan 2 di C, 3 di B, 4 di A. Tepat satu catatan salah. Berapa tempat penunjuk maju setiap hitungan dan catatan mana yang salah?
 
+- **A.** Maju 2 tempat; hitungan 3 seharusnya C.
+- **B.** Maju 3 tempat; hitungan 2 seharusnya A.
+- **C.** Maju 1 tempat; hitungan 3 seharusnya D.
+- **D.** Maju 1 tempat; hitungan 2 seharusnya A.
 
+**Kunci: C.** Maju satu memberi A/B/C/D/A, sehingga hanya catatan hitungan 3 yang salah. Maju dua memberi A/C/A/C/A, dua catatan salah. Maju tiga memberi A/D/C/B/A, semua catatan benar. Hanya maju satu memenuhi tepat satu kesalahan.
 
-A. maju 2 tempat; waktu 3 tetap B
-B. maju 3 tempat; catatan waktu 2 seharusnya A
-C. maju 1 tempat; catatan waktu 3 seharusnya D
-D. maju 1 tempat; waktu 2 seharusnya A
-
-**Kunci: C.** Jika maju 1, lintasannya A/B/C/D/A: waktu 2 C benar, 3 B salah seharusnya D, 4 A benar. Jika maju 2, lintasan A/C/A/C/A membuat dua catatan salah. Jika maju 3, lintasan A/D/C/B/A membuat ketiganya benar. Hanya maju 1 memenuhi tepat satu salah, jadi bukan memilih aturan yang cocok dengan paling banyak catatan tanpa memperhatikan batas kesalahan.
-
-## 67. Sulit
+## 67. Sulit — ID 44774
 
 Mulai catatan A. Tiap tahap baru menyalin SELURUH catatan lama, menambahkan satu B, lalu menyalin seluruh catatan lama sekali lagi. Semua tahap disimpan, termasuk awal. Setelah TIGA tahap perubahan, banyak B pada hasil terakhir dan jumlah B bila semua empat catatan disatukan ialah ...
 
-A. hasil terakhir 11 B; seluruh catatan 11 B
-B. hasil terakhir 3 B; seluruh catatan 6 B
-C. hasil terakhir 7 B; seluruh catatan juga hanya 7 B
-D. hasil terakhir 7 B; seluruh catatan bersama 11 B
+- **A.** hasil terakhir 11 B; seluruh catatan 11 B
+- **B.** hasil terakhir 3 B; seluruh catatan 6 B
+- **C.** hasil terakhir 7 B; seluruh catatan juga hanya 7 B
+- **D.** hasil terakhir 7 B; seluruh catatan bersama 11 B
 
 **Kunci: D.** Banyak B berawal 0. Tiap perubahan memberi dua kali B lama ditambah satu: 1, lalu 3, lalu 7. Hasil terakhir mempunyai 7. Empat catatan terpisah memuat 0+1+3+7=11 B karena tahap lama tetap disimpan. Menyalin catatan tidak hanya menambahkan B baru; seluruh B lama juga tersalin dua kali.
 
-## 68. Sulit
+## 68. Sulit — ID 44776
 
 Permainan mulai 3 keping A dan 0 B. Satu langkah boleh menukar 1 A menjadi 2 B, atau sebaliknya 2 B menjadi 1 A. Tidak ada langkah lain. Teman mengusulkan akhir 2 A dan 3 B karena jumlah keping boleh bertambah. Penilaian yang tepat ialah ...
 
-A. tidak dapat dicapai karena B tidak pernah boleh muncul
-B. dapat dicapai dengan dua pertukaran maju lalu satu mundur
-C. tidak dapat dicapai; semua keadaan yang mungkin hanya 3 A/0 B, 2 A/2 B, 1 A/4 B, 0 A/6 B
-D. dapat dicapai karena aturan tidak menetapkan jumlah total keping harus tetap
+- **A.** tidak dapat dicapai karena B tidak pernah boleh muncul
+- **B.** dapat dicapai dengan dua pertukaran maju lalu satu mundur
+- **C.** tidak dapat dicapai; semua keadaan yang mungkin hanya 3 A/0 B, 2 A/2 B, 1 A/4 B, 0 A/6 B
+- **D.** dapat dicapai karena aturan tidak menetapkan jumlah total keping harus tetap
 
 **Kunci: C.** Beri nilai 2 pada A dan 1 pada B. Setiap pertukaran mempertahankan nilai total 6. Batas jumlah bulat tak negatif memberi A/B=3/0, 2/2, 1/4, 0/6, semuanya dapat dicapai dengan pertukaran maju. Tujuan 2/3 bernilai 7, jadi bukan salah satu keadaan. Jumlah keping biasa memang berubah, tetapi ada hubungan lain yang tetap.
 
-## 69. Sulit
+## 69. Sulit — ID 44778
 
-Mesin pasti salah satu P: dua kali masukan tambah 3; Q: tiga kali masukan tambah 1; R: masukan tambah 5. Hanya masukan 1, 3, 4 yang boleh diuji; masukan boleh diulang. Tiap uji menghasilkan satu angka, tetapi PALING BANYAK SATU catatan hasil boleh salah menjadi angka lain. Agar calon mesin tetap dapat dikenali pada semua kemungkinan kesalahan, jumlah uji paling sedikit ialah ...
+Mesin merupakan salah satu dari tiga calon: P menggandakan angka lalu menambah 3; Q mengalikan angka dengan 3 lalu menambah 1; R menambah 5. Angka uji hanya 1, 3, atau 4, boleh diulang. Paling banyak satu catatan hasil salah. Berapa uji minimum yang menjamin aturan mesin dapat dikenali?
 
-A. 1 uji karena tiga mesin selalu memberi angka berbeda
-B. tidak mungkin dikenali berapa pun uji karena satu catatan boleh salah
-C. 3 uji; misalnya masukan 1, 3, 4, lalu cocokkan aturan pada sedikitnya dua catatan
-D. 2 uji karena jika hasilnya tidak sepakat pasti catatan kedua salah
+- **A.** 1 uji karena hasil ketiga calon selalu berbeda pada setiap masukan yang boleh diuji.
+- **B.** 2 uji karena jika dua hasil berbeda, catatan kedua pasti salah.
+- **C.** 3 uji; misalnya 1, 3, 4, kemudian pilih aturan yang sesuai sedikitnya dua hasil.
+- **D.** Tidak mungkin dikenali dengan jumlah uji berapa pun.
 
-**Kunci: C.** Pada setiap masukan yang diizinkan, ketiga mesin memberi hasil berbeda: untuk 1 ialah 5/4/6, untuk 3 ialah 9/10/8, untuk 4 ialah 11/13/9. Tiga uji menyisakan sedikitnya dua catatan benar yang menunjuk mesin sama, sedangkan satu mesin lain hanya dapat cocok pada satu catatan yang salah. Dengan dua uji yang menunjuk mesin berbeda, tiap calon masih mungkin satu benar dan satu salah, sehingga belum menjamin. Satu uji juga dapat salah.
+**Kunci: C.** Untuk masukan 1, prediksi P/Q/R adalah 5/4/6; untuk 3 adalah 9/10/8; untuk 4 adalah 11/13/9. Setiap masukan membedakan calon jika hasil benar. Tiga uji menjamin dua benar, sehingga satu calon cocok sedikitnya dua. Dengan dua uji, dua calon bisa masing-masing cocok satu hasil; belum bisa memastikan.
 
-## 70. Sulit
+## 70. Sulit — ID 44780
 
-Dua kotak mulai berisi A=1 dan B=2 keping. Pada tiap tahap, pilih tepat SATU kotak lalu tambah 2 keping ke kotak itu. Empat tahap dilakukan. Tim ingin selisih isi akhir sekecil mungkin. Selisih minimum, isi akhir, dan banyak urutan pilihan yang mencapainya ialah ...
+Wadah A mulai dengan satu keping, B dua keping. Pada setiap langkah, pilih salah satu wadah dan tambahkan dua keping ke dalamnya. Lakukan empat langkah. Berapa selisih isi akhir minimum, isi kedua wadah, dan jumlah urutan pilihan yang mencapai minimum?
 
-A. selisih 0, akhir sama banyak karena empat tahap selalu dapat dibagi rata
-B. selisih 1, akhir A 5/B 6, hanya satu urutan A–B–A–B
-C. selisih 1, akhir A 5/B 6, dengan 6 urutan pilihan
-D. selisih 3, akhir A 7/B 4, dengan 4 urutan sebagai hasil paling seimbang
+- **A.** Selisih 0, kedua wadah sama banyak.
+- **B.** Selisih 1, A=5 dan B=6; hanya urutan ABAB.
+- **C.** Selisih 1, A=5 dan B=6; ada 6 urutan.
+- **D.** Selisih 3, A=7 dan B=4; ada 4 urutan.
 
-**Kunci: C.** Jika A dipilih 0, 1, 2, 3, atau 4 kali, isi A masing-masing 1, 3, 5, 7, 9 sedangkan B 10, 8, 6, 4, 2. Selisihnya 9, 5, 1, 3, 7. Minimum 1 hanya saat A dipilih dua kali, akhir 5/6. Dua pilihan A pada empat tempat dapat berada di 1/2, 1/3, 1/4, 2/3, 2/4, 3/4: enam urutan. Membagi banyak pilihan sama tidak menghapus selisih awal satu keping.
+**Kunci: C.** A dapat dipilih nol sampai empat kali, memberi pasangan isi 1/10, 3/8, 5/6, 7/4, 9/2. Selisih terkecil satu diperoleh saat A dipilih tepat dua kali. Letak dua pilihan A di antara empat langkah ada enam; dua langkah sisanya B.
 
-## 71. Sulit
+## 71. Sulit — ID 44782
 
 Pita dibuat dalam kelompok memanjang: kelompok 1 satu merah, kelompok 2 dua biru, kelompok 3 tiga merah, kelompok 4 empat biru, dan seterusnya. Banyak manik kelompok bertambah satu, warna kelompok ganjil merah dan genap biru. Pada 22 manik PERTAMA, warna manik ke 22 serta jumlah merah/biru ialah ...
 
-A. biru; 9 merah dan 13 biru
-B. merah; 10 merah dan 12 biru
-C. biru; 11 merah dan 11 biru
-D. merah; 16 merah dan 6 biru
+- **A.** biru; 9 merah dan 13 biru
+- **B.** merah; 10 merah dan 12 biru
+- **C.** biru; 11 merah dan 11 biru
+- **D.** merah; 16 merah dan 6 biru
 
 **Kunci: B.** Enam kelompok pertama memakai 1+2+3+4+5+6=21 manik. Merah kelompok 1/3/5 berjumlah 9; biru 2/4/6 berjumlah 12. Manik ke 22 adalah awal kelompok 7 berwarna merah, sehingga merah menjadi 10 dan biru tetap 12. Menganggap warna bergantian tiap manik akan mengabaikan panjang kelompok yang berubah.
 
-## 72. Sulit
+## 72. Sulit — ID 44784
 
 Kartu angka mengikuti aturan: bila genap, dibagi 2; bila ganjil, ditambah 3. Aturan terus dipakai, dan berhenti bila mencapai 1. Hanya angka AWAL 1 sampai 9 yang diselidiki; hasil antara boleh lebih dari 9. Teman berkata semua awal pasti akhirnya mencapai 1. Daftar lengkap awal yang membantahnya ialah ...
 
-A. 2, 4, 8
-B. 3, 6, 9
-C. 3 dan 6 saja
-D. semua awal ganjil 1/3/5/7/9
+- **A.** 2, 4, 8
+- **B.** 3, 6, 9
+- **C.** 3 dan 6 saja
+- **D.** semua awal ganjil 1/3/5/7/9
 
 **Kunci: B.** Awal 3 berputar 3→6→3, dan 6 masuk putaran sama. Awal 9→12→6→3 juga masuk sana. Awal 1 sudah selesai; 2→1, 4→2→1, 8→4→2→1, 5→8, 7→10→5 kemudian sampai 1. Jadi hanya 3/6/9 pada cakupan awal yang diberikan. Putaran tidak boleh ditulis sebagai sekadar belum cukup lama mencoba; keadaan yang sama akan mengulang aturan yang sama.
 
-## 73. Sulit
+## 73. Sulit — ID 44786
 
-Delapan belas tanda pertama dibuat dengan mengulang A–B–A–C dari tempat 1. Sesudah selesai, SEMUA B dihapus; A/C tetap berurutan dan tidak digabung walau sama. Banyak tanda tersisa beserta jumlah A dan C ialah ...
+Delapan belas tanda dibentuk dengan mengulang ABAC dari awal. Setelah selesai, semua B dihapus; tanda lain tetap pada urutan semula dan tidak digabung. Berapa tanda tersisa serta banyak A dan C?
 
-A. 14 tanda: 10 A dan 4 C
-B. 12 tanda: 8 A dan 4 C
-C. 13 tanda: 9 A dan 4 C
-D. 13 tanda: 8 A dan 5 C
+- **A.** 14 tanda: 10 A dan 4 C.
+- **B.** 12 tanda: 8 A dan 4 C.
+- **C.** 13 tanda: 9 A dan 4 C.
+- **D.** 13 tanda: 8 A dan 5 C.
 
-**Kunci: C.** Enam belas tempat memuat empat unit lengkap, masing-masing 2 A/1 B/1 C, jadi 8 A/4 B/4 C. Dua tempat berikut A/B menambah 1 A/1 B. Sebelum hapus ada 9 A/5 B/4 C; menghapus lima B menyisakan 13 dengan 9 A/4 C. Panjang bukan kelipatan empat perlu menyertakan potongan unit terakhir.
+**Kunci: C.** Enam belas tanda pertama adalah empat unit lengkap, berisi delapan A, empat B, empat C. Dua tanda terakhir A dan B. Setelah kelima B dihapus, tersisa sembilan A dan empat C, total 13.
 
-## 74. Sulit
+## 74. Sulit — ID 44788
 
-Empat tanda memakai A/B. Aturannya pada SETIAP tiga tempat berurutan harus ada kedua jenis, sehingga AAA dan BBB dilarang. Seseorang mengira empat tempat pasti berisi tepat dua A dan dua B. Daftar SEMUA contoh tandingan sepanjang empat tanda yang tetap menaati aturan ialah ...
+Suatu kata terdiri atas empat huruf A atau B. Setiap tiga huruf berturut-turut wajib memuat A dan B, sehingga AAA dan BBB dilarang. Rina mengira setiap kata yang sah pasti memiliki dua A dan dua B. Daftar contoh tandingan lengkap yang memenuhi aturan adalah ...
 
-A. AABA, ABAA, BABB, BBAB
-B. AAAB dan BBBA
-C. AABB dan BBAA
-D. AABA saja
+- **A.** AABA, ABAA, BABB, BBAB.
+- **B.** AAAB dan BBBA.
+- **C.** AABB dan BBAA.
+- **D.** AABA saja.
 
-**Kunci: A.** Untuk tiga A/satu B, B di ujung memberi AAAB atau BAAA yang memuat AAA, dilarang. B di tempat 2/3 memberi ABAA/AABA yang sah. Dengan menukar A/B, muncul BABB/BBAB untuk satu A/tiga B. Empat sama jenis dilarang; dua-dua justru bukan tandingan. Jadi empat kata pada kunci adalah semua tandingan yang memenuhi syarat, bukan semua kata yang tidak seimbang.
+**Kunci: A.** Tiga A dan satu B dapat sah jika B di posisi kedua atau ketiga: ABAA dan AABA. Tukar A dengan B untuk mendapat BABB dan BBAB. Empat huruf sama tidak sah, sedangkan dua-dua bukan tandingan. Maka tepat empat contoh tersebut.
 
-## 75. Sulit
+## 75. Sulit — ID 44790
 
 Delapan tanda memakai A/B. Setiap jendela TIGA tempat berturutan harus memuat tepat dua A dan satu B. Tidak ada aturan lain tentang tempat awal. Banyak A pada seluruh delapan tanda masih mungkin ...
 
-A. tepat 6 karena setiap tiga selalu dua A
-B. 4 atau 7 karena jenis tanda hanya dua
-C. tepat 5 karena delapan bukan kelipatan tiga
-D. 5 atau 6, bergantung awal unit
+- **A.** tepat 6 karena setiap tiga selalu dua A
+- **B.** 4 atau 7 karena jenis tanda hanya dua
+- **C.** tepat 5 karena delapan bukan kelipatan tiga
+- **D.** 5 atau 6, bergantung awal unit
 
 **Kunci: D.** Bandingkan kelompok tempat 1–3 dengan 2–4: dua tempat bersama sama, sehingga tanda 1 harus sama 4. Dengan cara sama, setiap tanda mengulang sesudah tiga tempat. Unit awal hanya AAB, ABA, atau BAA. Delapan tanda menjadi AABAABAA dengan 6 A, ABAABAAB dengan 5 A, atau BAABAABA dengan 5 A. Jadi jumlah A masih 5 atau 6. Kelompok tiga tempat yang bertumpang tindih tidak langsung memaksa perbandingan jumlah dua banding satu pada potongan yang bukan kelipatan tiga.
 
-## 76. Sulit
+## 76. Sulit — ID 44792
 
-Tahap bernomor n memakai dua tangga keping. Tangga kiri mempunyai baris 1, 2, ..., n keping. Tangga kanan mempunyai baris 0, 1, ..., n−1; baris 0 memang kosong. Tidak ada keping bertumpuk. Nomor tahap antara 1 dan 6. Sebuah foto memuat total 25 keping. Nomor tahap, banyak keping kiri/kanan, dan total tahap berikut ialah ...
+Tahap ke-n terdiri atas tangga kiri dengan baris 1, 2, hingga n keping dan tangga kanan 0, 1, hingga n−1 keping. Baris nol kosong. 
 
-A. tahap 5, kiri 15/kanan 10; tahap 6 total 36
-B. tahap 6, kiri 15/kanan 10; tahap 7 total 49
-C. tahap 4, kiri 15/kanan 10; tahap 5 total 25
-D. tahap 5, kiri 10/kanan 15; tahap 6 total 30
+![Ilustrasi soal](gambar/revisi-logika3-pola-076-v1.png)
 
-**Kunci: A.** Pasangkan baris kiri terpendek dengan kanan terpanjang, lalu baris berikutnya dengan urutan kanan berlawanan. Tiap pasangan memuat keping sebanyak nomor tahap, dan banyak pasangan juga sama dengan nomor tahap. Total tahap 1–6 ialah 1/4/9/16/25/36, jadi 25 berarti tahap 5. Kiri 1+2+3+4+5=15, kanan 0+1+2+3+4=10. Tahap 6 kiri 21/kanan 15 total 36. Struktur menjelaskan hubungan total, bukan menebak kelanjutan tanpa aturan.
+ Suatu tahap memiliki total 25 keping. Jika tahap itu berada dalam tahap 1 sampai 6, berapa nomor tahap, isi kiri dan kanan serta total tahap berikut?
 
-## 77. Sulit
+- **A.** Tahap 5, kiri 15 dan kanan 10; tahap 6 total 36.
+- **B.** Tahap 6, kiri 15 dan kanan 10; tahap 7 total 49.
+- **C.** Tahap 4, kiri 15 dan kanan 10; tahap 5 total 25.
+- **D.** Tahap 5, kiri 10 dan kanan 15; tahap 6 total 30.
+
+**Kunci: A.** Jika baris kiri terpendek dipasangkan dengan baris kanan terpanjang, setiap pasangan punya n keping dan ada n pasangan. Total tahap 1–6 adalah 1,4,9,16,25,36. Tahap 5 berarti kiri 1+2+3+4+5=15 dan kanan 0+1+2+3+4=10. Total tahap 6 adalah 36.
+
+## 77. Sulit — ID 44794
 
 Sembilan kartu angka mengisi petak 3×3. Setiap KOLOM mempunyai 1, 2, 3 sekali masing-masing. Jumlah pada SETIAP BARIS harus 6. Klaim “setiap baris pasti juga mempunyai 1, 2, 3” pada batas ini ...
 
-A. salah; contoh satu baris 2/2/2 pasti dapat dilengkapi dua baris lainnya berjumlah 6
-B. salah karena jumlah 6 tidak pernah dapat dibuat dari 1, 2, 3
-C. benar hanya karena baris dan kolom selalu sama pada semua susunan angka
-D. benar; baris 2/2/2 akan memaksa dua baris lain berisi hanya 1/3 yang jumlah tiganya ganjil, bukan 6
+- **A.** salah; contoh satu baris 2/2/2 pasti dapat dilengkapi dua baris lainnya berjumlah 6
+- **B.** salah karena jumlah 6 tidak pernah dapat dibuat dari 1, 2, 3
+- **C.** benar hanya karena baris dan kolom selalu sama pada semua susunan angka
+- **D.** benar; baris 2/2/2 akan memaksa dua baris lain berisi hanya 1/3 yang jumlah tiganya ganjil, bukan 6
 
 **Kunci: D.** Tiga angka dari 1–3 berjumlah 6 dapat berupa 1/2/3 dalam suatu urutan atau 2/2/2. Jika satu baris semuanya 2, tiap kolom menyisakan 1/3 untuk dua baris lain. Tiap baris sisa mempunyai tiga bilangan ganjil, jumlahnya ganjil, sehingga tidak mungkin 6. Maka bentuk 2/2/2 gugur dan semua baris berisi 1/2/3. Alasan memakai dua batas bersama, bukan menganggap sifat kolom otomatis menjadi sifat baris pada setiap persoalan.
 
-## 78. Sulit
+## 78. Sulit — ID 44796
 
-Spanduk mempunyai 7 kolom. Pada baris 1, hitam di kolom 1/4/7 dan sisanya putih. Tiap baris berikut menggeser pola tempat hitam SATU kolom ke kanan dalam siklus tiga: baris 2 hitam 2/5, baris 3 hitam 3/6, baris 4 kembali 1/4/7, dan seterusnya. Agar SETIAP kolom mempunyai sedikitnya dua hitam, banyak baris minimum serta jumlah hitam seluruhnya ialah ...
+Sebuah gambar kisi mempunyai tujuh kolom. Baris 1 mewarnai kolom 1,4,7 hitam; baris 2 kolom 2,5; baris 3 kolom 3,6. Pola tiga baris ini terus berulang. Berapa baris minimum agar setiap kolom mempunyai sedikitnya dua petak hitam, dan berapa jumlah petak hitam seluruhnya?
 
-A. 7 baris, 17 hitam
-B. 5 baris, 14 hitam
-C. 6 baris, 14 hitam
-D. 6 baris, 12 hitam
+- **A.** 7 baris, 17 hitam.
+- **B.** 5 baris, 14 hitam.
+- **C.** 6 baris, 14 hitam.
+- **D.** 6 baris, 12 hitam.
 
-**Kunci: C.** Tiap tiga baris memberi satu hitam pada setiap kolom. Lima baris baru mengulang dua jenis baris, sehingga kolom 3/6 masih hanya satu hitam. Enam baris memberi dua pada seluruh 7 kolom: total 14. Jumlah hitam per tiga baris 3+2+2=7, dua kelompok menjadi 14. Baris lebih banyak mungkin juga memenuhi, tetapi bukan minimum.
+**Kunci: C.** Tiga baris memberi satu hitam pada setiap kolom. Lima baris belum memberi dua hitam pada kolom 3 dan 6. Enam baris menyelesaikan dua siklus; setiap siklus memuat 3+2+2=7 hitam, total 14.
 
-## 79. Sulit
+## 79. Sulit — ID 44798
 
 Dua persegi panjang dibuat dari petak satuan, sisi-sisinya bilangan bulat 1 sampai 4. Panjang dan lebar yang tertukar dianggap bentuk sama. Seseorang menyebut luas sama pasti keliling sama. Luas PALING KECIL yang memberi dua bentuk berbeda sebagai contoh tandingan ialah ...
 
-A. 4 petak: bentuk 1×4 dan 2×2 keduanya berkeliling 8
-B. 3 petak: bentuk 1×3 dan 1×2 mempunyai luas sama
-C. 2 petak: bentuk 1×2 dan 2×1 dianggap dua bentuk berbeda
-D. 4 petak: bentuk 1×4 berkeliling 10 dan 2×2 berkeliling 8
+- **A.** 4 petak: bentuk 1×4 dan 2×2 keduanya berkeliling 8
+- **B.** 3 petak: bentuk 1×3 dan 1×2 mempunyai luas sama
+- **C.** 2 petak: bentuk 1×2 dan 2×1 dianggap dua bentuk berbeda
+- **D.** 4 petak: bentuk 1×4 berkeliling 10 dan 2×2 berkeliling 8
 
 **Kunci: D.** Luas 1 hanya 1×1; luas 2 hanya 1×2; luas 3 hanya 1×3, jika pertukaran sisi dianggap sama. Luas 4 dapat 1×4 atau 2×2. Kelilingnya 2×(1+4)=10 dan 2×(2+2)=8, berbeda. Jadi 4 minimal. Contoh tandingan harus memiliki luas benar-benar sama, keliling berbeda, serta tidak hanya menukar orientasi bentuk yang sama.
 
-## 80. Sulit
+## 80. Sulit — ID 44800
 
 Delapan manik disusun berderet: 5 merah dan 3 biru. Ujung pertama dan terakhir wajib merah. Semua manik warna sama tidak dibedakan. Tim ingin pasangan MERAH–MERAH yang berdampingan sesedikit mungkin; dalam RRR ada dua pasangan seperti itu. Nilai minimum serta banyak susunan warna yang mencapainya ialah ...
 
-A. 0 pasangan, dengan 1 susunan
-B. 1 pasangan, dengan 6 susunan
-C. 2 pasangan, dengan 4 susunan
-D. 1 pasangan merah–merah, dengan 4 susunan
+- **A.** 0 pasangan, dengan 1 susunan
+- **B.** 1 pasangan, dengan 6 susunan
+- **C.** 2 pasangan, dengan 4 susunan
+- **D.** 1 pasangan merah–merah, dengan 4 susunan
 
 **Kunci: D.** Tiga biru dapat memisahkan merah menjadi paling banyak empat kelompok. Lima merah dalam empat kelompok memaksa sedikitnya satu kelompok berisi dua, jadi minimal satu pasangan RR. Itu tercapai dengan biru terpisah dan ukuran empat kelompok merah 2/1/1/1 dalam empat urutan: RRBRBRBR, RBRRBRBR, RBRBRRBR, RBRBRBRR. Masing-masing berawal/akhir merah. Jika biru berdampingan, kelompok merah lebih sedikit sehingga pasangan RR bertambah.
 
-## 81. Sulit
+## 81. Sulit — ID 44802
 
-Satu angka masukan 0 sampai 10 diolah dengan dua cara. Cara P menambah 2 lalu menggandakan; cara Q menggandakan lalu menambah 2. Teman mengira urutan boleh ditukar karena kedua cara memakai tindakan sama. Kesimpulan yang benar untuk seluruh masukan itu ialah ...
+Untuk masukan bilangan 0 sampai 10, mesin P menambah 2 lalu menggandakan hasilnya. Mesin Q menggandakan dulu lalu menambah 2. Apakah menukar urutan tindakan mengubah hasil?
 
-A. P selalu 4 lebih besar daripada Q
-B. kedua hasil selalu sama karena jenis tindakannya sama
-C. hanya masukan 0 yang membuat hasil sama
-D. hasil P selalu 2 lebih besar daripada Q; tidak ada masukan yang menyamakan hasilnya
+- **A.** P selalu 4 lebih besar daripada Q.
+- **B.** Kedua hasil selalu sama karena tindakannya sama.
+- **C.** Hanya masukan 0 yang membuat kedua hasil sama.
+- **D.** P selalu 2 lebih besar daripada Q; tidak ada masukan dalam rentang itu yang membuat hasil sama.
 
-**Kunci: D.** Pada P, dua tambahan itu juga digandakan: hasil sama dengan dua kali masukan ditambah 4. Q hanya menambah 2 sesudah menggandakan. Jadi P mempunyai tambahan 2 lagi dibanding Q untuk masukan mana pun. Misalnya 0 memberi 4 dan 2, bukan sama. Penjelasan mengikuti struktur tindakan, bukan hanya mengecek satu contoh kemudian menganggap cukup.
+**Kunci: D.** Pada P, tambahan dua juga digandakan, menghasilkan dua kali masukan ditambah empat. Pada Q, tambahan setelah penggandaan hanya dua. Selisih hasil selalu dua, berapa pun masukan yang diizinkan.
 
-## 82. Sulit
+## 82. Sulit — ID 44804
 
-Pita dibuat dengan mengulang unit dua merah lalu tiga biru. Sebelum mulai, boleh disediakan sejumlah manik BIRU saja sebagai awalan. Pembuat ingin pada SETIAP saat sesudah menambahkan manik, banyak biru tidak pernah kurang daripada merah, berapa pun unit utuh yang diteruskan. Banyak biru awalan paling sedikit ialah ...
+Pita dibuat dengan mengulang dua manik merah lalu tiga manik biru. Sebelum mulai, boleh diletakkan beberapa manik biru sebagai awalan. Berapa biru paling sedikit yang diperlukan agar sesudah penambahan manik mana pun jumlah biru tidak pernah lebih sedikit daripada merah?
 
-A. 2 manik biru
-B. 0 manik
-C. 3 manik biru
-D. 1 manik
+- **A.** 2 manik biru.
+- **B.** 0 manik.
+- **C.** 1 manik biru.
+- **D.** 3 manik biru.
 
-**Kunci: A.** Pada dua langkah awal unit pertama sudah ditambahkan dua merah sebelum biru baru muncul, sehingga perlu sedikitnya dua biru awalan. Dua cukup: selisih biru−merah paling kecil pada akhir dua merah pertama adalah 0, lalu tiga biru menaikkannya 3. Setiap unit utuh menambah selisih satu, sehingga titik terendah unit berikut tidak lebih buruk. Alasan satu unit beserta perubahan selisih menjangkau seluruh pengulangan, bukan hanya contoh beberapa unit.
+**Kunci: A.** Dua merah pertama datang sebelum ada tambahan biru, sehingga minimal dua biru awal diperlukan. Sesudah dua merah, jumlahnya sama, kemudian tiga biru menaikkan selisih. Setiap unit utuh menambah selisih biru terhadap merah sebanyak satu, jadi unit berikutnya juga selalu dapat dijalankan.
 
-## 83. Sulit
+## 83. Sulit — ID 44806
 
-Awalnya satu manik merah. Tiap tahap terlebih dahulu menukar warna SEMUA manik lama: merah menjadi biru, biru menjadi merah; lalu menambah SATU manik merah di ujung kanan. Urutan manik lama tidak berubah. Sebuah tahap mempunyai 7 merah dan 7 biru. Tahap perubahan yang sudah dilakukan, warna manik pertama, dan warna terakhir ialah ...
+Awalnya ada satu simbol merah. Pada setiap tahap, semua simbol lama serentak ditukar warnanya: merah menjadi biru dan biru menjadi merah. Kemudian satu simbol merah baru ditambahkan di kanan. Pada suatu tahap terdapat tujuh merah dan tujuh biru. Berapa tahap perubahan sudah dilakukan, dan apa warna simbol pertama serta terakhir?
 
-A. 13 tahap; pertama biru dan terakhir merah
-B. 14 tahap; pertama merah dan terakhir biru
-C. 13 tahap; pertama merah karena manik awal merah
-D. 7 tahap; kedua ujung biru
+- **A.** 13 tahap; pertama biru, terakhir merah.
+- **B.** 14 tahap; pertama merah, terakhir biru.
+- **C.** 13 tahap; pertama merah, terakhir merah.
+- **D.** 7 tahap; pertama biru, terakhir biru.
 
-**Kunci: A.** Tiap tahap menambah satu manik. Empat belas manik berasal dari 1 awal ditambah 13 tahap. Manik awal ditukar warna 13 kali, ganjil, sehingga kini biru. Manik terakhir baru ditambahkan pada tahap terakhir dan berwarna merah. Rangkaian selalu selang-seling karena pembalikan warna lama disambung merah di kanan; pada panjang genap 14 memang 7/7. Jumlah warna sama tidak berarti tahapnya sama dengan banyak merah.
+**Kunci: A.** Dari satu simbol awal, 14 simbol berarti 13 penambahan. Simbol pertama telah berganti warna 13 kali, jadi biru. Simbol terakhir selalu baru ditambahkan sebagai merah. Pergantian serentak dan merah tambahan membuat susunan tetap berselang-seling, sehingga 14 simbol memang dapat berisi tujuh dari tiap warna.
 
-## 84. Sulit
+## 84. Sulit — ID 44808
 
 Pita mengulang A–B–A–C dari tempat 1. Sebuah potongan dimulai persis tempat 1 dan berakhir paling lambat tempat 20. Diketahui memuat 4 B dan 3 C, serta tanda terakhir B. Banyak tanda seluruhnya dan banyak A ialah ...
 
-A. 15 tanda dan 8 A
-B. 16 tanda dan 8 A
-C. 14 tanda dan 7 A
-D. 14 tanda dan 6 A
+- **A.** 15 tanda dan 8 A
+- **B.** 16 tanda dan 8 A
+- **C.** 14 tanda dan 7 A
+- **D.** 14 tanda dan 6 A
 
 **Kunci: C.** Tiga unit utuh berisi 6 A/3 B/3 C, panjang 12. Untuk B keempat perlu sampai tempat 14: tambahan A/B. Sebelum C keempat di 16, panjang masih bisa 14 atau 15 jika hanya melihat jumlah B/C. Syarat tanda terakhir B memilih 14, bukan 15 yang A. Maka A=6+1=7. Tiga petunjuk jumlah B, jumlah C, dan tanda akhir perlu dipakai bersama.
 
-## 85. Sulit
+## 85. Sulit — ID 44810
 
 Barisan mulai 1. Biasanya menambah 2. Mulai pada salah satu tempat 4, 5, atau 6, tambahan berubah menjadi 5 dan tetap 5 sesudahnya. Yang dimaksud tempat perubahan adalah tempat pertama yang diperoleh lewat tambahan 5. Catatan memastikan tempat 3 bernilai 5 dan tempat 6 bernilai 17. Tempat perubahan, angka tempat 4, dan tempat 7 ialah ...
 
-A. berubah di tempat 6; tempat 4=7 dan tempat 7=22
-B. berubah di tempat 5; tempat 4=7 dan tempat 7=22
-C. tidak ada calon perubahan yang cocok dengan 17
-D. berubah di tempat 4; tempat 4=10 dan tempat 7=25
+- **A.** berubah di tempat 6; tempat 4=7 dan tempat 7=22
+- **B.** berubah di tempat 5; tempat 4=7 dan tempat 7=22
+- **C.** tidak ada calon perubahan yang cocok dengan 17
+- **D.** berubah di tempat 4; tempat 4=10 dan tempat 7=25
 
 **Kunci: B.** Tanpa perubahan, tempat 6 bernilai 11 dari 1+5×2. Hasil 17 lebih 6; setiap tambahan yang diganti dari 2 menjadi 5 menambah 3, sehingga ada dua tambahan 5 sampai tempat 6. Keduanya terjadi menuju tempat 5 dan 6, jadi perubahan mulai 5. Tempat 4 masih 5+2=7. Tempat 7 sesudah 17 bertambah 5 menjadi 22. Calon mulai 4 memberi 20 pada 6, mulai 6 memberi 14, bukan 17.
 
-## 86. Sulit
+## 86. Sulit — ID 44812
 
 Delapan tanda terdiri dari 4 A dan 4 B. Tanda pertama A. Saat dibaca dari kiri ke kanan, warna berganti tepat TIGA kali; misalnya AABBA mempunyai dua pergantian. Berapa susunan berbeda yang memenuhi?
 
-A. 6 susunan
-B. 3 susunan
-C. 12 susunan
-D. 9 susunan
+- **A.** 6 susunan
+- **B.** 3 susunan
+- **C.** 12 susunan
+- **D.** 9 susunan
 
 **Kunci: D.** Tiga pergantian dari awal A membentuk tepat empat kelompok: A, B, A, B. Dua kelompok A harus membagi empat A menjadi 1/3, 2/2, atau 3/1: tiga pilihan. Dua kelompok B juga tiga pilihan yang sama. Semua panjang positif, jadi 3×3=9 susunan dan semuanya tepat tiga pergantian. Yang dihitung pergantian di batas kelompok, bukan banyak pasangan AB saja.
 
-## 87. Sulit
+## 87. Sulit — ID 44814
 
-Delapan tanda disalin R–B–R–B–B–B–R–R. R berarti merah, B biru. Rancangan wajib sama bila dibaca dari kiri atau kanan dan tetap mempunyai 4 R/4 B. Satu perbaikan mengganti warna satu tempat, tanpa memindah tanda. Banyak perubahan paling sedikit beserta SEMUA hasil dengan jumlah minimum itu ialah ...
+Delapan simbol merah (R) atau biru (B) tersalin RBRBBBRR. Hasil yang diinginkan harus sama ketika dibaca dari kiri atau kanan dan memiliki empat R serta empat B. Satu perbaikan mengganti satu warna tanpa menggeser simbol. Berapa perubahan minimum dan semua hasil pada minimum tersebut?
 
-A. 2 perubahan; hanya R–R–B–B–B–B–R–R
-B. 0 perubahan karena jumlah R/B sudah sama
-C. 1 perubahan; cukup memperbaiki satu pasangan ujung
-D. 2 perubahan; R–R–B–B–B–B–R–R atau R–B–R–B–B–R–B–R
+- **A.** 2 perubahan: RRBBBBRR saja.
+- **B.** 0 perubahan karena jumlah R/B sudah sama.
+- **C.** 1 perubahan, cukup memperbaiki pasangan posisi 2 dan 7.
+- **D.** 2 perubahan: RRBBBBRR atau RBRBBRBR.
 
-**Kunci: D.** Pasangan cermin 1/8 sudah RR dan 4/5 sudah BB. Pasangan 2/7 ialah B/R dan 3/6 R/B, keduanya perlu sedikitnya satu perubahan: minimum dua. Agar tetap empat R, satu pasangan rusak harus menjadi RR dan yang lain BB. Dua pilihan itu menghasilkan RRBBBBRR atau RBRBBRBR. Mengubah kedua pasangan menjadi warna sama melanggar jumlah 4/4, dan satu perubahan meninggalkan pasangan lain belum cocok.
+**Kunci: D.** Pasangan posisi 1/8 sudah RR, 4/5 sudah BB. Posisi 2/7 berbeda, begitu juga 3/6; masing-masing memerlukan satu perubahan, minimal dua. Agar total tetap empat merah, satu pasangan rusak harus RR dan yang lain BB. Dua pilihan itu menghasilkan tepat dua susunan pada kunci.
 
-## 88. Sulit
+## 88. Sulit — ID 44816
 
 Sepuluh tanda semula R–R–B–R–B–B–R–B–B–R. Boleh MENGHAPUS tanda saja, tanpa memindah atau mengubah warnanya. Hasil harus selang-seling, mulai R dan berakhir B. Banyak penghapusan paling sedikit ialah ...
 
-A. 0 tanda karena tersedia 5 R/5 B
-B. 4 tanda
-C. 3 tanda
-D. 2 tanda
+- **A.** 0 tanda karena tersedia 5 R/5 B
+- **B.** 4 tanda
+- **C.** 3 tanda
+- **D.** 2 tanda
 
 **Kunci: B.** Kelompok warna semula RR/B/R/BB/R/BB/R: tujuh kelompok. Susunan selang-seling paling banyak mengambil satu dari tiap kelompok. Karena harus berakhir B, kelompok R terakhir tidak dapat dipakai; paling banyak enam tanda, jadi perlu menghapus sedikitnya 10−6=4. Enam tercapai, misalnya tempat 1/3/4/5/7/8 memberi RBRBRB. Menata ulang lima R/lima B berbeda dari aturan menghapus sambil menjaga urutan.
 
-## 89. Sulit
+## 89. Sulit — ID 73776
 
-P ada petak 3×3, mulai kiri bawah menuju kanan atas. Hanya boleh ke kanan atau ke atas satu petak. Petak pusat ditutup. Banyak rute minimum yang tersisa ialah ....
+Pada papan 4×3 petak (empat kolom, tiga baris), pemain mulai di kiri bawah dan menuju kanan atas. Setiap langkah hanya boleh ke kanan atau ke atas. Petak pada kolom 2, baris 2 (dihitung dari kiri dan bawah) tertutup. Berapa rute yang masih sah?
 
-A. 6
-B. 4
-C. 3
-D. 2
+- **A.** 2
+- **B.** 6
+- **C.** 10
+- **D.** 4
 
-**Kunci: D.** Semua rute minimum memakai dua kanan dan dua atas, total enam. Empat melewati pusat: dua cara sampai pusat kali dua keluar. Tersisa dua rute di dua tepi.
+**Kunci: D.** Semua rute memakai tiga kanan dan dua atas, total sepuluh. Untuk melewati petak tertutup perlu satu kanan satu atas (dua cara), lalu dua kanan satu atas (tiga cara). Enam rute terlarang, sisa empat.
 
-## 90. Sulit
+## 90. Sulit — ID 73778
 
-Tiga tugas A 2, B 3, C 2 menit. C menunggu A dan B selesai; A/B dapat serentak pada dua petugas. Jika mulai 0, waktu minimum selesai C ialah ....
+Tiga petugas mengerjakan tugas A selama 4 menit, B selama 2 menit, dan C selama 3 menit. A dan B dapat dilakukan bersamaan; C baru dapat dimulai setelah B selesai. Penggabungan hasil satu menit harus menunggu A dan C. Berapa waktu minimum seluruh pekerjaan?
 
-A. 7 menit
-B. 5 menit
-C. 4 menit
-D. 3 menit
+- **A.** 5 menit
+- **B.** 6 menit
+- **C.** 7 menit
+- **D.** 10 menit
 
-**Kunci: B.** A/B selesai paling lambat menit 3, lalu C dua menit. Batas bawah lima dapat dicapai dengan A/B serentak, bukan menjumlah semuanya.
+**Kunci: B.** Mulai A dan B bersamaan. A selesai menit 4; B selesai menit 2 lalu C selesai menit 5. Gabungan mulai 5 dan selesai 6.
 
-## 91. Sulit
+## 91. Sulit — ID 73780
 
-Empat keping bernomor 1,2,3,4 sekali pakai disusun. Dua pertama harus berjumlah 5, dua terakhir juga 5, dan angka pertama lebih kecil daripada angka ketiga. Berapa urutan?
+Enam kartu bernomor 1–6 disusun dalam satu baris. Jumlah dua kartu pertama, dua kartu tengah, dan dua kartu terakhir masing-masing harus 7. Kartu pertama harus 1 atau 2, sedangkan kartu terakhir harus genap. Berapa susunan yang memenuhi?
 
-A. 4
-B. 12
-C. 8
-D. 6
+- **A.** 8
+- **B.** 4
+- **C.** 6
+- **D.** 12
 
-**Kunci: A.** Dua kelompok angka harus {1,4} serta {2,3}. Ada dua pilihan kelompok awal dan masing-masing dua urutan dalam tiap kelompok, total delapan. Menukar kedua kelompok memasangkan susunan awal lebih kecil dengan awal lebih besar, sehingga separuh atau empat memenuhi.
+**Kunci: A.** Tiga pasangan wajib adalah 1–6, 2–5, dan 3–4. Kartu pertama dapat 1 atau 2 dan pasangan pertama langsung ditentukan. Dua pasangan sisanya dapat dipilih dalam dua urutan, pasangan tengah dapat dibalik dua cara, pasangan terakhir harus berakhir genap sehingga orientasinya tetap. Total 2×2×2=8.
 
-## 92. Sulit
+## 92. Sulit — ID 73782
 
-Dari 1 sampai 7 dipilih dua angka berbeda, jumlah 8, tidak boleh berurutan. Urutan tidak dihitung. Daftar lengkap ialah ....
+Pilih dua bilangan berbeda dari 1–9, jumlah 10, tetapi selisihnya setidaknya empat. Berapa pasangan yang sah? Urutan tidak dihitung.
 
-A. 1–6, 2–5, 3–4
-B. 2–6 saja
-C. 1–7, 2–6, 3–5, 4–4
-D. 1–7, 2–6, 3–5
+- **A.** 2
+- **B.** 4
+- **C.** 5
+- **D.** 3
 
-**Kunci: D.** Pasangan berjumlah delapan dengan angka berbeda ialah 1-7,2-6,3-5; selisihnya 6,4,2 sehingga tak ada yang berurutan. 4-4 dilarang angka berbeda.
+**Kunci: D.** Pasangan jumlah 10 ialah 1–9, 2–8, 3–7, 4–6 dengan selisih 8,6,4,2. Tiga pasangan pertama memenuhi.
 
-## 93. Sulit
+## 93. Sulit — ID 73784
 
-Rute harus melalui B sebelum C. Tersedia A→B, A→C, B→D, D→C, C→E, B→E; tak boleh menambah panah. Rute dari A ke E yang memenuhi dan jumlah ruasnya ialah ....
+Pada denah, panah yang tersedia adalah A→B, A→C, B→C, B→D, C→D, C→E, D→E. Mulai A, berakhir E, wajib singgah B dan C. Berapa rute yang sah?
 
-A. A–B–C–E, 3 ruas
-B. A–C–E, 2 ruas
-C. A–B–D–C–E, 4 ruas
-D. A–B–E, 2 ruas
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-**Kunci: C.** B-D-C satu-satunya jalan dari B menuju C yang tersedia. Rute pendek lain kehilangan satu kunjungan, dan B-C langsung tidak ada.
+**Kunci: C.** A harus menuju B, lalu menuju C karena D tidak dapat kembali ke C. Dari C dapat langsung E atau lewat D. Dua rute A-B-C-E serta A-B-C-D-E.
 
-## 94. Sulit
+## 94. Sulit — ID 73786
 
-Enam koin identik bentuk, tepat satu lebih berat, lainnya sama. Neraca hanya kiri/kanan/seimbang. Penimbangan awal 3 lawan 3 tidak seimbang. Kelompok ingin total paling banyak dua kali. Strategi berikut yang cukup ialah ....
+Ada delapan keping; tepat satu lebih ringan, tujuh lainnya sama berat. Neraca hanya menunjukkan kiri ringan, kanan ringan, atau seimbang. Strategi penimbangan pertama mana yang memungkinkan keping ringan pasti ditemukan dalam paling banyak dua penimbangan?
 
-A. pilih sembarang dari sisi ringan
-B. ambil dua dari tiga di sisi berat, timbang satu lawan satu; yang berat atau koin ketiga bila seimbang adalah sasaran
-C. timbang tiga sisi ringan lawan tiga berat tanpa menyisihkan
-D. timbang dua kelompok tiga yang sama lagi
+- **A.** Timbang empat lawan empat.
+- **B.** Timbang tiga keping lawan tiga; sisihkan dua.
+- **C.** Timbang satu lawan satu.
+- **D.** Timbang dua keping lawan dua.
 
-**Kunci: B.** Sasaran pasti satu dari tiga sisi berat. Satu lawan satu di antara dua kandidat memberi tiga hasil yang membedakan ketiganya dalam satu penimbangan tambahan.
+**Kunci: B.** Timbang 3 lawan 3. Jika tak seimbang, sasaran ada di kelompok tiga yang ringan dan satu lawan satu menyelesaikannya. Jika seimbang, sasaran di dua sisanya dan satu lawan satu juga cukup. Empat kandidat atau enam tidak dapat dibedakan pasti oleh satu penimbangan tiga hasil.
 
-## 95. Sulit
+## 95. Sulit — ID 73788
 
-Kartu mulai bernilai bulat 1–6. Dua langkah berurutan: kali dua, lalu tambah tiga. Hasil akhir 11. Cara mundur serta nilai awal yang tepat ialah ....
+Sebuah mesin mengalikan angka awal dengan tiga, menambah dua, lalu mengurangi empat. Hasil akhirnya 13. Berapa nilai awal?
 
-A. 11 kali 2 lalu tambah 3 menjadi 25
-B. 11 kurang 2 lalu bagi 3 menjadi 3
-C. 11 bagi 2 lalu kurang 3 menjadi 2½
-D. 11 kurang 3 menjadi 8, bagi 2 menjadi 4
+- **A.** 3
+- **B.** 4
+- **C.** 6
+- **D.** 5
 
-**Kunci: D.** Operasi dibatalkan dari terakhir: kurangi tiga lalu bagi dua. Nilai empat termasuk rentang awal dan maju kembali memberi 4×2+3=11.
+**Kunci: D.** Dari 13, balik langkah terakhir dengan tambah empat menjadi 17, kurangi dua menjadi 15, lalu bagi tiga menjadi 5. Uji maju 5×3+2−4=13.
 
-## 96. Sulit
+## 96. Sulit — ID 73790
 
-Lima tempat harus memuat A/B/C berbeda sekali dan dua kosong, tidak boleh dua karya berdampingan. Jika A harus sebelum C, banyak susunan yang sah ialah ....
+Enam tempat berjajar akan diisi kartu A, B, C yang berbeda. Tiga tempat lain kosong. Tidak boleh ada dua kartu bersebelahan, dan A harus sebelum B. Berapa susunan yang memenuhi?
 
-A. 3
-B. 6
-C. 4
-D. 2
+- **A.** 12
+- **B.** 6
+- **C.** 9
+- **D.** 18
 
-**Kunci: A.** Tiga karya dipaksa pada 1,3,5. Enam urutan nama, separuh menaruh A sebelum C: ABC, ACB, BAC. Ada tiga, dua tempat kosong tidak dibedakan.
+**Kunci: A.** Tiga posisi tak berdampingan dapat berupa 1,3,5; 1,3,6; 1,4,6; atau 2,4,6. Untuk tiap pilihan posisi, tiga urutan memenuhi A sebelum B: ABC, ACB, CAB. Total 4×3=12.
 
-## 97. Sulit
+## 97. Sulit — ID 73792
 
-Pilih tiga nomor berbeda dari 1–6, jumlah 10, harus memuat tepat satu nomor genap. Kelompok calon lengkap yang memenuhi ialah ....
+Ambil tiga angka berbeda dari 1–8. Jumlahnya 13 dan tepat dua angka genap. Berapa kelompok yang sah jika urutan angka tidak dihitung?
 
-A. 1–3–6 dan 1–4–5
-B. 1–3–6, 1–4–5, 2–3–5
-C. 2–3–5 dan 2–4–4
-D. 1–3–6 saja
+- **A.** 3
+- **B.** 5
+- **C.** 4
+- **D.** 6
 
-**Kunci: B.** Satu genap dan dua ganjil: pasangan ganjil 1+3 perlu 6, 1+5 perlu 4, 3+5 perlu 2. Ketiganya memenuhi tepat satu genap dan jumlah sepuluh. Tidak ada pasangan ganjil lain dari 1–6, sehingga daftar tersebut lengkap.
+**Kunci: B.** Dua genap diambil dari 2,4,6,8. Pasangan 2+4 memerlukan 7, 2+6 perlu 5, 2+8 perlu 3, 4+6 perlu 3, 4+8 perlu 1, 6+8 memerlukan −1 yang tidak tersedia. Lima kelompok sah.
 
-## 98. Sulit
+## 98. Sulit — ID 73794
 
-Tujuan mengisi 8 tempat. Satu kartu aksi P menambah 3, Q menambah 2, tanpa boleh melampaui 8; mulai 0. P harus dipakai sedikitnya sekali. Minimum banyak aksi dan satu urutan sah ialah ....
+Pemain mulai di angka 0 dan harus mencapai 14. Aksi P menambah 5 dan Q menambah 3. P harus digunakan setidaknya sekali, tidak boleh melewati 14. Berapa aksi minimum?
 
-A. 3 aksi; P–P–Q
-B. 3 aksi; P–Q–Q
-C. 4 aksi; Q–Q–Q–Q
-D. 2 aksi; P–P
+- **A.** 4
+- **B.** 3
+- **C.** 5
+- **D.** 6
 
-**Kunci: A.** Dua aksi paling banyak enam, belum delapan. Tiga aksi P-P-Q memberi 3+3+2=8 dengan P dipakai. Q empat kali melanggar syarat P meski mencapai delapan.
+**Kunci: A.** Dua aksi maksimal 10. Tiga aksi menghasilkan 9,11,13,15 sesuai jumlah P, bukan 14. Empat aksi P-Q-Q-Q menghasilkan 5+3+3+3=14; minimum empat.
 
-## 99. Sulit
+## 99. Sulit — ID 73796
 
-Dua kotak masing-masing berisi 2 dan 5. Satu aksi memindah satu keping dari salah satu ke yang lain; total tetap 7. Target jumlah sama tidak dapat tercapai karena ....
+Tiga kotak mula-mula berisi 2, 4, dan 6 kelereng. Setiap tindakan memindahkan satu kelereng dari satu kotak ke kotak lain. Bisakah semua kotak akhirnya berisi lima kelereng?
 
-A. jumlah total ganjil tidak dapat dibagi menjadi dua jumlah bulat sama
-B. dua kotak selalu harus berbeda tiga
-C. selisih awal tiga berarti tak boleh memindah
-D. kepindahan mengubah total jadi genap
+- **A.** Tidak, karena jumlah total tetap 12, sedangkan tiga kotak berisi lima memerlukan 15.
+- **B.** Bisa, dengan memindahkan tiga kelereng dari kotak terbesar.
+- **C.** Tidak, karena jumlah tiap kotak tidak dapat berubah.
+- **D.** Bisa, karena jumlah 12 habis dibagi tiga.
 
-**Kunci: A.** Dua jumlah bulat sama berjumlah genap. Total tujuh tetap pada setiap perpindahan sehingga kesamaan mustahil, meski selisih dapat berubah.
+**Kunci: A.** Memindah tidak mengubah total. Isi sama yang mungkin jika semua sama adalah empat per kotak, bukan lima.
 
-## 100. Sulit
+## 100. Sulit — ID 73798
 
-Tiga pemeriksaan membedakan objek A/B/C/D. Tes X ya pada A/B, Y ya pada A/C. Setiap hasil benar. Apakah dua tes cukup dan bagaimana jejaknya?
+Empat kartu tersembunyi A/B/C/D ingin dibedakan. Tes X memberi ya untuk A/B; Y untuk A/C; Z untuk A/B/D, selain yang disebut hasilnya tidak. Pilih dua tes yang hasil gabungannya selalu cukup membedakan keempat kartu.
 
-A. tidak, A dan D sama
-B. cukup hanya jika semua jawaban ya
-C. cukup; A ya-ya, B ya-tidak, C tidak-ya, D tidak-tidak
-D. tidak, dua tes selalu hanya dua hasil
+- **A.** X dan Z saja
+- **B.** Y dan Z saja
+- **C.** X dan Y saja
+- **D.** Semua pasangan tes cukup
 
-**Kunci: C.** Dua jawaban ya/tidak membentuk empat pasangan berbeda. Keempat objek mendapat jejak unik sehingga dapat dikenali dalam model tanpa kesalahan tes.
+**Kunci: C.** X-Y memberi A ya-ya, B ya-tidak, C tidak-ya, D tidak-tidak. X-Z memberi A dan B hasil sama; Y-Z memberi B dan D hasil sama. Hanya X-Y membedakan semua.

@@ -7,3 +7,19 @@
 5. 0 soal baru dan 100 soal bersama Fase B; ID dan versi sumber dipertahankan. Gambar bila digunakan ada di folder gambar dan tampil di naskah baca.
 6. [Riset dan batas asesmen](../RESEARCH.md). Rancangan pengayaan editorial, dengan tingkat sulit belum dikalibrasi empiris pada peserta.
 7. 0 ID pada materi ini juga dipakai IPAS inti kelas 4; [audit cakupan bersama](../../AUDIT-TAHAP-4.json). ID yang sama dihitung sekali dalam total soal unik.
+
+
+<!-- shared-language-20261204-291 -->
+
+## Sinkronisasi ID bersama — tahap 291
+
+1. 60 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 40 baris lain tidak berubah pada tahap ini. Kumulatif 60 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-291.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).
+
+
+<!-- shared-language-20261204-292 -->
+
+## Sinkronisasi ID bersama — tahap 292
+
+1. 40 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 60 baris lain tidak berubah pada tahap ini. Kumulatif 100 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-292.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

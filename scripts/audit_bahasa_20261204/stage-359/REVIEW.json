@@ -1,0 +1,43 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "b234bb451bdec7bee6f27058a53cfce4f15b4e7b673c17d6df9c336bc380daa9",
+  "questions_read": 100,
+  "questions_reauthored": 38,
+  "questions_retained": 62,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "38768ee41f37947cbf88b91c9846041b270ab674979565854aca461f3f63d68d",
+  "findings": "Read all100 original prompts, options, keys and explanations. 62 confirmed and retained,38 revised. Correct awkward or malformed #42/54/60/66/77/94, clarify prerequisites #75; #71 uses no timed code details. Defensive child safety only: protect secrets, trusted adult support, official recovery and independent verification, minimal disclosure, permission scope, bounds of evidence, safe abstract ordering/selection. No actual accounts, exploit, offensive workflow or instructions to try a suspicious link. Image #1 is a marked fictional password request, retained only for recognition of unsafe request. 57 shared foundation IDs SD5/6 and SMP7/8,228 aliases.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      1
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "187f1569c9dd19049d05847b7ed356edcd00846b46894da488290a62df4f4ff3",
+    "visual_review": "Mock message visually read, no actual URL/account; native/source pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-04-sd/informatika-dan-literasi-digital.md",
+    "source": "Local Fase B enrichment semester2 unit6 and RESEARCH; official CISA general defense, FTC independent verification, Kemdikdasmen account security and digital literacy. No legal claims or offensive technical material.",
+    "support_sources": [
+      "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf#page=1",
+      "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+      "https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52510349017369-Panduan-Menjaga-Keamanan-Akun-belajar-id",
+      "https://repositori.kemendikdasmen.go.id/4787/1/flyer_literasi-digital.pdf#page=2"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 safety basics,30 applied reporting and verification,40 independent evidence, privacy and bounded permission and prerequisite reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs with 228 aliases across four packets.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

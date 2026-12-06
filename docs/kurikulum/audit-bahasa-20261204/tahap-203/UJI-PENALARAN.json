@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "778c34232cad1c6a5a5eabdfd69e8def22f861c7be55814dc30dfeaf5a375466",
+  "scope": "Independent paper-rule reasoning and bounded enumeration for all forty difficult items; editorial calibration only.",
+  "records": [
+    {
+      "number": 61,
+      "id": 55362,
+      "key": "D",
+      "answer": "P payung saja, Q payung dan topi",
+      "reason": "Both symbolic conditions true; P priority, Q all matching branches."
+    },
+    {
+      "number": 62,
+      "id": 55364,
+      "key": "C",
+      "answer": "merah segitiga",
+      "reason": "One property true distinguishes AND/OR."
+    },
+    {
+      "number": 63,
+      "id": 55366,
+      "key": "A",
+      "answer": "3",
+      "reason": "Only the boundary differs."
+    },
+    {
+      "number": 64,
+      "id": 55368,
+      "key": "C",
+      "answer": "4 kartu.",
+      "reason": "Eight possible characteristic triples, four represented without dots."
+    },
+    {
+      "number": 65,
+      "id": 55370,
+      "key": "C",
+      "answer": "merah sekaligus lingkaran",
+      "reason": "Only both binary contributions total three."
+    },
+    {
+      "number": 66,
+      "id": 55372,
+      "key": "D",
+      "answer": "bukan merah dan berbentuk lingkaran",
+      "reason": "B after failed red and true circle."
+    },
+    {
+      "number": 67,
+      "id": 55374,
+      "key": "D",
+      "answer": "5",
+      "reason": "Sequential new-state evaluations 2→3→5."
+    },
+    {
+      "number": 68,
+      "id": 55376,
+      "key": "D",
+      "answer": "B saja",
+      "reason": "Second mark replaces entire display instead of appending A."
+    },
+    {
+      "number": 69,
+      "id": 55378,
+      "key": "C",
+      "answer": "R saja",
+      "reason": "Original image four scores 3,1,2,0."
+    },
+    {
+      "number": 70,
+      "id": 55380,
+      "key": "D",
+      "answer": "B empat kartu, C dua kartu.",
+      "reason": "Enumerate all eight numbers; two A, four B, two C."
+    },
+    {
+      "number": 71,
+      "id": 55382,
+      "key": "A",
+      "answer": "bintang dapat berasal dari aturan lain, jadi akibat belum menentukan satu sebab",
+      "reason": "Sufficient condition not necessary if alternate cause allowed."
+    },
+    {
+      "number": 72,
+      "id": 55384,
+      "key": "D",
+      "answer": "hasil B dapat berasal dari kegagalan syarat yang berbeda",
+      "reason": "Two different missing properties give same B."
+    },
+    {
+      "number": 73,
+      "id": 55386,
+      "key": "A",
+      "answer": "merah serta lingkaran",
+      "reason": "Distinct labels M and L assigned P and Q, remaining ML."
+    },
+    {
+      "number": 74,
+      "id": 55388,
+      "key": "B",
+      "answer": "B saja.",
+      "reason": "Only B-alone produces both marks; combined signs fail exactly-one."
+    },
+    {
+      "number": 75,
+      "id": 55390,
+      "key": "A",
+      "answer": "5 kartu.",
+      "reason": "All three red and two blue starred; not double count red starred."
+    },
+    {
+      "number": 76,
+      "id": 55392,
+      "key": "C",
+      "answer": "A, sehingga cabang B tidak terjangkau pada kartu itu",
+      "reason": "First rule matches at3 even though second also true."
+    },
+    {
+      "number": 77,
+      "id": 55394,
+      "key": "B",
+      "answer": "Biru lingkaran.",
+      "reason": "Red triangle removes Q; blue circle differentiates P/R."
+    },
+    {
+      "number": 78,
+      "id": 55396,
+      "key": "B",
+      "answer": "sama-sama 2",
+      "reason": "Second evaluation no addition after threshold reached."
+    },
+    {
+      "number": 79,
+      "id": 55398,
+      "key": "D",
+      "answer": "P 3 centang, Q 4 centang.",
+      "reason": "Union action once versus separate actions per property."
+    },
+    {
+      "number": 80,
+      "id": 55400,
+      "key": "A",
+      "answer": "kecil atau merah, termasuk keduanya",
+      "reason": "Only large blue fails, all other combinations pass."
+    },
+    {
+      "number": 81,
+      "id": 55402,
+      "key": "C",
+      "answer": "3, 4, dan 7.",
+      "reason": "Specified maximum A and first B/C."
+    },
+    {
+      "number": 82,
+      "id": 55404,
+      "key": "B",
+      "answer": "1",
+      "reason": "Three exclusive turns from empty alternate 1,0,1."
+    },
+    {
+      "number": 83,
+      "id": 55406,
+      "key": "A",
+      "answer": "kesamaan hasil pada merah/biru belum membuktikan hasil hijau sama",
+      "reason": "Unseen input outside covered two colors."
+    },
+    {
+      "number": 84,
+      "id": 55408,
+      "key": "B",
+      "answer": "biru lingkaran",
+      "reason": "Given one each and first two identified, unique remaining."
+    },
+    {
+      "number": 85,
+      "id": 55410,
+      "key": "C",
+      "answer": "4 titik",
+      "reason": "Blue two, circle doubles."
+    },
+    {
+      "number": 86,
+      "id": 55412,
+      "key": "D",
+      "answer": "biru lingkaran",
+      "reason": "Two binary answers uniquely select blue circle in finite toy domain."
+    },
+    {
+      "number": 87,
+      "id": 55414,
+      "key": "C",
+      "answer": "1",
+      "reason": "Only X meets both red and exactly2."
+    },
+    {
+      "number": 88,
+      "id": 55416,
+      "key": "A",
+      "answer": "bukan merah dan tidak besar",
+      "reason": "C after both failed."
+    },
+    {
+      "number": 89,
+      "id": 55418,
+      "key": "D",
+      "answer": "3",
+      "reason": "3 exact bound missing in given tests."
+    },
+    {
+      "number": 90,
+      "id": 55420,
+      "key": "C",
+      "answer": "3",
+      "reason": "Current-state 2→1→3."
+    },
+    {
+      "number": 91,
+      "id": 55422,
+      "key": "C",
+      "answer": "keduanya ada atau keduanya tidak ada",
+      "reason": "AND and OR agree only both false or both true."
+    },
+    {
+      "number": 92,
+      "id": 55424,
+      "key": "A",
+      "answer": "3",
+      "reason": "Numbers1,2,3 may yield red."
+    },
+    {
+      "number": 93,
+      "id": 55426,
+      "key": "D",
+      "answer": "2",
+      "reason": "Two tests distinguish three rules, one binary observation cannot."
+    },
+    {
+      "number": 94,
+      "id": 55428,
+      "key": "D",
+      "answer": "2 atau 4.",
+      "reason": "Intersection even and not greater than four."
+    },
+    {
+      "number": 95,
+      "id": 55430,
+      "key": "A",
+      "answer": "merah lingkaran",
+      "reason": "Rule priority differs only simultaneous true."
+    },
+    {
+      "number": 96,
+      "id": 55432,
+      "key": "D",
+      "answer": "4",
+      "reason": "Independent marks 2+1+1."
+    },
+    {
+      "number": 97,
+      "id": 55434,
+      "key": "B",
+      "answer": "Q tidak memenuhi paling sedikit satu dari syarat merah/kecil, tetapi belum diketahui yang mana",
+      "reason": "Reject is negation of required conjunction, three potential types."
+    },
+    {
+      "number": 98,
+      "id": 55436,
+      "key": "A",
+      "answer": "B dan A",
+      "reason": "Exact three fails for four, at least three passes."
+    },
+    {
+      "number": 99,
+      "id": 55438,
+      "key": "A",
+      "answer": "P bernama dan bertanggal, Q bernama saja",
+      "reason": "P first creates name then date; Q initial date condition false."
+    },
+    {
+      "number": 100,
+      "id": 55440,
+      "key": "C",
+      "answer": "Q atau S",
+      "reason": "P/R already two colors, one triangle covers remaining shape dimension, not all four combos."
+    }
+  ]
+}

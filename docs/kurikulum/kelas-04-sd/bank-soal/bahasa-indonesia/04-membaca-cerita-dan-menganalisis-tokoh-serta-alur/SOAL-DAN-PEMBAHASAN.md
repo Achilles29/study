@@ -1,1101 +1,1166 @@
-# Membaca cerita dan menganalisis tokoh serta alur — kelas 4 SD
+# Membaca cerita dan menganalisis tokoh serta alur — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Setiap pagi, Lila membawa kendi kecil ke halaman. Ia menyiram tanaman yang ditanamnya bersama Ibu. Cerita itu terutama tentang ...
+## 1. Mudah — ID 24642
 
-A. Lila merawat tanaman
-B. halaman yang sangat luas
-C. bentuk kendi milik Ibu
-D. cara membuat kendi
+Pagi itu Lila membawa buku cerita ke teras. Ia membaca satu halaman dengan suara pelan, lalu melanjutkan halaman berikutnya. Adik duduk di sampingnya dan ikut mendengarkan.
+Apa yang paling banyak diceritakan dalam teks?
 
-**Kunci: A.** Kedua kalimat menceritakan kegiatan menyiram tanaman; kendi dan halaman hanya rincian tempat serta alat.
+- **A.** Lila membaca cerita bersama Adik.
+- **B.** Lila menata buku di rak.
+- **C.** Adik memilih buku untuk Lila.
+- **D.** Lila sedang belajar menulis cerita.
 
-## 2. Mudah
+**Kunci: A.** Semua peristiwa berhubungan dengan Lila membaca buku dan Adik mendengarkan. Teras hanya menjadi latarnya.
 
-Arman melihat buku-buku di rak berserakan. Ia mengelompokkan buku cerita dan buku pengetahuan, lalu merapikannya. Apa inti cerita tersebut?
+## 2. Mudah — ID 24644
 
-A. Arman merapikan buku
-B. Arman membeli rak baru
-C. Arman menulis cerita panjang
-D. Arman membaca semua buku
+Arman menemukan buku cerita dan buku pengetahuan bercampur di rak. “Kalau dikelompokkan, buku lebih mudah dicari,” pikirnya. Ia pun merapikan rak.
+Manakah judul yang cocok?
 
-**Kunci: A.** Peristiwa utama adalah mengelompokkan dan merapikan buku, bukan membeli atau membaca buku.
+- **A.** Arman Merapikan Buku
+- **B.** Arman Membaca Buku Pengetahuan
+- **C.** Rak Buku Baru Arman
+- **D.** Buku Cerita yang Hilang
 
-## 3. Mudah
+**Kunci: A.** Arman bertindak untuk merapikan buku berdasarkan jenisnya. Judul tentang membaca atau buku hilang tidak sesuai peristiwa.
 
-Sepatu Sari kotor setelah bermain. Ia menyikatnya dengan sabun, membilasnya, lalu menjemurnya. Judul yang sesuai ialah ...
+## 3. Mudah — ID 24646
 
-A. Sabun yang Hilang
-B. Permainan di Lapangan
-C. Sepatu Baru Sari
-D. Sari Membersihkan Sepatu
+Sepatu Sari berlumpur setelah bermain. Ia membersihkannya bersama Ibu sampai kembali bersih. “Besok bisa kupakai lagi!” katanya.
+Judul yang mewakili cerita ialah ...
 
-**Kunci: D.** Seluruh rangkaian tindakan menjelaskan Sari membersihkan sepatunya.
+- **A.** Permainan Sari yang Baru
+- **B.** Sari Memilih Sepatu
+- **C.** Ibu Membeli Sepatu
+- **D.** Sepatu Sari Kembali Bersih
 
-## 4. Mudah
+**Kunci: D.** Masalahnya adalah sepatu kotor, dan hasil akhirnya bersih setelah dibersihkan.
 
-Bima menemukan anak kucing terjebak di selokan dangkal. Ia memanggil Ayah untuk mengangkatnya dengan aman. Cerita tersebut berpusat pada ...
+## 4. Mudah — ID 24648
 
-A. keinginan memelihara banyak kucing
-B. pembuatan selokan baru
-C. pertolongan untuk anak kucing
-D. perjalanan Ayah ke pasar
+Bima mendengar anak kucing mengeong di halaman. Ia melihat kucing itu membutuhkan pertolongan, lalu memanggil Ayah. Ayah membantu kucing tersebut.
+Apa peran Bima yang paling penting dalam cerita ini?
 
-**Kunci: C.** Masalahnya ialah anak kucing terjebak dan tindakan Bima ditujukan untuk menolongnya.
+- **A.** Mencari tempat bermain dengan Ayah.
+- **B.** Membawa pulang kucing tanpa bertanya.
+- **C.** Mencari bantuan untuk menolong anak kucing.
+- **D.** Mendengarkan cerita Ayah tentang kucing.
 
-## 5. Mudah
+**Kunci: C.** Bima melihat hewan yang membutuhkan pertolongan dan memanggil orang dewasa untuk membantunya. Itulah peristiwa utama.
 
-Rombongan kelas tiga tiba di perpustakaan. Mereka mengenal bagian buku, melihat rak, dan belajar meminjam buku. Apa pokok cerita ini?
+## 5. Mudah — ID 24650
 
-A. pembangunan gedung sekolah
-B. pertandingan antarkelas
-C. perjalanan membeli tas
-D. kunjungan ke perpustakaan
+Di perpustakaan, Sinta belajar memilih buku dengan memperhatikan judul dan gambar sampul. Pustakawan menunjukkan cara mencatat peminjaman. Sinta pulang membawa buku pilihannya.
+Apa inti pengalaman Sinta?
 
-**Kunci: D.** Kegiatan yang dirangkai semuanya berlangsung dalam kunjungan ke perpustakaan.
+- **A.** Belajar menghias sampul buku.
+- **B.** Belajar membuat rak perpustakaan.
+- **C.** Belajar menghitung semua buku.
+- **D.** Belajar memilih dan meminjam buku.
 
-## 6. Mudah
+**Kunci: D.** Pemilihan buku, pencatatan pinjaman, dan membawa buku pulang merupakan bagian pengalaman meminjam buku.
 
-Tangan Raka penuh tepung ketika ia membantu membuat kue. Ia menakar bahan, mengaduk adonan, dan menyerahkan loyang kepada Ibu. Bagian terpenting cerita itu adalah ...
+## 6. Mudah — ID 24652
 
-A. Raka membantu membuat kue
-B. Raka mencari tepung yang tumpah
-C. Raka memakan seluruh kue
-D. Ibu membeli loyang besar
+Tangan Raka penuh tepung ketika ia membantu Ibu membuat kue. Setelah selesai, Ibu membagikan kue kepada keluarga. Raka tersenyum melihat mereka menyukainya.
+Ringkasan satu kalimat yang sesuai adalah ...
 
-**Kunci: A.** Tepung dan loyang menjadi rincian dari kegiatan utama membantu membuat kue.
+- **A.** Raka membantu Ibu membuat kue untuk keluarga.
+- **B.** Raka membeli kue untuk Ibu.
+- **C.** Ibu meminta Raka membersihkan seluruh dapur.
+- **D.** Raka memilih kue kesukaan semua orang.
 
-## 7. Mudah
+**Kunci: A.** Cerita berpusat pada keterlibatan Raka dalam membuat kue bersama Ibu dan hasilnya dinikmati keluarga.
 
-Alya lupa membawa pensil. Dewa memiliki dua pensil dan meminjamkan satu kepadanya. Mereka pun dapat mulai menulis. Ringkasan yang paling tepat ialah ...
+## 7. Mudah — ID 24654
 
-A. Dewa tidak mau mengikuti pelajaran
-B. Alya membeli pensil di sekolah
-C. Dewa meminjamkan pensil kepada Alya
-D. Alya memberikan dua pensil kepada Dewa
+“Aduh, pensilku tertinggal,” kata Alya sebelum pelajaran menulis. Dewa menyodorkan satu dari dua pensilnya. Tak lama kemudian, keduanya mulai menulis.
+Bagian mana yang penting untuk ringkasan?
 
-**Kunci: C.** Ringkasan mencakup masalah Alya dan bantuan Dewa tanpa membalik pelakunya.
+- **A.** Alya membawa dua pensil ke sekolah.
+- **B.** Dewa berhenti menulis setelah memberi pensil.
+- **C.** Dewa meminjamkan pensil agar Alya dapat mulai menulis.
+- **D.** Alya memilih pensil baru di toko.
 
-## 8. Mudah
+**Kunci: C.** Peminjaman menyelesaikan masalah pensil Alya yang tertinggal sehingga pelajaran dapat dimulai.
 
-Nenek menunjukkan cara menenun kepada Nuri. Nuri memperhatikan benang yang disilangkan dan mencoba membuat satu baris. Apa yang sedang dikisahkan?
+## 8. Mudah — ID 24656
 
-A. Nenek mencari benang di kebun
-B. Nuri menjual hasil tenunan
-C. Nenek memperbaiki kursi
-D. Nuri belajar menenun
+Nuri melihat kain yang sedang ditenun Nenek. Ia bertanya mengapa pola warnanya berganti. Nenek menjelaskan bahwa setiap kain memiliki rancangan motif. Nuri pun menggambar motif pilihannya di kertas.
+Judul yang cocok adalah ...
 
-**Kunci: D.** Kegiatan memperhatikan dan mencoba satu baris menunjukkan proses belajar menenun.
+- **A.** Kain Nuri Dijual di Pasar
+- **B.** Nenek Memilih Kertas Gambar
+- **C.** Benang yang Tidak Berwarna
+- **D.** Nuri Mengenal Motif Kain
 
-## 9. Mudah
+**Kunci: D.** Cerita membahas rasa ingin tahu Nuri tentang motif kain dan kegiatan menggambar motif, bukan menjual kain.
 
-Hujan mulai turun saat Edo menjemur pakaian. Ia segera mengangkat pakaian dan memindahkannya ke tempat beratap. Inti peristiwa tersebut ialah ...
+## 9. Mudah — ID 24658
 
-A. Edo mengamankan jemuran
-B. Edo memperbaiki atap rumah
-C. Edo mencuci pakaian di sungai
-D. Edo bermain di bawah hujan
+Edo hendak membaca di teras, tetapi hujan membuatnya memilih tempat lain bersama keluarga. Ia membawa buku ke ruang baca dan tetap menikmati ceritanya.
+Apa yang membuat cerita ini utuh?
 
-**Kunci: A.** Tindakan mengangkat dan memindahkan pakaian dilakukan agar jemuran tidak kehujanan.
+- **A.** Edo menyesuaikan tempat membaca ketika hujan.
+- **B.** Edo belajar membuat buku dari kertas.
+- **C.** Edo memilih cerita tentang hujan.
+- **D.** Keluarga Edo membatalkan kegiatan membaca.
 
-## 10. Mudah
+**Kunci: A.** Hujan mengubah tempat membaca, tetapi Edo tetap membaca. Perubahan dan kelanjutan kegiatan membentuk inti cerita.
 
-Murid-murid membuat lubang kecil di tanah. Mereka meletakkan bibit cabai, menutupnya, lalu menyiramnya. Judul yang mewakili seluruh kegiatan ialah ...
+## 10. Mudah — ID 24660
 
-A. Tanah di Halaman Sekolah
-B. Mencari Air di Kebun
-C. Panen Cabai Merah
-D. Menanam Bibit Cabai
+Sebelum pelajaran, Rini melihat tiga gambar tumbuhan di dinding. Ia membaca keterangannya dan menemukan satu nama yang baru dikenalnya. Saat diskusi, ia dapat menyebutkan nama itu.
+Ringkaslah pengalaman Rini.
 
-**Kunci: D.** Cerita berisi proses menanam bibit, belum sampai memanen cabai.
+- **A.** Rini menanam tiga tumbuhan di dinding.
+- **B.** Rini mengganti seluruh gambar di kelas.
+- **C.** Rini menulis nama semua tumbuhan tanpa membaca.
+- **D.** Rini mengenal nama tumbuhan dari gambar dan keterangannya.
 
-## 11. Mudah
+**Kunci: D.** Rini belajar dari gambar dan keterangan lalu menggunakan pengetahuan baru dalam diskusi.
 
-Iwan berlatih membaca setiap sore. Mula-mula ia sering berhenti, tetapi kini dapat membaca satu cerita dengan lancar. Apa gagasan utamanya?
+## 11. Mudah — ID 24662
 
-A. semua cerita harus dibaca sore hari
-B. Iwan menghafal nama pengarang
-C. Iwan makin lancar berkat latihan
-D. Iwan berhenti belajar membaca
+Iwan berlatih membaca setiap sore. Mula-mula ia sering berhenti, tetapi kini dapat membaca satu cerita dengan lancar.
+Kalimat mana menjelaskan perubahan tokohnya?
 
-**Kunci: C.** Perubahan dari sering berhenti menjadi lancar terjadi melalui latihan membaca.
+- **A.** Iwan hafal nama pengarang semua cerita.
+- **B.** Iwan membaca hanya karena disuruh.
+- **C.** Iwan semakin lancar membaca berkat latihan.
+- **D.** Iwan berhenti membaca setelah satu cerita.
 
-## 12. Mudah
+**Kunci: C.** Teks membandingkan keadaan awal dan hasil latihan. Kelancaran menjadi perubahan utama.
 
-Maya menyiapkan kotak kardus bersih. Ia melapisinya dengan kertas bekas dan menjadikannya tempat alat tulis. Peristiwa utama cerita ini adalah ...
+## 12. Mudah — ID 24664
 
-A. Maya membeli kotak dari toko
-B. Maya mencari kardus yang hilang
-C. Maya membuang semua alat tulis
-D. Maya membuat tempat alat tulis dari kardus
+Maya menemukan kardus kosong ketika merapikan meja. Ia menggunakannya sebagai tempat kartu gambar. Sejak itu, kartu-kartunya tidak lagi bercampur dengan buku.
+Cerita ini terutama tentang ...
 
-**Kunci: D.** Semua langkah mengarah pada pemanfaatan kardus sebagai tempat alat tulis.
+- **A.** Maya mengganti semua kartu gambar.
+- **B.** Maya membeli buku baru.
+- **C.** Maya mencari kardus yang tertinggal.
+- **D.** Maya memanfaatkan kardus untuk merapikan kartu.
 
-## 13. Mudah
+**Kunci: D.** Kardus dimanfaatkan untuk mengatasi kartu yang bercampur dengan buku.
 
-Saat bel istirahat berbunyi, Rio melihat bungkus makanan di halaman. Ia mengambil penjepit dan memasukkannya ke tempat sampah. Cerita itu terutama menunjukkan ...
+## 13. Mudah — ID 24666
 
-A. Rio membunyikan bel sekolah
-B. Rio membeli penjepit baru
-C. Rio membersihkan halaman
-D. Rio membagikan makanan
+Saat istirahat, Rio melihat halaman sekolah dipenuhi sampah kemasan. Ia mengajak teman mengikuti arahan guru untuk membuangnya pada tempat yang disediakan. Setelah itu, halaman tampak bersih.
+Apa judul yang paling sesuai?
 
-**Kunci: C.** Bungkus makanan menjadi sampah yang dibersihkan Rio; bel hanya penanda waktu.
+- **A.** Istirahat yang Berakhir Cepat
+- **B.** Rio Membawa Bekal Baru
+- **C.** Bersama Menjaga Halaman Sekolah
+- **D.** Guru Menata Tempat Duduk
 
-## 14. Mudah
+**Kunci: C.** Peristiwa utama adalah usaha bersama menjaga kebersihan halaman, bukan kegiatan makan atau menata kelas.
 
-Citra ikut Ayah ke pasar. Ia membantu menghitung tomat yang dibeli dan memasukkannya ke tas. Kalimat yang merangkum cerita tersebut ialah ...
+## 14. Mudah — ID 24668
 
-A. Ayah menanam tomat bersama Citra
-B. Citra membantu Ayah berbelanja
-C. Citra menjual tas di pasar
-D. Ayah pergi ke pasar tanpa Citra
+Citra membantu Ayah berbelanja di pasar. Ia membacakan daftar, kemudian menghitung tomat yang telah dipilih Ayah. Mereka pulang membawa barang sesuai daftar.
+Kalimat manakah yang merangkum kegiatan Citra?
 
-**Kunci: B.** Cerita menyebut Citra ikut dan membantu kegiatan belanja Ayah.
+- **A.** Citra menanam tomat sesudah pulang.
+- **B.** Citra membantu Ayah berbelanja sesuai daftar.
+- **C.** Ayah mengajari Citra membuat daftar nama pedagang.
+- **D.** Citra menjual tomat kepada Ayah.
 
-## 15. Mudah
+**Kunci: B.** Daftar dan hitungan tomat merupakan cara Citra membantu kegiatan belanja.
 
-Ketika lampu padam, keluarga Fani duduk di teras. Kakek bercerita tentang masa kecilnya dan Fani menyimak dengan gembira. Apa kegiatan utama dalam cerita itu?
+## 15. Mudah — ID 24670
 
-A. Fani memperbaiki lampu teras
-B. keluarga pergi meninggalkan rumah
-C. Kakek mencari sakelar baru
-D. mendengarkan cerita Kakek
+Di teras rumah, Kakek bercerita tentang permainan masa kecilnya. Fani mendengarkan, lalu bertanya bagaimana permainan itu dimainkan dahulu.
+Jika ringkasan hanya satu kalimat, rincian apa yang paling penting?
 
-**Kunci: D.** Padamnya lampu merupakan latar; peristiwa utama di teras ialah mendengarkan cerita Kakek.
+- **A.** Cerita itu berlangsung di teras rumah.
+- **B.** Kakek pernah tinggal di rumah lain.
+- **C.** Fani memilih permainan yang paling mahal.
+- **D.** Fani mendengarkan dan menanyakan cerita Kakek.
 
-## 16. Mudah
+**Kunci: D.** Kegiatan menyimak dan bertanya adalah inti. Teras hanya menunjukkan tempat kejadian.
 
-“Aku bangun pagi, lalu merapikan tempat tidur.” Kegiatan yang dilakukan lebih dahulu ialah ...
+## 16. Mudah — ID 29242
 
-A. merapikan tempat tidur
-B. menutup buku
-C. bangun pagi
-D. pergi ke pasar
+“Aku bangun pagi, merapikan tempat tidur, lalu membuka tirai.” Apa kejadian pertama pada cerita singkat itu?
 
-**Kunci: C.** Kata lalu menempatkan merapikan tempat tidur sesudah bangun.
+- **A.** Aku membuka tirai.
+- **B.** Aku merapikan tempat tidur.
+- **C.** Aku bangun pagi.
+- **D.** Aku membaca di dekat tirai.
 
-## 17. Mudah
+**Kunci: C.** Penutur bangun terlebih dahulu; kedua kegiatan lain menyusul.
 
-Kalimat pembuka cerita pengalaman yang paling jelas menyebut waktu dan kegiatan ialah ...
+## 17. Mudah — ID 29244
 
-A. Tempat itu ada di sana.
-B. Aku sangat senang waktu itu.
-C. Begitulah akhirnya semua selesai.
-D. Minggu pagi, aku ikut Ayah menanam cabai.
+Bayu hendak bercerita tentang kunjungan kelas ke ruang seni. Pembuka mana memberi kejelasan waktu dan kegiatan?
 
-**Kunci: D.** Kunci memberi pembaca waktu Minggu pagi serta kegiatan menanam cabai sebagai awal cerita.
+- **A.** Ruang itu terlihat menyenangkan bagiku.
+- **B.** Kami tentu akan mengenang semua cerita.
+- **C.** Begitulah akhir kegiatan kami.
+- **D.** Selasa pagi, kelas kami mengunjungi ruang seni sekolah.
 
-## 18. Mudah
+**Kunci: D.** Selasa pagi adalah waktu dan kunjungan ke ruang seni adalah kegiatan.
 
-“Setelah makan, aku mencuci piring.” Apa yang terjadi sebelum mencuci piring?
+## 18. Mudah — ID 29246
 
-A. makan
-B. membuka pagar
-C. menjemur baju
-D. menanam biji
+“Setelah makan, aku membantu menata piring di meja.” Apa yang telah dilakukan penutur sebelum menata piring?
 
-**Kunci: A.** Kata setelah menunjukkan makan mendahului kegiatan mencuci piring.
+- **A.** Makan.
+- **B.** Menyusun piring.
+- **C.** Menyiapkan makanan baru.
+- **D.** Menulis cerita.
 
-## 19. Mudah
+**Kunci: A.** Setelah makan menandai makan mendahului penataan piring.
+
+## 19. Mudah — ID 29248
 
 Kata yang dapat menandai kejadian berikutnya ialah ...
 
-A. kemudian
-B. ramai
-C. bundar
-D. merah
+- **A.** kemudian
+- **B.** ramai
+- **C.** bundar
+- **D.** merah
 
 **Kunci: A.** Kemudian berfungsi sebagai penghubung urutan peristiwa.
 
-## 20. Mudah
+## 20. Mudah — ID 29250
 
-Urutan yang masuk akal ialah ...
+Diari Seli belum selesai. Ada tiga kejadian yang tertukar: ia membaca buku, menutup buku, serta membuka buku. Urutan mana menggambarkan kegiatan membaca dari awal sampai selesai?
 
-A. membaca–menutup buku–membuka buku
-B. menutup buku–membaca–membuka buku
-C. membaca buku tertutup–membuka buku–menutup buku
-D. membuka buku–membaca–menutup buku
+- **A.** Membaca–menutup buku–membuka buku.
+- **B.** Menutup buku–membuka buku–membaca.
+- **C.** Membaca–membuka buku–menutup buku.
+- **D.** Membuka buku–membaca–menutup buku.
 
-**Kunci: D.** Buku dibuka agar dapat dibaca, lalu ditutup setelah selesai.
+**Kunci: D.** Buku dibuka sebelum dibaca, kemudian ditutup.
 
-## 21. Mudah
+## 21. Mudah — ID 29252
 
-“Aku memasukkan benih ke lubang, lalu menutupnya dengan tanah.” Apa yang dimasukkan?
+“Aku memasukkan kartu gambar ke kotak. Setelah semuanya masuk, kututup kotak itu.” Benda apa yang dimasukkan ke kotak?
 
-A. pot yang baru
-B. pagar kebun
-C. benih
-D. buku catatan
+- **A.** Tutup kotak.
+- **B.** Buku gambar.
+- **C.** Kartu gambar.
+- **D.** Pensil warna.
 
-**Kunci: C.** Objek kegiatan memasukkan disebut secara langsung sebagai benih.
+**Kunci: C.** Kartu gambar disebut sebagai benda yang dimasukkan.
 
-## 22. Mudah
+## 22. Mudah — ID 29254
 
 Cerita yang memakai kata aku sebagai pelaku biasanya diceritakan dari sudut pandang ...
 
-A. orang yang mengalami sendiri
-B. benda yang tidak disebut
-C. pembaca yang belum hadir
-D. semua tokoh sekaligus
+- **A.** orang yang mengalami sendiri
+- **B.** benda yang tidak disebut
+- **C.** pembaca yang belum hadir
+- **D.** semua tokoh sekaligus
 
 **Kunci: A.** Aku menunjukkan penutur menjadi pelaku atau orang yang mengalami peristiwa.
 
-## 23. Mudah
+## 23. Mudah — ID 29256
 
 “Kemarin, aku berkunjung ke perpustakaan bersama kelas.” Kata yang memberi petunjuk waktu ialah ...
 
-A. perpustakaan
-B. bersama
-C. kelas
-D. kemarin
+- **A.** perpustakaan
+- **B.** bersama
+- **C.** kelas
+- **D.** kemarin
 
 **Kunci: D.** Kemarin menyatakan kapan kunjungan itu berlangsung.
 
-## 24. Mudah
+## 24. Mudah — ID 29258
 
-Kalimat penutup yang sesuai setelah cerita berhasil belajar mengikat tali sepatu ialah ...
+Nita semula tidak bisa mengikat tali sepatu, lalu berhasil setelah berlatih. Kalimat penutup mana sesuai hasil pengalaman itu?
 
-A. Aku senang karena kini dapat mencoba mengikatnya sendiri.
-B. Besok sepatu itu dijual tanpa alasan.
-C. Di pasar banyak buah berwarna hijau.
-D. Aku baru hendak mencari tali untuk pertama kali.
+- **A.** Aku senang karena akhirnya dapat mengikat tali sepatuku sendiri.
+- **B.** Sejak awal aku tidak perlu berlatih sama sekali.
+- **C.** Aku masih belum pernah mengikat tali sepatu.
+- **D.** Besok aku akan membeli sepatu yang lain.
 
-**Kunci: A.** Kunci menutup pengalaman dengan perasaan dan hasil yang berkaitan dengan keberhasilan belajar.
+**Kunci: A.** Penutup mencerminkan keberhasilan setelah belajar.
 
-## 25. Mudah
+## 25. Mudah — ID 29260
 
-Tiga kejadian adalah menyiapkan benih, menanam, lalu menyiram. Kejadian kedua ialah ...
 
-A. menyiapkan benih
-B. memanen buah
-C. menanam
-D. menyiram
 
-**Kunci: C.** Menanam ditempatkan di antara persiapan benih dan penyiraman.
+![Ilustrasi soal](gambar/revisi-indo3-pengalaman-010.png)
 
-## 26. Mudah
+
+Tiga gambar mengisahkan kegiatan Rani membuat kartu. Apa yang ia lakukan pada gambar tengah?
+
+- **A.** Memilih kertas.
+- **B.** Menghias sisi kartu.
+- **C.** Menulis judul kartu.
+- **D.** Menyimpan semua kartu.
+
+**Kunci: C.** Gambar pertama memilih kertas, tengah menulis judul, terakhir menghias.
+
+## 26. Mudah — ID 29262
 
 “Mula-mula kami berkumpul di kelas. Setelah itu, kami berjalan ke aula.” Di mana rombongan berkumpul dahulu?
 
-A. aula
-B. taman
-C. kelas
-D. pasar
+- **A.** aula
+- **B.** taman
+- **C.** kelas
+- **D.** pasar
 
 **Kunci: C.** Mula-mula menandai lokasi awal sebelum rombongan berjalan ke aula.
 
-## 27. Mudah
+## 27. Mudah — ID 29264
 
 Pilih kalimat yang menceritakan pengalaman, bukan ciri benda saja.
 
-A. Meja itu memiliki empat kaki cokelat.
-B. Aku pernah membantu Ibu menata buku di rumah.
-C. Bola itu bulat dan berwarna merah.
-D. Daun itu lonjong dengan ujung runcing.
+- **A.** Meja itu memiliki empat kaki cokelat.
+- **B.** Aku pernah membantu Ibu menata buku di rumah.
+- **C.** Bola itu bulat dan berwarna merah.
+- **D.** Daun itu lonjong dengan ujung runcing.
 
 **Kunci: B.** Kunci memuat pelaku dan kegiatan yang pernah dialami; pilihan lain berupa deskripsi ciri.
 
-## 28. Mudah
+## 28. Mudah — ID 29266
 
-“Saat tiba di taman, aku melihat kupu-kupu.” Peristiwa melihat kupu-kupu terjadi ...
+“Saat tiba di taman, aku melihat kupu-kupu hinggap pada bunga.” Kapan ia melihat kupu-kupu?
 
-A. ketika tokoh masih tidur
-B. sesudah taman ditutup selamanya
-C. ketika tokoh tiba di taman
-D. sebelum tokoh pernah berangkat
+- **A.** Sebelum berangkat ke taman.
+- **B.** Setelah meninggalkan taman.
+- **C.** Ketika tiba di taman.
+- **D.** Ketika melihat foto di rumah.
 
-**Kunci: C.** Hubungan saat tiba menempatkan pengamatan pada waktu kedatangan di taman.
+**Kunci: C.** Saat tiba secara tepat menerangkan waktu pengamatan.
 
-## 29. Mudah
+## 29. Mudah — ID 29268
 
-Cerita tentang kunjungan ke museum lebih mudah diikuti jika disusun ...
+Tika memiliki empat catatan: pulang, berangkat, melihat koleksi museum, dan mendengarkan pemandu. Jika ia ingin menulis cerita dari awal sampai akhir, dasar menyusunnya adalah ...
 
-A. dengan nama tokoh diganti setiap kalimat
-B. dengan akhir selalu dihapus
-C. menurut urutan kejadian
-D. menurut warna semua huruf
+- **A.** urutan panjang kata pada catatan
+- **B.** ukuran tulisan setiap catatan
+- **C.** urutan kejadian
+- **D.** urutan huruf awal setiap kalimat
 
-**Kunci: C.** Urutan kejadian membantu pembaca memahami perpindahan kegiatan dari awal sampai akhir.
+**Kunci: C.** Urutan kejadian membuat pembaca mengikuti perjalanan pengalaman.
 
-## 30. Mudah
+## 30. Mudah — ID 29270
 
 “Aku menjatuhkan pensil. Sesudah itu, kupungut pensil tersebut.” Kejadian pertama ialah ...
 
-A. pensil dipinjamkan
-B. pensil jatuh
-C. pensil dibeli
-D. pensil dipungut
+- **A.** pensil dipinjamkan
+- **B.** pensil jatuh
+- **C.** pensil dibeli
+- **D.** pensil dipungut
 
 **Kunci: B.** Kalimat pertama menyebut pensil terjatuh; sesudah itu menandai tindakan memungut.
 
-## 31. Sedang
+## 31. Sedang — ID 24702
 
-Kelas tiga hendak membuat taman kecil. Awalnya setiap kelompok ingin menanam jenis berbeda di tempat yang sama. Setelah membagi petak, mereka dapat menanam bersama tanpa saling mengganggu. Ringkasan yang paling mencakup cerita ialah ...
+Kelas tiga hendak membuat album lingkungan. Dua kelompok memilih gambar laut, padahal belum ada kelompok yang membahas bukit. Mereka berdiskusi dan membagi tema sehingga album memuat keduanya.
+Kalimat mana mempertahankan masalah sekaligus penyelesaian?
 
-A. petak taman harus berbentuk sama besar
-B. kelas tiga hanya boleh menanam satu jenis tanaman
-C. pembagian petak melancarkan kerja membuat taman
-D. semua kelompok berhenti membuat taman
+- **A.** Dua kelompok sama-sama memilih gambar laut.
+- **B.** Album memuat gambar lingkungan yang berbeda.
+- **C.** Pembagian tema setelah diskusi membuat album mencakup laut dan bukit.
+- **D.** Kelas tiga berdiskusi sebelum menyusun album.
 
-**Kunci: C.** Ringkasan mencakup rencana, masalah penggunaan tempat, dan penyelesaiannya; tidak menambahkan aturan ukuran petak.
+**Kunci: C.** Semua pilihan memuat sebagian cerita, tetapi hanya kunci menghubungkan tema yang semula bertumpuk dengan hasil pembagian tema.
 
-## 32. Sedang
+## 32. Sedang — ID 24704
 
-Rani ingin membuat layang-layang. Kertas pertamanya robek karena ditarik terlalu kuat. Ia mencoba lagi dengan lebih hati-hati hingga layang-layangnya dapat diterbangkan. Gagasan yang menyatukan ketiga kalimat ialah ...
+Gambar pertama Rani tidak cocok dengan pola yang diminta. Ia membaca petunjuk lagi, menemukan satu bentuk yang tertukar, lalu memperbaikinya. Tak perlu memulai dari awal; gambarnya akhirnya sesuai.
+Bagian yang menyatukan cerita ialah ...
 
-A. kertas yang robek selalu dapat diterbangkan
-B. layang-layang hanya dibuat dari kertas robek
-C. Rani berhasil setelah memperbaiki cara kerja
-D. Rani tidak pernah mengalami kesulitan
+- **A.** Rani membaca petunjuk sebelum melihat gambar pertama.
+- **B.** Rani harus mengganti seluruh gambar yang salah.
+- **C.** Rani menemukan kesalahan dan memperbaiki gambar hingga sesuai pola.
+- **D.** Rani mencoba membuat bentuk baru tanpa pola.
 
-**Kunci: C.** Cerita memuat kegagalan awal, perubahan cara, dan keberhasilan Rani.
+**Kunci: C.** Gagasan utama mencakup ketidaksesuaian, usaha mencari sebab dan hasil perbaikan.
 
-## 33. Sedang
+## 33. Sedang — ID 24706
 
-Di tepi kebun, Bagas menemukan dompet. Ia sempat ingin segera pulang, tetapi menyerahkannya kepada penjaga kebun. Tidak lama kemudian pemilik dompet datang mengambilnya. Judul yang paling mewakili keseluruhan cerita adalah ...
+Bagas menemukan dompet tertinggal di bangku taman. Ia menyerahkannya kepada petugas yang dikenal. Pemilik kemudian datang mengambil dompet itu.
+Judul mana mencakup perjalanan benda sejak ditemukan hingga kembali kepada pemilik?
 
-A. Jalan Pulang Bagas
-B. Dompet yang Dikembalikan
-C. Dompet Baru di Toko
-D. Penjaga Kebun yang Tidur
+- **A.** Dompet di Bangku Taman
+- **B.** Dompet yang Dikembalikan
+- **C.** Bagas Bertemu Petugas
+- **D.** Pemilik Datang ke Taman
 
-**Kunci: B.** Dompet ditemukan lalu diserahkan hingga kembali kepada pemilik, sehingga judul itu mencakup rangkaian utama.
+**Kunci: B.** Menemukan, menyerahkan, hingga pemilik menerima kembali merupakan alur pengembalian dompet. Judul lain menyoroti satu tahap.
 
-## 34. Sedang
+## 34. Sedang — ID 24708
 
-Lomba membaca akan berlangsung dua hari lagi. Hana masih sering melewatkan tanda titik. Kakaknya mengajak Hana berlatih berhenti pada akhir kalimat, dan pada hari lomba bacaan Hana lebih jelas. Apa ide pokoknya?
+Hana masih sering melewatkan tanda titik saat membaca nyaring. Kakaknya mengajak Hana berlatih berhenti pada akhir kalimat. Pada latihan berikutnya, bacaan Hana lebih jelas.
+Pilih kalimat yang menunjukkan usaha dan hasil.
 
-A. Hana menghafal semua tanda di jalan
-B. lomba membaca dibatalkan dua hari sebelumnya
-C. Kakak menggantikan Hana dalam lomba
-D. Hana berlatih tanda baca agar membaca lebih jelas
+- **A.** Hana sering melewatkan tanda titik.
+- **B.** Kakak menemani Hana membaca sebuah cerita.
+- **C.** Hana membaca nyaring pada latihan berikutnya.
+- **D.** Hana berlatih memperhatikan tanda baca sehingga bacaannya makin jelas.
 
-**Kunci: D.** Masalah, latihan, dan hasilnya semuanya berkaitan dengan kejelasan bacaan Hana.
+**Kunci: D.** Latihan memperhatikan tanda baca adalah usaha yang menghasilkan bacaan lebih jelas.
 
-## 35. Sedang
+## 35. Sedang — ID 24710
 
-Pagi itu Damar terlambat bangun. Ia ingin melewatkan sarapan, tetapi Ibu menyiapkan roti untuk dibawa. Damar memakannya sebelum pelajaran dimulai sehingga dapat belajar dengan nyaman. Apa peristiwa utama yang diringkas teks itu?
+Damar hampir tidak sempat sarapan karena bangun terlambat. Ibu menyiapkan roti, dan Damar memakannya sebelum pelajaran dimulai. “Untung aku sempat sarapan,” katanya.
+Apa inti kejadian itu tanpa mengubahnya menjadi kebiasaan sehari-hari?
 
-A. Damar selalu terlambat ke sekolah
-B. Damar tetap sarapan meski terlambat bangun
-C. Ibu mengantar roti kepada semua murid
-D. Damar makan selama seluruh pelajaran
+- **A.** Damar selalu terlambat bangun dan makan roti.
+- **B.** Damar tetap sarapan meskipun bangun terlambat pada hari itu.
+- **C.** Damar memilih melewatkan sarapan setiap hari.
+- **D.** Ibu menyiapkan sarapan untuk seluruh kelas.
 
-**Kunci: B.** Teks hanya menceritakan satu kejadian: sarapan tetap terpenuhi melalui roti bekal, bukan kebiasaan selalu terlambat.
+**Kunci: B.** Cerita hanya menyebut kejadian hari itu dan menunjukkan sarapan tetap terpenuhi. Tidak ada bukti kebiasaan selalu terlambat.
 
-## 36. Sedang
+## 36. Sedang — ID 24712
 
-Amel membawa bibit bunga untuk kegiatan kelas. Di perjalanan potnya retak. Ia membungkus bagian retak dengan kain agar tanah tidak tercecer, lalu meminta bantuan guru memindahkan bibit. Ringkasan terbaik ialah ...
+Amel membawa kumpulan gambar bunga ke kelas. Salah satu gambar terlepas dari kertasnya. Ia meminta bantuan guru menata ulang gambar sehingga kumpulan itu dapat ditunjukkan saat presentasi.
+Manakah ringkasan yang tidak membuang masalah maupun hasil?
 
-A. Amel membeli kain untuk kegiatan menjahit
-B. Amel menjaga bibit dan meminta bantuan memindahkannya
-C. Amel membuang bibit karena pot retak
-D. guru memecahkan pot bunga milik Amel
+- **A.** Amel membawa kumpulan gambar bunga ke kelas.
+- **B.** Amel menata kembali gambar yang terlepas dengan bantuan guru agar siap dipresentasikan.
+- **C.** Guru menemani Amel saat presentasi.
+- **D.** Satu gambar Amel terlepas dari kertasnya.
 
-**Kunci: B.** Kunci memuat gangguan dan dua tindakan yang menjaga bibit tanpa mengubah fakta.
+**Kunci: B.** Kunci mempertahankan masalah gambar terlepas, bantuan guru, dan kesiapan untuk presentasi. Rincian tunggal belum mencakup alur.
 
-## 37. Sedang
+## 37. Sedang — ID 24714
 
-Saat latihan drama, suara Luki hampir tidak terdengar. Ia berlatih berbicara sambil menghadap penonton. Pada latihan berikutnya, teman-teman dapat mendengar dialognya. Kalimat mana yang paling tepat menjadi pokok cerita?
+Saat latihan drama, Luki kesulitan mengucapkan dialog dengan jelas. Guru menunjukkan cara membaca kalimat. Luki berlatih hingga teman-temannya memahami dialognya.
+Manakah judul yang mencakup perubahan Luki?
 
-A. penonton menolak menonton drama
-B. Luki mengganti semua dialog temannya
-C. suara semua pemain selalu terlalu keras
-D. Luki memperbaiki penyampaian dialog
+- **A.** Dialog yang Diberikan Guru
+- **B.** Pertunjukan Drama Kelas
+- **C.** Teman-Teman Mendengarkan Luki
+- **D.** Luki Makin Jelas Membawakan Dialog
 
-**Kunci: D.** Perubahan cara berbicara menjadi penghubung antara masalah awal dan hasil latihan berikutnya.
+**Kunci: D.** Judul kunci mencakup perkembangan dari kesulitan menuju penyampaian yang lebih jelas.
 
-## 38. Sedang
+## 38. Sedang — ID 24716
 
-Sebuah jembatan kecil di kebun sekolah licin setelah hujan. Murid-murid berhenti di depannya. Guru mengajak mereka memakai jalan lain dan melaporkan bagian licin itu kepada petugas. Apa inti cerita tersebut?
+Guru semula merencanakan kegiatan di halaman. Karena cuaca tidak mendukung, ia menggantinya dengan membaca gambar lingkungan bersama di kelas. Anak-anak tetap dapat membahas topik yang sama.
+Apa inti perubahan rencana di atas?
 
-A. murid-murid berlomba berlari di jembatan
-B. petugas melarang semua orang masuk sekolah
-C. guru membangun jembatan saat hujan
-D. rombongan memilih jalan aman
+- **A.** Kegiatan membaca gambar dibatalkan karena cuaca.
+- **B.** Guru mengganti materi lingkungan menjadi berhitung.
+- **C.** Anak-anak menghentikan semua kegiatan belajar.
+- **D.** Cara belajar disesuaikan agar tujuan tetap dapat dicapai.
 
-**Kunci: D.** Kegiatan berhenti, mencari jalan lain, dan melapor bertujuan menghindari bahaya jembatan licin.
+**Kunci: D.** Topik tetap sama meskipun cara belajar berubah. Penyesuaian mempertahankan tujuan kegiatan.
 
-## 39. Sedang
+## 39. Sedang — ID 24718
 
-Farah menyiapkan surat untuk sahabat yang pindah kota. Ia menuliskan kabar kelas, menambahkan doa, dan menanyakan sekolah baru sahabatnya. Judul yang paling tepat ialah ...
+Farah menulis surat kepada sahabat yang pindah kota. Ia menceritakan kabar kelas dan menanyakan pengalaman di sekolah baru sahabatnya.
+Mana judul yang paling menggambarkan isi surat itu?
 
-A. Perjalanan Farah Pindah Kota
-B. Daftar Semua Kota
-C. Surat untuk Sahabat yang Pindah
-D. Sekolah Baru Farah
+- **A.** Sekolah Baru Farah
+- **B.** Daftar Nama Kota
+- **C.** Surat untuk Sahabat yang Pindah
+- **D.** Kelas yang Ditinggalkan Farah
 
-**Kunci: C.** Isi surat menghubungkan Farah dengan sahabat yang pindah, bukan menceritakan Farah pindah sekolah.
+**Kunci: C.** Farah menulis surat kepada sahabat yang pindah. Tidak ada peristiwa Farah sendiri pindah sekolah.
 
-## 40. Sedang
+## 40. Sedang — ID 24720
 
-Dito menaruh bola di halaman lalu masuk sebentar. Ketika kembali, bola telah menggelinding ke bawah bangku. Ia mencarinya di sekitar halaman hingga menemukannya. Apa pokok cerita ini?
+Dito tidak menemukan bola mainannya. Ia ingat telah meletakkannya di dekat bangku dan bertanya kepada Kakak. Kakak menunjukkan bahwa bola itu berada dalam keranjang mainan.
+Ringkaslah usaha Dito.
 
-A. bola Dito dibawa temannya ke kota
-B. Dito mencari bola yang bergeser
-C. Dito membeli bangku untuk menyimpan bola
-D. Dito meninggalkan bola selamanya
+- **A.** Dito memindahkan seluruh mainan ke halaman.
+- **B.** Dito meminta bantuan hingga menemukan bola yang dicari.
+- **C.** Kakak menyembunyikan bola Dito dengan sengaja.
+- **D.** Dito menukar bola dengan keranjang.
 
-**Kunci: B.** Teks menceritakan bola yang berpindah dan usaha Dito menemukannya, tanpa peristiwa pencurian.
+**Kunci: B.** Dito mengalami masalah kehilangan bola dari tempat yang diingatnya dan memperoleh bantuan untuk menemukannya.
 
-## 41. Sedang
+## 41. Sedang — ID 24722
 
-Wati ingin membantu membuat papan nama tanaman. Tulisannya mula-mula terlalu kecil untuk dibaca. Setelah mencoba huruf lebih besar pada kertas bekas, ia membuat papan yang mudah dibaca. Apa simpulan yang merangkum cerita?
+Wati membuat tulisan judul untuk pameran kelas. Teman yang membacanya kesulitan memahami beberapa kata. Wati menyusun ulang judul bersama guru hingga pesannya lebih jelas.
+Apa gagasan yang menghubungkan awal dan akhir cerita?
 
-A. Wati mengganti semua tanaman sekolah
-B. papan nama tanaman tidak perlu dibaca
-C. Wati memperbaiki tulisan pada papan nama
-D. kertas bekas selalu lebih mahal
+- **A.** Wati mengganti semua gambar pameran.
+- **B.** Teman Wati meminta pameran dibatalkan.
+- **C.** Wati memperbaiki pilihan kata agar judul mudah dipahami.
+- **D.** Guru menulis seluruh judul sendiri.
 
-**Kunci: C.** Tindakan mencoba ukuran huruf dan hasil papan yang terbaca merupakan pokok, bukan fakta harga kertas.
+**Kunci: C.** Tindakan Wati menanggapi kesulitan pembaca dengan menyusun kembali judul, bukan mengganti karya.
 
-## 42. Sedang
+## 42. Sedang — ID 24724
 
-Dalam perjalanan ke lapangan, Aji melihat Adik tertinggal karena tali sandalnya lepas. Ia kembali, membantu memasangnya, lalu berjalan bersama Adik. Bagian mana yang paling layak masuk ringkasan?
+Sepasang tali sandal Adik lepas ketika hendak bermain. Aji membantu membetulkannya, lalu mengajak Adik bermain bersama.
+Mengapa bantuan Aji lebih penting untuk ringkasan daripada warna sandalnya?
 
-A. Aji berencana membeli sepeda
-B. lapangan berada sangat jauh dari rumah
-C. Aji menolong Adik agar dapat berjalan bersama
-D. sandal Adik berwarna merah muda
+- **A.** Warna sandal selalu tidak boleh disebut dalam cerita.
+- **B.** Kalimat tentang Aji harus selalu lebih panjang.
+- **C.** Bantuan menjelaskan bagaimana masalah Adik teratasi.
+- **D.** Semua cerita wajib memakai tokoh kakak.
 
-**Kunci: C.** Kunci memuat tindakan utama dan akibatnya, sedangkan rincian lain tidak dinyatakan dalam cerita.
+**Kunci: C.** Bantuan berhubungan langsung dengan masalah dan hasil. Warna sandal tidak disebut dan tidak menentukan alur.
 
-## 43. Sedang
+## 43. Sedang — ID 24726
 
-Buku pinjaman Nala terkena tetesan air. Ia mengeringkannya sesuai arahan orang dewasa dan memberitahu pustakawan saat mengembalikan buku. Apa inti cerita tersebut?
+Satu buku pinjaman Nala terkena air. Ia meminta arahan orang dewasa dan jujur saat mengembalikannya kepada pustakawan.
+Kalimat yang menyimpulkan sikap Nala adalah ...
 
-A. Nala menyembunyikan buku agar tidak dikembalikan
-B. Nala bertanggung jawab atas buku pinjaman
-C. pustakawan memberikan semua buku kepada Nala
-D. buku Nala sengaja direndam di sungai
+- **A.** Nala ingin memiliki buku itu sendiri.
+- **B.** Nala bertanggung jawab terhadap buku yang dipinjamnya.
+- **C.** Nala menyalahkan pustakawan atas kejadian itu.
+- **D.** Nala mengembalikan buku tanpa memberi keterangan.
 
-**Kunci: B.** Menangani buku dan melaporkan kejadiannya menunjukkan tanggung jawab atas buku pinjaman.
+**Kunci: B.** Melaporkan keadaan buku dan meminta bantuan menunjukkan sikap tanggung jawab.
 
-## 44. Sedang
+## 44. Sedang — ID 24728
 
-Bayu membawa kotak bekal yang tutupnya longgar. Sebelum berangkat, ia mengujinya dengan memiringkan kotak. Karena masih terbuka, ia meminta kotak lain kepada Ibu. Gagasan pokok cerita itu ialah ...
+Bayu hendak membuat poster kegiatan membaca. Ia semula memilih judul “Bintang-Bintang”, hanya karena bunyinya menarik. Setelah membaca kembali isi poster, ia mengganti judul menjadi “Hari Membaca Bersama”.
+Apa yang terutama dipelajari Bayu?
 
-A. Bayu memilih makanan paling mahal
-B. Bayu memastikan tutup kotak bekalnya rapat
-C. Ibu memasak di dalam kotak bekal
-D. Bayu menumpahkan semua makanan di sekolah
+- **A.** Menggambar bintang selalu lebih mudah daripada membaca.
+- **B.** Memilih judul berdasarkan isi, bukan hanya daya tarik kata.
+- **C.** Mempertahankan judul pertama walau tidak sesuai isi.
+- **D.** Membuat poster lebih banyak untuk setiap judul.
 
-**Kunci: B.** Mengujikan tutup dan mengganti kotak berkaitan langsung dengan keamanan penyimpanan bekal.
+**Kunci: B.** Judul pertama dipilih karena menarik, tetapi judul kedua lebih sesuai isi poster. Perubahan pilihan menunjukkan pemahaman fungsi judul.
 
-## 45. Sedang
+## 45. Sedang — ID 24730
 
-Keluarga Nuri akan berkunjung ke rumah Kakek. Nuri menyiapkan buku kesukaan Kakek dan memasukkannya ke tas. Di sana mereka membaca bersama di beranda. Apa ringkasan paling tepat?
+Nuri menyiapkan buku kesukaan Kakek sebelum berkunjung. Ketika bertemu, ia membuka buku itu dan mereka membaca bersama.
+Ringkasan apa menghubungkan kedua kejadian?
 
-A. keluarga Nuri membangun beranda baru
-B. Nuri berkunjung tanpa membawa apa-apa
-C. Nuri membawa buku untuk dibaca bersama Kakek
-D. Kakek membeli tas berisi buku untuk Nuri
+- **A.** Nuri menyiapkan sebuah buku sebelum berkunjung.
+- **B.** Kakek membaca buku bersama cucunya.
+- **C.** Nuri membawa buku pilihan untuk dibaca bersama Kakek.
+- **D.** Nuri memilih buku yang disukai Kakek.
 
-**Kunci: C.** Buku disiapkan sebelum berkunjung dan dipakai membaca bersama; dua kejadian itu terhubung.
+**Kunci: C.** Kunci menyatukan persiapan dan kegiatan bersama, sedangkan pilihan lain hanya satu bagian peristiwa.
 
-## 46. Sedang
+## 46. Sedang — ID 29302
 
-(1) Kami menanam bibit. (2) Kami menyiapkan lubang tanam. (3) Kami menyiram tanah di sekitarnya. Urutan pengalaman yang runtut ialah ...
+Tiga bagian cerita belum tersusun: (1) Kami membaca catatan pada kartu. (2) Kami mengambil kartu dari kotak. (3) Kami mengembalikan kartu ke kotak setelah membaca. Urutan mana tepat?
 
-A. 3–2–1
-B. 1–3–2
-C. 1–2–3
-D. 2–1–3
+- **A.** 3–2–1
+- **B.** 1–3–2
+- **C.** 1–2–3
+- **D.** 2–1–3
 
-**Kunci: D.** Lubang perlu tersedia sebelum bibit ditanam, lalu tanah sekitar disiram setelah penanaman.
+**Kunci: D.** Kartu diambil, dibaca, kemudian dikembalikan.
 
-## 47. Sedang
+## 47. Sedang — ID 29304
 
-“Aku menyiapkan bekal. ... aku memasukkannya ke tas.” Kata penghubung yang tepat agar menunjukkan tahap berikutnya ialah ...
+“Aku menyusun gambar di atas meja. ... aku menambahkan keterangan pada setiap gambar.” Kata penghubung untuk kegiatan berikutnya adalah ...
 
-A. sebab itu belum pernah
-B. meskipun
-C. sebelumnya
-D. setelah itu
+- **A.** Sebelumnya,
+- **B.** Meski demikian,
+- **C.** Sebagai contoh,
+- **D.** Setelah itu,
 
-**Kunci: D.** Memasukkan bekal terjadi sesudah penyiapan, sehingga setelah itu sesuai hubungan waktunya.
+**Kunci: D.** Setelah itu menunjukkan tindakan berikut, bukan contoh, pertentangan, atau kejadian sebelumnya.
 
-## 48. Sedang
+## 48. Sedang — ID 29306
 
-Nia ingin menceritakan kunjungan dari berangkat sampai pulang. Kalimat mana paling tepat diletakkan di awal?
+Nia hendak menceritakan kunjungan ke museum secara kronologis. Kalimat mana cocok sebagai pembuka sebelum peristiwa lain?
 
-A. Sebelum pulang, kami berfoto bersama pemandu.
-B. Sepulang dari museum, aku menulis catatan.
-C. Akhirnya kami tiba kembali di sekolah.
-D. Pukul delapan, kami berkumpul untuk berangkat ke museum.
+- **A.** Sebelum pulang, kami berfoto bersama pemandu.
+- **B.** Sepulang dari museum, aku menulis catatan.
+- **C.** Akhirnya kami tiba kembali di sekolah.
+- **D.** Pukul delapan, kelas kami berkumpul untuk kunjungan ke museum.
 
-**Kunci: D.** Kunci memberi titik awal perjalanan, sedangkan tiga pilihan lain terjadi menjelang atau sesudah kepulangan.
+**Kunci: D.** Berkumpul untuk berangkat mendahului foto, kepulangan, dan catatan setelahnya.
 
-## 49. Sedang
+## 49. Sedang — ID 29308
 
-“Aku menyiram tanaman. Karena itu tanah menjadi basah.” Ringkasan yang menjaga sebab dan akibat ialah ...
+“Aku menambahkan alas di bawah kertas. Karena itu, kertas tidak lagi bergeser ketika aku menulis.” Ringkasan yang menjaga sebab dan hasil adalah ...
 
-A. tanaman disiram karena tanah sudah pasti basah
-B. tanah tidak berubah meski telah disiram
-C. tanah basah menyebabkan aku membeli tanaman
-D. tanah menjadi basah setelah disiram
+- **A.** Karena kertas diam, aku menambahkan alas.
+- **B.** Kertas terus bergeser walau telah diberi alas.
+- **C.** Aku menulis dahulu, lalu kertas bergeser karena alas ditambah.
+- **D.** Setelah diberi alas, kertas tidak lagi bergeser saat ditulisi.
 
-**Kunci: D.** Penyiraman menjadi sebab dan tanah basah akibat, sehingga hubungan itu tidak boleh dibalik.
+**Kunci: D.** Alas ditambahkan menjadi sebab perubahan; kertas tidak bergeser sebagai hasil.
 
-## 50. Sedang
+## 50. Sedang — ID 29310
 
-Cerita tentang latihan menari memuat kalimat “Harga tomat di pasar turun” di tengah urutan latihan. Apa yang perlu dilakukan?
+Draf latihan tari: “Kami mendengarkan irama. Setelah itu kami mencoba gerakan pertama. Sampul bukuku berwarna biru. Pelatih mengulang bagian yang belum serempak.” Bagaimana menjaga kepaduan cerita?
 
-A. hapus semua langkah latihan yang sudah runtut
-B. ulang kalimat harga tomat pada penutup latihan
-C. ganti nama penari menjadi nama tomat
-D. hapus atau pisahkan kalimat itu karena tidak berkaitan dengan pengalaman latihan
+- **A.** Hapus kalimat tentang gerakan pertama.
+- **B.** Pindahkan kalimat sampul buku menjadi penutup tanpa mengubahnya.
+- **C.** Ubah semua kalimat agar berisi warna sampul.
+- **D.** Hapus kalimat tentang sampul buku karena tidak terkait latihan.
 
-**Kunci: D.** Kalimat harga tomat tidak mendukung rangkaian pengalaman menari dan mengganggu kepaduan topik.
+**Kunci: D.** Tiga kalimat latihan padu; sampul buku merupakan rincian di luar rangkaian.
 
-## 51. Sedang
+## 51. Sedang — ID 29312
 
-“Dari rumah kami berjalan ke taman. Di sana, aku membantu menyiram.” Kata di sana merujuk pada ...
+“Dari kelas kami menuju ruang seni. Di sana, aku melihat gambar-gambar yang akan dipamerkan.” Di sana merujuk pada ...
 
-A. sekolah
-B. tempat yang belum disebut sama sekali
-C. taman
-D. rumah
+- **A.** kelas
+- **B.** perpustakaan
+- **C.** ruang seni
+- **D.** halaman sekolah
 
-**Kunci: C.** Tempat terakhir yang dituju dan menjadi latar tindakan berikut ialah taman.
+**Kunci: C.** Ruang seni merupakan tempat tujuan terakhir.
 
-## 52. Sedang
+## 52. Sedang — ID 29314
 
-(1) Kue sudah dingin lalu dimasukkan ke kotak. (2) Ibu mengeluarkan kue matang dari oven. (3) Aku menyiapkan kotak bersih. Urutan mana masuk akal jika kotak disiapkan setelah kue keluar?
+Tiga catatan: (1) Setelah kering, gambar dimasukkan ke map. (2) Aku menyelesaikan gambar dengan cat air. (3) Aku menyiapkan map setelah menggambar. Susunan yang memenuhi semua hubungan waktunya adalah ...
 
-A. 3–1–2
-B. 2–1–3
-C. 1–2–3
-D. 2–3–1
+- **A.** 3–2–1
+- **B.** 2–1–3
+- **C.** 1–2–3
+- **D.** 2–3–1
 
-**Kunci: D.** Kue keluar dahulu, kotak disiapkan setelahnya sesuai syarat, lalu kue yang sudah dingin masuk ke kotak.
+**Kunci: D.** Gambar selesai sebelum map disiapkan; gambar kering dimasukkan sesudah kedua persiapan.
 
-## 53. Sedang
+## 53. Sedang — ID 29316
 
-Raka menulis, “Aku pergi ke kebun bersama Ayah. Dia membawa cangkul, sedangkan aku membawa air.” Siapa yang membawa cangkul?
+“Aku duduk bersama Ayah di meja. Dia membaca cerita, sedangkan aku mencatat judulnya.” Siapa yang membaca cerita?
 
-A. Raka
-B. Ayah
-C. semua murid
-D. penjaga kebun yang belum disebut
+- **A.** Aku.
+- **B.** Ayah.
+- **C.** Ayah dan aku bersamaan.
+- **D.** Guru.
 
-**Kunci: B.** Kata dia merujuk Ayah yang sudah diperkenalkan dan dibedakan dari aku.
+**Kunci: B.** Dia merujuk Ayah yang telah diperkenalkan, dibedakan oleh sedangkan aku.
 
-## 54. Sedang
+## 54. Sedang — ID 29318
 
-“Aku lupa membawa buku. Sesampainya di kelas, aku meminjam kepada teman.” Kalimat penutup yang paling sesuai ialah ...
+Rara menulis pengalaman dengan sudut pandang aku. Bukunya tertinggal di rumah dan ia meminjam buku seizin teman. Penutup paling selaras adalah ...
 
-A. Semua teman selalu wajib membawa dua buku untukku.
-B. Aku mengganti cerita ini dengan pengalaman membeli sepatu.
-C. Aku merasa tidak perlu menyiapkan tas lagi.
-D. Sejak itu, aku memeriksa isi tas sebelum berangkat.
+- **A.** Sejak itu, aku selalu mengandalkan buku orang lain.
+- **B.** Aku senang karena buku ketinggalan berarti tidak perlu belajar.
+- **C.** Lain kali aku akan mengganti semua buku dengan mainan.
+- **D.** Sejak pengalaman itu, aku membiasakan memeriksa perlengkapan belajar.
 
-**Kunci: D.** Penutup kunci menarik pelajaran yang langsung berkaitan dengan masalah buku tertinggal.
+**Kunci: D.** Memeriksa perlengkapan berkaitan langsung dengan masalah buku tertinggal.
 
-## 55. Sedang
+## 55. Sedang — ID 29320
 
-Sinta hendak menceritakan kegiatan membersihkan halaman. Mana susunan yang paling jelas?
+Sinta menuliskan catatan sesudah menyelesaikan kolase. Urutan cerita yang paling runtut ialah ...
 
-A. menyapu–merapikan alat–mengumpulkan daun–menyiapkan sapu
-B. menyiapkan sapu–menyapu daun–mengumpulkan daun–merapikan alat
-C. merapikan alat–mengumpulkan daun–menyiapkan sapu–menyapu
-D. mengumpulkan daun–menyimpan sapu–menyiapkan sapu–menyapu
+- **A.** menyusun bentuk–merapikan bahan–menyiapkan kertas–menempel
+- **B.** menyiapkan kertas–menyusun bentuk–menempel–merapikan bahan
+- **C.** merapikan bahan–menempel–menyiapkan kertas–menyusun bentuk
+- **D.** menempel–menyiapkan kertas–merapikan bahan–menyusun bentuk
 
-**Kunci: B.** Kunci bergerak dari persiapan, pekerjaan utama, pengumpulan hasil, hingga penutupan kegiatan.
+**Kunci: B.** Mulai persiapan, susun desain, tempel, dan selesai dengan merapikan bahan.
 
-## 56. Sedang
+## 56. Sedang — ID 29322
 
-Cerita menyebut hari Minggu di awal, tetapi kalimat berikutnya mengatakan “Pada hari Senin yang sama”. Apa yang perlu diperiksa?
+Awal catatan: “Hari Minggu kami mulai membuat poster.” Kalimat berikut: “Pada hari Senin yang sama, kami melanjutkan pekerjaan.” Masalah yang perlu diperbaiki adalah ...
 
-A. warna tinta yang dipakai
-B. jumlah tanda seru dalam judul
-C. panjang nama semua tokoh
-D. konsistensi keterangan hari
+- **A.** Poster sudah selesai sebelum dibuat.
+- **B.** Kata kami merujuk pada satu orang.
+- **C.** Tempat membuat poster belum diketahui.
+- **D.** Minggu dan Senin disebut sebagai hari yang sama.
 
-**Kunci: D.** Dua hari yang berbeda tidak dapat disebut hari yang sama tanpa penjelasan perpindahan waktu.
+**Kunci: D.** Minggu dan Senin adalah hari berbeda; perpindahan perlu penanda keesokan hari.
 
-## 57. Sedang
+## 57. Sedang — ID 29324
 
-“Aku hampir menyerah karena simpul tali terus lepas. Kakak menunjukkan caranya. Setelah mencoba lagi, simpulku bertahan.” Apa yang berubah di akhir pengalaman?
+Awalnya Danu selalu salah membaca satu kata dalam puisi. Guru memberi contoh pelafalannya. Danu mencoba lagi sampai tepat. Apa perubahan pada akhir pengalaman?
 
-A. tokoh berhenti sebelum mendapat bantuan
-B. tokoh berhasil setelah mendapat contoh dan mencoba ulang
-C. Kakak tidak pernah menjelaskan apa pun
-D. simpul tetap lepas tanpa perubahan
+- **A.** Guru membaca seluruh puisi sebagai pengganti Danu.
+- **B.** Danu berhasil melafalkan kata setelah contoh dan latihan ulang.
+- **C.** Danu berhenti sebelum mendengar contoh.
+- **D.** Danu tidak mengalami perubahan setelah latihan.
 
-**Kunci: B.** Contoh Kakak dan percobaan ulang mendahului simpul yang akhirnya bertahan.
+**Kunci: B.** Guru memberi contoh; hasil dicapai lewat latihan sendiri.
 
-## 58. Sedang
+## 58. Sedang — ID 29326
 
 Kalimat “Kami pulang setelah semua alat dikembalikan” paling tepat diletakkan ...
 
-A. di tengah daftar bahan tanpa kegiatan
-B. sebelum kelompok pernah berangkat
-C. sesudah bagian yang menceritakan kegiatan dan pemberesan
-D. sebagai pengganti semua kejadian inti
+- **A.** di tengah daftar bahan tanpa kegiatan
+- **B.** sebelum kelompok pernah berangkat
+- **C.** sesudah bagian yang menceritakan kegiatan dan pemberesan
+- **D.** sebagai pengganti semua kejadian inti
 
 **Kunci: C.** Kalimat pulang menjadi penutup setelah kegiatan dan pengembalian alat, sesuai penanda setelah.
 
-## 59. Sedang
+## 59. Sedang — ID 29328
 
-Dua kalimat berbunyi, “Aku melihat pot retak. Aku meminta guru membantu memindahkan tanaman.” Penghubung yang menunjukkan alasan tindakan ialah ...
+Dua kalimat: “Aku melihat satu judul kartu lepas. Aku meminta guru membantu memeriksanya.” Gabungan mana menyatakan alasan meminta bantuan tanpa mengarang sebab judul lepas?
 
-A. Karena pot retak, aku meminta guru membantu memindahkan tanaman.
-B. Aku meminta bantuan sehingga pot pasti retak lebih dahulu.
-C. Meskipun pot tidak pernah ada, aku meminta guru memindahkan tanaman.
-D. Sebelum melihat pot, tanaman sudah dipindah olehku tanpa bantuan.
+- **A.** Karena melihat judul kartu lepas, aku meminta guru membantu memeriksanya.
+- **B.** Guru memeriksa kartu sehingga judulnya pasti lepas.
+- **C.** Aku meminta bantuan sebelum melihat adanya perbedaan judul.
+- **D.** Judul lepas karena guru tidak memeriksanya sejak pagi.
 
-**Kunci: A.** Retaknya pot memberi alasan mencari bantuan memindahkan tanaman, tanpa menambah penyebab retakan.
+**Kunci: A.** Judul lepas mendorong permintaan bantuan; penyebab judul lepas tidak diketahui.
 
-## 60. Sedang
+## 60. Sedang — ID 29330
 
-Dalam cerita pribadi, penulis memakai aku pada awal, lalu tiba-tiba menulis “Dina melakukannya” untuk dirinya tanpa mengenalkan nama. Apa perbaikan yang paling jelas?
+Nia menulis pengalaman dengan aku, lalu “Nia menaruh buku itu di rak.” Ia masih menceritakan dirinya, bukan tokoh lain. Bagaimana agar sudut pandang konsisten?
 
-A. hapus semua kata kerja dalam cerita
-B. gunakan aku secara konsisten untuk pelaku yang sama
-C. ganti semua tokoh menjadi orang yang berbeda
-D. ubah tempat kejadian agar pergantian nama tidak tampak
+- **A.** Ubah judul cerita menjadi nama rak.
+- **B.** Ubah Nia menjadi aku pada kalimat itu.
+- **C.** Ubah Nia menjadi mereka meskipun pelakunya seorang.
+- **D.** Hapus keterangan kegiatan menaruh buku.
 
-**Kunci: B.** Konsistensi penyebutan menjaga pembaca mengenali pelaku yang sama dan tidak menyangka ada tokoh baru.
+**Kunci: B.** Aku harus tetap merujuk penutur yang sama.
 
-## 61. Sulit
+## 61. Sulit — ID 24762
 
-Ari membawa payung baru untuk pertunjukan kelas. Angin membuat atap panggung sementara terlepas, sehingga pertunjukan harus dipindah. Ari dan teman-temannya memindahkan kursi ke aula; payung itu akhirnya tetap di tas. Judul yang mencakup peristiwa terpenting tanpa terjebak pada benda pembuka ialah ...
+“Payung Baru Ari” merupakan judul pertama cerita ini. Ari datang membawa payung itu, tetapi ketika hujan mulai turun, guru mengganti pertunjukan luar ruangan menjadi pembacaan cerita di kelas. Para pemain menata ulang urutan cerita dan semua mendapat giliran. Payung tetap berada di tas Ari.
+Manakah penilaian paling tepat terhadap judul pertama?
 
-A. Memindahkan Pertunjukan ke Aula
-B. Kursi-Kursi yang Dipindahkan Ari
-C. Atap Panggung yang Terlepas karena Angin
-D. Payung Baru yang Tetap di Dalam Tas
+- **A.** Judul terlalu menonjolkan benda pembuka; tema utama ialah pertunjukan yang tetap terlaksana setelah penyesuaian.
+- **B.** Judul sudah tepat karena payung memegang peran dalam penyelesaian masalah.
+- **C.** Judul kurang tepat karena semua judul wajib memuat nama guru.
+- **D.** Judul tepat karena pertunjukan dibatalkan akibat hujan.
 
-**Kunci: A.** Atap yang terlepas menimbulkan masalah dan pemindahan ke aula menyelesaikannya. Judul lain hanya mengambil payung, atap, atau kursi tanpa mencakup perubahan tempat pertunjukan.
+**Kunci: A.** Payung tidak dipakai untuk menyelesaikan persoalan. Penyesuaian acara dan keberhasilan memberi giliran kepada semua pemain merupakan rangkaian utama.
 
-## 62. Sulit
+## 62. Sulit — ID 24764
 
-Nara ingin memenangkan lomba kebun kelas. Ketika tanaman temannya layu, ia membagi air yang dibawanya meskipun waktunya untuk menghias pot berkurang. Tanamannya sendiri tidak mendapat juara, tetapi kebun kelas menjadi segar bersama. Gagasan utama yang paling didukung semua peristiwa adalah ...
+Nara ingin karyanya terpilih sebagai sampul album kelas. Saat mengetahui kelompok lain kekurangan ilustrasi, ia memberikan salah satu gambar terbaiknya. Sampul kelompok Nara tidak terpilih, tetapi album kelas selesai dan semua kelompok mempunyai ilustrasi.
+Gagasan mana paling kuat didukung oleh ketiga tahap cerita tersebut?
 
-A. tanaman Nara tidak mendapat juara dalam lomba
-B. Nara membagi air kepada teman yang tanamannya layu
-C. Nara semula ingin memenangkan lomba kebun kelas
-D. Nara memilih kebutuhan bersama dibanding menang sendiri
+- **A.** Nara mempunyai banyak ilustrasi yang dapat dipilih.
+- **B.** Sampul kelompok Nara tidak terpilih dalam pemilihan.
+- **C.** Kelompok lain menyelesaikan ilustrasi untuk album kelas.
+- **D.** Nara mengutamakan keberhasilan bersama daripada kemenangan sendiri.
 
-**Kunci: D.** Keinginan menang pada awal cerita berhadapan dengan keputusan berbagi air. Hasil kebun segar bersama menunjukkan prioritas Nara; pilihan lain hanya menyebut keinginan, tindakan, atau hasil secara terpisah.
+**Kunci: D.** Keinginan terpilih menjadi pembuka, bantuan menjadi keputusan utama, dan album selesai menjadi hasil yang menunjukkan prioritas kebersamaan.
 
-## 63. Sulit
+## 63. Sulit — ID 24766
 
-Warga menyiapkan panggung di lapangan. Hujan turun saat kursi baru selesai ditata. Mereka mula-mula menyelamatkan pengeras suara, lalu memindahkan acara ke balai; pertunjukan tetap berlangsung. Jika ringkasan hanya boleh satu kalimat, mana yang mempertahankan masalah dan hasilnya?
+Hujan memaksa warga mengganti tempat acara membaca cerita. Panitia meminta arahan, memilih ruang yang diperbolehkan, dan kegiatan akhirnya berlangsung.
+Ringkasan A: “Warga menyesuaikan acara sehingga pembacaan cerita tetap terlaksana.”
+Ringkasan B: “Hujan membuat warga mengubah rencana, tetapi kegiatan membaca tidak jadi dilakukan.”
+Apa perbedaan penting keduanya?
 
-A. warga menyelamatkan acara dari hujan dengan berpindah ke balai
-B. warga melaksanakan pertunjukan di dalam balai
-C. warga menata kursi di lapangan sebelum hujan turun
-D. warga menyelamatkan pengeras suara ketika hujan turun
+- **A.** A mempertahankan hasil akhir; B mengubah hasil akhir menjadi pembatalan.
+- **B.** A dan B sama-sama menjelaskan kegiatan dibatalkan.
+- **C.** B lebih lengkap dan seluruh isinya sesuai cerita.
+- **D.** A mengarang perubahan rencana yang tidak tercantum.
 
-**Kunci: A.** Ringkasan kunci menghubungkan hujan, perubahan tempat, dan pertunjukan yang tetap berjalan. Menyelamatkan alat, menata kursi, dan tampil di balai masing-masing hanya satu bagian cerita.
+**Kunci: A.** A memuat penyesuaian dan keberhasilan kegiatan. B menyatakan kegiatan tidak dilakukan, bertentangan dengan penutup cerita.
 
-## 64. Sulit
+## 64. Sulit — ID 24768
 
-Lina menulis cerita tentang pasar. Ia ingin menceritakan bagaimana nenek penjual sayur mengembalikan dompet pembeli. Namun paragraf kedua penuh dengan warna tenda yang tidak berhubungan dengan dompet. Agar ide pokok tetap kuat, pilihan revisi terbaik ialah ...
+Lina menulis narasi tentang penjual sayur yang mengembalikan dompet pembeli. Paragraf pertama menggambarkan ramainya pasar. Paragraf kedua memuat banyak warna tenda, tetapi belum menjelaskan cara dompet kembali. Apa revisi yang paling memperkuat ide pokok?
 
-A. memendekkan uraian tenda dan menambah tindakan nenek mencari pemilik dompet
-B. memendekkan daftar warna tenda tanpa menambah informasi tentang pengembalian dompet
-C. mengganti kata warna tenda dengan kata lain yang berarti sama
-D. menambahkan nama pembeli tanpa memperjelas tindakan nenek mengembalikan dompet
+- **A.** Ringkas uraian warna tenda dan jelaskan tindakan penjual hingga dompet dikembalikan.
+- **B.** Ganti semua kata tenda dengan kata kios.
+- **C.** Tambahkan lebih banyak rincian warna tenda dan jenis sayuran.
+- **D.** Hapus kejadian dompet ditemukan agar cerita hanya melukiskan pasar.
 
-**Kunci: A.** Memendekkan latar dan memperjelas tindakan nenek sekaligus mengurangi rincian lepas serta memperkuat pokok pengembalian dompet. Pilihan lain hanya mengubah panjang atau kata tanpa memperjelas peristiwa utama.
+**Kunci: A.** Rangkaian dompet ditemukan hingga kembali merupakan pokok narasi. Uraian latar cukup mendukung, bukan mengalahkan peristiwa utama.
 
-## 65. Sulit
+## 65. Sulit — ID 24770
 
-Kelas Mira menabung untuk membeli buku bersama. Mereka kecewa karena harganya naik. Setelah berdiskusi, mereka meminjam buku yang dibutuhkan sambil melanjutkan tabungan, sehingga kegiatan membaca tidak berhenti. Pernyataan mana merangkum inti tanpa menyimpulkan hal yang tidak diceritakan?
+Kelas Mira ingin memiliki buku bacaan bersama. Mereka belum mendapatkan semua buku yang dibutuhkan. Setelah berdiskusi, mereka meminjam beberapa buku dari perpustakaan dengan izin dan melanjutkan rencana koleksi. Jadwal membaca pun tidak berhenti.
+Kalimat yang paling tepat untuk merangkum keseluruhan cerita ialah ...
 
-A. kelas Mira melanjutkan tabungan setelah berdiskusi
-B. kelas Mira merasa kecewa ketika mengetahui harga buku naik
-C. kelas Mira menjaga kegiatan membaca sambil menyesuaikan rencana buku
-D. kelas Mira meminjam buku yang dibutuhkan untuk kegiatan membaca
+- **A.** Kelas Mira ingin memiliki koleksi buku bacaan bersama.
+- **B.** Beberapa buku dipinjam dari perpustakaan.
+- **C.** Kelas Mira menyesuaikan cara memperoleh buku agar kegiatan membaca terus berjalan.
+- **D.** Anak-anak berdiskusi tentang rencana koleksi buku.
 
-**Kunci: C.** Kekecewaan, peminjaman, dan kelanjutan tabungan merupakan bagian dari penyesuaian cara memperoleh buku agar membaca berlanjut. Tiga pilihan lain masing-masing hanya mengambil satu tahap itu.
+**Kunci: C.** Keempat pernyataan berhubungan dengan teks. Kunci menghubungkan kebutuhan buku, solusi sementara, dan kegiatan membaca yang berlanjut.
 
-## 66. Sulit
+## 66. Sulit — ID 24772
 
-Danu membuat rumah-rumahan dari kardus. Hiasannya bagus, tetapi pintunya tertutup potongan besar. Saat Adik hendak memakainya untuk bermain, Danu mengubah hiasan agar pintu dapat dibuka. Ide utama yang menghubungkan awal dan akhir ialah ...
+Danu merancang sampul buku cerita dengan banyak gambar. Adik menyukainya, tetapi tidak dapat menemukan judul karena tertutup hiasan. Danu mengganti letak hiasan dalam rancangan sehingga judul terbaca tanpa menghilangkan gambar yang disukai.
+Apa pelajaran yang tersirat oleh perubahan Danu?
 
-A. Danu mengubah hiasan yang menutupi pintu rumah kardus
-B. Danu menyeimbangkan hiasan dan fungsi rumah kardus
-C. Danu membuat hiasan yang bagus pada rumah kardus
-D. Adik hendak menggunakan rumah kardus untuk bermain
+- **A.** Gambar merupakan satu-satunya unsur penting pada sampul.
+- **B.** Karya perlu menarik sekaligus memenuhi kebutuhan pembaca.
+- **C.** Judul sebaiknya ditiadakan agar gambar lebih menonjol.
+- **D.** Setiap sampul harus mengikuti pilihan Adik.
 
-**Kunci: B.** Danu mengubah hiasan agar karya yang menarik juga dapat dipakai. Keindahan awal, keinginan Adik, dan perubahan hiasan merupakan rincian yang belum sendiri merangkum tujuan keseluruhan.
+**Kunci: B.** Danu menyesuaikan rancangan setelah menyadari pembaca kesulitan menemukan judul. Ia mempertahankan keindahan sambil memperjelas fungsi sampul.
 
-## 67. Sulit
+## 67. Sulit — ID 24774
 
-Sebuah cerita diawali dengan Rini membeli pita untuk lomba. Di tengah cerita, ia menolong teman memperbaiki kostum yang sobek. Pada akhir cerita, keduanya tiba di panggung tepat waktu. Ringkasan mana yang menghubungkan pertolongan dan hasil akhirnya?
+Lihat tiga kalimat tentang persiapan pentas. (1) Rini membeli pita berwarna kuning. (2) Ketika temannya kehilangan naskah, Rini mengajak membaca naskah cadangan. (3) Berkat latihan itu, keduanya siap tampil.
+Jika ringkasan menyoroti bagaimana bantuan Rini menghasilkan kesiapan bersama, kalimat mana harus dipertahankan sebagai dasar?
 
-A. Rini membeli pita untuk persiapan mengikuti lomba
-B. teman Rini mengalami kostum sobek sebelum tampil
-C. Rini dan temannya tiba di panggung tepat waktu
-D. pertolongan Rini membuat mereka siap tampil tepat waktu
+- **A.** Kalimat 1 dan 2.
+- **B.** Kalimat 1 dan 3.
+- **C.** Kalimat 3 saja.
+- **D.** Kalimat 2 dan 3.
 
-**Kunci: D.** Ringkasan kunci menghubungkan bantuan pada kostum dengan kesiapan tampil tepat waktu. Membeli pita, kostum sobek, atau tiba di panggung saja belum mencakup hubungan pertolongan dan hasilnya.
+**Kunci: D.** Kalimat kedua memberi tindakan bantuan; ketiga memberi akibat dan menyebut latihan sebagai sebabnya. Kalimat pertama hanya rincian persiapan lain.
 
-## 68. Sulit
+## 68. Sulit — ID 24776
 
-Raka selalu menutup bukunya setelah salah menjawab. Suatu hari ia mulai menandai bagian yang belum dipahami dan meminta penjelasan. Nilainya belum langsung tinggi, tetapi ia kini dapat menerangkan cara menyelesaikan tugas. Kesimpulan yang paling mewakili cerita ialah ...
+Ketika salah menjawab, Raka biasanya langsung menutup bukunya. Suatu hari ia justru menandai bagian yang belum dipahami dan meminta penjelasan. Nilainya belum langsung tinggi, tetapi ia mulai dapat menjelaskan cara menyelesaikan soal.
+Apa ide pokok yang paling sesuai dengan penutup cerita?
 
-A. nilai Raka belum langsung menjadi tinggi
-B. Raka belajar dari kesulitan tanpa menunggu nilai tinggi
-C. Raka sebelumnya menutup buku ketika salah menjawab
-D. Raka meminta penjelasan tentang bagian yang belum dipahami
+- **A.** Raka semula sering menutup buku setelah salah menjawab.
+- **B.** Raka belajar menghadapi kesulitan, bukan hanya mengejar nilai tinggi.
+- **C.** Raka meminta penjelasan mengenai bagian yang sulit dipahami.
+- **D.** Nilai Raka belum langsung tinggi setelah bertanya.
 
-**Kunci: B.** Raka berubah dari menghindari kesalahan menjadi menandai kesulitan dan meminta penjelasan. Kemampuan menerangkan meningkat meski nilai belum tinggi; pilihan lain hanya menyebut satu keadaan atau tindakan.
+**Kunci: B.** Awal menunjukkan cara Raka menghindari kesulitan, akhir menunjukkan perubahan sikap belajar dan pemahaman meskipun nilai belum tinggi.
 
-## 69. Sulit
+## 69. Sulit — ID 24778
 
-Putri membawa keranjang merah saat memanen tomat. Di jalan, pegangan keranjang lepas dan beberapa tomat jatuh. Ia meminta bantuan membawa tomat dengan tas kain, lalu mengembalikan keranjang untuk diperbaiki. Judul mana paling lengkap mewakili alur utama?
+Putri menyiapkan album pameran dengan sampul merah. Beberapa gambar belum berjudul. Guru memberinya saran agar keterangan gambar diperjelas.
+Putri ingin menulis akhir cerita yang mendukung judul “Melengkapi Album untuk Pameran”. Kalimat mana paling sesuai?
 
-A. Pegangan Keranjang Putri yang Terlepas
-B. Mengatasi Keranjang Rusak Saat Panen
-C. Tomat yang Jatuh di Jalan
-D. Tas Kain Pengganti Keranjang
+- **A.** Putri memilih sampul baru karena warna merah membosankan.
+- **B.** Putri melengkapi judul setiap gambar sehingga pengunjung memahami isi album.
+- **C.** Putri menyimpan semua gambar tanpa menambahkan keterangan.
+- **D.** Putri membeli album kedua dan melupakan album pertama.
 
-**Kunci: B.** Keranjang rusak menghambat membawa hasil panen, lalu tas kain dipakai dan keranjang dibawa untuk diperbaiki. Judul lain hanya menyoroti pegangan, tomat jatuh, atau tas tanpa merangkum upaya mengatasi masalah.
+**Kunci: B.** Akhir cerita kunci menyelesaikan masalah judul yang belum lengkap dan mendukung fungsi album saat pameran.
 
-## 70. Sulit
+## 70. Sulit — ID 24780
 
-Murid-murid menemukan selokan kelas tersumbat daun. Mereka ingin langsung menarik sumbatannya, tetapi guru meminta mereka menunggu petugas karena bagian dalamnya tidak aman. Sambil menunggu, mereka mengumpulkan daun di halaman agar tidak masuk lagi. Apa gagasan utama yang paling tepat?
+Anak-anak hendak merapikan halaman setelah kegiatan kelas. Guru menjelaskan bahwa benda tajam yang terlihat tidak boleh disentuh anak dan memanggil petugas. Siswa membantu dengan merapikan bahan belajar mereka sesuai arahan.
+Apa gagasan utama yang mencakup tanggapan guru dan tindakan siswa?
 
-A. murid menunggu petugas yang diminta guru datang
-B. murid membantu menjaga aliran air sesuai batas keamanan
-C. guru mengingatkan murid bahwa bagian dalam selokan tidak aman
-D. murid mengumpulkan daun yang ada di halaman
+- **A.** Guru memanggil petugas untuk menangani benda berbahaya.
+- **B.** Anak-anak membantu menjaga lingkungan dengan mengikuti batas keselamatan.
+- **C.** Anak-anak melihat bahan yang perlu dirapikan.
+- **D.** Siswa mengumpulkan perlengkapan belajar masing-masing.
 
-**Kunci: B.** Murid menaati batas keamanan sambil tetap mengumpulkan daun agar tidak menyumbat lagi. Menunggu petugas, mengumpulkan daun, atau peringatan guru masing-masing hanya satu unsur dari bantuan yang aman.
+**Kunci: B.** Guru menetapkan batas keselamatan, dan siswa tetap membantu dengan kegiatan yang sesuai. Inti mencakup usaha bersama tanpa mengabaikan keselamatan.
 
-## 71. Sulit
+## 71. Sulit — ID 24782
 
-Kiki menulis cerita: ia meminjam bola, bermain, lalu mengembalikannya. Temannya menambahkan kalimat tentang tas baru di antara peristiwa bermain dan mengembalikan bola. Tambahan itu tidak berkaitan dengan tokoh lain atau akhir cerita. Mengapa tambahan tersebut sebaiknya dihapus dari ringkasan?
+Kiki menulis narasi “Mengembalikan Buku Pinjaman”: ia memilih buku di rak, membaca sampai selesai, kemudian mengembalikan sesuai ketentuan. Ia hendak memasukkan satu kalimat berikut ke ringkasan. Kalimat mana justru paling tidak mendukung gagasan utama?
 
-A. kalimat tambahan tidak menyebut tokoh yang meminjamkan bola
-B. kalimat tas menambahkan nama benda yang berbeda dari bola
-C. tas baru baru disebut di tengah urutan peristiwa
-D. tambahan tas tidak mendukung alur peminjaman bola
+- **A.** Kiki memilih buku yang ingin dipinjam.
+- **B.** Kiki menyelesaikan bacaan sebelum mengembalikan buku.
+- **C.** Ia menyerahkan buku pinjaman kepada pustakawan.
+- **D.** Tas baru Kiki berwarna jingga dan bergambar balon.
 
-**Kunci: D.** Tambahan tas tidak memperjelas hubungan meminjam, bermain, dan mengembalikan bola. Sekadar menyebut benda lain, posisi kalimat di tengah, atau tidak menyebut pemilik bukan alasan umum untuk menghapus suatu rincian.
+**Kunci: D.** Warna tas tidak berhubungan dengan alur memilih, membaca, dan mengembalikan buku. Tiga kalimat lain mendukung peristiwa utama.
 
-## 72. Sulit
+## 72. Sulit — ID 24784
 
-Dua hari sebelum pameran, karya kelompok Lani terjatuh. Mereka membagi tugas memperbaiki bagian rusak dan menyiapkan tempat pajang yang lebih kokoh. Karya itu akhirnya dipamerkan dengan penjelasan tentang perbaikannya. Gagasan mana yang mencakup usaha dan hasil?
+Lani berkata, “Gambar-gambar kelompok kami sempat berantakan.” Dito menambahkan, “Aku menyusun kembali gambar awal, Lani mencocokkan judul, dan Sari menata bagian akhir.” Dalam catatan pameran, pengunjung dapat mengikuti kisah yang ditampilkan.
+Ringkasan P menonjolkan karya yang berantakan; ringkasan Q menonjolkan kerja sama yang memulihkan karya. Manakah yang lebih sesuai dan mengapa?
 
-A. kelompok Lani menyiapkan tempat pajang yang lebih kokoh
-B. karya kelompok Lani terjatuh dua hari sebelum pameran
-C. kerja sama memulihkan karya dan memperkuat pajangannya
-D. karya Lani dipamerkan disertai penjelasan perbaikannya
+- **A.** P, karena semua narasi harus berfokus hanya pada masalah pertama.
+- **B.** Q, karena karya berantakan tidak pernah disebutkan.
+- **C.** Q, karena catatan tentang pembagian tugas dan hasil pameran mendukung kerja sama sebagai pokok.
+- **D.** P, karena catatan pengunjung membuktikan karya tidak dapat dipahami.
 
-**Kunci: C.** Kelompok memperbaiki karya sekaligus tempat pajangnya agar dapat dipamerkan kembali. Karya terjatuh, tempat lebih kokoh, dan penjelasan saat pameran merupakan tiga bagian dari proses pemulihan bersama.
+**Kunci: C.** Peristiwa awal menjadi masalah, tetapi pembagian tugas dan hasil menunjukkan usaha bersama menyelesaikannya. Q mencakup arah cerita.
 
-## 73. Sulit
+## 73. Sulit — ID 24786
 
-Reno berlatih berlari setiap pagi agar lebih cepat. Ketika teman barunya kesulitan mengikuti rute, ia mengurangi kecepatan dan menjelaskan jalan. Latihan mereka hari itu lebih lambat, tetapi besoknya keduanya dapat mengikuti rute dengan benar. Apa inti cerita yang tidak mengabaikan bagian akhir?
+Reno ingin menjadi orang pertama yang menyelesaikan cerita gambar. Teman baru dalam kelompok belum memahami awal ceritanya. Reno berhenti untuk menjelaskan bagian itu. Kelompok mereka tidak selesai paling awal, tetapi akhirnya setiap anggota dapat menceritakan urutan kejadian.
+Apa ide pokok yang menjelaskan keputusan Reno dan hasilnya?
 
-A. Reno mengurangi kecepatan larinya pada hari itu
-B. teman baru Reno akhirnya dapat mengikuti rute dengan benar
-C. Reno biasanya berlatih berlari setiap pagi untuk menjadi lebih cepat
-D. Reno mengutamakan pemahaman rute bersama saat berlatih
+- **A.** Reno mula-mula ingin menyelesaikan cerita lebih dahulu.
+- **B.** Teman baru Reno belum memahami bagian awal cerita.
+- **C.** Kelompok Reno bukan yang pertama selesai.
+- **D.** Reno mengutamakan pemahaman bersama daripada selesai paling cepat.
 
-**Kunci: D.** Reno memperlambat latihan untuk membantu temannya memahami rute, dan hasilnya terlihat pada latihan berikut. Kebiasaan berlari, pengurangan kecepatan, atau pemahaman teman sendiri belum merangkum perubahan prioritas itu.
+**Kunci: D.** Pilihan Reno untuk membantu mengubah prioritas dari kecepatan pribadi menjadi pemahaman bersama. Akhir cerita menunjukkan setiap anggota memahami urutan.
 
-## 74. Sulit
+## 74. Sulit — ID 24788
 
-Di rumah, Ela menyiapkan bekal sendiri untuk pertama kali. Ia memilih wadah yang menarik, tetapi menyadari tutupnya tidak rapat. Ela mengganti wadah dan menguji tutupnya sebelum memasukkannya ke tas. Kalimat pokok yang paling mencakup cerita ialah ...
+Ela: “Judulku Bulan di Atas Bukit.”
+Rani: “Ceritamu tentang menolong teman memilih buku, bukan bulan.”
+Ela membaca lagi drafnya. Bagian awal, tengah, dan akhir memang berisi pengalaman membantu teman di perpustakaan.
+Jika Ela mempertahankan isi, revisi mana paling sesuai?
 
-A. Ela mengganti wadah lalu menguji tutupnya sebelum berangkat
-B. Ela memilih wadah bekal yang mula-mula menarik perhatiannya
-C. Ela untuk pertama kali menyiapkan bekalnya sendiri
-D. Ela belajar memilih wadah bekal berdasarkan fungsinya
+- **A.** Tambahkan satu kalimat bulan di awal, tetapi biarkan judul lama menjadi gagasan utama.
+- **B.** Hapus pengalaman di perpustakaan dan sisakan bulan tanpa peristiwa.
+- **C.** Ganti nama Rani dengan Bulan tanpa mengubah kejadian.
+- **D.** Ganti judul menjadi “Membantu Teman Memilih Buku”.
 
-**Kunci: D.** Ela awalnya tertarik pada rupa wadah lalu memeriksa dan menggantinya berdasarkan fungsi tutup. Pilihan lain hanya menyebut daya tarik, pengalaman pertama, atau langkah pengujian secara terpisah.
+**Kunci: D.** Judul harus mewakili isi pengalaman yang sudah utuh. Menambah rincian bulan atau mengganti nama tidak memperbaiki hubungan judul dengan alur.
 
-## 75. Sulit
+## 75. Sulit — ID 24790
 
-Dita semula ingin menghabiskan sore untuk bermain. Ia melihat nenek kesulitan membaca petunjuk obat dan memanggil orang dewasa untuk membantu. Setelah memastikan nenek didampingi, Dita baru kembali bermain. Ide pokok mana yang paling tepat?
+Dita ingin terus bermain ketika Nenek kesulitan membaca sebuah surat. Dita tidak memahami seluruh isinya, maka ia memanggil Ibu untuk membantu Nenek. Setelah Nenek didampingi Ibu, Dita kembali bermain.
+Manakah gagasan yang mencakup tujuan tindakan Dita, bukan hanya satu kejadian?
 
-A. nenek mengalami kesulitan membaca petunjuk obat
-B. Dita kembali bermain setelah nenek mendapat pendampingan
-C. Dita mendahulukan bantuan yang tepat untuk nenek
-D. Dita semula ingin menghabiskan sore untuk bermain
+- **A.** Nenek mengalami kesulitan membaca surat.
+- **B.** Dita memanggil Ibu sebelum kembali bermain.
+- **C.** Dita mendahulukan bantuan yang tepat ketika Nenek membutuhkannya.
+- **D.** Dita semula ingin terus bermain.
 
-**Kunci: C.** Dita menunda bermain untuk memanggil bantuan dan memastikan pendampingan nenek. Keinginan bermain, kesulitan nenek, serta waktu kembali bermain masing-masing hanya satu tahap dari tindakan mendahulukan bantuan.
+**Kunci: C.** Dita mengenali keterbatasannya, meminta bantuan orang dewasa, lalu kembali bermain setelah Nenek didampingi. Kunci merangkum prioritas dan sikapnya.
 
-## 76. Sulit
+## 76. Sulit — ID 24792
 
-Kelas Banu mengumpulkan kertas untuk didaur ulang. Mereka semula memasukkan semua jenis kertas ke satu karung. Setelah mempelajari petunjuk tempat daur ulang, mereka memisahkan kertas yang dapat diterima dan menyimpan sisanya untuk kerajinan. Apa gagasan yang menyatukan cerita?
+Kelas Banu ingin membuat album dari kertas bekas yang masih layak. Mereka memisahkan kertas bergambar untuk ilustrasi dan kertas kosong untuk keterangan. Beberapa kertas yang tidak cocok disisihkan untuk kegiatan lain sesuai arahan guru.
+Jika judul harus mencakup seluruh keputusan, pilih ...
 
-A. kelas Banu membaca petunjuk dari tempat daur ulang
-B. kelas Banu memisahkan kertas yang dapat diterima tempat daur ulang
-C. kelas Banu memilah kertas agar seluruh bahan berguna
-D. kelas Banu menyimpan sebagian kertas untuk bahan kerajinan
+- **A.** Kertas Bergambar untuk Album
+- **B.** Kertas Kosong untuk Keterangan
+- **C.** Memilih Kertas Sesuai Kegunaannya
+- **D.** Banu Membawa Kertas Bekas
 
-**Kunci: C.** Petunjuk membuat kelas Banu mengubah pemilahan: sebagian kertas didaur ulang, sisanya untuk kerajinan. Membaca petunjuk, memilah, dan menyimpan bahan masing-masing belum mencakup tujuan penyesuaian seluruhnya.
+**Kunci: C.** Rangkaian cerita menunjukkan pemilahan berdasarkan kegunaan, bukan hanya pilihan satu jenis kertas.
 
-## 77. Sulit
+## 77. Sulit — ID 24794
 
-Nina hampir kehilangan giliran tampil karena mencari bros miliknya. Saat mendengar namanya dipanggil, ia memutuskan tampil tanpa bros. Ia menyelesaikan puisinya, lalu mencari bros setelah acara. Judul yang menonjolkan peristiwa utama ialah ...
+Nina belum menemukan bros saat gilirannya membacakan puisi hampir tiba. Ia memilih tampil tanpa bros, selesai membaca puisi, dan baru mencari bros kembali setelah kegiatan.
+Judul mana menyoroti perubahan prioritas Nina?
 
-A. Nina Mendahulukan Giliran Tampil
-B. Bros Nina yang Belum Ditemukan
-C. Nina Tampil Tanpa Bros
-D. Pencarian Bros Sesudah Acara
+- **A.** Nina Mendahulukan Penampilan
+- **B.** Bros yang Belum Ditemukan
+- **C.** Nina Membacakan Sebuah Puisi
+- **D.** Mencari Bros Setelah Kegiatan
 
-**Kunci: A.** Nina menghentikan pencarian sementara agar tidak kehilangan giliran tampil, lalu mencarinya setelah acara. Judul tentang bros belum ditemukan, tampil tanpa bros, atau pencarian akhir hanya menangkap bagian peristiwa.
+**Kunci: A.** Nina sengaja menunda pencarian agar tugas utamanya dapat dilakukan. Judul tentang bros atau pembacaan puisi saja tidak menunjukkan keputusan itu.
 
-## 78. Sulit
+## 78. Sulit — ID 24796
 
-Rafi menulis laporan perjalanan ke kebun. Paragraf pertama menjelaskan tujuan menanam pohon, paragraf kedua merinci kegiatan menanam, dan paragraf terakhir menceritakan rencana merawat bibit. Ringkasan mana mencakup keseluruhan isi?
+Paragraf 1: Rafi ingin mengenal benda lama di museum.
+Paragraf 2: Pemandu menjelaskan kegunaan sebuah permainan tradisional yang belum dikenalnya.
+Paragraf 3: Setelah pulang, Rafi menggambar permainan itu dan menulis keterangan untuk teman.
+Ringkasan mana memperlihatkan hubungan paragraf kedua dengan paragraf ketiga, sekaligus mempertahankan tujuan awal?
 
-A. menanam pohon disertai rencana merawat bibit
-B. rombongan menyusun rencana perawatan bibit setelah kegiatan
-C. rombongan berangkat ke kebun dengan tujuan menanam pohon
-D. rombongan melakukan kegiatan menanam pohon di kebun
+- **A.** Rafi mendapat pengetahuan baru di museum dan membagikannya melalui gambar serta keterangan.
+- **B.** Rafi ingin mengenal museum dan mencari gambar yang telah dibuat teman.
+- **C.** Pemandu menjelaskan permainan, tetapi Rafi tidak menggunakan informasi itu.
+- **D.** Rafi menggambar permainan sebelum memperoleh penjelasan pemandu.
 
-**Kunci: A.** Cerita mencakup tujuan menanam, kegiatan penanaman, dan rencana merawat bibit. Ringkasan kunci menghubungkan kegiatan dengan tindak lanjutnya; pilihan lain hanya satu tahap.
+**Kunci: A.** Penjelasan pemandu memberi informasi yang kemudian digunakan Rafi untuk menggambar dan membuat keterangan. Itulah hubungan tujuan, pengalaman, dan tindak lanjut.
 
-## 79. Sulit
+## 79. Sulit — ID 24798
 
-Mila ingin membuat cerita tentang keberanian bertanya. Ia menulis tokoh yang pura-pura paham, kemudian salah mengerjakan tugas, lalu meminta penjelasan dan dapat memperbaikinya. Kalimat penutup mana paling memperkuat pokok itu?
+Mila hendak menulis narasi tentang berani meminta penjelasan. Tokohnya mula-mula pura-pura memahami tugas dan akhirnya membuat kesalahan. Setelah bertanya dengan sopan, ia mengerti tugas dan memperbaikinya. Kalimat penutup mana paling menguatkan tema Mila?
 
-A. Ia mengingat kembali bagian tugas yang belum dipahaminya.
-B. Sejak itu, ia berani meminta penjelasan ketika belum memahami tugas.
-C. Hari itu ia dapat menyelesaikan tugas yang semula salah.
-D. Hasil tugas yang sudah diperbaiki itu ia simpan dengan rapi.
+- **A.** Hasil tugas yang telah diperbaiki ia simpan di dalam map.
+- **B.** Sejak itu, ia tidak malu meminta penjelasan ketika belum paham.
+- **C.** Ia ingat bahwa tugas pertama sempat salah.
+- **D.** Hari itu ia selesai mengerjakan tugasnya.
 
-**Kunci: B.** Penutup kunci menegaskan keberanian meminta penjelasan yang menjadi pokok cerita. Mengingat kesalahan, menyimpan hasil, atau menyelesaikan tugas dapat menjadi rincian akhir tetapi tidak sekuat itu memperjelas perubahan sikap.
+**Kunci: B.** Kunci menunjukkan perubahan sikap yang menjadi tema. Penyimpanan hasil, ingatan kesalahan, dan penyelesaian tugas hanya rincian.
 
-## 80. Sulit
+## 80. Sulit — ID 24800
 
-Andi merawat dua tanaman titipan. Satu tanaman perlu tanah lebih kering, sedangkan yang lain perlu lebih lembap. Setelah membaca catatan pemilik, Andi mengubah jadwal menyiram sehingga keduanya tetap sehat. Pokok cerita ini ialah ...
+Andi membantu dua teman membaca petunjuk permainan. Teman pertama menyukai gambar, sedangkan teman kedua lebih mudah memahami kalimat pendek. Andi menyiapkan ilustrasi dan penjelasan singkat sesuai kebutuhan mereka. Keduanya kini memahami aturan.
+Apa gagasan utama yang mengaitkan dua kebutuhan dan hasilnya?
 
-A. Andi mengubah jadwal menyiram dua tanaman
-B. Andi membaca catatan pemilik kedua tanaman titipan
-C. Andi merawat tanaman sesuai kebutuhan yang berbeda
-D. kedua tanaman titipan yang dirawat Andi tetap sehat
+- **A.** Andi menyiapkan penjelasan singkat bagi satu teman.
+- **B.** Salah seorang teman lebih menyukai gambar.
+- **C.** Andi menyesuaikan cara membantu agar kedua teman memahami petunjuk.
+- **D.** Kedua teman akhirnya memahami aturan permainan.
 
-**Kunci: C.** Perawatan diubah berdasarkan kebutuhan dua tanaman yang berbeda. Membaca catatan, mengubah jadwal, atau tanaman tetap sehat merupakan unsur proses; kunci menjelaskan hubungan kebutuhan dan perawatannya.
+**Kunci: C.** Bantuan dibuat berbeda karena cara memahami kedua teman berbeda. Hasil akhirnya sama: mereka memahami aturan; itulah inti penyesuaian.
 
-## 81. Sulit
+## 81. Sulit — ID 29362
 
-Potongan cerita: (1) Sesudah menerima saran itu, aku mengulang lipatan sayap. (2) Pagi itu aku membawa pesawat kertas buatanku kepada Kakak. (3) Kali ini pesawat meluncur lebih lurus. (4) Setelah melihat hasil percobaan pertama itu, Kakak menyarankan agar kedua sayap dibuat sama tinggi. (5) Pada percobaan pertama, pesawatku berbelok dan jatuh. Urutan mana memperjelas percobaan, saran, dan perubahan hasil?
+Potongan diari: (1) Sesudah menerima saran itu, aku memperbesar tulisan. (2) Pagi itu aku menunjukkan poster kepada Kakak. (3) Kali ini judul dapat terbaca dengan mudah. (4) Setelah melihat uji pertama, Kakak menyarankan huruf judul diperbesar. (5) Pada uji pertama, judul sulit terbaca dari jauh. Urutan mana memperjelas uji, saran, dan hasil?
 
-A. 2–4–5–1–3
-B. 2–5–1–4–3
-C. 5–2–4–3–1
-D. 2–5–4–1–3
+- **A.** 2–4–5–1–3
+- **B.** 2–5–1–4–3
+- **C.** 5–2–4–3–1
+- **D.** 2–5–4–1–3
 
-**Kunci: D.** Pesawat dikenalkan pada2, percobaan pertama5 mendahului saran4 karena Kakak melihat hasil percobaan itu. Saran itu pada1 merujuk4; kali ini pada3 membandingkan hasil sesudah perbaikan dengan percobaan5. Ketiga alternatif lain melanggar salah satu hubungan yang dinyatakan itu.
+**Kunci: D.** Poster dikenalkan, hasil uji pertama diketahui sebelum saran diberikan, saran itu mendahului perbaikan, kali ini membandingkan hasil baru dengan uji pertama.
 
-## 82. Sulit
+## 82. Sulit — ID 29364
 
-“Kami berangkat lebih awal karena ingin tiba sebelum pameran dibuka. Di tengah jalan hujan turun. Kami berteduh sebentar, lalu tiba ketika pintu baru dibuka.” Ringkasan mana menjaga tujuan, hambatan, dan hasil tanpa menambah kepastian?
+Aku ingin menyelesaikan gambar sebelum teman datang melihatnya. Pensil biruku patah, lalu Kakak meminjamkan pensil lain. Ketika teman tiba, gambar masih kuselesaikan, tetapi tidak lagi terhenti. Ringkasan mana menjaga tujuan, masalah, tindakan, dan keadaan akhir?
 
-A. berangkat saat hujan berhenti agar tiba tepat ketika pintu dibuka
-B. berangkat lebih awal untuk tiba sebelum pembukaan, sempat berteduh, lalu tiba saat pintu dibuka
-C. berangkat untuk tiba sebelum pembukaan, tetapi pulang karena hujan belum berhenti
-D. berangkat lebih awal karena hujan, lalu tiba sebelum pintu pameran dibuka
+- **A.** Aku selesai sebelum teman tiba karena pensil biru milikku tetap utuh.
+- **B.** Aku ingin selesai sebelum teman tiba; setelah pensil patah, kupinjam pensil lain dan masih menggambar ketika teman datang.
+- **C.** Aku meminjam pensil setelah gambar selesai dan teman pulang.
+- **D.** Aku sengaja menunda gambar sampai teman datang karena tidak ingin menggambar sendiri.
 
-**Kunci: B.** Keinginan tiba lebih dahulu menjelaskan keberangkatan awal; hujan adalah hambatan yang muncul di perjalanan. Hasilnya tiba saat pintu baru dibuka, bukan sebelum pembukaan. Pilihan lain mengubah alasan, urutan hujan, atau akhir perjalanan.
+**Kunci: B.** Tujuan awal selesai lebih awal; pensil patah menghambat; pinjaman memulihkan kegiatan; gambar masih dikerjakan saat teman tiba.
 
-## 83. Sulit
+## 83. Sulit — ID 29366
 
 “Aku membuka kotak pensil di kelas. Pensil untuk menggambar tidak ada. ... Setelah itu aku dapat mengikuti pelajaran, meskipun pensilku sendiri belum ditemukan.” Kalimat pengisi mana menghubungkan masalah dan hasil dengan tambahan paling terbatas?
 
-A. Aku menemukan pensilku di bawah buku lalu memakainya.
-B. Guru menutup pelajaran sebelum kami mulai menggambar.
-C. Teman sebangkuku meminjamkan satu pensil untuk kupakai.
-D. Aku menyiapkan kotak itu semalam agar tak ada yang tertinggal.
+- **A.** Aku menemukan pensilku di bawah buku lalu memakainya.
+- **B.** Guru menutup pelajaran sebelum kami mulai menggambar.
+- **C.** Teman sebangkuku meminjamkan satu pensil untuk kupakai.
+- **D.** Aku menyiapkan kotak itu semalam agar tak ada yang tertinggal.
 
 **Kunci: C.** Pinjaman memungkinkan pelajaran berlanjut tanpa menyatakan pensil sendiri sudah ditemukan. Pilihan penemuan bertentangan dengan penutup; penutupan pelajaran menghilangkan hasil mengikuti kegiatan; persiapan semalam belum menyelesaikan kekurangan saat itu.
 
-## 84. Sulit
+## 84. Sulit — ID 29368
 
-“Aku menunggu di teras saat Kakak masuk ke toko. Sepulang dari sana, Kakak bercerita bahwa antreannya panjang. Aku sendiri hanya melihat orang keluar-masuk melalui pintu.” Kalimat tambahan mana menjaga batas yang benar-benar dialami penutur?
+Saat kegiatan membaca, aku menunggu di ruang baca. Kakak mengikuti pembacaan puisi di aula dan kemudian bercerita bahwa seorang peserta membaca dengan suara jelas. Aku sendiri hanya mendengar cerita Kakak. Kalimat tambahan yang tepat ialah ...
 
-A. Di dalam toko, kulihat sendiri Kakak berdiri paling belakang.
-B. Karena orang keluar-masuk, pasti tidak ada orang mengantre.
-C. Aku dan Kakak sama-sama menyaksikan seluruh antrean dari dalam.
-D. Menurut cerita Kakak, antrean di dalam toko panjang saat itu.
+- **A.** Kulihat sendiri peserta itu membaca di aula.
+- **B.** Aku dan Kakak menyimak seluruh pertunjukan bersama di aula.
+- **C.** Karena aku tidak berada di aula, tidak ada peserta yang membaca puisi.
+- **D.** Menurut Kakak, salah seorang peserta membaca puisi dengan suara jelas.
 
-**Kunci: D.** Penutur berada di teras; keadaan antrean diketahui lewat cerita Kakak. Keluar-masuknya orang tidak membuktikan ketiadaan antrean. Kunci membedakan laporan orang lain dari pengamatan langsung penutur.
+**Kunci: D.** Penutur tidak menghadiri pembacaan; informasi tentang peserta berasal dari Kakak, bukan pengamatan sendiri.
 
-## 85. Sulit
+## 85. Sulit — ID 29370
 
-“Dulu aku selalu meminta Ibu membacakan alamat pada undangan. Minggu ini aku mencoba membacanya sendiri. Satu nama jalan masih perlu kutanyakan kepada Ibu, tetapi alamat lainnya dapat kubaca.” Penutup mana paling sejalan dengan perkembangan yang benar-benar terlihat?
+Dulu, setiap kata sulit pada buku selalu kutanyakan kepada Ibu. Minggu ini aku membaca sebagian besar cerita sendiri; satu kata masih perlu kutanyakan. Penutup mana menjaga hasil sekaligus kebutuhan bantuan?
 
-A. Aku sudah membaca alamat lain sendiri, jadi nama jalan yang kutanyakan juga pasti kubaca sendiri.
-B. Aku mulai mencoba sendiri, tetapi hasil bacaanku belum dapat dibandingkan dengan dulu.
-C. Aku mendapat bantuan pada satu nama jalan, jadi perubahan utamanya adalah bertambahnya bantuan Ibu.
-D. Aku makin mandiri membaca alamat, meski masih memerlukan bantuan pada satu bagian.
+- **A.** Aku sudah memahami semua kata tanpa bantuan apa pun.
+- **B.** Karena satu kata masih kutanyakan, tidak ada kemajuan dibandingkan dahulu.
+- **C.** Aku mulai memerlukan bantuan lebih banyak daripada dahulu.
+- **D.** Aku mulai semakin mandiri membaca, meskipun satu kata masih perlu kutanyakan.
 
-**Kunci: D.** Dulu selalu meminta bantuan, kini alamat lain dibaca sendiri: ada bukti kemajuan kemandirian. Pertanyaan satu nama jalan membatasi hasil itu. Opsi lain mengabaikan bukti perbandingan, memperluas hasil ke bagian yang masih ditanyakan, atau membalik arah perubahan bantuan.
+**Kunci: D.** Dulu selalu dibantu saat menemui kata sulit; sekarang sebagian besar mandiri dan satu kata masih dibantu.
 
-## 86. Sulit
+## 86. Sulit — ID 29372
 
-Cerita seharusnya bergerak dari persiapan sampai pemberesan: (1) Pagi itu kami menyiapkan lapak. (2) Menjelang siang, semua barang dagangan yang tersisa selesai dikemas. (3) Setelah lapak siap, pengunjung pertama datang. (4) Setelah pengunjung terakhir pergi, kami mulai mengemas. Hanya satu kalimat boleh dipindahkan, sedangkan urutan tiga kalimat lainnya tetap. Perbaikan mana membuat cerita runtut?
+Draf pengalaman pameran: (1) Pagi itu kami menata meja. (2) Menjelang siang semua karya sisa selesai dimasukkan ke map. (3) Setelah meja siap, pengunjung pertama datang. (4) Setelah pengunjung terakhir pergi, kami mulai mengemas karya. Hanya satu kalimat boleh dipindahkan. Perubahan mana membuat alur runtut?
 
-A. pindahkan kalimat2 ke sesudah kalimat3
-B. pindahkan kalimat2 ke sesudah kalimat4
-C. pindahkan kalimat3 ke sebelum kalimat1
-D. pindahkan kalimat4 ke sebelum kalimat2
+- **A.** Pindahkan kalimat 2 ke sesudah kalimat 3.
+- **B.** Pindahkan kalimat 2 ke sesudah kalimat 4.
+- **C.** Pindahkan kalimat 3 ke sebelum kalimat 1.
+- **D.** Pindahkan kalimat 4 ke sebelum kalimat 2.
 
-**Kunci: B.** Persiapan1 mendahului pengunjung pertama3, lalu pengunjung terakhir pergi dan pengemasan dimulai4, akhirnya pengemasan selesai2. Memindahkan2 ke akhir menghasilkan1–3–4–2. Tiga perpindahan lain membuat awal dan akhir kunjungan atau awal dan akhir pengemasan masih terbalik.
+**Kunci: B.** Urutan semestinya 1–3–4–2: persiapan, pengunjung, awal mengemas, selesai mengemas.
 
-## 87. Sulit
+## 87. Sulit — ID 29374
 
-“Kami tiba di kebun. Sebelumnya, Nenek telah menyiapkan keranjang. Kami memetik jambu, lalu membawa keranjang itu pulang.” Penulis ingin menceritakan seluruh kejadian menurut waktu terjadinya, tanpa kilas balik. Perubahan mana mempertahankan semua fakta?
+“Kami tiba di ruang seni. Sebelumnya, Ibu sudah menyiapkan map gambar di rumah. Kami menyusun gambar pada meja, lalu menyimpan map saat kegiatan berakhir.” Penulis ingin menghilangkan kilas balik. Susunan yang tetap setia ialah ...
 
-A. Nenek menyiapkan keranjang; kami pulang; kami tiba; kami memetik jambu.
-B. Nenek menyiapkan keranjang; kami tiba; kami memetik jambu; kami membawanya pulang.
-C. Kami memetik jambu; kami tiba; Nenek menyiapkan keranjang; kami pulang.
-D. Kami tiba; kami memetik jambu; Nenek menyiapkan keranjang; kami pulang.
+- **A.** Kami tiba; Ibu menyiapkan map; kami menyusun gambar; kami menyimpan map.
+- **B.** Ibu menyiapkan map; kami tiba; kami menyusun gambar; kami menyimpan map.
+- **C.** Ibu menyiapkan map; kami menyimpan map; kami tiba; kami menyusun gambar.
+- **D.** Kami menyusun gambar; Ibu menyiapkan map; kami tiba; kami menyimpan map.
 
-**Kunci: B.** Sebelumnya menunjukkan penyiapan keranjang mendahului kedatangan. Kedatangan mendahului pemetikan, lalu pulang dengan keranjang. Kunci memindahkan kejadian lampau ke awal tanpa mengubah hubungan tiga kegiatan lain.
+**Kunci: B.** Sebelumnya berarti persiapan Ibu adalah kejadian paling awal, lalu tiba, susun, simpan.
 
-## 88. Sulit
+## 88. Sulit — ID 29376
 
-“Selasa pagi kami menanam bibit di sekolah. Pada sore hari yang sama aku menengoknya lagi. Keesokan paginya, Rabu, aku mencatat daun yang baru terbuka.” Kalimat tambahan mana bertentangan dengan waktu yang telah dinyatakan?
+Selasa pagi aku membuat kartu cerita. Sore pada hari yang sama aku menambahkan ilustrasi. Keesokan paginya, Rabu, aku membacakan kartu itu. Kalimat tambahan mana bertentangan dengan keterangan waktu?
 
-A. Catatan Rabu itu kutulis sebelum penanaman Selasa pagi.
-B. Saat menengok Selasa sore, bibit sudah berada di tempat tanam.
-C. Antara penanaman dan pencatatan terakhir, satu malam telah lewat.
-D. Sesudah menanam, aku kembali ke tempat itu pada hari yang sama.
+- **A.** Kartu itu kubacakan pada Rabu sebelum dibuat pada Selasa pagi.
+- **B.** Ilustrasi ditambahkan setelah kartu dibuat.
+- **C.** Satu malam lewat antara penambahan ilustrasi dan pembacaan.
+- **D.** Pembuatan kartu dan ilustrasinya terjadi pada hari yang sama.
 
-**Kunci: A.** Penanaman Selasa mendahului tengokan Selasa sore serta catatan Rabu. Catatan Rabu sebelum penanaman membalik hubungan itu. Tiga pilihan lain mengikuti keterangan hari dan waktu yang telah dinyatakan.
+**Kunci: A.** Selasa pagi mendahului Selasa sore, yang mendahului Rabu. Membaca Rabu sebelum membuat Selasa membalik waktu.
 
-## 89. Sulit
+## 89. Sulit — ID 29378
 
 Pada Jumat, Sasa menulis pengalaman hari Kamis: “Saat kami berpisah kemarin, Dito berkata, ‘Besok kubawa buku itu.’ Hari ini ia benar-benar membawanya.” Jika kutipan langsung diubah menjadi cerita biasa dengan waktu tetap jelas, kalimat mana tepat?
 
-A. Pada Kamis Dito berjanji membawa buku pada Jumat, lalu janji itu dipenuhi.
-B. Pada Jumat Dito berjanji membawa buku pada Kamis yang sudah lewat.
-C. Pada Kamis Dito berjanji membawa buku pada Sabtu, lalu janji itu dipenuhi.
-D. Pada Jumat Dito berjanji membawa buku pada Jumat pekan berikutnya.
+- **A.** Pada Kamis Dito berjanji membawa buku pada Jumat, lalu janji itu dipenuhi.
+- **B.** Pada Jumat Dito berjanji membawa buku pada Kamis yang sudah lewat.
+- **C.** Pada Kamis Dito berjanji membawa buku pada Sabtu, lalu janji itu dipenuhi.
+- **D.** Pada Jumat Dito berjanji membawa buku pada Jumat pekan berikutnya.
 
 **Kunci: A.** Besok dalam ucapan Kamis menunjuk Jumat, sama dengan hari ini saat penutur menulis. Perubahan menjadi cerita biasa harus mempertahankan dua acuan waktu itu, bukan menghitung besok dari waktu penulisan.
 
-## 90. Sulit
+## 90. Sulit — ID 29380
 
-“Aku semula mengira Mila tidak mau ikut menyusun poster. Rupanya ia sedang menyalin judul di ruang sebelah. Ketika kembali, ia menyerahkan judul itu dan membantu menempelkannya.” Bukti mana paling langsung memperbaiki dugaan awal penutur?
+“Aku semula mengira Mila tidak mau menyusun poster. Rupanya ia menulis judul yang dibutuhkan kelompok. Ketika kembali, ia menyerahkan judul dan ikut menata gambar.” Rincian mana menunjukkan dugaan itu keliru dalam dua tahap?
 
-A. Mila sudah mengerjakan bagian poster di ruang sebelah sebelum kembali membantu.
-B. Mila kembali ke kelompok setelah beberapa bagian poster selesai disusun.
-C. Mila menyerahkan judul kepada kelompok, tetapi pembuat judul itu belum diketahui.
-D. Penutur tidak melihat Mila sehingga belum mengetahui alasan ia keluar.
+- **A.** Mila mengerjakan judul ketika belum bersama kelompok, lalu ikut menata gambar saat kembali.
+- **B.** Mila kembali setelah sebagian gambar tersusun, tetapi tugasnya belum diketahui.
+- **C.** Aku awalnya tidak melihat Mila, sehingga pasti ia tidak mau membantu.
+- **D.** Mila menyerahkan judul, namun ia tidak lagi bekerja bersama kelompok.
 
-**Kunci: A.** Pekerjaan menyalin judul ketika tak terlihat dan membantu menempel setelah kembali menunjukkan kontribusi berlanjut. Waktu kembali saja belum menjelaskan kegiatan saat keluar; ketidaktahuan penutur hanya menjelaskan dugaan; pembuat judul justru sudah disebut Mila.
+**Kunci: A.** Pekerjaan judul dan penataan gambar merupakan dua kontribusi yang membantah dugaan awal.
 
-## 91. Sulit
+## 91. Sulit — ID 29382
 
-Catatan A: “Aku membawa pot sampai beranda. Di sana aku menyerahkannya kepada Tono.” Catatan Tono: “Aku menerima pot di beranda lalu membawanya ke kebun.” Ringkasan bersama mana menjaga batas tugas keduanya?
+Catatan Ika: “Kubawa map karya ke meja pamer. Di sana aku menyerahkannya kepada Tono.” Catatan Tono: “Aku menerima map di meja pamer lalu menyerahkannya kepada guru.” Ringkasan yang menjaga batas peran kedua anak ialah ...
 
-A. penutur A membawa pot ke kebun, sedangkan Tono hanya menunggu di beranda
-B. pot dibawa penutur A ke beranda, lalu Tono membawanya ke kebun
-C. penutur A dan Tono bersama-sama membawa pot dari rumah hingga kebun
-D. Tono membawa pot ke beranda, lalu penutur A mengantarnya ke kebun
+- **A.** Ika membawa map sampai guru, Tono menunggu di meja.
+- **B.** Ika membawa map ke meja pamer, lalu Tono menyerahkannya kepada guru.
+- **C.** Tono membawa map ke meja pamer, lalu Ika menyerahkannya kepada guru.
+- **D.** Ika dan Tono bersama-sama menyerahkan map kepada guru sejak awal.
 
-**Kunci: B.** Penyerahan dan penerimaan merujuk peristiwa yang sama di beranda. Sebelum itu A membawa pot, sesudahnya Tono. Kunci menyambungkan dua sudut pandang tanpa memperluas atau menukar tugas.
+**Kunci: B.** Peristiwa penyerahan/penerimaan yang sama pada meja pamer menyambung tugas Ika dengan tugas Tono.
 
-## 92. Sulit
+## 92. Sulit — ID 29384
 
-“Saat pertama belajar berenang, aku berpegangan pada tepi kolam. Hari ini dengan pengawasan pelatih aku berani melepaskan pegangan sebentar, tetapi belum dapat menyeberang.” Penutup mana paling tepat menilai hasil hari itu?
+“Pada latihan pertama aku membaca satu larik saja karena gugup. Hari ini aku berhasil membaca dua bait di hadapan guru, tetapi masih berhenti saat menemukan kata sulit.” Penutup mana menilai perubahan secara tepat?
 
-A. Kemampuanku menyeberang bertambah, tetapi keberanianku melepas pegangan belum berubah.
-B. Aku sudah berani melepas pegangan, jadi pengawasan pelatih tidak lagi menjadi bagian pengalamanku.
-C. Keberanianku bertambah karena hari ini aku sudah dapat menyeberang dengan pelatih.
-D. Keberanianku bertambah, sedangkan kemampuan menyeberang masih perlu dilatih.
+- **A.** Aku sudah tidak pernah gugup dan selalu membaca lancar sejak hari ini.
+- **B.** Aku belum mengalami kemajuan karena satu kata masih sulit.
+- **C.** Aku sudah mampu membacakan semua puisi tanpa berhenti.
+- **D.** Keberanianku membaca bertambah, tetapi kelancaran pada kata sulit masih perlu kulatih.
 
-**Kunci: D.** Melepas pegangan menunjukkan keberanian bertambah; belum menyeberang membatasi kemampuan; pengawasan tetap disebut. Tiga simpulan lain menambahkan penyeberangan, menukar jenis perubahan, atau menghapus pengawasan yang masih ada.
+**Kunci: D.** Dua bait dibaca merupakan kemajuan; berhenti pada kata sulit berarti masih ada latihan yang perlu.
 
-## 93. Sulit
+## 93. Sulit — ID 29386
 
-Tiga paragraf diacak. A: “Sesudah lem mengering, kubawa hasilnya ke ruang kelas.” B: “Di rumah aku menyusun daun kering pada kertas, lalu merekatkannya.” C: “Di sana guru meminta kami menjelaskan karya. Kuceritakan dari mana daun itu kukumpulkan.” Urutan dan alasan mana paling kuat?
+Tiga paragraf diacak. A: “Setelah warna mengering, kubawa karya ke kelas.” B: “Di rumah aku menggambar taman dengan cat air.” C: “Di sana guru memintaku menjelaskan pilihanku memakai warna hijau.” Pilihan mana memberi urutan dan alasan tepat?
 
-A. B–C–A, karena penjelasan karya harus mendahului keberangkatan
-B. C–B–A, karena asal daun selalu wajib menjadi awal cerita
-C. B–A–C, karena pekerjaan direkatkan sebelum dibawa dan di sana merujuk kelas
-D. A–C–B, karena ruang kelas boleh dikenalkan sebelum rumah
+- **A.** B–C–A, karena penjelasan kepada guru berlangsung sebelum gambar dibawa ke kelas.
+- **B.** A–B–C, karena membawa gambar harus terjadi sebelum dibuat.
+- **C.** B–A–C, karena gambar harus selesai sebelum dibawa dan di sana merujuk kelas.
+- **D.** C–B–A, karena di sana merujuk rumah yang belum disebut.
 
-**Kunci: C.** Perekat padaB harus mengering sebelum hasil dibawa padaA; kelas padaA menyediakan rujukan di sana padaC. Kunci memenuhi dua hubungan. Tiga pilihan lain mengabaikan salah satu atau menambah kewajiban urutan yang tidak dinyatakan.
+**Kunci: C.** B memperkenalkan karya, A membawa setelah kering dan mengenalkan kelas, C menggunakan di sana untuk kelas.
 
-## 94. Sulit
+## 94. Sulit — ID 29388
 
-Catatan pengalaman: “Draf pertama sulit dibaca dari belakang kelas. Guru menyarankan judul diperbesar. Kami hanya mengubah ukuran judul. Pada uji berikutnya, judul terbaca, tetapi isi kecilnya masih sulit dibaca.” Penutup mana mempertahankan hasil perbaikan serta masalah yang belum selesai?
 
-A. Karena judul terbaca, perubahan ukuran seluruh tulisan sudah terbukti berhasil.
-B. Keterbacaan membaik setelah gambar diganti, sedangkan judul belum diuji lagi.
-C. Perubahan membantu keterbacaan judul, sedangkan ukuran isi masih perlu diperiksa.
-D. Karena isi masih kecil, judul yang diperbesar belum memberi hasil apa pun.
 
-**Kunci: C.** Hanya judul diubah dan kemudian terbaca; isi kecil masih bermasalah. Kunci membatasi keberhasilan pada bagian yang diuji membaik. Tiga opsi lain memperluasnya ke semua tulisan, meniadakan hasil judul, atau menukar tindakan yang dilakukan.
+![Ilustrasi soal](gambar/revisi-indo3-pengalaman-074.png)
 
-## 95. Sulit
 
-“Aku belum berhasil mengikat pita. Lia menunjukkan gerakan tangannya, lalu mengembalikan pita itu kepadaku. Setelah dua kali mencoba, aku dapat mengikatnya.” Ringkasan mana mempertahankan bantuan Lia dan usaha penutur?
+Tiga panel menggambarkan usaha kelompok Lila memperbaiki poster. Mereka baru mengubah judul. Apa penutup yang paling tepat?
 
-A. Penutur mencoba dua kali, lalu Lia memberi contoh sesudah ia berhasil.
-B. Lia mengembalikan pita yang sudah diikat, lalu penutur mengulang ikatan yang sama.
-C. Lia memberi contoh, lalu penutur berhasil sesudah mencoba sendiri.
-D. Lia memperagakan dan menyelesaikan ikatan, lalu penutur hanya menerima hasilnya.
+- **A.** Semua tulisan sudah terbaca setelah judul diperbesar.
+- **B.** Tulisan isi terbaca lebih jelas, tetapi judul belum diuji lagi.
+- **C.** Judul sudah lebih mudah dibaca, sedangkan ukuran tulisan isi masih perlu diperbaiki.
+- **D.** Karena tulisan isi masih kecil, perbaikan judul tidak memberi hasil.
 
-**Kunci: C.** Contoh terjadi sebelum pita dikembalikan dan sebelum dua percobaan penutur. Keberhasilan disebut sesudah percobaan sendiri. Tiga urutan lain menambahkan ikatan yang sudah selesai, memundurkan contoh, atau memindahkan pelaku penyelesaian.
+**Kunci: C.** Panel awal judul dan isi kurang terbaca; perubahan judul saja berhasil membuatnya terbaca, isi tetap kecil.
 
-## 96. Sulit
+## 95. Sulit — ID 29390
+
+“Aku belum bisa melafalkan kata terakhir dalam puisi. Lia mencontohkan bacaannya, kemudian mengembalikan buku kepadaku. Setelah dua kali mencoba, aku melafalkannya dengan benar.” Ringkasan mana menjaga urutan dan pelaku?
+
+- **A.** Aku berhasil sebelum Lia memberi contoh.
+- **B.** Lia membaca seluruh puisi, lalu aku menerima hasil bacaan tanpa mencoba.
+- **C.** Lia memberi contoh, lalu aku berhasil melafalkan kata setelah mencoba sendiri.
+- **D.** Aku mencontohkan bacaan kepada Lia setelah ia berhasil.
+
+**Kunci: C.** Lia mencontohkan dahulu, penutur melakukan percobaan hingga berhasil, bukan Lia menyelesaikan.
+
+## 96. Sulit — ID 29392
 
 “Kami merapikan alat. Setelah itu listrik padam.” Penulis ingin mengubah penghubung menjadi “Karena itu”. Mengapa perubahan tersebut belum didukung oleh cerita?
 
-A. pemakaian karena itu benar jika listrik padam diceritakan setelah perapian selesai
-B. urutan sesudah merapikan belum membuktikan bahwa perapian menyebabkan listrik padam
-C. urutan setelah itu menyatakan perapian dan listrik padam terjadi tepat bersamaan
-D. pemakaian karena itu benar karena dua kegiatan disebut dalam kalimat berurutan
+- **A.** pemakaian karena itu benar jika listrik padam diceritakan setelah perapian selesai
+- **B.** urutan sesudah merapikan belum membuktikan bahwa perapian menyebabkan listrik padam
+- **C.** urutan setelah itu menyatakan perapian dan listrik padam terjadi tepat bersamaan
+- **D.** pemakaian karena itu benar karena dua kegiatan disebut dalam kalimat berurutan
 
 **Kunci: B.** Penanda setelah menyatakan urutan, bukan penyebab maupun kejadian bersamaan. Karena itu akan menambah hubungan kausal yang belum didukung; sekadar menempatkan peristiwa kedua sesudah yang pertama belum menjadi buktinya.
 
-## 97. Sulit
+## 97. Sulit — ID 29394
 
-“Setelah kubersihkan, benda itu kukembalikan kepada Rani. Ia berterima kasih karena dapat memakainya lagi.” Cerita ini belum mengenalkan benda yang dimaksud. Pembuka mana memperjelas rujukan sekaligus alasan pengembalian tanpa mengubah pelaku?
+“Setelah kubersihkan, benda itu kukembalikan kepada Rani. Ia berterima kasih karena kini dapat memakainya lagi.” Pembuka yang menjelaskan benda dan alasan pengembalian tanpa menukar pemilik adalah ...
 
-A. Pagi itu aku meminjam penggaris milik Rani untuk menggambar.
-B. Pagi itu Rani menunjukkan penggaris milik guru kepadaku.
-C. Pagi itu aku membeli penggaris baru sebagai milikku sendiri.
-D. Pagi itu Rani meminjam penggarisku untuk menggambar.
+- **A.** Pagi itu aku meminjam penggaris milik Rani untuk menggambar.
+- **B.** Pagi itu Rani meminjam penggarisku untuk menggambar.
+- **C.** Pagi itu aku membeli penggaris untuk diriku sendiri.
+- **D.** Pagi itu Rani memperlihatkan penggaris milik guru tanpa meminjamkannya.
 
-**Kunci: A.** Kunci memperkenalkan penggaris, pemilik Rani, dan peminjam aku sehingga pembersihan serta pengembalian masuk akal. Pilihan lain menukar pemilik/peminjam atau tidak menjelaskan mengapa benda dikembalikan kepada Rani.
+**Kunci: A.** Kunci memperkenalkan penggaris milik Rani yang dipinjam oleh aku; pengembalian sesuai.
 
-## 98. Sulit
+## 98. Sulit — ID 29396
 
-Potongan cerita: (1) Dari catatan itu kami menemukan dua label tertukar. (2) Kami mencatat nama pada setiap pot. (3) Setelah label diperbaiki, pot kami kembalikan ke rak. (4) Kami menukar letak kedua label agar sesuai tanaman. (5) Sebelum mencatat, kami menurunkan pot dari rak. Urutan yang menjaga rujukan dan hasil ialah ...
+Potongan cerita katalog: (1) Dari daftar itu kami menemukan dua judul tertukar. (2) Kami mencatat judul pada setiap kartu. (3) Setelah judul dibetulkan, kartu dimasukkan ke kotak. (4) Kami menukar kedua label agar cocok dengan gambar. (5) Sebelum mencatat judul, kami mengeluarkan kartu dari kotak. Urutannya ...
 
-A. 2–5–1–3–4
-B. 5–2–4–3–1
-C. 5–2–1–4–3
-D. 5–1–2–4–3
+- **A.** 2–5–1–3–4
+- **B.** 5–2–4–3–1
+- **C.** 5–2–1–4–3
+- **D.** 5–1–2–4–3
 
-**Kunci: C.** Sebelum mencatat menempatkan5 sebelum2; catatan itu pada1 memerlukan2. Penemuan kesalahan mendahului perbaikan4, dan setelah diperbaiki pada3 memerlukan4. Setiap pengecoh melanggar sedikitnya satu hubungan itu.
+**Kunci: C.** Kartu keluar sebelum dicatat; catatan mendahului penemuan; penemuan mendahului perbaikan; baru masuk kotak.
 
-## 99. Sulit
+## 99. Sulit — ID 29398
 
-“Senin aku memilih benih. Dua hari kemudian aku menanamnya. Keesokan pagi setelah penanaman, aku mulai membuat catatan.” Jika penulis mengganti penanda relatif dengan nama hari, pasangan mana menjaga kedua waktunya?
+Senin aku memilih judul ceritaku. Dua hari kemudian aku menyelesaikan draf pertama. Keesokan pagi setelah draf selesai, kubacakan kepada teman. Jika penanda relatif diganti nama hari, mana hasilnya?
 
-A. menanam Kamis; mulai mencatat Jumat
-B. menanam Rabu; mulai mencatat Jumat
-C. menanam Rabu; mulai mencatat Kamis
-D. menanam Selasa; mulai mencatat Rabu
+- **A.** Draf selesai Kamis; kubacakan Jumat.
+- **B.** Draf selesai Rabu; kubacakan Jumat.
+- **C.** Draf selesai Rabu; kubacakan Kamis.
+- **D.** Draf selesai Selasa; kubacakan Rabu.
 
-**Kunci: C.** Dua hari setelah Senin adalah Rabu. Keesokan pagi setelah Rabu adalah Kamis. Kedua hubungan harus dipertahankan, bukan hanya urutan menanam lalu mencatat.
+**Kunci: C.** Dua hari setelah Senin adalah Rabu. Keesokan pagi ialah Kamis.
 
-## 100. Sulit
+## 100. Sulit — ID 29400
 
 “Aku takut berjalan di panggung. Sesudah berlatih tiga kali, hari ini aku berhasil menyampaikan satu pengumuman tanpa berhenti.” Teman mengusulkan penutup, “Sejak itu aku tak pernah takut lagi dalam keadaan apa pun.” Apa kelemahan utamanya?
 
-A. penutup sudah cukup didukung karena tokoh selesai berbicara tanpa berhenti hari ini
-B. satu keberhasilan di panggung diperluas menjadi semua keadaan dan seluruh waktu berikutnya
-C. penutup keliru karena latihan tiga kali pasti hanya mengubah kemampuan, bukan perasaan
-D. penutup sebaiknya menyatakan takut hilang sejak latihan pertama, bukan sesudah pengumuman
+- **A.** penutup sudah cukup didukung karena tokoh selesai berbicara tanpa berhenti hari ini
+- **B.** satu keberhasilan di panggung diperluas menjadi semua keadaan dan seluruh waktu berikutnya
+- **C.** penutup keliru karena latihan tiga kali pasti hanya mengubah kemampuan, bukan perasaan
+- **D.** penutup sebaiknya menyatakan takut hilang sejak latihan pertama, bukan sesudah pengumuman
 
 **Kunci: B.** Keberhasilan satu pengumuman hari ini menunjukkan hasil terbatas, bukan ketiadaan takut selamanya di semua keadaan. Cerita juga tidak memastikan kapan rasa takut berubah atau melarang hubungan latihan dan perasaan; itu sebabnya tiga penilaian lain tidak didukung.

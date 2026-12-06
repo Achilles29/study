@@ -1,0 +1,236 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "985d09c3c37f82a05c2ade84dee25a0065035f4ad2781f65b9ec8ccfa6fed9f8",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_review_extent": "All100 original prompts, choices, keys and explanations read. No original image references; most items repeated symbol-to-number, card swaps and simple order even at difficult level. Old64 described a four-legged horned symbol while its key is head only; old45/69 blurred Garuda Pancasila song title and state emblem. Revised recognition, five symbols and official pairs, parts of emblem, motto, unity without uniformity, history in feather counts, shape/colour vs identity, use and care, source/evidence, explicit themes, multistep correction and actual visual recognition. Added14 original learning cards; no reproduction of official full emblem, external artwork or lyrics.",
+  "selected_post_reading_corrections": {
+    "4": "Image-dependent; illustrative chain not official link-count drawing.",
+    "6": "Recognizable banyan visual and correct sila3.",
+    "8": "Head icon, not four-legged animal.",
+    "10": "Image shows both rice and cotton, not a single plant.",
+    "17": "Count five outer tips, not all concave vertices.",
+    "25": "Explicit direct musyawarah theme; examples of values may overlap.",
+    "37": "Garuda Pancasila also title of a national-themed song; not anthem.",
+    "39": "Official black line symbolizes equator.",
+    "40": "Inspect actual cards for missing symbols 4 and5.",
+    "43": "17 per wing, not both wings combined.",
+    "48": "Four cards missing rice-plus-cotton.",
+    "54": "Rice-only visual needs cotton.",
+    "59": "Two different plant symbols for sila3 and5.",
+    "64": "Correct old whole-animal wording to head.",
+    "65": "Visual order C,E,B corresponds sila1,3,5.",
+    "67": "17/8/19/45 given in sequence; date 17Aug1945.",
+    "74": "Existing correct cards2,3,4; add1 and5.",
+    "75": "Sila number not determined by screen direction or top position.",
+    "88": "Directly named themes persatuan and musyawarah, not assertion one behaviour belongs exclusively to one sila.",
+    "89": "Base tail19, neck45.",
+    "90": "Actual A star,B tree,C star,D bull,E rice+cotton; fix B chain and C tree.",
+    "97": "D has both; A rice only, B cotton only, C tree.",
+    "100": "Distinguish five symbols from historical numbers."
+  },
+  "images": {
+    "source_image_references": 0,
+    "new_numbers": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      31,
+      35,
+      40,
+      48,
+      54,
+      65,
+      74,
+      90,
+      97
+    ],
+    "new_source_count": 14,
+    "media_design_sha256": "dcb90e3e35b7560e0a79cb4bca6ef34018e99d2149f4bc83e8f31c5a2ee73936",
+    "media_source_sha256": "1023b3739b13cbc3eee29150c2cf0d20065cc107d4ec728cdb636a13cb09f64e",
+    "media_native_sha256": "cdf777d95b8f7f94652771bca463b2df4512ad2902c8b752ef2104c3e37491d8",
+    "visual_review": "All14 generated icon cards opened in contact sheet; separate simplified original star, chain, banyan, bull head, rice, cotton and combined grain/cotton pictograms. Cards illustrate symbol concepts, not official full emblem or exact chain-link count. Image question/choice and key mappings read against design and actual contact sheet. Native storage via Lesson_image_store, all source/native pixels and hashes equal. No original image existed and no external illustration copied.",
+    "cards": {
+      "2": {
+        "file": "revisi-garuda-002.png",
+        "symbols": [
+          "star"
+        ],
+        "labels": []
+      },
+      "4": {
+        "file": "revisi-garuda-004.png",
+        "symbols": [
+          "chain"
+        ],
+        "labels": []
+      },
+      "6": {
+        "file": "revisi-garuda-006.png",
+        "symbols": [
+          "tree"
+        ],
+        "labels": []
+      },
+      "8": {
+        "file": "revisi-garuda-008.png",
+        "symbols": [
+          "bull"
+        ],
+        "labels": []
+      },
+      "10": {
+        "file": "revisi-garuda-010.png",
+        "symbols": [
+          "ricecotton"
+        ],
+        "labels": []
+      },
+      "31": {
+        "file": "revisi-garuda-031.png",
+        "symbols": [
+          "tree",
+          "star",
+          "chain",
+          "ricecotton"
+        ],
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "35": {
+        "file": "revisi-garuda-035.png",
+        "symbols": [
+          "ricecotton",
+          "bull",
+          "chain",
+          "tree"
+        ],
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "40": {
+        "file": "revisi-garuda-040.png",
+        "symbols": [
+          "star",
+          "chain",
+          "tree"
+        ],
+        "labels": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "48": {
+        "file": "revisi-garuda-048.png",
+        "symbols": [
+          "tree",
+          "chain",
+          "star",
+          "bull"
+        ],
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "54": {
+        "file": "revisi-garuda-054.png",
+        "symbols": [
+          "rice"
+        ],
+        "labels": []
+      },
+      "65": {
+        "file": "revisi-garuda-065.png",
+        "symbols": [
+          "chain",
+          "ricecotton",
+          "star",
+          "bull",
+          "tree"
+        ],
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "74": {
+        "file": "revisi-garuda-074.png",
+        "symbols": [
+          "chain",
+          "tree",
+          "bull"
+        ],
+        "labels": [
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "90": {
+        "file": "revisi-garuda-090.png",
+        "symbols": [
+          "star",
+          "tree",
+          "star",
+          "bull",
+          "ricecotton"
+        ],
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "97": {
+        "file": "revisi-garuda-097.png",
+        "symbols": [
+          "rice",
+          "cotton",
+          "tree",
+          "ricecotton"
+        ],
+        "labels": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/pendidikan-pancasila.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33626/1/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Previously read Fase A guide, class1 recognizes Garuda and symbols. Local grouping is a Project Pintar design, not fixed national semester chapter.",
+    "current_cp_confirmation": "https://www.kemendikdasmen.go.id/siaran-pers/15636-capaian-pembelajaran-baru-telah-terbit-yang-berubah-hanya-mata-pelajaran-agama-dan-budi-pekerti",
+    "law": "https://www.peraturan.go.id/files/UU%2024%20Tahun%202009.pdf",
+    "law_read": "Art46–52, PDF lines686–767, explanations1604–1653: Garuda, perisai, slogan and meaning, feather date, central equator line, five specific symbols, yellow-gold Garuda colour, use in schools/documents, rice and cotton pangan/sandang. No penalty, law memorization or ambiguous viewer/anatomical left/right.",
+    "limits": "Class1 recognition and contextual reasoning; no formal legal assessment or exact replication of national emblem. Symbol illustrations are pedagogical, not official. No empirical competition calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved; fourteen new original illustrations attached to existing IDs.",
+    "No original or unrelated image file removed."
+  ]
+}

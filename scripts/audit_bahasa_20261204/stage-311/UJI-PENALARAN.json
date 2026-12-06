@@ -1,0 +1,321 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "0beed266af2bd09fb2b2c51f7c04b7186315f0d6d1c5a3836741f5b9039777a8",
+  "scope": "40 independent semantic checks, 32 finite model aspects using the same logical structures and fictional object catalog codes; #82/84/87/88/89/93/94/96 evidence and consent interpretation manually checked.",
+  "original_verifier_sha256": "38433e90594f53bf175c9c61b6670734ef3aeafaddcf43283a8ee0e984d52b2e",
+  "records": [
+    {
+      "number": 61,
+      "id": 48562,
+      "key": "D",
+      "answer": "P/Q berbeda waktu dan sumber belajar walau bahan sama; Q/R berbeda bahan dan tujuan walau waktu serta sumber belajar sama. Tabel belum memisahkan pengaruh bahan sebagai sebab tunggal.",
+      "reason": "P/Q beda2010/2020 dan orang tua/tetangga, Q/R sama2020/tetangga tetapi daun/kertas serta umum/latihan; tidak mengisolasi satu faktor.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 48564,
+      "key": "B",
+      "answer": "2 jenis; 4 penugasan",
+      "reason": "D hanya kelas, B bukan kelas, perlu dua jenis. Kelas+laman memberi A dua pilihan, kelas+pameran memberi C dua q; total4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 48566,
+      "key": "D",
+      "answer": "P dan S, serta Q dan R",
+      "reason": "P daun/orang tua, Q daun/tetangga, R kertas/tetangga, S kertas/orang tua; pasangan sumber sama bahan beda PS/QR.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 48568,
+      "key": "D",
+      "answer": "24 riwayat",
+      "reason": "Versi tingkat1 tiap asal tunggal, tiga tingkat2 tiap dua kemungkinan asal, tingkat3 tiga asal, 2×2×2×3=24.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 48570,
+      "key": "D",
+      "answer": "4 kartu dan 4 kartu",
+      "reason": "Dua lingkaran merah, merah ketiga hanya segitiga atau persegi, satu jenis belum terwakili selalu perlu satu tambahan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 48572,
+      "key": "C",
+      "answer": "2 potongan",
+      "reason": "Kolom kiri mengandung A dan catatan tanpa petak terlarang, B kanan atas terpisah. Satu persegi yang memuat A/B memuat tengah terlarang.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 48574,
+      "key": "D",
+      "answer": "AMC dan CAM",
+      "reason": "Kedua syarat memaksa ACM, tetangga hasil satu swap dari AMC dan CAM, ACM sudah benar dan MAC perlu lebih dari satu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 48576,
+      "key": "C",
+      "answer": "P/Q/R; 7 menit",
+      "reason": "Q satu-satunya bahan II, R tujuan/cara II. P biaya2 memberi I yang belum lengkap, S4 lebih mahal.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 48578,
+      "key": "A",
+      "answer": "0 jadwal",
+      "reason": "Jika satu memilih Minggu, pilihan Sabtu pelaku berikut mengulang waktu; terpaksa semua Minggu. Semua Sabtu/Minggu gagal syarat dua hari.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 48580,
+      "key": "A",
+      "answer": "catatan 4; nara pemo berarti biru segitiga",
+      "reason": "Seni bulat dari 1/5, warna luma merah kedo kuning memaksa nara biru. Talu segitiga akan membuat 2/3 salah, jadi talu persegi pemo segitiga; hanya4 salah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 48582,
+      "key": "B",
+      "answer": "3 salah dengan satu ciri, 0 salah dengan dua ciri; hasil hanya berlaku pada kartu ini.",
+      "reason": "Warna merah kesalahan1 biru2; bentuk bulat2 segitiga1; kombinasi warna/bentuk masing-masing satu kode katalog, nol.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 48584,
+      "key": "D",
+      "answer": "3 putaran",
+      "reason": "Butuh8 kali belajar, putaran pertama maksimal2 dan kedua3, dua tidak cukup. Jadwal 2/3/3 yang diberikan tidak berbagi orang dan semua murid belajar keduanya.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 48586,
+      "key": "B",
+      "answer": "P, Q, dan S; R disisihkan oleh P.",
+      "reason": "P3/2/2 lebih baik dari R3/2/1 pada akses saja, lainnya sama. P/Q/S tidak saling mendominasi karena masing-masing unggul satu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 48588,
+      "key": "B",
+      "answer": "paling sedikit 2, paling banyak 4; 16 daftar menghasilkan tepat 3 siap",
+      "reason": "Dua izin tanpa berlaku dapat mengenai dua dari4 sumber atau keduanya di luar; tepat3 ketika satu dari4 dan satu dari2, dengan dua status terurut:16.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 48590,
+      "key": "C",
+      "answer": "24 urutan",
+      "reason": "Penunjukan pada1/2/4 dapat6 permutasi, coba sesi3 dari dua terdahulu, sesi5/6 dua urutan sisa, 6×2×2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 48592,
+      "key": "C",
+      "answer": "Jumlah sama hanya membatasi banyak kartu bertopik ganda di tiap kelompok 1–5; isi dan riwayat antarkelompok tetap belum terpastikan sama",
+      "reason": "Irisan6 dan5 dalam10 minimal1 maksimal5, angka yang sama tidak memasangkan isi atau sejarah antarkelompok.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 48594,
+      "key": "D",
+      "answer": "4 jadwal",
+      "reason": "Setelah A pertama C terakhir, empat tengah memuat A,B,B,C. Filter tetangga sama menghasilkan ABACBC, ABCABC, ABCBAC, ACBABC.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 48596,
+      "key": "A",
+      "answer": "petunjuk 1 dan 4",
+      "reason": "Keranjang bambu kipas daun menetapkan alas kertas Beni. Ayu/Citra dapat bertukar tanpa1/4; masing-masing satu larangan memilih Ayu keranjang.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 48598,
+      "key": "D",
+      "answer": "6 daftar",
+      "reason": "Dita langkah. Ayu langkah memaksa Fani cerita dan Gani bahan memberi2; Ayu bahan dan Fani langkah memberi2, Ayu bahan Fani cerita memberi2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 48600,
+      "key": "D",
+      "answer": "Asal belajar Q; keluarga pembuat masih dapat P atau R",
+      "reason": "Asal S membuat I/III sama-sama salah, mustahil dua benar. Asal Q: P memberi I/III benar, R memberi II/III benar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 48602,
+      "key": "A",
+      "answer": "Q dan S; kesetaraan letak itu belum membuktikan sejarah atau makna pola sama.",
+      "reason": "Rotasi P90 CA/DB cocok Q, 180 DC/BA cocok S, 270 BD/AC, R BA/DC bukan rotasi. Bentuk saja tidak membuktikan sejarah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 48604,
+      "key": "B",
+      "answer": "II terbantah; I dan III belum terpastikan oleh catatan itu.",
+      "reason": "Empat pengguna kertas melakukan langkah, jadi II salah. Dua belum ditanya makna, dan belum ada ukuran daun, I/III tidak diketahui."
+    },
+    {
+      "number": 83,
+      "id": 48606,
+      "key": "C",
+      "answer": "X berasal dari P; maknanya masih mungkin mulai latihan atau uji suara karena posisi kartu belum diketahui.",
+      "reason": "Y konfirmasi penutupan hanya Q, X berarti P, posisi kartu belum diketahui sehingga diangkat atau tidak dua makna.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 48608,
+      "key": "C",
+      "answer": "Bandingkan anak dengan pengalaman awal sebanding, samakan waktu dan bantuan, lalu nilai langkah serta makna dengan pertanyaan yang sama pada dua bahan.",
+      "reason": "Bahan merupakan unsur perbandingan; waktu dan bantuan harus sebanding dan pengalaman awal diperhatikan. Dua hasil perlu diuji terpisah."
+    },
+    {
+      "number": 85,
+      "id": 48610,
+      "key": "D",
+      "answer": "A/E dan C/D.",
+      "reason": "A makna+sumber perlu langkah E; C makna+langkah perlu sumber D. B perlu hanya makna tapi tidak ada; pasangan ganda lain mengulang.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 48612,
+      "key": "B",
+      "answer": "Sumber/makna bernilai 2/3 atau 3/4; E dapat seri atau unggul, F tidak unggul.",
+      "reason": "s<m<2s, nilai1–4 memberi2/3 atau3/4. 3s versus2m adalah6:6 atau9:8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 48614,
+      "key": "B",
+      "answer": "Ada pelaku yang dapat menunjukkan L; catatan empat langkah dan rekaman dua langkah berbeda cakupannya, dan rekaman belum boleh dipajang umum.",
+      "reason": "Demonstrasi membantah tidak ada satu pelaku. Izin tulisan4 tidak sama dengan dua rekaman terbatas kelas."
+    },
+    {
+      "number": 88,
+      "id": 48616,
+      "key": "B",
+      "answer": "A mencoba benda latihan lain tanpa contoh langsung; B menjelaskan maknanya dengan kata sendiri.",
+      "reason": "A telah menjelaskan makna tapi belum mandiri pada objek baru; satu tugas tanpa contoh pada benda lain memenuhi keduanya. B belum dinilai makna."
+    },
+    {
+      "number": 89,
+      "id": 48618,
+      "key": "D",
+      "answer": "Dua aturan dapat cocok pada waktu berbeda; foto sesudah pentas bukan penyangkal aturan saat pentas, dan pendamping di luar bingkai masih mungkin ada.",
+      "reason": "Waktu sesudah bukan saat pertunjukan. Bingkai sebagian tidak mengonfirmasi hadir/absennya pendamping; tidak ada kontradiksi terbukti."
+    },
+    {
+      "number": 90,
+      "id": 48620,
+      "key": "A",
+      "answer": "B/C/E; tiga wawancara.",
+      "reason": "B dan C wajib makna asal P/Q, bahan saat itu hanya Q dan langkah P. E asal R menutup kedua kekurangan; minimum tiga.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 48622,
+      "key": "C",
+      "answer": "3 pelaku",
+      "reason": "Pasangan tetangga berbagi unsur tapi belum lengkap, pasangan lawan lengkap tidak berbagi unsur. Tiga A/B/C memberi lengkap dan tumpang tindih.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 48624,
+      "key": "B",
+      "answer": "Tidak ada susunan yang memenuhi seluruh audit; I/II membuat III salah dan IV juga salah",
+      "reason": "X=Y dan Y≠Z berarti X≠Z, III salah. Dua bahan muncul sehingga semua daun IV juga salah, bertentangan tepat satu benar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 48626,
+      "key": "C",
+      "answer": "Foto menempatkan Pak Rami sebagai penonton 2015, catatan 2018 menyebut mulai mencoba; cerita Ibu tentang masa sebelumnya adalah keterangan yang ia teruskan, tanpa tahun awal belajar Ibu yang pasti",
+      "reason": "Menonton dan mencoba beda tindakan, 2015/2018 konsisten. Cerita sebelum lahir dari Ibu, bukan kesaksian langsung, waktu awal belajar belum diketahui."
+    },
+    {
+      "number": 94,
+      "id": 48628,
+      "key": "C",
+      "answer": "H1 tersingkir, H2 dan H3 masih mungkin; tanggal itu belum membuktikan siapa pencipta pertama",
+      "reason": "B baru belajar2012 tidak bisa mengajar A sebelum2010. A lebih awal dapat mengajar B atau keduanya belajar C, belum terpilih."
+    },
+    {
+      "number": 95,
+      "id": 48630,
+      "key": "C",
+      "answer": "5 kumpulan",
+      "reason": "Jika A wajib E, sisanya B,C,D memberi3. Tanpa A, tiga dari BCDE menolak B/D bersama, hanya BCE dan CDE.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 48632,
+      "key": "D",
+      "answer": "pengamatan tambahan pada P yang belajar melalui video dan Q yang belajar dari nenek, dengan tugas serta keadaan pembanding dijelaskan",
+      "reason": "Data awal hanya P/nenek dan Q/video; dua kombinasi silang mengisi informasi kosong, tetap perlu kondisi pembanding yang dijelaskan."
+    },
+    {
+      "number": 97,
+      "id": 48634,
+      "key": "B",
+      "answer": "A dan C",
+      "reason": "A selalu 1/2/3, C selalu4/5, biaya4. A/B hujan kurang5; B/D kering kurang2; C/D masing-masing cuaca tidak lengkap.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 48636,
+      "key": "A",
+      "answer": "10 daftar; 4 di antaranya B/E sama",
+      "reason": "Pilih2 dari5 kesalahan10, F tetap menentukan rantai. B/E sama jika 0 atau2 dari tiga hubungan antara B/E dibalik, 1+3=4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 48638,
+      "key": "B",
+      "answer": "4 penugasan",
+      "reason": "E makna, A bahan memberi B langkah dan C/D sumber dua; D bahan memaksa C sumber dan A/B langkah dua, total4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 48640,
+      "key": "A",
+      "answer": "3 orang dan 4 orang",
+      "reason": "I perlu minimal dua tersisa sesudah absen, pilih3. II tiap unsur awal3 dari4, absen menyisakan2; pilih3 tidak menjamin dua.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

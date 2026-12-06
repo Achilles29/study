@@ -18,3 +18,13 @@ Topik ini berasal dari kurikulum pengayaan Project Pintar, bukan capaian wajib a
 2. [Arah Kebijakan Pembelajaran Koding dan KA, Kemendikdasmen](https://kodingka.kemendikdasmen.go.id/arah-kebijakan/). Menjelaskan status mapel pilihan di SD kelas 5–6 serta pilihan integrasi/ekstrakurikuler.
 3. [FAQ resmi Koding dan KA, Kemendikdasmen](https://kodingka.kemendikdasmen.go.id/soal-sering-ditanya/). Menjelaskan jenjang pilihan, implementasi bertahap, serta jalur pengembangan pembelajaran.
 4. [Ringkasan Permendikdasmen Nomor 13 Tahun 2025, Sistem Informasi Kurikulum Nasional](https://kurikulum.kemendikdasmen.go.id/berita/detail/ringkasan-permendikdasmen-nomor-13-tahun-2025-tentang-perubahan-atas-peraturan-menteri-pendidikan-kebudayaan-riset-dan-teknologi-nomor-12-tahun-2024-tentang-kurikulum-pada-pendidikan-anak-usia-dini-jenjang-pendidikan-dasar-dan-jenjang-pendidikan-menengah). Menjelaskan penerapan bertahap mulai tahun ajaran 2025/2026 dan kelas sasaran awal.
+
+
+<!-- language-review-20261204-104 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 28 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-104.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

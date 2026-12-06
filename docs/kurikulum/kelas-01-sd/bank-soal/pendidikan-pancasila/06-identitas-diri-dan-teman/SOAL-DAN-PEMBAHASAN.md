@@ -1,1106 +1,1108 @@
-# Soal dan pembahasan — 06-identitas-diri-dan-teman
+# Identitas Diri dan Teman — Pendidikan Pancasila kelas 1 SD
 
-## 1. Mudah
+Revisi bahasa 5 Desember 2026. Materi mengenalkan identitas, nama, minat, kemampuan, latar keluarga, bahasa, keyakinan, persamaan dan perbedaan, penghargaan, persetujuan berbagi informasi, serta batas kesimpulan. Seluruh kasus menggunakan contoh fiktif dan tidak meminta murid mengungkapkan data pribadi.
 
-Nama adalah salah satu bagian dari ...
+## 1. Mudah — ID 9808
 
-A. Aturan permainan
-B. Nama sekolah saja
-C. Identitas diri
-D. Warna bendera
+Ketika memperkenalkan diri, seorang anak berkata, “Namaku Rani.” Keterangan apa yang disampaikan anak itu?
 
-**Kunci: C.** Nama membantu orang mengenali diri kita.
+- **A.** nama keluarganya yang lain
+- **B.** nama permainan
+- **C.** nama dirinya
+- **D.** nama sekolah temannya
 
-## 2. Mudah
+**Kunci: C.** Nama merupakan salah satu keterangan yang dapat membantu orang mengenali seseorang.
 
-Setiap anak boleh memiliki hobi yang ...
+## 2. Mudah — ID 9810
 
-A. Harus sama dengan teman
-B. Ditentukan oleh warna baju
-C. Tidak boleh berubah
-D. Berbeda-beda
+Dalam kartu perkenalan, Amir menulis “Aku suka menyusun puzzle.” Keterangan itu berkaitan dengan ...
 
-**Kunci: D.** Hobi adalah kesukaan; pilihan tiap orang dapat berbeda.
+- **A.** umur Amir
+- **B.** alamat rumah Amir
+- **C.** nama temannya
+- **D.** kegemaran Amir
 
-## 3. Mudah
+**Kunci: D.** Kegemaran adalah kegiatan atau hal yang disukai seseorang. Amir menyebut kegiatan yang disukainya.
 
-Alya suka menggambar. Bima suka berlari. Apakah mereka boleh berteman?
+## 3. Mudah — ID 9812
 
-A. Boleh, meskipun hobinya berbeda
-B. Tidak boleh karena hobinya berbeda
-C. Hanya boleh jika menggambar bersama
-D. Harus memilih satu hobi yang sama
+Seorang anak memperkenalkan diri sebagai Dinda dan meminta dipanggil Dinda. Apa panggilan yang sesuai dengan permintaannya?
 
-**Kunci: A.** Teman tetap dapat bermain dan belajar bersama walau kesukaannya berbeda.
+- **A.** Dinda
+- **B.** nama yang diciptakan temannya tanpa izin
+- **C.** nama murid lain
+- **D.** julukan berdasarkan warna bajunya
 
-## 4. Mudah
+**Kunci: A.** Memakai nama panggilan yang disampaikan seseorang menunjukkan penghargaan terhadap identitasnya.
 
-Saat memperkenalkan diri, anak dapat menyebut ...
+## 4. Mudah — ID 9814
 
-A. Alamat orang lain tanpa izin
-B. Nama dan hal yang disukai
-C. Rahasia teman
-D. Nilai rapor semua anak
+Beni suka membaca cerita hewan. Tia suka membaca cerita tentang alam. Apa persamaan kegemaran mereka?
 
-**Kunci: B.** Perkenalan dapat berisi informasi diri yang nyaman dibagikan.
+- **A.** keduanya memilih semua judul yang sama
+- **B.** keduanya suka membaca cerita
+- **C.** keduanya mempunyai usia sama
+- **D.** keduanya tidak suka kegiatan lain
 
-## 5. Mudah
+**Kunci: B.** Keterangan keduanya menunjukkan kesukaan membaca. Jenis cerita mereka tidak harus sama.
 
-Jika lupa nama teman baru, kita dapat ...
+## 5. Mudah — ID 9816
 
-A. Menghindarinya selamanya
-B. Menerka sambil menertawakan
-C. Bertanya dengan sopan
-D. Memberinya nama ejekan
+Reno lupa bagaimana cara menyebut nama murid baru. Apa yang dapat ia katakan?
 
-**Kunci: C.** Bertanya sopan membantu mengenal teman.
+- **A.** “Aku akan mengganti namamu agar mudah.”
+- **B.** “Namamu harus sama dengan nama temanku.”
+- **C.** “Maaf, boleh kamu menyebutkan namamu sekali lagi?”
+- **D.** “Aku tidak ingin mengetahui nama yang kamu sukai.”
 
-## 6. Mudah
+**Kunci: C.** Meminta pengulangan dengan sopan membantu Reno mengenal nama yang benar tanpa memberi julukan sesuka hati.
 
-Raka memilih bermain puzzle, sedangkan temannya memilih menggambar. Pilihan itu menunjukkan ...
+## 6. Mudah — ID 9818
 
-A. Salah satu pasti keliru
-B. Mereka tidak bisa bekerja sama
-C. Semua anak harus memilih puzzle
-D. Hobi mereka dapat berbeda
+Lina ingin berkebun, sedangkan Riko ingin menggambar. Keduanya bersahabat. Apa yang dapat diketahui dari cerita tersebut?
 
-**Kunci: D.** Pilihan kegiatan dapat berbeda tanpa membuat salah satunya buruk.
+- **A.** persahabatan mensyaratkan kegemaran yang sama
+- **B.** hanya satu anak yang dapat mempunyai kegemaran
+- **C.** keduanya harus mengganti minatnya
+- **D.** teman dapat memiliki kegemaran yang berbeda
 
-## 7. Mudah
+**Kunci: D.** Minat seseorang dapat berbeda dengan minat temannya. Perbedaan itu tidak menghalangi mereka berteman.
 
-Sikap yang baik saat teman menceritakan hobinya adalah ...
+## 7. Mudah — ID 9820
 
-A. Mendengarkan tanpa mengejek
-B. Menertawakan kesukaannya
-C. Melarangnya bercerita
-D. Mengambil alat hobinya
+Sari membuat kartu tentang dirinya. Kalimat manakah yang dapat dipakai sebagai informasi mengenai kesukaannya sendiri?
 
-**Kunci: A.** Mendengarkan dengan baik menunjukkan penghargaan.
+- **A.** “Aku senang merawat tanaman.”
+- **B.** “Temanku harus menyukai tanaman.”
+- **C.** “Kakakku memakai tas biru.”
+- **D.** “Guru sedang membaca buku.”
 
-## 8. Mudah
+**Kunci: A.** Kalimat pertama menggunakan “aku” untuk menyampaikan kegemaran diri sendiri. Kalimat lain membicarakan atau mengatur orang lain.
 
-Anak laki-laki dan perempuan sama-sama dapat ...
+## 8. Mudah — ID 9822
 
-A. Memiliki hobi yang selalu sama
-B. Belajar, bermain, dan mencoba berbagai kegiatan
-C. Hanya melakukan satu jenis permainan
-D. Tidak boleh bekerja dalam kelompok
+Dina ingin mencoba bermain bola, dan Bimo ingin belajar menari. Keduanya boleh mengikuti kegiatan yang aman dan tersedia. Mengapa?
 
-**Kunci: B.** Anak dapat belajar dan bermain sesuai minat tanpa dibatasi stereotip.
+- **A.** semua anak yang belajar menari harus mengganti identitasnya
+- **B.** kegemaran tidak harus ditentukan oleh jenis kelamin anak
+- **C.** anak hanya boleh mencoba kegiatan yang dipilih teman sekelas
+- **D.** hanya anak yang sudah mahir boleh mempunyai hobi
 
-## 9. Mudah
+**Kunci: B.** Setiap anak dapat mengembangkan kegemarannya sesuai minat dan kondisi. Jenis kelamin tidak menentukan kegiatan aman yang boleh disukai.
 
-Jika teman memiliki nama yang belum pernah kita dengar, kita sebaiknya ...
+## 9. Mudah — ID 9824
 
-A. Menertawakan bunyinya
-B. Memanggilnya dengan julukan yang tidak ia suka
-C. Menyebutnya dengan benar setelah bertanya
-D. Mengganti namanya sesuka hati
+Murid baru menyebut nama yang belum pernah didengar Rani. Apa yang dapat dilakukan Rani setelah mendengarnya?
 
-**Kunci: C.** Nama orang lain perlu dihormati.
+- **A.** memilih nama lain untuk murid itu tanpa bertanya
+- **B.** menganggap namanya pasti salah karena belum dikenal
+- **C.** menyapa dengan ramah dan bertanya jika perlu memperjelas pengucapan
+- **D.** menunggu sampai ia memiliki nama yang sama dengan Rani
 
-## 10. Mudah
+**Kunci: C.** Nama yang tidak familier tetap perlu dihormati. Jika kesulitan mengucapkannya, Rani dapat meminta bantuan dengan sopan.
 
+## 10. Mudah — ID 9826
 
 
-![Ilustrasi soal](gambar/ditinjau-010-1.png)
 
+![Kartu pilihan minat: GAMBAR, BOLA, BUKU, MUSIK](gambar/ditinjau-010-1.png)
 
-Saat berkenalan, hal apa yang boleh kita ceritakan jika ingin?
 
-A. Kunci rumah orang lain
-B. Kata sandi akun teman
-C. Rahasia keluarga teman
-D. Hobi yang kita sukai
+Empat pilihan kartu minat tersedia. Lala mengatakan bahwa ia senang membaca cerita. Kartu berlabel apa yang sesuai dengan kesukaan yang ia nyatakan?
 
-**Kunci: D.** Kita boleh bercerita tentang hobi yang disukai. Rahasia orang lain tidak boleh dibagikan.
+- **A.** GAMBAR
+- **B.** BOLA
+- **C.** MUSIK
+- **D.** BUKU
 
-## 11. Mudah
+**Kunci: D.** Kartu BUKU berhubungan dengan membaca cerita. Pilihan itu didasarkan pada pernyataan Lala, bukan penampilan anak pada ilustrasi.
 
-Saat berkenalan di kelas, hal sederhana yang dapat disebut ialah ...
+## 11. Mudah — ID 67242
 
-A. kode pintu rumah
-B. nama panggilan yang disukai
-C. kata sandi keluarga
-D. nomor kartu bank orang tua
+Kelas membuat kartu perkenalan dengan nama panggilan dan kegiatan yang disukai. Apa contoh informasi yang sesuai tujuan kartu itu?
 
-**Kunci: B.** Nama panggilan membantu perkenalan tanpa membuka informasi rahasia.
+- **A.** kode untuk membuka perangkat keluarga
+- **B.** nama panggilan yang disukai dan hobi yang nyaman diceritakan
+- **C.** nomor kartu milik orang tua
+- **D.** rahasia yang diceritakan teman hanya kepada kita
 
-## 12. Mudah
+**Kunci: B.** Kartu perkenalan cukup berisi informasi yang perlu dan disetujui untuk dibagikan. Kode, nomor pribadi, dan rahasia orang lain tidak diperlukan.
 
-Rara suka menggambar, sedangkan Bimo suka menyanyi. Kegemaran mereka ...
+## 12. Mudah — ID 67244
 
-A. berbeda dan dapat dihargai
-B. harus dipaksa sama
-C. menentukan siapa lebih berharga
-D. membuat mereka tidak boleh berteman
+Tono berkata, “Aku sedang belajar bermain angklung.” Keterangan yang dapat dicatat adalah ...
 
-**Kunci: A.** Perbedaan kegemaran merupakan hal wajar.
+- **A.** Tono sedang belajar bermain angklung
+- **B.** Tono sudah paling mahir daripada semua anak
+- **C.** Tono tidak boleh mencoba alat musik lain
+- **D.** Tono pasti mempunyai angklung sendiri
 
-## 13. Mudah
+**Kunci: A.** Ucapan Tono menyebut kegiatan belajar. Ia belum menyatakan tingkat kemahiran atau kepemilikan alat.
 
-Nisa ingin tahu cara menyebut nama teman. Ia dapat ...
+## 13. Mudah — ID 67246
 
-A. membuat julukan yang mengejek
-B. menertawakan namanya
-C. bertanya dengan sopan
-D. memaksa mengganti nama
+Nisa menggunakan bahasa daerah tertentu ketika berbincang di rumah. Informasi ini berkaitan dengan ...
 
-**Kunci: C.** Bertanya membantu memanggil teman dengan tepat dan hormat.
+- **A.** nama lengkap semua orang di rumah
+- **B.** kegemaran olahraga Nisa
+- **C.** bahasa yang digunakan Nisa dalam keluarganya
+- **D.** hasil ujian membaca Nisa
 
-## 14. Mudah
+**Kunci: C.** Bahasa yang digunakan dalam kehidupan sehari-hari dapat menjadi bagian dari latar dan identitas seseorang.
 
-Bahasa yang biasa digunakan keluarga dapat menjadi bagian dari ...
+## 14. Mudah — ID 67248
 
-A. ukuran sepatu teman
-B. identitas diri
-C. urutan antre
-D. nilai semua ujian
+Saat piknik kelas, pakaian yang dipilih Mira berbeda dari pakaian Sari. Mereka sama-sama memakai pakaian yang sesuai kegiatan. Apa yang seharusnya diperhatikan?
 
-**Kunci: B.** Bahasa keluarga merupakan salah satu ciri latar diri seseorang.
+- **A.** pakaian yang berbeda menentukan siapa lebih baik
+- **B.** pilihan pakaian dapat berbeda dan keduanya tetap dihargai
+- **C.** semua anak harus memakai pilihan Mira di luar ketentuan sekolah
+- **D.** seseorang hanya boleh berteman jika warna pakaiannya sama
 
-## 15. Mudah
+**Kunci: B.** Perbedaan penampilan yang wajar tidak menentukan nilai seseorang. Semua teman tetap layak dihormati.
 
-Murid baru memperkenalkan namanya. Teman-teman sebaiknya ...
+## 15. Mudah — ID 67250
 
-A. melarangnya duduk
-B. memotong setiap ucapannya
-C. mendengarkan dan menyambut ramah
-D. mengejek logatnya
+Dira belum pernah mendengar Edo menyebutkan kegiatan favoritnya. Apa cara mengetahui kegemaran Edo tanpa menebak?
 
-**Kunci: C.** Sambutan ramah menghargai teman baru.
+- **A.** menentukan hobinya dari warna tas
+- **B.** menganggap hobinya sama dengan semua teman
+- **C.** bertanya kepada Edo jika ia bersedia bercerita
+- **D.** menulis jawaban atas namanya karena Dira ingin tahu
 
-## 16. Mudah
+**Kunci: C.** Keterangan tentang diri sebaiknya diperoleh dari orang yang bersangkutan dan dibagikan secara sukarela.
 
-Kakak dan adik memiliki nama berbeda. Mereka tetap dapat ...
+## 16. Mudah — ID 67252
 
-A. menjadi satu keluarga
-B. dianggap berasal dari negara berbeda selalu
-C. dipaksa memiliki nama sama
-D. dilarang saling membantu
+Ardi tinggal bersama ayah dan nenek. Tia tinggal bersama pengasuh keluarganya. Apa kesimpulan tentang kedua anak itu?
 
-**Kunci: A.** Nama berbeda tidak menghapus hubungan keluarga.
+- **A.** keduanya layak dihargai tanpa dibedakan karena susunan keluarganya
+- **B.** hanya satu susunan keluarga yang boleh disebut keluarga
+- **C.** mereka harus tinggal di rumah yang sama agar boleh berteman
+- **D.** susunan keluarga menentukan siapa yang boleh ikut belajar
 
-## 17. Mudah
+**Kunci: A.** Susunan keluarga dapat berbeda. Setiap anak tetap mempunyai hak untuk dihargai dan mengikuti kegiatan bersama.
 
-Sari belum tahu kegemaran Rani. Cara mengetahuinya ialah ...
+## 17. Mudah — ID 67254
 
-A. membuka tasnya diam-diam
-B. menebak sebagai fakta
-C. mengejeknya sampai menjawab
-D. bertanya kepada Rani
+Dua murid sama-sama dipanggil Rara. Ketika guru mengucapkan nama itu, keduanya menoleh. Mengapa hal itu mungkin terjadi?
 
-**Kunci: D.** Keterangan langsung dari orangnya lebih tepat daripada tebakan.
+- **A.** mereka pasti merupakan orang yang sama
+- **B.** satu anak harus kehilangan hak memakai namanya
+- **C.** keduanya pasti mempunyai hobi yang sama
+- **D.** dua orang berbeda dapat mempunyai nama panggilan yang sama
 
-## 18. Mudah
+**Kunci: D.** Nama panggilan tidak selalu unik. Jika perlu, guru dapat memakai penanda tambahan yang disepakati untuk menghindari kekeliruan.
 
-Tia ingin menunjukkan kebanggaan pada dirinya. Cara yang baik ialah ...
+## 18. Mudah — ID 67256
 
-A. menceritakan kemampuan tanpa merendahkan teman
-B. mengejek asal teman
-C. mengaku teman tidak berharga
-D. memaksa semua meniru dirinya
+Sinta berhasil menyelesaikan gambar pertamanya. Ucapan mana menunjukkan kebanggaan terhadap hasil sendiri tanpa merendahkan teman?
 
-**Kunci: A.** Menghargai diri tetap disertai penghargaan pada orang lain.
+- **A.** “Aku senang dapat menyelesaikan gambarku.”
+- **B.** “Gambar semua teman pasti buruk.”
+- **C.** “Hanya aku yang boleh belajar menggambar.”
+- **D.** “Semua orang harus membuat gambar persis sepertiku.”
 
-## 19. Mudah
+**Kunci: A.** Sinta boleh merasa bangga atas usahanya. Ia tidak perlu membandingkan nilai dirinya dengan merendahkan orang lain.
 
-Nama yang tertulis di buku membantu kita mengenali ...
+## 19. Mudah — ID 67258
 
-A. harga rumah pemilik
-B. semua kata sandi
-C. jadwal seluruh keluarga
-D. pemilik buku
+Sebuah buku milik Nia diberi label nama Nia. Apa kegunaan label itu bagi teman yang menemukannya?
 
-**Kunci: D.** Nama pada buku berfungsi sebagai tanda kepemilikan.
+- **A.** memberi tahu semua kegemaran Nia
+- **B.** menunjukkan harga buku tanpa keterangan lain
+- **C.** membuktikan orang yang memegang buku pasti Nia
+- **D.** membantu mengenali pemilik buku
 
-## 20. Mudah
+**Kunci: D.** Nama pada barang membantu menghubungkannya dengan pemilik. Orang lain dapat memegang buku itu setelah mendapat izin.
 
-Dua anak mempunyai nama panggilan sama. Hal itu berarti ...
+## 20. Mudah — ID 67260
 
-A. mereka pasti orang yang sama
-B. kita mungkin perlu penjelasan tambahan untuk membedakannya
-C. kegemaran mereka pasti sama
-D. salah satu harus diejek
+Guru mengajak murid menyampaikan satu kegemaran. Dodi bersedia menyebut kegemarannya, tetapi tidak ingin menceritakan keadaan keluarganya. Apa yang dapat ia lakukan?
 
-**Kunci: B.** Nama panggilan yang sama dapat dimiliki orang berbeda.
+- **A.** menyebut seluruh informasi keluarga agar boleh memperkenalkan diri
+- **B.** menceritakan kegemarannya saja sesuai tugas
+- **C.** menceritakan rahasia temannya sebagai ganti
+- **D.** mengarang keadaan keluarganya agar semua tertawa
 
-## 21. Mudah
+**Kunci: B.** Identitas diri mencakup beragam keterangan. Dodi dapat berpartisipasi melalui informasi yang sesuai dengan tujuan dan nyaman ia bagikan.
 
-Teman menyebut berasal dari daerah berbeda. Sikap yang tepat ialah ...
+## 21. Mudah — ID 67262
 
-A. menertawakan asalnya
-B. menghargai ceritanya
-C. menganggapnya tidak boleh belajar
-D. melarangnya berteman
+Nina berkata bahwa ia pernah tinggal di Makassar. Apa informasi yang benar-benar ia sampaikan?
 
-**Kunci: B.** Asal daerah berbeda tetap perlu dihargai.
+- **A.** semua anggota keluarganya lahir di Makassar
+- **B.** ia pernah tinggal di Makassar
+- **C.** semua kegemarannya berasal dari Makassar
+- **D.** ia pasti tidak pernah tinggal di tempat lain
 
-## 22. Mudah
+**Kunci: B.** Ucapan Nina memberikan keterangan mengenai pengalaman tinggal di satu tempat. Informasi lainnya belum dinyatakan.
 
-Saat menyebut kegemaran, contoh yang sesuai ialah ...
+## 22. Mudah — ID 67264
 
-A. “Semua teman harus sama denganku.”
-B. “Aku suka merawat tanaman.”
-C. “Nama teman boleh diejek.”
-D. “Kata sandi ibuku adalah ...”
+Mira dahulu suka membuat gambar dan sekarang juga gemar membaca. Apa yang mungkin terjadi pada kegemarannya?
 
-**Kunci: B.** Merawat tanaman merupakan contoh kegemaran yang dapat diceritakan.
+- **A.** seseorang hanya bisa menyukai satu kegiatan
+- **B.** kegemaran dapat bertambah dari waktu ke waktu
+- **C.** cerita lama Mira pasti tidak benar
+- **D.** membaca selalu menghapus kesukaan menggambar
 
-## 23. Mudah
+**Kunci: B.** Seseorang dapat memiliki lebih dari satu kegemaran dan mengembangkan minat baru tanpa harus menghilangkan minat lama.
 
-Nino belum mau bercerita tentang keluarganya di depan kelas. Teman sebaiknya ...
+## 23. Mudah — ID 67266
 
-A. mengarang cerita atas namanya
-B. menghormati dan mengikuti arahan guru
-C. mengejeknya
-D. memaksanya membocorkan semua
+Tono berbicara menggunakan logat yang berbeda dari logat Lala. Lala memahami apa yang dikatakannya. Apa tindakan Lala yang menghormati Tono?
 
-**Kunci: B.** Setiap anak perlu merasa aman dalam berbagi cerita pribadi.
+- **A.** menilai isi cerita berdasarkan kesamaan logat saja
+- **B.** menyimak isi cerita tanpa memperolok cara bicaranya
+- **C.** meminta Tono berhenti berbicara karena logatnya berbeda
+- **D.** memberi julukan yang tidak disukai Tono
 
-## 24. Mudah
+**Kunci: B.** Logat dapat berbeda karena berbagai latar bahasa. Mendengarkan isi cerita dan menghargai cara bicara mendukung pertemanan.
 
-Kebiasaan sarapan keluarga dapat ...
+## 24. Mudah — ID 67268
 
-A. selalu sama untuk semua orang
-B. menentukan siapa boleh berteman
-C. menjadi alasan mengejek
-D. berbeda antarkeluarga
+Rani memakai bahasa Indonesia di sekolah dan bahasa daerah di rumah. Apa yang dapat disimpulkan?
 
-**Kunci: D.** Kebiasaan keluarga beragam dan tidak perlu direndahkan.
+- **A.** Rani tidak mampu memakai bahasa Indonesia
+- **B.** semua temannya harus mengetahui dua bahasa yang sama
+- **C.** bahasa rumah menentukan seluruh kegemaran Rani
+- **D.** Rani menggunakan bahasa yang berbeda dalam dua keadaan tersebut
 
-## 25. Mudah
+**Kunci: D.** Seseorang dapat menggunakan lebih dari satu bahasa sesuai keadaan dan lawan bicara. Tidak ada keterangan bahwa semua orang memiliki pilihan bahasa sama.
 
-Jika salah mengucapkan nama teman, kita dapat ...
+## 25. Mudah — ID 67270
 
-A. mengulangi ejekan
-B. melarang teman mengoreksi
-C. menyalahkan nama teman
-D. meminta maaf lalu belajar pengucapannya
+Deni keliru mengucapkan nama Ika. Ika memberi tahu cara menyebut yang benar. Bagaimana Deni merespons?
 
-**Kunci: D.** Koreksi diterima dengan sopan agar panggilan menjadi tepat.
+- **A.** tetap menggunakan nama yang salah karena sudah terbiasa
+- **B.** meminta Ika tidak memakai namanya lagi
+- **C.** menyalahkan nama Ika karena berbeda
+- **D.** berterima kasih dan mencoba mengucapkannya dengan benar
 
-## 26. Mudah
+**Kunci: D.** Menerima koreksi membantu Deni memakai nama sesuai keterangan pemiliknya. Kesalahan dapat diperbaiki dengan sopan.
 
-Lani memakai bahasa Indonesia di sekolah dan bahasa daerah di rumah. Hal itu menunjukkan ...
+## 26. Mudah — ID 67272
 
-A. Lani harus dilarang bicara
-B. Lani tidak punya identitas
-C. semua anak memakai bahasa sama di rumah
-D. seseorang dapat memakai lebih dari satu bahasa
+Riko dan Danu mempunyai warna kesukaan yang sama, yaitu hijau. Apakah informasi itu cukup untuk mengetahui semua kegemaran mereka?
 
-**Kunci: D.** Pemakaian beberapa bahasa dapat menjadi bagian kehidupan seseorang.
+- **A.** ya, hobi mereka pasti sama semua
+- **B.** ya, karena warna menentukan setiap pilihan anak
+- **C.** tidak, karena warna kesukaan tidak boleh disebut saat berkenalan
+- **D.** tidak, keterangan itu hanya menunjukkan satu kesamaan
 
-## 27. Mudah
+**Kunci: D.** Kesamaan satu ciri tidak menunjukkan seluruh identitas. Mereka bisa mempunyai persamaan atau perbedaan pada hal lain.
 
-Roni melihat teman memiliki warna kulit berbeda. Sikap yang baik ialah ...
+## 27. Mudah — ID 67274
 
-A. mengejek warna kulitnya
-B. tetap berteman dengan hormat
-C. melarangnya ikut kelompok
-D. memaksanya mengubah warna kulit
+Teman memperbolehkan Sari menyebut bahwa ia suka membaca ketika diperkenalkan kepada kelompok. Apa yang dapat disampaikan Sari sesuai izin itu?
 
-**Kunci: B.** Ciri fisik tidak menentukan nilai seseorang atau hak berteman.
+- **A.** seluruh isi buku catatan pribadi temannya
+- **B.** kegemaran temannya membaca
+- **C.** alamat rumah temannya tanpa persetujuan
+- **D.** informasi keluarga yang tidak berkaitan dengan perkenalan
 
-## 28. Mudah
+**Kunci: B.** Persetujuan menyebut satu kegemaran tidak mencakup semua informasi pribadi. Sari perlu menghormati batas yang diberikan.
 
-Saat membuat kartu perkenalan, tulisan yang sesuai ialah ...
+## 28. Mudah — ID 67276
 
-A. nama dan kegemaran yang boleh dibagikan
-B. kode rahasia keluarga
-C. nomor rekening orang tua
-D. kata sandi akun
+Satu anak bercerita bahwa keluarganya mempunyai kebiasaan berdoa yang berbeda dari keluarga teman. Apa sikap yang tepat?
 
-**Kunci: A.** Perkenalan cukup memuat informasi yang sesuai untuk dibagikan.
+- **A.** mendengarkan dengan hormat tanpa memaksakan cara sendiri
+- **B.** meminta semua keluarga mengganti cara berdoanya
+- **C.** menetapkan satu anak tidak boleh ikut belajar
+- **D.** mengira kebiasaan yang berbeda menunjukkan nilai diri lebih rendah
 
-## 29. Mudah
+**Kunci: A.** Perbedaan agama atau keyakinan dan kebiasaan ibadah perlu dihargai. Anak tidak harus menyamakan cara berdoa agar berteman.
 
-Satu anak suka sepak bola, satu suka membaca. Mereka bisa ...
+## 29. Mudah — ID 67278
 
-A. saling menghina
-B. dilarang menjadi teman
-C. memaksa salah satu berhenti menyukai kegemarannya
-D. saling mengenal kegemaran masing-masing
+Di depan kelompok, Tia ingin memperkenalkan nama dan hal yang disukainya. Kalimat mana memuat kedua keterangan tersebut?
 
-**Kunci: D.** Persahabatan dapat berlangsung meskipun kegemaran berbeda.
+- **A.** “Tia, apakah kamu membawa alat tulis?”
+- **B.** “Aku tidak tahu nama temanku.”
+- **C.** “Kamu harus memilih kerajinan juga.”
+- **D.** “Namaku Tia. Aku suka membuat kerajinan.”
 
-## 30. Mudah
+**Kunci: D.** Kalimat pertama memuat nama dan satu kegemaran seseorang, sesuai tujuan perkenalan Tia.
 
-Keterangan tentang diri sebaiknya disampaikan secara ...
+## 30. Mudah — ID 67280
 
-A. mengada-ada agar merendahkan teman
-B. jujur dan sopan
-C. mengejek keluarga lain
-D. memaksa semua setuju
+Seno baru bergabung di kelas dan belum banyak mengenal nama teman. Apa yang dapat dilakukan anak-anak untuk membantunya?
 
-**Kunci: B.** Kejujuran dan kesopanan membantu perkenalan yang baik.
+- **A.** mengharuskannya menghafal semua nama sebelum boleh ikut kegiatan
+- **B.** memperkenalkan diri dan memberi waktu Seno mengenal mereka
+- **C.** memberi nama baru kepada Seno agar mudah diingat
+- **D.** menetapkan bahwa hanya teman lama boleh bergabung
 
-## 31. Sedang
+**Kunci: B.** Perkenalan yang ramah membuat Seno dapat mengenali orang lain secara bertahap. Ia tetap dapat ikut kegiatan bersama.
 
-Saat perkenalan, Eka gugup dan lupa apa yang ingin disampaikan. Apa yang bisa ia lakukan?
+## 31. Sedang — ID 9868
 
-A. Menyebut nama lebih dahulu lalu menambahkan hal yang ia sukai
-B. Meninggalkan kelas tanpa izin
-C. Mengejek teman yang sedang bicara
-D. Mengarang cerita tentang teman
+Dewi suka menggambar, tetapi masih belajar membuat bentuk manusia. Teman hendak menuliskan satu keterangan diri Dewi. Catatan mana yang benar?
 
-**Kunci: A.** Perkenalan dapat dimulai dengan sederhana sesuai kenyamanan.
+- **A.** Dewi suka menggambar dan masih belajar
+- **B.** Dewi tidak suka menggambar karena belum mahir
+- **C.** Dewi pasti dapat menggambar semua bentuk
+- **D.** Dewi harus memilih kegemaran lain karena sedang belajar
 
-## 32. Sedang
+**Kunci: A.** Kesukaan dan tingkat kemampuan merupakan hal berbeda. Seseorang dapat mempunyai hobi yang masih sedang dipelajarinya.
 
-Gita dan Tono sama-sama suka membaca, tetapi memilih cerita yang berbeda. Apa yang dapat mereka lakukan?
+## 32. Sedang — ID 9870
 
-A. Berhenti berteman
-B. Saling menceritakan buku yang disukai
-C. Memaksa satu sama lain membaca buku yang sama
-D. Mengejek pilihan bacaan
+Niko suka membaca dan merawat tanaman. Lala suka bermain bola dan merawat tanaman. Mereka ingin memilih kegiatan sesuai salah satu kegemaran bersama. Apa pilihannya?
 
-**Kunci: B.** Mereka dapat berbagi kesukaan tanpa harus mempunyai pilihan identik.
+- **A.** bermain bola
+- **B.** merawat tanaman
+- **C.** membaca
+- **D.** membuat patung tanah liat
 
-## 33. Sedang
+**Kunci: B.** Keterangan keduanya menyebut merawat tanaman sebagai kesukaan. Membaca hanya disebut Niko, sedangkan bola hanya disebut Lala.
 
-Intan ingin bertanya tentang hobi teman baru. Kalimat yang sopan adalah ...
+## 33. Sedang — ID 9872
 
-A. “Aku akan memilih hobimu untukmu.”
-B. “Kamu tidak boleh punya hobi lain.”
-C. “Kamu senang melakukan apa saat bermain?”
-D. “Hobimu pasti jelek, ya?”
+Rafa belum lancar mengucapkan nama Wening yang baru dikenalnya. Saat Wening mengulangi namanya dengan pelan, Rafa masih perlu mencoba. Apa tanggapan yang membantu?
 
-**Kunci: C.** Pertanyaan ramah memberi teman kesempatan menjelaskan kesukaannya.
+- **A.** gunakan nama lain tanpa bertanya supaya lebih mudah
+- **B.** minta seluruh kelas menyebut nama Wening paling keras
+- **C.** ucapkan kembali sesuai contoh dan berterima kasih atas bantuan
+- **D.** anggap kesulitannya berarti nama Wening keliru
 
-## 34. Sedang
+**Kunci: C.** Mendengar dan mencoba kembali membantu Rafa menyebut nama yang diinginkan Wening. Belajar mengucapkan nama baru tidak menjadi alasan mengejek.
 
-Dalam kelompok, Kirana satu-satunya yang suka menari. Apa yang baik dilakukan teman-temannya?
+## 34. Sedang — ID 9874
 
-A. Melarangnya ikut kelompok
-B. Memaksanya menari di depan semua orang
-C. Mengubah namanya menjadi “penari” tanpa izin
-D. Memberinya kesempatan bercerita atau menunjukkan gerak jika ia mau
+Dalam kegiatan menunjukkan kegemaran, Nia suka bernyanyi tetapi belum ingin bernyanyi di depan kelas. Apa cara agar ia tetap dapat memperkenalkan minatnya?
 
-**Kunci: D.** Menghargai minat berarti memberi kesempatan tanpa memaksa.
+- **A.** Nia harus bernyanyi agar pernyataannya dipercaya
+- **B.** Nia tidak boleh menyebut hobinya jika tidak mau tampil
+- **C.** teman dapat mengumumkan bahwa Nia tidak suka bernyanyi
+- **D.** Nia dapat menyebutkan bahwa ia suka bernyanyi tanpa harus tampil
 
-## 35. Sedang
+**Kunci: D.** Menyampaikan kegemaran tidak mengharuskan seseorang memperagakannya. Nia dapat memilih cara memperkenalkan minatnya yang nyaman.
 
-Mira tidak nyaman menceritakan alamat rumah saat perkenalan. Apa yang sebaiknya ia lakukan?
+## 35. Sedang — ID 9876
 
-A. Menceritakan hal lain yang ia nyaman bagikan
-B. Memaksa dirinya menyebut alamat lengkap
-C. Meminta alamat semua teman
-D. Pergi sambil menyalahkan guru
+Guru meminta kartu berisi nama panggilan dan kegiatan kesukaan. Dito menawarkan menambahkan nomor telepon rumah pada semua kartu. Mengapa usulan itu tidak diperlukan?
 
-**Kunci: A.** Anak boleh memilih informasi yang aman dan nyaman untuk dibagikan.
+- **A.** nomor telepon tidak dibutuhkan untuk tujuan kartu dan merupakan informasi pribadi
+- **B.** nomor telepon harus dicatat agar hobi dapat diketahui
+- **C.** nama panggilan tidak berguna jika tidak ada nomor telepon
+- **D.** semua data pribadi otomatis boleh dibagikan di kelas
 
-## 36. Sedang
+**Kunci: A.** Keterangan pada kartu disesuaikan dengan tujuan perkenalan. Tidak semua informasi tentang diri seseorang perlu ditampilkan.
 
-Teman salah mengucapkan nama Oki. Bagaimana Oki dapat membantunya?
+## 36. Sedang — ID 9878
 
-A. Menyuruh teman lain menertawakannya
-B. Menyebutkan pengucapan yang benar dengan ramah
-C. Membalas dengan mengejek namanya
-D. Tidak mau berbicara lagi selamanya
+Tia biasa dipanggil Tita di rumah, tetapi memperkenalkan diri sebagai Tia di sekolah. Teman bertanya panggilan mana yang ia suka di kelas. Tia memilih Tia. Apa yang sebaiknya digunakan?
 
-**Kunci: B.** Koreksi ramah membantu teman belajar menyebut nama dengan benar.
+- **A.** Tita karena semua panggilan keluarga selalu wajib digunakan di sekolah
+- **B.** Tia, sesuai panggilan yang dipilihnya di kelas
+- **C.** nama baru yang dipilih teman tanpa bertanya
+- **D.** kedua panggilan secara terus-menerus meskipun Tia telah memilih salah satu
 
-## 37. Sedang
+**Kunci: B.** Seseorang dapat memiliki beberapa panggilan. Dalam kegiatan di sekolah, menggunakan panggilan yang ia pilih menunjukkan penghargaan.
 
-Kelompok memilih permainan, tetapi tidak semua anak tahu cara bermain. Apa yang dapat dilakukan?
+## 37. Sedang — ID 9880
 
-A. Menyuruh anak yang belum tahu duduk saja
-B. Mengubah aturan tanpa memberi tahu
-C. Pilih permainan yang disukai bersama atau jelaskan aturan agar semua ikut
-D. Memilih permainan yang hanya diketahui ketua
+Aldi bercerita bahwa ia pernah menyaksikan pertunjukan tari di Bali. Teman mengisi kartu bahwa Aldi lahir di Bali. Apa yang salah pada catatan itu?
 
-**Kunci: C.** Kesepakatan dan penjelasan aturan membuat lebih banyak anak dapat ikut.
+- **A.** tempat lahir semua orang sama dengan tempat mereka berkunjung
+- **B.** Aldi tidak mungkin menyaksikan tarian di Bali
+- **C.** menyaksikan pertunjukan di suatu tempat tidak membuktikan tempat lahir Aldi
+- **D.** nama pertunjukan merupakan nama keluarga Aldi
 
-## 38. Sedang
+**Kunci: C.** Pengalaman berkunjung dan tempat lahir merupakan informasi berbeda. Catatan hanya boleh menyatakan hal yang diberikan Aldi.
 
-Baju teman berbeda dari baju yang biasa dipakai Rani. Apa yang dapat ia simpulkan?
+## 38. Sedang — ID 9882
 
-A. Teman pasti tidak boleh bermain
-B. Rani harus meniru bajunya
-C. Pakaian menunjukkan semua sifat seseorang
-D. Pakaian teman bisa berbeda; ia tetap perlu dihormati
+Seno dan Mira sama-sama suka bermain bola. Seno memilih menjadi penjaga gawang, sedangkan Mira menyukai kegiatan menggiring bola. Bagaimana menjelaskan identitas minat mereka?
 
-**Kunci: D.** Perbedaan pakaian bukan alasan untuk menilai atau menjauhkan teman.
+- **A.** keduanya pasti ingin menjadi penjaga gawang
+- **B.** Mira tidak dapat menyukai bola karena tidak memilih posisi Seno
+- **C.** keduanya harus memakai peran yang sama agar dapat bermain
+- **D.** keduanya suka bola, tetapi bagian kegiatan yang disukai berbeda
 
-## 39. Sedang
+**Kunci: D.** Satu kegemaran dapat memiliki berbagai cara untuk dinikmati. Kesamaan minat tidak menentukan peran atau pilihan yang sama.
 
-Saat membuat kartu nama, Alya ingin menulis julukan teman yang tidak disukainya. Apa yang lebih baik?
+## 39. Sedang — ID 9884
 
-A. Tanyakan nama panggilan yang disukai temannya
-B. Tulis julukan itu besar-besar
-C. Minta semua anak ikut mengejek
-D. Buang kartu nama temannya
+Rani mengetahui bahwa Nino suka membaca dan pernah mengirimkan cerita pribadi kepadanya. Untuk memperkenalkan Nino, Nino mengizinkan disebut kesukaannya membaca. Apa yang sesuai izin?
 
-**Kunci: A.** Memakai nama yang disukai teman menunjukkan penghargaan.
+- **A.** menyebut kesukaannya membaca saja
+- **B.** menceritakan semua isi cerita pribadi karena Rani sudah mengetahuinya
+- **C.** membagikan nama orang yang ada dalam cerita tanpa bertanya
+- **D.** menambahkan alamat keluarga agar lebih lengkap
 
-## 40. Sedang
+**Kunci: A.** Persetujuan yang diberikan hanya untuk satu keterangan. Mengetahui informasi pribadi tidak berarti berhak menyampaikannya kepada orang lain.
 
-Citra dan Mira memiliki hobi berbeda dan ingin membuat karya bersama. Apa cara yang baik?
+## 40. Sedang — ID 9886
 
-A. Membuat dua karya lalu saling merusak
-B. Gabungkan ide mereka atau bergiliran memilih kegiatan
-C. Salah satu harus berhenti menyukai hobinya
-D. Bertengkar sampai ada yang menyerah
+Bimo suka membuat bentuk dari kertas dan Sinta gemar memilih warna. Mereka akan membuat satu hiasan. Kedua kegiatan dapat digabung. Bagaimana memilih peran yang sesuai minat mereka?
 
-**Kunci: B.** Kerja bersama dapat memadukan atau menggilirkan minat yang berbeda.
+- **A.** Bimo memilih semua warna dan Sinta melipat bentuk tanpa mempertimbangkan pilihan keduanya
+- **B.** Bimo melipat bentuk, Sinta membantu memilih warna, lalu keduanya menyusun hiasan
+- **C.** satu anak mengerjakan semuanya berdasarkan kegemaran sendiri
+- **D.** keduanya dilarang memakai kegemaran karena berbeda
 
-## 41. Sedang
+**Kunci: B.** Minat yang berbeda dapat saling melengkapi. Pembagian peran mengikuti kesediaan dan memberi kedua anak kesempatan berkontribusi.
 
-Ada dua Rara di kelas. Satu suka melukis, satu suka menari. Agar tidak keliru membagikan karya, guru perlu ...
+## 41. Sedang — ID 67282
 
-A. memaksa salah satu mengganti nama
-B. menganggap keduanya anak yang sama
-C. membuang salah satu karya
-D. memastikan nama lengkap atau keterangan yang disepakati
+Pada meja ada dua kartu bertuliskan Nia. Satu kartu menyebut hobi membaca, satu lagi menyebut suka membuat kerajinan. Ada dua anak yang dipanggil Nia. Bagaimana mengembalikan kartu dengan tepat?
 
-**Kunci: D.** Penanda tambahan membantu membedakan orang dengan nama panggilan sama.
+- **A.** berikan kedua kartu kepada Nia yang pertama datang
+- **B.** pilih berdasarkan warna pakaian masing-masing
+- **C.** ubah salah satu nama supaya hanya ada satu Nia
+- **D.** minta kedua Nia memeriksa kartu sesuai keterangannya sendiri
 
-## 42. Sedang
+**Kunci: D.** Kesamaan nama tidak membuktikan orang yang sama. Keterangan pemilik dan konfirmasi langsung membantu mengembalikan kartu dengan tepat.
 
-Seno memakai bahasa daerah di rumah tetapi belum lancar mengajarkannya. Teman sebaiknya ...
+## 42. Sedang — ID 67284
 
-A. menuduhnya pasti berbohong
-B. memaksanya mengajar semua kata
-C. tidak memaksa dan dapat meminta bantuan sumber yang sesuai
-D. mengejek keluarganya
+Reno biasa menggunakan bahasa daerah bersama keluarganya. Teman mengira Reno pasti dapat menjelaskan semua arti kata dalam bahasa itu. Apa tanggapan yang tepat?
 
-**Kunci: C.** Latar bahasa tidak selalu berarti seseorang mampu mengajarkan seluruh bahasa.
+- **A.** semua orang yang memakai bahasa harus hafal seluruh kamusnya
+- **B.** Reno tidak boleh mengaku menggunakan bahasa daerah jika pernah lupa kata
+- **C.** Reno dapat menggunakan bahasa itu tanpa harus mampu mengajarkan setiap kata
+- **D.** teman boleh menentukan kemampuan Reno tanpa bertanya
 
-## 43. Sedang
+**Kunci: C.** Kebiasaan menggunakan bahasa bukan bukti penguasaan seluruh kosakatanya atau kemampuan mengajar. Teman dapat menghargai apa yang sanggup Reno bagikan.
 
-Rani pernah suka menggambar, sekarang juga suka berkebun. Kesimpulan yang tepat ialah ...
+## 43. Sedang — ID 67286
 
-A. kegemaran dapat bertambah
-B. seseorang hanya boleh punya satu kegemaran
-C. ia harus menghapus semua gambar
-D. cerita lamanya pasti bohong
+Guru menawarkan tiga kegiatan: membaca, membuat bentuk, dan bermain balok. Rudi memilih membaca hari ini. Apa kesimpulan yang paling tepat?
 
-**Kunci: A.** Seseorang dapat memiliki beberapa kegemaran dan mengembangkannya.
+- **A.** hari ini Rudi memilih kegiatan membaca
+- **B.** Rudi selalu memilih membaca sepanjang hidupnya
+- **C.** Rudi tidak suka kegiatan lain
+- **D.** Rudi sudah dapat membaca semua buku
 
-## 44. Sedang
+**Kunci: A.** Satu pilihan menunjukkan kegiatan yang dipilih pada saat tertentu, bukan seluruh minat maupun kemampuan seseorang.
 
-Dua teman berasal dari daerah sama tetapi makanan kesukaannya berbeda. Hal itu ...
+## 44. Sedang — ID 67288
 
-A. berarti mereka tak boleh berteman
-B. wajar karena pilihan pribadi bisa berbeda
-C. membuktikan salah satu harus pindah
-D. tidak mungkin terjadi
+Rani dan Mira sama-sama berasal dari daerah yang sama. Rani suka bubur, Mira lebih memilih buah. Mengapa perbedaan ini wajar?
 
-**Kunci: B.** Asal daerah sama tidak menentukan seluruh pilihan pribadi.
+- **A.** orang dari daerah yang sama harus menyukai semua makanan serupa
+- **B.** asal daerah tidak menentukan semua selera pribadi
+- **C.** selera makanan menentukan apakah seseorang berasal dari daerah itu
+- **D.** salah satu harus mengganti daerah asal agar pilihan berbeda
 
-## 45. Sedang
+**Kunci: B.** Asal daerah merupakan bagian dari latar seseorang, sedangkan selera dapat berbeda di antara orang dengan latar yang sama.
 
-Guru meminta perkenalan singkat. Nala ingin menyebut alamat rumah lengkap. Langkah yang tepat ialah ...
+## 45. Sedang — ID 67290
 
-A. menyebut kata sandi juga
-B. meminta arahan guru tentang informasi yang perlu dibagikan
-C. menuliskan alamat untuk semua orang tanpa pertimbangan
-D. memaksa teman menyebut rahasia
+Fani mulai belajar berenang dengan pendamping, tetapi belum dapat berenang sendiri. Apa kalimat yang menyampaikan keadaan Fani dengan jujur?
 
-**Kunci: B.** Informasi pribadi dibagikan sesuai kebutuhan dan arahan pendamping.
+- **A.** “Aku sudah dapat berenang sendiri dengan sangat mahir.”
+- **B.** “Aku sedang belajar berenang.”
+- **C.** “Aku tidak pernah mencoba berenang.”
+- **D.** “Karena aku belajar berenang, semua temanku pasti bisa berenang.”
 
-## 46. Sedang
+**Kunci: B.** Fani menyebut proses yang sedang dijalaninya. Pernyataan itu tidak melebih-lebihkan kemampuan atau menghapus pengalaman belajarnya.
 
-Teman berkata Dito pasti suka berenang karena kakaknya suka. Apa yang tepat dilakukan?
+## 46. Sedang — ID 67292
 
-A. bertanya kepada Dito tentang kegemarannya sendiri
-B. menyembunyikan semua pilihan lain
-C. mengejek jika jawabannya berbeda
-D. menetapkan tebakan itu sebagai fakta
+Dodi suka memakai baju bergambar buku. Temannya menulis Dodi pasti gemar membaca. Informasi apa yang perlu diperoleh terlebih dahulu?
 
-**Kunci: A.** Kegemaran saudara tidak membuktikan kegemaran Dito.
+- **A.** keterangan Dodi sendiri tentang kegiatan yang ia sukai
+- **B.** warna lain pada baju Dodi
+- **C.** jumlah anak yang memiliki baju serupa
+- **D.** ukuran buku yang tergambar pada baju
 
-## 47. Sedang
+**Kunci: A.** Gambar pada pakaian tidak cukup untuk menentukan kegemaran. Tanyakan pada orang yang bersangkutan jika ia mau berbagi.
 
-Kartu nama milik Mira tertukar dengan milik Nisa. Apa tindakan yang tepat?
+## 47. Sedang — ID 67294
 
-A. menuduh salah satu mencuri
-B. mengecek nama dan mengembalikan kepada pemilik
-C. menyimpan keduanya
-D. menghapus semua nama
+Rina menemukan buku yang bertuliskan nama Tio di tasnya karena tertukar. Ia tidak tahu kapan pertukaran terjadi. Apa yang dapat ia lakukan?
 
-**Kunci: B.** Pengecekan membantu memperbaiki pertukaran tanpa tuduhan.
+- **A.** menuduh Tio sengaja mengambil bukunya sebelum memeriksa
+- **B.** beri tahu guru atau Tio, periksa buku yang tertukar, dan kembalikan kepada pemilik
+- **C.** menyimpannya karena ia yang sedang membawa buku
+- **D.** menghapus nama Tio agar buku menjadi milik bersama
 
-## 48. Sedang
+**Kunci: B.** Nama membantu menelusuri pemilik, tetapi tidak menunjukkan penyebab pertukaran. Konfirmasi dan pengembalian mengatasi masalah tanpa tuduhan.
 
-Rafi malu karena logatnya berbeda. Sambutan teman yang mendukung ialah ...
+## 48. Sedang — ID 67296
 
-A. mendengarkan isi ceritanya dan tidak mengejek
-B. memaksanya diam
-C. menganggapnya tidak boleh bertanya
-D. meniru logat untuk mempermalukan
+Sari ingin bercerita dalam perkenalan, tetapi meminta waktu lebih lama untuk menyiapkan ucapannya. Apa cara teman membantu?
 
-**Kunci: A.** Menghargai cara berbicara membantu teman merasa diterima.
+- **A.** beri waktu yang dimintanya dan dengarkan ketika ia siap
+- **B.** sampaikan seluruh cerita atas namanya tanpa persetujuan
+- **C.** anggap ia tidak memiliki hal yang dapat diceritakan
+- **D.** batasi waktunya hanya karena cara berbicaranya berbeda
 
-## 49. Sedang
+**Kunci: A.** Orang dapat memerlukan waktu berbeda untuk menyampaikan diri. Memberi kesempatan tidak harus mengambil alih cerita orang tersebut.
 
-Tia tidak mengenal kebiasaan keluarga Sari. Ia sebaiknya ...
+## 49. Sedang — ID 67298
 
-A. memaksa keluarga Sari berubah
-B. menganggap kebiasaan itu salah karena berbeda
-C. menyebarkan tebakan
-D. bertanya sopan jika Sari bersedia bercerita
+Mira tinggal bersama nenek; Beni bersama beberapa saudara. Keduanya ingin membuat gambar keluarga sesuai pengalaman sendiri. Bagaimana guru dapat menghargai perbedaan itu?
 
-**Kunci: D.** Keingintahuan disampaikan dengan hormat dan izin.
+- **A.** mengharuskan kedua gambar memuat jumlah anggota yang sama
+- **B.** menetapkan hanya satu susunan keluarga sebagai contoh yang boleh dipakai
+- **C.** menilai gambar berdasarkan apakah tempat tinggal mereka sama
+- **D.** membolehkan keduanya menggambarkan orang yang berarti bagi keluarga masing-masing
 
-## 50. Sedang
+**Kunci: D.** Tidak semua keluarga tersusun dengan cara yang sama. Anak dapat menggambarkan pengalamannya sendiri tanpa menilai keluarga lain lebih rendah.
 
-Murid memilih nama panggilan yang nyaman baginya. Teman sebaiknya ...
+## 50. Sedang — ID 67300
 
-A. menggunakan panggilan yang disepakati dan sopan
-B. mengejek setiap panggilan
-C. memakai julukan yang membuatnya sedih
-D. mengubah namanya tanpa izin
+Sejak awal kelas, temannya memanggil Nisa “Nini”. Sekarang Nisa meminta dipanggil Nisa. Apa perubahan yang perlu dilakukan pada kartu panggilannya?
 
-**Kunci: A.** Nama panggilan digunakan untuk menghormati orang yang dipanggil.
+- **A.** ganti panggilan lama menjadi Nisa sesuai permintaannya
+- **B.** ganti nama dan semua informasi kegemaran tanpa perlu bertanya
+- **C.** biarkan panggilan lama meskipun sudah tidak disukai
+- **D.** tambahkan julukan buatan teman agar ada lebih banyak panggilan
 
-## 51. Sedang
+**Kunci: A.** Nama panggilan dapat berubah sesuai pilihan orang yang bersangkutan. Cukup perbarui keterangan yang diminta, bukan informasi lain tanpa alasan.
 
-Nisa berkata ia tinggal bersama nenek. Tanggapan yang baik ialah ...
+## 51. Sedang — ID 67302
 
-A. memaksa membuktikan di depan semua orang
-B. mengejek karena berbeda
-C. mengatakan ia tidak punya keluarga
-D. mendengarkan tanpa merendahkan bentuk keluarganya
+Ayu bercerita bahwa ia suka merawat kucing di rumah. Riko mendengar cerita itu, tetapi tidak tahu umur Ayu. Mana isi kartu yang tidak mengarang informasi?
 
-**Kunci: D.** Susunan keluarga beragam dan setiap anak tetap dihargai.
+- **A.** umur Ayu sama dengan Riko karena satu kelas
+- **B.** umur pasti tujuh karena Ayu merawat kucing
+- **C.** Ayu tidak mempunyai kegemaran karena belum menyebut umur
+- **D.** kegemaran: merawat kucing; umur belum disebut
 
-## 52. Sedang
+**Kunci: D.** Kegemaran telah dinyatakan, sedangkan umur belum. Bagian yang belum diketahui tidak perlu diisi dengan tebakan.
 
-Kelas membuat kelompok berdasarkan pilihan kegiatan hari ini. Apakah pilihan itu membuktikan kegemaran seumur hidup?
+## 52. Sedang — ID 67304
 
-A. tidak, pilihan hari ini belum menentukan semua kegemarannya
-B. tidak, karena semua pilihan pasti palsu
-C. ya, tidak boleh berubah selamanya
-D. ya, keluarga harus ikut sama
+Pada acara perkenalan, guru membolehkan murid memilih salah satu dari dua topik: kegemaran atau kegiatan yang sedang dipelajari. Beni memilih kegiatan belajar berkebun dan tidak ingin menjawab pertanyaan lain. Apa yang tepat dicatat?
 
-**Kunci: A.** Satu pilihan kegiatan tidak mencakup seluruh identitas seseorang.
+- **A.** Beni memilih bercerita tentang belajar berkebun
+- **B.** Beni tidak mengikuti kegiatan karena hanya menjawab satu topik
+- **C.** semua informasi pribadinya boleh ditanyakan sampai lengkap
+- **D.** Beni pasti sudah mahir berkebun
 
-## 53. Sedang
+**Kunci: A.** Guru telah memberikan pilihan topik. Beni mengikuti kegiatan dengan keterangan yang dipilihnya, tanpa memberi izin untuk topik lain.
 
-Nama pemilik buku berbeda dari nama anak yang membawanya. Apa yang perlu diperiksa sebelum menuduh?
+## 53. Sedang — ID 67306
 
-A. apakah teman menyukainya
-B. apakah buku itu dipinjam dengan izin
-C. apakah ia paling pendek
-D. apakah warna bajunya sama
+Ari memakai tangan kiri saat membuat gambar, sementara Bimo memakai tangan kanan. Apa aturan yang menghargai keduanya?
 
-**Kunci: B.** Membawa buku orang lain dapat terjadi karena peminjaman yang sah.
+- **A.** hanya anak yang memakai tangan kanan boleh menggambar
+- **B.** keduanya boleh menggunakan cara yang nyaman dan aman dalam kegiatan menggambar
+- **C.** keduanya harus berganti tangan agar memiliki ciri yang sama
+- **D.** perbedaan tangan menentukan siapa lebih mahir tanpa melihat hasil
 
-## 54. Sedang
+**Kunci: B.** Cara menggunakan tangan dapat berbeda. Kesempatan belajar tetap diberikan kepada semua anak tanpa menilai kemampuan hanya dari tangan yang dipakai.
 
-Dua saudara berbeda kegemaran dan tetap saling membantu. Perilaku itu menunjukkan ...
+## 54. Sedang — ID 67308
 
-A. kegemaran harus sama agar keluarga rukun
-B. perbedaan dapat berjalan bersama kerja sama
-C. salah satu pasti berpura-pura
-D. bantuan hanya untuk orang yang sama
+Dini mengatakan suka menyusun puzzle. Temannya berkata Dini pasti anak yang selalu diam karena suka puzzle. Apa pernyataan yang lebih tepat?
 
-**Kunci: B.** Kerja sama tidak mensyaratkan semua kegemaran sama.
+- **A.** semua penggemar puzzle memiliki sifat yang sama
+- **B.** Dini menyukai puzzle; sifatnya secara keseluruhan belum diketahui dari informasi itu
+- **C.** seseorang yang suka puzzle tidak mungkin suka bercerita
+- **D.** teman boleh memberi julukan berdasarkan satu kesukaan
 
-## 55. Sedang
+**Kunci: B.** Satu kegemaran adalah salah satu ciri, bukan penjelasan seluruh sifat seseorang. Jangan mengubah kesukaan menjadi penilaian kepribadian.
 
-Sari ingin memperkenalkan temannya kepada kelas. Sebelum menceritakan hal pribadi temannya, ia perlu ...
+## 55. Sedang — ID 67310
 
-A. menebak lalu mengumumkan
-B. menceritakan semua rahasia
-C. menambah cerita agar lucu
-D. meminta persetujuan tentang hal yang boleh disampaikan
+Eka hendak mengenal teman baru ketika membuat daftar kegiatan kelas. Ia hanya perlu mengetahui nama panggilan dan kegiatan yang ingin dipilih teman tersebut. Pertanyaan mana sesuai?
 
-**Kunci: D.** Persetujuan membantu menjaga kenyamanan dan informasi pribadi.
+- **A.** “Di mana alamat lengkapmu dan nomor telepon keluargamu?”
+- **B.** “Apa nama rahasia yang kamu gunakan untuk membuka perangkat?”
+- **C.** “Mengapa semua anggota keluargamu belum pernah kutemui?”
+- **D.** “Kamu ingin dipanggil apa, dan kegiatan mana yang ingin kamu pilih?”
 
-## 56. Sedang
+**Kunci: D.** Pertanyaan pertama meminta informasi yang langsung diperlukan. Informasi pribadi lain tidak dibutuhkan untuk memilih kegiatan kelas.
 
-Nala dulu dipanggil Nana, tetapi kini meminta dipanggil Nala. Apa tindakan yang menghargainya?
+## 56. Sedang — ID 67312
 
-A. mengejek permintaannya
-B. mencoba memakai panggilan Nala
-C. menghapus namanya dari kelompok
-D. menolak karena kebiasaan sendiri
+Tono membawa alat gambar milik sepupunya dengan izin. Teman menganggap semua benda yang dibawa seseorang pasti miliknya. Apa yang dapat diketahui dari cerita?
 
-**Kunci: B.** Panggilan yang disukai dapat diikuti dengan sopan.
+- **A.** Tono menjadi pemilik alat karena sedang membawanya
+- **B.** Tono membawa alat gambar, tetapi pemiliknya adalah sepupunya
+- **C.** sepupunya tidak boleh meminjamkan alat kepada siapa pun
+- **D.** Tono pasti suka menggambar paling banyak karena membawa alat
 
-## 57. Sedang
+**Kunci: B.** Barang dapat dipinjam dengan izin. Memegang barang tidak membuktikan kepemilikan atau semua minat orang yang membawanya.
 
-Rino mengenalkan diri dengan kemampuan yang sedang dipelajari. Ia belum selalu berhasil. Pernyataan yang jujur ialah ...
+## 57. Sedang — ID 67314
 
-A. “Semua teman pasti lebih buruk.”
-B. “Aku selalu paling hebat di dunia.”
-C. “Aku sedang belajar menari.”
-D. “Yang belum mahir tidak boleh belajar.”
+Pada waktu perkenalan, Ani menceritakan satu kebiasaan keluarganya sesuai keyakinan. Raka mempunyai kebiasaan berbeda. Ia ingin tetap bercerita mengenai kegemarannya. Bagaimana keduanya dapat berpartisipasi?
 
-**Kunci: C.** Ungkapan sedang belajar sesuai keadaan tanpa membesar-besarkan.
+- **A.** Raka harus mengganti kebiasaan sebelum boleh ikut perkenalan
+- **B.** Ani wajib menjelaskan semua keyakinannya kepada seluruh kelas
+- **C.** berbagi keterangan yang nyaman bagi masing-masing dan mendengarkan tanpa memaksa keyakinan sama
+- **D.** keduanya dilarang berbicara karena keterangan mereka berbeda
 
-## 58. Sedang
+**Kunci: C.** Kegiatan perkenalan dapat menghargai informasi yang dipilih setiap anak. Perbedaan keyakinan tidak mengurangi hak mengikuti belajar.
 
-Latar keluarga dua teman berbeda, tetapi keduanya ingin bermain balok. Sikap yang mendukung ialah ...
+## 58. Sedang — ID 67316
 
-A. menolak karena asal keluarganya
-B. memberi kesempatan bermain bersama
-C. memaksa salah satu meninggalkan identitasnya
-D. mengejek kebiasaan rumah
+Doni ingin mengajak temannya yang memakai alat bantu dengar. Temannya sedang memperhatikan gambar dan belum menyadari Doni memanggil dari belakang. Apa cara yang membantu?
 
-**Kunci: B.** Kesempatan bermain tidak dibatasi persamaan latar keluarga.
+- **A.** anggap ia menolak bermain karena belum menoleh
+- **B.** dekati dari arah yang terlihat, sapa dengan ramah dan tunggu responsnya
+- **C.** berbicara lebih keras dari belakang tanpa melihat responsnya
+- **D.** menyampaikan keputusan atas namanya tanpa bertanya
 
-## 59. Sedang
+**Kunci: B.** Menyapa dari arah yang dapat dilihat memberi kesempatan teman memperhatikan Doni. Belum merespons tidak membuktikan teman menolak; tanyakan dan hormati jawabannya.
 
-Guru mencatat bahasa yang digunakan murid di rumah. Rani belum menjawab. Catatan yang tepat ialah ...
+## 59. Sedang — ID 67318
 
-A. Rani tidak boleh ikut belajar
-B. Rani pasti memakai bahasa Seno
-C. bahasa rumah Rani belum diketahui
-D. Rani pasti tidak memakai bahasa apa pun
+Kelas menerima murid bernama Seno. Seorang teman menyimpulkan agama atau keyakinannya hanya dari nama itu. Apa tanggapan yang tepat?
 
-**Kunci: C.** Informasi yang belum diberikan tidak diisi dengan tebakan.
+- **A.** setiap nama hanya boleh digunakan oleh orang dengan keyakinan sama
+- **B.** keyakinan seseorang selalu dapat diketahui dari warna tas
+- **C.** nama saja tidak cukup untuk menentukan agama atau keyakinan seseorang
+- **D.** murid baru harus mengumumkan keyakinannya sebelum boleh berteman
 
-## 60. Sedang
+**Kunci: C.** Nama tidak membuktikan agama atau keyakinan seseorang. Identitas pribadi tidak boleh ditebak atau dipaksa dibagikan.
 
-Kartu perkenalan memuat nama benar tetapi kegemaran hasil tebakan teman. Apa yang perlu diperbaiki?
+## 60. Sedang — ID 67320
 
-A. menghapus semua kartu
-B. memastikan kegemaran langsung kepada pemilik kartu
-C. menambah tebakan lain
-D. mengganti nama yang sudah benar
+Pada kartu perkenalan, nama Dira sudah benar. Di bagian hobi tertulis berenang, padahal Dira meminta bagian pilihan hobinya di kartu diubah menjadi membaca. Apa yang perlu dipertahankan dan diubah?
 
-**Kunci: B.** Informasi yang meragukan diperiksa pada orang yang bersangkutan.
+- **A.** nama Dira diganti, keterangan berenang tetap
+- **B.** nama Dira dipertahankan, keterangan pilihan hobi diperbarui sesuai permintaan Dira
+- **C.** nama dan hobi dipilih teman tanpa bertanya
+- **D.** kartu dihapus karena seseorang tidak boleh memperbarui minat
 
-## 61. Sulit
+**Kunci: B.** Keterangan yang telah benar tetap dipertahankan. Pemilik kartu dapat memperjelas atau memperbarui informasi tentang kesukaannya.
 
-Kelompok membuat pertunjukan. Raka suka menggambar latar, Sari senang bercerita, dan Putu ingin membantu menata kursi. Bagaimana mereka dapat memanfaatkan minat masing-masing?
+## 61. Sulit — ID 9928
 
-A. Larangkan Bima ikut karena tidak bercerita
-B. Pilih tugas untuk satu anak saja
-C. Bagi tugas sesuai kesukaan dan kemampuan mereka
-D. Semua harus bertugas menggambar
+Kelas membuat pameran sederhana. Dodi ingin menggambar, Rina ingin menjelaskan hasil gambar, dan Tia lebih nyaman menyusun kartu di meja. Ketiga tugas dibutuhkan. Pembagian mana mengikuti pilihan yang mereka sampaikan?
 
-**Kunci: C.** Tugas berbeda dapat saling melengkapi untuk membuat kegiatan bersama.
+- **A.** Dodi menjelaskan, Rina menyusun kartu, Tia menggambar
+- **B.** Dodi menggambar, Rina menyusun kartu, Tia menjelaskan
+- **C.** Dodi menggambar, Rina menjelaskan, Tia menyusun kartu
+- **D.** Dodi menyusun kartu, Rina menjelaskan, Tia menggambar
 
-## 62. Sulit
+**Kunci: C.** Pembagian sesuai dengan minat yang masing-masing nyatakan. Mereka mempunyai peran berbeda yang saling mendukung satu kegiatan.
 
-Teman meminta Qori menyebutkan hal tentang dirinya, tetapi ia tidak ingin membicarakan keluarganya. Apa jawaban yang baik?
+## 62. Sulit — ID 9930
 
-A. Ceritakan rahasia teman sebagai ganti
-B. Paksa diri menceritakan hal pribadi
-C. Marahi semua teman yang bertanya
-D. Pilih cerita lain tentang dirinya, misalnya hobi atau kegiatan yang disukai
+Untuk kartu kelas, Lala memberi tiga informasi: nama panggilan Lala, suka berkebun, dan nomor telepon pengasuh. Ia setuju nama dan hobi ditempel, tetapi nomor hanya untuk keperluan guru. Mana isi kartu yang boleh dipajang?
 
-**Kunci: D.** Anak dapat memperkenalkan diri dengan informasi yang nyaman dibagikan.
+- **A.** nama panggilan dan nomor telepon pengasuh
+- **B.** kegemaran berkebun dan nomor telepon pengasuh
+- **C.** ketiga informasi karena semuanya benar
+- **D.** nama panggilan Lala dan kegemaran berkebun
 
-## 63. Sulit
+**Kunci: D.** Keakuratan informasi tidak otomatis membuatnya boleh dipajang. Batas izin Lala hanya mencakup nama panggilan dan hobi.
 
-Raka baru pindah dan belum dikenal. Saat bermain, beberapa anak sudah punya kelompok. Apa yang dapat mereka lakukan agar Raka merasa diterima?
+## 63. Sulit — ID 9932
 
-A. Sapa, tanyakan namanya, lalu jelaskan permainan yang sedang berlangsung
-B. Membiarkannya berdiri tanpa penjelasan
-C. Mengubah namanya agar mudah diingat
-D. Menyuruhnya menonton saja
+Raka baru mengenal kelompok. Anggotanya pernah bermain bola dan menggambar. Mereka belum tahu kegiatan Raka. Cara mana memperoleh informasi yang dibutuhkan dan mengajaknya ikut?
 
-**Kunci: A.** Sapaan dan penjelasan sederhana membantu teman baru ikut bermain.
+- **A.** jelaskan kegiatan yang tersedia, tanyakan pilihannya, dan terima jawaban Raka
+- **B.** pilihkan bola karena kebanyakan anak di kelompok menyukainya
+- **C.** anggap ia pasti memilih menggambar berdasarkan warna bajunya
+- **D.** minta ia mengikuti pilihan kelompok tanpa mengetahui kegemarannya
 
-## 64. Sulit
+**Kunci: A.** Teman baru dapat memahami pilihan melalui penjelasan dan menyatakan minatnya sendiri. Keputusan tidak didasarkan pada tebakan atau pilihan orang lain.
 
-Dua anak memiliki hobi yang sama, tetapi satu anak ingin bermain di luar dan yang lain ingin di dalam. Apa kesepakatan yang paling adil?
+## 64. Sulit — ID 9934
 
-A. Menyembunyikan alat permainan
-B. Bergiliran memilih tempat atau mencari kegiatan yang bisa dilakukan di keduanya
-C. Memaksa satu anak selalu mengalah
-D. Membatalkan semua pertemanan
+Kartu A: Deni suka membaca dan bernyanyi. Kartu B: Rina suka bernyanyi dan menggambar. Kartu C: Tio suka membaca dan menggambar. Guru ingin membuat kelompok dua anak yang sama-sama menyatakan suka bernyanyi. Pasangan mana sesuai?
 
-**Kunci: B.** Mereka dapat berbagi keputusan meskipun memiliki cara bermain berbeda.
+- **A.** Deni dan Tio
+- **B.** Deni dan Rina
+- **C.** Rina dan Tio
+- **D.** ketiganya
 
-## 65. Sulit
+**Kunci: B.** Bernyanyi tercantum pada kartu Deni dan Rina. Kartu Tio menyebut dua kegemaran lain, bukan bernyanyi.
 
-Teman salah menyebut nama Tono dua kali. Tono kesal, tetapi tetap ingin berteman. Apa langkah yang membantu?
+## 65. Sulit — ID 9936
 
-A. Mengubah nama sendiri tanpa mau menjelaskan
-B. Mendorong teman menjauh
-C. Katakan nama yang benar dengan tenang dan beri kesempatan teman mengingatnya
-D. Mengejek nama teman lebih keras
+Dua anak dipanggil Rara. Keduanya juga pernah menyebut suka menggambar. Guru hendak memastikan kartu yang mereka buat tidak tertukar, tanpa menempel data pribadi baru. Apa langkah yang paling tepat?
 
-**Kunci: C.** Penjelasan tenang dapat menyelesaikan salah sebut tanpa menyakiti teman.
+- **A.** anggap keduanya satu orang karena nama dan hobi sama
+- **B.** tambahkan alamat lengkap untuk membedakan tanpa izin
+- **C.** minta kedua anak memeriksa hasil masing-masing dan sepakati penanda kelas yang tidak bersifat rahasia
+- **D.** berikan kedua kartu kepada anak yang lebih tinggi
 
-## 66. Sulit
+**Kunci: C.** Dua ciri yang sama masih dapat dimiliki orang berbeda. Konfirmasi langsung dan penanda yang disepakati dapat membedakan kartu tanpa membuka informasi pribadi.
 
-Dalam kelompok ada anak yang bergerak lebih lambat. Permainan tetap dapat dilakukan bersama jika kelompok ...
+## 66. Sulit — ID 9938
 
-A. Meminta anak itu selalu duduk
-B. Menentukan semua anak harus cepat
-C. Mengejeknya agar berlari
-D. Menyesuaikan giliran dan memberi waktu yang cukup
+Murid ingin membuat pameran hobi. Bima senang bercerita di depan kelas, Dara lebih suka menunjukkan gambar, dan Rani ingin menata hasil karya tanpa tampil. Guru mengizinkan ketiga cara berpartisipasi. Apa pilihan yang menghargai identitas minat mereka?
 
-**Kunci: D.** Memberi waktu dan menyesuaikan giliran membuat semua anak dapat berpartisipasi.
+- **A.** minta Bima dan Dara tampil, tetapi hilangkan peran Rani
+- **B.** minta semua murid hanya menggambar supaya sama
+- **C.** minta ketiganya berbicara di depan kelas tanpa memperhatikan pilihan
+- **D.** sediakan ketiga peran sesuai pilihan masing-masing
 
-## 67. Sulit
+**Kunci: D.** Berpartisipasi tidak selalu melalui cara yang sama. Guru dapat menyediakan peran yang berbeda sehingga minat dan kenyamanan tiap anak dihargai.
 
-Bima memakai tangan kiri saat menggambar. Temannya bertanya apakah itu salah. Apa jawaban yang menghargai perbedaan?
+## 67. Sulit — ID 9940
 
-A. Tidak salah; cara yang nyaman dapat berbeda pada tiap orang
-B. Semua anak harus memakai tangan yang sama
-C. Alya tidak boleh menggambar
-D. Teman harus menertawakan caranya
+Keterangan A: Rino berkata suka bermain bola. Keterangan B: temannya pernah melihat Rino memegang buku. Keterangan C: temannya menebak Rino tidak suka membaca. Mana yang dapat ditulis sebagai kegemaran yang dinyatakan Rino sendiri?
 
-**Kunci: A.** Kebiasaan tubuh yang berbeda tidak membuat anak menjadi salah.
+- **A.** bermain bola
+- **B.** membaca karena terlihat memegang buku
+- **C.** tidak suka membaca karena temannya menebak
+- **D.** bermain bola dan membenci buku
 
-## 68. Sulit
+**Kunci: A.** Hanya keterangan A merupakan ucapan langsung Rino tentang kegemarannya. Memegang buku maupun tebakan teman tidak menetapkan kesukaannya yang lain.
 
-Citra ingin mengajak teman bermain bola, tetapi temannya sedang menggambar. Apa cara yang menghargai pilihan teman?
+## 68. Sulit — ID 9942
 
-A. Katakan hobinya tidak penting
-B. Tanyakan apakah ia ingin bergabung nanti dan beri waktu menyelesaikan gambar
-C. Robek gambarnya agar ia bermain
-D. Paksa ia meninggalkan alatnya
+Nisa mulai bergabung pada kegiatan seni bersama teman yang suka menari. Ia sendiri lebih gemar menyanyi, tetapi bersedia membantu memilih musik saat latihan. Apa kesimpulan yang tepat?
 
-**Kunci: B.** Mengajak boleh, tetapi teman juga berhak menyelesaikan kegiatan yang dipilih.
+- **A.** Nisa harus mengganti hobinya menjadi menari agar bisa membantu
+- **B.** Nisa dapat membantu kegiatan teman tanpa harus berhenti menyukai menyanyi
+- **C.** Nisa tidak boleh ikut karena mempunyai hobi berbeda
+- **D.** Nisa pasti sudah dapat melakukan semua gerak tari
 
-## 69. Sulit
+**Kunci: B.** Identitas minat dapat tetap berbeda saat seseorang ikut kerja bersama. Nisa memberi kontribusi sesuai yang bersedia ia lakukan.
 
-Saat berkenalan, seseorang bertanya terlalu banyak tentang hal pribadi yang tidak ingin diceritakan Damar. Apa jawaban yang tepat?
+## 69. Sulit — ID 9944
 
-A. Damar harus membocorkan rahasia temannya
-B. Damar harus mengejek penanya
-C. Damar boleh berkata ia ingin bercerita tentang hal lain
-D. Damar wajib menjawab semuanya
+Kartu milik Fani bertuliskan nama “Fani” dan keterangan bahwa ia mahir menari. Fani berkata nama itu benar, tetapi ia baru belajar menari. Teman menawarkan dua perbaikan: menghapus seluruh kartu atau mengubah bagian kemampuan saja. Mana yang sesuai?
 
-**Kunci: C.** Damar boleh menjaga hal pribadinya. Ia bisa menjawab dengan sopan bahwa ia ingin bercerita tentang hal lain.
+- **A.** hapus kartu agar tidak ada lagi informasi tentang Fani
+- **B.** ganti nama menjadi nama temannya dan pertahankan tulisan mahir
+- **C.** pertahankan nama; tulis bahwa Fani sedang belajar menari
+- **D.** biarkan kemampuan tertulis mahir karena Fani pernah berlatih
 
-## 70. Sulit
+**Kunci: C.** Nama sudah tepat. Keterangan tingkat kemampuan perlu dikoreksi sesuai ucapan Fani tanpa mengubah informasi lain.
 
-Kelas ingin membuat pameran hobi. Ada anak yang tidak ingin tampil di panggung. Bagaimana membuatnya tetap bisa ikut?
+## 70. Sulit — ID 9946
 
-A. Paksa ia tampil agar dianggap ikut
-B. Coret namanya dari kelas
-C. Tertawakan pilihannya
-D. Tawarkan peran lain seperti menata karya atau membantu persiapan
+Saat membuat kartu perkenalan, Rio mengizinkan gambar karyanya ditampilkan, tetapi tidak mengizinkan foto dirinya. Teman kemudian ingin memajang foto Rio bersama karya itu. Apa keputusan yang sesuai izin yang sudah diberikan?
 
-**Kunci: D.** Partisipasi bisa melalui berbagai peran sesuai kenyamanan anak.
+- **A.** pajang foto karena izin karya mencakup semua informasi pribadi
+- **B.** pajang foto saja dan sembunyikan karya yang telah diizinkan
+- **C.** minta teman lain memberi izin atas foto Rio tanpa bertanya kepadanya
+- **D.** pajang karya saja; tanyakan persetujuan baru jika benar-benar perlu memajang foto
 
-## 71. Sulit
+**Kunci: D.** Izin terhadap karya tidak sama dengan izin menampilkan foto seseorang. Batas persetujuan perlu dipertahankan.
 
-Dua teman suka kegiatan yang berlainan dan saling mengajak. Bagaimana mereka membuat keputusan tanpa menentukan bahwa satu hobi lebih baik?
+## 71. Sulit — ID 9948
 
-A. Coba satu kegiatan sekarang dan kegiatan lain pada kesempatan berikut
-B. Pilih hobi yang paling ramai saja
-C. Larangan satu anak bermain
-D. Minta teman lain mengejek salah satu
+Ari mengatakan biasa memakai bahasa Indonesia di sekolah dan bahasa daerah dengan kakeknya. Rino mengatakan memakai bahasa Indonesia di rumah. Apa persamaan yang benar-benar disebut?
 
-**Kunci: A.** Bergiliran memberi ruang kepada kedua kesukaan.
+- **A.** keduanya menggunakan bahasa Indonesia dalam salah satu keadaan
+- **B.** keduanya pasti menggunakan bahasa daerah yang sama
+- **C.** keduanya menggunakan bahasa yang sama hanya di rumah
+- **D.** keduanya pasti memahami semua bahasa yang dipakai teman
 
-## 72. Sulit
+**Kunci: A.** Bahasa Indonesia disebut oleh keduanya, walaupun tempat atau lawan bicaranya berbeda. Keterangan tidak mencakup semua bahasa yang mereka kuasai.
 
-Seseorang menyebut teman pemalu “aneh” karena ia jarang bicara. Apa tanggapan yang paling baik?
+## 72. Sulit — ID 9950
 
-A. Jauhi semua anak yang pendiam
-B. Ingatkan bahwa orang dapat memiliki cara berbeda untuk mulai berteman
-C. Ikut mengulang julukan itu
-D. Paksa teman berbicara terus
+Deni dengan sengaja menyebut Rani menggunakan julukan yang telah Rani katakan tidak disukai. Teman ingin mengingatkan tanpa merendahkan Deni. Ucapan mana yang sesuai?
 
-**Kunci: B.** Setiap anak memiliki kenyamanan berbeda; jangan memberi julukan yang menyakiti.
+- **A.** “Sekarang aku akan membuat julukan yang kamu tidak suka.”
+- **B.** “Rani sudah memilih panggilannya. Kita gunakan nama Rani, ya.”
+- **C.** “Semua nama panggilan boleh digunakan tanpa mendengar pemiliknya.”
+- **D.** “Kita sebaiknya tidak memanggil Rani dengan nama apa pun.”
 
-## 73. Sulit
+**Kunci: B.** Pengingat yang jelas melindungi pilihan panggilan Rani dan mengoreksi perilaku tanpa membalas ejekan.
 
-Dalam permainan perkenalan, anak diminta memilih satu benda yang mewakili hobinya. Apa yang perlu diingat saat melihat pilihan teman?
+## 73. Sulit — ID 9952
 
-A. Benda teman boleh diambil tanpa izin
-B. Hobi seseorang pasti ditentukan benda itu saja
-C. Benda berbeda menceritakan kesukaan yang berbeda, bukan alasan untuk mengejek
-D. Semua harus membawa benda yang sama
+Pada Senin, Guru menawarkan pojok buku atau pojok gambar. Rina memilih buku. Pada Selasa, Rina sendiri memilih pojok gambar. Teman menilai cerita Senin tidak benar karena pilihan Selasa berubah. Apa penjelasannya?
 
-**Kunci: C.** Pilihan benda dapat menjadi petunjuk hobi, tetapi tidak membenarkan ejekan atau mengambil barang.
+- **A.** pilihan Senin membuktikan Rina tidak boleh menggambar pada Selasa
+- **B.** pilihan Selasa menghapus seluruh kegiatan Senin
+- **C.** kedua pilihan dapat benar karena berlaku pada hari yang berbeda
+- **D.** Rina harus memiliki dua nama karena kegiatannya berubah
 
-## 74. Sulit
+**Kunci: C.** Satu pilihan tidak membatasi seseorang pada satu kegemaran seumur hidup. Pilihan dapat berubah sesuai waktu dan minat.
 
-Sari dan Intan tidak sepakat apakah akan menyusun balok atau menggambar. Mereka masih punya waktu untuk satu kegiatan. Apa cara memutuskan yang menunjukkan saling menghargai?
+## 74. Sulit — ID 9954
 
-A. Sari menentukan sendiri karena lebih cepat
-B. Damar merusak alat gambar
-C. Mereka berteriak sampai guru memilih
-D. Mendengarkan alasan masing-masing lalu memilih atau mengundi bersama
+Pagi ini Dina dan Seno sama-sama memilih membaca. Guru juga menawarkan Berkebun dan Balok untuk kegiatan besok. Dina ingin mencoba berkebun, Seno belum menentukan pilihan besok. Bagaimana mencatat pilihan mereka tanpa membuat keputusan atas nama Seno?
 
-**Kunci: D.** Mendengar dan menentukan bersama adalah cara yang lebih adil.
+- **A.** pagi ini keduanya berkebun; besok keduanya membaca
+- **B.** besok keduanya berkebun karena Dina memilih lebih dahulu
+- **C.** pagi ini Seno membaca; besok Seno pasti memilih balok karena belum menjawab
+- **D.** pagi ini keduanya membaca; pilihan besok Dina berkebun, pilihan Seno belum diketahui
 
-## 75. Sulit
+**Kunci: D.** Informasi pagi dan pilihan besok berbeda waktunya. Dina sudah menyatakan pilihan besok, sedangkan Seno belum; keputusan untuk Seno tidak boleh ditebak.
 
-Teman memakai alat bantu dengar dan tidak mendengar panggilan dari belakang. Apa cara mengajaknya yang membantu?
+## 75. Sulit — ID 9956
 
-A. Dekati dari arah yang terlihat dan sapa dengan sopan
-B. Berteriak dekat telinganya
-C. Mengejek alat bantu dengarnya
-D. Mengira ia tidak ingin berteman
+Dalam satu kelompok, Tono ingin mulai berbicara setelah mengenal teman; Sari sudah siap bercerita sekarang. Guru meminta deskripsi berdasarkan keterangan itu saja. Mana deskripsi yang tepat?
 
-**Kunci: A.** Menyapa dari arah yang terlihat membantu komunikasi tanpa membuat prasangka.
+- **A.** Tono ingin mengenal teman dahulu, sedangkan Sari siap bercerita sekarang
+- **B.** Tono pasti tidak pernah ingin berteman, Sari selalu paling berani
+- **C.** Tono tidak punya cerita, Sari harus selalu berbicara pertama
+- **D.** keduanya memiliki cara dan kebutuhan yang pasti sama
 
-## 76. Sulit
+**Kunci: A.** Cara memulai percakapan dapat berbeda. Kita dapat menyebut kebutuhan saat ini tanpa membuat penilaian tetap terhadap sifat atau kemampuan mereka.
 
-Rani berbicara dengan bahasa keluarga yang berbeda di rumah. Temannya ingin tahu tetapi takut menyinggung. Apa yang dapat dilakukan?
+## 76. Sulit — ID 9958
 
-A. Menirukan untuk mengejek
-B. Bertanya dengan sopan apakah Rani ingin mengajarkan satu sapaan
-C. Menuntut Rani menerjemahkan semua
-D. Menganggap bahasanya salah
+Nia mendengar Riko menyebut sapaan dalam bahasa keluarganya. Ia ingin mengetahui artinya, tetapi Riko sedang belum ingin menjelaskan. Apa cara menghargai pilihan Riko dan tetap belajar jika diperlukan?
 
-**Kunci: B.** Pertanyaan sopan memberi pilihan kepada teman untuk berbagi atau tidak.
+- **A.** minta Riko menjelaskan semua kata sebelum boleh ikut bermain
+- **B.** terima jawabannya, lalu tanyakan kepada guru apakah ada sumber belajar yang sesuai
+- **C.** mengumumkan bahwa Riko tidak menguasai bahasanya karena enggan menjelaskan
+- **D.** mengganti sapaan tersebut dengan tebakannya sendiri dan menyatakan pasti benar
 
-## 77. Sulit
+**Kunci: B.** Riko tidak wajib menjadi pengajar bahasa keluarganya. Keinginan belajar dapat dipenuhi dari sumber lain dengan tetap menghormati pilihannya.
 
-Dalam permainan kelompok, satu anak belum pernah memainkan permainan pilihan teman-temannya. Apa yang sebaiknya dilakukan sebelum permainan dimulai?
+## 77. Sulit — ID 9960
 
-A. Mengeluarkannya dari kelompok
-B. Mengubah aturan diam-diam
-C. Jelaskan aturan dan tanyakan apakah ia siap ikut
-D. Langsung memulai lalu menyalahkannya
+Tiga kartu karya diberi tanda A, B, dan C. A menyebut nama Lia dan hobi menyanyi. B menyebut nama Tia dan hobi menyanyi. C menyebut nama Lia dan hobi membaca. Guru tahu ada dua Lia berbeda. Dua anak bernama Lia ingin mengambil karyanya. Apa cara yang tepat?
 
-**Kunci: C.** Penjelasan membuat permainan lebih mudah diikuti semua anak.
+- **A.** berikan A dan C kepada Lia yang paling dahulu datang
+- **B.** berikan kartu B kepada salah satu Lia karena kegemaran dapat sama
+- **C.** minta keduanya mengenali kartu A dan C berdasarkan keterangan dan konfirmasi karya masing-masing
+- **D.** ubah kedua nama Lia menjadi nama Tia agar kartu berbeda
 
-## 78. Sulit
+**Kunci: C.** Nama Lia digunakan dua anak. Keterangan tambahan dapat membantu, tetapi pemilik perlu mengonfirmasi kartu dan karyanya agar tidak salah.
 
-Mira tidak ingin fotonya dipajang di papan kelas. Apa sikap teman yang tepat?
+## 78. Sulit — ID 9962
 
-A. Tempel foto diam-diam
-B. Paksa ia berfoto lagi
-C. Ejek karena tidak mau tampil
-D. Hormati pilihannya dan pajang hasil karyanya jika ia setuju
+Seorang anak berkata keluarganya biasa makan bersama setiap malam. Temannya berasal dari daerah yang sama, tetapi belum bercerita tentang kebiasaan rumah. Bagaimana mencatat informasi tanpa menyamaratakan?
 
-**Kunci: D.** Meminta persetujuan menghargai kenyamanan teman.
+- **A.** semua keluarga di daerah itu pasti makan bersama setiap malam
+- **B.** keluarga teman pasti makan terpisah karena belum bercerita
+- **C.** anak pertama mewakili seluruh keluarga di sekolah
+- **D.** kebiasaan makan bersama disebut oleh satu anak; kebiasaan keluarga teman belum diketahui
 
-## 79. Sulit
+**Kunci: D.** Satu cerita merupakan contoh pengalaman tertentu. Latar daerah yang sama tidak menjamin seluruh keluarga mempunyai kebiasaan sama.
 
-Anak-anak di kelas memiliki minat dan cara bermain yang berbeda. Apa yang membuat mereka tetap rukun?
+## 79. Sulit — ID 9964
 
-A. Saling menghargai dan bekerja sama saat kegiatan bersama
-B. Semua anak harus memiliki hobi yang sama
-C. Hanya teman dekat boleh ikut
-D. Perbedaan membuat kelas harus dibagi
+Bima bangga menggunakan bahasa keluarganya dan Rani bangga dengan keterampilan berkebunnya. Mereka hendak berbagi cerita di kelas tanpa merendahkan orang lain. Mana ucapan yang memenuhi tujuan masing-masing?
 
-**Kunci: A.** Kebersamaan dapat tumbuh di antara anak-anak yang tidak sama.
+- **A.** “Aku senang menggunakan bahasa keluargaku.” dan “Aku senang belajar berkebun.”
+- **B.** “Bahasa keluargaku paling baik.” dan “Semua hobi lain tidak berguna.”
+- **C.** “Aku tidak mempunyai ciri yang boleh dibanggakan.” dan “Berkebun harus disukai semua teman.”
+- **D.** “Semua keluarga wajib berbicara sama.” dan “Aku hanya boleh berkebun jika teman setuju.”
 
-## 80. Sulit
+**Kunci: A.** Menghargai identitas sendiri dapat dilakukan tanpa menganggap identitas atau pilihan orang lain lebih rendah. Kedua ucapan pertama menyampaikan kebanggaan pribadi.
 
-Seorang teman tampak sendirian saat istirahat, tetapi sedang membaca dengan tenang. Apa cara mengajaknya bermain yang menghormati pilihannya?
+## 80. Sulit — ID 9966
 
-A. Katakan ia tidak punya teman
-B. Tawarkan ajakan dengan ramah dan terima jawabannya
-C. Ambil bukunya agar ia ikut
-D. Paksa tanpa bertanya
+Kelas mengadakan kelompok baca. Guru meminta dua informasi saja: nama panggilan dan pilihan cerita yang ingin dibaca. Rino memilih dipanggil Rino, ingin membaca cerita hewan hari ini, dan bercerita bahwa ia pernah belajar menari. Mana catatan yang cukup untuk keperluan kelompok baca?
 
-**Kunci: B.** Ajakan ramah memberi pilihan; teman boleh memilih tetap membaca.
+- **A.** Rino — belajar menari
+- **B.** Rino — cerita hewan
+- **C.** cerita hewan — belajar menari
+- **D.** Rino, cerita hewan, dan seluruh keterangan lain tanpa batas
 
-## 81. Sulit
+**Kunci: B.** Nama panggilan mengidentifikasi peserta, sedangkan pilihan cerita menentukan kegiatan kelompok. Keterangan tentang tari bukan informasi yang diperlukan untuk tujuan itu.
 
-Dua kartu sama-sama bertuliskan Rara. Satu milik anak yang memilih melukis, satu milik anak yang memilih menari. Bagaimana membagikan kartu dengan tepat tanpa menebak?
+## 81. Sulit — ID 67322
 
-A. menganggap kartu kedua milik orang sama
-B. membuang kartu yang sulit dibedakan
-C. membagikan acak karena nama sama
-D. meminta kedua anak memastikan identitas kartunya
+Tabel cerita: Andi suka menyanyi dan bermain balok; Tia suka menyanyi dan membaca; Nia suka bermain balok dan membaca. Guru membagi kegiatan sehingga setiap pasangan yang mempunyai kesukaan sama dapat menunjukkan kegiatannya. Apa pasangan yang tepat untuk kegiatan membaca?
 
-**Kunci: D.** Konfirmasi langsung mengatasi kesamaan nama tanpa asumsi.
+- **A.** Andi dan Tia
+- **B.** Andi dan Nia
+- **C.** ketiganya karena semuanya mempunyai dua kegemaran
+- **D.** Tia dan Nia
 
-## 82. Sulit
+**Kunci: D.** Membaca disebut sebagai kegemaran Tia dan Nia. Andi mempunyai dua kegemaran lain, sehingga tidak dapat dipastikan ikut menyukai membaca dari tabel tersebut.
 
-Seno berkata ia memakai bahasa daerah saat bersama nenek dan bahasa Indonesia saat bersama kakak. Kesimpulan yang didukung ialah ...
+## 82. Sulit — ID 67324
 
-A. nenek pasti tidak memahami satu kata pun bahasa Indonesia
-B. bahasa yang dipakai dapat berbeda menurut lawan bicara
-C. semua anggota keluarganya hanya memakai satu bahasa
-D. Seno tidak pernah memakai bahasa Indonesia
+Rika dan Dedi sama-sama suka menggambar. Rika sudah lancar membuat bentuk, Dedi masih membutuhkan contoh. Guru meminta setiap anak membuat gambar sendiri dengan bantuan sesuai kebutuhan. Apa yang sesuai?
 
-**Kunci: B.** Catatan menyebut dua situasi, bukan seluruh kemampuan setiap anggota keluarga.
+- **A.** Rika menggambar untuk keduanya agar hasil sama
+- **B.** Rika mencoba secara mandiri jika mampu; Dedi diberi contoh lalu mencoba sendiri
+- **C.** Dedi tidak diberi kesempatan karena belum lancar
+- **D.** keduanya harus menerima bantuan yang sama persis walaupun kebutuhannya berbeda
 
-## 83. Sulit
+**Kunci: B.** Kegemaran sama tidak berarti kemampuan sama. Keduanya tetap mendapat kesempatan membuat karya sendiri dengan dukungan yang sesuai.
 
-Rani suka membaca, Beni suka menari, dan keduanya suka merawat tanaman. Kegiatan yang sesuai dengan kegemaran bersama ialah ...
+## 83. Sulit — ID 67326
 
-A. hanya menari
-B. hanya membaca
-C. mengejek kegemaran lain
-D. merawat tanaman
+Empat catatan tersedia. A: Rani mengatakan suka membaca. B: Rani mengatakan sedang belajar bernyanyi. C: “Teman menebak Rani tidak suka olahraga.” D: “Rani belum mengatakan pilihannya tentang olahraga.” Mana dua catatan yang menyebut kegemaran atau kegiatan belajar yang benar-benar dinyatakan Rani?
 
-**Kunci: D.** Merawat tanaman merupakan satu kegemaran yang dimiliki keduanya.
+- **A.** A dan C
+- **B.** B dan C
+- **C.** C dan D
+- **D.** A dan B
 
-## 84. Sulit
+**Kunci: D.** Catatan A menyebut kesukaan langsung, B menyebut kegiatan yang sedang dipelajari. C merupakan dugaan; D menjelaskan informasi olahraga belum ada.
 
-Kartu Nisa menyebut nama benar, tetapi alamat ditambahkan tanpa izinnya. Perbaikan yang menghargai ketepatan dan privasi ialah ...
+## 84. Sulit — ID 67328
 
-A. mengganti nama Nisa dengan julukan ejekan
-B. mengumumkan alamat lebih keras
-C. mempertahankan nama serta membahas penghapusan alamat dengan guru dan Nisa
-D. menambah rahasia keluarga
+Pada poster, nama Nisa ditulis Nita dan kebiasaan keluarganya ditulis meski Nisa tidak ingin membagikannya. Guru meminta poster diperbaiki agar tepat sekaligus menghargai batas informasi. Apa perbaikannya?
 
-**Kunci: C.** Informasi benar tidak selalu boleh dibagikan tanpa pertimbangan kebutuhan dan izin.
+- **A.** ubah nama menjadi Nisa tetapi tetap tampilkan cerita keluarga agar lengkap
+- **B.** hapus cerita keluarga, tetapi pertahankan nama Nita
+- **C.** ubah nama menjadi Nisa dan jangan tampilkan kebiasaan yang tidak disetujui
+- **D.** ganti keduanya dengan informasi baru hasil tebakan
 
-## 85. Sulit
+**Kunci: C.** Nama perlu diperbaiki agar sesuai identitas. Cerita keluarga tidak ditampilkan tanpa persetujuan, meskipun isi cerita mungkin benar.
 
-Tiga teman menyebut kegemaran. A suka melukis; B belum menjawab; C suka melukis dan menyanyi. Pernyataan yang pasti benar ialah ...
+## 85. Sulit — ID 67330
 
-A. semua teman punya kegemaran persis sama
-B. A pasti tidak suka kegiatan lain
-C. A dan C sama-sama suka melukis, kegemaran B belum diketahui
-D. B pasti suka menyanyi
+Papan minat: Riko memilih tulisan, Ica memilih gambar, Nia belum memilih. Guru ingin mengetahui siapa yang hendak membuat gambar, bukan menentukan kemampuan menggambar. Pernyataan mana dapat dicatat?
 
-**Kunci: C.** Hanya persamaan A dan C disebut jelas; informasi B belum ada.
+- **A.** Ica pasti paling mahir menggambar; Nia pasti memilih tulisan
+- **B.** Riko tidak mampu menggambar; Nia pasti memilih gambar
+- **C.** Ica memilih gambar; pilihan Nia belum diketahui
+- **D.** semua anak yang belum memilih tidak boleh berkegiatan
 
-## 86. Sulit
+**Kunci: C.** Papan tersebut mencatat pilihan, bukan tingkat kemampuan. Ica memilih gambar, sedangkan Nia belum menyatakan pilihan.
 
-Dua anak berasal dari daerah sama. Satu berbahasa daerah di rumah, satu lebih sering berbahasa Indonesia. Apa kesimpulan yang tepat?
+## 86. Sulit — ID 67332
 
-A. bahasa rumah menentukan siapa lebih berharga
-B. salah satunya pasti berbohong
-C. asal daerah sama tidak menentukan semua kebiasaan bahasa
-D. mereka tidak boleh satu kelompok
+Kelas membuat kartu perkenalan. Tia dapat menulis sendiri, sementara Rano lebih mudah menyampaikan informasi secara lisan kepada guru. Guru membolehkan kedua cara. Apa pengaturan yang tetap menampilkan pilihan mereka sendiri?
 
-**Kunci: C.** Kebiasaan bahasa dapat berbeda meskipun asal daerah sama.
+- **A.** Tia mengisi kedua kartu tanpa mendengarkan Rano
+- **B.** Rano hanya boleh menyalin kartu Tia agar cepat selesai
+- **C.** Tia menulis kartunya, Rano menyampaikan informasi yang ia pilih kepada guru untuk dituliskan
+- **D.** Rano tidak mendapatkan kartu karena caranya berbeda
 
-## 87. Sulit
+**Kunci: C.** Dukungan bisa berbeda, tetapi isi identitas tetap berasal dari masing-masing anak. Menggunakan cara komunikasi yang sesuai membantu semua berpartisipasi.
 
-Mira ingin membuat perkenalan yang benar, sopan, dan tidak membuka rahasia. Pilihan yang memenuhi ketiganya ialah ...
+## 87. Sulit — ID 67334
 
-A. nama ejekan dan kata sandi keluarga
-B. nama panggilan serta kegemaran yang ia setujui untuk dibagikan
-C. alamat teman hasil tebakan
-D. cerita bohong yang merendahkan teman
+Ani memilih menggambar dan Dodi memilih menata bentuk untuk karya bersama. Setelah mencoba, Ani menyatakan ingin menata bentuk juga, dan Dodi bersedia bergantian; guru masih membutuhkan dua anak berkontribusi. Apa keputusan yang menghargai perubahan minat tanpa menghilangkan kesempatan Dodi?
 
-**Kunci: B.** Jawaban memuat informasi yang sesuai, benar, dan disetujui untuk dibagikan.
+- **A.** beri semua waktu menata bentuk kepada Ani karena pilihannya baru
+- **B.** bicarakan giliran menata bentuk bagi keduanya dan bagi tugas yang masih diperlukan dengan persetujuan
+- **C.** pertahankan tugas awal dengan alasan minat tidak boleh berubah
+- **D.** hapus peran Dodi karena Ani memilih kegiatan yang sama
 
-## 88. Sulit
+**Kunci: B.** Orang dapat memperbarui pilihan. Pembagian tugas bisa dibicarakan kembali tanpa mengambil kesempatan yang telah diberikan kepada Dodi.
 
-Lani mengatakan suka menggambar pada Senin dan suka membaca pada Selasa. Teman menyebutnya pasti berbohong. Mengapa kesimpulan itu belum tepat?
+## 88. Sulit — ID 67336
 
-A. seseorang dapat menyukai lebih dari satu kegiatan
-B. membaca menghapus semua kemampuan menggambar
-C. kegemaran harus sama setiap hari
-D. semua cerita berbeda hari selalu salah
+Deni menulis “Aku suka buku hewan” di kartu. Ketika guru menawarkan buku hari ini, Deni memilih cerita tentang bulan. Seorang teman ingin mencoret informasi buku hewan. Apa yang benar?
 
-**Kunci: A.** Dua kegemaran dapat dimiliki bersamaan.
+- **A.** jangan simpulkan kesukaan lama hilang hanya karena ia memilih buku lain hari ini
+- **B.** hapus catatan karena satu pilihan baru selalu mengganti semua hobi lama
+- **C.** ganti semua informasi dengan nama buku yang dipilih hari ini
+- **D.** anggap Deni tidak jujur karena tidak memilih jenis buku yang sama
 
-## 89. Sulit
+**Kunci: A.** Minat terhadap buku hewan dapat tetap ada meskipun seseorang membaca cerita lain pada kesempatan tertentu. Pilihan baru belum membuktikan perubahan seluruh kegemaran.
 
-Nino belum mau bercerita tentang keluarga, tetapi mau menceritakan kegemaran. Cara memberi kesempatan yang menghargai pilihannya ialah ...
+## 89. Sulit — ID 67338
 
-A. melarangnya memperkenalkan diri
-B. mengarang kisah keluarga untuknya
-C. memaksanya menjawab semua pertanyaan pribadi
-D. mempersilakan bercerita tentang kegemaran tanpa memaksa cerita keluarga
+Guru meminta perkenalan yang benar, sopan, dan hanya memuat hal yang telah disetujui pemilik. Rina mengizinkan nama Rina dan kegemaran merawat tanaman, tidak mengizinkan foto. Manakah isi kartu memenuhi semua syarat?
 
-**Kunci: D.** Perkenalan dapat menggunakan informasi yang nyaman dibagikan.
+- **A.** “Rina — suka merawat tanaman”, disertai foto tanpa izin
+- **B.** “Rina — suka bermain bola”, tanpa foto tetapi hobi ditebak
+- **C.** “Rina — suka merawat tanaman”, disertai julukan yang tidak disukai
+- **D.** “Rina — suka merawat tanaman”, tanpa foto atau julukan tambahan
 
-## 90. Sulit
+**Kunci: D.** Pilihan pertama memakai informasi yang benar serta diizinkan dan tidak menambah julukan. Pilihan lain melanggar batas izin, ketepatan, atau penghargaan.
 
-Guru ingin memastikan kartu cocok dengan pemilik. Nama pada dua kartu sama, tetapi foto belum mendapat izin dipajang. Langkah yang tepat ialah ...
+## 90. Sulit — ID 67340
 
-A. mengonfirmasi langsung kepada pemilik dengan penanda yang disepakati
-B. langsung memajang foto tanpa izin
-C. menebak dari warna kulit
-D. membuang kedua kartu
+Ada dua Bima dalam kegiatan pameran. Bima pertama setuju kartunya diberi simbol lingkaran, Bima kedua setuju simbol segitiga. Keduanya memilih hobi yang sama, tetapi A adalah karya pemilik kartu lingkaran dan B karya pemilik kartu segitiga. Bagaimana memberi label agar karya tidak tertukar tanpa menambah data pribadi?
 
-**Kunci: A.** Konfirmasi tidak harus membuka foto tanpa persetujuan.
+- **A.** A bertanda lingkaran dan B bertanda segitiga sesuai kesepakatan
+- **B.** A bertanda segitiga dan B lingkaran karena hobi mereka sama
+- **C.** kedua karya bertanda lingkaran karena namanya sama
+- **D.** tuliskan nomor pribadi kedua anak meskipun penanda sudah tersedia
 
-## 91. Sulit
+**Kunci: A.** Penanda sederhana sudah disepakati untuk membedakan kedua pemilik. Memakai penanda sesuai keterangan karya cukup, tanpa membuka informasi lain.
 
-Dua teman ingin belajar bersama meski kegiatan favoritnya berbeda. Rencana yang adil ialah ...
+## 91. Sulit — ID 67342
 
-A. menyepakati giliran mencoba kegiatan yang aman dan disukai masing-masing
-B. menolak berteman
-C. hanya mengikuti satu anak selamanya
-D. memaksa salah satu berhenti menyukai kegemarannya
+Kelas meminta seorang anak memperkenalkan satu teman. Teman A mengizinkan disebut nama dan hobi. Teman B mengizinkan hanya nama panggilan. Keduanya tidak mengizinkan cerita keluarga. Informasi apa yang dapat disampaikan sesuai izin masing-masing?
 
-**Kunci: A.** Giliran yang disepakati memberi ruang bagi perbedaan.
+- **A.** A nama dan hobi; B nama panggilan saja
+- **B.** A nama dan cerita keluarga; B nama dan hobi
+- **C.** keduanya nama dan hobi karena format harus sama
+- **D.** A dan B tidak dapat diperkenalkan karena tidak mengizinkan semua informasi
 
-## 92. Sulit
+**Kunci: A.** Setiap orang dapat memberi batas persetujuan berbeda. Penyampaian informasi A tidak membolehkan penambahan informasi yang belum diizinkan B.
 
-Sasa menulis nama teman dengan benar tetapi menambahkan julukan yang membuat teman sedih. Penilaian yang tepat ialah ...
+## 92. Sulit — ID 67344
 
-A. semua tulisan benar karena nama tepat
-B. teman tidak berhak merasa tidak nyaman
-C. nama benar belum cukup; julukan yang merendahkan perlu dihapus
-D. julukan perlu diperbanyak
+Kartu Riko ditulis teman dengan tiga keterangan: dipanggil Riko, suka bermain bola, dan “pasti suka semua olahraga”. Riko membenarkan dua keterangan pertama, tetapi tidak menyatakan yang terakhir. Apa perbaikan?
 
-**Kunci: C.** Ketepatan informasi perlu disertai penghargaan terhadap orangnya.
+- **A.** ganti nama dan hobi karena satu keterangan tidak benar
+- **B.** pertahankan semua karena bola termasuk olahraga
+- **C.** pertahankan nama dan kesukaan bola; hapus dugaan semua olahraga
+- **D.** hapus hobi bola dan tulis semua olahraga tanpa bertanya
 
-## 93. Sulit
+**Kunci: C.** Keterangan yang telah dikonfirmasi dapat dipertahankan. Menyukai satu jenis olahraga tidak membuktikan menyukai seluruh olahraga.
 
-Tiga anak bernama panggilan Rani, Rino, dan Rani. Petugas hanya memanggil Rani. Mengapa perlu diperjelas?
+## 93. Sulit — ID 67346
 
-A. semua nama harus diganti
-B. ada dua anak dengan panggilan itu sehingga tujuan belum pasti
-C. nama panggilan selalu rahasia
-D. Rino pasti yang dimaksud
+Nisa dan Amir tinggal di daerah yang sama. Nisa suka memasak bersama pendamping, Amir suka menari. Teman mengatakan asal daerah dan jenis kelamin harus menentukan hobi keduanya. Apa tanggapan yang tepat?
 
-**Kunci: B.** Dua orang dapat memiliki panggilan sama, sehingga rujukannya belum tunggal.
+- **A.** anak dari daerah sama harus mempunyai hobi sama
+- **B.** hobi dapat berbeda sesuai minat; asal daerah dan jenis kelamin tidak cukup untuk menentukan pilihan pribadi
+- **C.** jenis kelamin menetapkan kegiatan mana yang harus dihentikan
+- **D.** hobi baru boleh berbeda apabila keduanya pindah tempat tinggal
 
-## 94. Sulit
+**Kunci: B.** Setiap orang mempunyai minat yang dapat berbeda. Kita tidak perlu menyamakan atau membatasi kesukaan berdasarkan asal maupun jenis kelamin.
 
-Raka mendengar cerita kebiasaan dari satu keluarga. Ia ingin menuliskannya untuk seluruh daerah. Apa perbaikan yang tepat?
+## 94. Sulit — ID 67348
 
-A. menambah keluarga yang belum diwawancarai
-B. menghapus sumber cerita
-C. menetapkan seluruh daerah pasti sama
-D. menulis bahwa itu kebiasaan keluarga yang bercerita, bukan memastikan semua keluarga sama
+Mira menawarkan memperkenalkan sepupunya kepada kelompok seni. Ia mengetahui nama sepupunya, tetapi hanya menebak bahwa sepupunya ingin menggambar; belum pernah bertanya apakah nama dan minatnya boleh dibagikan. Apa langkah sebelum perkenalan?
 
-**Kunci: D.** Satu contoh keluarga tidak mewakili semua keluarga di daerahnya.
+- **A.** sebut nama saja dan tegaskan dugaan hobinya sebagai fakta
+- **B.** tanyakan minatnya kepada teman lain tanpa meminta persetujuan sepupu
+- **C.** langsung sebut nama dan seluruh cerita keluarga agar perkenalan lengkap
+- **D.** tanyakan kepada sepupu tentang minatnya dan informasi apa yang boleh disampaikan
 
-## 95. Sulit
+**Kunci: D.** Keterangan minat perlu dikonfirmasi kepada pemiliknya. Persetujuan menyampaikan informasi juga diperlukan sebelum memperkenalkannya kepada orang lain.
 
-Dua kartu mencatat nama panggilan sama dan kegemaran sama. Apakah cukup untuk memastikan pemiliknya orang yang sama?
+## 95. Sulit — ID 67350
 
-A. pasti cukup
-B. belum, dua orang dapat memiliki keduanya sama
-C. berarti keduanya saudara kandung
-D. pasti salah satu palsu
+Kartu A: panggilan Dodi, suka membaca, sedang belajar membuat kerajinan. Kartu B: panggilan Dodi, suka membaca, sedang belajar membuat kerajinan. Guru belum tahu apakah kedua kartu milik satu atau dua orang. Apakah cukup menyimpulkan satu pemilik?
 
-**Kunci: B.** Kesamaan dua ciri belum selalu memastikan identitas orang yang sama.
+- **A.** cukup; tiga keterangan yang sama selalu membuktikan orang yang sama
+- **B.** belum; beberapa orang dapat mempunyai ciri yang sama, sehingga perlu konfirmasi
+- **C.** cukup; setiap nama panggilan hanya bisa dipakai satu orang
+- **D.** belum; karena semua orang tidak mungkin memiliki kegemaran sama
 
-## 96. Sulit
+**Kunci: B.** Kesamaan nama, hobi, dan kegiatan belajar belum memastikan identitas pemilik secara tunggal. Konfirmasi langsung diperlukan.
 
-Tia dahulu suka bernyanyi dan kini belajar menari. Ia belum mengatakan berhenti bernyanyi. Catatan yang tepat ialah ...
+## 96. Sulit — ID 67352
 
-A. semua kegemaran lama Tia hilang
-B. Tia pasti membenci bernyanyi
-C. Tia belajar menari; tidak ada keterangan bahwa ia berhenti bernyanyi
-D. Tia tidak pernah bernyanyi
+Pada awal bulan, Tio mengatakan suka menyanyi dan bermain balok. Hari ini ia menambahkan bahwa sedang belajar menggambar. Tidak ada ucapan bahwa dua kegemaran awal berhenti. Mana pembaruan kartu yang tepat?
 
-**Kunci: C.** Catatan tidak menambahkan perubahan yang belum dinyatakan.
+- **A.** ganti dua kegemaran awal dengan menggambar karena informasi terbaru selalu menghapus lama
+- **B.** ubah belajar menggambar menjadi sudah mahir menggambar
+- **C.** tambahkan bahwa Tio sedang belajar menggambar, pertahankan keterangan lama yang belum ia ubah
+- **D.** hapus nama Tio karena kartunya sekarang berbeda
 
-## 97. Sulit
+**Kunci: C.** Informasi baru merupakan tambahan. Tidak ada dasar menyimpulkan bahwa Tio berhenti menyukai kegiatan awal atau sudah mahir menggambar.
 
-Nisa ingin membantu memperkenalkan Rudi. Rudi mengizinkan nama dan kegemaran, tetapi tidak cerita keluarganya. Pilihan yang sesuai ialah ...
+## 97. Sulit — ID 67354
 
-A. menceritakan nama dan kegemaran saja
-B. menyebut semua rahasia yang diketahui
-C. menambahkan cerita keluarga demi lengkap
-D. menolak semua batas izin
+Teman baru berkata kepada Nisa, “Aku ingin tahu nama panggilanmu dan rahasia keluargamu sebelum kita berteman.” Nisa mau memperkenalkan namanya tetapi tidak nyaman berbagi rahasia. Bagaimana tanggapan yang menghargai diri sekaligus tetap ramah?
 
-**Kunci: A.** Izin mencakup hal tertentu dan tidak otomatis mencakup seluruh informasi pribadi.
+- **A.** “Kamu boleh memanggilku Nisa. Aku tidak ingin menceritakan hal pribadi itu.”
+- **B.** “Aku harus menceritakan semua rahasia supaya boleh berteman.”
+- **C.** “Aku akan menceritakan rahasia teman lain sebagai gantinya.”
+- **D.** “Aku akan menggunakan nama palsu dan mengumumkan cerita keluarga tanpa izin.”
 
-## 98. Sulit
+**Kunci: A.** Nisa boleh menetapkan batas informasi pribadi. Ia dapat mengenalkan namanya tanpa perlu membuka rahasia untuk diterima sebagai teman.
 
-Dua saudara mempunyai bahasa rumah sama, tetapi satu belum lancar membaca. Apa sikap yang tepat?
+## 98. Sulit — ID 67356
 
-A. melarang yang belum lancar belajar
-B. memberi bantuan sesuai kebutuhan tanpa menganggap kemampuan keduanya pasti sama
-C. menganggap salah satu bukan keluarga
-D. mengejek karena harus selalu sama
+Dua anak ingin membuat pertunjukan bersama. Seno suka bercerita tetapi masih belajar berbicara di depan kelompok; Dina suka membuat gambar dan nyaman menatanya. Guru menyediakan gambar pendukung serta kesempatan latihan. Mana pengaturan yang menggunakan minat sekaligus mendukung kebutuhan mereka?
 
-**Kunci: B.** Latar yang sama tidak menjamin kemampuan setiap orang sama.
+- **A.** Seno wajib bercerita tanpa latihan; Dina tidak diberi tugas gambar
+- **B.** Dina menyiapkan gambar, Seno berlatih bercerita dengan gambar pendukung, lalu keduanya berbagi peran
+- **C.** Dina bercerita menggantikan Seno tanpa meminta pilihannya
+- **D.** keduanya hanya menata gambar sehingga Seno tidak diberi kesempatan berlatih
 
-## 99. Sulit
+**Kunci: B.** Pembagian pertama memberi Dina peran sesuai minat dan membantu Seno mengembangkan keterampilan yang disukainya. Keduanya tetap berkontribusi.
 
-Rani menyukai tanaman tetapi tidak suka setiap jenis bunga. Apa yang dapat disimpulkan?
+## 99. Sulit — ID 67358
 
-A. Rani pasti berbohong
-B. semua bunga harus dibuang
-C. Rani tidak boleh berkebun
-D. kegemaran pada tanaman tidak berarti menyukai semua jenisnya
+Sari menyukai tumbuhan. Ia menyebut lebih gemar merawat tanaman sayur daripada bunga hias. Teman mengira Sari membenci semua bunga. Mana kesimpulan yang sesuai ucapan Sari?
 
-**Kunci: D.** Kegemaran umum tidak memastikan seluruh pilihan di dalamnya.
+- **A.** ia membenci seluruh bunga karena memilih sayur
+- **B.** ia menyukai semua tumbuhan dengan tingkat kesukaan yang sama
+- **C.** ia tidak boleh menyebut suka tumbuhan karena memiliki pilihan khusus
+- **D.** ia menyukai tumbuhan dan mempunyai pilihan lebih khusus pada tanaman sayur; tidak ada keterangan bahwa ia membenci bunga
 
-## 100. Sulit
+**Kunci: D.** Kesukaan pada suatu kelompok benda dapat disertai pilihan yang lebih khusus. Pernyataan tentang sayur tidak membuktikan kebencian terhadap semua bunga.
 
-Guru meminta dua hal: informasi sesuai pemilik dan tidak ada ejekan. Kartu A benar tetapi mengejek; kartu B sopan tetapi salah kegemaran. Perbaikannya ialah ...
+## 100. Sulit — ID 67360
 
-A. hapus ejekan A dan konfirmasi kegemaran B
-B. tambahkan julukan pada B
-C. ganti nama semua murid
-D. biarkan keduanya
+Dua kartu akan dipajang. A memuat nama dan hobi yang telah disetujui, tetapi ditambah julukan yang membuat pemilik tidak nyaman. B menggunakan panggilan sopan, namun hobi ditulis dari tebakan. Guru meminta ketepatan dan penghargaan terhadap identitas. Apa perbaikan yang sesuai?
 
-**Kunci: A.** Masing-masing kartu memerlukan perbaikan sesuai syarat yang belum terpenuhi.
+- **A.** hapus julukan A; konfirmasi informasi hobi pada B kepada pemilik sebelum dipajang
+- **B.** hapus nama A; pertahankan hobi B karena sudah ditulis dengan sopan
+- **C.** konfirmasi nama A saja; tambahkan julukan pada B
+- **D.** pertahankan kedua kartu karena masing-masing sudah memenuhi satu syarat
+
+**Kunci: A.** Kartu A bermasalah pada cara menghargai pemiliknya. Kartu B belum pasti tepat. Perbaikan masing-masing memenuhi syarat yang masih kurang.

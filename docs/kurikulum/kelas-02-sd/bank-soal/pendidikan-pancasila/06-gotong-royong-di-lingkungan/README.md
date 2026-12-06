@@ -7,3 +7,13 @@
 5. Satu pembacaan penuh 100 set/400 opsi/kunci/bahasan selesai.23 set perubahan dibaca ulang lengkap 92 opsi; presisi akhir diperiksa lagi. PNG dibuka ukuran asli. [Model](verify.py) memeriksa 26 aspek terbatas dan lulus; [hasil](model-results.json). [Audit](audit.json) struktur tanpa kesalahan; [review](review.json) menjelaskan cakupan dan keterbatasan sebenarnya.
 6. **Status: aktif.** Sebanyak 100 soal sudah diimpor dan diaktifkan; isi, pilihan, kunci serta pembahasan cocok 100/100 saat pemeriksaan baca balik. Lihat [hasil pemeriksaan](review.json) dan [bukti impor](import-receipt.json).
 7. [Riset](RESEARCH.md). Pekerjaan anak ringan, aman, dan sesuai pendampingan; tidak menilai kepedulian hanya dari uang, beban fisik, atau satu ketidakhadiran. Batas izin serta kebutuhan istirahat tetap dihargai.
+
+
+<!-- language-review-20261204-134 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 64 soal direvisi dan 36 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 4 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-134.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

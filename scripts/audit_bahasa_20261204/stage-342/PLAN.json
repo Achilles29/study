@@ -1,0 +1,2462 @@
+{
+  "stage": "342",
+  "folder": "docs/kurikulum/kelas-04-sd/bank-soal/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya",
+  "headers": [
+    "mapel",
+    "kelas",
+    "tingkat",
+    "soal",
+    "a",
+    "b",
+    "c",
+    "d",
+    "kunci",
+    "bahasan",
+    "gambar",
+    "kesulitan"
+  ],
+  "source_csv_sha256": "4c40582d7ef510acc0389092b5334d8624e457ffe448c450f693fdf0a9a1a746",
+  "source_files": {
+    "SHARED-LANGUAGE-20261204-309.json": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+    "ASAL-BUTIR.json": "876260d5677a24e38fb402e1e864a337630e5d0ca3e0da50cd16df770853e8fa",
+    "SHARED-LANGUAGE-20261204-310.json": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+    "review.json": "32c863bbaaa1f6d7c9ab46707f8ebe9966c6738da9989c3dd5c01efb699e2f95",
+    "impor.csv.sha256": "8793a8af7892695a76263f63aa4e5b93e8641111b6fe0a9d61f17a0d38ffe5e8",
+    "README.md": "0ff4f685ac56d8c61a730b6718c0030be43c3c0969455f7aaeecfc4e6fa4aa93",
+    "SOAL-DAN-PEMBAHASAN.md": "6fb114a74861f11d4e4ee255836d0dd138303e8d538738941d202bee7fca86da",
+    "import-receipt.json": "5747c2374d6bf44c664a7b500e9d86e09c94acdfa0763c6247d9603e21d45773",
+    "impor.csv": "4c40582d7ef510acc0389092b5334d8624e457ffe448c450f693fdf0a9a1a746"
+  },
+  "baseline_sha256": "268685d1d6f70f4102da5359e71cc58158a5348d724043fd3128b74143f70e28",
+  "authored_sha256": "d85959177af98a2d874796a20f849a442d330bac9455065bcdcc17006bf90b73",
+  "questions": 20,
+  "source_row_count": 100,
+  "source_row_ids": [
+    45842,
+    45844,
+    45846,
+    45848,
+    45850,
+    45852,
+    45854,
+    45856,
+    45858,
+    45860,
+    45862,
+    45864,
+    47842,
+    47844,
+    47846,
+    47848,
+    47850,
+    47852,
+    47854,
+    47856,
+    47858,
+    47860,
+    47862,
+    47864,
+    70500,
+    70502,
+    70504,
+    70506,
+    70508,
+    70510,
+    45902,
+    45904,
+    45906,
+    45908,
+    45910,
+    45912,
+    45914,
+    45916,
+    45918,
+    45920,
+    45922,
+    45924,
+    47902,
+    47904,
+    47906,
+    47908,
+    47910,
+    47912,
+    47914,
+    47916,
+    47918,
+    47920,
+    47922,
+    47924,
+    70512,
+    70514,
+    70516,
+    70518,
+    70520,
+    70522,
+    45962,
+    45964,
+    45966,
+    45968,
+    45970,
+    45972,
+    45974,
+    45976,
+    45978,
+    45980,
+    45982,
+    45984,
+    45986,
+    45988,
+    45990,
+    45992,
+    47962,
+    47964,
+    47966,
+    47968,
+    47970,
+    47972,
+    47974,
+    47976,
+    47978,
+    47980,
+    47982,
+    47984,
+    47986,
+    47988,
+    47990,
+    47992,
+    70524,
+    70526,
+    70528,
+    70530,
+    70532,
+    70534,
+    70536,
+    70538
+  ],
+  "prior_reviewed": [
+    {
+      "number": 1,
+      "id": 45842,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "3f32db815baca11e6a39af4bd421955bd002021b4a936beb94b336d907b306a9"
+    },
+    {
+      "number": 2,
+      "id": 45844,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "82a0fdf5afff63b2e9b9d12ade382e2ccf2ce758fd276edab8d324f70ce567cf"
+    },
+    {
+      "number": 3,
+      "id": 45846,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "28f0d90ab3b6526b8f3c84217d562ddfe412acf943b4c63282a4d3c2c537db3e"
+    },
+    {
+      "number": 4,
+      "id": 45848,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "a0744c29dc641fbe379bfcd4d5617325b01494c92bd7511d7fe2a6a0425d76fb"
+    },
+    {
+      "number": 5,
+      "id": 45850,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "74a7fabe695f77e3ac98445b1f95065b442ecc6860e0fbdafc8cb178fd79c514"
+    },
+    {
+      "number": 6,
+      "id": 45852,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "33c69d08448615746cd3a947f9342ed7f0df6a89a3f75815381ddf9cf7afb42f"
+    },
+    {
+      "number": 7,
+      "id": 45854,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "8c3bcd247fa36d22a6ee307138a98c743b0a41b9ac8dc6a4bb5b6b3007771aa2"
+    },
+    {
+      "number": 8,
+      "id": 45856,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "e418ba472cc5339cbd0f6a0e67040ff7be671a808c6cc2c8d462050f3ef94c20"
+    },
+    {
+      "number": 9,
+      "id": 45858,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "8a4b010637e5ac2a8f34b49296d73e84581175ba9957e311729de4f2fc91594e"
+    },
+    {
+      "number": 10,
+      "id": 45860,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "d7dd21a330aa69886fa4c124c6777f9ebdd2d7d82fbe5bb9b6100331e844855f"
+    },
+    {
+      "number": 11,
+      "id": 45862,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "3049ccfcfadc18cdbc60348e0aa426a62998369e0d5f17745028e0d3afd83736"
+    },
+    {
+      "number": 12,
+      "id": 45864,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "3ed8d7085233bbc7135b721901fde9cfd4cdc035e10f4fd62b544554b44a6657"
+    },
+    {
+      "number": 13,
+      "id": 47842,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "75d6a5b7440f45c7fab63b761c0126866e7ca8e7ca0d3afcc7fef63285884c5f"
+    },
+    {
+      "number": 14,
+      "id": 47844,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "3e6091ee9e1d5b2be58ba35732d3c7422a346853e948a48ec8f525a6dbd158a3"
+    },
+    {
+      "number": 15,
+      "id": 47846,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "258a233c2a894defbe4741ba51566f725ae852bbf004d878856493f52878e6d5"
+    },
+    {
+      "number": 16,
+      "id": 47848,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "e66746bec690d75efe9a39c76fe2ed136165a2be55aab0b74cff2db8d56d8dcc"
+    },
+    {
+      "number": 17,
+      "id": 47850,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "498ef813fa1c130cd95d4665cec63143a9b3daf6c7cd24723cff5ba9607ded49"
+    },
+    {
+      "number": 18,
+      "id": 47852,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "a908cdfd6602c4b0e4c88e1d6ccc74719d381d4a51cef9c26adc00cb61982aa0"
+    },
+    {
+      "number": 19,
+      "id": 47854,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "ecfd23e162dc53b713e832b7c30a775c909ec4830047dbc799ca6925d918ffa6"
+    },
+    {
+      "number": 20,
+      "id": 47856,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "dd1f57999cf079c5d42ad431513725bb6656d2724071235fecb35cde4ea29035"
+    },
+    {
+      "number": 21,
+      "id": 47858,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "75dee84fda92d5fcfd5b98f663e2b130877138ced31340f9e80a1cb31bf52402"
+    },
+    {
+      "number": 22,
+      "id": 47860,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "ef13314300d3e40e582dec5b3ce6d071245978b914118bfa1e0cb2769b84f680"
+    },
+    {
+      "number": 23,
+      "id": 47862,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "dee9ca5554f2c99eb9d9a2cfefce695ff308bf556779695af0382e73763a871a"
+    },
+    {
+      "number": 24,
+      "id": 47864,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "6083255f56c2bc84d82f67807cd114fa051f7d61f82aff47cddf79bc2ec1d601"
+    },
+    {
+      "number": 31,
+      "id": 45902,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "8eaee6acec74e5b4658f0fbcf9470723d0c01c405c3726bc4a1b0bd5b946b6a4"
+    },
+    {
+      "number": 32,
+      "id": 45904,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "962caf7b1a948d0675987818f2ebb61b718a2967984a6678156c7847b10de15d"
+    },
+    {
+      "number": 33,
+      "id": 45906,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "fb1fdfd405154a17dfc265c2d98a755053631032dedbe516c316e29c4affbabc"
+    },
+    {
+      "number": 34,
+      "id": 45908,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "d6466728517a84786adb1e8c091ac40afdb6c79ce7c5d6babdc78e38611ac68e"
+    },
+    {
+      "number": 35,
+      "id": 45910,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "f4108c6827e0c724af4c20bf71d9e1dad96add2830b875f0ec8d5a016a3eb378"
+    },
+    {
+      "number": 36,
+      "id": 45912,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "af13ee1fc5b1dfc7925e254ee4aa7c082bac0cf734bbc499d306b13d68164ede"
+    },
+    {
+      "number": 37,
+      "id": 45914,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "7088e0553a6655ea7f4365d1e0e1e5113fa462c7aa8a2b3c0e0752ab67f393cf"
+    },
+    {
+      "number": 38,
+      "id": 45916,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "e999b6d84bd14743acf8d4e12119ccecbf26fd94871a5b4205af33c45d837b9e"
+    },
+    {
+      "number": 39,
+      "id": 45918,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "ac6e03afdf2b7ab6b15cca486f654767d682f476aee1b31e526c670778351e82"
+    },
+    {
+      "number": 40,
+      "id": 45920,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "c64696506d56cd8f3efc0b1ea885c3c35c3b34e65ed4b05dd7177443ad03806f"
+    },
+    {
+      "number": 41,
+      "id": 45922,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "ad391ea9731556bc9ac1785bf16cfe627172545be67fef3927fbd9c1cf54dc3b"
+    },
+    {
+      "number": 42,
+      "id": 45924,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "74dca120ab4a7c8631322975d3f5b7264c83b5b2b7d4028911710e42828f45d8"
+    },
+    {
+      "number": 43,
+      "id": 47902,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "b9b35a77d4482289a8c5c82c9cd40e182313ae9d888c4828beefc06306bb6bb0"
+    },
+    {
+      "number": 44,
+      "id": 47904,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "38aef4c4a49c70c50cf18bb38d149f4537c175c558da62e10f371eef82020d59"
+    },
+    {
+      "number": 45,
+      "id": 47906,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "46907ea1669b0da24308da716f03050d3bf23e35811969293bcbe78d442fb21d"
+    },
+    {
+      "number": 46,
+      "id": 47908,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "8dbb760c5e49bff2da6c1ca14f4577adaa68929594acb943017ed8783d48da0e"
+    },
+    {
+      "number": 47,
+      "id": 47910,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "cda1aa6032ad4f7137bbeac99e1a2a3389cfbc6914b4daf71b63ca07b02cc00e"
+    },
+    {
+      "number": 48,
+      "id": 47912,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "25b4f99b250fd205e57398ea17db233c7d30c9b819bd04524f287908e9ef37c7"
+    },
+    {
+      "number": 49,
+      "id": 47914,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "6524021ac4d90249e9c43c934aae04f90a361c70e39be66f7d2ae32984d793e6"
+    },
+    {
+      "number": 50,
+      "id": 47916,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "33b560fa6c8309ed8a9aa50873fc311f94768c0d54de317384f22751a5866334"
+    },
+    {
+      "number": 51,
+      "id": 47918,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "97e67fd8aa7cce51eb79b893ad8ce229a324c18f5b0ac3e7efe8567742a7a29e"
+    },
+    {
+      "number": 52,
+      "id": 47920,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "851fb61213a00c4a8ac5e0aaa2ead62737be885f114c7f3e6d3bb9d2b16db7d1"
+    },
+    {
+      "number": 53,
+      "id": 47922,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "38f230d933c5874941f9e0205ef6ebe176e5b40ce8fd124013b59de191add58f"
+    },
+    {
+      "number": 54,
+      "id": 47924,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "d84e2f6db1de3b40b61fbb6d631579313713849872c4242fc1b54d766c13b3af"
+    },
+    {
+      "number": 61,
+      "id": 45962,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "4d0478d11a4f8620006480fb289486d6ee175a1b62ae103e769845e15b5ee552"
+    },
+    {
+      "number": 62,
+      "id": 45964,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "f13d03d62fae5bf2cf3c596957ebadc8063857b207ea61f24c3e4e3d07b23c11"
+    },
+    {
+      "number": 63,
+      "id": 45966,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "bac2f7a8556278bed2b391895f61defd4a409592f4814fca8ac730062c4d62b3"
+    },
+    {
+      "number": 64,
+      "id": 45968,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "6a2d6299ac3a1269b6be7a344b777d5ffdd10d98bbc95c8f76b111f9439ffa99"
+    },
+    {
+      "number": 65,
+      "id": 45970,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "f760c653bdbe88f4cd8cf68f7a2abbf4c1bccbf975e3937d6efdf5fcadc4afdd"
+    },
+    {
+      "number": 66,
+      "id": 45972,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "c4feb861740cc30161f2c6d7df50db1d33ef576e7af3ac5841420e565fa09d7e"
+    },
+    {
+      "number": 67,
+      "id": 45974,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "a0239a389fb8c2c73c56085a10b0aac01107f3dc715b4e1ddde783e7953dfbff"
+    },
+    {
+      "number": 68,
+      "id": 45976,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "1e031a9077659c3159529fcaeb0e8f9bca44a644162adacaa2b7138e77c4c9be"
+    },
+    {
+      "number": 69,
+      "id": 45978,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "572578023c396f14af97045f9144b70e4dfb61977c1b5e72f98930b2bb7575cb"
+    },
+    {
+      "number": 70,
+      "id": 45980,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "2",
+      "fingerprint": "6171f12028b802d391f551f9a4b1e2f3acc638df6ed68462b32ba5cd583d4314"
+    },
+    {
+      "number": 71,
+      "id": 45982,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "5c148c376623df019b2b18136cb1e9aba89538c4d50ded6e45aab1ed1c6861a5"
+    },
+    {
+      "number": 72,
+      "id": 45984,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "85c40418430bdb98ee5474066cdad52ddbfad0d0b07b47f5e08c0d736883a9df"
+    },
+    {
+      "number": 73,
+      "id": 45986,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "a514d02f0cf07538cf77f777e20dca88d2c8058421bc7299b83f0d0f2655ee26"
+    },
+    {
+      "number": 74,
+      "id": 45988,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "3c2b99408cb0b43dc4ecd87c27bee6c5974f94287a243b53fd7c3945bbeae7b1"
+    },
+    {
+      "number": 75,
+      "id": 45990,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "10fea76c29bbaf62f0fb9b6e9f5d87e68a5054f5706146252bdee37a862750c6"
+    },
+    {
+      "number": 76,
+      "id": 45992,
+      "stage": "309",
+      "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+      "shared_receipt_sha256": "712943ffda87deb349c0b6f4eb8db2913a89dace517e851393271561755cb2c2",
+      "version": "1",
+      "fingerprint": "256524447361a229f8ebada3cdc9303f1df90863a6482b7c7468766d6f04016f"
+    },
+    {
+      "number": 77,
+      "id": 47962,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "df0aed4c566f47f454c62e21ff87431e642724e86043f8aa76da87c3d3f05951"
+    },
+    {
+      "number": 78,
+      "id": 47964,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "417d35af3a8cc694494072c94bc0494e689162dd063e85a247c4f8239df8c082"
+    },
+    {
+      "number": 79,
+      "id": 47966,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "a40718e3ec6fe95857d24e1a1852255bc8019f22145f1ab125e68d4381ee2858"
+    },
+    {
+      "number": 80,
+      "id": 47968,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "5dd25154d025f659d19cb1b90d2efd264ef4194d038ce01586af40bb8aab1f6b"
+    },
+    {
+      "number": 81,
+      "id": 47970,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "acb0fe27cd56f4a492e6c5348eb9d2837695eaa4c4b8dcca46c96fec326aafca"
+    },
+    {
+      "number": 82,
+      "id": 47972,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "6e4ce7622446cdf05744161073d203ce80f03a36b21a45411b02399873e7ce47"
+    },
+    {
+      "number": 83,
+      "id": 47974,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "f9ca1f63a8391a852e046e4ef02d52bc662a97862c47d2d2eb855ce2ff8be087"
+    },
+    {
+      "number": 84,
+      "id": 47976,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "e3d30955f5b1a4d41cf7a4881b6fec90ef2b5aba49d5fe1538eb85fd7df257eb"
+    },
+    {
+      "number": 85,
+      "id": 47978,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "5501fbd66522a0d998469e465c7193a89ec15288539f3597965b31968ae5dc22"
+    },
+    {
+      "number": 86,
+      "id": 47980,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "54175db82df918800f02383699a0918b3aa460a157e73662f6088b7cecb50958"
+    },
+    {
+      "number": 87,
+      "id": 47982,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "bb7d60cce678c1d7be1168effbd116837594d19508ce297ec018dabdf92085f3"
+    },
+    {
+      "number": 88,
+      "id": 47984,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "956f0844b7e3a9d17a30af7a76b2c26f24bb639db2ce3b48a491698d3faef58a"
+    },
+    {
+      "number": 89,
+      "id": 47986,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "b719a9abb2c5ecd86548430ce93085fc3ced68ca1ff68321f8ebfa67d879939e"
+    },
+    {
+      "number": 90,
+      "id": 47988,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "7f375722728f868019021b880f9fdcd106f12824129a4760a6b3fe59f872bd9e"
+    },
+    {
+      "number": 91,
+      "id": 47990,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "1",
+      "fingerprint": "eadcdb58ae620e26a5c5d0b4c488cf406360269773200267db938f4ba13fc18a"
+    },
+    {
+      "number": 92,
+      "id": 47992,
+      "stage": "310",
+      "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+      "shared_receipt_sha256": "9255120c627926b4fb37e6b814a4a942b586a6cbacab77dc3529d4d8cab0f5e7",
+      "version": "2",
+      "fingerprint": "40dcfa2d11a814c5df5190e5eb6101d478b635aad37d83239612a02345fdfe6f"
+    }
+  ],
+  "prior_proof_sha256": "b77db7266da1e63ff40be18d9e643a91b2e98e0e595248e53e60bdf2141cb357",
+  "entries": [
+    {
+      "id": 70500,
+      "number": 25,
+      "action": "revise",
+      "competency": "sumber daya alam",
+      "old": {
+        "id": "70500",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kran masih mengalir setelah tempat cuci tangan tidak dipakai. Tindakan yang menghemat air jika aman dan diizinkan ialah ...",
+        "explanation": "Kran yang ditutup mencegah air mengalir tanpa kebutuhan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "3f772ee8967ec16001c765487c9a9123ecc86c6a052fe56601971b632259cab1",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281994",
+            "question_id": "70500",
+            "option_text": "menambah aliran",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281996",
+            "question_id": "70500",
+            "option_text": "memindahkan sampah ke bak",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281998",
+            "question_id": "70500",
+            "option_text": "membiarkan air terus keluar",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282000",
+            "question_id": "70500",
+            "option_text": "menutup kran",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70500",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pembuat meja memperoleh kayu dari pohon, sedangkan pembuat pot memakai tanah liat. Dalam kegiatan ekonomi, kayu dan tanah liat pada contoh itu berperan sebagai ...",
+      "new_options": [
+        "Barang yang sudah dipakai pembeli.",
+        "Jasa pengiriman hasil produksi.",
+        "Alat pembayaran kepada pekerja.",
+        "Bahan dari sumber daya alam."
+      ],
+      "new_explanation": "Kayu dan tanah liat berasal dari alam dan digunakan sebagai bahan untuk menghasilkan produk.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70502,
+      "number": 26,
+      "action": "revise",
+      "competency": "pemanfaatan kembali",
+      "old": {
+        "id": "70502",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kertas bekas yang satu sisinya masih bersih dapat ...",
+        "explanation": "Pemakaian sisi kosong dapat mengurangi kebutuhan lembar baru.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "0f613cfb36386d33cd2eff92768fdd131ad282c69003fb51e19ede8af07a710b",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "282002",
+            "question_id": "70502",
+            "option_text": "dibuang ke sungai",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282004",
+            "question_id": "70502",
+            "option_text": "dipakai kembali untuk kegiatan yang sesuai",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "282006",
+            "question_id": "70502",
+            "option_text": "selalu langsung dibakar anak",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282008",
+            "question_id": "70502",
+            "option_text": "dicampur ke makanan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70502",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Toko buku menerima barang dalam kardus yang masih bersih dan kuat. Kardus tersebut dapat dipakai kembali untuk menyimpan buku. Manfaat utamanya adalah ...",
+      "new_options": [
+        "Membuat setiap kardus tidak perlu diperiksa lagi.",
+        "Mengurangi kebutuhan membeli kardus baru untuk penyimpanan.",
+        "Memperbanyak jumlah buku di dalam toko secara otomatis.",
+        "Mengubah kardus menjadi uang tanpa transaksi."
+      ],
+      "new_explanation": "Menggunakan kardus yang masih layak dapat menggantikan sebagian kebutuhan wadah penyimpanan baru.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70504,
+      "number": 27,
+      "action": "revise",
+      "competency": "sumber daya terbarukan",
+      "old": {
+        "id": "70504",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Mengapa menanam kembali pohon tidak berarti semua pohon boleh ditebang sesuka hati?",
+        "explanation": "Pemulihan memerlukan waktu dan tidak menghapus kebutuhan menjaga pohon yang ada.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "f91fef202935e29416d60995915f67b299514459bba3a9c84c7badc1de8ba2a1",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "282010",
+            "question_id": "70504",
+            "option_text": "jumlah pohon tidak pernah dapat berkurang",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282012",
+            "question_id": "70504",
+            "option_text": "pohon pengganti memerlukan waktu tumbuh dan lingkungan tetap perlu dijaga",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "282014",
+            "question_id": "70504",
+            "option_text": "semua penebangan pasti menambah pohon dewasa",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282016",
+            "question_id": "70504",
+            "option_text": "bibit langsung sebesar pohon lama",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70504",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Petani menanam bibit pohon buah di kebun. Mengapa bibit itu belum dapat langsung menggantikan hasil buah pohon yang sudah dewasa?",
+      "new_options": [
+        "Bibit selalu menghasilkan lebih banyak buah pada hari penanaman.",
+        "Bibit memerlukan waktu untuk tumbuh hingga mampu menghasilkan buah.",
+        "Semua pohon buah menghasilkan buah terus-menerus sejak disemai.",
+        "Jumlah buah hanya ditentukan oleh banyaknya pot di kebun."
+      ],
+      "new_explanation": "Pohon memerlukan pertumbuhan sebelum mampu berbuah. Menanam bibit mendukung keberlanjutan, tetapi hasilnya tidak langsung menggantikan pohon dewasa.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70506,
+      "number": 28,
+      "action": "revise",
+      "competency": "kebutuhan",
+      "old": {
+        "id": "70506",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Botol minum pribadi yang bersih dan digunakan berulang dapat membantu ...",
+        "explanation": "Wadah berulang dapat mengurangi wadah sekali pakai, tetapi kebersihan dan sumber air tetap diperhatikan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "a16b305ea4c0e004f77cf8cb72671dda489ae9336d1a08bef813f1927e025de5",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "282018",
+            "question_id": "70506",
+            "option_text": "menghapus kebutuhan mencuci botol",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282020",
+            "question_id": "70506",
+            "option_text": "membuat sampah tidak perlu dipilah",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282022",
+            "question_id": "70506",
+            "option_text": "menjamin semua air pasti aman tanpa pemeriksaan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282024",
+            "question_id": "70506",
+            "option_text": "mengurangi kebutuhan wadah minum sekali pakai",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70506",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Seorang anak mempunyai tempat bekal yang bersih dan masih berfungsi. Ia ingin membeli tempat yang sama hanya karena warna baru. Dalam contoh tersebut, pembelian baru lebih tepat disebut ...",
+      "new_options": [
+        "Kebutuhan mendesak untuk mengganti barang rusak.",
+        "Biaya wajib untuk memperbaiki tempat bekal.",
+        "Kegiatan menghasilkan bahan pangan.",
+        "Keinginan tambahan."
+      ],
+      "new_explanation": "Fungsi tempat bekal yang dibutuhkan telah terpenuhi. Keinginan terhadap warna baru adalah tambahan, bukan kebutuhan pengganti barang rusak pada kasus itu.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70508,
+      "number": 29,
+      "action": "revise",
+      "competency": "penggunaan sumber daya",
+      "old": {
+        "id": "70508",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Anak menemukan pipa bocor di sekolah. Bantuan yang sesuai ialah ...",
+        "explanation": "Pelaporan memungkinkan petugas menangani pemborosan dengan aman.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "a7f374025f2b3ea7ef52df967c3b6fded17cae4d3fb3f3e53090a9b39a529de6",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "282026",
+            "question_id": "70508",
+            "option_text": "menutup saluran dengan barang tajam",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282028",
+            "question_id": "70508",
+            "option_text": "menyembunyikan kebocoran",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282030",
+            "question_id": "70508",
+            "option_text": "membongkar sambungan sendiri",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282032",
+            "question_id": "70508",
+            "option_text": "memberi tahu guru atau petugas agar ditangani",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70508",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Lampu ruang penyimpanan toko tetap menyala padahal ruangan kosong dan tidak memerlukan penerangan ketika kosong. Untuk membantu mengurangi pemakaian listrik secara aman, murid yang sedang berkunjung dapat ...",
+      "new_options": [
+        "Mengubah instalasi listrik toko tanpa izin.",
+        "Menambah lampu yang menyala di ruangan kosong.",
+        "Memindahkan kabel dan alat listrik sendiri.",
+        "Mengingatkan pengelola toko mengenai lampu yang masih menyala."
+      ],
+      "new_explanation": "Mengingatkan pengelola mendukung penghematan tanpa menangani peralatan atau sambungan listrik yang bukan tanggung jawab murid.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70510,
+      "number": 30,
+      "action": "revise",
+      "competency": "kebutuhan dan pilihan",
+      "old": {
+        "id": "70510",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Keluarga sepakat mendahulukan air minum aman daripada hiasan baru. Keputusan itu menunjukkan ...",
+        "explanation": "Pilihan mengikuti kebutuhan yang telah ditetapkan dalam konteks keluarga tersebut.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "ddad8584addc8226b7c96bdc385f1f20ae611a19eeb2e4459c91ed20dfe734aa",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "282034",
+            "question_id": "70510",
+            "option_text": "penetapan kebutuhan utama sesuai kesepakatan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "282036",
+            "question_id": "70510",
+            "option_text": "air tidak termasuk kebutuhan",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282038",
+            "question_id": "70510",
+            "option_text": "semua keinginan harus dibeli dahulu",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282040",
+            "question_id": "70510",
+            "option_text": "hiasan selalu lebih mendesak bagi semua keluarga",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70510",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Keluarga memiliki persediaan payung yang masih baik. Sepulang sekolah nanti hujan diperkirakan turun. Pilihan yang langsung memenuhi kebutuhan perlindungan hujan tanpa membeli barang baru adalah ...",
+      "new_options": [
+        "Menggunakan payung yang masih layak.",
+        "Membeli payung baru lalu membuang semua payung lama.",
+        "Membeli hiasan tas sebagai pengganti payung.",
+        "Menukar semua payung dengan buku gambar."
+      ],
+      "new_explanation": "Payung yang masih layak sudah memenuhi fungsi perlindungan dari hujan, sehingga pembelian tambahan tidak diperlukan pada kondisi tersebut.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70512,
+      "number": 55,
+      "action": "revise",
+      "competency": "efisiensi penggunaan",
+      "old": {
+        "id": "70512",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua kegiatan yang sama memakai air. Cara A menghabiskan enam wadah, cara B empat wadah dengan hasil yang dinyatakan sama. Berapa wadah lebih sedikit pada cara B?",
+        "explanation": "Selisih pemakaian 6 − 4 = 2 wadah; hasil sama dinyatakan sebagai bagian kondisi soal.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "912aae417c061a1d625712f2e00d6a9d9e8266f07e04ec694b3423b239e4ad06",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "282042",
+            "question_id": "70512",
+            "option_text": "dua",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "282044",
+            "question_id": "70512",
+            "option_text": "empat",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282046",
+            "question_id": "70512",
+            "option_text": "sepuluh",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282048",
+            "question_id": "70512",
+            "option_text": "enam",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70512",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Satu pengrajin model dapat membuat tiga kotak dengan enam lembar karton. Rancangan kedua menghasilkan tiga kotak yang sama dengan empat lembar. Jika dua kali pesanan tiga kotak dibuat, berapa lembar penghematan dengan rancangan kedua?",
+      "new_options": [
+        "Empat lembar.",
+        "Dua lembar.",
+        "Enam lembar.",
+        "Delapan lembar."
+      ],
+      "new_explanation": "Setiap tiga kotak menghemat 6 − 4 = 2 lembar. Dua pesanan sebanding menghemat 2 × 2 = 4 lembar.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70514,
+      "number": 56,
+      "action": "revise",
+      "competency": "lingkup pemanfaatan",
+      "old": {
+        "id": "70514",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Bahan sisa kegiatan akan dipakai lagi. Pilihan yang mempertimbangkan kegunaan dan keselamatan ialah ...",
+        "explanation": "Pemanfaatan ulang tetap memerlukan penilaian kondisi bahan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "9b3eaa6722f67b567b3cfa61b815793629b9e4e7a6f7152443d67c9dcb47da43",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "282050",
+            "question_id": "70514",
+            "option_text": "memilah bahan yang masih layak dan bersih dengan arahan guru",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "282052",
+            "question_id": "70514",
+            "option_text": "memakai semua sisa tanpa memeriksa",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282054",
+            "question_id": "70514",
+            "option_text": "menyimpan makanan busuk bersama alat",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282056",
+            "question_id": "70514",
+            "option_text": "menganggap semua bahan berlabel bekas pasti aman",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70514",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Sebuah usaha kerajinan menerima 10 lembar karton bekas. Enam masih kuat dan bersih, empat rusak. Pesanan memerlukan delapan lembar layak. Berapa lembar layak tambahan diperlukan agar pesanan dapat dipenuhi?",
+      "new_options": [
+        "Dua lembar.",
+        "Tidak ada tambahan.",
+        "Empat lembar.",
+        "Delapan lembar."
+      ],
+      "new_explanation": "Hanya enam dari 10 dinyatakan layak; kekurangan terhadap kebutuhan delapan adalah dua lembar. Karton rusak tidak dihitung sebagai siap pakai.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70516,
+      "number": 57,
+      "action": "revise",
+      "competency": "kualitas sumber daya",
+      "old": {
+        "id": "70516",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Air tampak jernih dalam wadah tanpa keterangan. Apakah kejernihan saja membuktikan air aman diminum?",
+        "explanation": "Penampilan saja tidak cukup menentukan keamanan air minum.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "66edeb4a369a92014d630d045c9a858fd53fc86d712ca8b1dd699c74ee0a4161",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "282058",
+            "question_id": "70516",
+            "option_text": "tidak, karena semua air jernih pasti beracun",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282060",
+            "question_id": "70516",
+            "option_text": "ya, jika wadahnya besar",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282062",
+            "question_id": "70516",
+            "option_text": "tidak, sumber dan keamanannya perlu dipastikan bersama pendamping",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "282064",
+            "question_id": "70516",
+            "option_text": "ya, semua air jernih dapat langsung diminum",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70516",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dua toko menerima botol air minum yang sama-sama terlihat jernih. Pada satu kiriman, keterangan produk dan pemeriksaan kelayakan telah dicatat; pada kiriman lain belum ada keterangan. Apa yang bisa disimpulkan hanya dari kejernihan?",
+      "new_options": [
+        "Kedua kiriman pasti layak karena warna sama.",
+        "Kiriman tanpa keterangan pasti sama isinya dengan kiriman yang telah diperiksa.",
+        "Kejernihan tidak menentukan apakah kedua kiriman layak diminum.",
+        "Kiriman yang terlihat lebih jernih pasti memiliki izin penggunaan untuk semua orang."
+      ],
+      "new_explanation": "Penampilan adalah satu ciri visual. Kelayakan air minum tidak dapat dipastikan hanya dari kejernihan; informasi sumber dan pemeriksaan yang sesuai tetap diperlukan.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70518,
+      "number": 58,
+      "action": "revise",
+      "competency": "prioritas kebutuhan",
+      "old": {
+        "id": "70518",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dalam daftar contoh, buku diperlukan untuk tugas dan mainan hanya keinginan tambahan. Uang cukup untuk satu barang. Pilihan sesuai tujuan ialah ...",
+        "explanation": "Keputusan mengikuti kebutuhan dan batas uang yang diberikan dalam soal.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "8c9746f7175737229e8afc1e4e0152bb504b38ddf1298f528e2fd49f76123724",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "282066",
+            "question_id": "70518",
+            "option_text": "selalu membeli barang paling menarik",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282068",
+            "question_id": "70518",
+            "option_text": "mendahulukan buku yang diperlukan",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "282070",
+            "question_id": "70518",
+            "option_text": "membeli tanpa melihat kecukupan uang",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282072",
+            "question_id": "70518",
+            "option_text": "mengabaikan tugas karena mainan baru",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70518",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Rena telah memiliki buku tulis yang cukup, tetapi penggaris untuk tugas hari ini rusak dan tidak ada pengganti. Uang yang disiapkan hanya cukup untuk penggaris atau buku bergambar tambahan. Pilihan yang sesuai dengan tujuan menyelesaikan tugas ialah ...",
+      "new_options": [
+        "Membeli buku bergambar karena lebih menarik.",
+        "Mendahulukan penggaris yang dibutuhkan.",
+        "Menyisihkan penggaris dari daftar tanpa mencari pengganti.",
+        "Menganggap semua barang tambahan harus didahulukan."
+      ],
+      "new_explanation": "Tugas memerlukan penggaris, dan tidak ada penggantinya. Buku tulis sudah cukup, sehingga penggaris sesuai prioritas kasus ini.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70520,
+      "number": 59,
+      "action": "revise",
+      "competency": "evaluasi penggunaan sumber daya",
+      "old": {
+        "id": "70520",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Program penggunaan dua sisi kertas ingin mengurangi lembar baru. Data yang paling berkaitan dengan tujuannya ialah ...",
+        "explanation": "Perbandingan pemakaian untuk tugas sebanding membantu menilai pengurangan kertas baru.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "da8b9fe6f49e1759a5595eaf4b52e8408efcafd7edadd821590589fae7777c5e",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "282074",
+            "question_id": "70520",
+            "option_text": "jumlah lembar baru untuk tugas sebanding sebelum dan sesudah program",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "282076",
+            "question_id": "70520",
+            "option_text": "warna kertas favorit saja",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282078",
+            "question_id": "70520",
+            "option_text": "jumlah huruf nama kelas",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282080",
+            "question_id": "70520",
+            "option_text": "waktu bel pulang tanpa data kertas",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70520",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Sebelum memakai kotak berulang, kedai menyiapkan 40 bungkus sekali pakai untuk 40 pesanan. Sesudahnya, kedai menyiapkan 30 bungkus untuk 40 pesanan sejenis. Catatan menyebut setiap bungkus yang dihitung benar-benar digunakan. Apa yang dibuktikan angka itu?",
+      "new_options": [
+        "Penggunaan bungkus sekali pakai dalam 40 pesanan sebanding berkurang sepuluh.",
+        "Semua jenis sampah kedai berkurang tepat sepuluh kilogram.",
+        "Kedai tidak lagi memakai bungkus sekali pakai.",
+        "Jumlah pesanan turun sepuluh."
+      ],
+      "new_explanation": "40−30=10 bungkus sekali pakai lebih sedikit untuk jumlah pesanan yang sama. Data itu tidak mengukur massa semua sampah.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70522,
+      "number": 60,
+      "action": "revise",
+      "competency": "satuan sumber daya",
+      "old": {
+        "id": "70522",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua kelompok mencatat penghematan memakai satuan berbeda. Sebelum menjumlahkan hasil, mereka perlu ...",
+        "explanation": "Penjumlahan memerlukan kesamaan satuan dan cakupan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "e5d18cb6c878ee8344a2470540426867193dcda970ab74d433a1cb72aac36359",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "282082",
+            "question_id": "70522",
+            "option_text": "langsung menjumlahkan semua angka",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282084",
+            "question_id": "70522",
+            "option_text": "memilih angka terbesar saja",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282086",
+            "question_id": "70522",
+            "option_text": "menyamakan satuan serta memastikan hal yang dihitung setara",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "282088",
+            "question_id": "70522",
+            "option_text": "menghapus nama satuan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70522",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Koperasi kelas mencatat penggunaan air untuk proyek: kelompok P memakai 3 botol berisi 500 mL, kelompok Q memakai 2 botol berisi 1 liter. Semua botol dipakai penuh. Berapa total air yang digunakan?",
+      "new_options": [
+        "5 liter.",
+        "2,5 liter.",
+        "3,5 liter.",
+        "5,5 liter."
+      ],
+      "new_explanation": "P memakai 1.500 mL atau 1,5 liter. Q memakai dua liter. Jika kedua satuan disamakan, totalnya 3,5 liter.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70524,
+      "number": 93,
+      "action": "revise",
+      "competency": "produktivitas sumber daya",
+      "old": {
+        "id": "70524",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kelas A menerima sepuluh botol air dan mengembalikan dua botol utuh; dua puluh murid menghabiskan delapan botol lainnya. Kelas B menerima delapan botol, mengembalikan dua utuh, dan delapan murid menghabiskan sisanya. Ukuran semua botol sama. Pernyataan yang tepat tentang air yang benar-benar dipakai ialah ...",
+        "explanation": "A memakai 8 botol untuk 20 murid, rata-rata 0,4 botol; B memakai 6 untuk 8 murid, rata-rata 0,75. Botol yang dikembalikan utuh tidak dihitung sebagai air terpakai.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "a828c3092800b660b80d663c3e98f94d00e124ccd43137b44c6d9d75326ab2fd",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "282090",
+            "question_id": "70524",
+            "option_text": "B lebih banyak secara total, tetapi A lebih banyak rata-rata per murid",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282092",
+            "question_id": "70524",
+            "option_text": "A lebih banyak secara total dan rata-rata per murid",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282094",
+            "question_id": "70524",
+            "option_text": "kedua kelas memakai sama banyak karena sama-sama mengembalikan dua botol",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282096",
+            "question_id": "70524",
+            "option_text": "A lebih banyak secara total, tetapi B lebih banyak rata-rata per murid",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70524",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada model produksi, kelompok P menggunakan 18 lembar untuk membuat 12 kotak, sedangkan Q memakai 16 lembar untuk membuat 8 kotak dengan mutu sama. Jika setiap kelompok mengulang cara masing-masing untuk 24 kotak, siapa memerlukan lebih sedikit lembar dan berapa selisihnya?",
+      "new_options": [
+        "Q, 2 lembar lebih sedikit.",
+        "P, 6 lembar lebih sedikit.",
+        "Q, 12 lembar lebih sedikit.",
+        "P, 12 lembar lebih sedikit."
+      ],
+      "new_explanation": "P memerlukan dua kali 18 = 36 lembar untuk 24 kotak. Q memerlukan tiga kali 16 = 48 lembar. P lebih hemat 12 lembar untuk keluaran setara.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70526,
+      "number": 94,
+      "action": "revise",
+      "competency": "penggunaan bahan optimal",
+      "old": {
+        "id": "70526",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kegiatan memerlukan 42 halaman untuk tulisan, satu tugas pada satu sisi kertas. Dari 18 lembar bekas, 12 masih mempunyai satu sisi kosong dan 6 sudah penuh. Semua sisi kosong itu layak dipakai. Setiap lembar baru menyediakan dua sisi yang dapat digunakan. Berapa lembar baru paling sedikit yang diperlukan jika sisi kosong bekas dipakai dahulu?",
+        "explanation": "Kertas bekas menyediakan 12 halaman, bukan 18 atau 36. Kekurangan 42 − 12 = 30 halaman. Dua halaman per lembar baru berarti 15 lembar; 14 hanya memberi 28 halaman dan belum cukup.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "b66de1e76e6d26c79a5ad5c871258f2dd7f7849df7c51a9eaeb89cb9d39b1a03",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "282098",
+            "question_id": "70526",
+            "option_text": "24 lembar",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282100",
+            "question_id": "70526",
+            "option_text": "21 lembar",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282102",
+            "question_id": "70526",
+            "option_text": "12 lembar",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282104",
+            "question_id": "70526",
+            "option_text": "15 lembar",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70526",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Sebuah kelas memerlukan 33 sisi kertas untuk rancangan. Stoknya 10 lembar bekas dengan tepat satu sisi kosong yang layak, 4 lembar bekas yang kedua sisinya kosong dan layak, serta 6 lembar yang tidak layak. Setiap lembar baru memberi dua sisi. Berapa lembar baru paling sedikit diperlukan jika semua sisi layak bekas didahulukan?",
+      "new_options": [
+        "Tujuh lembar.",
+        "Enam lembar.",
+        "Sembilan lembar.",
+        "Delapan lembar."
+      ],
+      "new_explanation": "Stok bekas memberi 10 + 4×2=18 sisi layak. Masih kurang 33−18=15 sisi. Tujuh lembar baru hanya memberi 14 sisi, sehingga diperlukan delapan lembar.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70528,
+      "number": 95,
+      "action": "revise",
+      "competency": "pembagian sumber daya",
+      "old": {
+        "id": "70528",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua belas bibit sejenis akan dibagikan ke tiga kelompok A, B, dan C tanpa sisa. Masing-masing mendapat sedikitnya dua bibit. A mendapat bilangan genap, B lebih banyak daripada A, dan C lebih banyak daripada B. Berapa pembagian jumlah yang memenuhi semua syarat?",
+        "explanation": "Jika A sedikitnya 4, B sedikitnya 5 dan C sedikitnya 6; jumlah minimal 15, terlalu banyak. Jadi A harus 2. B sedikitnya 3 dan harus kurang dari C=10−B, sehingga B hanya 3 atau 4. Kedua pembagian yang disebut menghabiskan 12 bibit dan memenuhi urutan ketat.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "dc4cd436c186ec324730181b2cb5de2802625eaa08533f0e6aba6c431c3ed47c",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "282106",
+            "question_id": "70528",
+            "option_text": "3 pembagian, termasuk A 2/B 5/C 5",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282108",
+            "question_id": "70528",
+            "option_text": "1 pembagian: A 2/B 4/C 6 saja",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282110",
+            "question_id": "70528",
+            "option_text": "2 pembagian: A 2/B 3/C 7 dan A 2/B 4/C 6",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "282112",
+            "question_id": "70528",
+            "option_text": "4 pembagian, termasuk A 4/B 5/C 3",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70528",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Sembilan belas bibit layak akan dibagi habis kepada tiga kebun model A, B, C. A mendapat tepat dua lebih sedikit dari B; C mendapat tepat tiga lebih banyak dari B. Masing-masing menerima sedikitnya empat. Berapa pembagian yang sesuai?",
+      "new_options": [
+        "A 5, B 7, C 7.",
+        "A 6, B 4, C 9.",
+        "A 4, B 6, C 9.",
+        "A 3, B 5, C 11."
+      ],
+      "new_explanation": "Jika semua mendapat sebanyak B, jumlahnya 3×B. Mengurangi dua dari A dan menambah tiga pada C menghasilkan 3×B+1=19. B=6, sehingga A=4 dan C=9; semuanya sedikitnya empat.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70530,
+      "number": 96,
+      "action": "revise",
+      "competency": "mengukur efek",
+      "old": {
+        "id": "70530",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sebelum program, 20 anak memakai 60 liter air; sesudahnya 10 anak memakai 25 liter untuk kegiatan sebanding. Poster memuat tiga klaim: (1) total sesudah kurang dari separuh total sebelum; (2) pemakaian rata-rata per anak menjadi separuh atau kurang; (3) data itu membuktikan air sesudah aman diminum. Mana yang didukung angka tersebut?",
+        "explanation": "Separuh 60 ialah 30 dan 25 kurang dari 30, maka klaim 1 benar. Rata-rata berubah dari 3 menjadi 2,5 liter per anak, belum menjadi separuh 3 yaitu 1,5. Volume tidak menguji keamanan air, sehingga klaim 3 juga belum didukung.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "05ccd06fff5d98b2adb4f1855e9ccd59595fe466dd8bee8908778b47f18dc75a",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "282114",
+            "question_id": "70530",
+            "option_text": "ketiganya",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282116",
+            "question_id": "70530",
+            "option_text": "hanya klaim 1",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "282118",
+            "question_id": "70530",
+            "option_text": "klaim 1 dan 2",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282120",
+            "question_id": "70530",
+            "option_text": "klaim 2 dan 3",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70530",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Toko P mengubah kemasan. Pada minggu awal 15 pesanan memakai 30 lembar kemasan; minggu berikutnya 24 pesanan memakai 36 lembar. Dua ukuran yang dibandingkan adalah total pemakaian dan rata-rata per pesanan. Laporan mana yang benar?",
+      "new_options": [
+        "Total turun enam dan rata-rata tetap dua.",
+        "Total naik enam lembar, tetapi rata-rata turun dari dua menjadi satu setengah lembar per pesanan.",
+        "Total naik dan rata-rata naik menjadi tiga.",
+        "Total tetap karena pesanan bertambah."
+      ],
+      "new_explanation": "Total meningkat dari 30 ke 36, selisih enam. Rata-rata awal 30/15=2; berikutnya 36/24=1,5. Total dan penggunaan per pesanan dapat bergerak berlawanan.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70532,
+      "number": 97,
+      "action": "revise",
+      "competency": "model persediaan",
+      "old": {
+        "id": "70532",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Stok awal tempat bibit adalah 20. Setiap awal pekan datang 5 bibit layak dari tempat perawatan lain; setelah itu petugas membagikan tepat 7 atau tepat 9 bibit. Selama tiga pekan tidak ada perubahan lain. Agar stok akhir 10, urutan jumlah pembagian yang mungkin ada berapa? Urutan berbeda dihitung berbeda.",
+        "explanation": "Persediaan yang tersedia seluruhnya 20+3×5=35, sehingga harus dibagikan 25. Tiga pembagian 7 memberi 21; tiap penggantian 7 menjadi 9 menambah 2. Diperlukan tepat dua pembagian 9 dan satu 7. Tujuh dapat berada pada pekan pertama, kedua, atau ketiga; stok tidak pernah negatif pada ketiganya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "1cf2487d1403a77d3f5d53c5c3903dfcec256d2e8f3db3d4b95504475d5a6035",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "282122",
+            "question_id": "70532",
+            "option_text": "3 urutan: 7–9–9, 9–7–9, dan 9–9–7",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "282124",
+            "question_id": "70532",
+            "option_text": "4 urutan, termasuk 7–7–9",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282126",
+            "question_id": "70532",
+            "option_text": "2 urutan: 7–9–9 dan 9–9–7 saja",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282128",
+            "question_id": "70532",
+            "option_text": "1 urutan: 9–9–7 saja",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70532",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Kebun model memiliki stok 3 bibit. Pada awal masing-masing dari tiga pekan, datang 4 bibit layak. Sesudah penerimaan setiap pekan, petugas membagikan 3 atau 6 bibit sesuai permintaan. Tidak ada perubahan lain dan stok tidak boleh negatif. Agar stok akhir tepat nol, berapa kemungkinan urutan pembagian selama tiga pekan?",
+      "new_options": [
+        "Dua urutan.",
+        "Satu urutan.",
+        "Tiga urutan.",
+        "Empat urutan."
+      ],
+      "new_explanation": "Total tersedia 3+3×4=15, sehingga pembagian harus terdiri atas dua kali 6 dan sekali 3. Urutan 3–6–6 menghasilkan stok akhir pekan 4, 2, 0; urutan 6–3–6 menghasilkan 1, 2, 0. Urutan 6–6–3 tidak dapat dilakukan karena pada pekan kedua hanya tersedia 1+4=5 bibit sebelum pembagian enam. Jadi dua urutan sah.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70534,
+      "number": 98,
+      "action": "revise",
+      "competency": "pencatatan perubahan stok",
+      "old": {
+        "id": "70534",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kotak A mula-mula berisi 6 bahan bekas layak pakai dan B berisi 4. Dua bahan dipindah dari A ke B. Sesudahnya tiga bahan B diambil untuk karya dan lima bahan baru dimasukkan ke A. Tidak ada perubahan lain. Catatan akhir yang tepat ialah ...",
+        "explanation": "Pemindahan membuat A 4 dan B 6, tanpa mengubah total 10. Pengambilan tiga membuat B 3; tambahan lima membuat A 9. Total akhir 9+3=12, juga cocok dengan 10−3+5. Catatan total saja belum memastikan pembagian tiap kotak benar.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "cf395f61e28922ab2f3cfc849b99ba391ad3ef6531e10242892249b0d41b60c0",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "282130",
+            "question_id": "70534",
+            "option_text": "A 6, B 6; total 12",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282132",
+            "question_id": "70534",
+            "option_text": "A 9, B 3; total 12",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "282134",
+            "question_id": "70534",
+            "option_text": "A 11, B 3; total 14",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282136",
+            "question_id": "70534",
+            "option_text": "A 9, B 5; total 14",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70534",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Gudang bahan P berisi 8 karton layak, Q berisi 11. Empat karton Q dipindah ke P. Kemudian P memakai tiga untuk produksi, Q menerima dua dari pemasok, lalu satu karton P dinyatakan tidak layak lagi. Berapakah stok layak akhir di P dan Q serta jumlahnya?",
+      "new_options": [
+        "P 9, Q 9, total 18.",
+        "P 8, Q 9, total 17.",
+        "P 8, Q 7, total 15.",
+        "P 12, Q 9, total 21."
+      ],
+      "new_explanation": "P menjadi 8+4−3−1=8; Q menjadi 11−4+2=9. Total 17 karton layak, juga sesuai 19−3+2−1=17. Karton yang tidak layak keluar dari hitungan stok layak.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70536,
+      "number": 99,
+      "action": "revise",
+      "competency": "prioritas dan batas",
+      "old": {
+        "id": "70536",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kebun membutuhkan sedikitnya 19 liter air, tetapi petugas membatasi pengambilan paling banyak 20 liter. Tersedia paling banyak dua wadah 5 liter dan empat wadah 3 liter. Setiap wadah yang dipilih diisi penuh sekali; air tidak boleh ditambah dari wadah lain. Rencana mana memenuhi kebutuhan serta batas pengambilan?",
+        "explanation": "Rencana benar menghasilkan 10+9=19 liter. Dua rencana berikut hanya 16 dan 17 liter, sedangkan rencana terakhir 22 melebihi batas. Dengan satu wadah 5 liter, empat wadah 3 liter pun belum cukup; jadi dua wadah 5 liter memang diperlukan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "76db18c907191fa2239b879f9bcf0249213c233f8b7fe5072efd57e4f86f0aa4",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "282138",
+            "question_id": "70536",
+            "option_text": "dua wadah 5 liter dan empat wadah 3 liter",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282140",
+            "question_id": "70536",
+            "option_text": "dua wadah 5 liter dan tiga wadah 3 liter",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "282142",
+            "question_id": "70536",
+            "option_text": "satu wadah 5 liter dan empat wadah 3 liter",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "282144",
+            "question_id": "70536",
+            "option_text": "dua wadah 5 liter dan dua wadah 3 liter",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70536",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Koperasi permainan mendapat 14 kupon. Empat wajib tetap disimpan untuk cadangan. Kebutuhan hari ini sedikitnya enam label. Paket A berisi empat label seharga 6 kupon; paket B dua label seharga 3; C tiga label seharga 5. Paket boleh dibeli berulang. Pilihan biaya paling rendah yang memenuhi kebutuhan dan menjaga cadangan adalah ...",
+      "new_options": [
+        "Dua C saja, minimum 10 kupon.",
+        "Dua kemungkinan minimum: A+B atau tiga B, masing-masing 9 kupon.",
+        "A+C, minimum 11 kupon.",
+        "Dua A, minimum 12 kupon."
+      ],
+      "new_explanation": "Harga A setara dua B, yakni 3 kupon per dua label. C memberi tiga label seharga 5, sehingga lebih mahal per label daripada A atau B. Untuk enam label biaya paling sedikit 9 kupon, dapat dicapai A+B atau tiga B. Sisa 5 kupon, memenuhi cadangan empat.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    },
+    {
+      "id": 70538,
+      "number": 100,
+      "action": "revise",
+      "competency": "pemilihan layanan",
+      "old": {
+        "id": "70538",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tempat isi ulang harus mencakup kelas A, B, dan C dengan air terverifikasi aman serta jalur tidak terhalang. Lokasi P melayani A/B, biaya 4 kupon; Q melayani B/C, 3 kupon; R melayani A/C, 5 kupon. Ketiganya aman dan jalurnya lapang. Lokasi S melayani semua kelas dengan 2 kupon, tetapi sumber airnya belum diperiksa. Gabungan termurah yang sudah memenuhi semua syarat ialah ...",
+        "explanation": "S belum memenuhi syarat verifikasi air. Tak satu pun P/Q/R melayani ketiga kelas sendiri. Ketiga pasang melayani semua kelas, dengan biaya 7, 8, dan 9; P+Q yang termurah. Memilih biaya terkecil tanpa memeriksa syarat air menghasilkan keputusan yang belum layak.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/08-kebutuhan-kegiatan-ekonomi-dan-sumber-daya; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:48",
+        "updated_at": "2026-11-17 05:23:48",
+        "answer_key": null,
+        "fingerprint": "edb20df69d8e11d68b72001df09b8187a798cea60cdb253f84b1b3e928388090",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "282146",
+            "question_id": "70538",
+            "option_text": "Q dan R, 8 kupon",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "282148",
+            "question_id": "70538",
+            "option_text": "P dan R, 9 kupon",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "282150",
+            "question_id": "70538",
+            "option_text": "P dan Q, 7 kupon",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "282152",
+            "question_id": "70538",
+            "option_text": "S saja, 2 kupon",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70538",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dalam model koperasi, desa A, B, dan C memerlukan pengambilan bahan layak. Layanan P mencakup A/B dengan biaya 5 kupon; Q mencakup B/C dengan biaya 4; R mencakup A/C dengan biaya 3 tetapi belum melalui pemeriksaan yang diwajibkan. Layanan S mencakup C saja dengan biaya 2. P, Q, S telah diperiksa. Gabungan termurah yang sudah dapat melayani semua desa adalah ...",
+      "new_options": [
+        "Q dan R, 7 kupon.",
+        "P dan Q, 9 kupon.",
+        "P dan S, 7 kupon.",
+        "Q dan S, 6 kupon."
+      ],
+      "new_explanation": "A hanya dilayani P dari layanan yang sudah diperiksa, sehingga P wajib dipilih. Untuk menjangkau C, S menambah biaya dua, lebih murah daripada Q yang berbiaya empat. P+S mencakup A/B/C dengan biaya tujuh; R belum layak dipilih.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Local economic needs, resource use, efficient production, quality and stock models; explicit constrained decisions; original ID and tier preserved."
+    }
+  ],
+  "alias_sources": []
+}

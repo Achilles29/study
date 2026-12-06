@@ -1,0 +1,328 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "bounded_models": 39,
+  "plan_sha256": "d554278f102a3dc59116ab1dd2ab37724db8e547a8c32b173d30bbed48dbb989",
+  "scope": "40 independent semantic checks; 39 bounded arithmetic, calendar, paper-card and information models; #81 limits of comparison manually checked. No empirical difficulty calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 36962,
+      "key": "D",
+      "answer": "08.48",
+      "reason": "Batas terbesar dari pasangan utuh ialah 10 menit ditambah penataan2, total12, mulai selambatnya08.48.",
+      "bounded_model_result": "48"
+    },
+    {
+      "number": 62,
+      "id": 36964,
+      "key": "A",
+      "answer": "3 asal; A, B, C berasal dari P",
+      "reason": "Tetapkan garis keturunan sumber: A/B/C dari P, D/E dari Q, F dari R, tiga asal.",
+      "bounded_model_result": "(3, ['A', 'B', 'C'])"
+    },
+    {
+      "number": 63,
+      "id": 36966,
+      "key": "A",
+      "answer": "D, meskipun skornya paling rendah; ketiga ciri cocok hanya pada D",
+      "reason": "Biru membuang A, segitiga membuang B, dua lubang membuang C; D sesuai meski skor rendah.",
+      "bounded_model_result": "['D']"
+    },
+    {
+      "number": 64,
+      "id": 36968,
+      "key": "A",
+      "answer": "2 kotak",
+      "reason": "Satu koordinat memiliki tumbukan setiap kolom. Pasangan P/Q unik pada keempat susunan, dua cukup.",
+      "bounded_model_result": "2"
+    },
+    {
+      "number": 65,
+      "id": 36970,
+      "key": "C",
+      "answer": "A dan B",
+      "reason": "A menyangkal merah→bintang dan tanpa bintang→biru; B berbintang biru menyangkal terakhir; dua minimum.",
+      "bounded_model_result": "[(2, ('A', 'B'))]"
+    },
+    {
+      "number": 66,
+      "id": 36972,
+      "key": "D",
+      "answer": "3 atau 5; keduanya membuat P dan Q benar tetapi R salah",
+      "reason": "Pada3 dan5 dua batas benar, exact4 salah; pada4 semua benar, di luar dua salah.",
+      "bounded_model_result": "[3, 5]"
+    },
+    {
+      "number": 67,
+      "id": 36974,
+      "key": "C",
+      "answer": "Rabu ruang B; Q pukul 16.00, P pukul 15.00",
+      "reason": "Hari berubah Rabu, tempat B, waktu dasar15; hanya Q satu jam kemudian16, P tetap15.",
+      "bounded_model_result": "('Rabu', 'B', {'P': 15, 'Q': 16})"
+    },
+    {
+      "number": 68,
+      "id": 36976,
+      "key": "D",
+      "answer": "1 tepat dan selisih total 6",
+      "reason": "Taksiran dan nyata total24; hanya posisi4 sama, besar selisih 1,2,2,0,1 total6.",
+      "bounded_model_result": "(24, 24, 1, 6)"
+    },
+    {
+      "number": 69,
+      "id": 36978,
+      "key": "C",
+      "answer": "4 atau 5; taksiran 6 mustahil dalam aturan itu",
+      "reason": "Tiga pasti plus tepat satu dari pasangan ditambah R opsional memberi 4 atau 5; enam tidak mungkin.",
+      "bounded_model_result": "{4, 5}"
+    },
+    {
+      "number": 70,
+      "id": 36980,
+      "key": "D",
+      "answer": "6 dan 5, atau 7 dan 4; tebakan masih mungkin tetapi belum pasti",
+      "reason": "A>B serta total11 memaksa A≥6; jarak≤3 memaksa A≤7, sehingga (6,5),(7,4).",
+      "bounded_model_result": "[(6, 5), (7, 4)]"
+    },
+    {
+      "number": 71,
+      "id": 36982,
+      "key": "D",
+      "answer": "5",
+      "reason": "Empat benar dapat dipilih sebelum dua salah; kelima harus salah langsung ditemukan, empat belum memenuhi.",
+      "bounded_model_result": "5"
+    },
+    {
+      "number": 72,
+      "id": 36984,
+      "key": "A",
+      "answer": "Pasangan (5,10) dan (8,7) masih mungkin; klaim pasti tidak didukung.",
+      "reason": "Syarat total15 menyisakan (5,10),(8,7); prediksi A>B benar pada satu dan salah pada lainnya.",
+      "bounded_model_result": "[(5, 10, False), (8, 7, True)]"
+    },
+    {
+      "number": 73,
+      "id": 36986,
+      "key": "B",
+      "answer": "B; besok pada pesan Selasa berarti Rabu, sedangkan besok pada Senin berarti Selasa",
+      "reason": "Besok terikat tanggal pembuat catatan, Selasa besok adalah Rabu di B, bukan Senin besok.",
+      "bounded_model_result": "['Tuesday', 'Wednesday']"
+    },
+    {
+      "number": 74,
+      "id": 36988,
+      "key": "A",
+      "answer": "Keduanya salah; Q dan R adalah 4 dan 7 dalam salah satu urutan.",
+      "reason": "Sisa Q/R jumlah11 dan jarak3, pasangan4/7 atau7/4; kedua dugaan 5/6 tidak cocok.",
+      "bounded_model_result": "[(4, 7), (7, 4)]"
+    },
+    {
+      "number": 75,
+      "id": 36990,
+      "key": "D",
+      "answer": "5 masih mungkin, tetapi belum pasti karena total juga dapat 4 atau 6",
+      "reason": "Isi diketahui4, satu ruang dapat 0/1/2, total 4,5,6; lima mungkin tapi tidak pasti.",
+      "bounded_model_result": "[4, 5, 6]"
+    },
+    {
+      "number": 76,
+      "id": 36992,
+      "key": "B",
+      "answer": "(2, 3) atau (3, 2) saja",
+      "reason": "Karena jumlah5 tidak bisa sama banyak, tepat satu laporan berarti A=2 atau B=2, pasangan 2/3,3/2.",
+      "bounded_model_result": "[(2, 3), (3, 2)]"
+    },
+    {
+      "number": 77,
+      "id": 36994,
+      "key": "C",
+      "answer": "P ke B, Q ke C, R tetap A",
+      "reason": "P pindah B, Q pindah B kemudian C, R tetap A; salinan awal tidak mengubah pembaruan.",
+      "bounded_model_result": "{'P': 'B', 'Q': 'C', 'R': 'A'}"
+    },
+    {
+      "number": 78,
+      "id": 36996,
+      "key": "C",
+      "answer": "klaim semua merah sudah salah; klaim sedikitnya satu merah sudah benar",
+      "reason": "Biru yang sudah terlihat menyangkal semua merah, merah yang dilihat membuktikan ada sedikitnya satu.",
+      "bounded_model_result": "{(False, True)}"
+    },
+    {
+      "number": 79,
+      "id": 36998,
+      "key": "D",
+      "answer": "5, 6, atau 7 tepat pada keduanya; 1, 3, atau 5 tepat pada hanya satu",
+      "reason": "Irisan k minimal5 maksimal7, eksklusif15−2k sehingga 5,3,1 secara berpasangan.",
+      "bounded_model_result": "[(5, 5), (6, 3), (7, 1)]"
+    },
+    {
+      "number": 80,
+      "id": 37000,
+      "key": "C",
+      "answer": "Total tinggi akhir sama dengan prediksi, tetapi hanya pertambahan R tepat.",
+      "reason": "Tinggi akhir total21 sama; kenaikan nyata 2,2,2, hanya prediksi R2 cocok.",
+      "bounded_model_result": "(21, 21, [2])"
+    },
+    {
+      "number": 81,
+      "id": 37002,
+      "key": "D",
+      "answer": "Q sudah mempunyai bukti malam; data ini belum membuktikan P lebih baik atau lebih buruk pada foto malam",
+      "reason": "Performa P pada siang tidak menentukan hasil malam; Q punya bukti relevan tetapi urutan kemampuan belum diketahui."
+    },
+    {
+      "number": 82,
+      "id": 37004,
+      "key": "B",
+      "answer": "R",
+      "reason": "P enam dijawab dan paling buruk satu salah, lima pasti benar. R tujuh dijawab, satu salah, enam pasti benar, unggul.",
+      "bounded_model_result": "(6, 'R')"
+    },
+    {
+      "number": 83,
+      "id": 37006,
+      "key": "A",
+      "answer": "6 atau 8; taksiran 7 pasti tidak cocok",
+      "reason": "Irisan 4–8 dan6–9 ialah6–8, genap menyisakan6/8, tujuh tidak mungkin.",
+      "bounded_model_result": "[6, 8]"
+    },
+    {
+      "number": 84,
+      "id": 37008,
+      "key": "B",
+      "answer": "waktu salin C lebih baru tidak membuktikan isi sudah diperbarui; acuan guru terbaru menyebut 5",
+      "reason": "Waktu file C10.00 tidak menetapkan waktu sumber yang dibaca; pembaruan09.30 mengubah nilai sumber.",
+      "bounded_model_result": "(True, 5)"
+    },
+    {
+      "number": 85,
+      "id": 37010,
+      "key": "C",
+      "answer": "3 bulat dan 1 persegi",
+      "reason": "Untuk menjamin semua kemungkinan, siapkan 4 bulat dan 4 persegi; dari stok1/3 perlu tambahan3/1.",
+      "bounded_model_result": "(4, 3, 1)"
+    },
+    {
+      "number": 86,
+      "id": 37012,
+      "key": "C",
+      "answer": "2; jika dua tas pertama tepat, tas ketiga pasti yang salah",
+      "reason": "Satu penyimpangan sebesar minus1 dapat berada salah satu dari tiga; satu cek tepat menyisakan dua; dua cek menentukan.",
+      "bounded_model_result": "([2, 2, 2], 2)"
+    },
+    {
+      "number": 87,
+      "id": 37014,
+      "key": "D",
+      "answer": "kartu merah dan kartu angka 3",
+      "reason": "Implikasi merah→genap hanya dapat gagal pada merah dengan ganjil atau ganjil dengan merah; balik merah dan3.",
+      "bounded_model_result": "[0, 3]"
+    },
+    {
+      "number": 88,
+      "id": 37016,
+      "key": "A",
+      "answer": "P belum terbantah oleh kartu itu, Q sudah terbantah",
+      "reason": "Biru genap melanggar genap→merah, tetapi bukan contoh merah sehingga klaim pertama belum dibantah.",
+      "bounded_model_result": "(True, False)"
+    },
+    {
+      "number": 89,
+      "id": 37018,
+      "key": "A",
+      "answer": "keduanya dapat salah jika nyata 6 atau 9; perbedaan tidak menjamin ada yang benar",
+      "reason": "A/B tepat pada7/8 saja; jumlah6/9 masih mungkin keduanya meleset, tidak ada jaminan satu tepat.",
+      "bounded_model_result": "{(True, False), (False, True), (False, False)}"
+    },
+    {
+      "number": 90,
+      "id": 37020,
+      "key": "A",
+      "answer": "P dan Q seri dua tepat, tetapi P lebih baik pada selisih total 2 dibanding Q 3",
+      "reason": "Keduanya dua tepat, P total besar selisih2, Q3; P menang berdasarkan kriteria kedua.",
+      "bounded_model_result": "[(2, 2), (2, 3)]"
+    },
+    {
+      "number": 91,
+      "id": 37022,
+      "key": "B",
+      "answer": "1 taksiran tepat, 1 klaim selisih tepat",
+      "reason": "Hanya C=5 tepat; selisih A-B tetap2, B-C menjadi1 bukan2, satu dari tiap jenis klaim.",
+      "bounded_model_result": "(1, 1)"
+    },
+    {
+      "number": 92,
+      "id": 37024,
+      "key": "A",
+      "answer": "P 7 dan Q 6 masih diizinkan sehingga Q dapat selesai lebih dahulu; P 5 dan Q 8 juga mungkin sehingga P dapat lebih dahulu",
+      "reason": "Pasangan 7/6 Q dulu,5/8 P dulu, kemungkinan juga seri; rentang tidak menjamin urutan.",
+      "bounded_model_result": "{'P', 'Q', '='}"
+    },
+    {
+      "number": 93,
+      "id": 37026,
+      "key": "D",
+      "answer": "6 atau 8 masih mungkin; tepat satu dari P/Q akan cocok, tetapi belum tahu yang mana",
+      "reason": "Genap di atas5 dan bawah9 ialah6/8; dua tebakan mencakup tepat satu benar.",
+      "bounded_model_result": "[6, 8]"
+    },
+    {
+      "number": 94,
+      "id": 37028,
+      "key": "C",
+      "answer": "A dan C berbintang, B kosong; tebakan model salah",
+      "reason": "Jika B punya bintang, A/C/D kosong memberi total1. Jadi B kosong, A/C masing-masing berbintang dan D kosong.",
+      "bounded_model_result": "[(1, 0, 1, 0)]"
+    },
+    {
+      "number": 95,
+      "id": 37030,
+      "key": "D",
+      "answer": "ketiganya tepat; satu kesalahan saja tidak dapat menjaga jumlah total tetap sama",
+      "reason": "Jika tepat satu angka berubah, jumlah berubah; total sama dengan paling banyak satu salah berarti semua tepat.",
+      "bounded_model_result": "[(3, 4, 5)]"
+    },
+    {
+      "number": 96,
+      "id": 37032,
+      "key": "A",
+      "answer": "3; jika tiga hasil sesuai P barulah ketiga alternatif lain semuanya tersisih",
+      "reason": "Satu alternatif menyimpang pada masing-masing koordinat saja, hanya memeriksa tiga menyingkirkan semua jika cocok.",
+      "bounded_model_result": "3"
+    },
+    {
+      "number": 97,
+      "id": 37034,
+      "key": "B",
+      "answer": "tidak ada satu angka yang memenuhi ketiganya; sedikitnya satu perkiraan batas salah",
+      "reason": "P∩Q={3},P∩R={2},Q∩R={4}, tetapi irisan tiga kosong; setidaknya satu batas tidak sesuai.",
+      "bounded_model_result": "({3}, {2}, {4}, set())"
+    },
+    {
+      "number": 98,
+      "id": 37036,
+      "key": "D",
+      "answer": "6 paket baru, 8 paket dibagikan",
+      "reason": "Sisa15 lembar, tiga Q memakai9, enam lembar membuat tiga P; enam baru dan dua lama=8.",
+      "bounded_model_result": "(6, 8)"
+    },
+    {
+      "number": 99,
+      "id": 37038,
+      "key": "A",
+      "answer": "P 6; Q 5 atau 6; nyatakan bahwa kumpulan berubah dan dipilih dari kesalahan P.",
+      "reason": "Kedua kesalahan P dibuang sehingga enam tepat. Satu salah Q bisa dibuang atau tersisa; Q6 atau5, subset berubah.",
+      "bounded_model_result": "{(6, 6), (6, 5)}"
+    },
+    {
+      "number": 100,
+      "id": 37040,
+      "key": "B",
+      "answer": "apakah jumlah kartunya ganjil?",
+      "reason": "Batas4–6 menyisakan tiga bilangan, hanya5 ganjil; paritas menentukan klaim tepat5.",
+      "bounded_model_result": "[(4, False, False), (5, True, True), (6, False, False)]"
+    }
+  ]
+}

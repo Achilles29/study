@@ -1,0 +1,17 @@
+{
+  "status": "reconciled",
+  "stage": "303",
+  "questions": 100,
+  "questions_revised": 33,
+  "questions_retained": 67,
+  "unrelated_unique_questions_preserved": 73380,
+  "source_rows_exact": 100,
+  "source_csv_sha256": "c253422a061fed901ef828e04ca171b2b62ea27e95a3463310c43315237a0d1e",
+  "new_questions": 0,
+  "limits": [
+    "100 unique IDs, 120 shared rows across two packets; the IPAS04 packet already includes previous 50 shared hits from stage302, no overlap of IDs.",
+    "Editorial difficulty, no empirical Olympiad calibration."
+  ],
+  "shared_source_rows_exact": 120,
+  "shared_source_packets": 2
+}

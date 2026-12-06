@@ -1,1131 +1,1223 @@
-## 1. Mudah
+# Kebugaran dasar — revisi bahasa 4 Desember 2026
 
-Rani suka berjalan santai bersama keluarga dan bermain aktif bersama teman. Kebiasaan bergerak teratur dapat membantu ....
+Pilihan ganda ini melatih pemahaman kebugaran dasar, kesiapan dan variasi gerak, kebutuhan tubuh, keselamatan dan refleksi atas pengamatan. Soal bukan pengukuran kebugaran, nasihat medis, atau target waktu dan intensitas fisik. Praktik mengikuti kesiapan dan bimbingan guru.
 
-A. membuat tubuh tidak perlu beristirahat
-B. menjaga kebugaran tubuh
-C. menggantikan seluruh kebutuhan makan
-D. menjamin tidak akan sakit apa pun
+## 1. Mudah — ID 54842
 
-**Kunci: B.** Aktivitas yang sesuai dan teratur mendukung kebugaran. Manfaat itu tidak berarti tubuh kehilangan kebutuhan istirahat atau makan dan tidak menjadi jaminan bebas semua penyakit.
+Rani senang berjalan bersama keluarga dan bermain di halaman. Apa manfaat kebiasaan bergerak yang sesuai dengan kemampuannya?
 
-## 2. Mudah
+- **A.** Membuat tubuh tidak membutuhkan tidur lagi.
+- **B.** Mendukung kebugaran serta kemampuan tubuh bergerak dalam kegiatan sehari-hari.
+- **C.** Menggantikan seluruh kebutuhan makan dan minum.
+- **D.** Menjamin Rani selalu berhasil dalam setiap permainan.
 
-Sebelum bagian permainan yang lebih aktif, guru mengajak anak bergerak ringan secara bertahap. Bagian ini disebut ....
+**Kunci: B.** Aktivitas yang teratur dan sesuai mendukung kesehatan serta perkembangan gerak. Kebutuhan makan, minum dan istirahat tetap penting.
 
-A. hukuman
-B. perlombaan akhir
-C. pemanasan
-D. waktu tidur
+## 2. Mudah — ID 54844
 
-**Kunci: C.** Pemanasan mempersiapkan tubuh secara bertahap untuk aktivitas yang akan dilakukan. Geraknya dipilih guru sesuai kesiapan dan kegiatan berikutnya.
+Guru mengajak murid menggerakkan tubuh dengan ringan sebelum masuk ke permainan utama. Apa nama bagian kegiatan tersebut?
 
-## 3. Mudah
+- **A.** Penutup.
+- **B.** Istirahat setelah bermain.
+- **C.** Pemanasan.
+- **D.** Refleksi akhir.
 
-Pada diagram rekaan, G berarti waktu gerak dan J berarti jeda. 
+**Kunci: C.** Pemanasan mempersiapkan tubuh secara bertahap untuk aktivitas berikutnya melalui gerak yang sesuai arahan guru.
 
-![Ilustrasi soal](gambar/catatan-sesi.png)
+## 3. Mudah — ID 54846
 
- Kotak 4 pada sesi A berisi ....
 
-A. gerak
-B. bagian yang tidak punya waktu
-C. dua sesi sekaligus
-D. jeda
 
-**Kunci: D.** Kotak keempat baris A bertuliskan J. Jeda tetap mempunyai tempat pada garis waktu meskipun tidak diberi kode gerak.
+![Diagram pengamatan](gambar/catatan-sesi.png)
 
-## 4. Mudah
 
-Toni merasa nyeri saat mencoba gerakan. Sikap yang sesuai ialah ....
+Pada catatan sesi A, bagian keempat berkode J. Menurut keterangan gambar, bagian itu adalah ...
 
-A. menarik sendi lebih kuat agar cepat terbiasa
-B. menahan nyeri agar mendapat pujian
-C. menyembunyikannya lalu menambah beban
-D. berhenti dari gerak itu dan memberi tahu guru
+- **A.** gerak
+- **B.** awal sesi berikutnya
+- **C.** bagian yang tidak dicatat
+- **D.** jeda
 
-**Kunci: D.** Nyeri perlu disampaikan agar orang dewasa dapat membantu menentukan langkah berikut. Nyeri bukan sasaran latihan atau tanda yang harus disembunyikan.
+**Kunci: D.** Kode J berarti jeda. Bagian ini tetap tercatat pada garis waktu, bukan waktu yang hilang.
 
-## 5. Mudah
+## 4. Mudah — ID 54848
 
-Pilihan kegiatan untuk anak sebaiknya mempertimbangkan ....
+Saat mencoba sebuah gerakan, Toni merasakan nyeri. Apa yang harus ia lakukan?
 
-A. hanya prestasi anak lain yang paling kuat
-B. keinginan mengalahkan semua teman secepatnya
-C. usia, kesiapan, kemampuan, dan kesenangannya
-D. hanya alat yang paling berat
+- **A.** Mengganti gerak sendiri tanpa memberi tahu guru mengenai nyeri.
+- **B.** Menunggu sampai kegiatan selesai sebelum menyampaikan keluhan.
+- **C.** Membandingkan hasilnya dengan teman sebelum meminta bantuan.
+- **D.** Berhenti dari gerak itu dengan aman dan memberi tahu guru.
 
-**Kunci: C.** Kegiatan yang sesuai lebih membantu anak ikut dan belajar secara aman. Kemampuan teman lain bukan satu-satunya patokan untuk mengatur tugas setiap anak.
+**Kunci: D.** Keluhan perlu segera disampaikan agar orang dewasa dapat membantu. Nyeri bukan sasaran atau ukuran keberhasilan latihan.
 
-## 6. Mudah
+## 5. Mudah — ID 54850
 
-Di antara kegiatan berikut, yang jelas memuat gerak aktif ialah ....
+Guru akan memilih permainan gerak untuk murid kelas 2. Apa yang perlu dipertimbangkan?
 
-A. duduk menonton permainan sepanjang waktu
-B. bermain kejar tanda dengan aturan aman
-C. tidur siang
-D. membaca buku sambil duduk tanpa jeda gerak
+- **A.** Jenis permainan yang paling sering dilakukan orang dewasa.
+- **B.** Rekor murid tercepat pada permainan lain.
+- **C.** Usia, kemampuan, keamanan dan minat anak.
+- **D.** Banyak alat yang tersedia saja.
 
-**Kunci: B.** Permainan kejar tanda menggunakan gerak tubuh. Membaca dan tidur juga mempunyai manfaat, tetapi bukan contoh bergerak aktif pada pilihan ini.
+**Kunci: C.** Kegiatan perlu sesuai tahap perkembangan dan dapat diikuti anak dengan aman serta menyenangkan.
 
-## 7. Mudah
+## 6. Mudah — ID 54852
 
-Sebelum latihan di halaman, anak dan guru perlu memeriksa ....
+Di waktu luang, empat anak melakukan kegiatan berbeda. Manakah contoh kegiatan aktif melalui gerak tubuh?
 
-A. jumlah huruf dalam nama permainan
-B. permukaan dan ruang gerak yang akan dipakai
-C. hanya warna langit pada gambar buku
-D. nomor urut kelas lain saja
+- **A.** Niko duduk membaca cerita.
+- **B.** Lina berjalan santai bersama keluarganya.
+- **C.** Rani menonton pertunjukan sambil duduk.
+- **D.** Tio tidur siang.
 
-**Kunci: B.** Keadaan permukaan, benda penghalang, ruang dan cuaca berkaitan dengan pilihan kegiatan. Pemeriksaan dilakukan pada tempat nyata yang akan dipakai.
+**Kunci: B.** Berjalan merupakan aktivitas yang melibatkan gerak tubuh. Membaca, menonton, dan tidur juga dapat menjadi kegiatan yang bermanfaat, tetapi bukan contoh gerak aktif pada pilihan ini.
 
-## 8. Mudah
+## 7. Mudah — ID 54854
 
-Kegiatan yang bervariasi berarti ....
+Guru akan mengajak kelompok bergerak di halaman. Sebelum belajar, informasi mana paling berguna untuk memastikan tempat yang sesuai?
 
-A. anak tak perlu memahami aturan
-B. setiap alat harus diganti dengan yang lebih berat
-C. memakai beberapa bentuk gerak yang sesuai, bukan satu tugas yang selalu sama
-D. semua gerak harus dilakukan secepat mungkin
+- **A.** Warna penanda yang paling disukai murid.
+- **B.** Keadaan permukaan, ruang yang tersedia, dan apakah ada benda penghalang.
+- **C.** Jumlah pengamat di luar area kegiatan.
+- **D.** Nama permainan yang dilakukan kelas lain.
 
-**Kunci: C.** Variasi dapat berupa cara bergerak dan bermain yang berbeda sesuai tujuan. Beragam tidak sama dengan selalu lebih berat atau lebih cepat.
+**Kunci: B.** Tempat perlu ditinjau sesuai gerak yang akan dilakukan. Permukaan, ruang, penghalang dan keadaan lingkungan berhubungan dengan keamanan.
 
-## 9. Mudah
+## 8. Mudah — ID 54856
 
-Saat beraktivitas, tubuh tetap perlu cukup cairan. Kebiasaan yang membantu ialah ....
+Selama beberapa pertemuan, murid mencoba berjalan, gerak berirama, serta latihan keseimbangan sesuai contoh guru. Apa yang tampak dari pilihan kegiatan itu?
 
-A. tersedianya air minum dan kesempatan minum sesuai arahan
-B. melarang semua minum sampai anak kesakitan
-C. menganggap bermain membuat tubuh tak membutuhkan air
-D. mengganti minum dengan menambah suara sorakan
+- **A.** Semua tugas mempunyai gerakan yang persis sama.
+- **B.** Satu jenis kemampuan saja yang selalu dipelajari.
+- **C.** Ada variasi pengalaman gerak.
+- **D.** Setiap tugas harus lebih berat daripada sebelumnya.
 
-**Kunci: A.** Air dan kesempatan minum mendukung kebutuhan cairan saat aktivitas. Latihan diatur bersama guru, bukan menjadikan menahan minum sebagai tantangan.
+**Kunci: C.** Berbagai gerak memberi kesempatan mempelajari bentuk keterampilan berbeda. Variasi tidak menuntut kegiatan selalu lebih berat.
 
-## 10. Mudah
+## 9. Mudah — ID 54858
 
-Gerak yang dilakukan dengan tubuh terkendali lebih tepat daripada ....
+Sebelum kegiatan, Lala menyiapkan botol air minum. Apa kebiasaan yang membantu selama aktivitas?
 
-A. memaksa gerak melewati kemampuan sampai nyeri
-B. memperhatikan arahan guru
-C. menjaga ruang dengan teman
-D. menyesuaikan alat sesuai kebutuhan
+- **A.** Air tersedia dan murid dapat minum ketika membutuhkan, sesuai pengaturan guru.
+- **B.** Botol disimpan hanya untuk dilihat setelah kelas pulang.
+- **C.** Minum dicatat tanpa benar-benar menyediakan air.
+- **D.** Air hanya disiapkan untuk murid yang selesai pertama.
 
-**Kunci: A.** Tiga pilihan lain mendukung latihan yang sesuai. Memaksa sampai nyeri tidak menjadi ukuran keberhasilan menjaga kebugaran.
+**Kunci: A.** Minum dan kesempatan beristirahat mendukung kebutuhan tubuh saat beraktivitas, tidak dijadikan hadiah karena hasil tertentu.
 
-## 11. Mudah
+## 10. Mudah — ID 54860
 
-Sesudah bagian aktif, guru memandu pengurangan kegiatan secara bertahap menuju gerak lebih ringan. Tujuannya berkaitan dengan ....
 
-A. menggandakan seluruh beban tiba-tiba
-B. membatalkan semua manfaat gerak sebelumnya
-C. menghapus kebutuhan minum
-D. peralihan menuju akhir aktivitas secara terkendali
 
-**Kunci: D.** Bagian akhir dapat menurunkan intensitas bertahap sesuai arahan. Ini bukan waktu menambah beban mendadak atau mengabaikan kebutuhan tubuh.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-010.png)
 
-## 12. Mudah
 
-Lina perlu menyesuaikan tugas karena baru belajar. Perubahan yang dapat dibahas dengan guru ialah ....
+Guru ingin menilai kemampuan mengakhiri gerak dengan seimbang, bukan siapa yang paling cepat. Catatan mana paling sesuai tujuan?
 
-A. memaksa meniru anak paling terampil tanpa penyesuaian
-B. mengganti bantuan dengan ejekan
-C. bentuk gerak, alat, atau tantangan yang sesuai kesiapan
-D. menghapus seluruh kesempatan belajarnya
+- **A.** Catatan B.
+- **B.** Catatan A.
+- **C.** Catatan C.
+- **D.** Catatan D.
 
-**Kunci: C.** Penyesuaian membantu anak belajar dari tingkat yang dapat diikuti. Bantuan tidak harus berupa penyingkiran dari semua kegiatan.
+**Kunci: A.** B mencatat anak berhenti dengan posisi terkendali. A hanya mencatat waktu, C warna alat, D urutan giliran. Ketiganya tidak langsung menunjukkan keseimbangan saat akhir gerak.
 
-## 13. Mudah
+## 11. Mudah — ID 54862
 
-Catatan aktivitas yang jujur berguna untuk ....
+Sesudah permainan utama, guru memilih gerak lebih ringan sebagai bagian akhir. Tujuan bagian itu adalah ...
 
-A. menjamin semua hasil harus sama dengan teman
-B. menyembunyikan jeda agar tampak lebih kuat
-C. menambah jumlah gerak yang sebenarnya tidak terjadi
-D. mengetahui kegiatan yang benar-benar dilakukan
+- **A.** mengulang bagian paling aktif dari awal
+- **B.** mengganti seluruh tugas yang sudah dilakukan
+- **C.** menilai siapa yang mampu bergerak paling lama
+- **D.** membantu peralihan secara terkendali menuju berakhirnya kegiatan
 
-**Kunci: D.** Catatan menampilkan kejadian yang berlangsung, termasuk jeda. Mengubah catatan demi tampak lebih kuat menghilangkan informasi yang diperlukan untuk meninjau kegiatan.
+**Kunci: D.** Bagian akhir dapat berupa pengurangan kegiatan secara bertahap sesuai arahan dan kondisi murid. Ini bukan perlombaan ketahanan.
 
-## 14. Mudah
+## 12. Mudah — ID 54864
 
-Pada diagram, tiap kotak sama panjang. 
+Dita baru belajar menjaga keseimbangan. Guru memberi pilihan gerak dengan pijakan yang sesuai dan bantuan bila diperlukan. Mengapa pilihan itu tepat?
 
-![Ilustrasi soal](gambar/catatan-sesi.png)
+- **A.** Dita tidak perlu lagi mendapat pengalaman gerak.
+- **B.** Semua murid harus mendapat bentuk bantuan yang sama.
+- **C.** Dita dapat belajar kendali gerak sesuai kesiapan.
+- **D.** Pijakan yang berbeda menghilangkan tujuan keseimbangan.
 
- Sesi B diawali dua kotak G. Artinya bagian awal memuat ....
+**Kunci: C.** Penyesuaian dapat membantu anak memperoleh pengalaman yang sesuai. Tujuan tetap berkaitan dengan kendali dan keseimbangan.
 
-A. dua anak yang wajib berlari
-B. dua bagian waktu gerak
-C. dua bagian waktu jeda
-D. dua kali lebih sehat daripada sesi A
+## 13. Mudah — ID 54866
 
-**Kunci: B.** Kode menggambarkan jenis bagian waktu, bukan jumlah anak atau nilai kesehatan. Dua kotak awal B memang G lalu G.
+Nina mencatat bahwa ia mencoba dua gerak, kemudian beristirahat sesuai kebutuhan. Temannya ingin menghapus bagian istirahat. Apa kegunaan catatan lengkap Nina?
 
-## 15. Mudah
+- **A.** Membuktikan bahwa kegiatan Nina harus sama dengan kegiatan temannya.
+- **B.** Menetapkan hasil yang belum pernah diamati.
+- **C.** Menggantikan semua bimbingan guru.
+- **D.** Membantu meninjau aktivitas dan jeda yang benar-benar terjadi.
 
-Ketika teman belum dapat melakukan satu tugas kebugaran, tanggapan yang mendukung ialah ....
+**Kunci: D.** Catatan lengkap memberi informasi untuk refleksi. Istirahat merupakan bagian yang dapat dicatat tanpa menghapus kegiatan sebelumnya.
 
-A. meminta teman menyembunyikan keluhannya
-B. menyimpulkan teman pasti malas
-C. mengejek agar bergerak lebih keras
-D. memberi semangat dan mengikuti penyesuaian yang dibimbing guru
+## 14. Mudah — ID 54868
 
-**Kunci: D.** Kemampuan serta kesiapan dapat berbeda. Dukungan dan arahan lebih membantu daripada menebak sikap teman dari satu hasil.
 
-## 16. Mudah
 
-Bergerak aktif dapat dilakukan ....
+![Diagram pengamatan](gambar/catatan-sesi.png)
 
-A. melalui permainan dan kegiatan sehari-hari yang sesuai
-B. hanya di tempat yang sangat mahal
-C. hanya bila mendapat medali
-D. hanya saat memakai seragam pertandingan
 
-**Kunci: A.** Aktivitas tidak terbatas pada pertandingan resmi. Bermain dan berjalan dalam rutinitas dapat menjadi kesempatan bergerak sesuai keadaan dan keselamatan.
+Pada sesi B, bagian pertama dan kedua sama-sama berkode G. Apa arti kedua kotak itu?
 
-## 17. Mudah
+- **A.** Dua anak yang sedang melakukan jenis gerak tertentu.
+- **B.** Dua bagian waktu gerak dalam catatan rekaan.
+- **C.** Dua kali ukuran kebugaran dibanding sesi A.
+- **D.** Dua bagian waktu jeda.
 
-Satu catatan rekaan memuat 3 bagian gerak lalu 1 bagian jeda. Banyak bagian seluruhnya ialah ....
+**Kunci: B.** G berarti gerak. Gambar hanya mencatat kategori waktu, bukan jumlah anak, intensitas, atau keadaan kesehatan.
 
-A. 4
-B. 6
-C. 2
-D. 3
+## 15. Mudah — ID 54870
 
-**Kunci: A.** Gerak tiga bagian dan jeda satu bagian sama-sama masuk urutan waktu, jadi 3+1=4. Jeda tidak dihapus dari jumlah bagian.
+Riko belum dapat mengikuti bentuk gerak yang sedang dicontohkan. Ia meminta bimbingan guru. Bagaimana teman dapat mendukung?
 
-## 18. Mudah
+- **A.** Minta Riko mengikuti bentuk yang sama tanpa bantuan.
+- **B.** Tentukan dirinya tidak dapat belajar dari satu percobaan.
+- **C.** Ganti peran Riko menjadi penonton tetap.
+- **D.** Beri ruang dan waktu untuk penyesuaian, serta dukung usahanya.
 
-Sesudah permainan aktif, napas anak dapat lebih cepat daripada saat duduk tenang. Catatan itu ....
+**Kunci: D.** Anak memiliki kesiapan berbeda. Dukungan teman dan arahan guru membantu keterlibatan tanpa memaksa.
 
-A. berarti setiap anak wajib terus mempercepat kegiatan
-B. membuktikan semua anak pasti sakit
-C. membuat keluhan tubuh tidak perlu didengar
-D. dapat menggambarkan respons tubuh terhadap kegiatan, bukan sendirian diagnosis penyakit
+## 16. Mudah — ID 54872
 
-**Kunci: D.** Napas dapat berubah saat aktif. Satu pengamatan tidak dipakai sendiri untuk diagnosis atau memaksa tambahan latihan; rasa tidak nyaman tetap disampaikan kepada orang dewasa.
+Ayu berjalan bersama ayah, membantu merapikan mainan, dan bermain gerak dengan teman. Apa kesamaan kegiatan tersebut?
 
-## 19. Mudah
+- **A.** Ketiganya dapat memberi kesempatan tubuh bergerak.
+- **B.** Ketiganya harus dilakukan sebagai pertandingan.
+- **C.** Ketiganya mempunyai tingkat kesulitan sama untuk setiap anak.
+- **D.** Ketiganya hanya dapat dilakukan di lapangan olahraga.
 
-Bermain pada alat yang rusak dan tidak stabil dapat meningkatkan masalah keselamatan. Sebelum dipakai, alat perlu ....
+**Kunci: A.** Aktivitas fisik juga muncul dalam kehidupan sehari-hari. Bentuknya dapat berbeda dan disesuaikan dengan keadaan.
 
-A. diberi hiasan agar dianggap baik
-B. disembunyikan kerusakannya
-C. dipakai lebih cepat supaya tidak terlihat rusak
-D. diperiksa dan kerusakannya dilaporkan kepada guru
+## 17. Mudah — ID 54874
 
-**Kunci: D.** Kondisi alat berkaitan dengan keselamatan. Hiasan atau kecepatan pemakaian tidak memperbaiki kerusakan.
 
-## 20. Mudah
 
-Untuk mengenali perubahan selama belajar, pembanding yang berguna ialah ....
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-017.png)
 
-A. catatan diri pada tugas dan kondisi yang sebanding
-B. nama regu yang paling panjang
-C. warna kartu yang paling disukai
-D. hanya hasil satu teman pada tugas berbeda
 
-**Kunci: A.** Catatan diri yang sebanding membantu melihat perkembangan pada tugas tertentu. Perbandingan yang mengubah tugas sekaligus sulit dipakai untuk menilai satu perubahan.
+Guru menyiapkan tiga contoh aktivitas. Kartu mana menunjukkan tugas yang paling langsung berkaitan dengan keseimbangan?
 
-## 21. Mudah
+- **A.** Kartu Q.
+- **B.** Kartu P.
+- **C.** Kartu R.
+- **D.** P dan R.
 
-Saat tempat luar tidak sesuai karena hujan deras, kegiatan dapat ....
+**Kunci: A.** Q menunjukkan menjaga posisi tubuh dengan terkendali sesuai contoh guru. P berfokus pada operan bola, R waktu gerak pada ketukan. Satu kegiatan tetap dapat melibatkan beberapa kemampuan.
 
-A. dijadikan lomba siapa berani jatuh
-B. diatur ulang oleh guru pada tempat atau bentuk yang sesuai
-C. dipindah ke jalan kendaraan tanpa pemeriksaan
-D. tetap dipaksakan di permukaan licin tanpa perubahan
+## 18. Mudah — ID 54876
 
-**Kunci: B.** Kondisi lingkungan ikut menentukan kegiatan yang sesuai. Penyesuaian tempat atau bentuk tugas dilakukan dengan pengawasan, bukan mengabaikan bahaya.
+Sesudah permainan, Sari memperhatikan napasnya berbeda dari saat duduk tenang. Apa kesimpulan yang tepat?
 
-## 22. Mudah
+- **A.** Sari pasti lebih bugar daripada semua temannya.
+- **B.** Sari pasti mengalami penyakit karena napasnya berubah.
+- **C.** Perubahan napas menunjukkan Sari harus menambah kegiatan.
+- **D.** Tubuh dapat merespons aktivitas dengan perubahan napas; pengamatan itu bukan diagnosis.
 
-Tugas kebugaran bukan hukuman. Ketika melakukan kesalahan pada permainan, anak perlu ....
+**Kunci: D.** Napas dapat berubah selama aktivitas. Satu catatan tidak menentukan diagnosis atau kemampuan umum; keluhan atau rasa tidak nyaman perlu disampaikan kepada orang dewasa.
 
-A. dipaksa mengangkat teman
-B. dilarang minum agar jera
-C. selalu dihukum gerak sampai kelelahan
-D. mendapat penjelasan atau bimbingan perbaikan yang sesuai
+## 19. Mudah — ID 54878
 
-**Kunci: D.** Umpan balik membantu belajar. Aktivitas fisik yang dipaksakan sebagai hukuman sampai kelelahan atau tanpa kebutuhan dasar tidak mendukung tujuan pembelajaran.
+Saat menyiapkan alat, Arif menemukan simpai retak. Apa yang tepat dilakukan?
 
-## 23. Mudah
+- **A.** Simpan retaknya agar teman dapat memakai giliran berikut.
+- **B.** Gunakan simpai lebih dahulu sebelum melapor.
+- **C.** Tukar dengan teman tanpa menjelaskan kondisinya.
+- **D.** Laporkan kepada guru dan jangan gunakan simpai itu sampai dinyatakan layak.
 
-Dua gerak yang berbeda dapat melatih beberapa kemampuan tubuh. Karena itu satu kegiatan ....
+**Kunci: D.** Kerusakan memengaruhi kelayakan alat. Guru perlu mengetahui kondisi dan menentukan penggantian atau tindakan yang sesuai.
 
-A. tidak boleh diulang pada hari lain
-B. pasti menggantikan semua bentuk gerak lain
-C. harus selalu hanya bermanfaat untuk satu bagian tubuh
-D. dapat mempunyai lebih dari satu manfaat
+## 20. Mudah — ID 54880
 
-**Kunci: D.** Kegiatan dapat mendukung beberapa komponen sekaligus. Itu tidak berarti satu jenis aktivitas sudah menggantikan semua variasi yang bermanfaat.
+Guru ingin Rani meninjau apakah gerak keseimbangannya berubah sejak pertemuan lalu. Data mana yang paling membantu?
 
-## 24. Mudah
+- **A.** Catatan Rani sendiri pada tugas dan kondisi yang sebanding.
+- **B.** Catatan teman pada permainan bola yang berbeda.
+- **C.** Jumlah penonton di kedua pertemuan.
+- **D.** Bentuk alat yang berbeda tanpa catatan gerak.
 
-Pada catatan rekaan,2 kotak gerak diikuti 2 kotak jeda. Banyak kotak gerak ialah ....
+**Kunci: A.** Membandingkan tugas yang sebanding membantu melihat perkembangan tertentu, bukan menentukan nilai seluruh kemampuan diri atau anak lain.
 
-A. 2
-B. 1
-C. 4
-D. 3
+## 21. Mudah — ID 54882
 
-**Kunci: A.** Pertanyaan meminta bagian berkode gerak saja, yaitu dua. Empat merupakan seluruh kotak gerak dan jeda bersama-sama.
+Hujan membuat halaman sekolah licin. Guru ingin murid tetap mendapatkan pengalaman gerak yang sesuai. Apa pilihan yang tepat?
 
-## 25. Mudah
+- **A.** Pertahankan rencana halaman tanpa pemeriksaan ulang.
+- **B.** Guru memilih ruang atau bentuk gerak lain yang aman.
+- **C.** Pindah ke tempat lain tanpa melihat kondisi permukaannya.
+- **D.** Ganti semua tujuan kegiatan menjadi perlombaan waktu.
 
-Sebelum mencoba tugas yang belum dipahami, anak dapat ....
+**Kunci: B.** Keadaan lingkungan dapat berubah. Guru perlu meninjau tempat dan memilih kegiatan yang sesuai keamanan serta kesiapan murid.
 
-A. meniru beban orang dewasa tanpa arahan
-B. meminta penjelasan dan melihat contoh guru
-C. menebak dengan gerak paling kuat
-D. memulai diam-diam di luar pengawasan
+## 22. Mudah — ID 54884
 
-**Kunci: B.** Penjelasan dan contoh membantu memahami cara serta batas tugas. Kekuatan saja tidak menggantikan pemahaman gerak yang sesuai.
+Satu murid salah memahami gerak pada permainan. Guru ingin membantunya belajar. Tindakan yang tepat ialah ...
 
-## 26. Mudah
+- **A.** menahan giliran murid sampai seluruh teman selesai sebagai ukuran kemampuan
+- **B.** mengubah tugas menjadi perlombaan yang tidak terkait kesalahannya
+- **C.** menilai semua usaha murid berdasarkan kekeliruan itu saja
+- **D.** jelaskan kembali petunjuk dan berikan kesempatan mencoba dengan bimbingan
 
-Tugas berjalan mengikuti garis memerlukan perhatian pada ....
+**Kunci: D.** Tujuan pendidikan jasmani adalah belajar gerak dan kebiasaan sehat. Kesalahan ditangani melalui penjelasan dan dukungan, bukan hukuman fisik.
 
-A. keinginan menabrak agar lebih cepat
-B. warna baju anak di luar lapangan
-C. kendali langkah dan keseimbangan sesuai tujuan
-D. jumlah penonton yang menyoraki saja
+## 23. Mudah — ID 54886
 
-**Kunci: C.** Tujuan tugas berkaitan dengan langkah terkendali dan keseimbangan. Kecepatan bukan satu-satunya ukuran, terlebih bila mengganggu keselamatan.
+Naya berjalan di tempat mengikuti irama, sambil mengendalikan keseimbangan. Apa yang dapat dipelajari dari aktivitas ini?
 
-## 27. Mudah
+- **A.** Setiap kegiatan hanya boleh mempunyai satu tujuan.
+- **B.** Mengikuti irama berarti keseimbangan tidak diperlukan.
+- **C.** Kendali tubuh membuat waktu gerak tidak lagi penting.
+- **D.** Gerak dapat melibatkan kemampuan mengikuti ketukan sekaligus menjaga kendali tubuh.
 
-Anak menyukai permainan yang geraknya sesuai dan terasa menyenangkan. Hal itu dapat membantu ....
+**Kunci: D.** Dalam satu kegiatan, beberapa kemampuan dapat digunakan. Fokus penilaian bergantung tujuan yang dijelaskan guru.
 
-A. kemauan untuk terus terlibat dalam kegiatan aktif
-B. menjamin setiap gerak selalu benar tanpa belajar
-C. menghilangkan seluruh aturan keselamatan
-D. membuat istirahat tidak lagi dibutuhkan
+## 24. Mudah — ID 54888
 
-**Kunci: A.** Pengalaman yang menyenangkan dapat mendukung keterlibatan. Aturan, bimbingan, dan istirahat tetap diperlukan.
+Pada catatan kegiatan, Rani selesai mencoba tugas gerak kemudian memilih duduk beristirahat sesuai arahan guru. Bagaimana waktu istirahat itu sebaiknya dicatat?
 
-## 28. Mudah
+- **A.** Sebagai jeda setelah tugas yang sudah dilakukan.
+- **B.** Sebagai kegiatan gerak yang sama seperti sebelumnya.
+- **C.** Sebagai bukti seluruh tugas sebelumnya tidak dilakukan.
+- **D.** Tidak boleh dicatat karena tidak menghasilkan gerak.
 
-Sesudah kegiatan, alat kembali ke tempatnya dan ruang diperiksa. Hal itu membantu ....
+**Kunci: A.** Jeda dan aktivitas merupakan bagian berbeda dari kejadian. Catatan tidak boleh mengubah atau menghapus hasil yang sudah berlangsung.
 
-A. semua hasil latihan otomatis lebih tinggi
-B. menyiapkan tempat yang tertib untuk pemakaian berikut
-C. anak tidak perlu memeriksa alat lagi selamanya
-D. alat bertambah sendiri tanpa dihitung
+## 25. Mudah — ID 54890
 
-**Kunci: B.** Pengembalian dan pemeriksaan mendukung pemakaian selanjutnya. Kegiatan itu tidak membuat alat bertambah atau menjamin hasil kemampuan.
+Seno belum tahu cara melakukan bagian baru dalam tugas gerak. Apa pilihan yang mendukung pembelajaran aman?
 
-## 29. Mudah
+- **A.** Pilih gerak lain tanpa mengetahui tujuannya.
+- **B.** Minta guru menunjukkan contoh dan menjelaskan aturan.
+- **C.** Ikuti gerakan anak lain yang tidak sedang mengerjakan tugas sama.
+- **D.** Mulai sendiri sebelum bagian itu dijelaskan.
 
-Guru mencatat bahwa setiap anak boleh memakai gerak penyesuaian yang sudah diajarkan. Penyesuaian tersebut ....
+**Kunci: B.** Penjelasan dan contoh membuat anak memahami tugas, cara berpartisipasi, dan batas gerak sesuai kesiapan.
 
-A. pasti merupakan kecurangan
-B. membuktikan anak tidak pernah dapat belajar
-C. harus disembunyikan dari pasangan
-D. dapat menjadi bagian sah dari tugas yang dijelaskan
+## 26. Mudah — ID 54892
 
-**Kunci: D.** Jika penyesuaian memang bagian aturan dan dibimbing, pemakaiannya sah. Bentuk yang berbeda tidak otomatis berarti curang atau meniadakan kemampuan belajar.
+Guru mengamati murid berjalan mengikuti garis dengan kendali. Aspek manakah yang terutama diamati?
 
-## 30. Mudah
+- **A.** Banyak penonton yang hadir.
+- **B.** Keras suara aba-aba.
+- **C.** Kendali langkah serta keseimbangan.
+- **D.** Jumlah benda yang dikumpulkan.
 
-Satu kelompok melakukan 2 tugas gerak, kemudian meninjau hasil 1 tugas pengamatan. Jumlah tugas yang disebut dalam urutan itu ialah ....
+**Kunci: C.** Tugas berkaitan dengan kendali tubuh ketika mengikuti garis. Kecepatan atau banyak penonton tidak membuktikan keseimbangan.
 
-A. 4
-B. 2
-C. 3
-D. 1
+## 27. Mudah — ID 54894
 
-**Kunci: C.** Dua tugas gerak dan satu pengamatan menghasilkan tiga tugas. Jenis tugas berbeda tetap dihitung jika pertanyaannya seluruh tugas.
+Rani ingin mencoba permainan gerak yang dapat ia ikuti dan sukai bersama teman. Apa manfaat kegiatan yang menyenangkan?
 
-## 31. Sedang
+- **A.** Dapat mendukung kemauan berpartisipasi secara aktif.
+- **B.** Menjamin Rani tidak perlu mempelajari aturan.
+- **C.** Membuat semua kegiatan sesuai tanpa pemeriksaan.
+- **D.** Menghilangkan kebutuhan jeda dan istirahat.
 
-Diagram menunjukkan dua sesi rekaan. 
+**Kunci: A.** Kesenangan dapat mendukung partisipasi. Bimbingan, keamanan, kebutuhan tubuh dan proses belajar tetap penting.
 
-![Ilustrasi soal](gambar/catatan-sesi.png)
+## 28. Mudah — ID 54896
 
- Banyak kotak gerak pada sesi A dan banyak kotak jedanya ialah ....
+Selesai bermain, Dito melihat dua alat sudah kembali, satu masih di lantai tempat latihan. Apa yang perlu dilakukan bersama guru?
 
-A. 6 gerak dan 8 jeda
-B. 6 gerak dan 2 jeda
-C. 3 gerak dan 2 jeda
-D. 8 gerak dan 2 jeda
+- **A.** Mulai permainan baru sebelum ruang dibereskan.
+- **B.** Kembalikan alat yang tersisa dan periksa ruang sesuai arahan.
+- **C.** Catat seluruh alat telah dikembalikan tanpa pemeriksaan.
+- **D.** Pindahkan alat ke ruang kelompok lain tanpa memberi tahu.
 
-**Kunci: B.** A berisi tiga G di awal dan tiga di akhir, total enam. Dua kotak tengah J. Seluruh delapan kotak bukan delapan kotak gerak.
+**Kunci: B.** Menata alat dan memeriksa tempat membantu menjaga kegiatan berikutnya tetap tertib dan sesuai.
 
-## 32. Sedang
+## 29. Mudah — ID 54898
 
-Pada tugas pertama Rani berhasil berjalan mengikuti garis dengan tenang. Pada tugas kedua ia memilih tantangan yang sedikit lebih panjang dengan arahan guru. Prinsip yang tampak ialah ....
+Guru memberi dua pilihan cara menyelesaikan gerak sesuai kemampuan murid. Nia memakai salah satu pilihan yang diizinkan. Apakah pilihan tersebut sah?
 
-A. hasil tugas pertama tidak perlu diamati
-B. peningkatan tantangan bertahap dari kemampuan yang sudah dapat diikuti
-C. panjang garis sendirian menjamin semua kemampuan meningkat
-D. semua anak harus langsung memilih tugas tersulit
+- **A.** Tidak, setiap murid harus memiliki bentuk gerak yang persis sama.
+- **B.** Tidak, penyesuaian hanya berlaku setelah kegiatan selesai.
+- **C.** Ya, tetapi hasilnya tidak boleh dicatat sama sekali.
+- **D.** Ya, karena termasuk bentuk tugas yang dijelaskan guru.
 
-**Kunci: B.** Tantangan berkembang dari tingkat yang sudah dapat diikuti. Ini berbeda dari langsung memaksakan tugas tertinggi atau menganggap satu ukuran sebagai jaminan semua perkembangan.
+**Kunci: D.** Penyesuaian yang telah disepakati dapat menjadi bagian sah dari pembelajaran. Catatan dapat mencantumkan bentuk tugas untuk memahami hasilnya.
 
-## 33. Sedang
+## 30. Mudah — ID 54900
 
-Dua catatan rekaan: A bergerak 3 bagian, jeda 1, bergerak 2; B bergerak 2, jeda 2, bergerak 3. Perbandingan waktu geraknya ialah ....
 
-A. B lebih banyak karena totalnya 7
-B. sama-sama 5 bagian, meskipun letak dan banyak jeda berbeda
-C. A lebih banyak karena dimulai 3
-D. A tidak mempunyai waktu gerak setelah jeda
 
-**Kunci: B.** Gerak A 3+2=5, B 2+3=5. Total seluruh bagian A 6, B 7, tetapi perbedaan waktu jeda tidak mengubah jumlah gerak yang dijumlahkan pada pertanyaan.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-030.png)
 
-## 34. Sedang
 
-Tugas meminta 4 alat lunak siap dipakai. Ada 6 alat, tetapi 3 perlu dipisahkan karena rusak. Tambahan alat layak paling sedikit ialah ....
+Guru ingin murid belajar menjaga kendali melalui gerak sesuai kemampuan dan arahan, dengan kesempatan menyampaikan kebutuhan bantuan. Pilihan kegiatan manakah yang paling sesuai?
 
-A. 1 alat
-B. 3 alat
-C. 2 alat
-D. 0 alat
+- **A.** Pilihan P.
+- **B.** Pilihan Q.
+- **C.** Pilihan R.
+- **D.** Pilihan S.
 
-**Kunci: A.** Yang layak 6−3=3. Untuk mencapai empat perlu satu tambahan layak. Alat rusak tidak dihitung sekadar karena masih ada di tempat penyimpanan.
+**Kunci: C.** R menyediakan gerak sesuai kemampuan, arahan, dan kesempatan menyampaikan kebutuhan. Pilihan lain belum memenuhi salah satu unsur. Tujuan kebugaran dasar bukan perbandingan siapa paling kuat atau cepat.
 
-## 35. Sedang
+## 31. Sedang — ID 54902
+
+
+
+![Diagram pengamatan](gambar/catatan-sesi.png)
+
+
+Pencatat sesi A menulis bahwa seluruh delapan kotak adalah waktu gerak. Catatan yang sesuai dengan gambar ialah ...
+
+- **A.** delapan bagian gerak tanpa jeda
+- **B.** enam bagian gerak dan dua bagian jeda
+- **C.** tiga bagian gerak dan lima bagian jeda
+- **D.** dua bagian gerak dan enam bagian jeda
+
+**Kunci: B.** Sesi A memiliki G pada1,2,3,6,7,8 serta J pada4,5. Jadi ada enam gerak dan dua jeda. Ini kategori pada rekaman, bukan ukuran kebugaran.
+
+## 32. Sedang — ID 54904
+
+Rani sudah dapat melakukan gerak keseimbangan yang dibimbing guru. Ia ingin mencoba variasi lain. Apa rencana paling tepat?
+
+- **A.** Langsung ganti seluruh bentuk gerak berdasarkan rekor anak lain.
+- **B.** Diskusikan variasi yang masih sesuai kesiapan, lalu tinjau kendali dan kenyamanan bersama guru.
+- **C.** Ulangi hanya jenis gerak yang sama selamanya tanpa membahas pilihan baru.
+- **D.** Pilih variasi berdasarkan jumlah alat terbanyak.
+
+**Kunci: B.** Perkembangan gerak dapat dilakukan melalui variasi yang sesuai kemampuan dan diamati dengan bimbingan. Tidak ada keharusan meningkatkan beban atau mencapai rekor.
+
+## 33. Sedang — ID 54906
+
+Dua rekaman aktivitas masing-masing menunjukkan lima bagian gerak. Rekaman P memuat satu jeda, Q dua jeda. Pengamat ingin menyatakan anak pada P pasti lebih bugar. Apa kekurangan simpulannya?
+
+- **A.** P dan Q tidak pernah bergerak karena terdapat jeda.
+- **B.** Jumlah gerak dan jeda hanya menggambarkan rekaman, bukan bukti tunggal kebugaran seluruh tubuh.
+- **C.** Jumlah aktivitas P selalu lebih banyak daripada Q.
+- **D.** Anak yang memilih jeda lebih banyak pasti gagal belajar.
+
+**Kunci: B.** Keduanya memiliki jumlah bagian gerak sama, tetapi susunan jeda berbeda. Catatan tersebut tidak berisi ukuran kesehatan, kemampuan umum atau kondisi tiap anak.
+
+## 34. Sedang — ID 54908
+
+
+
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-034.png)
+
+
+Kelompok memerlukan empat alat lunak layak. Di tempat penyimpanan terdapat enam, tetapi kartu pemeriksaan menunjukkan hanya tiga yang layak. Apa keputusan yang benar?
+
+- **A.** Minta satu alat pengganti layak dan pisahkan alat yang belum layak sesuai arahan guru.
+- **B.** Mulai dengan empat alat apa pun karena jumlah seluruhnya enam.
+- **C.** Gunakan tiga alat yang belum layak sehingga alat layak tersimpan.
+- **D.** Hitung empat alat tersedia dengan memasukkan satu yang belum diperiksa.
+
+**Kunci: A.** Tiga alat layak belum mencukupi empat. Satu alat layak tambahan memenuhi kebutuhan tanpa menggunakan alat yang belum diperbolehkan.
+
+## 35. Sedang — ID 54910
 
 Dua anak mendapat jumlah giliran sama. Pada satu giliran, alat A terlalu berat untuk anak pertama, alat B sudah disesuaikan untuk anak kedua. Apakah jumlah giliran sama saja membuktikan tugas sama-sama sesuai?
 
-A. ya; alat lebih berat selalu lebih baik untuk anak pertama
-B. tidak; anak kedua harus kehilangan seluruh gilirannya
-C. ya; jumlah giliran menghapus semua perbedaan alat
-D. tidak; kesesuaian alat dan kesiapan juga perlu dinilai
+- **A.** ya; alat lebih berat selalu lebih baik untuk anak pertama
+- **B.** tidak; anak kedua harus kehilangan seluruh gilirannya
+- **C.** ya; jumlah giliran menghapus semua perbedaan alat
+- **D.** tidak; kesesuaian alat dan kesiapan juga perlu dinilai
 
 **Kunci: D.** Kesempatan dihitung bukan hanya dari jumlah. Alat yang sesuai dan kemampuan ikut tugas juga penting, sehingga jumlah giliran sama tidak otomatis membuktikan kesesuaian kondisi.
 
-## 36. Sedang
+## 36. Sedang — ID 54912
 
-Pada diagram, sesi A dan B memakai 8 kotak sama panjang. 
 
-![Ilustrasi soal](gambar/catatan-sesi.png)
 
- Pernyataan yang benar ialah ....
+![Diagram pengamatan](gambar/catatan-sesi.png)
 
-A. jumlah gerak sama, tetapi pembagian jedanya berbeda
-B. A geraknya lebih singkat karena mempunyai dua blok gerak
-C. B geraknya lebih lama karena memiliki tiga blok gerak
-D. semua kotak kedua sesi sama urutannya
 
-**Kunci: A.** A dua blok tiga, B tiga blok dua, keduanya enam G. A dua J bertetangga, B dua J terpisah. Banyak blok tidak sama dengan jumlah seluruh kotak gerak.
+Nina membandingkan sesi A dan B. Ia melihat B mempunyai lebih banyak blok gerak. Apakah jumlah keseluruhan bagian geraknya juga lebih banyak?
 
-## 37. Sedang
+- **A.** Tidak; keduanya memiliki enam G, tetapi letak jeda berbeda.
+- **B.** Ya; tiga blok gerak selalu lebih lama daripada dua blok.
+- **C.** Tidak; kedua sesi memiliki susunan G dan J yang sama.
+- **D.** Ya; B mempunyai delapan G sedangkan A enam.
+
+**Kunci: A.** A memiliki dua blok tiga G, B tiga blok dua G. Keduanya enam G dan dua J, tetapi J pada A berdampingan, J pada B terpisah. Diagram tidak menentukan siapa lebih bugar.
+
+## 37. Sedang — ID 54914
 
 Pengamat ingin membandingkan tugas keseimbangan sebelum dan sesudah beberapa pertemuan. Pembanding yang lebih jelas ialah ....
 
-A. tugas pendek dahulu, tugas berbeda yang jauh lebih sulit kemudian
-B. hasil yang ditulis sama tanpa melakukan tugas
-C. tugas dan keadaan alat sebanding pada dua pengamatan
-D. anak berbeda pada tempat dan alat berbeda
+- **A.** tugas pendek dahulu, tugas berbeda yang jauh lebih sulit kemudian
+- **B.** hasil yang ditulis sama tanpa melakukan tugas
+- **C.** tugas dan keadaan alat sebanding pada dua pengamatan
+- **D.** anak berbeda pada tempat dan alat berbeda
 
 **Kunci: C.** Kondisi sebanding membantu meninjau perubahan pada tugas yang sama. Jika banyak hal berbeda, penyebab perbedaan hasil lebih sulit dipisahkan.
 
-## 38. Sedang
+## 38. Sedang — ID 54916
 
-Pada sesi rekaan 6 bagian,2 bagian adalah jeda dan sisanya gerak. Banyak bagian gerak serta bagian keseluruhan ialah ....
+Pengamat mencatat enam bagian kegiatan kelas. Empat terlihat sebagai gerak; pada dua bagian lain kamera tidak merekam. Bolehkah dua bagian itu langsung ditulis sebagai jeda?
 
-A. 2 gerak dari 6 bagian
-B. 4 gerak dari 4 bagian
-C. 4 gerak dari 6 bagian
-D. 6 gerak dari 8 bagian
+- **A.** Ya; bagian tanpa rekaman selalu berarti murid beristirahat.
+- **B.** Ya; jumlah enam membuat sisa dua pasti jeda meski aturan tidak menyebutnya.
+- **C.** Tidak; tandai belum teramati dan periksa bukti tambahan.
+- **D.** Tidak; dua bagian harus dihitung gerak karena kelas sedang PJOK.
 
-**Kunci: C.** Enam sudah meliputi gerak dan jeda. Kurangi dua jeda memberi empat gerak, bukan menambahkan jeda lagi pada total.
+**Kunci: C.** Tidak terlihat berbeda dari tidak bergerak. Catatan perlu membedakan kejadian yang sudah diamati dan yang masih belum diketahui.
 
-## 39. Sedang
+## 39. Sedang — ID 54918
 
 Riko berhasil 3 dari 4 kesempatan tugas A. Sita berhasil 3 dari 6 kesempatan tugas yang sama. Data yang pasti sama pada keduanya ialah ....
 
-A. seluruh urutan hasil setiap percobaan
-B. jumlah kesempatan, bukan keberhasilan
-C. seluruh kemampuan pada semua tugas
-D. jumlah keberhasilan, bukan jumlah kesempatan
+- **A.** seluruh urutan hasil setiap percobaan
+- **B.** jumlah kesempatan, bukan keberhasilan
+- **C.** seluruh kemampuan pada semua tugas
+- **D.** jumlah keberhasilan, bukan jumlah kesempatan
 
 **Kunci: D.** Keduanya mencatat tiga keberhasilan. Kesempatan empat dan enam berbeda; data tidak menyatakan urutan hasil maupun kemampuan di semua tugas.
 
-## 40. Sedang
+## 40. Sedang — ID 54920
 
-Rencana tugas memuat persiapan, bagian aktif, lalu akhir yang lebih ringan. Anak langsung memulai bagian aktif tanpa persiapan. Bagian urutan yang perlu dilengkapi ialah ....
 
-A. menambah bagian aktif agar persiapan tidak diperlukan
-B. menghapus bagian akhir dan persiapan sekaligus
-C. akhir ringan sebelum semua persiapan sebagai pengganti
-D. persiapan sebelum bagian aktif
 
-**Kunci: D.** Bagian yang terlewat adalah persiapan. Menambah aktivitas utama tidak mengembalikan langkah yang seharusnya terjadi sebelum bagian itu.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-040.png)
 
-## 41. Sedang
+
+Guru merencanakan persiapan ringan, permainan utama, lalu bagian akhir yang terkendali. Dari catatan tiga tahap, bagian apa tidak tercatat sebelum permainan utama?
+
+- **A.** Permainan utama.
+- **B.** Bagian akhir.
+- **C.** Refleksi setelah seluruh kegiatan.
+- **D.** Persiapan ringan.
+
+**Kunci: D.** Catatan dimulai pada permainan utama. Guru belum melihat bagian persiapan sebelum aktivitas itu. Penilaian perlu meninjau kembali tahap awal.
+
+## 41. Sedang — ID 54922
 
 Satu hasil menunjukkan anak lebih cepat pada tugas pendek, tetapi kurang terkendali ketika berhenti. Penilaian yang memisahkan dua aspek ialah ....
 
-A. kurang terkendali berarti anak tidak pernah bergerak lebih cepat
-B. kendali berhenti tidak berkaitan dengan tugas sama sekali
-C. kecepatan pada catatan itu meningkat; kendali berhenti masih perlu dibimbing
-D. lebih cepat membuktikan semua bagian sudah sesuai
+- **A.** kurang terkendali berarti anak tidak pernah bergerak lebih cepat
+- **B.** kendali berhenti tidak berkaitan dengan tugas sama sekali
+- **C.** kecepatan pada catatan itu meningkat; kendali berhenti masih perlu dibimbing
+- **D.** lebih cepat membuktikan semua bagian sudah sesuai
 
 **Kunci: C.** Kecepatan dan kendali dapat berubah berbeda. Mencatat satu kemajuan tidak menghapus aspek lain yang belum sesuai, dan kekurangan tidak menghapus kejadian geraknya.
 
-## 42. Sedang
+## 42. Sedang — ID 54924
 
-Empat regu masing-masing membutuhkan 2 penanda pada waktu yang sama. Sekolah mempunyai 6 penanda layak. Kekurangan penanda ialah ....
+Empat regu membutuhkan dua penanda layak setiap regu. Sekolah mempunyai enam penanda layak. Guru ingin tiap regu tetap mendapat pengalaman tanpa berbagi alat yang sedang dipakai. Dua alat tambahan belum dipastikan layak. Apa rencana yang tepat?
 
-A. 1
-B. 4
-C. 2
-D. 6
+- **A.** Pakai delapan alat dengan memasukkan dua yang belum diperiksa.
+- **B.** Catat delapan alat layak karena tersedia enam dan dua alat lain.
+- **C.** Atur giliran sehingga tidak melebihi enam alat layak, lalu periksa alat lain bila diperlukan.
+- **D.** Hanya tiga regu mendapat pengalaman sepanjang pelajaran.
 
-**Kunci: C.** Empat regu memakai 4×2=8 penanda, sedangkan tersedia enam. Kekurangan dua. Kata bersamaan berarti penanda belum dapat dipakai ulang antarregu pada saat itu.
+**Kunci: C.** Pengaturan bergiliran menjaga kebutuhan alat tanpa memakai yang belum layak. Kesempatan kelompok lain tetap dapat diberikan sesudah alat tersedia.
 
-## 43. Sedang
+## 43. Sedang — ID 54926
 
-Guru menulis 3 gerak ringan pada kartu. Anak diminta menjalankannya satu per satu tanpa mengulang. Sesudah gerak kedua selesai, jumlah gerak yang belum dilakukan ialah ....
+Guru menyiapkan tiga contoh gerak berbeda. Setelah mencoba dua, Lina belum memahami contoh ketiga. Temannya menganggap Lina harus langsung mencoba sendiri karena dua gerak sudah berhasil. Apa tanggapan yang tepat?
 
-A. 5
-B. 3
-C. 1
-D. 2
+- **A.** Dua keberhasilan membuktikan Lina sudah memahami setiap contoh.
+- **B.** Lina tidak perlu mencoba gerak lain sepanjang tahun.
+- **C.** Keberhasilan dua gerak tidak menggantikan kebutuhan penjelasan untuk gerak ketiga.
+- **D.** Gerak ketiga dianggap berhasil karena jumlah contoh tiga.
 
-**Kunci: C.** Tiga gerak dijadwalkan, dua sudah dilakukan. Sisa satu. Jumlah gerak yang telah dilaksanakan tidak ditambahkan lagi sebagai sisa.
+**Kunci: C.** Setiap bentuk gerak dapat mempunyai petunjuk berbeda. Sebelum mencoba bagian baru, pemahaman serta kesiapan perlu dipastikan.
 
-## 44. Sedang
+## 44. Sedang — ID 54928
 
 Catatan rekaan menunjukkan 6 kotak total, tetapi pencatat menulis 4 gerak dan 3 jeda. Yang perlu dilakukan ialah ....
 
-A. menambah jumlah gerak tanpa melihat rekaman
-B. langsung menyatakan seluruh kotak pasti gerak
-C. menganggap semua angka cocok karena ada gerak dan jeda
-D. mencocokkan ulang karena 4+3 tidak sama dengan 6
+- **A.** menambah jumlah gerak tanpa melihat rekaman
+- **B.** langsung menyatakan seluruh kotak pasti gerak
+- **C.** menganggap semua angka cocok karena ada gerak dan jeda
+- **D.** mencocokkan ulang karena 4+3 tidak sama dengan 6
 
 **Kunci: D.** Dua jenis bagian harus menjumlah ke total jika setiap kotak hanya salah satu.4+3=7, bertentangan dengan total enam; perlu bukti untuk menemukan catatan yang salah, bukan menebak angkanya.
 
-## 45. Sedang
+## 45. Sedang — ID 54930
 
 Kegiatan bersama pindah dari luar ke ruang yang lebih kecil. Bentuk gerak luas tidak lagi sesuai. Perbaikan yang tetap mempertahankan tujuan bergerak terkendali ialah ....
 
-A. menyesuaikan luas gerak dan susunan peserta dengan guru
-B. memaksakan lintasan luar tanpa mengukur ruang
-C. menganggap semua aktivitas di dalam harus selalu duduk tanpa gerak
-D. membolehkan benturan karena tempatnya sempit
+- **A.** menyesuaikan luas gerak dan susunan peserta dengan guru
+- **B.** memaksakan lintasan luar tanpa mengukur ruang
+- **C.** menganggap semua aktivitas di dalam harus selalu duduk tanpa gerak
+- **D.** membolehkan benturan karena tempatnya sempit
 
 **Kunci: A.** Ruang memengaruhi pengaturan kegiatan. Bentuk yang lebih kecil atau susunan lain dapat dipilih agar tujuan tetap dapat diikuti dengan aman.
 
-## 46. Sedang
+## 46. Sedang — ID 54932
 
 A memakai tugas penyesuaian yang dibolehkan, B memakai tugas awal. A 2 kali berhasil, B 3 kali. Kesimpulan yang sesuai ialah ....
 
-A. A harus dianggap tidak mencoba karena tugasnya disesuaikan
-B. B pasti lebih bugar dalam semua hal
-C. hasil tugas masing-masing boleh dicatat, tetapi jenis tugas berbeda perlu diperhatikan dalam perbandingan
-D. kedua hasil harus diubah menjadi sama
+- **A.** A harus dianggap tidak mencoba karena tugasnya disesuaikan
+- **B.** B pasti lebih bugar dalam semua hal
+- **C.** hasil tugas masing-masing boleh dicatat, tetapi jenis tugas berbeda perlu diperhatikan dalam perbandingan
+- **D.** kedua hasil harus diubah menjadi sama
 
 **Kunci: C.** Dua hasil menggambarkan tugas yang dijalankan. Perbedaan bentuk dan tantangan membuat kesimpulan kemampuan umum tidak cukup hanya dari jumlah keberhasilan.
 
-## 47. Sedang
-
-Pada diagram sesi B, bagian gerak setelah jeda pertama berlangsung .... 
-
-![Ilustrasi soal](gambar/catatan-sesi.png)
+## 47. Sedang — ID 54934
 
 
 
-A. 6 kotak tanpa jeda lagi
-B. 1 kotak sebelum jeda berikut
-C. 3 kotak sebelum jeda berikut
-D. 2 kotak sebelum jeda berikut
+![Diagram pengamatan](gambar/catatan-sesi.png)
 
-**Kunci: D.** Jeda pertama B di kotak 3. Gerak berikut kotak 4/5, lalu jeda lagi 6. Jadi blok setelah jeda pertama panjangnya dua kotak, bukan seluruh enam kotak gerak B.
 
-## 48. Sedang
+Pada sesi B, pengamat ingin meninjau bagian dari jeda pertama sampai awal jeda kedua, termasuk kedua jedanya. Nomor kotak mana yang perlu dilihat?
 
-Bermain dengan variasi jalan, langkah di tempat, dan tugas keseimbangan dapat ....
+- **A.** 1 sampai 3.
+- **B.** 4 sampai 8.
+- **C.** 6 sampai 8.
+- **D.** 3 sampai 6.
 
-A. menghapus perlunya contoh dan arahan
-B. menjamin semua kemampuan sama tinggi setelah satu percobaan
-C. memberi pengalaman gerak berbeda sesuai tujuan dan kemampuan
-D. membuat semua anak harus memakai tantangan tertinggi
+**Kunci: D.** Jeda pertama B berada pada3, jeda kedua pada6, dengan gerak4 dan5 di antaranya. Rentang3–6 mencakup kejadian yang diminta; bukan rencana jeda fisik.
 
-**Kunci: C.** Variasi memberi pengalaman beberapa bentuk gerak. Manfaat belajar tetap membutuhkan bimbingan dan tidak dijanjikan sama pada semua anak setelah satu percobaan.
+## 48. Sedang — ID 54936
 
-## 49. Sedang
+Pada tiga kartu kegiatan, P berjalan mengikuti irama, Q mengendalikan posisi saat berhenti, R mengirim dan menerima bola lunak. Mengapa guru memilih lebih dari satu bentuk?
 
-Dua sesi total sama panjang. Sesi P memuat 5 bagian gerak dan 3 jeda. Q memuat 6 gerak dan 2 jeda. Pernyataan yang sesuai ialah ....
+- **A.** Setiap kartu pasti hanya melatih satu bagian tubuh.
+- **B.** Ketiga kartu mempunyai tingkat sulit sama bagi semua anak.
+- **C.** Murid memperoleh pengalaman waktu gerak, keseimbangan dan koordinasi yang berbeda.
+- **D.** Dengan tiga kartu, guru dapat mengabaikan kesiapan tiap murid.
 
-A. Q lebih panjang seluruhnya karena lebih banyak gerak
-B. P lebih satu bagian gerak, Q lebih satu jeda
-C. gerak keduanya sama karena totalnya 8
-D. Q lebih satu bagian gerak, P lebih satu bagian jeda
+**Kunci: C.** Variasi kegiatan memberi kesempatan mempelajari beberapa kemampuan gerak. Tiap tugas dapat melibatkan lebih dari satu kemampuan serta memerlukan penyesuaian.
 
-**Kunci: D.** Total keduanya delapan. Di dalam total yang sama, Q enam G lebih satu dari P lima, sedangkan P tiga J lebih satu dari Q dua. Jumlah seluruh waktu tidak menentukan isi bagiannya sama.
+## 49. Sedang — ID 54938
 
-## 50. Sedang
+P dan Q menjalankan pola yang ditentukan. P tercatat menggunakan seluruh urutan, namun guru belum melihat kendali pada akhir. Q memenuhi urutan dan akhir terkendali. Apa yang sudah dapat dinilai?
+
+- **A.** P pasti tidak dapat mengendalikan tubuh karena belum diamati.
+- **B.** Q pasti lebih bugar pada semua aktivitas karena dua tanda sesuai.
+- **C.** Kedua anak pasti mempunyai kendali akhir sama karena pola sama.
+- **D.** Keduanya sesuai urutan; kendali akhir baru dipastikan pada Q.
+
+**Kunci: D.** Urutan gerak dan kendali akhir dinilai melalui bukti berbeda. Ketika salah satu bukti belum ada, tidak perlu memberi nilai pasti.
+
+## 50. Sedang — ID 54940
 
 Saat kegiatan, guru meminta anak mengamati apakah ruang aman DAN alat layak. Ruang aman sudah dipastikan, alat belum diperiksa. Keputusan yang sesuai ialah ....
 
-A. alat pasti rusak karena belum diperiksa
-B. ruang harus dinyatakan tidak aman agar seimbang
-C. dua syarat lengkap karena ruang aman
-D. masih perlu memeriksa alat sebelum menyatakan dua syarat lengkap
+- **A.** alat pasti rusak karena belum diperiksa
+- **B.** ruang harus dinyatakan tidak aman agar seimbang
+- **C.** dua syarat lengkap karena ruang aman
+- **D.** masih perlu memeriksa alat sebelum menyatakan dua syarat lengkap
 
 **Kunci: D.** Belum diperiksa berarti belum diketahui, bukan pasti rusak atau pasti baik. Syarat alat perlu dipenuhi dari bukti sendiri, tidak digantikan oleh ruang aman.
 
-## 51. Sedang
+## 51. Sedang — ID 54942
 
-Catatan Rani menyebut Senin dan Rabu berjalan bersama keluarga, Selasa tugas keseimbangan, Jumat gerak berirama. Untuk catatan itu, banyak hari berkegiatan dan jenis kegiatan berbeda ialah ....
 
-A. 3 hari dan 3 jenis
-B. 4 hari dan 3 jenis
-C. 2 hari dan 3 jenis
-D. 4 hari dan 4 jenis
 
-**Kunci: B.** Ada empat hari yang disebut: Senin, Selasa, Rabu, Jumat. Berjalan pada Senin/Rabu adalah jenis yang sama, ditambah keseimbangan dan gerak berirama, total tiga jenis. Jumlah hari tidak selalu sama dengan jumlah jenis yang berbeda.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-051.png)
 
-## 52. Sedang
+
+Dua kartu mencatat jenis kegiatan yang dilakukan. Guru sedang membahas variasi jenis kegiatan, bukan jumlah atau lamanya aktivitas. Apa perbandingan yang sesuai?
+
+- **A.** A memiliki lebih banyak jenis karena berjalan dicatat dua kali.
+- **B.** B mencatat lebih banyak jenis gerak daripada A.
+- **C.** B pasti lebih bugar karena ada tiga jenis.
+- **D.** Keduanya memiliki jenis kegiatan yang sama.
+
+**Kunci: B.** A mencatat satu jenis kegiatan yang berulang. B mencatat tiga jenis. Banyak jenis dalam catatan bukan ukuran tunggal kesehatan atau kebugaran.
+
+## 52. Sedang — ID 54944
 
 A selesai satu tugas dengan tenang tetapi memilih jeda sesuai arahan. B menganggap jeda itu bukti A tidak pernah melakukan tugas. Tanggapan yang tepat ialah ....
 
-A. anak yang berhasil tidak boleh pernah jeda
-B. jeda setelah tugas tidak menghapus tugas yang sudah diamati
-C. jumlah tugas harus otomatis ditambah karena ada jeda
-D. jeda membuat catatan tugas harus dihapus
+- **A.** anak yang berhasil tidak boleh pernah jeda
+- **B.** jeda setelah tugas tidak menghapus tugas yang sudah diamati
+- **C.** jumlah tugas harus otomatis ditambah karena ada jeda
+- **D.** jeda membuat catatan tugas harus dihapus
 
 **Kunci: B.** Peristiwa tugas dan jeda dicatat sesuai urutannya. Waktu pemulihan yang diatur bukan bukti bahwa aktivitas sebelumnya tidak terjadi.
 
-## 53. Sedang
+## 53. Sedang — ID 54946
 
-Kegiatan rekaan awal memuat 2 bagian persiapan,4 gerak,1 penutup. Satu bagian gerak ditukar menjadi jeda, semua bagian lain tetap. Jumlah keseluruhan bagian menjadi ....
+Satu anak melaksanakan bagian pertama tugas. Pada bagian kedua ia memilih jeda sesuai kebutuhan, dengan arahan guru. Anak lain menyelesaikan kedua bagian gerak. Apa yang sebaiknya dicatat?
 
-A. tetap 7
-B. 5
-C. 8
-D. 6
+- **A.** Tulis bagian yang benar-benar dikerjakan masing-masing, termasuk jeda dan penyesuaian.
+- **B.** Tuliskan hasil kedua anak sama meski catatan kejadian berbeda.
+- **C.** Hapus bagian pertama anak yang memilih jeda.
+- **D.** Tulis jeda sebagai gerak supaya jumlah tugas sama.
 
-**Kunci: A.** Pertukaran jenis satu bagian tidak menghapus atau menambah kotak waktu. Total tetap 2+4+1=7, meski isinya sekarang tiga gerak dan satu jeda pada bagian tengah.
+**Kunci: A.** Catatan perlu mengikuti kejadian. Jeda dan penyesuaian adalah informasi penting, bukan alasan menghapus aktivitas atau menyamakan hasil.
 
-## 54. Sedang
+## 54. Sedang — ID 54948
 
 Pada tugas arah, anak sudah mengikuti garis tetapi melangkah sebelum tanda mulai. Catatan yang memisahkan aspek ialah ....
 
-A. jalur sesuai; waktu mulai belum sesuai
-B. jalur harus dianggap salah karena tanda belum muncul
-C. semua syarat benar karena akhirnya mengikuti garis
-D. tanda mulai tidak perlu diperiksa jika jalur sesuai
+- **A.** jalur sesuai; waktu mulai belum sesuai
+- **B.** jalur harus dianggap salah karena tanda belum muncul
+- **C.** semua syarat benar karena akhirnya mengikuti garis
+- **D.** tanda mulai tidak perlu diperiksa jika jalur sesuai
 
 **Kunci: A.** Jalur dan waktu mulai adalah dua syarat berbeda. Satu sesuai tidak otomatis menyelesaikan seluruh tugas, dan satu kekurangan tidak mengubah bukti jalur yang sudah terlihat.
 
-## 55. Sedang
+## 55. Sedang — ID 54950
 
-Setiap pasangan perlu satu penanda awal dan satu penanda akhir. Ada 3 pasangan. Empat penanda sudah tersedia. Tambahan paling sedikit ialah ....
 
-A. 3
-B. 2
-C. 4
-D. 1
 
-**Kunci: B.** Tiga pasangan memerlukan 3×2=6 penanda untuk awal/akhir masing-masing. Empat tersedia, jadi kurang dua. Penanda tidak dibagi ganda pada model ini.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-055.png)
 
-## 56. Sedang
 
-Satu catatan menyebut B berhasil pada percobaan 1 dan 3, belum pada 2 dan 4. Guru meminta bagian berhasil dan yang perlu ditinjau dipisahkan. Pembagian yang sesuai ialah ....
+Tiga pasangan akan belajar gerak terkendali. Guru memerlukan penanda awal dan akhir yang jelas untuk setiap pasangan. Kartu P, Q, dan R menunjukkan dua tanda pada tempatnya, tetapi area Q belum diperiksa. Apa yang masih perlu dilakukan?
 
-A. 2 berhasil dan 2 belum
-B. 3 berhasil dan 1 belum
-C. 4 berhasil karena semuanya dicoba
-D. 1 berhasil dan 3 belum
+- **A.** Anggap semua area layak karena tanda awal dan akhir sudah tersedia.
+- **B.** Periksa area Q sebelum digunakan; keberadaan tanda tidak menggantikan pemeriksaan ruang.
+- **C.** Pindahkan kedua tanda Q ke P tanpa melihat kebutuhan Q.
+- **D.** Catat Q tidak dapat ikut walau area masih bisa diperiksa.
 
-**Kunci: A.** Mencoba dan berhasil tidak sama. Dua nomor dicatat berhasil dan dua belum, total empat percobaan. Yang belum dapat ditinjau tanpa menghapus yang sudah berhasil.
+**Kunci: B.** Penanda membantu memahami batas tugas. Kelayakan ruang tetap perlu dipastikan melalui pemeriksaan nyata.
 
-## 57. Sedang
+## 56. Sedang — ID 54952
+
+Catatan kendali gerak Nara: percobaan 1 belum sesuai, 2 sesuai, 3 sesuai, 4 belum sesuai. Teman berkata hasil Nara selalu membaik pada setiap percobaan. Apa koreksinya?
+
+- **A.** Ada dua percobaan sesuai; hasil terakhir kembali belum sesuai sehingga bukan peningkatan terus-menerus.
+- **B.** Semua percobaan berhasil karena nomor2 dan3 sesuai.
+- **C.** Nara hanya pernah berhasil sekali.
+- **D.** Catatan terakhir harus dihapus agar perkembangan tampak baik.
+
+**Kunci: A.** Catatan menunjukkan perubahan dari belum ke sesuai, kemudian belum sesuai lagi. Hasil tidak selalu bergerak satu arah; tindak lanjut berdasarkan pengamatan dan kebutuhan.
+
+## 57. Sedang — ID 54954
 
 Dua alat tampak sama warnanya, tetapi salah satunya rusak pada pegangan. Sebelum dipakai pada tugas yang sama, yang lebih menentukan kesesuaian ialah ....
 
-A. pegangan tidak perlu diperiksa bila jumlah alat cukup
-B. kondisi dan fungsi alat, bukan warna yang sama
-C. alat rusak harus dipilih agar tantangan naik
-D. warna sama menjamin fungsi sama
+- **A.** pegangan tidak perlu diperiksa bila jumlah alat cukup
+- **B.** kondisi dan fungsi alat, bukan warna yang sama
+- **C.** alat rusak harus dipilih agar tantangan naik
+- **D.** warna sama menjamin fungsi sama
 
 **Kunci: B.** Kemiripan tampilan tidak membuktikan kondisi fungsi. Pemeriksaan bagian yang rusak relevan untuk memutuskan pemakaian alat secara aman.
 
-## 58. Sedang
+## 58. Sedang — ID 54956
 
 Guru menyesuaikan satu tugas sehingga anak dapat ikut tanpa rasa tidak nyaman. Teman berkata tujuan belajar hilang karena bentuknya berbeda. Penilaian yang sesuai ialah ....
 
-A. tujuan dapat tetap dipertahankan lewat bentuk yang disesuaikan dan dinilai jelas
-B. setiap bentuk berbeda pasti tidak punya tujuan
-C. anak harus kembali memaksa bentuk lama apa pun kondisinya
-D. semua hasil harus dihapus jika ada penyesuaian
+- **A.** tujuan dapat tetap dipertahankan lewat bentuk yang disesuaikan dan dinilai jelas
+- **B.** setiap bentuk berbeda pasti tidak punya tujuan
+- **C.** anak harus kembali memaksa bentuk lama apa pun kondisinya
+- **D.** semua hasil harus dihapus jika ada penyesuaian
 
 **Kunci: A.** Tujuan gerak dapat dicapai lewat bentuk yang disesuaikan. Kejelasan tugas serta penilaian perlu diperhatikan; perbedaan bentuk saja tidak membuktikan hilangnya tujuan.
 
-## 59. Sedang
+## 59. Sedang — ID 54958
 
 Pencatat hanya melihat bagian akhir setelah sesi selesai. Ia menulis bahwa pemanasan pasti dilakukan lengkap. Kekurangan bukti pada simpulan itu ialah ....
 
-A. bukti akhir selalu cukup untuk seluruh urutan sebelumnya
-B. akhir sesi tidak pernah boleh dicatat
-C. semua pemanasan pasti tidak pernah dilakukan
-D. bagian awal yang diklaim belum diamati
+- **A.** bukti akhir selalu cukup untuk seluruh urutan sebelumnya
+- **B.** akhir sesi tidak pernah boleh dicatat
+- **C.** semua pemanasan pasti tidak pernah dilakukan
+- **D.** bagian awal yang diklaim belum diamati
 
 **Kunci: D.** Mengamati akhir tidak otomatis membuktikan isi awal. Perlu catatan atau pengamatan persiapan untuk memastikan, bukan langsung menyatakan ada atau tidak ada.
 
-## 60. Sedang
+## 60. Sedang — ID 54960
 
 Tugas memerlukan gerak terkendali dan mengembalikan alat. Gerak sudah sesuai, tetapi alat belum kembali. Status yang tepat ialah ....
 
-A. bagian gerak sesuai; tugas pengembalian masih perlu diselesaikan
-B. gerak harus diubah menjadi salah karena alat belum kembali
-C. seluruh tugas pasti selesai karena gerak sesuai
-D. pengembalian alat tidak lagi perlu tanpa perubahan aturan
+- **A.** bagian gerak sesuai; tugas pengembalian masih perlu diselesaikan
+- **B.** gerak harus diubah menjadi salah karena alat belum kembali
+- **C.** seluruh tugas pasti selesai karena gerak sesuai
+- **D.** pengembalian alat tidak lagi perlu tanpa perubahan aturan
 
 **Kunci: A.** Dua bagian dinilai sendiri-sendiri. Pengembalian yang belum selesai tidak menghapus fakta gerak sesuai, tetapi menghalangi pernyataan bahwa seluruh tugas sudah tuntas.
 
-## 61. Sulit
+## 61. Sulit — ID 54962
 
 Catatan model memuat 10 kotak waktu: gerak dan jeda. Semua kotak sama panjang. Dua kotak gerak di awal ternyata dihitung dua kali, sehingga catatan menulis 9 gerak dan 3 jeda. Sesudah penghitungan ganda dibetulkan tanpa mengubah kegiatan, jumlah yang benar ialah ....
 
-A. 9 gerak dan 1 jeda, total 10
-B. 6 gerak dan 4 jeda, total 10
-C. 7 gerak dan 1 jeda, total 8
-D. 7 gerak dan 3 jeda, total 10
+- **A.** 9 gerak dan 1 jeda, total 10
+- **B.** 6 gerak dan 4 jeda, total 10
+- **C.** 7 gerak dan 1 jeda, total 8
+- **D.** 7 gerak dan 3 jeda, total 10
 
 **Kunci: D.** Catatan semula berjumlah 12 karena dua gerak dihitung ulang. Kurangi dua dari 9 gerak, menjadi 7; jeda tetap 3. Total 7+3=10 cocok dengan panjang catatan. Mengurangi jeda memperbaiki total secara angka tetapi tidak sesuai letak kesalahan yang diketahui.
 
-## 62. Sulit
+## 62. Sulit — ID 54964
 
 Guru meninjau tugas P,Q,R,S selama tiga pertemuan. Kode ✓ berarti kriteria tugas tercapai, × berarti masih perlu belajar. P:✓××, Q:×✓×, R:×××, S:✓××. P sudah mendapat bimbingan khusus pada pertemuan 1, S pada pertemuan 2; Q/R belum. Untuk tindak lanjut ini, dipilih tugas yang DUA hasil terakhirnya × dan belum pernah mendapat bimbingan khusus. Tugas mana yang memenuhi?
 
-A. P
-B. Q
-C. R
-D. S
+- **A.** P
+- **B.** Q
+- **C.** R
+- **D.** S
 
 **Kunci: C.** Dua hasil terakhir P,R,S sama-sama ×, sedangkan Q memiliki ✓ pada pertemuan kedua sehingga tidak memenuhi syarat dua terakhir. P/S sudah mendapat bimbingan khusus. Hanya R memenuhi kedua syarat sekaligus. Ini memilih bagian yang perlu dibantu, bukan memberi cap kemampuan seluruh tubuh anak.
 
-## 63. Sulit
+## 63. Sulit — ID 54966
 
-Dua sesi pada diagram boleh dipakai sebagai model. 
 
-![Ilustrasi soal](gambar/catatan-sesi.png)
 
- Ingin dibuat sesi baru sepanjang 8 kotak, waktu geraknya sama seperti A, tetapi kotak 4 dan 5 harus gerak. Mengubah jenis kotak pada A seperlunya tanpa memindahkan panjang waktu. Banyak kotak yang harus diubah paling sedikit ialah ....
+![Diagram pengamatan](gambar/catatan-sesi.png)
 
-A. 4 kotak
-B. 3 kotak
-C. 2 kotak
-D. 6 kotak
 
-**Kunci: A.** A awalnya jeda pada 4/5, jadi keduanya perlu menjadi gerak. Agar jumlah gerak tetap enam, dua dari enam kotak gerak lama perlu diubah menjadi jeda. Total sedikitnya 2+2=4 perubahan, dan empat dapat dilakukan. Mengubah hanya 4/5 menambah jumlah gerak menjadi delapan, tidak mempertahankan target.
+Papan menampilkan rekaman A dan B. Pencatat menyalin baris A, tetapi memberi judul B. Guru tidak ingin mengubah kegiatan, hanya membetulkan kode yang berbeda dari rekaman B. Berapa kotak dan nomor mana harus dikoreksi?
 
-## 64. Sulit
+- **A.** Empat kotak: 3, 4, 5, dan 6.
+- **B.** Dua kotak: 4 dan 5.
+- **C.** Dua kotak: 3 dan 6.
+- **D.** Enam kotak: seluruh bagian gerak pada B.
+
+**Kunci: A.** Kotak3/6 pada A berisi G dan pada B J; kotak4/5 pada A berisi J dan pada B G. Empat perubahan memulihkan salinan. Kegiatan nyata tidak diubah.
+
+## 64. Sulit — ID 54968
 
 Ada enam anak dalam kelompok. Empat mencoba tugas keseimbangan, tiga mencoba tugas arah. Tepat satu anak belum mencoba SATU PUN dari dua tugas itu. Jumlah anak yang mencoba KEDUA tugas ialah ....
 
-A. 4 anak
-B. 1 anak
-C. 2 anak
-D. 3 anak
+- **A.** 4 anak
+- **B.** 1 anak
+- **C.** 2 anak
+- **D.** 3 anak
 
 **Kunci: C.** Tepat satu belum mencoba satu pun berarti lima anak masuk paling sedikit salah satu dari dua kelompok tugas. Catatan peran 4+3=7 untuk lima orang mengandung dua hitungan rangkap, yaitu dua orang mencoba kedua tugas. Contoh 2 keduanya,2 hanya keseimbangan,1 hanya arah,1 tidak keduanya cocok dengan seluruh data.
 
-## 65. Sulit
+## 65. Sulit — ID 54970
 
-Pada model, kartu P membutuhkan 2 penanda dan 1 simpai, Q 1 penanda dan 2 simpai. Tersedia 5 penanda serta 4 simpai. Beberapa tugas boleh berjalan bersamaan tanpa berbagi alat. Untuk menjalankan tepat 3 tugas, pembagian yang memungkinkan ialah ....
 
-A. satu P dan dua Q
-B. dua P dan satu Q
-C. tiga Q
-D. tiga P
 
-**Kunci: B.** Dua P dan satu Q memakai 2+2+1=5 penanda,1+1+2=4 simpai, tepat cukup. Satu P dua Q memakai lima simpai, tiga P memakai enam penanda, tiga Q enam simpai. Dua jenis sumber daya harus cukup bersamaan; jumlah alat keseluruhan saja belum menentukan pembagian.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-065.png)
 
-## 66. Sulit
+
+Tabel menunjukkan kebutuhan alat di pos P dan Q, serta stok yang sudah dinyatakan layak. Tiga kelompok akan melakukan tugas serentak, masing-masing satu P atau Q. Ruang dan pendampingan tersedia. Pembagian mana memenuhi dua kebutuhan tanpa memakai alat yang belum dinyatakan layak?
+
+- **A.** Satu kelompok P dan dua Q.
+- **B.** Dua kelompok P dan satu Q.
+- **C.** Tiga kelompok P.
+- **D.** Tiga kelompok Q.
+
+**Kunci: B.** Dua P serta satu Q memakai lima penanda dan empat simpai. Pembagian lain memerlukan lebih dari satu jenis stok: satu P dua Q membutuhkan lima simpai, tiga P enam penanda, tiga Q enam simpai.
+
+## 66. Sulit — ID 54972
 
 Pada model lima percobaan, kendali sesuai diberi 2 poin dan urutan sesuai 1 poin; satu percobaan dapat mendapat keduanya. Total poin 9. Kendali sesuai pada 3 percobaan. Setiap percobaan mempunyai paling sedikit satu aspek sesuai. Banyak percobaan yang kedua aspeknya sesuai ialah ....
 
-A. 1
-B. 3
-C. 4
-D. 2
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
 **Kunci: A.** Tiga kendali sesuai menyumbang 3×2=6 poin. Tersisa 3 poin berarti tiga percobaan urutannya sesuai. Ada enam catatan aspek untuk lima percobaan yang semuanya mendapat tanda, jadi satu percobaan mempunyai kedua aspek. Mula-mula hitung jenis aspek dari poin, baru tentukan tumpang tindihnya.
 
-## 67. Sulit
+## 67. Sulit — ID 54974
 
 Guru ingin membandingkan dua bentuk tugas penyesuaian. Percobaan I memakai bentuk P di lantai datar, II bentuk Q di lantai lain yang berbeda dan peserta yang lain. Cara melengkapi bukti yang paling langsung memisahkan bentuk tugas ialah ....
 
-A. peserta yang sama mencoba P dan Q dengan tempat, alat, serta arahan yang sebanding
-B. menambah peserta baru pada bentuk Q di tempat ketiga
-C. memilih hasil tertinggi di antara dua percobaan awal sebagai bukti bentuk terbaik untuk semua
-D. mengulangi bentuk Q saja tanpa pernah membandingkan P pada keadaan sebanding
+- **A.** peserta yang sama mencoba P dan Q dengan tempat, alat, serta arahan yang sebanding
+- **B.** menambah peserta baru pada bentuk Q di tempat ketiga
+- **C.** memilih hasil tertinggi di antara dua percobaan awal sebagai bukti bentuk terbaik untuk semua
+- **D.** mengulangi bentuk Q saja tanpa pernah membandingkan P pada keadaan sebanding
 
 **Kunci: A.** Dua hasil awal berbeda bentuk, tempat dan peserta sehingga belum memisahkan bentuk tugas. Perbandingan pada peserta serta kondisi lain sebanding lebih terarah. Hasil tetap diamati dan tidak menentukan satu bentuk pasti terbaik bagi semua anak.
 
-## 68. Sulit
+## 68. Sulit — ID 54976
 
-Sesi rekaan harus memuat 3 blok gerak yang masing-masing 2 kotak. Antara dua blok gerak harus ada paling sedikit 1 kotak jeda; sebelum blok pertama dan setelah terakhir tidak wajib jeda. Panjang sesi paling sedikit ialah ....
 
-A. 7 kotak
-B. 8 kotak
-C. 6 kotak
-D. 9 kotak
 
-**Kunci: B.** Tiga blok gerak memerlukan 2+2+2=6 kotak. Ada dua sela antarblok yang wajib diisi masing-masing satu, jadi total 8. Tiga blok tidak mempunyai tiga sela di antaranya. Model ini hitungan susunan, bukan aturan jeda fisik wajib.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-068.png)
 
-## 69. Sulit
 
-Pada animasi, satu rangkaian terdiri dari persiapan 2 bagian lalu gerak 3 bagian dan penutup 1 bagian. Dua rangkaian dijalankan berurutan, tetapi persiapan hanya sekali pada awal keseluruhan. Penutup tetap ada pada masing-masing rangkaian. Banyak bagian seluruhnya ialah ....
+Guru ingin memahami satu kegiatan dari persiapan awal, saat melakukan gerak, sampai bagian akhir kegiatan. Empat cuplikan telah disiapkan sebagai bahan pengamatan. Catatan setiap cuplikan memperlihatkan bagian yang lengkap dan yang hilang. Manakah yang dapat digunakan untuk memeriksa ketiga tahap pada satu kegiatan?
 
-A. 12
-B. 10
-C. 11
-D. 8
+- **A.** P dan Q, jika digabung sebagai satu hasil.
+- **B.** R saja.
+- **C.** S saja.
+- **D.** P saja.
 
-**Kunci: B.** Persiapan awal 2, kemudian gerak 3+penutup 1 untuk rangkaian pertama dan 3+1 untuk kedua. Total 2+4+4=10. Mengalikan seluruh enam bagian menjadi 12 mengulang persiapan yang hanya sekali, sedangkan menghapus kedua penutup menghasilkan 8.
+**Kunci: B.** R memperlihatkan persiapan, aktivitas, dan akhir pada satu kegiatan. P/Q/S masing-masing belum lengkap. Menggabungkan kegiatan berbeda tidak membuktikan urutan lengkap pada satu kegiatan.
 
-## 70. Sulit
+## 69. Sulit — ID 54978
 
-Ada 7 kartu hasil yang masing-masing bernilai 1 atau 2. Jumlah semua nilai 11. Tepat dua kartu bernilai 2 diberi tanda bintang. Banyak kartu bernilai 2 yang TIDAK berbintang ialah ....
+Kegiatan A dan B diadakan pada dua kesempatan terpisah. Catatan A memperlihatkan pemanasan serta gerak utama, tetapi akhir tidak direkam. Catatan B memperlihatkan gerak utama dan akhir ringan, tetapi awal tidak direkam. Pengamat menulis kedua kegiatan pasti mempunyai persiapan serta penutup lengkap. Apa masalah simpulannya?
 
-A. 4
-B. 1
-C. 3
-D. 2
+- **A.** A tidak mempunyai penutup dan B tidak mempunyai persiapan, sehingga keduanya pasti tidak lengkap.
+- **B.** Persiapan hanya teramati pada A, penutup hanya pada B. Untuk tiap kegiatan, bagian yang tidak terlihat masih perlu diperiksa.
+- **C.** Kedua kegiatan cukup dinilai dari gerak utamanya.
+- **D.** Persiapan pada A membuktikan persiapan B juga dilakukan.
 
-**Kunci: D.** Jika semuanya bernilai satu, total 7. Untuk menjadi 11 perlu empat kartu naik satu menjadi nilai 2. Dari empat kartu bernilai 2, dua berbintang sehingga dua tidak. Bintang tidak menambah nilai baru; penentuan jumlah nilai 2 dilakukan dahulu sebelum mengurangi yang berbintang.
+**Kunci: B.** Bukti berbeda tidak otomatis lengkap pada masing-masing kegiatan. Bagian tidak terekam belum diketahui, bukan pasti ada atau pasti hilang.
 
-## 71. Sulit
+## 70. Sulit — ID 54980
 
-Dua tugas rekaan memerlukan satu kotak alat yang sama selama 2 bagian waktu per tugas. Ketika alat dipakai satu kelompok, kelompok lain dapat menyiapkan kartu selama 1 bagian tanpa alat. Kedua kelompok harus selesai persiapan sebelum memakai alat; boleh memulai persiapan bersamaan pada waktu 0. Waktu paling cepat semua tugas selesai ialah ....
 
-A. waktu 8
-B. waktu 6
-C. waktu 4
-D. waktu 5
 
-**Kunci: D.** Kedua persiapan dapat 0–1. Lalu alat dipakai bergantian 1–3 dan 3–5, selesai 5. Persiapan dapat paralel, tetapi empat bagian pemakaian alat harus setelah persiapan dan tidak boleh bertumpuk. Menjumlah dua persiapan terpisah menambah waktu yang tidak diwajibkan.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-070.png)
 
-## 72. Sulit
 
-Lima anak masing-masing harus mencoba dua tugas berbeda, A dan B. Dalam satu ronde, paling banyak 3 anak mencoba A dan 2 anak mencoba B; seorang anak hanya satu tugas per ronde. Dua ronde cukup atau tidak?
+Pada tujuh percobaan, guru menilai kendali gerak dan pemahaman aturan secara terpisah. Diagram menampilkan jumlah hasil kendali sesuai serta bagian yang juga sesuai aturan. Berapa percobaan kendali sesuai tetapi aturan belum sesuai, dan mengapa perlu dicatat?
 
-A. tidak; karena jumlah kesempatan A dua ronde pasti kurang dari 5
-B. cukup bila semua anak langsung dianggap pernah mencoba B
-C. tidak; tugas B memerlukan 5 kesempatan, sedangkan dua ronde hanya menyediakan 4
-D. cukup karena 3+2 sama dengan jumlah anak
+- **A.** Empat; setiap gerak terkendali otomatis melanggar aturan.
+- **B.** Lima; dua hasil sesuai harus dikurangi dari tujuh tanpa melihat kendali.
+- **C.** Tidak ada; jika kendali sesuai, aturan pasti sesuai.
+- **D.** Dua; keduanya memerlukan umpan balik tentang aturan, bukan menyatakan kendali salah.
 
-**Kunci: C.** Dua ronde menyediakan B paling banyak 2+2=4, belum cukup untuk lima anak. Kapasitas A dalam dua ronde enam sudah cukup, tetapi kekurangan B tetap menghalangi. Menjumlah kapasitas satu ronde tidak menjamin setiap jenis tugas terpenuhi untuk setiap anak.
+**Kunci: D.** Empat hasil kendali sesuai terdiri dari dua yang juga sesuai aturan dan dua yang belum sesuai aturan. Penanganan diarahkan pada kriteria yang belum tercapai.
 
-## 73. Sulit
+## 71. Sulit — ID 54982
+
+Guru menyiapkan satu kotak berisi alat layak. P telah memahami tugas gerak dan alatnya siap. Q sudah memiliki giliran berikut, tetapi belum memahami cara memulai. Rencana mana memungkinkan Q bersiap dengan bimbingan sementara P memperoleh kesempatan gerak yang telah diizinkan?
+
+- **A.** Q memulai menggunakan alat P tanpa menyelesaikan persiapan.
+- **B.** P memberikan kotak kepada Q sebelum tugas P selesai agar Q mencoba sendiri.
+- **C.** Keduanya menunggu tanpa penjelasan meski P sudah siap.
+- **D.** P menjalankan tugas yang telah dipahami dalam pengawasan; Q mendapat contoh sebelum gilirannya. Alat baru berpindah setelah dikembalikan.
+
+**Kunci: D.** Kegiatan P dapat berlangsung sesuai pengaturan guru, sementara Q memahami tugas. Pemakaian alat mengikuti giliran dan kesiapan, bukan semata-mata mempercepat kegiatan.
+
+## 72. Sulit — ID 54984
+
+Lima murid ingin mencoba tugas keseimbangan dan koordinasi bola lunak. Setiap putaran hanya dua anak dapat mengikuti tugas koordinasi dengan alat serta bimbingan yang tersedia. Dalam dua putaran, setiap murid hanya melakukan satu tugas per putaran. Apakah semua pasti dapat mencoba kedua tugas?
+
+- **A.** Ya; lima anak berarti setiap anak dapat menempati dua tugas bersamaan.
+- **B.** Ya; tugas keseimbangan dapat dihitung sebagai kesempatan koordinasi meski berbeda tujuannya.
+- **C.** Tidak; baru paling banyak empat kesempatan koordinasi, sehingga perlu pengaturan tambahan.
+- **D.** Tidak; karena hanya dua anak dapat mengikuti tugas apa pun pada setiap putaran.
+
+**Kunci: C.** Tugas koordinasi menyediakan dua kesempatan per putaran, sehingga dua putaran hanya empat untuk lima anak. Guru perlu menambah kesempatan yang sesuai, bukan memaksakan kapasitas alat.
+
+## 73. Sulit — ID 54986
 
 Rencana delapan bagian berbunyi gerak–gerak–jeda–gerak–jeda–gerak–gerak–jeda. Pengamat ingin menunjukkan dua potongan yang masing-masing panjangnya 2 bagian dan bersama-sama mencakup SEMUA bagian jeda. Banyak pasangan letak potongan yang memenuhi ialah ....
 
-A. 3 pasangan
-B. 2 pasangan
-C. tidak ada pasangan potongan yang mencakup ketiganya
-D. 4 pasangan
+- **A.** 3 pasangan
+- **B.** 2 pasangan
+- **C.** tidak ada pasangan potongan yang mencakup ketiganya
+- **D.** 4 pasangan
 
 **Kunci: C.** Jeda pada 3,5,8. Satu potongan dua bagian tidak memuat dua jeda karena tak ada dua jeda bertetangga. Jadi setiap potongan memuat paling banyak satu jeda, dua potongan paling banyak dua, sementara ada tiga yang wajib tercakup. Tujuan tidak dapat dicapai dengan dua potongan sepanjang itu.
 
-## 74. Sulit
+## 74. Sulit — ID 54988
 
-Pada diagram, pengamat hendak memilih empat nomor kotak untuk ditinjau pada KEDUA sesi. 
 
-![Ilustrasi soal](gambar/catatan-sesi.png)
 
- Dari empat nomor itu, tepat tiga harus berkode G pada sesi A dan tepat tiga berkode G pada B. Banyak pilihan empat nomor yang memenuhi ialah ....
+![Diagram pengamatan](gambar/catatan-sesi.png)
 
-A. 24 pilihan
-B. 12 pilihan
-C. 16 pilihan
-D. 36 pilihan
 
-**Kunci: A.** Kotak 1/2/7/8 berkode G pada keduanya. Kotak 3/6 hanya G pada A, kotak 4/5 hanya G pada B. Agar empat nomor memberi tiga G untuk tiap sesi, harus dipilih dua dari empat nomor bersama, satu dari 3/6 dan satu dari 4/5. Dua nomor bersama dapat dipilih enam cara; masing-masing pilihan dilengkapi 2×2 cara, jadi 6×4=24. Ini pengambilan sampel catatan, bukan jadwal latihan baru.
+Guru memilih empat nomor kotak untuk ditinjau pada dua sesi. Pada empat nomor yang sama, harus ada tepat tiga G pada A dan tepat tiga G pada B. Ia ingin memahami pola catatan, bukan menentukan jadwal gerak. Berapa pilihan kelompok nomor yang memenuhi?
 
-## 75. Sulit
+- **A.** 24 pilihan.
+- **B.** 12 pilihan.
+- **C.** 16 pilihan.
+- **D.** 36 pilihan.
 
-Tiga tugas A,B,C harus selesai. B baru boleh sesudah A; C boleh bersama A. Lama A 3 bagian, B 2, C 4. Tersedia cukup petugas sehingga A dan C dapat mulai bersama pada waktu 0. Waktu selesai seluruh tugas paling cepat ialah ....
+**Kunci: A.** Nomor1,2,7,8 G pada keduanya. Nomor3,6 hanya G di A; 4,5 hanya G di B. Empat nomor dengan tiga G tiap sesi harus memuat dua dari kelompok bersama, satu dari 3/6, satu dari 4/5. Ada enam pilihan untuk dua nomor pertama dan 2×2 untuk sisanya: 24.
 
-A. waktu 4
-B. waktu 5
-C. waktu 9
-D. waktu 6
+## 75. Sulit — ID 54990
 
-**Kunci: B.** Cabang A→B memerlukan 3+2=5. Cabang C sendiri 4 dan dapat dimulai bersama A. Semua selesai pada 5, bukan 4 karena B belum selesai pada 4. Menjumlah 9 mengabaikan kesempatan paralel yang dibolehkan model.
 
-## 76. Sulit
 
-Kartu tugas memuat empat gerak P,Q,R,S. P sebelum Q, Q sebelum S. R harus sesudah P tetapi boleh sebelum atau sesudah Q. Semua dilakukan satu per satu. Banyak urutan yang sah ialah ....
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-075.png)
 
-A. 6 urutan
-B. 2 urutan
-C. 3 urutan
-D. 4 urutan
 
-**Kunci: C.** P harus pertama karena Q/R sesudahnya dan S sesudah Q. Sisanya Q,R,S harus menjaga Q sebelum S, sehingga urutan P–Q–R–S, P–Q–S–R, P–R–Q–S. Tiga urutan lain dari sisa itu meletakkan S sebelum Q. R hanya bebas terhadap Q, bukan terhadap P.
+Guru ingin mengetahui apakah tanda visual membantu murid memahami kapan gerak dimulai. Ia menyiapkan empat pasang pengamatan dengan petunjuk yang tetap jelas bagi anak pada kedua kondisi. Mana pasangan yang paling membantu memisahkan pengaruh tanda visual dari perbedaan tugas lain?
 
-## 77. Sulit
+- **A.** Pasangan P.
+- **B.** Pasangan Q.
+- **C.** Pasangan R.
+- **D.** Pasangan S.
 
-Satu kelompok mempunyai 4 alat layak dan 2 yang perlu diperbaiki sebelum dapat dipakai. Guru menerima 3 alat layak baru, lalu meminjamkan 2 alat layak ke kelas lain. Untuk dua pos yang masing-masing memakai 3 alat layak bersamaan, tambahan layak paling sedikit ialah ....
+**Kunci: B.** Q membandingkan tugas dan alat serta ruang yang sebanding dengan peserta sama, menggunakan tanda visual pada salah satu kondisi. P/R/S juga mengubah unsur lain atau tidak mempunyai dua kondisi yang berbeda tanda. Hasil tetap bukti terbatas, bukan kesimpulan klinis.
 
-A. 1 alat
-B. 3 alat
-C. 0 alat
-D. 2 alat
+## 76. Sulit — ID 54992
 
-**Kunci: A.** Alat layak menjadi 4+3−2=5. Dua pos membutuhkan enam, sehingga kurang satu. Dua alat yang belum diperbaiki tidak ikut menutup kebutuhan layak. Memperhatikan kondisi dan perpindahan alat lebih tepat daripada menjumlah seluruh benda awal saja.
+Tiga kartu wajib P persiapan, Q kegiatan utama, S akhir terkendali. Kartu tambahan R adalah diskusi singkat sebelum atau setelah kegiatan utama, tetapi setelah persiapan. Setiap kartu hanya sekali. Agar persiapan mendahului Q dan Q mendahului S, berapa urutan kartu yang masih sesuai?
 
-## 78. Sulit
+- **A.** Dua: R–P–Q–S atau P–S–Q–R.
+- **B.** Satu: P–Q–S–R saja.
+- **C.** Tiga: P–Q–R–S, P–Q–S–R, P–R–Q–S.
+- **D.** Empat, karena R juga dapat sebelum P.
+
+**Kunci: C.** P harus pertama. Q harus sebelum S, sedangkan diskusi R dapat pada tiga tempat setelah P. Ketiga susunan memenuhi batas. Pilihan kegiatan nyata tetap mengikuti guru.
+
+## 77. Sulit — ID 54994
+
+Terdapat empat alat layak dan dua alat yang belum boleh dipakai. Guru menerima tiga alat layak, lalu meminjamkan dua alat layak kepada kelas lain. Dua pos membutuhkan masing-masing tiga alat layak bersamaan. Apa yang masih perlu disiapkan?
+
+- **A.** Satu alat layak tambahan atau pengaturan giliran jika alat tidak tersedia.
+- **B.** Tidak perlu tambahan karena jumlah alat awal enam.
+- **C.** Dua alat; semua yang dipinjamkan harus langsung diminta kembali.
+- **D.** Tidak perlu memeriksa karena dua alat rusak masih ada.
+
+**Kunci: A.** Alat layak saat ini 4+3−2=5; dua pos membutuhkan enam. Satu tambahan mencukupi, atau guru dapat mengatur pemakaian bergiliran. Alat belum layak tidak dihitung sebagai stok siap.
+
+## 78. Sulit — ID 54996
 
 Tiga anak mencoba dua bentuk tugas. Pada bentuk P, A dan B berhasil, C belum; pada Q, B dan C berhasil, A belum. Keduanya memakai aturan hasil yang sudah dijelaskan. Banyak anak yang berhasil pada setidaknya satu bentuk, dan pada keduanya, ialah ....
 
-A. 2 anak pada setidaknya satu;1 pada keduanya
-B. 3 anak pada setidaknya satu;1 anak pada keduanya
-C. 3 anak pada setidaknya satu;2 pada keduanya
-D. 2 anak pada setidaknya satu;2 pada keduanya
+- **A.** 2 anak pada setidaknya satu;1 pada keduanya
+- **B.** 3 anak pada setidaknya satu;1 anak pada keduanya
+- **C.** 3 anak pada setidaknya satu;2 pada keduanya
+- **D.** 2 anak pada setidaknya satu;2 pada keduanya
 
 **Kunci: B.** Gabungan hasil P/Q mencakup A,B,C, tiga anak. Hanya B muncul berhasil pada kedua bentuk. Pernyataan ini mengenai data tugas tersebut, bukan bukti satu bentuk selalu lebih baik atau tentang seluruh kebugaran anak.
 
-## 79. Sulit
+## 79. Sulit — ID 54998
 
-Tepat satu dari tiga catatan jumlah alat berikut salah: kotak P berisi 3, Q berisi 4, R berisi 5. Jumlah seluruh alat dipastikan 13, dan R lebih sedikit daripada Q. Hasil pemeriksaan konsistensi seluruh informasi ialah ....
+Guru memeriksa tiga kotak alat layak. Catatan awal P berisi3, Q4, R5, dan tepat satu angka itu salah. Laporan pemeriksaan lain menyatakan total 13 alat layak serta R lebih sedikit daripada Q. Apa yang harus dilakukan sebelum alat dibagikan?
 
-A. P 3,Q 5,R 5 memenuhi semua
-B. P 4,Q 4,R 5 memenuhi semua
-C. tidak ada isi yang memenuhi; salah satu informasi tambahan perlu diperiksa
-D. P 3,Q 4,R 6 memenuhi semua
+- **A.** Gunakan P3,Q5,R5 karena jumlahnya13 dan R lebih sedikit.
+- **B.** Gunakan P4,Q4,R5 karena R lebih sedikit daripada Q.
+- **C.** Periksa kembali laporan; tidak ada pembetulan satu angka yang memenuhi semua informasi.
+- **D.** Gunakan P3,Q4,R6 karena satu perubahan selalu cukup.
 
-**Kunci: C.** Jika P salah, Q 4/R 5 tetap benar, tetapi R tidak lebih sedikit Q. Jika Q salah, P 3/R 5 tetap sehingga Q=5, R tidak lebih sedikit karena seri. Jika R salah, P 3/Q 4 dan total 13 memberi R 6, juga tidak lebih sedikit. Jadi tak ada isi yang memenuhi semua catatan; perlu memeriksa kembali syarat, bukan memaksakan salah satu daftar.
+**Kunci: C.** Total awal12, jadi satu angka harus bertambah satu untuk mencapai13. Tiga kemungkinan ialah (4,4,5), (3,5,5), atau (3,4,6). Tidak satu pun memiliki R lebih sedikit dari Q. Bukti perlu ditinjau sebelum memutuskan ketersediaan alat.
 
-## 80. Sulit
+## 80. Sulit — ID 55000
 
-Untuk model 6 bagian, guru menyediakan kartu G gerak dan J jeda. Harus tepat 3 G dan 3 J; G pertama pada bagian 1 dan G terakhir pada 6. Di antara dua G harus ada paling sedikit satu J. Banyak susunan yang memenuhi ialah ....
 
-A. 2 susunan
-B. 4 susunan
-C. 1 susunan
-D. 3 susunan
 
-**Kunci: A.** G pertama 1 dan terakhir 6. G tengah tidak boleh 2 atau 5 karena bertetangga dengan ujung; boleh 3 atau 4. Dua pilihan itu memberi G–J–G–J–J–G atau G–J–J–G–J–G. Jadi dua susunan. Kata tiga G tidak berarti hanya memeriksa total tanpa jarak antarletak.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-080.png)
 
-## 81. Sulit
 
-Satu jadwal model hanya menyediakan 6 bagian waktu. Kartu P berlangsung 2 bagian, Q 3, R 4. Tepat dua kartu berbeda harus dipakai, tetapi P tidak boleh menjadi kartu terakhir. Urutan yang seluruhnya muat pada jadwal ialah ....
+Pencatat hanya mengetahui bahwa dari enam bagian rekaman ada tiga G dan tiga J. Bagian 1 dan6 pasti G. Catatan lain menunjukkan tidak ada dua G berdampingan. Agar guru dapat mencari rekaman yang tepat, pada nomor mana G selain dua nomor yang sudah diketahui masih mungkin terjadi?
 
-A. P–Q, P–R, Q–R, R–Q
-B. semua enam urutan dua kartu berbeda
-C. P–Q, Q–P, P–R, R–P
-D. P–Q dan P–R saja
+- **A.** Nomor 3 atau 4.
+- **B.** Nomor 2 atau 5.
+- **C.** Nomor 1 atau 6 saja.
+- **D.** Nomor 2, 3, 4, atau 5.
 
-**Kunci: D.** P/Q memakai 5, P/R 6, Q/R 7. Batas enam menolak Q/R dalam kedua urutan. Di antara empat sisanya, Q–P dan R–P ditolak karena P terakhir dilarang. Jadi hanya P–Q dan P–R. Memeriksa waktu saja atau letak P saja menghasilkan daftar yang masih memuat pelanggaran.
+**Kunci: A.** Bagian2 tidak boleh G karena bersebelahan dengan1; bagian5 tidak boleh G karena bersebelahan dengan6. Jadi G yang masih belum diketahui ada pada3 atau4. Ini rekonstruksi catatan, bukan pengaturan jeda fisik.
 
-## 82. Sulit
+## 81. Sulit — ID 55002
 
-Diagram memberi catatan waktu dua kelompok yang mulai bersama. 
+Guru ingin memilih dua cuplikan berbeda untuk bahan belajar. P berdurasi dua satuan memperlihatkan persiapan alat. Q berdurasi tiga memperlihatkan kendali gerak. R berdurasi empat memperlihatkan kendali akhir. Video dibatasi enam satuan; persiapan alat harus muncul lebih dahulu. Urutan mana dapat digunakan?
 
-![Ilustrasi soal](gambar/catatan-sesi.png)
+- **A.** Q–P atau R–P.
+- **B.** Q–R atau R–Q.
+- **C.** P–Q, Q–P, P–R, R–P.
+- **D.** P–Q atau P–R.
 
- Kini keduanya harus memakai satu tempat yang hanya dapat dipakai SATU kelompok bergerak pada tiap kotak. Masing-masing tetap membutuhkan 6 kotak gerak, tetapi boleh menambah jeda dan memindahkan waktu gerak. Tambahan panjang jadwal bersama paling sedikit dari 8 kotak ialah ....
+**Kunci: D.** P harus pertama. P/Q berdurasi lima, P/R enam. Q/R tidak memuat persiapan alat dan berdurasi tujuh. Urutan terbalik melanggar urutan penjelasan. Cuplikan terpisah bukan bukti lengkap satu percobaan.
 
-A. 2 kotak
-B. 6 kotak
-C. 0 kotak
-D. 4 kotak
+## 82. Sulit — ID 55004
 
-**Kunci: D.** Kedua kelompok membutuhkan 6+6=12 kotak pemakaian tempat. Karena tak boleh bersama, jadwal harus sedikitnya 12, jadi perlu tambahan 4 dari 8. Dua belas dapat dicapai misalnya A gerak pada 1–6 dan B 7–12, kelompok lain menunggu. Ini batas penyusunan model, bukan anjuran gerak enam bagian tanpa menyesuaikan kesiapan nyata.
 
-## 83. Sulit
+
+![Diagram pengamatan](gambar/catatan-sesi.png)
+
+
+A dan B mulai pada bagian waktu yang sama. Guru ingin memilih semua nomor ketika tepat satu sesi mencatat gerak dan sesi lain mencatat jeda. Pada nomor berapa hal itu terjadi?
+
+- **A.** 1, 2, 7, dan 8.
+- **B.** 4 dan 5 saja.
+- **C.** Seluruh delapan nomor.
+- **D.** 3, 4, 5, dan 6.
+
+**Kunci: D.** Pada3/6, A bergerak sedangkan B jeda. Pada4/5, A jeda sedangkan B bergerak. Nomor1,2,7,8 sama-sama G. Catatan tidak digunakan untuk menentukan sesi yang lebih sehat.
+
+## 83. Sulit — ID 55006
 
 Guru akan meninjau kendali, arah, koordinasi dan waktu gerak. Potongan P memuat kendali/arah selama 3 bagian waktu; Q arah/koordinasi selama 2; R kendali/waktu selama 3; S koordinasi/waktu selama 1. Tepat dua potongan dipilih agar keempat aspek tercakup, dengan total paling lama 4 bagian. Pilihan yang memenuhi ialah ....
 
-A. Q dan R
-B. P dan S
-C. R dan S
-D. Q dan S
+- **A.** Q dan R
+- **B.** P dan S
+- **C.** R dan S
+- **D.** Q dan S
 
 **Kunci: B.** P/S mencakup kendali, arah, koordinasi dan waktu dengan 3+1=4 bagian. Q/R juga lengkap tetapi 2+3=5, melebihi batas. Q/S murah tetapi tidak memperlihatkan kendali; R/S memuat kendali, koordinasi, waktu tetapi tidak arah. Perlu memeriksa cakupan dan durasi bersama.
 
-## 84. Sulit
+## 84. Sulit — ID 55008
 
-Ada 8 hasil, masing-masing dicatat sesuai atau belum sesuai. Tepat 5 hasil sesuai. Catatan pertama dan terakhir belum sesuai. Pasangan ingin menemukan letak semua hasil sesuai dari gambar yang hanya menampilkan nomor 2–7. Banyak nomor yang sesuai pada bagian tengah itu ialah ....
 
-A. 3 nomor karena kedua ujung harus dikurangi dari lima
-B. 5 nomor, dengan tepat satu nomor tengah belum sesuai
-C. 4 nomor karena hasil terakhir belum sesuai
-D. 6 nomor karena semua yang di tengah pasti sesuai
 
-**Kunci: B.** Lima hasil sesuai tidak berada di kedua ujung yang sudah diketahui belum sesuai. Jadi semua lima berada di enam nomor tengah 2–7, menyisakan tepat satu belum sesuai. Mengurangi dua ujung dari lima keliru karena dua ujung bukan bagian dari kelompok hasil sesuai.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-084.png)
 
-## 85. Sulit
 
-Dua alat pemeriksa memberi tanda pada hasil yang perlu ditinjau. Pemeriksa P menandai 1,2,4; Q menandai 2,3,4. Aturan model meminta pemeriksaan ulang hanya pada hasil yang ditandai TEPAT satu pemeriksa. Hasil yang dipilih dan banyaknya ialah ....
+Delapan hasil kendali gerak dicatat. Tepat lima memenuhi kriteria; hasil pertama dan terakhir diketahui belum sesuai. Letak hasil yang sesuai pada nomor 2–7 belum diketahui dari ringkasan. Apa yang sudah pasti dari bagian tengah itu?
 
-A. 1,2,3,4, empat hasil
-B. 1 dan 3, dua hasil
-C. 2 dan 4, dua hasil
-D. hanya 4, satu hasil
+- **A.** Hanya tiga nomor sesuai karena kedua ujung perlu dikurangi dari lima.
+- **B.** Lima nomor sesuai dan satu belum sesuai; nomor yang tepat masih perlu diperiksa.
+- **C.** Keenam nomor tengah sesuai karena kedua ujung belum sesuai.
+- **D.** Tiga nomor sesuai dan tiga belum sesuai.
 
-**Kunci: B.** Nomor 2/4 ditandai keduanya sehingga bukan tepat satu. Nomor 1 hanya P,3 hanya Q, jadi dua hasil yang perlu ditinjau menurut aturan ini. Aturan menyeleksi sumber tanda, bukan menyatakan hasil bertanda bersama pasti baik atau buruk dalam keadaan nyata.
+**Kunci: B.** Lima keberhasilan berada seluruhnya pada enam nomor tengah; kedua ujung diketahui belum sesuai. Jadi ada satu yang belum sesuai di bagian tengah, tetapi belum diketahui nomor mana.
 
-## 86. Sulit
+## 85. Sulit — ID 55010
 
-Papan jadwal mempunyai 4 pos. Setiap anak maju satu pos setiap ronde, A→B→C→D→A. Rani berada di B pada ronde pertama, di D pada ronde ketiga. Seno selalu satu pos sesudah Rani mengikuti panah. Pos Seno pada ronde keempat ialah ....
+Pengamat P menandai nomor1,2,4 untuk memeriksa ulang kendali tubuh. Pengamat Q menandai nomor2,3,4 untuk memeriksa ulang kendali yang sama. Guru ingin meninjau terlebih dahulu rekaman yang hanya ditandai salah satu, karena perlu memahami perbedaan pengamatan. Nomor mana dipilih?
 
-A. D
-B. C
-C. B
-D. A
+- **A.** Nomor 2 dan 4.
+- **B.** Nomor 1 dan 3.
+- **C.** Nomor 1, 2, 3, dan 4.
+- **D.** Hanya nomor 4.
 
-**Kunci: C.** Rani pada ronde 1B,2C,3D,4A. Seno satu pos sesudahnya, jadi pada ronde 4 ia B. Dua catatan Rani konsisten dengan maju satu tiap ronde; nomor ronde pertama tidak dihitung sebagai perpindahan dari B.
+**Kunci: B.** Nomor2 dan4 ditandai keduanya. Nomor1 hanya P dan nomor3 hanya Q. Pemeriksaan prioritas ini tidak menentukan nomor lain pasti benar atau salah.
 
-## 87. Sulit
+## 86. Sulit — ID 55012
 
-Kartu G berlangsung 2 bagian waktu dan J berlangsung 1. Empat kartu harus berjumlah 6 bagian waktu. Tidak boleh ada dua G berdampingan. Banyak urutan kartu yang mungkin ialah ....
+Jadwal guru mempunyai empat pos: A keseimbangan diam, B keseimbangan saat bergerak, C gerak berirama, D operan bola lunak. Kartu peran kegiatan berganti A→B→C→D→A setiap putaran. Rani tercatat di B pada putaran pertama, dan Seno selalu satu pos berikutnya. Setelah empat putaran, pengalaman Seno kembali pada pos mana?
 
-A. 2 urutan
-B. 6 urutan
-C. 3 urutan
-D. 4 urutan
+- **A.** A, keseimbangan diam.
+- **B.** C, gerak berirama.
+- **C.** B, keseimbangan saat bergerak.
+- **D.** D, operan bola lunak.
 
-**Kunci: C.** Empat kartu minimal 4 bagian. Tambahan dua berarti tepat dua G dan dua J. Posisi dua G yang tak bertetangga pada empat tempat ialah 1/3,1/4,2/4: tiga urutan. Total durasi saja memberi enam susunan, tetapi tiga melanggar larangan G bertetangga.
+**Kunci: C.** Rani berturut-turut B,C,D,A. Seno satu pos setelahnya: C,D,A,B. Putaran pertama sudah termasuk pos awal; urutan menunjukkan pengalaman, bukan ketentuan fisik wajib.
 
-## 88. Sulit
+## 87. Sulit — ID 55014
+
+Empat kartu rekaman berturut-turut menunjukkan G berdurasi dua satuan atau J berdurasi satu satuan. Total enam satuan. Pencatat mengetahui dua G tidak berdampingan, tetapi posisi keduanya belum tercatat. Berapa kemungkinan pola yang harus diperiksa?
+
+- **A.** Dua pola.
+- **B.** Empat pola.
+- **C.** Tiga pola.
+- **D.** Enam pola.
+
+**Kunci: C.** Dari empat satuan dasar, tambahan dua berarti ada dua G dan dua J. G dapat pada1/3,1/4,atau2/4 tanpa berdekatan. Tiga pola ini adalah kemungkinan catatan, bukan penentuan jeda latihan.
+
+## 88. Sulit — ID 55016
 
 Pada model, satu jenis penanda boleh dipakai ulang sesudah tugas selesai. Tugas A memakai 3 penanda pada waktu 0–3, B memakai 2 pada 2–5, C memakai 4 pada 5–7. Pengembalian pada waktu 5 terjadi sebelum C mulai. Persediaan minimum ialah ....
 
-A. 5 penanda
-B. 6 penanda
-C. 4 penanda
-D. 9 penanda
+- **A.** 5 penanda
+- **B.** 6 penanda
+- **C.** 4 penanda
+- **D.** 9 penanda
 
 **Kunci: A.** Pada 2–3, A/B bersamaan membutuhkan 3+2=5. Pada 5, B selesai dan alat kembali sebelum C mulai sehingga C cukup 4, tidak perlu ditambah 2. Lima cukup untuk seluruh rentang. Menjumlah semua sembilan mengabaikan pemakaian ulang; mengambil maksimum satu tugas empat mengabaikan tumpang tindih awal.
 
-## 89. Sulit
+## 89. Sulit — ID 55018
 
-Satu catatan kelompok kehilangan nama pemegang kartu pemeriksa. Empat anggota A,B,C,D masing-masing memegang peran berbeda: pembaca, penyusun, pemeriksa, penyimpan. A adalah pembaca. B bukan penyimpan; C bukan penyusun atau penyimpan. Pemegang kartu pemeriksa ialah ....
+Guru memerlukan empat anak untuk tugas yang berbeda: membaca contoh, mencatat kendali gerak, mencatat kesiapan, menyimpan alat. A membaca contoh. B tidak menyimpan; C tidak mencatat kendali dan tidak menyimpan. Siapa yang mencatat kesiapan?
 
-A. A
-B. C
-C. D
-D. B
+- **A.** A
+- **B.** C
+- **C.** B
+- **D.** D
 
-**Kunci: B.** Karena A peran pembaca, C tak dapat menjadi pembaca lagi. C juga bukan penyusun atau penyimpan, sehingga C perlu menjadi pemeriksa. Sesudah itu B penyusun dan D penyimpan memenuhi sisa. Menilai hanya larangan C tanpa mengingat peran A sudah terpakai belum menentukan satu peran.
+**Kunci: B.** A sudah membaca. C tidak dapat mengambil peran kendali atau penyimpanan, sehingga satu-satunya peran berbeda yang tersisa bagi C ialah kesiapan. B mencatat kendali dan D menyimpan.
 
-## 90. Sulit
+## 90. Sulit — ID 55020
 
-Tiga kartu tersedia: P dua gerak lalu satu jeda, Q satu gerak lalu dua jeda, R dua gerak lalu dua jeda. Regu boleh memakai satu kartu dua kali atau dua kartu berbeda. Target tepat 4 kotak gerak dan 4 jeda. Dua kartu yang dapat dipakai ialah ....
+Empat cuplikan memperlihatkan berbagai aspek: P pemanasan dan kesiapan; Q koordinasi; R koordinasi dan akhir terkendali; S akhir terkendali saja. Guru ingin tepat dua cuplikan sebagai contoh empat aspek pembelajaran, bukan penilaian satu percobaan. Pilihan mana memenuhi semuanya?
 
-A. P dan Q
-B. R dan R
-C. Q dan R
-D. P dan R
+- **A.** P dan Q.
+- **B.** P dan R.
+- **C.** Q dan R.
+- **D.** P dan S.
 
-**Kunci: B.** R/R memberi 4 gerak/4 jeda. P/R memberi 4 gerak/3 jeda, P/Q 3/3, Q/R 3/4. Kedua jumlah harus cocok bersamaan. Jumlah seluruh delapan saja belum cukup bila pembagian gerak dan jeda berbeda.
+**Kunci: B.** P mencakup pemanasan serta kesiapan. R mencakup koordinasi serta akhir. P/Q kehilangan akhir, Q/R kehilangan pemanasan/kesiapan, P/S kehilangan koordinasi.
 
-## 91. Sulit
+## 91. Sulit — ID 55022
 
-Catatan rekaan memuat 3 blok gerak, masing-masing sama panjang. Ada dua jeda di antara blok, masing-masing 1 kotak. Total 11 kotak dan tidak ada bagian lain. Panjang setiap blok gerak ialah ....
 
-A. 4 kotak
-B. 2 kotak
-C. 3 kotak
-D. 5 kotak
 
-**Kunci: C.** Dua jeda memakai 2 dari 11, tersisa 9 gerak. Sembilan dibagi menjadi tiga blok sama panjang, jadi masing-masing 3. Menganggap 11 semuanya gerak mengabaikan dua kotak jeda yang sudah termasuk total.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-091.png)
 
-## 92. Sulit
 
-Pada tiga ronde, A harus mencoba pos P,Q,R masing-masing sekali. B selalu memakai pos yang BERBEDA dari pos A pada ronde sebelumnya; pada ronde pertama B di R. Ronde kedua B di Q, ronde ketiga B di P. Jika aturan hanya menyatakan pos B berbeda dari pos A pada ronde sebelumnya, apakah urutan A dapat dipastikan satu macam?
+Rekaman model memuat tiga blok gerak dengan panjang sama, dipisahkan dua jeda masing-masing satu bagian. Ringkasan menunjukkan sebelas bagian seluruhnya. Guru hanya ingin memeriksa apakah pembagian waktu dalam catatan konsisten. Berapa bagian tiap blok gerak?
 
-A. tak ada satu urutan A yang memenuhi
-B. belum; beberapa urutan A masih memenuhi larangan itu
-C. ya; urutan A selalu P–Q–R
-D. ya; urutan A selalu Q–P–R
+- **A.** Dua bagian.
+- **B.** Empat bagian.
+- **C.** Tiga bagian.
+- **D.** Lima bagian.
 
-**Kunci: B.** B di Q pada ronde kedua hanya melarang A 1=Q; B di P pada ronde ketiga hanya melarang A 2=P. Urutan A=P–Q–R memenuhi, dan A=R–Q–P juga memenuhi. Jadi informasi yang berupa larangan berbeda tidak menentukan satu urutan. Larangan itu hanya membandingkan satu ronde sebelumnya, bukan seluruh riwayat pos.
+**Kunci: C.** Dua jeda memakai dua bagian dari sebelas. Sembilan sisanya terbagi tiga blok sama, sehingga tiga per blok. Ini pembacaan model, bukan resep aktivitas atau jeda.
 
-## 93. Sulit
+## 92. Sulit — ID 55024
+
+Kartu tugas A berarti keseimbangan, B gerak berirama, C koordinasi bola. Nara mencoba setiap tugas sekali dalam tiga putaran. Catatan hanya menyebut bahwa Nara tidak memilih B pada putaran1 dan tidak memilih A pada putaran2. Apakah urutannya dapat diketahui secara pasti?
+
+- **A.** Ya, harus A–B–C.
+- **B.** Tidak; misalnya A–B–C dan C–B–A sama-sama memenuhi dua petunjuk.
+- **C.** Ya, harus C–A–B.
+- **D.** Tidak ada urutan yang memenuhi.
+
+**Kunci: B.** A–B–C memenuhi karena A bukan B pada pertama dan B bukan A pada kedua. C–B–A juga memenuhi. Catatan dua larangan belum menentukan satu urutan.
+
+## 93. Sulit — ID 55026
 
 Satu kegiatan dinilai dari kendali dan ketepatan arah. Pada percobaan P kendali sesuai/arah belum; Q kendali belum/arah sesuai. Tanggapan yang paling kuat ialah ....
 
-A. dua aspek pernah terlihat sesuai pada percobaan berbeda; belum ada bukti keduanya sesuai bersama pada satu percobaan
-B. kendali dan arah tidak dapat diamati terpisah sama sekali
-C. kedua percobaan harus disebut salah pada semua aspek
-D. seluruh tugas sudah lengkap karena ada dua catatan sesuai
+- **A.** dua aspek pernah terlihat sesuai pada percobaan berbeda; belum ada bukti keduanya sesuai bersama pada satu percobaan
+- **B.** kendali dan arah tidak dapat diamati terpisah sama sekali
+- **C.** kedua percobaan harus disebut salah pada semua aspek
+- **D.** seluruh tugas sudah lengkap karena ada dua catatan sesuai
 
 **Kunci: A.** Kendali ada pada P, arah ada pada Q, tetapi tidak satu pun catatan menunjukkan keduanya sekaligus. Menggabungkan dua bukti dari percobaan berbeda menjadi satu hasil lengkap mengubah kejadian. Dua kemajuan tetap dapat dicatat untuk memilih latihan berikut.
 
-## 94. Sulit
+## 94. Sulit — ID 55028
 
-Dua paket alat P dan Q berharga 4 dan 3 kartu tukar pada model. Setiap P memberi 2 penanda, Q memberi 1 penanda. Regu punya 10 kartu tukar dan harus mendapatkan sedikitnya 4 penanda; tidak boleh memecah paket. Pilihan dengan sisa kartu terbanyak ialah ....
 
-A. satu P dua Q, sisa 0 kartu
-B. satu P satu Q, sisa 3 kartu
-C. tiga Q, sisa 1 kartu
-D. dua P, sisa 2 kartu
 
-**Kunci: D.** Dua P memberi empat penanda dan memakai 8, sisa 2. Satu P dua Q juga memberi empat tetapi memakai 10, sisa 0. Tiga Q baru tiga penanda, satu P/Q juga tiga, meski ada sisa. Jadi sisa terbesar di antara rencana yang memenuhi kebutuhan adalah dua, bukan memilih sisa terbesar sambil mengabaikan target.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-094.png)
 
-## 95. Sulit
 
-Kantong alat berisi 4 penanda merah dan 3 biru. Pada model pengambilan acak, warna baru dilihat setelah penanda dikeluarkan. Penanda yang sudah keluar tidak dimasukkan lagi selama pengambilan. Pos tugas memerlukan paling sedikit 3 merah dan 2 biru. Banyak penanda paling sedikit yang perlu diambil agar dua kebutuhan warna PASTI terpenuhi ialah ....
+Guru ingin semua anak memperoleh pengalaman gerak, dengan alat layak, pilihan yang sesuai kemampuan, dan kesempatan menyampaikan rasa tidak nyaman. Empat rencana telah disusun. Mana yang memenuhi seluruh tujuan?
 
-A. 7
-B. 5
-C. 4
-D. 6
+- **A.** P saja.
+- **B.** R saja.
+- **C.** S saja.
+- **D.** Q saja.
 
-**Kunci: D.** Lima belum menjamin: bisa berisi 4 merah/1 biru, atau 2 merah/3 biru, masing-masing kekurangan satu kebutuhan. Dengan enam dari tujuh, yang tertinggal hanya satu; isi yang diambil 3 merah/3 biru atau 4 merah/2 biru. Keduanya memenuhi. Jadi enam cukup dan lima belum, tanpa menebak urutan warna. Ini pengambilan penanda di meja, bukan gerak dengan pandangan ditutup.
+**Kunci: D.** Q memberi akses kepada semua anak, memeriksa alat, menyediakan bentuk penyesuaian, dan memperhatikan keluhan. P/R/S mengabaikan salah satu unsur yang diminta.
 
-## 96. Sulit
+## 95. Sulit — ID 55030
 
-Regu mengatur enam kartu tugas berurutan. P dibaca pada awal, Q pada akhir. Empat kartu tengah A,B,C,D berbeda dan hanya aturan tambahan A harus tepat sebelum B dan C tidak boleh menjadi kartu tengah pertama. Banyak susunan empat kartu tengah ialah ....
+Rani mencoba dua bentuk gerak. Pada I ia menggunakan alat yang belum pas ukurannya; pada II alat disesuaikan, ruang dipindah, dan guru memberi contoh baru. Hasil II lebih terkendali. Temannya mengatakan ukuran alat pasti merupakan satu-satunya penyebab. Apa penilaian yang lebih kuat?
 
-A. 12 susunan
-B. 3 susunan
-C. 4 susunan
-D. 6 susunan
+- **A.** Ukuran alat pasti satu-satunya sebab karena hasil II lebih baik.
+- **B.** Ruangan pasti satu-satunya sebab, sehingga ukuran alat tidak perlu diperhatikan.
+- **C.** Contoh guru pasti tidak berkaitan dengan hasil karena peserta sama.
+- **D.** Perubahan alat, ruang dan contoh terjadi bersama. Belum cukup bukti menentukan pengaruh satu unsur saja.
 
-**Kunci: C.** Blok A–B, kartu C dan D menjadi tiga unsur. Enam susunan mungkin sebelum batas tambahan. Dua yang dimulai C dilarang: C–A–B–D dan C–D–A–B. Empat tersisa AB–C–D, AB–D–C, D–AB–C, D–C–AB. P/Q di ujung tidak diurut ulang. Jadi empat, bukan enam hanya karena ada satu blok tetap.
+**Kunci: D.** Beberapa bagian kondisi berubah sekaligus. Hasil dapat dicatat sesuai kejadian, tetapi tidak mendukung simpulan satu penyebab tanpa bukti yang memisahkan perubahan.
 
-## 97. Sulit
+## 96. Sulit — ID 55032
+
+Enam kartu video terdiri atas P pembuka, Q penutup, serta A,B,C,D cuplikan belajar yang berbeda. A memperlihatkan alat sebelum dipakai dan B memperlihatkan alat saat dipakai; A harus tepat sebelum B. C berisi masukan, tidak boleh langsung setelah pembuka. P selalu pertama dan Q terakhir. Berapa susunan empat kartu tengah yang memenuhi?
+
+- **A.** Dua susunan.
+- **B.** Enam susunan.
+- **C.** Empat susunan.
+- **D.** Delapan susunan.
+
+**Kunci: C.** A–B menjadi satu blok. Tiga unsur AB,C,D memiliki enam urutan, tetapi dua yang dimulai C tidak boleh. Empat tersisa: AB–C–D, AB–D–C, D–AB–C, D–C–AB.
+
+## 97. Sulit — ID 55034
 
 A dan B mencoba tugas sama pada 5 kesempatan yang sama nomornya. A berhasil pada 1,2,4; B pada 2,3,4. Guru ingin memilih dua nomor yang menunjukkan KEDUANYA berhasil tanpa melihat nomor lain. Banyak pilihan pasangan nomor ialah ....
 
-A. 3 pilihan dari empat nomor 1,2,3,4
-B. tidak ada karena hasil masing-masing tidak sama seluruhnya
-C. 1 pilihan, yaitu 2 dan 4
-D. 2 pilihan, yaitu 1/2 dan 3/4
+- **A.** 3 pilihan dari empat nomor 1,2,3,4
+- **B.** tidak ada karena hasil masing-masing tidak sama seluruhnya
+- **C.** 1 pilihan, yaitu 2 dan 4
+- **D.** 2 pilihan, yaitu 1/2 dan 3/4
 
 **Kunci: C.** Keberhasilan bersama hanya 2/4. Karena harus memilih dua nomor yang keduanya menunjukkan dua anak berhasil, pasangan itu satu-satunya. Gabungan 1/2/3/4 mencakup keberhasilan setidaknya satu anak, bukan keduanya pada setiap nomor.
 
-## 98. Sulit
+## 98. Sulit — ID 55036
 
-Satu kotak berisi 8 penanda. Tugas P meminjam 3 dan mengembalikan hanya 2 karena satu masih dipakai untuk pemeriksaan. Tugas Q kemudian meminjam 4. Berapa penanda di kotak dan yang masih di luar kotak setelah Q meminjam, tanpa menganggap yang tertahan hilang?
+Delapan penanda layak berada di kotak. Kelompok P meminjam tiga lalu mengembalikan dua karena satu masih digunakan pemeriksa. Q kemudian meminjam empat, belum mengembalikannya. Apa hasil pencatatan yang benar?
 
-A. 3 di kotak,5 di luar
-B. 4 di kotak,4 di luar
-C. 3 di kotak,4 di luar
-D. 2 di kotak,6 di luar
+- **A.** Tiga di kotak, lima masih dipinjam; tidak ada penanda yang dinyatakan hilang dari catatan ini.
+- **B.** Tiga di kotak, empat dipinjam, satu pasti hilang.
+- **C.** Empat di kotak, empat dipinjam.
+- **D.** Dua di kotak, enam dipinjam.
 
-**Kunci: A.** Kotak 8−3+2=7 setelah P; masih satu di luar untuk pemeriksaan. Q meminjam 4 menyisakan 3. Di luar ada 1 tertahan+4 dipakai Q=5. Total 3+5 tetap 8; yang masih dipakai tidak dinyatakan hilang atau dihapus dari hitungan.
+**Kunci: A.** Kotak berisi 8−3+2−4=3. Di luar masih ada satu pada P dan empat pada Q, total lima. Semua delapan diketahui keberadaannya.
 
-## 99. Sulit
+## 99. Sulit — ID 55038
 
 Tugas boleh dimulai hanya jika kesiapan anak DAN kelayakan alat sudah dipastikan. Catatan P: siap/alat belum diperiksa; Q: siap/alat layak; R: belum siap/alat layak; S: kesiapan belum diamati/alat layak. Pembagian yang sesuai bukti ialah ....
 
-A. Q memenuhi; R jelas belum; P dan S masih memerlukan bukti yang berbeda
-B. hanya Q memenuhi; P,R,S semuanya pasti belum siap
-C. P dan Q memenuhi; R dan S pasti memakai alat rusak
-D. Q dan S memenuhi; P dan R jelas gagal pada semua aspek
+- **A.** Q memenuhi; R jelas belum; P dan S masih memerlukan bukti yang berbeda
+- **B.** hanya Q memenuhi; P,R,S semuanya pasti belum siap
+- **C.** P dan Q memenuhi; R dan S pasti memakai alat rusak
+- **D.** Q dan S memenuhi; P dan R jelas gagal pada semua aspek
 
 **Kunci: A.** Q memiliki dua syarat yang sudah benar. R telah diketahui belum siap. Pada P alatnya belum diketahui, sedangkan pada S kesiapannya belum diamati. Belum diketahui tidak sama dengan pasti salah atau benar. Maka perlu memeriksa hal berbeda pada P dan S; kegiatan nyata tetap menunggu kesiapan dan alat layak.
 
-## 100. Sulit
+## 100. Sulit — ID 55040
 
-Tiga sesi rekaan mempunyai jumlah gerak P 4,Q 5,R 6 kotak. Regu akan memilih tepat dua sesi. Jumlah yang dipilih harus paling sedikit 10 dan selisih gerak antar-sesinya tidak lebih dari 1 kotak. Pasangan yang memenuhi ialah ....
 
-A. P dan R
-B. ketiga pasangan sama-sama memenuhi
-C. Q dan R
-D. P dan Q
 
-**Kunci: C.** P/Q berjumlah 9, kurang 10. P/R berjumlah 10 tetapi selisih 2, melebihi 1. Q/R berjumlah 11 dan selisih 1, memenuhi dua batas. Pilihan perlu diuji pada jumlah dan selisih, bukan hanya salah satu.
+![Diagram pengamatan](gambar/revisi-pjok2-bugar-100.png)
+
+
+Guru ingin menilai tiga aspek kebugaran dasar melalui satu percobaan: murid memahami tugas sebelum mulai, menggunakan alat yang sesuai, dan mengakhiri gerak dengan kendali. Dari empat rekaman penilaian, mana yang menunjukkan ketiga aspek berjalan sesuai pada percobaan yang sama?
+
+- **A.** P.
+- **B.** Q.
+- **C.** R.
+- **D.** S.
+
+**Kunci: C.** R mencatat bukti ketiga aspek. P belum menunjukkan akhir; Q alat belum sesuai; S pemahaman awal belum diketahui. Satu hasil belum diamati tidak boleh dianggap benar ataupun salah.

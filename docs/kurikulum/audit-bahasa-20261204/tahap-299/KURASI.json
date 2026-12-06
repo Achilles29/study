@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "fa1f765068043e8f31381efa77a723d4ad42f9ff512d56dd962da1b27aeb7329",
+  "questions_read": 100,
+  "questions_reauthored": 42,
+  "questions_retained": 58,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "7bd305dbd5b578b36a8ff705032b971863f69a9294f2f0b1c62d76773487061d",
+  "findings": "100 originals/final prompts, four options, keys and explanations read. 42 rewritten, 58 retained. Normal nonpathogenic life stages, variation, conservation, observational limits and records, symbolic stage changes. #14 safe viewing only; #20/26/40/43/50/55 passive documentation; #35 pre-existing records; #36 museum illustration of larva/adult differences. #63/70/76/79/83/95 converted to educational cards, display capacity/schedules or archives; no optimisation of organism propagation, no manipulating animals or harmful husbandry. #77 missing photos rather than death inference. #83 set-intersection plus assignment constraint. #82/92 fixed diagram records, #100 symbolic family timeline only; all short durations are animation-specific, not real species recommendations. #74 hypothetical species Z does not establish universal wing criterion.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      2,
+      23,
+      61,
+      64
+    ],
+    "new_source_count": 4,
+    "retained_media_sha256": "1d320dff7b764cd1e7b651511c32dcb2a477da9ad50ede0cc5413ee87ff18fdd",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "562daf844de5010c2ad5c79965aff78bc10dd766b25e271de1d5a39f9b04b728",
+    "media_native_sha256": "5ac7d0f6c13518af326c4aac8daab636ccd9b82076db6d32f897b98c7f843f46",
+    "media_design_sha256": "72e4cd804845b3f5ecc714aa49a4de646626eaa98739c6e991b3a4c3bed33869",
+    "visual_review": "Four original illustrations; #23 egg icon corrected to depict jelly eggs rather than butterfly-style leaf before apply, version1 and native file retained; exact native pixels.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "Original RESEARCH.md, local semester1 unit3, previously reviewed official IPAS Fase B; AMNH and NHGRI verified 6 Dec 2026",
+    "support_sources": [
+      "https://www.amnh.org/explore/news-blogs/life-cycle-butterfly",
+      "https://www.amnh.org/exhibitions/frogs-a-chorus-of-colors/reproduction/tadpoles",
+      "https://www.genome.gov/genetics-glossary/Trait",
+      "https://extension.okstate.edu/fact-sheets/grasshopper-control-in-gardens-and-landscapes",
+      "https://lepsoc.org/frequently-asked-questions/"
+    ],
+    "guide_read": "Butterfly four stages, tadpoles transform in typical pond frogs and stage duration varies, grasshopper three stages from OSU official indexed excerpt, NHGRI characteristics may depend on genes/environment/both. LepSoc FAQ opened, targeted molt find not accessible now; prior original review for molting. No pest management, breeding instructions, exact biological growth durations, or official Olympiad calibration."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct life stages, variation and conservation,30 comparisons and observational evidence,40 multi-constraint stage and variation data puzzles",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 120 shared export rows across two packets, not extra IDs.",
+    "Editorial tier and independence review, no empirical Olympiad calibration."
+  ]
+}

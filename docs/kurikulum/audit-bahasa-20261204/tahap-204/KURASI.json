@@ -1,0 +1,51 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "6af456c779276c4c0a2f843e721278eff782b23df950673eeb0f410b8012e67c",
+  "questions_read": 100,
+  "questions_reauthored": 41,
+  "questions_retained": 59,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "f007a32ec050af45c541226b694e55c31ab207b76b87de088d847ad02a252a4f",
+  "findings": "All original 100 prompts, choices, keys, explanations and original toy-grid PNG reviewed. Replace unrelated/unsafe distractors and awkward phrasing; strengthen explicit goals and inputs. Retain benign paper instruction debugging, not vulnerability reproduction or security exploits. #64 distinction with incomplete evidence, #69 exact positions, #76 distinct toy hypotheses, #77 remaining false acceptance, #84 minimum two swaps, #94 both separating cards explicitly. #61 and #72 minimum operations checked on paper grid only. No actual system access, credentials or offensive workflows.",
+  "images": {
+    "source_image_references": 5,
+    "kept_numbers": [
+      9,
+      32,
+      58,
+      61,
+      72
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      69,
+      94
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "7a1a3fb26931184bf73515660ce359107d93169d26e7304c6d82c62592f8c7e8",
+    "detached_media_sha256": "fad97539d453581dc8876922f1d486d686c946176436db0820d7693ee4f61975",
+    "media_source_sha256": "1e168668596e2b02681b27984ea02b291663a13d9045759cc714a2edcf0329aa",
+    "media_native_sha256": "ff19919eede91d4d1fc1c87b846752e5de42b9a072125c1d1205b7d042f9ddaa",
+    "media_design_sha256": "3d9f4f8cbdfbe05cde56953bab1a73793dcc5422876fb6696b6a0e8d29abbdc2",
+    "visual_review": "Original 3x3 numbered toy grid with direction labels. New target ABCD / actual ADCB and four shape-color cards inspected; second and third distinguish the two toy rules. Pixels matched, files preserved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "https://teachcomputing.org/curriculum/key-stage-1/programming-a-robot-algorithms",
+    "guide_read": "Fase A semester1 unit4, original RESEARCH and prior CS Unplugged Kidbots, Teach Computing Robot algorithms and Happy Loops general paper debugging and consistent initial states. No network, system security, vulnerability or exploit tasks."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic recognition and correction;30 cause/goal comparison;40 constrained corrections, evidence, operation counts and case testing",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,41 revised,59 retained. No new IDs.",
+    "Five original refs kept and two new diagrams. Files preserved.",
+    "Difficulty editorial, not empirical Olympiad calibration. Paper instruction debugging only."
+  ]
+}

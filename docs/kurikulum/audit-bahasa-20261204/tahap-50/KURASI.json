@@ -1,0 +1,157 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "4fbae7f14e1ffafd4e7f775c2371ccb75b43e926985adf4456fa536e34a949c4",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "Original eight image references show same misleading card titled mix two colors with plus signs connecting three; old2/5/10/16/20/70/74 ambiguous alternative contrast choices, old38 lacks named source color, old24 no target color, old73 one available line but key requires two applications, old86 tautology. Rewritten visual observation, traditional RYB school paint model explicitly scoped, actual sample variation, color vs shape, contrast without arbitrary aesthetic rules, pattern, composition, correction and evidence.",
+  "selected_post_reading_corrections_draft_numbers": {
+    "4": "Actual Q yellow.",
+    "8": "Actual R orange.",
+    "12": "Illustrative yellow-blue to green, no experiment claim.",
+    "16": "Q yellow star and blue field.",
+    "19": "Variation from material/proportion.",
+    "20": "Actual red-blue alternating; stem requires image.",
+    "25": "P light blue.",
+    "29": "Illustrative Q red+white.",
+    "34": "Model green row2.",
+    "43": "P yellow rays unobstructed sun.",
+    "47": "Both differing colors can meet same criterion.",
+    "50": "Separate samples, compare observations.",
+    "52": "R Q P light to dark.",
+    "57": "Do not claim unperformed experiment.",
+    "64": "S alone exact repeat yellow2,5.",
+    "70": "Jingga replaces green; both results use red.",
+    "77": "Explicit light-to-dark requested.",
+    "82": "R only correct roof, body, inner window color.",
+    "90": "Line pattern distinguishes without color.",
+    "94": "Unknown actual source cannot be inferred solely from hue.",
+    "96": "Q maintains both field colors and adds border.",
+    "100": "Only move obstruction keep functions."
+  },
+  "images": {
+    "source_image_references": 8,
+    "kept_numbers": [],
+    "new_numbers": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      24,
+      25,
+      32,
+      47,
+      51,
+      53,
+      66
+    ],
+    "new_source_count": 13,
+    "media_design_sha256": "80b7b556dc6fe30e9c4d51a84f7b9aa5dcad860ed86ff7eb80113dc84ba90192",
+    "media_source_sha256": "9604c0c1d310b9f3896ccc69e373d1720d386be57b90963b7b30c5c3fde607b5",
+    "media_native_sha256": "406819f8010e6c9ec3caaaba9c79f286ac948d7b11d08f82555c45154394b727",
+    "visual_review": "Original 900x500 card opened, title Coba campur dua warna with three labeled swatches and two plus signs. Removed eight references; original file stays. All13 new original swatch and composition visuals opened via three contact sheets; draft answers checked:4 Q,8 R,12 green,16 Q,20 red,25 P,29 Q,34 green,43 P,52 R-Q-P,64 S,82 R,96 Q. Model diagrams explicitly illustrative and not measured paint results. Source/native original and new pixels checked and source hashes verified. New visuals distributed across difficulty tiers.",
+    "cards": {
+      "1": {
+        "file": "revisi-warna-dasar-029.png",
+        "description": "P red; Q red+white example pink; R red+black example dark red, labeled illustrative model",
+        "answer": "Q",
+        "authored_number": 29
+      },
+      "2": {
+        "file": "revisi-warna-dasar-052.png",
+        "description": "same stylized leaf shape P dark green, Q medium, R light green",
+        "answer": "R-Q-P",
+        "authored_number": 52
+      },
+      "3": {
+        "file": "revisi-warna-dasar-064.png",
+        "description": "P M K B M B K; Q K M B K M B; R M K B M K M; S M K B M K B (labels)",
+        "answer": "S",
+        "authored_number": 64
+      },
+      "4": {
+        "file": "revisi-warna-dasar-082.png",
+        "description": "P yellow body red roof yellow window inside; Q blue roof; R yellow body red roof blue window inside; S blue window outside",
+        "answer": "R",
+        "authored_number": 82
+      },
+      "7": {
+        "file": "revisi-warna-dasar-034.png",
+        "description": "row1 red+yellow -> orange; row2 yellow+blue -> blank; row3 red+blue -> purple; illustrative",
+        "answer": "Hijau",
+        "authored_number": 34
+      },
+      "8": {
+        "file": "revisi-warna-dasar-096.png",
+        "description": "P changes circle red; Q blue circle on same blue field with white outline; R changes field white; yellow triangle in all",
+        "answer": "Q",
+        "authored_number": 96
+      },
+      "24": {
+        "file": "revisi-warna-dasar-043.png",
+        "description": "both yellow sun blue sky; P yellow rays and unobstructed sun, Q red rays and green field covering part of sun",
+        "answer": "P",
+        "authored_number": 43
+      },
+      "25": {
+        "file": "revisi-warna-dasar-025.png",
+        "description": "P light blue; Q dark blue",
+        "answer": "P",
+        "authored_number": 25
+      },
+      "32": {
+        "file": "revisi-warna-dasar-004.png",
+        "description": "P red; Q yellow; R blue; S green",
+        "answer": "Q",
+        "authored_number": 4
+      },
+      "47": {
+        "file": "revisi-warna-dasar-008.png",
+        "description": "P red; Q yellow; R orange",
+        "answer": "R",
+        "authored_number": 8
+      },
+      "51": {
+        "file": "revisi-warna-dasar-012.png",
+        "description": "illustrative yellow+blue -> green (not measured paint)",
+        "answer": "Hijau",
+        "authored_number": 12
+      },
+      "53": {
+        "file": "revisi-warna-dasar-016.png",
+        "description": "P yellow star yellow background visible via outline; Q yellow star blue background",
+        "answer": "Q",
+        "authored_number": 16
+      },
+      "66": {
+        "file": "revisi-warna-dasar-020.png",
+        "description": "red blue red blue blank",
+        "answer": "Merah",
+        "authored_number": 20
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-rupa.md",
+    "teacher_guide": "https://repositori.kemendikdasmen.go.id/35940/1/Seni_Rupa_BG_KLS_I_Rev.pdf",
+    "guide_read": "Fase A text lines2108–2162 previously read; lines5650–5750 shape/line/color experimentation; 6015–6034 mixing and pattern; glossary6278–6282 RYB primary and orange/green/purple secondary. Local class1 grouping and cited CP 2025.",
+    "limits": "Traditional paint model scoped to lesson, not universal light/digital color rules. Real materials and proportions vary; no measured pigment claims from rendered swatches. Original geometry only. No empirical difficulty calibration."
+  },
+  "difficulty_alignment": {
+    "status": "verified",
+    "ordering_sha256": "2709bd183d21cd3bbc1f004e1e0c7ccc5729f72ee558e447f479643392099fa7",
+    "draft_tiers": "30 recognition,30 intermediate,40 reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": true
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. Eight repeated image references detached; 13 original diagram references attached.",
+    "No original or unrelated image files removed."
+  ]
+}

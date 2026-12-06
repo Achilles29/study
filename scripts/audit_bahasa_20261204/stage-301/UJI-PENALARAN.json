@@ -1,0 +1,417 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "fece69e9de8ae0515a9cfe75d1dd882d99907660f9c00a8b6aaffaef9fa26e92",
+  "scope": "40 semantic checks; 37 baseline finite aspects reproduced without writing source verifier output; 10 explicit adaptations/concept proofs. Real experiment not performed.",
+  "original_verifier_sha256": "5386938dff8605ef675f5e8a8ea88f2fb1408c8331d20ec3f03a14e1018fea2a",
+  "records": [
+    {
+      "number": 61,
+      "id": 42562,
+      "key": "B",
+      "answer": "1 gram",
+      "reason": "Total air47−7=40, komponen terlihat19+17+3=39, sisanya1.",
+      "updated_model": "symbolic mass partition",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 42564,
+      "key": "A",
+      "answer": "24 gram pada keduanya",
+      "reason": "Keluarkan alas awal4 dari28, embun luar akhir3 dari27, keduanya24.",
+      "updated_model": "corrected shared boundary 24",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 42566,
+      "key": "D",
+      "answer": "P kehilangan lebih banyak gram, tetapi Q kehilangan bagian lebih besar dari air awalnya",
+      "reason": "P8/20=40%, Q6/10=60%; kehilangan mutlak P8 lebih besar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 42568,
+      "key": "B",
+      "answer": "Lebar menambah 2 gram pada kedua keadaan udara; aliran menambah 3 gram pada kedua lebar.",
+      "reason": "Empat sel: lebar4−2 dan7−5 keduanya2; aliran5−2 dan7−4 keduanya3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 42570,
+      "key": "B",
+      "answer": "Paling sedikit 3 gram dan paling banyak 4 gram",
+      "reason": "Tiga melalui gas pasti, lima cair pasti tidak, satu tidak diketahui; rentang3 atau4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 42572,
+      "key": "D",
+      "answer": "Dua kartu 20 g/2 potong: dibungkus di jendela dan tanpa bungkus di teduh.",
+      "reason": "P dan S valid; Q salah jumlah potong, R salah massa. Dua kombinasi tepat masih hilang.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 42574,
+      "key": "D",
+      "answer": "P 22→8 kehilangan 14 gram; Q 18→7 kehilangan 11 gram",
+      "reason": "Empat massa membulat masing-masing20,10,20,5; penurunan P14>11 menjadi kontra contoh.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 42576,
+      "key": "A",
+      "answer": "12",
+      "reason": "Tiap putaran memerlukan6 awal dan berkurang bersih3, sebelum putaran ketiga harus6 sehingga awal minimal6+6.",
+      "updated_model": "token cycle minimum12",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 42578,
+      "key": "D",
+      "answer": "Paling sedikit 10 gram dan paling banyak 20 gram",
+      "reason": "Total keluar20 dari40 awal; Q paling banyak10, sehingga P setidaknya10 dan paling banyak20.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 42580,
+      "key": "B",
+      "answer": "13 menit",
+      "reason": "Tahap satu tiga seri berurutan selesai3,6,9; tahap dua durasi4 selesai7,10,13, dua jalur cukup.",
+      "updated_model": "animation schedule minimum13",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 42582,
+      "key": "D",
+      "answer": "Massa per petak menjadi dua kali; volume lebih kecil belum membuktikan gas berubah menjadi cair.",
+      "reason": "4 dibagi8 setengah dan dibagi4 satu; massa tetap dan keadaan wujud tak dinyatakan dari volume saja.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 42584,
+      "key": "B",
+      "answer": "Es awal A 8–12 gram; es akhir B tidak kurang daripada A, tetapi dapat sama.",
+      "reason": "B awal≤10 karena perlu cair2, A awal≥8 dan≤12. A akhir≤8, B akhir≥8; kesamaan pada awal12/6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 42586,
+      "key": "A",
+      "answer": "K–N dan M–N",
+      "reason": "K dan M membantah dapat dibalik berarti perubahan wujud, N membantah wujud kembali berarti bentuk kembali.",
+      "updated_model": [
+        [
+          "K",
+          "N"
+        ],
+        [
+          "M",
+          "N"
+        ]
+      ]
+    },
+    {
+      "number": 74,
+      "id": 42588,
+      "key": "A",
+      "answer": "Menit 3, 6, 9: tiga foto",
+      "reason": "Satu foto mencakup maksimal3 onset; 8 butuh tiga, jadwal3/6/9 menutup1–8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 42590,
+      "key": "D",
+      "answer": "Setelah koreksi, suhu keduanya 10°C; kehilangan P memang lebih banyak, tetapi perbedaan itu belum dijelaskan oleh suhu yang dicatat",
+      "reason": "P memiliki tambahan2 sehingga12→10, Q tepat10; kehilangan6 dan4 bukan akibat beda suhu yang tercatat.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 42592,
+      "key": "C",
+      "answer": "6 gram cair, suhu 5 derajat di atas acuan.",
+      "reason": "Tiga tombol masing-masing2 gram menyelesaikan perubahan es, lima sisanya menaikkan suhu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 42594,
+      "key": "D",
+      "answer": "P 6, Q 0, R 6 gram es; akhir 10 gram.",
+      "reason": "P≥2 es, Q≤5 es agar ada cair, R≥1 es. Hanya pilihan6/0/6; jumlah12−2+1−1=10.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 42596,
+      "key": "B",
+      "answer": "Keluar 4 gram; uap di dalam 2 gram",
+      "reason": "Awal isi24 setelah−3+2=23; akhir26−5−2=19, keluar4. Terlihat7+8+2=17, uap2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 42598,
+      "key": "A",
+      "answer": "Pada suhu sama X justru memerlukan waktu lebih lama daripada Y; pasangan silang 5 lawan 10 tidak memisahkan jenis cairan dari suhu",
+      "reason": "Hangat X5>Y4, sejuk X12>Y10; pasangan silang mengubah dua faktor.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 42600,
+      "key": "C",
+      "answer": "Air awal keduanya 10 gram; P menguap 4 gram dan Q 6 gram",
+      "reason": "P dikoreksi12→10 awal,8→6 akhir; selisih4. Q10→4 kehilangan6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 42602,
+      "key": "D",
+      "answer": "Air yang mengembun dari Q dan garam padat R.",
+      "reason": "Pasir di P tertahan, gas air Q dapat menjadi cair, R garam tersisa setelah pasir terpisah.",
+      "updated_model": "Q gas-to-liquid water, R solid salt"
+    },
+    {
+      "number": 82,
+      "id": 42604,
+      "key": "B",
+      "answer": "14 gram mencair; gabungan akhir 32 gram",
+      "reason": "Es tersedia26 dan tinggal12, perubahan14. Cair10−4+14=20, total32.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 42606,
+      "key": "D",
+      "answer": "7 gram",
+      "reason": "Selang tanpa tambahan kehilangan4; 16−4=12 semestinya, tercatat19 jadi ada7 tambahan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 42608,
+      "key": "A",
+      "answer": "Kedua sifat paling sedikit 1 paling banyak 5; tanpa satu pun paling sedikit 0 paling banyak 4",
+      "reason": "Irisan minimum6+5−10=1, maksimum5. Tanpa keduanya =10−(11−irisan) yaitu0 sampai4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 42610,
+      "key": "C",
+      "answer": "Mulai dari lentur atau menyerap, lalu uji sifat lainnya dari dua itu; paling banyak dua uji dan satu belum menjamin",
+      "reason": "Lentur/serap membentuk pasangan dua ciri unik. Merah memisahkan1 dan3, satu pertanyaan tambahan tak cukup cabang3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 42612,
+      "key": "A",
+      "answer": "Y→X seharusnya membeku; X padat, Y cair, Z gas",
+      "reason": "Menguap/mengembun Y/Z harus kedua benar agar maksimal satu galat, sehingga X padat dan Y→X membeku.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 42614,
+      "key": "C",
+      "answer": "2–3 gram",
+      "reason": "Tetes4, sumber selain P hanya dua, sehingga minimal2 P; P sendiri menyediakan maksimum3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 42616,
+      "key": "B",
+      "answer": "H–C menjadi 8 gram es/4 cair; C–H menjadi 5 gram es/7 cair.",
+      "reason": "H dari8/4 menjadi4/8 lalu C8/4. C dari8/4 menjadi10/2 lalu H5/7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 42618,
+      "key": "A",
+      "answer": "Keduanya memperoleh 4 gram garam kering; A mengumpulkan seluruh garam awal, B baru 4 dari 6",
+      "reason": "Kurangi air basah1 atau3 dari5 atau7, masing-masing4. Penyebut garam awal4 vs6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 42620,
+      "key": "C",
+      "answer": "Sesudah menit nyata 6 dan paling lambat menit 10",
+      "reason": "A 0+3×2=6 masih es; B4+2×3=10 cair, akhir terikat (6,10].",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 42622,
+      "key": "C",
+      "answer": "A dan C, 11 gram",
+      "reason": "A+C kupon4 awal16 sisa11, A+D10, triple BCD awal21, yang lain tidak unggul atau tidak sah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 42624,
+      "key": "B",
+      "answer": "C dan D, 6 menit",
+      "reason": "C menutup K, D menutup L/M. A+B lengkap7, B+C tidak L, A+C tidak M. Set lengkap biaya minimum6.",
+      "updated_model": [
+        [
+          7,
+          [
+            "A",
+            "B"
+          ]
+        ],
+        [
+          9,
+          [
+            "A",
+            "D"
+          ]
+        ],
+        [
+          6,
+          [
+            "C",
+            "D"
+          ]
+        ],
+        [
+          8,
+          [
+            "A",
+            "B",
+            "C"
+          ]
+        ],
+        [
+          12,
+          [
+            "A",
+            "B",
+            "D"
+          ]
+        ],
+        [
+          10,
+          [
+            "A",
+            "C",
+            "D"
+          ]
+        ],
+        [
+          9,
+          [
+            "B",
+            "C",
+            "D"
+          ]
+        ],
+        [
+          13,
+          [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        ]
+      ],
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 42626,
+      "key": "A",
+      "answer": "A 3→2, B 2→2, C 2→2 tetapi dari cair/gas berubah menjadi padat/gas.",
+      "reason": "A kehilangan kategori es, B tetap dua, C larutan cair dan gas berubah jadi garam padat dan gas.",
+      "updated_model": "phase categories 3->2,2->2,2->2 with differing membership"
+    },
+    {
+      "number": 94,
+      "id": 42628,
+      "key": "C",
+      "answer": "Batas 6°C; yang 5°C berembun, yang 8°C tidak",
+      "reason": "Bulat6 berembun,7 tidak, maka ambang6 dan untuk 5 ya8 tidak.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 42630,
+      "key": "D",
+      "answer": "20 gram mencair; massa gabungan tetap 40 gram",
+      "reason": "Volume turun2 setara dua bagian10 gram; massa tidak berubah. Sisa20 es22mL +20 cair20mL=42.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 42632,
+      "key": "D",
+      "answer": "Gas bertambah bersih 6 token, tetapi total perpindahan cair ke gas belum pasti 6.",
+      "reason": "Riwayat enam ke gas dan riwayat delapan ke gas dua kembali sama-sama akhir12/6, total berbeda.",
+      "updated_model": "virtual transitions 6 versus8",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 42634,
+      "key": "A",
+      "answer": "5, 6, 8, atau 10 gram",
+      "reason": "Jika Q benar es5 dan cair7, P benar R salah. Jika Q salah, es genap≥5 dan<12 memberi6,8,10.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 42636,
+      "key": "A",
+      "answer": "Bidang atas A 24 cm persegi, B 6; perbandingan luas empat kali benar, tetapi hubungan tepat dengan lama kering belum dibuktikan oleh ukuran itu saja",
+      "reason": "4×6=24,2×3=6, perbandingan4; tidak ada aturan waktu berdasarkan luas saja.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 42638,
+      "key": "C",
+      "answer": "P kehilangan 4 gram; Q kehilangan 3 gram.",
+      "reason": "Isi P12−3−3=6, Q9−2=7, awal10 masing-masing. Hilang4 dan3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 42640,
+      "key": "D",
+      "answer": "Dua panel B dan satu C: 6 garam, 20 air.",
+      "reason": "Dengan 3 sampai4 panel dan 7 kupon, 2B+C memberi20. 2C+B biaya8; maksimum empat panel18.",
+      "updated_model": {
+        "best": [
+          20,
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      },
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

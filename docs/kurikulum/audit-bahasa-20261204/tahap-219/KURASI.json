@@ -1,0 +1,46 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "28a05d068610c65a7c91628b2064c8d2d59ff3b3a88f1f215db99ccbf680da73",
+  "questions_read": 100,
+  "questions_reauthored": 27,
+  "questions_retained": 73,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "b7d527c9a79a9efd51f5712347cad846e13c24a9ca5cee45a54d22f878e984f0",
+  "findings": "Read all100 originals, 27 revised,73 retained with specific evidence. Factor positive, multiple positive and zero start distinguished. #6 minimum increase only, #15 shared divisor versus unstated all multiples, #22 exact factors shown, #30 state list rule, #35 integer length, #62 exclude initial flash not sound, #63 offset timers, #68 reasoning using factor pairs, #79 equal each color and no leftovers, #98 skip scheduled appearances. Three new illustrated arrays/timeline. Independent reference all100, including exhaustive factors, rotation equivalence, common multiples, shifted/omitted times and bound. 70 shared SD4 math02 source rows reconciled.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      20,
+      60,
+      61
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "bdbb0b5148be274a2f109080383fe2c4878a146a75fc7bfe4234c37ce68272ac",
+    "media_native_sha256": "bc0c2e5ee6cf2d513658868423e687629b3861ff230d7f6c648cf6e944824a63",
+    "media_design_sha256": "c70276e96d1a68d1daa0278c9fe452d45ddb7c56e9ca1a9eeee7ad047d5d2b30",
+    "visual_review": "4x3 card arrangement, 8x3 and6x4 alternatives, A/B timed marks with first common after0 unknown. Visual count and native pixels checked.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/matematika.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33608/",
+    "guide_read": "Fase B grade3 semester1 unit3, original RESEARCH and prior official mathematics guide2025. Explore factors/multiples with groups and finite lists, no formal prime factorization algorithm required; OSN context not copied competition or empirical calibration. Shared SD4 scope fits factors/multiples/primes."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 factor, multiple and basic grouping;30 common constraints and ranges;40 counting, intersections, remainder, shifted times, factor pairs and minimizing/maximizing constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing IDs reviewed;70 extra shared export rows synced without double-counting.",
+    "27 revised,73 retained; three new images.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "status": "passed",
+  "count": 100,
+  "hard_count": 40,
+  "retained_verified": 68,
+  "revised_verified": 32,
+  "plan_sha256": "8fcf6e8ab030bfa5b0c4dafba71a9781af8e64922885c4dbbc8fe96dac2de059",
+  "method": "Independent sequence generation, finite symbol-balance and inequality enumeration, periodic indexing, step/term distinction, correction counts, grid and single-row sticks optimization; all100, 8 visual inputs, retained hashes.",
+  "checks": [
+    {
+      "number": 1,
+      "id": 27842,
+      "answer": "17",
+      "reference": 17,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 2,
+      "id": 27844,
+      "answer": "69",
+      "reference": 69,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 3,
+      "id": 27846,
+      "answer": "37",
+      "reference": 37,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 4,
+      "id": 27848,
+      "answer": "34",
+      "reference": 34,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 5,
+      "id": 27850,
+      "answer": "47",
+      "reference": 47,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 6,
+      "id": 27852,
+      "answer": "22",
+      "reference": 22,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 7,
+      "id": 27854,
+      "answer": "merah",
+      "reference": "merah",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 8,
+      "id": 27856,
+      "answer": "A",
+      "reference": "A",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 9,
+      "id": 27858,
+      "answer": "8",
+      "reference": 8,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 10,
+      "id": 27860,
+      "answer": "18 + 12 = 20 + 10",
+      "reference": "18 + 12 = 20 + 10",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 11,
+      "id": 27862,
+      "answer": "10",
+      "reference": 10,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 12,
+      "id": 27864,
+      "answer": "6",
+      "reference": 6,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 13,
+      "id": 27866,
+      "answer": "64",
+      "reference": 64,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 14,
+      "id": 27868,
+      "answer": "15",
+      "reference": 15,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 15,
+      "id": 27870,
+      "answer": "kuning",
+      "reference": "kuning",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 16,
+      "id": 27872,
+      "answer": "46",
+      "reference": 46,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 17,
+      "id": 27874,
+      "answer": "18",
+      "reference": 18,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 18,
+      "id": 27876,
+      "answer": "nilai di kedua sisi sama",
+      "reference": "nilai di kedua sisi sama",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 19,
+      "id": 27878,
+      "answer": "kotak",
+      "reference": "kotak",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 20,
+      "id": 27880,
+      "answer": "27",
+      "reference": 27,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 21,
+      "id": 27882,
+      "answer": "42",
+      "reference": 42,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 22,
+      "id": 27884,
+      "answer": "13",
+      "reference": 13,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 23,
+      "id": 27886,
+      "answer": "7",
+      "reference": 7,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 24,
+      "id": 27888,
+      "answer": "4 dan 6",
+      "reference": "4 dan 6",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 25,
+      "id": 27890,
+      "answer": "75",
+      "reference": 75,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 26,
+      "id": 27892,
+      "answer": "6",
+      "reference": 6,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 27,
+      "id": 27894,
+      "answer": "32",
+      "reference": 32,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 28,
+      "id": 27896,
+      "answer": "bintang",
+      "reference": "bintang",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 29,
+      "id": 27898,
+      "answer": "8",
+      "reference": 8,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 30,
+      "id": 27900,
+      "answer": "0",
+      "reference": 0,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 31,
+      "id": 27902,
+      "answer": "15",
+      "reference": 15,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 32,
+      "id": 27904,
+      "answer": "56",
+      "reference": 56,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 33,
+      "id": 27906,
+      "answer": "kotak",
+      "reference": "kotak",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 34,
+      "id": 27908,
+      "answer": "29",
+      "reference": 29,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 35,
+      "id": 27910,
+      "answer": "41",
+      "reference": 41,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 36,
+      "id": 27912,
+      "answer": "22",
+      "reference": 22,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 37,
+      "id": 27914,
+      "answer": "17",
+      "reference": 17,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 38,
+      "id": 27916,
+      "answer": "2",
+      "reference": 2,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 39,
+      "id": 27918,
+      "answer": "28",
+      "reference": 28,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 40,
+      "id": 27920,
+      "answer": "5",
+      "reference": 5,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 41,
+      "id": 27922,
+      "answer": "23",
+      "reference": 23,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 42,
+      "id": 27924,
+      "answer": "34",
+      "reference": 34,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 43,
+      "id": 27926,
+      "answer": "10",
+      "reference": 10,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 44,
+      "id": 27928,
+      "answer": "16",
+      "reference": 16,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 45,
+      "id": 27930,
+      "answer": "58",
+      "reference": 58,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 46,
+      "id": 27932,
+      "answer": "putih dan biru",
+      "reference": "putih dan biru",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 47,
+      "id": 27934,
+      "answer": "10",
+      "reference": 10,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 48,
+      "id": 27936,
+      "answer": "10",
+      "reference": 10,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 49,
+      "id": 27938,
+      "answer": "27",
+      "reference": 27,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 50,
+      "id": 27940,
+      "answer": "17",
+      "reference": 17,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 51,
+      "id": 27942,
+      "answer": "6",
+      "reference": 6,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 52,
+      "id": 27944,
+      "answer": "9",
+      "reference": 9,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 53,
+      "id": 27946,
+      "answer": "Kurangi 3 dari 9 sehingga kotak 6.",
+      "reference": "Kurangi 3 dari 9 sehingga kotak 6.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 54,
+      "id": 27948,
+      "answer": "10",
+      "reference": 10,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 55,
+      "id": 27950,
+      "answer": "11",
+      "reference": 11,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 56,
+      "id": 27952,
+      "answer": "18",
+      "reference": 18,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 57,
+      "id": 27954,
+      "answer": "6",
+      "reference": 6,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 58,
+      "id": 27956,
+      "answer": "7",
+      "reference": 7,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 59,
+      "id": 27958,
+      "answer": "22",
+      "reference": 22,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 60,
+      "id": 27960,
+      "answer": "3",
+      "reference": 3,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 61,
+      "id": 27962,
+      "answer": "7",
+      "reference": 7,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 62,
+      "id": 27964,
+      "answer": "49",
+      "reference": 49,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 63,
+      "id": 27966,
+      "answer": "37",
+      "reference": 37,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 64,
+      "id": 27968,
+      "answer": "35",
+      "reference": 35,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 65,
+      "id": 27970,
+      "answer": "20",
+      "reference": 20,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 66,
+      "id": 27972,
+      "answer": "9",
+      "reference": 9,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 67,
+      "id": 27974,
+      "answer": "urutan 3 di A dan 2 di B",
+      "reference": "urutan 3 di A dan 2 di B",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 68,
+      "id": 27976,
+      "answer": "29",
+      "reference": 29,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 69,
+      "id": 27978,
+      "answer": "5",
+      "reference": 5,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 70,
+      "id": 27980,
+      "answer": "13",
+      "reference": 13,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 71,
+      "id": 27982,
+      "answer": "33",
+      "reference": 33,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 72,
+      "id": 27984,
+      "answer": "32",
+      "reference": 32,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 73,
+      "id": 27986,
+      "answer": "4",
+      "reference": 4,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 74,
+      "id": 27988,
+      "answer": "7",
+      "reference": 7,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 75,
+      "id": 27990,
+      "answer": "8",
+      "reference": 8,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 76,
+      "id": 27992,
+      "answer": "31",
+      "reference": 31,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 77,
+      "id": 27994,
+      "answer": "1",
+      "reference": 1,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 78,
+      "id": 27996,
+      "answer": "14",
+      "reference": 14,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 79,
+      "id": 27998,
+      "answer": "1",
+      "reference": 1,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 80,
+      "id": 28000,
+      "answer": "D",
+      "reference": "D",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 81,
+      "id": 28002,
+      "answer": "11",
+      "reference": 11,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 82,
+      "id": 28004,
+      "answer": "15",
+      "reference": 15,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 83,
+      "id": 28006,
+      "answer": "11",
+      "reference": 11,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 84,
+      "id": 28008,
+      "answer": "15",
+      "reference": 15,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 85,
+      "id": 28010,
+      "answer": "27",
+      "reference": 27,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 86,
+      "id": 28012,
+      "answer": "36",
+      "reference": 36,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 87,
+      "id": 28014,
+      "answer": "36",
+      "reference": 36,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 88,
+      "id": 28016,
+      "answer": "8",
+      "reference": 8,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 89,
+      "id": 28018,
+      "answer": "7",
+      "reference": 7,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 90,
+      "id": 28020,
+      "answer": "Dua tindakan: 12 menjadi 11, 21 menjadi 20.",
+      "reference": "Dua tindakan: 12 menjadi 11, 21 menjadi 20.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 91,
+      "id": 28022,
+      "answer": "6",
+      "reference": 6,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 92,
+      "id": 28024,
+      "answer": "2",
+      "reference": 2,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 93,
+      "id": 28026,
+      "answer": "11",
+      "reference": 11,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 94,
+      "id": 28028,
+      "answer": "30",
+      "reference": 30,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 95,
+      "id": 28030,
+      "answer": "90",
+      "reference": 90,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 96,
+      "id": 28032,
+      "answer": "11",
+      "reference": 11,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 97,
+      "id": 28034,
+      "answer": "5",
+      "reference": 5,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 98,
+      "id": 28036,
+      "answer": "63",
+      "reference": 63,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 99,
+      "id": 28038,
+      "answer": "9 persegi dan 2 stik",
+      "reference": "9 persegi dan 2 stik",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 100,
+      "id": 28040,
+      "answer": "7",
+      "reference": 7,
+      "action": "retain",
+      "key_correct": true
+    }
+  ]
+}

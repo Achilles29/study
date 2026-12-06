@@ -1,1146 +1,1153 @@
-# Skala dan membaca peta daerah — kelas 4 SD
+# Skala dan membaca peta daerah — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 70 ID telah diperiksa melalui paket sumber sebelumnya dan 30 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
 
-Legenda peta layanan Kabupaten Soka yang rekaan memberi arti tanda tambah sebagai klinik. Sebuah tanda tambah ditemukan di dekat pasar. Tanda itu menunjukkan ....
+## 1. Mudah — ID 48242
 
-
-![Ilustrasi soal](gambar/001-1.png)
-
+Di dekat pasar pada denah rekaan Kabupaten Soka terdapat tanda tambah berwarna merah. Tempat apa yang diwakilinya?
 
 
-A. lokasi klinik menurut legenda
-B. batas seluruh provinsi
-C. tempat penjumlahan semua harga pasar
-D. arah angin yang bertiup hari itu
+![Ilustrasi soal](gambar/03-peta-layanan-soka.png)
 
-**Kunci: A.** Arti simbol dibaca dari legenda peta tersebut. Dalam contoh ini tanda tambah dipakai untuk klinik, bukan tanda hitung, batas wilayah, atau cuaca.
 
-## 2. Mudah
+
+- **A.** Klinik
+- **B.** Terminal
+- **C.** Sekolah
+- **D.** Kantor kabupaten
+
+**Kunci: A.** Legenda menyatakan tanda tambah untuk klinik. Tanda lainnya mewakili jenis tempat yang berbeda; arti simbol ditentukan oleh legenda pada peta yang dibaca.
+
+## 2. Mudah — ID 48244
 
 Panah utara pada selembar denah menunjuk ke kanan kertas. Arah yang menunjuk ke bagian atas kertas ialah ....
 
-A. utara
-B. selatan
-C. barat
-D. timur
+- **A.** utara
+- **B.** selatan
+- **C.** barat
+- **D.** timur
 
 **Kunci: C.** Empat arah tetap saling berhubungan meskipun kertas diputar. Jika utara di kanan, timur di bawah, selatan di kiri, dan barat di atas. Atas kertas tidak otomatis utara.
 
-## 3. Mudah
+## 3. Mudah — ID 48246
 
-Sampul peta bertuliskan “Kabupaten Soka dan wilayah tetangganya”. Sebelum mencari lokasi, pembaca dapat menggunakan judul itu untuk mengetahui ....
+Judul “Kabupaten Soka dan wilayah tetangganya” tertulis di bagian atas sebuah peta rekaan. Keterangan apa yang diberikan oleh judul itu?
 
-A. jumlah penduduk setiap rumah
-B. jam pasti semua toko buka
-C. wilayah yang dibahas peta
-D. biaya perjalanan pada semua jalan
+- **A.** Arti setiap simbol pada peta
+- **B.** Jarak antara dua tempat
+- **C.** Cakupan wilayah yang digambarkan
+- **D.** Arah utara pada peta
 
-**Kunci: C.** Judul membantu mengenali cakupan tempat atau tema peta. Jam layanan, penduduk, serta biaya memerlukan keterangan tambahan yang tidak otomatis tersedia dari judul.
+**Kunci: C.** Judul menyatakan wilayah atau tema yang dibahas. Simbol dibaca dari legenda, jarak dari skala, dan arah dari petunjuk arah.
 
-## 4. Mudah
+## 4. Mudah — ID 48248
 
 Pada denah berpanah utara ke atas, sekolah berada di B2 dan taman di E2. Kolom A–F berurutan dari barat ke timur; baris sama berarti sejajar mendatar. Taman berada di sebelah mana dari sekolah?
 
 
-![Ilustrasi soal](gambar/004-1.png)
+![Ilustrasi soal](gambar/03-peta-layanan-soka.png)
 
 
 
-A. timur
-B. selatan
-C. barat
-D. utara
+- **A.** timur
+- **B.** selatan
+- **C.** barat
+- **D.** utara
 
 **Kunci: A.** Pada baris sama, E terletak di kanan B. Karena utara ke atas dan kolom bergerak barat ke timur, taman ada di timur sekolah.
 
-## 5. Mudah
+## 5. Mudah — ID 48250
 
-Peta rekaan menunjukkan Kecamatan Daun berada di dalam Kabupaten Soka; Kabupaten Soka berada di dalam Provinsi Puspa. Berdasarkan hubungan itu, Kecamatan Daun termasuk ....
+Pada peta rekaan, Kecamatan Daun berada di Kabupaten Soka. Kabupaten Soka berada di Provinsi Puspa. Hubungan wilayah yang benar adalah ... .
 
-A. hanya wilayah di luar Kabupaten Soka
-B. negara lain karena namanya berbeda
-C. Provinsi Puspa
-D. seluruh provinsi pada peta tanpa batas
+- **A.** Kabupaten Soka bagian dari Kecamatan Daun.
+- **B.** Provinsi Puspa bagian dari Kecamatan Daun.
+- **C.** Kecamatan Daun termasuk Provinsi Puspa.
+- **D.** Kecamatan Daun berada di luar Kabupaten Soka.
 
-**Kunci: C.** Wilayah kecil yang berada di dalam kabupaten tersebut juga berada di dalam provinsi yang memuat kabupaten. Nama berbeda tidak berarti wilayahnya terpisah tanpa hubungan.
+**Kunci: C.** Kecamatan berada di dalam kabupaten dalam contoh ini. Karena kabupaten ada di Provinsi Puspa, Kecamatan Daun juga ada di provinsi tersebut.
 
-## 6. Mudah
+## 6. Mudah — ID 48252
 
 Pos berada tepat di selatan balai pada satu jalan lurus. Dari pos, arah menuju balai ialah ....
 
-A. barat
-B. utara
-C. timur
-D. selatan
+- **A.** barat
+- **B.** utara
+- **C.** timur
+- **D.** selatan
 
 **Kunci: B.** Arah balik dari selatan ke titik asal adalah utara. Hubungan arah dua tempat bergantung titik yang dijadikan awal.
 
-## 7. Mudah
+## 7. Mudah — ID 48254
 
-Pada legenda satu peta, garis berkelok biru berarti sungai dan garis hitam berarti jalan. Garis berkelok biru yang melewati kampung perlu dibaca sebagai ....
+Legenda suatu peta menunjukkan garis biru berkelok sebagai sungai. Garis hitam merupakan jalan, garis putus-putus batas wilayah, dan garis cokelat jalan setapak. Garis biru berkelok di tengah peta mewakili apa?
 
-A. sungai pada peta itu
-B. batas negara pada semua peta
-C. jalur yang pasti aman diseberangi di mana saja
-D. jalan kendaraan hanya karena berbentuk garis
+- **A.** Sungai
+- **B.** Jalan utama
+- **C.** Batas wilayah
+- **D.** Jalan setapak
 
-**Kunci: A.** Bentuk dan warna memperoleh arti melalui legenda. Sungai tidak otomatis menjadi jalan atau tempat penyeberangan; keterangan akses perlu diperiksa tersendiri.
+**Kunci: A.** Baca bentuk dan warna sesuai legenda peta. Garis biru berkelok pada legenda contoh ini menunjukkan sungai.
 
-## 8. Mudah
+## 8. Mudah — ID 48256
 
-Bintang kecil pada peta dijelaskan sebagai lokasi kantor kabupaten. Apa fungsi bintang itu?
-
-
-![Ilustrasi soal](gambar/008-1.png)
+Pada denah Kabupaten Soka, bintang menunjukkan kantor kabupaten. Informasi apa yang dapat diketahui dari bintang pada titik D5?
 
 
+![Ilustrasi soal](gambar/03-peta-layanan-soka.png)
 
-A. mewakili tempat penting dengan simbol
-B. menggantikan semua nama jalan di seluruh wilayah
-C. menunjukkan kantor benar-benar berbentuk bintang
-D. menentukan jumlah pegawai tanpa data
 
-**Kunci: A.** Simbol mewakili lokasi atau jenis tempat. Bentuk simbol tidak harus sama dengan bentuk gedung dan tidak menyediakan semua informasi tentang tempat tersebut.
 
-## 9. Mudah
+- **A.** Letak kantor kabupaten pada denah
+- **B.** Bentuk gedung kantor yang sebenarnya
+- **C.** Jumlah pegawai kantor
+- **D.** Jam buka kantor kabupaten
+
+**Kunci: A.** Bintang adalah simbol tempat. Ia menunjukkan letak kantor, tetapi tidak memberikan bentuk gedung, jumlah pegawai, atau jadwal layanan.
+
+## 9. Mudah — ID 48258
 
 Rute P lebih pendek daripada Q. Belum ada data kecepatan, kemacetan, atau waktu menunggu. Apakah P sudah pasti paling cepat?
 
-A. ya, karena kedua rute dapat dibandingkan memakai kecepatan dan waktu tunggu yang sama
-B. ya, karena rute yang terlihat paling dekat pada denah adalah yang paling cepat ditempuh
-C. belum, jarak saja belum menentukan waktu perjalanan
-D. tidak, P pasti lebih lambat karena perjalanan melalui jalur pendek lebih sering mengantre
+- **A.** ya, karena kedua rute dapat dibandingkan memakai kecepatan dan waktu tunggu yang sama
+- **B.** ya, karena rute yang terlihat paling dekat pada denah adalah yang paling cepat ditempuh
+- **C.** belum, jarak saja belum menentukan waktu perjalanan
+- **D.** tidak, P pasti lebih lambat karena perjalanan melalui jalur pendek lebih sering mengantre
 
 **Kunci: C.** Waktu dapat dipengaruhi kecepatan serta hambatan. Jarak membantu membandingkan panjang perjalanan, tetapi tanpa keterangan lain belum menjamin perbandingan waktunya.
 
-## 10. Mudah
+## 10. Mudah — ID 48260
 
-Denah menandai satu jembatan sebagai hubungan jalan di dua sisi sungai. Tidak ada penyeberangan lain yang dinyatakan. Untuk merencanakan perjalanan menyeberang sungai melalui jalan yang tersedia, pembaca mencari ....
+Sebuah denah rekaan sungai dan jalan menunjukkan jembatan yang menghubungkan dua sisi sungai. Tidak ada penyeberangan lain yang tercantum. Bagian mana yang menunjukkan hubungan jalan dari satu sisi ke sisi lainnya?
 
-A. tempat mana saja yang jaraknya paling dekat di kertas tanpa hubungan jalan
-B. hubungan jalan melalui jembatan tersebut
-C. garis sungai lalu menganggap seluruhnya jalan kaki
-D. batas bingkai peta sebagai jalan penyeberangan
+- **A.** Garis batas kertas
+- **B.** Jembatan yang ditunjukkan pada denah
+- **C.** Garis sungai sepanjang denah
+- **D.** Tempat dua tepi sungai tampak paling dekat
 
-**Kunci: B.** Jembatan yang dinyatakan menghubungkan dua sisi dapat menjadi bagian rute. Kedekatan gambar tidak membuktikan ada jalur yang dapat diseberangi di titik lain.
+**Kunci: B.** Jembatan menunjukkan hubungan jalan dalam model peta. Kedua tepi yang tampak berdekatan belum tentu memiliki penyeberangan.
 
-## 11. Mudah
+## 11. Mudah — ID 48262
 
 Klinik berada di barat perpustakaan. Bagaimana letak perpustakaan jika titik awalnya klinik?
 
-A. di utara klinik
-B. di selatan klinik
-C. di barat klinik
-D. di timur klinik
+- **A.** di utara klinik
+- **B.** di selatan klinik
+- **C.** di barat klinik
+- **D.** di timur klinik
 
 **Kunci: D.** Perpustakaan menjadi tempat di sebelah berlawanan saat titik acuan dibalik. Barat perpustakaan menuju klinik, sedangkan dari klinik menuju perpustakaan adalah timur.
 
-## 12. Mudah
+## 12. Mudah — ID 48264
 
 Warna hijau pada legenda hanya berarti taman. Apakah warna itu sekaligus memastikan semua jalur taman dapat dilalui kursi roda?
 
-A. tidak; informasi akses jalur masih diperlukan
-B. tidak; warna hijau membuktikan taman selalu ditutup
-C. ya; warna taman sekaligus ukuran lebar semua jalan
-D. ya; semua taman pada peta mempunyai jalan yang sama
+- **A.** tidak; informasi akses jalur masih diperlukan
+- **B.** tidak; warna hijau membuktikan taman selalu ditutup
+- **C.** ya; warna taman sekaligus ukuran lebar semua jalan
+- **D.** ya; semua taman pada peta mempunyai jalan yang sama
 
 **Kunci: A.** Legenda dalam soal hanya menerangkan jenis tempat. Kondisi permukaan, tangga, kemiringan, atau penutupan tidak boleh ditambahkan dari warna tanpa keterangan akses.
 
-## 13. Mudah
+## 13. Mudah — ID 48266
 
 Lingkaran kecil berarti sumur pada legenda. Ada dua lingkaran sama besar. Apa yang belum dapat ditentukan dari ukuran simbol itu saja?
 
-A. jumlah lokasi sumur yang ditandai
-B. bahwa ada lokasi sumur pada dua tanda tersebut
-C. apakah dua sumur sebenarnya sama besar
-D. arti simbol lingkaran menurut legenda
+- **A.** jumlah lokasi sumur yang ditandai
+- **B.** bahwa ada lokasi sumur pada dua tanda tersebut
+- **C.** apakah dua sumur sebenarnya sama besar
+- **D.** arti simbol lingkaran menurut legenda
 
 **Kunci: C.** Simbol titik dapat digambar seragam untuk memudahkan pembacaan. Ukuran cetak simbol bukan otomatis ukuran benda nyata yang diwakilinya.
 
-## 14. Mudah
+## 14. Mudah — ID 48268
 
-Garis putus-putus dalam satu legenda berarti batas kecamatan. Ketika garis itu melintasi jalan, hal yang ditunjukkan ialah ....
+Garis putus-putus pada legenda berarti batas kecamatan. Pada peta, sebuah garis jalan melintasi garis putus-putus itu. Apa yang langsung ditunjukkan oleh kedua garis tersebut?
 
-A. jalan setelah batas pasti dikelola sebagai jalur satu arah menuju kecamatan sebelah
-B. jalan setelah garis tersebut pasti hanya boleh dipakai penduduk kecamatan itu
-C. jalan pasti ditutup untuk semua kendaraan tepat di garis tersebut
-D. jalan melewati batas wilayah yang ditandai
+- **A.** Jalan berubah menjadi jalan satu arah.
+- **B.** Jalan berakhir di kecamatan pertama.
+- **C.** Di titik itu pasti ada jembatan.
+- **D.** Jalan melintasi batas kecamatan.
 
-**Kunci: D.** Batas pada peta menerangkan pembagian wilayah. Apakah ada gerbang, hambatan, atau aturan perjalanan memerlukan keterangan lain; garis batas tidak otomatis jalan terputus.
+**Kunci: D.** Garis batas menunjukkan pembagian wilayah. Aturan arah, hambatan, atau keberadaan jembatan membutuhkan keterangan tersendiri.
 
-## 15. Mudah
+## 15. Mudah — ID 48270
 
-Sisi timur kampung berada di luar bingkai peta yang diberikan. Pembaca belum melihat tanda perpustakaan di bagian yang tercetak. Kesimpulan yang aman ialah ....
+Peta yang dibawa kelas hanya memuat bagian barat kampung. Tidak ada tanda perpustakaan pada bagian yang tergambar. Bagaimana dengan perpustakaan di bagian timur kampung?
 
-A. bagian timur pasti kosong karena tidak dicetak
-B. semua bangunan di luar bingkai telah dibongkar
-C. seluruh kampung pasti tidak mempunyai perpustakaan
-D. keberadaan perpustakaan di luar bingkai belum diketahui dari peta ini
+- **A.** Perpustakaan di timur pasti tidak ada.
+- **B.** Perpustakaan di timur sudah pasti ada.
+- **C.** Perpustakaan di timur pasti bersebelahan dengan batas peta.
+- **D.** Keberadaannya belum dapat diketahui dari peta ini.
 
-**Kunci: D.** Peta hanya menyediakan informasi dalam cakupannya. Bagian yang tidak ditampilkan tidak sama dengan bagian yang terbukti tidak memiliki tempat tertentu.
+**Kunci: D.** Bagian timur tidak masuk cakupan peta. Tidak melihat tanda dalam bagian yang tidak dipetakan bukan bukti ada atau tidaknya perpustakaan.
 
-## 16. Mudah
+## 16. Mudah — ID 48272
 
 Peta menandai kota A dengan lingkaran merah. Legenda hanya menulis “kota”. Apa yang masih memerlukan data lain?
 
-A. jenis lokasi yang ditandai
-B. bahwa tanda itu mewakili kota menurut legenda
-C. jumlah penduduk kota A
-D. letak tanda kota pada lembar tersebut
+- **A.** jenis lokasi yang ditandai
+- **B.** bahwa tanda itu mewakili kota menurut legenda
+- **C.** jumlah penduduk kota A
+- **D.** letak tanda kota pada lembar tersebut
 
 **Kunci: C.** Simbol kota dapat menunjukkan jenis dan lokasi. Banyak penduduk tidak otomatis ditentukan dari warna atau bentuk yang pada legenda tidak diberi makna jumlah.
 
-## 17. Mudah
+## 17. Mudah — ID 48274
 
 Kolom peta diberi A–F dari kiri ke kanan; baris 1–5 dari atas ke bawah. Terminal ditandai pada kolom E, baris 4. Kode petaknya ialah ....
 
 
-![Ilustrasi soal](gambar/017-1.png)
+![Ilustrasi soal](gambar/03-peta-layanan-soka.png)
 
 
 
-A. F4
-B. D4
-C. E4
-D. E3
+- **A.** F4
+- **B.** D4
+- **C.** E4
+- **D.** E3
 
 **Kunci: C.** Kode menggabungkan kolom E dan baris 4 sesuai aturan yang dinyatakan. Kolom serta baris tidak boleh ditukar atau digeser satu petak.
 
-## 18. Mudah
+## 18. Mudah — ID 48276
 
-Catatan jarak jalan dari alun-alun ke pos 300 meter, ke terminal 500 meter. Dengan satuan dan jenis jarak yang sama, tujuan yang lebih dekat ialah ....
+Catatan denah menyebut jarak dari alun-alun ke pos 300 meter, sedangkan ke terminal 500 meter. Jika hanya panjang jalan dibandingkan, pernyataan yang benar adalah ... .
 
-A. keduanya sama jauh
-B. pos
-C. belum bisa dibandingkan hanya karena nama tujuannya berbeda
-D. terminal
+- **A.** Terminal lebih dekat 200 meter.
+- **B.** Pos lebih dekat 200 meter.
+- **C.** Pos lebih dekat 300 meter.
+- **D.** Kedua tempat sama jauh.
 
-**Kunci: B.** Tiga ratus meter lebih pendek daripada lima ratus meter. Perbandingan ini memakai jenis jarak dan satuan yang sama; tidak sedang membandingkan waktu atau kenyamanan.
+**Kunci: B.** Jarak pos 300 meter dan terminal 500 meter. Pos lebih dekat karena 500−300=200 meter.
 
-## 19. Mudah
+## 19. Mudah — ID 48278
 
-Saat peta digital diperbesar, nama gang yang sebelumnya tidak terlihat mulai muncul. Perubahan tampilan itu menunjukkan ....
+Pada aplikasi peta, nama gang baru muncul setelah gambar diperbesar. Apa yang berubah saat layar diperbesar?
 
-A. gang baru pasti dibangun pada detik layar diperbesar
-B. informasi yang ditampilkan dapat berubah menurut tingkat pembesaran
-C. semua bangunan nyata ikut membesar
-D. jalan di daerah lain otomatis ditutup
+- **A.** Letak gang dalam wilayah
+- **B.** Banyak rincian yang ditampilkan pada layar
+- **C.** Ukuran gang yang sebenarnya
+- **D.** Waktu gang dibangun
 
-**Kunci: B.** Pembesaran dapat memperlihatkan rincian yang semula disederhanakan atau disembunyikan. Perubahan tampilan tidak berarti tempat nyata baru terbentuk ketika layar disentuh.
+**Kunci: B.** Tingkat pembesaran dapat membuat aplikasi menampilkan rincian yang sebelumnya tidak terlihat. Tempat nyata tidak otomatis berubah ketika tampilan peta berubah.
 
-## 20. Mudah
+## 20. Mudah — ID 48280
 
 Denah cetak lama memperlihatkan jalan terbuka. Hari ini petugas memasang pengumuman resmi jalan itu ditutup. Untuk perjalanan hari ini, yang perlu diperiksa ialah ....
 
-A. tanggal pencetakan denah yang paling baru, lalu ikuti semua ruas yang terbuka pada denah itu
-B. informasi penutupan terbaru dan jalur alternatif yang tersedia
-C. rute paling tebal pada denah cetak lama karena biasanya menjadi jalan utama
-D. jadwal operasional angkutan kemarin untuk menetapkan ruas yang terbuka hari ini
+- **A.** tanggal pencetakan denah yang paling baru, lalu ikuti semua ruas yang terbuka pada denah itu
+- **B.** informasi penutupan terbaru dan jalur alternatif yang tersedia
+- **C.** rute paling tebal pada denah cetak lama karena biasanya menjadi jalan utama
+- **D.** jadwal operasional angkutan kemarin untuk menetapkan ruas yang terbuka hari ini
 
 **Kunci: B.** Denah mencatat keadaan pada waktu tertentu. Pengumuman resmi hari ini langsung berkaitan dengan akses yang akan dipakai, sehingga perlu diperiksa bersama jalur alternatif. Tanggal cetak, ketebalan garis, atau jadwal kemarin tidak dengan sendirinya membatalkan keterangan penutupan terbaru.
 
-## 21. Mudah
+## 21. Mudah — ID 48282
 
 Lila pergi dari kios ke balai melalui satu jalan lurus ke barat. Ia kembali lewat jalan yang sama tanpa berbelok. Arah pulangnya ialah ....
 
-A. barat
-B. timur
-C. utara
-D. selatan
+- **A.** barat
+- **B.** timur
+- **C.** utara
+- **D.** selatan
 
 **Kunci: B.** Perjalanan balik pada garis barat–timur menuju arah lawannya. Dari balai kembali ke kios berarti ke timur.
 
-## 22. Mudah
+## 22. Mudah — ID 75580
 
-Legenda peta menyatakan satu petak mewakili 100 meter. Tiga petak mewakili ....
+Di peta desa, setiap sentimeter mewakili 150 meter. Jarak antara dua tanda adalah 3 cm. Berapa meter jarak yang diwakili?
 
-A. 3 meter
-B. 300 meter
-C. 30 meter
-D. 100 meter
+- **A.** 50 meter
+- **B.** 450 meter
+- **C.** 153 meter
+- **D.** 300 meter
 
-**Kunci: B.** Nilai jarak menurut model adalah tiga kali 100. Legenda diperlukan agar hitungan petak dapat dihubungkan dengan jarak yang diwakili.
+**Kunci: B.** Kalikan panjang pada peta dengan jarak yang diwakili tiap sentimeter: 3 × 150 = 450 meter.
 
-## 23. Mudah
+## 23. Mudah — ID 75582
 
-Peta arah memasang utara di atas. Tempat di sebelah kanan titik P berada di ....
+Panah utara pada peta mengarah ke kiri kertas. Di sisi atas tanda sekolah terdapat balai warga. Balai warga berada di arah mana dari sekolah?
 
-A. timur P
-B. barat P
-C. utara P
-D. selatan P
+- **A.** Timur
+- **B.** Barat
+- **C.** Selatan
+- **D.** Utara
 
-**Kunci: A.** Dalam acuan yang diberikan, kanan adalah timur. Arah ditentukan legenda/acuan, bukan selalu mengikuti posisi kertas tanpa petunjuk.
+**Kunci: A.** Jika utara menghadap ke kiri, timur berada di bagian atas kertas. Arah harus dibaca dari panah utara, bukan dari tepi atas halaman.
 
-## 24. Mudah
+## 24. Mudah — ID 75584
 
-Dua ruas jalan pada peta sama panjang, tetapi salah satunya berkelok di dunia nyata dan peta sangat disederhanakan. Jarak sebenarnya perlu ....
+Garis dari pasar ke lapangan dan dari pasar ke taman sama panjang pada denah tanpa skala. Apa yang masih diperlukan untuk membandingkan jarak kedua perjalanan?
 
-A. sumber ukuran atau skala yang sesuai, bukan anggapan gambar selalu tepat
-B. dianggap sama pasti
-C. ditebak dari nama jalan
-D. ditentukan dari warna
+- **A.** Ukuran panjang masing-masing jalur
+- **B.** Jumlah simbol di sekitar pasar
+- **C.** Luas kertas denah
+- **D.** Nama kedua tujuan
 
-**Kunci: A.** Peta dapat bersifat skematis. Kesamaan garis gambar belum menjamin kesamaan jarak nyata tanpa informasi bahwa ukuran digambar berskala.
+**Kunci: A.** Denah tanpa skala dapat menyederhanakan panjang jalur. Ukuran dari sumber yang sesuai diperlukan untuk mengetahui jarak yang sebenarnya.
 
-## 25. Mudah
+## 25. Mudah — ID 75586
 
-Simbol jembatan diterangkan dalam legenda agar ....
+Di sudut peta ada keterangan bahwa garis biru berkelok berarti sungai. Bagian peta itu disebut apa?
 
-A. pembaca mengetahui arti lambang pada peta
-B. semua jembatan nyata sama bentuk
-C. semua jalan menjadi dua arah
-D. jarak otomatis diketahui tanpa skala
+- **A.** Legenda
+- **B.** Skala
+- **C.** Judul
+- **D.** Arah utara
 
-**Kunci: A.** Legenda menjelaskan makna simbol. Arti benda tidak sama dengan informasi ukuran atau aturan arah jalan.
+**Kunci: A.** Legenda menerangkan arti lambang, garis, dan warna yang digunakan dalam peta.
 
-## 26. Mudah
+## 26. Mudah — ID 75588
 
-P ada denah grid, titik A 1 dan A 4 berbeda kolom tetapi baris sama. Informasi ini terutama menunjukkan ....
+Kolom denah diberi huruf A sampai D dan barisnya bernomor 1 sampai 4. Taman ada di B2, sedangkan perpustakaan di B4. Apa yang sama pada keduanya?
 
-A. harga tanah
-B. jumlah penduduk
-C. tinggi bangunan
-D. hubungan posisi pada acuan grid
+- **A.** Baris
+- **B.** Nomor petak
+- **C.** Letak petak
+- **D.** Kolom
 
-**Kunci: D.** Grid membantu menemukan dan membandingkan lokasi. Data sosial lain memerlukan keterangan yang berbeda.
+**Kunci: D.** Huruf B menunjukkan kolom yang sama, tetapi angka 2 dan 4 menunjukkan baris yang berbeda.
 
-## 27. Mudah
+## 27. Mudah — ID 75590
 
-Jarak pada peta diberi satuan sentimeter. Untuk mengubahnya menjadi jarak yang diwakili, perlu ....
+Garis skala pada sebuah atlas bertanda 0 di ujung kiri dan 2 km di ujung kanan. Kedua tanda berjarak 4 cm. Satu sentimeter pada atlas mewakili berapa meter?
 
-A. skala atau legenda jarak
-B. nama pembuat paling panjang
-C. jumlah huruf judul
-D. warna kertas
+- **A.** 500 meter
+- **B.** 2.000 meter
+- **C.** 800 meter
+- **D.** 50 meter
 
-**Kunci: A.** Panjang pada kertas tidak otomatis sama panjang nyata. Hubungan skala diperlukan untuk konversi yang dimaksud.
+**Kunci: A.** Jarak 2 km sama dengan 2.000 meter. Jika panjang garis skalanya 4 cm, setiap sentimeter mewakili 2.000 ÷ 4 = 500 meter.
 
-## 28. Mudah
+## 28. Mudah — ID 75592
 
-Peta lama menunjukkan jalan yang kini ditutup menurut pengumuman terbaru terverifikasi. Sebelum merencanakan perjalanan, perlu ....
+Peta tahun 2018 belum memuat taman kota yang dibuka pada tahun 2024. Apa penjelasan yang paling masuk akal?
 
-A. hapus semua tempat lain
-B. balik arah utara tanpa alasan
-C. perhatikan pembaruan kondisi jalan
-D. anggap peta lama selalu berlaku
+- **A.** Taman tersebut berada di luar semua peta.
+- **B.** Taman tidak mungkin dicantumkan dalam peta.
+- **C.** Peta menggambarkan keadaan sebelum taman dibuka.
+- **D.** Skala peta selalu berubah ketika taman dibuka.
 
-**Kunci: C.** Peta memberi kondisi pada waktu/sumber tertentu. Informasi terbaru yang relevan dapat mengubah pilihan rute tanpa membuat semua bagian peta lama salah.
+**Kunci: C.** Peta mencerminkan keadaan pada waktu pemetaan. Taman yang baru dibuka beberapa tahun kemudian dapat belum tergambar pada peta lama.
 
-## 29. Mudah
+## 29. Mudah — ID 75594
 
-Dua peta mencantumkan skala berbeda. Gambar kota lebih besar di satu peta ....
+Satu lembar peta diperbesar dengan mesin fotokopi. Dua tanda desa tampak makin berjauhan. Apa yang berubah akibat fotokopi itu?
 
-A. menentukan semua jarak tanpa hitung
-B. pasti berarti luas kota berubah
-C. membuktikan penduduk dua kali
-D. belum membuktikan kota nyata lebih besar
+- **A.** Jarak kedua desa di bumi
+- **B.** Posisi desa terhadap khatulistiwa
+- **C.** Batas administratif desa
+- **D.** Jarak kedua tanda di kertas
 
-**Kunci: D.** Ukuran gambar dipengaruhi skala. Bentuk wilayah nyata atau penduduk tidak ditentukan oleh pembesaran cetakan saja.
+**Kunci: D.** Pembesaran memengaruhi ukuran pada kertas, bukan lokasi geografis atau jarak sesungguhnya.
 
-## 30. Mudah
+## 30. Mudah — ID 75596
 
-Penjelasan “peta sketsa, tidak berskala” berarti ....
+Pamflet festival memuat sketsa lokasi panggung, pintu masuk, dan loket. Di bawahnya tertulis tidak berskala. Informasi apa yang masih dapat dibaca?
 
-A. peta tidak mempunyai informasi apa pun
-B. semua simbol tidak bermakna
-C. panjang garis tidak boleh langsung dipakai sebagai ukuran jarak nyata
-D. semua arah pasti salah
+- **A.** Jarak pasti dalam meter dari panjang garis
+- **B.** Luas sebenarnya dari ukuran kotak
+- **C.** Urutan lokasi yang terhubung pada sketsa
+- **D.** Kecepatan semua pengunjung
 
-**Kunci: C.** Sketsa tetap dapat menunjukkan hubungan tempat/arah yang dijelaskan. Batasnya pada kesetaraan panjang gambar dengan jarak nyata.
+**Kunci: C.** Sketsa dapat membantu mengenali hubungan lokasi. Tanpa skala, ukuran pada gambar tidak langsung menentukan jarak atau luas sesungguhnya.
 
-## 31. Sedang
+## 31. Sedang — ID 48302
 
 Dari kantor kabupaten, mobil dalam permainan denah melaju 50 meter ke timur lalu 30 meter ke utara sampai pos. Hubungan pos terhadap kantor dan panjang rute yang ditempuh ialah ....
 
-A. 50 meter lebih barat dan 30 meter lebih selatan; rute 80 meter
-B. 80 meter tepat di utara; rute 80 meter
-C. 50 meter lebih timur dan 30 meter lebih utara; rute 80 meter
-D. 50 meter lebih timur dan 30 meter lebih utara; rute 20 meter
+- **A.** 50 meter lebih barat dan 30 meter lebih selatan; rute 80 meter
+- **B.** 80 meter tepat di utara; rute 80 meter
+- **C.** 50 meter lebih timur dan 30 meter lebih utara; rute 80 meter
+- **D.** 50 meter lebih timur dan 30 meter lebih utara; rute 20 meter
 
 **Kunci: C.** Dua ruas berarah berbeda dijumlahkan untuk panjang perjalanan: 50+30=80 meter. Pos tidak tepat satu garis utara dari kantor; letaknya bergeser 50 ke timur dan 30 ke utara. Dua keterangan arah tetap perlu dipertahankan.
 
-## 32. Sedang
+## 32. Sedang — ID 48304
 
 Denah layanan rekaan menempatkan sekolah B2 dan klinik B4. Kolom A–F barat ke timur, baris 1–5 utara ke selatan, panah utara ke atas. Tiap selang baris berjarak 50 meter dan jalur B2–B4 terbuka lurus. Dari sekolah ke klinik perlu ....
 
 
-![Ilustrasi soal](gambar/032-1.png)
+![Ilustrasi soal](gambar/03-peta-layanan-soka.png)
 
 
 
-A. tiga selang ke selatan, 150 meter
-B. dua selang ke timur, 100 meter
-C. dua selang ke selatan, 100 meter
-D. dua selang ke utara, 100 meter
+- **A.** tiga selang ke selatan, 150 meter
+- **B.** dua selang ke timur, 100 meter
+- **C.** dua selang ke selatan, 100 meter
+- **D.** dua selang ke utara, 100 meter
 
 **Kunci: C.** Dari baris 2 ke 4 ada dua selang: 2–3 dan 3–4. Angka baris bertambah ke selatan, sementara kolom tetap B. Jaraknya 2×50=100 meter. Menghitung tiga nomor baris sebagai tiga selang akan menambah satu selang yang tidak ditempuh.
 
-## 33. Sedang
+## 33. Sedang — ID 48306
 
-Pada peta rekaan, Kecamatan Daun dan Bunga berada di Kabupaten Soka; Soka dan Kota Ranu berada di Provinsi Puspa. Kota Ranu tidak termasuk Kabupaten Soka. Pernyataan yang benar ialah ....
+Kecamatan Daun dan Bunga berada di Kabupaten Soka. Soka dan Kota Ranu berada dalam Provinsi Puspa, tetapi Ranu bukan bagian dari Soka. Hubungan Daun dan Ranu yang benar adalah ... .
 
-A. Daun dan Ranu sama provinsi, tetapi tidak sama kabupaten/kota
-B. Bunga berada di luar Provinsi Puspa karena bukan kota
-C. Daun dan Ranu sama-sama bagian Kabupaten Soka
-D. Soka dan Ranu pasti berada dalam kecamatan sama
+- **A.** Sama provinsi, berbeda wilayah kabupaten/kota
+- **B.** Sama kabupaten, berbeda provinsi
+- **C.** Keduanya bagian dari Kabupaten Soka
+- **D.** Ranu bagian dari Kecamatan Daun
 
-**Kunci: A.** Daun termasuk Soka, sehingga juga termasuk Puspa. Ranu dinyatakan berada dalam Puspa tetapi di luar Soka. Jadi tingkat provinsinya sama, sedangkan wilayah kabupaten/kotanya berbeda. Hubungan kecamatan tidak dapat dibalik menjadi wadah semua kabupaten atau kota.
+**Kunci: A.** Daun bagian Soka dan Soka bagian Puspa. Ranu juga bagian Puspa, tetapi tidak termasuk Soka. Jadi keduanya memiliki provinsi yang sama.
 
-## 34. Sedang
+## 34. Sedang — ID 48308
 
 Jejak kunjungan dimulai dari museum: dua ruas utara, tiga ruas timur, satu ruas selatan. Setiap ruas 100 meter dan semuanya terbuka. Berapa jarak yang sudah ditempuh, dan berapa ruas lebih utara posisi akhir dibanding museum?
 
-A. 400 meter; tiga ruas lebih selatan
-B. 400 meter; satu ruas lebih utara
-C. 600 meter; satu ruas lebih utara
-D. 600 meter; tiga ruas lebih utara
+- **A.** 400 meter; tiga ruas lebih selatan
+- **B.** 400 meter; satu ruas lebih utara
+- **C.** 600 meter; satu ruas lebih utara
+- **D.** 600 meter; tiga ruas lebih utara
 
 **Kunci: C.** Panjang rute memakai semua enam ruas: 2+3+1=6, yaitu 600 meter. Untuk posisi utara–selatan, dua ruas ke utara dikurangi satu yang kembali ke selatan menyisakan satu ruas utara. Pengurangan arah tidak boleh dipakai untuk menghapus ruas yang sungguh sudah dilewati dari hitungan perjalanan.
 
-## 35. Sedang
+## 35. Sedang — ID 48310
 
 Pada cetakan kecil, garis jalan panjangnya 2 cm dan batang 50 meter panjangnya 1 cm. Seluruh peta beserta batangnya diperbesar dua kali: jalan menjadi 4 cm, batang menjadi 2 cm. Jarak jalan sebenarnya yang diwakili cetakan besar ialah ....
 
-A. 200 meter
-B. 100 meter
-C. 400 meter
-D. 50 meter
+- **A.** 200 meter
+- **B.** 100 meter
+- **C.** 400 meter
+- **D.** 50 meter
 
 **Kunci: B.** Jalan pada kedua cetakan panjangnya dua batang: 2 cm dibanding 1 cm, lalu 4 cm dibanding 2 cm. Dua batang masing-masing 50 meter berarti 100 meter. Pembesaran kertas tidak mengubah panjang jalan nyata bila batang skala ikut diperbesar seragam.
 
-## 36. Sedang
+## 36. Sedang — ID 48312
 
-Kelompok membawa troli yang tidak dapat menaiki tangga. Rute pasar–museum P sepanjang 300 meter memakai tangga; Q 450 meter tanpa tangga dan terbuka. Belum ada rute lain. Pilihan yang memenuhi kebutuhan dan jaraknya ialah ....
+Dalam model pameran, troli tidak dapat melewati gambar tangga. Jalur P menuju museum berpanjang 300 meter dan memiliki tangga. Jalur Q berpanjang 450 meter, tanpa tangga, dan dinyatakan terbuka. Jalur mana yang sesuai bagi troli dalam model itu?
 
-A. Q, 450 meter
-B. tidak ada rute karena yang terpendek mempunyai tangga
-C. P, 300 meter
-D. P dan Q pasti sama-sama cocok karena tujuan sama
+- **A.** Q, 450 meter
+- **B.** P, 300 meter
+- **C.** Q, 300 meter
+- **D.** Tidak ada jalur yang sesuai.
 
-**Kunci: A.** Syarat troli menyingkirkan P walaupun jaraknya lebih pendek. Q dinyatakan tanpa tangga serta terbuka, sehingga dapat digunakan. Jarak yang dilaporkan tetap 450 meter, bukan 300 meter milik rute yang tidak memenuhi kebutuhan.
+**Kunci: A.** P lebih pendek, tetapi tidak memenuhi syarat tanpa tangga. Q memenuhi kondisi pada model dan panjangnya 450 meter. Akses nyata perlu diperiksa oleh pengelola.
 
-## 37. Sedang
+## 37. Sedang — ID 48314
 
 Jalan satu arah mengizinkan G→A 80 meter, A→T 70 meter, T→B 60 meter, B→G 90 meter. Tidak ada ruas lain. Perjalanan pergi G ke terminal T dan pulang T ke G yang mengikuti panah mempunyai panjang ....
 
-A. pergi 150 meter, pulang 150 meter
-B. pergi 150 meter, pulang langsung membalik T→A→G 150 meter
-C. pergi 70 meter, pulang 90 meter
-D. pergi 150 meter, pulang 80 meter
+- **A.** pergi 150 meter, pulang 150 meter
+- **B.** pergi 150 meter, pulang langsung membalik T→A→G 150 meter
+- **C.** pergi 70 meter, pulang 90 meter
+- **D.** pergi 150 meter, pulang 80 meter
 
 **Kunci: A.** Pergi memakai G→A→T: 80+70=150 meter. Pulang mengikuti T→B→G: 60+90=150 meter. Meskipun jaraknya sama, rute pulang bukan pembalikan dua panah pergi; arah T→A dan A→G tidak diberikan sebagai ruas yang diizinkan.
 
-## 38. Sedang
+## 38. Sedang — ID 48316
 
 Peta ringkas memakai satu tanda tambah untuk mewakili dua klinik. Di wilayah P tercetak tiga tanda tambah. Satu kotak perbesaran di sudut lembar menampilkan ulang SATU dari tiga tanda itu pada lokasi yang sama, bukan wilayah tambahan. Berapa klinik yang diwakili peta untuk wilayah P?
 
-A. 8 klinik
-B. 4 klinik
-C. 6 klinik
-D. 3 klinik
+- **A.** 8 klinik
+- **B.** 4 klinik
+- **C.** 6 klinik
+- **D.** 3 klinik
 
 **Kunci: C.** Tiga tanda pada wilayah utama masing-masing mewakili dua klinik, sehingga 3×2=6. Tanda pada kotak perbesaran mengulang satu lokasi yang sama dan tidak ditambahkan sebagai tanda keempat. Yang dibedakan ialah nilai simbol serta pengulangan gambar, bukan jumlah wilayah atau bangunan baru.
 
-## 39. Sedang
+## 39. Sedang — ID 48318
 
 Empat wilayah rekaan membentuk petak 2×2: A di kiri atas, B kanan atas, C kiri bawah, D kanan bawah. Dalam soal ini bertetangga harus berbagi SISI, bukan sekadar sudut. Wilayah yang bertetangga dengan A ialah ....
 
-A. B dan D
-B. B, C, dan D
-C. C dan D
-D. B dan C
+- **A.** B dan D
+- **B.** B, C, dan D
+- **C.** C dan D
+- **D.** B dan C
 
 **Kunci: D.** A berbagi sisi kanan dengan B serta sisi bawah dengan C. A dan D hanya menyentuh sudut, sehingga tidak memenuhi aturan bertetangga pada soal. Menyebut aturan sisi membantu membedakan kedekatan gambar dari hubungan batas yang digunakan.
 
-## 40. Sedang
+## 40. Sedang — ID 48320
 
-Peta digital diperbarui tanggal 12, sedangkan lembar pemeriksaan jalan tanggal 13 memastikan jembatan J ditutup sampai selesai perbaikan. Tidak ada pembukaan kembali yang tercatat pada tanggal 14. Rencana untuk tanggal 14 sebaiknya ....
+Pada simulasi peta, versi digital diperbarui tanggal 12. Catatan pemeriksaan tanggal 13 menyatakan jembatan J ditutup sampai perbaikan selesai. Tidak ada pemberitahuan pembukaan kembali hingga tanggal 14. Apa status J yang harus dipakai saat memperbarui peta tanggal 14?
 
-A. menghindari J sampai ada informasi pembukaan yang sesuai; tampilan digital tidak otomatis mengalahkan catatan pemeriksaan
-B. menganggap semua jembatan lain ikut ditutup meskipun tidak disebut
-C. memakai J karena angka 12 lebih kecil dan dianggap lebih teliti daripada 13
-D. memakai J karena setiap peta digital pasti selalu menampilkan keadaan detik ini
+- **A.** Tandai J masih ditutup sampai ada konfirmasi pembukaan.
+- **B.** Tandai J terbuka mengikuti versi tanggal 12.
+- **C.** Tandai semua jembatan ditutup karena J ditutup.
+- **D.** Hapus J dari peta seolah jembatan tidak pernah ada.
 
-**Kunci: A.** Informasi terbaru yang relevan menyatakan J masih ditutup, tanpa catatan pembukaan kembali. Bentuk digital bukan jaminan isi paling mutakhir. Namun penutupan satu jembatan juga tidak memberi dasar menutup semua jembatan lain dalam rencana.
+**Kunci: A.** Catatan pemeriksaan yang lebih baru berlaku untuk status penutupan. Tampilan digital tidak otomatis lebih mutakhir. Penutupan juga berbeda dari hilangnya jembatan secara fisik.
 
-## 41. Sedang
+## 41. Sedang — ID 48322
 
 Ke terminal, rute P terdiri atas 200 meter ditambah satu ruas yang panjangnya belum diketahui; Q terdiri atas 300 meter dan 100 meter. Semua terbuka. Apakah rute terpendek sudah dapat dipilih pasti?
 
-A. sudah, Q pasti pendek karena punya dua label lengkap
-B. sudah, P pasti pendek karena angka yang tercantum hanya 200
-C. belum; P dapat lebih pendek atau lebih panjang daripada 400 meter, bergantung ruas yang belum diketahui
-D. kedua rute pasti 400 meter karena tujuannya sama
+- **A.** sudah, Q pasti pendek karena punya dua label lengkap
+- **B.** sudah, P pasti pendek karena angka yang tercantum hanya 200
+- **C.** belum; P dapat lebih pendek atau lebih panjang daripada 400 meter, bergantung ruas yang belum diketahui
+- **D.** kedua rute pasti 400 meter karena tujuannya sama
 
 **Kunci: C.** Q=300+100=400 meter. Jika ruas P yang hilang 100 meter, P total 300 meter; jika 300 meter, P total 500 meter. Dua kemungkinan itu membalik perbandingan. Melengkapi data panjang lebih tepat daripada menganggap bagian yang belum diketahui bernilai nol atau menyamakan jarak karena tujuan sama.
 
-## 42. Sedang
+## 42. Sedang — ID 48324
 
 Dua tanda perpustakaan tercatat pada peta. Jalur dari balai ke P 250 meter, ke Q 400 meter; batas perjalanan kelompok 300 meter. Kedua perpustakaan terbuka, tetapi kapasitas ruang tidak dicatat. Kesimpulan yang tepat ialah ....
 
-A. P memenuhi batas jarak; kapasitas yang dibutuhkan masih perlu diperiksa
-B. P dan Q memenuhi batas karena sama-sama perpustakaan
-C. Q memenuhi batas, P tidak, karena angka lebih besar lebih dekat
-D. P pasti dapat menampung semua kelompok hanya karena lebih dekat
+- **A.** P memenuhi batas jarak; kapasitas yang dibutuhkan masih perlu diperiksa
+- **B.** P dan Q memenuhi batas karena sama-sama perpustakaan
+- **C.** Q memenuhi batas, P tidak, karena angka lebih besar lebih dekat
+- **D.** P pasti dapat menampung semua kelompok hanya karena lebih dekat
 
 **Kunci: A.** P 250 tidak melampaui 300, Q 400 melampauinya. Ini hanya menyelesaikan syarat jarak. Kedekatan atau simbol perpustakaan tidak menetapkan kapasitas, sehingga kebutuhan ruang perlu data lain.
 
-## 43. Sedang
+## 43. Sedang — ID 48326
 
 Pada simulasi alun-alun, Tio menghadap timur. Ia berbelok kiri, berjalan lurus, lalu berbelok kanan dan berjalan lagi. Tidak ada putaran lain. Arah dua bagian perjalanan berturut-turut ialah ....
 
-A. barat lalu selatan
-B. selatan lalu timur
-C. utara lalu barat
-D. utara lalu timur
+- **A.** barat lalu selatan
+- **B.** selatan lalu timur
+- **C.** utara lalu barat
+- **D.** utara lalu timur
 
 **Kunci: D.** Dari timur, belok kiri membuat hadap utara. Dari utara, belok kanan membuat hadap timur. Belok kedua dibaca dari arah hadap yang sudah berubah, bukan tetap dari hadap awal.
 
-## 44. Sedang
+## 44. Sedang — ID 48328
 
 Peta tematik rekaan mewarnai dua kecamatan dengan warna sama karena jenis kebun utamanya sama. Garis batas menunjukkan keduanya berada di kabupaten berbeda. Apa yang dapat dibandingkan dari data itu?
 
-A. semua petani pasti mempunyai pendapatan sama
-B. batas harus dihapus karena bertentangan dengan warna tema
-C. jenis kebun utama sama pada tema peta; kabupatennya berbeda
-D. kabupaten sama karena warnanya sama
+- **A.** semua petani pasti mempunyai pendapatan sama
+- **B.** batas harus dihapus karena bertentangan dengan warna tema
+- **C.** jenis kebun utama sama pada tema peta; kabupatennya berbeda
+- **D.** kabupaten sama karena warnanya sama
 
 **Kunci: C.** Warna tema dan garis batas menerangkan hal berbeda. Kesamaan jenis kebun tidak menghapus pembagian kabupaten atau menyamakan keadaan seluruh petani. Keterangan pada peta dapat dibaca bersama tanpa mencampurkan maknanya.
 
-## 45. Sedang
+## 45. Sedang — ID 48330
 
 Dua rute jembatan diukur: utara perlu 2+1+2 ruas, selatan 1+2+1 ruas. Semua ruas sama panjang dan semua terbuka. Jika hanya panjang perjalanan yang dibandingkan, pilihannya ialah ....
 
-A. selatan, lebih pendek satu ruas
-B. selatan, lebih pendek tiga ruas
-C. utara, lebih pendek satu ruas
-D. keduanya sama karena masing-masing terdiri atas tiga bagian
+- **A.** selatan, lebih pendek satu ruas
+- **B.** selatan, lebih pendek tiga ruas
+- **C.** utara, lebih pendek satu ruas
+- **D.** keduanya sama karena masing-masing terdiri atas tiga bagian
 
 **Kunci: A.** Utara mempunyai lima ruas dan selatan empat ruas. Jadi selatan lebih pendek satu ruas. Banyak bagian yang diberi nama sama-sama tiga tidak berarti total panjangnya sama; panjang tiap bagian perlu dijumlahkan.
 
-## 46. Sedang
+## 46. Sedang — ID 48332
 
-Rumah berada di Kabupaten Soka. Klinik yang paling dekat pada data jalan berada tepat di seberang batas, di Kota Ranu. Dalam simulasi ini semua jalan lintas batas terbuka dan tidak ada pembatasan pengunjung. Pernyataan yang tepat ialah ....
+Pada denah rekaan rumah berada di Kabupaten Soka, sedangkan perpustakaan paling dekat terletak di Kota Ranu. Ruas yang menghubungkan keduanya terbuka menurut legenda dan tidak ada pembatasan pengunjung. Apa yang ditunjukkan denah ini?
 
-A. klinik harus dipindah pada peta agar bisa menjadi tujuan
-B. semua klinik luar kabupaten otomatis tidak dapat didatangi meskipun jalan terbuka
-C. batas kabupaten membuktikan ada sungai tanpa jembatan
-D. klinik di wilayah berbeda tetap dapat menjadi tujuan rute yang tersedia
+- **A.** Perpustakaan harus berada di kabupaten yang sama dengan rumah.
+- **B.** Batas kabupaten berarti jalan yang melintasinya terputus.
+- **C.** Lokasi perpustakaan harus dipindahkan agar dapat dikunjungi.
+- **D.** Perpustakaan di wilayah berbeda tetap dapat menjadi tujuan pada model jalan tersebut.
 
-**Kunci: D.** Pembagian wilayah dan ketersediaan rute berbeda. Berdasarkan aturan simulasi, rute lintas batas boleh digunakan. Data tidak menetapkan batas sebagai hambatan fisik atau larangan pengunjung.
+**Kunci: D.** Batas administrasi bukan otomatis hambatan fisik pada denah. Jalan dan aturan pada model memberikan hubungan antara dua tempat itu.
 
-## 47. Sedang
+## 47. Sedang — ID 48334
 
-Lebar troli 85 cm. Dua rute terbuka memiliki bagian tersempit P 80 cm dan Q 90 cm; panjangnya masing-masing 200 meter dan 250 meter. Dalam model, troli harus muat tanpa dimiringkan atau dibongkar. Rute mana memenuhi lebar dan berapa jaraknya?
+Dalam permainan papan, keping troli lebarnya 85 satuan. Ruas P punya lebar 80 satuan dan panjang 200 satuan; Q punya lebar 90 satuan dan panjang 250 satuan. Keping hanya boleh melewati ruas yang cukup lebar tanpa diputar. Pilihan mana yang sah?
 
-A. tidak ada, karena troli harus lebih lebar daripada jalan
-B. Q, 250 meter
-C. P, 200 meter
-D. keduanya, karena 80 dan 90 sama-sama di atas 50
+- **A.** P, panjang 200 satuan
+- **B.** Q, panjang 250 satuan
+- **C.** P dan Q, karena keduanya terbuka
+- **D.** Tidak ada, karena kedua ruas lebih sempit dari 85 satuan.
 
-**Kunci: B.** Troli 85 cm tidak muat pada bagian 80 cm milik P, tetapi muat pada 90 cm milik Q. Panjang Q 250 meter adalah jarak rute yang memenuhi kebutuhan, walaupun P mempunyai jarak lebih pendek. Soal memakai model lebar yang dinyatakan, bukan petunjuk mendorong troli nyata pada batas sempit.
+**Kunci: B.** Lebar P 80 kurang dari 85, sehingga kartu tidak muat. Lebar Q 90 cukup menurut aturan model. Pilih Q yang panjangnya 250 satuan. Ukuran ini hanya untuk permainan, bukan ukuran aman akses nyata.
 
-## 48. Sedang
+## 48. Sedang — ID 48336
 
 Pada peta, jarak garis lurus kantor–pasar 100 meter. Dua rute jalan yang tersedia berpanjang 180 meter dan 220 meter. Perencana hanya boleh melalui jalan yang dinyatakan. Panjang rute terpendek yang tersedia ialah ....
 
-A. 80 meter
-B. 220 meter
-C. 100 meter
-D. 180 meter
+- **A.** 80 meter
+- **B.** 220 meter
+- **C.** 100 meter
+- **D.** 180 meter
 
 **Kunci: D.** Garis lurus adalah ukuran hubungan dua titik, bukan otomatis jalan yang dapat ditempuh. Dari dua rute jalan yang diberikan, 180 lebih pendek daripada 220. Tidak ada izin membuat jalan baru mengikuti garis lurus 100 meter.
 
-## 49. Sedang
+## 49. Sedang — ID 48338
 
 Kolom A–E bergerak barat ke timur dan baris 1–5 utara ke selatan. Pos di D2, rumah di B4. Dua perpindahan yang membawa dari rumah ke pos, jika semua jalur tepi terbuka, ialah ....
 
-A. tiga selang timur dan tiga selang utara
-B. dua selang timur dan dua selang selatan
-C. dua selang barat dan dua selang selatan
-D. dua selang timur dan dua selang utara
+- **A.** tiga selang timur dan tiga selang utara
+- **B.** dua selang timur dan dua selang selatan
+- **C.** dua selang barat dan dua selang selatan
+- **D.** dua selang timur dan dua selang utara
 
 **Kunci: D.** B ke D melewati dua selang ke timur. Baris 4 ke 2 melewati dua selang ke utara. Kode petak menunjukkan perpindahan pada dua arah; menghitung banyak nama kolom atau baris termasuk titik awal akan memberi tiga yang keliru.
 
-## 50. Sedang
+## 50. Sedang — ID 48340
 
 Pada peta yang belum memiliki panah, pemeriksaan arah memastikan gerak ke atas kertas adalah timur. Agar penunjuk utara konsisten dengan hasil itu, panah utara perlu menunjuk ....
 
-A. ke bawah kertas
-B. ke kanan kertas
-C. ke atas kertas juga
-D. ke kiri kertas
+- **A.** ke bawah kertas
+- **B.** ke kanan kertas
+- **C.** ke atas kertas juga
+- **D.** ke kiri kertas
 
 **Kunci: D.** Utara terletak seperempat putaran berlawanan arah jarum jam dari timur. Bila timur di atas kertas, utara berada di kiri. Tidak perlu memaksa utara ke atas dengan mengabaikan arah yang sudah diperiksa.
 
-## 51. Sedang
+## 51. Sedang — ID 48342
 
 Nala berdiri menghadap selatan. Pintu kantor berada di sisi kirinya. Pada saat itu, pintu ada di arah ....
 
-A. barat
-B. utara
-C. selatan
-D. timur
+- **A.** barat
+- **B.** utara
+- **C.** selatan
+- **D.** timur
 
 **Kunci: D.** Kiri dibaca dari hadap orang. Ketika menghadap selatan, timur ada di kiri dan barat di kanan. Istilah kiri tidak selalu berarti barat pada peta.
 
-## 52. Sedang
+## 52. Sedang — ID 75598
 
-Skala model satu sentimeter=200 meter. Rute pada peta terdiri ruas 2 cm dan 3 cm. Jarak yang diwakili ialah ....
+Pada peta kebun edukasi, jalur dari aula ke rumah kaca sepanjang 4 cm, dilanjutkan 3 cm ke kolam. Skala peta 1 cm mewakili 120 m. Berapa panjang perjalanan menurut peta?
 
-A. 500 meter
-B. 600 meter
-C. 200 meter
-D. 1.000 meter
+- **A.** 480 m
+- **B.** 360 m
+- **C.** 700 m
+- **D.** 840 m
 
-**Kunci: D.** Panjang total lima sentimeter dikali 200=1.000 meter. Kedua ruas dijumlah karena ditempuh berurutan sesuai model.
+**Kunci: D.** Panjang jalur keseluruhan 4 + 3 = 7 cm. Jarak yang diwakili 7 × 120 = 840 meter.
 
-## 53. Sedang
+## 53. Sedang — ID 75600
 
-Jalur P pada peta 4 cm dengan 100 m/cm, Q 3 cm dengan 200 m/cm. Perbandingan jaraknya ialah ....
+Di atlas P, ruas sepanjang 6 cm mewakili jarak 100 m per cm. Pada peta Q, ruas lain sepanjang 4 cm mewakili 175 m per cm. Berapa selisih jarak kedua ruas di bumi?
 
-A. P lebih jauh karena 4>3
-B. keduanya 400 m
-C. P 800 m,Q 300 m
-D. P 400 m, Q 600 m; Q lebih jauh
+- **A.** 2 m
+- **B.** 300 m
+- **C.** 75 m
+- **D.** 100 m
 
-**Kunci: D.** Skala berbeda perlu dikalikan masing-masing. Panjang kertas lebih kecil dapat mewakili jarak lebih besar.
+**Kunci: D.** Ruas P mewakili 600 m dan ruas Q 700 m. Selisihnya 100 m.
 
-## 54. Sedang
+## 54. Sedang — ID 75602
 
-Denah utara di atas. Dari sekolah bergerak dua petak timur lalu satu selatan. Posisi akhir terhadap sekolah ialah ....
+Dalam permainan denah, Lala berangkat dari petak tengah. Ia maju tiga petak ke timur, satu ke utara, lalu dua ke barat. Di mana letaknya sekarang terhadap petak awal?
 
-A. dua barat dan satu utara
-B. tetap di sekolah
-C. dua petak timur dan satu selatan
-D. satu timur dan dua selatan
+- **A.** Tiga petak ke timur dan satu ke utara
+- **B.** Dua petak ke barat dan satu ke selatan
+- **C.** Satu petak ke timur dan satu ke utara
+- **D.** Satu petak ke barat dan satu ke utara
 
-**Kunci: C.** Arah serta banyak langkah dicatat bersama. Total tiga langkah tidak berarti posisi kembali atau tiga ke satu arah.
+**Kunci: C.** Gerak timur bersihnya 3 − 2 = 1 petak. Gerak ke utara tetap satu petak.
 
-## 55. Sedang
+## 55. Sedang — ID 75604
 
-Satu rute 2 km ditulis sebagai 2.000 m. Hubungan itu ....
+Jarak antara dua kantor pada catatan peta adalah 1 km 350 m. Agar dapat dibandingkan dengan catatan lain dalam meter, angka itu ditulis menjadi berapa?
 
-A. benar karena 1 km=1.000 m
-B. tidak bisa disetarakan
-C. berarti 2 m
-D. salah karena 1 km=100 m
+- **A.** 1.350 m
+- **B.** 350 m
+- **C.** 1.035 m
+- **D.** 13.500 m
 
-**Kunci: A.** Kilometer dan meter sama-sama satuan panjang dengan faktor seribu. Angka berubah sesuai satuan, bukan jarak aslinya.
+**Kunci: A.** Satu kilometer sama dengan 1.000 meter. Tambahkan 350 meter sehingga hasilnya 1.350 meter.
 
-## 56. Sedang
+## 56. Sedang — ID 75606
 
-Peta memakai tanda panah untuk arah jalan satu arah. Rute yang melawan panah ....
+Pada denah permainan, panah menunjukkan jalur yang boleh dilalui: K ke L, L ke M, dan M ke K. Mulai dari L, petak mana yang dicapai sesudah tepat dua langkah?
 
-A. pasti lebih pendek
-B. tetap boleh karena garis sama
-C. mengubah jalan menjadi dua arah
-D. tidak memenuhi aturan perjalanan pada model
+- **A.** L
+- **B.** M
+- **C.** Tidak ada petak
+- **D.** K
 
-**Kunci: D.** Keberadaan sambungan tidak sama dengan izin dua arah. Rute harus mengikuti arah yang dinyatakan legenda.
+**Kunci: D.** Panah dari L menuju M, lalu dari M menuju K.
 
-## 57. Sedang
+## 57. Sedang — ID 75608
 
-Peta bercetak ganda menjadi dua kali panjang serta lebar, tetapi teks skala angka tidak diperbarui. Yang perlu diperiksa ialah ....
+Peta awal mempunyai skala 1 cm mewakili 300 m. Semua panjang gambar diperbesar menjadi tiga kali ukuran awal. Berapa jarak sebenarnya yang kini diwakili 1 cm pada salinan?
 
-A. jumlah penduduk menjadi empat kali
-B. hubungan ukuran cetak dengan skala sebelum memakai jarak
-C. nama kota harus diganti
-D. semua arah otomatis terbalik
+- **A.** 900 m
+- **B.** 100 m
+- **C.** 300 m
+- **D.** 600 m
 
-**Kunci: B.** Pembesaran gambar memengaruhi panjang kertas. Skala angka lama dapat tidak lagi cocok; acuan jarak perlu disesuaikan atau memakai skala grafis yang ikut berubah benar.
+**Kunci: B.** Satu sentimeter pada salinan mewakili sepertiga sentimeter pada peta awal. Jarak yang diwakilinya 300 ÷ 3 = 100 m.
 
-## 58. Sedang
+## 58. Sedang — ID 75610
 
-Dua rute mempunyai panjang sama, tetapi satu jembatan ditutup pada waktu yang dituju. Pilihan yang langsung layak menurut data ialah ....
+Pada denah pameran, pintu A terhubung dengan stan buku dan stan kerajinan; pintu B hanya terhubung dengan stan kerajinan. Pengunjung harus ke stan buku tanpa melewati stan lain. Pintu mana yang memenuhi syarat?
 
-A. rute jembatan karena jaraknya sama
-B. rute lain yang semua ruasnya terbuka
-C. keduanya pasti sama layak
-D. tidak perlu memeriksa kondisi
+- **A.** Pintu B
+- **B.** Pintu A
+- **C.** Kedua pintu
+- **D.** Tidak ada pintu
 
-**Kunci: B.** Kelayakan tidak hanya jarak. Penutupan yang relevan menggugurkan satu rute walau panjangnya sebanding.
+**Kunci: B.** Hanya pintu A yang mempunyai sambungan langsung ke stan buku pada denah.
 
-## 59. Sedang
+## 59. Sedang — ID 75612
 
-P ada grid, S di A 1 dan T di C 3. Hanya boleh bergerak melalui sisi petak, tanpa diagonal, dari satu pusat ke pusat tetangga. Minimum perpindahan ialah ....
+Petak pada denah bernama A1 sampai E5. Dari B1 ke E3, benda mainan boleh berpindah ke petak tetangga melalui sisi, bukan diagonal. Berapa langkah paling sedikit?
 
-A. 2
-B. 3
-C. 6
-D. 4
+- **A.** 3
+- **B.** 4
+- **C.** 6
+- **D.** 5
 
-**Kunci: D.** Dua pindah kolom dan dua pindah baris diperlukan, total empat. Garis diagonal bukan langkah yang diizinkan.
+**Kunci: D.** Perlu tiga perpindahan kolom dari B ke E serta dua perpindahan baris dari 1 ke 3. Jumlah minimal 5 langkah.
 
-## 60. Sedang
+## 60. Sedang — ID 75614
 
-Satu hasil peta memperkirakan jarak rute 1.200 m. Laporan yang tepat ialah ....
+Rani mengukur garis berkelok pada peta dengan benang. Hasilnya 1.450 m, sedangkan Sita memperkirakan 1.500 m. Apa laporan yang paling wajar jika kedua pengukuran hanya pendekatan?
 
-A. waktu tempuh pasti 12 menit
-B. semua perjalanan pasti 1.200 m tepat pada kondisi apa pun
-C. jumlah penduduk 1.200
-D. jarak sekitar 1.200 m menurut skala dan rute yang dibaca
+- **A.** Jalur tepat 1.450 m tanpa kemungkinan selisih.
+- **B.** Jalur pasti 50 m lebih panjang dari 1.500 m.
+- **C.** Jalur tidak memiliki panjang karena hasil berbeda.
+- **D.** Panjang jalur diperkirakan sekitar 1,5 km.
 
-**Kunci: D.** Skala serta pembacaan dapat memberi perkiraan jarak. Waktu tempuh dan penduduk merupakan ukuran lain yang tidak ditentukan angka itu.
+**Kunci: D.** Kedua hasil mendekati 1,5 km. Karena pengukuran dengan benang dan pembacaan skala dapat memiliki galat, laporan menggunakan kata sekitar.
 
-## 61. Sulit
+## 61. Sulit — ID 48362
 
 Denah petak memiliki kolom A–D dari barat ke timur dan baris 1–3 dari utara ke selatan. Rombongan dari A3 ke D1 wajib singgah di B2; C2 ditutup. Semua ruas lain yang menghubungkan titik bertetangga secara mendatar atau tegak terbuka dua arah, tiap selang 20 meter. Rute terpendek hanya bergerak utara atau timur. Berapa rute terpendek yang memenuhi syarat dan berapa panjang masing-masing?
 
 
-![Ilustrasi soal](gambar/061-1.png)
+![Ilustrasi soal](gambar/03-rute-singgah.png)
 
 
 
-A. 4 rute, masing-masing 100 meter
-B. 6 rute, masing-masing 120 meter
-C. 2 rute, masing-masing 80 meter
-D. 2 rute, masing-masing 100 meter
+- **A.** 4 rute, masing-masing 100 meter
+- **B.** 6 rute, masing-masing 120 meter
+- **C.** 2 rute, masing-masing 80 meter
+- **D.** 2 rute, masing-masing 100 meter
 
 **Kunci: D.** A3 ke B2 memerlukan satu utara dan satu timur dalam dua urutan: melalui A2 atau B3. Dari B2, bergerak timur akan masuk C2 yang ditutup; satu-satunya lanjut terpendek ialah B1–C1–D1. Jadi dua rute. Setiap rute memuat tiga selang timur dan dua utara, total lima selang atau 100 meter. Rute yang memutar kembali bukan rute terpendek yang ditanyakan.
 
-## 62. Sulit
+## 62. Sulit — ID 48364
 
 Dua salinan peta tempat sama mempunyai penunjuk berbeda: pada M utara ke kiri kertas, pada N utara ke bawah kertas. Jejak di M berbunyi “dua ruas ke kanan kertas, satu ke bawah, satu ke kiri”. Semua ruas sama, dan yang hendak disalin adalah urutan jejaknya, bukan hanya tujuan akhirnya. Jejak yang setara pada N ialah ....
 
-A. dua ruas ke kiri kertas, satu ke bawah, satu ke kanan
-B. dua ruas ke atas kertas, satu ke kiri, satu ke bawah
-C. dua ruas ke bawah kertas, satu ke kanan, satu ke atas
-D. satu ruas ke atas kertas lalu satu ke kiri saja
+- **A.** dua ruas ke kiri kertas, satu ke bawah, satu ke kanan
+- **B.** dua ruas ke atas kertas, satu ke kiri, satu ke bawah
+- **C.** dua ruas ke bawah kertas, satu ke kanan, satu ke atas
+- **D.** satu ruas ke atas kertas lalu satu ke kiri saja
 
 **Kunci: B.** Pada M, kanan berarti selatan, bawah berarti timur, kiri berarti utara. Jejaknya dua selatan, satu timur, satu utara. Pada N, selatan di atas, timur di kiri, utara di bawah. Jadi urutannya atas dua, kiri satu, bawah satu. Dua ruas langsung menuju titik akhir dapat berakhir sama, tetapi tidak menyalin jejak empat ruas yang diminta.
 
-## 63. Sulit
+## 63. Sulit — ID 48366
 
 Petugas memastikan jalan acuan di lapangan 400 meter. Pada salinan peta, jalan acuan 8 cm, jalan lain 5 cm; seluruh garis memakai pembesaran sama. Batang yang panjang cetaknya 2 cm justru masih berlabel 200 meter karena label belum diperbarui. Berapa label batang yang benar dan panjang jalan lain yang diwakili?
 
-A. batang 100 meter; jalan lain 500 meter
-B. batang 50 meter; jalan lain 250 meter
-C. batang 100 meter; jalan lain 250 meter
-D. batang 200 meter; jalan lain 500 meter
+- **A.** batang 100 meter; jalan lain 500 meter
+- **B.** batang 50 meter; jalan lain 250 meter
+- **C.** batang 100 meter; jalan lain 250 meter
+- **D.** batang 200 meter; jalan lain 500 meter
 
 **Kunci: C.** Delapan bagian 1 cm mewakili 400 meter, sehingga setiap 1 cm mewakili 50 meter. Batang 2 cm berarti 100 meter dan jalan 5 cm berarti 250 meter. Label 200 meter pada batang tidak cocok dengan jalan acuan yang sudah diverifikasi. Memakai label yang tertinggal tanpa pemeriksaan akan menggandakan jarak jalan lain menjadi 500 meter.
 
-## 64. Sulit
+## 64. Sulit — ID 48368
 
 Dalam permainan peta, Soka dan Ranu berada di Provinsi P; Lemo dan Bara di Provinsi Q. Kunjungan dimulai dan berakhir di Soka, serta wajib mengunjungi Ranu/Lemo/Bara masing-masing sekali dalam urutan bebas. Setiap dua tempat mempunyai jalan langsung: beda provinsi melintasi batas tepat sekali, sama provinsi tidak melintasinya. Tujuannya meminimalkan banyak penyeberangan batas provinsi. Berapa minimum penyeberangan dan berapa urutan kunjungan yang mencapai minimum?
 
-A. 2 penyeberangan, 6 urutan
-B. 4 penyeberangan, 2 urutan
-C. 1 penyeberangan, 4 urutan
-D. 2 penyeberangan, 4 urutan
+- **A.** 2 penyeberangan, 6 urutan
+- **B.** 4 penyeberangan, 2 urutan
+- **C.** 1 penyeberangan, 4 urutan
+- **D.** 2 penyeberangan, 4 urutan
 
 **Kunci: D.** Harus masuk Q dan kembali P, jadi sedikitnya dua. Itu tercapai bila Lemo dan Bara dikunjungi berturut-turut. Dua tempat Q boleh berurutan Lemo–Bara atau Bara–Lemo; Ranu diletakkan sebelum atau sesudah pasangan itu: 2×2=4 urutan. Jika Ranu menyela keduanya, perjalanan keluar-masuk Q dua kali sehingga ada empat penyeberangan. Satu ruas dalam permainan tidak melewati provinsi lain di tengah.
 
-## 65. Sulit
+## 65. Sulit — ID 48370
 
-Jaringan perjalanan rekaan mempunyai ruas dua arah G–A 3 unit, A–T 2 unit, G–B 4 unit, B–T 3 unit, A–B 5 unit, serta G–T 11 unit. Tepat satu dari A–T/B–T ditutup; ruas lain terbuka. Penutupan baru diketahui ketika mencapai A atau B, lalu keadaan ruas satunya dapat disimpulkan. Perjalanan boleh disesuaikan setelah tahu, dan semua panjang dijumlahkan. Berapa jarak PALING KECIL yang dapat menjamin tiba di T pada keadaan tersulit?
+Pada permainan papan, ruas dua arah G–A panjangnya 3, A–T 2, G–B 4, B–T 3, A–B 5 dan G–T 11 unit. Tepat satu dari A–T atau B–T tidak dapat dipakai. Pemain baru mengetahuinya saat pion sampai di A atau B, kemudian boleh menyesuaikan langkah. Berapa batas jarak terkecil yang dapat menjamin pion mencapai T dalam keadaan tersulit?
 
-A. 7 unit
-B. 11 unit
-C. 9 unit
-D. 12 unit
+- **A.** 7 unit
+- **B.** 11 unit
+- **C.** 9 unit
+- **D.** 12 unit
 
-**Kunci: B.** Mencoba A dahulu memberi jarak 5 jika A–T terbuka; bila tertutup, G–A–B–T=3+5+3=11. Mencoba B memberi 7 jika terbuka, atau G–B–A–T=4+5+2=11 jika tertutup. Ruas langsung G–T juga 11. Tidak ada jaminan kurang dari 11: jika pertama mencapai A/B yang tertutup, jalan terpendek ke kepala ruas satunya sudah menghasilkan 11; memilih ruas langsung pun 11. Memakai jarak 5 atau 7 tanpa mempertimbangkan keadaan tertutup belum menjamin perjalanan.
+**Kunci: B.** G–T langsung sepanjang 11 selalu tersedia. Jika memilih A dan ruas A–T tidak tersedia, langkah G–A–B–T sepanjang 3+5+3=11; bila ruas terbuka, hanya 5. Memilih B dahulu memberi 7 saat ruas B–T terbuka dan 4+5+2=11 jika tidak. Tidak ada langkah pertama menuju A atau B yang menjamin kurang dari 11, karena pada keadaan terburuk harus menuju simpul lain. Jadi batasnya 11.
 
-## 66. Sulit
+## 66. Sulit — ID 48372
 
 Tiga regu berangkat bersamaan; masing-masing memilih satu dari dua jalur jembatan yang tidak mempunyai jalan penghubung lain. Jalan ke A memakan 2 menit, penyeberangan A 2 menit per regu; jalan ke B 1 menit, penyeberangan B 3 menit per regu. Setiap jembatan hanya memuat satu regu saat menyeberang, regu berikutnya boleh langsung masuk ketika sebelumnya keluar. Jalan menuju jembatan tidak membatasi kapasitas; sesudah menyeberang regu langsung sampai tujuan. Berapa menit paling sedikit sampai SEMUA regu tiba?
 
-A. 6 menit
-B. 4 menit
-C. 5 menit
-D. 7 menit
+- **A.** 6 menit
+- **B.** 4 menit
+- **C.** 5 menit
+- **D.** 7 menit
 
 **Kunci: A.** Jika dua regu memilih A, mereka selesai pada menit 4 dan 6; satu regu di B selesai menit 4. Semua tiba pada 6. Jika satu di A dan dua di B, B selesai 4 dan 7. Semua A selesai 8; semua B selesai 10. Empat pembagian ini mencakup jumlah regu yang mungkin ke tiap jembatan, sehingga 6 minimum. Menganggap dua regu dapat bersamaan menyeberang A akan mengabaikan kapasitas.
 
-## 67. Sulit
+## 67. Sulit — ID 48374
 
 Lima pos terletak pada satu jalan lurus di tanda 0/2/7/9/10 km. Dalam model sehari, masing-masing pos mengirim satu kunjungan ke pusat, kecuali pos 9 km mengirim dua kunjungan. Pusat boleh ditempatkan di 5/7/8/9 km. Setiap pos harus paling jauh 8 km dari pusat. Dari tempat yang memenuhi batas, pilih jumlah jarak SEMUA kunjungan satu arah paling kecil. Tempat mana mencapai minimum yang sama?
 
-A. 9 km saja; total 17 km kunjungan
-B. 7 km saja; total 17 km kunjungan
-C. 5 atau 9 km; total 19 km kunjungan
-D. 7 atau 8 km; total 19 km kunjungan
+- **A.** 9 km saja; total 17 km kunjungan
+- **B.** 7 km saja; total 17 km kunjungan
+- **C.** 5 atau 9 km; total 19 km kunjungan
+- **D.** 7 atau 8 km; total 19 km kunjungan
 
 **Kunci: D.** Pusat 9 km gagal karena pos 0 berjarak 9, melampaui 8. Di 5 km, total 5+3+2+2×4+5=23. Di 7 km: 7+5+0+2×2+3=19. Di 8 km: 8+6+1+2×1+2=19. Jadi 7 dan 8 sama-sama minimum di antara tempat yang diizinkan. Pos 9 mengirim dua kunjungan sehingga jaraknya dihitung dua kali; hasil ini hanya tujuan hitung model, bukan ukuran tunggal keadilan layanan nyata.
 
-## 68. Sulit
+## 68. Sulit — ID 48376
 
-Empat simbol menempati sudut denah: bintang kiri atas, segitiga kanan atas, lingkaran kiri bawah, kotak kanan bawah. Utara ke atas. Jenis tempatnya perpustakaan, terminal, klinik, pasar, masing-masing sekali. Bintang ialah perpustakaan. Terminal berada di KOLOM lebih timur daripada perpustakaan; klinik di BARIS lebih utara daripada pasar. Simbol klinik dan terminal berturut-turut ialah ....
+Empat jenis tempat—perpustakaan, terminal, klinik, pasar—masing-masing menempati satu simbol berbeda pada denah. Bintang ialah perpustakaan. Terminal terletak pada kolom lebih timur daripada perpustakaan, sedangkan klinik pada baris lebih utara daripada pasar. Simbol manakah yang mewakili klinik dan terminal, secara berurutan?
 
-A. kotak dan segitiga
-B. segitiga dan lingkaran
-C. lingkaran dan segitiga
-D. segitiga dan kotak
 
-**Kunci: D.** Perpustakaan sudah di kiri atas. Terminal perlu di kolom kanan, sehingga mungkin kanan atas atau kanan bawah. Jika terminal kanan atas, dua posisi tersisa sama-sama baris bawah, tidak dapat menempatkan klinik lebih utara dari pasar. Jadi terminal kanan bawah atau kotak; klinik kanan atas atau segitiga; pasar kiri bawah atau lingkaran. Utara/timur dalam soal membandingkan baris/kolom, tidak mensyaratkan dua tempat segaris.
+![Ilustrasi soal](gambar/revisi-sosial3-peta-068-v1.png)
 
-## 69. Sulit
+
+
+- **A.** Kotak dan segitiga
+- **B.** Segitiga dan lingkaran
+- **C.** Lingkaran dan segitiga
+- **D.** Segitiga dan kotak
+
+**Kunci: D.** Terminal harus di kolom kanan. Jika terminal menempati segitiga di kanan atas, kedua tempat tersisa pada baris bawah, sehingga klinik tidak lebih utara daripada pasar. Jadi terminal kotak di kanan bawah, klinik segitiga di kanan atas, pasar lingkaran di kiri bawah.
+
+## 69. Sulit — ID 48378
 
 Lima kecamatan rekaan H/A/B/C/D dihubungkan hanya oleh ruas H–A, A–B, B–C, C–A, A–D. Setiap ruas dua arah melintasi satu batas kecamatan tepat sekali. Petugas mulai H, harus mengunjungi B/C/D, lalu kembali H. Mengulang ruas boleh. Berapa minimum banyak penyeberangan batas?
 
-A. 9 kali
-B. 7 kali
-C. 6 kali
-D. 8 kali
+- **A.** 9 kali
+- **B.** 7 kali
+- **C.** 6 kali
+- **D.** 8 kali
 
 **Kunci: B.** Ruas H–A wajib dilalui pergi dan pulang: dua. D hanya terhubung A, jadi A–D juga wajib dua. Untuk dari A mengunjungi B/C lalu kembali A, putaran A–B–C–A perlu sedikitnya tiga ruas. Total 2+2+3=7, misalnya H–A–B–C–A–D–A–H. Melewati B dan C dengan selalu kembali A justru memakai empat ruas di bagian tersebut.
 
-## 70. Sulit
+## 70. Sulit — ID 48380
 
 Denah jaringan tidak berskala mempunyai ruas dua arah G–H: 1, H–A: 1, H–B: 1, A–T: 2, B–T: 2, G–C: 3, C–T: 3, A–C: 2, B–C: 2, semua dalam satuan yang sama dan terbuka. Dua rute G ke T perlu dipilih tanpa berbagi RUAS jalan; boleh bertemu di titik. Berapa minimum jumlah panjang kedua rute?
 
-A. 9 unit
-B. 10 unit
-C. 8 unit
-D. 11 unit
+- **A.** 9 unit
+- **B.** 10 unit
+- **C.** 8 unit
+- **D.** 11 unit
 
 **Kunci: B.** Dua rute pendek G–H–A–T dan G–H–B–T masing-masing 4 tetapi berbagi G–H, sehingga tidak memenuhi syarat. Dari G hanya ada G–H dan G–C; kedua rute harus memakai ruas awal berbeda. Rute terpendek melalui H panjang 4, melalui C panjang 6 dengan langsung C–T. Keduanya tidak berbagi ruas, total 10. Pergi dari C melalui A/B ke T malah 7, jadi tidak menghasilkan jumlah lebih kecil.
 
-## 71. Sulit
+## 71. Sulit — ID 48382
 
 Batas kabupaten pada peta rekaan hilang. Provinsi P memuat titik U/V/W dan mempunyai tepat dua kabupaten A/B; U berada di A. Provinsi Q memuat X/Y/Z dan mempunyai tepat dua kabupaten C/D; X berada di C. Kedua kabupaten pada tiap provinsi sama-sama memuat sedikitnya satu titik. Setiap ruas dihitung 1 penyeberangan batas kabupaten jika kedua ujungnya berbeda kabupaten, dan 0 jika sama; tidak ada keluar-masuk wilayah lain di tengah. Perjalanan U–V–W–X–Y–Z–U melintasi batas kabupaten 4 kali. Perjalanan U–V–X–Y–U melintasinya 3 kali. Berapa penempatan keenam titik yang sesuai dengan kedua catatan?
 
-A. Dua penempatan: W di B dan Z di D; V/Y masing-masing di A/D atau B/C.
-B. Dua penempatan: W di B dan Z di D; V/Y masing-masing di A/C atau B/D.
-C. Empat penempatan: W di B dan Z di D; V bebas A/B dan Y bebas C/D.
-D. Satu penempatan: W di B, Z di D, V di A, dan Y di D.
+- **A.** Dua penempatan: W di B dan Z di D; V/Y masing-masing di A/D atau B/C.
+- **B.** Dua penempatan: W di B dan Z di D; V/Y masing-masing di A/C atau B/D.
+- **C.** Empat penempatan: W di B dan Z di D; V bebas A/B dan Y bebas C/D.
+- **D.** Satu penempatan: W di B, Z di D, V di A, dan Y di D.
 
 **Kunci: A.** Pada perjalanan pertama, W–X dan Z–U pasti berpindah provinsi sekaligus kabupaten: sudah 2 kali. Di U–V–W sedikitnya ada 1 perpindahan karena A/B sama-sama terisi; demikian juga di X–Y–Z. Total 4 berarti masing-masing bagian hanya 1 perpindahan. Maka W di B, Z di D; V masih bisa A/B dan Y masih bisa C/D. Perjalanan kedua mempunyai 2 perpindahan pasti, V–X dan Y–U. Agar totalnya 3, tepat satu dari U–V atau X–Y berpindah kabupaten. Jika V di A, Y harus D; jika V di B, Y harus C. Ada dua penempatan, bukan empat pilihan bebas.
 
-## 72. Sulit
+## 72. Sulit — ID 48384
 
 Tiga kelompok mulai di tanda 0/4/12 km pada satu jalan lurus. Mereka hendak bertemu di salah satu tanda 5/7/9 km. Kelompok 0 boleh berjalan paling jauh 9 km, kelompok 4 paling jauh 5 km, kelompok 12 paling jauh 7 km. Dari tempat yang memenuhi semua batas, pilih yang membuat jarak TERJAUH satu kelompok paling kecil; bila seri, pilih jumlah jarak ketiga kelompok paling kecil. Tempat yang dipilih ialah ....
 
-A. tidak ada tempat memenuhi semua batas
-B. 5 km dari tanda 0
-C. 7 km dari tanda 0
-D. 9 km dari tanda 0
+- **A.** tidak ada tempat memenuhi semua batas
+- **B.** 5 km dari tanda 0
+- **C.** 7 km dari tanda 0
+- **D.** 9 km dari tanda 0
 
 **Kunci: B.** Di 5 km, jarak kelompok 0/4/12 ialah 5/1/7: terjauh 7, total 13. Di 7 km: 7/3/5, terjauh 7, total 15. Di 9 km: 9/5/3, terjauh 9, total 17. Ketiganya memenuhi batas masing-masing. Dua tempat pertama seri pada jarak terjauh 7; aturan kedua memilih total 13 di 5 km. Langsung memilih titik tengah dua ujung tidak mengikuti dua tahap pilihan yang ditentukan soal.
 
-## 73. Sulit
+## 73. Sulit — ID 48386
 
 Empat lembar peta masing-masing berisi petak 3×3. Lembar kiri atas mencakup kolom 1–3/baris 1–3; kanan atas kolom 3–5/baris 1–3; kiri bawah kolom 1–3/baris 3–5; kanan bawah kolom 3–5/baris 3–5. Nomor kolom/baris menunjuk petak wilayah yang sama pada semua lembar. Setiap lembar mencetak satu tanda pada setiap petak. Jika digabung tanpa menghitung petak berulang, berapa lokasi berbeda, dan berapa lokasi yang tandanya tercetak pada keempat lembar?
 
 
-![Ilustrasi soal](gambar/073-1.png)
+![Ilustrasi soal](gambar/03-lembar-bertumpang.png)
 
 
 
-A. 25 lokasi; 1 lokasi tercetak empat kali
-B. 36 lokasi; 4 lokasi tercetak empat kali
-C. 25 lokasi; 5 lokasi tercetak empat kali
-D. 24 lokasi; 1 lokasi tercetak empat kali
+- **A.** 25 lokasi; 1 lokasi tercetak empat kali
+- **B.** 36 lokasi; 4 lokasi tercetak empat kali
+- **C.** 25 lokasi; 5 lokasi tercetak empat kali
+- **D.** 24 lokasi; 1 lokasi tercetak empat kali
 
 **Kunci: A.** Gabungan meliputi kolom 1–5 dan baris 1–5 secara penuh, jadi 5×5=25 petak lokasi. Hanya petak kolom 3 baris 3 termasuk semua lembar sekaligus: baris tengah dan kolom tengah yang sama. Tiga puluh enam ialah jumlah semua cetakan 4×9, belum membuang pengulangan. Petak lain pada garis tengah dapat tercetak dua kali, bukan semuanya empat kali.
 
-## 74. Sulit
+## 74. Sulit — ID 48388
 
 Peta petak 5×5 mempunyai kolom A–E dari barat ke timur dan baris 1–5 utara ke selatan. Semua langkah tepi petak terbuka, satu selang dihitung satu langkah; diagonal tidak boleh. Pos X berjarak 4 langkah terpendek dari A5, juga 4 dari E1, serta 2 dari E5. Pos mana X dan berapa langkah terpendek dari X ke A1?
 
-A. D4; 6 langkah
-B. B4; 4 langkah
-C. D2; 4 langkah
-D. C3; 4 langkah
+- **A.** D4; 6 langkah
+- **B.** B4; 4 langkah
+- **C.** D2; 4 langkah
+- **D.** C3; 4 langkah
 
 **Kunci: A.** Dua jarak 4 dari sudut A5/E1 menempatkan X pada jejak A1/B2/C3/D4/E5 yang masing-masing berjumlah 4 langkah menuju kedua sudut. Dari E5, jarak titik-titik itu 8/6/4/2/0; hanya D4 berjarak 2. D4 ke A1 memerlukan tiga selang barat dan tiga utara, total 6. Memakai satu jarak saja membiarkan beberapa titik yang belum tentu memenuhi jarak ketiga.
 
-## 75. Sulit
+## 75. Sulit — ID 48390
 
 Dalam jaringan satu arah, waktu tiap ruas adalah G→A: 2, G→B: 1, A→B: 2, B→A: 1, A→T: 4, B→T: 2, T→A: 1, A→G: 2, T→G: 5, B→G 4 menit. Semua terbuka, tidak ada ruas lain. Kurir dari G harus mengunjungi A DAN B sebelum pertama kali mencapai T, lalu kembali G. Boleh mengulang tempat. Berapa waktu minimum satu putaran lengkap?
 
-A. 6 menit
-B. 7 menit
-C. 9 menit
-D. 11 menit
+- **A.** 6 menit
+- **B.** 7 menit
+- **C.** 9 menit
+- **D.** 11 menit
 
 **Kunci: C.** Untuk pertama tiba T setelah A/B, pilihan paling singkat ialah G–A–B–T=2+2+2=6 atau G–B–A–T=1+1+4=6. G–B–A–B–T juga 6, jadi mengulang tempat tidak memperpendek di bawah 6. Dari T, pulang T–A–G=1+2=3 lebih pendek daripada langsung 5. Total minimum 6+3=9. Putaran G–B–T–A–G memang 6 tetapi A baru dikunjungi sesudah pertama mencapai T, sehingga tidak memenuhi urutan wajib.
 
-## 76. Sulit
+## 76. Sulit — ID 48392
 
 Dari G ada dua pilihan menuju museum. P: berjalan 3 menit ke halte X, bus berangkat 09.05 atau 09.10, perjalanan 4 menit, lalu berjalan 3 menit. Q: berjalan 1 menit ke halte Z, bus berangkat 09.02 atau 09.08, perjalanan 6 menit, lalu berjalan 2 menit. Semua jadwal tepat; datang persis waktu berangkat boleh naik. Harus tiba di museum paling lambat 09.15. Jika ingin meninggalkan G PALING AKHIR, pilihan dan waktu berangkatnya ialah ....
 
-A. P, 09.07
-B. Q, 09.01
-C. Q, 09.07
-D. P, 09.02
+- **A.** P, 09.07
+- **B.** Q, 09.01
+- **C.** Q, 09.07
+- **D.** P, 09.02
 
 **Kunci: D.** Bus P 09.10 tiba 09.14 dan masih perlu jalan 3 menit, jadi terlambat 09.17. Harus naik P 09.05, sehingga berangkat G paling akhir 09.02; tiba museum 09.12. Bus Q 09.08 tiba 09.14 dan masih jalan 2 menit, terlambat 09.16. Q harus 09.02 dan berangkat G paling akhir 09.01; tiba museum 09.10. Walau Q bisa tiba lebih awal, P memungkinkan meninggalkan G satu menit lebih akhir dengan tetap memenuhi batas.
 
-## 77. Sulit
+## 77. Sulit — ID 48394
 
-Peta layanan REKAAN mencatat P berpenduduk 10.000 dengan 5 klinik, Q berpenduduk 20.000 dengan 5 klinik. Pemerintah simulasi akan memindahkan batas sehingga tepat satu desa Q masuk P: desa A berpenduduk 5.000 dengan 1 klinik, atau desa B berpenduduk 10.000 dengan 2 klinik. Penduduk dan bangunan tidak berpindah; hanya catatan wilayahnya berubah. Sesudah itu boleh membangun paling banyak 2 klinik baru, tetapi semua klinik baru harus di satu kabupaten yang sama. Target latihan: setiap kabupaten mempunyai sedikitnya 2 klinik untuk tiap kelompok 5.000 penduduk. Rencana yang memenuhi seluruh syarat ialah ....
+Peta rekaan P mencakup 10.000 penduduk dan 5 perpustakaan, Q 20.000 penduduk dan 5 perpustakaan. Dalam model, satu desa Q dapat dimasukkan ke P: A memiliki 5.000 penduduk dan 1 perpustakaan; B 10.000 dan 2 perpustakaan. Hanya batas wilayah berubah, bukan lokasi penduduk dan bangunan. Boleh ditambah paling banyak 2 perpustakaan baru dalam satu kabupaten yang sama. Sasaran permainan: minimal 2 perpustakaan untuk setiap 5.000 penduduk pada masing-masing kabupaten. Pilih rencana yang memenuhi semua aturan.
 
-A. masukkan A ke P, lalu bangun 2 klinik baru di Q
-B. masukkan A ke P, lalu bangun 1 klinik di P dan 1 di Q
-C. masukkan B ke P, lalu bangun 2 klinik baru di P
-D. masukkan B ke P, lalu bangun 2 klinik baru di Q
+- **A.** Desa A masuk P, tambah 2 perpustakaan di Q.
+- **B.** Desa A masuk P, tambah 1 perpustakaan di P dan 1 di Q.
+- **C.** Desa B masuk P, tambah 2 perpustakaan di P.
+- **D.** Desa B masuk P, tambah 2 perpustakaan di Q.
 
-**Kunci: A.** Jika A masuk P, kedua kabupaten berpenduduk 15.000: masing-masing membutuhkan sedikitnya 6 klinik. P mendapat 5+1=6, Q menyisakan 5−1=4; tambahan 2 seluruhnya di Q memenuhi target. Jika B masuk P, P berpenduduk 20.000 dengan 7 klinik dan memerlukan 8; Q berpenduduk 10.000 dengan 3 dan memerlukan 4. Keduanya kekurangan 1, sehingga tidak dapat diperbaiki dengan menaruh semua klinik baru di satu kabupaten. Tambahan yang dibagi ke P/Q juga melanggar aturan satu kabupaten dan masih menyisakan Q kekurangan pada pilihan A. Target angka ini aturan simulasi, bukan standar kesehatan resmi.
+**Kunci: A.** Jika A masuk P, masing-masing berpenduduk 15.000 dan perlu 6 perpustakaan. P memiliki 6, Q 4, sehingga tambah 2 di Q memenuhi sasaran. Jika B masuk P, P memerlukan 8 dan memiliki 7; Q memerlukan 4 dan memiliki 3. Masing-masing kurang satu, padahal tambahan harus di satu kabupaten. Target angka ini khusus permainan, bukan standar layanan nyata.
 
-## 78. Sulit
+## 78. Sulit — ID 48396
 
 Satu jalan berurutan G–A–B–T. Peta barat mencakup G sampai B; panjangnya tiga ruas skala, satu ruas 3 km. Peta timur mencakup A sampai T; panjangnya empat ruas skala, satu ruas 2 km. Bagian yang muncul pada KEDUA peta hanyalah A–B, panjang sebenarnya 3 km. Berapa panjang seluruh jalan G ke T?
 
-A. 11 km
-B. 17 km
-C. 14 km
-D. 12 km
+- **A.** 11 km
+- **B.** 17 km
+- **C.** 14 km
+- **D.** 12 km
 
 **Kunci: C.** Peta barat memberi G–B=3×3=9 km. Peta timur memberi A–T=4×2=8 km. Jika dijumlah 17 km, A–B 3 km dihitung dua kali, sehingga kurangi satu salinannya: 9+8−3=14 km. Mengurangi dua kali justru menghilangkan bagian jalan yang tetap perlu dilalui. Kedua peta memakai arti ruas skala berbeda, jadi angka ruas tidak boleh langsung dijumlahkan sebelum diubah menjadi kilometer.
 
-## 79. Sulit
+## 79. Sulit — ID 48398
 
 Tiga kelompok P/Q/R harus dibagi ke tiga tempat layanan A/B/C, masing-masing tepat satu kelompok. Waktu pilihan antarjemput LANGSUNG dalam menit: P ke A/B/C=5/10/20; Q=5/40/35; R=35/5/15. Tidak tersedia pergantian kendaraan atau rute lain. Tujuannya jumlah waktu perjalanan ketiga kelompok paling kecil, bukan waktu regu terakhir tiba. Pasangan penugasan minimum yang sama ialah ....
 
-A. P→C, Q→B, R→A saja; total 30 menit
-B. P→B, Q→A, R→C atau P→C, Q→A, R→B; masing-masing total 30 menit
-C. P→A, Q→C, R→B saja; total 45 menit
-D. P→A, Q→B, R→C atau P→B, Q→A, R→C; keduanya total 30 menit
+- **A.** P→C, Q→B, R→A saja; total 30 menit
+- **B.** P→B, Q→A, R→C atau P→C, Q→A, R→B; masing-masing total 30 menit
+- **C.** P→A, Q→C, R→B saja; total 45 menit
+- **D.** P→A, Q→B, R→C atau P→B, Q→A, R→C; keduanya total 30 menit
 
 **Kunci: B.** Enam cara memakai setiap tempat sekali memberi total: P-A/Q-B/R-C=60; P-A/Q-C/R-B=45; P-B/Q-A/R-C=30; P-B/Q-C/R-A=80; P-C/Q-A/R-B=30; P-C/Q-B/R-A=95. Jadi ada dua pilihan minimum 30. Memberikan A ke P karena jaraknya sendiri paling pendek meninggalkan pilihan mahal bagi Q. Waktu antarjemput langsung yang diberikan tidak mengizinkan membuat perpindahan rute lain.
 
-## 80. Sulit
+## 80. Sulit — ID 48400
 
 Peta lama kehilangan dua label: G–A=x dan G–B=y. Ruas lain dua arah A–B: 2, A–T: 3, B–T 5 unit. Buku perjalanan terverifikasi mencatat G–A–B–T 12 unit dan G–B–A–T 11 unit. Hari ini A–T ditutup, semua ruas lain terbuka; tidak ada jalan tambahan. Rute terpendek G ke T sekarang ialah ....
 
-A. G–A–B–T, 12 unit
-B. G–B–A–T, 11 unit
-C. G–A–T, 8 unit
-D. G–B–T, 11 unit
+- **A.** G–A–B–T, 12 unit
+- **B.** G–B–A–T, 11 unit
+- **C.** G–A–T, 8 unit
+- **D.** G–B–T, 11 unit
 
 **Kunci: D.** Perjalanan pertama memberi x+2+5=12, sehingga G–A: 5. Kedua memberi y+2+3=11, sehingga G–B: 6. Setelah A–T ditutup, rute ke T melalui B–T. Mencapai B langsung dari G memerlukan 6 unit, lebih pendek daripada melalui A yang perlu 5+2=7 unit. Jadi G–B–T=6+5=11. Total 11 pada catatan lama yang melalui A–T tidak dapat dipakai sekarang karena memuat ruas tertutup.
 
-## 81. Sulit
+## 81. Sulit — ID 48402
 
 Model Kabupaten Soka dibagi habis menjadi tiga kecamatan tanpa irisan. Panjang batas yang mengelilingi tiap kecamatan 12, 14, 10 unit; hitungan itu memuat batas luar dan batas bersama kecamatan tetangga. Panjang batas LUAR seluruh kabupaten 20 unit. Batas dalam tidak berimpit dengan batas luar, dan setiap bagian batas dalam memisahkan tepat dua kecamatan. Berapa panjang seluruh batas dalam jika tiap bagian hanya dihitung sekali?
 
-A. 18 unit
-B. 8 unit
-C. 16 unit
-D. 10 unit
+- **A.** 18 unit
+- **B.** 8 unit
+- **C.** 16 unit
+- **D.** 10 unit
 
 **Kunci: B.** Jumlah keliling kecamatan 12+14+10=36. Batas luar tercakup sekali dalam jumlah itu, sehingga sisanya 36−20=16 adalah hitungan batas dalam. Setiap bagian batas dalam tercatat pada kedua kecamatan yang dipisahkan, jadi panjang sebenarnya 16 dibagi 2=8 unit. Mengambil 16 langsung masih menghitung kedua sisi perbatasan yang sama sebagai dua garis berbeda.
 
-## 82. Sulit
+## 82. Sulit — ID 48404
 
 Angkutan satu arah mempunyai tarif token: G→A: 2, A→T: 2, A→G: 2, G→B: 4, B→T: 1, T→B: 1, B→G: 3, T→A: 8. Tidak ada ruas lain. Satu kupon membebaskan tarif tepat SATU perjalanan pada G→B ATAU T→A; tarif lain tetap. Pengunjung mulai G, harus sampai T, lalu pulang G. Penggunaan kupon yang membuat total tarif paling kecil ialah ....
 
-A. kupon pada G→B; semua ruas pergi ikut bebas sehingga total 4 token
-B. kupon pada T→A; pergi lewat A, pulang lewat A, total 6 token
-C. kupon pada G→B; pergi lewat B, pulang lewat B, total 5 token
-D. tidak memakai kupon; pergi lewat A, pulang lewat B, total 8 token
+- **A.** kupon pada G→B; semua ruas pergi ikut bebas sehingga total 4 token
+- **B.** kupon pada T→A; pergi lewat A, pulang lewat A, total 6 token
+- **C.** kupon pada G→B; pergi lewat B, pulang lewat B, total 5 token
+- **D.** tidak memakai kupon; pergi lewat A, pulang lewat B, total 8 token
 
 **Kunci: C.** Dengan kupon G→B, pergi G–B–T=0+1=1; pulang T–B–G=1+3=4, total 5. Jika kupon T→A, pergi paling murah G–A–T=4; pulang T–A–G=0+2=2, total 6. Tanpa kupon minimum 4+4=8. Membebaskan ruas berharga 8 lebih besar secara nominal, tetapi rute yang memakainya tetap lebih mahal secara keseluruhan. Kupon tidak membebaskan ruas lain pada perjalanan yang sama.
 
-## 83. Sulit
+## 83. Sulit — ID 48406
 
 Tiga kelompok jalan satu arah terpisah: A↔B, C↔D, E↔F. Tanda ↔ berarti dua panah, dan belum ada hubungan antarkelompok. Akan ditambah ruas satu arah agar dari SETIAP tempat dapat mencapai SETIAP tempat lain dan kembali. Tiap ruas tambahan hanya satu panah. Berapa ruas tambahan minimum dan contoh yang mencapai tujuan?
 
-A. 2 ruas: A→C, E→A
-B. 3 ruas: B→C, D→E, F→A
-C. 3 ruas: B→C, D→A, F→D
-D. 2 ruas: B→C, D→E
+- **A.** 2 ruas: A→C, E→A
+- **B.** 3 ruas: B→C, D→E, F→A
+- **C.** 3 ruas: B→C, D→A, F→D
+- **D.** 2 ruas: B→C, D→E
 
 **Kunci: B.** Masing-masing kelompok terpisah memerlukan jalan keluar menuju kelompok lain. Karena satu panah hanya berasal dari satu kelompok, perlu sedikitnya tiga panah. B→C, D→E, F→A membentuk putaran yang menghubungkan ketiganya, sementara dua arah di dalam tiap kelompok memberi akses ke setiap anggotanya. Dua panah hanya menyambung sebagian arah, belum menjamin semua kelompok bisa pergi dan kembali. Tiga panah yang tidak memberi jalan masuk kepada kelompok E/F juga belum cukup.
 
-## 84. Sulit
+## 84. Sulit — ID 48408
 
 Enam kecamatan dalam permainan membentuk petak dua baris: baris atas A–B–C, bawah D–E–F. Tetangga hanya petak yang berbagi sisi. Dua zona layanan P/Q masing-masing harus memuat tepat tiga kecamatan dan tersambung melalui sisi di dalam zona sendiri. A harus di P, F di Q. Berapa pembagian zona yang berbeda memenuhi semua syarat? Nama P/Q tetap, urutan menulis anggotanya tidak membedakan cara.
 
 
-![Ilustrasi soal](gambar/084-1.png)
+![Ilustrasi soal](gambar/03-dua-zona.png)
 
 
 
-A. 2 pembagian
-B. 6 pembagian
-C. 3 pembagian
-D. 4 pembagian
+- **A.** 2 pembagian
+- **B.** 6 pembagian
+- **C.** 3 pembagian
+- **D.** 4 pembagian
 
 **Kunci: C.** P memuat A serta dua dari B/C/D/E. Pilihan yang membuat P dan pelengkap Q sama-sama tersambung ialah P=ABC, Q=DEF; P=ABD, Q=CEF; P=ADE, Q=BCF. Pilihan ABE menyisakan D yang terpisah dari C/F di Q. ACD membuat C terpisah dari A/D; ACE membuat A terpisah dari C/E. Jadi tiga pembagian, termasuk zona berbentuk L, bukan hanya pembagian garis lurus.
 
-## 85. Sulit
+## 85. Sulit — ID 48410
 
 Sembilan titik membentuk kisi 3×3. Empat kampung menempati empat titik sudut kisi. Pos calon N/E/S/W berada di tengah sisi utara/timur/selatan/barat. Jalan antara titik bertetangga mendatar atau tegak terbuka; satu selang satu langkah, diagonal dilarang. Setiap kampung butuh satu tempat layanan yang paling jauh 1 langkah. Kapasitas pos N/E/S masing-masing 2 kampung, W hanya 1 kampung. Boleh membuka beberapa pos dan membagi kampung, satu kampung tepat satu pos. Pilihan pos PALING SEDIKIT yang cukup ialah ....
 
-A. N dan E, dua pos
-B. N dan S, dua pos
-C. E dan W, dua pos
-D. N, E, S, tiga pos
+- **A.** N dan E, dua pos
+- **B.** N dan S, dua pos
+- **C.** E dan W, dua pos
+- **D.** N, E, S, tiga pos
 
 **Kunci: B.** Setiap pos sisi hanya menjangkau dua sudut yang bertetangga dengannya. Satu pos tidak cukup untuk empat kampung. Dua pos bersebelahan, misalnya N/E, hanya menjangkau tiga sudut, sehingga satu sudut tertinggal. Dua pos berhadapan menjangkau semuanya; N/S berkapasitas 2+2=4 dan cukup, sedangkan E/W kapasitas 2+1=3 tidak cukup. Jadi minimum dua pos N/S, bukan sekadar memilih dua tanda yang tampak dekat.
 
-## 86. Sulit
+## 86. Sulit — ID 48412
 
 Pada permainan denah 3×3, kolom A–C barat ke timur dan baris 1–3 utara ke selatan. Semua ruas tepi dua arah terbuka. Mulai B2 menghadap utara, tujuan C2. Pada setiap persimpangan pemain hanya boleh lurus atau belok kiri SEKALI, lalu maju satu selang sebelum keputusan berikut; putar balik dan belok kanan dilarang. Tempat boleh dilewati ulang. Berapa selang perjalanan minimum?
 
-A. 3 selang
-B. 5 selang
-C. 4 selang
-D. 1 selang
+- **A.** 3 selang
+- **B.** 5 selang
+- **C.** 4 selang
+- **D.** 1 selang
 
 **Kunci: B.** Contoh lima selang: B2–B1–A1–A2–B2–C2. Geraknya utara, barat, selatan, timur, timur; setiap perubahan arah hanya kiri. Menuju timur dari hadap utara tidak bisa langsung karena itu belok kanan. Untuk akhirnya bergerak timur dengan belok kiri, perlu melewati hadap barat dan selatan, dengan gerak di antara keputusan. Gerak barat sedikitnya 1 harus ditebus timur sedikitnya 2; gerak selatan perlu ditebus utara sedikitnya 1 agar kembali pada baris 2. Jadi sedikitnya 1+2+1+1=5 selang, dan contoh mencapai batas itu.
 
-## 87. Sulit
+## 87. Sulit — ID 48414
 
-Penanda digital belum memastikan lokasi orang: ia mungkin di B2, C2, B3, atau C3. Dua klinik di A2 dan D3. Kolom A–D barat ke timur, baris 1–3 utara ke selatan; semua langkah sisi terbuka, satu selang satu langkah, diagonal dilarang. Jika satu klinik harus dipilih SEBELUM lokasi tepat diketahui, berapa jarak yang perlu dijamin pada keadaan tersulit? Bagaimana jika pilihan baru dibuat SESUDAH lokasi tepat diketahui?
+Pada permainan denah dengan kolom A–D dan baris 1–3 berurutan, pion mungkin berada di B2, C2, B3, atau C3. Dua tanda perpustakaan berada di A2 dan D3. Semua langkah mendatar dan tegak terbuka, satu selang satu langkah. Bila pemain harus memilih salah satu perpustakaan sebelum posisi pion diketahui, berapa jarak yang perlu ia jamin pada keadaan tersulit? Bagaimana bila perpustakaan boleh dipilih setelah posisi pion diketahui?
 
-A. sebelum tahu 2 langkah; sesudah tahu 2 langkah
-B. sebelum tahu 2 langkah; sesudah tahu 3 langkah
-C. sebelum tahu 3 langkah; sesudah tahu 2 langkah
-D. sebelum tahu 3 langkah; sesudah tahu 3 langkah
+- **A.** Sebelum tahu 2 langkah; sesudah tahu 2 langkah.
+- **B.** Sebelum tahu 2 langkah; sesudah tahu 3 langkah.
+- **C.** Sebelum tahu 3 langkah; sesudah tahu 2 langkah.
+- **D.** Sebelum tahu 3 langkah; sesudah tahu 3 langkah.
 
-**Kunci: C.** Dari B2/C2/B3/C3, jarak ke A2 berturut-turut 1/2/2/3, ke D3 ialah 3/2/2/1. Memilih salah satu klinik tetap mempunyai kemungkinan jarak 3. Jika lokasi diketahui dahulu, orang dapat memilih jarak lebih kecil pada tiap baris: 1/2/2/1, sehingga keadaan tersulit tinggal 2. Ketidakpastian penanda tidak berarti orang pasti di tengahnya; perbedaan muncul karena kapan pilihan boleh disesuaikan.
+**Kunci: C.** Jarak empat posisi ke A2 adalah 1,2,2,3 dan ke D3 adalah 3,2,2,1. Pilihan perpustakaan tetap mempunyai jarak terburuk 3 ke salah satu posisi. Jika bisa menyesuaikan setelah posisi diketahui, pemain memilih jarak lebih kecil pada tiap posisi, yaitu 1,2,2,1; maksimum 2.
 
-## 88. Sulit
+## 88. Sulit — ID 48416
 
 Peta asli memakai 1 cm untuk 50 meter. Salinan rusak: semua ukuran mendatar ditarik dua kali dan tegak tiga kali, ATAU mendatar tiga kali dan tegak dua kali. Belum diketahui keadaan mana yang terjadi. Tiga rute hanya terdiri atas ruas mendatar/tegak. Jumlah panjang pada SALINAN: P mendatar 6 cm dan tegak 18 cm; Q mendatar 18 cm dan tegak 6 cm; R mendatar 12 cm dan tegak 12 cm. Seseorang harus memilih rute sebelum kerusakan diperiksa. Ia membandingkan jarak TERBESAR yang mungkin dari setiap rute, lalu mengambil yang paling kecil. Pilihannya ialah ....
 
-A. P; jarak terbesarnya 450 meter
-B. Q; jarak terbesarnya 550 meter
-C. R; jarak terbesarnya 600 meter
-D. R; jarak terbesarnya 500 meter
+- **A.** P; jarak terbesarnya 450 meter
+- **B.** Q; jarak terbesarnya 550 meter
+- **C.** R; jarak terbesarnya 600 meter
+- **D.** R; jarak terbesarnya 500 meter
 
 **Kunci: D.** Jika mendatar ditarik 2 kali dan tegak 3 kali, P mewakili (6÷2+18÷3)×50=450 meter, Q=(18÷2+6÷3)×50=550 meter, R=(12÷2+12÷3)×50=500 meter. Jika faktor arah tertukar, P menjadi 550, Q 450, sedangkan R tetap 500. Jadi jarak terbesar P/Q masing-masing 550, R 500; R memberi batas terbesar terkecil. P atau Q bisa lebih pendek bila keadaan tepat diketahui, tetapi pilihan harus dibuat sebelumnya. Salinan rusak ini tidak boleh diberi satu faktor koreksi untuk semua arah.
 
-## 89. Sulit
+## 89. Sulit — ID 75616
 
-P ada grid 3×3,S pojok kiri bawah,T pojok kanan atas. Gerak hanya kanan/atas satu petak; pusat ditutup. Tiap langkah 100 m. Jarak minimum dan banyak rute minimum ialah ....
+Perhatikan petak S dan T pada gambar. X tidak boleh dilewati. Jika setiap perpindahan hanya ke kanan atau ke atas dan menyeberangi satu sisi petak, berapa jumlah jalur yang mungkin beserta panjang masing-masing?
 
 
 ![Ilustrasi soal](gambar/peta-grid.png)
 
 
 
-A. 400 m dan 2 rute
-B. 200 m dan 2
-C. 600 m dan 4
-D. 400 m dan 6
+- **A.** 2 jalur, masing-masing 400 m
+- **B.** 4 jalur, masing-masing 400 m
+- **C.** 2 jalur, masing-masing 300 m
+- **D.** 6 jalur, masing-masing 400 m
 
-**Kunci: A.** Perlu dua kanan dan dua atas, empat langkah atau 400 m. Dari enam urutan awal, empat melewati pusat, sehingga dua tersisa pada tepi grid.
+**Kunci: A.** Dari S harus bergerak dua kali ke kanan dan dua kali ke atas. Enam susunan langkah mungkin jika pusat terbuka. Empat melewati X, sehingga hanya jalur kanan-kanan-atas-atas dan atas-atas-kanan-kanan yang tersisa. Setiap jalur panjangnya 4 × 100 = 400 m.
 
-## 90. Sulit
+## 90. Sulit — ID 75618
 
-Rute A pada peta 3 cm dengan 200 m/cm, B 5 cm dengan 100 m/cm. Selisih jarak dan rute lebih pendek ialah ....
+Jarak taman ke danau 7 cm pada peta dengan skala 1 cm = 80 m. Pada peta lain yang tiap sentimeternya mewakili 140 m, jarak itu digambar 5 cm. Jika pengukuran pertama tepat untuk model, berapa kelebihan perkiraan kedua?
 
-A. 100 m, A lebih pendek
-B. 100 m, B lebih pendek
-C. 2 cm, A lebih pendek secara nyata
-D. keduanya sama 600 m
+- **A.** 60 m
+- **B.** 140 m
+- **C.** 280 m
+- **D.** 350 m
 
-**Kunci: B.** A 600 m,B 500 m,selisih 100. Panjang kertas berbeda skala tidak langsung menentukan jarak nyata.
+**Kunci: B.** Peta pertama mewakili 7 × 80 = 560 m. Peta kedua menghasilkan 5 × 140 = 700 m. Kelebihannya 140 m.
 
-## 91. Sulit
+## 91. Sulit — ID 75620
 
-Satu peta berskala 1 cm=250 m. Jalan P-Q 2 cm,Q-R 3 cm,P-R 4 cm. Harus singgah Q dari P ke R. Jarak minimum menurut ruas tersedia ialah ....
+Pada peta permainan, tersedia ruas dua arah AB = 3 cm, AC = 2 cm, BC = 2 cm, BD = 5 cm, CD = 4 cm. Setiap ruas boleh dilewati sekali. Dari A harus singgah di B sebelum berakhir di D. Jika 1 cm mewakili 100 m, berapa panjang jalur terpendek?
 
-A. 500 m lewat P-Q saja
-B. 1.000 m lewat P-R
-C. 750 m lewat Q-R tanpa awal P
-D. 1.250 m lewat P-Q-R
+- **A.** 600 m
+- **B.** 700 m
+- **C.** 900 m
+- **D.** 800 m
 
-**Kunci: D.** Kewajiban Q menggugurkan jalan langsung P-R meskipun lebih pendek. Jalur 2+3=5 cm,dikali 250=1.250 m.
+**Kunci: D.** A-B-D panjangnya 3 + 5 = 8 cm. A-B-C-D sepanjang 9 cm, A-C-B-D 9 cm. Jalur A-C-D hanya 6 cm tetapi tidak singgah di B. Jarak minimum yang memenuhi syarat 800 m.
 
-## 92. Sulit
+## 92. Sulit — ID 75622
 
-Peta utara di atas. Rute empat langkah:2 timur,1 utara,1 barat,tiap langkah 100 m. Panjang lintasan dan posisi akhir terhadap awal ialah ....
+Pada denah petak, 1 langkah berarti 80 m. Pion bergerak 4 langkah ke timur, 3 ke utara, 2 ke barat dan 1 ke selatan. Berapa panjang lintasan dan posisi akhirnya terhadap awal?
 
-A. 400 m;100 m barat saja
-B. 100 m;tetap di awal
-C. 400 m;100 m timur dan 100 m utara
-D. 200 m;200 m timur
+- **A.** 800 m; 320 m ke timur dan 240 m ke utara
+- **B.** 320 m; 160 m ke timur dan 160 m ke utara
+- **C.** 800 m; 160 m ke timur dan 160 m ke utara
+- **D.** 640 m; 80 m ke barat dan 160 m ke utara
 
-**Kunci: C.** Lintasan empat langkah 400. Timur bersih 2−1=1 langkah,utara 1. Panjang perjalanan berbeda dari perubahan komponen posisi.
+**Kunci: C.** Sepuluh langkah menghasilkan lintasan 800 m. Perubahan bersih adalah 4 − 2 = 2 langkah timur dan 3 − 1 = 2 langkah utara, masing-masing 160 m.
 
-## 93. Sulit
+## 93. Sulit — ID 75624
 
-Dua cetakan peta sama diperbesar berbeda. P legenda 1 cm=100 m,Q 1 cm=200 m. Jarak tempat nyata 600 m tergambar sepanjang ....
+Dua salinan dari peta yang sama memiliki ukuran berbeda: satu dengan skala 1 cm = 60 m, satu lagi 1 cm = 90 m. Garis dari P ke Q pada salinan pertama 9 cm. Garis dari Q ke R pada salinan kedua 6 cm. Jika keduanya disalin ke peta dengan skala 1 cm = 120 m, berapa panjang gabungan kedua garis?
 
-A. keduanya 3 cm
-B. P 6 cm,Q 3 cm
-C. keduanya 6 cm
-D. P 3 cm,Q 6 cm
+- **A.** 12 cm
+- **B.** 9 cm
+- **C.** 15 cm
+- **D.** 6 cm
 
-**Kunci: B.** P 600÷100=6,Q 600÷200=3. Cetakan lebih besar dapat memakai lebih banyak cm untuk jaraknya tayang sama.
+**Kunci: B.** P-Q mewakili 540 m dan Q-R juga 540 m. Jumlah 1.080 m dibagi 120 m per cm menghasilkan 9 cm.
 
-## 94. Sulit
+## 94. Sulit — ID 75626
 
-Peta skema menyediakan A→B,B→C,C→D,A→D,D→B. Harus mulai A,kunjungi C,berakhir D,tanpa mengulang ruas. Minimum banyak ruas ialah ....
+Dalam permainan peta, panah yang tersedia adalah P→Q, P→R, Q→R, Q→S, R→S, R→T, S→T. Pion harus dari P ke T dalam tepat tiga langkah. Berapa pilihan urutan berbeda?
 
-A. 2 melalui A-C-D
-B. 1 melalui A-D
-C. 4 wajib melalui D lebih dahulu
-D. 3 melalui A-B-C-D
+- **A.** 2
+- **B.** 4
+- **C.** 5
+- **D.** 3
 
-**Kunci: D.** Jalur A-B-C-D memuat C dan berakhir D dalam 3 ruas. A-D tidak C,A-C tidak tersedia. Jalur lewat D-B-C-D empat ruas bukan minimum.
+**Kunci: D.** Urutan yang memenuhi adalah P-Q-R-T, P-Q-S-T, dan P-R-S-T. P-R-T hanya dua langkah, sedangkan P-Q-R-S-T empat langkah.
 
-## 95. Sulit
+## 95. Sulit — ID 75628
 
-Model wilayah P punya 3 desa dengan 40 penduduk tiap desa,Q 2 desa dengan 70 tiap desa. Peta hanya menampilkan ikon desa. Penilaian jumlah penduduk ialah ....
+Peta A menggambar 4 dusun dengan 28 keluarga di setiap dusun; peta B menggambar 3 dusun dengan 49 keluarga di setiap dusun. Berapa rata-rata jumlah keluarga per dusun jika kedua wilayah digabung?
 
-A. keduanya sama 140
-B. jumlah penduduk tidak dapat dihitung meski data diberi
-C. Q 140 lebih dari P 120,meski ikon desanya lebih sedikit
-D. P lebih banyak karena desa 3
+- **A.** 38 keluarga
+- **B.** 39 keluarga
+- **C.** 37 keluarga
+- **D.** 35 keluarga
 
-**Kunci: C.** Banyak desa dan orang per desa harus digabung. Ikon sama dapat mewakili kelompok berukuran berbeda, sehingga jumlah ikon bukan jumlah orang.
+**Kunci: C.** Wilayah A memiliki 112 keluarga dan B 147 keluarga. Jumlah 259 keluarga dibagi 7 dusun menghasilkan rata-rata 37, bukan rata-rata sederhana dari 28 dan 49.
 
-## 96. Sulit
+## 96. Sulit — ID 75630
 
-Legenda piktogram satu rumah=4 rumah nyata. P memuat 3 ikon utuh dan½ikon,Q 2 utuh dan 1½ikon. Perbandingannya ialah ....
+Pada peta A, satu ikon pohon mewakili 8 pohon; ada 3 ikon utuh dan setengah ikon. Pada peta B, ada 5 ikon utuh dan setengah ikon, masing-masing ikon mewakili 4 pohon. Jika dibuat piktogram gabungan dengan 1 ikon = 10 pohon, berapa ikon utuh diperlukan?
 
-A. keduanya 14 rumah nyata
-B. P 14,Q 10
-C. P 12,Q 8
-D. P 16,Q 14
+- **A.** 5
+- **B.** 4
+- **C.** 6
+- **D.** 9
 
-**Kunci: A.** Masing-masing 3½ikon,dikali 4=14. Pecahan lambang diizinkan oleh model; cara pengelompokan ikon berbeda tidak mengubah totalnya.
+**Kunci: A.** Peta A mewakili 28 pohon dan B 22 pohon. Jumlahnya 50 pohon, sehingga diperlukan 5 ikon berukuran 10 pohon.
 
-## 97. Sulit
+## 97. Sulit — ID 75632
 
-Peta tematik mencatat luas kebun P 12 dan Q 18 petak. Setiap petak P 1 hektare,Q½hektare. Wilayah yang luas kebunnya lebih besar ialah ....
+Pada dua peta tematik, petak A bersisi 100 m dan petak B bersisi 50 m. Kebun P mengisi 6 petak A; kebun Q mengisi 20 petak B. Berapa selisih luas kebun tersebut?
 
-A. keduanya 12
-B. P 12 hektare dibanding Q 9
-C. Q tiga kali P
-D. Q karena 18 lebih banyak
+- **A.** 1.000 m²
+- **B.** 10.000 m²
+- **C.** 14.000 m²
+- **D.** 50.000 m²
 
-**Kunci: B.** Samakan satuan luas: P 12×1=12,Q 18×½=9. Banyak petak berbeda skala tidak langsung sebanding.
+**Kunci: B.** Luas satu petak A 10.000 m², jadi P 60.000 m². Luas petak B 2.500 m², sehingga Q 50.000 m². Selisihnya 10.000 m².
 
-## 98. Sulit
+## 98. Sulit — ID 75634
 
-Satu rute model memerlukan jembatan J dan setapak sisi T. J baru terbuka setelah waktu 5,T ditutup mulai 8. Perjalanan melintas J tepat 6 dan T tepat 7. Menurut batas waktu itu,rute ialah ....
+Dalam permainan mengunjungi stan, A dapat dikunjungi pada putaran 1 atau 2, B pada putaran 2 atau 3, dan C hanya pada putaran 4. Satu putaran hanya boleh mengunjungi satu stan. Ada berapa jadwal untuk mengunjungi ketiganya sekali?
 
-A. gagal karena semua ruas ditutup 5
-B. pasti aman selamanya pada kondisi nyata
-C. gagal karena T 7 sudah sesudah 8
-D. memenuhi waktu kedua ruas, tetapi kondisi lain tetap mengikuti data yang tersedia
+- **A.** 2
+- **B.** 4
+- **C.** 1
+- **D.** 3
 
-**Kunci: D.** J 6 setelah 5,T 7 sebelum 8,keduanya cocok model. Keputusan ini bukan rekomendasi keselamatan nyata atau jaminan kondisi lain yang tak dicatat.
+**Kunci: D.** C harus pada putaran 4. A1 dapat dipasangkan dengan B2 atau B3; A2 hanya dapat dipasangkan dengan B3. Ada tiga jadwal.
 
-## 99. Sulit
+## 99. Sulit — ID 75636
 
-Dua peta menunjukkan jalan sama,tetapi petugas pertama melaporkan“paling pendek”dari jumlah ruas,petugas kedua dari jarak total dengan skala yang benar. Bila panjang tiap ruas berbeda,penilaian tepat ialah ....
+Pada denah miniatur, jalur merah terdiri dari dua ruas sepanjang 7 cm dan 4 cm; jalur hijau tiga ruas masing-masing 3 cm. Jika satu cm mewakili 25 m, berapa selisih jarak dan jalur manakah yang lebih pendek?
 
-A. jumlah ruas selalu menentukan jarak
-B. semua ruas pasti sama panjang
-C. dua kriteria dapat memberi pilihan berbeda; sebut ukuran yang dituju dan hitung sesuai
-D. skala boleh diabaikan
+- **A.** 25 m, merah
+- **B.** 75 m, hijau
+- **C.** 50 m, hijau
+- **D.** 50 m, merah
 
-**Kunci: C.** Banyak ruas dan panjang total berbeda. Rute lebih sedikit ruas dapat lebih jauh jika ruasnya panjang; tujuan perbandingan harus jelas.
+**Kunci: C.** Merah panjangnya 11 cm atau 275 m. Hijau 9 cm atau 225 m. Jalur hijau lebih pendek 50 m walaupun jumlah ruasnya lebih banyak.
 
-## 100. Sulit
+## 100. Sulit — ID 75638
 
-Legenda A/B pada peta terbalik,tetapi lokasi dan jalur semua benar. Tindakan minimum yang menjaga data benar ialah ....
+Tiga lambang segitiga, lingkaran dan persegi seharusnya masing-masing mewakili satu jenis lokasi: taman, museum dan pasar. Hasil pengecekan memastikan lingkaran adalah museum; taman bukan segitiga. Bagaimana legenda yang benar?
 
-A. tukar dua keterangan legenda sesudah dicocokkan sumber
-B. hapus nama A/B
-C. ubah semua panah
-D. pindah semua lokasi
+- **A.** Segitiga pasar, lingkaran museum, persegi taman
+- **B.** Segitiga taman, lingkaran museum, persegi pasar
+- **C.** Segitiga museum, lingkaran pasar, persegi taman
+- **D.** Segitiga pasar, lingkaran taman, persegi museum
 
-**Kunci: A.** Kesalahan terletak pada pasangan keterangan,bukan posisi. Perbaikan terarah memulihkan makna tanpa merusak lokasi atau arah yang sudah sesuai.
+**Kunci: A.** Lingkaran sudah pasti museum. Taman bukan segitiga maupun lingkaran, jadi persegi. Lambang yang tersisa, segitiga, berarti pasar.

@@ -1,666 +1,683 @@
-# Partisipasi warga — kelas 8 SMP
+# Partisipasi warga — naskah sinkron
 
-## 1. Mudah
+60 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Aturan kelas disusun terutama untuk ....
+## 1. Mudah — ID 41442
 
-A. membantu kegiatan belajar bersama berlangsung aman dan saling menghargai
-B. menyusun daftar kegiatan yang disukai tanpa menentukan tindakan bersama
-C. menetapkan urutan menghias poster sebelum mengenali kebutuhan kelas
-D. mencatat judul proyek tanpa menjelaskan tindakan yang diharapkan
+Kelas ingin semua murid dapat membaca, berdiskusi, dan menggunakan alat dengan nyaman. Mengapa aturan bersama diperlukan?
 
-**Kunci: A.** Aturan memberi pedoman tindakan untuk mendukung kegiatan belajar bersama. Daftar kesukaan, urutan menghias, atau judul proyek belum menentukan tindakan yang diperlukan untuk tujuan itu.
+- **A.** agar kegiatan belajar berlangsung aman, teratur, dan saling menghargai
+- **B.** agar semua anak mempunyai hobi yang persis sama
+- **C.** agar warna poster selalu menjadi sama pada setiap kelas
+- **D.** agar satu orang dapat menentukan semua pilihan tanpa pembicaraan
 
-## 2. Mudah
+**Kunci: A.** Aturan memberi pedoman tindakan yang membantu kegiatan belajar dan penggunaan fasilitas bersama. Kesamaan kesukaan atau hiasan poster bukan tujuan utamanya.
 
-Sebelum merumuskan aturan baru, kelas perlu ....
+## 2. Mudah — ID 41444
 
-A. menyamakan aturan baru dengan aturan lama tanpa membaca keduanya
-B. mengenali masalah serta kebutuhan yang ingin dibantu
-C. memilih kalimat yang paling pendek sebelum menelaah persoalannya
-D. menetapkan warna poster sebelum menentukan tujuan aturan
+Buku sering sulit ditemukan setelah dibaca. Kelas hendak membuat kesepakatan baru. Langkah pertama yang berguna ialah ...
 
-**Kunci: B.** Masalah dan kebutuhan memberi arah agar aturan relevan. Banyak larangan atau nama baru tidak otomatis menghasilkan tindakan yang membantu.
+- **A.** pilih warna poster sebelum membahas masalah buku
+- **B.** cari tahu mengapa buku sulit ditemukan dan apa yang dibutuhkan pemakai berikutnya
+- **C.** salin aturan kegiatan lain tanpa memeriksa kecocokannya
+- **D.** tentukan kalimat paling pendek meskipun belum menyebut masalah
 
-## 3. Mudah
+**Kunci: B.** Memahami masalah membantu menentukan tindakan yang relevan. Aturan yang jelas harus menjawab kebutuhan nyata, bukan dibuat hanya karena bentuk tulisan menarik.
 
-Guru mengajak murid menyampaikan pengalaman ketika menyusun kesepakatan agar ....
+## 3. Mudah — ID 41446
 
-A. kehadiran langsung dihitung sebagai persetujuan semua isi
-B. guru tidak perlu lagi memeriksa keamanan rancangan
-C. kebutuhan serta gagasan murid dipertimbangkan dalam perumusan
-D. semua pengalaman harus sama sebelum anak boleh berbicara
+Guru meminta anak menceritakan hal yang membuat mereka mudah atau sulit mengikuti pembagian giliran. Mengapa masukan anak diperlukan?
 
-**Kunci: C.** Pelibatan bermakna memberi ruang kebutuhan dan alasan. Guru tetap mendampingi serta memperhatikan keamanan; hadir berbeda dari menyetujui semua isi.
+- **A.** agar semua yang hadir dianggap sudah menyetujui seluruh isi
+- **B.** agar guru tidak perlu mendampingi penyusunan aturan
+- **C.** agar kebutuhan dan pengalaman mereka dipertimbangkan ketika menyusun kesepakatan
+- **D.** agar setiap anak harus memiliki pengalaman yang sama sebelum berbicara
 
-## 4. Mudah
+**Kunci: C.** Partisipasi membantu kelas mengenali keadaan anggota. Guru tetap mendampingi dan memastikan kesepakatan mendukung rasa aman dan penghormatan.
+
+## 4. Mudah — ID 41448
 
 Rumusan yang menyebut tindakan jelas ialah ....
 
-A. “Sesudah memakai kartu, kembalikan ke kotak yang bertanda Kartu.”
-B. “Jadilah anak yang selalu baik dalam segala hal.”
-C. “Pokoknya jangan membuat siapa pun menilai buruk.”
-D. “Lakukan yang seharusnya tanpa perlu dijelaskan.”
+- **A.** “Sesudah memakai kartu, kembalikan ke kotak yang bertanda Kartu.”
+- **B.** “Jadilah anak yang selalu baik dalam segala hal.”
+- **C.** “Pokoknya jangan membuat siapa pun menilai buruk.”
+- **D.** “Lakukan yang seharusnya tanpa perlu dijelaskan.”
 
 **Kunci: A.** Tindakan mengembalikan, waktu sesudah memakai, dan tempat kotak bertanda dapat dipahami serta diperiksa. Kata umum seperti baik memerlukan contoh perilaku agar tidak hanya ditebak.
 
-## 5. Mudah
+## 5. Mudah — ID 41450
 
-Kesepakatan yang sudah ditulis pada poster ....
+Poster kesepakatan baru telah ditempel. Beberapa anak belum membaca isinya. Apa langkah berikutnya?
 
-A. masih perlu dipahami dan diterapkan, tidak otomatis menjadi bukti semua sudah melakukannya
-B. sudah mencukupi sebagai satu-satunya penilaian pemahaman
-C. sudah menunjukkan semua pemakai melakukan tindakan yang tertulis
-D. dapat langsung dicatat sebagai bukti hasil uji
+- **A.** jelaskan isi poster, lalu bantu dan periksa penerapannya
+- **B.** catat seluruh anggota telah melaksanakan aturan karena poster terlihat
+- **C.** gunakan jumlah poster sebagai hasil akhir uji
+- **D.** tulis aturan tidak perlu dijelaskan karena sudah dicetak
 
-**Kunci: A.** Poster membantu mengingat, tetapi pemahaman serta tindakan membutuhkan perhatian lain. Memiliki tulisan bukan bukti semua telah memahami atau melaksanakan.
+**Kunci: A.** Poster merupakan alat pengingat, bukan bukti pemahaman. Penjelasan, penerapan, dan pemeriksaan tetap perlu dilakukan.
 
-## 6. Mudah
+## 6. Mudah — ID 41452
 
-Jika satu bagian aturan belum dipahami, murid dapat ....
+Mila belum memahami bagian “kumpulkan setelah selesai” pada draf aturan kartu. Ia tidak tahu selesai yang dimaksud. Tindakan Mila adalah ...
 
-A. mengisi setuju sebelum bagian yang belum jelas dibahas
-B. menebak makna sendiri lalu dianggap sudah mendapat penjelasan
-C. dicatat paham berdasarkan kehadirannya saja
-D. meminta penjelasan dengan cara yang sesuai
+- **A.** mencentang setuju dulu tanpa mengetahui batas
+- **B.** menentukan sendiri waktu pengumpulan bagi seluruh kelas
+- **C.** menuliskan bahwa ia memahami aturan karena hadir
+- **D.** bertanya kapan waktu pengumpulan yang dimaksud sebelum mengikuti aturan
 
-**Kunci: D.** Pertanyaan membantu memperjelas tindakan dan alasan. Daftar nama tidak menggantikan pemahaman dan aturan tidak menghapus kesempatan belajar maknanya.
+**Kunci: D.** Meminta penjelasan memperjelas isi kesepakatan dan membantu pelaksanaan. Kehadiran tidak otomatis menunjukkan pemahaman.
 
-## 7. Mudah
+## 7. Mudah — ID 41454
 
-Menguji rancangan aturan berarti ....
+Kelas membuat draf cara mengembalikan kartu. Guru menyediakan permainan kecil agar dapat melihat apakah aturan itu membantu. Apa yang sedang dilakukan?
 
-A. langsung menyebut rancangan berhasil tanpa memeriksa
-B. mencoba menilai cara aturan bekerja pada contoh atau kegiatan yang sesuai
-C. menganggap satu contoh pasti mewakili semua keadaan
-D. menghapus catatan hasil yang berbeda dari dugaan
+- **A.** menetapkan bahwa hasilnya berhasil sebelum permainan dimulai
+- **B.** menguji cara aturan bekerja pada contoh kegiatan
+- **C.** membuktikan semua kelas pasti memiliki hasil sama
+- **D.** menghapus kemungkinan memperbaiki rancangan
 
-**Kunci: B.** Uji memberi informasi tentang kekuatan dan kekurangan rancangan. Hasil perlu dicatat, termasuk yang belum sesuai, bukan dibuat menyerupai dugaan awal.
+**Kunci: B.** Uji menggunakan contoh nyata atau model untuk mengetahui kekuatan dan hambatan aturan. Temuan dapat digunakan memperbaiki rancangan.
 
-## 8. Mudah
+## 8. Mudah — ID 41456
 
-Aturan “Kita mendengarkan giliran teman” terutama mendukung ....
+Kesepakatan berbunyi “Dengarkan saat teman menyampaikan alasannya.” Tujuannya terutama ...
 
-A. larangan memakai cara komunikasi yang sesuai kebutuhan
-B. anggapan semua orang harus mempunyai jawaban sama
-C. kesempatan berkomunikasi dengan saling menghargai
-D. hak orang pertama berbicara sepanjang waktu
+- **A.** membuat semua anak setuju pada pendapat yang sama
+- **B.** memberikan seluruh waktu bicara kepada pembicara pertama
+- **C.** memberi kesempatan setiap anak berkomunikasi dengan saling menghargai
+- **D.** melarang masukan tertulis walaupun dapat dibaca dengan izin
 
-**Kunci: C.** Mendengarkan memberi ruang pada giliran orang lain. Perbedaan isi pendapat dan kebutuhan komunikasi tetap dapat dihargai.
+**Kunci: C.** Mendengarkan memberi ruang kepada anggota untuk menjelaskan gagasan. Pendapat dan cara berkomunikasi dapat berbeda.
 
-## 9. Mudah
+## 9. Mudah — ID 41458
 
-Ketika uji aturan menemukan hambatan, kelas sebaiknya ....
+Pada uji aturan, dua anak masih salah memahami simbol tunggu. Ketika hasil dibahas, kelas sebaiknya ...
 
-A. mengganti judul tanpa memeriksa bagian yang menghambat
-B. mempertahankan semua kalimat hanya karena sudah ditempel
-C. membahas bukti dan mencari perbaikan yang tetap menjaga tujuan
-D. mengambil angka dugaan awal sebagai hasil akhir
+- **A.** ganti judul poster tanpa meninjau arti simbol
+- **B.** anggap dua anak sengaja menolak dan hapus masukan mereka
+- **C.** periksa penyebab salah tafsir dan perjelas aturan berdasarkan hasil
+- **D.** pertahankan simbol hanya karena poster sudah dicetak
 
-**Kunci: C.** Hambatan menjadi informasi untuk revisi. Mengganti judul, memakai angka dugaan sebagai hasil, atau mempertahankan kalimat hanya karena sudah ditempel belum menanggapi bukti hambatan.
+**Kunci: C.** Uji memberikan informasi tentang masalah yang perlu diperbaiki. Mengetahui penyebab membantu menentukan revisi yang sesuai, bukan menyalahkan anak.
 
-## 10. Mudah
+## 10. Mudah — ID 41460
 
-Dalam proyek aturan, catatan tanggal dan versi membantu ....
+Dua kartu aturan diberi tanda “Versi 1” dan “Versi 2”. Versi 2 mulai digunakan setelah perubahan dibahas. Mengapa kedua kartu perlu diberi tanggal dan status?
 
-A. mengubah aturan lama seolah tidak pernah ada
-B. membuktikan versi terbaru pasti tidak mempunyai kesalahan
-C. membedakan rancangan lama, perubahan, serta aturan yang dipakai saat ini
-D. menentukan siapa paling berharga dari angka tanggal
 
-**Kunci: C.** Versi memberi jejak perubahan. Isi tetap diperiksa, dan pembaruan tidak menghapus riwayat bahwa versi lama pernah digunakan.
+![Ilustrasi soal](gambar/revisi-panc3-aturan-010-v1.png)
 
-## 11. Mudah
 
-Aturan yang adil perlu mempertimbangkan ....
 
-A. kesempatan, kebutuhan, keselamatan, dan penghormatan bagi anggota kelas
-B. banyak tanda tangan sebagai satu-satunya bukti kebutuhan terpenuhi
-C. kesamaan cara untuk semua keadaan tanpa melihat dukungan yang dibutuhkan
-D. urutan anak mengusulkan sebagai penentu semua keputusan
+- **A.** agar versi terbaru dianggap pasti sempurna
+- **B.** agar tanggal menunjukkan siapa pengusul paling baik
+- **C.** agar mudah membedakan aturan lama, perubahan, dan aturan yang berlaku
+- **D.** agar versi lama dianggap tidak pernah dipakai
 
-**Kunci: A.** Keadilan memperhatikan kesempatan, kebutuhan nyata, serta keselamatan dan penghormatan. Cara dapat disesuaikan; urutan usul dan banyak tanda tangan tidak otomatis menunjukkan semua kebutuhan telah dipertimbangkan.
+**Kunci: C.** Tanggal dan versi menjaga riwayat perubahan dan membantu pengguna mengenali ketentuan saat ini. Isi aturan tetap perlu dipahami serta ditinjau.
 
-## 12. Mudah
+## 11. Mudah — ID 41462
 
-Contoh kalimat untuk menjelaskan alasan aturan ialah ....
+Satu aturan akan dipakai seluruh kelas, termasuk anak yang memerlukan penjelasan lisan dan anak yang lebih mudah membaca tulisan. Apa yang perlu diperhatikan?
 
-A. “Kartu kembali berarti seluruh aturan lain juga sudah dipahami.”
-B. “Kartu dipakai berarti semua pemakai sudah setuju pada batas waktunya.”
-C. “Kartu dikembalikan agar giliran berikutnya dapat memakainya.”
-D. “Kartu harus kembali karena judul aturannya sudah dicetak.”
+- **A.** kesempatan, kebutuhan, keselamatan, dan penghormatan bagi semua
+- **B.** jumlah tanda tangan saja tanpa memeriksa kebutuhan
+- **C.** keharusan semua anak menerima penjelasan dengan cara identik
+- **D.** urutan anak memberi usul untuk menentukan siapa lebih berhak
 
-**Kunci: C.** Alasan menghubungkan pengembalian kartu dengan kesiapan pemakai berikutnya. Judul dicetak bukan manfaat tindakan, sedangkan memahami aturan lain dan menyetujui tenggat belum dapat disimpulkan dari penggunaan kartu.
+**Kunci: A.** Aturan adil memperhatikan manfaat dan kesempatan nyata. Cara penyampaian dapat disesuaikan agar isi aturan dipahami oleh semua.
 
-## 13. Mudah
+## 12. Mudah — ID 41464
 
-Meninjau aturan secara berkala berguna untuk ....
+Kelas menyusun alasan untuk aturan pengembalian kartu. Kalimat yang paling jelas mengaitkan tindakan dengan manfaat ialah ...
 
-A. membuktikan aturan lama pasti dibuat dengan niat buruk
-B. memeriksa apakah masih sesuai kebutuhan dan pelaksanaannya
-C. mengganti catatan hasil agar sesuai keinginan penilai
-D. menganggap semua aturan wajib berubah setiap hari meski tidak ada alasan
+- **A.** “Kartu harus kembali karena kalimatnya sudah dicetak.”
+- **B.** “Mengembalikan kartu membuktikan semua ketentuan kelas telah dipahami.”
+- **C.** “Kembalikan kartu setelah dipakai agar teman berikutnya dapat menggunakannya.”
+- **D.** “Kartu kembali berarti setiap anak selalu setuju pada semua usul.”
 
-**Kunci: B.** Kebutuhan serta keadaan dapat berubah. Peninjauan memakai bukti untuk mempertahankan bagian yang berguna atau memperbaiki bagian yang kurang, bukan mengganti hanya demi berganti.
+**Kunci: C.** Kunci menjelaskan manfaat pengembalian bagi pemakai berikutnya. Mengembalikan satu benda tidak membuktikan semua pemahaman atau persetujuan.
 
-## 14. Mudah
+## 13. Mudah — ID 41466
 
-Seorang anak keliru menaruh buku. Tindakan pembinaan yang berkaitan dengan persoalannya ialah ....
+Setelah satu minggu, kelas membahas kembali apakah tanda pada kotak mudah dipahami dan apakah semua sudah mendapat giliran. Mengapa peninjauan diperlukan?
 
-A. memindahkan buku tanpa menjelaskan tempat kepada pemakainya
-B. menambah tanda selesai meski buku belum kembali ke tempatnya
-C. mengganti warna label tanpa memeriksa apakah tempatnya sudah dikenali
-D. menjelaskan tempat yang sesuai dan mendampinginya mengembalikan buku dengan benar
+- **A.** menyatakan semua aturan lama pasti salah sejak awal
+- **B.** memeriksa mana aturan yang berjalan baik dan mana yang perlu disesuaikan dengan kebutuhan
+- **C.** mengubah semua kalimat setiap hari walau tidak ada masalah
+- **D.** memastikan catatan hasil selalu sesuai dugaan awal
 
-**Kunci: D.** Penjelasan dan pendampingan membantu anak memperbaiki tempat buku. Menandai selesai tanpa tindakan, memindahkan tanpa membantu pemahaman, atau mengganti warna tanpa memeriksa acuan belum menyelesaikan kebutuhan belajarnya.
+**Kunci: B.** Kebutuhan dan hasil dapat berubah. Peninjauan berdasarkan bukti memungkinkan mempertahankan bagian baik dan membenahi hambatan.
 
-## 15. Mudah
+## 14. Mudah — ID 41468
+
+Rafi keliru menaruh buku di rak karena belum membaca label. Guru ingin membantunya belajar mengikuti aturan. Tindakan yang sesuai ialah ...
+
+- **A.** tandai buku sudah kembali tanpa memeriksa letaknya
+- **B.** pindahkan buku tanpa memberi Rafi kesempatan memahami label
+- **C.** ganti nama Rafi pada daftar tugas agar kejadian tidak tercatat
+- **D.** jelaskan label yang benar dan dampingi Rafi mengembalikan buku ke tempatnya
+
+**Kunci: D.** Pembinaan mendidik menghubungkan kekeliruan dengan langkah perbaikan. Menjelaskan label membantu Rafi mengetahui cara yang benar untuk kesempatan selanjutnya.
+
+## 15. Mudah — ID 41470
 
 Usul aturan baru berbeda dari keputusan karena ....
 
-A. orang yang mengusulkan otomatis menyetujui semua usul lain
-B. setiap usul pasti tidak mempunyai manfaat
-C. keputusan tidak pernah memerlukan penjelasan
-D. usul masih perlu dibahas dan belum otomatis disepakati
+- **A.** orang yang mengusulkan otomatis menyetujui semua usul lain
+- **B.** setiap usul pasti tidak mempunyai manfaat
+- **C.** keputusan tidak pernah memerlukan penjelasan
+- **D.** usul masih perlu dibahas dan belum otomatis disepakati
 
 **Kunci: D.** Perbedaan tahap perlu dicatat: gagasan diajukan, kemudian dibahas dan disepakati. Nilai usul tidak ditentukan dengan menganggapnya pasti buruk atau otomatis menjadi keputusan.
 
-## 16. Mudah
+## 16. Mudah — ID 41472
 
-Data “tiga kali kartu belum kembali” sebaiknya dipakai untuk ....
+Catatan uji menunjukkan tiga kali kartu tidak kembali pada waktunya. Apa manfaat data itu bagi proyek aturan?
 
-A. menghapus kejadian agar angka terlihat baik
-B. menebak semua peminjam mempunyai niat buruk
-C. memahami hambatan pengembalian dan merancang tindak lanjut
-D. menyatakan tidak ada kartu yang pernah kembali
+- **A.** menetapkan semua peminjam sengaja melanggar
+- **B.** menghapus tiga catatan agar hasil terlihat berhasil
+- **C.** membantu mencari kendala pengembalian dan merancang tindak lanjut
+- **D.** menyatakan tidak ada kartu yang pernah kembali tepat waktu
 
-**Kunci: C.** Catatan kejadian memberi dasar penyelidikan serta perbaikan. Ia tidak menjelaskan niat seluruh peminjam atau riwayat semua kartu tanpa bukti tambahan.
+**Kunci: C.** Tiga kejadian adalah bukti masalah tertentu. Penyebabnya perlu diperiksa; data itu tidak menetapkan niat setiap orang atau kejadian lain yang tidak tercatat.
 
-## 17. Mudah
+## 17. Mudah — ID 41474
 
-Supaya aturan dapat diikuti murid dengan kebutuhan membaca berbeda, kelas dapat ....
+Poster aturan mempunyai tulisan kecil. Nala sulit membacanya, tetapi memahami penjelasan lisan. Apa yang dapat dilakukan kelas?
 
-A. menambah warna poster tanpa mengecek kejelasan isinya
-B. menganggap cara yang cocok bagi satu anak pasti cocok bagi semua
-C. menyediakan penjelasan yang dapat dipahami, seperti tulisan jelas dan penjelasan lisan sesuai kebutuhan
-D. mencatat semua sudah paham karena hadir saat poster dipasang
+- **A.** ganti warna bingkai saja tanpa memperbaiki kejelasan isi
+- **B.** catat Nala paham setelah ia berdiri dekat poster
+- **C.** sediakan penjelasan lisan dan tulisan yang jelas sesuai kebutuhan
+- **D.** hapus giliran Nala sampai ia dapat membaca tulisan kecil
 
-**Kunci: C.** Penyampaian yang dapat dipahami menanggapi kebutuhan membaca. Menambah warna atau memastikan kehadiran belum memastikan isi jelas, dan cara yang cocok bagi satu anak belum tentu memenuhi kebutuhan yang lain.
+**Kunci: C.** Penyampaian yang dapat digunakan membantu setiap anak memahami aturan yang sama. Kehadiran atau warna bingkai tidak otomatis membuat isi terbaca.
 
-## 18. Mudah
+## 18. Mudah — ID 41476
 
 Aturan “Gunakan alat sesuai izin pemilik” berarti ....
 
-A. alat yang tampak di kelas otomatis milik bersama
-B. semua orang boleh menyatakan izin atas barang pribadi teman
-C. penggunaan memperhatikan batas izin yang benar-benar diberikan
-D. sekali dipinjam berarti menjadi milik peminjam selamanya
+- **A.** alat yang tampak di kelas otomatis milik bersama
+- **B.** semua orang boleh menyatakan izin atas barang pribadi teman
+- **C.** penggunaan memperhatikan batas izin yang benar-benar diberikan
+- **D.** sekali dipinjam berarti menjadi milik peminjam selamanya
 
 **Kunci: C.** Izin mempunyai lingkup serta pemberi yang tepat. Letak benda atau peminjaman tidak otomatis memindahkan kepemilikan maupun kewenangan memberikan izin.
 
-## 19. Mudah
+## 19. Mudah — ID 41478
 
-Rancangan “semua harus selalu diam” perlu ditinjau jika kegiatan belajar memerlukan diskusi karena ....
+Draf: “Semua murid harus diam setiap saat.” Pada kerja kelompok, murid perlu bertukar alasan. Apa kelemahan draf itu?
 
-A. diskusi tidak pernah dapat dilakukan dengan tertib
-B. aturan tertulis tidak boleh dibahas lagi meskipun tujuannya terhambat
-C. suara yang sesuai kegiatan dapat menjadi bagian belajar, berbeda dari mengganggu
-D. semua suara pasti mengganggu pada setiap kegiatan
+- **A.** membuktikan setiap percakapan selalu mengganggu
+- **B.** membuat semua aturan tertulis tidak dapat ditinjau
+- **C.** tidak membedakan diskusi yang diperlukan untuk belajar dan suara yang mengganggu
+- **D.** mengharuskan diskusi berlangsung tanpa mendengar orang lain
 
-**Kunci: C.** Ketertiban mendukung kegiatan yang dilakukan. Dalam diskusi, berbicara bergantian dapat diperlukan; tertib tidak selalu berarti tidak ada suara sama sekali.
+**Kunci: C.** Kegiatan berbeda mempunyai kebutuhan komunikasi berbeda. Aturan dapat mendorong ketertiban sambil membolehkan diskusi sesuai giliran dan tujuan belajar.
 
-## 20. Mudah
+## 20. Mudah — ID 41480
 
-Tujuan memberi contoh saat menjelaskan aturan ialah ....
+Aturan berbunyi “Kembalikan alat sesuai tandanya.” Guru menunjukkan contoh kartu berlabel dan wadah yang cocok. Mengapa contoh itu membantu?
 
-A. menganggap satu contoh telah menguji seluruh kemungkinan
-B. mengganti isi aturan dengan gambar tanpa menghubungkan maknanya
-C. memperlihatkan tindakan yang dimaksud agar maknanya lebih jelas
-D. menganggap contoh yang digambar sama dengan kegiatan yang sudah dilakukan
+- **A.** membuktikan seluruh murid sudah melaksanakan sebelum mencoba
+- **B.** menjadikan contoh satu-satunya aturan untuk semua kelas
+- **C.** memperlihatkan tindakan sesuai aturan sehingga maknanya lebih jelas
+- **D.** menghapus kebutuhan memperhatikan label pada alat lain
 
-**Kunci: C.** Contoh membantu pemahaman bila hubungannya dengan aturan dijelaskan. Ia tidak otomatis mencakup seluruh keadaan atau membuktikan hasil uji yang belum terjadi.
+**Kunci: C.** Contoh menghubungkan kalimat aturan dengan tindakan yang dapat dipahami. Ia belum merupakan bukti semua anak telah mencoba atau memahami seluruh keadaan.
 
-## 21. Mudah
+## 21. Mudah — ID 41482
 
 Ketika menulis laporan proyek, kata “direncanakan” perlu dibedakan dari ....
 
-A. rancangan yang belum dijalankan
-B. usul tindakan berikutnya
-C. sudah dilaksanakan
-D. jadwal yang belum terjadi
+- **A.** rancangan yang belum dijalankan
+- **B.** usul tindakan berikutnya
+- **C.** sudah dilaksanakan
+- **D.** jadwal yang belum terjadi
 
 **Kunci: C.** Rencana menyebut tindakan yang diharapkan, sedangkan pelaksanaan menyebut kejadian yang benar-benar dilakukan. Tahap ini tidak dipertukarkan hanya agar laporan tampak selesai.
 
-## 22. Mudah
+## 22. Mudah — ID 41484
 
-Murid yang tidak memilih usul akhir tetap perlu ....
+Usul Mila tentang jadwal tidak terpilih dalam rapat kelas. Ia tetap seorang anggota kelas. Sikap teman terhadap Mila seharusnya ...
 
-A. dihapus namanya dari seluruh hasil yang pernah dibuat
-B. dipaksa menyatakan semua usulnya sejak awal sama dengan keputusan
-C. dianggap tidak boleh mengerjakan tugas apa pun
-D. dihormati dan memperoleh kesempatan belajar serta menyampaikan alasan dengan tertib
+- **A.** memaksanya mengubah catatan agar mengaku tidak pernah berbeda pilihan
+- **B.** menghapus kontribusi yang telah dikerjakannya
+- **C.** menghilangkan seluruh peran Mila karena keputusan tidak memilih usulnya
+- **D.** tetap menghormatinya dan memberi kesempatan belajar serta menyampaikan alasan dengan tertib
 
-**Kunci: D.** Perbedaan pilihan tidak menghapus penghormatan, kontribusi yang benar, atau hak belajar. Pelaksanaan keputusan dapat dibahas tanpa memalsukan riwayat pendapat.
+**Kunci: D.** Pilihan tertentu tidak menentukan hak belajar atau martabat anak. Mila tetap dapat berpartisipasi dan menyampaikan alasan dalam pembahasan berikutnya.
 
-## 23. Mudah
+## 23. Mudah — ID 41486
 
-Sebelum memakai aturan hasil revisi, kelas perlu ....
+Versi lama menggunakan kotak merah, versi baru menggunakan kotak biru. Kelas hendak memberlakukan perubahan esok hari. Apa yang perlu dilakukan sebelum itu?
 
-A. menganggap semua sudah mengetahui perubahan yang belum disampaikan
-B. menghapus versi lama tanpa menyebut ada perubahan apa pun
-C. menilai kesalahan masa lalu dengan aturan baru yang belum pernah dijelaskan
-D. menjelaskan perubahan serta membahas penerapannya bersama pihak yang terkait
+- **A.** anggap semua sudah tahu meski informasi belum disampaikan
+- **B.** hapus versi lama dan nyatakan tidak pernah ada perubahan
+- **C.** gunakan kotak biru untuk menilai semua kejadian masa lalu
+- **D.** jelaskan bagian yang berubah dan pastikan pengguna mengetahui kapan versi baru mulai berlaku
 
-**Kunci: D.** Perubahan perlu diketahui dan dipahami agar dapat diterapkan. Menyimpan riwayat serta menjelaskan batas waktunya membantu menghindari kebingungan.
+**Kunci: D.** Versi baru memerlukan penjelasan tentang isi serta waktu mulai. Riwayat lama tetap benar untuk waktu yang bersangkutan.
 
-## 24. Mudah
+## 24. Mudah — ID 41488
 
-Satu cara mengumpulkan masukan yang memberi kesempatan lebih luas ialah ....
+Sebagian anak ingin menyampaikan masukan secara lisan, sebagian lebih mudah menulis. Cara mengumpulkan masukan yang memberi ruang keduanya ialah ...
 
-A. menyediakan jalur lisan dan tertulis yang dapat digunakan sesuai kebutuhan
-B. hanya menghitung suara orang yang duduk paling dekat pencatat
-C. menghentikan pertanyaan karena waktu pengamatannya sudah ditulis
-D. menganggap semua diam berarti puas terhadap aturan
+- **A.** sediakan kesempatan bicara dan kartu masukan tertulis sesuai kebutuhan
+- **B.** hitung jawaban anak terdekat dari guru saja
+- **C.** anggap anak yang diam semua puas
+- **D.** tutup masukan setelah poster ditempel meski belum dibahas
 
-**Kunci: A.** Beragam jalur dapat membantu kebutuhan komunikasi. Tidak bersuara bukan otomatis puas dan kedekatan tempat duduk bukan dasar menentukan siapa boleh memberi masukan.
+**Kunci: A.** Beberapa jalur dapat memperluas partisipasi. Kesempatan memberikan masukan harus nyata, bukan hanya kehadiran atau dugaan persetujuan.
 
-## 25. Mudah
+## 25. Mudah — ID 41490
 
-Dalam mengecek aturan, indikator ialah ....
+Tujuan aturan adalah semua buku dapat ditemukan setelah dikembalikan. Kelas ingin menentukan informasi untuk menilai keberhasilannya. Informasi itu disebut ...
 
-A. judul yang dipilih untuk membedakan dua warna poster
-B. angka dugaan yang selalu sama dengan hasil nyata
-C. catatan kehadiran yang otomatis membuktikan semua isi dipahami
-D. tanda atau informasi yang dipakai untuk menilai hal yang dituju
+- **A.** warna judul poster
+- **B.** nama anggota kelompok
+- **C.** slogan hiasan
+- **D.** indikator keberhasilan
 
-**Kunci: D.** Indikator mengarahkan informasi yang diamati agar berkaitan dengan tujuan. Judul poster, angka dugaan yang belum diuji, atau kehadiran saja tidak otomatis menunjukkan hasil serta pemahaman.
+**Kunci: D.** Indikator merupakan tanda atau data yang berkaitan dengan tujuan. Misalnya jumlah buku yang dapat ditemukan di tempatnya. Nama atau warna tidak secara langsung menunjukkan hasil.
 
-## 26. Mudah
+## 26. Mudah — ID 41492
 
 Menulis “aturan ini berlaku saat kegiatan membaca” memperjelas ....
 
-A. kemampuan semua murid pada semua mata pelajaran
-B. bahwa kegiatan lain pasti tidak mempunyai aturan
-C. cakupan keadaan ketika aturan dipakai
-D. negara asal semua buku
+- **A.** kemampuan semua murid pada semua mata pelajaran
+- **B.** bahwa kegiatan lain pasti tidak mempunyai aturan
+- **C.** cakupan keadaan ketika aturan dipakai
+- **D.** negara asal semua buku
 
 **Kunci: C.** Keterangan waktu/kegiatan membatasi cakupan. Ia tidak menerangkan seluruh kemampuan, asal benda, atau meniadakan aturan pada kegiatan lain.
 
-## 27. Mudah
+## 27. Mudah — ID 41494
 
-Jika catatan uji salah menulis jumlah kejadian, penilai perlu ....
+Daftar awal menyebut lima kejadian salah tempat. Setelah memeriksa catatan asli, ternyata hanya empat. Apa yang dilakukan penilai?
 
-A. menyatakan angka pertama tidak boleh dikoreksi
-B. mengubah kejadian nyata agar cocok dengan angka yang telanjur ditulis
-C. menghapus semua masukan yang berbeda
-D. memeriksa sumber dan membetulkan sesuai bukti
+- **A.** pertahankan lima karena angka lama ditulis terlebih dahulu
+- **B.** ubah keadaan nyata agar sesuai angka lima
+- **C.** hapus seluruh laporan karena satu angka salah
+- **D.** betulkan jumlah menjadi empat dan catat hasil pemeriksaan
 
-**Kunci: D.** Data dapat dikoreksi dengan menelusuri sumber yang tepat. Koreksi menjaga kejujuran pengamatan, bukan memaksa kenyataan mengikuti salah tulis.
+**Kunci: D.** Koreksi mengikuti bukti. Satu hitungan keliru dapat diperbaiki tanpa menghapus informasi lain yang benar.
 
-## 28. Mudah
+## 28. Mudah — ID 41496
 
-Aturan yang menggunakan kata “kembalikan ke tempat semula” masih memerlukan penjelasan jika ....
+Tulisan “Kembalikan ke tempat semula” digunakan saat ada dua baki dengan bentuk sama dan tanpa label. Mengapa guru perlu memperjelas aturan?
 
-A. ada lebih dari satu tempat asal yang belum dibedakan
-B. pengamat sudah mencocokkan benda dengan tempatnya
-C. setiap pengguna sudah dapat menunjuk kotak yang dimaksud
-D. semua tempat asal sudah ditandai jelas dalam kegiatan itu
+- **A.** pengguna perlu tahu baki mana yang dimaksud untuk setiap benda
+- **B.** kata semula selalu menunjuk semua baki sekaligus
+- **C.** mengganti warna judul otomatis menjawab tempat pengembalian
+- **D.** semua alat boleh diletakkan di mana saja jika belum ada label
 
-**Kunci: A.** Kata semula perlu acuan yang dapat dikenali. Jika beberapa sumber belum dibedakan, pengguna dapat menafsirkan berbeda; penjelasan atau penanda membantu menghindari ambiguitas.
+**Kunci: A.** Tempat semula membutuhkan acuan yang dapat dikenali. Label yang berbeda membantu pengguna memilih wadah yang sesuai.
 
-## 29. Mudah
+## 29. Mudah — ID 41498
 
-Selesai menandatangani kesepakatan, tahap yang tetap diperlukan ialah ....
+Semua anak telah ikut membahas dan menyetujui kesepakatan. Poster disimpan untuk digunakan. Apakah tugas proyek sudah tuntas?
 
-A. menerapkan serta meninjau pelaksanaannya
-B. mencatat semua tujuan telah tercapai berdasarkan tanda tangan saja
-C. mengganti status semua rencana menjadi sudah dilakukan
-D. menyimpan poster tanpa menelaah kebutuhan baru yang muncul
+- **A.** belum; aturan masih perlu diterapkan, diamati, dan ditinjau
+- **B.** sudah; persetujuan membuktikan setiap tujuan tercapai sebelum kegiatan
+- **C.** sudah; poster yang ditandatangani berarti semua tindakan telah terjadi
+- **D.** belum; karena setiap aturan harus selalu diganti sebelum pernah dipakai
 
-**Kunci: A.** Komitmen tertulis bukan pengganti pelaksanaan. Kelas tetap perlu menjalankan, mengamati, serta meninjau bila ada hambatan atau kebutuhan baru.
+**Kunci: A.** Menyepakati aturan adalah tahap penting, tetapi bukan pelaksanaan. Pengamatan membantu menilai cara nyata aturan dijalankan.
 
-## 30. Mudah
+## 30. Mudah — ID 41500
 
-Rancangan aturan disebut berhasil pada satu uji. Catatan itu sebaiknya ....
+Aturan penyimpanan berhasil pada uji hari Selasa. Bagaimana hasil itu dicatat?
 
-A. diubah menjadi bukti semua orang sejak awal setuju
-B. menyebut keadaan uji serta hasilnya tanpa mengaku sudah berlaku untuk setiap keadaan
-C. langsung menyatakan semua kelas pasti memperoleh hasil identik
-D. menghapus rincian waktu agar tampak menjadi aturan universal
+- **A.** tulis bahwa semua kelas pasti memperoleh hasil identik
+- **B.** sebut kondisi uji Selasa dan hasilnya, tanpa menganggap semua keadaan pasti sama
+- **C.** anggap seluruh peserta sejak awal setuju karena uji berjalan baik
+- **D.** hapus rincian hari agar aturan terlihat berlaku umum
 
-**Kunci: B.** Keberhasilan perlu dibaca sesuai cakupan pengujian. Hasil tertentu dapat menjadi dasar melanjutkan, tetapi tidak langsung membuktikan semua keadaan atau riwayat persetujuan.
+**Kunci: B.** Hasil menunjukkan apa yang terjadi pada kondisi uji tersebut. Penerapan pada keadaan lain masih perlu pertimbangan atau pemeriksaan.
 
-## 31. Sedang
+## 31. Sedang — ID 41502
 
-Kelas ingin buku siap untuk pemakai berikutnya. Dua usul muncul: P “Kembalikan buku sebelum giliran berikut dimulai”; Q “Kembalikan buku sebelum pulang”. Giliran berikut berlangsung sebelum pulang. Perbedaan yang perlu dibahas ialah ....
+Usul P: “Buku kembali sebelum giliran berikut mulai.” Q: “Buku kembali sebelum pulang.” Giliran berikut dimulai pukul 10.00, pulang pukul 12.00. Apa perbedaan kedua usul?
 
-A. Q menjamin buku tersedia lebih awal daripada P
-B. P melarang buku dipakai pada giliran pertama
-C. P dan Q selalu mempunyai batas waktu yang sama
-D. Q masih membolehkan buku belum tersedia saat giliran berikut dimulai
 
-**Kunci: D.** Batas sebelum pulang lebih lambat daripada awal giliran berikut. Buku dapat memenuhi Q tetapi terlambat untuk tujuan kesiapan pada giliran berikutnya; P menyebut batas yang berkaitan langsung dengan tujuan.
+![Ilustrasi soal](gambar/revisi-panc3-aturan-031-v1.png)
 
-## 32. Sedang
 
-Pada uji aturan antre, jumlah berebut turun dari enam kejadian menjadi dua. Namun dua anak belum memperoleh giliran sampai waktu habis. Laporan yang sesuai ialah ....
 
-A. semua tujuan tercapai karena angka berebut turun
-B. aturan tidak mempunyai manfaat apa pun karena masih ada dua kejadian
-C. berebut berkurang, tetapi kesempatan mendapat giliran masih perlu ditinjau
-D. dua anak yang belum bergiliran pasti tidak ingin mencoba
+- **A.** P melarang peminjaman pada giliran pertama
+- **B.** P dan Q memiliki batas waktu selalu sama
+- **C.** Q pasti membuat buku tersedia lebih awal daripada P
+- **D.** Q dapat dipenuhi dengan pengembalian setelah 10.00 tetapi sebelum 12.00 sehingga giliran berikut belum tentu siap
 
-**Kunci: C.** Ada dua informasi berbeda: penurunan berebut dan masih adanya kebutuhan giliran. Satu keberhasilan tidak menghapus hambatan lain, dan tidak mendapat giliran belum menjelaskan keinginan anak.
+**Kunci: D.** Q memberikan batas lebih akhir. Buku yang kembali 11.00, misalnya, masih memenuhi Q tetapi terlambat untuk giliran 10.00. P berkaitan langsung dengan tujuan kesiapan buku.
 
-## 33. Sedang
+## 32. Sedang — ID 41504
 
-Rancangan meminta setiap pemakai alat menulis namanya pada kartu. Dalam uji, seorang murid belum dapat menulis sendiri tetapi dapat memilih kartu namanya. Penyesuaian yang menjaga tujuan pencatatan ialah ....
+Dalam uji antre, kejadian berebut turun dari enam menjadi dua, tetapi dua anak belum sempat mendapat giliran. Apa laporan yang seimbang?
 
-A. menunda kesempatan menggunakan alat sampai murid dapat menulis sendiri
-B. menghitung nama pendamping sebagai nama pemakai
-C. menghapus semua pencatatan agar kegiatan lebih singkat
-D. membolehkan kartu nama yang dikenali murid dengan pendampingan seperlunya
+- **A.** seluruh tujuan tercapai karena jumlah berebut turun
+- **B.** aturan tidak punya manfaat apa pun karena masih ada dua kejadian
+- **C.** perebutan berkurang; kesempatan semua anak mendapat giliran masih perlu ditinjau
+- **D.** dua anak yang belum ikut pasti tidak mau mencoba
 
-**Kunci: D.** Tujuannya mengenali pemakai, bukan menguji tulisan tangan. Kartu yang benar serta pendampingan dapat mempertahankan informasi tanpa menghapus kesempatan belajar.
+**Kunci: C.** Dua tujuan diperiksa terpisah: mengurangi perebutan dan menyediakan kesempatan. Perbaikan pertama tidak menghapus kekurangan kedua.
 
-## 34. Sedang
+## 33. Sedang — ID 41506
 
-Poster menyatakan “Letakkan alat kembali di kotak biru”. Di ruang ada dua kotak biru untuk benda berbeda. Perbaikan paling langsung ialah ....
+Aturan meminta peminjam menuliskan nama pada kartu. Seorang anak belum lancar menulis sendiri, tetapi dapat menunjuk kartu namanya dengan bantuan. Apa revisi yang menjaga tujuan pencatatan?
 
-A. mengganti tulisan menjadi “di tempat yang benar” saja
-B. menambahkan nama atau tanda isi kotak yang dimaksud
-C. memperbesar kata biru tanpa membedakan dua kotaknya
-D. memindahkan poster tetapi tetap tidak membedakan kotak
+- **A.** catat nama pendamping sebagai nama peminjam
+- **B.** tunda kesempatan memakai alat sampai anak bisa menulis
+- **C.** hapus seluruh pencatatan agar semua mendapat cara sama
+- **D.** boleh memakai kartu nama yang dikenali peminjam dengan pendampingan seperlunya
 
-**Kunci: B.** Hambatannya acuan tempat belum tunggal. Nama atau tanda isi membedakan kedua kotak; ukuran tulisan dan kalimat yang lebih umum tidak menyelesaikan perbedaan acuan.
+**Kunci: D.** Tujuannya mengenali siapa peminjam, bukan menguji kemampuan tulisan tangan. Kartu nama dapat memberikan informasi yang benar dan menjaga kesempatan menggunakan alat.
 
-## 35. Sedang
+## 34. Sedang — ID 41508
 
-Sebelum uji, kelompok menulis “Semua kartu akan kembali”. Seusai uji, satu kartu belum kembali. Bagian laporan yang tepat ialah ....
+Poster menyebut “alat kembali ke kotak biru”. Di model terdapat dua kotak biru: untuk pensil dan untuk kartu. Alat yang dimaksud adalah kartu. Apa revisi yang paling jelas?
 
-A. hasil uji belum dapat ditulis sampai sesuai dugaan
-B. dugaan awal semua kembali; hasil uji satu belum kembali
-C. dugaan awal satu belum kembali karena hasil sudah diketahui
-D. hasil uji semua kembali karena itu target yang disepakati
 
-**Kunci: B.** Dugaan dan hasil merupakan tahap berbeda. Hasil yang tidak sesuai dugaan tetap dicatat, lalu dipakai untuk mencari penyebab serta perbaikan.
+![Ilustrasi soal](gambar/revisi-panc3-aturan-034-v1.png)
 
-## 36. Sedang
 
-Sebuah kelas ingin menilai apakah penjelasan aturan mudah dipahami. Bukti yang paling berkaitan ialah ....
 
-A. murid telah memilih warna poster saat persiapan
-B. poster sudah ditandatangani seluruh anggota
-C. murid dapat menjelaskan atau menunjukkan tindakan yang dimaksud pada contoh
-D. murid hadir ketika penjelasan dibacakan, tanpa pengecekan isi
+- **A.** “Kembalikan alat ke kotak biru yang benar.”
+- **B.** “Kembalikan kartu ke kotak biru bertanda KARTU.”
+- **C.** “BIRU” ditulis lebih besar tanpa menyebut tanda kotak
+- **D.** “Letakkan di tempat semula.” tanpa acuan tambahan
 
-**Kunci: C.** Menjelaskan atau menunjukkan tindakan memberi informasi pemahaman. Hadir, memilih warna, atau menandatangani poster belum memastikan isi aturan dapat dijelaskan dan diterapkan.
+**Kunci: B.** Dua kotak memiliki warna sama. Menyebut jenis benda dan label KARTU menjadikan tempat tujuan dapat dikenali; memperbesar warna saja tidak membedakan keduanya.
 
-## 37. Sedang
+## 35. Sedang — ID 41510
 
-Aturan meminta alat kembali paling lambat pukul 10.00. Pada uji, semua alat kembali pukul 09.55, tetapi tiga alat dikembalikan ke kotak yang salah. Apa yang perlu ditambahkan bila tujuan juga mencakup kesiapan tempat penyimpanan?
+Sebelum uji, kelompok memperkirakan semua kartu kembali. Sesudah uji, satu kartu belum kembali. Bagaimana laporan ditulis?
 
-A. angka jumlah alat dihapus dari catatan
-B. ketentuan menaruh alat pada kotak bertanda sesuai jenisnya
-C. semua alat dianggap sudah siap karena datang sebelum 10.00
-D. batas pengembalian diubah menjadi pukul 10.05 saja
+- **A.** prediksi: satu belum kembali karena kini sudah tahu hasilnya
+- **B.** prediksi: semua kembali; hasil: satu kartu belum kembali
+- **C.** hasil: semua kembali karena targetnya demikian
+- **D.** hasil ditunda sampai cocok dengan dugaan awal
 
-**Kunci: B.** Batas waktu sudah terpenuhi, tetapi tempat belum benar. Ketentuan tempat sesuai jenis melengkapi kebutuhan yang tidak diatasi hanya dengan batas waktu.
+**Kunci: B.** Dugaan dicatat sesuai tahap sebelum uji. Pengamatan sesudah uji adalah informasi lain, yang dapat berbeda dari dugaan dan perlu dihormati.
 
-## 38. Sedang
+## 36. Sedang — ID 41512
 
-Saat membahas rancangan, Nisa menyampaikan keberatan melalui tulisan yang dibacakan guru atas izinnya. Dalam catatan pelibatan, tindakan itu ....
+Guru hendak mengetahui apakah anak memahami aturan pengembalian, bukan hanya pernah melihat poster. Bukti yang paling berkaitan ialah ...
 
-A. termasuk masukan Nisa meskipun disampaikan lewat bantuan pembacaan
-B. berarti Nisa tidak mempunyai pendapat karena tidak berbicara langsung
-C. membuktikan Nisa menyetujui semua bagian rancangan
-D. hanya boleh dicatat sebagai pendapat guru yang membacakan
+- **A.** anak hadir ketika poster ditempel tetapi belum pernah ditanya
+- **B.** nama anak tertulis pada daftar warna poster
+- **C.** anak dapat menjelaskan atau mencontohkan tindakan yang dimaksud
+- **D.** anak menandatangani kesepakatan tanpa menunjukkan tindakan
 
-**Kunci: A.** Asal masukan tetap Nisa; bantuan penyampaian tidak memindahkan kepemilikan gagasan. Isi berupa keberatan juga tidak sama dengan persetujuan seluruh rancangan.
+**Kunci: C.** Menjelaskan dan mencontohkan memberi petunjuk pemahaman. Kehadiran atau tanda tangan belum memastikan setiap rincian telah dipahami.
 
-## 39. Sedang
+## 37. Sedang — ID 41514
 
-Kelas menguji dua tanda kotak pada hari berbeda. Banyak pengembalian pada kedua hari belum dihitung. Mereka ingin membandingkan banyak kejadian salah kotak. Catatan apa yang diperlukan selain jumlah kesalahan?
+Semua alat kembali pukul 09.55, sebelum batas 10.00. Namun tiga alat masuk kotak yang salah. Tujuan kelas juga agar alat mudah ditemukan. Usul tambahan yang tepat ialah ...
 
-A. jumlah kursi yang tidak dipakai saat istirahat
-B. jumlah kesempatan pengembalian serta keadaan uji tiap hari
-C. nama orang yang menggambar tanda paling awal
-D. panjang judul laporan pada kedua hari
+- **A.** perpanjang batas kembali menjadi 10.05 tanpa menyebut kotak
+- **B.** kembalikan setiap alat ke kotak yang diberi tanda sesuai jenisnya
+- **C.** anggap alat siap karena kembali lebih awal
+- **D.** hapus informasi letak dan catat jumlah saja
 
-**Kunci: B.** Jumlah kesempatan membantu menilai apakah perbedaan kesalahan berkaitan dengan banyaknya pemakaian. Keadaan uji juga perlu diperhatikan; hitungan mentah tanpa konteks dapat menyesatkan.
+**Kunci: B.** Batas waktu terpenuhi tetapi penempatan belum benar. Aturan mengenai kotak yang sesuai menjawab kekurangan kedua demi kesiapan alat.
 
-## 40. Sedang
+## 38. Sedang — ID 41516
 
-Aturan uji menyebut “satu orang satu giliran dahulu; putaran kedua dimulai sesudah semua yang ingin ikut mendapat giliran pertama”. Fajar sudah bergiliran, Lila belum dan ingin mencoba. Tindakan yang sesuai ialah ....
+Nisa menulis keberatan atas draf aturan. Guru membacakannya dengan izin Nisa. Mana catatan pelibatan yang akurat?
 
-A. memberi Lila kesempatan giliran pertama sebelum Fajar mengulang
-B. mencatat Lila sudah bergiliran karena berada dalam antrean
-C. memulai putaran kedua ketika satu orang meminta ulang
-D. memberi Fajar putaran kedua karena lebih dahulu selesai
+- **A.** Nisa menyampaikan masukan tertulis yang dibacakan guru dengan izin
+- **B.** guru menjadi sumber keberatan karena membacakannya
+- **C.** Nisa dianggap menyetujui seluruh draf karena ikut memberi masukan
+- **D.** tidak ada masukan Nisa karena ia tidak berbicara langsung
 
-**Kunci: A.** Selesai lebih dahulu tidak menghapus syarat semua peminat mendapat giliran pertama. Menunggu juga belum berarti telah mencoba.
+**Kunci: A.** Asal gagasan tetap Nisa. Cara pembacaan yang dibantu tidak mengubah pengusul atau isi keberatannya.
 
-## 41. Sedang
+## 39. Sedang — ID 41518
 
-Dalam rapat, usul memakai alas A diterima untuk uji hari Selasa. Usul lain tentang rak belum diputuskan. Ringkasan yang jujur ialah ....
+Dua hari uji menunjukkan jumlah salah kotak berbeda. Banyak pengembalian masing-masing hari belum dihitung. Apa data tambahan yang perlu dicatat?
 
-A. rak ditolak karena belum ada keputusan
-B. alas A dicoba Selasa; usul rak masih menunggu pembahasan
-C. semua usul sudah diterima karena rapat telah selesai
-D. alas A sudah terbukti berhasil sebelum uji Selasa
+- **A.** panjang judul laporan pada setiap hari
+- **B.** jumlah pengembalian dan kondisi uji pada setiap hari
+- **C.** jumlah kursi yang sedang tidak digunakan
+- **D.** nama anak yang menggambar tanda pertama kali
 
-**Kunci: B.** Keputusan uji bukan hasil keberhasilan uji, dan belum diputuskan berbeda dari ditolak. Ringkasan perlu memisahkan status kedua usul.
+**Kunci: B.** Jumlah kesalahan dipengaruhi oleh banyak kesempatan terjadinya. Kondisi uji juga perlu dibandingkan agar simpulan tidak berlebihan.
 
-## 42. Sedang
+## 40. Sedang — ID 41520
 
-Sebuah aturan menyebut “bereskan secepatnya”. Dua kelompok menafsirkan waktunya berbeda. Pertanyaan yang membantu memperjelas ialah ....
+Aturan permainan memberi giliran pertama bagi semua yang ingin ikut sebelum ada pengulangan. Fajar sudah mencoba, Lila masih menunggu dan ingin ikut. Apa tindakan yang sesuai?
 
-A. apakah setiap kelompok selesai pada waktu sama meski batasnya belum dibahas
-B. siapa yang paling dahulu mengucapkan kata cepat
-C. apakah kata secepatnya dicetak lebih besar daripada judul
-D. kapan pekerjaan harus selesai dan kejadian apa yang menjadi batasnya?
+- **A.** beri Lila kesempatan mencoba sebelum Fajar mengambil giliran kedua
+- **B.** anggap Lila sudah mencoba karena ada dalam antrean
+- **C.** mulai putaran kedua begitu Fajar selesai
+- **D.** catat Lila tidak ingin ikut tanpa bertanya
 
-**Kunci: D.** Batas yang dikenali bersama, seperti sebelum kelompok berikut mulai, mengurangi perbedaan tafsir. Rincian bahasa hias dan nama tidak menetapkan tenggat tindakan.
+**Kunci: A.** Kesempatan pertama diperlukan bagi setiap peminat. Menunggu belum berarti sudah mencoba, dan selesai lebih cepat tidak menghapus giliran peminat lain.
 
-## 43. Sedang
+## 41. Sedang — ID 41522
 
-Petunjuk berbunyi “Tandai kartu sesudah alat kembali.” Dalam contoh uji, Raka memberi tanda saat baru mengambil alat karena mengira tanda berarti mulai meminjam. Hal yang perlu dijelaskan ulang ialah ....
+Rapat menyetujui alas A untuk diuji Selasa. Usul mengenai rak belum diputuskan. Sebelum Selasa, apa yang dapat dicatat?
 
-A. arti tanda serta urutan mengambil, mengembalikan, lalu menandai
-B. jumlah alat tanpa membedakan mengambil dan mengembalikan
-C. batas lama meminjam tanpa menjelaskan arti tanda kembali
-D. warna tanda tanpa membahas kapan tanda diberikan
+- **A.** alas A telah terbukti berhasil; rak telah ditolak
+- **B.** alas A akan diuji Selasa; usul rak masih menunggu pembahasan
+- **C.** semua usul sudah menjadi keputusan akhir karena rapat berakhir
+- **D.** kedua usul telah diuji sesuai pilihan kelompok
 
-**Kunci: A.** Hambatannya arti tanda dan waktu penggunaannya. Penjelasan urutan mengambil, mengembalikan, lalu menandai menanggapi kekeliruan itu. Warna, lama pinjam saja, atau jumlah alat tidak menerangkan makna tanda kembali.
+**Kunci: B.** Persetujuan atas percobaan bukan bukti hasil. Usul rak yang belum diputuskan juga tidak sama dengan ditolak.
 
-## 44. Sedang
+## 42. Sedang — ID 41524
 
-Satu anak tidak hadir ketika rancangan dibahas. Saat kembali, ia meminta penjelasan. Tindakan yang mendukung pelibatan ialah ....
+Draf “Bereskan alat secepatnya” membuat kelompok menebak batas berbeda. Pertanyaan mana paling langsung memperjelas makna secepatnya?
 
-A. menjelaskan isi dan memberi ruang pertanyaan atau kebutuhan yang belum dipertimbangkan
-B. memintanya menandatangani sebelum mengetahui isi
-C. menganggap ketidakhadiran membuktikan ia menolak seluruh aturan
-D. mencatat diamnya saat tidak hadir sebagai tanda persetujuan
+- **A.** “Siapa pengusul kalimat yang paling singkat?”
+- **B.** “Bolehkah huruf pada kata cepat dibuat lebih besar?”
+- **C.** “Apakah semua orang menata dengan warna kotak yang sama?”
+- **D.** “Pekerjaan harus selesai kapan, dan kegiatan apa yang menjadi batasnya?”
 
-**Kunci: A.** Ketidakhadiran tidak memberikan informasi sikap. Penjelasan serta kesempatan menanggapi membantu pelibatan tanpa memalsukan persetujuan.
+**Kunci: D.** Batas seperti sebelum kegiatan berikutnya dimulai menjelaskan kapan pekerjaan perlu selesai. Bentuk tulisan atau nama pengusul tidak menjawab waktu.
 
-## 45. Sedang
+## 43. Sedang — ID 41526
 
-Tujuan proyek ialah mengurangi buku yang sulit ditemukan setelah dipakai. Indikator yang paling sesuai ialah ....
+Aturan kartu: tanda centang diberikan setelah alat dikembalikan. Raka memberi centang ketika baru mengambil alat. Bagian penjelasan apa yang perlu diperbaiki?
 
-A. banyak buku yang judulnya ditulis di daftar tanpa memeriksa tempat akhirnya
-B. banyak murid hadir ketika aturan dibacakan
-C. banyaknya buku yang kembali ke tempat bertanda dan dapat ditemukan pemakai berikutnya
-D. banyak usul tentang warna penanda rak
+- **A.** arti tanda centang dan urutan mengambil, mengembalikan, baru menandai
+- **B.** warna kotak tanpa membahas kapan tanda diberikan
+- **C.** jumlah alat tanpa membedakan waktu mengambil dan kembali
+- **D.** nama peminjam saja tanpa menjelaskan arti centang
 
-**Kunci: C.** Indikator perlu berkaitan dengan keterlacakan buku sesudah dipakai. Daftar judul tanpa pemeriksaan tempat, kehadiran, dan usul warna belum menunjukkan buku kembali ke tempat yang dapat dikenali.
+**Kunci: A.** Raka menyamakan tanda selesai dengan mulai meminjam. Contoh urutan yang tepat memperjelas makna tanda dan kapan digunakan.
 
-## 46. Sedang
+## 44. Sedang — ID 41528
 
-Aturan lama meminta laporan lisan saja. Uji menemukan ada murid yang lebih mudah memberi penjelasan melalui tulisan. Revisi yang mempertahankan tujuan penyampaian informasi ialah ....
+Mila berhalangan saat rapat membahas draf aturan. Saat kembali, ia bertanya apa yang berubah. Tanggapan tepat ialah ...
 
-A. mencatat tulisan sebagai laporan tanpa perlu membaca isinya
-B. menghapus kebutuhan laporan untuk semua kegiatan
-C. menghitung orang yang tidak melapor sebagai sudah memberi informasi
-D. menerima lisan atau tulisan dengan isi yang perlu dilaporkan tetap jelas
+- **A.** jelaskan isi perubahan dan beri Mila kesempatan bertanya atau menyampaikan kebutuhannya
+- **B.** minta tanda tangan dahulu sebelum memperlihatkan aturan
+- **C.** catat Mila telah menolak karena tidak hadir
+- **D.** anggap ketidakhadirannya berarti telah setuju
 
-**Kunci: D.** Cara penyampaian dapat disesuaikan sambil menjaga isi informasi. Perubahan jalur tidak sama dengan menghapus tujuan atau menganggap informasi yang belum masuk sudah tersedia.
+**Kunci: A.** Tidak hadir tidak menunjukkan isi pilihan. Penjelasan dan tanggapan memberi kesempatan berpartisipasi tanpa mengarang persetujuan.
 
-## 47. Sedang
+## 45. Sedang — ID 41530
 
-Kelompok menilai aturan “dua orang memeriksa kotak sebelum dipakai”. Senin kedua pemeriksa hadir; Selasa salah satunya tidak hadir. Hal yang perlu dibahas agar kegiatan tetap aman ialah ....
+Proyek ingin mengurangi buku yang sulit ditemukan saat pemakai berikutnya memerlukannya. Mana ukuran yang paling sesuai?
 
-A. mengisi nama pemeriksa lama agar tampilan daftar sama
-B. menganggap pemeriksaan Senin otomatis berlaku untuk seluruh Selasa
-C. menghapus semua kolom keadaan alat dari daftar
-D. cara penggantian pemeriksa yang sesuai, bukan mencatat orang tidak hadir seolah memeriksa
+- **A.** jumlah anak yang hadir saat aturan dibacakan
+- **B.** banyak usul warna label rak
+- **C.** jumlah buku yang dikembalikan ke tempat bertanda dan dapat ditemukan kembali
+- **D.** banyak judul buku pada daftar tanpa mengetahui letak akhir
 
-**Kunci: D.** Rancangan perlu menghadapi ketidakhadiran dengan pengganti atau penyesuaian yang didampingi. Catatan pemeriksaan harus sesuai tindakan pada waktu yang dimaksud.
+**Kunci: C.** Tujuan menyangkut kemudahan menemukan buku. Pemeriksaan letak nyata serta kemampuan pemakai berikutnya menemukannya lebih relevan daripada kehadiran atau hiasan.
 
-## 48. Sedang
+## 46. Sedang — ID 41532
 
-Kelas memakai tanda centang untuk “sudah dikembalikan”. Seorang pencatat memberi centang ketika alat baru dijanjikan akan kembali. Perbaikannya ialah ....
+Aturan awal hanya menerima laporan lisan. Uji menunjukkan beberapa anak lebih mudah menyampaikan hal yang sama lewat tulisan. Revisi mana sesuai?
 
-A. hapus tenggat agar kedua keadaan dianggap sama
-B. hitung janji sebagai pengembalian jika peminjam terdengar yakin
-C. ubah arti semua centang diam-diam menjadi janji
-D. pisahkan janji pengembalian dari pengembalian yang benar-benar terjadi
+- **A.** hitung setiap tulisan tanpa membaca isinya
+- **B.** hapus kebutuhan laporan agar tidak perlu memilih cara
+- **C.** anggap semua yang tidak melapor telah memberikan informasi
+- **D.** terima lisan atau tulisan, dengan isi laporan yang dibutuhkan tetap sama
 
-**Kunci: D.** Makna tanda harus konsisten. Janji menyatakan rencana; centang kembali memerlukan kejadian pengembalian yang dapat diperiksa.
+**Kunci: D.** Bentuk penyampaian dapat berbeda, selama informasi yang dibutuhkan tetap disampaikan. Tujuan pelaporan dipertahankan.
 
-## 49. Sedang
+## 47. Sedang — ID 41534
 
-Dalam uji, kelompok A memakai aturan lama dan kelompok B aturan baru. A mengerjakan tugas sendiri, B dibantu dua pendamping sepanjang kegiatan. Mengapa hasilnya belum langsung menunjukkan pengaruh aturan saja?
+Aturan permainan model meminta dua pemeriksa kartu. Senin keduanya hadir. Selasa satu berhalangan. Apa yang perlu dibicarakan sebelum kegiatan Selasa?
 
-A. bantuan pendamping juga berbeda dan dapat memengaruhi hasil
-B. hasil kelompok A tidak perlu dicatat karena belum memakai revisi
-C. aturan baru pasti lebih baik hanya karena namanya baru
-D. dua kelompok tidak mungkin pernah dibandingkan dalam kegiatan apa pun
+- **A.** tuliskan pemeriksaan atas nama pemeriksa yang tidak hadir
+- **B.** anggap hasil Senin berlaku bagi seluruh kartu Selasa
+- **C.** hapus kebutuhan memeriksa tanpa persetujuan
+- **D.** penunjukan pengganti yang sesuai dan pencatatan pemeriksaan nyata pada hari itu
 
-**Kunci: A.** Ada lebih dari satu hal yang berubah. Bantuan dapat memengaruhi hasil, sehingga perbandingan perlu membatasi kesimpulan tentang aturan saja.
+**Kunci: D.** Pemeriksaan berlaku pada kegiatan yang dilakukan. Ketidakhadiran dapat ditangani dengan pengganti yang disepakati, bukan mengarang tindakan.
 
-## 50. Sedang
+## 48. Sedang — ID 41536
 
-Seorang murid berkata, “Aku setuju mencoba cara ini selama satu minggu, lalu kita tinjau.” Catatan yang tepat tentang persetujuannya ialah ....
+Centang berarti alat telah kembali. Peminjam mengatakan akan mengembalikan besok, tetapi alat masih dipegangnya. Apa yang patut dicatat?
 
-A. menolak mencoba karena meminta peninjauan
-B. setuju pada uji terbatas satu minggu dengan peninjauan sesudahnya
-C. setuju tanpa batas waktu pada semua perubahan berikutnya
-D. menyatakan cara itu sudah berhasil sebelum dimulai
+- **A.** beri centang selesai karena peminjam sudah berjanji
+- **B.** ubah arti centang secara diam-diam menjadi janji
+- **C.** hapus tenggat agar janji dan tindakan dianggap sama
+- **D.** rencana kembali besok terpisah dari tanda pengembalian yang belum terpenuhi
 
-**Kunci: B.** Persetujuan memiliki cakupan yang dinyatakan. Menyetujui uji belum berarti menjamin keberhasilan atau menyerahkan persetujuan atas setiap perubahan masa depan.
+**Kunci: D.** Janji menyatakan rencana. Tanda pengembalian memerlukan bukti barang benar-benar kembali. Makna tanda perlu konsisten.
 
-## 51. Sedang
+## 49. Sedang — ID 41538
 
-Papan aturan versi 2 masih berdampingan dengan versi 1 tanpa keterangan. Keduanya menyebut batas waktu berbeda. Perbaikan yang membantu pengguna ialah ....
+Kelompok A menguji aturan lama tanpa pendamping tambahan. B menguji aturan baru dengan dua pendamping. B lebih berhasil. Mengapa belum dapat dipastikan aturan baru satu-satunya penyebab?
 
-A. meminta setiap anak menebak versi dari warna kertas
-B. menggabungkan dua tanggal sehingga tampak tidak pernah berubah
-C. membesarkan kedua batas waktu tanpa menerangkan statusnya
-D. menandai versi yang berlaku serta menyimpan riwayat lama dengan status jelas
+- **A.** jumlah pendamping juga berbeda dan dapat memengaruhi hasil
+- **B.** aturan baru pasti lebih baik karena diberi nama baru
+- **C.** catatan A tidak boleh dipakai karena bukan versi terbaru
+- **D.** kedua kelompok tidak pernah dapat dibandingkan dalam kegiatan apa pun
 
-**Kunci: D.** Status versi perlu jelas agar tindakan mengacu pada ketentuan yang sama. Riwayat tetap dapat disimpan tanpa membuat dua batas berbeda terlihat berlaku sekaligus.
+**Kunci: A.** Ada dua perbedaan, versi aturan dan dukungan pendamping. Kesimpulan tentang pengaruh aturan saja memerlukan perbandingan yang lebih sepadan.
 
-## 52. Sedang
+## 50. Sedang — ID 41540
 
-Kelas ingin tahu mengapa kartu sering terlambat. Wawancara menemukan kotak pengembalian dipindah tanpa pemberitahuan. Usul yang menanggapi bukti itu ialah ....
+Rina berkata, “Aku setuju mencoba aturan ini selama satu minggu, setelah itu mari kita tinjau.” Apa yang dapat dicatat?
 
-A. menetapkan tempat kotak yang mudah dikenali dan menjelaskan perubahan tempat
-B. memperpendek waktu pinjam tanpa menjelaskan tempat kotak
-C. menambah tanda tangan pada judul laporan saja
-D. mengganti nama peminjam menjadi nomor tetapi membiarkan lokasi tidak jelas
+- **A.** Rina menolak mencoba karena meminta dibahas lagi
+- **B.** Rina menyetujui uji satu minggu dengan peninjauan setelahnya
+- **C.** Rina menyetujui setiap perubahan di masa depan tanpa batas
+- **D.** Rina menyatakan aturan telah berhasil meskipun belum diuji
 
-**Kunci: A.** Bukti menunjukkan masalah informasi lokasi. Perbaikan yang langsung menjelaskan lokasi menanggapi hambatan tersebut; perubahan lain belum menjawab sebab yang ditemukan.
+**Kunci: B.** Persetujuan mengikuti isi yang disebut. Rina setuju pada uji yang dibatasi waktu dan peninjauan, bukan menjamin keberhasilan atau memberi persetujuan tanpa batas.
 
-## 53. Sedang
+## 51. Sedang — ID 41542
 
-Rancangan “yang membawa alat dari rumah mendapat giliran lebih dulu setiap hari” dipertanyakan. Alasan yang berkaitan dengan keadilan kesempatan ialah ....
+Dua poster memberi waktu pinjam berbeda. Versi 1 sudah diganti versi 2, tetapi keduanya belum diberi status. Langkah yang membuat aturan mudah diikuti ialah ...
 
-A. anak yang membawa alat pasti tidak ingin berbagi
-B. barang yang dibawa dari rumah selalu tidak aman
-C. semua alat pribadi otomatis harus menjadi milik kelas
-D. kesempatan belajar perlu diatur tanpa bergantung pada kemampuan membawa barang pribadi
+- **A.** biarkan pengguna memilih berdasarkan warna poster
+- **B.** perbesar kedua angka waktu tanpa menjelaskan status
+- **C.** gabungkan tanggal lama dan baru agar perubahan tidak terlihat
+- **D.** tandai versi 2 sebagai yang berlaku dan simpan versi 1 dengan keterangan arsip
 
-**Kunci: D.** Masalahnya pengaitan kesempatan dengan kepemilikan atau kemampuan menyediakan barang. Kritik itu tidak memerlukan dugaan buruk tentang pemilik maupun penghapusan kepemilikan pribadi.
+**Kunci: D.** Status versi membantu pengguna mengetahui ketentuan yang dipakai. Riwayat masih dapat disimpan dengan cara yang tidak membingungkan.
 
-## 54. Sedang
+## 52. Sedang — ID 41544
 
-Dalam peninjauan, satu murid mengatakan waktu tunggu masih terlalu lama. Sebelum memilih revisi, kelas sebaiknya ....
+Beberapa kartu terlambat kembali karena kotak pengembalian dipindah tanpa pemberitahuan. Apa usul yang menanggapi temuan tersebut?
 
-A. menghapus keluhan karena sebagian murid sudah puas
-B. menetapkan bahwa orang yang mengeluh tidak boleh ikut uji berikutnya
-C. menanyakan keadaan dan mencocokkannya dengan catatan antrean
-D. menganggap satu keluhan pasti mewakili semua kejadian
+- **A.** beri tanda tempat kotak yang jelas dan informasikan bila letaknya berubah
+- **B.** persingkat waktu pinjam tanpa memberi tahu tempat kotak
+- **C.** ganti nama peminjam menjadi kode, tetapi letak tidak dijelaskan
+- **D.** tambah tanda tangan pada judul tanpa tindakan lain
 
-**Kunci: C.** Masukan perlu diperhatikan dan ditelusuri. Mencari keadaan serta catatan membantu menilai hambatan tanpa menggeneralisasi atau menutup pelibatan.
+**Kunci: A.** Temuan menunjukkan masalah informasi lokasi. Usul memperjelas label dan pemberitahuan perubahan menanggapi hambatan itu secara langsung.
 
-## 55. Sedang
+## 53. Sedang — ID 41546
 
-Aturan uji dipakai pada membaca mandiri, sedangkan laporan menyatakan hasilnya berlaku pula untuk diskusi kelompok. Kelemahan laporan itu ialah ....
+Draf aturan memberi giliran pertama setiap hari hanya kepada anak yang membawa alat sendiri. Apa keberatan yang terkait keadilan?
 
-A. semua kegiatan belajar selalu membutuhkan tindakan yang sama
-B. hasil diperluas ke kegiatan lain yang belum diuji
-C. hasil membaca mandiri tidak boleh dicatat sama sekali
-D. diskusi kelompok pasti gagal meski belum dicoba
+- **A.** anak yang membawa alat pasti enggan berbagi
+- **B.** semua barang pribadi otomatis menjadi benda milik kelas
+- **C.** alat yang dibawa dari rumah selalu tidak boleh digunakan
+- **D.** kesempatan belajar perlu diatur tanpa menjadikan kemampuan membawa alat sebagai syarat utama
 
-**Kunci: B.** Cakupan bukti baru membaca mandiri. Kegiatan berbeda dapat mempunyai kebutuhan komunikasi berbeda, sehingga penerapan ke diskusi perlu ditelaah atau diuji.
+**Kunci: D.** Tidak semua anak dapat membawa bahan yang sama. Aturan kesempatan tidak seharusnya menjadikan kepemilikan alat sebagai ukuran hak belajar, dan izin pemilik tetap dihormati.
 
-## 56. Sedang
+## 54. Sedang — ID 41548
 
-Rumusan “Sesudah memakai pensil kelas, raut semua pensil” ternyata membuat pensil yang masih baik terus diraut. Revisi yang lebih tepat menjaga kesiapan alat ialah ....
+Seorang murid menyampaikan bahwa ia menunggu terlalu lama pada uji sebelumnya. Apa langkah awal sebelum memilih revisi?
 
-A. semua pensil dinyatakan siap tanpa melihat ujungnya
-B. rautan diperbanyak meskipun pensil sudah siap
-C. semua pensil dianggap rusak sesudah sekali dipakai
-D. periksa lalu raut pensil yang memerlukannya dengan cara aman sesuai pendampingan
+- **A.** abaikan masukan karena beberapa murid lain sudah puas
+- **B.** nyatakan semua kejadian uji selalu memiliki waktu tunggu sama
+- **C.** tanyakan keadaan yang dialaminya dan cocokkan dengan catatan giliran
+- **D.** pindahkan usul anak itu ke laporan akhir tanpa pernah memeriksa
 
-**Kunci: D.** Perlu dibedakan alat yang membutuhkan perbaikan dan yang sudah siap. Tindakan sesuai keadaan mencegah pemborosan tanpa menghilangkan tujuan kesiapan.
+**Kunci: C.** Masukan membantu menemukan kebutuhan yang mungkin terlewat. Rincian dan catatan dapat dipakai untuk memahami hambatan tanpa menggeneralisasi satu pengalaman.
 
-## 57. Sedang
+## 55. Sedang — ID 41550
 
-Dua anak sama-sama menyelesaikan tugas piket. Satu menggunakan bantuan penanda gambar agar urutannya jelas. Apa yang patut dicatat?
+Aturan mengenai suara pelan diuji ketika baca mandiri. Laporan menyatakan hasilnya pasti sama untuk diskusi kelompok yang belum diuji. Apa masalahnya?
 
-A. bantuan gambar berarti tugas dikerjakan penanda itu sendiri
-B. keduanya menyelesaikan tugas; salah satunya memakai dukungan penanda gambar
-C. hanya pekerjaan tanpa dukungan boleh dihitung selesai
-D. keduanya pasti memakai cara persis sama
+- **A.** hasil baca mandiri tidak dapat dicatat sama sekali
+- **B.** cakupan hasil diperluas ke kegiatan yang memiliki kebutuhan berbeda dan belum diuji
+- **C.** diskusi pasti gagal walaupun belum diketahui hasilnya
+- **D.** setiap kegiatan belajar selalu membutuhkan cara berkomunikasi identik
 
-**Kunci: B.** Hasil dan dukungan adalah informasi berbeda. Dukungan yang sesuai tidak otomatis menghapus kontribusi orang yang mengerjakan tindakan.
+**Kunci: B.** Bukti yang ada hanya dari baca mandiri. Diskusi memerlukan pertukaran alasan, sehingga penerapan aturan pada kegiatan lain perlu dinilai sesuai kebutuhan.
 
-## 58. Sedang
+## 56. Sedang — ID 41552
 
-Kelas menyepakati uji hanya memakai bahan milik bersama. Satu kelompok ingin meminjam kain pribadi Mira untuk memperindah poster. Langkah yang sesuai ialah ....
+Draf meminta “Perbaiki setiap pensil setelah dipakai”, padahal sebagian pensil masih siap digunakan. Revisi yang lebih sesuai dengan tujuan kesiapan alat ialah ...
 
-A. menganggap keputusan tentang bahan bersama sudah mencakup semua barang pribadi
-B. mencatat kain sudah dipinjam sebelum Mira menanggapi
-C. memakai bahan bersama; bila tetap ingin memakai kain pribadi, bahas perubahan kesepakatan kelas sekaligus minta izin Mira sebelum digunakan
-D. menganggap penolakan meminjamkan berarti Mira menolak seluruh tujuan proyek
+- **A.** anggap semua pensil perlu perbaikan walaupun kondisinya baik
+- **B.** nyatakan semua siap tanpa pemeriksaan
+- **C.** ganti jumlah pensil pada catatan tanpa memperhatikan kondisinya
+- **D.** periksa kondisi pensil; laporkan atau minta bantuan guru untuk yang perlu diperbaiki
 
-**Kunci: C.** Ada dua batas: kesepakatan kelas hanya bahan bersama dan kewenangan Mira atas kain pribadinya. Izin Mira saja belum mengubah kesepakatan kelas; perubahan kesepakatan saja juga belum memberi izin atas kain. Pilihan bahan bersama tetap dapat memenuhi aturan semula.
+**Kunci: D.** Tindakan perawatan mengikuti kondisi sebenarnya. Pemeriksaan membedakan yang siap dari yang memerlukan bantuan, menghindari tindakan yang tidak diperlukan.
 
-## 59. Sedang
+## 57. Sedang — ID 41554
 
-Laporan menyatakan “tidak ada perebutan selama uji”. Ternyata alat belum dipakai karena kegiatan dibatalkan. Apa penilaian yang tepat?
+Dua anak selesai menata alat. Satu mengikuti daftar tertulis, yang lain memakai penanda gambar sesuai dukungan yang disepakati. Bagaimana laporan dibuat?
 
-A. aturan terbukti gagal karena tidak ada yang berebut
-B. catatan tidak ada perebutan benar untuk waktu itu, tetapi belum menguji antrean saat alat dipakai
-C. semua murid sudah memperoleh giliran meski tidak ada kegiatan
-D. aturan antrean sudah terbukti berhasil ketika digunakan
+- **A.** hanya anak yang memakai daftar tertulis dinyatakan telah bekerja
+- **B.** keduanya telah menyelesaikan tugas; cara dukungan yang digunakan berbeda
+- **C.** penanda gambar dianggap pelaksana seluruh tugas anak kedua
+- **D.** keduanya pasti melakukan setiap langkah dengan cara yang identik
 
-**Kunci: B.** Tidak terjadinya masalah saat tidak ada pemakaian berbeda dari keberhasilan mengelola giliran pada pemakaian nyata. Kesimpulan perlu menyebut kegiatan dibatalkan.
+**Kunci: B.** Dukungan dapat disesuaikan dengan kebutuhan. Keberhasilan tugas tetap merupakan tindakan anak yang melakukannya.
 
-## 60. Sedang
+## 58. Sedang — ID 41556
 
-Kelompok mencatat satu kejadian dua kali, pada daftar pengamat dan daftar peminjam. Sebelum menghitung banyak kejadian, mereka perlu ....
+Uji kelas disepakati hanya menggunakan bahan bersama. Kelompok ingin menambah kain milik Mira. Langkah mana menjaga kesepakatan dan izin pemilik?
 
-A. menjumlah semua baris tanpa melihat isinya
-B. mencocokkan waktu serta alat agar kejadian yang sama tidak dihitung dua kali
-C. menghapus seluruh daftar yang jumlah barisnya lebih pendek
-D. menganggap catatan dari dua orang selalu berarti dua kejadian berbeda
+- **A.** anggap izin kelas mencakup kain Mira tanpa bertanya
+- **B.** minta izin Mira saja lalu abaikan aturan bahan bersama
+- **C.** gunakan bahan bersama, atau bahas revisi bersama dan minta persetujuan Mira sebelum memakai kain
+- **D.** catat kain sudah dipinjam sebelum meminta persetujuan
 
-**Kunci: B.** Dua sumber dapat merekam kejadian yang sama. Penanda waktu dan alat membantu mengenali pengulangan tanpa menghapus kejadian yang berbeda.
+**Kunci: C.** Kesepakatan kelompok dan izin pemilik memiliki lingkup berbeda. Penggunaan kain perlu kedua persetujuan; menggunakan bahan bersama tetap mengikuti versi semula.
 
-## 61. Sulit
+## 59. Sedang — ID 41558
+
+Pada hari uji permainan, kegiatan dibatalkan sehingga alat tidak digunakan. Catatan menyebut tidak ada perebutan. Apakah aturan antre sudah terbukti berhasil?
+
+- **A.** sudah; angka perebutan nol membuktikan aturan berhasil saat digunakan
+- **B.** belum; tidak ada perebutan, tetapi pemakaian yang menguji antrean belum terjadi
+- **C.** gagal; tidak terjadinya perebutan selalu berarti aturan tidak berguna
+- **D.** semua peserta telah mendapat giliran karena alat tetap rapi
+
+**Kunci: B.** Saat tidak ada penggunaan, peluang perebutan juga tidak muncul. Laporan perlu menyebut keadaan uji yang dibatalkan; kinerja aturan saat pemakaian belum diketahui.
+
+## 60. Sedang — ID 41560
+
+Dua catatan memuat pengembalian kartu yang sama pada waktu sama, satu dari pengamat dan satu dari pemakai. Sebelum menghitung hasil, kelas perlu ...
+
+- **A.** jumlahkan semua baris tanpa memeriksa kesamaan
+- **B.** cocokkan identitas kartu dan waktu agar satu kejadian tidak dihitung dua kali
+- **C.** hapus seluruh daftar yang lebih pendek walau memuat kejadian lain
+- **D.** anggap tiap sumber selalu merekam kejadian berbeda
+
+**Kunci: B.** Beberapa sumber dapat mencatat kejadian yang sama. Pencocokan membantu menghitung kejadian unik tanpa menghilangkan informasi lain yang benar.
+
+## 61. Sulit — ID 105670
 
 Kelas ingin mengurangi antrean pengembalian buku. Data awal hanya dari satu hari ketika petugas terlambat datang. Usul pertama menambah dua kotak; usul kedua memperjelas jadwal dan petugas cadangan. Tujuan proyek ialah layanan lebih lancar dengan pencatatan buku tetap terjaga.
 
@@ -671,516 +688,516 @@ Sebelum memilih usul, informasi yang paling penting ialah …
 
 
 
-A. penyebab antrean pada beberapa hari serta alur pencatatannya.
-B. jumlah buku dikembalikan saja tanpa alur antrean.
-C. ukuran kotak saja tanpa waktu kehadiran petugas.
-D. keluhan satu hari dianggap mewakili semua hari layanan.
+- **A.** penyebab antrean pada beberapa hari serta alur pencatatannya.
+- **B.** jumlah buku dikembalikan saja tanpa alur antrean.
+- **C.** ukuran kotak saja tanpa waktu kehadiran petugas.
+- **D.** keluhan satu hari dianggap mewakili semua hari layanan.
 
 **Kunci: A.** Satu kejadian dengan petugas terlambat belum cukup menetapkan sumber masalah umum.
 
-## 62. Sulit
+## 62. Sulit — ID 105671
 
 Kelas ingin mengurangi antrean pengembalian buku. Data awal hanya dari satu hari ketika petugas terlambat datang. Usul pertama menambah dua kotak; usul kedua memperjelas jadwal dan petugas cadangan. Tujuan proyek ialah layanan lebih lancar dengan pencatatan buku tetap terjaga.
 
 Mengapa dua kotak tambahan belum pasti menyelesaikan masalah?
 
-A. Jadwal tak pernah berpengaruh.
-B. Hambatan bisa berasal dari petugas atau pencatatan.
-C. Jumlah buku tidak dapat dicatat.
-D. Semua kotak selalu tidak berguna.
+- **A.** Jadwal tak pernah berpengaruh.
+- **B.** Hambatan bisa berasal dari petugas atau pencatatan.
+- **C.** Jumlah buku tidak dapat dicatat.
+- **D.** Semua kotak selalu tidak berguna.
 
 **Kunci: B.** Solusi harus terhubung dengan penyebab yang diperiksa.
 
-## 63. Sulit
+## 63. Sulit — ID 105672
 
 Kelas ingin mengurangi antrean pengembalian buku. Data awal hanya dari satu hari ketika petugas terlambat datang. Usul pertama menambah dua kotak; usul kedua memperjelas jadwal dan petugas cadangan. Tujuan proyek ialah layanan lebih lancar dengan pencatatan buku tetap terjaga.
 
 Usul petugas cadangan paling langsung menanggapi …
 
-A. banyaknya peminjam dianggap pasti dapat dikurangi.
-B. keterlambatan atau ketidakhadiran petugas utama.
-C. kurangnya kotak dianggap satu-satunya penyebab.
-D. buku tebal dianggap penyebab utama tanpa pengamatan.
+- **A.** banyaknya peminjam dianggap pasti dapat dikurangi.
+- **B.** keterlambatan atau ketidakhadiran petugas utama.
+- **C.** kurangnya kotak dianggap satu-satunya penyebab.
+- **D.** buku tebal dianggap penyebab utama tanpa pengamatan.
 
 **Kunci: B.** Cadangan memperbaiki ketersediaan pelaksana layanan.
 
-## 64. Sulit
+## 64. Sulit — ID 105673
 
 Kelas ingin mengurangi antrean pengembalian buku. Data awal hanya dari satu hari ketika petugas terlambat datang. Usul pertama menambah dua kotak; usul kedua memperjelas jadwal dan petugas cadangan. Tujuan proyek ialah layanan lebih lancar dengan pencatatan buku tetap terjaga.
 
 Indikator hasil yang sesuai tujuan ialah …
 
-A. jumlah kotak dibeli saja.
-B. panjang nama proyek.
-C. waktu tunggu dan ketepatan pencatatan.
-D. jumlah poster dipasang saja.
+- **A.** jumlah kotak dibeli saja.
+- **B.** panjang nama proyek.
+- **C.** waktu tunggu dan ketepatan pencatatan.
+- **D.** jumlah poster dipasang saja.
 
 **Kunci: C.** Layanan lancar dan catatan terjaga memerlukan indikator keduanya.
 
-## 65. Sulit
+## 65. Sulit — ID 105674
 
 Kelas ingin mengurangi antrean pengembalian buku. Data awal hanya dari satu hari ketika petugas terlambat datang. Usul pertama menambah dua kotak; usul kedua memperjelas jadwal dan petugas cadangan. Tujuan proyek ialah layanan lebih lancar dengan pencatatan buku tetap terjaga.
 
 Jika antrean berkurang tetapi banyak buku tak tercatat, evaluasinya …
 
-A. proyek pasti berhasil karena cepat.
-B. tujuan belum terpenuhi seluruhnya.
-C. semua pencatatan boleh dihapus.
-D. jumlah kotak harus selalu ditambah lagi.
+- **A.** proyek pasti berhasil karena cepat.
+- **B.** tujuan belum terpenuhi seluruhnya.
+- **C.** semua pencatatan boleh dihapus.
+- **D.** jumlah kotak harus selalu ditambah lagi.
 
 **Kunci: B.** Satu hasil baik tidak menutupi kegagalan syarat tujuan lainnya.
 
-## 66. Sulit
+## 66. Sulit — ID 105675
 
 Proyek taman kelas mempunyai tiga peran: merawat, mencatat, dan menghubungi pengelola. Setelah minggu pertama, tanaman terawat tetapi tak ada catatan jadwal; satu anggota merasa tak mendapat kesempatan menentukan peran. Kelas akan mengadakan refleksi.
 
 Refleksi yang paling tepat mencakup …
 
-A. foto taman saja tanpa pembagian kerja.
-B. jumlah anggota saja tanpa catatan pelaksanaan tugas.
-C. hasil taman, catatan kerja, dan pembagian peran.
-D. jumlah jam kerja saja tanpa hasil atau kesempatan ikut.
+- **A.** foto taman saja tanpa pembagian kerja.
+- **B.** jumlah anggota saja tanpa catatan pelaksanaan tugas.
+- **C.** hasil taman, catatan kerja, dan pembagian peran.
+- **D.** jumlah jam kerja saja tanpa hasil atau kesempatan ikut.
 
 **Kunci: C.** Evaluasi perlu melihat hasil dan kesempatan partisipasi, bukan satu tampilan.
 
-## 67. Sulit
+## 67. Sulit — ID 105676
 
 Proyek taman kelas mempunyai tiga peran: merawat, mencatat, dan menghubungi pengelola. Setelah minggu pertama, tanaman terawat tetapi tak ada catatan jadwal; satu anggota merasa tak mendapat kesempatan menentukan peran. Kelas akan mengadakan refleksi.
 
 Mengapa tanaman terawat belum membuktikan seluruh rencana berjalan?
 
-A. Pembagian peran tidak pernah relevan.
-B. Catatan menggantikan kebutuhan air.
-C. Semua tanaman pasti tidak dirawat.
-D. Tugas catatan dan proses penentuan peran juga bagian proyek.
+- **A.** Pembagian peran tidak pernah relevan.
+- **B.** Catatan menggantikan kebutuhan air.
+- **C.** Semua tanaman pasti tidak dirawat.
+- **D.** Tugas catatan dan proses penentuan peran juga bagian proyek.
 
 **Kunci: D.** Rencana mempunyai beberapa unsur yang harus ditinjau terpisah.
 
-## 68. Sulit
+## 68. Sulit — ID 105677
 
 Proyek taman kelas mempunyai tiga peran: merawat, mencatat, dan menghubungi pengelola. Setelah minggu pertama, tanaman terawat tetapi tak ada catatan jadwal; satu anggota merasa tak mendapat kesempatan menentukan peran. Kelas akan mengadakan refleksi.
 
 Tanggapan terhadap anggota yang merasa tersisih sebaiknya …
 
-A. minta ia menerima tanpa penjelasan.
-B. hapus seluruh tugasnya.
-C. dengar kejadian konkret dan buka peninjauan peran.
-D. anggap keluhan pasti mengganggu persatuan.
+- **A.** minta ia menerima tanpa penjelasan.
+- **B.** hapus seluruh tugasnya.
+- **C.** dengar kejadian konkret dan buka peninjauan peran.
+- **D.** anggap keluhan pasti mengganggu persatuan.
 
 **Kunci: C.** Masukan dapat memperbaiki proses partisipasi yang belum berjalan.
 
-## 69. Sulit
+## 69. Sulit — ID 105678
 
 Proyek taman kelas mempunyai tiga peran: merawat, mencatat, dan menghubungi pengelola. Setelah minggu pertama, tanaman terawat tetapi tak ada catatan jadwal; satu anggota merasa tak mendapat kesempatan menentukan peran. Kelas akan mengadakan refleksi.
 
 Perbaikan yang dapat diperiksa pada minggu berikut ialah …
 
-A. jadwal tercatat dan peran disepakati dengan kesempatan menanggapi.
-B. poster proyek lebih besar tanpa perubahan proses.
-C. semua anggota wajib memilih peran sama.
-D. keluhan tidak boleh dicatat lagi.
+- **A.** jadwal tercatat dan peran disepakati dengan kesempatan menanggapi.
+- **B.** poster proyek lebih besar tanpa perubahan proses.
+- **C.** semua anggota wajib memilih peran sama.
+- **D.** keluhan tidak boleh dicatat lagi.
 
 **Kunci: A.** Perbaikan menyasar kekurangan catatan dan pembagian peran secara konkret.
 
-## 70. Sulit
+## 70. Sulit — ID 105679
 
 Proyek taman kelas mempunyai tiga peran: merawat, mencatat, dan menghubungi pengelola. Setelah minggu pertama, tanaman terawat tetapi tak ada catatan jadwal; satu anggota merasa tak mendapat kesempatan menentukan peran. Kelas akan mengadakan refleksi.
 
 Mengapa dokumentasi penting bagi keberlanjutan?
 
-A. Catatan hanya berguna untuk lomba.
-B. Dokumentasi otomatis menyelesaikan semua pekerjaan.
-C. Foto selalu cukup untuk semua informasi.
-D. Pengganti dapat memahami tugas dan perkembangan yang sudah dilakukan.
+- **A.** Catatan hanya berguna untuk lomba.
+- **B.** Dokumentasi otomatis menyelesaikan semua pekerjaan.
+- **C.** Foto selalu cukup untuk semua informasi.
+- **D.** Pengganti dapat memahami tugas dan perkembangan yang sudah dilakukan.
 
 **Kunci: D.** Jejak kerja membantu kelanjutan saat anggota atau kondisi berubah.
 
-## 71. Sulit
+## 71. Sulit — ID 105680
 
 Panitia mengumpulkan buku untuk sudut baca kelas bawah. Mereka menerima 80 buku, tetapi belum memeriksa kondisi dan tingkat bacanya. Laporan awal menyatakan “semua kebutuhan membaca kelas bawah telah terpenuhi”. Pengguna sasaran belum dimintai masukan.
 
 Masalah utama klaim laporan ialah …
 
-A. buku selalu tak berguna.
-B. kelas bawah tidak mempunyai kebutuhan.
-C. angka 80 tidak boleh disebut.
-D. jumlah terkumpul disamakan dengan pemenuhan seluruh kebutuhan.
+- **A.** buku selalu tak berguna.
+- **B.** kelas bawah tidak mempunyai kebutuhan.
+- **C.** angka 80 tidak boleh disebut.
+- **D.** jumlah terkumpul disamakan dengan pemenuhan seluruh kebutuhan.
 
 **Kunci: D.** Kesesuaian, kelayakan, dan penggunaan belum diperiksa.
 
-## 72. Sulit
+## 72. Sulit — ID 105681
 
 Panitia mengumpulkan buku untuk sudut baca kelas bawah. Mereka menerima 80 buku, tetapi belum memeriksa kondisi dan tingkat bacanya. Laporan awal menyatakan “semua kebutuhan membaca kelas bawah telah terpenuhi”. Pengguna sasaran belum dimintai masukan.
 
 Langkah berikut paling relevan ialah …
 
-A. kirim semua buku tanpa pemeriksaan.
-B. ganti jumlah agar terlihat lebih besar.
-C. pilah kelayakan serta tingkat baca dan minta masukan pengguna.
-D. hapus kelompok sasaran dari laporan.
+- **A.** kirim semua buku tanpa pemeriksaan.
+- **B.** ganti jumlah agar terlihat lebih besar.
+- **C.** pilah kelayakan serta tingkat baca dan minta masukan pengguna.
+- **D.** hapus kelompok sasaran dari laporan.
 
 **Kunci: C.** Data dan partisipasi penerima membantu ketepatan manfaat.
 
-## 73. Sulit
+## 73. Sulit — ID 105682
 
 Panitia mengumpulkan buku untuk sudut baca kelas bawah. Mereka menerima 80 buku, tetapi belum memeriksa kondisi dan tingkat bacanya. Laporan awal menyatakan “semua kebutuhan membaca kelas bawah telah terpenuhi”. Pengguna sasaran belum dimintai masukan.
 
 Ringkasan sementara yang jujur ialah …
 
-A. seluruh kebutuhan pasti selesai.
-B. semua buku sudah dibaca setiap siswa.
-C. tidak ada buku dapat digunakan.
-D. 80 buku diterima; kecocokan dan manfaat masih diperiksa.
+- **A.** seluruh kebutuhan pasti selesai.
+- **B.** semua buku sudah dibaca setiap siswa.
+- **C.** tidak ada buku dapat digunakan.
+- **D.** 80 buku diterima; kecocokan dan manfaat masih diperiksa.
 
 **Kunci: D.** Penerimaan barang merupakan status yang terbukti, berbeda dari hasil manfaat.
 
-## 74. Sulit
+## 74. Sulit — ID 105683
 
 Panitia mengumpulkan buku untuk sudut baca kelas bawah. Mereka menerima 80 buku, tetapi belum memeriksa kondisi dan tingkat bacanya. Laporan awal menyatakan “semua kebutuhan membaca kelas bawah telah terpenuhi”. Pengguna sasaran belum dimintai masukan.
 
 Jika sebagian buku tidak sesuai usia, panitia sebaiknya …
 
-A. anggap semua buku memiliki tingkat baca identik.
-B. sembunyikan ketidaksesuaian.
-C. cari penyaluran sesuai dan lengkapi kebutuhan kelas sasaran.
-D. paksa semua siswa membaca agar jumlah terpakai sama.
+- **A.** anggap semua buku memiliki tingkat baca identik.
+- **B.** sembunyikan ketidaksesuaian.
+- **C.** cari penyaluran sesuai dan lengkapi kebutuhan kelas sasaran.
+- **D.** paksa semua siswa membaca agar jumlah terpakai sama.
 
 **Kunci: C.** Tindak lanjut menjaga manfaat tanpa memaksakan bahan yang tidak sesuai.
 
-## 75. Sulit
+## 75. Sulit — ID 105684
 
 Panitia mengumpulkan buku untuk sudut baca kelas bawah. Mereka menerima 80 buku, tetapi belum memeriksa kondisi dan tingkat bacanya. Laporan awal menyatakan “semua kebutuhan membaca kelas bawah telah terpenuhi”. Pengguna sasaran belum dimintai masukan.
 
 Indikator proyek yang lebih kuat ialah …
 
-A. banyaknya foto penyerahan saja.
-B. judul laporan paling panjang.
-C. bahan layak tersedia dan digunakan sesuai kebutuhan pembaca.
-D. jumlah kotak paling banyak.
+- **A.** banyaknya foto penyerahan saja.
+- **B.** judul laporan paling panjang.
+- **C.** bahan layak tersedia dan digunakan sesuai kebutuhan pembaca.
+- **D.** jumlah kotak paling banyak.
 
 **Kunci: C.** Keberhasilan perlu terkait kebutuhan pengguna, bukan dokumentasi seremonial saja.
 
-## 76. Sulit
+## 76. Sulit — ID 105685
 
 Kelas menilai tiga rancangan kampanye kebersihan. Kriteria: tidak mempermalukan orang, pesan dapat dipahami kelas bawah, dan biaya sesuai anggaran. A murah tetapi menampilkan nama pelanggar. B lebih mahal namun masih sesuai anggaran, tanpa nama dan memakai bahasa sederhana. C tanpa nama tetapi bahasanya sulit bagi sasaran.
 
 Rancangan yang sudah memenuhi tiga kriteria ialah …
 
-A. B.
-B. A dan C.
-C. A.
-D. C.
+- **A.** B.
+- **B.** A dan C.
+- **C.** A.
+- **D.** C.
 
 **Kunci: A.** B menjaga martabat, akses bahasa, dan batas biaya sekaligus.
 
-## 77. Sulit
+## 77. Sulit — ID 105686
 
 Kelas menilai tiga rancangan kampanye kebersihan. Kriteria: tidak mempermalukan orang, pesan dapat dipahami kelas bawah, dan biaya sesuai anggaran. A murah tetapi menampilkan nama pelanggar. B lebih mahal namun masih sesuai anggaran, tanpa nama dan memakai bahasa sederhana. C tanpa nama tetapi bahasanya sulit bagi sasaran.
 
 Mengapa harga termurah belum cukup membuat A dipilih?
 
-A. Ada kriteria perlindungan martabat yang tidak dipenuhi.
-B. Harga murah selalu salah.
-C. Anggaran tidak boleh diperiksa.
-D. Semua kampanye harus mahal.
+- **A.** Ada kriteria perlindungan martabat yang tidak dipenuhi.
+- **B.** Harga murah selalu salah.
+- **C.** Anggaran tidak boleh diperiksa.
+- **D.** Semua kampanye harus mahal.
 
 **Kunci: A.** Penilaian perlu memenuhi seluruh syarat, bukan satu ukuran.
 
-## 78. Sulit
+## 78. Sulit — ID 105687
 
 Kelas menilai tiga rancangan kampanye kebersihan. Kriteria: tidak mempermalukan orang, pesan dapat dipahami kelas bawah, dan biaya sesuai anggaran. A murah tetapi menampilkan nama pelanggar. B lebih mahal namun masih sesuai anggaran, tanpa nama dan memakai bahasa sederhana. C tanpa nama tetapi bahasanya sulit bagi sasaran.
 
 Perbaikan paling langsung pada C ialah …
 
-A. naikkan biaya tanpa mengubah bahasa.
-B. uji dan sederhanakan bahasa untuk pembaca sasaran.
-C. hapus sasaran kelas bawah dari laporan.
-D. tambahkan nama orang yang ditegur.
+- **A.** naikkan biaya tanpa mengubah bahasa.
+- **B.** uji dan sederhanakan bahasa untuk pembaca sasaran.
+- **C.** hapus sasaran kelas bawah dari laporan.
+- **D.** tambahkan nama orang yang ditegur.
 
 **Kunci: B.** Kekurangan C terkait keterpahaman pesan, bukan identitas pelanggar.
 
-## 79. Sulit
+## 79. Sulit — ID 105688
 
 Kelas menilai tiga rancangan kampanye kebersihan. Kriteria: tidak mempermalukan orang, pesan dapat dipahami kelas bawah, dan biaya sesuai anggaran. A murah tetapi menampilkan nama pelanggar. B lebih mahal namun masih sesuai anggaran, tanpa nama dan memakai bahasa sederhana. C tanpa nama tetapi bahasanya sulit bagi sasaran.
 
 Sebelum menyebut revisi C berhasil, panitia perlu …
 
-A. persetujuan penulis saja tanpa uji pembaca.
-B. tampilan baru saja tanpa pemeriksaan pemahaman.
-C. memeriksa pemahaman pembaca sasaran.
-D. jumlah kalimat lebih sedikit dianggap pasti lebih jelas.
+- **A.** persetujuan penulis saja tanpa uji pembaca.
+- **B.** tampilan baru saja tanpa pemeriksaan pemahaman.
+- **C.** memeriksa pemahaman pembaca sasaran.
+- **D.** jumlah kalimat lebih sedikit dianggap pasti lebih jelas.
 
 **Kunci: C.** Kejelasan bagi sasaran perlu bukti dari pembaca yang relevan.
 
-## 80. Sulit
+## 80. Sulit — ID 105689
 
 Kelas menilai tiga rancangan kampanye kebersihan. Kriteria: tidak mempermalukan orang, pesan dapat dipahami kelas bawah, dan biaya sesuai anggaran. A murah tetapi menampilkan nama pelanggar. B lebih mahal namun masih sesuai anggaran, tanpa nama dan memakai bahasa sederhana. C tanpa nama tetapi bahasanya sulit bagi sasaran.
 
 Apa yang menunjukkan partisipasi bertanggung jawab dalam penilaian?
 
-A. mengikuti rancangan teman dekat saja.
-B. memilih berdasarkan alasan dan dampak pada pihak yang dituju.
-C. menyebut orang yang keberatan sebagai penghambat.
-D. memaksa semua pendapat sama.
+- **A.** mengikuti rancangan teman dekat saja.
+- **B.** memilih berdasarkan alasan dan dampak pada pihak yang dituju.
+- **C.** menyebut orang yang keberatan sebagai penghambat.
+- **D.** memaksa semua pendapat sama.
 
 **Kunci: B.** Keputusan proyek perlu mempertimbangkan tujuan dan martabat pihak terdampak.
 
-## 81. Sulit
+## 81. Sulit — ID 105690
 
 Survei proyek memakai formulir daring. Dua puluh anggota menjawab; enam siswa belum dapat mengakses formulir karena perangkatnya dipakai bersama. Panitia menulis “semua sudah diberi kesempatan sama” karena tautan dikirim ke grup. Waktu pengumpulan masih tersedia.
 
 Apa kelemahan penilaian panitia?
 
-A. dua puluh jawaban pasti palsu.
-B. semua formulir daring selalu tidak adil.
-C. enam siswa tidak boleh mempunyai pendapat.
-D. pengiriman tautan belum memastikan akses nyata.
+- **A.** dua puluh jawaban pasti palsu.
+- **B.** semua formulir daring selalu tidak adil.
+- **C.** enam siswa tidak boleh mempunyai pendapat.
+- **D.** pengiriman tautan belum memastikan akses nyata.
 
 **Kunci: D.** Kesempatan mengakses berbeda dari sekadar penerimaan pesan.
 
-## 82. Sulit
+## 82. Sulit — ID 105691
 
 Survei proyek memakai formulir daring. Dua puluh anggota menjawab; enam siswa belum dapat mengakses formulir karena perangkatnya dipakai bersama. Panitia menulis “semua sudah diberi kesempatan sama” karena tautan dikirim ke grup. Waktu pengumpulan masih tersedia.
 
 Penyesuaian yang menjaga tujuan survei ialah …
 
-A. hitung satu siswa beberapa kali agar jumlah cukup.
-B. anggap semua yang belum menjawab menolak proyek.
-C. sediakan jalur kertas atau waktu perangkat bersama dengan pertanyaan sama.
-D. isi jawaban mereka berdasarkan dugaan.
+- **A.** hitung satu siswa beberapa kali agar jumlah cukup.
+- **B.** anggap semua yang belum menjawab menolak proyek.
+- **C.** sediakan jalur kertas atau waktu perangkat bersama dengan pertanyaan sama.
+- **D.** isi jawaban mereka berdasarkan dugaan.
 
 **Kunci: C.** Jalur alternatif dapat menjaga kesetaraan isi dan kesempatan.
 
-## 83. Sulit
+## 83. Sulit — ID 105692
 
 Survei proyek memakai formulir daring. Dua puluh anggota menjawab; enam siswa belum dapat mengakses formulir karena perangkatnya dipakai bersama. Panitia menulis “semua sudah diberi kesempatan sama” karena tautan dikirim ke grup. Waktu pengumpulan masih tersedia.
 
 Agar data tidak ganda, panitia perlu …
 
-A. mencatat satu respons per peserta melalui semua jalur.
-B. menjumlahkan semua klik tautan.
-C. menganggap tiap formulir selalu orang berbeda.
-D. menghapus semua jawaban kertas.
+- **A.** mencatat satu respons per peserta melalui semua jalur.
+- **B.** menjumlahkan semua klik tautan.
+- **C.** menganggap tiap formulir selalu orang berbeda.
+- **D.** menghapus semua jawaban kertas.
 
 **Kunci: A.** Pencatatan unit peserta mencegah penghitungan ganda.
 
-## 84. Sulit
+## 84. Sulit — ID 105693
 
 Survei proyek memakai formulir daring. Dua puluh anggota menjawab; enam siswa belum dapat mengakses formulir karena perangkatnya dipakai bersama. Panitia menulis “semua sudah diberi kesempatan sama” karena tautan dikirim ke grup. Waktu pengumpulan masih tersedia.
 
 Jika enam siswa tidak jadi menjawab, laporan sebaiknya …
 
-A. jelaskan jumlah respons dan batas cakupannya.
-B. ganti enam jawaban dengan suara panitia.
-C. hapus informasi jumlah sasaran.
-D. nyatakan semua siswa setuju tanpa jawaban.
+- **A.** jelaskan jumlah respons dan batas cakupannya.
+- **B.** ganti enam jawaban dengan suara panitia.
+- **C.** hapus informasi jumlah sasaran.
+- **D.** nyatakan semua siswa setuju tanpa jawaban.
 
 **Kunci: A.** Ketidaklengkapan perlu disampaikan agar hasil tidak digeneralisasi berlebihan.
 
-## 85. Sulit
+## 85. Sulit — ID 105694
 
 Survei proyek memakai formulir daring. Dua puluh anggota menjawab; enam siswa belum dapat mengakses formulir karena perangkatnya dipakai bersama. Panitia menulis “semua sudah diberi kesempatan sama” karena tautan dikirim ke grup. Waktu pengumpulan masih tersedia.
 
 Ukuran keberhasilan perbaikan proses ialah …
 
-A. hambatan akses berkurang dan jawaban tetap tercatat konsisten.
-B. semua peserta memilih jawaban sama.
-C. tautan dikirim lebih banyak tanpa perubahan akses.
-D. nama siswa terhambat dipublikasikan.
+- **A.** hambatan akses berkurang dan jawaban tetap tercatat konsisten.
+- **B.** semua peserta memilih jawaban sama.
+- **C.** tautan dikirim lebih banyak tanpa perubahan akses.
+- **D.** nama siswa terhambat dipublikasikan.
 
 **Kunci: A.** Perbaikan harus mengatasi hambatan dan menjaga mutu pencatatan.
 
-## 86. Sulit
+## 86. Sulit — ID 105695
 
 Dalam proyek catatan fasilitas, seorang siswa memasukkan foto orang yang lewat tanpa keperluan untuk tujuan laporan. Sasaran laporan sebenarnya kondisi jalur pejalan kaki. Guru meminta kelompok meninjau bagian gambar yang dibutuhkan dan cara melindungi identitas orang.
 
 Perbaikan yang paling sesuai tujuan ialah …
 
-A. hapus data kondisi jalur tetapi simpan wajah.
-B. unggah seluruh wajah agar laporan ramai.
-C. dokumentasikan jalur tanpa identitas tak diperlukan.
-D. beri nama semua orang dari tebakan.
+- **A.** hapus data kondisi jalur tetapi simpan wajah.
+- **B.** unggah seluruh wajah agar laporan ramai.
+- **C.** dokumentasikan jalur tanpa identitas tak diperlukan.
+- **D.** beri nama semua orang dari tebakan.
 
 **Kunci: C.** Laporan memerlukan bukti fasilitas, bukan identifikasi pejalan kaki.
 
-## 87. Sulit
+## 87. Sulit — ID 105696
 
 Dalam proyek catatan fasilitas, seorang siswa memasukkan foto orang yang lewat tanpa keperluan untuk tujuan laporan. Sasaran laporan sebenarnya kondisi jalur pejalan kaki. Guru meminta kelompok meninjau bagian gambar yang dibutuhkan dan cara melindungi identitas orang.
 
 Mengapa data lebih banyak belum tentu laporan lebih baik?
 
-A. Data perlu relevan dan proporsional dengan tujuan.
-B. Orang lewat pasti setuju dipublikasikan.
-C. Tujuan tak berkaitan dengan pilihan bukti.
-D. Semua foto selalu dilarang.
+- **A.** Data perlu relevan dan proporsional dengan tujuan.
+- **B.** Orang lewat pasti setuju dipublikasikan.
+- **C.** Tujuan tak berkaitan dengan pilihan bukti.
+- **D.** Semua foto selalu dilarang.
 
 **Kunci: A.** Kecukupan bukti dibedakan dari pengumpulan identitas berlebihan.
 
-## 88. Sulit
+## 88. Sulit — ID 105697
 
 Dalam proyek catatan fasilitas, seorang siswa memasukkan foto orang yang lewat tanpa keperluan untuk tujuan laporan. Sasaran laporan sebenarnya kondisi jalur pejalan kaki. Guru meminta kelompok meninjau bagian gambar yang dibutuhkan dan cara melindungi identitas orang.
 
 Jika foto tidak dapat diperbaiki tanpa mengaburkan jalur, alternatif layak ialah …
 
-A. nyatakan foto sudah mendapat izin tanpa dasar.
-B. tebak kondisi dari foto lain tanpa keterangan.
-C. ambil dokumentasi baru dengan pendamping dan pengaturan yang sesuai.
-D. gunakan wajah sebagai bukti utama.
+- **A.** nyatakan foto sudah mendapat izin tanpa dasar.
+- **B.** tebak kondisi dari foto lain tanpa keterangan.
+- **C.** ambil dokumentasi baru dengan pendamping dan pengaturan yang sesuai.
+- **D.** gunakan wajah sebagai bukti utama.
 
 **Kunci: C.** Alternatif perlu menjaga bukti relevan dan prosedur yang dapat dipertanggungjawabkan.
 
-## 89. Sulit
+## 89. Sulit — ID 105698
 
 Dalam proyek catatan fasilitas, seorang siswa memasukkan foto orang yang lewat tanpa keperluan untuk tujuan laporan. Sasaran laporan sebenarnya kondisi jalur pejalan kaki. Guru meminta kelompok meninjau bagian gambar yang dibutuhkan dan cara melindungi identitas orang.
 
 Apa yang sebaiknya dicatat dalam metode laporan?
 
-A. lokasi, waktu, dan cara dokumentasi yang relevan.
-B. jumlah pengikut pembuat foto.
-C. identitas semua orang tanpa kebutuhan.
-D. dugaan pekerjaan orang lewat.
+- **A.** lokasi, waktu, dan cara dokumentasi yang relevan.
+- **B.** jumlah pengikut pembuat foto.
+- **C.** identitas semua orang tanpa kebutuhan.
+- **D.** dugaan pekerjaan orang lewat.
 
 **Kunci: A.** Informasi metode membantu menilai bukti kondisi jalur.
 
-## 90. Sulit
+## 90. Sulit — ID 105699
 
 Dalam proyek catatan fasilitas, seorang siswa memasukkan foto orang yang lewat tanpa keperluan untuk tujuan laporan. Sasaran laporan sebenarnya kondisi jalur pejalan kaki. Guru meminta kelompok meninjau bagian gambar yang dibutuhkan dan cara melindungi identitas orang.
 
 Prinsip partisipasi warga yang diterapkan ialah …
 
-A. laporan wajib memuat wajah sebanyak mungkin.
-B. privasi membuat fasilitas tak dapat dinilai.
-C. peduli fasilitas sambil menghormati privasi sesama.
-D. tujuan baik membolehkan semua publikasi.
+- **A.** laporan wajib memuat wajah sebanyak mungkin.
+- **B.** privasi membuat fasilitas tak dapat dinilai.
+- **C.** peduli fasilitas sambil menghormati privasi sesama.
+- **D.** tujuan baik membolehkan semua publikasi.
 
 **Kunci: C.** Kepentingan laporan dan perlindungan identitas dapat dijaga bersamaan.
 
-## 91. Sulit
+## 91. Sulit — ID 105700
 
 Proyek mengusulkan rak buku baru. Pengelola menyatakan pemasangan boleh dilakukan setelah lokasi dipastikan tidak menghalangi jalan keluar. Kelompok sudah mengumpulkan bahan, tetapi lokasi belum disetujui. Mereka ingin memasang segera agar foto laporan selesai.
 
 Keputusan yang tepat ialah …
 
-A. pasang dahulu lalu minta izin sesudahnya.
-B. tutup jalan keluar sementara tanpa penilaian.
-C. tunggu penilaian lokasi dan selesaikan syarat keselamatan.
-D. anggap bahan terkumpul sama dengan izin.
+- **A.** pasang dahulu lalu minta izin sesudahnya.
+- **B.** tutup jalan keluar sementara tanpa penilaian.
+- **C.** tunggu penilaian lokasi dan selesaikan syarat keselamatan.
+- **D.** anggap bahan terkumpul sama dengan izin.
 
 **Kunci: C.** Syarat keselamatan lokasi belum terpenuhi meski bahan siap.
 
-## 92. Sulit
+## 92. Sulit — ID 105701
 
 Proyek mengusulkan rak buku baru. Pengelola menyatakan pemasangan boleh dilakukan setelah lokasi dipastikan tidak menghalangi jalan keluar. Kelompok sudah mengumpulkan bahan, tetapi lokasi belum disetujui. Mereka ingin memasang segera agar foto laporan selesai.
 
 Apa yang harus dibedakan dalam laporan kemajuan?
 
-A. persiapan bahan dan persetujuan pemasangan.
-B. usul ketua dianggap sama dengan persetujuan pengelola.
-C. jumlah bahan siap dianggap sama dengan izin pemasangan.
-D. rak selesai dibuat dianggap membuktikan lokasi sudah disetujui.
+- **A.** persiapan bahan dan persetujuan pemasangan.
+- **B.** usul ketua dianggap sama dengan persetujuan pengelola.
+- **C.** jumlah bahan siap dianggap sama dengan izin pemasangan.
+- **D.** rak selesai dibuat dianggap membuktikan lokasi sudah disetujui.
 
 **Kunci: A.** Dua status memiliki dasar bukti berbeda.
 
-## 93. Sulit
+## 93. Sulit — ID 105702
 
 Proyek mengusulkan rak buku baru. Pengelola menyatakan pemasangan boleh dilakukan setelah lokasi dipastikan tidak menghalangi jalan keluar. Kelompok sudah mengumpulkan bahan, tetapi lokasi belum disetujui. Mereka ingin memasang segera agar foto laporan selesai.
 
 Mengapa target foto bukan alasan melewati syarat?
 
-A. Foto selalu tidak berguna.
-B. Dokumentasi tidak menggantikan tanggung jawab keselamatan.
-C. Semua lokasi pasti aman.
-D. Rak tidak boleh digunakan kapan pun.
+- **A.** Foto selalu tidak berguna.
+- **B.** Dokumentasi tidak menggantikan tanggung jawab keselamatan.
+- **C.** Semua lokasi pasti aman.
+- **D.** Rak tidak boleh digunakan kapan pun.
 
 **Kunci: B.** Tujuan pelaporan perlu mengikuti pelaksanaan yang bertanggung jawab.
 
-## 94. Sulit
+## 94. Sulit — ID 105703
 
 Proyek mengusulkan rak buku baru. Pengelola menyatakan pemasangan boleh dilakukan setelah lokasi dipastikan tidak menghalangi jalan keluar. Kelompok sudah mengumpulkan bahan, tetapi lokasi belum disetujui. Mereka ingin memasang segera agar foto laporan selesai.
 
 Usul tindak lanjut yang paling konkret ialah …
 
-A. paksa lokasi pertama tanpa pemeriksaan.
-B. minta penilaian dua lokasi dan catat hasilnya.
-C. ganti tanggal laporan agar tampak selesai.
-D. sembunyikan syarat dari anggota.
+- **A.** paksa lokasi pertama tanpa pemeriksaan.
+- **B.** minta penilaian dua lokasi dan catat hasilnya.
+- **C.** ganti tanggal laporan agar tampak selesai.
+- **D.** sembunyikan syarat dari anggota.
 
 **Kunci: B.** Alternatif dan verifikasi menanggapi hambatan yang sebenarnya.
 
-## 95. Sulit
+## 95. Sulit — ID 105704
 
 Proyek mengusulkan rak buku baru. Pengelola menyatakan pemasangan boleh dilakukan setelah lokasi dipastikan tidak menghalangi jalan keluar. Kelompok sudah mengumpulkan bahan, tetapi lokasi belum disetujui. Mereka ingin memasang segera agar foto laporan selesai.
 
 Pernyataan sementara yang jujur ialah …
 
-A. izin otomatis ada karena tujuan baik.
-B. seluruh proyek berhasil sebelum pemasangan.
-C. bahan siap, pemasangan menunggu lokasi yang disetujui.
-D. rak sudah aman dan digunakan semua orang.
+- **A.** izin otomatis ada karena tujuan baik.
+- **B.** seluruh proyek berhasil sebelum pemasangan.
+- **C.** bahan siap, pemasangan menunggu lokasi yang disetujui.
+- **D.** rak sudah aman dan digunakan semua orang.
 
 **Kunci: C.** Laporan perlu menjaga perbedaan rencana, persiapan, dan hasil terverifikasi.
 
-## 96. Sulit
+## 96. Sulit — ID 105705
 
 Sesudah uji coba aturan sampah, jumlah kantong tercampur turun dari 12 menjadi 8 pada dua hari. Namun, jumlah pengunjung hari kedua lebih sedikit dan ukuran kantong belum dibandingkan. Panitia hendak menyatakan proyek pasti mengurangi massa sampah sepertiga.
 
 Apa yang benar-benar didukung catatan?
 
-A. massa sampah pasti turun sepertiga.
-B. setiap orang menghasilkan sampah sama banyak.
-C. jumlah kantong tercampur yang tercatat turun.
-D. ukuran semua kantong pasti identik.
+- **A.** massa sampah pasti turun sepertiga.
+- **B.** setiap orang menghasilkan sampah sama banyak.
+- **C.** jumlah kantong tercampur yang tercatat turun.
+- **D.** ukuran semua kantong pasti identik.
 
 **Kunci: C.** Data memuat hitungan wadah, bukan massa atau kondisi setara.
 
-## 97. Sulit
+## 97. Sulit — ID 105706
 
 Sesudah uji coba aturan sampah, jumlah kantong tercampur turun dari 12 menjadi 8 pada dua hari. Namun, jumlah pengunjung hari kedua lebih sedikit dan ukuran kantong belum dibandingkan. Panitia hendak menyatakan proyek pasti mengurangi massa sampah sepertiga.
 
 Mengapa klaim dampak proyek belum pasti?
 
-A. Ada perubahan pengunjung dan ketidakjelasan ukuran kantong.
-B. Tidak ada angka yang dapat dibandingkan sama sekali.
-C. Semua pengukuran sampah selalu salah.
-D. Kantong tidak dapat diisi.
+- **A.** Ada perubahan pengunjung dan ketidakjelasan ukuran kantong.
+- **B.** Tidak ada angka yang dapat dibandingkan sama sekali.
+- **C.** Semua pengukuran sampah selalu salah.
+- **D.** Kantong tidak dapat diisi.
 
 **Kunci: A.** Faktor lain dapat menjelaskan sebagian perbedaan hasil.
 
-## 98. Sulit
+## 98. Sulit — ID 105707
 
 Sesudah uji coba aturan sampah, jumlah kantong tercampur turun dari 12 menjadi 8 pada dua hari. Namun, jumlah pengunjung hari kedua lebih sedikit dan ukuran kantong belum dibandingkan. Panitia hendak menyatakan proyek pasti mengurangi massa sampah sepertiga.
 
 Perbaikan pemantauan yang paling sesuai ialah …
 
-A. hapus catatan pengunjung.
-B. pilih hanya hari dengan sampah sedikit.
-C. ukur konsisten, catat pengunjung, dan ukur massa bila perlu.
-D. ubah angka agar sesuai target.
+- **A.** hapus catatan pengunjung.
+- **B.** pilih hanya hari dengan sampah sedikit.
+- **C.** ukur konsisten, catat pengunjung, dan ukur massa bila perlu.
+- **D.** ubah angka agar sesuai target.
 
 **Kunci: C.** Metode perlu mengukur besaran yang diklaim dan kondisi perbandingannya.
 
-## 99. Sulit
+## 99. Sulit — ID 105708
 
 Sesudah uji coba aturan sampah, jumlah kantong tercampur turun dari 12 menjadi 8 pada dua hari. Namun, jumlah pengunjung hari kedua lebih sedikit dan ukuran kantong belum dibandingkan. Panitia hendak menyatakan proyek pasti mengurangi massa sampah sepertiga.
 
 Bagaimana menyampaikan hasil tanpa menyembunyikan kemajuan?
 
-A. hanya pajang foto tanpa penjelasan.
-B. klaim tidak ada perubahan apa pun.
-C. nyatakan semua sebab sudah terbukti.
-D. laporkan penurunan hitungan dan batas interpretasinya.
+- **A.** hanya pajang foto tanpa penjelasan.
+- **B.** klaim tidak ada perubahan apa pun.
+- **C.** nyatakan semua sebab sudah terbukti.
+- **D.** laporkan penurunan hitungan dan batas interpretasinya.
 
 **Kunci: D.** Kemajuan teramati dapat dilaporkan sambil mengakui keterbatasan bukti.
 
-## 100. Sulit
+## 100. Sulit — ID 105709
 
 Sesudah uji coba aturan sampah, jumlah kantong tercampur turun dari 12 menjadi 8 pada dua hari. Namun, jumlah pengunjung hari kedua lebih sedikit dan ukuran kantong belum dibandingkan. Panitia hendak menyatakan proyek pasti mengurangi massa sampah sepertiga.
 
 Refleksi yang paling bertanggung jawab ialah …
 
-A. lanjutkan perbaikan dan uji dampak dengan data lebih sebanding.
-B. anggap kritik data menolak kepedulian lingkungan.
-C. ganti tujuan setelah melihat angka tanpa penjelasan.
-D. hentikan semua pencatatan karena hasil belum pasti.
+- **A.** lanjutkan perbaikan dan uji dampak dengan data lebih sebanding.
+- **B.** anggap kritik data menolak kepedulian lingkungan.
+- **C.** ganti tujuan setelah melihat angka tanpa penjelasan.
+- **D.** hentikan semua pencatatan karena hasil belum pasti.
 
 **Kunci: A.** Tanggung jawab proyek mencakup kemauan memperbaiki metode dan tindakan.

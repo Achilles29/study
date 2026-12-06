@@ -9,3 +9,13 @@
 7. Satu ilustrasi asli SVG/PNG digunakan pada4/11/31/64. Arsip halaman Balai Soka akhir2014/2019/2024 memperlihatkan sumur, perubahan jalan, dan perubahan fungsi; fakta kritis juga tersedia dalam teks. `sha256_images` menyimpan checksum PNG mentah. Bukan foto sejarah autentik.
 8. Pembangunan, penggunaan, peresmian, salinan, penemuan, dan unggahan dapat berbeda waktu. Foto di luar bingkai tidak menjadi bukti ketiadaan; sumber salinan tidak menambah saksi mandiri. Tidak memakai stereotip, mengarang sejarah kampung nyata, atau menganggap cerita langsung selalu lengkap.
 9. Status: siap diperiksa silang sebelum impor. Penulis tidak menulis database atau mengubah status paket lain.
+
+
+<!-- language-review-20261204-306 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 37 soal direvisi dan 63 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 2 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-306.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

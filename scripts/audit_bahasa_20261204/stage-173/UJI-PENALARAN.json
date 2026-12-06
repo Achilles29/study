@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: finite paper labels, truth tables, candidate enumeration and logical implications",
+  "plan_sha256": "2ce076325133a4315b31840f3b2066fc9124bfb91bf1e559e4eda4d5c34b0461",
+  "checks": [
+    {
+      "number": 61,
+      "id": 60762,
+      "key": "C",
+      "answer": "Hijau",
+      "reason": "[('H', 'M', 'B', 'K')]"
+    },
+    {
+      "number": 62,
+      "id": 60764,
+      "key": "D",
+      "answer": "Q",
+      "reason": "Truth counts P2,Q1,R2."
+    },
+    {
+      "number": 63,
+      "id": 60766,
+      "key": "C",
+      "answer": "Campuran merah dan biru",
+      "reason": "R cannot mix; observed red means R red-only. All labels wrong yields P blue-only,Q mixed."
+    },
+    {
+      "number": 64,
+      "id": 60768,
+      "key": "B",
+      "answer": "2 atau 3",
+      "reason": "[(2, 3, 1), (3, 1, 2)]"
+    },
+    {
+      "number": 65,
+      "id": 60770,
+      "key": "C",
+      "answer": "B",
+      "reason": "[(2, 1, 3), (3, 1, 2)]"
+    },
+    {
+      "number": 66,
+      "id": 60772,
+      "key": "A",
+      "answer": "4",
+      "reason": "[(4, 3)]"
+    },
+    {
+      "number": 67,
+      "id": 60774,
+      "key": "C",
+      "answer": "3",
+      "reason": "[3]"
+    },
+    {
+      "number": 68,
+      "id": 60776,
+      "key": "C",
+      "answer": "S",
+      "reason": "Nonstar ⇒ leaf; exact-one leaf/solid ⇒ dashed S."
+    },
+    {
+      "number": 69,
+      "id": 60778,
+      "key": "B",
+      "answer": "Z",
+      "reason": "['Z']"
+    },
+    {
+      "number": 70,
+      "id": 60780,
+      "key": "A",
+      "answer": "P tidak bergambar bintang.",
+      "reason": "Even is given; rejected under complete conjunction ⇒ no star."
+    },
+    {
+      "number": 71,
+      "id": 60782,
+      "key": "A",
+      "answer": "D",
+      "reason": "[(1, 3, 2, 4)]"
+    },
+    {
+      "number": 72,
+      "id": 60784,
+      "key": "D",
+      "answer": "3",
+      "reason": "[(4, 2, 3)]"
+    },
+    {
+      "number": 73,
+      "id": 60786,
+      "key": "D",
+      "answer": "3",
+      "reason": "[(4, 1, 2, 3)]"
+    },
+    {
+      "number": 74,
+      "id": 60788,
+      "key": "D",
+      "answer": "2, 4, 8",
+      "reason": "[2, 4, 8]"
+    },
+    {
+      "number": 75,
+      "id": 60790,
+      "key": "D",
+      "answer": "Belum pasti; biru atau hijau.",
+      "reason": "[('B', 'H', 'M'), ('H', 'B', 'M')]"
+    },
+    {
+      "number": 76,
+      "id": 60792,
+      "key": "C",
+      "answer": "persegi",
+      "reason": "R triangle; P circle; Q square."
+    },
+    {
+      "number": 77,
+      "id": 60794,
+      "key": "B",
+      "answer": "C terpilih pada teka-teki ini; pernyataan tentang teka-teki lain tidak didukung.",
+      "reason": "Exclusions apply only to this candidate set and puzzle."
+    },
+    {
+      "number": 78,
+      "id": 60796,
+      "key": "C",
+      "answer": "hasil itu bertentangan dengan gabungan daftar dan urutan",
+      "reason": "R must8; observed R5 contradicts constraints."
+    },
+    {
+      "number": 79,
+      "id": 60798,
+      "key": "A",
+      "answer": "R",
+      "reason": "Blue nonstar, one of two statements true."
+    },
+    {
+      "number": 80,
+      "id": 60800,
+      "key": "C",
+      "answer": "Tanya apakah huruf pertama A; jika ya, tanya apakah huruf kedua B.",
+      "reason": "Three printed motifs map to three different response patterns."
+    },
+    {
+      "number": 81,
+      "id": 60802,
+      "key": "D",
+      "answer": "3",
+      "reason": "[(5, 3, 1)]"
+    },
+    {
+      "number": 82,
+      "id": 60804,
+      "key": "B",
+      "answer": "Apakah bingkainya putus-putus.",
+      "reason": "Remaining R solid and S dashed, both leaves; border is discriminating attribute."
+    },
+    {
+      "number": 83,
+      "id": 60806,
+      "key": "B",
+      "answer": "Tidak; setiap bentuk dimiliki dua kartu.",
+      "reason": "Each shape maps to two printed card candidates."
+    },
+    {
+      "number": 84,
+      "id": 60808,
+      "key": "D",
+      "answer": "B 3 dan C 1",
+      "reason": "[(2, 3, 1)]"
+    },
+    {
+      "number": 85,
+      "id": 60810,
+      "key": "A",
+      "answer": "Q",
+      "reason": "Intersection of two candidate lists."
+    },
+    {
+      "number": 86,
+      "id": 60812,
+      "key": "D",
+      "answer": "Tidak ada penugasan yang memenuhi semua petunjuk.",
+      "reason": "R3 leaves 1/2, matches both or neither; exact-one impossible."
+    },
+    {
+      "number": 87,
+      "id": 60814,
+      "key": "D",
+      "answer": "1, 3, 7",
+      "reason": "[1, 3, 7]"
+    },
+    {
+      "number": 88,
+      "id": 60816,
+      "key": "D",
+      "answer": "4",
+      "reason": "[(1, 2, 3, 4), (2, 1, 3, 4)]"
+    },
+    {
+      "number": 89,
+      "id": 60818,
+      "key": "B",
+      "answer": "Tidak; label 4 tak boleh dipakai benda mana pun",
+      "reason": "No permitted 4; complete all-different assignment impossible."
+    },
+    {
+      "number": 90,
+      "id": 60820,
+      "key": "A",
+      "answer": "1 dan 5",
+      "reason": "[(1, 5)]"
+    },
+    {
+      "number": 91,
+      "id": 60822,
+      "key": "A",
+      "answer": "Bola",
+      "reason": "[('buku', 'bola', 'kotak')]"
+    },
+    {
+      "number": 92,
+      "id": 60824,
+      "key": "D",
+      "answer": "P tidak bergambar daun",
+      "reason": "Leaf ⇒ even; odd5 contradicts leaf."
+    },
+    {
+      "number": 93,
+      "id": 60826,
+      "key": "D",
+      "answer": "P bergambar bintang",
+      "reason": "Nonstar ⇒ odd; even8 contradicts nonstar."
+    },
+    {
+      "number": 94,
+      "id": 60828,
+      "key": "A",
+      "answer": "P atau Q",
+      "reason": "['P', 'Q']"
+    },
+    {
+      "number": 95,
+      "id": 60830,
+      "key": "A",
+      "answer": "Catatan S bertentangan dengan ketiga petunjuk awal.",
+      "reason": "Initial conjunction uniquely Q, S contradicts."
+    },
+    {
+      "number": 96,
+      "id": 60832,
+      "key": "D",
+      "answer": "A ganjil",
+      "reason": "[(2, 5), (3, 4)]"
+    },
+    {
+      "number": 97,
+      "id": 60834,
+      "key": "A",
+      "answer": "A–R, B–P, C–Q",
+      "reason": "Valid counterexample to A always Q."
+    },
+    {
+      "number": 98,
+      "id": 60836,
+      "key": "C",
+      "answer": "3",
+      "reason": "[(2, 4, 3, 1), (4, 2, 3, 1)]"
+    },
+    {
+      "number": 99,
+      "id": 60838,
+      "key": "B",
+      "answer": "P lebih kecil dari R",
+      "reason": "Transitive relation already follows neighboring constraints; other deletions allow more permutations."
+    },
+    {
+      "number": 100,
+      "id": 60840,
+      "key": "C",
+      "answer": "2",
+      "reason": "Two binary attributes distinguish all four printed drawings; one insufficient."
+    }
+  ]
+}

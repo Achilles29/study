@@ -1,5 +1,5 @@
 <?php
-if(PHP_SAPI!=='cli'||$argc!==3||!in_array($argv[1],['check','apply'],true)||!preg_match('/\A[0-9]{2}\z/',$argv[2]))throw new RuntimeException('Expected check|apply stage');
+if(PHP_SAPI!=='cli'||$argc!==3||!in_array($argv[1],['check','apply'],true)||!preg_match('/\A(?:0[1-9]|[1-9][0-9]{1,2})\z/',$argv[2]))throw new RuntimeException('Expected check|apply stage');
 $mode=$argv[1];$stage=$argv[2];$root=dirname(__DIR__,2);
 $settings=parse_ini_file('/etc/projectpintar/environment.conf',false,INI_SCANNER_RAW);$env=$settings['env'];
 if(($env['DB_DATABASE']??'')!=='db_study')throw new RuntimeException('Wrong database');

@@ -1,0 +1,48 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "dbf463006ee5e05be88386e491708c92378b9145b28f0b6eca259852ab037e0d",
+  "questions_read": 100,
+  "questions_reauthored": 39,
+  "questions_retained": 61,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "8a03e869acb9405ad9ff478694a5d118e0a233e6422f04a95b457e224d5d4557",
+  "findings": "Read all100; 39 revised,61 retained individually. Correct spacing in #50/60/85/89/92/97/98, slash notation #4/17, complementary halves #16, equal area #32/96, different whole #48/67/85, overlapping marks #61/62/72, uneven parts #74/97, explicit four halvings #91. Natural paper and counters for many revised contexts; preserve sound original math. Five diagrams, exact fraction arithmetic and equivalence checks all100 including difficult mixed conditions and change of whole. All100 shared SD4 math03 scoped IDs preserved.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      9,
+      26,
+      61,
+      74,
+      97
+    ],
+    "new_source_count": 5,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "7f34dd1e8adc90130a3d37cd4951c6de3bd209f115bb1d9902fe8ce78bea0c10",
+    "media_native_sha256": "006cf19c562ad3119cf69e99fbc70ec241e20fcfed6fb8bb8c99a74217080b00",
+    "media_design_sha256": "c6d3ee4ae81a6dd0febf223b6dec9bf0f67ea828c1fa3d942527e5187cafcd86",
+    "visual_review": "2x4 grid half; five sectors equal72 degrees 3 blue; 3x4 overlap top row/left column; before-after 3x3 subdivisions preserve area; proportional strip1,1,2,2 cm. All inspected, native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/matematika.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33608/",
+    "guide_read": "Fase B grade3 semester1 unit4, original RESEARCH and prior official Math2025; unit fractions, same denominator, equivalence, advanced reasoning via partition and counting. No formal different-denominator procedure required; shared SD4 fractions competency."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 identify unit fractions and compare;30 count, subdivide, compare equal whole;40 region union, unlike-sized pieces, multiple divisions, changed wholes, ratios and hypotheses using concrete counts",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing IDs reviewed;100 shared extra export rows synchronized without double-counting.",
+    "39 revised,61 retained; five new images.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

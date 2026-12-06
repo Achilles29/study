@@ -1,1107 +1,1163 @@
-## 1. Mudah
+# Sebab akibat dan penjelasan lain — revisi bahasa 4 Desember 2026
 
-Lantai dekat jendela basah setelah hujan. Selain air hujan masuk, dugaan lain yang masuk akal untuk diperiksa ialah ...
+Pilihan ganda ini melatih membedakan dugaan, pengamatan, perubahan kondisi, faktor lain dan batas kesimpulan sebab-akibat. Diagram dan data adalah model kertas rekaan, bukan hasil uji alat atau petunjuk eksperimen fisik.
 
-A. semua lantai selalu basah setiap pagi
-B. ada air tumpah dari wadah di dekatnya
-C. warna jendela pasti mengubah lantai menjadi air
-D. lantai pasti belum pernah dibersihkan
+## 1. Mudah — ID 61242
 
-**Kunci: B.** Air tumpah dapat membuat lantai basah juga. Itu baru dugaan yang perlu diperiksa, bukan tuduhan pasti terhadap seseorang.
+Dalam cerita bergambar, halaman pertama mempunyai empat bintang, tetapi halaman kedua hanya tiga. Rani menduga satu bintang terhapus dari gambar. Dugaan lain yang masuk akal adalah ...
 
-## 2. Mudah
+- **A.** Semua gambar harus selalu punya empat bintang.
+- **B.** Halaman kedua memang dibuat dengan tiga bintang sejak awal.
+- **C.** Empat bintang pasti sama dengan tiga.
+- **D.** Jumlah bintang ditentukan oleh warna judul saja.
 
-Mobil mainan berhenti. Guru mengusulkan memeriksa apakah rodanya tersangkut. Usulan itu merupakan ...
+**Kunci: B.** Dua gambar yang berbeda jumlahnya belum membuktikan riwayat perubahan. Perlu mengetahui cara keduanya dibuat.
 
-A. dugaan penyebab yang bisa diperiksa
-B. kesimpulan semua mobil rusak
-C. bukti bahwa roda pasti rusak
-D. larangan menggunakan semua mainan
+## 2. Mudah — ID 61244
 
-**Kunci: A.** Roda tersangkut salah satu penjelasan yang dapat diuji dengan melihat bagian roda. Usulan belum membuktikan itulah sebab berhentinya.
+Pada kartu latihan, satu garis tampak kabur. Dito menduga gambar asli memang kabur. Dugaan ini ...
 
-## 3. Mudah
+- **A.** Masih perlu diperiksa dengan melihat gambar asli.
+- **B.** Sudah membuktikan semua cetakan kabur.
+- **C.** Merupakan hasil pengukuran panjang.
+- **D.** Membuktikan warna kartu salah.
 
-Dua kertas ukurannya sama hendak dibandingkan lama jatuhnya. Jika ingin menguji pengaruh lipatan, yang sengaja dibedakan ialah ...
+**Kunci: A.** Dugaan tentang asal gambar belum menjadi fakta tanpa bukti dari sumbernya.
 
-A. nama anak sekaligus panjang penggaris
-B. waktu pengamatan tanpa mencatat lipatan
-C. bentuk lipatan kertas
-D. tinggi pelepasan sekaligus bahan kertas
+## 3. Mudah — ID 61246
 
-**Kunci: C.** Pertanyaan tentang lipatan meminta lipatan yang dibedakan. Faktor lain dijaga sedapat mungkin sama agar hasil lebih mudah ditafsirkan.
+Dua kartu memperlihatkan judul yang sama. Kartu A menggunakan huruf kecil, B huruf besar. Ukuran dan warna kertas sama. Hal apa yang sengaja dibedakan?
 
-## 4. Mudah
+- **A.** Warna kertas
+- **B.** Isi judul
+- **C.** Ukuran huruf judul
+- **D.** Jumlah kartu
 
-Satu es batu tampak mengecil selama diletakkan guru di ruang kelas. Catatan pengamatan yang tepat ialah ...
+**Kunci: C.** Perbedaan yang disebut ialah ukuran huruf. Judul dan kertas sama menurut keterangan.
 
-A. seluruh air di dunia selalu beku
-B. es pasti menghilang karena warna mangkuk
-C. guru tidak pernah memakai es
-D. ukuran es yang terlihat berkurang
+## 4. Mudah — ID 61248
 
-**Kunci: D.** Pengamatan menyatakan apa yang terlihat, yaitu ukurannya berkurang. Penjelasan penyebab memerlukan informasi tambahan, bukan sekadar dugaan tentang warna wadah.
+Guru memperlihatkan dua foto es yang sama pada waktu berbeda. Foto kedua menunjukkan es tampak lebih kecil. Catatan mana hanya menyatakan hasil yang terlihat?
 
-## 5. Mudah
+- **A.** Es mengecil karena warna wadah.
+- **B.** Semua es mengecil dengan jumlah sama.
+- **C.** Ukuran wadah pasti berubah.
+- **D.** Es tampak lebih kecil pada foto kedua.
 
-Bel berbunyi, lalu murid masuk kelas mengikuti jadwal. Urutan yang diamati ialah ...
+**Kunci: D.** Foto mendukung pengamatan ukuran tampak, belum menunjukkan penyebab atau perubahan alat.
 
-A. bel dan murid tidak pernah ada
-B. bel berbunyi sebelum murid masuk
-C. murid pasti masuk sebelum bel
-D. semua suara pasti menyuruh masuk kelas
+## 5. Mudah — ID 61250
 
-**Kunci: B.** Catatan hanya memberi urutan bel lalu murid masuk. Aturan jadwal di konteks ini relevan, tetapi tidak membuat setiap bunyi di mana pun bermakna masuk kelas.
+Dalam cerita, gambar awan muncul sebelum gambar bunga. Apa yang dapat dipastikan dari urutan itu?
 
-## 6. Mudah
+- **A.** Awan pasti menyebabkan bunga tergambar.
+- **B.** Gambar awan mendahului gambar bunga.
+- **C.** Bunga menyebabkan awan tergambar lebih awal.
+- **D.** Awan dan bunga pasti digambar bersamaan.
 
-Dua pita berbeda panjang dipakai untuk menguji apakah panjang memengaruhi waktu gerak mainan. Jenis pita yang dipakai sebaiknya ...
+**Kunci: B.** Urutan panel memberi informasi sebelum dan sesudah. Penyebab pembuatan gambar tidak diketahui.
 
-A. selalu berbeda bahan dan panjang sekaligus
-B. dipilih dari warna favorit tanpa ukuran
-C. tidak dicatat sama sekali
-D. sama bahannya, dengan panjang yang berbeda
+## 6. Mudah — ID 61252
 
-**Kunci: D.** Jika panjang yang hendak dibandingkan, bahan sama membantu mengurangi penjelasan lain. Hasil yang diukur juga perlu ditentukan dengan jelas.
+Guru ingin menilai apakah ukuran huruf memengaruhi kemudahan membaca judul. Dua kartu memiliki ukuran huruf berbeda. Agar dibandingkan, isi judulnya sebaiknya ...
 
-## 7. Mudah
+- **A.** Satu kata dan satu paragraf
+- **B.** Berbeda bahasa
+- **C.** Salah satu tanpa judul
+- **D.** Sama
 
-Lampu senter tidak menyala. Sebelum menyatakan lampu pasti rusak, hal yang dapat diperiksa bersama orang dewasa ialah ...
+**Kunci: D.** Isi judul sama menjaga agar perbedaan isi bukan penjelasan lain.
 
-A. apakah hari ini selalu libur
-B. apakah semua buku memiliki halaman
-C. apakah warna dinding berubah menjadi biru
-D. apakah sakelarnya sudah pada posisi menyala
+## 7. Mudah — ID 61254
 
-**Kunci: D.** Posisi sakelar berkaitan dengan kerja senter dan aman diperiksa pada alat mainan yang sesuai. Tidak menyala belum selalu berarti bagian lampunya rusak.
+Judul pada sebuah gambar tidak terbaca jelas. Sebelum mengatakan tintanya terlalu pucat, apa hal lain yang mungkin diperiksa?
 
-## 8. Mudah
+- **A.** Jumlah halaman buku lain
+- **B.** Nama pembuat bingkai
+- **C.** Waktu istirahat kelas
+- **D.** Ukuran huruf pada gambar
 
-Rani berkata tanaman layu pasti karena tidak disiram. Apa tanggapan yang tepat sebelum mengecek kondisinya?
+**Kunci: D.** Huruf terlalu kecil juga dapat membuat judul sulit terbaca. Ini calon penjelasan, bukan kesimpulan pasti.
 
-A. cukup menebak tanpa melihat tanaman
-B. itu salah satu dugaan; periksa air dan kondisi lain
-C. pasti benar pada semua tanaman
-D. pasti salah karena air tak berkaitan dengan tanaman
+## 8. Mudah — ID 61256
 
-**Kunci: B.** Layu dapat mempunyai lebih dari satu penjelasan. Pemeriksaan kondisi membantu memilih dugaan, bukan memutuskan dari satu kata atau dugaan awal saja.
+Rani melihat gambar tanaman layu dalam sebuah cerita. Ia berkata, “Mungkin tanaman itu kekurangan air.” Apa arti kata mungkin?
 
-## 9. Mudah
+- **A.** Semua tanaman layu pasti kekurangan air.
+- **B.** Ini dugaan yang belum dibuktikan.
+- **C.** Gambar menunjukkan jumlah air dengan pasti.
+- **D.** Dugaan sudah sama dengan hasil pengamatan.
 
-Guru mencatat jarak mobil mainan setelah dilepas pada lintasan. Angka yang dicatat adalah ...
+**Kunci: B.** Gambar layu saja tidak menetapkan satu penyebab. Keterangan cerita atau bukti lain diperlukan.
 
-A. selera guru terhadap mobil
-B. nama penyebab yang pasti
-C. jaminan semua mobil selalu sama
-D. hasil yang diamati
+## 9. Mudah — ID 61258
 
-**Kunci: D.** Jarak tempuh merupakan hasil pengamatan percobaan. Hasil itu dapat dibandingkan, tetapi angka sendiri belum menjelaskan semua penyebabnya.
+Pada dua versi kartu warna, tiga teman menghitung banyak simbol yang dapat mereka kenali. Angka yang mereka tulis merupakan ...
 
-## 10. Mudah
+- **A.** Warna favorit semua teman
+- **B.** Sebab yang sudah pasti
+- **C.** Jumlah seluruh kartu di sekolah
+- **D.** Hasil pengamatan pada kartu itu
 
-Dua percobaan akan membandingkan ukuran baling-baling kertas. Mengapa ketinggian pelepasannya dibuat sama?
+**Kunci: D.** Jumlah simbol yang dikenali adalah hasil yang diamati, bukan otomatis penjelasan penyebabnya.
 
-A. agar ukuran baling-baling tidak perlu dicatat
-B. agar semua hasil otomatis benar
-C. agar beda tinggi tidak menjadi penjelasan lain
-D. agar kedua kertas pasti mendarat bersamaan
+## 10. Mudah — ID 61260
 
-**Kunci: C.** Tinggi pelepasan dapat memengaruhi perjalanan jatuh. Menyamakan kondisi itu membantu memusatkan perbandingan pada ukuran baling-baling, tanpa menjamin hasil tertentu.
+Nina membandingkan dua ilustrasi yang hanya berbeda warna bingkai. Untuk mengetahui pengaruh warna bingkai, judul dan gambar utama sengaja dibuat sama. Mengapa?
 
-## 11. Mudah
+- **A.** Agar hasil pilihan harus sama.
+- **B.** Agar warna bingkai tidak perlu dicatat.
+- **C.** Agar perbedaan judul dan gambar utama tidak mengaburkan perbandingan.
+- **D.** Agar setiap orang selalu memilih warna yang sama.
 
-Kotak tertutup terdengar berderak saat digoyang guru. Anak menebak isinya batu kecil. Sebelum kotak dibuka, tebakan itu ...
+**Kunci: C.** Kondisi lain yang sama membuat perbandingan lebih terarah pada unsur yang diubah, tanpa menjamin hasil.
 
-A. belum pasti karena benda lain juga bisa berbunyi
-B. pasti benar karena semua bunyi berasal dari batu
-C. tidak boleh diubah walaupun nanti berbeda
-D. membuktikan kotaknya kosong
+## 11. Mudah — ID 61262
 
-**Kunci: A.** Bunyi berderak tidak mengenali satu benda secara unik. Membuka kotak oleh guru memberi pengamatan tambahan untuk menguji tebakan.
+Satu sketsa menunjukkan bentuk bulat sebagian tertutup. Edo menebaknya sebagai gambar apel. Sebelum bagian lain terlihat, apakah tebakan itu pasti benar?
 
-## 12. Mudah
+- **A.** Belum, bagian gambar lain belum diketahui.
+- **B.** Ya, semua bentuk bulat adalah apel.
+- **C.** Ya, karena Edo sudah memilih.
+- **D.** Tidak, gambar bulat tidak pernah apel.
 
-Dua anak menarik mainan yang sama dengan tali. Untuk membandingkan panjang tali, bagian yang sengaja diubah ialah ...
+**Kunci: A.** Bentuk yang tampak dapat cocok dengan lebih dari satu gambar. Tebakan belum merupakan kepastian.
 
-A. panjang tali
-B. nama pemilik penggaris
-C. jumlah seluruh murid sekolah
-D. jenis mainan dan lantai sekaligus
+## 12. Mudah — ID 61264
 
-**Kunci: A.** Pertanyaan uji menentukan apa yang dibedakan. Jenis mainan dan kondisi lintasan dijaga agar tidak mengaburkan perbandingan panjang tali.
+Dua contoh tulisan akan dibandingkan untuk pertanyaan “Apakah jenis huruf memengaruhi keterbacaan?” Ciri apa yang memang ingin dibandingkan?
 
-## 13. Mudah
+- **A.** Jenis huruf
+- **B.** Warna sampul
+- **C.** Nama pembuat
+- **D.** Jumlah halaman
 
-Saat kipas mainan dinyalakan, pita bergerak. Saat kipas dimatikan, pita berhenti. Pengamatan itu ...
+**Kunci: A.** Pertanyaan menentukan unsur yang sedang dipelajari, yaitu jenis huruf.
 
-A. membuktikan semua pita di mana pun hanya bergerak oleh kipas
-B. tidak mencatat perubahan apa pun
-C. mendukung dugaan hembusan kipas terkait gerak pita pada uji itu
-D. membuktikan warna pita penyebab kipas berputar
+## 13. Mudah — ID 61266
 
-**Kunci: C.** Gerak pita berubah bersama nyala kipas dalam uji yang disebut. Itu mendukung dugaan di konteks tersebut, tanpa menyatakan semua gerak pita di mana pun mempunyai sebab tunggal sama.
+Dalam gambar cerita, seorang tokoh menutup bukunya setelah membaca. Apa yang sudah pasti dari dua panel?
 
-## 14. Mudah
+- **A.** Semua tokoh menutup buku karena alasan yang sama.
+- **B.** Tokoh pasti merasa bosan.
+- **C.** Panel membaca mendahului penutupan buku.
+- **D.** Judul buku menyebabkan tokoh membaca lebih cepat.
+
+**Kunci: C.** Panel memperlihatkan urutan tindakan. Alasan tokoh tidak diketahui dari urutan saja.
+
+## 14. Mudah — ID 61268
 
 Raka selalu memakai topi merah saat latihan. Hari ini ia menang lomba. Apakah kemenangan itu sudah membuktikan topi merah penyebabnya?
 
-A. Tidak; berarti latihan pasti tidak berguna
-B. Sudah; tak perlu mengetahui latihannya
-C. Belum; latihan dan faktor lain juga mungkin berpengaruh
-D. Sudah; semua benda merah menyebabkan menang
+- **A.** Tidak; berarti latihan pasti tidak berguna
+- **B.** Sudah; tak perlu mengetahui latihannya
+- **C.** Belum; latihan dan faktor lain juga mungkin berpengaruh
+- **D.** Sudah; semua benda merah menyebabkan menang
 
 **Kunci: C.** Satu kemenangan saat memakai topi belum memisahkan pengaruh topi dari latihan dan kondisi lomba. Kesamaan waktu bukan bukti penyebab tunggal.
 
-## 15. Mudah
+## 15. Mudah — ID 61270
 
-Anak ingin membandingkan bahan kain untuk menyerap air. Yang perlu diamati ialah ...
+Guru ingin mengetahui apakah pembaca mengenali lebih banyak simbol pada dua kartu bergambar. Apa yang perlu dicatat sebagai hasil?
 
-A. siapa yang paling cepat menebak tanpa uji
-B. nama toko saja
-C. banyak air yang terserap pada cara uji yang sama
-D. panjang nama warna favorit
+- **A.** Warna meja guru
+- **B.** Nama pemilik kartu
+- **C.** Banyak simbol yang dikenali pada masing-masing kartu
+- **D.** Jumlah huruf judul.
 
-**Kunci: C.** Hasil harus berhubungan dengan pertanyaan daya serap. Jumlah air terserap memberi ukuran yang dapat dibandingkan bila caranya sama.
+**Kunci: C.** Hasil harus sesuai pertanyaan, yaitu jumlah simbol yang dapat dikenali, bukan ciri lain yang tak berkaitan.
 
-## 16. Mudah
+## 16. Mudah — ID 61272
 
-Pintu sulit ditutup; sebuah balok terlihat di celah pintu. Pemeriksaan awal yang sesuai ialah ...
+Teks pada satu kartu tidak terlihat karena tertutup gambar hias. Apa catatan yang paling sesuai dengan pengamatan?
 
-A. minta guru menyingkirkan balok lalu mencoba pintu lagi
-B. langsung menyalahkan semua engsel tanpa melihat
-C. mengganti warna buku di rak
-D. menyatakan semua pintu tidak bisa ditutup
+- **A.** Sebagian teks tertutup oleh gambar hias.
+- **B.** Seluruh buku pasti kosong.
+- **C.** Warna gambar menyebabkan semua huruf hilang.
+- **D.** Pembaca tidak pernah dapat mengenali judul.
 
-**Kunci: A.** Balok yang tampak memberi dugaan yang masuk akal. Menyingkirkannya dengan aman lalu mencoba ulang memeriksa apakah hambatan itu menjelaskan kejadian.
+**Kunci: A.** Bukti visual menunjukkan bagian teks tertutup, bukan penyebab seluruh masalah keterbacaan.
 
-## 17. Mudah
+## 17. Mudah — ID 61274
 
-Pada satu percobaan, kedua pot menerima air berbeda dan ditempatkan di tempat berbeda cahaya. Mengapa belum mudah memilih air sebagai satu-satunya penyebab beda hasil?
 
-A. karena air dan cahaya sama-sama berubah
-B. karena semua percobaan harus tanpa catatan
-C. karena dua pot pasti selalu sama
-D. karena tanaman tidak bisa diamati
 
-**Kunci: A.** Dua kondisi berubah bersama sehingga beda hasil mungkin berkaitan dengan salah satu atau keduanya. Perbandingan berikut sebaiknya memisahkan kondisi yang hendak diuji.
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-017.png)
 
-## 18. Mudah
+ Pada versi A, judul berwarna hitam dan hurufnya kecil. Versi B memakai judul biru dan huruf besar. Versi B lebih mudah dikenali oleh pengamat. Mengapa belum dapat memastikan bahwa warna saja penyebabnya?
+
+- **A.** Warna dan ukuran huruf berubah bersama.
+- **B.** Kedua kartu sama persis.
+- **C.** Ukuran huruf tidak pernah dapat dibandingkan.
+- **D.** Hasil keterbacaan pasti salah.
+
+**Kunci: A.** Dua faktor berbeda. Perbedaan hasil bisa berkaitan dengan salah satu atau keduanya.
+
+## 18. Mudah — ID 61276
 
 Jika hasil percobaan tidak cocok dengan tebakan awal, apa yang sebaiknya dilakukan?
 
-A. catat hasil sebenarnya dan tinjau dugaan
-B. nyatakan alat selalu benar tanpa memeriksa
-C. ubah angka agar cocok dengan tebakan
-D. hapus semua hasil yang berbeda
+- **A.** catat hasil sebenarnya dan tinjau dugaan
+- **B.** nyatakan alat selalu benar tanpa memeriksa
+- **C.** ubah angka agar cocok dengan tebakan
+- **D.** hapus semua hasil yang berbeda
 
 **Kunci: A.** Hasil yang jujur dapat memperbaiki dugaan atau menunjukkan perlunya memeriksa cara uji. Mengganti data agar sesuai harapan menghilangkan manfaat percobaan.
 
-## 19. Mudah
+## 19. Mudah — ID 61278
 
-Meja lebih bersih setelah dilap. Untuk mengetahui perubahan yang dicatat, informasi yang berguna ialah ...
+Rani memperbaiki sebuah poster dan ingin mengetahui berapa salah ejaan yang berkurang. Catatan mana diperlukan?
 
-A. nama seluruh murid yang tidak hadir
-B. keadaan meja sebelum dan sesudah dilap
-C. warna sampul buku di rumah
-D. jumlah huruf nama hari saja
+- **A.** Warna poster favorit
+- **B.** Jumlah salah ejaan sebelum dan sesudah revisi
+- **C.** Banyak nama anggota kelompok
+- **D.** Jumlah gambar pada buku lain
 
-**Kunci: B.** Membandingkan keadaan sebelum dan sesudah memperlihatkan perubahan meja. Catatan itu lebih relevan daripada informasi yang tidak berhubungan dengan permukaannya.
+**Kunci: B.** Kedua angka diperlukan untuk menghitung berapa kesalahan berkurang.
 
-## 20. Mudah
+## 20. Mudah — ID 61280
 
-Roda mainan semula terhalang kertas lalu kembali berputar setelah kertas diambil. Pengamatan mana yang ditulis tanpa berlebihan?
+Awalnya judul kartu sulit dikenali. Pada versi baru, bagian yang tertutup tidak lagi tertutup, dan pengamat mencatat judul terbaca. Pernyataan mana sesuai bukti?
 
-A. semua roda di dunia selalu terhalang kertas
-B. pada uji ini roda berputar lagi sesudah penghalang diambil
-C. warna kertas pasti penyebab semua gerakan
-D. tidak ada mainan yang dapat rusak
+- **A.** Semua kartu di dunia akan terbaca jika dihias.
+- **B.** Pengamat dapat membaca judul versi baru.
+- **C.** Semua huruf lama pasti salah.
+- **D.** Warna judul menyebabkan setiap pembaca memilih kartu.
 
-**Kunci: B.** Catatan sesuai kejadian yang dilihat. Pengamatan satu mainan tidak memberi jaminan tentang setiap roda atau semua kemungkinan kerusakan.
+**Kunci: B.** Pengamatan berlaku pada dua versi kartu yang dibahas, bukan seluruh kartu atau seluruh pembaca.
 
-## 21. Mudah
+## 21. Mudah — ID 61282
 
-Buku jatuh tepat setelah suara ketukan terdengar. Sebelum menyatakan ketukan menyebabkannya, apa yang berguna diperiksa?
+Gambar baru mendapat lebih banyak tanggapan setelah judulnya diganti. Namun ilustrasi pada gambar juga diganti. Mengapa judul belum terbukti menjadi satu-satunya sebab?
 
-A. apakah semua suara selalu menjatuhkan benda
-B. apakah nama buku memiliki huruf b
-C. apakah meja tersenggol atau buku berada dekat tepi
-D. apakah semua buku harus bersampul sama
+- **A.** Jumlah tanggapan tidak dapat dicatat.
+- **B.** Judul dan ilustrasi sama persis.
+- **C.** Perubahan ilustrasi merupakan penjelasan lain.
+- **D.** Semua orang pasti menyukai judul yang sama.
 
-**Kunci: C.** Meja tersenggol atau posisi di tepi dapat memberi penjelasan lain. Hubungan waktu saja belum cukup memilih sebab yang tepat.
+**Kunci: C.** Dua unsur berubah bersama. Tanggapan dapat terkait judul, ilustrasi, atau keduanya.
 
-## 22. Mudah
+## 22. Mudah — ID 61284
 
-Untuk membandingkan jarak dua mobil mainan, tempat mulai pengukuran sebaiknya ...
+Dua kelompok menghitung banyak petak pada gambar yang sama. Kelompok A menghitung semua petak, B hanya petak berwarna. Mengapa hasil berbeda?
 
-A. berpindah tanpa dicatat pada tiap mobil
-B. dihapus sebelum mengukur
-C. ditandai jelas dengan cara yang sama
-D. ditentukan sesudah memilih pemenang
+- **A.** Banyak petak gambar pasti berubah.
+- **B.** Salah satu kelompok tidak melihat gambar.
+- **C.** Cara penghitungan berbeda.
+- **D.** Warna meja menyebabkan selisih.
 
-**Kunci: C.** Tanda awal yang sama membuat angka jarak sebanding. Jika titik mulai berbeda tanpa dicatat, selisih angka dapat berasal dari cara ukur.
+**Kunci: C.** Perbedaan aturan hitung dapat menghasilkan angka berbeda walaupun gambar sama.
 
-## 23. Mudah
+## 23. Mudah — ID 61286
 
-Seorang anak berkata “mungkin air berasal dari botol bocor”. Kata “mungkin” pada kalimat itu menunjukkan ...
+Bimo berkata, “Mungkin gambar ini sulit dibaca karena hurufnya kecil.” Apa yang perlu dicatat sebagai dugaan?
 
-A. tidak perlu melakukan pengamatan
-B. bukti akhir yang tidak boleh berubah
-C. penjelasan yang masih perlu diperiksa
-D. semua botol pasti bocor
+- **A.** Semua pembaca pasti melihat huruf dengan cara sama.
+- **B.** Judul sudah terbukti tidak mempunyai huruf.
+- **C.** Ukuran huruf mungkin terkait keterbacaan.
+- **D.** Semua gambar berukuran kecil pasti sulit dibaca.
 
-**Kunci: C.** Kemungkinan adalah calon penjelasan. Memeriksa botol dan jejak air dapat memperkuat atau melemahkannya.
+**Kunci: C.** Kalimat mungkin menunjukkan calon penjelasan yang perlu bukti, bukan aturan pasti untuk semua gambar.
 
-## 24. Mudah
+## 24. Mudah — ID 61288
 
-Dua layang-layang kertas diuji oleh guru. Jika bentuknya yang ingin dibandingkan, apa yang sebaiknya sama?
+Guru ingin membandingkan bentuk simbol pada dua kartu. Bentuknya sengaja berbeda. Agar perbandingan tentang bentuk lebih jelas, ciri apa yang sebaiknya tetap sama?
 
-A. bahan dan ukuran bidang kertas awal sesuai rancangan
-B. semua nama anak pembuatnya
-C. bentuknya sekaligus bahan selalu berbeda
-D. warna langit pada gambar catatan
+- **A.** Ukuran dan warna simbol
+- **B.** Bentuk simbol yang diuji
+- **C.** Jumlah simbol yang dikenali harus sama
+- **D.** Jawaban pengamat harus dipilih lebih dahulu
 
-**Kunci: A.** Menjaga bahan serta ukuran awal membantu membandingkan bentuk. Tugas ini tentang rancangan uji, bukan menjamin bentuk mana selalu lebih baik.
+**Kunci: A.** Ciri lain yang sama membantu membatasi perbedaan pada bentuk. Hasil tetap diamati, bukan ditentukan sebelumnya.
 
-## 25. Mudah
+## 25. Mudah — ID 61290
 
-Pena tidak meninggalkan tinta. Selain tinta habis, dugaan lain yang bisa diperiksa ialah ...
+Satu gambar tampak lebih gelap daripada gambar pembanding. Selain warna asli yang gelap, dugaan lain ialah ...
 
-A. ujung pena masih tertutup pelindung
-B. seluruh kertas di dunia pasti hilang
-C. semua benda biru tidak dapat menulis
-D. nama pena terlalu panjang
+- **A.** Foto kedua diambil dengan pencahayaan berbeda.
+- **B.** Jumlah sudut gambar berubah.
+- **C.** Judul gambar menghapus semua warna.
+- **D.** Banyak gambar pada buku pasti berkurang.
 
-**Kunci: A.** Pelindung pada ujung dapat menghalangi pena menyentuh kertas. Ini calon penjelasan yang dapat dilihat sebelum menyimpulkan isi tinta habis.
+**Kunci: A.** Tampilan foto dapat berbeda karena pencahayaan. Foto saja belum cukup membedakan warna asli dari kondisi foto.
 
-## 26. Mudah
+## 26. Mudah — ID 61292
 
-Mengapa percobaan sederhana sering dicoba ulang dengan cara yang sama?
+Dua kali pengamatan gambar menghasilkan jumlah simbol yang sama. Mengapa guru dapat meminta anak menghitung lagi?
 
-A. untuk menjamin tidak pernah ada kesalahan
-B. untuk melihat apakah pola hasil muncul lagi
-C. agar semua hasil berbeda dibuang
-D. agar boleh memilih hasil favorit saja
+- **A.** Untuk menjamin semua hasil pasti salah.
+- **B.** Untuk memeriksa apakah hasil yang sama muncul kembali.
+- **C.** Untuk memilih angka yang paling disukai.
+- **D.** Untuk mengubah jumlah gambar tanpa catatan.
 
-**Kunci: B.** Pengulangan membantu memeriksa kestabilan hasil dan menemukan keanehan. Ulangan tidak menjamin alat atau pencatatan pasti bebas kesalahan.
+**Kunci: B.** Pengamatan ulang dapat membantu memeriksa ketelitian, tetapi bukan jaminan bahwa seluruh pencatatan bebas kesalahan.
 
-## 27. Mudah
+## 27. Mudah — ID 61294
 
-Kertas tersobek sesudah ditarik terlalu kuat. Guru meminta anak mencatat bahan kertas dan cara menarik. Catatan itu membantu ...
+Dua versi poster mendapat penilaian keterbacaan berbeda. Guru mencatat ukuran huruf dan warna teks pada masing-masing versi. Apa manfaat catatan itu?
 
-A. menyimpulkan warna meja satu-satunya sebab
-B. mengganti data dengan tebakan
-C. menetapkan semua kertas sama kuat
-D. memeriksa kondisi yang berkaitan dengan sobekan
+- **A.** Membuktikan semua poster harus berwarna sama.
+- **B.** Menggantikan semua pengamatan hasil.
+- **C.** Memastikan ukuran huruf pasti penyebab tunggal.
+- **D.** Membantu meninjau kondisi yang mungkin berkaitan dengan hasil.
 
-**Kunci: D.** Bahan dan cara menarik dapat memberi penjelasan tentang hasil. Mencatat kondisi membuat dugaan dapat ditinjau, bukan mengandalkan kesimpulan umum tanpa data.
+**Kunci: D.** Kondisi yang dicatat membantu menilai beberapa kemungkinan penjelasan.
 
-## 28. Mudah
+## 28. Mudah — ID 61296
 
-Anak ingin tahu apakah permukaan lintasan memengaruhi jarak mobil. Yang dibandingkan sebaiknya ...
+Tio ingin membandingkan kemudahan mengenali simbol merah dan biru. Pasangan kartu mana lebih sesuai dengan pertanyaan warna?
 
-A. mobil sama pada dua permukaan dengan cara pelepasan sama
-B. warna catatan sebelum mengukur
-C. dua mobil berbeda di lantai berbeda dengan dorongan berbeda
-D. nama dua mobil tanpa mencobanya
+- **A.** Bentuk dan ukuran sama, warna berbeda.
+- **B.** Bentuk dan warna berbeda.
+- **C.** Ukuran dan warna sama, bentuk berbeda.
+- **D.** Bentuk, ukuran dan warna sama.
 
-**Kunci: A.** Mengubah jenis permukaan sambil menjaga mobil dan pelepasan membantu menguji pertanyaan itu. Mengubah semuanya sekaligus menyulitkan pemilihan penjelasan.
+**Kunci: A.** Pasangan pertama membedakan warna tanpa mengubah bentuk dan ukuran yang disebut.
 
-## 29. Mudah
+## 29. Mudah — ID 61298
 
 Ketika pengamatan belum cukup membedakan dua dugaan, pernyataan yang jujur ialah ...
 
-A. dugaan dengan kalimat terpanjang pasti benar
-B. pilih dugaan yang disebut lebih dahulu pasti
-C. kedua dugaan pasti salah
-D. belum dapat memilih; perlu bukti pembeda
+- **A.** dugaan dengan kalimat terpanjang pasti benar
+- **B.** pilih dugaan yang disebut lebih dahulu pasti
+- **C.** kedua dugaan pasti salah
+- **D.** belum dapat memilih; perlu bukti pembeda
 
 **Kunci: D.** Kekurangan informasi tidak membuat satu dugaan otomatis benar atau keduanya salah. Cari pengamatan yang diperkirakan berbeda menurut dua dugaan.
 
-## 30. Mudah
+## 30. Mudah — ID 61300
 
-Guru menguji pesawat kertas dan mencatat jarak pada tiga lemparan. Untuk membandingkan hasil, satuan jarak yang dipakai hendaknya ...
+Dua garis pada buku gambar diukur, satu dalam sentimeter dan satu dalam petak. Sebelum membandingkan angkanya, apa yang perlu diperjelas?
 
-A. dipilih sesudah mengetahui angka paling besar
-B. tidak ditulis karena angka cukup
-C. diganti tanpa keterangan pada tiap catatan
-D. sama pada ketiga catatan
+- **A.** Warna garis favorit.
+- **B.** Nama buku yang paling panjang.
+- **C.** Jumlah gambar yang tidak diukur.
+- **D.** Ukuran satuan yang digunakan atau penyamaan satuannya.
 
-**Kunci: D.** Angka dalam satuan sama dapat langsung dibandingkan. Jika satuan berbeda, perlu keterangan dan konversi; tidak boleh menganggap angka terbesar otomatis jarak terjauh.
+**Kunci: D.** Angka saja belum sebanding bila satuannya berbeda. Perlu satuan yang sama atau hubungan satuannya diketahui.
 
-## 31. Sedang
+## 31. Sedang — ID 61302
 
-Dua tanaman awalnya setinggi 4 cm dan 7 cm. Seminggu kemudian tingginya 7 cm dan 9 cm. Tanaman yang pertambahannya lebih besar ialah ...
 
-A. tanaman awal 4 cm, bertambah 3 cm
-B. tanaman awal 7 cm, bertambah 9 cm
-C. tanaman awal 7 cm, karena lebih tinggi pada akhir
-D. keduanya bertambah sama karena tinggi akhirnya berbeda 2 cm
 
-**Kunci: A.** Pertambahan pertama 7−4=3 cm, kedua 9−7=2 cm. Tinggi akhir terbesar bukan selalu pertumbuhan terbesar. Angka ini menjelaskan catatan dua tanaman, belum memilih penyebabnya.
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-031.png)
 
-## 32. Sedang
+ Dua ilustrasi pita semula panjang 4 dan 7 petak. Setelah direvisi, panjangnya 7 dan 9 petak. Pita mana mengalami pertambahan lebih besar?
 
-Kipas dinyalakan saat jendela dibuka; pita lalu bergerak. Dua dugaan ialah hembusan kipas atau angin jendela. Perbandingan berikut yang membantu memeriksa kipas ialah ...
+- **A.** Pita awal 4 petak, bertambah 3.
+- **B.** Pita awal 7 petak, bertambah 9.
+- **C.** Pita awal 7 petak, karena panjang akhir 9.
+- **D.** Keduanya bertambah sama.
 
-A. ubah warna pita lalu hentikan semua catatan
-B. anggap kedua kejadian awal pasti punya satu sebab
-C. buka jendela lebih lebar sekaligus pindahkan pita
-D. jendela tetap tertutup, bandingkan kipas mati dan menyala
+**Kunci: A.** Pita pertama bertambah 7−4=3, kedua 9−7=2. Panjang akhir lebih besar tidak berarti perubahan lebih besar.
 
-**Kunci: D.** Dengan jendela tertutup pada kedua keadaan, perubahan kipas dapat dibandingkan tanpa perubahan bukaan jendela. Jangan sengaja mengubah kedua faktor yang sedang dipisahkan.
+## 32. Sedang — ID 61304
 
-## 33. Sedang
+Dua kartu judul berbeda warna dan ukuran huruf. Rani ingin membandingkan pengaruh warna saja. Pasangan mana lebih cocok?
 
-Guru membandingkan dua kain dengan air sama banyak. Kain P menyerap 6 sendok, Q 4 sendok pada cara uji sama. Catatan yang tepat ialah ...
+- **A.** Dua kartu yang berbeda ukuran dan warna sekaligus.
+- **B.** Dua kartu warna sama dengan ukuran berbeda.
+- **C.** Satu kartu tanpa judul dan satu kartu berwarna.
+- **D.** Dua kartu dengan ukuran huruf sama tetapi warna berbeda.
 
-A. pada uji ini P menyerap 2 sendok lebih banyak
-B. hasil membuktikan nama P penyebab daya serap
-C. Q tidak menyerap air sama sekali
-D. P selalu menyerap dua kali Q pada semua keadaan
+**Kunci: D.** Menjaga ukuran huruf sama membatasi perbedaan yang dibahas pada warna.
 
-**Kunci: A.** Selisih 6−4=2. Enam bukan dua kali empat. Batas pada uji ini menjaga kesimpulan sesuai data, tanpa menganggap semua ukuran dan kondisi kain akan sama.
+## 33. Sedang — ID 61306
 
-## 34. Sedang
+Kartu P memuat enam simbol yang dapat dikenali pengamat, kartu Q empat, dalam cara penghitungan sama. Kesimpulan yang sesuai ialah ...
 
-Dua mobil identik dilepas guru dari tinggi sama, tetapi satu di lantai licin dan satu di karpet. Yang hendak dibandingkan ialah ...
+- **A.** P memiliki dua simbol dikenali lebih banyak pada catatan itu.
+- **B.** P memiliki dua kali hasil Q.
+- **C.** Q memiliki nol simbol dikenali.
+- **D.** P pasti selalu lebih mudah dipahami semua orang.
 
-A. pengaruh permukaan lintasan terhadap jarak
-B. pengaruh warna mobil yang tidak berubah
-C. pengaruh tinggi yang sama-sama dijaga
-D. pengaruh nama guru terhadap tanggal
+**Kunci: A.** Enam dikurangi empat adalah dua. Data satu pengamatan tidak menentukan seluruh penilaian orang lain.
 
-**Kunci: A.** Perbedaan yang disengaja ialah permukaan. Menjaga mobil dan tinggi membantu membaca hasil terhadap faktor itu; faktor yang dijaga bukan yang sedang dibandingkan.
+## 34. Sedang — ID 61308
 
-## 35. Sedang
+Dua kartu dicetak dengan bentuk dan ukuran simbol sama. Latar A putih, latar B kuning. Yang sengaja dibedakan ialah ...
 
+- **A.** Warna latar
+- **B.** Ukuran simbol
+- **C.** Bentuk simbol
+- **D.** Jumlah simbol seluruhnya
 
+**Kunci: A.** Kedua contoh hanya dibedakan pada warna latar menurut keterangan.
 
-![Ilustrasi soal](gambar/06-kartu-lintasan.png)
+## 35. Sedang — ID 61310
 
- Semua memakai mobil sama dan pelepasan sama. Pasangan untuk menguji jenis permukaan pada tinggi 10 cm ialah ...
 
-A. A dan C
-B. C dan D
-C. B dan C
-D. A dan B
 
-**Kunci: D.** A/B sama-sama tinggi 10 cm tetapi permukaannya berbeda. A/C mengubah tinggi dengan permukaan sama. C/D menguji permukaan pada tinggi 20 cm, bukan 10 cm yang diminta.
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-035.png)
 
-## 36. Sedang
+ Empat contoh judul mempunyai dua ukuran huruf dan dua warna teks. Rani ingin membandingkan warna teks pada ukuran kecil. Pasangan yang sesuai adalah ...
 
-Sebuah kertas jatuh lebih lambat pada uji kedua. Pada uji itu kertas dilipat dan dijatuhkan dari tempat lebih tinggi. Kesimpulan yang masih terlalu jauh ialah ...
+- **A.** A dan C
+- **B.** B dan C
+- **C.** C dan D
+- **D.** A dan B
 
-A. dua kondisi berubah di antara uji
-B. tinggi pelepasan perlu dicatat
-C. perlu perbandingan yang lebih teratur
-D. lipatan pasti satu-satunya penyebab perubahan
+**Kunci: D.** A dan B sama-sama huruf kecil tetapi warna berbeda. C/D memakai huruf besar; A/C mengubah ukuran.
 
-**Kunci: D.** Lipatan dan tinggi berubah bersamaan, jadi tidak dapat memilih lipatan sebagai satu-satunya sebab dari dua hasil itu. Tiga pilihan lain sesuai keterbatasan rancangan.
+## 36. Sedang — ID 61312
 
-## 37. Sedang
+Pada versi kedua, huruf dibuat lebih besar dan warna latar diganti. Judul lebih mudah dikenali. Kesimpulan mana terlalu cepat?
 
-Alat mainan memakai baterai. Dugaan P: sakelar belum dinyalakan. Dugaan Q: baterai habis. Guru memastikan sakelar sudah menyala. Apa yang berubah?
+- **A.** Ukuran dan warna berubah pada versi kedua.
+- **B.** Catatan warna perlu dipertimbangkan.
+- **C.** Perlu bukti untuk membedakan kedua pengaruh.
+- **D.** Ukuran huruf pasti satu-satunya penyebab hasil tersebut.
 
-A. tidak ada informasi yang bertambah
-B. Q pasti terbukti hanya oleh posisi sakelar
-C. kedua dugaan pasti benar
-D. dugaan P gugur, Q masih perlu diperiksa
+**Kunci: D.** Dua faktor berubah bersama. Belum diketahui apakah perubahan ukuran saja menjelaskan hasil.
 
-**Kunci: D.** Sakelar menyala bertentangan dengan P. Itu tidak membuktikan Q karena mungkin ada penyebab lain seperti sambungan lepas. Gugurnya satu dugaan bukan selalu bukti akhir bagi dugaan lain.
+## 37. Sedang — ID 61314
 
-## 38. Sedang
+Judul pada kartu terlihat kabur. Dugaan P: ukuran teks terlalu kecil. Dugaan Q: gambar asal kurang jelas. Ukuran teks sudah diperiksa dan sesuai patokan yang ditetapkan. Apa status kedua dugaan?
 
-Tiga ulangan cara A menghasilkan jarak 4, 5, 4 langkah. Cara B menghasilkan 6, 6, 7 langkah pada aturan ukur sama. Pernyataan yang cocok ialah ...
+- **A.** Q pasti benar karena P gugur.
+- **B.** P dan Q keduanya sudah terbukti.
+- **C.** Tidak ada informasi baru.
+- **D.** P tidak sesuai hasil pemeriksaan; Q belum terbukti.
 
-A. A selalu lebih jauh pada catatan itu
-B. angka 7 boleh dibuang hanya karena berbeda dari 6
-C. seluruh hasil B lebih jauh daripada seluruh hasil A pada catatan
-D. kedua cara memberi angka yang sama di semua ulangan
+**Kunci: D.** Ukuran yang sesuai melemahkan dugaan P sesuai patokan. Gambar asal masih perlu diketahui; kemungkinan lain juga belum tertutup.
 
-**Kunci: C.** Hasil A paling besar 5, hasil B paling kecil 6. Jadi semua hasil B dalam catatan lebih jauh. Jangan menghapus angka berbeda tanpa alasan kesalahan ukur yang diperiksa.
+## 38. Sedang — ID 61316
 
-## 39. Sedang
 
-Lantai basah mungkin karena botol bocor atau jendela kemasukan hujan. Pengamatan yang lebih langsung memeriksa dugaan botol ialah ...
 
-A. ukur panjang judul buku
-B. lihat apakah ada air keluar dari bagian botol yang retak
-C. tanyakan lagu favorit penjaga
-D. hitung warna kursi di ruangan
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-038.png)
 
-**Kunci: B.** Air keluar dari retakan berhubungan langsung dengan dugaan kebocoran. Informasi lain tidak membedakan kedua dugaan tentang asal air itu.
+ Hasil pengamatan jumlah simbol yang dikenali pada tiga kartu versi A: 4,5,4. Versi B: 6,6,7. Pernyataan mana didukung data?
 
-## 40. Sedang
+- **A.** Semua hasil kedua versi sama.
+- **B.** Satu hasil A lebih besar daripada 7.
+- **C.** Setiap hasil versi B lebih banyak daripada setiap hasil versi A dalam catatan ini.
+- **D.** Hasil B terkecil lebih kecil dari hasil A terbesar.
 
-Satu kelompok mengukur jarak dari ujung depan mobil, kelompok lain dari ujung belakang. Mengapa angka hasilnya belum langsung sebanding?
+**Kunci: C.** Hasil A tertinggi 5 dan B terendah 6. Semua nilai B pada data ini lebih tinggi dari semua nilai A.
 
-A. karena semua angka pasti salah
-B. titik acuan ukur berbeda
-C. karena mobil tidak memiliki panjang
-D. karena hasil berbeda harus selalu dirata-ratakan tanpa meninjau
+## 39. Sedang — ID 61318
 
-**Kunci: B.** Panjang mobil dapat menambah selisih akibat titik acuan. Samakan cara ukur atau catat perbedaannya sebelum membandingkan pengaruh faktor lain.
+Dua dugaan untuk gambar buram: gambar asalnya buram atau hasil salinan yang buram. Informasi apa paling langsung menilai dugaan gambar asal?
 
-## 41. Sedang
+- **A.** Warna sampul buku
+- **B.** Tampilan gambar asli sebelum disalin
+- **C.** Jumlah salinan yang dicetak
+- **D.** Judul halaman lain
 
-Rani mengusulkan kain P lebih cepat kering karena lebih tipis. Pada uji awal P juga mendapat angin lebih kuat. Perbaikan untuk memeriksa ketebalan ialah ...
+**Kunci: B.** Melihat gambar asal memberikan bukti tentang keadaan sebelum disalin.
 
-A. ukur warna kain saja
-B. bandingkan ketebalan berbeda dengan hembusan sama dan kondisi lain sebanding
-C. pilih kain yang lebih disukai sebelum uji
-D. ubah ketebalan sekaligus tempat lebih berangin lagi
+## 40. Sedang — ID 61320
 
-**Kunci: B.** Hembusan berbeda dapat menjadi penjelasan lain. Menyamakan hembusan membantu menilai hubungan ketebalan dengan lama kering. Jenis kain, ukuran dan air awal juga perlu sebanding.
+Satu kelompok menghitung semua bintang pada poster, kelompok lain hanya bintang merah. Mengapa angkanya tidak langsung dapat dibandingkan?
 
-## 42. Sedang
+- **A.** Bintang pada poster pasti bertambah.
+- **B.** Ciri yang dihitung berbeda.
+- **C.** Warna poster tidak dapat dikenali.
+- **D.** Semua angka salah karena berbeda.
 
-Dalam simulasi yang mengikuti aturan pasti, bel hanya berbunyi saat tombol P ditekan. Guru hanya menekan Q, P tidak ditekan; bel diam. Hasil itu ...
+**Kunci: B.** Satu hitungan memuat seluruh bintang dan satu hanya sebagian. Samakan definisi yang dihitung sebelum membandingkan.
 
-A. melanggar aturan karena semua tombol harus berbunyi
-B. sesuai aturan, tetapi belum menguji apa yang terjadi saat P ditekan
-C. membuktikan semua bel nyata mengikuti aturan sama
-D. membuktikan tombol P tidak pernah bekerja
+## 41. Sedang — ID 61322
 
-**Kunci: B.** Aturan khusus memberi dugaan bel diam pada Q. Hasil tersebut cocok, tetapi tindakan P belum dicoba dalam catatan. Batas simulasi tidak diperluas menjadi semua alat nyata.
+Rani menduga ukuran huruf besar memudahkan pembaca mengenali kata. Contoh awal juga berbeda warna teks. Pasangan mana lebih jelas untuk menilai ukuran huruf?
 
-## 43. Sedang
+- **A.** Dua judul ukuran sama dengan warna berbeda.
+- **B.** Dua judul dengan kata dan warna sama, tetapi ukuran huruf berbeda.
+- **C.** Dua judul berbeda kata, warna dan ukuran.
+- **D.** Dua judul yang sama seluruh unsur.
 
-Dua pot diuji selama jumlah hari berbeda: P tujuh hari, Q tiga hari. Anak membandingkan pertambahan tinggi total untuk menilai cara penyiraman. Masalah utama ialah ...
+**Kunci: B.** Pasangan pertama hanya berbeda ukuran pada unsur yang disebut. Data awal belum memisahkan ukuran dari warna.
 
-A. lama pengamatan juga berbeda
-B. tinggi tidak bisa dicatat dengan angka
-C. hasil terbesar pasti selalu lebih baik tanpa melihat waktu
-D. dua pot tidak boleh diukur sama sekali
+## 42. Sedang — ID 61324
 
-**Kunci: A.** Perbedaan durasi dapat menjelaskan beda pertambahan total. Untuk perbandingan sederhana, gunakan periode sama dan kondisi lain sesuai rancangan sebelum memilih pengaruh air.
+Aturan buku gambar menyebut tanda centang diberikan tepat pada kartu P, bukan kartu lainnya. Catatan kartu Q tidak mempunyai centang. Apa yang dapat dikatakan?
 
-## 44. Sedang
+- **A.** Q harus bercentang.
+- **B.** Catatan sesuai aturan untuk Q, tetapi belum menunjukkan apakah P tercatat benar.
+- **C.** Kartu P pasti tidak bercentang.
+- **D.** Seluruh catatan telah terbukti benar.
 
-Mainan berhenti, kemudian guru mengganti baterai sekaligus melepas pengganjal roda. Mainan bergerak lagi. Apa yang belum diketahui dari kejadian itu saja?
+**Kunci: B.** Aturan memprediksi Q tanpa centang. Catatan P belum ditinjau, sehingga seluruh buku belum dapat dipastikan.
 
-A. bahwa mainan bergerak sesudah tindakan
-B. bahwa mainan sempat berhenti
-C. perubahan mana yang diperlukan untuk memulihkan gerak
-D. bahwa dua tindakan dilakukan
+## 43. Sedang — ID 61326
 
-**Kunci: C.** Dua tindakan terjadi bersama. Mungkin salah satu atau keduanya diperlukan; kejadian itu belum memisahkan perannya. Catatan urutan tetap jelas walaupun penyebab spesifik belum pasti.
+Dua gambar diselesaikan oleh kelompok rekaan. Kelompok P mencatat hasil selama tujuh sesi, Q hanya tiga. Mengapa jumlah hasil akhir belum langsung menunjukkan cara belajar yang lebih baik?
 
-## 45. Sedang
+- **A.** Banyak sesi yang dicatat berbeda.
+- **B.** Hasil yang lebih besar selalu lebih baik tanpa konteks.
+- **C.** Jumlah sesi tidak dapat dihitung.
+- **D.** Tidak ada hasil yang dapat dicatat.
 
-Guru ingin membandingkan ukuran baling-baling. Satu kertas dilepas, satu dilempar kuat. Bagian rancangan yang perlu disamakan ialah ...
+**Kunci: A.** P memiliki kesempatan sesi lebih banyak. Selisih hasil total tidak langsung menentukan pengaruh cara belajar.
 
-A. nama anak pencatat
-B. jumlah halaman buku di lemari
-C. warna tanda tangan guru
-D. cara pelepasan
+## 44. Sedang — ID 61328
 
-**Kunci: D.** Lemparan menambah dorongan berbeda dari sekadar pelepasan. Menyamakan cara itu membantu membandingkan ukuran yang memang hendak diuji.
+Poster awal sulit dibaca pengamat. Pada versi baru, tulisan diperbesar dan latar diganti. Pengamat dapat membacanya. Apa yang belum diketahui?
 
-## 46. Sedang
+- **A.** Bahwa dua perubahan dilakukan.
+- **B.** Bahwa versi baru bisa dibaca pengamat.
+- **C.** Perubahan mana yang menjelaskan perbedaan keterbacaan.
+- **D.** Bahwa poster awal sulit dibaca.
 
-Tiga hasil awal jarak mainan 5, 5, 5. Hasil keempat 20 setelah mobil terlempar dari lintasan. Langkah pencatatan yang baik ialah ...
+**Kunci: C.** Dua unsur berubah bersama; pengamatan belum mengisolasi peran masing-masing.
 
-A. ubah 20 menjadi 5 tanpa catatan
-B. catat 20 beserta kejadian keluar lintasan, lalu ulangi sesuai prosedur
-C. hapus seluruh ulangan awal
-D. nyatakan 20 pasti bukti cara itu empat kali lebih baik
+## 45. Sedang — ID 61330
 
-**Kunci: B.** Kejadian khusus dapat memengaruhi apakah hasil dapat dibandingkan. Catatan asli dan alasan ulangan dipertahankan; bukan mengganti data diam-diam agar rapi.
+Guru ingin membandingkan dua ukuran huruf judul. Pada kartu A pengamat diminta membaca seluruh kata, pada kartu B hanya huruf pertama. Bagian mana perlu disamakan agar hasil sepadan?
 
-## 47. Sedang
+- **A.** Warna kartu yang tidak ditanyakan
+- **B.** Nama pengamat di daftar
+- **C.** Posisi nama judul pada buku absensi
+- **D.** Cara menilai keterbacaan
+
+**Kunci: D.** Tugas baca berbeda dapat menghasilkan angka berbeda. Kriteria hasil perlu sama agar perbandingan tentang ukuran masuk akal.
+
+## 46. Sedang — ID 61332
+
+Tiga hitungan simbol yang sama ialah 5,5,5. Hitungan keempat tertulis 20; catatan menyebut pengamat menghitung seluruh halaman, bukan satu gambar. Apa langkah pencatatan yang tepat?
+
+- **A.** Ganti angka 20 menjadi 5 tanpa catatan.
+- **B.** Simpan angka 20 beserta perbedaan cara hitung, lalu tinjau ulang.
+- **C.** Buang seluruh catatan sebelumnya.
+- **D.** Anggap 20 pasti menunjukkan gambar bertambah empat kali.
+
+**Kunci: B.** Perbedaan cakupan dapat menjelaskan angka. Catatan asli tetap disimpan dan hasil sepadan diperiksa kembali.
+
+## 47. Sedang — ID 61334
 
 Pohon berdaun basah dan jalan basah tampak bersamaan. Dugaan yang dapat menjelaskan keduanya sekaligus ialah ...
 
-A. nama pohon membuat jalan menjadi air
-B. keduanya terkena hujan
-C. kedua pengamatan tidak mungkin terjadi bersama
-D. jalan basah pasti membuat semua daun tumbuh
+- **A.** nama pohon membuat jalan menjadi air
+- **B.** keduanya terkena hujan
+- **C.** kedua pengamatan tidak mungkin terjadi bersama
+- **D.** jalan basah pasti membuat semua daun tumbuh
 
 **Kunci: B.** Hujan merupakan satu penyebab yang mungkin memengaruhi dua tempat. Itu perlu dicocokkan dengan pengamatan cuaca, bukan otomatis membuktikan satu tempat basah menyebabkan tempat lain basah.
 
-## 48. Sedang
+## 48. Sedang — ID 61336
 
-Pada uji yang sama, pita tidak bergerak saat kipas mati dan bergerak saat kipas menyala. Uji hendak diulang dengan jendela serta posisi pita tetap. Mengapa?
+Pengamat mencatat lebih banyak simbol dikenali pada kartu P daripada Q. Guru ingin pengamatan ulang dengan kriteria sama. Apa tujuannya?
 
-A. agar semua kemungkinan alat rusak hilang selamanya
-B. agar hasil awal wajib disalin tanpa mengamati
-C. untuk memeriksa apakah hubungan yang diamati muncul lagi
-D. untuk memastikan nama pita sama dengan penyebab
+- **A.** Menyalin hasil lama tanpa melihat kartu.
+- **B.** Membuktikan semua pengamat pasti sama.
+- **C.** Memeriksa apakah pola hasil serupa muncul lagi.
+- **D.** Menentukan warna favorit guru.
 
-**Kunci: C.** Ulangan kondisi sebanding dapat memperkuat atau mengungkap perubahan pola hasil. Tetap amati hasil nyata; jangan menyalin angka awal seolah ulangan tidak perlu diperiksa.
+**Kunci: C.** Ulangan membantu menilai kestabilan hasil; tidak menjamin hasil atau alasan yang sama.
 
-## 49. Sedang
+## 49. Sedang — ID 61338
 
-Anak berkata penggaris lebih panjang membuat mobil lebih jauh karena ia mengganti penggaris dari 10 ke 20 cm dan mobil “menempuh 20”. Guru menemukan kedua uji memiliki titik mulai sama, dan juga memiliki titik berhenti sama. Yang berubah kemungkinan ialah ...
 
-A. mobil tidak pernah bergerak pada kedua uji
-B. semua penggaris panjang mendorong mobil sendiri
-C. cara membaca atau mencatat ukuran, bukan jarak tempuh nyata
-D. jarak nyata pasti dua kali hanya dari angka baru
 
-**Kunci: C.** Jika posisi awal dan berhenti sama, mengganti alat ukur tidak otomatis mengubah perjalanan. Periksa satuan, titik nol dan cara baca sebelum menganggap angka sebagai perubahan gerak.
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-049.png)
 
-## 50. Sedang
+ Pita gambar mempunyai panjang tetap. Catatan pertama memakai 10 petak kecil; catatan kedua memakai 5 petak besar. Satu petak besar sama dengan dua petak kecil. Apa arti perbedaan angka?
 
-Dua cara menyusun jembatan kertas dibandingkan dengan jumlah koin yang mampu ditahan. Agar jumlah koin bermakna sama, koin sebaiknya ...
+- **A.** Pita pertama pasti dua kali lebih panjang.
+- **B.** Pita kedua berubah panjang lima petak.
+- **C.** Panjang gambar sama; satuan hitung berbeda.
+- **D.** Kedua catatan pasti salah.
 
-A. dipilih berdasarkan warna saja
-B. diganti dengan benda apa saja sesudah runtuh
-C. jenis dan beratnya sama
-D. selalu berbeda berat tanpa catatan
+**Kunci: C.** Lima petak besar setara sepuluh petak kecil. Angka berbeda bisa berasal dari satuan berbeda.
 
-**Kunci: C.** Sepuluh koin ringan tidak setara beban sepuluh koin berat. Menyamakan jenis/berat membantu menilai kekuatan rancangan dari jumlah koin pada uji itu.
+## 50. Sedang — ID 61340
 
-## 51. Sedang
+Dua poster akan dibandingkan berdasarkan jumlah kata yang sudah dieja benar. Mengapa patokan ejaan harus sama untuk keduanya?
 
-Bela menduga buku hilang karena dipindah ke rak lain. Ari menduga masih di tas. Bukti mana membedakan dua dugaan lokasi saat ini?
+- **A.** Agar semua kata otomatis benar.
+- **B.** Agar panjang judul tidak perlu diperiksa.
+- **C.** Agar hitungan benar memiliki arti yang sebanding.
+- **D.** Agar hasil dua poster wajib sama.
 
-A. menentukan dugaan siapa lebih panjang
-B. menghitung huruf nama buku
-C. memeriksa tas dan rak yang dimaksud
-D. memilih yang berbicara lebih keras
+**Kunci: C.** Patokan yang sama menjaga agar beda angka bukan sekadar akibat aturan penilaian yang berbeda.
 
-**Kunci: C.** Dua dugaan memberi lokasi berbeda yang dapat dicek. Hal yang tidak berkaitan dengan lokasi tidak membantu menentukan keadaan buku saat itu.
+## 51. Sedang — ID 61342
 
-## 52. Sedang
+Dua catatan memberi jumlah bintang berbeda pada gambar. Ari menduga keduanya memakai versi gambar berbeda. Bela menduga ada salah hitung. Bukti mana membantu membedakan?
+
+- **A.** Tanya siapa paling suka bintang.
+- **B.** Bandingkan warna sampul catatan.
+- **C.** Periksa nomor versi gambar dan hasil hitungan masing-masing.
+- **D.** Pilih angka yang paling besar.
+
+**Kunci: C.** Keterangan versi dan hitungan dapat menunjukkan apakah objek berbeda atau penghitungannya salah.
+
+## 52. Sedang — ID 61344
 
 Sesudah kelas memakai kotak pengumpulan, sampah terlihat lebih sedikit. Pada minggu yang sama jumlah murid hadir juga jauh lebih sedikit. Apa keterbatasan kesimpulan?
 
-A. berkurangnya murid dapat menjadi penjelasan lain bagi jumlah sampah
-B. jumlah sampah pasti salah dicatat
-C. kotak pasti sama sekali tidak membantu
-D. jumlah murid tidak mungkin berkaitan dengan sampah
+- **A.** berkurangnya murid dapat menjadi penjelasan lain bagi jumlah sampah
+- **B.** jumlah sampah pasti salah dicatat
+- **C.** kotak pasti sama sekali tidak membantu
+- **D.** jumlah murid tidak mungkin berkaitan dengan sampah
 
 **Kunci: A.** Dua keadaan berubah bersama sehingga penurunan sampah tidak dapat langsung dikaitkan hanya dengan kotak. Penjelasan lain tidak berarti kotak pasti tak berguna.
 
-## 53. Sedang
+## 53. Sedang — ID 61346
 
-Simulasi menyatakan lampu menyala tepat ketika sakelar P dan Q sama-sama aktif. P aktif, Q tidak. Lampu menurut aturan ...
+Aturan gambar memberi tanda centang hanya jika suatu kartu mempunyai dua ciri: bintang dan bingkai. Kartu P berbintang tanpa bingkai. Apakah P diberi centang?
 
-A. bebas tidak mengikuti aturan
-B. mati
-C. menyala
-D. berkedip pasti
+- **A.** Ya.
+- **B.** Tidak.
+- **C.** Ya, dua centang.
+- **D.** Belum ada aturan tentangnya.
 
-**Kunci: B.** Dua syarat diperlukan bersama. Hanya P aktif belum cukup. Ini hasil dari aturan simulasi yang jelas, bukan kesimpulan semua rangkaian nyata sama.
+**Kunci: B.** Kedua ciri diwajibkan. Bintang saja belum memenuhi aturan.
 
-## 54. Sedang
+## 54. Sedang — ID 61348
 
-Dua kain diuji: P semula basah 10 sendok dan Q 6 sendok. Satu jam kemudian masing-masing menyimpan 4 sendok. Air yang berkurang lebih banyak dari ...
+P memiliki 10 gambar belum diperiksa, Q memiliki 6. Setelah kegiatan, masing-masing masih memiliki 4 gambar belum diperiksa. Mana berkurang lebih banyak?
 
-A. P, berkurang 6 sendok
-B. keduanya sama karena air akhir sama
-C. Q, berkurang 6 sendok
-D. P, berkurang 10 sendok
+- **A.** P, berkurang 6.
+- **B.** Q, berkurang 6.
+- **C.** Keduanya berkurang 4.
+- **D.** P, berkurang 10.
 
-**Kunci: A.** Kurangi air akhir dari awal: P 10−4=6 dan Q 6−4=2. Air akhir sama belum berarti pengurangan sama. Perbedaan air awal juga perlu diperhitungkan bila membandingkan cara pengeringan.
+**Kunci: A.** P berkurang 10−4=6 dan Q 6−4=2. Sisa sama tidak berarti perubahan awal ke akhir sama.
 
-## 55. Sedang
+## 55. Sedang — ID 61350
 
-Guru menaruh kertas pada meja datar dan miring, lalu mencatat apakah kertas meluncur. Yang dijadikan hasil pengamatan ialah ...
+Dua kartu dibandingkan dengan ukuran huruf berbeda. Guru mencatat banyak kata yang dikenali pengamat. Mana merupakan hasil yang diamati?
 
-A. meluncur atau tidak
-B. jumlah pensil di kelas lain
-C. nama meja
-D. kemiringan yang sengaja diubah
+- **A.** Banyak kata yang dikenali
+- **B.** Ukuran huruf yang sengaja dibedakan
+- **C.** Nama kedua kartu
+- **D.** Warna kertas yang sama
 
-**Kunci: A.** Kemiringan ialah kondisi yang dibedakan. Meluncur/tidak ialah hasil yang diamati. Dua peran itu perlu dipisahkan untuk menjelaskan uji.
+**Kunci: A.** Ukuran huruf adalah kondisi pembanding. Banyak kata yang dikenali adalah hasil.
 
-## 56. Sedang
+## 56. Sedang — ID 61352
 
-Satu tanaman layu padahal tanahnya tampak lembap. Apa arti pengamatan itu terhadap dugaan “tanah sekarang kering”?
+Dalam cerita, satu gambar tanaman layu dan catatan menunjukkan tanahnya tampak lembap. Bagaimana catatan itu berkaitan dengan dugaan “tanah terlihat kering”?
 
-A. membuktikan hanya cahaya satu-satunya sebab
-B. membuktikan semua tanaman tidak perlu air
-C. membuat pengamatan daun tidak boleh dicatat
-D. melemahkan dugaan itu, tetapi belum memilih sebab lain
+- **A.** Semua tanaman tidak membutuhkan air.
+- **B.** Tanah lembap membuktikan sebab layu tunggal.
+- **C.** Gambar tidak boleh dipakai untuk pengamatan.
+- **D.** Dugaan tanah terlihat kering tidak sesuai catatan; penyebab layu belum dipastikan.
 
-**Kunci: D.** Tanah lembap tidak sesuai dugaan tanah saat ini kering. Namun akar, kondisi lain dan waktu pengamatan masih perlu diperiksa; gugurnya satu penjelasan belum menetapkan penggantinya.
+**Kunci: D.** Keterangan lembap bertentangan dengan dugaan terlihat kering pada saat yang sama. Tidak cukup untuk memilih penyebab lain.
 
-## 57. Sedang
+## 57. Sedang — ID 61354
 
-Bola mainan menggelinding lebih jauh pada dua ulangan lintasan P dibanding Q. Mengapa tetap perlu menyebut kondisi uji dalam laporan?
+Dua kartu berbeda ukuran huruf memberi hasil jumlah kata yang dikenali berbeda. Mengapa catatan perlu menyebut ukuran dan isi judul?
 
-A. agar pembaca tahu batas dan cara perbandingannya
-B. agar tidak perlu menyebut permukaan apa pun
-C. agar angka dapat diganti tanpa alasan
-D. agar boleh menganggap semua bola selalu sama
+- **A.** Agar pembaca tahu kondisi yang dibandingkan dan batas kesimpulannya.
+- **B.** Agar hasil dapat diganti mengikuti selera.
+- **C.** Agar tidak perlu menyebut hasil pengamatan.
+- **D.** Agar semua judul lain dianggap sama.
 
-**Kunci: A.** Hasil berlaku pada bola, lintasan dan cara pelepasan yang diuji. Menyebut kondisi memungkinkan peninjauan dan pengulangan tanpa memperluas kesimpulan secara berlebihan.
+**Kunci: A.** Kondisi yang dicatat membantu memahami perbandingan, bukan menetapkan aturan universal.
 
-## 58. Sedang
+## 58. Sedang — ID 61356
 
-Lampu ruang mainan menyala saat kartu dimasukkan. Dua dugaan: semua kartu memicu lampu, atau hanya kartu berbintang. Kartu tanpa bintang yang dicoba berikutnya akan ...
+Dua dugaan tentang aturan stiker: semua kartu diberi centang, atau hanya kartu bergambar bintang. Catatan kartu bintang sama-sama centang menurut kedua dugaan. Kartu mana pada kertas akan membedakan calon aturan?
 
-A. memberi hasil sama menurut kedua dugaan
-B. membuktikan bintang penyebab pada semua alat nyata
-C. tidak pernah memberi informasi
-D. membedakan kedua dugaan jika kondisi lain sama
+- **A.** Kartu bintang lain
+- **B.** Salinan kartu bintang yang sama
+- **C.** Kartu bintang bernomor sama
+- **D.** Kartu tanpa bintang
 
-**Kunci: D.** Dugaan semua kartu meramalkan menyala pada kartu tanpa bintang. Dugaan hanya bintang meramalkan tidak menyala. Prediksi yang berbeda membuat uji itu berguna.
+**Kunci: D.** Aturan semua kartu memberi centang pada bukan bintang; aturan hanya bintang tidak. Prediksi berbeda membedakan aturan simbolik.
 
-## 59. Sedang
+## 59. Sedang — ID 61358
 
-Tiga pot dicatat setinggi 5, 5, 5 cm pada awal. Sesudah periode sama tingginya 6, 7, 8 cm. Data yang sudah dapat dihitung ialah ...
+Tiga versi gambar P,Q,R mula-mula memiliki lima simbol masing-masing. Pada versi baru jumlahnya 6,7,8. Informasi yang langsung dapat dihitung ialah ...
 
-A. penyebab pasti seluruh perbedaan
-B. jumlah air pasti sama dengan tinggi akhir
-C. semua pot selalu sama tinggi selamanya
-D. pertambahan masing-masing 1, 2, 3 cm
+- **A.** Penyebab pasti pertambahan.
+- **B.** Ketiganya bertambah lima.
+- **C.** Jumlah simbol awal pasti berbeda.
+- **D.** Pertambahan masing-masing 1, 2, dan 3.
 
-**Kunci: D.** Perubahan dihitung dengan mengurangi tinggi awal dari akhir. Penyebab memerlukan informasi perlakuan dan kondisi; angka tinggi saja belum menetapkannya.
+**Kunci: D.** Kurangi angka awal lima dari angka akhir. Penyebab perubahan tidak ditentukan oleh hitungan itu saja.
 
-## 60. Sedang
+## 60. Sedang — ID 61360
 
-Seseorang menyatakan stiker di tas membuatnya lebih cepat berjalan. Sebelum menguji, pertanyaan yang memperjelas hasil ialah ...
+Bima berkata poster A lebih mudah dibaca. Sebelum membandingkan dengan poster B, pertanyaan apa memperjelas cara menilainya?
 
-A. cepat dinilai dari waktu menempuh jarak berapa dengan cara apa?
-B. mengapa setiap tas pasti selalu berat sama?
-C. warna apa yang paling indah menurut seluruh dunia?
-D. siapa yang wajib menyukai stiker?
+- **A.** Apakah kemudahan dinilai dari jumlah kata yang dikenali dengan kriteria sama?
+- **B.** Apa judul poster yang paling panjang?
+- **C.** Siapa yang memiliki buku paling banyak?
+- **D.** Warna sampul apa yang paling disukai guru?
 
-**Kunci: A.** Makna cepat perlu dibuat dapat diamati, misalnya waktu untuk jalur sama. Tanpa kriteria hasil, dua orang dapat memakai arti berbeda dan sulit membandingkan dugaan.
+**Kunci: A.** Kriteria tentang kata yang dikenali memberikan ukuran perbandingan yang terkait dengan klaim keterbacaan.
 
-## 61. Sulit
+## 61. Sulit — ID 61362
 
-Simulasi lampu pasti memakai salah satu aturan lengkap: menyala tepat bila P dan Q aktif bersama, atau menyala tepat bila paling sedikit satu aktif. Saat keduanya aktif lampu menyala. Uji berikut yang membedakan kedua aturan ialah ...
+Dua aturan kartu: centang jika memiliki bintang DAN bingkai, atau centang jika memiliki bintang ATAU bingkai, termasuk keduanya. Kartu berbintang dan berbingkai sama-sama centang. Contoh kartu mana membedakan kedua aturan?
 
-A. matikan keduanya
-B. hanya ganti nama P menjadi R tanpa mengubah keadaan
-C. aktifkan P saja, Q tetap mati
-D. aktifkan keduanya lagi
+- **A.** Bintang dan bingkai
+- **B.** Tanpa bintang dan tanpa bingkai
+- **C.** Bintang tanpa bingkai
+- **D.** Salinan kartu bintang dan bingkai
 
-**Kunci: C.** P saja menghasilkan mati menurut aturan harus bersama, tetapi menyala menurut paling sedikit satu. Keduanya aktif memberi menyala pada dua aturan, keduanya mati memberi mati pada dua aturan. Mengulang hasil sama belum memisahkan calon.
+**Kunci: C.** Bintang saja ditolak oleh aturan dan, diterima oleh aturan atau. Keduanya ada atau keduanya tidak ada memberi hasil sama.
 
-## 62. Sulit
+## 62. Sulit — ID 61364
 
-Dua aturan calon mesin ialah lampu menyala saat tepat satu tombol aktif, atau saat paling sedikit satu aktif. Catatan P aktif/Q mati menghasilkan menyala. Perbandingan yang paling langsung membedakan ialah ...
+Dua calon aturan buku: beri stiker jika kartu memiliki tepat satu dari ciri merah dan bintang, atau sedikitnya satu dari kedua ciri itu. Kartu merah tanpa bintang diberi stiker oleh keduanya. Contoh mana membedakan?
 
-A. aktifkan P dan Q bersama
-B. ulangi P aktif/Q mati
-C. ganti warna catatan saja
-D. matikan keduanya
+- **A.** Kartu merah bergambar bintang
+- **B.** Kartu merah tanpa bintang
+- **C.** Kartu biru tanpa bintang
+- **D.** Salinan kartu merah tanpa bintang
 
-**Kunci: A.** Pada dua tombol aktif, tepat satu tidak terpenuhi sehingga aturan pertama memberi mati, aturan kedua menyala. Dua tombol mati memberi mati pada keduanya; mengulang keadaan awal memberi menyala pada keduanya.
+**Kunci: A.** Kartu merah bintang memenuhi dua ciri. Aturan tepat satu menolak, aturan sedikitnya satu menerima.
 
-## 63. Sulit
+## 63. Sulit — ID 61366
 
-Alat simulasi pasti memakai satu dari dua aturan lengkap. Aturan P: menyala bila P aktif, selain itu mati. Aturan Q: menyala bila Q aktif, selain itu mati. P mati dan Q aktif ternyata lampu menyala. Pilih ...
+Aturan A memberi centang tepat pada kartu bergambar daun. Aturan B memberi centang tepat pada kartu berbingkai. Kartu bukan daun namun berbingkai mendapat centang. Jika salah satu dari dua aturan pasti digunakan, mana yang cocok?
 
-A. aturan P menentukan nyala
-B. keduanya pasti tidak cocok
-C. aturan Q menentukan nyala
-D. keduanya sama-sama cocok
+- **A.** Aturan A
+- **B.** Keduanya
+- **C.** Aturan B
+- **D.** Tidak satu pun
 
-**Kunci: C.** Pada keadaan P mati/Q aktif, aturan P memprediksi mati dan aturan Q menyala. Pengamatan cocok hanya dengan Q. Kesimpulan memilih dari dua calon yang memang dijamin lengkap, bukan semua alat nyata.
+**Kunci: C.** Kartu bukan daun tidak cocok aturan A. Bingkai memenuhi aturan B sehingga hanya B memprediksi centang.
 
-## 64. Sulit
+## 64. Sulit — ID 61368
 
-Mesin pasti memakai satu aturan lengkap: menerima semua kartu merah dan menolak lainnya; menerima semua bintang dan menolak lainnya; atau menerima kartu merah sekaligus bintang dan menolak lainnya. Merah-bintang diterima, biru-bulat ditolak. Jika merah-bulat lalu ditolak, uji mana membedakan dua aturan yang tersisa?
+Pada lembar label, tiga calon aturan lengkap memberi centang hanya untuk kartu merah, hanya untuk kartu bintang, atau hanya untuk kartu merah sekaligus bintang. Merah-bintang dicentang, biru-bulat dan merah-bulat tidak. Kartu mana membedakan kedua aturan yang tersisa?
 
-A. biru-bulat lagi
-B. merah-bintang lagi
-C. merah-bulat lagi
-D. biru-bintang
+- **A.** Merah-bintang
+- **B.** Merah-bulat
+- **C.** Biru-bulat
+- **D.** Biru-bintang
 
-**Kunci: D.** Merah-bulat ditolak menyingkirkan aturan merah saja. Tersisa bintang saja dan merah-sekaligus-bintang. Biru-bintang diterima oleh bintang saja tetapi ditolak oleh aturan gabungan. Tiga uji lain memberi jawaban sama pada keduanya.
+**Kunci: D.** Tidak dicentangnya merah-bulat menolak aturan merah saja. Biru-bintang memenuhi bintang saja tetapi tidak merah sekaligus bintang.
 
-## 65. Sulit
+## 65. Sulit — ID 61370
 
 
 
-![Ilustrasi soal](gambar/06-kartu-lintasan.png)
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-065.png)
 
- Hasil jarak A 8, B 5, C 12, D 7 langkah pada cara ukur sama. Tambahan jarak dari tinggi 10 ke 20 cm pada permukaan halus dan kasar berturut-turut ialah ...
+ Tabel mencatat jumlah kata dikenali dari empat judul. Berapa tambahan hasil dari huruf kecil ke besar pada teks hitam dan teks biru, berturut-turut?
 
-A. 12 dan 7 langkah
-B. 3 dan 5 langkah
-C. 4 dan 2 langkah
-D. 4 dan 4 langkah
+- **A.** 3 dan 5 kata
+- **B.** 12 dan 7 kata
+- **C.** 4 dan 2 kata
+- **D.** 4 dan 4 kata
 
-**Kunci: C.** Halus dibandingkan A dengan C: 12−8=4. Kasar dibandingkan B dengan D: 7−5=2. Bandingkan pasangan yang jenis permukaannya sama, bukan mengurangkan lintasan berbeda sekaligus.
+**Kunci: C.** Untuk hitam, C12 dikurangi A8 menjadi4; untuk biru, D7 dikurangi B5 menjadi2. Bandingkan warna sama.
 
-## 66. Sulit
+## 66. Sulit — ID 61372
 
-Untuk memeriksa bahan kain, uji awal memakai P: katun kecil, air 5 sendok, tanpa angin; Q: bahan lain besar, air 8 sendok, dengan angin. Kondisi berbeda selain bahan perlu disamakan. Ada berapa jenis kondisi tersebut?
+Dua contoh poster berbeda jenis huruf, ukuran huruf, warna teks, dan jumlah kata. Tujuan membandingkan jenis huruf. Berapa jenis kondisi selain jenis huruf berbeda pada dua poster?
 
-A. 4: bahan, ukuran, air, hembusan
-B. 2: ukuran dan nama bahan
-C. 3: ukuran, air awal, hembusan
-D. 1: nama bahan saja
+- **A.** 4: termasuk jenis huruf
+- **B.** 2: ukuran dan jenis huruf
+- **C.** 3: ukuran huruf, warna teks, jumlah kata
+- **D.** 1: warna teks saja
 
-**Kunci: C.** Bahan memang faktor yang hendak dibedakan, bukan yang disamakan. Tiga perbedaan lain dapat menjadi penjelasan hasil sehingga ukuran, air awal, dan hembusan perlu dibuat sebanding. Ini menghitung jenis kondisi, bukan jumlah kain.
+**Kunci: C.** Jenis huruf merupakan faktor yang ingin dibandingkan. Tiga ciri lain juga berbeda sehingga harus dipertimbangkan sebagai penjelasan lain.
 
-## 67. Sulit
+## 67. Sulit — ID 61374
 
-Pot P tumbuh dari 3 ke 7 cm, Q dari 6 ke 9 cm, R dari 2 ke 6 cm. Pertumbuhan terbesar terjadi pada ...
 
-A. Q saja karena akhir 9 cm
-B. P dan R sama-sama 4 cm
-C. R saja karena awalnya paling pendek
-D. P saja karena akhir 7 cm
 
-**Kunci: B.** Perubahan P 4, Q 3, R 4 cm. P/R sama-sama terbesar walau tinggi awal dan akhir berbeda. Data perubahan ini belum mengidentifikasi faktor yang menyebabkan selisih antarpot.
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-067.png)
 
-## 68. Sulit
+ Tiga pita gambar P,Q,R berubah panjang masing-masing dari 3 ke 7, 6 ke 9, dan 2 ke 6 petak. Mana pertambahan paling besar?
 
-Simulasi menampung paling banyak 10 bola. Setiap penekanan P menambahkan 2 jika masih muat. Wadah awal penuh 10; P ditekan tetapi jumlah tetap 10. Mengapa itu belum membuktikan tombol P tidak bekerja?
+- **A.** Q saja, karena akhir 9
+- **B.** P dan R, masing-masing 4 petak
+- **C.** R saja, karena awal 2
+- **D.** P saja, karena akhir 7
 
-A. angka 10 berarti semua tombol sudah diuji
-B. semua tombol pasti rusak
-C. batas kapasitas menutupi perubahan yang hendak dilihat
-D. P pasti menambahkan dua bola tak terlihat tanpa batas
+**Kunci: B.** Perubahan P=4, Q=3, R=4. Dua pertambahan terbesar sama, meskipun panjang akhir berbeda.
 
-**Kunci: C.** Saat penuh, aturan kapasitas mencegah tambahan meski tombol bekerja. Uji dengan ruang cukup dapat membedakan tombol berfungsi dari tidak. Hasil tidak berubah perlu dibaca bersama keadaan awal.
+## 68. Sulit — ID 61376
 
-## 69. Sulit
+Sebuah kartu penilaian mempunyai lima kotak, semuanya sudah tercentang. Aturan menambahkan satu centang hanya bila ada kotak kosong. Setelah satu kesempatan tambahan, jumlah tetap lima. Mengapa belum berarti aturan penambahan tidak berlaku?
 
-Seseorang menyatakan semua kertas dengan lipatan P selalu melayang lebih jauh dari lipatan Q. Satu uji sebanding memberi P 4 langkah dan Q 6 langkah. Apa arti uji itu terhadap kata “selalu”?
+- **A.** Semua kotak otomatis menjadi kosong.
+- **B.** Aturan menambahkan tanpa batas.
+- **C.** Tidak ada kotak kosong pada keadaan awal.
+- **D.** Lima centang membuktikan aturan pasti keliru.
 
-A. hasil membuktikan Q selalu lebih jauh dalam semua keadaan
-B. satu contoh ini membantah klaim selalu tersebut
-C. klaim tetap pasti benar karena disebut dahulu
-D. harus ada seratus uji berlawanan sebelum satu pun dihitung
+**Kunci: C.** Kondisi dari aturan tidak terpenuhi sejak awal. Tidak adanya perubahan dalam keadaan itu tidak membedakan aturan tersebut dari penjelasan lain.
 
-**Kunci: B.** Klaim selalu menuntut setiap kasus sesuai. Satu contoh sebanding yang berlawanan cukup membantahnya. Itu tidak otomatis membuktikan klaim selalu yang berkebalikan tentang Q.
+## 69. Sulit — ID 61378
 
-## 70. Sulit
+Rani menyatakan setiap gambar dengan judul besar selalu memiliki lebih banyak kata dikenali daripada gambar dengan judul kecil. Satu perbandingan tercatat: judul besar 4 kata, judul kecil 6. Apa arti catatan itu?
+
+- **A.** Judul kecil pasti selalu lebih baik dalam semua gambar.
+- **B.** Ini satu contoh yang membantah klaim selalu.
+- **C.** Klaim selalu tetap pasti benar.
+- **D.** Catatan berbeda harus dihapus.
+
+**Kunci: B.** Klaim semua kasus dapat dibantah oleh satu contoh berlawanan. Tidak berarti aturan kebalikan selalu benar.
+
+## 70. Sulit — ID 61380
 
 Pada beberapa hari, banyak payung terbuka dan jalan basah terlihat bersama. Anak berkata payung membuat jalan basah. Penjelasan alternatif yang patut diperiksa ialah ...
 
-A. jalan basah pasti membuat semua payung rusak
-B. hujan dapat menyebabkan keduanya muncul bersama
-C. semua pengamatan pasti bohong
-D. jumlah payung selalu sama dengan jumlah tetes hujan
+- **A.** jalan basah pasti membuat semua payung rusak
+- **B.** hujan dapat menyebabkan keduanya muncul bersama
+- **C.** semua pengamatan pasti bohong
+- **D.** jumlah payung selalu sama dengan jumlah tetes hujan
 
 **Kunci: B.** Hujan dapat membuat jalan basah dan mendorong orang membuka payung. Hubungan dua pengamatan belum memilih arah sebab di antara keduanya. Perlu informasi cuaca dan waktu, bukan menuduh data palsu.
 
-## 71. Sulit
+## 71. Sulit — ID 61382
 
-Sehelai kain diuji dengan angin mati lalu angin menyala. Kain itu sudah lebih kering sebelum uji kedua dimulai. Mengapa membandingkan waktu menuju kering belum cukup menilai angin saja?
+Pada lembar A ada empat gambar belum selesai, lembar B delapan. Setelah revisi, A tersisa satu gambar, B tersisa dua. Seorang anak menilai B lebih baik hanya karena jumlah yang selesai lebih banyak. Apa yang perlu dipertimbangkan?
 
-A. jumlah air awal tiap uji berbeda
-B. uji kedua pasti selalu salah tanpa perlu meninjau
-C. kain tidak boleh dicatat waktunya
-D. angin pasti tidak dapat berpengaruh
+- **A.** Jumlah awal berbeda sehingga banyak gambar selesai dan sisa perlu dibedakan.
+- **B.** Semua gambar pada B pasti lebih mudah.
+- **C.** Sisa A lebih besar dari sisa B.
+- **D.** A dan B pasti memiliki hasil sama.
 
-**Kunci: A.** Kain mulai lebih kering pada uji kedua sehingga waktu lebih singkat dapat berasal dari air awal lebih sedikit. Siapkan keadaan awal sebanding atau rancangan yang memperhitungkannya, bukan menyimpulkan angin satu-satunya sebab.
+**Kunci: A.** A menyelesaikan 4−1=3, B 8−2=6. Jumlah awal berbeda, dan sisa A justru lebih sedikit; penilaian bergantung tujuan.
 
-## 72. Sulit
+## 72. Sulit — ID 61384
 
-Dua dugaan menjelaskan mobil berhenti: roda terganjal atau baterai lemah. Guru hanya melepas pengganjal yang terlihat, tanpa mengganti baterai, lalu mobil bergerak normal. Yang paling sesuai ialah ...
+Dua versi kartu sama kecuali pada versi baru judul yang tertutup sudah terlihat. Pengamat kini mengenali judul. Apa kesimpulan yang hati-hati?
 
-A. baterai pasti tak pernah melemah pada alat apa pun
-B. hasil mendukung peran pengganjal pada kejadian itu, tanpa membuktikan baterai sempurna selamanya
-C. pengganjal pasti tidak berpengaruh
-D. semua penyebab berhenti sudah terbukti mustahil
+- **A.** Warna judul pasti penyebab semua hasil.
+- **B.** Perubahan keterlihatan judul berkaitan dengan hasil dalam catatan ini, bukan aturan semua gambar.
+- **C.** Semua pengamat selalu mengenali semua kartu.
+- **D.** Tidak ada hubungan yang dapat dibahas.
 
-**Kunci: B.** Mengubah satu keadaan yang relevan diikuti pulihnya gerak mendukung dugaan pengganjal. Itu tidak memberi jaminan tentang baterai untuk semua waktu atau seluruh mainan lain.
+**Kunci: B.** Versi berbeda pada keterlihatan judul dan hasil berubah. Itu mendukung kaitan pada perbandingan ini, bukan jaminan umum.
 
-## 73. Sulit
+## 73. Sulit — ID 61386
 
-Lampu mainan mati. Dugaan 1 mengatakan sambungan lepas; dugaan 2 mengatakan baterai habis. Guru memastikan sambungan sudah baik tetapi lampu tetap mati. Uji berikut yang langsung memeriksa dugaan 2 ialah ...
+Dugaan P: judul kabur pada gambar asal. Dugaan Q: judul asal jelas tetapi salinannya kabur. Gambar salinan memang kabur. Informasi tambahan apa membedakan P dan Q?
 
-A. ubah sambungan sekaligus ganti lampu dan baterai tanpa mencatat
-B. coba baterai yang telah dipastikan berfungsi, dengan sambungan tetap
-C. ukur tinggi lemari saja
-D. ganti nama lampu
+- **A.** Hitung jumlah semua judul buku lain.
+- **B.** Lihat apakah judul pada gambar asal jelas atau kabur.
+- **C.** Tanya warna favorit pengamat.
+- **D.** Baca judul salinan yang sudah diketahui kabur lagi.
 
-**Kunci: B.** Mengganti hanya baterai dengan yang diketahui berfungsi membantu menilai perannya. Mengganti banyak bagian bersamaan dapat memulihkan lampu tetapi menyisakan ketidakjelasan bagian mana yang berperan.
+**Kunci: B.** Dua dugaan berbeda memprediksi keadaan gambar asal berbeda. Salinan kabur sendiri cocok dengan keduanya.
 
-## 74. Sulit
+## 74. Sulit — ID 61388
 
-Ulangan cara P memberi waktu 3 dan 7 detik; cara Q memberi 5 dan 6 detik. Setiap hasil P dibandingkan dengan setiap hasil Q sehingga ada empat pasangan. Dalam berapa pasangan hasil Q lebih lama?
 
-A. 3 pasangan
-B. 2 pasangan
-C. 4 pasangan
-D. 1 pasangan
 
-**Kunci: B.** Lima lebih lama dari 3 tetapi lebih singkat dari 7. Enam juga lebih lama dari 3 tetapi lebih singkat dari 7. Jadi Q lebih lama pada dua dari empat perbandingan. Tidak semua ulangan satu cara selalu lebih lama pada catatan ini.
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-074.png)
 
-## 75. Sulit
+ Dua hasil jumlah kata dikenali pada versi P adalah 3 dan 7. Dua hasil versi Q ialah 5 dan 6. Setiap hasil P dipasangkan dengan setiap hasil Q. Dalam berapa pasangan Q lebih besar?
 
-Ari berkata lintasan baru menambah jarak 3 langkah. Catatan lama mulai di 0 dan berhenti 5; catatan baru mulai 2 dan berhenti 8 pada garis ukur sama. Perubahan jarak nyata ialah ...
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-A. 3 langkah
-B. 6 langkah
-C. 2 langkah
-D. 1 langkah
+**Kunci: B.** Q5 dan Q6 masing-masing lebih besar dari P3, tetapi keduanya lebih kecil dari P7. Dua dari empat pasangan.
 
-**Kunci: D.** Jarak lama 5−0=5, baru 8−2=6. Selisih jarak 6−5=1. Membandingkan angka tempat berhenti 8 dengan 5 mengabaikan bahwa titik mulai baru bergeser 2.
+## 75. Sulit — ID 61390
 
-## 76. Sulit
+Pada diagram, garis lama menghubungkan penanda 0 dan 5, garis baru penanda 2 dan 8. Sela sama besar dan tidak menghitung penanda sebagai petak. Berapa beda panjang kedua garis?
 
-Kain P kehilangan 3 sendok air, Q kehilangan 5. Tetapi P mulai 3 sendok dan Q mulai 10. Seorang anak berkata Q pasti sudah lebih kering pada akhir. Apa perbaikannya?
+- **A.** 2 petak
+- **B.** 3 petak
+- **C.** 6 petak
+- **D.** 1 petak
 
-A. P sudah 0, Q masih 5; kehilangan lebih banyak belum berarti sisa lebih sedikit
-B. keduanya pasti sama kering
-C. Q pasti 0 karena kehilangan paling banyak
-D. P pasti masih 3 karena jumlah awal tidak boleh berubah
+**Kunci: D.** Panjang lama 5−0=5, baru 8−2=6; selisihnya satu. Nomor penanda akhir bukan panjang.
 
-**Kunci: A.** Kurangi kehilangan dari air awal. P 3−3=0, Q 10−5=5. Banyak yang hilang dan banyak yang tersisa adalah dua ukuran berbeda; keputusan harus cocok dengan tujuan pertanyaan.
+## 76. Sulit — ID 61392
 
-## 77. Sulit
+Lembar P berawal tiga kata yang belum diperiksa dan ketiganya telah diperiksa. Lembar Q berawal sepuluh, lima telah diperiksa. Mana tepat tentang sisanya?
 
-Guru mencatat mobil yang sama di lintasan sama, cara lepas sama, tiga kali tanpa beban dan tiga kali dengan satu balok. Mengapa tetap perlu mencatat hasil tiap ulangan, bukan hanya jarak terjauh tiap kelompok?
+- **A.** P sisa 0, Q sisa 5; hasil diperiksa lebih banyak tidak selalu berarti sisa lebih sedikit.
+- **B.** P dan Q sama-sama sisa 0.
+- **C.** Q sisa 0 karena lima lebih besar dari tiga.
+- **D.** P masih sisa 3.
 
-A. karena hanya angka terjauh pasti salah
-B. agar bebas mengganti angka lain
-C. agar variasi dan hasil yang tidak sesuai dugaan tetap terlihat
-D. karena ulangan lain tidak berhubungan sama sekali
+**Kunci: A.** P 3−3=0, Q 10−5=5. Banyak yang diperiksa berbeda dari banyak yang tersisa.
 
-**Kunci: C.** Memilih angka terjauh saja dapat menyembunyikan variasi dan memberi gambaran yang tidak mewakili semua hasil. Catatan lengkap membantu menilai pola serta keanehan, bukan menjamin satu hasil tertentu.
+## 77. Sulit — ID 61394
 
-## 78. Sulit
+Versi A dinilai tiga kali dan hasilnya 4,6,5. Versi B juga tiga kali: 3,7,4. Mengapa tidak cukup hanya melaporkan hasil terbesar masing-masing?
 
-Tiga uji memakai A: kertas tebal, lipatan P; B: kertas tipis, lipatan Q; C: kertas tebal, lipatan Q. Kondisi lain sama. Untuk menilai pengaruh lipatan dengan bahan tetap, bandingkan ...
+- **A.** Nilai terbesar pasti salah.
+- **B.** Semua hasil lain boleh diganti.
+- **C.** Hasil lain menunjukkan variasi dan mungkin mengubah gambaran perbandingan.
+- **D.** Dua versi harus dinyatakan sama tanpa catatan.
 
-A. A dan C
-B. B dan C
-C. ketiganya harus selalu dijumlahkan
-D. A dan B
+**Kunci: C.** Hanya mengambil maksimum menyembunyikan variasi. Semua hasil yang tercatat membantu menilai pola dan keterbatasan.
 
-**Kunci: A.** A/C sama-sama tebal tetapi beda lipatan. B/C justru beda ketebalan dengan lipatan sama. A/B mengubah keduanya sehingga tidak memisahkan lipatan dari bahan.
+## 78. Sulit — ID 61396
 
-## 79. Sulit
 
-Tiga uji memakai A: tebal-P, B: tipis-Q, C: tebal-Q. Untuk melengkapi seluruh gabungan dua ketebalan dan dua lipatan, uji tambahan ialah ...
 
-A. tipis-Q lagi saja
-B. tipis-P
-C. tebal-P lagi saja
-D. tebal-Q lagi saja
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-078.png)
 
-**Kunci: B.** Empat gabungan ialah tebal-P, tebal-Q, tipis-P, tipis-Q. Tiga sudah ada; hanya tipis-P belum diuji. Ulangan berguna untuk kestabilan tetapi tidak menggantikan gabungan yang belum ada.
+ Tiga contoh kartu: A huruf besar hitam, B huruf kecil biru, C huruf besar biru. Agar membandingkan warna dengan ukuran huruf tetap, pilih pasangan ...
 
-## 80. Sulit
+- **A.** A dan C
+- **B.** A dan B
+- **C.** B dan C
+- **D.** Ketiganya tanpa pemisahan
 
-Satu eksperimen hanya membandingkan kertas tebal-lipatan P dengan tipis-lipatan Q. Kedua hasil berbeda. Anak berkata, “Berarti tebal dan lipatan P pasti masing-masing membantu.” Mengapa belum sah?
+**Kunci: A.** A dan C sama-sama huruf besar, berbeda warna. B/C membedakan ukuran dan A/B berbeda kedua unsur.
 
-A. karena bahan pasti lebih penting dari lipatan tanpa uji
-B. karena dua kondisi tak pernah boleh dibandingkan
-C. karena hasil berbeda pasti salah
-D. pengaruh kedua faktor belum dipisahkan
+## 79. Sulit — ID 61398
 
-**Kunci: D.** Dua faktor berubah bersama. Beda hasil belum menunjukkan kontribusi masing-masing, bahkan bisa saja hanya satu yang berperan. Perlu gabungan tambahan yang menjaga salah satu faktor tetap.
+Tiga kartu yang sudah dibuat: huruf besar-hitam, kecil-biru, besar-biru. Untuk memiliki empat gabungan dari dua ukuran dan dua warna, kartu tambahan ialah ...
 
-## 81. Sulit
+- **A.** Huruf kecil-biru lagi
+- **B.** Huruf kecil-hitam
+- **C.** Huruf besar-hitam lagi
+- **D.** Huruf besar-biru lagi
 
-Simulasi pasti mengikuti salah satu aturan: tombol P menambah 1 bola, atau menambah 2 bola. Wadah mula-mula berisi 3, kapasitasnya 10. Setelah P ditekan dua kali, isinya 7. Aturan yang cocok ialah ...
+**Kunci: B.** Empat kombinasi adalah besar-hitam, besar-biru, kecil-hitam, kecil-biru. Hanya kecil-hitam belum ada.
 
-A. tidak ada yang cocok
-B. keduanya cocok
-C. setiap tekan menambah 1
-D. setiap tekan menambah 2
+## 80. Sulit — ID 61400
 
-**Kunci: D.** Tambahan total 7−3=4 dari dua tekanan. Menambah dua tiap tekanan memberi 3→5→7, belum mencapai batas 10. Aturan tambah satu memberi 5 pada akhir sehingga tidak cocok.
+Dua kartu berbeda ukuran huruf dan warna sekaligus, lalu hasil pengamatan berbeda. Seorang anak berkata kedua perubahan masing-masing membantu. Apa yang belum ditunjukkan?
 
-## 82. Sulit
+- **A.** Bahwa kedua kartu berbeda.
+- **B.** Bahwa pengamatan memberi hasil berbeda.
+- **C.** Bahwa ukuran dan warna dapat dicatat.
+- **D.** Pengaruh masing-masing unsur secara terpisah.
 
-Dua model membuat lampu menyala: model A mengikuti tombol P, model B mengikuti tombol Q. Tiga uji memakai P/Q sama-sama mati, sama-sama aktif, sama-sama mati. Semua hasil cocok keduanya. Mengapa tiga uji belum memilih model?
+**Kunci: D.** Karena kedua unsur berubah bersama, selisih hasil tidak menunjukkan kontribusi tiap unsur.
 
-A. karena jumlah tiga selalu terlalu sedikit pada semua masalah
-B. P dan Q tidak pernah dibuat berbeda
-C. karena kedua model pasti sama aturan
-D. karena hasil yang cocok harus dibuang
+## 81. Sulit — ID 61402
 
-**Kunci: B.** Saat P dan Q sama, dua model selalu memprediksi hasil sama. Satu uji dengan keadaan berbeda dapat lebih membedakan daripada banyak ulangan keadaan yang tak memisahkan model. Bukan sekadar jumlah uji yang penting.
+Dua resep pola bilangan: setiap langkah tambah satu atau tambah dua. Angka awal 3. Setelah dua langkah, angka akhir 7. Resep mana cocok?
 
-## 83. Sulit
+- **A.** Tambah satu setiap langkah
+- **B.** Kedua resep
+- **C.** Tidak satu pun
+- **D.** Tambah dua setiap langkah
 
-Model A membuka gerbang mainan tepat bila kartu merah, selain itu menutupnya. Model B membuka tepat bila kartu bernomor 1, selain itu menutupnya. Merah 1 membuka gerbang; merah 2 juga membuka. Di antara dua model yang dijamin salah satunya benar, pilih ...
+**Kunci: D.** Tambah dua menghasilkan 3,5,7. Tambah satu menghasilkan 3,4,5, bukan 7.
 
-A. keduanya tetap cocok
-B. model B
-C. keduanya pasti salah
-D. model A
+## 82. Sulit — ID 61404
 
-**Kunci: D.** Merah 1 memberi terbuka pada dua model, belum membedakan. Merah 2 tetap terbuka menurut A tetapi tertutup menurut B. Uji kedua menyingkirkan B dalam keluarga dua model yang diberikan.
+Calon aturan A memberi stiker pada gambar merah; aturan B pada gambar bintang. Tiga contoh yang diperlihatkan hanya merah-bintang atau biru-bulat. Mengapa belum bisa memilih aturan?
 
-## 84. Sulit
+- **A.** Tiga contoh selalu tidak cukup untuk semua teka-teki.
+- **B.** Semua contoh memiliki kedua ciri bersama atau tidak keduanya, sehingga dua aturan memprediksi sama.
+- **C.** Dua aturan pasti memiliki arti sama.
+- **D.** Semua contoh harus dihapus.
 
-Tanaman P awal 4 akhir 10 cm; Q awal 7 akhir 11 cm. Anak memilih cara Q karena “tumbuh lebih banyak”. Pernyataan yang benar ialah ...
+**Kunci: B.** Merah-bintang memenuhi keduanya, biru-bulat tidak memenuhi keduanya. Tidak ada contoh yang memisahkan ciri.
 
-A. P bertambah 10 cm, Q 11 cm
-B. P/Q sama pertumbuhan karena sama-sama bertambah
-C. P bertambah 6 cm, Q 4 cm; alasan tentang pertumbuhan itu tidak cocok
-D. Q bertambah 7 cm sehingga pasti terbaik
+## 83. Sulit — ID 61406
 
-**Kunci: C.** Tinggi akhir Q memang lebih besar, tetapi pertumbuhan P 6 lebih besar dari Q 4. Memilih berdasarkan tinggi akhir mungkin tujuan lain; klaim tumbuh lebih banyak harus memakai perubahan dari awal.
+Dua calon aturan lembar latihan: A memberi centang hanya untuk kartu merah, B hanya untuk kartu nomor 1. Merah 1 tercatat centang; merah 2 juga centang. Salah satu aturan dijamin benar. Mana cocok?
 
-## 85. Sulit
+- **A.** Aturan B
+- **B.** Keduanya
+- **C.** Tidak satu pun
+- **D.** Aturan A
 
-Dua pita bergerak bersama ketika kipas dinyalakan, tetapi jendela juga terbuka lebih lebar. Guru akan melakukan dua uji baru: kipas mati dan aktif dengan jendela tetap. Apa yang harus sama lagi agar perbandingan masuk akal?
+**Kunci: D.** Merah 1 cocok keduanya. Merah 2 sesuai A tetapi tidak B. Maka A satu-satunya calon sesuai catatan.
 
-A. hasilnya wajib dibuat sama sebelum mencoba
-B. posisi pita dan cara mengamati
-C. semua nama murid harus diganti
-D. status kipas harus sama agar tak ada perbedaan
+## 84. Sulit — ID 61408
 
-**Kunci: B.** Bukaan jendela sudah dijaga; posisi pita dan cara mengamati juga dapat memengaruhi hasil. Kipas justru sengaja berbeda karena itulah faktor yang diuji. Kondisi sama tidak berarti hasil harus disamakan.
 
-## 86. Sulit
 
-Simulasi punya tombol P dan Q. Jika hanya P, lampu mati; hanya Q, mati; keduanya, menyala; tidak keduanya, mati. Aturan yang cocok pada keempat catatan ialah ...
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-084.png)
 
-A. cukup Q aktif
-B. cukup P aktif
-C. cukup salah satu aktif
-D. P dan Q harus aktif bersama
+ Ilustrasi P panjangnya 4 petak sebelum revisi dan 10 setelahnya; Q mula-mula 7, akhir 11. Rani menyebut Q bertambah lebih banyak. Apa koreksinya?
 
-**Kunci: D.** Aturan gabungan memprediksi satu-satunya nyala pada kedua tombol aktif. Tiga aturan lain memprediksi nyala pada setidaknya salah satu keadaan satu tombol, berlawanan dengan catatan.
+- **A.** P bertambah 10, Q11.
+- **B.** P dan Q bertambah sama.
+- **C.** P bertambah 6, Q bertambah 4. Pertambahan P lebih besar.
+- **D.** Q bertambah 7.
 
-## 87. Sulit
+**Kunci: C.** Kurangi masing-masing nilai awal dari nilai akhir. Q lebih panjang pada akhir, tetapi P bertambah lebih banyak.
 
-Simulasi menunjukkan hanya P aktif: menyala; hanya Q aktif: menyala; keduanya aktif: mati; keduanya mati: mati. Aturan yang cocok ialah ...
+## 85. Sulit — ID 61410
 
-A. paling sedikit satu aktif
-B. keduanya harus aktif
-C. cukup P aktif tanpa melihat Q
-D. tepat satu tombol aktif
+Guru ingin membandingkan keterbacaan judul pada dua warna teks. Ukuran huruf sudah dibuat sama. Ciri lain mana perlu sama agar judul dapat dibandingkan dengan lebih jelas?
 
-**Kunci: D.** Aturan tepat satu membedakan satu tombol dari dua tombol. Paling sedikit satu akan menyala juga saat keduanya aktif; aturan cukup P juga salah pada keadaan kedua tombol aktif yang tercatat mati.
+- **A.** Warna teks yang justru diuji
+- **B.** Isi judul dan kriteria pengamatan
+- **C.** Jumlah kata yang dikenali harus sama
+- **D.** Hasil pilihan pengamat harus ditentukan lebih dahulu
 
-## 88. Sulit
+**Kunci: B.** Isi dan patokan yang sama membuat perbandingan lebih terkait warna. Warna memang berbeda, hasil tetap diamati.
 
-Setelah bel sekolah, jalan depan sekolah ramai. Dua dugaan ialah bel secara langsung membuat semua kendaraan bergerak, atau waktu pulang bersama meningkatkan kendaraan penjemput. Bukti yang lebih sesuai memeriksa dugaan kedua ialah ...
+## 86. Sulit — ID 61412
 
-A. catat jenis dan waktu kedatangan penjemput serta jadwal pulang
-B. anggap setiap suara bel di rumah pasti membuat jalan ramai
-C. hitung huruf kata bel saja
-D. ganti warna seragam lalu hapus catatan lalu lintas
 
-**Kunci: A.** Dugaan kedua memprediksi hubungan dengan penjemput dan waktu pulang. Data itu lebih relevan daripada ciri kata bel. Sekadar urutan bel lalu ramai tidak membuktikan pengaruh langsung suara terhadap semua pengemudi.
 
-## 89. Sulit
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-086.png)
 
-Uji A dan B sama bahan, ukuran, air awal, tetapi berbeda angin. Uji C dan D sama angin, bahan, air awal, tetapi berbeda ukuran. Pertanyaan “apakah angin mengubah lama kering?” ditelaah terutama dari ...
+ Pada tabel, kartu berbintang saja tidak mendapat centang, berbingkai saja tidak, kedua ciri mendapat centang, tanpa kedua ciri tidak. Aturan mana cocok?
 
-A. C dan D
-B. jumlah nama keempat uji
-C. A dan B
-D. A dan C tanpa tahu kondisi lainnya
+- **A.** Centang jika bintang saja cukup.
+- **B.** Centang jika bingkai saja cukup.
+- **C.** Centang jika sedikitnya salah satu ciri ada.
+- **D.** Centang hanya jika bintang dan bingkai bersama.
 
-**Kunci: C.** A/B menjaga tiga faktor lain dan membedakan angin. C/D menelaah ukuran dengan angin tetap. Memilih pasangan harus mengikuti pertanyaan, bukan hanya banyak datanya.
+**Kunci: D.** Hanya kombinasi kedua ciri sama-sama ada mendapat centang. Aturan atau atau satu ciri saja gagal pada baris lain.
 
-## 90. Sulit
+## 87. Sulit — ID 61414
 
-Uji A memakai mobil merah tanpa beban di permukaan halus; uji B mobil biru dengan beban di permukaan kasar. Jenis mobil dan cara pelepasan dibuat sama. Guru boleh menambah satu uji untuk membandingkan beban saja dengan A. Rancangan tambahan yang tepat ialah ...
 
-A. mobil biru dengan beban di permukaan kasar
-B. mobil merah tanpa beban di permukaan kasar
-C. mobil merah dengan beban di permukaan halus
-D. mobil biru tanpa beban di permukaan halus
 
-**Kunci: C.** Uji tambahan merah/dengan beban/halus hanya berbeda beban dari A merah/tanpa beban/halus. Calon biru/tanpa beban/halus mengubah warna tetapi tidak beban; merah/tanpa beban/kasar mengubah permukaan; biru/dengan beban/kasar mengulang B dan mengubah tiga faktor dari A.
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-087.png)
 
-## 91. Sulit
+ Kartu merah saja dicentang, bintang saja dicentang, keduanya tidak, dan tanpa satu pun ciri tidak. Aturan mana cocok untuk seluruh tabel?
 
-Pada satu uji balok, garis ukur bersatuan langkah ternyata tidak mulai dari nol: posisi awal 2, posisi akhir 9. Anak menulis jarak 9. Setelah diperbaiki, angka jarak dan besar pengurangan catatan ialah ...
+- **A.** Centang bila sedikitnya satu ciri dimiliki.
+- **B.** Centang bila kedua ciri dimiliki.
+- **C.** Centang bila merah tanpa memperhatikan bintang.
+- **D.** Centang bila tepat satu dari merah dan bintang dimiliki.
 
-A. 7 langkah dan 7
-B. 7 langkah dan 2 langkah
-C. 9 langkah dan 0
-D. 11 langkah dan 2
+**Kunci: D.** Tepat satu menerima kedua baris satu ciri, menolak baris kedua ciri dan baris tanpa ciri.
 
-**Kunci: B.** Jarak 9−2=7. Catatan semula 9 terlalu besar 2, sehingga dikurangi 2. Posisi akhir bukan jarak bila titik awal bukan nol.
+## 88. Sulit — ID 61416
 
-## 92. Sulit
+Dalam cerita kelas rekaan, pada hari seni jumlah buku gambar dan krayon yang dibawa anak sama-sama bertambah. Seorang tokoh menyimpulkan buku gambar menyebabkan banyak krayon. Penjelasan lain yang cocok adalah ...
 
-Dua dugaan untuk pita bergerak: hanya kipas yang dapat menggerakkannya, atau kipas maupun hembusan lain dapat menggerakkannya. Kipas mati, lalu guru meniup perlahan dan pita bergerak. Hasil itu ...
+- **A.** Kegiatan seni membuat anak membawa kedua jenis alat lebih banyak.
+- **B.** Buku gambar pasti selalu menghasilkan krayon sendiri.
+- **C.** Krayon membuat semua buku gambar berubah ukuran.
+- **D.** Jumlah buku dan krayon harus selalu sama.
 
-A. mendukung kedua dugaan sama kuat
-B. membuktikan kipas tidak pernah dapat menggerakkan pita
-C. menolak kata hanya pada dugaan pertama, sesuai dugaan kedua
-D. membuktikan pita pasti bergerak sendiri tanpa hembusan
+**Kunci: A.** Kegiatan seni dapat menjadi alasan bersama bagi dua perubahan. Dua jumlah yang meningkat bersama belum menunjukkan bahwa satu menyebabkan yang lain.
 
-**Kunci: C.** Gerak tanpa kipas tetapi dengan hembusan lain menjadi contoh tandingan terhadap hanya kipas. Itu tidak menolak bahwa kipas juga dapat berperan pada keadaan lain. Perhatikan bagian klaim yang benar-benar diuji.
+## 89. Sulit — ID 61418
 
-## 93. Sulit
+A dan B sama ukuran huruf, isi judul dan jenis huruf, tetapi berbeda warna. C dan D sama warna, isi dan jenis huruf, tetapi berbeda ukuran. Untuk pertanyaan tentang warna teks, pasangan mana paling sesuai?
 
-Rani membandingkan dua cara melipat, tetapi menguji semua P pagi dan semua Q sore saat ruangan lebih berangin. Satu perbaikan rancangan ialah ...
+- **A.** C dan D
+- **B.** A dan C tanpa keterangan lain
+- **C.** A dan B
+- **D.** B dan D tanpa keterangan lain
 
-A. hapus semua keterangan waktu
-B. anggap waktu tak mungkin terkait kondisi ruangan
-C. pilih hasil sore sebagai benar karena lebih akhir
-D. atur agar kedua lipatan diuji pada kondisi angin sebanding
+**Kunci: C.** A/B hanya membedakan warna dalam ciri yang diberikan. C/D membedakan ukuran.
 
-**Kunci: D.** Jika kelompok lipatan selalu bersamaan dengan perubahan waktu/angin, hasil dapat dipengaruhi kondisi itu. Mencari kondisi sebanding membantu memisahkannya; mengganti urutan saja tanpa mengendalikan keadaan belum otomatis cukup.
+## 90. Sulit — ID 61420
 
-## 94. Sulit
+Poster A memiliki huruf besar, hitam, dengan bingkai. Poster B huruf kecil, biru, tanpa bingkai. Rani ingin menilai ukuran huruf dengan membandingkan satu versi baru terhadap A. Versi baru mana lebih sesuai?
 
-Pada uji kain, seluruh pengamatan di kelompok P dicatat oleh Ari dengan penggaris bersatuan cm; Q oleh Bela yang salah mengira angka mm sebagai cm. Angka P/Q berbeda besar. Apa langkah pertama sebelum menilai bahan?
+- **A.** Huruf besar, biru, dengan bingkai.
+- **B.** Huruf besar, hitam, tanpa bingkai.
+- **C.** Huruf kecil, hitam, dengan bingkai.
+- **D.** Huruf kecil, biru, tanpa bingkai.
 
-A. rata-ratakan angka tanpa membetulkan satuan
-B. nyatakan bahan Q pasti sepuluh kali lebih baik
-C. buang semua catatan P karena lebih kecil
-D. perbaiki pembacaan satuan dari catatan asli dan samakan cara ukur
+**Kunci: C.** Pilihan pertama mengubah ukuran saja, sementara warna dan bingkai sama seperti A. Pilihan lain mengubah faktor berbeda atau banyak faktor.
 
-**Kunci: D.** Kesalahan pembacaan satuan dapat membuat selisih yang bukan perubahan bahan. Tinjau angka asli dan cara baca dahulu. Menggabungkan angka yang maknanya berbeda tidak menghilangkan kesalahan itu.
+## 91. Sulit — ID 61422
 
-## 95. Sulit
 
-Model A memprediksi hasil selalu 2 langkah lebih jauh daripada model B pada uji tertentu. Penggaris hanya memberi dua tanda kategori “dekat” dan “jauh”, dan kedua prediksi jatuh di kategori dekat. Mengapa alat ini belum membedakan model?
 
-A. ukurannya terlalu kasar untuk selisih yang diprediksi
-B. model yang berbeda pasti tidak bisa diuji apa pun
-C. kategori dekat membuktikan model A saja
-D. dua langkah selalu berarti tidak ada perbedaan
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-091.png)
 
-**Kunci: A.** Dua prediksi berbeda berubah menjadi label pengamatan sama pada alat ini. Perlu ukuran yang mampu membedakan selisih tersebut atau uji lain dengan prediksi lebih terpisah. Bukan berarti kedua model identik.
+ Garis pada gambar terletak dari penanda 2 sampai 9, dengan sela satu petak. Catatan lama menyebut panjang 9 petak. Berapa panjang yang tepat dan besar koreksinya?
 
-## 96. Sulit
+- **A.** 7 petak; kurangi 7 petak.
+- **B.** 7 petak; kurangi catatan 2 petak.
+- **C.** 9 petak; tidak perlu koreksi.
+- **D.** 11 petak; tambah 2 petak.
 
-Pada garis ukur sama dengan satuan langkah, perjalanan P dari 1 ke 6 lalu kembali 4. Perjalanan Q dari 0 ke 8 lalu kembali 5. Jika membandingkan total jarak, P dan Q ialah ...
+**Kunci: B.** Panjang ialah 9−2=7. Angka lama 9 terlalu besar dua petak. Ini ukuran garis pada kertas.
 
-A. 4 dan 5 langkah
-B. 7 dan 11 langkah
-C. 5 dan 8 langkah
-D. 6 dan 8 langkah
+## 92. Sulit — ID 61424
 
-**Kunci: B.** P menempuh 5 ke depan ditambah 2 kembali, total 7. Q menempuh 8 ditambah 3, total 11. Posisi akhir 4/5 mengukur lokasi, bukan total perjalanan. Pilih ukuran yang sesuai dengan pertanyaan uji.
+Dugaan pertama berbunyi “Hanya gambar bintang yang memperoleh stiker.” Dugaan kedua menyebut bunga juga dapat memperoleh stiker. Pada catatan, satu gambar bunga tanpa bintang memperoleh stiker. Apa artinya?
 
-## 97. Sulit
+- **A.** Kedua dugaan pasti sama-sama benar.
+- **B.** Semua bintang pasti tidak memperoleh stiker.
+- **C.** Kata hanya pada dugaan pertama terbantahkan; contoh cocok dengan dugaan kedua.
+- **D.** Gambar bunga sebenarnya bintang.
 
-Empat gabungan dua tombol sudah dicoba. Catatan “P aktif/Q mati” satu kali menyala dan satu kali mati padahal alat diklaim selalu sama pada kondisi sama. Apa yang perlu ditinjau?
+**Kunci: C.** Bunga tanpa bintang merupakan contoh yang tidak cocok dengan klaim hanya bintang. Ini tidak membuktikan semua bunga atau semua bintang pasti mendapat stiker.
 
-A. jumlah tombol harus otomatis menjadi tiga
-B. pilih salah satu hasil tanpa alasan dan sembunyikan lainnya
-C. klaim kondisi sama, pencatatan, atau kestabilan aturan alat
-D. kedua hasil pasti sama karena kata sama disebut
+## 93. Sulit — ID 61426
 
-**Kunci: C.** Dua hasil bertentangan pada keadaan yang diklaim identik menunjukkan setidaknya ada hal yang belum sesuai, misalnya faktor tak tercatat atau salah baca. Belum dapat memilih tepat bagian mana tanpa pemeriksaan tambahan.
+Semua poster huruf besar ditampilkan pada versi cetak yang jelas; semua poster huruf kecil pada versi salinan buram. Hasil keterbacaan berbeda. Apa keterbatasan perbandingan?
 
-## 98. Sulit
+- **A.** Hanya ukuran berubah pada kedua kelompok.
+- **B.** Kejernihan salinan tidak dicatat.
+- **C.** Seluruh data membuktikan ukuran pasti penyebab tunggal.
+- **D.** Ukuran huruf dan kejernihan gambar berubah bersama.
 
-Seorang anak menyimpulkan latihan membaca tidak membantu karena dua anak yang lebih sering latihan mendapat nilai sama dengan dua anak lain. Tidak ada nilai awal atau keterangan kesulitan tugas. Batas bukti yang tepat ialah ...
+**Kunci: D.** Perbedaan dua unsur membuat pengaruh ukuran belum terpisah dari kejernihan.
 
-A. nilai awal tidak pernah diperlukan untuk membandingkan perubahan
-B. nilai akhir sama belum menilai perubahan dan kondisi awal tiap anak
-C. latihan pasti tidak pernah membantu siapa pun
-D. latihan pasti satu-satunya sebab semua nilai
+## 94. Sulit — ID 61428
 
-**Kunci: B.** Anak dapat berawal berbeda dan mengerjakan kondisi berbeda. Data akhir saja tidak menunjukkan seberapa besar perubahan atau peran latihan. Itu tidak otomatis membuktikan manfaat maupun ketiadaan manfaat pada semua orang.
+Dalam tabel panjang gambar, P tertulis dalam sentimeter. Q tertulis dalam milimeter tetapi dibaca sebagai sentimeter. Apa yang perlu dilakukan sebelum membandingkan?
 
-## 99. Sulit
+- **A.** Rata-ratakan angka tanpa koreksi.
+- **B.** Anggap angka Q pasti berarti lebih panjang.
+- **C.** Buang catatan P karena lebih kecil.
+- **D.** Periksa angka asli dan satuan, lalu gunakan satuan yang sebanding.
+
+**Kunci: D.** Kesalahan satuan bisa membuat selisih yang bukan perubahan panjang gambar. Perbaiki pembacaan sebelum menilai.
+
+## 95. Sulit — ID 61430
+
+Resep pola A memprediksi enam bintang, resep B empat. Laporan hanya memberi kategori “ada bintang” atau “tidak ada bintang”. Mengapa laporan belum membedakan dua resep tersebut?
+
+- **A.** Kedua prediksi masuk kategori ada bintang walaupun jumlah berbeda.
+- **B.** Dua resep berbeda pasti setara pada semua contoh.
+- **C.** Empat bintang sama dengan enam.
+- **D.** Kedua resep memprediksi tanpa bintang.
+
+**Kunci: A.** Kategori hanya mengenali keberadaan, bukan jumlah. Data itu belum membedakan enam dari empat.
+
+## 96. Sulit — ID 61432
+
+
+
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-096.png)
+
+ P terdiri atas garis sepanjang 5 dan 2 petak. Q terdiri atas garis sepanjang 8 dan 3 petak. Jika yang dibandingkan adalah jumlah panjang dua garis pada tiap gambar, berapa hasil P dan Q?
+
+- **A.** 5 dan 8 petak
+- **B.** 7 dan 11 petak
+- **C.** 4 dan 5 petak
+- **D.** 6 dan 8 petak
+
+**Kunci: B.** P=5+2=7, Q=8+3=11. Pertanyaan meminta jumlah panjang, bukan salah satu garis saja.
+
+## 97. Sulit — ID 61434
+
+Dua lembar hasil menilai kartu yang digambarkan sama persis dengan aturan dan kriteria sama. Satu mencatat centang, satu tidak. Apa yang perlu ditinjau?
+
+- **A.** Pilih hasil yang paling disukai dan abaikan lainnya.
+- **B.** Kedua hasil pasti sebetulnya sama.
+- **C.** Apakah kondisi benar-benar sama, catatan benar, dan aturan diterapkan konsisten.
+- **D.** Tambah satu kartu baru tanpa membahas catatan lama.
+
+**Kunci: C.** Hasil berbeda pada keadaan diklaim sama menunjukkan informasi perlu ditinjau. Belum diketahui penyebab ketidaksesuaian.
+
+## 98. Sulit — ID 61436
+
+Dua kelompok rekaan mendapat jumlah kata dikenali sama pada akhir kegiatan membaca. Kelompok A lebih banyak sesi latihan, tetapi tidak ada catatan awal atau kesulitan bacaan. Apa batas simpulannya?
+
+- **A.** Latihan pasti tidak membantu siapa pun.
+- **B.** Hasil akhir sama belum menunjukkan besarnya perubahan atau pengaruh latihan.
+- **C.** Kelompok A pasti lebih banyak mengalami kemajuan.
+- **D.** Semua bacaan pasti sama sulit.
+
+**Kunci: B.** Kondisi awal dan kesulitan bacaan belum diketahui. Hasil akhir saja belum cukup untuk menimbang perubahan atau penyebabnya.
+
+## 99. Sulit — ID 61438
 
 Sebuah uji hanya menunjukkan P terjadi sebelum Q. Tiga penjelasan masih mungkin: P memengaruhi Q; kejadian lain memengaruhi keduanya; atau urutannya kebetulan. Kesimpulan terkuat dari data yang disebut ialah ...
 
-A. P pasti satu-satunya penyebab Q
-B. kejadian lain pasti penyebabnya
-C. kebetulan pasti satu-satunya penjelasan
-D. urutan waktu sudah tercatat, tetapi tiga penjelasan belum dipisahkan
+- **A.** P pasti satu-satunya penyebab Q
+- **B.** kejadian lain pasti penyebabnya
+- **C.** kebetulan pasti satu-satunya penjelasan
+- **D.** urutan waktu sudah tercatat, tetapi tiga penjelasan belum dipisahkan
 
 **Kunci: D.** Data sebelum/sesudah belum memilih satu mekanisme di antara tiga kemungkinan itu. Diperlukan pengamatan pembeda atau rancangan uji yang sesuai. Menghindari kesimpulan berlebihan tidak berarti menghapus pengamatan waktunya.
 
-## 100. Sulit
+## 100. Sulit — ID 61440
 
-Dua model simulasi memprediksi sama pada tiga uji pertama, tetapi berbeda pada uji 4: model A memberi 8 titik, model B memberi 5. Guru hanya dapat melakukan satu uji tambahan. Pilihan paling berguna untuk membedakan model ialah ...
 
-A. uji 4, lalu catat jumlah titik dengan teliti
-B. memilih model yang namanya lebih awal
-C. ulangi uji 1 saja karena sudah cocok keduanya
-D. ulangi uji 2 dan buang hasil lain
 
-**Kunci: A.** Uji dengan prediksi berbeda berpotensi menyingkirkan salah satu model jika hasilnya sesuai salah satunya. Jika hasil justru lain, tinjau kedua model atau kondisi uji; jangan memaksa selalu harus satu yang benar tanpa jaminan itu.
+![Tabel perbandingan atau ilustrasi kertas](gambar/revisi-logika2-sebab-100.png)
+
+ Dua resep pola A dan B memberi jumlah titik sama pada tiga gambar pertama, tetapi berbeda pada gambar keempat: A memprediksi 8, B memprediksi 5. Gambar keempat belum ditinjau. Informasi mana paling membantu membedakan kedua resep?
+
+- **A.** Jumlah titik pada gambar keempat
+- **B.** Jumlah titik gambar pertama saja
+- **C.** Jumlah titik gambar kedua saja
+- **D.** Urutan abjad nama resep
+
+**Kunci: A.** Prediksi keempat berbeda, sehingga pengamatan jumlah titik di sana dapat membedakan kedua calon. Jika data berbeda dari keduanya, kedua resep perlu ditinjau.

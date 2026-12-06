@@ -1,1106 +1,1108 @@
-# Soal dan pembahasan — 06-kebersihan-tubuh
+# Kebersihan tubuh — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Soal ini melatih kebiasaan kebersihan diri, cuci tangan, perawatan gigi, pakaian, perlengkapan pribadi, etika batuk dan bersin, serta cara meminta bantuan yang aman. Materi adalah pendidikan kesehatan umum, bukan diagnosis atau pengganti pendampingan.
 
-Kaus terkena tanah setelah bermain di luar. Apa kebiasaan kebersihan yang sesuai setelah kegiatan?
+## 1. Mudah — ID 68602
 
-A. membersihkan diri dan mengganti pakaian bila perlu dengan bantuan orang tua
-B. tetap memakai pakaian basah dan kotor sepanjang hari
-C. meminjam pakaian dalam teman
-D. mengoleskan cairan pembersih sembarangan
+Bel istirahat berbunyi. Sari hendak membuka bekal dan makan. Kebiasaan apa yang dilakukan terlebih dahulu?
 
-**Kunci: A.** Membersihkan tubuh dan memakai pakaian bersih adalah bagian dari kebiasaan sehat.
+- **A.** cuci tangan memakai sabun dan air bersih mengalir
+- **B.** menyikat rambut dahulu
+- **C.** menyimpan bekal sampai pulang
+- **D.** mengganti sepatu sebelum makan
 
-## 2. Mudah
+**Kunci: A.** Mencuci tangan sebelum makan membantu mengurangi kotoran dan kuman pada tangan.
 
-Anak berkeringat setelah bergerak. Bagaimana merawat kebersihan diri dan pakaian?
+## 2. Mudah — ID 68604
 
-A. meminjam pakaian dalam teman
-B. mengoleskan cairan pembersih sembarangan
-C. membersihkan diri dan mengganti pakaian bila perlu dengan bantuan orang tua
-D. tetap memakai pakaian basah dan kotor sepanjang hari
+Di wastafel sekolah tersedia air bersih mengalir, sabun cuci tangan, dan pengering. Benda yang membantu membersihkan tangan saat digosok adalah ...
 
-**Kunci: C.** Membersihkan tubuh dan memakai pakaian bersih adalah bagian dari kebiasaan sehat.
+- **A.** pengering
+- **B.** sisir
+- **C.** sabun cuci tangan
+- **D.** sikat gigi
 
-## 3. Mudah
+**Kunci: C.** Sabun digunakan bersama air untuk membantu mengangkat kotoran saat mencuci tangan.
 
-Ia pulang dari taman bermain. Apa kebiasaan kebersihan yang sesuai setelah kegiatan?
+## 3. Mudah — ID 68606
 
-A. membersihkan diri dan mengganti pakaian bila perlu dengan bantuan orang tua
-B. tetap memakai pakaian basah dan kotor sepanjang hari
-C. meminjam pakaian dalam teman
-D. mengoleskan cairan pembersih sembarangan
+Riko akan mencuci tangan dengan sabun. Apa yang dilakukan sebelum memakai sabun?
 
-**Kunci: A.** Membersihkan tubuh dan memakai pakaian bersih adalah bagian dari kebiasaan sehat.
+- **A.** basahi tangan dengan air bersih mengalir
+- **B.** keringkan tangan terlebih dahulu
+- **C.** pakai handuk sebelum membasahi
+- **D.** simpan sabun dan langsung pergi
 
-## 4. Mudah
+**Kunci: A.** Tangan dibasahi dahulu sebelum diberi sabun.
 
-Waktu mandi tiba setelah pulang sekolah. Bagaimana merawat kebersihan diri dan pakaian?
+## 4. Mudah — ID 68608
 
-A. meminjam pakaian dalam teman
-B. mengoleskan cairan pembersih sembarangan
-C. membersihkan diri dan mengganti pakaian bila perlu dengan bantuan orang tua
-D. tetap memakai pakaian basah dan kotor sepanjang hari
+Nia telah menggosok seluruh bagian tangannya dengan sabun sesuai contoh guru. Apa tahap berikutnya?
 
-**Kunci: C.** Membersihkan tubuh dan memakai pakaian bersih adalah bagian dari kebiasaan sehat.
+- **A.** pakai handuk tanpa membilas
+- **B.** kembali bermain sebelum bersih
+- **C.** bilas dengan air bersih mengalir
+- **D.** oleskan sabun ke pakaian
 
-## 5. Mudah
+**Kunci: C.** Pembilasan membantu membawa sabun dan kotoran yang terangkat keluar dari tangan.
 
-Seragam terkena cipratan air bersih. Apa kebiasaan kebersihan yang sesuai setelah kegiatan?
+## 5. Mudah — ID 68610
 
-A. membersihkan diri dan mengganti pakaian bila perlu dengan bantuan orang tua
-B. tetap memakai pakaian basah dan kotor sepanjang hari
-C. meminjam pakaian dalam teman
-D. mengoleskan cairan pembersih sembarangan
+Rara selesai menggunakan toilet sekolah. Sebelum kembali ke kelas, ia perlu ...
 
-**Kunci: A.** Membersihkan tubuh dan memakai pakaian bersih adalah bagian dari kebiasaan sehat.
+- **A.** mencuci tangan dengan sabun dan air bersih mengalir
+- **B.** hanya merapikan buku
+- **C.** mengeringkan tangan tanpa mencuci
+- **D.** menunggu sampai waktu pulang untuk cuci tangan
 
-## 6. Mudah
+**Kunci: A.** Setelah menggunakan toilet adalah waktu penting untuk mencuci tangan.
 
-Anak pulang untuk beristirahat setelah bermain hingga badan berdebu dan pakaian lembap. Bagaimana merawat kebersihan diri dan pakaian?
+## 6. Mudah — ID 68612
 
-A. membersihkan diri dan mengganti pakaian bila perlu dengan bantuan orang tua
-B. tetap memakai pakaian basah dan kotor sepanjang hari
-C. meminjam pakaian dalam teman
-D. mengoleskan cairan pembersih sembarangan
+Setelah membilas tangan, guru menyediakan tisu bersih sekali pakai. Apa fungsinya?
 
-**Kunci: A.** Membersihkan tubuh dan memakai pakaian bersih adalah bagian dari kebiasaan sehat.
+- **A.** mengeringkan tangan
+- **B.** mengganti sabun pada tahap awal
+- **C.** membersihkan gigi
+- **D.** menandai giliran olahraga
 
-## 7. Mudah
+**Kunci: A.** Tisu bersih dapat dipakai untuk mengeringkan tangan sesudah selesai mencuci.
 
-Teman mengingatkan bahwa bajunya kotor. Apa kebiasaan kebersihan yang sesuai setelah kegiatan?
+## 7. Mudah — ID 68614
 
-A. meminjam pakaian dalam teman
-B. mengoleskan cairan pembersih sembarangan
-C. membersihkan diri dan mengganti pakaian bila perlu dengan bantuan orang tua
-D. tetap memakai pakaian basah dan kotor sepanjang hari
+Usai bermain, baju Dodi basah oleh keringat dan terkena tanah. Baju ganti bersih tersedia di rumah. Apa yang membantu merawat diri?
 
-**Kunci: C.** Membersihkan tubuh dan memakai pakaian bersih adalah bagian dari kebiasaan sehat.
+- **A.** simpan baju bersih bersama baju kotor yang basah
+- **B.** pakai baju yang sama terus tanpa membersihkan diri
+- **C.** bersihkan tubuh sesuai kebutuhan dan ganti pakaian bersih
+- **D.** gunakan baju teman tanpa meminta bantuan
 
-## 8. Mudah
+**Kunci: C.** Membersihkan tubuh dan mengganti pakaian yang kotor atau basah membantu menjaga kenyamanan dan kebersihan.
 
-Tangan dan kaki berdebu. Bagaimana merawat kebersihan diri dan pakaian?
+## 8. Mudah — ID 68616
 
-A. membersihkan diri dan mengganti pakaian bila perlu dengan bantuan orang tua
-B. tetap memakai pakaian basah dan kotor sepanjang hari
-C. meminjam pakaian dalam teman
-D. mengoleskan cairan pembersih sembarangan
+Untuk membersihkan gigi sehari-hari, Lala menggunakan ...
 
-**Kunci: A.** Membersihkan tubuh dan memakai pakaian bersih adalah bagian dari kebiasaan sehat.
+- **A.** sikat gigi pribadi dan pasta gigi sesuai arahan orang tua
+- **B.** sisir rambut dan handuk
+- **C.** sabun untuk pakaian
+- **D.** sikat yang sudah dipakai temannya
 
-## 9. Mudah
+**Kunci: A.** Sikat gigi pribadi dengan pasta gigi yang sesuai membantu menjaga kebersihan mulut.
 
-Pakaian terasa lembap setelah kegiatan. Apa kebiasaan kebersihan yang sesuai setelah kegiatan?
+## 9. Mudah — ID 68618
 
-A. meminjam pakaian dalam teman
-B. mengoleskan cairan pembersih sembarangan
-C. membersihkan diri dan mengganti pakaian bila perlu dengan bantuan orang tua
-D. tetap memakai pakaian basah dan kotor sepanjang hari
+Salah satu waktu yang dianjurkan untuk menyikat gigi setiap hari adalah ...
 
-**Kunci: C.** Membersihkan tubuh dan memakai pakaian bersih adalah bagian dari kebiasaan sehat.
+- **A.** hanya saat pelajaran PJOK
+- **B.** sekali setiap minggu
+- **C.** sebelum tidur malam
+- **D.** hanya ketika gigi sakit
 
-## 10. Mudah
+**Kunci: C.** Menyikat gigi sebelum tidur merupakan bagian dari kebiasaan perawatan gigi sehari-hari.
 
-Orang tua menyiapkan baju ganti setelah anak berkeringat dan bajunya kotor. Bagaimana merawat kebersihan diri dan pakaian?
+## 10. Mudah — ID 68620
 
-A. meminjam pakaian dalam teman
-B. mengoleskan cairan pembersih sembarangan
-C. membersihkan diri dan mengganti pakaian bila perlu dengan bantuan orang tua
-D. tetap memakai pakaian basah dan kotor sepanjang hari
+Di tempat sikat gigi, satu sikat berlabel Nita dan satu berlabel Dira. Sikat untuk Nita adalah ...
 
-**Kunci: C.** Membersihkan tubuh dan memakai pakaian bersih adalah bagian dari kebiasaan sehat.
+- **A.** sikat berlabel Dira
+- **B.** keduanya dipakai bersama
+- **C.** sikat berlabel Nita
+- **D.** sikat siapa saja yang paling dekat
 
-## 11. Mudah
+**Kunci: C.** Sikat gigi merupakan perlengkapan pribadi.
 
-Setelah memegang benda kotor, anak hendak membuka bekal. Sebelum menyentuh makanan, apa yang perlu dilakukan?
+## 11. Mudah — ID 68622
 
-A. meniup telapak tangan
-B. mencuci tangan hanya setelah tidur
-C. mencuci tangan dengan sabun sebelum makan
-D. mengusap tangan ke baju
+Sebelum berangkat sekolah, Bayu merapikan rambut dengan perlengkapan pribadinya. Benda yang sesuai ialah ...
 
-**Kunci: C.** Sabun dan air bersih membantu membersihkan tangan sebelum menyentuh makanan.
+- **A.** sikat gigi
+- **B.** kaus kaki
+- **C.** sisir
+- **D.** sendok
 
-## 12. Mudah
+**Kunci: C.** Sisir digunakan untuk merapikan rambut.
 
-Teman mengajak makan buah bersama. Apa langkah kebersihan sebelum membuka bekal?
+## 12. Mudah — ID 68624
 
-A. mencuci tangan dengan sabun sebelum makan
-B. mengusap tangan ke baju
-C. meniup telapak tangan
-D. mencuci tangan hanya setelah tidur
+Setelah bermain, sela kuku Sita tampak kotor. Ia belum tahu cara merawatnya. Apa yang tepat?
 
-**Kunci: A.** Sabun dan air bersih membantu membersihkan tangan sebelum menyentuh makanan.
+- **A.** minta bantuan orang tua untuk membersihkan kuku saat merawat tangan
+- **B.** tutup kuku dengan stiker agar tidak terlihat
+- **C.** abaikan sampai waktu belajar selesai setiap hari
+- **D.** pakai bahan pembersih yang tidak dikenali
 
-## 13. Mudah
+**Kunci: A.** Kuku perlu ikut dijaga kebersihannya. Anak dapat meminta bantuan orang dewasa jika belum mampu.
 
-Bel istirahat berbunyi dan bekal akan dibuka. Sebelum menyentuh makanan, apa yang perlu dilakukan?
+## 13. Mudah — ID 68626
 
-A. mencuci tangan dengan sabun sebelum makan
-B. mengusap tangan ke baju
-C. meniup telapak tangan
-D. mencuci tangan hanya setelah tidur
+Nia merasa akan bersin dan memiliki tisu bersih. Apa yang digunakan untuk menutup mulut dan hidung?
 
-**Kunci: A.** Sabun dan air bersih membantu membersihkan tangan sebelum menyentuh makanan.
+- **A.** tisu sekali pakai itu
+- **B.** buku pelajaran teman
+- **C.** permukaan meja
+- **D.** tangan teman
 
-## 14. Mudah
+**Kunci: A.** Tisu dapat membantu menutup mulut dan hidung saat bersin. Buang tisu sesudah dipakai dan bersihkan tangan.
 
-Ia selesai bermain dan hendak mengambil bekal. Apa langkah kebersihan sebelum membuka bekal?
+## 14. Mudah — ID 68628
 
-A. meniup telapak tangan
-B. mencuci tangan hanya setelah tidur
-C. mencuci tangan dengan sabun sebelum makan
-D. mengusap tangan ke baju
+Rara menggunakan tisu sekali pakai saat batuk. Setelah itu, tisu diletakkan ...
 
-**Kunci: C.** Sabun dan air bersih membantu membersihkan tangan sebelum menyentuh makanan.
+- **A.** kembali ke kotak tisu bersih
+- **B.** di meja untuk dipakai teman
+- **C.** di tempat sampah yang sesuai
+- **D.** di saku teman
 
-## 15. Mudah
+**Kunci: C.** Tisu bekas dibuang pada tempat sampah, bukan disimpan bersama tisu bersih.
 
-Anak baru pulang dari halaman dan akan makan. Sebelum menyentuh makanan, apa yang perlu dilakukan?
+## 15. Mudah — ID 68630
 
-A. meniup telapak tangan
-B. mencuci tangan hanya setelah tidur
-C. mencuci tangan dengan sabun sebelum makan
-D. mengusap tangan ke baju
+Seno selesai mengelus kucing peliharaan bersama orang tua. Sebelum menyiapkan makan, apa yang dilakukan?
 
-**Kunci: C.** Sabun dan air bersih membantu membersihkan tangan sebelum menyentuh makanan.
+- **A.** bersihkan meja saja tanpa mencuci tangan
+- **B.** ganti sisir rambut
+- **C.** cuci tangan dengan sabun dan air bersih mengalir
+- **D.** gunakan pakaian untuk mengelap tangan
 
-## 16. Mudah
+**Kunci: C.** Setelah menyentuh hewan dan sebelum makan termasuk kesempatan penting mencuci tangan.
 
-Kelas akan makan bersama. Apa langkah kebersihan sebelum membuka bekal?
+## 16. Mudah — ID 68632
 
-A. mencuci tangan dengan sabun sebelum makan
-B. mengusap tangan ke baju
-C. meniup telapak tangan
-D. mencuci tangan hanya setelah tidur
+Di rumah, orang tua menyiapkan air bersih, sabun mandi yang sesuai, dan handuk pribadi. Kegiatan yang menggunakan ketiga benda itu adalah ...
 
-**Kunci: A.** Sabun dan air bersih membantu membersihkan tangan sebelum menyentuh makanan.
+- **A.** mandi dan mengeringkan tubuh
+- **B.** menyikat gigi saja
+- **C.** menggambar
+- **D.** membersihkan buku
 
-## 17. Mudah
+**Kunci: A.** Air dan sabun mandi membantu membersihkan tubuh, lalu handuk pribadi membantu mengeringkan.
 
-Tangan kotor setelah menggambar dan makanan akan dibuka. Sebelum menyentuh makanan, apa yang perlu dilakukan?
+## 17. Mudah — ID 68634
 
-A. mencuci tangan dengan sabun sebelum makan
-B. mengusap tangan ke baju
-C. meniup telapak tangan
-D. mencuci tangan hanya setelah tidur
+Saat akan mencuci tangan, sabun di wastafel kelas habis. Apa yang dilakukan Rina?
 
-**Kunci: A.** Sabun dan air bersih membantu membersihkan tangan sebelum menyentuh makanan.
+- **A.** beri tahu guru agar dapat memakai tempat cuci tangan yang mempunyai sabun
+- **B.** anggap sabun tidak perlu pada semua keadaan
+- **C.** gunakan cairan tanpa label
+- **D.** tunggu sepanjang hari tanpa mencari bantuan
 
-## 18. Mudah
+**Kunci: A.** Guru dapat membantu menyediakan sabun atau mengarahkan Rina ke fasilitas yang sesuai.
 
-Selesai bermain pasir, anak ingin memegang camilan. Apa langkah kebersihan sebelum membuka bekal?
+## 18. Mudah — ID 68636
 
-A. meniup telapak tangan
-B. mencuci tangan hanya setelah tidur
-C. mencuci tangan dengan sabun sebelum makan
-D. mengusap tangan ke baju
+Sendok yang akan digunakan Luki jatuh ke lantai. Orang tua berada di dekatnya. Apa tindakan yang tepat?
 
-**Kunci: C.** Sabun dan air bersih membantu membersihkan tangan sebelum menyentuh makanan.
+- **A.** langsung gunakan karena tempat duduk bersih
+- **B.** anggap sendok masih bersih tanpa diperiksa
+- **C.** minta bantuan untuk mengganti atau membersihkan sendok sebelum makan
+- **D.** simpan sendok jatuh bersama sendok bersih
 
-## 19. Mudah
+**Kunci: C.** Alat makan yang jatuh perlu ditangani sebelum dipakai.
 
-Sebelum memegang roti, tangannya perlu dibersihkan. Sebelum menyentuh makanan, apa yang perlu dilakukan?
+## 19. Mudah — ID 68638
 
-A. mencuci tangan dengan sabun sebelum makan
-B. mengusap tangan ke baju
-C. meniup telapak tangan
-D. mencuci tangan hanya setelah tidur
+Dina belum bisa merapikan pakaian setelah mandi sendiri. Ia membutuhkan bantuan dan merasa nyaman dengan orang tua. Apa yang dapat dilakukan?
 
-**Kunci: A.** Sabun dan air bersih membantu membersihkan tangan sebelum menyentuh makanan.
+- **A.** meminta bantuan orang tua dan menyampaikan apa yang dibutuhkan
+- **B.** menerima semua bantuan dari siapa saja tanpa boleh berkata tidak
+- **C.** menyembunyikan kebutuhan agar tidak diketahui
+- **D.** mengabaikan rasa tidak nyaman saat dibantu
 
-## 20. Mudah
+**Kunci: A.** Anak berhak meminta bantuan orang dewasa terpercaya dan menyampaikan batas kenyamanan tubuhnya.
 
-Ia akan membantu menata makanan. Apa langkah kebersihan sebelum membuka bekal?
+## 20. Mudah — ID 68640
 
-A. meniup telapak tangan
-B. mencuci tangan hanya setelah tidur
-C. mencuci tangan dengan sabun sebelum makan
-D. mengusap tangan ke baju
+Dito memiliki handuk bersih yang disimpan di tempatnya. Setelah mandi, alat yang paling sesuai untuk mengeringkan badan adalah ...
 
-**Kunci: C.** Sabun dan air bersih membantu membersihkan tangan sebelum menyentuh makanan.
+- **A.** pakaian basah yang baru dipakai bermain
+- **B.** handuk bekas yang belum dibersihkan
+- **C.** handuk pribadi yang bersih
+- **D.** lap meja yang sedang digunakan
 
-## 21. Mudah
+**Kunci: C.** Handuk pribadi yang bersih sesuai untuk mengeringkan tubuh.
 
-Sikat gigi miliknya tertukar dengan milik saudara. Bagaimana membersihkan gigi dengan perlengkapan yang sesuai?
+## 21. Mudah — ID 68642
 
-A. menggosok gigi dengan benda tajam
-B. menggunakan sabun mandi untuk gigi
-C. menggunakan sikat gigi sendiri dan pasta gigi secukupnya dengan bantuan orang tua
-D. memakai sikat gigi bergantian tanpa dibersihkan
+Setelah membersihkan diri, Sari merasa kulitnya perih. Apa yang perlu dilakukan?
 
-**Kunci: C.** Sikat gigi pribadi membantu menjaga kebersihan; mintalah bantuan orang dewasa bila perlu.
+- **A.** mencoba berbagai cairan tanpa diketahui orang dewasa
+- **B.** diam saja meski merasa tidak nyaman
+- **C.** beri tahu orang tua atau pendamping terpercaya
+- **D.** anggap perih selalu berarti tubuh sudah bersih
 
-## 22. Mudah
+**Kunci: C.** Keluhan pada tubuh perlu diketahui orang dewasa agar anak mendapat bantuan yang sesuai.
 
-Setelah makan malam ia bersiap membersihkan mulut. Apa pilihan perlengkapan dan bantuan untuk merawat gigi?
+## 22. Mudah — ID 68644
 
-A. menggosok gigi dengan benda tajam
-B. menggunakan sabun mandi untuk gigi
-C. menggunakan sikat gigi sendiri dan pasta gigi secukupnya dengan bantuan orang tua
-D. memakai sikat gigi bergantian tanpa dibersihkan
+Saat mencuci tangan, guru mengingatkan agar tidak hanya menggosok telapak. Bagian lain yang juga perlu dibersihkan adalah ...
 
-**Kunci: C.** Sikat gigi pribadi membantu menjaga kebersihan; mintalah bantuan orang dewasa bila perlu.
+- **A.** ujung sepatu
+- **B.** bagian luar tas
+- **C.** punggung tangan dan sela jari
+- **D.** lengan baju
 
-## 23. Mudah
+**Kunci: C.** Seluruh permukaan tangan perlu digosok dengan sabun, termasuk punggung tangan dan sela jari.
 
-Temannya menawarkan sikat yang sama. Bagaimana membersihkan gigi dengan perlengkapan yang sesuai?
+## 23. Mudah — ID 68646
 
-A. menggunakan sikat gigi sendiri dan pasta gigi secukupnya dengan bantuan orang tua
-B. memakai sikat gigi bergantian tanpa dibersihkan
-C. menggosok gigi dengan benda tajam
-D. menggunakan sabun mandi untuk gigi
+Raka akan berangkat sekolah setelah sarapan. Menurut kebiasaan perawatan gigi yang dianjurkan, kapan sikat gigi pagi dilakukan?
 
-**Kunci: A.** Sikat gigi pribadi membantu menjaga kebersihan; mintalah bantuan orang dewasa bila perlu.
+- **A.** sesudah sarapan
+- **B.** hanya saat gigi terasa sakit
+- **C.** setelah pulang setiap minggu
+- **D.** saat sudah tidur
 
-## 24. Mudah
+**Kunci: A.** Anjuran perawatan gigi sehari-hari mencakup menyikat gigi sesudah sarapan dan sebelum tidur malam.
 
-Ada sikat baru dan sikat orang lain. Apa pilihan perlengkapan dan bantuan untuk merawat gigi?
+## 24. Mudah — ID 68648
 
-A. menggunakan sikat gigi sendiri dan pasta gigi secukupnya dengan bantuan orang tua
-B. memakai sikat gigi bergantian tanpa dibersihkan
-C. menggosok gigi dengan benda tajam
-D. menggunakan sabun mandi untuk gigi
+Setelah memakai sisir pribadi, Maya mengembalikannya ke tempat bersih yang sudah disiapkan. Apa tujuannya?
 
-**Kunci: A.** Sikat gigi pribadi membantu menjaga kebersihan; mintalah bantuan orang dewasa bila perlu.
+- **A.** menjaga perlengkapan tetap terawat dan mudah ditemukan
+- **B.** mengubah pemiliknya setiap hari
+- **C.** menganggap sisir tidak akan pernah perlu dibersihkan
+- **D.** mencampurkannya dengan pakaian kotor
 
-## 25. Mudah
+**Kunci: A.** Penyimpanan yang teratur membantu menjaga kebersihan barang pribadi.
 
-Dua sikat tersedia dengan nama pemilik berbeda. Anak akan membersihkan gigi. Bagaimana membersihkan gigi dengan perlengkapan yang sesuai?
+## 25. Mudah — ID 68650
 
-A. menggosok gigi dengan benda tajam
-B. menggunakan sabun mandi untuk gigi
-C. menggunakan sikat gigi sendiri dan pasta gigi secukupnya dengan bantuan orang tua
-D. memakai sikat gigi bergantian tanpa dibersihkan
+Dua kaus disiapkan untuk kegiatan sekolah. Kaus A bersih dan kering, kaus B basah dan kotor dari permainan kemarin. Kaus yang dipilih adalah ...
 
-**Kunci: C.** Sikat gigi pribadi membantu menjaga kebersihan; mintalah bantuan orang dewasa bila perlu.
+- **A.** B
+- **B.** keduanya dipakai tanpa memilih
+- **C.** A
+- **D.** keduanya harus tetap basah
 
-## 26. Mudah
+**Kunci: C.** Pakaian bersih dan kering sesuai untuk dipakai setelah membersihkan diri.
 
-Waktu membersihkan gigi tiba di rumah. Apa pilihan perlengkapan dan bantuan untuk merawat gigi?
+## 26. Mudah — ID 68652
 
-A. menggunakan sikat gigi sendiri dan pasta gigi secukupnya dengan bantuan orang tua
-B. memakai sikat gigi bergantian tanpa dibersihkan
-C. menggosok gigi dengan benda tajam
-D. menggunakan sabun mandi untuk gigi
+Tio akan batuk dan tidak memiliki tisu. Apa yang dapat digunakan untuk menutup mulut dan hidung?
 
-**Kunci: A.** Sikat gigi pribadi membantu menjaga kebersihan; mintalah bantuan orang dewasa bila perlu.
+- **A.** bagian dalam siku atau lengan
+- **B.** telapak tangan teman
+- **C.** buku yang akan dipakai bersama
+- **D.** bekal makanan
 
-## 27. Mudah
+**Kunci: A.** Bagian dalam siku dapat digunakan sebagai cara menutup batuk ketika tisu tidak tersedia. Setelah itu, bersihkan tangan.
 
-Anak belum terbiasa memakai pasta gigi. Bagaimana membersihkan gigi dengan perlengkapan yang sesuai?
+## 27. Mudah — ID 68654
 
-A. menggunakan sikat gigi sendiri dan pasta gigi secukupnya dengan bantuan orang tua
-B. memakai sikat gigi bergantian tanpa dibersihkan
-C. menggosok gigi dengan benda tajam
-D. menggunakan sabun mandi untuk gigi
+Rara bermain tanah hingga tangannya berdebu. Walaupun belum akan makan, ia perlu ...
 
-**Kunci: A.** Sikat gigi pribadi membantu menjaga kebersihan; mintalah bantuan orang dewasa bila perlu.
+- **A.** mencuci tangan dengan sabun dan air bersih mengalir
+- **B.** menunggu sampai ada noda yang lebih besar
+- **C.** mengusap tangan ke tas
+- **D.** mengganti sepatu saja
 
-## 28. Mudah
+**Kunci: A.** Tangan yang kotor perlu dibersihkan, tidak hanya pada saat hendak makan.
 
-Orang tua menyiapkan sikat gigi pribadi dan pasta gigi untuk membantu anak. Apa pilihan perlengkapan dan bantuan untuk merawat gigi?
+## 28. Mudah — ID 68656
 
-A. menggunakan sikat gigi sendiri dan pasta gigi secukupnya dengan bantuan orang tua
-B. memakai sikat gigi bergantian tanpa dibersihkan
-C. menggosok gigi dengan benda tajam
-D. menggunakan sabun mandi untuk gigi
+Teman Lani belum membawa perlengkapan kebersihan yang diperlukan. Apa tindakan yang membantu?
 
-**Kunci: A.** Sikat gigi pribadi membantu menjaga kebersihan; mintalah bantuan orang dewasa bila perlu.
+- **A.** ajak meminta bantuan guru dengan baik
+- **B.** menertawakan teman itu di depan kelas
+- **C.** mengambil alat pribadi anak lain tanpa izin
+- **D.** menyembunyikan perlengkapan yang tersedia
 
-## 29. Mudah
+**Kunci: A.** Kebersihan dapat dibantu tanpa mempermalukan teman. Guru dapat membantu menyediakan kebutuhan.
 
-Perlengkapan gigi disimpan bersama keluarga. Bagaimana membersihkan gigi dengan perlengkapan yang sesuai?
+## 29. Mudah — ID 68658
 
-A. menggosok gigi dengan benda tajam
-B. menggunakan sabun mandi untuk gigi
-C. menggunakan sikat gigi sendiri dan pasta gigi secukupnya dengan bantuan orang tua
-D. memakai sikat gigi bergantian tanpa dibersihkan
+Guru menyiapkan sabun cuci tangan dan deterjen untuk mencuci pakaian yang digunakan orang dewasa. Untuk tangan anak, yang dipakai adalah ...
 
-**Kunci: C.** Sikat gigi pribadi membantu menjaga kebersihan; mintalah bantuan orang dewasa bila perlu.
+- **A.** deterjen pakaian
+- **B.** keduanya dicampur sendiri
+- **C.** sabun cuci tangan
+- **D.** cairan tanpa keterangan
 
-## 30. Mudah
+**Kunci: C.** Gunakan produk yang memang sesuai bagi tubuh dengan arahan orang dewasa.
 
-Anak bertanya alat apa untuk membersihkan gigi. Apa pilihan perlengkapan dan bantuan untuk merawat gigi?
+## 30. Mudah — ID 68660
 
-A. menggosok gigi dengan benda tajam
-B. menggunakan sabun mandi untuk gigi
-C. menggunakan sikat gigi sendiri dan pasta gigi secukupnya dengan bantuan orang tua
-D. memakai sikat gigi bergantian tanpa dibersihkan
+Seusai kegiatan sehari-hari, Dini membersihkan tubuh lalu memakai pakaian bersih. Kebiasaan itu membantu ...
 
-**Kunci: C.** Sikat gigi pribadi membantu menjaga kebersihan; mintalah bantuan orang dewasa bila perlu.
+- **A.** menjamin Dini tidak pernah sakit
+- **B.** menggantikan semua kebutuhan istirahat
+- **C.** menjaga kebersihan dan kenyamanan tubuh
+- **D.** membuat cuci tangan tidak perlu lagi
 
-## 31. Sedang
+**Kunci: C.** Perawatan tubuh merupakan satu bagian hidup sehat; bukan jaminan mutlak dan tidak menggantikan kebiasaan sehat lain.
 
-Wajah berdebu setelah bermain. Orang tua berada dekat kamar mandi dan siap membantu. Bagaimana membersihkan wajah tanpa menggosok kasar atau memakai benda berbahaya?
+## 31. Sedang — ID 68662
 
-A. mengorek mata atau telinga dengan benda
-B. menggosok wajah keras-keras
-C. membersihkan wajah hati-hati dengan air bersih serta meminta bantuan orang tua bila perlu
-D. memasukkan sabun ke mata
+Raka telah mencuci tangan sebelum makan. Ia kemudian menggunakan toilet dan ingin melanjutkan makan. Apa yang perlu dilakukan sebelum kembali memegang bekal?
 
-**Kunci: C.** Air bersih dan gerak hati-hati membantu membersihkan wajah. Anak meminta bantuan bila belum mampu, tanpa menggosok mata atau memakai benda berbahaya.
+- **A.** cukup mengingat bahwa tadi sudah mencuci tangan
+- **B.** mengganti tempat duduk tanpa membersihkan tangan
+- **C.** mencuci tangan lagi dengan sabun dan air bersih mengalir
+- **D.** mengelap tangan ke pakaian
 
-## 32. Sedang
+**Kunci: C.** Mencuci tangan sebelum makan tidak menggantikan cuci tangan setelah menggunakan toilet.
 
-Anak ingin membersihkan keringat di sekitar wajah, bukan menggosok bola matanya. Apa cara membersihkan wajah dengan hati-hati?
+## 32. Sedang — ID 68664
 
-A. membersihkan wajah hati-hati dengan air bersih serta meminta bantuan orang tua bila perlu
-B. memasukkan sabun ke mata
-C. mengorek mata atau telinga dengan benda
-D. menggosok wajah keras-keras
+Nia sudah mencuci tangan. Ketika akan makan, sendoknya jatuh ke lantai kotor. Apa yang masih perlu dilakukan?
 
-**Kunci: A.** Air bersih dan gerak hati-hati membantu membersihkan wajah. Anak meminta bantuan bila belum mampu, tanpa menggosok mata atau memakai benda berbahaya.
+- **A.** minta bantuan membersihkan atau mengganti sendok
+- **B.** menganggap sendok otomatis bersih karena tangan Nia bersih
+- **C.** mengambil sendok teman tanpa bertanya
+- **D.** menyimpan sendok jatuh bersama yang siap dipakai
 
-## 33. Sedang
+**Kunci: A.** Tangan dan alat makan perlu dirawat secara terpisah.
 
-Anak ingin membersihkan wajah tetapi tangannya kotor. Tangan perlu dibersihkan dan orang tua dapat membantu. Bagaimana membersihkan wajah tanpa menggosok kasar atau memakai benda berbahaya?
+## 33. Sedang — ID 68666
 
-A. mengorek mata atau telinga dengan benda
-B. menggosok wajah keras-keras
-C. membersihkan wajah hati-hati dengan air bersih serta meminta bantuan orang tua bila perlu
-D. memasukkan sabun ke mata
+Mira membasahi tangan, memakai sabun, dan menggosok tangan. Ia akan segera mengambil tisu pengering. Langkah apa yang masih perlu diselesaikan sebelum mengeringkan?
 
-**Kunci: C.** Air bersih dan gerak hati-hati membantu membersihkan wajah. Anak meminta bantuan bila belum mampu, tanpa menggosok mata atau memakai benda berbahaya.
+- **A.** menambahkan tisu tanpa membilas
+- **B.** menutup tangan dengan kain saja
+- **C.** membilas tangan dengan air bersih mengalir
+- **D.** menyimpan sabun tetapi membiarkan tangan berbusa
 
-## 34. Sedang
+**Kunci: C.** Sesudah menggosok dengan sabun, tangan perlu dibilas sebelum dikeringkan.
 
-Wajah terkena cat air yang aman untuk anak. Apa cara membersihkan wajah dengan hati-hati?
+## 34. Sedang — ID 68668
 
-A. membersihkan wajah hati-hati dengan air bersih serta meminta bantuan orang tua bila perlu
-B. memasukkan sabun ke mata
-C. mengorek mata atau telinga dengan benda
-D. menggosok wajah keras-keras
+Dua sikat gigi berwarna sama tersimpan di kamar mandi. Orang tua memberi label nama pada keduanya. Apa manfaat label bagi penggunanya?
 
-**Kunci: A.** Air bersih dan gerak hati-hati membantu membersihkan wajah. Anak meminta bantuan bila belum mampu, tanpa menggosok mata atau memakai benda berbahaya.
+- **A.** membantu menggunakan sikat milik masing-masing
+- **B.** membuat kedua sikat dapat dipakai bergantian
+- **C.** mengganti kebutuhan merawat sikat
+- **D.** menunjukkan siapa yang lebih sehat
 
-## 35. Sedang
+**Kunci: A.** Label memudahkan pemilik mengenali perlengkapan pribadi agar tidak tertukar.
 
-Anak akan membasuh wajah dan perlu menjaga agar sabun tidak masuk mata. Bagaimana membersihkan wajah tanpa menggosok kasar atau memakai benda berbahaya?
+## 35. Sedang — ID 68670
 
-A. membersihkan wajah hati-hati dengan air bersih serta meminta bantuan orang tua bila perlu
-B. memasukkan sabun ke mata
-C. mengorek mata atau telinga dengan benda
-D. menggosok wajah keras-keras
+Putri kembali dari kebun sekolah dengan tangan kotor, pakaian masih bersih dan kering. Guru meminta semua bersiap makan. Apa yang paling langsung perlu dilakukan Putri?
 
-**Kunci: A.** Air bersih dan gerak hati-hati membantu membersihkan wajah. Anak meminta bantuan bila belum mampu, tanpa menggosok mata atau memakai benda berbahaya.
+- **A.** cuci tangan memakai sabun dan air bersih mengalir sebelum makan
+- **B.** ganti seluruh pakaian walaupun masih bersih dan kering
+- **C.** menyikat rambut saja
+- **D.** tunda makan tanpa meminta bantuan
 
-## 36. Sedang
+**Kunci: A.** Kegiatan berkebun dapat mengotori tangan. Yang ditunjukkan perlu dibersihkan terlebih dahulu sebelum makan adalah tangannya.
 
-Debu menempel di pipi. Anak ingin membersihkannya tanpa benda keras atau gosokan kuat. Apa cara membersihkan wajah dengan hati-hati?
+## 36. Sedang — ID 68672
 
-A. mengorek mata atau telinga dengan benda
-B. menggosok wajah keras-keras
-C. membersihkan wajah hati-hati dengan air bersih serta meminta bantuan orang tua bila perlu
-D. memasukkan sabun ke mata
+Dodi selesai menggosok semua bagian tangannya sesuai contoh, tetapi belum membilas. Tia sudah menggosok dan membilas, tetapi belum mengeringkan. Siapa yang masih perlu membilas?
 
-**Kunci: C.** Air bersih dan gerak hati-hati membantu membersihkan wajah. Anak meminta bantuan bila belum mampu, tanpa menggosok mata atau memakai benda berbahaya.
+- **A.** Tia saja
+- **B.** keduanya
+- **C.** Dodi saja
+- **D.** tidak satu pun
 
-## 37. Sedang
+**Kunci: C.** Dodi belum melakukan pembilasan. Tia telah membilas dan tinggal mengeringkan dengan cara yang bersih.
 
-Anak kesulitan melihat kotoran di wajah. Bagaimana membersihkan wajah tanpa menggosok kasar atau memakai benda berbahaya?
+## 37. Sedang — ID 68674
 
-A. membersihkan wajah hati-hati dengan air bersih serta meminta bantuan orang tua bila perlu
-B. memasukkan sabun ke mata
-C. mengorek mata atau telinga dengan benda
-D. menggosok wajah keras-keras
+Lani membawa baju ganti bersih dalam tas dan baju olahraga lembap yang baru dipakai. Orang tua menyediakan kantong terpisah untuk pakaian kotor. Bagaimana penyimpanan yang sesuai?
 
-**Kunci: A.** Air bersih dan gerak hati-hati membantu membersihkan wajah. Anak meminta bantuan bila belum mampu, tanpa menggosok mata atau memakai benda berbahaya.
+- **A.** pisahkan baju olahraga lembap dari baju ganti bersih
+- **B.** masukkan keduanya bersama tanpa pemisah
+- **C.** letakkan baju bersih di lantai agar cepat ditemukan
+- **D.** pakai baju lembap untuk mengeringkan alat
 
-## 38. Sedang
+**Kunci: A.** Pemisahan membantu menjaga agar pakaian bersih tidak terkena kotoran dan basah dari pakaian yang telah dipakai.
 
-Wajah terkena debu setelah bermain. Apa cara membersihkan wajah dengan hati-hati?
+## 38. Sedang — ID 68676
 
-A. mengorek mata atau telinga dengan benda
-B. menggosok wajah keras-keras
-C. membersihkan wajah hati-hati dengan air bersih serta meminta bantuan orang tua bila perlu
-D. memasukkan sabun ke mata
+Saat mencuci tangan, Rara hanya menggosok kedua telapak. Guru mengingatkan seluruh permukaan tangan harus dibersihkan. Bagian mana yang juga perlu diperhatikan?
 
-**Kunci: C.** Air bersih dan gerak hati-hati membantu membersihkan wajah. Anak meminta bantuan bila belum mampu, tanpa menggosok mata atau memakai benda berbahaya.
+- **A.** warna kuku pada gambar buku
+- **B.** bagian luar keran saja
+- **C.** punggung tangan, sela jari, dan ujung jari
+- **D.** telapak kaki tanpa mencuci tangan lagi
 
-## 39. Sedang
+**Kunci: C.** Punggung tangan, sela serta ujung jari juga termasuk permukaan tangan yang perlu digosok dengan sabun.
 
-Ia ingin membersihkan keringat. Bagaimana membersihkan wajah tanpa menggosok kasar atau memakai benda berbahaya?
+## 39. Sedang — ID 68678
 
-A. mengorek mata atau telinga dengan benda
-B. menggosok wajah keras-keras
-C. membersihkan wajah hati-hati dengan air bersih serta meminta bantuan orang tua bila perlu
-D. memasukkan sabun ke mata
+Pada hari Minggu, Riko tidak pergi ke sekolah. Ia sudah menyikat gigi sesudah sarapan. Kapan perawatan gigi sehari-hari tersebut dilakukan lagi?
 
-**Kunci: C.** Air bersih dan gerak hati-hati membantu membersihkan wajah. Anak meminta bantuan bila belum mampu, tanpa menggosok mata atau memakai benda berbahaya.
+- **A.** minggu depan setelah libur
+- **B.** hanya apabila gigi mulai terasa sakit
+- **C.** sebelum tidur malam
+- **D.** saat memakai sepatu
 
-## 40. Sedang
+**Kunci: C.** Sikat gigi merupakan kebiasaan setiap hari, termasuk saat libur sekolah.
 
-Air bersih tersedia untuk membasuh wajah. Apa cara membersihkan wajah dengan hati-hati?
+## 40. Sedang — ID 68680
 
-A. membersihkan wajah hati-hati dengan air bersih serta meminta bantuan orang tua bila perlu
-B. memasukkan sabun ke mata
-C. mengorek mata atau telinga dengan benda
-D. menggosok wajah keras-keras
+Tangan Nia tampak tidak bernoda setelah menggunakan toilet. Apakah ia tetap perlu mencuci tangan?
 
-**Kunci: A.** Air bersih dan gerak hati-hati membantu membersihkan wajah. Anak meminta bantuan bila belum mampu, tanpa menggosok mata atau memakai benda berbahaya.
+- **A.** ya, karena tidak semua kotoran atau kuman terlihat
+- **B.** tidak, tangan tanpa noda pasti bersih
+- **C.** tidak, cuci tangan hanya saat bermain tanah
+- **D.** ya, tetapi cukup memakai handuk tanpa mencuci
 
-## 41. Sedang
+**Kunci: A.** Penampilan tangan tidak dapat menggantikan kebiasaan mencuci tangan setelah toilet.
 
-Kelompok selesai memakai toilet dan hendak kembali ke kelas. Apa langkah kebersihan tangan setelah memakai toilet?
+## 41. Sedang — ID 68682
 
-A. mencuci tangan dengan sabun dan air bersih
-B. langsung memegang makanan
-C. mengelap tangan pada dinding
-D. meminta teman membersihkan tangannya
+Dara menggunakan tisu saat batuk, lalu hendak membantu membagikan buku. Ia belum membuang tisu atau mencuci tangan. Apa yang perlu dilakukan terlebih dahulu?
 
-**Kunci: A.** Mencuci tangan setelah menggunakan toilet membantu menjaga kebersihan sebelum melakukan kegiatan lain.
+- **A.** buang tisu pada tempat sampah dan bersihkan tangan
+- **B.** simpan tisu bekas bersama buku yang akan dibagikan
+- **C.** bagikan buku dulu dan abaikan tisu
+- **D.** minta teman memakai tisu yang sama
 
-## 42. Sedang
+**Kunci: A.** Tisu sekali pakai yang sudah digunakan dibuang. Membersihkan tangan membantu menjaga kebersihan sebelum berbagi benda.
 
-Anak selesai memakai toilet; sabun dan air bersih tersedia di keran. Bagaimana menyiapkan tangan bersih sebelum kembali berkegiatan?
+## 42. Sedang — ID 68684
 
-A. mengelap tangan pada dinding
-B. meminta teman membersihkan tangannya
-C. mencuci tangan dengan sabun dan air bersih
-D. langsung memegang makanan
+Dito lupa membawa handuk saat kegiatan yang memerlukan pengeringan. Guru dapat menyediakan perlengkapan bersih untuk digunakan sendiri. Pilihan mana sesuai?
 
-**Kunci: C.** Mencuci tangan setelah menggunakan toilet membantu menjaga kebersihan sebelum melakukan kegiatan lain.
+- **A.** pakai handuk orang lain yang baru digunakan
+- **B.** gunakan baju kotor yang ada di tas
+- **C.** minta bantuan guru mendapatkan pengering bersih yang sesuai
+- **D.** abaikan kebutuhan dan rahasiakan dari guru
 
-## 43. Sedang
+**Kunci: C.** Bantuan guru memungkinkan Dito memakai perlengkapan yang sesuai tanpa menggunakan handuk bekas teman.
 
-Ia akan kembali ke kelas setelah dari toilet. Apa langkah kebersihan tangan setelah memakai toilet?
+## 43. Sedang — ID 68686
 
-A. mencuci tangan dengan sabun dan air bersih
-B. langsung memegang makanan
-C. mengelap tangan pada dinding
-D. meminta teman membersihkan tangannya
+Handuk milik Sari baru dicuci dan kering. Sebelum digunakan, handuk jatuh ke lantai kotor. Apa yang penting diperhatikan?
 
-**Kunci: A.** Mencuci tangan setelah menggunakan toilet membantu menjaga kebersihan sebelum melakukan kegiatan lain.
+- **A.** keadaan bersihnya dapat berubah; minta bantuan menilai dan menyiapkan pengganti
+- **B.** handuk pasti masih sama bersihnya karena baru dicuci
+- **C.** handuk berubah menjadi milik orang lain
+- **D.** warna handuk menentukan apakah jatuhnya berpengaruh
 
-## 44. Sedang
+**Kunci: A.** Benda yang sebelumnya bersih dapat kembali terkena kotoran. Peristiwa baru perlu diperhatikan.
 
-Seusai memakai toilet, anak hendak makan bersama dan diingatkan membersihkan tangan. Bagaimana menyiapkan tangan bersih sebelum kembali berkegiatan?
+## 44. Sedang — ID 68688
 
-A. mencuci tangan dengan sabun dan air bersih
-B. langsung memegang makanan
-C. mengelap tangan pada dinding
-D. meminta teman membersihkan tangannya
+Lani membandingkan dua pakaian. Satu tampak kotor tetapi berbau wangi, satu telah dicuci dan kering. Mengapa wangi saja tidak cukup sebagai tanda kebersihan?
 
-**Kunci: A.** Mencuci tangan setelah menggunakan toilet membantu menjaga kebersihan sebelum melakukan kegiatan lain.
+- **A.** bau wangi tidak membuktikan kotoran telah dibersihkan
+- **B.** semua pakaian wangi selalu kotor
+- **C.** warna pakaian menentukan kebersihan mutlak
+- **D.** pakaian yang telah dicuci tidak mungkin berbau
 
-## 45. Sedang
+**Kunci: A.** Wangi dan kebersihan bukan hal yang sama. Pilih pakaian berdasarkan keadaan dan perawatannya, bukan aroma saja.
 
-Anak baru selesai dari toilet lalu akan membantu membagikan pensil. Apa langkah kebersihan tangan setelah memakai toilet?
+## 45. Sedang — ID 68690
 
-A. mencuci tangan dengan sabun dan air bersih
-B. langsung memegang makanan
-C. mengelap tangan pada dinding
-D. meminta teman membersihkan tangannya
+Pagi hari, Raka memakai baju bersih. Setelah kegiatan olahraga, baju terlihat kotor dan basah. Apa yang perlu disiapkan sebelum berganti pakaian?
 
-**Kunci: A.** Mencuci tangan setelah menggunakan toilet membantu menjaga kebersihan sebelum melakukan kegiatan lain.
+- **A.** pakaian bersih dan tempat pribadi yang sesuai, dengan bantuan bila perlu
+- **B.** baju olahraga yang sama harus dipakai lagi tanpa dirawat
+- **C.** pakaian teman dipilih karena belum dipakai Raka
+- **D.** pewangi sebagai pengganti membersihkan tubuh
 
-## 46. Sedang
+**Kunci: A.** Pakaian dan kebutuhan kebersihan dapat berubah setelah aktivitas; anak dapat meminta bantuan untuk membersihkan diri dan berganti.
 
-Selesai memakai toilet, anak akan memegang alat belajar. Bagaimana menyiapkan tangan bersih sebelum kembali berkegiatan?
+## 46. Sedang — ID 68692
 
-A. mengelap tangan pada dinding
-B. meminta teman membersihkan tangannya
-C. mencuci tangan dengan sabun dan air bersih
-D. langsung memegang makanan
+Wastafel terlalu tinggi bagi Nia. Ia belum dapat meraih sabun dan keran dengan nyaman. Apa yang mendukung kebiasaannya?
 
-**Kunci: C.** Mencuci tangan setelah menggunakan toilet membantu menjaga kebersihan sebelum melakukan kegiatan lain.
+- **A.** memanjat benda yang belum disiapkan tanpa bantuan
+- **B.** berhenti menjaga kebersihan tangan di sekolah
+- **C.** minta guru menyediakan cara atau tempat cuci tangan yang mudah dijangkau
+- **D.** menganggap teman dapat mencuci tangan untuk dirinya tanpa partisipasi
 
-## 47. Sedang
+**Kunci: C.** Fasilitas yang mudah dijangkau dan bantuan orang dewasa membantu anak melakukan rutinitas dengan aman.
 
-Anak selesai buang air kecil. Apa langkah kebersihan tangan setelah memakai toilet?
+## 47. Sedang — ID 68694
 
-A. mengelap tangan pada dinding
-B. meminta teman membersihkan tangannya
-C. mencuci tangan dengan sabun dan air bersih
-D. langsung memegang makanan
+Setelah sarapan, Rina membersihkan sisa makanan pada wajah dengan air bersih. Apakah itu juga menyelesaikan kegiatan menyikat gigi?
 
-**Kunci: C.** Mencuci tangan setelah menggunakan toilet membantu menjaga kebersihan sebelum melakukan kegiatan lain.
+- **A.** ya; wajah bersih selalu berarti gigi sudah disikat
+- **B.** ya, jika wajah dikeringkan dengan handuk
+- **C.** tidak; gigi memerlukan perawatan sendiri dengan sikat pribadi dan pasta gigi yang sesuai
+- **D.** tidak; gigi cukup dirawat saat libur
 
-## 48. Sedang
+**Kunci: C.** Membersihkan wajah dan menyikat gigi merupakan dua kebiasaan yang berbeda.
 
-Anak baru selesai menggunakan toilet di kamar mandi. Bagaimana menyiapkan tangan bersih sebelum kembali berkegiatan?
+## 48. Sedang — ID 68696
 
-A. mencuci tangan dengan sabun dan air bersih
-B. langsung memegang makanan
-C. mengelap tangan pada dinding
-D. meminta teman membersihkan tangannya
+Sepulang PJOK, Dita perlu berganti pakaian yang kotor. Guru menunjukkan ruang ganti yang menyediakan privasi dan bantuan jika diperlukan. Mengapa tempat itu sesuai?
 
-**Kunci: A.** Mencuci tangan setelah menggunakan toilet membantu menjaga kebersihan sebelum melakukan kegiatan lain.
+- **A.** kebersihan dapat dirawat sambil menghormati ruang pribadi anak
+- **B.** ganti pakaian harus dilakukan di depan semua teman
+- **C.** setiap orang boleh membantu tanpa persetujuan
+- **D.** privasi berarti anak tidak boleh meminta bantuan
 
-## 49. Sedang
+**Kunci: A.** Anak berhak menjaga ruang pribadi sekaligus meminta bantuan orang dewasa tepercaya saat diperlukan.
 
-Anak selesai menggunakan toilet sekolah. Apa langkah kebersihan tangan setelah memakai toilet?
+## 49. Sedang — ID 68698
 
-A. mengelap tangan pada dinding
-B. meminta teman membersihkan tangannya
-C. mencuci tangan dengan sabun dan air bersih
-D. langsung memegang makanan
+Seorang teman mencuci tangan hanya dengan air walaupun sabun tersedia. Guru menjelaskan penggunaan sabun saat waktu penting. Apa yang diperbaiki dalam rutinitas itu?
 
-**Kunci: C.** Mencuci tangan setelah menggunakan toilet membantu menjaga kebersihan sebelum melakukan kegiatan lain.
+- **A.** ganti seluruh rutinitas dengan memakai pewangi
+- **B.** anggap air saja selalu sama dengan cuci tangan pakai sabun
+- **C.** gunakan sabun dan air bersih mengalir, lalu bilas serta keringkan
+- **D.** keringkan tangan sebelum mencuci
 
-## 50. Sedang
+**Kunci: C.** Sabun membantu mengangkat kotoran dari tangan. Pembilasan dan pengeringan melengkapi rutinitas.
 
-Anak selesai membersihkan diri di toilet dan belum mencuci tangannya. Bagaimana menyiapkan tangan bersih sebelum kembali berkegiatan?
+## 50. Sedang — ID 68700
 
-A. mengelap tangan pada dinding
-B. meminta teman membersihkan tangannya
-C. mencuci tangan dengan sabun dan air bersih
-D. langsung memegang makanan
+Dua kotak pada kartu rutinitas pagi bertuliskan mandi dan sikat gigi sesudah sarapan. Mandi sudah dicentang. Sikat gigi belum dicentang dan belum dilakukan. Kegiatan apa yang masih perlu dikerjakan?
 
-**Kunci: C.** Mencuci tangan setelah menggunakan toilet membantu menjaga kebersihan sebelum melakukan kegiatan lain.
+- **A.** mandi lagi karena tanda centang berarti belum
+- **B.** menunggu malam tanpa perawatan gigi pagi
+- **C.** menyikat gigi sesudah sarapan
+- **D.** menghapus kedua kotak
 
-## 51. Sedang
+**Kunci: C.** Tanda centang pada kartu menunjukkan mandi telah dilakukan. Kebiasaan sikat gigi pagi masih perlu diselesaikan.
 
-Teman menawarkan saputangan yang sudah dipakai. Bagaimana memilih perlengkapan kebersihan yang aman dan sesuai pemilik?
+## 51. Sedang — ID 68702
 
-A. berbagi sikat gigi
-B. menggunakan baju orang lain yang basah
-C. memakai perlengkapan pribadi yang bersih dan meminta bantuan jika belum tersedia
-D. memakai handuk teman tanpa izin
+Mira memakai alat permainan bersama teman, lalu hendak membantu menata makanan. Mengapa mencuci tangan saat itu masuk akal meskipun alat tampak bersih?
 
-**Kunci: C.** Barang kebersihan pribadi harus sesuai pemilik serta bersih. Jika tidak tersedia, minta bantuan, bukan memakai barang kotor atau berbagi sikat gigi.
+- **A.** alat bersama selalu steril setelah digunakan
+- **B.** tangan hanya perlu dicuci saat ada lumpur terlihat
+- **C.** ia akan menyentuh makanan, dan penampilan alat tidak memastikan kebersihan tangan
+- **D.** menata makanan otomatis membersihkan tangan
 
-## 52. Sedang
+**Kunci: C.** Sebelum menangani makanan merupakan waktu penting cuci tangan, terlepas dari warna atau penampilan alat yang sebelumnya digunakan.
 
-Anak ingin mengeringkan wajah. Apa keputusan yang menjaga kebersihan barang pribadi?
+## 52. Sedang — ID 68704
 
-A. memakai perlengkapan pribadi yang bersih dan meminta bantuan jika belum tersedia
-B. memakai handuk teman tanpa izin
-C. berbagi sikat gigi
-D. menggunakan baju orang lain yang basah
+Seno telah membilas tangan. Tempat pengering menyediakan tisu baru, sementara satu lap basah telah dipakai untuk mengelap meja. Mana pilihan yang sesuai?
 
-**Kunci: A.** Barang kebersihan pribadi harus sesuai pemilik serta bersih. Jika tidak tersedia, minta bantuan, bukan memakai barang kotor atau berbagi sikat gigi.
+- **A.** tisu baru yang bersih
+- **B.** lap meja yang basah
+- **C.** pakaian yang sedang dipakai bermain
+- **D.** tisu bekas dari tempat sampah
 
-## 53. Sedang
+**Kunci: A.** Pengering yang bersih membantu menjaga tangan setelah dicuci.
 
-Dua sikat gigi dan handuk memiliki nama berbeda. Anak perlu memakai perlengkapan pribadinya. Bagaimana memilih perlengkapan kebersihan yang aman dan sesuai pemilik?
+## 53. Sedang — ID 68706
 
-A. memakai perlengkapan pribadi yang bersih dan meminta bantuan jika belum tersedia
-B. memakai handuk teman tanpa izin
-C. berbagi sikat gigi
-D. menggunakan baju orang lain yang basah
+Kuku Bayu sudah panjang dan sering terkena kotoran saat berkegiatan. Ia belum dapat merawat kuku sendiri. Apa yang dapat dilakukan?
 
-**Kunci: A.** Barang kebersihan pribadi harus sesuai pemilik serta bersih. Jika tidak tersedia, minta bantuan, bukan memakai barang kotor atau berbagi sikat gigi.
+- **A.** minta orang tua membantu perawatan kuku secara aman
+- **B.** sembunyikan kuku dari orang tua
+- **C.** anggap panjang kuku tidak pernah perlu diperhatikan
+- **D.** gunakan alat yang tidak diketahui kegunaannya
 
-## 54. Sedang
+**Kunci: A.** Perawatan kuku termasuk kebersihan diri. Anak meminta bantuan orang dewasa jika belum mampu.
 
-Sikat gigi keluarga berada di tempat bersama. Apa keputusan yang menjaga kebersihan barang pribadi?
+## 54. Sedang — ID 68708
 
-A. memakai perlengkapan pribadi yang bersih dan meminta bantuan jika belum tersedia
-B. memakai handuk teman tanpa izin
-C. berbagi sikat gigi
-D. menggunakan baju orang lain yang basah
+Sebelum bermain, wajah Rina telah dibersihkan. Sesudah bermain, pipinya kembali berdebu dan ia ingin merawatnya. Apa yang sesuai?
 
-**Kunci: A.** Barang kebersihan pribadi harus sesuai pemilik serta bersih. Jika tidak tersedia, minta bantuan, bukan memakai barang kotor atau berbagi sikat gigi.
+- **A.** bersihkan wajah dengan lembut secara aman sesuai arahan orang tua, dengan tangan bersih
+- **B.** anggap wajah tetap bersih karena tadi sudah dibasuh
+- **C.** usap wajah memakai lap yang baru digunakan di lantai
+- **D.** gunakan produk asing tanpa bertanya
 
-## 55. Sedang
+**Kunci: A.** Pembersihan sebelumnya tidak menjamin kondisi tetap sama setelah aktivitas baru.
 
-Anak lupa membawa sikat gigi pribadi dan perlu meminta bantuan pendamping untuk perlengkapan yang sesuai. Bagaimana memilih perlengkapan kebersihan yang aman dan sesuai pemilik?
+## 55. Sedang — ID 68710
 
-A. memakai perlengkapan pribadi yang bersih dan meminta bantuan jika belum tersedia
-B. memakai handuk teman tanpa izin
-C. berbagi sikat gigi
-D. menggunakan baju orang lain yang basah
+Rani merasa giginya sakit saat akan menyikat gigi. Apa yang perlu disampaikan?
 
-**Kunci: A.** Barang kebersihan pribadi harus sesuai pemilik serta bersih. Jika tidak tersedia, minta bantuan, bukan memakai barang kotor atau berbagi sikat gigi.
+- **A.** rasa sakit pada giginya kepada orang tua agar mendapat bantuan yang sesuai
+- **B.** rasa sakit berarti tidak perlu memberi tahu siapa pun
+- **C.** sikat lebih keras agar keluhan segera hilang
+- **D.** pinjam sikat teman untuk menguji penyebab rasa sakit
 
-## 56. Sedang
+**Kunci: A.** Rasa sakit bukan hal yang perlu ditutupi. Orang dewasa dapat membantu menentukan langkah yang tepat atau mencari pertolongan.
 
-Dua handuk tergantung dengan nama berbeda. Apa keputusan yang menjaga kebersihan barang pribadi?
+## 56. Sedang — ID 68712
 
-A. berbagi sikat gigi
-B. menggunakan baju orang lain yang basah
-C. memakai perlengkapan pribadi yang bersih dan meminta bantuan jika belum tersedia
-D. memakai handuk teman tanpa izin
+Lala memiliki handuk sendiri, tetapi handuk itu masih kotor. Di lemari ada handuk bersih yang belum ditetapkan pemiliknya. Apa yang tepat dilakukan?
 
-**Kunci: C.** Barang kebersihan pribadi harus sesuai pemilik serta bersih. Jika tidak tersedia, minta bantuan, bukan memakai barang kotor atau berbagi sikat gigi.
+- **A.** pakai handuk kotor karena miliknya sendiri
+- **B.** anggap semua handuk dalam lemari otomatis boleh dipakai bersama
+- **C.** minta bantuan orang tua menyediakan handuk bersih untuk dipakai sendiri
+- **D.** pindahkan handuk kotor ke tumpukan bersih
 
-## 57. Sedang
+**Kunci: C.** Perlengkapan sebaiknya bersih dan digunakan sesuai kepemilikan atau penyiapan yang jelas.
 
-Handuk pribadi jatuh di lantai kotor. Anak belum boleh menganggapnya tetap bersih. Bagaimana memilih perlengkapan kebersihan yang aman dan sesuai pemilik?
+## 57. Sedang — ID 68714
 
-A. berbagi sikat gigi
-B. menggunakan baju orang lain yang basah
-C. memakai perlengkapan pribadi yang bersih dan meminta bantuan jika belum tersedia
-D. memakai handuk teman tanpa izin
+Sesudah sarapan, Dodi bersiap menyikat gigi. Sikat gigi pribadinya terjatuh ke lantai kamar mandi yang kotor sebelum digunakan. Apa yang sebaiknya dilakukan?
 
-**Kunci: C.** Barang kebersihan pribadi harus sesuai pemilik serta bersih. Jika tidak tersedia, minta bantuan, bukan memakai barang kotor atau berbagi sikat gigi.
+- **A.** langsung gunakan karena miliknya sendiri
+- **B.** pinjam sikat yang sedang dipakai saudara
+- **C.** minta bantuan orang tua menyiapkan sikat gigi pribadi yang bersih dan sesuai
+- **D.** anggap menyikat gigi tidak diperlukan lagi pada semua pagi
 
-## 58. Sedang
+**Kunci: C.** Sikat pribadi tetap perlu dijaga kebersihannya. Orang tua dapat membantu menyiapkan perlengkapan yang sesuai.
 
-Alat pribadi tertukar di kamar mandi. Apa keputusan yang menjaga kebersihan barang pribadi?
+## 58. Sedang — ID 68716
 
-A. memakai perlengkapan pribadi yang bersih dan meminta bantuan jika belum tersedia
-B. memakai handuk teman tanpa izin
-C. berbagi sikat gigi
-D. menggunakan baju orang lain yang basah
+Saat berada di kelas, Dita bersin dengan menutup mulut dan hidung memakai bagian dalam siku karena tidak ada tisu. Setelah itu ia akan makan bekal. Apa kebiasaan berikut yang perlu dilakukan?
 
-**Kunci: A.** Barang kebersihan pribadi harus sesuai pemilik serta bersih. Jika tidak tersedia, minta bantuan, bukan memakai barang kotor atau berbagi sikat gigi.
+- **A.** cuci tangan dengan sabun dan air bersih mengalir sebelum makan
+- **B.** anggap menutup bersin otomatis membersihkan tangan
+- **C.** gunakan lengan baju untuk mengelap makanan
+- **D.** pinjam tisu yang sudah dipakai teman
 
-## 59. Sedang
+**Kunci: A.** Menutup bersin dan mencuci tangan merupakan dua kebiasaan yang saling melengkapi.
 
-Orang tua memberi label pada barang kebersihan. Bagaimana memilih perlengkapan kebersihan yang aman dan sesuai pemilik?
+## 59. Sedang — ID 68718
 
-A. berbagi sikat gigi
-B. menggunakan baju orang lain yang basah
-C. memakai perlengkapan pribadi yang bersih dan meminta bantuan jika belum tersedia
-D. memakai handuk teman tanpa izin
+Tangan Rino telah dibasahi, digosok dengan sabun dan dibilas sampai bersih. Ia belum mengeringkan tangan. Apa bagian yang tersisa?
 
-**Kunci: C.** Barang kebersihan pribadi harus sesuai pemilik serta bersih. Jika tidak tersedia, minta bantuan, bukan memakai barang kotor atau berbagi sikat gigi.
+- **A.** mengulang tahap memakai sabun tanpa alasan
+- **B.** mengambil makanan sebelum menyelesaikan perawatan
+- **C.** mengeringkan tangan dengan pengering bersih atau alat yang sesuai
+- **D.** menyimpan tangan basah di dalam kantong baju kotor
 
-## 60. Sedang
+**Kunci: C.** Pengeringan adalah tahap akhir cuci tangan setelah pembilasan.
 
-Baju ganti dan handuk teman ada di kursi. Anak perlu memakai barang pribadi yang bersih atau meminta bantuan jika belum tersedia. Apa keputusan yang menjaga kebersihan barang pribadi?
+## 60. Sedang — ID 68720
 
-A. berbagi sikat gigi
-B. menggunakan baju orang lain yang basah
-C. memakai perlengkapan pribadi yang bersih dan meminta bantuan jika belum tersedia
-D. memakai handuk teman tanpa izin
+Bayu rutin mencuci tangan, mandi, dan merawat gigi. Apakah kebiasaan itu menjamin ia tidak mungkin sakit?
 
-**Kunci: C.** Barang kebersihan pribadi harus sesuai pemilik serta bersih. Jika tidak tersedia, minta bantuan, bukan memakai barang kotor atau berbagi sikat gigi.
+- **A.** ya; orang yang menjaga kebersihan selalu bebas dari semua penyakit
+- **B.** ya; kebiasaan tersebut menggantikan semua kebutuhan kesehatan lainnya
+- **C.** tidak; kebiasaan itu membantu menjaga kesehatan tetapi tidak memberi jaminan mutlak
+- **D.** tidak; berarti kebersihan tidak bermanfaat
 
-## 61. Sulit
+**Kunci: C.** Kebersihan membantu menjaga kesehatan. Namun, banyak faktor lain memengaruhi kondisi tubuh.
 
+## 61. Sulit — ID 68722
 
 
-![Ilustrasi soal](gambar/06-ilustrasi-ditinjau.png)
 
+![Kartu pengalaman](gambar/06-ilustrasi-ditinjau.png)
 
- Kartu cuci tangan belum urut. Jika tangan dibasahi sebelum disabuni, lalu dibilas sebelum dikeringkan, urutan huruf yang sesuai ialah ...
 
-A. D–A–B–C
-B. B–D–A–C
-C. A–C–B–D
-D. D–B–C–A
+Empat kartu belum tersusun. Rina ingin memasangnya agar setiap tahap berikut dapat dikerjakan dengan benar. Huruf apa yang harus ditempatkan pertama hingga terakhir?
 
-**Kunci: D.** D berarti basahi, B sabuni dan gosok, C bilas, A keringkan. Urutan ini memenuhi dua petunjuk serta menempatkan pembilasan sesudah sabun.
+- **A.** D–A–B–C
+- **B.** B–D–C–A
+- **C.** A–D–B–C
+- **D.** D–B–C–A
 
-## 62. Sulit
+**Kunci: D.** Kartu D meminta membasahi tangan, B memakai sabun dan menggosok, C membilas, serta A mengeringkan. Itulah urutan yang sesuai.
 
-Tangan Rani sudah dicuci, lalu dipakai bermain tanah sebelum makan. Apakah cuci tangan yang tadi cukup untuk langsung memegang makanan?
+## 62. Sulit — ID 68724
 
-A. belum, sehingga ia tidak boleh makan lagi
-B. cukup karena pernah dicuci hari itu
-C. cukup jika tanah sudah kering
-D. belum, tangan perlu dicuci kembali dengan sabun dan air bersih
+Riko selesai bermain tanah, mencuci tangan, lalu membantu orang tua memberi makan hewan peliharaan. Setelah itu ia akan makan roti. Cuci tangan terakhir sebaiknya dilakukan kapan?
 
-**Kunci: D.** Bermain tanah mengubah keadaan tangan sesudah dicuci. Tangan perlu dibersihkan lagi sebelum memegang makanan.
+- **A.** cukup sekali sebelum memberi makan hewan
+- **B.** sesudah makan roti saja
+- **C.** hanya pada esok pagi
+- **D.** sesudah menangani hewan dan sebelum memegang roti
 
-## 63. Sulit
+**Kunci: D.** Kebiasaan mencuci tangan dilakukan pada waktu penting. Kegiatan menangani hewan atau makan memberi alasan mencuci kembali sebelum menyentuh makanan.
 
-Dua handuk diberi keterangan: A bersih tetapi milik teman, B bersih dan milik sendiri. Untuk kebutuhan pribadi, pilihan yang memenuhi dua keterangan itu ialah ...
+## 63. Sulit — ID 68726
 
-A. B
-B. A
-C. A dan B sama-sama milik sendiri
-D. tidak ada yang bersih
+Sari telah mandi dan memakai kaus bersih. Ia belum mengganti kaus kaki kotor dari kegiatan sebelumnya. Jika tujuannya membersihkan tubuh dan memakai pakaian bersih, apa catatan yang tepat?
 
-**Kunci: A.** B memenuhi bersih dan milik sendiri sekaligus. Kebersihan A tidak menjadikannya barang pribadi anak yang memilih.
+- **A.** mandi dan kaus bersih telah terpenuhi; kaus kaki kotor masih perlu ditangani
+- **B.** seluruh tujuan pasti terpenuhi hanya karena mandi
+- **C.** Sari belum mandi karena kaus kaki masih kotor
+- **D.** kaus kaki bersih menggantikan kebutuhan mandi
 
-## 64. Sulit
+**Kunci: A.** Pakaian dapat memiliki keadaan berbeda-beda. Membersihkan tubuh tidak otomatis membuat pakaian lama menjadi bersih.
 
-Air tersedia tetapi sabun habis di tempat cuci tangan. Apa yang perlu diminta sebelum melakukan cuci tangan pakai sabun sesuai arahan?
+## 64. Sulit — ID 68728
 
-A. warna wadah yang berbeda
-B. giliran makan ditambah
-C. handuk milik teman
-D. bantuan guru menyediakan sabun
+Ada tiga handuk: A berlabel Dodi dan bersih; B berlabel Rani dan bersih; C berlabel Rani tetapi masih kotor. Rani perlu handuk pribadi yang bersih. Pilihan mana benar?
 
-**Kunci: D.** Air memenuhi satu kebutuhan, sedangkan sabun belum tersedia. Anak perlu meminta bantuan, bukan menganggap perlengkapan sudah lengkap.
+- **A.** A
+- **B.** C
+- **C.** A dan C
+- **D.** B
 
-## 65. Sulit
+**Kunci: D.** B memenuhi dua syarat, yaitu milik Rani dan bersih. A bukan miliknya, sementara C belum bersih.
 
-Urutan kegiatan ialah bermain, cuci tangan, makan. Beni mencuci tangan lalu bermain lagi. Langkah sebelum makan yang perlu diulang ialah ...
+## 65. Sulit — ID 68730
 
-A. memakai tangan kotor untuk membuka bekal
-B. bermain sampai kotoran tidak terlihat
-C. cuci tangan
-D. menaruh makanan di tanah
+Urutan rencana Dita ialah berganti pakaian kotor, cuci tangan, lalu makan. Dita justru mencuci tangan dahulu kemudian membantu memasukkan pakaian kotor ke kantong. Apa yang perlu dilakukan sebelum makan?
 
-**Kunci: C.** Kegiatan bermain setelah mencuci dapat mengotori tangan kembali. Letak cuci tangan perlu kembali sebelum makan.
+- **A.** anggap cuci tangan sebelumnya cukup karena pernah dilakukan
+- **B.** menata makanan sebelum mencuci tangan lagi
+- **C.** cuci tangan kembali dengan sabun dan air bersih mengalir
+- **D.** tunda makan sampai besok
 
-## 66. Sulit
+**Kunci: C.** Setelah menangani pakaian kotor, tangan perlu dibersihkan lagi sebelum memegang makanan.
 
-Kain A bersih dan kering; B bersih tetapi masih basah; C kering tetapi kotor. Guru meminta kain bersih yang kering. Pilih ...
+## 66. Sulit — ID 68732
 
-A. B dan C
-B. A
-C. B
-D. C
+Catatan hari ini: Rina menyikat gigi sesudah sarapan dan sebelum tidur; Edo menyikat gigi sesudah sarapan saja; Nia menyikat gigi sebelum tidur saja. Siapa memenuhi kedua waktu yang dianjurkan?
 
-**Kunci: B.** A mempunyai kedua ciri yang diminta. Menggabungkan ciri dari dua kain berbeda tidak membuat salah satunya memenuhi dua syarat.
+- **A.** Edo dan Nia
+- **B.** Rina
+- **C.** Rina dan Edo
+- **D.** Rina dan Nia
 
-## 67. Sulit
+**Kunci: B.** Rina telah merawat gigi pada kedua waktu yang disebut. Edo dan Nia masing-masing baru tercatat pada satu waktu.
 
-Murid sudah membasahi tangan dan memakai sabun. Ia ingin langsung mengeringkan tanpa menggosok dan membilas. Apa yang masih perlu dilakukan?
+## 67. Sulit — ID 68734
 
-A. menghapus semua langkah awal
-B. menggosok sesuai contoh lalu membilas sebelum mengeringkan
-C. mengeringkan dahulu lalu menambah tanah
-D. memakai handuk lebih banyak tanpa membilas
+Pada poster sekolah, langkahnya membasahi tangan, memakai sabun dan menggosok seluruh permukaan, membilas, mengeringkan. Catatan A menyebut murid membasahi tangan dan memakai sabun, tetapi langsung mengeringkannya. Apa perbaikan yang diperlukan?
 
-**Kunci: B.** Menggosok serta membilas merupakan bagian yang belum dilakukan. Handuk tidak menggantikan langkah tersebut.
+- **A.** keringkan lagi sebelum memakai sabun
+- **B.** gosok seluruh permukaan tangan dengan sabun dan bilas sebelum mengeringkan
+- **C.** ulangi pengeringan tanpa membilas
+- **D.** ganti sabun dengan pengering
 
-## 68. Sulit
+**Kunci: B.** Menggosok dan membilas merupakan tahap penting yang tidak digantikan oleh pengeringan.
 
-Lia selesai dari toilet lalu hendak memakai kartu belajar bersama. Mengapa mencuci tangan tetap diperlukan meskipun belum makan?
+## 68. Sulit — ID 68736
 
-A. kebersihan tangan juga diperlukan setelah toilet sebelum kegiatan berikutnya
-B. kartu belajar membuat tangan selalu bersih
-C. cuci tangan hanya boleh tepat sebelum makan
-D. toilet tidak berkaitan dengan kebersihan tangan
+Guru menjelaskan bahwa saat cuci tangan pakai sabun, seluruh permukaan tangan digosok sekurang-kurangnya 20 detik. Raka menghitung waktu dari mulai membasahi hingga selesai mengeringkan dan mendapat 20 detik, tetapi tidak mengukur lama menggosok. Apa yang belum diketahui?
 
-**Kunci: A.** Waktu mencuci tangan tidak terbatas pada makan. Setelah toilet, tangan perlu dibersihkan sebelum melanjutkan kegiatan.
+- **A.** apakah tahap menggosok dengan sabun berlangsung sekurang-kurangnya 20 detik
+- **B.** bahwa Raka mempunyai tangan
+- **C.** bahwa air telah digunakan menurut catatan
+- **D.** bahwa Raka sudah selesai mengeringkan
 
-## 69. Sulit
+**Kunci: A.** Waktu yang dianjurkan tersebut khusus untuk menggosok dengan sabun, bukan jumlah waktu seluruh tahap.
 
-Empat anak akan memakai tempat cuci tangan satu per satu. Dua sudah selesai, satu sedang mencuci. Berapa yang belum mulai?
+## 69. Sulit — ID 68738
 
-A. tiga
-B. empat
-C. satu
-D. dua
+Sebelum kegiatan, baju Mira bersih dan handuk pribadinya kering. Setelah olahraga, baju menjadi kotor, tetapi handuk tetap disimpan bersih dan kering. Apa yang perlu disiapkan untuk merawat diri?
 
-**Kunci: C.** Anak yang sedang mencuci sudah mulai. Dari empat anak, hanya satu belum mendapat giliran setelah dua selesai dan satu sedang memakai.
+- **A.** ganti semua barang karena pasti sudah kotor
+- **B.** pakai pakaian kotor karena handuk masih bersih
+- **C.** pakaian bersih pengganti dan gunakan handuk yang masih terawat sesuai kebutuhan
+- **D.** anggap handuk kotor walau tidak ada kejadian yang mengotorinya
 
-## 70. Sulit
+**Kunci: C.** Pakaian dan handuk mempunyai keadaan berbeda. Tangani yang perlu dirawat berdasarkan kondisi saat ini.
 
-Pakaian anak basah karena keringat. Ia membawa pakaian ganti bersih dan orang tua siap membantu. Rencana yang sesuai ialah ...
+## 70. Sulit — ID 68740
 
-A. menukar pakaian dengan teman tanpa izin
-B. menganggap pakaian bersih tidak pernah perlu disiapkan
-C. membersihkan diri sesuai kebutuhan lalu berganti dengan bantuan orang tua
-D. memakai pakaian basah terus agar tidak perlu meminta bantuan
+Guru memeriksa tiga tempat: A berair bersih mengalir tetapi sabun habis; B berair bersih mengalir, sabun dan pengering bersih tersedia; C baru disiapkan dan sumber air belum dipastikan. Tempat mana lengkap menurut catatan untuk cuci tangan memakai sabun?
 
-**Kunci: C.** Perlengkapan bersih dan bantuan tersedia untuk merawat diri. Mengganti pakaian tidak perlu dilakukan dengan mengambil milik teman.
+- **A.** A
+- **B.** C
+- **C.** B
+- **D.** A dan C
 
-## 71. Sulit
+**Kunci: C.** Tempat B mempunyai semua perlengkapan yang disebut. A belum memiliki sabun, sedangkan C belum dipastikan.
 
-Guru memberi empat kartu: basahi, sabuni dan gosok, bilas, keringkan. Anak sudah sampai bilas. Kartu yang belum dilakukan ialah ...
+## 71. Sulit — ID 68742
 
-A. sabuni dan gosok
-B. keringkan
-C. ketiga kartu awal sekaligus
-D. basahi
+Rina sudah selesai membasahi tangan, menggosok semua permukaan dengan sabun, dan membilas sampai sabun terangkat. Ia belum memakai pengering. Apa tahap yang harus diselesaikan?
 
-**Kunci: B.** Kartu terakhir menyusul pembilasan. Tiga tahap sebelumnya sudah dilalui menurut cerita dan tidak boleh dihitung sebagai tahap yang belum dilakukan.
+- **A.** pakai sabun lagi tanpa perlu membilas
+- **B.** keringkan dengan pengering yang bersih
+- **C.** kembali membasahi tangan tanpa alasan
+- **D.** simpan semua perlengkapan sebelum tangan dikeringkan
 
-## 72. Sulit
+**Kunci: B.** Ketiga tahap sebelumnya telah diselesaikan. Pengeringan dengan pengering bersih menjadi tahap terakhir.
 
-Sikat gigi merah milik Ana, biru milik Bayu. Keduanya bersih. Ana lupa membawa miliknya. Apakah warna berbeda membuat sikat Bayu boleh dipakai bersama?
+## 72. Sulit — ID 68744
 
-A. tidak, Ana perlu meminta bantuan orang tua untuk perlengkapan pribadinya
-B. tidak, karena sikat biru tidak boleh dipakai siapa pun
-C. ya, karena bersih berarti boleh dipakai semua orang
-D. ya, asal sikat berwarna biru
+Sikat gigi Raka dan Seno berwarna sama. Label Raka terlepas, dan ia tidak yakin sikat mana miliknya. Apa yang tepat dilakukan?
 
-**Kunci: A.** Kebersihan serta warna tidak menghapus sifat sikat gigi sebagai barang pribadi. Bantuan orang tua diperlukan tanpa berbagi sikat.
+- **A.** tanya orang tua untuk memastikan sikat pribadinya sebelum digunakan
+- **B.** pilih mana saja karena warna sama
+- **C.** gunakan kedua sikat bergantian
+- **D.** yakin sikat paling bersih pasti miliknya
 
-## 73. Sulit
+**Kunci: A.** Warna atau penampilan tidak membuktikan kepemilikan. Orang dewasa dapat membantu mengenali atau menyediakan sikat pribadi.
 
-Tangan tampak tidak bernoda setelah memegang barang kotor. Apa alasan penampilan saja belum cukup untuk mengabaikan cuci tangan?
+## 73. Sulit — ID 68746
 
-A. warna tangan menentukan semua kebersihan
-B. sabun hanya diperlukan jika warna berubah
-C. kotoran atau kuman tidak selalu terlihat oleh mata
-D. semua tangan tanpa noda pasti berbahaya
+Tia menggunakan tisu saat batuk lalu membuangnya ke tempat sampah. Ia kemudian akan meminjam alat tulis bersama. Apa yang masih perlu dilakukan agar rutinitas etika batuk lengkap?
 
-**Kunci: C.** Tidak terlihat noda bukan bukti seluruh tangan sudah bersih. Konteks memegang barang kotor tetap perlu diperhatikan.
+- **A.** ambil kembali tisu bekas agar dapat dipakai lagi
+- **B.** anggap membuang tisu telah menggantikan semua perawatan tangan
+- **C.** bersihkan tangan sebelum menggunakan alat bersama
+- **D.** minta semua teman meninggalkan alat tanpa menjelaskan
 
-## 74. Sulit
+**Kunci: C.** Membuang tisu bekas tidak otomatis membersihkan tangan. Kebersihan tangan tetap diperlukan setelah batuk.
 
-Dua anak sama-sama mencuci tangan. Satu membilas sesudah sabun, satu belum. Pernyataan yang tepat ialah ...
+## 74. Sulit — ID 68748
 
-A. membilas sebelum sabun selalu menyelesaikan semua tahap
-B. keduanya pasti sudah menyelesaikan semua tahap
-C. tahap keduanya berbeda meskipun sama-sama sudah mulai mencuci
-D. yang belum membilas tidak pernah membasahi tangan
+Baju A telah dicuci dan kering tetapi sedikit kusut. Baju B masih kotor namun tampak rapi. Anak membutuhkan pakaian bersih dan kering. Apa pilihan yang memenuhi tujuan?
 
-**Kunci: C.** Memulai kegiatan tidak sama dengan menuntaskan urutannya. Anak yang belum membilas masih memiliki tahap sesudah sabun.
+- **A.** baju B karena tampak rapi lebih penting daripada bersih
+- **B.** keduanya pasti sama bersih karena baju A kusut
+- **C.** baju A karena kebersihan dan kekeringannya telah diketahui
+- **D.** tidak satu pun karena semua baju bersih harus licin
 
-## 75. Sulit
+**Kunci: C.** Kerapian tidak selalu menandakan kebersihan. Baju A memenuhi dua kebutuhan yang dinyatakan.
 
-Bekal akan dibuka setelah tangan bersih dan meja siap. Tangan sudah dicuci, tetapi meja masih dipakai bermain tanah. Apa yang perlu dibereskan berikutnya?
+## 75. Sulit — ID 68750
 
-A. menganggap tangan bersih otomatis membersihkan meja
-B. meminta bantuan menyiapkan permukaan meja yang bersih
-C. menaruh bekal di tanah
-D. menyembunyikan meja dengan makanan
+Meja untuk makan dinyatakan bersih oleh guru. Nia baru kembali dari toilet dan belum mencuci tangan. Apa yang perlu dilakukan sebelum menggunakan meja untuk makan?
 
-**Kunci: B.** Kebersihan tangan dan tempat makan adalah dua kebutuhan. Salah satunya tidak otomatis memenuhi yang lain.
+- **A.** bersihkan meja lagi sebagai pengganti cuci tangan
+- **B.** cuci tangan dengan sabun dan air bersih mengalir
+- **C.** langsung makan karena meja telah siap
+- **D.** menganggap semua tangan bersih apabila meja bersih
 
-## 76. Sulit
+**Kunci: B.** Kebersihan permukaan makan dan tangan merupakan dua kebutuhan yang terpisah.
 
-Satu anak baru mulai memakai sabun, anak berikutnya menunggu di belakang garis aman. Mengapa menunggu lebih tepat daripada menyelip di depan?
+## 76. Sulit — ID 68752
 
-A. karena anak kedua tidak perlu mencuci tangan
-B. agar giliran berjalan dan ruang tidak berdesakan
-C. agar anak pertama berhenti sebelum membilas
-D. karena sabun hanya boleh untuk anak pertama
+Satu wastafel sedang dipakai Rani. Beni dan Nia juga akan makan. Guru meminta satu orang menggunakan wastafel pada satu waktu. Bagaimana rencana yang sesuai?
 
-**Kunci: B.** Tempat cuci dipakai bergantian. Menunggu memberi ruang bagi urutan lengkap tanpa menghapus kebutuhan anak berikutnya.
+- **A.** Beni dan Nia langsung makan agar Rani dapat mencuci sendiri
+- **B.** Rani menyelesaikan cuci tangan, lalu Beni dan Nia masing-masing mendapat giliran sebelum makan
+- **C.** Beni menggunakan wastafel bersamaan dengan Rani meski ruang tidak cukup
+- **D.** Nia melewatkan cuci tangan karena sudah menunggu
 
-## 77. Sulit
+**Kunci: B.** Giliran memungkinkan ketiganya mendapat kesempatan menyelesaikan rutinitas sebelum makan.
 
-Satu handuk sendiri sudah bersih, tetapi jatuh ke tanah sebelum dipakai. Apa yang perlu dipertimbangkan sekarang?
+## 77. Sulit — ID 68754
 
-A. kebersihannya perlu diperiksa kembali dengan bantuan orang tua
-B. handuk pasti tetap sama bersihnya karena tadi bersih
-C. warna handuk otomatis berubah
-D. handuk menjadi milik siapa saja
+Tisu bersih tersedia di dekat wastafel. Satu tisu baru dipakai untuk mengeringkan tangan, sedangkan tisu lain masih berada di kotak bersih. Anak berikut membutuhkan pengering. Mana pilihan tepat?
 
-**Kunci: A.** Jatuh ke tanah merupakan kejadian baru. Catatan bahwa sebelumnya bersih tidak menjamin keadaan sesudah jatuh.
+- **A.** gunakan tisu baru dari kotak dan buang tisu bekas sesuai tempatnya
+- **B.** gunakan tisu bekas karena sebelumnya berasal dari kotak bersih
+- **C.** simpan semua tisu bekas bersama yang baru
+- **D.** pilih tisu bekas jika warnanya sama
 
-## 78. Sulit
+**Kunci: A.** Keadaan tisu sebelum dan setelah dipakai berbeda. Tisu baru sesuai untuk pengering berikutnya.
 
-Tiga kartu tugas ialah cuci tangan, buka bekal, makan. Kartu buka bekal harus di tengah. Urutan yang paling sesuai ialah ...
+## 78. Sulit — ID 68756
 
-A. cuci tangan–makan–buka bekal
-B. cuci tangan–buka bekal–makan
-C. buka bekal–cuci tangan–makan
-D. makan–buka bekal–cuci tangan
+Dodi hendak makan siang. Sebelum itu ia harus mengembalikan alat permainan yang kotor ke tempatnya dengan arahan guru. Tiga kartu bertuliskan makan, cuci tangan, kembalikan alat. Urutan apa yang menjaga kebersihan sebelum makan?
 
-**Kunci: B.** Membuka bekal berada sesudah tangan dibersihkan dan sebelum makan. Syarat tengah tidak menghapus urutan kebersihan.
+- **A.** cuci tangan, kembalikan alat, makan
+- **B.** kembalikan alat, cuci tangan, makan
+- **C.** makan, kembalikan alat, cuci tangan
+- **D.** kembalikan alat, makan, cuci tangan
 
-## 79. Sulit
+**Kunci: B.** Tangan dibersihkan sesudah kegiatan yang membuatnya kotor dan sebelum menyentuh makanan.
 
-Tia membutuhkan bantuan merapikan pakaian. Ia merasa nyaman meminta ibu dan tidak nyaman dengan bantuan orang yang tidak dikenalnya. Pilihan yang menghargai dirinya ialah ...
+## 79. Sulit — ID 68758
 
-A. menganggap meminta bantuan selalu salah
-B. merahasiakan semua rasa tidak nyaman
-C. menerima semua sentuhan meski tidak nyaman
-D. meminta bantuan ibu dan menyampaikan batas kenyamanannya
+Setelah kegiatan, seorang anak ingin berganti pakaian tetapi merasa tidak nyaman jika dibantu oleh orang yang tidak ia percaya. Guru atau orang tua tepercaya tersedia dan dapat membantu. Apa pilihan yang menghargai kebutuhan kebersihan dan rasa aman?
 
-**Kunci: D.** Anak dapat meminta bantuan orang dewasa terpercaya sambil menyampaikan kenyamanannya. Kebutuhan bantuan tidak menghapus batas tubuh.
+- **A.** terima bantuan siapa saja meski merasa tidak aman
+- **B.** abaikan kebutuhan berganti dan jangan menceritakan perasaan
+- **C.** anggap privasi berarti anak tidak boleh mendapat bantuan
+- **D.** sampaikan ketidaknyamanan dan minta bantuan orang dewasa tepercaya di tempat yang menjaga privasi
 
-## 80. Sulit
+**Kunci: D.** Anak dapat menjaga kebersihan sambil menyampaikan batas tubuh dan meminta bantuan yang membuatnya merasa aman.
 
-Ada dua botol: sabun cuci tangan berlabel jelas dan cairan tanpa keterangan. Untuk cuci tangan anak, langkah yang tepat ialah ...
+## 80. Sulit — ID 68760
 
-A. mencampur keduanya sendiri
-B. memakai sabun yang sesuai dengan arahan pendamping
-C. memilih cairan tanpa keterangan karena warnanya menarik
-D. mencoba cairan asing pada wajah
+Di wastafel ada botol sabun cuci tangan berlabel jelas yang disiapkan guru. Botol lain tidak dikenal dan isinya belum diperiksa. Apa pilihan yang benar jika akan mencuci tangan?
 
-**Kunci: B.** Label dan arahan membantu memilih bahan yang tepat. Warna menarik bukan bukti isi atau keamanan cairan yang tidak dikenal.
+- **A.** pilih botol tanpa label berdasarkan warna
+- **B.** gunakan sabun yang disiapkan guru dan jangan gunakan botol yang belum dikenali
+- **C.** anggap semua cairan di wastafel adalah sabun
+- **D.** tukar label agar botol kedua bisa dipakai
 
-## 81. Sulit
+**Kunci: B.** Label dan arahan guru membantu memastikan produk sesuai. Cairan yang tidak dikenali sebaiknya tidak digunakan anak.
 
-Setelah batuk dan membuang tisu ke tempat sampah, anak hendak memegang bekal. Langkah kebersihan berikut yang sesuai ialah ...
+## 81. Sulit — ID 68762
 
-A. menganggap membuang tisu sudah membersihkan tangan
-B. mencuci tangan dengan sabun dan air bersih
-C. memegang makanan dulu baru mencari sabun
-D. berbagi tisu bekas dengan teman
+Tia bersin dan menggunakan tisu sekali pakai. Setelah itu ia akan membantu membuka bekal adiknya yang berada di dekat orang tua. Apa rancangan tindakan yang sesuai?
 
-**Kunci: B.** Membuang tisu pada tempatnya dan membersihkan tangan adalah dua tindakan berbeda. Tangan perlu dibersihkan sebelum memegang makanan.
+- **A.** buka bekal, simpan tisu bersama makanan, lalu mencuci tangan
+- **B.** buang tisu, cuci tangan, lalu bantu membuka bekal
+- **C.** gunakan tisu bekas untuk mengeringkan tangan sebelum membuka bekal
+- **D.** membuang tisu setelah membuka bekal tanpa mencuci tangan
 
-## 82. Sulit
+**Kunci: B.** Tisu bekas dibuang dan tangan dibersihkan sebelum menangani makanan.
 
-Anak diminta menyiapkan baju bersih dan handuk pribadi. Ia sudah membawa baju bersih, tetapi handuknya belum ada. Barang yang masih perlu disiapkan ialah ...
+## 82. Sulit — ID 68764
 
-A. handuk pribadi yang bersih
-B. sabun tanpa wadah dengan isi tidak dikenal
-C. handuk sembarang milik teman
-D. baju kotor pengganti
+Nia sudah menyiapkan sikat pribadinya dan pasta gigi sesuai arahan orang tua. Waktu sebelum tidur telah tiba, tetapi gigi belum disikat. Apa laporan yang tepat?
 
-**Kunci: A.** Daftar berisi dua kebutuhan. Baju sudah tersedia, sedangkan handuk pribadi masih belum disiapkan.
+- **A.** perlengkapan siap; perawatan malam masih perlu dilakukan
+- **B.** gigi sudah pasti bersih karena perlengkapan telah disiapkan
+- **C.** perawatan selesai karena waktunya telah tiba
+- **D.** pasta gigi milik Nia menjamin gigi tidak pernah sakit
 
-## 83. Sulit
+**Kunci: A.** Menyiapkan perlengkapan berbeda dari melakukan perawatan. Sikat gigi sebelum tidur masih perlu dilakukan.
 
-Pemeriksaan kuku oleh orang tua dijadwalkan setelah mandi. Kuku masih tampak kotor setelah bermain lagi. Apa yang perlu dilakukan anak?
+## 83. Sulit — ID 68766
 
-A. menyembunyikan tangan saat makan
-B. mengorek dengan benda tajam sendiri
-C. memberi tahu orang tua untuk dibantu membersihkan dengan aman
-D. menganggap jadwal tadi menjamin kuku selalu bersih
+Raka tadi sudah mencuci tangan, tetapi setelah berkegiatan, kotoran tampak kembali pada sela kuku. Ia belum terbiasa merawat kuku sendiri. Apa tindakan sesuai keadaan terbaru?
 
-**Kunci: C.** Keadaan baru tetap perlu dirawat meskipun pemeriksaan tadi sudah dilakukan. Bantuan orang tua menghindari penggunaan benda tajam sendiri.
+- **A.** anggap cuci tangan tadi memastikan kuku tetap bersih
+- **B.** tutupi kotoran agar tidak terlihat
+- **C.** minta orang tua membantu membersihkan dan merawat kuku dengan aman
+- **D.** gunakan benda yang tidak diketahui kegunaannya
 
-## 84. Sulit
+**Kunci: C.** Kondisi kuku dapat berubah setelah kegiatan. Bantuan orang dewasa mendukung perawatan yang aman.
 
-Guru meminta air bersih mengalir dan sabun untuk cuci tangan. Pilihan A memiliki keduanya, B hanya air, C hanya sabun. Pilihan yang sudah lengkap ialah ...
+## 84. Sulit — ID 68768
 
-A. B saja karena air cukup untuk semua petunjuk
-B. C
-C. B
-D. A
+Sebelum kegiatan, guru menginginkan tangan bersih, pakaian kering, dan perlengkapan pribadi yang sesuai. P baru mencuci tangan tetapi pakaiannya basah. Q memakai pakaian kering dan membawa perlengkapan pribadinya, namun belum mencuci tangan setelah bermain tanah. R telah mencuci tangan, memakai pakaian kering, serta membawa perlengkapan pribadi bersih. Mana yang memenuhi seluruh kebutuhan?
 
-**Kunci: D.** A memenuhi kedua kebutuhan pada satu tempat. B dan C masing-masing belum menyediakan salah satu perlengkapan yang diminta.
+- **A.** P dan Q
+- **B.** P dan R
+- **C.** Q dan R
+- **D.** R
 
-## 85. Sulit
+**Kunci: D.** P belum memenuhi keringnya pakaian. Q masih perlu mencuci tangan. R tercatat memenuhi semua kebutuhan.
 
-Rani mencuci sebelum makan, lalu pergi ke toilet. Setelah kembali ia akan meneruskan makan. Apa yang perlu dilakukan?
+## 85. Sulit — ID 68770
 
-A. mengusap tangan pada meja saja
-B. menganggap satu kali cuci cukup untuk seluruh hari
-C. langsung makan karena sudah mencuci sebelum pergi
-D. mencuci tangan lagi setelah toilet
+Sari mencuci tangan dengan baik dan memakai perlengkapan bersih, tetapi kemudian merasa kurang sehat. Temannya berkata itu pasti berarti Sari tidak pernah menjaga kebersihan. Apa yang tepat?
 
-**Kunci: D.** Toilet merupakan kegiatan baru yang perlu diikuti cuci tangan. Kebersihan sebelum pergi tidak menggantikan kebersihan setelahnya.
+- **A.** semua orang yang sakit pasti tidak menjaga kebersihan
+- **B.** Sari tidak perlu melapor karena sudah mencuci tangan
+- **C.** kebersihan tidak berguna sama sekali jika orang dapat sakit
+- **D.** kebiasaan kebersihan bermanfaat tetapi tidak memastikan seseorang tidak pernah sakit; beri tahu orang dewasa tentang keluhan
 
-## 86. Sulit
+**Kunci: D.** Kondisi kesehatan dipengaruhi banyak hal. Jangan menyalahkan anak; keluhan perlu diketahui orang dewasa.
 
-Dalam satu kotak ada dua kain bersih dan satu kain kotor. Kain kotor dipisahkan, tanpa menambah kain lain. Berapa kain bersih yang tetap tersedia?
+## 86. Sulit — ID 68772
 
-A. dua
-B. tiga
-C. empat
-D. satu
+Satu rak memuat dua handuk pribadi yang baru dicuci dan kering, sementara handuk yang telah dipakai berada di tempat lain. Seorang anak akan mengambil handuk bersih. Apa yang perlu diperiksa selain bahwa handuk belum dipakai lagi?
 
-**Kunci: A.** Memisahkan satu kain kotor tidak mengurangi dua kain yang sudah bersih. Yang tersisa untuk dipilih dari kain bersih tetap dua.
+- **A.** label pemilik atau persetujuan orang tua atas handuk yang disediakan untuknya
+- **B.** warna yang paling menarik tanpa mengetahui pemilik
+- **C.** apakah handuk lebih besar dari semua handuk teman
+- **D.** apakah handuk dapat dipakai semua orang sekaligus
 
-## 87. Sulit
+**Kunci: A.** Kebersihan dan penggunaan pribadi merupakan dua hal. Pastikan handuk yang digunakan sesuai pemilik atau telah disediakan untuk anak.
 
-Ibu sudah membantu membersihkan tangan, tetapi anak merasa perih di kulit. Apa yang perlu disampaikan sebelum meneruskan kegiatan?
+## 87. Sulit — ID 68774
 
-A. bahwa ia harus mencoba bahan lain sendiri
-B. bahwa keluhan harus dirahasiakan
-C. rasa perih kepada ibu
-D. bahwa semua pasti nyaman karena tangan bersih
+Sesudah mencuci tangan, Nia mengatakan kulitnya perih. Teman yang melihat tangannya bersih berkata keluhan itu pasti tidak penting. Apa tanggapan yang tepat?
 
-**Kunci: C.** Kebersihan tidak menjamin tidak ada keluhan. Rasa perih perlu diberitahukan agar orang tua membantu menilai keadaan dengan aman.
+- **A.** tangan bersih membuktikan tidak mungkin terasa perih
+- **B.** Nia harus mencoba bahan lain untuk menebak penyebab
+- **C.** tampilan bersih tidak menjelaskan penyebab perih; Nia perlu memberi tahu pendamping
+- **D.** keluhan hanya boleh disampaikan kalau ada kotoran yang terlihat
 
-## 88. Sulit
+**Kunci: C.** Penampilan tangan bukan bukti kondisi kesehatan kulit. Keluhan memerlukan perhatian orang dewasa tanpa menebak diagnosis.
 
-Satu anak mengira wangi berarti selalu bersih. Ia memilih kain wangi yang terlihat kotor daripada kain bersih. Apa yang kurang tepat pada alasannya?
+## 88. Sulit — ID 68776
 
-A. semua kain wangi pasti kotor
-B. warna kain menentukan pemiliknya
-C. kain bersih tidak mungkin mempunyai bau
-D. bau wangi saja tidak membuktikan kain bersih
+Keluarga Rino menggunakan tempat penyimpanan terpisah untuk handuk bersih dan pakaian kotor, lalu mengganti handuk Rino dengan yang bersih. Setelahnya handuk yang dipakai tercatat bersih dan kering. Apa yang belum dapat diketahui dari catatan itu?
 
-**Kunci: D.** Wangi dan kebersihan bukan ukuran yang sama. Tidak tepat memakai satu petunjuk itu sebagai jaminan sambil mengabaikan kotoran yang terlihat.
+- **A.** bahwa ada perawatan dan perubahan tempat penyimpanan
+- **B.** bahwa handuk yang dipakai berikutnya bersih dan kering menurut catatan
+- **C.** bahwa keluarga telah melakukan dua perubahan
+- **D.** pengaruh masing-masing perubahan secara terpisah
 
-## 89. Sulit
+**Kunci: D.** Dua hal berubah bersamaan, jadi hasil tidak menjelaskan peran masing-masing perubahan secara terpisah.
 
-Kartu merah untuk barang kotor, biru untuk barang bersih. Dua kartu merah diganti biru setelah barangnya dicuci dan kering. Arti penggantian itu ialah ...
+## 89. Sulit — ID 68778
 
-A. dua barang itu tidak boleh dipakai selamanya
-B. dua barang telah memenuhi keadaan bersih pada pemeriksaan tersebut
-C. tidak ada barang yang pernah kotor
-D. semua barang di rumah selalu bersih
+Pagi, catatan menyebut baju Dodi bersih dan kering. Siang, catatan menunjukkan baju basah karena kegiatan. Saat memilih baju untuk dipakai berikutnya, mengapa catatan pagi saja belum cukup?
 
-**Kunci: B.** Kartu mencatat perubahan dua barang yang diperiksa, bukan keadaan semua barang atau jaminan tidak akan kotor lagi.
+- **A.** baju yang pernah bersih berarti selalu kering
+- **B.** keadaan baju dapat berubah setelah kegiatan sehingga perlu melihat kondisi terkini
+- **C.** catatan pagi pasti salah walau dibuat saat baju bersih
+- **D.** baju basah berarti pemiliknya tidak pernah merawat diri
 
-## 90. Sulit
+**Kunci: B.** Catatan pagi dan siang menggambarkan keadaan berbeda. Perawatan menyesuaikan kondisi sekarang tanpa menyalahkan anak.
 
-Orang yang tidak dikenal meminta anak merahasiakan sentuhan yang membuatnya tidak nyaman. Apa tanggapan yang melindungi anak?
+## 90. Sulit — ID 68780
 
-A. menjauh ke tempat aman bila dapat dan memberi tahu orang dewasa terpercaya
-B. menyimpan rahasia karena semua permintaan orang dewasa wajib diikuti
-C. menemui orang itu lagi tanpa memberi tahu siapa pun
-D. menganggap rasa tidak nyaman harus ditahan
+Seorang anak mendapat permintaan untuk merahasiakan bantuan merapikan pakaian yang membuatnya tidak nyaman. Ia ingin pergi ke tempat yang aman. Apa yang dapat dilakukannya?
 
-**Kunci: A.** Permintaan merahasiakan tidak menghapus hak anak mendapat perlindungan. Anak perlu bantuan orang dewasa yang dipercaya.
+- **A.** menjauh jika memungkinkan dan bercerita kepada orang dewasa yang dipercaya
+- **B.** menyimpan rahasia meskipun membuatnya takut
+- **C.** menganggap semua permintaan orang dewasa selalu wajib diikuti
+- **D.** memendam rasa tidak nyaman karena menjaga kebersihan lebih penting
 
-## 91. Sulit
+**Kunci: A.** Anak berhak atas rasa aman dan batas tubuh. Orang dewasa tepercaya dapat membantu ketika ia merasa tidak nyaman.
 
-Seusai bermain, anak ingin makan, mengganti baju kotor, dan mencuci tangan. Rencana mana menempatkan cuci tangan sebelum memegang makanan setelah baju ditangani?
+## 91. Sulit — ID 68782
 
-A. makan, cuci tangan, lalu mengganti baju
-B. cuci tangan, ganti baju kotor, lalu langsung memegang makanan
-C. ganti baju dengan bantuan bila perlu, cuci tangan, lalu makan
-D. memegang makanan sambil mengganti baju
+Daftar A: sikat gigi sesudah sarapan dan sebelum tidur. Daftar B: cuci tangan setelah toilet dan sebelum makan. Rina mengatakan bahwa selesai memakai toilet ia cukup menyikat gigi, sementara sebelum tidur cukup mencuci tangan sebagai ganti sikat. Apa pembetulannya?
 
-**Kunci: C.** Menangani pakaian kotor ditempatkan sebelum cuci tangan terakhir. Dengan demikian tangan dibersihkan sesudah kegiatan itu dan sebelum makan.
+- **A.** setelah toilet hanya menyisir; sebelum tidur tidak perlu merawat diri
+- **B.** kedua kebiasaan dapat saling menggantikan
+- **C.** setelah toilet cuci tangan; sebelum tidur sikat gigi sesuai kebiasaan perawatan gigi
+- **D.** sikat gigi hanya diperlukan sebelum makan siang
 
-## 92. Sulit
+**Kunci: C.** Masing-masing rutinitas merawat bagian tubuh yang berbeda dan tidak saling menggantikan.
 
-Teman menawarkan handuknya karena handuk sendiri belum siap. Guru dapat membantu menyediakan pilihan pribadi yang bersih. Keputusan yang sesuai ialah ...
+## 92. Sulit — ID 68784
 
-A. menganggap handuk belum siap berarti tidak perlu mengeringkan tangan
-B. meminta bantuan guru untuk pilihan pribadi yang bersih
-C. langsung memakai handuk bersama bergantian
-D. memilih kain kotor karena milik sendiri
+Tempat cuci tangan sekolah sudah memiliki sabun dan air bersih. Seorang murid tidak dapat mencapai keran dengan nyaman. Apa solusi yang menjaga kebutuhan cuci tangan dan kemudahan akses?
 
-**Kunci: B.** Kebutuhan pribadi dan kebersihan perlu dipenuhi bersama. Meminta bantuan lebih sesuai daripada berbagi handuk atau memakai kain kotor.
+- **A.** mintalah murid melewatkan kebiasaan cuci tangan
+- **B.** minta guru menyediakan fasilitas yang mudah digunakan atau bantuan yang sesuai
+- **C.** pilih cairan tanpa label yang lebih mudah dijangkau
+- **D.** anggap ketersediaan sabun saja menyelesaikan kesulitan
 
-## 93. Sulit
+**Kunci: B.** Fasilitas lengkap belum selalu mudah digunakan semua peserta. Penyesuaian atau bantuan mendukung kebersihan yang aman.
 
-Anak sudah membilas tangan, tetapi masih ada sabun yang tertinggal. Tindakan berikut yang sesuai ialah ...
+## 93. Sulit — ID 68786
 
-A. langsung memegang makanan karena tahap bilas sudah disebut
-B. menambah tanah untuk menutup sabun
-C. melanjutkan pembilasan dengan air bersih sesuai arahan
-D. mengeringkan lalu sengaja menambah sabun lagi
+Raka telah mulai membilas setelah memakai sabun, tetapi masih melihat busa pada tangannya. Tisu bersih tersedia. Apa yang dilakukan sebelum menggunakan tisu?
 
-**Kunci: C.** Nama tahap yang sudah dimulai tidak menjamin pelaksanaannya selesai. Sabun yang tertinggal menunjukkan pembilasan perlu dilanjutkan.
+- **A.** langsung keringkan karena tahap bilas sudah dimulai
+- **B.** pakai tisu bekas untuk menggantikan bilas
+- **C.** selesaikan pembilasan dengan air bersih mengalir
+- **D.** anggap busa berarti seluruh tahap telah selesai
 
-## 94. Sulit
+**Kunci: C.** Memulai pembilasan belum berarti selesai. Sabun perlu terbilas sebelum tangan dikeringkan.
 
-Tiga gambar menunjukkan sebelum bermain, setelah bermain tanah, dan sebelum makan. Kebutuhan mencuci paling langsung berkaitan dengan ...
+## 94. Sulit — ID 68788
 
-A. jumlah teman yang menonton saja
-B. siapa yang paling cepat pulang
-C. sesudah bermain tanah dan sebelum makan
-D. warna baju sebelum bermain saja
+Guru ingin mengetahui apakah murid mengingat cuci tangan sebelum makan dan setelah memakai toilet. Catatan P hanya menyebut tangan terlihat bersih pagi itu. Catatan Q menyebut kedua kegiatan tersebut diikuti cuci tangan dengan sabun. Mana lebih sesuai untuk menilai kebiasaan?
 
-**Kunci: C.** Kegiatan mengotori tangan dan rencana memegang makanan memberikan alasan kebersihan yang jelas. Warna baju atau kecepatan pulang tidak menggantikannya.
+- **A.** P karena penampilan tangan membuktikan semua rutinitas
+- **B.** keduanya sama karena tangan terlihat bersih
+- **C.** Q karena mencatat tindakan pada waktu yang ditanyakan
+- **D.** P karena catatan waktu tidak berguna
 
-## 95. Sulit
+**Kunci: C.** Catatan Q memberi informasi tentang dua waktu penting. Penampilan saja belum menunjukkan rutinitas yang dilakukan.
 
-Baju milik sendiri sudah bersih tetapi masih basah. Anak memerlukan baju bersih yang kering. Mana penilaian yang tepat?
+## 95. Sulit — ID 68790
 
-A. milik sendiri membuat baju pasti kering
-B. tidak satu pun syarat terpenuhi
-C. kedua syarat sudah terpenuhi
-D. syarat bersih terpenuhi, syarat kering belum
+Handuk pribadi Nia sudah dicuci dengan bantuan orang tua, tetapi belum kering. Dodi memiliki baju kering yang masih kotor. Mereka membutuhkan perlengkapan bersih dan kering. Apa yang perlu dilakukan?
 
-**Kunci: D.** Dua sifat dinilai terpisah. Kepemilikan atau kebersihan tidak mengubah fakta bahwa baju masih basah.
+- **A.** Nia memakai handuk basah sebagai bukti bersih; Dodi memakai baju kotor karena kering
+- **B.** keduanya mengabaikan kondisi barang karena sudah milik sendiri
+- **C.** keduanya langsung memakai barang teman tanpa bertanya
+- **D.** Nia menunggu handuk siap atau meminta pengganti; Dodi meminta baju bersih dan kering
 
-## 96. Sulit
+**Kunci: D.** Bersih dan kering merupakan dua kondisi berbeda. Bantuan orang dewasa dapat menyiapkan pengganti yang sesuai.
 
-Pada akhir cuci tangan, anak memakai kain bersih lalu menaruhnya di tempat yang ditetapkan. Teman ingin meletakkannya bersama kain kotor. Apa masalah rencana teman?
+## 96. Sulit — ID 68792
 
-A. kain yang sudah bersih dapat kembali terkena kotoran
-B. menaruh kain selalu membuatnya lebih bersih
-C. tempat penyimpanan tidak berpengaruh dalam semua keadaan
-D. kain bersih tidak pernah dapat berubah keadaan
+Daftar pagi Sari menunjukkan mandi dan menyikat gigi. Tidak ada catatan cuci tangan sebelum makan siang. Apa kesimpulan yang tidak melampaui informasi?
 
-**Kunci: A.** Perawatan tidak selesai pada saat kain dibersihkan saja. Penyimpanan bersama barang kotor dapat mengubah kebersihannya kembali.
+- **A.** mandi dan sikat gigi pagi tercatat; cuci tangan sebelum makan siang belum diketahui
+- **B.** Sari pasti tidak mencuci tangan karena tidak tertulis
+- **C.** Sari pasti sudah mencuci karena telah mandi
+- **D.** semua kegiatan kebersihan siang pasti selesai
 
-## 97. Sulit
+**Kunci: A.** Catatan pagi tidak membuktikan tindakan pada waktu lain. Perlu informasi mengenai cuci tangan sebelum makan siang.
 
-Daftar sebelum makan berisi tangan bersih dan alat makan bersih. Tangan sudah bersih; sendok jatuh ke lantai kotor. Apa yang perlu dilakukan?
+## 97. Sulit — ID 68794
 
-A. memegang sendok dengan tangan lain agar otomatis bersih
-B. menghapus daftar kebersihan
-C. tetap memakai sendok karena tangan bersih
-D. meminta bantuan mengganti atau membersihkan sendok sebelum dipakai
+Handuk pribadi Rani tertukar tempat dengan barang bersih lainnya. Ia perlu mengeringkan tubuh dan belum yakin handuk mana miliknya. Orang tua dapat membantu. Apa rencana yang memenuhi kebersihan serta penggunaan pribadi?
 
-**Kunci: D.** Kebersihan tangan tidak membersihkan sendok yang jatuh. Alat makan juga perlu memenuhi syaratnya sebelum dipakai.
+- **A.** pakai handuk siapa saja yang terlihat wangi
+- **B.** gunakan handuk kotor karena mungkin miliknya
+- **C.** abaikan kebutuhan mengeringkan tubuh tanpa meminta bantuan
+- **D.** minta bantuan menemukan handuk sendiri atau menyediakan pengganti bersih untuknya
 
-## 98. Sulit
+**Kunci: D.** Kebutuhan pengering dapat dipenuhi tanpa berbagi perlengkapan yang telah digunakan orang lain.
 
-Guru memberi contoh urutan basahi–sabuni–gosok–bilas–keringkan. Pada kartu, sabuni dan gosok digabung menjadi satu kartu. Berapa kartu untuk seluruh urutan itu?
+## 98. Sulit — ID 68796
 
-A. enam
-B. lima
-C. tiga
-D. empat
+Poster membagi rutinitas menjadi empat kartu. A: basahi. B: sabuni dan gosok. C: bilas. D: keringkan. Rino mencatat A–B–D, Tia mencatat A–B–C–D. Catatan siapa memuat semua tahap dan apa yang kurang pada catatan lainnya?
 
-**Kunci: D.** Lima langkah yang disebut menjadi empat kartu karena dua langkah digabung. Kegiatan tetap lengkap meskipun jumlah kartu berkurang satu.
+- **A.** Rino lengkap; Tia menambah tahap yang tidak diperlukan
+- **B.** keduanya lengkap karena memakai sabun
+- **C.** Tia belum mencatat pembasahan
+- **D.** catatan Tia lengkap; Rino belum mencatat pembilasan
 
-## 99. Sulit
+**Kunci: D.** Pembilasan diperlukan sesudah sabun dan gosok. Tia mencatat keempat tahap, sedangkan Rino melewatkan C.
 
-Adik berkata tidak nyaman dibantu orang yang belum dikenalnya saat merapikan pakaian. Kakak dapat membantu dengan ...
+## 99. Sulit — ID 68798
 
-A. mencari orang dewasa terpercaya yang membuat adik merasa aman
-B. memaksa adik menerima bantuan semua orang
-C. menganggap keluhan adik menghapus haknya mendapat bantuan
-D. menyuruh adik menyimpan ketidaknyamanan sendiri
+Guru ingin semua murid dapat membersihkan tangan setelah kegiatan. Satu murid kesulitan meraih keran, dan murid lain belum nyaman meminta bantuan di depan teman. Apa rencana yang mendukung keduanya tanpa mempermalukan?
 
-**Kunci: A.** Bantuan perlu memperhatikan batas dan rasa aman anak. Mencari pendamping terpercaya memberi dukungan tanpa memaksakan bantuan yang tidak nyaman.
+- **A.** sediakan fasilitas atau bantuan yang sesuai dan beri kesempatan meminta bantuan secara nyaman dan pribadi
+- **B.** umumkan kesulitan kedua murid sebagai kesalahan mereka
+- **C.** hapus mereka dari kegiatan kebersihan
+- **D.** biarkan hanya anak yang mudah meraih keran ikut
 
-## 100. Sulit
+**Kunci: A.** Perawatan diri dapat didukung melalui fasilitas yang mudah dijangkau, bantuan tepercaya, dan penghargaan terhadap rasa aman.
 
-Di satu tempat tersedia air bersih, sabun, dan pengering yang sesuai. Di tempat lain hanya air yang tampak jernih tanpa kepastian sumber. Mengapa pilihan pertama lebih memenuhi petunjuk guru?
+## 100. Sulit — ID 68800
 
-A. perlengkapan dan kebersihan airnya sudah dipastikan dalam cerita
-B. air tanpa sabun pasti sama dengan seluruh urutan cuci tangan
-C. semua air jernih pasti berbahaya
-D. jumlah tempat lebih penting daripada kelengkapannya
+Sebelum istirahat, guru mencatat meja bersih, alat makan bersih, dan tangan Rina telah dicuci. Rina lalu bermain tanah. Guru memeriksa kembali hanya meja, yang masih bersih. Apa yang perlu dilakukan sebelum Rina makan?
 
-**Kunci: A.** Cerita memberikan kepastian perlengkapan di tempat pertama. Penampilan jernih saja tidak menambahkan keterangan sumber atau sabun yang belum ada.
+- **A.** cuci tangan kembali dan pastikan alat makan masih bersih sebelum dipakai
+- **B.** langsung makan karena meja telah diperiksa
+- **C.** anggap alat makan pasti kotor karena Rina bermain tanah
+- **D.** anggap cuci tangan sebelumnya menjamin kondisi tangan tetap bersih
+
+**Kunci: A.** Kondisi tangan telah berubah setelah bermain. Pemeriksaan meja tidak membuktikan keadaan tangan atau alat makan, sehingga keduanya perlu diperhatikan sesuai kebutuhan.

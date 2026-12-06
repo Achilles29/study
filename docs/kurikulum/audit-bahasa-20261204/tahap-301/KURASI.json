@@ -1,0 +1,54 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "fece69e9de8ae0515a9cfe75d1dd882d99907660f9c00a8b6aaffaef9fa26e92",
+  "questions_read": 100,
+  "questions_reauthored": 36,
+  "questions_retained": 64,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "270b1eb84e6aef7dc140e3d8882f859980ac907332b40703116af3e457d12a70",
+  "findings": "100 original and final items read, 36 rewritten 64 retained. Ordinary material properties, phase changes, dissolution, conservation, water and common salt/sand mixtures. #15 safe educational video only, #10 no freezing a rigid sealed bottle, #29/39 distinguish dissolved gas/vapor/droplets via records, #33/42/49/61/62/68/71/72/76/77/78/87/88/96/99 symbolic diagrams and virtual state transitions, not physical heated or pressurized apparatus. #66 archive completeness, #70 animation timing, #81 conceptual separation diagram with water and table salt only; no lab device assembly or operation. #91 virtual animation mass records and #100 symbolic panels, #92 evidence coverage and phase vocabulary. #80 original graph and fixed offset. No practical hazardous experiments, real gas pressures, or procedures. Shared SD5/6 and SMP7/8 topic coverage checked in common concepts and preserving all scopes.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      18,
+      37,
+      80
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      61,
+      64
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "9c9bf26bbe5ac795bf9afa2086ed2aaa543ea20d8e1e1273dc5efe7afa226895",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "0b8459b5388107dcad3ab7487d8df80cd552b3fad132abac1805dfffd29938f9",
+    "media_native_sha256": "f190c2f916d543465f4bed143341bec8ba14f1630bcc707e2244a6c1ee743856",
+    "media_design_sha256": "c22f87037d9e38b90172b07d194353d9cffd911dbf4c4efe45ea5f9323405a51",
+    "visual_review": "Three original graph references checked, two original diagrams authored for this audit visually inspected; exact native pixel equality.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "Original RESEARCH.md local semester2 unit5, previously read IPAS CP; NASA and ACS refreshed 6 Dec 2026",
+    "support_sources": [
+      "https://science.nasa.gov/kids/earth/how-do-clouds-form/",
+      "https://www.acs.org/education/resources/k-8/inquiryinaction/second-grade/chapter-5/lesson-5-1-changes-caused-by-heating-and-cooling.html",
+      "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+      "https://www.usgs.gov/water-science-school/science/water-density"
+    ],
+    "guide_read": "Evaporation liquid to vapor and condensation droplets, phase changes without material creation, ordinary ice expansion. NASA/ACS refreshed and prior original local source review, direct USGS links inaccessible during current refresh; original research describes prior USGS excerpts, ACS dissolution, RSC snippet and IOP boiling. No original activity/procedure copied. No exact real timing or universal phase rates."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct material/phase concepts,30 interpretation of observations and comparisons,40 multi-constraint mass balances, data, forms and archival/model challenges",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 400 shared source rows in six packets including one historically revised copy; not extra unique questions.",
+    "Editorial tier and independent reasoning checks, no empirical Olympiad calibration."
+  ]
+}

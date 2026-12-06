@@ -1,0 +1,54 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "ae66de24a3bf144acc8799b578ed7b71fc89c5f326ee12d6cee1a9a15579b763",
+  "questions_read": 100,
+  "questions_reauthored": 36,
+  "questions_retained": 64,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "4bd5e22c22d6f9f556d24e0998f3f46ce7f0c00899e53795e6a7e9a72c01d9f4",
+  "findings": "All original and final items read. Clear scope and periods, neutral questions, nonresponse, duplicated records, sampling, figures, and evidence. #7 collect only anonymous preference #18 respect consent #45/59 aggregate coverage; #20/31/63/71/74/77/80/82/87/96/99 model cards or objects, no practical personal-data matching. #91 different voting dataset to avoid repeating prior example, independently recalculated. #68/95 new data tables. Shared SD4 social data-reading focus.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      12,
+      61,
+      66,
+      79
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      68,
+      95
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "2903d3a52f11ed9a97f2074c80cafd59b821f6eddbd1705466fa34e7867d24c2",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "8a9f3c80bc55118c6da86c136404d72f475b3c827daa44669aeae83fa559d21b",
+    "media_native_sha256": "63599663d9dfc7e3a7e7accff288aef4f3e5fbbb56b964c638d3a689fde3f46b",
+    "media_design_sha256": "e331fa1cfe74a9d0ee2ce7cb2ffa2e032232bba0ecef40e4ed0ffbe381d34a6d",
+    "visual_review": "Four original and two new charts visually reviewed; exact native pixels matched.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/pengayaan-sosial-olimpiade-ips.md",
+    "source": "Original RESEARCH.md semester2 unit8, official IPAS phase B observations and diagrams",
+    "support_sources": [
+      "https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch6/nse-endae/5214806-eng.htm",
+      "https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/nonprob/5214898-eng.htm",
+      "https://analysisfunction.civilservice.gov.uk/policy-store/questionnaire-design-guidance/"
+    ],
+    "guide_read": "Original research read on coverage, error, neutral questions and missing answers; general concepts, not imported legal rules or any claim of current standard. All data hypothetical."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 data basics,30 applied reading and interpretation,40 combinations, bounds, sampling and comparative claims",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 100 shared rows across one packet.",
+    "Editorial tier and reasoning checks; no empirical Olympiad calibration."
+  ]
+}

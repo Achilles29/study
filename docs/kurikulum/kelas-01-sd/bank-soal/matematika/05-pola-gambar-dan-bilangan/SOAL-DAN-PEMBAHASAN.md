@@ -1,1211 +1,1183 @@
-# Soal dan pembahasan — 05-pola-gambar-dan-bilangan
+# Pola gambar dan bilangan — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Latihan ini melatih pengenalan, pengulangan, perbaikan, dan penerapan aturan pola gambar, bunyi, gerak, maupun warna. Pola bilangan sederhana merupakan pengayaan lokal. Tantangan dapat diselesaikan dengan menyusun kartu atau benda konkret.
 
+## 1. Mudah — ID 6468
 
 
-![Ilustrasi soal](gambar/ditinjau-001-1.png)
 
+![Gambar pola bentuk](gambar/ditinjau-001-1.png)
 
-Bentuk apakah yang melanjutkan gambar?
 
-A. lingkaran
-B. segitiga
-C. segi empat
-D. bintang
+Abaikan warna. Bentuk apa yang datang setelah segitiga terakhir jika pola dari kiri diteruskan?
 
-**Kunci: A.** Urutannya bergantian lingkaran, segitiga; sesudah segitiga kembali ke lingkaran.
+- **A.** lingkaran
+- **B.** segitiga
+- **C.** persegi
+- **D.** bintang
 
-## 2. Mudah
+**Kunci: A.** Lingkaran dan segitiga bergantian. Sesudah segitiga, kembali ke lingkaran.
 
-Teruskan urutan 1, 2, 3.
+## 2. Mudah — ID 6470
 
-A. 3
-B. 5
-C. 6
-D. 4
+Kartu nomor 6, 7, dan 8 sudah berjajar. Kartu berikutnya harus bernomor satu lebih besar daripada kartu terakhir. Pilih kartunya.
 
-**Kunci: D.** Setiap bilangan naik satu; sesudah 3 adalah 4.
+- **A.** 7
+- **B.** 8
+- **C.** 10
+- **D.** 9
 
-## 3. Mudah
+**Kunci: D.** Satu langkah maju dari 8 membawa kita ke 9.
 
+## 3. Mudah — ID 6472
 
 
-![Ilustrasi soal](gambar/ditinjau-003-1.png)
 
+![Gambar pola bentuk](gambar/ditinjau-003-1.png)
 
-Bentuk pertama pada kelompok berikutnya adalah ...
 
-A. segi empat
-B. bintang
-C. lingkaran
-D. segitiga
+Perhatikan bentuknya, bukan warnanya. Berapa segitiga yang terletak di antara lingkaran pertama dan kedua?
 
-**Kunci: C.** Pola mengulang satu lingkaran, lalu dua segitiga. Sesudah dua segitiga, kembali ke lingkaran.
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-## 4. Mudah
+**Kunci: C.** Dari kiri terlihat satu lingkaran, dua segitiga, lalu lingkaran lagi. Ada dua segitiga di antaranya.
 
-Hitung maju dua-dua: 1, 3, 5, ...
+## 4. Mudah — ID 6474
 
-A. 9
-B. 7
-C. 6
-D. 8
+Ibu menyusun apel, jeruk, apel, jeruk, lalu apel. Ia ingin jenis buahnya terus bergantian. Buah berikutnya adalah ...
 
-**Kunci: B.** Setiap lompatan bernilai 2, jadi 5+2=7.
+- **A.** apel
+- **B.** jeruk
+- **C.** pisang
+- **D.** mangga
 
-## 5. Mudah
+**Kunci: B.** Setelah apel, giliran jeruk agar susunan tetap bergantian.
 
+## 5. Mudah — ID 6476
 
+Pita hadiah terdiri atas potongan merah, putih, merah, putih. Warna potongan pertama dan ketiga adalah ...
 
-![Ilustrasi soal](gambar/ditinjau-005-1.png)
+- **A.** merah
+- **B.** putih
+- **C.** kuning
+- **D.** biru
 
+**Kunci: A.** Pola merah-putih berulang. Merah menempati posisi pertama dan ketiga.
 
-Warna pada tempat berikutnya adalah ...
+## 6. Mudah — ID 6478
 
-A. biru
-B. merah
-C. kuning
-D. hijau
+Angka di loker disusun dari kecil ke besar, naik satu-satu: 6, □, 8, 9. Nomor yang terlewat adalah ...
 
-**Kunci: A.** Warna bergantian merah dan biru; sesudah merah datang biru.
+- **A.** 5
+- **B.** 8
+- **C.** 10
+- **D.** 7
 
-## 6. Mudah
+**Kunci: D.** Enam diikuti tujuh, lalu delapan.
 
-Di barisan 1, 2, __, 4, angka yang hilang adalah ...
+## 7. Mudah — ID 6480
 
-A. 2
-B. 4
-C. 5
-D. 3
 
-**Kunci: D.** Barisan maju satu-satu: 2+1=3.
 
-## 7. Mudah
+![Gambar pola bentuk](gambar/ditinjau-007-1.png)
 
 
+Dari kiri ke kanan, bentuk apa yang muncul di sela kedua segitiga?
 
-![Ilustrasi soal](gambar/ditinjau-007-1.png)
+- **A.** lingkaran
+- **B.** segitiga
+- **C.** persegi
+- **D.** bintang
 
+**Kunci: C.** Bentuk kedua adalah persegi, terletak di antara kedua segitiga.
 
-Bentuk apakah yang melanjutkan gambar?
+## 8. Mudah — ID 6482
 
-A. segi empat
-B. bintang
-C. segitiga
-D. lingkaran
+Roni mengulang bunyi ketuk, tepuk, ketuk, tepuk. Bunyi apa setelah tepuk terakhir jika ia terus bermain?
 
-**Kunci: C.** Urutannya bergantian segitiga, segi empat; sesudah segi empat kembali ke segitiga.
+- **A.** tepuk
+- **B.** ketuk
+- **C.** bersiul
+- **D.** diam
 
-## 8. Mudah
+**Kunci: B.** Pola dua bunyi itu kembali ke awal, yaitu ketuk.
 
-Teruskan urutan 2, 3, 4.
+## 9. Mudah — ID 6484
 
-A. 7
-B. 5
-C. 4
-D. 6
 
-**Kunci: B.** Setiap bilangan naik satu; sesudah 4 adalah 5.
 
-## 9. Mudah
+![Gambar pola bentuk](gambar/ditinjau-009-1.png)
 
 
+Pilih susunan tiga bentuk pertama dari kiri yang diulang pada gambar. Abaikan warna.
 
-![Ilustrasi soal](gambar/ditinjau-009-1.png)
+- **A.** segitiga, persegi, persegi
+- **B.** persegi, persegi, segitiga
+- **C.** segitiga, segitiga, persegi
+- **D.** persegi, segitiga, persegi
 
+**Kunci: A.** Tiga bentuk awal adalah segitiga dan dua persegi. Kelompok itu muncul lagi di sebelah kanan.
 
-Bentuk pertama pada kelompok berikutnya adalah ...
+## 10. Mudah — ID 6486
 
-A. segitiga
-B. lingkaran
-C. segi empat
-D. bintang
+Di tikar ada kartu angka 0, 2, 4, 6. Jika kita maju dua angka lagi, kartu berapa yang diperlukan?
 
-**Kunci: A.** Pola mengulang satu segitiga, lalu dua segi empat. Sesudah dua segi empat, kembali ke segitiga.
+- **A.** 7
+- **B.** 9
+- **C.** 10
+- **D.** 8
 
-## 10. Mudah
+**Kunci: D.** Lanjut dua langkah dari enam menuju delapan.
 
-Hitung maju dua-dua: 2, 4, 6, ...
+## 11. Mudah — ID 6488
 
-A. 7
-B. 9
-C. 10
-D. 8
+Anak-anak berulang kali bergerak membungkuk, berdiri, berjinjit. Setelah berdiri, apa gerakan berikutnya dalam pola tersebut?
 
-**Kunci: D.** Setiap lompatan bernilai 2, jadi 6+2=8.
+- **A.** membungkuk
+- **B.** berdiri
+- **C.** berjinjit
+- **D.** duduk
 
-## 11. Mudah
+**Kunci: C.** Urutannya selalu membungkuk, berdiri, lalu berjinjit.
 
+## 12. Mudah — ID 6490
 
+Barisan mana yang angkanya bertambah satu pada setiap langkah?
 
-![Ilustrasi soal](gambar/ditinjau-011-1.png)
+- **A.** 4, 6, 7, 9
+- **B.** 4, 5, 6, 7
+- **C.** 4, 3, 2, 1
+- **D.** 4, 5, 7, 8
 
+**Kunci: B.** Pada susunan 4, 5, 6, 7, setiap angka satu lebih besar dari sebelumnya.
 
-Warna pada tempat berikutnya adalah ...
+## 13. Mudah — ID 6492
 
-A. biru
-B. hijau
-C. kuning
-D. merah
 
-**Kunci: C.** Warna bergantian biru dan kuning; sesudah biru datang kuning.
 
-## 12. Mudah
+![Gambar pola bentuk](gambar/ditinjau-013-1.png)
 
-Di barisan 2, 3, __, 5, angka yang hilang adalah ...
 
-A. 6
-B. 4
-C. 3
-D. 5
+Jika bentuk kelima mengikuti pola bentuk dari kiri, seperti apakah bentuk itu?
 
-**Kunci: B.** Barisan maju satu-satu: 3+1=4.
+- **A.** persegi
+- **B.** lingkaran
+- **C.** segitiga
+- **D.** bintang
 
-## 13. Mudah
+**Kunci: A.** Persegi berada pada posisi pertama dan ketiga. Bentuk kelima kembali persegi.
 
+## 14. Mudah — ID 6494
 
+Ada satu kancing besar, satu kecil, satu besar, satu kecil. Pilih dua kancing selanjutnya agar pola tetap sama.
 
-![Ilustrasi soal](gambar/ditinjau-013-1.png)
+- **A.** kecil, besar
+- **B.** besar, besar
+- **C.** kecil, kecil
+- **D.** besar, kecil
 
+**Kunci: D.** Setiap pasangan dimulai kancing besar lalu kecil.
 
-Bentuk apakah yang melanjutkan gambar?
+## 15. Mudah — ID 6496
 
-A. segi empat
-B. lingkaran
-C. segitiga
-D. bintang
 
-**Kunci: A.** Urutannya bergantian segi empat, lingkaran; sesudah lingkaran kembali ke segi empat.
 
-## 14. Mudah
+![Gambar pola bentuk](gambar/ditinjau-015-1.png)
 
-Teruskan urutan 3, 4, 5.
 
-A. 5
-B. 7
-C. 8
-D. 6
+Hitung bentuk saja. Ada berapa lingkaran dalam satu kelompok yang dimulai dengan persegi?
 
-**Kunci: D.** Setiap bilangan naik satu; sesudah 5 adalah 6.
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-## 15. Mudah
+**Kunci: C.** Setiap persegi diikuti dua lingkaran sebelum persegi berikutnya.
 
+## 16. Mudah — ID 6498
 
+Nomor anak yang dipanggil berturut-turut 10, 9, 8, 7. Jika nomor terus berkurang satu, siapa yang dipanggil sesudah nomor 7?
 
-![Ilustrasi soal](gambar/ditinjau-015-1.png)
+- **A.** 5
+- **B.** 6
+- **C.** 8
+- **D.** 9
 
+**Kunci: B.** Turun satu dari 7 berarti 6.
 
-Bentuk pertama pada kelompok berikutnya adalah ...
+## 17. Mudah — ID 6500
 
-A. segitiga
-B. bintang
-C. segi empat
-D. lingkaran
+Tiga warna bendera selalu berurutan: biru, kuning, hijau. Sesudah urutan itu selesai, warna apa mengawali urutan berikutnya?
 
-**Kunci: C.** Pola mengulang satu segi empat, lalu dua lingkaran. Sesudah dua lingkaran, kembali ke segi empat.
+- **A.** biru
+- **B.** kuning
+- **C.** hijau
+- **D.** merah
 
-## 16. Mudah
+**Kunci: A.** Setiap kelompok dimulai biru.
 
-Hitung maju dua-dua: 3, 5, 7, ...
+## 18. Mudah — ID 6502
 
-A. 11
-B. 9
-C. 8
-D. 10
+Perhatikan tanda ×, ○, ×, ○, ×. Jika tanda itu bergantian terus, tanda selanjutnya adalah ...
 
-**Kunci: B.** Setiap lompatan bernilai 2, jadi 7+2=9.
+- **A.** ×
+- **B.** △
+- **C.** □
+- **D.** ○
 
-## 17. Mudah
+**Kunci: D.** Tanda × selalu diikuti ○.
 
+## 19. Mudah — ID 66456
 
+Ayu menggambar satu awan dan dua matahari, lalu mengulangi kelompok yang sama. Manakah enam gambar pertamanya?
 
-![Ilustrasi soal](gambar/ditinjau-017-1.png)
+- **A.** awan, awan, matahari, awan, awan, matahari
+- **B.** awan, matahari, awan, matahari, awan, matahari
+- **C.** awan, matahari, matahari, awan, matahari, matahari
+- **D.** matahari, matahari, awan, matahari, matahari, awan
 
+**Kunci: C.** Kelompok tiga gambar dimulai dengan awan, kemudian dua matahari.
 
-Warna pada tempat berikutnya adalah ...
+## 20. Mudah — ID 6504
 
-A. merah
-B. biru
-C. kuning
-D. hijau
+Pot pertama berisi satu bunga, pot kedua dua, pot ketiga tiga. Jika setiap pot mendapat satu bunga lebih banyak, berapa bunga pada pot keempat?
 
-**Kunci: A.** Warna bergantian kuning dan merah; sesudah kuning datang merah.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
-## 18. Mudah
+**Kunci: B.** Satu lebih banyak dari tiga adalah empat.
 
-Di barisan 3, 4, __, 6, angka yang hilang adalah ...
+## 21. Mudah — ID 66458
 
-A. 4
-B. 6
-C. 7
-D. 5
+Manakah deretan mainan yang tidak mengikuti pola bergantian mobil dan kereta, dimulai dengan mobil?
 
-**Kunci: D.** Barisan maju satu-satu: 4+1=5.
+- **A.** mobil, kereta, mobil, kereta
+- **B.** mobil, kereta, mobil
+- **C.** mobil, kereta, mobil, kereta, mobil
+- **D.** mobil, kereta, kereta, mobil
 
-## 19. Mudah
+**Kunci: D.** Pada pilihan itu ada dua kereta bersebelahan, sehingga tidak bergantian.
 
-Rangkaian manik dimulai merah, putih, merah, putih. Warna apa yang dipasang sesudah manik putih terakhir?
+## 22. Mudah — ID 6506
 
-A. biru
-B. putih
-C. merah
-D. hijau
+Merah, kuning, merah, kuning. Pada posisi mana lagi warna yang sama dengan posisi kedua muncul?
 
-**Kunci: C.** Pasangan merah-putih diulang. Sesudah putih, urutan kembali ke merah.
+- **A.** posisi pertama
+- **B.** posisi ketiga
+- **C.** posisi kelima jika pola diteruskan
+- **D.** posisi keempat
 
-## 20. Mudah
+**Kunci: D.** Kuning terdapat pada posisi kedua dan keempat.
 
-Teruskan urutan 4, 5, 6.
+## 23. Mudah — ID 66460
 
-A. 9
-B. 7
-C. 6
-D. 8
+Nomor punggung dalam permainan diulang: 1, 2, 1, 2, 1, 2. Angka pada giliran ketujuh adalah ...
 
-**Kunci: B.** Setiap bilangan naik satu; sesudah 6 adalah 7.
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 7
 
-## 21. Mudah
+**Kunci: A.** Di sini angka bukan bertambah, tetapi pasangan 1 dan 2 diulang. Giliran ketujuh kembali ke 1.
 
-Beni menyusun sendok, garpu, sendok, garpu, sendok. Benda berikutnya adalah ...
+## 24. Mudah — ID 6508
 
-A. piring
-B. sendok
-C. gelas
-D. garpu
+11, 10, 9, □, 7. Bilangan mana yang sesuai dengan hitungan mundur satu per satu?
 
-**Kunci: D.** Sendok dan garpu bergantian. Sesudah sendok, giliran garpu.
+- **A.** 6
+- **B.** 8
+- **C.** 9
+- **D.** 10
 
-## 22. Mudah
+**Kunci: B.** Di antara sembilan dan tujuh terdapat delapan.
 
-Hitung maju dua-dua: 4, 6, 8, ...
+## 25. Mudah — ID 66462
 
-A. 9
-B. 11
-C. 12
-D. 10
+Teman-teman bermain pola lompatan: lompat, lompat, diam. Pada satu kelompok lengkap, berapa kali mereka melompat?
 
-**Kunci: D.** Setiap lompatan bernilai 2, jadi 8+2=10.
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-## 23. Mudah
+**Kunci: D.** Satu kelompok berisi dua lompatan dan satu giliran diam.
 
-Angka pada kartu berturut-turut 2, 4, 6, 8. Jika selalu bertambah 2, kartu berikutnya bertuliskan ...
+## 26. Mudah — ID 6510
 
-A. 10
-B. 9
-C. 12
-D. 11
+Siska menyusun sendok kecil, sendok besar, sendok kecil, sendok besar. Susunan mana mengikuti aturan yang sama walaupun bendanya berbeda?
 
-**Kunci: A.** Setiap angka bertambah dua. Sesudah delapan adalah 8 + 2 = 10.
+- **A.** bola kecil, bola kecil, bola besar, bola besar
+- **B.** bola besar, bola kecil, bola kecil, bola besar
+- **C.** bola kecil, bola besar, bola besar, bola kecil
+- **D.** bola kecil, bola besar, bola kecil, bola besar
 
-## 24. Mudah
+**Kunci: D.** Kedua susunan bergantian kecil dan besar, dimulai dari yang kecil.
 
-Di barisan 4, 5, __, 7, angka yang hilang adalah ...
+## 27. Mudah — ID 66464
 
-A. 8
-B. 6
-C. 5
-D. 7
+Pion melangkah 3 angka sekali bergerak, mulai dari 0. Setelah 0, 3, dan 6, angka berikutnya adalah ...
 
-**Kunci: B.** Barisan maju satu-satu: 5+1=6.
+- **A.** 7
+- **B.** 9
+- **C.** 8
+- **D.** 10
 
-## 25. Mudah
+**Kunci: B.** Lompatan berikutnya menambah 3 pada 6.
 
-Lala menepuk lalu mengetuk meja, menepuk lalu mengetuk meja. Setelah mengetuk meja, ia ...
+## 28. Mudah — ID 6512
 
-A. bersiul
-B. berputar
-C. melompat
-D. menepuk
+Susunan kain bergantian putih dan hijau: putih, □, putih, hijau. Kain yang hilang berwarna ...
 
-**Kunci: D.** Urutan menepuk-ketuk diulang. Sesudah ketuk, kembali menepuk.
+- **A.** putih
+- **B.** hijau
+- **C.** merah
+- **D.** biru
 
-## 26. Mudah
+**Kunci: B.** Warna kedua harus hijau agar tiap pasangan terdiri dari putih dan hijau.
 
-Teruskan urutan 5, 6, 7.
+## 29. Mudah — ID 66466
 
-A. 7
-B. 9
-C. 10
-D. 8
+Pola stempel mengulang satu bintang lalu satu bulan. Mana pasangan yang dapat dipakai untuk memulai pola itu?
 
-**Kunci: D.** Setiap bilangan naik satu; sesudah 7 adalah 8.
+- **A.** bulan, bintang
+- **B.** bintang, bulan
+- **C.** bintang, bintang
+- **D.** bulan, bulan
 
-## 27. Mudah
+**Kunci: B.** Bintang ditempatkan dahulu, baru bulan.
 
-Bilangan 9, 8, 7, 6 berkurang satu setiap langkah. Bilangan berikutnya adalah ...
+## 30. Mudah — ID 6514
 
-A. 7
-B. 5
-C. 4
-D. 3
+Ada baris manik-manik dengan isi 2, 3, 4, dan 5 manik. Jika tiap baris bertambah satu manik, berapa isi baris kelima?
 
-**Kunci: B.** Urutan menurun satu-satu. Sesudah enam adalah 6 − 1 = 5.
+- **A.** 4
+- **B.** 5
+- **C.** 7
+- **D.** 6
 
-## 28. Mudah
+**Kunci: D.** Baris kelima mengikuti baris berisi 5 manik dengan menambah satu.
 
-Hitung maju dua-dua: 5, 7, 9, ...
+## 31. Sedang — ID 6516
 
-A. 13
-B. 11
-C. 10
-D. 12
+Di dinding terpasang lingkaran, lingkaran, segitiga, lingkaran, lingkaran, segitiga. Pilih penjelasan yang benar tentang polanya.
 
-**Kunci: B.** Setiap lompatan bernilai 2, jadi 9+2=11.
+- **A.** satu lingkaran, dua segitiga, berulang
+- **B.** lingkaran dan segitiga bergantian satu-satu
+- **C.** dua lingkaran, satu segitiga, berulang
+- **D.** dua segitiga, satu lingkaran, berulang
 
-## 29. Mudah
+**Kunci: C.** Jika dibagi menjadi dua kelompok tiga bentuk, masing-masing diawali dua lingkaran dan diakhiri segitiga.
 
-Lima bunga disusun kuning, ungu, kuning, ungu, kuning. Bunga keenam seharusnya berwarna ...
+## 32. Sedang — ID 6518
 
-A. putih
-B. ungu
-C. merah
-D. kuning
 
-**Kunci: B.** Warna bergantian kuning-ungu. Posisi keenam mengikuti posisi genap, yaitu ungu.
 
-## 30. Mudah
+![Gambar pola bentuk](gambar/ditinjau-032-1.png)
 
-Di barisan 5, 6, __, 8, angka yang hilang adalah ...
 
-A. 6
-B. 8
-C. 9
-D. 7
+Jika satu kelompok dari kiri terdiri atas satu lingkaran dan dua segitiga, berapa segitiga dalam tiga kelompok lengkap?
 
-**Kunci: D.** Barisan maju satu-satu: 6+1=7.
+- **A.** 3
+- **B.** 6
+- **C.** 5
+- **D.** 9
 
-## 31. Sedang
+**Kunci: B.** Setiap kelompok memiliki dua segitiga. Tiga kelompok memberi 2 + 2 + 2 = 6 segitiga.
 
-Urutan 1, 2, 3, 4 memiliki jarak tetap. Bilangan selanjutnya?
+## 33. Sedang — ID 6520
 
-A. 6
-B. 7
-C. 5
-D. 4
+Nomor 4 dan 10 dipisahkan oleh satu kartu kosong. Jarak antarangka harus sama. Berapa nomor kartu kosong?
 
-**Kunci: C.** Selisihnya 1; maka 4+1=5.
+- **A.** 7
+- **B.** 6
+- **C.** 8
+- **D.** 9
 
-## 32. Sedang
+**Kunci: A.** Dari 4 ke 7 dan 7 ke 10 sama-sama naik tiga.
 
+## 34. Sedang — ID 6522
 
+Dita menata merah, biru, kuning, merah, kuning, kuning. Ia ingin mengulang tiga warna pertama. Manik pada posisi mana harus diganti?
 
-![Ilustrasi soal](gambar/ditinjau-032-1.png)
+- **A.** ketiga
+- **B.** keempat
+- **C.** keenam
+- **D.** kelima
 
+**Kunci: D.** Kelompok pertama merah-biru-kuning. Kelompok kedua seharusnya sama. Posisi kelima perlu biru, bukan kuning.
 
-Jika setiap kelompok berisi satu bentuk lalu dua bentuk lain, bentuk pertama kelompok berikutnya adalah ...
+## 35. Sedang — ID 6524
 
-A. bintang
-B. lingkaran
-C. segitiga
-D. segi empat
+Pada gelang, urutan manik diulang putih, hijau, jingga. Jika terlihat potongan hijau, jingga, putih, hijau, dua warna apa yang datang selanjutnya?
 
-**Kunci: B.** Setiap kelompok dimulai dengan lingkaran, diikuti dua segitiga.
+- **A.** putih, jingga
+- **B.** hijau, putih
+- **C.** jingga, putih
+- **D.** jingga, hijau
 
-## 33. Sedang
+**Kunci: C.** Sesudah hijau adalah jingga, kemudian kembali putih.
 
-Pada pola 1, __, 3, jarak kedua lompatan sama. Isian tengahnya ...
+## 36. Sedang — ID 6526
 
-A. 2
-B. 1
-C. 3
-D. 4
+Nomor antrean dipanggil 18, 15, 12, 9. Jika selisih tetap sama, nomor berikutnya adalah ...
 
-**Kunci: A.** Jarak ujung 2 dibagi dua: tiap lompatan 1; suku tengah 1+1=2.
+- **A.** 5
+- **B.** 6
+- **C.** 7
+- **D.** 8
 
-## 34. Sedang
+**Kunci: B.** Setiap kali nomor turun tiga. Sembilan turun tiga menjadi enam.
 
-Nomor pot 1, 2, 3, __ mengikuti aturan yang sama.
+## 37. Sedang — ID 6528
 
-A. 3
-B. 5
-C. 6
-D. 4
+Manakah barisan yang aturannya berbeda dari tiga barisan lain?
 
-**Kunci: D.** Nomor pot bertambah satu, jadi berikutnya 4.
+- **A.** 2, 4, 6, 8
+- **B.** 2, 3, 4, 5
+- **C.** 6, 7, 8, 9
+- **D.** 9, 10, 11, 12
 
-## 35. Sedang
+**Kunci: A.** Barisan 2, 4, 6, 8 bertambah dua. Tiga barisan yang lain bertambah satu.
 
+## 38. Sedang — ID 6530
 
 
-![Ilustrasi soal](gambar/ditinjau-035-1.png)
 
+![Gambar pola bentuk](gambar/ditinjau-038-1.png)
 
-Tempat keenam pada gambar diisi warna ...
 
-A. kuning
-B. hijau
-C. biru
-D. merah
+Dari kiri, pola mengulang bentuk yang sama tiap tiga tempat. Jika satu persegi ditambahkan tepat setelah gambar terakhir, apakah itu sesuai?
 
-**Kunci: C.** Tempat genap memakai warna biru.
+- **A.** Ya, karena dua bentuk akhir persegi.
+- **B.** Tidak, seharusnya lingkaran.
+- **C.** Ya, karena tiap kelompok tiga persegi.
+- **D.** Tidak, seharusnya segitiga.
 
-## 36. Sedang
+**Kunci: D.** Dua kelompok terlihat lengkap. Kelompok baru diawali segitiga.
 
-Kartu bernilai 4 adalah kartu keempat. Pola mundur tiga lompatan, tiap lompatan 1. Nilai kartu pertama?
+## 39. Sedang — ID 6532
 
-A. 3
-B. 1
-C. 0
-D. 2
+Tirukan aturan ini: tepuk, ketuk, ketuk. Dalam dua kelompok lengkap, berapa banyak ketukan?
 
-**Kunci: B.** 4-1-1-1=1. Periksa aturan pada tiap langkah.
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 6
 
-## 37. Sedang
+**Kunci: C.** Masing-masing kelompok berisi dua ketukan. Dua kelompok memiliki empat ketukan.
 
-Urutan 2, 4, 6, 8 memiliki jarak tetap. Bilangan selanjutnya?
+## 40. Sedang — ID 6534
 
-A. 10
-B. 9
-C. 11
-D. 12
+5, 7, □, □, 13. Bilangan terus naik dua. Pilih angka untuk kedua kotak, dari kiri.
 
-**Kunci: A.** Selisihnya 2; maka 8+2=10.
+- **A.** 8 dan 10
+- **B.** 9 dan 11
+- **C.** 9 dan 12
+- **D.** 10 dan 11
 
-## 38. Sedang
+**Kunci: B.** Setelah tujuh, tambahkan dua menjadi sembilan, lalu sebelas, lalu tiga belas.
 
+## 41. Sedang — ID 6536
 
+Seutas tali dihiasi bintang, bulan, awan, berulang. Awan ketiga terletak pada urutan keberapa dari awal?
 
-![Ilustrasi soal](gambar/ditinjau-038-1.png)
+- **A.** 9
+- **B.** 6
+- **C.** 7
+- **D.** 8
 
+**Kunci: A.** Awan muncul pada posisi 3, 6, dan 9.
 
-Jika setiap kelompok berisi satu bentuk lalu dua bentuk lain, bentuk pertama kelompok berikutnya adalah ...
+## 42. Sedang — ID 6538
 
-A. lingkaran
-B. segi empat
-C. bintang
-D. segitiga
+Sebuah pola mengulang lingkaran, persegi, segitiga. Delapan bentuk pertama sudah dipasang dari kiri. Bentuk terakhir yang terpasang adalah ...
 
-**Kunci: D.** Setiap kelompok dimulai dengan segitiga, diikuti dua segi empat.
+- **A.** lingkaran
+- **B.** segitiga
+- **C.** bintang
+- **D.** persegi
 
-## 39. Sedang
+**Kunci: D.** Enam bentuk pertama membentuk dua kelompok. Bentuk ketujuh lingkaran dan kedelapan persegi.
 
-Pada pola 2, __, 6, jarak kedua lompatan sama. Isian tengahnya ...
+## 43. Sedang — ID 6540
 
-A. 5
-B. 6
-C. 4
-D. 3
+Pada susunan balok, menara pertama memakai dua balok, kedua empat, ketiga enam. Jika penambahannya tetap sama, berapa balok dibutuhkan untuk menara keempat dan kelima bersama?
 
-**Kunci: C.** Jarak ujung 4 dibagi dua: tiap lompatan 2; suku tengah 2+2=4.
+- **A.** 16
+- **B.** 17
+- **C.** 18
+- **D.** 20
 
-## 40. Sedang
+**Kunci: C.** Menara keempat memakai delapan dan kelima sepuluh. Jumlahnya 18.
 
-Nomor pot 2, 3, 4, __ mengikuti aturan yang sama.
+## 44. Sedang — ID 6542
 
-A. 7
-B. 5
-C. 4
-D. 6
 
-**Kunci: B.** Nomor pot bertambah satu, jadi berikutnya 5.
 
-## 41. Sedang
+![Gambar pola bentuk](gambar/ditinjau-044-1.png)
 
 
+Jika pola bentuk dilanjutkan dari kiri, bentuk apa yang akan berada pada posisi kedelapan dan kesembilan?
 
-![Ilustrasi soal](gambar/ditinjau-041-1.png)
+- **A.** dua persegi
+- **B.** dua lingkaran
+- **C.** persegi dan lingkaran
+- **D.** lingkaran dan persegi
 
+**Kunci: B.** Setelah enam bentuk, muncul persegi ketujuh. Posisi delapan dan sembilan diisi lingkaran.
 
-Tempat keenam pada gambar diisi warna ...
+## 45. Sedang — ID 6544
 
-A. kuning
-B. merah
-C. biru
-D. hijau
+Agar susunan pensil pendek, sedang, panjang dapat diulang, pensil apa perlu disisipkan dalam deretan pendek, sedang, panjang, pendek, panjang?
 
-**Kunci: A.** Tempat genap memakai warna kuning.
+- **A.** sedang di antara pendek kedua dan panjang kedua
+- **B.** pendek setelah panjang kedua
+- **C.** panjang di antara sedang dan panjang pertama
+- **D.** sedang sebelum pendek pertama
 
-## 42. Sedang
+**Kunci: A.** Kelompok kedua kekurangan pensil sedang di tengah.
 
-Kartu bernilai 8 adalah kartu keempat. Pola mundur tiga lompatan, tiap lompatan 2. Nilai kartu pertama?
+## 46. Sedang — ID 6546
 
-A. 1
-B. 3
-C. 4
-D. 2
+Bilangan dalam deretan naik dengan lompatan sama: 2, 6, 10, 14. Berapa kenaikan angka dari satu tempat ke tempat berikutnya?
 
-**Kunci: D.** 8-2-2-2=2. Periksa aturan pada tiap langkah.
+- **A.** 2
+- **B.** 3
+- **C.** 5
+- **D.** 4
 
-## 43. Sedang
+**Kunci: D.** Dari 2 ke 6 bertambah empat, begitu pula dari 6 ke 10.
 
-Urutan 3, 6, 9, 12 memiliki jarak tetap. Bilangan selanjutnya?
+## 47. Sedang — ID 6548
 
-A. 16
-B. 17
-C. 15
-D. 14
+Barisan merah, putih, putih, merah, putih, putih mengikuti pola tiga manik. Jika semua merah diganti biru, berapa manik biru yang ada?
 
-**Kunci: C.** Selisihnya 3; maka 12+3=15.
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-## 44. Sedang
+**Kunci: C.** Ada dua manik merah pada posisi satu dan empat. Kedua manik itu menjadi biru.
 
+## 48. Sedang — ID 6550
 
+Dalam permainan ada giliran Ria, Santi, Dodi, lalu kembali Ria. Saat giliran Dodi yang kedua selesai, berapa giliran yang sudah terjadi?
 
-![Ilustrasi soal](gambar/ditinjau-044-1.png)
+- **A.** 4
+- **B.** 6
+- **C.** 5
+- **D.** 7
 
+**Kunci: B.** Dodi mengakhiri setiap kelompok tiga giliran. Dodi kedua menutup dua kelompok, yaitu enam giliran.
 
-Jika setiap kelompok berisi satu bentuk lalu dua bentuk lain, bentuk pertama kelompok berikutnya adalah ...
+## 49. Sedang — ID 6552
 
-A. bintang
-B. segi empat
-C. lingkaran
-D. segitiga
+Pita bernomor 3, 5, 7, 9. Dina ingin memasang satu pita sebelumnya dengan aturan naik dua tetap berlaku. Nomor pita yang ditambahkan di awal adalah ...
 
-**Kunci: B.** Setiap kelompok dimulai dengan segi empat, diikuti dua lingkaran.
+- **A.** 1
+- **B.** 0
+- **C.** 2
+- **D.** 4
 
-## 45. Sedang
+**Kunci: A.** Sebelum tiga adalah satu pada hitungan yang naik dua-dua.
 
-Pada pola 3, __, 9, jarak kedua lompatan sama. Isian tengahnya ...
+## 50. Sedang — ID 66468
 
-A. 6
-B. 5
-C. 7
-D. 8
+Kartu ditata merah bulat, biru persegi, merah bulat, biru persegi. Jika kedua ciri harus terus mengikuti pola, seperti apa kartu kelima?
 
-**Kunci: A.** Jarak ujung 6 dibagi dua: tiap lompatan 3; suku tengah 3+3=6.
+- **A.** merah persegi
+- **B.** merah bulat
+- **C.** biru bulat
+- **D.** biru persegi
 
-## 46. Sedang
+**Kunci: B.** Warna dan bentuk keduanya berulang sebagai satu pasangan, sehingga pada posisi kelima kembali merah bulat.
 
-Nomor pot 3, 4, 5, __ mengikuti aturan yang sama.
+## 51. Sedang — ID 6554
 
-A. 5
-B. 7
-C. 8
-D. 6
+Kakak mengulang pola satu kelereng hitam lalu tiga putih. Ia berhenti setelah sembilan kelereng. Berapa kelereng hitam yang terlihat?
 
-**Kunci: D.** Nomor pot bertambah satu, jadi berikutnya 6.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
-## 47. Sedang
+**Kunci: C.** Kelereng hitam berada pada posisi 1, 5, dan 9.
 
+## 52. Sedang — ID 6556
 
+Nomor batu loncatan naik tiga dari kiri ke kanan: 2, 5, 8, 12, 14. Nomor yang tidak tepat adalah ...
 
-![Ilustrasi soal](gambar/ditinjau-047-1.png)
+- **A.** 8
+- **B.** 12
+- **C.** 5
+- **D.** 14
 
+**Kunci: B.** Sesudah 8 seharusnya 11, lalu 14. Angka 12 keliru.
 
-Tempat keenam pada gambar diisi warna ...
+## 53. Sedang — ID 66470
 
-A. kuning
-B. hijau
-C. merah
-D. biru
+Kartu 4, 4, 7, 4, 4, 7 disusun dalam pola yang sama. Dua angka berikutnya adalah ...
 
-**Kunci: C.** Tempat genap memakai warna merah.
+- **A.** 4, 7
+- **B.** 7, 4
+- **C.** 4, 4
+- **D.** 7, 7
 
-## 48. Sedang
+**Kunci: C.** Satu kelompok terdiri dari 4, 4, 7. Sesudah kelompok lengkap, kembali ke dua kartu 4.
 
-Kartu bernilai 12 adalah kartu keempat. Pola mundur tiga lompatan, tiap lompatan 3. Nilai kartu pertama?
+## 54. Sedang — ID 6558
 
-A. 5
-B. 3
-C. 2
-D. 4
+Rani melihat empat nama berurutan pada permainan bergiliran: Budi, Nisa, Budi, Nisa. Jika pola ini dimulai Budi dan terus berulang, siapa yang mendapat giliran ke-8?
 
-**Kunci: B.** 12-3-3-3=3. Periksa aturan pada tiap langkah.
+- **A.** Budi
+- **B.** Rani
+- **C.** Tidak diketahui
+- **D.** Nisa
 
-## 49. Sedang
+**Kunci: D.** Giliran kedua, keempat, keenam, dan kedelapan semuanya Nisa.
 
-Urutan 4, 5, 6, 7 memiliki jarak tetap. Bilangan selanjutnya?
+## 55. Sedang — ID 6560
 
-A. 8
-B. 7
-C. 9
-D. 10
+Tumpukan kertas disusun dengan tinggi 15, 12, 9, dan 6 lembar. Jika penurunan jumlah sama, berapa lembar di tumpukan kelima?
 
-**Kunci: A.** Selisihnya 1; maka 7+1=8.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
-## 50. Sedang
+**Kunci: C.** Setiap tumpukan berkurang tiga lembar.
 
-Pola cap berulang adalah bintang, bintang, bulan. Jika enam cap pertama sudah lengkap, cap ketujuh berbentuk ...
+## 56. Sedang — ID 66472
 
-A. matahari
-B. bintang
-C. bulan
-D. awan
+Kartu ditata 2, 5, 2, 5, 2, 5. Kartu di posisi ketiga diambil, lalu tempat kosongnya ditutup dengan kartu lain. Kartu apa yang harus dipakai agar pola tetap sama?
 
-**Kunci: B.** Enam cap memuat dua kelompok lengkap. Cap ketujuh memulai kelompok baru dengan bintang.
+- **A.** 3
+- **B.** 4
+- **C.** 2
+- **D.** 5
 
-## 51. Sedang
+**Kunci: C.** Angka 2 ada pada posisi 1, 3, dan 5. Kartu pengganti juga harus bernilai dua.
 
-Pada pola 4, __, 6, jarak kedua lompatan sama. Isian tengahnya ...
+## 57. Sedang — ID 6562
 
-A. 6
-B. 7
-C. 5
-D. 4
+Pola gambar mengulang apel, pir, pisang. Potongan pola mana yang dapat terlihat mulai dari gambar mana pun tanpa mengubah urutan?
 
-**Kunci: C.** Jarak ujung 2 dibagi dua: tiap lompatan 1; suku tengah 4+1=5.
+- **A.** pisang, apel, pir
+- **B.** pisang, pir, apel
+- **C.** apel, apel, pir
+- **D.** pir, apel, pisang
 
-## 52. Sedang
+**Kunci: A.** Sesudah pisang, kelompok baru dimulai dengan apel dan pir.
 
-Nomor pot 4, 5, 6, __ mengikuti aturan yang sama.
+## 58. Sedang — ID 6564
 
-A. 9
-B. 7
-C. 6
-D. 8
+Sebuah garis berisi urutan pendek, pendek, panjang, pendek, pendek, panjang. Jika pendek diberi angka 1 dan panjang diberi angka 2, bagaimana enam angka yang mewakilinya?
 
-**Kunci: B.** Nomor pot bertambah satu, jadi berikutnya 7.
+- **A.** 1, 2, 2, 1, 2, 2
+- **B.** 2, 2, 1, 2, 2, 1
+- **C.** 1, 2, 1, 2, 1, 2
+- **D.** 1, 1, 2, 1, 1, 2
 
-## 53. Sedang
+**Kunci: D.** Setiap bagian pendek diwakili 1 dan panjang 2. Dengan demikian kelompoknya 1, 1, 2.
 
-Kiki memasang kartu 1, 3, 5, lalu satu kartu kosong. Aturannya bertambah 2. Angka pada kartu kosong adalah ...
+## 59. Sedang — ID 66474
 
-A. 8
-B. 6
-C. 7
-D. 9
+Permainan dimulai pada kotak nomor 4. Maju dua angka, kemudian maju satu angka, lalu ulangi kedua gerakan. Empat kotak yang disinggahi setelah kotak awal adalah ...
 
-**Kunci: C.** Tiga angka itu berjarak dua. Sesudah lima ialah 5 + 2 = 7.
+- **A.** 5, 7, 8, 10
+- **B.** 6, 8, 10, 12
+- **C.** 5, 6, 7, 8
+- **D.** 6, 7, 9, 10
 
-## 54. Sedang
+**Kunci: D.** Dari empat maju dua menjadi enam, maju satu menjadi tujuh, maju dua menjadi sembilan, dan maju satu menjadi sepuluh.
 
-Kartu bernilai 7 adalah kartu keempat. Pola mundur tiga lompatan, tiap lompatan 1. Nilai kartu pertama?
+## 60. Sedang — ID 6566
 
-A. 3
-B. 5
-C. 6
-D. 4
+Desain A mengulang satu bintang, dua bulan. Desain B mengulang dua bintang, satu bulan. Jika masing-masing terdiri atas enam gambar dari awal, desain mana yang memakai lebih banyak bulan?
 
-**Kunci: D.** 7-1-1-1=4. Periksa aturan pada tiap langkah.
+- **A.** desain B
+- **B.** desain A
+- **C.** keduanya sama
+- **D.** tidak bisa ditentukan
 
-## 55. Sedang
+**Kunci: B.** Setiap desain memiliki dua kelompok. A memakai empat bulan, B dua bulan.
 
-Urutan 5, 7, 9, 11 memiliki jarak tetap. Bilangan selanjutnya?
+## 61. Sulit — ID 6568
 
-A. 14
-B. 15
-C. 13
-D. 12
+Enam manik hendak dibuat menjadi pola biru, kuning, merah yang berulang. Susunan sekarang biru, merah, kuning, biru, kuning, merah. Dua manik mana perlu ditukar tempat agar pola benar?
 
-**Kunci: C.** Selisihnya 2; maka 11+2=13.
+- **A.** kedua dan ketiga
+- **B.** pertama dan kedua
+- **C.** ketiga dan keempat
+- **D.** kelima dan keenam
 
-## 56. Sedang
+**Kunci: A.** Setelah menukar merah pada posisi kedua dengan kuning pada posisi ketiga, kedua kelompok menjadi biru-kuning-merah.
 
-Urutan buah diulang: apel, jeruk, pisang. Buah pertama apel. Buah kelima adalah ...
+## 62. Sulit — ID 6570
 
-A. pisang
-B. apel
-C. jeruk
-D. mangga
 
-**Kunci: C.** Posisi 1–3 berisi apel, jeruk, pisang. Posisi 4 apel dan posisi 5 jeruk.
 
-## 57. Sedang
+![Gambar pola bentuk](gambar/ditinjau-062-1.png)
 
-Pada pola 5, __, 9, jarak kedua lompatan sama. Isian tengahnya ...
 
-A. 7
-B. 6
-C. 8
-D. 9
+Abaikan warna dan lanjutkan pola bentuk dari kiri sampai terdapat empat persegi. Ada berapa bentuk seluruhnya saat persegi keempat dipasang?
 
-**Kunci: A.** Jarak ujung 4 dibagi dua: tiap lompatan 2; suku tengah 5+2=7.
+- **A.** 10
+- **B.** 11
+- **C.** 13
+- **D.** 12
 
-## 58. Sedang
+**Kunci: D.** Persegi mengakhiri kelompok tiga bentuk. Persegi keempat ada pada posisi 12.
 
-Nomor pot 5, 6, 7, __ mengikuti aturan yang sama.
+## 63. Sulit — ID 6572
 
-A. 7
-B. 9
-C. 10
-D. 8
+Empat kartu berjajar naik dengan selisih sama. Kartu kedua menunjukkan 6 dan kartu terakhir 12. Apa angka kartu pertama dan ketiga?
 
-**Kunci: D.** Nomor pot bertambah satu, jadi berikutnya 8.
+- **A.** 4 dan 9
+- **B.** 3 dan 8
+- **C.** 3 dan 9
+- **D.** 2 dan 10
 
-## 59. Sedang
+**Kunci: C.** Dari 6 ke 12 ada dua lompatan yang sama, yaitu tiga. Kartu pertama 3 dan ketiga 9.
 
-Dua ketukan pendek diikuti satu tepuk. Urutan itu diulang. Gerakan keenam adalah ...
+## 64. Sulit — ID 6574
 
-A. lompatan
-B. ketukan pendek pertama
-C. diam
-D. tepuk
+Sebuah deretan kartu berisi 2, 3, 5, 6, 8, 9. Kenaikan kecil dan besar bergantian. Agar aturan yang sudah terlihat diteruskan, pasangan angka berikutnya harus ...
 
-**Kunci: D.** Urutannya ketuk, ketuk, tepuk, ketuk, ketuk, tepuk. Gerakan keenam adalah tepuk.
+- **A.** 10, 11
+- **B.** 11, 12
+- **C.** 10, 12
+- **D.** 11, 13
 
-## 60. Sedang
+**Kunci: B.** Kenaikannya +1, +2, +1, +2, +1. Sesudah sembilan naik dua menjadi sebelas, lalu naik satu menjadi dua belas.
 
-Kartu bernilai 11 adalah kartu keempat. Pola mundur tiga lompatan, tiap lompatan 2. Nilai kartu pertama?
+## 65. Sulit — ID 6576
 
-A. 7
-B. 5
-C. 4
-D. 6
 
-**Kunci: B.** 11-2-2-2=5. Periksa aturan pada tiap langkah.
 
-## 61. Sulit
+![Gambar pola bentuk](gambar/ditinjau-065-1.png)
 
-Batu loncatan bernomor 1, 2, 3, 4. Angka pada batu kelima?
 
-A. 5
-B. 4
-C. 6
-D. 7
+Mulai dari kiri, kelompok diawali lingkaran dan berisi masing-masing satu, dua, lalu tiga segitiga. Jika pola tumbuh dilanjutkan hingga kelompok keempat selesai, berapa seluruh segitiga yang ada?
 
-**Kunci: A.** Jarak tetap 1; batu kelima bernomor 4+1=5.
+- **A.** 10
+- **B.** 8
+- **C.** 9
+- **D.** 12
 
-## 62. Sulit
+**Kunci: A.** Kelompok keempat berisi empat segitiga. Total empat kelompok adalah 1 + 2 + 3 + 4 = 10.
 
+## 66. Sulit — ID 6578
 
+Lina mempunyai 5 manik merah dan 9 manik putih. Ia membuat gelang dengan pola berulang merah, putih, putih, dan hanya memasang kelompok tiga yang lengkap. Berapa manik yang tersisa jika ia membuat kelompok sebanyak mungkin?
 
-![Ilustrasi soal](gambar/ditinjau-062-1.png)
+- **A.** 1
+- **B.** 3
+- **C.** 5
+- **D.** 2
 
+**Kunci: D.** Empat kelompok membutuhkan empat merah dan delapan putih. Sisa satu merah dan satu putih, tidak cukup untuk kelompok kelima. Jadi tersisa dua.
 
-Pola berulang setiap tiga bentuk. Bentuk kesembilan adalah ...
+## 67. Sulit — ID 6580
 
-A. lingkaran
-B. segitiga
-C. bintang
-D. segi empat
+Dua pion mulai dari kotak 1. Pion A selalu maju dua angka; pion B selalu maju tiga angka. Selain kotak 1, pada angka berapa keduanya pertama kali pernah singgah?
 
-**Kunci: D.** Kelompok lingkaran, segitiga, segi empat berulang; posisi kesembilan adalah bentuk ketiga, segi empat.
+- **A.** 5
+- **B.** 6
+- **C.** 7
+- **D.** 9
 
-## 63. Sulit
+**Kunci: C.** A singgah di 3, 5, 7. B singgah di 4, 7. Kotak pertama yang sama setelah awal adalah tujuh.
 
-Urutan berjarak tetap dimulai 1 dan suku keempatnya 4. Ada dua suku di antaranya. Suku ketiga?
+## 68. Sulit — ID 6582
 
-A. 4
-B. 5
-C. 3
-D. 2
 
-**Kunci: C.** Tiga lompatan membentang 3; satu lompatan 1. Suku ketiga 1+2×1=3.
 
-## 64. Sulit
+![Gambar pola bentuk](gambar/ditinjau-068-1.png)
 
-Pola dimulai dari 1 dan setiap suku naik satu. Berapa jumlah suku keempat dan kelima?
 
-A. 11
-B. 9
-C. 8
-D. 10
+Tambahkan bentuk sesuai pola dari kiri sampai ada empat lingkaran. Berapa bentuk baru yang perlu dipasang setelah lingkaran terakhir yang tampak sekarang?
 
-**Kunci: B.** Suku keempat 4, kelima 5; jumlahnya 9.
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 5
 
-## 65. Sulit
+**Kunci: B.** Gambar menunjukkan lingkaran ketiga di posisi tujuh. Tambahkan dua segitiga lalu satu lingkaran, total tiga bentuk.
 
+## 69. Sulit — ID 6584
 
+Kartu warna mengikuti urutan berulang merah, biru, hijau, kuning. Kartu ketiga dan keempat hilang; kartu kedua dan kelima masih ada. Apa warna kartu yang berada tepat di sebelah kiri kartu kelima yang semula, setelah kedua kartu hilang?
 
-![Ilustrasi soal](gambar/ditinjau-065-1.png)
+- **A.** biru
+- **B.** merah
+- **C.** hijau
+- **D.** kuning
 
+**Kunci: A.** Kartu kedua biru. Setelah kartu ketiga dan keempat diambil, kartu kedua langsung berdampingan dengan kartu kelima.
 
-Setiap kelompok dimulai dengan satu lingkaran, lalu memiliki segitiga sebanyak nomor kelompoknya. Berapa segitiga pada kelompok keempat?
+## 70. Sulit — ID 6586
 
-A. 4
-B. 3
-C. 5
-D. 6
 
-**Kunci: A.** Kelompok keempat memiliki empat segitiga karena jumlah segitiganya sama dengan nomor kelompok: 4.
 
-## 66. Sulit
+![Gambar pola bentuk](gambar/ditinjau-070-1.png)
 
-Dalam pola dengan lompatan 1, suku pertama 1. Berapa jumlah suku pertama dan keempat?
 
-A. 4
-B. 6
-C. 7
-D. 5
+Dari kiri, bentuk ke-2 dan ke-8 sama-sama persegi. Jika semua bentuk dalam gambar dibaca dari kanan ke kiri, pada posisi keberapa persegi kedua ditemui?
 
-**Kunci: D.** Suku keempat 1+3×1=4; jumlahnya 5.
+- **A.** 3
+- **B.** 5
+- **C.** 7
+- **D.** 4
 
-## 67. Sulit
+**Kunci: D.** Dari kanan bentuk pertama persegi, kedua segitiga, ketiga lingkaran, keempat persegi. Jadi persegi kedua berada di posisi empat.
 
-Angka tepat di tengah antara 1 dan 3 melengkapi pola. Berapa angka itu?
+## 71. Sulit — ID 6588
 
-A. 3
-B. 4
-C. 2
-D. 1
+Tiga kartu kosong berada di antara kartu 4 dan kartu 16. Kelima kartu disusun naik dengan langkah yang sama. Berapa jumlah angka pada dua kartu kosong yang paling dekat dengan kedua ujung?
 
-**Kunci: C.** Jarak kedua ujung 2; titik tengah berjarak 1 dari awal: 1+1=2.
+- **A.** 17
+- **B.** 18
+- **C.** 20
+- **D.** 21
 
-## 68. Sulit
+**Kunci: C.** Empat lompatan dari 4 ke 16 masing-masing naik tiga. Urutan lengkap 4, 7, 10, 13, 16. Dua kartu dekat ujung adalah 7 dan 13, berjumlah 20.
 
+## 72. Sulit — ID 6590
 
+Satu kelompok hiasan memuat dua daun dan satu bunga. Nisa mempunyai 10 daun dan 6 bunga. Jika ia hanya boleh memasang kelompok lengkap sebanyak mungkin, berapa hiasan bunga yang tidak terpakai?
 
-![Ilustrasi soal](gambar/ditinjau-068-1.png)
+- **A.** 0
+- **B.** 1
+- **C.** 2
+- **D.** 3
 
+**Kunci: B.** Lima kelompok memakai sepuluh daun dan lima bunga. Tidak ada daun untuk kelompok keenam, sehingga satu bunga tersisa.
 
-Pada pola satu lingkaran lalu dua segitiga, bentuk kedelapan adalah ...
+## 73. Sulit — ID 6592
 
-A. bintang
-B. segitiga
-C. lingkaran
-D. segi empat
 
-**Kunci: B.** Tempat ketujuh memulai kelompok baru dengan lingkaran; tempat kedelapan adalah segitiga.
 
-## 69. Sulit
+![Gambar pola bentuk](gambar/ditinjau-073-1.png)
 
-Batu loncatan bernomor 2, 4, 6, 8. Angka pada batu kelima?
 
-A. 10
-B. 9
-C. 11
-D. 12
+Kelompok pertama dimulai lingkaran lalu satu segitiga. Kelompok kedua diawali lingkaran lalu dua segitiga. Jika setiap kelompok berikutnya berisi satu segitiga lebih banyak, berapa bentuk tambahan yang diperlukan untuk menyelesaikan kelompok ketiga dan keempat?
 
-**Kunci: A.** Jarak tetap 2; batu kelima bernomor 8+2=10.
+- **A.** 9
+- **B.** 7
+- **C.** 8
+- **D.** 10
 
-## 70. Sulit
+**Kunci: A.** Gambar sudah memuat dua kelompok lengkap. Kelompok ketiga memerlukan lingkaran dan tiga segitiga, kelompok keempat lingkaran dan empat segitiga. Total 4 + 5 = 9.
 
+## 74. Sulit — ID 6594
 
+Pola A mengulang ×, ○; pola B mengulang ×, ○, ○. Keduanya mulai dengan ×. Pada posisi keberapa untuk pertama kali keduanya kembali sama-sama menjadi × setelah posisi pertama?
 
-![Ilustrasi soal](gambar/ditinjau-070-1.png)
+- **A.** 5
+- **B.** 6
+- **C.** 9
+- **D.** 7
 
+**Kunci: D.** A memiliki × di posisi 1, 3, 5, 7. B memiliki × di 1, 4, 7. Pertemuan setelah awal terjadi pada posisi tujuh.
 
-Pola berulang setiap tiga bentuk. Bentuk kesembilan adalah ...
+## 75. Sulit — ID 6596
 
-A. segitiga
-B. segi empat
-C. bintang
-D. lingkaran
+Setelah membuat deretan apel, jeruk, pisang sebanyak tiga kelompok lengkap, Ika menyelipkan satu mangga tepat sebelum setiap apel. Buah apa yang sekarang berada pada posisi kelima dari kiri?
 
-**Kunci: D.** Kelompok segitiga, segi empat, lingkaran berulang; posisi kesembilan adalah bentuk ketiga, lingkaran.
+- **A.** apel
+- **B.** jeruk
+- **C.** mangga
+- **D.** pisang
 
-## 71. Sulit
+**Kunci: C.** Tiap kelompok baru memuat mangga-apel-jeruk-pisang. Posisi kelima mengawali kelompok kedua, yaitu mangga.
 
-Urutan berjarak tetap dimulai 2 dan suku keempatnya 8. Ada dua suku di antaranya. Suku ketiga?
+## 76. Sulit — ID 66480
 
-A. 7
-B. 8
-C. 6
-D. 5
+Kartu berjajar dari kiri: 18, □, 13, 11, 8, □. Penurunan dua dan tiga bergantian, dimulai dengan dua. Berapa selisih kedua angka yang belum ditulis?
 
-**Kunci: C.** Tiga lompatan membentang 6; satu lompatan 2. Suku ketiga 2+2×2=6.
+- **A.** 9
+- **B.** 11
+- **C.** 10
+- **D.** 12
 
-## 72. Sulit
+**Kunci: C.** Urutan menjadi 18, 16, 13, 11, 8, 6. Dua kotak berisi 16 dan 6, berselisih sepuluh.
 
-Pola dimulai dari 2 dan setiap suku naik satu. Berapa jumlah suku keempat dan kelima?
+## 77. Sulit — ID 6598
 
-A. 13
-B. 11
-C. 10
-D. 12
+Sebuah barisan berisi 11 manik dengan pola berulang hijau, hijau, kuning. Dari kiri pola dimulai hijau. Jika hanya tiga manik terakhir disisakan, apa urutannya dari kiri?
 
-**Kunci: B.** Suku keempat 5, kelima 6; jumlahnya 11.
+- **A.** kuning, hijau, hijau
+- **B.** hijau, kuning, hijau
+- **C.** hijau, hijau, kuning
+- **D.** kuning, kuning, hijau
 
-## 73. Sulit
+**Kunci: A.** Posisi 9 adalah kuning, 10 dan 11 hijau. Tiga manik terakhir demikian urutannya.
 
+## 78. Sulit — ID 6600
 
 
-![Ilustrasi soal](gambar/ditinjau-073-1.png)
 
+![Gambar pola bentuk](gambar/ditinjau-078-1.png)
 
-Setiap kelompok dimulai dengan satu lingkaran, lalu memiliki segitiga sebanyak nomor kelompoknya. Berapa segitiga pada kelompok keempat?
 
-A. 4
-B. 3
-C. 5
-D. 6
+Pola bentuk dari kiri diulang sampai ada 12 bentuk. Jika semua lingkaran kemudian dikeluarkan, apa yang terjadi pada susunan bentuk tersisa?
 
-**Kunci: A.** Kelompok keempat memiliki empat segitiga karena jumlah segitiganya sama dengan nomor kelompok: 4.
+- **A.** empat pasangan segitiga-persegi
+- **B.** tiga pasangan persegi-segitiga
+- **C.** empat pasangan persegi-lingkaran
+- **D.** empat pasangan persegi-segitiga
 
-## 74. Sulit
+**Kunci: D.** Tiap kelompok persegi-lingkaran-segitiga menjadi persegi-segitiga. Dua belas bentuk adalah empat kelompok lengkap.
 
-Dalam pola dengan lompatan 2, suku pertama 2. Berapa jumlah suku pertama dan keempat?
+## 79. Sulit — ID 6602
 
-A. 9
-B. 11
-C. 12
-D. 10
+Nomor 8 terdapat tepat di tengah tiga kartu yang jaraknya sama. Kartu terbesar 12. Jika satu kartu ditambahkan sebelum kartu terkecil mengikuti aturan yang sama, berapa nomornya?
 
-**Kunci: D.** Suku keempat 2+3×2=8; jumlahnya 10.
+- **A.** 1
+- **B.** 2
+- **C.** 0
+- **D.** 4
 
-## 75. Sulit
+**Kunci: C.** Dari 8 ke 12 naik empat. Kartu sebelumnya 4, dan satu kartu sebelum 4 adalah 0.
 
-Angka tepat di tengah antara 2 dan 6 melengkapi pola. Berapa angka itu?
+## 80. Sulit — ID 6604
 
-A. 5
-B. 6
-C. 4
-D. 3
+Bentuk bergantian lingkaran dan persegi, mulai lingkaran. Warnanya berulang merah, biru, hijau, mulai merah. Kapan pertama kali persegi hijau muncul?
 
-**Kunci: C.** Jarak kedua ujung 4; titik tengah berjarak 2 dari awal: 2+2=4.
+- **A.** posisi ketiga
+- **B.** posisi keenam
+- **C.** posisi keempat
+- **D.** posisi kelima
 
-## 76. Sulit
+**Kunci: B.** Persegi muncul pada 2, 4, 6. Hijau muncul pada 3, 6, 9. Yang pertama memenuhi kedua syarat adalah posisi enam.
 
-Rita mengulang pola merah, biru, biru. Ia memasang 8 manik. Berapa manik biru yang dipakai?
+## 81. Sulit — ID 6606
 
-A. 3
-B. 4
-C. 5
-D. 6
 
-**Kunci: C.** Dua kelompok lengkap memuat empat biru. Dua manik berikutnya merah dan biru, sehingga jumlah biru lima.
 
-## 77. Sulit
+![Gambar pola bentuk](gambar/ditinjau-081-1.png)
 
-Batu loncatan bernomor 3, 6, 9, 12. Angka pada batu kelima?
 
-A. 15
-B. 14
-C. 16
-D. 17
+Dari kiri, kelompok pertama adalah lingkaran dan dua segitiga; kelompok kedua lingkaran dan tiga segitiga. Apabila setiap kelompok berikutnya memperoleh satu segitiga tambahan, berapa bentuk yang perlu disiapkan untuk kelompok ketiga saja?
 
-**Kunci: A.** Jarak tetap 3; batu kelima bernomor 12+3=15.
+- **A.** 5
+- **B.** 4
+- **C.** 6
+- **D.** 7
 
-## 78. Sulit
+**Kunci: A.** Kelompok ketiga memuat satu lingkaran dan empat segitiga. Jadi perlu lima bentuk.
 
+## 82. Sulit — ID 6608
 
+Dari 0, bola meloncat maju satu angka, maju tiga angka, lalu mengulangi dua langkah itu. Bilangan mana tidak akan disinggahi sebelum bola mencapai 12?
 
-![Ilustrasi soal](gambar/ditinjau-078-1.png)
+- **A.** 4
+- **B.** 5
+- **C.** 9
+- **D.** 6
 
+**Kunci: D.** Yang disinggahi adalah 0, 1, 4, 5, 8, 9, 12. Angka 6 tidak termasuk.
 
-Pola berulang setiap tiga bentuk. Bentuk kesembilan adalah ...
+## 83. Sulit — ID 6610
 
-A. lingkaran
-B. segi empat
-C. bintang
-D. segitiga
+Urutan bentuk berulang adalah persegi, persegi, lingkaran. Sembilan bentuk telah terpasang. Satu bentuk hilang; setelah bentuk itu hilang, dua lingkaran tampak berdampingan. Apakah hal ini mungkin?
 
-**Kunci: D.** Kelompok segi empat, lingkaran, segitiga berulang; posisi kesembilan adalah bentuk ketiga, segitiga.
+- **A.** Ya, cukup menghilangkan satu persegi.
+- **B.** Ya, cukup menghilangkan satu lingkaran.
+- **C.** Tidak, perlu menghilangkan setidaknya dua persegi di antara lingkaran.
+- **D.** Ya, cukup menghilangkan bentuk pertama.
 
-## 79. Sulit
+**Kunci: C.** Di antara dua lingkaran yang berurutan terdapat dua persegi. Menghilangkan satu bentuk masih menyisakan minimal satu persegi di antaranya.
 
-Urutan berjarak tetap dimulai 3 dan suku keempatnya 12. Ada dua suku di antaranya. Suku ketiga?
+## 84. Sulit — ID 66484
 
-A. 10
-B. 11
-C. 9
-D. 8
+Riko menyusun baris yang isinya bertambah dua benda, mulai dari satu benda pada baris pertama. Ia memiliki 16 benda dan hanya membuat baris lengkap. Berapa baris yang berhasil dibuat?
 
-**Kunci: C.** Tiga lompatan membentang 9; satu lompatan 3. Suku ketiga 3+2×3=9.
+- **A.** 3
+- **B.** 5
+- **C.** 4
+- **D.** 6
 
-## 80. Sulit
+**Kunci: C.** Empat baris memakai 1 + 3 + 5 + 7 = 16. Baris kelima membutuhkan sembilan benda lagi, tetapi tidak ada sisa.
 
-Pola dimulai dari 3 dan setiap suku naik satu. Berapa jumlah suku keempat dan kelima?
+## 85. Sulit — ID 6612
 
-A. 15
-B. 13
-C. 12
-D. 14
+Tia menulis 2, 4, 6, 8, dan seterusnya. Oki menulis 3, 6, 9, 12, dan seterusnya. Keduanya melanjutkan hingga tidak melewati 15. Berapa angka yang muncul pada kedua daftar?
 
-**Kunci: B.** Suku keempat 6, kelima 7; jumlahnya 13.
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 4
 
-## 81. Sulit
+**Kunci: A.** Daftar Tia memuat 2, 4, 6, 8, 10, 12, 14. Daftar Oki 3, 6, 9, 12, 15. Angka yang sama ialah 6 dan 12.
 
+## 86. Sulit — ID 66486
 
+Sebuah kain dihiasi urutan berulang merah, merah, biru, hijau. Kita hanya melihat deretan hijau, merah, merah. Jika kain diperpanjang satu potongan di sisi kiri dan dua di sisi kanan dengan aturan yang sama, urutan warna potongan baru dari kiri ke kanan adalah ...
 
-![Ilustrasi soal](gambar/ditinjau-081-1.png)
+- **A.** merah, hijau, biru
+- **B.** hijau, biru, merah
+- **C.** biru, biru, hijau
+- **D.** biru, hijau, merah
 
+**Kunci: C.** Tepat sebelum hijau ada biru. Sesudah dua merah ada biru lalu hijau.
 
-Setiap kelompok dimulai dengan satu lingkaran, lalu memiliki segitiga sebanyak nomor kelompoknya. Berapa segitiga pada kelompok keempat?
+## 87. Sulit — ID 6614
 
-A. 4
-B. 3
-C. 5
-D. 6
+Pion A mulai di angka 2, lalu maju tiga setiap langkah. Pion B mulai di 12, lalu mundur dua setiap langkah. Pion bergerak satu langkah masing-masing pada setiap giliran. Selepas giliran keberapa keduanya berada di angka yang sama?
 
-**Kunci: A.** Kelompok keempat memiliki empat segitiga karena jumlah segitiganya sama dengan nomor kelompok: 4.
+- **A.** giliran pertama
+- **B.** giliran ketiga
+- **C.** giliran kedua
+- **D.** giliran keempat
 
-## 82. Sulit
+**Kunci: C.** Selepas giliran pertama A di 5 dan B di 10. Selepas giliran kedua A dan B sama-sama di 8.
 
-Dalam pola dengan lompatan 3, suku pertama 3. Berapa jumlah suku pertama dan keempat?
+## 88. Sulit — ID 6616
 
-A. 14
-B. 16
-C. 17
-D. 15
+Setiap kelompok cap terdiri atas dua bintang dan satu bulan. Setelah empat kelompok dicap lengkap, semua bulan diganti dengan dua awan. Berapa jumlah cap setelah perubahan?
 
-**Kunci: D.** Suku keempat 3+3×3=12; jumlahnya 15.
+- **A.** 12
+- **B.** 16
+- **C.** 14
+- **D.** 20
 
-## 83. Sulit
+**Kunci: B.** Awalnya empat kelompok menghasilkan delapan bintang dan empat bulan. Tiap bulan diganti dua awan, jadi ada delapan bintang dan delapan awan.
 
-Angka tepat di tengah antara 3 dan 9 melengkapi pola. Berapa angka itu?
+## 89. Sulit — ID 66488
 
-A. 7
-B. 8
-C. 6
-D. 5
+Sebuah baris berisi 7 kartu dengan pola selang-seling merah dan putih. Ada empat kartu putih. Siapa yang benar?
 
-**Kunci: C.** Jarak kedua ujung 6; titik tengah berjarak 3 dari awal: 3+3=6.
+- **A.** Dodi: dua ujung kartu berwarna merah.
+- **B.** Nia: ujung kiri dan kanan berbeda warna.
+- **C.** Tio: warna ujung tidak bisa diketahui.
+- **D.** Mira: dua ujung kartu berwarna putih.
 
-## 84. Sulit
+**Kunci: D.** Tujuh tempat mempunyai empat posisi ganjil dan tiga genap. Warna yang muncul empat kali berada pada posisi 1, 3, 5, 7; itulah putih.
 
-Pola kartu adalah lingkaran, persegi, segitiga, berulang. Kartu keempat hilang, sedangkan kartu kelima persegi. Bentuk kartu yang hilang adalah ...
+## 90. Sulit — ID 6618
 
-A. persegi
-B. bintang
-C. lingkaran
-D. segitiga
+Tiga kartu disusun naik dengan lompatan dua, dan jumlah semua angkanya 15. Bilangan pada kartu terakhir adalah ...
 
-**Kunci: C.** Tiga kartu pertama membentuk satu kelompok. Kartu keempat mengawali kelompok berikutnya dengan lingkaran.
+- **A.** 5
+- **B.** 6
+- **C.** 8
+- **D.** 7
 
-## 85. Sulit
+**Kunci: D.** Susunan 3, 5, 7 mempunyai selisih dua dan jumlah lima belas. Jika mulai angka yang lebih kecil atau lebih besar, jumlahnya juga berubah.
 
-Batu loncatan bernomor 4, 5, 6, 7. Angka pada batu kelima?
+## 91. Sulit — ID 6620
 
-A. 8
-B. 7
-C. 9
-D. 10
+Ada 14 kartu bentuk: 6 lingkaran, 5 segitiga, 3 persegi. Buat sebanyak mungkin kelompok lengkap lingkaran-segitiga-persegi, lalu hitung kartu tersisa. Berapa kartu yang belum dipakai?
 
-**Kunci: A.** Jarak tetap 1; batu kelima bernomor 7+1=8.
+- **A.** 3
+- **B.** 4
+- **C.** 5
+- **D.** 6
 
-## 86. Sulit
+**Kunci: C.** Hanya tiga persegi tersedia, sehingga maksimal tiga kelompok. Sembilan kartu dipakai dan lima tersisa.
 
-Pita berpola kuning, hijau, kuning, hijau, berulang. Dua ujung dari 7 potongan pertama berwarna ...
+## 92. Sulit — ID 66490
 
-A. hijau dan hijau
-B. kuning dan hijau
-C. kuning dan kuning
-D. hijau dan kuning
+Buat dua kelompok lengkap dari pola bintang, bulan, bulan, lalu baca urutannya dari kanan ke kiri. Apa tiga bentuk pertama yang terbaca?
 
-**Kunci: C.** Posisi ganjil berwarna kuning. Potongan pertama dan ketujuh sama-sama berada di posisi ganjil.
+- **A.** bintang, bulan, bulan
+- **B.** bulan, bintang, bulan
+- **C.** bintang, bintang, bulan
+- **D.** bulan, bulan, bintang
 
-## 87. Sulit
+**Kunci: D.** Di sisi kanan kelompok terakhir, dua bulan terlihat lebih dahulu, diikuti bintang.
 
-Urutan berjarak tetap dimulai 4 dan suku keempatnya 7. Ada dua suku di antaranya. Suku ketiga?
+## 93. Sulit — ID 6622
 
-A. 7
-B. 8
-C. 6
-D. 5
+Empat kartu disusun naik dengan jarak yang sama. Kartu pertama dan kedua berjumlah 7; kartu ketiga dan keempat berjumlah 19. Berapa kenaikan setiap langkah?
 
-**Kunci: C.** Tiga lompatan membentang 3; satu lompatan 1. Suku ketiga 4+2×1=6.
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 5
 
-## 88. Sulit
+**Kunci: A.** Coba 2, 5, 8, 11. Dua kartu pertama berjumlah 7 dan dua terakhir 19. Jumlah pasangan terakhir lebih besar 12 karena masing-masing kartunya berjarak dua lompatan dari pasangan awal.
 
-Pola dimulai dari 4 dan setiap suku naik satu. Berapa jumlah suku keempat dan kelima?
+## 94. Sulit — ID 66492
 
-A. 17
-B. 15
-C. 14
-D. 16
+Dalam barisan berulang satu hijau dan dua merah, Rini berhenti setelah posisi ke-10. Ia ingin berhenti pada akhir kelompok lengkap, dengan jumlah merah tepat delapan. Berapa manik lagi perlu dipasang?
 
-**Kunci: B.** Suku keempat 7, kelima 8; jumlahnya 15.
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-## 89. Sulit
+**Kunci: B.** Posisi 10 mengawali kelompok keempat, sehingga enam merah sudah terpasang. Dua merah berikutnya melengkapi kelompok menjadi delapan merah.
 
-Setiap kelompok berisi satu kancing merah dan dua kancing putih. Tiga kelompok dibuat lengkap. Berapa kancing semuanya?
+## 95. Sulit — ID 6624
 
-A. 7
-B. 8
-C. 6
-D. 9
+Deretan pertama berbunyi tepuk, ketuk, ketuk berulang. Deretan kedua berbunyi tepuk, tepuk, ketuk berulang. Jika 9 bunyi pertama dari kedua deretan dibandingkan posisi demi posisi, berapa posisi yang bunyinya berbeda?
 
-**Kunci: D.** Satu kelompok berisi tiga kancing. Tiga kelompok berisi 3 + 3 + 3 = 9 kancing.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 6
 
-## 90. Sulit
+**Kunci: C.** Pada tiap kelompok tiga, bunyi pertama dan ketiga sama. Hanya bunyi kedua yang berbeda. Tiga kelompok berarti tiga posisi berbeda.
 
-Dalam pola dengan lompatan 1, suku pertama 4. Berapa jumlah suku pertama dan keempat?
+## 96. Sulit — ID 6626
 
-A. 10
-B. 12
-C. 13
-D. 11
+Kelompok pertama berisi satu kotak dan satu lingkaran. Setiap kelompok baru memiliki satu kotak tetap, tetapi satu lingkaran lebih banyak dari kelompok sebelumnya. Setelah tiga kelompok dibuat, berapa bentuk yang harus ditambahkan agar kelompok keempat lengkap?
 
-**Kunci: D.** Suku keempat 4+3×1=7; jumlahnya 11.
+- **A.** 4
+- **B.** 5
+- **C.** 6
+- **D.** 7
 
-## 91. Sulit
+**Kunci: B.** Kelompok pertama hingga ketiga memiliki satu, dua, dan tiga lingkaran. Kelompok keempat perlu empat lingkaran dan satu kotak, total lima bentuk.
 
-Angka tepat di tengah antara 4 dan 6 melengkapi pola. Berapa angka itu?
+## 97. Sulit — ID 66494
 
-A. 6
-B. 7
-C. 5
-D. 4
+Ada kartu bernomor 1 sampai 12 dari kiri ke kanan. Stiker bintang ditempel pada kartu 2, 5, 8, dan seterusnya dengan lompatan tetap sampai akhir baris. Stiker bulan ditempel pada kartu 3, 5, 7, dan seterusnya dengan lompatan tetap. Berapa kartu mendapat dua stiker sekaligus?
 
-**Kunci: C.** Jarak kedua ujung 2; titik tengah berjarak 1 dari awal: 4+1=5.
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-## 92. Sulit
+**Kunci: D.** Bintang berada pada 2, 5, 8, 11. Bulan pada 3, 5, 7, 9, 11. Keduanya bertemu di kartu 5 dan 11.
 
-Urutan bilangan bertambah 3: 2, 5, 8, ..., 14. Angka yang tertutup adalah ...
+## 98. Sulit — ID 6628
 
-A. 12
-B. 13
-C. 10
-D. 11
+Dalam barisan enam kartu, pola asli adalah merah, biru, hijau, merah, biru, hijau. Kini kartu-kartunya berurutan biru, merah, hijau, hijau, biru, merah. Berapa paling sedikit penukaran dua kartu agar pola awal kembali benar?
 
-**Kunci: D.** Sesudah delapan, tambahkan tiga sehingga menjadi sebelas. Sebelas ditambah tiga juga menghasilkan empat belas.
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-## 93. Sulit
+**Kunci: D.** Tukar kartu pertama dan kedua, lalu kartu keempat dan keenam. Empat posisi salah, sedangkan sekali tukar hanya dapat membetulkan paling banyak dua posisi.
 
-Batu loncatan bernomor 5, 7, 9, 11. Angka pada batu kelima?
+## 99. Sulit — ID 6630
 
-A. 13
-B. 12
-C. 14
-D. 15
+Tiga susunan dari kiri berisi 3, 6, dan 9 keping. Buat susunan keempat dengan aturan yang sama. Jika dari setiap susunan kedua dan keempat diambil dua keping, berapa jumlah keping dari kedua susunan tersebut yang masih tersisa?
 
-**Kunci: A.** Jarak tetap 2; batu kelima bernomor 11+2=13.
+- **A.** 12
+- **B.** 15
+- **C.** 14
+- **D.** 16
 
-## 94. Sulit
+**Kunci: C.** Susunan keempat berisi 12. Setelah masing-masing dikurangi dua, susunan kedua berisi 4 dan keempat 10. Jumlah sisa 14.
 
-Tono mengulang gambar ikan, ikan, kepiting. Pada 9 gambar pertama, berapa gambar kepiting?
+## 100. Sulit — ID 66496
 
-A. 4
-B. 3
-C. 6
-D. 2
+Kartu angka 1, 2, 2 diulang terus dari kiri. Jika Rafi menjumlahkan angka pada kartu-kartu pertama secara berurutan, pada kartu keberapa jumlahnya pertama kali melebihi 12?
 
-**Kunci: B.** Setiap tiga gambar memuat satu kepiting. Sembilan gambar terdiri dari tiga kelompok, jadi ada tiga kepiting.
+- **A.** 8
+- **B.** 7
+- **C.** 9
+- **D.** 10
 
-## 95. Sulit
-
-Urutan berjarak tetap dimulai 5 dan suku keempatnya 11. Ada dua suku di antaranya. Suku ketiga?
-
-A. 10
-B. 11
-C. 9
-D. 8
-
-**Kunci: C.** Tiga lompatan membentang 6; satu lompatan 2. Suku ketiga 5+2×2=9.
-
-## 96. Sulit
-
-Pola dimulai dari 5 dan setiap suku naik satu. Berapa jumlah suku keempat dan kelima?
-
-A. 19
-B. 17
-C. 16
-D. 18
-
-**Kunci: B.** Suku keempat 8, kelima 9; jumlahnya 17.
-
-## 97. Sulit
-
-Pola awal berbunyi tepuk, diam, tepuk, diam. Pada tujuh giliran pertama, berapa kali terdengar tepuk?
-
-A. 5
-B. 3
-C. 6
-D. 4
-
-**Kunci: D.** Tepuk muncul pada giliran 1, 3, 5, dan 7. Jadi tepuk terdengar empat kali.
-
-## 98. Sulit
-
-Dalam pola dengan lompatan 2, suku pertama 5. Berapa jumlah suku pertama dan keempat?
-
-A. 15
-B. 17
-C. 18
-D. 16
-
-**Kunci: D.** Suku keempat 5+3×2=11; jumlahnya 16.
-
-## 99. Sulit
-
-Angka tepat di tengah antara 5 dan 9 melengkapi pola. Berapa angka itu?
-
-A. 8
-B. 9
-C. 7
-D. 6
-
-**Kunci: C.** Jarak kedua ujung 4; titik tengah berjarak 2 dari awal: 5+2=7.
-
-## 100. Sulit
-
-Nina membuat pola merah, merah, putih, berulang. Ia berhenti setelah memasang manik putih ketiga. Berapa manik merah yang sudah terpasang?
-
-A. 6
-B. 9
-C. 3
-D. 5
-
-**Kunci: A.** Setiap putih didahului dua merah. Tiga putih berarti tiga kelompok lengkap dengan 2 + 2 + 2 = 6 merah.
+**Kunci: A.** Enam kartu awal berjumlah 10. Kartu ketujuh menambah 1, menjadi 11; kartu kedelapan menambah 2, menjadi 13. Pada kartu kedelapan jumlah pertama kali melebihi 12.

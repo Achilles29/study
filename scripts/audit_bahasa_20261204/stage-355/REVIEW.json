@@ -1,0 +1,31 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "11bfcdbc06296125f73995136b119a1483c56c20000f3c7e7653900ab991913b",
+  "questions_read": 30,
+  "questions_reauthored": 30,
+  "questions_retained": 0,
+  "original_questions_read": 30,
+  "editorial_passes": 2,
+  "content_and_editorial_readings": true,
+  "previously_reviewed_rows_preserved": 70,
+  "findings": "Read 30 original prompts, options, keys and explanations, prior70 scanned. Rewritten nine easy, nine moderate, twelve difficult on conditionals, necessary vs sufficient, counterexamples, conjunction, inclusive and exclusive disjunction, contradictory observations, constrained permutations, rule validation, and alternative causes. Original #93 explanatory wording unclear, #100 malformed reasoning corrected; #97 newly authored model enumerated eight. Prior70 stage282 exactly preserved; no new media and no new aliases.",
+  "images": {
+    "retained_numbers": [],
+    "retained_media_sha256": "1e90b05c47c214e1efe88d9d65dcf76575c443267d826aed51b3fc547b512dc0",
+    "source_image_references": 0,
+    "new": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-04-sd/logika-dan-berpikir-kritis.md",
+    "source": "Local Fase B enrichment semester1 unit2 and RESEARCH, OpenStax and Khan Academy on conditional, converse and contrapositive consulted as educator concept references; scenarios suitable for concrete school reasoning, not mandatory national subject or contest equivalence.",
+    "support_sources": [
+      "https://openstax.org/books/contemporary-mathematics/pages/2-5-equivalent-statements",
+      "https://www.khanacademy.org/math/grade-9-math-snc-aligned/x7d7ac579250c3cd1%3Alogic/x7d7ac579250c3cd1%3Adifference-between-mathematical-statement-and-proof/a/logic-toolbox--article--conditional-reasoning-logical-equivalence"
+    ]
+  },
+  "limits": [
+    "30 newly reviewed unique IDs; previously reviewed 70 preserved exactly.",
+    "Editorial difficulty, not empirically calibrated competition items.",
+    "No empirical contest calibration; arithmetic independently enumerated."
+  ]
+}

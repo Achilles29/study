@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "51fcf5b5ebc222357dbb62d978a7cdd24c418ba26b20737c81c1f1f47adce089",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "The first 60 original rows use 10-row blocks of identical options and explanations with superficial changes of names/phrasing. Many distractors are absurd or unsafe. Original #85 explanation says the last option has a different count while D is the key, #88 uses returning without stating initial position. Revisions expand nonlocomotor concepts, body parts, supports, orientation, reach/tempo, positions and sequences, comparisons of criteria, observation, adapted participation and teacher-supported safety. Retain image #61 and make it meaningful.",
+  "selected_post_reading_corrections": {
+    "2": "Separate extension from flexion.",
+    "9": "Observed teacher example, no child one-foot challenge.",
+    "17": "Arm-space rather than foot position only.",
+    "29": "Explicit written hypothetical cards, no missing image.",
+    "33": "Explicit described examples rather than unavailable pictures.",
+    "34": "Reach vs direction/type.",
+    "35": "Initial position given.",
+    "44": "Swing vs circular motion.",
+    "49": "Still photo not duration evidence.",
+    "61": "Read original card panel; distinguish safe support from permission to repeat.",
+    "64": "Three movements, explicit initial/final position.",
+    "68": "Compare same motion and participant across approved tempos.",
+    "72": "Unknown foot placement cannot be assumed.",
+    "76": "Same ending does not imply same movement throughout.",
+    "82": "Track each side independently.",
+    "87": "Two simultaneous changes cannot isolate cause.",
+    "88": "Two joints change differently while feet remain in place.",
+    "90": "Infer from stated conditions, not give solution in stem.",
+    "93": "Identify conflicting locomotor movement and replace with in-place one.",
+    "94": "Explicit teacher observation between photos and feet remain in place.",
+    "95": "P has both elbow movements but wrong side.",
+    "97": "Distinguish preparation and completion.",
+    "100": "Consistent term ayunan, one new observation does not prove other criteria."
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      61
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original 1000x400 source opened: Menjaga keseimbangan, panel 1 Tubuh mulai condong; panel 2 Kembali menumpu dengan aman. Source/native pixels matched. New stem asks actual next panel and adult guidance before repeating, no technique inferred from text-only card."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/pjok.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33612/1/6.%20Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "PDF layout extraction already read for stage33, lines774–797,1028–1056,1215–1290: Fase A fundamental locomotor/nonlocomotor/manipulative movement, body/space/effort/relationship, strategies, formative/authentic observation, adaptation and safe help. Project Pintar local grade1 grouping.",
+    "limits": "Written questions assess conceptual knowledge, strategy and reflection, not actual physical skill. No hazardous practice or clinical advice. Teacher guidance and comfortable adaptations. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. One original image retained, no files removed."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "status": "reconciled",
+  "stage": "322",
+  "questions": 100,
+  "questions_revised": 100,
+  "questions_retained": 0,
+  "unrelated_unique_questions_preserved": 73380,
+  "source_rows_exact": 100,
+  "source_csv_sha256": "57a3198cbf3f43d0842ada0e33943e0260ed979e9b15db9f7b7f1935f0cb9f4d",
+  "new_questions": 0,
+  "limits": [
+    "100 unique IDs, 20 original audio recordings and 100 original references verified. No shared alias rows.",
+    "No human-auditory certification; source/native SHA-256, original ASR transcripts and current decode/render checks.",
+    "Editorial difficulty, not empirical competition calibration."
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "1712ec04bedd68b81096f83ef2d2f878a58b693378dd03245004edef1c6bc5e0",
+  "scope": "Independent reasoning and bounded enumeration for all forty difficult items; benign paper pattern models, editorial calibration only.",
+  "records": [
+    {
+      "number": 61,
+      "id": 54562,
+      "key": "A",
+      "answer": "P sesuai; Q menambah kuning di tengah dan satu kartu lebih banyak",
+      "reason": "P matches five symbols, Q six and extra middle K."
+    },
+    {
+      "number": 62,
+      "id": 54564,
+      "key": "B",
+      "answer": "14",
+      "reason": "Two nested outer groups of seven symbols."
+    },
+    {
+      "number": 63,
+      "id": 54566,
+      "key": "D",
+      "answer": "4 merah dan 6 biru",
+      "reason": "Remove two blue suffix symbols from four complete groups."
+    },
+    {
+      "number": 64,
+      "id": 54568,
+      "key": "B",
+      "answer": "petak 5",
+      "reason": "Toy paper row: net +1 per three-step group."
+    },
+    {
+      "number": 65,
+      "id": 54570,
+      "key": "B",
+      "answer": "3 kartu dan 6 tindakan",
+      "reason": "Two action cards plus repeat marker; six executed."
+    },
+    {
+      "number": 66,
+      "id": 54572,
+      "key": "A",
+      "answer": "P dua kali, Q sekali.",
+      "reason": "Unique group counts from both totals."
+    },
+    {
+      "number": 67,
+      "id": 54574,
+      "key": "B",
+      "answer": "2",
+      "reason": "Two complete toy-row groups before edge stops third."
+    },
+    {
+      "number": 68,
+      "id": 54576,
+      "key": "A",
+      "answer": "merah–merah",
+      "reason": "First of every pair retained, second removed."
+    },
+    {
+      "number": 69,
+      "id": 54578,
+      "key": "D",
+      "answer": "kuning–merah–biru",
+      "reason": "Five rotations, period three."
+    },
+    {
+      "number": 70,
+      "id": 54580,
+      "key": "B",
+      "answer": "dua pertukaran mengembalikan susunan, dan empat memuat dua pasangan pertukaran",
+      "reason": "Four swaps two inverse pairs."
+    },
+    {
+      "number": 71,
+      "id": 54582,
+      "key": "D",
+      "answer": "A–B, diulang 4 kali",
+      "reason": "Minimum exact repeated block length2."
+    },
+    {
+      "number": 72,
+      "id": 54584,
+      "key": "D",
+      "answer": "Tiga putaran dan satu stiker tambahan.",
+      "reason": "Only allowed remainder up to2 and full groups."
+    },
+    {
+      "number": 73,
+      "id": 54586,
+      "key": "C",
+      "answer": "2 kartu",
+      "reason": "Three action cards plus one marker saves two."
+    },
+    {
+      "number": 74,
+      "id": 54588,
+      "key": "A",
+      "answer": "Q memenuhi target; catatan P yang lebih pendek tidak membenarkan urutan hasil yang salah",
+      "reason": "Correctness precedes length; alternating differs from grouped."
+    },
+    {
+      "number": 75,
+      "id": 54590,
+      "key": "C",
+      "answer": "11 bentuk dan 5 lingkaran.",
+      "reason": "Initial L plus two outer groups length5, each two L."
+    },
+    {
+      "number": 76,
+      "id": 54592,
+      "key": "D",
+      "answer": "sedikitnya 2 kelompok, tetapi jumlah seluruhnya belum diketahui",
+      "reason": "Four visible symbols establish lower bound two only."
+    },
+    {
+      "number": 77,
+      "id": 54594,
+      "key": "C",
+      "answer": "7 tindakan dan 9 hitungan",
+      "reason": "Six inner actions and one outer; four counts per group and one final."
+    },
+    {
+      "number": 78,
+      "id": 54596,
+      "key": "B",
+      "answer": "Q mempunyai satu salam tambahan dibanding P dan enam tindakan dibanding lima",
+      "reason": "Two inner groups in Q include two greetings; P one."
+    },
+    {
+      "number": 79,
+      "id": 54598,
+      "key": "B",
+      "answer": "4",
+      "reason": "Minimum repeated block length4 not 1 or2."
+    },
+    {
+      "number": 80,
+      "id": 54600,
+      "key": "A",
+      "answer": "Tiga kelompok dan satu merah.",
+      "reason": "Graphic 4 red 6 blue; only three groups + red."
+    },
+    {
+      "number": 81,
+      "id": 54602,
+      "key": "D",
+      "answer": "8 lingkaran dan 2 segitiga",
+      "reason": "Two A repetitions per outer and two outers; one B each."
+    },
+    {
+      "number": 82,
+      "id": 54604,
+      "key": "A",
+      "answer": "3",
+      "reason": "Nine group actions /3; outside action separate."
+    },
+    {
+      "number": 83,
+      "id": 54606,
+      "key": "D",
+      "answer": "rangkaian tindakan keduanya sama, meskipun pembagian catatannya berbeda",
+      "reason": "Equivalent expansion."
+    },
+    {
+      "number": 84,
+      "id": 54608,
+      "key": "A",
+      "answer": "2 kartu dan 6 tindakan",
+      "reason": "Content count invariant; two actions per three groups."
+    },
+    {
+      "number": 85,
+      "id": 54610,
+      "key": "D",
+      "answer": "A–B–C",
+      "reason": "Two composed symbolic permutations recover initial."
+    },
+    {
+      "number": 86,
+      "id": 54612,
+      "key": "B",
+      "answer": "kembali ke tempat dan hadap awal setelah mengelilingi satu persegi",
+      "reason": "Toy square path and four right turns."
+    },
+    {
+      "number": 87,
+      "id": 54614,
+      "key": "A",
+      "answer": "4",
+      "reason": "Four distinct paper row positions."
+    },
+    {
+      "number": 88,
+      "id": 54616,
+      "key": "C",
+      "answer": "Dua lingkaran dan dua segitiga.",
+      "reason": "Completed two rows plus two circles; deficit two of each."
+    },
+    {
+      "number": 89,
+      "id": 54618,
+      "key": "D",
+      "answer": "P memulihkan merah–biru, Q membuat baris kosong",
+      "reason": "Swap involution versus deletion."
+    },
+    {
+      "number": 90,
+      "id": 54620,
+      "key": "D",
+      "answer": "3",
+      "reason": "Red count limits complete groups."
+    },
+    {
+      "number": 91,
+      "id": 54622,
+      "key": "C",
+      "answer": "6",
+      "reason": "Nested symbolic repeated point counts."
+    },
+    {
+      "number": 92,
+      "id": 54624,
+      "key": "C",
+      "answer": "tempat akhir sama, tetapi delapan gerak tetap terjadi",
+      "reason": "Net zero differs from eight toy movements."
+    },
+    {
+      "number": 93,
+      "id": 54626,
+      "key": "D",
+      "answer": "tidak ada kelompok besar identik yang memenuhi seluruh hasil itu",
+      "reason": "Unique equal-length split yields LSL and SLS."
+    },
+    {
+      "number": 94,
+      "id": 54628,
+      "key": "C",
+      "answer": "Satu lingkaran dan satu bintang.",
+      "reason": "Max three groups, one of each unused."
+    },
+    {
+      "number": 95,
+      "id": 54630,
+      "key": "D",
+      "answer": "5",
+      "reason": "Exhaustively enumerate all one contiguous repeated blocks and marker cost; min five."
+    },
+    {
+      "number": 96,
+      "id": 54632,
+      "key": "D",
+      "answer": "biru–merah–biru–merah–biru–merah",
+      "reason": "Reversal of full three pairs."
+    },
+    {
+      "number": 97,
+      "id": 54634,
+      "key": "A",
+      "answer": "6 tepuk dan 1 diam",
+      "reason": "Two-clap inner repeated three, one outside pause."
+    },
+    {
+      "number": 98,
+      "id": 54636,
+      "key": "B",
+      "answer": "petak 2 dan 7 gerak",
+      "reason": "Paper row trace, seven steps, ends2."
+    },
+    {
+      "number": 99,
+      "id": 54638,
+      "key": "B",
+      "answer": "A, karena delapan tindakan lebih sedikit dari sepuluh",
+      "reason": "Lexicographic explicit scoring prioritizes actions."
+    },
+    {
+      "number": 100,
+      "id": 54640,
+      "key": "C",
+      "answer": "P dan R",
+      "reason": "Only P and R expand to target."
+    }
+  ]
+}

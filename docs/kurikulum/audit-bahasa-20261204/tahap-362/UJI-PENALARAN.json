@@ -1,0 +1,309 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "difficult_semantic_checks": 16,
+  "bounded_models": 19,
+  "plan_sha256": "85b04511364383749c75a3f9c2251e89d8b628fd507fcf49d9c40b75d077aedd",
+  "scope": "Forty rewritten age-appropriate anatomy and organ-system reasoning items, model timing, comparative evidence and symbolic sequences. No diagnosis, treatment instructions, or risky activity. Prior60 unchanged.",
+  "records": [
+    {
+      "number": 19,
+      "id": 74840,
+      "answer": "Jantung",
+      "key": "A",
+      "reason": "Jantung merupakan organ berotot yang memompa darah. Lambung, kerongkongan, dan usus berperan dalam pencernaan."
+    },
+    {
+      "number": 20,
+      "id": 74842,
+      "answer": "Paru-paru",
+      "key": "C",
+      "reason": "Di kantong udara kecil dalam paru-paru, oksigen dapat berpindah ke darah dan karbon dioksida berpindah dari darah ke udara untuk dikeluarkan."
+    },
+    {
+      "number": 21,
+      "id": 74844,
+      "answer": "Kerongkongan",
+      "key": "A",
+      "reason": "Kerongkongan mendorong makanan yang ditelan ke lambung. Batang tenggorok merupakan bagian jalur udara."
+    },
+    {
+      "number": 22,
+      "id": 74846,
+      "answer": "Usus halus",
+      "key": "B",
+      "reason": "Sebagian besar penyerapan zat gizi makanan berlangsung melalui dinding usus halus. Usus besar terutama menyerap kembali air dan menangani sisa pencernaan."
+    },
+    {
+      "number": 23,
+      "id": 74848,
+      "answer": "Sistem saraf",
+      "key": "D",
+      "reason": "Sistem saraf membawa dan mengolah informasi serta mengoordinasikan respons. Gerak mengambil pensil juga melibatkan otot dan tulang."
+    },
+    {
+      "number": 24,
+      "id": 74850,
+      "answer": "Otot, tulang, dan sendi",
+      "key": "A",
+      "reason": "Otot menghasilkan gaya, tulang memberi penopang, dan sendi memungkinkan gerakan pada siku. Sistem saraf membantu koordinasinya."
+    },
+    {
+      "number": 25,
+      "id": 74852,
+      "answer": "Udara yang dihirup",
+      "key": "A",
+      "reason": "Oksigen masuk bersama udara pernapasan dan berpindah ke darah di paru-paru. Jantung mengedarkan darah, bukan menghasilkan oksigen."
+    },
+    {
+      "number": 26,
+      "id": 74854,
+      "answer": "Gigi memecah makanan saat pengunyahan.",
+      "key": "A",
+      "reason": "Pengunyahan memecah makanan secara fisik di mulut. Air liur juga membantu membasahi makanan dan memulai proses pencernaan."
+    },
+    {
+      "number": 27,
+      "id": 74856,
+      "answer": "Penerima rangsang di kulit dan saraf",
+      "key": "D",
+      "reason": "Penerima rangsang pada kulit menangkap informasi sentuhan, lalu saraf meneruskan sinyal untuk diolah oleh sistem saraf."
+    },
+    {
+      "number": 28,
+      "id": 74858,
+      "answer": "Paru-paru menukar gas dengan darah dan jantung menggerakkan aliran darah.",
+      "key": "A",
+      "reason": "Sistem pernapasan memasukkan oksigen ke darah dan sistem peredaran mengantarkannya. Kedua fungsi berbeda tetapi saling mendukung."
+    },
+    {
+      "number": 29,
+      "id": 74860,
+      "answer": "Keadaan kesehatan seseorang secara keseluruhan.",
+      "key": "D",
+      "reason": "Satu ukuran tidak mencakup seluruh kondisi tubuh dan tidak cukup untuk diagnosis. Penafsiran kesehatan memerlukan tenaga kesehatan serta informasi yang sesuai."
+    },
+    {
+      "number": 30,
+      "id": 74862,
+      "answer": "Beri kesempatan berhenti dan bantu memberi tahu guru atau pendamping.",
+      "key": "D",
+      "reason": "Kenyamanan dan keselamatan murid lebih penting daripada melengkapi data atau permainan. Pendamping membantu menangani kebutuhan anak."
+    },
+    {
+      "number": 49,
+      "id": 74864,
+      "answer": "Usus halus",
+      "key": "D",
+      "reason": "Dari lambung, isi makanan secara bertahap diteruskan ke usus halus untuk pencernaan lebih lanjut dan penyerapan zat gizi.",
+      "bounded_model": "'small intestine'"
+    },
+    {
+      "number": 50,
+      "id": 74866,
+      "answer": "Paru-paru menukar gas dengan darah dan jantung memompa darah.",
+      "key": "C",
+      "reason": "Pertukaran gas berlangsung di paru-paru. Jantung menjadi pompa aliran darah ke paru-paru dan bagian tubuh lain."
+    },
+    {
+      "number": 51,
+      "id": 74868,
+      "answer": "Jumlah napas teramati meningkat pada contoh tersebut.",
+      "key": "D",
+      "reason": "Data rekaan menunjukkan perubahan jumlah pada selang setara. Angka tersebut tidak menyediakan diagnosis atau aturan universal bagi semua anak."
+    },
+    {
+      "number": 52,
+      "id": 74870,
+      "answer": "Karena selang pencatatan berbeda.",
+      "key": "D",
+      "reason": "Frekuensi membandingkan banyak kejadian per selang waktu. Samakan satuan waktunya sebelum membandingkan, tanpa menjadikan angka contoh sebagai nilai kesehatan.",
+      "bounded_model": "(Fraction(2, 5), Fraction(7, 20))"
+    },
+    {
+      "number": 53,
+      "id": 74872,
+      "answer": "Pencernaan berlanjut di organ lain, dan sebagian besar penyerapan zat gizi terjadi di usus halus.",
+      "key": "D",
+      "reason": "Pengunyahan adalah bagian awal proses pencernaan. Zat gizi umumnya perlu dicerna lebih lanjut sebelum diserap, terutama di usus halus."
+    },
+    {
+      "number": 54,
+      "id": 74874,
+      "answer": "Mata menerima informasi, otak mengolah, otot membantu gerak tanggapan.",
+      "key": "A",
+      "reason": "Informasi visual diterima mata, diolah sistem saraf, dan respons gerak melibatkan otot. Bagan ini menyederhanakan banyak hubungan tubuh yang nyata.",
+      "bounded_model": "[('M', 'O', 'G')]"
+    },
+    {
+      "number": 55,
+      "id": 74876,
+      "answer": "Tidak; banyak alasan mungkin menjelaskan respons yang belum dilakukan.",
+      "key": "B",
+      "reason": "Diketahui instruksi terdengar dan gerak belum terjadi. Penyebabnya belum diketahui; satu pengamatan tidak cukup untuk menentukan gangguan organ."
+    },
+    {
+      "number": 56,
+      "id": 74878,
+      "answer": "Apakah metode dan selang pengamatannya sebanding.",
+      "key": "B",
+      "reason": "Perbedaan cara ukur dapat memengaruhi hasil. Penilaian harus mempertimbangkan metode dan waktu sebelum menghubungkan perubahan dengan aktivitas."
+    },
+    {
+      "number": 57,
+      "id": 74880,
+      "answer": "Hubungan pertukaran oksigen ke darah dan pengantaran ke jaringan tidak lagi terlihat.",
+      "key": "B",
+      "reason": "Bagan harus memperlihatkan oksigen dari udara berpindah ke darah di paru-paru lalu diangkut ke jaringan. Ini peran utama dari dua sistem yang saling berkaitan.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 58,
+      "id": 74882,
+      "answer": "Sistem peredaran darah",
+      "key": "A",
+      "reason": "Banyak zat gizi yang terserap masuk ke darah dan diedarkan ke berbagai jaringan. Sebagian zat gizi, misalnya sebagian besar lemak yang diserap, melewati sistem limfa terlebih dahulu."
+    },
+    {
+      "number": 59,
+      "id": 74884,
+      "answer": "Belum; suasana dan peserta berbeda sekaligus.",
+      "key": "A",
+      "reason": "Perbandingan mengubah peserta serta lingkungan. Hasil belum mengisolasi pengaruh suasana, dan permainan bukan pemeriksaan medis."
+    },
+    {
+      "number": 60,
+      "id": 74886,
+      "answer": "Tidak; yang pertama frekuensi, yang kedua durasi.",
+      "key": "C",
+      "reason": "Besaran dan satuannya berbeda. Frekuensi adalah banyak kejadian per waktu, sedangkan durasi menyatakan lama suatu proses.",
+      "bounded_model": "False"
+    },
+    {
+      "number": 85,
+      "id": 74888,
+      "answer": "B; jantung menggerakkan aliran, sedangkan A dan C berkaitan dengan masuknya zat ke sistem pengangkutan.",
+      "key": "D",
+      "reason": "Paru-paru memungkinkan perpindahan oksigen ke darah. Usus halus menyerap zat gizi ke jalur pengangkutan tubuh, termasuk darah dan limfa. Jantung menggerakkan aliran darah, bukan sumber oksigen atau zat gizi.",
+      "bounded_model": "{'B'}"
+    },
+    {
+      "number": 86,
+      "id": 74890,
+      "answer": "Q, rentang 2 detik dibanding P 4 detik.",
+      "key": "D",
+      "reason": "Rentang P 8−4=4, Q 7−5=2. Q lebih konsisten menurut kriteria yang diberikan, bukan bukti kesehatan atau kemampuan pribadi.",
+      "bounded_model": "(18, 18, 4, 2)"
+    },
+    {
+      "number": 87,
+      "id": 74892,
+      "answer": "P 24, Q 18; P lebih banyak enam.",
+      "key": "D",
+      "reason": "Satu menit memuat empat selang 15 detik dan dua selang 30 detik. P 6×4=24, Q 9×2=18. Ini perbandingan model animasi, bukan nilai napas yang dianjurkan.",
+      "bounded_model": "(24, 18)"
+    },
+    {
+      "number": 88,
+      "id": 74894,
+      "answer": "Kartu huruf kecil dengan lama tampilan 3 detik dan kondisi lain seperti A.",
+      "key": "B",
+      "reason": "Ukuran dan lama tampilan berubah sekaligus. Pembanding tambahan menjaga lama dan kondisi lain agar pengaruh ukuran dapat ditelaah.",
+      "bounded_model": "['P']"
+    },
+    {
+      "number": 89,
+      "id": 74896,
+      "answer": "3: M→O→T→G",
+      "key": "B",
+      "reason": "Jalur yang tersedia dari M ke G melewati O lalu T, sehingga memakai tiga panah. Ini bagan informasi sederhana, bukan peta lengkap saraf.",
+      "bounded_model": "[('MOTG', 3)]"
+    },
+    {
+      "number": 90,
+      "id": 74898,
+      "answer": "R untuk kenaikan, Q untuk nilai akhir.",
+      "key": "B",
+      "reason": "Kenaikan P enam, Q lima, R tujuh. R terbesar kenaikannya. Nilai akhir P16, Q18, R15, sehingga Q terbesar pada ukuran akhir; ini bukan penilaian kesehatan.",
+      "bounded_model": "('R', 'Q')"
+    },
+    {
+      "number": 91,
+      "id": 74900,
+      "answer": "Pada dua perbandingan ini, hasil naik satu saat ukuran dibesarkan dan naik satu lagi saat latihan ditambah; belum menjadi aturan umum semua orang.",
+      "key": "A",
+      "reason": "P-Q membedakan ukuran pada kondisi latihan tetap dan Q-R membedakan tambahan latihan pada ukuran tetap. Kedua kenaikan teramati satu, tetapi data simulasi terbatas tidak menetapkan hukum umum atau diagnosis.",
+      "bounded_model": "(1, 1)"
+    },
+    {
+      "number": 92,
+      "id": 74902,
+      "answer": "P 4 detik; Q dan R sama-sama 3 detik.",
+      "key": "A",
+      "reason": "Rata-rata P 8÷2=4, Q 9÷3=3, R 12÷4=3. Total tidak langsung sebanding saat jumlah percobaan berbeda. Ini data simulasi, bukan diagnosis.",
+      "bounded_model": "(Fraction(4, 1), Fraction(3, 1), Fraction(3, 1))"
+    },
+    {
+      "number": 93,
+      "id": 74904,
+      "answer": "Udara membawa oksigen saat dihirup; paru-paru memungkinkan pertukaran gas; darah mengangkut oksigen dengan aliran yang dipompa jantung.",
+      "key": "C",
+      "reason": "Oksigen berasal dari udara, berpindah ke darah melalui pertukaran gas di paru-paru, lalu dibawa ke jaringan. Jantung memompa darah."
+    },
+    {
+      "number": 94,
+      "id": 74906,
+      "answer": "Durasi asli sama-sama 4 detik.",
+      "key": "D",
+      "reason": "Pemutaran dua kali lebih lambat menggandakan waktu tampil. Durasi asli kedua 8÷2=4 detik, sama dengan pertama.",
+      "bounded_model": "(4, Fraction(4, 1))"
+    },
+    {
+      "number": 95,
+      "id": 74908,
+      "answer": "2",
+      "key": "C",
+      "reason": "Tukar label A dan C sehingga jantung serta usus halus benar. Tukar B dan D sehingga paru-paru serta kerongkongan benar. Semua empat posisi semula salah; satu pertukaran paling banyak membetulkan dua.",
+      "bounded_model": "(False, True)"
+    },
+    {
+      "number": 96,
+      "id": 74910,
+      "answer": "Q, karena waktu terlamanya 6 detik.",
+      "key": "C",
+      "reason": "Waktu terlama P7, Q6, R9. Karena sasaran khusus ialah meminimalkan nilai terbesar, Q memenuhi. Hasil simulasi tidak menetapkan keadaan kesehatan seseorang.",
+      "bounded_model": "([15, 15, 15], 'Q')"
+    },
+    {
+      "number": 97,
+      "id": 74912,
+      "answer": "Satu hasil pengamatan yang sudah diperiksa menunjukkan seorang peserta memerlukan tiga detik.",
+      "key": "D",
+      "reason": "Kata setiap dan selalu menjadikan klaim berlaku bagi semua pengamatan yang dimaksud. Satu contoh sah dengan waktu berbeda cukup menyangkal klaim universal.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 98,
+      "id": 74914,
+      "answer": "Pemahaman pada P dan tanggapan pada Q.",
+      "key": "D",
+      "reason": "Bukti tiap aspek harus tersedia untuk masing-masing kasus. Dua bukti yang berbeda tidak otomatis menetapkan aspek ketiga.",
+      "bounded_model": "{'P': 'U', 'Q': 'T'}"
+    },
+    {
+      "number": 99,
+      "id": 74916,
+      "answer": "Hentikan kegiatan murid itu, beri tahu pendamping, dan gunakan bahan contoh yang sesuai untuk pembelajaran.",
+      "key": "B",
+      "reason": "Tujuan belajar dapat dicapai dengan bagan dan data contoh. Keselamatan murid tidak boleh dikorbankan untuk menyelesaikan kegiatan atau mengumpulkan hasil."
+    },
+    {
+      "number": 100,
+      "id": 74918,
+      "answer": "T–J–L–J–T",
+      "key": "B",
+      "reason": "Pada sirkulasi sederhana, darah dari jaringan kembali ke jantung, dipompa menuju paru-paru, kembali ke jantung, lalu dipompa ke jaringan. Bagan memakai penyederhanaan tanpa merinci ruang jantung dan pembuluh.",
+      "bounded_model": "(True, True, True)"
+    }
+  ]
+}

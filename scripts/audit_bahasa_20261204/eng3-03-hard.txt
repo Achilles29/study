@@ -1,0 +1,40 @@
+61|eraser–book–ruler–pencil|Left(book,pencil) and ruler between fix book<ruler<pencil; eraser<book. With four objects all positions determined.
+62|The book is in the box under the desk; the ruler is in the box on the desk.|Compose two container-location chains: book inside red, red below desk; ruler inside blue, blue on desk.
+63|ambil buku berlabel Adi dari tas; dua buku lain tetap di kursi dan meja|Only label Adi matches requested object and bag matches source. Leave other two explicitly constraints chair and desk books unchanged.
+64|Those are rulers. This is a bag.|After move, two rulers plural far => those are; bag singular near => this is. Counts unchanged.
+65|library–office–classroom–canteen|Library first, office immediately adjacent therefore second, classroom between office and canteen means third and canteen fourth.
+66|Nina's ruler is in the box. Dito's eraser is on the box.|Owner/type pairs Nina ruler, Dito eraser; location pairs ruler inside, eraser top. Restore all four without swapping nouns.
+67|tas belum tentu tepat bersebelahan dengan lemari|Next to is not transitive. Counterexample in abstract model bag–desk–cupboard in one row: end objects not direct neighbors.
+68|One ruler is on the desk. One ruler and three pencils are in the box.|Counts of rulers desk2→1, box0→1; pencils remain3 in box.
+69|Nala's book is on the chair; Rafi's book is in the bag.|Nala utterance I/my maps Nala, your maps Rafi addressed; my book chair and your book bag preserve.
+70|What is inside the bag? What colour is Lina's book?|Known bag blue, below table, belongs to Lina. Contents and book colour not given; other candidates ask already known attributes.
+71|letak buku berubah; pelaku pemindahan belum diketahui|The same book at time A on chair and B in cupboard. Identity unchanged, location differs; no mover named.
+72|pensil berpindah dari kotak ke tas; kotak dan buku tetap di meja|Original image pencil partly inside open box on table, bag under table. Instruction targets only pencil, keep box/book on table.
+73|ambil penggaris dari atas tas; buku tulis tetap di dalam tas|Ruler on top bag, notebook in bag. Take targets ruler; leave the notebook explicitly keeps inside.
+74|jumlah tetap tiga; lokasi berubah dari rak ke lemari|The same three books are an unchanged set, not two groups. On shelf changes to in cupboard now.
+75|The eraser is in A, and the pen is in B.|Swap contents of A pen and B eraser bijectively. Container positions stay.
+76|2–3–4–1|What looking for2 identifies item answer my ruler3, enabling it in where4, cupboard answer1.
+77|There are three books in all; two of them are in the bag.|One on table plus two in bag gives3; distribution bag2 table1 preserved.
+78|My ruler is on Nala's desk.|Nala's your refers Rafi and my desk belongs Nala. Rafi speaking teacher my ruler, desk Nala's.
+79|library; 10 a.m. is within its opening hours|Simulated poster interval9≤10<12, office closed independently. Only library card indicates open.
+80|jendela berubah dari terbuka menjadi tertutup; siapa yang menutup belum disebut|Open observation then closed same window means state change; no named agent or door predicate.
+81|There are at least two books in the cupboard.|Two visible books provide cardinality lower bound2. Rest unseen, so exactly2 or all books not supported.
+82|Put the blue book in the bag and the red book on the shelf.|Substitution red→blue and blue→red while bag/shelf/prepositions fixed; two mentions switch.
+83|tulisan CANTEEN di tengah, tulisan CLASSROOM di paling kanan|Original diagram names left library, center classroom, right canteen. Transposition of labels center/right leaves left unchanged.
+84|inside the box under the chair|not in bag excludes that container, in box selects inside and box below chair, so unique answer.
+85|My pencil case is in the bag that is beside the door.|Relative clause that is beside door modifies bag, selects the correct one. In relation to pencil case preserved.
+86|The book is on the shelf now; the ruler stays on the desk.|Book final shelf; ruler remains desk. Explicitly name both to avoid ambiguous pronoun.
+87|Nala's ruler; red box|Red box below Rani desk; Nala ruler inside red. Rani ruler in blue on Lina desk; Lina storybook different type.
+88|there are two bags; each is under a chair next to the desk|Each of two chairs has one bag under it =>2, nested position under chair next to desk.
+89|Which book is in the box on the shelf?|Red is inside box on shelf; blue under shelf. Only question targeting box-on-shelf relation returns red.
+90|urutan wadah terbalik; ball berada di box, dan box di cupboard, bukan sebaliknya|Directional in: ball inside box, box inside cupboard. Reversal cupboard inside ball not same.
+91|A: green; C: red|Red excluded A and B =>C. Blue excluded A and C occupied =>B. Remaining green A.
+92|three books; two desks with books|Start occupancy (1,1,1). Remove from two distinct desks => (0,0,1) up to permutation; add two together to empty =>(2,0,1). Sum3, nonempty2.
+93|classroom; canteen|Given five-card row; between positions2,4 is3 classroom; between3,5 is4 canteen.
+94|notebook Rani dibawa ke meja guru; notebook dan storybook Lina tetap di lemari|Instead replaces earlier request; keep two other books, so only Rani notebook changes location.
+95|Rani’s ruler is in my bag. Nala’s ruler is on Rani’s desk.|Rani's my ruler referred by it, in Dito bag. Nala's my ruler on your (=Rani) desk. Dito's report my bag only.
+96|desk–cupboard–box|Model defines front<back; desk in front of cupboard implies desk<cupboard; box behind implies cupboard<box.
+97|pensil di kotak pada meja lain; buku tetap di meja semula|Only pencil moves to box on different model desk; book stays original. Original shared relation no longer true because pencil moves.
+98|a bag under a chair that is next to the door|Bag directly under chair; relative clause modifies chair adjacent to door. No reversed container relation.
+99|two in the box; one in the bag; none on the desk|Initial counts box2, desk1, bag0 → box3, desk0,bag0 → box2,desk0,bag1. Sum3.
+100|pen in pencil case; pencil case in bag; bag under desk|Constraints pen∈case, case∈bag, bag beneath desk; only answer preserves all three relations.

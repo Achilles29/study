@@ -1,0 +1,40 @@
+61|4|Empat posisi sisa 1,2,4,5. Dari enam pasangan, dua bertetangga dilarang; pasangan 14,15,24,25 tersisa.
+62|ketiga syarat membentuk putaran yang tidak dapat dipenuhi oleh satu urutan tumpukan|A di atas B dan B di atas C memaksa A di atas C, bertentangan C di atas A pada daerah sama.
+63|8|Baris atas menyediakan tiga posisi, kolom kiri tiga. Satu pasangan menempati sudut yang sama sehingga 3×3−1=8.
+64|Hanya R|P tertutup, Q tidak lebih besar, S terpotong, R satu-satunya kombinasi utuh dan lebih besar.
+65|kurangi jumlah lebar bidang 1 petak|Total lebar 4+3+2+1+1+2+2=15, satu lebih banyak dari 14. Kurangi satu cukup dan perlu.
+66|12|Koordinat awal horizontal 1..4 dan vertikal 1..3 dengan margin sedikitnya satu; 4×3=12.
+67|dapat; bintang berbeda dari kedua tetangganya, dan lima hubungan lama lainnya tetap berbeda|Sisipan bintang dalam pasangan L,S menghasilkan L,B,S. Dua tetangga baru berbeda; hubungan lain tidak berubah.
+68|Lapisan atas biru memiliki ruang kosong berbentuk bintang; lapisan bawah putih utuh.|Q menunjukkan lapisan biru dengan cek pola kotak pada ruang kosong dan putih utuh bawah; P mempunyai bintang putih terpisah di atas biru.
+69|12|Ada enam ruas horizontal dan enam vertikal; empat sisi dalam masing-masing hanya dihitung satu kali.
+70|P–Q|Ukuran P besar Q kecil, latar putih sama dan pengamat A sama. R berbeda pengamat dan S latar.
+71|2|Dari enam permutasi, ACB dan CAB saja mempunyai A sebelum B dan C tidak terakhir.
+72|dua strategi berbeda membantu pada uji masing-masing; gabungannya perlu dicoba sebelum dipastikan|P dan Q masing-masing perubahan tunggal yang mendapat hasil; tidak ada data pengaruh gabungannya.
+73|2|Tengah tetap sehingga pilihan dua sel luar mengikuti dua diagonal yang memisahkan baris dan kolom.
+74|Sketsa 1 mendukung A di depan B; sketsa 2 menunjukkan sebaliknya.|Garis putus pada kontur B menunjukkan B tertutup A; garis putus A menunjukkan A di belakang B.
+75|2|Posisi 3 merah, 2 biru, 4 hijau, dan dua warna tersisa dapat bertukar antara 1 dan 5.
+76|2|Margin kiri+kanan = 4; kiri≥1 kanan≥2 memberikan pasangan 1+3 dan 2+2.
+77|bintang–persegi–lingkaran–segitiga|Balik L,S,P,B menjadi B,P,S,L; pertukaran L dengan S menghasilkan B,P,L,S.
+78|masing-masing perlu satu tindakan berbeda|Vektor syarat P=(1,0,1), Q=(0,1,1), R=(1,1,0). Masing-masing gagal tepat satu.
+79|C|C memiliki satu daerah terhubung dan dua ruang putih terkurung; A pecah dua, B pecah tiga, D memiliki ruang yang terbuka.
+80|1→2→3→4→5; empat ruas|Dari 1 menuju 3 harus lewat 2. Satu-satunya panah keluar 3 menuju 4 lalu 5; empat ruas.
+81|3, 2, 1|Mencerminkan seluruh baris menukar sela kiri pertama dengan kanan terakhir, sela tengah tetap.
+82|P menjaga syarat satu lingkaran merah; Q menjadikan keempat lingkaran merah|P hanya mengurangi garis; Q mengubah tiga biru menjadi merah sehingga jumlah merah 1+3=4.
+83|P–Q untuk latar, Q–R untuk ukuran huruf|P dan Q berbeda keramaian saja; Q dan R ukuran huruf saja; P dan R keduanya.
+84|ubah satu lingkaran menjadi segitiga|Tiga pasangan memerlukan tiga setiap jenis, dan dari 4,2 satu penggantian mencapai 3,3.
+85|4|Ujung kiri dua jenis, kanan jenis lain, tengah bebas dua; empat string LLS,LSS,SLL,SSL.
+86|paling sedikit tiga lingkaran ada; jumlah seluruhnya belum dapat dipastikan|Tiga batas yang terpisah menetapkan minimum tiga, tetapi wilayah tersembunyi tidak memberi batas maksimum.
+87|bintang–persegi|Baris bawah awal persegi,bintang; refleksi horizontal menukar urutan, translasi tidak.
+88|4 dan 1|Dua ruas masing-masing memotong batas di dua tempat, semuanya berbeda. Satu perpotongan kedua ruas di dalam lingkaran.
+89|2|Urutan dari U,K,J menuju J,U,K berjarak dua swap; satu tidak mengubah tiga posisi salah.
+90|tidak mungkin pada tujuh tempat; pola dua warna bergantian kembali dengan warna ujung sama|Dua warna berganti secara paksa pada siklus tujuh, posisi 7 dan 1 sama, sehingga aturan gagal.
+91|Jumlah naik dari 6 menjadi 7; total luas bahan tetap.|Satu dari enam bidang dibagi menjadi dua bagian yang menutup daerah asal; tujuh bagian dan luas bahan sama.
+92|Q|Q berbeda jenis dari pendukung dan utuh; P hanya berbeda ukuran, R tidak utuh.
+93|bahan yang dipakai bisa sama luas, meskipun luas gabungan yang terlihat berbeda|Total luas potongan tidak berubah; jika overlap, luas union mengurangi bagian yang dihitung ganda.
+94|4|Fokus 3: kiri1, kanan5/6. Fokus4: kiri1/2, kanan6. Empat susunan.
+95|P–Q mendukung pengurangan garis pada ukuran semula; P–R belum memisahkan pengaruh ukuran|P→Q adalah perubahan garis dengan ukuran tetap. P→R juga mengubah ukuran, sehingga klaim tunggal tak terpisah.
+96|B kecil, A sedang, C besar|A bukan besar namun di atas B, sehingga harus sedang; B kecil dan C besar.
+97|Langkah 1 menjaga kedua syarat; langkah 2 menjaga letak B tetapi menutup sebagian bentuknya.|B tetap tengah saat A dan C ditukar; penumpukan C menutup B meski posisi fisik B tetap.
+98|5|2×2 tidak memiliki petak dalam; 3×3 punya satu tengah, memerlukan sembilan total, tambah lima.
+99|2|J harus pertama, tiga sisa P U Q atau Q U P; U wajib tepat di tengah dua pendukung.
+100|P geser judul agar muat; Q buka penutup judul; R buka penutup fokus.|P gagal batas bingkai, Q gagal keterbacaan, R gagal keutuhan fokus. Masing-masing pilihan menangani satu kegagalan.

@@ -1,0 +1,55 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "2dcd9af8a64adca5d72c0d2f9ca5d27356ab86cebcae7332039cd603ce63d548",
+  "questions_read": 100,
+  "questions_reauthored": 46,
+  "questions_retained": 54,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "ea90b1df1fa46ce9f572d770891938774a6fd328d0aa31876cf3ed93b8ca492d",
+  "findings": "All100 read;46 revised54 retained. #2/#5/#14/#32/#58 useful visuals, #47 missing color not owner identity, #53 distinct objects with distinct stated location phrases not forced distance, #65/93 abstract card order, #67 adjacency not transitive, #70 missing object facts, #71 same object moved agent unknown, #74 same count, #79 simulated poster not real opening hours, #81 at least based on visible evidence, #87 owner separate from table owner, #96 defined front/back abstract model, #97 one object moved. Five new diagrams, six original references retained with exact native pixels. 60 shared SD4 English03 records, no duplicate counts. Hard40 separate reasoning checks.",
+  "images": {
+    "source_image_references": 6,
+    "kept_numbers": [
+      12,
+      24,
+      37,
+      45,
+      72,
+      83
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      2,
+      5,
+      14,
+      32,
+      58
+    ],
+    "new_source_count": 5,
+    "retained_media_sha256": "a6fd2026f789d702c6e130376fca01c82585a7b1c3fe21799b68c684950153d7",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "bd728735ef14ad30ad0557617555602f5f799cf95d203631f84d1508bf6bec57",
+    "media_native_sha256": "b0648c4ab367aa90a4ebfaf54d39c7b48029fc4bd6ae26a53f5f75c936973ca2",
+    "media_design_sha256": "36d228ae571d151a2690a469cfea64c35e531b227843db6b5980e3ddd5f33fdf",
+    "visual_review": "Original table diagram retains bag under, book/box on, pencil in see-through box; room schematic library/classroom/canteen from left to right, no real map. Five new visual objects ruler and pencil, three desks, two books near and one bag far, two rulers near. All visually inspected; original native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/",
+    "guide_read": "Original RESEARCH and prior English2025 Fase B Describing Location pp33–35, CP046 local grade3 sem1 unit3. Names of school objects/places, demonstrative distance and number, possession and prepositions; extended simple finite constraints through model cards not actual floorplans."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct object/place/preposition,30 two related relations or count/possessive,40 nested relations, ordering, role change, constrained moves, finite cases and limited information",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique existing IDs reviewed,60 shared extra rows synchronized without double counting.",
+    "46 revised,54 retained; five new diagrams and six retained references.",
+    "Difficulty editorial, not empirical Olympiad calibration; higher difficulty combines evidence rather than advanced English."
+  ]
+}

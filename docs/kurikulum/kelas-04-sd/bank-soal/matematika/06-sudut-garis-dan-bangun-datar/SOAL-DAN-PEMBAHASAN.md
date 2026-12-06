@@ -1,1131 +1,1127 @@
-# Sudut garis dan bangun datar — kelas 4 SD
+# Sudut garis dan bangun datar — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 1 ID telah diperiksa melalui paket sumber sebelumnya dan 99 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
 
-Sudut 35° termasuk jenis ...
+## 1. Mudah — ID 69462
 
-A. siku-siku
-B. tumpul
-C. lurus
-D. lancip
+Dika mengukur sudut antara dua garis pada gambar dan memperoleh 35°. Sudut yang diukur termasuk ... .
 
-**Kunci: D.** 35° kurang dari 90°, sehingga lancip.
+- **A.** siku-siku
+- **B.** tumpul
+- **C.** lurus
+- **D.** lancip
 
-## 2. Mudah
+**Kunci: D.** Ukuran 35° lebih dari 0° dan kurang dari 90°, sehingga termasuk sudut lancip.
 
-Sudut 110° lebih dari 90° dan kurang dari 180°. Jenisnya ialah ...
+## 2. Mudah — ID 69464
 
-A. siku-siku
-B. lancip
-C. lurus
-D. tumpul
+Antara sudut 45°, 90°, 110°, dan 180°, sudut manakah yang tumpul?
 
-**Kunci: D.** Sudut tumpul berada di antara 90° dan 180°.
+- **A.** 45°
+- **B.** 90°
+- **C.** 180°
+- **D.** 110°
 
-## 3. Mudah
+**Kunci: D.** Sudut tumpul lebih besar daripada 90° tetapi lebih kecil daripada 180°.
 
-Pojok bingkai berupa sudut siku-siku. Besarnya ...
+## 3. Mudah — ID 69466
 
-A. 90°
-B. 120°
-C. 180°
-D. 45°
+Pojok kertas berbentuk persegi panjang digunakan untuk membandingkan sudut. Besar sudut pojok tersebut ... .
 
-**Kunci: A.** Sudut siku-siku besarnya 90°.
+- **A.** 90°
+- **B.** 45°
+- **C.** 120°
+- **D.** 180°
 
-## 4. Mudah
+**Kunci: A.** Empat pojok persegi panjang masing-masing merupakan sudut siku-siku, yaitu 90°.
 
-Dua garis berbeda pada bidang datar tidak bertemu meskipun diperpanjang. Kedudukannya ...
+## 4. Mudah — ID 69468
 
-A. tegak lurus
-B. berpotongan miring
-C. sejajar
-D. berimpit
+Dua tepi lurus yang berhadapan pada penggaris persegi panjang diperpanjang pada bidang kertas. Kedua garis itu tetap tidak bertemu. Keduanya disebut ... .
 
-**Kunci: C.** Garis berbeda yang tidak berpotongan pada bidang yang sama disebut sejajar.
+- **A.** berimpit
+- **B.** tegak lurus
+- **C.** sejajar
+- **D.** berpotongan miring
 
-## 5. Mudah
+**Kunci: C.** Garis berbeda pada bidang sama yang tidak berpotongan jika diperpanjang disebut sejajar.
 
-Dua garis bertemu membentuk sudut 90°. Hubungannya ...
+## 5. Mudah — ID 69470
 
-A. sejajar
-B. tidak sebidang
-C. tegak lurus
-D. berimpit
+Pada kertas berpetak, garis mendatar dan garis tegak saling memotong. Sudut di titik perpotongan tepat 90°. Kedudukan kedua garis itu ... .
 
-**Kunci: C.** Pertemuan bersudut siku-siku menunjukkan garis tegak lurus.
+- **A.** sejajar
+- **B.** berimpit
+- **C.** tegak lurus
+- **D.** berpotongan tanpa membentuk siku-siku
 
-## 6. Mudah
+**Kunci: C.** Dua garis berpotongan yang membentuk sudut 90° adalah tegak lurus.
 
-Persegi memiliki berapa titik sudut?
+## 6. Mudah — ID 69472
 
-A. 2
-B. 5
-C. 4
-D. 3
+Mira menggambar persegi lalu memberi tanda titik pada setiap pertemuan dua sisi. Berapa tanda yang dibuat?
 
-**Kunci: C.** Empat pertemuan sisi persegi membentuk empat titik sudut.
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 8
 
-## 7. Mudah
+**Kunci: C.** Persegi memiliki empat titik sudut, satu pada setiap pertemuan sisi yang berdekatan.
 
-Dua sinar berlawanan arah pada satu garis membentuk sudut ...
+## 7. Mudah — ID 69474
 
-A. 180°
-B. 120°
-C. 90°
-D. 360°
+Titik O terletak pada garis lurus di antara titik A dan B. Besar sudut AOB ialah ... .
 
-**Kunci: A.** Sudut lurus besarnya 180°.
+- **A.** 180°
+- **B.** 90°
+- **C.** 120°
+- **D.** 360°
 
-## 8. Mudah
+**Kunci: A.** Sinar OA dan OB berlawanan arah, membentuk sudut lurus sebesar 180°.
 
-Kartu diputar satu putaran penuh hingga arah semula. Besar putarannya ...
+## 8. Mudah — ID 69476
 
-A. 360°
-B. 270°
-C. 180°
-D. 90°
+Pada permainan papan, anak panah bergerak searah jarum jam dari arah semula lalu menyelesaikan tepat satu putaran. Besar geraknya ... .
 
-**Kunci: A.** Satu putaran penuh bernilai 360°.
+- **A.** 360°
+- **B.** 180°
+- **C.** 270°
+- **D.** 90°
 
-## 9. Mudah
+**Kunci: A.** Satu putaran penuh memuat 360°.
 
-Seperempat putaran penuh sama dengan ...
+## 9. Mudah — ID 69478
 
-A. 45°
-B. 90°
-C. 180°
-D. 270°
+Kartu panah menghadap kanan. Setelah diputar 90° dari posisi semula, bagian dari satu putaran penuh yang telah dilakukan adalah ... .
 
-**Kunci: B.** 360° dibagi empat menghasilkan 90°.
+- **A.** setengah
+- **B.** seperempat
+- **C.** tiga perempat
+- **D.** satu penuh
 
-## 10. Mudah
+**Kunci: B.** 90/360 = 1/4 putaran.
+
+## 10. Mudah — ID 29842
 
 Bangun dengan tiga sisi lurus dan tiga titik sudut disebut ...
 
-A. segiempat
-B. segitiga
-C. segilima
-D. lingkaran
+- **A.** segiempat
+- **B.** segitiga
+- **C.** segilima
+- **D.** lingkaran
 
 **Kunci: B.** Segitiga memiliki tiga sisi lurus yang bertemu pada tiga titik sudut.
 
-## 11. Mudah
+## 11. Mudah — ID 69480
 
-Sudut 50° termasuk jenis ...
+Sudut A besarnya 30°, sudut B 55°, dan sudut C 85°. Sudut lancip terbesar ialah ... .
 
-A. siku-siku
-B. tumpul
-C. lurus
-D. lancip
+- **A.** A
+- **B.** B
+- **C.** tidak ada yang lancip
+- **D.** C
 
-**Kunci: D.** 50° kurang dari 90°, sehingga lancip.
+**Kunci: D.** Ketiganya kurang dari 90°, dan 85° terbesar.
 
-## 12. Mudah
+## 12. Mudah — ID 69482
 
-Sudut 125° lebih dari 90° dan kurang dari 180°. Jenisnya ialah ...
+Salah satu sudut pada gambar besarnya 179°. Meskipun hampir lurus, sudut itu masih ... .
 
-A. lancip
-B. siku-siku
-C. lurus
-D. tumpul
+- **A.** lurus
+- **B.** siku-siku
+- **C.** lancip
+- **D.** tumpul
 
-**Kunci: D.** Sudut tumpul berada di antara 90° dan 180°.
+**Kunci: D.** 179° lebih dari 90° dan kurang dari 180°, sehingga tumpul, bukan sudut lurus.
 
-## 13. Mudah
+## 13. Mudah — ID 69484
 
-Sudut 120° lebih besar berapa derajat daripada satu sudut siku-siku?
+Sudut pada kipas kertas dibuka dari 90° menjadi 135°. Berapa derajat pertambahan bukaan?
 
-A. 30°
-B. 40°
-C. 90°
-D. 20°
+- **A.** 45°
+- **B.** 35°
+- **C.** 90°
+- **D.** 135°
 
-**Kunci: A.** Satu sudut siku-siku bernilai 90°. Selisih 120°−90° adalah 30°.
+**Kunci: A.** 135°−90° = 45°.
 
-## 14. Mudah
+## 14. Mudah — ID 69486
 
-Dua garis bertemu membentuk sudut 40° dan 140°. Hubungannya ...
+Dua garis yang berpotongan pada gambar membentuk satu sudut 40°. Mengapa garis tersebut tidak tegak lurus?
 
-A. berpotongan tetapi tidak tegak lurus
-B. berimpit
-C. sejajar
-D. tegak lurus
+- **A.** karena sudut perpotongannya tidak 90°
+- **B.** karena garis berpotongan selalu sejajar
+- **C.** karena semua perpotongan membentuk sudut lurus
+- **D.** karena garis mempunyai titik pertemuan
 
-**Kunci: A.** Keduanya bertemu, tetapi sudut pertemuannya bukan 90°.
+**Kunci: A.** Tegak lurus mensyaratkan sudut perpotongan 90°, bukan 40°.
 
-## 15. Mudah
+## 15. Mudah — ID 69488
 
-Dua garis berpotongan dengan sudut terkecil 80°. Apakah keduanya tegak lurus?
+Dua garis yang berbeda berada pada kertas yang sama. Jika tidak mempunyai titik perpotongan sama sekali, manakah hubungan yang mungkin?
 
-A. tidak, karena sudutnya bukan 90°
-B. tidak, karena semua garis lurus sejajar
-C. ya, karena 80 lebih dari nol
-D. ya, semua garis berpotongan tegak lurus
+- **A.** sejajar
+- **B.** berimpit
+- **C.** tegak lurus
+- **D.** berpotongan pada satu titik
 
-**Kunci: A.** Tegak lurus mensyaratkan sudut pertemuan 90°, bukan sekadar berpotongan.
+**Kunci: A.** Garis berbeda sebidang yang tidak berpotongan adalah garis sejajar. Garis berimpit berbagi semua titik.
 
-## 16. Mudah
+## 16. Mudah — ID 69490
 
-Segitiga memiliki berapa titik sudut?
+Satu sisi segitiga sama sisi panjangnya 5 cm. Dua sisi lainnya masing-masing sepanjang ... .
 
-A. 3
-B. 2
-C. 6
-D. 4
+- **A.** 5 cm
+- **B.** 3 cm
+- **C.** 10 cm
+- **D.** 15 cm
 
-**Kunci: A.** Segitiga memiliki tiga sisi dan tiga titik sudut.
+**Kunci: A.** Ketiga sisi pada segitiga sama sisi sama panjang, sehingga dua lainnya juga 5 cm.
 
-## 17. Mudah
+## 17. Mudah — ID 69492
 
-Setengah sudut lurus besarnya ...
+Dua sudut sama besar bersama-sama membentuk sudut lurus. Setiap sudut besarnya ... .
 
-A. 90°
-B. 45°
-C. 60°
-D. 180°
+- **A.** 90°
+- **B.** 45°
+- **C.** 60°
+- **D.** 180°
 
-**Kunci: A.** Setengah dari 180° ialah 90°.
+**Kunci: A.** Sudut lurus 180° terbagi menjadi dua sudut 90°.
 
-## 18. Mudah
+## 18. Mudah — ID 69494
 
-Sebuah penunjuk bergerak dua putaran penuh. Total putarannya ...
+Sebuah cakram berputar tiga kali penuh searah jarum jam. Berapa total sudut putarannya?
 
-A. 720°
-B. 900°
-C. 540°
-D. 360°
+- **A.** 1.080°
+- **B.** 720°
+- **C.** 900°
+- **D.** 360°
 
-**Kunci: A.** Dua putaran berarti 2×360°=720°.
+**Kunci: A.** Tiga kali 360° menghasilkan 1.080°.
 
-## 19. Mudah
+## 19. Mudah — ID 69496
 
-Setengah putaran penuh sama dengan ...
+Anak panah awalnya menghadap utara. Jika diputar tepat setengah putaran, arahnya menjadi ... .
 
-A. 270°
-B. 180°
-C. 360°
-D. 90°
+- **A.** timur
+- **B.** selatan
+- **C.** barat
+- **D.** utara
 
-**Kunci: B.** 360° dibagi dua menghasilkan 180°.
+**Kunci: B.** Setengah putaran 180° membuat arah berlawanan dengan semula.
 
-## 20. Mudah
+## 20. Mudah — ID 69498
 
-Bangun sederhana dengan lima sisi lurus dan lima titik sudut disebut ...
+Kartu bentuk memiliki lima sisi lurus yang menutup daerah pada bidang datar. Kartu itu termasuk ... .
 
-A. segiempat
-B. segienam
-C. segitiga
-D. segilima
+- **A.** segi empat
+- **B.** segi enam
+- **C.** segitiga
+- **D.** segi lima
 
-**Kunci: D.** Lima sisi dan lima titik sudut merupakan ciri segilima.
+**Kunci: D.** Bangun datar dengan lima sisi disebut segi lima.
 
-## 21. Mudah
+## 21. Mudah — ID 69500
 
-Sudut 75° termasuk jenis ...
+Untuk membuat sudut lebih sempit daripada pojok buku persegi panjang, berapa ukuran yang dapat dipilih?
 
-A. lurus
-B. siku-siku
-C. lancip
-D. tumpul
+- **A.** 90°
+- **B.** 120°
+- **C.** 75°
+- **D.** 180°
 
-**Kunci: C.** 75° kurang dari 90°, sehingga lancip.
+**Kunci: C.** 75° kurang dari sudut pojok buku, yaitu 90°.
 
-## 22. Mudah
+## 22. Mudah — ID 69502
 
-Sudut 150° lebih dari 90° dan kurang dari 180°. Jenisnya ialah ...
+Sudut di antara dua sinar yang berlawanan arah hendak ditandai pada gambar. Jenis sudut yang tepat ... .
 
-A. siku-siku
-B. lancip
-C. tumpul
-D. lurus
+- **A.** lancip
+- **B.** tumpul
+- **C.** lurus
+- **D.** siku-siku
 
-**Kunci: C.** Sudut tumpul berada di antara 90° dan 180°.
+**Kunci: C.** Sinar berlawanan pada satu garis membentuk sudut lurus 180°.
 
-## 23. Mudah
+## 23. Mudah — ID 69504
 
-Dua sudut siku-siku disatukan berdampingan tanpa tumpang tindih. Jumlahnya ...
+Dua sudut siku-siku pada satu titik disusun berdampingan tanpa tumpang tindih. Besar keseluruhannya ... .
 
-A. 120°
-B. 180°
-C. 360°
-D. 90°
+- **A.** 90°
+- **B.** 180°
+- **C.** 270°
+- **D.** 360°
 
-**Kunci: B.** Dua kali 90° sama dengan 180°.
+**Kunci: B.** 90°+90°=180°.
 
-## 24. Mudah
+## 24. Mudah — ID 69506
 
-Dua garis pada lembar transparan ditumpuk sehingga semua titiknya tepat berada pada garis yang sama. Hubungannya ...
+Dua garis pada lembar transparan ditumpuk hingga setiap titik garis pertama tepat berada pada garis kedua. Hubungan keduanya ... .
 
-A. berpotongan siku-siku
-B. berimpit
-C. sejajar dan berbeda
-D. berpotongan miring
+- **A.** sejajar tetapi berbeda
+- **B.** berimpit
+- **C.** tegak lurus
+- **D.** berpotongan pada satu titik saja
 
-**Kunci: B.** Garis berimpit menempati seluruh titik yang sama.
+**Kunci: B.** Garis yang memiliki seluruh titik sama disebut berimpit.
 
-## 25. Mudah
+## 25. Mudah — ID 69508
 
-Dua garis tegak lurus yang memanjang melewati titik potong membentuk berapa sudut siku-siku di titik itu?
+Dua garis lurus tegak lurus membagi daerah di sekeliling titik perpotongan. Berapa sudut siku-siku yang terbentuk?
 
-A. 4
-B. 3
-C. 2
-D. 1
+- **A.** 4
+- **B.** 1
+- **C.** 2
+- **D.** 3
 
-**Kunci: A.** Empat daerah sudut di sekitar titik potong masing-masing bersudut 90°.
+**Kunci: A.** Empat sudut di sekeliling titik perpotongan masing-masing 90°.
 
-## 26. Mudah
+## 26. Mudah — ID 69510
 
-Segienam sederhana memiliki berapa titik sudut?
+Enam potong garis lurus disambungkan menjadi segi enam sederhana, tanpa sisi berpotongan selain di ujung yang berdekatan. Berapa titik sudutnya?
 
-A. 6
-B. 4
-C. 5
-D. 8
+- **A.** 6
+- **B.** 4
+- **C.** 5
+- **D.** 8
 
-**Kunci: A.** Segienam memiliki enam sisi dan enam titik sudut.
+**Kunci: A.** Segi enam sederhana memiliki enam titik sudut.
 
-## 27. Mudah
+## 27. Mudah — ID 69512
 
-Bagian lurus suatu lintasan menunjukkan setengah putaran. Jika satu putaran 360°, setengah putaran ialah ...
+Untuk memutar anak panah dari arah kanan ke arah kiri, tepat setengah putaran diperlukan. Besarnya dalam derajat ialah ... .
 
-A. 720°
-B. 90°
-C. 180°
-D. 270°
+- **A.** 45°
+- **B.** 90°
+- **C.** 180°
+- **D.** 270°
 
 **Kunci: C.** Setengah dari 360° adalah 180°.
 
-## 28. Mudah
+## 28. Mudah — ID 69514
 
-Tiga putaran penuh berturut-turut berjumlah ...
+Cakram bergerak satu putaran penuh lalu setengah putaran lagi searah. Besar total geraknya ... .
 
-A. 1.260°
-B. 1.080°
-C. 720°
-D. 900°
+- **A.** 450°
+- **B.** 540°
+- **C.** 720°
+- **D.** 270°
 
-**Kunci: B.** Tiga kali 360° sama dengan 1.080°.
+**Kunci: B.** 360°+180°=540°.
 
-## 29. Mudah
+## 29. Mudah — ID 69516
 
-Tiga perempat putaran penuh sama dengan ...
+Sebuah kartu berputar 270° dalam satu arah. Putaran itu setara dengan ... .
 
-A. 180°
-B. 360°
-C. 90°
-D. 270°
+- **A.** seperempat putaran
+- **B.** setengah putaran
+- **C.** satu putaran penuh
+- **D.** tiga perempat putaran
 
-**Kunci: D.** Tiga bagian dari empat bagian 90° berjumlah 270°.
+**Kunci: D.** 270° merupakan tiga dari empat bagian 90° pada satu putaran penuh.
 
-## 30. Mudah
+## 30. Mudah — ID 69518
 
-Bangun sederhana dengan empat sisi lurus dan empat titik sudut termasuk kelompok ...
+Persegi, persegi panjang, dan jajargenjang semuanya dapat dimasukkan dalam kelompok ... .
 
-A. segilima
-B. segitiga
-C. segiempat
-D. lingkaran
+- **A.** segitiga
+- **B.** segi lima
+- **C.** segi empat
+- **D.** lingkaran
 
-**Kunci: C.** Kelompok segiempat memiliki empat sisi lurus.
+**Kunci: C.** Ketiganya memiliki empat sisi lurus.
 
-## 31. Sedang
+## 31. Sedang — ID 69520
 
-Sudut siku-siku dibagi dua. Satu bagian 25°. Besar bagian lain ialah ...
+Satu garis tambahan membagi pojok siku-siku menjadi dua bagian. Jika salah satu bagian 37°, bagian lainnya sebesar ... .
 
-A. 66°
-B. 75°
-C. 65°
-D. 64°
+- **A.** 47°
+- **B.** 63°
+- **C.** 53°
+- **D.** 127°
 
-**Kunci: C.** Kedua bagian berjumlah 90°, jadi sisanya 90°−25°=65°.
+**Kunci: C.** Kedua bagian berjumlah 90°, sehingga 90−37=53°.
 
-## 32. Sedang
+## 32. Sedang — ID 69522
 
-Dua sudut berdampingan membentuk garis lurus. Jika satu 55°, sudut yang lain ...
+Dua sudut bersebelahan pada garis lurus berjumlah 180°. Jika sudut P 68°, besarnya Q ... .
 
-A. 126°
-B. 125°
-C. 135°
-D. 124°
+- **A.** 102°
+- **B.** 112°
+- **C.** 122°
+- **D.** 22°
 
-**Kunci: B.** Jumlahnya 180°. Sudut lain 180°−55°=125°.
+**Kunci: B.** Q = 180−68=112°.
 
-## 33. Sedang
+## 33. Sedang — ID 69524
 
-Di sekeliling satu titik ada tiga sudut: 25°, 100°, dan satu belum diketahui. Sudut terakhir ialah ...
+Empat sinar membagi satu putaran dengan sudut berturut-turut 75°, 95°, 110°, dan x. Tentukan x.
 
-A. 236°
-B. 245°
-C. 235°
-D. 234°
+- **A.** 70°
+- **B.** 90°
+- **C.** 80°
+- **D.** 100°
 
-**Kunci: C.** Satu putaran penuh 360°. Sisanya 360°−25°−100°=235°.
+**Kunci: C.** Satu putaran 360°. Jumlah diketahui 280°, sehingga x=80°.
 
-## 34. Sedang
+## 34. Sedang — ID 69526
 
-Sebuah penunjuk diputar searah jarum jam 90°, lalu 25° lagi. Besar seluruh putarannya ialah ...
+Penunjuk diputar searah jarum jam 140°, lalu dikembalikan berlawanan arah sebesar 55°. Sudut perpindahan akhirnya dari arah awal adalah ... .
 
-A. 115°
-B. 125°
-C. 114°
-D. 116°
+- **A.** 85° searah jarum jam
+- **B.** 195° searah jarum jam
+- **C.** 85° berlawanan arah jarum jam
+- **D.** 55° searah jarum jam
 
-**Kunci: A.** Putaran searah dijumlahkan: 90°+25°=115°.
+**Kunci: A.** Perubahan arah bersih 140−55=85° searah jarum jam.
 
-## 35. Sedang
+## 35. Sedang — ID 69528
 
-Tiga garis a, b, c berbeda pada bidang datar. a sejajar b dan c tegak lurus a. Hubungan c dengan b ialah ...
+Garis a dan b pada satu bidang berbeda tetapi sejajar. Garis c memotong a tepat 90°. Sudut c terhadap b pada perpotongannya ... .
 
-A. sejajar
-B. tidak mungkin berpotongan
-C. berimpit
-D. tegak lurus
+- **A.** 45°
+- **B.** 180°
+- **C.** tidak ada perpotongan
+- **D.** 90°
 
-**Kunci: D.** Garis yang tegak lurus salah satu dari dua garis sejajar juga tegak lurus garis lainnya.
+**Kunci: D.** Garis yang tegak lurus salah satu dari dua garis sejajar juga tegak lurus garis lain.
 
-## 36. Sedang
+## 36. Sedang — ID 69530
 
-Segiempat mempunyai empat sisi sama panjang dan empat sudut siku-siku. Namanya ...
+Empat ruas garis sama panjang dirangkai menjadi segi empat tanpa perpotongan. Rangka itu baru pasti merupakan persegi jika syarat tambahan berikut dipenuhi: ... .
 
-A. persegi
-B. segitiga
-C. lingkaran
-D. persegi panjang dengan panjang dan lebar berbeda
+- **A.** satu sudutnya 90°
+- **B.** tidak ada sudut 90°
+- **C.** memiliki dua sisi berhadapan tidak sejajar
+- **D.** hanya memiliki dua titik sudut
 
-**Kunci: A.** Empat sisi sama serta empat siku-siku merupakan ciri persegi.
+**Kunci: A.** Segi empat sederhana bersisi sama adalah belah ketupat. Satu sudut siku-siku memastikan semua sudutnya siku-siku, yaitu persegi.
 
-## 37. Sedang
+## 37. Sedang — ID 69532
 
-Jumlah sudut dalam segitiga adalah 180°. Pada segitiga, dua sudutnya 25° dan 45°. Sudut ketiganya ...
+Jumlah sudut dalam segitiga adalah 180°. Dua sudutnya 36° dan 84°. Berapa sudut ketiga?
 
-A. 120°
-B. 109°
-C. 110°
-D. 111°
+- **A.** 50°
+- **B.** 70°
+- **C.** 60°
+- **D.** 96°
 
-**Kunci: C.** Kurangi 180° dengan dua sudut yang diketahui: 180°−25°−45°=110°.
+**Kunci: C.** 180−36−84=60°.
 
-## 38. Sedang
+## 38. Sedang — ID 69534
 
-Satu sudut bangun bersisi 3 dipotong lurus. Potongan memotong dua sisi yang bertemu pada sudut itu, tidak melalui sudut lain, dan hanya bagian utama yang dihitung. Berapa sisi bagian utama sekarang?
+Satu pojok kertas berbentuk persegi panjang dipotong lurus sehingga membuang tepat satu titik sudut, memotong dua sisi berdekatan, dan tidak mengenai pojok lain. Berapa sisi lurus bagian utama?
 
-A. 3
-B. 14
-C. 5
-D. 4
+- **A.** 4
+- **B.** 6
+- **C.** 7
+- **D.** 5
 
-**Kunci: D.** Satu sudut lama hilang dan dua titik sudut baru muncul. Jumlah sisi bertambah satu: 3+1=4.
+**Kunci: D.** Satu pojok lama hilang, dua pojok baru timbul. Banyak sisi bertambah dari empat menjadi lima.
 
-## 39. Sedang
+## 39. Sedang — ID 69536
 
-Pada busur derajat yang sama, sisi pertama tepat di tanda 25° dan sisi kedua di tanda 105°. Sudut kecil di antaranya ialah ...
+Pada skala busur derajat yang sama, dua sinar terbaca di 18° dan 95°. Berapa besar sudut kecil di antara sinar?
 
-A. 79°
-B. 81°
-C. 90°
-D. 80°
+- **A.** 87°
+- **B.** 113°
+- **C.** 67°
+- **D.** 77°
 
-**Kunci: D.** Besar sudut merupakan selisih bacaan pada skala yang sama: 105°−25°=80°.
+**Kunci: D.** Selisih pembacaan adalah 95−18=77°.
 
-## 40. Sedang
+## 40. Sedang — ID 69538
 
-Sudut P besarnya 25°. Sudut Q lebih besar 90° daripada P. Jenis Q ialah ...
+Sudut A sebesar 52°. Sudut B lebih besar 48° daripada A. Jenis B adalah ... .
 
-A. tumpul
-B. lurus
-C. siku-siku
-D. lancip
+- **A.** tumpul
+- **B.** lancip
+- **C.** siku-siku
+- **D.** lurus
 
-**Kunci: A.** Q=115°, berada di atas 90° dan di bawah 180°.
+**Kunci: A.** B=52+48=100°, di antara 90° dan 180°.
 
-## 41. Sedang
+## 41. Sedang — ID 69540
 
-Sudut siku-siku dibagi dua. Satu bagian 40°. Besar bagian lain ialah ...
+Sebuah sudut 120° dibagi menjadi tiga sudut sama besar. Besar dua bagian jika digabungkan ialah ... .
 
-A. 49°
-B. 60°
-C. 51°
-D. 50°
+- **A.** 40°
+- **B.** 90°
+- **C.** 60°
+- **D.** 80°
 
-**Kunci: D.** Kedua bagian berjumlah 90°, jadi sisanya 90°−40°=50°.
+**Kunci: D.** Setiap bagian 40°; dua bagian 80°.
 
-## 42. Sedang
+## 42. Sedang — ID 69542
 
-Dua sudut berdampingan membentuk garis lurus. Jika satu 70°, sudut yang lain ...
+Sinar OA dan OC berlawanan arah. Di antara keduanya, sinar OB membentuk sudut AOB 47°. Berapa besar BOC jika keduanya mengisi satu sudut lurus?
 
-A. 120°
-B. 109°
-C. 111°
-D. 110°
+- **A.** 43°
+- **B.** 127°
+- **C.** 143°
+- **D.** 133°
 
-**Kunci: D.** Jumlahnya 180°. Sudut lain 180°−70°=110°.
+**Kunci: D.** AOB dan BOC bersama-sama 180°, sehingga 180−47=133°.
 
-## 43. Sedang
+## 43. Sedang — ID 69544
 
-Di sekeliling satu titik ada tiga sudut: 40°, 100°, dan satu belum diketahui. Sudut terakhir ialah ...
+Sebuah penunjuk berputar 90°, lalu 135°, semuanya searah. Berapa derajat lagi diperlukan agar menyelesaikan satu putaran penuh?
 
-A. 219°
-B. 230°
-C. 220°
-D. 221°
+- **A.** 45°
+- **B.** 90°
+- **C.** 135°
+- **D.** 225°
 
-**Kunci: C.** Satu putaran penuh 360°. Sisanya 360°−40°−100°=220°.
+**Kunci: C.** Sudah ditempuh 225°, sehingga sisa 360−225=135°.
 
-## 44. Sedang
+## 44. Sedang — ID 69546
 
-Sebuah penunjuk diputar searah jarum jam 90°, lalu 40° lagi. Besar seluruh putarannya ialah ...
+Roda gambar diputar seperempat putaran, kemudian setengah putaran pada arah yang sama. Sudut total ialah ... .
 
-A. 131°
-B. 129°
-C. 130°
-D. 140°
+- **A.** 180°
+- **B.** 90°
+- **C.** 270°
+- **D.** 360°
 
-**Kunci: C.** Putaran searah dijumlahkan: 90°+40°=130°.
+**Kunci: C.** Seperempat 90°, setengah 180°, sehingga total 270°.
 
-## 45. Sedang
+## 45. Sedang — ID 69548
 
-Tiga garis a, b, c berbeda pada bidang datar. a sejajar b dan b sejajar c. Hubungan a dengan c ialah ...
+Tiga garis berbeda a, b, c berada di satu bidang. Garis a sejajar b; b sejajar c. Hubungan a dan c yang benar ... .
 
-A. pasti berpotongan miring
-B. tegak lurus
-C. sejajar
-D. berimpit
+- **A.** tegak lurus
+- **B.** berimpit
+- **C.** sejajar
+- **D.** pasti berpotongan
 
-**Kunci: C.** Garis-garis sebidang yang sejajar dengan garis sama memiliki arah sejajar.
+**Kunci: C.** Jika keduanya sejajar garis b, arah a dan c sama. Karena berbeda, keduanya sejajar bukan berimpit.
 
-## 46. Sedang
+## 46. Sedang — ID 69550
 
-Segiempat memiliki dua pasang sisi berhadapan sama panjang dan empat sudut siku-siku. Dua sisi yang berdekatan berbeda panjang. Bangun itu ...
+Segi empat mempunyai empat sudut siku-siku; dua sisi berdekatan panjangnya 7 cm dan 4 cm. Bangun yang tepat adalah ... .
 
-A. segitiga sama sisi
-B. lingkaran
-C. persegi
-D. persegi panjang yang bukan persegi
+- **A.** persegi
+- **B.** belah ketupat bukan persegi
+- **C.** trapesium dengan tepat satu pasang sisi sejajar
+- **D.** persegi panjang bukan persegi
 
-**Kunci: D.** Empat siku-siku dan sisi berdekatan berbeda panjang menunjukkan persegi panjang bukan persegi.
+**Kunci: D.** Empat sudut siku-siku menandakan persegi panjang; dua sisi berdekatan berbeda panjang sehingga bukan persegi.
 
-## 47. Sedang
+## 47. Sedang — ID 69552
 
-Jumlah sudut dalam segitiga adalah 180°. Pada segitiga, dua sudutnya 40° dan 60°. Sudut ketiganya ...
+Segitiga memiliki dua sudut 45° dan 45°. Jumlah tiga sudutnya 180°. Jenis segitiga berdasarkan sudut terbesarnya ialah ... .
 
-A. 80°
-B. 79°
-C. 81°
-D. 90°
+- **A.** segitiga siku-siku
+- **B.** segitiga lancip
+- **C.** segitiga tumpul
+- **D.** segitiga tanpa sudut siku-siku
 
-**Kunci: A.** Kurangi 180° dengan dua sudut yang diketahui: 180°−40°−60°=80°.
+**Kunci: A.** Sudut ketiga 180−90=90°, jadi segitiga siku-siku.
 
-## 48. Sedang
+## 48. Sedang — ID 69554
 
-Satu sudut bangun bersisi 4 dipotong lurus. Potongan memotong dua sisi yang bertemu pada sudut itu, tidak melalui sudut lain, dan hanya bagian utama yang dihitung. Berapa sisi bagian utama sekarang?
+Kertas segi lima cembung dipotong di satu pojok dengan garis yang memotong dua sisi berdekatan dan tidak melalui pojok lain. Bagian utama menjadi segi ... .
 
-A. 15
-B. 5
-C. 4
-D. 6
+- **A.** empat
+- **B.** enam
+- **C.** lima
+- **D.** tujuh
 
-**Kunci: B.** Satu sudut lama hilang dan dua titik sudut baru muncul. Jumlah sisi bertambah satu: 4+1=5.
+**Kunci: B.** Satu sudut digantikan dua sudut baru, sehingga jumlah sisi bertambah satu menjadi enam.
 
-## 49. Sedang
+## 49. Sedang — ID 69556
 
-Pada busur derajat yang sama, sisi pertama tepat di tanda 40° dan sisi kedua di tanda 120°. Sudut kecil di antaranya ialah ...
+Tiga sinar dari titik O terbaca pada skala busur derajat yang sama: A di 20°, B di 65°, C di 130°. Besar sudut AOC ialah ... .
 
-A. 80°
-B. 81°
-C. 90°
-D. 79°
+- **A.** 110°
+- **B.** 45°
+- **C.** 65°
+- **D.** 150°
 
-**Kunci: A.** Besar sudut merupakan selisih bacaan pada skala yang sama: 120°−40°=80°.
+**Kunci: A.** AOC merupakan selisih 130−20=110°.
 
-## 50. Sedang
+## 50. Sedang — ID 69558
 
-Sudut P besarnya 40°. Sudut Q lebih besar 90° daripada P. Jenis Q ialah ...
+Sudut P sebesar 148°. Sudut Q lebih kecil 60° dari P. Jenis Q ialah ... .
 
-A. lurus
-B. siku-siku
-C. tumpul
-D. lancip
+- **A.** siku-siku
+- **B.** tumpul
+- **C.** lancip
+- **D.** lurus
 
-**Kunci: C.** Q=130°, berada di atas 90° dan di bawah 180°.
+**Kunci: C.** Q=148−60=88°, kurang dari 90°.
 
-## 51. Sedang
+## 51. Sedang — ID 69560
 
-Sudut siku-siku dibagi dua. Satu bagian 65°. Besar bagian lain ialah ...
+Sudut 90° dibagi dua. Salah satu bagian dua kali bagian lain. Berapa besar bagian terkecil?
 
-A. 26°
-B. 25°
-C. 24°
-D. 35°
+- **A.** 45°
+- **B.** 30°
+- **C.** 20°
+- **D.** 60°
 
-**Kunci: B.** Kedua bagian berjumlah 90°, jadi sisanya 90°−65°=25°.
+**Kunci: B.** Tiga bagian sama berjumlah 90°, sehingga satu bagian 30°.
 
-## 52. Sedang
+## 52. Sedang — ID 69562
 
-Dua sudut berdampingan membentuk garis lurus. Jika satu 95°, sudut yang lain ...
+Sudut A dan B membentuk sudut lurus dan A adalah tiga kali B. Besar A adalah ... .
 
-A. 95°
-B. 84°
-C. 86°
-D. 85°
+- **A.** 45°
+- **B.** 120°
+- **C.** 90°
+- **D.** 135°
 
-**Kunci: D.** Jumlahnya 180°. Sudut lain 180°−95°=85°.
+**Kunci: D.** Empat bagian sama berjumlah 180°, sehingga B=45°, A=135°.
 
-## 53. Sedang
+## 53. Sedang — ID 69564
 
-Di sekeliling satu titik ada tiga sudut: 65°, 100°, dan satu belum diketahui. Sudut terakhir ialah ...
+Pada satu titik terdapat tiga sudut berurutan, 95°, 125°, dan x. Berapa x jika ketiganya mengisi satu putaran?
 
-A. 195°
-B. 194°
-C. 205°
-D. 196°
+- **A.** 140°
+- **B.** 130°
+- **C.** 150°
+- **D.** 220°
 
-**Kunci: A.** Satu putaran penuh 360°. Sisanya 360°−65°−100°=195°.
+**Kunci: A.** 360−95−125=140°.
 
-## 54. Sedang
+## 54. Sedang — ID 69566
 
-Sebuah penunjuk diputar searah jarum jam 90°, lalu 65° lagi. Besar seluruh putarannya ialah ...
+Panah mulai mengarah timur. Setelah diputar searah jarum jam 90° lalu 180° pada bidang datar, arah akhirnya ... .
 
-A. 154°
-B. 155°
-C. 165°
-D. 156°
+- **A.** selatan
+- **B.** utara
+- **C.** barat
+- **D.** timur
 
-**Kunci: B.** Putaran searah dijumlahkan: 90°+65°=155°.
+**Kunci: B.** Timur diputar 90° searah menjadi selatan; tambahan 180° membalik ke utara.
 
-## 55. Sedang
+## 55. Sedang — ID 69568
 
-Tiga garis a, b, c berbeda pada bidang datar. a dan c sama-sama tegak lurus b. Hubungan a dengan c ialah ...
+Garis a dan c berbeda, masing-masing tegak lurus garis b pada bidang yang sama. Apakah a dan c saling berpotongan?
 
-A. berimpit
-B. pasti berpotongan miring
-C. tegak lurus
-D. sejajar
+- **A.** ya; selalu membentuk siku-siku
+- **B.** ya; pasti membentuk 45°
+- **C.** tidak; keduanya berimpit
+- **D.** tidak; keduanya sejajar
 
-**Kunci: D.** Dua garis berbeda sebidang yang tegak lurus garis sama saling sejajar.
+**Kunci: D.** Dua garis berbeda sebidang yang sama-sama tegak lurus satu garis saling sejajar.
 
-## 56. Sedang
+## 56. Sedang — ID 69570
 
-Segiempat memiliki tepat satu pasang sisi sejajar, sedangkan dua sisi lain tidak sejajar. Bangun itu ...
+Dalam soal ini trapesium didefinisikan mempunyai tepat satu pasang sisi sejajar. Bangun manakah yang tidak memenuhi definisi tersebut?
 
-A. persegi panjang
-B. trapesium
-C. persegi
-D. jajargenjang
+- **A.** segi empat dengan satu pasang sisi sejajar dan sisi lain tidak sejajar
+- **B.** jajargenjang dengan dua pasang sisi sejajar
+- **C.** trapesium sama kaki dengan tepat satu pasang sisi sejajar
+- **D.** trapesium siku-siku dengan tepat satu pasang sisi sejajar
 
-**Kunci: B.** Tepat satu pasang sisi sejajar merupakan ciri trapesium pada pengelompokan ini.
+**Kunci: B.** Jajargenjang mempunyai dua pasang sisi sejajar, sehingga tidak memenuhi definisi tepat satu.
 
-## 57. Sedang
+## 57. Sedang — ID 69572
 
-Jumlah sudut dalam segitiga adalah 180°. Pada segitiga, dua sudutnya 65° dan 85°. Sudut ketiganya ...
+Jumlah ketiga sudut segitiga 180°. Manakah tiga sudut yang dapat membentuk segitiga?
 
-A. 31°
-B. 30°
-C. 29°
-D. 40°
+- **A.** 30°, 50°, 90°
+- **B.** 40°, 60°, 80°
+- **C.** 50°, 60°, 80°
+- **D.** 45°, 55°, 90°
 
-**Kunci: B.** Kurangi 180° dengan dua sudut yang diketahui: 180°−65°−85°=30°.
+**Kunci: B.** 40+60+80=180, sementara jumlah tiga pilihan lain berturut-turut 170°,190°,190°.
 
-## 58. Sedang
+## 58. Sedang — ID 69574
 
-Satu sudut bangun bersisi 5 dipotong lurus. Potongan memotong dua sisi yang bertemu pada sudut itu, tidak melalui sudut lain, dan hanya bagian utama yang dihitung. Berapa sisi bagian utama sekarang?
+Dua persegi sama ukuran disambung tepat pada satu sisi penuh. Jika garis sambungan di dalam tidak dihitung dan dua ruas segaris pada tepi dianggap satu sisi, bentuk luar mempunyai berapa sisi?
 
-A. 6
-B. 7
-C. 16
-D. 5
+- **A.** 4
+- **B.** 6
+- **C.** 7
+- **D.** 8
 
-**Kunci: A.** Satu sudut lama hilang dan dua titik sudut baru muncul. Jumlah sisi bertambah satu: 5+1=6.
+**Kunci: A.** Dua persegi berdampingan membentuk persegi panjang; pada tepinya ada empat sisi lurus.
 
-## 59. Sedang
+## 59. Sedang — ID 69576
 
-Pada busur derajat yang sama, sisi pertama tepat di tanda 65° dan sisi kedua di tanda 145°. Sudut kecil di antaranya ialah ...
+Pada skala sama, sinar OA di 28° dan OB di 118°. Hubungan kedua sinar pada sudut kecilnya ... .
 
-A. 80°
-B. 90°
-C. 79°
-D. 81°
+- **A.** tegak lurus
+- **B.** berlawanan arah
+- **C.** membentuk 60°
+- **D.** membentuk 120°
 
-**Kunci: A.** Besar sudut merupakan selisih bacaan pada skala yang sama: 145°−65°=80°.
+**Kunci: A.** 118−28=90°, sehingga kedua sinar membentuk sudut siku-siku.
 
-## 60. Sedang
+## 60. Sedang — ID 69578
 
-Sudut P besarnya 65°. Sudut Q lebih besar 90° daripada P. Jenis Q ialah ...
+Sudut P 73°, sudut Q 19° lebih besar daripada P. Berapa derajat Q perlu diperkecil agar menjadi siku-siku?
 
-A. tumpul
-B. lurus
-C. lancip
-D. siku-siku
+- **A.** 2°
+- **B.** 17°
+- **C.** 19°
+- **D.** 8°
 
-**Kunci: A.** Q=155°, berada di atas 90° dan di bawah 180°.
+**Kunci: A.** Q=92°. Untuk menjadi 90°, perlu dikurangi 2°.
 
-## 61. Sulit
+## 61. Sulit — ID 69580
 
-Tiga sudut berurutan mengisi satu sudut lurus. Besarnya berturut-turut 1, 2, dan 3 kali satu sudut kecil yang sama. Besar sudut terkecil ialah ...
+Tiga sudut berdampingan mengisi satu sudut lurus. Sudut kedua 20° lebih besar dari yang pertama; sudut ketiga dua kali sudut kedua. Berapa besar sudut ketiga?
 
-A. 30°
-B. 40°
-C. 31°
-D. 29°
+- **A.** 100°
+- **B.** 80°
+- **C.** 90°
+- **D.** 120°
 
-**Kunci: A.** Jumlah satuan sudut 6 bagian setara 180°. Satu bagian 180°÷6=30°.
+**Kunci: A.** Jika pertama x, kedua x+20, ketiga 2x+40. Jumlah 4x+60=180, sehingga x=30 dan ketiga 100°.
 
-## 62. Sulit
+## 62. Sulit — ID 69582
 
-Di sekitar satu titik terdapat 4 sudut. Satu sudut 40° lebih besar daripada setiap sudut lain, sedangkan sudut lain sama besar. Besar sudut terbesar ialah ...
+Lima sudut di sekitar satu titik terdiri atas tiga sudut sama besar dan dua sudut lain yang masing-masing 30° lebih besar. Berapa selisih jumlah kedua sudut besar dengan jumlah ketiga sudut kecil?
 
-A. 119°
-B. 130°
-C. 121°
-D. 120°
+- **A.** 30°
+- **B.** 60°
+- **C.** 90°
+- **D.** 0°
 
-**Kunci: D.** Kurangi kelebihan 40° dari 360°, lalu bagi 4: sudut dasar 80°. Sudut terbesar 80+40=120°.
+**Kunci: D.** Misalkan sudut kecil x. Jumlah 5x+60=360, x=60. Dua sudut besar 2×90=180°, tiga sudut kecil 3×60=180°, selisih nol.
 
-## 63. Sulit
+## 63. Sulit — ID 69584
 
-Satu sudut siku-siku dibagi tiga. Bagian kedua 10° lebih besar dari pertama. Bagian ketiga dua kali bagian pertama ditambah 20°. Besar bagian ketiga ialah ...
+Sudut siku-siku dibagi menjadi tiga sudut berbeda. Yang tengah 10° lebih besar daripada yang pertama; yang terakhir dua kali yang pertama. Tentukan sudut terbesar.
 
-A. 49°
-B. 50°
-C. 60°
-D. 51°
+- **A.** 30°
+- **B.** 40°
+- **C.** 35°
+- **D.** 45°
 
-**Kunci: B.** Kurangi tambahan 10+20=30° dari 90°. Sisa 60° setara empat bagian pertama, sehingga bagian pertama 15°. Bagian ketiga 50°.
+**Kunci: B.** Jumlah x+(x+10)+2x=90 memberi x=20°. Ketiga sudut 20°,30°,40°; terbesar 40°.
 
-## 64. Sulit
+## 64. Sulit — ID 69586
 
 
 
 ![Ilustrasi soal](gambar/muka-jam.png)
 
+ Dua angka berbeda dipilih. Jumlahnya 14; sudut kecil antara dua sinar dari pusat ke angka tersebut harus lebih dari 90° dan tidak lebih dari 150°. Berapa pasangan yang memenuhi tanpa membedakan urutan?
 
-Dua angka berbeda pada muka jam dipilih. Jumlah angka yang dipilih 13, dan dua sinar dari pusat ke kedua angka membentuk sudut kecil tumpul. Pasangan terbalik dihitung sama. Ada berapa pasangan?
+- **A.** 2
+- **B.** 0
+- **C.** 1
+- **D.** 3
 
-A. 2
-B. 1
-C. 3
-D. 12
+**Kunci: A.** Pasangan angka berjumlah 14: 2–12 (jarak kecil dua selang,60°), 3–11 (empat selang,120°), 4–10 (enam selang,180°), 5–9 (empat selang,120°), 6–8 (dua,60°). Dua pasangan, 3–11 dan 5–9, memenuhi.
 
-**Kunci: A.** Satu selang angka jam bernilai 30°. Periksa pasangan berjumlah 13 dan sudut kecilnya harus lebih dari 90° tetapi kurang dari 180°. Pasangan sah (3, 10), (4, 9), berjumlah 2.
+## 65. Sulit — ID 69588
 
-## 65. Sulit
+Kertas segi enam cembung dipotong pada dua pojok asli yang tidak berdekatan. Setiap pemotongan lurus hanya menghilangkan pojok yang dimaksud, menghasilkan dua pojok baru, dan tidak mengenai potongan lain. Setelah itu satu pojok baru juga dipotong dengan cara yang sama. Berapa sisi bagian utama?
 
-Sebuah persegi dipotong pada 2 sudut yang berbeda. Setiap potongan lurus hanya membuang sudut itu, memotong dua sisi berdekatan, dan tidak memotong hasil potongan lain. Berapa sisi bagian utama?
+- **A.** 7
+- **B.** 8
+- **C.** 10
+- **D.** 9
 
-A. 7
-B. 5
-C. 16
-D. 6
+**Kunci: D.** Masing-masing dari tiga pemotongan menghilangkan satu titik sudut dan membentuk dua titik baru, sehingga sisi bertambah satu. Enam menjadi sembilan.
 
-**Kunci: D.** Setiap sudut terpotong menambah satu sisi pada bagian utama. Jadi 4+2=6.
+## 66. Sulit — ID 69590
 
-## 66. Sulit
+Panah dimulai dari utara, berputar searah jarum jam 135°, lalu berlawanan arah 225°, kemudian searah 90°. Tanpa memutar berlawanan lagi, berapa tambahan sudut terkecil agar menghadap timur?
 
-Penunjuk diputar searah jarum jam berturut-turut 90°, 180°, 90°. Berapa derajat tambahan terkecil searah jarum jam agar kembali ke arah awal?
+- **A.** 0°
+- **B.** 180°
+- **C.** 270°
+- **D.** 90°
 
-A. 20°
-B. 10°
-C. 1°
-D. 0°
+**Kunci: D.** Gerak bersih 135−225+90=0°, sehingga kembali utara. Untuk timur perlu 90° searah jarum jam.
 
-**Kunci: D.** Total putaran 360°. Setelah mengabaikan putaran penuh 360°, sisa arah 0°. Tambahan terkecil 0° mengembalikan arah awal.
-
-## 67. Sulit
+## 67. Sulit — ID 69592
 
 
 
 ![Ilustrasi soal](gambar/kisi-4x2.png)
 
+ Berapa persegi panjang yang sisi-sisinya mengikuti garis kisi dan memanjang dari tepi kiri hingga tepi kanan, tetapi bukan seluruh kisi? Persegi ikut dihitung jika memenuhi.
 
-Kisi terdiri atas 4 kolom dan 2 baris petak persegi. Semua garis kisi lengkap. Ada berapa persegi panjang yang sisi-sisinya mengikuti garis kisi? Persegi ikut dihitung.
+- **A.** 3
+- **B.** 4
+- **C.** 6
+- **D.** 2
 
-A. 29
-B. 40
-C. 31
-D. 30
+**Kunci: D.** Untuk lebar empat kolom penuh, pilih dua dari tiga garis mendatar. Ada tiga pilihan tinggi: baris atas, baris bawah, atau keduanya. Seluruh kisi dikecualikan, tersisa dua.
 
-**Kunci: D.** Ada 5 garis tegak, pilih dua dengan 10 cara. Ada 3 garis mendatar, pilih dua dengan 3 cara. Tiap pasangan membentuk satu persegi panjang, total 30.
+## 68. Sulit — ID 69594
 
-## 68. Sulit
+Sinar dari titik O berarah 0°, 30°, 60°, 90°, 120°, 150°, dan 180°. Berapa pasangan sinar berbeda yang sudut kecilnya bukan lancip dan bukan lurus? Urutan pasangan tidak dibedakan.
 
-Dari satu titik dibuat sinar berarah 0°, 30°, 60°, 90°, 120°, 150°, 180°. Ada berapa pasangan sinar yang membentuk sudut lancip?
+- **A.** 6
+- **B.** 10
+- **C.** 9
+- **D.** 11
 
-A. 12
-B. 21
-C. 11
-D. 10
+**Kunci: C.** Selisih yang diperbolehkan 90°, 120°, 150°, masing-masing memberi 4,3,2 pasangan. Total sembilan.
 
-**Kunci: C.** Sudut lancip kurang dari 90°. Untuk selisih 30°, 60° jumlah pasangannya 6, 5. Total 11.
+## 69. Sulit — ID 69596
 
-## 69. Sulit
+Lima titik A, B, C, D, E berurutan pada satu garis dasar. Di luar garis itu ada puncak P yang dihubungkan ke semua titik dasar. Semua ruas di sepanjang garis dasar tersedia. Berapa segitiga berpuncak P yang alasnya melalui C, tetapi C bukan titik ujung alas?
 
-Ada 4 titik berbeda pada satu garis lurus dan satu titik puncak di luar garis. Puncak dihubungkan ke setiap titik pada garis. Ada berapa segitiga dengan puncak itu dan dua titik pada garis sebagai sudut lainnya?
+- **A.** 4
+- **B.** 3
+- **C.** 6
+- **D.** 8
 
-A. 6
-B. 5
-C. 16
-D. 7
+**Kunci: A.** Alas harus memilih satu ujung dari A/B dan satu dari D/E. Ada 2×2=4 pasangan.
 
-**Kunci: A.** Pilih dua dari 4 titik dasar. Hitung pasangan tanpa mengulang urutan: 6 pasangan. Tiap pasangan bersama puncak membentuk satu segitiga.
+## 70. Sulit — ID 69598
 
-## 70. Sulit
+Sudut A sebuah segitiga dua kali B. Sudut C lebih besar 20° daripada B. Jumlah sudut segitiga 180°. Berapakah sudut terbesar?
 
-Jumlah sudut segitiga 180°. Dua sudutnya sama besar, sedangkan sudut ketiga 30° lebih besar dari salah satunya. Sudut terbesar ialah ...
+- **A.** 60°
+- **B.** 80°
+- **C.** 70°
+- **D.** 90°
 
-A. 81°
-B. 80°
-C. 90°
-D. 79°
+**Kunci: B.** Misalkan B=x. A=2x, C=x+20. Jumlah 4x+20=180 sehingga x=40. A=80, B=40, C=60; terbesar 80°.
 
-**Kunci: B.** Kurangi kelebihan 30° dari 180° menjadi 150°. Tiga bagian sama masing-masing 50°. Sudut terbesar 80°.
+## 71. Sulit — ID 69600
 
-## 71. Sulit
+Dua garis berpotongan. Selisih sudut besar dan kecil di perpotongan itu 70°. Berapa jumlah dua sudut lancip yang saling berhadapan?
 
-Dua garis lurus berpotongan. Satu sudut dua kali sudut yang berdampingan ditambah 30°. Besar selisih kedua sudut itu ialah ...
+- **A.** 70°
+- **B.** 125°
+- **C.** 140°
+- **D.** 110°
 
-A. 79°
-B. 81°
-C. 90°
-D. 80°
+**Kunci: D.** Besar dan kecil berdampingan, jumlah 180°. Sudut kecil (180−70)/2=55°. Dua sudut kecil berhadapan sama besar, sehingga jumlah 110°.
 
-**Kunci: D.** Dua sudut berdampingan berjumlah 180°. Kurangi 30°, lalu bagi tiga: sudut kecil 50°. Sudut besar 130°. Selisih 80°.
-
-## 72. Sulit
+## 72. Sulit — ID 69602
 
 
 
 ![Ilustrasi soal](gambar/kisi-4x3.png)
 
+ Pada kisi lengkap ini, berapa persegi yang mempunyai luas lebih dari satu petak dan sisinya mengikuti garis kisi?
 
-Kisi lengkap memiliki 4 kolom dan 3 baris petak satuan. Ada berapa persegi dari semua ukuran yang sisi-sisinya mengikuti garis kisi?
+- **A.** 6
+- **B.** 9
+- **C.** 10
+- **D.** 8
 
-A. 21
-B. 19
-C. 30
-D. 20
+**Kunci: D.** Persegi bersisi 2 petak ada (4−2+1)(3−2+1)=6. Bersisi 3 petak ada 2. Total delapan.
 
-**Kunci: D.** Jumlah persegi menurut panjang sisi 1,2,... petak adalah 12, 6, 2. Total 20.
+## 73. Sulit — ID 69604
 
-## 73. Sulit
+Delapan sinar berjarak sama membentuk satu putaran. Tiga sinar berurutan dihapus, menyisakan lima sinar berurutan dengan jarak 45° antara tetangga. Berapa pasangan sinar sisa yang sudut kecilnya tumpul?
 
-Dari satu titik dibuat 8 sinar dengan jarak sudut sama besar mengelilingi satu putaran. Ada berapa pasangan sinar yang sudut kecilnya tumpul? Pasangan terbalik dihitung sama.
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-A. 9
-B. 18
-C. 8
-D. 7
+**Kunci: C.** Sudut tumpul hanya 135°, yaitu jarak tiga selang. Lima sinar berurutan memberi dua pasangan berjarak tiga selang, pasangan berjarak empat membentuk 180°.
 
-**Kunci: C.** Satu selang 45°. Dari tiap sinar ada 2 pasangan arah yang memberi sudut kecil antara 90° dan 180°. Hitungan 8×2 dibagi dua karena setiap pasangan terulang; hasil 8.
+## 74. Sulit — ID 69606
 
-## 74. Sulit
+Ada enam garis berbeda pada satu bidang. Tiga garis saling sejajar, tiga lainnya saling sejajar dalam arah berbeda. Seluruh garis kelompok kedua memotong kelompok pertama. Berapa titik potong yang muncul jika hanya perpotongan garis berbeda dihitung?
 
-Ada 4 garis berbeda pada bidang datar. Setiap pasangan garis berpotongan dan tidak ada tiga garis melalui titik yang sama. Ada berapa titik potong?
+- **A.** 6
+- **B.** 12
+- **C.** 15
+- **D.** 9
 
-A. 16
-B. 5
-C. 7
-D. 6
+**Kunci: D.** Tidak ada perpotongan dalam kelompok masing-masing. Setiap kombinasi satu dari tiga garis pertama dan satu dari tiga garis kedua memberi titik berbeda, total 3×3=9.
 
-**Kunci: D.** Setiap pasangan menyumbang satu titik yang berbeda. Banyak pasangan ialah 3 + 2 + 1 = 6.
+## 75. Sulit — ID 69608
 
-## 75. Sulit
+Empat garis mendatar dipotong lima garis tegak, semuanya garis penuh dan saling tegak lurus antarkelompok. Kemudian satu garis mendatar dan dua tegak dihapus. Berapa sudut siku-siku di semua titik potong yang tersisa jika setiap titik memiliki empat sudut terpisah?
 
-3 garis mendatar berbeda dipotong 4 garis tegak berbeda yang tegak lurus. Semua garis memanjang penuh. Jika empat sudut siku-siku di tiap titik potong dihitung terpisah, berapa jumlahnya?
+- **A.** 36
+- **B.** 24
+- **C.** 48
+- **D.** 60
 
-A. 48
-B. 47
-C. 49
-D. 58
+**Kunci: A.** Tersisa tiga garis mendatar dan tiga tegak: 9 titik potong. Setiap titik memberi empat sudut, jumlah 36.
 
-**Kunci: A.** Ada 3×4=12 titik potong. Masing-masing memiliki empat sudut siku-siku; total 48.
+## 76. Sulit — ID 69610
 
-## 76. Sulit
+Dua sudut A dan B bersama-sama membentuk 150°. Jika A diperbesar 15° dan B diperkecil 15°, keduanya menjadi sama. Berapa sudut B semula?
 
-Sudut 150° dibagi dua. Bagian pertama 30° lebih kecil daripada kedua. Besar bagian kedua ialah ...
+- **A.** 90°
+- **B.** 75°
+- **C.** 60°
+- **D.** 105°
 
-A. 90°
-B. 91°
-C. 100°
-D. 89°
+**Kunci: A.** Perubahan total tetap 150°, sehingga masing-masing baru 75°. B sebelum dikurangi 15° adalah 90°.
 
-**Kunci: A.** Kurangi selisih 30° lalu bagi dua: bagian kecil 60°. Bagian besar 60+30=90°.
+## 77. Sulit — ID 69612
 
-## 77. Sulit
+Sinar OA, OB, OC, OD berurutan mengisi sudut lurus AOD. AOB=2 kali BOC, sedangkan COD lebih besar 20° dari BOC. Berapakah sudut AOC?
 
-Empat sinar A, B, C, D berurutan dari satu titik. A dan D berlawanan arah. Sudut AB, BC, CD berturut-turut 1, 2, 3 kali satu bagian sama. Besar sudut AC ialah ...
+- **A.** 90°
+- **B.** 100°
+- **C.** 120°
+- **D.** 140°
 
-A. 91°
-B. 100°
-C. 90°
-D. 89°
+**Kunci: C.** Jika BOC=x, AOB=2x, COD=x+20. Jumlah 4x+20=180, x=40. AOC=3x=120°.
 
-**Kunci: C.** A sampai D berjumlah 180°. Satu bagian 180°÷6=30°. A sampai C mencakup 3 bagian, yaitu 90°.
+## 78. Sulit — ID 69614
 
-## 78. Sulit
+Enam sinar berjarak 60° mengelilingi satu titik. Satu sinar dihapus. Berapa pasangan sinar yang tersisa membentuk sudut kecil 120°?
 
-Enam sinar dari satu titik membagi satu putaran menjadi enam sudut sama besar. Setiap dua sinar yang bersebelahan membentuk 60°. Berapa pasangan sinar yang membentuk sudut kecil 120°?
+- **A.** 3
+- **B.** 5
+- **C.** 6
+- **D.** 4
 
-A. 16
-B. 7
-C. 5
-D. 6
+**Kunci: D.** Awalnya enam pasangan berjarak dua langkah. Sinar yang dihapus menjadi anggota tepat dua dari pasangan itu, sehingga tersisa empat.
 
-**Kunci: D.** Dari setiap sinar ada dua pasangan berjarak dua selang. Ada 6×2 hitungan, tetapi setiap pasangan terhitung dua kali, jadi 6.
+## 79. Sulit — ID 69616
 
-## 79. Sulit
+Panah pada permainan berangkat menghadap utara. Tiap langkah hanya boleh berputar 90° searah atau 45° berlawanan arah jarum jam. Setelah tepat empat langkah, panah harus menghadap timur. Berapa urutan yang mungkin?
 
-Robot mula-mula menghadap utara. Setiap gerakan hanya boleh berputar 90° searah jarum jam atau 45° berlawanan. Setelah tepat 3 gerakan, robot harus kembali menghadap utara. Ada berapa urutan gerak yang mungkin?
+- **A.** 1
+- **B.** 6
+- **C.** 4
+- **D.** 8
 
-A. 4
-B. 3
-C. 13
-D. 2
+**Kunci: B.** Jika k langkah searah, gerak bersih 90k−45(4−k)=135k−180. Untuk k=0,1,2,3,4, arah bersih 180°,315°,90°,225°,0° modulo 360°. Hanya k=2 memberi timur, sehingga pilih posisi dua langkah searah dari empat, ada enam.
 
-**Kunci: B.** Arah kembali semula memerlukan 1 putaran searah. Satu putaran searah dapat ditempatkan pada langkah pertama, kedua, atau ketiga: 3 urutan.
+## 80. Sulit — ID 69618
 
-## 80. Sulit
+Dua segitiga P dan Q masing-masing memiliki jumlah sudut 180°. Pada P, dua sudut sama besar dan sudut terbesarnya 100°. Pada Q, satu sudut 90° dan dua sudut lain berbeda sebesar 20°. Berapa selisih sudut terkecil P dan sudut terkecil Q?
 
-Jumlah sudut segitiga 180°. Sudut kedua dua kali sudut pertama dan lebih besar 35° dari pertama. Besar sudut terbesar segitiga itu ialah ...
+- **A.** 5°
+- **B.** 10°
+- **C.** 15°
+- **D.** 20°
 
-A. 75°
-B. 85°
-C. 74°
-D. 76°
+**Kunci: A.** P memiliki dua sudut sama sebesar (180−100)/2=40°. Q memiliki dua sudut berjumlah 90° dan berselisih 20°, yaitu 35° dan 55°. Sudut terkecil P 40°, Q 35°; selisih 5°.
 
-**Kunci: A.** Selisih sudut kedua dan pertama sama dengan sudut pertama, yaitu 35°. Kedua 70°, ketiga 180°−105°=75°. Terbesar 75°.
+## 81. Sulit — ID 69620
 
-## 81. Sulit
+Empat sudut berdampingan pada satu putaran berukuran a, 2a, 3a, dan 4a. Dua sudut terbesar jika disatukan akan membentuk berapa derajat?
 
-Tiga sudut berurutan mengisi satu sudut lurus. Besarnya berturut-turut 1, 3, dan 5 kali satu sudut kecil yang sama. Besar sudut terkecil ialah ...
+- **A.** 216°
+- **B.** 180°
+- **C.** 288°
+- **D.** 252°
 
-A. 19°
-B. 30°
-C. 21°
-D. 20°
+**Kunci: D.** Total 10a=360, sehingga a=36°. Dua sudut terbesar 3a dan 4a berjumlah 7a=252°.
 
-**Kunci: D.** Jumlah satuan sudut 9 bagian setara 180°. Satu bagian 180°÷9=20°.
+## 82. Sulit — ID 69622
 
-## 82. Sulit
+Di satu titik ada empat sudut sama besar. Satu sudut diperkecil 30° dan dua sudut lain diperbesar masing-masing 15°, sementara yang terakhir tetap. Berapa selisih sudut terbesar dan terkecil sesudah perubahan?
 
-Di sekitar satu titik terdapat 5 sudut. Satu sudut 35° lebih besar daripada setiap sudut lain, sedangkan sudut lain sama besar. Besar sudut terbesar ialah ...
+- **A.** 45°
+- **B.** 30°
+- **C.** 15°
+- **D.** 60°
 
-A. 100°
-B. 101°
-C. 110°
-D. 99°
+**Kunci: A.** Awalnya masing-masing 90°. Baru: 60°,105°,105°,90°. Selisih 105−60=45°.
 
-**Kunci: A.** Kurangi kelebihan 35° dari 360°, lalu bagi 5: sudut dasar 65°. Sudut terbesar 65+35=100°.
+## 83. Sulit — ID 69624
 
-## 83. Sulit
+Sudut lurus dibagi menjadi tiga sudut berbeda, masing-masing kelipatan 15°. Sudut pertama 45°. Sudut kedua lebih besar dari yang pertama tetapi kurang dari yang ketiga. Berapa besar sudut ketiga?
 
-Satu sudut siku-siku dibagi tiga. Bagian kedua 5° lebih besar dari pertama. Bagian ketiga dua kali bagian pertama ditambah 5°. Besar bagian ketiga ialah ...
+- **A.** 75°
+- **B.** 90°
+- **C.** 60°
+- **D.** 105°
 
-A. 45°
-B. 55°
-C. 44°
-D. 46°
+**Kunci: A.** Dua sudut lainnya berjumlah 135°. Sudut kedua lebih dari 45° dan kurang dari 67,5° agar lebih kecil dari ketiga; kelipatan 15 satu-satunya 60°. Ketiga 75°.
 
-**Kunci: A.** Kurangi tambahan 5+5=10° dari 90°. Sisa 80° setara empat bagian pertama, sehingga bagian pertama 20°. Bagian ketiga 45°.
-
-## 84. Sulit
+## 84. Sulit — ID 69626
 
 
 
 ![Ilustrasi soal](gambar/muka-jam.png)
 
+ Pilih tiga angka berbeda dengan salah satunya 12. Ketiga sinar dari pusat harus membagi satu putaran menjadi tiga sudut sama besar. Berapa jumlah ketiga angka yang dipilih?
 
-Dua angka berbeda pada muka jam dipilih. Jumlah angka yang dipilih 8, dan dua sinar dari pusat ke kedua angka membentuk sudut kecil tumpul. Pasangan terbalik dihitung sama. Ada berapa pasangan?
+- **A.** 18
+- **B.** 21
+- **C.** 24
+- **D.** 28
 
-A. 2
-B. 11
-C. 1
-D. 0
+**Kunci: C.** Selang masing-masing 120° atau empat langkah angka. Dari 12, dua angka lainnya 4 dan 8; jumlah 24.
 
-**Kunci: C.** Satu selang angka jam bernilai 30°. Periksa pasangan berjumlah 8 dan sudut kecilnya harus lebih dari 90° tetapi kurang dari 180°. Pasangan sah (2, 6), berjumlah 1.
+## 85. Sulit — ID 69628
 
-## 85. Sulit
+Dua persegi panjang kongruen disatukan tepat pada sisi panjangnya sehingga membentuk satu persegi panjang. Dua pojok berlawanan pada bentuk gabungan lalu dipotong, tiap garis potong hanya membuang satu pojok dan membuat dua pojok baru tanpa memotong hasil lainnya. Berapa sisi bentuk akhir?
 
-Sebuah persegi dipotong pada 3 sudut yang berbeda. Setiap potongan lurus hanya membuang sudut itu, memotong dua sisi berdekatan, dan tidak memotong hasil potongan lain. Berapa sisi bagian utama?
+- **A.** 6
+- **B.** 8
+- **C.** 10
+- **D.** 12
 
-A. 7
-B. 17
-C. 6
-D. 8
+**Kunci: A.** Gabungan mula-mula persegi panjang dengan empat sisi. Dua pemotongan menambah dua sisi: enam.
 
-**Kunci: A.** Setiap sudut terpotong menambah satu sisi pada bagian utama. Jadi 4+3=7.
+## 86. Sulit — ID 69630
 
-## 86. Sulit
+Penunjuk mulai menghadap barat. Ia berputar searah 180°, berlawanan 45°, lalu searah 135°. Sudut tambahan terkecil searah agar menghadap utara adalah ... .
 
-Penunjuk diputar searah jarum jam berturut-turut 180°, 90°, 180°. Berapa derajat tambahan terkecil searah jarum jam agar kembali ke arah awal?
+- **A.** 180°
+- **B.** 90°
+- **C.** 270°
+- **D.** 0°
 
-A. 270°
-B. 269°
-C. 271°
-D. 280°
+**Kunci: A.** Gerak bersih 180−45+135=270°. Barat ditambah 270° searah menjadi selatan. Dari selatan ke utara perlu 180°.
 
-**Kunci: A.** Total putaran 450°. Setelah mengabaikan putaran penuh 360°, sisa arah 90°. Tambahan terkecil 270° mengembalikan arah awal.
-
-## 87. Sulit
+## 87. Sulit — ID 69632
 
 
 
 ![Ilustrasi soal](gambar/kisi-3x3.png)
 
+ Pada kisi 3×3, berapa persegi panjang yang mengikuti garis kisi dan memuat seluruh petak tepat di tengah? Persegi ikut dihitung.
 
-Kisi terdiri atas 3 kolom dan 3 baris petak persegi. Semua garis kisi lengkap. Ada berapa persegi panjang yang sisi-sisinya mengikuti garis kisi? Persegi ikut dihitung.
+- **A.** 12
+- **B.** 16
+- **C.** 18
+- **D.** 20
 
-A. 46
-B. 36
-C. 35
-D. 37
+**Kunci: B.** Untuk memuat kolom tengah, tepi kiri dapat di dua garis sebelah kiri petak dan tepi kanan di dua garis sebelah kanan: empat pilihan. Untuk baris tengah juga empat. Total 4×4=16.
 
-**Kunci: B.** Ada 4 garis tegak, pilih dua dengan 6 cara. Ada 4 garis mendatar, pilih dua dengan 6 cara. Tiap pasangan membentuk satu persegi panjang, total 36.
+## 88. Sulit — ID 69634
 
-## 88. Sulit
+Sinar dari titik O memiliki arah 0°, 20°, 40°, 60°, 80°, 100°, 120°, 140°, 160°, 180°. Berapa pasangan yang menghasilkan sudut kecil paling sedikit 60° tetapi kurang dari 100°?
 
-Dari satu titik dibuat sinar berarah 0°, 20°, 40°, 60°, 80°, 100°, 120°, 140°, 160°, 180°. Ada berapa pasangan sinar yang membentuk sudut lancip?
+- **A.** 13
+- **B.** 12
+- **C.** 15
+- **D.** 17
 
-A. 30
-B. 29
-C. 31
-D. 40
+**Kunci: A.** Selisih yang sesuai 60° dan 80°. Dari sepuluh sinar, pasangan selisih tiga langkah ada tujuh, selisih empat langkah ada enam. Total 13.
 
-**Kunci: A.** Sudut lancip kurang dari 90°. Untuk selisih 20°, 40°, 60°, 80° jumlah pasangannya 9, 8, 7, 6. Total 30.
+## 89. Sulit — ID 69636
 
-## 89. Sulit
+Enam titik berjarak sama A–F terletak pada garis lurus. Puncak P di luar garis dihubungkan ke semua enam titik. Berapa segitiga berpuncak P dengan alas yang panjangnya dua atau tiga kali jarak dua titik bertetangga?
 
-Ada 5 titik berbeda pada satu garis lurus dan satu titik puncak di luar garis. Puncak dihubungkan ke setiap titik pada garis. Ada berapa segitiga dengan puncak itu dan dua titik pada garis sebagai sudut lainnya?
+- **A.** 5
+- **B.** 6
+- **C.** 8
+- **D.** 7
 
-A. 20
-B. 11
-C. 9
-D. 10
+**Kunci: D.** Pasangan ujung berjarak dua langkah: A–C,B–D,C–E,D–F (empat). Tiga langkah: A–D,B–E,C–F (tiga). Total tujuh.
 
-**Kunci: D.** Pilih dua dari 5 titik dasar. Hitung pasangan tanpa mengulang urutan: 10 pasangan. Tiap pasangan bersama puncak membentuk satu segitiga.
+## 90. Sulit — ID 69638
 
-## 90. Sulit
+Segitiga sama kaki memiliki dua sudut alas sama besar. Sudut puncaknya lebih kecil 24° dari satu sudut alas. Jika jumlah sudut segitiga 180°, berapa besar sudut puncak?
 
-Jumlah sudut segitiga 180°. Dua sudutnya sama besar, sedangkan sudut ketiga 15° lebih besar dari salah satunya. Sudut terbesar ialah ...
+- **A.** 52°
+- **B.** 44°
+- **C.** 60°
+- **D.** 68°
 
-A. 71°
-B. 70°
-C. 69°
-D. 80°
+**Kunci: B.** Jika sudut alas x, puncak x−24. Jumlah 3x−24=180, x=68. Puncak 44°.
 
-**Kunci: B.** Kurangi kelebihan 15° dari 180° menjadi 165°. Tiga bagian sama masing-masing 55°. Sudut terbesar 70°.
+## 91. Sulit — ID 69640
 
-## 91. Sulit
+Dua garis yang berpotongan membentuk empat sudut. Salah satu sudut tiga kali sudut yang berdampingan. Berapa jumlah dua sudut terbesar yang berhadapan?
 
-Dua garis lurus berpotongan. Satu sudut dua kali sudut yang berdampingan ditambah 60°. Besar selisih kedua sudut itu ialah ...
+- **A.** 225°
+- **B.** 270°
+- **C.** 180°
+- **D.** 135°
 
-A. 101°
-B. 100°
-C. 110°
-D. 99°
+**Kunci: B.** Sudut kecil x, besar 3x, jumlah 4x=180 sehingga x=45 dan besar 135°. Dua sudut besar berjumlah 270°.
 
-**Kunci: B.** Dua sudut berdampingan berjumlah 180°. Kurangi 60°, lalu bagi tiga: sudut kecil 40°. Sudut besar 140°. Selisih 100°.
-
-## 92. Sulit
+## 92. Sulit — ID 69642
 
 
 
 ![Ilustrasi soal](gambar/kisi-5x3.png)
 
+ Berapa persegi panjang dengan sisi mengikuti garis kisi yang panjang dan lebarnya berbeda? Jangan menghitung persegi.
 
-Kisi lengkap memiliki 5 kolom dan 3 baris petak satuan. Ada berapa persegi dari semua ukuran yang sisi-sisinya mengikuti garis kisi?
+- **A.** 54
+- **B.** 60
+- **C.** 64
+- **D.** 70
 
-A. 36
-B. 27
-C. 26
-D. 25
+**Kunci: C.** Seluruh persegi panjang pada kisi 5×3 ada (6×5/2)×(4×3/2)=15×6=90. Persegi ada 15+8+3=26. Bukan persegi 90−26=64.
 
-**Kunci: C.** Jumlah persegi menurut panjang sisi 1,2,... petak adalah 15, 8, 3. Total 26.
+## 93. Sulit — ID 69644
 
-## 93. Sulit
+Dua belas sinar berjarak 30° mengelilingi satu titik. Dua sinar yang berlawanan arah dihapus. Berapa pasangan sinar tersisa yang membentuk sudut kecil tumpul?
 
-Dari satu titik dibuat 12 sinar dengan jarak sudut sama besar mengelilingi satu putaran. Ada berapa pasangan sinar yang sudut kecilnya tumpul? Pasangan terbalik dihitung sama.
+- **A.** 14
+- **B.** 18
+- **C.** 20
+- **D.** 16
 
-A. 34
-B. 23
-C. 25
-D. 24
+**Kunci: D.** Awalnya setiap sinar memiliki empat pasangan pada jarak 120°/150°, total 12×4/2=24. Masing-masing sinar yang dihapus ikut empat pasangan tumpul; pasangan keduanya 180° bukan tumpul. Hapus delapan, tersisa 16.
 
-**Kunci: D.** Satu selang 30°. Dari tiap sinar ada 4 pasangan arah yang memberi sudut kecil antara 90° dan 180°. Hitungan 12×4 dibagi dua karena setiap pasangan terulang; hasil 24.
+## 94. Sulit — ID 69646
 
-## 94. Sulit
+Empat garis berbeda seluruh pasangannya berpotongan dan tidak ada tiga melalui satu titik. Garis kelima sejajar tepat satu dari empat garis dan memotong tiga lainnya pada titik baru berbeda. Berapa titik potong seluruhnya?
 
-Ada 5 garis berbeda pada bidang datar. Setiap pasangan garis berpotongan dan tidak ada tiga garis melalui titik yang sama. Ada berapa titik potong?
+- **A.** 8
+- **B.** 10
+- **C.** 12
+- **D.** 9
 
-A. 9
-B. 11
-C. 20
-D. 10
+**Kunci: D.** Empat garis awal punya 4×3/2=6 perpotongan. Yang kelima menambah tiga, jadi sembilan.
 
-**Kunci: D.** Setiap pasangan menyumbang satu titik yang berbeda. Banyak pasangan ialah 4 + 3 + 2 + 1 = 10.
+## 95. Sulit — ID 69648
 
-## 95. Sulit
+Kisi A dibentuk empat garis tegak dan tiga garis mendatar. Kisi B dibentuk lima garis tegak dan dua garis mendatar. Semua garis penuh, tegak lurus antarkelompok. Berapa selisih jumlah sudut siku-siku di semua titik potong dari kedua kisi jika tiap titik memuat empat sudut?
 
-4 garis mendatar berbeda dipotong 4 garis tegak berbeda yang tegak lurus. Semua garis memanjang penuh. Jika empat sudut siku-siku di tiap titik potong dihitung terpisah, berapa jumlahnya?
+- **A.** 4
+- **B.** 12
+- **C.** 16
+- **D.** 8
 
-A. 65
-B. 63
-C. 74
-D. 64
+**Kunci: D.** Kisi A punya 12 titik, B 10. Selisih dua titik dikali empat sudut per titik adalah delapan.
 
-**Kunci: D.** Ada 4×4=16 titik potong. Masing-masing memiliki empat sudut siku-siku; total 64.
+## 96. Sulit — ID 69650
 
-## 96. Sulit
+Tiga sudut berdampingan mengisi 150°. Sudut tengah 50°; sudut pertama dan terakhir berbeda 20°, dengan pertama lebih kecil. Berapa sudut terakhir?
 
-Sudut 120° dibagi dua. Bagian pertama 20° lebih kecil daripada kedua. Besar bagian kedua ialah ...
+- **A.** 50°
+- **B.** 70°
+- **C.** 60°
+- **D.** 80°
 
-A. 80°
-B. 71°
-C. 70°
-D. 69°
+**Kunci: C.** Sudut pertama+terakhir=100°. Dengan selisih 20°, yang besar (100+20)/2=60°.
 
-**Kunci: C.** Kurangi selisih 20° lalu bagi dua: bagian kecil 50°. Bagian besar 50+20=70°.
+## 97. Sulit — ID 69652
 
-## 97. Sulit
+Empat sinar OA, OB, OC, OD berurutan pada satu sudut lurus AOD=180°. AOB=30°, BOC dua kali COD. Jika sinar OB dihapus, berapa besar sudut AOC yang kini tampak sebagai satu daerah sudut?
 
-Empat sinar A, B, C, D berurutan dari satu titik. A dan D berlawanan arah. Sudut AB, BC, CD berturut-turut 2, 3, 4 kali satu bagian sama. Besar sudut AC ialah ...
+- **A.** 130°
+- **B.** 100°
+- **C.** 120°
+- **D.** 150°
 
-A. 100°
-B. 110°
-C. 101°
-D. 99°
+**Kunci: A.** BOC+COD=150°. COD=50° dan BOC=100°. AOC=30+100=130°.
 
-**Kunci: A.** A sampai D berjumlah 180°. Satu bagian 180°÷9=20°. A sampai C mencakup 5 bagian, yaitu 100°.
+## 98. Sulit — ID 69654
 
-## 98. Sulit
+Delapan sinar berjarak 45° mengelilingi satu titik. Dua sinar berurutan dihapus. Berapa pasangan dari enam sinar tersisa yang membentuk sudut kecil tepat 90°?
 
-Delapan sinar dari satu titik membagi satu putaran menjadi delapan sudut sama besar. Ada berapa pasangan sinar yang saling tegak lurus?
+- **A.** 3
+- **B.** 5
+- **C.** 4
+- **D.** 6
 
-A. 18
-B. 9
-C. 8
-D. 7
+**Kunci: C.** Awalnya delapan pasangan siku-siku. Setiap sinar yang dihapus ikut dua pasangan. Kedua sinar tersebut saling bersudut 45° sehingga tak ada pasangan siku-siku yang terhitung ganda saat dikurangi. Tersisa empat.
 
-**Kunci: C.** Satu selang 45°. Sudut 90° memerlukan dua selang. Setiap sinar punya dua pasangan demikian; 8×2 dibagi dua karena pasangan terulang, hasil 8.
+## 99. Sulit — ID 69656
 
-## 99. Sulit
+Pada permainan penunjuk, setiap langkah adalah putaran +90° searah atau −45° berlawanan. Dimulai utara, setelah enam langkah arahnya harus kembali utara. Langkah pertama wajib +90°. Berapa urutan yang mungkin?
 
-Robot mula-mula menghadap utara. Setiap gerakan hanya boleh berputar 90° searah jarum jam atau 45° berlawanan. Setelah tepat 6 gerakan, robot harus kembali menghadap utara. Ada berapa urutan gerak yang mungkin?
+- **A.** 4
+- **B.** 6
+- **C.** 10
+- **D.** 5
 
-A. 16
-B. 25
-C. 14
-D. 15
+**Kunci: D.** Jika k putaran +90°, gerak bersih 135k−270. Untuk k=0..6, hanya k=2 membuat kelipatan 360°. Langkah pertama sudah +90°, satu langkah +90° lainnya boleh di salah satu dari lima posisi.
 
-**Kunci: D.** Arah kembali semula memerlukan 2 putaran searah. Dua putaran searah dapat menempati dua dari enam langkah. Banyak pilihannya 5+4+3+2+1=15. Sisa empat langkah berputar berlawanan 45°.
+## 100. Sulit — ID 69658
 
-## 100. Sulit
+Segitiga memiliki sudut A, B, C berjumlah 180°. B 10° lebih besar dari dua kali A. C lebih kecil 10° dari B. Berapa selisih sudut terbesar dan terkecil?
 
-Jumlah sudut segitiga 180°. Sudut kedua dua kali sudut pertama dan lebih besar 40° dari pertama. Besar sudut terbesar segitiga itu ialah ...
+- **A.** 34°
+- **B.** 40°
+- **C.** 44°
+- **D.** 50°
 
-A. 81°
-B. 79°
-C. 80°
-D. 90°
-
-**Kunci: C.** Selisih sudut kedua dan pertama sama dengan sudut pertama, yaitu 40°. Kedua 80°, ketiga 180°−120°=60°. Terbesar 80°.
+**Kunci: C.** Jumlah A+(2A+10)+2A=180, sehingga A=34°. B=78°, C=68°; selisih 78−34=44°.

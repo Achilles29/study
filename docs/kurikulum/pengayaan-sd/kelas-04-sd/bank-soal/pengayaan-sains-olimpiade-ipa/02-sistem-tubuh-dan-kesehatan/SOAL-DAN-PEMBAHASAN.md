@@ -1,1101 +1,1123 @@
-# Sistem tubuh dan kesehatan — kelas 4 SD
+# Sistem tubuh dan kesehatan — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 60 ID telah diperiksa melalui paket sumber sebelumnya dan 40 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
+
+## 1. Mudah — ID 38642
 
 Ada dua pita yang bentuknya sama, tetapi satu berwarna hijau dan satu berwarna jingga. Indra apa yang paling langsung dipakai untuk membedakannya dari jauh?
 
-A. Penciuman
-B. Penglihatan
-C. Pengecap
-D. Peraba
+- **A.** Penciuman
+- **B.** Penglihatan
+- **C.** Pengecap
+- **D.** Peraba
 
 **Kunci: B.** Mata menerima informasi cahaya sehingga warna pita dapat dibedakan. Warna tidak diperoleh dengan meraba atau mencium pita.
 
-## 2. Mudah
+## 2. Mudah — ID 38644
 
 Sebuah lonceng berbunyi di belakang pintu. Tanpa melihat lonceng, bagian tubuh mana yang menerima bunyinya?
 
-A. Lidah
-B. Telinga
-C. Kulit jari
-D. Hidung
+- **A.** Lidah
+- **B.** Telinga
+- **C.** Kulit jari
+- **D.** Hidung
 
 **Kunci: B.** Telinga menerima bunyi. Letak lonceng yang tidak terlihat tidak menghalangi bunyi yang sampai ke telinga.
 
-## 3. Mudah
+## 3. Mudah — ID 38646
 
 Permukaan kain terasa lembut ketika diusap perlahan dengan tangan yang bersih. Informasi itu terutama diterima melalui ....
 
-A. kulit
-B. lidah
-C. hidung
-D. mata
+- **A.** kulit
+- **B.** lidah
+- **C.** hidung
+- **D.** mata
 
 **Kunci: A.** Sentuhan kain pada kulit memberikan informasi tentang teksturnya. Warna kain bisa dilihat, tetapi kelembutan di sini dirasakan melalui sentuhan.
 
-## 4. Mudah
+## 4. Mudah — ID 38648
 
-Di dekat kebun, seseorang mengenali aroma bunga tanpa memetiknya. Alat indra yang menerima aroma itu adalah ....
+Aroma bunga tercium saat Rara berjalan melewati kebun. Bagian tubuh yang menerima informasi aroma adalah ....
 
-A. mata
-B. telinga
-C. hidung
-D. lidah
+- **A.** mata
+- **B.** telinga
+- **C.** hidung
+- **D.** kulit tangan
 
-**Kunci: C.** Hidung menerima informasi bau atau aroma. Bunga tidak perlu dicicipi untuk mengenali aromanya.
+**Kunci: C.** Hidung memiliki penerima rangsangan penciuman. Rara tidak perlu menyentuh bunga untuk mengenali aromanya.
 
-## 5. Mudah
+## 5. Mudah — ID 38650
 
 Nasi yang dikunyah terasa agak manis. Indra yang menerima rasa dasar manis adalah ....
 
-A. peraba
-B. penglihatan
-C. pendengaran
-D. pengecap
+- **A.** peraba
+- **B.** penglihatan
+- **C.** pendengaran
+- **D.** pengecap
 
 **Kunci: D.** Sel pengecap di dalam mulut, termasuk pada lidah, menerima rasa dasar seperti manis. Bunyi dan warna bukan rasa dasar.
 
-## 6. Mudah
+## 6. Mudah — ID 38652
 
 Lampu kamar dipadamkan hingga ruangan benar-benar gelap. Mengapa warna sampul buku sulit dilihat?
 
-A. Buku harus mempunyai aroma agar warnanya terlihat
-B. Mata harus mendengar warna terlebih dahulu
-C. Tidak ada cukup cahaya dari sampul yang masuk ke mata
-D. Warna sampul berubah menjadi hitam untuk seterusnya
+- **A.** Buku harus mempunyai aroma agar warnanya terlihat
+- **B.** Mata harus mendengar warna terlebih dahulu
+- **C.** Tidak ada cukup cahaya dari sampul yang masuk ke mata
+- **D.** Warna sampul berubah menjadi hitam untuk seterusnya
 
 **Kunci: C.** Penglihatan memerlukan cahaya yang masuk ke mata. Sulit melihat dalam gelap tidak membuktikan warna asli sampul berubah.
 
-## 7. Mudah
+## 7. Mudah — ID 38654
 
-Bunyi dari pengeras suara terasa terlalu keras dan membuat telinga tidak nyaman. Tindakan yang tepat adalah ....
+Saat acara sekolah, musik dari pengeras suara terasa terlalu keras. Apa tindakan yang paling membantu melindungi pendengaran?
 
-A. meminta volume ditambah supaya cepat terbiasa
-B. mendekat agar bunyinya makin jelas
-C. menutup telinga lalu tetap berdiri tepat di depan pengeras suara
-D. menjauh dari sumber bunyi dan memberi tahu orang dewasa
+- **A.** Menunggu tanpa mengatakan apa-apa.
+- **B.** Menganggap telinga tidak perlu istirahat.
+- **C.** Mencatat lagu yang sedang diputar saja.
+- **D.** Menjauh dari pengeras suara dan memberi tahu guru.
 
-**Kunci: D.** Menjauh mengurangi paparan bunyi keras. Orang dewasa dapat membantu mengatur keadaan; tidak perlu memaksa telinga terbiasa dengan bunyi yang membuat tidak nyaman.
+**Kunci: D.** Paparan bunyi keras dapat membahayakan pendengaran. Menjauh dan meminta bantuan guru untuk mengurangi volume merupakan tindakan yang tepat.
 
-## 8. Mudah
+## 8. Mudah — ID 38656
 
-Manakah pasangan informasi dan indra yang tepat?
+Di ruang musik, sebuah alat membuat bunyi bernada tinggi. Pasangan informasi dan indra yang cocok adalah ....
 
-A. Warna biru — pengecap
-B. Permukaan bertekstur — peraba
-C. Aroma jeruk — pendengaran
-D. Nada tinggi — penciuman
+- **A.** nada tinggi — penciuman
+- **B.** nada tinggi — pendengaran
+- **C.** nada tinggi — pengecap
+- **D.** nada tinggi — penglihatan
 
-**Kunci: B.** Tekstur permukaan dapat dirasakan dengan sentuhan pada kulit. Tiga pasangan lain menukar informasi dengan indra yang tidak sesuai.
+**Kunci: B.** Nada tinggi merupakan ciri bunyi. Telinga menerima bunyi yang kemudian diolah oleh sistem saraf.
 
-## 9. Mudah
+## 9. Mudah — ID 38658
 
 Ketika hidung tersumbat, aroma makanan dapat lebih sulit dikenali. Hal itu berkaitan dengan berkurangnya informasi dari ....
 
-A. indra penciuman
-B. indra pendengaran
-C. indra penglihatan
-D. indra peraba
+- **A.** indra penciuman
+- **B.** indra pendengaran
+- **C.** indra penglihatan
+- **D.** indra peraba
 
 **Kunci: A.** Aroma diterima melalui penciuman. Hidung tersumbat dapat mengganggu masuknya aroma; ini tidak berarti semua indra berhenti bekerja.
 
-## 10. Mudah
+## 10. Mudah — ID 38660
 
 Di antara pilihan berikut, manakah yang termasuk rasa dasar?
 
-A. Nyaring
-B. Kasar
-C. Asin
-D. Ungu
+- **A.** Nyaring
+- **B.** Kasar
+- **C.** Asin
+- **D.** Ungu
 
 **Kunci: C.** Asin termasuk rasa dasar. Kasar adalah tekstur, ungu adalah warna, dan bunyi diterima melalui pendengaran.
 
-## 11. Mudah
+## 11. Mudah — ID 38662
 
 Buku bergambar dibaca dengan penerangan yang cukup. Tujuan penerangan tersebut adalah ....
 
-A. mengganti fungsi mata dengan hidung
-B. membuat telinga menerima bentuk huruf
-C. membantu mata menerima cahaya dari gambar dan tulisan
-D. mengubah semua tulisan kecil menjadi lebih besar
+- **A.** mengganti fungsi mata dengan hidung
+- **B.** membuat telinga menerima bentuk huruf
+- **C.** membantu mata menerima cahaya dari gambar dan tulisan
+- **D.** mengubah semua tulisan kecil menjadi lebih besar
 
 **Kunci: C.** Penerangan membantu gambar dan tulisan terlihat. Ukuran tulisan tidak otomatis berubah karena lampu dinyalakan.
 
-## 12. Mudah
+## 12. Mudah — ID 38664
 
-Sebuah cangkir berisi cairan yang tidak diketahui. Mengapa cairan itu tidak boleh langsung dicicipi untuk menebak isinya?
+Ada gelas tanpa label yang tertinggal di meja. Cairannya belum diketahui. Mengapa lidah tidak boleh dipakai untuk memeriksa keamanan cairan itu?
 
-A. Lidah hanya dapat merasakan cairan bening
-B. Hidung selalu bisa memastikan cairan itu aman
-C. Indra pengecap bukan alat pemeriksa keamanan cairan yang tidak dikenal
-D. Semua cairan tanpa warna mempunyai rasa yang sama
+- **A.** Rasa hanya menunjukkan warna cairan.
+- **B.** Lidah tidak dapat merasakan cairan sama sekali.
+- **C.** Rasa tidak dapat memastikan bahwa bahan tak dikenal aman.
+- **D.** Pengecap hanya mengenali ukuran wadah.
 
-**Kunci: C.** Bahan yang tidak dikenal bisa berbahaya walaupun tampak biasa. Keamanan harus dipastikan oleh orang dewasa yang bertanggung jawab, bukan dengan mencicipinya.
+**Kunci: C.** Bahan yang tampak biasa tetap dapat berbahaya. Jangan gunakan bahan tak dikenal; beri tahu orang dewasa yang bertanggung jawab.
 
-## 13. Mudah
+## 13. Mudah — ID 38666
 
 Bagian mata yang berupa lubang tempat cahaya masuk disebut ....
 
-A. kelopak
-B. bulu mata
-C. alis
-D. pupil
+- **A.** kelopak
+- **B.** bulu mata
+- **C.** alis
+- **D.** pupil
 
 **Kunci: D.** Pupil adalah bukaan di tengah iris. Kelopak, bulu mata, dan alis bukan lubang tempat cahaya masuk.
 
-## 14. Mudah
+## 14. Mudah — ID 38668
 
-Iris adalah bagian berwarna pada mata. Salah satu fungsinya ialah ....
+Perhatikan bagian berwarna yang mengelilingi pupil pada ilustrasi mata. Bagian itu disebut iris. Apa fungsinya?
 
-A. mengatur ukuran pupil sehingga jumlah cahaya yang masuk dapat berubah
-B. menghasilkan rasa manis
-C. menerima getaran bunyi dari udara
-D. menentukan aroma benda yang terlihat
 
-**Kunci: A.** Iris mengatur besar kecilnya pupil. Materi ini menghubungkan struktur mata dengan pengaturan cahaya, bukan dengan bunyi atau rasa.
+![Ilustrasi soal](gambar/revisi-sains3-indra-014-v1.png)
 
-## 15. Mudah
+
+
+- **A.** Mengatur ukuran pupil sehingga jumlah cahaya yang masuk dapat berubah.
+- **B.** Membawa pesan dari telinga ke otak.
+- **C.** Menutup seluruh mata saat berkedip.
+- **D.** Menerima rangsangan rasa dasar.
+
+**Kunci: A.** Iris mengubah besar bukaan pupil. Kelopak yang menutup mata ketika berkedip adalah bagian lain.
+
+## 15. Mudah — ID 38670
 
 Anak melihat bola bergerak, lalu bersiap menangkapnya. Informasi yang memulai tanggapan itu diperoleh melalui ....
 
-A. kulit telapak kaki
-B. lidah
-C. mata
-D. hidung
+- **A.** kulit telapak kaki
+- **B.** lidah
+- **C.** mata
+- **D.** hidung
 
 **Kunci: C.** Bola yang terlihat memberi informasi melalui mata. Setelah informasi diolah oleh sistem saraf, tubuh dapat menyiapkan gerakan yang sesuai.
 
-## 16. Mudah
+## 16. Mudah — ID 38672
 
-Mana yang lebih tepat untuk mencatat hasil pengamatan kulit terhadap kain yang aman disentuh?
+Pada buku catatan, Nanda menulis: hijau tua, gemerisik, agak kasar, beraroma segar. Catatan mana membahas keadaan permukaan yang ia rasakan melalui kulit?
 
-A. Bunyinya gemerisik ketika digerakkan
-B. Aromanya menyerupai jeruk
-C. Warnanya hijau tua ketika dilihat
-D. Permukaannya terasa kasar saat diraba
+- **A.** Hijau tua
+- **B.** Gemerisik
+- **C.** Beraroma segar
+- **D.** Agak kasar
 
-**Kunci: D.** Kasar adalah keterangan tekstur yang sesuai dengan perabaan. Warna, aroma, dan bunyi pada pilihan lain berasal dari jenis informasi berbeda.
+**Kunci: D.** Kekasaran merupakan sifat tekstur yang dapat dirasakan melalui sentuhan.
 
-## 17. Mudah
+## 17. Mudah — ID 38674
 
 Seseorang menghadap tulisan, tetapi buku itu berada di balik papan yang tidak tembus cahaya. Mengapa tulisannya tidak terlihat?
 
-A. Hidung tidak menangkap aroma tinta
-B. Kulit belum menyentuh papan
-C. Papan menghalangi cahaya dari tulisan menuju mata
-D. Tulisan tidak mengeluarkan bunyi yang cukup
+- **A.** Hidung tidak menangkap aroma tinta
+- **B.** Kulit belum menyentuh papan
+- **C.** Papan menghalangi cahaya dari tulisan menuju mata
+- **D.** Tulisan tidak mengeluarkan bunyi yang cukup
 
 **Kunci: C.** Penghalang tidak tembus cahaya dapat memutus jalur cahaya dari objek ke mata. Penglihatan tidak memerlukan aroma tinta atau sentuhan pada papan.
 
-## 18. Mudah
+## 18. Mudah — ID 38676
 
-Untuk mengetahui apakah sebuah bel sedang berbunyi, informasi yang diperlukan adalah ....
+Dari luar ruangan, Hani perlu mengetahui apakah bel sedang berbunyi sekarang. Manakah petunjuk yang paling langsung?
 
-A. bunyi yang sampai ke telinga
-B. rasa permukaan bel
-C. warna tali bel
-D. aroma pegangan bel
+- **A.** Suara bel yang ia dengar saat itu.
+- **B.** Warna bel pada foto lama.
+- **C.** Warna tali bel pada gambar.
+- **D.** Bentuk bel yang digambar kemarin.
 
-**Kunci: A.** Bel yang berbunyi menghasilkan getaran yang dapat merambat sebagai bunyi. Warna atau aroma pegangan tidak menunjukkan apakah bel sedang berbunyi.
+**Kunci: A.** Bunyi yang sedang terdengar memberi informasi tentang bel pada saat itu. Foto dan bentuk saja tidak menunjukkan keadaan bel sekarang.
 
-## 19. Mudah
+## 19. Mudah — ID 74840
 
-Jantung terutama berfungsi ....
+Pada model peredaran tubuh, organ manakah yang bekerja sebagai pompa agar darah bergerak melalui pembuluh?
 
-A. memompa darah
-B. mengunyah makanan
-C. membentuk gambar pada layar
-D. menyimpan semua udara
+- **A.** Jantung
+- **B.** Lambung
+- **C.** Kerongkongan
+- **D.** Usus halus
 
-**Kunci: A.** Jantung memompa darah melalui pembuluh. Fungsi ini berbeda dari pencernaan atau penyimpanan udara.
+**Kunci: A.** Jantung merupakan organ berotot yang memompa darah. Lambung, kerongkongan, dan usus berperan dalam pencernaan.
 
-## 20. Mudah
+## 20. Mudah — ID 74842
 
-Pertukaran oksigen dari udara ke darah berlangsung pada bagian pernapasan di ....
+Oksigen dari udara yang kita hirup perlu masuk ke darah. Di organ manakah pertukaran gas ini terjadi?
 
-A. rambut
-B. gigi
-C. paru-paru
-D. kuku
+- **A.** Lambung
+- **B.** Hidung bagian luar
+- **C.** Paru-paru
+- **D.** Tulang rusuk
 
-**Kunci: C.** Paru-paru menjadi tempat pertukaran gas dengan darah. Oksigen kemudian dibawa melalui peredaran, bukan dibuat oleh gigi atau kuku.
+**Kunci: C.** Di kantong udara kecil dalam paru-paru, oksigen dapat berpindah ke darah dan karbon dioksida berpindah dari darah ke udara untuk dikeluarkan.
 
-## 21. Mudah
+## 21. Mudah — ID 74844
 
-Makanan yang dikunyah masuk dari mulut menuju lambung melalui ....
+Setelah roti dikunyah dan ditelan, bagian manakah yang menyalurkan makanan dari mulut menuju lambung?
 
-A. kerongkongan
-B. saluran telinga
-C. rongga hidung
-D. pembuluh nadi di tangan
+- **A.** Kerongkongan
+- **B.** Batang tenggorok
+- **C.** Usus besar
+- **D.** Pembuluh darah
 
-**Kunci: A.** Kerongkongan adalah bagian jalur pencernaan menuju lambung. Jalur udara, darah dan pendengaran berbeda.
+**Kunci: A.** Kerongkongan mendorong makanan yang ditelan ke lambung. Batang tenggorok merupakan bagian jalur udara.
 
-## 22. Mudah
+## 22. Mudah — ID 74846
 
-Sebagian besar zat gizi makanan diserap pada ....
+Dalam bagan pencernaan, makanan dipecah menjadi bagian yang dapat diserap tubuh. Di manakah sebagian besar zat gizi diserap?
 
-A. tulang jari
-B. usus halus
-C. rambut
-D. rongga telinga
+- **A.** Kerongkongan
+- **B.** Usus halus
+- **C.** Mulut
+- **D.** Usus besar
 
-**Kunci: B.** Pencernaan menyiapkan zat gizi untuk diserap, terutama melalui usus halus. Organ lain yang disebut tidak menjadi tempat utama penyerapan makanan.
+**Kunci: B.** Sebagian besar penyerapan zat gizi makanan berlangsung melalui dinding usus halus. Usus besar terutama menyerap kembali air dan menangani sisa pencernaan.
 
-## 23. Mudah
+## 23. Mudah — ID 74848
 
-Otak membantu tubuh menerima informasi dan mengatur respons melalui ....
+Alya melihat pensil di meja, lalu memutuskan untuk mengambilnya. Sistem tubuh mana yang membantu menerima informasi dari mata dan mengatur respons geraknya?
 
-A. kertas catatan
-B. tali sepatu
-C. warna makanan
-D. sistem saraf
+- **A.** Sistem pencernaan
+- **B.** Sistem pernapasan
+- **C.** Sistem peredaran darah
+- **D.** Sistem saraf
 
-**Kunci: D.** Sistem saraf menghubungkan penerimaan informasi dengan pengolahan dan respons tubuh. Ini bukan perangkat yang berdiri di luar tubuh.
+**Kunci: D.** Sistem saraf membawa dan mengolah informasi serta mengoordinasikan respons. Gerak mengambil pensil juga melibatkan otot dan tulang.
 
-## 24. Mudah
+## 24. Mudah — ID 74850
 
-Saat bergerak, tulang dan otot ....
+Saat Damar menekuk siku untuk mengangkat buku, bagian tubuh mana yang bekerja sama memungkinkan gerakan lengan?
 
-A. bekerja bersama dalam sistem gerak
-B. membuat darah menjadi udara
-C. tidak pernah berhubungan
-D. menggantikan seluruh paru-paru
+- **A.** Otot, tulang, dan sendi
+- **B.** Gigi dan lidah
+- **C.** Kerongkongan dan lambung
+- **D.** Kulit dan rambut saja
 
-**Kunci: A.** Tulang memberi rangka dan otot membantu gerak melalui hubungan kerjanya. Fungsi gerak berbeda dari pertukaran gas.
+**Kunci: A.** Otot menghasilkan gaya, tulang memberi penopang, dan sendi memungkinkan gerakan pada siku. Sistem saraf membantu koordinasinya.
 
-## 25. Mudah
+## 25. Mudah — ID 74852
 
-Darah membawa oksigen dari paru-paru menuju bagian tubuh. Oksigen itu berasal dari ....
+Jantung mengedarkan darah yang membawa oksigen ke berbagai bagian tubuh. Dari manakah oksigen itu awalnya masuk ke tubuh?
 
-A. udara yang dihirup, bukan dibuat jantung
-B. makanan yang belum dimakan
-C. warna merah baju
-D. gambar paru-paru
+- **A.** Udara yang dihirup
+- **B.** Darah yang dibuat di jantung
+- **C.** Makanan padat sebelum dikunyah
+- **D.** Tulang yang bergerak
 
-**Kunci: A.** Udara menyediakan oksigen yang masuk melalui pernapasan. Jantung memompa darah, bukan menciptakan oksigen.
+**Kunci: A.** Oksigen masuk bersama udara pernapasan dan berpindah ke darah di paru-paru. Jantung mengedarkan darah, bukan menghasilkan oksigen.
 
-## 26. Mudah
+## 26. Mudah — ID 74854
 
-Gigi menghaluskan makanan dengan ....
+Mengapa nasi yang dikunyah berubah menjadi bagian-bagian yang lebih kecil?
 
-A. pengunyahan
-B. menggantikan kerja otak
-C. menyaring semua darah
-D. memompa udara
+- **A.** Gigi memecah makanan saat pengunyahan.
+- **B.** Lambung menyerap nasi sebelum ditelan.
+- **C.** Paru-paru memotong butir nasi.
+- **D.** Darah memompa nasi ke mulut.
 
-**Kunci: A.** Pengunyahan memecah makanan secara mekanis sebagai bagian awal pencernaan. Fungsi lain dilakukan sistem berbeda.
+**Kunci: A.** Pengunyahan memecah makanan secara fisik di mulut. Air liur juga membantu membasahi makanan dan memulai proses pencernaan.
 
-## 27. Mudah
+## 27. Mudah — ID 74856
 
-Kulit membantu tubuh mengenali sentuhan melalui ....
+Nisa dapat merasakan perbedaan kain halus dan kasar ketika menyentuhnya. Bagian apa yang membantu mengirim informasi sentuhan ke otak?
 
-A. bunyi dari buku
-B. tulisan pada tangan
-C. warna pakaian
-D. penerima rangsang dan hubungan saraf
+- **A.** Gigi dan kerongkongan
+- **B.** Otot jantung dan lambung
+- **C.** Rambut dan kuku saja
+- **D.** Penerima rangsang di kulit dan saraf
 
-**Kunci: D.** Rangsang sentuhan diterima lalu informasinya diteruskan oleh saraf. Warna atau tulisan bukan sistem penerima tersebut.
+**Kunci: D.** Penerima rangsang pada kulit menangkap informasi sentuhan, lalu saraf meneruskan sinyal untuk diolah oleh sistem saraf.
 
-## 28. Mudah
+## 28. Mudah — ID 74858
 
-Nama “sistem tubuh” menunjukkan bahwa ....
+Mengapa paru-paru dan jantung sama-sama penting agar oksigen dapat digunakan bagian tubuh?
 
-A. beberapa bagian mempunyai hubungan kerja
-B. satu bagian melakukan semua fungsi
-C. tubuh sama dengan mesin tanpa kebutuhan hidup
-D. setiap organ selalu bekerja sendiri tanpa hubungan
+- **A.** Paru-paru menukar gas dengan darah dan jantung menggerakkan aliran darah.
+- **B.** Keduanya menghasilkan oksigen dari makanan secara langsung.
+- **C.** Jantung menukar gas dengan udara, paru-paru mengunyah makanan.
+- **D.** Masing-masing bekerja sendiri tanpa hubungan dengan darah.
 
-**Kunci: A.** Tubuh mempunyai bagian berbeda yang saling mendukung. Model sistem membantu memahami hubungan, tanpa menyamakan semua fungsi organ.
+**Kunci: A.** Sistem pernapasan memasukkan oksigen ke darah dan sistem peredaran mengantarkannya. Kedua fungsi berbeda tetapi saling mendukung.
 
-## 29. Mudah
+## 29. Mudah — ID 74860
 
-Catatan napas seseorang dari satu waktu saja tidak boleh dipakai untuk ....
+Sebuah buku pelajaran menampilkan satu angka frekuensi napas dari contoh data. Apa yang tidak dapat dipastikan hanya dari satu angka itu?
 
-A. menyebut angka yang benar-benar diamati
-B. mencatat waktu pengamatan
-C. mengakui batas data
-D. menetapkan diagnosis sendiri
+- **A.** Besarnya angka yang tercantum.
+- **B.** Satuan yang tertulis pada tabel.
+- **C.** Waktu pengamatan jika tercantum.
+- **D.** Keadaan kesehatan seseorang secara keseluruhan.
 
-**Kunci: D.** Satu angka pengamatan terbatas tidak cukup untuk diagnosis. Kegiatan belajar mencatat gejala tidak menggantikan penilaian tenaga kesehatan.
+**Kunci: D.** Satu ukuran tidak mencakup seluruh kondisi tubuh dan tidak cukup untuk diagnosis. Penafsiran kesehatan memerlukan tenaga kesehatan serta informasi yang sesuai.
 
-## 30. Mudah
+## 30. Mudah — ID 74862
 
-Jika teman merasa tidak nyaman saat aktivitas, tindakan yang sesuai ialah ....
+Saat permainan gerak di kelas, seorang murid merasa tidak nyaman dan ingin berhenti. Bagaimana sikap teman yang tepat?
 
-A. mengejek hasilnya
-B. mengajak lomba menahan napas
-C. memaksanya agar data lengkap
-D. berhenti dan beri tahu pendamping
+- **A.** Minta ia terus bergerak agar hasil kelompok lengkap.
+- **B.** Anggap keluhannya hanya mengganggu permainan.
+- **C.** Sembunyikan kejadian agar permainan tidak tertunda.
+- **D.** Beri kesempatan berhenti dan bantu memberi tahu guru atau pendamping.
 
-**Kunci: D.** Kenyamanan dan bantuan lebih penting daripada memaksa pengamatan. Data dapat diperoleh dari simulasi bila kegiatan tidak sesuai.
+**Kunci: D.** Kenyamanan dan keselamatan murid lebih penting daripada melengkapi data atau permainan. Pendamping membantu menangani kebutuhan anak.
 
-## 31. Sedang
+## 31. Sedang — ID 38702
 
-Pita merah dan pita biru terbuat dari kain yang sama serta sama halusnya. Jika keduanya hanya diraba tanpa dilihat, alasan mana yang paling tepat untuk belum menentukan warnanya?
+Dua pita berbeda warna terbuat dari bahan yang sama dan memiliki tekstur, ukuran, serta bentuk yang sama. Catatan sentuhan hanya menyebut ciri-ciri tersebut. Apakah warnanya dapat dipastikan?
 
-A. Warna pita yang diraba pasti sama dengan warna tangan yang merabanya
-B. Tekstur yang sama tidak memberikan petunjuk pembeda warna
-C. Tekstur halus memastikan kedua pita mempunyai warna yang sama
-D. Perabaan saja sudah cukup memilih merah atau biru tanpa petunjuk tambahan
+- **A.** Ya; keduanya pasti merah.
+- **B.** Tidak; belum ada petunjuk yang membedakan warnanya.
+- **C.** Ya; warna mengikuti ukuran pita.
+- **D.** Tidak; kedua pita pasti tidak memiliki warna.
 
-**Kunci: B.** Perabaan memberi informasi tekstur, bukan langsung warna. Dengan petunjuk tekstur yang sama, warna merah atau biru belum dapat ditentukan.
+**Kunci: B.** Tekstur, bentuk, dan ukuran pada kasus ini sama. Tidak ada informasi warna, sehingga warna tidak dapat ditentukan dari catatan.
 
-## 32. Sedang
+## 32. Sedang — ID 38704
 
 Wadah tertutup buram menghalangi pandangan ke arah bel kecil di dalamnya. Bunyi bel tetap terdengar. Penjelasan yang sesuai ialah ....
 
-A. Wadah yang tidak tembus cahaya juga pasti tidak dapat dilalui bunyi
-B. Mendengar bel sudah memberi informasi tentang warna bel di dalam wadah
-C. Semua bunyi dari benda yang tidak terlihat harus dianggap tidak berasal dari wadah
-D. Cahaya dari bel terhalang, tetapi bunyinya masih dapat sampai ke telinga
+- **A.** Wadah yang tidak tembus cahaya juga pasti tidak dapat dilalui bunyi
+- **B.** Mendengar bel sudah memberi informasi tentang warna bel di dalam wadah
+- **C.** Semua bunyi dari benda yang tidak terlihat harus dianggap tidak berasal dari wadah
+- **D.** Cahaya dari bel terhalang, tetapi bunyinya masih dapat sampai ke telinga
 
 **Kunci: D.** Penghalang cahaya tidak otomatis menghalangi seluruh bunyi. Informasi bunyi dapat diterima walaupun informasi visual bel tidak tersedia.
 
-## 33. Sedang
+## 33. Sedang — ID 38706
 
 Sari berkata, “Manis hanya bisa dirasakan di ujung lidah.” Guru menunjukkan bacaan bahwa berbagai jenis sel pengecap tersebar pada lidah. Perbaikan pernyataan Sari yang tepat adalah ....
 
-A. Lidah menerima aroma, sedangkan hidung menerima rasa manis
-B. Rasa manis tidak terbatas pada satu wilayah khusus di ujung lidah
-C. Semua bagian mulut harus menerima setiap rasa dengan kekuatan yang sama
-D. Bagian samping lidah sama sekali tidak mempunyai sel pengecap
+- **A.** Lidah menerima aroma, sedangkan hidung menerima rasa manis
+- **B.** Rasa manis tidak terbatas pada satu wilayah khusus di ujung lidah
+- **C.** Semua bagian mulut harus menerima setiap rasa dengan kekuatan yang sama
+- **D.** Bagian samping lidah sama sekali tidak mempunyai sel pengecap
 
 **Kunci: B.** Bacaan membantah pembagian lidah menjadi wilayah rasa yang terpisah. Hal itu tidak menuntut setiap tempat memiliki kepekaan yang persis sama.
 
-## 34. Sedang
+## 34. Sedang — ID 38708
 
 Catatan seorang anak berbunyi, “Supnya tetap asin, tetapi aroma rempahnya kurang terasa ketika hidungku tersumbat.” Kesimpulan yang sesuai adalah ....
 
-A. Rasa asin dan aroma adalah informasi yang sama sehingga keduanya pasti berkurang sama besar
-B. Sup tidak lagi terasa asin karena aroma rempah berkurang
-C. Informasi rasa asin masih diterima, sedangkan informasi aroma berkurang
-D. Aroma diterima hanya oleh lidah sehingga keadaan hidung tidak berperan
+- **A.** Rasa asin dan aroma adalah informasi yang sama sehingga keduanya pasti berkurang sama besar
+- **B.** Sup tidak lagi terasa asin karena aroma rempah berkurang
+- **C.** Informasi rasa asin masih diterima, sedangkan informasi aroma berkurang
+- **D.** Aroma diterima hanya oleh lidah sehingga keadaan hidung tidak berperan
 
 **Kunci: C.** Rasa dasar dan aroma memberikan informasi yang berbeda. Pengamatan ini sesuai dengan berkurangnya penciuman sementara rasa asin masih terdeteksi.
 
-## 35. Sedang
+## 35. Sedang — ID 38710
 
 Tiga kancing aman disentuh memiliki ciri berikut: P bulat licin, Q bulat beralur, R persegi beralur. Setelah meraba alur pada sebuah kancing tanpa melihatnya, pilihan apa yang masih mungkin?
 
-A. P saja
-B. P atau Q
-C. Q atau R
-D. R saja
+- **A.** P saja
+- **B.** P atau Q
+- **C.** Q atau R
+- **D.** R saja
 
 **Kunci: C.** Alur dimiliki Q dan R. Bentuk belum diketahui, sehingga informasi alur saja belum cukup membedakan keduanya.
 
-## 36. Sedang
+## 36. Sedang — ID 38712
 
 Satu pesan berbunyi, “Angkat kartu ketika lampu menyala.” Pesan lain berbunyi, “Angkat kartu ketika bel berbunyi.” Apa perbedaan utama kedua kegiatan?
 
-A. Informasi awal diterima melalui indra yang berbeda
-B. Informasi awal boleh diabaikan karena kedua perintah menyebut gerak kartu
-C. Gerak pada lampu harus berbeda dari gerak pada bel, walaupun perintahnya sama
-D. Indra awal pasti sama karena gerak akhir yang diminta sama
+- **A.** Informasi awal diterima melalui indra yang berbeda
+- **B.** Informasi awal boleh diabaikan karena kedua perintah menyebut gerak kartu
+- **C.** Gerak pada lampu harus berbeda dari gerak pada bel, walaupun perintahnya sama
+- **D.** Indra awal pasti sama karena gerak akhir yang diminta sama
 
 **Kunci: A.** Kegiatan pertama memakai informasi visual dari lampu; kegiatan kedua memakai bunyi. Tanggapannya boleh sama walaupun jalur masuk informasinya berbeda.
 
-## 37. Sedang
+## 37. Sedang — ID 38714
 
-Dalam catatan simulasi, tulisan dikenali 8 kali dari 10 percobaan pada kartu besar dan 5 kali dari 10 pada kartu kecil. Anak, jarak, dan penerangan dibuat sama. Apa yang paling didukung catatan ini?
+Dalam kartu data rekaan, 8 dari 10 tulisan besar dikenali, sedangkan 5 dari 10 tulisan kecil dikenali. Jarak dan penerangan sama. Ringkasan mana sesuai dengan data?
 
-A. Ukuran tulisan tidak mungkin berkaitan dengan hasil
-B. Semua anak pasti selalu mengenali setiap kartu besar
-C. Pada percobaan itu, kartu besar lebih sering dikenali
-D. Anak tersebut pasti mengalami gangguan kesehatan mata
+- **A.** Setiap tulisan besar selalu dikenali.
+- **B.** Tulisan kecil lebih sering dikenali.
+- **C.** Tulisan besar lebih sering dikenali pada data itu.
+- **D.** Ukuran tidak pernah berpengaruh pada siapa pun.
 
-**Kunci: C.** Angka 8 dari 10 lebih besar daripada 5 dari 10 pada keadaan yang disamakan. Data satu simulasi tidak menetapkan keadaan semua anak atau diagnosis medis.
+**Kunci: C.** Delapan keberhasilan lebih banyak dari lima pada jumlah kesempatan sama. Catatan ini tidak menetapkan hasil semua orang atau diagnosis penglihatan.
 
-## 38. Sedang
+## 38. Sedang — ID 38716
 
-Bima melihat gelas, lalu mendengar gelas itu diketuk perlahan oleh guru. Informasi mana yang perlu pendengaran, bukan hanya penglihatan?
+Bima melihat alat musik di meja guru, kemudian mendengar satu ketukan lembut darinya. Ciri apa yang ia peroleh dari pendengaran?
 
-A. Warna bening pada gelas
-B. Letak gelas di sebelah buku
-C. Bentuk bibir gelas yang bulat
-D. Bunyi ketukan yang nyaring
+- **A.** Warna alat
+- **B.** Bentuk alat
+- **C.** Posisi alat di meja
+- **D.** Nada ketukan
 
-**Kunci: D.** Nyaring adalah keterangan bunyi. Tiga informasi lain pada situasi itu diperoleh dengan melihat gelas dan sekitarnya.
+**Kunci: D.** Nada adalah informasi bunyi. Bentuk, warna, dan posisi dapat diketahui dengan melihat.
 
-## 39. Sedang
+## 39. Sedang — ID 38718
 
-Sebuah model pembelajaran menuliskan urutan cahaya dari benda → mata → pesan saraf → otak mengenali benda. Apa akibat penghalang buram ditempatkan antara benda dan mata?
+Pada ilustrasi, jalur dari buku menuju mata terhalang papan buram. Apa akibatnya?
 
-A. Buku harus berubah warna ketika tidak terlihat oleh mata
-B. Seluruh ruang harus menjadi gelap ketika satu buku ditutupi papan
-C. Informasi visual dari benda dapat terhalang sebelum diterima mata
-D. Mata tetap menerima gambar buku secara lengkap karena penghalang tidak menyentuh buku
 
-**Kunci: C.** Jalur cahaya terganggu sebelum mencapai mata. Model ini tidak menyatakan bahwa benda berubah warna atau bahwa cahaya dapat masuk melalui telinga untuk dilihat.
+![Ilustrasi soal](gambar/revisi-sains3-indra-039-v1.png)
 
-## 40. Sedang
 
-Seorang anak mengatakan bahwa cabai terasa membakar sehingga “pedas” pasti rasa dasar keenam. Pernyataan yang lebih tepat ialah ....
 
-A. Sensasi membakar dari cabai berbeda dari lima rasa dasar yang dipelajari
-B. Semua makanan pahit pasti menimbulkan sensasi pedas
-C. Pedas adalah nama lain untuk rasa asin
-D. Hidung menerima sensasi pedas tanpa peran saraf di mulut
+- **A.** Benda harus berubah warna.
+- **B.** Pesan dari telinga menggantikan cahaya secara langsung.
+- **C.** Cahaya dari benda dapat terhalang sebelum sampai ke mata.
+- **D.** Papan membuat seluruh sistem saraf berhenti.
 
-**Kunci: A.** Sensasi membakar melibatkan penerima rangsangan kimia dan berbeda dari rasa dasar manis, asin, asam, pahit, serta umami. Tidak perlu mencicipi cabai untuk mempelajari perbedaan ini.
+**Kunci: C.** Jalur cahaya dari benda terputus oleh penghalang buram. Benda tidak harus berubah warna ketika tidak terlihat.
 
-## 41. Sedang
+## 40. Sedang — ID 38720
 
-Saat membandingkan kemampuan mengenali pola sentuhan dengan dan tanpa sarung tangan, mengapa pola benda serta tangan pengamat perlu dibuat sama?
+Bacaan menjelaskan bahwa cabai dapat menimbulkan sensasi membakar di mulut. Mengapa pedas tidak dimasukkan ke dalam lima rasa dasar yang biasa dipelajari?
 
-A. Agar perbedaan hasil tidak sekaligus disebabkan oleh pola atau tangan yang berbeda
-B. Agar sarung tangan pasti menghasilkan nilai lebih baik
-C. Agar informasi warna berubah menjadi informasi rasa
-D. Agar pengamat tidak perlu mencatat hasil
+- **A.** Sensasi membakar berbeda dari rasa dasar, walaupun keduanya dirasakan di mulut.
+- **B.** Pedas adalah nama lain asin.
+- **C.** Pedas adalah jenis warna.
+- **D.** Pedas adalah bunyi ketika makanan dikunyah.
 
-**Kunci: A.** Jika beberapa hal ikut berubah, penyebab perbedaan lebih sulit dipisahkan. Membuat pola dan tangan sama membantu memeriksa pengaruh sarung tangan.
+**Kunci: A.** Penerima rangsangan kimia lain berperan dalam sensasi membakar. Rasa dasar yang dipelajari meliputi manis, asam, asin, pahit, dan umami. Tidak perlu mencicipi cabai untuk memahami perbedaan.
 
-## 42. Sedang
+## 41. Sedang — ID 38722
+
+Pada kartu percobaan rekaan, hasil pengenalan pola dengan dan tanpa sarung tangan dibandingkan. Mengapa bentuk pola dan tangan yang digunakan dicatat sama?
+
+- **A.** Agar perubahan hasil tidak sekaligus berasal dari pola atau tangan yang berbeda.
+- **B.** Agar hasil dengan sarung tangan pasti lebih tinggi.
+- **C.** Agar tekstur berubah menjadi warna.
+- **D.** Agar hasil lama dapat digunakan sebagai hasil baru.
+
+**Kunci: A.** Menjaga kondisi lain sama membantu menilai faktor sarung tangan. Hal itu belum menjamin hasil tertentu.
+
+## 42. Sedang — ID 38724
 
 Papan pengumuman menyediakan tulisan besar dan rekaman suara dengan isi yang sama. Apa manfaat dua bentuk penyampaian tersebut?
 
-A. Orang dapat memperoleh pesan melalui jalur informasi yang sesuai kebutuhannya
-B. Rekaman suara membuat ukuran tulisan tidak penting bagi siapa pun
-C. Tulisan hanya berguna bila rekaman sedang dimatikan
-D. Semua orang wajib memakai keduanya pada saat yang sama
+- **A.** Orang dapat memperoleh pesan melalui jalur informasi yang sesuai kebutuhannya
+- **B.** Rekaman suara membuat ukuran tulisan tidak penting bagi siapa pun
+- **C.** Tulisan hanya berguna bila rekaman sedang dimatikan
+- **D.** Semua orang wajib memakai keduanya pada saat yang sama
 
 **Kunci: A.** Dua bentuk penyampaian memberi pilihan akses. Kebutuhan penerima dapat berbeda, sehingga tidak semuanya harus memakai jalur yang sama.
 
-## 43. Sedang
+## 43. Sedang — ID 38726
 
 Pada permainan menebak isi kantong, sebuah benda berbunyi gemerincing saat kantong digoyang oleh guru. Apakah itu sudah membuktikan bendanya sebuah kunci?
 
-A. Sudah, gemerincing hanya bisa dibuat oleh kunci
-B. Sudah, asalkan kantongnya berwarna gelap
-C. Belum, benda lain juga dapat menghasilkan gemerincing
-D. Belum, karena telinga hanya menerima warna benda
+- **A.** Sudah, gemerincing hanya bisa dibuat oleh kunci
+- **B.** Sudah, asalkan kantongnya berwarna gelap
+- **C.** Belum, benda lain juga dapat menghasilkan gemerincing
+- **D.** Belum, karena telinga hanya menerima warna benda
 
 **Kunci: C.** Bunyi membantu mempersempit dugaan, tetapi beberapa benda dapat menghasilkan bunyi serupa. Petunjuk tambahan masih diperlukan untuk memastikan jenis benda.
 
-## 44. Sedang
+## 44. Sedang — ID 38728
 
 Dua kartu sama-sama berwarna kuning. Satu bergambar lingkaran dan satu bergambar segitiga. Petunjuk visual apa yang paling membantu membedakan keduanya?
 
-A. Bentuk gambar
-B. Bunyi meja
-C. Bau kertas
-D. Warna kuning saja
+- **A.** Bentuk gambar
+- **B.** Bunyi meja
+- **C.** Bau kertas
+- **D.** Warna kuning saja
 
 **Kunci: A.** Warna keduanya sama, sedangkan bentuk gambarnya berbeda. Karena yang diminta petunjuk visual, aroma atau bunyi bukan jawaban yang sesuai.
 
-## 45. Sedang
+## 45. Sedang — ID 38730
 
-Mata berkedip ketika terkena hembusan ringan yang datang tiba-tiba. Apa yang dapat dipelajari dari contoh ini?
+Dalam video pembelajaran, kelopak mata menutup cepat saat datang rangsangan mendadak. Apa yang ditunjukkan peristiwa berkedip itu?
 
-A. Gerak yang melindungi mata harus selalu sama dengan gerak yang dilakukan ketika diminta guru
-B. Sebagian tanggapan perlindungan tubuh dapat berlangsung cepat tanpa diputuskan secara sengaja terlebih dahulu
-C. Setiap kedipan harus dipilih secara sadar sebelum terjadi
-D. Kedipan yang cepat berarti tubuh tidak menerima rangsangan dari luar
+- **A.** Semua gerakan perlindungan harus menunggu perintah.
+- **B.** Sebagian tanggapan perlindungan berlangsung tanpa direncanakan dengan sadar.
+- **C.** Mata tidak menerima rangsangan apa pun.
+- **D.** Setiap kedipan dilakukan dengan sengaja.
 
-**Kunci: B.** Berkedip termasuk tanggapan yang dapat membantu melindungi mata. Contoh ini tidak memberikan ukuran cahaya dan tidak menilai kerja telinga.
+**Kunci: B.** Kedipan dapat menjadi respons cepat yang membantu melindungi mata. Tidak diperlukan percobaan langsung pada mata.
 
-## 46. Sedang
+## 46. Sedang — ID 38732
 
 Seorang anak menilai air dalam dua botol dari warna botol: biru pasti dingin dan merah pasti panas. Apa kelemahan penilaian itu?
 
-A. Warna botol sudah cukup untuk menentukan suhu tepat tanpa memeriksa isinya
-B. Bentuk botol saja lebih tepat daripada alat ukur untuk menentukan suhu isinya
-C. Kedua isi botol pasti bersuhu sama karena keduanya berisi air
-D. Warna botol tidak cukup untuk memastikan suhu isinya
+- **A.** Warna botol sudah cukup untuk menentukan suhu tepat tanpa memeriksa isinya
+- **B.** Bentuk botol saja lebih tepat daripada alat ukur untuk menentukan suhu isinya
+- **C.** Kedua isi botol pasti bersuhu sama karena keduanya berisi air
+- **D.** Warna botol tidak cukup untuk memastikan suhu isinya
 
 **Kunci: D.** Warna kemasan tidak menetapkan suhu cairan. Jika suhu diperlukan, orang dewasa dapat membantu memakai alat ukur yang sesuai; jangan menguji benda yang tidak diketahui dengan menyentuh atau mencicipinya.
 
-## 47. Sedang
+## 47. Sedang — ID 38734
 
-Dalam simulasi aman, tiga bunyi mempunyai kode: satu ketukan berarti diam, dua berarti angkat kartu, tiga berarti turunkan kartu. Jika terdengar dua ketukan, tanggapan yang sesuai adalah ....
+Dalam permainan kartu simbol, 1 ketukan berarti diam, 2 berarti angkat kartu, 3 berarti turunkan kartu. Peserta mengenali tanda dua ketukan. Gerakan apa sesuai kode?
 
-A. tetap diam
-B. menurunkan kartu
-C. mengetuk meja tiga kali
-D. mengangkat kartu
+- **A.** Turunkan kartu
+- **B.** Tetap diam
+- **C.** Ganti kartu
+- **D.** Angkat kartu
 
-**Kunci: D.** Informasi bunyi perlu dihubungkan dengan aturan yang telah disepakati. Kode dua ketukan meminta gerak mengangkat kartu.
+**Kunci: D.** Makna tanda telah disepakati. Informasi dua ketukan diikuti gerak mengangkat kartu.
 
-## 48. Sedang
+## 48. Sedang — ID 38736
 
-Mira mengenali teman dari suaranya meskipun terhalang tirai. Apa yang dapat disimpulkan?
+Mira mengenali suara tokoh dalam cerita audio, meskipun gambarnya belum tampil. Apa yang dapat disimpulkan?
 
-A. Mengenali suara memastikan Mira juga mengetahui warna baju teman
-B. Jika sumber tertutup tirai, suara yang terdengar pasti milik orang lain
-C. Informasi bunyi membantu Mira mengenali teman dalam keadaan itu
-D. Mira telah melihat wajah teman hanya karena berhasil mengenali suaranya
+- **A.** Mira pasti tahu warna pakaian tokoh saat itu.
+- **B.** Mira pasti melihat tokoh di dalam rekaman audio.
+- **C.** Bunyi membantu Mira mengenali tokoh.
+- **D.** Semua suara harus berasal dari tokoh yang sama.
 
-**Kunci: C.** Suara dapat menjadi petunjuk identitas. Namun warna baju atau seluruh ciri teman tidak otomatis diketahui dari suara saja.
+**Kunci: C.** Ciri suara dapat menjadi petunjuk pengenalan. Informasi visual seperti pakaian tidak otomatis diperoleh dari suara.
 
-## 49. Sedang
+## 49. Sedang — ID 74864
 
-Bagan sederhana jalur makanan menunjukkan mulut→kerongkongan→lambung→usus halus. Bagian sesudah lambung menurut bagan ialah ....
+Tiga kartu jalur makanan sudah disusun: mulut, kerongkongan, lambung. Setelah lambung, makanan bergerak menuju bagian mana dalam bagan pencernaan sederhana?
 
-A. paru-paru
-B. kerongkongan kembali
-C. mulut
-D. usus halus
+- **A.** Paru-paru
+- **B.** Mulut kembali
+- **C.** Jantung
+- **D.** Usus halus
 
-**Kunci: D.** Baca arah bagan sesuai jalur yang dinyatakan. Pertanyaan menelusuri urutan pencernaan, bukan jalur udara atau darah.
+**Kunci: D.** Dari lambung, isi makanan secara bertahap diteruskan ke usus halus untuk pencernaan lebih lanjut dan penyerapan zat gizi.
 
-## 50. Sedang
+## 50. Sedang — ID 74866
 
-Pernyataan “jantung membuat oksigen lalu paru-paru memompa darah ke seluruh tubuh” perlu dibetulkan menjadi ....
+Pada poster IPA tertulis “jantung mengambil oksigen dari udara, sedangkan paru-paru memompa darah”. Perbaikan mana menjelaskan fungsi keduanya secara tepat?
 
-A. paru-paru membuat semua tulang
-B. keduanya hanya menyimpan makanan
-C. paru-paru menukar gas dengan darah, jantung memompa darah
-D. jantung mengunyah makanan, paru-paru menyerap semua zat gizi
+- **A.** Jantung dan paru-paru sama-sama menghasilkan oksigen.
+- **B.** Jantung menyerap zat gizi, paru-paru mengedarkan seluruh darah.
+- **C.** Paru-paru menukar gas dengan darah dan jantung memompa darah.
+- **D.** Paru-paru memompa darah dan jantung mengunyah makanan.
 
-**Kunci: C.** Dua fungsi tertukar pada pernyataan awal. Pertukaran gas dan pemompaan darah bekerja saling mendukung tetapi berbeda.
+**Kunci: C.** Pertukaran gas berlangsung di paru-paru. Jantung menjadi pompa aliran darah ke paru-paru dan bagian tubuh lain.
 
-## 51. Sedang
+## 51. Sedang — ID 74868
 
-Napas tercatat lebih sering sesudah aktivitas dibanding sebelum pada seorang anak. Kesimpulan yang tepat ialah ....
+Pada dua catatan rekaan dengan selang pengamatan sama, jumlah napas sesudah bergerak lebih banyak daripada sebelum bergerak. Kesimpulan apa yang didukung oleh catatan itu?
 
-A. semua anak pasti mempunyai angka sama
-B. anak pasti sakit
-C. aktivitas membuat semua organ berhenti
-D. frekuensi napas anak itu meningkat pada dua pengamatan tersebut
+- **A.** Setiap anak pasti memiliki angka yang sama.
+- **B.** Contoh itu sudah membuktikan anak mengalami penyakit tertentu.
+- **C.** Semua organ berhenti setelah bergerak.
+- **D.** Jumlah napas teramati meningkat pada contoh tersebut.
 
-**Kunci: D.** Data mendukung perubahan teramati pada orang dan waktu tersebut, bukan diagnosis atau pola universal seluruh anak.
+**Kunci: D.** Data rekaan menunjukkan perubahan jumlah pada selang setara. Angka tersebut tidak menyediakan diagnosis atau aturan universal bagi semua anak.
 
-## 52. Sedang
+## 52. Sedang — ID 74870
 
-Dua anak mencatat gerak napas selama 30 dan 60 detik, masing-masing 12 dan 20. Angka mentah belum langsung dibandingkan karena ....
+Tabel contoh mencatat 8 kejadian pada selang 20 detik dan 14 kejadian pada selang 40 detik. Mengapa angka mentah 8 dan 14 belum langsung menunjukkan laju yang lebih besar?
 
-A. angka 12 selalu lebih tinggi
-B. data waktu tidak pernah berguna
-C. semua anak harus bernama sama
-D. durasi pencatatan berbeda
+- **A.** Karena semua angka di atas 10 pasti lebih cepat.
+- **B.** Karena kedua contoh harus memiliki nama sama.
+- **C.** Karena angka yang lebih kecil selalu menunjukkan laju lebih besar.
+- **D.** Karena selang pencatatan berbeda.
 
-**Kunci: D.** Perbandingan frekuensi memerlukan selang setara. P ada contoh,12 per 30 detik setara 24 per menit, berbeda dari membandingkan 12 dan 20 langsung.
+**Kunci: D.** Frekuensi membandingkan banyak kejadian per selang waktu. Samakan satuan waktunya sebelum membandingkan, tanpa menjadikan angka contoh sebagai nilai kesehatan.
 
-## 53. Sedang
+## 53. Sedang — ID 74872
 
-Makanan sudah halus setelah dikunyah, tetapi pencernaan tidak berhenti di mulut karena ....
+Beni berkata bahwa setelah roti menjadi halus di mulut, seluruh zat gizinya sudah terserap. Mengapa pernyataan ini tidak tepat?
 
-A. semua makanan langsung menjadi darah di gigi
-B. usus tidak berhubungan makanan
-C. kerongkongan hanya jalan udara
-D. bagian lain melanjutkan pemecahan serta penyerapan
+- **A.** Gigi langsung mengedarkan seluruh zat gizi ke darah.
+- **B.** Kerongkongan menggantikan semua fungsi lambung dan usus.
+- **C.** Makanan yang sudah halus tidak memerlukan pencernaan lagi.
+- **D.** Pencernaan berlanjut di organ lain, dan sebagian besar penyerapan zat gizi terjadi di usus halus.
 
-**Kunci: D.** Pengunyahan merupakan awal, sedangkan proses serta penyerapan melibatkan bagian lain. Bentuk halus tidak berarti seluruh zat gizi sudah diserap.
+**Kunci: D.** Pengunyahan adalah bagian awal proses pencernaan. Zat gizi umumnya perlu dicerna lebih lanjut sebelum diserap, terutama di usus halus.
 
-## 54. Sedang
+## 54. Sedang — ID 74874
 
-Mata menerima informasi cahaya, otak mengolah, lalu tangan menunjuk gambar. Urutan model respons yang tepat ialah ....
+Saat melihat lambang panah pada kartu, Lia memahami artinya lalu menunjuk ke arah yang dimaksud. Mana urutan sederhana yang menggambarkan proses ini?
 
-A. penerimaan informasi–pengolahan–gerak tanggapan
-B. pengolahan–penerimaan tanpa hubungan
-C. gerak–makanan–warna pakaian
-D. semua dilakukan kuku saja
+- **A.** Mata menerima informasi, otak mengolah, otot membantu gerak tanggapan.
+- **B.** Otot bergerak, mata mengolah informasi, lambung melihat lambang.
+- **C.** Jantung membaca lambang, mata memompa darah, tangan mengolah makanan.
+- **D.** Gerak tangan selalu terjadi sebelum informasi diterima.
 
-**Kunci: A.** Model sederhana memisahkan peran penerima, pengolah dan respons yang terhubung. Ia tidak menjelaskan semua rincian tubuh, tetapi menjaga hubungan utama.
+**Kunci: A.** Informasi visual diterima mata, diolah sistem saraf, dan respons gerak melibatkan otot. Bagan ini menyederhanakan banyak hubungan tubuh yang nyata.
 
-## 55. Sedang
+## 55. Sedang — ID 74876
 
-Seseorang mendengar aba-aba tetapi belum bergerak. Data itu belum menentukan ....
+Dalam latihan, seorang murid mendengar instruksi tetapi belum mengangkat kartu. Apakah data itu cukup untuk menyatakan organ tubuh tertentu tidak berfungsi?
 
-A. bahwa aba-aba terdengar menurut keterangan
-B. bahwa seluruh jalur respons pasti gagal pada organ tertentu
-C. bahwa gerak belum diamati
-D. bahwa informasi tambahan diperlukan
+- **A.** Ya; keterlambatan selalu membuktikan telinga tidak berfungsi.
+- **B.** Tidak; banyak alasan mungkin menjelaskan respons yang belum dilakukan.
+- **C.** Ya; data pasti menunjukkan otot tidak dapat digunakan.
+- **D.** Tidak; karena instruksi pasti belum terdengar.
 
-**Kunci: B.** Banyak kemungkinan dapat memengaruhi respons. Keterangan terbatas tidak cukup menunjuk satu organ sebagai sumber masalah atau diagnosis.
+**Kunci: B.** Diketahui instruksi terdengar dan gerak belum terjadi. Penyebabnya belum diketahui; satu pengamatan tidak cukup untuk menentukan gangguan organ.
 
-## 56. Sedang
+## 56. Sedang — ID 74878
 
-Denyut dihitung sesudah aktivitas sambil posisi alat ukur berubah. Sebelum menyebut perubahan hanya akibat aktivitas, perlu ....
+Dua angka dalam contoh tabel denyut diperoleh dengan cara pencatatan yang berbeda. Sebelum menyimpulkan perubahan berasal dari aktivitas saja, apa yang perlu diperiksa?
 
-A. menganggap semua hasil ukur salah
-B. pemeriksaan dengan cara ukur sebanding
-C. menyamakan angka dengan tebakan
-D. mengabaikan perubahan alat
+- **A.** Apakah warna tabel sama.
+- **B.** Apakah metode dan selang pengamatannya sebanding.
+- **C.** Apakah angka terbesar disukai pengamat.
+- **D.** Apakah nama kedua kegiatan sama panjang.
 
-**Kunci: B.** Aktivitas dan pengukuran sama-sama berubah. Cara sebanding membantu menelaah hasil tanpa mengarang sebab tunggal.
+**Kunci: B.** Perbedaan cara ukur dapat memengaruhi hasil. Penilaian harus mempertimbangkan metode dan waktu sebelum menghubungkan perubahan dengan aktivitas.
 
-## 57. Sedang
+## 57. Sedang — ID 74880
 
-Bagan oksigen memuat udara→paru-paru→darah→bagian tubuh. Panah langsung udara→tulang yang melewati semua bagian lain ....
+Bagan untuk menjelaskan pengantaran oksigen memiliki empat bagian: udara yang dihirup, paru-paru, darah, dan jaringan tubuh. Seorang murid menghapus paru-paru serta darah dari bagan. Mengapa bagan menjadi kurang tepat?
 
-A. pasti benar karena lebih pendek
-B. tidak mewakili jalur pada model yang diberikan
-C. menghapus kebutuhan bernapas
-D. berarti tulang membuat udara
+- **A.** Udara tidak memiliki oksigen sebelum bagan dibuat.
+- **B.** Hubungan pertukaran oksigen ke darah dan pengantaran ke jaringan tidak lagi terlihat.
+- **C.** Oksigen hanya dapat berada pada gambar paru-paru.
+- **D.** Jaringan tubuh tidak menggunakan oksigen sama sekali.
 
-**Kunci: B.** Model menekankan hubungan pertukaran serta pengangkutan. Memendekkan gambar tidak boleh menghilangkan hubungan yang menjadi tujuan penjelasan.
+**Kunci: B.** Bagan harus memperlihatkan oksigen dari udara berpindah ke darah di paru-paru lalu diangkut ke jaringan. Ini peran utama dari dua sistem yang saling berkaitan.
 
-## 58. Sedang
+## 58. Sedang — ID 74882
 
-Kartu A berfungsi memompa darah, B tempat utama penyerapan zat gizi. Pasangan yang sesuai ialah ....
+Setelah zat gizi dari makanan diserap melalui usus halus, tubuh perlu membawanya ke bagian lain. Sistem mana yang membantu membawa banyak zat gizi melalui darah?
 
-A. A jantung, B usus halus
-B. A rambut, B kuku
-C. A usus halus, B jantung
-D. A gigi, B telinga
+- **A.** Sistem peredaran darah
+- **B.** Sistem rangka saja
+- **C.** Sistem indra penglihatan
+- **D.** Sistem pernapasan saja
 
-**Kunci: A.** Pemompaan dan penyerapan merupakan fungsi berbeda. Nama bagian perlu dicocokkan dengan fungsi, bukan hanya posisi di tubuh.
+**Kunci: A.** Banyak zat gizi yang terserap masuk ke darah dan diedarkan ke berbagai jaringan. Sebagian zat gizi, misalnya sebagian besar lemak yang diserap, melewati sistem limfa terlebih dahulu.
 
-## 59. Sedang
+## 59. Sedang — ID 74884
 
-Perbandingan kemampuan mengingat memakai satu anak saat tenang dan anak lain saat sangat bising. Kesimpulan mengenai kebisingan saja terbatas karena ....
+Dua murid mendapat hasil berbeda dalam permainan mencocokkan gambar. P bermain di ruang tenang, Q di ruang ramai, dan keduanya orang berbeda. Apakah hasil sudah membuktikan pengaruh suasana ruang saja?
 
-A. orang dan keadaan sama-sama berubah
-B. angka hasil pasti diagnosis
-C. semua anak sama di semua keadaan
-D. suara tidak pernah berpengaruh pada tugas
+- **A.** Belum; suasana dan peserta berbeda sekaligus.
+- **B.** Sudah, karena hasilnya berbeda.
+- **C.** Belum, karena suasana pasti tidak berpengaruh.
+- **D.** Sudah, dan dapat digunakan sebagai diagnosis tubuh peserta.
 
-**Kunci: A.** Perbandingan mengubah dua faktor. Tujuan menelaah kondisi memerlukan rancangan sebanding, bukan penilaian kesehatan pribadi dari hasil belajar.
+**Kunci: A.** Perbandingan mengubah peserta serta lingkungan. Hasil belum mengisolasi pengaruh suasana, dan permainan bukan pemeriksaan medis.
 
-## 60. Sedang
+## 60. Sedang — ID 74886
 
-Dua catatan menyebut “20”, satu banyak napas per menit, satu detik waktu tanggap pada simulasi. Keduanya ....
+Satu tabel contoh menulis 20 kejadian napas per menit, tabel lain 20 detik waktu tanggap pada simulasi. Apakah kedua angka mengukur hal sama?
 
-A. dapat dijumlah sebagai 40 napas
-B. pasti organ sama
-C. berbeda jenis ukuran walau angkanya sama
-D. pasti kemampuan sama
+- **A.** Ya, karena nilainya sama-sama 20.
+- **B.** Ya, karena keduanya mengukur jumlah napas.
+- **C.** Tidak; yang pertama frekuensi, yang kedua durasi.
+- **D.** Tidak, tetapi keduanya dapat dijumlah menjadi 40 detik respons.
 
-**Kunci: C.** Satuan dan makna menentukan apa yang diukur. Angka sama tidak membuat frekuensi dan durasi menjadi satu besaran.
+**Kunci: C.** Besaran dan satuannya berbeda. Frekuensi adalah banyak kejadian per waktu, sedangkan durasi menyatakan lama suatu proses.
 
-## 61. Sulit
+## 61. Sulit — ID 38762
 
-Empat keping aman disentuh mempunyai ciri: P bulat licin, Q bulat beralur, R persegi licin, S persegi beralur. Sebuah keping dipilih tanpa diperlihatkan. Tiap pemeriksaan hanya menjawab satu pertanyaan ya/tidak: “Apakah bulat?” atau “Apakah licin?” Jawaban selalu benar. Berapa pemeriksaan paling sedikit yang cukup untuk menentukan keping mana pun, termasuk pada keadaan paling sulit?
+Kartu katalog memuat empat jenis keping, seperti pada gambar. Seorang tokoh hanya boleh menanyakan satu ciri setiap kali: bentuknya bulat atau bukan, permukaannya licin atau bukan. Berapa pertanyaan minimum yang menjamin jenis keping mana pun dikenali?
 
-A. Satu; cukup memeriksa bentuknya
-B. Empat; setiap keping harus ditanyakan namanya
-C. Tiga; bentuk harus diperiksa dua kali sebelum permukaan
-D. Dua; periksa bentuk dan permukaannya
 
-**Kunci: D.** Satu pertanyaan bentuk masih menyisakan dua keping, dan satu pertanyaan permukaan juga menyisakan dua. Dua jawaban memberi empat pasangan berbeda: bulat/licin P, bulat/beralur Q, persegi/licin R, persegi/beralur S. Jadi dua cukup dan satu belum cukup.
+![Ilustrasi soal](gambar/revisi-sains3-indra-061-v2.png)
 
-## 62. Sulit
 
-Catatan simulasi membaca huruf memakai anak, jarak, dan jenis huruf yang sama. Dari 10 kartu tiap keadaan, hasil benar ialah: huruf kecil/cahaya redup 2, kecil/cukup terang 6, besar/redup 8, besar/cukup terang 9. Pernyataan mana memakai dua perbandingan yang tepat?
 
-A. Memperbesar huruf hanya membantu pada cahaya redup, tidak pada keadaan terang
-B. Huruf besar dan kecil memperoleh tambahan benar yang sama ketika penerangan cukup
-C. Kartu kecil dengan penerangan cukup lebih sering benar daripada kartu besar pada cahaya redup
-D. Penerangan cukup membantu kedua ukuran, tetapi kenaikannya lebih besar pada huruf kecil
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-**Kunci: D.** Untuk huruf kecil, benar naik dari 2 menjadi 6, bertambah 4. Untuk huruf besar naik dari 8 menjadi 9, bertambah 1. Jadi keduanya membaik, dengan kenaikan lebih besar pada huruf kecil. Pada terang, memperbesar juga menaikkan 6 menjadi 9; angka 6 masih di bawah 8.
+**Kunci: D.** Satu jawaban masih menyisakan dua kemungkinan. Dua jawaban tentang bentuk dan permukaan membentuk empat pasangan berbeda, masing-masing tepat satu keping.
 
-## 63. Sulit
+## 62. Sulit — ID 38764
 
-Dalam cerita latihan, Rani mengangkat kartu untuk lampu biru terang dan tidak mengangkat untuk lampu hijau redup. Ada dua dugaan: ia mengangkat tepat ketika warnanya biru, atau ia mengangkat tepat ketika lampunya terang. Keduanya cocok dengan dua kejadian tadi. Pasangan tampilan berikut mana paling berguna membedakan kedua dugaan, bila aturan masing-masing dugaan akan diikuti dengan tepat?
+Tabel model menunjukkan banyak tulisan yang dikenali dari sepuluh kartu tiap keadaan. Jenis huruf dan jarak tetap. Apa yang ditunjukkan perbandingan kolom cahaya redup dengan cahaya cukup?
 
-A. Biru redup dan hijau terang
-B. Biru terang dan biru terang lagi
-C. Biru terang dan hijau redup lagi
-D. Hijau redup dan hijau redup lagi
 
-**Kunci: A.** Pada biru redup, dugaan warna memprediksi mengangkat, sedangkan dugaan terang memprediksi tidak. Pada hijau terang prediksinya berbalik. Dua tampilan lama menghasilkan prediksi sama pada kedua dugaan, sehingga pengulangannya belum memisahkan kedua penjelasan.
+![Ilustrasi soal](gambar/revisi-sains3-indra-062-v1.png)
 
-## 64. Sulit
 
-Sebuah tanda mulai harus diterima dalam tiga keadaan yang mungkin: hanya papan terlihat, hanya bel terdengar, atau keduanya tidak dapat diterima tetapi getaran gelang masih terasa. Dalam model ini, papan berbiaya 2 kupon, bel 2, gelang 5. Gelang juga dapat diterima pada dua keadaan pertama. Semua makna tanda telah disepakati. Pilihan termurah yang menjamin tanda diterima pada ketiga keadaan ialah ....
 
-A. papan dan bel, 4 kupon
-B. papan dan gelang, 7 kupon
-C. bel dan gelang, 7 kupon
-D. gelang saja, 5 kupon
+- **A.** Keduanya meningkat dengan jumlah tambahan sama.
+- **B.** Huruf besar meningkat, huruf kecil tidak.
+- **C.** Huruf kecil meningkat, huruf besar berkurang.
+- **D.** Keduanya meningkat, tetapi jumlah tambahan pengenalan lebih besar pada huruf kecil.
 
-**Kunci: D.** Pada keadaan ketiga hanya getaran dapat diterima, sehingga gelang wajib ada. Gelang sendiri dinyatakan dapat diterima pada dua keadaan lain juga, jadi biayanya cukup 5. Papan bersama bel lebih murah tetapi gagal pada keadaan ketiga; menambah salah satunya pada gelang tidak diperlukan untuk tujuan ini.
+**Kunci: D.** Huruf kecil naik dari 2 ke 6, bertambah 4. Huruf besar naik dari 8 ke 9, bertambah 1. Angka rekaan ini bukan ukuran kesehatan mata.
 
-## 65. Sulit
+## 63. Sulit — ID 38766
 
-Waktu antara tanda muncul dan tombol ditekan dicatat dalam tiga putaran simulasi. Raka: 1, 5, dan 2 satuan waktu; Nisa: 3, 3, dan 3. Penyelenggara menilai dua hal berbeda: jumlah waktu tiga putaran paling kecil dan waktu terlama dalam satu putaran paling kecil. Penilaian mana tepat tanpa menyimpulkan kesehatan peserta?
+Dalam animasi, kartu biru terang membuat tokoh mengangkat tangan; kartu hijau redup tidak. Dua aturan diduga: warna biru saja menentukan gerak, atau terang saja menentukan gerak. Pasangan kartu mana menguji kedua dugaan dengan prediksi berlawanan?
 
-A. Keduanya seri pada kedua ukuran karena sama-sama ikut tiga putaran
-B. Nisa unggul pada kedua ukuran karena ketiga hasilnya sama
-C. Raka unggul pada jumlah waktu, Nisa unggul pada waktu terlama
-D. Raka unggul pada kedua ukuran karena satu putarannya hanya 1
+- **A.** Biru redup dan hijau terang
+- **B.** Biru terang dua kali
+- **C.** Biru terang dan hijau redup
+- **D.** Hijau redup dua kali
 
-**Kunci: C.** Jumlah Raka 8, lebih kecil daripada Nisa 9. Namun waktu terlama Raka 5, sedangkan Nisa 3, sehingga Nisa lebih baik pada ukuran waktu terlama. Dua ukuran dapat menghasilkan pilihan berbeda; data permainan ini bukan diagnosis kesehatan.
+**Kunci: A.** Untuk biru redup, aturan warna meminta angkat tangan dan aturan terang tidak. Pada hijau terang, prediksi kedua aturan berbalik. Dua kartu lama cocok dengan kedua aturan.
 
-## 66. Sulit
+## 64. Sulit — ID 38768
+
+Tiga kelompok dalam model perlu pesan yang sama. Kelompok I dapat mengakses papan visual atau getaran; II dapat mengakses rekaman suara atau getaran; III hanya dapat mengakses papan visual. Biaya papan 2 kupon, rekaman 2, getaran 5. Pilihan termurah yang mencakup semua kelompok?
+
+- **A.** Getaran saja, 5 kupon
+- **B.** Papan dan getaran, 7 kupon
+- **C.** Rekaman dan getaran, 7 kupon
+- **D.** Papan dan rekaman, 4 kupon
+
+**Kunci: D.** Kelompok III membutuhkan papan. Papan melayani I dan III. Untuk II, rekaman 2 kupon lebih murah daripada getaran 5, sehingga total minimum 4.
+
+## 65. Sulit — ID 38770
+
+Robot animasi A menyelesaikan tanggapan dalam 1, 5, dan 2 satuan waktu; B dalam 3, 3, dan 3. Pengamat membandingkan jumlah waktu seluruh tanggapan dan waktu terlama satu tanggapan. Robot mana unggul pada tiap ukuran?
+
+- **A.** A pada kedua ukuran.
+- **B.** B pada kedua ukuran.
+- **C.** A pada jumlah waktu, B pada waktu terlama.
+- **D.** B pada jumlah waktu, A pada waktu terlama.
+
+**Kunci: C.** Jumlah A 8 dan B 9, sehingga A lebih kecil. Waktu terlama A 5, B 3, sehingga B lebih kecil. Pilihan bergantung pada ukuran yang dipakai.
+
+## 66. Sulit — ID 38772
 
 Dalam rekaman pembelajaran, tiga anak sudah dapat menyebut tanda “mulai” ketika melihatnya. Sesudahnya hanya Edo mengangkat tangan. Diketahui Edo mendapat perintah mengangkat tangan; Lili diminta mengangguk dan melakukannya; Seno belum diberi tahu tanggapan apa yang diminta. Mengapa menghitung tangan terangkat saja tidak cukup menilai penerimaan tanda?
 
-A. Penerimaan Edo sudah terbukti, tetapi anggukan Lili belum dapat dihitung sebagai tanggapan walaupun itu perintahnya
-B. Tanda sudah dikenali ketiganya, tetapi tugas tanggapannya berbeda atau belum dijelaskan
-C. Ketiganya baru dapat dianggap mengenali tanda setelah memberikan gerak tangan yang sama, meskipun perintahnya berbeda
-D. Lili menerima tanda, tetapi ketidakjelasan tugas Seno membuktikan ia tidak menerima informasi visual
+- **A.** Penerimaan Edo sudah terbukti, tetapi anggukan Lili belum dapat dihitung sebagai tanggapan walaupun itu perintahnya
+- **B.** Tanda sudah dikenali ketiganya, tetapi tugas tanggapannya berbeda atau belum dijelaskan
+- **C.** Ketiganya baru dapat dianggap mengenali tanda setelah memberikan gerak tangan yang sama, meskipun perintahnya berbeda
+- **D.** Lili menerima tanda, tetapi ketidakjelasan tugas Seno membuktikan ia tidak menerima informasi visual
 
 **Kunci: B.** Kemampuan menyebut tanda menunjukkan informasi sudah dikenali. Lili memberikan tanggapan lain sesuai perintah, sedangkan Seno belum mendapat aturan. Satu jenis gerak tidak boleh dijadikan satu-satunya bukti penerimaan bila perintahnya tidak sama.
 
-## 67. Sulit
+## 67. Sulit — ID 38774
 
-Poster lama menyebut manis hanya di ujung lidah dan asam hanya di sisi. Catatan simulasi memuat 12 pengenalan: tiga manis di ujung, tiga asam di ujung, tiga manis di sisi, tiga asam di sisi. Diketahui paling banyak satu dari 12 catatan itu salah. Berapa pengenalan benar PALING SEDIKIT yang bertentangan dengan pembagian poster, dan apakah poster masih dapat dipertahankan dari data itu?
+Poster lama menyebut manis hanya dapat dikenali di ujung lidah dan asam hanya di sisi. Kartu ilustrasi berisi tiga catatan manis di ujung, tiga asam di ujung, tiga manis di sisi, dan tiga asam di sisi. Paling banyak satu catatan keliru. Berapa catatan benar paling sedikit yang menentang poster?
 
-A. Dua; tiga pengenalan di tiap lokasi hanya boleh dihitung sebagai satu pengenalan
-B. Tidak ada; bila satu catatan dapat salah, seluruh catatan yang berlawanan dengan poster harus dianggap salah
-C. Lima; poster tetap bertentangan dengan sebagian catatan yang pasti benar
-D. Enam; batas satu kesalahan tidak mengubah jumlah minimum pada enam catatan yang bertentangan
+- **A.** 2
+- **B.** 6
+- **C.** 5
+- **D.** 0
 
-**Kunci: C.** Asam di ujung ada tiga dan manis di sisi ada tiga, jadi enam catatan bertentangan dengan poster. Paling banyak satu salah, sehingga setidaknya lima dari enam itu benar. Bahkan setelah memberi ruang bagi kesalahan tersebut, pembagian wilayah terpisah masih terbantah. Ini sesuai pengetahuan bahwa berbagai sel pengecap tersebar, tanpa menuntut kepekaan sama di semua tempat.
+**Kunci: C.** Tiga asam di ujung dan tiga manis di sisi bertentangan dengan poster: jumlah enam. Bila satu keliru, masih ada lima catatan benar yang menentangnya. Sel pengecap berbagai rasa memang tersebar pada lidah, bukan terpisah dalam wilayah khusus.
 
-## 68. Sulit
+## 68. Sulit — ID 38776
 
-Kartu cerita tentang dua minuman aman menyebutkan keduanya sama-sama manis, tetapi yang satu beraroma apel dan yang lain beraroma pir. Tokoh dalam cerita tetap mengenali manis keduanya saat informasi aroma tidak tersedia, tetapi tidak dapat membedakan jenis buahnya. Informasi tambahan mana paling tepat menguji dugaan bahwa aroma membantu membedakan kedua minuman, bukan sekadar warna?
+Cerita fiksi menggambarkan dua minuman yang sama-sama manis, satu beraroma apel dan satu pir. Tokoh mengenali rasa manis tetapi tidak dapat membedakan jenisnya saat petunjuk aroma tidak tersedia. Pasangan catatan lanjutan mana membedakan pengaruh aroma dari warna?
 
-A. Perlihatkan warna hanya pada putaran yang aromanya tersedia, lalu bandingkan hasil
-B. Bandingkan hasil dengan dan tanpa informasi aroma sambil tetap menyembunyikan warna dan memakai minuman yang sama
-C. Ganti rasa manis menjadi asin sekaligus membuka informasi aroma
-D. Bandingkan dua anak berbeda, satu melihat warna dan satu tidak mendapat aroma
+- **A.** Minuman dengan aroma dan warna tersedia sekaligus dibandingkan dengan tanpa keduanya.
+- **B.** Minuman yang sama dengan dan tanpa petunjuk aroma, sementara warna tidak diperlihatkan pada keduanya.
+- **C.** Dua minuman berbeda rasa dengan warna berbeda.
+- **D.** Dua tokoh berbeda, masing-masing mencoba satu cara yang berbeda.
 
-**Kunci: B.** Jika warna tetap tidak tersedia dan minuman tetap sama, perubahan hasil lebih langsung berkaitan dengan tersedianya aroma. Tiga pilihan lain sekaligus mengubah warna, rasa, atau peserta, sehingga belum memisahkan peran aroma. Ini analisis cerita, bukan perintah mencicipi bahan yang tidak dikenal.
+**Kunci: B.** Jenis minuman dan informasi warna harus tetap sama agar perbedaan lebih langsung berkaitan dengan petunjuk aroma. Ini penalaran data cerita, bukan kegiatan mencicipi.
 
-## 69. Sulit
+## 69. Sulit — ID 38778
 
 Aturan permainan berbunyi “sebut warna tinta, bukan kata yang tertulis”. Kartu bertuliskan MERAH dengan tinta biru dijawab “merah”; BIRU dengan tinta merah dijawab “biru”; MERAH dengan tinta merah dijawab “merah”. Saat diminta menyebut warna kotak polos, peserta berhasil menyebut merah dan biru dengan benar. Penjelasan mana paling cocok dengan gabungan bukti itu?
 
-A. Jawaban kartu ketiga saja sudah membedakan apakah ia mengikuti kata atau warna
-B. Ia tidak dapat menerima informasi merah atau biru pada keadaan apa pun
-C. Ia mengikuti warna tinta dengan benar pada ketiga kartu kata
-D. Pada kartu kata, ia mengikuti bacaan kata; hasil itu belum membuktikan ia tidak dapat membedakan kedua warna
+- **A.** Jawaban kartu ketiga saja sudah membedakan apakah ia mengikuti kata atau warna
+- **B.** Ia tidak dapat menerima informasi merah atau biru pada keadaan apa pun
+- **C.** Ia mengikuti warna tinta dengan benar pada ketiga kartu kata
+- **D.** Pada kartu kata, ia mengikuti bacaan kata; hasil itu belum membuktikan ia tidak dapat membedakan kedua warna
 
 **Kunci: D.** Dua kartu yang kata dan warnanya berbeda dijawab menurut kata, sedangkan kotak polos menunjukkan warna dapat dibedakan. Ini sesuai kekeliruan mengikuti aturan pada tugas kata, bukan bukti ketidakmampuan warna secara menyeluruh. Pada kartu ketiga kata dan warna sama, sehingga jawaban benar di sana tidak memisahkan kedua cara menjawab.
 
-## 70. Sulit
+## 70. Sulit — ID 38780
 
-Sebuah kartu menampilkan dua garis yang sebenarnya sama panjang menurut penggaris. Ujung garis dihias berbeda sehingga dalam gambar satu tampak lebih panjang. Ketika hiasan ditutup, perbedaan kesan itu berkurang. Kesimpulan paling kuat ialah ....
+Dua garis sama panjang memiliki hiasan ujung berbeda. Dalam gambar, salah satunya tampak lebih panjang. Saat hiasan ditutup pada salinan gambar, kesan panjang lebih serupa. Apa penjelasan terbaik?
 
-A. Mata tidak menerima informasi apa pun dari kedua garis
-B. Hiasan dapat memengaruhi kesan panjang; ukuran garis tidak harus berubah mengikuti kesan itu
-C. Penggaris pasti salah karena penglihatan awal berbeda
-D. Garis yang semula tampak panjang pasti telah memendek ketika hiasan ditutup
+- **A.** Garis pada kertas pasti bertambah panjang.
+- **B.** Hiasan dapat memengaruhi kesan panjang, tanpa perubahan panjang garis sebenarnya.
+- **C.** Penggaris pasti tidak tepat karena kesan mata berbeda.
+- **D.** Mata tidak menerima cahaya dari garis mana pun.
 
-**Kunci: B.** Pengukuran menyatakan panjang sama, sedangkan menutup hiasan mengubah kesan. Kedua bukti mendukung pengaruh konteks visual pada penilaian, tanpa harus menganggap ukuran garis benar-benar berubah atau penggaris pasti salah.
+**Kunci: B.** Pengukuran menunjukkan panjang sama, sementara hiasan mengubah kesan. Informasi visual dapat dipengaruhi konteks; ukuran asli tidak harus berubah.
 
-## 71. Sulit
+## 71. Sulit — ID 38782
 
 Hasil simulasi pengenalan pola sentuhan dicatat untuk orang yang sama. Tanpa sarung tangan: 9 benar dari 12 pola. Dengan sarung tangan: 6 benar dari 8 pola. Pola dipilih dengan tingkat kesulitan sebanding. Teman menilai tanpa sarung tangan pasti lebih baik karena 9 lebih besar daripada 6. Apa sanggahan yang tepat?
 
-A. Kedua hasil tidak boleh dicatat karena jumlah percobaannya berbeda
-B. Bagian yang benar sama-sama tiga per empat; jumlah percobaannya berbeda
-C. Tanpa sarung tangan lebih baik; pada 24 kesempatan perkiraannya 18 benar dibandingkan 12 benar dengan sarung tangan
-D. Dengan sarung tangan pasti lebih baik karena percobaannya lebih sedikit
+- **A.** Kedua hasil tidak boleh dicatat karena jumlah percobaannya berbeda
+- **B.** Bagian yang benar sama-sama tiga per empat; jumlah percobaannya berbeda
+- **C.** Tanpa sarung tangan lebih baik; pada 24 kesempatan perkiraannya 18 benar dibandingkan 12 benar dengan sarung tangan
+- **D.** Dengan sarung tangan pasti lebih baik karena percobaannya lebih sedikit
 
 **Kunci: B.** Sembilan dari dua belas setara tiga per empat, begitu pula enam dari delapan. Jumlah benar saja belum adil dibandingkan ketika jumlah kesempatan berbeda. Hasil yang setara pada data ini juga tidak menetapkan kemampuan semua orang.
 
-## 72. Sulit
+## 72. Sulit — ID 38784
 
-Empat aturan tanggapan pada pasangan nada dibandingkan: P angkat kartu jika kedua nada berbeda, Q jika keduanya sama, R jika nada pertama tinggi, S jika nada kedua tinggi. Pada tiap aturan, bila syaratnya tidak terpenuhi kartu tidak diangkat. T berarti tinggi dan L rendah. Peserta mengikuti salah satu aturan dengan tepat. Rekaman tanggapannya untuk TT, TL, LL, LT ialah tidak/angkat/angkat/angkat, tetapi tepat satu dari empat catatan tanggapan salah. Aturan dan catatan salah mana yang cocok?
+Kartu nada memakai simbol T untuk tinggi dan L untuk rendah. Empat aturan berikut hanya memerintahkan angkat kartu jika: P kedua nada berbeda; Q sama; R nada pertama T; S nada kedua T. Untuk TT, TL, LL, LT, catatan berturut-turut tidak, angkat, angkat, angkat. Tepat satu catatan salah. Aturan dan catatan salah mana yang cocok?
 
-A. P; catatan untuk LL salah
-B. S; catatan untuk LT salah
-C. Q; catatan untuk TL salah
-D. R; catatan untuk TT salah
+- **A.** P; LL
+- **B.** Q; TL
+- **C.** R; TT
+- **D.** S; LT
 
-**Kunci: A.** Aturan P seharusnya tidak/angkat/tidak/angkat, berbeda dari rekaman hanya pada LL. Q menghasilkan angkat/tidak/angkat/tidak; R angkat/angkat/tidak/tidak; S angkat/tidak/tidak/angkat. Masing-masing tiga aturan itu berbeda dari rekaman pada tiga tempat, bukan satu. Jadi P dengan satu salah catat LL memenuhi seluruh bukti. Semua nada diberikan sebagai simbol, bukan audio yang harus diputar.
+**Kunci: A.** P menghasilkan tidak, angkat, tidak, angkat, berbeda hanya pada LL. Q, R, dan S masing-masing berbeda pada tiga catatan. Jadi hanya P dengan LL salah yang memenuhi syarat.
 
-## 73. Sulit
+## 73. Sulit — ID 38786
 
-Tiga benda rekaan aman disentuh mempunyai ciri: P beralur, berbunyi gemerincing, berwarna merah; Q licin, gemerincing, merah; R beralur, tidak gemerincing, biru. Dari satu benda dicatat tiga petunjuk: beralur, gemerincing, biru. Diketahui tepat satu petunjuk salah. Benda mana saja yang masih mungkin, dan pemeriksaan apa yang dapat membedakannya tanpa memerlukan warna?
+Katalog benda rekaan: P beralur, gemerincing, merah; Q licin, gemerincing, merah; R beralur, tidak gemerincing, biru. Catatan benda X menyebut beralur, gemerincing, biru, tetapi satu petunjuk tepat salah. Pemeriksaan nonvisual apa dapat membedakan kemungkinan yang tersisa?
 
-A. Q atau R; periksa apakah warnanya biru
-B. P atau R; periksa ada tidaknya gemerincing
-C. P saja; karena dua petunjuk pertama selalu lebih kuat daripada warna
-D. Ketiganya; periksa apakah benda aman disentuh
+- **A.** Periksa warna biru; X mungkin Q atau R.
+- **B.** Periksa catatan bunyi; X mungkin P atau R.
+- **C.** Periksa alur; X pasti P.
+- **D.** Periksa keamanan benda; semua tiga jenis mungkin.
 
-**Kunci: B.** P cocok pada alur dan gemerincing tetapi tidak biru, sehingga satu petunjuk salah. R cocok pada alur dan biru tetapi tidak gemerincing, juga satu salah. Q bertentangan dengan alur dan biru sehingga dua salah dan gugur. Bunyi membedakan P dari R tanpa petunjuk visual warna.
+**Kunci: B.** P hanya berbeda pada warna, R hanya pada bunyi, sehingga keduanya mungkin. Q berbeda pada tekstur dan warna, dua kesalahan. Catatan bunyi yang benar membedakan P dari R tanpa memerlukan warna.
 
-## 74. Sulit
+## 74. Sulit — ID 38788
 
-Di kartu model terdapat tiga jalur: A cahaya → mata → pesan saraf → otak; B bunyi → telinga → udara dibawa saraf → otak; C sentuhan → kulit → pesan saraf → lidah mengenali semua tekstur. Bagian mata, telinga, dan kulit pada awal jalur sudah ditempatkan tepat. Dua perbaikan mana membuat model sesuai fungsi indra?
+Dua keterangan pada poster jalur indra keliru. Jalur B menyatakan saraf membawa udara dari telinga ke otak. Jalur C menyatakan pesan dari kulit menuju lidah, yang mengenali seluruh tekstur tubuh. Dua koreksi apa diperlukan?
 
-A. Pada B ganti udara dengan pesan; pada C ganti tujuan pengenalan menjadi otak
-B. Pada B dan C hapus saraf karena otak dapat menerima seluruh pesan langsung dari telinga dan kulit tanpa penghubung
-C. Pada C ganti tujuan pengenalan menjadi otak; pertahankan B karena bunyi memang merambat melalui udara
-D. Pada B ganti udara dengan pesan; pertahankan C karena lidah juga dapat merasakan tekstur makanan
+- **A.** Pada B, saraf membawa sinyal; pada C, otak mengolah informasi tekstur.
+- **B.** Pada B dan C, saraf tidak diperlukan.
+- **C.** Pada B, udara sudah benar; hanya C diubah.
+- **D.** Pada C, lidah sudah benar; hanya B diubah.
 
-**Kunci: A.** A sudah menunjukkan jalur visual sederhana yang sesuai. Pada B saraf membawa pesan tentang bunyi, bukan udara. Pada C informasi sentuhan diolah dalam sistem saraf, termasuk otak untuk pengenalan tekstur; lidah bukan pusat pengenalan semua tekstur tubuh. Dua kesalahan itu berada pada bagian berbeda dari dua jalur.
+**Kunci: A.** Udara dapat membawa getaran bunyi menuju telinga, tetapi saraf meneruskan sinyal. Informasi sentuhan dari kulit diolah oleh sistem saraf termasuk otak; lidah bukan pusat seluruh tekstur.
 
-## 75. Sulit
+## 75. Sulit — ID 38790
 
-Pesan berhenti mempunyai dua bagian yang sama penting: “berhenti” dan “tunggu guru”. Papan P menampilkan keduanya dalam tulisan kecil, papan Q menampilkan “berhenti” dalam tulisan besar, rekaman R membacakan keduanya. Lela hanya dapat membaca tulisan besar pada kegiatan ini dan tidak dapat memakai rekaman. Damar dapat memakai rekaman. Apa perubahan terkecil pada bahan yang belum memenuhi Lela, sambil menjaga akses Damar?
+Pesan kegiatan berisi dua bagian: berhenti dan tunggu guru. Papan P memuat keduanya dengan huruf kecil, papan Q hanya memuat berhenti dengan huruf besar, rekaman R memuat keduanya. Dalam kegiatan ini Lela hanya dapat membaca huruf besar dan Damar mengandalkan rekaman. Perubahan mana melengkapi akses Lela tanpa mengurangi akses Damar?
 
-A. Pertahankan Q tanpa tambahan dan anggap kata berhenti sudah memuat kedua bagian
-B. Perbesar judul P saja, tetapi seluruh petunjuknya tetap kecil
-C. Hapus R karena Q sudah berisi kata berhenti
-D. Lengkapi Q dengan “tunggu guru” dalam tulisan besar dan pertahankan R
+- **A.** Pertahankan Q tanpa bagian kedua.
+- **B.** Perbesar judul P saja, isi tetap kecil.
+- **C.** Hapus R setelah membaca Q.
+- **D.** Tambahkan tunggu guru dengan huruf besar pada Q; pertahankan R.
 
-**Kunci: D.** Damar sudah memperoleh seluruh pesan melalui R. Lela baru memperoleh bagian berhenti dari Q dan memerlukan bagian tunggu guru dengan bentuk yang dapat dibacanya. Menambah bagian yang hilang dalam tulisan besar memenuhi kekurangan tanpa menghapus jalur Damar.
+**Kunci: D.** Lela telah memperoleh bagian berhenti tetapi belum bagian tunggu guru. Melengkapi Q memberi kedua bagian, sementara R yang tetap tersedia menjaga akses Damar.
 
-## 76. Sulit
+## 76. Sulit — ID 38792
 
-Video simulasi memakai satu tanda dan satu gerakan. Tanda muncul sesudah detik 2 tetapi sebelum detik 4; gerakan mulai sesudah detik 6 tetapi sebelum detik 8. Kedua waktu kejadian merupakan bilangan detik bulat, dan tidak ada gerakan sebelum tanda. Angka pasti kedua kejadian tidak ditulis. Berapa selang tanda–gerak yang mungkin, dan apa yang berubah jika syarat bilangan bulat dihilangkan?
+Tanda pada animasi muncul sesudah detik 2 dan sebelum 4. Gerak mulai sesudah detik 6 dan sebelum 8. Jika kedua waktu harus bilangan bulat, berapa selangnya? Bagaimana bila waktu pecahan juga diizinkan?
 
-A. Tepat 6 detik pada kedua keadaan karena cukup mengurangi 8 dengan 2
-B. Tidak ada kemungkinan selang karena kedua rentang waktunya tidak bersentuhan
-C. Tepat 4 detik pada catatan bulat; tanpa syarat bulat selangnya belum tentu 4
-D. Tepat 2 detik pada kedua keadaan karena cukup mengurangi 6 dengan 4
+- **A.** Tepat 6 detik pada kedua aturan.
+- **B.** Tepat 2 detik pada kedua aturan.
+- **C.** Tepat 4 detik pada aturan bulat; belum tentu 4 detik jika pecahan diizinkan.
+- **D.** Tidak ada selang yang memenuhi aturan bulat.
 
-**Kunci: C.** Bilangan bulat yang lebih besar dari 2 dan lebih kecil dari 4 hanya 3. Bilangan bulat sesudah 6 sebelum 8 hanya 7. Selangnya 7−3=4. Tanpa syarat bulat, misalnya tanda 2½ dan gerak 7½ memberi 5 detik, sehingga angka 4 tidak lagi pasti. Batas pengamatan berbeda dari waktu kejadian yang sesungguhnya.
+**Kunci: C.** Satu-satunya waktu bulat pertama 3 dan waktu bulat kedua 7, selisih 4. Jika pecahan diizinkan, misalnya 2,5 dan 7,5, selangnya 5 detik.
 
-## 77. Sulit
+## 77. Sulit — ID 38794
 
-Sebuah simulasi memakai tiga penanda aman: warna kartu, pola tonjolan yang diraba, dan suara. A hanya menerima kartu dan tonjolan; B hanya suara dan tonjolan; C hanya kartu dan suara. Tiap jalur menyampaikan seluruh pesan yang sama. Satu jalur tidak cukup untuk semua. Berapa jalur paling sedikit yang dapat dipasang agar setiap peserta menerima pesan, dan apakah pilihannya tunggal?
+Dalam model tanda, A dapat menerima gambar dan pola timbul, B menerima suara dan pola timbul, C menerima gambar dan suara. Setiap jalur membawa pesan lengkap. Manakah pernyataan benar tentang jumlah jalur minimum untuk mencakup semuanya?
 
-A. Tiga jalur; setiap peserta harus menerima melalui ketiganya
-B. Dua jalur; hanya pasangan kartu dan suara yang dapat dipakai
-C. Satu jalur tonjolan; C pasti ikut menerimanya
-D. Dua jalur; ketiga pasangan jalur sama-sama dapat memenuhi semua peserta
+- **A.** Dua jalur; hanya gambar dan suara cukup.
+- **B.** Tiga jalur mutlak diperlukan.
+- **C.** Satu jalur pola timbul cukup.
+- **D.** Dua jalur; setiap pasangan dari tiga jalur cukup.
 
-**Kunci: D.** Kartu+suara melayani A melalui kartu, B melalui suara, dan C melalui keduanya. Kartu+tonjolan juga melayani semua, begitu pula suara+tonjolan. Tidak ada satu jalur yang diterima ketiganya. Jadi minimum dua dengan tiga pasangan yang mungkin, bukan satu pasangan saja.
+**Kunci: D.** Tidak satu pun jalur diterima ketiganya. Gambar+suara, gambar+pola timbul, serta suara+pola timbul masing-masing mencakup A, B, C. Jadi minimum dua, dengan tiga pasangan yang memenuhi.
 
-## 78. Sulit
+## 78. Sulit — ID 38796
 
-Pada cuplikan pertama, alat milik guru bergetar dan getarannya terasa ketika disentuh pada bagian yang aman, tetapi bunyinya tidak terdengar di tengah gangguan suara. Pada cuplikan kedua, alat yang sama bekerja dengan keadaan yang dicatat sama, gangguan suara berkurang, dan bunyi dikenali tanpa menyentuh alat. Penjelasan mana mempertimbangkan kedua cuplikan?
+Pada video pertama, tokoh merasakan getaran dari bantalan model, tetapi tidak mengenali bunyi karena suara latar. Video kedua memperlihatkan model yang sama bekerja dalam kondisi yang dicatat sama, suara latar lebih rendah, dan bunyi dapat dikenali tanpa menyentuh bantalan. Kesimpulan paling tepat?
 
-A. Informasi sentuhan tersedia pada cuplikan pertama; tidak terdengarnya bunyi di situ belum membuktikan sumber tidak bekerja
-B. Kedua cuplikan tidak memberi bukti pendengaran karena peserta harus selalu menyentuh alat agar bunyi dapat diterima
-C. Cuplikan pertama membuktikan sumber berhenti; sentuhan yang masih terasa tidak perlu dipertimbangkan
-D. Kedua cuplikan membuktikan bunyi berasal dari tangan karena alat pernah disentuh
+- **A.** Getaran dapat dikenali lewat sentuhan pada video pertama; tidak mendengar bunyi belum membuktikan sumber berhenti.
+- **B.** Getaran membuktikan bahwa tangan adalah sumber bunyi.
+- **C.** Sumber pasti berhenti pada video pertama.
+- **D.** Bunyi hanya dapat dikenali jika sumber disentuh.
 
-**Kunci: A.** Pada cuplikan pertama ada bukti getaran melalui sentuhan, walaupun bunyi tidak dikenali di tengah gangguan. Pada kedua bunyi dikenali tanpa sentuhan ketika gangguan berkurang. Jadi tidak mendengar tidak sama dengan membuktikan sumber berhenti, dan satu indra tidak boleh dipakai meniadakan bukti indra lain tanpa alasan.
+**Kunci: A.** Informasi sentuhan tersedia pada cuplikan pertama. Pada cuplikan kedua informasi suara juga dikenali. Gangguan suara dapat memengaruhi penerimaan bunyi tanpa membuktikan sumber berhenti.
 
-## 79. Sulit
+## 79. Sulit — ID 38798
 
 Dalam data rekaan, aroma X dikenali pada dua putaran dengan lampu menyala dan tidak dikenali pada dua putaran gelap. Namun wadah X dibuka hanya ketika lampu menyala dan ditutup rapat saat gelap. Kesimpulan mana paling hati-hati sekaligus menunjukkan perbaikan perbandingannya?
 
-A. Peran lampu belum terpisah dari terbuka-tutupnya wadah; samakan keadaan wadah saat membandingkan penerangan
-B. Ulangi dengan wadah tetap berbeda agar lebih banyak angka memastikan penyebab lampu
-C. Cahaya sudah terbukti menjadi syarat hidung menerima semua aroma
-D. Wadah tertutup sudah terbukti meningkatkan pengenalan aroma
+- **A.** Peran lampu belum terpisah dari terbuka-tutupnya wadah; samakan keadaan wadah saat membandingkan penerangan
+- **B.** Ulangi dengan wadah tetap berbeda agar lebih banyak angka memastikan penyebab lampu
+- **C.** Cahaya sudah terbukti menjadi syarat hidung menerima semua aroma
+- **D.** Wadah tertutup sudah terbukti meningkatkan pengenalan aroma
 
 **Kunci: A.** Penerangan dan keadaan wadah berubah bersama. Akses aroma dari wadah yang berbeda dapat menjelaskan hasil, sehingga belum terpisah dari pengaruh lampu. Perbandingan berikut perlu menjaga keadaan wadah sama; menambah pengulangan dengan pengganggu yang sama tidak memisahkan penyebab.
 
-## 80. Sulit
+## 80. Sulit — ID 38800
 
-Sebuah laporan menyebut sepuluh peserta. Pada uji yang hanya memakai kartu, enam mengenali simbol; pada uji yang hanya memakai rekaman, enam mengenali simbol; dan tiga mengenalinya pada kedua cara. Kesepuluh peserta mengikuti kedua uji secara terpisah; hitungan tersebut mencakup seluruh hasilnya. Berapa peserta yang belum mengenali simbol baik pada uji kartu maupun pada uji rekaman dan memerlukan bantuan lain?
+Dalam data rekaan sepuluh penerima, enam mengenali simbol dari gambar, enam mengenalinya dari rekaman, dan tiga termasuk pada kedua hitungan. Berapa penerima yang tidak mengenali simbol baik melalui gambar maupun melalui rekaman?
 
-A. Empat
-B. Tidak ada
-C. Satu
-D. Tiga
+- **A.** 3
+- **B.** 4
+- **C.** 1
+- **D.** 0
 
-**Kunci: C.** Jika 6+6 dijumlahkan, tiga peserta yang sama terhitung dua kali. Jadi yang mengenali setidaknya satu cara ada 6+6−3=9 orang. Dari sepuluh peserta, satu belum masuk kedua kelompok. Ini kebutuhan dukungan pada kegiatan tersebut, bukan diagnosis kemampuan indra.
+**Kunci: C.** Tiga penerima terhitung dua kali jika 6+6 dijumlahkan. Jadi yang tercakup sedikitnya satu jalur ada 6 + 6 − 3 = 9. Satu belum tercakup.
 
-## 81. Sulit
+## 81. Sulit — ID 38802
 
 Dua cerita tentang pupil dibandingkan. Cerita P mengatakan lubang pupil selalu tetap, dan perubahan terang diatur hanya oleh kedipan. Cerita Q mengatakan iris dapat mengubah besar pupil. Dalam video pembelajaran, sudut pengambilan gambar, pembesaran video, dan jarak kamera disamakan. Tampak mata tidak sedang berkedip, tetapi bukaan pupil pada dua penerangan berbeda tampak berbeda. Penilaian mana tepat?
 
-A. Pengamatan melemahkan P dan sesuai Q, tanpa mengukur seluruh cahaya yang masuk hanya dari ukuran bukaan
-B. P didukung karena tidak ada kedipan pada video
-C. Video membuktikan jumlah cahaya yang masuk selalu persis sama karena iris sudah menyesuaikan
-D. Q terbantah karena pupil disebut lubang, bukan otot
+- **A.** Pengamatan melemahkan P dan sesuai Q, tanpa mengukur seluruh cahaya yang masuk hanya dari ukuran bukaan
+- **B.** P didukung karena tidak ada kedipan pada video
+- **C.** Video membuktikan jumlah cahaya yang masuk selalu persis sama karena iris sudah menyesuaikan
+- **D.** Q terbantah karena pupil disebut lubang, bukan otot
 
 **Kunci: A.** Ukuran bukaan yang berubah saat tidak berkedip tidak cocok dengan klaim bukaan selalu tetap. Ini sesuai fungsi iris mengatur pupil. Pupil adalah bukaan yang ukurannya diatur iris; video tidak menyatakan warna iris berubah atau memberi angka pasti seluruh cahaya yang masuk.
 
-## 82. Sulit
+## 82. Sulit — ID 38804
 
-Sebuah program latihan memberi tanda pada detik 0, 4, dan 8. Rekaman menunjukkan tangan terangkat pada detik 2, 6, dan 10. Sebuah kamera lain terlambat 3 detik: angka waktunya selalu 3 lebih besar untuk SETIAP kejadian, baik tanda maupun gerak. Berapa selang tanda–gerak menurut kedua kamera, dan apakah keterlambatan kamera kedua membuat peserta tampak benar-benar lebih lambat?
+Dua kamera model merekam animasi respons. Kamera A mencatat tanda 0, 4, 8 dan gerak 2, 6, 10. Kamera B mencatat tanda 3, 7, 11 dan gerak 5, 9, 13. Setiap gerak dipasangkan dengan tanda seurutannya. Seorang pembaca mengurangkan gerak B pertama dengan tanda A pertama. Apa kesalahannya?
 
-A. Keduanya 5 detik karena seluruh rekaman harus ditambah 3
-B. Keduanya 2 detik; selisih waktu tetap sama karena kedua kejadian bergeser 3 detik
-C. Kamera pertama 2 detik, kedua 3 detik; keterlambatan kamera sama dengan selang tanggapan
-D. Kamera pertama 2 detik, kedua 5 detik; waktu gerak saja yang digeser
+- **A.** Ia seharusnya menyatakan semua selang 5 detik.
+- **B.** Ia mencampur dua jam yang berbeda; kedua rekaman sebenarnya menunjukkan selang 2 detik.
+- **C.** Kamera B menunjukkan semua gerak berlangsung 3 detik.
+- **D.** Kamera A dan B menunjukkan selang berbeda sebesar 1 detik.
 
-**Kunci: B.** Pada kamera pertama selisihnya 2−0, 6−4, dan 10−8, semuanya 2. Kamera kedua mencatat tanda 3/7/11 dan gerak 5/9/13; selisihnya juga 2. Angka jam yang bergeser tetap tidak sama dengan bertambahnya waktu tanggapan.
+**Kunci: B.** Dalam masing-masing rekaman, selang adalah 2, 2, 2. Seluruh angka B maju 3 terhadap A, sehingga 5−0 dari jam berbeda bukan selang respons yang sebenarnya.
 
-## 83. Sulit
+## 83. Sulit — ID 38806
 
 Dalam sebuah model latihan membaca, ukuran huruf diberi tingkat 1 sampai 6, makin besar angkanya makin besar huruf. Tiap peserta mempunyai satu tingkat batas: ia mengenali huruf pada tingkat batas itu dan semua yang lebih besar, tetapi belum pada tingkat lebih kecil. P gagal pada tingkat 2 dan berhasil pada 4; Q gagal pada 3 dan berhasil pada 5. Tingkat batas hanya bilangan bulat. Pilihan mana menjamin keduanya mengenali huruf dan menilai batas P terhadap Q dengan tepat?
 
-A. Tingkat 5 cukup; batas Q pasti lebih rendah daripada batas P
-B. Tingkat 4 pasti cukup; batas P pasti lebih rendah daripada batas Q
-C. Tingkat 6 wajib; batas P dan Q tidak dapat dibandingkan sama sekali
-D. Tingkat 5 cukup; batas P tidak lebih tinggi daripada batas Q
+- **A.** Tingkat 5 cukup; batas Q pasti lebih rendah daripada batas P
+- **B.** Tingkat 4 pasti cukup; batas P pasti lebih rendah daripada batas Q
+- **C.** Tingkat 6 wajib; batas P dan Q tidak dapat dibandingkan sama sekali
+- **D.** Tingkat 5 cukup; batas P tidak lebih tinggi daripada batas Q
 
 **Kunci: D.** Batas P mungkin 3 atau 4, sedangkan batas Q mungkin 4 atau 5. Tingkat 5 pasti memenuhi keduanya, sementara 4 belum menjamin Q. Batas P paling tinggi 4 dan Q paling rendah 4, jadi P tidak lebih tinggi, tetapi keduanya bisa sama-sama 4. Ini aturan model, bukan hasil pemeriksaan kesehatan mata.
 
-## 84. Sulit
+## 84. Sulit — ID 38808
 
 Dua kain dalam daftar sama-sama bertekstur halus. A merah dengan aroma vanila, B biru dengan aroma jeruk. Identitas sebuah kain ditentukan dari dua catatan, tetapi diketahui tepat SATU catatan salah: “terasa halus” dan “beraroma vanila”. Tidak ada kain lain. Kain manakah yang mungkin, dan mengapa?
 
-A. A atau B, sebab satu kesalahan menghapus semua informasi lain
-B. A saja, sebab setiap catatan aroma pasti lebih kuat daripada sentuhan
-C. Tidak ada, sebab dua kain halus tidak mungkin mempunyai aroma berbeda
-D. B saja, sebab catatan halus benar untuk kedua kain sehingga catatan aroma harus salah
+- **A.** A atau B, sebab satu kesalahan menghapus semua informasi lain
+- **B.** A saja, sebab setiap catatan aroma pasti lebih kuat daripada sentuhan
+- **C.** Tidak ada, sebab dua kain halus tidak mungkin mempunyai aroma berbeda
+- **D.** B saja, sebab catatan halus benar untuk kedua kain sehingga catatan aroma harus salah
 
 **Kunci: D.** Catatan halus cocok dengan A maupun B dan karena itu tidak mungkin menjadi catatan yang salah. Tepat satu kesalahan berarti vanila harus salah. A justru vanila, sedangkan B jeruk, sehingga hanya B cocok dengan aturan satu catatan salah. Ini pemecahan catatan rekaan, bukan penilaian bahwa salah satu indra selalu lebih baik.
 
-## 85. Sulit
+## 85. Sulit — ID 74888
 
-P ada model tubuh, P pertukaran gas, Q pemompaan darah, R penyerapan sebagian besar zat gizi. Nama organ di kartu ialah jantung, paru-paru, usus halus. Pembagian yang tepat ialah ....
+Tiga bagian dalam poster tubuh diberi fungsi: A pertukaran oksigen dengan darah; B memompa darah; C penyerapan sebagian besar zat gizi. Murid hendak menambahkan panah menuju “darah membawa oksigen dan zat gizi”. Fungsi mana harus dibedakan dari sumber zat yang dibawa?
 
-A. P usus halus, Q jantung, R paru-paru
-B. P paru-paru, Q usus halus, R jantung
-C. P jantung, Q paru-paru, R usus halus
-D. P paru-paru, Q jantung, R usus halus
+- **A.** A; paru-paru memompa semua darah dan tidak menukar gas.
+- **B.** C; usus halus membuat oksigen dari udara.
+- **C.** Semua; A, B, C memiliki fungsi yang sama.
+- **D.** B; jantung menggerakkan aliran, sedangkan A dan C berkaitan dengan masuknya zat ke sistem pengangkutan.
 
-**Kunci: D.** Tiga fungsi harus dibedakan sekaligus. Paru-paru menukar gas, jantung memompa, usus halus menyerap sebagian besar zat gizi makanan.
+**Kunci: D.** Paru-paru memungkinkan perpindahan oksigen ke darah. Usus halus menyerap zat gizi ke jalur pengangkutan tubuh, termasuk darah dan limfa. Jantung menggerakkan aliran darah, bukan sumber oksigen atau zat gizi.
 
-## 86. Sulit
+## 86. Sulit — ID 74890
 
-Tiga ulangan waktu tanggap simulasi A 2,4,6 dan B 3,3,6. Total keduanya 12. Jika kriteria paling konsisten adalah rentang terkecil, yang didukung data ialah ....
+Dalam simulasi respons terhadap tanda, tiga waktu P adalah 4, 6, 8 detik dan Q 5, 6, 7 detik. Keduanya berjumlah 18. Jika hanya kriteria variasi rentang terkecil yang dinilai, mana yang sesuai?
 
-A. B selalu lebih cepat pada setiap ulangan
-B. keduanya identik seluruhnya
-C. A karena angka terkecil 2
-D. B rentang 3 lebih kecil dari A 4, meski total sama
+- **A.** P, karena nilai pertama paling kecil.
+- **B.** P dan Q sama karena totalnya sama.
+- **C.** Q, karena pasti selalu lebih cepat.
+- **D.** Q, rentang 2 detik dibanding P 4 detik.
 
-**Kunci: D.** Rentang A 6−2=4, B 6−3=3. Total sama tidak menjamin variasi sama, dan B tidak lebih cepat pada ulangan pertama.
+**Kunci: D.** Rentang P 8−4=4, Q 7−5=2. Q lebih konsisten menurut kriteria yang diberikan, bukan bukti kesehatan atau kemampuan pribadi.
 
-## 87. Sulit
+## 87. Sulit — ID 74892
 
-Catatan napas model P 8 selama 20 detik, Q 15 selama 30 detik. Jika laju pada selang dianggap tetap hanya untuk perbandingan satuan, hasil setara per menit ialah ....
+Dua animasi paru-paru rekaan menampilkan P enam siklus dalam 15 detik dan Q sembilan siklus dalam 30 detik. Jika pola animasi tetap, berapa siklus masing-masing dalam satu menit dan mana lebih banyak?
 
-A. P 24, Q 15
-B. P 16, Q 30
-C. P 8, Q 15
-D. P 24, Q 30
+- **A.** P 6, Q 9; Q lebih banyak tiga.
+- **B.** P 18, Q 24; Q lebih banyak enam.
+- **C.** P 12, Q 18; Q lebih banyak enam.
+- **D.** P 24, Q 18; P lebih banyak enam.
 
-**Kunci: D.** Satu menit tiga kali 20 dan dua kali 30. P 8×3=24,Q 15×2=30. Ini penyetaraan satuan pada model, bukan diagnosis atau prediksi laju sepanjang hari.
+**Kunci: D.** Satu menit memuat empat selang 15 detik dan dua selang 30 detik. P 6×4=24, Q 9×2=18. Ini perbandingan model animasi, bukan nilai napas yang dianjurkan.
 
-## 88. Sulit
+## 88. Sulit — ID 74894
 
-Dua anak melihat kartu yang sama. A melihat sebentar dalam terang, B lebih lama dalam redup. Hasil berbeda. Untuk menelaah pengaruh cahaya saja, perlu ....
+Dua permainan membaca kartu membandingkan A dengan huruf besar selama 3 detik dan B dengan huruf kecil selama 6 detik. Jika ingin menelaah pengaruh ukuran huruf pada tampilan kartu, contoh data tambahan mana paling membantu?
 
-A. anggap hasil pasti hanya cahaya
-B. waktu melihat dan faktor lain dibuat sebanding pada rancangan yang sesuai pendampingan
-C. ubah kartu dan orang sekaligus lagi
-D. anggap waktu tidak dapat berpengaruh
+- **A.** Kartu huruf besar dengan lama berbeda, isi berbeda, dan warna berbeda.
+- **B.** Kartu huruf kecil dengan lama tampilan 3 detik dan kondisi lain seperti A.
+- **C.** Kartu baru tanpa hasil pengamatan.
+- **D.** Data lama disalin sebagai percobaan baru.
 
-**Kunci: B.** Cahaya serta lama melihat berubah bersama, ditambah orang berbeda. Rancangan terarah menata faktor lain, bukan menyimpulkan satu sebab dari data campuran.
+**Kunci: B.** Ukuran dan lama tampilan berubah sekaligus. Pembanding tambahan menjaga lama dan kondisi lain agar pengaruh ukuran dapat ditelaah.
 
-## 89. Sulit
+## 89. Sulit — ID 74896
 
-Satu sistem di bagan memiliki penerima P, pengolah O, tanggapan T. Jalur P→O dan O→T tersedia, P→T tidak. Bila ingin menelusuri hubungan sesuai bagan, rute ialah ....
+Untuk menjelaskan proses melihat tanda lalu menunjuk, model sederhana memakai jalur mata M→otak O→otot T→gerakan G. Model memiliki tambahan jalur telinga E→O, tetapi tidak menyatakan mata langsung menggerakkan otot. Dari M hingga G, berapa hubungan yang dilalui pada jalur sesuai model?
 
-A. P→T, satu hubungan
-B. P→O→T, dua hubungan
-C. O→P→T
-D. T→O→P
+- **A.** 2: M→T→G
+- **B.** 3: M→O→T→G
+- **C.** 2: M→O→G
+- **D.** 4: M→E→O→T→G
 
-**Kunci: B.** Hubungan harus mengikuti panah yang ada. Ini model informasi, bukan pemetaan semua jalur saraf nyata yang jauh lebih rumit.
+**Kunci: B.** Jalur yang tersedia dari M ke G melewati O lalu T, sehingga memakai tiga panah. Ini bagan informasi sederhana, bukan peta lengkap saraf.
 
-## 90. Sulit
+## 90. Sulit — ID 74898
 
-Catatan aktivitas P sebelum 12 sesudah 18, Q sebelum 16 sesudah 20 dalam selang ukur sama. Kenaikan terbesar dan angka sesudah tertinggi ialah ....
+Dalam tabel animasi peredaran, P berubah dari 10 menjadi 16, Q dari 13 menjadi 18, dan R dari 8 menjadi 15 pada selang sama. Model manakah menunjukkan kenaikan terbesar, dan mana nilai akhir terbesar?
 
-A. keduanya Q
-B. kenaikan P 6, angka sesudah Q 20
-C. kenaikan sama empat
-D. keduanya P
+- **A.** Q untuk kedua ukuran.
+- **B.** R untuk kenaikan, Q untuk nilai akhir.
+- **C.** P untuk kenaikan, R untuk nilai akhir.
+- **D.** R untuk kedua ukuran.
 
-**Kunci: B.** P naik enam, Q empat, sementara angka akhir Q 20 lebih dari P 18. Dua ukuran dapat memberi peringkat berbeda; tidak menjadi peringkat kesehatan anak.
+**Kunci: B.** Kenaikan P enam, Q lima, R tujuh. R terbesar kenaikannya. Nilai akhir P16, Q18, R15, sehingga Q terbesar pada ukuran akhir; ini bukan penilaian kesehatan.
 
-## 91. Sulit
+## 91. Sulit — ID 74900
 
-Dua hipotesis menjelaskan hasil respons simulasi: H 1 tanda lebih besar membantu terlihat, H 2 latihan tambahan membantu mengenali tanda. Uji mengganti ukuran sekaligus menambah latihan. Langkah pembeda yang relevan ialah ....
+Pada contoh data permainan mengenali lambang, P memakai tanda kecil tanpa latihan tambahan dengan hasil 4 dari 6 benar. Q memakai tanda besar tanpa latihan tambahan, 5 dari 6. R memakai tanda besar dengan latihan tambahan, 6 dari 6. Kondisi lain sebanding. Apa kesimpulan yang paling teliti?
 
-A. bandingkan ukuran berbeda pada pengalaman latihan setara
-B. ganti semua kartu dan lingkungan
-C. ulang salin hasil lama
-D. beri label diagnosis dari skor
+- **A.** Pada dua perbandingan ini, hasil naik satu saat ukuran dibesarkan dan naik satu lagi saat latihan ditambah; belum menjadi aturan umum semua orang.
+- **B.** P dan R membuktikan bahwa hanya ukuran tanda yang berpengaruh.
+- **C.** Q dan R membuktikan bahwa latihan tidak pernah membantu.
+- **D.** Semua perbedaan hasil merupakan diagnosis kemampuan organ peserta.
 
-**Kunci: A.** Dua faktor berubah bersama. Menyamakan pengalaman sambil mengubah ukuran lebih terarah menelaah H 1, tanpa mengklaim H 2 sudah gugur.
+**Kunci: A.** P-Q membedakan ukuran pada kondisi latihan tetap dan Q-R membedakan tambahan latihan pada ukuran tetap. Kedua kenaikan teramati satu, tetapi data simulasi terbatas tidak menetapkan hukum umum atau diagnosis.
 
-## 92. Sulit
+## 92. Sulit — ID 74902
 
-Tiga siswa punya data 1,2,3 ulangan yang berbeda jumlahnya. Total waktu tanggap masing-masing 4,7,9. Pernyataan “total 9 pasti paling lambat” ....
+Dalam simulasi tanggapan, P memiliki dua percobaan dengan total waktu 8 detik, Q tiga dengan total 9 detik, R empat dengan total 12 detik. Berdasarkan rata-rata waktu percobaan saja, bagaimana urutannya?
 
-A. belum adil karena jumlah ulangan berbeda; ukuran dan metode perlu disetarakan
-B. pasti benar dari angka terbesar
-C. membuktikan organ tertentu sakit
-D. berarti semua sama cepat
+- **A.** P 4 detik; Q dan R sama-sama 3 detik.
+- **B.** R paling lama karena total 12 terbesar.
+- **C.** P dan Q sama karena total hampir sama.
+- **D.** R 12 detik, Q 9 detik, P 8 detik sebagai rata-rata.
 
-**Kunci: A.** Total dipengaruhi banyak percobaan. Tanpa ukuran sebanding dan konteks, total tidak memberi peringkat laju respons, apalagi diagnosis.
+**Kunci: A.** Rata-rata P 8÷2=4, Q 9÷3=3, R 12÷4=3. Total tidak langsung sebanding saat jumlah percobaan berbeda. Ini data simulasi, bukan diagnosis.
 
-## 93. Sulit
+## 93. Sulit — ID 74904
 
-P ada model aliran, udara memberi oksigen ke paru-paru, darah membawa oksigen setelah pertukaran, jantung menjaga aliran darah. Satu kartu menyebut jantung satu-satunya pembuat oksigen. Koreksi yang tepat ialah ....
+Bagan mempunyai tiga kartu yang ditukar perannya. Kartu udara diberi keterangan pompa, kartu paru-paru menyebut pengangkut ke seluruh tubuh, dan kartu darah menyebut sumber udara. Bagaimana memberi keterangan yang benar tanpa menyamakan ketiganya?
 
-A. hapus darah dari seluruh hubungan
-B. anggap semua organ fungsinya identik
-C. pulihkan peran pertukaran di paru-paru dan pengangkutan oleh darah; jantung memompa
-D. ganti paru-paru menjadi organ pengunyah
+- **A.** Udara memompa darah; paru-paru menghasilkan oksigen baru; darah mengunyah makanan.
+- **B.** Darah menjadi oksigen sebelum masuk paru-paru; udara menyerap semua zat gizi.
+- **C.** Udara membawa oksigen saat dihirup; paru-paru memungkinkan pertukaran gas; darah mengangkut oksigen dengan aliran yang dipompa jantung.
+- **D.** Ketiganya memompa darah dengan fungsi yang sama.
 
-**Kunci: C.** Kartu mencampur sumber oksigen dan alat penggerak aliran. Hubungan fungsi dipisahkan tanpa mengklaim satu organ bekerja sendiri menggantikan yang lain.
+**Kunci: C.** Oksigen berasal dari udara, berpindah ke darah melalui pertukaran gas di paru-paru, lalu dibawa ke jaringan. Jantung memompa darah.
 
-## 94. Sulit
+## 94. Sulit — ID 74906
 
-Satu hasil tanggap diperoleh dari video yang diperlambat, hasil lain dari pemutaran normal. Sebelum membandingkan durasi asli, perlu ....
+Rekaman simulasi pertama diputar normal dan menampilkan proses selama 4 detik. Rekaman kedua diputar pada setengah kecepatan normal sehingga proses yang tampil berlangsung 8 detik. Jika kedua proses asli dibandingkan, apa kesimpulannya?
 
-A. ubah judul
-B. anggap video lambat berarti anak aslinya lambat
-C. hitung jumlah warna baju
-D. samakan skala waktu atau gunakan catatan waktu asli
+- **A.** Proses kedua asli pasti berlangsung 8 detik.
+- **B.** Proses pertama asli berlangsung 2 detik.
+- **C.** Keduanya tidak dapat dibandingkan meski faktor pemutaran diketahui.
+- **D.** Durasi asli sama-sama 4 detik.
 
-**Kunci: D.** Kecepatan pemutaran memengaruhi waktu yang tampak. Koreksi skala diperlukan sebelum menilai kejadian asli, bukan memberi cap pada anak dari tampilan.
+**Kunci: D.** Pemutaran dua kali lebih lambat menggandakan waktu tampil. Durasi asli kedua 8÷2=4 detik, sama dengan pertama.
 
-## 95. Sulit
+## 95. Sulit — ID 74908
 
-Kartu organ/fungsi tertukar berputar: jantung diberi penyerapan, usus halus diberi pertukaran gas, paru-paru diberi pemompaan. Satu tindakan menukar dua label fungsi. Minimum pertukaran ialah ....
+Empat kartu organ A jantung, B paru-paru, C usus halus, D kerongkongan. Label yang seharusnya berturut-turut pompa darah, pertukaran gas, penyerapan zat gizi, penyalur makanan ke lambung, justru tertulis berurutan penyerapan, penyalur, pompa, pertukaran. Satu tindakan menukar dua label mana pun. Berapa tindakan minimum?
 
-A. 3
-B. 1
-C. 2
-D. 0
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-**Kunci: C.** Ketiga label salah membentuk putaran. Dua pertukaran dapat mengembalikan ketiganya, sedangkan satu pertukaran tidak memperbaiki tiga posisi salah sekaligus.
+**Kunci: C.** Tukar label A dan C sehingga jantung serta usus halus benar. Tukar B dan D sehingga paru-paru serta kerongkongan benar. Semua empat posisi semula salah; satu pertukaran paling banyak membetulkan dua.
 
-## 96. Sulit
+## 96. Sulit — ID 74910
 
-Pola hasil simulasi A 1,5,6 dan B 3,4,5 mempunyai jumlah sama 12. Sasaran guru meminimalkan waktu terlama, bukan mencari satu hasil tercepat. Pilihan sesuai data ialah ....
+Pada simulasi respons, P mencatat 2, 6, 7 detik, Q 4, 5, 6 detik, dan R 3, 3, 9 detik. Semua total 15. Jika yang dicari ialah waktu terlama paling kecil, mana dipilih?
 
-A. A karena rentangnya lebih lebar
-B. keduanya sama karena total sama
-C. B dengan batas 5 dibanding A 6
-D. A karena 1 paling kecil
+- **A.** P, karena waktu tercepat 2 detik.
+- **B.** R, karena dua percobaan hanya 3 detik.
+- **C.** Q, karena waktu terlamanya 6 detik.
+- **D.** Ketiganya sama karena totalnya sama.
 
-**Kunci: C.** Ukuran terlama A 6,B 5. Target yang dinyatakan memilih B pada data itu, walau A memiliki satu hasil tercepat. Kesimpulan bukan penilaian umum pribadi.
+**Kunci: C.** Waktu terlama P7, Q6, R9. Karena sasaran khusus ialah meminimalkan nilai terbesar, Q memenuhi. Hasil simulasi tidak menetapkan keadaan kesehatan seseorang.
 
-## 97. Sulit
+## 97. Sulit — ID 74912
 
-Laporan “setiap anak selalu memberi respons 2 detik” dibuat dari satu anak satu percobaan 2 detik. Pembanding yang membantah kata setiap dan selalu ialah ....
+Laporan permainan kartu berkata “setiap peserta selalu merespons dalam dua detik”. Bukti mana langsung membantah pernyataan tersebut?
 
-A. warna alat sama
-B. salinan hasil 2 detik yang sama
-C. nama anak lebih panjang
-D. satu percobaan terverifikasi pada cakupan itu yang tidak 2 detik
+- **A.** Satu hasil yang diperiksa menunjukkan dua detik.
+- **B.** Salinan ulang hasil dua detik yang sama.
+- **C.** Data tentang warna kartu tanpa catatan waktu.
+- **D.** Satu hasil pengamatan yang sudah diperiksa menunjukkan seorang peserta memerlukan tiga detik.
 
-**Kunci: D.** Klaim universal dapat disangkal satu contoh sah yang berbeda. Satu data awal belum cukup untuk generalisasi semua orang pada setiap kesempatan.
+**Kunci: D.** Kata setiap dan selalu menjadikan klaim berlaku bagi semua pengamatan yang dimaksud. Satu contoh sah dengan waktu berbeda cukup menyangkal klaim universal.
 
-## 98. Sulit
+## 98. Sulit — ID 74914
 
-Model tugas tubuh memerlukan tiga bukti: informasi diterima, dipahami, tindakan sesuai. P menerima/memahami tetapi tindakan belum, Q menerima/bertindak tetapi pemahaman belum diperiksa. Kesimpulan tepat ialah ....
+Dalam model melihat instruksi, guru ingin mengetahui apakah tanda diterima, instruksi dipahami, dan tanggapan sesuai. P memiliki bukti penerimaan dan tanggapan sesuai, tetapi pemahaman belum diperiksa. Q memiliki bukti penerimaan serta pemahaman, tetapi belum menunjukkan tanggapan. Apa yang perlu diperiksa agar catatan keduanya lengkap?
 
-A. semua dapat disimpulkan dari satu hasil
-B. P pasti tidak menerima informasi
-C. Q pasti memenuhi semua
-D. keduanya belum menunjukkan seluruh kebutuhan; tindakan saja tidak otomatis membuktikan penjelasan dipahami
+- **A.** Penerimaan pada P dan Q saja.
+- **B.** Tidak ada, karena kelebihan P dan Q dapat digabung menjadi bukti lengkap masing-masing.
+- **C.** Tanggapan pada P dan penerimaan pada Q.
+- **D.** Pemahaman pada P dan tanggapan pada Q.
 
-**Kunci: D.** Tiap bukti mengukur aspek berbeda. Belum diperiksa berbeda dari pasti gagal, dan hasil tindakan tidak sendiri menjelaskan proses pemahaman yang diminta.
+**Kunci: D.** Bukti tiap aspek harus tersedia untuk masing-masing kasus. Dua bukti yang berbeda tidak otomatis menetapkan aspek ketiga.
 
-## 99. Sulit
+## 99. Sulit — ID 74916
 
-Kegiatan belajar hendak mengamati napas tetapi satu anak merasa tidak nyaman. Rencana yang menjaga tujuan belajar tanpa memaksa ialah ....
+Tugas kelompok membahas hubungan pernapasan dan peredaran darah dari contoh data. Seorang murid merasa tidak nyaman ketika diminta ikut kegiatan gerak. Apa pilihan yang tetap menghormati keselamatannya?
 
-A. paksa sampai jumlah ulangan sama
-B. hentikan aktivitas anak itu, cari bantuan pendamping, dan gunakan data/simulasi yang sesuai
-C. isi data anak itu dengan angka teman dan sebut amatan
-D. buat lomba menahan napas
+- **A.** Minta murid terus bergerak sampai mendapat angka yang diinginkan.
+- **B.** Hentikan kegiatan murid itu, beri tahu pendamping, dan gunakan bahan contoh yang sesuai untuk pembelajaran.
+- **C.** Ganti catatan murid dengan angka temannya dan sebut hasil pengamatan.
+- **D.** Abaikan keluhan karena semua harus menyelesaikan kegiatan.
 
-**Kunci: B.** Tujuan pembacaan data dapat dilanjutkan melalui bahan sesuai, sementara kebutuhan anak ditangani pendamping. Kesetaraan ulangan tidak membenarkan pemaksaan atau pemalsuan data.
+**Kunci: B.** Tujuan belajar dapat dicapai dengan bagan dan data contoh. Keselamatan murid tidak boleh dikorbankan untuk menyelesaikan kegiatan atau mengumpulkan hasil.
 
-## 100. Sulit
+## 100. Sulit — ID 74918
 
-Dua tabel menggunakan istilah “denyut”, tetapi P menghitung selama 15 detik, Q 60 detik. P 20 dan Q 72. Penyamaan laju pada model memberi ....
+Sebuah animasi tubuh menggunakan kartu L untuk paru-paru, J untuk jantung, dan T untuk jaringan. Animasi menunjukkan darah dari T kembali ke J, J menuju L, L kembali ke J, dan J menuju T. Jika dimulai dari T, urutan satu putaran melalui paru-paru lalu kembali T adalah ...
 
-A. P 20, Q 72; Q selalu lebih cepat
-B. P 80 per menit, Q 72; urutan berbeda dari angka mentah
-C. keduanya 72
-D. P 60, Q 72
+- **A.** T–L–J–T
+- **B.** T–J–L–J–T
+- **C.** T–J–T–L
+- **D.** L–T–J–L
 
-**Kunci: B.** Empat selang 15 detik membentuk semenit, sehingga 20×4=80. Q sudah per menit 72. Penyetaraan membantu perbandingan angka tanpa membuat diagnosis dari data belajar.
+**Kunci: B.** Pada sirkulasi sederhana, darah dari jaringan kembali ke jantung, dipompa menuju paru-paru, kembali ke jantung, lalu dipompa ke jaringan. Bagan memakai penyederhanaan tanpa merinci ruang jantung dan pembuluh.

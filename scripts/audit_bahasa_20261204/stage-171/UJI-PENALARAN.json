@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: independent finite sequence, symbolic edit minima, enumeration and alternate rules",
+  "plan_sha256": "0bcf9a23eca001c7f2fda7c25c7e7d66fb4756c0e613076b406b70b5c8cf2e54",
+  "checks": [
+    {
+      "number": 61,
+      "id": 59762,
+      "key": "D",
+      "answer": "menukar kartu keenam dan ketujuh, satu langkah",
+      "reason": "Unique adjacent swap starting6."
+    },
+    {
+      "number": 62,
+      "id": 59764,
+      "key": "C",
+      "answer": "4 kartu",
+      "reason": "Longest alternating subsequence length4, delete4."
+    },
+    {
+      "number": 63,
+      "id": 59766,
+      "key": "A",
+      "answer": "2 huruf",
+      "reason": "Shortest alternating string containing AABB in original order is ABABAB."
+    },
+    {
+      "number": 64,
+      "id": 59768,
+      "key": "B",
+      "answer": "menyisipkan B di antara A terakhir dan A pertama",
+      "reason": "Six alternating symbols; all circular neighbor pairs differ."
+    },
+    {
+      "number": 65,
+      "id": 59770,
+      "key": "A",
+      "answer": "membuang A terakhir, satu langkah",
+      "reason": "Remove last partial motif; one permitted operation."
+    },
+    {
+      "number": 66,
+      "id": 59772,
+      "key": "C",
+      "answer": "A, B, A",
+      "reason": "['ABA']"
+    },
+    {
+      "number": 67,
+      "id": 59774,
+      "key": "C",
+      "answer": "B, C",
+      "reason": "Four hidden after BC: ABCA, then BC."
+    },
+    {
+      "number": 68,
+      "id": 59776,
+      "key": "A",
+      "answer": "keempat",
+      "reason": "P ABAB..., Q ABAABB..., first mismatch4."
+    },
+    {
+      "number": 69,
+      "id": 59778,
+      "key": "A",
+      "answer": "8 dan 4",
+      "reason": "[1, 10, 2, 9, 3, 8, 4, 7]"
+    },
+    {
+      "number": 70,
+      "id": 59780,
+      "key": "B",
+      "answer": "ketujuh",
+      "reason": "Two independent symbolic periods2 and3; first repeat after6."
+    },
+    {
+      "number": 71,
+      "id": 59782,
+      "key": "C",
+      "answer": "8 daun, 15 batu",
+      "reason": "7 blocks21 plus LB."
+    },
+    {
+      "number": 72,
+      "id": 59784,
+      "key": "A",
+      "answer": "2 kartu biru",
+      "reason": "10 red and20 blue required, deficit blue2."
+    },
+    {
+      "number": 73,
+      "id": 59786,
+      "key": "D",
+      "answer": "3 A dan 6 B",
+      "reason": "BABBABBAB"
+    },
+    {
+      "number": 74,
+      "id": 59788,
+      "key": "D",
+      "answer": "satu P dan satu Q, dua cetakan",
+      "reason": "[(1, 1), (3, 0)]"
+    },
+    {
+      "number": 75,
+      "id": 59790,
+      "key": "A",
+      "answer": "2 manik: B lalu C",
+      "reason": "Need full cycle length multiple3; first addition BC."
+    },
+    {
+      "number": 76,
+      "id": 59792,
+      "key": "D",
+      "answer": "Jika kedua A pilih AAB; jika kedua B, lihat ketiga.",
+      "reason": "Second/third letters distinguish all candidates."
+    },
+    {
+      "number": 77,
+      "id": 59794,
+      "key": "D",
+      "answer": "A, A, B",
+      "reason": "Reversal BAA repeated, shift first B to end."
+    },
+    {
+      "number": 78,
+      "id": 59796,
+      "key": "C",
+      "answer": "3 langkah",
+      "reason": "First nonzero cyclic shift preserving printed string is3."
+    },
+    {
+      "number": 79,
+      "id": 59798,
+      "key": "B",
+      "answer": "4",
+      "reason": "Four B become A in simultaneous substitution."
+    },
+    {
+      "number": 80,
+      "id": 59800,
+      "key": "C",
+      "answer": "keenam",
+      "reason": "Five same, sixth differs."
+    },
+    {
+      "number": 81,
+      "id": 59802,
+      "key": "D",
+      "answer": "P punya 5 A; Q punya 6 A",
+      "reason": "ABx5 vs AABBx2+AA."
+    },
+    {
+      "number": 82,
+      "id": 59804,
+      "key": "B",
+      "answer": "4 pasangan",
+      "reason": "['AB', 'BA', 'BB', 'AB', 'BA', 'BB']"
+    },
+    {
+      "number": 83,
+      "id": 59806,
+      "key": "B",
+      "answer": "2, 3, 5, 6, 8, 9",
+      "reason": "[2, 3, 5, 6, 8, 9]"
+    },
+    {
+      "number": 84,
+      "id": 59808,
+      "key": "C",
+      "answer": "A–A–B",
+      "reason": "{'BBA', 'ABB', 'BAB'}"
+    },
+    {
+      "number": 85,
+      "id": 59810,
+      "key": "A",
+      "answer": "keduanya mengulang urutan putaran yang sama, tetapi hanya Nia memenuhi syarat awal",
+      "reason": "Cyclic shifts both patterns; only Nia starts A."
+    },
+    {
+      "number": 86,
+      "id": 59812,
+      "key": "C",
+      "answer": "4 kartu",
+      "reason": "Remaining2 A and2 B, length4."
+    },
+    {
+      "number": 87,
+      "id": 59814,
+      "key": "D",
+      "answer": "3 motif; satu A dan satu B",
+      "reason": "Bottleneck A7 gives only3 complete motifs."
+    },
+    {
+      "number": 88,
+      "id": 59816,
+      "key": "C",
+      "answer": "4",
+      "reason": "After A→C, replacing multiples3 removes two C at3,9."
+    },
+    {
+      "number": 89,
+      "id": 59818,
+      "key": "B",
+      "answer": "2",
+      "reason": "Growth5 vs7 after two steps."
+    },
+    {
+      "number": 90,
+      "id": 59820,
+      "key": "A",
+      "answer": "3",
+      "reason": "[2, 6, 8]"
+    },
+    {
+      "number": 91,
+      "id": 59822,
+      "key": "C",
+      "answer": "kedua dan ketiga",
+      "reason": "[2, 3]"
+    },
+    {
+      "number": 92,
+      "id": 59824,
+      "key": "C",
+      "answer": "16 kotak",
+      "reason": "Four red each add1; total16."
+    },
+    {
+      "number": 93,
+      "id": 59826,
+      "key": "B",
+      "answer": "bagian ketiga saja",
+      "reason": "[1, 1, 2]"
+    },
+    {
+      "number": 94,
+      "id": 59828,
+      "key": "B",
+      "answer": "Aturan menambah satu memberi 5, tetapi mengulang 1–2–3–4 memberi 1.",
+      "reason": "Two rules match first four with distinct fifth."
+    },
+    {
+      "number": 95,
+      "id": 59830,
+      "key": "C",
+      "answer": "9 B",
+      "reason": "Ten A create nine interior gaps, both ends A."
+    },
+    {
+      "number": 96,
+      "id": 59832,
+      "key": "C",
+      "answer": "2",
+      "reason": "Static marked squares intersection1,7."
+    },
+    {
+      "number": 97,
+      "id": 59834,
+      "key": "D",
+      "answer": "P dua B dan Q dua B",
+      "reason": "[2, 5, 8, 11]"
+    },
+    {
+      "number": 98,
+      "id": 59836,
+      "key": "B",
+      "answer": "15",
+      "reason": "Eight red and seven blue with red ends."
+    },
+    {
+      "number": 99,
+      "id": 59838,
+      "key": "A",
+      "answer": "2 A dan 4 B",
+      "reason": "Six additions from complete ABB, two full cycles."
+    },
+    {
+      "number": 100,
+      "id": 59840,
+      "key": "A",
+      "answer": "P tiga kali",
+      "reason": "[('P', 'P', 'P')]"
+    }
+  ]
+}

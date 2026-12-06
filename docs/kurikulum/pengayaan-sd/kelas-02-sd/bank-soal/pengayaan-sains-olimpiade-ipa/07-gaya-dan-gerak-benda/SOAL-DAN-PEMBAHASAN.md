@@ -1,1147 +1,1151 @@
-## 1. Mudah
+# Gaya dan gerak benda — revisi bahasa 4 Desember 2026
+
+Materi ini melatih pengenalan dorongan dan tarikan, perubahan keadaan gerak dan bentuk, peran gesekan, serta penalaran berdasarkan gambar dan keterangan.
+
+## 1. Mudah — ID 62442
 
 Dina menjauhkan kotak mainan dari tubuhnya dengan telapak tangan. Tindakan itu merupakan ....
 
-A. pengembunan
-B. tarikan ke arah tubuh
-C. pembekuan
-D. dorongan
+- **A.** pengembunan
+- **B.** tarikan ke arah tubuh
+- **C.** pembekuan
+- **D.** dorongan
 
 **Kunci: D.** Dorongan pada contoh mengarah menjauhi tangan yang menekan kotak. Tarikan ke arah tubuh berbeda arah tindakannya.
 
-## 2. Mudah
+## 2. Mudah — ID 62444
 
 Tali gerobak ditarik sehingga gerobak mendekati orang yang memegang tali. Gaya yang diberikan lewat tali ialah ....
 
-A. dorongan dari belakang gerobak
-B. tarikan
-C. panas dari Matahari
-D. cahaya dari roda
+- **A.** dorongan dari belakang gerobak
+- **B.** tarikan
+- **C.** panas dari Matahari
+- **D.** cahaya dari roda
 
 **Kunci: B.** Tali yang tegang meneruskan tarikan menuju pemegangnya. Gerobak dapat bergerak mendekat jika tarikan cukup dan tidak tertahan.
 
-## 3. Mudah
+## 3. Mudah — ID 62446
 
 Saat plastisin ditekan dan menjadi pipih, gaya terutama mengubah ....
 
-A. warna udara
-B. bentuk plastisin
-C. jumlah hari
-D. bahan menjadi air secara otomatis
+- **A.** warna udara
+- **B.** bentuk plastisin
+- **C.** jumlah hari
+- **D.** bahan menjadi air secara otomatis
 
 **Kunci: B.** Tekanan dapat mengubah bentuk benda yang lunak. Perubahan bentuk tidak otomatis berarti bahan berubah menjadi air atau bahan baru.
 
-## 4. Mudah
+## 4. Mudah — ID 62448
 
 Bola yang menggelinding pelan dapat dihentikan dengan menahannya secara hati-hati. Ini menunjukkan gaya dapat ....
 
-A. membuat semua benda menjadi lebih besar
-B. selalu mempercepat semua benda
-C. hanya mengubah warna benda
-D. mengubah gerak benda
+- **A.** membuat semua benda menjadi lebih besar
+- **B.** selalu mempercepat semua benda
+- **C.** hanya mengubah warna benda
+- **D.** mengubah gerak benda
 
 **Kunci: D.** Tahanan memberi gaya yang melawan gerak sehingga bola dapat melambat dan berhenti. Gaya tidak selalu mempercepat.
 
-## 5. Mudah
+## 5. Mudah — ID 62450
 
 Mobil mainan melambat di atas karpet setelah dilepas. Gaya antara roda dan permukaan yang dapat menghambat geraknya ialah ....
 
-A. gesekan
-B. cahaya
-C. pengembunan
-D. penguapan
+- **A.** gesekan
+- **B.** cahaya
+- **C.** pengembunan
+- **D.** penguapan
 
 **Kunci: A.** Gesekan dapat menghambat gerak relatif pada permukaan yang bersentuhan. Mobil tidak harus terus didorong agar masih bergerak sesaat setelah dilepas.
 
-## 6. Mudah
+## 6. Mudah — ID 62452
 
-Pada gambar, posisi mobil Q pada waktu 1 berada di .... 
+Dua ilustrasi menunjukkan kegiatan sehari-hari. Manakah yang merupakan tarikan? 
 
-![Ilustrasi soal](gambar/catatan-posisi.png)
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-006.png)
 
 
 
-A. petak 3
-B. petak 6
-C. petak 9
-D. petak 1
+- **A.** B.
+- **B.** A.
+- **C.** Keduanya merupakan dorongan.
+- **D.** Keduanya bukan gaya.
 
-**Kunci: A.** Angka di dalam bulatan menunjukkan waktu. Bulatan bertanda satu pada baris Q berada di atas posisi tiga, bukan posisi satu.
+**Kunci: A.** A menunjukkan mendorong kotak mainan; B menunjukkan menarik gerobak. Keduanya contoh gaya.
 
-## 7. Mudah
+## 7. Mudah — ID 62454
 
 Penghapus belum berpindah meskipun ditekan tangan dari samping. Kesimpulan yang sesuai ialah ....
 
-A. semua gaya selalu membuat benda langsung melaju
-B. gaya sudah dapat diberikan walau benda belum bergerak
-C. penghapus harus berubah menjadi cair
-D. tidak mungkin ada gaya karena penghapus diam
+- **A.** semua gaya selalu membuat benda langsung melaju
+- **B.** gaya sudah dapat diberikan walau benda belum bergerak
+- **C.** penghapus harus berubah menjadi cair
+- **D.** tidak mungkin ada gaya karena penghapus diam
 
 **Kunci: B.** Benda dapat tertahan oleh gesekan atau gaya lain. Tidak berpindah tidak membuktikan tidak ada dorongan sama sekali.
 
-## 8. Mudah
+## 8. Mudah — ID 62456
 
-Bola yang bergerak ke kanan disentuh dari samping sehingga arah lintasannya berubah. Pengaruh gaya yang terlihat ialah ....
+Sebuah buku sains menampilkan bola yang semula diam, kemudian menggelinding. Apa jenis perubahan yang diperlihatkan?
 
-A. perubahan nama benda
-B. penghilangan semua udara
-C. perubahan arah gerak
-D. perubahan warna menjadi wajib
+- **A.** Perubahan wujud menjadi cair.
+- **B.** Perubahan warna bahan.
+- **C.** Perubahan gerak.
+- **D.** Perubahan nama benda.
 
-**Kunci: C.** Sentuhan dari arah lain dapat mengubah arah gerak. Benda tidak perlu berubah bahan agar lintasannya berubah.
+**Kunci: C.** Bola telah berubah dari diam menjadi bergerak. Gaya dapat mengubah keadaan gerak benda.
 
-## 9. Mudah
+## 9. Mudah — ID 62458
 
-Untuk membandingkan pengaruh dua alas pada mobil mainan, pilihan benda uji yang paling sesuai ialah ....
+Manakah contoh gerak benda yang sering dijumpai di taman bermain?
 
-A. mobil berbeda ukuran tanpa dicatat
-B. satu bola untuk alas pertama dan mobil untuk kedua
-C. mobil yang sama untuk kedua alas
-D. dua benda yang tidak pernah dilepas dari titik sama
+- **A.** Bola disimpan diam.
+- **B.** Buku tertutup di rak.
+- **C.** Bola yang menggelinding.
+- **D.** Kursi yang tetap di tempat.
 
-**Kunci: C.** Benda uji yang sama membantu menahan perbedaan roda, bentuk dan massa. Dengan itu pengaruh alas dapat dibandingkan lebih jelas.
+**Kunci: C.** Benda bergerak ketika kedudukannya berubah. Bola yang menggelinding menunjukkan perubahan tersebut.
 
-## 10. Mudah
+## 10. Mudah — ID 62460
 
 Ketika karet gelang diregangkan pelan lalu kembali mendekati bentuk semula saat dilepas, sifat yang tampak ialah ....
 
-A. karet pasti berubah menjadi logam
-B. semua perubahan bentuk selalu tetap selamanya
-C. karet tidak pernah mendapat gaya
-D. bentuknya dapat berubah dan kembali pada batas regangan itu
+- **A.** karet pasti berubah menjadi logam
+- **B.** semua perubahan bentuk selalu tetap selamanya
+- **C.** karet tidak pernah mendapat gaya
+- **D.** bentuknya dapat berubah dan kembali pada batas regangan itu
 
 **Kunci: D.** Tarikan mengubah bentuk karet pada contoh. Kembalinya bentuk menunjukkan perubahan itu dapat balik dalam batas aman, bukan jaminan semua regangan tidak merusak karet.
 
-## 11. Mudah
+## 11. Mudah — ID 62462
 
-Mobil pada gambar yang berada paling jauh ke kanan pada waktu 1 ialah .... 
+Manakah gambar yang memperlihatkan bahan berubah bentuk akibat gaya? 
 
-![Ilustrasi soal](gambar/catatan-posisi.png)
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-011.png)
 
 
 
-A. Q
-B. P
-C. ketiganya sama
-D. R
+- **A.** Piring tetap bundar.
+- **B.** Plastisin menjadi pipih.
+- **C.** Buku tetap tertutup.
+- **D.** Bola dibiarkan diam.
 
-**Kunci: B.** Pada waktu satu, posisi P empat, Q tiga, R dua. Posisi empat paling jauh ke kanan pada lintasan berskala sama.
+**Kunci: B.** Plastisin yang berubah dari bulat menjadi pipih menunjukkan perubahan bentuk; lainnya tidak memperlihatkan perubahan itu.
 
-## 12. Mudah
+## 12. Mudah — ID 62464
 
 Permukaan lantai yang licin dapat membuat orang mudah terpeleset karena ....
 
-A. lantai selalu mendorong orang ke atas lebih cepat
-B. pegangan gesekan antara alas kaki dan lantai berkurang pada keadaan itu
-C. semua gaya gravitasi pasti hilang
-D. alas kaki berubah menjadi sumber cahaya
+- **A.** lantai selalu mendorong orang ke atas lebih cepat
+- **B.** pegangan gesekan antara alas kaki dan lantai berkurang pada keadaan itu
+- **C.** semua gaya gravitasi pasti hilang
+- **D.** alas kaki berubah menjadi sumber cahaya
 
 **Kunci: B.** Gesekan membantu alas kaki mencengkeram lantai. Pada keadaan tertentu permukaan licin mengurangi cengkeraman sehingga perlu berjalan hati-hati, bukan mencobanya dengan berlari.
 
-## 13. Mudah
+## 13. Mudah — ID 62466
 
 Dua tangan meremas spons sehingga lebih tipis. Ketika tekanan dilepas, spons kembali mengembang. Yang diamati ialah ....
 
-A. massa spons pasti menjadi dua kali
-B. bentuk berubah akibat gaya dan dapat kembali
-C. tidak ada gaya karena akhirnya kembali
-D. spons pasti kehilangan semua bahan
+- **A.** massa spons pasti menjadi dua kali
+- **B.** bentuk berubah akibat gaya dan dapat kembali
+- **C.** tidak ada gaya karena akhirnya kembali
+- **D.** spons pasti kehilangan semua bahan
 
 **Kunci: B.** Bentuk dapat berubah selama diberi gaya dan kembali setelah gaya dikurangi. Keadaan akhir yang mirip awal tidak berarti tidak pernah terjadi perubahan.
 
-## 14. Mudah
+## 14. Mudah — ID 62468
 
 Saat memperlambat sepeda, rem bekerja dengan membantu ....
 
-A. menghambat gerak roda melalui gesekan
-B. membuat roda pasti bergerak lebih cepat
-C. mengubah roda menjadi udara
-D. menambah cahaya pada roda
+- **A.** menghambat gerak roda melalui gesekan
+- **B.** membuat roda pasti bergerak lebih cepat
+- **C.** mengubah roda menjadi udara
+- **D.** menambah cahaya pada roda
 
 **Kunci: A.** Rem memanfaatkan gesekan untuk menghambat gerak. Contoh ini menjelaskan prinsip, bukan ajakan menguji rem dengan kecepatan tinggi.
 
-## 15. Mudah
+## 15. Mudah — ID 62470
 
-Satu foto memperlihatkan mobil di dekat pintu. Dari foto itu saja, kita ....
+Dua ilustrasi kain menampilkan bentuk rapi dan bentuk kusut setelah diremas. Pada contoh itu, gaya mengubah ...
 
-A. dapat memastikan semua dorongan sebelumnya
-B. pasti mengetahui lama perjalanan tepat satu menit
-C. pasti mengetahui mobil tidak pernah berbalik
-D. belum mengetahui seluruh jalur yang dilalui mobil
+- **A.** wujud kain menjadi cair
+- **B.** jenis bahan menjadi logam
+- **C.** jumlah hari
+- **D.** bentuk kain
 
-**Kunci: D.** Foto merekam posisi pada satu saat. Gerak sebelumnya memerlukan catatan waktu atau pengamatan tambahan.
+**Kunci: D.** Kain dapat berubah bentuk ketika diremas tanpa menjadi jenis bahan lain.
 
-## 16. Mudah
+## 16. Mudah — ID 62472
 
-Kursi digeser mendekati meja dengan tarikan pada sandarannya. Agar aman, tindakan itu sebaiknya dilakukan ....
+Mira ingin memindahkan lemari kelas yang berat. Apa sikap yang sesuai untuk anak seusianya?
 
-A. sambil berdiri di atas kursi yang digeser
-B. secepat mungkin menuju kaki teman
-C. dengan menarik meja besar seorang diri
-D. pelan dan memastikan jalurnya tidak mengenai orang
+- **A.** Berpura-pura telah memindahkannya.
+- **B.** Mengabaikan arahan guru.
+- **C.** Memaksa diri melakukan sendiri.
+- **D.** Meminta bantuan guru atau orang dewasa.
 
-**Kunci: D.** Jalur yang bebas dan gerakan terkendali mengurangi risiko tersandung atau terjepit. Pengamatan gaya tidak memerlukan tindakan yang membahayakan.
+**Kunci: D.** Meminta bantuan untuk benda berat menjaga keselamatan; pembelajaran gaya tidak membutuhkan anak mencoba hal yang berbahaya.
 
-## 17. Mudah
+## 17. Mudah — ID 62474
 
-Pada catatan posisi, angka 3 di dalam bulatan dan angka 9 di bawah lintasan berarti .... 
+Pada gambar terdapat dua contoh perubahan benda. Manakah yang memperlihatkan perubahan bentuk, bukan perubahan wujud? 
 
-![Ilustrasi soal](gambar/catatan-posisi.png)
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-017.png)
 
 
 
-A. waktu 3, posisi 9
-B. posisi harus selalu sama dengan waktu
-C. waktu 9, posisi 3
-D. tiga mobil harus berada pada petak 3
+- **A.** Kertas terlipat.
+- **B.** Es mencair.
+- **C.** Keduanya berubah wujud.
+- **D.** Keduanya tetap berbentuk sama.
 
-**Kunci: A.** Dua jenis angka mempunyai arti berbeda. Bulatan menandai waktu pengamatan, sedangkan angka lintasan menunjukkan posisi.
+**Kunci: A.** Melipat kertas mengubah bentuknya. Es yang mencair berubah wujud dari padat ke cair.
 
-## 18. Mudah
+## 18. Mudah — ID 62476
 
 Saat mendorong daun pintu yang memang dapat dibuka menjauhi kita, bagian tangan memberi gaya berupa ....
 
-A. dorongan pada daun pintu
-B. pemanasan pada engsel
-C. tarikan tali yang tidak ada
-D. cahaya pada pegangan
+- **A.** dorongan pada daun pintu
+- **B.** pemanasan pada engsel
+- **C.** tarikan tali yang tidak ada
+- **D.** cahaya pada pegangan
 
 **Kunci: A.** Arah tindakan pada contoh sudah dijelaskan menjauhi tubuh, sehingga termasuk dorongan. Pintu lain dapat dibuka dengan cara berbeda; tidak semua pintu harus didorong.
 
-## 19. Mudah
+## 19. Mudah — ID 62478
 
 Sepatu dengan sol yang mencengkeram dapat membantu berjalan karena ....
 
-A. gesekan tidak selalu merugikan
-B. semua permukaan harus selalu dibuat selicin mungkin
-C. sepatu meniadakan semua gaya
-D. cengkeraman tidak berhubungan dengan sentuhan permukaan
+- **A.** gesekan tidak selalu merugikan
+- **B.** semua permukaan harus selalu dibuat selicin mungkin
+- **C.** sepatu meniadakan semua gaya
+- **D.** cengkeraman tidak berhubungan dengan sentuhan permukaan
 
 **Kunci: A.** Gesekan membantu kaki tidak mudah meluncur. Ia dapat berguna atau menghambat tergantung tujuan, sehingga tidak selalu perlu dihilangkan.
 
-## 20. Mudah
+## 20. Mudah — ID 62480
 
 Bola lunak didorong dari keadaan diam pada permukaan datar lalu bergerak. Perubahan yang diamati ialah ....
 
-A. dari bergerak menjadi selalu diam
-B. jumlah udara pasti bertambah
-C. dari diam menjadi bergerak
-D. perubahan bahan menjadi logam
+- **A.** dari bergerak menjadi selalu diam
+- **B.** jumlah udara pasti bertambah
+- **C.** dari diam menjadi bergerak
+- **D.** perubahan bahan menjadi logam
 
 **Kunci: C.** Dorongan dapat memulai gerak jika pengaruhnya cukup mengatasi hambatan pada keadaan itu. Ini tidak berarti setiap dorongan sekecil apa pun selalu memindahkan benda.
 
-## 21. Mudah
+## 21. Mudah — ID 62482
 
 Sebuah panah pada kartu bertuliskan “dorongan ke kiri”. Panah itu digunakan untuk menunjukkan ....
 
-A. umur benda
-B. waktu yang pasti diperlukan untuk berhenti
-C. warna asli benda
-D. arah gaya yang dimaksud pada kartu
+- **A.** umur benda
+- **B.** waktu yang pasti diperlukan untuk berhenti
+- **C.** warna asli benda
+- **D.** arah gaya yang dimaksud pada kartu
 
 **Kunci: D.** Panah dapat dipakai menyatakan arah. Tanpa keterangan tambahan, panah tidak memberi ukuran waktu atau sifat bahan.
 
-## 22. Mudah
+## 22. Mudah — ID 62484
 
 Setelah bola dilepas dari tangan, bola masih bergerak beberapa saat. Pernyataan yang sesuai ialah ....
 
-A. benda tidak harus terus disentuh tangan agar masih bergerak
-B. bola pasti tidak menerima gaya apa pun dari lingkungan
-C. tangan pasti masih menyentuh meskipun sudah dilepas
-D. semua gerak langsung berhenti saat tangan lepas
+- **A.** benda tidak harus terus disentuh tangan agar masih bergerak
+- **B.** bola pasti tidak menerima gaya apa pun dari lingkungan
+- **C.** tangan pasti masih menyentuh meskipun sudah dilepas
+- **D.** semua gerak langsung berhenti saat tangan lepas
 
 **Kunci: A.** Gerak dapat berlanjut setelah kontak tangan selesai. Namun lingkungan masih dapat memberi gaya seperti gesekan dan gravitasi.
 
-## 23. Mudah
+## 23. Mudah — ID 62486
 
-Pada gambar, ketiga mobil berada di posisi yang sama pada waktu .... 
+Spons pada gambar berubah bentuk saat ditekan, kemudian kembali menyerupai bentuk awal. Apa kesimpulan yang benar? 
 
-![Ilustrasi soal](gambar/catatan-posisi.png)
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-023.png)
 
 
 
-A. 0 dan 1
-B. 1 dan 2
-C. 2 dan 3
-D. 0 dan 3
+- **A.** Spons berubah menjadi jenis zat baru.
+- **B.** Spons tidak pernah berubah bentuk.
+- **C.** Bentuk spons pasti tidak bisa kembali.
+- **D.** Perubahan bentuk spons dapat bersifat sementara.
 
-**Kunci: D.** Ketiganya mulai di nol dan pada waktu tiga mencapai posisi sembilan. Pada waktu satu dan dua, posisi mereka berbeda.
+**Kunci: D.** Tiga panel memperlihatkan bentuk awal, bentuk tertekan, dan bentuk pulih. Perubahan bentuk tidak harus bertahan.
 
-## 24. Mudah
+## 24. Mudah — ID 62488
 
 Adonan yang ditekan menjadi lebih pipih menunjukkan bahwa gaya ....
 
-A. tidak berhubungan dengan sentuhan
-B. hanya bekerja jika benda melaju cepat
-C. selalu membuat benda kembali ke bentuk semula
-D. dapat memengaruhi bentuk tanpa harus memindahkan seluruh benda jauh
+- **A.** tidak berhubungan dengan sentuhan
+- **B.** hanya bekerja jika benda melaju cepat
+- **C.** selalu membuat benda kembali ke bentuk semula
+- **D.** dapat memengaruhi bentuk tanpa harus memindahkan seluruh benda jauh
 
 **Kunci: D.** Perubahan bentuk adalah salah satu pengaruh gaya. Tidak semua benda kembali seperti karet; jenis bahan dan besar perubahan perlu diperhatikan.
 
-## 25. Mudah
+## 25. Mudah — ID 62490
 
-Jika hendak mengukur seberapa jauh mobil melaju, yang perlu ditetapkan ialah ....
+Buku IPA memakai dua kata: diam dan bergerak. Apa yang membedakan keduanya?
 
-A. titik awal dan cara mengukur sampai titik akhir
-B. tanggal ulang tahun pembuat mobil
-C. warna kaus pengamat sebagai satuan jarak
-D. jumlah huruf nama mobil
+- **A.** Benda bergerak mengalami perubahan kedudukan terhadap acuan; benda diam tidak.
+- **B.** Benda diam selalu lebih berat.
+- **C.** Benda bergerak selalu berubah menjadi gas.
+- **D.** Benda diam tidak memiliki bentuk.
 
-**Kunci: A.** Jarak perlu diukur dari acuan yang jelas dengan alat/satuan sesuai. Hal yang tidak berkaitan dengan lintasan tidak menggantikan pengukuran.
+**Kunci: A.** Keadaan gerak ditentukan dengan membandingkan posisi benda terhadap acuan, bukan berat atau wujudnya.
 
-## 26. Mudah
+## 26. Mudah — ID 62492
 
 Kain yang diremas dan kertas yang dilipat sama-sama mengalami ....
 
-A. pembekuan menjadi es
-B. penambahan bahan otomatis
-C. perubahan bentuk karena gaya
-D. penguapan menjadi gas
+- **A.** pembekuan menjadi es
+- **B.** penambahan bahan otomatis
+- **C.** perubahan bentuk karena gaya
+- **D.** penguapan menjadi gas
 
 **Kunci: C.** Meremas atau melipat memberi gaya pada bahan. Perubahan bentuk itu tidak sama dengan perubahan wujud menjadi es atau gas.
 
-## 27. Mudah
+## 27. Mudah — ID 62494
 
-Dalam uji lintasan, mobil dilepas tanpa dorongan tambahan. Mengapa cara melepas perlu dibuat sama?
+Dalam buku, gambar sebelum dan sesudah menunjukkan plastisin yang tadinya bulat kini pipih. Bukti apa yang dapat dibaca?
 
-A. agar jam tidak perlu dicatat
-B. agar semua hasil pasti dipaksa sama
-C. agar permukaan alas tidak boleh dibandingkan
-D. agar perbedaan dorongan awal tidak ikut menentukan hasil
+- **A.** Plastisin menjadi logam.
+- **B.** Massa plastisin pasti bertambah.
+- **C.** Bahan plastisin pasti hilang.
+- **D.** Bentuknya berubah.
 
-**Kunci: D.** Jika satu mobil didorong lebih kuat saat awal, jaraknya dapat berubah karena pelepasan, bukan hanya alas. Cara sama membuat pertanyaan percobaan lebih jelas.
+**Kunci: D.** Ilustrasi memberikan informasi bentuk, tidak menunjukkan perubahan massa atau bahan.
 
-## 28. Mudah
+## 28. Mudah — ID 62496
 
-Mobil mainan menyentuh bantalan lunak lalu berhenti. Bantalan membantu ....
+Saat membuka laci yang dapat digeser mendekat, tindakan tangan pada pegangan adalah ...
 
-A. membuat semua benda terus melaju
-B. menghapus ukuran mobil
-C. memberi gaya yang menghambat gerak mobil
-D. mengubah waktu menjadi jarak
+- **A.** menguapkan
+- **B.** mencairkan
+- **C.** menarik
+- **D.** menyinari
 
-**Kunci: C.** Kontak dengan bantalan dapat memperlambat dan menghentikan mobil. Bantalan dipilih untuk contoh gerak pelan yang terkendali.
+**Kunci: C.** Menggeser laci mendekat dengan pegangan merupakan contoh tarikan.
 
-## 29. Mudah
+## 29. Mudah — ID 62498
 
 Hasil uji yang tidak sesuai dugaan awal sebaiknya ....
 
-A. dihapus supaya tidak terlihat
-B. ditulis ulang sebagai hasil yang belum dilakukan
-C. tetap dicatat dan diperiksa kondisinya
-D. diganti agar cocok dugaan
+- **A.** dihapus supaya tidak terlihat
+- **B.** ditulis ulang sebagai hasil yang belum dilakukan
+- **C.** tetap dicatat dan diperiksa kondisinya
+- **D.** diganti agar cocok dugaan
 
 **Kunci: C.** Dugaan dapat berubah ketika bukti berbeda. Kejujuran catatan dan pemeriksaan kondisi lebih berguna daripada memaksakan hasil.
 
-## 30. Mudah
+## 30. Mudah — ID 62500
 
-Pada gambar, garis lintasan berskala sama digunakan agar .... 
+Perhatikan tiga gambar dalam ilustrasi. Manakah yang menunjukkan perubahan bentuk yang tetap terlihat pada gambar akhir? 
 
-![Ilustrasi soal](gambar/catatan-posisi.png)
-
-
-
-A. waktu tidak perlu diperhatikan
-B. posisi antar mobil dapat dibandingkan dengan ukuran yang sebanding
-C. semua mobil pasti mempunyai gaya yang sama
-D. warna mobil menjadi sama
-
-**Kunci: B.** Skala posisi yang sama membuat perbedaan letak dapat dibaca. Kesamaan skala tidak menyatakan kesamaan gaya atau gerak tiap selang.
-
-## 31. Sedang
-
-Mobil yang sama dilepas dari tanda sama. Pada alas A berhenti setelah 8 petak, pada B setelah 5. Jika semua kondisi lain dijaga, data mendukung bahwa ....
-
-A. pada uji ini B menghambat gerak lebih besar daripada A
-B. mobil pada B pasti lebih kecil meskipun mobil sama
-C. alas A harus selalu paling licin untuk semua benda di dunia
-D. jarak berhenti tidak berhubungan dengan alas
-
-**Kunci: A.** Dengan mobil dan pelepasan sama, jarak lebih pendek pada B cocok dengan hambatan lebih besar pada keadaan uji. Hasil ini tidak otomatis menjadi aturan semua bahan dan semua benda.
-
-## 32. Sedang
-
-Dari waktu 1 ke 2, mobil P pada gambar berpindah dari 4 ke 7. Banyak petak yang dilalui pada selang itu ialah .... 
-
-![Ilustrasi soal](gambar/catatan-posisi.png)
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-030.png)
 
 
 
-A. 11 petak
-B. 3 petak
-C. 4 petak
-D. 7 petak
+- **A.** Spons kembali.
+- **B.** Kertas terlipat.
+- **C.** Bola tetap bundar.
+- **D.** Semua sama.
 
-**Kunci: B.** Gerak ke kanan tanpa berbalik membuat jarak selang itu sama dengan selisih posisi tujuh dan empat, yaitu tiga. Posisi akhir bukan langsung jarak sejak waktu satu.
+**Kunci: B.** Lipatan pada kertas masih tampak pada keadaan akhir; gambar spons memperlihatkan bentuk pulih, bola tidak berubah bentuk.
 
-## 33. Sedang
+## 31. Sedang — ID 62502
+
+Dalam cerita sains, sebuah bola mulai menggelinding setelah didorong, sedangkan adonan menjadi pipih setelah ditekan. Apa yang berbeda pada hasil kedua gaya?
+
+- **A.** Bola berubah gerak; adonan berubah bentuk.
+- **B.** Bola berubah wujud; adonan berubah warna.
+- **C.** Bola dan adonan sama-sama menjadi gas.
+- **D.** Keduanya hanya berubah nama.
+
+**Kunci: A.** Contoh pertama memperlihatkan perubahan gerak. Contoh kedua menunjukkan perubahan bentuk.
+
+## 32. Sedang — ID 62504
+
+Perubahan apa yang tampak pada dua gambar plastisin? 
+
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-032.png)
+
+
+
+- **A.** Wujudnya berubah menjadi air.
+- **B.** Bentuknya berbeda, bahannya tetap plastisin.
+- **C.** Plastisin berpindah menjadi cahaya.
+- **D.** Gambar kedua merupakan es.
+
+**Kunci: B.** Keterangan menyebut kedua gambar plastisin. Yang tampak berbeda ialah bentuk bulat dan pipih.
+
+## 33. Sedang — ID 62506
 
 Dua anak mendorong kotak dari sisi berlawanan dan kotak tetap diam. Pernyataan yang sesuai ialah ....
 
-A. kotak pasti tidak mendapat gaya apa pun
-B. dapat ada gaya pada kotak meskipun pengaruh arah berlawanan saling menyeimbangkan
-C. diam membuktikan kotak selalu tidak dapat dipindah
-D. kedua anak harus mendorong ke arah sama
+- **A.** kotak pasti tidak mendapat gaya apa pun
+- **B.** dapat ada gaya pada kotak meskipun pengaruh arah berlawanan saling menyeimbangkan
+- **C.** diam membuktikan kotak selalu tidak dapat dipindah
+- **D.** kedua anak harus mendorong ke arah sama
 
 **Kunci: B.** Diam tidak berarti tidak ada gaya. Dorongan berlawanan dan gaya lain dapat seimbang pada keadaan itu, tanpa menyatakan kotak selamanya tidak dapat bergerak.
 
-## 34. Sedang
+## 34. Sedang — ID 62508
 
-Tiga foto posisi sebuah bola berturut-turut 2,5,8 pada waktu berselang sama. Jika tidak berbalik, jarak tiap selang ialah ....
+Pada lembar kerja, A adalah kertas lipatan, B plastisin pipih, C es yang mencair. Mana contoh yang sama-sama hanya memperlihatkan perubahan bentuk akibat gaya?
 
-A. 5 dan 8 petak
-B. 3 dan 3 petak
-C. 3 dan 6 petak
-D. 2 dan 8 petak
+- **A.** A dan C
+- **B.** A dan B
+- **C.** B dan C
+- **D.** C saja
 
-**Kunci: B.** Selisih lima dengan dua tiga, delapan dengan lima juga tiga. Selang waktu sama memungkinkan perbandingan jarak per selang.
+**Kunci: B.** Kertas dilipat dan plastisin ditekan sehingga bentuknya berubah. Es mencair adalah perubahan wujud.
 
-## 35. Sedang
+## 35. Sedang — ID 62510
 
-Mendorong bola yang sedang bergerak ke kanan dengan gaya ke kiri dapat ....
+Mengapa tidak tepat mengatakan gaya hanya berguna untuk membuat benda yang diam mulai bergerak?
 
-A. selalu langsung membuat bola ke kiri tanpa tahap melambat
-B. memperlambat lebih dahulu sebelum mungkin berhenti atau berbalik
-C. pasti mempercepat ke kanan untuk semua keadaan
-D. tidak mungkin memengaruhi karena bola sudah bergerak
+- **A.** Gaya selalu hanya mengubah warna.
+- **B.** Gaya juga dapat memperlambat, menghentikan, atau mengubah arah gerak.
+- **C.** Gaya tidak memiliki hubungan dengan benda bergerak.
+- **D.** Benda bergerak tidak pernah menerima gaya.
 
-**Kunci: B.** Gaya melawan arah gerak dapat mengurangi cepatnya terlebih dahulu. Arah gaya tidak selalu sama dengan arah gerak yang sedang berlangsung.
+**Kunci: B.** Gaya mempunyai beberapa kemungkinan pengaruh terhadap gerak dan bentuk, bukan hanya memulai gerak.
 
-## 36. Sedang
+## 36. Sedang — ID 62512
 
-Untuk menilai pengaruh permukaan, uji I menggunakan mobil kecil di papan datar dan uji II mobil besar di karpet miring. Masalah perbandingannya ialah ....
+Tiga judul bacaan adalah “dorongan”, “tarikan”, dan “perubahan wujud air”. Mana yang paling langsung membahas dua jenis tindakan gaya?
 
-A. mobil, permukaan, dan kemiringan berubah bersama
-B. mobil besar selalu pasti melaju lebih jauh
-C. hanya warna catatan yang perlu diganti
-D. dua permukaan tidak boleh pernah dibandingkan
+- **A.** Dorongan dan tarikan.
+- **B.** Tarikan dan perubahan wujud air.
+- **C.** Dorongan dan perubahan wujud air.
+- **D.** Ketiganya adalah nama perubahan wujud.
 
-**Kunci: A.** Beberapa faktor ikut berubah sehingga hasil belum memisahkan pengaruh alas. Uji berikutnya perlu memakai mobil, kemiringan, dan pelepasan sama sambil mengganti alas.
+**Kunci: A.** Dorong dan tarik adalah tindakan gaya. Perubahan wujud air termasuk pembahasan materi dan panas.
 
-## 37. Sedang
+## 37. Sedang — ID 62514
 
-Mobil Q menempuh 3 petak pada setiap selang waktu sama. Mobil P menempuh 4 lalu 3 lalu 2. Berdasarkan gambar, yang lebih teratur jarak per selangnya ialah .... 
+Tiga contoh pada gambar diberi keterangan berbeda. Pasangan mana yang sama-sama memperlihatkan benda berubah bentuk? 
 
-![Ilustrasi soal](gambar/catatan-posisi.png)
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-037.png)
 
 
 
-A. P
-B. tidak ada yang bergerak
-C. keduanya sama karena akhir sama
-D. Q
+- **A.** P dan R
+- **B.** Q dan R
+- **C.** R saja
+- **D.** P dan Q
 
-**Kunci: D.** Jarak Q sama pada ketiga selang, sedangkan P berkurang. Posisi akhir sama tidak berarti pola gerak per selang sama.
+**Kunci: D.** P plastisin pipih dan Q kertas terlipat menunjukkan bentuk berubah. R bola tetap bundar tidak menunjukkan perubahan bentuk.
 
-## 38. Sedang
+## 38. Sedang — ID 62516
 
 Spons dan plastisin ditekan dengan hati-hati. Spons kembali, plastisin tetap pipih. Kesimpulan yang didukung ialah ....
 
-A. semua benda pasti kembali seperti spons
-B. plastisin pasti tidak menerima gaya
-C. bahan berbeda dapat merespons gaya secara berbeda
-D. spons pasti tidak berubah bentuk selama ditekan
+- **A.** semua benda pasti kembali seperti spons
+- **B.** plastisin pasti tidak menerima gaya
+- **C.** bahan berbeda dapat merespons gaya secara berbeda
+- **D.** spons pasti tidak berubah bentuk selama ditekan
 
 **Kunci: C.** Respons setelah gaya dilepas berbeda. Ini menunjukkan sifat bahan perlu diperhatikan, tanpa menyamakan semua benda dengan satu contoh.
 
-## 39. Sedang
+## 39. Sedang — ID 62518
 
-Dalam satu uji, mobil melaju 10 cm di alas A dan 6 cm di B. Selisih jarak pada data itu ialah ....
+Sebuah catatan hanya menyebut benda telah didorong. Apakah dari kata itu saja kita tahu benda pasti berpindah?
 
-A. 4 cm
-B. 6 cm
-C. 10 cm
-D. 16 cm
+- **A.** Belum, bisa saja benda tetap tertahan.
+- **B.** Ya, semua dorongan pasti menggerakkan benda.
+- **C.** Ya, benda selalu berpindah jauh.
+- **D.** Belum, karena dorongan bukan gaya.
 
-**Kunci: A.** Sepuluh dikurangi enam memberi empat. Selisih ini berlaku untuk catatan uji itu, bukan besarnya gaya gesekan dalam satuan gaya.
+**Kunci: A.** Gaya dapat diberikan walaupun benda belum berpindah. Perlu keterangan hasil untuk memastikan gerak.
 
-## 40. Sedang
+## 40. Sedang — ID 62520
 
 Dua panah gaya pada model digambar sama besar dan saling berlawanan. Jika hanya dua gaya mendatar itu yang diperhitungkan, pengaruh arah mendatarnya ....
 
-A. selalu membuat benda berhenti seketika dari segala kecepatan
-B. saling menyeimbangkan
-C. membuktikan tidak ada gaya yang diberikan
-D. selalu menuju panah yang digambar di kiri
+- **A.** selalu membuat benda berhenti seketika dari segala kecepatan
+- **B.** saling menyeimbangkan
+- **C.** membuktikan tidak ada gaya yang diberikan
+- **D.** selalu menuju panah yang digambar di kiri
 
 **Kunci: B.** Dua pengaruh mendatar berlawanan dengan besar sama saling menyeimbangkan. Ini tidak sama dengan tidak ada gaya atau menjamin benda yang sebelumnya bergerak langsung berhenti.
 
-## 41. Sedang
+## 41. Sedang — ID 62522
 
-Pada waktu 2, P berada di 7, Q di 6, R di 5. Pasangan yang berjarak paling jauh ialah ....
+Dua gambar menunjukkan bola bergerak dan kertas dilipat. Mana yang dapat dikatakan menunjukkan perubahan bentuk?
 
-A. Q dan R
-B. ketiganya sama jauh
-C. P dan R
-D. P dan Q
+- **A.** Gambar bola bergerak saja.
+- **B.** Kedua gambar pasti berubah bentuk.
+- **C.** Gambar kertas dilipat.
+- **D.** Tidak satu pun.
 
-**Kunci: C.** Selisih P/R dua, P/Q satu, Q/R satu. Posisi dibaca pada saat sama dan skala sama.
+**Kunci: C.** Lipatan mengubah bentuk kertas. Gerak bola saja tidak membuktikan perubahan bentuk.
 
-## 42. Sedang
+## 42. Sedang — ID 62524
 
-Bola berada di tanda A, lalu ditarik ke B dan didorong kembali ke A. Yang pasti dari dua tindakan itu ialah ....
+Spons dalam tiga gambar tampak tebal, pipih, lalu tebal lagi. Apakah bentuk awal dan akhir yang mirip berarti spons tidak pernah berubah?
 
-A. posisi akhir kembali sama, tetapi bola sudah berpindah selama proses
-B. tarikan dan dorongan selalu tidak menghasilkan apa pun
-C. jarak seluruh perjalanan nol tanpa perlu mengetahui A/B
-D. bola tidak pernah bergerak karena akhir sama dengan awal
+- **A.** Tidak, gambar tengah menunjukkan perubahan bentuk.
+- **B.** Ya, spons pasti tidak pernah ditekan.
+- **C.** Ya, semua benda yang pulih tidak pernah mendapat gaya.
+- **D.** Tidak, karena spons pasti berubah menjadi cair.
 
-**Kunci: A.** Kesamaan titik awal/akhir tidak menghapus perjalanan di antaranya. Untuk menghitung jarak total perlu mengetahui panjang A ke B, bukan hanya keadaan akhir.
+**Kunci: A.** Gambar tengah menunjukkan spons pernah berubah bentuk. Pulihnya bentuk tidak menghapus perubahan tersebut.
 
-## 43. Sedang
+## 43. Sedang — ID 62526
 
-Kertas tipis dan karton diberi tekanan sama pada contoh guru. Kertas melipat lebih mudah. Hasil tersebut paling mendukung bahwa ....
+Dua siswa mencatat peristiwa: “plastisin berubah bentuk” dan “bola lunak mulai bergerak”. Keduanya menjelaskan bahwa ...
 
-A. semua karton tidak pernah bisa dilipat
-B. warna pasti satu-satunya penyebab
-C. sifat bahan dan ketebalan dapat memengaruhi respons terhadap gaya
-D. kertas berubah menjadi air saat dilipat
+- **A.** gaya selalu membuat semua benda berubah wujud
+- **B.** setiap benda pasti berubah bentuk permanen
+- **C.** gaya dapat memiliki pengaruh yang berbeda pada benda
+- **D.** benda bergerak tidak berkaitan dengan gaya
 
-**Kunci: C.** Perbedaan respons dapat berkaitan dengan bahan/ketebalan. Hasil untuk dua sampel ini belum memisahkan kedua faktor jika keduanya memang berbeda.
+**Kunci: C.** Gaya dapat mengubah bentuk atau gerak, tergantung benda dan keadaan.
 
-## 44. Sedang
+## 44. Sedang — ID 62528
 
-Pada catatan, mobil R menempuh 2,3,4 petak dalam tiga selang waktu sama. Pernyataan yang sesuai ialah .... 
+Dua ilustrasi menunjukkan kertas yang dilipat dan spons yang bentuknya kembali. Apa perbedaan hasil akhirnya? 
 
-![Ilustrasi soal](gambar/catatan-posisi.png)
-
-
-
-A. jarak tiap selangnya bertambah
-B. mobil harus bergerak ke kiri pada selang kedua
-C. mobil pasti tetap pada posisi 2
-D. angka 4 menyatakan waktu bukan jarak selang
-
-**Kunci: A.** Dua, tiga, empat adalah selisih posisi R yang makin besar pada waktu sama. Mobil pada gambar tetap bergerak ke kanan.
-
-## 45. Sedang
-
-Tiga ulangan jarak berhenti di alas sama memberi 6,7,6 petak. Catatan yang tepat ialah ....
-
-A. semua hasil wajib diganti menjadi 7
-B. satu ulangan sudah membuktikan jarak selalu persis 7
-C. hasil bervariasi sedikit; periksa konsistensi pelepasan dan ukurannya
-D. hasil 6 harus dihapus karena bukan yang terjauh
-
-**Kunci: C.** Ulangan memberi gambaran variasi, bukan izin memilih hanya hasil yang disukai. Perbedaan cara melepas atau membaca batas dapat diperiksa sebelum membuat kesimpulan lebih luas.
-
-## 46. Sedang
-
-Pada model, tarikan 4 tanda ke kanan berlawanan dengan 2 tanda ke kiri. Hanya arah mendatar ini yang dihitung. Selisih pengaruh arahnya ialah ....
-
-A. nol karena selalu ada dua arah
-B. 6 tanda ke kanan
-C. 2 tanda ke kanan
-D. 2 tanda ke kiri
-
-**Kunci: C.** Dua tanda ke kanan dapat dipasangkan dengan dua ke kiri dan saling menyeimbangkan, tersisa dua ke kanan. Tanda ini aturan model, bukan satuan Newton atau aturan jarak gerak.
-
-## 47. Sedang
-
-Mobil dihentikan lalu dilepas dari tanda berbeda pada percobaan berikutnya. Jika hasil jaraknya berubah, penyebab belum dapat disebut hanya permukaan karena ....
-
-A. semua titik pelepasan harus menghasilkan jarak sama
-B. jam tidak berhubungan dengan pencatatan
-C. titik pelepasan juga berubah
-D. bahan mobil pasti sama dengan bahan alas
-
-**Kunci: C.** Posisi awal dapat memengaruhi kondisi gerak. Untuk menguji alas saja, titik pelepasan, kemiringan, mobil dan cara melepas perlu disamakan.
-
-## 48. Sedang
-
-Karet diregangkan melebihi batas hingga putus. Kesimpulan yang sesuai dengan pengamatan ialah ....
-
-A. putus membuktikan tidak ada gaya
-B. kemampuan kembali punya batas; tidak semua tarikan dapat dibalik tanpa kerusakan
-C. semua karet selalu aman ditarik sejauh apa pun
-D. semua benda lunak selalu menjadi lebih kuat setelah putus
-
-**Kunci: B.** Sifat dapat kembali tidak berarti tidak terbatas. Contoh berupa catatan guru, bukan ajakan menarik karet sampai putus di dekat wajah.
-
-## 49. Sedang
-
-Bola diberi dorongan dari samping saat bergerak. Untuk mengetahui apakah ARAH berubah, data yang paling perlu dibandingkan ialah ....
-
-A. lintasan sebelum dan sesudah sentuhan
-B. nama orang yang mencatat saja
-C. warna bola sebelum dan sesudah
-D. banyak tulisan pada kartu
-
-**Kunci: A.** Arah gerak tampak melalui perubahan lintasan. Warna atau nama tidak menggantikan catatan letak sebelum dan setelah gaya diberikan.
-
-## 50. Sedang
-
-Tiga mobil di gambar sampai posisi 9 pada waktu 3. Pernyataan yang belum didukung hanya oleh kesamaan itu ialah .... 
-
-![Ilustrasi soal](gambar/catatan-posisi.png)
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-044.png)
 
 
 
-A. jarak dari awal nol ke akhir sembilan sama karena tidak berbalik
-B. ketiganya bergerak sama cepat pada setiap selang
-C. waktu pengamatan akhir sama
-D. ketiganya mempunyai posisi akhir sama
+- **A.** Kertas masih terlipat, spons pulih bentuknya.
+- **B.** Keduanya tetap terlipat.
+- **C.** Keduanya berubah menjadi air.
+- **D.** Kertas pulih, spons tetap pipih.
 
-**Kunci: B.** Data selang menunjukkan pola berbeda meski awal, akhir dan waktu total sama. Kesamaan nilai keseluruhan tidak menjamin kesamaan tiap bagiannya.
+**Kunci: A.** Keterangan akhir menunjukkan lipatan kertas masih tampak, sedangkan spons kembali seperti awal.
 
-## 51. Sedang
+## 45. Sedang — ID 62530
 
-Dua permukaan dibandingkan memakai mobil sama. Pada A roda macet karena tersangkut pita, pada B roda bebas. Agar menilai permukaan secara adil, ....
+Tiga pengamat mencatat jenis perubahan yang sama-sama mereka lihat: bentuk, gerak, bentuk. Berapa catatan menyebut perubahan bentuk?
 
-A. anggap A lebih kasar tanpa memeriksa pita
-B. hilangkan gangguan roda dan ulangi uji pada kondisi yang setara
-C. hapus catatan A seolah uji tidak pernah dilakukan
-D. anggap semua mobil pasti sama hasilnya walau roda macet
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 0
 
-**Kunci: B.** Roda yang tersangkut adalah faktor tambahan di luar alas. Catatan gangguan dipertahankan dan uji diulang, bukan langsung dikaitkan seluruhnya dengan sifat permukaan.
+**Kunci: C.** Catatan pertama dan ketiga menyatakan bentuk, jadi ada dua catatan bentuk.
 
-## 52. Sedang
+## 46. Sedang — ID 62532
 
-Sebuah kereta kecil ditarik lurus ke depan. Untuk menguji apakah tambahan muatan mengubah hasil tarikan pada alat itu, yang sengaja diubah ialah ....
+Rina membaca “dorongan” pada satu ilustrasi dan “tarikan” pada ilustrasi lain. Mengapa kedua tindakan disebut gaya?
 
-A. muatan, lintasan, roda dan penarik sekaligus
-B. nama gerbong tanpa mengubah muatan
-C. muatan, sambil menjaga lintasan dan cara menarik sebanding
-D. warna kertas hasil saja
+- **A.** Keduanya berarti perubahan warna.
+- **B.** Keduanya selalu menyebabkan benda mencair.
+- **C.** Keduanya merupakan tindakan yang dapat memengaruhi benda.
+- **D.** Keduanya tidak melibatkan benda.
 
-**Kunci: C.** Pertanyaan menyoroti muatan, sehingga faktor lain perlu dikendalikan. Uji itu tidak berarti jarak selalu berkurang dengan perbandingan angka tertentu pada semua kereta.
+**Kunci: C.** Mendorong dan menarik merupakan contoh gaya. Pengaruhnya terhadap benda tidak selalu sama.
 
-## 53. Sedang
+## 47. Sedang — ID 62534
+
+Sebuah foto akhir menampilkan kertas terlipat, tetapi foto awal hilang. Apakah foto itu cukup untuk memastikan siapa yang melipatnya?
+
+- **A.** Ya, semua kertas dilipat orang yang sama.
+- **B.** Ya, bentuk lipatan menentukan nama orang.
+- **C.** Tidak, foto bentuk akhir tidak menunjukkan pelakunya.
+- **D.** Tidak, karena foto tidak memperlihatkan bentuk.
+
+**Kunci: C.** Foto akhir memberi informasi tentang bentuk kertas, bukan siapa yang menyebabkan perubahan.
+
+## 48. Sedang — ID 62536
+
+Buku mengatakan karet dapat kembali mendekati bentuk awal setelah mengalami perubahan bentuk yang wajar. Apakah kalimat itu berarti setiap perubahan bentuk semua bahan pasti dapat kembali?
+
+- **A.** Ya, semua bahan sama dengan karet.
+- **B.** Tidak, bahan serta keadaan perubahannya dapat berbeda.
+- **C.** Ya, plastisin selalu kembali bulat.
+- **D.** Tidak, karena karet tidak pernah berubah bentuk.
+
+**Kunci: B.** Sifat pulih tidak berlaku sama untuk semua bahan atau setiap keadaan. Contoh kertas dan plastisin dapat menunjukkan perubahan yang bertahan.
+
+## 49. Sedang — ID 62538
+
+Di antara empat judul ilustrasi, mana yang membahas perubahan gerak, bukan perubahan bentuk atau wujud?
+
+- **A.** Bola mulai menggelinding.
+- **B.** Plastisin menjadi pipih.
+- **C.** Kain menjadi kusut.
+- **D.** Es menjadi air cair.
+
+**Kunci: A.** Bola mulai menggelinding merupakan perubahan keadaan gerak. Plastisin dan kain berubah bentuk; es mencair berubah wujud.
+
+## 50. Sedang — ID 62540
+
+Gambar memperlihatkan dua keadaan benda, tetapi tidak memuat informasi massa. Apa yang paling tepat disimpulkan? 
+
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-050.png)
+
+
+
+- **A.** Massa pasti berlipat dua.
+- **B.** Bentuk adonan berubah; massa tidak diketahui dari gambar saja.
+- **C.** Massa pasti hilang seluruhnya.
+- **D.** Bentuk adonan sama persis.
+
+**Kunci: B.** Gambar adonan bulat dan pipih menunjukkan perubahan bentuk. Tidak ada ukuran massa pada ilustrasi.
+
+## 51. Sedang — ID 62542
+
+Ada lima kartu bergambar perubahan bentuk dan tiga kartu bergambar perubahan gerak. Berapa seluruh kartu pada kedua kelompok yang tidak bertumpang tindih itu?
+
+- **A.** 5
+- **B.** 8
+- **C.** 3
+- **D.** 2
+
+**Kunci: B.** Lima dan tiga kartu berjumlah delapan karena setiap kartu masuk satu kelompok.
+
+## 52. Sedang — ID 62544
+
+Tiga catatan tentang gaya berbunyi “benda mulai bergerak”, “benda berubah bentuk”, dan “benda didorong”. Mengapa catatan terakhir belum menjelaskan hasil gaya?
+
+- **A.** Dorongan bukan gaya.
+- **B.** Semua dorongan pasti mengubah warna.
+- **C.** Hanya tindakan yang disebut, belum hasil terhadap benda.
+- **D.** Benda yang didorong tidak mungkin diam.
+
+**Kunci: C.** Dorongan adalah tindakan gaya. Catatan belum menjelaskan apakah benda berpindah atau berubah bentuk.
+
+## 53. Sedang — ID 62546
 
 Kantong tepung mainan memiliki lekukan setelah ditekan, sedangkan bola karet kembali bundar. Dua catatan ini menunjukkan ....
 
-A. setiap benda yang kembali bundar pasti tidak ditekan
-B. perubahan bentuk tidak selalu bertahan dengan cara yang sama
-C. lekukan selalu berarti bahan berubah wujud
-D. semua tekanan mempunyai besar sama
+- **A.** setiap benda yang kembali bundar pasti tidak ditekan
+- **B.** perubahan bentuk tidak selalu bertahan dengan cara yang sama
+- **C.** lekukan selalu berarti bahan berubah wujud
+- **D.** semua tekanan mempunyai besar sama
 
 **Kunci: B.** Respons bentuk dipengaruhi sifat benda dan keadaan gaya. Kita tidak dapat menyimpulkan besar gaya sama hanya karena sama-sama ditekan.
 
-## 54. Sedang
+## 54. Sedang — ID 62548
 
-Pada uji perbandingan alas, mobil yang dilepas dari tinggi papan berbeda menghasilkan jarak berbeda. Perbaikan utamanya ialah ....
+Buku memuat kalimat “bola mulai menggelinding” dan “bola berhenti menggelinding”. Apakah keduanya merupakan perubahan gerak?
 
-A. pakai penggaris berbeda skala tanpa catatan
-B. samakan tinggi awal papan dan titik pelepasan saat membandingkan alas
-C. pilih hanya hasil yang sesuai dugaan
-D. ganti nama semua alas
+- **A.** Tidak, hanya benda yang bergerak selamanya berubah gerak.
+- **B.** Ya, yang pertama dari diam ke bergerak, yang kedua dari bergerak ke diam.
+- **C.** Tidak, berhenti adalah perubahan wujud.
+- **D.** Ya, keduanya berarti bola berubah bentuk.
 
-**Kunci: B.** Ketinggian dan titik pelepasan memengaruhi gerak awal. Menyamakan keduanya membuat perbandingan permukaan lebih dapat ditafsirkan.
+**Kunci: B.** Mulai bergerak dan berhenti adalah dua perubahan keadaan gerak yang berbeda.
 
-## 55. Sedang
+## 55. Sedang — ID 62550
 
-Kotak dari posisi 3 digeser ke 8 lalu ke 6 pada garis petak. Arah pergeseran terakhir ialah ....
+Pada selembar kertas tertulis “bentuk baru masih tampak” dan “bentuk kembali seperti awal”. Dua catatan itu terutama membandingkan ...
 
-A. ke kanan sejauh 5 petak
-B. ke kiri sejauh 2 petak
-C. ke kanan sejauh 2 petak
-D. tetap diam karena 6 lebih besar daripada 3
+- **A.** apakah benda menjadi gas atau cair
+- **B.** apakah perubahan bentuk bertahan atau pulih
+- **C.** apakah arah gerak selalu ke kanan
+- **D.** apakah nama bendanya sama
 
-**Kunci: B.** Tahap terakhir dari delapan ke enam mengurangi posisi dua petak, sehingga ke kiri. Posisi akhir yang masih di kanan awal tidak menentukan arah tahap terakhir.
+**Kunci: B.** Perubahan bentuk dapat bertahan atau pulih, tergantung bahan serta keadaan.
 
-## 56. Sedang
+## 56. Sedang — ID 62552
 
 Kedua ujung spons ditekan sama-sama menuju tengah. Spons memendek tetapi pusatnya tetap pada tanda. Catatan yang tepat ialah ....
 
-A. tidak ada gaya karena pusat tetap
-B. bentuk dapat berubah meskipun pusat tidak berpindah
-C. spons tidak berubah apa pun
-D. dua tekanan selalu membuat spons terbang
+- **A.** tidak ada gaya karena pusat tetap
+- **B.** bentuk dapat berubah meskipun pusat tidak berpindah
+- **C.** spons tidak berubah apa pun
+- **D.** dua tekanan selalu membuat spons terbang
 
 **Kunci: B.** Gaya dari dua sisi dapat mengubah bentuk tanpa menggeser pusat pada contoh simetris. Posisi pusat dan bentuk keseluruhan adalah dua hal berbeda.
 
-## 57. Sedang
+## 57. Sedang — ID 62554
 
-Satu gerak direkam dengan tayangan dipercepat. Agar membandingkan lama perjalanan nyata dengan rekaman biasa, kita perlu ....
+Rangkaian tiga panel seharusnya menampilkan suatu benda sebelum, selama, dan sesudah perubahan. Jika panel tengah tidak tersedia, apa informasi yang belum lengkap?
 
-A. mengetahui perbandingan waktu tayangan dengan waktu asli
-B. hanya membandingkan warna mobil
-C. menganggap semua video selalu menunjukkan waktu asli
-D. menghitung huruf pada nama video
+- **A.** Keadaan benda selama proses perubahan.
+- **B.** Gambar bentuk awal.
+- **C.** Gambar bentuk akhir.
+- **D.** Jumlah panel yang masih tersedia.
 
-**Kunci: A.** Perubahan kecepatan tayang dapat memengaruhi lama gerak yang tampak. Waktu asli perlu dipulihkan sebelum membandingkan cepat gerak.
+**Kunci: A.** Awal dan akhir tidak menunjukkan semua keadaan di antaranya. Panel tengah dapat memberi informasi tambahan.
 
-## 58. Sedang
+## 58. Sedang — ID 62556
 
-Dua anak ingin menyebut lantai X lebih menghambat daripada Y. Catatan yang paling membantu ialah ....
+Mengapa ungkapan “gesekan selalu merugikan” terlalu luas?
 
-A. beberapa ulangan mobil sama dengan pelepasan sama pada kedua lantai
-B. cerita bahwa X lebih mahal
-C. hasil dengan mobil berbeda dan dorongan tidak dicatat
-D. satu foto warna lantai tanpa percobaan
+- **A.** Gesekan juga berguna dalam kegiatan sehari-hari, misalnya cengkeraman saat berjalan.
+- **B.** Gesekan tidak pernah ada pada benda.
+- **C.** Gesekan selalu membuat semua benda menjadi cair.
+- **D.** Semua benda harus memiliki permukaan yang sama.
 
-**Kunci: A.** Perbandingan terkontrol dan ulangan memberikan bukti lebih baik tentang hambatan pada uji. Harga serta penampilan saja tidak mengukur pengaruh lantai terhadap mobil itu.
+**Kunci: A.** Gesekan dapat menghambat gerak tetapi juga memberi cengkeraman yang berguna. Manfaatnya bergantung konteks.
 
-## 59. Sedang
+## 59. Sedang — ID 62558
 
-Pada tanda waktu 0,1,2, mobil berada di 0,4,4. Catatan yang didukung oleh posisi ialah ....
+Satu gambar awal dan satu gambar akhir memperlihatkan spons berbentuk sama. Apakah sudah pasti tidak pernah terjadi perubahan di antaranya?
 
-A. posisi pada foto waktu 1 dan 2 sama, tetapi gerak di antaranya belum dipastikan
-B. tidak ada gerak pada selang pertama
-C. mobil pasti bergerak terus 4 petak pada setiap selang
-D. waktu 2 berarti posisi harus 2
+- **A.** Belum pasti, spons dapat berubah bentuk lalu kembali.
+- **B.** Sudah pasti tidak pernah terjadi apa pun.
+- **C.** Sudah pasti spons berubah menjadi cair.
+- **D.** Gambar yang sama membuktikan benda sudah hilang.
 
-**Kunci: A.** Data menunjukkan nol ke empat, lalu tetap empat pada dua saat berikutnya. Untuk memastikan tidak ada gerak bolak-balik di antara dua foto yang sama diperlukan pengamatan tambahan.
+**Kunci: A.** Dua keadaan yang mirip tidak mencatat seluruh proses di antaranya. Perlu keterangan tambahan.
 
-## 60. Sedang
+## 60. Sedang — ID 62560
 
 Kain diikat pada ujung tali, lalu ditarik hingga tali tegang. Jika tangan menarik ke kanan dan kain tertahan di kiri, tali ....
 
-A. hanya dapat berwarna lebih terang
-B. pasti tidak mendapat gaya karena diam
-C. harus langsung putus pada setiap tarikan
-D. dapat mendapat tarikan pada dua ujung meskipun tidak berpindah
+- **A.** hanya dapat berwarna lebih terang
+- **B.** pasti tidak mendapat gaya karena diam
+- **C.** harus langsung putus pada setiap tarikan
+- **D.** dapat mendapat tarikan pada dua ujung meskipun tidak berpindah
 
 **Kunci: D.** Tegangan dapat ada pada benda yang tetap di tempat. Tidak berpindah tidak berarti tidak ada tarikan; putus atau tidak bergantung keadaan dan batas bahan.
 
-## 61. Sulit
+## 61. Sulit — ID 62562
 
-Pada gambar, guru membandingkan siapa yang paling jauh bergerak SELAMA selang pertama dan selama selang terakhir. Pasangan jawaban yang sesuai ialah .... 
+Panel P, Q, R memperlihatkan tiga peristiwa dalam buku sains. Pilih dua yang satu menunjukkan perubahan gerak dan satu menunjukkan perubahan bentuk yang bertahan. 
 
-![Ilustrasi soal](gambar/catatan-posisi.png)
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-061.png)
 
 
 
-A. Q pada pertama dan terakhir
-B. P pada pertama, R pada terakhir
-C. P pada pertama dan terakhir
-D. R pada pertama, P pada terakhir
+- **A.** P dan R
+- **B.** P dan Q
+- **C.** Q dan R
+- **D.** R saja
 
-**Kunci: B.** Selang pertama memberi jarak P 4, Q 3, R 2. Selang terakhir dari waktu 2 ke 3 memberi P 2, Q 3, R 4. Mobil yang unggul pada awal tidak harus paling jauh bergerak pada selang terakhir, meskipun posisi akhir ketiganya sama.
+**Kunci: B.** P bola mulai menggelinding. Q kertas terlipat dan lipatannya tetap tampak. R spons pulih, bukan perubahan bentuk bertahan.
 
-## 62. Sulit
+## 62. Sulit — ID 62564
 
-Dua alas diuji dengan mobil sama pada dua cara pelepasan yang dicatat. Pelepasan I: A 8 petak, B 6. Pelepasan II: A 5, B 7. Kesimpulan yang paling sesuai ialah ....
+Dalam buku A ada 10 contoh gaya, enam berupa perubahan gerak dan empat bentuk. Buku B memiliki lima contoh gerak dan lima bentuk. Satu contoh di buku A salah masuk kelompok gerak dan sebenarnya perubahan bentuk. Bagaimana perbandingan kedua buku setelah koreksi?
 
-A. urutan jarak A/B berbalik; data tidak mendukung satu alas selalu memberi jarak lebih jauh pada kedua keadaan
-B. B selalu lebih jauh karena menang pada pelepasan II
-C. kedua cara pelepasan tidak memengaruhi hasil karena alasnya sama
-D. A selalu lebih jauh karena hasil 8 adalah angka terbesar
+- **A.** Jumlah contoh pada kedua kategori menjadi sama untuk A dan B.
+- **B.** A masih punya satu contoh gerak lebih banyak.
+- **C.** B memiliki satu contoh bentuk lebih banyak.
+- **D.** Keduanya hanya mempunyai contoh perubahan gerak.
 
-**Kunci: A.** Pada I, A lebih jauh dua; pada II, B lebih jauh dua. Mengambil satu hasil saja akan mengabaikan pembalikan. Kondisi pelepasan harus disebut ketika membandingkan, dan data ini belum memberi satu pemenang untuk semua keadaan.
+**Kunci: A.** A menjadi lima contoh gerak dan lima bentuk, sama seperti B.
 
-## 63. Sulit
+## 63. Sulit — ID 62566
 
-Bola masih bergerak ke kanan, tetapi jarak dalam tiga selang waktu sama berkurang 5,3,1 petak. Guru menyebut ada pengaruh mendatar yang melawan geraknya pada model. Pernyataan yang cocok ialah ....
+Sebuah ilustrasi menunjukkan bola masih bundar, tetapi pada awalnya diam dan kemudian menggelinding. Roni berkata bentuk bola tidak berubah sehingga gaya tidak berpengaruh. Apa yang kurang tepat?
 
-A. pengaruh harus ke kanan karena bola masih ke kanan
-B. bola sudah pasti bergerak ke kiri sejak selang pertama
-C. melambat membuktikan tidak ada gaya sama sekali
-D. arah pengaruh dapat ke kiri sementara bola masih bergerak ke kanan dan melambat
+- **A.** Bola yang bergerak harus berubah menjadi cair.
+- **B.** Bola yang bundar tidak mungkin bergerak.
+- **C.** Gaya selalu memindah benda tanpa mengubah apa pun.
+- **D.** Gaya juga dapat mengubah keadaan gerak tanpa mengubah bentuk benda.
 
-**Kunci: D.** Arah gerak dan arah pengaruh tidak harus sama. Jarak per waktu yang mengecil cocok dengan gerak ke kanan yang melambat; pengaruh berlawanan dapat mengurangi cepat gerak sebelum bola berhenti atau berbalik.
+**Kunci: D.** Bola tetap bundar, tetapi keadaan gerak berbeda. Pengaruh gaya tidak terbatas pada perubahan bentuk.
 
-## 64. Sulit
+## 64. Sulit — ID 62568
 
-Dalam model panah, jumlah tanda kanan harus sama dengan kiri agar seimbang. Mula-mula kanan 7, kiri 4. Ada tiga kartu tambahan: K bernilai 1 ke kiri, L 2 ke kiri, M 3 ke kanan. Hanya dua kartu boleh ditambahkan. Agar seimbang, pilih ....
+Tiga kartu peristiwa diberi keterangan: A berubah bentuk dan pulih, B berubah bentuk dan tidak pulih pada gambar akhir, C berubah gerak tetapi bentuk tetap. Manakah dua kartu yang sama jenis perubahannya tetapi berbeda keadaan akhirnya?
 
-A. dua kartu M
-B. K dan M
-C. K dan L
-D. L dan M
+- **A.** A dan C
+- **B.** B dan C
+- **C.** A dan B
+- **D.** A, B, dan C
 
-**Kunci: C.** Sisi kiri perlu tambahan tiga untuk menyamai kanan tujuh. K dan L memberi satu ditambah dua ke kiri. K/M atau L/M justru menambah sisi kanan juga, sehingga tidak menghapus selisih. Tanda ini model arah gaya, bukan jarak yang pasti ditempuh.
+**Kunci: C.** A dan B sama-sama perubahan bentuk. A pulih sementara B masih berubah, sehingga keadaan akhirnya berbeda.
 
-## 65. Sulit
+## 65. Sulit — ID 62570
 
-Lintasan kertas terdiri atas petak 1–8. Petak 3/4/5/6 harus tertutup alas halus. Tersedia strip P menutup 2–4, Q menutup 5–7, R menutup 3–5, S menutup 6–8; tiap strip berbiaya 1 token dan cukup menutup seluruh sasaran walau ikut menutup petak lain. Semua pasangan paling hemat yang memenuhi ialah ....
+Sebuah buku terdiri dari empat bab: A dorongan dan tarikan, B gesekan, C perubahan bentuk, D tarikan dan perubahan wujud. Risa hendak memilih dua bab untuk mempelajari dua jenis gaya (dorongan dan tarikan) serta pengaruh gaya terhadap bentuk. Pasangan bab yang memenuhi adalah ...
 
-A. P/Q,Q/R,R/S, masing-masing 2 token
-B. P/R,Q/S, masing-masing 2 token
-C. P/Q,R/S saja, masing-masing 2 token
-D. P/Q,P/S,Q/R,R/S, masing-masing 2 token
+- **A.** A dan C
+- **B.** A dan B
+- **C.** B dan D
+- **D.** C dan D
 
-**Kunci: A.** Sasaran ada empat petak, sehingga satu strip panjang tiga tidak cukup. Dengan dua strip, P/Q menutup 3–7, Q/R juga 3–7, dan R/S menutup 3–8, semuanya mencakup 3–6. P/R tidak mencakup 6, Q/S tidak mencakup 3/4, P/S tidak mencakup 5. Jadi minimum dua token dan ada TIGA pasangan, bukan hanya dua yang ujungnya tampak saling menyambung.
+**Kunci: A.** A mencakup dorongan dan tarikan. C mencakup perubahan bentuk. Pasangan lain tidak mencakup sedikitnya satu topik.
 
-## 66. Sulit
+## 66. Sulit — ID 62572
 
-Bola bergerak pada garis petak 0–12. Mula-mula di 4, berakhir di 8, jarak seluruhnya 10 petak dan arah berbalik tepat sekali. Titik tempat berbalik yang mungkin ialah ....
+Tiga gambar awal dan akhir menampilkan benda bulat: P tetap bulat dan disertai keterangan “mulai menggelinding”; Q menjadi pipih; R tetap bulat tanpa keterangan lain. Mana yang pasti menunjukkan perubahan gerak, dan mana yang belum diketahui perubahannya?
 
-A. 4 atau 8
-B. 3 atau 9
-C. 1 atau 11
-D. 11 saja
+- **A.** Q menunjukkan gerak; P tidak bergerak.
+- **B.** R menunjukkan gerak; Q berubah wujud.
+- **C.** P menunjukkan perubahan gerak; R belum cukup informasi.
+- **D.** P, Q, R pasti bergerak.
 
-**Kunci: C.** Jika mula-mula ke kiri sampai satu, jaraknya tiga lalu ke kanan tujuh sampai delapan, total sepuluh. Jika ke kanan sampai sebelas, jaraknya tujuh lalu kembali tiga sampai delapan, juga sepuluh. Kedua riwayat memenuhi, sehingga titik balik tidak ditentukan satu angka hanya oleh awal, akhir dan jarak total.
+**Kunci: C.** Keterangan P menyatakan gerak dimulai; Q memperlihatkan bentuk berbeda. R hanya menunjukkan bentuk tetap, tidak menyatakan perubahan gerak.
 
-## 67. Sulit
+## 67. Sulit — ID 62574
 
-Dalam model uji tarik, benda mulai bergerak jika angka penarik mencapai ambang bilangan utuh; angka lebih kecil belum menggerakkan. P belum bergerak pada 3 tetapi bergerak pada 5; Q belum bergerak pada 5 tetapi bergerak pada 7. Yang pasti dari data ialah ....
+P dicatat “didorong dan berpindah”, Q “didorong tetapi tetap di tempat”, R “berpindah” tanpa keterangan tindakan. Dua siswa berkata bahwa I setiap dorongan menyebabkan perpindahan dan II setiap benda berpindah pasti sedang didorong tangan. Mana penilaian paling teliti?
 
-A. ambang Q lebih kecil daripada P
-B. ambang P pasti 5 dan Q pasti 7
-C. ambang P lebih kecil daripada Q, tetapi nilainya belum diketahui tepat
-D. ambang P dan Q pasti sama karena sama-sama akhirnya bergerak
+- **A.** I terbukti oleh P dan II terbukti oleh R.
+- **B.** Q membuktikan I benar dan R membantah II.
+- **C.** Q membantah I; R belum membuktikan II karena tindakannya tidak tercatat.
+- **D.** Kedua klaim dipastikan benar.
 
-**Kunci: C.** P memerlukan ambang empat atau lima. Q memerlukan enam atau tujuh. Setiap kemungkinan P lebih kecil dari setiap kemungkinan Q, tetapi belum boleh menetapkan angka akhir uji sebagai ambang tepat tanpa menguji angka di antaranya.
+**Kunci: C.** Q menunjukkan bahwa dorongan tidak selalu menghasilkan perpindahan. R hanya menjelaskan perpindahan, bukan penyebabnya, sehingga tidak cukup menetapkan II.
 
-## 68. Sulit
+## 68. Sulit — ID 62576
 
-Mobil dilepas dari puncak papan yang sama. Uji A memakai alas halus dan roda bebas; uji B alas kasar dan roda terjepit, lalu B lebih pendek. Satu uji tambahan yang menyediakan DUA pembanding satu faktor ialah ....
+Empat kartu masing-masing berisi satu tindakan berbeda: mendorong, menarik, menekan adonan, dan melipat kertas. A bukan tindakan perubahan bentuk pada contoh; B menarik; C menekan adonan. D bukan mendorong. Apa tindakan A dan D?
 
-A. alas kasar dengan pelepasan lebih kuat
-B. alas halus dengan papan lebih tinggi
-C. alas kasar dengan roda bebas, pada keadaan lain sama
-D. alas baru ketiga dengan roda diganti
+- **A.** A menarik, D mendorong.
+- **B.** A melipat kertas, D mendorong.
+- **C.** A mendorong, D melipat kertas.
+- **D.** A menekan adonan, D menarik.
 
-**Kunci: C.** Alas kasar/roda bebas dibandingkan A memisahkan alas pada roda sama-sama bebas. Dibandingkan B, ia memisahkan gangguan roda pada alas sama-sama kasar. Uji ini membantu memeriksa dua penyebab yang semula berubah bersama.
+**Kunci: C.** B dan C telah menggunakan dua tindakan. Tersisa mendorong dan melipat; karena D bukan mendorong, A mendorong dan D melipat.
 
-## 69. Sulit
+## 69. Sulit — ID 62578
 
-Di model meja ada tiga tempat L/M/R yang masing-masing muat satu kotak. Kotak A di L dan B di R, M kosong. Satu langkah memindahkan satu kotak ke tempat kosong, boleh antara dua tempat mana pun. Untuk menukar A ke R dan B ke L, langkah paling sedikit ialah ....
+Sepuluh ilustrasi dikelompokkan menurut topik utama: dorongan, tarikan, atau perubahan bentuk. Empat sudah berlabel dorongan, tiga tarikan, dua perubahan bentuk, dan satu belum berlabel. Jika jumlah akhir dorongan harus sama dengan jumlah akhir tarikan, label terakhir harus apa?
 
-A. 1 langkah
-B. 4 langkah
-C. 2 langkah
-D. 3 langkah
+- **A.** Dorongan.
+- **B.** Perubahan bentuk.
+- **C.** Belum dapat ditentukan apa pun.
+- **D.** Tarikan.
 
-**Kunci: D.** Langsung menaruh A di R tidak boleh karena R masih ditempati B, begitu pula sebaliknya. Pindahkan A ke M, B ke L, lalu A ke R: tiga langkah. Dua langkah hanya cukup jika salah satu tujuan sudah kosong pada awal, padahal tidak.
+**Kunci: D.** Dorongan berjumlah empat dan tarikan tiga. Menambah satu tarikan menjadikan keduanya empat; perubahan kategori lain tidak menyamakan jumlah.
 
-## 70. Sulit
+## 70. Sulit — ID 62580
 
-Mobil P mulai di 0 pada waktu 0 dan maju tetap 2 petak tiap bagian waktu. Q mulai dari 0 pada waktu 2 dan maju tetap 3 petak tiap bagian. Keduanya bergerak lurus hingga akhir lintasan di 10. Sebelum salah satunya mencapai akhir, apakah Q dapat menyusul P?
+Dua gambar memperlihatkan kain kusut dan plastisin pipih. Kedua contoh berasal dari gaya yang mengubah bentuk. Temanmu menyatakan bahwa keduanya pasti telah menjadi zat baru. Apa alasannya belum benar?
 
-A. tidak; pertemuan jika keduanya terus maju baru di 12, di luar lintasan
-B. ya; Q pasti menyusul segera saat mulai karena 3 lebih besar daripada 2
-C. tidak; Q selalu lebih lambat dalam setiap bagian waktu
-D. ya; keduanya sudah sama posisi saat waktu 2
+- **A.** Perubahan bentuk saja tidak berarti zat berubah menjadi jenis lain.
+- **B.** Kedua gambar sebenarnya perubahan wujud air.
+- **C.** Gaya hanya dapat mengubah nama benda.
+- **D.** Kain dan plastisin pasti memiliki bahan yang sama.
 
-**Kunci: A.** Saat Q mulai, P sudah empat petak di depan. Q mengurangi selisih satu petak tiap bagian; perlu empat bagian lagi, yaitu waktu enam, saat posisi keduanya dua belas jika diteruskan. P lebih dahulu mencapai sepuluh pada waktu lima, sehingga pertemuan itu belum terjadi dalam lintasan sebelum ada yang selesai.
+**Kunci: A.** Kain tetap kain dan plastisin tetap plastisin pada contoh tersebut. Perubahan bentuk berbeda dari perubahan jenis zat.
 
-## 71. Sulit
+## 71. Sulit — ID 62582
 
-Jumlah panah model semula kanan 2+3+4 dan kiri 3+6, seimbang. Guru mengambil tepat satu kartu dari tiap sisi. Agar sisa tanda ke kiri lebih banyak 1 daripada kanan, kartu yang diambil ialah ....
+Sebuah galeri memberi label G pada kartu yang membahas perubahan gerak, B pada kartu yang membahas perubahan bentuk. Terdapat enam kartu G, lima kartu B, dan tiga kartu berlabel keduanya. Berapa kartu berbeda yang memiliki sedikitnya satu label?
 
-A. kanan 2 dan kiri 3
-B. kanan 4 dan kiri 6
-C. kanan 3 dan kiri 3
-D. kanan 4 dan kiri 3
+- **A.** 11
+- **B.** 6
+- **C.** 9
+- **D.** 8
 
-**Kunci: D.** Awal kedua sisi sembilan. Mengambil kanan empat menyisakan lima, mengambil kiri tiga menyisakan enam, jadi kiri lebih satu. Kanan dua/kiri tiga memberi kanan tujuh dan kiri enam; kanan tiga/kiri tiga tetap sama; kanan empat/kiri enam membuat kiri hanya tiga.
+**Kunci: D.** Enam ditambah lima menghitung tiga kartu dua kali. Jadi gabungannya delapan kartu.
 
-## 72. Sulit
+## 72. Sulit — ID 62584
 
-Spons mula-mula panjang 8 petak. Guru menekan dari dua sisi secara simetris sehingga panjangnya 6 petak dan pusat tetap di 4. Kedudukan kedua ujung baru jika ujung awal 0 dan 8 ialah ....
+Tiga ilustrasi spons mencatat awal dan akhir: S tebal-tebal, T tebal-pipih, U pipih-tebal. Ilustrasi tengah S tidak tersedia. Mana kesimpulan yang pasti?
 
-A. 0 dan 6
-B. 2 dan 8
-C. 1 dan 7
-D. 0 dan 8
+- **A.** S pasti tidak pernah berubah.
+- **B.** T dan U pasti mengalami gaya sama besar.
+- **C.** T dan U memperlihatkan bentuk akhir berbeda dari awal; S mungkin berubah lalu pulih.
+- **D.** S dan T telah berubah wujud.
 
-**Kunci: C.** Pemendekan total dua dibagi sama pada dua ujung karena tekanan simetris dan pusat tetap. Ujung kiri masuk satu menjadi satu, ujung kanan masuk satu menjadi tujuh. Memindah hanya satu ujung akan menggeser pusat dan tidak memenuhi seluruh petunjuk.
+**Kunci: C.** T dan U menampilkan keadaan akhir yang berbeda. S memiliki awal dan akhir sama, tetapi riwayat tengahnya belum ditunjukkan.
 
-## 73. Sulit
+## 73. Sulit — ID 62586
 
-Dalam catatan gerak lurus, posisi pada empat foto berturut-turut 0,3,1,4. Benda bergerak sepanjang garis tanpa melompat posisi, tetapi boleh berhenti dan berbalik. Banyak pembalikan arah yang dapat dipastikan ialah ....
+Dalam katalog, kartu P dan Q tentang perubahan gerak, R dan S perubahan bentuk bertahan, T perubahan bentuk pulih. Pilih satu kartu gerak dan satu bentuk bertahan. P-R sudah dipakai kelompok pertama dan kelompok berikutnya harus memilih pasangan berbeda. Berapa pasangan yang tersisa?
 
-A. sedikitnya 2, tetapi mungkin lebih banyak di antara foto
-B. sedikitnya 1 saja karena posisi akhirnya ke kanan
-C. tidak ada karena akhir lebih besar daripada awal
-D. tepat 2 dan tidak mungkin lebih
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 6
 
-**Kunci: A.** Untuk dari nol ke tiga perlu gerak ke kanan, dari tiga ke satu perlu ke kiri, lalu menuju empat perlu ke kanan lagi. Perubahan kanan–kiri–kanan memerlukan sedikitnya dua pembalikan. Foto belum merekam apakah ada pembalikan tambahan yang tersembunyi di antaranya.
+**Kunci: A.** Ada empat pasangan gerak dengan bentuk bertahan: P-R, P-S, Q-R, Q-S. Karena P-R sudah dipakai, tersisa tiga.
 
-## 74. Sulit
+## 74. Sulit — ID 62588
 
-Sasaran jarak berhenti adalah 8 petak. Tiga ulangan memberi A 6/8/10, B 7/8/8, C 5/8/9. Guru memilih alas dengan penyimpangan TERBESAR dari sasaran yang paling kecil. Pilihan serta penyimpangan terburuknya ialah ....
+Pada tiga bagian buku terdapat lima contoh dorongan, empat tarikan, dan tiga perubahan bentuk lain. Penata menemukan dua contoh dorongan ternyata tarikan. Setelah koreksi, jumlah ketiga kelompok adalah ...
 
-A. A, paling jauh 2 petak tetapi itu lebih kecil daripada B
-B. B, paling jauh 1 petak dari sasaran
-C. C, paling jauh 1 petak karena hasil terakhir 9
-D. A, paling jauh 0 petak karena punya hasil 8
+- **A.** 5, 2, 5
+- **B.** 3, 6, 3
+- **C.** 4, 5, 3
+- **D.** 3, 4, 5
 
-**Kunci: B.** A pernah menyimpang dua dari delapan, B paling jauh satu, C pernah menyimpang tiga. Memilih hanya satu ulangan yang tepat sasaran mengabaikan hasil lainnya. Berdasarkan ukuran terburuk yang diminta, B memiliki batas penyimpangan terkecil.
+**Kunci: B.** Dua berpindah dari dorongan ke tarikan, sehingga 5-2=3 dan 4+2=6. Kelompok terakhir tetap tiga.
 
-## 75. Sulit
+## 75. Sulit — ID 62590
 
-Dua penggaris mengukur gerak lurus yang sama, tanpa berbalik. Alat X menunjukkan titik awal 2 dan akhir 9 karena tanda nolnya bergeser, tetapi jarak antargaris tetap 1 cm. Alat Y bertanda benar. Jarak perjalanan menurut data X dan alasan yang tepat ialah ....
+Empat keterangan berbunyi P bentuk berubah lalu pulih, Q bentuk berubah dan bertahan, R bentuk tidak berubah pada gambar awal dan akhir, S bentuk berubah lalu pulih. Seorang anak menyebut P, R, S pasti sama-sama mengalami perubahan bentuk sementara. Apa yang belum didukung data?
 
-A. 9 cm; angka akhir selalu merupakan jarak dari awal benda
-B. 2 cm; angka awal merupakan seluruh perjalanan
-C. 11 cm; kedua bacaan perlu ditambah
-D. 7 cm; pergeseran tanda nol yang sama hilang ketika selisih dihitung
+- **A.** P belum diketahui pulih, tetapi R pasti pulih.
+- **B.** Q juga pasti pulih karena bentuknya berubah.
+- **C.** P dan S tidak pernah berubah bentuk.
+- **D.** R belum diketahui pernah berubah bentuk; P dan S jelas pulih.
 
-**Kunci: D.** Selisih sembilan dan dua tujuh. Kesalahan acuan yang sama pada kedua posisi tidak mengubah selisih jika skala jarak tetap benar. Ini berbeda dari penggaris yang skala antargarisnya ikut berubah.
+**Kunci: D.** P dan S mencatat proses berubah dan kembali. R hanya membandingkan dua bentuk yang sama dan belum membuktikan adanya perubahan di antaranya.
 
-## 76. Sulit
+## 76. Sulit — ID 62592
 
-Gambar menunjukkan P melambat per selang, Q memiliki jarak selang sama, R bertambah per selang. Teman menyimpulkan alas P pasti paling kasar. Penilaian yang sesuai ialah .... 
+Perhatikan dua rangkaian gambar P dan Q. Manakah kesimpulan yang dapat dipastikan dari keduanya? 
 
-![Ilustrasi soal](gambar/catatan-posisi.png)
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-076.png)
 
 
 
-A. semua alas pasti sama hanya karena garis skalanya sama
-B. pasti salah karena semua mobil mencapai akhir sama
-C. pasti benar karena posisi akhir P sembilan
-D. pola gerak P terlihat, tetapi penyebab alas paling kasar belum terisolasi oleh gambar itu
+- **A.** Kedua benda pasti menerima gaya sama besar.
+- **B.** Kertas berubah menjadi jenis zat baru.
+- **C.** Plastisin pasti lebih berat daripada kertas.
+- **D.** Kedua benda berubah bentuk; massa dan besar gaya tidak diketahui dari gambar saja.
 
-**Kunci: D.** Catatan menunjukkan gerak, bukan seluruh kondisi roda, dorongan awal atau gaya lain. Untuk menyimpulkan perbandingan alas perlu mengendalikan faktor-faktor itu. Posisi akhir sama maupun pola melambat saja tidak memberikan identitas bahan alas secara tunggal.
+**Kunci: D.** Ilustrasi memberi bukti bentuk berbeda. Tidak ada ukuran massa maupun keterangan besar gaya yang dapat dibandingkan.
 
-## 77. Sulit
+## 77. Sulit — ID 62594
 
-Pada model, mula-mula ada 6 tanda kanan dan 6 kiri yang seimbang. Guru MENAMBAH satu kartu kanan dan MENGAMBIL satu kartu kiri. Sesudahnya terbaca 9 tanda kanan dan 4 kiri. Nilai dua kartu serta perubahan selisihnya ialah ....
+Di sebuah pameran sains terdapat enam judul. Setiap judul tentang dorongan dan tarikan mendapat dua tanda gambar; setiap judul tentang perubahan bentuk mendapat satu tanda gambar. Total terdapat sembilan tanda. Berapa judul mengenai dorongan dan tarikan?
 
-A. ditambah kanan 3, diambil kiri 2; selisih menjadi 1 ke kanan
-B. ditambah kanan 5, diambil kiri 0; selisih menjadi 5 ke kanan
-C. ditambah kanan 2, diambil kiri 3; selisih menjadi 5 ke kiri
-D. ditambah kanan 3, diambil kiri 2; selisih berubah dari 0 menjadi 5 ke kanan
+- **A.** 2
+- **B.** 4
+- **C.** 5
+- **D.** 3
 
-**Kunci: D.** Kanan bertambah dari enam menjadi sembilan, sehingga kartu tambahan tiga. Kiri berkurang dari enam menjadi empat, sehingga yang diambil dua. Kedua tindakan sama-sama menguntungkan sisi kanan: dari seimbang menjadi selisih sembilan dikurangi empat, yaitu lima ke kanan. Besar kartu tidak langsung sama dengan selisih akhir.
+**Kunci: D.** Jika semua judul punya satu tanda, jumlah enam. Tiga tanda tambahan berarti tiga judul memiliki dua tanda.
 
-## 78. Sulit
+## 78. Sulit — ID 62596
 
-Mobil A menempuh 8 petak dalam 2 bagian waktu, B 12 dalam 3 bagian, keduanya teratur. Teman berkata B lebih cepat karena jaraknya lebih jauh. Kesimpulan yang benar ialah ....
+A adalah ilustrasi rem sepeda; B adalah ilustrasi sepatu berpijak pada lantai. Keduanya berkaitan dengan gesekan. Mana penjelasan umum yang tepat?
 
-A. B lebih cepat karena 12 lebih besar daripada 8
-B. tidak dapat dibandingkan meskipun satuan waktu dan jarak sama
-C. A lebih cepat karena waktunya lebih singkat tanpa memperhitungkan jarak
-D. cepat keduanya sama dalam data, masing-masing 4 petak per bagian
+- **A.** Gesekan selalu membuat benda melaju lebih cepat.
+- **B.** Gesekan tidak pernah bermanfaat.
+- **C.** Gesekan hanya terjadi pada sepeda.
+- **D.** Gesekan dapat membantu menghambat gerak atau memberi cengkeraman.
 
-**Kunci: D.** A setara empat tiap bagian, B pun empat. Jarak total B lebih jauh karena diamati lebih lama. Perbandingan cepat perlu mempertimbangkan jarak bersama waktu, bukan satu angka saja.
+**Kunci: D.** Gesekan dapat berguna untuk menghambat gerak serta membantu cengkeraman pada kehidupan sehari-hari.
 
-## 79. Sulit
+## 79. Sulit — ID 62598
 
-Dalam permainan gerak, setiap kartu dipakai tepat sekali: P menggeser 2 petak ke kanan, Q 1 petak, R 3 petak. Setiap penggunaan kartu berakhir dengan berhenti di petak hasilnya. Dari 0 harus sampai 6, tetapi tidak boleh BERHENTI di 2 atau 4; melewati petaknya di tengah gerak diperbolehkan. Semua urutan yang memenuhi ialah ....
+Empat label poster ialah dorongan, tarikan, perubahan bentuk pulih, perubahan bentuk bertahan. Setiap label dipakai sekali. A memuat tindakan menggeser benda, bukan perubahan bentuk. B memuat kertas masih terlipat. C bukan dorongan maupun tarikan, dan D bukan tarikan. Apa label A dan D?
 
-A. Q–R–P saja
-B. semua enam urutan karena jumlah langkah selalu 6
-C. Q–P–R atau R–P–Q
-D. P–Q–R atau R–Q–P
+- **A.** A dorongan, D tarikan.
+- **B.** A perubahan bentuk pulih, D tarikan.
+- **C.** A tarikan, D dorongan.
+- **D.** A tarikan, D perubahan bentuk pulih.
 
-**Kunci: C.** Q–P–R memberi posisi berhenti 1,3,6, dan R–P–Q memberi 3,5,6, keduanya aman dari 2/4. Urutan dimulai P langsung berhenti di 2. Dua urutan tersisa Q–R–P dan R–Q–P berhenti di 4 pada tahap kedua. Jumlah akhir sama tidak menjamin setiap tempat berhenti memenuhi aturan.
+**Kunci: C.** B perubahan bentuk bertahan, C harus perubahan bentuk pulih. A/D tersisa dorongan dan tarikan; D bukan tarikan, sehingga A tarikan dan D dorongan.
 
-## 80. Sulit
+## 80. Sulit — ID 62600
 
-Pengamatan memperlihatkan dua mobil di lintasan sejajar. Pada awal P di 2 dan Q di 4; pada akhir waktu sama P di 8 dan Q di 7. Keduanya bergerak terus ke kanan tanpa melompat, tetapi cepatnya tidak diketahui di tengah. Yang dapat dipastikan ialah ....
+Sari membaca bahwa spons dapat pulih bentuknya. Pada catatan sebuah benda X hanya tertulis “berubah bentuk”. Apakah X pasti sama dengan spons dalam hal kemampuan kembali?
 
-A. P tidak mungkin pernah sejajar karena awal berbeda
-B. P pernah sejajar dengan Q di antara awal dan akhir, tetapi saat tepatnya belum diketahui
-C. pertemuan pasti tepat pada setengah waktu
-D. Q pasti selalu di depan karena mulai lebih maju
+- **A.** Ya, semua yang berubah bentuk pasti pulih.
+- **B.** Belum, catatan tidak menyebut keadaan X setelah perubahan.
+- **C.** Ya, bentuk berubah selalu berarti bahan sama.
+- **D.** Tidak, karena tidak ada benda yang bisa pulih.
 
-**Kunci: B.** P berubah dari di belakang menjadi di depan. Dengan gerak terus tanpa melompat, urutan itu harus melewati keadaan sejajar. Data dua ujung tidak memberi waktu tepat ataupun seluruh peristiwa di antaranya.
+**Kunci: B.** Keterangan X baru menunjukkan bentuk berubah. Pemulihan bentuk memerlukan bukti keadaan berikutnya.
 
-## 81. Sulit
+## 81. Sulit — ID 62602
 
-Tiga kotak mempunyai panjang luar sama. Saat diberi gaya sesuai prosedur, P kembali setelah ditekan, Q tetap pipih, R retak. Untuk memilih pelindung mainan yang perlu pulih dan tidak rusak pada uji itu, serta batas kesimpulannya, yang sesuai ialah ....
+Danu memiliki dua gagasan: I semua gaya selalu mengubah bentuk; II setiap perubahan bentuk pasti bertahan. Mana pasangan contoh yang membantah keduanya?
 
-A. P pasti tidak pernah rusak seberapa pun tekanannya
-B. Q memenuhi karena perubahan yang tetap selalu paling melindungi
-C. P memenuhi pada uji; belum membuktikan tahan terhadap setiap besar tekanan
-D. R memenuhi karena retak membuktikan paling kuat
+- **A.** Kertas tetap terlipat dan plastisin masih pipih.
+- **B.** Plastisin pipih dan es mencair.
+- **C.** Bola mulai menggelinding tanpa bentuk berubah dan spons yang pulih bentuknya.
+- **D.** Spons pulih dan kertas terlipat.
 
-**Kunci: C.** P memenuhi dua bukti yang diminta, yakni kembali dan tidak retak pada kondisi uji. Keberhasilan pada satu besar gaya tidak menjamin semua beban lain. Q tidak pulih dan R rusak sehingga tidak memenuhi sasaran yang dinyatakan.
+**Kunci: C.** Bola berubah gerak tanpa berubah bentuk pada contoh. Spons pulih membantah klaim semua perubahan bentuk bertahan.
 
-## 82. Sulit
+## 82. Sulit — ID 62604
 
-Kotak mainan harus dipindahkan dari 0 ke 6 dengan dua tahapan yang wajib searah kanan. Tahap pertama memakai 3 dorongan model masing-masing 1 petak, tahap kedua memakai tarikan 2 petak tiap kali. Semua tindakan harus penuh, tanpa gerak lain. Apakah rencana itu dapat berhenti tepat di 6?
+Di pajangan, tiga contoh berurutan: menarik gerobak, melipat kertas, mendorong kotak mainan. Labelnya justru dorongan, tarikan, perubahan bentuk. Semua label salah. Sekali pertukaran berarti menukar tepat dua label. Berapa pertukaran paling sedikit agar ketiganya benar?
 
-A. ya; satu tarikan dari 3 langsung sampai 6
-B. tidak; setiap tarikan pasti menggerakkan ke kiri meskipun diarahkan kanan
-C. ya; dua tarikan dari 3 sampai 6
-D. tidak; tahap pertama sampai 3 dan sisa 3 bukan kelipatan 2 petak
+- **A.** 1
+- **B.** 0
+- **C.** 3
+- **D.** 2
 
-**Kunci: D.** Tiga dorongan satu memberi posisi tiga. Tarikan penuh berikut memberi lima, lalu tujuh, sehingga tidak berhenti tepat enam. Tarikan dapat mengarah ke kanan; masalahnya ukuran langkah yang ditetapkan model, bukan anggapan semua tarikan selalu ke kiri.
+**Kunci: D.** Label benar berurutan tarikan, perubahan bentuk, dorongan. Ini perputaran tiga label, yang tidak dapat diperbaiki dengan satu pertukaran dan dapat dilakukan dengan dua.
 
-## 83. Sulit
+## 83. Sulit — ID 62606
 
-Empat sampel bahan diuji pada dua tekanan model, kecil/besar. Hasil P kembali/kembali, Q kembali/tetap, R tetap/tetap, S retak/retak. Sampel X kembali pada tekanan kecil, tetapi hasil tekanan besarnya hilang. Pernyataan yang dapat dipastikan dan pemeriksaan lanjutan yang membedakan kandidat ialah ....
+Tiga bahan dalam buku: P spons yang pulih, Q plastisin yang tetap pipih, R kertas yang masih terlipat. Ilustrasi X menunjukkan perubahan bentuk bertahan. Dengan informasi itu saja, kandidat yang cocok adalah ...
 
-A. X pasti Q karena hasil yang hilang pasti tetap
-B. X masih R atau S; ulangi hanya warna sampelnya
-C. X masih P atau Q; catatan tekanan besar dapat membedakan keduanya
-D. X pasti P karena satu kali kembali sudah cukup
+- **A.** P saja.
+- **B.** P atau Q.
+- **C.** Q atau R.
+- **D.** R saja.
 
-**Kunci: C.** Hasil kecil menyingkirkan R dan S, tetapi P/Q sama-sama kembali. Perbedaan keduanya terdapat pada tekanan besar, sehingga catatan atau uji terkontrol pada kondisi itu dapat membedakan. Hasil yang hilang tidak boleh diisi dengan dugaan seolah fakta.
+**Kunci: C.** Q dan R sama-sama memperlihatkan perubahan bentuk bertahan. P pulih sehingga tidak cocok. Bentuk akhir saja belum mengenali X secara tunggal.
 
-## 84. Sulit
+## 84. Sulit — ID 62608
 
-Dua susunan lintasan model membuat mobil berhenti pada P 8 petak atau Q 6 petak. Setiap rem A mengurangi jarak 1 petak dan rem B mengurangi 2 petak. Guru wajib memakai tepat DUA rem, boleh jenis sama, dengan pengurangan dijumlah. Agar berhenti tepat 5, seluruh pilihan jenis yang memenuhi ialah ....
+Sembilan gambar memiliki label tepat satu kategori: dorongan, tarikan, atau perubahan bentuk. Tiga dorongan dan dua tarikan sudah diketahui. Seorang siswa menulis bahwa perubahan bentuk ada lima. Apa koreksi hitungannya?
 
-A. susunan P dengan dua B
-B. susunan P dengan satu A dan satu B; kedua urutan rem sama-sama memenuhi
-C. susunan P dengan dua A
-D. susunan Q dengan dua A
+- **A.** Perubahan bentuk seharusnya tiga.
+- **B.** Perubahan bentuk seharusnya empat.
+- **C.** Tarikan seharusnya lima.
+- **D.** Jumlah sembilan sudah pasti keliru.
 
-**Kunci: B.** P perlu berkurang tiga, yang dapat dibuat satu ditambah dua. Q perlu berkurang satu, tetapi dua rem penuh sekecil-kecilnya mengurangi dua. Dua A pada P memberi enam, dua B memberi empat, sedangkan campuran A/B memberi lima. Urutan tidak dibatasi dan aturan model menjumlah pengurangan, sehingga kedua urutan sah.
+**Kunci: B.** Sembilan dikurangi tiga dan dua menyisakan empat. Lima akan membuat jumlah sepuluh.
 
-## 85. Sulit
+## 85. Sulit — ID 62610
 
-Tiga strip asli P/Q/R memberi jarak 9/6/3 petak. Label dilepas lalu dipasang ulang melalui dua pertukaran: mula-mula P ditukar Q, kemudian label Q yang sedang terpasang ditukar R. Strip fisik tidak dipindah. Pengamat kini ingin memilih strip berjarak terjauh dan memulihkan semua label asli dengan pertukaran dua label sekali tindakan. Label terjauh sekarang serta minimum tindakan pemulihan ialah ....
+Dalam katalog ada enam gambar perubahan bentuk pulih, empat perubahan bentuk bertahan, dan tiga perubahan gerak. Dua gambar dari pulih ternyata bertahan, sedangkan satu gambar bertahan ternyata perubahan gerak. Berapa jumlah baru ketiga kelompok itu?
 
-A. Q, perlu 2 pertukaran
-B. R, perlu 1 pertukaran
-C. P, perlu 1 pertukaran
-D. R, perlu 2 pertukaran
+- **A.** 4, 6, 3
+- **B.** 5, 5, 3
+- **C.** 6, 3, 4
+- **D.** 4, 5, 4
 
-**Kunci: D.** Strip berjarak sembilan semula berlabel P, sesudah pertukaran pertama Q, sesudah kedua R. Susunan label pada strip 9/6/3 menjadi R/P/Q, sedangkan awal P/Q/R. Tiga label semuanya salah membentuk putaran tiga; satu pertukaran belum mengembalikan semuanya. Membalik dua pertukaran yang dilakukan cukup memulihkan, jadi minimum dua.
+**Kunci: D.** Pulih berkurang dua menjadi empat. Bertahan bertambah dua lalu berkurang satu, menjadi lima. Gerak bertambah satu menjadi empat.
 
-## 86. Sulit
+## 86. Sulit — ID 62612
 
-Pada model, kanan diberi panah merah dan kiri biru. Gerakan nyata yang dicatat ialah ke kanan 3 petak lalu ke kiri 2. Di cetakan, warna merah/biru tertukar, tetapi arti kanan/kiri dalam teks tidak berubah. Penilaian jarak dan posisi akhir yang benar ialah ....
+Ada 12 ilustrasi sains. Lima berlabel perubahan gerak saja, empat perubahan bentuk saja, dua diberi kedua label, satu belum berlabel. Seorang siswa ingin menghitung semua yang memperlihatkan perubahan gerak dan semua yang memperlihatkan perubahan bentuk. Hasil yang tepat ialah ...
 
-A. jarak 1 petak, akhir 5 petak di kanan awal
-B. jarak 5 petak, akhir 1 petak di kanan awal; kesalahan warna tidak mengubah peristiwa
-C. jarak 0 karena warna panah tidak benar
-D. jarak 5 petak, akhir 1 petak di kiri awal karena warna tertukar
+- **A.** 5 gerak dan 4 bentuk.
+- **B.** 7 gerak dan 6 bentuk.
+- **C.** 6 gerak dan 5 bentuk.
+- **D.** 7 gerak dan 4 bentuk.
 
-**Kunci: B.** Gerak kanan tiga dan kiri dua menghasilkan jarak total lima serta selisih satu ke kanan. Warna cetak yang salah perlu diperbaiki, tetapi teks arah dan ukuran peristiwa tetap jelas. Jarak total berbeda dari perubahan posisi bersih.
+**Kunci: B.** Dua ilustrasi berlabel ganda masuk kedua hitungan. Gerak 5 + 2 = 7; bentuk 4 + 2 = 6. Gambar tanpa label belum dimasukkan.
 
-## 87. Sulit
+## 87. Sulit — ID 62614
 
 Dua uji dari keadaan sama memberi P: tangan dilepas tetapi mobil masih bergerak; Q: tangan terus menekan kotak namun kotak diam karena tertahan. Kedua bukti bersama membantah anggapan ....
 
-A. benda yang diam dapat menerima gaya
-B. gerak dapat berlanjut setelah tangan dilepas
-C. hambatan perlu diperhatikan ketika menilai hasil
-D. sentuhan tangan harus selalu ada untuk gerak, dan setiap sentuhan pasti menghasilkan perpindahan
+- **A.** benda yang diam dapat menerima gaya
+- **B.** gerak dapat berlanjut setelah tangan dilepas
+- **C.** hambatan perlu diperhatikan ketika menilai hasil
+- **D.** sentuhan tangan harus selalu ada untuk gerak, dan setiap sentuhan pasti menghasilkan perpindahan
 
 **Kunci: D.** P membantah keharusan tangan terus menyentuh agar gerak berlanjut. Q membantah bahwa kontak gaya selalu menghasilkan perpindahan. Dua arah hubungan tidak boleh disamakan: menerima sentuhan dan terlihat bergerak bukan hal yang selalu hadir bersamaan.
 
-## 88. Sulit
+## 88. Sulit — ID 62616
 
-Tiga foto mobil di garis menunjukkan posisi 2,6,4 pada waktu sama selangnya. Teman ingin menambahkan satu foto hilang di antara 6 dan 4 untuk membuktikan tidak pernah berbalik lagi. Hal yang tepat ialah ....
+Pada rangkaian gambar spons, panel awal dan akhir sama-sama tebal. Ada dua kemungkinan panel tengah: tetap tebal atau pipih. Jika panel tengah hilang, apa yang dapat dipastikan?
 
-A. tidak boleh mengambil foto tambahan karena data awal sudah lengkap seluruhnya
-B. posisi akhir 4 membuktikan mobil selalu ke kanan
-C. setiap foto tambahan pasti merekam semua saat tanpa celah
-D. satu posisi tambahan belum selalu membuktikan seluruh gerak di antaranya tanpa pembalikan tersembunyi
+- **A.** Spons pasti tidak berubah bentuk.
+- **B.** Spons pasti mengalami perubahan sementara.
+- **C.** Gambar akhir membuktikan spons kehilangan bahan.
+- **D.** Bentuk awal dan akhir sama, tetapi adanya perubahan sementara belum dapat dipastikan.
 
-**Kunci: D.** Foto tambahan memberi informasi pada satu saat lagi, tetapi masih dapat menyisakan waktu tak terekam. Untuk klaim tidak pernah berbalik sepanjang interval, pengamatan gerak yang berkesinambungan lebih sesuai daripada menyamakan beberapa titik dengan seluruh jalur.
+**Kunci: D.** Kedua kemungkinan panel tengah cocok dengan gambar awal dan akhir. Tidak cukup bukti untuk memilih satu.
 
-## 89. Sulit
+## 89. Sulit — ID 62618
 
-Lintasan harus panjang tepat 7 petak. Ada keping halus panjang 3 dan kasar panjang 2, boleh mengambil beberapa. Supaya kedua jenis ada dan jumlah keping paling sedikit, susunannya ialah ....
+Ada dua gambar dorongan, tiga gambar tarikan, dan satu gambar perubahan bentuk. Nino menyusun kelompok berisi satu gambar dari tiap kategori. Berapa kelompok berbeda yang mungkin?
 
-A. satu halus dan dua kasar, total 3 keping
-B. dua halus dan satu kasar, total 3 keping
-C. tiga kasar, total 3 keping
-D. satu halus dan satu kasar, total 2 keping
+- **A.** 6
+- **B.** 5
+- **C.** 3
+- **D.** 8
 
-**Kunci: A.** Tujuh dapat dibuat tiga ditambah dua ditambah dua. Dua keping paling panjang hanya mencapai enam, jadi setidaknya tiga. Dua halus dan satu kasar menjadi delapan; tiga kasar enam. Panjang dan kehadiran dua jenis sama-sama diperiksa.
+**Kunci: A.** Ada dua pilihan dorongan, tiga tarikan, dan satu bentuk. Semua dapat dikombinasikan: 2 × 3 × 1 = 6.
 
-## 90. Sulit
+## 90. Sulit — ID 62620
 
-Dua alas diuji dengan pelepasan sama. Semua hasil A:7/8/7, B:4/5/4. Satu angka pada tiap alas mungkin salah baca, tetapi dua lainnya benar. Kesimpulan yang tetap terjamin dari angka-angka ini ialah ....
+Fira membaca contoh bola lunak yang berhenti setelah ditahan dan kertas yang terlipat setelah ditekan. Ia menyatakan I gaya hanya memulai gerak; II gaya hanya mengubah gerak, tidak bentuk. Apa penilaian yang tepat?
 
-A. angka salah pada B pasti 5
-B. ada sedikitnya dua hasil benar A yang lebih jauh daripada setiap hasil benar B yang tercatat
-C. jarak berhenti seluruh benda di alas A setiap saat pasti 8
-D. ketiga hasil A semuanya pasti benar
+- **A.** I benar dan II salah.
+- **B.** Kedua klaim tidak berlaku umum.
+- **C.** I salah dan II benar.
+- **D.** Kedua klaim selalu benar.
 
-**Kunci: B.** Bahkan jika satu hasil A dibuang, dua yang benar tetap setidaknya tujuh. Setiap angka B tercatat paling banyak lima, termasuk dua yang benar. Maka perbandingan dua kelompok hasil benar tetap terpisah, tetapi identitas angka salah dan perilaku universal belum diketahui.
+**Kunci: B.** Bola berhenti menunjukkan gaya tidak hanya memulai gerak. Lipatan kertas menunjukkan gaya juga dapat mengubah bentuk.
 
-## 91. Sulit
+## 91. Sulit — ID 62622
 
-Kotak sedang meluncur ke kiri. Pada model, P berada di kanan dan menarik kotak menuju dirinya; Q di kiri dan mendorong kotak menjauhi dirinya. Dalam dua selang waktu sama sesudah tindakan itu kotak masih ke kiri, tetapi menempuh 3 lalu 1 petak. Penjelasan yang cocok dengan arah tindakan dan catatan gerak ialah ....
+Empat contoh gaya berisi P bola mulai bergerak, Q bola berhenti, R spons berubah bentuk dan pulih, S kertas tetap terlipat. Siswa ingin satu pasang yang menunjukkan dua keadaan gerak berlawanan sebelum-sesudah dan satu pasang tentang hasil bentuk berbeda. Pilihan mana tepat?
 
-A. kotak harus sudah ke kanan sejak awal, sehingga data kiri tidak boleh dicatat
-B. kedua tindakan ke kiri karena kotaknya masih ke kiri
-C. kedua tindakan ke kanan, sementara kotak masih ke kiri dan melambat
-D. tindakan P ke kanan dan Q ke kiri karena nama tindakan berbeda
+- **A.** P-R lalu Q-S
+- **B.** R-S lalu P-Q
+- **C.** P-Q lalu R-S
+- **D.** P-S lalu R-Q
 
-**Kunci: C.** Tarikan P menuju kanan dan dorongan Q menjauhi kiri sama-sama mengarah ke kanan. Kotak yang semula ke kiri dapat tetap ke kiri sambil melambat lebih dahulu, cocok dengan jarak tiga lalu satu pada waktu sama. Arah pengaruh tidak harus seketika sama dengan arah gerak yang masih berlangsung.
+**Kunci: C.** P dan Q memperlihatkan mulai bergerak dan berhenti. R dan S memperlihatkan perubahan bentuk pulih dan bertahan.
 
-## 92. Sulit
+## 92. Sulit — ID 62624
 
-Dalam model uji, hasil perjalanan berkurang 1 petak jika satu hambatan kecil dipasang dan 2 petak jika satu hambatan besar dipasang. Pengaruh hambatan dijumlah sesuai aturan model. Awal perjalanan 9 petak, sasaran 4. Tersedia dua kecil dan dua besar. Banyak hambatan paling sedikit yang tepat memenuhi ialah ....
+Bacaan A membahas dorongan serta perubahan gerak; B tarikan serta perubahan bentuk; C gesekan serta perubahan bentuk; D dorongan serta gesekan. Dua bacaan apa yang bersama-sama mencakup dorongan, tarikan, perubahan bentuk, dan gesekan tanpa memasukkan pembahasan perubahan gerak?
 
-A. 2 hambatan besar
-B. 4 hambatan sekaligus
-C. 3 hambatan: dua besar dan satu kecil
-D. 3 hambatan: dua kecil dan satu besar
+- **A.** A dan B
+- **B.** A dan C
+- **C.** B dan D
+- **D.** B dan C
 
-**Kunci: C.** Perlu pengurangan lima. Dua hambatan besar baru mengurangi empat, sedangkan dua kecil dan satu besar juga empat. Dua besar dan satu kecil mengurangi lima dengan tiga hambatan. Dua hambatan tidak cukup karena pengurangan maksimalnya empat.
+**Kunci: C.** B memiliki tarikan dan bentuk, D dorongan serta gesekan. A memuat perubahan gerak yang tidak diminta. B-C tidak memiliki dorongan.
 
-## 93. Sulit
+## 93. Sulit — ID 62626
 
-Mobil pada uji bergerak dari 0 ke 4, kembali ke 2, lalu ke 5. Sebuah penggaris dipasang dengan setiap petak mewakili 2 cm. Jarak seluruhnya dan perubahan posisi akhirnya ialah ....
+Sebuah tabel berisi tiga kolom: nama benda, jenis perubahan, keadaan akhir. P: spons, bentuk, pulih; Q: kertas, bentuk, kosong; R: bola, gerak, mulai bergerak. Apakah berdasarkan tabel, Q bisa langsung dilabeli pulih?
 
-A. 10 cm perjalanan,18 cm ke kanan dari awal
-B. 14 cm perjalanan,10 cm ke kanan dari awal
-C. 9 cm perjalanan,5 cm ke kanan dari awal
-D. 18 cm perjalanan,10 cm ke kanan dari awal
+- **A.** Ya, semua benda yang berubah bentuk pulih.
+- **B.** Ya, karena P pulih.
+- **C.** Tidak, karena Q pasti tidak mengalami gaya.
+- **D.** Tidak, keadaan akhir Q belum disebutkan.
 
-**Kunci: D.** Jarak dalam petak adalah empat ditambah dua ditambah tiga, total sembilan, lalu dikali dua menjadi delapan belas sentimeter. Posisi akhir lima petak di kanan awal, setara sepuluh sentimeter. Dua ukuran memerlukan perhitungan dan satuan yang berbeda dari angka petaknya.
+**Kunci: D.** Kolom Q belum lengkap. Contoh P tidak dapat digeneralisasi menjadi sifat semua benda yang berubah bentuk.
 
-## 94. Sulit
+## 94. Sulit — ID 62628
 
-Seorang anak ingin menyimpulkan “permukaan paling halus selalu paling baik”. Pada alat yang sama, alas X memberi jarak terjauh, tetapi sol percobaan pada X paling mudah tergelincir. Penilaian yang paling sesuai ialah ....
+Dua keterangan mengenai gesekan adalah “dapat menghambat gerak” dan “dapat membantu cengkeraman”. Apakah kedua keterangan saling bertentangan?
 
-A. baik bergantung tujuan; meluncur jauh dan mencengkeram memerlukan pertimbangan berbeda
-B. X harus terbaik untuk meluncur sekaligus mencengkeram tanpa melihat data
-C. mudah tergelincir membuktikan X tidak dapat dipakai untuk mobil mainan
-D. gesekan selalu harus dihilangkan pada semua kegiatan
+- **A.** Tidak, gesekan dapat memiliki peran berbeda sesuai keadaan.
+- **B.** Ya, gesekan selalu hanya bermanfaat.
+- **C.** Ya, gesekan selalu hanya merugikan.
+- **D.** Tidak, karena gesekan tidak berhubungan dengan gerak.
 
-**Kunci: A.** Data memberi dua sasaran yang berbeda. Hambatan rendah dapat membantu meluncur jauh, tetapi cengkeraman dibutuhkan agar alas kaki tidak mudah bergeser. Satu urutan hasil tidak otomatis menentukan pilihan terbaik untuk semua kegunaan.
+**Kunci: A.** Hambatan gerak relatif dapat berguna pada kondisi tertentu, seperti cengkeraman. Kedua pernyataan bisa benar.
 
-## 95. Sulit
+## 95. Sulit — ID 62630
 
-Tiga riwayat pada gambar adalah seluruh kandidat mobil yang diamati. Alat hanya menjawab YA/TIDAK untuk satu pertanyaan “pada waktu 2, apakah posisi melebihi tanda yang dipilih?”. Boleh memilih tanda baru setelah jawaban pertama. Batas jumlah pemeriksaan paling hemat untuk selalu mengenali P/Q/R ialah .... 
+Tiga ilustrasi P, Q, R memiliki label pada tabel. Tepat satu label keadaan akhir belum sesuai dengan gambar. Label mana yang harus dibetulkan? 
 
-![Ilustrasi soal](gambar/catatan-posisi.png)
+![Ilustrasi gaya dan perubahan benda](gambar/revisi-sains2-gaya-095.png)
 
 
 
-A. paling banyak 2; tanya melebihi 6, bila tidak tanya melebihi 5
-B. paling banyak 2; tanya melebihi 4 lalu melebihi 3 pada waktu 2
-C. paling banyak 1; tanya melebihi 6 dan langsung pilih Q jika tidak
-D. paling sedikit 3 karena ada tiga mobil
+- **A.** Q, bentuk pulih.
+- **B.** P, bentuk bertahan.
+- **C.** R, gerak berhenti.
+- **D.** P dan R.
 
-**Kunci: A.** Pada waktu dua posisi P 7,Q 6,R 5. Pertanyaan melebihi enam memisahkan P dari Q/R. Jika jawabannya tidak, pertanyaan melebihi lima memisahkan Q dari R. Satu pertanyaan hanya memiliki dua jawaban untuk tiga kandidat sehingga tidak menjamin semua terpisah. Dua sudah cukup; tanda empat/tiga justru dijawab ya oleh semuanya.
+**Kunci: A.** P menunjukkan bola mulai menggelinding, cocok dengan perubahan gerak. Q spons pulih, tetapi tertulis bentuk bertahan. R kertas tetap terlipat, cocok dengan bentuk bertahan. Hanya Q salah.
 
-## 96. Sulit
+## 96. Sulit — ID 62632
 
-Guru membandingkan dua kelompok uji. Kelompok I memakai alas P dan roda bebas; II alas Q dan roda macet. Rencana X menyamakan roda tetapi membiarkan titik pelepasan berbeda; rencana Y menyamakan roda, titik pelepasan, kemiringan dan mobil sambil mengganti alas. Penilaian yang tepat ialah ....
+Di buku ada tujuh gambar perubahan bentuk dan lima gambar perubahan gerak. Dua gambar memiliki kedua kategori. Berapa gambar yang hanya menunjukkan perubahan bentuk?
 
-A. Y tidak dapat dipakai karena permukaan memang harus berbeda untuk dibandingkan
-B. X lebih sesuai karena banyak perbedaan selalu menambah ketelitian
-C. Y lebih sesuai untuk menguji alas; X masih menyisakan perbedaan pelepasan
-D. X dan Y sama-sama sudah memisahkan alas sepenuhnya
+- **A.** 7
+- **B.** 2
+- **C.** 5
+- **D.** 10
 
-**Kunci: C.** Mengendalikan roda saja belum cukup jika pelepasan masih berbeda. Y mempertahankan faktor-faktor lain yang dapat memengaruhi perjalanan dan hanya mengganti alas yang ditanyakan. Perbedaan yang sengaja diuji perlu dibedakan dari pengganggu yang sebaiknya tetap.
+**Kunci: C.** Dari tujuh bentuk, dua juga memiliki kategori gerak. Lima hanya menunjukkan perubahan bentuk.
 
-## 97. Sulit
+## 97. Sulit — ID 62634
 
-Model panah semula kanan 5 dan kiri 2. Kartu tambahan boleh bernilai 1 ke kiri atau 2 ke kanan. Harus memakai tepat TIGA kartu. Apakah ada pilihan tiga kartu yang membuat jumlah kanan/kiri seimbang?
+Empat siswa memberi contoh: P dorongan, Q tarikan, R bentuk bertahan, S bentuk pulih. Judul buku menyatakan bahwa keempat contoh hanya tentang tarikan. Berapa contoh tidak sesuai dengan judul itu?
 
-A. ya, satu kartu 1 ke kiri dan dua kartu 2 ke kanan
-B. ya, dua kartu 1 ke kiri dan satu kartu 2 ke kanan
-C. ya, tiga kartu 1 ke kiri
-D. tidak ada karena kanan selalu lebih besar pada setiap kemungkinan
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-**Kunci: C.** Selisih awal tiga ke kanan. Tiga tambahan satu ke kiri tepat menutup selisih. Jika ada kartu dua ke kanan, sisi kanan justru bertambah dan jumlah kartu kiri yang tersisa lebih sedikit, sehingga tidak memenuhi. Syarat tepat tiga tetap diperiksa bersama arah tiap kartu.
+**Kunci: C.** Hanya Q adalah tarikan. P, R, dan S membahas contoh lain, sehingga tiga tidak sesuai jika judul menyebut hanya tarikan.
 
-## 98. Sulit
+## 98. Sulit — ID 62636
 
-Empat hasil uji spons ditulis berdasarkan keadaan sebelum/saat/sesudah ditekan: P panjang 8/6/8, Q 8/6/6, R 8/8/8, S 8/5/7. Yang benar-benar menunjukkan pemendekan lalu pulih ke panjang awal, dan yang pulih hanya sebagian ialah ....
+P: bulat-pipih-bulat; Q: bulat-pipih-pipih; R: bulat-bulat-bulat; S: rata-lipat-lipat. Semua merupakan tiga panel bentuk benda. Kelompokkan seluruh contoh yang benar-benar berubah lalu pulih, serta seluruh contoh yang berubah lalu masih berbeda dari awal.
 
-A. Q pulih penuh, P pulih sebagian
-B. P dan R keduanya memendek lalu pulih penuh
-C. R pulih penuh, Q pulih sebagian
-D. P pulih penuh, S pulih sebagian
+- **A.** Pulih P dan R; masih berbeda Q dan S.
+- **B.** Pulih Q; masih berbeda P dan R.
+- **C.** Pulih R; masih berbeda P dan S.
+- **D.** Pulih P; masih berbeda Q dan S.
 
-**Kunci: D.** P mengalami delapan ke enam lalu kembali delapan. S delapan ke lima lalu kembali tujuh, jadi pulih sebagian tetapi belum awal. R tidak menunjukkan pemendekan, Q tidak menunjukkan pemulihan panjang setelah tekanan; kesamaan awal/akhir saja belum cukup tanpa membaca keadaan tengah.
+**Kunci: D.** P berubah lalu kembali. Q dan S masih berbentuk berbeda dari awal. R tidak memperlihatkan perubahan dalam ketiga panel, sehingga bukan contoh berubah lalu pulih.
 
-## 99. Sulit
+## 99. Sulit — ID 62638
 
-Dua mobil mainan hendak bertukar ujung pada jalur petak 0–6: A dari 0 ke 6, B dari 6 ke 0. Tiap petak hanya muat satu mobil dan mobil tidak dapat saling melewati pada garis itu. Ada satu tempat samping S yang terhubung hanya dengan petak 3, berjarak satu langkah. S mula-mula kosong. Jika tiap perpindahan satu ruas dihitung satu langkah, jumlah langkah kedua mobil paling sedikit ialah ....
+Empat gambar berlabel dorongan, dorongan, tarikan, perubahan bentuk. Dua gambar dipilih tanpa mengulang gambar yang sama. Berapa pasangan dengan label berbeda?
 
-A. 14 langkah
-B. 16 langkah
-C. 13 langkah
-D. 12 langkah
+- **A.** 5
+- **B.** 6
+- **C.** 4
+- **D.** 3
 
-**Kunci: A.** Tanpa singgah samping, keduanya tidak dapat saling melewati. Salah satu dapat menuju 3, masuk S, menunggu mobil lain lewat menuju ujungnya, lalu keluar S dan lanjut. Gerak mendatar total tetap enam ditambah enam, dengan dua langkah tambahan masuk/keluar S, jadi empat belas. Setidaknya dua langkah samping diperlukan; satu saja tidak mengembalikan mobil ke jalur tujuannya.
+**Kunci: A.** Enam pasangan berbeda dapat dibuat dari empat gambar. Hanya pasangan dua gambar dorongan yang berlabel sama. Tersisa lima pasangan.
 
-## 100. Sulit
+## 100. Sulit — ID 62640
 
-Dalam model dua panah berlawanan, kanan lebih besar 2 tanda daripada kiri. Masing-masing sisi berupa bilangan utuh sedikitnya 1 dan paling banyak 5 tanda. Banyak pasangan kanan/kiri yang masih mungkin serta batas kesimpulannya ialah ....
+Pada katalog, empat contoh masing-masing memiliki label berbeda: dorongan, tarikan, perubahan bentuk pulih, perubahan bentuk bertahan. P berlabel dorongan, Q tarikan, R perubahan bentuk pulih. S tertulis dorongan juga. Jika hanya label S yang keliru, perbaikannya ialah ...
 
-A. 2 pasangan; kanan pasti 4
-B. 4 pasangan; kanan pasti 5
-C. 1 pasangan; kanan pasti 3
-D. 3 pasangan; angka kanan belum pasti satu nilai
+- **A.** Perubahan bentuk pulih.
+- **B.** Tarikan.
+- **C.** Dorongan sudah benar.
+- **D.** Perubahan bentuk bertahan.
 
-**Kunci: D.** Pasangan yang memenuhi ialah 3/1,4/2,5/3. Ketiganya mempunyai selisih dua dan masing-masing angka di antara satu dan lima. Mengetahui selisih tidak langsung memberi besar tiap sisi secara tunggal; perlu informasi tambahan untuk memilih satu pasangan.
+**Kunci: D.** Tiga label pertama terpakai sekali. S harus menggunakan satu label tersisa, perubahan bentuk bertahan.

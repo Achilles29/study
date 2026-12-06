@@ -7,3 +7,11 @@
 5. [Asal butir](ASAL-BUTIR.json); [kurasi](KURASI.json); [bukti impor](import-receipt.json).
 6. Lampiran 0 gambar. Paket ini tidak memerlukan lampiran gambar.
 7. Kasus/testlet dan varian dinyatakan; bukan seluruh butir merupakan ide independen. Label sulit editorial belum dikalibrasi peserta olimpiade.
+
+
+<!-- shared-language-20261204-366 -->
+
+## Sinkronisasi ID bersama — tahap 366
+
+1. 21 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 79 baris lain tidak berubah pada tahap ini. Kumulatif 21 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-366.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

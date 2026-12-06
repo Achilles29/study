@@ -1,1113 +1,1203 @@
-# Kerajinan rupa dari bahan sekitar — kelas 4 SD
+# Kerajinan rupa dari bahan sekitar — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Potongan kertas, kain perca, dan daun kering ditata lalu direkatkan pada karton menjadi gambar kebun. Kegiatan itu menghasilkan ...
+## 1. Mudah — ID 34642
 
-A. lagu berirama
-B. rekaman suara
-C. percobaan bunyi
-D. kolase
+Potongan kertas, kain perca, dan daun yang sudah disiapkan guru disusun menjadi gambar kebun di atas karton. Potongan itu tetap menjadi bagian gambar. Karya tersebut disebut ...
 
-**Kunci: D.** Kolase dapat menggabungkan berbagai bahan yang ditempel pada alas menjadi gambar atau susunan rupa. Kegiatan yang dijelaskan mengolah bahan dan bentuk, bukan bunyi.
+- **A.** cetak daun tanpa tempelan
+- **B.** gosokan tekstur
+- **C.** gambar garis saja
+- **D.** kolase
 
-## 2. Mudah
+**Kunci: D.** Kolase menyusun dan merekatkan bahan pada suatu alas. Potongan yang digunakan tetap menjadi bagian karya.
 
-Untuk merekatkan potongan kertas pada alas, alat atau bahan yang paling langsung diperlukan ialah ...
+## 2. Mudah — ID 34644
 
-A. penggaris saja
-B. penghapus saja
-C. lem yang sesuai untuk kertas
-D. air minum
+Siswa hendak menempel bentuk daun dari kertas pada karton. Bahan yang berfungsi merekatkan kedua bagian adalah ...
 
-**Kunci: C.** Lem yang sesuai membantu menempelkan kertas pada alas. Penggaris atau penghapus memiliki kegunaan lain dan tidak merekatkan potongan.
+- **A.** krayon
+- **B.** penggaris
+- **C.** lem yang sesuai untuk kertas
+- **D.** pensil
 
-## 3. Mudah
+**Kunci: C.** Perekat menghubungkan potongan dengan alas. Pemilihan lem dan cara pakainya mengikuti petunjuk bahan serta arahan guru.
 
-Dalam kolase, karton tempat semua potongan ditempel berfungsi sebagai ...
+## 3. Mudah — ID 34646
 
-A. wadah tinta
-B. sumber bunyi
-C. alas karya
-D. gunting cadangan
+Dalam kolase, potongan bunga dan daun disusun pada satu lembar karton. Apa fungsi karton?
 
-**Kunci: C.** Alas menopang susunan bahan yang direkatkan. Bahan itu perlu cukup sesuai dengan berat serta cara kerja yang dipakai.
+- **A.** Cap yang memindahkan warna
+- **B.** Warna utama setiap motif
+- **C.** Alas yang menopang susunan potongan
+- **D.** Pola untuk mengukur panjang saja
 
-## 4. Mudah
+**Kunci: C.** Alas menjadi bidang tempat bahan disusun dan direkatkan. Kelayakan alas disesuaikan dengan karya.
 
-Kain perca adalah contoh bahan yang dapat dimanfaatkan untuk kolase. Yang dimaksud perca ialah ...
+## 4. Mudah — ID 34648
 
-A. alat pemotong kertas
-B. air bekas mencuci kain
-C. potongan sisa kain
-D. gambar semua jenis kain
+Di meja seni terdapat sisa potongan kain bersih yang telah dipilih guru. Bahan tersebut biasa disebut ...
 
-**Kunci: C.** Perca merupakan potongan sisa kain. Jika bersih dan sesuai kebutuhan, potongan itu dapat diolah menjadi bagian karya.
+- **A.** karton bergelombang
+- **B.** kertas warna
+- **C.** kain perca
+- **D.** pita plastik
 
-## 5. Mudah
+**Kunci: C.** Perca adalah potongan kain sisa yang dapat dimanfaatkan kembali jika sesuai dengan kebutuhan karya.
 
-Sebelum semua potongan direkatkan, Nisa menyusunnya tanpa lem di atas alas. Tujuannya yang paling masuk akal ialah ...
+## 5. Mudah — ID 34650
 
-A. mengubah kertas menjadi tinta
-B. mencoba letak dan hubungan bentuk
-C. membuat lem lebih mahal
-D. menghilangkan seluruh bahan
+Nisa membuat beberapa susunan potongan di atas alas sebelum menggunakan lem. Apa manfaat langkah itu?
 
-**Kunci: B.** Susunan sementara memudahkan mencoba komposisi dan memindahkan potongan sebelum merekatkannya. Pilihan ini membantu perencanaan karya.
+- **A.** Mengubah warna seluruh bahan secara otomatis
+- **B.** Membandingkan letak dan hubungan bentuk sebelum menetapkan susunan
+- **C.** Menetapkan semua potongan tidak boleh dipindah lagi
+- **D.** Menambah ketebalan kertas tanpa bahan baru
 
-## 6. Mudah
+**Kunci: B.** Susunan sementara memberi kesempatan menilai komposisi dan memperbaiki letak sebelum potongan direkatkan.
 
-Bahan mana berasal dari tumbuhan dan dapat menjadi bagian kolase setelah dipilih serta disiapkan dengan tepat?
+## 6. Mudah — ID 34652
 
-A. daun gugur
-B. lembar aluminium
-C. kain dari serat plastik
-D. potongan kantong plastik
+Dari empat bahan yang telah dipilih untuk kelas, mana berasal langsung dari bagian tumbuhan?
 
-**Kunci: A.** Daun merupakan bagian tumbuhan. Kesesuaian dan kebersihannya tetap perlu diperiksa sebelum dipakai; tidak setiap benda yang ditemukan langsung digunakan.
+- **A.** Daun kering yang disiapkan guru
+- **B.** Lembar aluminium
+- **C.** Potongan plastik
+- **D.** Kertas logam berlapis
 
-## 7. Mudah
+**Kunci: A.** Daun merupakan bagian tumbuhan. Bahan alami harus layak dan bersih sebelum digunakan untuk kegiatan kelas.
 
-Permukaan kain berbulu terasa berbeda dari kertas licin. Perbedaan rasa permukaan itu disebut ...
+## 7. Mudah — ID 34654
 
-A. tempo
-B. tekstur
-C. nada
-D. ejaan
+Kain perca berbulu terasa berbeda dari kertas licin. Unsur rupa yang membahas sifat permukaan itu adalah ...
 
-**Kunci: B.** Tekstur membahas sifat permukaan yang dapat diamati atau dirasakan. Bahan kolase memungkinkan eksplorasi tekstur nyata pada karya.
+- **A.** warna
+- **B.** tekstur
+- **C.** proporsi
+- **D.** kontur
 
-## 8. Mudah
+**Kunci: B.** Tekstur menunjukkan karakter permukaan yang dapat terlihat atau terasa. Kolase dapat memanfaatkan variasi tekstur bahan.
 
-Daun diberi cat tipis pada permukaannya lalu ditekan pada kertas. Bentuk daun tertinggal saat daun diangkat. Teknik ini merupakan ...
+## 8. Mudah — ID 34656
 
-A. cetak dengan daun
-B. menempel daun memakai lem
-C. menggunting karton
-D. melipat kertas menjadi kotak
 
-**Kunci: A.** Pada contoh ini cat dari daun berpindah ke kertas. Daunnya diangkat kembali, berbeda dari kolase yang mempertahankan bahan tempelan sebagai bagian karya.
 
-## 9. Mudah
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-008-v1.png)
 
-Agar tidak mengganggu teman, gunting yang sedang tidak dipakai sebaiknya ...
+ Guru memperlihatkan daun yang dipakai sebagai alat pembawa warna. Daun kemudian diangkat, dan hanya jejak bentuknya tertinggal pada kertas. Teknik itu disebut ...
 
-A. dilempar kepada teman yang meminta
-B. diayunkan saat bercerita
-C. dimasukkan ke tumpukan potongan tanpa dilihat
-D. diletakkan tertutup di tempat alat
+- **A.** cetak daun
+- **B.** kolase daun permanen
+- **C.** lipatan kertas
+- **D.** gambar tanpa alat cetak
 
-**Kunci: D.** Menutup dan meletakkan alat di tempat yang ditentukan menjaga area kerja. Penggunaan alat mengikuti arahan guru serta bantuan yang diperlukan.
+**Kunci: A.** Warna berpindah dari permukaan daun ke kertas. Karena daun diangkat, bahan daunnya tidak menjadi tempelan karya.
 
-## 10. Mudah
+## 9. Mudah — ID 34658
 
-Kolase ikan memakai sobekan kertas kecil untuk sisik. Cara membuat potongan itu tanpa gunting ialah ...
+Setelah guru menyatakan tahap pemakaian alat selesai, di mana alat yang belum diperlukan disimpan?
 
-A. mencampur kertas dengan tinta saja
-B. menggambar nomor pada meja
-C. menyobek kertas dengan tangan
-D. mengganti kertas dengan suara
+- **A.** Di tengah susunan kolase yang belum selesai
+- **B.** Di atas potongan yang akan dipajang
+- **C.** Bercampur dengan seluruh sisa bahan
+- **D.** Di tempat alat yang disediakan sesuai arahan guru
 
-**Kunci: C.** Kertas dapat disobek untuk mendapatkan potongan dengan tepi beragam. Bentuk sobekan lalu dipilih dan disusun sesuai rancangan.
+**Kunci: D.** Menyimpan alat pada tempatnya menjaga meja kerja tertib dan membantu guru memeriksa kelengkapan serta kelayakan.
 
-## 11. Mudah
+## 10. Mudah — ID 34660
 
-Saat mencetak, kertas penampung jejak diletakkan rata. Hal yang dicari terutama ialah ...
+Dewa ingin membuat bentuk sisik dengan tepi alami dari kertas bersih. Ia menggunakan potongan yang sudah disobek. Ciri apa yang dihasilkan dari cara itu?
 
-A. nama motif yang berubah sendiri
-B. semua gambar menjadi tiga dimensi
-C. warna baru tanpa bahan warna
-D. bidang kerja yang tidak mudah bergeser atau berkerut
+- **A.** Setiap potongan pasti menjadi lingkaran sempurna.
+- **B.** Warna kertas berubah secara otomatis.
+- **C.** Tepi potongan dapat bervariasi dan tidak selalu lurus.
+- **D.** Potongan menjadi tinta tanpa bahan warna.
 
-**Kunci: D.** Bidang rata membantu kontak dan pengaturan letak saat membuat jejak. Ia tidak dengan sendirinya mengubah nama, menciptakan warna, atau menambah volume karya.
+**Kunci: C.** Sobekan menghasilkan bentuk tepi beraneka. Pemilihan dan pengaturan tepinya dapat menjadi bagian rancangan kolase.
 
-## 12. Mudah
+## 11. Mudah — ID 34662
 
-Pada cetak dengan spons, bagian spons yang diberi warna menyentuh kertas. Yang berpindah ke kertas terutama ...
+Guru menyiapkan lembar hasil cetak pada bidang kerja yang rata. Apa manfaat kondisi tersebut?
 
-A. nama pembuat spons
-B. bahan warna pada permukaan spons
-C. bunyi saat spons ditekan
-D. seluruh spons sebagai tempelan tetap
+- **A.** Mengubah seluruh gambar menjadi benda tiga dimensi
+- **B.** Menentukan nama motif secara otomatis
+- **C.** Menambah jenis warna tanpa bahan baru
+- **D.** Menjaga media lebih mudah ditempatkan dan tidak berkerut tanpa sengaja
 
-**Kunci: B.** Jejak terjadi ketika warna pada alat berpindah ke media. Spons dapat diangkat dan dipakai lagi sesuai proses, bukan harus direkatkan sebagai bagian kolase.
+**Kunci: D.** Alas rata membantu mengatur posisi media dan mengurangi gangguan pada hasil cetak.
 
-## 13. Mudah
+## 12. Mudah — ID 34664
 
-Sebuah potongan majalah menutupi seluruh jendela rumah pada kolase. Jika jendelanya ingin terlihat, letak potongan itu perlu ...
+Dalam contoh cetak dengan spons, spons diangkat setelah menyentuh kertas. Apa yang menjadi bagian gambar pada hasil tersebut?
 
-A. diubah agar tidak menutup jendela
-B. diberi nama jendela pada belakang alas saja
-C. ditambah lem sampai semakin menutup
-D. dipertahankan sambil menutupnya dengan potongan lain
+- **A.** Seluruh spons yang melekat sebagai tempelan
+- **B.** Jejak warna dari bidang kontak spons
+- **C.** Nama pembuat spons
+- **D.** Bentuk wadah penyimpanannya
 
-**Kunci: A.** Masalahnya ialah letak yang menutupi bentuk penting. Memindahkan potongan sebelum direkatkan atau merevisi susunan dapat membuka kembali jendela.
+**Kunci: B.** Cetak memindahkan warna atau membentuk jejak pada media. Spons dapat diangkat, berbeda dari tempelan kolase.
 
-## 14. Mudah
+## 13. Mudah — ID 34666
 
-Rani ingin menyimpan potongan merah dan biru agar mudah dipilih. Tindakan yang membantu ialah ...
+Pada rancangan kolase rumah, satu potongan majalah menutup jendela. Jendela harus tetap terlihat. Apa revisi susunannya?
 
-A. menyembunyikan semua potongan di bawah alas
-B. memisahkannya dalam wadah berlabel
-C. membuang semua potongan kecil tanpa memeriksa
-D. mencampur dengan lem sebelum merancang
+- **A.** Geser potongan penutup menjauhi jendela.
+- **B.** Tambahkan potongan lain di atas jendela.
+- **C.** Perbesar potongan penutup.
+- **D.** Ubah judul tanpa meninjau letak potongan.
 
-**Kunci: B.** Pemilahan berdasarkan ciri yang dibutuhkan membantu memilih bahan. Ukuran potongan yang kecil belum tentu membuatnya tidak berguna.
+**Kunci: A.** Masalah berada pada tumpang tindih. Perubahan letak potongan penutup membantu jendela tampak kembali.
 
-## 15. Mudah
+## 14. Mudah — ID 34668
 
-Pada teknik gosok, daun berurat diletakkan di bawah kertas tipis, kemudian krayon digosokkan di atas kertas. Jejak terutama membantu memperlihatkan ...
+Rani menyiapkan potongan merah dan biru untuk beberapa bentuk kolase. Bagaimana ia dapat membuat pemilihan bahan berikutnya lebih mudah?
 
-A. pola urat atau bagian menonjol di bawah kertas
-B. umur pasti pohon
-C. nama latin daun secara otomatis
-D. semua warna asli daun
+- **A.** Gabungkan semua potongan dengan lem sebelum merancang.
+- **B.** Pisahkan bahan sesuai warna dalam wadah berlabel.
+- **C.** Tumpuk semua warna tanpa tanda di bawah alas.
+- **D.** Buang setiap potongan kecil tanpa memeriksa kebutuhan.
 
-**Kunci: A.** Gosokan dapat menampakkan pola permukaan menonjol. Hasil itu tidak secara otomatis memuat nama, warna asli, atau umur sumbernya.
+**Kunci: B.** Pemilahan sederhana membantu mengenali dan memilih bahan menurut rancangan serta menjaga area kerja tetap rapi.
 
-## 16. Mudah
+## 15. Mudah — ID 34670
 
-Ketika lem pada kolase belum mengering, karya perlu dipindahkan sesuai petunjuk guru dengan ...
 
-A. melipat semua bagian yang masih basah
-B. menarik setiap tempelan bergantian
-C. menopang alasnya agar susunan tidak mudah berubah
-D. menggesek permukaannya dengan potongan lain
 
-**Kunci: C.** Menopang alas membantu menjaga susunan. Cara menunggu atau memindah mengikuti bahan dan lem yang dipakai, bukan menarik bagian tempelan.
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-015-v1.png)
 
-## 17. Mudah
+ Guru memperlihatkan contoh gosokan: daun berurat berada di bawah kertas, dan hasil pada kertas menampilkan urat. Ciri apa yang terutama diperlihatkan?
 
-Sebuah kolase memiliki batang pohon dari kertas cokelat dan tajuk dari kain hijau. Bagian mana menggunakan kain?
+- **A.** Pola bagian permukaan daun yang menonjol
+- **B.** Warna asli daun secara lengkap
+- **C.** Nama jenis pohon secara pasti
+- **D.** Umur daun sejak tumbuh
 
-A. batang pohon
-B. seluruh alas secara pasti
-C. tajuk pohon
-D. semua bagian berwarna cokelat
+**Kunci: A.** Teknik gosok dapat menghasilkan pola visual dari tekstur yang berada di bawah kertas. Jejak tidak mengungkap semua informasi tentang daun.
 
-**Kunci: C.** Keterangan menyebut kain hijau dipakai pada tajuk, sedangkan batang memakai kertas. Warna dan jenis bahan dibaca bersama pada contoh ini.
+## 16. Mudah — ID 34672
 
-## 18. Mudah
+Kolase masih dalam proses pengeringan. Guru meminta karya tetap berada pada alas datarnya sampai aman dipindahkan. Mengapa?
 
-Setelah selesai bekerja, potongan yang masih bersih dan dapat dipakai sebaiknya ...
+- **A.** Agar warna setiap potongan menjadi sama.
+- **B.** Agar seluruh karya berubah menjadi alat cetak.
+- **C.** Agar susunan potongan tidak berubah sebelum perekat siap.
+- **D.** Agar tepi potongan harus menghilang.
 
-A. disebar di jalur berjalan
-B. selalu dibuang bersama sampah basah
-C. dikumpulkan untuk kemungkinan karya berikutnya
-D. langsung dicampur semua dengan lem
+**Kunci: C.** Perekat yang belum siap dapat membuat potongan bergeser. Penanganan karya mengikuti petunjuk bahan dan arahan guru.
 
-**Kunci: C.** Memilah sisa yang berguna mendukung pemakaian kembali. Bahan tetap perlu disimpan rapi dan dipilih lagi sesuai kebutuhan karya selanjutnya.
+## 17. Mudah — ID 34674
 
-## 19. Mudah
 
-Sebuah cap bunga dipakai berulang pada beberapa kertas. Hal yang dapat diulang dengan bantuan cap ialah ...
 
-A. bentuk dasar jejak bunga
-B. nama pemilik tiap kertas
-C. usia semua hasil cetak
-D. ketebalan semua alas tanpa pilihan
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-017-v1.png)
 
-**Kunci: A.** Alat cetak membantu mengulang bentuk dasar. Banyak warna, tekanan, letak, dan keadaan alat tetap dapat menyebabkan variasi hasil.
+ Catatan karya menyatakan batang pohon dibuat dari kertas cokelat, sedangkan tajuk dari kain hijau. Bagian yang memakai kain adalah ...
 
-## 20. Mudah
+- **A.** batang pohon
+- **B.** alas karton seluruhnya
+- **C.** tajuk pohon
+- **D.** bagian bingkai
 
-Karton berlubang segitiga diletakkan di atas kertas, lalu warna dioleskan melalui lubangnya. Setelah karton diangkat, bagian yang terutama berwarna berbentuk ...
+**Kunci: C.** Legenda bahan memberi informasi bagian yang memakai kain. Tajuk merupakan kumpulan daun pada bagian atas pohon yang digambarkan.
 
-A. segitiga sesuai bukaan
-B. segi lima karena memakai kuas
-C. seluruh ukuran karton tanpa kecuali
-D. lingkaran karena karton diangkat
+## 18. Mudah — ID 34676
 
-**Kunci: A.** Dalam teknik yang dijelaskan, warna melewati bukaan segitiga. Bagian tertutup karton terlindung selama warna tidak merembes atau melewati batas.
+Sesudah kegiatan, beberapa potongan bersih belum terpakai. Apa yang sebaiknya dilakukan kelompok?
 
-## 21. Mudah
+- **A.** Tempel semua sisa di atas judul walaupun tidak sesuai.
+- **B.** Gabungkan seluruh sisa tanpa membedakan keadaan bahan.
+- **C.** Pilah dan simpan sisa yang masih sesuai untuk kegiatan berikutnya.
+- **D.** Buang semua potongan karena tidak boleh ada sisa karya.
 
-Saat membuat kolase, bahan yang ujungnya tajam ditemukan di antara potongan. Tindakan yang tepat ialah ...
+**Kunci: C.** Pemilahan sisa yang layak mendukung penggunaan kembali. Bahan tetap diperiksa dan disimpan menurut arahan guru.
 
-A. sembunyikan di balik karya tanpa memberi tahu
-B. letakkan di kursi teman agar tidak hilang
-C. tempelkan tanpa memeriksa karena warnanya sesuai
-D. hentikan pemakaiannya dan minta guru membantu memilih bahan pengganti
+## 19. Mudah — ID 34678
 
-**Kunci: D.** Pemilihan bahan mempertimbangkan cara kerja yang sesuai bagi siswa. Guru membantu menangani benda yang tidak cocok dipakai; warna yang menarik tidak cukup menjadi alasan memakai ujung tajam.
+Satu cap berbentuk bunga digunakan untuk beberapa cetakan. Ciri mana dapat diulang dengan bantuan cap yang sama?
 
-## 22. Mudah
+- **A.** Bentuk dasar jejak bunga
+- **B.** Nama pemilik setiap lembar
+- **C.** Waktu pembuatan seluruh bahan
+- **D.** Ketebalan semua alas secara otomatis
 
-Bagian depan kolase memperlihatkan bahan tempelan, sedangkan di belakang ditulis nama pembuat. Nama itu berfungsi sebagai ...
+**Kunci: A.** Cap berfungsi mengulang bentuk dasar. Warna, letak dan kondisi cetak dapat membuat hasil tiap jejak berbeda.
 
-A. bukti semua bahannya mahal
-B. pengganti lem
-C. bentuk cap baru
-D. identitas pembuat karya
+## 20. Mudah — ID 34680
 
-**Kunci: D.** Nama membantu mengenali pembuat. Ia tidak menjelaskan harga seluruh bahan dan tidak menjalankan fungsi perekat atau alat cetak.
 
-## 23. Mudah
 
-Untuk gambar ombak, Dewa memilih sobekan kertas dengan tepi tidak rata. Pilihan tersebut ...
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-020-v1.png)
 
-A. dapat menjadi cara mengolah kesan bentuk ombak
-B. mengubah kertas menjadi air sungguhan
-C. membuktikan semua kolase harus disobek
-D. selalu membuat karya salah
+ Model stensil memiliki bukaan segitiga. Dalam diagram, warna hanya mengenai daerah kertas yang terbuka, tanpa rembesan. Bentuk wilayah berwarna setelah penutup diangkat adalah ...
 
-**Kunci: A.** Tepi sobekan dapat dipakai secara sengaja sebagai bagian tampilan. Tidak ada satu cara memotong yang wajib untuk semua kolase.
+- **A.** segitiga
+- **B.** lingkaran
+- **C.** persegi
+- **D.** seluruh persegi panjang penutup
 
-## 24. Mudah
+**Kunci: A.** Bukaan segitiga mengizinkan warna mengenai daerah segitiga saja. Bagian di bawah penutup lainnya terlindung dalam model.
 
-Sebelum memakai cap pada karya utama, satu jejak dibuat pada kertas percobaan. Hal yang dapat diperiksa ialah ...
+## 21. Mudah — ID 34682
 
-A. nama semua teman di kelas
-B. harga semua karya pameran
-C. banyak warna dan kejelasan jejak
-D. umur pasti alat
+Saat memilah bahan, seorang siswa menemukan potongan yang tidak layak digunakan karena ujungnya tajam. Apa yang dilakukan?
 
-**Kunci: C.** Jejak percobaan membantu memeriksa keadaan proses, termasuk banyak warna dan kontak cap. Informasi seperti umur atau harga tidak muncul otomatis pada jejak itu.
+- **A.** Gunakan bahan itu karena warnanya sesuai.
+- **B.** Campurkan dengan bahan lain agar tidak diketahui.
+- **C.** Anggap semua bahan bekas selalu layak tanpa pemeriksaan.
+- **D.** Jangan gunakan potongan itu; beri tahu guru dan pilih bahan pengganti yang layak.
 
-## 25. Mudah
+**Kunci: D.** Kelayakan bahan lebih penting daripada kecocokan warna. Guru membantu menentukan pengganti yang aman untuk kegiatan kelas.
 
-Jika potongan kain ditempel pada kertas dan tetap menjadi bagian gambar, proses itu lebih dekat dengan ...
+## 22. Mudah — ID 34684
 
-A. cetak yang kainnya langsung diangkat setelah warna berpindah
-B. kolase
-C. rekaman suara
-D. gosokan tanpa bahan tempelan
+Label pada punggung kolase memuat nama pembuat dan judul sesuai kesepakatan kelas. Fungsi label itu ialah ...
 
-**Kunci: B.** Bahan kain pada contoh direkatkan dan dipertahankan pada karya. Ini membedakannya dari alat yang hanya dipakai memindahkan warna lalu diangkat.
+- **A.** menjadi perekat tambahan pada seluruh potongan
+- **B.** menunjukkan semua bahan mahal
+- **C.** mengulang bentuk cap di depan karya
+- **D.** memberi identitas karya dan pembuatnya
 
-## 26. Mudah
+**Kunci: D.** Label membantu mengenali karya. Informasi proses, jumlah bahan atau harga perlu catatan tersendiri.
 
-Bagian karton yang tidak ingin terkena cat ditutup kertas pelindung. Fungsi penutup itu ialah ...
+## 23. Mudah — ID 34686
 
-A. menghilangkan kebutuhan membersihkan alat
-B. mengubah semua cat menjadi lem
-C. menghalangi cat mencapai bagian yang ditutup
-D. membuat alas pasti berlubang
+Untuk menggambarkan ombak, Dewa memilih sobekan kertas dengan tepi bergelombang. Mengapa pilihan itu dapat sesuai?
 
-**Kunci: C.** Penutup membantu melindungi bagian tertentu dari warna selama proses. Efektivitasnya tetap bergantung pada penempatan dan cara mengoleskan warna.
+- **A.** Karakter tepi sobekan dapat mendukung kesan bentuk ombak.
+- **B.** Sobekan membuat kertas berubah menjadi air nyata.
+- **C.** Semua kolase ombak wajib memakai tepi yang sama.
+- **D.** Karya dengan sobekan tidak termasuk seni rupa.
 
-## 27. Mudah
+**Kunci: A.** Tepi bahan dapat dipilih untuk mendukung gagasan visual. Pilihan itu tidak menjadi aturan untuk setiap karya.
 
-Untuk menggambar cerita kebun dengan tempelan, siswa memilih beberapa bentuk pohon, bunga, dan kupu-kupu. Ketiga bentuk itu terutama mendukung ...
+## 24. Mudah — ID 34688
 
-A. urutan nada lagu
-B. tema kebun
-C. ukuran sepatu pembuat
-D. penentuan jam pulang
+Sebelum menggunakan satu bentuk cap pada rancangan utama, guru menyediakan contoh hasil pada kertas uji. Apa yang dapat diperiksa dari contoh itu?
 
-**Kunci: B.** Pilihan bentuk berkaitan dengan isi cerita visual. Hubungan antarbagian kemudian diatur untuk menyampaikan gagasan kebun.
+- **A.** Harga seluruh karya pameran
+- **B.** Nama semua orang yang melihat jejak
+- **C.** Kejelasan bentuk serta sebaran warna pada jejak
+- **D.** Usia alat hanya dari warna
 
-## 28. Mudah
+**Kunci: C.** Contoh kecil membantu menilai tampilan jejak sebelum menentukan penggunaannya dalam karya utama.
 
-Bila cap bergeser ketika masih menyentuh kertas, salah satu akibat yang mungkin tampak ialah ...
+## 25. Mudah — ID 34690
 
-A. jejak menjadi berbayang atau melebar
-B. nama motif pasti berganti
-C. semua warna pasti hilang
-D. kertas pasti menjadi lebih tebal
+Potongan kain tetap melekat pada gambar sebagai kelopak bunga setelah karya selesai. Teknik yang digunakan pada kelopak adalah ...
 
-**Kunci: A.** Gerakan saat kontak dapat menyeret warna dan membentuk jejak tambahan. Akibat khusus tetap bergantung pada alat serta bahan yang dipakai.
+- **A.** cetak daun yang alatnya diangkat
+- **B.** kolase
+- **C.** gosokan tekstur tanpa tempelan
+- **D.** menggambar dengan krayon saja
 
-## 29. Mudah
+**Kunci: B.** Kelopak memakai bahan yang direkatkan dan tetap menjadi bagian karya, sehingga sesuai teknik kolase.
 
-Seorang siswa ingin membuat titik dari ujung spons bundar. Ujung mana yang dicelupkan tipis pada warna lalu disentuhkan ke kertas?
+## 26. Mudah — ID 34692
 
-A. bagian karton yang tidak tersentuh spons
-B. label nama pada wadah penyimpanan
-C. ujung bundar yang akan menjadi bidang kontak
-D. tangan teman yang memegang alas
+Pada diagram cetak, satu daerah ditutup kertas pelindung. Warna hanya mencapai bagian terbuka menurut model. Apa fungsi kertas pelindung?
 
-**Kunci: C.** Bentuk jejak mengikuti bidang alat yang membawa warna dan menyentuh kertas. Bagian yang tidak digunakan untuk kontak tidak menghasilkan titik pada proses ini.
+- **A.** Membuat seluruh alas berlubang
+- **B.** Mengubah cat menjadi lem
+- **C.** Menjaga daerah yang tertutup agar tidak terkena warna
+- **D.** Memindahkan semua warna ke bagian tertutup
 
-## 30. Mudah
+**Kunci: C.** Penutup membatasi jangkauan warna. Hasil aktual bergantung pada bahan dan cara kerja yang diarahkan guru.
 
-Sebuah karya memakai hasil cetak daun sebagai dasar, lalu diberi tempelan kertas berbentuk burung. Penjelasan yang sesuai ialah ...
+## 27. Mudah — ID 34694
 
-A. tidak boleh disebut karya karena memakai dua cara
-B. tidak ada teknik cetak karena ada tempelan
-C. semua bagian dibuat dengan melipat saja
-D. karya menggabungkan teknik cetak dan kolase
+Kelompok memilih potongan berbentuk pohon, bunga, dan kupu-kupu. Tema gambar mana paling langsung didukung oleh tiga bentuk tersebut?
 
-**Kunci: D.** Cara membuat beberapa bagian dapat berbeda dalam satu karya. Jejak daun dan burung tempelan mendukung penjelasan gabungan teknik.
+- **A.** Dasar laut
+- **B.** Kebun
+- **C.** Stasiun kereta api
+- **D.** Langit malam tanpa tumbuhan
 
-## 31. Sedang
+**Kunci: B.** Ketiga bentuk berkaitan dengan kebun. Komposisi dapat mengatur hubungan bentuk untuk menyampaikan tema itu.
 
-Potongan kapas putih akan dipakai sebagai awan dan kertas biru sebagai langit. Agar kapas tidak tertutup seluruhnya oleh langit, urutan sederhana yang sesuai ialah ...
+## 28. Mudah — ID 34696
 
-A. campur kapas ke dalam lem lalu simpan tanpa ditempel
-B. pasang kertas biru di belakang papan tanpa membuat awan
-C. pasang latar biru dahulu, lalu kapas pada bagian awan
-D. tempel kapas dahulu lalu tutup semuanya dengan kertas biru utuh
+Pada satu contoh, posisi cap berubah ketika masih bersentuhan dengan lembar hasil. Apa akibat visual yang mungkin muncul menurut catatan itu?
 
-**Kunci: C.** Latar dapat ditempel lebih dulu, lalu kapas di atasnya agar tetap terlihat. Menutup seluruh kapas dengan lembar biru menghilangkan tampilan awan yang dimaksud.
+- **A.** Jejak tampak melebar atau memiliki bayangan tambahan.
+- **B.** Jumlah halaman buku bertambah.
+- **C.** Motif otomatis berubah nama daerah.
+- **D.** Bahan alas berubah menjadi kain.
 
-## 32. Sedang
+**Kunci: A.** Pergeseran saat warna berpindah dapat memperluas atau menggandakan sebagian jejak. Hasil bergantung pada keadaan bahan dan proses.
 
-Dua karya sama-sama berbentuk daun. Pada P, daun asli tetap melekat pada alas; pada Q, daun diangkat dan hanya jejak catnya tertinggal. Perbedaan yang tepat ialah ...
+## 29. Mudah — ID 34698
 
-A. P memakai tempelan bahan, Q memakai pemindahan warna melalui cetak
-B. P pasti cetak dan Q pasti kolase
-C. keduanya hanya berbeda nama pembuat
-D. keduanya pasti memakai daun sebagai tempelan yang sama
+Guru menunjukkan dua contoh spons: permukaan P berbentuk bulat, Q berbentuk persegi. Model cetak mengikuti bentuk bidang kontak. Untuk mendapatkan jejak lingkaran, contoh yang sesuai adalah ...
 
-**Kunci: A.** Yang diperiksa ialah apa yang dipertahankan pada hasil. Bahan daun sendiri menjadi bagian P, sedangkan Q menyimpan jejak warna setelah alat daun diangkat.
+- **A.** Q
+- **B.** P dan Q selalu berbentuk lingkaran
+- **C.** P
+- **D.** Tidak ada karena spons tidak bisa meninggalkan jejak
 
-## 33. Sedang
+**Kunci: C.** Bidang kontak bulat dapat menghasilkan jejak berbentuk lingkaran pada model, berbeda dari bidang kontak persegi.
 
-Alas kertas tipis melengkung setelah diberi banyak lem cair. Perbaikan percobaan yang paling langsung berkaitan dengan masalah itu ialah ...
+## 30. Mudah — ID 34700
 
-A. tambah beban tempelan tanpa memeriksa alas
-B. ubah judul karya tetapi ulangi cara melekatkan yang sama
-C. coba lapisan lem lebih tipis pada bahan yang sama, mengikuti petunjuk pemakaian
-D. tambahkan lem lebih banyak pada seluruh permukaan tanpa uji
+Karya menampilkan jejak daun yang tercetak pada dasar, kemudian bentuk burung dari potongan kertas yang tetap melekat. Teknik apa yang digunakan?
 
-**Kunci: C.** Jumlah cairan dan kesesuaian bahan perlu diuji terhadap lengkungan pada kondisi tersebut. Satu percobaan membantu memeriksa kemungkinan, bukan menjamin semua jenis lem memberi hasil sama.
+- **A.** Cetak saja
+- **B.** Kolase saja tanpa cetak
+- **C.** Lipatan saja
+- **D.** Cetak dan kolase
 
-## 34. Sedang
+**Kunci: D.** Jejak daun berasal dari teknik cetak. Burung berasal dari bahan tempelan. Keduanya dapat digunakan bersama dalam satu karya.
+
+## 31. Sedang — ID 34702
+
+Pada rancangan kolase langit, awan dari kapas harus terlihat di atas kertas biru yang menjadi latar. Urutan lapisan mana memenuhi sasaran?
+
+- **A.** Kapas terlebih dahulu, tutup seluruhnya dengan kertas biru utuh.
+- **B.** Kertas biru ditempatkan di luar bidang tanpa awan.
+- **C.** Kertas biru terlebih dahulu, kapas pada bagian awan di depannya.
+- **D.** Kapas dan biru ditempatkan di belakang alas yang tidak tembus.
+
+**Kunci: C.** Meletakkan latar di belakang dan awan di depan menjaga awan tetap terlihat. Lapisan biru yang menutup semua awan akan menghilangkan tampilannya.
+
+## 32. Sedang — ID 34704
+
+
+
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-032-v1.png)
+
+ Karya P memakai daun yang tetap menempel pada alas. Karya Q hanya menyimpan jejak warna daun, karena daun diangkat kembali. Apa perbedaannya?
+
+- **A.** P memakai teknik kolase; Q memakai teknik cetak.
+- **B.** P dan Q keduanya hanya cetak tanpa tempelan.
+- **C.** P memakai cetak; Q menahan daun sebagai kolase.
+- **D.** P dan Q sama-sama memakai daun asli yang melekat.
+
+**Kunci: A.** Pada P bahan daun menjadi bagian karya. Pada Q bahan warna pada permukaan daun dipindahkan menjadi jejak dan alat pembawa warna diangkat.
+
+## 33. Sedang — ID 34706
+
+Guru menunjukkan dua contoh karton dengan bahan sama. Sampel P melengkung setelah diberi perekat cair berlebih; Q dengan cara aplikasi sesuai petunjuk bahan tetap rata. Simpulan yang paling tepat ialah ...
+
+- **A.** P membuktikan semua karton tidak dapat dipakai untuk kolase.
+- **B.** Q membuktikan setiap jenis lem selalu tepat di semua bahan.
+- **C.** Jumlah dan cara aplikasi perekat mungkin memengaruhi bentuk alas pada contoh ini.
+- **D.** Melengkungnya P pasti ditentukan judul karya.
+
+**Kunci: C.** Catatan menunjukkan perbedaan kondisi aplikasi diikuti perbedaan bentuk alas. Ini bukti kasus tertentu, bukan aturan universal setiap perekat.
+
+## 34. Sedang — ID 34708
 
 Satu bidang ikan memerlukan delapan potongan sisik. Lima sudah ditempel dan dua potongan yang sesuai masih tersedia. Agar lengkap, berapa potongan tambahan yang perlu dibuat?
 
-A. 1 potongan
-B. 3 potongan
-C. 5 potongan
-D. 2 potongan
+- **A.** 1 potongan
+- **B.** 3 potongan
+- **C.** 5 potongan
+- **D.** 2 potongan
 
 **Kunci: A.** Sisa kebutuhan setelah lima ditempel ialah tiga. Dua sudah tersedia, sehingga perlu membuat satu lagi. Bahan yang sudah disiapkan ikut dihitung tanpa disamakan dengan yang sudah menempel.
 
-## 35. Sedang
+## 35. Sedang — ID 34710
 
-Dalam cetak stensil berlubang, warna dioleskan melalui bukaan. Apa yang perlu dijaga agar batas bentuk tetap cukup jelas?
+Pada dua contoh stensil, jejak P mengikuti batas bukaan sedangkan Q melebar akibat penutup bergeser. Unsur apa yang perlu diperiksa pada model proses?
 
-A. kertas hasil selalu ditarik saat kuas menyentuhnya
-B. stensil tidak bergeser dan warna tidak mengalir berlebihan ke bawah penutup
-C. stensil terus digeser saat warna masih basah
-D. seluruh bukaan ditutup sebelum dioles
+- **A.** Jumlah nama pembuat karya
+- **B.** Ketepatan posisi penutup dan batas daerah yang diberi warna
+- **C.** Warna judul pada sampul
+- **D.** Jumlah alat yang sudah disimpan
 
-**Kunci: B.** Letak penutup dan pengendalian warna membantu menjaga batas bukaan. Cara kerja mengikuti bahan dan alat, tetapi pergeseran atau rembesan dapat mengubah bentuk jejak.
+**Kunci: B.** Ketepatan posisi penutup membantu membatasi daerah warna. Perpindahan penutup dapat menyebabkan bentuk jejak melebar.
 
-## 36. Sedang
+## 36. Sedang — ID 34712
 
-Daun dengan urat menonjol dipakai pada teknik gosok. Kertas A terlalu tebal sehingga pola sulit muncul; kertas B lebih tipis dan pola tampak pada percobaan. Keputusan yang sesuai untuk percobaan lanjutan ialah ...
+Guru memperlihatkan dua hasil gosokan dari permukaan daun yang sama. Kertas P yang tebal memperlihatkan pola samar, Q yang lebih tipis memperlihatkan pola jelas. Apa kesimpulan yang didukung data?
 
-A. menentukan nama daun hanya dari jenis kertas
-B. memakai A karena hasil yang tidak tampak selalu lebih lengkap
-C. menyimpulkan semua kertas tebal tidak pernah dapat digosok
-D. memakai B sambil menjaga daun dan cara gosok tetap agar pola dapat diperiksa
+- **A.** Semua kertas tebal tidak pernah dapat memperlihatkan tekstur.
+- **B.** Jenis kertas cukup untuk menentukan nama tumbuhan.
+- **C.** P dan Q pasti memperlihatkan pola sama jelas.
+- **D.** Q lebih sesuai untuk menampilkan pola pada contoh ini.
 
-**Kunci: D.** Pada data percobaan ini B lebih membantu menampilkan pola. Kesimpulan dibatasi keadaan yang dicoba dan tidak digeneralisasi ke semua jenis kertas.
+**Kunci: D.** Data menunjukkan Q lebih jelas pada kondisi yang disebut. Kesimpulan tidak berlaku mutlak pada semua jenis bahan atau teknik.
 
-## 37. Sedang
+## 37. Sedang — ID 34714
 
-Karya akan dipajang tegak. Dua potongan berat belum kuat melekat dan mudah jatuh saat alas dimiringkan. Tindakan yang paling tepat sebelum dipajang ialah ...
+Pada pemeriksaan guru, dua tempelan sebuah kolase belum melekat dengan baik. Karya belum dinyatakan siap dipajang. Apa tindakan yang tepat?
 
-A. langsung pajang karena permukaan mendatar terlihat rapi
-B. tutup bagian belakang dengan nama pembuat saja
-C. tambah potongan lebih berat agar yang lama tertekan saat tegak
-D. periksa kecocokan alas, perekat, dan penopang bersama guru, lalu uji lagi
+- **A.** Pajang segera karena karya tampak rapi dari depan.
+- **B.** Anggap satu label baru dapat menyelesaikan masalah melekat.
+- **C.** Tambahkan dekorasi tanpa memeriksa tempelan yang belum siap.
+- **D.** Tunda pemajangan sampai guru memeriksa kelayakan dan memberi arahan.
 
-**Kunci: D.** Cara pajang mengubah kebutuhan penopang. Uji kemiringan menunjukkan bagian belum siap; guru membantu memilih penguatan yang sesuai dan memastikan kembali hasilnya.
+**Kunci: D.** Penampilan rapi tidak otomatis menunjukkan karya layak dipajang. Pemeriksaan bahan dan penanganan guru diperlukan sebelum karya ditempatkan.
 
-## 38. Sedang
+## 38. Sedang — ID 34716
 
-Lem dioleskan pada bagian belakang potongan yang akan ditempel. Mengapa bagian depan biasanya dijaga dari lem berlebih?
+Pada sebuah kolase, permukaan depan potongan kain ingin tetap memperlihatkan teksturnya. Mengapa perekat berlebih pada permukaan depan perlu diperhatikan?
 
-A. agar nama alat cetak berubah
-B. karena bagian depan tidak boleh mempunyai warna
-C. agar tampilan bahan tidak tertutup atau berubah tanpa sengaja
-D. karena semua lem selalu hilang seketika
+- **A.** Seluruh bahan depan harus bebas warna.
+- **B.** Kain pasti berubah menjadi alat cetak.
+- **C.** Dapat menutupi atau mengubah tampilan tekstur yang diinginkan.
+- **D.** Nama pembuat otomatis hilang.
 
-**Kunci: C.** Kelebihan perekat dapat mengganggu tampilan permukaan, bergantung bahannya. Tujuan ini berbeda dari melarang warna atau menyatakan semua lem berperilaku sama.
+**Kunci: C.** Kelebihan perekat dapat mengganggu tampilan bahan. Pemakaian sesuai petunjuk dan arahan guru menjaga bagian yang ingin diperlihatkan.
 
-## 39. Sedang
+## 39. Sedang — ID 34718
 
-Dari satu cap yang sama diperoleh tiga jejak: pertama terlalu penuh warna, kedua jelas, ketiga pudar. Hal yang layak diperiksa ialah ...
+Satu cap digunakan untuk membuat tiga jejak. Catatan guru: P terlalu penuh warna, Q jelas, R pudar. Aspek mana paling relevan ditinjau dari perbedaan tersebut?
 
-A. jumlah teman yang pasti mengubah bentuk cap
-B. usia kertas yang pasti bertambah satu tahun
-C. perubahan banyak warna pada cap di antara penekanan
-D. perubahan nama daun pada setiap cetakan
+- **A.** Nama motif yang pasti berubah setiap kali
+- **B.** Jumlah sudut alas yang bertambah
+- **C.** Sebaran dan banyaknya warna pada setiap jejak
+- **D.** Usia setiap lembar kertas
 
-**Kunci: C.** Keadaan warna pada cap dapat berubah sesudah dipakai. Jejak berbeda tidak otomatis berarti cap atau motifnya berbeda; proses perlu diperiksa.
+**Kunci: C.** Jejak dapat berbeda karena kondisi warna dan kontak. Perbedaan ini belum membuktikan bentuk cap berubah atau penyebab tunggal sudah diketahui.
 
-## 40. Sedang
+## 40. Sedang — ID 34720
 
-Dua potongan segitiga memiliki bentuk dan ukuran sama. Keduanya hendak dirapatkan pada sisi panjangnya hingga membentuk persegi, sesuai pola yang telah dicoba. Sebelum merekatkan, siswa perlu ...
 
-A. menambah lem pada sisi yang tidak bertemu saja
-B. memotong satu segitiga menjadi lingkaran
-C. menempel keduanya di sudut berjauhan terlebih dahulu
-D. memastikan pasangan sisi dan arahnya benar pada susunan sementara
 
-**Kunci: D.** Percobaan susun menguji apakah sisi dan orientasi cocok membentuk persegi yang diminta. Bentuk sama saja belum menentukan arah penempatannya.
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-040-v1.png)
 
-## 41. Sedang
+ Dua potongan segitiga sama besar merupakan dua belahan diagonal dari satu persegi. Agar kembali membentuk persegi tanpa tumpang tindih, bagaimana mengatur kedua potongan?
 
-Kelas ingin mengurangi sisa bahan yang terbuang. Rancangan mana mendukung tujuan itu?
+- **A.** Tumpuk kedua segitiga tepat pada tempat sama.
+- **B.** Jauhkan kedua segitiga dengan sela lebar.
+- **C.** Susun segitiga berimpit hanya pada satu titik.
+- **D.** Rapatkan sisi diagonal yang sesuai, dengan kedua sudut siku-siku berada pada sisi yang berlawanan.
 
-A. menempel sisa menutupi seluruh karya agar tidak perlu memilih
-B. memakai sobekan bersih yang tersedia untuk bentuk yang sesuai, lalu menyimpan sisanya terpilah
-C. membeli lembar baru untuk setiap potongan dan membuang semua sisa
-D. memakai semua benda temuan tanpa memeriksa kesesuaian
+**Kunci: D.** Dua belahan dari persegi dapat disatukan dengan sisi diagonal bersama seperti pada bentuk asal. Susunan sementara membantu memeriksa orientasinya.
 
-**Kunci: B.** Pemanfaatan sisa tetap perlu mempertimbangkan kondisi bahan dan kebutuhan gambar. Menggunakan semuanya tanpa pilihan tidak otomatis baik untuk karya atau cara kerja.
+## 41. Sedang — ID 34722
 
-## 42. Sedang
+Kelas ingin mengurangi sisa kertas. Rancangan mana mendukung tujuan sekaligus menjaga komposisi?
 
-Cap persegi dibuat dengan permukaan datar. Jejaknya hanya tampak pada satu sudut karena sisi lain tidak menyentuh kertas. Langkah percobaan yang paling langsung ialah ...
+- **A.** Tempel semua sisa menutupi unsur utama tanpa memilih.
+- **B.** Pilih sisa bersih yang bentuknya sesuai, lalu simpan bagian layak yang belum dipakai.
+- **C.** Buang semua sisa sebelum melihat kebutuhan gambar.
+- **D.** Wajib gunakan setiap benda temuan meski tidak layak.
 
-A. meratakan kontak cap terhadap kertas dengan tekanan yang sesuai
-B. mengganti nama persegi menjadi segitiga
-C. menambah banyak warna pada sudut yang sudah jelas saja
-D. mengubah judul karya tanpa mengubah kontak
+**Kunci: B.** Penggunaan kembali tetap mempertimbangkan kesesuaian bentuk dan kondisi bahan. Tidak semua sisa harus dimasukkan dalam satu karya.
 
-**Kunci: A.** Penyebab yang dinyatakan ialah bidang kontak belum merata. Percobaan memperbaiki kontak lebih langsung menguji masalah itu daripada mengubah keterangan atau menambah warna di bagian yang sudah menyentuh.
+## 42. Sedang — ID 34724
 
-## 43. Sedang
+Catatan contoh memperlihatkan cap persegi. Hanya satu sudut meninggalkan warna karena tiga sudut lain tidak bersentuhan dengan media. Kesimpulan apa langsung mengikuti catatan?
+
+- **A.** Ketidakmerataan kontak perlu diperiksa bersama guru.
+- **B.** Nama motif persegi pasti salah.
+- **C.** Tiga sudut lainnya pasti tidak ada pada cap.
+- **D.** Judul karya harus berubah untuk memperbaiki jejak.
+
+**Kunci: A.** Data menyebut sebagian bidang tidak menyentuh media, jadi kejelasan jejak berkaitan dengan kontak pada contoh itu.
+
+## 43. Sedang — ID 34726
 
 Sebuah gambar bunga ditempeli kain pada kelopaknya, tetapi batang digambar dengan krayon. Apakah karya masih dapat memakai teknik kolase?
 
-A. ya, bagian tempelan kain dapat dipadukan dengan gambar krayon
-B. tidak, semua bagian wajib ditempel dengan bahan yang sama
-C. ya, tetapi kain harus diangkat lagi setelah cat berpindah
-D. tidak, kolase hanya boleh dibuat tanpa garis
+- **A.** ya, bagian tempelan kain dapat dipadukan dengan gambar krayon
+- **B.** tidak, semua bagian wajib ditempel dengan bahan yang sama
+- **C.** ya, tetapi kain harus diangkat lagi setelah cat berpindah
+- **D.** tidak, kolase hanya boleh dibuat tanpa garis
 
 **Kunci: A.** Teknik tempel dapat digabung dengan teknik gambar dalam satu karya. Mengangkat alat setelah pemindahan cat merupakan proses cetak yang berbeda dari kain yang direkatkan.
 
-## 44. Sedang
+## 44. Sedang — ID 34728
 
-Satu lembar kertas bercorak akan dipotong untuk sayap kupu-kupu. Pola sayap kiri dan kanan perlu saling mencerminkan. Cara mencoba yang membantu ialah ...
 
-A. tempel seluruh lembar sampai garis pola tidak terlihat
-B. salin keduanya menghadap arah sama tanpa diperiksa
-C. pilih dua ukuran berbeda hanya karena warnanya sama
-D. letakkan dua pola kertas saling berhadapan sebelum memotong bahan utama
 
-**Kunci: D.** Pola percobaan membantu memeriksa hubungan kiri–kanan dan ukuran sebelum bahan dipotong. Warna sama tidak menjamin pasangan bentuk yang sesuai.
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-044-v1.png)
 
-## 45. Sedang
+ Model sayap kiri dan kanan kupu-kupu harus mempunyai ukuran dan bentuk yang saling mencerminkan. Apa yang sebaiknya diperiksa sebelum susunan ditetapkan?
 
-Pada cetak penutup, daun menutupi kertas putih dan cat biru dioles di sekitarnya. Daun lalu diangkat. Jika cat tidak merembes, bagian bekas tertutup daun ...
+- **A.** Apakah dua pola menghadap arah yang persis sama.
+- **B.** Apakah kedua sayap boleh berbeda ukuran asal warnanya sama.
+- **C.** Apakah keduanya memiliki nama warna yang sama saja.
+- **D.** Apakah kedua pola kertas merupakan pasangan cermin dengan ukuran sama.
 
-A. tetap putih dikelilingi warna biru
-B. pasti berubah menjadi lubang
-C. pasti biru paling pekat
-D. menjadi daun asli yang menempel
+**Kunci: D.** Pasangan sayap yang dicerminkan mempertahankan bentuk dan ukuran dengan orientasi kiri-kanan terpantul. Warna saja tidak menentukan kecocokan geometri.
 
-**Kunci: A.** Penutup menghalangi warna mengenai bagian di bawahnya. Hasil berbeda dari mencelup daun pada cat lalu mencapkan permukaannya.
+## 45. Sedang — ID 34730
 
-## 46. Sedang
 
-Karton berlubang lingkaran dipakai pada dua tempat tanpa diputar atau diubah. Jejak pertama bulat, kedua melebar karena penutup bergeser saat dicat. Penjelasan yang sesuai ialah ...
 
-A. alat yang sama dapat memberi hasil berbeda jika proses penggunaannya berubah
-B. lubang pasti berubah menjadi oval sebelum digunakan
-C. kedua hasil pasti dibuat anak yang berbeda
-D. jejak melebar membuktikan karton selalu bertambah besar
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-045-v2.png)
 
-**Kunci: A.** Gerak penutup dapat memperluas daerah yang terkena warna. Perbedaan jejak tidak cukup untuk memastikan bentuk alat berubah atau pembuatnya berbeda.
+ Dalam model, satu bentuk daun menutupi lembar putih. Warna biru hanya diberikan pada bagian di luar penutup. Setelah penutup diangkat, jika tidak ada rembesan, apa hasilnya?
 
-## 47. Sedang
+- **A.** Bentuk daun putih dengan latar biru
+- **B.** Daun biru dengan latar putih
+- **C.** Seluruh lembar biru
+- **D.** Daun asli menjadi tempelan di atas lembar
 
-Seorang siswa menilai kolase hanya dari banyaknya bahan yang dipakai. Temannya mengamati hubungan warna, bentuk, dan cerita. Tanggapan yang lebih lengkap ialah ...
+**Kunci: A.** Penutup menjaga daerah berbentuk daun tetap putih. Warna biru berada pada daerah luar yang terbuka.
 
-A. cerita karya tidak boleh dijelaskan oleh pembuat
-B. karya dengan bahan paling banyak selalu paling berhasil
-C. semua karya dengan dua bahan pasti sama bagusnya
-D. banyak bahan dapat dicatat, tetapi susunan serta gagasan karya juga perlu diperhatikan
+## 46. Sedang — ID 34732
 
-**Kunci: D.** Jumlah bahan bukan satu-satunya ukuran. Pilihan dan pengaturan bahan membantu menyampaikan gagasan, sehingga perlu dibahas bersama tampilan serta tujuan karya.
+Satu stensil lingkaran dipakai untuk dua contoh. Jejak P bulat, sedangkan Q melebar setelah penutup bergeser. Apa yang dapat disimpulkan?
 
-## 48. Sedang
+- **A.** Alat yang sama dapat memberi hasil berbeda jika kondisi proses berubah.
+- **B.** Lubang stensil pasti berubah menjadi oval sebelum digunakan.
+- **C.** Jejak yang melebar memberi bukti bahwa alat bertambah besar.
+- **D.** P dan Q harus berasal dari pembuat berbeda.
+
+**Kunci: A.** Pergeseran dapat memperluas daerah yang terkena warna. Perbedaan hasil tidak sendirian membuktikan bentuk fisik alat berubah.
+
+## 47. Sedang — ID 34734
+
+Satu anak menilai karya hanya berdasarkan banyak bahan. Temannya juga melihat warna, susunan bentuk, dan cerita yang disampaikan. Penilaian mana lebih menyeluruh?
+
+- **A.** Pilih selalu karya dengan bahan terbanyak.
+- **B.** Semua karya dengan dua bahan harus bernilai sama.
+- **C.** Abaikan tujuan artistik dan hanya hitung potongan.
+- **D.** Catat bahan, hubungan unsur visual, dan gagasan yang ingin disampaikan.
+
+**Kunci: D.** Jumlah bahan merupakan satu informasi, tetapi pilihan warna, tekstur, bentuk dan komposisi membantu menyampaikan gagasan karya.
+
+## 48. Sedang — ID 34736
 
 Ada enam potongan lingkaran, tetapi gambar memerlukan empat. Dua potongan sisanya masih bersih. Setelah memilih empat yang sesuai, tindakan yang mendukung kerja berikutnya ialah ...
 
-A. simpan dua sisanya di tempat bahan berlabel
-B. tempel keduanya menutupi judul meskipun tidak diperlukan
-C. buang keduanya karena setiap karya wajib tanpa sisa
-D. campur ke dalam cat agar tidak terlihat
+- **A.** simpan dua sisanya di tempat bahan berlabel
+- **B.** tempel keduanya menutupi judul meskipun tidak diperlukan
+- **C.** buang keduanya karena setiap karya wajib tanpa sisa
+- **D.** campur ke dalam cat agar tidak terlihat
 
 **Kunci: A.** Sisa yang layak dapat dipakai kemudian. Menambahkannya pada bagian yang tidak direncanakan tidak diperlukan untuk menyelesaikan kebutuhan empat lingkaran.
 
-## 49. Sedang
+## 49. Sedang — ID 34738
 
-Kertas untuk kolase memiliki tulisan cetak pada satu sisinya. Siswa ingin permukaan gambar tidak memperlihatkan tulisan itu. Jika warna dan bahan sisi belakang sesuai, pilihannya ialah ...
+Kertas kolase memiliki tulisan tercetak pada satu sisi dan warna polos yang sesuai pada sisi lain. Pembuat ingin tulisan tidak terlihat pada bagian depan. Pilihan susunannya adalah ...
 
-A. menempatkan sisi tanpa tulisan menghadap depan saat ditempel
-B. menempel sisi bertulisan menghadap depan lalu berharap semua huruf hilang
-C. menghapus alas karton saja
-D. mengganti nama karya menjadi Tanpa Tulisan
+- **A.** hadapkan sisi polos ke depan
+- **B.** hadapkan sisi bertulisan ke depan tanpa penutup
+- **C.** tempatkan kedua sisi saling menutupi judul
+- **D.** ubah nama karya tanpa meninjau sisi yang tampak
 
-**Kunci: A.** Arah permukaan bahan perlu direncanakan sebelum direkatkan. Memilih sisi belakang yang sesuai mengatasi tulisan yang tidak diinginkan tanpa mengubah makna judul saja.
+**Kunci: A.** Arah permukaan bahan menentukan ciri yang terlihat. Sisi polos memenuhi tujuan tanpa harus mengganti bahan.
 
-## 50. Sedang
+## 50. Sedang — ID 34740
 
-Karya gabungan memakai jejak spons sebagai semak dan sobekan kertas sebagai kupu-kupu. Untuk menjelaskan proses, catatan mana sesuai?
+Satu rancangan memakai jejak spons sebagai semak-semak dan sobekan kertas yang tetap melekat sebagai kupu-kupu. Catatan mana menjelaskan cara membuat dua bagian itu?
 
-A. semak dicetak, kupu-kupu ditempel
-B. semak ditempel dari spons utuh, kupu-kupu dicetak tanpa bahan tempelan
-C. seluruh karya dibuat hanya dengan menekan spons
-D. seluruh karya dibuat hanya dengan menggunting
+- **A.** Semak dicetak, kupu-kupu ditempel.
+- **B.** Semak ditempeli spons utuh, kupu-kupu dicetak tanpa tempelan.
+- **C.** Semua bagian memakai cetak spons saja.
+- **D.** Semua bagian memakai gosokan tanpa tempelan.
 
-**Kunci: A.** Teknik tiap bagian ditentukan dari cara yang disebut. Spons menjadi alat pemindah warna, sedangkan sobekan kupu-kupu menjadi bahan yang ditempel.
+**Kunci: A.** Bahan warna pada semak berpindah melalui alat cetak. Kupu-kupu memakai potongan kertas yang menjadi bagian karya.
 
-## 51. Sedang
+## 51. Sedang — ID 34742
 
 Potongan yang dipasang terakhir menutupi bagian potongan sebelumnya. Jika bahan tidak tembus pandang, bagian tertutup itu ...
 
-A. pasti hilang dari karya secara fisik
-B. selalu terlihat sama jelas dengan bagian terbuka
-C. tidak terlihat dari depan meskipun masih ada di bawah
-D. berubah menjadi cat pada cap
+- **A.** pasti hilang dari karya secara fisik
+- **B.** selalu terlihat sama jelas dengan bagian terbuka
+- **C.** tidak terlihat dari depan meskipun masih ada di bawah
+- **D.** berubah menjadi cat pada cap
 
 **Kunci: C.** Penutupan memengaruhi apa yang tampak, bukan otomatis menghapus bahan di bawahnya. Ketembusan bahan perlu diperhatikan saat menyusun lapisan.
 
-## 52. Sedang
+## 52. Sedang — ID 34744
 
-Kain bertekstur dipilih untuk menggambarkan kulit batang, sedangkan kertas licin untuk kolam. Alasan pemilihan yang sesuai ialah ...
+Pada kolase pemandangan, kain bertekstur dipakai untuk batang pohon, sedangkan kertas licin untuk kolam. Mengapa pilihan itu dapat membantu gambar?
 
-A. kolam nyata tidak pernah bergerak
-B. warna bahan tidak boleh dipertimbangkan
-C. semua pohon nyata terbuat dari kain
-D. sifat permukaan bahan membantu membedakan bagian gambar
+- **A.** Semua pohon terbuat dari kain secara nyata.
+- **B.** Kolam tidak dapat digambarkan dengan warna.
+- **C.** Setiap bahan harus memiliki tekstur identik.
+- **D.** Karakter permukaan bahan membantu membedakan bagian gambar.
 
-**Kunci: D.** Bahan dapat mewakili kesan permukaan dalam gambar tanpa dianggap sama secara harfiah dengan benda nyata. Warna serta bentuk tetap dapat dipertimbangkan bersama tekstur.
+**Kunci: D.** Tekstur dapat mendukung kesan bagian tertentu pada karya, tanpa menyatakan bahwa bahan tempelan sama secara fisik dengan benda yang diwakili.
 
-## 53. Sedang
+## 53. Sedang — ID 34746
 
-Gunting yang tersedia sulit digunakan seorang siswa. Guru menyediakan sobekan dan bentuk siap potong agar siswa tetap dapat menyusun serta menempel sendiri. Tujuan bantuan itu ialah ...
+Seorang siswa kesulitan memakai alat potong. Guru menyediakan beragam bentuk siap pakai agar siswa dapat memilih susunan dan menempel sendiri. Apa tujuan pendekatan ini?
 
-A. menghilangkan kesempatan siswa memilih bentuk
-B. menetapkan semua hasil harus identik dengan milik guru
-C. membuktikan karya siswa tidak boleh berbeda
-D. membuka cara mengikuti kegiatan tanpa mengambil alih semua keputusan susunan
+- **A.** Mengambil alih semua keputusan susunan dari siswa.
+- **B.** Menetapkan hasil semua siswa harus identik.
+- **C.** Menghapus kesempatan siswa membuat karya sendiri.
+- **D.** Memungkinkan siswa tetap membuat keputusan artistik melalui cara yang sesuai kebutuhannya.
 
-**Kunci: D.** Bantuan pada tahap tertentu dapat mempertahankan peran siswa dalam memilih, mengatur, dan menjelaskan karya. Keterlibatan tidak harus melalui alat atau cara yang sama bagi semua anak.
+**Kunci: D.** Bantuan pada penyiapan bahan mendukung keterlibatan tanpa menghilangkan pilihan serta peran siswa dalam menyusun karya.
 
-## 54. Sedang
+## 54. Sedang — ID 34748
 
-Satu jenis lem berhasil melekatkan kertas pada karton saat uji kecil, tetapi belum dicoba pada plastik licin. Apa yang boleh disimpulkan?
+Catatan guru menunjukkan satu perekat sesuai untuk kertas pada karton, tetapi belum ada contoh pemakaian pada bahan plastik licin. Apa simpulan yang boleh diambil?
 
-A. hasil pada kertas belum memastikan hasil pada plastik; perlu uji kesesuaian terpisah
-B. nama merek saja sudah menjamin seluruh hasil
-C. plastik pasti tidak dapat direkatkan oleh perekat apa pun
-D. lem pasti sama baik pada semua bahan
+- **A.** Keberhasilan pada kertas belum membuktikan hasil pada plastik.
+- **B.** Perekat pasti sesuai untuk semua jenis bahan.
+- **C.** Plastik pasti tidak dapat direkatkan dengan cara apa pun.
+- **D.** Nama perekat sudah cukup menjadi bukti untuk semua bahan.
 
-**Kunci: A.** Keberhasilan bergantung hubungan bahan, perekat, dan cara pakai. Data satu pasangan bahan belum mencakup pasangan lain yang belum diuji.
+**Kunci: A.** Kelayakan perekat bergantung pada pasangan bahan serta cara pemakaian. Data satu bahan tidak otomatis berlaku untuk bahan lain.
 
-## 55. Sedang
+## 55. Sedang — ID 34750
 
-Cetakan bunga terlalu dekat judul sehingga sebagian huruf tertutup. Guru meminta judul tetap mudah dibaca dan bunga tetap utuh pada rancangan ulang. Perubahan yang sesuai ialah ...
+Suatu cetakan bunga menutup sebagian judul. Rancangan ulang harus mempertahankan bentuk bunga utuh dan membuat judul terbaca. Perubahan yang langsung memenuhi dua kebutuhan itu adalah ...
 
-A. hapus sebagian kelopak setelah menutup judul dengan warna
-B. geser rencana letak bunga ke ruang kosong sebelum mencetak lagi
-C. tambahkan warna pada seluruh judul hingga menyatu dengan bunga
-D. pakai cap yang sama di tempat persis sama tanpa perubahan
+- **A.** hilangkan kelopak bunga agar judul muncul di celahnya
+- **B.** rencanakan letak bunga di ruang lain yang cukup luas tanpa menutup judul
+- **C.** tambah warna di atas judul agar semua bagian menyatu
+- **D.** ulang letak bunga yang sama persis
 
-**Kunci: B.** Pemindahan letak pada rancangan baru dapat menjaga keutuhan bunga serta keterbacaan judul. Pilihan lain merusak salah satu sasaran atau mengulangi penutupan yang sama.
+**Kunci: B.** Ruang terpisah yang cukup besar memungkinkan bunga tetap utuh sekaligus menjaga tulisan terbaca.
 
-## 56. Sedang
+## 56. Sedang — ID 34752
 
-Dua daun akan dicetak. Satu dibersihkan dari tanah yang menempel dan dikeringkan sesuai arahan guru; satu masih membawa tanah basah. Untuk mengurangi jejak kotor yang tidak direncanakan, pilihan yang sesuai ialah ...
+Guru membandingkan dua contoh jejak daun: P dari bahan yang sudah dipilih dan dibersihkan, Q dari bahan yang masih membawa tanah. P tidak menunjukkan noda tambahan, sedangkan Q memperlihatkannya. Pilihan mana lebih sesuai untuk tujuan jejak bersih?
 
-A. langsung gunakan daun bertanah karena semua tanah pasti menghasilkan garis urat
-B. gunakan daun yang telah disiapkan dan coba jejaknya dahulu
-C. tambahkan lem ke tanah tanpa memeriksa
-D. tekan kedua daun pada karya utama bersamaan tanpa percobaan
+- **A.** Q pasti lebih sesuai karena semua noda adalah urat daun.
+- **B.** Gunakan contoh P yang sudah disiapkan sesuai arahan guru.
+- **C.** Gunakan semua contoh dengan keadaan sama-sama belum diperiksa.
+- **D.** Anggap noda tanah tidak pernah memengaruhi hasil cetak.
 
-**Kunci: B.** Persiapan bahan dan uji kecil membantu memeriksa apa yang berpindah ke kertas. Tanah basah dapat memberi jejak tambahan yang bukan tujuan karya.
+**Kunci: B.** Contoh P tidak membawa noda tambahan yang dilaporkan pada Q. Bahan perlu dipilih dan disiapkan dengan bantuan guru sesuai tujuan karya.
 
-## 57. Sedang
+## 57. Sedang — ID 34754
 
 Kertas hitam ditempeli tiga bentuk putih yang tidak saling menutupi. Jika salah satu bentuk putih tertutup seluruhnya oleh tambahan kertas hitam, yang tampak dari depan ialah ...
 
-A. tidak ada bagian hitam
-B. tiga bentuk putih utuh
-C. dua bentuk putih
-D. empat bentuk putih
+- **A.** tidak ada bagian hitam
+- **B.** tiga bentuk putih utuh
+- **C.** dua bentuk putih
+- **D.** empat bentuk putih
 
 **Kunci: C.** Tiga bentuk mula-mula terlihat; satu tertutup seluruhnya oleh bahan tidak tembus pandang, sehingga dua yang lain tetap tampak. Jumlah bahan yang masih ada tidak sama dengan jumlah bentuk yang terlihat.
 
-## 58. Sedang
+## 58. Sedang — ID 34756
 
-Sebelum mencetak warna kedua di atas warna pertama, petunjuk bahan meminta lapisan pertama kering agar tidak terseret. Tindakan yang sesuai ialah ...
+Petunjuk bahan menyatakan lapisan pertama harus kering sebelum lapisan warna berikutnya ditambahkan. Apa tindakan yang sesuai?
 
-A. langsung geser cap kedua melalui lapisan basah
-B. campurkan kedua alat tanpa memeriksa hasil
-C. periksa dan tunggu lapisan pertama sesuai petunjuk sebelum mencetak berikutnya
-D. menutup seluruh karya dengan lem sebagai pengganti waktu pengeringan
+- **A.** Anggap semua warna langsung kering pada waktu sama.
+- **B.** Tambahkan lapisan kedua walau kondisi belum sesuai.
+- **C.** Tunggu sesuai petunjuk bahan dan arahan guru sebelum tahap berikut.
+- **D.** Ganti seluruh warna tanpa meninjau petunjuk.
 
-**Kunci: C.** Urutan mengikuti sifat bahan dan petunjuk proses. Pertanyaan tidak menetapkan satu waktu kering untuk semua jenis cat atau kertas.
+**Kunci: C.** Lapisan basah dapat berubah ketika pengerjaan berikutnya dimulai. Waktu yang diperlukan mengikuti bahan dan petunjuk, bukan satu angka umum.
 
-## 59. Sedang
+## 59. Sedang — ID 34758
 
-Kolase akan difoto untuk mencatat perubahan. Foto pertama diambil sebelum direkatkan, foto kedua sesudah selesai. Agar posisi bentuk dapat dibandingkan, sebaiknya ...
+Satu foto mencatat kolase sebelum direkatkan, foto lain sesudah selesai. Bagaimana foto dapat membantu membandingkan perubahan letak bentuk?
 
-A. putar satu foto tanpa memberi keterangan
-B. potong foto sampai hanya judul yang tampak
-C. gunakan arah foto dan letak alas yang serupa serta catat tahapnya
-D. anggap semua perbedaan foto pasti perubahan karya
+- **A.** Putar foto tanpa memberi tanda orientasi.
+- **B.** Potong foto hingga hanya judul yang terlihat.
+- **C.** Gunakan arah foto dan orientasi alas yang serupa serta catat tahapan.
+- **D.** Anggap setiap perbedaan sudut foto adalah perubahan karya.
 
-**Kunci: C.** Kesamaan acuan membantu membedakan perubahan susunan dari perubahan cara memotret. Catatan tahap menjelaskan keadaan bahan pada tiap foto.
+**Kunci: C.** Acuan orientasi yang sama membantu membedakan perubahan susunan dari perubahan cara mengambil gambar.
 
-## 60. Sedang
+## 60. Sedang — ID 34760
 
-Dalam pameran, pembuat menjelaskan bahwa ia mempertahankan satu tepi sobekan yang kasar untuk menggambarkan batu. Tanggapan yang tepat ialah ...
+Pembuat mempertahankan tepi kertas sobek yang kasar untuk menggambarkan batu. Bagaimana menanggapi pilihan itu?
 
-A. menuntut semua kolase hanya memakai lingkaran licin
-B. menilai tepi itu dalam hubungannya dengan gagasan batu, bukan langsung menganggap semua sobekan sebagai kesalahan
-C. menganggap cerita pembuat membuktikan semua bagian pasti sudah melekat kuat
-D. menyebut semua tepi kasar pasti gagal tanpa melihat tujuan
+- **A.** Semua kolase wajib mempunyai tepi licin.
+- **B.** Nilai kesan tepi kasar terhadap gagasan batu, bukan menganggapnya otomatis salah.
+- **C.** Tepi kasar membuktikan perekat semua bagian pasti kuat.
+- **D.** Cerita tentang batu berarti semua bentuk harus lingkaran.
 
-**Kunci: B.** Tujuan artistik membantu membahas pilihan bentuk. Cerita tentang kesan batu tidak sekaligus membuktikan kekuatan perekat, yang perlu diperiksa secara berbeda.
+**Kunci: B.** Pilihan tepi dapat sengaja dibuat untuk mendukung ekspresi. Kelayakan tempelan merupakan aspek lain yang memerlukan pemeriksaan tersendiri.
 
-## 61. Sulit
+## 61. Sulit — ID 34762
 
-Pada pita 0–14 cm, tiga kertas tidak tembus pandang ditempel berurutan: merah menutup 0–8 cm, hijau menutup 3–11 cm, lalu biru menutup 6–14 cm. Semua memenuhi tinggi pita dan tidak dipotong lagi. Berapa panjang bagian merah dan hijau yang masih terlihat dari depan, berturut-turut?
 
-A. 6 cm dan 3 cm
-B. 3 cm dan 5 cm
-C. 8 cm dan 8 cm
-D. 3 cm dan 3 cm
 
-**Kunci: D.** Merah hanya terbuka dari 0 sampai 3 karena bagian setelahnya tertutup hijau atau biru. Hijau hanya terbuka dari 3 sampai 6 karena biru menutup bagian 6 sampai 11. Jadi keduanya terlihat sepanjang 3 cm. Panjang bahan yang ditempel berbeda dari panjang bagian yang terlihat.
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-061-v1.png)
 
-## 62. Sulit
+ Pita panjang 14 cm diberi tiga lapisan tak tembus pandang: merah 0–8 cm, hijau 3–11 cm, lalu biru 6–14 cm. Ketiganya memiliki tinggi sama. Setelah semua lapisan tersusun, berapa panjang merah dan hijau yang terlihat dari depan, berturut-turut?
 
-Siswa hendak mencetak bentuk gelang berwarna dengan pusat tetap putih memakai satu lembar stensil. Semua karton harus terangkat sebagai satu bagian; tidak boleh ada pulau karton lepas atau karton tertinggal pada hasil. Cara mana dapat dipakai lalu disempurnakan dengan kuas?
+- **A.** 6 cm dan 3 cm
+- **B.** 3 cm dan 5 cm
+- **C.** 8 cm dan 8 cm
+- **D.** 3 cm dan 3 cm
 
-A. potong seluruh gelang sampai penutup pusat terlepas, lalu anggap bagian pusat masih terhubung
-B. buat lubang lingkaran penuh tanpa penutup pusat sehingga pusat otomatis putih
-C. tempel permanen karton pusat pada hasil dan jangan angkat lagi
-D. sisakan jembatan tipis yang menghubungkan penutup pusat ke bagian luar, lalu warnai celah bekas jembatan setelah stensil diangkat
+**Kunci: D.** Hijau menutup merah mulai posisi 3, sehingga merah terlihat hanya 0–3. Biru menutup hijau mulai 6, sehingga hijau terlihat 3–6. Masing-masing panjangnya 3 cm.
 
-**Kunci: D.** Lubang gelang akan memisahkan karton pusat jika seluruh batas dipotong. Jembatan menjaga pusat tetap menyatu dengan stensil, tetapi menutup garis kecil pada hasil. Garis kosong itu dapat diwarnai sesudah stensil terangkat. Cara ini memenuhi hasil tanpa karton serta syarat satu bagian saat diangkat.
+## 62. Sulit — ID 34764
 
-## 63. Sulit
 
-Foto hasil gosok daun hanya menampilkan urat gelap pada kertas. Teman menuliskan “daun aslinya pasti berwarna gelap dan direkatkan di situ”. Catatan proses menyebut daun diletakkan di bawah kertas, krayon hitam digosok di atas, lalu daun diambil kembali. Revisi penjelasan mana mengikuti bahan warna DAN kedudukan daun?
 
-A. urat gelap merupakan jejak gosokan krayon; daun membantu membentuk pola dari bawah dan tidak menjadi tempelan
-B. teknik itu sama dengan cap daun bercat karena setiap jejak urat selalu dibuat dengan pemindahan warna dari daun
-C. warna gelap pasti berasal dari daun, sedangkan krayon hanya memperjelas batasnya
-D. daun tetap menjadi bahan tempelan karena pola urat masih ada, meskipun benda daunnya sudah diambil
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-062-v2.png)
 
-**Kunci: A.** Krayon hitam menyediakan warna, sedangkan permukaan daun di bawah kertas memengaruhi pola gosokan. Pola yang tertinggal tidak membuktikan warna asli daun maupun keberadaan daun sebagai bahan tempelan. Dua informasi proses membatasi dua dugaan pada catatan teman.
+ Pada model stensil digital, targetnya gelang berwarna dengan pusat putih. Semua daerah penutup harus membentuk satu bagian terhubung dan kemudian dihapus dari model. Warna biru muda pada diagram menandai penutup sementara, putih menandai bukaan yang akan diwarnai, dan jingga menandai bahan yang tetap tertinggal. Setelah penutup sementara dihapus, satu celah pada gelang boleh diisi pada gambar hasil. Model mana bisa memenuhi target?
 
-## 64. Sulit
+- **A.** P
+- **B.** Q
+- **C.** S
+- **D.** R
 
-Bidang 6 × 4 petak akan ditutup tepat memakai empat potongan, tanpa ditumpuk atau dipotong lagi. Pilihannya persegi 2 × 2 petak dan persegi panjang 4 × 2 petak; keduanya boleh diputar. Kombinasi mana dapat memenuhi luas sekaligus disusun menutup bidang?
+**Kunci: D.** R membuat daerah penutup tengah terhubung dengan penutup luar. Jembatan meninggalkan celah kecil pada bagian gelang, yang dapat diisi pada gambar hasil setelah lapisan penutup dihapus. P memisahkan pusat; Q mewarnai pusat; S tidak menghapus semua penutup.
 
-A. empat persegi
-B. dua persegi dan dua persegi panjang
-C. tiga persegi dan satu persegi panjang
-D. satu persegi dan tiga persegi panjang
+## 63. Sulit — ID 34766
 
-**Kunci: B.** Bidang memuat 24 petak. Dua persegi memberi 8 petak dan dua persegi panjang 16 petak. Susun menjadi dua baris setinggi 2: tiap baris memakai persegi selebar 2 dan persegi panjang selebar 4. Alternatif lain memberi 20, 28, atau 16 petak, sehingga tak menutup tepat meskipun diputar.
+Foto gosokan daun menampilkan pola urat gelap. Catatan proses menyebut warna berasal dari krayon hitam, daun berada di bawah kertas, lalu diambil kembali. Bagaimana memperbaiki klaim “daun aslinya pasti gelap dan masih melekat”?
 
-## 65. Sulit
+- **A.** Pola gelap merupakan jejak krayon; daun membantu membentuk pola dari bawah dan bukan tempelan.
+- **B.** Warna gelap pasti berasal dari daun, krayon hanya memberi nama pola.
+- **C.** Jejak urat membuktikan daun masih menjadi tempelan permanen.
+- **D.** Tekniknya pasti cap daun bercat karena urat terlihat.
 
-Tiga bagian kertas berjajar diberi nama A, B, C. Mula-mula semuanya putih. Pada tahap pertama A dan B ditutup, lalu bagian terbuka dicat biru. Sesudah kering semua penutup diangkat. Tahap kedua B dan C ditutup, lalu bagian terbuka dicat merah. Jika tidak ada rembesan, hasil A, B, C berturut-turut ialah ...
+**Kunci: A.** Catatan menetapkan krayon sebagai bahan warna dan daun sebagai sumber pola permukaan. Hasil tidak membuktikan warna fisik daun atau bahwa daun melekat di karya.
 
-A. putih, merah, biru
-B. merah, ungu, biru
-C. merah, putih, biru
-D. merah, biru, putih
+## 64. Sulit — ID 34768
 
-**Kunci: C.** Tahap pertama hanya memberi biru pada C. Tahap kedua hanya memberi merah pada A. B terlindung pada kedua tahap sehingga tetap putih; tidak ada pencampuran warna di B karena tidak pernah terkena warna.
 
-## 66. Sulit
 
-Sebuah bentuk ikan dari kertas memiliki satu sisi berwarna merah dan sisi lain bercetak huruf. Siswa ingin ikan menghadap kiri dengan sisi merah terlihat, tetapi pola awal yang digunting membuat ikan menghadap kanan saat sisi merah di depan. Jika ikan tidak boleh diputar hingga atas-bawahnya terbalik, apa yang perlu dilakukan untuk membuat pengganti yang sesuai?
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-064-v1.png)
 
-A. putar potongan lama setengah putaran sehingga ikan ke kiri walaupun bagian atas ikut menjadi bawah
-B. balik potongan lama sehingga ikan ke kiri, lalu biarkan sisi huruf menghadap depan
-C. balik pola kiri–kanan sebelum menggunting kertas pengganti dari sisi merah
-D. geser potongan lama ke sisi kiri alas tanpa mengganti arah hadapnya
+ Bidang 6×4 petak harus tertutup empat potongan tanpa sela, tumpang tindih, atau perubahan ukuran. Pilihan bentuknya persegi 2×2 dan persegi panjang 4×2; boleh diputar. Kombinasi mana dapat menutup bidang tepat?
 
-**Kunci: C.** Mengganti arah hadap tanpa membalik atas-bawah memerlukan pola cermin. Membalik potongan lama memang menukar kiri-kanan, tetapi menampilkan sisi huruf yang dilarang. Pola cermin pada sisi merah menghasilkan pengganti berarah kiri dengan permukaan yang diinginkan.
+- **A.** empat persegi
+- **B.** dua persegi dan dua persegi panjang
+- **C.** tiga persegi dan satu persegi panjang
+- **D.** satu persegi dan tiga persegi panjang
 
-## 67. Sulit
+**Kunci: B.** Luas target 24 petak. Dua persegi memberi 8, dua persegi panjang memberi 16, total 24. Susun dua baris setinggi dua petak: tiap baris persegi lebar 2 dan persegi panjang lebar 4. Pilihan lain luasnya bukan 24.
+
+## 65. Sulit — ID 34770
+
+
+
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-065-v1.png)
+
+ Tiga petak A, B, C mula-mula putih. Tahap pertama melindungi A dan B, sehingga hanya bagian terbuka diberi biru. Tahap kedua melindungi B dan C, lalu bagian terbuka diberi merah. Tidak ada rembesan, dan penutup dilepas setelah setiap tahap. Apa warna akhir A, B, C?
+
+- **A.** putih, merah, biru
+- **B.** merah, ungu, biru
+- **C.** merah, putih, biru
+- **D.** merah, biru, putih
+
+**Kunci: C.** C menjadi biru pada tahap pertama. A menjadi merah pada tahap kedua. B terlindung dua kali sehingga tetap putih.
+
+## 66. Sulit — ID 34772
+
+Pada rancangan digital, sebuah ikan harus menghadap kiri dengan punggung tetap di atas dan permukaan merah terlihat. Pola awal menghadap kanan pada sisi merah; sisi baliknya bertulisan. Perubahan pola mana menghasilkan pengganti yang sesuai?
+
+- **A.** Putar pola setengah putaran sehingga punggung ikut menjadi bawah.
+- **B.** Tampilkan sisi balik bertulisan agar ikan menghadap kiri.
+- **C.** Cerminkan pola kiri-kanan pada tampilan sisi merah.
+- **D.** Geser pola ke sisi kiri tanpa mengubah arah ikan.
+
+**Kunci: C.** Pencerminan kiri-kanan mengubah arah ikan sambil menjaga atas-bawah. Dengan pola baru pada sisi merah, permukaan bertulisan tidak ditampilkan.
+
+## 67. Sulit — ID 34774
 
 Kolase memuat tujuh potongan daun di kiri dan enam di kanan. Tiga potongan yang berada di tengah termasuk dalam hitungan kiri maupun kanan. Setiap potongan itu satu benda yang sama, bukan pasangan. Banyak potongan daun berbeda seluruhnya ialah ...
 
-A. 16 potongan
-B. 10 potongan
-C. 13 potongan
-D. 7 potongan
+- **A.** 16 potongan
+- **B.** 10 potongan
+- **C.** 13 potongan
+- **D.** 7 potongan
 
 **Kunci: B.** Jumlah 7 + 6 menghitung ketiga potongan tengah dua kali. Mengurangi tiga hitungan ganda memberi 10 potongan berbeda. Bukan mengurangi enam, karena tiap benda tengah hanya kelebihan satu hitungan.
 
-## 68. Sulit
+## 68. Sulit — ID 34776
 
-Dalam latihan ini, membuat sketsa memerlukan 2 menit. Setelah itu seorang siswa mengecat alas 2 menit, lalu cat harus ditunggu 5 menit. Memotong bahan 3 menit boleh dilakukan selama cat menunggu, tetapi baru boleh dimulai setelah sketsa. Menempel 4 menit baru dimulai setelah alas kering dan bahan selesai dipotong. Terakhir lem harus ditunggu 3 menit tanpa pekerjaan lain. Berapa waktu paling singkat dari awal sketsa sampai karya siap?
+Sebuah model jadwal kolase menggunakan angka rekaan: sketsa 2 menit, pewarnaan alas 2 menit sesudah sketsa, masa tunggu dalam model 5 menit. Penyiapan berkas potongan 3 menit boleh dikerjakan selama masa tunggu. Tahap susun-tempel 4 menit menunggu keduanya siap, lalu pemeriksaan akhir 3 menit. Berapa panjang jadwal minimum?
 
-A. 19 menit
-B. 14 menit
-C. 16 menit
-D. 13 menit
+- **A.** 19 menit
+- **B.** 14 menit
+- **C.** 16 menit
+- **D.** 13 menit
 
-**Kunci: C.** Sketsa selesai menit 2, mengecat selesai menit 4, dan alas kering menit 9. Bahan dapat dipotong menit 4–7 selama menunggu. Menempel berlangsung menit 9–13, lalu pengeringan lem sampai menit 16. Menjumlahkan waktu potong sebagai tambahan terpisah akan menghitung pekerjaan yang sebenarnya dapat dilakukan selama masa tunggu.
+**Kunci: C.** Sketsa selesai pada 2, pewarnaan pada 4, masa tunggu pada 9. Berkas potongan siap pada 7 selama menunggu. Susun-tempel 9–13, pemeriksaan 13–16. Angka adalah model penjadwalan, bukan waktu kering bahan nyata.
 
-## 69. Sulit
+## 69. Sulit — ID 34778
 
-Satu sudut cap persegi diberi tanda. Pada uji pertama, bagian jejak di sudut bertanda itu kosong, yaitu kiri atas kertas. Cap diputar setengah putaran tanpa mengubah kertas; bagian kosong berpindah ke kanan bawah bersama sudut bertanda. Kertas kemudian diganti dan arah cap dikembalikan seperti awal; bagian kosong kembali kiri atas. Bagian mana paling perlu diperiksa lebih dahulu?
 
-A. sudut kiri atas kertas, karena kekosongan selalu berada di sana meskipun cap diputar
-B. sudut cap bertanda, karena kekosongan mengikuti bagian alat itu saat diputar dan setelah kertas diganti
-C. bagian cap yang berlawanan dengan tanda, karena putaran tidak mengubah letak sudut bertanda
-D. seluruh permukaan kertas baru, karena pergantian kertas memindahkan kekosongan dari kiri ke kanan
 
-**Kunci: B.** Kekosongan berpindah sesuai sudut cap bertanda, lalu muncul kembali pada sudut itu saat kertas sudah berbeda. Pola ini lebih menunjuk bagian alat daripada satu lokasi tetap di kertas. Pemeriksaan tetap diperlukan untuk mengetahui penyebab kontak atau tinta pada bagian tersebut, bukan langsung memastikan semua kemungkinan penyebab.
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-069-v1.png)
 
-## 70. Sulit
+ Cap persegi mempunyai tanda di satu sudut. Pada P, jejak di sudut bertanda kosong. Pada Q, cap diputar setengah putaran dan bagian kosong ikut berpindah ke sudut berlawanan. Pada R, media diganti dan arah cap kembali semula; kekosongan kembali ke posisi awal. Bagian mana paling perlu diperiksa berdasarkan pola?
 
-Tiga uji kolase dilakukan pada karton yang sama jenisnya. Kertas dengan lem tipis melekat kuat, kain dengan lem tipis mudah lepas, kain dengan lem lebih tebal tetap mudah lepas. Semua telah ditunggu sesuai waktu uji yang sama. Kesimpulan mana paling cermat sebelum mengubah karya utama?
+- **A.** Sudut kiri atas semua lembar, karena kekosongan selalu tetap di sana.
+- **B.** Sudut cap bertanda, karena kekosongan mengikuti bagian itu.
+- **C.** Sudut cap yang berlawanan dengan tanda.
+- **D.** Seluruh lembar baru sebagai satu-satunya penyebab.
 
-A. semua kain tidak mungkin dipakai dalam kolase apa pun
-B. menambah lem saja belum memperbaiki tempelan kain pada uji ini; perlu memeriksa kecocokan perekat atau cara merekatkan kain
-C. lem lebih tebal pasti memperbaiki semua bahan karena kertas sudah kuat
-D. semua tempelan yang mudah lepas pasti hanya disebabkan waktu tunggu
+**Kunci: B.** Perpindahan kekosongan mengikuti tanda pada cap, bahkan setelah media diganti. Data menunjukkan bagian alat itu sebagai sasaran pemeriksaan, tetapi belum memastikan rincian penyebabnya.
 
-**Kunci: B.** Perbandingan dua uji kain menunjukkan perubahan banyak lem belum diikuti keberhasilan. Uji kertas memberi bukti untuk pasangan bahan lain, bukan jaminan bagi kain. Data belum menetapkan satu penyebab pasti atau melarang kain secara umum.
+## 70. Sulit — ID 34780
 
-## 71. Sulit
+Catatan tiga contoh guru: P kertas melekat dengan baik; Q kain tidak melekat dengan baik; R kain dengan aplikasi perekat berbeda juga tidak melekat dengan baik. Alas sama dan guru sudah mengikuti petunjuk masing-masing bahan. Kesimpulan mana paling cermat?
 
-Empat bahan diuji untuk kolase yang akan digantung. P ringan tetapi mudah robek; Q kuat tetapi terlalu berat untuk alas yang disediakan; R ringan dan cukup kuat, tetapi permukaan depannya bertulisan; S ringan dan cukup kuat tanpa tulisan. Tulisan pada sisi depan boleh dihindari dengan memakai sisi belakang yang juga sesuai. Jika bahan tidak boleh dipotong lebih tipis atau ditambah penopang, pilihan bahan yang masih mungkin ialah ...
+- **A.** Semua kain tidak mungkin menjadi bahan kolase.
+- **B.** Perubahan aplikasi belum memperbaiki hasil kain pada kasus ini; kelayakan bahan dan perekat perlu dinilai guru.
+- **C.** P membuktikan setiap perekat selalu cocok untuk semua bahan.
+- **D.** Q dan R membuktikan hanya waktu pengeringan yang dapat menyebabkan kegagalan.
 
-A. R dan S
-B. P dan Q
-C. hanya S
-D. Q, R, dan S
+**Kunci: B.** Keberhasilan P berlaku pada pasangan bahan yang dicoba. Q dan R belum berhasil meski aplikasinya berbeda. Data tidak memastikan penyebab tunggal atau melarang seluruh jenis kain.
 
-**Kunci: A.** P gagal pada kekuatan dan Q pada berat yang tidak boleh diatasi dengan penipisan atau penopang tambahan. R masih dapat dipakai karena sisi belakang yang sesuai menghindari tulisan; S langsung memenuhi. Larangan bahan berlaku pada kegagalannya, bukan pada ciri yang mempunyai cara penyelesaian yang diizinkan.
+## 71. Sulit — ID 34782
 
-## 72. Sulit
+Empat sampel bahan dipertimbangkan untuk kolase kelas. Guru menetapkan P mudah robek dan belum sesuai, Q tidak sesuai alas yang tersedia, R layak tetapi sisi depannya bertulisan, S layak tanpa tulisan. Sisi balik R juga layak dengan warna polos. Jika rancangan memerlukan bahan layak dan sisi terlihat tanpa tulisan, mana yang masih mungkin dipakai?
 
-Sebuah kolase berbentuk burung harus tetap memperlihatkan paruh, sayap, dan ekor. Tiga calon potongan latar menutup bagian berbeda: A menutup paruh saja, B menutup sayap saja, C hanya menutup bagian kosong di luar tubuh. Latar wajib memakai tepat dua potongan. A dan B boleh diperkecil serta dipindah ke ruang kosong di luar tubuh burung; ruang itu cukup untuk potongan yang diperkecil. Potongan C ukurannya sudah pas dan tidak boleh diubah. Rencana mana dapat memenuhi semuanya?
+- **A.** R dan S
+- **B.** P dan Q
+- **C.** hanya S
+- **D.** Q, R, dan S
 
-A. pakai C dan A tanpa perubahan karena sayap masih terlihat
-B. pakai C serta perkecil A dan pindahkan ke ruang kosong di luar tubuh, tanpa memindahkan bentuk burung
-C. pakai A dan B tanpa perubahan karena dua potongan sudah memenuhi jumlah
-D. pakai C saja agar semua bagian burung terlihat
+**Kunci: A.** P dan Q tidak memenuhi kelayakan menurut pemeriksaan. R memenuhi jika sisi polos yang layak digunakan sebagai permukaan tampak; S langsung memenuhi. Kelayakan nyata mengikuti pemeriksaan guru.
 
-**Kunci: B.** C memenuhi letak tetapi jumlah dua belum terpenuhi. A yang diperkecil lalu dipindah ke ruang kosong di luar tubuh dapat menjadi potongan kedua tanpa menutup paruh. A–B merusak dua ciri; C saja gagal jumlah; C–A tanpa revisi tetap menutup paruh.
+## 72. Sulit — ID 34784
 
-## 73. Sulit
+Rancangan kolase burung harus memperlihatkan paruh, sayap, dan ekor. Potongan A menutupi paruh, B menutupi sayap, C hanya menempati ruang kosong. Latar harus memakai tepat dua potongan. Pada model digital, A dan B boleh diperkecil dan digeser ke ruang kosong yang cukup; C tetap. Rencana mana memenuhi semua syarat?
 
-Dua bentuk setengah lingkaran terlihat di kiri dan kanan sebuah persegi panjang tempelan. Pembuat belum membuka bagian bawah persegi panjang. Dari depan saja, kedua bagian lengkung dapat berasal dari satu lingkaran besar di bawah atau dari dua potongan terpisah. Catatan mana membedakan pengamatan dari kepastian yang belum ada?
+- **A.** Pakai C dan A tanpa perubahan walau paruh tertutup.
+- **B.** Pakai C dan perkecil lalu geser A ke ruang kosong di luar burung.
+- **C.** Pakai A dan B tanpa perubahan karena ada dua potongan.
+- **D.** Pakai C saja agar tidak ada bagian burung tertutup.
 
-A. pasti ada dua potongan karena setiap bagian yang terlihat harus berasal dari benda berbeda
-B. dua bagian lengkung terlihat; jumlah potongan pembentuknya belum dapat dipastikan tanpa bukti proses atau bagian tertutup
-C. pasti ada satu potongan karena dua lengkung selalu tersambung di bagian tersembunyi
-D. jumlah potongan pasti dua jika warna kedua lengkung sama dan persegi panjangnya berbeda warna
+**Kunci: B.** C tidak menutup burung, tetapi diperlukan dua potongan. A dapat diubah ukuran dan posisi pada model hingga tidak menutup paruh, sehingga kedua sasaran terpenuhi.
 
-**Kunci: B.** Satu benda dapat terlihat sebagai dua bagian ketika tengahnya tertutup, dan dua benda terpisah dapat memberi tampilan yang sama. Yang pasti ialah tampilan dua lengkung. Jumlah potongan memerlukan informasi tambahan yang membedakan kedua kemungkinan.
+## 73. Sulit — ID 34786
 
-## 74. Sulit
+Dua bidang setengah lingkaran terlihat di kiri dan kanan sebuah persegi panjang yang menutup bagian tengah. Bentuk di bawah persegi panjang tidak diketahui. Apa catatan yang tepat?
 
-Dua kartu kolase masing-masing membutuhkan enam bentuk daun. Tersedia sembilan daun gugur yang sesuai dan tiga jejak daun pada kertas yang dapat dipotong menjadi pengganti, masing-masing satu bentuk. Tidak boleh mengambil daun hidup atau membuat jejak tambahan. Kedua kartu tidak wajib memakai perbandingan bahan yang sama. Pembagian mana cukup untuk dua kartu tanpa melebihi bahan?
+- **A.** Pasti dua potongan karena setiap bagian terlihat harus berasal dari benda berbeda.
+- **B.** Dua bagian lengkung terlihat; belum pasti berasal dari satu lingkaran utuh di bawah atau dua potongan terpisah.
+- **C.** Pasti satu lingkaran karena dua lengkung selalu terhubung.
+- **D.** Jumlah potongan pasti dua jika persegi panjang berbeda warna.
 
-A. tiap kartu empat daun gugur dan dua potongan jejak
-B. kartu pertama enam daun gugur; kartu kedua tiga daun gugur dan tiga potongan jejak
-C. tiap kartu enam daun gugur tanpa potongan jejak
-D. tiap kartu lima daun gugur dan satu potongan jejak
+**Kunci: B.** Dua tampilan lengkung bisa berasal dari satu bentuk tertutup sebagian atau dua bentuk terpisah. Bukti tampilan depan saja belum membedakan jumlah bahan.
 
-**Kunci: B.** Pilihan benar memberi enam bentuk pada tiap kartu dengan total sembilan daun gugur dan tiga jejak, tepat persediaan. Lima daun tiap kartu memerlukan sepuluh daun; empat daun dan dua jejak tiap kartu memerlukan empat jejak; seluruhnya daun asli memerlukan dua belas. Pembagian berbeda tetap memenuhi kebutuhan masing-masing kartu.
+## 74. Sulit — ID 34788
 
-## 75. Sulit
+Dua kartu gambar masing-masing memerlukan enam bentuk daun. Guru menyediakan sembilan bentuk daun siap pakai dan tiga potongan jejak daun. Setiap potongan menghitung satu bentuk; tidak ada tambahan dan kedua kartu boleh berbeda susunan bahan. Pembagian mana cukup?
 
-Sebuah persegi panjang kertas akan dijadikan empat potongan dengan ukuran sama. Kertas tidak boleh ditumpuk atau dilipat; setiap guntingan lurus membelah hanya satu potongan yang sedang dipegang menjadi dua. Paling sedikit berapa guntingan diperlukan, jika bentuk potongan yang diminta memang dapat dibuat?
+- **A.** Setiap kartu empat daun dan dua jejak.
+- **B.** Kartu pertama enam daun; kartu kedua tiga daun dan tiga jejak.
+- **C.** Setiap kartu enam daun tanpa jejak.
+- **D.** Setiap kartu lima daun dan satu jejak.
 
-A. 4 guntingan
-B. 3 guntingan
-C. 1 guntingan
-D. 2 guntingan
+**Kunci: B.** Pilihan benar memakai 9 daun dan 3 jejak tepat, dengan enam bentuk pada tiap kartu. Pilihan lain melebihi salah satu persediaan.
 
-**Kunci: B.** Awalnya ada satu potongan. Tiap guntingan menambah satu, sehingga untuk mendapat empat perlu tiga. Contohnya belah menjadi dua bagian sama, lalu belah masing-masing sekali lagi. Dua guntingan hanya menghasilkan paling banyak tiga potongan dengan pembatas satu potongan per guntingan.
+## 75. Sulit — ID 34790
 
-## 76. Sulit
+Pada model kolase digital, satu bidang persegi panjang dibagi menjadi empat bagian yang sama besar. Satu operasi hanya boleh membagi satu bidang yang ada menjadi dua, tanpa menumpuk atau menggabungkan. Berapa operasi paling sedikit?
 
-Setiap kali spons diisi warna, dua jejak pertama jelas dan jejak ketiga pudar. Sesudah jejak ketiga spons harus diisi ulang. Dua kartu masing-masing perlu tiga bunga jelas dan satu bunga pudar. Pengerjaan kedua kartu boleh diseling. Berapa pengisian warna paling sedikit, termasuk pengisian pertama?
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-A. 4 pengisian
-B. 5 pengisian
-C. 3 pengisian
-D. 2 pengisian
+**Kunci: B.** Mulai dari satu bidang. Setiap operasi menambah jumlah bidang tepat satu, sehingga perlu tiga operasi untuk mencapai empat. Dua operasi hanya menghasilkan tiga bidang.
 
-**Kunci: C.** Dua pengisian hanya memberi empat jejak jelas, padahal perlu enam. Tiga pengisian memberi enam jejak jelas dan dapat menyediakan dua pudar: tiap dua pengisian pertama menghasilkan dua jelas serta satu pudar pada satu kartu, lalu pengisian ketiga memberi satu jelas tambahan pada tiap kartu. Tidak perlu menyelesaikan satu kartu sebelum beralih.
+## 76. Sulit — ID 34792
 
-## 77. Sulit
+Dalam model kartu cetak, satu kelompok hasil selalu berisi dua kartu jejak jelas, lalu satu kartu pudar. Dua karya masing-masing membutuhkan tiga jejak jelas dan satu pudar; hasil dari berbagai kelompok boleh dibagi di antara kedua karya, dan sisa boleh disimpan. Berapa kelompok hasil paling sedikit diperlukan?
 
-Di atas kertas putih diletakkan penutup berbentuk daun. Bagian di sekitarnya diwarnai hitam, kemudian penutup diangkat. Potongan daun yang sama lalu diberi lem dan ditempel pada kertas hitam lain. Mengapa kedua karya tidak mempunyai proses yang sama meskipun sama-sama menampilkan bentuk daun terang pada bidang gelap?
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
-A. keduanya pasti kolase karena bentuk daun terlihat
-B. keduanya pasti cetak cap karena ada warna hitam
-C. yang pertama memakai daun sebagai tempelan permanen, yang kedua tidak menambah bahan
-D. yang pertama menyisakan bagian kertas terlindung, yang kedua menambah bahan daun sebagai tempelan
+**Kunci: C.** Dua karya perlu enam jejak jelas, sedangkan dua kelompok hanya memberi empat. Tiga kelompok memberi enam jelas dan tiga pudar, cukup untuk kebutuhan enam jelas dan dua pudar. Satu pudar boleh menjadi sisa.
 
-**Kunci: D.** Kesamaan tampilan tidak menyamakan apa yang terjadi pada bahan. Karya pertama memperlihatkan dasar yang tidak terkena warna setelah penutup diangkat. Karya kedua mempertahankan potongan daun yang direkatkan.
+## 77. Sulit — ID 34794
 
-## 78. Sulit
+
+
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-077-v1.png)
+
+ P adalah model cetak penutup: bentuk daun melindungi dasar putih, daerah luar diberi hitam, penutup kemudian diangkat. Q memakai bentuk daun putih sebagai bahan yang tetap melekat di atas bidang hitam. Mengapa tampilan serupa tidak berarti proses sama?
+
+- **A.** P dan Q keduanya menempel daun asli permanen.
+- **B.** P dan Q keduanya hanya memindahkan warna dari daun bercat.
+- **C.** P memakai tempelan permanen; Q tidak menambah bahan apa pun.
+- **D.** P mempertahankan warna dasar yang terlindung; Q menambahkan bentuk putih sebagai tempelan.
+
+**Kunci: D.** Pada P, putih berasal dari daerah dasar yang tidak terkena warna hitam. Pada Q, putih berasal dari bahan yang ditambahkan. Proses berbeda dapat menghasilkan tampilan serupa.
+
+## 78. Sulit — ID 34796
 
 Empat jejak bunga mempunyai bentuk sama, termasuk satu gores kecil di kelopak. Pembuat mengatakan ia memakai satu cap yang memiliki gores itu. Foto hasil saja belum menampilkan alat. Kesimpulan mana paling tepat?
 
-A. foto konsisten dengan cerita satu cap, tetapi kesamaan jejak saja belum membuktikan hanya satu alat yang mungkin digunakan
-B. gores pada hasil membuktikan gores dibuat langsung pada empat kertas, bukan pada alat cetaknya
-C. empat jejak selalu memerlukan empat cap meskipun cap dapat dipakai ulang
-D. kesamaan gores memastikan hanya satu cap digunakan dan meniadakan kemungkinan alat lain yang dibuat serupa
+- **A.** foto konsisten dengan cerita satu cap, tetapi kesamaan jejak saja belum membuktikan hanya satu alat yang mungkin digunakan
+- **B.** gores pada hasil membuktikan gores dibuat langsung pada empat kertas, bukan pada alat cetaknya
+- **C.** empat jejak selalu memerlukan empat cap meskipun cap dapat dipakai ulang
+- **D.** kesamaan gores memastikan hanya satu cap digunakan dan meniadakan kemungkinan alat lain yang dibuat serupa
 
 **Kunci: A.** Satu cap dapat menghasilkan jejak berulang, tetapi beberapa alat dengan bentuk serupa juga dapat menghasilkan tampilan yang sama. Gores menjadi petunjuk yang cocok, bukan bukti tunggal yang meniadakan semua kemungkinan lain. Dokumentasi alat atau proses membantu memeriksa cerita.
 
-## 79. Sulit
+## 79. Sulit — ID 34798
 
-Tiga bagian kolase harus memakai bahan berbeda, masing-masing sekali: batang mengikuti alas melengkung, kolam harus licin, awan harus bertekstur kasar. Uji bahan menunjukkan P licin dan lentur, Q kasar dan lentur, R licin tetapi kaku. Bahan kaku tidak dapat mengikuti lengkung alas ini. Pasangan bahan untuk batang, kolam, awan yang memenuhi semuanya ialah ...
 
-A. R, P, Q
-B. P, R, Q
-C. P, Q, R
-D. Q, P, R
 
-**Kunci: B.** Awan hanya dapat memakai Q yang kasar. Batang perlu lentur; karena Q sudah dipakai awan, batang memakai P. Kolam lalu memakai R yang licin. Ketiganya digunakan tepat sekali. Memilih setiap bagian sendiri tanpa melihat penggunaan bahan lain dapat mengulang bahan atau melanggar tekstur.
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-079-v1.png)
 
-## 80. Sulit
+ Tiga bagian kolase model perlu bahan berbeda: batang mengikuti bentuk alas sehingga perlu lentur, kolam perlu licin, awan perlu kasar. Berdasarkan tabel sifat P, Q, R, urutan bahan untuk batang, kolam, awan yang memenuhi adalah ...
+
+- **A.** R, P, Q
+- **B.** P, R, Q
+- **C.** P, Q, R
+- **D.** Q, P, R
+
+**Kunci: B.** Awan hanya cocok Q yang kasar. Batang harus lentur dan Q sudah dipakai, sehingga batang P. Kolam mendapat R yang licin. Ketiganya masing-masing dipakai sekali.
+
+## 80. Sulit — ID 34800
 
 Kertas persegi dilipat dua pada garis tegak, lalu dua pada garis mendatar sehingga menjadi empat lapisan. Gambar menunjukkan bagian terlipat: A di dalam bidang, B pada satu tepi lipatan, C pada pertemuan dua lipatan. Guru membuat lubang kecil di ketiga tanda; letaknya berjauhan dan tidak saling menyambung. Sesudah dibuka penuh, berapa lubang terpisah terbentuk? 
 
-![Ilustrasi soal](gambar/080-1.png)
+![Ilustrasi soal](gambar/80-lipatan-lubang.png)
 
 
 
-A. 12 lubang
-B. 6 lubang
-C. 3 lubang
-D. 7 lubang
+- **A.** 12 lubang
+- **B.** 6 lubang
+- **C.** 3 lubang
+- **D.** 7 lubang
 
 **Kunci: D.** Lubang A di bagian dalam berulang pada empat bagian. Lubang B berada pada satu lipatan, sehingga tiap pasangan bagiannya bertemu membentuk dua lubang. Lubang C pada pertemuan kedua lipatan menjadi satu lubang pusat. Jumlahnya 4 + 2 + 1 = 7; keempat lapisan tidak berarti tiap letak menghasilkan empat lubang terpisah.
 
-## 81. Sulit
+## 81. Sulit — ID 34802
 
-Sebuah kolase mempunyai mata dari lingkaran putih kecil. Setelah lapisan rambut kertas hitam ditempel, kedua mata tidak tampak lagi. Membuat mata baru di atas rambut akan mengubah cerita tokoh karena mata harus berada di bawah tepi poni, tetapi tetap terlihat. Semua lem masih dapat dilepas tanpa merusak. Perbaikan mana menjaga bahan mata dan hubungan cerita?
+Model kolase wajah memiliki dua mata putih di bawah tepi poni. Lapisan rambut digital ternyata menutup semua mata. Mata harus tetap pada tempat dan bagian yang sama, tidak boleh ditambah di atas rambut. Revisi mana memenuhi tujuan?
 
-A. potong bagian mata yang tersembunyi tanpa merevisi tepi rambut, lalu anggap mata tetap terlihat
-B. angkat sementara rambut, bentuk ulang tepi poninya agar membuka mata, lalu pasang kembali tanpa memindahkan mata
-C. pindahkan mata ke bagian kertas di luar kepala agar tidak tertutup, tanpa mengubah rambut
-D. buat mata baru di atas rambut tanpa membuka lapisan lama, meskipun letaknya tidak lagi di bawah tepi poni
+- **A.** Pindahkan mata ke bagian luar kepala.
+- **B.** Ubah batas bawah lapisan rambut agar membuka kedua mata tanpa memindahkan mata.
+- **C.** Buat dua mata baru di atas lapisan rambut.
+- **D.** Hapus mata lama tanpa membuka lapisan rambut.
 
-**Kunci: B.** Masalahnya terletak pada batas lapisan rambut yang menutup mata. Membuka lalu merevisi tepi poni menjaga letak mata sekaligus membuatnya terlihat di bawah tepi itu. Menambah mata di atas rambut mengubah hubungan yang diminta; menghapusnya juga mengubah cerita.
+**Kunci: B.** Masalah ada pada batas lapisan rambut. Mengubah batas yang menutupi mata akan membuka tampilan sambil menjaga letak kedua mata di bawah tepi poni.
 
-## 82. Sulit
+## 82. Sulit — ID 34804
 
-Bidang 4 × 4 petak akan dihias. Persegi besar 2 × 2 petak ditempel utuh tepat di tengah sehingga menutup empat petak pusat. Sisa petak akan ditutup persegi panjang 1 × 2 petak tanpa tumpang tindih atau pemotongan. Berapa potongan persegi panjang diperlukan, dan apakah susunannya mungkin?
 
-A. 6 potongan; mungkin dengan menutup bingkai luar berpasangan
-B. 6 potongan; mustahil karena sisa petaknya ganjil
-C. 8 potongan; mungkin karena semua 16 petak masih kosong
-D. 4 potongan; mungkin karena bingkai memiliki empat sisi
 
-**Kunci: A.** Sisa bidang 16 − 4 = 12 petak, jadi perlu enam potongan yang masing-masing menutup dua. Bingkai luar dapat ditutup: dua mendatar di baris atas, dua mendatar di bawah, lalu masing-masing satu tegak pada dua sisi tengah. Hitungan cukup disertai contoh susunan yang benar-benar muat.
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-082-v1.png)
 
-## 83. Sulit
+ Bidang 4×4 petak telah diisi persegi 2×2 tepat di tengah. Semua petak di sekelilingnya wajib ditutup potongan 1×2 tanpa sela, tumpang tindih atau perubahan ukuran. Berapa potongan diperlukan, dan apakah susunan bisa dibuat?
 
-Sembilan petak putih disusun 3 × 3. Baris atas dicat merah. Setelah kering, kolom kiri dicat biru tidak tembus pandang sehingga warna terakhir menutup yang lama. Berapa petak merah, biru, dan tetap putih yang terlihat?
+- **A.** 6 potongan; bisa dengan memasangkan petak pada bingkai.
+- **B.** 6 potongan; tidak bisa karena jumlah sisa petak ganjil.
+- **C.** 8 potongan; bisa karena semua 16 petak masih kosong.
+- **D.** 4 potongan; bisa karena ada empat sisi.
 
-A. 3 merah, 3 biru, 3 putih
-B. 3 merah, 2 biru, 4 putih
-C. 2 merah, 2 biru, 5 putih
-D. 2 merah, 3 biru, 4 putih
+**Kunci: A.** Sisa 16−4=12 petak, dibagi 2 menjadi enam potongan. Dua potongan mengisi baris atas, dua bawah, satu tegak pada dua petak sisi kiri tengah, dan satu tegak pada sisi kanan tengah.
 
-**Kunci: D.** Petak kiri atas termasuk baris merah sekaligus kolom biru, sehingga akhirnya biru. Merah yang tersisa dua di baris atas; biru mengisi tiga di kolom kiri. Empat petak kanan bawah tidak terkena kedua tahap dan tetap putih.
+## 83. Sulit — ID 34806
 
-## 84. Sulit
+
+
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-083-v1.png)
+
+ Sembilan petak awal berwarna putih. Pada tahap pertama baris atas diubah menjadi merah. Tahap kedua mengubah seluruh kolom kiri menjadi biru tak tembus pandang; warna baru menutupi warna sebelumnya. Berapa banyak petak merah, biru dan putih yang akhirnya tampak?
+
+- **A.** 3 merah, 3 biru, 3 putih
+- **B.** 3 merah, 2 biru, 4 putih
+- **C.** 2 merah, 2 biru, 5 putih
+- **D.** 2 merah, 3 biru, 4 putih
+
+**Kunci: D.** Petak kiri atas mendapat merah lalu tertutup biru. Dua petak lain di baris atas tetap merah; tiga petak kiri biru; empat petak lainnya putih.
+
+## 84. Sulit — ID 34808
 
 Guru memperlihatkan dua cetakan. Pada A, seluruh bagian dalam bentuk daun berwarna dan latarnya putih. Pada B, bagian dalam daun putih dan sekitarnya berwarna. Keduanya dibuat dari sumber bentuk daun yang sama. Penjelasan mana memungkinkan kedua hasil itu?
 
-A. B hanya mungkin dibuat dengan menempel daun putih permanen
-B. A dan B pasti sama prosesnya karena tepi daun sama
-C. A dan B harus memakai dua jenis daun berbeda karena daerah berwarnanya berbeda
-D. A memindahkan warna dari permukaan daun, sedangkan B memakai daun sebagai penutup saat warna diberikan di sekitarnya
+- **A.** B hanya mungkin dibuat dengan menempel daun putih permanen
+- **B.** A dan B pasti sama prosesnya karena tepi daun sama
+- **C.** A dan B harus memakai dua jenis daun berbeda karena daerah berwarnanya berbeda
+- **D.** A memindahkan warna dari permukaan daun, sedangkan B memakai daun sebagai penutup saat warna diberikan di sekitarnya
 
 **Kunci: D.** Sumber bentuk sama dapat dipakai sebagai alat pembawa warna atau sebagai penutup. Dua peran itu memberi hubungan bentuk dan latar berbeda. Tampilan B juga bisa dibayangkan melalui cara lain, tetapi pilihan penutup menjelaskan proses yang mungkin tanpa mengharuskan tempelan permanen.
 
-## 85. Sulit
+## 85. Sulit — ID 34810
 
 Anyaman kertas memakai empat lajur tegak dan tiga lajur mendatar, sehingga ada dua belas persilangan. Pada setiap baris dan setiap kolom, bagian yang berada di atas bergantian antara lajur tegak dan mendatar. Pada persilangan kiri atas, lajur tegak berada di atas. Berapa persilangan yang menampilkan lajur tegak di atas, dan lajur mana di atas pada sudut kanan bawah? 
 
-![Ilustrasi soal](gambar/085-1.png)
+![Ilustrasi soal](gambar/85-anyaman.png)
 
 
 
-A. 6 persilangan; lajur mendatar pada kanan bawah
-B. 7 persilangan; lajur mendatar pada kanan bawah
-C. 6 persilangan; lajur tegak pada kanan bawah
-D. 5 persilangan; lajur tegak pada kanan bawah
+- **A.** 6 persilangan; lajur mendatar pada kanan bawah
+- **B.** 7 persilangan; lajur mendatar pada kanan bawah
+- **C.** 6 persilangan; lajur tegak pada kanan bawah
+- **D.** 5 persilangan; lajur tegak pada kanan bawah
 
 **Kunci: A.** Setiap baris dengan empat persilangan memuat dua tegak-di-atas dan dua mendatar-di-atas, sehingga tiga baris memberi enam tegak-di-atas. Baris pertama berganti T–M–T–M, kedua M–T–M–T, ketiga T–M–T–M. Sudut kanan bawah pada baris ketiga adalah mendatar-di-atas.
 
-## 86. Sulit
+## 86. Sulit — ID 34812
 
-Kelompok memiliki dua jenis bahan penutup: kertas P dapat menghalangi cat tetapi mudah bergeser, plastik Q dapat menghalangi cat dan lebih kaku, tetapi cat basah di permukaannya mudah menetes saat diangkat. Guru meminta mencoba Q tanpa mengotori hasil saat pengangkatan. Rencana percobaan mana langsung menangani risiko itu?
+Catatan guru tentang dua contoh penutup: P mudah bergeser, Q tidak mudah bergeser, tetapi hasil Q menunjukkan tetesan tambahan saat penutup diangkat. Tujuan rancangan ialah batas jelas tanpa tetesan. Apa kesimpulan yang paling langsung dari catatan?
 
-A. pakai Q dengan warna sama banyak dan cara angkat sama seperti sebelumnya, karena kekakuan sudah mengatasi semua masalah
-B. kurangi warna pada Q tetapi angkat dengan memiringkan sisa cat ke atas gambar, lalu hanya periksa pergeserannya
-C. pertahankan warna berlebih lalu bersihkan tetesan setelah mengenai gambar, tanpa menguji cara mengangkat
-D. batasi warna berlebih di permukaan dan angkat Q dengan cara terkendali sesuai arahan guru, lalu periksa hasil serta tetesannya
+- **A.** Q pasti menyelesaikan semua masalah karena penutupnya lebih kaku.
+- **B.** P dan Q terbukti memberi batas dan hasil identik.
+- **C.** Masalah tetesan tidak berkaitan dengan tujuan rancangan.
+- **D.** Q mengatasi pergeseran pada contoh itu, tetapi masalah tetesan masih perlu ditangani guru dan diperiksa kembali.
 
-**Kunci: D.** Kekakuan membantu satu masalah, tetapi tidak menghapus tetesan yang dinyatakan. Percobaan perlu mengendalikan warna berlebih serta pengangkatan dan memeriksa kedua jenis hasil. Bahan yang unggul pada satu ciri belum tentu otomatis bebas dari masalah lain.
+**Kunci: D.** Kelayakan terhadap satu sifat tidak menjamin seluruh sasaran terpenuhi. Data Q menunjukkan pergeseran membaik tetapi tetesan masih menjadi masalah.
 
-## 87. Sulit
+## 87. Sulit — ID 34814
 
-Tiga tempat kolase akuarium tersusun atas–tengah–bawah, tiap tempat muat satu bentuk utuh. Tujuannya gelembung di atas, ikan di tengah, batu di bawah. Susunan awal justru batu–gelembung–ikan. Satu tindakan menukar tempat dua bentuk, bukan memindah satu ke tempat kosong. Rencana paling singkat yang benar ialah ...
 
-A. tukar ikan dengan batu saja; satu tindakan
-B. tukar ikan dengan gelembung, lalu tukar gelembung dengan batu; dua tindakan
-C. tukar batu dengan ikan, lalu tukar batu dengan gelembung; dua tindakan
-D. tukar gelembung dengan batu, lalu tukar ikan dengan gelembung; dua tindakan
 
-**Kunci: B.** Awalnya batu–gelembung–ikan. Menukar ikan dan gelembung memberi batu–ikan–gelembung; menukar gelembung dan batu memberi gelembung–ikan–batu. Satu pertukaran tidak cukup karena tiga bentuk mula-mula berada di tempat salah, sedangkan satu pertukaran hanya mengubah dua tempat. Dua rencana lain berakhir dengan setidaknya dua bentuk salah tempat.
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-087-v1.png)
 
-## 88. Sulit
+ Tiga bagian akuarium harus berurutan gelembung–ikan–batu dari atas ke bawah. Rancangan awal batu–gelembung–ikan. Satu tindakan hanya boleh menukar letak dua bentuk. Pilih rencana yang benar dengan jumlah tindakan paling sedikit.
 
-Foto awal kolase: pohon kiri atas, awan kanan atas, kolam kiri bawah, rumah kanan bawah. Foto akhir diambil dengan kartu diputar setengah putaran; penanda atas kartu terlihat terbalik. Dalam foto akhir, rumah tampak kiri atas, kolam kanan atas, pohon kiri bawah, awan kanan bawah. Setelah arah kartu disamakan kembali, perubahan susunan yang terjadi ialah ...
+- **A.** Tukar ikan dengan batu saja; satu tindakan.
+- **B.** Tukar ikan dengan gelembung, lalu gelembung dengan batu; dua tindakan.
+- **C.** Tukar batu dengan ikan, lalu batu dengan gelembung; dua tindakan.
+- **D.** Tukar gelembung dengan batu, lalu ikan dengan gelembung; dua tindakan.
 
-A. pohon dan awan bertukar; kolam serta rumah tetap di tempatnya
-B. keempat bentuk pasti berpindah ke sudut yang berlawanan
-C. tidak ada perubahan; seluruh perbedaan berasal dari putaran foto
-D. hanya kolam dan rumah bertukar; pohon serta awan tetap
+**Kunci: B.** Pertukaran ikan dan gelembung memberi batu–ikan–gelembung. Menukar gelembung dan batu menghasilkan gelembung–ikan–batu. Semua tiga posisi awal salah, sehingga satu pertukaran tidak cukup.
 
-**Kunci: A.** Putar kembali foto akhir setengah putaran: awan menjadi kiri atas, pohon kanan atas, kolam kiri bawah, rumah kanan bawah. Dibanding foto awal, hanya pohon dan awan bertukar. Menilai sudut foto tanpa menyamakan penanda kartu akan mengira perpindahan yang berasal dari cara memotret.
+## 88. Sulit — ID 34816
 
-## 89. Sulit
 
-Kertas putih diberi lapisan merah pada seluruh bidang. Setelah kering, sebuah lingkaran ditutup dan bagian di luar lingkaran dicat biru pekat tidak tembus pandang. Penutup lalu diangkat. Bentuk dan warna mana terlihat?
 
-A. lingkaran biru dengan latar merah
-B. lingkaran merah dengan latar biru
-C. lingkaran putih dengan latar biru
-D. seluruh bidang ungu karena merah dan biru selalu bercampur
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-088-v1.png)
 
-**Kunci: B.** Lingkaran terlindung pada tahap biru sehingga mempertahankan merah dari tahap pertama, bukan kembali putih. Bagian luar ditutup biru pekat yang tidak tembus pandang. Data tersebut tidak memakai aturan pencampuran warna basah.
+ Dokumentasi awal menunjukkan posisi pohon, awan, kolam dan rumah. Foto akhir diambil dengan kartu diputar setengah putaran; tanda atas pada kartu tampak terbalik. Setelah foto akhir dikembalikan ke orientasi awal, perubahan apa yang benar-benar terjadi?
 
-## 90. Sulit
+- **A.** Pohon dan awan bertukar tempat; kolam dan rumah tetap.
+- **B.** Semua benda tetap pada tempat awal.
+- **C.** Semua benda berpindah ke sudut berlawanan.
+- **D.** Kolam dan rumah bertukar; pohon serta awan tetap.
 
-Karya memerlukan satu bunga dengan lima kelopak, setiap kelopak berwarna satu lapis. Cap A memiliki empat kelopak karena kelopak atas hilang; cap B juga empat karena kelopak kiri bawah hilang. Tiga kelopak lainnya sama posisi dan ukuran pada kedua cap. Penutup kertas boleh melindungi bagian yang sudah dicetak. Rencana mana menghasilkan lima kelopak tanpa lapis ganda?
+**Kunci: A.** Putar kembali foto akhir 180°. Hasilnya awan kiri atas, pohon kanan atas, kolam kiri bawah, rumah kanan bawah. Hanya dua bentuk di baris atas bertukar.
 
-A. pakai B saja karena empat kelopak sudah mencakup kelopak atas
-B. cetak A lalu B bertumpuk tepat tanpa penutup; lima kelopak pasti masing-masing satu lapis
-C. cetak A lalu geser B sampai tiga kelopaknya tidak bertemu A, tanpa menjaga posisi satu bunga
-D. cetak A, tutup empat kelopak hasilnya, lalu posisikan B tepat sehingga hanya kelopak atas yang mengenai bagian terbuka
+## 89. Sulit — ID 34818
 
-**Kunci: D.** A menyediakan empat kelopak selain atas. B dapat menambahkan atas yang hilang, tetapi tiga kelopaknya akan menimpa jejak A jika tidak dilindungi. Menutup empat hasil A dan menyelaraskan B hanya menambahkan kelopak atas. B saja tetap kehilangan kiri bawah; menggeser B hingga terpisah tidak membentuk bunga pada lima posisi yang diminta.
+Model bidang putih mula-mula seluruhnya berubah menjadi merah. Tahap kedua memakai penutup lingkaran, sedangkan daerah luar diberi biru yang menutupi warna lama. Ketika penutup dilepas, warna apa terlihat?
 
-## 91. Sulit
+- **A.** Lingkaran biru dengan latar merah
+- **B.** Lingkaran merah dengan latar biru
+- **C.** Lingkaran putih dengan latar biru
+- **D.** Seluruh bidang ungu
+
+**Kunci: B.** Daerah lingkaran terlindung dari biru dan mempertahankan merah pada tahap pertama. Daerah luar ditutup biru tak tembus pandang, bukan campuran warna basah.
+
+## 90. Sulit — ID 34820
+
+
+
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-090-v1.png)
+
+ Dalam model cetak digital, A memiliki empat kelopak dan kehilangan kelopak atas. B memiliki empat kelopak dan kehilangan kelopak kiri bawah. Tiga kelopak lainnya berada di posisi sama. Target satu bunga lima kelopak tanpa dua lapis warna pada satu kelopak. Model mana memenuhi?
+
+- **A.** Tampilkan B saja karena sudah memiliki kelopak atas.
+- **B.** Tampilkan A dan B tanpa penutup pada tempat persis sama.
+- **C.** Geser B menjauh dari A agar membentuk bunga lain.
+- **D.** Tampilkan A, lindungi empat kelopak yang sudah terlihat, lalu tambahkan B tepat pada posisi sama hanya di daerah yang belum tertutup.
+
+**Kunci: D.** A mencakup empat posisi selain atas. B menambah posisi atas, tetapi tiga posisi lainnya beririsan dengan A. Melindungi seluruh jejak A sebelum menampilkan B menghasilkan kelopak atas baru tanpa lapisan ganda.
+
+## 91. Sulit — ID 34822
 
 Pada dua foto kolase, kertas perak tampak lebih gelap pada foto kedua. Sepotong acuan kertas putih di sebelahnya tampak sama terang pada kedua foto, dan sudut kamera berbeda. Tidak ada catatan bahan dicat ulang. Kesimpulan mana mempertimbangkan semua petunjuk?
 
-A. seluruh foto pasti lebih gelap karena satu bahan perak tampak gelap, meskipun acuan putih tetap
-B. perak pasti dicat ulang karena acuan putih yang tetap meniadakan pengaruh sudut pada semua bahan
-C. perubahan sudut dan pantulan perak layak diperiksa; acuan putih yang tetap terang tidak mendukung klaim seluruh foto pasti lebih gelap
-D. perak pasti dilepas karena acuan putih tidak berubah warna
+- **A.** seluruh foto pasti lebih gelap karena satu bahan perak tampak gelap, meskipun acuan putih tetap
+- **B.** perak pasti dicat ulang karena acuan putih yang tetap meniadakan pengaruh sudut pada semua bahan
+- **C.** perubahan sudut dan pantulan perak layak diperiksa; acuan putih yang tetap terang tidak mendukung klaim seluruh foto pasti lebih gelap
+- **D.** perak pasti dilepas karena acuan putih tidak berubah warna
 
 **Kunci: C.** Acuan putih yang tetap memberi alasan untuk tidak langsung menyatakan semua bagian foto lebih gelap. Bahan mengilap dapat dipengaruhi sudut pantulan, sehingga perubahan sudut perlu diperiksa. Bukti belum memastikan cat ulang atau pelepasan bahan dan tidak menyatakan semua permukaan bereaksi sama.
 
-## 92. Sulit
+## 92. Sulit — ID 34824
 
-Tiga langkah kolase mempunyai aturan: jendela harus dipotong pada badan rumah sebelum badan ditempel; kertas langit harus ditempel sebelum badan rumah; setelah badan rumah ditempel, jendela tidak dapat dipotong tanpa merusak alas. Urutan mana memenuhi semuanya?
+Pada model kolase rumah, bentuk jendela harus disiapkan pada badan rumah sebelum badan ditempel. Latar langit juga harus terpasang sebelum badan rumah. Pilihan urutan mana memenuhi kedua prasyarat?
 
-A. potong jendela, tempel badan rumah, lalu tutup seluruh badan dengan langit
-B. tempel langit, tempel badan rumah, lalu potong jendela
-C. tempel badan rumah, potong jendela, lalu tempel langit
-D. potong jendela, tempel langit, lalu tempel badan rumah
+- **A.** Siapkan jendela, pasang badan rumah, lalu tutup badan dengan langit.
+- **B.** Pasang langit, pasang badan rumah, baru siapkan jendela.
+- **C.** Pasang badan rumah, siapkan jendela, lalu pasang langit.
+- **D.** Siapkan bentuk jendela, pasang latar langit, lalu pasang badan rumah.
 
-**Kunci: D.** Pemotongan jendela dan pemasangan langit sama-sama harus mendahului pemasangan badan. Pilihan benar memenuhi dua prasyarat itu. Tidak diperlukan aturan bahwa memotong jendela harus mendahului langit, tetapi keduanya harus selesai sebelum badan direkatkan.
+**Kunci: D.** Kedua tahapan persiapan, jendela dan langit, harus mendahului pemasangan badan rumah. Urutan di antara dua tahap awal boleh berbeda selama keduanya selesai terlebih dahulu.
 
-## 93. Sulit
+## 93. Sulit — ID 34826
 
 Enam pita kertas A–F membentuk susunan pada gambar. Lem hanya boleh diberikan pada lokasi P, Q, R, atau S. Di lokasi yang dipilih, semua pita yang bertemu direkatkan ke alas: P memuat A, B, C; Q memuat C, D, E; R memuat A, D, F; S memuat B, E, F. Setiap pita harus terkena lem pada sedikitnya satu ujungnya. Berapa lokasi lem paling sedikit? 
 
-![Ilustrasi soal](gambar/093-1.png)
+![Ilustrasi soal](gambar/93-lokasi-lem.png)
 
 
 
-A. 6 lokasi
-B. 3 lokasi
-C. 4 lokasi
-D. 2 lokasi
+- **A.** 6 lokasi
+- **B.** 3 lokasi
+- **C.** 4 lokasi
+- **D.** 2 lokasi
 
 **Kunci: B.** Setiap dua lokasi hanya mencakup lima pita berbeda, karena keduanya memiliki satu pita bersama. Misalnya P dan Q mencakup A, B, C, D, E tetapi F belum direkatkan. Memilih P, Q, R sudah mencakup keenam pita. Jadi tiga cukup, sedangkan dua belum cukup meskipun masing-masing lokasi bertemu tiga pita.
 
-## 94. Sulit
+## 94. Sulit — ID 34828
 
-Gambar awal mempunyai daun di kiri tangkai dan titik pada ujung atas tangkai di garis tengah. Cap P dibuat langsung dari gambar itu. Untuk cap Q, gambar dicerminkan kiri–kanan dahulu, lalu diputar setengah putaran. Setiap jejak cap tercermin kiri–kanan dari muka capnya. Hasil P dan Q yang benar ialah ...
+Sketsa awal memiliki daun di kiri tangkai dan titik di ujung atas. P memakai sketsa awal sebagai muka cap model. Q mencerminkan sketsa kiri-kanan, lalu memutarnya setengah putaran. Aturan jejak akhir setiap cap adalah cermin kiri-kanan dari mukanya. Bagaimana hasil jejak P dan Q?
 
-A. keduanya berdaun di kanan dan bertitik di atas
-B. keduanya berdaun di kanan; titik P di atas, titik Q di bawah
-C. P berdaun kanan dan bertitik atas; Q berdaun kiri dan bertitik bawah
-D. P berdaun kanan dan bertitik bawah; Q berdaun kanan dan bertitik atas
+- **A.** Keduanya berdaun kanan dan bertitik atas.
+- **B.** Keduanya berdaun kanan; titik P di atas, titik Q di bawah.
+- **C.** P daun kanan titik atas; Q daun kiri titik bawah.
+- **D.** P daun kanan titik bawah; Q daun kanan titik atas.
 
-**Kunci: B.** P hanya melalui satu pencerminan: daun ke kanan, titik tetap atas. Pada Q, pencerminan awal membuat daun kanan dan titik atas; setengah putaran membuat daun kiri dan titik bawah; pencerminan saat dicap membawa daun kembali ke kanan, titik tetap bawah. Sama letak satu bagian belum berarti seluruh hasil identik.
+**Kunci: B.** P mengalami satu cermin sehingga daun kanan dan titik atas. Q: cermin awal menghasilkan daun kanan titik atas; rotasi 180° membuat daun kiri titik bawah; cermin akhir membuat daun kanan titik bawah.
 
-## 95. Sulit
+## 95. Sulit — ID 34830
 
-Dalam model uji gantung guru, beban melewati kertas, sambungan lem, dan pengait. Karya hanya mampu menahan sebanyak bagian yang berkapasitas paling kecil. Kapasitasnya berturut-turut 2, 3, dan 4 penjepit yang sama berat. Satu bagian boleh diperkuat sehingga kapasitas bagian itu bertambah 2 penjepit. Pilihan yang menaikkan kemampuan seluruh karya setinggi mungkin ialah ...
+Model penilaian kolase memberi tiga skor rekaan: kejelasan latar 2, ketepatan susunan 3, dan kesesuaian warna 4. Skor akhir adalah nilai terkecil dari ketiganya. Satu perbaikan model boleh menambah dua poin pada satu aspek saja. Pilihan yang memberi skor akhir tertinggi adalah ...
 
-A. perkuat kertas; kemampuan seluruh karya menjadi 3 penjepit
-B. perkuat kertas; kemampuan seluruh karya menjadi 4 penjepit
-C. perkuat sambungan lem; kemampuan seluruh karya menjadi 5 penjepit
-D. perkuat pengait; kemampuan seluruh karya menjadi 6 penjepit
+- **A.** perbaiki kejelasan latar; skor akhir menjadi 3
+- **B.** perbaiki kejelasan latar; skor akhir menjadi 4
+- **C.** perbaiki ketepatan susunan; skor akhir menjadi 5
+- **D.** perbaiki kesesuaian warna; skor akhir menjadi 6
 
-**Kunci: A.** Kapasitas awal ditahan kertas pada 2. Memperkuat kertas membuat urutannya 4, 3, 4, sehingga sambungan lem menjadi pembatas baru pada 3. Memperkuat lem atau pengait saja tetap meninggalkan kertas pada 2. Jadi keputusan dan kemampuan akhir sama-sama perlu diperiksa, bukan hanya kapasitas bagian yang diperkuat.
+**Kunci: A.** Jika nilai 2 ditambah dua, tiga skor menjadi 4,3,4; nilai terkecil 3. Jika aspek lain diperbaiki, nilai 2 tetap menjadi batas. Model ini tidak mengukur kekuatan bahan atau kelayakan fisik.
 
-## 96. Sulit
+## 96. Sulit — ID 34832
 
 Tujuan kegiatan ialah siswa memilih susunan DAN menempelkan bentuk untuk bercerita. Guru boleh membantu memotong bahan. Catatan A: siswa memilih susunan, guru membantu memotong, siswa menempel. B: siswa memilih susunan, guru menempel semuanya. C: guru menyediakan bentuk siap pakai, siswa memilih susunan dan menempel. D: guru menentukan seluruh letak, siswa menempel. Catatan mana menunjukkan kedua tujuan?
 
-A. C dan D
-B. B dan D
-C. A dan C
-D. A dan B
+- **A.** C dan D
+- **B.** B dan D
+- **C.** A dan C
+- **D.** A dan B
 
 **Kunci: C.** A dan C tetap memperlihatkan siswa memilih susunan serta menempel, dengan bantuan pada bahan yang diizinkan. B belum menunjukkan siswa menempel; D belum menunjukkan siswa memilih susunan. Kesamaan hasil akhir atau kehadiran guru tidak cukup menentukan siapa menjalankan dua kegiatan inti.
 
-## 97. Sulit
+## 97. Sulit — ID 34834
 
-Sebuah daun utuh diwarnai lalu dicapkan. Setelah diangkat, daun robek menjadi dua potong. Ketika pembuat menata kedua potongan berdekatan dan mencapkannya lagi, hasil baru tampak hampir utuh tetapi ada garis putih tipis di tengah. Penjelasan mana paling langsung mengikuti urutan itu?
+Catatan dua hasil cetak menunjukkan jejak daun utuh pada P. Pada Q, gambar sumber terdiri atas dua bagian yang terpisah sedikit, sehingga hasilnya hampir utuh tetapi terdapat garis putih tipis di antara keduanya. Apa penjelasan paling sesuai?
 
-A. garis putih memastikan kertas terbelah, walaupun catatan hanya menyebut daun yang robek
-B. garis luar yang hampir utuh membuktikan kedua bagian daun pasti bertemu rapat tanpa sela
-C. garis putih memastikan daun robek adalah satu-satunya kemungkinan penyebab, tanpa memeriksa kontak kedua bagiannya
-D. garis putih dapat berasal dari sela dua bagian alat yang tidak membawa warna ke daerah itu
+- **A.** Garis putih membuktikan lembar hasil terbelah secara fisik.
+- **B.** Batas luar hampir utuh membuktikan tidak ada sela sama sekali.
+- **C.** Semua garis putih pada karya pasti berasal dari penyebab yang sama.
+- **D.** Garis putih dapat berasal dari sela antara dua bagian yang tidak membawa warna.
 
-**Kunci: D.** Dua bagian alat dapat meninggalkan sela bila tidak bertemu rapat. Urutan peristiwa memberi penjelasan yang masuk akal untuk cetakan ini, tetapi tidak membuktikan kertas terpotong atau berlaku bagi setiap garis putih di karya lain.
+**Kunci: D.** Sela pada sumber jejak dapat membuat daerah itu tidak terkena warna. Data mendukung penjelasan untuk kasus tersebut, bukan bukti semua jejak putih mempunyai sebab yang sama.
 
-## 98. Sulit
+## 98. Sulit — ID 34836
 
-Empat rancangan tempelan diuji pada alas sama: P dengan bahan ringan dan lem tipis, Q dengan bahan ringan dan lem sedang, R dengan bahan berat dan lem sedang, S dengan bahan berat dan lem tipis. Bila ingin memeriksa pengaruh berat bahan pada dua kondisi lem, pasangan mana diperlukan?
 
-A. P–R saja
-B. P–Q dan R–S
-C. Q–S saja
-D. P–S dan Q–R
 
-**Kunci: D.** P–S sama-sama memakai lem tipis sehingga membandingkan ringan dengan berat. Q–R melakukan perbandingan itu pada lem sedang. P–Q dan R–S justru mengubah lem pada berat tetap; pasangan diagonal mengubah dua faktor sekaligus sehingga tidak memisahkan berat.
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-098-v1.png)
 
-## 99. Sulit
+ Empat contoh kolase digital dibedakan menurut ukuran motif dan warna latar. Kelompok ingin menelaah pengaruh ukuran pada dua kondisi latar secara terpisah. Pasangan pembanding mana tepat?
+
+- **A.** P–Q dan R–S
+- **B.** P–R saja
+- **C.** Q–S saja
+- **D.** P–S dan Q–R
+
+**Kunci: D.** P dan S memakai latar putih dengan ukuran kecil/besar. Q dan R memakai latar biru dengan ukuran kecil/besar. Keduanya membandingkan ukuran sambil mempertahankan latar masing-masing. Pasangan diagonal mengubah dua hal.
+
+## 99. Sulit — ID 34838
 
 Semua potongan kolase berbahan daun atau kain. Tiga laporan pengamatannya berbunyi: A “empat potongan, semuanya daun”; B “tiga potongan, ada kain di antaranya”; C “empat potongan, ada kain di antaranya”. Guru memastikan tepat satu laporan benar pada jumlah DAN keterangan kain; dua laporan lainnya masing-masing benar hanya pada salah satu unsur itu. Keadaan karya yang cocok ialah ...
 
-A. empat potongan tanpa kain
-B. tiga potongan tanpa kain
-C. tiga potongan dan ada kain
-D. empat potongan dan ada kain
+- **A.** empat potongan tanpa kain
+- **B.** tiga potongan tanpa kain
+- **C.** tiga potongan dan ada kain
+- **D.** empat potongan dan ada kain
 
 **Kunci: D.** Jika karya memiliki empat potongan dan ada kain, laporan C seluruhnya benar. A benar jumlah tetapi salah karena menyebut semuanya daun, B benar adanya kain tetapi salah jumlah. Empat tanpa kain membuat B salah keduanya; tiga dengan kain membuat A salah keduanya; tiga tanpa kain tidak memberi satu laporan yang benar keduanya. Hanya pilihan empat dengan kain memenuhi pola ketepatan ketiga laporan.
 
-## 100. Sulit
+## 100. Sulit — ID 34840
 
-Delapan potongan sayap berukuran lebar 2 cm dan tinggi 3 cm akan dibuat dari kertas bergaris. Tiap lembar bahan lebarnya 6 cm dan tingginya 4 cm. Garis harus tetap mengikuti tinggi sayap; pola tidak boleh diputar seperempat putaran atau disambung dari potongan kecil. Potongan mengikuti arah tepi lembar. Berapa lembar bahan paling sedikit?
 
-A. 8 lembar
-B. 4 lembar
-C. 3 lembar
-D. 2 lembar
 
-**Kunci: C.** Satu lembar memuat tiga sayap berjajar karena lebarnya 6 dibagi lebar sayap 2. Tingginya 4 hanya muat satu tingkat sayap setinggi 3, bukan dua. Jadi tiap lembar paling banyak tiga: dua lembar memberi enam, sedangkan tiga lembar cukup untuk delapan. Menghitung luas saja dapat menyesatkan karena arah garis dan bentuk potongan membatasi susunan.
+![Ilustrasi soal](gambar/revisi-rupa3-kolase-100-v2.png)
+
+ Delapan kartu sayap pada model digital berukuran 2 cm lebar dan 3 cm tinggi. Satu bidang bahan berukuran 6 cm × 4 cm. Arah garis bahan harus tetap tegak seperti tinggi sayap, sehingga kartu tidak boleh diputar seperempat putaran, ditumpuk, atau digabung dari potongan kecil. Letaknya sejajar tepi bidang. Berapa bidang bahan paling sedikit?
+
+- **A.** 2 bidang
+- **B.** 4 bidang
+- **C.** 3 bidang
+- **D.** 8 bidang
+
+**Kunci: C.** Lebar 6 memuat tiga kartu masing-masing lebar 2. Tinggi 4 hanya memuat satu baris kartu setinggi 3. Jadi satu bidang paling banyak tiga kartu. Dua bidang hanya enam, sedangkan tiga bidang cukup untuk delapan.

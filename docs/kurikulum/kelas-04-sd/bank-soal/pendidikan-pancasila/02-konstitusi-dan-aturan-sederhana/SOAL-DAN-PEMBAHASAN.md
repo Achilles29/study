@@ -1,1101 +1,1173 @@
-# Konstitusi dan aturan sederhana — kelas 4 SD
+# Konstitusi dan aturan sederhana — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 70 ID telah diperiksa melalui paket sumber sebelumnya dan 30 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
 
-Aturan “Kembalikan buku ke rak sesudah dibaca” membantu menjaga ....
+## 1. Mudah — ID 37642
 
-A. buku mudah ditemukan oleh pembaca berikutnya
-B. semua buku harus mempunyai cerita sama
-C. pembaca tidak perlu merawat buku
-D. buku hanya boleh dibaca pemilik rak
+Buku cerita boleh diambil sendiri dari rak. Setelah membaca, semua anak mengembalikan buku pada tempat bertanda sesuai judulnya. Mengapa tanda itu berguna?
 
-**Kunci: A.** Tempat pengembalian yang jelas membantu keteraturan dan penggunaan bersama. Aturan ini tidak menentukan isi cerita atau menjadikan rak milik satu pembaca.
+- **A.** pembaca berikutnya dapat menemukan buku dengan mudah
+- **B.** setiap buku boleh ditukar judulnya
+- **C.** anak hanya dapat membaca satu judul
+- **D.** buku yang sudah selesai dibaca tidak dapat dipinjam lagi
 
-## 2. Mudah
+**Kunci: A.** Tanda judul menunjukkan tempat buku. Mengembalikannya ke tempat semula membuat pencarian berikutnya mudah.
 
-Sebelum masuk kamar Kakak yang pintunya tertutup, Lala mengetuk lalu menunggu jawaban. Ia sedang menunjukkan ....
+## 2. Mudah — ID 37644
 
-A. keinginan mengganti kamar Kakak
-B. penghargaan terhadap ruang pribadi orang lain
-C. hak memakai semua barang di kamar itu
-D. larangan berbicara dengan keluarga
+Pintu kamar Kakak tertutup. Lala hendak meminta penggaris yang ada di dalam. Urutan yang menghargai Kakak ialah ...
 
-**Kunci: B.** Mengetuk dan menunggu jawaban merupakan cara menghargai ruang pribadi. Izin masuk tidak otomatis berarti izin mengambil barang.
+- **A.** ketuk, ambil penggaris, lalu tanyakan siapa pemiliknya
+- **B.** ketuk, tunggu jawaban, lalu minta izin meminjam penggaris
+- **C.** minta izin masuk, lalu ambil semua alat yang diperlukan
+- **D.** panggil Kakak, lalu masuk sebelum ia menjawab
 
-## 3. Mudah
+**Kunci: B.** Izin masuk dan izin meminjam benda adalah dua hal berbeda. Menunggu jawaban dan bertanya melindungi ruang pribadi serta kepemilikan.
+
+## 3. Mudah — ID 37646
 
 Norma membantu orang mengetahui perilaku yang ....
 
-A. semua pilihan kegiatan tanpa mempertimbangkan orang lain
-B. hanya perilaku pada saat sedang diawasi
-C. diharapkan dalam hidup bersama
-D. seluruh kebiasaan kesukaan satu orang
+- **A.** semua pilihan kegiatan tanpa mempertimbangkan orang lain
+- **B.** hanya perilaku pada saat sedang diawasi
+- **C.** diharapkan dalam hidup bersama
+- **D.** seluruh kebiasaan kesukaan satu orang
 
 **Kunci: C.** Norma menjadi pedoman perilaku dalam hubungan bersama. Penerapannya perlu memperhatikan tempat, keadaan, dan penghargaan terhadap orang lain.
 
-## 4. Mudah
+## 4. Mudah — ID 37648
 
-Di kelas berlaku kesepakatan mengangkat tangan sebelum berbicara dalam diskusi. Ketika mempunyai pendapat, Seno sebaiknya ....
+Pada permainan cerita bergilir, kartu bergambar tangan berarti “ingin bicara”, bukan “mulai bicara”. Seno menunjukkan kartu itu ketika Nuri sedang menjelaskan. Apa langkah Seno berikutnya?
 
-A. menuliskan namanya sebagai orang yang sudah bicara
-B. mengangkat tangan dan menunggu kesempatan yang diberikan
-C. menganggap teman diam berarti menolak semua usul
-D. langsung mengulang pendapat saat teman masih berbicara
 
-**Kunci: B.** Tanda ingin berbicara membantu pengaturan giliran. Menunggu kesempatan berbeda dari kehilangan pendapat, dan daftar nama tidak menggantikan kesempatan nyata.
+![Ilustrasi soal](gambar/revisi-panc3-norma-004-v1.png)
 
-## 5. Mudah
+
+
+- **A.** langsung menggantikan cerita Nuri
+- **B.** menunggu tanda giliran dari pemandu
+- **C.** mencatat bahwa ia sudah menyampaikan pendapat
+- **D.** mengembalikan kartu dan meninggalkan permainan
+
+**Kunci: B.** Kartu tangan hanya menyatakan keinginan bicara. Pemandu mengatur giliran setelah pembicara sebelumnya selesai.
+
+## 5. Mudah — ID 37650
 
 Mana kalimat yang berisi aturan, bukan sekadar kabar?
 
-A. “Letakkan sepatu di rak sebelum masuk ruang ini.”
-B. “Kemarin ada tiga pasang sepatu.”
-C. “Rak sepatu itu berwarna cokelat.”
-D. “Aku suka sepatu yang ringan.”
+- **A.** “Letakkan sepatu di rak sebelum masuk ruang ini.”
+- **B.** “Kemarin ada tiga pasang sepatu.”
+- **C.** “Rak sepatu itu berwarna cokelat.”
+- **D.** “Aku suka sepatu yang ringan.”
 
 **Kunci: A.** Kunci mengarahkan tindakan yang perlu dilakukan. Pilihan lain menyampaikan ciri, kejadian lampau, atau kesukaan.
 
-## 6. Mudah
+## 6. Mudah — ID 37652
 
-Di rumah, gelas bekas minum diletakkan pada baki yang disediakan. Setelah minum, Kinan perlu ....
+Di dapur ada dua baki bertulisan “Bersih” dan “Bekas dipakai”. Kinan baru selesai minum. Ke mana gelasnya diletakkan?
 
-A. mengira aturan hanya berlaku pada tamu
-B. menyimpan gelas bekas di rak gelas bersih
-C. mengisi semua gelas di rumah
-D. menaruh gelas bekas pada baki itu
 
-**Kunci: D.** Tindakan mengikuti tempat pengumpulan gelas bekas yang telah ditentukan. Menaruhnya di rak bersih tidak menjalankan aturan tersebut.
+![Ilustrasi soal](gambar/revisi-panc3-norma-006-v1.png)
 
-## 7. Mudah
+
+
+- **A.** baki Bersih
+- **B.** di antara kedua baki
+- **C.** kembali ke lemari gelas bersih
+- **D.** baki Bekas dipakai
+
+**Kunci: D.** Gelas sudah dipakai sehingga masuk baki bekas yang telah ditentukan. Baki bersih dipakai untuk gelas yang belum digunakan.
+
+## 7. Mudah — ID 37654
 
 Guru mengingatkan anak agar tidak memotong pembicaraan. Tujuan yang paling terkait ialah ....
 
-A. menghilangkan kebutuhan mendengarkan alasan
-B. memberi kesempatan orang menyampaikan gagasan sampai selesai
-C. membuat hanya guru boleh berbicara selamanya
-D. menyamakan semua gagasan di kelas
+- **A.** menghilangkan kebutuhan mendengarkan alasan
+- **B.** memberi kesempatan orang menyampaikan gagasan sampai selesai
+- **C.** membuat hanya guru boleh berbicara selamanya
+- **D.** menyamakan semua gagasan di kelas
 
 **Kunci: B.** Mendengarkan sampai selesai menjaga kesempatan dan membantu memahami gagasan. Setelahnya, tanggapan tetap dapat diberikan secara tertib.
 
-## 8. Mudah
+## 8. Mudah — ID 37656
 
-Adit tidak tahu arti gambar pada papan aturan kelas. Langkah yang membantunya ialah ....
+Adit melihat tanda “Kartu biru berarti ...” dengan bagian penjelasan terhapus. Sebelum menggunakan kartu, ia sebaiknya ...
 
-A. memakai arti dari permainan lain tanpa menanyakannya
-B. meminta penjelasan maknanya sebelum mengikuti kegiatan
-C. mengikuti tebakan teman yang juga belum tahu
-D. menjalankan kegiatan lebih dahulu lalu menanyakan tanda sesudahnya
+- **A.** mengikuti arti warna dari permainan lain
+- **B.** menanyakan arti kartu kepada pemandu
+- **C.** menggunakan arti yang disukai semua teman terdekat
+- **D.** memilih arti kartu setelah permainan selesai
 
-**Kunci: B.** Meminta penjelasan mencegah salah memahami tindakan yang diminta. Bentuk gambar perlu dikaitkan dengan penjelasan yang disepakati.
+**Kunci: B.** Arti tanda berasal dari kesepakatan kegiatan, bukan dari warna itu sendiri. Penjelasan pemandu membantu semua memahami tanda yang sama.
 
-## 9. Mudah
+## 9. Mudah — ID 37658
 
 “Tolong” paling tepat dipakai ketika ....
 
-A. menyatakan bahwa semua permintaan wajib dipenuhi
-B. mengumumkan bahwa tugas sudah selesai
-C. meminta bantuan dengan menghargai orang yang diminta
-D. mengganti izin pemilik barang yang belum diberikan
+- **A.** menyatakan bahwa semua permintaan wajib dipenuhi
+- **B.** mengumumkan bahwa tugas sudah selesai
+- **C.** meminta bantuan dengan menghargai orang yang diminta
+- **D.** mengganti izin pemilik barang yang belum diberikan
 
 **Kunci: C.** Kata tolong membantu menyampaikan permintaan dengan santun. Orang tetap perlu memperhatikan kemampuan, kesediaan, dan izin yang relevan.
 
-## 10. Mudah
+## 10. Mudah — ID 37660
 
-Setelah menerima bantuan mengambil buku, ucapan yang sesuai ialah ....
+Nuri baru menerima bantuan membawa tiga buku. Ia masih perlu mengambil sebuah buku lain, tetapi Seno harus kembali ke kelompoknya. Ucapan yang menghargai bantuan dan waktu Seno ialah ...
 
-A. “Ambilkan buku lain juga, tadi berarti kamu sudah setuju membantu semuanya.”
-B. “Bantuanmu tidak perlu disebut karena bukunya milikku.”
-C. “Terima kasih sudah membantu.”
-D. “Sekarang tugas mengambil buku selalu milikmu.”
+- **A.** “Terima kasih. Tunggu dulu sampai semua buku selesai, ya.”
+- **B.** “Seno, tadi kamu sudah membantu, jadi buku terakhir juga tugasmu.”
+- **C.** “Terima kasih, Seno. Aku akan mengambil buku terakhir.”
+- **D.** “Buku terakhir belum terambil, jadi pekerjaanmu tadi tidak dihitung.”
 
-**Kunci: C.** Ucapan terima kasih mengakui bantuan yang sudah diterima. Satu bantuan belum berarti orang itu menyetujui semua permintaan berikutnya, dan kepemilikan buku tidak menghapus bantuan mengambilkannya.
+**Kunci: C.** Ucapan terima kasih mengakui bantuan nyata. Satu bantuan bukan izin untuk membebankan seluruh pekerjaan kepada orang yang membantu.
 
-## 11. Mudah
+## 11. Mudah — ID 37662
 
-Bola tidak sengaja mengenai pot hingga bergeser. Dina melihatnya dan mengakui kejadian itu. Kejujuran Dina tampak karena ia ....
+Dina tidak sengaja menyenggol tumpukan kartu sehingga jatuh. Guru bertanya apa yang terjadi. Ucapan yang sesuai keadaan ialah ...
 
-A. mengganti waktu kejadian supaya ceritanya lebih menarik
-B. memastikan dirinya tidak perlu membantu lagi
-C. menceritakan kejadian sesuai yang diketahui
-D. membiarkan orang lain dituduh agar urusan cepat selesai
+- **A.** “Kartunya jatuh ketika aku lewat, tetapi aku tidak menyenggolnya.”
+- **B.** “Aku merapikan kartu, jadi tidak perlu menjelaskan mengapa jatuh.”
+- **C.** “Aku menyenggol kartu tadi. Kartunya jatuh. Aku akan merapikannya.”
+- **D.** “Kartunya jatuh karena orang sebelumnya menaruhnya salah.”
 
-**Kunci: C.** Kejujuran menyampaikan keadaan sebenarnya, termasuk bagian yang kurang menguntungkan diri sendiri. Tindak lanjut tetap dibicarakan dengan pendamping.
+**Kunci: C.** Dina mengetahui bahwa ia menyenggol kartu. Ia dapat menyampaikan keadaan sebenarnya dan membantu memperbaiki akibatnya tanpa menuduh orang lain.
 
-## 12. Mudah
+## 12. Mudah — ID 37664
 
-Kelas menyepakati suara pelan saat teman membaca mandiri. Raka ingin bertanya kepada guru. Cara yang sesuai ialah ....
+Saat membaca mandiri, kelas menjaga suara pelan. Raka perlu memahami satu kata sebelum dapat melanjutkan bacaan. Bagaimana ia dapat bertanya tanpa mengganggu pembaca lain?
 
-A. menganggap aturan pelan melarang semua pertanyaan selamanya
-B. berteriak dari ujung kelas agar cepat terdengar
-C. meminta semua pembaca berhenti tanpa alasan
-D. mendekat melalui jalur yang diizinkan dan bertanya pelan
+- **A.** meminta teman sekelas berhenti membaca untuk menjawab
+- **B.** menunggu seluruh pelajaran selesai walau guru tersedia
+- **C.** membaca pertanyaannya keras-keras agar semua dapat mendengar
+- **D.** mendekati guru dan bertanya pelan ketika diberi kesempatan
 
-**Kunci: D.** Kebutuhan bertanya dapat dilakukan sambil menjaga suasana membaca. Aturan suara pelan bukan larangan meminta bantuan.
+**Kunci: D.** Aturan suara pelan menjaga konsentrasi pembaca. Bertanya dengan suara pelan kepada guru mempertahankan kesempatan belajar Raka tanpa mengganggu yang lain.
 
-## 13. Mudah
+## 13. Mudah — ID 37666
 
 Aturan rumah dan sekolah dapat berbeda dalam hal tertentu karena ....
 
-A. orang di rumah tidak memerlukan penghargaan
-B. sikap jujur hanya diperlukan di sekolah
-C. semua aturan sekolah otomatis berlaku di setiap rumah
-D. kegiatan dan keadaan tempatnya dapat berbeda
+- **A.** orang di rumah tidak memerlukan penghargaan
+- **B.** sikap jujur hanya diperlukan di sekolah
+- **C.** semua aturan sekolah otomatis berlaku di setiap rumah
+- **D.** kegiatan dan keadaan tempatnya dapat berbeda
 
 **Kunci: D.** Konteks memengaruhi aturan khusus, misalnya tempat menyimpan sepatu. Nilai kejujuran dan penghargaan tetap penting di kedua lingkungan.
 
-## 14. Mudah
+## 14. Mudah — ID 37668
 
-Sampah bekas kegiatan perlu dibuang di tempat yang ditentukan agar ....
+Usai membuat kolase, setiap kelompok perlu meninggalkan meja siap dipakai kelompok berikutnya. Manakah keadaan yang menunjukkan aturan itu telah dilakukan?
 
-A. ruang bersama tetap bersih dan nyaman digunakan
-B. hanya petugas yang perlu mengetahui tempat sampah
-C. pemakai berikutnya yang menentukan siapa pemilik sampah
-D. sisa kegiatan cukup dipindah ke bawah meja agar tidak terlihat
 
-**Kunci: A.** Pengelolaan sampah menjaga kebersihan ruang bersama. Semua pengguna tetap perlu bertanggung jawab pada sisa kegiatannya.
+![Ilustrasi soal](gambar/revisi-panc3-norma-014-v1.png)
 
-## 15. Mudah
+
+
+- **A.** meja B, sisa bahan telah dikumpulkan dan permukaannya bersih
+- **B.** meja A, karya rapi tetapi potongan kertas tersisa
+- **C.** meja C, semua sisa kertas dipindah ke lantai
+- **D.** meja D, potongan kertas ditutupi lembar tugas
+
+**Kunci: A.** Meja siap digunakan jika sisa kegiatan ditangani, bukan hanya tersembunyi. B menunjukkan permukaan kosong dan bersih serta sisa bahan pada wadah.
+
+## 15. Mudah — ID 37670
 
 Saat melewati orang yang sedang berbincang di jalan masuk, Ema berkata “Permisi” dan berjalan hati-hati. Perilaku ini terutama menunjukkan ....
 
-A. hak berjalan tanpa memperhatikan sekitar
-B. kesantunan ketika berinteraksi dengan orang lain
-C. keharusan berhenti berbicara sepanjang hari
-D. izin mengambil barang orang yang dilewati
+- **A.** hak berjalan tanpa memperhatikan sekitar
+- **B.** kesantunan ketika berinteraksi dengan orang lain
+- **C.** keharusan berhenti berbicara sepanjang hari
+- **D.** izin mengambil barang orang yang dilewati
 
 **Kunci: B.** Ucapan permisi serta gerak hati-hati menunjukkan penghargaan terhadap orang lain. Ucapan itu tidak menghapus kebutuhan memperhatikan ruang.
 
-## 16. Mudah
+## 16. Mudah — ID 37672
 
-Daftar aturan kelas sebaiknya dapat ....
+Empat anak akan memainkan permainan baru. Aturan sudah tertulis, tetapi seorang anak belum lancar membaca. Agar semua dapat mulai dengan aturan yang sama, pemandu perlu ...
 
-A. dipahami oleh anggota kelas yang akan menjalankannya
-B. ditempel tanpa penjelasan meskipun masih ada yang tidak mengerti
-C. disampaikan setelah orang dinyatakan melanggar bagian yang belum dijelaskan
-D. dibaca ketua saja lalu dianggap dipahami semua anggota
+- **A.** membacakan dan mencontohkan aturan, lalu memeriksa apakah semua memahami
+- **B.** mengulang teks hanya kepada anak yang sudah lancar membaca
+- **C.** mengurangi giliran anak yang belum lancar membaca
+- **D.** menambahkan tanda tangan semua anak tanpa penjelasan
 
-**Kunci: A.** Aturan yang dipahami bersama memudahkan pelaksanaan dan pemeriksaan. Pengumuman kepada satu orang belum memastikan semua memahami.
+**Kunci: A.** Bentuk penjelasan dapat disesuaikan dengan kebutuhan. Membacakan dan memberi contoh membantu semua mendapatkan informasi yang sama sebelum bermain.
 
-## 17. Mudah
+## 17. Mudah — ID 37674
 
-Tamu datang saat Nuri belajar. Dalam keluarga itu disepakati menyapa tamu lalu meminta izin bila akan melanjutkan belajar. Perilaku yang sesuai ialah ....
+Waktu belajar Nuri hampir selesai ketika tamu keluarga datang. Keluarganya sepakat menyapa tamu dahulu lalu meminta izin bila masih ada tugas. Ucapan Nuri yang tepat ialah ...
 
-A. mengatakan bahwa semua tamu harus mengerjakan tugasnya
-B. mengira menyapa berarti harus berhenti belajar sepanjang hari
-C. menyapa lalu meminta izin dengan sopan untuk melanjutkan belajar
-D. langsung menjanjikan bermain meski akan tetap belajar
+- **A.** “Aku akan ikut mengobrol sampai selesai,” meskipun masih akan belajar
+- **B.** “Tolong kerjakan tugasku supaya aku dapat menemani tamu.”
+- **C.** “Selamat sore. Bolehkah aku menyelesaikan tugas dulu?”
+- **D.** “Selamat sore. Semua orang harus menunggu sampai tugasku dinilai.”
 
-**Kunci: C.** Kesantunan dapat berjalan bersama pengaturan kegiatan. Nuri memberi sapaan dan penjelasan tanpa janji yang bertentangan dengan rencananya.
+**Kunci: C.** Ucapan pertama memenuhi dua bagian kesepakatan: sapaan dan permintaan izin melanjutkan kegiatan. Nuri tidak perlu berjanji melakukan hal yang berbeda dari rencananya.
 
-## 18. Mudah
+## 18. Mudah — ID 37676
 
-Tanda “Antre mulai di sini” menunjukkan ....
+Pada kartu permainan, nomor antrean diberikan dari sisi bertanda “Mulai”. Penanda mana menunjukkan tempat bergabung bagi peserta yang baru datang?
 
-A. tempat awal barisan yang digunakan menurut aturan
-B. nama orang yang sudah selesai dilayani
-C. tempat pengantre baru boleh langsung mendahului
-D. tempat menunggu yang boleh diganti setiap orang tanpa penjelasan
 
-**Kunci: A.** Tulisan menunjukkan tempat awal barisan. Tulisan itu bukan catatan siapa sudah selesai dilayani, izin mendahului, atau izin setiap orang mengganti letak antrean sendiri.
+![Ilustrasi soal](gambar/revisi-panc3-norma-018-v1.png)
 
-## 19. Mudah
+
+
+- **A.** A
+- **B.** B
+- **C.** C
+- **D.** D
+
+**Kunci: A.** A diberi tulisan Mulai. Penanda lain menunjukkan giliran saat ini, tempat selesai, dan kotak kartu. Peserta baru mengambil nomor di penanda awal.
+
+## 19. Mudah — ID 37678
 
 Arga meminjam penggaris dengan izin untuk satu pelajaran. Pelajaran itu selesai. Ia perlu ....
 
-A. menganggap izin sekali berlaku tanpa batas
-B. mengembalikan sesuai waktu izin atau meminta perpanjangan
-C. memberikannya kepada orang lain sebagai hadiah
-D. menyimpannya sampai pemilik membeli penggaris baru
+- **A.** menganggap izin sekali berlaku tanpa batas
+- **B.** mengembalikan sesuai waktu izin atau meminta perpanjangan
+- **C.** memberikannya kepada orang lain sebagai hadiah
+- **D.** menyimpannya sampai pemilik membeli penggaris baru
 
 **Kunci: B.** Izin mempunyai batas penggunaan. Keinginan memakai lagi perlu dibicarakan, bukan dianggap perpanjangan otomatis.
 
-## 20. Mudah
+## 20. Mudah — ID 37680
 
-Tindakan yang menunjukkan menaati aturan meskipun tidak diawasi ialah ....
+Dalam permainan merangkai balok, semua peserta sepakat mengembalikan balok setelah selesai. Pemandu meninggalkan meja sebentar. Tindakan yang tetap memenuhi kesepakatan ialah ...
 
-A. menunggu guru kembali sebelum mengakui barang rusak
-B. menuliskan nama teman sebagai pelaku yang belum diketahui
-C. tetap menaruh sisa bahan pada tempatnya saat guru keluar sebentar
-D. mengubah catatan kegiatan agar tampak sudah rapi
+- **A.** menyimpan balok agar dapat dipakai pada giliran yang belum disepakati
+- **B.** mencentang pengembalian dahulu lalu meninggalkan balok di meja
+- **C.** mengembalikan balok saat sudah selesai walau pemandu belum kembali
+- **D.** menunggu sampai pemandu melihat agar pengembalian dapat dinilai
 
-**Kunci: C.** Pelaksanaan aturan tidak bergantung pada ada orang yang melihat. Catatan perlu sesuai tindakan dan informasi yang benar.
+**Kunci: C.** Kesepakatan berlaku pada waktu selesai, bukan hanya saat pemandu melihat. Mengembalikan benda secara nyata berbeda dari sekadar memberi tanda.
 
-## 21. Mudah
+## 21. Mudah — ID 37682
 
 “Jangan menempel apa pun pada pintu ini.” Yang dilarang oleh tulisan itu ialah ....
 
-A. menempel label pada semua tempat yang diizinkan
-B. melewati semua pintu di sekolah
-C. membuka buku di dekat pintu
-D. menempel benda pada pintu tersebut
+- **A.** menempel label pada semua tempat yang diizinkan
+- **B.** melewati semua pintu di sekolah
+- **C.** membuka buku di dekat pintu
+- **D.** menempel benda pada pintu tersebut
 
 **Kunci: D.** Kata pada pintu ini membatasi lokasi larangan. Larangan tidak diperluas menjadi semua kegiatan atau semua tempat tanpa dasar.
 
-## 22. Mudah
+## 22. Mudah — ID 70660
 
-Nama konstitusi tertulis Negara Republik Indonesia ialah ...
+Guru menunjukkan naskah hukum dasar tertulis negara Indonesia. Judul yang tepat pada naskah itu adalah ... .
 
-A. buku tata tertib setiap kelas
-B. daftar giliran piket
-C. buku catatan ketua kelompok
-D. Undang-Undang Dasar Negara Republik Indonesia Tahun 1945
+- **A.** Tata Tertib Perpustakaan Sekolah
+- **B.** Kesepakatan Piket Kelas IV
+- **C.** Panduan Permainan Kelompok
+- **D.** Undang-Undang Dasar Negara Republik Indonesia Tahun 1945
 
-**Kunci: D.** UUD NRI Tahun 1945 merupakan konstitusi tertulis negara. Tata tertib kelas memiliki lingkup dan fungsi berbeda.
+**Kunci: D.** UUD Negara Republik Indonesia Tahun 1945 adalah konstitusi tertulis negara. Aturan sekolah dan kelompok mempunyai lingkup berbeda.
 
-## 23. Mudah
+## 23. Mudah — ID 70662
 
-Aturan kelas meminta mengembalikan gunting ke wadah setelah dipakai. Tujuan yang paling langsung ialah ...
+Di kelas, alat mewarnai wajib dikembalikan ke tempat bertanda setelah dipakai. Manfaat paling langsung bagi kelompok berikutnya ialah ... .
 
-A. semua murid harus mempunyai gunting sendiri
-B. ketua boleh menyimpan alat bersama selamanya
-C. alat mudah ditemukan dan ruang tetap tertata
-D. anak yang datang terakhir tidak boleh belajar
+- **A.** kelompok pertama dapat menyimpan semua alat untuk dirinya
+- **B.** alat tidak perlu diperiksa lagi selama tahun ajaran
+- **C.** alat mudah ditemukan dan dapat dipakai sesuai giliran
+- **D.** kelompok berikutnya harus membeli alat sendiri
 
-**Kunci: C.** Aturan mengatur pemakaian serta pengembalian alat bersama; tujuannya bukan mengambil hak belajar atau mengubahnya menjadi milik pribadi.
+**Kunci: C.** Pengembalian pada tempat yang disepakati menjaga alat tersedia dan dapat ditemukan oleh pengguna berikutnya.
 
-## 24. Mudah
+## 24. Mudah — ID 70664
 
-Aturan sekolah perlu dibaca agar warga sekolah mengetahui ...
+Nala baru bergabung dengan kelas. Ia mendapat salinan kesepakatan penggunaan ruang baca. Apa yang dapat ia ketahui dari salinan itu?
 
-A. siapa yang boleh tidak pernah mengikuti aturan
-B. apa yang perlu diikuti dan mengapa aturan itu dibuat
-C. cara mengganti semua keputusan guru sendiri
-D. bahwa semua aturan rumah pasti sama dengan sekolah
+- **A.** siapa saja yang boleh mengabaikan aturan tanpa alasan
+- **B.** cara menggunakan ruang baca sesuai ketentuan kelas
+- **C.** seluruh kebiasaan keluarga teman sekelas
+- **D.** cara menentukan aturan negara sendiri
 
-**Kunci: B.** Pemahaman aturan membantu pelaksanaan sesuai tujuan dan lingkupnya. Aturan di tempat berbeda tidak otomatis identik.
+**Kunci: B.** Kesepakatan memberikan pedoman bagi kegiatan yang diatur, bukan seluruh informasi di luar lingkupnya.
 
-## 25. Mudah
+## 25. Mudah — ID 70666
 
-Dalam diskusi aturan kelas, murid yang ingin meminta penjelasan sebaiknya ...
+Rafi membaca kalimat “Kembalikan alat sebelum sesi berakhir”, tetapi belum tahu waktu berakhirnya sesi. Tindakan pertama yang tepat ialah ... .
 
-A. berpura-pura memahami lalu menebak semuanya
-B. mengubah tulisan sebelum dibahas
-C. bertanya dengan tertib tentang bagian yang belum dipahami
-D. melarang teman lain bertanya
+- **A.** memilih waktu sendiri lalu memberlakukannya bagi semua teman
+- **B.** menunggu sampai sesi berikutnya tanpa meminta penjelasan
+- **C.** menanyakan waktu berakhir kepada guru atau pemandu sesi
+- **D.** mengganti kalimat aturan menjadi sesudah sesi selesai
 
-**Kunci: C.** Bertanya memberi kesempatan memperjelas aturan agar dapat diikuti. Memahami belum tentu terjadi hanya karena tulisan sudah tersedia.
+**Kunci: C.** Meminta penjelasan tentang batas waktu membantu mengikuti maksud aturan yang sudah ada.
 
-## 26. Mudah
+## 26. Mudah — ID 70668
 
-Aturan penggunaan perpustakaan berlaku ketika memakai fasilitas perpustakaan. Keterangan ketika memakai fasilitas menunjukkan ...
+Papan di ruang baca menyatakan “Bacalah dengan suara pelan selama kegiatan membaca bersama.” Ketentuan itu terutama mengatur ... .
 
-A. nama seluruh pembuat buku
-B. lingkup keadaan berlakunya aturan
-C. bahwa aturan boleh diabaikan kapan pun
-D. jumlah semua murid sekolah
+- **A.** waktu belajar setiap keluarga di rumah
+- **B.** cara menjaga suasana saat kegiatan membaca bersama
+- **C.** seluruh kegiatan olahraga di lapangan
+- **D.** jenis makanan yang dibawa ke sekolah
 
-**Kunci: B.** Lingkup memberi tahu keadaan yang diatur. Mengetahui lingkup tidak sama dengan memperoleh izin mengabaikan aturan.
+**Kunci: B.** Keterangan tempat dan kegiatan pada papan membatasi konteks aturan yang sedang dibahas.
 
-## 27. Mudah
+## 27. Mudah — ID 70670
 
-Kelas menyepakati antre memakai alat. Anak yang paling cepat datang tetap perlu ...
+Aturan kelas memberi satu giliran kepada setiap kelompok sebelum kelompok mana pun mengambil giliran kedua. Kelompok B baru selesai mencoba alat dan hendak mencoba lagi. Apa yang perlu diperhatikan?
 
-A. mengikuti urutan dan petunjuk yang disepakati
-B. menganggap kecepatannya mengganti aturan
-C. menetapkan jumlah jatah semua orang sendiri
-D. mengambil seluruh giliran temannya
+- **A.** tunggu sampai semua kelompok lain memperoleh giliran pertama
+- **B.** langsung mencoba karena B sudah mengetahui cara memakai alat
+- **C.** mengambil giliran kelompok lain jika B ingin lebih lama
+- **D.** menghapus nama B dari daftar supaya bebas mencoba
 
-**Kunci: A.** Kedatangan cepat bukan izin menghapus kesempatan orang lain. Pelaksanaan mengikuti aturan antre yang berlaku.
+**Kunci: A.** Aturan satu giliran pertama untuk semua kelompok menjaga kesempatan pengguna lain sebelum putaran kedua.
 
-## 28. Mudah
+## 28. Mudah — ID 70672
 
-Tulisan aturan rusak sehingga satu bagian tidak terbaca. Bantuan yang paling tepat ialah ...
+Pada daftar peminjaman, tulisan waktu pengembalian terhapus, tetapi nama alat masih jelas. Apa yang sebaiknya dilakukan sebelum memilih waktu kembali?
 
-A. menghapus seluruh aturan tanpa pembahasan
-B. menganggap bagian hilang pasti berarti bebas melakukan apa saja
-C. menebak kalimat lalu memaksa teman menurutinya
-D. meminta guru memperjelas bagian itu sebelum digunakan
+- **A.** tetapkan waktu baru sendiri dan beri tahu semua peminjam
+- **B.** anggap nama alat cukup sehingga tidak ada waktu kembali
+- **C.** hapus nama alat agar seluruh daftar menjadi kosong
+- **D.** minta petugas memastikan kembali ketentuan waktunya
 
-**Kunci: D.** Bagian yang tidak terbaca perlu dikonfirmasi. Ketidakjelasan tidak menjadi dasar membuat aturan sepihak.
+**Kunci: D.** Bagian aturan yang belum terbaca perlu dikonfirmasi; kehilangan satu rincian tidak membuat semua ketentuan bebas.
 
-## 29. Mudah
+## 29. Mudah — ID 70674
 
-Perbedaan antara UUD negara dan kesepakatan kelompok kelas terutama terletak pada ...
+Ketua kelas mengatakan bahwa kesepakatan piket memiliki kedudukan yang sama dengan UUD negara. Apa perbedaan paling mendasar yang perlu dijelaskan?
 
-A. jumlah gambar pada sampul
-B. warna kertas yang wajib dipakai
-C. lingkup serta kedudukannya
-D. panjang nama pembacanya
+- **A.** Keduanya berbeda hanya karena jumlah halaman pada kertas.
+- **B.** Kesepakatan piket mengatur seluruh lembaga negara, sedangkan UUD mengatur satu kelas.
+- **C.** UUD mengatur dasar penyelenggaraan negara; kesepakatan piket mengatur kegiatan bersama di kelas.
+- **D.** Kedua aturan dibuat dan berlaku hanya untuk kelompok piket.
 
-**Kunci: C.** Konstitusi negara dan aturan kelompok mengatur lingkup berbeda serta memiliki kedudukan berbeda; tampilan kertas bukan pembeda utamanya.
+**Kunci: C.** UUD merupakan konstitusi negara. Kesepakatan piket memiliki tujuan serta lingkup aktivitas kelas, bukan kedudukan konstitusi.
 
-## 30. Mudah
+## 30. Mudah — ID 70676
 
-Daftar piket sudah disepakati, tetapi satu nama salah ejaan. Perbaikan yang tepat ialah ...
+Daftar giliran sudah disepakati. Nama “Sinta” salah ditulis “Santi”, padahal anggota dan gilirannya sudah jelas. Perbaikan yang tepat ialah ... .
 
-A. menghapus pemilik nama dari kelompok
-B. menganggap semua jadwal pasti salah
-C. mengganti seluruh aturan negara
-D. membetulkan nama sesuai data tanpa menghapus giliran orang itu
+- **A.** hapus giliran Sinta karena daftar mengandung kesalahan ketik
+- **B.** ganti jadwal seluruh anggota tanpa membahas lagi
+- **C.** tambahkan dua giliran bagi Sinta tanpa melihat aturan
+- **D.** betulkan ejaan nama dan pertahankan giliran yang disepakati
 
-**Kunci: D.** Kesalahan ejaan diperbaiki pada bagiannya. Hak serta tanggung jawab peserta tidak perlu dihapus karena penulisan nama keliru.
+**Kunci: D.** Koreksi ejaan memperjelas pihak yang dimaksud, tidak mengubah pembagian giliran yang telah disepakati.
 
-## 31. Sedang
+## 31. Sedang — ID 37702
 
-Di kelas, anak boleh berdiskusi pelan saat kerja kelompok, tetapi diminta tenang saat membaca mandiri. Mengapa kedua arahan tidak harus bertentangan?
+Dua kartu memuat arahan: K “Berdiskusi dengan suara pelan” untuk kerja kelompok; L “Baca dalam hati” untuk baca mandiri. Rina berkata kedua kartu saling bertentangan. Apa penjelasan yang tepat?
 
-A. kedua arahan berlaku pada kegiatan yang berbeda
-B. aturan membaca selalu menghapus kegiatan kelompok
-C. satu anak bebas memilih arahan yang disukai tanpa melihat kegiatan
-D. aturan pelan berarti semua pembicaraan harus keras
 
-**Kunci: A.** Syarat kegiatan menentukan penerapan arahan. Berbicara pelan pada diskusi dan tenang saat membaca dapat sama-sama mendukung tujuan masing-masing.
+![Ilustrasi soal](gambar/revisi-panc3-norma-031-v1.png)
 
-## 32. Sedang
 
-Papan ruang baca menyebut “Kembalikan buku ke meja petugas.” Tama merapikan buku pinjaman langsung ke sembarang rak agar terlihat cepat selesai. Bagian yang belum sesuai ialah ....
 
-A. letak buku sekarang cukup terlihat rapi meskipun tidak diperiksa petugas
-B. buku yang sudah dibaca harus dipinjam pulang lebih dahulu
-C. memilih rak menurut kesukaan dapat mengganti ketentuan pengembalian
-D. tempat pengembalian yang ditentukan tidak diikuti
+- **A.** K dan L berlaku untuk kegiatan berbeda, sehingga dapat digunakan bergantian
+- **B.** L selalu menggantikan K meskipun kelompok sedang berdiskusi
+- **C.** K berlaku pada siapa pun yang memegang kartu meski sedang baca mandiri
+- **D.** dua kartu harus diganti menjadi satu kegiatan yang sama
 
-**Kunci: D.** Tujuan rapi tidak menghapus prosedur pengembalian yang dipakai petugas. Buku pada rak sembarang dapat menyulitkan pemeriksaan dan pencarian.
+**Kunci: A.** Arahan K mendukung diskusi dan L mendukung baca mandiri. Keduanya dapat dipakai sesuai kegiatan masing-masing.
 
-## 33. Sedang
+## 32. Sedang — ID 37704
 
-Keluarga sepakat suara pelan setelah pukul delapan malam karena ada yang beristirahat. Pada pukul setengah sembilan, Riri mengerjakan tugas dengan alat yang berbunyi keras. Apa yang perlu dibicarakan?
+Di ruang baca, pengunjung mengembalikan buku ke meja petugas agar jenis buku dicatat. Tama menaruh buku pinjaman rapi di rak. Apa yang masih perlu dilakukan?
 
-A. bahwa tugas sekolah otomatis mengizinkan suara apa pun
-B. bahwa semua anggota harus bangun sampai tugas selesai
-C. cara atau waktu mengerjakan yang tidak mengabaikan waktu istirahat
-D. penghapusan semua tugas sekolah Riri
+- **A.** cukup catat bahwa rak tampak rapi
+- **B.** minta petugas menganggap rak yang dipilih sebagai meja pengembalian
+- **C.** ambil buku lain dari rak untuk menggantikan buku pinjaman
+- **D.** serahkan buku di meja petugas sesuai cara pengembalian
 
-**Kunci: C.** Dua kebutuhan perlu dicari pengaturan yang sesuai, misalnya cara lebih tenang atau waktu lain dengan pendamping. Pentingnya tugas tidak otomatis membatalkan kebutuhan istirahat.
+**Kunci: D.** Rak rapi belum memenuhi ketentuan pengembalian. Petugas perlu menerima dan mencatat buku yang dikembalikan.
 
-## 34. Sedang
+## 33. Sedang — ID 37706
 
-Ketentuan piket menyebut meja dibersihkan sesudah digunakan. Meja Lia tampak bersih sebelum ia berkarya, tetapi masih ada serpihan setelahnya. Apakah pemeriksaan awal sudah cukup?
+Keluarga sepakat menggunakan suara pelan setelah pukul delapan malam. Riri perlu menyelesaikan tugas membaca nyaring pada pukul setengah sembilan. Apa usul yang menjaga tugas dan waktu istirahat?
 
-A. sudah, karena catatan awal dapat dipakai tanpa melihat perubahan
-B. belum, karena hasil karya juga harus selalu dibuang bersama sampah
-C. belum, keadaan setelah pemakaian juga perlu diperiksa dan dirapikan
-D. sudah, jika serpihan dipindah ke tepi meja tanpa dikumpulkan
+- **A.** latih semua bacaan keras-keras karena tugas harus diprioritaskan
+- **B.** hentikan seluruh kegiatan belajar setelah pukul delapan
+- **C.** bicarakan dengan pendamping cara atau waktu berlatih yang tidak mengganggu orang beristirahat
+- **D.** ubah waktu istirahat setiap anggota tanpa meminta persetujuan
 
-**Kunci: C.** Aturan menyangkut keadaan sesudah digunakan. Pemeriksaan sebelum kegiatan tidak memastikan tidak ada sisa kegiatan kemudian.
+**Kunci: C.** Aturan memiliki tujuan menjaga istirahat. Kebutuhan belajar tetap penting; mencari pengaturan yang sesuai melalui pembicaraan menjaga kedua kebutuhan.
 
-## 35. Sedang
+## 34. Sedang — ID 37708
 
-Ketua kelompok memberi izin memakai pensilnya sendiri. Sari mengira izin itu juga untuk gunting sekolah yang ada di dekatnya. Mengapa perlu diperjelas?
+Meja Lia sudah bersih sebelum prakarya, tetapi sesudahnya masih ada serpihan. Kartu piket mengharuskan meja bersih setelah kegiatan. Mana catatan yang sesuai hasil pemeriksaan?
 
-A. kewenangan dan benda dalam izin belum tentu sama
-B. letak benda menentukan pemilik tanpa informasi lain
-C. semua benda di dekat pensil otomatis milik ketua
-D. izin siapa pun selalu berlaku pada alat sekolah
+- **A.** sebelum: bersih; sesudah: selesai karena sudah diperiksa pertama kali
+- **B.** sebelum: belum bersih; sesudah: bersih
+- **C.** sebelum: bersih; sesudah: masih perlu dirapikan
+- **D.** dua pemeriksaan selesai tanpa catatan keadaan
 
-**Kunci: A.** Izin atas pensil pribadi tidak otomatis mencakup gunting sekolah. Benda, pemilik, dan batas izin perlu jelas.
+**Kunci: C.** Hasil awal tidak menjamin keadaan akhir. Masih adanya serpihan setelah kegiatan berarti ketentuan belum dilaksanakan sepenuhnya.
 
-## 36. Sedang
+## 35. Sedang — ID 37710
+
+Sari boleh memakai pensil pribadi milik ketua kelompok. Di tempat yang sama ada gunting sekolah. Ia ingin meminjam gunting. Apa yang perlu dicek?
+
+- **A.** apakah ada izin untuk gunting dari pihak yang berwenang mengaturnya
+- **B.** apakah letak kedua alat berdekatan cukup untuk dianggap satu izin
+- **C.** apakah izin pensil menyebut semua alat milik Sari
+- **D.** apakah ketua pernah melihat gunting tersebut
+
+**Kunci: A.** Izin yang disebut hanya untuk pensil milik ketua. Gunting memiliki pemilik dan ketentuan penggunaan yang berbeda.
+
+## 36. Sedang — ID 37712
 
 Di rumah Dani, keluarga sepakat rak samping dipakai tamu. Dani sendiri lebih suka rak depan. Ia berkata kesukaannya sudah mengubah kesepakatan semua orang. Apa yang perlu diperjelas?
 
-A. kesepakatan lama tidak pernah boleh dibicarakan ulang
-B. semua orang harus menebak kesukaan Dani sebelum bertamu
-C. kesukaan pribadi belum menjadi perubahan kesepakatan bersama
-D. rak yang disukai Dani otomatis menjadi satu-satunya rak yang sah
+- **A.** kesepakatan lama tidak pernah boleh dibicarakan ulang
+- **B.** semua orang harus menebak kesukaan Dani sebelum bertamu
+- **C.** kesukaan pribadi belum menjadi perubahan kesepakatan bersama
+- **D.** rak yang disukai Dani otomatis menjadi satu-satunya rak yang sah
 
 **Kunci: C.** Pilihan satu orang bukan bukti anggota lain telah menyetujui perubahan. Dani dapat mengusulkan peninjauan, tetapi perlu membedakan keinginan pribadi dan keputusan yang sudah disepakati.
 
-## 37. Sedang
+## 37. Sedang — ID 37714
 
-“Tidak mengejek cara bicara teman” berlaku saat pelajaran maupun istirahat. Ali menjaga ucapan di kelas tetapi mengejek saat di kantin. Kesimpulan yang tepat ialah ....
+Kesepakatan kelas melarang mengejek cara bicara saat pelajaran dan istirahat. Ali menghargai ucapan teman selama pelajaran, tetapi menirukan logat teman untuk mengejek saat istirahat. Catatan yang tepat ialah ...
 
-A. pelaksanaan di kelas belum berarti seluruh aturan itu sudah dipatuhi
-B. istirahat menghapus semua pedoman menghargai teman
-C. aturan hanya berlaku saat meja belajar terlihat
-D. sekali bersikap sopan membuat ejekan berikutnya sah
+- **A.** sesuai selama pelajaran, belum sesuai saat istirahat
+- **B.** keduanya sesuai karena perilaku selama pelajaran sudah baik
+- **C.** keduanya belum sesuai sebab satu kejadian menghapus semua tindakan sebelumnya
+- **D.** saat istirahat tidak dapat dinilai meskipun disebut dalam kesepakatan
 
-**Kunci: A.** Cakupan yang dinyatakan meliputi kedua waktu. Tindakan baik pada satu tempat tidak mengubah pelanggaran pada tempat lain menjadi sesuai.
+**Kunci: A.** Kesepakatan mencakup dua keadaan. Sikap baik sebelumnya tetap dapat diakui, tetapi tidak membenarkan ejekan kemudian.
 
-## 38. Sedang
+## 38. Sedang — ID 37716
 
 Ketika menilai kejadian, Nisa hanya mendengar bunyi barang jatuh, tidak melihat siapa menyentuhnya. Laporan yang jujur ialah ....
 
-A. “Aku mendengar barang jatuh, tetapi belum tahu siapa menyentuhnya.”
-B. “Bunyi itu memastikan orang di dekat pintu yang menjatuhkan.”
-C. “Aku tidak melihatnya, jadi tidak ada barang jatuh.”
-D. “Orang yang paling diam pasti bersalah.”
+- **A.** “Aku mendengar barang jatuh, tetapi belum tahu siapa menyentuhnya.”
+- **B.** “Bunyi itu memastikan orang di dekat pintu yang menjatuhkan.”
+- **C.** “Aku tidak melihatnya, jadi tidak ada barang jatuh.”
+- **D.** “Orang yang paling diam pasti bersalah.”
 
 **Kunci: A.** Laporan membatasi isi pada pengamatan. Bunyi dapat diketahui tanpa mengetahui pelaku atau penyebab secara pasti.
 
-## 39. Sedang
+## 39. Sedang — ID 37718
 
-Tata tertib memuat “Setelah mendapat giliran, masuk melalui pintu kanan.” Rafi sudah dipanggil tetapi masuk dari pintu kiri. Bagian yang dipenuhi dan yang belum ialah ....
+Pada permainan kartu, peserta baru boleh membuka kartu ketika dipanggil, dan hanya boleh mengambil satu. Rafi dipanggil dengan benar, tetapi membuka dua kartu. Bagaimana dua syarat itu dipenuhi?
 
-A. semua dipenuhi karena Rafi akhirnya masuk
-B. tidak ada yang dipenuhi karena aturan hanya berlaku pada petugas
-C. jalur masuk dipenuhi; waktu giliran belum
-D. waktu giliran dipenuhi; jalur masuk belum
+- **A.** waktu membuka tidak sesuai, jumlah sesuai
+- **B.** semua sesuai karena sudah dipanggil
+- **C.** semua tidak sesuai karena kartu berlebih
+- **D.** waktu membuka sesuai, jumlah kartu tidak sesuai
 
-**Kunci: D.** Aturan mempunyai dua unsur. Dipanggil memenuhi syarat waktu, sedangkan pintu yang dipakai tidak sesuai arah masuk.
+**Kunci: D.** Dipanggil memenuhi syarat giliran. Membuka dua kartu melampaui jumlah satu yang ditetapkan. Masing-masing unsur dinilai terpisah.
 
-## 40. Sedang
+## 40. Sedang — ID 37720
 
-Ada murid yang belum dapat membaca papan aturan berhuruf kecil. Menambah penjelasan lisan dan tulisan besar bertujuan ....
+Semua peserta harus memperoleh penjelasan isi aturan. Sebagian dapat membaca papan kecil, tetapi Mila memerlukan huruf besar. Perbaikan pada aturan tercetak yang tepat ialah ...
 
-A. menghapus semua ketentuan bagi murid tersebut
-B. membuat isi aturan berbeda tanpa diberi tahu
-C. membantu anggota memahami aturan yang sama melalui cara yang dapat diakses
-D. mengganti pemeriksaan pemahaman dengan jumlah papan
+- **A.** beri Mila salinan kecil dan minta ia menebak bagian kabur
+- **B.** buat beberapa aturan baru berbeda untuk Mila tanpa penjelasan
+- **C.** buat salinan isi yang sama dengan huruf besar untuk Mila
+- **D.** beri kesempatan membaca hanya kepada peserta yang mudah membaca
 
-**Kunci: C.** Penjelasan yang dapat diakses mendukung pemahaman. Bentuk penyampaian bisa disesuaikan sambil menjaga isi, bukan membuat aturan rahasia yang berbeda.
+**Kunci: C.** Cara penyampaian dapat berubah tanpa mengubah ketentuan. Huruf besar memberi Mila akses ke isi yang sama.
 
-## 41. Sedang
+## 41. Sedang — ID 37722
 
-Aturan meminjam menyebut nama peminjam dan waktu kembali dicatat. Udin menulis namanya tetapi melewatkan waktu kembali. Tindakan yang melengkapi catatan ialah ....
+Kartu peminjaman meminta nama peminjam, nama alat, dan waktu kembali yang disetujui. Udin telah mengisi dua bagian pertama. Apa yang kurang?
 
-A. menulis perkiraan waktu tanpa menyesuaikan izin
-B. mencantumkan waktu kembali sesuai izin yang diberikan
-C. mengulangi nama peminjam pada kolom waktu
-D. menulis waktu pengambilan sebagai pengganti waktu kembali
 
-**Kunci: B.** Informasi yang kurang adalah waktu kembali. Menambah tulisan yang tidak berkaitan tidak melengkapi unsur yang diminta.
+![Ilustrasi soal](gambar/revisi-panc3-norma-041-v1.png)
 
-## 42. Sedang
 
-Ibu meminta Gilang membereskan sisa prakarya sebelum memakai meja untuk makan. Gilang menyimpan hasil karya, tetapi potongan kertas masih berserakan. Mengapa tugas belum selesai?
 
-A. meja hanya boleh digunakan untuk satu kegiatan selamanya
-B. menyimpan hasil karya belum sama dengan membereskan sisa di meja
-C. semua hasil karya harus dibuang agar meja boleh dipakai
-D. potongan kertas tidak termasuk sisa kegiatan meskipun berasal dari prakarya
+- **A.** waktu mengambil alat sebagai pengganti
+- **B.** waktu pengembalian sesuai kesepakatan
+- **C.** nama peminjam sekali lagi
+- **D.** jumlah seluruh alat di ruang
 
-**Kunci: B.** Tugas menyangkut sisa bahan dan kesiapan meja untuk kegiatan berikutnya. Menyimpan karya menyelesaikan bagian lain, bukan otomatis membersihkan serpihan.
+**Kunci: B.** Bagian waktu kembali masih kosong. Informasi itu menunjukkan batas pinjaman; nama dan alat tidak perlu ditulis dua kali.
 
-## 43. Sedang
+## 42. Sedang — ID 37724
+
+Meja akan segera dipakai makan. Gilang sudah menyimpan hasil karya tetapi meninggalkan serpihan kertas di atasnya. Apa bagian tugas yang masih perlu dikerjakan?
+
+- **A.** keluarkan karya yang telah disimpan dan pajang di meja
+- **B.** kumpulkan serpihan dan bersihkan meja
+- **C.** cukup pindahkan serpihan ke tepi meja
+- **D.** catat meja siap karena karya sudah selesai
+
+**Kunci: B.** Menyimpan karya menjaga hasil, sedangkan membersihkan serpihan membuat tempat siap digunakan. Kedua tindakan memiliki tujuan berbeda.
+
+## 43. Sedang — ID 37726
 
 Aturan baru mulai berlaku Senin dan sudah dijelaskan bersama. Catatan penggunaan Jumat sebelumnya mengikuti aturan lama. Penilaian yang teliti perlu ....
 
-A. menghapus semua catatan Jumat karena aturannya berubah
-B. menilai hanya dari nama orang yang tercatat
-C. menganggap aturan baru selalu sudah berlaku sejak tahun lalu
-D. membedakan waktu kejadian dan aturan yang berlaku saat itu
+- **A.** menghapus semua catatan Jumat karena aturannya berubah
+- **B.** menilai hanya dari nama orang yang tercatat
+- **C.** menganggap aturan baru selalu sudah berlaku sejak tahun lalu
+- **D.** membedakan waktu kejadian dan aturan yang berlaku saat itu
 
 **Kunci: D.** Waktu berlakunya penting untuk menilai tindakan. Perubahan tidak otomatis mengubah semua kejadian lampau menjadi pelanggaran.
 
-## 44. Sedang
+## 44. Sedang — ID 37728
 
-Lina berpendapat tulisan aturan “Jaga kebersihan” perlu contoh. Ia mengusulkan tambahan “Buang sisa kertas ke tempatnya sesudah berkarya.” Usul itu ....
+Aturan umum berbunyi “Jaga kebersihan”. Lina menambahkan contoh “Kumpulkan potongan kertas sesudah berkarya.” Apakah contoh itu mengubah aturan umum menjadi hanya tentang kertas?
 
-A. menjadikan semua yang tidak berkarya bebas mengotori tempat
-B. menghilangkan perlunya mengurus sampah jenis lain
-C. membantu memperjelas salah satu tindakan untuk menjalankan aturan
-D. membuktikan kebersihan hanya menyangkut kertas selamanya
+- **A.** ya; semua sisa lain tidak perlu dikumpulkan
+- **B.** ya; kebersihan kini hanya berlaku untuk prakarya
+- **C.** tidak; contoh memperjelas satu cara menjaga kebersihan
+- **D.** tidak; contoh berarti aturan umum tidak perlu dipraktikkan
 
-**Kunci: C.** Contoh membuat tindakan lebih nyata tanpa membatasi seluruh makna kebersihan pada satu jenis sampah. Cakupan contoh tidak sama dengan daftar lengkap semua tindakan.
+**Kunci: C.** Contoh menjelaskan tindakan tertentu, bukan membatasi semua tindakan yang mungkin dilakukan untuk menjaga kebersihan.
 
-## 45. Sedang
+## 45. Sedang — ID 37730
 
-Seorang anak berkata, “Aku sudah mengatakan permisi, jadi boleh mengambil buku pribadi teman tanpa izin.” Bagian pikirannya yang keliru ialah ....
+“Permisi, boleh aku memakai penggarismu?” tanya Dina. Pemilik belum menjawab, lalu Dina langsung mengambil penggaris. Apa yang belum terpenuhi?
 
-A. ucapan permisi selalu berarti penolakan pemilik barang
-B. permintaan sopan membuat pemilik wajib menyetujui semua tujuan
-C. semua barang pribadi tidak boleh dipinjam meskipun pemilik setuju
-D. ucapan sopan tidak otomatis menjadi izin pemilik
+- **A.** ucapan permisi, karena Dina belum mengatakan apa pun
+- **B.** informasi bahwa benda itu penggaris
+- **C.** ucapan penutup setelah alat dikembalikan
+- **D.** persetujuan pemilik sebelum alat dipakai
 
-**Kunci: D.** Kesantunan dan izin mempunyai fungsi berbeda. Permintaan sopan perlu diikuti persetujuan dari pihak yang berwenang sebelum memakai barang.
+**Kunci: D.** Dina sudah bertanya sopan, tetapi belum memperoleh jawaban yang mengizinkan. Permintaan bukan persetujuan.
 
-## 46. Sedang
+## 46. Sedang — ID 37732
 
-Di kelas, pelanggaran aturan dibahas dengan menyebut kejadian dan cara memperbaikinya. Mengapa julukan yang merendahkan perlu dihindari?
+Dalam diskusi tentang meja yang belum bersih, guru meminta anak menyebut kejadian, bukan memberi julukan. Mengapa cara itu membantu?
 
-A. karena hanya hasil akhir boleh dinilai, cara bertindak tidak perlu
-B. karena teguran cukup mengubah sebutan orang tanpa memperbaiki tindakannya
-C. karena kejadian perlu diabaikan agar perasaan semua orang tetap baik
-D. penilaian perilaku tidak membenarkan merendahkan martabat orangnya
+- **A.** anak yang salah tidak perlu memperbaiki tindakannya
+- **B.** kelompok hanya perlu mengubah julukan yang dipakai
+- **C.** guru tidak lagi perlu memeriksa apa yang terjadi
+- **D.** masalah yang harus diperbaiki menjadi jelas tanpa merendahkan anak
 
-**Kunci: D.** Pembahasan dapat tegas pada perilaku sambil tetap menghargai orangnya. Menghindari penghinaan tidak berarti menolak pemeriksaan atau perbaikan.
+**Kunci: D.** Teguran dapat menyebut kondisi nyata dan perbaikan yang diperlukan. Penghormatan terhadap anak tetap dijaga.
 
-## 47. Sedang
+## 47. Sedang — ID 37734
 
 Arin melihat teman berdiri di luar garis antrean untuk mengikat sepatu di tempat aman. Ia belum tahu apakah teman itu hendak menyerobot. Apa yang perlu dilakukan sebelum menuduh?
 
-A. menganggap setiap orang di luar garis pasti ingin menyerobot
-B. meminta semua orang meninggalkan antrean
-C. memeriksa maksud dan urutan kejadian tanpa menambah dugaan sebagai fakta
-D. menyatakan bahwa tidak ada aturan antrean lagi
+- **A.** menganggap setiap orang di luar garis pasti ingin menyerobot
+- **B.** meminta semua orang meninggalkan antrean
+- **C.** memeriksa maksud dan urutan kejadian tanpa menambah dugaan sebagai fakta
+- **D.** menyatakan bahwa tidak ada aturan antrean lagi
 
 **Kunci: C.** Letak saat diamati belum memastikan niat atau urutan layanan. Klarifikasi membantu membedakan menepi sebentar dan masuk mendahului.
 
-## 48. Sedang
+## 48. Sedang — ID 37736
 
-Tiga anak memahami arti kartu tunggu. Anak keempat mengira kartu itu berarti mulai. Apa yang perlu diperbaiki sebelum kegiatan?
+Tiga anak menjelaskan kartu “Tunggu” sebagai tanda belum boleh mulai. Dito mengartikannya sebagai tanda mulai. Pemandu akan memastikan semua siap. Langkah yang tepat ialah ...
 
-A. mencatat semua paham hanya karena hadir di kelas
-B. jelaskan arti kepada anak keempat dan periksa pemahamannya
-C. menganggap pemahaman mayoritas membuat anak keempat otomatis paham
-D. memberi kartu baru tanpa menjelaskan artinya
+- **A.** menganggap Dito sudah paham karena mayoritas menjawab benar
+- **B.** jelaskan arti kartu kepada Dito dan minta ia mencontohnya kembali
+- **C.** mengganti nama Dito pada daftar peserta
+- **D.** mengizinkan Dito mulai sebelum kartu yang benar ditunjukkan
 
-**Kunci: B.** Pemahaman perlu diperiksa pada orang yang akan menjalankan aturan. Kehadiran atau pengetahuan teman lain tidak memindahkan pemahaman secara otomatis.
+**Kunci: B.** Jawaban Dito memperlihatkan salah pengertian. Penjelasan ulang dan contoh membantu memastikan pemahaman, bukan hanya menghitung jawaban mayoritas.
 
-## 49. Sedang
+## 49. Sedang — ID 37738
 
-Saat akan keluar kelas, Nando melihat tasnya masih menghalangi jalan. Ia berencana merapikannya besok. Mengapa rencana itu belum memenuhi aturan jalur harus bebas sekarang?
+Kesepakatan setelah bermain mengharuskan semua balok masuk wadah sebelum sesi berakhir. Nando menulis “akan merapikan besok”, padahal balok masih di meja hari ini. Apa yang perlu dicatat?
 
-A. tindakan yang direncanakan belum mengubah keadaan jalur saat ini
-B. mencatat kata rapi sekarang sama dengan memindahkan tas sekarang
-C. penghalang hanya perlu dipindah jika tas itu milik petugas
-D. rencana besok selalu membolehkan penghalang tetap berada di jalur hari ini
+- **A.** balok belum dikumpulkan; rencana besok belum memenuhi tugas hari ini
+- **B.** balok sudah dikumpulkan karena rencana telah ditulis
+- **C.** balok bukan bagian tugas selama nama pemain ada di daftar
+- **D.** semua pemain telah selesai karena sesi hampir berakhir
 
-**Kunci: A.** Waktu pelaksanaan menjadi bagian kebutuhan. Perbaikan yang baru direncanakan belum menghilangkan penghalang pada saat jalur dipakai.
+**Kunci: A.** Tugas terkait keadaan sebelum sesi berakhir. Rencana masa depan belum mengubah keadaan meja saat ini.
 
-## 50. Sedang
+## 50. Sedang — ID 37740
 
 Papan bertuliskan “Dilarang berlari di koridor.” Di lapangan ada latihan lari bersama guru. Mana penjelasan yang tepat?
 
-A. latihan di lapangan berarti berlari di koridor juga diizinkan
-B. larangan pada koridor tidak otomatis melarang latihan lari di lapangan
-C. semua kegiatan yang memakai kaki dilarang di sekolah
-D. papan tidak berlaku karena ada kegiatan lari di tempat lain
+- **A.** latihan di lapangan berarti berlari di koridor juga diizinkan
+- **B.** larangan pada koridor tidak otomatis melarang latihan lari di lapangan
+- **C.** semua kegiatan yang memakai kaki dilarang di sekolah
+- **D.** papan tidak berlaku karena ada kegiatan lari di tempat lain
 
 **Kunci: B.** Lokasi membatasi aturan yang dinyatakan. Kegiatan terarah di tempat lain tidak membatalkan larangan khusus koridor.
 
-## 51. Sedang
+## 51. Sedang — ID 37742
 
 Ruang komputer mewajibkan tangan kering sebelum memakai alat. Dita sudah mengelap tangan, lalu mencuci tangan lagi dan belum mengeringkannya. Saat akan memakai komputer, ia perlu ....
 
-A. mengeringkan tangan kembali sebelum memakai
-B. memakai catatan bahwa tangan sudah kering sebelum mencuci lagi
-C. menunggu teman memakai komputer agar syarat tangannya ikut terpenuhi
-D. mengelap meja saja karena keadaan tangan tidak perlu diperiksa
+- **A.** mengeringkan tangan kembali sebelum memakai
+- **B.** memakai catatan bahwa tangan sudah kering sebelum mencuci lagi
+- **C.** menunggu teman memakai komputer agar syarat tangannya ikut terpenuhi
+- **D.** mengelap meja saja karena keadaan tangan tidak perlu diperiksa
 
 **Kunci: A.** Keadaan terakhir menentukan terpenuhi atau tidaknya syarat saat pemakaian. Tindakan mencuci setelah pengeringan mengubah keadaan sebelumnya.
 
-## 52. Sedang
+## 52. Sedang — ID 70678
 
-Guru menyebut kesepakatan kelas boleh diperbaiki bersama jika tidak bekerja dengan baik. Mengapa hal itu tidak berarti tiap anak boleh mengubahnya sendiri?
+Setelah satu minggu, aturan peminjaman kertas ternyata membuat antrean panjang. Dita mengusulkan perubahan waktu pelayanan. Bagaimana usul itu dapat menjadi kesepakatan baru?
 
-A. hanya warna aturan yang boleh dibahas
-B. perbaikan memerlukan pembahasan dan arahan, bukan keputusan sepihak
-C. usul murid harus selalu ditolak
-D. semua aturan yang dapat diperbaiki pasti tidak berlaku
+- **A.** Dita langsung menerapkan jam baru hanya bagi teman dekatnya
+- **B.** bahas dengan anggota dan guru, sepakati perubahan, lalu jelaskan kapan mulai berlaku
+- **C.** ganti papan tanpa memberi tahu peminjam lain
+- **D.** anggap aturan lama tidak berlaku sejak Dita ingin mengubahnya
 
-**Kunci: B.** Kemungkinan revisi menyatakan adanya proses bersama. Itu berbeda dari mengganti aturan sendiri ketika orang lain masih memakai kesepakatan lama.
+**Kunci: B.** Aturan bersama dapat ditinjau berdasarkan kebutuhan. Perubahan perlu dibahas, hasilnya dijelaskan dan mulai berlaku pada waktu yang jelas.
 
-## 53. Sedang
+## 53. Sedang — ID 70680
 
-Tata tertib meminta tenang saat membaca mandiri, tetapi memperbolehkan diskusi pada kerja kelompok. Penjelasan yang sesuai ialah ...
+Kelas mempunyai dua ketentuan: saat menyimak cerita, dengarkan pembicara; saat kerja kelompok, berdiskusilah sesuai giliran. Nino menyangka berbicara selalu dilarang. Bagaimana menjelaskan kedua aturan?
 
-A. jenis kegiatan membedakan cara menjaga ketertiban
-B. sekolah pasti tidak memiliki aturan
-C. membaca mandiri harus dilakukan dengan suara paling keras
-D. diskusi selalu melanggar semua tata tertib
+- **A.** Saat menyimak, dengarkan pembicara; saat kerja kelompok, berbicara sesuai giliran diperbolehkan.
+- **B.** Saat menyimak semua murid wajib berbicara bersama-sama.
+- **C.** Aturan kerja kelompok menghapus seluruh ketentuan menyimak.
+- **D.** Karena dua petunjuk berbeda, tidak ada yang boleh diikuti.
 
-**Kunci: A.** Dua ketentuan dapat berlaku pada konteks berbeda tanpa bertentangan. Kegiatan perlu dibaca bersama petunjuknya.
+**Kunci: A.** Kedua aturan mengatur kegiatan berbeda dan memiliki tujuan ketertiban masing-masing.
 
-## 54. Sedang
+## 54. Sedang — ID 70682
 
-Aturan kelompok diusulkan hanya membolehkan teman satu daerah memakai alat. Apa alasan usul itu perlu ditinjau?
+Kelompok membuat usul bahwa alat gambar bersama hanya boleh dipinjam oleh anggota yang duduk di baris pertama, padahal semua harus menghasilkan karya. Usul perbaikan yang lebih sesuai tujuan belajar ialah ... .
 
-A. teman daerah lain tidak pernah mempunyai kebutuhan belajar
-B. asal daerah menentukan siapa memiliki semua alat
-C. alat bersama perlu dapat diakses dengan cara adil, bukan berdasarkan daerah asal
-D. setiap aturan yang disukai mayoritas pasti adil
+- **A.** beri semua alat kepada baris pertama karena tempat duduk menentukan kebutuhan
+- **B.** larang baris terakhir untuk ikut membuat karya
+- **C.** atur giliran sesuai kebutuhan dan kesempatan semua anggota, bukan baris duduk
+- **D.** pilih anggota berdasarkan siapa yang paling dekat dengan ketua saja
 
-**Kunci: C.** Penilaian memperhatikan kesempatan dan kebutuhan semua anggota. Dukungan sebagian orang tidak membenarkan pembatasan diskriminatif pada alat bersama.
+**Kunci: C.** Fasilitas bersama sebaiknya diatur agar seluruh peserta dapat menjalankan tugas. Letak duduk bukan alasan menghapus kesempatan belajar anggota lain.
 
-## 55. Sedang
+## 55. Sedang — ID 70684
 
-Sekolah memperbarui waktu peminjaman alat mulai Senin. Minggu sebelumnya memakai jadwal lama. Laporan pelanggaran perlu melihat ...
+Dalam kegiatan perpustakaan kelas, batas pengembalian diubah dari 12.00 menjadi 11.30 mulai Selasa. Senin sebelumnya, Nala mengembalikan buku pukul 11.45. Selasa ia mengembalikan buku lain pukul 11.45. Jika keduanya dinilai menurut batas pengembalian yang berlaku, bagaimana catatannya?
 
-A. nama anak yang paling panjang
-B. jadwal baru untuk semua kejadian masa lalu tanpa penjelasan
-C. siapa yang membawa alat paling besar
-D. jadwal yang berlaku pada waktu kejadian masing-masing
+- **A.** Keduanya terlambat karena aturan baru berlaku juga untuk Senin.
+- **B.** Keduanya sesuai karena Nala memakai jam lama setiap hari.
+- **C.** Senin terlambat, Selasa sesuai karena aturan ditukar.
+- **D.** Senin sesuai, Selasa melewati waktu tutup yang baru.
 
-**Kunci: D.** Ketentuan mempunyai waktu berlaku. Perubahan jadwal tidak otomatis membuat tindakan yang sesuai aturan lama berubah menjadi pelanggaran pada saat lampau.
+**Kunci: D.** Senin batas masih 12.00, sedangkan Selasa 11.30. Waktu tindakan harus dinilai sesuai ketentuan yang berlaku saat itu.
 
-## 56. Sedang
+## 56. Sedang — ID 70686
 
-Poster aturan sudah terpasang, tetapi beberapa murid belum dapat membaca huruf kecilnya. Pemenuhan informasi dapat dibantu dengan ...
+Guru menempel tata tertib dengan tulisan kecil. Beberapa murid dapat membacanya, tetapi dua murid belum jelas melihatnya. Mereka perlu mengikuti aturan yang sama. Apa perbaikan yang tepat?
 
-A. menyalahkan murid tanpa menjelaskan
-B. menutup bagian yang tidak terbaca
-C. membuat tampilan terbaca dan menjelaskan isinya secara lisan
-D. menganggap terpasang berarti pasti dipahami semua orang
+- **A.** buat aturan berbeda yang lebih berat bagi dua murid itu
+- **B.** anggap mereka memahami karena poster sudah terpasang
+- **C.** sediakan versi dengan huruf jelas dan penjelasan lisan, lalu beri kesempatan bertanya
+- **D.** sembunyikan bagian aturan yang sulit dibaca dari kedua murid
 
-**Kunci: C.** Penyediaan media belum selalu berarti akses dan pemahaman terpenuhi. Bentuk serta penjelasan dapat disesuaikan dengan kebutuhan.
+**Kunci: C.** Akses informasi diperlukan sebelum mengharapkan semua mengikuti aturan. Penyesuaian tampilan dan penjelasan dapat menjaga isi tetap sama.
 
-## 57. Sedang
+## 57. Sedang — ID 70688
 
-Satu murid lupa piket. Teman mengusulkan melarangnya mengikuti pelajaran selama sebulan. Tanggapan yang sesuai ialah ...
+Beni lupa tugas merapikan bahan. Kelompok kehilangan waktu untuk karya berikutnya. Apa tindak lanjut yang berkaitan langsung dengan tanggung jawabnya?
 
-A. membahas perbaikan tanggung jawab bersama guru tanpa menghapus hak belajar
-B. menerapkan larangan belajar sepihak agar cepat selesai
-C. menganggap kewajiban piket tidak pernah ada
-D. menghapus semua tugas piket untuk semua orang
+- **A.** ajak Beni membahas dan menyelesaikan bagian yang terlewat bersama guru, lalu atur tugas berikutnya
+- **B.** larang Beni mengikuti semua pelajaran lain selama sebulan
+- **C.** hapus tugas seluruh kelompok agar tidak ada yang diminta bertanggung jawab
+- **D.** minta teman lain selalu menanggung tugas Beni tanpa membicarakannya
 
-**Kunci: A.** Kewajiban yang terlewat perlu ditangani secara tepat. Kelompok tidak perlu membalasnya dengan penghapusan hak belajar.
+**Kunci: A.** Tindak lanjut diarahkan pada perbaikan tanggung jawab dan akibat yang nyata, bukan sanksi sepihak yang menghilangkan kesempatan belajar.
 
-## 58. Sedang
+## 58. Sedang — ID 70690
 
-Ada aturan negara, aturan sekolah, dan kesepakatan kelompok. Pernyataan yang paling tepat untuk kelas IV ialah ...
+Tata tertib sekolah meminta pintu kelas tidak tertutup barang. Kesepakatan kelompok mengizinkan meletakkan bahan pada meja kerja. Satu kelompok ingin menaruh meja tambahan tepat di depan pintu. Bagaimana menilai rencana itu?
 
-A. semua aturan memiliki lingkup yang sama persis
-B. aturan kelompok perlu sejalan dengan ketentuan serta nilai yang lebih luas
-C. kesepakatan kelompok dapat menghapus semua aturan negara
-D. ketua kelompok menggantikan seluruh wewenang sekolah
+- **A.** Kelompok bebas menghalangi pintu karena telah menyepakati penggunaan meja.
+- **B.** Kesepakatan kelompok harus dijalankan tetap sesuai aturan sekolah; pilih tempat meja yang tidak menghalangi pintu.
+- **C.** Aturan sekolah hanya berlaku bila ketua kelompok menyetujuinya.
+- **D.** Meja tambahan harus dilarang di seluruh sekolah karena satu lokasi tidak sesuai.
 
-**Kunci: B.** Kesepakatan kelompok tidak berdiri tanpa batas. Murid belajar menghubungkannya dengan ketentuan sekolah serta nilai kehidupan bersama.
+**Kunci: B.** Aturan kelompok memiliki lingkup terbatas. Penataan harus memenuhi tujuan kegiatan tanpa mengabaikan ketentuan ruang dan keselamatan sekolah.
 
-## 59. Sedang
+## 59. Sedang — ID 70692
 
-Aturan menetapkan dua anak memakai satu meja secara bergiliran. Hasil foto hanya menunjukkan dua anak berada dekat meja, tanpa waktu atau urutan. Apa yang belum dapat disimpulkan?
+Aturan permainan menetapkan pemain A menyelesaikan giliran sebelum B mulai. Foto menunjukkan A dan B berdiri dekat papan pada satu waktu, tetapi tidak memperlihatkan siapa yang sedang bermain. Apa yang belum dapat disimpulkan hanya dari foto itu?
 
-A. bahwa foto tidak memberi urutan lengkap
-B. bahwa keduanya melanggar giliran secara bersamaan
-C. bahwa sebuah meja terlihat
-D. bahwa terdapat dua anak pada foto
+- **A.** bahwa terdapat dua pemain di dekat papan
+- **B.** apakah B mulai bermain sebelum giliran A selesai
+- **C.** bahwa ada papan permainan di sana
+- **D.** bahwa foto merekam suatu momen tertentu
 
-**Kunci: B.** Kedekatan pada satu foto tidak memastikan waktu pemakaian bersamaan atau pelanggaran. Dibutuhkan keterangan penggunaan, bukan dugaan dari kedekatan saja.
+**Kunci: B.** Dekat dengan papan belum membuktikan tindakan bermain atau urutan giliran. Bukti waktu dan kegiatan diperlukan untuk menilai pelaksanaan.
 
-## 60. Sedang
+## 60. Sedang — ID 70694
 
-Sesudah mencoba aturan baru, kelompok mencatat siapa yang belum mendapat giliran dan meminta tanggapan. Kegunaan catatan itu ialah ...
+Aturan giliran baru digunakan tiga kali. Pada sesi pertama dua murid belum mendapat kesempatan, pada sesi kedua satu murid belum, dan pada sesi ketiga semua memperoleh giliran. Catatan apa yang paling berguna untuk menilai aturan itu?
 
-A. memastikan ketua selalu mendapat jatah paling banyak
-B. membuktikan aturan pasti sempurna tanpa perbaikan
-C. menilai apakah aturan benar-benar memberi kesempatan yang direncanakan
-D. menghapus semua pendapat yang berbeda
+- **A.** seluruh sesi sempurna karena sesi ketiga berjalan baik
+- **B.** aturan selalu gagal karena sesi pertama belum lengkap
+- **C.** kesempatan membaik dari sesi ke sesi; telusuri pengalaman dua sesi awal dan lanjutkan evaluasi
+- **D.** jumlah murid yang belum mendapat giliran tidak perlu dicatat
 
-**Kunci: C.** Catatan pelaksanaan serta tanggapan membantu membandingkan tujuan dengan pengalaman peserta. Aturan tertulis belum membuktikan hasil pelaksanaannya.
+**Kunci: C.** Data menunjukkan perbaikan bertahap, bukan keberhasilan seluruh sesi. Evaluasi perlu mempertahankan pengalaman awal dan perkembangan setelahnya.
 
-## 61. Sulit
+## 61. Sulit — ID 37762
 
-Di ruang karya, alat boleh dibawa keluar hanya jika guru memberi izin untuk alat itu dan tujuan pemakaiannya. Mira diizinkan membawa penggaris ke kelas untuk mengukur poster. Ia ingin membawanya pulang agar dapat menyelesaikan bingkai. Catatan mana tepat?
+Mira boleh meminjam penggaris untuk membuat poster di kelas. Setelah poster selesai, ia ingin menggunakan penggaris yang sama untuk membuat bingkai di rumah. Mana catatan izin yang tepat?
 
-A. izin kelas ada; ke rumah perlu izin tujuan baru
-B. izin kelas perlu dibatalkan karena Mira ingin ke rumah
-C. izin kelas ada; ke rumah tidak perlu izin tujuan baru
-D. izin baru hanya perlu bila alat, bukan tujuan, berganti
+- **A.** izin poster di kelas sudah ada; penggunaan di rumah untuk bingkai perlu persetujuan baru
+- **B.** izin poster berlaku sampai seluruh tugas lain selesai walaupun tempat berbeda
+- **C.** izin pertama harus dibatalkan karena Mira mempunyai rencana lain
+- **D.** persetujuan baru hanya diperlukan jika penggarisnya diganti
 
-**Kunci: A.** Izin yang ada khusus untuk tujuan dan tempat yang dijelaskan. Keinginan berikutnya tidak menghapus izin lama, tetapi juga tidak memperluasnya otomatis. Mira perlu memperjelas izin untuk rumah serta bingkai.
+**Kunci: A.** Izin pertama tetap sah untuk kegiatan yang disebut. Rencana bingkai mengubah tujuan dan tempat penggunaan, sehingga perlu diperiksa dan disetujui dahulu.
 
-## 62. Sulit
+## 62. Sulit — ID 37764
 
-Petugas ingin mengetahui anak mana yang perlu penjelasan ulang, bukan sekadar sudah melihat papan. Rekaman tugas: Reni membaca sendiri lalu salah menerapkan tanda tunggu; Yudi mendapat penjelasan lisan lalu menjelaskan dan mencontohkan dengan tepat; Mila membaca tetapi belum mencoba atau menjelaskan. Kelompok tindak lanjut yang didukung bukti ialah ....
+Tiga anak mempelajari tanda “Tunggu”. Reni membaca tanda tetapi mengartikan sebagai mulai; Yudi mendengarkan penjelasan lalu mencontohkan dengan tepat; Mila membaca tetapi belum memberikan contoh. Tindak lanjut yang didukung catatan adalah ...
 
-A. Reni dan Yudi perlu belajar ulang; Mila paham karena belum salah
-B. Reni perlu penjelasan ulang; Mila perlu pemeriksaan; Yudi sudah menunjukkan pemahaman
-C. Reni dan Mila paham karena membaca; Yudi perlu belajar ulang
-D. Reni perlu uji saja; Mila pasti belum paham; Yudi paham
+- **A.** jelaskan lagi kepada Reni dan Yudi, anggap Mila sudah paham
+- **B.** jelaskan lagi kepada Reni, periksa pemahaman Mila, catat Yudi telah menunjukkan pemahaman
+- **C.** periksa Yudi, anggap Reni dan Mila sudah paham karena membaca
+- **D.** anggap Reni dan Mila pasti belum mampu belajar, catat Yudi sudah paham
 
-**Kunci: B.** Reni mempunyai bukti salah tafsir yang perlu diluruskan. Pemahaman Mila belum diperiksa, sehingga tidak boleh langsung diberi label sudah atau belum paham. Yudi telah memberi dua bukti pemahaman meskipun jalurnya lisan. Bentuk menerima informasi dan hasil pemahaman perlu dibedakan.
+**Kunci: B.** Reni telah menunjukkan salah tafsir, sedangkan Mila belum menunjukkan hasil. Yudi telah memberikan contoh yang tepat. Ketiganya tidak dapat dikelompokkan hanya dari cara memperoleh informasi.
 
-## 63. Sulit
+## 63. Sulit — ID 37766
 
-Kesepakatan penutupan pojok baca mensyaratkan buku kembali dan lampu dipadamkan. Bila petugas berikut sudah datang, lampu boleh tetap menyala hanya dengan persetujuan guru. Catatan: K buku kembali/lampu menyala/petugas datang/guru setuju; L buku belum kembali/lampu padam; M buku kembali/lampu menyala/petugas datang/guru belum setuju; N buku kembali/lampu padam. Mana penutupan yang memenuhi ketentuan?
+Penutupan pojok baca harus memenuhi dua hal: buku kembali dan lampu padam. Lampu boleh tetap menyala jika petugas berikutnya sudah datang DAN guru menyetujui. Keempat catatan ada pada gambar. Penutupan mana yang memenuhi aturan?
 
-A. L dan N
-B. K dan N
-C. K dan M
-D. K,M,dan N
 
-**Kunci: B.** K memenuhi buku kembali serta pengecualian lampu dengan dua unsur: petugas datang dan guru menyetujui. N memenuhi aturan biasa. L belum mengembalikan buku, sedangkan M baru memenuhi kehadiran petugas tanpa persetujuan guru. Satu syarat pengecualian tidak menggantikan keseluruhannya.
+![Ilustrasi soal](gambar/revisi-panc3-norma-063-v1.png)
 
-## 64. Sulit
 
-Aturan baru Senin: kuas kembali ke kotak hijau, palet ke kotak putih. Pada Senin, Sela sudah menaruh kuas di hijau tetapi catatannya masih berbunyi “kuas di merah”. Paletnya ada di merah dan dicatat di merah. Satu perbaikan boleh memindahkan satu jenis alat atau mengganti satu keterangan jenis alat. Minimum agar tindakan dan catatan sesuai aturan ialah ....
 
-A. dua: pindah palet dan betulkan catatannya
-B. tiga: pindah kuas ke putih, palet ke hijau, lalu tukar kedua catatan
-C. dua: betulkan kedua catatan tanpa memindah alat
-D. tiga: pindah palet; betulkan dua catatan
+- **A.** L dan N
+- **B.** K dan N
+- **C.** K dan M
+- **D.** K, M dan N
 
-**Kunci: D.** Kuas sudah di tempat benar, hanya keterangannya salah. Palet perlu dipindah dari merah ke putih sekaligus diperbarui keterangannya. Jadi tiga perbaikan diperlukan. Membetulkan tulisan saja tidak memperbaiki letak palet yang nyata.
+**Kunci: B.** K memenuhi syarat buku dan kedua bagian pengecualian lampu. N mengikuti aturan biasa. L belum mengembalikan buku, sedangkan M belum memperoleh persetujuan guru.
 
-## 65. Sulit
+## 64. Sulit — ID 37768
 
-Ketentuan awal memperbolehkan semua anak masuk kebun melalui pintu A. Pada pukul 09.00 guru menutup A untuk perbaikan dan mengarahkan lewat B. Pukul 09.10 B sementara ditutup pula; semua menunggu sampai guru memberi tanda buka. Rendi tiba 09.12, melihat papan awal masih menyebut A, dan belum ada tanda buka. Tindakan yang sesuai dengan rangkaian perubahan ialah ....
+Sejak Senin, kuas kembali ke kotak hijau, palet ke kotak putih. Pada gambar terlihat letak serta catatan kedua alat milik Sela. Satu tindakan dapat memindahkan satu alat atau memperbaiki satu keterangan. Minimum tindakan agar posisi dan catatan keduanya benar adalah ...
 
-A. masuk B sesuai arahan pukul 09.00
-B. tunggu B dibuka, tetapi A tetap boleh dimasuki karena papan belum diganti
-C. menunggu serta meminta kepastian pintu yang dibuka guru
-D. masuk A sesuai papan awal
 
-**Kunci: C.** Aturan awal telah dibatasi penutupan A, lalu pilihan B juga ditutup sementara. Pada 09.12 tidak ada pintu yang dinyatakan dibuka kembali. Petunjuk yang lebih lama tidak membatalkan perubahan terbaru; menunggu serta meminta kepastian menjaga urutan informasi.
+![Ilustrasi soal](gambar/revisi-panc3-norma-064-v1.png)
 
-## 66. Sulit
 
-Barang temuan diserahkan utuh kepada petugas; anak tidak membuka isi barang pribadi untuk mencari pemilik. Di luar tas kecil tertulis “Nina”, tetapi ada dua murid bernama Nina. Saksi hanya melihat tas tertinggal dekat rak; tidak melihat siapa membawanya. Laporan mana menjaga petunjuk yang tersedia tanpa membuat kepastian yang belum ada?
 
-A. tulisan Nina harus dihapus dari laporan karena nama itu dimiliki dua murid
-B. tas milik Nina yang duduk dekat rak
-C. tas dekat rak, bertuliskan Nina; pemilik belum dipastikan
-D. tas perlu dibuka penemu untuk memastikan pemiliknya
+- **A.** dua: pindahkan palet dan ubah keterangannya saja
+- **B.** dua: betulkan kedua keterangan tanpa memindah palet
+- **C.** tiga: pindahkan kuas ke putih dan palet ke hijau, ubah keterangan palet
+- **D.** tiga: pindahkan palet ke putih, perbaiki kedua keterangan
 
-**Kunci: C.** Lokasi penemuan dan tulisan luar adalah informasi yang diketahui. Dua murid bernama sama serta ketiadaan pengamatan pembawa membuat pemilik belum pasti. Petunjuk tetap berguna untuk petugas tanpa membuka isi atau menebak salah satu Nina.
+**Kunci: D.** Kuas telah berada di hijau tetapi tercatat merah, sehingga perlu satu koreksi catatan. Palet perlu berpindah dari merah ke putih dan catatannya diperbarui. Total tiga perubahan.
 
-## 67. Sulit
+## 65. Sulit — ID 37770
+
+Dalam permainan kartu, semula peserta boleh memilih kartu A. Pemandu kemudian menyatakan A ditahan dan mengizinkan B; setelah itu B juga ditahan sampai ada tanda mulai baru. Papan lama masih menyatakan A boleh dipilih. Tanda baru belum muncul. Keputusan yang sesuai sekarang ialah ...
+
+- **A.** pilih B karena sempat diperbolehkan
+- **B.** pilih A sesuai papan awal
+- **C.** tunggu tanda baru dan pastikan kartu yang telah diperbolehkan
+- **D.** pilih salah satu kartu karena kedua tanda saling menghapus
+
+**Kunci: C.** Arahan terbaru membatasi B, sedangkan A belum diperbolehkan kembali. Informasi lama tidak memulihkan izin yang sudah ditahan. Pemandu perlu memberi tanda baru.
+
+## 66. Sulit — ID 37772
+
+Sebuah kotak pensil ditemukan di meja bersama. Di luarnya tertulis “Nina”, tetapi kelas memiliki dua anak bernama Nina. Tidak ada yang melihat pemilik meninggalkannya. Mana laporan yang memuat semua petunjuk tanpa menebak pemilik?
+
+- **A.** kotak pensil milik Nina yang paling sering duduk dekat meja
+- **B.** kotak pensil di meja bersama; tulisan nama harus diabaikan
+- **C.** kotak pensil di meja bersama, bertuliskan Nina; pemilik belum dipastikan
+- **D.** kotak pensil pasti milik kedua Nina secara bersama
+
+**Kunci: C.** Lokasi dan tulisan dapat dilaporkan kepada guru sebagai petunjuk. Dua orang bernama sama membuat identitas pemilik belum pasti; kotak tidak perlu dibuka atau diberi pemilik berdasarkan dugaan.
+
+## 67. Sulit — ID 37774
 
 Ruang pinjam memakai ketentuan “Setiap barang yang dibawa pulang harus sudah mendapat izin.” Diketahui tiga barang: atlas dibawa pulang dan berizin; penggaris berizin tetapi tetap di kelas; gunting belum berizin dan tetap di kelas. Pernyataan mana benar-benar mengikuti ketentuan dan data?
 
-A. atlas sesuai; izinnya membuktikan semua barang lain di kelas juga berizin pulang
-B. ketiganya sesuai; berizin tidak harus berarti dibawa pulang
-C. gunting belum sesuai karena belum berizin pulang
-D. penggaris belum sesuai karena izin berarti harus dibawa pulang
+- **A.** atlas sesuai; izinnya membuktikan semua barang lain di kelas juga berizin pulang
+- **B.** ketiganya sesuai; berizin tidak harus berarti dibawa pulang
+- **C.** gunting belum sesuai karena belum berizin pulang
+- **D.** penggaris belum sesuai karena izin berarti harus dibawa pulang
 
 **Kunci: B.** Ketentuan mewajibkan izin bagi yang dibawa pulang, bukan mewajibkan membawa pulang setiap yang berizin. Atlas memenuhi syarat; dua barang lain tidak dibawa pulang. Data tiga barang juga tidak mewakili semua barang yang tidak disebut.
 
-## 68. Sulit
+## 68. Sulit — ID 37776
 
-Draf P melarang semua penempelan di jendela dan membolehkan papan dengan izin. Draf Q membolehkan papan tanpa izin serta kartu kuning di jendela dengan izin; kartu lain di jendela dilarang. Tiga uji: K kartu kuning di jendela tanpa izin; L kartu biru di papan tanpa izin; M kartu kuning di jendela dengan izin. Uji mana mendapat keputusan berbeda antara P dan Q?
+Dua draf aturan permainan kartu diperlihatkan pada gambar. Uji K: kartu kuning di jendela miniatur tanpa izin; L: kartu biru di papan tanpa izin; M: kartu kuning di jendela miniatur dengan izin. Uji mana berubah keputusan dari P ke Q?
 
-A. K dan L
-B. K dan M
-C. L dan M
-D. K, L, dan M
 
-**Kunci: C.** K ditolak keduanya: P melarang jendela, Q masih mensyaratkan izin. L ditolak P tetapi dibolehkan Q karena papan tidak lagi memerlukan izin. M ditolak P namun memenuhi pengecualian Q. Jadi hanya L dan M berbeda; perlu memeriksa lokasi, jenis kartu, dan izin.
+![Ilustrasi soal](gambar/revisi-panc3-norma-068-v1.png)
 
-## 69. Sulit
 
-Di rumah, anak meminta izin sebelum memakai barang pribadi orang lain, memakai sesuai tujuan izin, dan mengembalikan pada waktunya. Sena boleh memakai kamera Kakak untuk memotret prakarya di meja. Ia sudah mengembalikan kamera tepat waktu, tetapi tanpa sepengetahuan Kakak mengunggah foto-foto pribadi yang tersimpan di dalamnya. Yang dapat diakui serta yang perlu diperiksa terpisah ialah ....
 
-A. unggahan keliru, jadi waktu kembali harus dicatat terlambat
-B. kembali tepat waktu, jadi unggahan juga sesuai izin
-C. izin kamera mencakup memotret prakarya dan penyebaran seluruh foto pribadi di dalamnya
-D. kembali tepat waktu; unggahan belum tercakup izin
+- **A.** K dan L
+- **B.** K dan M
+- **C.** L dan M
+- **D.** K, L dan M
 
-**Kunci: D.** Pengembalian tepat waktu adalah satu tindakan yang dapat diakui. Tujuan izin hanya memotret prakarya; mengakses dan menyebarkan foto pribadi merupakan penggunaan lain yang belum disebut diizinkan. Keberhasilan satu batas tidak membuktikan batas lain terpenuhi, dan kekeliruan lain tidak menghapus fakta waktu kembali.
+**Kunci: C.** K tetap dilarang karena Q juga memerlukan izin untuk kartu kuning di jendela. L berubah dari dilarang menjadi boleh pada papan; M berubah dari dilarang menjadi boleh bagi kartu kuning berizin.
 
-## 70. Sulit
+## 69. Sulit — ID 37778
 
-Pinjaman berlaku tiga hari kalender, dengan hari mengambil sebagai hari pertama. Buku harus diterima petugas sebelum ruang tutup pada hari ketiga atau lebih awal. Raka mengambil Rabu. Biasanya ruang tutup 12.00; khusus Jumat tutup 11.00, Sabtu tidak buka. Dari usul berikut, mana waktu pengembalian paling akhir yang masih sesuai?
+Sena meminjam album keluarga untuk memilih satu gambar karya dengan izin Kakak. Album kembali tepat waktu, tetapi Sena membuat salinan cerita pribadi dari halaman lain tanpa izin. Catatan penilaian yang tepat ialah ...
 
-A. Kamis 11.30
-B. Jumat 11.10
-C. Senin 09.00
-D. Jumat 10.50
+- **A.** waktu kembali sesuai sehingga seluruh penggunaan juga sesuai
+- **B.** penyalinan tidak sesuai sehingga pengembalian harus dicatat terlambat
+- **C.** izin memilih gambar otomatis mencakup seluruh isi album
+- **D.** waktu kembali sesuai; penyalinan cerita pribadi belum diizinkan
 
-**Kunci: D.** Rabu pertama, Kamis kedua, Jumat ketiga. Jumat tutup lebih awal pada 11.00, sehingga 10.50 masih sesuai dan lebih akhir daripada Kamis 11.30. Jumat 11.10 melewati jam tutup, sedangkan Sabtu tutup tidak memberi perpanjangan otomatis hingga Senin. Tiga unsur yang diperiksa ialah hari hitung, perubahan jam, dan pilihan paling akhir.
+**Kunci: D.** Dua ketentuan berbeda: kapan album kembali dan tujuan penggunaan. Ketepatan waktu dapat diakui, tetapi izin memilih gambar tidak mencakup penyalinan cerita pribadi.
 
-## 71. Sulit
+## 70. Sulit — ID 37780
 
-Sebelum papan pengingat dipasang, dari sepuluh pengembalian ada empat salah tempat. Sesudah dipasang, dari sepuluh ada satu salah tempat. Petugas pendamping dan cara penataan kotak juga berubah pada saat yang sama. Simpulan yang paling dapat dipertanggungjawabkan ialah ....
+Hari mengambil buku dihitung sebagai hari pertama dari tiga hari kalender. Buku harus diterima sebelum batas tutup pada hari ketiga. Raka mengambilnya Rabu. Kartu jadwal ruang baca memuat jam tutup tiap hari. Dari pilihan ini, kapan pengembalian paling akhir yang masih sesuai?
 
-A. kesalahan berkurang; penyebab tunggal belum pasti
-B. kesalahan berkurang; papan pasti penyebab tunggal
-C. kesalahan tetap karena jumlah pengembalian sama
-D. kesalahan berkurang; perubahan kotak pasti sama sekali tidak berpengaruh
 
-**Kunci: A.** Jumlah kesalahan turun dari empat menjadi satu pada kesempatan yang sama banyak. Namun beberapa hal berubah bersama, sehingga data tidak memisahkan pengaruh papan dari pendamping atau penataan kotak. Hasil boleh diakui sambil membatasi klaim sebab.
+![Ilustrasi soal](gambar/revisi-panc3-norma-070-v1.png)
 
-## 72. Sulit
 
-Aturan kelas meminta laporan pelanggaran disampaikan pribadi kepada guru, menyebut tindakan yang diketahui, dan tidak memuat dugaan sebagai fakta. Draf berbunyi “Aku melihat Lio menaruh kuas di lantai. Ia pasti sengaja merusak. Tolong pajang laporan ini agar semua tahu.” Revisi mana memenuhi ketiga batas?
 
-A. laporkan pribadi dengan tetap menyatakan niat merusak sebagai kepastian
-B. laporkan pribadi bahwa Lio merusak, tetapi hilangkan semua tindakan yang benar-benar terlihat
-C. pajang draf tanpa kalimat tentang sengaja merusak
-D. laporkan secara pribadi: “Aku melihat Lio menaruh kuas di lantai; aku belum tahu maksudnya.”
+- **A.** Kamis 11.30
+- **B.** Jumat 11.10
+- **C.** Senin 09.00
+- **D.** Jumat 10.50
 
-**Kunci: D.** Kunci menjaga jalur pribadi, menyebut tindakan teramati, dan membatasi pengetahuan tentang maksud. Menghapus dugaan saja belum memperbaiki jalur publik; memakai jalur pribadi saja belum memperbaiki isi yang menebak niat.
+**Kunci: D.** Rabu hari pertama, Kamis kedua, Jumat ketiga. Jumat tutup 11.00, sehingga 10.50 masih sebelum batas dan lebih akhir daripada Kamis. Jumat 11.10 terlambat; Senin melewati tiga hari.
 
-## 73. Sulit
+## 71. Sulit — ID 37782
 
-Sebelum keluar, meja harus bersih dan semua alat pinjaman dikembalikan. Mita meminjam penggaris serta kuas. Penggaris sudah kembali, kuas masih padanya. Beni membawa kuas lain miliknya sendiri. Mita mengusulkan menyerahkan kuas Beni dengan izinnya, lalu menyimpan kuas pinjaman tanpa meminta perubahan kepada pemilik. Apakah itu memenuhi ketentuan awal?
+Catatan kelas menunjukkan sebelum perubahan, 4 dari 10 pengembalian salah tempat. Sesudah perubahan, 1 dari 10 salah tempat. Papan pengingat, pendamping, dan susunan kotak semuanya berubah. Apa yang benar-benar didukung data?
 
-A. belum; penggaris yang sudah kembali harus dianggap belum kembali karena kuas masih dipakai
-B. sudah; semua kuas sejenis selalu dapat mengganti satu sama lain tanpa izin pihak pemberi pinjaman
-C. belum; izin Beni atas kuas pribadinya tidak menyelesaikan pengembalian kuas yang dipinjam Mita
-D. sudah; izin Beni otomatis merupakan izin pemilik kuas pinjaman untuk mengubah barang pengembalian
 
-**Kunci: C.** Aturan semua alat pinjaman menyasar benda yang dipinjam, termasuk kuas Mita. Izin Beni hanya mengenai barang pribadinya dan belum menjadi persetujuan pihak pemberi pinjaman untuk pertukaran. Penggaris yang sudah kembali tetap diakui; persoalan penggantian kuas perlu dibicarakan kepada pihak yang berwenang.
+![Ilustrasi soal](gambar/revisi-panc3-norma-071-v1.png)
 
-## 74. Sulit
+
+
+- **A.** jumlah kesalahan berkurang; belum diketahui perubahan mana yang paling berpengaruh
+- **B.** jumlah kesalahan berkurang; papan pasti satu-satunya penyebab
+- **C.** jumlah kesalahan tidak berubah karena total pengembalian sama
+- **D.** jumlah kesalahan berkurang; susunan kotak pasti tidak berpengaruh
+
+**Kunci: A.** Kesalahan turun tiga dari jumlah kesempatan yang sama. Karena beberapa hal berubah bersamaan, data belum menunjukkan pengaruh satu penyebab secara terpisah.
+
+## 72. Sulit — ID 37784
+
+Guru meminta laporan pribadi yang berisi tindakan teramati dan tidak menebak niat. Draf Nala: “Aku melihat Lio menaruh kuas di lantai. Ia sengaja ingin merusaknya. Sebarkan laporan ini.” Revisi mana memenuhi ketiga ketentuan?
+
+- **A.** kepada guru secara pribadi: “Lio sengaja merusak kuas.”
+- **B.** di papan umum: “Aku melihat Lio menaruh kuas di lantai.”
+- **C.** kepada guru secara pribadi: “Aku tahu ia ingin merusak,” tanpa menyebut kejadian
+- **D.** kepada guru secara pribadi: “Aku melihat Lio menaruh kuas di lantai. Aku belum tahu maksudnya.”
+
+**Kunci: D.** Kunci menjaga cara pelaporan, mempertahankan pengamatan, dan membatasi simpulan tentang niat. Pilihan lain masih menyebarkan kepada umum atau mengubah dugaan menjadi fakta.
+
+## 73. Sulit — ID 37786
+
+Mita harus mengembalikan kuas pinjaman sekolah. Ia belum meminta izin mengganti kuas itu, tetapi Beni bersedia memberikan kuas pribadinya. Mita menyerahkan kuas Beni dan menyimpan kuas pinjaman. Mana catatan yang benar?
+
+- **A.** kuas sekolah telah dikembalikan karena kedua benda sejenis
+- **B.** kuas Beni menjadi milik sekolah secara otomatis saat ia menyatakan bersedia
+- **C.** kuas sekolah belum dikembalikan; penggantian perlu persetujuan pihak pemberi pinjaman
+- **D.** izin Beni menggantikan persetujuan pihak sekolah atas kuas pinjaman
+
+**Kunci: C.** Pengembalian menyangkut barang tertentu yang dipinjam. Persetujuan Beni mengenai barangnya tidak mengubah kesepakatan pinjaman sekolah.
+
+## 74. Sulit — ID 37788
 
 Raka mencatat tiga keterangan. Keluarga P menyepakati meminta izin sebelum memakai barang pribadi, tanpa papan. Keluarga Q mempunyai papan berisi jadwal merawat tanaman yang disepakati. Di kamar sendiri, Danu menulis “Aku suka menyimpan pensil biru di kiri,” tetapi tidak menjadikannya pedoman bagi orang lain. Kesimpulan mana membedakan isi dan bentuk?
 
-A. P saja pedoman bersama karena aturan tertulis selalu hanya informasi tanpa pengaruh
-B. hanya Q memuat pedoman karena yang tidak dipasang pada papan tidak dapat menjadi aturan
-C. P dan Q memuat pedoman bersama; tulisan Danu baru menyatakan kesukaan pribadi
-D. Q dan Danu pasti pedoman bersama karena keduanya ditulis; P hanya kesukaan
+- **A.** P saja pedoman bersama karena aturan tertulis selalu hanya informasi tanpa pengaruh
+- **B.** hanya Q memuat pedoman karena yang tidak dipasang pada papan tidak dapat menjadi aturan
+- **C.** P dan Q memuat pedoman bersama; tulisan Danu baru menyatakan kesukaan pribadi
+- **D.** Q dan Danu pasti pedoman bersama karena keduanya ditulis; P hanya kesukaan
 
 **Kunci: C.** P dan Q sama-sama memuat kesepakatan perilaku, berbeda pada cara penyampaiannya. Tulisan Danu dinyatakan sebagai kesukaan sendiri, bukan pedoman bersama. Tulisan tidak otomatis membuat suatu kesukaan menjadi norma untuk semua orang, dan tidak tertulis bukan berarti tidak ada pedoman.
 
-## 75. Sulit
+## 75. Sulit — ID 37790
 
-Aturan tugas kelas meminta setiap anggota menyampaikan satu usul yang dipahami kelompok. Biasanya usul dibacakan sendiri. Guru menyetujui Ika menyerahkan tulisan untuk dibacakan pendamping karena sedang kesulitan berbicara, lalu Ika menanggapi lewat tulisan. Teman menuntut semua harus bersuara sama keras agar adil. Apa dasar menilai penyesuaian ini?
+Setiap anggota harus mengusulkan ide yang dipahami kelompok. Ika mendapat izin menulis karena sedang kesulitan berbicara; pendamping membaca tulisan dengan izinnya dan Ika menanggapi pertanyaan melalui tulisan. Bagaimana perannya dinilai?
 
-A. izin penyesuaian menghapus kebutuhan memeriksa pemahaman usul dan tanggapan Ika
-B. cara disesuaikan; tujuan dan tanggapan tetap diperiksa
-C. cara disesuaikan; pendamping mengambil alih kepemilikan usul Ika
-D. tujuan sama, jadi cara harus sama
+- **A.** pendamping otomatis menjadi pengusul karena membacakan tulisan
+- **B.** cara menyampaikan berbeda, tetapi ide dan tanggapan Ika tetap diperiksa
+- **C.** Ika cukup tercatat hadir tanpa menjelaskan ide
+- **D.** semua ide sah hanya jika diucapkan dengan volume sama
 
-**Kunci: B.** Guru menyetujui cara berbeda yang masih memungkinkan isi usul dipahami serta tanggapan Ika diperoleh. Tujuan tidak dibatalkan dan pengusul tetap Ika. Keadilan tidak selalu menuntut cara fisik identik; yang dinilai adalah akses dan ketercapaian tujuan yang relevan.
+**Kunci: B.** Tujuan kegiatan adalah menyampaikan dan membahas ide. Ika tetap pengusulnya dan dapat menggunakan cara yang dapat diakses, selama isi serta tanggapan benar-benar disampaikan.
 
-## 76. Sulit
+## 76. Sulit — ID 37792
 
 Pemilik memberi izin kepada Fina meminjam buku, serta secara khusus membolehkan Fina menyerahkannya kepada Dodi hari ini. Tidak ada izin untuk orang berikutnya. Dodi ingin meminjamkan kepada Evi besok. Keterangan mana tepat?
 
-A. penyerahan kepada Evi dapat memakai izin hari ini meskipun penerimanya belum disebut
-B. penyerahan pertama diizinkan; Evi juga boleh menerima karena benda yang sama tetap dipinjam
-C. penyerahan pertama perlu dibatalkan karena pemilik belum memberi izin untuk Evi besok
-D. penyerahan Fina kepada Dodi diizinkan; penyerahan kepada Evi perlu izin lagi
+- **A.** penyerahan kepada Evi dapat memakai izin hari ini meskipun penerimanya belum disebut
+- **B.** penyerahan pertama diizinkan; Evi juga boleh menerima karena benda yang sama tetap dipinjam
+- **C.** penyerahan pertama perlu dibatalkan karena pemilik belum memberi izin untuk Evi besok
+- **D.** penyerahan Fina kepada Dodi diizinkan; penyerahan kepada Evi perlu izin lagi
 
 **Kunci: D.** Izin khusus mencakup penyerahan pertama yang disebut. Ia tidak otomatis menjadi izin tanpa batas untuk rantai peminjam berikutnya. Keinginan Dodi tidak mengubah fakta bahwa Fina dan Dodi telah diberi izin untuk hari ini.
 
-## 77. Sulit
+## 77. Sulit — ID 37794
 
-Antrean memakai nomor tetap; yang menepi sebentar dengan izin kembali pada nomor lamanya, bukan mengambil nomor baru. Nomor 1 sudah dilayani. Seno nomor 2 menepi dengan izin. Nomor 3 selesai dilayani sebelum Seno kembali. Nomor 4 belum dipanggil dan Seno sudah kembali. Jika petugas meneruskan urutan nomor yang belum dilayani, siapa berikutnya dan mengapa?
+Antrean permainan menggunakan nomor tetap. Peserta yang menepi dengan izin mempertahankan nomornya. Nomor 1 sudah selesai. Seno nomor 2 menepi dengan izin, nomor 3 selesai selama ia menepi, lalu Seno kembali sebelum nomor 4 dipanggil. Siapa berikutnya sesuai catatan?
 
-A. nomor 4; Seno pindah ke belakang
-B. nomor 3 kembali karena sudah dipanggil saat Seno menepi
-C. Seno, karena nomor 2 belum dilayani dan hak urutnya tetap
-D. Seno dan nomor 4 mengambil nomor baru karena nomor 3 telah selesai lebih dahulu
 
-**Kunci: C.** Izin menepi mempertahankan nomor lama. Setelah nomor 1 dan 3 selesai, nomor terkecil yang belum dilayani adalah 2 milik Seno. Mengutamakan Seno sekarang tidak membatalkan layanan nomor 3 yang sudah selesai atau menggandakan gilirannya.
+![Ilustrasi soal](gambar/revisi-panc3-norma-077-v1.png)
 
-## 78. Sulit
 
-Aturan pengembalian memisahkan alat siap pakai ke kotak A dan alat bermasalah ke baki B sambil memberi tahu guru. Mila menaruh penggaris utuh di A. Kuas bergagang lepas ditaruhnya di B, tetapi belum dilaporkan. Kartu catatan justru menyebut kuas siap pakai di A. Dua pembetulan yang masih diperlukan ialah ....
 
-A. laporkan kuas; pertahankan catatan lama
-B. betulkan catatan kuas; letak di baki menggantikan laporan kondisi kepada guru
-C. laporkan kondisi kuas; pindahkan penggaris utuh dari A ke B
-D. laporkan kondisi kuas dan ubah catatan kuas sesuai baki B
+- **A.** nomor 4, karena Seno kehilangan nomor saat menepi
+- **B.** nomor 3 sekali lagi, karena telah dipanggil ketika Seno tidak ada
+- **C.** Seno nomor 2, karena nomor itu belum selesai dan tetap berlaku
+- **D.** nomor 2 dan 4 membuat nomor baru karena nomor 3 sudah selesai
 
-**Kunci: D.** Letak kedua benda sudah sesuai kondisi yang dijelaskan. Kekurangan ada pada pelaporan kuas kepada guru serta catatan yang tidak cocok dengan kenyataan. Memindahkan benda yang sudah benar justru menambah ketidaksesuaian.
+**Kunci: C.** Nomor 1 dan 3 telah dilayani. Nomor 2 masih berlaku karena Seno mendapat izin menepi, sehingga nomor terkecil yang tersisa adalah 2.
 
-## 79. Sulit
+## 78. Sulit — ID 37796
 
-Orang tua mengizinkan Sari membagikan foto hasil karya pada kelompok kelas, dengan syarat wajah adiknya tidak ikut terlihat. Sari juga mendapat izin guru memakai kelompok itu untuk tugas. Draf foto menunjukkan karya dengan jelas, tetapi wajah adiknya masih tampak. Pernyataan mana tepat?
+Aturan mengarahkan alat siap pakai ke A; alat bermasalah ke B dengan laporan kepada guru. Penggaris utuh milik Mila berada di A. Kuas rusak berada di B, belum dilaporkan, tetapi kartu mencatatnya siap pakai di A. Dua hal yang perlu dilakukan adalah ...
 
-A. izin guru menghapus batas wajah
-B. izin guru untuk kelompok tidak menghapus syarat wajah pada izin orang tua
-C. izin orang tua tidak pernah ada karena wajah masih terlihat
-D. izin guru pada kelompok kelas mencakup semua foto, sehingga batas isi dari keluarga boleh diabaikan
+- **A.** laporkan kuas saja tanpa mengubah catatan
+- **B.** ubah catatan kuas saja karena letak sudah benar
+- **C.** laporkan kuas dan pindahkan penggaris utuh ke B
+- **D.** laporkan kondisi kuas kepada guru dan ubah catatan kuas menjadi di B
 
-**Kunci: B.** Dua izin mengatur unsur berbeda: penggunaan kelompok dan isi foto keluarga. Keduanya dapat diperlukan bersama. Draf perlu disesuaikan agar syarat wajah terpenuhi, bukan menganggap izin guru menggantikan syarat orang tua.
+**Kunci: D.** Posisi kedua alat sudah sesuai. Ketidaksesuaian tersisa adalah belum adanya laporan kuas dan catatan yang salah. Tidak perlu memindahkan alat yang sudah benar.
 
-## 80. Sulit
+## 79. Sulit — ID 37798
 
-Aturan kelas meminta teguran menyebut tindakan yang teramati dan memberi kesempatan menjelaskan. Laporan menyebut Rina masuk tanpa izin karena tidak mendengar permintaan izinnya. Catatan guru kemudian memperlihatkan izin diberikan sebelum masuk. Rina memang belum menaruh tas pada tempatnya. Teguran yang sesuai bukti terbaru perlu ....
+Guru menyetujui Sari mengirim gambar kolase ke kelompok tugas. Keluarga mengizinkan pengiriman hanya jika foto tidak memuat wajah adiknya. Draf masih menampilkan wajah tersebut. Mana tindakan yang memenuhi kedua izin?
 
-A. ganti tuduhan izin dengan tuduhan pasti sengaja mengganggu tanpa meminta penjelasan
-B. ditujukan pada letak tas; tuduhan masuk tanpa izin dibetulkan
-C. pertahankan dua tuduhan awal
-D. batalkan persoalan tas karena izin masuk sudah ada
+- **A.** kirim draf sekarang karena guru sudah mengizinkan kelompok
+- **B.** siapkan ulang gambar karya tanpa wajah adik, kemudian gunakan kelompok tugas yang diizinkan
+- **C.** kirim draf ke tempat lain karena harus menghindari persetujuan guru
+- **D.** batalkan keterangan izin keluarga karena foto belum disunting
 
-**Kunci: B.** Tidak terdengarnya permintaan oleh pelapor bukan bukti izin tidak pernah diberikan; catatan guru memperbaiki unsur itu. Letak tas merupakan tindakan berbeda yang masih dapat dibahas dengan kesempatan menjelaskan. Pembetulan satu tuduhan tidak menghapus persoalan lain atau membenarkan dugaan niat.
+**Kunci: B.** Persetujuan guru menentukan tempat berbagi, sedangkan persetujuan keluarga membatasi isi gambar. Keduanya dapat dipenuhi dengan gambar yang hanya memuat karya pada kelompok yang disetujui.
 
-## 81. Sulit
+## 80. Sulit — ID 37800
 
-Di ruang seni, lem harus ditutup sesudah dipakai dan berada di baki sebelum pemakainya keluar. Tiga botol milik tiga pemakai akan ditinggalkan sekarang: botol A tertutup dalam tas; B terbuka di baki; C tertutup di baki. Satu tindakan hanya boleh menutup satu botol atau memindahkan satu botol. Minimum perbaikan sebelum semuanya keluar ialah ....
+Pelapor menyangka Rina mulai bermain sebelum mendapat izin karena tidak mendengar tanda pemandu. Catatan pemandu membuktikan Rina sudah dipanggil. Rina memang masih menyimpan kartu yang harus dikembalikan. Apa teguran yang sesuai bukti terbaru?
 
-A. satu: pindahkan A saja
-B. satu: tutup B saja
-C. dua: pindahkan A ke baki dan tutup B
-D. dua: pindahkan A ke baki lalu keluarkan C yang sudah tertutup dari baki
+- **A.** tetap catat mulai tanpa izin karena pelapor tidak mendengar tanda
+- **B.** betulkan tuduhan mulai tanpa izin; bahas kartu yang belum kembali dan dengar penjelasan Rina
+- **C.** hapus persoalan kartu karena Rina punya izin mulai
+- **D.** ubah laporan menjadi Rina pasti sengaja menyimpan kartu
 
-**Kunci: C.** A memenuhi tutup tetapi belum lokasi; B memenuhi lokasi tetapi belum tutup. C sudah memenuhi keduanya. Dua kekurangan berbeda memerlukan dua tindakan dan dapat diperbaiki tepat dengan kunci. Mengeluarkan C justru merusak keadaan yang sudah sesuai.
+**Kunci: B.** Catatan pemandu mengoreksi tuduhan pertama, tetapi tidak mengubah fakta kartu belum kembali. Kedua tindakan dinilai terpisah, dengan memberi kesempatan menjelaskan.
 
-## 82. Sulit
+## 81. Sulit — ID 37802
 
-Guru memeriksa empat unsur peminjaman: izin sebelum memakai, tujuan sesuai izin, waktu kembali, dan ketepatan laporan. Izin serta tujuan Raka terkonfirmasi. Jam kembali pada lembar tertutup noda; belum ada sumber lain tentang waktunya. Kondisi retak dilaporkan apa adanya dan sudah diperiksa. Teman menyimpulkan semua unsur pasti sesuai. Status yang tepat ialah ....
+Botol lem harus berada di baki dalam keadaan tertutup setelah kegiatan. Keadaan A, B, dan C terlihat pada gambar. Satu perubahan berarti menutup satu botol atau memindahkan satu botol. Mana perbaikan minimum sebelum kegiatan berakhir?
 
-A. empat sesuai karena tidak terbaca terlambat
-B. tiga sesuai; waktu kembali belum dapat dipastikan
-C. tiga sesuai; waktu pasti terlambat sebab lembar waktunya tertutup noda
-D. dua sesuai; retak membuktikan laporan kondisi tidak benar
 
-**Kunci: B.** Izin, tujuan, dan ketepatan laporan dinyatakan terkonfirmasi. Noda pada jam membuat waktu belum diketahui, bukan otomatis tepat atau terlambat. Kondisi retak yang dilaporkan sesuai kenyataan tidak sama dengan kebohongan. Penilaian perlu memberi tempat untuk informasi yang belum cukup.
+![Ilustrasi soal](gambar/revisi-panc3-norma-081-v1.png)
 
-## 83. Sulit
 
-Bandingkan dua kalimat: P “Boleh memakai alat jika sudah berizin”; Q “Boleh memakai alat hanya jika sudah berizin.” Untuk latihan membaca arti, P menyatakan izin cukup untuk membolehkan pemakaian; Q menegaskan izin sebagai syarat yang harus ada. Mana tambahan yang belum dapat dipastikan dari Q saja?
 
-A. pemakaian yang belum memiliki izin belum memenuhi salah satu syarat yang disebut Q
-B. izin perlu ada lebih dahulu pada setiap pemakaian yang dibolehkan berdasarkan Q
-C. izin selalu cukup tanpa syarat lain
-D. setiap pemakaian yang dibolehkan Q sudah mempunyai izin dari pihak yang berwenang
+- **A.** satu: pindahkan A saja
+- **B.** satu: tutup B saja
+- **C.** dua: pindahkan A ke baki dan tutup B
+- **D.** dua: pindahkan A ke baki dan keluarkan C
 
-**Kunci: C.** Q menetapkan izin sebagai syarat perlu, bukan menjamin izin satu-satunya syarat. Masih mungkin ada ketentuan tempat atau kesiapan alat. Karena arti P dan Q diberikan dalam soal, yang diuji ialah membedakan cukup dan harus, bukan menebak kebiasaan bahasa sehari-hari.
+**Kunci: C.** A hanya salah lokasi, B hanya salah keadaan penutup, C sudah benar. Dua kekurangan memerlukan dua tindakan, masing-masing membenahi satu botol.
 
-## 84. Sulit
+## 82. Sulit — ID 37804
 
-Papan lama membolehkan empat orang di meja bahan. Guru memperbarui menjadi dua orang mulai istirahat kedua dan menjelaskannya kepada kelas. Foto tiga orang di meja diambil saat istirahat pertama, sebelum perubahan. Foto dua orang lain diambil saat istirahat kedua. Kesimpulan yang dapat ditarik dari jumlah itu ialah ....
+Empat unsur pinjaman dinilai: izin sebelum memakai, tujuan, waktu kembali, ketepatan laporan. Izin dan tujuan Raka sudah terkonfirmasi. Catatan waktu tertutup noda dan belum ada bukti lain. Laporan tentang retakan sudah diperiksa dan benar. Ringkasan mana tepat?
 
-A. foto pertama melanggar; kedua sesuai
-B. foto pertama sesuai; foto kedua membuktikan batas baru belum berlaku
-C. kedua foto sesuai batas jumlah pada waktunya masing-masing
-D. keduanya tidak dapat dinilai karena ketentuan jumlah pernah diperbarui
+- **A.** empat unsur sesuai karena tidak ada bukti keterlambatan
+- **B.** tiga unsur sesuai; waktu kembali belum dipastikan
+- **C.** tiga unsur sesuai; waktu kembali pasti terlambat
+- **D.** dua unsur sesuai karena retak menjadikan laporan salah
 
-**Kunci: C.** Foto pertama tiga masih dalam batas lama empat; foto kedua dua sesuai batas baru dua. Keduanya dinilai menurut waktu kejadian. Data jumlah ini tidak memberi kesimpulan tentang unsur aturan lain yang tidak diperlihatkan.
+**Kunci: B.** Tiga unsur telah dibuktikan. Catatan waktu tidak terbaca, sehingga statusnya belum diketahui. Retakan yang dilaporkan secara benar justru memenuhi unsur kejujuran laporan.
 
-## 85. Sulit
+## 83. Sulit — ID 37806
 
-Peminjaman alat berlangsung paling lambat 15.00 dan alat harus berada kembali di meja petugas pada batas itu. Lani perlu lima menit mengemas dan tiga menit berjalan dari tempat kerja. Pukul 14.54 ia baru selesai bekerja. Rencana “kemas lalu jalan, tiba sebelum batas” perlu diperbaiki karena ....
+Aturan berbunyi, “Alat hanya boleh dipakai jika sudah mendapat izin.” Kata “hanya jika” menyatakan izin wajib ada. Kesimpulan mana tidak dapat dipastikan dari kalimat itu saja?
 
-A. tiba 14.57, tanpa menghitung kemas
-B. tiba 14.59, tanpa menghitung jalan
-C. tiba 15.02; tulis tepat waktu karena saat selesai bekerja masih sebelum batas
-D. tiba 15.02; jelaskan keterlambatan kepada petugas
+- **A.** orang yang diizinkan memakai alat sudah memenuhi syarat izin
+- **B.** orang yang belum mendapat izin belum memenuhi syarat tersebut
+- **C.** setiap orang yang punya izin pasti boleh memakai alat tanpa syarat lain
+- **D.** izin merupakan syarat yang wajib dipenuhi
 
-**Kunci: D.** Dua tahap berurutan memerlukan delapan menit, sehingga 14.54 menjadi 15.02. Perhitungan tidak memberi hak mengubah catatan menjadi tepat waktu. Lani perlu menjelaskan hambatan melalui jalur yang sesuai, bukan berlari atau menebak izin perpanjangan.
+**Kunci: C.** Aturan mewajibkan izin tetapi tidak menyatakan izin satu-satunya ketentuan. Mungkin masih ada syarat lain, misalnya menunggu giliran atau memakai alat sesuai fungsinya.
 
-## 86. Sulit
+## 84. Sulit — ID 37808
 
-Aturan praktikum meminta setiap alat dikembalikan setelah tangan kering, lalu kondisi alat diperiksa petugas. Sendok ukur telah dikembalikan saat tangan Ica kering dan sudah diperiksa petugas. Untuk gelas ukur, tangan Ica basah lagi dan belum ada pemeriksaan petugas. Agar pengembalian gelas ukur berikutnya memenuhi urutan, langkah mana diperlukan?
+Aturan permainan A semula membolehkan paling banyak empat token pada papan. Mulai putaran kedua batasnya dua token. Foto P berasal dari putaran pertama dan memuat tiga token. Foto Q berasal dari putaran kedua dan memuat dua token. Bagaimana batas jumlah diterapkan?
 
-A. anggap pemeriksaan sendok otomatis berlaku pada gelas
-B. keringkan tangan, kembalikan gelas, lalu minta petugas memeriksa
-C. keringkan tangan lalu nyatakan petugas sudah memeriksa tanpa menyerahkan
-D. kembalikan gelas sekarang dan keringkan tangan setelah pemeriksaan
+- **A.** P melanggar batas baru; Q sesuai
+- **B.** P sesuai; Q melanggar batas lama
+- **C.** kedua foto memenuhi batas pada waktu masing-masing
+- **D.** keduanya tidak dapat dinilai karena batas telah berubah
 
-**Kunci: B.** Keadaan tangan perlu memenuhi syarat saat pengembalian gelas, bukan hanya pada benda sebelumnya. Pemeriksaan petugas juga khusus pada alat yang diterima. Kunci menjaga syarat keadaan serta urutan tindakan tanpa mengarang hasil pemeriksaan.
+**Kunci: C.** Pada putaran pertama tiga tidak melebihi empat. Pada putaran kedua dua tidak melebihi dua. Aturan terbaru tidak berlaku surut pada putaran pertama.
 
-## 87. Sulit
+## 85. Sulit — ID 37810
 
-Pojok baca melarang makanan dan minuman, kecuali air putih dalam botol tertutup yang tetap disimpan di tas. Benda Naya: botol air putih tertutup di tas; botol susu tertutup di tas; air putih dalam gelas terbuka di meja. Mana yang memenuhi seluruh batas pengecualian?
+Kartu latihan model peminjaman menetapkan pengembalian sebelum atau tepat 15.00. Lani selesai berkarya 14.54. Ia perlu lima menit mengemas dan tiga menit menyerahkan alat kepada petugas model, berurutan. Apa hasil perhitungan dan tindakan jujurnya?
 
-A. kedua air putih meskipun wadah dan letaknya berbeda
-B. semua minuman yang dibawa karena ada pengecualian bagi salah satu jenis minuman
-C. dua botol tertutup di tas
-D. hanya botol air putih tertutup di tas
+- **A.** selesai 14.57; catat tepat waktu
+- **B.** selesai 14.59; catat tepat waktu
+- **C.** selesai 15.02; catat tepat waktu karena karya selesai 14.54
+- **D.** selesai 15.02; sampaikan keterlambatan kepada petugas
 
-**Kunci: D.** Pengecualian memuat jenis air putih, botol tertutup, dan tempat tetap di tas. Susu tidak memenuhi jenis; gelas terbuka di meja tidak memenuhi wadah maupun letak. Kata kecuali tidak membebaskan semua benda dari tiga batas tersebut.
+**Kunci: D.** Lima ditambah tiga sama dengan delapan menit. 14.54 ditambah delapan menit adalah 15.02. Waktu selesai karya berbeda dengan waktu pengembalian; keterlambatan perlu disampaikan.
 
-## 88. Sulit
+## 86. Sulit — ID 37812
 
-Delapan anak akan menjalankan aturan baru. Semua sudah mendengar penjelasan; lima sudah dapat mencontohkan dengan benar. Dari lima itu, dua masih salah menyebut alasan aturan. Tiga lainnya belum mencoba. Laporan “Lima sudah memahami tujuan dan cara; tiga pasti tidak mampu” perlu diperbaiki menjadi ....
+Permainan mengurutkan kartu mengharuskan setiap kartu diberi label sebelum dikembalikan, kemudian dicek petugas. Kartu biru sudah diberi label, kembali, dan dicek. Kartu merah belum diberi label dan belum kembali. Urutan untuk memenuhi aturan kartu merah adalah ...
 
-A. tiga lengkap; dua perlu alasan; tiga perlu uji contoh
-B. delapan lengkap karena penjelasan telah didengar seluruh anak
-C. lima lengkap; tiga pasti tidak mampu
-D. dua lengkap; enam dinyatakan menolak tanpa pemeriksaan lebih lanjut
+- **A.** kembalikan kartu, minta cek, lalu beri label
+- **B.** beri label pada kartu merah, kembalikan, lalu minta petugas mengecek
+- **C.** beri label lalu anggap pemeriksaan kartu biru berlaku juga
+- **D.** minta cek kartu biru kembali tanpa menyerahkan kartu merah
 
-**Kunci: A.** Lima memberi contoh tepat, tetapi dua di antaranya belum memahami alasan; tersisa tiga yang telah menunjukkan dua bagian tepat. Tiga yang belum mencoba tidak boleh dinyatakan tidak mampu. Penjelasan, contoh, alasan, serta kesimpulan tentang kemampuan merupakan hal yang harus dibedakan.
+**Kunci: B.** Syarat dan pemeriksaan berlaku pada masing-masing kartu. Kartu merah harus berlabel sebelum kembali, lalu diperiksa setelah diterima.
 
-## 89. Sulit
+## 87. Sulit — ID 37814
 
-Aturan ruang belajar rekaan: kunci boleh dipinjam jika nama tercatat dan guru menyetujui. Persetujuan boleh lisan; pencatatan tetap wajib. A tercatat/guru setuju lisan; B belum tercatat/guru setuju tertulis; C tercatat/belum disetujui; D tercatat/guru setuju tertulis. Pemakaian yang memenuhi syarat ialah ...
+Di pojok baca, makanan dan minuman tidak boleh dibawa kecuali air putih dalam botol tertutup yang tetap di dalam tas. Gambar menunjukkan tiga benda milik Naya. Mana yang memenuhi seluruh bagian pengecualian?
 
-A. A dan D
-B. hanya D
-C. B dan D
-D. A, B, dan D
 
-**Kunci: A.** Persetujuan lisan A sah menurut aturan contoh, dan A tercatat. B gagal pencatatan, C gagal persetujuan, D lengkap. Bentuk izin tidak menggantikan syarat lain.
+![Ilustrasi soal](gambar/revisi-panc3-norma-087-v1.png)
 
-## 90. Sulit
 
-Izin guru berlaku sampai akhir sesi kedua, sedangkan alat wajib kembali sebelum sesi ketiga. Sesi kedua berakhir 10.15; sesi ketiga mulai 10.30. Anak berhenti memakai 10.20 dan mengembalikan 10.25. Penilaian yang memisahkan dua ketentuan ialah ...
 
-A. keduanya pasti terlambat
-B. pemakaian tepat, pengembalian terlambat
-C. keduanya tepat karena kembali sebelum 10.30
-D. pengembalian tepat waktu, pemakaian melewati izin
+- **A.** A dan B
+- **B.** A dan C
+- **C.** B dan C
+- **D.** A saja
 
-**Kunci: D.** Akhir pemakaian dibandingkan dengan 10.15, pengembalian dengan batas 10.30. Kembali tepat waktu tidak menghapus pemakaian lima menit melewati izin.
+**Kunci: D.** A berupa air putih dalam botol tertutup di tas. B memuat susu, C merupakan gelas terbuka di meja. Keduanya gagal pada sedikitnya satu syarat.
 
-## 91. Sulit
+## 88. Sulit — ID 37816
 
-Empat anak harus mendapat penjelasan aturan baru dan kesempatan bertanya. Tiga sudah mendapat keduanya, satu baru melihat poster. Agar klaim semua terpenuhi, tindakan yang masih diperlukan ialah ...
+Delapan peserta telah mendengar aturan. Lima dapat mencontohkan pelaksanaan dengan benar, tetapi dua dari lima itu belum dapat menjelaskan alasan aturan. Tiga peserta lainnya belum mencoba. Ringkasan penilaian mana paling tepat?
 
-A. cukup menambah poster kedua untuk tiga anak pertama
-B. mengulang nama keempat anak pada daftar tanpa tindak lanjut
-C. menganggap melihat poster sama dengan dua tahap selesai
-D. memastikan anak keempat mendapat penjelasan yang dipahami dan kesempatan bertanya
+- **A.** tiga menunjukkan cara dan alasan; dua perlu bantuan memahami alasan; tiga perlu uji contoh
+- **B.** lima menunjukkan cara dan alasan; tiga belum mampu
+- **C.** delapan menunjukkan cara dan alasan karena telah mendengar
+- **D.** dua menunjukkan cara dan alasan; enam sengaja menolak aturan
 
-**Kunci: D.** Tugas menyebut dua kebutuhan, bukan sekadar melihat media. Anak keempat belum mempunyai bukti pemenuhan keduanya sehingga perlu tindak lanjut yang sesuai.
+**Kunci: A.** Dari lima yang memberi contoh tepat, dua masih salah alasan, sehingga tiga telah menunjukkan kedua unsur. Tiga yang belum mencoba belum bisa dinilai; jangan menyimpulkan ketidakmampuan dari belum adanya uji.
 
-## 92. Sulit
+## 89. Sulit — ID 70696
 
-Aturan menyatakan buku kembali DAN meja rapi; jika ada sesi lanjutan, buku boleh tetap hanya dengan izin guru, tetapi meja tetap rapi. P buku tetap/lanjutan ada/izin ada/meja rapi; Q buku kembali/meja belum rapi; R buku tetap/izin ada/tanpa lanjutan/meja rapi. Yang memenuhi seluruh ketentuan ialah ...
+Kartu dalam permainan kelas boleh dipakai jika tercatat dan persetujuan pemandu masih berlaku, baik lisan maupun tertulis. Awalnya A tercatat dan disetujui lisan; B belum tercatat tetapi disetujui tertulis; C tercatat tanpa persetujuan; D dan E tercatat serta disetujui tertulis. Kemudian B dicatat, C mendapat persetujuan lisan, tetapi persetujuan E dicabut oleh pemandu. Kartu mana yang sekarang boleh dipakai?
 
-A. P dan Q
-B. P dan R
-C. P saja
-D. semuanya
+- **A.** A, B, C, dan D
+- **B.** A dan D saja
+- **C.** A, B, D, dan E
+- **D.** semua lima kartu
 
-**Kunci: C.** P memenuhi pengecualian buku dan kewajiban meja. Q gagal meja; R tidak memenuhi alasan sesi lanjutan meski ada izin. Pengecualian mempunyai syarat lengkap.
+**Kunci: A.** A dan D tetap memenuhi syarat. Pencatatan B dan persetujuan C mengisi kekurangan masing-masing. E tidak lagi berizin. Empat kartu memenuhi kedua syarat.
 
-## 93. Sulit
+## 90. Sulit — ID 70698
 
-Dalam empat ronde setiap anak harus menerima satu giliran. Catatan A memberi Rani empat dan Beni nol; catatan B memberi keduanya dua. Tersedia dua anak, tiap ronde hanya satu giliran total. Mana catatan yang mungkin memenuhi tujuan kedua anak mendapat kesempatan, dan apa batasnya?
+Aturan alat kelas: pemakaian harus berhenti paling lambat 10.15; alat diserahkan kepada petugas sebelum 10.30. Rina berhenti 10.13, menyerahkan alat 10.31. Beni berhenti 10.18, menyerahkan alat 10.25. Bagaimana hasil pemeriksaan mereka?
 
-A. A dan B memenuhi semua kalimat aturan
-B. A memenuhi karena total empat
-C. B membuktikan setiap anak mendapat satu pada setiap ronde
-D. B memungkinkan keduanya ikut, tetapi bukan satu giliran per anak pada setiap ronde
+- **A.** Keduanya memenuhi semua syarat karena masing-masing selesai satu tahap dengan benar.
+- **B.** Rina terlambat memakai dan menyerahkan; Beni memenuhi keduanya.
+- **C.** Rina memenuhi keduanya; Beni terlambat menyerahkan meskipun tepat saat memakai.
+- **D.** Rina memenuhi batas pemakaian tetapi terlambat menyerahkan; Beni melewati batas pemakaian tetapi menyerahkan tepat waktu.
 
-**Kunci: D.** Jika satu ronde hanya punya satu giliran total, syarat satu per anak pada setiap ronde mustahil untuk dua anak. B memenuhi tujuan kesempatan sepanjang empat ronde, tetapi aturan per ronde perlu diperjelas; total empat saja tidak menyelesaikan pertentangan.
+**Kunci: D.** Rina berhenti sebelum 10.15, tetapi lewat 10.30 saat menyerahkan. Beni berhenti lewat 10.15, tetapi sebelum 10.30 menyerahkan. Kedua ketentuan dinilai terpisah.
 
-## 94. Sulit
+## 91. Sulit — ID 70700
 
-Satu revisi aturan hanya mengganti tempat penyimpanan; tenggat dan jatah tetap. Catatan pelaksanaan dinilai dengan aturan lama pada Senin dan aturan revisi mulai Selasa. Apa yang perlu diperiksa ulang khusus mulai Selasa?
+Lima peserta harus memperoleh penjelasan aturan dan mencontohkan cara mengikuti aturan. A, B, C telah melakukan keduanya. D telah mendapat penjelasan tetapi belum mencontohkan. E baru melihat papan, belum memperoleh penjelasan dan belum mencontohkan. Berapa kegiatan tambahan paling sedikit agar seluruh peserta lengkap, jika satu kegiatan menyelesaikan satu bagian untuk satu orang?
 
-A. semua jatah dihapus karena tempat berubah
-B. semua tenggat menjadi bebas
-C. tempat pengembalian sesuai revisi, sambil tetap menilai tenggat dan jatah yang tidak berubah
-D. hanya nama petugas tanpa melihat tempat
+- **A.** dua: hanya penjelasan D dan E
+- **B.** satu: cukup memasang papan lagi
+- **C.** lima: semua peserta harus mengulang salah satu bagian
+- **D.** tiga: contoh D, serta penjelasan dan contoh E
 
-**Kunci: C.** Perubahan mempunyai lingkup tempat dan awal berlaku. Bagian tenggat serta jatah tetap berlaku, sehingga tidak boleh hilang dari penilaian.
+**Kunci: D.** D kurang satu kegiatan contoh; E kurang dua kegiatan. A, B, C lengkap. Total minimum 1+2=3 kegiatan.
 
-## 95. Sulit
+## 92. Sulit — ID 70702
 
-Aturan papan giliran rekaan mempunyai tiga ketentuan: semua anggota mengetahui nama dan jatah giliran, informasi dapat dibaca, rincian bantuan pribadi hanya disimpan guru. P mencantumkan nama/jatah serta keluhan pribadi; Q hanya jumlah giliran seluruh kelas tanpa nama; R mencantumkan nama/jatah terbaca dan menyimpan rincian bantuan pada catatan guru. Pilihan yang memenuhi ketiganya ialah ...
+Aturan model penutupan ruang: semua kartu kembali ke kotak, meja bersih. Kartu boleh tetap di meja jika sesi lanjutan sudah disetujui guru DAN sudah tersedia alas khusus; meja harus tetap bersih dari benda lain. P kartu kembali/meja bersih; Q kartu tetap/lanjutan disetujui/alas ada/meja bersih; R kartu tetap/izin ada/alas belum ada/meja bersih; S kartu kembali/meja kotor. Mana yang memenuhi aturan lengkap?
 
-A. P dan R
-B. Q dan R
-C. R saja
-D. semuanya
+- **A.** Q dan R
+- **B.** P dan S
+- **C.** P dan Q
+- **D.** P, Q, R
 
-**Kunci: C.** P membuka rincian yang dibatasi pada guru, Q tidak memberi jatah tiap nama. R menyediakan informasi giliran yang dibutuhkan semua tanpa memublikasikan rincian pribadi. Keterbukaan tentang pembagian tidak mensyaratkan semua data pribadi menjadi konsumsi umum.
+**Kunci: C.** P memenuhi ketentuan biasa. Q memenuhi dua syarat pengecualian serta kebersihan. R kekurangan alas, S gagal kebersihan.
 
-## 96. Sulit
+## 93. Sulit — ID 70704
 
-Tiga syarat aturan antre: satu kartu per anak, kartu tidak digandakan, perbaikan mengganti kartu lama. Catatan menunjukkan nomor 01 awal A lalu revisi B; 02 A; 03 B. Kartu 01 lama masih ada di kotak. Jumlah pilihan akhir yang sah ialah ...
+Tiga kelompok harus masing-masing mendapat tepat dua giliran dalam enam ronde permainan. Tiap ronde hanya ada satu giliran seluruh kelas. Setelah empat ronde, A sudah dua, B satu, C satu. Bagaimana ronde kelima dan keenam harus diisi supaya target semua terpenuhi?
 
-A. A dua, B dua
-B. A satu, B satu
-C. A dua, B satu
-D. A satu, B dua
+- **A.** dua giliran lagi untuk A karena ia paling cepat
+- **B.** satu untuk A dan satu untuk B
+- **C.** dua untuk C tanpa memberi B giliran lagi
+- **D.** satu giliran untuk B dan satu untuk C, urutannya dapat ditukar
 
-**Kunci: D.** Revisi 01 menggantikan A menjadi B, bukan menambah pemilih. Kartu sah 01 B, 02 A, 03 B; total tiga anak dengan A satu dan B dua.
+**Kunci: D.** A sudah memenuhi dua. B dan C masing-masing kurang satu; dua ronde tersisa tepat mencukupi.
 
-## 97. Sulit
+## 94. Sulit — ID 70706
 
-Kelompok ingin aturan yang tidak menghalangi pintu dan memberi ruang semua anggota. A memberi ruang semua tetapi menutup pintu; B pintu lapang tetapi satu anggota tak dapat mengakses tempat; C memenuhi keduanya. Mengapa memilih A karena didukung paling banyak belum cukup?
+Sebuah aturan sebelumnya meminta kartu dikembalikan ke kotak merah, paling lambat 09.30, satu per murid. Mulai Kamis kotak berubah biru, tenggat serta jatah tetap. Rabu: A kembali ke merah 09.25, satu kartu. Kamis: B kembali ke merah 09.25, satu kartu. Kamis: C kembali ke biru 09.35, satu kartu. Penilaian yang tepat ialah ... .
 
-A. dukungan tidak menghapus syarat keselamatan yang belum dipenuhi
-B. pintu tertutup membuktikan semua anggota sudah setuju
-C. C pasti tidak dapat dibahas
-D. jumlah pendukung selalu tidak boleh dicatat
+- **A.** A dan B salah tempat karena aturan baru berlaku juga pada Rabu; C sesuai.
+- **B.** B sesuai karena tenggat dipenuhi; C sesuai karena tempatnya benar; A terlambat.
+- **C.** A sesuai; B salah tempat; C terlambat meskipun tepat tempat dan jumlah.
+- **D.** Ketiganya tidak dapat dinilai karena jatah tidak berubah.
 
-**Kunci: A.** Pilihan perlu diuji pada tujuan dan batas yang disepakati. Banyak dukungan dapat dicatat, tetapi belum menjadikan syarat keselamatan yang gagal terpenuhi.
+**Kunci: C.** A mengikuti aturan Rabu. B pada Kamis masih memakai kotak lama, C memakai kotak baru tetapi melewati 09.30. Jatah masing-masing tetap benar.
 
-## 98. Sulit
+## 95. Sulit — ID 70708
 
-Dua tabel menilai aturan yang sama. Tabel pertama menghitung anak, kedua menghitung kunjungan. Angka keduanya 12. Pernyataan yang tepat ialah ...
+Papan jadwal kelas harus dapat dibaca oleh semua dan menampilkan kode peserta serta jatah giliran. Catatan bantuan pribadi hanya boleh dilihat guru. Rencana P memuat kode dan jatah terbaca plus alasan pribadi; Q memuat total giliran tanpa rincian kode; R menampilkan kode dan jatah terbaca, alasan bantuan tetap pada guru. Pilihan yang memenuhi semua ketentuan?
 
-A. angka sama belum memastikan kesempatan tiap anak sama karena satuan hitung berbeda
-B. kedua tabel tidak boleh dibaca sama sekali
-C. 12 kunjungan pasti dilakukan 12 anak berbeda
-D. 12 anak pasti berkunjung hanya sekali
+- **A.** P dan R
+- **B.** Q dan R
+- **C.** R saja
+- **D.** P dan Q
 
-**Kunci: A.** Seorang anak dapat melakukan beberapa kunjungan. Angka sama dengan satuan berbeda perlu penjelasan sebelum menyimpulkan jangkauan akses kepada anak berbeda.
+**Kunci: C.** R menyediakan informasi giliran yang dibutuhkan tanpa membuka catatan pribadi. P melanggar batas kerahasiaan, Q tidak menyediakan jatah per peserta.
 
-## 99. Sulit
+## 96. Sulit — ID 70710
 
-Sebelum revisi ada empat syarat. Revisi menghapus syarat nomor 2 dan menambah satu syarat baru, tiga lainnya tetap. Seorang anak mengikuti empat syarat lama tetapi belum mengetahui yang baru. Apa penilaian yang sesuai?
+Dalam musyawarah model, tiap anggota hanya mempunyai satu kartu pilihan akhir. Kartu revisi menggantikan kartu lama. Catatan awal: 01 memilih P, 02 Q, 03 P, 04 Q. Kemudian 01 mengganti ke Q dan 04 mengganti ke P, sedangkan 02 serta 03 tetap. Kartu lama kedua anggota masih ada di meja. Berapa hasil akhir yang sah?
 
-A. syarat baru tidak perlu karena jumlah syarat sama
-B. semua syarat revisi pasti terpenuhi karena jumlahnya tetap empat
-C. tiga syarat tetap punya bukti, syarat baru perlu dijelaskan dan diperiksa; syarat 2 lama bukan lagi kewajiban revisi
-D. tidak satu pun bagian lama dapat digunakan lagi
+- **A.** P tiga dan Q tiga
+- **B.** P satu dan Q tiga
+- **C.** P tiga dan Q satu
+- **D.** P dua dan Q dua
 
-**Kunci: C.** Kesamaan jumlah tidak menyamakan isi. Tiga bagian tetap dipertahankan, satu kewajiban lama diganti kebutuhan baru yang belum dipenuhi.
+**Kunci: D.** Pilihan terbaru 01 Q, 02 Q, 03 P, 04 P, sehingga P dua dan Q dua. Kartu lama yang sudah diganti tidak dihitung.
 
-## 100. Sulit
+## 97. Sulit — ID 70712
 
-Aturan tertulis menjanjikan giliran kepada setiap anggota. Pelaksanaan tercatat hanya empat dari lima anggota mendapat giliran; anggota kelima sudah hadir dan siap. Kesimpulan paling sesuai ialah ...
+Rancangan susunan tempat pameran harus memuat semua karya dan menyediakan jalur lewat yang tidak terhalang. A memuat tujuh karya tetapi menutup sebagian jalur; B menyediakan jalur lapang tetapi hanya lima dari tujuh karya mendapat tempat; C memuat tujuh karya dan menjaga jalur lapang. Sebagian murid menyukai A. Keputusan yang paling sesuai tujuan bersama adalah ... .
 
-A. anggota kelima otomatis tidak punya hak karena belum tercatat
-B. aturan tertulis membuktikan lima sudah mendapat giliran
-C. tujuan aturan baik belum berarti pelaksanaannya lengkap; satu kesempatan masih perlu ditangani
-D. empat giliran harus dihapus agar semua kembali nol
+- **A.** bahas alasan dukungan terhadap A, namun gunakan atau kembangkan C yang memenuhi kedua batas tanpa menghalangi jalur
+- **B.** pilih A langsung karena didukung lebih banyak, walaupun jalur terhalang
+- **C.** gunakan B tetapi hapus dua anggota dari kelompok agar jumlah karya tampak lengkap
+- **D.** anggap jalur lapang tidak diperlukan jika pameran memuat semua karya
 
-**Kunci: C.** Penilaian membedakan isi janji dan pelaksanaan nyata. Catatan menunjukkan satu anggota belum memperoleh kesempatan yang dijanjikan, sehingga perlu perbaikan pelaksanaan.
+**Kunci: A.** Musyawarah tetap mendengar alasan, tetapi pilihan juga harus memenuhi ketentuan ruang dan kesempatan semua karya. C memenuhi kedua syarat.
+
+## 98. Sulit — ID 70714
+
+Aturan menjanjikan setiap dari enam anggota memperoleh sedikitnya satu giliran. Catatan menunjukkan A, B, C masing-masing dua giliran, D dan E masing-masing satu, F belum. Pencatat menyatakan semua sudah mendapat karena total delapan melebihi enam. Apa koreksi yang tepat?
+
+- **A.** Delapan giliran benar, tetapi hanya lima anggota mendapat; F masih perlu giliran.
+- **B.** Karena total delapan, setiap anggota pasti sudah satu kali ikut.
+- **C.** F sudah dua kali ikut karena ada dua giliran lebih.
+- **D.** Total harus dikurangi menjadi enam dengan menghapus dua anggota.
+
+**Kunci: A.** Jumlah giliran 2+2+2+1+1=8, tetapi banyak penerima berbeda lima. Kecukupan total tidak membuktikan semua anggota memperoleh kesempatan.
+
+## 99. Sulit — ID 70716
+
+Aturan lama mempunyai tiga syarat: catat kode peserta, kembalikan kartu merah, dan bersihkan meja. Revisi mengganti kartu merah menjadi kartu biru serta menambah kewajiban mengecek jumlah kartu. Seorang murid memenuhi seluruh aturan lama sesudah revisi berlaku, tetapi belum diberi penjelasan baru. Apa tindak lanjut yang tepat?
+
+- **A.** anggap seluruh aturan revisi otomatis terpenuhi karena semua aturan lama diikuti
+- **B.** hapus kewajiban lama yang tetap karena ada dua ketentuan baru
+- **C.** pertahankan catatan kode dan kebersihan yang telah sesuai; jelaskan serta periksa pengembalian kartu biru dan hitungan jumlah
+- **D.** minta murid mengubah kode peserta agar cocok dengan warna kartu
+
+**Kunci: C.** Dua syarat lama tetap, satu diganti dan satu ditambah. Pemahaman serta pelaksanaan bagian baru perlu dibantu dan diperiksa.
+
+## 100. Sulit — ID 70718
+
+Aturan enam peserta menjanjikan masing-masing satu sesi membaca. Setelah lima sesi, lima peserta berbeda memperoleh satu giliran. Sesi terakhir masih tersedia, dan satu peserta yang belum mendapat giliran sudah siap. Dua peserta lama ingin mengulang. Tindakan paling sesuai aturan ialah ... .
+
+- **A.** bagi sesi terakhir menjadi dua untuk peserta yang sudah mendapat giliran, tanpa memenuhi yang belum
+- **B.** anggap peserta terakhir sudah memperoleh giliran karena namanya ada pada daftar
+- **C.** berikan sesi terakhir kepada peserta yang belum memperoleh giliran
+- **D.** batalkan semua sesi yang telah dilakukan dan hapus catatan
+
+**Kunci: C.** Isi aturan harus diwujudkan pada pelaksanaan. Lima dari enam sudah mendapat kesempatan; sesi terakhir mencukupi anggota keenam yang siap.

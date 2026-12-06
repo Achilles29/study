@@ -1,0 +1,403 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "99111b5537b0c940bd0d82e5d477f780a72009ae9276bfe7adb445661c0f697a",
+  "scope": "40 semantic checks; 18 unaffected original finite checks, 21 updated symbolic/observational aspects and one qualitative case #92. Original verifier not permitted to write source output.",
+  "original_verifier_sha256": "eaad070285ca71de5a8a52d10e3c7ef74bf8029e3f4227a42d4dab8aa848db73",
+  "records": [
+    {
+      "number": 61,
+      "id": 41362,
+      "key": "A",
+      "answer": "Catatan P dan R menunjukkan pembentukan buah setelah serbuk terlihat pada kepala putik, tetapi catatan itu tidak menetapkan sebab tunggal kegagalan Q.",
+      "reason": "P lima buah, R empat dengan bukti sebelumnya; Q tanpa dokumentasi serbuk belum membuktikan tidak pernah menerima serbuk.",
+      "updated_model": "passive P/R observations do not establish cause for Q",
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 62,
+      "id": 41364,
+      "key": "D",
+      "answer": "Jumlah kecambah sama, namun bagian kecambah dari jumlah kedatangan lebih besar pada Q.",
+      "reason": "Kedua akhir12, P12/18 dua pertiga, Q12/16 tiga perempat lebih besar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 41366,
+      "key": "C",
+      "answer": "3 foto; P1 dan Q1",
+      "reason": "Cocok kode P pada P1 dua; P2 nol; Q pada Q1 satu, total3 dua halaman.",
+      "updated_model": [
+        2,
+        0,
+        1
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 64,
+      "id": 41368,
+      "key": "B",
+      "answer": "P–Q berbeda kelembapan; P–R berbeda keadaan udara.",
+      "reason": "P dan Q berbagi kondisi udara, sementara P dan R berbagi kondisi kelembapan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 41370,
+      "key": "A",
+      "answer": "7 m; 1 m di timur",
+      "reason": "Lintasan4+3=7, perpindahan bersih4−3=1 ke timur dari awal.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 41372,
+      "key": "A",
+      "answer": "Kedua dugaan salah; hanya panel S memenuhi kedua syarat.",
+      "reason": "P punya foto saja tetapi tidak lengkap, Q nomor saja juga tidak; S memiliki kedua bukti.",
+      "updated_model": "only S has both archive fields",
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 67,
+      "id": 41374,
+      "key": "B",
+      "answer": "Paling sedikit 2 dan paling banyak 3",
+      "reason": "Satu buah berisi dua memberi maksimum2+3=5, tiga buah isi2 bisa6; contoh 2,2,1,1 dan2,2,2,0.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 41376,
+      "key": "C",
+      "answer": "A−B dan C−D masing-masing 1, sedangkan A−C dan B−D masing-masing 5; perbedaan ini belum membuktikan sebab tunggal.",
+      "reason": "Selisih6−5=1,1−0=1,6−1=5,5−0=5; hanya data pengamatan.",
+      "updated_model": [
+        1,
+        1,
+        5,
+        5
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 69,
+      "id": 41378,
+      "key": "C",
+      "answer": "Menit 1",
+      "reason": "Kartu tiba setelah3 menit, harus pada3–5 dan paling lambat4, keberangkatan hanya0 atau1.",
+      "updated_model": [
+        0,
+        1
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 70,
+      "id": 41380,
+      "key": "D",
+      "answer": "Q dan R memenuhi syarat pertama, hanya P memenuhi syarat kedua.",
+      "reason": "Minimum halaman P2, Q4, R3; hitung halaman≥6 pada P2, Q0, R1.",
+      "updated_model": [
+        "Q/R",
+        "P"
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 71,
+      "id": 41382,
+      "key": "A",
+      "answer": "C paling besar bagiannya; B lebih besar daripada A walaupun jumlah pemindahan A/B sama",
+      "reason": "C3/3=1, B2/4=1/2, A2/8=1/4; jumlah buah tidak diketahui.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 41384,
+      "key": "C",
+      "answer": "Hari 3",
+      "reason": "P awal2/3; Q awal3/4; R awal2/3/4; irisan3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 41386,
+      "key": "C",
+      "answer": "4",
+      "reason": "Map P kelebihan empat, ruang Q satu R tiga; empat kartu harus berpindah dan cukup.",
+      "updated_model": 4,
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 74,
+      "id": 41388,
+      "key": "A",
+      "answer": "Sembilan berpindah; paling sedikit enam dan paling banyak tujuh mampu berkembang",
+      "reason": "Jumlah3+6=9; diketahui5 berkembang, dua belum diuji minimal1 maksimal2, jadi6–7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 41390,
+      "key": "B",
+      "answer": "2 P dan 1 Q dalam kotak; 1 P di map R",
+      "reason": "Awal5P, setelah Q3P3Q, setelah R2P1Q; map R mendapat1P.",
+      "updated_model": [
+        2,
+        1,
+        1
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 76,
+      "id": 41392,
+      "key": "A",
+      "answer": "Awal berkecambah tercatat pada dua keadaan, sedangkan warna daun pada foto mengikuti keadaan cahaya sesudahnya.",
+      "reason": "P/S kemudian terang dan hijau, Q/R kemudian gelap dan pucat; keadaan awal tidak membedakan perkecambahan pada catatan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 41394,
+      "key": "C",
+      "answer": "A dan C",
+      "reason": "Z memaksa A, Y memaksa C, W dapat A dan X C; kapasitas masing-masing dua.",
+      "updated_model": [
+        [
+          "A",
+          "C"
+        ]
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 78,
+      "id": 41396,
+      "key": "B",
+      "answer": "Pada panjang teks yang sama, gambar besar lebih banyak ditafsir; tetapi besar/panjang tetap kurang daripada kecil/pendek.",
+      "reason": "Teks pendek6>4, panjang3>1; silang3<4, tidak mengisolasi satu ciri.",
+      "updated_model": [
+        true,
+        true,
+        true
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 79,
+      "id": 41398,
+      "key": "C",
+      "answer": "Setiap kunjungan hewan yang tercatat sudah cukup membuktikan buah terbentuk.",
+      "reason": "Q memiliki kunjungan tercatat namun tidak ada buah, menjadi kontra contoh langsung.",
+      "updated_model": "Q counterexample",
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 80,
+      "id": 41400,
+      "key": "D",
+      "answer": "Delapan belas berbeda; tujuh belum mulai berkecambah",
+      "reason": "Jumlah kedatangan24 dengan enam ganda, unik18; mulai2+6+3=11, belum7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 41402,
+      "key": "C",
+      "answer": "Seluruhnya 15 tanaman; paling sedikit 8 dan paling banyak 9 sudah menghasilkan buah",
+      "reason": "P3 tanaman dan enam buah dengan empat maksimum per tanaman menuntut2 sampai3; Q enam tanaman berbeda, total8–9 dari15.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 41404,
+      "key": "A",
+      "answer": "Baru 4; masih hidup 7",
+      "reason": "Kumulatif9−5=4 baru, sembilan pernah tumbuh dikurangi dua mati memberi7 masih hidup.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 41406,
+      "key": "A",
+      "answer": "Paling sedikit 7 dan paling banyak 9",
+      "reason": "Tiga pasangan membutuhkan minimal3 dan tidak semua enam mampu sehingga maksimal5; tambah empat diketahui.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 41408,
+      "key": "B",
+      "answer": "Satu sampai 2 buah",
+      "reason": "A sudah satu, B mungkin nol atau satu, C tidak memiliki syarat model; rentang1–2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 41410,
+      "key": "B",
+      "answer": "Kenaikan 5 gram cocok seluruhnya dengan tambahan air; angka itu tidak membuktikan ada biji atau jaringan kering baru",
+      "reason": "Massa awal bersih10−2=8, akhir15−2−5=8; tambahan5 seluruhnya air menurut data.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 41412,
+      "key": "C",
+      "answer": "Paling sedikit 3 dan paling banyak 5",
+      "reason": "Sembilan di Z tetapi Q hanya enam, maka P minimal3. Tiga dari delapan P di luar Z, maksimum5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 41414,
+      "key": "A",
+      "answer": "Setidaknya 1 contoh tenggelam-berkecambah dan 3 contoh mengapung-belum berkecambah tetap benar, sehingga dua klaim tidak dapat dipertahankan",
+      "reason": "Dari dua kontra pertama paling banyak satu salah, dari empat kontra kedua paling banyak satu salah; dua klaim tetap gugur.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 41416,
+      "key": "C",
+      "answer": "Aturan animasi atau status kelengkapan Q perlu ditinjau; tidak dapat langsung menyatakan semua seri gagal menggambarkan perkecambahan.",
+      "reason": "Jika arsip lengkap, akar harus muncul paling lambat4; Q dinyatakan lengkap tetapi belum tampak6 sehingga premis bertentangan.",
+      "updated_model": "inconsistent archive premise",
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 89,
+      "id": 41418,
+      "key": "D",
+      "answer": "4 panah; 3 bunga tujuan",
+      "reason": "Panah P1 ke P2 satu pohon, empat lainnya antar-pohon; tujuan Q1 dua kali, P2 dan P1 masing-masing sekali.",
+      "updated_model": [
+        4,
+        3
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 90,
+      "id": 41420,
+      "key": "D",
+      "answer": "Ada 5 buah baru; jumlah kunjungan penyerbuk belum ditentukan hanya dari hitungan buah itu",
+      "reason": "8−4−2=2 tersisa tanpa tambahan, akhir7 berarti5 tambahan; kunjungan tidak diketahui.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 41422,
+      "key": "D",
+      "answer": "17 m",
+      "reason": "Pisahkan P biaya6, gabungkan Q/R11 total17; alternatif19/20 dan tiap sendiri24.",
+      "updated_model": 17,
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 92,
+      "id": 41424,
+      "key": "A",
+      "answer": "Belum dapat dipastikan semuanya karena sudut kamera baru; waktu juga berlalu, dan jumlah akhir sama belum menentukan kesamaan waktu mulai.",
+      "reason": "Kamera berubah dan dua hari berlalu; perkembangan serta keterlihatan dapat berbeda. Jumlah akhir tidak memberi waktu mulai."
+    },
+    {
+      "number": 93,
+      "id": 41426,
+      "key": "A",
+      "answer": "Bersayap/panjang: S ya, R tidak; tanpa sayap/pendek: S tidak, R ya.",
+      "reason": "Aturan S melihat ikon, R panjang teks; kombinasi silang memberi keluaran berbeda, dua lama tidak.",
+      "updated_model": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 94,
+      "id": 41428,
+      "key": "A",
+      "answer": "A cokelat saja, B campuran, C putih saja",
+      "reason": "C label campuran salah sehingga putih saja; B bukan cokelat dan putih terpakai, jadi campuran; A cokelat.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 41430,
+      "key": "B",
+      "answer": "4 m",
+      "reason": "Dari tiga ke barat perlu tiga kembali dan satu lagi ke timur, panjang empat meter.",
+      "updated_model": 4,
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 96,
+      "id": 41432,
+      "key": "C",
+      "answer": "Tujuh pernah mulai hingga akhir; hanya dua dari tiga biji tersisa yang baru mulai pada dua hari kedua.",
+      "reason": "Lima dan dua adalah kelompok berbeda, total7; peserta pengamatan kedua hanya3, bukan8.",
+      "updated_model": [
+        7,
+        3,
+        2
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 97,
+      "id": 41434,
+      "key": "A",
+      "answer": "Dari 5 menjadi 6",
+      "reason": "Sebelum jumlah min(2,1)+min(2,3)+min(2,3)=5; sesudah1+2+3=6.",
+      "updated_model": [
+        5,
+        6
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 98,
+      "id": 41436,
+      "key": "C",
+      "answer": "Kode P baru 1 m di barat P; P pertama di tanda 2 m; Q di tanda 6 m.",
+      "reason": "Dua kode awal mendapat +3−1=+2; kode baru hanya −1 dari P0.",
+      "updated_model": [
+        -1,
+        2,
+        6
+      ],
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 99,
+      "id": 41438,
+      "key": "B",
+      "answer": "Kedua klaim terbantah oleh P/A dan Q/B; isi Q/A belum diketahui.",
+      "reason": "Satu buah di P cukup membantah tidak pernah berbuah di P; foto buah pada B membantah B tidak pernah berbuah, sel Q/A belum dicatat.",
+      "updated_model": "two counterexamples, missing Q/A",
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    },
+    {
+      "number": 100,
+      "id": 41440,
+      "key": "C",
+      "answer": "6 kartu dengan B",
+      "reason": "A menghasilkan min12,4=4; B min6,7=6; C min9,5=5; dua pilihan tidak masuk kupon3.",
+      "updated_model": {
+        "maximum": 6,
+        "choice": "B"
+      },
+      "old_model_not_applied": "Question now concerns passive records, symbolic classroom material or revised logic; no original experimental model claimed."
+    }
+  ]
+}

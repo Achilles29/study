@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard items independently checked using constraint and evidence reasoning, selected exhaustive enumeration; not empirical difficulty",
+  "plan_sha256": "22343d16d76aec1e8816060d7a7ee8ae5d7439c9be8984f71965f4ba0b9fa390",
+  "checks": [
+    {
+      "number": 61,
+      "id": 54362,
+      "key": "D",
+      "answer": "percobaan pertama, tetapi belum menjelaskan percobaan kedua",
+      "reason": "First start and end shifted; second start matches but end still earlier."
+    },
+    {
+      "number": 62,
+      "id": 54364,
+      "key": "A",
+      "answer": "A mungkin memenuhi, tetapi mungkin juga tidak ada yang memenuhi.",
+      "reason": "[('A',), ()]"
+    },
+    {
+      "number": 63,
+      "id": 54366,
+      "key": "A",
+      "answer": "Pola semula dengan pengiring lebih pelan",
+      "reason": "Original pattern and changed volume isolate proposed change."
+    },
+    {
+      "number": 64,
+      "id": 54368,
+      "key": "A",
+      "answer": "Oki; catatan sore Oki dan salinannya pada Raka.",
+      "reason": "Oki direct evening; Raka derivative, Nia morning distinct."
+    },
+    {
+      "number": 65,
+      "id": 54370,
+      "key": "C",
+      "answer": "Nia belum mulai tepat dan Oki diam pada 3; belum pasti semua yang diam pada 3 mulai tepat",
+      "reason": "Conditional start→rest, contrapositive for Nia, direct for Oki, inverse not established."
+    },
+    {
+      "number": 66,
+      "id": 54372,
+      "key": "D",
+      "answer": "P dilatih pada ketukan 4; Q pada ketukan 2",
+      "reason": "P ending rest differs target clap, only one error each, Q remaining 2."
+    },
+    {
+      "number": 67,
+      "id": 54374,
+      "key": "B",
+      "answer": "Q saja",
+      "reason": "{'P': (4, 2), 'Q': (3, 4), 'R': (2, 4)}"
+    },
+    {
+      "number": 68,
+      "id": 54376,
+      "key": "B",
+      "answer": "Asli mungkin sesuai jika yang dihapus diam, atau belum sesuai jika yang dihapus bunyi",
+      "reason": "Clip has zero rest, original may zero or one depending deleted count."
+    },
+    {
+      "number": 69,
+      "id": 54378,
+      "key": "C",
+      "answer": "ketukan 2 dan 3",
+      "reason": "Nia B, record A differs B at 2 and 3."
+    },
+    {
+      "number": 70,
+      "id": 54380,
+      "key": "B",
+      "answer": "Belum; masing-masing tempat baru terbukti jelas untuk bagian berbeda",
+      "reason": "Separate places/segments not evidence of one place clear throughout."
+    },
+    {
+      "number": 71,
+      "id": 54382,
+      "key": "C",
+      "answer": "Belum; belum ada satu percobaan yang memenuhi keduanya",
+      "reason": "Target conjunctive, separate trials insufficient."
+    },
+    {
+      "number": 72,
+      "id": 54384,
+      "key": "B",
+      "answer": "Percobaan 1",
+      "reason": "Local predicted concealment P=drum medium,Q=shaker medium; scenario1 only differing."
+    },
+    {
+      "number": 73,
+      "id": 54386,
+      "key": "B",
+      "answer": "Nia dan Oki.",
+      "reason": "Nia before Oki before Raka, first two need later end under Raka reference."
+    },
+    {
+      "number": 74,
+      "id": 54388,
+      "key": "C",
+      "answer": "Tepat lima ketukan benar; yang salah berada pada 5 atau 6",
+      "reason": "[(1, 1, 1, 1, 0, 1), (1, 1, 1, 1, 1, 0)]"
+    },
+    {
+      "number": 75,
+      "id": 54390,
+      "key": "C",
+      "answer": "Latih hitungan 1–2–3, tetap diam pada 2 lalu masuk bersama pada 3",
+      "reason": "Keep count for rest2 and onset3, rather than deleting/moving rest."
+    },
+    {
+      "number": 76,
+      "id": 54392,
+      "key": "D",
+      "answer": "Periksa ketukan 2, karena hanya laporan Nara yang masih mungkin benar",
+      "reason": "3 correct rules out statements only3 wrong and both wrong, exactly one true means only2 wrong."
+    },
+    {
+      "number": 77,
+      "id": 54394,
+      "key": "D",
+      "answer": "Belum; perlu catatan awal dan akhir yang berpasangan pada setiap percobaan.",
+      "reason": "{'(4, 2)': [0, 1, 2], '(3, 3)': [0, 1, 2, 3], '(2, 4)': [0, 1, 2]}"
+    },
+    {
+      "number": 78,
+      "id": 54396,
+      "key": "B",
+      "answer": "Akhir B benar, sehingga A dan B memenuhi",
+      "reason": "[1]"
+    },
+    {
+      "number": 79,
+      "id": 54398,
+      "key": "C",
+      "answer": "Dugaan “selalu lebih tepat” tidak sesuai contoh; belum diketahui hasil pada semua pola.",
+      "reason": "Same pattern four target, medium3 correct, slow2, counterexample to universal."
+    },
+    {
+      "number": 80,
+      "id": 54400,
+      "key": "B",
+      "answer": "Nara yang menyebut ketukan 3 perlu diperbaiki",
+      "reason": "Official A rest3, video clap3, B alternative not applicable."
+    },
+    {
+      "number": 81,
+      "id": 54402,
+      "key": "D",
+      "answer": "Tukar posisi dan dengarkan pengulangan yang sama dengan pengaturan sebanding.",
+      "reason": "Change position while compare same performance/settings; causal explanation not predetermined."
+    },
+    {
+      "number": 82,
+      "id": 54404,
+      "key": "C",
+      "answer": "P dan R",
+      "reason": "[('P', 'R')]"
+    },
+    {
+      "number": 83,
+      "id": 54406,
+      "key": "C",
+      "answer": "Tiga percobaan",
+      "reason": "Enumerated minimum intersection 3; 4+5−6."
+    },
+    {
+      "number": 84,
+      "id": 54408,
+      "key": "A",
+      "answer": "Awal sempat membaik pada 2, tetapi hasil itu belum bertahan pada 3",
+      "reason": "Corrected dates false,true,false."
+    },
+    {
+      "number": 85,
+      "id": 54410,
+      "key": "A",
+      "answer": "P dan R",
+      "reason": "B order correct and entry not; P success order, R targeted entry."
+    },
+    {
+      "number": 86,
+      "id": 54412,
+      "key": "C",
+      "answer": "B saja, dengan menggeser satu ketukan ke kanan",
+      "reason": "['B']"
+    },
+    {
+      "number": 87,
+      "id": 54414,
+      "key": "D",
+      "answer": "Dekat/diam serta jauh/bercakap",
+      "reason": "[('dekat', 'diam'), ('jauh', 'bercakap')]"
+    },
+    {
+      "number": 88,
+      "id": 54416,
+      "key": "D",
+      "answer": "Bandingkan Danu dengan Sita pada penampilan itu",
+      "reason": "Nia=Oki=Sita; link Danu same trial."
+    },
+    {
+      "number": 89,
+      "id": 54418,
+      "key": "B",
+      "answer": "Catatan itu cocok untuk salinan potongan, belum tentu untuk penampilan asli",
+      "reason": "Edited copy removed rest, cannot infer original lacked it."
+    },
+    {
+      "number": 90,
+      "id": 54420,
+      "key": "B",
+      "answer": "Ketukan 2–3",
+      "reason": "Only error3, neighboring preceding beat2."
+    },
+    {
+      "number": 91,
+      "id": 54422,
+      "key": "A",
+      "answer": "Kedua keadaan mungkin memenuhi tepat dua laporan benar",
+      "reason": "Both equal P/Q correct; Nia=Oki≠Raka P/R correct."
+    },
+    {
+      "number": 92,
+      "id": 54424,
+      "key": "B",
+      "answer": "Tiga sesi: P–Q–P",
+      "reason": "['PQP']"
+    },
+    {
+      "number": 93,
+      "id": 54426,
+      "key": "C",
+      "answer": "A salah satu dari empat, B dua dari delapan; bagian salah dari jumlah ketukan sama, jadi klaim jauh lebih teliti belum didukung.",
+      "reason": "Same proportion of errors, not broad skill measurement."
+    },
+    {
+      "number": 94,
+      "id": 54428,
+      "key": "D",
+      "answer": "Tidak satu pun; jumlah dan lama satu ketukan sama-sama berbeda",
+      "reason": "4 beats at1 vs3 at2. Neither specified equality holds."
+    },
+    {
+      "number": 95,
+      "id": 54430,
+      "key": "D",
+      "answer": "Saran Nia",
+      "reason": "First success before break; Nia after break; other events not necessarily after."
+    },
+    {
+      "number": 96,
+      "id": 54432,
+      "key": "C",
+      "answer": "Catatan tidak dapat semuanya benar; Nara memaksa A salah dan Oki memaksa C salah",
+      "reason": "B correct, errors A and C contradict exactly one."
+    },
+    {
+      "number": 97,
+      "id": 54434,
+      "key": "D",
+      "answer": "Ketukan kedua",
+      "reason": "[2]"
+    },
+    {
+      "number": 98,
+      "id": 54436,
+      "key": "D",
+      "answer": "Apakah kedua pemain masih selesai pada waktu yang sama.",
+      "reason": "Added time can affect end alignment; prior A not proof for B."
+    },
+    {
+      "number": 99,
+      "id": 54438,
+      "key": "B",
+      "answer": "Nia diam, Oki akhir, Raka pembuka.",
+      "reason": "[('diam', 'akhir', 'pembuka')]"
+    },
+    {
+      "number": 100,
+      "id": 54440,
+      "key": "A",
+      "answer": "Dua pemeriksaan: akhir C dan pola D",
+      "reason": "A/B already fail; C and D each one unknown; worst case both must be checked."
+    }
+  ]
+}

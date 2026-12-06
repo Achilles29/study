@@ -1,0 +1,325 @@
+{
+  "technical": {
+    "revision": 5,
+    "schemaVersion": 2,
+    "duration": 41.95,
+    "range": {
+      "start": 16.65,
+      "duration": 11.39
+    },
+    "mouth": [
+      {
+        "id": "hook",
+        "before": true,
+        "active": true,
+        "after": true
+      },
+      {
+        "id": "shot-1",
+        "before": true,
+        "active": true,
+        "after": true
+      },
+      {
+        "id": "shot-2",
+        "before": true,
+        "active": true,
+        "after": true
+      },
+      {
+        "id": "shot-3",
+        "before": true,
+        "active": true,
+        "after": true
+      },
+      {
+        "id": "shot-4",
+        "before": true,
+        "active": true,
+        "after": true
+      },
+      {
+        "id": "shot-5",
+        "before": true,
+        "active": true,
+        "after": true
+      },
+      {
+        "id": "shot-6",
+        "before": true,
+        "active": true,
+        "after": true
+      },
+      {
+        "id": "shot-7",
+        "before": true,
+        "active": true,
+        "after": true
+      },
+      {
+        "id": "shot-8",
+        "before": true,
+        "active": true,
+        "after": true
+      },
+      {
+        "id": "shot-9",
+        "before": true,
+        "active": true,
+        "after": true
+      }
+    ],
+    "deterministic": [
+      {
+        "ratio": "portrait",
+        "shot": "hook",
+        "equal": true
+      },
+      {
+        "ratio": "portrait",
+        "shot": "shot-1",
+        "equal": true
+      },
+      {
+        "ratio": "portrait",
+        "shot": "shot-2",
+        "equal": true
+      },
+      {
+        "ratio": "portrait",
+        "shot": "shot-3",
+        "equal": true
+      },
+      {
+        "ratio": "portrait",
+        "shot": "shot-4",
+        "equal": true
+      },
+      {
+        "ratio": "portrait",
+        "shot": "shot-5",
+        "equal": true
+      },
+      {
+        "ratio": "portrait",
+        "shot": "shot-6",
+        "equal": true
+      },
+      {
+        "ratio": "portrait",
+        "shot": "shot-7",
+        "equal": true
+      },
+      {
+        "ratio": "portrait",
+        "shot": "shot-8",
+        "equal": true
+      },
+      {
+        "ratio": "portrait",
+        "shot": "shot-9",
+        "equal": true
+      },
+      {
+        "ratio": "square",
+        "shot": "hook",
+        "equal": true
+      },
+      {
+        "ratio": "square",
+        "shot": "shot-1",
+        "equal": true
+      },
+      {
+        "ratio": "square",
+        "shot": "shot-2",
+        "equal": true
+      },
+      {
+        "ratio": "square",
+        "shot": "shot-3",
+        "equal": true
+      },
+      {
+        "ratio": "square",
+        "shot": "shot-4",
+        "equal": true
+      },
+      {
+        "ratio": "square",
+        "shot": "shot-5",
+        "equal": true
+      },
+      {
+        "ratio": "square",
+        "shot": "shot-6",
+        "equal": true
+      },
+      {
+        "ratio": "square",
+        "shot": "shot-7",
+        "equal": true
+      },
+      {
+        "ratio": "square",
+        "shot": "shot-8",
+        "equal": true
+      },
+      {
+        "ratio": "square",
+        "shot": "shot-9",
+        "equal": true
+      },
+      {
+        "ratio": "landscape",
+        "shot": "hook",
+        "equal": true
+      },
+      {
+        "ratio": "landscape",
+        "shot": "shot-1",
+        "equal": true
+      },
+      {
+        "ratio": "landscape",
+        "shot": "shot-2",
+        "equal": true
+      },
+      {
+        "ratio": "landscape",
+        "shot": "shot-3",
+        "equal": true
+      },
+      {
+        "ratio": "landscape",
+        "shot": "shot-4",
+        "equal": true
+      },
+      {
+        "ratio": "landscape",
+        "shot": "shot-5",
+        "equal": true
+      },
+      {
+        "ratio": "landscape",
+        "shot": "shot-6",
+        "equal": true
+      },
+      {
+        "ratio": "landscape",
+        "shot": "shot-7",
+        "equal": true
+      },
+      {
+        "ratio": "landscape",
+        "shot": "shot-8",
+        "equal": true
+      },
+      {
+        "ratio": "landscape",
+        "shot": "shot-9",
+        "equal": true
+      }
+    ],
+    "unexpectedRootMoves": []
+  },
+  "castChecks": [
+    {
+      "id": "bima",
+      "voiceId": "id-ID-ArdiNeural",
+      "audioClock": 0.4818140589569161,
+      "mouth": true
+    },
+    {
+      "id": "nara",
+      "voiceId": "id-ID-GadisNeural",
+      "audioClock": 2.2000907029478456,
+      "mouth": true
+    },
+    {
+      "id": "pijar",
+      "voiceId": "en-US-EmmaMultilingualNeural",
+      "audioClock": 3.680362811791383,
+      "mouth": true
+    },
+    {
+      "id": "cipta",
+      "voiceId": "en-US-AvaMultilingualNeural",
+      "audioClock": 4.83265306122449,
+      "mouth": true
+    },
+    {
+      "id": "tegar",
+      "voiceId": "en-US-BrianMultilingualNeural",
+      "audioClock": 6.301315192743764,
+      "mouth": true
+    },
+    {
+      "id": "rukun",
+      "voiceId": "en-AU-WilliamMultilingualNeural",
+      "audioClock": 7.711927437641723,
+      "mouth": true
+    },
+    {
+      "id": "waskita",
+      "voiceId": "en-US-AndrewMultilingualNeural",
+      "audioClock": 8.930975056689343,
+      "mouth": true
+    }
+  ],
+  "looks": [
+    "portrait-0.10.png",
+    "portrait-1.10.png",
+    "portrait-3.55.png",
+    "portrait-4.80.png",
+    "portrait-8.00.png",
+    "portrait-13.60.png",
+    "portrait-21.50.png",
+    "portrait-27.20.png",
+    "portrait-31.50.png",
+    "portrait-41.00.png",
+    "square-0.10.png",
+    "square-1.10.png",
+    "square-3.55.png",
+    "square-4.80.png",
+    "square-8.00.png",
+    "square-13.60.png",
+    "square-21.50.png",
+    "square-27.20.png",
+    "square-31.50.png",
+    "square-41.00.png",
+    "landscape-0.10.png",
+    "landscape-1.10.png",
+    "landscape-3.55.png",
+    "landscape-4.80.png",
+    "landscape-8.00.png",
+    "landscape-13.60.png",
+    "landscape-21.50.png",
+    "landscape-27.20.png",
+    "landscape-31.50.png",
+    "landscape-41.00.png"
+  ],
+  "controls": [
+    "play",
+    "pause",
+    "seek",
+    "restart",
+    "3 ratios",
+    "expression",
+    "save/reload",
+    "legacy import",
+    "reset"
+  ],
+  "mobileSimulation": [
+    320,
+    390
+  ],
+  "physicalPhoneTest": false,
+  "fullPlayback": {
+    "time": 41.95,
+    "audioClock": 47.14231292517007,
+    "audioState": "running"
+  },
+  "errors": [],
+  "reviewLimit": "Playback controls and audio clock verified. Images inspected separately; no claim of subjective auditory perception."
+}

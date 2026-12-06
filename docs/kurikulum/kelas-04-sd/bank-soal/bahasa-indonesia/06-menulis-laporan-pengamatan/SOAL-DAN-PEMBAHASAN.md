@@ -1,1321 +1,1323 @@
-# Menulis laporan pengamatan — kelas 4 SD
+# Menulis laporan pengamatan — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Pilihan ganda ini melatih pemahaman dan penalaran atas teks. Keterampilan menulis atau menceritakan kembali secara mandiri tetap memerlukan tugas praktik.
 
-Kecambah di pot A diukur pada Senin dan Rabu dengan penggaris yang sama. Tingginya empat sentimeter pada Senin dan enam sentimeter pada Rabu. Pengamat belum mengukur pot lain. Catatan akan dipakai untuk menyusun laporan tentang perubahan kecambah A dalam rentang pengamatan tersebut.
+## 1. Mudah — ID 69940
 
-Objek yang diukur dalam catatan ialah ...
+Pada Senin, tinggi batang tanaman A tercatat 4 cm dan B 5 cm. Rabu, penggaris yang sama menunjukkan A 6 cm dan B 6 cm. Kelompok Rara akan menulis laporan perubahan tinggi kedua tanaman pada dua hari pengamatan. Mereka tidak mencatat tinggi pada Selasa.
 
-A. kecambah di pot A
-B. semua tumbuhan di kota
-C. seluruh pot sekolah
-D. penggaris milik semua murid
+Tanaman manakah yang pada Senin lebih tinggi?
 
-**Kunci: A.** Catatan secara khusus membahas kecambah di pot A.
+- **A.** B
+- **B.** A
+- **C.** Keduanya sama tinggi
+- **D.** Belum diukur pada Senin
 
-## 2. Mudah
+**Kunci: A.** Pada Senin, B berukuran 5 cm, satu sentimeter lebih tinggi dari A.
 
-Rak kelas diperiksa sesudah kegiatan membaca. Ada delapan belas buku cerita dan dua belas buku pengetahuan. Kedua kelompok buku dihitung terpisah dan setiap buku hanya dihitung sekali. Kondisi sampul belum dicatat karena pemeriksaan kali ini berfokus pada jumlah dan jenis buku.
+## 2. Mudah — ID 69942
 
-Dua jenis buku yang dihitung ialah ...
+Selepas kegiatan membaca Jumat, Niko memeriksa rak kecil. Rak atas berisi 10 buku cerita, rak bawah berisi 8 buku cerita dan 12 buku pengetahuan. Saat dihitung, 3 buku cerita berada di meja pengembalian, bukan di rak. Catatan ini dipakai untuk laporan jumlah buku yang berada di rak.
 
-A. cerita dan pengetahuan
-B. gambar dan buku tugas saja
-C. semua jenis majalah
-D. catatan harian dan kamus saja
+Berapa buku pengetahuan ditemukan di rak bawah?
 
-**Kunci: A.** Catatan menyebut buku cerita serta buku pengetahuan.
+- **A.** 12
+- **B.** 8
+- **C.** 10
+- **D.** 18
 
-## 3. Mudah
+**Kunci: A.** Rak bawah memuat 8 buku cerita dan 12 buku pengetahuan.
 
-Di depan sekolah, kelompok mencatat kendaraan yang melewati satu titik selama sepuluh menit. Enam sepeda dan empat sepeda motor tercatat. Pengamatan tidak mencakup kendaraan sebelum atau sesudah waktu itu. Nama pengendara tidak dicatat karena tujuan kegiatan ialah mengenali jenis serta jumlah kendaraan yang lewat selama rentang tersebut.
+## 3. Mudah — ID 69944
 
-Berapa lama pengamatan dilakukan?
+Dua murid dari tempat pengamatan yang aman mencatat kendaraan di depan sekolah pukul 07.00–07.10. Lima menit pertama: 4 sepeda dan 3 sepeda motor. Lima menit kedua: 2 sepeda dan 5 sepeda motor. Satu sepeda melintas sesaat setelah 07.10, tidak termasuk hitungan.
 
-A. sehari penuh
-B. sepuluh menit
-C. satu minggu
-D. sepuluh jam
+Berapa menit pengamatan kendaraan berlangsung?
 
-**Kunci: B.** Rentang pengamatan disebut sepuluh menit.
+- **A.** 5 menit
+- **B.** 10 menit
+- **C.** 15 menit
+- **D.** 20 menit
 
-## 4. Mudah
+**Kunci: B.** Pukul 07.00 sampai 07.10 berselang sepuluh menit.
 
-Pengamat memeriksa enam pot di teras. Dua pot memiliki tanah tampak kering, sedangkan empat pot tampak lembap. Catatan dibuat berdasarkan keadaan saat dilihat pagi itu, tanpa memeriksa jadwal penyiraman sebelumnya. Draf laporan perlu memisahkan hasil pengamatan dari dugaan tentang penyebabnya.
+## 4. Mudah — ID 69946
 
-Berapa pot yang diperiksa?
+Pagi itu Sari memeriksa enam pot di teras. Tanah pada pot A dan B tampak kering, sedangkan C, D, E, dan F tampak lembap. Sore harinya A tampak lembap, B tetap kering; empat pot lain belum diperiksa ulang. Sari tidak menyaksikan kegiatan apa pun di teras pada siang hari.
 
-A. empat
-B. delapan
-C. dua
-D. enam
+Pot manakah yang pada pagi hari tampak kering?
 
-**Kunci: D.** Seluruhnya enam pot, terdiri atas dua kering dan empat lembap.
+- **A.** A dan C
+- **B.** C dan D
+- **C.** E dan F
+- **D.** A dan B
 
-## 5. Mudah
+**Kunci: D.** Catatan pagi menyebut A dan B kering.
 
-Dua wadah berlabel A dan B diperiksa pada waktu yang sama. Label A menunjukkan isi dua ratus mililiter dan label B dua ratus lima puluh mililiter. Pengamat menyalin angka dari label, bukan mengukur ulang isi dengan alat ukur. Cara memperoleh informasi itu akan disebutkan dalam laporan.
+## 5. Mudah — ID 69948
 
-Wadah mana yang labelnya menunjukkan dua ratus lima puluh mililiter?
+Di meja terdapat wadah A dengan label 200 mL dan wadah B berlabel 250 mL. Guru mengukur isi wadah A dan mencatat 190 mL. Wadah B belum diukur. Laporan kelompok akan menampilkan informasi label dan hasil ukur pada kolom terpisah.
 
-A. keduanya
-B. tidak satu pun
-C. A
-D. B
+Informasi 250 mL berasal dari ... .
 
-**Kunci: D.** Angka dua ratus lima puluh mililiter tertera pada label B.
+- **A.** hasil ukur wadah A
+- **B.** label wadah A
+- **C.** hasil ukur wadah B
+- **D.** label wadah B
 
-## 6. Mudah
+**Kunci: D.** Wadah B mempunyai label 250 mL dan belum diukur.
 
-Kelompok mengamati antrean tempat cuci tangan pada istirahat pertama. Murid datang, menunggu giliran, memakai keran, lalu meninggalkan tempat. Catatan tidak memuat lamanya setiap murid memakai keran. Laporan akan menjelaskan urutan kegiatan yang terlihat, bukan menentukan murid mana paling lama menunggu.
+## 6. Mudah — ID 69950
 
-Apa yang menjadi fokus catatan?
+Selama istirahat, rombongan kecil mengamati tempat cuci tangan. Pada 09.15, Ari datang; pukul 09.17 ia mulai mencuci tangan. Pada 09.16, Bela datang dan mulai mencuci tangan pukul 09.19. Keduanya meninggalkan tempat setelah selesai. Waktu selesai tidak dicatat.
 
-A. biaya air sebulan
-B. nilai ujian murid
-C. nama pemilik keran
-D. urutan kegiatan dalam antrean
+Siapa yang tiba pada 09.16?
 
-**Kunci: D.** Pengamatan berfokus pada alur kegiatan yang terlihat.
+- **A.** Ari
+- **B.** Keduanya
+- **C.** Tidak ada yang tiba
+- **D.** Bela
 
-## 7. Mudah
+**Kunci: D.** Bela tercatat datang pukul 09.16.
 
-Pada pemeriksaan halaman, pengamat melihat tiga bangku berada di bawah atap dan dua bangku di tempat terbuka. Saat diperiksa, semua bangku beratap kering dan dua bangku terbuka basah. Catatan dibuat setelah hujan pagi. Pengamatan hanya dilakukan satu kali pada lima bangku tersebut.
+## 7. Mudah — ID 69952
 
-Berapa bangku yang berada di tempat terbuka?
+Setelah hujan Jumat, tiga bangku beratap tampak kering, sementara dari tiga bangku terbuka, dua basah dan satu kering. Senin, kelompok mengamati ulang hanya tiga bangku terbuka itu: semuanya kering. Kelompok tidak memiliki catatan cuaca antara kedua pemeriksaan.
 
-A. dua
-B. lima
-C. empat
-D. tiga
+Berapa bangku terbuka yang basah Jumat?
 
-**Kunci: A.** Catatan menyebut dua bangku di tempat terbuka.
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 6
 
-## 8. Mudah
+**Kunci: A.** Dari tiga bangku terbuka, dua basah dan satu kering.
 
-Lembar pengamatan kegiatan baca memuat tiga bagian: waktu dan tempat, kegiatan yang terlihat, serta ringkasan hasil. Pada pukul sembilan di ruang kelas, murid membaca sendiri selama kegiatan tenang. Sesudahnya beberapa murid berbagi isi bacaan. Catatan tidak menilai apakah setiap murid menyukai buku yang dibaca.
+## 8. Mudah — ID 69954
 
-Pada pukul berapa kegiatan yang dicatat berlangsung?
+Catatan kelas: pukul 09.00–09.10 membaca sendiri, 09.10–09.20 berbagi ringkasan berpasangan, 09.20–09.25 merapikan buku. Dua murid belum sempat berbagi ringkasan karena berbincang dengan guru. Tidak dilakukan pemungutan suara mengenai kegiatan favorit.
 
-A. waktu yang tidak disebut
-B. pukul dua belas malam
-C. pukul sembilan
-D. pukul tujuh malam
+Kegiatan pukul 09.10–09.20 adalah ... .
 
-**Kunci: C.** Waktu awal catatan ialah pukul sembilan.
+- **A.** membaca sendiri
+- **B.** merapikan buku
+- **C.** berbagi ringkasan berpasangan
+- **D.** memilih kegiatan favorit
 
-## 9. Mudah
+**Kunci: C.** Catatan menempatkan berbagi ringkasan setelah sepuluh menit membaca sendiri.
 
-Dua pengamat mencatat satu taman. Pengamat pertama menulis jumlah pot, sedangkan pengamat kedua menggambar letak jalan. Keduanya bekerja pada pagi yang sama. Laporan gabungan perlu menyebut sumber setiap bagian sehingga jumlah benda tidak disamakan dengan gambaran letaknya. Data tinggi tanaman belum dikumpulkan oleh keduanya.
+## 9. Mudah — ID 69956
 
-Apa yang digambar pengamat kedua?
+Mira menggambar denah taman dan menandai pot P di dekat pagar. Dari daftar petugas, Joko mencatat taman memiliki 12 pot. Ketika mereka memeriksa bagian dekat pagar, terlihat tiga pot. Daftar tersebut dibuat sehari sebelumnya; seluruh taman belum dihitung ulang.
 
-A. tinggi semua tanaman
-B. letak jalan
-C. jumlah seluruh pot
-D. wajah setiap pengunjung
+Siapa yang menggambar denah taman?
 
-**Kunci: B.** Pengamat kedua membuat gambaran letak jalan.
+- **A.** Joko
+- **B.** Mira
+- **C.** petugas
+- **D.** Mira dan petugas bersama
 
-## 10. Mudah
+**Kunci: B.** Mira membuat denah, sedangkan Joko mencatat informasi dari daftar petugas.
 
-Pada pengamatan meja karya, tiga kotak diberi label A, B, dan C. Kotak A terbuka dan terlihat berisi pensil. Kotak B tertutup. Kotak C terbuka tetapi kosong saat diamati. Laporan akan membedakan isi yang terlihat, keadaan kosong yang terlihat, dan isi yang belum dapat dipastikan karena tertutup.
+## 10. Mudah — ID 69958
 
-Kotak mana yang tampak kosong saat diamati?
+Di meja pengamatan ada kotak A, B, dan C. A terbuka dan berisi empat pensil; B tertutup; C terbuka dan kosong. Di depan guru, C kemudian diisi dua pensil dari A. B tidak dibuka. Kelompok hendak menulis keadaan sebelum dan sesudah pemindahan.
 
-A. C
-B. A
-C. B
-D. ketiganya
+Kotak mana terlihat kosong sebelum pensil dipindahkan?
 
-**Kunci: A.** Keadaan kosong terlihat pada kotak C.
+- **A.** C
+- **B.** A
+- **C.** B
+- **D.** A dan B
 
-## 11. Mudah
+**Kunci: A.** C mula-mula terbuka dan kosong. Isi B tidak terlihat.
 
+## 11. Mudah — ID 69960
 
+Pada Jumat pagi, kelompok memotret tujuh pot di taman kelas. Mereka menggunakan gambar berikut sebagai lampiran laporan. Pada Senin pagi mereka melihat lima pot yang sama masih berbunga, satu dari dua pot lainnya sudah berbunga, dan satu belum. Tidak ada pot yang diganti.
 
-![Ilustrasi soal](gambar/tujuh-pot-jumat.png)
+Berapa pot yang tampak berbunga dalam gambar Jumat pagi?
 
 
-Draf laporan taman terdiri atas tiga bagian yang belum urut. Bagian A menjelaskan bahwa lima dari tujuh pot berbunga saat dilihat. Bagian B mengenalkan taman kelas sebagai objek pengamatan pada Jumat pagi. Bagian C merangkum bahwa sebagian pot sudah berbunga dan dua lainnya belum tampak berbunga pada waktu itu. Penulis ingin menyusun pengantar, hasil, lalu ringkasan.
+![Kartu pengalaman](gambar/tujuh-pot-jumat.png)
 
-Bagian mana mengenalkan objek dan waktu?
 
-A. A
-B. semua bagian sama
-C. C
-D. B
 
-**Kunci: D.** Bagian B merupakan pengantar tentang objek serta waktu.
+- **A.** 2
+- **B.** 6
+- **C.** 7
+- **D.** 5
 
-## 12. Mudah
+**Kunci: D.** Lima bunga terlihat pada lima pot di sebelah kiri.
 
+## 12. Mudah — ID 69962
 
+Pada Jumat pagi, kelompok memotret tujuh pot di taman kelas. Mereka menggunakan gambar berikut sebagai lampiran laporan. Pada Senin pagi mereka melihat lima pot yang sama masih berbunga, satu dari dua pot lainnya sudah berbunga, dan satu belum. Tidak ada pot yang diganti.
 
-![Ilustrasi soal](gambar/tujuh-pot-jumat.png)
+Gambar dilampirkan untuk melengkapi laporan keadaan pada hari apa?
 
 
-Draf laporan taman terdiri atas tiga bagian yang belum urut. Bagian A menjelaskan bahwa lima dari tujuh pot berbunga saat dilihat. Bagian B mengenalkan taman kelas sebagai objek pengamatan pada Jumat pagi. Bagian C merangkum bahwa sebagian pot sudah berbunga dan dua lainnya belum tampak berbunga pada waktu itu. Penulis ingin menyusun pengantar, hasil, lalu ringkasan.
+![Kartu pengalaman](gambar/tujuh-pot-jumat.png)
 
-Berapa pot yang tampak berbunga?
 
-A. sembilan
-B. lima
-C. dua
-D. tujuh
 
-**Kunci: B.** Angka lima tercantum pada bagian hasil.
+- **A.** Senin
+- **B.** Jumat
+- **C.** Selasa
+- **D.** Rabu
 
-## 13. Mudah
+**Kunci: B.** Judul gambar menunjukkan pengamatan Jumat pagi; Senin merupakan pemeriksaan berikutnya.
 
-Lembar pengamatan dua pohon diberi kode P dan Q. P mempunyai daun lebar, Q mempunyai daun lebih sempit pada contoh daun yang dipilih. Nama jenis pohon belum diperiksa. Penulis harus mempertahankan kode agar ciri dua objek tidak tertukar dan tidak mengisi nama jenis berdasarkan perkiraan.
+## 13. Mudah — ID 69964
 
-Kode dua objek yang digunakan ialah ...
+Dua lembar daun yang telah gugur diberi kode P dan Q. P bertepi rata, panjang 8 cm, lebar 4 cm; Q bertepi bergerigi, panjang 10 cm, lebar 3 cm. Kelompok belum mengenali nama tumbuhan asalnya. Pengukuran dilakukan dengan penggaris.
 
-A. R dan S
-B. P dan Q
-C. X dan Z
-D. A dan B
+Daun yang bertepi bergerigi diberi kode ... .
 
-**Kunci: B.** Catatan menggunakan P dan Q.
+- **A.** P
+- **B.** Q
+- **C.** P dan Q
+- **D.** tidak diberi kode
 
-## 14. Mudah
+**Kunci: B.** Catatan secara jelas menyebut Q bertepi bergerigi.
 
-Lembar pengamatan dua pohon diberi kode P dan Q. P mempunyai daun lebar, Q mempunyai daun lebih sempit pada contoh daun yang dipilih. Nama jenis pohon belum diperiksa. Penulis harus mempertahankan kode agar ciri dua objek tidak tertukar dan tidak mengisi nama jenis berdasarkan perkiraan.
+## 14. Mudah — ID 69966
 
-Objek mana memiliki daun lebar pada contoh yang dicatat?
+Dua lembar daun yang telah gugur diberi kode P dan Q. P bertepi rata, panjang 8 cm, lebar 4 cm; Q bertepi bergerigi, panjang 10 cm, lebar 3 cm. Kelompok belum mengenali nama tumbuhan asalnya. Pengukuran dilakukan dengan penggaris.
 
-A. Q
-B. keduanya pasti sama
-C. P
-D. tidak ada contoh daun
+Berapa lebar daun P?
 
-**Kunci: C.** Daun contoh pada P dicatat lebar.
+- **A.** 3 cm
+- **B.** 8 cm
+- **C.** 4 cm
+- **D.** 10 cm
 
-## 15. Mudah
+**Kunci: C.** P panjangnya 8 cm dan lebarnya 4 cm.
 
-Pengamatan ruang baca menghasilkan catatan dua rak dan dua puluh buku. Rak dihitung sebagai tempat penyimpanan, buku sebagai bahan bacaan. Penulis diminta menyajikan hasil menurut jenis benda, bukan menjumlahkannya lalu menyebut semua sebagai buku. Lokasi pengamatan hanya ruang baca kecil, bukan seluruh perpustakaan.
+## 15. Mudah — ID 69968
 
-Berapa rak yang diamati?
+Pada awal pemeriksaan, ruang baca kecil memiliki rak R dan S. R berisi 8 buku, S berisi 12. Lima buku dipindahkan dari S ke R agar lebih mudah dijangkau. Kemudian dua buku baru diletakkan di S. Kelompok mencatat jumlah per rak sebelum dan sesudah penataan.
 
-A. dua
-B. dua puluh dua
-C. dua puluh
-D. sepuluh
+Sebelum penataan, berapa buku di rak S?
 
-**Kunci: A.** Catatan secara langsung menyebut dua rak sebagai tempat penyimpanan buku.
+- **A.** 12
+- **B.** 8
+- **C.** 5
+- **D.** 20
 
-## 16. Mudah
+**Kunci: A.** Rak S memuat dua belas buku pada awal pemeriksaan.
 
-Pengamatan ruang baca menghasilkan catatan dua rak dan dua puluh buku. Rak dihitung sebagai tempat penyimpanan, buku sebagai bahan bacaan. Penulis diminta menyajikan hasil menurut jenis benda, bukan menjumlahkannya lalu menyebut semua sebagai buku. Lokasi pengamatan hanya ruang baca kecil, bukan seluruh perpustakaan.
+## 16. Mudah — ID 69970
 
-Berapa buku yang tercatat?
+Pada awal pemeriksaan, ruang baca kecil memiliki rak R dan S. R berisi 8 buku, S berisi 12. Lima buku dipindahkan dari S ke R agar lebih mudah dijangkau. Kemudian dua buku baru diletakkan di S. Kelompok mencatat jumlah per rak sebelum dan sesudah penataan.
 
-A. dua puluh
-B. dua puluh dua
-C. dua
-D. dua belas
+Lima buku dipindahkan dari ... .
 
-**Kunci: A.** Jumlah buku ialah dua puluh.
+- **A.** S ke R
+- **B.** R ke S
+- **C.** R ke luar ruang
+- **D.** S ke meja pengembalian
 
-## 17. Mudah
+**Kunci: A.** Perpindahan lima buku terjadi dari rak S menuju R.
 
-Pada Senin, pengamat melihat papan petunjuk berada di sisi pintu. Pada Selasa, papan sudah berpindah dekat jendela. Kedua pengamatan dicatat setelah kegiatan pagi. Penulis perlu menunjukkan perubahan letak menurut hari, tanpa menyatakan bahwa catatan Senin palsu hanya karena keadaan Selasa berbeda.
+## 17. Mudah — ID 69972
 
-Di mana papan pada catatan Senin?
+Pada Senin, papan petunjuk berada di sisi pintu dan keranjang kertas dekat jendela. Pada Selasa, papan berada dekat jendela, keranjang tetap di sana. Pada Rabu, keranjang berada di sisi pintu; papan belum diperiksa. Pengamatan dilakukan setelah kegiatan pagi.
 
-A. dekat jendela
-B. di dalam laci
-C. sisi pintu
-D. di halaman
+Pada Senin, keranjang kertas terlihat di ... .
 
-**Kunci: C.** Letak pada Senin disebut sisi pintu.
+- **A.** sisi pintu
+- **B.** di bawah papan
+- **C.** dekat jendela
+- **D.** di ruang lain
 
-## 18. Mudah
+**Kunci: C.** Catatan Senin menempatkan keranjang dekat jendela.
 
-Pada Senin, pengamat melihat papan petunjuk berada di sisi pintu. Pada Selasa, papan sudah berpindah dekat jendela. Kedua pengamatan dicatat setelah kegiatan pagi. Penulis perlu menunjukkan perubahan letak menurut hari, tanpa menyatakan bahwa catatan Senin palsu hanya karena keadaan Selasa berbeda.
+## 18. Mudah — ID 69974
 
-Di mana papan pada catatan Selasa?
+Pada Senin, papan petunjuk berada di sisi pintu dan keranjang kertas dekat jendela. Pada Selasa, papan berada dekat jendela, keranjang tetap di sana. Pada Rabu, keranjang berada di sisi pintu; papan belum diperiksa. Pengamatan dilakukan setelah kegiatan pagi.
 
-A. ruang yang tidak disebut
-B. dekat jendela
-C. sisi pintu
-D. dalam kotak
+Benda yang tercatat berpindah tempat dari Senin ke Selasa ialah ... .
 
-**Kunci: B.** Papan dicatat dekat jendela pada Selasa.
+- **A.** keranjang kertas
+- **B.** papan petunjuk
+- **C.** keduanya
+- **D.** tidak satu pun
 
-## 19. Mudah
+**Kunci: B.** Papan berpindah dari sisi pintu ke dekat jendela; keranjang tetap.
 
-Dalam catatan meja, tertulis ada tiga noda cat di permukaan dan satu kaki meja bergoyang saat disentuh ringan oleh guru. Seorang murid menambah kalimat “Meja ini paling buruk di seluruh sekolah.” Pengamatan belum membandingkan meja lain dan belum menentukan penyebab noda atau kegoyangan.
+## 19. Mudah — ID 69976
 
-Berapa noda cat yang dicatat?
+Guru memeriksa meja A, B, dan C untuk laporan perawatan. A memiliki tiga noda dan satu kaki yang bergoyang; B memiliki empat noda dan kaki tidak bergoyang; C tidak bernoda, tetapi kakinya belum diperiksa. Formulir memisahkan noda dari hasil pemeriksaan kestabilan.
 
-A. empat
-B. semua meja bernoda
-C. satu
-D. tiga
+Meja mana memiliki noda terbanyak dalam daftar?
 
-**Kunci: D.** Catatan menyebut tiga noda pada permukaan meja.
+- **A.** A
+- **B.** C
+- **C.** A dan B sama
+- **D.** B
 
-## 20. Mudah
+**Kunci: D.** B memiliki empat noda, A tiga, C tidak bernoda.
 
-Dalam catatan meja, tertulis ada tiga noda cat di permukaan dan satu kaki meja bergoyang saat disentuh ringan oleh guru. Seorang murid menambah kalimat “Meja ini paling buruk di seluruh sekolah.” Pengamatan belum membandingkan meja lain dan belum menentukan penyebab noda atau kegoyangan.
+## 20. Mudah — ID 69978
 
-Siapa yang menyentuh meja untuk memeriksa kegoyangan?
+Guru memeriksa meja A, B, dan C untuk laporan perawatan. A memiliki tiga noda dan satu kaki yang bergoyang; B memiliki empat noda dan kaki tidak bergoyang; C tidak bernoda, tetapi kakinya belum diperiksa. Formulir memisahkan noda dari hasil pemeriksaan kestabilan.
 
-A. guru
-B. semua murid sekaligus
-C. penjual meja
-D. pengunjung yang tidak disebut
+Meja yang belum diperiksa kestabilan kakinya adalah ... .
 
-**Kunci: A.** Pemeriksaan dilakukan lewat sentuhan ringan oleh guru.
+- **A.** C
+- **B.** A
+- **C.** B
+- **D.** A dan B
 
-## 21. Mudah
+**Kunci: A.** Formulir C belum memuat hasil pemeriksaan kaki meja.
 
-Dalam laporan taman, penulis memakai dua sumber. Ia melihat langsung bahwa lima pot berada di dekat pagar. Keterangan bahwa pot dipindah kemarin diperoleh dari wawancara dengan petugas. Penulis tidak menyaksikan pemindahan itu. Laporan perlu membedakan hal yang dilihat langsung dari keterangan narasumber.
+## 21. Mudah — ID 69980
 
-Apa yang dilihat langsung oleh penulis?
+Senin pagi, Lani melihat lima pot dekat pagar dan dua pot di teras. Petugas mengatakan dua pot di teras dipindahkan dari pagar pada Minggu. Setelah itu Lani melihat petugas memindahkan satu pot dari pagar ke teras. Lani mencatat peristiwa yang disaksikan terpisah dari wawancara.
 
-A. waktu pembelian pot
-B. proses pemindahan kemarin
-C. lima pot dekat pagar
-D. semua kegiatan petugas sepanjang minggu
+Berapa pot yang Lani lihat di teras pada awal pengamatan?
 
-**Kunci: C.** Hanya posisi lima pot yang diamati langsung.
+- **A.** 1
+- **B.** 5
+- **C.** 2
+- **D.** 7
 
-## 22. Mudah
+**Kunci: C.** Dua pot di teras terlihat saat Lani tiba.
 
-Dalam laporan taman, penulis memakai dua sumber. Ia melihat langsung bahwa lima pot berada di dekat pagar. Keterangan bahwa pot dipindah kemarin diperoleh dari wawancara dengan petugas. Penulis tidak menyaksikan pemindahan itu. Laporan perlu membedakan hal yang dilihat langsung dari keterangan narasumber.
+## 22. Mudah — ID 69982
 
-Dari mana keterangan pemindahan diperoleh?
+Senin pagi, Lani melihat lima pot dekat pagar dan dua pot di teras. Petugas mengatakan dua pot di teras dipindahkan dari pagar pada Minggu. Setelah itu Lani melihat petugas memindahkan satu pot dari pagar ke teras. Lani mencatat peristiwa yang disaksikan terpisah dari wawancara.
 
-A. wawancara dengan petugas
-B. dugaan tanpa sumber yang disebut
-C. pengamatan pemindahan langsung
-D. pengukuran tinggi tanaman
+Keterangan pemindahan pada Minggu didapat dari ... .
 
-**Kunci: A.** Keterangan pemindahan berasal dari petugas yang diwawancarai.
+- **A.** petugas yang diwawancarai
+- **B.** pengamatan langsung Lani pada Minggu
+- **C.** daftar jumlah pot di pagar
+- **D.** pengukuran jarak pagar dan teras
 
-## 23. Mudah
+**Kunci: A.** Peristiwa Minggu diketahui melalui keterangan petugas.
 
-Catatan pengamatan jendela memuat keadaan dua waktu. Pagi, tirai tertutup dan lampu menyala. Siang, tirai terbuka dan lampu padam. Penulis belum mencatat siapa yang mengubah keadaan atau mengapa. Laporan diarahkan untuk menjelaskan perubahan yang terlihat, bukan memastikan alasan pelakunya.
+## 23. Mudah — ID 69984
 
-Bagaimana keadaan tirai pada pagi hari?
+Pukul 08.00, ruang baca memiliki tirai tertutup, lampu menyala dan jendela tertutup. Pukul 11.00, tirai terbuka dan lampu padam; jendela masih tertutup. Pukul 13.00, jendela terlihat terbuka, tetapi dua benda lain tidak dicatat ulang. Pelaku perubahan tidak disaksikan.
 
-A. terbuka
-B. tertutup
-C. tidak ada tirai
-D. dilepas
+Bagaimana keadaan jendela pada pukul 11.00?
 
-**Kunci: B.** Catatan pagi menyebut tirai tertutup.
+- **A.** terbuka
+- **B.** tertutup
+- **C.** tidak diperiksa
+- **D.** dilepas
 
-## 24. Mudah
+**Kunci: B.** Pada 11.00 jendela masih tertutup.
 
-Catatan pengamatan jendela memuat keadaan dua waktu. Pagi, tirai tertutup dan lampu menyala. Siang, tirai terbuka dan lampu padam. Penulis belum mencatat siapa yang mengubah keadaan atau mengapa. Laporan diarahkan untuk menjelaskan perubahan yang terlihat, bukan memastikan alasan pelakunya.
+## 24. Mudah — ID 69986
 
-Bagaimana keadaan lampu pada siang hari?
+Pukul 08.00, ruang baca memiliki tirai tertutup, lampu menyala dan jendela tertutup. Pukul 11.00, tirai terbuka dan lampu padam; jendela masih tertutup. Pukul 13.00, jendela terlihat terbuka, tetapi dua benda lain tidak dicatat ulang. Pelaku perubahan tidak disaksikan.
 
-A. dipindah keluar
-B. menyala
-C. padam
-D. pecah
+Benda yang terlihat terbuka pukul 13.00 ialah ... .
 
-**Kunci: C.** Lampu dicatat padam pada siang hari.
+- **A.** lampu
+- **B.** tirai yang diperiksa ulang
+- **C.** jendela
+- **D.** semua benda sekaligus
 
-## 25. Mudah
+**Kunci: C.** Hanya jendela dicatat pada 13.00.
 
-Pengamat menggambar denah meja dari arah pintu kelas. Dari posisi itu, tempat pensil berada di kiri buku. Pengamat kedua melihat dari sisi yang berlawanan dan menyebut tempat pensil di kanan buku. Laporan perlu menjelaskan posisi pandang agar dua keterangan arah tidak dianggap pasti membahas letak benda berbeda.
+## 25. Mudah — ID 69988
 
-Dari mana pengamat pertama melihat meja?
+Dua pengamat berdiri pada sisi meja yang berlawanan. Dari sisi pintu, buku merah berada di kiri buku biru dan buku kuning di kanan buku biru. Pengamat di sisi jendela menghadap meja dari arah sebaliknya. Ketiga buku tidak dipindahkan selama kedua pengamatan.
 
-A. bawah meja
-B. atap sekolah
-C. sisi berlawanan yang disebut kedua
-D. arah pintu kelas
+Dari sisi pintu, buku manakah yang di tengah antara merah dan kuning?
 
-**Kunci: D.** Posisi pengamat pertama dinyatakan dari arah pintu.
+- **A.** merah
+- **B.** kuning
+- **C.** tidak ada
+- **D.** biru
 
-## 26. Mudah
+**Kunci: D.** Merah di kiri biru dan kuning di kanan biru, sehingga biru berada di tengah.
 
-Pengamat menggambar denah meja dari arah pintu kelas. Dari posisi itu, tempat pensil berada di kiri buku. Pengamat kedua melihat dari sisi yang berlawanan dan menyebut tempat pensil di kanan buku. Laporan perlu menjelaskan posisi pandang agar dua keterangan arah tidak dianggap pasti membahas letak benda berbeda.
+## 26. Mudah — ID 69990
 
-Apa yang perlu dicantumkan agar keterangan kiri dan kanan jelas?
+Dua pengamat berdiri pada sisi meja yang berlawanan. Dari sisi pintu, buku merah berada di kiri buku biru dan buku kuning di kanan buku biru. Pengamat di sisi jendela menghadap meja dari arah sebaliknya. Ketiga buku tidak dipindahkan selama kedua pengamatan.
 
-A. nama hari libur
-B. harga tempat pensil
-C. posisi pandang pengamat
-D. jumlah halaman buku
+Ditinjau dari sisi pintu, buku merah ada di sebelah ... buku biru.
 
-**Kunci: C.** Kiri dan kanan pada catatan ini bergantung arah pandang.
+- **A.** kanan
+- **B.** atas
+- **C.** kiri
+- **D.** bawah
 
-## 27. Mudah
+**Kunci: C.** Letak merah dari sisi pintu dinyatakan di kiri buku biru.
 
-Dua pengamat mengukur panjang papan yang sama. Pengamat pertama menulis satu meter, pengamat kedua seratus sentimeter. Keduanya memakai satuan berbeda. Draf awal menyebut hasil kedua pengamat pasti bertentangan karena angka satu dan seratus tidak sama. Penulis diminta memeriksa hubungan satuan sebelum menyimpulkan.
+## 27. Mudah — ID 69992
 
-Objek yang diukur ialah ...
+Untuk laporan rak, Ani mencatat panjang papan P 1 m 5 cm dan papan Q 98 cm. Tono menulis P 105 cm dan Q 0,98 m. Pengukuran dilakukan pada dua papan yang sama. Keduanya mencatat hingga sentimeter terdekat.
 
-A. semua penggaris
-B. dua pohon berbeda
-C. papan yang sama
-D. seluruh meja kelas
+Panjang papan Q menurut Ani ialah ... .
 
-**Kunci: C.** Kedua pengamat mengukur papan yang sama.
+- **A.** 105 cm
+- **B.** 1 m 5 cm
+- **C.** 98 cm
+- **D.** 98 m
 
-## 28. Mudah
+**Kunci: C.** Ani mencatat Q sepanjang 98 cm.
 
-Dua pengamat mengukur panjang papan yang sama. Pengamat pertama menulis satu meter, pengamat kedua seratus sentimeter. Keduanya memakai satuan berbeda. Draf awal menyebut hasil kedua pengamat pasti bertentangan karena angka satu dan seratus tidak sama. Penulis diminta memeriksa hubungan satuan sebelum menyimpulkan.
+## 28. Mudah — ID 69994
 
-Satuan apa yang digunakan pengamat kedua?
+Untuk laporan rak, Ani mencatat panjang papan P 1 m 5 cm dan papan Q 98 cm. Tono menulis P 105 cm dan Q 0,98 m. Pengukuran dilakukan pada dua papan yang sama. Keduanya mencatat hingga sentimeter terdekat.
 
-A. meter persegi
-B. kilogram
-C. liter
-D. sentimeter
+Tono mencatat panjang papan P dalam satuan ... .
 
-**Kunci: D.** Hasil kedua ditulis dalam sentimeter.
+- **A.** kilogram
+- **B.** mililiter
+- **C.** meter saja
+- **D.** sentimeter
 
-## 29. Mudah
+**Kunci: D.** Angka 105 ditulis dengan satuan cm.
 
-Dalam pengamatan kegiatan perpustakaan, dua belas kunjungan tercatat selama sesi pagi. Satu orang dapat datang lebih dari sekali. Catatan hanya memuat peristiwa datang, bukan daftar orang yang berbeda. Draf laporan perlu menyebut satuan hitungan dengan tepat agar pembaca tidak menganggap setiap kunjungan pasti dilakukan orang berbeda.
+## 29. Mudah — ID 69996
 
-Apa yang dihitung dalam catatan?
+Daftar hitungan ruang baca menggunakan tanda kelompok kertas, bukan nama. Pada pagi hari tercatat 12 kunjungan: tanda P muncul 4 kali, Q 3 kali, R 5 kali. Satu tanda digunakan untuk satu kelompok; anggota dalam setiap kelompok bisa datang lebih dari sekali. Tidak dicatat jumlah individu yang berbeda.
 
-A. kunjungan
-B. rak penyimpanan
-C. buku rusak
-D. orang berbeda yang sudah dipastikan
+Angka 12 menyatakan ... .
 
-**Kunci: A.** Catatan memuat peristiwa datang atau kunjungan.
+- **A.** jumlah kunjungan pagi
+- **B.** jumlah individu yang berbeda
+- **C.** jumlah kelompok yang berbeda
+- **D.** jumlah buku yang dipinjam
 
-## 30. Mudah
+**Kunci: A.** Daftar memuat kunjungan, bukan identitas individu.
 
-Dalam pengamatan kegiatan perpustakaan, dua belas kunjungan tercatat selama sesi pagi. Satu orang dapat datang lebih dari sekali. Catatan hanya memuat peristiwa datang, bukan daftar orang yang berbeda. Draf laporan perlu menyebut satuan hitungan dengan tepat agar pembaca tidak menganggap setiap kunjungan pasti dilakukan orang berbeda.
+## 30. Mudah — ID 69998
 
-Kapan dua belas kunjungan itu dicatat?
+Daftar hitungan ruang baca menggunakan tanda kelompok kertas, bukan nama. Pada pagi hari tercatat 12 kunjungan: tanda P muncul 4 kali, Q 3 kali, R 5 kali. Satu tanda digunakan untuk satu kelompok; anggota dalam setiap kelompok bisa datang lebih dari sekali. Tidak dicatat jumlah individu yang berbeda.
 
-A. sepanjang bulan
-B. waktu yang tidak disebut
-C. sesi pagi
-D. setiap malam
+Tanda kelompok R muncul sebanyak ... .
 
-**Kunci: C.** Waktunya dinyatakan pada sesi pagi.
+- **A.** 3 kali
+- **B.** 4 kali
+- **C.** 5 kali
+- **D.** 12 kali
 
-## 31. Sedang
+**Kunci: C.** R tercatat lima kali di daftar kunjungan.
 
-Kecambah di pot A diukur pada Senin dan Rabu dengan penggaris yang sama. Tingginya empat sentimeter pada Senin dan enam sentimeter pada Rabu. Pengamat belum mengukur pot lain. Catatan akan dipakai untuk menyusun laporan tentang perubahan kecambah A dalam rentang pengamatan tersebut.
+## 31. Sedang — ID 70000
 
-Kalimat hasil yang paling sesuai ialah ...
+Pada Senin, tinggi batang tanaman A tercatat 4 cm dan B 5 cm. Rabu, penggaris yang sama menunjukkan A 6 cm dan B 6 cm. Kelompok Rara akan menulis laporan perubahan tinggi kedua tanaman pada dua hari pengamatan. Mereka tidak mencatat tinggi pada Selasa.
 
-A. Semua kecambah pasti tumbuh dua sentimeter setiap hari.
-B. Kecambah A paling indah di sekolah.
-C. Pot lain tidak tumbuh karena belum diukur.
-D. Tinggi kecambah A bertambah dari empat menjadi enam sentimeter antara Senin dan Rabu.
+Kalimat hasil pengamatan yang mencakup kedua hari ialah ... .
 
-**Kunci: D.** Kalimat pertama memuat objek, dua ukuran, dan rentang waktunya secara tepat.
+- **A.** Keduanya bertambah dari 4 cm menjadi 6 cm.
+- **B.** A bertambah 1 cm, sedangkan B bertambah 2 cm.
+- **C.** Pada kedua hari, A dan B selalu sama tinggi.
+- **D.** A bertambah dari 4 cm menjadi 6 cm, sedangkan B dari 5 cm menjadi 6 cm.
 
-## 32. Sedang
+**Kunci: D.** A bertambah 2 cm dan B 1 cm. Catatan tetap menyebut ukuran pada kedua hari.
 
-Kecambah di pot A diukur pada Senin dan Rabu dengan penggaris yang sama. Tingginya empat sentimeter pada Senin dan enam sentimeter pada Rabu. Pengamat belum mengukur pot lain. Catatan akan dipakai untuk menyusun laporan tentang perubahan kecambah A dalam rentang pengamatan tersebut.
+## 32. Sedang — ID 70002
 
-Bagian metode laporan dapat memuat ...
+Pada Senin, tinggi batang tanaman A tercatat 4 cm dan B 5 cm. Rabu, penggaris yang sama menunjukkan A 6 cm dan B 6 cm. Kelompok Rara akan menulis laporan perubahan tinggi kedua tanaman pada dua hari pengamatan. Mereka tidak mencatat tinggi pada Selasa.
 
-A. penilaian bahwa pot A paling menarik
-B. perkiraan tinggi pot yang belum diukur
-C. pengukuran memakai penggaris yang sama pada dua hari
-D. kesimpulan bahwa semua pot sama
+Rincian yang tepat dimasukkan ke bagian cara pengamatan adalah ... .
 
-**Kunci: C.** Metode menjelaskan cara pengamatan, bukan menambah hasil yang belum diperoleh.
+- **A.** tanaman diukur setiap hari dari Senin sampai Rabu
+- **B.** tinggi dihitung dari selisih panjang pot
+- **C.** tinggi kedua tanaman diukur dengan penggaris yang sama pada Senin dan Rabu
+- **D.** tanaman dibandingkan dengan semua tanaman di teras
 
-## 33. Sedang
+**Kunci: C.** Metode melaporkan cara pengukuran yang benar-benar digunakan, bukan kegiatan yang tidak tercatat.
 
-Rak kelas diperiksa sesudah kegiatan membaca. Ada delapan belas buku cerita dan dua belas buku pengetahuan. Kedua kelompok buku dihitung terpisah dan setiap buku hanya dihitung sekali. Kondisi sampul belum dicatat karena pemeriksaan kali ini berfokus pada jumlah dan jenis buku.
+## 33. Sedang — ID 70004
 
-Kalimat laporan yang memuat hasil lengkap ialah ...
+Selepas kegiatan membaca Jumat, Niko memeriksa rak kecil. Rak atas berisi 10 buku cerita, rak bawah berisi 8 buku cerita dan 12 buku pengetahuan. Saat dihitung, 3 buku cerita berada di meja pengembalian, bukan di rak. Catatan ini dipakai untuk laporan jumlah buku yang berada di rak.
 
-A. Semua buku di rak bersampul baik.
-B. Di rak ada tiga puluh buku, terdiri atas delapan belas cerita dan dua belas pengetahuan.
-C. Buku pengetahuan lebih banyak daripada cerita.
-D. Di rak ada delapan belas buku seluruhnya.
+Isian tepat untuk bagian hasil “Buku cerita di rak: ...; buku pengetahuan di rak: ...” adalah ... .
 
-**Kunci: B.** Jumlah total dan rincian jenis sesuai 18 + 12 = 30.
+- **A.** 21; 12
+- **B.** 18; 12
+- **C.** 10; 20
+- **D.** 8; 15
 
-## 34. Sedang
+**Kunci: B.** Jumlah cerita di rak 10 + 8 = 18, pengetahuan 12. Tiga buku di meja tidak masuk cakupan.
 
-Rak kelas diperiksa sesudah kegiatan membaca. Ada delapan belas buku cerita dan dua belas buku pengetahuan. Kedua kelompok buku dihitung terpisah dan setiap buku hanya dihitung sekali. Kondisi sampul belum dicatat karena pemeriksaan kali ini berfokus pada jumlah dan jenis buku.
+## 34. Sedang — ID 70006
 
-Keterangan “sesudah kegiatan membaca” berguna untuk ...
+Selepas kegiatan membaca Jumat, Niko memeriksa rak kecil. Rak atas berisi 10 buku cerita, rak bawah berisi 8 buku cerita dan 12 buku pengetahuan. Saat dihitung, 3 buku cerita berada di meja pengembalian, bukan di rak. Catatan ini dipakai untuk laporan jumlah buku yang berada di rak.
 
-A. menjelaskan waktu keadaan rak yang dilaporkan
-B. menentukan harga buku
-C. membuktikan semua buku dibeli hari itu
-D. mengganti rincian jumlah buku
+Mengapa Niko menyebut bahwa rak diperiksa setelah kegiatan membaca Jumat?
 
-**Kunci: A.** Keterangan waktu membantu pembaca memahami kapan rak diperiksa.
+- **A.** agar pembaca tahu keadaan rak yang dihitung berlaku pada waktu itu
+- **B.** agar jumlah buku dianggap sama pada setiap Jumat
+- **C.** agar buku di meja otomatis dianggap ada di rak
+- **D.** agar jumlah pengetahuan bisa dihitung tanpa memeriksa rak bawah
 
-## 35. Sedang
+**Kunci: A.** Waktu pemeriksaan memberi konteks hasil inventaris, yang dapat berubah pada saat lain.
 
-Di depan sekolah, kelompok mencatat kendaraan yang melewati satu titik selama sepuluh menit. Enam sepeda dan empat sepeda motor tercatat. Pengamatan tidak mencakup kendaraan sebelum atau sesudah waktu itu. Nama pengendara tidak dicatat karena tujuan kegiatan ialah mengenali jenis serta jumlah kendaraan yang lewat selama rentang tersebut.
+## 35. Sedang — ID 70008
 
-Judul laporan yang paling sesuai ialah ...
+Dua murid dari tempat pengamatan yang aman mencatat kendaraan di depan sekolah pukul 07.00–07.10. Lima menit pertama: 4 sepeda dan 3 sepeda motor. Lima menit kedua: 2 sepeda dan 5 sepeda motor. Satu sepeda melintas sesaat setelah 07.10, tidak termasuk hitungan.
 
-A. Sepeda Motor Paling Disukai Semua Murid
-B. Seluruh Perjalanan Warga Selama Seminggu
-C. Nama Semua Pengendara di Kota
-D. Jenis dan Jumlah Kendaraan pada Pengamatan Sepuluh Menit di Depan Sekolah
+Judul laporan yang mewakili objek dan waktu pengamatan ialah ... .
 
-**Kunci: D.** Judul pertama menjaga objek, tempat, dan rentang waktunya.
+- **A.** Kendaraan yang Melintas di Seluruh Kota pada Pagi Hari
+- **B.** Perjalanan Pengendara dari Rumah ke Sekolah
+- **C.** Jumlah Kendaraan pada Lima Menit Pertama Saja
+- **D.** Jumlah Sepeda dan Sepeda Motor di Depan Sekolah Pukul 07.00–07.10
 
-## 36. Sedang
+**Kunci: D.** Judul kunci mencakup kedua jenis kendaraan, tempat, dan seluruh rentang yang diperiksa.
 
-Di depan sekolah, kelompok mencatat kendaraan yang melewati satu titik selama sepuluh menit. Enam sepeda dan empat sepeda motor tercatat. Pengamatan tidak mencakup kendaraan sebelum atau sesudah waktu itu. Nama pengendara tidak dicatat karena tujuan kegiatan ialah mengenali jenis serta jumlah kendaraan yang lewat selama rentang tersebut.
+## 36. Sedang — ID 70010
 
-Bagian hasil yang tepat berbunyi ...
+Dua murid dari tempat pengamatan yang aman mencatat kendaraan di depan sekolah pukul 07.00–07.10. Lima menit pertama: 4 sepeda dan 3 sepeda motor. Lima menit kedua: 2 sepeda dan 5 sepeda motor. Satu sepeda melintas sesaat setelah 07.10, tidak termasuk hitungan.
 
-A. Selama sehari hanya sepuluh kendaraan lewat.
-B. Sepeda motor tercatat lebih banyak daripada sepeda.
-C. Semua pengendara merupakan orang tua murid.
-D. Tercatat enam sepeda dan empat sepeda motor selama sepuluh menit.
+Apa yang perlu dituliskan tentang dua bagian waktu pengamatan?
 
-**Kunci: D.** Kalimat pertama mengikuti angka serta waktu pengamatan.
+- **A.** Sepeda bertambah dua, sedangkan motor berkurang dua.
+- **B.** Jumlah sepeda sama pada kedua bagian, tetapi motor berkurang.
+- **C.** Kedua jenis kendaraan berkurang pada lima menit kedua.
+- **D.** Sepeda berkurang dari empat menjadi dua; motor bertambah dari tiga menjadi lima.
 
-## 37. Sedang
+**Kunci: D.** Perbandingan menggunakan 4 dan 2 untuk sepeda serta 3 dan 5 untuk motor.
 
-Pengamat memeriksa enam pot di teras. Dua pot memiliki tanah tampak kering, sedangkan empat pot tampak lembap. Catatan dibuat berdasarkan keadaan saat dilihat pagi itu, tanpa memeriksa jadwal penyiraman sebelumnya. Draf laporan perlu memisahkan hasil pengamatan dari dugaan tentang penyebabnya.
+## 37. Sedang — ID 70012
 
-Kalimat yang termasuk hasil pengamatan ialah ...
+Pagi itu Sari memeriksa enam pot di teras. Tanah pada pot A dan B tampak kering, sedangkan C, D, E, dan F tampak lembap. Sore harinya A tampak lembap, B tetap kering; empat pot lain belum diperiksa ulang. Sari tidak menyaksikan kegiatan apa pun di teras pada siang hari.
 
-A. Tanaman pada pot kering pasti tidak akan tumbuh.
-B. Tanah pada dua dari enam pot tampak kering saat diperiksa pagi itu.
-C. Petugas pasti lupa menyiram dua pot.
-D. Semua pot sekolah selalu kering.
+Perubahan sore yang benar-benar diamati adalah ... .
 
-**Kunci: B.** Kalimat pertama menyebut keadaan yang benar-benar diperiksa.
+- **A.** A dan B sama-sama menjadi lembap
+- **B.** tanah A dari tampak kering menjadi lembap, B tetap kering
+- **C.** C dan D menjadi kering
+- **D.** seluruh pot lembap pada sore hari
 
-## 38. Sedang
+**Kunci: B.** Sore hanya A dan B diperiksa ulang. A berubah menjadi lembap dan B tidak berubah.
 
-Pengamat memeriksa enam pot di teras. Dua pot memiliki tanah tampak kering, sedangkan empat pot tampak lembap. Catatan dibuat berdasarkan keadaan saat dilihat pagi itu, tanpa memeriksa jadwal penyiraman sebelumnya. Draf laporan perlu memisahkan hasil pengamatan dari dugaan tentang penyebabnya.
+## 38. Sedang — ID 70014
 
-Jika ingin membahas penyiraman, informasi yang masih perlu dicari ialah ...
+Pagi itu Sari memeriksa enam pot di teras. Tanah pada pot A dan B tampak kering, sedangkan C, D, E, dan F tampak lembap. Sore harinya A tampak lembap, B tetap kering; empat pot lain belum diperiksa ulang. Sari tidak menyaksikan kegiatan apa pun di teras pada siang hari.
 
-A. judul semua buku taman
-B. catatan waktu serta cara penyiraman sebelumnya
-C. jumlah kursi di kelas
-D. warna sepatu pengamat
+Informasi apa yang diperlukan untuk menuliskan jumlah seluruh pot lembap pada sore hari?
 
-**Kunci: B.** Penyebab tentang penyiraman perlu bukti tambahan yang berkaitan langsung.
+- **A.** jadwal pengamatan hari berikutnya saja
+- **B.** keadaan C, D, E, dan F pada sore hari
+- **C.** jumlah pot yang kering pada pagi hari saja
+- **D.** warna pot A dan B
 
-## 39. Sedang
+**Kunci: B.** Keadaan empat pot lain belum diketahui pada sore hari, sehingga jumlah keseluruhan belum bisa dipastikan.
 
-Dua wadah berlabel A dan B diperiksa pada waktu yang sama. Label A menunjukkan isi dua ratus mililiter dan label B dua ratus lima puluh mililiter. Pengamat menyalin angka dari label, bukan mengukur ulang isi dengan alat ukur. Cara memperoleh informasi itu akan disebutkan dalam laporan.
+## 39. Sedang — ID 70016
 
-Kalimat metode yang jujur ialah ...
+Di meja terdapat wadah A dengan label 200 mL dan wadah B berlabel 250 mL. Guru mengukur isi wadah A dan mencatat 190 mL. Wadah B belum diukur. Laporan kelompok akan menampilkan informasi label dan hasil ukur pada kolom terpisah.
 
-A. Isi kedua wadah diukur ulang dengan alat yang sama.
-B. Semua wadah di ruangan ditimbang.
-C. Informasi isi diperoleh dengan membaca label pada dua wadah.
-D. Pengamat menguji seluruh cairan secara langsung.
+Pasangan isi kolom label dan hasil ukur A yang benar adalah ... .
 
-**Kunci: C.** Catatan menyebut penyalinan angka label, bukan pengukuran ulang.
+- **A.** label 190 mL, hasil ukur 200 mL
+- **B.** label 200 mL, hasil ukur 250 mL
+- **C.** label 200 mL, hasil ukur 190 mL
+- **D.** label 190 mL, hasil ukur belum ada
 
-## 40. Sedang
+**Kunci: C.** Angka label A 200 mL; guru memperoleh 190 mL melalui pengukuran.
 
-Dua wadah berlabel A dan B diperiksa pada waktu yang sama. Label A menunjukkan isi dua ratus mililiter dan label B dua ratus lima puluh mililiter. Pengamat menyalin angka dari label, bukan mengukur ulang isi dengan alat ukur. Cara memperoleh informasi itu akan disebutkan dalam laporan.
+## 40. Sedang — ID 70018
 
-Kalimat hasil yang sesuai sumber informasi ialah ...
+Di meja terdapat wadah A dengan label 200 mL dan wadah B berlabel 250 mL. Guru mengukur isi wadah A dan mencatat 190 mL. Wadah B belum diukur. Laporan kelompok akan menampilkan informasi label dan hasil ukur pada kolom terpisah.
 
-A. Wadah A pasti lebih berat daripada B.
-B. Menurut label, A berisi dua ratus dan B dua ratus lima puluh mililiter.
-C. Angka pada label menggambarkan panjang wadah.
-D. Pengukuran ulang membuktikan isi pasti sama dengan label.
+Bagaimana menuliskan informasi B tanpa mengarang hasil pemeriksaan?
 
-**Kunci: B.** Frasa menurut label menjaga cara memperoleh informasi dan satuannya.
+- **A.** Isi B telah diukur sebesar 250 mL.
+- **B.** Label B menunjukkan 250 mL; hasil pengukuran belum tersedia.
+- **C.** Isi B pasti 240 mL karena A berbeda 10 mL dari label.
+- **D.** B berisi 190 mL karena diukur bersama wadah A.
 
-## 41. Sedang
+**Kunci: B.** Laporan harus membedakan informasi yang disalin dari label dengan pengukuran yang belum dilakukan.
 
-Kelompok mengamati antrean tempat cuci tangan pada istirahat pertama. Murid datang, menunggu giliran, memakai keran, lalu meninggalkan tempat. Catatan tidak memuat lamanya setiap murid memakai keran. Laporan akan menjelaskan urutan kegiatan yang terlihat, bukan menentukan murid mana paling lama menunggu.
+## 41. Sedang — ID 70020
 
-Urutan yang sesuai hasil pengamatan ialah ...
+Selama istirahat, rombongan kecil mengamati tempat cuci tangan. Pada 09.15, Ari datang; pukul 09.17 ia mulai mencuci tangan. Pada 09.16, Bela datang dan mulai mencuci tangan pukul 09.19. Keduanya meninggalkan tempat setelah selesai. Waktu selesai tidak dicatat.
 
-A. memakai keran, datang, meninggalkan tempat, menunggu
-B. meninggalkan tempat, memakai keran, datang, menunggu
-C. menunggu, meninggalkan tempat, memakai keran, datang
-D. datang, menunggu, memakai keran, meninggalkan tempat
+Catatan yang sesuai urutan peristiwa adalah ... .
 
-**Kunci: D.** Urutan pertama mengikuti alur yang dicatat.
+- **A.** Bela datang, Ari datang, Bela mulai mencuci, lalu Ari mulai mencuci.
+- **B.** Ari datang dan mulai mencuci, baru Bela datang.
+- **C.** Bela mulai mencuci sebelum tiba, lalu Ari mulai mencuci.
+- **D.** Ari datang, Bela datang, Ari mulai mencuci, lalu Bela mulai mencuci.
 
-## 42. Sedang
+**Kunci: D.** Waktu masing-masing peristiwa ialah 09.15, 09.16, 09.17, dan 09.19.
 
-Kelompok mengamati antrean tempat cuci tangan pada istirahat pertama. Murid datang, menunggu giliran, memakai keran, lalu meninggalkan tempat. Catatan tidak memuat lamanya setiap murid memakai keran. Laporan akan menjelaskan urutan kegiatan yang terlihat, bukan menentukan murid mana paling lama menunggu.
+## 42. Sedang — ID 70022
 
-Kalimat laporan mana menggunakan kata urutan dengan tepat?
+Selama istirahat, rombongan kecil mengamati tempat cuci tangan. Pada 09.15, Ari datang; pukul 09.17 ia mulai mencuci tangan. Pada 09.16, Bela datang dan mulai mencuci tangan pukul 09.19. Keduanya meninggalkan tempat setelah selesai. Waktu selesai tidak dicatat.
 
-A. Sebelum datang, murid sudah meninggalkan antrean itu.
-B. Murid meninggalkan tempat agar dapat menunggu sebelum datang.
-C. Sesudah menunggu giliran, murid memakai keran lalu meninggalkan tempat.
-D. Semua murid selesai sebelum memakai keran.
+Laporan hendak membandingkan waktu dari datang hingga mulai mencuci. Hasilnya ialah ... .
 
-**Kunci: C.** Kata sesudah dan lalu mempertahankan hubungan tahap yang diamati.
+- **A.** Ari tiga menit, Bela dua menit.
+- **B.** Keduanya menunggu dua menit.
+- **C.** Ari menunggu dua menit, Bela tiga menit.
+- **D.** Selisih waktu mulai menunjukkan Bela menunggu satu menit.
 
-## 43. Sedang
+**Kunci: C.** Kurangi waktu datang dari waktu mulai: Ari 17−15 = 2, Bela 19−16 = 3 menit.
 
-Pada pemeriksaan halaman, pengamat melihat tiga bangku berada di bawah atap dan dua bangku di tempat terbuka. Saat diperiksa, semua bangku beratap kering dan dua bangku terbuka basah. Catatan dibuat setelah hujan pagi. Pengamatan hanya dilakukan satu kali pada lima bangku tersebut.
+## 43. Sedang — ID 70024
 
-Kalimat hasil yang paling lengkap ialah ...
+Setelah hujan Jumat, tiga bangku beratap tampak kering, sementara dari tiga bangku terbuka, dua basah dan satu kering. Senin, kelompok mengamati ulang hanya tiga bangku terbuka itu: semuanya kering. Kelompok tidak memiliki catatan cuaca antara kedua pemeriksaan.
 
-A. Semua bangku basah setiap pagi.
-B. Semua bangku selalu kering karena berada di sekolah.
-C. Dua bangku beratap selalu paling nyaman.
-D. Sesudah hujan pagi, tiga bangku beratap tampak kering dan dua bangku terbuka basah.
+Kalimat mana menyampaikan seluruh keadaan enam bangku pada Jumat?
 
-**Kunci: D.** Kalimat pertama mencakup waktu, kelompok letak, serta keadaan masing-masing.
+- **A.** Ketiga bangku terbuka basah dan tiga beratap kering.
+- **B.** Empat bangku beratap kering, dua terbuka basah.
+- **C.** Semua bangku terbuka kering, dua beratap basah.
+- **D.** Tiga bangku beratap dan satu bangku terbuka kering; dua bangku terbuka basah.
 
-## 44. Sedang
+**Kunci: D.** Empat bangku kering terdiri atas tiga beratap dan satu terbuka; dua lainnya basah.
 
-Pada pemeriksaan halaman, pengamat melihat tiga bangku berada di bawah atap dan dua bangku di tempat terbuka. Saat diperiksa, semua bangku beratap kering dan dua bangku terbuka basah. Catatan dibuat setelah hujan pagi. Pengamatan hanya dilakukan satu kali pada lima bangku tersebut.
+## 44. Sedang — ID 70026
 
-Keterangan “satu kali pada lima bangku” perlu ditulis agar ...
+Setelah hujan Jumat, tiga bangku beratap tampak kering, sementara dari tiga bangku terbuka, dua basah dan satu kering. Senin, kelompok mengamati ulang hanya tiga bangku terbuka itu: semuanya kering. Kelompok tidak memiliki catatan cuaca antara kedua pemeriksaan.
 
-A. keadaan besok dianggap sudah diketahui
-B. laporan tidak perlu menyebut waktu
-C. ruang lingkup pengamatan dipahami pembaca
-D. semua bangku di kota dianggap sama
+Untuk menyatakan keadaan seluruh enam bangku pada Senin, informasi apa masih diperlukan?
 
-**Kunci: C.** Pembaca perlu mengetahui banyak objek dan jumlah kesempatan pengamatan.
+- **A.** keadaan tiga bangku terbuka pada Jumat
+- **B.** jumlah bangku terbuka yang ada pada Senin
+- **C.** keadaan tiga bangku beratap pada Senin
+- **D.** jumlah bangku beratap yang kering pada Jumat
 
-## 45. Sedang
+**Kunci: C.** Senin hanya bangku terbuka diperiksa. Data Jumat tidak menggantikan pengamatan keadaan beratap pada Senin.
 
-Lembar pengamatan kegiatan baca memuat tiga bagian: waktu dan tempat, kegiatan yang terlihat, serta ringkasan hasil. Pada pukul sembilan di ruang kelas, murid membaca sendiri selama kegiatan tenang. Sesudahnya beberapa murid berbagi isi bacaan. Catatan tidak menilai apakah setiap murid menyukai buku yang dibaca.
+## 45. Sedang — ID 70028
 
-Informasi waktu dan ruang kelas sebaiknya ditempatkan pada bagian ...
+Catatan kelas: pukul 09.00–09.10 membaca sendiri, 09.10–09.20 berbagi ringkasan berpasangan, 09.20–09.25 merapikan buku. Dua murid belum sempat berbagi ringkasan karena berbincang dengan guru. Tidak dilakukan pemungutan suara mengenai kegiatan favorit.
 
-A. penilaian mutu sampul
-B. daftar harga buku
-C. dugaan perasaan semua murid
-D. waktu dan tempat
+Rangkaian kegiatan beserta durasi yang benar ialah ... .
 
-**Kunci: D.** Keduanya merupakan konteks kapan dan di mana pengamatan dilakukan.
+- **A.** membaca 20 menit, berbagi 5 menit, merapikan 10 menit
+- **B.** berbagi 10 menit sebelum membaca 10 menit, lalu merapikan 5 menit
+- **C.** membaca 5 menit, merapikan 10 menit, berbagi 10 menit
+- **D.** membaca 10 menit, berbagi 10 menit, merapikan 5 menit
 
-## 46. Sedang
+**Kunci: D.** Rentang setiap tahap diperoleh dari dua waktu yang berurutan: 10, 10, dan 5 menit.
 
-Lembar pengamatan kegiatan baca memuat tiga bagian: waktu dan tempat, kegiatan yang terlihat, serta ringkasan hasil. Pada pukul sembilan di ruang kelas, murid membaca sendiri selama kegiatan tenang. Sesudahnya beberapa murid berbagi isi bacaan. Catatan tidak menilai apakah setiap murid menyukai buku yang dibaca.
+## 46. Sedang — ID 70030
 
-Kalimat urutan kegiatan yang sesuai ialah ...
+Catatan kelas: pukul 09.00–09.10 membaca sendiri, 09.10–09.20 berbagi ringkasan berpasangan, 09.20–09.25 merapikan buku. Dua murid belum sempat berbagi ringkasan karena berbincang dengan guru. Tidak dilakukan pemungutan suara mengenai kegiatan favorit.
 
-A. Murid tidak membaca karena hanya melihat sampul.
-B. Murid membaca sendiri, kemudian beberapa murid berbagi isi bacaan.
-C. Semua murid berbagi sebelum membaca pada catatan ini.
-D. Semua murid pasti menyukai buku yang sama.
+Naskah menulis bahwa seluruh murid telah berbagi ringkasan. Bagian mana harus disesuaikan?
 
-**Kunci: B.** Urutan serta cakupan beberapa murid sesuai catatan.
+- **A.** semua murid berbagi sebelum membaca sendiri
+- **B.** dua murid belum sempat berbagi karena berbincang dengan guru
+- **C.** seluruh murid memilih berbagi sebagai kegiatan favorit
+- **D.** kegiatan berbagi berlangsung selama lima menit
 
-## 47. Sedang
+**Kunci: B.** Catatan menyebut dua murid belum sempat berbagi, sehingga kata seluruh tidak tepat.
 
-Dua pengamat mencatat satu taman. Pengamat pertama menulis jumlah pot, sedangkan pengamat kedua menggambar letak jalan. Keduanya bekerja pada pagi yang sama. Laporan gabungan perlu menyebut sumber setiap bagian sehingga jumlah benda tidak disamakan dengan gambaran letaknya. Data tinggi tanaman belum dikumpulkan oleh keduanya.
+## 47. Sedang — ID 70032
 
-Pembagian isi laporan yang tepat ialah ...
+Mira menggambar denah taman dan menandai pot P di dekat pagar. Dari daftar petugas, Joko mencatat taman memiliki 12 pot. Ketika mereka memeriksa bagian dekat pagar, terlihat tiga pot. Daftar tersebut dibuat sehari sebelumnya; seluruh taman belum dihitung ulang.
 
-A. semua data tinggi dari pengamat pertama
-B. jumlah pot ditulis sebagai panjang jalan
-C. semua data letak dari tebakan pembaca
-D. jumlah pot dari pengamat pertama dan letak jalan dari pengamat kedua
+Kalimat yang tepat untuk data jumlah pot ialah ... .
 
-**Kunci: D.** Setiap bagian dipasangkan dengan sumber yang sesuai.
+- **A.** Kami menghitung langsung 12 pot pada pagi ini di dekat pagar.
+- **B.** Daftar petugas hanya mencatat tiga pot dan seluruhnya dekat pagar.
+- **C.** Denah Mira membuktikan hanya satu pot ada di seluruh taman.
+- **D.** Menurut daftar kemarin, seluruh taman memiliki 12 pot; tiga terlihat saat pemeriksaan dekat pagar.
 
-## 48. Sedang
+**Kunci: D.** Tiga pot merupakan pengamatan langsung bagian dekat pagar; 12 berasal dari daftar kemarin.
 
-Dua pengamat mencatat satu taman. Pengamat pertama menulis jumlah pot, sedangkan pengamat kedua menggambar letak jalan. Keduanya bekerja pada pagi yang sama. Laporan gabungan perlu menyebut sumber setiap bagian sehingga jumlah benda tidak disamakan dengan gambaran letaknya. Data tinggi tanaman belum dikumpulkan oleh keduanya.
+## 48. Sedang — ID 70034
 
-Apa yang belum dapat dimasukkan sebagai hasil pengukuran?
+Mira menggambar denah taman dan menandai pot P di dekat pagar. Dari daftar petugas, Joko mencatat taman memiliki 12 pot. Ketika mereka memeriksa bagian dekat pagar, terlihat tiga pot. Daftar tersebut dibuat sehari sebelumnya; seluruh taman belum dihitung ulang.
 
-A. tinggi tanaman
-B. gambaran letak jalan
-C. jumlah pot yang dicatat
-D. waktu pagi yang disebut
+Pemeriksaan apa yang masih dibutuhkan untuk mengetahui jumlah seluruh pot hari ini?
 
-**Kunci: A.** Tinggi tanaman belum dikumpulkan oleh kedua pengamat.
+- **A.** menghitung seluruh pot tanpa melewatkan bagian taman lain
+- **B.** membaca kembali denah letak satu pot P
+- **C.** menghitung tiga pot dekat pagar dua kali
+- **D.** mengganti tanggal daftar lama menjadi hari ini tanpa menghitung
 
-## 49. Sedang
+**Kunci: A.** Jumlah seluruh taman saat ini belum dihitung ulang.
 
-Pada pengamatan meja karya, tiga kotak diberi label A, B, dan C. Kotak A terbuka dan terlihat berisi pensil. Kotak B tertutup. Kotak C terbuka tetapi kosong saat diamati. Laporan akan membedakan isi yang terlihat, keadaan kosong yang terlihat, dan isi yang belum dapat dipastikan karena tertutup.
+## 49. Sedang — ID 70036
 
-Kalimat yang tepat untuk kotak B ialah ...
+Di meja pengamatan ada kotak A, B, dan C. A terbuka dan berisi empat pensil; B tertutup; C terbuka dan kosong. Di depan guru, C kemudian diisi dua pensil dari A. B tidak dibuka. Kelompok hendak menulis keadaan sebelum dan sesudah pemindahan.
 
-A. Kotak B pasti berisi pensil seperti A.
-B. Kotak B pasti kosong.
-C. Kotak B tertutup sehingga isinya belum diamati.
-D. Kotak B tidak ada di meja.
+Berapa pensil terlihat dalam kotak A dan C sesudah pemindahan?
 
-**Kunci: C.** Laporan menyatakan keadaan penutup dan batas penglihatan, bukan menebak isi.
+- **A.** A empat, C dua
+- **B.** A dua, C empat
+- **C.** A dua, C dua
+- **D.** A kosong, C empat
 
-## 50. Sedang
+**Kunci: C.** Dua dari empat pensil A dipindah ke C; keduanya kemudian berisi dua.
 
-Pada pengamatan meja karya, tiga kotak diberi label A, B, dan C. Kotak A terbuka dan terlihat berisi pensil. Kotak B tertutup. Kotak C terbuka tetapi kosong saat diamati. Laporan akan membedakan isi yang terlihat, keadaan kosong yang terlihat, dan isi yang belum dapat dipastikan karena tertutup.
+## 50. Sedang — ID 70038
 
-Mengapa A dan C dapat dilaporkan berbeda?
+Di meja pengamatan ada kotak A, B, dan C. A terbuka dan berisi empat pensil; B tertutup; C terbuka dan kosong. Di depan guru, C kemudian diisi dua pensil dari A. B tidak dibuka. Kelompok hendak menulis keadaan sebelum dan sesudah pemindahan.
 
-A. A terlihat berisi pensil, C terlihat kosong
-B. keduanya tertutup
-C. huruf label menentukan semua isi
-D. C pasti lebih berat daripada A
+Kalimat yang sesuai laporan kotak B adalah ... .
 
-**Kunci: A.** Perbedaan didasarkan pada isi yang dapat dilihat.
+- **A.** B tetap tertutup, sehingga isi belum diketahui.
+- **B.** B kosong karena tidak terlihat pensil.
+- **C.** B berisi dua pensil karena A dan C sama-sama dua.
+- **D.** B hanya mungkin berisi empat pensil seperti A sebelum dipindah.
 
-## 51. Sedang
+**Kunci: A.** Tidak melihat isi wadah tertutup bukan bukti bahwa wadah kosong atau berisi jumlah tertentu.
 
-Draf laporan berbunyi, “Kami melihat kotak di samping meja. Benda itu berwarna hijau dan memiliki dua pegangan.” Di lokasi terdapat kotak hijau dan meja cokelat. Penulis ingin memperjelas rujukan agar pembaca mengetahui benda mana yang mempunyai ciri tersebut tanpa harus menebak.
+## 51. Sedang — ID 70040
 
-Kata benda itu pada draf paling tepat diperjelas menjadi ...
+Catatan asli: kotak hijau berpegangan dua terletak di samping meja cokelat; di atas meja ada kotak merah berpegangan satu. Draf: “Kami melihat kotak di samping meja. Ada kotak lain di atasnya. Benda itu mempunyai pegangan.” Penulis hendak menghilangkan rujukan yang membingungkan.
 
-A. lokasi tersebut
-B. meja tersebut
-C. semua benda itu
-D. kotak tersebut
+Pada draf, frasa “di atasnya” paling tepat diganti dengan ... .
 
-**Kunci: D.** Ciri hijau dan dua pegangan dimaksudkan untuk kotak pada catatan.
+- **A.** di atas kotak hijau
+- **B.** di atas pegangan
+- **C.** di atas kotak merah
+- **D.** di atas meja cokelat
 
-## 52. Sedang
+**Kunci: D.** Catatan asli menyatakan bahwa kotak merah berada di atas meja.
 
-Draf laporan berbunyi, “Kami melihat kotak di samping meja. Benda itu berwarna hijau dan memiliki dua pegangan.” Di lokasi terdapat kotak hijau dan meja cokelat. Penulis ingin memperjelas rujukan agar pembaca mengetahui benda mana yang mempunyai ciri tersebut tanpa harus menebak.
+## 52. Sedang — ID 70042
 
-Kalimat revisi yang paling jelas ialah ...
+Catatan asli: kotak hijau berpegangan dua terletak di samping meja cokelat; di atas meja ada kotak merah berpegangan satu. Draf: “Kami melihat kotak di samping meja. Ada kotak lain di atasnya. Benda itu mempunyai pegangan.” Penulis hendak menghilangkan rujukan yang membingungkan.
 
-A. Benda itu di dekat benda lain mempunyai ciri itu.
-B. Meja dan kotak pasti sama karena berdekatan.
-C. Semuanya hijau karena satu benda hijau.
-D. Kotak di samping meja berwarna hijau dan memiliki dua pegangan.
+Kalimat yang tepat untuk kotak hijau ialah ... .
 
-**Kunci: D.** Kalimat pertama menyebut objek serta cirinya tanpa rujukan yang kabur.
+- **A.** Kotak hijau di atas meja mempunyai satu pegangan.
+- **B.** Kotak hijau dan meja mempunyai dua pegangan masing-masing.
+- **C.** Kotak merah di samping meja memiliki dua pegangan.
+- **D.** Kotak hijau di samping meja mempunyai dua pegangan.
 
-## 53. Sedang
+**Kunci: D.** Catatan menyebut warna, letak, dan jumlah pegangan kotak hijau.
 
-Catatan rak memuat tiga temuan: lapisan atas berisi buku cerita, lapisan bawah berisi buku pengetahuan, dan satu kotak kartu berada di samping rak. Penulis menambahkan kalimat “Rak ini sangat membosankan bagi semua orang.” Tujuan laporan ialah menggambarkan susunan benda yang terlihat.
+## 53. Sedang — ID 70044
 
-Kalimat mana paling sesuai sebagai hasil pengamatan?
+Catatan rak pada Jumat: bagian atas 8 buku cerita, bagian tengah 6 buku pengetahuan, bagian bawah 4 buku cerita; kotak kartu di samping rak. Sebelum pulang, dua buku cerita dari bagian bawah dipindah ke atas, satu buku pengetahuan dipinjam. Draf berjudul “Rak Penuh Buku Pengetahuan”.
 
-A. Susunan ini paling buruk di seluruh kota.
-B. Semua pembaca pasti tidak menyukai kartu.
-C. Rak itu membosankan bagi semua orang.
-D. Buku cerita berada di lapisan atas dan buku pengetahuan di bawah.
+Sebelum pemindahan dan peminjaman, jumlah buku cerita adalah ... .
 
-**Kunci: D.** Kalimat pertama menggambarkan letak benda yang dicatat.
+- **A.** 8
+- **B.** 4
+- **C.** 18
+- **D.** 12
 
-## 54. Sedang
+**Kunci: D.** Bagian atas 8 dan bawah 4 adalah buku cerita, sehingga jumlah 12.
 
-Catatan rak memuat tiga temuan: lapisan atas berisi buku cerita, lapisan bawah berisi buku pengetahuan, dan satu kotak kartu berada di samping rak. Penulis menambahkan kalimat “Rak ini sangat membosankan bagi semua orang.” Tujuan laporan ialah menggambarkan susunan benda yang terlihat.
+## 54. Sedang — ID 70046
 
-Keterangan kotak kartu sebaiknya ditulis ...
+Catatan rak pada Jumat: bagian atas 8 buku cerita, bagian tengah 6 buku pengetahuan, bagian bawah 4 buku cerita; kotak kartu di samping rak. Sebelum pulang, dua buku cerita dari bagian bawah dipindah ke atas, satu buku pengetahuan dipinjam. Draf berjudul “Rak Penuh Buku Pengetahuan”.
 
-A. pasti milik pembaca terakhir
-B. lebih mahal daripada seluruh buku
-C. berada di samping rak
-D. berada di lapisan atas meskipun catatan menyebut samping
+Judul pengganti yang sesuai objek laporan adalah ... .
 
-**Kunci: C.** Hanya letaknya yang disebut dalam catatan.
+- **A.** Seluruh Buku Pengetahuan di Sekolah
+- **B.** Harga Buku Cerita yang Dipinjam
+- **C.** Susunan Buku dan Kotak Kartu pada Rak
+- **D.** Rak yang Hanya Berisi Kotak Kartu
 
-## 55. Sedang
+**Kunci: C.** Judul mencakup dua jenis buku dan kotak di samping rak.
 
-Catatan waktu kegiatan terdiri atas tiga bagian. Pengamatan dimulai pukul delapan, pencatatan selesai pukul delapan lewat dua puluh menit, dan pembahasan hasil berlangsung sesudah pencatatan selesai. Penulis menyiapkan laporan yang membedakan waktu mengamati dari kegiatan membahas hasil.
+## 55. Sedang — ID 70048
 
-Berapa lama dari mulai hingga pencatatan selesai?
+Kelompok mulai mengamati bahan kerajinan pukul 08.00. Pukul 08.12 mereka selesai menghitung bahan; pukul 08.20 selesai menulis catatan. Pembahasan dimulai pukul 08.25. Tidak ada catatan waktu selesai pembahasan. Draf harus membedakan waktu hitung, tulis, dan bahas.
 
-A. dua jam
-B. delapan jam
-C. dua puluh menit
-D. waktunya tidak dapat diketahui
+Berapa lama kegiatan menghitung bahan dari awal pengamatan hingga selesai?
 
-**Kunci: C.** Pukul delapan sampai delapan lewat dua puluh menit berjarak dua puluh menit.
+- **A.** 8 menit
+- **B.** 20 menit
+- **C.** 12 menit
+- **D.** 25 menit
 
-## 56. Sedang
+**Kunci: C.** Awal 08.00, selesai menghitung 08.12; selisih 12 menit.
 
-Catatan waktu kegiatan terdiri atas tiga bagian. Pengamatan dimulai pukul delapan, pencatatan selesai pukul delapan lewat dua puluh menit, dan pembahasan hasil berlangsung sesudah pencatatan selesai. Penulis menyiapkan laporan yang membedakan waktu mengamati dari kegiatan membahas hasil.
+## 56. Sedang — ID 70050
 
-Kegiatan yang dilakukan sesudah pencatatan selesai ialah ...
+Kelompok mulai mengamati bahan kerajinan pukul 08.00. Pukul 08.12 mereka selesai menghitung bahan; pukul 08.20 selesai menulis catatan. Pembahasan dimulai pukul 08.25. Tidak ada catatan waktu selesai pembahasan. Draf harus membedakan waktu hitung, tulis, dan bahas.
 
-A. pembahasan hasil
-B. mengubah pukul delapan menjadi malam
-C. mulai pengamatan pertama
-D. membuang semua catatan
+Kegiatan setelah pencatatan selesai adalah ... .
 
-**Kunci: A.** Urutan terakhir yang disebut ialah pembahasan hasil.
+- **A.** pembahasan
+- **B.** memulai hitungan
+- **C.** menyalin catatan awal dari awal lagi
+- **D.** mengganti semua data
 
-## 57. Sedang
+**Kunci: A.** Pembahasan mulai pukul 08.25 sesudah penulisan catatan.
 
-Kelompok mengamati dua lokasi tanaman pada waktu berbeda. Tanaman dekat jendela diperiksa pagi, sedangkan tanaman di sudut kelas diperiksa siang. Perbedaan daun dicatat, tetapi laporan belum dapat memisahkan pengaruh lokasi dari perbedaan waktu pemeriksaan. Keduanya perlu disebut saat hasil dibandingkan.
+## 57. Sedang — ID 70052
 
-Dua hal yang berbeda dalam pengamatan ialah ...
+Pada Senin pagi, kelompok mencatat warna daun contoh P di dekat jendela sebagai hijau muda. Contoh Q di sudut kelas dicatat hijau tua pada siang hari. Selasa pagi, kedua contoh diperiksa pada tempat masing-masing dan dicatat dengan warna yang sama seperti Senin. Tidak ada data penyebab perbedaan warna.
 
-A. lokasi dan waktu pemeriksaan
-B. hanya nama pengamat
-C. jumlah halaman laporan saja
-D. hanya warna penggaris
+Contoh daun Q diperiksa pada Senin di ... .
 
-**Kunci: A.** Catatan menjelaskan perbedaan tempat dan waktu.
+- **A.** sudut kelas pada siang hari
+- **B.** dekat jendela pada pagi hari
+- **C.** sudut kelas pada pagi hari
+- **D.** dekat jendela pada siang hari
 
-## 58. Sedang
+**Kunci: A.** Catatan Senin menyebut Q di sudut kelas pada siang hari.
 
-Kelompok mengamati dua lokasi tanaman pada waktu berbeda. Tanaman dekat jendela diperiksa pagi, sedangkan tanaman di sudut kelas diperiksa siang. Perbedaan daun dicatat, tetapi laporan belum dapat memisahkan pengaruh lokasi dari perbedaan waktu pemeriksaan. Keduanya perlu disebut saat hasil dibandingkan.
+## 58. Sedang — ID 70054
 
-Kalimat hasil yang sesuai ialah ...
+Pada Senin pagi, kelompok mencatat warna daun contoh P di dekat jendela sebagai hijau muda. Contoh Q di sudut kelas dicatat hijau tua pada siang hari. Selasa pagi, kedua contoh diperiksa pada tempat masing-masing dan dicatat dengan warna yang sama seperti Senin. Tidak ada data penyebab perbedaan warna.
 
-A. Tanaman di sudut tidak pernah diperiksa.
-B. Tanaman dekat jendela diamati pagi, tanaman di sudut kelas diamati siang, dan perbedaan daun dicatat.
-C. Waktu pemeriksaan kedua tanaman pasti sama.
-D. Semua perbedaan daun pasti hanya disebabkan lokasi.
+Pada Selasa pagi, bagaimana warna kedua contoh daun?
 
-**Kunci: B.** Kalimat pertama mengikuti keadaan pengamatan yang dilakukan.
+- **A.** P hijau tua dan Q hijau muda
+- **B.** P hijau muda dan Q hijau tua
+- **C.** keduanya hijau muda
+- **D.** keduanya hijau tua
 
-## 59. Sedang
+**Kunci: B.** Catatan Selasa menyebut warna keduanya tetap sama seperti catatan masing-masing pada Senin.
 
-Laporan meja percobaan harus memuat tujuan, cara, dan hasil. Catatan yang tersedia menyebut pengamat ingin mengetahui keadaan permukaan tiga batu. Batu dilihat dan diraba ringan dengan arahan guru. Dua batu terasa halus dan satu kasar. Penulis belum meneliti asal batu atau kekerasannya dengan alat khusus.
+## 59. Sedang — ID 70056
 
-Tujuan pengamatan yang disebut ialah ...
+Kelompok mengamati permukaan empat batu yang disediakan guru. Batu A dan B tampak halus; C dan D tampak kasar. Dengan arahan guru, mereka menyentuh ringan B dan C: B terasa halus, C kasar. A dan D belum diraba. Pengamatan bertujuan membandingkan hasil melihat dan meraba, bukan menentukan asal atau kekerasan batu.
 
-A. menentukan asal semua batu di kota
-B. mencari batu paling mahal
-C. mengukur kekerasan seluruh batu dengan alat
-D. mengetahui keadaan permukaan tiga batu
+Batu mana saja yang disentuh ringan sesuai arahan guru?
 
-**Kunci: D.** Tujuan berkaitan dengan permukaan tiga batu yang diamati.
+- **A.** A dan D
+- **B.** A dan B
+- **C.** C dan D
+- **D.** B dan C
 
-## 60. Sedang
+**Kunci: D.** Kelompok hanya meraba B dan C dalam pengamatan tersebut.
 
-Laporan meja percobaan harus memuat tujuan, cara, dan hasil. Catatan yang tersedia menyebut pengamat ingin mengetahui keadaan permukaan tiga batu. Batu dilihat dan diraba ringan dengan arahan guru. Dua batu terasa halus dan satu kasar. Penulis belum meneliti asal batu atau kekerasannya dengan alat khusus.
+## 60. Sedang — ID 70058
 
-Kalimat cara pengamatan yang sesuai ialah ...
+Kelompok mengamati permukaan empat batu yang disediakan guru. Batu A dan B tampak halus; C dan D tampak kasar. Dengan arahan guru, mereka menyentuh ringan B dan C: B terasa halus, C kasar. A dan D belum diraba. Pengamatan bertujuan membandingkan hasil melihat dan meraba, bukan menentukan asal atau kekerasan batu.
 
-A. Batu diuji kekerasannya memakai alat khusus.
-B. Batu dilihat dan diraba ringan dengan arahan guru.
-C. Semua batu dibelah sendiri oleh murid.
-D. Asal batu ditentukan dari tebakan warna.
+Apa tujuan pengamatan yang disebut?
 
-**Kunci: B.** Catatan menyebut dua cara pemeriksaan sederhana dengan arahan guru.
+- **A.** menentukan batu yang paling keras
+- **B.** membandingkan hasil melihat dan meraba permukaan batu
+- **C.** mengetahui tempat asal semua batu
+- **D.** memperkirakan harga batu
 
-## 61. Sulit
+**Kunci: B.** Pengamatan berfokus pada permukaan menurut dua cara, bukan asal, harga, atau kekerasan.
 
-Kecambah di pot A diukur pada Senin dan Rabu dengan penggaris yang sama. Tingginya empat sentimeter pada Senin dan enam sentimeter pada Rabu. Pengamat belum mengukur pot lain. Catatan akan dipakai untuk menyusun laporan tentang perubahan kecambah A dalam rentang pengamatan tersebut.
+## 61. Sulit — ID 70060
 
-Penutup laporan yang paling cermat ialah ...
+Pada Senin, tinggi batang tanaman A tercatat 4 cm dan B 5 cm. Rabu, penggaris yang sama menunjukkan A 6 cm dan B 6 cm. Kelompok Rara akan menulis laporan perubahan tinggi kedua tanaman pada dua hari pengamatan. Mereka tidak mencatat tinggi pada Selasa.
 
-A. Kecambah A bertambah tinggi dalam dua pengukuran ini; perubahan pot lain belum diperiksa.
-B. Perubahan harian pasti selalu dua sentimeter di semua pot.
-C. Semua kecambah bertambah sama karena alatnya sama.
-D. Penggaris yang sama membuktikan kecambah A tumbuh paling cepat.
+Rara menutup laporan dengan kalimat “A tumbuh 1 cm setiap hari, sehingga pada Selasa pasti tingginya 5 cm.” Revisi paling tepat ialah ... .
 
-**Kunci: A.** Penutup dibatasi objek serta waktu pengukuran dan tidak mengisi data pot lain dengan dugaan.
+- **A.** A bertambah 2 cm dan B 1 cm dari Senin ke Rabu; tinggi pada Selasa dan perubahan per hari belum diketahui.
+- **B.** A dan B masing-masing bertambah 2 cm dalam dua hari, sehingga ukuran Selasa pasti sama.
+- **C.** A hanya bertambah pada Selasa, sedangkan pada Rabu tidak berubah.
+- **D.** A pasti tumbuh lebih cepat daripada B setiap hari karena selisih dua pengukuran.
 
-## 62. Sulit
+**Kunci: A.** Selisih dua ukuran saja tidak menentukan ukuran pada hari di antaranya. A bertambah 2 cm dan B 1 cm dalam rentang pengamatan.
 
-Rak kelas diperiksa sesudah kegiatan membaca. Ada delapan belas buku cerita dan dua belas buku pengetahuan. Kedua kelompok buku dihitung terpisah dan setiap buku hanya dihitung sekali. Kondisi sampul belum dicatat karena pemeriksaan kali ini berfokus pada jumlah dan jenis buku.
+## 62. Sulit — ID 70062
 
-Draf menulis “Tiga puluh buku tersedia dengan sampul sempurna.” Bagian yang perlu diperbaiki ialah ...
+Selepas kegiatan membaca Jumat, Niko memeriksa rak kecil. Rak atas berisi 10 buku cerita, rak bawah berisi 8 buku cerita dan 12 buku pengetahuan. Saat dihitung, 3 buku cerita berada di meja pengembalian, bukan di rak. Catatan ini dipakai untuk laporan jumlah buku yang berada di rak.
 
-A. hapus rincian jenis agar klaim sampul menjadi benar
-B. ubah tiga puluh menjadi delapan belas tanpa memeriksa
-C. tetapkan semua buku rusak karena sampul belum dicatat
-D. hapus klaim sampul sempurna atau periksa kondisi sampul sebelum menambahkannya
+Tiga buku di meja kemudian dimasukkan ke rak atas. Dua buku cerita dari rak bawah dipinjam. Jika laporan diperbarui, berapa buku cerita dan total buku yang berada di rak?
 
-**Kunci: D.** Jumlah didukung data, sedangkan kondisi sampul belum diamati.
+- **A.** 21 cerita, 33 buku seluruhnya
+- **B.** 16 cerita, 28 buku seluruhnya
+- **C.** 19 cerita, 33 buku seluruhnya
+- **D.** 19 cerita, 31 buku seluruhnya
 
-## 63. Sulit
+**Kunci: D.** Cerita awal 18, ditambah 3, dikurangi 2 menjadi 19. Buku pengetahuan tetap 12, total 31.
 
-Di depan sekolah, kelompok mencatat kendaraan yang melewati satu titik selama sepuluh menit. Enam sepeda dan empat sepeda motor tercatat. Pengamatan tidak mencakup kendaraan sebelum atau sesudah waktu itu. Nama pengendara tidak dicatat karena tujuan kegiatan ialah mengenali jenis serta jumlah kendaraan yang lewat selama rentang tersebut.
+## 63. Sulit — ID 70064
 
-Mengapa laporan tidak boleh langsung menyebut jumlah kendaraan sehari penuh?
+Dua murid dari tempat pengamatan yang aman mencatat kendaraan di depan sekolah pukul 07.00–07.10. Lima menit pertama: 4 sepeda dan 3 sepeda motor. Lima menit kedua: 2 sepeda dan 5 sepeda motor. Satu sepeda melintas sesaat setelah 07.10, tidak termasuk hitungan.
 
-A. pengamatan di satu titik tidak dapat menghasilkan informasi apa pun
-B. sepeda dan sepeda motor selalu berjumlah sama
-C. data hanya mencakup sepuluh menit dan belum memuat waktu lain
-D. nama pengendara tidak dicatat sehingga semua angka harus dibuang
+Draf menulis “Pada sepuluh menit pengamatan, sepeda lebih banyak daripada motor karena ada sepeda yang melintas sesudah 07.10.” Perbaikan paling cermat ialah ... .
 
-**Kunci: C.** Data tetap berguna, tetapi cakupannya tidak otomatis mewakili seluruh hari.
+- **A.** Tercatat tujuh sepeda dan delapan motor; semua yang lewat setelah pengamatan harus dihitung.
+- **B.** Tercatat empat belas sepeda dan motor masing-masing pada lima menit pertama.
+- **C.** Tercatat enam sepeda dan delapan motor dalam sepuluh menit; sepeda sesudah 07.10 tidak termasuk.
+- **D.** Tercatat enam sepeda dan lima motor karena lima menit kedua saja cukup mewakili seluruh rentang.
 
-## 64. Sulit
+**Kunci: C.** Sepeda 4 + 2 = 6, motor 3 + 5 = 8; sepeda setelah pengamatan tidak termasuk.
 
-Pengamat memeriksa enam pot di teras. Dua pot memiliki tanah tampak kering, sedangkan empat pot tampak lembap. Catatan dibuat berdasarkan keadaan saat dilihat pagi itu, tanpa memeriksa jadwal penyiraman sebelumnya. Draf laporan perlu memisahkan hasil pengamatan dari dugaan tentang penyebabnya.
+## 64. Sulit — ID 70066
 
-Draf berisi dua kalimat: “Dua pot kering. Petugas pasti lalai.” Revisi yang paling tepat ialah ...
+Pagi itu Sari memeriksa enam pot di teras. Tanah pada pot A dan B tampak kering, sedangkan C, D, E, dan F tampak lembap. Sore harinya A tampak lembap, B tetap kering; empat pot lain belum diperiksa ulang. Sari tidak menyaksikan kegiatan apa pun di teras pada siang hari.
 
-A. ganti semua pot menjadi kering agar penutup lebih tegas
-B. tulis bahwa empat pot lembap pasti baru disiram
-C. tambahkan waktu dan jumlah pot yang diperiksa, lalu hilangkan tuduhan yang belum didukung
-D. pertahankan tuduhan dan hapus hasil pengamatan
+Apa rentang jumlah pot yang mungkin tampak lembap pada sore hari berdasarkan catatan saja?
 
-**Kunci: C.** Laporan perlu menjelaskan hasil serta batasnya, bukan memastikan tindakan orang tanpa catatan.
+- **A.** 0 sampai 4 pot
+- **B.** 2 sampai 6 pot
+- **C.** 1 sampai 5 pot
+- **D.** tepat 4 pot
 
-## 65. Sulit
+**Kunci: C.** A diketahui lembap, B kering, dan empat pot tidak diperiksa. Jumlah lembap bisa 1 jika tidak ada tambahan, hingga 5 jika keempatnya lembap.
 
-Dua wadah berlabel A dan B diperiksa pada waktu yang sama. Label A menunjukkan isi dua ratus mililiter dan label B dua ratus lima puluh mililiter. Pengamat menyalin angka dari label, bukan mengukur ulang isi dengan alat ukur. Cara memperoleh informasi itu akan disebutkan dalam laporan.
+## 65. Sulit — ID 70068
 
-Draf menulis “Kami mengukur ulang dan memastikan isi tepat seperti label.” Apa masalah utamanya?
+Di meja terdapat wadah A dengan label 200 mL dan wadah B berlabel 250 mL. Guru mengukur isi wadah A dan mencatat 190 mL. Wadah B belum diukur. Laporan kelompok akan menampilkan informasi label dan hasil ukur pada kolom terpisah.
 
-A. label tidak dapat dipakai sebagai sumber informasi apa pun
-B. angka A dan B pasti harus dibalik
-C. satuan mililiter harus diganti menjadi sentimeter
-D. draf mengaku melakukan cara pemeriksaan yang tidak dilakukan
+Draf menghitung isi nyata kedua wadah 440 mL dengan menjumlahkan 190 mL dan 250 mL. Apa perbaikan yang diperlukan?
 
-**Kunci: D.** Laporan dapat menyebut data label, tetapi tidak boleh mengarang pengukuran ulang.
+- **A.** Total isi nyata 450 mL karena kedua label lebih terpercaya dari hasil ukur.
+- **B.** Jumlah 440 mL sudah merupakan total hasil ukur karena keduanya memakai mL.
+- **C.** Isi B pasti 10 mL kurang dari label sehingga total 430 mL.
+- **D.** Tulis angka ukur A dan angka label B terpisah; ukur B dahulu untuk mengetahui jumlah isi berdasarkan pengukuran.
 
-## 66. Sulit
+**Kunci: D.** 250 mL masih angka label, bukan hasil ukur. Untuk menjumlahkan isi nyata berdasarkan pengukuran, B perlu diperiksa juga.
 
-Kelompok mengamati antrean tempat cuci tangan pada istirahat pertama. Murid datang, menunggu giliran, memakai keran, lalu meninggalkan tempat. Catatan tidak memuat lamanya setiap murid memakai keran. Laporan akan menjelaskan urutan kegiatan yang terlihat, bukan menentukan murid mana paling lama menunggu.
+## 66. Sulit — ID 70070
 
-Simpulan “Murid terakhir pasti menunggu paling lama” belum didukung karena ...
+Selama istirahat, rombongan kecil mengamati tempat cuci tangan. Pada 09.15, Ari datang; pukul 09.17 ia mulai mencuci tangan. Pada 09.16, Bela datang dan mulai mencuci tangan pukul 09.19. Keduanya meninggalkan tempat setelah selesai. Waktu selesai tidak dicatat.
 
-A. semua murid pasti datang bersamaan
-B. urutan antrean sudah pasti tidak dapat diamati
-C. catatan belum memuat durasi menunggu atau waktu kedatangan tiap murid
-D. catatan urutan otomatis memuat seluruh durasi
+Kesimpulan “Bela berada di tempat cuci tangan lebih lama daripada Ari” belum dapat dipastikan. Data tambahan yang paling tepat ialah ... .
 
-**Kunci: C.** Posisi terakhir saja belum menentukan lama tunggu tanpa data waktu.
+- **A.** waktu tiba Ari saja
+- **B.** jumlah murid di kelas Bela
+- **C.** waktu masing-masing meninggalkan tempat
+- **D.** waktu mulai mencuci Bela saja
 
-## 67. Sulit
+**Kunci: C.** Durasi berada di tempat mencakup waktu menunggu dan mencuci sampai pergi. Waktu pergi keduanya belum dicatat.
 
-Pada pemeriksaan halaman, pengamat melihat tiga bangku berada di bawah atap dan dua bangku di tempat terbuka. Saat diperiksa, semua bangku beratap kering dan dua bangku terbuka basah. Catatan dibuat setelah hujan pagi. Pengamatan hanya dilakukan satu kali pada lima bangku tersebut.
+## 67. Sulit — ID 70072
 
-Penutup yang paling sesuai bukti ialah ...
+Setelah hujan Jumat, tiga bangku beratap tampak kering, sementara dari tiga bangku terbuka, dua basah dan satu kering. Senin, kelompok mengamati ulang hanya tiga bangku terbuka itu: semuanya kering. Kelompok tidak memiliki catatan cuaca antara kedua pemeriksaan.
 
-A. Atap pasti menjamin semua bangku selalu kering dalam segala keadaan.
-B. Hasil satu kali sudah mewakili seluruh bangku sepanjang tahun.
-C. Dua bangku terbuka tidak pernah bisa kering.
-D. Pada pengamatan ini, keadaan bangku berbeda menurut letaknya; pola pada hujan lain belum diperiksa.
+Pilih penutup yang menggabungkan data dua hari tanpa mengisi keadaan yang belum diperiksa.
 
-**Kunci: D.** Penutup mempertahankan perbedaan yang terlihat tanpa memperluasnya ke semua waktu.
+- **A.** Jumat tiga bangku kering dan tiga basah; Senin semua bangku terbukti kering.
+- **B.** Jumat dua bangku beratap basah; Senin atap memastikan seluruh bangku kering.
+- **C.** Jumat semua bangku terbuka basah; pada Senin hanya satu terbuka yang kering.
+- **D.** Jumat empat bangku kering dan dua basah; Senin tiga bangku terbuka kering, sedangkan bangku beratap belum diperiksa ulang.
 
-## 68. Sulit
+**Kunci: D.** Kondisi Jumat lengkap untuk enam bangku. Pada Senin diketahui hanya kondisi tiga bangku terbuka.
 
-Lembar pengamatan kegiatan baca memuat tiga bagian: waktu dan tempat, kegiatan yang terlihat, serta ringkasan hasil. Pada pukul sembilan di ruang kelas, murid membaca sendiri selama kegiatan tenang. Sesudahnya beberapa murid berbagi isi bacaan. Catatan tidak menilai apakah setiap murid menyukai buku yang dibaca.
+## 68. Sulit — ID 70074
 
-Draf menulis “Semua murid senang karena mereka membaca.” Perbaikan yang tepat ialah ...
+Catatan kelas: pukul 09.00–09.10 membaca sendiri, 09.10–09.20 berbagi ringkasan berpasangan, 09.20–09.25 merapikan buku. Dua murid belum sempat berbagi ringkasan karena berbincang dengan guru. Tidak dilakukan pemungutan suara mengenai kegiatan favorit.
 
-A. laporkan kegiatan yang terlihat dan jangan memastikan perasaan semua murid tanpa data
-B. tetapkan semua murid membaca buku yang sama
-C. hapus kegiatan membaca karena perasaan belum dicatat
-D. ganti senang menjadi pasti bosan
+Pada hari berikutnya direncanakan membaca dan berbagi masing-masing 5 menit lebih lama, sedangkan merapikan tetap 5 menit. Jika mulai 09.00, kalimat jadwal yang tepat dan tidak mengaku sebagai laporan kejadian adalah ... .
 
-**Kunci: A.** Kegiatan dapat diamati, sedangkan perasaan seluruh murid tidak diperiksa dalam catatan.
+- **A.** Rencana berikut: membaca sampai 09.15, berbagi sampai 09.30, merapikan sampai 09.35.
+- **B.** Hari berikut pasti selesai pukul 09.25 karena jadwal lama selalu sama.
+- **C.** Rencana berikut: membaca sampai 09.10, berbagi sampai 09.25, merapikan sampai 09.35.
+- **D.** Pengamatan hari ini membuktikan membaca dan berbagi masing-masing 15 menit.
 
-## 69. Sulit
+**Kunci: A.** Durasi rencana 15 + 15 + 5 = 35 menit. Karena belum terjadi, kalimat harus menyatakan rencana, bukan hasil.
 
-Dua pengamat mencatat satu taman. Pengamat pertama menulis jumlah pot, sedangkan pengamat kedua menggambar letak jalan. Keduanya bekerja pada pagi yang sama. Laporan gabungan perlu menyebut sumber setiap bagian sehingga jumlah benda tidak disamakan dengan gambaran letaknya. Data tinggi tanaman belum dikumpulkan oleh keduanya.
+## 69. Sulit — ID 70076
 
-Kesimpulan “Karena dua pengamat bekerja, semua ciri taman sudah diketahui” keliru karena ...
+Mira menggambar denah taman dan menandai pot P di dekat pagar. Dari daftar petugas, Joko mencatat taman memiliki 12 pot. Ketika mereka memeriksa bagian dekat pagar, terlihat tiga pot. Daftar tersebut dibuat sehari sebelumnya; seluruh taman belum dihitung ulang.
 
-A. dua peran mencakup data tertentu dan belum mencakup tinggi tanaman
-B. satu taman tidak pernah boleh diamati dua orang
-C. dua catatan pada waktu sama selalu saling membatalkan
-D. gambar jalan otomatis tidak dapat dipakai
+Jika satu pot dari bagian lain kemudian dipindahkan ke dekat pagar, apa yang dapat dipastikan dari data hari ini sesudah pemindahan?
 
-**Kunci: A.** Banyak pengamat tidak otomatis membuat semua jenis data tersedia.
+- **A.** empat pot dekat pagar; jumlah seluruh taman hari ini tetap belum diketahui
+- **B.** seluruh taman sekarang memiliki 13 pot karena satu dipindahkan
+- **C.** sembilan pot pasti tidak dekat pagar karena daftar kemarin berjumlah 12
+- **D.** jumlah pot dekat pagar tetap tiga karena yang dipindahkan berasal dari taman yang sama
 
-## 70. Sulit
+**Kunci: A.** Pemindahan menambah hitungan dekat pagar 3 + 1, tetapi tidak membuktikan jumlah keseluruhan sekarang sama dengan daftar kemarin.
 
-Pada pengamatan meja karya, tiga kotak diberi label A, B, dan C. Kotak A terbuka dan terlihat berisi pensil. Kotak B tertutup. Kotak C terbuka tetapi kosong saat diamati. Laporan akan membedakan isi yang terlihat, keadaan kosong yang terlihat, dan isi yang belum dapat dipastikan karena tertutup.
+## 70. Sulit — ID 70078
 
-Ringkasan yang mempertahankan ketiga keadaan ialah ...
+Di meja pengamatan ada kotak A, B, dan C. A terbuka dan berisi empat pensil; B tertutup; C terbuka dan kosong. Di depan guru, C kemudian diisi dua pensil dari A. B tidak dibuka. Kelompok hendak menulis keadaan sebelum dan sesudah pemindahan.
 
-A. A tampak berisi pensil, C tampak kosong, isi B belum dipastikan karena tertutup.
-B. A dan B berisi pensil, C belum dilihat.
-C. Isi seluruh kotak sama karena berada pada meja yang sama.
-D. Semua kotak kosong karena satu kotak tampak kosong.
+Penulis menyatakan “Jumlah pensil di meja bertambah dua, karena C kini berisi dua.” Apa koreksi berdasarkan pengamatan?
 
-**Kunci: A.** Ringkasan pertama tidak mencampur kosong yang terlihat dengan isi yang belum diketahui.
+- **A.** Jumlah di A dan C tetap empat; dua pensil hanya berpindah, sementara isi B tidak diperiksa.
+- **B.** Jumlah di A dan C menjadi enam karena dua pensil baru muncul di C.
+- **C.** Total seluruh kotak pasti menjadi empat karena B dianggap kosong.
+- **D.** Jumlah di A dan C menjadi dua karena isi A berkurang dua.
 
-## 71. Sulit
+**Kunci: A.** Sebelum pemindahan A+C = 4+0, sesudahnya 2+2, sama-sama empat. Total termasuk B belum diketahui.
 
+## 71. Sulit — ID 70080
 
+Pada Jumat pagi, kelompok memotret tujuh pot di taman kelas. Mereka menggunakan gambar berikut sebagai lampiran laporan. Pada Senin pagi mereka melihat lima pot yang sama masih berbunga, satu dari dua pot lainnya sudah berbunga, dan satu belum. Tidak ada pot yang diganti.
 
-![Ilustrasi soal](gambar/tujuh-pot-jumat.png)
+Kalimat perubahan jumlah pot berbunga yang sesuai gambar dan catatan Senin ialah ... .
 
 
-Draf laporan taman terdiri atas tiga bagian yang belum urut. Bagian A menjelaskan bahwa lima dari tujuh pot berbunga saat dilihat. Bagian B mengenalkan taman kelas sebagai objek pengamatan pada Jumat pagi. Bagian C merangkum bahwa sebagian pot sudah berbunga dan dua lainnya belum tampak berbunga pada waktu itu. Penulis ingin menyusun pengantar, hasil, lalu ringkasan.
+![Kartu pengalaman](gambar/tujuh-pot-jumat.png)
 
-Urutan paragraf yang paling sesuai rencana laporan ialah ...
 
-A. B–C–A
-B. C–B–A
-C. A–C–B
-D. B–A–C
 
-**Kunci: D.** Pengantar B memberi konteks, A menyampaikan hasil, kemudian C merangkum hasil itu.
+- **A.** Jumat lima, Senin tujuh; kedua pot lainnya telah berbunga.
+- **B.** Jumat dua, Senin enam; peningkatan empat pot berbunga.
+- **C.** Jumat enam, Senin lima; satu pot tidak berbunga lagi.
+- **D.** Jumat lima, Senin enam; jumlah bertambah satu tanpa pergantian pot.
 
-## 72. Sulit
+**Kunci: D.** Gambar menunjukkan lima pot berbunga. Senin satu tambahan dari dua sisanya, sehingga menjadi enam.
 
+## 72. Sulit — ID 70082
 
+Pada Jumat pagi, kelompok memotret tujuh pot di taman kelas. Mereka menggunakan gambar berikut sebagai lampiran laporan. Pada Senin pagi mereka melihat lima pot yang sama masih berbunga, satu dari dua pot lainnya sudah berbunga, dan satu belum. Tidak ada pot yang diganti.
 
-![Ilustrasi soal](gambar/tujuh-pot-jumat.png)
+Pada Selasa, tepat satu dari enam pot yang berbunga Senin sudah tidak berbunga; pot terakhir mulai berbunga. Jika laporan memuat jumlah serta banyak pot yang berbunga pada ketiga hari, apa isinya?
 
 
-Draf laporan taman terdiri atas tiga bagian yang belum urut. Bagian A menjelaskan bahwa lima dari tujuh pot berbunga saat dilihat. Bagian B mengenalkan taman kelas sebagai objek pengamatan pada Jumat pagi. Bagian C merangkum bahwa sebagian pot sudah berbunga dan dua lainnya belum tampak berbunga pada waktu itu. Penulis ingin menyusun pengantar, hasil, lalu ringkasan.
+![Kartu pengalaman](gambar/tujuh-pot-jumat.png)
 
-Kalimat tambahan yang masih sesuai untuk ringkasan C ialah ...
 
-A. Catatan ini membedakan keadaan pot pada Jumat pagi dan belum menunjukkan kapan dua pot lain akan berbunga.
-B. Dua pot yang belum berbunga pasti tidak akan berbunga selamanya.
-C. Lima pot berbunga membuktikan semua tanaman di luar taman juga berbunga.
-D. Semua pot setiap pagi selalu berbunga.
 
-**Kunci: A.** Tambahan pertama menjaga batas waktu dan tidak memastikan masa depan pot yang belum berbunga.
+- **A.** Selasa enam berbunga; empat atau lima pot dapat berbunga pada ketiga hari.
+- **B.** Selasa enam berbunga; pasti lima pot berbunga pada ketiga hari.
+- **C.** Selasa lima berbunga; empat atau lima pot dapat berbunga pada ketiga hari.
+- **D.** Selasa tujuh berbunga; semua lima pot Jumat pasti tetap berbunga.
 
-## 73. Sulit
+**Kunci: A.** Senin enam berbunga. Satu keluar dan satu masuk membuat enam pada Selasa. Dari lima yang berbunga Jumat dan Senin, bisa satu keluar Selasa atau justru pot tambahan Senin yang keluar; jadi empat atau lima berbunga pada ketiga hari.
 
-Lembar pengamatan dua pohon diberi kode P dan Q. P mempunyai daun lebar, Q mempunyai daun lebih sempit pada contoh daun yang dipilih. Nama jenis pohon belum diperiksa. Penulis harus mempertahankan kode agar ciri dua objek tidak tertukar dan tidak mengisi nama jenis berdasarkan perkiraan.
+## 73. Sulit — ID 70084
 
-Kalimat laporan yang paling sesuai ialah ...
+Dua lembar daun yang telah gugur diberi kode P dan Q. P bertepi rata, panjang 8 cm, lebar 4 cm; Q bertepi bergerigi, panjang 10 cm, lebar 3 cm. Kelompok belum mengenali nama tumbuhan asalnya. Pengukuran dilakukan dengan penggaris.
 
-A. Kode dapat dihapus karena ciri dua pohon selalu sama.
-B. P pasti pohon mangga dan Q pasti pohon kelapa.
-C. Pada daun contoh yang diamati, P berdaun lebar dan Q lebih sempit; nama jenisnya belum dipastikan.
-D. Semua daun Q di segala tempat pasti lebih sempit daripada semua daun P.
+Pilih kalimat laporan yang tepat mengenai perbandingan kedua daun.
 
-**Kunci: C.** Kalimat pertama mempertahankan kode, hasil contoh, serta nama jenis yang belum diperiksa.
+- **A.** P lebih panjang 2 cm, Q lebih lebar 1 cm; keduanya bertepi rata.
+- **B.** Q lebih panjang dan juga lebih lebar, sehingga kedua daun pasti sejenis.
+- **C.** Q lebih panjang 2 cm, P lebih lebar 1 cm; tepi P rata dan Q bergerigi.
+- **D.** P dan Q sama panjang, hanya tepian yang berbeda.
 
-## 74. Sulit
+**Kunci: C.** Selisih panjang 10−8 = 2; selisih lebar 4−3 = 1. Ciri tepian juga harus dipasangkan dengan kode yang tepat.
 
-Lembar pengamatan dua pohon diberi kode P dan Q. P mempunyai daun lebar, Q mempunyai daun lebih sempit pada contoh daun yang dipilih. Nama jenis pohon belum diperiksa. Penulis harus mempertahankan kode agar ciri dua objek tidak tertukar dan tidak mengisi nama jenis berdasarkan perkiraan.
+## 74. Sulit — ID 70086
 
-Draf menukar ciri sehingga tertulis Q berdaun lebar dan P lebih sempit. Perbaikan yang tepat ialah ...
+Dua lembar daun yang telah gugur diberi kode P dan Q. P bertepi rata, panjang 8 cm, lebar 4 cm; Q bertepi bergerigi, panjang 10 cm, lebar 3 cm. Kelompok belum mengenali nama tumbuhan asalnya. Pengukuran dilakukan dengan penggaris.
 
-A. hapus keterangan contoh agar pertukaran tidak terlihat
-B. tetapkan kedua pohon pasti sama jenis
-C. kembalikan ciri ke kode sesuai lembar pengamatan tanpa menambah nama jenis tebakan
-D. ganti kode kedua pohon menjadi nama yang ditebak
+Draf tabel menulis P: tepi rata, 8 × 3 cm; Q: tepi bergerigi, 10 × 4 cm. Di bawahnya tertulis kedua daun pasti berasal dari jenis berbeda. Paket revisi yang tepat ialah ... .
 
-**Kunci: C.** Koreksi memperbaiki hubungan objek dan ciri tanpa mengarang informasi tambahan.
+- **A.** Tukar panjang serta lebar, tetapi pertahankan kepastian tentang jenis tumbuhan.
+- **B.** Tukar kode P dan Q tanpa mengubah ukuran, lalu hapus kepastian tentang jenis tumbuhan.
+- **C.** Tukar hanya lebar pada tabel, pertahankan panjang dan tepi, lalu hapus kepastian tentang jenis tumbuhan.
+- **D.** Ubah kedua lebar menjadi 4 cm karena hanya panjang yang terbukti berbeda, lalu pertahankan kepastian tentang jenis.
 
-## 75. Sulit
+**Kunci: C.** Tepi dan panjang sudah benar. Lebar P seharusnya 4 cm, Q 3 cm. Identitas tumbuhan belum diperiksa, sehingga perbedaan jenis belum dapat dipastikan.
 
-Pengamatan ruang baca menghasilkan catatan dua rak dan dua puluh buku. Rak dihitung sebagai tempat penyimpanan, buku sebagai bahan bacaan. Penulis diminta menyajikan hasil menurut jenis benda, bukan menjumlahkannya lalu menyebut semua sebagai buku. Lokasi pengamatan hanya ruang baca kecil, bukan seluruh perpustakaan.
+## 75. Sulit — ID 70088
 
-Draf menyatakan “Ruang baca berisi dua puluh dua buku.” Apa koreksi yang tepat?
+Pada awal pemeriksaan, ruang baca kecil memiliki rak R dan S. R berisi 8 buku, S berisi 12. Lima buku dipindahkan dari S ke R agar lebih mudah dijangkau. Kemudian dua buku baru diletakkan di S. Kelompok mencatat jumlah per rak sebelum dan sesudah penataan.
 
-A. tulis dua rak dan dua puluh buku sebagai dua jenis benda berbeda
-B. tulis dua puluh dua rak karena semua tempat memiliki buku
-C. ubah lokasi menjadi seluruh perpustakaan
-D. kurangi semua buku menjadi dua agar sama dengan rak
+Laporan jumlah buku sesudah penataan dan tambahan buku baru harus menyebut ... .
 
-**Kunci: A.** Penjumlahan lintas jenis tidak boleh dilabeli sebagai jumlah buku.
+- **A.** R 13, S 9, total 22
+- **B.** R 13, S 7, total 20
+- **C.** R 15, S 7, total 22
+- **D.** R 8, S 14, total 22
 
-## 76. Sulit
+**Kunci: A.** R menerima 5 sehingga 13. S berkurang 5 lalu bertambah 2 sehingga 9. Total 22.
 
-Pengamatan ruang baca menghasilkan catatan dua rak dan dua puluh buku. Rak dihitung sebagai tempat penyimpanan, buku sebagai bahan bacaan. Penulis diminta menyajikan hasil menurut jenis benda, bukan menjumlahkannya lalu menyebut semua sebagai buku. Lokasi pengamatan hanya ruang baca kecil, bukan seluruh perpustakaan.
+## 76. Sulit — ID 70090
 
-Judul paling sesuai ruang lingkup catatan ialah ...
+Pada awal pemeriksaan, ruang baca kecil memiliki rak R dan S. R berisi 8 buku, S berisi 12. Lima buku dipindahkan dari S ke R agar lebih mudah dijangkau. Kemudian dua buku baru diletakkan di S. Kelompok mencatat jumlah per rak sebelum dan sesudah penataan.
 
-A. Seluruh Buku di Semua Perpustakaan
-B. Dua Puluh Dua Buku Baru Perpustakaan
-C. Harga Rak serta Semua Buku
-D. Rak dan Buku di Ruang Baca Kecil
+Seorang penyunting menulis “Pemindahan lima buku menambah jumlah seluruh buku sebanyak lima.” Kalimat pengganti yang tepat?
 
-**Kunci: D.** Judul pertama mempertahankan dua objek dan lokasi yang benar.
+- **A.** Pemindahan menambah total lima, sedangkan penambahan dua buku tidak mengubah total.
+- **B.** Pemindahan mengurangi total lima, lalu dua buku baru membuat total 17.
+- **C.** Jumlah seluruh buku tetap dua puluh karena penambahan buku baru dianggap perpindahan.
+- **D.** Pemindahan hanya mengubah jumlah per rak; total bertambah dua karena dua buku baru.
 
-## 77. Sulit
+**Kunci: D.** Buku yang berpindah tetap di ruang baca. Hanya penambahan dua buku baru mengubah total dari 20 ke 22.
 
-Pada Senin, pengamat melihat papan petunjuk berada di sisi pintu. Pada Selasa, papan sudah berpindah dekat jendela. Kedua pengamatan dicatat setelah kegiatan pagi. Penulis perlu menunjukkan perubahan letak menurut hari, tanpa menyatakan bahwa catatan Senin palsu hanya karena keadaan Selasa berbeda.
+## 77. Sulit — ID 70092
 
-Kalimat gabungan yang tepat ialah ...
+Pada Senin, papan petunjuk berada di sisi pintu dan keranjang kertas dekat jendela. Pada Selasa, papan berada dekat jendela, keranjang tetap di sana. Pada Rabu, keranjang berada di sisi pintu; papan belum diperiksa. Pengamatan dilakukan setelah kegiatan pagi.
 
-A. Catatan Senin pasti salah karena Selasa berbeda.
-B. Papan selalu berada di dua tempat bersamaan.
-C. Papan terlihat di sisi pintu pada Senin dan dekat jendela pada Selasa.
-D. Papan tidak pernah dipindahkan karena kedua catatan pagi.
+Isi laporan Rabu tanpa menambah hasil yang belum diamati adalah ... .
 
-**Kunci: C.** Keterangan hari memungkinkan dua keadaan berbeda dicatat tanpa pertentangan.
+- **A.** Keranjang dan papan dekat pintu; papan pasti mengikuti keranjang.
+- **B.** Keranjang dekat jendela; papan berada di sisi pintu sejak Senin.
+- **C.** Keranjang dekat sisi pintu; letak papan belum diperiksa pada Rabu.
+- **D.** Papan di dekat jendela, keranjang di sana juga, karena catatan Selasa pasti berlaku.
 
-## 78. Sulit
+**Kunci: C.** Rabu hanya letak keranjang diketahui. Letak papan pada Selasa tidak otomatis berlaku Rabu.
 
-Pada Senin, pengamat melihat papan petunjuk berada di sisi pintu. Pada Selasa, papan sudah berpindah dekat jendela. Kedua pengamatan dicatat setelah kegiatan pagi. Penulis perlu menunjukkan perubahan letak menurut hari, tanpa menyatakan bahwa catatan Senin palsu hanya karena keadaan Selasa berbeda.
+## 78. Sulit — ID 70094
 
-Agar laporan tidak menyesatkan, penulis terutama perlu mempertahankan ...
+Pada Senin, papan petunjuk berada di sisi pintu dan keranjang kertas dekat jendela. Pada Selasa, papan berada dekat jendela, keranjang tetap di sana. Pada Rabu, keranjang berada di sisi pintu; papan belum diperiksa. Pengamatan dilakukan setelah kegiatan pagi.
 
-A. pasangan waktu dan letak pada tiap pengamatan
-B. letak terbaru lalu menghapus semua keadaan sebelumnya
-C. dugaan bahwa pengamat Senin berbohong
-D. nama hari saja tanpa letak
+Jika laporan hanya menghitung perpindahan dari satu lokasi (pintu atau jendela) ke lokasi lain yang terbukti antartanggal, berapa perpindahan paling sedikit yang sudah diketahui?
 
-**Kunci: A.** Hubungan waktu dan tempat menjelaskan perubahan yang benar-benar terlihat.
+- **A.** 2 perpindahan: papan Senin–Selasa dan keranjang Selasa–Rabu
+- **B.** 1 perpindahan: hanya papan Senin–Selasa
+- **C.** 3 perpindahan: papan dan keranjang harus berpindah pada Selasa, lalu keranjang pada Rabu
+- **D.** 4 perpindahan: setiap benda wajib berpindah pada setiap pergantian hari
 
-## 79. Sulit
+**Kunci: A.** Papan berubah dari pintu ke jendela Senin–Selasa; keranjang tetap lalu berubah dari jendela ke pintu Selasa–Rabu. Papan Rabu belum diperiksa, sehingga minimum yang terbukti dua.
 
-Dalam catatan meja, tertulis ada tiga noda cat di permukaan dan satu kaki meja bergoyang saat disentuh ringan oleh guru. Seorang murid menambah kalimat “Meja ini paling buruk di seluruh sekolah.” Pengamatan belum membandingkan meja lain dan belum menentukan penyebab noda atau kegoyangan.
+## 79. Sulit — ID 70096
 
-Bagian mana perlu diganti agar laporan lebih berbasis pengamatan?
+Guru memeriksa meja A, B, dan C untuk laporan perawatan. A memiliki tiga noda dan satu kaki yang bergoyang; B memiliki empat noda dan kaki tidak bergoyang; C tidak bernoda, tetapi kakinya belum diperiksa. Formulir memisahkan noda dari hasil pemeriksaan kestabilan.
 
-A. jumlah noda yang sudah dicatat
-B. klaim paling buruk di seluruh sekolah
-C. keterangan satu kaki bergoyang
-D. keterangan bahwa guru memeriksa
+Jika guru belum memeriksa C, editor ingin menulis rentang jumlah meja yang mungkin memiliki kaki bergoyang. Kalimat yang tepat ialah ... .
 
-**Kunci: B.** Klaim paling buruk memerlukan ukuran penilaian dan perbandingan yang belum dilakukan.
+- **A.** Tidak ada meja bergoyang karena C tidak bernoda.
+- **B.** Setidaknya satu, paling banyak dua meja; jumlah pasti menunggu hasil C.
+- **C.** Setidaknya dua, paling banyak tiga meja; A dan B bernoda.
+- **D.** Tepat satu meja, sebab meja tanpa noda tidak mungkin bergoyang.
 
-## 80. Sulit
+**Kunci: B.** A terbukti bergoyang dan B tidak. C mungkin bergoyang atau tidak karena belum diperiksa. Jumlah yang mungkin satu atau dua.
 
-Dalam catatan meja, tertulis ada tiga noda cat di permukaan dan satu kaki meja bergoyang saat disentuh ringan oleh guru. Seorang murid menambah kalimat “Meja ini paling buruk di seluruh sekolah.” Pengamatan belum membandingkan meja lain dan belum menentukan penyebab noda atau kegoyangan.
+## 80. Sulit — ID 70098
 
-Kalimat pengganti yang tepat ialah ...
+Guru memeriksa meja A, B, dan C untuk laporan perawatan. A memiliki tiga noda dan satu kaki yang bergoyang; B memiliki empat noda dan kaki tidak bergoyang; C tidak bernoda, tetapi kakinya belum diperiksa. Formulir memisahkan noda dari hasil pemeriksaan kestabilan.
 
-A. Pada meja yang diamati terdapat tiga noda cat dan satu kaki yang bergoyang saat diperiksa guru.
-B. Seluruh meja sekolah pasti rusak karena meja ini bernoda.
-C. Tiga noda membuktikan pemakai terakhir sengaja merusak.
-D. Meja lain pasti lebih baik karena belum diperiksa.
+Laporan memisahkan meja bernoda dan meja yang diperiksa kestabilannya. Ringkasan tepat adalah ... .
 
-**Kunci: A.** Kalimat pertama menyebut bukti yang diamati tanpa perbandingan atau tuduhan yang belum diperiksa.
+- **A.** Dua meja bernoda; dari dua meja yang diperiksa kestabilannya, satu bergoyang dan satu tidak.
+- **B.** Tiga meja bernoda; dari semua meja, dua terbukti bergoyang.
+- **C.** Satu meja bernoda; dua meja tidak stabil karena belum diraba.
+- **D.** Dua meja bernoda dan tiga meja sudah diperiksa kestabilannya.
 
-## 81. Sulit
+**Kunci: A.** A dan B bernoda. Kestabilan A dan B diperiksa dengan hasil berbeda, C belum.
 
-Dalam laporan taman, penulis memakai dua sumber. Ia melihat langsung bahwa lima pot berada di dekat pagar. Keterangan bahwa pot dipindah kemarin diperoleh dari wawancara dengan petugas. Penulis tidak menyaksikan pemindahan itu. Laporan perlu membedakan hal yang dilihat langsung dari keterangan narasumber.
+## 81. Sulit — ID 70100
 
-Kalimat laporan yang menjaga perbedaan sumber ialah ...
+Senin pagi, Lani melihat lima pot dekat pagar dan dua pot di teras. Petugas mengatakan dua pot di teras dipindahkan dari pagar pada Minggu. Setelah itu Lani melihat petugas memindahkan satu pot dari pagar ke teras. Lani mencatat peristiwa yang disaksikan terpisah dari wawancara.
 
-A. Petugas pasti memindahkan pot ketika penulis melihatnya.
-B. Semua pot selalu dekat pagar sejak awal.
-C. Lima pot terlihat dekat pagar; menurut petugas, pot dipindah kemarin.
-D. Kami menyaksikan lima pot dipindahkan kemarin.
+Catatan akhir pengamatan langsung Lani, setelah satu pot dipindah, seharusnya berbunyi ... .
 
-**Kunci: C.** Kalimat pertama membedakan pengamatan saat ini dan keterangan tentang peristiwa sebelumnya.
+- **A.** tiga pot di pagar dan empat di teras
+- **B.** lima pot di pagar dan tiga di teras
+- **C.** empat pot di pagar dan tiga pot di teras
+- **D.** empat pot di pagar dan dua di teras
 
-## 82. Sulit
+**Kunci: C.** Pagar berkurang satu dari lima, teras bertambah satu dari dua.
 
-Dalam laporan taman, penulis memakai dua sumber. Ia melihat langsung bahwa lima pot berada di dekat pagar. Keterangan bahwa pot dipindah kemarin diperoleh dari wawancara dengan petugas. Penulis tidak menyaksikan pemindahan itu. Laporan perlu membedakan hal yang dilihat langsung dari keterangan narasumber.
+## 82. Sulit — ID 70102
 
-Jika laporan memakai frasa “menurut petugas”, fungsi utamanya ialah ...
+Senin pagi, Lani melihat lima pot dekat pagar dan dua pot di teras. Petugas mengatakan dua pot di teras dipindahkan dari pagar pada Minggu. Setelah itu Lani melihat petugas memindahkan satu pot dari pagar ke teras. Lani mencatat peristiwa yang disaksikan terpisah dari wawancara.
 
-A. mengubah wawancara menjadi pengamatan langsung
-B. menjamin semua keterangan lain tidak perlu diperiksa
-C. membuktikan penulis melihat seluruh peristiwa
-D. menunjukkan asal keterangan yang tidak disaksikan langsung penulis
+Pilih kalimat yang membedakan peristiwa Minggu dan Senin serta hasil akhir.
 
-**Kunci: D.** Penyebutan sumber menjaga kejujuran cara memperoleh informasi.
+- **A.** Lani melihat tiga pot dipindah Minggu dan Senin, sehingga ia menyaksikan semuanya.
+- **B.** Petugas memindah dua pot pada Senin saat Lani datang, lalu jumlah di pagar menjadi tiga.
+- **C.** Lani menyaksikan dua pot dipindah Minggu, tetapi hanya mendengar kabar pemindahan Senin.
+- **D.** Menurut petugas, dua pot dipindah Minggu; pada Senin Lani melihat satu dipindah, sehingga empat pot berada di pagar dan tiga di teras.
 
-## 83. Sulit
+**Kunci: D.** Sumber Minggu adalah wawancara. Senin ia melihat sendiri pemindahan satu pot, hasil 5−1 dan 2+1.
 
-Catatan pengamatan jendela memuat keadaan dua waktu. Pagi, tirai tertutup dan lampu menyala. Siang, tirai terbuka dan lampu padam. Penulis belum mencatat siapa yang mengubah keadaan atau mengapa. Laporan diarahkan untuk menjelaskan perubahan yang terlihat, bukan memastikan alasan pelakunya.
+## 83. Sulit — ID 70104
 
-Kalimat hasil yang sesuai ialah ...
+Pukul 08.00, ruang baca memiliki tirai tertutup, lampu menyala dan jendela tertutup. Pukul 11.00, tirai terbuka dan lampu padam; jendela masih tertutup. Pukul 13.00, jendela terlihat terbuka, tetapi dua benda lain tidak dicatat ulang. Pelaku perubahan tidak disaksikan.
 
-A. Tirai tertutup dan lampu menyala pagi hari; siang hari tirai terbuka dan lampu padam.
-B. Lampu padam sepanjang hari sejak pagi.
-C. Guru pasti memadamkan lampu karena lupa membayar listrik.
-D. Tirai tidak pernah berubah karena masih berada di jendela.
+Jika setiap perubahan keadaan dihitung sekali saat perbedaan terbukti antara dua pengamatan berturutan, berapa perubahan minimal dari 08.00 sampai 13.00 yang dapat ditulis?
 
-**Kunci: A.** Kalimat pertama menghubungkan tiap keadaan dengan waktunya tanpa menebak pelaku atau alasan.
+- **A.** Tiga: tirai, lampu, dan jendela masing-masing terbukti berubah setidaknya sekali.
+- **B.** Dua: hanya tirai dan lampu yang terbukti berubah, jendela tidak berubah.
+- **C.** Empat: tirai dan lampu pasti berubah kembali pukul 13.00.
+- **D.** Enam: ketiga benda pasti berubah di setiap rentang.
 
-## 84. Sulit
+**Kunci: A.** Pada 08.00–11.00 tirai dan lampu berubah. Pada 11.00–13.00 jendela berubah. Catatan terakhir tidak memastikan perubahan tirai dan lampu lagi; minimal tiga perubahan terbukti.
 
-Catatan pengamatan jendela memuat keadaan dua waktu. Pagi, tirai tertutup dan lampu menyala. Siang, tirai terbuka dan lampu padam. Penulis belum mencatat siapa yang mengubah keadaan atau mengapa. Laporan diarahkan untuk menjelaskan perubahan yang terlihat, bukan memastikan alasan pelakunya.
+## 84. Sulit — ID 70106
 
-Penulis ingin menambah “Tirai dibuka agar lampu bisa dimatikan.” Apa yang perlu diperhatikan?
+Pukul 08.00, ruang baca memiliki tirai tertutup, lampu menyala dan jendela tertutup. Pukul 11.00, tirai terbuka dan lampu padam; jendela masih tertutup. Pukul 13.00, jendela terlihat terbuka, tetapi dua benda lain tidak dicatat ulang. Pelaku perubahan tidak disaksikan.
 
-A. waktu siang menghapus kebutuhan mencari alasan
-B. hubungan tujuan itu belum dicatat sehingga perlu sumber tambahan sebelum dipastikan
-C. tujuan pasti benar hanya karena dua perubahan terlihat bersamaan
-D. tujuan dapat ditetapkan dari warna tirai
+Simpulan tentang perubahan yang benar-benar tercatat adalah ... .
 
-**Kunci: B.** Keadaan yang terjadi bersama belum memastikan tujuan orang yang mengubahnya.
+- **A.** Ketiganya pasti berubah bersamaan tepat pukul 11.00.
+- **B.** Tirai dan lampu berubah antara 08.00 dan 11.00; jendela berubah antara 11.00 dan 13.00.
+- **C.** Jendela berubah sebelum 11.00, sedangkan tirai dan lampu hanya berubah setelah 11.00.
+- **D.** Pada 13.00 semua benda dipastikan kembali ke keadaan pukul 08.00.
 
-## 85. Sulit
+**Kunci: B.** Dua catatan pertama menunjukkan perubahan tirai dan lampu, sedangkan jendela baru tercatat berubah antara catatan kedua dan ketiga.
 
-Pengamat menggambar denah meja dari arah pintu kelas. Dari posisi itu, tempat pensil berada di kiri buku. Pengamat kedua melihat dari sisi yang berlawanan dan menyebut tempat pensil di kanan buku. Laporan perlu menjelaskan posisi pandang agar dua keterangan arah tidak dianggap pasti membahas letak benda berbeda.
+## 85. Sulit — ID 70108
 
-Kalimat yang paling membantu pembaca ialah ...
+Dua pengamat berdiri pada sisi meja yang berlawanan. Dari sisi pintu, buku merah berada di kiri buku biru dan buku kuning di kanan buku biru. Pengamat di sisi jendela menghadap meja dari arah sebaliknya. Ketiga buku tidak dipindahkan selama kedua pengamatan.
 
-A. Tempat pensil pasti berpindah hanya karena dua orang menyebut arah berbeda.
-B. Dilihat dari arah pintu, tempat pensil berada di kiri buku.
-C. Kanan dan kiri selalu sama dari semua posisi pandang.
-D. Pengamat kedua pasti keliru tanpa memeriksa posisinya.
+Bagaimana menulis urutan buku dari kiri ke kanan menurut pengamat di sisi jendela?
 
-**Kunci: B.** Penyebutan sudut pandang memperjelas arah tanpa menambah peristiwa perpindahan.
+- **A.** merah, biru, kuning
+- **B.** kuning, biru, merah
+- **C.** biru, merah, kuning
+- **D.** kuning, merah, biru
 
-## 86. Sulit
+**Kunci: B.** Sudut pandang berlawanan membalik urutan kiri-kanan; buku biru tetap di tengah.
 
-Pengamat menggambar denah meja dari arah pintu kelas. Dari posisi itu, tempat pensil berada di kiri buku. Pengamat kedua melihat dari sisi yang berlawanan dan menyebut tempat pensil di kanan buku. Laporan perlu menjelaskan posisi pandang agar dua keterangan arah tidak dianggap pasti membahas letak benda berbeda.
+## 86. Sulit — ID 70110
 
-Dua catatan berbeda arah belum membuktikan benda dipindah karena ...
+Dua pengamat berdiri pada sisi meja yang berlawanan. Dari sisi pintu, buku merah berada di kiri buku biru dan buku kuning di kanan buku biru. Pengamat di sisi jendela menghadap meja dari arah sebaliknya. Ketiga buku tidak dipindahkan selama kedua pengamatan.
 
-A. meja tidak mungkin berisi dua benda
-B. arah pandang yang berlawanan dapat mengubah penyebutan kiri dan kanan
-C. semua pengamat pasti berdiri di tempat sama
-D. nama benda selalu menentukan sisi meja
+Editor ingin menggabungkan laporan kedua pengamat. Kalimat yang paling membantu pembaca adalah ... .
 
-**Kunci: B.** Perbedaan arah pandang merupakan penjelasan yang tersedia dalam catatan.
+- **A.** Dari kedua sisi urutannya merah–biru–kuning karena benda tidak berubah tempat.
+- **B.** Dari arah pintu urutannya merah–biru–kuning; dari arah jendela kuning–biru–merah, tanpa memindahkan buku.
+- **C.** Dari arah jendela biru berada di kiri merah dan kuning sekaligus.
+- **D.** Urutan berbeda membuktikan dua buku sudah ditukar antara pengamatan.
 
-## 87. Sulit
+**Kunci: B.** Penyebutan arah pandang menjelaskan dua urutan yang berlawanan pada susunan benda yang sama.
 
-Dua pengamat mengukur panjang papan yang sama. Pengamat pertama menulis satu meter, pengamat kedua seratus sentimeter. Keduanya memakai satuan berbeda. Draf awal menyebut hasil kedua pengamat pasti bertentangan karena angka satu dan seratus tidak sama. Penulis diminta memeriksa hubungan satuan sebelum menyimpulkan.
+## 87. Sulit — ID 70112
 
-Koreksi yang tepat terhadap draf ialah ...
+Untuk laporan rak, Ani mencatat panjang papan P 1 m 5 cm dan papan Q 98 cm. Tono menulis P 105 cm dan Q 0,98 m. Pengukuran dilakukan pada dua papan yang sama. Keduanya mencatat hingga sentimeter terdekat.
 
-A. angka berbeda selalu berarti panjang berbeda
-B. satuan tidak memengaruhi makna angka
-C. seratus sentimeter harus menjadi seratus meter
-D. satu meter senilai seratus sentimeter, jadi dua tulisan itu dapat menyatakan panjang yang sama
+Jika semua angka diseragamkan ke sentimeter, bagaimana hasil dua pengamat?
 
-**Kunci: D.** Hubungan satuan menjelaskan kesetaraan hasil.
+- **A.** Ani mencatat P 15 cm, Q 98 cm; Tono P 105 cm, Q 0,98 cm.
+- **B.** Keduanya mencatat P 100 cm dan Q 98 cm.
+- **C.** Ani dan Tono berbeda pada Q karena 0,98 m sama dengan 9,8 cm.
+- **D.** Keduanya mencatat P 105 cm dan Q 98 cm.
 
-## 88. Sulit
+**Kunci: D.** 1 m 5 cm = 105 cm dan 0,98 m = 98 cm. Hasil keduanya sama setelah unit diseragamkan.
 
-Dua pengamat mengukur panjang papan yang sama. Pengamat pertama menulis satu meter, pengamat kedua seratus sentimeter. Keduanya memakai satuan berbeda. Draf awal menyebut hasil kedua pengamat pasti bertentangan karena angka satu dan seratus tidak sama. Penulis diminta memeriksa hubungan satuan sebelum menyimpulkan.
+## 88. Sulit — ID 70114
 
-Kalimat laporan yang paling jelas ialah ...
+Untuk laporan rak, Ani mencatat panjang papan P 1 m 5 cm dan papan Q 98 cm. Tono menulis P 105 cm dan Q 0,98 m. Pengukuran dilakukan pada dua papan yang sama. Keduanya mencatat hingga sentimeter terdekat.
 
-A. Panjang papan dicatat satu meter atau seratus sentimeter; kedua satuan itu menyatakan nilai sama.
-B. Papan panjangnya satu sekaligus seratus tanpa perlu menyebut satuan.
-C. Salah satu pengamat pasti tidak mengukur karena angkanya berbeda.
-D. Panjang papan berubah seratus kali selama kedua catatan dibuat.
+Pilih kalimat laporan yang mencantumkan selisih kedua papan tanpa membandingkan angka dari unit berbeda.
 
-**Kunci: A.** Kalimat pertama mempertahankan satuan dan kesetaraan, bukan menambah perubahan yang tidak diamati.
+- **A.** P lebih panjang 7 cm daripada Q, berdasarkan hasil kedua pengamat yang telah diseragamkan.
+- **B.** Q lebih panjang 93 cm karena 98 dikurangi 5.
+- **C.** P lebih panjang 104,02 cm karena 105 dikurangi 0,98.
+- **D.** Kedua papan sama panjang karena masing-masing diperiksa oleh dua orang.
 
-## 89. Sulit
+**Kunci: A.** Dalam sentimeter, panjang P 105 dan Q 98. Selisihnya 7 cm, bukan selisih angka dengan satuan berbeda.
 
-Dalam pengamatan kegiatan perpustakaan, dua belas kunjungan tercatat selama sesi pagi. Satu orang dapat datang lebih dari sekali. Catatan hanya memuat peristiwa datang, bukan daftar orang yang berbeda. Draf laporan perlu menyebut satuan hitungan dengan tepat agar pembaca tidak menganggap setiap kunjungan pasti dilakukan orang berbeda.
+## 89. Sulit — ID 70116
 
-Kalimat hasil yang paling tepat ialah ...
+Daftar hitungan ruang baca menggunakan tanda kelompok kertas, bukan nama. Pada pagi hari tercatat 12 kunjungan: tanda P muncul 4 kali, Q 3 kali, R 5 kali. Satu tanda digunakan untuk satu kelompok; anggota dalam setiap kelompok bisa datang lebih dari sekali. Tidak dicatat jumlah individu yang berbeda.
 
-A. Dua belas kunjungan membuktikan tidak ada orang datang ulang.
-B. Tercatat dua belas kunjungan pada sesi pagi; jumlah orang berbeda belum ditentukan.
-C. Seluruh pengunjung pagi pasti hadir sekali saja.
-D. Ada pasti dua belas orang berbeda sepanjang hari.
+Ringkasan yang paling akurat tentang tanda kelompok adalah ... .
 
-**Kunci: B.** Laporan menjaga satuan kunjungan serta batas jumlah orang yang belum diketahui.
+- **A.** Ada 12 orang berbeda dan tiga kelompok yang seluruhnya berjumlah sama.
+- **B.** Ada 12 kunjungan dari tiga tanda kelompok; R tercatat paling banyak, tetapi jumlah orang berbeda belum diketahui.
+- **C.** R terdiri atas lima orang berbeda, sementara P mempunyai empat anggota tetap.
+- **D.** Kelompok Q paling banyak kunjungan karena tiga tanda muncul pada catatan.
 
-## 90. Sulit
+**Kunci: B.** Frekuensi tanda adalah P 4, Q 3, R 5. Tidak tercatat berapa individu yang datang dalam setiap kunjungan.
 
-Dalam pengamatan kegiatan perpustakaan, dua belas kunjungan tercatat selama sesi pagi. Satu orang dapat datang lebih dari sekali. Catatan hanya memuat peristiwa datang, bukan daftar orang yang berbeda. Draf laporan perlu menyebut satuan hitungan dengan tepat agar pembaca tidak menganggap setiap kunjungan pasti dilakukan orang berbeda.
+## 90. Sulit — ID 70118
 
-Informasi tambahan apa yang paling membantu mengetahui banyak orang berbeda?
+Daftar hitungan ruang baca menggunakan tanda kelompok kertas, bukan nama. Pada pagi hari tercatat 12 kunjungan: tanda P muncul 4 kali, Q 3 kali, R 5 kali. Satu tanda digunakan untuk satu kelompok; anggota dalam setiap kelompok bisa datang lebih dari sekali. Tidak dicatat jumlah individu yang berbeda.
 
-A. jumlah buku yang dipinjam tanpa mengaitkan pengunjung
-B. lama kegiatan perpustakaan tanpa penanda tiap pengunjung
-C. penanda yang dapat mengaitkan kunjungan milik orang yang sama
-D. jumlah seluruh baris kunjungan yang sudah dicatat saja
+Sore hari ditambahkan dua kunjungan bertanda Q dan satu bertanda P. Revisi laporan untuk seluruh hari yang benar ialah ... .
 
-**Kunci: C.** Pengaitan kunjungan membantu menghitung setiap orang satu kali.
+- **A.** 15 orang berbeda, masing-masing kelompok pasti beranggota lima.
+- **B.** 12 kunjungan, karena kunjungan dari kelompok yang sama tidak dihitung lagi.
+- **C.** 15 kunjungan, masing-masing tanda muncul lima kali; jumlah individu berbeda belum diketahui.
+- **D.** 15 kunjungan, dengan R tetap lebih sering muncul daripada P dan Q.
 
-## 91. Sulit
+**Kunci: C.** P menjadi 5, Q menjadi 5, R tetap 5. Total 15 kunjungan tidak membuktikan jumlah orang berbeda.
 
-Draf laporan berbunyi, “Kami melihat kotak di samping meja. Benda itu berwarna hijau dan memiliki dua pegangan.” Di lokasi terdapat kotak hijau dan meja cokelat. Penulis ingin memperjelas rujukan agar pembaca mengetahui benda mana yang mempunyai ciri tersebut tanpa harus menebak.
+## 91. Sulit — ID 70120
 
-Apa alasan penulis tidak cukup mengulang kata itu berkali-kali?
+Catatan asli: kotak hijau berpegangan dua terletak di samping meja cokelat; di atas meja ada kotak merah berpegangan satu. Draf: “Kami melihat kotak di samping meja. Ada kotak lain di atasnya. Benda itu mempunyai pegangan.” Penulis hendak menghilangkan rujukan yang membingungkan.
 
-A. laporan tidak boleh menyebut dua benda
-B. pembaca pasti sudah melihat lokasi aslinya
-C. rujukan yang kabur dapat membuat ciri kotak terbaca sebagai ciri meja
-D. kata itu selalu salah dalam semua tulisan
+Paragraf revisi yang menjaga kedua benda dan cirinya adalah ... .
 
-**Kunci: C.** Masalahnya ketepatan rujukan dalam konteks dua benda, bukan pelarangan semua kata ganti.
+- **A.** Di atas meja terdapat dua kotak hijau dan merah yang masing-masing berpegangan dua.
+- **B.** Kotak merah dengan dua pegangan berada di samping meja; kotak hijau di atas meja berpegangan satu.
+- **C.** Di samping meja cokelat terdapat kotak hijau berpegangan dua. Di atas meja ada kotak merah berpegangan satu.
+- **D.** Kotak di samping meja memiliki pegangan seperti kotak di atasnya, sehingga keduanya sama.
 
-## 92. Sulit
+**Kunci: C.** Kunci memasangkan letak dan jumlah pegangan dengan warna kotak masing-masing serta meniadakan rujukan kabur.
 
-Draf laporan berbunyi, “Kami melihat kotak di samping meja. Benda itu berwarna hijau dan memiliki dua pegangan.” Di lokasi terdapat kotak hijau dan meja cokelat. Penulis ingin memperjelas rujukan agar pembaca mengetahui benda mana yang mempunyai ciri tersebut tanpa harus menebak.
+## 92. Sulit — ID 70122
 
-Revisi mana memperjelas rujukan tanpa menambah hasil pengamatan?
+Catatan asli: kotak hijau berpegangan dua terletak di samping meja cokelat; di atas meja ada kotak merah berpegangan satu. Draf: “Kami melihat kotak di samping meja. Ada kotak lain di atasnya. Benda itu mempunyai pegangan.” Penulis hendak menghilangkan rujukan yang membingungkan.
 
-A. Kotak dan meja seluruhnya mempunyai dua pegangan.
-B. Kami melihat kotak hijau yang pasti paling mahal.
-C. Kami melihat kotak hijau dengan dua pegangan di samping meja cokelat.
-D. Kotak itu dibawa petugas kemarin, meski tidak diamati.
+Jika kotak merah dipindah ke samping meja sehingga keduanya berada di sisi meja, deskripsi yang tetap membedakan keduanya ialah ... .
 
-**Kunci: C.** Revisi pertama menggunakan ciri yang tersedia dan tidak menambah harga, riwayat, atau penyamaan ciri.
+- **A.** Kotak yang di samping meja punya dua pegangan, sedangkan kotak yang di atas meja punya satu.
+- **B.** Dua kotak berada di samping meja, dan benda itu berpegangan dua.
+- **C.** Di samping meja cokelat terdapat kotak hijau berpegangan dua dan kotak merah berpegangan satu.
+- **D.** Meja berpegangan satu, sedangkan kedua kotak berpegangan dua.
 
-## 93. Sulit
+**Kunci: C.** Letak keduanya kini sama, sehingga warna dan jumlah pegangan diperlukan untuk membedakan kotak.
 
-Catatan rak memuat tiga temuan: lapisan atas berisi buku cerita, lapisan bawah berisi buku pengetahuan, dan satu kotak kartu berada di samping rak. Penulis menambahkan kalimat “Rak ini sangat membosankan bagi semua orang.” Tujuan laporan ialah menggambarkan susunan benda yang terlihat.
+## 93. Sulit — ID 70124
 
-Perbaikan paling tepat terhadap kalimat membosankan ialah ...
+Catatan rak pada Jumat: bagian atas 8 buku cerita, bagian tengah 6 buku pengetahuan, bagian bawah 4 buku cerita; kotak kartu di samping rak. Sebelum pulang, dua buku cerita dari bagian bawah dipindah ke atas, satu buku pengetahuan dipinjam. Draf berjudul “Rak Penuh Buku Pengetahuan”.
 
-A. hapus atau pisahkan sebagai pendapat bersumber, bukan hasil pengamatan semua orang
-B. ganti membosankan menjadi selalu menyenangkan bagi semua orang
-C. pertahankan karena kata sangat membuat hasil lebih pasti
-D. ubah posisi buku agar penilaian terlihat benar
+Bagaimana susunan jumlah buku setelah dua dipindah dan satu dipinjam?
 
-**Kunci: A.** Penilaian perasaan semua orang tidak didukung pemeriksaan susunan benda.
+- **A.** atas 10 cerita, tengah 5 pengetahuan, bawah 2 cerita
+- **B.** atas 8 cerita, tengah 5 pengetahuan, bawah 6 cerita
+- **C.** atas 10 pengetahuan, tengah 6 cerita, bawah 2 pengetahuan
+- **D.** atas 10 cerita, tengah 6 pengetahuan, bawah 4 cerita
 
-## 94. Sulit
+**Kunci: A.** Atas bertambah dua menjadi 10, bawah berkurang dua menjadi 2, tengah berkurang satu menjadi 5.
 
-Catatan rak memuat tiga temuan: lapisan atas berisi buku cerita, lapisan bawah berisi buku pengetahuan, dan satu kotak kartu berada di samping rak. Penulis menambahkan kalimat “Rak ini sangat membosankan bagi semua orang.” Tujuan laporan ialah menggambarkan susunan benda yang terlihat.
+## 94. Sulit — ID 70126
 
-Paragraf hasil yang paling lengkap dan setia ialah ...
+Catatan rak pada Jumat: bagian atas 8 buku cerita, bagian tengah 6 buku pengetahuan, bagian bawah 4 buku cerita; kotak kartu di samping rak. Sebelum pulang, dua buku cerita dari bagian bawah dipindah ke atas, satu buku pengetahuan dipinjam. Draf berjudul “Rak Penuh Buku Pengetahuan”.
 
-A. Rak tidak memiliki kartu karena kotaknya di samping.
-B. Semua buku ada di atas dan kotak pasti berisi barang tidak berguna.
-C. Semua pembaca tidak menyukai susunan karena dua jenis buku dipisah.
-D. Rak memuat buku cerita di atas dan buku pengetahuan di bawah; kotak kartu terlihat di samping rak.
+Ringkasan perubahan yang mencakup jenis dan total buku di rak ialah ... .
 
-**Kunci: D.** Paragraf pertama mencakup tiga temuan tanpa menambah penilaian umum.
+- **A.** Cerita bertambah 2 menjadi 14, pengetahuan turun 1, total naik menjadi 19.
+- **B.** Cerita turun 2 menjadi 10, pengetahuan tetap 6, total menjadi 16.
+- **C.** Total tetap 18 karena pemindahan dan peminjaman sama-sama tidak mengubah jumlah rak.
+- **D.** Cerita tetap 12, pengetahuan turun dari 6 menjadi 5, total turun dari 18 menjadi 17.
 
-## 95. Sulit
+**Kunci: D.** Pemindahan cerita terjadi di dalam rak; hanya satu buku pengetahuan yang keluar dari rak. Total baru 12+5=17.
 
-Catatan waktu kegiatan terdiri atas tiga bagian. Pengamatan dimulai pukul delapan, pencatatan selesai pukul delapan lewat dua puluh menit, dan pembahasan hasil berlangsung sesudah pencatatan selesai. Penulis menyiapkan laporan yang membedakan waktu mengamati dari kegiatan membahas hasil.
+## 95. Sulit — ID 70128
 
-Kalimat mana paling tepat menuliskan rangkaian kegiatan?
+Kelompok mulai mengamati bahan kerajinan pukul 08.00. Pukul 08.12 mereka selesai menghitung bahan; pukul 08.20 selesai menulis catatan. Pembahasan dimulai pukul 08.25. Tidak ada catatan waktu selesai pembahasan. Draf harus membedakan waktu hitung, tulis, dan bahas.
 
-A. Seluruh pengamatan dan pembahasan pasti selesai tepat pukul delapan lewat dua puluh.
-B. Pengamatan baru dimulai setelah hasil dibahas.
-C. Pembahasan pasti berlangsung dua puluh menit karena pencatatan dua puluh menit.
-D. Pengamatan dimulai pukul delapan, pencatatan selesai dua puluh menit kemudian, lalu hasil dibahas.
+Kalimat yang membedakan hitung, tulis, dan jeda sebelum bahas ialah ... .
 
-**Kunci: D.** Kalimat pertama menjaga urutan dan tidak mengarang waktu akhir atau durasi pembahasan.
+- **A.** Hitung selesai 08.20, penulisan selesai lima menit kemudian, lalu bahas langsung selesai.
+- **B.** Penulisan selesai 08.12; pembahasan dimulai delapan menit kemudian dan berhenti 08.25.
+- **C.** Seluruh kegiatan, termasuk pembahasan, selesai 25 menit sejak awal.
+- **D.** Hitung selesai 08.12; penulisan selesai delapan menit kemudian, lalu pembahasan dimulai lima menit sesudahnya.
 
-## 96. Sulit
+**Kunci: D.** 08.20 dikurangi 08.12 adalah delapan menit; 08.25 dikurangi 08.20 adalah lima menit. Waktu akhir pembahasan belum diketahui.
 
-Catatan waktu kegiatan terdiri atas tiga bagian. Pengamatan dimulai pukul delapan, pencatatan selesai pukul delapan lewat dua puluh menit, dan pembahasan hasil berlangsung sesudah pencatatan selesai. Penulis menyiapkan laporan yang membedakan waktu mengamati dari kegiatan membahas hasil.
+## 96. Sulit — ID 70130
 
-Draf menyebut “Semua kegiatan selesai dalam dua puluh menit.” Apa yang belum mendukung klaim itu?
+Kelompok mulai mengamati bahan kerajinan pukul 08.00. Pukul 08.12 mereka selesai menghitung bahan; pukul 08.20 selesai menulis catatan. Pembahasan dimulai pukul 08.25. Tidak ada catatan waktu selesai pembahasan. Draf harus membedakan waktu hitung, tulis, dan bahas.
 
-A. pencatatan pasti belum selesai
-B. waktu akhir pembahasan belum disebut
-C. pengamat tidak boleh mencatat jam
-D. waktu mulai pengamatan belum diketahui sama sekali
+Jika laporan ingin menyebut durasi total sejak 08.00 sampai pembahasan selesai tidak lebih dari 40 menit, syarat yang perlu dibuktikan adalah ... .
 
-**Kunci: B.** Dua puluh menit hanya rentang hingga pencatatan selesai, sedangkan pembahasan berlangsung setelahnya.
+- **A.** pembahasan selesai paling lambat 08.45
+- **B.** pembahasan selesai paling lambat 08.40
+- **C.** pembahasan dimulai paling lambat 08.40 tanpa memeriksa kapan selesai
+- **D.** penulisan selesai sebelum 08.12
 
-## 97. Sulit
+**Kunci: B.** Batas total 40 menit dari 08.00 berarti waktu akhir paling lambat 08.40. Pembahasan mulai 08.25, tetapi akhir belum diketahui.
 
-Kelompok mengamati dua lokasi tanaman pada waktu berbeda. Tanaman dekat jendela diperiksa pagi, sedangkan tanaman di sudut kelas diperiksa siang. Perbedaan daun dicatat, tetapi laporan belum dapat memisahkan pengaruh lokasi dari perbedaan waktu pemeriksaan. Keduanya perlu disebut saat hasil dibandingkan.
+## 97. Sulit — ID 70132
 
-Mengapa draf “Lokasi pasti satu-satunya penyebab perbedaan” perlu diperbaiki?
+Pada Senin pagi, kelompok mencatat warna daun contoh P di dekat jendela sebagai hijau muda. Contoh Q di sudut kelas dicatat hijau tua pada siang hari. Selasa pagi, kedua contoh diperiksa pada tempat masing-masing dan dicatat dengan warna yang sama seperti Senin. Tidak ada data penyebab perbedaan warna.
 
-A. waktu juga berbeda dan pengamatan belum memisahkan pengaruh kedua hal
-B. lokasi tidak pernah dapat berkaitan dengan tanaman
-C. waktu siang membuktikan kedua tanaman sejenis
-D. catatan tidak menyebut perbedaan daun sama sekali
+Apa kegunaan pengamatan Selasa dibanding catatan Senin?
 
-**Kunci: A.** Dua keadaan berubah bersama sehingga penyebab tunggal belum terpisahkan.
+- **A.** Menunjukkan perbedaan warna masih terlihat ketika kedua contoh diperiksa pada pagi hari.
+- **B.** Membuktikan lokasi merupakan satu-satunya sebab karena kedua contoh sama usia.
+- **C.** Membuktikan waktu tidak pernah berhubungan dengan warna daun apa pun.
+- **D.** Menunjukkan Q selalu berubah dari hijau tua ke hijau muda pada pagi hari.
 
-## 98. Sulit
+**Kunci: A.** Pada Selasa, waktu pagi sama untuk kedua contoh dan perbedaannya tetap tercatat. Penyebab belum dapat dipastikan karena faktor lain belum diperiksa.
 
-Kelompok mengamati dua lokasi tanaman pada waktu berbeda. Tanaman dekat jendela diperiksa pagi, sedangkan tanaman di sudut kelas diperiksa siang. Perbedaan daun dicatat, tetapi laporan belum dapat memisahkan pengaruh lokasi dari perbedaan waktu pemeriksaan. Keduanya perlu disebut saat hasil dibandingkan.
+## 98. Sulit — ID 70134
 
-Rencana perbaikan laporan yang paling cermat ialah ...
+Pada Senin pagi, kelompok mencatat warna daun contoh P di dekat jendela sebagai hijau muda. Contoh Q di sudut kelas dicatat hijau tua pada siang hari. Selasa pagi, kedua contoh diperiksa pada tempat masing-masing dan dicatat dengan warna yang sama seperti Senin. Tidak ada data penyebab perbedaan warna.
 
-A. ganti semua data daun dengan dugaan
-B. cantumkan perbedaan lokasi serta waktu dan nyatakan batas perbandingan sebelum meneliti lebih lanjut
-C. tulis bahwa lokasi tidak mempunyai pengaruh dalam keadaan apa pun
-D. hapus waktu agar lokasi tampak sebagai satu-satunya faktor
+Simpulan yang mempertahankan semua pengamatan tanpa klaim penyebab adalah ... .
 
-**Kunci: B.** Pelaporan perlu menjaga informasi yang relevan dan tidak membuat klaim sebab yang melampaui data.
+- **A.** P selalu hijau muda karena jendela, sedangkan Q selalu hijau tua karena sudut kelas.
+- **B.** P hijau muda dan Q hijau tua pada kedua hari; Selasa keduanya diamati pagi, namun sebab perbedaan warna belum diketahui.
+- **C.** Q berubah warna tiap siang, sementara P tidak pernah berubah sepanjang tahun.
+- **D.** Warna keduanya sama pada Selasa, sehingga catatan Senin perlu dihapus.
 
-## 99. Sulit
+**Kunci: B.** Catatan mendukung warna yang sama pada dua hari untuk masing-masing contoh. Hubungan sebab belum diuji.
 
-Laporan meja percobaan harus memuat tujuan, cara, dan hasil. Catatan yang tersedia menyebut pengamat ingin mengetahui keadaan permukaan tiga batu. Batu dilihat dan diraba ringan dengan arahan guru. Dua batu terasa halus dan satu kasar. Penulis belum meneliti asal batu atau kekerasannya dengan alat khusus.
+## 99. Sulit — ID 70136
 
-Susunan laporan yang memenuhi tiga unsur tanpa menambah klaim ialah ...
+Kelompok mengamati permukaan empat batu yang disediakan guru. Batu A dan B tampak halus; C dan D tampak kasar. Dengan arahan guru, mereka menyentuh ringan B dan C: B terasa halus, C kasar. A dan D belum diraba. Pengamatan bertujuan membandingkan hasil melihat dan meraba, bukan menentukan asal atau kekerasan batu.
 
-A. Tujuan mengenali permukaan; cara yang tidak disebut; hasil semua batu sama.
-B. Tujuan menilai harga; cara menebak; hasil dua batu pasti dari sungai.
-C. Tujuan mengenali permukaan tiga batu; cara melihat dan meraba dengan arahan; hasil dua halus dan satu kasar.
-D. Tujuan mengetahui asal; cara memakai alat khusus; hasil semua batu paling keras.
+Kalimat hasil yang paling tepat untuk laporan tujuan, cara, dan hasil itu ialah ... .
 
-**Kunci: C.** Pilihan pertama memuat tujuan, cara yang benar-benar dilakukan, dan hasil yang sesuai.
+- **A.** A dan B tampak halus dan telah diraba; C dan D seluruhnya tampak kasar tetapi tidak diraba.
+- **B.** Keempat batu sudah diraba sehingga hasil melihat tidak diperlukan.
+- **C.** A dan B tampak halus, C dan D tampak kasar; rabaan pada B dan C sesuai pengamatan visual, A dan D belum diraba.
+- **D.** B hanya terasa kasar dan C hanya terasa halus; keduanya tidak sesuai catatan visual.
 
-## 100. Sulit
+**Kunci: C.** Catatan melihat mencakup empat batu, sedangkan sentuhan hanya B dan C yang hasilnya sesuai tampilan.
 
-Laporan meja percobaan harus memuat tujuan, cara, dan hasil. Catatan yang tersedia menyebut pengamat ingin mengetahui keadaan permukaan tiga batu. Batu dilihat dan diraba ringan dengan arahan guru. Dua batu terasa halus dan satu kasar. Penulis belum meneliti asal batu atau kekerasannya dengan alat khusus.
+## 100. Sulit — ID 70138
 
-Penutup yang paling tepat ialah ...
+Kelompok mengamati permukaan empat batu yang disediakan guru. Batu A dan B tampak halus; C dan D tampak kasar. Dengan arahan guru, mereka menyentuh ringan B dan C: B terasa halus, C kasar. A dan D belum diraba. Pengamatan bertujuan membandingkan hasil melihat dan meraba, bukan menentukan asal atau kekerasan batu.
 
-A. Permukaan tiga batu yang diamati berbeda; asal dan kekerasan dengan alat khusus belum diteliti.
-B. Dua batu halus pasti paling lunak karena tidak diuji.
-C. Semua batu halus pasti berasal dari tempat yang sama.
-D. Satu batu kasar membuktikan semua batu di lokasi lain kasar.
+Jika kelompok hendak menilai kesesuaian antara hasil melihat dan meraba untuk semua empat batu, pekerjaan tambahan apa yang diperlukan?
 
-**Kunci: A.** Penutup merangkum perbedaan serta menjaga batas jenis pemeriksaan.
+- **A.** Meraba A dan D dengan arahan guru, lalu membandingkan hasil dengan catatan tampilan masing-masing.
+- **B.** Mengulang meraba B dan C saja, lalu menganggap hasil semua batu sama.
+- **C.** Mengukur kekerasan A dan D saja dan mengganti catatan tampilan dengan angka.
+- **D.** Menanyakan asal batu kepada guru tanpa memeriksa permukaan A dan D.
+
+**Kunci: A.** B dan C sudah memiliki dua jenis catatan. A dan D belum diraba, sehingga diperlukan hasil itu untuk membandingkan dua cara pada tiap batu.

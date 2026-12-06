@@ -1,1115 +1,1147 @@
-## 1. Mudah
+# Perangkat program dan data — revisi bahasa 4 Desember 2026
 
-Salsa memegang papan ketik untuk mengetik nama tanaman. Bagian yang dapat disentuh itu termasuk ...
+Materi mengenalkan perangkat fisik, instruksi program, dan data melalui contoh rekaan serta model kartu. Gunakan bahan yang disiapkan guru; soal tidak meminta pengoperasian perangkat nyata atau pengumpulan data pribadi.
 
-A. data nama tanaman
-B. perangkat fisik
-C. aturan penulisan huruf
-D. program pengetikan
+## 1. Mudah — ID 48842
 
-**Kunci: B.** Papan ketik adalah benda fisik. Nama yang dimasukkan menjadi data, sedangkan program mengatur pekerjaan yang dilakukan komputer.
 
-## 2. Mudah
 
-Guru membuka program melukis agar gerakan penunjuk dapat menjadi garis. Yang mengatur cara garis dibuat ialah ...
+![Ilustrasi perangkat, program atau data](gambar/revisi-digital2-perangkat-001.png)
 
-A. instruksi dalam program
-B. foto yang belum dibuka
-C. nama anak yang duduk
-D. warna meja komputer
+ Salsa mengetik kata daun dengan papan ketik. Mana benda fisik yang dipakai untuk memberi masukan?
 
-**Kunci: A.** Program memuat instruksi untuk melakukan pekerjaan, termasuk menggambar garis. Program bekerja melalui perangkat; warna meja dan identitas pengguna tidak menentukan cara garis dibuat.
+- **A.** Kata daun
+- **B.** Papan ketik
+- **C.** Program menulis
+- **D.** Aturan penulisan
 
-## 3. Mudah
+**Kunci: B.** Papan ketik merupakan perangkat yang bisa disentuh. Kata daun adalah data dan program menjalankan instruksi penulisan.
 
-Foto kucing tersimpan di komputer. Dalam pembagian perangkat, program, dan data, isi foto itu merupakan ...
+## 2. Mudah — ID 48844
 
-A. perangkat fisik
-B. orang yang memotret
-C. program kamera
-D. data
+Ketika Rani menggambar pada aplikasi, pilihan kuas menghasilkan garis pada layar. Apa yang mengatur cara garis dibuat?
 
-**Kunci: D.** Data adalah isi yang dapat disimpan atau diolah, misalnya foto. Kamera merupakan perangkat dan program kamera mengatur pengambilan atau pengolahan foto.
+- **A.** Instruksi dalam program menggambar
+- **B.** Foto contoh yang belum dipilih
+- **C.** Warna meja
+- **D.** Nama gambar
 
-## 4. Mudah
+**Kunci: A.** Program memuat instruksi yang mengatur bagaimana data gambar diolah melalui pilihan pengguna.
 
-Nando merekam suara hujan. Isi rekaman yang dapat diputar kembali termasuk ...
+## 3. Mudah — ID 48846
 
-A. tombol pengeras suara
-B. data suara
-C. mikrofon fisik
-D. program pemutar
+Nino membuka gambar kucing yang sudah tersedia pada komputer. Isi gambar digital itu termasuk ...
 
-**Kunci: B.** Rekaman berisi data suara. Mikrofon menangkap suara, program pemutar menjalankan instruksi untuk memutar rekaman, dan tombol adalah bagian perangkat.
+- **A.** Perangkat fisik
+- **B.** Program kamera
+- **C.** Pengguna
+- **D.** Data
 
-## 5. Mudah
+**Kunci: D.** Isi gambar adalah informasi yang dapat disimpan dan ditampilkan, yakni data.
 
-Program membaca angka 6 lalu menampilkannya pada layar. Yang menjadi data angka pada kegiatan itu ialah ...
+## 4. Mudah — ID 48848
 
-A. 6
-B. program penampil
-C. layar
-D. kabel layar
+Guru memainkan rekaman bunyi hujan yang sudah tersedia. Mana bagian yang merupakan data?
 
-**Kunci: A.** Angka 6 adalah isi yang digunakan program. Layar dan kabel merupakan bagian fisik, sedangkan program mengatur tindakan terhadap data itu.
+- **A.** Speaker
+- **B.** Isi rekaman bunyi hujan
+- **C.** Program pemutar suara
+- **D.** Tombol fisik speaker
 
-## 6. Mudah
+**Kunci: B.** Rekaman adalah isi suara yang diolah pemutar. Speaker adalah perangkat untuk memberikan keluaran bunyi.
 
-Tari ingin mengubah gambar digital memakai alat kuas pada layar. Yang perlu dibuka ialah ...
+## 5. Mudah — ID 48850
 
-A. foto papan ketik
-B. rekaman suara hujan
-C. daftar nama printer
-D. program menggambar
+Sebuah program menampilkan angka 6. Manakah data yang ditampilkan?
 
-**Kunci: D.** Program menggambar menyediakan instruksi dan alat untuk mengubah gambar. Foto alat atau daftar nama alat tidak berubah menjadi program hanya karena terlihat di layar.
+- **A.** 6
+- **B.** Layar
+- **C.** Program penampil
+- **D.** Papan ketik
 
-## 7. Mudah
+**Kunci: A.** Angka 6 adalah isi informasi. Program mengatur tampilannya dan layar merupakan perangkat keluaran.
 
-Ada gambar tombol piano di layar. Saat disentuh, program memainkan bunyi. Gambar tombol yang tampak itu merupakan ...
+## 6. Mudah — ID 48852
 
-A. papan ketik fisik yang berubah menjadi kaca
-B. speaker yang dapat ditarik keluar dari gambar
-C. tampilan yang dibuat program, bukan piano fisik di dalam layar
-D. piano kayu kecil yang disimpan di layar
+Tari ingin mewarnai gambar yang disiapkan guru. Program mana sesuai untuk tugas itu?
 
-**Kunci: C.** Gambar tombol adalah tampilan. Perangkat layar menerima sentuhan jika mendukungnya, lalu program mengatur bunyi; benda yang digambar tidak hadir secara fisik di dalam layar.
+- **A.** Program pemutar rekaman saja
+- **B.** Program penampil jam saja
+- **C.** Program penghitung angka saja
+- **D.** Program menggambar
 
-## 8. Mudah
+**Kunci: D.** Program menggambar menjalankan pekerjaan mengolah gambar. Fungsi yang dibatasi pada pilihan lain tidak sesuai tugas.
 
-Sebuah printer hanya dapat mencetak. Guru ingin menangkap suara burung menjadi rekaman baru. Alat yang sesuai untuk menangkap suara ialah ...
+## 7. Mudah — ID 48854
 
-A. printer tersebut
-B. papan ketik tanpa mikrofon
-C. mikrofon
-D. layar biasa
+Pada layar terdapat gambar tuts piano. Program musik yang digunakan mengeluarkan bunyi ketika tuts gambar dipilih. Gambar tuts itu disebut ...
 
-**Kunci: C.** Mikrofon menangkap suara sebagai data. Fungsi alat lain dibatasi dalam soal, sehingga tidak ada pilihan gabungan yang juga dapat merekam suara.
+- **A.** Piano fisik di dalam layar.
+- **B.** Rekaman sebuah piano lengkap.
+- **C.** Tampilan yang mewakili pilihan pada program.
+- **D.** Speaker fisik.
 
-## 9. Mudah
+**Kunci: C.** Gambar tuts bukan benda piano. Program mengolah pilihan pada tampilan dan perangkat keluaran menghasilkan bunyi.
 
-Pada komputer sekolah ada program berhitung dan program menggambar. Mengapa keduanya disebut program?
+## 8. Mudah — ID 48856
 
-A. keduanya merupakan foto hasil pekerjaan
-B. keduanya adalah kabel penyambung
-C. keduanya selalu dapat dipegang terpisah dari komputer
-D. keduanya memuat instruksi untuk menjalankan tugas
+Pada daftar perangkat, alat mana berfungsi menerima masukan berupa suara?
 
-**Kunci: D.** Program dibedakan melalui isinya berupa instruksi. Tugasnya dapat berbeda, tetapi program tidak sama dengan foto hasil pekerjaan atau kabel fisik.
+- **A.** Layar
+- **B.** Printer yang hanya mencetak
+- **C.** Mikrofon
+- **D.** Papan ketik
 
-## 10. Mudah
+**Kunci: C.** Mikrofon menerima suara sebagai masukan. Perekaman nyata perlu izin dan pendampingan, bukan bagian dari tugas pilihan ganda ini.
 
-Layar menunjukkan kata “mangga”. Mana yang merupakan perangkatnya?
+## 9. Mudah — ID 48858
 
-A. layar yang menampilkan kata
-B. isi tulisan yang tersimpan
-C. aturan memilih huruf
-D. kata mangga itu sendiri
+Komputer memiliki program membaca cerita dan program menggambar. Apa kesamaan keduanya sebagai program?
 
-**Kunci: A.** Layar adalah benda fisik tempat tampilan muncul. Kata yang ditampilkan merupakan data; aturan program mengatur bagaimana data ditampilkan.
+- **A.** Keduanya merupakan data foto.
+- **B.** Keduanya adalah benda fisik.
+- **C.** Keduanya hanya mempunyai satu hasil yang sama.
+- **D.** Berisi instruksi untuk menjalankan tugas.
 
-## 11. Mudah
+**Kunci: D.** Program menjalankan instruksi. Tugas dan hasil yang berbeda tidak mengubah perannya sebagai program.
 
-Sebelum tombol MULAI ditekan, robot mainan tidak menjalankan urutan langkahnya. Tombol itu membantu pengguna ...
+## 10. Mudah — ID 48860
 
-A. mengubah isi foto menjadi roda
-B. mengganti semua program dengan tangan
-C. membuat robot mengetahui keinginan tanpa pesan
-D. memberikan perintah mulai kepada perangkat
 
-**Kunci: D.** Tombol dapat digunakan untuk memberi perintah yang dikenali sistem. Robot menjalankan instruksi yang tersedia, bukan membaca keinginan pengguna tanpa masukan.
 
-## 12. Mudah
+![Ilustrasi perangkat, program atau data](gambar/revisi-digital2-perangkat-010.png)
 
-Lina melihat sebuah ikon tempat sampah pada program. Ikon itu merupakan ...
+ Pada layar terlihat kata mangga. Manakah yang tetap merupakan perangkat fisik?
 
-A. gambar penanda fungsi pada tampilan
-B. bukti bahwa semua data sudah terhapus
-C. alat yang mengangkut kertas dari meja
-D. tempat sampah sungguhan di belakang layar
+- **A.** Layar
+- **B.** Kata mangga
+- **C.** Berkas berisi tulisan
+- **D.** Instruksi menampilkan tulisan
 
-**Kunci: A.** Ikon mewakili fungsi pada tampilan. Melihat ikon saja tidak berarti tindakan sudah dijalankan atau benda nyata ada di dalam perangkat.
+**Kunci: A.** Layar berupa benda fisik. Kata adalah data, sedangkan instruksi berada pada program.
 
-## 13. Mudah
+## 11. Mudah — ID 48862
+
+Pada permainan kertas, kartu bertuliskan MULAI diserahkan kepada teman yang memerankan pembaca aturan. Apa peran kartu itu?
+
+- **A.** Menjadi hasil gambar.
+- **B.** Menjadi warna latar.
+- **C.** Menjadi data foto.
+- **D.** Memberi instruksi mulai.
+
+**Kunci: D.** Kartu MULAI mewakili perintah untuk memulai aturan permainan kertas, bukan hasil yang akan ditampilkan.
+
+## 12. Mudah — ID 48864
+
+Ari melihat ikon kuas pada program menggambar. Apa yang diwakili ikon itu?
+
+- **A.** Pilihan fungsi menggambar pada tampilan.
+- **B.** Kuas kayu di dalam komputer.
+- **C.** Gambar yang pasti sudah selesai.
+- **D.** Rekaman bunyi kuas.
+
+**Kunci: A.** Ikon adalah simbol fungsi pada tampilan. Melihat ikon belum berarti fungsi sudah digunakan.
+
+## 13. Mudah — ID 48866
 
 Pada permainan kartu, satu kartu bertuliskan “tampilkan lingkaran”. Kartu itu mewakili ...
 
-A. data foto keluarga
-B. pengguna komputer
-C. layar fisik
-D. instruksi
+- **A.** data foto keluarga
+- **B.** pengguna komputer
+- **C.** layar fisik
+- **D.** instruksi
 
 **Kunci: D.** Kalimat itu memerintahkan tindakan, yaitu menampilkan lingkaran. Pada permainan ini kartu mewakili instruksi, walaupun kartunya sendiri tentu berupa benda fisik.
 
-## 14. Mudah
+## 14. Mudah — ID 48868
 
-Program pemutar sudah terbuka, tetapi belum ada rekaman yang dipilih. Untuk memutar rekaman hujan, isi yang perlu dipilih adalah ...
+Guru membuka program pemutar suara. Ia ingin memperdengarkan rekaman hujan yang sudah disiapkan. Apa yang masih perlu dipilih?
 
-A. warna casing komputer
-B. gambar kabel listrik
-C. nama pembuat meja
-D. data rekaman hujan
+- **A.** Foto hujan
+- **B.** Program menggambar
+- **C.** Gambar speaker
+- **D.** Data rekaman hujan
 
-**Kunci: D.** Program melakukan tugas terhadap data yang sesuai. Warna atau gambar benda lain tidak menyediakan rekaman hujan yang diminta.
+**Kunci: D.** Pemutar memerlukan isi suara yang sesuai. Foto hujan adalah data gambar, bukan rekaman suara.
 
-## 15. Mudah
+## 15. Mudah — ID 48870
 
 Pada komputer, program yang sama dipakai dua anak untuk menggambar dua rumah berbeda. Hal itu menunjukkan bahwa ...
 
-A. dua rumah pasti dibuat oleh dua layar berbeda
-B. satu program dapat digunakan menghasilkan data yang berbeda
-C. data dan perangkat fisik selalu sama
-D. program selalu menghasilkan satu gambar yang sama
+- **A.** dua rumah pasti dibuat oleh dua layar berbeda
+- **B.** satu program dapat digunakan menghasilkan data yang berbeda
+- **C.** data dan perangkat fisik selalu sama
+- **D.** program selalu menghasilkan satu gambar yang sama
 
 **Kunci: B.** Alat dan instruksi program dapat dipakai berulang dengan pilihan pengguna yang berbeda. Hasil karya menjadi data yang dapat berbeda walaupun programnya sama.
 
-## 16. Mudah
+## 16. Mudah — ID 48872
 
 Guru membandingkan foto seekor ikan dan kamera yang dipakai memotretnya. Pasangan yang tepat ialah ...
 
-A. foto sebagai data, kamera sebagai perangkat
-B. foto sebagai perangkat, kamera sebagai data
-C. keduanya program
-D. kamera sebagai program, foto sebagai pengguna
+- **A.** foto sebagai data, kamera sebagai perangkat
+- **B.** foto sebagai perangkat, kamera sebagai data
+- **C.** keduanya program
+- **D.** kamera sebagai program, foto sebagai pengguna
 
 **Kunci: A.** Kamera adalah alat fisik, sedangkan isi foto merupakan data. Nama benda yang muncul dalam foto tidak mengubah foto menjadi benda fisik itu sendiri.
 
-## 17. Mudah
+## 17. Mudah — ID 48874
 
-Saat melihat video cara menanam, Dewa menekan JEDA. Mengapa tayangan dapat berhenti sementara?
+Video cerita berhenti sementara ketika guru memilih JEDA pada pemutar. Apa arti jeda?
 
-A. semua data video pasti hilang
-B. layar berubah menjadi kertas
-C. tanaman dalam video sedang beristirahat
-D. program menjalankan perintah jeda
+- **A.** Video pasti terhapus.
+- **B.** Layar berhenti menjadi perangkat.
+- **C.** Isi video diganti menjadi foto lain.
+- **D.** Program menghentikan pemutaran sementara.
 
-**Kunci: D.** Jeda adalah perintah pemutaran. Berhenti sementara tidak berarti menghapus data video atau mengubah benda di luar komputer.
+**Kunci: D.** Jeda mengubah pemutaran, bukan menghapus data sumber.
 
-## 18. Mudah
+## 18. Mudah — ID 48876
 
 Berkas cerita digital berisi kalimat tentang kelinci. Yang termasuk isi data adalah ...
 
-A. speaker yang dipasang
-B. kalimat ceritanya
-C. tombol fisik di samping layar
-D. kotak komputer
+- **A.** speaker yang dipasang
+- **B.** kalimat ceritanya
+- **C.** tombol fisik di samping layar
+- **D.** kotak komputer
 
 **Kunci: B.** Kalimat cerita merupakan isi yang dapat dibaca dan diolah. Speaker, kotak komputer, dan tombol adalah perangkat fisik.
 
-## 19. Mudah
+## 19. Mudah — ID 48878
 
-Di tablet ada program kamera, tetapi lubang kamera tertutup penutup. Agar dapat memotret benda di depan tablet, diperlukan ...
+Guru memperlihatkan kartu bertuliskan program kamera dan kartu bergambar kamera. Apa peran kamera fisik dalam kegiatan mengambil foto dengan izin?
 
-A. foto penutup kamera sebagai pengganti kamera
-B. program kamera saja, tanpa alat penangkap gambar
-C. nama benda yang diketik saja sebagai foto benda
-D. kamera fisik yang dapat melihat benda serta program yang sesuai
+- **A.** Program yang mengatur tampilan foto.
+- **B.** Foto yang sudah tersimpan.
+- **C.** Nama berkas gambar.
+- **D.** Perangkat untuk menangkap gambar.
 
-**Kunci: D.** Program tidak menggantikan kebutuhan alat untuk menangkap gambar baru. Membuka penutup dilakukan sesuai petunjuk pendamping tanpa membongkar alat.
+**Kunci: D.** Kamera merupakan perangkat masukan gambar; program dan data hasil adalah bagian yang berbeda. Penggunaan kamera nyata perlu izin dan pendampingan.
 
-## 20. Mudah
+## 20. Mudah — ID 48880
 
-Putu mematikan suara lewat tombol dalam program. Yang berubah pada kegiatan itu ialah ...
+Saat rekaman cerita diputar, guru memilih bisu. Suara tidak terdengar, tetapi rekaman tetap tercatat. Bagian apa yang berubah?
 
-A. semua rekaman pasti terhapus
-B. pengaturan kerja program saat memutar bunyi
-C. foto di komputer berubah menjadi suara
-D. speaker berubah menjadi program
+- **A.** Data rekaman menjadi foto
+- **B.** Pengaturan pemutaran suara
+- **C.** Jenis perangkat speaker
+- **D.** Jumlah berkas pasti bertambah
 
-**Kunci: B.** Pengaturan dapat mengubah cara program bekerja. Mematikan suara tidak dengan sendirinya menghapus rekaman atau mengubah jenis perangkat fisik.
+**Kunci: B.** Pilihan bisu mengubah keluaran suara. Keterangan menyatakan data rekaman tidak dihapus.
 
-## 21. Mudah
+## 21. Mudah — ID 48882
 
 Mana pasangan yang terdiri atas perangkat dan program?
 
-A. foto burung dan rekaman hujan
-B. papan ketik fisik dan program menulis
-C. cerita digital dan daftar angka
-D. program menggambar dan program musik
+- **A.** foto burung dan rekaman hujan
+- **B.** papan ketik fisik dan program menulis
+- **C.** cerita digital dan daftar angka
+- **D.** program menggambar dan program musik
 
 **Kunci: B.** Papan ketik adalah perangkat fisik dan program menulis berisi instruksi. Tiga pasangan lainnya berisi sesama data atau sesama program.
 
-## 22. Mudah
+## 22. Mudah — ID 48884
 
-Ayu ingin mendengarkan rekaman yang sudah tersedia. Perangkat untuk mengeluarkan bunyinya ialah ...
+Mana alat yang berfungsi menghasilkan bunyi dari rekaman yang tersedia?
 
-A. pemindai yang hanya membaca kertas
-B. kamera yang hanya memotret
-C. mikrofon yang hanya merekam
-D. speaker
+- **A.** Mikrofon
+- **B.** Kamera
+- **C.** Printer
+- **D.** Speaker
 
-**Kunci: D.** Speaker menghasilkan bunyi yang didengar. Alat lain pada pilihan mempunyai fungsi menangkap masukan yang berbeda.
+**Kunci: D.** Speaker menghasilkan keluaran bunyi. Mikrofon dan kamera menerima masukan berbeda, printer mencetak.
 
-## 23. Mudah
+## 23. Mudah — ID 48886
 
 Sebuah foto gitar dibuka pada program penampil gambar yang tidak memutar suara. Mengapa foto itu tidak otomatis menghasilkan bunyi gitar?
 
-A. program penampil gambar selalu berisi semua lagu
-B. setiap foto gitar seharusnya memainkan lagu sendiri
-C. data foto menunjukkan tampilan gitar, bukan rekaman bunyinya
-D. gambar gitar berarti ada gitar fisik di dalam layar
+- **A.** program penampil gambar selalu berisi semua lagu
+- **B.** setiap foto gitar seharusnya memainkan lagu sendiri
+- **C.** data foto menunjukkan tampilan gitar, bukan rekaman bunyinya
+- **D.** gambar gitar berarti ada gitar fisik di dalam layar
 
 **Kunci: C.** Foto berisi data gambar. Pada program yang disebut, menampilkan gambar gitar tidak sama dengan memainkan alat atau memutar rekaman suara gitar.
 
-## 24. Mudah
+## 24. Mudah — ID 48888
 
 
 
-![Ilustrasi soal](gambar/01-kartu-perangkat.png)
+![Ilustrasi perangkat, program atau data](gambar/01-kartu-perangkat.png)
 
- Kartu yang mewakili program melukis adalah ...
+ Kartu mana mewakili program yang digunakan untuk melukis?
 
-A. D
-B. C
-C. A
-D. B
+- **A.** A
+- **B.** C
+- **C.** D
+- **D.** B
 
-**Kunci: D.** Kartu B bertuliskan Program melukis. A dan D mewakili perangkat fisik, sedangkan C mewakili data foto.
+**Kunci: D.** B berlabel Program melukis. A dan D perangkat fisik, C data foto.
 
-## 25. Mudah
+## 25. Mudah — ID 48890
 
-Riko berkata, “Ada gambar printer di layar, berarti kita sudah punya printer untuk mencetak kertas.” Bagian yang perlu diperbaiki adalah ...
+Dito melihat ikon printer pada layar. Ia mengira ikon itu sudah menyediakan printer fisik. Apa yang perlu ia pahami?
 
-A. layar selalu mengeluarkan kertas dari gambar
-B. setiap gambar di layar pasti program pencetak
-C. gambar printer tidak menggantikan printer fisik
-D. printer fisik hanyalah nama lain data foto
+- **A.** Ikon adalah perangkat printer yang sama dengan kertas.
+- **B.** Ikon otomatis menghasilkan kertas tanpa perangkat.
+- **C.** Ikon mewakili printer atau fungsi cetak; bukan perangkat fisik.
+- **D.** Ikon merupakan data rekaman suara.
 
-**Kunci: C.** Gambar mewakili benda, bukan menyediakan fungsi fisik benda itu. Mencetak pada kertas memerlukan perangkat pencetak yang sesuai.
+**Kunci: C.** Ikon printer merupakan gambar atau penanda fungsi. Mencetak nyata membutuhkan perangkat yang sesuai.
 
-## 26. Mudah
+## 26. Mudah — ID 48892
 
-Daftar nilai 7, 8, dan 9 dibuka dalam program. Daftar angka itu disebut data karena ...
+Pada contoh lembar digital terdapat daftar angka 7, 8, 9. Mengapa angka itu disebut data?
 
-A. selalu merupakan tombol fisik
-B. merupakan orang yang menilai
-C. berisi informasi yang digunakan program
-D. dapat mengatur semua program sendiri
+- **A.** Angka merupakan tombol fisik.
+- **B.** Angka mengatur semua program dengan sendirinya.
+- **C.** Angka berisi informasi yang dapat digunakan program.
+- **D.** Angka merupakan speaker.
 
-**Kunci: C.** Data adalah isi informasi yang digunakan atau diolah. Angka yang tersimpan tidak menjadi perangkat atau pengguna hanya karena dipakai program.
+**Kunci: C.** Data ialah isi informasi yang disimpan, ditampilkan atau diolah. Daftar rekaan ini bukan nilai siswa nyata.
 
-## 27. Mudah
+## 27. Mudah — ID 48894
 
-Sebuah program meminta anak memilih warna sebelum menggambar. Siapa yang memberi pilihan warnanya pada kegiatan itu?
+Program menggambar meminta pilihan warna. Rani memilih biru. Siapa yang memberikan data pilihan warna itu?
 
-A. meja komputer
-B. foto yang belum dibuka
-C. kabel layar
-D. pengguna
+- **A.** Layar sebagai program
+- **B.** Bingkai sebagai perangkat pemilih
+- **C.** Data foto yang belum dibuka
+- **D.** Rani sebagai pengguna
 
-**Kunci: D.** Pengguna memberikan pilihan melalui alat masukan. Program menjalankan instruksi sesuai pilihan yang diterima.
+**Kunci: D.** Pengguna memberi masukan, sedangkan program menjalankan instruksi sesuai pilihan itu.
 
-## 28. Mudah
+## 28. Mudah — ID 48896
 
-Kartu tugas memuat dua hal: “huruf A” dan “tampilkan huruf yang dipilih”. Dalam permainan ini, yang merupakan instruksi ialah ...
+Pada kartu kertas ada huruf A dan aturan “tampilkan huruf yang dipilih”. Mana yang mewakili instruksi?
 
-A. tampilkan huruf yang dipilih
-B. huruf A
-C. kertas tempat kartu dicetak
-D. warna tinta pada kartu
+- **A.** Tampilkan huruf yang dipilih
+- **B.** Huruf A
+- **C.** Kertas kartu
+- **D.** Warna tinta
 
-**Kunci: A.** Instruksi menyatakan tindakan yang harus dilakukan. Huruf A adalah isi yang dapat digunakan oleh instruksi tersebut; bahan kartunya merupakan benda fisik.
+**Kunci: A.** Instruksi menyatakan tindakan. Huruf A merupakan isi yang digunakan, sedangkan kartu fisik adalah media permainan.
 
-## 29. Mudah
+## 29. Mudah — ID 48898
 
-Gambar buah di layar dihapus dari tampilan oleh program. Apakah buah asli di meja ikut hilang?
+Gambar apel tidak lagi ditampilkan pada layar. Apel asli di meja tetap ada. Mengapa?
 
-A. tidak, perubahan tampilan tidak menghapus buah asli
-B. ya, semua gambar terhubung langsung dengan bendanya
-C. ya, layar menarik buah dari meja
-D. pasti, selama warna gambar sama dengan buah
+- **A.** Data gambar berbeda dari benda yang digambarkan.
+- **B.** Benda di layar dan di meja selalu satu benda fisik.
+- **C.** Layar mencetak apel baru setiap kali gambar ditampilkan.
+- **D.** Semua perubahan data memindahkan benda nyata.
 
-**Kunci: A.** Data gambar dan benda yang digambar berbeda. Tindakan terhadap tampilan tidak otomatis mengubah benda fisik di luar perangkat.
+**Kunci: A.** Perubahan tampilan tidak mengubah benda nyata di luar perangkat.
 
-## 30. Mudah
+## 30. Mudah — ID 48900
 
 Komputer dipakai menulis puisi, menggambar, dan memutar musik dengan program berbeda. Kesimpulan yang sesuai ialah ...
 
-A. perangkat yang sama dapat mendukung beberapa tugas melalui program yang sesuai
-B. semua program melakukan pekerjaan yang persis sama
-C. setiap tugas selalu memerlukan kotak komputer baru
-D. data puisi dan data musik harus selalu identik
+- **A.** perangkat yang sama dapat mendukung beberapa tugas melalui program yang sesuai
+- **B.** semua program melakukan pekerjaan yang persis sama
+- **C.** setiap tugas selalu memerlukan kotak komputer baru
+- **D.** data puisi dan data musik harus selalu identik
 
 **Kunci: A.** Perangkat dapat menjalankan berbagai program yang didukungnya. Perbedaan tugas tidak selalu memerlukan perangkat fisik yang berbeda.
 
-## 31. Sedang
+## 31. Sedang — ID 48902
 
-Alma mengetik kata “laut”, lalu program mengganti semua hurufnya menjadi huruf besar. Setelah itu tampak “LAUT”. Apa yang berubah?
+Alma memakai program penulis yang mengubah contoh kata laut menjadi LAUT. Apa yang berbeda pada hasilnya?
 
-A. papan ketik menjadi perangkat baru
-B. pengguna berganti orang
-C. bentuk penulisan data, sesuai instruksi program
-D. meja menjadi tempat penyimpanan
+- **A.** Papan ketik berubah bentuk.
+- **B.** Program menjadi perangkat fisik.
+- **C.** Bentuk penulisan data menjadi huruf kapital.
+- **D.** Pengguna menjadi data suara.
 
-**Kunci: C.** Isi yang diolah adalah kata, dan program mengubah penulisan hurufnya. Tidak ada informasi bahwa alat atau orang diganti.
+**Kunci: C.** Kata yang diolah tetap kata laut, tetapi penulisan huruf berubah sesuai instruksi.
 
-## 32. Sedang
+## 32. Sedang — ID 48904
 
-Ruang kelas mempunyai satu laptop dan dua program menggambar. Bima berkata ada tiga perangkat. Mengapa hitungannya tidak tepat?
+Satu laptop dicatat memiliki dua program berbeda untuk menggambar. Berapa laptop fisik disebutkan?
 
-A. setiap program selalu dihitung sebagai dua laptop
-B. laptop tidak boleh disebut perangkat
-C. dua program bukan dua benda fisik tambahan
-D. jumlah program harus sama dengan jumlah layar
+- **A.** Dua
+- **B.** Tiga
+- **C.** Satu
+- **D.** Empat
 
-**Kunci: C.** Jumlah program tidak sama dengan jumlah perangkat fisik. Satu laptop dapat menyimpan atau menjalankan lebih dari satu program.
+**Kunci: C.** Satu laptop adalah perangkat. Dua program di dalamnya tidak berarti dua laptop tambahan.
 
-## 33. Sedang
+## 33. Sedang — ID 48906
 
-Sebuah permainan hanya dapat membaca data berupa gambar. Guru menyiapkan rekaman suara, foto daun, teks lagu, dan daftar angka. Data yang sesuai batas permainan itu ialah ...
+Sebuah program contoh hanya menerima gambar digital. Pilihan data mana cocok?
 
-A. rekaman suara
-B. foto daun
-C. teks lagu
-D. daftar angka
+- **A.** Rekaman hujan
+- **B.** Foto daun
+- **C.** Cerita tertulis
+- **D.** Daftar angka
 
-**Kunci: B.** Foto merupakan data gambar. Soal membatasi jenis masukan permainan, sehingga data lain belum memenuhi jenis yang diminta meskipun semuanya data digital.
+**Kunci: B.** Foto adalah data gambar. Tiga pilihan lain adalah data suara, teks, atau angka.
 
-## 34. Sedang
+## 34. Sedang — ID 48908
 
-Program P menampilkan gambar yang dipilih tanpa mengubahnya. Program Q selalu memberi bingkai pada gambar yang dipilih. Keduanya menerima foto yang sama. Perbedaan hasil yang dapat dijelaskan ialah ...
+Program P menampilkan foto tanpa perubahan. Q menampilkan foto dengan bingkai. Keduanya memakai gambar bunga yang sama. Apa sumber perbedaan hasil yang dinyatakan?
 
-A. foto yang dipilih pasti dua foto berbeda
-B. pengguna P pasti lebih tua
-C. bingkai berasal dari perbedaan instruksi program
-D. kamera pembuat foto pasti berbeda
+- **A.** Data awal foto berbeda.
+- **B.** Jumlah perangkat yang pasti berbeda.
+- **C.** Instruksi program yang berbeda.
+- **D.** Warna meja pengguna.
 
-**Kunci: C.** Data awal dinyatakan sama. Perbedaan aturan P dan Q menjelaskan perbedaan bingkai tanpa perlu mengarang perbedaan kamera atau pengguna.
+**Kunci: C.** Foto awal sama. P dan Q mempunyai aturan tampilan yang berbeda, sehingga bingkainya berbeda.
 
-## 35. Sedang
+## 35. Sedang — ID 48910
 
-Pada model, tombol fisik B mengirim perintah cetak. Program yang aktif hanya dapat menampilkan gambar, tidak mendukung cetak. Printer baik dan terhubung. Menekan B belum cukup karena ...
+Pada kartu contoh, layar dan program penampil gambar tersedia. Tugas meminta memutar rekaman hujan. Program penampil hanya menampilkan gambar. Apa yang belum sesuai?
 
-A. gambar harus menjadi tombol lebih dahulu
-B. printer baik berarti semua program pasti mencetak
-C. program aktif tidak menjalankan tugas cetak
-D. tombol fisik selalu merupakan data foto
+- **A.** Layar pasti berubah menjadi mikrofon.
+- **B.** Rekaman harus menjadi perangkat.
+- **C.** Program belum mendukung data suara.
+- **D.** Gambar pasti sudah memuat semua suara.
 
-**Kunci: C.** Fungsi fisik printer saja belum menyediakan instruksi cetak pada program yang dipakai. Batas tugas program diberikan langsung dalam soal.
+**Kunci: C.** Kemampuan program perlu sesuai jenis data dan tugas. Program gambar yang dibatasi tidak dapat memutar audio.
 
-## 36. Sedang
+## 36. Sedang — ID 48912
 
-Kamera mengambil foto pohon. Setelah foto terlihat di layar, pohon asli dipindah. Foto tidak berubah karena belum diambil ulang. Ini menunjukkan ...
+Foto mainan menunjukkan posisi mainan saat foto dibuat. Pada gambar berikutnya, mainan asli diletakkan berbeda, tetapi foto lama tetap sama. Mengapa?
 
-A. layar harus selalu mengikuti benda di luar perangkat
-B. pohon yang baru dipindah pasti menghilang dari dunia nyata
-C. data foto merekam keadaan saat pengambilan, tidak selalu mengikuti keadaan baru
-D. kamera pasti rusak
+- **A.** Setiap foto selalu mengikuti benda asli secara langsung.
+- **B.** Mainan asli berubah menjadi program.
+- **C.** Foto lama merekam keadaan saat dibuat.
+- **D.** Layar pasti rusak.
 
-**Kunci: C.** Foto yang sudah diambil berisi rekaman saat itu. Perubahan objek sesudah pengambilan tidak otomatis memperbarui data foto.
+**Kunci: C.** Foto tersimpan tidak otomatis memperbarui diri ketika benda yang digambarkan berubah.
 
-## 37. Sedang
+## 37. Sedang — ID 48914
 
-Guru membawa kartu bertuliskan “rekaman lagu”, “program pemutar”, dan “speaker fisik”. Urutan isi, instruksi, alat yang tepat adalah ...
 
-A. rekaman lagu — speaker — program pemutar
-B. speaker — rekaman lagu — program pemutar
-C. rekaman lagu — program pemutar — speaker
-D. program pemutar — speaker — rekaman lagu
 
-**Kunci: C.** Rekaman berisi data suara, program menjalankan instruksi pemutaran, dan speaker merupakan alat untuk menghasilkan bunyi.
+![Ilustrasi perangkat, program atau data](gambar/revisi-digital2-perangkat-037.png)
 
-## 38. Sedang
+ Pada tiga kartu terdapat data rekaman, program pemutar, dan speaker. Urutan kategori ketiganya adalah ...
 
-Tiap komputer pada pameran hanya menjalankan satu program saat diamati. Ada empat komputer: dua membuka program gambar dan dua program musik. Yang pasti berjumlah empat adalah ...
+- **A.** Perangkat, data, program
+- **B.** Program, perangkat, data
+- **C.** Data, program, perangkat
+- **D.** Data, perangkat, program
 
-A. lagu yang sudah selesai
-B. komputer fisik yang diamati
-C. jenis program yang berbeda
-D. foto yang disimpan
+**Kunci: C.** Rekaman merupakan isi, pemutar menjalankan instruksi, speaker merupakan benda fisik.
 
-**Kunci: B.** Jumlah perangkat diberi tahu langsung, yaitu empat. Dua jenis program dapat muncul pada beberapa perangkat; jumlah foto atau lagu tidak diberikan.
+## 38. Sedang — ID 48916
 
-## 39. Sedang
+Empat laptop rekaan masing-masing memiliki satu program yang ditampilkan pada catatan: dua membuka salinan program gambar yang sama, dua membuka salinan program musik yang sama. Berapa jenis program berbeda yang disebut?
 
+- **A.** 1 jenis
+- **B.** 2 jenis
+- **C.** 3 jenis
+- **D.** 4 jenis
 
+**Kunci: B.** Empat kemunculan terdiri atas dua jenis: menggambar dan musik. Jumlah salinan tidak sama dengan jumlah jenis.
 
-![Ilustrasi soal](gambar/01-kartu-perangkat.png)
+## 39. Sedang — ID 48918
 
- Kelompok yang berisi tepat satu perangkat, satu program, dan satu data adalah ...
 
-A. A, D, E
-B. A, B, C
-C. B, C, E
-D. A, C, F
 
-**Kunci: B.** A adalah papan ketik fisik, B program melukis, dan C data foto. Kelompok lain mengulang jenis tertentu sehingga kehilangan satu dari tiga jenis yang diminta.
+![Ilustrasi perangkat, program atau data](gambar/01-kartu-perangkat.png)
 
-## 40. Sedang
+ Pilih tiga kartu yang mewakili tepat satu perangkat, satu program, dan satu data.
 
-Mira memotret tulisan “buka pintu” pada kertas, lalu melihat fotonya di komputer. Foto itu tidak memerintah komputer membuka pintu. Mengapa?
+- **A.** A, D, E
+- **B.** A, B, C
+- **C.** B, C, E
+- **D.** A, C, F
 
-A. komputer selalu dapat membuka semua pintu hanya dengan gambar
-B. kata perintah dalam foto tetap menjadi isi foto, bukan otomatis instruksi yang dijalankan
-C. semua foto tidak dapat memuat tulisan
-D. kamera menghapus arti setiap kata
+**Kunci: B.** A perangkat papan ketik; B program melukis; C data foto. Opsi lain memiliki kategori ganda dan satu kategori hilang.
 
-**Kunci: B.** Peran ditentukan oleh cara isi digunakan. Tulisan yang tersimpan sebagai gambar tidak otomatis dijalankan sebagai perintah oleh program.
+## 40. Sedang — ID 48920
 
-## 41. Sedang
+Foto kartu bertuliskan “gambar lingkaran” dibuka oleh penampil gambar. Penampil hanya menunjukkan isi foto. Apakah lingkaran otomatis digambar?
 
-Tablet A mempunyai program musik dan data lagu, tetapi tidak memiliki keluaran bunyi yang berfungsi. Tablet B mempunyai speaker baik, tetapi belum mendapat data lagu tersebut. Mana yang sudah pasti dapat memperdengarkan lagu itu?
+- **A.** Ya; semua kalimat perintah dalam gambar dijalankan.
+- **B.** Tidak; tulisan pada foto adalah data yang ditampilkan.
+- **C.** Ya; foto selalu merupakan program.
+- **D.** Tidak; tulisan pada foto tidak dapat ditampilkan.
 
-A. belum dapat dipastikan pada keduanya
-B. B, karena speaker menghasilkan lagu tanpa isi
-C. A, karena data saja selalu cukup
-D. keduanya, karena semua tablet selalu sama
+**Kunci: B.** Program menampilkan citra tulisan, bukan melaksanakan arti kalimat tersebut. Peran isi ditentukan oleh cara digunakan.
 
-**Kunci: A.** A kehilangan keluaran yang berfungsi. B belum mempunyai data lagu yang diminta, sehingga dari informasi soal keduanya belum cukup untuk tugas itu.
+## 41. Sedang — ID 48922
 
-## 42. Sedang
 
-Guru mengganti gambar latar program dari sawah menjadi pantai. Aturan permainan tetap: satu titik untuk setiap jawaban tepat. Yang diubah ialah ...
 
-A. data gambar latar, bukan aturan pemberian titik
-B. aturan titik menjadi dua kali lipat
-C. layar menjadi perangkat berbeda
-D. seluruh permainan berubah menjadi kamera
+![Ilustrasi perangkat, program atau data](gambar/revisi-digital2-perangkat-041.png)
 
-**Kunci: A.** Mengganti isi visual tidak selalu mengubah instruksi lain. Soal menyatakan aturan penilaian tetap, jadi perubahan dibatasi pada data latar.
+ Pada model kertas, paket A berisi program pemutar dan data lagu, tetapi tidak ada kartu perangkat keluaran bunyi. Paket B berisi program dan speaker, tetapi belum ada data lagu. Paket mana lengkap untuk mendengarkan lagu yang dimaksud?
 
-## 43. Sedang
+- **A.** Belum ada paket lengkap.
+- **B.** A saja
+- **C.** B saja
+- **D.** A dan B
 
-Program L hanya membaca teks; program M hanya memutar suara. Berkas A berisi cerita tertulis, B rekaman cerita. Pasangan yang sesuai adalah ...
+**Kunci: A.** A kurang keluaran bunyi, B kurang data lagu. Ketiga komponen yang diperlukan belum tersedia bersama dalam satu paket.
 
-A. L dengan B, M dengan A
-B. L dengan A, M dengan B
-C. L dengan A dan B, M tidak dipakai
-D. M dengan A dan B, L tidak dipakai
+## 42. Sedang — ID 48924
 
-**Kunci: B.** Jenis data perlu cocok dengan kemampuan program. Cerita yang sama dapat hadir dalam bentuk teks dan suara, tetapi kedua bentuk itu tidak dapat ditukar pada program yang dibatasi demikian.
+Program gambar mempunyai aturan menambahkan satu bingkai pada foto. Guru memilih latar baru, sementara aturan bingkai tetap. Bagian mana yang berubah?
 
-## 44. Sedang
+- **A.** Data latar gambar
+- **B.** Instruksi menambah bingkai
+- **C.** Perangkat layar
+- **D.** Jumlah program yang pasti bertambah
 
-Satu layar menampilkan dua foto berdampingan. Ari menyimpulkan pasti ada dua kamera yang mengambilnya. Kesimpulan itu ...
+**Kunci: A.** Isi visual baru adalah data. Aturan yang disebut tetap, sehingga tidak ada bukti perubahan program.
 
-A. belum didukung, satu kamera dapat mengambil dua foto pada waktu berbeda
-B. membuktikan ada dua program kamera
-C. pasti salah karena kamera tidak dapat mengambil foto
-D. pasti benar karena jumlah foto sama dengan jumlah kamera
+## 43. Sedang — ID 48926
 
-**Kunci: A.** Jumlah data foto tidak menentukan jumlah perangkat pembuatnya. Satu perangkat dapat digunakan berulang.
+Program L hanya menampilkan teks tertulis. Program M hanya memutar rekaman suara. Data A berisi cerita tertulis, B rekaman cerita. Pasangan yang sesuai adalah ...
 
-## 45. Sedang
+- **A.** L–B dan M–A
+- **B.** L–A dan M–B
+- **C.** L–A dan L–B
+- **D.** M–A dan M–B
 
-Dalam latihan, aturan P berbunyi “tampilkan nama hewan dari kartu”. Kartu bertuliskan “rusa” diganti kartu “kuda”, sedangkan aturan P tetap. Hasil yang diharapkan ialah ...
+**Kunci: B.** Jenis data perlu didukung program. Cerita yang sama dapat disajikan sebagai teks atau suara yang berbeda jenis.
 
-A. aturan P berubah menjadi perangkat
-B. kartu kedua tidak boleh dibaca program yang sama
-C. nama rusa tetap karena aturan tidak berganti
-D. nama kuda tampil karena datanya berganti
+## 44. Sedang — ID 48928
 
-**Kunci: D.** Instruksinya sama, tetapi isi yang dibaca berbeda. Aturan menampilkan isi kartu akan memberikan hasil sesuai kartu yang sedang digunakan.
+Dalam katalog terdapat dua foto bunga. Bimo mengatakan pasti dua kamera diperlukan untuk membuat dua foto. Apakah data itu cukup?
 
-## 46. Sedang
+- **A.** Belum; satu kamera dapat menghasilkan lebih dari satu foto.
+- **B.** Ya; satu kamera hanya dapat menghasilkan satu foto selamanya.
+- **C.** Ya; foto sama dengan kamera.
+- **D.** Belum; dua foto berarti tidak ada kamera.
 
-Pada permainan komputer, Sari memilih foto dan Dodi memeriksa hasil. Program memberi bingkai dan layar menampilkannya. Sari kemudian bertukar tugas dengan Dodi. Siapa yang kini berperan sebagai pengguna pemilih foto?
+**Kunci: A.** Jumlah foto tidak menetapkan jumlah perangkat yang membuatnya. Satu perangkat bisa menghasilkan beberapa data.
 
-A. program, karena semua tugas manusia otomatis pindah kepadanya
-B. Sari, karena peran pengguna tidak boleh berganti
-C. layar, karena hasil muncul di sana
-D. Dodi, sementara program tetap memberi bingkai
+## 45. Sedang — ID 48930
 
-**Kunci: D.** Pertukaran tugas hanya dilakukan Sari dan Dodi. Dodi kini memberi pilihan, sedangkan Sari memeriksa; peran program dan layar tidak diubah.
+Pada model kartu, aturan berkata tampilkan nama hewan dari kartu pilihan. Kartu rusa diganti kuda, aturan tidak berubah. Kata apa yang ditampilkan?
 
-## 47. Sedang
+- **A.** Rusa
+- **B.** Rusa dan kuda
+- **C.** Hewan
+- **D.** Kuda
 
-Sebuah program menulis menyimpan kalimat “roti hangat”. Program dihentikan, lalu dibuka kembali dan kalimat masih ada. Bukti ini mendukung bahwa ...
+**Kunci: D.** Aturan menampilkan isi kartu yang sedang dipilih. Data baru kuda menggantikan data lama rusa.
 
-A. program dan kalimat adalah benda fisik yang sama
-B. kalimat selalu muncul pada semua komputer
-C. semua program lain sudah terhapus
-D. isi kalimat sudah tersimpan pada sistem yang digunakan
+## 46. Sedang — ID 48932
 
-**Kunci: D.** Kalimat dapat dibuka kembali pada sistem itu. Bukti tidak mencakup komputer lain atau keberadaan program lain.
+Dalam latihan kertas, Sari memilih data foto dan Dodi memeriksa hasil bingkai. Sari dan Dodi bertukar peran, sedangkan aturan gambar tetap. Siapa kini memilih foto?
 
-## 48. Sedang
+- **A.** Sari
+- **B.** Program gambar
+- **C.** Layar
+- **D.** Dodi
 
-Kotak P berisi foto rumah, Q instruksi menggambar rumah, R mouse fisik. Dua kotak yang bukan perangkat fisik dalam pembagian isi yang dimaksud ialah ...
+**Kunci: D.** Dodi mengambil tugas pemilih dari Sari. Peran aturan dan tampilan pada model tidak berubah.
 
-A. P dan R
-B. P dan Q
-C. hanya R
-D. Q dan R
+## 47. Sedang — ID 48934
 
-**Kunci: B.** Isi P berupa data dan isi Q berupa instruksi. R mewakili perangkat fisik. Kotak dalam cerita hanya penanda kelompok, bukan yang sedang diklasifikasikan.
+Program menulis ditutup, lalu dibuka lagi pada contoh yang disiapkan guru. Kalimat roti hangat masih dapat ditampilkan. Kesimpulan mana paling hati-hati?
 
-## 49. Sedang
+- **A.** Pasti ada salinan permanen pada semua komputer.
+- **B.** Semua berkas lain sudah terhapus.
+- **C.** Kalimat dan program adalah benda fisik yang sama.
+- **D.** Kalimat dapat ditampilkan kembali pada sistem contoh itu.
 
-Dua anak memilih foto yang sama pada program bingkai. Anak pertama memilih bingkai hijau, anak kedua biru. Perbedaan warna bingkai paling langsung berasal dari ...
+**Kunci: D.** Kemunculan kembali mendukung bahwa isi tersedia pada sistem itu. Tidak membuktikan lokasi atau ketahanan penyimpanan pada semua keadaan.
 
-A. foto sumber pasti berbeda
-B. pilihan pengaturan yang diterima program
-C. jumlah kamera pasti berbeda
-D. nama berkas selalu mengubah warna
+## 48. Sedang — ID 48936
 
-**Kunci: B.** Program yang sama dapat menerima pengaturan berbeda. Data foto sumber dinyatakan sama, sehingga perbedaan tidak perlu dijelaskan dengan foto atau kamera berbeda.
+Kartu P mewakili data foto rumah, Q instruksi program menggambar, R mouse fisik. Dua kartu yang tidak mewakili perangkat adalah ...
 
-## 50. Sedang
+- **A.** P dan R
+- **B.** P dan Q
+- **C.** Q dan R
+- **D.** R saja
 
-Tiga kartu berisi kalimat: P “angka 4”, Q “tambahkan satu pada angka yang dipilih”, R “tombol tambah fisik”. Mana pasangan instruksi dan data yang dapat dipakai bersamanya?
+**Kunci: B.** P mewakili data, Q mewakili program, R perangkat fisik.
 
-A. Q sebagai instruksi dan P sebagai data
-B. R sebagai instruksi dan Q sebagai foto
-C. P sebagai instruksi dan R sebagai data angka
-D. Q dan R sama-sama data angka
+## 49. Sedang — ID 48938
 
-**Kunci: A.** Q menentukan tindakan terhadap angka dan P menyediakan angka. R adalah benda fisik, bukan nilai angka yang akan dihitung.
+Foto sumber yang sama diberi bingkai hijau pada hasil A dan biru pada hasil B dengan program yang sama. Catatan menyebut pilihan warna bingkainya berbeda. Apa yang menjelaskan perbedaan hasil?
 
-## 51. Sedang
+- **A.** Foto sumber pasti berbeda.
+- **B.** Pilihan pengaturan warna bingkai.
+- **C.** Kamera wajib berbeda.
+- **D.** Jumlah laptop pasti berubah.
 
-Di perpustakaan, program memeriksa nomor anggota untuk menemukan catatan peminjaman. Mengganti warna mouse tidak otomatis mengganti catatan karena ...
+**Kunci: B.** Data sumber dan program sama. Pengaturan yang diterima berbeda, sehingga hasil bingkai berbeda.
 
-A. warna perangkat bukan isi catatan peminjaman
-B. semua catatan berubah setiap kali perangkat dipindah
-C. nomor anggota bukan data
-D. mouse selalu menyimpan seluruh isi perpustakaan di warnanya
+## 50. Sedang — ID 48940
 
-**Kunci: A.** Isi catatan dan tampilan fisik alat merupakan hal berbeda. Perubahan warna mouse sendiri tidak menyatakan ada instruksi untuk mengubah catatan.
+Pada kartu latihan, P berisi angka 4, Q berisi aturan “tambahkan satu pada angka”, R mewakili tombol fisik. Mana pasangan instruksi dan data?
 
-## 52. Sedang
+- **A.** Q instruksi, P data
+- **B.** P instruksi, Q data
+- **C.** R instruksi, P perangkat
+- **D.** Q dan R keduanya data angka
+
+**Kunci: A.** Q menentukan tindakan terhadap angka dan P menyediakan angka. R mewakili benda fisik.
+
+## 51. Sedang — ID 48942
+
+Katalog buku rekaan memiliki daftar judul digital. Mouse untuk contoh tersebut berganti model, sementara tidak ada perubahan daftar. Manakah yang benar?
+
+- **A.** Judul buku tetap data; perubahan mouse tidak dengan sendirinya mengubahnya.
+- **B.** Mouse baru pasti mengubah seluruh judul.
+- **C.** Judul menjadi perangkat fisik baru.
+- **D.** Data katalog hanya berupa warna mouse.
+
+**Kunci: A.** Mouse merupakan perangkat. Keterangan tidak menyatakan perubahan pada isi data.
+
+## 52. Sedang — ID 48944
 
 Program P dapat membuka foto, Q dapat membuka foto dan rekaman. Tugas hari ini hanya melihat foto. Pilihan yang sesuai adalah ...
 
-A. hanya P, karena Q juga mendukung rekaman
-B. P maupun Q dapat digunakan untuk tugas itu
-C. keduanya pasti tidak mendukung foto
-D. hanya Q, karena satu kemampuan tidak cukup
+- **A.** hanya P, karena Q juga mendukung rekaman
+- **B.** P maupun Q dapat digunakan untuk tugas itu
+- **C.** keduanya pasti tidak mendukung foto
+- **D.** hanya Q, karena satu kemampuan tidak cukup
 
 **Kunci: B.** Kemampuan tambahan tidak menggagalkan kemampuan yang diperlukan. Keduanya disebut dapat membuka foto, maka keduanya memenuhi tugas yang terbatas pada foto.
 
-## 53. Sedang
+## 53. Sedang — ID 48946
 
-Gambar ikon kuas tidak muncul karena program menggambar belum dibuka. Ayu melihat kuas kayu di meja dan mengira itu dapat menggantikan ikon. Apa yang perlu dijelaskan?
+Rani membawa kuas kayu untuk kertas. Program menggambar memiliki ikon kuas. Apa perbedaan keduanya?
 
-A. ikon hanya muncul bila kuas kayu menyentuh komputer
-B. keduanya selalu menjalankan instruksi yang sama tanpa program
-C. kuas kayu pasti menjadi program jika diletakkan dekat layar
-D. kuas fisik untuk bahan nyata berbeda dari alat kuas yang disediakan program
+- **A.** Keduanya selalu program yang sama.
+- **B.** Ikon adalah kuas kayu kecil di balik layar.
+- **C.** Kuas kayu membuat semua gambar digital berubah.
+- **D.** Kuas kayu alat fisik untuk bahan nyata; ikon mewakili fungsi pada program.
 
-**Kunci: D.** Kuas fisik dan alat pada program mempunyai tempat penggunaan berbeda. Kuas pada tampilan tersedia menurut instruksi program, bukan karena benda serupa berada di meja.
+**Kunci: D.** Fungsi yang mirip tidak membuat objek fisik sama dengan representasinya pada tampilan.
 
-## 54. Sedang
+## 54. Sedang — ID 48948
 
-Sebuah alat hanya menghasilkan foto baru, tanpa merekam suara. Program presentasi dapat memutar foto dan suara. Untuk membuat rekaman ucapan baru, bagian yang masih kurang ialah ...
+Kartu perangkat A hanya mewakili kamera. Program B hanya menampilkan foto dan memutar rekaman yang tersedia. Apakah kedua kartu mewakili alat penerima masukan suara?
 
-A. alat penangkap suara
-B. data foto tambahan saja
-C. program foto yang lain tanpa alat suara
-D. warna tampilan yang baru
+- **A.** Tidak; belum ada perangkat yang menerima masukan suara.
+- **B.** Ya; kamera merupakan mikrofon pada model ini.
+- **C.** Ya; pemutar suara adalah alat perekam fisik.
+- **D.** Tidak; foto termasuk suara.
 
-**Kunci: A.** Program yang dapat memutar suara belum tentu menyediakan alat untuk menangkap suara baru. Kebutuhan tugas adalah merekam ucapan, bukan menambah foto.
+**Kunci: A.** Kemampuan memutar suara berbeda dari menerima suara. Soal hanya membaca fungsi perangkat yang disebut, tanpa meminta merekam suara nyata.
 
-## 55. Sedang
+## 55. Sedang — ID 48950
 
 Terdapat dua salinan data gambar yang sama pada satu laptop. Jumlah salinan data gambar dan jumlah laptop ialah ...
 
-A. dua salinan dan dua laptop
-B. satu salinan dan dua laptop
-C. satu salinan dan satu laptop
-D. dua salinan dan satu laptop
+- **A.** dua salinan dan dua laptop
+- **B.** satu salinan dan dua laptop
+- **C.** satu salinan dan satu laptop
+- **D.** dua salinan dan satu laptop
 
 **Kunci: D.** Jumlah salinan isi tidak harus sama dengan jumlah alat fisik. Satu laptop dapat memuat lebih dari satu salinan data.
 
-## 56. Sedang
+## 56. Sedang — ID 48952
 
-Aturan lampu pada model diubah dari “tekan sekali untuk menyala” menjadi “tekan dua kali untuk menyala”. Tombol dan lampu tetap sama. Yang diganti adalah ...
+Pada permainan kartu, aturan pertama ialah tampilkan satu bintang, aturan baru tampilkan dua bintang. Kartu data dan alat peraga sama. Bagian yang berubah ialah ...
 
-A. benda tombol fisik
-B. warna lampu pasti
-C. orang yang memakai model pasti
-D. instruksi kerja model
+- **A.** Perangkat fisik
+- **B.** Jenis data yang pasti berubah
+- **C.** Pengguna
+- **D.** Instruksi pada model program
 
-**Kunci: D.** Perilaku berubah karena aturan pelaksanaan diganti. Soal secara jelas mempertahankan perangkat yang sama.
+**Kunci: D.** Keterangan menyatakan aturan berbeda dan bahan tetap. Perubahan hasil berasal dari perubahan instruksi yang diberikan.
 
-## 57. Sedang
+## 57. Sedang — ID 48954
 
-Program gambar menerima foto dari kamera yang sudah ada. Sambungan kamera dilepas setelah foto tersimpan. Foto masih dapat dilihat. Hal itu berarti ...
+Guru telah menyiapkan foto bunga untuk dilihat pada program gambar. Apakah tugas melihat foto itu membutuhkan pengambilan foto baru?
 
-A. foto berubah menjadi kamera fisik
-B. kamera tidak pernah diperlukan untuk membuat foto
-C. data yang sudah tersedia dapat dipakai tanpa mengambil foto baru
-D. semua foto di dunia kini ada pada komputer itu
+- **A.** Ya, setiap melihat foto harus membuat foto baru.
+- **B.** Ya, program gambar adalah kamera fisik.
+- **C.** Tidak, karena data foto sudah tersedia.
+- **D.** Tidak, semua foto di dunia sudah ada pada perangkat.
 
-**Kunci: C.** Membaca data tersimpan berbeda dengan menangkap data baru. Bukti hanya berlaku untuk foto yang sudah tersedia pada sistem itu.
+**Kunci: C.** Menampilkan data yang ada berbeda dari menangkap data baru. Foto yang sudah disiapkan dapat dilihat dengan program yang sesuai.
 
-## 58. Sedang
+## 58. Sedang — ID 48956
 
-Program memerlukan dua data untuk kartu ucapan: tulisan nama dan gambar hiasan. Hana memasukkan tulisan “Nina”, lalu memilih gambar bunga. Ia mengganti nama menjadi “Reno” tanpa memilih gambar baru. Data yang berubah dan yang tetap ialah ...
+Model kartu ucapan memuat tulisan “Selamat pagi” dan gambar bunga. Tulisan diganti “Selamat siang”, gambar tidak diganti. Apa yang berubah?
 
-A. nama tetap Nina, gambar berubah menjadi huruf
-B. keduanya berubah karena memakai satu program
-C. nama berubah, gambar bunga tetap
-D. gambar hilang karena nama anak berbeda
+- **A.** Data gambar saja.
+- **B.** Kedua data pasti berubah.
+- **C.** Data tulisan; gambar bunga tetap.
+- **D.** Program menjadi kamera.
 
-**Kunci: C.** Nama dan gambar adalah dua isi yang berbeda. Tindakan terakhir hanya mengganti data nama, sehingga gambar bunga tetap dipakai selama tidak ada aturan lain yang mengubahnya.
+**Kunci: C.** Dua isi berbeda. Hanya tulisan diganti dalam keterangan, sehingga gambar tetap.
 
-## 59. Sedang
+## 59. Sedang — ID 48958
 
-Pada satu perangkat tersedia program kamera dan program membaca cerita. Tugas “memotret daun lalu membaca cerita tertulis” memerlukan ...
+Perangkat contoh mendukung program menggambar dan membaca cerita tertulis. Guru meminta melihat gambar dan membaca teks yang sudah tersedia. Kesimpulan tepat ialah ...
 
-A. dua perangkat baru karena ada dua tugas
-B. program kamera untuk membaca semua cerita tanpa batas
-C. dua program sesuai tugas, yang dapat dijalankan bergantian pada perangkat itu
-D. data cerita sebagai pengganti kamera fisik
+- **A.** Harus ada dua perangkat baru.
+- **B.** Program baca selalu dapat membuat semua gambar.
+- **C.** Dua program sesuai tugas dapat digunakan pada perangkat yang sama.
+- **D.** Data cerita menggantikan perangkat.
 
-**Kunci: C.** Satu perangkat dapat mendukung beberapa program dan tugas. Kamera melayani pengambilan foto, sedangkan program baca melayani teks yang sesuai.
+**Kunci: C.** Satu perangkat dapat mendukung lebih dari satu program sesuai kemampuannya; gambar dan cerita adalah data.
 
-## 60. Sedang
+## 60. Sedang — ID 48960
 
-Beni melihat nama program “Pelukis” dan berkas “gambar-pelukis”. Ia belum membuka keduanya. Cara paling tepat membedakan perannya ialah ...
+Pada kartu contoh yang disiapkan guru tertulis “Pelukis” dan “gambar-pelukis”. Nama pertama adalah program, kedua berkas karya. Apa perbedaan perannya?
 
-A. menghitung huruf lalu memilih yang genap sebagai data
-B. memeriksa apakah yang satu menjalankan instruksi dan yang lain berisi karya, dengan pendamping
-C. menganggap nama lebih panjang pasti perangkat fisik
-D. menganggap semua yang memakai kata pelukis pasti program
+- **A.** Keduanya pasti perangkat fisik.
+- **B.** Program menjalankan instruksi, berkas karya berisi data gambar.
+- **C.** Berkas karya selalu berisi instruksi program.
+- **D.** Program hanya nama lain warna gambar.
 
-**Kunci: B.** Nama yang mirip tidak cukup menentukan fungsi. Peran perlu diperiksa lewat isi dan cara penggunaannya, dengan bantuan pendamping bila diperlukan.
+**Kunci: B.** Nama mirip tidak menentukan peran. Gunakan fungsi yang dinyatakan dan hanya bahan yang disiapkan pendamping.
 
-## 61. Sulit
+## 61. Sulit — ID 48962
 
-Tiga tablet harus menerima tugas berbeda: membuka foto F, foto G, dan rekaman R, masing-masing tepat sekali. Program pada A hanya dapat membuka F atau G; B hanya F atau R; C hanya G atau R. Semua data sudah tersedia, dan tiap tablet mendapat satu tugas. Berapa pembagian tugas yang mungkin?
 
-A. 6: semua pertukaran tiga data pasti cocok
-B. 2: A-F/B-R/C-G atau A-G/B-F/C-R
-C. 1: hanya A-F/B-R/C-G
-D. 3: A bebas memilih F, G, atau R
 
-**Kunci: B.** Jika A mendapat F, B tidak boleh mengulang F sehingga harus R dan C mendapat G. Jika A mendapat G, C harus R dan B mendapat F. A tidak mendukung R, jadi tepat dua pembagian. Mempunyai semua data belum berarti setiap program mendukung semua data.
+![Ilustrasi perangkat, program atau data](gambar/revisi-digital2-perangkat-061.png)
 
-## 62. Sulit
+ Tiga kartu program harus masing-masing dipasangkan dengan tepat satu data berbeda F, G, R. F dan G foto, R rekaman. A mendukung F/G; B F/R; C G/R. Berapa pemadanan lengkap yang mungkin?
 
-Tiga amplop seharusnya berisi satu kartu perangkat, satu kartu program, dan satu kartu data. Isinya sekarang: K papan ketik fisik, L layar fisik, M foto kebun. Guru boleh mengganti tepat satu kartu. Penggantian yang membuat ketiga jenis terwakili ialah ...
+- **A.** 1: hanya A–F,B–R,C–G
+- **B.** 2: A–F,B–R,C–G atau A–G,B–F,C–R
+- **C.** 3 karena A punya tiga pilihan
+- **D.** 6 karena semua pasangan cocok
 
-A. ganti K atau L dengan kartu program
-B. ganti M dengan kartu program
-C. ganti L dengan kartu perangkat lain
-D. ganti K dengan kartu data lain
+**Kunci: B.** Jika A–F, B harus R dan C G. Jika A–G, C harus R dan B F. A tidak mendukung R. Ada dua pemadanan.
 
-**Kunci: A.** Saat ini terdapat dua perangkat dan satu data. Satu perangkat harus diganti program sehingga perangkat yang lain dan data tetap ada. Mengganti M menghilangkan satu-satunya data; dua penggantian perangkat tidak diperlukan.
+## 62. Sulit — ID 48964
 
-## 63. Sulit
+Tiga kartu seharusnya memuat satu perangkat, satu program, satu data. K papan ketik, L layar, M foto. Hanya satu kartu boleh diganti. Mana yang sesuai?
 
-Tugas kelas membuka teks, foto, dan rekaman suara. Program P mendukung teks+foto; Q foto+suara; R teks+suara. Satu program dapat digunakan untuk beberapa data. Semua perangkat sesuai. Jumlah program paling sedikit yang perlu dipilih serta pilihannya ialah ...
+- **A.** Ganti K atau L dengan kartu program.
+- **B.** Ganti M dengan kartu program.
+- **C.** Ganti L dengan perangkat lain.
+- **D.** Ganti K dengan data lain.
 
-A. 1; Q sudah mencakup tiga jenis data
-B. 2; hanya P+Q yang cukup
-C. 3; setiap jenis data selalu wajib memakai satu program berbeda
-D. 2; pasangan P+Q, P+R, atau Q+R semuanya cukup
+**Kunci: A.** Dua perangkat sudah ada, program belum ada. Mengganti salah satu perangkat menambahkan program dan mempertahankan data M.
 
-**Kunci: D.** Tidak satu pun program mendukung ketiga jenis, sehingga satu belum cukup. Gabungan setiap pasangan mendukung ketiganya: P+Q, P+R, dan Q+R. Maka dua cukup dan semua tiga pasangan sah; jangan mengharuskan satu jenis data satu program.
+## 63. Sulit — ID 48966
 
-## 64. Sulit
+Program P mendukung teks dan foto, Q foto dan suara, R teks dan suara. Pada model kertas, tugas meminta ketiga jenis data. Jumlah kartu program paling sedikit dan pasangan yang mungkin?
 
-Mula-mula kartu data bertuliskan RUMAH. Program P menyalin tulisan itu persis ke kartu baru; program Q menghapus huruf pertama hanya pada kartu yang dipilih. Urutannya: P menyalin kartu awal menjadi B, Q mengubah kartu awal, lalu P menyalin kartu awal menjadi C. Isi B dan C ialah ...
+- **A.** 1; Q saja mencakup semua jenis.
+- **B.** 2; hanya P+Q cukup.
+- **C.** 3; tiap jenis harus memiliki satu program berbeda.
+- **D.** 2; P+Q, P+R, atau Q+R semuanya cukup.
 
-A. B RUMAH, C UMAH
-B. B RUMAH, C RUMAH
-C. B UMAH, C RUMAH
-D. B UMAH, C UMAH
+**Kunci: D.** Tak satu program mencakup tiga jenis, tetapi setiap pasangan mencakup ketiganya. Dua program cukup dan minimum.
 
-**Kunci: A.** B disalin sebelum perubahan, sehingga tetap RUMAH. Q mengubah hanya kartu awal menjadi UMAH. C dibuat sesudah perubahan dan menerima UMAH; perubahan kartu asal tidak otomatis mengubah salinan sebelumnya.
+## 64. Sulit — ID 48968
 
-## 65. Sulit
 
-Program pemajang hanya menampilkan tulisan pada kartu, tidak menjalankan tulisan itu. Kartu A berbunyi “hapus gambar”, kartu B berbunyi “tampilkan bunga”. A ditampilkan lalu B. Sesudah itu, yang pasti menurut aturan program ialah ...
 
-A. gambar pertama pasti terhapus lalu bunga muncul
-B. perangkat berubah menjadi program penghapus
-C. dua tulisan ditampilkan bergantian; belum ada perintah menghapus atau menampilkan gambar bunga yang dijalankan
-D. hanya tulisan B dijalankan karena tampil terakhir
+![Ilustrasi perangkat, program atau data](gambar/revisi-digital2-perangkat-064.png)
 
-**Kunci: C.** Kedua kartu adalah data yang dipajang sebagai tulisan. Isi yang berbentuk kalimat perintah tidak otomatis menjadi instruksi program. Program yang diberikan hanya menampilkan tulisan, jadi tidak menyatakan tindakan pada gambar.
+ Kartu teks awal BOLA disalin persis ke B. Pada kartu awal saja, huruf pertama diganti menjadi P. Setelah itu kartu awal disalin ke C. Apa isi B dan C?
 
-## 66. Sulit
+- **A.** B BOLA, C POLA
+- **B.** B POLA, C POLA
+- **C.** B BOLA, C BOLA
+- **D.** B POLA, C BOLA
 
-Empat kartu berisi dua perangkat, satu program, dan satu data. A disebut bukan benda fisik dan bukan instruksi. B berisi aturan langkah untuk mengubah isi A, bukan benda fisik. C adalah layar fisik. Jenis kartu D pasti ...
+**Kunci: A.** Salinan B dibuat sebelum perubahan, sehingga BOLA. Sesudah huruf B diganti P pada kartu awal, salinan C menerima POLA.
 
-A. belum dapat dibatasi sama sekali
-B. data
-C. perangkat
-D. program
+## 65. Sulit — ID 48970
 
-**Kunci: C.** A adalah data karena bukan perangkat dan bukan instruksi. B adalah program yang mengubah A. C sudah satu perangkat, sehingga satu kartu yang tersisa harus perangkat agar jumlahnya tepat dua perangkat, satu program, dan satu data.
+Program contoh hanya menampilkan tulisan yang dipilih. Kartu A bertuliskan “gambar segitiga”, B “gambar bunga”. A lalu B dipilih. Apa yang terjadi menurut aturan?
 
-## 67. Sulit
+- **A.** Segitiga langsung dibuat, lalu bunga dibuat.
+- **B.** Hanya tulisan terakhir dijalankan sebagai perintah.
+- **C.** Dua tulisan ditampilkan bergantian, bukan otomatis menggambar segitiga atau bunga.
+- **D.** Layar berubah menjadi program menggambar.
 
-Kotak A memuat speaker fisik, B program pemutar, C data rekaman. Tiga label yang ditempel berturut-turut adalah “perangkat”, “data”, “program”. Semua label harus sesuai isi dan hanya boleh ditukar, tidak ditulis ulang. Perbaikan paling sedikit ialah ...
+**Kunci: C.** Aturan hanya menampilkan data berupa tulisan. Arti kalimat tidak membuatnya otomatis menjadi instruksi yang dijalankan.
 
-A. satu pertukaran label A dengan B
-B. dua pertukaran yang wajib melibatkan A
-C. satu pertukaran label A dengan C
-D. satu pertukaran label B dengan C
+## 66. Sulit — ID 48972
 
-**Kunci: D.** Label A sudah benar. B seharusnya program dan C data, sehingga menukar kedua label itu langsung membetulkan semuanya. Melibatkan A akan merusak kecocokan label yang sudah tepat.
+Empat kartu mewakili dua perangkat, satu program, dan satu data. A isi foto, B aturan mengolah gambar, C layar fisik. Jenis D yang wajib tersisa ialah ...
 
-## 68. Sulit
+- **A.** Data
+- **B.** Program
+- **C.** Perangkat
+- **D.** Pengguna
 
-Satu perangkat bekerja baik. Program P dan Q masing-masing membuka foto, tetapi tepat satu program memberi bingkai. Dua foto sama-sama belum memiliki bingkai. Guru ingin mengetahui program pemberi bingkai dengan satu percobaan. Percobaan yang cukup ialah ...
+**Kunci: C.** A data, B program, C perangkat. Untuk memenuhi dua perangkat, D perlu mewakili perangkat juga.
 
-A. ganti dua program sekaligus tanpa melihat hasil
-B. buka salah satu foto dengan P dan periksa ada tidaknya bingkai
-C. hitung jumlah foto tanpa membukanya
-D. lihat warna perangkat tanpa menjalankan program
+## 67. Sulit — ID 48974
 
-**Kunci: B.** Jika P memberi bingkai, P adalah program itu; jika tidak, Q adalah program itu karena tepat satu dari keduanya memberi bingkai. Data awal tanpa bingkai dan perangkat baik membuat hasil uji dapat membedakan dua kemungkinan tersebut.
+A speaker, B program pemutar, C data rekaman. Label masing-masing sekarang perangkat, data, program. Satu pertukaran dua label mana membetulkan semua?
 
-## 69. Sulit
+- **A.** Tukar A dan B.
+- **B.** Tukar A dan C.
+- **C.** Tukar A dengan kartu baru.
+- **D.** Tukar label B dan C.
 
-Ada empat pasangan kartu: A kamera fisik+foto, B program gambar+foto, C program musik+rekaman, D layar fisik+program gambar. Syaratnya: kedua kartu bukan benda fisik, dan tepat satu kartu memuat instruksi. Pasangan yang memenuhi adalah ...
+**Kunci: D.** A sudah benar sebagai perangkat. B harus program dan C data, sehingga pertukaran keduanya tepat.
 
-A. B dan C
-B. hanya B
-C. A dan B
-D. C dan D
+## 68. Sulit — ID 48976
 
-**Kunci: A.** B dan C masing-masing berisi satu program serta satu data. A dan D mengandung benda fisik, sehingga gugur. Kedua jenis program sama-sama memenuhi peran instruksi; bukan hanya program gambar yang boleh.
+Dua aturan pada kartu teks: P mengubah semua huruf menjadi kapital, Q menyalin persis. Data A bertuliskan BOLA, data B bertuliskan bola. Data mana memberi hasil berbeda jika kedua aturan diterapkan terpisah?
 
-## 70. Sulit
+- **A.** A
+- **B.** B
+- **C.** A dan B
+- **D.** Tidak satu pun
 
-Di permainan “siapkan studio”, kartu awal adalah tablet, foto, dan rekaman. Aturan pertukaran: tablet+foto boleh ditukar menjadi paket gambar lengkap; tablet+rekaman boleh menjadi paket suara lengkap. Kartu yang sudah ditukar tidak kembali. Tanpa menambah kartu, apakah dua paket lengkap dapat dibuat?
+**Kunci: B.** Pada A, huruf sudah kapital sehingga kedua aturan memberi BOLA. Pada B, P memberi BOLA, sedangkan Q memberi bola.
 
-A. tidak; paket gambar selalu memerlukan rekaman juga
-B. ya; foto dan rekaman berarti ada dua tablet
-C. tidak; kedua pertukaran membutuhkan tablet yang sama, yang habis setelah pertukaran pertama
-D. ya; kartu tablet tetap ada meskipun sudah ditukar
+## 69. Sulit — ID 48978
 
-**Kunci: C.** Masing-masing pertukaran menghabiskan tablet. Hanya ada satu kartu tablet dan aturan tidak mengembalikannya. Jadi dapat memilih salah satu paket, tetapi tidak keduanya. Aturan ini permainan kartu, bukan pernyataan bahwa perangkat nyata habis saat dipakai.
+Empat pasangan kartu: A kamera+foto, B program gambar+foto, C program musik+rekaman, D layar+program gambar. Syaratnya tidak ada perangkat fisik dalam pasangan dan tepat satu program. Pasangan yang memenuhi ialah ...
 
-## 71. Sulit
+- **A.** B dan C
+- **B.** B saja
+- **C.** A dan B
+- **D.** C dan D
 
-Dua program dapat dipasang pada satu tablet. P hanya membuka foto; Q membuka foto dan suara. Di dalam tablet kini ada P dan data foto F. Tugas meminta menampilkan F serta memutar rekaman R. Tambahan tersedia: salinan P berbiaya 1 keping, Q berbiaya 2, dan data R berbiaya 1; boleh menambah lebih dari satu isi. Cara termurah yang cukup ialah ...
+**Kunci: A.** B dan C masing-masing program dan data. A dan D mengandung kartu perangkat.
 
-A. Q dan R, biaya 3 keping
-B. Q saja, biaya 2 keping
-C. R saja, biaya 1 keping
-D. dua salinan P dan R, biaya 3 keping
+## 70. Sulit — ID 48980
 
-**Kunci: A.** Tugas suara memerlukan kemampuan Q serta isi rekaman R, jadi keduanya wajib ditambahkan. Biaya minimum 2+1=3. Menambah P sebanyak apa pun tetap tidak menyediakan kemampuan suara; Q saja belum memiliki rekaman yang hendak diputar.
+Dalam permainan kertas, tersedia satu kartu alat, satu data foto, dan satu data rekaman. Paket gambar membutuhkan kartu alat+foto, paket suara alat+rekaman. Kartu yang sudah diletakkan pada suatu paket tidak dapat dipakai pada paket kedua. Apakah kedua paket dapat dibuat sekaligus?
 
-## 72. Sulit
+- **A.** Ya, foto dan rekaman berarti tersedia dua alat.
+- **B.** Ya, setiap kartu dapat dipakai dua kali walau dilarang.
+- **C.** Tidak, keduanya membutuhkan kartu alat yang sama.
+- **D.** Tidak, paket gambar membutuhkan rekaman juga.
 
-Robot pada permainan membaca kartu bergambar panah hanya sebagai gambar untuk dipajang. Robot baru bergerak jika kartu instruksi GERAK diberikan melalui slot instruksi. Kartu gambar panah kanan dimasukkan ke slot gambar, lalu kartu GERAK ke slot instruksi. Yang dapat disimpulkan tanpa aturan arah GERAK ialah ...
+**Kunci: C.** Hanya satu kartu alat, dan setiap paket memakai satu. Aturan ini tentang kartu permainan, bukan fungsi perangkat nyata.
 
-A. robot pasti bergerak ke kanan
-B. robot tidak menerima perintah apa pun karena panah hanyalah gambar
-C. robot menerima perintah bergerak, tetapi arah geraknya belum diketahui dari gambar panah saja
-D. robot pasti bergerak ke kiri
+## 71. Sulit — ID 48982
 
-**Kunci: C.** Kartu gambar bukan instruksi arah pada aturan ini. GERAK merupakan instruksi, tetapi arah geraknya tidak disebutkan. Kita dapat memastikan ada perintah bergerak tanpa mengarang hubungan antara gambar panah dan arah gerak.
+Paket kertas saat ini memiliki kartu program P yang hanya membuka foto, serta foto F. Tugas juga membutuhkan pemutar rekaman R. Kartu tambahan P biaya1 keping, Q yang membuka foto dan suara biaya2, dan data R biaya1. Tambahan termurah yang melengkapi tugas?
 
-## 73. Sulit
+- **A.** Q dan R, biaya 3 keping
+- **B.** Q saja, biaya 2
+- **C.** R saja, biaya 1
+- **D.** Dua P dan R, biaya 3
+
+**Kunci: A.** Fungsi suara memerlukan Q dan isi R. Keduanya wajib pada model, total3 keping. P tambahan tidak mendukung suara.
+
+## 72. Sulit — ID 48984
+
+Kartu kiri memuat gambar panah, kartu kanan memuat aturan “tampilkan gambar pilihan”. Kedua kartu digunakan pada model kertas. Apa yang dapat disimpulkan tanpa aturan tambahan tentang arah?
+
+- **A.** Semua benda pasti bergeser ke kanan.
+- **B.** Panah selalu merupakan instruksi untuk berjalan.
+- **C.** Panah hanya gambar yang ditampilkan; tidak menunjukkan tindakan memindahkan benda.
+- **D.** Aturan memastikan semua benda bergeser ke kiri.
+
+**Kunci: C.** Model hanya mengatur tampilan gambar. Makna panah tidak otomatis menjadi perintah gerak atau posisi fisik.
+
+## 73. Sulit — ID 48986
 
 Ada dua laptop. Pada laptop pertama tersedia program gambar dan program musik, pada laptop kedua hanya program gambar. Kedua program gambar adalah salinan dari jenis yang sama. Berapa perangkat laptop dan jenis program berbeda yang disebut?
 
-A. satu perangkat dan tiga jenis program
-B. dua perangkat dan dua jenis program
-C. dua perangkat dan tiga jenis program
-D. tiga perangkat dan dua jenis program
+- **A.** satu perangkat dan tiga jenis program
+- **B.** dua perangkat dan dua jenis program
+- **C.** dua perangkat dan tiga jenis program
+- **D.** tiga perangkat dan dua jenis program
 
 **Kunci: B.** Dua laptop adalah dua benda fisik. Tiga salinan program yang disebut terdiri atas dua salinan jenis gambar dan satu jenis musik, sehingga jenis berbeda hanya dua. Jumlah salinan berbeda dengan jumlah jenis.
 
-## 74. Sulit
+## 74. Sulit — ID 48988
 
-Program P memindahkan satu token ke kanan. Program Q memindahkan satu token ke kiri. Keduanya bekerja pada token yang sedang dipilih. Awalnya token merah di petak 2 dan biru di petak 4 pada baris petak 1–5. Merah dipilih lalu P dijalankan, kemudian biru dipilih lalu Q dijalankan. Keadaan akhir ialah ...
+Model program P mengganti huruf pertama kata terpilih menjadi B, Q mengganti huruf terakhir menjadi U. Data awal KATA dan KAKI. KATA dipilih untuk P, lalu KAKI dipilih untuk Q. Apa hasil kedua data?
 
-A. keduanya di petak 3, tetap dua token
-B. merah di petak 2 dan biru di petak 3
-C. merah di petak 3 dan biru di petak 4
-D. satu token di petak 3 karena keduanya menyatu otomatis
+- **A.** BATA dan KAKU
+- **B.** KATA dan KAKU
+- **C.** BATA dan KAKI
+- **D.** BATA dan BAKU
 
-**Kunci: A.** P mengubah posisi merah dari 2 ke 3. Q mengubah posisi biru dari 4 ke 3. Berada pada petak sama tidak menghapus identitas dua data token; tidak ada aturan menyatukan token.
+**Kunci: A.** P hanya mengubah KATA menjadi BATA. Q hanya mengubah KAKI menjadi KAKU. Data lain tidak ikut berubah.
 
-## 75. Sulit
+## 75. Sulit — ID 48990
 
-Program selalu menampilkan gambar pilihan pengguna. Pada uji pertama muncul bunga, pada uji kedua kapal. Dara menyatakan “pasti ada dua program berbeda”. Bukti tambahan mana yang langsung dapat membantah kepastian itu?
+Dua tampilan menunjukkan bunga dan kapal. Dara menyimpulkan pasti ada dua program berbeda. Bukti mana membantah kepastian itu?
 
-A. warna bingkai layar sama pada dua uji
-B. catatan menunjukkan program yang sama dipakai, dengan foto pilihan berbeda
-C. kedua foto sama-sama berwarna
-D. kedua pengguna duduk di kursi yang berbeda
+- **A.** Kedua gambar memiliki warna.
+- **B.** Catatan bahwa program yang sama digunakan dengan dua gambar pilihan berbeda.
+- **C.** Kedua layar berukuran sama.
+- **D.** Dua gambar berbeda nama.
 
-**Kunci: B.** Catatan program yang sama dan pilihan berbeda memberikan contoh nyata bahwa dua keluaran itu tidak memerlukan dua program. Kesamaan warna atau perbedaan kursi tidak menjelaskan instruksi yang dijalankan.
+**Kunci: B.** Satu program dapat menampilkan data yang berbeda. Catatan program sama dengan pilihan berbeda merupakan contoh lawan langsung.
 
-## 76. Sulit
+## 76. Sulit — ID 48992
 
-Empat anak membuat kartu peran. Anin memilih data, Banu menuliskan instruksi, Cici menjadi layar dengan memperlihatkan hasil, Danu memeriksa kecocokan. Aturan baru: pembuat instruksi tidak boleh memeriksa hasilnya sendiri; pemeriksa harus berganti orang dari Danu. Perubahan paling sedikit agar aturan itu terpenuhi tanpa mengubah peran Anin ialah ...
+Anin memilih data, Banu menulis aturan, Cici memperlihatkan hasil, Danu memeriksa. Pemeriksa harus berganti, bukan Anin atau Banu; peran Anin tetap. Perubahan satu pertukaran yang sesuai ialah ...
 
-A. biarkan semua peran seperti semula
-B. tukar peran Cici dan Danu
-C. tukar peran Anin dan Danu
-D. jadikan Banu sekaligus pemeriksa
+- **A.** Tukar Anin dan Danu.
+- **B.** Tukar peran Cici dan Danu.
+- **C.** Tukar Banu dan Danu.
+- **D.** Biarkan semua peran tetap.
 
-**Kunci: B.** Menukar Cici dan Danu menjadikan Cici pemeriksa, bukan Danu dan bukan pembuat instruksi Banu. Peran Anin tetap. Membiarkan susunan awal melanggar pergantian pemeriksa, sedangkan pilihan lain melanggar salah satu batas yang disebut.
+**Kunci: B.** Cici adalah satu-satunya calon pemeriksa baru yang diizinkan. Menukar dengan Danu memenuhi batas tanpa mengubah peran Anin atau pembuat aturan.
 
-## 77. Sulit
+## 77. Sulit — ID 48994
 
-Kelas ingin satu paket foto dan satu paket suara. Paket foto perlu kamera+program foto; paket suara perlu mikrofon+program suara. Alat gabungan kamera+mikrofon berharga 3 keping, alat terpisah masing-masing 2. Salinan program foto 1, program suara 1, gabungan kedua program 3. Perangkat kerja lain sudah ada. Pilihan biaya terendah yang cukup ialah ...
+Paket belajar kertas memerlukan data foto dan rekaman yang sudah tersedia, serta program penampil keduanya. Dua jenis data terpisah masing-masing 2 keping, paket kedua data 3. Kartu program foto dan suara terpisah masing-masing1, paket dua fungsi3. Biaya paling kecil untuk memenuhi semua ialah ...
 
-A. dua alat terpisah dan dua program terpisah, total 6
-B. alat gabungan dan dua program terpisah, total 5
-C. dua alat terpisah dan gabungan program, total 7
-D. alat gabungan dan gabungan program, total 6
+- **A.** Dua data dan dua program terpisah, 6
+- **B.** Paket kedua data dan dua program terpisah, 5 keping
+- **C.** Dua data terpisah dan paket program, 7
+- **D.** Paket data dan paket program, 6
 
-**Kunci: B.** Untuk alat, gabungan 3 lebih hemat daripada 2+2=4. Untuk instruksi, dua program terpisah 1+1=2 lebih hemat daripada gabungan 3. Gabungan paling hemat dari kedua bagian adalah 3+2=5; label gabungan tidak selalu berarti paling murah untuk semua jenis bagian.
+**Kunci: B.** Paket kedua data lebih hemat3 daripada4. Dua kartu program terpisah lebih hemat2 daripada3. Total5 keping pada permainan kertas.
 
-## 78. Sulit
+## 78. Sulit — ID 48996
 
 Tiga kartu A/B/C mewakili tepat satu perangkat, satu program, dan satu data. Ada tiga catatan: “A adalah data”; “A adalah perangkat”; “B adalah data”. Tepat dua catatan benar. Jenis A, B, dan C berturut-turut ialah ...
 
-A. perangkat, data, program
-B. perangkat, program, data
-C. program, data, perangkat
-D. data, program, perangkat
+- **A.** perangkat, data, program
+- **B.** perangkat, program, data
+- **C.** program, data, perangkat
+- **D.** data, program, perangkat
 
 **Kunci: A.** Dua catatan tentang A tidak dapat sama-sama benar karena tiap kartu hanya satu jenis. Agar dua catatan benar, catatan B sebagai data harus benar dan salah satu tentang A benar. B sudah data, maka A tidak boleh data; A perangkat dan C program.
 
-## 79. Sulit
+## 79. Sulit — ID 48998
 
-Program hanya mungkin memakai salah satu aturan: salin angka, tambah satu, atau selalu tampilkan 4. Uji dengan data 3 menghasilkan 4. Aturan tidak diubah, lalu data 2 dimasukkan. Hasil apa yang masih mungkin?
+Pada teka-teki kertas, aturan A menyalin angka, B menambah satu, C selalu menulis4. Data3 menghasilkan4. Aturan tetap, lalu data2 dipilih. Hasil yang masih mungkin ialah ...
 
-A. hanya 4; hasil pertama pasti memilih aturan tetap
-B. 2, 3, atau 4; semua aturan masih cocok dengan uji awal
-C. hanya 3; hasil pertama pasti memilih tambah satu
-D. 3 atau 4; satu uji awal belum membedakan dua aturan yang tersisa
+- **A.** 2,3,atau4
+- **B.** 3 saja
+- **C.** 4 saja
+- **D.** 3 atau 4
 
-**Kunci: D.** Aturan menyalin gugur karena pada data 3 seharusnya menghasilkan 3. Tambah satu dan selalu tampilkan 4 sama-sama cocok dengan hasil awal 4. Pada data 2, keduanya menghasilkan 3 dan 4, sehingga dua hasil itu masih mungkin.
+**Kunci: D.** Menyalin3 tidak akan menghasilkan4, jadi A gugur. B memberi3 jika data2, C tetap4. Kedua aturan masih sesuai hasil awal.
 
-## 80. Sulit
-
-
-
-![Ilustrasi soal](gambar/01-tiga-rak.png)
-
- Studio perlu memotret benda baru, merekam suara baru, melihat foto, dan mendengar rekaman. Rak perangkat P/Q/R harganya masing-masing 2 keping. Rak program X/Y/Z harganya 1/1/3. Fungsi hanya sesuai label, data baru diambil dengan alatnya, dan perangkat kerja utama sudah ada. Biaya terendah yang memenuhi semua kebutuhan ialah ...
-
-A. 7 keping, memilih P, Q, dan Z
-B. 4 keping, memilih Q, X, dan Y
-C. 6 keping, memilih P, Q, X, dan Y
-D. 5 keping, memilih P, R, dan X
-
-**Kunci: C.** Kamera hanya tersedia di P dan mikrofon hanya di Q, jadi kedua rak wajib: biaya 4 serta sudah memberi layar dan speaker. Program foto dan suara terpisah X+Y berbiaya 2, lebih murah daripada Z berbiaya 3. Minimum 6; memilih R tidak menggantikan mikrofon atau kamera.
-
-## 81. Sulit
-
-Perangkat model mempunyai ruang untuk 6 keping isi. Satu program gambar memakai 2 keping dan setiap foto memakai 1. Program musik memakai 3, tetapi tidak diperlukan untuk tugas hari ini. Tugas meminta program gambar serta sebanyak mungkin foto. Jika isi lain boleh dipilih untuk tidak dimasukkan, jumlah foto terbanyak ialah ...
-
-A. 6 foto, tanpa menyisakan ruang program gambar
-B. 4 foto, bersama program gambar tanpa program musik
-C. 1 foto, karena program musik wajib ikut
-D. 3 foto, karena dua program selalu memakai jumlah ruang sama
-
-**Kunci: B.** Program gambar yang diperlukan menggunakan 2 dari 6 keping, menyisakan 4 untuk foto. Program musik tidak diperlukan sehingga tidak wajib dimasukkan. Enam foto menghabiskan seluruh ruang dan meninggalkan tugas tanpa program gambar.
-
-## 82. Sulit
-
-Program pembaca kartu mempunyai dua bagian: aturan “bacakan kata” dan data “diam”. Lalu data diganti “nyanyi”, aturan tetap. Program hanya membaca kata, bukan melaksanakan arti kata. Hasil yang tepat sesudah pergantian ialah ...
-
-A. kata nyanyi dibacakan; program tidak otomatis menyanyikan lagu
-B. program pasti menyanyikan lagu tanpa membacakan kata
-C. program tetap diam karena data awal tidak boleh berubah
-D. perangkat speaker berubah menjadi data baru
-
-**Kunci: A.** Aturan menentukan tindakan membaca kata. Mengganti kata dari diam menjadi nyanyi mengubah isi yang dibacakan, bukan jenis tindakan program. Arti kata sebagai perintah sehari-hari tidak mengubah perannya sebagai data dalam model.
-
-## 83. Sulit
+## 80. Sulit — ID 49000
 
 
 
-![Ilustrasi soal](gambar/01-kartu-perangkat.png)
+![Ilustrasi perangkat, program atau data](gambar/revisi-digital2-perangkat-080.png)
 
- Dua kartu harus dihapus agar tersisa tepat satu kartu program, tepat satu kartu data, dan dua kartu perangkat. Pilihan penghapusan yang memenuhi ialah ...
+ Kartu P menyediakan data foto dan teks, Q data suara dan teks, R teks saja; masing-masing biaya 2 keping. X program untuk foto, Y program untuk suara, Z program untuk foto dan suara, biaya berturut-turut 1,1,3. Tugas perlu foto dan suara dengan program yang sesuai. Biaya kartu terendah ialah ...
 
-A. B dan F
-B. B dan E
-C. A dan B
-D. C dan F
+- **A.** 7 keping: P,Q,Z
+- **B.** 4 keping: Q,X,Y
+- **C.** 6 keping: P,Q,X,Y
+- **D.** 5 keping: P,R,X
 
-**Kunci: A.** Kartu perangkat A/D harus tetap dua, sehingga tidak boleh dihapus. Dari dua program B/E hapus satu, dan dari dua data C/F hapus satu. Menghapus B dan F memenuhi keduanya; pilihan lain kehilangan perangkat atau menghabiskan satu jenis isi.
+**Kunci: C.** Foto tersedia hanya pada P, suara hanya Q, total biaya4. X dan Y bersama memberi dua fungsi dengan biaya2, lebih kecil dari Z3. Total6 pada model kertas, bukan pembelian perangkat nyata.
 
-## 84. Sulit
+## 81. Sulit — ID 49002
+
+Papan tugas model berisi enam kotak. Kartu program gambar menutup dua kotak, setiap kartu foto satu kotak. Program musik yang tidak diperlukan menutup tiga. Tugas meminta program gambar dan sebanyak mungkin kartu foto. Berapa foto maksimal?
+
+- **A.** 6 foto tanpa program gambar.
+- **B.** 4 foto dengan program gambar, tanpa program musik.
+- **C.** 1 foto karena program musik wajib ikut.
+- **D.** 3 foto karena semua program menutup kotak yang sama.
+
+**Kunci: B.** Program gambar memakai2 dari6, menyisakan4. Program musik bukan syarat tugas.
+
+## 82. Sulit — ID 49004
+
+Dalam permainan kertas, aturan berkata bacakan kata yang dipilih. Kartu kata diam diganti nyanyi. Aturan hanya membaca kata, bukan melakukan artinya. Hasil yang sesuai ialah ...
+
+- **A.** Kata nyanyi dibacakan, tidak berarti sebuah lagu dinyanyikan.
+- **B.** Aturan berubah menjadi bernyanyi.
+- **C.** Kata diam tetap dibaca.
+- **D.** Kata nyanyi berubah menjadi speaker.
+
+**Kunci: A.** Perubahan data kata mengubah isi yang dibacakan. Tindakan yang dilakukan tetap membaca.
+
+## 83. Sulit — ID 49006
+
+
+
+![Ilustrasi perangkat, program atau data](gambar/01-kartu-perangkat.png)
+
+ Dua kartu akan disisihkan agar tersisa dua perangkat, satu program, satu data. Pilihan mana sesuai?
+
+- **A.** B dan F
+- **B.** B dan E
+- **C.** A dan B
+- **D.** C dan F
+
+**Kunci: A.** A/D harus tetap karena hanya keduanya perangkat. Buang satu program B/E dan satu data C/F. B serta F memenuhi.
+
+## 84. Sulit — ID 49008
 
 Tiga kelas punya salinan program gambar yang sama. Setiap kelas membuka data gambar masing-masing. Kelas A dan B menampilkan bunga, C menampilkan ikan. Bukti ini memastikan bahwa ...
 
-A. setidaknya ada dua isi gambar berbeda yang sedang ditampilkan, tetapi belum memastikan A dan B membuka berkas yang sama
-B. A dan B pasti memakai satu berkas yang persis sama
-C. ada tiga kamera berbeda untuk membuat gambar itu
-D. C pasti mempunyai program dari jenis lain
+- **A.** setidaknya ada dua isi gambar berbeda yang sedang ditampilkan, tetapi belum memastikan A dan B membuka berkas yang sama
+- **B.** A dan B pasti memakai satu berkas yang persis sama
+- **C.** ada tiga kamera berbeda untuk membuat gambar itu
+- **D.** C pasti mempunyai program dari jenis lain
 
 **Kunci: A.** Bunga dan ikan merupakan isi gambar berbeda. Namun dua tampilan bunga dapat berasal dari salinan atau gambar berbeda yang tampak serupa. Jenis program sudah dinyatakan sama dan jumlah kamera tidak diketahui.
 
-## 85. Sulit
+## 85. Sulit — ID 49010
 
-Sebuah program menampilkan data gambar apa adanya. Pada percobaan awal tampil lingkaran. Guru menukar data menjadi segitiga dan mengganti program dengan program lain sekaligus; hasilnya tampil bintang. Kesimpulan yang didukung ialah ...
+Model awal memakai aturan menampilkan gambar apa adanya, dengan data lingkaran. Pada versi baru data berubah segitiga dan aturan juga diganti; hasil bintang. Apa yang belum dapat disimpulkan?
 
-A. penggantian data saja pasti menghasilkan bintang
-B. program lama pasti rusak
-C. hasil berubah setelah dua bagian diganti, tetapi belum dapat dipisahkan pengaruh masing-masing perubahan
-D. data segitiga pasti berisi bintang sejak awal
+- **A.** Bahwa hasil berbeda antara dua versi.
+- **B.** Bahwa data berubah.
+- **C.** Pengaruh perubahan data dan aturan secara terpisah.
+- **D.** Bahwa aturan juga berubah.
 
-**Kunci: C.** Program dan data berubah bersamaan. Tanpa uji terpisah atau aturan program baru, kita belum dapat menentukan bagian mana yang menjelaskan perubahan atau memastikan isi segitiga sebelumnya salah.
+**Kunci: C.** Dua bagian berubah bersama. Catatan belum memisahkan kontribusi data dari aturan.
 
-## 86. Sulit
+## 86. Sulit — ID 49012
 
-Kartu tugas meminta “satu perangkat, satu program, satu data, tanpa kartu ganda”. Pilihan awal A tablet fisik, B program suara, C foto. B diganti rekaman, lalu C diganti program gambar. Sesudah dua penggantian, paket ...
+Paket kartu mula-mula tablet fisik, program suara, foto. Kartu program suara diganti rekaman, lalu kartu foto diganti program gambar. Apakah akhir paket memiliki satu perangkat, satu program, satu data?
 
-A. memuat dua perangkat dan satu data
-B. tidak memenuhi karena foto wajib selalu ada
-C. tetap kehilangan program sampai akhir
-D. kembali memenuhi tiga jenis, walaupun di tengah sempat kehilangan program
+- **A.** Tidak, dua perangkat di akhir.
+- **B.** Tidak, foto wajib menjadi data.
+- **C.** Tidak, paket masih tanpa program.
+- **D.** Ya, meski tahap tengah sempat tidak mempunyai program.
 
-**Kunci: D.** Awalnya perangkat/program/data. Setelah B diganti, susunannya perangkat/data/data, belum lengkap. Setelah C menjadi program gambar, susunannya perangkat/data/program, sehingga lengkap lagi. Yang diminta jenis peran, bukan harus foto atau program suara tertentu.
+**Kunci: D.** Tahap awal perangkat/program/data; tengah perangkat/data/data; akhir perangkat/data/program. Jadi tiga jenis lengkap lagi.
 
-## 87. Sulit
+## 87. Sulit — ID 49014
 
-Sebuah mesin gambar mengikuti tepat satu dari dua aturan: P selalu menambah bingkai, Q tidak pernah menambah bingkai. Mesin tidak menghapus bingkai yang sudah ada. Foto A sudah berbingkai, B belum. Untuk membedakan P dari Q lewat hasil yang tampak, data uji yang paling berguna ialah ...
+Dalam model kertas, aturan P menambah bingkai pada gambar tanpa bingkai. Q tidak mengubah bingkai. Gambar A sudah berbingkai, B belum. Apa contoh yang membedakan hasil kedua aturan?
 
-A. keduanya sama-sama membedakan karena semua foto berbingkai
-B. tidak ada data yang dapat membedakan dua aturan itu
-C. A, karena bingkainya pasti dihapus oleh Q
-D. B, karena hasil P berbingkai dan hasil Q tetap tanpa bingkai
+- **A.** Gambar A, Q pasti menghapus bingkai.
+- **B.** Keduanya selalu berbeda hasil.
+- **C.** Tidak ada perbedaan hasil yang mungkin.
+- **D.** Gambar B, P memberi bingkai dan Q tetap tanpa bingkai.
 
-**Kunci: D.** Pada A, bingkai sudah ada sehingga kedua aturan dapat memberi tampilan berbingkai. Pada B, tambahan bingkai hanya muncul di bawah P. Data yang dipilih harus menimbulkan perbedaan teramati, bukan sekadar dapat dibuka.
+**Kunci: D.** A sudah berbingkai, kedua aturan mempertahankan bingkai. Pada B, hanya P menambah bingkai.
 
-## 88. Sulit
+## 88. Sulit — ID 49016
 
-Dua program menulis tersimpan bersama satu data cerita. Setiap program dapat membuka cerita itu, tetapi cerita tidak boleh dibuka keduanya sekaligus. Kelas membutuhkan tiga giliran membaca cerita pada perangkat yang sama. Berapa data cerita baru yang pasti perlu ditambahkan hanya karena ada tiga giliran?
+Tiga kartu contoh membaca cerita mencatat judul yang sama dimainkan tiga kali. Aturan menyatakan setiap pembacaan tidak mengubah atau membuat salinan baru. Berapa salinan tambahan yang pasti dibuat karena tiga pembacaan?
 
-A. tidak ada, data yang sama dapat dibuka bergantian tiga kali
-B. satu, karena ada dua program
-C. dua, karena tiap giliran menghabiskan data
-D. tiga, karena cerita harus baru setiap dibuka
+- **A.** Tidak ada.
+- **B.** Satu
+- **C.** Dua
+- **D.** Tiga
 
-**Kunci: A.** Membuka data tidak dinyatakan menghabiskannya. Tiga giliran dapat memakai data yang sama secara bergantian, dan larangan membuka bersamaan tetap dipenuhi. Jumlah giliran tidak otomatis menentukan jumlah data baru.
+**Kunci: A.** Membaca data yang sama bukan tindakan membuat salinan. Aturan secara jelas tidak membuat salinan baru.
 
-## 89. Sulit
+## 89. Sulit — ID 49018
 
-Perangkat A menjalankan program P yang hanya dapat membuka teks. Perangkat B menjalankan Q yang hanya dapat membuka foto. Guru menukar data teks di A dengan data foto di B, tetapi tidak mengganti program. Setelah pertukaran, paket yang masih cocok menurut jenis datanya ialah ...
+Paket A memiliki program yang hanya menerima teks dan data teks. Paket B program yang hanya menerima foto dan data foto. Dua kartu data dipertukarkan dengan program tetap. Paket mana masih cocok?
 
-A. hanya B karena semua teks adalah foto
-B. keduanya karena bertukar data selalu aman bagi semua program
-C. tidak ada; kedua paket perlu diperbaiki
-D. hanya A karena foto selalu dapat dibuka program teks
+- **A.** A saja
+- **B.** B saja
+- **C.** Tidak ada; keduanya tidak cocok.
+- **D.** Keduanya
 
-**Kunci: C.** A menerima foto pada program yang dibatasi hanya teks, sedangkan B menerima teks pada program yang dibatasi hanya foto. Pertukaran mempertahankan jumlah data, tetapi menggagalkan kecocokan pada kedua paket.
+**Kunci: C.** A sekarang mendapat foto pada program teks, B teks pada program foto. Kedua paket melanggar batas jenis data.
 
-## 90. Sulit
+## 90. Sulit — ID 49020
 
 Di rak ada kartu program P, Q, R. P dapat membaca foto; Q membaca foto dan suara; R membaca suara. Guru ingin memilih dua kartu program berbeda agar keduanya dapat membaca jenis data yang sama. Pasangan yang memungkinkan ialah ...
 
-A. semua pasangan termasuk P dengan R
-B. P dengan Q atau Q dengan R
-C. hanya P dengan Q, sebab suara bukan data
-D. hanya P dengan R
+- **A.** semua pasangan termasuk P dengan R
+- **B.** P dengan Q atau Q dengan R
+- **C.** hanya P dengan Q, sebab suara bukan data
+- **D.** hanya P dengan R
 
 **Kunci: B.** P dan Q mempunyai kemampuan foto yang sama, sedangkan Q dan R mempunyai kemampuan suara yang sama. P dan R tidak berbagi jenis yang disebut. Keduanya tidak harus punya seluruh kemampuan identik untuk berbagi satu jenis data.
 
-## 91. Sulit
+## 91. Sulit — ID 49022
 
-Mula-mula program P menampilkan data kata “apel”. P kemudian diganti Q, tetapi kata tetap “apel”; Q mengulang kata dua kali. Lalu data diganti “jeruk”, program Q tetap. Tampilan akhir dan penyebab perubahan terakhir ialah ...
+Mula-mula aturan P menampilkan kata apel sekali. Aturan diganti Q yang mengulang kata dua kali; setelah itu data diganti jeruk. Apa tampilan akhir?
 
-A. apel apel; program tidak berubah pada langkah terakhir
-B. jeruk jeruk; data berubah sementara aturan pengulangan tetap
-C. jeruk; aturan pengulangan pasti hilang saat data diganti
-D. apel jeruk; Q selalu menggabungkan semua data lama dan baru
+- **A.** Apel apel; data baru tidak terbaca.
+- **B.** Jeruk jeruk; aturan Q tetap, data berubah.
+- **C.** Jeruk; Q pasti menjadi P kembali.
+- **D.** Apel jeruk; Q menggabungkan kata lama dan baru.
 
-**Kunci: B.** Sesudah pergantian pertama, Q mengulang apel dua kali. Pergantian data menjadi jeruk membuat aturan pengulangan bekerja pada kata baru. Tidak ada aturan menyimpan atau menggabungkan kata lama ke hasil berikutnya.
+**Kunci: B.** Q mengulang kata yang sedang dipilih dua kali. Kata terbaru jeruk, tidak ada instruksi menggabungkan data lama.
 
-## 92. Sulit
+## 92. Sulit — ID 49024
 
 Program P hanya memeriksa nomor pada kartu dan menampilkan “sama” bila nomornya 4. Dua kartu berbeda sama-sama bernomor 4, tetapi gambarnya berbeda. Hasil “sama” untuk kedua kartu membuktikan ...
 
-A. program telah memeriksa semua ciri kartu
-B. gambar pada kedua kartu pasti identik
-C. nomor yang diperiksa cocok, bukan seluruh isi kedua kartu identik
-D. kedua kartu pasti satu benda fisik yang sama
+- **A.** program telah memeriksa semua ciri kartu
+- **B.** gambar pada kedua kartu pasti identik
+- **C.** nomor yang diperiksa cocok, bukan seluruh isi kedua kartu identik
+- **D.** kedua kartu pasti satu benda fisik yang sama
 
 **Kunci: C.** P hanya memeriksa nomor dan kedua kartu memenuhi pemeriksaan itu. Kata sama pada keluaran harus dibaca sesuai batas aturan, bukan diperluas ke gambar atau identitas benda yang tidak diperiksa.
 
-## 93. Sulit
+## 93. Sulit — ID 49026
 
 Kotak K berisi dua perangkat dan satu program; kotak L berisi satu perangkat dan dua data. Guru ingin kedua kotak masing-masing berisi tepat satu perangkat, satu program, dan satu data melalui satu pertukaran kartu antarkotak. Pertukaran yang diperlukan ialah ...
 
-A. program dari K ditukar dengan data dari L
-B. satu perangkat dari K ditukar dengan satu data dari L
-C. tidak mungkin melalui pertukaran saja, karena seluruh kartu hanya memuat satu program
-D. program dari K ditukar dengan perangkat dari L
+- **A.** program dari K ditukar dengan data dari L
+- **B.** satu perangkat dari K ditukar dengan satu data dari L
+- **C.** tidak mungkin melalui pertukaran saja, karena seluruh kartu hanya memuat satu program
+- **D.** program dari K ditukar dengan perangkat dari L
 
 **Kunci: C.** Dua kotak lengkap membutuhkan dua program, tetapi semua kartu yang tersedia hanya mengandung satu program. Pertukaran tidak menambah jumlah program. Menukar perangkat K dengan data L memang melengkapi K, tetapi L tetap tanpa program; banyak pertukaran sekalipun tidak dapat menutup kekurangan jumlah itu.
 
-## 94. Sulit
+## 94. Sulit — ID 49028
 
-Dalam satu paket, program baik, data foto baik, dan layar baik. Gambar tidak muncul. Dua kemungkinan tambahan yang belum diperiksa adalah sambungan layar terlepas atau program belum dijalankan. Tindakan pemeriksaan yang memisahkan kedua kemungkinan ialah ...
+Pada tiga kartu model, aturan program dan data foto dinyatakan sesuai. Catatan hasil tampilan masih kosong. Dua dugaan adalah hasil belum dicatat atau aturan belum diterapkan. Apa yang dapat dikatakan?
 
-A. mengganti foto dan layar sekaligus tanpa memeriksa keduanya
-B. menyimpulkan data rusak karena layar kosong
-C. mengganti warna meja lalu langsung menyatakan program rusak
-D. periksa sambungan serta status menjalankan program secara terpisah
+- **A.** Program pasti rusak.
+- **B.** Data foto pasti hilang.
+- **C.** Semua hasil kosong berarti perangkat fisik tidak ada.
+- **D.** Kedua dugaan masih mungkin; catatan belum membedakannya.
 
-**Kunci: D.** Dua keadaan yang berbeda dapat menjelaskan gejala layar kosong. Pemeriksaan terpisah memberi informasi tentang masing-masing, sedangkan mengganti beberapa hal sekaligus menyulitkan penentuan penyebab. Soal menyatakan data dan layar baik, jadi tidak mendukung tuduhan data rusak.
+**Kunci: D.** Keterangan hanya menunjukkan catatan hasil kosong. Belum ada bukti untuk memilih salah satu dugaan, dan tidak membuktikan kerusakan.
 
-## 95. Sulit
+## 95. Sulit — ID 49030
 
-Dua tugas harus dilakukan bergantian. Tugas gambar perlu program X dan data foto F. Tugas suara perlu program Y dan data rekaman R. Hanya satu program dan satu data boleh berada di tempat kerja pada satu waktu. Semua isi cadangan tersedia. Dari keadaan awal X+F, pergantian paling sedikit untuk menyiapkan tugas suara ialah ...
+Paket awal berisi kartu program X dan foto F. Tugas berikutnya membutuhkan kartu pemutar Y dan rekaman R. Aturan hanya memperbolehkan satu program dan satu data di papan contoh. Berapa penggantian kartu diperlukan?
 
-A. satu, mengganti program saja
-B. satu, mengganti data saja
-C. tidak ada, karena foto dan rekaman sama-sama data
-D. dua pergantian isi: X menjadi Y dan F menjadi R
+- **A.** Satu, program saja.
+- **B.** Satu, data saja.
+- **C.** Nol, kedua jenis data sama.
+- **D.** Dua: X menjadi Y, F menjadi R.
 
-**Kunci: D.** Baik jenis program maupun jenis data harus cocok dengan tugas suara. Mengganti satu bagian saja menyisakan program atau data untuk tugas gambar. Dua pergantian memenuhi batas satu program dan satu data di tempat kerja.
+**Kunci: D.** Program dan data perlu sama-sama sesuai. Masing-masing satu kartu harus diganti, sehingga dua penggantian.
 
-## 96. Sulit
+## 96. Sulit — ID 49032
 
-Satu paket berisi perangkat yang baik, program yang belum diketahui, serta kartu angka. Program hanya mungkin menyalin angka atau menambah satu. Pada uji pertama, data 2 menghasilkan 3. Pada uji kedua data 5. Jika program tidak diganti, hasil kedua seharusnya ...
+Model kertas hanya memakai salah satu aturan: menyalin angka atau menambah satu. Data2 menghasilkan3. Jika aturan sama dan data5 digunakan, hasilnya ...
 
-A. 3, karena hasil pertama menjadi hasil tetap
-B. 5, karena setiap program menyalin angka
-C. belum dapat dibatasi meskipun pilihan aturan hanya dua
-D. 6, karena uji pertama memilih aturan tambah satu
+- **A.** 5
+- **B.** 3
+- **C.** Belum dapat ditentukan
+- **D.** 6
 
-**Kunci: D.** Aturan menyalin akan menghasilkan 2 pada uji pertama, sehingga gugur. Aturan tambah satu menghasilkan 3 dan tetap dipakai. Data 5 kemudian menjadi 6. Batas hanya dua kemungkinan aturan penting untuk kesimpulan ini.
+**Kunci: D.** Data2 menjadi3 menyingkirkan aturan salin. Tambah satu tetap dipakai, jadi5 menjadi6.
 
-## 97. Sulit
+## 97. Sulit — ID 49034
 
-Papan tugas mempunyai tiga tempat: ALAT, ATURAN, ISI. Kartu A “kamera fisik”, B “pilih titik merah lalu tampilkan”, C “foto pohon”. Semula A di ATURAN, B di ISI, C di ALAT. Memindahkan semua kartu ke tempat yang tepat memerlukan ...
 
-A. perputaran tiga kartu; satu pertukaran dua kartu saja belum cukup
-B. cukup menukar B dan C
-C. cukup menukar A dan B
-D. cukup menukar A dan C
 
-**Kunci: A.** Ketiganya salah tempat dan membentuk putaran: A ke ALAT, C ke ISI, B ke ATURAN. Satu pertukaran dua kartu meninggalkan kartu ketiga yang tidak dipindah tetap salah. Semua kartu perlu dipindahkan; dapat dilakukan melalui dua pertukaran berurutan.
+![Ilustrasi perangkat, program atau data](gambar/revisi-digital2-perangkat-097.png)
 
-## 98. Sulit
+ Papan mempunyai tiga kolom ALAT, ATURAN, ISI. Kartu A layar fisik, B aturan menampilkan bentuk, C data foto. Awalnya A di ATURAN, B di ISI, C di ALAT. Berapa pertukaran dua kartu paling sedikit untuk membetulkan semua?
+
+- **A.** 2 pertukaran
+- **B.** 0 pertukaran
+- **C.** 1 pertukaran
+- **D.** 3 pertukaran wajib
+
+**Kunci: A.** Ketiganya salah tempat. Tukar A dengan C agar A ke ALAT, lalu tukar B dengan C agar B ke ATURAN, C ke ISI. Satu pertukaran tidak membetulkan ketiganya.
+
+## 98. Sulit — ID 49036
 
 Program menampilkan data yang dipilih dan tidak menyimpan hasil baru. Pada awalnya data foto F tersedia. F dibuka dua kali, lalu program dihentikan. Rara berkata kini pasti ada tiga salinan F karena pernah dibuka dua kali. Penilaian yang tepat ialah ...
 
-A. salah karena semua data pasti hilang saat program berhenti
-B. benar hanya bila perangkatnya berwarna biru
-C. tidak didukung; membuka dua kali tidak berarti membuat dua salinan baru
-D. benar; setiap membuka selalu membuat satu foto tambahan
+- **A.** salah karena semua data pasti hilang saat program berhenti
+- **B.** benar hanya bila perangkatnya berwarna biru
+- **C.** tidak didukung; membuka dua kali tidak berarti membuat dua salinan baru
+- **D.** benar; setiap membuka selalu membuat satu foto tambahan
 
 **Kunci: C.** Aturan tidak membuat hasil baru, sehingga dua kali membuka bukan bukti dua salinan tambahan. Menghentikan program juga tidak dinyatakan menghapus data sumber. Kesimpulan dibatasi pada tindakan yang benar-benar disebut.
 
-## 99. Sulit
+## 99. Sulit — ID 49038
 
-Satu kartu berisi daftar langkah membuat gambar. Kartu itu difoto, lalu program foto hanya menampilkan gambarnya. Di sisi lain, langkah yang sama dimasukkan guru sebagai instruksi ke program robot gambar. Mengapa peran isi yang sama dapat berbeda?
+Satu daftar langkah menggambar difoto sebagai gambar untuk dilihat. Pada model kertas lain, langkah yang sama dipakai sebagai aturan membuat susunan simbol. Mengapa perannya berbeda?
 
-A. robot tidak dapat memakai langkah yang juga tertulis di kertas
-B. pada foto ia menjadi data untuk ditampilkan, pada robot ia dipakai sebagai instruksi yang dijalankan
-C. instruksi tidak boleh pernah difoto
-D. setiap foto selalu menjalankan semua tulisan di dalamnya
+- **A.** Setiap foto pasti menjalankan daftar langkahnya.
+- **B.** Foto merupakan data yang ditampilkan, sedangkan langkah pada model lainnya dipakai sebagai instruksi.
+- **C.** Instruksi tidak dapat ditulis atau difoto.
+- **D.** Data gambar selalu menjadi perangkat fisik.
 
-**Kunci: B.** Peran bergantung pada bagaimana sistem menggunakan isi. Menampilkan foto langkah tidak sama dengan mengeksekusi langkah yang telah dimasukkan sebagai instruksi. Kesamaan kata tidak mengharuskan kedua sistem memperlakukannya sama.
+**Kunci: B.** Peran ditentukan oleh cara isi dipakai. Menampilkan foto tulisan berbeda dengan mengikuti aturan dalam permainan kertas.
 
-## 100. Sulit
+## 100. Sulit — ID 49040
 
-Dua tablet masing-masing memerlukan program P dan foto F untuk tugas yang sama. Tablet A sudah punya P saja, B sudah punya F saja. Pendamping boleh menyalin program dan data yang diizinkan, tanpa memindahkan isi asal. Langkah paling sedikit agar keduanya lengkap ialah ...
+Pada dua papan model, masing-masing membutuhkan kartu program P dan foto F. Papan A memiliki P saja, B memiliki F saja. Aturan permainan membolehkan membuat salinan kartu yang disiapkan guru tanpa mengambil asal. Apa penambahan paling sedikit?
 
-A. tukar P dan F sehingga A hanya punya F dan B hanya punya P
-B. salin F dari B ke A saja
-C. salin P dari A ke B dan F dari B ke A
-D. pindahkan P dari A ke B saja
+- **A.** Tambahkan F ke A saja.
+- **B.** Tukar P dengan F tanpa menambah salinan.
+- **C.** Tambahkan salinan F ke A dan salinan P ke B.
+- **D.** Tambahkan P ke B saja.
 
-**Kunci: C.** A kekurangan F dan B kekurangan P. Dua penyalinan menutup kedua kekurangan sambil mempertahankan isi asal. Satu penyalinan hanya melengkapi satu tablet, dan pertukaran hanya menukar kekurangan tanpa membuat keduanya lengkap.
+**Kunci: C.** A kurang F dan B kurang P. Dua salinan melengkapi kedua papan; satu salinan hanya melengkapi satu papan. Ini model kertas, bukan petunjuk memindahkan berkas nyata.

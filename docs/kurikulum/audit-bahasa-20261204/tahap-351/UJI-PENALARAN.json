@@ -1,0 +1,842 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 32,
+  "plan_sha256": "a769c6c7f847fbcdc9d251ae02c150432772f8c1fb842b58e8d4ab4ff0cbd335",
+  "scope": "100 individually reasoned poster questions,32 revised/68 retained; bounded spatial, time, correction, cue and information coverage models; no empirical art scoring.",
+  "records": [
+    {
+      "number": 1,
+      "id": 72880,
+      "answer": "Kalimat “Mari rawat tanaman bersama”.",
+      "key": "D",
+      "reason": "The quoted Mari sentence explicitly names the requested action, distinct from subject/title or illustration.",
+      "action": "revise"
+    },
+    {
+      "number": 2,
+      "id": 72882,
+      "answer": "Gunakan warna tulisan yang lebih gelap daripada latarnya dan periksa hasil cetak.",
+      "key": "D",
+      "reason": "Darkening type against pale background and checking actual print addresses poor visual separation.",
+      "action": "revise"
+    },
+    {
+      "number": 3,
+      "id": 72884,
+      "answer": "mendukung pesan tindakan",
+      "key": "B",
+      "reason": "Drawing closed faucet supports the same stated action, not evidence of condition of all faucets.",
+      "action": "retain"
+    },
+    {
+      "number": 4,
+      "id": 72886,
+      "answer": "Agar pembaca segera mengetahui topik sebelum membaca rincian acara.",
+      "key": "D",
+      "reason": "Visible heading identifies subject before reading details; secondary details still necessary.",
+      "action": "revise"
+    },
+    {
+      "number": 5,
+      "id": 72888,
+      "answer": "Tempat pameran.",
+      "key": "C",
+      "reason": "Event, day, time given but physical place omitted; visitors need verified venue.",
+      "action": "revise"
+    },
+    {
+      "number": 6,
+      "id": 72890,
+      "answer": "Teks pertama mengajak melakukan tindakan, teks kedua menyampaikan keterangan jumlah.",
+      "key": "A",
+      "reason": "First statement calls for action using mari; second describes number of bins.",
+      "action": "revise"
+    },
+    {
+      "number": 7,
+      "id": 72892,
+      "answer": "membandingkan susunan yang masih mudah diubah",
+      "key": "D",
+      "reason": "Try arrangement before glue so locations can still change and compared, not irreversible attachment.",
+      "action": "retain"
+    },
+    {
+      "number": 8,
+      "id": 72894,
+      "answer": "memisahkan pesan dari unsur lain",
+      "key": "D",
+      "reason": "Empty space visually separates messages from nearby elements, depending on composition.",
+      "action": "retain"
+    },
+    {
+      "number": 9,
+      "id": 72896,
+      "answer": "Memastikan jadwal yang berlaku kepada penyelenggara dan menggunakan keterangan itu.",
+      "key": "C",
+      "reason": "Conflicting event days require confirmation from organizer rather than arbitrary guess or concealment.",
+      "action": "revise"
+    },
+    {
+      "number": 10,
+      "id": 72898,
+      "answer": "Fokus visual.",
+      "key": "B",
+      "reason": "Intended primary point of attention is visual focus; greater size can support but not guarantee it.",
+      "action": "revise"
+    },
+    {
+      "number": 11,
+      "id": 72900,
+      "answer": "atur ulang daun atau judul agar huruf terbuka",
+      "key": "A",
+      "reason": "Move overlapping leaf or heading to restore unoccluded letters, retaining other correct information.",
+      "action": "retain"
+    },
+    {
+      "number": 12,
+      "id": 72902,
+      "answer": "dari jarak pembaca yang dimaksud",
+      "key": "C",
+      "reason": "Test legibility at expected audience distance rather than just close-up work distance.",
+      "action": "retain"
+    },
+    {
+      "number": 13,
+      "id": 72904,
+      "answer": "Betulkan tulisan menjadi “rak”, lalu periksa kembali keterbacaan kalimat.",
+      "key": "B",
+      "reason": "Correct rka to rak while preserving intended message and recheck legibility.",
+      "action": "revise"
+    },
+    {
+      "number": 14,
+      "id": 72906,
+      "answer": "mematikan lampu pada kondisi yang disebut",
+      "key": "D",
+      "reason": "The stated light-off request applies only when room unused; preserve condition.",
+      "action": "retain"
+    },
+    {
+      "number": 15,
+      "id": 72908,
+      "answer": "hubungan pesan lebih mudah dipahami",
+      "key": "D",
+      "reason": "Text/image reinforcement supports comprehension without claiming universal transmission or correctness.",
+      "action": "retain"
+    },
+    {
+      "number": 16,
+      "id": 72910,
+      "answer": "Identitas kelompok pembuat poster.",
+      "key": "B",
+      "reason": "Group label attributes work; other details need their own labels.",
+      "action": "revise"
+    },
+    {
+      "number": 17,
+      "id": 72912,
+      "answer": "Rawat Buku Bersama.",
+      "key": "D",
+      "reason": "Rawat Buku Bersama explicitly matches sharing and book care, not shopping or inventory.",
+      "action": "revise"
+    },
+    {
+      "number": 18,
+      "id": 72914,
+      "answer": "letak tujuan dan arah yang sudah diperiksa",
+      "key": "D",
+      "reason": "Arrow direction follows actual verified destination, not design preference alone.",
+      "action": "retain"
+    },
+    {
+      "number": 19,
+      "id": 72916,
+      "answer": "Buat ajakan lebih menonjol lewat ukuran dan letak, pertahankan kontras rincian.",
+      "key": "A",
+      "reason": "Emphasize main invitation through size/position while secondary location maintains contrast and legibility.",
+      "action": "revise"
+    },
+    {
+      "number": 20,
+      "id": 72918,
+      "answer": "minta izin dan sebut sumber sesuai kesepakatan",
+      "key": "D",
+      "reason": "Respect permission and attribution of classmate's photo; filename doesn't change origin.",
+      "action": "retain"
+    },
+    {
+      "number": 21,
+      "id": 72920,
+      "answer": "Pilih bahan serta cara pemasangan yang sesuai kondisi papan dengan bantuan pendamping.",
+      "key": "D",
+      "reason": "Match material/mounting to exposure in real location with adult; graphics alone don't address durability.",
+      "action": "revise"
+    },
+    {
+      "number": 22,
+      "id": 72922,
+      "answer": "Botol isi ulang dengan tanda penggunaan berulang yang jelas.",
+      "key": "C",
+      "reason": "Reusable refillable bottle illustration matches intended action, unlike unrelated subjects.",
+      "action": "revise"
+    },
+    {
+      "number": 23,
+      "id": 72924,
+      "answer": "Salin tempat yang telah dipastikan panitia, lalu periksa kembali draf.",
+      "key": "B",
+      "reason": "Obtain verified collection place from organizer and update draft before publication.",
+      "action": "revise"
+    },
+    {
+      "number": 24,
+      "id": 72926,
+      "answer": "Membedakan kotak waktu dari bagian lain sehingga lebih mudah ditemukan.",
+      "key": "D",
+      "reason": "Thicker boundary differentiates time block visually, not modifies actual schedule.",
+      "action": "revise"
+    },
+    {
+      "number": 25,
+      "id": 72928,
+      "answer": "Petunjuk visual atau kalimat yang menunjukkan tindakan tidak menginjak area tanam.",
+      "key": "B",
+      "reason": "Green plant image allows multiple interpretations; add directly relevant no-stepping cue or wording.",
+      "action": "revise"
+    },
+    {
+      "number": 26,
+      "id": 72930,
+      "answer": "dapat membandingkan pilihan susunan",
+      "key": "B",
+      "reason": "Two drafts permit comparing arrangement alternatives against task, not guaranteed correctness.",
+      "action": "retain"
+    },
+    {
+      "number": 27,
+      "id": 72932,
+      "answer": "huruf tempat kegiatan tertutup gambar; buka bagian itu",
+      "key": "C",
+      "reason": "Specific covered date/location letters and targeted change gives actionable art feedback unlike personal judgment.",
+      "action": "retain"
+    },
+    {
+      "number": 28,
+      "id": 72934,
+      "answer": "Poster “Mari Kembalikan Buku ke Rak”.",
+      "key": "B",
+      "reason": "Poster explicitly invites action whereas count inventory records quantities; subject overlap doesn't change purpose.",
+      "action": "revise"
+    },
+    {
+      "number": 29,
+      "id": 72936,
+      "answer": "memeriksa hasil dalam kondisi penggunaan",
+      "key": "A",
+      "reason": "Review installed work from audience position to test actual viewing conditions.",
+      "action": "retain"
+    },
+    {
+      "number": 30,
+      "id": 72938,
+      "answer": "perbarui nomor ruang pada semua versi yang dibagikan",
+      "key": "B",
+      "reason": "Venue change requires synchronizing all current distributed versions, not just internal note.",
+      "action": "retain"
+    },
+    {
+      "number": 31,
+      "id": 72940,
+      "answer": "Pukul mulai acara yang telah dikonfirmasi.",
+      "key": "C",
+      "reason": "Hour missing despite day and venue, add confirmed start time.",
+      "action": "revise"
+    },
+    {
+      "number": 32,
+      "id": 72942,
+      "answer": "keduanya memerlukan perbaikan pada bagian berbeda",
+      "key": "A",
+      "reason": "Both title and date must be legible; each draft fails a distinct requirement.",
+      "action": "retain",
+      "bounded_model": "[('A', 1), ('B', 1)]"
+    },
+    {
+      "number": 33,
+      "id": 72944,
+      "answer": "Ambil secukupnya, lalu tutup kerannya",
+      "key": "B",
+      "reason": "Preserve limited water use and close afterward, with order intact.",
+      "action": "retain"
+    },
+    {
+      "number": 34,
+      "id": 72946,
+      "answer": "apakah tulisan masih dapat dibedakan dari pola latar",
+      "key": "D",
+      "reason": "Black pattern behind black letters can reduce contrast between text and background; test readability.",
+      "action": "retain"
+    },
+    {
+      "number": 35,
+      "id": 72948,
+      "answer": "Minta pembaca pada jarak yang dituju menemukan judul, menangkap pesan, dan membaca tempat acara.",
+      "key": "B",
+      "reason": "Separated blocks alone don't prove communication; test finding, understanding, reading at real distance.",
+      "action": "revise"
+    },
+    {
+      "number": 36,
+      "id": 72950,
+      "answer": "Gunakan ajakan merawat tanaman sesuai petunjuk petugas yang telah diperiksa.",
+      "key": "B",
+      "reason": "Unverified universal watering rule replaced by verified care instructions, not larger type or guess.",
+      "action": "revise"
+    },
+    {
+      "number": 37,
+      "id": 72952,
+      "answer": "9 petak",
+      "key": "A",
+      "reason": "Width6/10=3/5 also applied to height15 yields9.",
+      "action": "retain",
+      "bounded_model": "Fraction(9, 1)"
+    },
+    {
+      "number": 38,
+      "id": 72954,
+      "answer": "perbarui tiga salinan digital yang masih dipakai",
+      "key": "B",
+      "reason": "Corrected physical copy does not modify other three digital copies still circulating.",
+      "action": "retain",
+      "bounded_model": "3"
+    },
+    {
+      "number": 39,
+      "id": 72956,
+      "answer": "Q ditemukan satu teman lebih banyak pada uji ini",
+      "key": "B",
+      "reason": "In same six participants, Q found by five versus four: one more in given trial only.",
+      "action": "retain",
+      "bounded_model": "1"
+    },
+    {
+      "number": 40,
+      "id": 72958,
+      "answer": "hubungan tema yang dituju dengan pesan utama belum selaras",
+      "key": "C",
+      "reason": "Visual message about reading conflicts with litter call; align message with stated communication topic.",
+      "action": "retain"
+    },
+    {
+      "number": 41,
+      "id": 72960,
+      "answer": "menyebut jumlah serta kegiatan bersama lebih khusus",
+      "key": "B",
+      "reason": "Second title states one seedling and joint action in addition to planting; no guarantee of growth.",
+      "action": "retain"
+    },
+    {
+      "number": 42,
+      "id": 72962,
+      "answer": "dapat dikenali dalam hubungannya dengan tangan dan buku",
+      "key": "B",
+      "reason": "Recognizable shelf supports link of hands/book to intended destination.",
+      "action": "retain"
+    },
+    {
+      "number": 43,
+      "id": 72964,
+      "answer": "sesuaikan ukuran atau pilih tempat berizin lalu uji keterbacaannya",
+      "key": "A",
+      "reason": "Adjust size or obtain appropriate permission elsewhere; cannot block other messages and still need legibility.",
+      "action": "retain"
+    },
+    {
+      "number": 44,
+      "id": 72966,
+      "answer": "hasil membaik pada dua perubahan bersama, pengaruh masing-masing belum dipisahkan",
+      "key": "B",
+      "reason": "Two design features varied concurrently; cannot isolate contribution from both changed together.",
+      "action": "retain"
+    },
+    {
+      "number": 45,
+      "id": 72968,
+      "answer": "beri pemisahan agar bentuk huruf terbaca utuh",
+      "key": "A",
+      "reason": "Spacing or placement restores intact lettering where image touches it.",
+      "action": "retain"
+    },
+    {
+      "number": 46,
+      "id": 72970,
+      "answer": "yang bersedia menyumbang diajak membawa dua buku",
+      "key": "C",
+      "reason": "Conditional willingness remains, not universal duty; two books for volunteering participants.",
+      "action": "retain"
+    },
+    {
+      "number": 47,
+      "id": 72972,
+      "answer": "perjelas tujuan cabang dengan label yang sesuai",
+      "key": "B",
+      "reason": "Branch destinations need labels understandable to intended readers.",
+      "action": "retain"
+    },
+    {
+      "number": 48,
+      "id": 72974,
+      "answer": "buka tanggal dan susun kembali agar informasi penting terbaca",
+      "key": "D",
+      "reason": "Date hidden by fold is essential event detail; restore visible placement.",
+      "action": "retain"
+    },
+    {
+      "number": 49,
+      "id": 72976,
+      "answer": "tidak; uji pada jarak masing-masing dan sesuaikan",
+      "key": "C",
+      "reason": "Different viewing distances can require different typography, evaluate each context rather than set universal size.",
+      "action": "retain"
+    },
+    {
+      "number": 50,
+      "id": 72978,
+      "answer": "Tambahkan tulisan “IV” dan “V” atau tanda berbeda pada kotak serta jelaskan artinya.",
+      "key": "C",
+      "reason": "Text IV/V or distinct symbols supplement blue/green distinction and legend.",
+      "action": "revise"
+    },
+    {
+      "number": 51,
+      "id": 72980,
+      "answer": "tindakan dan tempat lebih khusus",
+      "key": "C",
+      "reason": "New text specifies action not picking and place school garden, without covering all plant care.",
+      "action": "retain"
+    },
+    {
+      "number": 52,
+      "id": 72982,
+      "answer": "A perlu membetulkan lokasi; daya tarik tidak menggantikan ketepatan informasi",
+      "key": "B",
+      "reason": "Incorrect event location must be fixed before distribution irrespective of visual appeal.",
+      "action": "retain"
+    },
+    {
+      "number": 53,
+      "id": 72984,
+      "answer": "Tiga petak.",
+      "key": "D",
+      "reason": "Image fixed title3/info2/gaps2/margins2=9; height12 leaves max3 for illustration.",
+      "action": "revise",
+      "bounded_model": "3"
+    },
+    {
+      "number": 54,
+      "id": 72986,
+      "answer": "pemindahan sesudah acara dilakukan dengan pendampingan",
+      "key": "A",
+      "reason": "Preserve both after-event timing and teacher accompaniment in summary.",
+      "action": "retain"
+    },
+    {
+      "number": 55,
+      "id": 72988,
+      "answer": "kondisi pencahayaan sebanding",
+      "key": "C",
+      "reason": "Photo lighting alters appearance; compare under similar illumination.",
+      "action": "retain"
+    },
+    {
+      "number": 56,
+      "id": 72990,
+      "answer": "Tempatkan ikon dekat keterangan kegiatan membaca dan beri pemisah yang jelas antarkegiatan.",
+      "key": "D",
+      "reason": "Move book icon toward reading text and separate event groupings to avoid misleading association.",
+      "action": "revise"
+    },
+    {
+      "number": 57,
+      "id": 72992,
+      "answer": "jelas pada pemberitahuan pembaruan agar pembaca versi lama mengetahui perubahan",
+      "key": "C",
+      "reason": "Explicit update of changed time helps readers distinguish old and current circulated versions.",
+      "action": "retain"
+    },
+    {
+      "number": 58,
+      "id": 72994,
+      "answer": "sederhanakan bentuk huruf lalu cek kata dari jarak pakai",
+      "key": "A",
+      "reason": "Simplifying mixed letterforms addresses observed difficulty; test actual word and intended distance.",
+      "action": "retain"
+    },
+    {
+      "number": 59,
+      "id": 72996,
+      "answer": "bagian mana harus ditemukan pertama, lalu bagaimana unsur lain mendukungnya?",
+      "key": "B",
+      "reason": "Clarify primary focal element and supportive role of secondary elements, rather than requiring no pictures.",
+      "action": "retain"
+    },
+    {
+      "number": 60,
+      "id": 72998,
+      "answer": "Tanggal atau jam terakhir pengumpulan yang telah ditetapkan panitia.",
+      "key": "B",
+      "reason": "Collection deadline missing, place already listed; provide verified deadline rather than unrelated visual details.",
+      "action": "revise"
+    },
+    {
+      "number": 61,
+      "id": 73000,
+      "answer": "2 petak",
+      "key": "D",
+      "reason": "Required total20 with fixed margins/gaps, available18; reduce allowed components by2.",
+      "action": "retain",
+      "bounded_model": "2"
+    },
+    {
+      "number": 62,
+      "id": 73002,
+      "answer": "P–Q lalu P–R",
+      "key": "B",
+      "reason": "P-Q only title size differs, P-R only background differs at large size.",
+      "action": "retain",
+      "bounded_model": "([('P', 'Q')], [('P', 'R')])"
+    },
+    {
+      "number": 63,
+      "id": 73004,
+      "answer": "A–C atau B–D",
+      "key": "D",
+      "reason": "Sets A+C and B+D cover four unique requirements; other pairs share one and omit one.",
+      "action": "retain",
+      "bounded_model": "[('A', 'C'), ('B', 'D')]"
+    },
+    {
+      "number": 64,
+      "id": 73006,
+      "answer": "3 tindakan dengan sasaran berbeda",
+      "key": "B",
+      "reason": "Each of P,Q,R has one distinct deficiency, minimum one action each=3.",
+      "action": "retain",
+      "bounded_model": "3"
+    },
+    {
+      "number": 65,
+      "id": 73008,
+      "answer": "1",
+      "key": "C",
+      "reason": "J first, WT adjacent, G not last forces J-G-W-T.",
+      "action": "retain",
+      "bounded_model": "[('J', 'G', 'W', 'T')]"
+    },
+    {
+      "number": 66,
+      "id": 73010,
+      "answer": "4×6",
+      "key": "C",
+      "reason": "Only listed4×6 gives original2:3 ratio and fits6×8; 3×6 and5×8 and6×8 ratios differ.",
+      "action": "retain",
+      "bounded_model": "[(4, 6)]"
+    },
+    {
+      "number": 67,
+      "id": 73012,
+      "answer": "P saja.",
+      "key": "B",
+      "reason": "Only P meets one-work limit, creator permission, no unauthorized personal data.",
+      "action": "revise",
+      "bounded_model": "['P']"
+    },
+    {
+      "number": 68,
+      "id": 73014,
+      "answer": "dua ajakan; daftar merek dipindahkan ke catatan proses bila dibutuhkan",
+      "key": "C",
+      "reason": "Title separately printed; keep two action sentences rather than unnecessary material list.",
+      "action": "retain"
+    },
+    {
+      "number": 69,
+      "id": 73016,
+      "answer": "1 petak, menjadi 6–9",
+      "key": "A",
+      "reason": "Inclusive endpoints share petak5; shift image right one to6–9 retaining width4.",
+      "action": "retain",
+      "bounded_model": "1"
+    },
+    {
+      "number": 70,
+      "id": 73018,
+      "answer": "P–Q mendukung manfaat perubahan ukuran pada uji ini; P–R belum memisahkan ukuran dan gambar",
+      "key": "B",
+      "reason": "P-Q changes size only, Q observed one extra recognition; P-R varies two features.",
+      "action": "retain",
+      "bounded_model": "(1, 2)"
+    },
+    {
+      "number": 71,
+      "id": 73020,
+      "answer": "2",
+      "key": "B",
+      "reason": "Different theme and location pairs A-D,B-C exactly two.",
+      "action": "retain",
+      "bounded_model": "[('A', 'D'), ('B', 'C')]"
+    },
+    {
+      "number": 72,
+      "id": 73022,
+      "answer": "Lima petak.",
+      "key": "D",
+      "reason": "14 total minus side margins2 and gap2 leaves10; equal sections max5 each.",
+      "action": "revise",
+      "bounded_model": "5"
+    },
+    {
+      "number": 73,
+      "id": 73024,
+      "answer": "ruang berubah ke 5 dan jam ke 10.00; gunakan V3",
+      "key": "B",
+      "reason": "Reader of V1 requires venue4→5 and hour09→10 to reach confirmed V3.",
+      "action": "retain",
+      "bounded_model": "True"
+    },
+    {
+      "number": 74,
+      "id": 73026,
+      "answer": "3",
+      "key": "C",
+      "reason": "J fixed; order A,G and adjacent WT block, A before G yields three orders.",
+      "action": "retain",
+      "bounded_model": "3"
+    },
+    {
+      "number": 75,
+      "id": 73028,
+      "answer": "tukar kedua label tanpa mengubah arah panah",
+      "key": "D",
+      "reason": "The labels alone swapped; correct them, retain verified arrow direction.",
+      "action": "retain"
+    },
+    {
+      "number": 76,
+      "id": 73030,
+      "answer": "P perbaiki keterbacaan; Q betulkan tanggal; R sesuaikan gambar dengan ajakan.",
+      "key": "D",
+      "reason": "P fails visibility, Q date accuracy, R image match; target each one and recheck.",
+      "action": "revise",
+      "bounded_model": "[1, 0, 2]"
+    },
+    {
+      "number": 77,
+      "id": 73032,
+      "answer": "Lima.",
+      "key": "A",
+      "reason": "Two M and two P fill middle four slots, six permutations; only MMM PPP violates max two runs.",
+      "action": "revise",
+      "bounded_model": "5"
+    },
+    {
+      "number": 78,
+      "id": 73034,
+      "answer": "judul B lebih besar",
+      "key": "A",
+      "reason": "Given title size same, improvement from reduced surrounding lines cannot prove larger title.",
+      "action": "retain"
+    },
+    {
+      "number": 79,
+      "id": 73036,
+      "answer": "mengurangi total lebar gambar minimal 1 petak",
+      "key": "C",
+      "reason": "Widths3+4+3=10, two gaps2 and two margins2 →14, one over field13.",
+      "action": "retain",
+      "bounded_model": "1"
+    },
+    {
+      "number": 80,
+      "id": 73038,
+      "answer": "4 menit",
+      "key": "B",
+      "reason": "A then B completes3, C parallel completes3, D then one more gives4.",
+      "action": "retain",
+      "bounded_model": "4"
+    },
+    {
+      "number": 81,
+      "id": 73040,
+      "answer": "cakupan sebagian menjadi semua dan syarat izin hilang",
+      "key": "A",
+      "reason": "Rewrite wrongfully broadens some to all and loses condition permission; both must be restored.",
+      "action": "retain"
+    },
+    {
+      "number": 82,
+      "id": 73042,
+      "answer": "2",
+      "key": "A",
+      "reason": "Original width5 scale2=10, fixed spaces3 total13 fits14; scale3=18 exceeds.",
+      "action": "retain",
+      "bounded_model": "2"
+    },
+    {
+      "number": 83,
+      "id": 73044,
+      "answer": "tata hubungan arah/letak untuk menguji urutan baca yang dituju",
+      "key": "B",
+      "reason": "All facts correct; arrange visual flow to recover intended title→call→location instead of deleting content.",
+      "action": "retain"
+    },
+    {
+      "number": 84,
+      "id": 73046,
+      "answer": "2",
+      "key": "A",
+      "reason": "Book before leaf, air not last, exactly book-air-leaf or air-book-leaf.",
+      "action": "retain",
+      "bounded_model": "[('B', 'A', 'D'), ('A', 'B', 'D')]"
+    },
+    {
+      "number": 85,
+      "id": 73048,
+      "answer": "belum dapat memisahkan rancangan dari jarak serta cahaya; uji lagi pada kondisi sebanding",
+      "key": "D",
+      "reason": "Distinct lighting and distance prevent causal comparison of design alone.",
+      "action": "retain"
+    },
+    {
+      "number": 86,
+      "id": 73050,
+      "answer": "P, lalu cocokkan seluruh versi dengan pengesahan panitia",
+      "key": "C",
+      "reason": "Only location changed; update that field all current versions, keep accurate time.",
+      "action": "retain"
+    },
+    {
+      "number": 87,
+      "id": 73052,
+      "answer": "total 14 petak, sisa 1 untuk tepi atau ruang tambahan",
+      "key": "C",
+      "reason": "3+4+5+ two one-cell gaps=14, available15, one spare.",
+      "action": "retain",
+      "bounded_model": "(14, 1)"
+    },
+    {
+      "number": 88,
+      "id": 73054,
+      "answer": "2; A–C",
+      "key": "A",
+      "reason": "One card covers only two; A-C covers all four; minimum two and example correct.",
+      "action": "retain",
+      "bounded_model": "[('A', 'C'), ('B', 'D')]"
+    },
+    {
+      "number": 89,
+      "id": 73056,
+      "answer": "Tiga.",
+      "key": "B",
+      "reason": "Fixed J and S ends leave A,W,T center; A before W gives three permutations.",
+      "action": "revise",
+      "bounded_model": "3"
+    },
+    {
+      "number": 90,
+      "id": 73058,
+      "answer": "hapus satu pengulangan waktu dan kalimat hiasan, pertahankan tiga informasi wajib",
+      "key": "D",
+      "reason": "Remove duplicate time entry and decorative sentence while preserving each event field.",
+      "action": "retain"
+    },
+    {
+      "number": 91,
+      "id": 73060,
+      "answer": "gunakan pemisahan terang-gelap seperti Q dan cek cetakan akhir",
+      "key": "A",
+      "reason": "Grayscale test shows color alone insufficient; use light/dark contrast and recheck final print.",
+      "action": "retain"
+    },
+    {
+      "number": 92,
+      "id": 73062,
+      "answer": "Tiga huruf dengan empat pilihan pasangan.",
+      "key": "D",
+      "reason": "Removing two shapes opens at most3 letters; AB,AD,BD,CD each three, AC and BC two only.",
+      "action": "revise",
+      "bounded_model": "(3, [('A', 'B'), ('A', 'D'), ('B', 'D'), ('C', 'D')])"
+    },
+    {
+      "number": 93,
+      "id": 73064,
+      "answer": "Enam petak.",
+      "key": "A",
+      "reason": "Fixed A6+gap3+two margins2=11; 17−11=6 max width B.",
+      "action": "revise",
+      "bounded_model": "6"
+    },
+    {
+      "number": 94,
+      "id": 73066,
+      "answer": "buka tanggal yang tertutup berdasarkan B",
+      "key": "B",
+      "reason": "Specific obscured date is objectively testable event-information requirement; other remarks not yet targeted.",
+      "action": "retain"
+    },
+    {
+      "number": 95,
+      "id": 73068,
+      "answer": "pulihkan pengakuan tiga pembuat dan periksa kontribusi sebelum merincinya",
+      "key": "A",
+      "reason": "Known three creators, restore credit and verify particular contributions rather than invent details.",
+      "action": "retain"
+    },
+    {
+      "number": 96,
+      "id": 73070,
+      "answer": "4",
+      "key": "D",
+      "reason": "Choose one of two book images and one of two different-topic images, four unordered pairs.",
+      "action": "retain",
+      "bounded_model": "[('A', 'C'), ('A', 'D'), ('B', 'C'), ('B', 'D')]"
+    },
+    {
+      "number": 97,
+      "id": 73072,
+      "answer": "ketidaksesuaian satuan waktu antara teks dan gambar; betulkan legenda/gambar sesuai ajakan",
+      "key": "D",
+      "reason": "Text10 minutes conflicts with graphic10 hours; align units not arbitrary style change.",
+      "action": "retain",
+      "bounded_model": "True"
+    },
+    {
+      "number": 98,
+      "id": 73074,
+      "answer": "memakai X dengan mencatat pembaruan serta memperbaiki versi lama yang masih beredar",
+      "key": "D",
+      "reason": "New authorized location supersedes old and unsupported comments; update circulating copies.",
+      "action": "retain"
+    },
+    {
+      "number": 99,
+      "id": 73076,
+      "answer": "Q memenuhi uji jarak yang dituju; hasil belum menjamin semua kondisi cahaya atau semua pembaca",
+      "key": "A",
+      "reason": "Q legible at intended corridor distance in observed trial; no universal claim across viewers/light.",
+      "action": "retain"
+    },
+    {
+      "number": 100,
+      "id": 73078,
+      "answer": "R dan S.",
+      "key": "C",
+      "reason": "Only R/S cover four info fields within 2+4+1=7; P/Q requires8, other options omit at least one.",
+      "action": "revise",
+      "bounded_model": "[('R', 'S')]"
+    }
+  ]
+}

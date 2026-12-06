@@ -1,0 +1,233 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 13,
+  "plan_sha256": "c2e24d1d3931a930837f94db2326773b511c516ad841f2a8733c4f2495734c36",
+  "scope": "30 individually reasoned keys, bounded preparation schedule, measurement, evidence and coverage models. No personal exercise prescription. Prior70 unchanged.",
+  "records": [
+    {
+      "number": 22,
+      "id": 72120,
+      "answer": "Untuk membantu tubuh bersiap secara bertahap.",
+      "key": "C",
+      "reason": "A graded preparatory phase occurs before main play; no guaranteed outcome."
+    },
+    {
+      "number": 23,
+      "id": 72122,
+      "answer": "Pemanasan, permainan inti, gerak penutup.",
+      "key": "B",
+      "reason": "Order prep, main task, cooldown follows each function."
+    },
+    {
+      "number": 24,
+      "id": 72124,
+      "answer": "Agar tubuh berlatih mengenali gerak yang akan digunakan pada tahap inti secara bertahap.",
+      "key": "A",
+      "reason": "Related gentle preparation introduces movement pattern relevant to main task, without guarantee."
+    },
+    {
+      "number": 25,
+      "id": 72126,
+      "answer": "Meminta penjelasan dan contoh yang dapat diikuti.",
+      "key": "A",
+      "reason": "Missed instruction should be supplied before practice."
+    },
+    {
+      "number": 26,
+      "id": 72128,
+      "answer": "Memberi tahu guru agar posisi dan ruang latihan dapat disesuaikan.",
+      "key": "A",
+      "reason": "Nearby table impedes movement space; teacher adjusts."
+    },
+    {
+      "number": 27,
+      "id": 72130,
+      "answer": "Keduanya merupakan bentuk aktivitas jasmani yang dapat mendukung kebugaran.",
+      "key": "B",
+      "reason": "Walking and active play both physical activities; age appropriate and enjoyable."
+    },
+    {
+      "number": 28,
+      "id": 72132,
+      "answer": "Berhenti dengan aman dan sampaikan keluhan kepada guru.",
+      "key": "D",
+      "reason": "Stop safely on discomfort and tell teacher."
+    },
+    {
+      "number": 29,
+      "id": 72134,
+      "answer": "Pendinginan.",
+      "key": "C",
+      "reason": "Gentle guided closing follows main activity as cooldown."
+    },
+    {
+      "number": 30,
+      "id": 72136,
+      "answer": "Nama atau deskripsi gerak yang benar-benar dilakukan.",
+      "key": "B",
+      "reason": "Record actual movement type, not unrelated appearance or old plans."
+    },
+    {
+      "number": 52,
+      "id": 72138,
+      "answer": "Mempersiapkan tubuh sesuai kemampuan sebelum kegiatan inti.",
+      "key": "C",
+      "reason": "Both teacher-approved variations support preparation, not identical counts."
+    },
+    {
+      "number": 53,
+      "id": 72140,
+      "answer": "11 menit.",
+      "key": "C",
+      "reason": "08:00 to 08:11 equals 11 min across first two stages.",
+      "bounded_model": "11"
+    },
+    {
+      "number": 54,
+      "id": 72142,
+      "answer": "Tidak; urutan pelaksanaan keduanya berbeda.",
+      "key": "B",
+      "reason": "Same elapsed time does not imply steps same; Q missed stage."
+    },
+    {
+      "number": 55,
+      "id": 72144,
+      "answer": "Keringat saja tidak cukup untuk menentukan siapa lebih bugar.",
+      "key": "C",
+      "reason": "Sweat and conditions are not a comprehensive fitness measure."
+    },
+    {
+      "number": 56,
+      "id": 72146,
+      "answer": "Tempat dan bentuk pelaksanaan disesuaikan, tujuan koordinasi dipertahankan.",
+      "key": "A",
+      "reason": "Space/movement adapted for weather; coordination goal retained."
+    },
+    {
+      "number": 57,
+      "id": 72148,
+      "answer": "Meminta penjelasan untuk anggota itu sebelum bergerak sesuai arahan.",
+      "key": "D",
+      "reason": "Start signal alone insufficient; clarify instruction with member."
+    },
+    {
+      "number": 58,
+      "id": 72150,
+      "answer": "Pemanasan membantu persiapan, tetapi keluhan tetap harus disampaikan dan kegiatan dihentikan dengan aman.",
+      "key": "B",
+      "reason": "Warmup doesn't remove need to stop and report pain."
+    },
+    {
+      "number": 59,
+      "id": 72152,
+      "answer": "P mencatat 12 gerak, Q enam pasangan.",
+      "key": "B",
+      "reason": "Six left+six right=12 individual,6 pairs.",
+      "bounded_model": "(12, 6)"
+    },
+    {
+      "number": 60,
+      "id": 72154,
+      "answer": "Guru dapat mempertimbangkan keadaan yang dialami peserta sebelum menyesuaikan kegiatan.",
+      "key": "C",
+      "reason": "Feedback about space and comfort informs appropriate adjustment, while teacher retains safety checking."
+    },
+    {
+      "number": 89,
+      "id": 72156,
+      "answer": "08.21.",
+      "key": "D",
+      "reason": "3+max(4,6)+2=11 min after 08:10.",
+      "bounded_model": "21"
+    },
+    {
+      "number": 90,
+      "id": 72158,
+      "answer": "Tiga.",
+      "key": "D",
+      "reason": "S last; P before Q among three remaining gives three.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 91,
+      "id": 72160,
+      "answer": "Empat.",
+      "key": "B",
+      "reason": "B/C need separate two each, four rounds required; A can pair B twice.",
+      "bounded_model": "[False, True]"
+    },
+    {
+      "number": 92,
+      "id": 72162,
+      "answer": "Tidak; jumlah penerima tiap syarat tidak menunjukkan bahwa orang yang sama memenuhi semuanya.",
+      "key": "D",
+      "reason": "Marginal counts need item intersection, smallest count only upper bound.",
+      "bounded_model": "[3, 4, 5, 6]"
+    },
+    {
+      "number": 93,
+      "id": 72164,
+      "answer": "Tiga.",
+      "key": "A",
+      "reason": "Union4, intersection4+3−4=3.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 94,
+      "id": 72166,
+      "answer": "P dengan R, dan Q dengan S.",
+      "key": "A",
+      "reason": "Within each space pair P/R and Q/S varies movement only.",
+      "bounded_model": "[('P', 'R'), ('Q', 'S')]"
+    },
+    {
+      "number": 95,
+      "id": 72168,
+      "answer": "Empat putaran penuh, dua gerak (kiri dan kanan).",
+      "key": "A",
+      "reason": "14=4×3+2; remainder starts left,right.",
+      "bounded_model": "(4, 2)"
+    },
+    {
+      "number": 96,
+      "id": 72170,
+      "answer": "10 token; hanya C.",
+      "key": "C",
+      "reason": "2+3+3+2=10 with only C changed.",
+      "bounded_model": "10"
+    },
+    {
+      "number": 97,
+      "id": 72172,
+      "answer": "Q mempunyai proporsi lebih besar, meskipun jumlah unsur yang sesuai lebih sedikit.",
+      "key": "C",
+      "reason": "9/12=15/20 less than8/10=16/20; Q higher observed proportion.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 98,
+      "id": 72174,
+      "answer": "Tidak; membantu kesiapan berbeda dari menjamin tidak ada risiko pada setiap keadaan.",
+      "key": "B",
+      "reason": "Helpful preparation not guarantee of zero risk, logical distinction."
+    },
+    {
+      "number": 99,
+      "id": 72176,
+      "answer": "Tidak; selalu ada satu kelompok yang menerima kartu sama dengan miliknya.",
+      "key": "C",
+      "reason": "Any copied card matches one group's existing card, leaving that group missing the absent third message.",
+      "bounded_model": "[False, False, False]"
+    },
+    {
+      "number": 100,
+      "id": 72178,
+      "answer": "Dua tahap selesai; C ditunda dan D menunggu prasyarat. Belum boleh disebut empat tahap terlaksana.",
+      "key": "C",
+      "reason": "A,B complete; C pending, D blocked by prerequisite; two complete.",
+      "bounded_model": "2"
+    }
+  ]
+}

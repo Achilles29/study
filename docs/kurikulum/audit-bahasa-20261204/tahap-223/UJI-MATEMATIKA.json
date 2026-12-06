@@ -1,0 +1,811 @@
+{
+  "status": "passed",
+  "count": 100,
+  "hard_count": 40,
+  "retained_verified": 64,
+  "revised_verified": 36,
+  "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+  "method": "Independent geometry properties, exact unit lengths and areas, cell exposed-edge algorithm, finite enumeration of rectangles, squares, triangle inequalities, checkerboard parity, mirror mismatches and toy-grid sequences. All100 checked, ten visual inputs and retained hashes.",
+  "checks": [
+    {
+      "number": 1,
+      "id": 29842,
+      "answer": "segitiga",
+      "reference": "segitiga",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 2,
+      "id": 29844,
+      "answer": "4",
+      "reference": 4,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 3,
+      "id": 29846,
+      "answer": "lingkaran",
+      "reference": "lingkaran",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 4,
+      "id": 29848,
+      "answer": "5",
+      "reference": 5,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 5,
+      "id": 29850,
+      "answer": "sama",
+      "reference": "sama",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 6,
+      "id": 29852,
+      "answer": "tetap 3",
+      "reference": "tetap 3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 7,
+      "id": 29854,
+      "answer": "keliling",
+      "reference": "keliling",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 8,
+      "id": 29856,
+      "answer": "16 cm",
+      "reference": "16 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 9,
+      "id": 29858,
+      "answer": "12 cm",
+      "reference": "12 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 10,
+      "id": 29860,
+      "answer": "besar daerah yang ditutupi masing-masing kertas",
+      "reference": "besar daerah yang ditutupi masing-masing kertas",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 11,
+      "id": 29862,
+      "answer": "2 sentimeter persegi",
+      "reference": "2 sentimeter persegi",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 12,
+      "id": 29864,
+      "answer": "12",
+      "reference": 12,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 13,
+      "id": 29866,
+      "answer": "4",
+      "reference": 4,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 14,
+      "id": 29868,
+      "answer": "6 petak satuan",
+      "reference": "6 petak satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 15,
+      "id": 29870,
+      "answer": "dua segitiga",
+      "reference": "dua segitiga",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 16,
+      "id": 29872,
+      "answer": "segienam",
+      "reference": "segienam",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 17,
+      "id": 29874,
+      "answer": "3 cm dan 3 cm",
+      "reference": "3 cm dan 3 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 18,
+      "id": 29876,
+      "answer": "tidak bertumpuk dan tidak menyisakan celah",
+      "reference": "tidak bertumpuk dan tidak menyisakan celah",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 19,
+      "id": 29878,
+      "answer": "16 cm",
+      "reference": "16 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 20,
+      "id": 29880,
+      "answer": "10 petak satuan",
+      "reference": "10 petak satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 21,
+      "id": 29882,
+      "answer": "persegi",
+      "reference": "persegi",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 22,
+      "id": 29884,
+      "answer": "A",
+      "reference": "A",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 23,
+      "id": 29886,
+      "answer": "7 cm",
+      "reference": "7 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 24,
+      "id": 29888,
+      "answer": "segibanyak",
+      "reference": "segibanyak",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 25,
+      "id": 29890,
+      "answer": "persegi panjang berukuran 2 satuan × 1 satuan",
+      "reference": "persegi panjang berukuran 2 satuan × 1 satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 26,
+      "id": 29892,
+      "answer": "15 cm",
+      "reference": "15 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 27,
+      "id": 29894,
+      "answer": "4 petak satuan",
+      "reference": "4 petak satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 28,
+      "id": 29896,
+      "answer": "cm",
+      "reference": "cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 29,
+      "id": 29898,
+      "answer": "tetap 1 petak satuan",
+      "reference": "tetap 1 petak satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 30,
+      "id": 29900,
+      "answer": "siku-siku",
+      "reference": "siku-siku",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 31,
+      "id": 29902,
+      "answer": "6 cm",
+      "reference": "6 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 32,
+      "id": 29904,
+      "answer": "5 cm",
+      "reference": "5 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 33,
+      "id": 29906,
+      "answer": "14 petak satuan",
+      "reference": "14 petak satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 34,
+      "id": 29908,
+      "answer": "18 cm",
+      "reference": "18 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 35,
+      "id": 29910,
+      "answer": "7 cm",
+      "reference": "7 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 36,
+      "id": 29912,
+      "answer": "15 petak satuan",
+      "reference": "15 petak satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 37,
+      "id": 29914,
+      "answer": "4 cm",
+      "reference": "4 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 38,
+      "id": 29916,
+      "answer": "B lebih luas, setara 16 ubin kecil",
+      "reference": "B lebih luas, setara 16 ubin kecil",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 39,
+      "id": 29918,
+      "answer": "5 cm",
+      "reference": "5 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 40,
+      "id": 29920,
+      "answer": "10 sisi satuan",
+      "reference": "10 sisi satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 41,
+      "id": 29922,
+      "answer": "4",
+      "reference": 4,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 42,
+      "id": 29924,
+      "answer": "keempat sudut siku-siku",
+      "reference": "keempat sudut siku-siku",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 43,
+      "id": 29926,
+      "answer": "tidak, keliling sama belum menjamin luas sama",
+      "reference": "tidak, keliling sama belum menjamin luas sama",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 44,
+      "id": 29928,
+      "answer": "sama besar, masing-masing setengah luas semula",
+      "reference": "sama besar, masing-masing setengah luas semula",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 45,
+      "id": 29930,
+      "answer": "21 petak satuan",
+      "reference": "21 petak satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 46,
+      "id": 29932,
+      "answer": "22 cm",
+      "reference": "22 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 47,
+      "id": 29934,
+      "answer": "3 cm² dan 8 cm",
+      "reference": "3 cm² dan 8 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 48,
+      "id": 29936,
+      "answer": "18 cm",
+      "reference": "18 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 49,
+      "id": 29938,
+      "answer": "24 petak satuan",
+      "reference": "24 petak satuan",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 50,
+      "id": 29940,
+      "answer": "4 cm",
+      "reference": "4 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 51,
+      "id": 29942,
+      "answer": "luas keduanya sama tetapi kelilingnya berbeda",
+      "reference": "luas keduanya sama tetapi kelilingnya berbeda",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 52,
+      "id": 29944,
+      "answer": "8",
+      "reference": 8,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 53,
+      "id": 29946,
+      "answer": "7",
+      "reference": 7,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 54,
+      "id": 29948,
+      "answer": "sama dengan luas persegi semula",
+      "reference": "sama dengan luas persegi semula",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 55,
+      "id": 29950,
+      "answer": "16 cm",
+      "reference": "16 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 56,
+      "id": 29952,
+      "answer": "18 ubin semula",
+      "reference": "18 ubin semula",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 57,
+      "id": 29954,
+      "answer": "persegi panjang yang bukan persegi",
+      "reference": "persegi panjang yang bukan persegi",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 58,
+      "id": 29956,
+      "answer": "20 cm persegi",
+      "reference": "20 cm persegi",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 59,
+      "id": 29958,
+      "answer": "13 petak satuan",
+      "reference": "13 petak satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 60,
+      "id": 29960,
+      "answer": "26 cm",
+      "reference": "26 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 61,
+      "id": 29962,
+      "answer": "25",
+      "reference": 25,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 62,
+      "id": 29964,
+      "answer": "20",
+      "reference": 20,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 63,
+      "id": 29966,
+      "answer": "26",
+      "reference": 26,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 64,
+      "id": 29968,
+      "answer": "luas bertambah 1 cm², keliling tetap 8 cm",
+      "reference": "luas bertambah 1 cm², keliling tetap 8 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 65,
+      "id": 29970,
+      "answer": "15 cm² dan 16 cm",
+      "reference": "15 cm² dan 16 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 66,
+      "id": 29972,
+      "answer": "18 cm",
+      "reference": "18 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 67,
+      "id": 29974,
+      "answer": "16 cm",
+      "reference": "16 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 68,
+      "id": 29976,
+      "answer": "36",
+      "reference": 36,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 69,
+      "id": 29978,
+      "answer": "14",
+      "reference": 14,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 70,
+      "id": 29980,
+      "answer": "tidak, sebab sisa 6 hitam dan 8 putih, sedangkan setiap domino menutup satu petak tiap warna",
+      "reference": "tidak, sebab sisa 6 hitam dan 8 putih, sedangkan setiap domino menutup satu petak tiap warna",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 71,
+      "id": 29982,
+      "answer": "40",
+      "reference": 40,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 72,
+      "id": 29984,
+      "answer": "24 cm persegi dan 22 cm",
+      "reference": "24 cm persegi dan 22 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 73,
+      "id": 29986,
+      "answer": "24",
+      "reference": 24,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 74,
+      "id": 29988,
+      "answer": "32 cm persegi dan 32 cm",
+      "reference": "32 cm persegi dan 32 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 75,
+      "id": 29990,
+      "answer": "18",
+      "reference": 18,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 76,
+      "id": 29992,
+      "answer": "13",
+      "reference": 13,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 77,
+      "id": 29994,
+      "answer": "17",
+      "reference": 17,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 78,
+      "id": 29996,
+      "answer": "10",
+      "reference": 10,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 79,
+      "id": 29998,
+      "answer": "4",
+      "reference": 4,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 80,
+      "id": 30000,
+      "answer": "54",
+      "reference": 54,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 81,
+      "id": 30002,
+      "answer": "24",
+      "reference": 24,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 82,
+      "id": 30004,
+      "answer": "4",
+      "reference": 4,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 83,
+      "id": 30006,
+      "answer": "23",
+      "reference": 23,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 84,
+      "id": 30008,
+      "answer": "7",
+      "reference": 7,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 85,
+      "id": 30010,
+      "answer": "1",
+      "reference": 1,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 86,
+      "id": 30012,
+      "answer": "6",
+      "reference": 6,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 87,
+      "id": 30014,
+      "answer": "7 cm² dan 12 cm",
+      "reference": "7 cm² dan 12 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 88,
+      "id": 30016,
+      "answer": "pemisahan dua persegi memerlukan rentang 4 cm pada arah mendatar atau tegak, melebihi 3 cm",
+      "reference": "pemisahan dua persegi memerlukan rentang 4 cm pada arah mendatar atau tegak, melebihi 3 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 89,
+      "id": 30018,
+      "answer": "20",
+      "reference": 20,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 90,
+      "id": 30020,
+      "answer": "5 persegi dan 2 kartu di luar kedua kelompok",
+      "reference": "5 persegi dan 2 kartu di luar kedua kelompok",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 91,
+      "id": 30022,
+      "answer": "3",
+      "reference": 3,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 92,
+      "id": 30024,
+      "answer": "2",
+      "reference": 2,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 93,
+      "id": 30026,
+      "answer": "20 cm² dan 18 cm",
+      "reference": "20 cm² dan 18 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 94,
+      "id": 30028,
+      "answer": "20 cm",
+      "reference": "20 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 95,
+      "id": 30030,
+      "answer": "54 cm",
+      "reference": "54 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 96,
+      "id": 30032,
+      "answer": "48",
+      "reference": 48,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 97,
+      "id": 30034,
+      "answer": "5",
+      "reference": 5,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 98,
+      "id": 30036,
+      "answer": "18",
+      "reference": 18,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 99,
+      "id": 30038,
+      "answer": "7 cm² dan 16 cm",
+      "reference": "7 cm² dan 16 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 100,
+      "id": 30040,
+      "answer": "berbagi 4 sisi; berkurang 4 satuan",
+      "reference": "berbagi 4 sisi; berkurang 4 satuan",
+      "action": "revise",
+      "key_correct": true
+    }
+  ]
+}

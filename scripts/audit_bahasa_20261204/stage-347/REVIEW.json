@@ -1,0 +1,43 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "5ad10dbe10b0364bff0e20b6e5f2863d3230ef7fa0d11033dafc93717332565b",
+  "questions_read": 100,
+  "questions_reauthored": 25,
+  "questions_retained": 75,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "ce6f44c38faeed91798d88295428c2c7788cec10a201b766eaa83ad938c2c352",
+  "findings": "Read all100 original prompts, choices, keys and explanations. Original already varied; 75 individually confirmed and retained. Corrected unsupported same-ending assumption in #35, ambiguous phrasing #16/#19, duplicate definitions and off-topic #25; strengthened #53/75/83/89/92/95/99/100. Explicit separation of tempo/dynamics and pitch. Original #46 increasing bar chart retained with clear legend; no new media. Fifty introductory shared IDs fit SD5 music elements/expression and SD6 tempo/dynamics; synchronize 100 alias rows without extra unique count.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      46
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "e9cf221d193e4c4521b6b0acb5c49cc4e8432d4b791c084ebe14607e2f1c246e",
+    "visual_review": "Bar chart visually read; native/source pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/seni-musik.md",
+    "source": "Local Fase B semester1 topic2, RESEARCH and Kemendikdasmen guide; OpenLearn, ABRSM, NZMEB terminology checked including a tempo. No actual performance scoring or copied songs.",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/35944/1/Seni_Musik_BG_KLS_IV_Rev.pdf#page=27",
+      "https://www.open.edu/openlearn/history-the-arts/music/an-introduction-music-theory/content-section-7/?printable=1",
+      "https://www.nzmeb.org/syllabuses/theory/term1",
+      "https://www.abrsm.org/sites/default/files/2023-09/Music%20Theory%20Qual%20Spec%20April%202023%20%5B2023%20rebrand%5D.pdf#page=18"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 foundational terms,30 applied listening and timing,40 constrained patterns, comparison, uncertainty and duration",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, with 100 alias rows across two packets.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

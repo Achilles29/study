@@ -1,1127 +1,1208 @@
-## 1. Mudah
+# Melempar dan menangkap — revisi bahasa 4 Desember 2026
 
-Bola dari teman mendekati Sinta. Untuk menerima bola dengan terkendali, bagian tubuh yang disiapkan ialah ....
+Pilihan ganda ini melatih pemahaman, pengamatan, dan penalaran tentang gerak melempar dan menangkap bola lunak. Keterampilan gerak sesungguhnya perlu diamati dalam praktik aman dengan bimbingan guru.
 
-A. kedua siku dikunci di samping tanpa menyiapkan telapak
-B. kedua tangan di depan tubuh
-C. kedua tangan tersembunyi di belakang badan
-D. kedua tangan baru disiapkan setelah bola melewati tubuh
+## 1. Mudah — ID 52642
 
-**Kunci: B.** Tangan disiapkan sebelum bola tiba agar dapat menyambut dan mengendalikannya. Menunggu bola lewat atau menyembunyikan tangan membuat penerimaan lebih sulit.
+Saat latihan berpasangan, Sinta sudah melihat bola lunak yang dikirim perlahan oleh temannya. Bagaimana posisi tangan sebelum bola tiba?
 
-## 2. Mudah
+- **A.** Kedua tangan tetap di belakang badan.
+- **B.** Kedua tangan siap di depan tubuh.
+- **C.** Tangan baru disiapkan setelah bola melewati tubuh.
+- **D.** Telapak ditahan di samping badan dengan siku kaku.
 
-Raka mengayunkan tangan yang memegang bola, lalu melepaskannya menuju sasaran. Gerak utamanya ialah ....
+**Kunci: B.** Tangan yang siap membantu menyambut dan mengendalikan bola dengan bimbingan guru.
 
-A. menyimpan bola tanpa melepas
-B. menahan bola yang datang
-C. melempar
-D. menangkap
+## 2. Mudah — ID 52644
 
-**Kunci: C.** Melempar mengirim benda dari tangan menuju arah tertentu. Menangkap menerima benda yang datang, sedangkan menyimpan atau menahan tidak sama dengan melepas ke sasaran.
+Raka memegang bola lunak, kemudian mengirimnya menuju keranjang permainan yang telah disiapkan guru. Jenis gerak manipulatif yang diperagakan Raka adalah ...
 
-## 3. Mudah
+- **A.** menangkap
+- **B.** menahan bola di tempat
+- **C.** melempar
+- **D.** menyimpan bola
 
-Ketika menangkap, pandangan lebih membantu bila ....
+**Kunci: C.** Melempar merupakan gerak mengirim benda dari tangan, sedangkan menangkap menerima serta mengendalikan benda yang datang.
 
-A. hanya melihat wajah penonton di samping
-B. dialihkan ke belakang sebelum bola tiba
-C. mengikuti bola yang sedang mendekat
-D. terus menatap sepatu sendiri
+## 3. Mudah — ID 52646
 
-**Kunci: C.** Mata mengikuti benda agar tangan dapat menyesuaikan waktu dan tempat penerimaan. Pandangan yang dialihkan dari bola mengurangi informasi geraknya.
+Ketika bola lunak mendekat, apa yang sebaiknya diperhatikan penerima?
 
-## 4. Mudah
+- **A.** Sepatu teman di samping.
+- **B.** Tanda di belakang tubuh sepanjang kedatangan bola.
+- **C.** Gerakan bola hingga sampai pada tangan.
+- **D.** Keranjang tempat menyimpan bola untuk giliran berikutnya.
 
-Bola lunak tiba di tangan Bima. Siku yang tidak kaku dan sedikit menekuk membantu ....
+**Kunci: C.** Mengikuti bola membantu mengatur kesiapan tangan dan penerimaan sesuai gerak benda.
 
-A. membuat bola tidak perlu disentuh tangan
-B. meredam serta mengendalikan tangkapan
-C. mengubah tangkapan menjadi tendangan
-D. memantulkan bola jauh dengan sengaja
+## 4. Mudah — ID 52648
 
-**Kunci: B.** Siku yang menyesuaikan membantu menerima gerak bola dengan lebih lembut. Tujuannya mengendalikan, bukan memantulkan bola menjauh.
+Bima menerima bola lunak dengan kedua tangan. Siku dapat menyesuaikan sedikit menekuk sesuai contoh guru. Apa tujuan penyesuaian itu?
 
-## 5. Mudah
+- **A.** Membuat bola harus segera dilepaskan kembali.
+- **B.** Membantu meredam serta mengendalikan tangkapan.
+- **C.** Menggantikan pandangan terhadap bola.
+- **D.** Mengubah tugas menjadi memantulkan bola.
 
-Sebelum mengirim bola ke pasangan, pelempar perlu memastikan ....
+**Kunci: B.** Siku yang tidak kaku membantu menerima gerak bola secara terkendali, bukan membuat bola menjauh lagi.
 
-A. pasangan sudah siap menerima dan ruang lemparnya sesuai
-B. pasangan sedang memalingkan muka agar tidak menebak
-C. bola dilepas lebih dahulu baru pasangan dipanggil
-D. tangannya melempar sekeras mungkin pada setiap kesempatan
+## 5. Mudah — ID 52650
 
-**Kunci: A.** Kesiapan penerima dan ruang yang sesuai membantu latihan berpasangan. Bola tidak dikirim mendadak kepada teman yang belum siap.
+Tio akan mengirim bola lunak kepada Nara dalam latihan guru. Nara sedang merapikan alat dan belum siap. Apa yang perlu Tio lakukan?
 
-## 6. Mudah
+- **A.** Tunggu tanda bahwa Nara siap dan ruang latihan sesuai.
+- **B.** Anggap Nara siap karena sudah berada di dekat tempat latihan.
+- **C.** Mulai giliran tanpa memberi tahu bahwa bola akan datang.
+- **D.** Ganti rencana latihan tanpa meminta arahan guru.
 
-Perhatikan sasaran model. 
+**Kunci: A.** Kiriman hanya dimulai setelah kesiapan pasangan dan ruang dipastikan. Komunikasi menjaga kerja sama serta keselamatan.
 
-![Ilustrasi soal](gambar/sasaran-tiga-zona.png)
+## 6. Mudah — ID 52652
 
- Titik Q terletak pada zona ....
 
-A. C
-B. di luar semua zona
-C. B
-D. A
 
-**Kunci: C.** Pada gambar, Q berada di dalam bidang zona B. Huruf titik jatuh dibaca terpisah dari huruf nama zona.
+![Diagram pengamatan](gambar/sasaran-tiga-zona.png)
 
-## 7. Mudah
 
-Guru mencontohkan lempar satu tangan dengan langkah kaki berlawanan. Bila tangan kanan melempar, kaki yang melangkah ke depan sesuai contoh ialah ....
+Pada permainan bola lunak, guru mencatat hasil latihan di titik Q. Zona mana yang perlu ditulis pada laporan?
 
-A. kedua kaki harus melayang lalu mendarat bersama
-B. kanan juga
-C. kiri
-D. langkah tidak perlu dikaitkan dengan tangan yang melempar
+- **A.** Zona A
+- **B.** Zona C
+- **C.** Zona B
+- **D.** Di luar semua zona
 
-**Kunci: C.** Pada pola yang dicontohkan, kaki berlawanan dengan tangan lempar melangkah ke arah sasaran. Tangan kanan dipasangkan dengan langkah kaki kiri, dengan koordinasi sesuai arahan guru.
+**Kunci: C.** Titik Q berada di bidang B pada diagram. Nama titik tidak sama dengan nama zona.
 
-## 8. Mudah
+## 7. Mudah — ID 52654
 
-Guru mencontohkan langkah kaki berlawanan dengan tangan lempar. Contoh A tangan kanan/kaki kiri; contoh B tangan kiri/kaki kiri. Yang perlu menyesuaikan pasangan langkahnya ialah ....
+Pada contoh mengirim bola lunak satu tangan, guru menunjukkan pola langkah kaki dan tangan yang berlawanan. Jika kartu gerak menunjukkan tangan kanan sebagai tangan pengirim, kaki mana yang dipasangkan dalam pola itu?
 
-A. tidak ada yang perlu menyesuaikan
-B. A dan B
-C. B saja
-D. A saja
+- **A.** Kaki kanan.
+- **B.** Kedua kaki harus selalu terangkat bersama.
+- **C.** Kaki kiri.
+- **D.** Kaki yang ditunjuk pengamat tanpa memperhatikan sisi tubuh.
 
-**Kunci: C.** Contoh A sudah memakai sisi berlawanan. Contoh B masih memakai sisi kiri pada tangan dan kaki, sehingga langkahnya perlu disesuaikan menjadi kanan pada pola yang dicontohkan.
+**Kunci: C.** Pola contoh menggunakan tangan dan kaki pada sisi berlawanan. Untuk tangan kanan, pasangannya kaki kiri. Praktik mengikuti bantuan guru dan kesiapan anak.
 
-## 9. Mudah
+## 8. Mudah — ID 52656
 
-Pada lempar bawah, ayunan tangan yang membawa bola bergerak ....
 
-A. menekan bola ke lantai untuk memantulkannya terus
-B. hanya diam di samping sampai bola jatuh sendiri
-C. menjauhi sasaran sepanjang gerak tanpa pelepasan
-D. dari bawah/belakang ke arah sasaran sesuai contoh
 
-**Kunci: D.** Lempar bawah memakai ayunan dan pelepasan menuju sasaran. Bola yang hanya dijatuhkan atau dipantulkan berulang mempunyai pola tugas berbeda.
+![Diagram pengamatan](gambar/revisi-pjok2-bola-008.png)
 
-## 10. Mudah
 
-Untuk awal belajar tangkap, pilihan benda yang lebih sesuai ialah ....
+Guru menunjukkan dua kartu pasangan tangan dan kaki pada contoh lempar bola lunak. Pola yang diminta menggunakan sisi berlawanan. Kartu mana belum sesuai contoh?
 
-A. bola yang rusak dan tidak dapat dikendalikan
-B. bola lunak yang ukurannya sesuai kemampuan murid
-C. benda keras berat yang sulit dipegang
-D. benda berujung tajam agar mudah ditandai
+- **A.** A saja
+- **B.** Keduanya
+- **C.** B saja
+- **D.** Tidak satu pun
 
-**Kunci: B.** Alat dipilih agar nyaman diterima serta sesuai kesiapan. Berat, kekerasan, atau kerusakan alat tidak dijadikan tantangan keberanian.
+**Kunci: C.** A mencatat tangan kanan dan kaki kiri. B mencatat tangan kiri serta kaki kiri sehingga tidak memenuhi pola sisi berlawanan.
 
-## 11. Mudah
+## 9. Mudah — ID 52658
 
-Dua tugas berbeda diberikan: melempar agar bola melayang ke pasangan dan menggulirkan agar bola berjalan di lantai. Perbedaannya ada pada ....
+Guru memperlihatkan cara mengirim bola lunak dari ayunan bawah tangan dan cara menggulirkan bola di lantai. Kartu pertama memperlihatkan bola dilepas dari ayunan bawah menuju wadah permainan. Jenis geraknya ialah ...
 
-A. kuat suara saat memberi aba-aba saja
-B. jumlah kesempatan setiap anak saja
-C. besar ayunan lengan yang harus selalu sama
-D. lintasan bola yang diminta
+- **A.** menangkap bola
+- **B.** menahan bola diam
+- **C.** menggulung alat sebelum digunakan
+- **D.** lempar bawah
 
-**Kunci: D.** Lempar melayang dan gulir di lantai menuntut lintasan berbeda. Suara aba-aba atau jumlah kesempatan saja tidak menentukan lintasan yang diminta; besar ayunan juga tidak harus disamakan untuk dua tugas berbeda.
+**Kunci: D.** Lempar bawah merupakan salah satu pola gerak mengirim bola. Bola dilepas melalui ayunan tangan, bukan sekadar ditahan atau diterima.
 
-## 12. Mudah
+## 10. Mudah — ID 52660
 
-Lani menghadap ke arah bola datang dan menyiapkan kedua telapak. Sikap itu membantu ....
+Untuk belajar menangkap berpasangan, guru akan memilih satu benda. Mana yang paling sesuai untuk pemula?
 
-A. menjamin semua bola pasti tertangkap tanpa penyesuaian
-B. menghilangkan perlunya melihat bola
-C. menempatkan tubuh dan tangan untuk menerima bola
-D. membuat penerima harus terus berjalan menjauh
+- **A.** Bola yang permukaannya rusak dan sulit dipegang.
+- **B.** Bola lunak dengan ukuran sesuai kemampuan anak.
+- **C.** Benda yang terlalu berat untuk penerima.
+- **D.** Bola yang ukurannya tidak dapat ditangani anak.
 
-**Kunci: C.** Arah tubuh dan tangan disiapkan sesuai datangnya bola. Penerima tetap perlu mengamati serta menyesuaikan, sehingga persiapan tidak menjadi jaminan setiap lemparan pasti berhasil.
+**Kunci: B.** Benda latihan perlu nyaman dan dapat dikendalikan oleh anak. Guru menyesuaikan alat dengan kesiapan murid.
 
-## 13. Mudah
+## 11. Mudah — ID 52662
 
-Lemparan beberapa kali terlalu jauh untuk dijangkau pasangan pemula. Penyesuaian yang layak dibicarakan dengan guru ialah ....
+Tugas P mengirim bola lunak melalui udara menuju pasangan yang siap. Tugas Q menggulirkan bola agar bergerak di lantai. Apa perbedaan yang langsung terlihat?
 
-A. menambah jarak terus tanpa melihat hasil
-B. memakai bola yang lebih berat sebagai hukuman
-C. jarak dan kuat lemparan agar sesuai kemampuan penerima
-D. menyuruh penerima menutup mata agar lebih berani
+- **A.** Jumlah anak yang harus selalu berbeda.
+- **B.** Suara aba-aba yang pasti berbeda.
+- **C.** Warna bola yang dipakai.
+- **D.** Lintasan bola pada kedua tugas.
 
-**Kunci: C.** Jarak serta kuat lemparan dapat disesuaikan agar latihan tetap menantang dan terkendali. Penerima tidak dipaksa menghadapi lemparan yang belum sesuai kesiapannya.
+**Kunci: D.** Bola lempar bergerak melalui udara; bola gulir mengikuti permukaan lantai. Perbedaan itu tidak ditentukan oleh warna atau jumlah peserta.
 
-## 14. Mudah
+## 12. Mudah — ID 52664
 
-Sasaran latihan ditandai di bidang kosong, sedangkan teman berdiri di luar lintasan bola. Arah lempar yang sesuai ialah ....
+Lani menghadap datangnya bola serta menyiapkan telapak tangannya. Mengapa posisi itu membantu latihan menangkap?
 
-A. ke wajah teman yang paling dekat
-B. ke arah siapa pun yang tiba-tiba melintas
-C. ke belakang tanpa melihat keadaan
-D. menuju tanda sasaran setelah memastikan ruangnya kosong
+- **A.** Setiap bola pasti langsung berhasil dikuasai.
+- **B.** Pandangan tidak perlu mengikuti bola lagi.
+- **C.** Tubuh dan tangan lebih siap menerima bola dan menyesuaikan geraknya.
+- **D.** Penerima harus selalu bergerak menjauh dari bola.
 
-**Kunci: D.** Lemparan diarahkan ke sasaran yang telah ditentukan dan ruang yang diperiksa. Orang yang melintas bukan sasaran pengganti.
+**Kunci: C.** Persiapan membantu penerimaan, tetapi kendali tetap memerlukan pengamatan dan penyesuaian gerakan.
 
-## 15. Mudah
+## 13. Mudah — ID 52666
 
-Sebelum menangkap bola, kedua kaki ditempatkan agar tubuh mempunyai pijakan yang terkendali. Fungsi pijakan itu ialah ....
+Beberapa kiriman bola lunak tidak dapat dijangkau oleh Nara yang baru belajar. Apa rencana yang sebaiknya dibahas bersama guru?
 
-A. mengubah semua tangkapan menjadi lompatan
-B. membuat bola tidak perlu dilihat lagi
-C. membuat tangan tidak perlu menutup pada bola
-D. mendukung keseimbangan saat menerima bola
+- **A.** Tambah jarak meski kiriman awal belum dapat dijangkau.
+- **B.** Gunakan benda yang lebih sulit ditangani sebagai hukuman.
+- **C.** Sesuaikan jarak dan lembutnya kiriman agar penerima dapat berlatih menguasai bola.
+- **D.** Batalkan semua giliran Nara dan ganti dengan pengamatan teman.
 
-**Kunci: D.** Pijakan membantu tubuh menyesuaikan saat bola diterima. Tangan dan pandangan tetap bekerja bersama, bukan digantikan oleh posisi kaki.
+**Kunci: C.** Penyesuaian membuat kesempatan berlatih lebih sesuai kemampuan. Tidak perlu mengejar jarak atau kesulitan yang belum siap dihadapi.
 
-## 16. Mudah
+## 14. Mudah — ID 52668
 
-Sesudah bola dilepas, lengan masih bergerak mengikuti arah lempar sesuai contoh guru. Bagian ini disebut ....
+Keranjang permainan bola lunak ditempatkan pada bidang kosong yang sudah ditentukan guru. Sebelum memulai, apa yang harus dipastikan?
 
-A. gerak lanjutan setelah pelepasan
-B. mengambil bola dari lantai
-C. menggenggam bola yang belum dilepas
-D. sikap menerima bola sebelum datang
+- **A.** Keranjang dapat dipindah sendiri tanpa melihat keadaan sekitar.
+- **B.** Setiap murid boleh mulai sebelum guru memberi aba-aba.
+- **C.** Bola dikirim meskipun area latihan sedang digunakan orang lain.
+- **D.** Tempat sasaran dan area latihan siap serta bebas dari orang yang melintas.
 
-**Kunci: A.** Gerak lanjutan terjadi setelah bola lepas, sebagai kelanjutan ayunan yang terkendali. Ini berbeda dari bersiap menangkap atau mengambil bola.
+**Kunci: D.** Ruang latihan harus sesuai dan aman. Guru mengatur giliran serta sasaran permainan, bukan mengirim bola ketika ada orang di area tersebut.
 
-## 17. Mudah
+## 15. Mudah — ID 52670
 
-Aturan percobaan meminta menangkap bola SEBELUM menyentuh lantai. Bola memantul sekali baru ditangkap. Catatan yang sesuai ialah ....
+Guru meminta anak menyiapkan pijakan yang nyaman sebelum menerima bola lunak. Mengapa posisi kaki juga diperhatikan?
 
-A. seluruh syarat terpenuhi karena akhirnya bola di tangan
-B. satu pantulan selalu dihitung sama dengan tanpa pantulan
-C. belum ada bola yang ditangkap sama sekali
-D. bola berhasil dikuasai, tetapi belum memenuhi syarat sebelum menyentuh lantai
+- **A.** Pijakan menggantikan fungsi tangan saat menangkap.
+- **B.** Kaki harus selalu meninggalkan lantai ketika bola tiba.
+- **C.** Posisi kaki saja membuktikan bola telah dikuasai.
+- **D.** Pijakan mendukung keseimbangan ketika tubuh menerima bola.
 
-**Kunci: D.** Penguasaan bola setelah pantul tetap dapat dicatat, tetapi aturan percobaan ini meminta tangkapan sebelum lantai. Syarat yang diberikan perlu dibedakan dari keberhasilan mengambil bola pada akhirnya.
+**Kunci: D.** Keseimbangan membantu mengendalikan tubuh. Pandangan, tangan, dan penerimaan bola tetap perlu diperhatikan.
 
-## 18. Mudah
+## 16. Mudah — ID 52672
 
-Andi melempar ke keranjang. Matanya tetap mengikuti tanda sasaran sebelum melepas bola. Hal yang dibantu oleh pandangan itu ialah ....
 
-A. hilangnya semua pengaruh ayunan tangan
-B. berubahnya bola lunak menjadi keras
-C. jumlah bola di keranjang yang otomatis bertambah
-D. pengarahan lemparan
 
-**Kunci: D.** Melihat sasaran membantu mengarahkan gerak. Pandangan bekerja bersama ayunan dan pelepasan, bukan otomatis menjamin bola masuk.
+![Diagram pengamatan](gambar/revisi-pjok2-bola-016.png)
 
-## 19. Mudah
 
-Dalam permainan pasangan, A mengirim bola dan B menerima. Untuk berganti peran pada giliran berikutnya, yang dilakukan ialah ....
+Gambar memperlihatkan tahap sebelum pelepasan, saat bola lepas, dan sesudahnya. Bagian manakah yang disebut gerak lanjutan?
 
-A. B mengirim dan A menerima
-B. keduanya melempar bola yang sama pada saat bersamaan
-C. keduanya meninggalkan bola tanpa peran penerima
-D. A tetap selalu mengirim tanpa kesempatan B
+- **A.** Gerakan lengan setelah bola lepas.
+- **B.** Pegangan awal ketika bola belum dilepas.
+- **C.** Posisi tangan saat menunggu bola datang.
+- **D.** Pengambilan bola sebelum giliran dimulai.
 
-**Kunci: A.** Pergantian peran memberi kesempatan berlatih mengirim serta menerima. Pada giliran berikutnya B menjadi pelempar, A penerima.
+**Kunci: A.** Gerak lanjutan terjadi sesudah pelepasan. Kartu menunjukkan urutan peragaan, bukan penilaian kekuatan lemparan.
 
-## 20. Mudah
+## 17. Mudah — ID 52674
 
-Bola jatuh ke jalur kelompok lain yang masih berlatih. Cara mengambil kembali yang sesuai ialah ....
+Aturan latihan meminta bola tertangkap sebelum menyentuh lantai. Nino menguasai bola setelah satu pantulan. Bagaimana catatannya?
 
-A. melempar benda lain supaya kelompok itu berhenti
-B. menunggu isyarat aman atau meminta bantuan guru agar jalur tidak diterobos
-C. langsung berlari melintas tanpa memberi tahu
-D. meminta penerima menutup mata selama bola dicari
+- **A.** Seluruh tugas terpenuhi karena akhirnya bola ada di tangan.
+- **B.** Tidak ada penguasaan bola walaupun Nino memegangnya.
+- **C.** Satu pantulan selalu dianggap sama dengan tangkapan langsung.
+- **D.** Bola dikuasai, tetapi syarat tangkapan langsung belum terpenuhi.
 
-**Kunci: B.** Pengambilan bola tetap memperhatikan jalur yang sedang dipakai. Isyarat serta bantuan guru membantu mengatur kesempatan mengambil dengan aman.
+**Kunci: D.** Penguasaan bola tetap merupakan hasil yang dapat dicatat. Aturan saat ini membatasi apakah pantulan boleh terjadi sebelum tangkapan.
 
-## 21. Mudah
+## 18. Mudah — ID 52676
 
-Tugasnya mengirim bola agar teman mudah menerima, bukan mencari lemparan terjauh. Hal yang lebih sesuai diperhatikan ialah ....
+Saat permainan bola lunak ke keranjang, guru meminta murid memperhatikan tanda sasaran sebelum giliran. Mengapa?
 
-A. kuat lemparan disamakan keras untuk semua pasangan
-B. jarak sejauh mungkin walau melewati penerima
-C. laju bola setinggi mungkin tanpa memeriksa arah
-D. arah dan kuat lemparan menuju penerima yang siap
+- **A.** Agar bola yang dilepaskan selalu masuk tanpa latihan.
+- **B.** Agar semua anak harus melakukan pola tangan yang sama persis.
+- **C.** Agar tidak perlu lagi memeriksa area latihan.
+- **D.** Agar perhatian tertuju pada tujuan permainan dan arah kiriman yang diminta.
 
-**Kunci: D.** Tujuan latihan adalah kiriman yang dapat diterima. Lemparan terjauh atau benda paling keras tidak otomatis memenuhi tujuan itu.
+**Kunci: D.** Memperhatikan sasaran membantu memahami tujuan kiriman. Keamanan ruang serta pengendalian gerak tetap diperlukan.
 
-## 22. Mudah
+## 19. Mudah — ID 52678
 
-Sebuah kerucut menandai batas berdiri pelempar. Pelempar harus tetap di belakang batas ketika melepas bola. Yang dinilai dari tanda itu ialah ....
+Pada giliran pertama, Ayu mengirim bola lunak dan Beni menerima. Guru ingin keduanya juga mencoba peran sebaliknya. Apa yang dilakukan dalam giliran berikutnya?
 
-A. jumlah kesempatan yang harus selalu sama dengan jumlah kerucut
-B. arah pandangan penonton
-C. giliran penangkap sebagai pengganti batas pelepasan
-D. letak pelempar saat pelepasan
+- **A.** Beni mengirim, Ayu menerima setelah menyatakan siap.
+- **B.** Ayu tetap mengirim tanpa pergantian.
+- **C.** Keduanya mengirim dua bola secara bersamaan tanpa penerima.
+- **D.** Keduanya hanya memegang bola tanpa mencoba peran lain.
 
-**Kunci: D.** Batas mengatur posisi pelempar saat melepaskan bola. Banyak kerucut atau giliran penangkap bukan pengganti pemeriksaan letak pelepasan.
+**Kunci: A.** Pergantian peran memberikan pengalaman mengirim dan menerima kepada kedua anak, sesuai aba-aba dan kesiapan.
 
-## 23. Mudah
+## 20. Mudah — ID 52680
 
-Bola datang agak ke samping. Dengan ruang yang cukup dan sesuai arahan guru, penerima dapat ....
+Bola lunak menggelinding ke bagian yang sedang dipakai kelompok lain. Apa yang perlu dilakukan anak?
 
-A. membiarkan tangan pada tempat lama walau bola tidak menjangkaunya
-B. menganggap semua lemparan pasti tepat di tengah tubuh
-C. menyesuaikan letak tubuh dan tangan mengikuti datangnya bola
-D. mengalihkan pandangan jauh dari bola
+- **A.** Langsung masuk ke area kelompok lain tanpa memberi tahu.
+- **B.** Tunggu instruksi aman atau minta guru membantu mengambil bola.
+- **C.** Minta teman mengejar sebelum guru mengetahui bola keluar.
+- **D.** Anggap bola harus segera diambil walaupun kelompok lain masih berkegiatan.
 
-**Kunci: C.** Penerima dapat menyesuaikan pada ruang yang aman, bukan menganggap bola selalu datang tepat ke posisi awal. Pandangan tetap membantu mengikuti bola.
+**Kunci: B.** Mengambil bola tetap mengikuti pengaturan ruang. Bantuan guru mencegah benturan dan gangguan pada kelompok lain.
 
-## 24. Mudah
+## 21. Mudah — ID 52682
 
-Tiga kartu tahapnya: tangan siap, bola datang, bola dikuasai. Urutan yang masuk akal ialah ....
+Latihan berpasangan bertujuan mengirim bola lunak agar teman dapat menerimanya dengan nyaman. Apa ukuran keberhasilan yang paling sesuai?
 
-A. bola dikuasai–tangan siap–bola datang
-B. tangan siap–bola dikuasai–bola datang
-C. tangan siap–bola datang–bola dikuasai
-D. bola datang–bola dikuasai–tangan siap
+- **A.** Bola mencapai jarak sejauh mungkin meski melewati pasangan.
+- **B.** Lemparan sama kuat pada semua jarak dan setiap anak.
+- **C.** Bola dikirim sebanyak mungkin tanpa memberi waktu penerima siap.
+- **D.** Kiriman terarah, terkendali, dan dapat dijangkau penerima yang sudah siap.
 
-**Kunci: C.** Tangan dipersiapkan sebelum kedatangan, lalu bergerak menerima sampai bola dikuasai. Urutan latihan tidak menunggu bola dikuasai baru menyiapkan tangan.
+**Kunci: D.** Tujuan kerja berpasangan ialah kiriman yang dapat diterima dan dikuasai. Jarak atau kekuatan terbesar bukan sasarannya.
 
-## 25. Mudah
+## 22. Mudah — ID 52684
 
-Satu bola dilempar A ke B lalu dikirim B kembali ke A, keduanya diterima. Banyak kiriman bola dalam rangkaian itu ialah ....
+Guru menandai tempat awal untuk permainan memasukkan bola lunak ke keranjang. Aturan meminta pelepasan dilakukan dari tempat yang ditentukan. Apa yang harus diamati selain bola masuk atau tidak?
 
-A. 2
-B. 4
-C. 1
-D. 3
+- **A.** Jumlah warna pada keranjang permainan.
+- **B.** Nama murid yang datang paling awal.
+- **C.** Letak penonton setelah permainan selesai.
+- **D.** Apakah murid mengikuti letak pelepasan yang disepakati.
 
-**Kunci: A.** Ada kiriman A ke B dan kiriman B ke A. Dua orang yang bermain tidak membuat setiap kiriman dihitung dua kali.
+**Kunci: D.** Aturan permainan dapat memuat cara atau letak awal selain hasil. Keduanya dicatat terpisah.
 
-## 26. Mudah
+## 23. Mudah — ID 52686
 
-Tangan penerima sudah terulur, tetapi bola terpental ketika siku terus dikunci kaku. Penyesuaian yang lebih terkait dengan masalah itu ialah ....
+Bola lunak yang dikirim pelan datang sedikit ke samping penerima. Guru telah memastikan ruang cukup. Apa yang membantu penerima?
 
-A. membiarkan siku menyesuaikan untuk membantu meredam tangkapan
-B. mengencangkan semua sendi agar bola harus berhenti mendadak
-C. memalingkan muka sebelum bola menyentuh tangan
-D. mengganti tangan siap dengan tangan di belakang badan
+- **A.** Pertahankan tangan pada tempat yang sama meski bola tidak berada di sana.
+- **B.** Alihkan pandangan ke tempat menunggu giliran.
+- **C.** Perhatikan datangnya bola dan sesuaikan posisi tubuh serta tangan secara terkendali.
+- **D.** Anggap setiap kiriman selalu tiba tepat di tengah tubuh.
 
-**Kunci: A.** Siku yang dapat menekuk membantu menerima gerak bola dengan lebih lembut. Mengunci seluruh lengan atau kehilangan pengamatan bola tidak memperbaiki penerimaan.
+**Kunci: C.** Penerimaan memerlukan penyesuaian terhadap arah kedatangan bola, sesuai ruang dan arahan guru.
 
-## 27. Mudah
+## 24. Mudah — ID 52688
+
+
+
+![Diagram pengamatan](gambar/revisi-pjok2-bola-024.png)
+
+
+Tiga kartu menunjukkan tangan siap, bola datang, dan bola dikuasai. Susun tahap penerimaan yang tepat.
+
+- **A.** P – R – Q
+- **B.** R – P – Q
+- **C.** P – Q – R
+- **D.** Q – R – P
+
+**Kunci: C.** P merupakan persiapan, Q kedatangan bola, dan R penguasaan. Urutan dimulai sebelum bola tiba.
+
+## 25. Mudah — ID 52690
+
+Ayu mengirim satu bola lunak kepada Beni dan Beni berhasil menangkapnya. Setelah Ayu siap, Beni mengirim bola kembali. Ayu juga menangkapnya. Berapa giliran kiriman tercatat?
+
+- **A.** 2 giliran
+- **B.** 1 giliran
+- **C.** 3 giliran
+- **D.** 4 giliran
+
+**Kunci: A.** Ada satu kiriman dari Ayu dan satu dari Beni. Menangkap merupakan peran penerima pada kiriman yang sama, bukan tambahan kiriman.
+
+## 26. Mudah — ID 52692
+
+Tangan penerima sempat menyentuh bola lunak, tetapi bola terlepas ketika lengan terlalu kaku. Apa yang dapat dibahas bersama guru sebelum mencoba kembali?
+
+- **A.** Cara menyambut bola dan menyesuaikan siku agar penerimaan lebih terkendali.
+- **B.** Menahan siku lebih kaku agar bola berhenti seketika.
+- **C.** Menambah kuat kiriman pasangan sebelum membahas penerimaan.
+- **D.** Mengurangi perhatian pada arah datangnya bola.
+
+**Kunci: A.** Lengan yang dapat menyesuaikan membantu meredam gerak bola. Guru memberi masukan sesuai kemampuan penerima.
+
+## 27. Mudah — ID 52694
 
 Aturan permainan ini memperbolehkan satu pantulan sebelum ditangkap. Bola memantul satu kali lalu dikuasai tangan. Catatan yang sesuai ialah ....
 
-A. tidak ada gerak menerima karena bola sempat di lantai
-B. selalu gagal karena semua permainan melarang pantulan
-C. memenuhi aturan pantulan pada permainan ini
-D. harus dihitung dua tangkapan karena satu pantulan
+- **A.** tidak ada gerak menerima karena bola sempat di lantai
+- **B.** selalu gagal karena semua permainan melarang pantulan
+- **C.** memenuhi aturan pantulan pada permainan ini
+- **D.** harus dihitung dua tangkapan karena satu pantulan
 
 **Kunci: C.** Aturan telah memperbolehkan satu pantulan. Pantulan bukan tangkapan tambahan, dan aturan permainan ini tidak disamakan dengan semua permainan lain.
 
-## 28. Mudah
+## 28. Mudah — ID 52696
 
-Sesudah menerima, Dini dapat memegang bola tanpa menjatuhkannya sebelum giliran lempar berikut. Hal itu memperlihatkan ....
+Dini menangkap bola lunak dan dapat memegangnya stabil. Ia menunggu pasangan memberi isyarat siap sebelum mengirim kembali. Apa kemampuan yang terlihat sebelum pergantian?
 
-A. penerima harus segera melepaskan bola ke arah apa pun
-B. pengendalian bola setelah tangkapan
-C. lemparan sudah dilakukan meskipun bola belum dilepas
-D. bola belum pernah diterima karena masih di tangan
+- **A.** Melempar meskipun bola belum dilepas.
+- **B.** Pengendalian bola setelah menangkap.
+- **C.** Mengubah setiap penerimaan menjadi pantulan.
+- **D.** Menilai jarak kiriman sebelum bola tiba.
 
-**Kunci: B.** Menangkap mencakup penerimaan hingga bola dapat dikendalikan. Menguasai bola sebelum giliran selanjutnya berbeda dari langsung melempar tanpa arah.
+**Kunci: B.** Menangkap mencakup penguasaan benda setelah diterima. Menunggu aba-aba menjaga pergantian peran.
 
-## 29. Mudah
+## 29. Mudah — ID 52698
 
-Penerima memberi tanda “belum siap”. Respons pelempar yang sesuai untuk latihan berpasangan ialah ....
+Penerima menyatakan, “Aku belum siap.” Apa respons pengirim bola lunak yang baik?
 
-A. mempercepat pelepasan agar penerima terkejut
-B. mengubah sasaran menjadi wajah penerima
-C. menahan kiriman sampai penerima siap
-D. mengirim lebih keras supaya tanda terlihat
+- **A.** Mulai giliran karena pengirim sudah siap.
+- **B.** Anggap isyarat belum siap sebagai tanda mengirim.
+- **C.** Tahan bola dan tunggu penerima siap.
+- **D.** Ganti giliran kedua anak tanpa membicarakannya.
 
-**Kunci: C.** Komunikasi kesiapan membantu kedua peran bekerja bersama. Bola ditahan, bukan dijadikan kejutan atau dilempar ke wajah.
+**Kunci: C.** Kesiapan perlu berasal dari penerima. Menghormati isyarat membantu kerja sama dan mencegah kiriman mendadak.
 
-## 30. Mudah
+## 30. Mudah — ID 52700
 
-Dua wadah masing-masing berisi 6 bola lunak. Empat bola dipakai pasangan dan belum dikembalikan. Banyak bola yang masih ada di kedua wadah ialah ....
+Guru mempunyai enam bola lunak untuk enam pasangan. Dua bola belum dapat dipakai karena sedang diperiksa. Setiap pasangan membutuhkan satu bola dan memperoleh giliran. Berapa pasangan paling banyak dapat berlatih pada saat yang sama?
 
-A. 12
-B. 2
-C. 10
-D. 8
+- **A.** 2 pasangan
+- **B.** 6 pasangan
+- **C.** 3 pasangan
+- **D.** 4 pasangan
 
-**Kunci: D.** Kedua wadah mula-mula berisi 6+6=12 bola. Setelah empat dipakai, tersisa 12−4=8 di wadah. Bola yang sedang dipakai tidak dihitung sebagai persediaan dalam wadah.
+**Kunci: D.** Empat bola dinyatakan tersedia, masing-masing untuk satu pasangan. Dua pasangan lain dapat menunggu giliran sesuai pengaturan guru.
 
-## 31. Sedang
+## 31. Sedang — ID 52702
 
-A melempar agar bola dapat dijangkau B. Bola masuk jangkauan, tetapi terlepas lagi setelah mengenai tangan. Penilaian dua bagian tugas ialah ....
+Kiriman bola lunak dari Ayu sampai dalam jangkauan Rani dan menyentuh tangannya. Bola kemudian terlepas. Masukan apa yang mengikuti bukti tersebut?
 
-A. kedua bagian pasti berhasil karena bola menyentuh tangan
-B. belum ada lemparan karena bola tidak dikuasai
-C. lemparan pasti salah arah karena tangkapan terlepas
-D. arah kiriman sudah dapat dijangkau; pengendalian tangkapan masih perlu ditinjau
+- **A.** Kedua bagian sudah memenuhi tugas karena terjadi sentuhan.
+- **B.** Kiriman pasti tidak terarah karena bola akhirnya terlepas.
+- **C.** Ayu belum mengirim bola karena Rani tidak menguasainya.
+- **D.** Kiriman dapat dijangkau; pengendalian tangkapan Rani masih perlu dibantu.
 
-**Kunci: D.** Bola yang dapat dijangkau memberi informasi tentang kiriman. Sentuhan tangan belum sama dengan tangkapan yang terkendali. Dua bagian kerja pasangan dinilai dari kejadian masing-masing.
+**Kunci: D.** Jangkauan bola memberi bukti terkait kiriman. Penguasaan belum tercapai ketika bola terlepas, sehingga kedua bagian perlu dibedakan.
 
-## 32. Sedang
+## 32. Sedang — ID 52704
 
-A melempar dengan tangan kanan pada giliran pertama, lalu berlatih tangan kiri pada giliran kedua. Pola contoh memakai langkah kaki berlawanan. Urutan langkah depannya yang sesuai ialah ....
 
-A. kiri lalu kanan
-B. kiri lalu kiri
-C. kanan lalu kiri
-D. kanan lalu kanan
 
-**Kunci: A.** Tangan kanan dipasangkan langkah kiri; ketika tangan lempar berganti kiri, langkah berlawanan menjadi kanan. Acuannya tubuh pelempar, bukan sisi penonton.
+![Diagram pengamatan](gambar/revisi-pjok2-bola-032.png)
 
-## 33. Sedang
 
-Empat tahap dicatat: A ayunan disiapkan, B bola dilepas, C lengan bergerak lanjut, D bola masih dipegang sebelum ayunan. Urutan kejadian yang sesuai ialah ....
+Dua kartu pengamatan pada latihan bola lunak menunjukkan tangan yang berbeda pada giliran pertama dan kedua. Guru memakai pola sisi tangan dan kaki berlawanan. Urutan kaki menurut kartu mana yang sesuai?
 
-A. D–B–A–C
-B. D–A–C–B
-C. A–B–D–C
-D. D–A–B–C
+- **A.** Kiri, lalu kanan.
+- **B.** Kanan, lalu kiri.
+- **C.** Kiri pada kedua giliran.
+- **D.** Kanan pada kedua giliran.
 
-**Kunci: D.** Bola dipegang sebelum ayunan, lalu disiapkan dalam ayunan. Pelepasan menyusul, setelah itu ada gerak lanjutan. Gerak lanjutan tidak ditempatkan sebelum bola dilepas.
+**Kunci: A.** Tangan kanan pada giliran pertama berpasangan dengan kaki kiri; tangan kiri pada giliran kedua dengan kaki kanan. Ini pola contoh dalam praktik guru.
 
-## 34. Sedang
+## 33. Sedang — ID 52706
 
-Murid ingin menilai pengaruh jarak terhadap keberhasilan tangkapan. Pada jarak dekat ia memakai bola lunak besar, pada jarak jauh bola lain yang lebih kecil. Mengapa dua hasil belum memisahkan pengaruh jarak saja?
+Guru menyiapkan empat kartu pengamatan: A ayunan, B bola lepas, C gerak lanjutan lengan, D bola masih dipegang sebelum ayunan. Bagaimana urutan pencatatannya?
 
-A. satu murid tidak boleh mencoba dua jarak
-B. jarak dan benda yang ditangkap ikut berubah
-C. bola berbeda selalu memberi hasil sama tanpa perlu diperiksa
-D. hasil tangkapan hanya dapat dinilai dari jarak jauh
+- **A.** D – B – A – C
+- **B.** D – A – C – B
+- **C.** A – B – D – C
+- **D.** D – A – B – C
 
-**Kunci: B.** Jenis atau ukuran bola yang berubah menjadi perbedaan tambahan. Perbandingan jarak lebih jelas bila alat serta kondisi lain dibuat sama dan sesuai arahan guru.
+**Kunci: D.** Bola awalnya dipegang, dilanjutkan ayunan, pelepasan, lalu gerak lanjutan. Tahap terakhir tidak terjadi sebelum pelepasan.
 
-## 35. Sedang
+## 34. Sedang — ID 52708
 
-Aturan mengizinkan PALING BANYAK satu pantulan sebelum tangkapan. A menangkap tanpa pantul, B sesudah satu pantul, C sesudah dua. Yang memenuhi batas pantulan ialah ....
+Siswa ingin mengetahui pengaruh jarak terhadap hasil menangkap. Percobaan dekat memakai bola lunak besar, percobaan lain pada jarak berbeda memakai bola kecil. Apa kelemahan perbandingannya?
 
-A. B dan C
-B. B saja
-C. A dan B
-D. A saja
+- **A.** Ukuran bola tidak pernah memengaruhi kesiapan penerima.
+- **B.** Jarak dan ukuran bola berubah bersamaan.
+- **C.** Dua jarak hanya boleh dicoba oleh dua anak berbeda.
+- **D.** Hasil semua percobaan akan sama karena semuanya menggunakan bola.
 
-**Kunci: C.** Paling banyak satu mencakup nol dan satu. Dua pantulan pada C melebihi batas. Tangkapan langsung A tidak menjadi salah hanya karena tidak memakai pantulan yang diizinkan.
+**Kunci: B.** Perubahan dua faktor membuat pengaruh jarak belum dipisahkan. Perbandingan perlu alat dan kondisi lain sebanding serta aman.
 
-## 36. Sedang
+## 35. Sedang — ID 52710
 
-Satu bola diterima berurutan: A mengirim ke B, B ke C, C ke D, lalu D ke A. Semua kiriman diterima. Banyak kiriman dan tempat bola akhirnya ialah ....
 
-A. 4 kiriman, di A
-B. 5 kiriman, di A
-C. 4 kiriman, di D
-D. 3 kiriman, di D
 
-**Kunci: A.** Ada empat perpindahan pemegang bola, termasuk pengembalian D ke A. Nama A muncul sebagai awal dan akhir, tetapi tempat mulai tidak dihitung sebagai kiriman tambahan.
+![Diagram pengamatan](gambar/revisi-pjok2-bola-035.png)
 
-## 37. Sedang
 
-Satu foto menunjukkan bola menyentuh telapak. Bagian video berikutnya belum dilihat. Catatan paling tepat tentang pengendalian tangkapan ialah ....
+Dalam permainan ini, bola boleh menyentuh lantai paling banyak satu kali sebelum ditangkap. Semua bola akhirnya dikuasai. Catatan siapa memenuhi aturan?
 
-A. bola pasti terjatuh karena hanya ada satu foto
-B. tangan tidak menerima bola karena foto tidak menampilkan seluruh latihan
-C. sentuhan terlihat, tetapi masih perlu dilihat apakah bola kemudian dapat dikuasai
-D. tangkapan lengkap pasti berhasil pada setiap percobaan
+- **A.** B saja
+- **B.** A saja
+- **C.** A dan B
+- **D.** B dan C
 
-**Kunci: C.** Foto memuat sentuhan sesaat. Untuk menyatakan bola dikuasai, perlu melihat kelanjutan penerimaan; tidak langsung memastikan berhasil atau gagal.
+**Kunci: C.** A tanpa pantulan dan B satu pantulan masih sesuai batas. C dua pantulan, sehingga belum memenuhi aturan.
 
-## 38. Sedang
+## 36. Sedang — ID 52712
 
-Lemparan sudah mencapai jarak pasangan, tetapi berulang kali melintas ke kiri penerima. Aspek yang paling langsung perlu diamati untuk percobaan penyesuaian berikut ialah ....
+Empat anak dalam permainan mengirim bola lunak secara bergiliran: A kepada B, B kepada C, C kepada D, D kembali kepada A. Semuanya berhasil diterima. Berapa kali A menjadi penerima dan berapa kali A menjadi pengirim dalam rangkaian itu?
 
-A. menilai hasil berdasarkan seberapa jauh bola melewati pasangan
-B. pengarahan ayunan dan pelepasan ke penerima
-C. menambah jarak berdiri tanpa menilai arah
-D. mengganti semua lemparan menjadi lebih keras saja
+- **A.** Satu kali menerima dan satu kali mengirim.
+- **B.** Dua kali menerima dan satu kali mengirim.
+- **C.** Empat kali menerima dan empat kali mengirim.
+- **D.** Satu kali mengirim tanpa pernah menerima.
 
-**Kunci: B.** Masalah yang tampak adalah arah menyamping, bukan sekadar jarak yang terlalu pendek. Pengamatan pengarahan lebih terkait daripada hanya menambah kuat atau jauh lemparan. Guru menyesuaikan percobaan berikutnya dari hasilnya.
+**Kunci: A.** A mengirim pada bagian awal dan menerima dari D pada bagian terakhir. Semua anak memperoleh satu peran mengirim dan satu menerima.
 
-## 39. Sedang
+## 37. Sedang — ID 52714
 
-Tiga kiriman dicatat: 1 masuk jangkauan dan dikuasai, 2 masuk jangkauan tetapi terlepas, 3 jatuh sebelum mencapai penerima. Untuk membandingkan pengendalian penerima pada kiriman yang sudah terjangkau, catatan yang dipakai ialah ....
+Satu foto memperlihatkan bola lunak menyentuh telapak. Pengamat belum melihat kejadian setelahnya. Apa yang masih perlu diketahui untuk menilai tangkapan terkendali?
 
-A. 1 dan 3
-B. 2 dan 3
-C. 1 dan 2
-D. 3 saja
+- **A.** Nama tempat foto diambil tanpa melihat gerak berikutnya.
+- **B.** Jumlah telapak yang terlihat sebagai bukti pasti penguasaan.
+- **C.** Apakah bola kemudian dapat dikuasai tanpa terlepas.
+- **D.** Apakah pengirim sudah menyelesaikan semua giliran lain.
 
-**Kunci: C.** Kiriman 1/2 sama-sama dapat dijangkau, sehingga hasil menguasai atau terlepas memberi bahan pengamatan tangkap. Kiriman 3 belum sampai ke penerima; tidak langsung dipakai menilai cara tangannya menerima bola.
+**Kunci: C.** Sentuhan adalah satu tahap. Penguasaan bola memerlukan bukti dari kelanjutan penerimaan.
 
-## 40. Sedang
+## 38. Sedang — ID 52716
 
-Pada contoh lempar bawah, Rina hanya membuka tangan hingga bola jatuh dekat kakinya, tanpa ayunan menuju sasaran. Perbaikan yang lebih berkaitan dengan tugas ialah ....
+Pada latihan pasangan, bola lunak sudah sampai pada jarak yang sesuai, tetapi beberapa kiriman tidak berada dalam jangkauan penerima ke samping. Guru ingin memberi masukan. Bagian mana paling perlu diperiksa?
 
-A. menjauhkan sasaran terus walaupun bola belum dikirim ke depan
-B. melatih ayunan dan pelepasan terarah dengan benda sesuai serta bimbingan guru
-C. meminta penerima mundur setelah bola jatuh di kaki pelempar
-D. menilai bahwa tangan tidak perlu bergerak karena bola sudah lepas
+- **A.** Apakah anak dapat mengirim bola semakin jauh dari pasangan.
+- **B.** Apakah arah kiriman sesuai tujuan dan kesiapan penerima.
+- **C.** Apakah semua anak memakai ukuran langkah yang sama.
+- **D.** Apakah nama pengirim ditulis lebih dahulu pada daftar.
 
-**Kunci: B.** Bola lepas saja belum tentu merupakan kiriman terarah. Tugas memerlukan koordinasi ayunan dan pelepasan menuju sasaran, bukan hanya membuka genggaman.
+**Kunci: B.** Hasil yang belum terjangkau berkaitan dengan arah kiriman dalam kasus ini. Pengamatan guru membantu memilih penyesuaian yang sesuai dan aman.
 
-## 41. Sedang
+## 39. Sedang — ID 52718
 
-P menerima tiga kesempatan lempar dan mengenai tanda dua kali. Q menerima lima kesempatan dan mengenai tanda dua kali juga. Pernyataan yang sesuai dengan data ialah ....
+Tiga kiriman tercatat: pertama terjangkau dan dikuasai, kedua terjangkau tetapi terlepas, ketiga jatuh sebelum penerima dapat menjangkaunya. Guru hendak membahas pengendalian tangan pada bola yang dapat dijangkau. Catatan mana digunakan?
 
-A. setiap hasil percobaan keduanya sama karena jumlah mengenai sama
-B. P pasti lebih kuat karena mencatat dua hasil dari tiga kesempatan
-C. Q pasti lebih tepat karena mempunyai lebih banyak kesempatan
-D. jumlah mengenai tanda sama, tetapi jumlah kesempatan berbeda
+- **A.** Pertama dan ketiga.
+- **B.** Kedua dan ketiga.
+- **C.** Pertama dan kedua.
+- **D.** Ketiga saja.
 
-**Kunci: D.** Keduanya mencatat dua mengenai tanda, namun kesempatan P 3 dan Q 5 berbeda. Data itu tidak menyebut kekuatan, urutan tiap hasil, atau kepastian kemampuan pada semua tugas.
+**Kunci: C.** Dua kiriman awal sama-sama sampai dalam jangkauan. Kiriman ketiga belum memberi kesempatan menerima, sehingga tidak langsung menunjukkan kendali tangan.
 
-## 42. Sedang
+## 40. Sedang — ID 52720
 
-Setiap lemparan sah mendapat poin sesuai zona pada gambar. 
+Pada contoh lempar bawah dengan bola lunak, bola Rina jatuh tepat dekat kaki sebelum sampai pada wadah permainan. Apa masukan yang sesuai dari guru?
 
-![Ilustrasi soal](gambar/sasaran-tiga-zona.png)
+- **A.** Pindahkan wadah semakin jauh sebelum membahas kejadian itu.
+- **B.** Periksa urutan persiapan, pelepasan, dan apakah bola terkirim sesuai tujuan latihan.
+- **C.** Hitung bola jatuh sebagai kiriman yang sudah mencapai sasaran.
+- **D.** Tetapkan seluruh tugas berhasil hanya karena bola lepas dari tangan.
 
- Dua lemparan berhenti tepat di Q dan R. Jumlah poinnya ialah ....
+**Kunci: B.** Pelepasan saja belum membuktikan kiriman mencapai tujuan. Pengamatan tahap gerak dapat membantu latihan dengan arahan guru.
 
-A. 3
-B. 6
-C. 4
-D. 5
+## 41. Sedang — ID 52722
 
-**Kunci: D.** Q berada di B bernilai 2, R di C bernilai 3. Jumlah dua lemparan sah 2+3=5. Huruf titik tidak dihitung sebagai angka tambahan.
+P mendapat tiga giliran memasukkan bola lunak pada sasaran dan berhasil dua kali. Q berhasil dua kali dari lima giliran. Apa kesimpulan yang sesuai?
 
-## 43. Sedang
+- **A.** Kedua anak memiliki jumlah kegagalan yang sama.
+- **B.** Q pasti lebih terampil karena mendapat lima giliran.
+- **C.** P pasti lebih kuat karena jumlah berhasilnya dua.
+- **D.** Jumlah berhasil sama, tetapi jumlah kesempatan berbeda.
 
-Lemparan dinilai sah jika bola dilepas dari belakang garis. Satu lemparan mengenai pusat sasaran, tetapi pelepasannya melewati garis. Penilaian yang sesuai ialah ....
+**Kunci: D.** Dua keberhasilan pada tiga kesempatan berbeda dari dua pada lima. Catatan tidak mengukur kekuatan atau seluruh keterampilan.
 
-A. mengenai sasaran, tetapi belum memenuhi aturan letak pelepasan
-B. aturan garis baru perlu diperiksa bila bola meleset
-C. tidak pernah mengenai sasaran karena pelepasannya salah
-D. sah sepenuhnya karena hasil sasaran mengganti semua syarat
+## 42. Sedang — ID 52724
 
-**Kunci: A.** Ketepatan hasil dan letak pelepasan dicatat terpisah. Mengenai sasaran tidak menghapus syarat posisi, tetapi pelanggaran posisi juga tidak mengubah kejadian bahwa bola mengenai sasaran.
 
-## 44. Sedang
+
+![Diagram pengamatan](gambar/sasaran-tiga-zona.png)
+
+
+Dua hasil permainan bola lunak yang sah berhenti di Q dan R. Berdasarkan nilai yang tertulis, bagaimana mencatat skor keduanya?
+
+- **A.** 3 poin
+- **B.** 4 poin
+- **C.** 6 poin
+- **D.** 5 poin
+
+**Kunci: D.** Q berada di zona B bernilai dua dan R di C bernilai tiga. Jumlahnya lima poin.
+
+## 43. Sedang — ID 52726
+
+Aturan permainan bola lunak meminta pelepasan dari belakang tanda. Seorang anak mengenai sasaran, tetapi bola dilepas saat ia berada di depan tanda. Apa laporan yang tepat?
+
+- **A.** Sasaran terkena, tetapi ketentuan letak pelepasan belum terpenuhi.
+- **B.** Sah sepenuhnya karena bola mengenai sasaran.
+- **C.** Sasaran tidak pernah terkena karena aturan awal berbeda.
+- **D.** Tanda pelepasan hanya perlu diperiksa ketika bola meleset.
+
+**Kunci: A.** Ketepatan hasil dan aturan pelaksanaan dicatat terpisah. Terkenanya sasaran tidak menghapus ketentuan yang disepakati.
+
+## 44. Sedang — ID 52728
 
 Guru berdiri di depan anak dan berhadapan dengannya. Ia menyebut “tangan kananmu” sambil menjelaskan contoh. Acuan tangan yang harus dipakai anak ialah ....
 
-A. kanan tubuh guru sebagai pengganti kanan anak
-B. kanan tubuh anak, walau terlihat di sisi kiri bagi guru
-C. tangan yang paling dekat penonton tanpa memeriksa acuan
-D. kedua tangan harus diganti setiap kali guru berbicara
+- **A.** kanan tubuh guru sebagai pengganti kanan anak
+- **B.** kanan tubuh anak, walau terlihat di sisi kiri bagi guru
+- **C.** tangan yang paling dekat penonton tanpa memeriksa acuan
+- **D.** kedua tangan harus diganti setiap kali guru berbicara
 
 **Kunci: B.** Kata kananmu mengacu pada anak. Orang yang berhadapan melihat kiri/kanan ruang secara terbalik, sehingga tidak mengganti acuan tubuh yang disebut.
 
-## 45. Sedang
+## 45. Sedang — ID 52730
 
-Pada model, bola yang gagal diterima dikembalikan kepada pelempar. Awalnya bola di A. A→B berhasil; B→C gagal; catatan berikutnya C→A tanpa ada kiriman lain. Bagian yang belum sesuai aturan pemegang bola ialah ....
+Dalam model permainan, kiriman yang gagal diterima dikembalikan kepada pengirim sebelum giliran berikutnya. A mengirim ke B dengan berhasil, lalu B ke C gagal. Catatan selanjutnya menyebut C mengirim tanpa ada tambahan kiriman. Apa yang perlu diperiksa?
 
-A. seluruhnya sesuai karena tujuan kiriman selalu menjadi pemegang walau gagal
-B. B→C, karena catatan tidak boleh memuat kegagalan
-C. C→A, karena sesudah kegagalan bola kembali di B
-D. A→B, karena bola awal tidak boleh di A
+- **A.** Catatan B ke C, karena kegagalan tidak boleh dicatat.
+- **B.** Catatan A ke B, karena setiap permainan harus mulai dari C.
+- **C.** Catatan C mengirim; menurut aturan bola masih kembali pada B.
+- **D.** Tidak ada masalah karena setiap penerima otomatis menguasai bola.
 
-**Kunci: C.** Setelah A→B, bola di B. Kiriman B→C gagal sehingga kembali kepada B, bukan berada di C. Jadi C belum mempunyai bola untuk kiriman berikutnya. Percobaan gagal boleh dicatat; yang diperiksa adalah akibatnya pada letak bola.
+**Kunci: C.** Setelah B ke C gagal, bola kembali pada B. C tidak langsung menjadi pemegang tanpa perpindahan lain. Catatan perlu sesuai kejadian.
 
-## 46. Sedang
+## 46. Sedang — ID 52732
 
-Kelompok mencatat lima kiriman: A→B, B→A, A→B, B→A, A→B, semuanya diterima. Banyak giliran A sebagai pelempar dan B sebagai pelempar ialah ....
 
-A. A 3, B 3
-B. A 2, B 3
-C. A 3, B 2
-D. A 5, B 5
 
-**Kunci: C.** A memulai kiriman pertama, ketiga, kelima; B kedua dan keempat. Ada lima kiriman, bukan lima untuk setiap orang. Peran penerima tidak ikut dihitung sebagai giliran melempar.
+![Diagram pengamatan](gambar/revisi-pjok2-bola-046.png)
 
-## 47. Sedang
 
-Pelempar diminta mengenai bidang B di tengah. Bola sampai sejauh bidang itu, tetapi tiga kali mengenai bidang A di kiri. Saran pengamatan yang lebih sesuai ialah ....
+Kartu menunjukkan lima giliran kiriman yang berhasil antara A dan B. Guru ingin mengetahui pembagian kesempatan mengirim. Berapa kali masing-masing mengirim?
 
-A. menambah nilai bidang A agar arah tidak perlu disesuaikan
-B. menetapkan bahwa bola pasti kurang jauh
-C. menghitung semua bidang sebagai sasaran yang sama
-D. meninjau arah pelepasan menuju bidang tengah
+- **A.** A 2 kali, B 3 kali.
+- **B.** Keduanya 3 kali.
+- **C.** A 3 kali, B 2 kali.
+- **D.** Keduanya 5 kali.
 
-**Kunci: D.** Data menunjukkan jarak sudah mencapai bidang sasaran, namun arahnya ke kiri. Mengubah nilai atau menganggap semua bidang sama tidak memenuhi sasaran B yang ditetapkan.
+**Kunci: C.** A memulai giliran 1, 3, dan 5. B memulai 2 dan 4. Peran penerima pada giliran yang sama tidak dihitung sebagai kiriman tambahan.
 
-## 48. Sedang
+## 47. Sedang — ID 52734
 
-Satu lemparan terlalu jauh. Teman langsung menyatakan penyebabnya pasti ukuran bola, padahal belum ada perbandingan. Tanggapan yang sesuai ialah ....
+Pada permainan bola lunak, murid diminta memasukkan bola pada bidang B. Dari tiga percobaan, titik berhenti berada di A, A, dan B. Apa yang perlu dicatat?
 
-A. ukuran bola sudah pasti satu-satunya sebab karena lemparan terlalu jauh
-B. semua lemparan berikut harus dibuat lebih kuat
-C. kejadian terlalu jauh membuktikan penerima tidak pernah siap
-D. belum dapat memastikan satu penyebab; arah, ayunan, pelepasan, dan alat perlu diamati sesuai tugas
+- **A.** Semua tiga hasil memenuhi B karena berada pada bidang permainan.
+- **B.** Dua hasil memenuhi B karena A muncul dua kali.
+- **C.** Tidak ada hasil yang sesuai karena percobaan pertama di A.
+- **D.** Satu hasil sesuai bidang B; dua hasil berada di bidang berbeda.
 
-**Kunci: D.** Satu hasil belum memisahkan banyak hal yang dapat berkaitan dengan lemparan. Pengamatan berikutnya dirancang bersama guru, bukan memastikan sebab tunggal atau menambah kuat tanpa meninjau gerak.
+**Kunci: D.** Tujuan latihan telah menetapkan bidang B. Hasil tepat bidang dihitung berdasarkan sasaran itu, bukan sekadar bola masuk salah satu bidang.
 
-## 49. Sedang
+## 48. Sedang — ID 52736
 
-Dua anak baru belajar bekerja berpasangan. Kiriman pada jarak pertama sering tidak terjangkau, sedangkan jarak yang lebih dekat dapat diterima dengan terkendali. Rencana tahap berikut yang masuk akal ialah ....
+Satu kiriman bola lunak tidak dapat dijangkau karena terlalu jauh. Teman langsung menuduh ukuran bola sebagai satu-satunya sebab. Apa tanggapan guru yang lebih teliti?
 
-A. memulai pada jarak yang dapat dikendalikan, lalu menyesuaikan tantangan bertahap dengan guru
-B. selalu memakai jarak terjauh meski belum terjangkau
-C. menyamakan jarak dengan pasangan lain tanpa melihat kesiapan
-D. menghentikan semua latihan karena percobaan awal belum berhasil
+- **A.** Ukuran bola pasti satu-satunya sebab karena kiriman belum terjangkau.
+- **B.** Penerima pasti belum siap pada semua kesempatan.
+- **C.** Semua kiriman berikut harus lebih kuat tanpa meninjau keadaan.
+- **D.** Amati beberapa unsur kiriman dan kondisi alat sebelum memastikan penyebabnya.
 
-**Kunci: A.** Keberhasilan pada jarak sesuai memberi kesempatan melatih pola gerak. Tantangan dapat berkembang bertahap; tidak harus meniru jarak kelompok lain atau berhenti belajar hanya karena awalnya sulit.
+**Kunci: D.** Satu hasil belum memisahkan penyebab seperti kondisi alat, letak, dan cara mengirim. Umpan balik perlu berdasarkan bukti yang relevan.
 
-## 50. Sedang
+## 49. Sedang — ID 52738
 
-Dalam video tangkap, jari penerima sudah menutup sebelum bola tiba, sehingga bola mengenai bagian luar tangan. Hal yang lebih langsung perlu diselaraskan ialah ....
+Pasangan pemula beberapa kali belum dapat saling menerima bola pada jarak pertama. Guru menemukan jarak lain yang lebih nyaman dan terkendali untuk keduanya. Apa tahap selanjutnya?
 
-A. kuat lemparan pada giliran berikutnya
-B. arah langkah kaki setelah bola sudah dikuasai
-C. jumlah langkah sesudah tangkapan selesai
-D. waktu menutup tangan dengan saat bola diterima
+- **A.** Berlatih pada jarak yang sesuai itu dengan bimbingan, lalu sesuaikan tantangan bila siap.
+- **B.** Wajib gunakan jarak kelompok paling mahir agar semua sama.
+- **C.** Hentikan seluruh kesempatan menangkap karena ada percobaan gagal.
+- **D.** Anggap keberhasilan di jarak dekat membuktikan semua jarak pasti dikuasai.
 
-**Kunci: D.** Tangan perlu menyambut lalu menutup pada waktu yang sesuai agar bola dapat dikuasai. Penutupan terlalu awal membuat tempat menerima belum tersedia saat bola datang.
+**Kunci: A.** Keberhasilan pada kondisi yang nyaman mendukung pembelajaran. Tantangan menyesuaikan kemampuan, bukan target yang sama untuk semua.
 
-## 51. Sedang
+## 50. Sedang — ID 52740
 
-A memiliki 5 bola, B 3. Dua bola dikirim satu per satu dari A ke B dan diterima, lalu satu bola B dikirim kembali ke A dan diterima. Persediaan akhirnya ialah ....
+Pada video bola lunak, tangan penerima telah siap tetapi jari menutup sebelum bola sampai. Bola menyentuh luar telapak dan terlepas. Aspek mana paling sesuai dibahas dengan guru?
 
-A. A 3 dan B 5
-B. A 4 dan B 4
-C. A 2 dan B 6
-D. A 5 dan B 3
+- **A.** Kuat kiriman pada giliran selanjutnya saja.
+- **B.** Jumlah langkah setelah bola sudah dikuasai.
+- **C.** Letak tempat tunggu setelah kegiatan selesai.
+- **D.** Ketepatan waktu menyambut dan menguasai bola saat datang.
 
-**Kunci: B.** Setelah dua kiriman A 3/B 5. Satu kembali memberi A 4/B 4. Jumlah seluruhnya tetap delapan; yang berubah letak pemegangnya.
+**Kunci: D.** Tangan perlu menyambut bola pada waktu yang sesuai. Catatan menunjukkan penutupan terjadi terlalu awal, sebelum bola berada dalam tangan.
 
-## 52. Sedang
+## 51. Sedang — ID 52742
 
-Kartu mencatat tiga bagian dari satu tangkapan: tangan menyambut bola, jari menutup, bola dibawa terkendali dekat tubuh. Seorang pencatat memberi tiga tangkapan. Perbaikannya ialah ....
+Empat pasangan akan berlatih menerima bola lunak, tetapi hanya tiga bola tersedia karena satu sedang diperiksa. Guru ingin tiap pasangan memperoleh giliran dan tidak ada dua pasangan memakai satu bola bersamaan. Apa rencana yang sesuai?
 
-A. tidak ada tangkapan karena bola belum dilempar kembali
-B. dua tangkapan karena tangan ada dua
-C. satu tangkapan dengan beberapa bagian gerak
-D. tetap tiga karena setiap gerak tangan harus menjadi tangkapan baru
+- **A.** Keempatnya berlatih bersamaan meskipun hanya ada tiga bola.
+- **B.** Tiga pasangan berlatih dahulu; pasangan keempat menyusul setelah bola tersedia.
+- **C.** Pasangan tanpa bola dianggap sudah menyelesaikan giliran tangkap.
+- **D.** Gunakan bola yang belum selesai diperiksa agar semua mulai bersama.
 
-**Kunci: C.** Ketiga catatan menjelaskan tahap penerimaan satu bola yang sama. Banyak bagian gerak atau tangan tidak mengubah satu penerimaan menjadi beberapa tangkapan terpisah.
+**Kunci: B.** Tiga bola siap melayani tiga pasangan pada satu waktu. Giliran memungkinkan semua tetap berpartisipasi tanpa memakai alat yang belum dinyatakan siap.
 
-## 53. Sedang
+## 52. Sedang — ID 52744
 
-Guru meminta melihat bola dan menyiapkan tangan sebelum menerima. Rian menyiapkan tangan, tetapi terus menatap ke samping sampai bola datang. Catatan yang tepat ialah ....
+Catatan satu penerimaan memuat tangan menyambut, jari menutup, lalu bola dikuasai. Pencatat menghitung tiga tangkapan karena melihat tiga tahap. Apa koreksinya?
 
-A. persiapan tangan ada, perhatian pada bola belum sesuai
-B. gerak menerima tidak memerlukan informasi arah bola
-C. seluruh tugas sudah lengkap karena tangan disiapkan
-D. persiapan tangan tidak pernah terjadi karena pandangan berbeda
+- **A.** Dua tangkapan karena tangan ada dua.
+- **B.** Tiga tangkapan karena setiap tahap dihitung sendiri.
+- **C.** Satu tangkapan dengan tiga bagian gerak.
+- **D.** Belum ada tangkapan karena bola belum dikirim kembali.
 
-**Kunci: A.** Dua petunjuk dinilai dari bukti masing-masing. Tangan siap tidak otomatis berarti pandangan mengikuti bola, dan satu bagian yang belum sesuai tidak menghapus bagian yang sudah terlihat.
+**Kunci: C.** Ketiga catatan berasal dari satu kejadian penerimaan. Tahap gerak bukan kejadian tangkapan yang berbeda.
 
-## 54. Sedang
+## 53. Sedang — ID 52746
 
-Dua percobaan ingin membandingkan cara menerima A/B. Anak, bola, jarak, dan arah kiriman dibuat sama. Mengapa pengaturan itu membantu?
+Saat bola lunak datang, Rian sudah menyiapkan tangan. Namun pengamat mencatat pandangannya terus ke samping sebelum bola sampai. Apa masukan yang perlu diberikan?
 
-A. perbedaan hasil lebih jelas dikaitkan dengan cara menerima yang ingin dibandingkan
-B. perbandingan cukup memakai nama cara tanpa pengamatan
-C. hasil kedua cara harus dipaksakan sama
-D. cara B pasti selalu lebih baik karena dicoba belakangan
+- **A.** Persiapan tangan sudah ada; perhatian terhadap datangnya bola perlu diperbaiki.
+- **B.** Persiapan tangan tidak pernah terjadi karena pandangan berbeda.
+- **C.** Seluruh tugas telah lengkap karena tangan siap.
+- **D.** Pandangan tidak berhubungan dengan penerimaan bola.
 
-**Kunci: A.** Menjaga kondisi lain sebanding membantu meninjau perbedaan cara menerima. Hasil tetap diamati, bukan dipaksakan dan bukan ditentukan oleh nama atau urutan semata.
+**Kunci: A.** Tangan siap dan mengikuti datangnya bola merupakan dua unsur kesiapan. Pengamatan dapat menilai keduanya secara terpisah.
 
-## 55. Sedang
+## 54. Sedang — ID 52748
 
-Untuk satu putaran model, penerima harus siap DAN jalur tidak dipakai kelompok lain. A siap/jalur kosong; B siap/jalur terpakai; C belum siap/jalur kosong. Putaran yang sudah memenuhi kedua syarat ialah ....
+Guru ingin membandingkan dua cara penerimaan bola lunak yang telah diajarkan. Anak, bola, jarak, serta kondisi kiriman dibuat sebanding. Mengapa pengaturan itu berguna?
 
-A. A dan C
-B. A dan B
-C. A saja
-D. B dan C
+- **A.** Perbedaan hasil lebih mudah ditinjau terkait cara penerimaan yang dibandingkan.
+- **B.** Kedua hasil harus dipaksakan sama sebelum dicatat.
+- **C.** Cara terakhir otomatis lebih baik karena dicoba sesudahnya.
+- **D.** Pengamatan penguasaan tidak perlu dilakukan jika kondisi sama.
 
-**Kunci: C.** A mempunyai kedua syarat. B belum mempunyai jalur kosong, C belum siap. Satu syarat saja tidak cukup untuk memulai putaran yang diatur pada model tersebut.
+**Kunci: A.** Kondisi yang setara membantu membahas faktor cara menerima. Hasil tetap perlu diamati, dan sebab lain tidak otomatis hilang.
 
-## 56. Sedang
+## 55. Sedang — ID 52750
 
-Lemparan sah mendapat nilai zona gambar, tetapi lebih dari satu pantulan membuat nilainya nol. 
 
-![Ilustrasi soal](gambar/sasaran-tiga-zona.png)
 
- Lemparan ke Q memakai dua pantulan, ke R tanpa pantulan. Jumlah nilai ialah ....
+![Diagram pengamatan](gambar/revisi-pjok2-bola-055.png)
 
-A. 0
-B. 3
-C. 2
-D. 5
 
-**Kunci: B.** Q memang berada di B bernilai dasar 2, tetapi dua pantulan melanggar batas sehingga nilainya 0. R di C bernilai 3 dan tanpa pantulan, jadi sah. Total 0+3=3; perlu memeriksa syarat kiriman sebelum menjumlah nilai zona.
+Guru mensyaratkan penerima siap DAN tempat latihan belum digunakan kelompok lain. Kartu mana menunjukkan dua keadaan yang sudah dipenuhi?
 
-## 57. Sedang
+- **A.** A dan B
+- **B.** A dan C
+- **C.** A saja
+- **D.** B dan C
 
-Foto memperlihatkan bola berada di tangan B. Belum diketahui apakah bola ditangkap saat melayang atau diambil setelah jatuh. Bukti tambahan untuk membedakannya ialah ....
+**Kunci: C.** A memiliki penerima siap serta tempat bebas. B dan C masing-masing masih kekurangan satu syarat, sehingga perlu ditindaklanjuti.
 
-A. lama bola disimpan setelah foto akhir
-B. rekaman kedatangan bola sebelum berada di tangan B
-C. gerak B ketika melempar kembali pada giliran berikut
-D. arah pandangan pelempar saja tanpa melihat kedatangan bola
+## 56. Sedang — ID 52752
 
-**Kunci: B.** Letak bola di tangan dapat terjadi melalui tangkapan atau pengambilan dari lantai. Rangkaian sebelum itu memperlihatkan bagaimana bola diterima; informasi lain pada pilihan tidak membedakan kedua kemungkinan.
 
-## 58. Sedang
 
-Kartu hasil memakai ✓ untuk tangkapan terkontrol, ○ untuk menyentuh tangan tetapi terlepas. Empat hasil ialah ✓, ○, ✓, ○. Banyak kejadian yang benar-benar dicatat terkontrol ialah ....
+![Diagram pengamatan](gambar/sasaran-tiga-zona.png)
 
-A. 3
-B. 1
-C. 4
-D. 2
 
-**Kunci: D.** Hanya dua tanda✓ yang berarti bola dikuasai. Dua tanda○ mencatat sentuhan, bukan keberhasilan lengkap menurut arti kode yang diberikan.
+Permainan bola lunak memberi poin zona hanya jika bola memantul paling banyak sekali. Kiriman Q memantul dua kali, sedangkan R langsung tanpa pantulan. Semua syarat lainnya sesuai. Berapa skor yang dicatat?
 
-## 59. Sedang
+- **A.** 0 poin
+- **B.** 3 poin
+- **C.** 2 poin
+- **D.** 5 poin
 
-Tiga giliran lempar dilakukan bergantian, tidak bersamaan. Bola selalu dikembalikan sebelum giliran berikutnya. Banyak bola paling sedikit agar model tiga giliran itu dapat berlangsung ialah ....
+**Kunci: B.** Q berada di B dengan nilai dasar dua, tetapi tidak sah menurut batas pantulan. R berada di C dan memenuhi aturan, sehingga total tiga.
 
-A. 1
-B. 2
-C. 6
-D. 3
+## 57. Sedang — ID 52754
 
-**Kunci: A.** Satu bola dapat dipakai ulang karena kembali sebelum giliran berikut. Banyak giliran tidak sama dengan banyak benda yang harus tersedia sekaligus. Alat cadangan dapat disediakan guru, tetapi bukan kebutuhan minimum model ini.
+Foto akhir menunjukkan bola di tangan Beni. Belum diketahui apakah ia menangkapnya saat melayang atau mengambilnya dari lantai. Bukti tambahan apa yang paling langsung menjawabnya?
 
-## 60. Sedang
+- **A.** Foto bola setelah disimpan ke keranjang.
+- **B.** Rekaman kedatangan bola sebelum berada di tangan Beni.
+- **C.** Gerakan Beni saat giliran mengirim selanjutnya saja.
+- **D.** Nama anak yang pertama datang ke tempat latihan.
 
-Pada uji pertama, aturan mengizinkan tangkap setelah pantul dan hasilnya 4 dari 4. Uji kedua meminta tangkap langsung tanpa pantul, hasilnya 2 dari 4. Teman menyebut kemampuan pada tugas yang SAMA pasti menurun. Penilaian yang tepat ialah ....
+**Kunci: B.** Posisi bola di tangan dapat terjadi melalui dua cara. Rekaman sebelum foto membantu melihat apakah bola diterima tanpa jatuh atau diambil setelah jatuh.
 
-A. hasil dua uji boleh dicatat, tetapi tugasnya berbeda sehingga belum membuktikan penurunan pada tugas yang sama
-B. kesimpulan pasti benar karena jumlah kesempatan sama-sama 4
-C. hasil uji pertama harus dihapus karena aturan pantul berbeda
-D. hasil uji kedua harus dianggap 4 karena jumlah kesempatan 4
+## 58. Sedang — ID 52756
 
-**Kunci: A.** Jumlah kesempatan sama tidak menghapus perbedaan sasaran tugas. Dua hasil membantu mengenali tingkat tantangan masing-masing, tetapi bukan langsung bukti penurunan ketika tugas dibuat tetap sama.
 
-## 61. Sulit
+
+![Diagram pengamatan](gambar/revisi-pjok2-bola-058.png)
+
+
+Pada empat kejadian, tanda centang berarti bola dikuasai, tanda lingkaran berarti bola menyentuh tangan tetapi terlepas. Berapa penguasaan yang benar-benar tercatat?
+
+- **A.** 1 kejadian
+- **B.** 3 kejadian
+- **C.** 4 kejadian
+- **D.** 2 kejadian
+
+**Kunci: D.** Dua centang menunjukkan penguasaan. Dua lingkaran menunjukkan sentuhan tanpa bola dikuasai.
+
+## 59. Sedang — ID 52758
+
+Tiga pasangan melakukan giliran bola lunak satu demi satu. Bola dikembalikan kepada guru sebelum pasangan berikutnya mulai. Berapa bola paling sedikit untuk susunan giliran itu?
+
+- **A.** 1 bola
+- **B.** 2 bola
+- **C.** 3 bola
+- **D.** 6 bola
+
+**Kunci: A.** Satu bola yang tersedia kembali dapat digunakan pada giliran berikutnya. Jumlah pasangan tidak sama dengan jumlah benda yang harus digunakan serentak.
+
+## 60. Sedang — ID 52760
+
+Pada percobaan pertama, satu pantulan sebelum tangkapan diperbolehkan dan anak memperoleh empat keberhasilan dari empat. Pada percobaan kedua, bola harus ditangkap langsung dan anak berhasil dua kali dari empat. Apa yang perlu diingat saat membandingkan?
+
+- **A.** Tugasnya berbeda; data belum membuktikan kemampuan pada tugas yang sama menurun.
+- **B.** Kemampuannya pasti menurun karena jumlah kesempatan sama.
+- **C.** Percobaan pertama harus dianggap tidak pernah terjadi.
+- **D.** Percobaan kedua perlu dicatat empat berhasil agar hasil sama.
+
+**Kunci: A.** Jumlah percobaan setara tidak menghapus perbedaan aturan. Kedua hasil dapat memberi masukan pada tugas yang berbeda.
+
+## 61. Sulit — ID 52762
 
 Pada model satu bola, pelempar selalu pemegang bola. Jika tangkapan gagal, bola kembali kepada pelempar; jika berhasil, penerima memegangnya. Awalnya bola di A. Tiga kiriman sah tercatat A→B, B→C, B→A, tanpa perpindahan lain. Akhirnya bola di A. Hasil tiga kiriman harus ....
 
-A. berhasil–gagal–berhasil, dengan 2 tangkapan berhasil
-B. gagal–berhasil–berhasil, dengan 2 tangkapan berhasil
-C. berhasil–gagal–gagal, dengan 1 tangkapan berhasil
-D. berhasil–berhasil–berhasil, dengan 3 tangkapan berhasil
+- **A.** berhasil–gagal–berhasil, dengan 2 tangkapan berhasil
+- **B.** gagal–berhasil–berhasil, dengan 2 tangkapan berhasil
+- **C.** berhasil–gagal–gagal, dengan 1 tangkapan berhasil
+- **D.** berhasil–berhasil–berhasil, dengan 3 tangkapan berhasil
 
 **Kunci: A.** Kiriman pertama harus berhasil agar B memegang bola untuk kiriman kedua. Kiriman kedua harus gagal agar bola tetap pada B untuk kiriman ketiga, bukan pindah ke C. Akhirnya A memegang bola, maka ketiga harus berhasil. Jadi pola berhasil–gagal–berhasil ditentukan oleh pemegang pada awal, tengah, dan akhir.
 
-## 62. Sulit
+## 62. Sulit — ID 52764
 
-Tiga lemparan sah berhenti pada titik P/Q/R/S di gambar; titik boleh dipakai ulang. 
 
-![Ilustrasi soal](gambar/sasaran-tiga-zona.png)
 
- Tepat satu lemparan di luar zona dan jumlah nilai 5. Titik serta banyak urutan yang mungkin ialah ....
+![Diagram pengamatan](gambar/sasaran-tiga-zona.png)
 
-A. Q dua kali dan S sekali; ada 3 urutan
-B. Q, R, S masing-masing sekali; ada 6 urutan
-C. P, R, S masing-masing sekali; ada 6 urutan
-D. Q, R, S masing-masing sekali; ada 3 urutan
 
-**Kunci: B.** S satu-satunya titik di luar, nilainya 0. Dua titik lain harus berjumlah 5; dari P 1/Q 2/R 3, hanya 2+3 yang sesuai. Jadi Q/R/S masing-masing sekali. Urutannya QRS,QSR,RQS,RSQ,SQR,SRQ: enam. Tidak menambah nilai karena nama titik berbeda atau menganggap urutan pergi-pulang sama.
+Tiga bola lunak yang sah tercatat berhenti pada P/Q/R/S. Tepat satu berada di luar semua zona dan skor keseluruhan lima. Titik bisa digunakan berulang. Catatan mana sesuai dan bagaimana banyak urutannya?
 
-## 63. Sulit
+- **A.** Q dua kali serta S sekali; tiga urutan.
+- **B.** Q, R, S masing-masing sekali; enam urutan.
+- **C.** P, R, S masing-masing sekali; enam urutan.
+- **D.** Q, R, S masing-masing sekali; tiga urutan.
 
-Pada model kiriman, A boleh ke B/C, B ke A/D, C hanya ke D, D hanya ke A. Satu bola mulai di A. Semua penerima berhasil menguasai bola. Setiap anak B/C/D harus sempat menerima, dan bola akhirnya kembali A. Jumlah kiriman paling sedikit ialah ....
+**Kunci: B.** Di luar berarti S dengan nol poin. Dua lainnya perlu nilai 5, hanya Q bernilai2 dan R3 yang sesuai. Tiga hasil berbeda dapat muncul dalam 3×2×1=6 urutan.
 
-A. 3
-B. 5
-C. 4
-D. 6
+## 63. Sulit — ID 52766
 
-**Kunci: B.** Contoh lima adalah A–B–A–C–D–A. B dan C hanya dapat menerima langsung dari A, sehingga A harus mengirim dua kali ke cabang berbeda. Mengunjungi B lalu kembali A paling singkat dua kiriman. Mengunjungi C lalu D lalu A memerlukan tiga. Jumlah lima tercapai; melalui B–D–A sebagai cabang pertama justru lebih panjang. Semua jalur ini aturan penanda rekaan, bukan pengaturan lempar serentak.
+Empat murid A, B, C, D akan melakukan satu latihan pasangan. Setiap murid harus mendapat satu giliran mengirim dan satu giliran menerima. Guru mengatur pasangan A/B serta C/D dan satu kiriman tiap giliran. Rangkaian paling sedikit mana mencakup semua peran?
 
-## 64. Sulit
+- **A.** A ke B, B ke A, C ke D; tiga kiriman.
+- **B.** A ke B, B ke A, C ke D, D ke C; empat kiriman.
+- **C.** A ke B, C ke D, A ke B, C ke D; empat kiriman.
+- **D.** A ke B dan C ke D saja; dua kiriman.
 
-Lila mencoba dua cara tangan yang dicontohkan guru. Dengan cara I pada hari pertama, ia menangkap 2 dari 4 kiriman dari Raka. Dengan cara II hari berikutnya 4 dari 4 dari Seno, yang berdiri lebih dekat dan memakai bola lain. Teman menyimpulkan hanya cara tangan Lila yang sudah pasti menyebabkan perubahan. Perbandingan tambahan paling membantu menilai cara tangan itu ialah ....
+**Kunci: B.** Tiap dari empat anak harus menjadi pengirim sekali, sehingga minimum empat kiriman. Rangkaian pertama memberi masing-masing satu giliran mengirim serta menerima.
 
-A. bandingkan hasil Raka dan Seno pada jarak berbeda dengan penerima lain
-B. pakai dua bola berbeda lagi agar perubahan hasil semakin besar
-C. Lila mencoba kedua cara tangan dengan pelempar, bola, jarak, dan kondisi kiriman yang sebanding
-D. ulang hari kedua saja tanpa pernah mencoba cara tangan pertama pada kondisi sama
+## 64. Sulit — ID 52768
 
-**Kunci: C.** Hasil awal berubah bersama pelempar, jarak, dan bola, bukan hanya cara menerima. Perbandingan kedua cara tangan pada kondisi lain yang sebanding lebih membantu memisahkan pertanyaan itu. Mengulang satu kondisi atau menambah perbedaan belum menentukan satu penyebab. Hasil masa lalu tetap dicatat tanpa diubah.
+Lila memakai cara tangan I pada percobaan hari pertama dan menguasai dua dari empat kiriman. Hari berikutnya ia memakai cara II dan berhasil empat kali, tetapi pengirim, bola, serta jaraknya berbeda. Perbandingan apa paling membantu menilai cara tangan?
 
-## 65. Sulit
+- **A.** Ganti pengirim serta bola sekali lagi tanpa mengulang cara I.
+- **B.** Ulangi cara II saja dan sebut perbedaan pasti berasal dari cara tangan.
+- **C.** Coba kedua cara dengan pengirim, alat, jarak dan kondisi kiriman yang sebanding, dipandu guru.
+- **D.** Bandingkan dengan hasil murid lain pada kondisi yang berbeda.
 
-Animasi mencatat A→B dilepas saat 0, diterima 2; C→D dilepas 1, diterima 3; B→A dilepas 2, diterima 4. Satu bola yang sudah diterima boleh langsung dikirim lagi pada waktu itu. Semua kiriman berhasil dan tidak ada perpindahan lain. Banyak bola awal paling sedikit ialah ....
+**Kunci: C.** Perubahan selain cara tangan ikut memengaruhi perbandingan. Menjaga faktor lain setara membantu membahas perbedaan tanpa memastikan sebab secara terburu-buru.
 
-A. 4 bola
-B. 1 bola
-C. 2 bola
-D. 3 bola
+## 65. Sulit — ID 52770
 
-**Kunci: C.** Saat 1, bola pertama masih menuju B sehingga kiriman C memerlukan bola kedua. Jadi satu tidak cukup. Dua cukup: satu semula di A dipakai A→B lalu B→A; satu semula di C dipakai C→D. Tiga kiriman atau empat anak tidak otomatis memerlukan tiga/empat bola karena bola dapat dipakai ulang setelah tiba. Ini waktu animasi, bukan lama terbang bola nyata yang diwajibkan.
+Dalam animasi, A mengirim bola pada detik 0 dan B menerima detik 2. Di bagian terpisah, C mengirim pada detik 1 dan D menerima detik 3. Setelah menguasai, B mengembalikan bola kepada A pada detik 4 saat A siap. Berapa bola awal paling sedikit diperlukan?
 
-## 66. Sulit
+- **A.** 1 bola
+- **B.** 3 bola
+- **C.** 2 bola
+- **D.** 4 bola
 
-Semua tangkapan pada uji model sudah terkendali. Aturan rahasia salah satu dari P hanya tanpa pantul, Q paling banyak satu pantul, R tepat satu pantul. Data terbuka: satu pantul diterima sebagai sah, dua pantul tidak sah. Satu uji tambahan yang membedakan aturan yang masih mungkin ialah ....
+**Kunci: C.** Pada detik 1, bola A masih berada pada kiriman pertama. C membutuhkan bola lain sehingga minimum dua. Kiriman B pada detik 4 menggunakan bola yang sudah diterimanya. Ini waktu tayangan, bukan laju kiriman nyata.
 
-A. tangkapan dengan dua pantul
-B. tangkapan dengan tiga pantul
-C. tangkapan tanpa pantul
-D. tangkapan dengan satu pantul
+## 66. Sulit — ID 52772
 
-**Kunci: C.** P sudah gugur karena P tidak menerima satu pantul. Q/R sama-sama menerima satu dan menolak dua, jadi keduanya masih mungkin. Pada tanpa pantul, Q menerima tetapi R menolak. Mengulang satu, dua, atau mencoba tiga tidak memisahkan keduanya. Semua aspek tangkapan lain dibuat sama agar yang diuji hanya aturan pantul.
+Tiga aturan model: P hanya tanpa pantulan, Q paling banyak satu, R tepat satu. Catatan menunjukkan tangkapan setelah satu pantulan sah dan setelah dua pantulan tidak sah. Uji model apa membedakan Q dan R yang masih mungkin?
 
-## 67. Sulit
+- **A.** Tangkapan setelah satu pantulan lagi.
+- **B.** Tangkapan setelah dua pantulan lagi.
+- **C.** Tangkapan langsung tanpa pantulan.
+- **D.** Tangkapan setelah tiga pantulan.
 
-Titik T tepat di garis luar zona C pada gambar. 
+**Kunci: C.** Kedua aturan menerima satu dan menolak dua atau lebih. Q menerima nol, sedangkan R tidak. P sudah gugur karena satu pantulan sebelumnya sah.
 
-![Ilustrasi soal](gambar/sasaran-tiga-zona.png)
+## 67. Sulit — ID 52774
 
- A mendapat R dan T, B mendapat R dan Q. Dalam aturan I, garis luar C bernilai C. Dalam aturan II, garis bernilai 0. Kedua lemparan tiap anak sah pada syarat lainnya. Peraih nilai lebih besar menurut dua aturan ialah ....
 
-A. seri pada I, B pada II
-B. A pada kedua aturan
-C. A pada I, B pada II
-D. B pada kedua aturan
 
-**Kunci: C.** R di C bernilai 3 dan Q di B 2. Pada I, T juga 3: A 3+3=6, B 3+2=5, A unggul. Pada II, T 0: A 3, B 5, sehingga B unggul. Letak T tetap; yang berubah ketentuan garis. Karena itu menilai batas perlu membaca aturan yang berlaku, bukan menganggap setiap permainan sama.
+![Diagram pengamatan](gambar/sasaran-tiga-zona.png)
 
-## 68. Sulit
 
-Pelempar memakai tangan kanan dengan langkah kaki berlawanan sesuai contoh. Dua pengamat melihat dari depan dan belakang tubuh pelempar. Pengamat depan menyebut kaki yang maju berada di sisi kanan pandangannya; pengamat belakang menyebut sisi kiri pandangannya. Penilaian yang sesuai ialah ....
+A mendapat R dan T. B mendapat R dan Q. Aturan I menghitung garis batas T sebagai zona C; aturan II menghitung T nol. Kiriman lainnya memenuhi aturan. Bagaimana perbandingan skor?
 
-A. keduanya pasti merujuk kaki kanan pelempar, sehingga cocok dengan langkah berlawanan
-B. laporan belakang harus dibuang karena sisi kiri tidak pernah menjadi kaki berlawanan tangan kanan
-C. pengamat depan dan belakang pasti melihat dua kaki berbeda karena menyebut kanan/kiri berbeda
-D. keduanya dapat merujuk kaki kiri pelempar yang sama, sehingga laporannya sesuai satu sama lain
+- **A.** B lebih tinggi pada kedua aturan.
+- **B.** A lebih tinggi pada kedua aturan.
+- **C.** A lebih tinggi pada I, B lebih tinggi pada II.
+- **D.** Keduanya seri pada I, B lebih tinggi pada II.
 
-**Kunci: D.** Langkah yang dicontohkan ialah kaki kiri pelempar. Dilihat dari belakang, kiri pelempar sama dengan kiri pandangan pengamat. Dilihat berhadapan dari depan, kiri pelempar tampak pada kanan pengamat. Jadi perbedaan sebutan sisi pengamat dapat menunjuk kaki tubuh yang sama. Acuan pandangan dan acuan tubuh perlu dibedakan.
+**Kunci: C.** Pada I, A 3+3=6 dan B 3+2=5. Pada II, A 3+0=3 dan B tetap 5. Perbedaan berasal dari ketentuan batas, bukan perubahan lokasi titik.
 
-## 69. Sulit
+## 68. Sulit — ID 52776
 
-Setiap kiriman model memindahkan satu bola yang telah dipegang dan semuanya diterima. Urutannya A→B, B→C, A→C, C→B, B→A; tidak ada perpindahan lain. Bola awal boleh diletakkan pada siapa pun. Persediaan awal minimum agar seluruh urutan dapat dikerjakan ialah ....
+Dua pengamat melihat contoh mengirim bola lunak dari arah berbeda. Pada pola yang diajarkan, tangan kanan anak berpasangan dengan langkah kaki kiri. Pengamat di depan menyebut kaki itu berada di kanan pandangannya; pengamat belakang menyebut kiri. Bagaimana menilai catatan mereka?
 
-A. 1 bola semula di A
-B. 2 bola, keduanya semula di A
-C. 2 bola, satu di A dan satu di B
-D. 3 bola semula di A sebagai jumlah paling sedikit
+- **A.** Pengamat depan pasti menunjuk kaki kanan anak.
+- **B.** Perbedaan sebutan membuktikan dua kaki berbeda maju bersamaan.
+- **C.** Sisi kiri pengamat belakang tidak mungkin sama dengan kiri tubuh anak.
+- **D.** Keduanya dapat menunjuk kaki kiri anak yang sama karena arah pandang berbeda.
 
-**Kunci: B.** A harus mengirim pada pertama dan ketiga, tetapi baru menerima pada terakhir. Jadi A perlu dua bola sejak awal; satu bola tambahan di B tidak mengisi kekurangan A. Dua di A cukup: jumlah A/B/C berturut-turut sesudah tiap kiriman ialah 1/1/0, 1/0/1, 0/0/2, 0/1/1, 1/0/1. Tiga di A juga dapat dipakai tetapi bukan minimum.
+**Kunci: D.** Pengamat yang menghadap anak melihat kiri tubuh anak di kanan pandangannya. Dari belakang sisi tubuh dan pengamat searah. Acuan perlu dijelaskan pada catatan koordinasi.
 
-## 70. Sulit
+## 69. Sulit — ID 52778
 
-Dalam model latihan tangan bergantian, mulai dengan tangan kanan. Sesudah tangkapan berhasil, tangan lempar pada giliran berikut BERGANTI; jika gagal, tangan tetap. Langkah selalu berlawanan dengan tangan lempar. Empat hasil ialah berhasil, gagal, berhasil, berhasil. Urutan kaki langkah dan tangan untuk giliran kelima ialah ....
+Tiga pasangan memiliki jadwal. Kelompok pertama dan kedua mulai bersamaan di ruang masing-masing yang disiapkan guru. Kelompok ketiga baru mulai setelah salah satu selesai dan bola kembali. Tiap kelompok menggunakan satu bola. Berapa bola paling sedikit agar jadwal dapat dijalankan tanpa menggunakan alat yang sama serentak?
 
-A. kanan–kiri–kiri–kanan; berikutnya tangan kiri
-B. kiri–kanan–kanan–kiri; berikutnya tangan kiri
-C. kiri–kanan–kiri–kanan; berikutnya tangan kanan
-D. kiri–kiri–kanan–kanan; berikutnya tangan kanan
+- **A.** 1 bola
+- **B.** 2 bola
+- **C.** 3 bola wajib
+- **D.** 4 bola
 
-**Kunci: B.** Tangan pada empat giliran kanan,kiri,kiri,kanan. Gagal pada kedua membuat tangan ketiga tetap kiri, bukan berganti. Kaki berlawanan memberi kiri,kanan,kanan,kiri. Keberhasilan keempat mengganti tangan kanan menjadi kiri untuk kelima. Ini urutan tugas latihan yang ditetapkan, bukan aturan semua permainan lempar.
+**Kunci: B.** Dua kelompok awal perlu dua bola. Sesudah salah satu selesai, bolanya dapat dipakai kelompok ketiga. Tiga kelompok tidak harus membutuhkan tiga bola bersamaan.
 
-## 71. Sulit
+## 70. Sulit — ID 52780
 
-Empat posisi pada papan membentuk persegi: A kiri atas, B kanan atas, C kiri bawah, D kanan bawah. Setiap jalur digambar sebagai garis lurus antartitik. Empat kiriman A→B, A→D, C→B, C→D masing-masing harus dilakukan sekali. Setiap ronde paling banyak dua kiriman, satu per pelempar/penerima, dan jalur tidak boleh saling berpotongan di dalam persegi. Posisi tetap. Ronde minimum ialah ....
+Dalam latihan model kartu, tangan pengirim awal kanan. Jika catatan tangkapan berhasil, kartu berikutnya berganti tangan; jika belum berhasil, kartu berikutnya tetap. Hasil empat kartu ialah berhasil, belum berhasil, berhasil, berhasil. Guru meminta mencocokkan sisi kaki yang berlawanan pada empat kartu. Apa urutan kaki serta tangan pada kartu kelima?
 
-A. 4 ronde
-B. 5 ronde
-C. 3 ronde
-D. 2 ronde
+- **A.** Kanan–kiri–kiri–kanan; kartu kelima tangan kiri.
+- **B.** Kiri–kanan–kanan–kiri; kartu kelima tangan kiri.
+- **C.** Kiri–kanan–kiri–kanan; kartu kelima tangan kanan.
+- **D.** Kiri–kiri–kanan–kanan; kartu kelima tangan kanan.
 
-**Kunci: C.** A→B dan C→D sejajar, jadi dapat satu ronde. Dua diagonal A→D dan C→B berpotongan sehingga perlu ronde terpisah. Tidak ada pasangan lain yang dapat menggantikan: pasangan lain berbagi pelempar atau penerima. Maka satu ronde dua kiriman ditambah dua ronde tunggal=3. Dua ronde akan memaksa kedua diagonal berpasangan. Ini aturan papan untuk perencanaan ruang, bukan latihan lempar bersilang pada murid.
+**Kunci: B.** Empat tangan berturut-turut kanan, kiri, kiri, kanan. Kaki pada contoh berlawanan, sehingga kiri, kanan, kanan, kiri. Setelah hasil keempat berhasil, kartu kelima tangan kiri. Ini aturan kartu, bukan kewajiban mengganti tangan dalam setiap latihan nyata.
 
-## 72. Sulit
+## 71. Sulit — ID 52782
 
-Pada animasi, kiriman A ke B memerlukan 2 detik. A hanya boleh melepas pada detik 1, 3, atau 5. B hanya siap menerima pada 4 sampai 6, termasuk kedua batas. Sesudah menerima B menunggu 1 detik lalu mengembalikan, perjalanan kembali 2 detik. Rencana yang sah dan waktu bola tiba kembali di A ialah ....
 
-A. lepas 3, kembali 7
-B. lepas 5, kembali 10
-C. lepas 1, kembali 6
-D. lepas 3, kembali 8
 
-**Kunci: D.** Tiga pilihan tiba pada B saat 3, 5, 7. Hanya 5 masuk jendela 4–6, jadi A melepas 3. B menerima 5, menunggu sampai 6, lalu bola kembali tiba 8. Melepas 1 terlalu awal bagi kesiapan B;5 terlalu akhir. Mengembalikan tanpa menunggu 1 akan memberi 7, tetapi melanggar aturan animasi.
+![Diagram pengamatan](gambar/revisi-pjok2-bola-071.png)
 
-## 73. Sulit
 
-Pada gambar, nilai zona A/B/C berturut-turut 1/2/3 dan di luar 0. 
+Empat kelompok latihan bola lunak tercatat pada kartu. Kelompok B hanya tersedia pada tahap 2, sedangkan C dapat memakai tahap 2 atau 4. Guru hanya mengizinkan satu pasangan setiap saat pada tempat yang sama. Setiap pasangan memakai giliran waktu yang ditunjukkan. Pasangan berikut boleh mulai setelah giliran sebelumnya selesai. Catatan mana perlu dipindah agar tidak ada dua pasangan memakai tempat bersamaan?
 
-![Ilustrasi soal](gambar/sasaran-tiga-zona.png)
+- **A.** Pindahkan kelompok A ke tahap 2.
+- **B.** Pindahkan kelompok B ke tahap 1.
+- **C.** Pindahkan kelompok C dari tahap 2 ke tahap 4.
+- **D.** Biarkan semua karena jumlah kelompok empat.
 
- Skor Nala sekarang 3, Rudi sekarang 1. Rudi masih mendapat satu lemparan dan dipastikan berhenti di R. Nala juga punya satu lemparan. Zona bernilai PALING KECIL yang cukup agar skor Nala lebih besar daripada Rudi pada akhirnya ialah ....
+**Kunci: C.** A dijadwalkan pada tahap1, B tahap2, C juga tahap2, D tahap3. Tahap4 kosong. Menempatkan C di tahap4 menghapus tumpang tindih tanpa membatalkan kesempatan kelompok lain.
 
-A. di luar zona, bernilai 0
-B. B, bernilai 2
-C. C, bernilai 3
-D. A, bernilai 1
+## 72. Sulit — ID 52784
 
-**Kunci: B.** Rudi akan bertambah 3 dari R sehingga akhirnya 1+3=4. Nala mulai 3, jadi tambahan 1 hanya seri 4. Tambahan 2 membuat 5 dan sudah unggul; tambahan 3 juga unggul tetapi bukan nilai paling kecil yang cukup. Karena itu pilih zona B 2. Nilai tambahan yang cukup belum tentu perlu sebesar nilai zona tertinggi.
+Pada animasi, tanda kesiapan B terlihat mulai detik 4 sampai 6. A hanya memiliki tiga pilihan aba-aba pengiriman, detik 1, 3, dan 5. Guru mensyaratkan pengirim baru mulai setelah penerima menyatakan siap. Pada detik mana A memenuhi dua ketentuan waktu tersebut?
 
-## 74. Sulit
+- **A.** Detik 1.
+- **B.** Detik 3.
+- **C.** Detik 6 meskipun bukan pilihan aba-aba pengiriman.
+- **D.** Detik 5.
 
-Satu aturan model memberi paling banyak 3 poin untuk setiap lemparan. A sudah 3, B 0. A masih punya satu lemparan, B dua; hasil berikutnya belum diketahui. Apakah ada hasil satu lemparan A yang menjamin A MENANG, bukan seri, pada semua kemungkinan hasil B?
+**Kunci: D.** Dari pilihan 1,3,5 hanya 5 berada dalam rentang kesiapan 4–6. Detik6 bukan aba-aba yang tersedia. Ini waktu animasi, bukan target latihan.
 
-A. ada, tambahan 1 cukup karena skor B saat ini 0
-B. tidak ada; tambahan maksimum A membuat 6, masih dapat disamai B dengan dua hasil 3
-C. ada, tambahan 3 menjamin menang karena A sudah memulai lebih dahulu
-D. ada, tambahan 2 menjamin menang karena A menjadi 5
+## 73. Sulit — ID 52786
 
-**Kunci: B.** Nilai tertinggi A 3+3=6. B masih bisa 3+3=6, sehingga hasil terbaik A pun belum menjamin menang tanpa seri. Jika tambahan A lebih kecil, tentu tidak memberi jaminan lebih kuat. Ini membandingkan kemungkinan terburuk bagi A, bukan meramal hasil yang pasti terjadi.
 
-## 75. Sulit
 
-Masing-masing penerima mendapat 8 kiriman. A dapat menjangkau 4 dan menguasai seluruh 4 itu. B dapat menjangkau 6 dan menguasai 5. Empat kiriman lain pada A dan dua pada B tidak terjangkau. Perbandingan yang memisahkan jumlah tangkapan dan kiriman yang layak dinilai ialah ....
+![Diagram pengamatan](gambar/sasaran-tiga-zona.png)
 
-A. total keduanya sama; masing-masing menyisakan satu terlepas
-B. total B lebih banyak; pada kiriman terjangkau A menguasai semuanya, B menyisakan satu terlepas
-C. total B lebih banyak; B menguasai semua yang terjangkau, A menyisakan empat terlepas
-D. total A lebih banyak; B menguasai semua kiriman terjangkau
 
-**Kunci: B.** B mencatat 5 tangkapan, lebih banyak daripada A 4. Namun A menguasai 4 dari 4 yang terjangkau, B 5 dari 6 sehingga ada satu kiriman terjangkau yang terlepas. Empat kiriman tidak terjangkau pada A tidak langsung dianggap gagal pengendalian tangan. Menilai kerja penerima perlu memperhatikan kualitas kiriman, bukan hanya menyamakan total 8 kesempatan.
+Nala memperoleh dua hasil P dan satu hasil R. Guru meminta latihan mengenai zona A sedikitnya dua kali, bukan mencari skor terbesar. Rudi memperoleh satu hasil Q dan dua hasil R. Siapa yang memenuhi tujuan itu dan mengapa?
 
-## 76. Sulit
+- **A.** Rudi; dua hasil R mempunyai poin lebih tinggi.
+- **B.** Nala; dua hasil P berada di zona A.
+- **C.** Keduanya; setiap hasil di dalam bidang dianggap zona A.
+- **D.** Tidak ada; satu hasil R membatalkan dua hasil A.
 
-Tiga anak A/B/C memakai satu bola. Targetnya setiap anak pernah mengirim langsung kepada masing-masing dua anak lain, dan bola kembali ke A. Semua kiriman diterima. Contoh rute dengan jumlah kiriman paling sedikit ialah ....
+**Kunci: B.** Nala mencatat dua P pada A. Rudi mendapat Q di B dan dua R di C, sehingga tidak mencapai tujuan zona A. Skor terbesar berbeda dari sasaran latihan yang ditetapkan.
 
-A. A–B–C–A, 3 kiriman
-B. A–B–C–A–C–B–A, 6 kiriman
-C. A–B–C–A–B–A–C–B–A, 8 kiriman sebagai minimum
-D. A–B–A–B–C–B–A, 6 kiriman
+## 74. Sulit — ID 52788
 
-**Kunci: B.** Ada enam pasangan berarah yang wajib: AB,AC,BA,BC,CA,CB, sehingga sedikitnya enam kiriman. Contoh benar memakai masing-masing sekali dan berakhir A. Rute tiga kiriman baru mencakup satu arah putaran. Rute enam pada pengecoh mengulang AB/BA dan tidak memuat AC/CA, sehingga jumlah sama belum berarti semua sasaran pasangan terpenuhi.
+A mendapat tiga keberhasilan dari empat giliran. B sementara mendapat dua keberhasilan dari tiga giliran dan masih memiliki satu kesempatan. Guru membandingkan jumlah setelah masing-masing empat giliran. Apa yang sudah dapat dipastikan?
 
-## 77. Sulit
+- **A.** A sudah pasti unggul walaupun B berhasil pada giliran akhir.
+- **B.** B masih mungkin menyamai A, tetapi tidak dapat melampaui jumlah tiga keberhasilan.
+- **C.** B pasti akan memiliki empat keberhasilan karena masih ada satu giliran.
+- **D.** Jumlah keduanya sudah pasti sama tanpa melihat hasil terakhir.
 
-Pada garis model, A di 0, B di 2, C di 5, D di 7. Satu kiriman boleh maju paling jauh 3 petak. Bola mulai A dan harus sampai D, setiap penerima boleh meneruskan. Penerima tambahan boleh ditempatkan di petak mana pun di antara A/D. Kesimpulan minimum yang benar ialah ....
+**Kunci: B.** B dapat berakhir pada dua atau tiga keberhasilan. A tiga, sehingga B paling tinggi menyamai A. Hasil terakhir tetap perlu dicatat.
 
-A. tetap sedikitnya 3 kiriman; A–B–C–D sudah mencapainya
-B. perlu 4 kiriman karena dua kiriman hanya mencapai 6
-C. dapat 2 kiriman dengan penerima tambahan di 4
-D. dapat 2 kiriman dengan penerima tambahan di 3
+## 75. Sulit — ID 52790
 
-**Kunci: A.** Dua kiriman paling jauh 3+3=6, belum mencapai jarak 7, di mana pun penerima tambahan diletakkan. Tiga cukup melalui B/C: jarak 2, 3, 2 masing-masing tidak melebihi 3. Jadi tambahan penerima tidak dapat menurunkan batas menjadi dua. Petak merupakan satuan papan, bukan jarak lempar wajib anak.
 
-## 78. Sulit
 
-Penanda jarak model mulai pada 1. Setiap tangkapan berhasil memajukannya 1 petak; gagal memundurkan 1, tetapi saat sudah 1 kegagalan membuatnya tetap 1. Empat hasil memuat dua berhasil dan dua gagal, urutan hilang. Letak akhir yang masih mungkin ialah ....
+![Diagram pengamatan](gambar/revisi-pjok2-bola-075.png)
 
-A. 1, 2, atau 3
-B. hanya 1
-C. 1 atau 2 saja
-D. 2 atau 3 saja
 
-**Kunci: A.** Berhasil–berhasil–gagal–gagal kembali 1. Gagal–gagal–berhasil–berhasil berakhir 3 karena dua gagal awal tidak menurunkan di bawah 1. Berhasil–gagal–gagal–berhasil berakhir 2. Enam urutan dua berhasil/dua gagal tidak memberi hasil lain. Jumlah berhasil dan gagal sama belum menjamin kembali awal ketika ada batas yang menahan gerak mundur.
+Masing-masing penerima mendapat delapan kiriman bola lunak. Diagram mencatat jumlah bola yang dapat dijangkau dan yang dikuasai. Apa perbandingan yang paling membantu memberi masukan?
 
-## 79. Sulit
+- **A.** B menguasai seluruh bola yang terjangkau dan A melepas empat dalam jangkauan.
+- **B.** B menguasai lebih banyak secara total; A menguasai semua yang terjangkau, sedangkan satu kiriman terjangkau B terlepas.
+- **C.** A menguasai lebih banyak bola daripada B.
+- **D.** Jumlah bola terjangkau sama karena setiap anak mendapat delapan giliran.
 
-Empat titik hasil simulasi berurutan Q,R,S,R pada gambar. 
+**Kunci: B.** A menguasai 4 dari 4 yang terjangkau, B 5 dari 6. Total B lebih tinggi, tetapi A belum melepas kiriman yang terjangkau. Kiriman di luar jangkauan perlu ditinjau terpisah dari cara menerima.
 
-![Ilustrasi soal](gambar/sasaran-tiga-zona.png)
+## 76. Sulit — ID 52792
 
- Nilai dasar dijumlahkan. Setiap pasangan hasil BERTETANGGA yang keduanya berpoin positif memberi bonus 1; pasangan 1–2 dan 2–3 dinilai sendiri meski berbagi hasil tengah. Satu kali penukaran dua hasil berdampingan diperbolehkan. Nilai terbesar yang dapat dibuat ialah ....
+Tiga anak A, B, C akan mencoba pengiriman bola lunak secara bergiliran sehingga masing-masing pernah mengirim kepada dua teman lainnya dan menerima dari keduanya. Guru mengatur kesiapan pada setiap giliran. Berapa kiriman berbeda paling sedikit?
 
-A. 10, dengan menukar hasil 3 dan 4 menjadi Q,R,R,S
-B. 11, karena tiga hasil positif harus memberi 3 bonus
-C. 8, karena pertukaran tidak pernah mengubah nilai dasar
-D. 9, dengan menukar hasil 1 dan 2 menjadi R,Q,S,R sebagai yang terbesar
+- **A.** 3 kiriman: A→B, B→C, C→A.
+- **B.** 6 kiriman: A→B, B→C, C→A, A→C, C→B, B→A.
+- **C.** 6 kiriman: A→B, B→A, A→B, B→C, C→B, B→A.
+- **D.** 4 kiriman: A→B, B→C, C→A, A→C.
 
-**Kunci: A.** Nilai dasar Q 2+R 3+S 0+R 3=8. Tiga hasil positif paling banyak membentuk dua pasangan positif bertetangga bila dikumpulkan. Menukar S/R terakhir memberi Q,R,R,S, dua bonus dan total 10. Sebelum itu hanya pasangan Q/R pertama memberi bonus. Nilai dasar tetap, tetapi susunan mengubah bonus; tiga hasil berurutan mempunyai dua pasangan, bukan tiga.
+**Kunci: B.** Ada dua peran pengirim kepada teman berbeda untuk masing-masing dari tiga anak, total enam pasangan. Rangkaian pertama mencakup semua pasangan berarah satu kali; pengulangan pasangan tidak menggantikan yang belum dicoba.
 
-## 80. Sulit
+## 77. Sulit — ID 52794
 
-Papan skor mula-mula A 2 dan B 1. Ditambahkan satu poin baru untuk A. Lalu satu poin yang semula milik A dipindahkan ke B, bukan dibuat baru. Terakhir B mendapat dua poin baru. Skor akhir dan jumlah seluruh poin ialah ....
+Guru ingin melihat tiga keterampilan: menerima bola sampai dikuasai, menunggu pasangan siap, kemudian mengirim kembali secara terkendali. Cuplikan P berhenti saat bola menyentuh telapak; Q memperlihatkan penguasaan dan isyarat siap, tetapi tidak memperlihatkan kiriman berikut. R memperlihatkan seluruh urutan. S hanya memperlihatkan kiriman kembali. Mana yang sesuai?
 
-A. A 1, B 4; seluruhnya 5
-B. A 2, B 3; seluruhnya 5
-C. A 3, B 4; seluruhnya 7
-D. A 2, B 4; seluruhnya 6
+- **A.** R, karena menunjukkan ketiga tahap.
+- **B.** P dan Q masing-masing telah membuktikan seluruh tahap.
+- **C.** S, karena satu kiriman membuktikan penerimaan sebelumnya.
+- **D.** Q saja, karena siap juga berarti bola telah dikirim.
 
-**Kunci: D.** Mula-mula 2/1. Satu baru bagi A menjadi 3/1. Memindahkan satu dari A ke B memberi 2/2; total tahap ini tetap 4. Dua poin baru bagi B memberi 2/4, seluruhnya 6. Menganggap perpindahan sebagai poin baru untuk B tanpa mengurangi A akan membesarkan jumlah secara keliru.
+**Kunci: A.** R memperlihatkan penguasaan, komunikasi kesiapan, dan pergantian peran. Cuplikan lain belum mencakup seluruh rangkaian.
 
-## 81. Sulit
+## 78. Sulit — ID 52796
 
-Pada animasi, tiga bola harus dikirim berurutan ke penerima yang sama. Bola pertama dilepas pada detik 0. Tiap bola memerlukan 2 detik untuk sampai. Sesudah menerima, tokoh memerlukan 2 detik lagi untuk menyimpan bola sebelum siap menerima berikutnya. Bola berikut boleh sudah melayang selama tokoh menyimpan bola. Waktu paling awal ketiga bola selesai diterima ialah ....
+Pada empat percobaan, guru ingin menilai apakah penerima menyiapkan tangan dan menguasai bola. Catatan A memuat tangan siap serta bola dikuasai; B hanya tangan siap; C hanya bola dikuasai; D keduanya tidak teramati. Pemeriksaan tambahan apa diperlukan agar B dan C dapat dinilai?
 
-A. detik 6
-B. detik 10
-C. detik 12
-D. detik 8
+- **A.** Periksa penguasaan pada B dan kesiapan tangan pada C.
+- **B.** Periksa kembali kesiapan tangan B saja.
+- **C.** Periksa penguasaan C saja karena sudah diketahui.
+- **D.** Anggap B dan C lengkap karena masing-masing mempunyai satu bukti.
 
-**Kunci: A.** Bola pertama tiba detik 2; tokoh siap lagi detik 4. Bola kedua dapat dilepas detik 2 agar tiba detik 4. Tokoh siap menerima ketiga pada detik 6; bola ketiga dilepas detik 4. Jadi kedatangan paling cepat 2,4,6. Menunggu sampai selesai menyimpan sebelum mulai mengirim bola berikutnya menambah waktu yang tidak diwajibkan.
+**Kunci: A.** Dua unsur perlu dilihat pada percobaan yang sama. B dan C memiliki bukti yang berbeda, sehingga masing-masing kekurangan satu bagian.
 
-## 82. Sulit
+## 79. Sulit — ID 52798
 
-Aturan papan memberi 2 poin untuk kiriman masuk kotak dan mengurangi 1 poin untuk kiriman keluar kotak. Ada 6 kiriman dan skor akhir 6, dimulai dari 0. Tak ada kiriman yang dihapus. Catatan yang cocok ialah ....
 
-A. 4 masuk dan 2 keluar
-B. 5 masuk dan 1 keluar
-C. 2 masuk dan 4 keluar
-D. 3 masuk dan 3 keluar
 
-**Kunci: A.** Empat masuk memberi 8 poin, dua keluar mengurangi 2 sehingga tersisa 6. Tiga masuk tiga keluar hanya 3; lima masuk satu keluar 9; dua masuk empat keluar 0. Perlu memakai sekaligus jumlah enam kiriman dan aturan pengurangan.
+![Diagram pengamatan](gambar/sasaran-tiga-zona.png)
 
-## 83. Sulit
 
-Awalnya keranjang A berisi 4 bola dan B berisi 2. Satu giliran memindahkan tepat satu bola ke keranjang lain. Bola tidak boleh diambil dari luar. Sesudah empat giliran, A harus berisi 2 dan B berisi 4. Berapa giliran yang arahnya B→A?
+Empat hasil latihan sah dicatat Q, R, S, R. Guru ingin membahas bagian saat bola keluar dari semua zona, lalu membandingkan hasil tepat sebelum dan sesudahnya. Posisi catatan mana yang perlu dilihat?
 
-A. 1 giliran
-B. 0 giliran
-C. 3 giliran
-D. 2 giliran
+- **A.** Hasil kedua, ketiga, dan keempat: R, S, R.
+- **B.** Hasil pertama dan kedua saja: Q, R.
+- **C.** Hasil pertama, ketiga, dan keempat: Q, S, R.
+- **D.** Hasil kedua dan keempat saja tanpa melihat catatan keluar.
 
-**Kunci: A.** A perlu berkurang 2. Jika satu giliran B→A dan tiga giliran A→B, perubahan A ialah tambah 1 kurang 3, yaitu berkurang 2. Tanpa giliran balik, A berkurang 4. Dua giliran tiap arah tidak mengubah jumlah A. Jadi empat giliran itu harus terdiri atas tiga ke B dan satu ke A.
+**Kunci: A.** S merupakan satu-satunya titik di luar semua zona dan berada pada urutan ketiga. Hasil tepat sebelumnya R pada nomor2 dan sesudahnya R pada nomor4. Urutan catatan tidak diubah.
 
-## 84. Sulit
+## 80. Sulit — ID 52800
 
-Empat lemparan bernilai dasar 1, 2, 3, 3. Pada catatan awal tepat tiga lemparan sah, dengan skor 6. Sesudah rekaman diperiksa, lemparan bernilai 1 dinyatakan tidak sah dan lemparan yang semula tidak sah justru disahkan. Dua status lain tetap. Skor yang benar sesudah koreksi ialah ....
+Pencatat menulis satu kiriman sebagai keberhasilan Ayu, padahal video menunjukkan Beni yang melakukan kiriman. Dua hasil Ayu lainnya dan satu hasil Beni lainnya sudah diperiksa benar. Apa yang perlu dikoreksi?
 
-A. 6
-B. 9
-C. 7
-D. 8
+- **A.** Tambahkan satu keberhasilan Beni tanpa membetulkan catatan Ayu.
+- **B.** Hapus seluruh hasil kedua anak karena satu nama keliru.
+- **C.** Ganti semua hasil menurut siapa yang terlihat terakhir pada video.
+- **D.** Pindahkan satu catatan keberhasilan kepada Beni; keberhasilan yang lain tetap sesuai bukti.
 
-**Kunci: D.** Nilai seluruh lemparan 1+2+3+3=9. Catatan awal 6 berarti lemparan yang tidak sah bernilai 3. Koreksi mengeluarkan nilai 1 dan memasukkan nilai 3 itu, sehingga 6−1+3=8. Tidak perlu mengetahui mana dari dua lemparan bernilai 3 yang mula-mula dibatalkan; hasil koreksinya tetap sama.
+**Kunci: D.** Koreksi diarahkan pada satu identitas yang salah. Hasil yang lain tidak perlu dihapus atau digandakan.
 
-## 85. Sulit
+## 81. Sulit — ID 52802
 
-Pada delapan kiriman yang sama, enam bola sempat disentuh kedua tangan dan lima akhirnya dikuasai. Setiap bola yang dikuasai pasti sebelumnya disentuh kedua tangan. Dari dua bola yang tidak disentuh kedua tangan, tak ada yang dikuasai. Pembagian delapan kiriman yang sesuai ialah ....
+Dalam animasi, pengirim baru boleh melepas bola setelah penerima siap. Kiriman pertama dimulai detik 0 dan sampai setelah dua detik. Setelah tiap penerimaan, tokoh memerlukan dua detik untuk menguasai dan menyimpan sebelum memberi tanda siap berikutnya. Lama setiap kiriman dua detik. Paling awal tiga bola telah sampai di tangan penerima pada detik ...
 
-A. 6 disentuh lalu dikuasai, 1 disentuh lalu lepas, 1 tidak disentuh kedua tangan
-B. 4 disentuh lalu dikuasai, 2 disentuh lalu lepas, 2 tidak disentuh kedua tangan
-C. 5 disentuh lalu dikuasai, 2 disentuh lalu lepas, 1 tidak disentuh kedua tangan
-D. 5 disentuh lalu dikuasai, 1 disentuh lalu lepas, 2 tidak disentuh kedua tangan
+- **A.** 10
+- **B.** 6
+- **C.** 8
+- **D.** 12
 
-**Kunci: D.** Dari enam yang disentuh kedua tangan, lima dikuasai sehingga satu terlepas. Dua sisanya tidak disentuh kedua tangan. Ketiganya berjumlah 5+1+2=8. Jumlah sentuhan bukan jumlah penguasaan karena satu sentuhan belum berakhir dengan bola terkendali.
+**Kunci: A.** Bola pertama sampai detik 2; kesiapan berikutnya detik 4. Kiriman kedua baru dimulai detik 4 dan sampai 6. Penerima siap lagi detik 8; kiriman ketiga tiba detik 10. Angka hanya tayangan model; pada latihan nyata menunggu tanda siap, bukan waktu tetap.
 
-## 86. Sulit
+## 82. Sulit — ID 52804
 
-Pelatih ingin mengetahui apakah gambar jejak kaki membantu tokoh mengikuti langkah berlawanan dengan tangan lempar. Rencana I memakai jejak pada hari pertama dan tanpa jejak pada hari kedua dengan tugas yang sama. Rencana II menyelingi percobaan berjejak dan tanpa jejak pada satu pertemuan, dengan tangan, bola, jarak, dan contoh guru yang sama. Mengapa II lebih membantu membandingkan bantuan jejak?
+Dalam enam kiriman yang terjangkau, tiga dikuasai langsung, dua menyentuh tangan tetapi terlepas, satu diambil setelah menyentuh lantai. Aturan tugas meminta tangkapan terkendali sebelum bola turun. Berapa hasil yang memenuhi tugas dan berapa yang perlu masukan berbeda?
 
-A. karena perbedaan pengalaman pada hari pertama dan kedua dapat dianggap seluruhnya sebagai pengaruh jejak
-B. karena penyelingan membuat pengamatan langkah kaki tidak perlu dilakukan lagi
-C. perbedaan akibat makin terbiasa tidak seluruhnya terkumpul pada satu cara
-D. karena semua percobaan tanpa jejak pada rencana I dianggap bebas dari pengaruh latihan sebelumnya
+- **A.** Tiga memenuhi; dua perlu bantuan pengendalian, satu belum memenuhi syarat tangkap langsung.
+- **B.** Lima memenuhi karena lima sempat menyentuh tangan.
+- **C.** Enam memenuhi karena semua bola akhirnya dapat dicari.
+- **D.** Satu memenuhi karena bola terakhir diambil dengan tangan.
 
-**Kunci: C.** Pada I, semua percobaan tanpa jejak terjadi sesudah tokoh berlatih sehari sehingga bantuan jejak bercampur dengan pengalaman yang bertambah. Menyelingi pada pertemuan yang sama mengurangi pemisahan itu, sambil menjaga tugas lain sebanding. Ini membantu perbandingan, bukan menjamin hasil atau menghapus seluruh kemungkinan pengaruh lain.
+**Kunci: A.** Tangkapan terkendali langsung tercatat tiga. Sentuhan yang terlepas memerlukan pengendalian; pengambilan setelah jatuh berbeda dari tangkapan langsung.
 
-## 87. Sulit
+## 83. Sulit — ID 52806
 
-Tiga kotak berjajar P, Q, R. Setiap bola boleh dipindah hanya ke kotak tetangga, satu bola tiap giliran. Awalnya P berisi 3, Q berisi 1, R kosong. Akhir yang diinginkan P berisi 1, Q berisi 1, R berisi 2. Giliran minimum ialah ....
+Empat giliran permainan pasangan A/B sudah dicatat. Guru memastikan A menjadi penerima dua kali, B menjadi penerima dua kali, dan tiap kiriman berasal dari pasangan satunya. Apa yang dapat diketahui tentang pengirim?
 
-A. 5 giliran
-B. 3 giliran
-C. 4 giliran
-D. 2 giliran
+- **A.** Masing-masing mengirim dua kali; urutan tepat keempat kiriman belum dapat dipastikan dari jumlah itu saja.
+- **B.** A mengirim empat kali karena ia juga menerima bola.
+- **C.** B hanya mengirim satu kali karena dua penerimaan dihitung sebagai satu.
+- **D.** Keduanya mengirim sekaligus pada semua giliran.
 
-**Kunci: C.** Dua bola bersih harus berpindah dari P menuju R. Masing-masing menempuh P→Q lalu Q→R, jadi sedikitnya empat pemindahan. Empat cukup: P→Q, Q→R, P→Q, Q→R. Isi Q kembali satu. Menghitung dua bola saja melewatkan dua ruas yang dilalui setiap bola.
+**Kunci: A.** Setiap penerimaan A berasal dari B dan sebaliknya. Maka jumlah pengiriman masing-masing dua, tetapi jumlah itu belum berisi urutan kejadian.
 
-## 88. Sulit
+## 84. Sulit — ID 52808
 
-Guru memerlukan bukti empat bagian tangkap: pandangan, tangan siap, siku menyesuaikan, bola dikuasai. Potongan P berdurasi 3 detik memperlihatkan tiga bagian pertama; Q berdurasi 2 detik memperlihatkan pandangan dan siku; R berdurasi 2 detik memperlihatkan tangan siap dan bola dikuasai; S berdurasi 3 detik hanya memperlihatkan bola dikuasai. Gabungan rekaman lengkap dengan durasi paling singkat ialah ....
+Empat hasil permainan bola lunak mempunyai nilai dasar 1, 2, 3, dan 3. Awalnya tiga hasil dianggap sah dengan total 6. Pemeriksaan video membatalkan hasil bernilai 1 dan mengesahkan hasil yang sebelumnya tidak sah. Berapa skor hasil sah sekarang?
 
-A. P dan R, total 5 detik
-B. Q dan S, total 5 detik
-C. P dan S, total 6 detik
-D. Q dan R, total 4 detik
+- **A.** 6 poin
+- **B.** 7 poin
+- **C.** 9 poin
+- **D.** 8 poin
 
-**Kunci: D.** Tak ada satu potongan yang memuat keempat bagian. Q memberi pandangan serta siku; R memberi tangan siap serta penguasaan, jadi bersama keduanya lengkap dengan durasi 2+2=4. P+R dan P+S juga lengkap tetapi lebih lama. Q+S tidak memperlihatkan tangan siap. Karena potongan tersingkat 2 detik dan perlu sedikitnya dua, empat detik sudah minimum.
+**Kunci: D.** Jumlah nilai dasar sembilan. Hasil yang sebelumnya tidak sah bernilai tiga karena total awal enam. Koreksi menghasilkan 6−1+3=8, tanpa mengubah dua hasil lain.
 
-## 89. Sulit
+## 85. Sulit — ID 52810
 
-Tiga lemparan Lila selalu masuk zona 1 atau zona 3, tanpa ada yang keluar. Skor akhirnya lebih dari 5 tetapi kurang dari 9. Ada paling sedikit satu lemparan pada tiap zona. Jumlah lemparan ke zona 3 ialah ....
 
-A. 0 lemparan
-B. 2 lemparan
-C. 3 lemparan
-D. 1 lemparan
 
-**Kunci: B.** Dengan tiga lemparan, jika zona 3 sekali, skor 3+1+1=5 sehingga tidak lebih dari 5. Jika dua kali, skor 3+3+1=7 dan memenuhi semua batas. Tiga kali memberi 9 dan tidak menyisakan lemparan zona 1. Jadi tepat dua ke zona 3.
+![Diagram pengamatan](gambar/revisi-pjok2-bola-085.png)
 
-## 90. Sulit
 
-Pada model satu bola, A, B, C masing-masing harus menerima tepat sekali. Bola mulai di A dan harus kembali ke A. Satu aturan tambahan menyatakan B harus menerima sebelum C. Semua kiriman berhasil dan tidak boleh mengirim kepada diri sendiri. Sesudah putaran pertama selesai, putaran yang sama diulang sekali lagi. Tokoh mana yang mengirim pada kiriman kelima?
+Delapan kiriman terjangkau diperiksa. Enam menyentuh kedua tangan dan lima akhirnya dikuasai. Semua yang dikuasai sebelumnya menyentuh kedua tangan. Bagaimana tiga kelompok hasil tersebut?
 
-A. B, kepada A
-B. B, kepada C
-C. A, kepada B
-D. C, kepada A
+- **A.** 6 dikuasai, 1 terlepas, 1 tidak menyentuh kedua tangan.
+- **B.** 5 dikuasai, 2 terlepas, 1 tidak menyentuh kedua tangan.
+- **C.** 4 dikuasai, 2 terlepas, 2 tidak menyentuh kedua tangan.
+- **D.** 5 disentuh lalu dikuasai, 1 disentuh lalu terlepas, 2 tidak menyentuh kedua tangan.
 
-**Kunci: B.** Satu putaran tepat tiga penerimaan. Karena bola harus berakhir A, penerimaan A harus terakhir; B sebelum C, jadi urutan penerima B,C,A. Rute pertama A→B→C→A, lalu diulang. Kiriman keempat A→B dan kelima B→C. Memulai hitungan putaran kedua dari penerima pertama tanpa menelusuri pemegang bola dapat menggeser giliran.
+**Kunci: D.** Dari enam yang menyentuh kedua tangan, lima dikuasai dan satu terlepas. Dua dari delapan tidak menyentuh kedua tangan. Tiga kelompok berjumlah delapan.
 
-## 91. Sulit
+## 86. Sulit — ID 52812
 
-Papan latihan memuat lima kotak bernomor 1–5. Satu kiriman boleh maju satu atau dua kotak, tak boleh mundur. Tokoh mulai di 1 dan harus mengunjungi 3 sebelum berakhir di 5. Dua atau tiga kiriman diperbolehkan. Berapa urutan posisi yang memenuhi?
+Guru ingin menilai apakah kartu pasangan tangan/kaki membantu murid mengikuti contoh koordinasi bola lunak. Rencana I memakai kartu pada hari pertama, tanpa kartu hari kedua. Rencana II menyelingi contoh kartu dan tanpa kartu pada satu pertemuan, kondisi lain sebanding. Mengapa II lebih membantu?
 
-A. 3 urutan
-B. 5 urutan
-C. 4 urutan
-D. 2 urutan
+- **A.** Semua percobaan tanpa kartu pada hari kedua pasti bebas dari pengalaman sebelumnya.
+- **B.** Kartu membuat pengamatan gerak tidak diperlukan lagi.
+- **C.** Pengaruh makin terbiasa tidak seluruhnya terkumpul pada salah satu kondisi.
+- **D.** Penyelingan menjamin seluruh hasil dua kondisi sama.
 
-**Kunci: A.** Dengan dua kiriman hanya 1→3→5. Dengan tiga kiriman yang melalui 3 ada 1→2→3→5 dan 1→3→4→5. Urutan 1→2→4→5 melewatkan 3. Jadi tiga urutan memenuhi sekaligus batas panjang langkah, kunjungan 3, dan banyak kiriman.
+**Kunci: C.** Rencana I mencampur perubahan hari dan pengalaman dengan bantuan kartu. Penyelingan mengurangi pemisahan tersebut, tetapi hasil tetap perlu dilihat dan tidak otomatis menjamin sebab tunggal.
 
-## 92. Sulit
+## 87. Sulit — ID 52814
 
-Untuk satu putaran, tiap anak harus menjadi pelempar sekali dan penerima sekali. Ada empat anak A, B, C, D. Kiriman yang sudah dilakukan A→C dan B→D. C tidak boleh mengirim kepada A karena jalur itu sedang ditutup; mengirim kepada diri sendiri juga tidak boleh. Dua kiriman yang melengkapi putaran ialah ....
+Guru memiliki empat kartu: P menunjukkan tangan siap, Q bola datang, R bola menyentuh telapak, S bola dikuasai. Urutan draf P–R–Q–S salah. Satu tindakan dapat menukar dua kartu. Perubahan paling sedikit yang membuat urutan sesuai kejadian ialah ...
 
-A. C→A dan D→B
-B. C→B dan D→C
-C. C→D dan D→A
-D. C→B dan D→A
+- **A.** Tukar P dan S satu kali.
+- **B.** Tukar P dan Q satu kali.
+- **C.** Tukar R dan Q satu kali.
+- **D.** Tukar R dan S satu kali.
 
-**Kunci: D.** A dan B belum menerima; C dan D belum melempar. Jadi dua sasaran yang tersisa A dan B. Karena C→A ditutup, C harus ke B, lalu D ke A. Mengirim lagi ke C atau D membuat penerimaan mereka berulang sementara A atau B belum menerima.
+**Kunci: C.** Tangan siap mendahului kedatangan bola, kemudian kontak tangan, lalu penguasaan. Menukar R dan Q menghasilkan P–Q–R–S.
 
-## 93. Sulit
+## 88. Sulit — ID 52816
 
-Aturan bergambar menunjukkan: sesudah berhasil menangkap, tokoh berpindah satu petak ke kanan; sesudah gagal, ia tetap. Tokoh mulai di petak 1. Pada gambar akhir ia di petak 4 setelah lima kiriman. Dua hasil pertama sama, dan hasil terakhir gagal. Hasil dua kiriman pertama ialah ....
 
-A. keduanya berhasil
-B. keduanya gagal
-C. pertama berhasil, kedua gagal
-D. pertama gagal, kedua berhasil
 
-**Kunci: A.** Dari petak 1 ke 4 perlu tiga keberhasilan. Hasil kelima gagal, jadi tiga keberhasilan harus berada pada empat hasil pertama. Bila dua pertama sama-sama gagal, dua hasil berikut hanya memberi paling banyak dua keberhasilan. Maka dua pertama harus berhasil; salah satu hasil ketiga atau keempat juga berhasil. Dua pilihan campuran melanggar petunjuk bahwa dua hasil pertama sama.
+![Diagram pengamatan](gambar/revisi-pjok2-bola-088.png)
 
-## 94. Sulit
 
-Pada papan sasaran, A bernilai 1 dan B bernilai 2. Setiap lemparan harus mengenai salah satu zona. Kartu tugas meminta skor tepat 5 dari tiga lemparan, tetapi tidak boleh dua zona B berurutan. Urutan yang dapat dipakai ialah ....
+Guru menyiapkan video belajar untuk menjelaskan pandangan pada bola, tangan siap, siku menyesuaikan, dan bola dikuasai. Pada tabel, pandangan berarti mata mengikuti bola dan siku berarti penyesuaian siku terlihat. Cuplikan dapat digabung sebagai contoh beberapa tahap, bukan penilaian satu percobaan. Pilihan mana mencakup empat unsur dengan waktu tayang tersingkat?
 
-A. B–B–A
-B. A–B–A
-C. A–B–B
-D. B–A–B
+- **A.** P dan R, total lima detik.
+- **B.** Q dan S, total lima detik.
+- **C.** P dan S, total enam detik.
+- **D.** Q dan R, total empat detik.
 
-**Kunci: D.** Skor 5 dari tiga lemparan bernilai 1 atau 2 memerlukan dua B dan satu A. Dua B itu harus dipisahkan sehingga hanya B–A–B. A–B–A bernilai 4. Dua urutan lain bernilai 5 tetapi dua B berdampingan, melanggar syarat urutan.
+**Kunci: D.** Q menampilkan pandangan serta siku, R tangan siap serta penguasaan. Tidak satu cuplikan mencakup semua. Dua cuplikan tersingkat berdurasi dua detik, sehingga empat minimum.
 
-## 95. Sulit
+## 89. Sulit — ID 52818
 
-Lina akan mencoba bola lunak ukuran kecil dan sedang. Perbandingan awal harus menilai ukuran bola tanpa mengubah jarak. Ada empat kartu: P kecil dekat, Q sedang dekat, R kecil lebih jauh, S sedang lebih jauh. Hanya tiga kartu boleh dipakai. Ia memilih P dan Q. Kartu ketiga mana yang membuat tambahan perbandingan jarak dapat dinilai untuk salah satu ukuran?
+Tiga percobaan memasukkan bola lunak dicatat. Dua mengenai bidang yang diminta; dua dilakukan sesuai batas pelepasan. Guru belum mengetahui nomor percobaan yang memenuhi masing-masing. Berapa hasil lengkap yang pasti atau masih mungkin?
 
-A. R maupun S dapat dipilih, tetapi pasangan pembanding jaraknya berbeda
-B. hanya R karena bola sedang tidak dapat dipakai membandingkan jarak
-C. tidak ada; perbandingan jarak selalu mengubah ukuran bola
-D. hanya S karena pasangan P–Q sudah membandingkan jarak
+- **A.** Pasti ketiganya lengkap karena masing-masing ada dua hasil.
+- **B.** Paling sedikit satu dan paling banyak dua.
+- **C.** Pasti dua lengkap karena kedua jumlah sama.
+- **D.** Tidak satu pun mungkin memenuhi dua sasaran.
 
-**Kunci: A.** P–Q sudah membandingkan ukuran pada jarak dekat. Jika tambah R, P–R membandingkan jarak untuk bola kecil. Jika tambah S, Q–S membandingkan jarak untuk bola sedang. Keduanya memberi satu perbandingan ukuran dan satu perbandingan jarak, dengan pasangan yang berbeda. Hasil tugas belum diketahui sebelum dicoba bersama guru.
+**Kunci: B.** Dua kumpulan yang masing-masing berisi dua dari tiga percobaan harus mempunyai irisan minimal satu, maksimal dua bila nomor yang tepat sama.
 
-## 96. Sulit
+## 90. Sulit — ID 52820
 
-Tiga anak berbagi 9 bola sebelum latihan. Raka memegang 1 bola lebih banyak daripada Sita. Tono memegang 1 bola lebih sedikit daripada Sita. Setelah Raka memberikan satu bola kepada Tono, mereka ingin semua memegang jumlah yang sama. Jumlah awal Raka ialah ....
+Tiga anak A, B, C mengikuti pola kiriman A ke B, B ke C, C ke A dengan bola lunak dan isyarat siap pada tiap perpindahan. Setelah satu putaran, pola diulang sekali. Siapa pengirim dan penerima pada giliran kelima?
 
-A. 5 bola
-B. 4 bola
-C. 2 bola
-D. 3 bola
+- **A.** A mengirim kepada B.
+- **B.** B mengirim kepada C.
+- **C.** B mengirim kepada A.
+- **D.** C mengirim kepada A.
 
-**Kunci: B.** Karena Raka satu lebih banyak dan Tono satu lebih sedikit dari Sita, keduanya menyeimbangkan ke jumlah Sita. Total 9 berarti masing-masing akan memegang 3. Maka awal Raka 4, Sita 3, Tono 2; setelah satu berpindah, menjadi 3,3,3. Jumlah awal harus cocok dengan total maupun hubungan antar-anak.
+**Kunci: B.** Tiga giliran pertama menyelesaikan putaran 1. Giliran keempat kembali A→B; kelima B→C. Peran ditentukan dari pola, bukan sekadar urutan nama.
 
-## 97. Sulit
+## 91. Sulit — ID 52822
 
-Kelas menyiapkan dua jalur kiriman terpisah. Jalur P siap pada menit 1, Q pada menit 3. Setiap kelompok memakai jalur selama 2 menit dan setelahnya jalur perlu kosong 1 menit sebelum dipakai kelompok berikut. Ada tiga kelompok; satu jalur hanya untuk satu kelompok pada satu waktu. Waktu selesai paling awal seluruh kelompok ialah ....
+Guru memeriksa video pasangan. Tujuan: penerima menyatakan siap sebelum kiriman, bola lunak sampai dalam jangkauan, kemudian dikuasai. P memperlihatkan siap dan terjangkau tetapi rekaman akhir hilang; Q menangkap bola yang datang sebelum aba-aba; R menampilkan ketiganya; S menunggu siap tetapi bola tidak terjangkau. Video mana membuktikan tugas lengkap?
 
-A. menit 6
-B. menit 7
-C. menit 8
-D. menit 5
+- **A.** R
+- **B.** P
+- **C.** Q
+- **D.** S
 
-**Kunci: A.** Kelompok pertama memakai P dari 1–3, kedua memakai Q dari 3–5. P perlu jeda sampai 4 lalu kelompok ketiga memakai 4–6. Semua selesai menit 6. Agar selesai menit 5, dua kelompok harus masuk P sebelum menit 3 atau tanpa jeda yang wajib, sedangkan Q hanya sempat satu. Menukar kelompok tidak mengubah batas kesiapan jalur.
+**Kunci: A.** Hanya R memiliki bukti kesiapan sebelum kiriman, jangkauan, dan penguasaan. P masih kehilangan hasil akhir; Q dan S belum memenuhi syarat yang disebut.
 
-## 98. Sulit
+## 92. Sulit — ID 52824
 
-Empat kartu hasil tangkap diberi nomor 1–4. Tepat dua kartu bertanda berhasil. Catatan menyebut pasangan 1–2 memuat tepat satu berhasil, pasangan 2–3 juga tepat satu, sedangkan kartu 1 dan 4 hasilnya berbeda. Kemungkinan letak dua tanda berhasil ialah ....
+Pada rencana giliran, A sudah mengirim kepada C dan B kepada D. Tiap anak perlu satu kali menjadi pengirim dan satu kali penerima. C menyatakan siap berpasangan dengan B pada giliran berikut, sedangkan D bersedia dengan A. Dua kiriman berikut yang memenuhi rencana adalah ...
 
-A. hanya 1 dan 3
-B. 1 dan 3, atau 2 dan 4
-C. 1 dan 2, atau 3 dan 4
-D. 1 dan 4, atau 2 dan 3
+- **A.** C kepada A dan D kepada B tanpa mencocokkan kesediaan.
+- **B.** C kepada B dan D kepada C.
+- **C.** C kepada D dan D kepada A.
+- **D.** C kepada B dan D kepada A.
 
-**Kunci: B.** Jika kartu 2 gagal, pasangan pertama memaksa 1 berhasil dan pasangan kedua memaksa 3 berhasil; 4 harus gagal karena berbeda dari 1. Jika kartu 2 berhasil, 1 dan 3 gagal, sehingga 4 berhasil. Keduanya tepat dua tanda berhasil. Jadi dua kemungkinan 1/3 atau 2/4, belum satu letak yang pasti.
+**Kunci: D.** C dan D belum menjadi pengirim; A dan B belum menjadi penerima. Pasangan yang telah bersedia ialah C–B dan D–A, sehingga semua peran tercakup.
 
-## 99. Sulit
+## 93. Sulit — ID 52826
 
-Satu kartu hasil bernilai 1 untuk sentuhan lalu lepas dan 2 untuk bola yang dikuasai. Kiriman tak tersentuh bernilai 0. Ada empat kiriman dengan total nilai 5; tepat satu tidak tersentuh. Berapa kiriman yang dikuasai?
+Lima catatan tangkapan memperlihatkan tepat tiga bola dikuasai. Catatan pertama dan kedua hasilnya sama, sementara yang kelima tidak dikuasai. Bagaimana hasil dua catatan awal?
 
-A. 2 kiriman
-B. 3 kiriman
-C. 4 kiriman
-D. 1 kiriman
+- **A.** Keduanya dikuasai.
+- **B.** Keduanya tidak dikuasai.
+- **C.** Pertama dikuasai, kedua tidak.
+- **D.** Pertama tidak dikuasai, kedua dikuasai.
 
-**Kunci: A.** Setelah satu hasil nol, tiga hasil tersisa harus bernilai 1 atau 2 dan jumlahnya 5. Susunan nilainya harus 2,2,1, jadi dua dikuasai dan satu disentuh lalu lepas. Satu dikuasai hanya memberi paling banyak 4, sedangkan tiga dikuasai memberi 6. Dua informasi, jumlah hasil nol dan total nilai, perlu dipakai bersama.
+**Kunci: A.** Tiga keberhasilan terdapat pada empat kejadian awal. Jika dua pertama tidak dikuasai, paling banyak hanya dua keberhasilan tersisa. Karena keduanya sama, harus sama-sama dikuasai.
 
-## 100. Sulit
+## 94. Sulit — ID 52828
 
-Pada papan permainan, A berarti kirim satu kotak ke kanan, B satu kotak ke kiri, C tahan bola. Ada dua kartu A, satu B, satu C; semua dipakai. Bola mulai di tengah dari tiga kotak berderet dan harus berakhir di kanan. Perintah keluar papan dilarang. Dua kartu A dianggap sama. Ada berapa urutan empat kartu yang sah?
+Lima kartu demonstrasi memuat tiga tangkapan langsung dan dua tangkapan sesudah satu pantulan. Kartu pertama harus tangkapan langsung. Kedua contoh satu pantulan tidak boleh bersebelahan. Berapa susunan jenis kartu yang dapat dibuat?
 
-A. 4 urutan
-B. 8 urutan
-C. 6 urutan
-D. 12 urutan
+- **A.** 1 susunan
+- **B.** 2 susunan
+- **C.** 4 susunan
+- **D.** 3 susunan
 
-**Kunci: B.** Tanpa C, susunan dua A dan satu B adalah AAB, ABA, BAA. AAB keluar di langkah kedua, sedangkan ABA dan BAA sah serta berakhir di kanan. Pada masing-masing dua urutan sah, C dapat disisipkan pada empat letak tanpa mengubah posisi. Jadi 2 × 4=8 urutan. Menyisipkan C pada AAB tidak menghilangkan pelanggaran.
+**Kunci: D.** Dua kartu pantul dapat ditempatkan pada posisi 2 dan 4, 2 dan 5, atau 3 dan 5. Posisi lain bertetangga atau menyebabkan awal bukan langsung. Kartu satu jenis tidak dibedakan.
+
+## 95. Sulit — ID 52830
+
+
+
+![Diagram pengamatan](gambar/revisi-pjok2-bola-095.png)
+
+
+Guru merencanakan tiga dari empat kartu kondisi untuk membandingkan ukuran bola lunak pada jarak yang sama dan jarak pada ukuran bola yang sama. P dan Q sudah dipilih untuk perbandingan ukuran. Kartu ketiga mana dapat digunakan?
+
+- **A.** R atau S; pasangan untuk membandingkan jaraknya berbeda.
+- **B.** Hanya R karena Q tidak boleh dipakai membandingkan jarak.
+- **C.** Hanya S karena P dan Q sudah berbeda jarak.
+- **D.** Tidak ada karena jarak tidak bisa dibandingkan pada ukuran sama.
+
+**Kunci: A.** P/Q sama-sama dekat dan berbeda ukuran. R dibanding P untuk jarak pada ukuran kecil; S dibanding Q untuk jarak pada ukuran sedang. Kondisi lain dijaga sebanding dan sesuai kesiapan.
+
+## 96. Sulit — ID 52832
+
+Empat murid berlatih mengirim dan menerima. Catatan menunjukkan Raka dua kali mengirim dan sekali menerima; Sita sekali mengirim dan dua kali menerima; dua murid lain masing-masing dua kali pada tiap peran. Tujuan setiap murid dua kesempatan setiap peran. Giliran tambahan minimum yang diperlukan ialah ...
+
+- **A.** Satu kiriman dari Raka kepada Sita.
+- **B.** Satu kiriman dari Sita kepada Raka setelah keduanya siap.
+- **C.** Dua kiriman lagi dari kedua murid yang sudah lengkap.
+- **D.** Tidak ada karena jumlah semua kesempatan mengirim dan menerima saat ini sama.
+
+**Kunci: B.** Sita kurang satu giliran mengirim; Raka kurang satu menerima. Satu kiriman yang sesuai dapat menutupi keduanya, dengan pengaturan guru.
+
+## 97. Sulit — ID 52834
+
+Dua tempat yang telah disiapkan untuk latihan pasangan memiliki jadwal. P siap menit 1, Q menit 3. Kelompok menggunakan tempat dua menit, kemudian tempat perlu satu menit untuk ditata kembali sebelum giliran baru. Tiga kelompok harus mendapat satu giliran; tidak ada pemakaian bersamaan pada tempat sama. Kapan semua paling awal selesai?
+
+- **A.** Menit 6.
+- **B.** Menit 5.
+- **C.** Menit 7.
+- **D.** Menit 8 wajib.
+
+**Kunci: A.** Susunan tercepat P digunakan menit1–3, Q menit3–5, kelompok ketiga P menit4–6 sesudah penataan kembali. Menit5 belum cukup bagi tiga giliran sesuai jeda.
+
+## 98. Sulit — ID 52836
+
+Empat hasil penguasaan diberi nomor 1–4. Tepat dua berhasil. Pasangan 1–2 memuat satu keberhasilan, pasangan 2–3 juga satu, dan hasil 1 serta 4 berbeda. Letak dua keberhasilan yang masih mungkin ialah ...
+
+- **A.** Hanya 1 dan 3.
+- **B.** 1 dan 3, atau 2 dan 4.
+- **C.** 1 dan 2, atau 3 dan 4.
+- **D.** 1 dan 4, atau 2 dan 3.
+
+**Kunci: B.** Jika nomor2 gagal, 1 dan3 berhasil serta 4 gagal. Jika nomor2 berhasil, 1/3 gagal dan4 berhasil. Keduanya sesuai jumlah dua keberhasilan. Identitas belum dapat ditentukan lebih jauh.
+
+## 99. Sulit — ID 52838
+
+Pada model pengamatan, 0 berarti bola tidak tersentuh, 1 sentuhan tetapi terlepas, 2 bola dikuasai. Empat kejadian total nilainya lima dan tepat satu bernilai nol. Berapa kejadian yang dikuasai?
+
+- **A.** 2 kejadian
+- **B.** 1 kejadian
+- **C.** 3 kejadian
+- **D.** 4 kejadian
+
+**Kunci: A.** Tiga nilai selain nol hanya 1 atau2. Jumlah lima harus berbentuk 2+2+1, sehingga dua penguasaan dan satu sentuhan terlepas.
+
+## 100. Sulit — ID 52840
+
+
+
+![Diagram pengamatan](gambar/revisi-pjok2-bola-100.png)
+
+
+Guru mencari satu rencana yang memberi tiap pasangan kesempatan mengirim dan menerima bola lunak, memakai tanda siap sebelum setiap kiriman, serta mencatat jangkauan dan penguasaan secara terpisah. Kartu mana memenuhi seluruh tujuan?
+
+- **A.** P
+- **B.** Q
+- **C.** R
+- **D.** S
+
+**Kunci: B.** Q memuat pergantian peran, isyarat kesiapan, serta dua unsur pengamatan. P hanya satu peran, R belum memakai tanda siap, S hanya menghitung jumlah kiriman tanpa melihat penerimaan. Praktik mengikuti bimbingan guru.

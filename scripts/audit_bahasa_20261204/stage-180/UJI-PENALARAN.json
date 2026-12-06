@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: independent finite catalog comparisons, evidence, constraints and adult support",
+  "plan_sha256": "c47b54ca92768a1f58822b27e0c0a4686d6d3dfebbff5ab9a5a77132eb0d9ef9",
+  "checks": [
+    {
+      "number": 61,
+      "id": 50962,
+      "key": "D",
+      "answer": "R",
+      "reason": "Both image and specific leaf object match."
+    },
+    {
+      "number": 62,
+      "id": 50964,
+      "key": "D",
+      "answer": "bunga sekolah",
+      "reason": "Both tags jointly distinguish A; either alone includes another."
+    },
+    {
+      "number": 63,
+      "id": 50966,
+      "key": "A",
+      "answer": "P dan Q dapat saling melengkapi karena catatan menyatakan isinya sama.",
+      "reason": "Equivalence explicitly stated, not inferred from similar titles."
+    },
+    {
+      "number": 64,
+      "id": 50968,
+      "key": "D",
+      "answer": "6",
+      "reason": "C,D overlap counted once."
+    },
+    {
+      "number": 65,
+      "id": 50970,
+      "key": "C",
+      "answer": "2; P+Q, P+R, atau Q+R semuanya cukup.",
+      "reason": "Each pair covers all three, no singleton."
+    },
+    {
+      "number": 66,
+      "id": 50972,
+      "key": "D",
+      "answer": "P dan Q dengan dua keping.",
+      "reason": "Completeness first, lowest paper-token cost."
+    },
+    {
+      "number": 67,
+      "id": 50974,
+      "key": "D",
+      "answer": "Informasi nama dan sifat tersedia terpisah, tetapi tidak pada satu judul dengan dua kata tersebut.",
+      "reason": "Both individual topics present, no title contains both."
+    },
+    {
+      "number": 68,
+      "id": 50976,
+      "key": "C",
+      "answer": "Tanyakan kepada guru makna bintang yang dimaksud dalam tugas.",
+      "reason": "Two distinct possible meanings require clarification."
+    },
+    {
+      "number": 69,
+      "id": 50978,
+      "key": "C",
+      "answer": "I: B saja; II: B dan D.",
+      "reason": "Limit before kind selection differs from selection before limit."
+    },
+    {
+      "number": 70,
+      "id": 50980,
+      "key": "C",
+      "answer": "kebun",
+      "reason": "Only this printed tag chooses A/B."
+    },
+    {
+      "number": 71,
+      "id": 50982,
+      "key": "A",
+      "answer": "Dua bahan yang diperiksa belum sesuai; tiga lainnya belum diketahui.",
+      "reason": "Only two inspected, three unknown."
+    },
+    {
+      "number": 72,
+      "id": 50984,
+      "key": "B",
+      "answer": "B; isi membahas kerajinan yang diperlukan walau kata judul berbeda.",
+      "reason": "B describes craft, A different meaning despite word overlap."
+    },
+    {
+      "number": 73,
+      "id": 50986,
+      "key": "D",
+      "answer": "garis",
+      "reason": "Common tag only first two."
+    },
+    {
+      "number": 74,
+      "id": 50988,
+      "key": "C",
+      "answer": "Versi3 pasti memiliki empat cerita hanya karena katalog diperbarui.",
+      "reason": "Edition update does not establish older content count for newer edition."
+    },
+    {
+      "number": 75,
+      "id": 50990,
+      "key": "B",
+      "answer": "P dan Q",
+      "reason": "Both required contents of edition2; R edition1."
+    },
+    {
+      "number": 76,
+      "id": 50992,
+      "key": "B",
+      "answer": "A dan B",
+      "reason": "Photo supplies form; recording sound; other materials unrelated to direct needs."
+    },
+    {
+      "number": 77,
+      "id": 50994,
+      "key": "C",
+      "answer": "P saja",
+      "reason": "Both paper-book conditions."
+    },
+    {
+      "number": 78,
+      "id": 50996,
+      "key": "D",
+      "answer": "Jenis dongeng dan versi2, sehingga pilih R.",
+      "reason": "Both genre and edition."
+    },
+    {
+      "number": 79,
+      "id": 50998,
+      "key": "C",
+      "answer": "B",
+      "reason": "Unique intersection."
+    },
+    {
+      "number": 80,
+      "id": 51000,
+      "key": "B",
+      "answer": "P maupun Q dapat memenuhi kebutuhan; tidak perlu memaksakan hanya satu tanpa kriteria tambahan",
+      "reason": "Both fulfil stated criteria; no ranking criterion."
+    },
+    {
+      "number": 81,
+      "id": 51002,
+      "key": "D",
+      "answer": "Gambar bentuk daun, lalu tinjau P.",
+      "reason": "Requested visual shape differs from poetry context."
+    },
+    {
+      "number": 82,
+      "id": 51004,
+      "key": "D",
+      "answer": "kolase",
+      "reason": "Only shared tag A/C, excludes B."
+    },
+    {
+      "number": 83,
+      "id": 51006,
+      "key": "B",
+      "answer": "Lima tokoh dari catatan edisi kedua.",
+      "reason": "Edition2 count 5, edition1 refers to itself."
+    },
+    {
+      "number": 84,
+      "id": 51008,
+      "key": "B",
+      "answer": "Belum memenuhi; edisi ringkas tidak memuat gambar berwarna menurut keterangan.",
+      "reason": "Color illustrations restricted to complete edition; no such guarantee in abridged."
+    },
+    {
+      "number": 85,
+      "id": 51010,
+      "key": "A",
+      "answer": "Sifat tokoh; B.",
+      "reason": "Only missing requirement is character trait; B covers it."
+    },
+    {
+      "number": 86,
+      "id": 51012,
+      "key": "B",
+      "answer": "bunyi seruling",
+      "reason": "Both media and object, not shape or other sound."
+    },
+    {
+      "number": 87,
+      "id": 51014,
+      "key": "D",
+      "answer": "Tidak; jenis kolase cocok, tetapi syarat warna tidak terpenuhi.",
+      "reason": "Black-white collage fails stated color condition."
+    },
+    {
+      "number": 88,
+      "id": 51016,
+      "key": "C",
+      "answer": "Q; motif daun pada kain membahas hiasan.",
+      "reason": "Fabric pattern meaning fits art task."
+    },
+    {
+      "number": 89,
+      "id": 51018,
+      "key": "C",
+      "answer": "Q",
+      "reason": "Q/R intersect, Q alone supplies required material names."
+    },
+    {
+      "number": 90,
+      "id": 51020,
+      "key": "C",
+      "answer": "Judul berpotensi sesuai, tetapi bahan dan objek belum jelas.",
+      "reason": "Incomplete title does not identify material or object."
+    },
+    {
+      "number": 91,
+      "id": 51022,
+      "key": "D",
+      "answer": "C",
+      "reason": "Three-way intersection."
+    },
+    {
+      "number": 92,
+      "id": 51024,
+      "key": "C",
+      "answer": "P",
+      "reason": "Photo of mango leaf, not mango fruit or unidentified leaf."
+    },
+    {
+      "number": 93,
+      "id": 51026,
+      "key": "D",
+      "answer": "Dua judul pertama.",
+      "reason": "First two jointly provide materials and form of paper craft."
+    },
+    {
+      "number": 94,
+      "id": 51028,
+      "key": "A",
+      "answer": "P dan Q",
+      "reason": "All three questions covered only P/Q."
+    },
+    {
+      "number": 95,
+      "id": 51030,
+      "key": "B",
+      "answer": "Syarat daftar hanya judul; isi yang relevan bisa tidak tercantum.",
+      "reason": "Title lacks kolase, contents known contain it."
+    },
+    {
+      "number": 96,
+      "id": 51032,
+      "key": "C",
+      "answer": "Pastikan judul cerita pada tugas bersama guru sebelum memilih P atau Q.",
+      "reason": "Unknown requested story; clarification required."
+    },
+    {
+      "number": 97,
+      "id": 51034,
+      "key": "A",
+      "answer": "Gunakan B bersama guru; jangan memberikan informasi yang tidak diperlukan.",
+      "reason": "B already sufficient and approved by adult; unnecessary data not provided."
+    },
+    {
+      "number": 98,
+      "id": 51036,
+      "key": "D",
+      "answer": "baca konteks kegiatan dan bahan, bukan menyamakan dua judul karena frasa bunga kertas",
+      "reason": "Phrase has different plant and craft meanings."
+    },
+    {
+      "number": 99,
+      "id": 51038,
+      "key": "A",
+      "answer": "1, yaitu R",
+      "reason": "Both topics in one book, reuse permitted."
+    },
+    {
+      "number": 100,
+      "id": 51040,
+      "key": "D",
+      "answer": "R; dua ciri (jenis bahan dan tema).",
+      "reason": "Each binary attribute alone has two possible classes; both identify each card."
+    }
+  ]
+}

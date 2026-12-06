@@ -1,0 +1,329 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "bounded_models": 40,
+  "plan_sha256": "7cf1d7468a9e01105650aa7f3a330350fa87c390b1b46ad94c63f7095bd9f8d5",
+  "scope": "40 independently reasoned semantic checks with 40 bounded paper-board/sequence/counting models or direct arithmetic checks. Not empirical difficulty calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 32762,
+      "key": "B",
+      "answer": "utara, lalu barat",
+      "reason": "Jejak relatif (1,-1) hanya dari hadap utara di awal; tiga kanan menghasilkan barat.",
+      "bounded_model_result": "[(0, ((1, -1), 3))]"
+    },
+    {
+      "number": 62,
+      "id": 32764,
+      "key": "A",
+      "answer": "3 kelompok, 12 tindakan",
+      "reason": "Setiap blok memberi (1,1) serta hadap semula; tiga blok berjumlah 12 termasuk putaran, semua di atas baris awal.",
+      "bounded_model_result": "(((3, 3), 0), 12, False)"
+    },
+    {
+      "number": 63,
+      "id": 32766,
+      "key": "A",
+      "answer": "n=4 dan m=3",
+      "reason": "8 bintang dari dua per kelompok memberi 4; (13-1) titik dibagi empat memberi 3.",
+      "bounded_model_result": "[(4, 3)]"
+    },
+    {
+      "number": 64,
+      "id": 32768,
+      "key": "B",
+      "answer": "18 huruf dan 6 C",
+      "reason": "P sebanyak 17 berisi enam B; Q menyelesaikan enam blok BCA sebelum B ketujuh sehingga 18 dan enam C.",
+      "bounded_model_result": "(18, 6)"
+    },
+    {
+      "number": 65,
+      "id": 32770,
+      "key": "B",
+      "answer": "1 pasangan, pada sambungan kedua bagian",
+      "reason": "AB berganti hingga B terakhir, BA mulai B; hanya pertemuan kedua bagian menghasilkan pasangan sama.",
+      "bounded_model_result": "1"
+    },
+    {
+      "number": 66,
+      "id": 32772,
+      "key": "C",
+      "answer": "12 petak goresan; satu petak kanan dan dua petak atas dari awal",
+      "reason": "Empat sisi menghasilkan panjang tinta 10, perpindahan terangkat tidak memberi tinta, tambahan dua; akhir (1,2).",
+      "bounded_model_result": "(12, (1, 2))"
+    },
+    {
+      "number": 67,
+      "id": 32774,
+      "key": "C",
+      "answer": "2",
+      "reason": "Ukuran rute dua kanan dua atas, tengah memblokir empat dari enam; dua tepi sah.",
+      "bounded_model_result": "['RRUU', 'UURR']"
+    },
+    {
+      "number": 68,
+      "id": 32776,
+      "key": "A",
+      "answer": "2 urutan",
+      "reason": "Dua langkah atas harus terjadi pada kolom berbeda dan keduanya sebelum atau sesudah kolom 2; hanya (0,1),(3,4).",
+      "bounded_model_result": "['RRRURU', 'URURRR']"
+    },
+    {
+      "number": 69,
+      "id": 32778,
+      "key": "A",
+      "answer": "kiri–kiri–bawah–kiri–bawah–bawah",
+      "reason": "Urutan asal UURURR; balik urutan dan arah menghasilkan LLDLDD, setiap titik dikunjungi balik.",
+      "bounded_model_result": "[(3, 3), (2, 3), (1, 3), (1, 2), (0, 2), (0, 1), (0, 0)]"
+    },
+    {
+      "number": 70,
+      "id": 32780,
+      "key": "C",
+      "answer": "kelompok kedua",
+      "reason": "Empat blok penuh menutup lintasan; kurang satu langkah selatan memberi perpindahan utara, blok kedua dari hadap timur.",
+      "bounded_model_result": "[2]"
+    },
+    {
+      "number": 71,
+      "id": 32782,
+      "key": "C",
+      "answer": "Ulangi 2 kali [A; A; B]; A; A",
+      "reason": "Unit AAB cocok enam awal serta dua sisa AA; tidak ada unit satu atau dua yang cocok.",
+      "bounded_model_result": "[(3, 'AAB', 2, 'AA')]"
+    },
+    {
+      "number": 72,
+      "id": 32784,
+      "key": "A",
+      "answer": "warna teratas akhirnya sama, tetapi urutan lapisan di bawahnya berbeda",
+      "reason": "Dua urutan lapisan BMBMBM dan BBBMMM sama akhir M, tetapi lapisan bawah berbeda.",
+      "bounded_model_result": "(True, False)"
+    },
+    {
+      "number": 73,
+      "id": 32786,
+      "key": "D",
+      "answer": "Ulangi 2 kali [Ulangi 3 kali [A; B]; C], 5 kotak.",
+      "reason": "Dua blok ABABABC dapat dikompresi dengan A,B, pembungkus dalam, C, pembungkus luar: lima kotak dibanding delapan.",
+      "bounded_model_result": "(5, 0)"
+    },
+    {
+      "number": 74,
+      "id": 32788,
+      "key": "B",
+      "answer": "hapus A pertama dari P",
+      "reason": "Hapus awal ABBABBABB sehingga BBABBABB sama awalan delapan dari BBABBABBA; opsi lain gagal sejak awal.",
+      "bounded_model_result": "[0]"
+    },
+    {
+      "number": 75,
+      "id": 32790,
+      "key": "B",
+      "answer": "berhenti di 7 saat kelompok ketiga, sebelum langkah kanan berikutnya",
+      "reason": "Puncak putaran pertama/dua 6/7, ketiga mencapai 7 sebelum langkah keluar 8; berhenti sebelum keluar.",
+      "bounded_model_result": "(7, 3)"
+    },
+    {
+      "number": 76,
+      "id": 32792,
+      "key": "D",
+      "answer": "n=2, m=3",
+      "reason": "n+2m=8, 2n+m=7 membuat n+m=5; m=3,n=2 dengan tepat satu C.",
+      "bounded_model_result": "[(2, 3)]"
+    },
+    {
+      "number": 77,
+      "id": 32794,
+      "key": "D",
+      "answer": "keduanya kembali ke awal dan mengunjungi petak yang sama, tetapi urutannya berbeda",
+      "reason": "Jalur RULD dan URDL mempunyai kumpulan empat titik persegi sama, urutan terbalik.",
+      "bounded_model_result": "(True, False, (0, 0), (0, 0))"
+    },
+    {
+      "number": 78,
+      "id": 32796,
+      "key": "C",
+      "answer": "Tidak; sasaran perlu kelompok yang berisi dua pasangan AB lalu C, diulang dua kali.",
+      "reason": "Mengubah angka menghasilkan kelipatan tiga simbol dan tidak bisa panjang sepuluh; memindah keluar memberi sebelas.",
+      "bounded_model_result": "False"
+    },
+    {
+      "number": 79,
+      "id": 32798,
+      "key": "D",
+      "answer": "P dan Q sama posisi, tetapi hadapnya berbeda",
+      "reason": "P dan Q berakhir (1,1) dengan hadap timur/utara; S (0,2), membedakan posisi dari hadap.",
+      "bounded_model_result": "[((1, 1), 1), ((1, 1), 0), ((0, 2), 1)]"
+    },
+    {
+      "number": 80,
+      "id": 32800,
+      "key": "B",
+      "answer": "keduanya sah; P 5 tindakan dan Q 6",
+      "reason": "P empat perpindahan satu belokan, Q empat perpindahan dua belokan; keduanya di tepi, tidak melalui tengah.",
+      "bounded_model_result": "[(5, (2, 2), False), (6, (2, 2), False)]"
+    },
+    {
+      "number": 81,
+      "id": 32802,
+      "key": "D",
+      "answer": "langkah 2 dan 3",
+      "reason": "Di langkah 2 R berbeda dari P/Q, di 3 Q berbeda dari P/R; gabungan unik, langkah 4 semua berakhir sama.",
+      "bounded_model_result": "[(2, 3)]"
+    },
+    {
+      "number": 82,
+      "id": 32804,
+      "key": "A",
+      "answer": "hanya Q memenuhi seluruh target; P membuat tiga goresan tepat tetapi berakhir satu petak sesudah ujung terakhir",
+      "reason": "P dan Q sama garis 0-2,3-5,6-8, tetapi P bergerak kosong ke 9; hanya Q berhenti di 8.",
+      "bounded_model_result": "(([0, 1, 3, 4, 6, 7], 9), ([0, 1, 3, 4, 6, 7], 8))"
+    },
+    {
+      "number": 83,
+      "id": 32806,
+      "key": "A",
+      "answer": "3 celah",
+      "reason": "Celah setelah 5,6,7 memberi dua B pada posisi kelipatan 3; sebelum itu paling banyak satu, setelah itu minimal tiga.",
+      "bounded_model_result": "[5, 6, 7]"
+    },
+    {
+      "number": 84,
+      "id": 32808,
+      "key": "C",
+      "answer": "8 petak berbeda dan 10 perpindahan",
+      "reason": "Keliling persegi dua kali dua terdiri delapan petak berbeda, blok kelima mengulang sisi; lima kali dua = sepuluh perpindahan.",
+      "bounded_model_result": "(8, 10)"
+    },
+    {
+      "number": 85,
+      "id": 32810,
+      "key": "C",
+      "answer": "8",
+      "reason": "Pita satu memiliki tiga BB dan dua AA, pita dua dua AA dan satu BB; sambungan antarbagian berbeda jenis, total 8.",
+      "bounded_model_result": "8"
+    },
+    {
+      "number": 86,
+      "id": 32812,
+      "key": "C",
+      "answer": "2 urutan; petak (2,1) pasti dilalui",
+      "reason": "Hanya URRR dan RURR tidak memasuki (2,0); keduanya melewati (2,1).",
+      "bounded_model_result": "(2, True, False)"
+    },
+    {
+      "number": 87,
+      "id": 32814,
+      "key": "B",
+      "answer": "4 posisi awal",
+      "reason": "Puncak gerak relatif +5, minimum 0, sehingga dari 1 hingga 4 seluruh posisi berada dalam 1–9.",
+      "bounded_model_result": "[1, 2, 3, 4]"
+    },
+    {
+      "number": 88,
+      "id": 32816,
+      "key": "D",
+      "answer": "A–C–B–A–C–B–A",
+      "reason": "Ganjil pada ABC lima kali adalah ACBACBAC, buang C terakhir menyisakan ACBACBA.",
+      "bounded_model_result": "'ACBACBA'"
+    },
+    {
+      "number": 89,
+      "id": 32818,
+      "key": "B",
+      "answer": "10 bunyi dan 5 jeda",
+      "reason": "Dua belas tindakan awal berisi delapan bunyi, empat diam; 13–15 ketuk diam ketuk memberi 10 bunyi,5 jeda.",
+      "bounded_model_result": "(10, 5)"
+    },
+    {
+      "number": 90,
+      "id": 32820,
+      "key": "C",
+      "answer": "3 dan 15",
+      "reason": "17−2−6=9 huruf C dibagi 3 kelompok menjadi tiga C per kelompok; posisi pertama 3 terakhir 15.",
+      "bounded_model_result": "(17, 3, 15)"
+    },
+    {
+      "number": 91,
+      "id": 32822,
+      "key": "B",
+      "answer": "(2,2)",
+      "reason": "Perpindahan bersih (1,2) dari tujuan(3,4) memberi awal(2,2); puncak y5 dan x4 aman.",
+      "bounded_model_result": "[(2, 2)]"
+    },
+    {
+      "number": 92,
+      "id": 32824,
+      "key": "D",
+      "answer": "4 petak",
+      "reason": "P menjangkau x+2 dan y+1, jadi x=1/2,y=1/2; Q selalu sah di empat titik itu dan akhir sama.",
+      "bounded_model_result": "[(1, 1), (1, 2), (2, 1), (2, 2)]"
+    },
+    {
+      "number": 93,
+      "id": 32826,
+      "key": "B",
+      "answer": "2 susunan",
+      "reason": "Distribusi tiga M di empat arah menyisakan dua tuple (2,0,1,0),(1,1,0,1), keduanya tidak pergi di bawah baris awal.",
+      "bounded_model_result": "2"
+    },
+    {
+      "number": 94,
+      "id": 32828,
+      "key": "B",
+      "answer": "posisi akhirnya sama pada ketiga awal, tetapi jejak dan banyak langkahnya tidak sama",
+      "reason": "Perpindahan +2 sama untuk tiga start, puncak relatif+3 aman; jumlah langkah enam versus dua.",
+      "bounded_model_result": "[((3, 0), (3, 0), 4), ((4, 0), (4, 0), 5), ((5, 0), (5, 0), 6)]"
+    },
+    {
+      "number": 95,
+      "id": 32830,
+      "key": "A",
+      "answer": "2 pasangan AA dan 6 pasangan BC",
+      "reason": "ABCBCA tiga kali menghasilkan enam BC dan dua AA antarkelompok, tanpa AA dalam kelompok.",
+      "bounded_model_result": "(2, 6)"
+    },
+    {
+      "number": 96,
+      "id": 32832,
+      "key": "D",
+      "answer": "13 titik harus menjadi 12",
+      "reason": "Titik selalu genap, tujuh kotak berarti enam blok; titik12 membuat total19 benar.",
+      "bounded_model_result": "[(6, 7, 12, 19)]"
+    },
+    {
+      "number": 97,
+      "id": 32834,
+      "key": "B",
+      "answer": "2 petak",
+      "reason": "Irisan jejak P dan Q hanya (0,0) dan (1,0) meskipun masing-masing mengunjungi empat petak.",
+      "bounded_model_result": "{(1, 0), (0, 0)}"
+    },
+    {
+      "number": 98,
+      "id": 32836,
+      "key": "B",
+      "answer": "6 huruf A",
+      "reason": "Tiga batas ABA membentuk tiga pasang AA berbeda, masing-masing memberi dua huruf A yang bersebelahan.",
+      "bounded_model_result": "6"
+    },
+    {
+      "number": 99,
+      "id": 32838,
+      "key": "C",
+      "answer": "3 urutan",
+      "reason": "Jumlah A harus 3a + tambahan A=6, jadi a=2 dan tambahan B; tiga posisi B dalam unit memberi tiga hasil.",
+      "bounded_model_result": "3"
+    },
+    {
+      "number": 100,
+      "id": 32840,
+      "key": "A",
+      "answer": "2 kelompok",
+      "reason": "Tiga langkah berjumlah (2,1) per unit sehingga hanya RRU/RUR/URR; akhir langkah 2 sudah naik membuang RRU.",
+      "bounded_model_result": "['RUR', 'URR']"
+    }
+  ]
+}

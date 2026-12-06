@@ -1,0 +1,56 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "64754e470f6c26a827f61cd8b2e3537a3ea0c8415d6bed9c80115e8db9757886",
+  "questions_read": 50,
+  "questions_reauthored": 50,
+  "questions_retained": 0,
+  "original_questions_read": 50,
+  "editorial_passes": 2,
+  "content_and_editorial_readings": true,
+  "previously_reviewed_rows_preserved": 50,
+  "findings": "Read 50 original prompts, choices, keys and explanations, prior50 scanned. Rewritten fifteen easy, fifteen medium and twenty difficult on orientation, labels, geographic scope, legend, scale, safe access and route reasoning on explicitly fictional maps. Original hard repeated five common questions across four maps; new tasks vary objective, constraints, turn direction, additional routes, access, point necessity and incremental savings. Prior50 stage308 exactly preserved. All 28 original visual references retained and visually read.",
+  "images": {
+    "retained_numbers": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      46,
+      47,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "retained_media_sha256": "2528fdd56f0631da7cb0f5e67b6b50d5305a5dc30cd32e750c9a0fafe687b18d",
+    "source_image_references": 28,
+    "new": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/ipas.md",
+    "source": "Local curriculum Fase B semester2 topic2 and RISET-DAN-KURASI. Original map credits Natural Earth public domain, used as educational overview rather than a current navigation or legal boundary reference. Remaining four maps explicitly fictional."
+  },
+  "limits": [
+    "50 newly reviewed unique IDs; previously reviewed 50 preserved exactly.",
+    "Editorial difficulty, not empirically calibrated competition items.",
+    "No empirical contest calibration; arithmetic independently enumerated."
+  ]
+}

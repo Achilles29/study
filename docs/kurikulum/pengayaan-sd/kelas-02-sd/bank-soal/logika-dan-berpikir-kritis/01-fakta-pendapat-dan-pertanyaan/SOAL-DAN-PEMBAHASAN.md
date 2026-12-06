@@ -1,1115 +1,1151 @@
-## 1. Mudah
+# Fakta pendapat dan pertanyaan — revisi bahasa 4 Desember 2026
 
-Di meja terlihat tiga gelas. Keterangan yang sesuai pengamatan itu ialah ...
+Pilihan ganda ini melatih pembedaan fakta, klaim yang dapat diperiksa, pendapat, pertanyaan dan batas bukti. Data dan tokoh adalah rekaan; diskusi penalaran tetap diperlukan.
 
-A. Mengapa gelas itu bagus?
-B. Semua orang menyukai gelas itu.
-C. Gelas itu paling indah di dunia.
-D. Ada tiga gelas di meja.
+## 1. Mudah — ID 58242
 
-**Kunci: D.** Jumlah gelas pada pengamatan dapat diperiksa dengan menghitung. Penilaian indah atau kesukaan semua orang memerlukan informasi berbeda, sedangkan mengapa merupakan pertanyaan.
+Di ilustrasi meja terdapat tiga gelas. Tulisan mana dapat diperiksa langsung dari ilustrasi itu?
 
-## 2. Mudah
+- **A.** Gelas itu paling cantik.
+- **B.** Gelas itu paling nyaman digenggam.
+- **C.** Gelas itu milik Rani.
+- **D.** Terdapat tiga gelas.
 
-Kalimat “Es mangga lebih enak daripada es jeruk menurutku” menyatakan ...
+**Kunci: D.** Jumlah dapat diketahui dengan menghitung benda pada ilustrasi. Kepemilikan, kenyamanan dan selera belum diketahui.
 
-A. selera orang yang berbicara
-B. waktu minuman dibuat
-C. jumlah seluruh minuman
-D. ukuran gelas yang telah diukur
+## 2. Mudah — ID 58244
 
-**Kunci: A.** Enak pada kalimat itu merupakan penilaian rasa pribadi. Orang lain boleh punya kesukaan berbeda; kalimatnya tidak menyebut pengukuran atau hitungan.
+Nino memilih es mangga karena menurutnya lebih enak daripada es jeruk. Apa yang ditunjukkan alasannya?
 
-## 3. Mudah
+- **A.** Selera Nino
+- **B.** Jumlah minuman yang tersedia
+- **C.** Ukuran gelas
+- **D.** Bahan kedua minuman
+
+**Kunci: A.** Lebih enak menyatakan penilaian Nino, bukan hasil pengukuran atau informasi bahan.
+
+## 3. Mudah — ID 58246
 
 Mana yang meminta informasi, bukan langsung menyatakan jawaban?
 
-A. Rak itu berisi lima buku.
-B. Aku paling suka rak biru.
-C. Buku itu menurutku menarik.
-D. Berapa buku yang ada di rak?
+- **A.** Rak itu berisi lima buku.
+- **B.** Aku paling suka rak biru.
+- **C.** Buku itu menurutku menarik.
+- **D.** Berapa buku yang ada di rak?
 
 **Kunci: D.** Kata berapa meminta jumlah yang perlu dicari. Kalimat lain memberikan keterangan atau menyatakan pilihan pribadi, bukan mengajukan pertanyaan jumlah.
 
-## 4. Mudah
+## 4. Mudah — ID 58248
 
-Untuk memeriksa kalimat “Ada empat kancing dalam kotak”, cara yang sesuai ialah ...
+Stiker pada gambar bertuliskan 4 kancing. Apa yang perlu dilakukan untuk memeriksa tulisan pada stiker?
 
-A. pilih tulisan yang paling panjang
-B. buka kotak bersama guru bila perlu dan hitung kancingnya
-C. tanyakan warna kesukaan semua teman
-D. hitung huruf pada kata kotak
+- **A.** Bandingkan warna kancing.
+- **B.** Hitung kancing yang tergambar.
+- **C.** Hitung huruf pada stiker.
+- **D.** Ukur panjang stiker.
 
-**Kunci: B.** Bukti perlu berkaitan dengan isi klaim. Menghitung kancing memeriksa jumlahnya; banyak huruf atau selera teman tidak menentukan isi kotak.
+**Kunci: B.** Tulisan menyebut jumlah kancing, sehingga bukti yang sesuai adalah hasil hitung kancing.
 
-## 5. Mudah
+## 5. Mudah — ID 58250
 
-Lina berkata taman itu menyenangkan, Rudi berkata lebih suka lapangan. Apa yang tepat tentang pilihan mereka?
+Lina menyukai cerita kelinci, sedangkan Rudi lebih suka cerita ikan. Apakah salah satu harus keliru?
 
-A. kesukaan harus sama agar taman tetap ada
-B. salah satu pasti berbohong tentang semua hal
-C. lapangan pasti tidak dapat dihitung
-D. mereka dapat mempunyai kesukaan berbeda
+- **A.** Ya; cerita yang lebih panjang selalu lebih disukai.
+- **B.** Ya; mereka harus memilih judul sama.
+- **C.** Belum; perlu menghitung halaman kedua buku untuk mengetahui kesukaan.
+- **D.** Tidak; keduanya dapat memiliki pilihan berbeda.
 
-**Kunci: D.** Penilaian menyenangkan dan pilihan tempat dapat berbeda antarorang. Perbedaan selera tidak otomatis membuat seseorang berbohong atau mengubah fakta tentang tempat.
+**Kunci: D.** Kesukaan pribadi tidak ditentukan oleh panjang buku dan tidak harus sama.
 
-## 6. Mudah
+## 6. Mudah — ID 58252
 
-Guru mengukur pita P lebih panjang daripada Q. Keterangan terukur yang didukung ialah ...
+Pita P dan Q dibandingkan pada gambar dengan petak sama besar. P menutupi lima petak, Q tiga petak. Keterangan mana sesuai hasil itu?
 
-A. Q tidak pernah berguna.
-B. P lebih panjang daripada Q pada pengukuran itu.
-C. P pasti lebih cantik daripada Q.
-D. Semua anak paling menyukai P.
+- **A.** Q lebih panjang dari P.
+- **B.** P lebih panjang dari Q.
+- **C.** P lebih pendek dua petak.
+- **D.** P dan Q sama panjang.
 
-**Kunci: B.** Panjang dapat dibandingkan dengan alat atau cara ukur yang sesuai. Kecantikan, kesukaan, dan kegunaan bukan hasil otomatis dari ukuran panjang tersebut.
+**Kunci: B.** Lima petak lebih panjang daripada tiga bila ukuran petak sama.
 
-## 7. Mudah
+## 7. Mudah — ID 58254
 
 Kalimat “Tolong tutup kotak itu” merupakan ...
 
-A. pertanyaan tentang waktu
-B. laporan jumlah isi kotak
-C. selera rasa makanan
-D. permintaan tindakan
+- **A.** pertanyaan tentang waktu
+- **B.** laporan jumlah isi kotak
+- **C.** selera rasa makanan
+- **D.** permintaan tindakan
 
 **Kunci: D.** Kalimat meminta seseorang melakukan tindakan, bukan memberi jumlah atau meminta jawaban. Mengenali bentuk kalimat membantu memahami apa yang sedang diminta.
 
-## 8. Mudah
+## 8. Mudah — ID 58256
 
 
 
-![Ilustrasi soal](gambar/01-kartu-benda.png)
+![Kartu pengamatan atau pilihan](gambar/01-kartu-benda.png)
 
- Pada kartu tampak dua pensil dan tiga kancing. Fakta jumlah yang sesuai ialah ...
+ Berapa selisih jumlah pensil dan kancing pada kartu?
 
-A. kancing lebih banyak daripada pensil
-B. pensil lebih banyak daripada kancing
-C. kedua kelompok sama banyak
-D. semua benda pasti paling disukai anak
+- **A.** 1 benda
+- **B.** 2 benda
+- **C.** 3 benda
+- **D.** 5 benda
 
-**Kunci: A.** Tiga kancing lebih banyak daripada dua pensil. Perbandingan jumlah didukung gambar; kesukaan tidak dapat dipastikan hanya dari banyak bendanya.
+**Kunci: A.** Tampak 2 pensil dan 3 kancing, sehingga selisih jumlahnya satu.
 
-## 9. Mudah
+## 9. Mudah — ID 58258
 
 Mana pertanyaan yang meminta pilihan pribadi, bukan cukup dijawab dengan menghitung benda?
 
-A. Berapa kursi yang terlihat di gambar?
-B. Ada berapa sisi pada segitiga ini?
-C. Warna mana yang paling kamu sukai?
-D. Berapa kelereng dalam kantong yang dibuka?
+- **A.** Berapa kursi yang terlihat di gambar?
+- **B.** Ada berapa sisi pada segitiga ini?
+- **C.** Warna mana yang paling kamu sukai?
+- **D.** Berapa kelereng dalam kantong yang dibuka?
 
 **Kunci: C.** Paling disukai bergantung pada orang yang ditanya. Pertanyaan jumlah dapat dijawab dengan menghitung objek yang tersedia sesuai konteks.
 
-## 10. Mudah
+## 10. Mudah — ID 58260
 
-Ada lima daun di baki. Seseorang menyebut tujuh. Setelah jumlah diperiksa tetap lima, ucapan tujuh itu ialah ...
 
-A. pertanyaan yang belum pernah diajukan
-B. selera yang tidak dapat diperiksa
-C. fakta benar hanya karena diucapkan
-D. klaim jumlah yang keliru
 
-**Kunci: D.** Jumlah merupakan hal yang dapat diperiksa. Ketika tidak sesuai bukti, sebut klaim keliru, bukan mengubahnya menjadi selera atau fakta benar.
+![Kartu pengamatan atau pilihan](gambar/revisi-logika2-fakta-010.png)
 
-## 11. Mudah
+ Label gambar menyebut empat lingkaran. Manakah hasil pemeriksaan gambar?
 
-Kalimat “Menurutku lagu ini ceria dan paling seru” terutama menyatakan ...
+- **A.** Label benar; ada empat lingkaran.
+- **B.** Label keliru; ada tiga lingkaran.
+- **C.** Label merupakan selera, bukan pernyataan jumlah.
+- **D.** Label keliru; ada lima lingkaran.
 
-A. nama penyanyi yang dibuktikan
-B. jumlah nada yang sudah dihitung
-C. jadwal pertunjukan yang tercatat
-D. penilaian pribadi terhadap lagu
+**Kunci: D.** Gambar memuat lima lingkaran. Klaim empat dapat diperiksa dan keliru, bukan selera pribadi.
 
-**Kunci: D.** Ceria dan paling seru pada konteks ini menggambarkan pengalaman atau penilaian pendengar, bukan data nada, nama, atau jadwal yang sedang diperiksa.
+## 11. Mudah — ID 58262
 
-## 12. Mudah
+Nisa mendengarkan dua lagu. Ia berkata, “Lagu kedua lebih seru bagiku.” Hal apa yang diketahui dari kalimat itu?
 
-Guru bertanya “Di mana bola disimpan?” tetapi kotaknya belum dibuka dan tak ada catatan letak. Apa yang benar?
+- **A.** Lagu kedua lebih lama daripada pertama
+- **B.** Jumlah nada pada lagu kedua
+- **C.** Nama pencipta lagu kedua
+- **D.** Penilaian Nisa terhadap lagu kedua
 
-A. pertanyaannya ada, tetapi jawaban belum tersedia dari informasi itu
-B. bola pasti di kotak pertama
-C. pertanyaan selalu sudah menjawab dirinya
-D. semua tempat pasti kosong
+**Kunci: D.** Kata lebih seru bagiku mengungkap kesan pribadi, bukan ukuran lagu.
 
-**Kunci: A.** Pertanyaan tidak otomatis menyediakan jawabannya. Diperlukan pengamatan atau keterangan yang relevan; belum diketahui bukan berarti benda tidak ada.
+## 12. Mudah — ID 58264
 
-## 13. Mudah
+Pada sebuah kartu tertulis “Berapa sisi bangun X?” Gambar bangun X belum ditunjukkan. Apa yang dapat dikatakan?
 
-Catatan menyebut kegiatan dimulai pukul delapan. Untuk memeriksa waktu mulai, sumber yang relevan ialah ...
+- **A.** Jumlah sisinya belum diketahui.
+- **B.** Bangun X bersisi tiga.
+- **C.** Bangun X bersisi empat.
+- **D.** Bangun X tidak memiliki sisi.
 
-A. catatan waktu atau pengamatan jam saat kegiatan dimulai
-B. pendapat tentang permainan paling seru
-C. warna bekal teman
-D. jumlah gambar pada sampul buku
+**Kunci: A.** Pertanyaan meminta informasi, tetapi gambar belum tersedia. Jumlah sisi dapat diketahui setelah bentuknya diberikan.
 
-**Kunci: A.** Pemeriksaan harus sesuai hal yang dinyatakan. Jadwal dapat menunjukkan waktu rencana, sedangkan catatan/pengamatan mulai menunjukkan waktu kejadian; bedakan keduanya bila perlu.
+## 13. Mudah — ID 58266
 
-## 14. Mudah
+Jadwal kelas menulis kegiatan mulai pukul delapan. Guru ingin memeriksa waktu kegiatan benar-benar dimulai. Catatan apa yang dibutuhkan?
+
+- **A.** Catatan jam saat kegiatan dimulai
+- **B.** Rencana waktu pada jadwal saja
+- **C.** Daftar judul kegiatan
+- **D.** Jumlah anak yang suka kegiatan
+
+**Kunci: A.** Jadwal mencatat rencana. Catatan saat kejadian memberi bukti tentang waktu mulai sebenarnya.
+
+## 14. Mudah — ID 58268
 
 Kalimat “Buku ini mempunyai sepuluh halaman” dapat diperiksa dengan ...
 
-A. menanyakan apakah semua orang suka sampulnya
-B. menghitung halaman buku yang dimaksud
-C. memilih buku yang tampak paling lucu
-D. menebak dari warna judul
+- **A.** menanyakan apakah semua orang suka sampulnya
+- **B.** menghitung halaman buku yang dimaksud
+- **C.** memilih buku yang tampak paling lucu
+- **D.** menebak dari warna judul
 
 **Kunci: B.** Jumlah halaman dapat dihitung pada buku itu. Selera sampul atau warna tidak membuktikan jumlah halamannya.
 
-## 15. Mudah
+## 15. Mudah — ID 58270
 
-Mana pendapat tentang rasa makanan?
+Empat komentar pada pameran gambar berbunyi seperti di bawah ini. Mana yang menyatakan selera pribadi?
 
-A. Menurutku sup ini lezat.
-B. Sup dibagikan pukul sembilan menurut catatan.
-C. Sup berada di mangkuk putih pada foto.
-D. Ada dua mangkuk di meja.
+- **A.** Bagiku gambar awan paling menarik.
+- **B.** Gambar awan memakai biru.
+- **C.** Ada dua gambar awan.
+- **D.** Gambar awan berada di halaman pertama.
 
-**Kunci: A.** Lezat merupakan penilaian rasa pribadi pada kalimat “Menurutku sup ini lezat”. Letak, jumlah, dan waktu yang disebut dapat dibandingkan dengan foto atau catatan yang sesuai.
+**Kunci: A.** Menarik bagiku mengungkap selera. Warna, jumlah dan halaman adalah klaim yang dapat diperiksa.
 
-## 16. Mudah
+## 16. Mudah — ID 58272
 
-Saat dua orang berbeda pendapat tentang gambar yang paling bagus, cara menghormati ialah ...
+Nisa memilih gambar pelangi dan Rio memilih gambar bunga. Mereka diminta mendiskusikan pilihan. Apa sikap yang baik?
 
-A. larang orang kedua mempunyai pilihan
-B. ubah jumlah gambar agar satu menang
-C. katakan semua yang berbeda pasti salah menghitung
-D. dengarkan alasan tanpa menganggap selera harus sama
+- **A.** Memilih berdasarkan banyak huruf judul.
+- **B.** Menghitung warna untuk menetapkan kesukaan keduanya.
+- **C.** Mengganti pilihan Rio agar sama.
+- **D.** Mendengarkan alasan masing-masing.
 
-**Kunci: D.** Penilaian bagus tanpa patokan terukur dapat berbeda. Mendengar alasan membantu memahami pilihan, tetapi tidak mewajibkan semua orang memiliki selera sama.
+**Kunci: D.** Alasan membantu memahami selera teman tanpa menuntut kesamaan pilihan.
 
-## 17. Mudah
+## 17. Mudah — ID 58274
 
-Nino belum tahu jumlah biji di toples. Pertanyaan yang langsung membantunya mencari jumlah ialah ...
+Raka mempunyai gambar kancing dalam dua kelompok dan ingin mengetahui jumlah semuanya. Pertanyaan mana langsung menjawab kebutuhannya?
 
-A. Permainan mana paling seru?
-B. Siapa yang paling suka warna toples?
-C. Berapa biji di dalam toples itu?
-D. Apakah toples itu menurutmu cantik?
+- **A.** Kancing mana yang paling menarik?
+- **B.** Warna apa yang disukai Raka?
+- **C.** Berapa jumlah kancing pada kedua kelompok?
+- **D.** Apakah bentuk kedua kelompok sama?
 
-**Kunci: C.** Pertanyaan berapa biji sesuai informasi yang ingin diketahui. Pertanyaan lain dapat berguna untuk tujuan lain, tetapi tidak langsung menanyakan jumlah biji.
+**Kunci: C.** Pertanyaan jumlah seluruh kancing dapat dijawab dengan menghitung keduanya.
 
-## 18. Mudah
+## 18. Mudah — ID 58276
 
-Foto yang jelas hanya menampilkan satu anak memakai topi merah. Apa yang belum dapat diketahui hanya dari foto itu?
+Foto menunjukkan tokoh cerita memakai topi merah. Informasi mana tidak diperlihatkan oleh foto saja?
 
-A. warna topi yang tampak jelas
-B. apakah topi merah adalah warna kesukaannya
-C. bahwa ada topi pada anak itu
-D. jumlah anak yang tampak jika gambar lengkap
+- **A.** Warna topi yang terlihat
+- **B.** Apakah merah warna kesukaan tokoh itu
+- **C.** Apakah ia terlihat memakai topi
+- **D.** Bentuk topi yang tampak
 
-**Kunci: B.** Memakai warna tertentu tidak otomatis menunjukkan kesukaan pribadi. Warna dan objek yang terlihat berbeda dari alasan atau selera yang belum diberitahukan.
+**Kunci: B.** Pakaian yang tampak tidak memastikan selera tokoh. Alasan memilih warna memerlukan informasi lain.
 
-## 19. Mudah
+## 19. Mudah — ID 58278
 
-Ibu menyebut bola P paling ringan setelah menimbang tiga bola. Kata paling ringan pada pengukuran itu ...
+Tiga bola ditimbang dengan timbangan yang sama. Hasilnya P 2 satuan, Q 3 satuan, R 4 satuan. Bola mana paling ringan menurut hasil timbang?
 
-A. dapat dibandingkan dengan hasil timbang, bukan hanya selera
-B. tidak pernah dapat diperiksa
-C. selalu sama dengan paling indah
-D. berarti semua orang menyukai P
+- **A.** P
+- **B.** Q
+- **C.** R
+- **D.** Ketiganya sama
 
-**Kunci: A.** Ringan menyangkut perbandingan berat pada benda yang ditimbang. Ada patokan yang dapat diperiksa, berbeda dari penilaian indah tanpa ukuran bersama.
+**Kunci: A.** Dua satuan paling kecil dibanding tiga dan empat.
 
-## 20. Mudah
+## 20. Mudah — ID 58280
 
-Ada pertanyaan “Apakah pintu sudah tertutup?” Untuk menjawab keadaan sekarang, langkah yang sesuai ialah ...
+Gambar Senin memperlihatkan pajangan tiga bintang. Hari ini pajangan mungkin telah berubah. Apa bukti yang dibutuhkan untuk mengetahui jumlah bintang hari ini?
 
-A. lihat foto lama tanpa memeriksa waktunya
-B. amati pintu saat ini dengan cara yang aman
-C. hitung huruf pada kata pintu
-D. tanyakan warna favorit penjaga
+- **A.** Gambar hari Senin saja
+- **B.** Gambar atau hitungan pajangan hari ini
+- **C.** Warna kesukaan pembuat
+- **D.** Judul pajangan bulan lalu
 
-**Kunci: B.** Keadaan dapat berubah, sehingga waktu pengamatan penting. Foto lama dapat menjelaskan masa lalu, tetapi tidak selalu memastikan keadaan sekarang.
+**Kunci: B.** Keterangan lama berlaku pada waktunya. Keadaan hari ini membutuhkan pengamatan pada hari ini.
 
-## 21. Mudah
+## 21. Mudah — ID 58282
 
 Kalimat “Aku memilih cerita kelinci karena menurutku lucu” menyampaikan ...
 
-A. jumlah semua kelinci yang ada
-B. pilihan pribadi beserta alasannya
-C. fakta bahwa semua cerita lain tidak lucu
-D. perintah agar semua orang memilih sama
+- **A.** jumlah semua kelinci yang ada
+- **B.** pilihan pribadi beserta alasannya
+- **C.** fakta bahwa semua cerita lain tidak lucu
+- **D.** perintah agar semua orang memilih sama
 
 **Kunci: B.** Pembicara menerangkan pilihannya dan alasan rasa lucu. Itu tidak membuat semua orang harus setuju atau menjadi bukti seluruh cerita lain dinilai sama.
 
-## 22. Mudah
+## 22. Mudah — ID 58284
 
-Di kebun, guru mencatat ada enam pot. Kalimat “Semua pot itu paling indah” menambahkan ...
+Guru menghitung enam pot dalam gambar taman. Sita juga menulis bahwa gambar itu paling indah. Apa yang didukung hasil hitung guru?
 
-A. waktu penanaman yang sudah dicatat
-B. tinggi setiap tanaman dalam sentimeter
-C. penilaian yang tidak dibuktikan oleh hitungan enam pot
-D. jumlah pot baru menjadi tujuh
+- **A.** Gambar paling indah menurut semua orang
+- **B.** Warna yang paling menarik
+- **C.** Jumlah enam pot
+- **D.** Alasan Sita memilih gambar
 
-**Kunci: C.** Hitungan memberi informasi jumlah, bukan ukuran keindahan. Satu pengamatan tidak menjawab semua jenis penilaian tentang benda yang sama.
+**Kunci: C.** Hasil hitung mendukung jumlah. Penilaian indah memiliki dasar yang berbeda.
 
-## 23. Mudah
+## 23. Mudah — ID 58286
 
 Mana pertanyaan yang dapat dijawab lewat pengukuran panjang?
 
-A. Warna apa yang paling kamu senangi?
-B. Pita mana yang lebih panjang?
-C. Lagu mana paling merdu menurutmu?
-D. Cerita mana paling menghibur?
+- **A.** Warna apa yang paling kamu senangi?
+- **B.** Pita mana yang lebih panjang?
+- **C.** Lagu mana paling merdu menurutmu?
+- **D.** Cerita mana paling menghibur?
 
 **Kunci: B.** Panjang memiliki cara ukur yang relevan. Merdu, menghibur, dan paling disenangi pada kalimat lain merupakan penilaian pribadi tanpa ukuran panjang.
 
-## 24. Mudah
+## 24. Mudah — ID 58288
 
 Hasil hitung menunjukkan 2+3=5. Orang lain lebih menyukai angka 4. Apa hubungan kesukaan itu dengan hasil hitungan?
 
-A. angka yang disukai selalu menjadi jawaban benar
-B. hitungan menjadi tidak dapat diperiksa
-C. setiap orang boleh mengubah jumlah benda sesuka hati tanpa mencatat
-D. kesukaan pada 4 tidak mengubah hasil 2+3
+- **A.** angka yang disukai selalu menjadi jawaban benar
+- **B.** hitungan menjadi tidak dapat diperiksa
+- **C.** setiap orang boleh mengubah jumlah benda sesuka hati tanpa mencatat
+- **D.** kesukaan pada 4 tidak mengubah hasil 2+3
 
 **Kunci: D.** Hitungan diperiksa dari aturan dan benda atau lambang yang sesuai. Kesukaan pada suatu angka berbeda dari kebenaran hasil penjumlahan tersebut.
 
-## 25. Mudah
+## 25. Mudah — ID 58290
 
-Sebuah kartu bertuliskan “Ada dua payung” tetapi gambarnya jelas memperlihatkan tiga. Yang perlu diperiksa ialah ...
 
-A. siapa yang paling keras membaca
-B. apakah judulnya cukup lucu
-C. kecocokan tulisan jumlah dengan gambar
-D. apakah payung itu paling disukai semua orang
 
-**Kunci: C.** Tulisan memuat klaim yang dapat dibandingkan dengan bukti visual. Bila benar terlihat tiga pada konteks itu, tulisan dua tidak cocok dan perlu dibetulkan.
+![Kartu pengamatan atau pilihan](gambar/revisi-logika2-fakta-025-v2.png)
 
-## 26. Mudah
+ Label pada gambar menyebut dua payung. Bagian tulisan mana perlu diperbaiki agar sesuai gambar?
 
-Sari belum melihat isi tas, lalu bertanya “Apakah ada buku di dalamnya?” Sikap sesuai informasi ialah ...
+- **A.** Nama benda menjadi tas
+- **B.** Warna semua payung menjadi merah
+- **C.** Jumlah payung menjadi tiga
+- **D.** Judul gambar menjadi dua hujan
 
-A. anggap belum melihat berarti tas pasti kosong
-B. anggap pertanyaan membuktikan buku pasti ada
-C. sebut semua jawaban pasti benar bersama
-D. cari bukti dengan izin yang sesuai sebelum memastikan jawabannya
+**Kunci: C.** Yang tidak cocok adalah jumlah; tiga payung tampak pada gambar.
 
-**Kunci: D.** Pertanyaan menunjukkan hal yang belum diketahui. Memeriksa isi perlu cara dan izin yang sesuai; jangan mengarang kepastian dari belum adanya pengamatan.
+## 26. Mudah — ID 58292
 
-## 27. Mudah
+Rani ingin mengetahui apakah temannya menyukai gambar yang ia buat. Bagaimana mengetahui pilihan itu dengan menghormati temannya?
 
-Guru menuliskan waktu pengamatan di samping jumlah kupu-kupu. Apa manfaat waktunya?
+- **A.** Tebak dari warna tas temannya.
+- **B.** Anggap sama dengan pilihan Rani.
+- **C.** Salin pilihan teman lain.
+- **D.** Tanya temannya secara sopan dan terima jawabannya.
 
-A. pembaca tahu kapan jumlah itu diamati
-B. semua pendapat menjadi hitungan
-C. jumlah pasti tetap selamanya
-D. kupu-kupu tak mungkin berpindah
+**Kunci: D.** Selera seseorang dapat diketahui dari jawaban orang tersebut. Tidak perlu menebak dari benda atau pilihan orang lain.
 
-**Kunci: A.** Kupu-kupu dapat datang atau pergi. Keterangan waktu membatasi fakta pengamatan, sehingga pembaca tidak menganggap jumlah masa lalu berlaku terus.
+## 27. Mudah — ID 58294
 
-## 28. Mudah
+Di buku ilustrasi, jumlah motif kupu-kupu tercatat lima pada Senin. Rani menambahkan keterangan tanggal. Apa manfaatnya?
 
-Kalimat “Menurutku ada empat kursi” memuat klaim jumlah. Agar tahu tepat atau keliru, kita ...
+- **A.** Pembaca tahu kapan jumlah itu dicatat.
+- **B.** Pembaca tahu warna favorit Rani.
+- **C.** Jumlah lima berlaku untuk setiap halaman.
+- **D.** Pembaca tahu judul semua ilustrasi.
 
-A. dapat menghitung kursi yang dimaksud
-B. tidak boleh memeriksa karena ada kata menurutku
-C. harus menganggap semua hitungan selera
-D. cukup menilai kata menurutku
+**Kunci: A.** Waktu pencatatan menjelaskan konteks informasi, sehingga hasil lama tidak disamakan dengan semua keadaan.
 
-**Kunci: A.** Isi jumlah tetap dapat diperiksa meski diawali menurutku. Kata pembuka bukan satu-satunya patokan; lihat jenis keterangan dan bukti yang sesuai.
+## 28. Mudah — ID 58296
 
-## 29. Mudah
+Bimo berkata, “Menurutku gambar ini memuat empat segitiga.” Bagaimana memeriksa bagian kalimat yang menyebut empat?
 
-Tiga teman sepakat es jeruk paling enak bagi mereka. Apakah itu memastikan semua orang di sekolah memilih sama?
+- **A.** Hitung segitiga pada gambar.
+- **B.** Tanya warna yang ia sukai.
+- **C.** Ukur lebar kertas saja.
+- **D.** Hitung kata menurutku.
 
-A. Ya, tiga pendapat selalu mewakili semua
-B. Tidak, berarti tiga teman pasti tidak jujur
-C. Ya, kesepakatan membuat selera semua orang berubah
-D. Tidak, pilihan orang lain belum ditanyakan
+**Kunci: A.** Jumlah tetap merupakan klaim yang bisa diuji, walaupun kalimat dimulai dengan menurutku.
 
-**Kunci: D.** Kesepakatan menunjukkan pilihan tiga orang itu menurut keterangan. Orang lain masih dapat berbeda; jangan memperluas laporan melampaui yang ditanya.
+## 29. Mudah — ID 58298
 
-## 30. Mudah
+Tiga teman memilih gambar bunga sebagai favorit. Apakah dapat disimpulkan seluruh siswa memilih bunga?
 
-Apa yang membedakan “Bunga itu merah” dan “Bunga itu paling cantik menurutku”?
+- **A.** Ya, tiga suara berarti semua siswa sama.
+- **B.** Ya, jika gambar bunganya paling cerah.
+- **C.** Tidak, semua siswa lain pasti memilih awan.
+- **D.** Belum, pilihan siswa lainnya belum diketahui.
 
-A. keduanya selalu pertanyaan
-B. jumlah bunga otomatis diketahui dari kedua kalimat
-C. warna dapat diperiksa pada benda yang dimaksud; paling cantik menyatakan penilaian pribadi
-D. paling cantik selalu dapat dibuktikan hanya dengan menghitung kelopak
+**Kunci: D.** Tiga jawaban menjelaskan pilihan tiga orang. Belum ada bukti tentang pilihan orang lain.
 
-**Kunci: C.** Jenis informasi berbeda memerlukan cara penilaian berbeda. Warna dapat dibandingkan dengan pengamatan yang memadai, sedangkan penilaian kecantikan pada kalimat itu mengungkap selera.
+## 30. Mudah — ID 58300
 
-## 31. Sedang
+Pada sebuah buku ada kalimat “Bunga digambar merah” dan “Bunga merah paling cantik bagiku”. Apa perbedaannya?
+
+- **A.** Keduanya pertanyaan tentang warna.
+- **B.** Keduanya membuktikan kesukaan semua pembaca.
+- **C.** Warna dapat diperiksa pada gambar; cantik bagiku adalah penilaian pribadi.
+- **D.** Warna adalah selera, sedangkan cantik selalu dapat dihitung.
+
+**Kunci: C.** Warna yang tergambar adalah klaim pengamatan. Cantik bagiku menunjukkan penilaian penutur.
+
+## 31. Sedang — ID 58302
 
 Catatan pengamatan menyebut taman memiliki empat bangku. Lia menulis “Ada empat bangku dan semuanya paling nyaman”. Bagian mana yang sudah didukung catatan itu?
 
-A. jumlah empat bangku
-B. penilaian semuanya paling nyaman
-C. kesukaan seluruh pengunjung
-D. tinggi setiap bangku
+- **A.** jumlah empat bangku
+- **B.** penilaian semuanya paling nyaman
+- **C.** kesukaan seluruh pengunjung
+- **D.** tinggi setiap bangku
 
 **Kunci: A.** Satu kalimat dapat mencampur informasi faktual dan penilaian. Catatan jumlah mendukung empat, tetapi belum membuktikan kenyamanan untuk semua orang atau ukuran tinggi.
 
-## 32. Sedang
+## 32. Sedang — ID 58304
 
 Beni berkata ia suka menggambar. Guru mencatat “Beni menyatakan suka menggambar” sesuai ucapan itu. Catatan guru tersebut ...
 
-A. selalu salah karena memuat kata suka
-B. membuktikan semua gambar Beni paling bagus
-C. dapat menjadi fakta tentang pernyataan Beni, tanpa membuktikan menggambar disukai semua orang
-D. membuat semua orang wajib suka menggambar
+- **A.** selalu salah karena memuat kata suka
+- **B.** membuktikan semua gambar Beni paling bagus
+- **C.** dapat menjadi fakta tentang pernyataan Beni, tanpa membuktikan menggambar disukai semua orang
+- **D.** membuat semua orang wajib suka menggambar
 
 **Kunci: C.** Laporan siapa menyatakan apa dapat diperiksa terhadap ucapannya. Isi kesukaan Beni tetap pilihan pribadi, bukan penilaian universal kegiatan menggambar.
 
-## 33. Sedang
+## 33. Sedang — ID 58306
 
 Dua kalimat tertulis: “Pita P panjangnya 8 sentimeter” dan “Pita P paling cocok untuk semua hiasan”. Mengapa bukti ukuran belum cukup untuk kalimat kedua?
 
-A. karena semua pita panjang pasti sama guna
-B. kecocokan semua hiasan memerlukan tujuan dan patokan lain, bukan panjang saja
-C. karena angka 8 tidak dapat diperiksa
-D. karena penggaris menentukan selera setiap orang
+- **A.** karena semua pita panjang pasti sama guna
+- **B.** kecocokan semua hiasan memerlukan tujuan dan patokan lain, bukan panjang saja
+- **C.** karena angka 8 tidak dapat diperiksa
+- **D.** karena penggaris menentukan selera setiap orang
 
 **Kunci: B.** Panjang yang terukur tidak otomatis membuktikan kecocokan untuk setiap tujuan. Periksa syarat hiasan dan apa arti cocok sebelum memperluas kesimpulan.
 
-## 34. Sedang
+## 34. Sedang — ID 58308
 
-Pukul delapan ada dua burung di pagar. Pukul sembilan ada lima. Dua catatan itu ...
+Lembar katalog awal memuat dua gambar awan, katalog setelah direvisi memuat lima. Apakah dua catatan itu harus bertentangan?
 
-A. membuktikan semua burung selalu lima
-B. dapat sama-sama benar pada waktu berbeda
-C. pasti saling bertentangan tanpa melihat waktu
-D. membuat pengamatan pertama menjadi selera
+- **A.** Ya; katalog selalu mempunyai jumlah yang tetap.
+- **B.** Tidak; masing-masing dapat benar pada versi yang berbeda.
+- **C.** Tidak; kedua versi harus berisi lima gambar.
+- **D.** Ya; versi awal otomatis berisi lima gambar.
 
-**Kunci: B.** Jumlah dapat berubah. Waktu merupakan bagian konteks fakta, sehingga catatan berbeda tidak otomatis menunjukkan salah satu berbohong atau pendapat pribadi.
+**Kunci: B.** Jumlah berubah karena versi diperbarui. Keterangan masing-masing berlaku pada versinya.
 
-## 35. Sedang
+## 35. Sedang — ID 58310
 
 
 
-![Ilustrasi soal](gambar/01-pilihan-buah.png)
+![Kartu pengamatan atau pilihan](gambar/01-pilihan-buah.png)
 
- Sembilan anak rekaan masing-masing memilih satu buah. Apel 4 suara, mangga 3, pisang 2. Fakta yang didukung ialah ...
+ Dari sembilan pilihan buah yang tercatat, pernyataan mana sesuai gambar?
 
-A. pisang tidak disukai siapa pun
-B. mangga dipilih lebih banyak daripada apel
-C. semua orang menganggap apel paling enak
-D. apel mendapat suara terbanyak dari sembilan pilihan itu
+- **A.** Pisang memperoleh tiga suara.
+- **B.** Mangga lebih banyak dipilih daripada apel.
+- **C.** Apel memperoleh semua suara.
+- **D.** Apel memperoleh suara terbanyak dibanding tiap jenis lain.
 
-**Kunci: D.** Empat lebih besar dari tiga dan dua pada catatan ini. Terbanyak dalam pilihan yang dicatat berbeda dari paling enak bagi setiap orang di luar atau di dalam kelompok.
+**Kunci: D.** Apel 4, mangga 3, pisang 2. Apel terbanyak di antara ketiga jenis, tetapi bukan semua suara.
 
-## 36. Sedang
+## 36. Sedang — ID 58312
 
-Raka ingin memeriksa kalimat “Kotak biru lebih berat daripada merah”. Teman mengusulkan menanyakan warna favorit. Mengapa usul itu belum sesuai?
+Rani ingin mengetahui apakah kartu P lebih panjang daripada Q. Teman hanya memberitahukan warna yang ia sukai. Informasi tambahan apa yang diperlukan?
 
-A. karena setiap kotak biru selalu berat
-B. karena warna favorit tidak boleh ditanyakan untuk tujuan apa pun
-C. kesukaan warna tidak mengukur berat kedua kotak
-D. karena kotak merah pasti kosong
+- **A.** Nama pembuat kedua kartu
+- **B.** Warna favorit teman lain
+- **C.** Panjang kedua kartu dalam satuan yang sama
+- **D.** Judul buku tempat kartu disimpan
 
-**Kunci: C.** Jenis bukti perlu sesuai klaim. Bandingkan berat dengan cara yang tepat; pilihan warna pribadi tidak menjawab perbandingan berat pada benda yang dimaksud.
+**Kunci: C.** Perbandingan panjang memerlukan ukuran yang dapat dibandingkan. Selera warna tidak menjawabnya.
 
-## 37. Sedang
+## 37. Sedang — ID 58314
 
 Di kelas ada sepuluh murid. Tiga yang ditanya menyukai cerita hewan, tujuh belum ditanya. Laporan paling sesuai ialah ...
 
-A. tiga murid yang ditanya menyukai cerita hewan; tujuh belum diketahui pilihannya
-B. tujuh sisanya pasti tidak suka cerita hewan
-C. semua sepuluh pasti suka cerita hewan
-D. tepat tiga dari seluruh kelas menyukainya sudah pasti
+- **A.** tiga murid yang ditanya menyukai cerita hewan; tujuh belum diketahui pilihannya
+- **B.** tujuh sisanya pasti tidak suka cerita hewan
+- **C.** semua sepuluh pasti suka cerita hewan
+- **D.** tepat tiga dari seluruh kelas menyukainya sudah pasti
 
 **Kunci: A.** Laporan harus membedakan pilihan yang sudah diketahui dari yang belum. Tiga jawaban mendukung tiga orang itu, bukan otomatis seluruh sepuluh atau tepat tiga saja.
 
-## 38. Sedang
+## 38. Sedang — ID 58316
 
-Kalimat “Menurutku 2+2=5” diuji dengan dua kancing ditambah dua kancing. Hasilnya empat. Bagaimana menilai kalimat itu?
 
-A. menjadi pertanyaan karena berbeda dari hasil
-B. klaim hitungannya keliru, walau diawali menurutku
-C. selalu benar sebagai fakta karena ada angka
-D. tidak bisa diperiksa karena ada menurutku
 
-**Kunci: B.** Isi penjumlahan dapat diperiksa. Kata menurutku tidak mengubah klaim yang salah menjadi selera rasa pribadi atau memberi kebebasan mengganti hasil tanpa aturan.
+![Kartu pengamatan atau pilihan](gambar/revisi-logika2-fakta-038.png)
 
-## 39. Sedang
+ Pada gambar kartu bentuk, Edo berkata “Menurutku persegi lebih banyak daripada segitiga.” Apa hasil pemeriksaan?
 
-Papan bertuliskan “Toko buka pukul delapan”. Hari ini guru mencatat toko benar-benar dibuka pukul sembilan. Dua informasi perlu dibedakan sebagai ...
+- **A.** Benar; persegi ada tiga dan segitiga ada dua.
+- **B.** Keliru; persegi ada dua dan segitiga ada tiga.
+- **C.** Benar; persegi dan segitiga sama banyak.
+- **D.** Tidak bisa diuji sebab itu merupakan pilihan bentuk favorit.
 
-A. dua jumlah pintu yang pasti sama
-B. dua kesukaan warna pemilik
-C. waktu yang tertulis pada papan dan waktu kejadian yang diamati
-D. bukti bahwa tak ada waktu yang bisa diperiksa
+**Kunci: B.** Klaim jumlah dapat diuji dengan menghitung. Dua persegi kurang dari tiga segitiga.
 
-**Kunci: C.** Jadwal tertulis dapat berbeda dari kejadian hari tertentu. Catat keduanya dengan jelas, tanpa menganggap tulisan jadwal selalu membuktikan waktu mulai aktual.
+## 39. Sedang — ID 58318
 
-## 40. Sedang
+Jadwal pameran kelas mencatat waktu pembacaan cerita 08.00. Lembar kejadian mencatat pembacaan dimulai 09.00. Apa yang dapat dinyatakan?
+
+- **A.** Kedua lembar membuktikan kegiatan dimulai 08.00.
+- **B.** Lembar kejadian mencatat pukul 08.00.
+- **C.** Rencana berbeda dari waktu kejadian yang dicatat.
+- **D.** Jadwal membuktikan bahwa 09.00 tidak pernah terjadi.
+
+**Kunci: C.** Jadwal merupakan rencana, sementara catatan kejadian memberi waktu yang dicatat sebagai pelaksanaan.
+
+## 40. Sedang — ID 58320
 
 Sita berkata “Permainan ini paling seru karena melibatkan tebak gambar”. Yang merupakan alasan bagi pendapatnya ialah ...
 
-A. tidak ada permainan lain yang seru
-B. semua orang harus paling menyukainya
-C. jumlah seluruh peserta pasti diketahui
-D. permainan melibatkan tebak gambar
+- **A.** tidak ada permainan lain yang seru
+- **B.** semua orang harus paling menyukainya
+- **C.** jumlah seluruh peserta pasti diketahui
+- **D.** permainan melibatkan tebak gambar
 
 **Kunci: D.** Kata karena menghubungkan penilaian dengan alasan yang disebut. Alasan membantu memahami pilihan Sita, tetapi tidak otomatis membuktikan selera universal.
 
-## 41. Sedang
+## 41. Sedang — ID 58322
 
 Di kotak ada tiga bola merah dan satu biru. Mana keterangan campuran fakta serta penilaian pribadi?
 
-A. Ada tiga bola merah.
-B. Ada satu bola biru.
-C. Ada empat bola, dan menurutku biru paling cantik.
-D. Berapa bola yang ada di kotak?
+- **A.** Ada tiga bola merah.
+- **B.** Ada satu bola biru.
+- **C.** Ada empat bola, dan menurutku biru paling cantik.
+- **D.** Berapa bola yang ada di kotak?
 
 **Kunci: C.** Empat adalah jumlah yang dapat dihitung dari tiga ditambah satu. Paling cantik menyatakan penilaian pembicara; satu kalimat dapat memuat kedua jenis informasi.
 
-## 42. Sedang
+## 42. Sedang — ID 58324
 
-Seseorang bertanya “Mengapa semua anak memilih buku itu?” Padahal baru satu anak diketahui memilihnya. Bagian pertanyaan yang perlu diperiksa dahulu ialah ...
+Seorang anak bertanya, “Mengapa semua peserta memilih buku A?” Laporan hanya menyebut dua pemilih buku A dari sembilan peserta. Apa yang perlu dipastikan sebelum menjawab mengapa?
 
-A. apakah semua pertanyaan pasti salah
-B. apakah kata mengapa selalu dilarang
-C. anggapan bahwa semua anak memilih buku itu
-D. jumlah huruf judul buku saja
+- **A.** Apakah buku A memiliki sembilan halaman.
+- **B.** Apakah semua anak menyukai sampul A.
+- **C.** Apakah semua peserta memang memilih A.
+- **D.** Apakah pertanyaan itu ditulis dalam buku A.
 
-**Kunci: C.** Pertanyaan dapat membawa anggapan yang belum didukung. Pastikan siapa yang benar-benar memilih sebelum menjelaskan sebab pilihan semua orang yang belum terbukti terjadi.
+**Kunci: C.** Pertanyaan mengandung anggapan bahwa semua memilih A. Data dua peserta belum mendukung anggapan tersebut.
 
-## 43. Sedang
+## 43. Sedang — ID 58326
 
 Dua laporan tentang baki yang sama pada saat sama: P “ada lima biji”, Q “ada tujuh biji”. Jika hanya satu jumlah tepat yang diminta, keduanya ...
 
-A. pasti sama-sama benar karena beda orang
-B. membuktikan baki tidak ada
-C. tidak dapat sama-sama benar untuk jumlah itu
-D. pasti merupakan selera yang tak dapat diperiksa
+- **A.** pasti sama-sama benar karena beda orang
+- **B.** membuktikan baki tidak ada
+- **C.** tidak dapat sama-sama benar untuk jumlah itu
+- **D.** pasti merupakan selera yang tak dapat diperiksa
 
 **Kunci: C.** Benda dan waktu sama dengan satu jumlah pasti membuat lima dan tujuh tidak mungkin keduanya tepat. Namun tanpa hitungan, bisa satu benar atau keduanya keliru; belum diketahui mana.
 
-## 44. Sedang
+## 44. Sedang — ID 58328
 
 Guru ingin mengetahui buku yang paling sering dipinjam bulan ini. Sumber yang paling langsung ialah ...
 
-A. jumlah gambar pada satu halaman
-B. kesukaan satu teman yang belum dibandingkan
-C. catatan peminjaman pada bulan yang dimaksud
-D. warna sampul yang paling terang
+- **A.** jumlah gambar pada satu halaman
+- **B.** kesukaan satu teman yang belum dibandingkan
+- **C.** catatan peminjaman pada bulan yang dimaksud
+- **D.** warna sampul yang paling terang
 
 **Kunci: C.** Sering dipinjam dinilai lewat jumlah peminjaman sesuai waktu. Hal itu berbeda dari pilihan pribadi atau ciri tampilan buku.
 
-## 45. Sedang
+## 45. Sedang — ID 58330
 
-“Roti ini berbentuk bulat dan paling lezat di toko.” Cara pemeriksaan yang sesuai ialah ...
+Pada gambar ada roti berbentuk bulat. Rina menulis “Rotinya bulat dan paling lezat bagiku.” Bagian mana dapat diperiksa melalui gambar saja?
 
-A. periksa bentuknya, lalu bedakan klaim rasa yang berupa penilaian tanpa patokan bersama
-B. hitung sisi agar rasa semua orang pasti sama
-C. hapus bentuk karena ada kata lezat
-D. anggap dua bagian pasti sama jenis informasi
+- **A.** Bentuk bulat
+- **B.** Rasa paling lezat
+- **C.** Kesukaan Rina
+- **D.** Alasan Rina memilih roti
 
-**Kunci: A.** Bentuk dapat diamati, sedangkan paling lezat tanpa kriteria terukur menyampaikan penilaian rasa. Jangan menerima seluruh kalimat sebagai fakta hanya karena satu bagian dapat dilihat.
+**Kunci: A.** Bentuk dapat diamati. Gambar tidak menunjukkan rasa atau pilihan pribadi tanpa keterangan tambahan.
 
-## 46. Sedang
+## 46. Sedang — ID 58332
 
-Laporan menyebut “Ina memilih biru”, padahal catatan pilihan Ina merah. Bagian itu perlu dibetulkan karena ...
+Lembar pilihan menyebut Ina memilih merah. Ringkasan menulis Ina memilih biru. Apa perbaikan yang sesuai jika lembar pilihan itu benar?
 
-A. pendapat tidak pernah boleh dilaporkan
-B. semua pilihan warna harus selalu biru
-C. laporan pilihannya tidak sesuai catatan, walau pilihan warna sendiri bersifat pribadi
-D. warna merah tidak dapat menjadi kesukaan
+- **A.** Ubah pilihan Ina menjadi biru.
+- **B.** Tulis semua peserta memilih merah.
+- **C.** Tulis bahwa Ina memilih merah.
+- **D.** Hapus semua keterangan pilihan.
 
-**Kunci: C.** Pilihan pribadi dapat dicatat dengan benar atau keliru. Menghormati selera tidak berarti laporan tentang pilihan orang bebas bertentangan dengan catatan yang benar.
+**Kunci: C.** Laporan harus cocok dengan sumber, walaupun isi pilihan bersifat pribadi.
 
-## 47. Sedang
+## 47. Sedang — ID 58334
 
-Dua anak menilai poster berbeda. Guru ingin membandingkan hanya jumlah salah ejaan, bukan selera gambar. Pertanyaan yang sesuai ialah ...
+Guru ingin memilih poster dengan ejaan paling sedikit salah, bukan berdasarkan gambar favorit. Pertanyaan yang membantu adalah ...
 
-A. Cerita apa paling seru di dunia?
-B. Poster mana mempunyai lebih sedikit salah ejaan setelah diperiksa?
-C. Warna apa yang paling disukai pembuat?
-D. Poster mana paling cantik menurut semua orang?
+- **A.** Poster mana paling indah menurut Rani?
+- **B.** Berapa kesalahan ejaan pada tiap poster?
+- **C.** Warna mana paling sering digunakan?
+- **D.** Berapa bentuk berbeda pada setiap poster?
 
-**Kunci: B.** Kriteria salah ejaan membuat perbandingan lebih khusus dan dapat diperiksa. Paling cantik atau paling seru tanpa patokan bukan hitungan kesalahan yang diminta.
+**Kunci: B.** Jumlah kesalahan ejaan sesuai patokan yang diminta. Warna, bentuk dan selera tidak menjawabnya.
 
-## 48. Sedang
+## 48. Sedang — ID 58336
 
-Foto diambil hari Senin menunjukkan tiga pot. Hari Selasa satu pot dipindah keluar; tidak ada perubahan lain. Jumlah pada tempat semula Selasa ialah ...
+Pada gambar pertama ada tiga bintang. Ilustrator menghapus satu bintang, tanpa perubahan lain. Bagaimana laporan yang tepat?
 
-A. 2, tanpa membuat foto Senin menjadi salah
-B. tidak dapat dihitung walau perubahan lengkap diberikan
-C. 3, karena foto selalu menentukan semua hari
-D. 4, karena kata pindah menambah pot
+- **A.** Gambar pertama tiga bintang; gambar baru dua.
+- **B.** Kedua gambar memuat dua bintang.
+- **C.** Gambar baru empat bintang.
+- **D.** Gambar pertama dua, gambar baru tiga.
 
-**Kunci: A.** Tiga dikurangi satu menjadi dua pada tempat semula. Foto benar untuk saat Senin, sedangkan perubahan yang diketahui menjelaskan keadaan Selasa. Jaga waktu dan lokasi pada keterangan.
+**Kunci: A.** Tiga dikurangi satu menjadi dua. Keterangan versi pertama tetap benar.
 
-## 49. Sedang
+## 49. Sedang — ID 58338
 
-Seorang anak berkata taman “lebih baik” karena punya banyak kursi. Anak lain lebih membutuhkan tempat berlari. Mengapa mereka bisa menilai berbeda?
+Dita memilih buku karena banyak gambar, Rani karena hurufnya besar. Buku A lebih banyak gambar, buku B hurufnya lebih besar. Mengapa pilihan mereka berbeda?
 
-A. jumlah kursi harus berubah setiap kali orang bicara
-B. kata lebih baik selalu berarti lebih banyak kursi
-C. salah satu pasti tidak pernah melihat taman
-D. tujuan dan patokan yang mereka utamakan berbeda
+- **A.** Ukuran huruf kedua buku pasti sama.
+- **B.** Buku A harus memiliki huruf terbesar.
+- **C.** Jumlah gambar menentukan selera keduanya.
+- **D.** Kriteria yang mereka utamakan berbeda.
 
-**Kunci: D.** Penilaian dapat dipengaruhi kebutuhan dan kriteria. Jelaskan patokannya agar alasan dapat dibahas; jumlah kursi yang sama tidak mewajibkan pilihan tempat sama.
+**Kunci: D.** Keduanya menggunakan patokan yang berbeda, sehingga keunggulan sebuah buku bergantung pada tujuan.
 
-## 50. Sedang
+## 50. Sedang — ID 58340
 
-Tiga teman mengulang berita bahwa kelas memiliki akuarium. Belum ada yang melihat atau memeriksa sumbernya. Pengulangan itu ...
+Tiga teman menyalin tulisan pada satu kartu bahwa gambar memiliki enam bintang. Mereka belum melihat gambarnya. Apa yang diketahui?
 
-A. pasti membuat akuarium muncul
-B. membuktikan berita selalu salah
-C. belum menggantikan bukti tentang keberadaan akuarium
-D. sama dengan tiga pengamatan langsung yang terpisah
+- **A.** Ada tiga penghitungan langsung yang independen.
+- **B.** Gambar pasti hanya memuat tiga bintang.
+- **C.** Ketiganya mengulang isi sumber yang sama; jumlah bintang belum diperiksa.
+- **D.** Klaim enam bintang pasti keliru.
 
-**Kunci: C.** Jumlah orang yang mengulang belum menunjukkan sumber bukti. Berita dapat diperiksa melalui pengamatan atau sumber relevan, tanpa langsung dianggap benar maupun salah.
+**Kunci: C.** Pengulangan satu tulisan belum menjadi beberapa pengamatan terpisah.
 
-## 51. Sedang
+## 51. Sedang — ID 58342
 
-Kalimat “Besok ada tiga bunga mekar” belum dapat diperiksa sekarang karena waktunya belum tiba. Cara menilainya ialah ...
+Pada buku cerita, Rina menulis “Besok aku akan menyelesaikan dua gambar.” Hari esok belum tiba. Kalimat itu termasuk ...
 
-A. sebut fakta benar yang sudah diamati sekarang
-B. catat sebagai perkiraan tentang kejadian yang nanti dapat diperiksa
-C. anggap semua perkiraan pasti keliru
-D. anggap pasti selera seperti rasa makanan
+- **A.** Hasil yang sudah dibuktikan
+- **B.** Rencana yang hasilnya baru dapat diperiksa nanti
+- **C.** Selera tentang warna
+- **D.** Pertanyaan jumlah yang sudah dijawab
 
-**Kunci: B.** Perkiraan faktual dapat diuji sesudah waktu yang dimaksud. Belum ada hasil sekarang tidak sama dengan pasti benar, pasti salah, atau selera pribadi.
+**Kunci: B.** Rani menyatakan rencana, bukan laporan tindakan yang telah terjadi. Hasil dapat diperiksa pada waktu yang sesuai.
 
-## 52. Sedang
+## 52. Sedang — ID 58344
 
 Dua pendapat tentang lagu berbeda, tetapi catatan waktu menyatakan lagu yang sama berdurasi dua menit. Yang dapat tetap sama meski selera berbeda ialah ...
 
-A. pilihan pribadi seluruh pendengar
-B. alasan kesukaan setiap orang
-C. durasi lagu menurut pengukuran yang sesuai
-D. penilaian bahwa semua orang harus suka
+- **A.** pilihan pribadi seluruh pendengar
+- **B.** alasan kesukaan setiap orang
+- **C.** durasi lagu menurut pengukuran yang sesuai
+- **D.** penilaian bahwa semua orang harus suka
 
 **Kunci: C.** Satu objek dapat memiliki ciri terukur yang sama sambil dinilai berbeda oleh pendengar. Bedakan waktu lagu dari rasa suka atau alasan pribadi.
 
-## 53. Sedang
+## 53. Sedang — ID 58346
 
 Guru meminta pertanyaan yang dapat dijawab dari gambar dua apel dan satu mangga. Pertanyaan yang sesuai bukti gambar ialah ...
 
-A. Berapa buah yang tampak?
-B. Apakah semua murid suka mangga?
-C. Kapan semua buah itu akan habis dimakan?
-D. Siapa yang paling menyukai rasanya?
+- **A.** Berapa buah yang tampak?
+- **B.** Apakah semua murid suka mangga?
+- **C.** Kapan semua buah itu akan habis dimakan?
+- **D.** Siapa yang paling menyukai rasanya?
 
 **Kunci: A.** Jumlah benda yang tampak dapat dihitung. Gambar saja tidak menjelaskan kesukaan, waktu habis, atau jawaban seluruh murid tanpa informasi tambahan.
 
-## 54. Sedang
+## 54. Sedang — ID 58348
 
-Kalimat “Semua empat kotak berwarna biru” diperiksa. Tiga biru, satu merah. Apa yang terbantahkan?
 
-A. kata semua pada klaim itu
-B. bahwa kotak merah tampak merah
-C. kemungkinan memeriksa warna
-D. adanya tiga kotak biru
 
-**Kunci: A.** Satu contoh bukan biru cukup membuat klaim semua biru keliru. Tiga contoh biru tetap benar menurut pengamatan; jangan mengubah seluruh catatan hanya karena satu klaim terlalu luas.
+![Kartu pengamatan atau pilihan](gambar/revisi-logika2-fakta-054.png)
 
-## 55. Sedang
+ Tulisan berbunyi “Semua empat kotak merah”. Apa yang membantah tulisan itu?
+
+- **A.** Satu kotak berwarna biru.
+- **B.** Tiga kotak berwarna merah.
+- **C.** Ada empat kotak.
+- **D.** Semua kotak berbentuk persegi.
+
+**Kunci: A.** Satu kotak biru cukup membantah bahwa semuanya merah. Jumlah empat tetap benar.
+
+## 55. Sedang — ID 58350
 
 Dita menilai kebun indah. Guru bertanya alasan dan Dita menyebut warna bunga. Tanggapan yang menunjukkan pemahaman ialah ...
 
-A. aku memahami alasan Dita, meski seleraku boleh berbeda
-B. pendapat yang punya alasan selalu sama dengan hitungan
-C. warna bunga membuktikan tidak ada penilaian pribadi
-D. alasan Dita membuat semua orang wajib setuju
+- **A.** aku memahami alasan Dita, meski seleraku boleh berbeda
+- **B.** pendapat yang punya alasan selalu sama dengan hitungan
+- **C.** warna bunga membuktikan tidak ada penilaian pribadi
+- **D.** alasan Dita membuat semua orang wajib setuju
 
 **Kunci: A.** Pendapat dapat didukung alasan yang dapat dibicarakan. Memahami alasan tidak sama dengan wajib mempunyai penilaian sama atau mengubah rasa indah menjadi satu angka objektif.
 
-## 56. Sedang
+## 56. Sedang — ID 58352
 
-Pita P dan Q masing-masing diukur 7 sentimeter. Fina lebih menyukai P. Pernyataan yang sesuai ialah ...
+Kedua pita terukur 7 cm. Fina lebih suka pita P. Laporan yang benar adalah ...
 
-A. karena Fina suka P maka P pasti lebih panjang
-B. kesukaan membuat ukuran Q bertambah
-C. panjang keduanya sama; Fina tetap boleh lebih menyukai P
-D. Q tidak dapat diukur karena kurang disukai
+- **A.** Pita P lebih panjang karena lebih disukai.
+- **B.** Pita Q lebih panjang 7 cm.
+- **C.** Pita P dan Q sama panjang; Fina memilih P.
+- **D.** Kedua pita menjadi berbeda panjang karena selera Fina.
 
-**Kunci: C.** Ukuran dan kesukaan adalah dua jenis informasi. Penilaian pribadi tidak mengubah hasil ukur yang sudah diberikan pada konteks itu.
+**Kunci: C.** Hasil ukur menunjukkan sama panjang, sedangkan pilihan Fina adalah selera.
 
-## 57. Sedang
+## 57. Sedang — ID 58354
 
 Dua pertanyaan diajukan tentang kue: “Ada berapa potong?” dan “Mana yang paling enak bagimu?” Mengapa cara menjawabnya dapat berbeda?
 
-A. yang kedua selalu harus sama untuk semua orang
-B. yang pertama tidak mungkin punya jawaban
-C. keduanya hanya dijawab dengan menghitung potongan
-D. yang pertama menghitung, yang kedua meminta penilaian rasa pribadi
+- **A.** yang kedua selalu harus sama untuk semua orang
+- **B.** yang pertama tidak mungkin punya jawaban
+- **C.** keduanya hanya dijawab dengan menghitung potongan
+- **D.** yang pertama menghitung, yang kedua meminta penilaian rasa pribadi
 
 **Kunci: D.** Pertanyaan menentukan jenis informasi yang dicari. Jumlah dapat dihitung, sementara penilaian rasa perlu jawaban orang yang dimaksud dan dapat berbeda.
 
-## 58. Sedang
+## 58. Sedang — ID 58356
 
 Catatan lomba menyebut P mendapat 5 suara, Q 3 suara. Aturan “pemenang ialah suara terbanyak” telah disepakati. Apa yang dapat dipastikan?
 
-A. Q tidak pernah mendapat suara
-B. pilihan pribadi tiga pemilih Q menjadi salah
-C. P menang menurut aturan itu, bukan otomatis paling disukai setiap orang
-D. semua pemilih pasti memilih P
+- **A.** Q tidak pernah mendapat suara
+- **B.** pilihan pribadi tiga pemilih Q menjadi salah
+- **C.** P menang menurut aturan itu, bukan otomatis paling disukai setiap orang
+- **D.** semua pemilih pasti memilih P
 
 **Kunci: C.** Lima lebih banyak dari tiga sehingga P menang sesuai kriteria yang jelas. Tiga suara Q tetap ada dan pilihan pribadi tidak berubah hanya karena hasil total.
 
-## 59. Sedang
+## 59. Sedang — ID 58358
 
-Seorang anak belum dapat melihat bagian belakang benda. Ia berkata “Bagian belakangnya pasti merah karena depan merah”. Apa batas buktinya?
+Pada gambar lipatan kartu hanya sisi depan berwarna merah yang tampak. Apakah warna sisi belakang dapat diketahui?
 
-A. warna depan belum memastikan warna belakang tanpa keterangan lain
-B. warna depan otomatis memberi semua jawaban
-C. bagian belakang tidak pernah dapat diperiksa
-D. semua benda pasti beda warna depan belakang
+- **A.** Belum; sisi belakang belum terlihat atau dijelaskan.
+- **B.** Ya, pasti merah.
+- **C.** Ya, pasti bukan merah.
+- **D.** Ya, pasti sama dengan warna latar.
 
-**Kunci: A.** Ada benda yang warnanya sama dan ada yang berbeda. Tanpa aturan atau pengamatan bagian belakang, kesimpulan pasti belum didukung. Cari bukti tambahan sesuai pertanyaan.
+**Kunci: A.** Sisi belakang mungkin sama atau berbeda warna. Perlu gambar atau keterangan lain.
 
-## 60. Sedang
+## 60. Sedang — ID 58360
 
-Sebuah tulisan memuat pertanyaan dan jawaban. “Apakah semua pot sudah disiram?” dijawab “Aku paling suka pot kuning.” Apa yang belum terjawab?
+Ibu guru bertanya, “Berapa gambar yang sudah selesai?” Rino menjawab, “Aku suka gambar biru.” Informasi apa yang belum diperoleh?
 
-A. kesukaan pembicara pada pot kuning
-B. keadaan penyiraman semua pot
-C. adanya sebuah jawaban tertulis
-D. warna yang disebut pembicara
+- **A.** Warna gambar yang disukai Rino
+- **B.** Jumlah gambar yang selesai
+- **C.** Siapa yang memberi jawaban
+- **D.** Apakah jawaban menyebut selera
 
-**Kunci: B.** Jawaban menyampaikan pilihan warna, bukan informasi penyiraman yang ditanya. Kalimat dapat benar tentang selera tetapi tidak relevan sebagai jawaban untuk pertanyaan lain.
+**Kunci: B.** Rino mengungkap pilihan warna, tetapi bukan jumlah yang ditanyakan.
 
-## 61. Sulit
+## 61. Sulit — ID 58362
 
-Catatan menunjukkan tiga pot merah dan satu biru. Rina menyukai biru. Kalimat mana memisahkan keterangan terperiksa dari penilaian Rina secara tepat?
 
-A. Karena Rina suka biru, semua pot sebenarnya biru.
-B. Ada satu biru, berarti biru paling cantik bagi semua orang.
-C. Ada empat pot; Rina lebih menyukai yang biru.
-D. Ada empat pot, jadi semua orang paling suka biru.
 
-**Kunci: C.** Jumlah empat berasal dari tiga tambah satu. Pilihan Rina adalah informasi tentang seleranya, bukan bukti bahwa setiap orang memilih sama atau bahwa semua pot berubah warna.
+![Kartu pengamatan atau pilihan](gambar/revisi-logika2-fakta-061.png)
 
-## 62. Sulit
+ Empat kalimat membahas kartu gambar. P: Ada dua bunga. Q: Bagiku bunga paling cantik. R: Berapa jumlah daun? S: Ada lima bunga. Manakah pasangan klaim jumlah benar dan klaim jumlah keliru?
+
+- **A.** Q benar, P keliru
+- **B.** S benar, R keliru
+- **C.** P benar, S keliru
+- **D.** R benar, Q keliru
+
+**Kunci: C.** Dua bunga terlihat, bukan lima. P benar dan S keliru; Q selera, R pertanyaan.
+
+## 62. Sulit — ID 58364
 
 Dalam baki hanya ada kancing merah dan biru. Totalnya lima, merah tiga. Tiga laporan: P “biru dua”, Q “merah lebih banyak”, R “biru tiga”. Laporan yang perlu dibetulkan ialah ...
 
-A. R saja
-B. P saja
-C. Q saja
-D. P dan Q
+- **A.** R saja
+- **B.** P saja
+- **C.** Q saja
+- **D.** P dan Q
 
 **Kunci: A.** Lima dikurangi tiga memberi dua biru. Merah tiga lebih banyak dari biru dua, sehingga P/Q sesuai. R menyebut tiga biru, bertentangan dengan jumlah lengkap yang diberikan. Ini klaim hitungan keliru, bukan selera warna.
 
-## 63. Sulit
+## 63. Sulit — ID 58366
 
-Pita P lebih panjang daripada Q, sedangkan Q lebih lebar daripada P. Anak bertanya “Mana pita yang lebih besar?” tanpa menjelaskan besar berarti apa. Apa yang masih perlu diperjelas?
+Pita P lebih panjang daripada Q, tetapi Q lebih lebar daripada P. Nino menyatakan P lebih besar. Informasi apa yang diperlukan agar klaimnya dapat dinilai?
 
-A. P pasti terbesar menurut semua ukuran
-B. patokan besar: panjang, lebar, atau ukuran lain yang dimaksud
-C. Q pasti terpanjang karena lebih lebar
-D. warna kesukaan seluruh kelas pasti sudah diketahui
+- **A.** Warna favorit Nino.
+- **B.** Apa yang dimaksud besar: panjang, lebar, atau ukuran lain.
+- **C.** Banyak pita yang disukai teman.
+- **D.** Nama pembuat pita.
 
-**Kunci: B.** Dua perbandingan menyatakan ciri berbeda. Agar satu jawaban lebih besar dapat diperiksa, sebut ukuran yang digunakan. Jangan menukar panjang dengan lebar atau menyimpulkan seluruh ukuran dari satu ciri.
+**Kunci: B.** Panjang dan lebar bisa memberi urutan berbeda. Kata besar belum menentukan ukuran yang dimaksud.
 
-## 64. Sulit
+## 64. Sulit — ID 58368
 
 Tujuh anak masing-masing memilih A atau B. Lima suara sudah dicatat: A 3, B 2. Dua suara belum diketahui. Keadaan yang menunjukkan A belum pasti menjadi pemenang suara terbanyak ialah ...
 
-A. dua suara tersisa keduanya B, sehingga B 4 dan A 3
-B. dua suara tersisa keduanya A, sehingga A 5 dan B 2
-C. satu suara A satu B, sehingga A 4 dan B 3
-D. dua suara tak dihitung tetapi dianggap selalu mengikuti A
+- **A.** dua suara tersisa keduanya B, sehingga B 4 dan A 3
+- **B.** dua suara tersisa keduanya A, sehingga A 5 dan B 2
+- **C.** satu suara A satu B, sehingga A 4 dan B 3
+- **D.** dua suara tak dihitung tetapi dianggap selalu mengikuti A
 
 **Kunci: A.** Dua untuk B membuat B menjadi empat dan melampaui A tiga. Dua kemungkinan lain justru A menang. Adanya satu keadaan yang masih mungkin dan membuat B menang cukup membantah jaminan A pasti menang.
 
-## 65. Sulit
+## 65. Sulit — ID 58370
 
 Delapan murid ditanya tentang taman. Empat suka, satu tidak suka, tiga belum menjawab. Guru hanya ingin menentukan benar/keliru klaim “semua delapan suka”, dan boleh berhenti ketika buktinya cukup. Minimum jawaban tambahan yang diperlukan untuk menolak klaim itu ialah ...
 
-A. 1
-B. 3
-C. 0
-D. 8
+- **A.** 1
+- **B.** 3
+- **C.** 0
+- **D.** 8
 
 **Kunci: C.** Satu jawaban tidak suka sudah membantah kata semua. Jadi tidak perlu jawaban tambahan untuk tujuan khusus menolak klaim tersebut. Tiga yang belum menjawab tetap perlu ditanya bila tujuan lain meminta jumlah pilihan lengkap; jangan mencampur dua tujuan pemeriksaan.
 
-## 66. Sulit
+## 66. Sulit — ID 58372
 
-Dua bagian tulisan ialah “Mira berkata kue A paling lezat” dan “Kue A pasti paling lezat bagi setiap orang”. Ucapan Mira direkam jelas. Mengapa keduanya berbeda jenis dukungan?
+Mira menulis “Kue A paling lezat bagiku.” Guru melihat tulisan itu. Manakah yang dapat dilaporkan sebagai fakta tentang tulisan, tanpa mengubah pendapat pribadi menjadi aturan?
 
-A. kalimat yang menyebut nama tidak dapat diperiksa
-B. rekaman mendukung laporan ucapan Mira, bukan selera seluruh orang
-C. ucapan pribadi tidak boleh pernah dicatat
-D. rekaman selalu mengubah rasa kue untuk semua
+- **A.** Semua pembaca pasti paling suka A.
+- **B.** Mira menulis bahwa ia paling suka rasa kue A.
+- **C.** Kue A selalu paling lezat bagi siapa saja.
+- **D.** Mira menulis bahwa A paling murah.
 
-**Kunci: B.** Kita dapat memeriksa apakah Mira berkata demikian. Itu berbeda dari membuktikan penilaiannya berlaku bagi semua orang. Laporan pendapat dapat tepat tanpa membuat pendapat menjadi ukuran universal.
+**Kunci: B.** Tulisan mendukung laporan apa yang Mira nyatakan. Itu tidak membuktikan selera setiap orang.
 
-## 67. Sulit
+## 67. Sulit — ID 58374
 
 Guru menyepakati pita “panjang” berarti lebih dari 8 sentimeter pada kegiatan ini. Pita P terukur 7. Seseorang menulis “Menurutku P termasuk panjang”. Apa yang tepat menurut patokan tersebut?
 
-A. pita otomatis menjadi 9 sentimeter
-B. selalu benar karena menurutku membuat batas tidak berlaku
-C. tidak ada ukuran yang dapat diperiksa
-D. klasifikasinya keliru terhadap batas terukur yang disepakati
+- **A.** pita otomatis menjadi 9 sentimeter
+- **B.** selalu benar karena menurutku membuat batas tidak berlaku
+- **C.** tidak ada ukuran yang dapat diperiksa
+- **D.** klasifikasinya keliru terhadap batas terukur yang disepakati
 
 **Kunci: D.** Tujuh tidak lebih dari delapan, sehingga tidak masuk kategori panjang menurut batas kegiatan. Kata menurutku tidak menggantikan patokan yang secara jelas digunakan. Penilaian kecantikan pita akan menjadi persoalan berbeda.
 
-## 68. Sulit
+## 68. Sulit — ID 58376
 
-Tiga pertanyaan ialah I jumlah kursi di foto, II panjang pita, III warna kesukaan Ani. Sumber P foto kursi jelas, Q hasil ukur pita, R jawaban Ani tentang warna. Urutan sumber yang sesuai I/II/III ialah ...
 
-A. R, Q, P
-B. P, R, Q
-C. P, Q, R
-D. Q, P, R
 
-**Kunci: C.** Jumlah kursi cocok dengan P, panjang dengan Q, pilihan Ani dengan R. Semua sumber dapat berguna, tetapi harus dipasangkan dengan pertanyaan yang memang dijawabnya. Banyak sumber tidak menggantikan kecocokan bukti.
+![Kartu pengamatan atau pilihan](gambar/revisi-logika2-fakta-068.png)
 
-## 69. Sulit
+ Tiga pertanyaan: I jumlah gambar bunga, II panjang pita, III pilihan warna Nia. Kartu sumber mana cocok untuk I, II, III secara berurutan?
 
-Kelas memilih gambar menurut aturan: warna berbeda paling banyak; jika seri, bagian salah warna paling sedikit. P memakai 3 warna/0 salah, Q 4 warna/2 salah, R 4 warna/1 salah. Gambar yang menang menurut aturan terukur itu ialah ...
+- **A.** P, R, Q
+- **B.** Q, P, R
+- **C.** P, Q, R
+- **D.** R, Q, P
 
-A. R
-B. tidak ada karena setiap penilaian gambar selalu tak dapat diperiksa
-C. P
-D. Q
+**Kunci: C.** P berisi gambar sehingga jumlah dapat dihitung. Q memuat ukuran panjang; R memuat jawaban Nia tentang pilihan.
 
-**Kunci: A.** Q/R sama-sama empat warna, melebihi P tiga. Bandingkan syarat kedua: R satu salah lebih sedikit daripada Q dua. R menang menurut aturan ini, bukan bukti bahwa setiap orang harus menilainya paling indah. Kriteria yang jelas berbeda dari selera universal.
+## 69. Sulit — ID 58378
 
-## 70. Sulit
+Dalam lomba menyusun pola, aturan tertulis: pilih pola dengan jenis bentuk terbanyak. Jika seri, pilih yang memiliki paling sedikit petak berbeda dari gambar acuan. P: 3 jenis, 0 petak berbeda. Q: 4 jenis, 2 petak berbeda. R: 4 jenis, 1 petak berbeda. Siapa menang?
 
-Pagi ada empat pot di teras. Dua pot ditambah, lalu satu dari seluruh pot dipindah ke kebun. Tidak ada perubahan lain. Laporan yang menjaga waktu dan lokasi ialah ...
+- **A.** R
+- **B.** P
+- **C.** Q
+- **D.** P dan Q seri
 
-A. pagi empat di teras, sesudah dua perubahan menjadi lima di teras
-B. jumlah akhir tidak dapat dihitung walau perubahan lengkap
-C. semua empat pot pagi pasti hilang
-D. pagi pasti sudah lima karena keadaan akhir lima
+**Kunci: A.** Q dan R unggul pada empat jenis bentuk. R memiliki selisih satu dari acuan, lebih kecil daripada Q dua. Maka R menang sesuai dua syarat.
 
-**Kunci: A.** Empat tambah dua menjadi enam, dikurangi satu menjadi lima di teras. Catatan pagi tetap empat pada waktunya. Benda yang dipindah tetap ada di kebun, tetapi tidak lagi termasuk jumlah teras yang ditanya.
+## 70. Sulit — ID 58380
 
-## 71. Sulit
+Katalog pertama memuat 4 gambar daun. Ilustrator menambah 2 gambar daun, lalu mengganti satu dari seluruh gambar daun menjadi bunga. Tidak ada perubahan lain. Berapa gambar daun pada dua versi itu?
+
+- **A.** Mula-mula 4, versi baru 5.
+- **B.** Mula-mula 4, versi baru 6.
+- **C.** Mula-mula 5, versi baru 4.
+- **D.** Mula-mula 4, versi baru 7.
+
+**Kunci: A.** Empat daun ditambah dua menjadi enam, satu diganti bunga sehingga daun menjadi lima. Jumlah awal tidak berubah dalam catatan lama.
+
+## 71. Sulit — ID 58382
 
 Tiga klaim tentang jumlah benda di kotak: P “jumlahnya empat”, Q “lebih dari dua”, R “jumlahnya dua”. Guru memastikan tepat dua klaim benar. Banyak benda yang sesuai ialah ...
 
-A. 3
-B. 1
-C. 2
-D. 4
+- **A.** 3
+- **B.** 1
+- **C.** 2
+- **D.** 4
 
 **Kunci: D.** Jika empat, P/Q benar dan R salah, tepat dua. Jika dua hanya R benar; tiga hanya Q; satu tidak ada yang benar. Jawaban memakai ketentuan tepat dua, bukan memilih pernyataan yang paling sering diulang.
 
-## 72. Sulit
+## 72. Sulit — ID 58384
 
-Foto menunjukkan anak tersenyum memegang buku. Rekaman anak menyatakan ia suka membaca; tak ada keterangan lain. Mana klaim yang masih melampaui dua bukti itu?
+Kartu I memperlihatkan gambar anak memegang buku. Kartu II mengutip tokoh itu: “Aku suka membaca.” Pernyataan mana melampaui kedua sumber?
 
-A. foto menunjukkan ekspresi tersenyum
-B. ada rekaman pernyataan suka membaca
-C. anak tampak memegang buku pada foto
-D. membaca adalah satu-satunya kegiatan yang pernah ia sukai
+- **A.** Buku terlihat pada kartu I.
+- **B.** Kartu II mencantumkan pernyataan suka membaca.
+- **C.** Informasi kesukaan dinyatakan pada kartu II.
+- **D.** Membaca adalah satu-satunya kegiatan yang pernah ia sukai.
 
-**Kunci: D.** Foto mendukung pengamatan, rekaman mendukung laporan tentang ucapannya. Tetapi suka membaca tidak berarti tidak menyukai kegiatan lain, sekarang ataupun dahulu. Kata satu-satunya dan pernah memperluas klaim tanpa informasi yang cukup.
+**Kunci: D.** Suka membaca tidak berarti tidak memiliki minat lain. Kedua kartu tidak menyatakan bahwa membaca satu-satunya kegiatan favorit.
 
-## 73. Sulit
+## 73. Sulit — ID 58386
 
-Catatan hanya memastikan tiga dari sepuluh murid sudah selesai. Pertanyaan mana mencari informasi berikut tanpa menganggap tujuh lainnya sudah selesai?
+Laporan menunjukkan tiga dari sepuluh gambar sudah diberi judul. Tujuh lainnya belum ditinjau. Pertanyaan mana mencari informasi tanpa menganggap semua sudah selesai?
 
-A. Mengapa semua sepuluh sudah selesai?
-B. Kapan tujuh lainnya tadi selesai semuanya?
-C. Siapa yang membuat semua murid selesai tadi?
-D. Apakah tujuh murid lainnya juga sudah selesai?
+- **A.** Mengapa semua gambar sudah diberi judul?
+- **B.** Kapan seluruh sepuluh gambar selesai diberi judul?
+- **C.** Siapa yang telah memberi judul pada semua gambar?
+- **D.** Apakah tujuh gambar lainnya sudah diberi judul?
 
-**Kunci: D.** Pertanyaan “Apakah tujuh murid lainnya juga sudah selesai?” menanyakan keadaan yang belum diketahui. Tiga pertanyaan lain membawa anggapan selesai semua yang belum dibuktikan oleh catatan. Pertanyaan perlu ditinjau premisnya, bukan hanya tanda tanya.
+**Kunci: D.** Tiga pertanyaan lain sudah menganggap seluruh gambar selesai diberi judul. Padahal yang lain belum diperiksa.
 
-## 74. Sulit
+## 74. Sulit — ID 58388
 
 
 
-![Ilustrasi soal](gambar/01-pilihan-buah.png)
+![Kartu pengamatan atau pilihan](gambar/01-pilihan-buah.png)
 
- Apel 4, mangga 3, pisang 2 dari sembilan pilihan. Mana pernyataan yang keliru meski apel merupakan satu jenis dengan suara terbanyak?
+ Rani berkata, “Apel menang karena suaranya lebih banyak daripada suara mangga dan pisang jika digabung.” Apa yang salah pada alasannya?
 
-A. apel mendapat empat suara
-B. suara apel lebih banyak daripada suara mangga dan pisang jika digabung
-C. mangga dan pisang bersama mendapat lima suara
-D. apel lebih banyak daripada masing-masing jenis lain
+- **A.** Pisang lebih banyak daripada apel.
+- **B.** Mangga dan pisang bersama memiliki 5 suara, lebih banyak dari apel 4.
+- **C.** Mangga memiliki 4 suara sama dengan apel.
+- **D.** Apel tidak mendapat suara.
 
-**Kunci: B.** Mangga tiga ditambah pisang dua menjadi lima, lebih dari apel empat. Terbanyak dibanding setiap jenis secara terpisah tidak sama dengan mengalahkan seluruh jenis lain bersama. Itu perbandingan hitungan, bukan penilaian rasa universal.
+**Kunci: B.** Apel terbanyak dibanding tiap jenis secara terpisah. Gabungan mangga dan pisang 3+2=5, bukan kurang dari 4.
 
-## 75. Sulit
+## 75. Sulit — ID 58390
 
-Sembilan suara awal: apel 4, mangga 3, pisang 2. Satu pemilih apel mengubah pilihannya menjadi mangga; tidak ada perubahan lain. Pernyataan sesuai catatan terbaru ialah ...
+Delapan teman memilih sampul buku: bintang 4, daun 3, awan 1. Dua pemilih bintang mengubah pilihan menjadi daun. Tidak ada perubahan lain. Bagaimana catatan terbaru?
 
-A. mangga kini terbanyak dengan 4, apel 3, pisang 2
-B. jumlah seluruh pemilih menjadi 10
-C. pilihan pisang ikut bertambah satu
-D. apel tetap 4 karena catatan lama tak boleh berubah
+- **A.** Bintang 2, daun 5, awan 1
+- **B.** Bintang 4, daun 5, awan 1
+- **C.** Bintang 2, daun 3, awan 3
+- **D.** Bintang 4, daun 3, awan 1
 
-**Kunci: A.** Perubahan memindahkan satu suara, bukan menambah pemilih baru. Apel turun empat ke tiga, mangga naik tiga ke empat, pisang tetap dua. Catatan lama benar untuk sebelum perubahan, laporan terbaru mengikuti keadaan baru.
+**Kunci: A.** Dua pilihan berpindah dari bintang ke daun. Bintang turun 4 ke 2, daun naik 3 ke 5, awan tetap 1; total tetap 8.
 
-## 76. Sulit
+## 76. Sulit — ID 58392
 
-P dan Q menyampaikan kalimat jumlah yang sama dari satu catatan lama. R menghitung benda sekarang dan mendapat jumlah berbeda setelah ada pemindahan. Mengapa dua suara P/Q belum otomatis mengalahkan pengamatan R?
+Dua laporan menyalin angka dari katalog lama, yaitu 6 gambar. Satu laporan lain menghitung katalog baru dan menemukan 8. Apakah dua laporan lama pasti lebih kuat?
 
-A. sumber dan waktu bukti perlu diperiksa, bukan hanya banyak pengulang
-B. pengamatan sekarang pasti tidak pernah berguna
-C. dua pengulang selalu pasti benar
-D. catatan lama otomatis menjelaskan semua perubahan
+- **A.** Tidak; keduanya memakai satu sumber lama, sedangkan yang baru mungkin memang berbeda.
+- **B.** Ya, dua laporan selalu lebih kuat daripada satu.
+- **C.** Ya, angka lebih kecil selalu lebih tepat.
+- **D.** Tidak, semua laporan lama pasti keliru.
 
-**Kunci: A.** P/Q dapat bergantung pada sumber yang sama tentang waktu lama. R memberi pengamatan waktu berbeda yang mungkin sesuai perubahan. Cocokkan waktu serta objek sebelum menilai benar atau keliru, bukan memutuskan dari jumlah pembicara.
+**Kunci: A.** Sumber dan versi perlu dicocokkan. Dua salinan satu sumber bukan dua pengamatan independen.
 
-## 77. Sulit
+## 77. Sulit — ID 58394
 
-Sebuah berita menyebut “semua lima baki kosong”. Guru memeriksa satu baki dan menemukan dua biji. Empat baki lain belum dibuka. Kesimpulan yang tepat ialah ...
+Lima kartu gambar dikatakan kosong. Guru memperlihatkan salah satunya berisi dua bintang. Empat kartu belum ditinjau. Manakah klaim benar?
 
-A. empat baki lain pasti kosong
-B. klaim semua kosong salah; isi empat baki lain belum diketahui
-C. semua lima baki pasti penuh
-D. tepat satu baki tidak kosong sudah pasti
+- **A.** Tepat satu kartu berisi gambar.
+- **B.** Tidak semua kosong; keadaan empat lainnya belum diketahui.
+- **C.** Empat lainnya pasti kosong.
+- **D.** Semua kartu berisi bintang.
 
-**Kunci: B.** Satu baki berisi membantah semua kosong. Namun belum diperiksa tidak sama dengan kosong atau berisi, sehingga jumlah baki tidak kosong yang tepat belum dapat dipastikan.
+**Kunci: B.** Satu kartu berisi sudah membantah semua kosong. Jumlah tepat kartu yang berisi masih belum diketahui.
 
-## 78. Sulit
+## 78. Sulit — ID 58396
 
-Dua anak memberi alasan berbeda memilih taman. A ingin banyak kursi, B ingin lapangan luas. Data menyebut taman P lebih banyak kursi, Q lebih luas. Mengapa data belum memilih taman “terbaik” bagi keduanya bersama?
+Dua ilustrasi memiliki kelebihan berbeda. P lebih banyak jenis warna, Q memiliki lebih banyak bentuk. Kelas ingin memilih karya terbaik menurut aturan bersama, tetapi belum ada patokan. Apa yang masih harus disepakati?
 
-A. perlu patokan bersama tentang tujuan yang diutamakan atau cara menimbang keduanya
-B. P pasti terbaik untuk setiap tujuan
-C. Q pasti mempunyai kursi terbanyak
-D. jumlah kursi dan luas adalah selera yang tak dapat diukur
+- **A.** Kriteria utama atau cara menimbang kedua kriteria.
+- **B.** P menang karena memiliki lebih banyak warna.
+- **C.** Q menang karena memiliki lebih banyak bentuk.
+- **D.** P dan Q pasti sama nilai pada semua kriteria.
 
-**Kunci: A.** Data mendukung dua keunggulan berbeda yang terkait kebutuhan berbeda. Keputusan bersama perlu kriteria yang jelas; pengukuran tidak otomatis menentukan mana kebutuhan paling penting bagi semua orang.
+**Kunci: A.** Dua kelebihan berbeda tidak menentukan pemenang tunggal tanpa aturan prioritas. Banyak warna dan jenis bentuk dapat diperiksa, tetapi pemilihan kriteria perlu kesepakatan.
 
-## 79. Sulit
+## 79. Sulit — ID 58398
 
-Catatan menyebut ada dua pensil dan tiga kancing. Empat kalimat: P “ada lima benda”, Q “menurutku kancing paling cantik”, R “di mana benda disimpan?”, S “ada enam benda”. Urutan jenis yang sesuai ialah ...
+Pada gambar terdapat dua pensil dan tiga kancing. P: Ada lima benda. Q: Bagiku kancing paling cantik. R: Berapa banyak kancing biru? S: Ada enam benda. Urutan jenis P, Q, R, S adalah ...
 
-A. semuanya fakta benar karena ditulis bersama
-B. P fakta jumlah, Q pendapat, R pertanyaan, S klaim jumlah keliru
-C. P pertanyaan, Q hitungan, R fakta tempat, S selera
-D. P pendapat, Q fakta universal, R perintah, S fakta benar
+- **A.** Pendapat, fakta, pertanyaan, fakta benar
+- **B.** Fakta jumlah, pendapat, pertanyaan, klaim keliru
+- **C.** Fakta, pertanyaan, pendapat, fakta benar
+- **D.** Pertanyaan, pendapat, klaim keliru, fakta
 
-**Kunci: B.** Dua tambah tiga lima mendukung P dan membantah S. Q merupakan penilaian pribadi; R meminta informasi tempat yang belum disediakan. Mengelompokkan kalimat perlu isi serta buktinya, bukan sekadar satu kata pembuka.
+**Kunci: B.** Dua tambah tiga lima. P cocok dengan data, S keliru. Q selera, R meminta informasi.
 
-## 80. Sulit
+## 80. Sulit — ID 58400
 
 Ada tujuh kartu: dua merah, tiga bukan merah, dua warnanya belum dicatat. Semua kartu berbeda dan tidak ada perubahan. Jika ditanya banyak merah yang mungkin, jawabannya ...
 
-A. selalu 2
-B. 2, 3, atau 4
-C. selalu 4
-D. 0 sampai 7
+- **A.** selalu 2
+- **B.** 2, 3, atau 4
+- **C.** selalu 4
+- **D.** 0 sampai 7
 
 **Kunci: B.** Dua merah sudah pasti; dua yang belum tercatat dapat menambah nol, satu, atau dua. Tiga bukan merah tidak menambah. Batas kesimpulan mengikuti informasi yang diketahui, bukan mengisi dua warna yang belum ada dengan dugaan pasti.
 
-## 81. Sulit
+## 81. Sulit — ID 58402
 
-Catatan pilihan buah memuat sembilan entri: apel 4, mangga 3, pisang 2. Guru menemukan satu entri mangga adalah pengulangan suara anak yang sama; hanya satu entri itu dihapus. Setiap anak seharusnya satu suara. Laporan setelah pembetulan ialah ...
+Sembilan entri pilihan motif terdiri dari 4 daun, 3 awan, 2 bintang. Satu entri awan merupakan salinan ganda dari satu pilihan sah. Jika hanya salinan itu dihapus, apa hasilnya?
 
-A. delapan suara sah: apel 4, mangga 2, pisang 2
-B. mangga menjadi empat setelah satu dihapus
-C. delapan suara sah: apel 3, mangga 3, pisang 2
-D. sembilan suara sah karena nama buah sama
+- **A.** 8 entri sah: daun 4, awan 2, bintang 2.
+- **B.** 8 entri sah: daun 3, awan 3, bintang 2.
+- **C.** 9 entri sah: daun 4, awan 3, bintang 2.
+- **D.** 8 entri sah: daun 4, awan 3, bintang 1.
 
-**Kunci: A.** Hapus satu dari tiga entri mangga sehingga tinggal dua. Apel/pisang tidak berubah dan total turun sembilan ke delapan. Perbaiki catatan sesuai temuan khusus, bukan menganggap pilihan pribadi anak keliru.
+**Kunci: A.** Hanya satu entri awan dihapus. Total 9 menjadi 8, jenis lainnya tidak berubah.
 
-## 82. Sulit
+## 82. Sulit — ID 58404
 
 Hari Senin Ina menyatakan lebih suka merah. Hari Jumat ia menyatakan pilihannya kini biru. Kedua ucapan tercatat jelas. Apa yang dapat benar sekaligus?
 
-A. semua orang harus ikut berubah menjadi biru
-B. merah berubah menjadi warna biru secara fisik
-C. Ina pasti berbohong pada salah satu hari
-D. laporan pilihan merah pada Senin dan biru pada Jumat
+- **A.** semua orang harus ikut berubah menjadi biru
+- **B.** merah berubah menjadi warna biru secara fisik
+- **C.** Ina pasti berbohong pada salah satu hari
+- **D.** laporan pilihan merah pada Senin dan biru pada Jumat
 
 **Kunci: D.** Pilihan seseorang dapat berubah menurut waktu. Laporan kedua ucapan dapat sama-sama tepat tanpa menyatakan selera harus tetap atau menuduh bohong dari perubahan saja.
 
-## 83. Sulit
+## 83. Sulit — ID 58406
 
-P menulis “ada empat buku di meja”, Q “ada lima buku di meja”. Waktu dan meja mana belum dicatat. Sebelum menyatakan keduanya bertentangan tentang objek sama, pertanyaan yang membantu ialah ...
+Dua laporan menyebut jumlah motif berbeda: P menyebut empat, Q menyebut lima. Tidak tercantum halaman atau versi buku. Apa yang perlu diperjelas sebelum mengatakan salah satu keliru?
 
-A. Siapa yang paling menyukai buku itu?
-B. Mengapa Q pasti tidak suka membaca?
-C. Warna mana paling cantik menurut P?
-D. Meja yang mana dan kapan masing-masing dihitung?
+- **A.** Warna sampul favorit kedua penulis.
+- **B.** Panjang nama kedua penulis.
+- **C.** Siapa yang menulis lebih rapi.
+- **D.** Halaman dan versi buku yang dihitung masing-masing.
 
-**Kunci: D.** Jumlah berbeda bisa merujuk meja atau waktu berbeda. Perjelas konteks objek dan waktu dahulu, lalu periksa jumlah. Dua kalimat singkat tidak otomatis membicarakan keadaan yang sama.
+**Kunci: D.** Jumlah berbeda dapat benar pada halaman atau versi berbeda. Jika konteks sama, barulah periksa hitungannya.
 
-## 84. Sulit
+## 84. Sulit — ID 58408
 
 Kotak dapat berisi 0 sampai 6 biji. Tiga klaim: P “jumlahnya 4”, Q “paling banyak 4”, R “sedikitnya 4”. Seseorang menuntut tepat dua klaim benar. Apakah ada jumlah biji yang memenuhi tuntutan itu?
 
-A. Ada, yaitu 4
-B. Ada, yaitu 5
-C. Tidak ada; pada 4 ketiganya benar, di bawah/di atas 4 hanya satu benar
-D. Ada, yaitu 3
+- **A.** Ada, yaitu 4
+- **B.** Ada, yaitu 5
+- **C.** Tidak ada; pada 4 ketiganya benar, di bawah/di atas 4 hanya satu benar
+- **D.** Ada, yaitu 3
 
 **Kunci: C.** Kurang dari empat hanya memenuhi Q; lebih dari empat hanya R. Tepat empat memenuhi P/Q/R sekaligus. Jadi tidak ada keadaan dengan tepat dua benar pada batas ini. Keterangan yang saling tidak mungkin perlu ditandai, bukan dipaksakan memilih angka.
 
-## 85. Sulit
+## 85. Sulit — ID 58410
 
 Sembilan anak masing-masing memilih A atau B. Tujuh suara tercatat A 5, B 2; dua belum dibuka. Untuk pemenang suara terbanyak, apa yang sudah pasti?
 
-A. semua sembilan pasti memilih A
-B. hasil pasti seri
-C. A menang meski kedua suara tersisa B, tetapi tidak berarti semua anak memilih A
-D. B masih dapat menjadi enam dari sembilan
+- **A.** semua sembilan pasti memilih A
+- **B.** hasil pasti seri
+- **C.** A menang meski kedua suara tersisa B, tetapi tidak berarti semua anak memilih A
+- **D.** B masih dapat menjadi enam dari sembilan
 
 **Kunci: C.** A sudah lima; B paling banyak dua tambah dua menjadi empat. Jadi hasil pemenang sudah ditentukan pada aturan itu, walau dua pilihan belum diketahui dan ada pemilih B. Kepastian pemenang berbeda dari kesamaan selera semua orang.
 
-## 86. Sulit
+## 86. Sulit — ID 58412
 
-Dari sepuluh orang, tujuh jelas memilih cerita hewan; tiga belum menjawab. Pernyataan mana sudah didukung tanpa menebak tiga sisanya?
+Sepuluh anak diminta memilih cerita. Tujuh memilih cerita hewan, tiga belum menjawab. Berapa jumlah paling sedikit dan paling banyak yang mungkin memilih cerita hewan setelah semua menjawab?
 
-A. tepat tujuh sudah pasti menjadi jumlah akhir
-B. tiga sisanya pasti memilih dongeng lain
-C. semua sepuluh pasti memilih cerita hewan
-D. sedikitnya tujuh memilih cerita hewan
+- **A.** Paling sedikit 0, paling banyak 7.
+- **B.** Paling sedikit 7, paling banyak 7.
+- **C.** Paling sedikit 3, paling banyak 10.
+- **D.** Paling sedikit 7, paling banyak 10.
 
-**Kunci: D.** Tujuh sudah diketahui memberi batas bawah. Tiga sisanya mungkin menambah atau tidak, sehingga tepat tujuh belum pasti. Pernyataan sedikitnya sesuai tingkat pengetahuan yang tersedia.
+**Kunci: D.** Tujuh sudah diketahui. Tiga lainnya bisa menambah nol sampai tiga suara, sehingga jumlah akhir 7 sampai 10.
 
-## 87. Sulit
+## 87. Sulit — ID 58414
 
 Foto hitam-putih memperlihatkan dua pita tampak sama abu-abu. Tidak ada catatan warna asal. Orang menyimpulkan pasti sama warna aslinya. Apa batas pengetahuannya?
 
-A. abu-abu selalu berarti merah
-B. tampilan abu-abu sama belum menentukan warna asal sama
-C. abu-abu selalu berarti biru
-D. semua pita pasti mempunyai warna asal berbeda
+- **A.** abu-abu selalu berarti merah
+- **B.** tampilan abu-abu sama belum menentukan warna asal sama
+- **C.** abu-abu selalu berarti biru
+- **D.** semua pita pasti mempunyai warna asal berbeda
 
 **Kunci: B.** Warna asal berbeda dapat tampak abu-abu sama pada kondisi tertentu. Tanpa informasi pembeda, jangan menyimpulkan sama maupun pasti berbeda. Ini masalah bukti visual yang tersedia, bukan pilihan warna yang paling disukai.
 
-## 88. Sulit
+## 88. Sulit — ID 58416
 
-Pita P diukur dengan 8 batang pendek. Q dengan 6 batang panjang; tiap batang panjang tepat setara 2 batang pendek. Mana fakta perbandingan yang didukung?
 
-A. panjang menjadi selera yang tak dapat diperiksa
-B. P lebih panjang karena 8 lebih banyak dari 6
-C. Q lebih panjang, setara 12 batang pendek dibanding P 8
-D. keduanya sama karena sama-sama memakai batang
 
-**Kunci: C.** Samakan unit: enam batang panjang setara dua belas pendek. Dua belas lebih dari delapan. Membandingkan angka saja tanpa satuan dapat menyesatkan, walau ukuran panjang tetap dapat diperiksa.
+![Kartu pengamatan atau pilihan](gambar/revisi-logika2-fakta-088.png)
 
-## 89. Sulit
+ Panjang pita P = 8 batang pendek, panjang Q = 6 batang panjang. Satu batang panjang sama dengan 2 batang pendek. Manakah perbandingan benar?
 
-Ada tiga keterangan: jumlah kursi 5, panjang pita 7 sentimeter, dan pilihan warna Lia belum ditanya. Tugas memeriksa jumlah serta mengetahui pilihan Lia. Apa informasi tambahan yang masih diperlukan?
+- **A.** P lebih panjang 2 batang pendek.
+- **B.** Keduanya sama panjang.
+- **C.** Q lebih panjang 4 batang pendek.
+- **D.** Q lebih panjang 2 batang pendek.
 
-A. panjang pita harus ditambah agar pilihan diketahui
-B. tidak perlu karena dua angka sudah ada
-C. jumlah kursi pasti menunjukkan warna favorit Lia
-D. jawaban Lia tentang pilihan warnanya, bukan pengukuran pita lagi
+**Kunci: C.** Q setara 6×2=12 batang pendek. Panjang P 8, selisih 4. Bandingkan setelah satuannya sama.
 
-**Kunci: D.** Bukti jumlah sudah diberikan, sedangkan pilihan orang tertentu perlu informasi dari dirinya. Angka panjang yang tepat tetap tidak relevan untuk mengisi kesukaan yang belum ditanyakan.
+## 89. Sulit — ID 58418
 
-## 90. Sulit
+Kartu A mencatat ada lima gambar. Kartu B memuat ukuran pita 7 cm. Nia belum menyampaikan pilihan warnanya. Guru ingin mengetahui jumlah gambar dan warna kesukaan Nia. Data mana yang belum tersedia?
 
-Catatan lengkap: Rani membawa dua buku ke meja merah, Bimo satu ke meja biru. Tidak ada perpindahan lain. Pertanyaan mana mempunyai jawaban tepat tiga dari catatan itu?
+- **A.** Jumlah gambar pada A
+- **B.** Panjang pita pada B
+- **C.** Warna sampul kartu B
+- **D.** Jawaban Nia tentang pilihan warnanya
 
-A. Berapa buku Bimo di meja biru?
-B. Berapa buku yang dibawa keduanya seluruhnya?
-C. Siapa yang paling suka tiga buku itu?
-D. Berapa buku Rani di meja merah?
+**Kunci: D.** Jumlah gambar sudah tercatat. Untuk pilihan Nia perlu jawaban pribadi, bukan ukuran pita.
 
-**Kunci: B.** Dua buku Rani ditambah satu Bimo menjadi tiga secara total. Pertanyaan per orang memiliki jawaban dua atau satu, sedangkan kesukaan tidak disebut. Angka benar harus dipasangkan dengan pertanyaan yang sesuai.
+## 90. Sulit — ID 58420
 
-## 91. Sulit
+Pada dua halaman katalog, halaman A memuat dua gambar daun, B memuat satu gambar daun. Belum ada daftar favorit pembaca. Pertanyaan mana mempunyai jawaban tepat tiga dari data itu?
 
-Tiga kancing jelas terlihat pada gambar kantong yang sebagian tertutup. Jumlah di bagian tertutup tidak diketahui. Pernyataan yang terkuat tanpa melampaui bukti ialah ...
+- **A.** Berapa gambar daun pada halaman B?
+- **B.** Berapa gambar daun pada kedua halaman seluruhnya?
+- **C.** Berapa gambar daun pada halaman A?
+- **D.** Berapa pembaca memilih gambar daun?
 
-A. tepat tiga isi kantong pasti seluruhnya
-B. sedikitnya tiga kancing ada pada kantong yang disebut
-C. tidak ada satu pun kancing karena tak semua terlihat
-D. pasti ada lima di bagian tertutup
+**Kunci: B.** Dua tambah satu adalah tiga. Pertanyaan terakhir tidak dijawab oleh jumlah gambar.
 
-**Kunci: B.** Tiga yang terlihat memberi batas bawah yang diketahui. Bagian tertutup dapat berisi tambahan atau tidak. Jangan menganggap tak terlihat berarti kosong atau mengisi jumlah tambahan tanpa keterangan.
+## 91. Sulit — ID 58422
 
-## 92. Sulit
 
-Tulisan kelas memuat “Ada delapan bibit; menurut Tia, bibit ini paling menarik; kapan tumbuh daunnya?” Yang perlu data pengamatan jumlah, jawaban pribadi, dan pengamatan berikutnya secara berurutan ialah ...
 
-A. hanya tanda baca karena ketiganya pasti benar
-B. semuanya penilaian rasa yang tak bisa diperiksa
-C. delapan bibit, penilaian Tia, dan pertanyaan waktu daun tumbuh
-D. penilaian Tia, delapan bibit, dan semuanya sudah berdaun
+![Kartu pengamatan atau pilihan](gambar/revisi-logika2-fakta-091.png)
 
-**Kunci: C.** Tulisan memadukan jumlah yang dapat diperiksa, penilaian milik orang tertentu, serta pertanyaan tentang waktu yang belum terjawab. Satu jenis cara jawab tidak menggantikan kebutuhan bukti pada bagian lain.
+ Kartu gambar sebagian tertutup kertas kosong. Tiga kancing tercetak jelas pada bagian yang terlihat. Tulis kesimpulan yang paling kuat dan pasti benar.
 
-## 93. Sulit
+- **A.** Tepat tiga kancing tergambar seluruhnya.
+- **B.** Sedikitnya ada tiga gambar kancing pada kartu.
+- **C.** Ada lima gambar kancing seluruhnya.
+- **D.** Tidak ada kancing di bagian tertutup.
+
+**Kunci: B.** Tiga yang terlihat memastikan batas bawah. Bagian tertutup mungkin mempunyai gambar tambahan atau tidak.
+
+## 92. Sulit — ID 58424
+
+Tulisan dalam buku berbunyi “Ada delapan gambar bunga; menurut Tia gambar itu paling menarik; siapa yang menggambarnya?” Urutannya adalah ...
+
+- **A.** Tiga klaim jumlah yang sama.
+- **B.** Pertanyaan, klaim jumlah, penilaian pribadi.
+- **C.** Klaim jumlah, penilaian pribadi, pertanyaan.
+- **D.** Penilaian pribadi, pertanyaan, fakta tentang pembuat.
+
+**Kunci: C.** Jumlah bisa diperiksa; menarik menurut Tia adalah selera; siapa menggambar belum dijawab.
+
+## 93. Sulit — ID 58426
 
 Dua laporan pengamatan sama-sama menyebut tiga bunga merah. P menambahkan “bagiku merah paling cantik”, Q “bagiku kuning paling cantik”. Mengapa perbedaan tambahan belum membantah jumlah yang sama?
 
-A. hanya satu orang boleh menyukai warna
-B. semua kalimat yang berbeda pasti saling menyangkal
-C. tambahan merupakan selera berbeda, sedangkan hitungan tiga merah dapat tetap sama
-D. warna kesukaan Q membuat bunga merah berkurang
+- **A.** hanya satu orang boleh menyukai warna
+- **B.** semua kalimat yang berbeda pasti saling menyangkal
+- **C.** tambahan merupakan selera berbeda, sedangkan hitungan tiga merah dapat tetap sama
+- **D.** warna kesukaan Q membuat bunga merah berkurang
 
 **Kunci: C.** Perbedaan pada penilaian pribadi tidak mengubah fakta jumlah yang sama-sama dinyatakan. Nilai bagian jumlah terhadap bukti, dan pahami kata bagiku membatasi penilaian kepada pembicara masing-masing.
 
-## 94. Sulit
+## 94. Sulit — ID 58428
 
-Tiga sumber memuat: P jumlah pot dan waktu penyiraman; Q warna pot dan penilaian indah penulis; R pilihan warna seorang murid. Guru perlu memeriksa jumlah pot, waktu penyiraman, serta warna pot. Pasangan sumber paling sedikit yang memuat ketiga informasi itu ialah ...
+Kartu P berisi jumlah gambar dan judul cerita. Q berisi warna gambar dan komentar pribadi. R hanya berisi pilihan gambar favorit. Guru memerlukan jumlah, judul, dan warna. Pasangan sumber paling sedikit yang berisi ketiganya?
 
-A. P dan R
-B. Q dan R
-C. P saja
-D. P dan Q
+- **A.** P dan R
+- **B.** Q dan R
+- **C.** P saja
+- **D.** P dan Q
 
-**Kunci: D.** P menyediakan jumlah serta waktu, Q menyediakan warna pot. R hanya pilihan pribadi yang berbeda dari warna benda yang diamati. Tidak satu sumber sendiri memuat ketiganya; P/Q dua sumber cukup sesuai tujuan yang disebut.
+**Kunci: D.** P memberikan jumlah dan judul; Q memberikan warna. Tidak satu kartu memuat ketiga informasi sendiri.
 
-## 95. Sulit
+## 95. Sulit — ID 58430
 
-Suatu laporan tentang sembilan pilihan buah menyebut “apel menang, sehingga tiga pemilih mangga tidak tahu rasa yang benar”. Apa yang tidak mengikuti hitungan suara?
+Sebuah cerita menang menurut aturan suara terbanyak. Laporan menambahkan “Pemilih cerita lain berarti salah menyukai cerita.” Apa yang tidak didukung oleh hasil suara?
 
-A. mungkin ada beberapa pilihan buah berbeda
-B. penilaian bahwa pilihan rasa pemilih mangga keliru
-C. suara dapat dicatat lalu dihitung
-D. apel dapat menang menurut suara terbanyak
+- **A.** Cerita dapat dipilih sesuai jumlah suara.
+- **B.** Penilaian bahwa kesukaan pemilih lain salah.
+- **C.** Pemenang memiliki suara terbanyak menurut aturan.
+- **D.** Ada lebih dari satu pilihan cerita.
 
-**Kunci: B.** Pemenang berdasarkan aturan jumlah tidak menjadikan selera kalah sebagai salah hitung atau rasa yang tidak sah. Data pilihan menjelaskan siapa memilih apa, bukan mewajibkan semua orang menilai rasa sama.
+**Kunci: B.** Aturan menentukan pemenang, bukan menetapkan pilihan pribadi yang benar atau keliru.
 
-## 96. Sulit
+## 96. Sulit — ID 58432
 
 
 
-![Ilustrasi soal](gambar/01-pilihan-buah.png)
+![Kartu pengamatan atau pilihan](gambar/01-pilihan-buah.png)
 
- Apel 4, mangga 3, pisang 2. Pemilih baru hanya menambah suara, tidak mengubah suara lama. Jika semua tambahan memilih mangga, minimum pemilih baru agar mangga sendirian terbanyak ialah ...
+ Setelah pilihan pada gambar dicatat, dua pemilih baru akan memilih buah yang sama. Untuk menjadikan jenis lain sendirian paling banyak dipilih, buah apa yang harus mereka berdua pilih?
 
-A. 4
-B. 3
-C. 1
-D. 2
+- **A.** Pisang
+- **B.** Apel
+- **C.** Mangga atau pisang sama-sama berhasil
+- **D.** Mangga
 
-**Kunci: D.** Satu tambahan membuat mangga empat, baru seri dengan apel. Dua menjadi lima, melebihi apel empat dan pisang dua. Operasinya tambahan pemilih, berbeda dari memindahkan suara lama yang juga mengurangi jenis asal.
+**Kunci: D.** Mangga bertambah dari 3 ke 5, mengalahkan apel 4. Pisang dari 2 ke 4 hanya seri; apel sudah terbanyak sebelumnya. Jadi hanya mangga.
 
-## 97. Sulit
+## 97. Sulit — ID 58434
 
 Permainan hanya membolehkan pertanyaan yang dijawab ya/tidak. Jumlah buku dipastikan salah satu dari 2, 3, 4. Untuk menjamin menentukan jumlah pada keadaan paling lambat, minimum pertanyaan ialah ...
 
-A. 3
-B. 2
-C. 1
-D. 4
+- **A.** 3
+- **B.** 2
+- **C.** 1
+- **D.** 4
 
 **Kunci: B.** Satu ya/tidak hanya memisahkan paling banyak dua hasil, belum menjamin tiga kemungkinan. Tanyakan apakah dua; jika tidak, apakah tiga. Jika jawaban kedua juga “tidak”, jumlahnya empat karena dua dan tiga sudah tersisih. Jika boleh bertanya langsung berapa, aturannya berbeda.
 
-## 98. Sulit
+## 98. Sulit — ID 58436
 
 Delapan anak masing-masing memilih satu jenis cerita. Hewan 3 suara, petualangan 2, dongeng belum ditulis. Tiga jenis itu mencakup semua pilihan. Kesimpulan yang sesuai ialah ...
 
-A. dongeng 2 dan semua kelompok sama
-B. jumlah seluruh suara menjadi lebih dari delapan
-C. hewan sendirian terbanyak sudah pasti
-D. dongeng 3 dan seri terbanyak dengan hewan
+- **A.** dongeng 2 dan semua kelompok sama
+- **B.** jumlah seluruh suara menjadi lebih dari delapan
+- **C.** hewan sendirian terbanyak sudah pasti
+- **D.** dongeng 3 dan seri terbanyak dengan hewan
 
 **Kunci: D.** Delapan dikurangi tiga dan dua menyisakan tiga dongeng. Hewan/dongeng masing-masing tiga, lebih dari petualangan dua. Lengkapi catatan dari total yang diketahui sebelum menyebut pemenang tunggal.
 
-## 99. Sulit
+## 99. Sulit — ID 58438
 
-Pagi ada empat batu di baki, siang juga empat. Anak menyimpulkan tak ada batu yang pernah dipindahkan. Kejadian mana menunjukkan kesimpulan itu belum pasti?
+Satu gambar pertama memiliki empat lingkaran; gambar akhir juga empat lingkaran. Apakah berarti tidak ada gambar lingkaran yang diubah? Pilih contoh perubahan yang membantah kesimpulan itu.
 
-A. dua batu ditambahkan tanpa perubahan lain
-B. satu batu diambil lalu satu batu lain ditambahkan sebelum siang
-C. satu batu diambil tanpa ada yang ditambah
-D. satu batu ditambahkan tanpa ada yang diambil
+- **A.** Tambah dua lingkaran tanpa menghapus.
+- **B.** Hapus satu lingkaran, lalu gambar satu lingkaran lain.
+- **C.** Hapus satu lingkaran tanpa menambah.
+- **D.** Tambah satu lingkaran tanpa menghapus.
 
-**Kunci: B.** Ambil satu lalu tambah satu menjaga jumlah akhir empat sambil tetap ada perpindahan. Jumlah sama pada dua waktu tidak membuktikan isi atau riwayat semua benda sama. Contoh lain pada pilihan mengubah jumlah akhir.
+**Kunci: B.** Satu penghapusan dan satu penambahan membuat jumlah tetap empat walaupun isi gambar berubah.
 
-## 100. Sulit
+## 100. Sulit — ID 58440
 
-Catatan memuat empat buku, satu jawaban Nia bahwa ia suka buku biru, dan belum ada keterangan isi kotak. Laporan yang menjaga ketiga batas informasi ialah ...
+Tiga sumber: gambar menunjukkan empat buku, Nia mengatakan ia suka buku biru, dan belum ada gambar sampul buku keempat. Laporan manakah tepat?
 
-A. empat buku tercatat; Nia memilih biru; isi kotak belum diketahui
-B. pilihan Nia membuat jumlah buku tak dapat diperiksa
-C. semua orang suka biru dan kotak pasti kosong
-D. empat buku membuktikan semua kotak berisi buku
+- **A.** Ada empat buku; Nia suka buku biru; sampul buku keempat belum diketahui.
+- **B.** Semua orang suka biru karena Nia menyukainya.
+- **C.** Buku keempat pasti biru karena ada empat buku.
+- **D.** Kesukaan Nia membuktikan setiap sampul biru.
 
-**Kunci: A.** Laporan memisahkan jumlah yang diketahui, pilihan satu orang, serta pertanyaan yang belum punya bukti. Tidak perlu mengisi kekosongan dengan dugaan pasti atau memperluas selera satu orang ke semua.
+**Kunci: A.** Jumlah, selera seorang anak dan informasi belum tersedia perlu dipisahkan. Tidak perlu mengisi kekosongan dengan dugaan pasti.

@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "a1403f757ac22ee487c635d28d97dbb032746bd8d4c19b8e8d30c0f6dee24c63",
+  "scope": "Independent reasoning and bounded enumeration for all forty difficult items; editorial calibration only.",
+  "records": [
+    {
+      "number": 61,
+      "id": 64562,
+      "key": "D",
+      "answer": "3 buku, termasuk 1 stok lama.",
+      "reason": "Toy book model: at most two passed plus one prior."
+    },
+    {
+      "number": 62,
+      "id": 64564,
+      "key": "B",
+      "answer": "Tiga kartu sudah memenuhi syarat; sedikitnya satu lagi harus dilengkapi.",
+      "reason": "Only three complete; need one more."
+    },
+    {
+      "number": 63,
+      "id": 64566,
+      "key": "A",
+      "answer": "Ambil kain layak lebar 2 untuk N, gunakan kain yang ada untuk M.",
+      "reason": "Only sizes 3 and 2 respectively meet both model craft labels."
+    },
+    {
+      "number": 64,
+      "id": 64568,
+      "key": "B",
+      "answer": "Belum, isi buku tidak terlihat pada foto maupun catatan pemeriksaan judul.",
+      "reason": "Cover and title evidence do not establish state of contents."
+    },
+    {
+      "number": 65,
+      "id": 64570,
+      "key": "C",
+      "answer": "Editor.",
+      "reason": "Unique order writer, illustrator, editor, seller."
+    },
+    {
+      "number": 66,
+      "id": 64572,
+      "key": "C",
+      "answer": "Selesai 6, belum selesai 2.",
+      "reason": "Unique numbers meet ratio and sum."
+    },
+    {
+      "number": 67,
+      "id": 64574,
+      "key": "A",
+      "answer": "Kotak dikirim dari bengkel ke kios dan saat dibuka berisi tas; siapa yang membuat tas belum dibuktikan oleh pengamatan itu saja.",
+      "reason": "Observed handling and contents not producer identity."
+    },
+    {
+      "number": 68,
+      "id": 64576,
+      "key": "B",
+      "answer": "2 K dan 1 L.",
+      "reason": "Unique craft count satisfies both totals."
+    },
+    {
+      "number": 69,
+      "id": 64578,
+      "key": "D",
+      "answer": "Dapat dibuat 2 tempat pensil meskipun sebelum berbagi masing-masing belum dapat membuat satu pun.",
+      "reason": "Two complete groups from four sheets and two bases."
+    },
+    {
+      "number": 70,
+      "id": 64580,
+      "key": "A",
+      "answer": "Y mungkin memiliki lebih sedikit, sama banyak, atau lebih banyak buku bergambar daripada X.",
+      "reason": "Y ranges 4–10 versus X8."
+    },
+    {
+      "number": 71,
+      "id": 64582,
+      "key": "B",
+      "answer": "1 kain layak dan 2 tali layak, total 3 potong.",
+      "reason": "Deficits one cloth two strings in model craft."
+    },
+    {
+      "number": 72,
+      "id": 64584,
+      "key": "D",
+      "answer": "3 belum dicetak, 2 tercetak belum diamplop, 2 diamplop belum dikirim, 3 terkirim.",
+      "reason": "Nested groups disjoint via differences."
+    },
+    {
+      "number": 73,
+      "id": 64586,
+      "key": "B",
+      "answer": "Kios hanya memiliki dua buku untuk dijual.",
+      "reason": "Book counts: end first 1, end second 0, third 2."
+    },
+    {
+      "number": 74,
+      "id": 64588,
+      "key": "B",
+      "answer": "1 perlu perbaikan; 2 lolos belum diterima kios.",
+      "reason": "Rechecked book not additional initial ID."
+    },
+    {
+      "number": 75,
+      "id": 64590,
+      "key": "D",
+      "answer": "1 mainan.",
+      "reason": "Available four; desired five."
+    },
+    {
+      "number": 76,
+      "id": 64592,
+      "key": "C",
+      "answer": "6 gambar.",
+      "reason": "All package choices under five fictional coupons."
+    },
+    {
+      "number": 77,
+      "id": 64594,
+      "key": "B",
+      "answer": "Satu K memakai tali, satu K penjepit; satu tali lainnya untuk L.",
+      "reason": "L uses one string; remaining K types require one string and clip."
+    },
+    {
+      "number": 78,
+      "id": 64596,
+      "key": "D",
+      "answer": "Bulan pembuatan tas itu, April atau Mei.",
+      "reason": "Number 4 belongs to M April or N May; month resolves."
+    },
+    {
+      "number": 79,
+      "id": 64598,
+      "key": "C",
+      "answer": "4 judul.",
+      "reason": "Max overlap three of three, four distinct minimum."
+    },
+    {
+      "number": 80,
+      "id": 64600,
+      "key": "D",
+      "answer": "Sedikitnya 1 dan sebanyak-banyaknya 3.",
+      "reason": "Enumerate five of seven; one through three new."
+    },
+    {
+      "number": 81,
+      "id": 64602,
+      "key": "D",
+      "answer": "6 gelas.",
+      "reason": "One formerly counted eligible glass now excluded."
+    },
+    {
+      "number": 82,
+      "id": 64604,
+      "key": "C",
+      "answer": "B memenuhi kedua syarat kebutuhan pembeli; A hanya memenuhi satu syarat.",
+      "reason": "B illustrated and animal theme; A not illustrated."
+    },
+    {
+      "number": 83,
+      "id": 64606,
+      "key": "A",
+      "answer": "Sedikitnya 2 dari M; mungkin ketiganya dari M, sehingga kain dari L dalam kiriman belum pasti ada.",
+      "reason": "Both blue from M, red source L or M."
+    },
+    {
+      "number": 84,
+      "id": 64608,
+      "key": "A",
+      "answer": "A memenuhi syarat; minta izin B terlebih dahulu. Dua ilustrasi belum pasti tersedia.",
+      "reason": "A both conditions, B lacks permission, C theme mismatch."
+    },
+    {
+      "number": 85,
+      "id": 64610,
+      "key": "A",
+      "answer": "10 buku.",
+      "reason": "Four pairs plus one redeemed pair, one coupon remains."
+    },
+    {
+      "number": 86,
+      "id": 64612,
+      "key": "D",
+      "answer": "Pembayaran kedua dapat mencakup jasa memperpendek dan barang dua kancing; tidak membuktikan membeli baju baru.",
+      "reason": "Same garment service plus new goods two buttons."
+    },
+    {
+      "number": 87,
+      "id": 64614,
+      "key": "C",
+      "answer": "4 hiasan.",
+      "reason": "Enumerate all feasible craft counts; max four."
+    },
+    {
+      "number": 88,
+      "id": 64616,
+      "key": "B",
+      "answer": "Sedikitnya 1, sebanyak-banyaknya 4.",
+      "reason": "One confirmed, one excluded, three unknown."
+    },
+    {
+      "number": 89,
+      "id": 64618,
+      "key": "C",
+      "answer": "3 buku.",
+      "reason": "Independent overlap enumeration across six books with title."
+    },
+    {
+      "number": 90,
+      "id": 64620,
+      "key": "C",
+      "answer": "Jumlah judul buku cerita dalam masing-masing katalog.",
+      "reason": "Total titles do not determine counts of subcategory."
+    },
+    {
+      "number": 91,
+      "id": 64622,
+      "key": "C",
+      "answer": "Dapat dibuat 2 hiasan dari gabungan bahan; belum pasti tiap kotak sendiri dapat membuat satu.",
+      "reason": "Can pair two blue; one box may contain three red."
+    },
+    {
+      "number": 92,
+      "id": 64624,
+      "key": "C",
+      "answer": "4 kotak.",
+      "reason": "Abstract craft pair grouping after count changes."
+    },
+    {
+      "number": 93,
+      "id": 64626,
+      "key": "B",
+      "answer": "Baru satu sampul memenuhi ketiga syarat.",
+      "reason": "Image P lacks illustration Q author; R all three."
+    },
+    {
+      "number": 94,
+      "id": 64628,
+      "key": "C",
+      "answer": "Pihak mana di antara R, S, T, dan U yang juga menjadi pembeli.",
+      "reason": "Four possible buyer identities; known roles do not distinguish."
+    },
+    {
+      "number": 95,
+      "id": 64630,
+      "key": "C",
+      "answer": "Nisa menyusun, Rudi memeriksa; Nisa juga menangani pemotongan lebih dahulu.",
+      "reason": "Only Rudi can check; checker may not assemble."
+    },
+    {
+      "number": 96,
+      "id": 64632,
+      "key": "B",
+      "answer": "Dari enam awal: 2 terkirim, 1 perlu perbaikan, 3 masih siap belum dikirim.",
+      "reason": "Mutually exclusive status categories sum six."
+    },
+    {
+      "number": 97,
+      "id": 64634,
+      "key": "A",
+      "answer": "Menstempel saja ATAU membungkus saja sudah cukup, dengan tugas C disesuaikan.",
+      "reason": "A stamping B wrapping; flexible C complementary to extra role."
+    },
+    {
+      "number": 98,
+      "id": 64636,
+      "key": "B",
+      "answer": "Belum pasti, sedikitnya satu dari dua buku lain harus bergambar.",
+      "reason": "Four confirmed; threshold five needs at least one."
+    },
+    {
+      "number": 99,
+      "id": 64638,
+      "key": "A",
+      "answer": "Judul X dan pastikan benar.",
+      "reason": "Only title changed; prior author check remains valid."
+    },
+    {
+      "number": 100,
+      "id": 64640,
+      "key": "A",
+      "answer": "Kain dikirim dari L, tas 8 dibuat selesai di M, tetapi penerimaan tas di N belum terbukti.",
+      "reason": "Actual recorded events differ from planned sale/delivery."
+    }
+  ]
+}

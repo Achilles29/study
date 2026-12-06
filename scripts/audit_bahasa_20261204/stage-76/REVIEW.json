@@ -1,0 +1,306 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "9d4cecb65757cb8c0b7cc76c5147bd0ca1a22291b9efe301bfe4d11d537dd011",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "All100 originals read, no illustrations in old icon material. Repeated icon label and extremely obvious distractors, #10 mismatched menu label, #15/17/18/24 ambiguous icon/history/status semantics, #26 zoom versus brightness, #27 print confirmation, #30 bell meaning, #31/41 just one chain, #32 reopening unknown, #35 resume vs next, #43 uncertain close function, #45 legend needed, #49 missing category, #53/56/57 must define target and effects, #61 shorter possible route, #63 unsaved changes, #69/84/90 help return not guaranteed, #75/77 missing exact data, #79 draft vs send, #83 cancel with defined effect, #85 no personal info, #86 adult power, #88 print behavior, #92/94/99 near repetition, #95 trivial hard, #97 no result not absent, #98/100 next order and criteria. Revisions use explicit original fictional menu maps, comparisons of icons and labels, status vs action, category/title filters, minimal route, defined state transitions, menu hierarchy, prerequisites, and counterexamples. No real account, intrusion, technical exploit or access workflows.",
+  "selected_post_reading_corrections_draft_numbers": {
+    "1": "P Home.",
+    "7": "Q Pause.",
+    "9": "Only session2 checked, legend.",
+    "13": "Same button geometry, label R.",
+    "20": "Q repeat same section.",
+    "25": "Disabled S explicitly dashed and labeled.",
+    "31": "Tree Bahasa to Cerita Daun.",
+    "35": "Same arrow, different labels.",
+    "37": "First unfinished session2.",
+    "39": "Direct Isi→Buku labeled.",
+    "47": "Grade1 Materi S.",
+    "51": "Reverse two next moves from5, initial3.",
+    "55": "Pause vs mute by explicit rules.",
+    "60": "Read actual five vs two list.",
+    "61": "Shortest two graph edges, arrows not necessarily individually labeled.",
+    "64": "R save/stay/no copy.",
+    "67": "Full text route choices for readability; graph direct roundtrip.",
+    "69": "P1 Bacaan unfinished.",
+    "70": "Unique 3-step path Next,Awal,Next.",
+    "71": "Audio category then Hujan, flower actual artwork.",
+    "74": "P paused part2.",
+    "77": "C→D→B only.",
+    "80": "Passing Petunjuk requires3 edges.",
+    "82": "S page2 saved.",
+    "85": "Three reachable D/E/F and C impossible, no combined option ambiguity.",
+    "88": "Direct C→B.",
+    "90": "Two matching rows.",
+    "94": "Next opens part3 paused, then Play and Pause.",
+    "95": "Full choices in text, direct three via Bahasa."
+  },
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "new_numbers": [
+      1,
+      5,
+      7,
+      9,
+      13,
+      20,
+      25,
+      30,
+      31,
+      33,
+      35,
+      37,
+      39,
+      41,
+      43,
+      45,
+      47,
+      49,
+      53,
+      60,
+      61,
+      64,
+      67,
+      69,
+      71,
+      74,
+      77,
+      80,
+      82,
+      85,
+      88,
+      90,
+      95
+    ],
+    "new_source_count": 33,
+    "media_design_sha256": "0487e111272a39ac5a7e99624f0c741f995f1663309eef2b14f90cf07fd89123",
+    "media_source_sha256": "8e1e3ad8e5a72b45a09ccde4581f98e1affed8a238fbf50fc614f03a6b4cc65f",
+    "media_native_sha256": "cb4f149156591b88b71475af67f7e9aacaae4deb09c4d440f6cf48bd6b2dd257",
+    "visual_review": "All 33 new original diagram assets individually viewed in nine contact sheets, #67/71/85/95 revised and re-viewed for route readability, flower label and unique graph answers. Status legends, labels, graph arrows, categories and counts checked. Native hashes and source/native pixel equality checked.",
+    "cards": {
+      "1": {
+        "file": "revisi-digital-ikon-001.png",
+        "answer": "P",
+        "description": "P labeled home/beranda.",
+        "authored_number": 1
+      },
+      "5": {
+        "file": "revisi-digital-ikon-005.png",
+        "answer": "Q",
+        "description": "Q Contoh gambar.",
+        "authored_number": 5
+      },
+      "7": {
+        "file": "revisi-digital-ikon-007.png",
+        "answer": "Q",
+        "description": "Q pause.",
+        "authored_number": 7
+      },
+      "9": {
+        "file": "revisi-digital-ikon-009.png",
+        "answer": "Sesi 2",
+        "description": "Only session2 checked.",
+        "authored_number": 9
+      },
+      "13": {
+        "file": "revisi-digital-ikon-013.png",
+        "answer": "R",
+        "description": "R Save.",
+        "authored_number": 13
+      },
+      "20": {
+        "file": "revisi-digital-ikon-020.png",
+        "answer": "Q",
+        "description": "Q repeats same section; P next.",
+        "authored_number": 20
+      },
+      "25": {
+        "file": "revisi-digital-ikon-025.png",
+        "answer": "S",
+        "description": "S dashed and unavailable.",
+        "authored_number": 25
+      },
+      "30": {
+        "file": "revisi-digital-ikon-030.png",
+        "answer": "Q",
+        "description": "Q Awal, P previous.",
+        "authored_number": 30
+      },
+      "31": {
+        "file": "revisi-digital-ikon-031.png",
+        "answer": "Bahasa, lalu Cerita Daun",
+        "description": "Home→Bahasa→Cerita Daun; Seni has Gambar Bunga.",
+        "authored_number": 31
+      },
+      "33": {
+        "file": "revisi-digital-ikon-033.png",
+        "answer": "dua kali",
+        "description": "Current2, target4, next twice.",
+        "authored_number": 33
+      },
+      "35": {
+        "file": "revisi-digital-ikon-035.png",
+        "answer": "Q",
+        "description": "P previous page; Q back to story list.",
+        "authored_number": 35
+      },
+      "37": {
+        "file": "revisi-digital-ikon-037.png",
+        "answer": "Q",
+        "description": "First unfinished Q2; S4 unfinished later.",
+        "authored_number": 37
+      },
+      "39": {
+        "file": "revisi-digital-ikon-039.png",
+        "answer": "Kembali ke Buku",
+        "description": "Direct return Isi→Buku labeled Kembali ke Buku; separate home route.",
+        "authored_number": 39
+      },
+      "41": {
+        "file": "revisi-digital-ikon-041.png",
+        "answer": "tanda Tersimpan pada karya",
+        "description": "Status Tersimpan distinct from actions.",
+        "authored_number": 41
+      },
+      "43": {
+        "file": "revisi-digital-ikon-043.png",
+        "answer": "R",
+        "description": "R Pembahasan.",
+        "authored_number": 43
+      },
+      "45": {
+        "file": "revisi-digital-ikon-045.png",
+        "answer": "B",
+        "description": "Visited A→B→C, C selected.",
+        "authored_number": 45
+      },
+      "47": {
+        "file": "revisi-digital-ikon-047.png",
+        "answer": "S",
+        "description": "S grade1 Materi.",
+        "authored_number": 47
+      },
+      "49": {
+        "file": "revisi-digital-ikon-049.png",
+        "answer": "Q",
+        "description": "Not saved label; Q Simpan.",
+        "authored_number": 49
+      },
+      "53": {
+        "file": "revisi-digital-ikon-053.png",
+        "answer": "Beranda, Materi, Bentuk",
+        "description": "Separate Materi and Latihan, both Bentuk/Warna.",
+        "authored_number": 53
+      },
+      "60": {
+        "file": "revisi-digital-ikon-060.png",
+        "answer": "tiga",
+        "description": "Five total; two after filter.",
+        "authored_number": 60
+      },
+      "61": {
+        "file": "revisi-digital-ikon-061.png",
+        "answer": "dua",
+        "description": "Bacaan→Galeri→Gambar Awan length2; via home length3.",
+        "authored_number": 61
+      },
+      "64": {
+        "file": "revisi-digital-ikon-064.png",
+        "answer": "R",
+        "description": "R save yes, stay yes, copy no.",
+        "authored_number": 64
+      },
+      "67": {
+        "file": "revisi-digital-ikon-067.png",
+        "answer": "Gambar 2 → Petunjuk 2 → Gambar 2",
+        "description": "Direct round trip avoiding home; P alternate through home, other routes fail.",
+        "authored_number": 67
+      },
+      "69": {
+        "file": "revisi-digital-ikon-069.png",
+        "answer": "P",
+        "description": "Only P grade1 reading unfinished.",
+        "authored_number": 69
+      },
+      "71": {
+        "file": "revisi-digital-ikon-071.png",
+        "answer": "dua",
+        "description": "Audio tab then Hujan; two clicks.",
+        "authored_number": 71
+      },
+      "74": {
+        "file": "revisi-digital-ikon-074.png",
+        "answer": "Putar lalu Jeda",
+        "description": "P part2 paused, Q part3 playing.",
+        "authored_number": 74
+      },
+      "77": {
+        "file": "revisi-digital-ikon-077.png",
+        "answer": "Q",
+        "description": "C→D→B; A→B only, no C→A/B.",
+        "authored_number": 77
+      },
+      "80": {
+        "file": "revisi-digital-ikon-080.png",
+        "answer": "tiga",
+        "description": "Home→Materi→Petunjuk→Latihan is3; direct skips help.",
+        "authored_number": 80
+      },
+      "82": {
+        "file": "revisi-digital-ikon-082.png",
+        "answer": "S",
+        "description": "S both page2 and saved.",
+        "authored_number": 82
+      },
+      "85": {
+        "file": "revisi-digital-ikon-085.png",
+        "answer": "C",
+        "description": "Exactly2A→D/E/F, C reached after one not two.",
+        "authored_number": 85
+      },
+      "88": {
+        "file": "revisi-digital-ikon-088.png",
+        "answer": "C→B",
+        "description": "Direct C→B vs via A/D, no A→D needed.",
+        "authored_number": 88
+      },
+      "90": {
+        "file": "revisi-digital-ikon-090.png",
+        "answer": "dua",
+        "description": "P,S satisfy all3.",
+        "authored_number": 90
+      },
+      "95": {
+        "file": "revisi-digital-ikon-095.png",
+        "answer": "Menu → Bahasa → Daftar cerita → Cerita Bulan",
+        "description": "3 choices via Bahasa to story; alternative via Panduan4, Musik only to song.",
+        "authored_number": 95
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-01-sd/informatika-dan-literasi-digital.md",
+    "official_joint_guidance_2026": "https://www.kemendikdasmen.go.id/download/file/1697#page=32",
+    "official_school_device_guidance": "https://gurudikdas.kemendikdasmen.go.id/news/sekolah-bebas-distraksi-belajar-lebih-bermakna-mengembalikan-gawai-pada-fungsi-sejatinya",
+    "official_informatics_guide": "https://repositori.kemendikdasmen.go.id/33634/",
+    "guide_read": "Stage73 verified actual joint guidance lines681–705,738–754,315–342,838–860, proportionate and supervised child use, basic sequencing. Local topic04 icons and navigation in safe simulations. National Informatics guide Fase D–F, SD1 local enrichment.",
+    "limits": "Original paper mockups and classroom navigation only; no live login, real accounts, security circumvention, exploitation or offensive workflow. Editorial difficulty, not empirical contest calibration."
+  },
+  "difficulty_alignment": {
+    "status": "verified",
+    "ordering_sha256": "c18a01049aa1027521a129a33be1b34bc966d6b9db821aba181976d6f9e580db",
+    "draft_tiers": "30 recognition of label and simple status,30 scope/navigation and two criteria,40 route planning and graph limits, state changes, comparing two routes and multiple criteria, trace previous choices and counterexamples",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; remaining bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. 33 new source diagrams.",
+    "No previous original or unrelated image files removed."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "c81fbc8c96d7a8927b9183fde5a40b87169d1cb56958ae580ee12d78b83c5eb8",
+  "questions_read": 100,
+  "questions_reauthored": 77,
+  "questions_retained": 23,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "a450eebbb86c1f5034ab0ac770690b1bb603e5eb7fce2ff7ef398fa9031c7785",
+  "findings": "All 100 original prompts, options, keys and explanations read individually. 23 valid items retained;77 revised for natural phrasing, distinguish flag/emblem/anthem, respect in practice, safe adult care, accurate records, shared resources, evidence and multiple constraints. #39 and62 focus symbol recognition rather than geometric manipulation; #53 distinguishes illustration border; #75 models equal fields rather than real flag dimensions; #90 uses two ordinary activity constraints and no answer-position reference; #98 tracks returning a coded book rather than its permission boundary. Fourteen original media references retained, eight new illustrations checked.",
+  "images": {
+    "source_image_references": 14,
+    "kept_numbers": [
+      2,
+      8,
+      14,
+      26,
+      32,
+      39,
+      45,
+      53,
+      58,
+      61,
+      62,
+      74,
+      85,
+      98
+    ],
+    "new_numbers": [
+      64,
+      65,
+      67,
+      71,
+      75,
+      86,
+      88,
+      95
+    ],
+    "new_source_count": 8,
+    "retained_media_sha256": "1766280921adbcd3cfb154e2e05ba7fd84cf4fd75e5c7baca0995ca0b83722b9",
+    "media_source_sha256": "706042ccf33942261e59818e7ea8b50a044ecca395e6d83e72eebb68e41ea208",
+    "media_native_sha256": "c3a6f7e251fa336bd063d8602d2107cee5a28e10c65eebc210f0fdfbb0aedfc7",
+    "media_design_sha256": "37a8274fe2525dc705955749091c53f30a1154904855c9c93a0a9c967d306564",
+    "visual_review": "Original flag and fictional shared-area chart viewed; eight new illustrations viewed on two contact sheets: two display problems, placement choices, equal field models, check sheets, color pieces, two-sided checks, storage capacities, label swaps. Source and native pixels identical. All old refs kept.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/pendidikan-pancasila.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33626/1/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Earlier stage25 Panduan Pendidikan Pancasila2025 lines240–244,1666–1700,1769–1800: Fase A Fase A identity/symbols, Pancasila and nearby shared environment; local semester2 unit08. Original RESEARCH.md records official guide pp11,17–20, grade2 textbook40,45–48,56 and UU24/2009 provisions with JDIH annulment note; recognition only, not current legal advice or penalty assertions. No lyric or audio identification.. Earlier official June2026 clarification only religious CP changes. Local sequence not national chapter mandate."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic symbol identities and safe shared care;30 evidence, context, recognition, respect and ownership;40 multiple conditions, evidence coverage, scheduling, allocations and symbol label corrections",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 77 revised and 23 retained without version change. No new questions.",
+    "Fourteen references to two original images kept; eight new illustrations. No original files removed.",
+    "Flag field diagrams are teaching models, not instructions for manufacturing flags. Respectful participation accessible to different learners. Adult support for risk or damaged items; shared resources still require permission.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

@@ -1,1381 +1,1191 @@
-# Bertanya dan menjawab waktu — kelas 4 SD
+# Bertanya dan menjawab waktu — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Pilihan ganda ini melatih pemahaman dan penalaran atas teks. Keterampilan menulis atau menceritakan kembali secara mandiri tetap memerlukan tugas praktik.
 
-On school days, I eat breakfast at seven in the morning. My first class starts at eight. At nine, our class visits the library. These are the times on my morning card.
+## 1. Mudah — ID 71100
 
-When is breakfast?
+A: What time do you have breakfast?
+B: ...
 
-A. at twelve at noon
-B. at nine at night
-C. at seven in the morning
-D. at eight in the evening
+- **A.** On Monday.
+- **B.** In the kitchen.
+- **C.** At seven o'clock.
+- **D.** With my family.
 
-**Kunci: C.** Kartu menyebut breakfast pada seven in the morning, bukan waktu kegiatan lain.
+**Kunci: C.** What time menanyakan jam. At seven o'clock menjawab waktu, sedangkan pilihan lain menjawab hari, tempat, atau teman kegiatan.
 
-## 2. Mudah
+## 2. Mudah — ID 71102
 
-On school days, I eat breakfast at seven in the morning. My first class starts at eight. At nine, our class visits the library. These are the times on my morning card.
+I leave home at seven and my class begins at eight. What happens at eight?
 
-What starts at eight?
+- **A.** I have just left home.
+- **B.** I finish my class.
+- **C.** I eat dinner.
+- **D.** My class begins.
 
-A. breakfast
-B. the night bus
-C. the library visit
-D. the first class
+**Kunci: D.** Kalimat kedua menyebut class begins at eight. Leave home berlangsung pukul tujuh.
 
-**Kunci: D.** Pukul delapan dipasangkan dengan first class pada kartu pagi.
+## 3. Mudah — ID 71104
 
-## 3. Mudah
+A notice says, “The library opens at nine o'clock.” Which time should you write on your card?
 
-On school days, I eat breakfast at seven in the morning. My first class starts at eight. At nine, our class visits the library. These are the times on my morning card.
+- **A.** 9:30
+- **B.** 6:00
+- **C.** 12:00
+- **D.** 9:00
 
-When does the class visit the library?
+**Kunci: D.** Nine o'clock berarti tepat pukul sembilan, tanpa tambahan menit.
 
-A. at seven
-B. at six
-C. at eleven
-D. at nine
+## 4. Mudah — ID 71106
 
-**Kunci: D.** Keterangan at nine adalah waktu kegiatan perpustakaan.
+In the morning, Mia has breakfast at 7:00 and feeds her cat at 6:30. Which activity does she do first?
 
-## 4. Mudah
+- **A.** She feeds her cat.
+- **B.** She has breakfast.
+- **C.** She does both at 7:00.
+- **D.** She has lunch.
 
-On school days, I eat breakfast at seven in the morning. My first class starts at eight. At nine, our class visits the library. These are the times on my morning card.
+**Kunci: A.** 6:30 mendahului 7:00, sehingga memberi makan kucing lebih dahulu.
 
-Which comes first on the card?
+## 5. Mudah — ID 71108
 
-A. breakfast
-B. the first class
-C. all three at once
-D. the library visit
+Your friend says, “Our art club starts at ten.” Which question could have asked for that information?
 
-**Kunci: A.** Pukul tujuh mendahului delapan dan sembilan, sehingga sarapan paling awal dalam urutan yang diberikan.
+- **A.** Where is the art club?
+- **B.** Who is in the art club?
+- **C.** What do you make at art club?
+- **D.** What time does art club start?
 
-## 5. Mudah
+**Kunci: D.** What time does ... start? menanyakan jam mulai kegiatan yang dijawab at ten.
 
-On school days, I eat breakfast at seven in the morning. My first class starts at eight. At nine, our class visits the library. These are the times on my morning card.
+## 6. Mudah — ID 71110
 
-Which question asks about a time?
 
-A. Who has the red book?
-B. Where is the garden?
-C. What colour is your bag?
-D. What time does your first class start?
 
-**Kunci: D.** Ungkapan what time meminta waktu. Kata tanya pada tiga pilihan lain meminta warna, orang atau tempat.
+![Kartu pengalaman](gambar/clock-0730.png)
 
-## 6. Mudah
+ “Excuse me, what time is it?” Which is the best reply?
 
+- **A.** It's half past six.
+- **B.** It's seven o'clock.
+- **C.** It's a quarter past seven.
+- **D.** It's half past seven.
 
+**Kunci: D.** Jarum panjang pada angka 6 menunjukkan 30 menit dan jarum pendek berada antara 7 dan 8. Half past seven = 7:30.
 
-![Ilustrasi soal](gambar/clock-0730.png)
+## 7. Mudah — ID 71112
 
- This clock is a learning picture. The minute hand points to six. The hour hand is between seven and eight. The clock face does not show whether it is morning or evening.
 
-What time does the clock show?
 
-A. eight o'clock
-B. half past six
-C. seven o'clock
-D. half past seven
+![Kartu pengalaman](gambar/clock-0730.png)
 
-**Kunci: D.** Jarum menit pada enam berarti tiga puluh menit, dengan jam di antara tujuh/delapan menunjukkan 7.30.
+ Which hand tells us that the hour is between seven and eight?
 
-## 7. Mudah
+- **A.** the long hand
+- **B.** the short hand
+- **C.** both hands point at eight
+- **D.** the numbers on the clock only
 
+**Kunci: B.** Jarum pendek menunjukkan jam dan posisinya antara tujuh dan delapan.
 
+## 8. Mudah — ID 71114
 
-![Ilustrasi soal](gambar/clock-0730.png)
 
- This clock is a learning picture. The minute hand points to six. The hour hand is between seven and eight. The clock face does not show whether it is morning or evening.
 
-Which hand is between seven and eight?
+![Kartu pengalaman](gambar/clock-0730.png)
 
-A. both hands
-B. the hour hand
-C. the minute hand
-D. neither hand
+ Look at the long hand. How many minutes past the hour does it show?
 
-**Kunci: B.** Teks dan gambar membedakan jarum jam di antara tujuh dan delapan dari jarum menit pada enam.
+- **A.** thirty minutes
+- **B.** six minutes
+- **C.** fifteen minutes
+- **D.** sixty minutes
 
-## 8. Mudah
+**Kunci: A.** Angka enam pada jarum menit menandai enam kali lima menit, yaitu 30.
 
+## 9. Mudah — ID 71116
 
 
-![Ilustrasi soal](gambar/clock-0730.png)
 
- This clock is a learning picture. The minute hand points to six. The hour hand is between seven and eight. The clock face does not show whether it is morning or evening.
+![Kartu pengalaman](gambar/clock-0730.png)
 
-Where does the minute hand point?
+ A pupil wants to copy the time on a digital clock. Which entry is right?
 
-A. six
-B. seven
-C. twelve
-D. eight
+- **A.** 6:07
+- **B.** 8:30
+- **C.** 7:30
+- **D.** 7:06
 
-**Kunci: A.** Posisi jarum menit disebut dan digambar pada angka enam.
+**Kunci: C.** Posisi kedua jarum menunjukkan tujuh lewat tiga puluh menit.
 
-## 9. Mudah
+## 10. Mudah — ID 71118
 
 
 
-![Ilustrasi soal](gambar/clock-0730.png)
+![Kartu pengalaman](gambar/clock-0730.png)
 
- This clock is a learning picture. The minute hand points to six. The hour hand is between seven and eight. The clock face does not show whether it is morning or evening.
+ This is the time of Lina's breakfast before school. Which note matches her breakfast time?
 
-Which digital time matches the clock?
+- **A.** 7:30 p.m.
+- **B.** 6:30 a.m.
+- **C.** 7:30 a.m.
+- **D.** 8:30 p.m.
 
-A. 6:30
-B. 7:00
-C. 7:30
-D. 8:00
+**Kunci: C.** Gambar menunjukkan 7:30; konteks breakfast before school menentukan pagi (a.m.).
 
-**Kunci: C.** Bentuk digital tujuh lewat tiga puluh menit ialah 7:30, sesuai hubungan kedua jarum.
+## 11. Mudah — ID 71120
 
-## 10. Mudah
+On the club board, music is on Tuesday and art is on Thursday. “When is music club?”
 
+- **A.** On Thursday.
+- **B.** On Tuesday.
+- **C.** At ten o'clock.
+- **D.** At the art table.
 
+**Kunci: B.** When dapat dijawab hari apabila jadwal memuat hari; music dijadwalkan Selasa.
 
-![Ilustrasi soal](gambar/clock-0730.png)
+## 12. Mudah — ID 71122
 
- This clock is a learning picture. The minute hand points to six. The hour hand is between seven and eight. The clock face does not show whether it is morning or evening.
+Our art lesson starts ... eleven o'clock. Which word belongs in the gap?
 
-What cannot be known from this clock face alone?
+- **A.** on
+- **B.** at
+- **C.** in
+- **D.** for
 
-A. that the hour hand is between seven and eight
-B. the minute-hand position
-C. whether it is morning or evening
-D. that it is half past seven
+**Kunci: B.** At digunakan untuk waktu tepat pada jam tertentu: at eleven o'clock.
 
-**Kunci: C.** Jam berjarum tidak menunjukkan a.m./p.m. tanpa konteks tambahan, meskipun posisi jarum dan angka waktunya dapat dibaca.
+## 13. Mudah — ID 71124
 
-## 11. Mudah
+Wednesday: Reading, 9 a.m.; Art, 10 a.m.; Music, 11 a.m. What is the nine o'clock activity?
 
-The club card says: Monday, art at ten; Tuesday, music at eleven; Wednesday, reading at nine. Each activity is on the day written next to it.
+- **A.** art
+- **B.** reading
+- **C.** music
+- **D.** lunch
 
-On which day is music?
+**Kunci: B.** Jadwal mengaitkan Reading dengan 9 a.m.
 
-A. Wednesday
-B. Tuesday
-C. Monday
-D. Sunday
+## 14. Mudah — ID 71126
 
-**Kunci: B.** Music dipasangkan dengan Tuesday, bukan urutan hari lain.
+The teacher tells us, “Music is at eleven on Tuesday.” Which note should you keep?
 
-## 12. Mudah
+- **A.** Tuesday, music, 10:00
+- **B.** Thursday, music, 11:00
+- **C.** Tuesday, art, 11:00
+- **D.** Tuesday, music, 11:00
 
-The club card says: Monday, art at ten; Tuesday, music at eleven; Wednesday, reading at nine. Each activity is on the day written next to it.
+**Kunci: D.** Catatan harus mempertahankan hari Selasa, kegiatan musik, dan pukul 11.
 
-What time is art on Monday?
+## 15. Mudah — ID 71128
 
-A. nine
-B. ten
-C. twelve
-D. eleven
+The class picnic is on Friday. We make a card the day before the picnic. When do we make the card?
 
-**Kunci: B.** Kartu menyebut art at ten pada Monday.
+- **A.** on Thursday
+- **B.** on Saturday
+- **C.** on Wednesday
+- **D.** on Monday
 
-## 13. Mudah
+**Kunci: A.** The day before berarti hari sebelumnya; sebelum Friday adalah Thursday.
 
-The club card says: Monday, art at ten; Tuesday, music at eleven; Wednesday, reading at nine. Each activity is on the day written next to it.
+## 16. Mudah — ID 71130
 
-Which activity starts at nine on Wednesday?
+Nora reads at 8 a.m. Which phrase means the same thing?
 
-A. music
-B. reading
-C. art
-D. swimming
+- **A.** eight in the evening
+- **B.** eight in the morning
+- **C.** eight at night
+- **D.** eight hours later
 
-**Kunci: B.** Reading adalah kegiatan yang dihubungkan dengan Wednesday dan nine.
+**Kunci: B.** 8 a.m. adalah pukul delapan pagi atau eight in the morning.
 
-## 14. Mudah
+## 17. Mudah — ID 71132
 
-The club card says: Monday, art at ten; Tuesday, music at eleven; Wednesday, reading at nine. Each activity is on the day written next to it.
+Sam has dinner at six in the evening. How is this time usually written?
 
-Which line copies the music entry correctly?
+- **A.** 6 a.m.
+- **B.** 12 p.m.
+- **C.** 12 a.m.
+- **D.** 6 p.m.
 
-A. Wednesday: music at ten.
-B. Monday: music at eleven.
-C. Tuesday: music at nine.
-D. Tuesday: music at eleven.
+**Kunci: D.** Six in the evening adalah 6 p.m., bukan pagi.
 
-**Kunci: D.** Salinan yang tepat mempertahankan hari, kegiatan dan pukulnya sekaligus.
+## 18. Mudah — ID 71134
 
-## 15. Mudah
+A: Is your swimming lesson in the morning?
+B: No, it's at four in the afternoon.
+Which time does B mean?
 
-The club card says: Monday, art at ten; Tuesday, music at eleven; Wednesday, reading at nine. Each activity is on the day written next to it.
+- **A.** 4 p.m.
+- **B.** 4 a.m.
+- **C.** 12 p.m.
+- **D.** 8 p.m.
 
-How many different days are listed?
+**Kunci: A.** Four in the afternoon berarti empat sore (4 p.m.).
 
-A. three
-B. two
-C. four
-D. one
+## 19. Mudah — ID 71136
 
-**Kunci: A.** Hari yang tercantum Monday, Tuesday dan Wednesday, tiga hari berbeda.
+Eva starts school at 8 a.m. and starts her evening story at 8 p.m. Which activity happens first on the same day?
 
-## 16. Mudah
+- **A.** She starts her evening story.
+- **B.** They start at the same time.
+- **C.** She starts school.
+- **D.** Neither has a time.
 
-Nora reads at 8 a.m. before school. Her brother reads at 8 p.m. after dinner. The number on the hour is the same, but the parts of the day are different.
+**Kunci: C.** 8 a.m. lebih awal daripada 8 p.m. pada hari yang sama.
 
-When does Nora read?
+## 20. Mudah — ID 71138
 
-A. midnight
-B. eight in the morning
-C. eight hours after dinner
-D. eight in the evening
+Choose the phrase that means “sebelum makan malam”.
 
-**Kunci: B.** A.m. pada konteks sebelum sekolah menunjukkan delapan pagi.
+- **A.** before dinner
+- **B.** after dinner
+- **C.** during lunch
+- **D.** at midnight
 
-## 17. Mudah
+**Kunci: A.** Before berarti sebelum, dinner dalam konteks ini makan malam.
 
-Nora reads at 8 a.m. before school. Her brother reads at 8 p.m. after dinner. The number on the hour is the same, but the parts of the day are different.
+## 21. Mudah — ID 71140
 
-When does her brother read?
+The class has lunch at twelve noon. Choose the matching time.
 
-A. noon
-B. eight in the morning
-C. seven in the morning
-D. eight in the evening
+- **A.** 12 a.m.
+- **B.** 12 p.m.
+- **C.** 1 p.m.
+- **D.** 11 a.m.
 
-**Kunci: D.** P.m. disertai keterangan after dinner menunjukkan delapan malam pada cerita.
+**Kunci: B.** Twelve noon berarti 12 p.m. (tengah hari).
 
-## 18. Mudah
+## 22. Mudah — ID 71142
 
-Nora reads at 8 a.m. before school. Her brother reads at 8 p.m. after dinner. The number on the hour is the same, but the parts of the day are different.
+A: When does the lesson finish?
+B: ...
 
-What is the same in the two times?
+- **A.** For forty minutes.
+- **B.** In Room Two.
+- **C.** With Miss Lee.
+- **D.** At one in the afternoon.
 
-A. the hour number eight
-B. both happen before school
-C. both happen at noon
-D. the part of the day
+**Kunci: D.** When does ... finish? meminta waktu akhir yang dijawab at one in the afternoon. For menyatakan durasi.
 
-**Kunci: A.** Keduanya memakai angka delapan, sedangkan pagi/malam berbeda dan disebut secara tegas.
+## 23. Mudah — ID 71144
 
-## 19. Mudah
+It is noon now. The next lesson starts at one in the afternoon. How long until the lesson?
 
-Nora reads at 8 a.m. before school. Her brother reads at 8 p.m. after dinner. The number on the hour is the same, but the parts of the day are different.
+- **A.** half an hour
+- **B.** two hours
+- **C.** twelve hours
+- **D.** one hour
 
-Which note keeps the difference?
+**Kunci: D.** 12:00 siang sampai 13:00 berselisih satu jam.
 
-A. Both: 8 p.m.
-B. Both: 8 a.m.
-C. Nora: 8 a.m.; brother: 8 p.m.
-D. Nora: noon; brother: midnight.
+## 24. Mudah — ID 71146
 
-**Kunci: C.** Catatan yang sesuai menjaga kedua penanda waktu, bukan hanya angka delapan.
+The library opens at eight and closes at eleven. Which word means the opposite of opens here?
 
-## 20. Mudah
+- **A.** starts
+- **B.** closes
+- **C.** begins
+- **D.** visits
 
-Nora reads at 8 a.m. before school. Her brother reads at 8 p.m. after dinner. The number on the hour is the same, but the parts of the day are different.
+**Kunci: B.** Closes berarti tutup atau mengakhiri waktu buka, kebalikan opens pada jadwal.
 
-Which phrase means after dinner in this story?
+## 25. Mudah — ID 71148
 
-A. sesudah makan malam
-B. sebelum tengah hari
-C. sebelum sarapan
-D. saat pelajaran pagi
+A: What time do you go to bed?
+B: At nine at night.
+Which written time is correct?
 
-**Kunci: A.** Dinner dalam konteks malam diikuti kegiatan membaca. After berarti sesudah, bukan sebelum.
+- **A.** 9 a.m.
+- **B.** 12 p.m.
+- **C.** 12 a.m.
+- **D.** 9 p.m.
 
-## 21. Mudah
+**Kunci: D.** Nine at night menunjukkan pukul sembilan malam, 9 p.m.
 
-Lunch starts at twelve noon. The next class starts at one in the afternoon. The teacher asks pupils to be ready at one. This card does not say when lunch finishes.
+## 26. Mudah — ID 71150
 
-When does lunch start?
+Ravi starts his drawing at 9:00 and finishes at 9:30. How long does he draw?
 
-A. one in the afternoon
-B. twelve noon
-C. eleven at night
-D. twelve midnight
+- **A.** one hour
+- **B.** half an hour
+- **C.** a quarter of an hour
+- **D.** two hours
 
-**Kunci: B.** Twelve noon berarti tengah hari dan menjadi awal makan siang.
+**Kunci: B.** 9:30−9:00 = 30 menit, half an hour.
 
-## 22. Mudah
+## 27. Mudah — ID 71152
 
-Lunch starts at twelve noon. The next class starts at one in the afternoon. The teacher asks pupils to be ready at one. This card does not say when lunch finishes.
+The reading corner opens at half past nine. What time is that in digits?
 
-When does the next class start?
+- **A.** 9:15
+- **B.** 9:30
+- **C.** 9:45
+- **D.** 10:30
 
-A. twelve noon
-B. one at night
-C. two in the morning
-D. one in the afternoon
+**Kunci: B.** Half past nine berarti sembilan lewat setengah jam.
 
-**Kunci: D.** Pukul satu siang disebut sebagai awal kelas berikutnya dan waktu siap.
+## 28. Mudah — ID 71154
 
-## 23. Mudah
+“The game starts at ten and ends at eleven.” Which question is answered by eleven?
 
-Lunch starts at twelve noon. The next class starts at one in the afternoon. The teacher asks pupils to be ready at one. This card does not say when lunch finishes.
+- **A.** What time does the game start?
+- **B.** How long is the game?
+- **C.** What time does the game end?
+- **D.** Where is the game?
 
-How long is it from twelve noon to one in the afternoon?
+**Kunci: C.** End berarti berakhir, dan kalimat menyebut akhir pada eleven.
 
-A. twelve hours
-B. half an hour
-C. two hours
-D. one hour
+## 29. Mudah — ID 71156
 
-**Kunci: D.** Dari pukul dua belas siang sampai satu siang berselisih satu jam.
+At 8:00 we put up the poster. At 8:20 we open the room. At 8:30 the talk begins. What happens just before the talk?
 
-## 24. Mudah
+- **A.** We put up the poster.
+- **B.** We close the room.
+- **C.** We open the room.
+- **D.** We begin the talk twice.
 
-Lunch starts at twelve noon. The next class starts at one in the afternoon. The teacher asks pupils to be ready at one. This card does not say when lunch finishes.
+**Kunci: C.** Kegiatan tepat sebelum 8:30 pada jadwal adalah membuka ruang pukul 8:20.
 
-Which detail is not given?
+## 30. Mudah — ID 71158
 
-A. the lunch starting time
-B. the lunch finishing time
-C. the time to be ready
-D. the next class starting time
+The school play starts at 7 p.m. Which phrase can replace 7 p.m.?
 
-**Kunci: B.** Kartu menyebut awal makan dan awal kelas, tetapi secara tegas tidak menyebut akhir makan.
+- **A.** seven in the morning
+- **B.** seven in the evening
+- **C.** seven at noon
+- **D.** seven minutes later
 
-## 25. Mudah
+**Kunci: B.** 7 p.m. berarti tujuh malam/evening, bukan pagi.
 
-Lunch starts at twelve noon. The next class starts at one in the afternoon. The teacher asks pupils to be ready at one. This card does not say when lunch finishes.
+## 31. Sedang — ID 71160
 
-Which time is one in the afternoon?
 
-A. 1 a.m.
-B. 12 a.m.
-C. 12 p.m.
-D. 1 p.m.
 
-**Kunci: D.** One in the afternoon dinyatakan 1 p.m.; 12 p.m. adalah tengah hari yang merupakan waktu berbeda.
+![Kartu pengalaman](gambar/clock-0415.png)
 
-## 26. Mudah
+ The school show starts at the time on the clock, in the afternoon. Which invitation gives the correct time?
 
-At nine we put out the books. At half past nine we open the reading corner. At ten we begin the story. These three times are all in the morning.
+- **A.** Please come at 4:45 p.m.
+- **B.** Please come at 4:15 a.m.
+- **C.** Please come at 4:15 p.m.
+- **D.** Please come at 3:45 p.m.
 
-What happens at nine?
+**Kunci: C.** Jarum panjang pada 3 menunjukkan 15 menit; jarum jam sedikit lewat 4. Afternoon menentukan p.m.
 
-A. everyone goes home
-B. the books are put out
-C. the story begins
-D. the corner closes
+## 32. Sedang — ID 71162
 
-**Kunci: B.** Sembilan menjadi waktu menyiapkan buku, bukan awal cerita pukul sepuluh.
 
-## 27. Mudah
 
-At nine we put out the books. At half past nine we open the reading corner. At ten we begin the story. These three times are all in the morning.
+![Kartu pengalaman](gambar/clock-0415.png)
 
-When does the reading corner open?
+ A pupil says, “It's a quarter past four.” Which reply agrees with the clock?
 
-A. nine o'clock
-B. half past nine
-C. ten o'clock
-D. half past ten
+- **A.** Yes, it's fifteen minutes past four.
+- **B.** Yes, it's fifteen minutes to five.
+- **C.** Yes, it's thirty minutes past four.
+- **D.** No, it's exactly four.
 
-**Kunci: B.** Half past nine adalah 09.30 sesuai kartu.
+**Kunci: A.** Quarter past menunjukkan 15 menit setelah jam yang disebut; jam menunjukkan 4:15.
 
-## 28. Mudah
+## 33. Sedang — ID 71164
 
-At nine we put out the books. At half past nine we open the reading corner. At ten we begin the story. These three times are all in the morning.
 
-What starts at ten?
 
-A. putting out the books
-B. dinner
-C. the story
-D. opening the corner for the first time
+![Kartu pengalaman](gambar/clock-0415.png)
 
-**Kunci: C.** Kegiatan yang dimulai pukul sepuluh ialah the story.
+ What will the clock show fifteen minutes later?
 
-## 29. Mudah
+- **A.** a quarter to four
+- **B.** a quarter to five
+- **C.** half past four
+- **D.** half past three
 
-At nine we put out the books. At half past nine we open the reading corner. At ten we begin the story. These three times are all in the morning.
+**Kunci: C.** 4:15 + 15 menit = 4:30, half past four.
 
-Which is the correct order?
+## 34. Sedang — ID 71166
 
-A. all three happen at nine
-B. open the corner, begin the story, put out books
-C. put out books, open the corner, begin the story
-D. begin the story, open the corner, put out books
 
-**Kunci: C.** Urutan mengikuti 09.00, 09.30 lalu 10.00, sehingga tiga kegiatan tidak berlangsung serentak.
 
-## 30. Mudah
+![Kartu pengalaman](gambar/clock-0415.png)
 
-At nine we put out the books. At half past nine we open the reading corner. At ten we begin the story. These three times are all in the morning.
+ The clock shows when the play begins. Kim arrives at ten past four, on the same afternoon. How early is Kim?
 
-Which part of the day applies to all three times?
+- **A.** five minutes early
+- **B.** ten minutes late
+- **C.** fifteen minutes early
+- **D.** five minutes late
 
-A. after midnight
-B. morning
-C. night
-D. evening
+**Kunci: A.** Ten past four = 4:10; awal 4:15. Kim datang lima menit lebih awal.
 
-**Kunci: B.** Kalimat akhir menetapkan ketiganya pada pagi hari; jarum atau angka saja tidak perlu dipakai menebak bagian hari.
+## 35. Sedang — ID 71168
 
-## 31. Sedang
 
 
+![Kartu pengalaman](gambar/clock-0415.png)
 
-![Ilustrasi soal](gambar/clock-0415.png)
+ A practice session ends at the time shown. It began half an hour earlier. When did it begin?
 
- The show starts at a quarter past four in the afternoon. A quarter of an hour is fifteen minutes. The clock shows the starting time.
+- **A.** a quarter past four
+- **B.** half past four
+- **C.** a quarter to four
+- **D.** a quarter to five
 
-Which digital time is the start?
+**Kunci: C.** 4:15 dikurangi 30 menit menjadi 3:45, a quarter to four.
 
-A. 3:45 p.m.
-B. 4:45 p.m.
-C. 4:15 p.m.
-D. 4:00 p.m.
+## 36. Sedang — ID 71170
 
-**Kunci: C.** Quarter past four berarti empat lewat lima belas menit, disertai afternoon sehingga p.m.
 
-## 32. Sedang
 
+![Kartu pengalaman](gambar/clock-0445.png)
 
+ “The club closes at the time on this clock.” Which sentence means the same thing?
 
-![Ilustrasi soal](gambar/clock-0415.png)
+- **A.** The club closes at a quarter past four.
+- **B.** The club closes at a quarter past five.
+- **C.** The club closes at half past four.
+- **D.** The club closes at a quarter to five.
 
- The show starts at a quarter past four in the afternoon. A quarter of an hour is fifteen minutes. The clock shows the starting time.
+**Kunci: D.** Jam menunjukkan 4:45, lima belas menit sebelum lima.
 
-Which phrase has the same meaning?
+## 37. Sedang — ID 71172
 
-A. fifteen minutes after four
-B. forty-five minutes after four
-C. four hours after fifteen
-D. fifteen minutes before four
 
-**Kunci: A.** Past pada ungkapan ini menunjuk menit setelah jam empat, bukan sebelum.
 
-## 33. Sedang
+![Kartu pengalaman](gambar/clock-0445.png)
 
+ A lesson begins at the time on the clock and lasts fifteen minutes. What time does it end?
 
+- **A.** half past four
+- **B.** a quarter past five
+- **C.** five o'clock
+- **D.** a quarter to five
 
-![Ilustrasi soal](gambar/clock-0415.png)
+**Kunci: C.** 4:45 + 15 menit = 5:00, five o'clock.
 
- The show starts at a quarter past four in the afternoon. A quarter of an hour is fifteen minutes. The clock shows the starting time.
+## 38. Sedang — ID 71174
 
-Where is the minute hand at the start?
 
-A. on four
-B. on twelve
-C. on three
-D. on nine
 
-**Kunci: C.** Lima belas menit ditunjukkan jarum menit pada angka tiga; jarum jam sedikit lewat empat.
+![Kartu pengalaman](gambar/clock-0445.png)
 
-## 34. Sedang
+ Which correction should you make to the note “four fifteen”?
 
+- **A.** Write “five fifteen” instead.
+- **B.** Keep “four fifteen”.
+- **C.** Write “four thirty” instead.
+- **D.** Write “four forty-five” instead.
 
+**Kunci: D.** Jarum panjang pada 9 berarti 45 menit; jam berada menjelang 5, sehingga four forty-five.
 
-![Ilustrasi soal](gambar/clock-0415.png)
+## 39. Sedang — ID 71176
 
- The show starts at a quarter past four in the afternoon. A quarter of an hour is fifteen minutes. The clock shows the starting time.
 
-A pupil arrives at four. How long until the start?
 
-A. fifteen minutes
-B. five minutes
-C. one hour
-D. forty-five minutes
+![Kartu pengalaman](gambar/clock-0445.png)
 
-**Kunci: A.** Pukul 16.00 sampai 16.15 berselisih lima belas menit.
+ A painting activity ends at the time shown. The last twenty minutes are for cleaning the desk. When does the cleaning begin?
 
-## 35. Sedang
+- **A.** 4:15
+- **B.** 4:25
+- **C.** 4:35
+- **D.** 5:05
 
+**Kunci: B.** Waktu akhir 4:45; 20 menit sebelumnya adalah 4:25.
 
+## 40. Sedang — ID 71178
 
-![Ilustrasi soal](gambar/clock-0415.png)
 
- The show starts at a quarter past four in the afternoon. A quarter of an hour is fifteen minutes. The clock shows the starting time.
 
-Which question asks about the same starting time?
+![Kartu pengalaman](gambar/clock-0445.png)
 
-A. Who made every chair?
-B. Is the show a green poster?
-C. Does the show start at a quarter past four?
-D. How many doors does the school have?
+ Jo expects to finish at a quarter past four, but finishes at the time on the clock. How much later does Jo finish?
 
-**Kunci: C.** Pertanyaan pertama mempertahankan objek dan rincian waktu yang sedang dibahas.
+- **A.** half an hour
+- **B.** a quarter of an hour
+- **C.** one hour
+- **D.** forty-five minutes
 
-## 36. Sedang
+**Kunci: A.** A quarter past four adalah 4:15, jam menunjukkan 4:45. Selisih 30 menit.
 
+## 41. Sedang — ID 71180
 
+Notice: “The reading club begins at nine.” Update: “Please come half an hour later today.” What is the new time?
 
-![Ilustrasi soal](gambar/clock-0445.png)
+- **A.** 8:30
+- **B.** 9:30
+- **C.** 9:15
+- **D.** 10:30
 
- The second card says “a quarter to five in the afternoon”. It describes a time fifteen minutes before five, not fifteen minutes after four.
+**Kunci: B.** Half an hour later menggeser 9:00 maju 30 menit menjadi 9:30.
 
-What time does this card mean?
+## 42. Sedang — ID 71182
 
-A. 4:15 p.m.
-B. 5:45 p.m.
-C. 5:15 p.m.
-D. 4:45 p.m.
+The music club starts at 10:15 a.m. It lasts forty-five minutes. Which announcement is correct?
 
-**Kunci: D.** Lima belas menit sebelum pukul lima ialah 16.45 atau 4:45 p.m.
+- **A.** Music club finishes at half past ten.
+- **B.** Music club finishes at eleven.
+- **C.** Music club finishes at a quarter past eleven.
+- **D.** Music club finishes at noon.
 
-## 37. Sedang
+**Kunci: B.** 10:15 + 45 menit = 11:00.
 
+## 43. Sedang — ID 71184
 
+The art class moves from Room A to Room B. It still begins at half past two. What has changed?
 
-![Ilustrasi soal](gambar/clock-0445.png)
+- **A.** the time, but not the room
+- **B.** both the room and the time
+- **C.** the room, but not the time
+- **D.** neither the room nor the time
 
- The second card says “a quarter to five in the afternoon”. It describes a time fifteen minutes before five, not fifteen minutes after four.
+**Kunci: C.** Moves menyatakan tempat berpindah; still begins menunjukkan waktu tetap 2:30.
 
-How long from this time until five?
+## 44. Sedang — ID 71186
 
-A. thirty minutes
-B. forty-five minutes
-C. fifteen minutes
-D. one hour
+A: Does the talk begin at ten?
+B: No, it begins fifteen minutes earlier.
+What time is the talk?
 
-**Kunci: C.** Kartu mendefinisikan quarter to sebagai lima belas menit sebelum jam berikutnya.
+- **A.** a quarter past ten
+- **B.** half past nine
+- **C.** ten o'clock
+- **D.** a quarter to ten
 
-## 38. Sedang
+**Kunci: D.** Fifteen minutes earlier dari 10:00 adalah 9:45, a quarter to ten.
 
+## 45. Sedang — ID 71188
 
+“Our art club meets at three for an hour.” Which question is answered by for an hour?
 
-![Ilustrasi soal](gambar/clock-0445.png)
+- **A.** What time does art club begin?
+- **B.** On which day does art club meet?
+- **C.** How long does art club meet?
+- **D.** Where does art club meet?
 
- The second card says “a quarter to five in the afternoon”. It describes a time fifteen minutes before five, not fifteen minutes after four.
+**Kunci: C.** For an hour menyatakan lama kegiatan; How long menanyakan durasi.
 
-Where does the minute hand point?
+## 46. Sedang — ID 71190
 
-A. three
-B. five
-C. twelve
-D. nine
+The story starts at ten. It takes twenty minutes to put out the books, and the books must be ready by ten. What is the latest time to start?
 
-**Kunci: D.** Empat puluh lima menit ditunjukkan jarum menit pada angka sembilan.
+- **A.** 9:50
+- **B.** 9:40
+- **C.** 10:20
+- **D.** 10:00
 
-## 39. Sedang
+**Kunci: B.** By ten berarti paling lambat pukul 10. Kurangi 20 menit untuk waktu mulai paling akhir, 9:40.
 
+## 47. Sedang — ID 71192
 
+The reading room is open from 9:30 to 10:30. The club will read for twenty minutes. Which plan fits inside these opening times?
 
-![Ilustrasi soal](gambar/clock-0445.png)
+- **A.** start at 9:20
+- **B.** start at 10:05
+- **C.** start at 10:15
+- **D.** start at 10:30
 
- The second card says “a quarter to five in the afternoon”. It describes a time fifteen minutes before five, not fifteen minutes after four.
+**Kunci: B.** Mulai 10:05 berakhir 10:25 di dalam jam buka; pilihan lain mulai terlalu awal atau selesai terlalu akhir.
 
-Which sentence corrects “quarter to five means 4:15”?
+## 48. Sedang — ID 71194
 
-A. It means any time in the afternoon.
-B. It means 4:45, fifteen minutes before five.
-C. It means exactly four.
-D. It means 5:15, fifteen minutes after five.
+The talk starts at 9:50 and lasts twenty minutes. Its new length is fifteen minutes. What is the new finishing time if it begins at the same time?
 
-**Kunci: B.** Koreksi perlu membedakan to dan past; 4:15 adalah quarter past four, bukan quarter to five.
+- **A.** 10:05
+- **B.** 10:10
+- **C.** 10:15
+- **D.** 9:55
 
-## 40. Sedang
+**Kunci: A.** Mulai tetap 9:50, tambah durasi baru 15 menit menjadi 10:05.
 
+## 49. Sedang — ID 71196
 
+The class must finish a ten-minute task before 9:45. Which starting time is too late?
 
-![Ilustrasi soal](gambar/clock-0445.png)
+- **A.** 9:25
+- **B.** 9:30
+- **C.** 9:40
+- **D.** 9:34
 
- The second card says “a quarter to five in the afternoon”. It describes a time fifteen minutes before five, not fifteen minutes after four.
+**Kunci: C.** Mulai 9:40 selesai 9:50. Awal lain selesai sebelum 9:45, termasuk 9:34 sampai 9:44.
 
-How much later is 4:45 than 4:15?
+## 50. Sedang — ID 71198
 
-A. thirty minutes
-B. fifteen minutes
-C. forty-five minutes
-D. one hour
+“Return the book by 11:00.” Which action follows the instruction?
 
-**Kunci: A.** Selisih menit 45−15=30 pada jam yang sama.
+- **A.** Return it at 11:05.
+- **B.** Begin reading at noon.
+- **C.** Keep it until 11:30.
+- **D.** Return it at 10:55.
 
-## 41. Sedang
+**Kunci: D.** By 11:00 berarti paling lambat jam 11. Pengembalian 10:55 memenuhi batas.
 
-The first notice says the talk starts at nine and lasts one hour. A new notice says “Start fifteen minutes later. Keep the same length.” Only the time changes; the room stays the same.
+## 51. Sedang — ID 71200
 
-What is the new starting time?
+In a game, Bus A leaves at 8:10 and arrives at 8:35. Bus B leaves at 8:15 and arrives at 8:30. Which bus arrives first?
 
-A. 10:15
-B. 9:15
-C. 9:00
-D. 8:45
+- **A.** Bus A.
+- **B.** Both arrive together.
+- **C.** Bus B.
+- **D.** Neither has an arrival time.
 
-**Kunci: B.** Fifteen minutes later menggeser pukul sembilan maju lima belas menit menjadi 09.15.
+**Kunci: C.** A tiba pukul 8:35; B tiba 8:30 walau berangkat lebih akhir. Arrival berarti waktu tiba.
 
-## 42. Sedang
+## 52. Sedang — ID 71202
 
-The first notice says the talk starts at nine and lasts one hour. A new notice says “Start fifteen minutes later. Keep the same length.” Only the time changes; the room stays the same.
+The model train leaves at 8:45 and arrives at 9:10. How long is the journey?
 
-What is the new finishing time?
+- **A.** fifteen minutes
+- **B.** thirty-five minutes
+- **C.** twenty-five minutes
+- **D.** forty-five minutes
 
-A. 9:15
-B. 10:15
-C. 11:00
-D. 10:00
+**Kunci: C.** 15 menit menuju 9:00 ditambah 10 menit menghasilkan 25 menit.
 
-**Kunci: B.** Durasi satu jam tetap. Satu jam sesudah awal baru 09.15 ialah 10.15.
+## 53. Sedang — ID 71204
 
-## 43. Sedang
+Kim reads from 8:20 to 8:50. Sam reads from 8:35 to 9:00. Who reads for longer?
 
-The first notice says the talk starts at nine and lasts one hour. A new notice says “Start fifteen minutes later. Keep the same length.” Only the time changes; the room stays the same.
+- **A.** Kim, by five minutes.
+- **B.** Sam, by five minutes.
+- **C.** Kim, by fifteen minutes.
+- **D.** They read for the same length of time.
 
-What stays unchanged?
+**Kunci: A.** Kim 30 menit dan Sam 25 menit. Selisih 5 menit.
 
-A. every time on the old notice
-B. the finishing time
-C. the room and the talk length
-D. the starting time
+## 54. Sedang — ID 71206
 
-**Kunci: C.** Pengumuman secara tegas mempertahankan ruang serta durasi, sedangkan awal dan akibatnya akhir berubah.
+A model ferry leaves at 11:10 and reaches the other side at 11:35. Which question is answered by 11:35?
 
-## 44. Sedang
+- **A.** What time does the ferry leave?
+- **B.** How long is the trip?
+- **C.** How many ferries are there?
+- **D.** What time does the ferry arrive?
 
-The first notice says the talk starts at nine and lasts one hour. A new notice says “Start fifteen minutes later. Keep the same length.” Only the time changes; the room stays the same.
+**Kunci: D.** Arrive berarti tiba. 11:35 waktu tiba, sedangkan 11:10 waktu berangkat.
 
-Which line copies the update correctly?
+## 55. Sedang — ID 71208
 
-A. 9:00–10:00, same room.
-B. 9:15–10:00, same room.
-C. 9:00–10:15, new room.
-D. 9:15–10:15, same room.
+A coach says, “The game lasts from 8:50 until half past nine.” Which note is correct?
 
-**Kunci: D.** Catatan pertama mempertahankan pergeseran awal dan satu jam penuh. Mengakhiri 10.00 memendekkan durasi menjadi 45 menit.
+- **A.** The game lasts thirty minutes.
+- **B.** The game lasts forty minutes.
+- **C.** The game lasts one hour.
+- **D.** The game begins at 9:30.
 
-## 45. Sedang
+**Kunci: B.** From 8:50 hingga 9:30: 10 menit menuju 9:00 dan 30 menit lagi, total 40.
 
-The first notice says the talk starts at nine and lasts one hour. A new notice says “Start fifteen minutes later. Keep the same length.” Only the time changes; the room stays the same.
+## 56. Sedang — ID 71210
 
-A report keeps nine as the start because the room is unchanged. Why is that wrong?
+The classroom clock is four minutes fast. It shows 10:02. What is the correct time?
 
-A. no new notice exists
-B. an unchanged room means every detail changes
-C. place and time are different details; the time was updated
-D. the talk was cancelled
+- **A.** 10:06
+- **B.** 10:00
+- **C.** 9:58
+- **D.** 10:04
 
-**Kunci: C.** Keterangan tempat yang tetap tidak menghapus pembaruan waktu. Dua rincian perlu dibaca terpisah.
+**Kunci: C.** Fast berarti tampilan lebih maju daripada waktu benar. 10:02 dikurangi 4 menit menjadi 9:58.
 
-## 46. Sedang
+## 57. Sedang — ID 71212
 
-A class talk begins at ten. Setting out the cards takes twenty minutes and must be finished by ten. The room opens at half past nine. No extra job or travel time is required in this model.
+A wall clock is five minutes slow. It shows 2:10 p.m. A lesson starts at a quarter past two. What is true?
 
-What is the latest start for setting out the cards?
+- **A.** The lesson starts in five minutes.
+- **B.** The lesson ended five minutes ago.
+- **C.** The lesson starts in fifteen minutes.
+- **D.** The lesson starts now.
 
-A. 9:50
-B. 9:40
-C. 10:00
-D. 9:30
+**Kunci: D.** Slow berarti tampilan tertinggal; waktu benar 2:15 p.m., sama dengan a quarter past two.
 
-**Kunci: B.** Dua puluh menit sebelum 10.00 ialah 09.40, dengan batas selesai tepat pada sepuluh diizinkan oleh by ten.
+## 58. Sedang — ID 71214
 
-## 47. Sedang
+The clock is five minutes fast. What will it show at the correct time 11:00?
 
-A class talk begins at ten. Setting out the cards takes twenty minutes and must be finished by ten. The room opens at half past nine. No extra job or travel time is required in this model.
+- **A.** 10:55
+- **B.** 11:05
+- **C.** 11:00
+- **D.** 12:05
 
-Can that latest start use the room?
+**Kunci: B.** Jam yang lima menit fast menampilkan waktu benar ditambah lima menit.
 
-A. No, twenty minutes always needs a whole hour.
-B. Yes, 9:40 is after the room opens at 9:30.
-C. Yes, because the room opens at ten.
-D. No, the room opens at eleven.
+## 59. Sedang — ID 71216
 
-**Kunci: B.** Ruang sudah buka sepuluh menit sebelum awal persiapan terakhir 09.40, sehingga rencana dapat dijalankan.
+Maya writes, “I'm ten minutes early. The show begins at half past four.” What time has Maya arrived?
 
-## 48. Sedang
+- **A.** 4:40
+- **B.** 4:30
+- **C.** 4:10
+- **D.** 4:20
 
-A class talk begins at ten. Setting out the cards takes twenty minutes and must be finished by ten. The room opens at half past nine. No extra job or travel time is required in this model.
+**Kunci: D.** Half past four = 4:30. Ten minutes early berarti datang 10 menit sebelum itu, 4:20.
 
-If preparation starts at 9:35, when does it finish?
+## 60. Sedang — ID 71218
 
-A. 9:55
-B. 10:15
-C. 9:45
-D. 10:05
+Clock P shows 8:35 and is five minutes fast. Clock Q shows 8:25 and is five minutes slow. Which statement is correct?
 
-**Kunci: A.** Dua puluh menit dari 09.35 berakhir 09.55, sebelum batas sepuluh.
+- **A.** P and Q show the same numbers.
+- **B.** The correct time is 8:35.
+- **C.** The correct time is 8:25.
+- **D.** Both clocks give the same correct time after correction.
 
-## 49. Sedang
+**Kunci: D.** P: 8:35−5=8:30. Q: 8:25+5=8:30. Tampilan berbeda tetapi waktu benar sama.
 
-A class talk begins at ten. Setting out the cards takes twenty minutes and must be finished by ten. The room opens at half past nine. No extra job or travel time is required in this model.
+## 61. Sulit — ID 71220
 
-Which plan is too late?
+School fair timetable: Art 9:00–9:25; Reading 9:15–9:40; Music 9:30–10:00. Lena wants to attend two activities from beginning to end, with at least five minutes between them. Which plan works?
 
-A. start at 9:30 for twenty minutes
-B. start at 9:35 for twenty minutes
-C. start at 9:50 for twenty minutes
-D. start at 9:40 for twenty minutes
+- **A.** Art, then reading.
+- **B.** Reading, then music.
+- **C.** Music, then art.
+- **D.** Art, then music.
 
-**Kunci: C.** Mulai 09.50 berakhir 10.10, melewati batas; tiga awal lain berada sesudah ruang buka dan selesai paling lambat sepuluh.
+**Kunci: D.** Art berakhir 9:25, Music mulai 9:30; jeda lima menit. Reading bertumpang tindih dengan keduanya.
 
-## 50. Sedang
+## 62. Sulit — ID 71222
 
-A class talk begins at ten. Setting out the cards takes twenty minutes and must be finished by ten. The room opens at half past nine. No extra job or travel time is required in this model.
+Painting runs from 8:40 to 9:10. Story time runs from nine until half past nine. For how long are both activities running?
 
-What does by ten allow in this model?
+- **A.** twenty minutes
+- **B.** ten minutes
+- **C.** half an hour
+- **D.** forty minutes
 
-A. work for only ten minutes
-B. start at any time after ten
-C. finish only after eleven
-D. finish at ten or earlier
+**Kunci: B.** Irisan dua kegiatan adalah 9:00–9:10, sepuluh menit.
 
-**Kunci: D.** By ten menetapkan tenggat paling lambat sepuluh, bukan awal kerja atau durasi sepuluh menit.
+## 63. Sulit — ID 71224
 
-## 51. Sedang
+The reading room opens at 9:20 and closes at 10:10. There is a fifteen-minute story at 9:30 and another at 9:55. Jo wants twenty minutes of reading before one full story, all inside the room's opening hours. Which plan fits?
 
-This is a pretend bus board for an English lesson. Bus A leaves at 8:10 and arrives at 8:30. Bus B leaves at 8:20 and arrives at 8:45. The times are not a real travel service.
+- **A.** Read from 9:15 to 9:35, then attend the first story.
+- **B.** Read from 9:40 to 10:00, then attend the second story.
+- **C.** Read from 9:35 to 9:55, then attend the second story.
+- **D.** Read from 9:20 to 9:40, then attend the first story.
 
-Which bus leaves earlier?
+**Kunci: C.** Rencana kunci tidak mulai sebelum ruang buka, memberi 20 menit membaca sampai 9:55, dan sesi kedua selesai 10:10. Pilihan lain bertabrakan atau terlalu awal.
 
-A. B
-B. both at the same time
-C. A
-D. neither bus has a leaving time
+## 64. Sulit — ID 71226
 
-**Kunci: C.** Awal A 08.10 mendahului B 08.20, sehingga A berangkat lebih awal pada model.
+A: “Meet me after the art show ends at 10:20, but before my music class starts at 10:40. I need ten full minutes to talk with you.” B can meet at 10:25 or 10:35. Which reply works?
 
-## 52. Sedang
+- **A.** Let's meet at twenty-five past ten. We'll finish at 10:35, before your class.
+- **B.** Let's meet at twenty-five to eleven. We'll still have ten minutes before class.
+- **C.** Let's meet at 10:35. We'll finish at 10:40 after ten minutes.
+- **D.** Let's meet at 10:15, after the show.
 
-This is a pretend bus board for an English lesson. Bus A leaves at 8:10 and arrives at 8:30. Bus B leaves at 8:20 and arrives at 8:45. The times are not a real travel service.
+**Kunci: A.** 10:25 sampai 10:35 memberi sepuluh menit setelah 10:20 dan berakhir sebelum 10:40. 10:35+10=10:45 terlalu akhir.
 
-How long is bus A's journey in the model?
+## 65. Sulit — ID 71228
 
-A. ten minutes
-B. forty minutes
-C. twenty minutes
-D. thirty minutes
+On Monday, the art club runs 8:30–9:00 and the reading club runs 9:10–9:40. On Tuesday, art runs 8:50–9:20 and reading still begins at 9:10. If Bea must attend both in full with a ten-minute break between them, what can she say?
 
-**Kunci: C.** Selisih 08.30 dan 08.10 ialah dua puluh menit.
+- **A.** I can attend both on Tuesday only.
+- **B.** I can attend both on Monday, but not on Tuesday.
+- **C.** I can attend both on both days, with a ten-minute break each day.
+- **D.** I cannot attend both on Monday because art ends at nine.
 
-## 53. Sedang
+**Kunci: B.** Senin ada jeda 9:00–9:10. Selasa Art berakhir setelah Reading mulai, sehingga syarat tidak terpenuhi.
 
-This is a pretend bus board for an English lesson. Bus A leaves at 8:10 and arrives at 8:30. Bus B leaves at 8:20 and arrives at 8:45. The times are not a real travel service.
+## 66. Sulit — ID 71230
 
-How long is bus B's journey?
+For a class display, the group must be ready by quarter past nine. Putting up the pictures takes twenty minutes, and checking the display takes ten more minutes after that. What is the latest time to begin putting up the pictures?
 
-A. twenty-five minutes
-B. forty-five minutes
-C. fifteen minutes
-D. twenty minutes
+- **A.** half past eight
+- **B.** a quarter to nine
+- **C.** nine o'clock
+- **D.** a quarter past nine
 
-**Kunci: A.** 08.20 sampai 08.45 berjarak dua puluh lima menit.
+**Kunci: B.** Kegiatan berurutan memerlukan 30 menit. Kurangi dari 9:15, hasil 8:45 atau a quarter to nine.
 
-## 54. Sedang
+## 67. Sulit — ID 71232
 
-This is a pretend bus board for an English lesson. Bus A leaves at 8:10 and arrives at 8:30. Bus B leaves at 8:20 and arrives at 8:45. The times are not a real travel service.
+In a school play, the children start practising at 8:40 and practise for ten minutes. They rest for five minutes, then practise a second scene for twenty minutes. The performance begins at 9:20. What is the group's time left after the second practice?
 
-Which bus arrives earlier?
+- **A.** five minutes
+- **B.** ten minutes
+- **C.** fifteen minutes
+- **D.** twenty minutes
 
-A. both at 8:20
-B. B, at 8:45
-C. A, at 8:10
-D. A, at 8:30
+**Kunci: A.** 8:40+10+5+20=9:15. Sampai 9:20 tersisa lima menit.
 
-**Kunci: D.** Kedatangan dibandingkan dengan waktu tiba, bukan berangkat. A tiba 08.30 sebelum 08.45.
+## 68. Sulit — ID 71234
 
-## 55. Sedang
+In a timetable game, the class needs to arrive at the hall by 9:20. Route A starts at 8:45 and takes twenty minutes, plus a five-minute stop. Route B starts at 9:00 and takes fifteen minutes, plus a ten-minute stop. Which sentence is correct?
 
-This is a pretend bus board for an English lesson. Bus A leaves at 8:10 and arrives at 8:30. Bus B leaves at 8:20 and arrives at 8:45. The times are not a real travel service.
+- **A.** Route B gets us there at a quarter past nine.
+- **B.** Both routes arrive at exactly 9:20.
+- **C.** Route A gets us there at 9:10, ten minutes before the deadline.
+- **D.** Route A is too late, but Route B fits.
 
-Which statement respects the board's purpose?
+**Kunci: C.** A sampai 9:10 (25 menit setelah 8:45), B sampai 9:25 (25 menit setelah 9:00). Hanya A memenuhi by 9:20.
 
-A. It guarantees today's real buses.
-B. It is a learning model, not a real bus timetable.
-C. It has no times for comparison.
-D. It tells every pupil to travel alone.
+## 69. Sulit — ID 71236
 
-**Kunci: B.** Konteks secara tegas menyebut pretend board untuk pembelajaran, sehingga tidak menjadi jaminan layanan nyata atau instruksi perjalanan.
+A book fair opens at 9:00. The reading group normally spends twenty minutes setting up and ten minutes checking the books. Today it starts at 8:35 instead of 8:25. The teacher reduces checking to five minutes but keeps the full setup time. Will the group be ready by nine?
 
-## 56. Sedang
+- **A.** Yes, it will finish five minutes before nine.
+- **B.** Yes, it will finish exactly at nine.
+- **C.** No, it will finish at 9:05.
+- **D.** No, it will finish at 9:10.
 
-The classroom clock is five minutes fast. It shows 10:20. The teacher says to subtract five minutes to get the correct time. The reading session starts at the correct time 10:30.
+**Kunci: B.** Mulai 8:35, setup 20 menit sampai 8:55, check 5 menit sampai 9:00. By nine mengizinkan selesai tepat sembilan.
 
-What is the correct time now?
+## 70. Sulit — ID 71238
 
-A. 10:30
-B. 10:20
-C. 10:15
-D. 10:25
+The class checks its materials at 8:50 for ten minutes, then walks with the teacher for fifteen minutes. The talk begins at 9:20. The check takes five extra minutes today, and the walk starts immediately after it. Which update fits the whole plan?
 
-**Kunci: C.** Jam fast menunjukkan waktu lebih maju. Mengurangi lima menit dari 10.20 menghasilkan 10.15 sesuai petunjuk guru.
+- **A.** We arrive ten minutes before the talk.
+- **B.** We arrive at 9:15, because the check is unchanged.
+- **C.** We arrive just as the talk begins.
+- **D.** We arrive at 9:25, five minutes after the talk begins.
 
-## 57. Sedang
+**Kunci: C.** Check 8:50 selama 15 menit sampai 9:05, berjalan 15 menit sampai 9:20. Tiba tepat saat talk begins.
 
-The classroom clock is five minutes fast. It shows 10:20. The teacher says to subtract five minutes to get the correct time. The reading session starts at the correct time 10:30.
+## 71. Sulit — ID 71240
 
-How long until the session starts?
 
-A. ten minutes
-B. twenty-five minutes
-C. five minutes
-D. fifteen minutes
 
-**Kunci: D.** Waktu benar 10.15 dibandingkan awal 10.30, selisihnya lima belas menit.
+![Kartu pengalaman](gambar/clock-0340.png)
 
-## 58. Sedang
+ The picture shows when the reading club usually starts in the afternoon. Today it starts twenty-five minutes later. What time should the notice say?
 
-The classroom clock is five minutes fast. It shows 10:20. The teacher says to subtract five minutes to get the correct time. The reading session starts at the correct time 10:30.
+- **A.** 4:15 p.m.
+- **B.** 3:15 p.m.
+- **C.** 4:25 p.m.
+- **D.** 4:05 p.m.
 
-Why is adding five minutes wrong here?
+**Kunci: D.** Jam menunjukkan 3:40. Tambah 25 menit menjadi 4:05 sore.
 
-A. the session has already ended
-B. the clock is already fast, so the instruction is to subtract
-C. all clocks always need five added
-D. the clock is slow
+## 72. Sulit — ID 71242
 
-**Kunci: B.** Sifat fast dan petunjuk subtract sudah diberikan; menambah akan memperbesar kesalahan, bukan memperbaikinya.
 
-## 59. Sedang
 
-The classroom clock is five minutes fast. It shows 10:20. The teacher says to subtract five minutes to get the correct time. The reading session starts at the correct time 10:30.
+![Kartu pengalaman](gambar/clock-0340.png)
 
-When the correct time is 10:30, what will this clock show if it stays five minutes fast?
+ A friend writes “twenty past four” for the clock. Another says, “No, it is twenty minutes before four.” Which written correction is right?
 
-A. 10:30
-B. 10:25
-C. 10:15
-D. 10:35
+- **A.** twenty past four, 4:20
+- **B.** twenty to three, 2:40
+- **C.** twenty to four, 3:40
+- **D.** twenty past three, 3:20
 
-**Kunci: D.** Lima menit fast berarti tampilan lima menit di depan waktu benar, sehingga 10.30 tampil sebagai 10.35.
+**Kunci: C.** 3:40 adalah 20 menit sebelum 4:00, sehingga twenty to four. Twenty past four berarti 4:20.
 
-## 60. Sedang
+## 73. Sulit — ID 71244
 
-The classroom clock is five minutes fast. It shows 10:20. The teacher says to subtract five minutes to get the correct time. The reading session starts at the correct time 10:30.
 
-Which note keeps display and correct time separate?
 
-A. both 10:20
-B. display 10:15; correct time 10:20
-C. both 10:25
-D. display 10:20; correct time 10:15
+![Kartu pengalaman](gambar/clock-0340.png)
 
-**Kunci: D.** Catatan perlu membedakan angka yang terlihat dan hasil koreksi yang diminta, tanpa menyamakan keduanya.
+ The clock shows the starting time of an afternoon art lesson. The lesson lasts half an hour. Ben has to leave five minutes before it ends. When must he leave?
 
-## 61. Sulit
+- **A.** 4:10 p.m.
+- **B.** 3:55 p.m.
+- **C.** 4:05 p.m.
+- **D.** 4:15 p.m.
 
-In a timetable game, events must be attended in full. A runs 9:00–9:30, B 9:20–9:50, and C 9:30–10:00. One pupil can attend only one at a time. Moving between events takes no time in this model, so one event may finish exactly when the next starts.
+**Kunci: C.** Awal 3:40, akhir 4:10 setelah 30 menit. Lima menit sebelum akhir ialah 4:05.
 
-Which pair can be attended in full?
+## 74. Sulit — ID 71246
 
-A. B and C
-B. all three
-C. A and B
-D. A and C
 
-**Kunci: D.** A berakhir tepat ketika C mulai, diizinkan oleh aturan model. B bertumpang tindih dengan keduanya sehingga tidak dapat digabung penuh.
 
-## 62. Sulit
+![Kartu pengalaman](gambar/clock-0340.png)
 
-In a timetable game, events must be attended in full. A runs 9:00–9:30, B 9:20–9:50, and C 9:30–10:00. One pupil can attend only one at a time. Moving between events takes no time in this model, so one event may finish exactly when the next starts.
+ A story ends at the time on the clock. It lasts twenty minutes. The class then takes a ten-minute break. Which pair gives the story's starting time and the end of the break?
 
-For how long do A and B overlap?
+- **A.** 3:20 and 4:00
+- **B.** 3:30 and 3:50
+- **C.** 3:40 and 4:00
+- **D.** 3:20 and 3:50
 
-A. thirty minutes
-B. ten minutes
-C. twenty minutes
-D. no overlap
+**Kunci: D.** Akhir cerita 3:40, awal 3:20; setelah jeda 10 menit, selesai 3:50.
 
-**Kunci: B.** Irisan A/B berlangsung dari 09.20 sampai 09.30, yaitu sepuluh menit.
+## 75. Sulit — ID 71248
 
-## 63. Sulit
 
-In a timetable game, events must be attended in full. A runs 9:00–9:30, B 9:20–9:50, and C 9:30–10:00. One pupil can attend only one at a time. Moving between events takes no time in this model, so one event may finish exactly when the next starts.
 
-Which part of B overlaps C?
+![Kartu pengalaman](gambar/clock-0340.png)
 
-A. 9:20–9:30
-B. 9:50–10:00
-C. 9:30–9:50
-D. 9:00–9:20
+ There are two notes: “My father gets up twenty minutes before this time, in the morning” and “The class opens its display ten minutes after this time, in the afternoon.” Which pair of times matches the notes?
 
-**Kunci: C.** B berakhir 09.50 dan C mulai 09.30, sehingga bagian bersama 09.30–09.50.
+- **A.** 3:20 a.m. and 3:50 p.m.
+- **B.** 3:20 p.m. and 3:50 a.m.
+- **C.** 4:00 a.m. and 3:30 p.m.
+- **D.** 3:40 a.m. and 3:40 p.m.
 
-## 64. Sulit
+**Kunci: A.** Jam 3:40; kurangi 20 menit untuk catatan morning menjadi 3:20 a.m., tambah 10 menit untuk afternoon menjadi 3:50 p.m.
 
-In a timetable game, events must be attended in full. A runs 9:00–9:30, B 9:20–9:50, and C 9:30–10:00. One pupil can attend only one at a time. Moving between events takes no time in this model, so one event may finish exactly when the next starts.
+## 76. Sulit — ID 71250
 
-Why is finishing A at 9:30 not a problem for starting C at 9:30 here?
+Two pupils start preparing a display at 9:48. The title takes six minutes and the pictures take nine minutes; the pupils work at the same time. A two-minute final check begins only after both jobs finish. What is the earliest time the display can be ready?
 
-A. the model allows an exact handover and no moving time
-B. all real journeys always take no time
-C. C starts at ten
-D. A actually ends at 9:20
+- **A.** 9:56
+- **B.** 9:59
+- **C.** 10:01
+- **D.** 10:05
 
-**Kunci: A.** Soal secara khusus menetapkan pergantian tepat serta waktu perpindahan nol. Ketentuan model tidak boleh digeneralisasi menjadi semua perjalanan nyata.
+**Kunci: B.** Tugas paralel paling lama 9 menit, selesai 9:57. Pemeriksaan dua menit berakhir 9:59.
 
-## 65. Sulit
+## 77. Sulit — ID 71252
 
-In a timetable game, events must be attended in full. A runs 9:00–9:30, B 9:20–9:50, and C 9:30–10:00. One pupil can attend only one at a time. Moving between events takes no time in this model, so one event may finish exactly when the next starts.
+For the poster, Ana starts drawing at 9:50 and needs eight minutes. Ben starts a title at 9:54 and needs three minutes. They both must finish before a two-minute check begins. What is the earliest the check can begin?
 
-What is the largest number of these events one pupil can attend fully?
+- **A.** 9:57
+- **B.** 9:58
+- **C.** 9:55
+- **D.** 10:00
 
-A. four
-B. two
-C. three
-D. one
+**Kunci: B.** Ana selesai 9:58, Ben 9:57. Both berarti harus menunggu yang paling akhir, yaitu 9:58.
 
-**Kunci: B.** A dan C membuktikan dua dapat dilakukan. B tidak bisa dimasukkan karena bertumpang tindih, sehingga tiga tidak mungkin.
+## 78. Sulit — ID 71254
 
-## 66. Sulit
+Two tasks take seven and five minutes. With one pupil, they are done one after the other; with two pupils, they start together. Both plans start at the same time. A final three-minute check follows both tasks in either plan. How much earlier does the two-pupil plan finish?
 
-A pretend trip plan has four stages. Meet at 8:40, check the group for ten minutes, travel for twenty minutes after the check, then walk with the adult for five minutes. The show starts at 9:20. The stages are in order and no extra waiting is included.
+- **A.** three minutes earlier
+- **B.** seven minutes earlier
+- **C.** twelve minutes earlier
+- **D.** five minutes earlier
 
-When does the group check finish?
+**Kunci: D.** Satu murid total 7+5+3=15 menit. Dua murid max(7,5)+3=10 menit. Selisih 5 menit.
 
-A. 8:40
-B. 8:50
-C. 9:00
-D. 9:10
+## 79. Sulit — ID 71256
 
-**Kunci: B.** Pemeriksaan mulai 08.40 selama sepuluh menit, sehingga selesai 08.50 sebelum perjalanan dimulai.
+The group wants to finish a poster by ten o'clock. Drawing takes twelve minutes and writing takes eight minutes; both start together. A five-minute check follows when both are done. What is the latest starting time?
 
-## 67. Sulit
+- **A.** 9:43
+- **B.** 9:39
+- **C.** 9:48
+- **D.** 9:55
 
-A pretend trip plan has four stages. Meet at 8:40, check the group for ten minutes, travel for twenty minutes after the check, then walk with the adult for five minutes. The show starts at 9:20. The stages are in order and no extra waiting is included.
+**Kunci: A.** Waktu paling lama dari dua tugas adalah 12 menit, ditambah check 5 =17. Mulai paling akhir 10:00−17=9:43.
 
-When does travel finish?
+## 80. Sulit — ID 71258
 
-A. 9:10
-B. 8:50
-C. 9:00
-D. 9:20
+A display was planned to run like this: at 9:55, draw for four minutes and write for six minutes at the same time; then check for two minutes. Today drawing takes eight minutes and writing takes five. Which update is correct?
 
-**Kunci: A.** Perjalanan dua puluh menit sesudah 08.50 berakhir 09.10, melewati pergantian jam.
+- **A.** The final check ends at 10:05, two minutes later than planned.
+- **B.** The final check still ends at 10:03 because writing is quicker.
+- **C.** The final check ends at 10:08 because both jobs must be added.
+- **D.** The final check ends at 10:00, three minutes earlier.
 
-## 68. Sulit
+**Kunci: A.** Rencana awal max(4,6)+2=8 menit, selesai 10:03. Baru max(8,5)+2=10 menit, selesai 10:05, dua menit lebih lambat.
 
-A pretend trip plan has four stages. Meet at 8:40, check the group for ten minutes, travel for twenty minutes after the check, then walk with the adult for five minutes. The show starts at 9:20. The stages are in order and no extra waiting is included.
+## 81. Sulit — ID 71260
 
-When does the group arrive after walking?
+At the fair, Ana says, “I arrived at ten to eight.” Ben arrived fifteen minutes after Ana. Cara arrived five minutes before Ben. Who came at eight o'clock?
 
-A. 9:10
-B. 9:20
-C. 9:15
-D. 9:25
+- **A.** Cara
+- **B.** Ana
+- **C.** Ben
+- **D.** Nobody
 
-**Kunci: C.** Sesudah perjalanan selesai 09.10 masih ada jalan lima menit, sehingga tiba 09.15.
+**Kunci: A.** Ten to eight berarti 7:50. Ben 8:05, Cara 8:00.
 
-## 69. Sulit
+## 82. Sulit — ID 71262
 
-A pretend trip plan has four stages. Meet at 8:40, check the group for ten minutes, travel for twenty minutes after the check, then walk with the adult for five minutes. The show starts at 9:20. The stages are in order and no extra waiting is included.
+Jo is ten minutes earlier than Kim. Lee comes five minutes later than Kim. Lee arrives at 9:10. At what time does Jo arrive?
 
-How much time is left before the show?
+- **A.** 9:00
+- **B.** 9:05
+- **C.** 8:55
+- **D.** 9:15
 
-A. ten minutes
-B. five minutes
-C. twenty minutes
-D. fifteen minutes
+**Kunci: C.** Kim datang 9:05, lima menit sebelum Lee; Jo sepuluh menit lebih awal dari Kim, 8:55.
 
-**Kunci: B.** Kedatangan 09.15 dibandingkan awal pertunjukan 09.20 memberi jeda lima menit.
+## 83. Sulit — ID 71264
 
-## 70. Sulit
+Three messages arrive: A at a quarter to eight, B five minutes before eight, and C ten minutes after B. Which order is correct from the first to the last?
 
-A pretend trip plan has four stages. Meet at 8:40, check the group for ten minutes, travel for twenty minutes after the check, then walk with the adult for five minutes. The show starts at 9:20. The stages are in order and no extra waiting is included.
+- **A.** B, A, C
+- **B.** C, B, A
+- **C.** A, B, C
+- **D.** A, C, B
 
-If the meeting alone is delayed ten minutes and every later stage keeps its full length, what happens?
+**Kunci: C.** A 7:45, B 7:55, C 8:05. Urutan kronologis A–B–C.
 
-A. arrival becomes 9:20 exactly
-B. the check must become zero minutes
-C. arrival becomes 9:25, five minutes after the show starts
-D. arrival stays 9:15
+## 84. Sulit — ID 71266
 
-**Kunci: C.** Menggeser awal sepuluh menit menggeser seluruh tahap berurutan sepuluh menit, sehingga 09.15 menjadi 09.25 tanpa memendekkan tahap.
+Ria arrives at half past eight. Sam arrives twenty minutes later. Tom arrives fifteen minutes before Sam. How long does Ria wait before Tom arrives?
 
-## 71. Sulit
+- **A.** ten minutes
+- **B.** fifteen minutes
+- **C.** twenty minutes
+- **D.** five minutes
 
+**Kunci: D.** Ria 8:30, Sam 8:50, Tom 8:35; Ria menunggu lima menit.
 
+## 85. Sulit — ID 71268
 
-![Ilustrasi soal](gambar/clock-0340.png)
+At a school event, Max arrives at 10:00. Ella arrives ten minutes before Max, and Nia arrives fifteen minutes after Ella. Which sentence is true?
 
- The clock shows a time between three and four. The minute hand points to eight. For this question, the clock is working correctly, but no a.m. or p.m. information is given.
+- **A.** Ella arrives five minutes before Nia.
+- **B.** Nia arrives five minutes after Max.
+- **C.** Nia arrives before both Ella and Max.
+- **D.** Max and Nia arrive at the same time.
 
-What time is shown?
+**Kunci: B.** Ella 9:50, Nia 10:05, Max 10:00. Nia lima menit setelah Max.
 
-A. 3:08
-B. 8:15
-C. 4:40
-D. 3:40
+## 86. Sulit — ID 71270
 
-**Kunci: D.** Angka delapan pada jarum menit berarti 40 menit. Jarum jam di antara tiga/empat memastikan jam tiga lewat empat puluh.
+In a clock game, card A appears every six minutes and card B every nine minutes. Both appear at 9:00. When do they first appear together again?
 
-## 72. Sulit
+- **A.** 9:09
+- **B.** 9:12
+- **C.** 9:18
+- **D.** 9:27
 
+**Kunci: C.** Kelipatan enam:6,12,18; kelipatan sembilan:9,18. Pertemuan pertama setelah awal 18 menit.
 
+## 87. Sulit — ID 71272
 
-![Ilustrasi soal](gambar/clock-0340.png)
+In a classroom game, a blue picture appears every four minutes and a green one every six minutes, starting together at 10:00. Which picture appears at 10:18?
 
- The clock shows a time between three and four. The minute hand points to eight. For this question, the clock is working correctly, but no a.m. or p.m. information is given.
+- **A.** the blue picture only
+- **B.** both pictures
+- **C.** neither picture
+- **D.** the green picture only
 
-Which spoken phrase matches?
+**Kunci: D.** 18 habis dibagi 6 tetapi tidak oleh 4; hanya hijau muncul.
 
-A. forty to three
-B. twenty past four
-C. twenty to four
-D. eight past three
+## 88. Sulit — ID 71274
 
-**Kunci: C.** Dua puluh menit menuju empat sama dengan 3.40. Angka delapan pada muka jam bukan delapan menit.
+A digital clock game shows a star every five minutes, starting at 8:00. The teacher records only stars appearing after 8:10 and before 8:30. How many stars are recorded?
 
-## 73. Sulit
+- **A.** four
+- **B.** five
+- **C.** six
+- **D.** three
 
+**Kunci: D.** Waktu yang memenuhi batas ketat ialah 8:15, 8:20, 8:25; tiga kemunculan.
 
+## 89. Sulit — ID 71276
 
-![Ilustrasi soal](gambar/clock-0340.png)
+In a picture game, screens A and B show coloured cards every four and six minutes. Both show a card at 9:00. How many times from 9:01 to 9:30, inclusive, do they show a card together?
 
- The clock shows a time between three and four. The minute hand points to eight. For this question, the clock is working correctly, but no a.m. or p.m. information is given.
+- **A.** one
+- **B.** three
+- **C.** two
+- **D.** four
 
-What time is ten minutes later on the same clock cycle?
+**Kunci: C.** Kelipatan bersama 4 dan 6 adalah 12,24,36,... Hanya 9:12 dan 9:24 dalam batas.
 
-A. 4:50
-B. 3:30
-C. 3:50
-D. 4:10
+## 90. Sulit — ID 71278
 
-**Kunci: C.** Menambahkan sepuluh menit pada 3.40 menghasilkan 3.50, belum memasuki jam empat.
+In a time game, card A appears at 9:02 and every five minutes after that. Card B appears at 9:04 and every three minutes after that. What is their first shared time?
 
-## 74. Sulit
+- **A.** 9:04
+- **B.** 9:10
+- **C.** 9:07
+- **D.** 9:12
 
+**Kunci: C.** A muncul 9:02,9:07,...; B 9:04,9:07,... Pertama kali keduanya muncul bersama pada 9:07.
 
+## 91. Sulit — ID 71280
 
-![Ilustrasi soal](gambar/clock-0340.png)
+A map game offers Route P: gate to garden, six minutes; garden to hall, eight minutes. Route Q goes straight to the hall in ten minutes. The class must stop in the garden for five minutes first and reach the hall by 9:25. If they start at 9:05, which plan meets both requirements?
 
- The clock shows a time between three and four. The minute hand points to eight. For this question, the clock is working correctly, but no a.m. or p.m. information is given.
+- **A.** Take Q; arrive at 9:15 after the garden stop.
+- **B.** Take P; arrive at 9:19 without the stop.
+- **C.** Neither route can meet the time limit.
+- **D.** Take P; arrive at 9:24.
 
-What time is fifteen minutes earlier?
+**Kunci: D.** Rute P 6+5+8=19 menit, dari 9:05 tiba 9:24 sebelum 9:25. Q tidak melewati taman.
 
-A. 4:25
-B. 3:55
-C. 2:25
-D. 3:25
+## 92. Sulit — ID 71282
 
-**Kunci: D.** Mengurangi lima belas dari empat puluh menit menyisakan dua puluh lima pada jam tiga.
+On a pretend map, a group needs six minutes to reach the garden, eight minutes for an activity there, and seven more minutes to the hall. They must arrive at the hall before 10:00. Which is the latest starting time among the options?
 
-## 75. Sulit
+- **A.** 9:39
+- **B.** 9:40
+- **C.** 9:41
+- **D.** 9:38
 
+**Kunci: D.** Total 6+8+7=21 menit. 9:38 memberi akhir 9:59; 9:39 berakhir tepat 10:00 dan bukan before 10:00.
 
+## 93. Sulit — ID 71284
 
-![Ilustrasi soal](gambar/clock-0340.png)
+A class plan: leave at half past eight; walk ten minutes to the library; spend fifteen minutes reading there; walk five minutes to the hall. The teacher promises a five-minute break at the library after reading. What is the updated arrival time at the hall?
 
- The clock shows a time between three and four. The minute hand points to eight. For this question, the clock is working correctly, but no a.m. or p.m. information is given.
+- **A.** 9:00
+- **B.** 9:05
+- **C.** 8:55
+- **D.** 9:10
 
-Which information still needs more context?
+**Kunci: B.** Awal 8:30, kemudian 10+15+5(break)+5(jalan)=35 menit, tiba 9:05.
 
-A. whether the time is in the morning or afternoon
-B. the hour-hand interval
-C. the minute count forty
-D. the clock's stated working condition
+## 94. Sulit — ID 71286
 
-**Kunci: A.** Muka jam tidak menunjukkan bagian hari. Posisi jarum serta kondisi bekerja justru diberikan pada soal.
+In a board game, Path A takes twelve minutes and Path B takes sixteen minutes. Both paths end at the same activity, which takes seven minutes. The play starts at 9:40. The player must finish by ten. Which statement is true?
 
-## 76. Sulit
+- **A.** Only Path B finishes by ten.
+- **B.** Both paths finish by ten.
+- **C.** Only Path A finishes by ten.
+- **D.** Neither path finishes by ten.
 
-Two pupils prepare a display. The picture takes three minutes and the title two minutes; they may work at the same time. A final check takes one minute after both finish. They start at 9:57. Each job keeps its full length and there are no other stages.
+**Kunci: C.** A total 19 menit, 9:59. B 23 menit, 10:03. Hanya A memenuhi by ten.
 
-What is the earliest final finishing time?
+## 95. Sulit — ID 71288
 
-A. 10:03
-B. 10:01
-C. 9:59
-D. 10:00
+A model group leaves at 9:00. At 9:12 it reaches the garden, then has an eight-minute activity. The hall is five minutes from the garden. A note says “Be in the hall at 9:25.” What can the group say if it starts each stage immediately?
 
-**Kunci: B.** Pekerjaan bersamaan menunggu yang terlama tiga menit sampai 10.00, lalu pemeriksaan satu menit sampai 10.01.
+- **A.** We will be five minutes early.
+- **B.** We will be eight minutes late.
+- **C.** We will get there exactly on time.
+- **D.** We cannot get there before 9:30.
 
-## 77. Sulit
+**Kunci: C.** Tiba taman 9:12, kegiatan sampai 9:20, berjalan lima menit sampai 9:25. Tepat waktu.
 
-Two pupils prepare a display. The picture takes three minutes and the title two minutes; they may work at the same time. A final check takes one minute after both finish. They start at 9:57. Each job keeps its full length and there are no other stages.
+## 96. Sulit — ID 71290
 
-At what time can the final check first begin?
+In a story, a family's train leaves at 11:40 p.m. on Friday. It arrives at 12:30 a.m. on Saturday. There is no change of time zone. How long is the trip?
 
-A. 9:59
-B. 10:00
-C. 10:02
-D. 9:58
+- **A.** forty minutes
+- **B.** one hour and ten minutes
+- **C.** thirty minutes
+- **D.** fifty minutes
 
-**Kunci: B.** Judul selesai 09.59 tetapi gambar baru selesai 10.00. Syarat both membuat pemeriksaan menunggu gambar.
+**Kunci: D.** 23:40 ke 00:00 20 menit, lalu ke 00:30 30 menit, total 50 menit.
 
-## 78. Sulit
+## 97. Sulit — ID 71292
 
-Two pupils prepare a display. The picture takes three minutes and the title two minutes; they may work at the same time. A final check takes one minute after both finish. They start at 9:57. Each job keeps its full length and there are no other stages.
+A story says, “The movie begins at 11:30 p.m. on Saturday and lasts one hour.” Which sentence gives the ending time?
 
-If one pupil must do the picture and title one after the other, followed by the same check, when is the earliest finish?
+- **A.** It ends at 12:30 p.m. on Saturday.
+- **B.** It ends at 12:30 a.m. on Sunday.
+- **C.** It ends at 10:30 p.m. on Saturday.
+- **D.** It ends at 12:30 a.m. on Saturday.
 
-A. 10:00
-B. 9:59
-C. 10:01
-D. 10:03
+**Kunci: B.** 23:30 Sabtu ditambah satu jam menjadi 00:30 Minggu.
 
-**Kunci: D.** Tanpa kerja bersamaan, durasi menjadi 3+2+1=6 menit dari 09.57, berakhir 10.03.
+## 98. Sulit — ID 71294
 
-## 79. Sulit
+An ordinary 12-hour clock shows 12:15 twice in a day. One note says “fifteen minutes after midnight” and the other says “fifteen minutes after noon.” How should the two times be written in that order?
 
-Two pupils prepare a display. The picture takes three minutes and the title two minutes; they may work at the same time. A final check takes one minute after both finish. They start at 9:57. Each job keeps its full length and there are no other stages.
+- **A.** 12:15 p.m., then 12:15 a.m.
+- **B.** 12:15 a.m., then 12:15 p.m.
+- **C.** 12:00 a.m., then 12:00 p.m.
+- **D.** 11:45 p.m., then 11:45 a.m.
 
-Why does adding three and two overstate preparation time when both pupils work together?
+**Kunci: B.** Sesudah tengah malam adalah 12:15 a.m.; sesudah tengah hari adalah 12:15 p.m.
 
-A. the two jobs overlap in time
-B. the picture is only one minute
-C. the check starts before the jobs
-D. the title takes no time
+## 99. Sulit — ID 71296
 
-**Kunci: A.** Tiga dan dua menit berlangsung bersamaan pada dua orang, sehingga lama persiapan ditentukan pekerjaan terpanjang, bukan jumlah durasi.
+In a story, a night train arrives at 12:20 a.m. on Monday after a journey of fifty minutes. When did it leave? The times use the same time zone.
 
-## 80. Sulit
+- **A.** 11:30 p.m. on Sunday
+- **B.** 11:30 a.m. on Monday
+- **C.** 11:40 p.m. on Sunday
+- **D.** 12:10 a.m. on Monday
 
-Two pupils prepare a display. The picture takes three minutes and the title two minutes; they may work at the same time. A final check takes one minute after both finish. They start at 9:57. Each job keeps its full length and there are no other stages.
+**Kunci: A.** 00:20 Senin dikurangi 50 menit melewati tengah malam, menjadi 23:30 Minggu.
 
-Which update changes the final finish if the title alone now takes four minutes?
+## 100. Sulit — ID 71298
 
-A. finish becomes 10:02 with the same one-minute check
-B. finish becomes 10:04 even with overlap
-C. finish stays 10:01 because pictures always decide
-D. the check is no longer needed
+Story A: a train leaves Sunday at 11:50 p.m. and arrives Monday at 12:30 a.m. Story B: a ferry leaves at 11:45 p.m. and arrives at 12:15 a.m. the next day. Which trip is longer, and by how many minutes? Both stories use the same time zone.
 
-**Kunci: A.** Kini judul menjadi yang terlama empat menit dari 09.57 sampai 10.01. Pemeriksaan tetap satu menit, sehingga selesai 10.02.
+- **A.** The ferry trip is ten minutes longer.
+- **B.** The train trip is fifteen minutes longer.
+- **C.** Both trips last forty minutes.
+- **D.** The train trip is ten minutes longer.
 
-## 81. Sulit
-
-Three friends arrive at a school model event. Ana arrives at 7:50. Ben arrives ten minutes after Ana. Cara arrives five minutes before Ben. Their arrival times are different and all are that morning.
-
-When does Ben arrive?
-
-A. 8:00
-B. 8:10
-C. 7:55
-D. 7:40
-
-**Kunci: A.** Sepuluh menit setelah 07.50 adalah 08.00, sehingga perlu memperhatikan pergantian jam.
-
-## 82. Sulit
-
-Three friends arrive at a school model event. Ana arrives at 7:50. Ben arrives ten minutes after Ana. Cara arrives five minutes before Ben. Their arrival times are different and all are that morning.
-
-When does Cara arrive?
-
-A. 8:00
-B. 8:05
-C. 7:55
-D. 7:45
-
-**Kunci: C.** Cara lima menit sebelum Ben pukul 08.00, sehingga 07.55.
-
-## 83. Sulit
-
-Three friends arrive at a school model event. Ana arrives at 7:50. Ben arrives ten minutes after Ana. Cara arrives five minutes before Ben. Their arrival times are different and all are that morning.
-
-What is the arrival order?
-
-A. Ana–Ben–Cara
-B. Cara–Ana–Ben
-C. Ana–Cara–Ben
-D. Ben–Cara–Ana
-
-**Kunci: C.** Tiga waktu 07.50, 07.55, 08.00 memberikan urutan Ana, Cara lalu Ben.
-
-## 84. Sulit
-
-Three friends arrive at a school model event. Ana arrives at 7:50. Ben arrives ten minutes after Ana. Cara arrives five minutes before Ben. Their arrival times are different and all are that morning.
-
-How long is it from Ana's arrival to Cara's?
-
-A. fifteen minutes
-B. ten minutes
-C. twenty minutes
-D. five minutes
-
-**Kunci: D.** Selisih 07.55 dan 07.50 ialah lima menit, bukan sepuluh menit yang berlaku untuk Ana/Ben.
-
-## 85. Sulit
-
-Three friends arrive at a school model event. Ana arrives at 7:50. Ben arrives ten minutes after Ana. Cara arrives five minutes before Ben. Their arrival times are different and all are that morning.
-
-A note says Cara arrives after Ana, so she must arrive after Ben too. Why is that wrong?
-
-A. Cara and Ben arrive together
-B. Cara is after Ana but before Ben according to both time clues
-C. everyone arriving after Ana must be last
-D. Ben arrives before Ana
-
-**Kunci: B.** Hubungan setelah satu orang tidak otomatis berarti setelah semua orang. Dua petunjuk menempatkan Cara di antara Ana dan Ben.
-
-## 86. Sulit
-
-In a clock game, bell A rings every six minutes and bell B every eight minutes. Both ring at 9:00. The game continues regularly until 9:30. These are pretend signals on a time chart.
-
-When do both bells next ring together?
-
-A. 9:12
-B. 9:16
-C. 9:24
-D. 9:18
-
-**Kunci: C.** Kelipatan enam setelah awal ialah 6/12/18/24, kelipatan delapan 8/16/24. Pertemuan pertama sesudah awal terjadi pada menit 24.
-
-## 87. Sulit
-
-In a clock game, bell A rings every six minutes and bell B every eight minutes. Both ring at 9:00. The game continues regularly until 9:30. These are pretend signals on a time chart.
-
-At 9:16, which bell rings?
-
-A. neither
-B. A only
-C. both
-D. B only
-
-**Kunci: D.** Enam belas merupakan dua putaran delapan menit, tetapi bukan kelipatan enam, sehingga hanya B.
-
-## 88. Sulit
-
-In a clock game, bell A rings every six minutes and bell B every eight minutes. Both ring at 9:00. The game continues regularly until 9:30. These are pretend signals on a time chart.
-
-How many times does A ring after 9:00 up to and including 9:24?
-
-A. five
-B. three
-C. six
-D. four
-
-**Kunci: D.** Waktu A sesudah awal sampai 24 ialah 9:06, 9:12, 9:18, 9:24. Awal 9:00 tidak termasuk menurut pertanyaan.
-
-## 89. Sulit
-
-In a clock game, bell A rings every six minutes and bell B every eight minutes. Both ring at 9:00. The game continues regularly until 9:30. These are pretend signals on a time chart.
-
-How many times do both ring together from 9:00 through 9:30, including 9:00?
-
-A. one
-B. four
-C. two
-D. three
-
-**Kunci: C.** Keduanya bersamaan pada 9:00 dan 9:24. Pertemuan berikutnya 9:48 berada di luar batas permainan.
-
-## 90. Sulit
-
-In a clock game, bell A rings every six minutes and bell B every eight minutes. Both ring at 9:00. The game continues regularly until 9:30. These are pretend signals on a time chart.
-
-Why is 9:12 not the next joint time?
-
-A. neither ever rings after 9:00
-B. B rings then, but A does not
-C. A rings then, but B does not
-D. both ring at every six-minute mark
-
-**Kunci: C.** Kebenaran satu jadwal belum memenuhi syarat dua jadwal bersamaan. B pada 9:08 dan 9:16, bukan 9:12.
-
-## 91. Sulit
-
-A pretend route card has two choices from the gate to the hall. Route P takes four minutes to the garden and then five to the hall. Route Q takes seven minutes directly. A pupil must first stop at the garden for a two-minute task. There is no route from Q back to the garden on this card. The pupil starts at 9:00 with an adult.
-
-Which route includes the required garden stop?
-
-A. either route without changes
-B. Q
-C. neither route
-D. P
-
-**Kunci: D.** P melewati garden. Q langsung ke hall dan tidak menyediakan jalur balik ke garden pada model, sehingga tidak memenuhi singgah wajib.
-
-## 92. Sulit
-
-A pretend route card has two choices from the gate to the hall. Route P takes four minutes to the garden and then five to the hall. Route Q takes seven minutes directly. A pupil must first stop at the garden for a two-minute task. There is no route from Q back to the garden on this card. The pupil starts at 9:00 with an adult.
-
-When is the earliest arrival at the hall using the required stop?
-
-A. 9:07
-B. 9:09
-C. 9:13
-D. 9:11
-
-**Kunci: D.** Rute P empat menit, tugas garden dua menit, lalu lima menit ke hall. Total sebelas menit dari 09.00.
-
-## 93. Sulit
-
-A pretend route card has two choices from the gate to the hall. Route P takes four minutes to the garden and then five to the hall. Route Q takes seven minutes directly. A pupil must first stop at the garden for a two-minute task. There is no route from Q back to the garden on this card. The pupil starts at 9:00 with an adult.
-
-What does 9:09 leave out from the full plan?
-
-A. the start at 9:00
-B. the two-minute garden task
-C. the first four-minute walk
-D. the five-minute second route part
-
-**Kunci: B.** Sembilan menit hanya jumlah perjalanan 4+5; rencana wajib menambahkan tugas dua menit di garden.
-
-## 94. Sulit
-
-A pretend route card has two choices from the gate to the hall. Route P takes four minutes to the garden and then five to the hall. Route Q takes seven minutes directly. A pupil must first stop at the garden for a two-minute task. There is no route from Q back to the garden on this card. The pupil starts at 9:00 with an adult.
-
-If the task changes to three minutes with the route unchanged, arrival becomes ...
-
-A. 9:10
-B. 9:15
-C. 9:12
-D. 9:11
-
-**Kunci: C.** Mengganti tugas dua menjadi tiga menambah satu menit pada total sebelumnya sebelas, sehingga dua belas menit.
-
-## 95. Sulit
-
-A pretend route card has two choices from the gate to the hall. Route P takes four minutes to the garden and then five to the hall. Route Q takes seven minutes directly. A pupil must first stop at the garden for a two-minute task. There is no route from Q back to the garden on this card. The pupil starts at 9:00 with an adult.
-
-Why is Q's shorter travel time not enough to choose it?
-
-A. shorter routes are always unsafe
-B. seven minutes is longer than nine
-C. it does not include the required garden task under the given routes
-D. P has no garden on the card
-
-**Kunci: C.** Keputusan harus memenuhi singgah wajib, bukan hanya waktu perjalanan terpendek. Alasan tidak perlu mengklaim semua rute pendek berbahaya.
-
-## 96. Sulit
-
-In a story, a family train leaves on Friday at 11:30 p.m. and arrives on Saturday at 12:15 a.m. The dates are consecutive and there is no time-zone change. The times are learning examples, not a real train service.
-
-How long is the journey in the story?
-
-A. twelve hours and forty-five minutes
-B. fifteen minutes
-C. one hour and fifteen minutes
-D. forty-five minutes
-
-**Kunci: D.** Dari Jumat 23.30 ke tengah malam 30 menit, lalu sampai Sabtu 00.15 tambahan 15. Total 45 menit.
-
-## 97. Sulit
-
-In a story, a family train leaves on Friday at 11:30 p.m. and arrives on Saturday at 12:15 a.m. The dates are consecutive and there is no time-zone change. The times are learning examples, not a real train service.
-
-Which day is the arrival day?
-
-A. Friday
-B. Saturday
-C. Sunday
-D. Thursday
-
-**Kunci: B.** 12:15 a.m. disebut pada Saturday, yaitu sesudah melewati tengah malam dari Jumat.
-
-## 98. Sulit
-
-In a story, a family train leaves on Friday at 11:30 p.m. and arrives on Saturday at 12:15 a.m. The dates are consecutive and there is no time-zone change. The times are learning examples, not a real train service.
-
-Which time means fifteen minutes after midnight?
-
-A. 12:15 p.m.
-B. 12:15 a.m.
-C. 11:30 a.m.
-D. 11:30 p.m.
-
-**Kunci: B.** A.m. pada 12:15 menandai dini hari sesudah tengah malam, sedangkan p.m. pada 12:15 sesudah tengah hari.
-
-## 99. Sulit
-
-In a story, a family train leaves on Friday at 11:30 p.m. and arrives on Saturday at 12:15 a.m. The dates are consecutive and there is no time-zone change. The times are learning examples, not a real train service.
-
-Why is subtracting 15 from 30 and calling the journey fifteen minutes wrong?
-
-A. the journey crosses midnight and includes the time from 11:30 to 12:00
-B. all journeys must last twelve hours
-C. the dates are the same
-D. a.m. and p.m. always mean the same time
-
-**Kunci: A.** Pengurangan angka menit saja mengabaikan pergantian jam dan hari. Bagian setengah jam sebelum tengah malam juga termasuk perjalanan.
-
-## 100. Sulit
-
-In a story, a family train leaves on Friday at 11:30 p.m. and arrives on Saturday at 12:15 a.m. The dates are consecutive and there is no time-zone change. The times are learning examples, not a real train service.
-
-Which note preserves the day and time order?
-
-A. leave Friday morning, arrive Friday noon
-B. leave Saturday afternoon, arrive Friday morning
-C. both times are Saturday noon
-D. leave Friday night, arrive early Saturday
-
-**Kunci: D.** Friday 11:30 p.m. adalah Jumat malam dan Saturday 12:15 a.m. adalah awal Sabtu, bukan siang atau urutan terbalik.
+**Kunci: D.** A berlangsung 10+30=40 menit, B 15+15=30 menit. Kereta pada cerita sepuluh menit lebih lama.

@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "8f662efca343601e91bfe47eb1ec71928dbd155b0747691477499b92dc9b4d19",
+  "questions_read": 100,
+  "questions_reauthored": 25,
+  "questions_retained": 75,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "90f6a9543d4babe0a9e31ac7fb6a6c02d7780d1c2a3bc8c581b232e07dd782e7",
+  "findings": "All100 original and final questions individually read. 25 revised,75 retained. Locomotor (body moving place), nonlocomotor (body movement without changing place), manipulative (controlling object), combinations, sequence, support, observation, separate criteria, evidence boundaries, safety and ability-appropriate participation. #41 removed an irrelevant gender distractor. #16/70 static support images/data, no jump or landing instructions; #39/49/59/69/79/85/90/95 bounded data/sequence, no optimizing targeting; #63/71/77/86/91/93/100 animated or paper model, no compulsory timed performance. Ten original illustrations inspected. #16/#69/#91 v2 improve toe symbols, actual endpoint distinction, arrow visibility; v1 receipts and assets preserved. 100 additional source rows in SD4 PJOK01, no double count.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      7,
+      15,
+      16,
+      49,
+      62,
+      69,
+      70,
+      85,
+      91,
+      100
+    ],
+    "new_source_count": 10,
+    "retained_media_sha256": "5bf38718f2fe17e3b281ca7e80cdf9f8d83ab719257013a36c66be5593d9ff4c",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "8285ddcb24ea42cc99fdcce19bf8159b5cc1d867ba50698aff74a2f1a3aa526e",
+    "media_native_sha256": "23968873235d76fdea2a6e0ae362bb23ab76d0af75fada90f2eec4db7d9fad64",
+    "media_design_sha256": "0af39138ac2f05f2cf99c210fcce0fd583622b2acb6f5ce9eb048254f36ede50",
+    "visual_review": "Ten original poses, support, model and data cards read against text. Three v2 candidates selected after visual correction, original files preserved. Native pixels identical.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/pjok.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "Original RESEARCH and official 2025 PJOK Fase B guide lines525–545,669–682,982–987; refining fundamental movement, applying movement concepts and combinations, positive participation, safety. Repository https://repositori.kemendikdasmen.go.id/33612/ verified official publication. Local semester1 unit1; shared foundations gradeIII/IV, MCQ not practical assessment."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct categories,30 contextual motion and sequence,40 evidence, count, constraints, multiple criteria, simultaneous tasks and model data",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs,100 extra shared source rows, not extra IDs.",
+    "Difficulty editorial, no empirical Olympiad calibration or mandatory physical performance targets."
+  ]
+}

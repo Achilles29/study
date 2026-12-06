@@ -1,0 +1,162 @@
+{
+  "status": "passed",
+  "checks": 20,
+  "difficult_semantic_checks": 8,
+  "bounded_models": 12,
+  "plan_sha256": "142a798fc0032b18168dd202ed94482b22a0122dd046b3c566cc14e11502daf5",
+  "scope": "20 individually reasoned keys, bounded resource, package, coverage and stock models. Prior80 unchanged.",
+  "records": [
+    {
+      "number": 25,
+      "id": 70500,
+      "answer": "Bahan dari sumber daya alam.",
+      "key": "D",
+      "reason": "Wood and clay are natural-origin production materials, not services or payment."
+    },
+    {
+      "number": 26,
+      "id": 70502,
+      "answer": "Mengurangi kebutuhan membeli kardus baru untuk penyimpanan.",
+      "key": "B",
+      "reason": "Reusable eligible cardboard substitutes some new storage packaging."
+    },
+    {
+      "number": 27,
+      "id": 70504,
+      "answer": "Bibit memerlukan waktu untuk tumbuh hingga mampu menghasilkan buah.",
+      "key": "B",
+      "reason": "Fruit trees require maturation before bearing fruit."
+    },
+    {
+      "number": 28,
+      "id": 70506,
+      "answer": "Keinginan tambahan.",
+      "key": "D",
+      "reason": "Existing container meets function; preference for a new color is additional by case."
+    },
+    {
+      "number": 29,
+      "id": 70508,
+      "answer": "Mengingatkan pengelola toko mengenai lampu yang masih menyala.",
+      "key": "D",
+      "reason": "Notify manager about unnecessary lighting, do not handle electrical equipment."
+    },
+    {
+      "number": 30,
+      "id": 70510,
+      "answer": "Menggunakan payung yang masih layak.",
+      "key": "A",
+      "reason": "Existing functional umbrella meets the specified rain protection need."
+    },
+    {
+      "number": 55,
+      "id": 70512,
+      "answer": "Empat lembar.",
+      "key": "A",
+      "reason": "Each set saves 6−4=2 sheets; two sets save4.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 56,
+      "id": 70514,
+      "answer": "Dua lembar.",
+      "key": "A",
+      "reason": "Only six eligible, eight needed, deficit2.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 57,
+      "id": 70516,
+      "answer": "Kejernihan tidak menentukan apakah kedua kiriman layak diminum.",
+      "key": "C",
+      "reason": "Clear appearance alone cannot establish drinkability; inspection information is needed."
+    },
+    {
+      "number": 58,
+      "id": 70518,
+      "answer": "Mendahulukan penggaris yang dibutuhkan.",
+      "key": "B",
+      "reason": "Broken ruler is required with no substitute; extra picture book is not required."
+    },
+    {
+      "number": 59,
+      "id": 70520,
+      "answer": "Penggunaan bungkus sekali pakai dalam 40 pesanan sebanding berkurang sepuluh.",
+      "key": "A",
+      "reason": "Comparable 40 orders: 40−30=10 fewer single-use wrappers, not total waste mass.",
+      "bounded_model": "10"
+    },
+    {
+      "number": 60,
+      "id": 70522,
+      "answer": "3,5 liter.",
+      "key": "C",
+      "reason": "3×500mL=1500mL; plus2L=3.5L.",
+      "bounded_model": "Fraction(7, 2)"
+    },
+    {
+      "number": 93,
+      "id": 70524,
+      "answer": "P, 12 lembar lebih sedikit.",
+      "key": "D",
+      "reason": "Scale outputs to24: P 36, Q48, difference12.",
+      "bounded_model": "(36, 48, 12)"
+    },
+    {
+      "number": 94,
+      "id": 70526,
+      "answer": "Delapan lembar.",
+      "key": "D",
+      "reason": "Eligible old sides=10+8=18; deficit15; ceil(15/2)=8.",
+      "bounded_model": "8"
+    },
+    {
+      "number": 95,
+      "id": 70528,
+      "answer": "A 4, B 6, C 9.",
+      "key": "C",
+      "reason": "A=B−2,C=B+3, total19 implies B6; A4,C9.",
+      "bounded_model": "[(4, 6, 9)]"
+    },
+    {
+      "number": 96,
+      "id": 70530,
+      "answer": "Total naik enam lembar, tetapi rata-rata turun dari dua menjadi satu setengah lembar per pesanan.",
+      "key": "B",
+      "reason": "New total36 vs30 +6; means36/24=1.5,30/15=2.",
+      "bounded_model": "(6, Fraction(2, 1), Fraction(3, 2))"
+    },
+    {
+      "number": 97,
+      "id": 70532,
+      "answer": "Dua urutan.",
+      "key": "A",
+      "reason": "Need distribute15 with two sixes and a three; 663 fails intermediate stock, other two feasible.",
+      "bounded_model": "[(3, 6, 6), (6, 3, 6)]"
+    },
+    {
+      "number": 98,
+      "id": 70534,
+      "answer": "P 8, Q 9, total 17.",
+      "key": "B",
+      "reason": "P8+4−3−1=8, Q11−4+2=9; total17.",
+      "bounded_model": "(8, 9)"
+    },
+    {
+      "number": 99,
+      "id": 70536,
+      "answer": "Dua kemungkinan minimum: A+B atau tiga B, masing-masing 9 kupon.",
+      "key": "B",
+      "reason": "Six labels at min unit rate 1.5 coupons per label need at least9; A+B and BBB attain, reserve5.",
+      "bounded_model": "(9, [(0, 3, 0), (1, 1, 0)])"
+    },
+    {
+      "number": 100,
+      "id": 70538,
+      "answer": "P dan S, 7 kupon.",
+      "key": "C",
+      "reason": "Eligible suppliers covering A must include P; cheapest extra covering C is S, sum7.",
+      "bounded_model": "(7, ('P', 'S'))"
+    }
+  ]
+}

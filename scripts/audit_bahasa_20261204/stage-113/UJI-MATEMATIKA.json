@@ -1,0 +1,711 @@
+{
+  "status": "passed",
+  "count": 100,
+  "hard_count": 40,
+  "retained_verified": 53,
+  "revised_verified": 47,
+  "plan_sha256": "3d8d884963a63562ec157401bee3685dd45691c125bb63d86a9665ff70d9596e",
+  "method": "Independent place-value calculation, full finite enumeration for hard digit constraints and arrangements, visual counts for fourteen illustrations and exact retained content.",
+  "checks": [
+    {
+      "number": 1,
+      "id": 18442,
+      "answer": "47",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 2,
+      "id": 18444,
+      "answer": "8",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 3,
+      "id": 18446,
+      "answer": "2",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 4,
+      "id": 18448,
+      "answer": "50 + 8",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 5,
+      "id": 18450,
+      "answer": "90",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 6,
+      "id": 18452,
+      "answer": "100",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 7,
+      "id": 18454,
+      "answer": "30",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 8,
+      "id": 18456,
+      "answer": "sembilan puluh enam",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 9,
+      "id": 18458,
+      "answer": "32",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 10,
+      "id": 18460,
+      "answer": "67",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 11,
+      "id": 18462,
+      "answer": "lebih besar",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 12,
+      "id": 18464,
+      "answer": "58",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 13,
+      "id": 18466,
+      "answer": "80",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 14,
+      "id": 18468,
+      "answer": "37",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 15,
+      "id": 18470,
+      "answer": "23, 30, 32",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 16,
+      "id": 18472,
+      "answer": "41",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 17,
+      "id": 18474,
+      "answer": "33",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 18,
+      "id": 18476,
+      "answer": "20 dan 30",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 19,
+      "id": 18478,
+      "answer": "56",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 20,
+      "id": 18480,
+      "answer": "81",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 21,
+      "id": 18482,
+      "answer": "60",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 22,
+      "id": 18484,
+      "answer": "4",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 23,
+      "id": 18486,
+      "answer": "70",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 24,
+      "id": 18488,
+      "answer": "53",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 25,
+      "id": 18490,
+      "answer": "9",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 26,
+      "id": 18492,
+      "answer": "29",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 27,
+      "id": 18494,
+      "answer": "100",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 28,
+      "id": 18496,
+      "answer": "48",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 29,
+      "id": 18498,
+      "answer": "10 puluhan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 30,
+      "id": 18500,
+      "answer": "0",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 31,
+      "id": 18502,
+      "answer": "Bima, karena 6 berada pada tempat puluhan.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 32,
+      "id": 18504,
+      "answer": "6 puluhan 15 satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 33,
+      "id": 18506,
+      "answer": "48",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 34,
+      "id": 18508,
+      "answer": "P dan Q sama-sama 55.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 35,
+      "id": 18510,
+      "answer": "52",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 36,
+      "id": 18512,
+      "answer": "64",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 37,
+      "id": 18514,
+      "answer": "58",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 38,
+      "id": 18516,
+      "answer": "73",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 39,
+      "id": 18518,
+      "answer": "66",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 40,
+      "id": 18520,
+      "answer": "40",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 41,
+      "id": 18522,
+      "answer": "72",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 42,
+      "id": 18524,
+      "answer": "78",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 43,
+      "id": 18526,
+      "answer": "7 puluhan dan 13 satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 44,
+      "id": 18528,
+      "answer": "selisihnya 2 dari 70",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 45,
+      "id": 18530,
+      "answer": "66, 65, 56, 55",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 46,
+      "id": 18532,
+      "answer": "8 puluhan dan 0 satuan",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 47,
+      "id": 18534,
+      "answer": "28–29 dan 31–32",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 48,
+      "id": 18536,
+      "answer": "9 puluhan 4 satuan",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 49,
+      "id": 18538,
+      "answer": "49",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 50,
+      "id": 18540,
+      "answer": "18",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 51,
+      "id": 18542,
+      "answer": "100",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 52,
+      "id": 18544,
+      "answer": "67",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 53,
+      "id": 18546,
+      "answer": "7",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 54,
+      "id": 18548,
+      "answer": "94",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 55,
+      "id": 18550,
+      "answer": "71",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 56,
+      "id": 18552,
+      "answer": "8",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 57,
+      "id": 18554,
+      "answer": "26",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 58,
+      "id": 18556,
+      "answer": "P benar; Q hanya menjumlahkan digit dan bukan nilai tempat.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 59,
+      "id": 18558,
+      "answer": "10",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 60,
+      "id": 18560,
+      "answer": "51",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 61,
+      "id": 18562,
+      "answer": "5",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 62,
+      "id": 18564,
+      "answer": "57",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 63,
+      "id": 18566,
+      "answer": "7",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 64,
+      "id": 18568,
+      "answer": "4",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 65,
+      "id": 18570,
+      "answer": "46",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 66,
+      "id": 18572,
+      "answer": "17",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 67,
+      "id": 18574,
+      "answer": "4",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 68,
+      "id": 18576,
+      "answer": "92",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 69,
+      "id": 18578,
+      "answer": "62",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 70,
+      "id": 18580,
+      "answer": "29",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 71,
+      "id": 18582,
+      "answer": "63",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 72,
+      "id": 18584,
+      "answer": "3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 73,
+      "id": 18586,
+      "answer": "9",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 74,
+      "id": 18588,
+      "answer": "9",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 75,
+      "id": 18590,
+      "answer": "10",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 76,
+      "id": 18592,
+      "answer": "35",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 77,
+      "id": 18594,
+      "answer": "54",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 78,
+      "id": 18596,
+      "answer": "65",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 79,
+      "id": 18598,
+      "answer": "9",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 80,
+      "id": 18600,
+      "answer": "47",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 81,
+      "id": 18602,
+      "answer": "72",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 82,
+      "id": 18604,
+      "answer": "P dan Q sama-sama 56.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 83,
+      "id": 18606,
+      "answer": "72",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 84,
+      "id": 18608,
+      "answer": "13",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 85,
+      "id": 18610,
+      "answer": "3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 86,
+      "id": 18612,
+      "answer": "12",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 87,
+      "id": 18614,
+      "answer": "18",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 88,
+      "id": 18616,
+      "answer": "3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 89,
+      "id": 18618,
+      "answer": "4 ikat dan 4 lepas",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 90,
+      "id": 18620,
+      "answer": "47 dan 74",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 91,
+      "id": 18622,
+      "answer": "10",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 92,
+      "id": 18624,
+      "answer": "73",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 93,
+      "id": 18626,
+      "answer": "72",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 94,
+      "id": 18628,
+      "answer": "7 ikat dan 3 lepas",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 95,
+      "id": 18630,
+      "answer": "2",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 96,
+      "id": 18632,
+      "answer": "13",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 97,
+      "id": 18634,
+      "answer": "3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 98,
+      "id": 18636,
+      "answer": "63",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 99,
+      "id": 18638,
+      "answer": "2",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 100,
+      "id": 18640,
+      "answer": "3",
+      "action": "revise",
+      "key_correct": true
+    }
+  ]
+}

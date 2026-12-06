@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: independent symbol count, page cell arithmetic, static story ordering, set coverage, and finite paper-label reasoning",
+  "plan_sha256": "bdc92ac482144c8ffaf1b0d5d3d8c301214d850fa28e934653378c7d41b61668",
+  "checks": [
+    {
+      "number": 61,
+      "id": 53562,
+      "key": "A",
+      "answer": "Q",
+      "reason": "Clarity and permission jointly."
+    },
+    {
+      "number": 62,
+      "id": 53564,
+      "key": "D",
+      "answer": "S-Q-R-P",
+      "reason": "First S, R/P last pair, Q remaining."
+    },
+    {
+      "number": 63,
+      "id": 53566,
+      "key": "A",
+      "answer": "P dan Q",
+      "reason": "Only pair covers all three required content fields."
+    },
+    {
+      "number": 64,
+      "id": 53568,
+      "key": "D",
+      "answer": "0",
+      "reason": "All page-cell height used."
+    },
+    {
+      "number": 65,
+      "id": 53570,
+      "key": "C",
+      "answer": "Ukuran, jumlah ilustrasi, dan isi kalimat berbeda, sehingga penyebab belum diketahui secara terpisah.",
+      "reason": "Multiple varying design attributes; cannot isolate causal contribution."
+    },
+    {
+      "number": 66,
+      "id": 53572,
+      "key": "B",
+      "answer": "2 buku",
+      "reason": "New graph legend two books per symbol: six minus four."
+    },
+    {
+      "number": 67,
+      "id": 53574,
+      "key": "D",
+      "answer": "P menunjukkan empat buku, Q tiga; P lebih banyak.",
+      "reason": "Different legends, 4 vs3."
+    },
+    {
+      "number": 68,
+      "id": 53576,
+      "key": "B",
+      "answer": "Ubah penunjuk setelah R menjadi S.",
+      "reason": "Story cards ordered P,Q,R,S; only final relation wrong."
+    },
+    {
+      "number": 69,
+      "id": 53578,
+      "key": "D",
+      "answer": "Alat",
+      "reason": "Unique label derangement."
+    },
+    {
+      "number": 70,
+      "id": 53580,
+      "key": "A",
+      "answer": "Teks kecil dan ilustrasi lama.",
+      "reason": "Title version2 correct, text count2 and old illustration count4 incorrect for version2 count3."
+    },
+    {
+      "number": 71,
+      "id": 53582,
+      "key": "C",
+      "answer": "Ganti kotak hiasan dengan nama tokoh.",
+      "reason": "Replace only optional content with missing required field."
+    },
+    {
+      "number": 72,
+      "id": 53584,
+      "key": "C",
+      "answer": "2",
+      "reason": "Union five, sum marginals seven, overlap two."
+    },
+    {
+      "number": 73,
+      "id": 53586,
+      "key": "B",
+      "answer": "1",
+      "reason": "One empty page cell."
+    },
+    {
+      "number": 74,
+      "id": 53588,
+      "key": "A",
+      "answer": "Kelima anak yang ditanya suka membaca; tanggapan 15 lainnya belum diketahui.",
+      "reason": "Five observed responses, other 15 unknown."
+    },
+    {
+      "number": 75,
+      "id": 53590,
+      "key": "C",
+      "answer": "Gunakan Q dan ikuti keterangan pembuat sesuai kesepakatan.",
+      "reason": "Q approved for new purpose; attribution alone not permission."
+    },
+    {
+      "number": 76,
+      "id": 53592,
+      "key": "B",
+      "answer": "Buat judul Bentuk Dasar mudah ditemukan, kurangi hiasan yang mengganggu.",
+      "reason": "Main message needs visible title; decoration not primary."
+    },
+    {
+      "number": 77,
+      "id": 53594,
+      "key": "B",
+      "answer": "Teks jelas dan narasi yang menyampaikan informasi inti sama.",
+      "reason": "Both stated accessibility formats needed."
+    },
+    {
+      "number": 78,
+      "id": 53596,
+      "key": "A",
+      "answer": "2",
+      "reason": "Three required nonimage blocks leave one image cell; two more needed."
+    },
+    {
+      "number": 79,
+      "id": 53598,
+      "key": "C",
+      "answer": "2",
+      "reason": "['PQRS', 'PRQS']"
+    },
+    {
+      "number": 80,
+      "id": 53600,
+      "key": "D",
+      "answer": "14",
+      "reason": "A8, corrected B4, C2."
+    },
+    {
+      "number": 81,
+      "id": 53602,
+      "key": "D",
+      "answer": "Keduanya memperlihatkan dua keadaan karya; tidak membuktikan penilaian semua pembaca terhadap perubahan itu.",
+      "reason": "Two artwork stages, viewer response not recorded."
+    },
+    {
+      "number": 82,
+      "id": 53604,
+      "key": "A",
+      "answer": "C saja",
+      "reason": "All three conditions."
+    },
+    {
+      "number": 83,
+      "id": 53606,
+      "key": "D",
+      "answer": "Lembar hasil yang benar-benar akan dibaca.",
+      "reason": "Final delivered page is relevant evidence, not editor draft."
+    },
+    {
+      "number": 84,
+      "id": 53608,
+      "key": "D",
+      "answer": "Tidak; sembilan petak sudah terpakai.",
+      "reason": "Ten cells needed after adding decoration."
+    },
+    {
+      "number": 85,
+      "id": 53610,
+      "key": "A",
+      "answer": "Tidak; ketiga petunjuk membentuk hubungan yang bertentangan.",
+      "reason": "No linear order fulfils cyclic relation."
+    },
+    {
+      "number": 86,
+      "id": 53612,
+      "key": "A",
+      "answer": "B, karena catatan isi sudah sesuai koreksi.",
+      "reason": "Known corrected contents stronger than latest label."
+    },
+    {
+      "number": 87,
+      "id": 53614,
+      "key": "C",
+      "answer": "2",
+      "reason": "B-only reader count."
+    },
+    {
+      "number": 88,
+      "id": 53616,
+      "key": "B",
+      "answer": "Tukar Q dan P sehingga R-P-Q.",
+      "reason": "Respect R before P before Q."
+    },
+    {
+      "number": 89,
+      "id": 53618,
+      "key": "D",
+      "answer": "P dan Q",
+      "reason": "Four required components covered only P/Q."
+    },
+    {
+      "number": 90,
+      "id": 53620,
+      "key": "A",
+      "answer": "Semua orang pasti memahami poster B dalam semua kondisi.",
+      "reason": "Six observed readers cannot establish universal understanding."
+    },
+    {
+      "number": 91,
+      "id": 53622,
+      "key": "C",
+      "answer": "Hilangkan hiasan A dan B.",
+      "reason": "Only two optional elements; both must be omitted."
+    },
+    {
+      "number": 92,
+      "id": 53624,
+      "key": "D",
+      "answer": "4",
+      "reason": "Two forms by two motif cards."
+    },
+    {
+      "number": 93,
+      "id": 53626,
+      "key": "B",
+      "answer": "Lili membaca buku.",
+      "reason": "Matches all three requested semantic elements."
+    },
+    {
+      "number": 94,
+      "id": 53628,
+      "key": "C",
+      "answer": "R-Q-P",
+      "reason": "Q/P adjacent, R must first."
+    },
+    {
+      "number": 95,
+      "id": 53630,
+      "key": "A",
+      "answer": "Keduanya menunjukkan empat buku.",
+      "reason": "Both legends represent same count."
+    },
+    {
+      "number": 96,
+      "id": 53632,
+      "key": "D",
+      "answer": "P dan R",
+      "reason": "Factual correction and approved privacy-respecting alternative, not subjective color preference."
+    },
+    {
+      "number": 97,
+      "id": 53634,
+      "key": "A",
+      "answer": "1-Y, 2-Z, 3-X",
+      "reason": "Labels from roles in story."
+    },
+    {
+      "number": 98,
+      "id": 53636,
+      "key": "B",
+      "answer": "Z",
+      "reason": "Unique one-to-one matching."
+    },
+    {
+      "number": 99,
+      "id": 53638,
+      "key": "D",
+      "answer": "5",
+      "reason": "Enumerate 18 possible paper-label status patterns; optimal worst-case five binary label readings."
+    },
+    {
+      "number": 100,
+      "id": 53640,
+      "key": "C",
+      "answer": "C saja",
+      "reason": "Clarity, correct content and approved illustration all achieved."
+    }
+  ]
+}

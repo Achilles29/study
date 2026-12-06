@@ -1,0 +1,21 @@
+{
+  "status": "reconciled",
+  "stage": "360",
+  "questions": 30,
+  "questions_revised": 30,
+  "questions_retained": 0,
+  "unrelated_unique_questions_preserved": 73450,
+  "source_rows_exact": 30,
+  "packet_rows_exact": 100,
+  "previously_reviewed_rows_preserved": 70,
+  "prior_proof_sha256": "d8af19d8cefb8b161f076448477524489c90fe756e93939334080c1cae321fa8",
+  "source_csv_sha256": "09fd80381dc048fbee167bc91b1a7d32bc871a36c7a6a3512aabe745a489b429",
+  "new_questions": 0,
+  "limits": [
+    "30 newly reviewed unique IDs; previously reviewed 70 preserved exactly.",
+    "Editorial difficulty, not empirically calibrated competition items.",
+    "No empirical contest calibration; arithmetic independently enumerated."
+  ],
+  "shared_source_packets": 2,
+  "shared_source_rows": 36
+}

@@ -1,0 +1,40 @@
+61|A 5, B 3|A bertambah dari 3 menjadi8, B membaca A8 dikurangi5 menjadi3, A dikurangi3 menjadi5; hasil 5/3.
+62|2, 0, 2|Dua AA menghasilkan dua tanda, B ketujuh menghabiskan kesempatan, satu A sebelumnya menyisakan skor2.
+63|P 5, Q 7|Nilai 4 naik7 pada keduanya, P lanjut kurangi2 karena 7>6, Q sudah selesai cabang pertama.
+64|2 dan 2|Jejak 1→3→5→0→2→4→0→2; reset di putaran tiga dan enam.
+65|tambah 5, kurang 3, tambah 2, kurang 1|Urutan +5,-3,+2,-1 memiliki jejak 2,7,4,6,5, puncak7, tidak negatif; pilihan lain beda puncak atau gagal batas.
+66|4 pergi, 1 kembali|A bersih kehilangan3 dari 9 menjadi6, selisih pergi dan pulang tiga dengan 1–4 memaksa 4 dan 1.
+67|A 6, B 3; tambahkan 3 pada catatan B|Barang nyata (6,6), catatan (6,3) karena penambahan B tiga belum dicatat; tambahkan itu.
+68|setelah tindakan keempat saja|Reset kedua menetapkan B; tiga langkah L menghasilkan C,D,A. D pasti pada tahap keempat saja.
+69|P 6, Q 9|P min(9+4,10)−4=6; Q min(9−4+4,10)=9, perbedaan akibat pemotongan.
+70|3; P 9, Q 12|P menyimpan tiga kali nilai awal, Q empat kali; beda tiga membuat awal3, P9,Q12.
+71|8 saja|Dua putaran fungsi max(x−4,0)+3; hanya x8 menghasilkan 7 lalu6.
+72|total 10, putaran 3, puncak 4|Jumlah empat putaran 10, hasil putaran terakhir3, tertinggi pada putaran kedua4.
+73|hanya Q sesuai; P berakhir 5, 7, 5 karena nilai awal A terhapus|A=2 perlu disimpan sebelum A menerima 5; tanpa T, C membaca A terbaru5, hanya Q menghasilkan 5,7,2.
+74|3 dan 15|Dari 31 balik menjadi15,7,3 dengan kurang satu lalu bagi dua; awal3 kedua15.
+75|R 7 huruf, S 4 huruf|Tiga salinan S panjang1,2,3 menambah enam pada R awal1; S bertambah tiga menjadi4.
+76|menyala, 0 poin, 2 tanda|Jejak poin 2,3,0,1,3,4,0; reset ketiga/ketujuh, pembalikan ganjil menyala.
+77|2, 4, 5, 6|Awal2 menjadi4 lalu6, awal 4/5/6 mencapai ambang sehingga disetel4 lalu6; awal1/3 berbeda.
+78|P 3, Q 2|P menghitung pertama7,4,7 terakhir; Q hanya nilai unik 7/4, hasil3/2.
+79|5 kemungkinan, paling kecil 4|Akhir 7 memperoleh pra-batas sedikitnya7; awal minimal4 dan sampai8, lima kemungkinan.
+80|6 nilai awal|P=min(x+2,7)×2, Q=min(2x+4,15). Sama hingga awal5, untuk x lebih besar P tetap14 Q15.
+81|ubah “B menjadi 2” menjadi “B ditambah 2”; A tetap dikurangi satu|Tiga kegiatan menurunkan A5 ke2, B semestinya bertambah 6 dari1 ke7; penetapan 2 diganti tambah2.
+82|N keduanya 5; tanda P 2, Q 3|P membaca 1..5, genap dua kali; Q membaca 0..4 genap tiga kali, N keduanya5.
+83|2 tanda, tidak|Tanda pertama menutup status, skor2 membuka kembali, tanda berikut menutup; pada 7 belum siap, total2.
+84|akhir 5, kurang 1 dari tujuan 6|Kedua pembaruan menulis 4+1=5 dari data lama, bukan menjumlah dua kali. Kekurangan satu dari 6.
+85|A 5, B 5; dua pemindahan|Dua perpindahan menjadikan 5/5; pemeriksaan setelahnya tidak memenuhi A<B, jumlah tetap10.
+86|8|Pengisian terakhir bisa diikuti nol, satu atau kedua penambahan, memberi 4,6,7,9; delapan tak bisa.
+87|A 8, B 1|Jumlah tetap9, A=dua B memberi setelah 6/3. Balik dua dari B ke A menghasilkan 8/1 awal.
+88|dua penalti dahulu lalu bonus; akhir 3|Dua penalti pertama memanfaatkan batas nol lalu bonus3; penempatan lain menghasilkan1.
+89|R lalu L|R menyatukan semua warna merah, L memberi hijau; tak satu pun perintah tunggal menjamin hijau.
+90|2 dan 2|Jejak skor4,0,3,6,2 dengan kupon pada langkah2 dan5, hasil2/2.
+91|P: 0, 3; Q: 1, 2|P tetap tiga pemindahan menghasilkan 0/3. Q dua, lalu C2<N1 salah, hasil1/2.
+92|sedikitnya 2, tetapi belum pasti tepat 2|Dua interval nilai berbeda membutuhkan setidaknya satu perubahan masing-masing; bisa lebih, minimum dua.
+93|P 5 petak, Q 8 petak|P merekam 2,3 saat membuat sehingga total5. Q membaca 4 dua kali setelah pembuatan, total8.
+94|nyata 4,4,4; catatan 4,3,4|Kartu nyata tidak berpindah saat a/b ditukar, satu C ke A membuat 4/4/4. Catatan 4/3/5 lalu 4/3/4.
+95|3 tindakan: dua dari B, satu dari C|Tambahan delapan diperlukan, dua tindakan maksimum6. Dua B dan satu C memenuhi A9,B4,C6, tiga minimum.
+96|3 A dan 2 B|Semua B memberi 1; tiap A menggantikan B menaikkan hasil4, tiga A memberi 13 dan dua B.
+97|tambah 4; kurangi 2; isi menjadi 5|Urutan +4,-2,isi5 memberi 3,7,5,5. Hasil dan puncak sesuai; opsi lain tidak keduanya.
+98|berjalan 1, terpanjang 3, seluruh berhasil 6|Rentetan berhasil panjang2,3,1 menghasilkan berjalan1, puncak3, total6.
+99|P 13,21; Q 5,3|P berurutan (2,3),(5,8),(13,21); Q simultan (2,1),(3,2),(5,3).
+100|4 langkah: isi 0, tambah 1, gandakan, gandakan|Operasi tambah/ganda injektif pada nilai awal berbeda, jadi harus reset. Tiga operasi dari nol untuk empat, total4.

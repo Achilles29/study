@@ -1,0 +1,162 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "db12adfdff25a5af7f14a1242e60bade62bef665ed66e54b2be66bd815dfb3c4",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "Original questions used repeated halus/kasar/licin blocks and repetitive safety distractors. Old21 eggshell may have varying texture; old31 assumes physical relief from photograph; old38 cleanability inferred only from texture; old46 conflates smooth and flat; old67 label alone not proof of safety; old93 testing thicker paper does not prove final thin paper; old98 duplicate jalan meaning. Revised visual vs tactile, descriptive evidence, distinct surface/material qualities, artistic use, planning and reflection, safe prepared samples, original pattern illustrations.",
+  "selected_post_reading_corrections_draft_numbers": {
+    "4": "Q actual dots, not tactile evidence.",
+    "8": "R parallel lines.",
+    "11": "Photo cannot demonstrate sensation.",
+    "12": "P curved serat-like lines.",
+    "16": "Q repeated marks.",
+    "19": "Curved sphere may be smooth.",
+    "20": "P grid.",
+    "25": "Q denser equal-size illustrated pebbles.",
+    "29": "P wider-spaced strokes.",
+    "34": "S staggered curves like scales.",
+    "39": "Smooth vs softness/pliability.",
+    "41": "Gloss alone not proof of tactile smoothness.",
+    "43": "P only vein and branches, no extra dots.",
+    "52": "Q correct three visual criteria.",
+    "56": "Printed mark not necessarily raised.",
+    "62": "B and C visual grooves but different tactile states.",
+    "64": "S exact repetition and dots at 2/5.",
+    "67": "Separate direct observations from photos.",
+    "82": "R correct three visual criteria.",
+    "87": "Test actual intended paper type, under guidance.",
+    "94": "Control size when comparing distance.",
+    "96": "Q only change flower to dots.",
+    "99": "Original card interpreted as schematic; three-part plan right-left-right.",
+    "100": "Only correct text space."
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      99
+    ],
+    "new_numbers": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      14,
+      19,
+      20,
+      25,
+      30
+    ],
+    "new_source_count": 13,
+    "media_design_sha256": "f59d10938d447809b120153d4ce90a2f9f33836cd2e956009749b1dc2d958de7",
+    "media_source_sha256": "73c0037068314d2c374a2401b632254966735917703f9ef379f9f11b09faed57",
+    "media_native_sha256": "f17dae68c7edaf9518d993478331bba8fa7edbd0408864be7066f557e6db4010",
+    "visual_review": "Original #99 900x500 card opened: left plain blue/rata, right yellow repeated horizontal lines/beralur. Actual diagram used for 3-part plan; no tactile assertion. All13 new original geometric pattern diagrams reviewed via contact sheets; key checks draft4 Q dots;8 R parallel;12 P woodlike;16 Q;20 P crossed lines;25 Q denser;29 P sparse;34 S scales;43 P only vein;52 Q proper tree;64 S;82 R correct fish;96 Q correct flower. Source/native pixels and hashes verified.",
+    "cards": {
+      "1": {
+        "file": "revisi-tekstur-064.png",
+        "description": "P L D T L T D; Q D L T D L T; R L D T L D L; S L D T L D T. L parallel, D dots, T cross",
+        "answer": "S",
+        "authored_number": 64
+      },
+      "2": {
+        "file": "revisi-tekstur-082.png",
+        "description": "P dotted body scales tail; Q scale body blank tail; R scale body dotted tail and blank background; S same as R with lined background",
+        "answer": "R",
+        "authored_number": 82
+      },
+      "3": {
+        "file": "revisi-tekstur-096.png",
+        "description": "All flowers have dots added; P changes leaf to dots; Q retains lined leaf and plain background; R dots background",
+        "answer": "Q",
+        "authored_number": 96
+      },
+      "4": {
+        "file": "revisi-tekstur-004.png",
+        "description": "P blank; Q dots",
+        "answer": "Q",
+        "authored_number": 4
+      },
+      "6": {
+        "file": "revisi-tekstur-034.png",
+        "description": "P parallel strokes; Q dots; R grid; S staggered arcs like scales",
+        "answer": "S",
+        "authored_number": 34
+      },
+      "8": {
+        "file": "revisi-tekstur-043.png",
+        "description": "P leaf central vein and branches only; Q also dotted field",
+        "answer": "P",
+        "authored_number": 43
+      },
+      "9": {
+        "file": "revisi-tekstur-052.png",
+        "description": "P dots trunk and vertical crown; Q vertical trunk dotted crown blank background; R correct tree but crosshatch background; S vertical patterns both",
+        "answer": "Q",
+        "authored_number": 52
+      },
+      "10": {
+        "file": "revisi-tekstur-008.png",
+        "description": "P blank; Q dots; R closely spaced horizontal lines; S crossing grid",
+        "answer": "R",
+        "authored_number": 8
+      },
+      "14": {
+        "file": "revisi-tekstur-012.png",
+        "description": "P curved irregular long lines like woodgrain; Q rings; R checker",
+        "answer": "P",
+        "authored_number": 12
+      },
+      "19": {
+        "file": "revisi-tekstur-016.png",
+        "description": "equal circles P blank Q repeated short strokes",
+        "answer": "Q",
+        "authored_number": 16
+      },
+      "20": {
+        "file": "revisi-tekstur-020.png",
+        "description": "P intersecting horizontal / vertical lines; Q parallel; R dots",
+        "answer": "P",
+        "authored_number": 20
+      },
+      "25": {
+        "file": "revisi-tekstur-025.png",
+        "description": "same size fields and pebbles; Q more densely spaced",
+        "answer": "Q",
+        "authored_number": 25
+      },
+      "30": {
+        "file": "revisi-tekstur-029.png",
+        "description": "P same short strokes farther apart; Q closer rows",
+        "answer": "Garis renggang",
+        "authored_number": 29
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-rupa.md",
+    "official_guide_2025": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/18.%20Panduan%20Mata%20Pelajaran%20Seni%20Rupa.pdf",
+    "guide_read": "CP A lines515–527, 714–752 general artistic elements, 1266–1365 Fase A mapping, 1430–1445 examples of reflection. Fase A table explicitly points, line, field, color; texture separately detailed later, here basic local supplementary exploration only. Class1 teacher guide 2023 actual lines5080–5130 texture exploration and 5214–5235 characteristics of materials. No claim this is a mandatory separate national chapter.",
+    "teacher_guide": "https://repositori.kemendikdasmen.go.id/35940/1/Seni_Rupa_BG_KLS_I_Rev.pdf",
+    "limits": "Simple local grade1 visual and material exploration; no inference of physical touch from screen diagrams. Written assessment cannot replace creation and actual safe observation. Difficulty editorial, not calibrated Olympiad."
+  },
+  "difficulty_alignment": {
+    "status": "verified",
+    "ordering_sha256": "98ff2a24a219422f51bc0e661eeff4834a9c72ac308254db9c6d1c7f48670ce8",
+    "draft_tiers": "30 recognition,30 intermediate,40 reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": true
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. One image reference retained at existing ID and 13 original diagram references added.",
+    "No original or unrelated image files removed."
+  ]
+}

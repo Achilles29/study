@@ -1,0 +1,137 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "d9b1c3e417cbd206086a5d0c1dba0bea381f7ab1e3a147cb4f470a312261d9cf",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 original questions recycled identical groups of options and explanations. Original84 assumes changed words from a different sung line without explicit evidence; original95 assumes stable tempo without a specified target. Original97 counts correctly placed breath as a difficulty. Several others imply audio without attaching media. Revised clear articulation, distinct lyric and melody, meaning and expression, intact words and syllables, phrase boundaries, cue timing, lyric patterns, creative selection and evidence-based feedback. Avoid forcing voice or treating illness.",
+  "selected_post_reading_corrections": {
+    "4": "Actual speech clip, after bunga.",
+    "12": "Actual lyric rehearsal about playing ball.",
+    "19": "Actual speech clip, next word biru.",
+    "34": "Text versus spoken substitution.",
+    "44": "Second spoken phrase verified.",
+    "46": "Two-syllable choice.",
+    "53": "ber-se-ri.",
+    "54": "Actual two opening words.",
+    "57": "Masking does not prove articulation changed.",
+    "61": "C directly after B with A repeated.",
+    "62": "Four syllables and activity.",
+    "64": "Corrected count to eight, exact original lyric.",
+    "65": "Actual phrase order.",
+    "66": "Four slots, ends pagi.",
+    "67": "Both entries shifted +1.",
+    "69": "Latest observed missing word3.",
+    "72": "No implied supplied recording.",
+    "75": "Actual missing third phrase.",
+    "76": "Two explicit criteria.",
+    "78": "Controlled comparison.",
+    "79": "Four syllables and expression.",
+    "80": "Actual visual cards and purpose.",
+    "84": "Three syllables, pause, two syllables.",
+    "86": "Corrected count to seven.",
+    "87": "Actual swapped phrases.",
+    "91": "Corrected count to six.",
+    "93": "Five syllables and different final word.",
+    "99": "Comparison limits including practice order."
+  },
+  "audio": {
+    "manifest_sha256": "611817a0f1f9fc778d0c0ad0e4ba2df99509421829241089206ab8896d0ef38a",
+    "review_sha256": "0e5fe894f5d04eb86fd0b43f3c41c53a500dc54b82f3a121b5275536774a0e67",
+    "mp3_files": 9,
+    "audio_type": "original Indonesian synthesized spoken lyric rehearsal, NOT singing",
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "transcript_answer_review": {
+      "status": "transcript_answer_reference_verified",
+      "audio_manifest_sha256": "611817a0f1f9fc778d0c0ad0e4ba2df99509421829241089206ab8896d0ef38a",
+      "transcript_sha256": "0dfd32f3f4983ea66013c1c73714913c28c88ca070c84183139aa50460d8ae33",
+      "checks": [
+        {
+          "number": 4,
+          "transcript": "Bunga merah tumbuh ditaman",
+          "answer": "merah",
+          "source_and_key_match": true,
+          "sha256": "7e95b8fe56d70c6a3050932352ccfb11d0ac983ca651e00074cd8be0b82a2586"
+        },
+        {
+          "number": 12,
+          "transcript": "Aku bermain bola di halaman.",
+          "answer": "Bermain bola",
+          "source_and_key_match": true,
+          "sha256": "b7d20c162ef58b0e24803b1bb46247284be0bb189211b15a23d64953ccda276f"
+        },
+        {
+          "number": 19,
+          "transcript": "Langit Biru",
+          "answer": "biru",
+          "source_and_key_match": true,
+          "sha256": "f67de9106fdb1c93bdb8ed182e8f68d50e5960861cabe5975e693e0e7d38533c"
+        },
+        {
+          "number": 34,
+          "transcript": "Buka jendela sambut teman.",
+          "answer": "jendela menggantikan pintu",
+          "source_and_key_match": true,
+          "sha256": "1aad80e8d5301711e7773146511f96c83e31f837171bbb107f9f3142843d5705"
+        },
+        {
+          "number": 44,
+          "transcript": "Awan bergerak, angin menggoyang pohon.",
+          "answer": "Angin menggoyang pohon.",
+          "source_and_key_match": true,
+          "sha256": "9486d27d1a8dfd749d378a5c183c4c70824bf05706dc46161d59790f1810f54c"
+        },
+        {
+          "number": 54,
+          "transcript": "Taman hijau terlihat dari sini.",
+          "answer": "Kartu C",
+          "source_and_key_match": true,
+          "sha256": "4f038d68ec381a7010ea3ef51505f699f6617f96acc7468a69eb50a8a370099b"
+        },
+        {
+          "number": 65,
+          "transcript": "Daun Hijau, Langit Biru, Bunga Merah",
+          "answer": "B-A-C",
+          "source_and_key_match": true,
+          "sha256": "5ee57d9851bfdbe6b68ae113fcdf27f585cc3b0389193fd5bc5f5ab93c210d7d"
+        },
+        {
+          "number": 75,
+          "transcript": "Buka jendela, sambut pagi, senyum lebar.",
+          "answer": "Dengar burung",
+          "source_and_key_match": true,
+          "sha256": "481554a5ab09a9e03c97f9aa73a0a8a96ad4b534d280480603d4e19b050cb92f"
+        },
+        {
+          "number": 87,
+          "transcript": "Pagi datang, daun menari burung bernyanyi.",
+          "answer": "Bagian kedua dan ketiga",
+          "source_and_key_match": true,
+          "sha256": "82645dae9eb2ccfee42d805c2c4a8a2c97932694f275e0d010be8638af41976a"
+        }
+      ],
+      "scope": "Complete decoded ASR tokens match intended spoken examples ignoring punctuation, case, spacing; answer derived from recognized utterance and written question. No human listening claim."
+    }
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      80
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original opened: Kata dinyanyikan jelas; CONTOH A kata utuh, diucap terang; CONTOH B kata tertelan, tergesa; TUJUAN mudah dipahami. Source/native pixels matched. Revised reads A and right-hand goal, with common lyric specified."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-musik.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+    "guide_read": "Fase A lines592–615, 946–1007, 1023–1050, 5698–5724 of PDF layout. Singing simple melodies, reflection and feedback, differentiating spoken lyric from sung words. Project Pintar local grade1 grouping.",
+    "limits": "Nine actual speech clips, decoded and machine-transcribed against answer; no human listening or browser playback claim. No copied lyrics, no fake singing. Real singing and practical observation remain necessary. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; nine original speech audio references added; one original image retained. Rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. No original files removed."
+  ]
+}

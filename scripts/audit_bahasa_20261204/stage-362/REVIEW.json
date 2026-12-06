@@ -1,0 +1,34 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "85b04511364383749c75a3f9c2251e89d8b628fd507fcf49d9c40b75d077aedd",
+  "questions_read": 40,
+  "questions_reauthored": 40,
+  "questions_retained": 0,
+  "original_questions_read": 40,
+  "editorial_passes": 2,
+  "content_and_editorial_readings": true,
+  "previously_reviewed_rows_preserved": 60,
+  "findings": "Read all40 original prompts, options, keys and explanations. Rewritten twelve easy,twelve moderate,sixteen difficult. Basic digestion, lungs and circulation, sensory response, bones/muscles/joints, measurement units, controlled comparison, limits of inference, fictional animation and response models. No medical diagnosis, real health norms, unsafe activity, treatment instruction, pathogen or other harmful dual-use procedure. #87 animation cycles not recommended breathing rates; #100 replaces repeated rate calculation with circulation model. Prior60 stage298 exactly preserved; no new media. 23 shared foundational IDs in SD5/6 and SMP8 science; six digestive items also in SMP8 IPA current/historical source,75 alias rows.",
+  "images": {
+    "retained_numbers": [],
+    "retained_media_sha256": "3e9d280f16a6b42f4636fd131e9bb1abd6b86447913950e9d84519244f8c272a",
+    "source_image_references": 0,
+    "new": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-04-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "Local Fase B enrichment semester1 unit2 and RESEARCH; NIH NIDDK and NHLBI digestive and respiratory/circulatory anatomy, NIAMS elementary educational resources on skeletal and muscular systems, MedlinePlus on sensory nerves. Model data only, no diagnosis or health recommendation.",
+    "support_sources": [
+      "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+      "https://www.nhlbi.nih.gov/health/lungs/breathing-benefits",
+      "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+      "https://www.niams.nih.gov/health-topics/educational-resources/health-lesson-learning-about-muscles",
+      "https://medlineplus.gov/lab-tests/neurological-exam/"
+    ]
+  },
+  "limits": [
+    "40 newly reviewed unique IDs; previously reviewed 60 preserved exactly.",
+    "Editorial difficulty, not empirically calibrated competition items.",
+    "No empirical contest calibration; arithmetic independently enumerated."
+  ]
+}

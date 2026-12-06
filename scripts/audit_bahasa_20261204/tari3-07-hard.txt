@@ -1,0 +1,40 @@
+61|9 menit|Empat orang menghasilkan enam pasangan. Dua disjoint per putaran membutuhkan tiga putaran, masing-masing tiga menit.
+62|dua putaran: A–B/C–D, lalu A–C/B–D|Putaran pertama membentuk dua himpunan tanda ukuran2. Putaran kedua pasangan silang menggabungkan keempat pada setiap anggota.
+63|Nia datang 4 atau Mira pulang 12|Irisan awal [5,11] panjang6, perlu7. Nia mulai4 memberi [4,11]; Mira akhir12 memberi [5,12]; Oki tidak mengubah batas.
+64|(1,4), (2,4), (2,5)|Tiap kotak menutupi interval jarak≤1 pada 1..5. Enumerasi pasangan memberi tiga yang menjangkau seluruh lima kotak.
+65|Nia→Mira dan Rafi→Oki|Dua pemberi yang berkurang adalah Nia/Rafi; dua penerima Oki/Mira. Oki tidak dari Nia, sehingga harus dari Rafi.
+66|3|Dari diagram A/B tumpang pada3, B/C pada6; A/C tidak tumpang tetapi 3+3=6 melebihi5. Tidak ada penggabungan.
+67|jarak waktu setiap masuk dari tanda tetap 1, 3, 5; rekaman itu sendiri belum membedakan angka video bergeser dari tanda yang benar-benar terlambat|Hitung selisih 3−2,5−2,7−2. Semua sama rencana; pergeseran global waktu tidak dapat diidentifikasi tanpa jam luar.
+68|A; bersama pada 2, tanda A1, B0, C2.|A semula memiliki waktu hasil ganjil, dua lainnya genap; pengecualian diperlukan A. B membutuhkan dua sejak nol, target2 paling awal.
+69|B atau C|B mulai0 selesai1, A/D selesai3, C4; C mulai0 selesai1, B2, A/D4. A mulai0 membuat akhir6, D tidak memutus siklus.
+70|4|Jika hanya tiga label lalu satu hilang, dua benda tak berlabel tak dapat dibedakan; empat label cukup karena satu yang hilang dapat diinferensi.
+71|4; P+Q atau R+S|Empat atribut hilang, PQ dan RS masing-masing mencakup semua, biaya2+2 dan1+3, pasangan lain kehilangan atribut.
+72|3 posisi; 000, 011, 101, 110|Dua posisi tersisa satu bila satu tertutup, hanya dua nilai; empat codeword paritas genap panjang3 memiliki jarak dua.
+73|C saja|Titik tengah berjarak maksimum dua dari semua petak, tambah satu penundaan menghasilkan3; titik lain memiliki maksimum≥3, bisa lewat batas.
+74|II pada hubungan B ke C; III pada hubungan A ke B|Selisih berturut I (2,1), II(2,2), III(3,1). Bandingkan dengan ketentuan (2,1).
+75|Merah di bawah; I memperkirakan terbaca, II tidak.|Hipotesis warna memprediksi merah terbaca, hipotesis posisi menganggap bawah belum terbaca. Kombinasi lama memberi prediksi sama.
+76|Perbaikan terkait kartu yang kini tampak; gunakan tampilan lengkap untuk uji berikut dengan kondisi lain sebanding.|Sumber memperlihatkan dua hasil membaik dengan bingkai baru; yang ketiga belum melihat kartu. Uji tampilan utuh tidak mengubah faktor lain sekaligus.
+77|Nia jarak, Oki tanda, Rafi properti|Tepat dua pernyataan benar saat Nia jarak dan Rafi properti, Oki tanda adalah tugas tersisa dan bukan properti.
+78|5 menit|Q 3 sebelum R2 memberi batas bawah5. P2 dan Q3 paralel, S1 setelah P hingga3, R3–5 memakai dua petugas.
+79|3; misalnya urutan ABC, ABC, CAB|Slot B−A minimal1 pada masing-masing dari tiga, sehingga spread≥3. Jadwal contoh A4 B7 C7.
+80|9 menit|Pengamat memiliki enam menit percobaan dan tiga menit umpan balik, minimum sembilan. Jadwal 0–2A,2–4B,4–5 balikA,5–7C,7–8 balikB,8–9 balikC memenuhi jeda.
+81|A dan C|Putaran pertama keadaan A/B baru, C/D lama. Kedua B mengirim baru D, C mengirim lama A, akhir A/C lama.
+82|pembuka 0–4, penutup 5–9|Antara kedua blok empat menit perlu selang minimal satu. Dari empat pasangan mulai, hanya pembuka0 penutup5 yang memenuhi.
+83|5|Biru bergerak dari tepi ke B/D1 dan tengah2. Tengah menjadi kuning3, tetangga4, tepi5.
+84|2; satu untuk A lalu C, satu untuk B lalu D|A berakhir2 dan siap3 untuk C, B berakhir4 siap5 untuk D. Satu prop gagal pada A/B dan B/C.
+85|Gunakan bentuk tanda visual berbeda pada sisi yang diperiksa.|Bunyi dapat hilang, sehingga bentuk yang terlihat harus berbeda untuk dua simbol. Sisi identik memberi data sama saat bunyi tidak ada.
+86|ABC atau CAB|Tepat dua dari tiga hubungan siklik benar pada ABC,BCA,CAB. Syarat B bukan awal menyisakan ABC/CAB.
+87|1 dan 3|Klip [1,4] memuat waktu1..3 di sekitar sambungan2; klip [3,6] memuat4..6 sekitar5.
+88|Merah0 untuk A/B, biru2 untuk C; A1, B/C3.|B hanya aktif minimal3 karena jeda3 dan waktu nonnegatif. Merah0 memberi A1/B3, biru2 C3, dua tanda cukup berjarak2.
+89|2|Kelayakan tugas siklik membuat dua pilihan tugas A memaksa tiga tugas lain, dua assignment lengkap.
+90|DCBEA|Mulai ABCDE, swap posisi2/4 menjadi ADCBE, pindahkan posisi pertama ke ujung menghasilkan DCBEA.
+91|dua penambahan: A belajar jarak dan B belajar properti|Jika C atau D absen, perlu kemampuan pengganti berbeda. Dua tambahan pada A/B menutup semua empat kasus; satu tidak cukup.
+92|isyarat 4; catatan C|Waktu dugaan dari empat masuk dikurangi durasi tunggu adalah 4,4,5,4. Mayoritas sesuai4, C salah.
+93|nyatakan setiap potongan yang diamati cocok pada latihan masing-masing; untuk klaim satu penampilan utuh, rekam seluruh bagian pada satu latihan dengan acuan waktu bersama|Bukti dua sesi berbeda tidak menyatakan satu pelaksanaan utuh. Mempertahankan sumber tiap potongan dan uji keseluruhan menjaga klaim.
+94|3; dua hitungan lain mempunyai dua kelompok bergerak|Jika x dari lima hitungan triple, total 3+2(5−x)+3x=13+x=16, maka x=3, dua ganda.
+95|3 perpindahan; 4 pasangan tujuan|Enam tanda awal; memilih target nonsebelah mempertahankan maksimal tiga pada 25,26,35,36. Maka tiga pindah dan empat target.
+96|8|Setiap dua giliran mengubah posisi bersih −1 modulo4; instruksi berikut ganjil hanya setelah giliran genap. Empat pasang diperlukan.
+97|pertahankan dua hubungan waktu yang terlihat pada rekaman, dan lepaskan penggunaan urutan barisan sebagai bukti waktu; foto tidak harus salah agar simpulan waktunya keliru|Foto posisi tidak berisi data waktu, sehingga relasi temporal dari foto tak didukung. Dua relasi rekaman tetap berlaku.
+98|3 urutan|Enumerasi keenam sisi terarah sekali dari A dengan sisi pertama AB memberi tiga lintasan lengkap kembali A.
+99|2|Tim A memuat A/B dan bukan C; kandidat D/E/F. F menyebabkan D/E di tim lain melanggar syarat, dua lainnya sah.
+100|4|Posisi3 C, masing-masing kiri dan kanan harus AB atau BA. Empat susunan memenuhi dua A, dua B dan larangan tetangga sama.

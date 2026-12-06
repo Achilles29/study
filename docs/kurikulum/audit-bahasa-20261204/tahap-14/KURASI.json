@@ -1,0 +1,56 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "349a74c7d3e5c7e1fc95b0eba29fee93bbd216468bb51336faa2c49b15a82569",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_review_extent": "All100 old prompts, options, keys, explanations and18 images examined. Easy/medium repeated six types and hard repeated eight types, heavily limited to recognition, naming dadu/bola, or direct counts. Some hard questions repeated easy recognition and position62/70/78 lacked explicit target. Old box model and two-long-two-short frame lacked defining conditions. New prompts vary shape properties, orientation, relative position, composition/decomposition, simple projection, constrained placement, resource counting and boundary reasoning.",
+  "selected_post_reading_corrections": {
+    "18": "Clarify direct support on box.",
+    "52": "Improve distractors for unequal side lengths.",
+    "60": "Specify roof base joins square edge.",
+    "74": "Specify shared edge between separate triangles.",
+    "76": "Make fitting rule explicit.",
+    "85": "Count occupied positions, including single cube.",
+    "90": "Allow partial contact of rectangular faces.",
+    "93": "Change direct corner count to removal puzzle.",
+    "94": "Change rectangle recognition to minimum square completion.",
+    "95": "Count distinct grid partitions.",
+    "96": "Switch from repeated linear cube task to square arrangement.",
+    "99": "Define cut along one diagonal."
+  },
+  "images": {
+    "kept_numbers": [
+      1,
+      5,
+      7,
+      11,
+      13,
+      17,
+      31,
+      34,
+      37,
+      40,
+      43,
+      46,
+      62,
+      65,
+      70,
+      73,
+      78,
+      81
+    ],
+    "visual_review": "18 simple shape cards inspected; all retained and pixelwise matched native. Questions use shape properties and spatial relations; hard cards used for actual relocation, insertion, deletion, and sorting. No newly generated assets.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/matematika.md",
+    "pdf_sha256": "0b35d66142f98d3d3c3afa299cfb30085bc8e314e2b2086964ae216e2045f306",
+    "actually_read": "Panduan matematika2025 extracted lines696–723; Fase A geometry and local semester2 topic2.",
+    "limits": "Fase A polygons, circles, cube, block, cone, sphere, composition/decomposition, relative positions. Familiar cylinder is existing local enrichment; challenge uses concrete manipulation/visible faces and counts, no formal perimeter, area, volume formula or Olympiad calibration."
+  },
+  "limits": [
+    "One additional material reauthored; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved; all18 original media references retained."
+  ]
+}

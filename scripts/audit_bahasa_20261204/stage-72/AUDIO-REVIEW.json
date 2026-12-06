@@ -1,0 +1,68 @@
+{
+  "status": "semantic_review_passed",
+  "audio_manifest_sha256": "c17f467507b7868a5e0955cdeb3514d40877c591e5a0882f050ba4322a0ad156",
+  "transcript_sha256": "7d7383bf29db3a337385006fb73879080c4008ae16902519d6d515ebadb28cf2",
+  "human_listening_claim": false,
+  "checks": [
+    {
+      "number": 3,
+      "sha256": "27d45ba0148c6a8b984fc42fad79da65ead3b0109ff762708027580733da2c67",
+      "correct_answer": "empat buku",
+      "review": "Both original and ASR four books after correcting previous three; Beni name recognized Bini, immaterial."
+    },
+    {
+      "number": 9,
+      "sha256": "b389b381a283834143cbf3225fd3d18abb42060e2b5b73aa6c9ac96c5c14e55d",
+      "correct_answer": "kuning",
+      "review": "ASR initial red imperfect (meras seperti tomat), final kertas kuning explicit and rule change preserved. Key kuning."
+    },
+    {
+      "number": 14,
+      "sha256": "3e0ff4fdca41ce72f70e0681370fa8c79befba387d84e8a19974b058db737bfa",
+      "correct_answer": "bentuk gambar adalah burung",
+      "review": "Regenerated Nina/Rudi both bird, disagree red/blue; ASR Rudy and menurut tu immaterial."
+    },
+    {
+      "number": 37,
+      "sha256": "f20a181f0e90496134d0c0099363a320dadd3915c39ddb8d867737ccad57beb8",
+      "correct_answer": "“Dua kelompok sudah selesai; kelompok Melati masih bekerja.”",
+      "review": "Mawar/Kenanga completed, Melati still working; ASR names Rani→Tani and Kenanga spelling minor, key unaffected."
+    },
+    {
+      "number": 46,
+      "sha256": "9a2050df6b4374eb8b8d9a09c2c84db6d7e8f07486e7615adfd182b029cf63d9",
+      "correct_answer": "“Apakah kartu yang kamu hitung termasuk yang masih tertutup?”",
+      "review": "3 open vs5 including covered, same counting rule needed; ASR name/phonetic minor."
+    },
+    {
+      "number": 57,
+      "sha256": "1ceb6c300dda7e43b6d130536f213a8dfff0ff1b3b4b42f7982d03638c698615",
+      "correct_answer": "judul ditulis besar",
+      "review": "Big red originally, revised blue, size remains big. ASR kukuran minor."
+    },
+    {
+      "number": 71,
+      "sha256": "5bad578b9583ed7c1f770a8db15e1ca7bf35da7166c3a2a6387a31c82b9804de",
+      "correct_answer": "“Tiga dari empat anak yang ditanya memilih bermain balok.”",
+      "review": "3 of 4 balok, 1 drawing, no class-wide claim; ASR Donnie minor."
+    },
+    {
+      "number": 77,
+      "sha256": "9a862309fcbc52740f6d4acc47584291e884036cec0969f629e36fd06f7cdf96",
+      "correct_answer": "pilih paket Bunga karena memenuhi jumlah gambar wajib, walau Rani lebih menyukai warna sampul Daun",
+      "review": "Regenerated package names Daun/Bunga replacing ambiguous letter Q. ASR Daun3, Bunga4, required4, color preference red. Key Bunga."
+    },
+    {
+      "number": 87,
+      "sha256": "d5d320aa33420ac19e5ddc158202e899e48794d49bf2fc1d9f8ba4eeeffb3e0a",
+      "correct_answer": "ia membandingkan jumlah stik tanpa menyadari ukuran stik berbeda",
+      "review": "Both use three sticks, first sticks longer; cannot conclude lengths equal; ASR Riko/Hiko and typo immaterial."
+    },
+    {
+      "number": 93,
+      "sha256": "55bfdbc2227c1bdee2a427e1df7a36a262244bef918d6104639382d70eee7b15",
+      "correct_answer": "hiasan ditunda; judul dan dua gambar tetap dibuat",
+      "review": "Title and two pictures required, all time, decoration postponed. ASR small name variants immaterial."
+    }
+  ]
+}

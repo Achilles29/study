@@ -1,0 +1,55 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "c47b54ca92768a1f58822b27e0c0a4686d6d3dfebbff5ab9a5a77132eb0d9ef9",
+  "questions_read": 100,
+  "questions_reauthored": 71,
+  "questions_retained": 29,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "16ba2a2eba8a0f04f3fde6a86d512de2b2f1a9199237b75c21aae31ed630b33d",
+  "findings": "All originals and both images reviewed. Replace physical location/schedules, access, plant procedures with fictional reading, art and catalog evidence; clarify safe adult help in #16/48/58/97, no private data or credentials. #35 case-insensitive paper title rule, #62 two title tags, #63 explicit equivalent story titles, #64 six unique works, #65 pairwise coverage, #67 empty subset not absence, #69 replace planting and schedule image with story catalog, #74 edition label not evidence, #77 static page/image criteria, #84 ringkas not suitable for color illustration, #89 intersection plus required content, #100 two printed attributes. Questions use neutral classroom materials and no actual search probing.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      35
+    ],
+    "detached_numbers": [
+      69
+    ],
+    "new_numbers": [
+      33,
+      42,
+      62,
+      69,
+      77,
+      89,
+      100
+    ],
+    "new_source_count": 7,
+    "retained_media_sha256": "b42528126686466474a412c3fa58b1fc05bd0afca0152d9c7eeb024f8194f880",
+    "detached_media_sha256": "a955c9307c8b35f84b76dff127bce59386d14db4e9facb52f2330b53ad41ebea",
+    "media_source_sha256": "e9fce0a817d28cd8d37be1ba75f4730af9dffdd6f911027c378f6e2924d81068",
+    "media_native_sha256": "729ac0a6fd49e4ef2cf8962d1c12710370d6a795753fdea580528846c4d84f3c",
+    "media_design_sha256": "0b349283655fc5ecd8f46316d9b9417b84ab220bc7fd31291e4a425b3b121145",
+    "visual_review": "Both original PNGs and all seven new tables individually viewed. Title, order, edition, attributes and counts checked. Native/source pixels match. Old image file preserved; replace one reference.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/informatika-dan-literasi-digital.md",
+    "source": "https://www.esafety.gov.au/educators/classroom-resources/mighty-heroes/investigating-the-truth-a-mighty-heroes-resource",
+    "guide_read": "Local Fase A semester1 unit4 and original RESEARCH.md read. Prior eSafety lower primary adult help, CSUMB Library keyword principle (not university-level search), DfE KS1 responsible use; printed catalog and contextual comprehension only."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 question type and topic,30 contextual comparisons and purpose,40 combined attributes, finite coverage, scope and evidence limits",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,71 revised,29 retained. No new IDs.",
+    "One original reference retained, one detached; seven new illustrations. Original files preserved.",
+    "Fictional catalogs; no targeted searching or unauthorized personal information.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

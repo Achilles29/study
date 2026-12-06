@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "56813c3913bf64ee76018657624db7ed71ccfe0a100e8db66f14796366bb2f3b",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "questions_retained": 0,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "80720635deff7576bfe1d2f7ea0de77bd1a94cbe0e64072fb3bc67901e954c34",
+  "findings": "All100 original prompts, options, keys and explanations read. Original twenty passages repeated five questions per passage. Rewritten diverse 30 foundational,30 applied,40 difficult bounded tasks on run/jump/throw/relay, rules, measurements, scoring, scheduling, uncertainty, fairness and routes. Start diagram retained five times and rectangular model retained five times with distinct tasks. Activities described under teacher guidance, numbers are explicitly fictional observations or rules, not exercise prescriptions or medical diagnosis.",
+  "images": {
+    "source_image_references": 10,
+    "kept_numbers": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "56b622ed91ff4460d03cd4fba4b1a621b1ed2a9ada395185c0e48bd1e50af0a5",
+    "visual_review": "Both source diagrams visually read; all ten native/source matches.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/pjok.md",
+    "source": "Local curriculum Fase B semester1 topic4; World Athletics Kids Athletics and categories run/walk, jump, throw, and relay checked; Kemdikdasmen Fase B guide search extracts read.",
+    "support_sources": [
+      "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/Panduan%20Mata%20Pelajaran%20PJOK.pdf#page=27",
+      "https://worldathletics.org/kids-athletics",
+      "https://worldathletics.org/en/kids-athletics/teaching-athletics/lets-explore",
+      "https://worldathletics.org/en/kids-athletics/teaching-athletics/sprinting-running-relay"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 foundational athletics,30 applied rules and measurements,40 bounded scheduling, scoring, data and route models",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs; no shared source rows.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

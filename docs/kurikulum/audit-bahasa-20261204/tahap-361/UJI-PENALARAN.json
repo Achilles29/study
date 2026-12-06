@@ -1,0 +1,238 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 18,
+  "plan_sha256": "0f0f8b3466ded2e466a6930d60cf0fbbb2040705e296b626454fd1bc6bec86a0",
+  "scope": "Thirty rewritten safe fair-test and scientific reasoning questions; model measurements, controlled comparisons, counts, scheduling and evidence; no hazardous procedures. Prior70 unchanged.",
+  "records": [
+    {
+      "number": 22,
+      "id": 74780,
+      "answer": "Jumlah air",
+      "key": "A",
+      "reason": "Jumlah air adalah faktor yang dibedakan dalam rancangan. Luas basah merupakan hasil yang akan diamati; jenis dan ukuran kertas dibuat sebanding."
+    },
+    {
+      "number": 23,
+      "id": 74782,
+      "answer": "Jumlah air yang terserap dalam satuan yang sama pada waktu pengamatan yang sama.",
+      "key": "A",
+      "reason": "Ukuran yang jelas dan konsisten membantu membandingkan hasil. Kata bagus sendiri belum menjelaskan apa yang diukur."
+    },
+    {
+      "number": 24,
+      "id": 74784,
+      "answer": "Kemiringan lintasan ikut berubah.",
+      "key": "C",
+      "reason": "Dua faktor berubah sekaligus, yaitu permukaan dan kemiringan. Perbandingan belum dapat memisahkan pengaruh permukaan saja.",
+      "bounded_model": "[0, 1]"
+    },
+    {
+      "number": 25,
+      "id": 74786,
+      "answer": "Menunjukkan bahwa hasil ulangan dapat sedikit berbeda.",
+      "key": "D",
+      "reason": "Ulangan membantu melihat variasi yang muncul. Perbedaan tetap dicatat dan dapat diperiksa lebih lanjut.",
+      "bounded_model": "(8, 9)"
+    },
+    {
+      "number": 26,
+      "id": 74788,
+      "answer": "Laporkan hasil sebenarnya dan tinjau dugaan awal.",
+      "key": "D",
+      "reason": "Dugaan merupakan perkiraan yang diuji. Ketika bukti berbeda, dugaan dapat diperbaiki tanpa mengubah data."
+    },
+    {
+      "number": 27,
+      "id": 74790,
+      "answer": "Agar kondisi permukaan yang bersentuhan dengan udara sebanding.",
+      "key": "D",
+      "reason": "Luas permukaan merupakan salah satu faktor yang dapat memengaruhi penguapan. Menyamakan luas membantu perbandingan, tetapi tidak menjamin seluruh kondisi atau hasil sama."
+    },
+    {
+      "number": 28,
+      "id": 74792,
+      "answer": "Belum tentu; perlu tinggi awal dan lama pengamatan.",
+      "key": "A",
+      "reason": "Pertambahan merupakan tinggi akhir dikurangi tinggi awal. Untuk membandingkan pertumbuhan pada selang yang sama, lama pengamatan juga dibaca.",
+      "bounded_model": "[(5, 9, 1, 8)]"
+    },
+    {
+      "number": 29,
+      "id": 74794,
+      "answer": "Gunakan data, gambar, atau simulasi yang disiapkan guru.",
+      "key": "B",
+      "reason": "Bukti sekunder seperti data atau simulasi dapat digunakan untuk belajar dengan aman, tanpa melakukan sendiri kegiatan yang tidak tersedia perlengkapannya."
+    },
+    {
+      "number": 30,
+      "id": 74796,
+      "answer": "Catatan kelompok pertama karena langkah dan kondisi dapat diperiksa.",
+      "key": "B",
+      "reason": "Rincian kondisi dan cara ukur memungkinkan pemeriksa melihat apakah percobaan dibandingkan secara sebanding."
+    },
+    {
+      "number": 52,
+      "id": 74798,
+      "answer": "Cara penanganan sebelum pengukuran berbeda.",
+      "key": "D",
+      "reason": "Pemerasan memengaruhi jumlah air yang tersisa pada kain. Penanganan sebelum pengukuran harus mengikuti metode yang sama untuk perbandingan yang dituju."
+    },
+    {
+      "number": 53,
+      "id": 74800,
+      "answer": "Jenis permukaan lintasan",
+      "key": "A",
+      "reason": "Hanya permukaan sengaja dibedakan. Variabel lain dijaga sebanding, sedangkan waktu perjalanan menjadi hasil yang diukur."
+    },
+    {
+      "number": 54,
+      "id": 74802,
+      "answer": "A lebih banyak pada uji pertama, B pada uji kedua; perlu meninjau variasi dan metode.",
+      "key": "D",
+      "reason": "Urutan hasil berubah antarpengamatan. Bukti yang ada belum mendukung pernyataan bahwa bahan tertentu selalu menyerap lebih banyak.",
+      "bounded_model": "(True, False)"
+    },
+    {
+      "number": 55,
+      "id": 74804,
+      "answer": "P bertambah 7 cm, Q 6 cm.",
+      "key": "D",
+      "reason": "Perubahan P 11−4=7, Q 13−7=6. Tinggi akhir Q lebih besar, tetapi pertambahan P lebih besar.",
+      "bounded_model": "(7, 6)"
+    },
+    {
+      "number": 56,
+      "id": 74806,
+      "answer": "Hasil yang diamati berada pada 12–14 cm, dengan seluruh empat nilai tetap dicatat.",
+      "key": "B",
+      "reason": "Empat nilai memiliki minimum 12 dan maksimum 14. Rentang merangkum variasi, sedangkan data asli tetap penting untuk pemeriksaan.",
+      "bounded_model": "(12, 14)"
+    },
+    {
+      "number": 57,
+      "id": 74808,
+      "answer": "Wadah sejuk tanpa angin dengan kondisi lain sebanding B.",
+      "key": "B",
+      "reason": "Bandingkan kondisi sejuk berangin dengan sejuk tenang sambil menjaga kondisi lain. Perbedaan yang disengaja ialah angin.",
+      "bounded_model": "['C']"
+    },
+    {
+      "number": 58,
+      "id": 74810,
+      "answer": "Nilai tertinggi tidak menggambarkan dua hasil lain dan variasi jarak.",
+      "key": "B",
+      "reason": "Nilai 8 benar sebagai maksimum jika catatan benar, tetapi hasil lain 4 dan 6 serta rentang keseluruhan juga diperlukan untuk memahami ulangan.",
+      "bounded_model": "(4, 8, 3)"
+    },
+    {
+      "number": 59,
+      "id": 74812,
+      "answer": "Gunakan benda acuan yang sama dengan kondisi pengukuran sebanding.",
+      "key": "D",
+      "reason": "Benda serta kondisi yang sama membantu mengurangi faktor pengganggu. Perbedaan hasil alat dapat ditinjau tanpa perubahan objek sekaligus."
+    },
+    {
+      "number": 60,
+      "id": 74814,
+      "answer": "Jumlah air dalam satuan yang sama untuk setiap perlakuan dan waktu pengamatan.",
+      "key": "C",
+      "reason": "Ukuran dan waktu yang jelas membuat perlakuan dapat diperiksa serta dibandingkan. Kata sedikit dan banyak saja belum menentukan besaran."
+    },
+    {
+      "number": 89,
+      "id": 74816,
+      "answer": "P–Q dan S–R",
+      "key": "C",
+      "reason": "P-Q berbeda jenis tetapi sama kering. S-R berbeda jenis tetapi sama lembap. Pasangan lain membandingkan kelembapan atau mengubah kedua faktor.",
+      "bounded_model": "[('P', 'Q'), ('R', 'S')]"
+    },
+    {
+      "number": 90,
+      "id": 74818,
+      "answer": "2 untuk perlakuan pertama dan 2 untuk kedua.",
+      "key": "A",
+      "reason": "Tiap perlakuan baru memiliki dua ulangan, sehingga kurang dua dari target empat. Empat benda tersisa dibagi dua untuk masing-masing.",
+      "bounded_model": "(2, 2, 4)"
+    },
+    {
+      "number": 91,
+      "id": 74820,
+      "answer": "R, P, lalu Q dan S sama",
+      "key": "A",
+      "reason": "Pertambahan P 5, Q 4, R 6, S 4. Urutannya R, P, kemudian Q dan S yang sama.",
+      "bounded_model": "(True, True)"
+    },
+    {
+      "number": 92,
+      "id": 74822,
+      "answer": "B menyerap lebih banyak daripada A pada uji lembap dengan metode sebanding.",
+      "key": "C",
+      "reason": "B lebih banyak pada kondisi lembap berlawanan dengan klaim selalu A lebih banyak. Hasil tersebut sesuai dugaan perubahan urutan, dengan batas pada kondisi uji yang diperiksa.",
+      "bounded_model": "[('humid', 'B')]"
+    },
+    {
+      "number": 93,
+      "id": 74824,
+      "answer": "Q mempunyai total lebih besar, tetapi rata-rata P 9 cm lebih besar daripada Q 7 cm.",
+      "key": "B",
+      "reason": "P rata-rata 18÷2=9, Q 28÷4=7. Membandingkan total tanpa banyak ulangan dapat memberikan urutan berbeda dari rata-rata.",
+      "bounded_model": "(Fraction(9, 1), Fraction(7, 1), True)"
+    },
+    {
+      "number": 94,
+      "id": 74826,
+      "answer": "10 menit",
+      "key": "D",
+      "reason": "Persiapan dan pengecekan selesai bersama paling lambat menit 4. Pengukuran sampai menit 9, pencatatan sampai menit 10.",
+      "bounded_model": "10"
+    },
+    {
+      "number": 95,
+      "id": 74828,
+      "answer": "Q, dengan rentang 2",
+      "key": "B",
+      "reason": "Rentang P 9−5=4, Q 8−6=2, R 9−4=5. Q memiliki variasi rentang paling kecil pada tiga catatan ini.",
+      "bounded_model": "([21, 21, 21], 'Q')"
+    },
+    {
+      "number": 96,
+      "id": 74830,
+      "answer": "B dan D",
+      "key": "C",
+      "reason": "B memuat jumlah dan lama, D bahan dan hasil. A-B tidak memiliki hasil; A-D tidak memiliki lama. B-D mencakup empat unsur.",
+      "bounded_model": "[('B', 'D')]"
+    },
+    {
+      "number": 97,
+      "id": 74832,
+      "answer": "Tidak; P 200 mL, Q 300 mL, sehingga perlu ukuran volume sebanding.",
+      "key": "A",
+      "reason": "Dua cangkir P setara 2×100=200 mL, sedangkan Q 2×150=300 mL. Nama satuan alat tidak menjamin volume sama.",
+      "bounded_model": "(200, 300)"
+    },
+    {
+      "number": 98,
+      "id": 74834,
+      "answer": "Pertahankan kelima hasil asli dan periksa alasan perbedaan jika diperlukan.",
+      "key": "A",
+      "reason": "Salinan bukan percobaan mandiri. Hasil yang tidak sesuai dugaan tetap merupakan bukti selama belum ditetapkan keliru berdasarkan pemeriksaan."
+    },
+    {
+      "number": 99,
+      "id": 74836,
+      "answer": "Belum terbukti; tiga faktor berubah, sehingga perlu perbandingan yang hanya membedakan permukaan.",
+      "key": "D",
+      "reason": "Perubahan hasil berkaitan dengan gabungan kondisi yang diuji. Untuk memeriksa satu faktor, kondisi pembanding lain perlu sebanding."
+    },
+    {
+      "number": 100,
+      "id": 74838,
+      "answer": "Sama, masing-masing 2 cm per hari.",
+      "key": "B",
+      "reason": "Pertambahan P 6 cm dalam 3 hari, yaitu 2 cm per hari. Q 8 cm dalam 4 hari, juga 2 cm per hari. Tinggi akhir dan total pertambahan berbeda dari laju rata-rata.",
+      "bounded_model": "(Fraction(2, 1), Fraction(2, 1))"
+    }
+  ]
+}

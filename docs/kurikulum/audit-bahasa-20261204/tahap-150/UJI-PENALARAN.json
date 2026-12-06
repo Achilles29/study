@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard items checked via independent constraints, evidence, selected enumerations; not empirical difficulty",
+  "plan_sha256": "9dfc396bdf57f7982e08ee967e01bd879e7a9d442e4f59fc174505042109a357",
+  "checks": [
+    {
+      "number": 61,
+      "id": 52362,
+      "key": "B",
+      "answer": "A mulai pada detik 2; tempo sama",
+      "reason": "B ends 6, A needs 4 from 2, both one second per beat."
+    },
+    {
+      "number": 62,
+      "id": 52364,
+      "key": "C",
+      "answer": "B–C–A",
+      "reason": "['BCA']"
+    },
+    {
+      "number": 63,
+      "id": 52366,
+      "key": "C",
+      "answer": "Samakan lama hitungan B dengan acuan A.",
+      "reason": "Same start/number and fixed individual tempos; B shorter count duration."
+    },
+    {
+      "number": 64,
+      "id": 52368,
+      "key": "D",
+      "answer": "B–B–C pada hitungan 2, 4, 6",
+      "reason": "['ABABAC']"
+    },
+    {
+      "number": 65,
+      "id": 52370,
+      "key": "C",
+      "answer": "Percobaan 2 dan 3.",
+      "reason": "XOR of wrong start/end conditions; 2 and 3."
+    },
+    {
+      "number": 66,
+      "id": 52372,
+      "key": "B",
+      "answer": "4 tempat",
+      "reason": "[('A', 2), ('A', 4), ('B', 1), ('B', 3)]"
+    },
+    {
+      "number": 67,
+      "id": 52374,
+      "key": "C",
+      "answer": "Satu percobaan utuh pasti sudah memenuhi awal dan akhir bersama",
+      "reason": "Partial clips of different trials cannot prove full trial."
+    },
+    {
+      "number": 68,
+      "id": 52376,
+      "key": "B",
+      "answer": "Di antara berhenti dan mulai terakhir",
+      "reason": "Stop resets readiness; insert before final start."
+    },
+    {
+      "number": 69,
+      "id": 52378,
+      "key": "D",
+      "answer": "Pindah bunyi B dari 3 ke 4.",
+      "reason": "B actual {2,3}, target {2,4}; move 3→4 only."
+    },
+    {
+      "number": 70,
+      "id": 52380,
+      "key": "B",
+      "answer": "Hapus bunyi 5 dari salah satu kartu saja.",
+      "reason": "Overlap only 5; one deletion removes overlap but leaves occupied."
+    },
+    {
+      "number": 71,
+      "id": 52382,
+      "key": "A",
+      "answer": "12 hitungan; mulai pada 7",
+      "reason": "Six counts per complete call/rest/response."
+    },
+    {
+      "number": 72,
+      "id": 52384,
+      "key": "D",
+      "answer": "2 urutan",
+      "reason": "[('A', 'C', 'B'), ('C', 'A', 'B')]"
+    },
+    {
+      "number": 73,
+      "id": 52386,
+      "key": "D",
+      "answer": "P saja",
+      "reason": "P one transition; Q three; both two sounds each."
+    },
+    {
+      "number": 74,
+      "id": 52388,
+      "key": "D",
+      "answer": "Waktu berhenti B dan tanda masuk C yang bergantung padanya",
+      "reason": "C starts on B finish; change cue/time relationship."
+    },
+    {
+      "number": 75,
+      "id": 52390,
+      "key": "C",
+      "answer": "Dua pembagian",
+      "reason": "[('n', 'k', 'g', 'e'), ('n', 'k', 'e', 'g')]"
+    },
+    {
+      "number": 76,
+      "id": 52392,
+      "key": "B",
+      "answer": "A sudah menyesuaikan; C belum dapat dianggap tepat",
+      "reason": "A explicitly adapted, B retained old tempo, C follows B."
+    },
+    {
+      "number": 77,
+      "id": 52394,
+      "key": "D",
+      "answer": "C bunyi pada 1 dan 3, diam pada 2",
+      "reason": "{1, 3}"
+    },
+    {
+      "number": 78,
+      "id": 52396,
+      "key": "C",
+      "answer": "2 pembagian",
+      "reason": "[('k', 't', 'n'), ('t', 'n', 'k')]"
+    },
+    {
+      "number": 79,
+      "id": 52398,
+      "key": "B",
+      "answer": "Latih B memakai aba-aba dan hitungan sendiri yang sama, bukan hanya menunggu bunyi A",
+      "reason": "Independent common cue available when A misses entry."
+    },
+    {
+      "number": 80,
+      "id": 52400,
+      "key": "A",
+      "answer": "2 pembagian",
+      "reason": "PQ gives Q beat/P song; PR gives P beat/R song."
+    },
+    {
+      "number": 81,
+      "id": 52402,
+      "key": "A",
+      "answer": "Latih nyanyian pada P atau Q; satu tambahan keterampilan cukup",
+      "reason": "When R absent one of P/Q sings, other beats; other absences retain R plus beat."
+    },
+    {
+      "number": 82,
+      "id": 52404,
+      "key": "D",
+      "answer": "A hanya berbunyi pada 1.",
+      "reason": "B and C already disjoint, leave beat1 for A; changing B or C leaves other overlap."
+    },
+    {
+      "number": 83,
+      "id": 52406,
+      "key": "B",
+      "answer": "Bersiap atau berhenti.",
+      "reason": "Local table left raised in ready and stop."
+    },
+    {
+      "number": 84,
+      "id": 52408,
+      "key": "D",
+      "answer": "3 hitungan",
+      "reason": "5 sounds, triple overlap reduces occupied beats by two."
+    },
+    {
+      "number": 85,
+      "id": 52410,
+      "key": "D",
+      "answer": "Geser A ke 2; satu perubahan",
+      "reason": "[(0, 1)]"
+    },
+    {
+      "number": 86,
+      "id": 52412,
+      "key": "B",
+      "answer": "10 hitungan",
+      "reason": "Two middle segments plus internal rest and opening/ending."
+    },
+    {
+      "number": 87,
+      "id": 52414,
+      "key": "C",
+      "answer": "Q",
+      "reason": "{'P': 2, 'Q': 3, 'R': 2, 'S': 1}"
+    },
+    {
+      "number": 88,
+      "id": 52416,
+      "key": "B",
+      "answer": "Hitungan 4 saja",
+      "reason": "Latest cue at 2 +2=4."
+    },
+    {
+      "number": 89,
+      "id": 52418,
+      "key": "D",
+      "answer": "2 sambungan",
+      "reason": "ABBAAB"
+    },
+    {
+      "number": 90,
+      "id": 52420,
+      "key": "A",
+      "answer": "Pindahkan bunyi hitungan 2 dari salah satu pemain ke 4",
+      "reason": "Only overlap 2, only empty 4, preserve two sounds each."
+    },
+    {
+      "number": 91,
+      "id": 52422,
+      "key": "A",
+      "answer": "3 hitungan; 2 potongan, B–A–C dan A–C–B",
+      "reason": "['BAC', 'ACB']"
+    },
+    {
+      "number": 92,
+      "id": 52424,
+      "key": "B",
+      "answer": "Jumlah bunyi tepat naik dari 6 ke 8, tetapi hasil Oki turun.",
+      "reason": "Oki 3→2; Nia 2→3; Raka 1→3."
+    },
+    {
+      "number": 93,
+      "id": 52426,
+      "key": "D",
+      "answer": "7 hitungan; tidak berubah karena lama contoh dan jumlah sela tetap",
+      "reason": "Three durations and two gaps fixed across permutations."
+    },
+    {
+      "number": 94,
+      "id": 52428,
+      "key": "A",
+      "answer": "Kode P; segitiga berarti mulai.",
+      "reason": "P circle ready, triangle begin; Q reversed; response follows code."
+    },
+    {
+      "number": 95,
+      "id": 52430,
+      "key": "A",
+      "answer": "Beri S akses pada ketukan pembuka saja.",
+      "reason": "Visual P,R already two; audio Q,R two need S third; S uncovered."
+    },
+    {
+      "number": 96,
+      "id": 52432,
+      "key": "B",
+      "answer": "Ada tepat satu bagian bersama, tetapi namanya belum diketahui",
+      "reason": "Set intersection 1; identity underdetermined."
+    },
+    {
+      "number": 97,
+      "id": 52434,
+      "key": "D",
+      "answer": "Satu pemain menjadi empat bunyi; dua lainnya tetap tiga",
+      "reason": "10 total required, example A4 B3 C3."
+    },
+    {
+      "number": 98,
+      "id": 52436,
+      "key": "C",
+      "answer": "Dua pemindahan, dari 3 dan 7 ke 2 dan 5; belum diketahui pemain mana yang perlu berpindah.",
+      "reason": "Two surplus and two empty counts; no performer identities."
+    },
+    {
+      "number": 99,
+      "id": 52438,
+      "key": "D",
+      "answer": "Tidak; setiap pasangan catatan yang benar memaksa catatan ketiga benar juga",
+      "reason": "Exhaustive time values confirm no exactly two; equality transitive."
+    },
+    {
+      "number": 100,
+      "id": 52440,
+      "key": "B",
+      "answer": "Hitungan 9",
+      "reason": "Only contiguous two-count silent interval 9,10."
+    }
+  ]
+}

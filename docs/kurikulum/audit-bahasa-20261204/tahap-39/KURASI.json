@@ -1,0 +1,69 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "452979142bfa70fbd0dc02fda9e208f70cdce4ac6f7b64028e4a0d84d4d61a6d",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 originals repeat stock option/explanation blocks, old44 unreadable date not properly addressed, many hard rows are arithmetic counts rather than health concepts. Original81 equal-color quarters are a category illustration, not actual dietary proportion. Revisions emphasize adequate nourishment, hydration and access, local food diversity, examples of food groups and functions, basic food safety, label reading, adult support for individual needs and no shame. No weight loss, calorie tracking, food restriction, rigid portions or clinical treatment.",
+  "selected_post_reading_corrections": {
+    "1": "Food supports energy and growth, no guaranteed health.",
+    "4": "Protein in fish as one nutrient, not all needs.",
+    "7": "Different local staple foods.",
+    "9": "Breakfast supports adequate intake; other meals still needed.",
+    "12": "Safe source explicitly verified by adult.",
+    "16": "Support eating when hungry.",
+    "17": "Adult review of unfamiliar ingredients.",
+    "19": "Packaging condition and information.",
+    "21": "Respect traditional food choices.",
+    "26": "Snacks can support adequate intake.",
+    "29": "Access to food without shaming.",
+    "35": "Respect special food needs, no testing by tasting.",
+    "39": "Same group does not imply identical nutrient composition.",
+    "43": "Fresh produce washed with clean running water, adult handles preparation.",
+    "44": "Date unreadable, ask adult.",
+    "46": "Support forgotten food, no shame.",
+    "48": "Report discomfort, no diagnosis.",
+    "53": "Adapted food options rather than forced tasting.",
+    "60": "One meal not evidence of all nutritional needs.",
+    "63": "Separate safe water and clean container.",
+    "66": "Animal and plant protein examples.",
+    "68": "Do not force swapping.",
+    "74": "No inference of health from size of lunch.",
+    "77": "Adult offers food ready to eat if other not ready.",
+    "81": "Read actual category labels only; not portion diagram.",
+    "82": "Mixed dish includes different groups in given example.",
+    "85": "Count groups not amounts consumed.",
+    "87": "Food group does not imply exact nutrient equality.",
+    "92": "Cek KLIK all four checks, not absolute safety claim.",
+    "93": "Classify example cards, no prescriptive amounts.",
+    "94": "One observation cannot establish daily intake.",
+    "95": "Prepared utensil vs hands, correct both while preserving food access.",
+    "99": "Support extra food when hungry and individual ingredient needs.",
+    "100": "Maintain water and food access while checking special needs."
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      81
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original 1000x400 source opened: title Contoh ragam makanan pada satu piring, equal colored unlabelled sectors and text: Makanan pokok nasi, Lauk ikan, Sayur bayam, Buah pepaya. Source/native pixels matched. New question explicitly says group illustration, not portion sizes. No official Isi Piringku ratio inference."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/pjok.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33612/1/6.%20Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "Previously read Fase A lines774–797 and 1028–1056; healthy living and recognizing nutritious foods, local grade1 grouping.",
+    "kemenkes_children": "https://bapelkescikarang.kemkes.go.id/infopublik/Buletin%20OASE%20Edisi%2014%20Tahun%202025.pdf#page=18 actual read lines560–562; age6–9, increasing needs, variety, breakfast and adequate food/drinking water.",
+    "kemenkes_groups": "https://ayosehat.kemkes.go.id/pub/files/3ceac4c33f422939ca2e1ce9dfe66595.pdf#page=89 actual read line4429 food groups, https://ayosehat.kemkes.go.id/isi-piringku-kebutuhan-gizi-harian-seimbang search extract (full open unavailable) varied staples/lauk/veg/fruit and safe water. No adult numeric portion or water target adopted.",
+    "bpom": "https://www.pom.go.id/katabpom/cek-klik and https://makassar.pom.go.id/berita/bbpom-di-makassar-kenalkan-cekklik-dan-keamanan-pangan-kepada-siswa-sdn-kip-bara-baraya-ii-melalui-kegiatan-outing-class search extract, packaging label permit expiry checks.",
+    "produce": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely?facet=app&mode=light search extract general running water and no soap; adult supervises.",
+    "allergy": "https://www.cdc.gov/school-health-conditions/food-allergies/ search extract school plans, adult support; no treatment or clinical guidance.",
+    "limits": "General age-appropriate nourishment and practical food safety. No restriction, body comparison, weight loss, calorie amount, rigid portions, supplements, clinical advice, pathogen or contamination methods. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. One original image retained, no files removed."
+  ]
+}

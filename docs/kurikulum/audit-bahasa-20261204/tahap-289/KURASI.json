@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "d3f208c2859d95f32cbeb2c29558fb701abd81d5342a7c98241ec7aa4f6acf30",
+  "questions_read": 100,
+  "questions_reauthored": 72,
+  "questions_retained": 28,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "141ef96a2f4f48eee42a47e23792de85e64616cce78fc7a901c280959fc689f2",
+  "findings": "100 original and final items read. 72 revised,28 retained. Hardware/software, input, processing, output and storage, function allocation, schedule, capacity, information and directed symbolic data. #63 specifies one of each card, no misleading alternative minimum. #19/43 avoid unsafe manipulation; #41/44/45 teacher guidance, #46 consent and fictional library data #57. Complex system examples are paper or animation puzzles. #81 correct independent truth table. Two original diagrams kept, three new.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      62,
+      83
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      34,
+      69,
+      99
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "dfb3a647a6eab2713cb93c5282a1ecd40f7e0f9e132da2622e73121531c4e293",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "886233a43ed21c02fb87a4d2b8cbacd3a488d82ba629feda3a2a99baf64cee0e",
+    "media_native_sha256": "81d0ffe593421c5131cdbce0e59d5f1af52ce4e035bd45cf695c0bfc10b42294",
+    "media_design_sha256": "11dfeb6168e67673592be71d53799db33e31a85729ced83866cc5c92f0d09aa4",
+    "visual_review": "Two original flow diagrams and three new device/stage/initial-state diagrams visually reviewed; exact native pixels.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/informatika-dan-literasi-digital.md",
+    "source": "Original local RESEARCH.md and semester1 unit1",
+    "support_sources": [
+      "https://microbit.org/",
+      "https://code.org/"
+    ],
+    "guide_read": "Local enrichment semester1 unit1; original RESEARCH reviewed, hardware/software and input/output concepts from micro:bit and Code.org K–5 grades3–4. Local enrichment does not imply compulsory separate subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct device/function distinctions,30 applied selections and inference,40 constraints, capacity, timing, and logic",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 340 shared export rows in five packets, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

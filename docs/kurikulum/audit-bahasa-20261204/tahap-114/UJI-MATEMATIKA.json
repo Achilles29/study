@@ -1,0 +1,711 @@
+{
+  "status": "passed",
+  "count": 100,
+  "hard_count": 40,
+  "retained_verified": 67,
+  "revised_verified": 33,
+  "plan_sha256": "533808c5392258d40392ab0a3e80593cc29dc64549c769e4a768eb4e65cf6553",
+  "method": "Independent arithmetic, inverse operations, finite enumeration for all difficult constraints, visual model checks, and exact retained records.",
+  "checks": [
+    {
+      "number": 1,
+      "id": 18642,
+      "answer": "37",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 2,
+      "id": 18644,
+      "answer": "47",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 3,
+      "id": 18646,
+      "answer": "50",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 4,
+      "id": 18648,
+      "answer": "73",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 5,
+      "id": 18650,
+      "answer": "48",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 6,
+      "id": 18652,
+      "answer": "62",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 7,
+      "id": 18654,
+      "answer": "20",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 8,
+      "id": 18656,
+      "answer": "76",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 9,
+      "id": 18658,
+      "answer": "60",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 10,
+      "id": 18660,
+      "answer": "9",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 11,
+      "id": 18662,
+      "answer": "27 + 3 = 30",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 12,
+      "id": 18664,
+      "answer": "5",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 13,
+      "id": 18666,
+      "answer": "47",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 14,
+      "id": 18668,
+      "answer": "50",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 15,
+      "id": 18670,
+      "answer": "58",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 16,
+      "id": 18672,
+      "answer": "53",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 17,
+      "id": 18674,
+      "answer": "4",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 18,
+      "id": 18676,
+      "answer": "80",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 19,
+      "id": 18678,
+      "answer": "25",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 20,
+      "id": 18680,
+      "answer": "90",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 21,
+      "id": 18682,
+      "answer": "36",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 22,
+      "id": 18684,
+      "answer": "61",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 23,
+      "id": 18686,
+      "answer": "75",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 24,
+      "id": 18688,
+      "answer": "1",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 25,
+      "id": 18690,
+      "answer": "68",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 26,
+      "id": 18692,
+      "answer": "39",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 27,
+      "id": 18694,
+      "answer": "9",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 28,
+      "id": 18696,
+      "answer": "19",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 29,
+      "id": 18698,
+      "answer": "70",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 30,
+      "id": 18700,
+      "answer": "43",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 31,
+      "id": 18702,
+      "answer": "65",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 32,
+      "id": 18704,
+      "answer": "46",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 33,
+      "id": 18706,
+      "answer": "33",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 34,
+      "id": 18708,
+      "answer": "61",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 35,
+      "id": 18710,
+      "answer": "50",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 36,
+      "id": 18712,
+      "answer": "40",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 37,
+      "id": 18714,
+      "answer": "26",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 38,
+      "id": 18716,
+      "answer": "Keduanya memperoleh 37.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 39,
+      "id": 18718,
+      "answer": "82",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 40,
+      "id": 18720,
+      "answer": "45",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 41,
+      "id": 18722,
+      "answer": "47",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 42,
+      "id": 18724,
+      "answer": "58",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 43,
+      "id": 18726,
+      "answer": "72",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 44,
+      "id": 18728,
+      "answer": "74",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 45,
+      "id": 18730,
+      "answer": "63",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 46,
+      "id": 18732,
+      "answer": "33",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 47,
+      "id": 18734,
+      "answer": "53",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 48,
+      "id": 18736,
+      "answer": "70",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 49,
+      "id": 18738,
+      "answer": "Satu bilangan naik 2 dan yang lain turun 2",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 50,
+      "id": 18740,
+      "answer": "23",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 51,
+      "id": 18742,
+      "answer": "39",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 52,
+      "id": 18744,
+      "answer": "81 − 24 = 57",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 53,
+      "id": 18746,
+      "answer": "48 sentimeter",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 54,
+      "id": 18748,
+      "answer": "70",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 55,
+      "id": 18750,
+      "answer": "51",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 56,
+      "id": 18752,
+      "answer": "75",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 57,
+      "id": 18754,
+      "answer": "49",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 58,
+      "id": 18756,
+      "answer": "Satu puluhan dari 8 + 7",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 59,
+      "id": 18758,
+      "answer": "17",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 60,
+      "id": 18760,
+      "answer": "35",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 61,
+      "id": 18762,
+      "answer": "46",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 62,
+      "id": 18764,
+      "answer": "62",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 63,
+      "id": 18766,
+      "answer": "91",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 64,
+      "id": 18768,
+      "answer": "20",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 65,
+      "id": 18770,
+      "answer": "7",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 66,
+      "id": 18772,
+      "answer": "6",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 67,
+      "id": 18774,
+      "answer": "42",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 68,
+      "id": 18776,
+      "answer": "48",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 69,
+      "id": 18778,
+      "answer": "73",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 70,
+      "id": 18780,
+      "answer": "66",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 71,
+      "id": 18782,
+      "answer": "16",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 72,
+      "id": 18784,
+      "answer": "4",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 73,
+      "id": 18786,
+      "answer": "6",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 74,
+      "id": 18788,
+      "answer": "19",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 75,
+      "id": 18790,
+      "answer": "11",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 76,
+      "id": 18792,
+      "answer": "12",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 77,
+      "id": 18794,
+      "answer": "5",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 78,
+      "id": 18796,
+      "answer": "10",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 79,
+      "id": 18798,
+      "answer": "4",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 80,
+      "id": 18800,
+      "answer": "45",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 81,
+      "id": 18802,
+      "answer": "57",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 82,
+      "id": 18804,
+      "answer": "5",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 83,
+      "id": 18806,
+      "answer": "19",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 84,
+      "id": 18808,
+      "answer": "6",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 85,
+      "id": 18810,
+      "answer": "47",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 86,
+      "id": 18812,
+      "answer": "3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 87,
+      "id": 18814,
+      "answer": "12 dan 36",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 88,
+      "id": 18816,
+      "answer": "2",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 89,
+      "id": 18818,
+      "answer": "3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 90,
+      "id": 18820,
+      "answer": "3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 91,
+      "id": 18822,
+      "answer": "53",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 92,
+      "id": 18824,
+      "answer": "47",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 93,
+      "id": 18826,
+      "answer": "8",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 94,
+      "id": 18828,
+      "answer": "14",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 95,
+      "id": 18830,
+      "answer": "33",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 96,
+      "id": 18832,
+      "answer": "P memiliki 3 kartu lebih banyak daripada Q.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 97,
+      "id": 18834,
+      "answer": "29",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 98,
+      "id": 18836,
+      "answer": "20",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 99,
+      "id": 18838,
+      "answer": "4",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 100,
+      "id": 18840,
+      "answer": "53",
+      "action": "retain",
+      "key_correct": true
+    }
+  ]
+}

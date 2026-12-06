@@ -7,3 +7,13 @@
 5. Status: kurasi dan impor selesai; 100 soal aktif, dengan baca balik cocok 100/100. Bukti: [rekam impor](import-receipt.json).
 
 6. Aset orisinal: [PNG tiga catatan](gambar/08-three-notes.png) dan [sumber SVG](gambar/08-three-notes.svg), dipakai pada soal 14/41/68/95. Manifest checksum ada pada review.json.
+
+
+<!-- language-review-20261204-232 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 90 soal direvisi dan 10 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 13 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-232.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

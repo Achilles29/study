@@ -1,0 +1,69 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "8d384762da59b9fe4d5c3fdad78084cc467625cb2c078c26895b8b87c754ae64",
+  "questions_read": 100,
+  "questions_reauthored": 84,
+  "questions_retained": 16,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "2a278089a71d1823a89eba2b27362f872da4a9d4ad7c4a54ef8b2e1ce13ca9b5",
+  "findings": "All100 source and final items read. 84 revised,16 retained. Shape/space vs 2D, texture, artistic design, viewpoint, materials, model dimensions, nets, blocks, transformations, graph relationships, evidence and class readiness. #13/24/26/37/55 teacher decisions on real materials/readiness; #35/39/46/73/87/88/89/90 digital visual models and evidence, no physical load/force optimization; #68 numeric visual score; #74 fictional scheduling; #79 abstract graph links; #84 model geometry; #96 virtual display visibility; #98 vertical overlap. Four original refs 61,62,63,75 pixel-identical; 19 new original diagrams. V2 #19 heading spacing, #50 removes count from heading, #69/#81 grid models fit frames, v1 preserved. 280 additional shared rows across four packets.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      61,
+      62,
+      63,
+      75
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      1,
+      5,
+      8,
+      18,
+      19,
+      38,
+      50,
+      65,
+      68,
+      69,
+      70,
+      72,
+      73,
+      76,
+      81,
+      85,
+      86,
+      93,
+      98
+    ],
+    "new_source_count": 19,
+    "retained_media_sha256": "87bfc541298b4cc6d747f435de91df775ebadefe15c3d6833700befbdd14ebcd",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "7fd00ee2f80fd3aff722e087dbacbb0fbbe8d0ff1162a11821da43e1cd140303",
+    "media_native_sha256": "bf185481fe3fbe0216eecf4bba1df1e9fa3aea0b1c2bf131651188e4d7939849",
+    "media_design_sha256": "4e19266e1dcb10540d1c557ac93c4098c2c7bde93eb1884ee04a292eb63ec878",
+    "visual_review": "3 original images (4 refs) inspected and native pixels identical; 19 new original visual models, viewpoint and geometry diagrams. V2 #19/#50/#69/#81 inspected; v1 assets and manifests preserved. No copied artwork.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/seni-rupa.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/18.%20Panduan%20Mata%20Pelajaran%20Seni%20Rupa.pdf#page=42",
+    "support_sources": [
+      "https://static.sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Seni_Rupa_BG_KLS_III_Rev.pdf"
+    ],
+    "guide_read": "Original RESEARCH, prior Fase B page42, fresh official III book lines1186–1197,1226–1235,1294–1306,7544–7563,7726–7736,8866–8870 confirms 3D art and teacher-guided materials. Local semester2 topic2. Spatial/geometric challenges are enrichment, not required national chapter sequence; no real load or stability calculations."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct form and artistic vocabulary,30 applied visual/observational revision,40 projections, nets, counted faces, constraints, transforms, graph connections and evidence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 280 additional shared export rows in four packets, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration or practical model-building assessment."
+  ]
+}

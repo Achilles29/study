@@ -6,3 +6,13 @@
 4. Ilustrasi asli [kartu pengamatan](gambar/05-kartu-pengamatan.png) dipakai pada tiga soal; bentuk dan jenis bingkai diberi label teks.
 5. Satu pembacaan penuh 100 set/400 pilihan selesai, 15 set perubahan dibaca ulang. Empat puluh aspek terhingga lulus melalui `verify.py`; audit format lulus. Tingkat kesulitan belum dikalibrasi statistik peserta.
 6. **Status: aktif.** Sebanyak 100 soal sudah diimpor dan diaktifkan; isi, pilihan, kunci serta pembahasan cocok 100/100 saat pemeriksaan baca balik. Lihat [hasil pemeriksaan](review.json) dan [bukti impor](import-receipt.json).
+
+
+<!-- language-review-20261204-173 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 68 soal direvisi dan 32 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 7 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-173.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

@@ -26,3 +26,11 @@
 1. [smp7-tahap3-koding-dan-kecerdasan-artifisial-02.png](gambar/smp7-tahap3-koding-dan-kecerdasan-artifisial-02.png).
 
 [Kembali ke mata pelajaran](../README.md).
+
+
+<!-- shared-language-20261204-315 -->
+
+## Sinkronisasi ID bersama — tahap 315
+
+1. 42 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 58 baris lain tidak berubah pada tahap ini. Kumulatif 42 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-315.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

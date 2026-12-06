@@ -24,3 +24,18 @@ Materi diambil dari capaian Fase A dengan bahasa, situasi, dan penalaran yang di
 1. [Baca soal dan pembahasan terkini](SOAL-DAN-PEMBAHASAN.md).
 2. `review.json` dan `import-receipt.json` mencatat checksum serta ID soal aktif yang sudah dicocokkan dengan database.
 3. Berkas `audit.json` lama merupakan catatan penyusunan awal; hasil rekonsiliasi terkini tersedia pada [laporan kelas 1](../../AUDIT-REKONSILIASI-20261117.json).
+
+
+<!-- language-review-20261204-26 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 1 rujukan gambar yang tidak membantu dilepas; berkas gambar asli tetap disimpan.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-26.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+
+### Catatan ketepatan materi dan gambar (revisi tahap 26)
+
+Materi membedakan judul, pencipta dan cara penyajian, serta penghormatan yang sesuai keadaan peserta. Satu kartu gambar (#2) digunakan untuk ilustrasi dengan konteks pengandaian yang eksplisit, bukan sebagai stimulus audio; rujukan berulang pada #7 dilepas tanpa menghapus berkas asli. Fakta diperiksa menggunakan [UU Nomor 24 Tahun 2009](https://www.peraturan.go.id/files/UU%2024%20Tahun%202009.pdf), khususnya Pasal 58–64, [sejarah pada Repositori Museum Sumpah Pemuda](https://repositori.kemendikdasmen.go.id/16722/), dan [BPMP Riau](https://bpmpriau.kemendikdasmen.go.id/2017/10/27/sejarah-singkat-sumpah-pemuda/). Tidak ada salinan lirik, rekaman, atau ilustrasi dari sumber eksternal. Keterampilan menyanyi dan menyimak tetap memerlukan praktik.

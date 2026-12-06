@@ -1,0 +1,319 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "bounded_models": 30,
+  "plan_sha256": "c84f18f989a23050f9f1f48714079ec9151224ca8cd2fac66a53af87559fb79c",
+  "scope": "40 independent semantic checks; 30 bounded arithmetic/paper-form/fictional scope models; other ethical judgments manually checked. No actual privacy data, technical evasion, real system, or empirical difficulty calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 37362,
+      "key": "C",
+      "answer": "3 penutup, meliputi 6 petak",
+      "reason": "Top-left/top-right cannot share with any other private cell without covering required cells, bottom corners need length4. Three covers minimum with six distinct cells.",
+      "bounded_model_result": "(3, 6)"
+    },
+    {
+      "number": 62,
+      "id": 37364,
+      "key": "B",
+      "answer": "2 ciri",
+      "reason": "Any two retained features of A match exactly two tokens, retaining one matches at least three. Remove two, no real persons.",
+      "bounded_model_result": "2"
+    },
+    {
+      "number": 63,
+      "id": 37366,
+      "key": "D",
+      "answer": "belum; waktu bersama hanya 16.15–16.30, yaitu 15 menit",
+      "reason": "Irisan waktu 16.15 sampai16.30 hanya15 menit, kurang dari kebutuhan20; dua rentang izin tidak dijumlah.",
+      "bounded_model_result": "15"
+    },
+    {
+      "number": 64,
+      "id": 37368,
+      "key": "C",
+      "answer": "pengiriman awal belum sesuai cakupan izin, dan ringkasan masih membawa rincian pribadi meski kalimat berubah",
+      "reason": "Pengiriman luar kelompok melanggar cakupan membaca, ringkasan juga masih membawa informasi pribadi; keduanya perlu ditinjau pendamping."
+    },
+    {
+      "number": 65,
+      "id": 37370,
+      "key": "D",
+      "answer": "B dan E",
+      "reason": "B satu-satunya cerita2, E gambar2 bersih dan ditinjau; D versi benar tetapi rincian pribadi belum dibuang.",
+      "bounded_model_result": "[('B', 'E')]"
+    },
+    {
+      "number": 66,
+      "id": 37372,
+      "key": "B",
+      "answer": "3 sumber: P,Q,R",
+      "reason": "P/Q/R masing-masing dua klaim, total enam dukungan berbeda per klaim; salinan S bukan sumber baru.",
+      "bounded_model_result": "(3, ('P', 'Q', 'R'))"
+    },
+    {
+      "number": 67,
+      "id": 37374,
+      "key": "B",
+      "answer": "4 menit, pilih P dan R",
+      "reason": "R disiapkan 0–1, diperiksa1–3; P persetujuan tersedia3, periksa3–4. Q/R perlu6 menit guru; minimum4.",
+      "bounded_model_result": "(4, ('R', 'P'))"
+    },
+    {
+      "number": 68,
+      "id": 37376,
+      "key": "B",
+      "answer": "E versi baru dan H; enam fakta lain sudah mempunyai pemeriksaan yang masih sesuai",
+      "reason": "Gabungan awal A–G; perubahan makna E membatalkan pemeriksaan lama E saja, H belum; E/H perlu.",
+      "bounded_model_result": "{'H', 'E'}"
+    },
+    {
+      "number": 69,
+      "id": 37378,
+      "key": "C",
+      "answer": "pajangan Selasa sesuai izin, tetapi rencana Kamis perlu peninjauan baru karena waktu dan cara penggunaan berbeda",
+      "reason": "Pajangan Selasa masuk waktu izin, Kamis melewati Rabu dan tujuan daring berbeda, izin baru perlu ditinjau.",
+      "bounded_model_result": "(True, False)"
+    },
+    {
+      "number": 70,
+      "id": 37380,
+      "key": "B",
+      "answer": "P data, Q teks, R pemeriksaan, S gambar; AI saran judul",
+      "reason": "P data, S gambar dipaksa dua petunjuk; Q hanya teks/gambar dan gambar terisi, Q teks, R pemeriksaan.",
+      "bounded_model_result": "[('D', 'T', 'I', 'G')]"
+    },
+    {
+      "number": 71,
+      "id": 37382,
+      "key": "B",
+      "answer": "tidak; kemungkinan jumlah benar hanya 0, 1, atau 3",
+      "reason": "Dua bantuan benar sekaligus membuat tiga klaim benar, satu bantuan membuat satu, nol membuat nol; tidak ada dua.",
+      "bounded_model_result": "{0, 1, 3}"
+    },
+    {
+      "number": 72,
+      "id": 37384,
+      "key": "A",
+      "answer": "6 gambar",
+      "reason": "Lima lengkap turun satu menjadi4, dua bahan belum lengkap memperoleh syarat yang kurang, akhir6.",
+      "bounded_model_result": "6"
+    },
+    {
+      "number": 73,
+      "id": 37386,
+      "key": "A",
+      "answer": "buku P dan Q sebagai asal fakta; AI membantu bahasa pada bahan yang tetap dipakai",
+      "reason": "A mempertahankan sumber P walau B dibuang, C dari Q, dan AI membantu bahasa bukan bukti fakta.",
+      "bounded_model_result": "{'Q', 'P'}"
+    },
+    {
+      "number": 74,
+      "id": 37388,
+      "key": "C",
+      "answer": "A masih dalam batas waktu, B sudah melewati batas 08.00",
+      "reason": "A Selasa15+20 jam=Rabu11 dibatasi10; B Selasa14+18=Rabu8 dibatasi12; pada9 A masih, B lewat.",
+      "bounded_model_result": "(10, 8, True, False)"
+    },
+    {
+      "number": 75,
+      "id": 37390,
+      "key": "D",
+      "answer": "3 penyerahan; 2 penerima baru",
+      "reason": "Tiga penyerahan lanjutan seluruhnya dilarang, tetapi hanya D dan E penerima baru di luar daftar.",
+      "bounded_model_result": "(3, 2)"
+    },
+    {
+      "number": 76,
+      "id": 37392,
+      "key": "B",
+      "answer": "catat bahwa petunjuk sudah dibaca; minta guru meninjau tugas pengganti bila perlu mengukur jawaban sebelum bantuan",
+      "reason": "Tindakan membaca bantuan telah terjadi dan tidak bisa dijadikan riwayat sebelum bantuan; akui lalu minta solusi guru."
+    },
+    {
+      "number": 77,
+      "id": 37394,
+      "key": "D",
+      "answer": "2 bagian akhir: judul dan tabel; riwayat juga mencatat draf teks AI yang dibuang",
+      "reason": "Judul dan tabel tetap dibantu, teks akhir sendiri tetapi draf AI pernah dicoba dan harus diakui pada riwayat jika ditanya.",
+      "bounded_model_result": "(2, True)"
+    },
+    {
+      "number": 78,
+      "id": 37396,
+      "key": "A",
+      "answer": "versi awal sudah diperiksa, tetapi perubahan wajah membuat izin lama tidak cukup untuk versi baru",
+      "reason": "Persetujuan versi awal rekaan tidak mencakup perubahan memasukkan wajah nyata tanpa persetujuan; perlu tinjau baru."
+    },
+    {
+      "number": 79,
+      "id": 37398,
+      "key": "D",
+      "answer": "asal contoh disebut, tetapi tindakan menyalin tetap belum memenuhi kata sendiri pada tugas A",
+      "reason": "Keterbukaan bahwa salinan berasal dari contoh tidak memenuhi tugas yang meminta kata sendiri; dua ketentuan terpisah."
+    },
+    {
+      "number": 80,
+      "id": 37400,
+      "key": "A",
+      "answer": "2 foto, P dan S",
+      "reason": "P dan S satu-satunya foto tanpa C, menggabungkan mencakup A/B/D; satu foto memuat hanya dua.",
+      "bounded_model_result": "(2, ('P', 'S'))"
+    },
+    {
+      "number": 81,
+      "id": 37402,
+      "key": "B",
+      "answer": "tanda alat bukan bukti tunggal pelanggaran; proses P/Q diketahui berbeda dan R masih perlu diperiksa",
+      "reason": "Detektor bukan bukti tunggal; P dan Q memiliki proses berbeda yang diketahui, R belum diperiksa."
+    },
+    {
+      "number": 82,
+      "id": 37404,
+      "key": "A",
+      "answer": "membaca kelas tetap sesuai; persetujuan guru saja belum melengkapi penggunaan baru, dan papan umum belum diizinkan",
+      "reason": "Membaca kelas tetap diizinkan. Penggunaan baru perlu guru serta pemilik; baru guru setuju, papan umum belum.",
+      "bounded_model_result": "['kelas']"
+    },
+    {
+      "number": 83,
+      "id": 37406,
+      "key": "A",
+      "answer": "hapus klaim foto kejadian nyata; jelaskan gambar sebagai ilustrasi rekaan, sambil mempertahankan asal data pengamatan",
+      "reason": "Judul mengklaim foto nyata padahal ilustrasi fiksi; betulkan status gambar dan pertahankan asal data nyata."
+    },
+    {
+      "number": 84,
+      "id": 37408,
+      "key": "A",
+      "answer": "P,R,U, biaya 8",
+      "reason": "Ikon P dan tumbuhan R satu-satunya sesuai, biaya7; anggaran sisa1 memaksa hewan U.",
+      "bounded_model_result": "[(('P', 'R', 'U'), 8)]"
+    },
+    {
+      "number": 85,
+      "id": 37410,
+      "key": "D",
+      "answer": "4 sampai 8 gambar",
+      "reason": "Jumlah kekurangan 4+3+1=8, paling berbeda8 memberi minimum4; jika B/C kekurangan berada dalam A kekurangan, maksimum8.",
+      "bounded_model_result": "(4, 8, 4, 8)"
+    },
+    {
+      "number": 86,
+      "id": 37412,
+      "key": "B",
+      "answer": "tetap dua bagian isi dibantu; perubahan letak cetak tidak mengubah bagian awal dan akhir menjadi satu menurut aturan itu",
+      "reason": "Bagian awal dan akhir dua bagian isi berbeda, menyatukan baris cetak tidak mengubah riwayat bantuan.",
+      "bounded_model_result": "2"
+    },
+    {
+      "number": 87,
+      "id": 37414,
+      "key": "A",
+      "answer": "hasil akhir memakai saran judul; riwayat menyebut paragraf AI pernah dicoba tetapi dibuang",
+      "reason": "Saran judul digunakan, draf paragraf tidak dipakai. Riwayat percobaan tetap mencatatnya ketika diminta.",
+      "bounded_model_result": "(True, True)"
+    },
+    {
+      "number": 88,
+      "id": 37416,
+      "key": "A",
+      "answer": "murid pertama masih perlu menjelaskan bantuan; murid kedua masih perlu memeriksa dan mencantumkan sumber fakta",
+      "reason": "Dua syarat setiap karya wajib lengkap; murid satu kurang catatan bantuan, dua kurang acuan asli."
+    },
+    {
+      "number": 89,
+      "id": 37418,
+      "key": "C",
+      "answer": "P dan S",
+      "reason": "P izin dan isi tidak berubah; S mendapat izin poster dan isi tidak berubah. Q versi baru tak sesuai, R cakupan lain.",
+      "bounded_model_result": "['P', 'S']"
+    },
+    {
+      "number": 90,
+      "id": 37420,
+      "key": "D",
+      "answer": "alamat masih disertakan; tampak tertutup pada satu tampilan belum berarti hilang dari seluruh bahan yang dikirim",
+      "reason": "Model menyatakan kedua lapisan ikut terkirim; tampilan tertutup saja bukan penghilangan dari seluruh bahan; minta pendamping."
+    },
+    {
+      "number": 91,
+      "id": 37422,
+      "key": "D",
+      "answer": "tidak; jumlah salah tetap ganjil setelah setiap pembalikan dua tanda, sehingga tidak dapat menjadi 0",
+      "reason": "Membalik dua tanda mengubah salah sebanyak -2,0,2; dari ganjil tetap ganjil, tak bisa menjadi nol.",
+      "bounded_model_result": "True"
+    },
+    {
+      "number": 92,
+      "id": 37424,
+      "key": "B",
+      "answer": "pakai enam halaman bersih dan satu salinan data tugas tanpa identitas; keluarkan halaman biodata",
+      "reason": "Enam halaman bersih dan satu salinan data relevan memenuhi tujuan; halaman hanya biodata tidak dibutuhkan.",
+      "bounded_model_result": "7"
+    },
+    {
+      "number": 93,
+      "id": 37426,
+      "key": "C",
+      "answer": "7 menit, P lalu Q",
+      "reason": "P mendengar0–2 jawab sampai7, Q dengar2–5 jawab sampai7, R membaca+jawab7; reverse menyelesaikan P10.",
+      "bounded_model_result": "(7, ('P', 'Q'))"
+    },
+    {
+      "number": 94,
+      "id": 37428,
+      "key": "B",
+      "answer": "B saja",
+      "reason": "A/B menggunakan sumber P berubah, A sudah dicek versi baru, B belum; Q/R tetap sehingga C/D tidak perlu cek akibat perubahan ini.",
+      "bounded_model_result": "{'B'}"
+    },
+    {
+      "number": 95,
+      "id": 37430,
+      "key": "A",
+      "answer": "2 pemeriksaan: isi Q dan izin R",
+      "reason": "Sesudah izin P dan isi R, P/S lengkap; Q kurang isi, R kurang izin; dua pemeriksaan minimum.",
+      "bounded_model_result": "{('R', 'izin'), ('Q', 'isi')}"
+    },
+    {
+      "number": 96,
+      "id": 37432,
+      "key": "D",
+      "answer": "4 lembar: C,D,E,F; penarikan A/B tidak otomatis menarik lembar lain",
+      "reason": "Enam lembar terpisah, hanya A/B diambil, C/D/E/F tersisa. Tidak ada hubungan penghapusan otomatis.",
+      "bounded_model_result": "{'D', 'E', 'F', 'C'}"
+    },
+    {
+      "number": 97,
+      "id": 37434,
+      "key": "A",
+      "answer": "gunakan R sebagai dukungan yang diperiksa; putaran P/Q belum memberi dukungan independen tambahan",
+      "reason": "P/Q merujuk melingkar tanpa catatan independen; R memberi sumber yang dibaca dan mendukung fakta.",
+      "bounded_model_result": "['R']"
+    },
+    {
+      "number": 98,
+      "id": 37436,
+      "key": "D",
+      "answer": "sebut juga bantuan jawaban ketiga; mengakui bantuan tidak otomatis menjadikannya sesuai aturan tugas",
+      "reason": "Bantuan jawaban ketiga perlu diakui dan ditangani karena di luar izin; transparansi bukan izin otomatis."
+    },
+    {
+      "number": 99,
+      "id": 37438,
+      "key": "D",
+      "answer": "belum; P perlu diperiksa, R perlu diperbaiki dengan acuan, Q dapat dipertahankan jika isinya tidak berubah",
+      "reason": "Fakta P belum diperiksa, R terbukti salah, Q sudah benar dan makna tak berubah; perubahan warna tidak memverifikasi isi."
+    },
+    {
+      "number": 100,
+      "id": 37440,
+      "key": "C",
+      "answer": "3 versi: P sendiri, R sendiri, Q dan S berbagi versi yang sama",
+      "reason": "Tiga himpunan blok berbeda: P, Q/S, R, tidak boleh ada tambahan, jadi tiga versi minimum.",
+      "bounded_model_result": "3"
+    }
+  ]
+}

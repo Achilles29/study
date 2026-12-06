@@ -1,0 +1,56 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "ab8b71e4d70684ba71633bac051a6992f322fd584a79bd5927ae319a87d3c020",
+  "questions_read": 100,
+  "questions_reauthored": 41,
+  "questions_retained": 59,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "600ff49200e02ff1fbe1a2200ae3943fb3f9d7b5af1f76e7f005754c6609f091",
+  "findings": "All100 source and final items read. 41 revised,59 retained. Food groups, adequate varied eating, fluids, hygiene and food labelling, adult help with unsafe food and individual needs. #7/8/10/12/14/16/18/21/22/24/26/29/35/37/43/44/45/47/49/54/55/57/59/60 improved age-level natural safety and alternatives. #61 direct option texts avoid doubled letter codes. #64/72/84 replaced transfer simulations with hygiene records and evidence, no contamination paths or experiments. #65/67/79/91/100 card/poster capacity rather than physical routines; #66/88 fictional label time constraints, not real safe-storage thresholds; #70/98 card selection not intake; #92 evidence bounded by last intact observation. #34/62 diagrams not gram or personal portion prescriptions, #74/83 label arithmetic not diet advice. Six illustrations reviewed. 160 additional shared rows SD4/5/SMP7/8, not extra IDs.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      8,
+      34,
+      35,
+      66,
+      69,
+      90
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "5bf38718f2fe17e3b281ca7e80cdf9f8d83ab719257013a36c66be5593d9ff4c",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "349eaa2389362b7ae454714c5ccbe5da1ad682c14078417a1ee9066020ac5e5b",
+    "media_native_sha256": "a6bc8710769a86388322e89da9711151c6bd2d5521f7e7b880bd005dffedfec9",
+    "media_design_sha256": "b91c5bf3349fe050a298859a3ead1eaa434ee617dd263aafbeede1f2a0adf3f6",
+    "visual_review": "6 original hygiene, food group, label and model count diagrams inspected, native pixels identical. No individual quantities or actual handling instructions.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/pjok.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "health_sources": [
+      "https://tasikmalaya.pom.go.id/berita/wujudkan-sekolah-yang-aman-dengan-terapkan-5-kunci-keamanan-pangan",
+      "https://ayosehat.kemkes.go.id/isi-piringku-kebutuhan-gizi-harian-seimbang",
+      "https://keslan.kemkes.go.id/view_artikel/4480/peran-keseimbangan-komposisi-makanan-dalam-menjaga-fungsi-dan-metabolisme-tubuh-serta-mencegah-penyakit-tidak-menular",
+      "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/Buku_KIA_2024.pdf#page=45",
+      "https://ayosehat.kemkes.go.id/kapan-sih-waktu-yang-tepat-untuk-mencuci-tangan-pakai-sabun",
+      "https://keslan.kemkes.go.id/read/3702/rsup-dr-m-djamil-ajak-pasien-terapkan-etika-batuk-dan-bersin-yang-benar"
+    ],
+    "guide_read": "Original RESEARCH and prior official Fase B; fresh BPOM 8 July2026 lines30–35; Kemenkes official search excerpts 6 Dec2026 on food groups, varied adequate diet, handwashing and cough/sneeze etiquette. Class3/4 module and second Isi Piringku direct link unavailable on fresh access; original research evidence only, no fresh opening claimed. Local semester2 unit3. No dieting, restriction, physical targets, allergens testing, microbes, diagnosis or contamination optimization."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct food and hygiene concepts,30 application/classification,40 label/record logic, arithmetic, sets, finite edit, token coverage, bounds and matching",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs,160 extra shared source rows, not extra IDs.",
+    "Difficulty editorial, no empirical Olympiad calibration or individual nutrition targets."
+  ]
+}

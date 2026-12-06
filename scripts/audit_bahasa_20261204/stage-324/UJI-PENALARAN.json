@@ -1,0 +1,158 @@
+{
+  "status": "passed",
+  "checks": 20,
+  "difficult_semantic_checks": 8,
+  "bounded_models": 8,
+  "plan_sha256": "7bb02642d3a029071c4cf93958fb31ee3daada55ccd56944f6be7952e71c0dc6",
+  "scope": "20 newly authored key reviews; 80 prior IDs not re-counted; no empirical difficulty calibration.",
+  "records": [
+    {
+      "number": 25,
+      "id": 69900,
+      "answer": "berbicara dengan suara lebih jelas dan memastikan bagian belakang dapat mendengar",
+      "key": "B",
+      "reason": "The problem is audibility at the rear; clear volume plus checking those listeners directly addresses it."
+    },
+    {
+      "number": 26,
+      "id": 69902,
+      "answer": "Hari ini kami akan menyampaikan hasil pengamatan jumlah buku pada dua rak kelas.",
+      "key": "D",
+      "reason": "Opening identifies the observed objects and purpose before the results."
+    },
+    {
+      "number": 27,
+      "id": 69904,
+      "answer": "memberi kesempatan Tio menyelesaikan pertanyaan sebelum menjawab",
+      "key": "A",
+      "reason": "The question is unfinished, so hearing its full alternatives prevents premature answers."
+    },
+    {
+      "number": 28,
+      "id": 69906,
+      "answer": "denah lemari dengan letak kotak dan label yang terbaca",
+      "key": "A",
+      "reason": "A readable layout with labelled boxes maps the spoken positions onto a visual reference."
+    },
+    {
+      "number": 29,
+      "id": 69908,
+      "answer": "Demikian hasil pengamatan rak kelas kami. Terima kasih; kami siap menerima pertanyaan.",
+      "key": "A",
+      "reason": "The closing refers to the completed shelf observation and welcomes questions without broadening findings."
+    },
+    {
+      "number": 30,
+      "id": 69910,
+      "answer": "Kami belum memperoleh nama pembuatnya. Kami akan menanyakan kepada guru dan memeriksa catatan.",
+      "key": "B",
+      "reason": "No verified name is available, so acknowledge uncertainty and propose a source check."
+    },
+    {
+      "number": 55,
+      "id": 69912,
+      "answer": "perbesar angka penting dan uji keterbacaan poster dari barisan belakang",
+      "key": "D",
+      "reason": "Only the numbers are too small; enlarge them and test readability at the actual viewing distance."
+    },
+    {
+      "number": 56,
+      "id": 69914,
+      "answer": "Kami menghitung jumlah buku pada tiga rak ruang baca, yaitu rak A, B, dan C.",
+      "key": "C",
+      "reason": "Before presenting three numbers, identify books and the three shelf categories they refer to."
+    },
+    {
+      "number": 57,
+      "id": 69916,
+      "answer": "betulkan ucapan menjadi empat kering dan enam lembap",
+      "key": "B",
+      "reason": "The verified record has four dry and six damp; only rehearsal speech reversed them."
+    },
+    {
+      "number": 58,
+      "id": 69918,
+      "answer": "lamanya suatu kegiatan berlangsung, misalnya membaca selama sepuluh menit",
+      "key": "D",
+      "reason": "Duration is elapsed time of an activity, not its start clock reading or participant count."
+    },
+    {
+      "number": 59,
+      "id": 69920,
+      "answer": "Itulah cara kami melakukan pengamatan. Selanjutnya, Bimo akan menyampaikan hasilnya.",
+      "key": "B",
+      "reason": "Alya completes the method, then introduces Bimo's result section in the intended order."
+    },
+    {
+      "number": 60,
+      "id": 69922,
+      "answer": "tunjuk rak B saat menjelaskan buku cerita di rak B",
+      "key": "D",
+      "reason": "The spoken reference is shelf B, so the visual pointer should identify B."
+    },
+    {
+      "number": 93,
+      "id": 69924,
+      "answer": "Jumlah pot tetap tujuh, tetapi satu pot lebih sedikit di pagar dan satu lebih banyak di teras pada catatan siang; pengamatan tidak menetapkan pola setiap hari.",
+      "key": "B",
+      "reason": "5+2 and 4+3 both equal seven; changes are local counts and no repeated daily pattern is demonstrated.",
+      "bounded_arithmetic_or_structure": "(7, 7, -1, 1)"
+    },
+    {
+      "number": 94,
+      "id": 69926,
+      "answer": "10 detik",
+      "key": "B",
+      "reason": "15+20+45+25+5=110 seconds minimum, leaving at most 10 seconds of the 120.",
+      "bounded_arithmetic_or_structure": "10"
+    },
+    {
+      "number": 95,
+      "id": 69928,
+      "answer": "kembalikan foto ke tanggal masing-masing; pertahankan naskah yang sesuai urutan 4, 6, 5",
+      "key": "B",
+      "reason": "The original chronological data are 4,6,5; the photos, not the accurate narration, need restoration.",
+      "bounded_arithmetic_or_structure": "(2, -1)"
+    },
+    {
+      "number": 96,
+      "id": 69930,
+      "answer": "18 kunjungan dari tiga kode kelompok; jumlah pengunjung individu yang berbeda belum diketahui.",
+      "key": "B",
+      "reason": "6+5+7=18 visits; three group codes cannot supply a unique-person count.",
+      "bounded_arithmetic_or_structure": "18"
+    },
+    {
+      "number": 97,
+      "id": 69932,
+      "answer": "Dari dua kali pengukuran kami, A bertambah 2 cm dan B 1 cm hingga sama-sama 7 cm; pot lain belum diukur.",
+      "key": "C",
+      "reason": "A increases by 2 and B by 1; both end 7, two measurements and unmeasured other pots.",
+      "bounded_arithmetic_or_structure": "(2, 1)"
+    },
+    {
+      "number": 98,
+      "id": 69934,
+      "answer": "Kami menghitung buku menurut dua jenis selama 10 menit, sehingga cerita 12 dan pengetahuan 8; selisihnya 4.",
+      "key": "D",
+      "reason": "The procedure distinguishes two kinds over ten minutes; calculation 12−8=4 supports the comparison.",
+      "bounded_arithmetic_or_structure": "4"
+    },
+    {
+      "number": 99,
+      "id": 69936,
+      "answer": "A dan B masing-masing 11 buku; total menjadi 22 setelah penambahan dua buku.",
+      "key": "B",
+      "reason": "New A=12−3+2=11, B=8+3=11, total 22; no shelf has more books.",
+      "bounded_arithmetic_or_structure": "(11, 11, 22)"
+    },
+    {
+      "number": 100,
+      "id": 69938,
+      "answer": "P–R–Q–S",
+      "key": "C",
+      "reason": "P first, R before Q, and Q before S impose the unique valid order P,R,Q,S.",
+      "bounded_arithmetic_or_structure": "['PRQS']"
+    }
+  ]
+}

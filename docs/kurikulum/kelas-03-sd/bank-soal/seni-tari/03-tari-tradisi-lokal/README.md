@@ -9,3 +9,13 @@
 7. **Gambar:** tidak ada aset yang diperlukan pada paket ini. Foto/video dalam soal berupa situasi yang dideskripsikan lengkap melalui teks.
 8. **Status:** siap untuk tinjauan silang dan impor terpusat; penulis tidak mengimpor database.
 9. **SHA-256 CSV:** `23ec7fa5e1fbcf4b1a4fe858fbdad0246b6924b4b7dd3e9e1a7707cd0bda41cc`.
+
+
+<!-- language-review-20261204-275 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 57 soal direvisi dan 43 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 4 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-275.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

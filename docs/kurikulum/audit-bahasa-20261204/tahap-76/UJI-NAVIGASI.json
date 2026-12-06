@@ -1,0 +1,200 @@
+{
+  "status": "passed",
+  "count": 48,
+  "plan_sha256": "9d4cecb65757cb8c0b7cc76c5147bd0ca1a22291b9efe301bfe4d11d537dd011",
+  "scope": "Selected offline navigation graph, count and state references; other questions editorially reread.",
+  "checks": {
+    "9": {
+      "answer": "Sesi 2",
+      "proof": "one checked"
+    },
+    "11": {
+      "answer": "3",
+      "proof": "next"
+    },
+    "14": {
+      "answer": "halaman 2",
+      "proof": "previous"
+    },
+    "21": {
+      "answer": "Latihan 3",
+      "proof": "exact session number"
+    },
+    "23": {
+      "answer": "empat",
+      "proof": "zoom not characters"
+    },
+    "28": {
+      "answer": "lima",
+      "proof": "total page count"
+    },
+    "31": {
+      "answer": "Bahasa, lalu Cerita Daun",
+      "proof": "tree hierarchy"
+    },
+    "32": {
+      "answer": "Bentuk — bacaan",
+      "proof": "two labels"
+    },
+    "33": {
+      "answer": "dua kali",
+      "proof": "page difference"
+    },
+    "37": {
+      "answer": "Q",
+      "proof": "first incomplete"
+    },
+    "39": {
+      "answer": "Kembali ke Buku",
+      "proof": "direct label on arrow"
+    },
+    "45": {
+      "answer": "B",
+      "proof": "prior visited page"
+    },
+    "47": {
+      "answer": "S",
+      "proof": "two criteria"
+    },
+    "48": {
+      "answer": "4",
+      "proof": "help return explicitly unchanged"
+    },
+    "51": {
+      "answer": "halaman 3",
+      "proof": "invert movements"
+    },
+    "53": {
+      "answer": "Beranda, Materi, Bentuk",
+      "proof": "category path"
+    },
+    "60": {
+      "answer": "tiga",
+      "proof": "list count"
+    },
+    "61": {
+      "answer": "dua",
+      "proof": "BFS shortest"
+    },
+    "62": {
+      "answer": "halaman 3",
+      "proof": "reset then next twice"
+    },
+    "63": {
+      "answer": "satu",
+      "proof": "three filters"
+    },
+    "64": {
+      "answer": "R",
+      "proof": "save, stay, no copy"
+    },
+    "65": {
+      "answer": "B",
+      "proof": "two history pops"
+    },
+    "67": {
+      "answer": "Gambar 2 → Petunjuk 2 → Gambar 2",
+      "proof": "roundtrip avoids home"
+    },
+    "68": {
+      "answer": "MATA",
+      "proof": "last save before edit"
+    },
+    "69": {
+      "answer": "P",
+      "proof": "three criteria"
+    },
+    "70": {
+      "answer": "Berikutnya, Awal, Berikutnya",
+      "proof": "simulate options"
+    },
+    "71": {
+      "answer": "dua",
+      "proof": "tab selection plus title"
+    },
+    "72": {
+      "answer": "keduanya kembali ke halaman 3",
+      "proof": "both paths"
+    },
+    "74": {
+      "answer": "Putar lalu Jeda",
+      "proof": "part2 paused to playing to paused"
+    },
+    "76": {
+      "answer": "nomor 3 dengan pilihan B",
+      "proof": "explicit preserved state"
+    },
+    "77": {
+      "answer": "Q",
+      "proof": "only route via D"
+    },
+    "78": {
+      "answer": "dua kali",
+      "proof": "trace then remaining backward"
+    },
+    "80": {
+      "answer": "tiga",
+      "proof": "shortest with waypoint"
+    },
+    "81": {
+      "answer": "halaman 5",
+      "proof": "visited history"
+    },
+    "82": {
+      "answer": "S",
+      "proof": "page and saved"
+    },
+    "85": {
+      "answer": "C",
+      "proof": "exactly two choices"
+    },
+    "86": {
+      "answer": "P dua, Q dua",
+      "proof": "two equal lengths"
+    },
+    "88": {
+      "answer": "C→B",
+      "proof": "direct"
+    },
+    "90": {
+      "answer": "dua",
+      "proof": "count matches"
+    },
+    "91": {
+      "answer": "satu, yaitu Tetap",
+      "proof": "one confirmation cancellation"
+    },
+    "92": {
+      "answer": "Pembahasan, Kembali ke Hasil, Ulangi",
+      "proof": "must read before repeat"
+    },
+    "93": {
+      "answer": "tidak; kedua cara dapat menghasilkan halaman1",
+      "proof": "same final"
+    },
+    "94": {
+      "answer": "Berikutnya, Putar, Jeda",
+      "proof": "three state transitions"
+    },
+    "95": {
+      "answer": "Menu → Bahasa → Daftar cerita → Cerita Bulan",
+      "proof": "valid path with maximum three"
+    },
+    "97": {
+      "answer": "satu",
+      "proof": "compare count"
+    },
+    "98": {
+      "answer": "tiga",
+      "proof": "stop at first arrival"
+    },
+    "99": {
+      "answer": "Burung—Kelas1—1 menit",
+      "proof": "three filters"
+    },
+    "100": {
+      "answer": "Cerita, Awan, Kembali ke daftar, Hujan",
+      "proof": "two visits and return"
+    }
+  }
+}

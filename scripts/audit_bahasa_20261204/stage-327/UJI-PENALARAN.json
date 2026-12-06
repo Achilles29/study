@@ -1,0 +1,802 @@
+{
+  "status": "passed",
+  "checks": 99,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 99,
+  "plan_sha256": "b084eac9dfafb16d5fc95f476512dabb1ca3945296b6956135690cdcab975df7",
+  "scope": "99 individual geometry/logic/arithmetic checks and six media inspections, previously reviewed ID10 preserved. Editorial not empirical difficulty.",
+  "records": [
+    {
+      "number": 1,
+      "id": 69462,
+      "answer": "lancip",
+      "key": "D",
+      "model_result": "'lancip'",
+      "reason": "35 degrees is positive and below 90."
+    },
+    {
+      "number": 2,
+      "id": 69464,
+      "answer": "110°",
+      "key": "D",
+      "model_result": "110",
+      "reason": "Unique obtuse angle."
+    },
+    {
+      "number": 3,
+      "id": 69466,
+      "answer": "90°",
+      "key": "A",
+      "model_result": "90",
+      "reason": "Rectangle corners are right angles."
+    },
+    {
+      "number": 4,
+      "id": 69468,
+      "answer": "sejajar",
+      "key": "C",
+      "model_result": "(True, True)",
+      "reason": "Distinct parallel lines y=0 and y=1 never intersect."
+    },
+    {
+      "number": 5,
+      "id": 69470,
+      "answer": "tegak lurus",
+      "key": "C",
+      "model_result": "90",
+      "reason": "Intersection at 90 degrees."
+    },
+    {
+      "number": 6,
+      "id": 69472,
+      "answer": "4",
+      "key": "C",
+      "model_result": "4",
+      "reason": "One vertex per corner of square."
+    },
+    {
+      "number": 7,
+      "id": 69474,
+      "answer": "180°",
+      "key": "A",
+      "model_result": "180",
+      "reason": "Opposite rays."
+    },
+    {
+      "number": 8,
+      "id": 69476,
+      "answer": "360°",
+      "key": "A",
+      "model_result": "360",
+      "reason": "One full revolution."
+    },
+    {
+      "number": 9,
+      "id": 69478,
+      "answer": "seperempat",
+      "key": "B",
+      "model_result": "0.25",
+      "reason": "Quarter of a full turn."
+    },
+    {
+      "number": 11,
+      "id": 69480,
+      "answer": "C",
+      "key": "D",
+      "model_result": "'C'",
+      "reason": "Largest acute angle 85."
+    },
+    {
+      "number": 12,
+      "id": 69482,
+      "answer": "tumpul",
+      "key": "D",
+      "model_result": "'tumpul'",
+      "reason": "179 strictly below 180 and above 90."
+    },
+    {
+      "number": 13,
+      "id": 69484,
+      "answer": "45°",
+      "key": "A",
+      "model_result": "45",
+      "reason": "Opening difference."
+    },
+    {
+      "number": 14,
+      "id": 69486,
+      "answer": "karena sudut perpotongannya tidak 90°",
+      "key": "A",
+      "model_result": "True",
+      "reason": "Intersection is not perpendicular."
+    },
+    {
+      "number": 15,
+      "id": 69488,
+      "answer": "sejajar",
+      "key": "A",
+      "model_result": "'parallel'",
+      "reason": "Distinct coplanar disjoint infinite lines."
+    },
+    {
+      "number": 16,
+      "id": 69490,
+      "answer": "5 cm",
+      "key": "A",
+      "model_result": "[5, 5, 5]",
+      "reason": "All three sides of an equilateral triangle equal."
+    },
+    {
+      "number": 17,
+      "id": 69492,
+      "answer": "90°",
+      "key": "A",
+      "model_result": "90",
+      "reason": "Half straight angle."
+    },
+    {
+      "number": 18,
+      "id": 69494,
+      "answer": "1.080°",
+      "key": "A",
+      "model_result": "1080",
+      "reason": "Three full turns."
+    },
+    {
+      "number": 19,
+      "id": 69496,
+      "answer": "selatan",
+      "key": "B",
+      "model_result": "'selatan'",
+      "reason": "Opposite north."
+    },
+    {
+      "number": 20,
+      "id": 69498,
+      "answer": "segi lima",
+      "key": "D",
+      "model_result": "5",
+      "reason": "Five-side closed polygon."
+    },
+    {
+      "number": 21,
+      "id": 69500,
+      "answer": "75°",
+      "key": "C",
+      "model_result": "75",
+      "reason": "Only 75 smaller than square corner."
+    },
+    {
+      "number": 22,
+      "id": 69502,
+      "answer": "lurus",
+      "key": "C",
+      "model_result": "'lurus'",
+      "reason": "Opposite rays make straight angle."
+    },
+    {
+      "number": 23,
+      "id": 69504,
+      "answer": "180°",
+      "key": "B",
+      "model_result": "180",
+      "reason": "Two right angles."
+    },
+    {
+      "number": 24,
+      "id": 69506,
+      "answer": "berimpit",
+      "key": "B",
+      "model_result": "True",
+      "reason": "Identical full line point set."
+    },
+    {
+      "number": 25,
+      "id": 69508,
+      "answer": "4",
+      "key": "A",
+      "model_result": "4",
+      "reason": "Four 90-degree sectors."
+    },
+    {
+      "number": 26,
+      "id": 69510,
+      "answer": "6",
+      "key": "A",
+      "model_result": "6",
+      "reason": "Six sides and vertices."
+    },
+    {
+      "number": 27,
+      "id": 69512,
+      "answer": "180°",
+      "key": "C",
+      "model_result": "180",
+      "reason": "Half turn."
+    },
+    {
+      "number": 28,
+      "id": 69514,
+      "answer": "540°",
+      "key": "B",
+      "model_result": "540",
+      "reason": "One and a half full revolutions."
+    },
+    {
+      "number": 29,
+      "id": 69516,
+      "answer": "tiga perempat putaran",
+      "key": "D",
+      "model_result": "0.75",
+      "reason": "Three quarters of full turn."
+    },
+    {
+      "number": 30,
+      "id": 69518,
+      "answer": "segi empat",
+      "key": "C",
+      "model_result": "[4, 4, 4]",
+      "reason": "All three quadrilateral families have four edges."
+    },
+    {
+      "number": 31,
+      "id": 69520,
+      "answer": "53°",
+      "key": "C",
+      "model_result": "53",
+      "reason": "Complement to 90."
+    },
+    {
+      "number": 32,
+      "id": 69522,
+      "answer": "112°",
+      "key": "B",
+      "model_result": "112",
+      "reason": "Supplement to 180."
+    },
+    {
+      "number": 33,
+      "id": 69524,
+      "answer": "80°",
+      "key": "C",
+      "model_result": "80",
+      "reason": "Full turn sum."
+    },
+    {
+      "number": 34,
+      "id": 69526,
+      "answer": "85° searah jarum jam",
+      "key": "A",
+      "model_result": "85",
+      "reason": "Signed rotation."
+    },
+    {
+      "number": 35,
+      "id": 69528,
+      "answer": "90°",
+      "key": "D",
+      "model_result": "90",
+      "reason": "Parallel same direction; transversal right angle."
+    },
+    {
+      "number": 36,
+      "id": 69530,
+      "answer": "satu sudutnya 90°",
+      "key": "A",
+      "model_result": "(4, 90)",
+      "reason": "A nondegenerate simple equilateral quadrilateral is a rhombus; one right angle implies four."
+    },
+    {
+      "number": 37,
+      "id": 69532,
+      "answer": "60°",
+      "key": "C",
+      "model_result": "60",
+      "reason": "Triangle angle complement."
+    },
+    {
+      "number": 38,
+      "id": 69534,
+      "answer": "5",
+      "key": "D",
+      "model_result": "5",
+      "reason": "One corner removed, two added."
+    },
+    {
+      "number": 39,
+      "id": 69536,
+      "answer": "77°",
+      "key": "D",
+      "model_result": "77",
+      "reason": "Same protractor scale difference."
+    },
+    {
+      "number": 40,
+      "id": 69538,
+      "answer": "tumpul",
+      "key": "A",
+      "model_result": "'tumpul'",
+      "reason": "100 degrees obtuse."
+    },
+    {
+      "number": 41,
+      "id": 69540,
+      "answer": "80°",
+      "key": "D",
+      "model_result": "80",
+      "reason": "Two of three equal sectors."
+    },
+    {
+      "number": 42,
+      "id": 69542,
+      "answer": "133°",
+      "key": "D",
+      "model_result": "133",
+      "reason": "Straight-angle partition."
+    },
+    {
+      "number": 43,
+      "id": 69544,
+      "answer": "135°",
+      "key": "C",
+      "model_result": "135",
+      "reason": "Remaining rotation."
+    },
+    {
+      "number": 44,
+      "id": 69546,
+      "answer": "270°",
+      "key": "C",
+      "model_result": "270",
+      "reason": "Quarter plus half."
+    },
+    {
+      "number": 45,
+      "id": 69548,
+      "answer": "sejajar",
+      "key": "C",
+      "model_result": "(0, 0, 0)",
+      "reason": "Coplanar parallel directions transitive for distinct lines."
+    },
+    {
+      "number": 46,
+      "id": 69550,
+      "answer": "persegi panjang bukan persegi",
+      "key": "D",
+      "model_result": "True",
+      "reason": "Right-angle quadrilateral with unequal adjacent sides."
+    },
+    {
+      "number": 47,
+      "id": 69552,
+      "answer": "segitiga siku-siku",
+      "key": "A",
+      "model_result": "'siku-siku'",
+      "reason": "Third angle 90."
+    },
+    {
+      "number": 48,
+      "id": 69554,
+      "answer": "enam",
+      "key": "B",
+      "model_result": "6",
+      "reason": "Corner truncation adds one edge."
+    },
+    {
+      "number": 49,
+      "id": 69556,
+      "answer": "110°",
+      "key": "A",
+      "model_result": "110",
+      "reason": "Difference between outer directions."
+    },
+    {
+      "number": 50,
+      "id": 69558,
+      "answer": "lancip",
+      "key": "C",
+      "model_result": "'lancip'",
+      "reason": "88 lies strictly below 90."
+    },
+    {
+      "number": 51,
+      "id": 69560,
+      "answer": "30°",
+      "key": "B",
+      "model_result": "30",
+      "reason": "One versus two partition."
+    },
+    {
+      "number": 52,
+      "id": 69562,
+      "answer": "135°",
+      "key": "D",
+      "model_result": "135",
+      "reason": "Three of four equal parts."
+    },
+    {
+      "number": 53,
+      "id": 69564,
+      "answer": "140°",
+      "key": "A",
+      "model_result": "140",
+      "reason": "Full turn remaining angle."
+    },
+    {
+      "number": 54,
+      "id": 69566,
+      "answer": "utara",
+      "key": "B",
+      "model_result": "'utara'",
+      "reason": "Signed clockwise turn from east."
+    },
+    {
+      "number": 55,
+      "id": 69568,
+      "answer": "tidak; keduanya sejajar",
+      "key": "D",
+      "model_result": "0",
+      "reason": "Both perpendicular to same line have same direction."
+    },
+    {
+      "number": 56,
+      "id": 69570,
+      "answer": "jajargenjang dengan dua pasang sisi sejajar",
+      "key": "B",
+      "model_result": "True",
+      "reason": "Does not meet explicit exactly-one-pair definition."
+    },
+    {
+      "number": 57,
+      "id": 69572,
+      "answer": "40°, 60°, 80°",
+      "key": "B",
+      "model_result": "[180, 170, 190, 190]",
+      "reason": "Unique sum 180."
+    },
+    {
+      "number": 58,
+      "id": 69574,
+      "answer": "4",
+      "key": "A",
+      "model_result": "4",
+      "reason": "Two equal disjoint squares joined full edge form a rectangle with merged collinear boundaries."
+    },
+    {
+      "number": 59,
+      "id": 69576,
+      "answer": "tegak lurus",
+      "key": "A",
+      "model_result": "90",
+      "reason": "Right angle."
+    },
+    {
+      "number": 60,
+      "id": 69578,
+      "answer": "2°",
+      "key": "A",
+      "model_result": "2",
+      "reason": "Decrease from 92 to 90."
+    },
+    {
+      "number": 61,
+      "id": 69580,
+      "answer": "100°",
+      "key": "A",
+      "model_result": "100",
+      "reason": "Unique partition of straight angle."
+    },
+    {
+      "number": 62,
+      "id": 69582,
+      "answer": "0°",
+      "key": "D",
+      "model_result": "0",
+      "reason": "Both sums equal 180."
+    },
+    {
+      "number": 63,
+      "id": 69584,
+      "answer": "40°",
+      "key": "B",
+      "model_result": "40",
+      "reason": "Angles 20,30,40."
+    },
+    {
+      "number": 64,
+      "id": 69586,
+      "answer": "2",
+      "key": "A",
+      "model_result": "[(3, 11), (5, 9)]",
+      "reason": "Check all unordered clock pairs."
+    },
+    {
+      "number": 65,
+      "id": 69588,
+      "answer": "9",
+      "key": "D",
+      "model_result": "9",
+      "reason": "Each of three valid corner truncations adds one side."
+    },
+    {
+      "number": 66,
+      "id": 69590,
+      "answer": "90°",
+      "key": "D",
+      "model_result": "90",
+      "reason": "Net north then east."
+    },
+    {
+      "number": 67,
+      "id": 69592,
+      "answer": "2",
+      "key": "D",
+      "model_result": "2",
+      "reason": "Full width only; whole grid excluded."
+    },
+    {
+      "number": 68,
+      "id": 69594,
+      "answer": "9",
+      "key": "C",
+      "model_result": "9",
+      "reason": "Differences 90,120,150 only."
+    },
+    {
+      "number": 69,
+      "id": 69596,
+      "answer": "4",
+      "key": "A",
+      "model_result": "4",
+      "reason": "Two left times two right of C."
+    },
+    {
+      "number": 70,
+      "id": 69598,
+      "answer": "80°",
+      "key": "B",
+      "model_result": "80",
+      "reason": "Angles 80,40,60."
+    },
+    {
+      "number": 71,
+      "id": 69600,
+      "answer": "110°",
+      "key": "D",
+      "model_result": "110",
+      "reason": "Two equal acute vertical angles."
+    },
+    {
+      "number": 72,
+      "id": 69602,
+      "answer": "8",
+      "key": "D",
+      "model_result": "8",
+      "reason": "Six size-two plus two size-three squares."
+    },
+    {
+      "number": 73,
+      "id": 69604,
+      "answer": "2",
+      "key": "C",
+      "model_result": "2",
+      "reason": "Two remaining pairs separated by three intervals."
+    },
+    {
+      "number": 74,
+      "id": 69606,
+      "answer": "9",
+      "key": "D",
+      "model_result": "9",
+      "reason": "Only cross-group pairs intersect."
+    },
+    {
+      "number": 75,
+      "id": 69608,
+      "answer": "36",
+      "key": "A",
+      "model_result": "36",
+      "reason": "Three by three points, four sectors each."
+    },
+    {
+      "number": 76,
+      "id": 69610,
+      "answer": "90°",
+      "key": "A",
+      "model_result": "90",
+      "reason": "Original B is 90 before subtraction."
+    },
+    {
+      "number": 77,
+      "id": 69612,
+      "answer": "120°",
+      "key": "C",
+      "model_result": "120",
+      "reason": "Two consecutive sectors measure 80 and 40."
+    },
+    {
+      "number": 78,
+      "id": 69614,
+      "answer": "4",
+      "key": "D",
+      "model_result": "4",
+      "reason": "All remaining five-ray pairs."
+    },
+    {
+      "number": 79,
+      "id": 69616,
+      "answer": "6",
+      "key": "B",
+      "model_result": "6",
+      "reason": "Enumerate all sixteen signed sequences."
+    },
+    {
+      "number": 80,
+      "id": 69618,
+      "answer": "5°",
+      "key": "A",
+      "model_result": "5",
+      "reason": "Compare minimums 40 and 35."
+    },
+    {
+      "number": 81,
+      "id": 69620,
+      "answer": "252°",
+      "key": "D",
+      "model_result": "252",
+      "reason": "Two largest adjacent sectors."
+    },
+    {
+      "number": 82,
+      "id": 69622,
+      "answer": "45°",
+      "key": "A",
+      "model_result": "45",
+      "reason": "After redistribution."
+    },
+    {
+      "number": 83,
+      "id": 69624,
+      "answer": "75°",
+      "key": "A",
+      "model_result": "75",
+      "reason": "Unique increasing multiple-of-15 partition."
+    },
+    {
+      "number": 84,
+      "id": 69626,
+      "answer": "24",
+      "key": "C",
+      "model_result": "[(4, 8, 12)]",
+      "reason": "One evenly spaced triple containing 12."
+    },
+    {
+      "number": 85,
+      "id": 69628,
+      "answer": "6",
+      "key": "A",
+      "model_result": "6",
+      "reason": "Joined outer rectangle then two truncations."
+    },
+    {
+      "number": 86,
+      "id": 69630,
+      "answer": "180°",
+      "key": "A",
+      "model_result": "180",
+      "reason": "Start west 270, signed net 270, final south 180."
+    },
+    {
+      "number": 87,
+      "id": 69632,
+      "answer": "16",
+      "key": "B",
+      "model_result": "16",
+      "reason": "All rectangles enclosing full centre cell."
+    },
+    {
+      "number": 88,
+      "id": 69634,
+      "answer": "13",
+      "key": "A",
+      "model_result": "13",
+      "reason": "Seven with difference60, six with80."
+    },
+    {
+      "number": 89,
+      "id": 69636,
+      "answer": "7",
+      "key": "D",
+      "model_result": "7",
+      "reason": "Four length-two plus three length-three bases."
+    },
+    {
+      "number": 90,
+      "id": 69638,
+      "answer": "44°",
+      "key": "B",
+      "model_result": "44",
+      "reason": "Equal base angles 68."
+    },
+    {
+      "number": 91,
+      "id": 69640,
+      "answer": "270°",
+      "key": "B",
+      "model_result": "270",
+      "reason": "Two opposite obtuse angles 135 each."
+    },
+    {
+      "number": 92,
+      "id": 69642,
+      "answer": "64",
+      "key": "C",
+      "model_result": "64",
+      "reason": "Complete grid rectangle enumeration excluding squares."
+    },
+    {
+      "number": 93,
+      "id": 69644,
+      "answer": "16",
+      "key": "D",
+      "model_result": "16",
+      "reason": "Exclude opposite removed rays."
+    },
+    {
+      "number": 94,
+      "id": 69646,
+      "answer": "9",
+      "key": "D",
+      "model_result": "9",
+      "reason": "Six existing distinct points plus three new."
+    },
+    {
+      "number": 95,
+      "id": 69648,
+      "answer": "8",
+      "key": "D",
+      "model_result": "8",
+      "reason": "Difference of two grids in right-angle sectors."
+    },
+    {
+      "number": 96,
+      "id": 69650,
+      "answer": "60°",
+      "key": "C",
+      "model_result": "60",
+      "reason": "Last is larger of two summing100 and diff20."
+    },
+    {
+      "number": 97,
+      "id": 69652,
+      "answer": "130°",
+      "key": "A",
+      "model_result": "130",
+      "reason": "AOB plus BOC after removing separating ray."
+    },
+    {
+      "number": 98,
+      "id": 69654,
+      "answer": "4",
+      "key": "C",
+      "model_result": "4",
+      "reason": "Six rays remain after adjacent two removed."
+    },
+    {
+      "number": 99,
+      "id": 69656,
+      "answer": "5",
+      "key": "D",
+      "model_result": "5",
+      "reason": "All 32 permitted sequences; one extra +90 among remaining five."
+    },
+    {
+      "number": 100,
+      "id": 69658,
+      "answer": "44°",
+      "key": "C",
+      "model_result": "44",
+      "reason": "Unique triangle angles 34,78,68."
+    }
+  ]
+}

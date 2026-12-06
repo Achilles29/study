@@ -1,0 +1,66 @@
+"""Seal the individually authored/re-read English1 material08 revisions, no DB writes."""
+from pathlib import Path
+from collections import Counter
+import json,csv,re,hashlib,shutil
+HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1]
+BACK=Path('/root/backups/audit-bahasa-20261204');OUT=ROOT/'docs/kurikulum/audit-bahasa-20261204'
+stage=HERE/'stage-24';stage.mkdir(exist_ok=True)
+assert not(stage/'RECEIPT.json').exists(),'Published batch frozen'
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def save(p,d):p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+folder='docs/kurikulum/kelas-01-sd/bank-soal/bahasa-inggris/08-dialog-tentang-diri'
+packet=next(p for p in json.loads((OUT/'ANTRIAN-PAKET.json').read_text())if p['csv']==folder+'/impor.csv')
+qs={int(q['id']):q for q in json.loads((BACK/'bank.json').read_text())['questions']}
+path=ROOT/folder/'impor.csv';assert sha(path)==packet['csv_sha256']
+with path.open(encoding='utf-8-sig',newline='')as f:reader=csv.DictReader(f);headers=reader.fieldnames;rows=list(reader)
+audio=json.loads((stage/'AUDIO.json').read_text());assert audio['story_source_sha256']==sha(HERE/'en1-08.txt')
+assert len(audio['records'])==26
+by_number={r['number']:r for r in audio['records']}
+assert len(by_number)==26
+qc=json.loads((stage/'AUDIO-REVIEW.json').read_text());assert qc['status']=='semantic_review_passed' and qc['audio_manifest_sha256']==sha(stage/'AUDIO.json')
+authored=[]
+for line in(HERE/'en1-08.txt').read_text().splitlines():
+ if not line or line.startswith('#'):continue
+ v=line.split('|');assert len(v)==7
+ n,skill,story,prompt,answer,wrong,why=v;n=int(n);wrongs=wrong.split('~');assert len(wrongs)==3
+ rec=by_number.get(n);assert bool(rec)==bool(story)
+ if rec:
+  assert rec['story']==story
+  assert sha(stage/'rekaman'/(rec['sha256']+'.mp3'))==rec['sha256']
+  prompt=prompt+'\n[SUARA:'+rec['sha256']+']'
+ authored.append(dict(number=n,skill=skill,prompt=prompt.replace('\\n','\n'),answer=answer,wrong=wrongs,explanation=why))
+assert [a['number']for a in authored]==list(range(1,101))
+assert len({a['prompt']for a in authored})==100
+assert len(packet['ids'])==len(set(packet['ids']))==100 and None not in packet['ids']
+entries=[];newrows=[]
+for a,r,ident in zip(authored,rows,packet['ids']):
+ q=qs[ident];assert q['status']=='published'and len(q['scopes'])==1 and q['rights_status']=='owned'
+ names=r['gambar'].split('|')if r['gambar']else[]
+ if names:
+  from PIL import Image,ImageChops
+  im=json.loads(q['image_json']);src_img=Image.open(ROOT/folder/'gambar'/names[0]).convert('RGB');native_img=Image.open(Path('/www/study-private/lesson-images')/im['storage_key']).convert('RGB')
+  assert src_img.size==native_img.size and ImageChops.difference(src_img,native_img).getbbox() is None
+ canonical=lambda t:re.sub(r'\[GAMBAR:\s*([^\]]+)\]',lambda m:'[GAMBAR:'+str(int(m[1])if m[1].strip().isdigit()else names.index(m[1].strip())+1)+']',t.strip())
+ assert q['prompt']==canonical(r['soal'])and q['explanation']==r['bahasan'].strip()
+ assert [o['option_text']for o in q['options']]==[canonical(r[c])for c in'abcd']
+ correct='ABCD'.index(r['kunci']);assert int(q['options'][correct]['is_correct'])==1
+ options=a['wrong'].copy();options.insert(correct,a['answer']);assert len(set(options))==4
+ keep_image=False;assert not names and not q['image_json'] and '[GAMBAR:' not in a['prompt']
+ assert not keep_image or q['image_json']
+ e=dict(id=ident,number=a['number'],competency=a['skill'],old=q,new_prompt=a['prompt'],new_options=options,new_explanation=a['explanation'],correct=correct,keep_image=keep_image,reason='Rancang ulang soal monoton; variasikan kompetensi dan konteks, benahi pengecoh serta kunci, hilangkan konteks/gambar tidak cocok.')
+ entries.append(e)
+ nr=r.copy();nr.update(soal=a['prompt'],bahasan=a['explanation'],gambar=r['gambar']if keep_image else'')
+ for c,text in zip('abcd',options):nr[c]=text
+ newrows.append(nr)
+assert Counter(r['kesulitan']for r in rows)==Counter(r['kesulitan']for r in newrows)
+for f in (ROOT/folder).iterdir():
+ if not f.is_file():continue
+ dest=BACK/'stage-24-files'/f.relative_to(ROOT);dest.parent.mkdir(parents=True,exist_ok=True)
+ if dest.exists():assert sha(dest)==sha(f)
+ else:shutil.copyfile(f,dest);dest.chmod(0o600)
+plan=dict(stage='24',folder=folder,headers=headers,source_csv_sha256=sha(path),source_files={p.name:sha(p)for p in(ROOT/folder).iterdir()if p.is_file()},baseline_sha256=sha(BACK/'bank.json'),authored_sha256=sha(HERE/'en1-08.txt'),questions=100,entries=entries)
+save(stage/'PLAN.json',plan)
+with(stage/'impor.csv').open('w',encoding='utf-8-sig',newline='')as f:w=csv.DictWriter(f,fieldnames=headers);w.writeheader();w.writerows(newrows)
+review=dict(status='reviewed_with_limits',plan_sha256=sha(stage/'PLAN.json'),questions_read=100,questions_reauthored=100,content_and_editorial_readings=True,original_review_extent='All100 old prompts, four options, keys and explanations read. No original images. Six repeated easy/medium forms and eight repeated difficult forms mostly change names. Old34/40/46/52/58 mis-equate I like a puzzle with playing daily. Some items ask what child can do without providing the ability; favourite questions use broad like instead of specific favourite. The revised items use actual short questions and exchanges, with roles, appropriate replies, possession, names and age, liking vs ability vs habit vs ownership, favourite vs general liking, polite offer/refusal, recognizing missing information, pronoun perspective, clarification, correction and multiple stated constraints. 26 spoken statements/questions added; no fake multiple voices.',audio={'manifest_sha256':sha(stage/'AUDIO.json'),'review_sha256':sha(stage/'AUDIO-REVIEW.json'),'mp3_files':26,'source_and_audio_link_verified':True,'human_listening_claim':False,'recognizer_review':qc},images={'source_image_references':0,'kept_numbers':[],'visual_review':'No original picture references; no picture assumed or added for dialogue-focused packet.'},research={'curriculum_path':'docs/kurikulum/kelas-01-sd/bahasa-inggris.md','source':'https://repositori.kemendikdasmen.go.id/33628/1/3.%20Final%20Panduan%20Mata%20Pelajaran%20Bahasa%20Inggris_12_09_2025_Revisi%203.pdf','actually_read':'Prior Fase A optional oral introduction lines551–577 and918–924; local semester2 topic4 short dialogue about self.','supplementary_sources':['https://learnenglishkids.britishcouncil.org/read-write/writing-practice/level-1-writing/about-me','https://learnenglishkids.britishcouncil.org/parents/helping-your-child/how-young-children-learn-english-another-language','https://learnenglishkids.britishcouncil.org/sites/kids/files/attachment/grammar-games-modals-can-and-cant-worksheet.pdf#page=1'],'supplementary_read':'About me brief name/age constructions lines18–41; young learner guidance lines20–48 on oral phrases, understanding and familiar contexts; can and cannot present ability lines18 and34–43. No questions copied.','limits':'Fase A optional enrichment, recognize and comprehend short phrases in familiar contexts, not formal advanced grammar or speaking performance. Difficulty editorial, not empirical competition calibration.'},selected_post_reading_corrections={'14':'Supply explicit inability.','15':'Ask ownership, not assume the act of showing.','24':'Clarify respondent is Joni.','31':'Distinguish frequency and preference.','41':'Distinguish ability and music preference.','48':'Use natural plural favourite fruit construction.','59':'Do not infer competence from liking.','63':'Explicit distinction between swimming supported and independent ability.','68':'Use stated whole-number ages, not exact age difference.','72':'Ask colour liked, not necessarily favourite.','75':'Only explicitly stated mainan favorit, not ownership for Tia.','79':'No unsupported implication that Max likes singing.','96':'Learning to dance does not establish inability or proficiency; ask who explicitly claims can dance.'},limits=['100 existing questions reviewed and rewritten;26 spoken stimuli added; no original or new images.','Question IDs, option IDs, key positions, scopes, status and difficulty retained. Whole bank remains pending.'])
+save(stage/'REVIEW.json',review)
+print(json.dumps({'stage':'24','questions':100,'source_difficulty':dict(Counter(r['kesulitan']for r in rows)),'plan_sha256':sha(stage/'PLAN.json')},ensure_ascii=False))

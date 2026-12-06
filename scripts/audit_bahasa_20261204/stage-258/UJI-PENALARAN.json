@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "cb1d5f840a2c49a89449f307828b1cf03e5c00a1578f2f01d10a65fc1d7da91b",
+  "scope": "Separate semantic rereading of all40 difficult notation items, independent parse of onset, hold, rest and pitch, pattern enumeration, durations and periodic intersections, local convention only.",
+  "records": [
+    {
+      "number": 61,
+      "id": 25162,
+      "key": "A",
+      "answer": "1 2 0 1 2 0",
+      "reason": "Two each of 1,2,0; start1 end0, zero positions3 and6 nonadjacent, all conditions met."
+    },
+    {
+      "number": 62,
+      "id": 25164,
+      "key": "B",
+      "answer": "5",
+      "reason": "Three repetitions each one zero plus two additional inter-motif zeros gives five."
+    },
+    {
+      "number": 63,
+      "id": 25166,
+      "key": "D",
+      "answer": "1 2 4 3",
+      "reason": "1 precedes3,2 immediately after1,4 not starting. Other choices violate stated conditions."
+    },
+    {
+      "number": 64,
+      "id": 25168,
+      "key": "C",
+      "answer": "3 . 0 2",
+      "reason": "First note pitch swapped to3 held two, rest third unchanged, last note2 one beat."
+    },
+    {
+      "number": 65,
+      "id": 25170,
+      "key": "C",
+      "answer": "4 awal bunyi dan 2 ketukan diam",
+      "reason": "Onsets at1,3,5,8, silence4,7, holds2,6; counts4 and2."
+    },
+    {
+      "number": 66,
+      "id": 25172,
+      "key": "B",
+      "answer": "1 5 3",
+      "reason": "Center5 is maximum; endpoints 1 then3 as ending must exceed starting."
+    },
+    {
+      "number": 67,
+      "id": 25174,
+      "key": "B",
+      "answer": "1 2 . . 0 3",
+      "reason": "Do1 at first, re starts2 and held through3,4, rest5 directly before mi6. Three onsets."
+    },
+    {
+      "number": 68,
+      "id": 25176,
+      "key": "A",
+      "answer": "0 1 0 2",
+      "reason": "Two nonadjacent rests positions1,3, each 1 and2 once, end2."
+    },
+    {
+      "number": 69,
+      "id": 25178,
+      "key": "D",
+      "answer": "sembilan",
+      "reason": "Five forward attacks then four returning 4,3,2,1 without repeating turn note."
+    },
+    {
+      "number": 70,
+      "id": 25180,
+      "key": "C",
+      "answer": "1 . 2 2 1 . 2 2",
+      "reason": "Do starts1 and5 with holds2 and6, re onsets3,4,7,8."
+    },
+    {
+      "number": 71,
+      "id": 25182,
+      "key": "B",
+      "answer": "9 ketukan, 4 awal bunyi, 3 ketukan diam",
+      "reason": "Two instances B each4 beats,2 attacks,1 rest plus inter-motif rest, totals9,4,3."
+    },
+    {
+      "number": 72,
+      "id": 25184,
+      "key": "D",
+      "answer": "3 tinggi nada dan 6 awal bunyi",
+      "reason": "First round two sounding numbers, second all four with replaced zeros; note set1,2,3, count6."
+    },
+    {
+      "number": 73,
+      "id": 25186,
+      "key": "B",
+      "answer": "1 . 2 3 . 0 5 .",
+      "reason": "Encoded sequence of duration2 do,1 re,2 mi,1 rest,2 sol, total8."
+    },
+    {
+      "number": 74,
+      "id": 25188,
+      "key": "A",
+      "answer": "6 ketukan dan mi",
+      "reason": "Each card2 beats; B first begins silent then note3 mi, A and C follow, total6."
+    },
+    {
+      "number": 75,
+      "id": 25190,
+      "key": "C",
+      "answer": "1 2 3 .",
+      "reason": "By swapping initial and final note lengths, do1, re1, mi2, keeping pitch order and time4."
+    },
+    {
+      "number": 76,
+      "id": 25192,
+      "key": "A",
+      "answer": "ketukan 5; dua ketukan",
+      "reason": "Note2 starts3 and is extended at4, note3 starts5 as seen on strip."
+    },
+    {
+      "number": 77,
+      "id": 25194,
+      "key": "A",
+      "answer": "1 3 5 3 1",
+      "reason": "Palindrome with endpoint1 and center5 forces remaining pair3 to satisfy three distinct pitches."
+    },
+    {
+      "number": 78,
+      "id": 25196,
+      "key": "B",
+      "answer": "1, 3, 4",
+      "reason": "A sounding1,2,4 and B2,3; exclusive beats are1,3,4."
+    },
+    {
+      "number": 79,
+      "id": 25198,
+      "key": "B",
+      "answer": "4 0 3 2",
+      "reason": "Reverse to3 0 2 1 then increment only notes, never change rest zero."
+    },
+    {
+      "number": 80,
+      "id": 25200,
+      "key": "A",
+      "answer": "6 ketukan bersuara dan 4 awal fa",
+      "reason": "A sustained 4 occupies3 beats from1 onset; B three separate4 occupy3 beats and3 onsets."
+    },
+    {
+      "number": 81,
+      "id": 25202,
+      "key": "D",
+      "answer": "1 0 3 2",
+      "reason": "Zero interior at position2, neighbors1 and3, final2, each token once."
+    },
+    {
+      "number": 82,
+      "id": 25204,
+      "key": "B",
+      "answer": "A satu do ditahan, B empat awal nada menurun",
+      "reason": "A1 onset then three holds, B4,3,2,1 distinct decreasing pitches, both four beats."
+    },
+    {
+      "number": 83,
+      "id": 25206,
+      "key": "D",
+      "answer": "lima ketukan diam",
+      "reason": "Four original zeros in four full motifs, one added on third replacing note2, total5."
+    },
+    {
+      "number": 84,
+      "id": 25208,
+      "key": "D",
+      "answer": "2 1 3 4",
+      "reason": "Starts2 ends4, inner1 then3; drops once from2 to1 and third3 higher than2."
+    },
+    {
+      "number": 85,
+      "id": 25210,
+      "key": "D",
+      "answer": "Raka mengganti 1 kedua dengan titik; Sari menukar 0 dan 3",
+      "reason": "Raka duplicated first onset rather than hold; Sari swapped note3 and rest; specified fixes restore exact four cells."
+    },
+    {
+      "number": 86,
+      "id": 25212,
+      "key": "D",
+      "answer": "5 awal bunyi, 3 diam, 9 ketukan",
+      "reason": "A2 onset and1 zero, B1 onset and1 zero; A B A gives5 attacks,3 zeros and9 cells."
+    },
+    {
+      "number": 87,
+      "id": 25214,
+      "key": "C",
+      "answer": "0 1 0 2 3",
+      "reason": "Zeros first and middle, remaining note order1,2,3 ascending, last3."
+    },
+    {
+      "number": 88,
+      "id": 25216,
+      "key": "C",
+      "answer": "1 . 3 0",
+      "reason": "The deleted note2 position becomes hold dot extending note1; subsequent note3/rest positions preserved."
+    },
+    {
+      "number": 89,
+      "id": 25218,
+      "key": "B",
+      "answer": "2 4 5 3",
+      "reason": "Increment notes2,4,3,1 to3,5,4,2, then reverse to2,4,5,3."
+    },
+    {
+      "number": 90,
+      "id": 25220,
+      "key": "B",
+      "answer": "1 . 2 0 2 3 . 0",
+      "reason": "Note1 and3 held two each, two separate note2s each one, two zero rests; eight beats."
+    },
+    {
+      "number": 91,
+      "id": 25222,
+      "key": "C",
+      "answer": "1 3 . 2",
+      "reason": "Reverse re-mi-do=2 3 1 to1 3 2, append one hold to middle3."
+    },
+    {
+      "number": 92,
+      "id": 25224,
+      "key": "C",
+      "answer": "0 3 1 0",
+      "reason": "Reverse 0 2 4 0 to0 4 2 0 then decrement nonzero to0 3 1 0."
+    },
+    {
+      "number": 93,
+      "id": 25226,
+      "key": "D",
+      "answer": "1 3 2 .",
+      "reason": "Four cells, three starts1,3,2, final sustained note2, meets all conditions."
+    },
+    {
+      "number": 94,
+      "id": 25228,
+      "key": "B",
+      "answer": "1 0 5 3",
+      "reason": "Lowest sounding note1 starts, highest5 immediately follows rest0, ending3 as required."
+    },
+    {
+      "number": 95,
+      "id": 25230,
+      "key": "D",
+      "answer": "4 ketukan bersuara bersama dan 3 awal bersama",
+      "reason": "Sound sets {1,2,3,5,6},{1,3,4,5,6} intersect1,3,5,6. Onset sets both1,3,5."
+    },
+    {
+      "number": 96,
+      "id": 25232,
+      "key": "B",
+      "answer": "5",
+      "reason": "A attacks1,3,5 and B attacks2,5 in six beats, intersection only5."
+    },
+    {
+      "number": 97,
+      "id": 25234,
+      "key": "A",
+      "answer": "durasi total dan jumlah awal bunyi sama, tetapi nada yang ditahan berbeda",
+      "reason": "Both four cells two starts one rest; first holds1, second holds3."
+    },
+    {
+      "number": 98,
+      "id": 25236,
+      "key": "C",
+      "answer": "3 . 0 1",
+      "reason": "First3 extended through beat2, zero immediately before final1 at4; no new3 onset."
+    },
+    {
+      "number": 99,
+      "id": 25238,
+      "key": "B",
+      "answer": "[0 2 3 . 5]",
+      "reason": "Initial rest then2, middle3 followed by one hold, last5; five cells and3 onsets."
+    },
+    {
+      "number": 100,
+      "id": 25240,
+      "key": "D",
+      "answer": "4 . 2 3 1 .",
+      "reason": "Highest4 and lowest1 are each followed by hold, middle2,3 ascending each1 beat, duration6."
+    }
+  ]
+}

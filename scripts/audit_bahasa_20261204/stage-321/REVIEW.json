@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "ba8ca7b4e9d0f11c3a9c4c49431a8c52be57c07ca77cd1024676cbdb4f580d2e",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "questions_retained": 0,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "80720635deff7576bfe1d2f7ea0de77bd1a94cbe0e64072fb3bc67901e954c34",
+  "findings": "Read all 100 original and final items. The original repeatedly used artificial record-versus-assumption passages and weak distractors; original explanations #80/84/92/93/96 misreferenced shuffled option order. Reauthor 25 coherent shared informational texts and 100 questions in source positions. Questions 61–100 combine evidence, constraints, synthesis, evaluation of claims, comparisons and careful limitations. All shared passages within this topic intentional, not duplicate prompts. Fictional schedules and class model data; #13 paper ticket codes with no actual personal information, #16 classroom objects with supervision, #21 ordinary light and shadow, #22 passive historical seed observation, #25 basic non-dual-use plant ecology. No dangerous or operational guidance. No alias scopes.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      51,
+      52,
+      91,
+      92
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      77,
+      95
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "117f8d245d578d8c3d502b1bad9757351388f1d99714af7e3aec1a297ed41e56",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "aff637260aaa5c27dca2de4618d83e18cae431fca36ae3831147f978273b73f6",
+    "media_native_sha256": "babc95b57de2709ae152fb9a7c69c6ca92e3cd93244c97d6d8893d079446a4eb",
+    "media_design_sha256": "1a9604bd8531fea1683de2ff316925fc920680a15f5cea802f720efecd9ce653",
+    "visual_review": "Two new diagrams and one original graphic (four references) visually read, source/native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/bahasa-indonesia.md",
+    "source": "Local curriculum semester1 topic1 and original packet README with Fase B Bahasa Indonesia guide (no RESEARCH.md in original packet).",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/33598/1/4.%20Panduan%20Mata%20Pelajaran%20Bahasa%20Indonesia_16_09_2025_Revisi%203.pdf"
+    ],
+    "guide_read": "Original packet reference and local curriculum read; audit aligned to existing Fase B reading domain, not claiming latest legal structure or new source verification. All reading questions answerable from passages; fictional notices and ordinary stable concepts."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct comprehension,30 connections and main idea,40 synthesis, evaluation, inference and multi-constraint interpretation",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, No shared source rows.",
+    "Editorial tier and reasoning checks; no empirical Olympiad calibration."
+  ]
+}

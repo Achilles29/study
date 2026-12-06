@@ -1,0 +1,164 @@
+{
+  "status": "semantic_review_passed",
+  "audio_manifest_sha256": "bec026556a7761b46baca677f0f9a1b5ae282a246949d6684b618dc7635e0537",
+  "transcript_sha256": "b4aabe8bd4ecc86b18b3ed1faee358fc713050c8d5e594d3b12ae9a8a7311368",
+  "clips": 17,
+  "reviewed_all_transcripts": true,
+  "human_listening_claim": false,
+  "refined_numbers": [
+    1,
+    7,
+    31,
+    33,
+    36,
+    40,
+    48,
+    55
+  ],
+  "refined_again": [],
+  "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+  "voice_license": {
+    "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+    "trainer_url": "https://brycebeattie.com/files/tts/",
+    "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+    "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Lessac model considered but rejected due to restrictive underlying dataset terms; none of its clips published."
+  },
+  "checks": [
+    {
+      "number": 1,
+      "sha256": "845af21eb5ffab907062cc9707af972624f5f81264a9dbac349c8ec94ff47722",
+      "transcript": "Lucy has a cat. The cat is white.",
+      "answer": "Kucing",
+      "note": "Final Lucy has cat; cat is white.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 3,
+      "sha256": "15f76077e644350450c152aa77e09e849d9959e7c65e413db34ece4adf56c1bd",
+      "transcript": "We read here every afternoon.",
+      "answer": "Membaca",
+      "note": "Read here every afternoon.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 5,
+      "sha256": "d2a91ba3cacae1f225d1078dcac11d950f5540bc01e3362f135108282fc0b767",
+      "transcript": "a little bird is in the tree.",
+      "answer": "Di pohon",
+      "note": "A little bird is in tree.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 7,
+      "sha256": "6b297b99bd2bbab2eba4584f027fa1de7ea77949fc9d214570e61b8a71d31ee2",
+      "transcript": "Sam has two books.",
+      "answer": "Dua buku",
+      "note": "Final Sam has two books.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 9,
+      "sha256": "7de25f609a106aaaf064d4a6f719dab95bacf41423e36f14e1993e69e2eaf948",
+      "transcript": "Father makes soup for lunch.",
+      "answer": "Sup",
+      "note": "Father makes soup for lunch.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 10,
+      "sha256": "4cb36f1a821c74c2f351b47f88cb1d849da546549365059d1e25812f078dcb29",
+      "transcript": "I see a small dog.",
+      "answer": "Kecil",
+      "note": "A small dog.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 13,
+      "sha256": "737bc75965202df0332c61924634cf0bfc84d219c765cd02d50e7c9b6157d531",
+      "transcript": "The ball is under the chair.",
+      "answer": "Di bawah kursi",
+      "note": "Ball under chair.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 19,
+      "sha256": "acdd166922163003fbe8ac062ccaa33125950359c7fd63629ad19ad03fd14be2",
+      "transcript": "The rabbit runs. The turtle walks.",
+      "answer": "Kura-kura",
+      "note": "Rabbit runs; turtle walks.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 24,
+      "sha256": "eaa5b7f1cfb7d489c3b2d7c28d53ee9e1ca1240520e97779b1ce7c7ee837348e",
+      "transcript": "Help me, please.",
+      "answer": "Meminta bantuan",
+      "note": "Help me please, requesting help.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 31,
+      "sha256": "284c3bdc8d3478402783029a88ce8d5a0eb7a22f1b9bdd98f68da58eb99113b9",
+      "transcript": "Tom has a book. He puts it in his bag.",
+      "answer": "Buku Tom",
+      "note": "Final Tom has a book; puts it in bag.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 33,
+      "sha256": "1c437d6bad7446b4092fcb0a6995402d656bb48e748c3d1637385fcb611493e9",
+      "transcript": "It rains, so Rose opens her umbrella.",
+      "answer": "Karena hujan.",
+      "note": "Final rain, so Rose opens umbrella.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 36,
+      "sha256": "efb92361b0244fdec3db8bc07bbed92f3e5a592e206b79de5f66c1da6cde99e7",
+      "transcript": "Mary has a red ball. Grace has a blue ball. Mary gives her ball to Grace.",
+      "answer": "Bola merah",
+      "note": "Final Mary red ball, Grace blue ball, Mary gives her ball to Grace.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 40,
+      "sha256": "3b635398ab1baf81f6cdcff55855231f24672b0a87c8c8b6a7e066525111d76c",
+      "transcript": "Jack is looking for his blue pencil. He finds it beside his bag.",
+      "answer": "Di samping tas",
+      "note": "Final Jack finds blue pencil beside bag.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 48,
+      "sha256": "64890860379f0c61fce25a3bdcb447e18e2abe856e18b9a077728b1407e06356",
+      "transcript": "The boy takes off his shoes, then he puts his shoes next to his school bag.",
+      "answer": "Melepas sepatu, lalu meletakkannya di samping tas.",
+      "note": "Final shoes taken off, then placed next to school bag.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 55,
+      "sha256": "94497eeddef34040d39c37de30b7971c28ad3aa3cf0ed81c0c101bedf74a1e03",
+      "transcript": "David sees that the soil is dry, so he gives the plant some water.",
+      "answer": "Tanahnya kering.",
+      "note": "Final David sees dry soil then gives plant water.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 60,
+      "sha256": "edc2f9afeac36d66c0afa268ac18d02f0f0384b0de4204876a641a04932257ea",
+      "transcript": "We will play tomorrow.",
+      "answer": "Ada rencana bermain besok, bukan bukti sudah bermain.",
+      "note": "Will play tomorrow, future.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 88,
+      "sha256": "1e02f2984b5acbf3a3e02fb8a79091020b802fab8e1092927279d9c1b282ff5a",
+      "transcript": "Rafi helps a child. Later, the same child helps Rafi.",
+      "answer": "Dua tokoh saling membantu pada waktu berbeda; nama anak selain Rafi belum disebut.",
+      "note": "Rafi helps child; same child later helps Rafi.",
+      "semantic_key_supported": true
+    }
+  ]
+}

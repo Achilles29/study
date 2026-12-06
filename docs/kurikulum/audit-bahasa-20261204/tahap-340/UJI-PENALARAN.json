@@ -1,0 +1,230 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 10,
+  "plan_sha256": "c92419e31eda4ebd8b44329f28730d98a3729a0f9452ddf2fce531ffecc532cf",
+  "scope": "30 individually reasoned keys, bounded sensory representation and evidence models. No clinical diagnosis or risky exposure. Prior70 unchanged.",
+  "records": [
+    {
+      "number": 22,
+      "id": 70340,
+      "answer": "Menerima cahaya dan mengubahnya menjadi sinyal saraf.",
+      "key": "A",
+      "reason": "Retinal photoreceptors convert received light into signals; NEI confirms."
+    },
+    {
+      "number": 23,
+      "id": 70342,
+      "answer": "Gendang telinga bergetar.",
+      "key": "D",
+      "reason": "Eardrum vibrates in response to sound, per NIDCD."
+    },
+    {
+      "number": 24,
+      "id": 70344,
+      "answer": "Otak.",
+      "key": "A",
+      "reason": "Brain processes the signals carried from retina through optic nerve."
+    },
+    {
+      "number": 25,
+      "id": 70346,
+      "answer": "Umami.",
+      "key": "B",
+      "reason": "Umami is the conventional savory basic taste; texture, temperature and pungency are separate sensations."
+    },
+    {
+      "number": 26,
+      "id": 70348,
+      "answer": "Kulit telapak tangan.",
+      "key": "D",
+      "reason": "Cutaneous receptors detect pressure from contact with fabric."
+    },
+    {
+      "number": 27,
+      "id": 70350,
+      "answer": "Membantu menyebarkan air mata pada permukaan mata.",
+      "key": "D",
+      "reason": "Blinking spreads the tear film, per NEI."
+    },
+    {
+      "number": 28,
+      "id": 70352,
+      "answer": "Meminta bantuan pendamping untuk berpindah ke tempat yang lebih nyaman.",
+      "key": "B",
+      "reason": "Move away from uncomfortable loud source with adult support; NIDCD guidance."
+    },
+    {
+      "number": 29,
+      "id": 70354,
+      "answer": "Mencuci tangan dengan sabun dan air mengalir.",
+      "key": "D",
+      "reason": "Soap and running water after toilet and before eating matches school sanitation guidance."
+    },
+    {
+      "number": 30,
+      "id": 70356,
+      "answer": "Kartu gambar buah untuk mengenali bentuk dan warna.",
+      "key": "A",
+      "reason": "Only provided pictures can be safely observed without opening or sampling unknown material."
+    },
+    {
+      "number": 52,
+      "id": 70358,
+      "answer": "Arah cahaya: dari luar masuk melalui kornea dan lensa menuju retina.",
+      "key": "D",
+      "reason": "Light is incoming through cornea and lens to retina; reverse path is not the start of seeing."
+    },
+    {
+      "number": 53,
+      "id": 70360,
+      "answer": "Saraf pendengaran.",
+      "key": "D",
+      "reason": "Auditory nerve conveys signals from inner ear to brain."
+    },
+    {
+      "number": 54,
+      "id": 70362,
+      "answer": "Daun terlihat bergerak; bunyinya tidak tersedia pada film.",
+      "key": "C",
+      "reason": "Silent film shows motion, cannot establish actual sound or absence of sound."
+    },
+    {
+      "number": 55,
+      "id": 70364,
+      "answer": "Belum; kedua makanan mempunyai rasa dasar yang sama.",
+      "key": "D",
+      "reason": "Both stated tastes are sweet, so the aroma identity remains undetermined."
+    },
+    {
+      "number": 56,
+      "id": 70366,
+      "answer": "Ia mencuci tangan pada dua kesempatan yang perlu dibedakan.",
+      "key": "D",
+      "reason": "Two explicitly separate washing events after play and after toilet.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 57,
+      "id": 70368,
+      "answer": "Ada atau tidaknya musik latar.",
+      "key": "B",
+      "reason": "Same sound and distance, background differs alone by stipulation."
+    },
+    {
+      "number": 58,
+      "id": 70370,
+      "answer": "Menambahkan dua simbol atau kata yang berbeda sesuai masing-masing pesan.",
+      "key": "B",
+      "reason": "Distinct noncolor symbols or words add an independent cue."
+    },
+    {
+      "number": 59,
+      "id": 70372,
+      "answer": "Tidak ada hasil pengukuran bunyi pada ilustrasi.",
+      "key": "C",
+      "reason": "Visual posture is not measured sound intensity."
+    },
+    {
+      "number": 60,
+      "id": 70374,
+      "answer": "Gambar tidak membuktikan seluruh bahan kedua makanan sama atau cocok untuk semua orang.",
+      "key": "A",
+      "reason": "Identical fruit illustration doesn't establish identical content; provided ingredients differ."
+    },
+    {
+      "number": 89,
+      "id": 70376,
+      "answer": "P dengan R, dan Q dengan S.",
+      "key": "C",
+      "reason": "Hold clarity constant in each pair while changing only size: P/R and Q/S.",
+      "bounded_model": "[('P', 'R'), ('Q', 'S')]"
+    },
+    {
+      "number": 90,
+      "id": 70378,
+      "answer": "B, karena penerima rangsang dan saraf kedua jalur berbeda, tetapi sinyal menuju otak.",
+      "key": "B",
+      "reason": "Two distinct sensory organs and nerves converge in brain; only B correct."
+    },
+    {
+      "number": 91,
+      "id": 70380,
+      "answer": "Pengeras suara atau penerima bunyi.",
+      "key": "B",
+      "reason": "Success of picture path excludes faults there; remaining possible sound-specific components are speaker and receiver.",
+      "bounded_model": "['B', 'S']"
+    },
+    {
+      "number": 92,
+      "id": 70382,
+      "answer": "Dua kartu; pola warna.",
+      "key": "C",
+      "reason": "Fixed shape and texture leaves two specified patterns.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 93,
+      "id": 70384,
+      "answer": "B mempunyai bagian pengenalan lebih besar: 4/5 dibanding 3/4.",
+      "key": "B",
+      "reason": "9/12=3/4, 8/10=4/5; latter larger.",
+      "bounded_model": "(Fraction(3, 4), Fraction(4, 5), True)"
+    },
+    {
+      "number": 94,
+      "id": 70386,
+      "answer": "P untuk hasil akhir, Q untuk pertambahan.",
+      "key": "C",
+      "reason": "Final 9,7,8 and gains 3,4,3, so P and Q respectively.",
+      "bounded_model": "(0, 1)"
+    },
+    {
+      "number": 95,
+      "id": 70388,
+      "answer": "Empat kesempatan berbeda tercatat pada empat entri.",
+      "key": "D",
+      "reason": "Four entries minus one duplicate, plus one omitted occasion gives four unique entries.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 96,
+      "id": 70390,
+      "answer": "Waktu pemberian penjelasan arti tanda, sementara ukuran tanda menjadi perbedaan yang diuji.",
+      "key": "B",
+      "reason": "Prior instruction timing differs and may affect outcome; keep it same while varying size."
+    },
+    {
+      "number": 97,
+      "id": 70392,
+      "answer": "Ketiga bentuk P, Q, dan R.",
+      "key": "B",
+      "reason": "A needs both P and R for three contents; B needs both Q and R; union all three.",
+      "bounded_model": "[('P', 'Q', 'R')]"
+    },
+    {
+      "number": 98,
+      "id": 70394,
+      "answer": "5 dan 13.",
+      "key": "A",
+      "reason": "Only picture=20−3−8−4=5; all picture=13.",
+      "bounded_model": "(5, 13)"
+    },
+    {
+      "number": 99,
+      "id": 70396,
+      "answer": "Tiga simbol.",
+      "key": "C",
+      "reason": "Exactly two of three binary attributes flipped gives three possibilities.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 100,
+      "id": 70398,
+      "answer": "Belum didukung; satu pengamatan konflik tanda tidak memastikan pilihan pada semua keadaan, apalagi semua peserta.",
+      "key": "C",
+      "reason": "One conflict trial establishes one choice only; neither solo trial establishes general preference."
+    }
+  ]
+}

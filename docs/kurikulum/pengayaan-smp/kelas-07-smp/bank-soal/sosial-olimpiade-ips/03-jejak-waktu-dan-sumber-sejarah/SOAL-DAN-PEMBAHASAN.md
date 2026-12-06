@@ -1,681 +1,683 @@
-# Jejak waktu dan sumber sejarah — kelas 7 SMP
+# Jejak waktu dan sumber sejarah — naskah sinkron
 
-## 1. Mudah
+60 dari 100 baris materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Nenek menceritakan bahwa halaman rumahnya dahulu menjadi tempat menjemur padi. Kini halaman itu menjadi taman. Informasi perubahan yang disebut ialah ....
+## 1. Mudah — ID 46842
 
-A. fungsi halaman berubah dari tempat menjemur padi menjadi taman
-B. semua rumah pada masa lalu mempunyai taman yang sama
-C. halaman pasti berpindah ke desa lain
-D. kegiatan menjemur padi tidak pernah ada di tempat lain
+Nenek dulu menggunakan halaman rumah untuk menjemur padi. Kini halaman itu ditumbuhi bunga dan menjadi taman. Perubahan apa yang diceritakan Nenek?
 
-**Kunci: A.** Cerita menyebut dua penggunaan tempat pada waktu berbeda. Tidak ada keterangan perpindahan lokasi atau keadaan seluruh rumah lain.
+- **A.** Penggunaan halaman
+- **B.** Lokasi rumah
+- **C.** Ukuran halaman
+- **D.** Nama pemilik rumah
 
-## 2. Mudah
+**Kunci: A.** Halaman yang sama digunakan untuk kegiatan berbeda pada masa lalu dan sekarang. Cerita itu tidak menyebut perpindahan tempat, ukuran, ataupun kepemilikan.
 
-Dua foto memiliki tanggal pengambilan yang sudah diperiksa: 2016 dan 2022. Foto mana dibuat lebih dahulu?
+## 2. Mudah — ID 46844
 
-A. keduanya pasti dibuat pada hari yang sama
-B. urutan ditentukan oleh ukuran kertas fotonya
-C. foto tahun 2016
-D. foto tahun 2022
+Di album sejarah sekolah ada dua foto dengan tanggal pengambilan yang telah diperiksa. Foto P diambil pada 2016 dan Q pada 2022. Keterangan urutannya yang benar adalah ... .
 
-**Kunci: C.** Tahun 2016 mendahului 2022. Tanggal pengambilan yang telah diperiksa memberi dasar urutan, sedangkan ukuran cetakan tidak menentukan kapan kejadian difoto.
+- **A.** P diambil 6 tahun setelah Q.
+- **B.** Q diambil 2 tahun sebelum P.
+- **C.** P diambil 6 tahun sebelum Q.
+- **D.** Q diambil pada tahun yang sama dengan P.
 
-## 3. Mudah
+**Kunci: C.** Tahun 2016 lebih awal daripada 2022 dengan selisih angka tahun 6.
 
-Papan pada balai berbunyi “atap diperbaiki tahun 2020”. Apa yang langsung disebut oleh tulisan itu?
+## 3. Mudah — ID 46846
 
-A. tahun semua bagian balai dibangun
-B. tahun perbaikan atap
-C. tahun pertama kampung dihuni
-D. tanggal kelahiran pembuat papan
+Papan pada balai berbunyi “Atap diperbaiki tahun 2020”. Tahun 2020 menunjukkan waktu ... .
 
-**Kunci: B.** Keterangan terbatas pada perbaikan atap. Umur kampung, pembangunan seluruh balai, dan identitas pembuat papan memerlukan informasi lain.
+- **A.** pembangunan pertama balai
+- **B.** perbaikan atap
+- **C.** pembukaan balai
+- **D.** pemasangan papan informasi
 
-## 4. Mudah
+**Kunci: B.** Tulisan menyebut waktu perbaikan atap secara khusus. Waktu pembangunan, pembukaan, dan pemasangan papan perlu keterangan tersendiri.
+
+## 4. Mudah — ID 46848
 
 Pada arsip rekaan, gambar halaman 2014 dan 2019 sama-sama memperlihatkan sumur di kiri balai. Informasi yang didukung ialah ....
 
 
-![Ilustrasi soal](gambar/004-1.png)
+![Ilustrasi soal](gambar/02-arsip-balai-soka.png)
 
 
 
-A. seluruh bentuk halaman tidak berubah sama sekali
-B. air sumur pasti selalu dapat diminum
-C. sumur tampak di tempat tersebut pada kedua gambar
-D. sumur pasti tidak pernah diperbaiki di antara kedua tahun
+- **A.** seluruh bentuk halaman tidak berubah sama sekali
+- **B.** air sumur pasti selalu dapat diminum
+- **C.** sumur tampak di tempat tersebut pada kedua gambar
+- **D.** sumur pasti tidak pernah diperbaiki di antara kedua tahun
 
 **Kunci: C.** Kedua gambar memberi bukti keberadaan sumur pada dua saat. Gambar itu tidak dengan sendirinya menunjukkan seluruh kejadian di antaranya atau mutu air.
 
-## 5. Mudah
+## 5. Mudah — ID 46850
 
 Untuk mengetahui pengalaman orang yang pernah bersekolah di bangunan lama, pertanyaan pembuka yang paling sesuai ialah ....
 
-A. Apakah Bapak setuju dengan seluruh kesimpulan kami sebelum bercerita?
-B. Bapak pasti tidak suka ruang lama itu, bukan?
-C. Bagaimana kegiatan belajar di bangunan itu ketika Bapak bersekolah di sana?
-D. Berarti semua murid dahulu mengalami hal yang persis sama, ya?
+- **A.** Apakah Bapak setuju dengan seluruh kesimpulan kami sebelum bercerita?
+- **B.** Bapak pasti tidak suka ruang lama itu, bukan?
+- **C.** Bagaimana kegiatan belajar di bangunan itu ketika Bapak bersekolah di sana?
+- **D.** Berarti semua murid dahulu mengalami hal yang persis sama, ya?
 
 **Kunci: C.** Pertanyaan terbuka memberi kesempatan narasumber menjelaskan pengalamannya. Pertanyaan yang sudah mengarahkan jawaban dapat menyempitkan cerita sebelum bukti diperoleh.
 
-## 6. Mudah
+## 6. Mudah — ID 46852
 
-Foto jalan kampung lama hendak dibandingkan dengan keadaan sekarang. Catatan yang membantu mengenali sumber foto ialah ....
+Foto jalan kampung lama hendak dibandingkan dengan keadaan sekarang. Keterangan mana yang paling penting ditulis di bawah foto lama agar pembaca tahu asalnya?
 
-A. asal foto, waktu pengambilan jika diketahui, dan tempat yang ditampilkan
-B. hanya harga bingkai yang dipakai saat ini
-C. jumlah salinan sebagai pengganti tanggal dan tempat
-D. nama orang yang paling menyukai foto itu tanpa asalnya
+- **A.** Asal foto, perkiraan tanggal atau tanggal yang diketahui, dan tempat yang ditampilkan
+- **B.** Ukuran cetakan, harga bingkai, dan jumlah salinan
+- **C.** Judul pameran, warna bingkai, dan jumlah pengunjung
+- **D.** Nama kelompok penyusun laporan dan tanggal cetak laporan saja
 
-**Kunci: A.** Asal, waktu, dan lokasi membantu menilai hubungan foto dengan pertanyaan sejarah. Hal yang belum diketahui dapat ditulis belum diketahui, bukan diisi tebakan.
+**Kunci: A.** Untuk menafsirkan sejarah tempat, pembaca perlu mengetahui sumber, waktu pengambilan dan lokasi yang ditampilkan. Keterangan yang belum diketahui harus ditandai, bukan ditebak.
 
-## 7. Mudah
+## 7. Mudah — ID 46854
 
 Pak Damar menyaksikan peresmian jembatan. Anak Pak Damar mengetahui peristiwa itu dari cerita ayahnya. Siapa yang disebut menyaksikan langsung?
 
-A. Pak Damar
-B. keduanya menyaksikan langsung karena masih satu keluarga
-C. tidak ada, karena peresmian terjadi dahulu
-D. anak Pak Damar
+- **A.** Pak Damar
+- **B.** keduanya menyaksikan langsung karena masih satu keluarga
+- **C.** tidak ada, karena peresmian terjadi dahulu
+- **D.** anak Pak Damar
 
 **Kunci: A.** Pak Damar hadir pada kejadian menurut cerita. Anaknya menerima kisah melalui orang lain. Hubungan langsung dengan kejadian berbeda dari hubungan keluarga dan tidak otomatis membuat setiap rincian ingatan pasti benar.
 
-## 8. Mudah
+## 8. Mudah — ID 46856
 
-Sebuah surat ditulis pada 2018, lalu dipindai pada 2024. Tahun 2024 pada catatan pemindaian menjelaskan ....
+Surat bertahun 2018 baru dipindai menjadi berkas gambar pada 2024. Catatan tahun 2024 berkaitan dengan ... .
 
-A. waktu bangunan yang disebut surat pertama dibangun
-B. waktu salinan digital dibuat
-C. waktu semua kejadian yang diceritakan surat berlangsung
-D. waktu surat asli pasti pertama ditulis
+- **A.** penulisan surat asli
+- **B.** pembuatan salinan digital
+- **C.** peristiwa yang dibahas surat
+- **D.** pengiriman surat asli
 
-**Kunci: B.** Pemindaian membuat salinan pada waktu tertentu. Tanggal salinan berbeda dari tanggal dokumen asli serta peristiwa di dalamnya.
+**Kunci: B.** Memindai surat berarti membuat salinan digital. Tanggal pemindaian tidak menentukan tanggal kejadian dalam surat atau tanggal surat asli ditulis.
 
-## 9. Mudah
+## 9. Mudah — ID 46858
 
-Pada masa lalu lapangan dipakai pasar mingguan. Kini pasar tetap ada pada hari Minggu, dan hari lain lapangan dipakai bermain. Apa yang tetap berlangsung menurut keterangan itu?
+Dahulu lapangan desa dipakai untuk pasar mingguan. Sekarang pasar tetap diadakan hari Minggu, sementara pada hari lain anak-anak dapat bermain di sana. Kegiatan apa yang masih berlangsung sejak masa dahulu?
 
-A. jumlah pedagang pasti tetap sama
-B. kegiatan pasar mingguan
-C. seluruh kegiatan pada setiap hari tidak berubah
-D. cara semua orang pergi ke pasar pasti sama
+- **A.** Bermain setiap hari di lapangan
+- **B.** Pasar mingguan
+- **C.** Pasar setiap hari
+- **D.** Pesta tahunan di lapangan
 
-**Kunci: B.** Keterangan menyebut pasar masih berlangsung setiap Minggu. Jumlah pedagang dan cara bepergian tidak diberikan; penggunaan pada hari lain justru dijelaskan berbeda.
+**Kunci: B.** Pasar tetap diadakan setiap minggu. Pemakaian lapangan pada hari lain untuk bermain merupakan bagian penggunaan sekarang.
 
-## 10. Mudah
+## 10. Mudah — ID 46860
 
-Kartu museum sekolah bertuliskan “replika kendi lama, dibuat 2025”. Benda yang ditampilkan ialah ....
+Label museum sekolah menyebut “Replika kendi lama, dibuat 2025”. Apa arti label itu?
 
-A. benda tanpa hubungan apa pun dengan bentuk masa lalu
-B. kendi asli yang pasti dipakai pada 1925
-C. bukti bahwa semua kendi lama dibuat pada 2025
-D. tiruan yang dibuat pada 2025 berdasarkan bentuk kendi lama
+- **A.** Kendi asli dibuat pada 2025 dan replika berasal dari masa sebelumnya.
+- **B.** Kendi asli ditemukan pada 2025.
+- **C.** Kendi tersebut dipakai oleh warga pada tahun yang tercatat di arsip lama.
+- **D.** Kendi tersebut dibuat pada 2025 sebagai tiruan benda lama.
 
-**Kunci: D.** Replika adalah tiruan. Ia dapat membantu mengenali bentuk, tetapi usia tiruan tidak sama dengan usia benda yang ditirunya.
+**Kunci: D.** Replika ialah tiruan. Tahun 2025 adalah waktu membuat tiruan, bukan bukti umur atau riwayat pemakaian kendi asli.
 
-## 11. Mudah
+## 11. Mudah — ID 46862
 
 Ilustrasi arsip rekaan memperlihatkan papan nama balai berubah menjadi perpustakaan, sementara bentuk bangunannya masih dikenali. Perubahan yang tampak berkaitan dengan ....
 
 
-![Ilustrasi soal](gambar/011-1.png)
+![Ilustrasi soal](gambar/02-arsip-balai-soka.png)
 
 
 
-A. penggunaan atau fungsi bangunan
-B. bukti seluruh bangunan harus baru dibuat
-C. kepastian semua penduduk berganti pekerjaan
-D. kepastian bahwa bangunan berpindah desa
+- **A.** penggunaan atau fungsi bangunan
+- **B.** bukti seluruh bangunan harus baru dibuat
+- **C.** kepastian semua penduduk berganti pekerjaan
+- **D.** kepastian bahwa bangunan berpindah desa
 
 **Kunci: A.** Papan penggunaan dapat memberi petunjuk fungsi. Perubahan fungsi tidak sendiri membuktikan perpindahan tempat, pembangunan ulang seluruh bangunan, atau perubahan pekerjaan semua orang.
 
-## 12. Mudah
+## 12. Mudah — ID 46864
 
 Satu foto hitam putih dan satu foto berwarna belum memiliki tanggal. Mengapa warna saja belum cukup menentukan mana lebih tua?
 
-A. warna gambar selalu berubah sesuai umur orang yang melihatnya
-B. foto masa kini pun dapat dibuat hitam putih, sehingga perlu petunjuk waktu lain
-C. semua foto hitam putih pasti diambil pada tahun yang sama
-D. foto berwarna tidak pernah dapat menjadi sumber sejarah
+- **A.** warna gambar selalu berubah sesuai umur orang yang melihatnya
+- **B.** foto masa kini pun dapat dibuat hitam putih, sehingga perlu petunjuk waktu lain
+- **C.** semua foto hitam putih pasti diambil pada tahun yang sama
+- **D.** foto berwarna tidak pernah dapat menjadi sumber sejarah
 
 **Kunci: B.** Cara pembuatan atau penyuntingan dapat memengaruhi warna. Penentuan waktu perlu keterangan lain yang dapat diperiksa, bukan warna saja.
 
-## 13. Mudah
+## 13. Mudah — ID 46866
 
-Tiga kegiatan tercatat berurutan: menyiapkan tempat, membuka pameran, lalu membereskan. Kegiatan yang berlangsung sesudah pameran dibuka ialah ....
+Petugas mencatat tiga tahapan pameran: menata tempat, membuka pameran, kemudian membereskan tempat. Apa yang harus ditempatkan paling akhir pada garis waktu?
 
-A. belum ada urutan yang dapat diketahui sama sekali
-B. membereskan tempat
-C. menyiapkan tempat yang menurut urutan sudah dilakukan
-D. semua kegiatan berlangsung sebelum pembukaan
+- **A.** Menata tempat
+- **B.** Membereskan tempat
+- **C.** Membuka pameran
+- **D.** Menata tempat dan membuka pameran bersamaan
 
-**Kunci: B.** Keterangan sudah memberikan urutan. Membereskan berada setelah membuka, sedangkan menyiapkan berada sebelumnya.
+**Kunci: B.** Urutan catatan menunjukkan penataan berlangsung sebelum pembukaan, sedangkan beres-beres merupakan tahap akhir.
 
-## 14. Mudah
+## 14. Mudah — ID 46868
 
-Catatan pengamatan berbunyi “di foto terlihat dua jendela”. Kalimat itu berbeda dari “rumahnya pasti nyaman” karena ....
+Di foto rumah lama terlihat dua jendela. Mila menulis “Rumah itu pasti nyaman.” Bagian mana dalam pembacaan foto yang sudah didukung secara langsung oleh gambar?
 
-A. foto tidak dapat memperlihatkan benda apa pun
-B. penilaian nyaman dapat dihitung hanya dari jumlah huruf pada alamat
-C. dua jendela selalu membuktikan kenyamanan semua penghuni
-D. yang pertama menyebut ciri tampak, yang kedua memerlukan penilaian atau informasi tambahan
+- **A.** Rumah itu terasa sejuk sepanjang hari.
+- **B.** Penghuninya menyukai rumah tersebut.
+- **C.** Seluruh ruangan mendapat cahaya cukup.
+- **D.** Ada dua jendela yang terlihat.
 
-**Kunci: D.** Ciri terlihat dapat dicatat langsung sesuai cakupan gambar. Kenyamanan memerlukan keadaan serta pengalaman penghuni, tidak otomatis ditentukan dua jendela.
+**Kunci: D.** Dua jendela merupakan ciri yang tampak dalam foto. Kenyamanan, cahaya seluruh ruangan, dan pendapat penghuni memerlukan bukti tambahan.
 
-## 15. Mudah
+## 15. Mudah — ID 46870
 
 Kelas menemukan benda lama di lemari sekolah. Sebelum menyebut tahun pembuatannya, mereka sebaiknya ....
 
-A. menyamakan tahun ditemukan dengan tahun dibuat
-B. memeriksa keterangan asal serta bukti yang berkaitan dengan benda itu bersama guru
-C. memilih tahun yang paling menarik untuk cerita kelas
-D. menentukan usia hanya dari banyak debu
+- **A.** menyamakan tahun ditemukan dengan tahun dibuat
+- **B.** memeriksa keterangan asal serta bukti yang berkaitan dengan benda itu bersama guru
+- **C.** memilih tahun yang paling menarik untuk cerita kelas
+- **D.** menentukan usia hanya dari banyak debu
 
 **Kunci: B.** Menemukan benda memberi tanggal penemuan, bukan otomatis tanggal pembuatannya. Informasi asal, tulisan, atau catatan terkait dapat membantu penyelidikan.
 
-## 16. Mudah
+## 16. Mudah — ID 46872
 
-Saat wawancara, Bu Rini berkata “Saya belum ingat tahunnya.” Catatan yang sesuai ialah ....
+Bu Rini ingat pernah membaca buku di balai lama, tetapi tidak ingat tahunnya. Bagaimana menuliskan cerita itu?
 
-A. pilih satu tahun dan tulis seolah Bu Rini mengatakannya
-B. hapus seluruh cerita meskipun bagian lain dijelaskan
-C. anggap kejadian itu terbukti tidak pernah terjadi
-D. tahun belum diingat narasumber
+- **A.** Bu Rini mulai membaca di balai tepat tahun ini.
+- **B.** Bu Rini tidak pernah membaca di balai.
+- **C.** Cerita Bu Rini hanya berisi tahun kejadian.
+- **D.** Bu Rini pernah membaca di balai lama; tahun belum diingatnya.
 
-**Kunci: D.** Ketidakpastian perlu dipertahankan. Bagian cerita lain masih dapat dipelajari dan dicocokkan dengan sumber tambahan, tanpa menciptakan tanggal yang tidak disampaikan.
+**Kunci: D.** Catat pengalaman yang disampaikan beserta batas ingatannya. Tahun kejadian dapat ditelusuri melalui sumber lain dan tidak boleh ditambahkan dengan tebakan.
 
-## 17. Mudah
+## 17. Mudah — ID 46874
 
 Nama Jalan Kenanga dahulu Jalan Kebun. Denah yang telah diperiksa menunjukkan ruasnya sama. Perubahan yang dipastikan ialah ....
 
-A. semua rumah di ruas itu dibangun ulang
-B. jalan sekarang pasti dua kali lebih panjang
-C. nama ruas jalan
-D. seluruh ruas berpindah ke tempat lain
+- **A.** semua rumah di ruas itu dibangun ulang
+- **B.** jalan sekarang pasti dua kali lebih panjang
+- **C.** nama ruas jalan
+- **D.** seluruh ruas berpindah ke tempat lain
 
 **Kunci: C.** Data menyatakan ruas sama tetapi namanya berbeda. Perubahan nama tidak otomatis menunjukkan perpindahan atau perubahan ukuran serta seluruh bangunan.
 
-## 18. Mudah
+## 18. Mudah — ID 46876
 
-Dua cerita tentang asal nama kampung berbeda. Langkah yang membantu mempelajarinya ialah ....
+Dua warga menuturkan asal nama kampung dengan versi berbeda. Apa langkah penyelidikan yang baik?
 
-A. memilih cerita yang paling panjang sebagai satu-satunya kebenaran
-B. menyatakan kedua pencerita pasti sengaja berbohong
-C. menggabungkan semua rincian menjadi kejadian pasti tanpa mengecek
-D. mencatat siapa yang menceritakan dan mencari sumber lain yang relevan
+- **A.** Pilih cerita yang lebih panjang sebagai hasil akhir.
+- **B.** Pilih versi orang yang bercerita terlebih dahulu.
+- **C.** Satukan kedua cerita menjadi satu kisah pasti.
+- **D.** Catat kedua versi dan asal ceritanya, lalu cari bukti yang berkaitan.
 
-**Kunci: D.** Perbedaan cerita dapat ditelusuri melalui asal dan bukti. Banyak kata atau perbedaan ingatan tidak cukup untuk menetapkan satu cerita pasti benar atau menilai niat penceritanya.
+**Kunci: D.** Versi dapat berbeda karena sumber, ingatan, dan sudut pandang. Pencatatan asal serta pembandingan bukti membantu memahami perbedaan tanpa langsung menuduh narasumber.
 
-## 19. Mudah
+## 19. Mudah — ID 46878
 
 Dokumen menulis “perpustakaan mulai dibuka bulan Juli 2021”. Hal yang belum diberikan oleh kalimat itu ialah ....
 
-A. tanggal harinya dalam bulan Juli
-B. bulan pembukaan
-C. kegiatan yang mulai dibuka
-D. tahun pembukaan
+- **A.** tanggal harinya dalam bulan Juli
+- **B.** bulan pembukaan
+- **C.** kegiatan yang mulai dibuka
+- **D.** tahun pembukaan
 
 **Kunci: A.** Bulan, tahun, dan kegiatan disebut jelas. Angka tanggal belum disebut, sehingga tidak boleh ditambahkan tanpa sumber.
 
-## 20. Mudah
+## 20. Mudah — ID 46880
 
-Ketika meminjam album keluarga untuk tugas, cara menjaga sumber tersebut ialah ....
+Kelas meminjam satu album lama dari keluarga seorang murid untuk pameran. Bagaimana cara merawat sumber itu?
 
-A. menulisi foto asli agar catatan kelas mudah terlihat
-B. membagikan semua foto beserta alamat keluarga tanpa memeriksa izin
-C. melepas seluruh halaman tanpa bertanya kepada pemilik
-D. meminta izin, menggunakan dengan hati-hati, dan mengembalikannya sesuai kesepakatan
+- **A.** Tempelkan keterangan pameran langsung pada foto asli.
+- **B.** Ganti urutan album menurut desain pameran tanpa meminta izin.
+- **C.** Simpan album di kelas sampai tugas tahun depan tanpa kesepakatan baru.
+- **D.** Gunakan dengan hati-hati sesuai izin pemilik dan kembalikan sesuai kesepakatan.
 
-**Kunci: D.** Album dapat bernilai bagi pemilik serta sebagai sumber. Penyalinan atau pembagian juga perlu sesuai izin dan arahan orang dewasa, bukan mengubah atau menyebarkan isinya sembarang.
+**Kunci: D.** Album merupakan barang milik keluarga sekaligus sumber cerita. Penggunaan dan penyalinan memerlukan izin serta pendampingan guru. Jangan mengubah atau membagikan isi pribadi tanpa izin.
 
-## 21. Mudah
+## 21. Mudah — ID 46882
 
 Foto hanya memperlihatkan sisi depan pasar. Apa yang belum dapat disimpulkan dari foto itu saja?
 
-A. letak pintu depan yang terlihat dalam bingkai
-B. tulisan yang terbaca pada papan depan
-C. keadaan seluruh bagian belakang pasar
-D. benda yang tampak jelas di depan pasar pada saat foto
+- **A.** letak pintu depan yang terlihat dalam bingkai
+- **B.** tulisan yang terbaca pada papan depan
+- **C.** keadaan seluruh bagian belakang pasar
+- **D.** benda yang tampak jelas di depan pasar pada saat foto
 
 **Kunci: C.** Sudut pandang membatasi bagian yang ditampilkan. Bagian yang tidak direkam perlu sumber lain sebelum dibuat kesimpulan.
 
-## 22. Mudah
+## 22. Mudah — ID 46884
 
-Buku cerita memuat legenda telaga yang diwariskan warga. Cara memperlakukannya dalam tugas sejarah ialah ....
+Warga menuturkan legenda tentang asal sebuah telaga. Bagaimana menempatkan legenda itu dalam pameran sejarah?
 
-A. menganggap semua isi legenda otomatis merupakan tanggal peristiwa yang sudah terverifikasi
-B. mengubah tokoh legenda menjadi narasumber wawancara yang pasti masih hidup
-C. menghapusnya karena cerita tidak dapat memberi informasi tentang masyarakat
-D. mencatatnya sebagai cerita yang hidup di masyarakat dan membedakan rincian yang masih memerlukan bukti peristiwa
+- **A.** Sebagai daftar tanggal peristiwa yang seluruhnya telah dipastikan.
+- **B.** Sebagai catatan resmi ukuran dan kedalaman telaga.
+- **C.** Sebagai bukti bahwa setiap tokoh dalam legenda pernah diwawancarai.
+- **D.** Sebagai cerita yang hidup di masyarakat; bagian yang diklaim sebagai peristiwa nyata masih perlu bukti.
 
-**Kunci: D.** Cerita dapat memberi informasi tentang penuturan dan nilai masyarakat. Memahami nilainya tidak sama dengan menyatakan setiap rincian sebagai kejadian bertanggal yang telah dibuktikan.
+**Kunci: D.** Legenda dapat memperlihatkan cara masyarakat menuturkan asal-usul dan nilai. Hal itu tidak otomatis membuktikan tanggal atau rincian peristiwa historis.
 
-## 23. Mudah
+## 23. Mudah — ID 46886
 
 Perbaikan jembatan tercatat Maret, dan jembatan dibuka kembali Mei pada tahun yang sama. Urutan yang sesuai ialah ....
 
-A. kedua kegiatan pasti pada tanggal hari sama
-B. perbaikan pada Maret lebih dahulu daripada pembukaan kembali Mei
-C. pembukaan Mei lebih dahulu daripada perbaikan Maret
-D. urutan ditentukan dari banyak foto tiap kegiatan
+- **A.** kedua kegiatan pasti pada tanggal hari sama
+- **B.** perbaikan pada Maret lebih dahulu daripada pembukaan kembali Mei
+- **C.** pembukaan Mei lebih dahulu daripada perbaikan Maret
+- **D.** urutan ditentukan dari banyak foto tiap kegiatan
 
 **Kunci: B.** Urutan bulan memberi hubungan waktu dalam tahun yang sama. Banyaknya foto tidak mengubah letak Maret sebelum Mei.
 
-## 24. Mudah
+## 24. Mudah — ID 46888
 
 Salinan buku lama kehilangan satu halaman. Dalam laporan, kelas perlu ....
 
-A. menyatakan peristiwa pada halaman hilang pasti tidak ada
-B. menganggap seluruh halaman lain otomatis tidak berguna
-C. menandai bagian yang hilang dan tidak mengaku telah membaca isinya
-D. mengisi halaman itu dengan tebakan lalu menulisnya sebagai kutipan
+- **A.** menyatakan peristiwa pada halaman hilang pasti tidak ada
+- **B.** menganggap seluruh halaman lain otomatis tidak berguna
+- **C.** menandai bagian yang hilang dan tidak mengaku telah membaca isinya
+- **D.** mengisi halaman itu dengan tebakan lalu menulisnya sebagai kutipan
 
 **Kunci: C.** Keterbatasan sumber perlu ditulis. Halaman yang masih ada tetap dapat diperiksa, sementara isi yang hilang memerlukan salinan atau sumber lain.
 
-## 25. Mudah
+## 25. Mudah — ID 46890
 
-Pak Wira menunjukkan foto ketika beliau ikut menanam pohon sekolah. Catatan yang membuat hubungan sumber lebih jelas ialah ....
+Seorang narasumber memberikan izin memakai salinan foto kegiatan menanam pohon sekolah untuk pameran kelas. Keterangan apa yang membantu pembaca menilainya sebagai sumber?
 
-A. hanya pendapat bahwa semua pohon sekarang pasti pohon yang sama
-B. siapa dalam foto, kegiatan, serta waktu dan asal foto jika dapat dipastikan
-C. jumlah orang yang menyukai gambar tanpa asal fotonya
-D. harga kamera yang digunakan murid hari ini
+- **A.** Harga kamera saat ini dan jenis bingkai pameran
+- **B.** Kegiatan yang tampak, perkiraan waktu atau tanggal terverifikasi, dan asal foto yang diizinkan
+- **C.** Jumlah murid yang menyukai foto dan warna pohon sekarang
+- **D.** Waktu pameran kelas saja
 
-**Kunci: B.** Identitas, kegiatan, waktu, dan asal membantu membaca foto sebagai bukti. Hubungannya dengan pohon sekarang masih memerlukan pemeriksaan, bukan ditentukan dari kesukaan orang.
+**Kunci: B.** Keterangan tentang kegiatan, waktu dan sumber membantu menentukan apa yang dapat dijelaskan oleh foto. Gunakan hanya informasi yang diizinkan; tidak perlu mencantumkan identitas pribadi pada pameran.
 
-## 26. Mudah
+## 26. Mudah — ID 46892
 
 Bangunan lama diperbaiki agar tetap dapat digunakan, sedangkan beberapa bagian aslinya dipertahankan. Tindakan itu paling dekat dengan ....
 
-A. membuktikan bangunan tidak mempunyai sejarah
-B. menjamin setiap bagian bangunan berasal dari tahun perbaikan
-C. menghapus semua hubungan dengan masa lalu secara otomatis
-D. merawat peninggalan sambil menyesuaikan penggunaan
+- **A.** membuktikan bangunan tidak mempunyai sejarah
+- **B.** menjamin setiap bagian bangunan berasal dari tahun perbaikan
+- **C.** menghapus semua hubungan dengan masa lalu secara otomatis
+- **D.** merawat peninggalan sambil menyesuaikan penggunaan
 
 **Kunci: D.** Perawatan dapat mempertahankan bagian serta cerita bangunan. Perbaikan tidak otomatis menghapus sejarah atau menyamakan usia semua komponennya.
 
-## 27. Mudah
+## 27. Mudah — ID 46894
 
-Ardi membaca tulisan “menurut cerita ayahnya” dalam catatan Nisa. Keterangan itu menunjukkan ....
+Catatan Ardi memuat frasa “menurut cerita Kakek”. Apa fungsi frasa tersebut?
 
-A. ayah Nisa pasti menulis semua dokumen kampung
-B. Nisa pasti hadir langsung di setiap kejadian yang diceritakan
-C. Nisa menyebut asal cerita yang ia terima
-D. cerita tersebut sudah diperiksa oleh setiap penduduk
+- **A.** Memastikan semua tanggal dalam cerita sudah diverifikasi
+- **B.** Menunjukkan Ardi hadir pada peristiwa itu
+- **C.** Menjelaskan dari mana informasi dalam catatan berasal
+- **D.** Menjelaskan tanggal catatan Ardi ditulis
 
-**Kunci: C.** Menyebut asal cerita membantu pembaca membedakan penutur dan sumber pengalaman. Hal itu belum menentukan siapa menyaksikan langsung atau apakah semua rincian telah diverifikasi.
+**Kunci: C.** Frasa itu menghubungkan cerita Ardi dengan penuturan Kakek. Kesaksian langsung dan ketepatan rincian masih perlu diperiksa.
 
-## 28. Mudah
+## 28. Mudah — ID 46896
 
-Warga dahulu menggunakan perahu untuk menyeberang; kini jembatan juga tersedia. Informasi yang belum otomatis terbukti ialah ....
+Dahulu warga menyeberang memakai perahu. Kini sebuah jembatan juga tersedia. Pernyataan mana yang masih membutuhkan bukti lain?
 
-A. jembatan sekarang tersedia menurut keterangan
-B. tidak ada seorang pun yang masih menggunakan perahu
-C. pilihan sarana menyeberang mengalami penambahan
-D. dahulu ada kegiatan menyeberang dengan perahu menurut keterangan
+- **A.** Perahu pernah menjadi sarana menyeberang.
+- **B.** Tidak ada seorang pun yang memakai perahu lagi.
+- **C.** Jembatan menambah pilihan menyeberang.
+- **D.** Jembatan kini tersedia.
 
-**Kunci: B.** Ketersediaan sarana baru tidak membuktikan sarana lama berhenti digunakan seluruhnya. Untuk mengetahui penggunaan perahu sekarang diperlukan data lain.
+**Kunci: B.** Keterangan tidak menyatakan perahu berhenti digunakan. Untuk mengetahui pemakaian perahu sekarang, perlu catatan lain.
 
-## 29. Mudah
+## 29. Mudah — ID 46898
 
-Seorang peneliti membuat pertanyaan “Kapan jalan itu mulai dilapisi batu?” Sumber yang paling langsung menjawab tahun pekerjaan tersebut dalam pilihan ini ialah ....
+Dalam pameran sejarah kampung, Arif ingin menjawab pertanyaan kapan jalan mulai dilapisi batu. Sumber mana yang paling langsung membantunya?
 
-A. catatan pekerjaan yang menuliskan pelapisan batu beserta tahunnya
-B. foto wajah narasumber tanpa keterangan jalan
-C. daftar menu acara sekarang tanpa cerita pekerjaan
-D. denah lokasi sekarang tanpa waktu perubahan permukaan
+- **A.** Catatan pekerjaan yang mencantumkan tahun pelapisan batu
+- **B.** Denah jalan sekarang tanpa tanggal perubahan
+- **C.** Foto jalan tanah tanpa keterangan waktu
+- **D.** Surat undangan rapat tanpa jadwal pekerjaan
 
-**Kunci: A.** Hubungan sumber dengan pertanyaan penting. Catatan pekerjaan dengan tahun yang terkait lebih langsung menjawab waktu pelapisan daripada informasi yang hanya menunjukkan orang atau lokasi.
+**Kunci: A.** Catatan yang menyebut pekerjaan dan tahunnya langsung terkait dengan pertanyaan. Denah, foto tanpa tanggal, dan undangan bisa melengkapi informasi, tetapi tidak langsung memberi tahun pekerjaan.
 
-## 30. Mudah
+## 30. Mudah — ID 46900
 
-Pada satu foto lama, sekolah mempunyai halaman tanah. Pada foto terbaru yang terverifikasi, sebagian halaman dipasangi ubin. Kalimat yang sesuai ialah ....
+Dalam dua foto halaman sekolah yang telah dicocokkan letak dan waktunya, foto lama memperlihatkan permukaan tanah. Foto terbaru menunjukkan ubin pada sebagian halaman. Apa yang didukung perbandingan itu?
 
-A. seluruh sekolah pasti pindah tempat
-B. perubahan permukaan membuktikan semua murid menyukai keadaan baru
-C. semua bagian halaman sejak dahulu sudah berubin
-D. permukaan sebagian halaman tampak berubah pada kedua waktu tersebut
+- **A.** Halaman sekolah menjadi lebih luas.
+- **B.** Seluruh halaman berubah menjadi ubin.
+- **C.** Sekolah pindah lokasi.
+- **D.** Permukaan sebagian halaman berubah.
 
-**Kunci: D.** Perbandingan memperlihatkan perubahan permukaan pada bagian yang dimaksud. Letak sekolah serta pendapat seluruh murid tidak ditetapkan oleh perubahan itu saja.
+**Kunci: D.** Foto mendukung perubahan permukaan pada bagian yang terlihat. Luas, perubahan seluruh halaman, dan perpindahan sekolah memerlukan bukti lain.
 
-## 31. Sedang
+## 31. Sedang — ID 46902
 
 Dalam arsip halaman Balai Soka, gambar 2014 memperlihatkan jalan tanah dan 2019 jalan berlapis keras. Kedua gambar 2019/2024 masih memperlihatkan lapisan keras. Pernyataan yang sesuai bukti ialah ....
 
 
-![Ilustrasi soal](gambar/031-1.png)
+![Ilustrasi soal](gambar/02-arsip-balai-soka.png)
 
 
 
-A. jalan pasti pertama dikerjakan pada 2019 karena itu tanggal gambar setelah perubahan
-B. gambar 2024 membuktikan semua pekerjaan terjadi pada 2024
-C. permukaan jalan pasti tidak pernah berubah sebelum 2014
-D. perbedaan permukaan terlihat antara keadaan 2014 dan 2019, tetapi tahun pengerjaan tepat belum diberikan
+- **A.** jalan pasti pertama dikerjakan pada 2019 karena itu tanggal gambar setelah perubahan
+- **B.** gambar 2024 membuktikan semua pekerjaan terjadi pada 2024
+- **C.** permukaan jalan pasti tidak pernah berubah sebelum 2014
+- **D.** perbedaan permukaan terlihat antara keadaan 2014 dan 2019, tetapi tahun pengerjaan tepat belum diberikan
 
 **Kunci: D.** Keadaan yang berbeda pada 2014/2019 menunjukkan perubahan yang tampak pada perbandingan. Gambar bukan catatan hari atau tahun pekerjaan tepat. Gambar 2024 menambah bukti keadaan pada satu waktu lagi, bukan memindahkan tanggal perubahan.
 
-## 32. Sedang
+## 32. Sedang — ID 46904
 
 Papan perpustakaan mencatat pembukaan 2017. Perayaan ulang tahun pada tanggal dan bulan pembukaan yang sama di 2024 menandai berapa tahun yang telah berlalu?
 
-A. 7 tahun
-B. 8 tahun
-C. 11 tahun
-D. 6 tahun
+- **A.** 7 tahun
+- **B.** 8 tahun
+- **C.** 11 tahun
+- **D.** 6 tahun
 
 **Kunci: A.** Dari tanggal pembukaan 2017 ke tanggal yang sama 2024 berlalu 2024−2017=7 tahun penuh. Menghitung semua angka tahun termasuk kedua ujung menghasilkan delapan sebutan tahun, bukan delapan tahun waktu yang lewat.
 
-## 33. Sedang
+## 33. Sedang — ID 46906
 
 Empat tahap balai tercatat: pembangunan dimulai 2010, atap selesai 2011, mulai digunakan warga 2012, direnovasi 2020. Urutan keterangan pameran yang sesuai ialah ....
 
-A. mulai pembangunan, atap selesai, mulai digunakan, renovasi
-B. mulai digunakan, mulai pembangunan, atap selesai, renovasi
-C. renovasi, atap selesai, mulai digunakan, mulai pembangunan
-D. atap selesai, renovasi, mulai pembangunan, mulai digunakan
+- **A.** mulai pembangunan, atap selesai, mulai digunakan, renovasi
+- **B.** mulai digunakan, mulai pembangunan, atap selesai, renovasi
+- **C.** renovasi, atap selesai, mulai digunakan, mulai pembangunan
+- **D.** atap selesai, renovasi, mulai pembangunan, mulai digunakan
 
 **Kunci: A.** Tahun yang diberikan berurutan 2010/2011/2012/2020. Tahap pembangunan, penggunaan, dan renovasi mempunyai arti berbeda meskipun membahas bangunan yang sama.
 
-## 34. Sedang
+## 34. Sedang — ID 46908
 
-Denah 2015 menamai jalan di depan pasar Jalan Taman. Denah 2025 menamai ruas yang SAMA Jalan Melati; lokasi pasar serta persimpangannya sudah dicocokkan. Perubahan yang terbukti dan yang masih belum diketahui ialah ....
+Denah 2015 menunjukkan Jalan Taman di depan pasar. Pada denah 2025, ruas yang sama bernama Jalan Melati. Letak pasar dan persimpangan sudah dicocokkan. Pernyataan mana yang sesuai bukti?
 
-A. jumlah penduduk berubah; nama jalan pasti tetap
-B. semua bangunan pindah; nama baru membuktikan tahun pembangunan pasar
-C. nama jalan berubah; apakah lebarnya berubah belum diketahui dari nama saja
-D. jalan pasti berpindah karena nama berubah; lebar pasti sama
+- **A.** Nama jalan tetap; lokasi pasar berubah.
+- **B.** Nama dan lebar jalan sama-sama berubah.
+- **C.** Nama jalan berubah; perubahan lebarnya belum dapat diketahui.
+- **D.** Lebar jalan pasti tetap karena letaknya sama.
 
-**Kunci: C.** Pencocokan letak mendukung bahwa yang dibahas ruas sama. Nama berbeda memberi bukti perubahan nama, sedangkan ukuran jalan perlu data ukuran atau gambar yang sebanding.
+**Kunci: C.** Dua nama berbeda pada ruas yang sama mendukung perubahan nama. Lebarnya hanya dapat dinilai dengan data yang sebanding, bukan dari nama.
 
-## 35. Sedang
+## 35. Sedang — ID 46910
 
-Sebuah foto diunggah pada 2025. Keterangan asal yang terverifikasi menyebut foto diambil saat jembatan dibuka pada 2013. Dalam garis waktu peristiwa pembukaan, tahun yang dipakai ialah ....
+Foto pembukaan jembatan diunggah pada 2025. Keterangan sumber yang terverifikasi menyebut pengambilan foto berlangsung saat pembukaan pada 2013. Pada garis waktu pembukaan, tahun mana yang harus ditulis?
 
-A. belum boleh memakai tahun mana pun meskipun asal sudah terverifikasi
-B. 2019, di tengah dua angka agar keduanya terwakili
-C. 2013, sambil tetap mencatat 2025 sebagai tahun unggahan
-D. 2025 karena unggahan selalu sama dengan waktu kejadian
+- **A.** 2025; unggahan adalah tanggal pembukaan.
+- **B.** 2019; rata-rata dari dua angka tahun.
+- **C.** 2013; tahun unggahan 2025 dicatat terpisah.
+- **D.** Keduanya merupakan dua pembukaan terpisah.
 
-**Kunci: C.** Tanggal kejadian yang didokumentasikan dan tanggal penyebaran berbeda. Pembukaan ditempatkan 2013 berdasarkan keterangan yang diperiksa; 2025 berkaitan dengan unggahan salinannya.
+**Kunci: C.** Waktu foto diambil berkaitan dengan kejadian pembukaan. Tanggal unggahan menunjukkan kapan salinan disebarkan, bukan kapan acara berlangsung.
 
-## 36. Sedang
+## 36. Sedang — ID 46912
 
 Bu Tini menyaksikan pembukaan taman. Beliau bercerita kepada Raka, lalu Raka menceritakannya kepada Sari. Ketiganya menyebut warna pita sama. Berapa jalur pengalaman langsung yang dinyatakan menjadi asal ketiga cerita itu?
 
-A. tiga, karena ada tiga pencerita
-B. satu, pengalaman Bu Tini
-C. tidak ada, karena pengalaman sudah diceritakan ulang
-D. dua, karena cerita diteruskan dua kali
+- **A.** tiga, karena ada tiga pencerita
+- **B.** satu, pengalaman Bu Tini
+- **C.** tidak ada, karena pengalaman sudah diceritakan ulang
+- **D.** dua, karena cerita diteruskan dua kali
 
 **Kunci: B.** Cerita Raka/Sari pada data bersumber dari Bu Tini. Kesamaan tiga penuturan belum menjadi tiga pengalaman langsung yang terpisah. Mencatat jalur cerita membantu menilai apakah bukti benar-benar saling menguatkan secara mandiri.
 
-## 37. Sedang
+## 37. Sedang — ID 46914
 
 Gedung tampak sepi pada foto Januari dan sudah dipakai rapat pada foto September tahun yang sama. Kedua foto autentik. Apakah bulan pertama penggunaan sudah dapat ditentukan tepat?
 
-A. sudah, pasti September karena itu foto pertama yang diberikan saat dipakai
-B. sudah, pasti Januari karena bangunannya sudah terlihat
-C. belum; perlu catatan atau bukti lain tentang awal penggunaan gedung
-D. tidak pernah dipakai karena salah satu foto memperlihatkan keadaan sepi
+- **A.** sudah, pasti September karena itu foto pertama yang diberikan saat dipakai
+- **B.** sudah, pasti Januari karena bangunannya sudah terlihat
+- **C.** belum; perlu catatan atau bukti lain tentang awal penggunaan gedung
+- **D.** tidak pernah dipakai karena salah satu foto memperlihatkan keadaan sepi
 
 **Kunci: C.** Bukti memperlihatkan keadaan pada dua saat. Gedung sepi pada satu foto belum membuktikan belum pernah dipakai; bahkan bila awal penggunaan ada di antara pengamatan, bulan tepatnya belum ditunjukkan hanya oleh dua foto itu.
 
-## 38. Sedang
+## 38. Sedang — ID 46916
 
-Pak Eko berkata, “Saya belajar di balai itu sesudah pindah rumah, tetapi sebelum pasar baru dibuka.” Untuk menempatkan cerita pada garis waktu, informasi tambahan yang paling terkait ialah ....
+Pak Eko ingat pernah belajar di balai lama sesudah keluarganya pindah, tetapi sebelum pasar baru dibuka. Bukti tambahan apa yang paling membantu memperkirakan masa ia belajar di sana?
 
-A. kapan ia pindah rumah dan kapan pasar baru dibuka
-B. warna pakaian pewawancara pada hari ini
-C. jumlah salinan catatan yang akan dicetak tanpa tanggal kejadian
-D. siapa paling dahulu memberi judul tugas kelas
+- **A.** Waktu dua peristiwa penanda tersebut, bila diketahui dan boleh dicatat
+- **B.** Tanggal wawancara saja
+- **C.** Tahun pameran sejarah sekolah
+- **D.** Usia balai sekarang tanpa catatan penggunaannya
 
-**Kunci: A.** Dua peristiwa menjadi penanda sebelum/sesudah dalam ingatan Pak Eko. Mengetahui waktu penanda tersebut dapat mempersempit rentang cerita, tanpa memaksanya menebak tanggal yang tidak diingat.
+**Kunci: A.** Tanggal peristiwa yang menjadi batas sebelum dan sesudah dapat mempersempit rentang waktu cerita. Catat ketidakpastian dan gunakan informasi yang sesuai izin; tidak perlu alamat atau rincian pribadi.
 
-## 39. Sedang
+## 39. Sedang — ID 46918
 
 Kartu benda menyebut dibuat 2011, dicat ulang 2019, dan ditemukan di gudang 2024. Tahun mana yang menjawab pembuatannya, dan mengapa 2024 tidak menggantikannya?
 
-A. 2024; benda baru dianggap dibuat saat ditemukan
-B. 2011; 2024 ialah waktu penemuan pada keterangan ini
-C. 2019; setiap pengecatan mengubah tahun pembuatan seluruh benda
-D. ketiga tahun berarti benda dibuat tiga kali dengan bahan yang sama
+- **A.** 2024; benda baru dianggap dibuat saat ditemukan
+- **B.** 2011; 2024 ialah waktu penemuan pada keterangan ini
+- **C.** 2019; setiap pengecatan mengubah tahun pembuatan seluruh benda
+- **D.** ketiga tahun berarti benda dibuat tiga kali dengan bahan yang sama
 
 **Kunci: B.** Tiga tanggal membahas kejadian berbeda pada benda. Catatan pembuatan 2011 tetap berbeda dari perubahan cat dan penemuan di gudang. Tahun pada laporan harus sesuai pertanyaan yang dijawab.
 
-## 40. Sedang
+## 40. Sedang — ID 46920
 
 Balai mempertahankan dinding lama, mengganti atap 2018, lalu menjadi ruang baca 2023. Mengapa menyebut “semua bagian balai berasal dari 2023” tidak tepat?
 
-A. dinding lama tidak dapat menjadi bagian bangunan yang dipakai sekarang
-B. setiap bangunan yang menjadi ruang baca harus dibuat ulang seluruhnya
-C. 2023 menyebut perubahan fungsi, sementara bagian bangunan mempunyai riwayat berbeda
-D. tahun penggantian atap menentukan tanggal semua kegiatan membaca
+- **A.** dinding lama tidak dapat menjadi bagian bangunan yang dipakai sekarang
+- **B.** setiap bangunan yang menjadi ruang baca harus dibuat ulang seluruhnya
+- **C.** 2023 menyebut perubahan fungsi, sementara bagian bangunan mempunyai riwayat berbeda
+- **D.** tahun penggantian atap menentukan tanggal semua kegiatan membaca
 
 **Kunci: C.** Data memisahkan riwayat dinding, atap, dan fungsi. Penggunaan baru tidak otomatis menyamakan waktu pembuatan seluruh komponen fisik.
 
-## 41. Sedang
+## 41. Sedang — ID 46922
 
 Pak Wawan melihat peresmian pasar dari panggung. Bu Lastri berdagang di sisi belakang dan bercerita tentang antrean pembeli saat acara yang sama. Mengapa cerita mereka dapat berbeda tanpa langsung bertentangan?
 
-A. dua orang pada acara sama harus melihat semua hal persis sama
-B. mereka dapat mengamati bagian berbeda dari kejadian yang sama
-C. cerita tentang pembeli membuktikan panggung tidak pernah ada
-D. hanya orang di panggung dapat menjadi sumber informasi apa pun
+- **A.** dua orang pada acara sama harus melihat semua hal persis sama
+- **B.** mereka dapat mengamati bagian berbeda dari kejadian yang sama
+- **C.** cerita tentang pembeli membuktikan panggung tidak pernah ada
+- **D.** hanya orang di panggung dapat menjadi sumber informasi apa pun
 
 **Kunci: B.** Tempat dan peran memengaruhi bagian yang terlihat serta diingat. Perbedaan fokus dapat saling melengkapi; untuk menilai pertentangan perlu mencocokkan klaim yang benar-benar membahas hal sama.
 
-## 42. Sedang
+## 42. Sedang — ID 46924
 
 Tiga poster daring menyebut tanggal perbaikan yang sama. Ketiganya ternyata menyalin satu catatan warga tanpa pemeriksaan lain. Apa arti keadaan ini bagi pembandingan sumber?
 
-A. tanggal pasti salah karena disalin lebih dari satu kali
-B. ada tiga salinan, tetapi asal informasi tanggalnya masih satu catatan
-C. catatan asal tidak dapat dipelajari lagi karena sudah mempunyai salinan
-D. ada tiga bukti mandiri hanya karena alamat unggahannya berbeda
+- **A.** tanggal pasti salah karena disalin lebih dari satu kali
+- **B.** ada tiga salinan, tetapi asal informasi tanggalnya masih satu catatan
+- **C.** catatan asal tidak dapat dipelajari lagi karena sudah mempunyai salinan
+- **D.** ada tiga bukti mandiri hanya karena alamat unggahannya berbeda
 
 **Kunci: B.** Banyaknya salinan tidak menambah jumlah asal bukti yang mandiri. Catatan awal masih perlu diperiksa; pengulangan sendiri tidak membuktikan tanggal benar ataupun salah.
 
-## 43. Sedang
+## 43. Sedang — ID 46926
 
-Satu foto hitam putih bertanggal 2023 dan satu foto berwarna bertanggal 2010. Tanggal pengambilan keduanya sudah dikonfirmasi. Urutan yang sesuai ialah ....
+Foto A hitam putih, diambil 2023. Foto B berwarna, diambil 2010. Tanggal pengambilan keduanya sudah diperiksa. Mana urutan yang benar?
 
-A. keduanya pasti satu kejadian karena warna dapat diedit
-B. warna membatalkan semua tanggal yang telah dikonfirmasi
-C. foto berwarna 2010 lebih dahulu, meskipun foto 2023 hitam putih
-D. foto hitam putih 2023 pasti lebih dahulu karena tidak berwarna
+- **A.** A lebih dahulu karena tidak berwarna.
+- **B.** A dan B diambil pada tahun yang sama.
+- **C.** B lebih dahulu daripada A.
+- **D.** Urutan belum dapat diketahui karena warnanya berbeda.
 
-**Kunci: C.** Tanggal yang terverifikasi memberi dasar urutan pada kasus ini. Cara warna ditampilkan tidak mengubah tahun pengambilan yang sudah dipastikan.
+**Kunci: C.** 2010 mendahului 2023. Karena tanggal pengambilan telah terverifikasi, perbedaan warna tidak mengubah urutan itu.
 
-## 44. Sedang
+## 44. Sedang — ID 46928
 
-Dua catatan hanya menuliskan “2019” untuk pembukaan kebun dan pemasangan bangku. Tidak ada urutan lain. Apa yang dapat ditulis pada garis waktu?
+Arsip menulis pembukaan kebun pada 2019 dan pemasangan bangku pada 2019, tanpa bulan atau hari. Bagaimana dua peristiwa itu ditempatkan pada garis waktu?
 
-A. keduanya pada 2019, sementara urutan di dalam tahun itu belum diketahui
-B. keduanya pasti pada hari sama sebab tahun sama
-C. pembukaan pasti dahulu karena namanya disebut pertama dalam tugas
-D. bangku pasti dahulu karena lebih mudah dibayangkan
+- **A.** Keduanya pada 2019; urutan di dalam tahun itu belum diketahui.
+- **B.** Pembukaan kebun sebelum pemasangan bangku.
+- **C.** Pemasangan bangku sebelum pembukaan kebun.
+- **D.** Keduanya pada hari yang sama.
 
-**Kunci: A.** Tahun sama tidak memastikan bulan atau hari sama. Penempatan dua peristiwa dalam tahun diketahui, tetapi hubungan lebih dahulu memerlukan keterangan tambahan.
+**Kunci: A.** Kesamaan tahun belum memberi bulan, hari, atau urutan kegiatan di dalam tahun tersebut.
 
-## 45. Sedang
+## 45. Sedang — ID 46930
 
 Kelas ingin mengetahui letak sumur pada 2012, bukan alasan warga memilih letaknya. Pilihan sumber yang paling langsung memberi bukti letak pada waktu itu ialah ....
 
-A. daftar peralatan membersihkan sumur sekarang tanpa lokasi lama
-B. foto sumur tanpa keterangan waktu maupun tempat
-C. denah 2012 yang memuat sumur dan penanda lokasi yang dapat dicocokkan
-D. wawancara 2025 tentang alasan memilih sumur tanpa menyebut letaknya
+- **A.** daftar peralatan membersihkan sumur sekarang tanpa lokasi lama
+- **B.** foto sumur tanpa keterangan waktu maupun tempat
+- **C.** denah 2012 yang memuat sumur dan penanda lokasi yang dapat dicocokkan
+- **D.** wawancara 2025 tentang alasan memilih sumur tanpa menyebut letaknya
 
 **Kunci: C.** Kesesuaian sumber ditentukan pertanyaan. Denah bertanggal dengan penanda lokasi langsung berkaitan dengan letak pada 2012; sumber lain dapat berguna untuk pertanyaan berbeda atau perlu konteks tambahan.
 
-## 46. Sedang
+## 46. Sedang — ID 46932
 
 Lencana bertuliskan “perayaan 1995” ditemukan dalam kotak berlabel “dikemas 2020”. Apakah tahun pertama lencana dibuat sudah pasti 2020?
 
-A. ya; tulisan pada lencana tidak pernah berkaitan dengan masa lalu
-B. tidak; label kotak menjelaskan pengemasan, sedangkan waktu pembuatan lencana perlu bukti tersendiri
-C. tidak; pasti 1995 untuk setiap lencana tanpa memeriksa apakah itu cetakan ulang
-D. ya; semua isi kotak selalu dibuat ketika dikemas
+- **A.** ya; tulisan pada lencana tidak pernah berkaitan dengan masa lalu
+- **B.** tidak; label kotak menjelaskan pengemasan, sedangkan waktu pembuatan lencana perlu bukti tersendiri
+- **C.** tidak; pasti 1995 untuk setiap lencana tanpa memeriksa apakah itu cetakan ulang
+- **D.** ya; semua isi kotak selalu dibuat ketika dikemas
 
 **Kunci: B.** Tanggal kemasan dan isi dapat berbeda. Tulisan perayaan memberi petunjuk, tetapi lencana bisa asli atau cetakan ulang; asal serta catatan benda perlu diperiksa sebelum menetapkan tahun pembuatan.
 
-## 47. Sedang
+## 47. Sedang — ID 46934
 
-Dua gambar jalan diambil dari tempat berbeda: foto lama dari dekat, foto baru dari jauh. Jalan tampak lebih kecil pada gambar baru. Apa yang perlu diperiksa sebelum menyimpulkan jalan menyempit?
+Foto jalan lama diambil dari dekat, sedangkan foto baru dari jauh. Jalan tampak lebih kecil pada foto baru. Sebelum menyimpulkan jalan menyempit, apa yang perlu diperiksa?
 
-A. anggap ukuran di kertas selalu sama dengan ukuran asli
-B. pilih foto yang paling menarik lalu jadikan ukuran pasti
-C. jumlah huruf nama berkas sebagai ukuran lebar jalan
-D. skala, sudut pandang, dan acuan ukuran yang dapat dibandingkan
+- **A.** Tanggal cetak kedua foto saja
+- **B.** Jumlah orang yang terlihat pada foto baru
+- **C.** Warna jalan pada masing-masing foto
+- **D.** Skala atau acuan ukuran serta sudut pengambilan kedua foto
 
-**Kunci: D.** Ukuran tampilan dipengaruhi jarak serta cara pengambilan. Perbandingan lebar jalan memerlukan acuan sebanding, tidak hanya besar gambar pada kertas.
+**Kunci: D.** Jarak dan sudut pandang memengaruhi ukuran tampilan. Perubahan ukuran nyata perlu diperiksa menggunakan acuan yang sebanding.
 
-## 48. Sedang
+## 48. Sedang — ID 46936
 
 Arsip 2015 mencatat 6 kios, arsip 2020 mencatat 9, dengan batas kawasan serta cara menghitung kios yang sama. Pernyataan yang sesuai ialah ....
 
-A. seluruh warga pasti beralih menjadi pedagang
-B. jumlah kios berkurang 3 karena arsip lama ditulis lebih dahulu
-C. jumlah kios tercatat bertambah 3 pada kawasan dan dua waktu itu; penyebab pertambahannya belum diberikan
-D. jumlah pedagang pasti bertambah tepat 3 orang karena satu kios selalu satu orang
+- **A.** seluruh warga pasti beralih menjadi pedagang
+- **B.** jumlah kios berkurang 3 karena arsip lama ditulis lebih dahulu
+- **C.** jumlah kios tercatat bertambah 3 pada kawasan dan dua waktu itu; penyebab pertambahannya belum diberikan
+- **D.** jumlah pedagang pasti bertambah tepat 3 orang karena satu kios selalu satu orang
 
 **Kunci: C.** Selisih 9−6=3 menunjukkan perubahan jumlah kios pada data sebanding. Banyak pemilik atau pekerja dan penyebab pertambahan masih memerlukan informasi lain.
 
-## 49. Sedang
+## 49. Sedang — ID 46938
 
-Pemasangan pintu mulai April dan selesai Juni pada tahun sama. Surat Juli menyebut “pintu selesai pada Juni”. Untuk menuliskan kapan pekerjaan selesai, mana yang tepat?
+Pemasangan pintu dimulai April, selesai Juni, lalu dicatat dalam surat bulan Juli pada tahun yang sama. Keterangan apa yang menjawab kapan pemasangan selesai?
 
-A. Juli karena surat lebih mudah dibaca daripada keterangan peristiwa
-B. Juni, sedangkan Juli dicatat sebagai waktu surat dibuat
-C. April karena awal dan akhir pekerjaan selalu satu bulan
-D. belum dapat memakai bulan mana pun karena ada tiga nama bulan
+- **A.** April
+- **B.** Juni
+- **C.** Juli
+- **D.** Belum dapat ditentukan
 
-**Kunci: B.** April berkaitan dengan awal, Juni selesai, Juli pencatatan dalam surat. Memisahkan ketiganya membuat garis waktu sesuai jenis peristiwa yang ditanyakan.
+**Kunci: B.** April adalah awal pekerjaan, Juni penyelesaian, dan Juli waktu penulisan surat. Pertanyaannya khusus waktu penyelesaian.
 
-## 50. Sedang
+## 50. Sedang — ID 46940
 
 Undangan 2022 menulis rencana membuka taman pada Agustus. Belum ada berita atau bukti pelaksanaan. Kesimpulan yang tepat dari undangan itu ialah ....
 
-A. taman pasti tidak pernah dibuka karena bukti pelaksanaan belum diberikan
-B. undangan tidak memberi informasi apa pun tentang rencana warga
-C. taman pasti sudah dibuka pada tanggal rencana karena undangan telah dicetak
-D. pembukaan direncanakan Agustus 2022, tetapi pelaksanaannya belum dipastikan oleh sumber ini
+- **A.** taman pasti tidak pernah dibuka karena bukti pelaksanaan belum diberikan
+- **B.** undangan tidak memberi informasi apa pun tentang rencana warga
+- **C.** taman pasti sudah dibuka pada tanggal rencana karena undangan telah dicetak
+- **D.** pembukaan direncanakan Agustus 2022, tetapi pelaksanaannya belum dipastikan oleh sumber ini
 
 **Kunci: D.** Undangan memberi bukti rencana, bukan jaminan acara berlangsung tepat demikian. Tidak adanya bukti pelaksanaan pada kumpulan ini juga bukan bukti peristiwa tidak pernah terjadi.
 
-## 51. Sedang
+## 51. Sedang — ID 46942
 
-Dua berita rekaan membahas perpustakaan. Berita pertama: “rencana disetujui Mei”. Kedua: “mulai melayani pembaca September”. Apakah dua bulan itu harus dianggap salah satu salah?
+Berita Mei menyatakan rencana perpustakaan disetujui. Berita September mengabarkan perpustakaan mulai melayani pembaca. Bagaimana hubungan kedua berita itu?
 
-A. tidak; keduanya dapat membahas persetujuan rencana dan awal layanan yang berbeda
-B. tidak; kedua tanggal pasti merupakan tanggal lahir pengelola
-C. ya; berita terbit belakangan selalu membatalkan seluruh berita sebelumnya
-D. ya; semua tahap perpustakaan harus terjadi pada bulan sama
+- **A.** Dapat sama-sama benar karena persetujuan dan awal layanan adalah tahap berbeda.
+- **B.** Pasti bertentangan karena kedua berita tentang perpustakaan yang sama.
+- **C.** Berita September membuktikan rencana Mei tidak disetujui.
+- **D.** Berita Mei membuktikan layanan sejak Mei.
 
-**Kunci: A.** Persetujuan dan pelaksanaan layanan merupakan dua tahap. Keduanya dapat mempunyai tanggal berbeda tanpa pertentangan; jenis kejadian perlu dibandingkan sebelum menyebut salah salin.
+**Kunci: A.** Persetujuan untuk memulai rencana tidak sama dengan tanggal layanan benar-benar dibuka. Kedua waktu dapat dicatat sebagai tahap yang berbeda.
 
-## 52. Sedang
+## 52. Sedang — ID 46944
 
 Gambar lama menunjukkan dua jendela dan menara kecil. Gambar kini menunjukkan dua jendela, tetapi sisi tempat menara berada terpotong bingkai. Apa yang boleh disimpulkan?
 
-A. semua bagian yang tidak masuk foto pasti tidak pernah ada
-B. kedua gambar pasti tempat berbeda karena hanya satu menampilkan menara
-C. dua jendela tampak pada keduanya; keberadaan menara kini belum dapat dinilai dari bingkai itu
-D. menara pasti telah dibongkar karena tidak terlihat
+- **A.** semua bagian yang tidak masuk foto pasti tidak pernah ada
+- **B.** kedua gambar pasti tempat berbeda karena hanya satu menampilkan menara
+- **C.** dua jendela tampak pada keduanya; keberadaan menara kini belum dapat dinilai dari bingkai itu
+- **D.** menara pasti telah dibongkar karena tidak terlihat
 
 **Kunci: C.** Tidak masuk bingkai berbeda dari terbukti tidak ada. Kesamaan detail terlihat dapat dicatat, sedangkan bagian terpotong perlu gambar atau keterangan lain.
 
-## 53. Sedang
+## 53. Sedang — ID 46946
 
 Kakek menyebut “sebelum jalan dilapisi batu, saya sering berjalan membawa hasil kebun”. Agar tidak menambahkan sebab yang belum dikatakannya, catatan sebaiknya ....
 
-A. memisahkan hubungan waktu sebelum pelapisan dari alasan ia berjalan yang masih perlu ditanyakan
-B. menyatakan pelapisan jalan menghentikan semua hasil kebun
-C. menghapus hubungan waktu karena belum diketahui seluruh penyebab
-D. menyatakan ia berjalan semata-mata karena belum ada batu pada jalan
+- **A.** memisahkan hubungan waktu sebelum pelapisan dari alasan ia berjalan yang masih perlu ditanyakan
+- **B.** menyatakan pelapisan jalan menghentikan semua hasil kebun
+- **C.** menghapus hubungan waktu karena belum diketahui seluruh penyebab
+- **D.** menyatakan ia berjalan semata-mata karena belum ada batu pada jalan
 
 **Kunci: A.** Kalimat memberi hubungan waktu dan kegiatan, bukan sebab tunggal. Penjelasan alasan dapat ditanyakan lagi dengan terbuka, tanpa menaruh dugaan pewawancara ke mulut narasumber.
 
-## 54. Sedang
+## 54. Sedang — ID 46948
 
-Pak Adi menyebut jembatan “dipakai warga sejak 2017”. Papan menyebut “diresmikan 2018”. Mana pertanyaan yang paling membantu memeriksa apakah datanya benar-benar bertentangan?
+Narasumber mengingat jembatan dipakai warga sejak 2017, sedangkan papan menyebut peresmian 2018. Pertanyaan lanjutan mana yang paling membantu mencocokkan data itu?
 
-A. Siapa yang lebih tua agar semua ceritanya otomatis dipilih?
-B. Bisakah kedua angka diganti ke tahun di tengah agar kelihatan cocok?
-C. Mengapa papan selalu lebih benar untuk setiap jenis pertanyaan?
-D. Apakah penggunaan warga dimulai sebelum upacara peresmian, dan sumber apa yang menunjukkan masing-masing tahap?
+- **A.** Bisakah kedua tahun diganti dengan satu angka yang sama?
+- **B.** Apakah semua peristiwa jembatan pada tahun peresmian?
+- **C.** Apakah papan itu dibuat sebelum atau sesudah wawancara, tanpa menanyakan penggunaan?
+- **D.** Apakah ada bukti jembatan mulai dipakai sebelum upacara peresmian?
 
-**Kunci: D.** Awal penggunaan dan peresmian dapat berbeda, tetapi kemungkinan itu perlu diperiksa. Memilah tahap serta bukti lebih membantu daripada memberi satu jenis sumber kebenaran mutlak atau mengubah angka tanpa dasar.
+**Kunci: D.** Pemakaian dapat berlangsung sebelum upacara peresmian, sehingga kedua catatan mungkin membahas tahap berbeda. Hal ini perlu diperiksa pada sumber yang relevan.
 
-## 55. Sedang
+## 55. Sedang — ID 46950
 
-Tugas meminta menyalin tulisan pada foto lama yang kurang jelas. Pada satu kata, dua huruf belum terbaca. Tindakan yang menjaga kejujuran salinan ialah ....
+Saat menyalin tulisan dari foto lama, kelas tidak dapat membaca dua huruf pada satu kata. Bagaimana bagian itu sebaiknya dicatat?
 
-A. ubah kalimat ke peristiwa lain agar semua huruf tampak jelas
-B. tandai bagian belum terbaca dan cari pembanding, bukan menyebut tebakannya kutipan pasti
-C. isi dua huruf yang membuat cerita paling menarik dan hilangkan tanda keraguan
-D. hapus seluruh kalimat yang bagian lainnya masih terbaca tanpa mencatat penghapusan
+- **A.** Isi dengan huruf yang tampak paling cocok tanpa memberi tanda.
+- **B.** Tandai dua huruf sebagai belum terbaca dan cari salinan atau sumber pembanding.
+- **C.** Ganti kata dengan istilah yang lebih modern dan tulis sebagai kutipan asli.
+- **D.** Hilangkan seluruh kalimat tanpa menerangkan penghapusan.
 
-**Kunci: B.** Salinan perlu menunjukkan batas pembacaan. Kata yang belum pasti dapat ditelusuri melalui sumber atau salinan lebih jelas, sementara bagian yang terbaca tidak perlu diubah menjadi cerita baru.
+**Kunci: B.** Salinan harus menjaga batas pembacaan. Tanda bagian belum terbaca memungkinkan pembaca melihat mana kutipan yang pasti, mana yang masih perlu diperiksa.
 
-## 56. Sedang
+## 56. Sedang — ID 46952
 
 Kelas membandingkan dua penuturan: pedagang mengingat ramainya pasar, petugas kebersihan mengingat banyak pekerjaan sesudah pasar. Mengapa kedua ingatan dapat digunakan bersama?
 
-A. hanya pekerjaan yang terlihat pembeli boleh masuk sejarah
-B. pengalaman peran berbeda dapat menerangkan bagian lain dari kegiatan yang sama
-C. pengalaman petugas otomatis berlaku untuk semua pasar pada semua tahun
-D. cerita ramai dan pekerjaan bersih pasti saling membatalkan
+- **A.** hanya pekerjaan yang terlihat pembeli boleh masuk sejarah
+- **B.** pengalaman peran berbeda dapat menerangkan bagian lain dari kegiatan yang sama
+- **C.** pengalaman petugas otomatis berlaku untuk semua pasar pada semua tahun
+- **D.** cerita ramai dan pekerjaan bersih pasti saling membatalkan
 
 **Kunci: B.** Sejarah kegiatan melibatkan beberapa pihak. Perbedaan fokus memberi peluang melengkapi cerita, sambil tetap memeriksa peristiwa, waktu, serta bukti yang mendukung masing-masing penuturan.
 
-## 57. Sedang
+## 57. Sedang — ID 46954
 
 Terdapat 7 lembar foto di album. Dua foto masing-masing mempunyai dua cetakan yang sama; tiga foto lain hanya satu cetakan. Berapa gambar pengambilan berbeda yang dinyatakan dalam album itu?
 
-A. 5 gambar
-B. 4 gambar
-C. 3 gambar
-D. 7 gambar
+- **A.** 5 gambar
+- **B.** 4 gambar
+- **C.** 3 gambar
+- **D.** 7 gambar
 
 **Kunci: A.** Dua gambar dengan masing-masing dua cetakan menggunakan empat lembar. Tiga gambar lain menambah tiga lembar, sehingga tujuh lembar berasal dari 2+3=5 gambar berbeda. Banyak cetakan tidak selalu sama dengan banyak pengambilan gambar.
 
-## 58. Sedang
+## 58. Sedang — ID 46956
 
 Dua rumah lama pada foto telah diganti, tetapi belum ada data rumah lain di kampung. Ringkasan yang tepat ialah ....
 
-A. semua rumah kampung pasti sudah berganti karena ada dua contoh
-B. dua rumah baru membuktikan setiap penghuni sekarang lebih sejahtera
-C. dua rumah yang didokumentasikan berubah; keadaan seluruh rumah kampung belum diketahui
-D. tidak ada perubahan apa pun di kampung karena datanya belum lengkap
+- **A.** semua rumah kampung pasti sudah berganti karena ada dua contoh
+- **B.** dua rumah baru membuktikan setiap penghuni sekarang lebih sejahtera
+- **C.** dua rumah yang didokumentasikan berubah; keadaan seluruh rumah kampung belum diketahui
+- **D.** tidak ada perubahan apa pun di kampung karena datanya belum lengkap
 
 **Kunci: C.** Contoh perubahan dapat dilaporkan sesuai cakupannya. Meluaskan ke seluruh rumah atau menilai kesejahteraan memerlukan data tambahan, sedangkan data terbatas tidak menghapus perubahan yang sudah diamati.
 
-## 59. Sedang
+## 59. Sedang — ID 46958
 
 Catatan hanya memastikan penanaman P sebelum pameran Q, serta perbaikan R juga sebelum Q. Belum ada hubungan waktu antara P dan R. Urutan yang masih mungkin ialah ....
 
-A. P–Q–R atau R–Q–P
-B. Q–P–R saja
-C. P–R–Q saja karena P disebut lebih dahulu
-D. P–R–Q atau R–P–Q
+- **A.** P–Q–R atau R–Q–P
+- **B.** Q–P–R saja
+- **C.** P–R–Q saja karena P disebut lebih dahulu
+- **D.** P–R–Q atau R–P–Q
 
 **Kunci: D.** Kedua kegiatan P/R harus berada sebelum Q, sehingga Q terakhir. P dan R dapat bertukar karena hubungannya belum diberikan. Menyebut satu kegiatan lebih dahulu dalam kalimat tidak otomatis memberi tanggal lebih awal.
 
-## 60. Sedang
+## 60. Sedang — ID 46960
 
 Wawancara dilakukan pada 2024. Bu Ayu berkata perpustakaan mulai melayani warga “sekitar lima tahun lalu”. Kalimat laporan yang menjaga tingkat kepastian keterangannya ialah ....
 
-A. layanan pasti mulai tepat pada awal Januari 2019.
-B. menurut perkiraan Bu Ayu, layanan mulai sekitar 2019; tahun tepat masih perlu diperiksa.
-C. cerita tidak memberi petunjuk waktu apa pun sehingga seluruhnya harus dihapus.
-D. layanan baru mulai 2024 karena itu tanggal wawancara.
+- **A.** layanan pasti mulai tepat pada awal Januari 2019.
+- **B.** menurut perkiraan Bu Ayu, layanan mulai sekitar 2019; tahun tepat masih perlu diperiksa.
+- **C.** cerita tidak memberi petunjuk waktu apa pun sehingga seluruhnya harus dihapus.
+- **D.** layanan baru mulai 2024 karena itu tanggal wawancara.
 
 **Kunci: B.** Lima tahun sebelum 2024 mengarah pada 2019, tetapi kata sekitar menandai perkiraan. Laporan perlu mempertahankan sifat perkiraan serta asal keterangan, bukan mengubahnya menjadi tanggal tepat yang tidak dikatakan narasumber.
 
-## 61. Sulit
+## 61. Sulit — ID 102139
 
 Rujukan Museum Sumpah Pemuda menjelaskan Kongres Pemuda Kedua berlangsung 27–28 Oktober 1928. Rapat pertama berlangsung malam 27 Oktober, rapat kedua pagi 28 Oktober, rapat ketiga sore 28 Oktober. Menjelang penutupan diperdengarkan Indonesia Raya melalui biola, kemudian dibacakan keputusan kongres. Keterangan ini dipakai untuk menyusun kronologi, tanpa mengutip pidato peserta.
 
@@ -686,272 +688,272 @@ Urutan yang sesuai keterangan ialah ....
 
 
 
-A. rapat 1→2→3→lagu→keputusan
-B. rapat kedua–rapat pertama–keputusan–lagu
-C. lagu–rapat pertama–rapat kedua–keputusan
-D. keputusan–rapat ketiga–rapat pertama
+- **A.** rapat 1→2→3→lagu→keputusan
+- **B.** rapat kedua–rapat pertama–keputusan–lagu
+- **C.** lagu–rapat pertama–rapat kedua–keputusan
+- **D.** keputusan–rapat ketiga–rapat pertama
 
 **Kunci: A.** Keterangan waktu serta urutan menjelang penutupan memberi hubungan berurutan itu. Tidak perlu menebak jam tepat yang belum diberikan.
 
-## 62. Sulit
+## 62. Sulit — ID 102140
 
 Rujukan Museum Sumpah Pemuda menjelaskan Kongres Pemuda Kedua berlangsung 27–28 Oktober 1928. Rapat pertama berlangsung malam 27 Oktober, rapat kedua pagi 28 Oktober, rapat ketiga sore 28 Oktober. Menjelang penutupan diperdengarkan Indonesia Raya melalui biola, kemudian dibacakan keputusan kongres. Keterangan ini dipakai untuk menyusun kronologi, tanpa mengutip pidato peserta.
 
 Dua foto berlabel “28 Oktober 1928” saja belum menentukan ....
 
-A. perlunya petunjuk tambahan untuk urutan
-B. mana yang pagi dan mana yang sore
-C. tahun pada label yang dinyatakan
-D. bahwa keduanya memiliki tanggal sama
+- **A.** perlunya petunjuk tambahan untuk urutan
+- **B.** mana yang pagi dan mana yang sore
+- **C.** tahun pada label yang dinyatakan
+- **D.** bahwa keduanya memiliki tanggal sama
 
 **Kunci: B.** Satu tanggal mencakup beberapa rapat. Perlu keterangan waktu atau isi yang dapat dicocokkan sebelum mengurutkan kedua foto.
 
-## 63. Sulit
+## 63. Sulit — ID 102141
 
 Rujukan Museum Sumpah Pemuda menjelaskan Kongres Pemuda Kedua berlangsung 27–28 Oktober 1928. Rapat pertama berlangsung malam 27 Oktober, rapat kedua pagi 28 Oktober, rapat ketiga sore 28 Oktober. Menjelang penutupan diperdengarkan Indonesia Raya melalui biola, kemudian dibacakan keputusan kongres. Keterangan ini dipakai untuk menyusun kronologi, tanpa mengutip pidato peserta.
 
 Mengapa keputusan kongres tidak tepat diringkas sebagai menghapus semua perbedaan budaya?
 
-A. perbedaan pasti menghentikan semua kerja sama
-B. keputusan hanya membahas warna seragam
-C. persatuan tidak mengharuskan semua latar menjadi sama
-D. semua peserta berasal dari satu keluarga
+- **A.** perbedaan pasti menghentikan semua kerja sama
+- **B.** keputusan hanya membahas warna seragam
+- **C.** persatuan tidak mengharuskan semua latar menjadi sama
+- **D.** semua peserta berasal dari satu keluarga
 
 **Kunci: C.** Kongres mempertemukan pemuda berlatar berbeda dalam cita kebangsaan. Kesatuan tidak sama dengan klaim seluruh kebiasaan harus identik.
 
-## 64. Sulit
+## 64. Sulit — ID 102142
 
 Rujukan Museum Sumpah Pemuda menjelaskan Kongres Pemuda Kedua berlangsung 27–28 Oktober 1928. Rapat pertama berlangsung malam 27 Oktober, rapat kedua pagi 28 Oktober, rapat ketiga sore 28 Oktober. Menjelang penutupan diperdengarkan Indonesia Raya melalui biola, kemudian dibacakan keputusan kongres. Keterangan ini dipakai untuk menyusun kronologi, tanpa mengutip pidato peserta.
 
 Untuk menilai siapa yang menyampaikan suatu gagasan, data tambahan yang diperlukan ialah ....
 
-A. warna bingkai foto saja
-B. jumlah salinan poster
-C. urutan alfabet nama peserta
-D. identitas pembicara dan konteksnya
+- **A.** warna bingkai foto saja
+- **B.** jumlah salinan poster
+- **C.** urutan alfabet nama peserta
+- **D.** identitas pembicara dan konteksnya
 
 **Kunci: D.** Kronologi umum tidak cukup mengatribusikan semua gagasan kepada satu orang. Identitas serta konteks perlu sumber relevan.
 
-## 65. Sulit
+## 65. Sulit — ID 102143
 
 Rujukan Museum Sumpah Pemuda menjelaskan Kongres Pemuda Kedua berlangsung 27–28 Oktober 1928. Rapat pertama berlangsung malam 27 Oktober, rapat kedua pagi 28 Oktober, rapat ketiga sore 28 Oktober. Menjelang penutupan diperdengarkan Indonesia Raya melalui biola, kemudian dibacakan keputusan kongres. Keterangan ini dipakai untuk menyusun kronologi, tanpa mengutip pidato peserta.
 
 Apa batas kesimpulan dari jadwal tiga rapat?
 
-A. jadwal belum memuat seluruh pengalaman peserta
-B. jadwal membuktikan satu sebab tunggal persatuan
-C. semua peserta mengalami hal persis sama
-D. foto tak bertanggal menjadi pasti benar
+- **A.** jadwal belum memuat seluruh pengalaman peserta
+- **B.** jadwal membuktikan satu sebab tunggal persatuan
+- **C.** semua peserta mengalami hal persis sama
+- **D.** foto tak bertanggal menjadi pasti benar
 
 **Kunci: A.** Sumber jadwal menjelaskan rangka acara, bukan semua sudut pandang atau alasan pribadi peserta.
 
-## 66. Sulit
+## 66. Sulit — ID 102144
 
 Dua kartu sejarah Indonesia mencatat Proklamasi Kemerdekaan 17 Agustus 1945 dan penyerahan kedaulatan hasil Konferensi Meja Bundar 27 Desember 1949. Catatan ANRI membedakan masa lembaga kearsipan sebelum serta sesudah kedua tahap itu. Kartu tidak menyatakan bahwa proklamasi baru terjadi pada 1949.
 
 Kesimpulan kronologi yang tepat ialah ....
 
-A. tahun 1945 lebih akhir daripada 1949
-B. proklamasi baru berlangsung 1949
-C. dua kartu pasti membahas satu tanggal identik
-D. proklamasi mendahului tahap 1949
+- **A.** tahun 1945 lebih akhir daripada 1949
+- **B.** proklamasi baru berlangsung 1949
+- **C.** dua kartu pasti membahas satu tanggal identik
+- **D.** proklamasi mendahului tahap 1949
 
 **Kunci: D.** Peristiwa berbeda dapat menjadi tahap berbeda dalam perjuangan. Tahun 1949 tidak mengganti tanggal Proklamasi 1945.
 
-## 67. Sulit
+## 67. Sulit — ID 102145
 
 Dua kartu sejarah Indonesia mencatat Proklamasi Kemerdekaan 17 Agustus 1945 dan penyerahan kedaulatan hasil Konferensi Meja Bundar 27 Desember 1949. Catatan ANRI membedakan masa lembaga kearsipan sebelum serta sesudah kedua tahap itu. Kartu tidak menyatakan bahwa proklamasi baru terjadi pada 1949.
 
 Seorang murid menyebut Indonesia baru memproklamasikan kemerdekaan pada 1949. Perbaikannya ialah ....
 
-A. hapus kartu 1945 agar cocok
-B. ganti kedua tanggal dengan rata-rata tahun
-C. bedakan proklamasi 1945 dari tahap kedaulatan 1949
-D. anggap semua peristiwa politik satu kejadian
+- **A.** hapus kartu 1945 agar cocok
+- **B.** ganti kedua tanggal dengan rata-rata tahun
+- **C.** bedakan proklamasi 1945 dari tahap kedaulatan 1949
+- **D.** anggap semua peristiwa politik satu kejadian
 
 **Kunci: C.** Perbedaan istilah dan tahap harus dipertahankan, bukan melebur tanggal menjadi satu.
 
-## 68. Sulit
+## 68. Sulit — ID 102146
 
 Dua kartu sejarah Indonesia mencatat Proklamasi Kemerdekaan 17 Agustus 1945 dan penyerahan kedaulatan hasil Konferensi Meja Bundar 27 Desember 1949. Catatan ANRI membedakan masa lembaga kearsipan sebelum serta sesudah kedua tahap itu. Kartu tidak menyatakan bahwa proklamasi baru terjadi pada 1949.
 
 Pada 17 Agustus 1949, berapa tahun penuh sejak proklamasi?
 
-A. 4 tahun
-B. 3 tahun
-C. 44 tahun
-D. 5 tahun
+- **A.** 4 tahun
+- **B.** 3 tahun
+- **C.** 44 tahun
+- **D.** 5 tahun
 
 **Kunci: A.** Tanggal dan bulan sama, selisih 1949−1945=4. Ini berbeda dari menebak lama sampai tanggal 27 Desember.
 
-## 69. Sulit
+## 69. Sulit — ID 102147
 
 Dua kartu sejarah Indonesia mencatat Proklamasi Kemerdekaan 17 Agustus 1945 dan penyerahan kedaulatan hasil Konferensi Meja Bundar 27 Desember 1949. Catatan ANRI membedakan masa lembaga kearsipan sebelum serta sesudah kedua tahap itu. Kartu tidak menyatakan bahwa proklamasi baru terjadi pada 1949.
 
 Apakah urutan waktu saja membuktikan satu peristiwa merupakan satu-satunya penyebab tahap berikutnya?
 
-A. ya; semua yang lebih awal pasti sebab tunggal
-B. tidak; mekanisme dan kondisi perlu bukti
-C. ya; tanggal sudah memuat seluruh alasan
-D. tidak; kronologi sama sekali tidak berguna
+- **A.** ya; semua yang lebih awal pasti sebab tunggal
+- **B.** tidak; mekanisme dan kondisi perlu bukti
+- **C.** ya; tanggal sudah memuat seluruh alasan
+- **D.** tidak; kronologi sama sekali tidak berguna
 
 **Kunci: B.** Kronologi membantu menilai kemungkinan hubungan, tetapi bukti proses diperlukan untuk penjelasan sebab.
 
-## 70. Sulit
+## 70. Sulit — ID 102148
 
 Dua kartu sejarah Indonesia mencatat Proklamasi Kemerdekaan 17 Agustus 1945 dan penyerahan kedaulatan hasil Konferensi Meja Bundar 27 Desember 1949. Catatan ANRI membedakan masa lembaga kearsipan sebelum serta sesudah kedua tahap itu. Kartu tidak menyatakan bahwa proklamasi baru terjadi pada 1949.
 
 Label pameran yang menjaga dua tahap itu ialah ....
 
-A. seluruh perjuangan hanya terjadi satu hari
-B. dua peristiwa berbeda dengan tanggal dan makna masing-masing
-C. satu peristiwa dengan dua tahun yang dipilih bebas
-D. tahun dokumen selalu menjadi tahun proklamasi
+- **A.** seluruh perjuangan hanya terjadi satu hari
+- **B.** dua peristiwa berbeda dengan tanggal dan makna masing-masing
+- **C.** satu peristiwa dengan dua tahun yang dipilih bebas
+- **D.** tahun dokumen selalu menjadi tahun proklamasi
 
 **Kunci: B.** Keterangan perlu membedakan peristiwa serta menghindari penafsiran bahwa satu tanggal menghapus yang lain.
 
-## 71. Sulit
+## 71. Sulit — ID 102149
 
 Rujukan ANRI menyebut lembaga arsip kolonial didirikan 1892, lalu lembaga diambil pemerintah RI dan bernama Arsip Negeri setelah kemerdekaan 1945. Sumber juga menjelaskan arsip kolonial mempunyai tujuan administrasi pemerintah saat itu. Fokus kajian adalah asal serta tujuan penyimpanan, bukan menganggap setiap dokumen netral sempurna.
 
 Apa yang perlu dipertimbangkan saat memakai arsip administrasi kolonial?
 
-A. semua dokumen pasti mencatat semua pengalaman warga
-B. tujuan serta batas catatan pembuat
-C. arsip tidak mungkin memberi bukti apa pun
-D. dokumen lama otomatis tanpa kepentingan
+- **A.** semua dokumen pasti mencatat semua pengalaman warga
+- **B.** tujuan serta batas catatan pembuat
+- **C.** arsip tidak mungkin memberi bukti apa pun
+- **D.** dokumen lama otomatis tanpa kepentingan
 
 **Kunci: B.** Dokumen dapat berharga sambil terbatas oleh fungsi pembuatnya. Pengalaman yang tidak sesuai kebutuhan administrasi bisa kurang tampak.
 
-## 72. Sulit
+## 72. Sulit — ID 102150
 
 Rujukan ANRI menyebut lembaga arsip kolonial didirikan 1892, lalu lembaga diambil pemerintah RI dan bernama Arsip Negeri setelah kemerdekaan 1945. Sumber juga menjelaskan arsip kolonial mempunyai tujuan administrasi pemerintah saat itu. Fokus kajian adalah asal serta tujuan penyimpanan, bukan menganggap setiap dokumen netral sempurna.
 
 Apakah perubahan pengelola 1945 berarti semua arsip dibuat baru pada 1945?
 
-A. ya; tahun pengelola sama dengan tahun semua peristiwa
-B. tidak; karena tidak ada arsip sebelum 1945
-C. tidak; bahan lama dapat tetap disimpan
-D. ya; setiap pergantian nama menghapus usia dokumen
+- **A.** ya; tahun pengelola sama dengan tahun semua peristiwa
+- **B.** tidak; karena tidak ada arsip sebelum 1945
+- **C.** tidak; bahan lama dapat tetap disimpan
+- **D.** ya; setiap pergantian nama menghapus usia dokumen
 
 **Kunci: C.** Riwayat lembaga, usia bahan serta tanggal peristiwa berbeda. Koleksi dapat melintasi perubahan pengelolaan.
 
-## 73. Sulit
+## 73. Sulit — ID 102151
 
 Rujukan ANRI menyebut lembaga arsip kolonial didirikan 1892, lalu lembaga diambil pemerintah RI dan bernama Arsip Negeri setelah kemerdekaan 1945. Sumber juga menjelaskan arsip kolonial mempunyai tujuan administrasi pemerintah saat itu. Fokus kajian adalah asal serta tujuan penyimpanan, bukan menganggap setiap dokumen netral sempurna.
 
 Untuk mengetahui pengalaman pekerja yang kurang tercatat dalam administrasi, tambahan yang relevan ialah ....
 
-A. menyalin dokumen yang sama lebih banyak
-B. sumber lain tentang pekerja dengan asal yang jelas
-C. membaca hanya judul lemari arsip
-D. menghapus semua catatan resmi tanpa membaca
+- **A.** menyalin dokumen yang sama lebih banyak
+- **B.** sumber lain tentang pekerja dengan asal yang jelas
+- **C.** membaca hanya judul lemari arsip
+- **D.** menghapus semua catatan resmi tanpa membaca
 
 **Kunci: B.** Perspektif tambahan dapat memperluas bukti, tetapi tetap perlu pemeriksaan sumber serta konteks.
 
-## 74. Sulit
+## 74. Sulit — ID 102152
 
 Rujukan ANRI menyebut lembaga arsip kolonial didirikan 1892, lalu lembaga diambil pemerintah RI dan bernama Arsip Negeri setelah kemerdekaan 1945. Sumber juga menjelaskan arsip kolonial mempunyai tujuan administrasi pemerintah saat itu. Fokus kajian adalah asal serta tujuan penyimpanan, bukan menganggap setiap dokumen netral sempurna.
 
 Dua dokumen berbeda pandangan tidak otomatis berarti ....
 
-A. keduanya perlu dibandingkan
-B. cakupan pengalaman dapat berbeda
-C. salah satunya seluruhnya palsu
-D. tujuan penulis dapat berbeda
+- **A.** keduanya perlu dibandingkan
+- **B.** cakupan pengalaman dapat berbeda
+- **C.** salah satunya seluruhnya palsu
+- **D.** tujuan penulis dapat berbeda
 
 **Kunci: C.** Perbedaan dapat berasal dari posisi, tujuan, waktu atau informasi. Keaslian dan ketepatan rincian perlu diuji terpisah.
 
-## 75. Sulit
+## 75. Sulit — ID 102153
 
 Rujukan ANRI menyebut lembaga arsip kolonial didirikan 1892, lalu lembaga diambil pemerintah RI dan bernama Arsip Negeri setelah kemerdekaan 1945. Sumber juga menjelaskan arsip kolonial mempunyai tujuan administrasi pemerintah saat itu. Fokus kajian adalah asal serta tujuan penyimpanan, bukan menganggap setiap dokumen netral sempurna.
 
 Pertanyaan paling tepat untuk membaca sumber secara kritis ialah ....
 
-A. berapa banyak poster memakai judul sama?
-B. apakah penulisnya paling terkenal saja?
-C. siapa, kapan, tujuan dan batas sumber?
-D. apakah kertasnya paling indah?
+- **A.** berapa banyak poster memakai judul sama?
+- **B.** apakah penulisnya paling terkenal saja?
+- **C.** siapa, kapan, tujuan dan batas sumber?
+- **D.** apakah kertasnya paling indah?
 
 **Kunci: C.** Kritik sumber menghubungkan isi dengan asal, tujuan serta cakupan, bukan hanya reputasi atau tampilan.
 
-## 76. Sulit
+## 76. Sulit — ID 102154
 
 Sebelum Kongres Pemuda Kedua, rujukan museum mencatat pertemuan persiapan 3 Mei dan 12 Agustus 1928, lalu kongres dilaksanakan 27–28 Oktober 1928. Pertemuan persiapan membahas panitia, acara, waktu, tempat dan biaya. Semua tanggal tersebut bagian keterangan sejarah, bukan contoh jadwal rekaan.
 
 Apa yang dibedakan oleh tiga kelompok tanggal itu?
 
-A. semua tanggal merupakan hari penutupan
-B. rapat Agustus mengganti seluruh kongres
-C. persiapan lebih dahulu, pelaksanaan kemudian
-D. pertemuan Mei terjadi sesudah Oktober
+- **A.** semua tanggal merupakan hari penutupan
+- **B.** rapat Agustus mengganti seluruh kongres
+- **C.** persiapan lebih dahulu, pelaksanaan kemudian
+- **D.** pertemuan Mei terjadi sesudah Oktober
 
 **Kunci: C.** Tahap perencanaan dan pelaksanaan berbeda. Urutan Mei–Agustus–Oktober sesuai kalender pada tahun sama.
 
-## 77. Sulit
+## 77. Sulit — ID 102155
 
 Sebelum Kongres Pemuda Kedua, rujukan museum mencatat pertemuan persiapan 3 Mei dan 12 Agustus 1928, lalu kongres dilaksanakan 27–28 Oktober 1928. Pertemuan persiapan membahas panitia, acara, waktu, tempat dan biaya. Semua tanggal tersebut bagian keterangan sejarah, bukan contoh jadwal rekaan.
 
 Undangan yang hanya menyebut rencana Oktober, bila berdiri sendiri, membuktikan ....
 
-A. semua peserta hadir lengkap
-B. rencana kegiatan, belum seluruh pelaksanaannya
-C. seluruh acara pasti berlangsung persis
-D. tidak pernah ada persiapan
+- **A.** semua peserta hadir lengkap
+- **B.** rencana kegiatan, belum seluruh pelaksanaannya
+- **C.** seluruh acara pasti berlangsung persis
+- **D.** tidak pernah ada persiapan
 
 **Kunci: B.** Sumber rencana belum sama dengan bukti peristiwa terjadi. Pada kasus ini pelaksanaan didukung keterangan museum yang lain.
 
-## 78. Sulit
+## 78. Sulit — ID 102156
 
 Sebelum Kongres Pemuda Kedua, rujukan museum mencatat pertemuan persiapan 3 Mei dan 12 Agustus 1928, lalu kongres dilaksanakan 27–28 Oktober 1928. Pertemuan persiapan membahas panitia, acara, waktu, tempat dan biaya. Semua tanggal tersebut bagian keterangan sejarah, bukan contoh jadwal rekaan.
 
 Mengapa catatan biaya dapat membantu memahami penyelenggaraan kongres?
 
-A. membuat tanggal rapat tidak diperlukan
-B. membuktikan semua peserta punya pendapat identik
-C. menjelaskan dukungan sumber daya kegiatan
-D. menggantikan seluruh isi keputusan
+- **A.** membuat tanggal rapat tidak diperlukan
+- **B.** membuktikan semua peserta punya pendapat identik
+- **C.** menjelaskan dukungan sumber daya kegiatan
+- **D.** menggantikan seluruh isi keputusan
 
 **Kunci: C.** Peristiwa sosial melibatkan persiapan serta sumber daya, bukan hanya hasil akhir. Satu jenis catatan memberi sisi tertentu.
 
-## 79. Sulit
+## 79. Sulit — ID 102157
 
 Sebelum Kongres Pemuda Kedua, rujukan museum mencatat pertemuan persiapan 3 Mei dan 12 Agustus 1928, lalu kongres dilaksanakan 27–28 Oktober 1928. Pertemuan persiapan membahas panitia, acara, waktu, tempat dan biaya. Semua tanggal tersebut bagian keterangan sejarah, bukan contoh jadwal rekaan.
 
 Pameran hanya menampilkan keputusan akhir. Kekurangannya untuk kajian proses ialah ....
 
-A. keputusan akhir tidak punya arti sejarah
-B. tanggal final harus dihapus
-C. tahapan persiapan serta pembahasan kurang terlihat
-D. semua sumber proses pasti keliru
+- **A.** keputusan akhir tidak punya arti sejarah
+- **B.** tanggal final harus dihapus
+- **C.** tahapan persiapan serta pembahasan kurang terlihat
+- **D.** semua sumber proses pasti keliru
 
 **Kunci: C.** Memilih hasil akhir dapat berguna, tetapi belum menjelaskan bagaimana peristiwa disiapkan serta dijalankan.
 
-## 80. Sulit
+## 80. Sulit — ID 102158
 
 Sebelum Kongres Pemuda Kedua, rujukan museum mencatat pertemuan persiapan 3 Mei dan 12 Agustus 1928, lalu kongres dilaksanakan 27–28 Oktober 1928. Pertemuan persiapan membahas panitia, acara, waktu, tempat dan biaya. Semua tanggal tersebut bagian keterangan sejarah, bukan contoh jadwal rekaan.
 
 Cara menggabungkan sumber persiapan dan pelaksanaan ialah ....
 
-A. tandai jenis tahap serta bukti tiap keterangan
-B. rata-ratakan tanggal agar satu angka
-C. hapus rincian yang tidak muat satu kalimat
-D. anggap semua dokumen dibuat hari sama
+- **A.** tandai jenis tahap serta bukti tiap keterangan
+- **B.** rata-ratakan tanggal agar satu angka
+- **C.** hapus rincian yang tidak muat satu kalimat
+- **D.** anggap semua dokumen dibuat hari sama
 
 **Kunci: A.** Penggabungan menjaga hubungan dan perbedaan informasi, bukan melebur tahap yang berbeda menjadi satu.
 
-## 81. Sulit
+## 81. Sulit — ID 113026
 
 Catatan rekaan 1900 hanya mencakup wilayah P dan tidak menyebut kejadian di Q. Mengapa ketiadaan sebutan belum membuktikan kejadian di Q tidak ada?
 
-A. sumber terbatas tidak dapat dipakai sama sekali.
-B. cakupan sumber mungkin tidak memuat wilayah Q.
-C. semua sumber wajib mencatat semua tempat.
-D. kejadian tanpa catatan pasti terjadi.
+- **A.** sumber terbatas tidak dapat dipakai sama sekali.
+- **B.** cakupan sumber mungkin tidak memuat wilayah Q.
+- **C.** semua sumber wajib mencatat semua tempat.
+- **D.** kejadian tanpa catatan pasti terjadi.
 
 **Kunci: B.** Tidak disebut berbeda dari terbukti tidak terjadi; cakupan dan tujuan pencatatan perlu diperiksa.
 
-## 82. Sulit
+## 82. Sulit — ID 113027
 
 Empat kejadian rekaan A,B,C,D pada studi 1900 mempunyai syarat A sebelum C, B sebelum C; D bebas. Ada berapa urutan relatif yang mungkin?
 
@@ -961,207 +963,207 @@ Empat kejadian rekaan A,B,C,D pada studi 1900 mempunyai syarat A sebelum C, B se
 
 
 
-A. 9
-B. 8
-C. 7
-D. 10
+- **A.** 9
+- **B.** 8
+- **C.** 7
+- **D.** 10
 
 **Kunci: B.** Dari 24 urutan, C harus terakhir di antara A,B,C. Dua dari enam urutan relatif tiga unsur memenuhi, jadi 24/3=8.
 
-## 83. Sulit
+## 83. Sulit — ID 113028
 
 Dua saksi peristiwa rekaan 1900 berbeda penekanan, tetapi tidak berbeda pada semua fakta. Langkah paling beralasan ialah …
 
-A. menganggap semua perbedaan berarti kebohongan.
-B. membandingkan posisi, tujuan, dan bukti setiap pernyataan.
-C. memilih sumber paling panjang tanpa kritik.
-D. menggabungkan isi seolah tidak ada perbedaan.
+- **A.** menganggap semua perbedaan berarti kebohongan.
+- **B.** membandingkan posisi, tujuan, dan bukti setiap pernyataan.
+- **C.** memilih sumber paling panjang tanpa kritik.
+- **D.** menggabungkan isi seolah tidak ada perbedaan.
 
 **Kunci: B.** Perbedaan perspektif perlu dibedakan dari pertentangan fakta dan dinilai dengan kritik sumber yang sesuai.
 
-## 84. Sulit
+## 84. Sulit — ID 113029
 
 P berlangsung paling lambat 1904; Q selalu dua tahun setelah P. Q tercatat paling awal 1903. Ada berapa tahun P yang masih mungkin?
 
-A. 4
-B. 3
-C. 5
-D. 6
+- **A.** 4
+- **B.** 3
+- **C.** 5
+- **D.** 6
 
 **Kunci: A.** Q≥year+3 memberi P≥year+1. Bersama P≤year+4 ada empat tahun yang mungkin.
 
-## 85. Sulit
+## 85. Sulit — ID 113030
 
 Catatan rekaan 1901 hanya mencakup wilayah P dan tidak menyebut kejadian di Q. Mengapa ketiadaan sebutan belum membuktikan kejadian di Q tidak ada?
 
-A. semua sumber wajib mencatat semua tempat.
-B. kejadian tanpa catatan pasti terjadi.
-C. sumber terbatas tidak dapat dipakai sama sekali.
-D. cakupan sumber mungkin tidak memuat wilayah Q.
+- **A.** semua sumber wajib mencatat semua tempat.
+- **B.** kejadian tanpa catatan pasti terjadi.
+- **C.** sumber terbatas tidak dapat dipakai sama sekali.
+- **D.** cakupan sumber mungkin tidak memuat wilayah Q.
 
 **Kunci: D.** Tidak disebut berbeda dari terbukti tidak terjadi; cakupan dan tujuan pencatatan perlu diperiksa.
 
-## 86. Sulit
+## 86. Sulit — ID 113031
 
 Empat kejadian rekaan A,B,C,D pada studi 1901 mempunyai syarat A sebelum C, B sebelum C; D bebas. Ada berapa urutan relatif yang mungkin?
 
-A. 9
-B. 8
-C. 10
-D. 7
+- **A.** 9
+- **B.** 8
+- **C.** 10
+- **D.** 7
 
 **Kunci: B.** Dari 24 urutan, C harus terakhir di antara A,B,C. Dua dari enam urutan relatif tiga unsur memenuhi, jadi 24/3=8.
 
-## 87. Sulit
+## 87. Sulit — ID 113032
 
 Dua saksi peristiwa rekaan 1901 berbeda penekanan, tetapi tidak berbeda pada semua fakta. Langkah paling beralasan ialah …
 
-A. membandingkan posisi, tujuan, dan bukti setiap pernyataan.
-B. menggabungkan isi seolah tidak ada perbedaan.
-C. memilih sumber paling panjang tanpa kritik.
-D. menganggap semua perbedaan berarti kebohongan.
+- **A.** membandingkan posisi, tujuan, dan bukti setiap pernyataan.
+- **B.** menggabungkan isi seolah tidak ada perbedaan.
+- **C.** memilih sumber paling panjang tanpa kritik.
+- **D.** menganggap semua perbedaan berarti kebohongan.
 
 **Kunci: A.** Perbedaan perspektif perlu dibedakan dari pertentangan fakta dan dinilai dengan kritik sumber yang sesuai.
 
-## 88. Sulit
+## 88. Sulit — ID 113033
 
 P berlangsung paling lambat 1905; Q selalu dua tahun setelah P. Q tercatat paling awal 1904. Ada berapa tahun P yang masih mungkin?
 
-A. 5
-B. 4
-C. 6
-D. 3
+- **A.** 5
+- **B.** 4
+- **C.** 6
+- **D.** 3
 
 **Kunci: B.** Q≥year+3 memberi P≥year+1. Bersama P≤year+4 ada empat tahun yang mungkin.
 
-## 89. Sulit
+## 89. Sulit — ID 113034
 
 Catatan rekaan 1902 hanya mencakup wilayah P dan tidak menyebut kejadian di Q. Mengapa ketiadaan sebutan belum membuktikan kejadian di Q tidak ada?
 
-A. sumber terbatas tidak dapat dipakai sama sekali.
-B. semua sumber wajib mencatat semua tempat.
-C. kejadian tanpa catatan pasti terjadi.
-D. cakupan sumber mungkin tidak memuat wilayah Q.
+- **A.** sumber terbatas tidak dapat dipakai sama sekali.
+- **B.** semua sumber wajib mencatat semua tempat.
+- **C.** kejadian tanpa catatan pasti terjadi.
+- **D.** cakupan sumber mungkin tidak memuat wilayah Q.
 
 **Kunci: D.** Tidak disebut berbeda dari terbukti tidak terjadi; cakupan dan tujuan pencatatan perlu diperiksa.
 
-## 90. Sulit
+## 90. Sulit — ID 113035
 
 Empat kejadian rekaan A,B,C,D pada studi 1902 mempunyai syarat A sebelum C, B sebelum C; D bebas. Ada berapa urutan relatif yang mungkin?
 
-A. 7
-B. 10
-C. 8
-D. 9
+- **A.** 7
+- **B.** 10
+- **C.** 8
+- **D.** 9
 
 **Kunci: C.** Dari 24 urutan, C harus terakhir di antara A,B,C. Dua dari enam urutan relatif tiga unsur memenuhi, jadi 24/3=8.
 
-## 91. Sulit
+## 91. Sulit — ID 113036
 
 Dua saksi peristiwa rekaan 1902 berbeda penekanan, tetapi tidak berbeda pada semua fakta. Langkah paling beralasan ialah …
 
-A. menggabungkan isi seolah tidak ada perbedaan.
-B. membandingkan posisi, tujuan, dan bukti setiap pernyataan.
-C. memilih sumber paling panjang tanpa kritik.
-D. menganggap semua perbedaan berarti kebohongan.
+- **A.** menggabungkan isi seolah tidak ada perbedaan.
+- **B.** membandingkan posisi, tujuan, dan bukti setiap pernyataan.
+- **C.** memilih sumber paling panjang tanpa kritik.
+- **D.** menganggap semua perbedaan berarti kebohongan.
 
 **Kunci: B.** Perbedaan perspektif perlu dibedakan dari pertentangan fakta dan dinilai dengan kritik sumber yang sesuai.
 
-## 92. Sulit
+## 92. Sulit — ID 113037
 
 P berlangsung paling lambat 1906; Q selalu dua tahun setelah P. Q tercatat paling awal 1905. Ada berapa tahun P yang masih mungkin?
 
-A. 4
-B. 5
-C. 3
-D. 6
+- **A.** 4
+- **B.** 5
+- **C.** 3
+- **D.** 6
 
 **Kunci: A.** Q≥year+3 memberi P≥year+1. Bersama P≤year+4 ada empat tahun yang mungkin.
 
-## 93. Sulit
+## 93. Sulit — ID 113038
 
 Catatan rekaan 1903 hanya mencakup wilayah P dan tidak menyebut kejadian di Q. Mengapa ketiadaan sebutan belum membuktikan kejadian di Q tidak ada?
 
-A. kejadian tanpa catatan pasti terjadi.
-B. cakupan sumber mungkin tidak memuat wilayah Q.
-C. sumber terbatas tidak dapat dipakai sama sekali.
-D. semua sumber wajib mencatat semua tempat.
+- **A.** kejadian tanpa catatan pasti terjadi.
+- **B.** cakupan sumber mungkin tidak memuat wilayah Q.
+- **C.** sumber terbatas tidak dapat dipakai sama sekali.
+- **D.** semua sumber wajib mencatat semua tempat.
 
 **Kunci: B.** Tidak disebut berbeda dari terbukti tidak terjadi; cakupan dan tujuan pencatatan perlu diperiksa.
 
-## 94. Sulit
+## 94. Sulit — ID 113039
 
 Empat kejadian rekaan A,B,C,D pada studi 1903 mempunyai syarat A sebelum C, B sebelum C; D bebas. Ada berapa urutan relatif yang mungkin?
 
-A. 9
-B. 10
-C. 8
-D. 7
+- **A.** 9
+- **B.** 10
+- **C.** 8
+- **D.** 7
 
 **Kunci: C.** Dari 24 urutan, C harus terakhir di antara A,B,C. Dua dari enam urutan relatif tiga unsur memenuhi, jadi 24/3=8.
 
-## 95. Sulit
+## 95. Sulit — ID 113040
 
 Dua saksi peristiwa rekaan 1903 berbeda penekanan, tetapi tidak berbeda pada semua fakta. Langkah paling beralasan ialah …
 
-A. memilih sumber paling panjang tanpa kritik.
-B. membandingkan posisi, tujuan, dan bukti setiap pernyataan.
-C. menganggap semua perbedaan berarti kebohongan.
-D. menggabungkan isi seolah tidak ada perbedaan.
+- **A.** memilih sumber paling panjang tanpa kritik.
+- **B.** membandingkan posisi, tujuan, dan bukti setiap pernyataan.
+- **C.** menganggap semua perbedaan berarti kebohongan.
+- **D.** menggabungkan isi seolah tidak ada perbedaan.
 
 **Kunci: B.** Perbedaan perspektif perlu dibedakan dari pertentangan fakta dan dinilai dengan kritik sumber yang sesuai.
 
-## 96. Sulit
+## 96. Sulit — ID 113041
 
 P berlangsung paling lambat 1907; Q selalu dua tahun setelah P. Q tercatat paling awal 1906. Ada berapa tahun P yang masih mungkin?
 
-A. 6
-B. 5
-C. 4
-D. 3
+- **A.** 6
+- **B.** 5
+- **C.** 4
+- **D.** 3
 
 **Kunci: C.** Q≥year+3 memberi P≥year+1. Bersama P≤year+4 ada empat tahun yang mungkin.
 
-## 97. Sulit
+## 97. Sulit — ID 113042
 
 Catatan rekaan 1904 hanya mencakup wilayah P dan tidak menyebut kejadian di Q. Mengapa ketiadaan sebutan belum membuktikan kejadian di Q tidak ada?
 
-A. sumber terbatas tidak dapat dipakai sama sekali.
-B. cakupan sumber mungkin tidak memuat wilayah Q.
-C. semua sumber wajib mencatat semua tempat.
-D. kejadian tanpa catatan pasti terjadi.
+- **A.** sumber terbatas tidak dapat dipakai sama sekali.
+- **B.** cakupan sumber mungkin tidak memuat wilayah Q.
+- **C.** semua sumber wajib mencatat semua tempat.
+- **D.** kejadian tanpa catatan pasti terjadi.
 
 **Kunci: B.** Tidak disebut berbeda dari terbukti tidak terjadi; cakupan dan tujuan pencatatan perlu diperiksa.
 
-## 98. Sulit
+## 98. Sulit — ID 113043
 
 Empat kejadian rekaan A,B,C,D pada studi 1904 mempunyai syarat A sebelum C, B sebelum C; D bebas. Ada berapa urutan relatif yang mungkin?
 
-A. 8
-B. 7
-C. 9
-D. 10
+- **A.** 8
+- **B.** 7
+- **C.** 9
+- **D.** 10
 
 **Kunci: A.** Dari 24 urutan, C harus terakhir di antara A,B,C. Dua dari enam urutan relatif tiga unsur memenuhi, jadi 24/3=8.
 
-## 99. Sulit
+## 99. Sulit — ID 113044
 
 Dua saksi peristiwa rekaan 1904 berbeda penekanan, tetapi tidak berbeda pada semua fakta. Langkah paling beralasan ialah …
 
-A. membandingkan posisi, tujuan, dan bukti setiap pernyataan.
-B. menganggap semua perbedaan berarti kebohongan.
-C. memilih sumber paling panjang tanpa kritik.
-D. menggabungkan isi seolah tidak ada perbedaan.
+- **A.** membandingkan posisi, tujuan, dan bukti setiap pernyataan.
+- **B.** menganggap semua perbedaan berarti kebohongan.
+- **C.** memilih sumber paling panjang tanpa kritik.
+- **D.** menggabungkan isi seolah tidak ada perbedaan.
 
 **Kunci: A.** Perbedaan perspektif perlu dibedakan dari pertentangan fakta dan dinilai dengan kritik sumber yang sesuai.
 
-## 100. Sulit
+## 100. Sulit — ID 113045
 
 P berlangsung paling lambat 1908; Q selalu dua tahun setelah P. Q tercatat paling awal 1907. Ada berapa tahun P yang masih mungkin?
 
-A. 5
-B. 3
-C. 4
-D. 6
+- **A.** 5
+- **B.** 3
+- **C.** 4
+- **D.** 6
 
 **Kunci: C.** Q≥year+3 memberi P≥year+1. Bersama P≤year+4 ada empat tahun yang mungkin.

@@ -1,1111 +1,1108 @@
-# Soal dan pembahasan — 02-lagu-indonesia-raya
+# Lagu Indonesia Raya — Pendidikan Pancasila kelas 1 SD
 
-## 1. Mudah
+Revisi bahasa 5 Desember 2026. Materi mengenalkan lagu kebangsaan, pencipta, sejarah, penyajian, penggunaan, penghormatan, dan kebersamaan. Gambar pada soal 2 merupakan ilustrasi, bukan rekaman yang dapat disimak. Latihan menyanyi dan menyimak lagu secara langsung tetap diperlukan.
 
-Apa judul lagu kebangsaan Indonesia?
+## 1. Mudah — ID 9008
 
-A. Hari Merdeka
-B. Naik Delman
-C. Indonesia Raya
-D. Garuda di Dadaku
+Pada buku upacara ada tempat kosong di samping tulisan “Lagu kebangsaan Republik Indonesia”. Judul apa yang perlu diisi?
 
-**Kunci: C.** Lagu kebangsaan negara Indonesia berjudul Indonesia Raya.
+- **A.** Hari Merdeka
+- **B.** Bagimu Negeri
+- **C.** Indonesia Raya
+- **D.** Maju Tak Gentar
 
-## 2. Mudah
+**Kunci: C.** Indonesia Raya adalah lagu kebangsaan Indonesia. Lagu nasional lainnya juga dapat mengungkapkan rasa cinta tanah air, tetapi bukan lagu kebangsaan yang ditetapkan.
 
+## 2. Mudah — ID 9010
 
 
-![Ilustrasi soal](gambar/ditinjau-002-1.png)
 
+![Kartu ilustrasi penyajian lagu kebangsaan](gambar/ditinjau-002-1.png)
 
-Lagu Indonesia Raya merupakan lagu kebangsaan negara ...
 
-A. Malaysia
-B. Jepang
-C. Australia
-D. Indonesia
+Kartu belajar menampilkan pengeras suara. Dalam kegiatan nyata, jika alat itu memperdengarkan musik Indonesia Raya tanpa suara penyanyi, lagu apa yang sedang diperdengarkan?
 
-**Kunci: D.** Indonesia Raya adalah lagu kebangsaan Indonesia.
+- **A.** lagu kebangsaan negara lain
+- **B.** lagu anak yang baru
+- **C.** aba-aba upacara tanpa musik
+- **D.** lagu kebangsaan dalam bentuk musik tanpa nyanyian
 
-## 3. Mudah
+**Kunci: D.** Indonesia Raya dapat diperdengarkan dalam bentuk instrumental, yaitu musik tanpa nyanyian. Kartu ini merupakan gambar, bukan rekaman yang dapat didengar.
 
-Saat lagu Indonesia Raya diperdengarkan pada upacara, sikap yang baik adalah ...
+## 3. Mudah — ID 9012
 
-A. Bersikap tertib dan menghormati
-B. Berteriak mengobrol
-C. Berlari bermain bola
-D. Menyalakan musik lain
+Ketika Indonesia Raya mulai diperdengarkan pada upacara, Beni mampu berdiri dan berada dalam barisan. Sikap yang tepat adalah ...
 
-**Kunci: A.** Kita menunjukkan hormat dengan bersikap tertib saat lagu kebangsaan.
+- **A.** berdiri tegak dengan hormat
+- **B.** duduk sambil mengobrol
+- **C.** berjalan mengelilingi lapangan
+- **D.** mengikuti permainan teman
 
-## 4. Mudah
+**Kunci: A.** Sikap berdiri tegak dengan hormat dilakukan ketika lagu kebangsaan diperdengarkan atau dinyanyikan. Ketentuan ini ada pada UU 24/2009 Pasal 62.
 
-Di sekolah, kapan murid dapat mendengar lagu kebangsaan?
+## 4. Mudah — ID 9014
 
-A. Hanya ketika sedang tidur
-B. Saat kegiatan upacara bendera
-C. Saat bel istirahat saja
-D. Saat pertandingan pribadi di rumah
+Siapakah yang menggubah lagu kebangsaan Indonesia?
 
-**Kunci: B.** Lagu kebangsaan sering dinyanyikan atau diperdengarkan saat upacara.
+- **A.** Ki Hajar Dewantara
+- **B.** Wage Rudolf Supratman
+- **C.** R.A. Kartini
+- **D.** Mohammad Hatta
 
-## 5. Mudah
+**Kunci: B.** Pencipta lagu Indonesia Raya adalah Wage Rudolf Supratman, yang dikenal juga dengan nama W.R. Supratman.
 
-Saat menyanyikan Indonesia Raya, kita sedang menghormati negara ....
+## 5. Mudah — ID 9016
 
-A. Satu ruang kelas
-B. Satu keluarga tertentu
-C. Indonesia
-D. Sebuah kelompok bermain saja
+Pada upacara sekolah, petugas menaikkan Merah Putih. Lagu kebangsaan yang dinyanyikan untuk menghormati bendera itu ialah ...
 
-**Kunci: C.** Indonesia Raya adalah lagu kebangsaan Indonesia.
+- **A.** lagu mars sekolah
+- **B.** lagu ulang tahun
+- **C.** Indonesia Raya
+- **D.** lagu permainan tepuk tangan
 
-## 6. Mudah
+**Kunci: C.** Indonesia Raya dinyanyikan atau diperdengarkan pada upacara penaikan bendera negara sebagai penghormatan kepada Merah Putih.
 
-Ketika teman menyanyikan lagu kebangsaan, apa yang menunjukkan kita menghargainya?
+## 6. Mudah — ID 9018
 
-A. Mengejek suaranya
-B. Menutup telinga sambil berteriak
-C. Mengganggu barisan
-D. Mendengarkan atau ikut bernyanyi dengan tertib
+Dina belum hafal lagu kebangsaan. Ia ingin belajar sebelum upacara berikutnya. Kegiatan apa yang paling bermanfaat?
 
-**Kunci: D.** Sikap tertib menjaga suasana hormat dan kebersamaan.
+- **A.** menghafal lagu kesukaan saja
+- **B.** membuat judul baru untuk lagu kebangsaan
+- **C.** menebak setiap kata tanpa mendengarkan contoh
+- **D.** berlatih dengan contoh lagu yang benar dari guru
 
-## 7. Mudah
+**Kunci: D.** Contoh yang benar dan pendampingan guru membantu Dina mengenali kata dan melodi lagu kebangsaan.
 
+## 7. Mudah — ID 9020
 
+Di sudut belajar terdapat bendera Indonesia, gambar Garuda Pancasila, dan kartu judul Indonesia Raya. Sumber apa yang dapat digunakan guru untuk memperdengarkan lagu kebangsaan?
 
-![Ilustrasi soal](gambar/ditinjau-007-1.png)
+- **A.** rekaman atau nyanyian Indonesia Raya
+- **B.** tiang bendera saja
+- **C.** gambar burung Garuda saja
+- **D.** kartu merah dan putih tanpa suara
 
+**Kunci: A.** Lagu dikenali melalui bunyi atau nyanyian. Gambar bendera dan lambang negara merupakan jenis simbol yang berbeda.
 
-Lagu kebangsaan apa yang dinyanyikan saat upacara di sekolah?
+## 8. Mudah — ID 9022
 
-A. Indonesia Raya
-B. Balonku
-C. Pelangi-Pelangi
-D. Cicak di Dinding
+Guru bercerita bahwa W.R. Supratman memainkan Indonesia Raya pada Kongres Pemuda II tahun 1928. Alat musik yang ia gunakan adalah ...
 
-**Kunci: A.** Indonesia Raya ialah lagu kebangsaan, sedangkan pilihan lain lagu anak.
+- **A.** kendang
+- **B.** biola
+- **C.** angklung
+- **D.** seruling
 
-## 8. Mudah
+**Kunci: B.** Riwayat Museum Sumpah Pemuda mencatat lagu tersebut pertama kali diperdengarkan kepada peserta kongres melalui permainan biola W.R. Supratman.
 
-Jika teman bertanya nama lagu kebangsaan Indonesia, jawaban yang tepat ialah ...
+## 9. Mudah — ID 9024
 
-A. Bhinneka Tunggal Ika
-B. Indonesia Raya
-C. Bendera Merah Putih
-D. Garuda Pancasila
+Ani menyukai lagu daerahnya dan Rio menyukai lagu daerah lain. Lagu kebangsaan yang mewakili mereka sebagai anak Indonesia adalah ...
 
-**Kunci: B.** Indonesia Raya adalah nama lagu, Merah Putih bendera, dan Garuda lambang negara.
+- **A.** lagu daerah Ani saja
+- **B.** lagu daerah Rio saja
+- **C.** Indonesia Raya
+- **D.** lagu yang dipilih bergantian setiap hari
 
-## 9. Mudah
+**Kunci: C.** Kesukaan pribadi dan lagu daerah dapat berbeda. Indonesia Raya tetap menjadi identitas kebangsaan bersama.
 
-Apa yang sebaiknya tidak dilakukan ketika lagu kebangsaan sedang diputar di sekolah?
+## 10. Mudah — ID 9026
 
-A. Mendengarkan dengan tenang
-B. Mengikuti kegiatan bersama
-C. Bermain dan mengganggu teman
-D. Berdiri tertib bila diminta guru
+Di kartu kegiatan tertulis “Indonesia Ria”. Guru meminta murid menuliskan judul yang tepat tanpa mengganti kata pertama. Apa judulnya?
 
-**Kunci: C.** Mengganggu kegiatan tidak menunjukkan sikap hormat.
+- **A.** Indonesia Rasa
+- **B.** Indonesia Ria
+- **C.** Indonesia Ceria
+- **D.** Indonesia Raya
 
-## 10. Mudah
+**Kunci: D.** Kata pertama Indonesia sudah benar. Judul lagu kebangsaan yang tepat adalah Indonesia Raya.
 
-Indonesia Raya disebut lagu kebangsaan karena ...
+## 11. Mudah — ID 66762
 
-A. Dinyanyikan hanya oleh satu orang
-B. Merupakan lagu permainan kelas
-C. Berisi nama semua murid
-D. Menjadi lagu yang mewakili bangsa Indonesia
+Kelompok kelas satu hendak bernyanyi Indonesia Raya dalam latihan. Guru mengangkat tangan sebagai tanda untuk bersiap. Apa yang dilakukan sampai tanda mulai diberikan?
 
-**Kunci: D.** Lagu kebangsaan menjadi identitas bersama negara.
+- **A.** mulai lebih dahulu dari teman
+- **B.** meninggalkan tempat bernyanyi
+- **C.** bersiap dan memperhatikan guru
+- **D.** mengajak teman memilih lagu lain
 
-## 11. Mudah
+**Kunci: C.** Mengikuti tanda guru membantu anak-anak memulai latihan pada waktu yang sama.
 
-Guru menuliskan judul lagu kebangsaan Indonesia. Tulisan yang tepat ialah ...
+## 12. Mudah — ID 66764
 
-A. Naik Delman
-B. Balonku
-C. Indonesia Raya
-D. Pelangi
+Saat upacara, Lia belum hafal semua kata Indonesia Raya. Apakah ia masih dapat mengikuti penghormatan?
 
-**Kunci: C.** Indonesia Raya adalah judul lagu kebangsaan Indonesia.
+- **A.** tidak, ia harus keluar dari barisan
+- **B.** ya, tetap bersikap hormat dan menyimak
+- **C.** tidak, hanya anak yang hafal boleh hadir
+- **D.** ya, tetapi ia harus mengarang kata yang lupa
 
-## 12. Mudah
+**Kunci: B.** Belum hafal bukan alasan meninggalkan kegiatan atau mengganti lirik sesuka hati. Lia dapat menyimak dengan hormat dan belajar setelahnya.
 
-Lagu Indonesia Raya merupakan salah satu ...
+## 13. Mudah — ID 66766
 
-A. judul jadwal piket
-B. identitas bangsa Indonesia
-C. nama permainan
-D. aturan kantin
+Pada peringatan Hari Kemerdekaan di sekolah, anak-anak menyanyikan Indonesia Raya. Negara manakah yang sedang mereka hormati melalui lagu kebangsaan itu?
 
-**Kunci: B.** Lagu kebangsaan menjadi identitas bangsa.
+- **A.** Thailand
+- **B.** Indonesia
+- **C.** Australia
+- **D.** Jepang
 
-## 13. Mudah
+**Kunci: B.** Indonesia Raya merupakan lagu kebangsaan Republik Indonesia.
 
-Petugas mengajak kelas bersiap menyanyikan lagu kebangsaan. Sikap yang tepat ialah ...
+## 14. Mudah — ID 66768
 
-A. bermain kejar-kejaran
-B. mengikuti arahan dengan tertib
-C. berteriak mengejek
-D. mengganggu teman
+Riko ingin menceritakan permainan baru kepada Sinta ketika Indonesia Raya sedang diperdengarkan. Kapan waktu yang lebih baik untuk bercerita?
 
-**Kunci: B.** Ketertiban menunjukkan penghargaan saat lagu kebangsaan dinyanyikan.
+- **A.** tepat saat lagu mulai
+- **B.** ketika kelompok sedang bernyanyi
+- **C.** setelah lagu dan penghormatan selesai
+- **D.** sebelum lagu berakhir
 
-## 14. Mudah
+**Kunci: C.** Riko dapat menunggu agar Sinta tidak terganggu saat mengikuti penghormatan.
 
-Bima belum hafal lagu kebangsaan. Ia dapat belajar dengan ...
+## 15. Mudah — ID 66770
 
-A. menertawakan teman
-B. mengganti semua kata sesukanya
-C. bimbingan guru
-D. menolak mendengarkan selamanya
+Pada kartu tokoh tertulis W.R. Supratman. Huruf W.R. merupakan singkatan dari ...
 
-**Kunci: C.** Bimbingan membantu Bima belajar dengan benar.
+- **A.** Wage Rudolf
+- **B.** Wage Raya
+- **C.** Wawan Rudolf
+- **D.** Warga Rakyat
 
-## 15. Mudah
+**Kunci: A.** Nama lengkap pencipta Indonesia Raya adalah Wage Rudolf Supratman.
 
-Indonesia Raya dan Merah Putih sama-sama berkaitan dengan ...
+## 16. Mudah — ID 66772
 
-A. bangsa Indonesia
-B. satu merek sepatu
-C. satu regu permainan saja
-D. menu makan siang
+Saat latihan, suara Tio masih pelan karena baru belajar. Bagaimana teman dapat mendukungnya?
 
-**Kunci: A.** Keduanya merupakan identitas bangsa Indonesia.
+- **A.** ajak berlatih dengan sabar
+- **B.** minta ia keluar dari kelompok
+- **C.** bandingkan suaranya dengan suara orang dewasa untuk mengejeknya
+- **D.** ambil semua kesempatan Tio bernyanyi
 
-## 16. Mudah
+**Kunci: A.** Belajar bersama memberi kesempatan setiap anak berkembang tanpa merasa dipermalukan.
 
-Saat lagu kebangsaan dimulai, obrolan yang tidak perlu sebaiknya ...
+## 17. Mudah — ID 66774
 
-A. dihentikan
-B. diperkeras
-C. dijadikan teriakan
-D. diteruskan untuk mengganggu
+Petugas meminta Nia menunjukkan tempat buku lagu kebangsaan. Buku itu ada di meja guru. Apa yang tepat dilakukan?
 
-**Kunci: A.** Menghentikan obrolan membantu menjaga ketertiban.
+- **A.** tunjukkan buku kepada petugas dengan izin guru
+- **B.** geser alat pemutar tanpa diminta
+- **C.** pilih buku gambar yang tidak berkaitan
+- **D.** bawa buku pulang tanpa memberi tahu
 
-## 17. Mudah
+**Kunci: A.** Nia mengetahui buku yang diperlukan dan dapat membantu sesuai tugasnya dengan menjaga barang bersama.
 
-Lina ingin tahu nama lagu kebangsaan. Kepada siapa ia dapat bertanya di kelas?
+## 18. Mudah — ID 66776
 
-A. guru
-B. akun acak yang meminta alamat
-C. penjual yang tidak dikenal di jalan
-D. orang asing lewat pesan pribadi
+Dua judul disiapkan untuk kegiatan: Indonesia Raya dan Balonku. Kartu mana yang diberi keterangan “lagu anak”, bukan lagu kebangsaan?
 
-**Kunci: A.** Guru merupakan sumber bantuan yang sesuai dalam kegiatan kelas.
+- **A.** Balonku
+- **B.** Indonesia Raya
+- **C.** kedua kartu
+- **D.** tidak satu pun
 
-## 18. Mudah
+**Kunci: A.** Balonku merupakan lagu anak, sedangkan Indonesia Raya adalah lagu kebangsaan Indonesia.
 
-Lagu kebangsaan diperdengarkan dalam kegiatan sekolah. Kita perlu ...
+## 19. Mudah — ID 66778
 
-A. menghargainya
-B. menutup pengeras suara tanpa izin
-C. mengganggu petugas
-D. mengejek nadanya
+Pada latihan, Pak Guru memutar rekaman Indonesia Raya yang dinyanyikan paduan suara. Siapa yang tetap dikenal sebagai pencipta lagunya?
 
-**Kunci: A.** Menghargai lagu kebangsaan merupakan sikap yang tepat.
+- **A.** semua anggota paduan suara
+- **B.** orang yang menekan tombol pemutar
+- **C.** W.R. Supratman
+- **D.** anak yang mendengarkan
 
-## 19. Mudah
+**Kunci: C.** Penyanyi membawakan lagu dan petugas memutar rekamannya. Pencipta Indonesia Raya tetap W.R. Supratman.
 
-Dari daftar judul, mana lagu kebangsaan Indonesia?
+## 20. Mudah — ID 66780
 
-A. Cicak di Dinding
-B. Bintang Kecil
-C. Indonesia Raya
-D. Topi Saya Bundar
+Lagu kebangsaan dinyanyikan oleh warga yang memiliki bermacam-macam bahasa daerah. Apa yang diingatkan Indonesia Raya kepada mereka?
 
-**Kunci: C.** Indonesia Raya merupakan lagu kebangsaan, sedangkan lainnya lagu anak.
+- **A.** mereka harus memiliki lagu daerah yang sama
+- **B.** mereka merupakan bagian dari bangsa Indonesia
+- **C.** mereka berasal dari keluarga yang sama
+- **D.** mereka harus tinggal di kota yang sama
 
-## 20. Mudah
+**Kunci: B.** Lagu kebangsaan mengingatkan identitas dan kebersamaan bangsa; perbedaan daerah tetap dapat dihargai.
 
-Sebelum bernyanyi bersama, petugas memberi aba-aba. Apa yang perlu dilakukan?
+## 21. Mudah — ID 66782
 
-A. menarik baju teman
-B. mendengarkan aba-aba
-C. berlari meninggalkan barisan
-D. mulai sesuka hati
+Lagu kebangsaan sudah berakhir dan guru memberi aba-aba duduk. Apa yang dilakukan Rani?
 
-**Kunci: B.** Mendengarkan membantu kelompok mulai bersama dengan tertib.
+- **A.** terus berdiri sambil menahan teman yang akan duduk
+- **B.** duduk tertib sesuai arahan
+- **C.** berlari keluar sebelum diberi izin
+- **D.** meminta suara rekaman diputar tanpa aba-aba
 
-## 21. Mudah
+**Kunci: B.** Rani menyelesaikan penghormatan dan mengikuti arahan kegiatan berikutnya.
 
-Nara sedang belajar lagu kebangsaan di kelas. Teman yang sudah hafal sebaiknya ...
+## 22. Mudah — ID 66784
 
-A. mengejeknya
-B. membantu dengan sabar
-C. menyembunyikan buku
-D. melarangnya belajar
+Kongres Pemuda II melahirkan peristiwa Sumpah Pemuda, saat Indonesia Raya pertama kali diperdengarkan kepada peserta kongres. Hari Sumpah Pemuda diperingati setiap tanggal ...
 
-**Kunci: B.** Bantuan yang sabar membuat teman dapat belajar.
+- **A.** 17 Agustus
+- **B.** 1 Juni
+- **C.** 28 Oktober
+- **D.** 10 November
 
-## 22. Mudah
+**Kunci: C.** Hari Sumpah Pemuda jatuh pada 28 Oktober. Indonesia Raya diperdengarkan W.R. Supratman dalam Kongres Pemuda II pada 1928.
 
-Reno diminta menyebut judul lagu kebangsaan. Jawaban yang benar adalah ...
+## 23. Mudah — ID 66786
 
-A. Indonesia Pagi
-B. Indonesia Ceria
-C. Indonesia Raya
-D. Indonesia Hijau
+Kartu profil lagu memiliki dua kolom kosong: Judul dan Pencipta. Nama “Wage Rudolf Supratman” harus ditulis pada kolom mana?
 
-**Kunci: C.** Judul yang tepat adalah Indonesia Raya.
+- **A.** Pencipta
+- **B.** Judul
+- **C.** keduanya
+- **D.** nama negara
 
-## 23. Mudah
+**Kunci: A.** Nama itu adalah orang yang menggubah Indonesia Raya, bukan judul lagunya.
 
-Rekaman Indonesia Raya selesai diputar saat latihan. Selanjutnya murid sebaiknya ...
+## 24. Mudah — ID 66788
 
-A. menunggu arahan guru
-B. mendorong teman keluar
-C. menarik kabel
-D. berebut tombol pengeras suara
+Rafa ragu apakah tulisan “Indonesia Raya” di buku merupakan judul yang benar. Siapa di sekolah yang dapat membantunya memeriksa bahan belajar?
 
-**Kunci: A.** Guru mengatur kelanjutan latihan dengan tertib.
+- **A.** teman yang juga menebak
+- **B.** petugas kantin yang sedang menghitung makanan
+- **C.** orang yang tidak mengetahui buku sekolah
+- **D.** guru
 
-## 24. Mudah
+**Kunci: D.** Guru dapat memeriksa sumber belajar yang sesuai dan menjelaskan jawaban kepada Rafa.
 
-Nama pencipta Indonesia Raya ialah ...
+## 25. Mudah — ID 66790
 
-A. Pak Kasur
-B. Ibu Sud
-C. A.T. Mahmud
-D. Wage Rudolf Supratman
+Mira meminjam buku latihan lagu kebangsaan dari kelas. Setelah selesai, ia mendapati sampul buku mulai terlipat. Tanggung jawab Mira adalah ...
 
-**Kunci: D.** Indonesia Raya diciptakan oleh Wage Rudolf Supratman.
+- **A.** menyembunyikannya supaya lipatan tidak terlihat
+- **B.** mengganti sampul dengan tulisan namanya tanpa izin
+- **C.** meninggalkannya di halaman sekolah
+- **D.** merapikan dan mengembalikannya kepada guru
 
-## 25. Mudah
+**Kunci: D.** Buku yang dipinjam perlu dijaga, dirapikan jika aman dilakukan, dan dikembalikan kepada pemiliknya.
 
-Singkatan W.R. pada nama pencipta Indonesia Raya merujuk pada ...
+## 26. Mudah — ID 66792
 
-A. Warna Rapi
-B. Waktu Ronda
-C. Warga Ramah
-D. Wage Rudolf
+Kelas berlatih Indonesia Raya tanpa alat musik. Apakah judul lagu tersebut berubah karena tidak ada piano atau gitar?
 
-**Kunci: D.** W.R. merupakan singkatan nama Wage Rudolf.
+- **A.** ya, berubah menjadi lagu daerah
+- **B.** ya, berubah menjadi lagu permainan
+- **C.** tidak, tetap Indonesia Raya
+- **D.** tidak, tetapi penciptanya berubah
 
-## 26. Mudah
+**Kunci: C.** Lagu kebangsaan dapat dinyanyikan dengan atau tanpa iringan alat musik; identitas lagunya tidak berubah.
 
-Ketika bernyanyi bersama, kita menjaga suara agar ...
+## 27. Mudah — ID 66794
 
-A. menutupi semua suara teman
-B. sengaja merusak irama
-C. sesuai arahan dan tidak mengganggu
-D. menjadi ejekan
+Pada acara perkenalan antarnegara, seorang tamu menyampaikan nama lagu kebangsaannya. Meski judulnya berbeda dari Indonesia Raya, anak-anak dapat ...
 
-**Kunci: C.** Suara digunakan sesuai kegiatan dan arahan guru.
+- **A.** menyebut semua lagu negara lain sebagai lagu anak
+- **B.** menertawakan perbedaan bahasa
+- **C.** meminta tamu mengganti judul dengan Indonesia Raya
+- **D.** mendengarkan dan menghargai dengan sopan
 
-## 27. Mudah
+**Kunci: D.** Menghormati lagu kebangsaan sendiri berjalan bersama penghargaan terhadap identitas negara lain.
 
-Sikap tertib saat menyanyikan lagu kebangsaan dapat dilakukan oleh ...
+## 28. Mudah — ID 66796
 
-A. murid dari satu daerah saja
-B. murid yang bersuara merdu saja
-C. ketua kelas saja
-D. semua murid sesuai kemampuannya
+Ibu guru menyiapkan beberapa rekaman. Sebelum latihan lagu kebangsaan, informasi apa yang perlu dipastikan terlebih dahulu?
 
-**Kunci: D.** Semua murid dapat menunjukkan penghargaan sesuai kemampuan.
+- **A.** rekaman mempunyai gambar sampul paling cerah
+- **B.** nama alat pemutarnya paling panjang
+- **C.** rekaman adalah lagu favorit satu anak
+- **D.** rekaman yang dipilih benar-benar Indonesia Raya
 
-## 28. Mudah
+**Kunci: D.** Latihan memerlukan lagu yang tepat. Judul dan isi rekaman perlu diperiksa, bukan sekadar rupa sampul atau kesukaan pribadi.
 
-Sela ingin mengenali lagu kebangsaan lewat rekaman. Tindakan yang tepat ialah ...
+## 29. Mudah — ID 66798
 
-A. menarik kabel speaker
-B. berbicara keras terus-menerus
-C. mengganti rekaman tanpa izin
-D. menyimak saat guru memutarnya
+Sekolah mengadakan upacara kemudian permainan kelas. Setelah penghormatan Indonesia Raya selesai, guru mengajak anak bernyanyi lagu permainan. Apa yang menunjukkan perbedaan kegiatan itu?
 
-**Kunci: D.** Menyimak membantu mengenali lagu yang dipelajari.
+- **A.** kedua lagu pasti memiliki judul dan tujuan sama
+- **B.** lagu permainan menggantikan Indonesia Raya sebagai lagu kebangsaan
+- **C.** Indonesia Raya digunakan untuk penghormatan negara, lagu permainan untuk kegiatan bermain
+- **D.** Indonesia Raya hanya dapat dipakai untuk permainan
 
-## 29. Mudah
+**Kunci: C.** Lagu kebangsaan mempunyai kedudukan khusus sebagai identitas negara. Lagu permainan dapat digunakan untuk kegiatan kelas tanpa menggantikan kedudukan itu.
 
-Di upacara sekolah, lagu kebangsaan menyatukan peserta sebagai ...
+## 30. Mudah — ID 66800
 
-A. anggota satu keluarga saja
-B. pendukung satu permainan
-C. bagian dari bangsa Indonesia
-D. pembeli satu toko
+Jadwal kegiatan menuliskan “Penghormatan lagu kebangsaan” pada baris kedua dan “Bermain bersama” pada baris terakhir. Pada baris mana judul Indonesia Raya perlu dicantumkan?
 
-**Kunci: C.** Lagu kebangsaan menunjukkan identitas kebangsaan bersama.
+- **A.** baris terakhir
+- **B.** keduanya karena semua kegiatan harus menyanyikannya
+- **C.** baris kedua
+- **D.** tidak ada, karena Indonesia Raya adalah nama bendera
 
-## 30. Mudah
+**Kunci: C.** Indonesia Raya merupakan lagu kebangsaan sehingga sesuai dengan kegiatan penghormatan pada baris kedua.
 
-Buku lagu dipinjamkan untuk latihan Indonesia Raya. Tanggung jawab peminjam ialah ...
+## 31. Sedang — ID 9068
 
-A. merobek bagian judul
-B. mencoret seluruh halaman
-C. menjaga lalu mengembalikannya
-D. menyembunyikannya
+Pada lembar kegiatan upacara, guru menulis “Bendera negara: Sang Merah Putih” dan “Lagu kebangsaan: Indonesia Raya”. Mengapa keduanya tidak dapat saling menggantikan?
 
-**Kunci: C.** Barang pinjaman dirawat dan dikembalikan.
+- **A.** bendera adalah simbol yang diwujudkan dalam bentuk bendera kain atau representasinya, sedangkan lagu kebangsaan berupa karya musik
+- **B.** bendera dan lagu sama-sama harus dimainkan dengan alat musik
+- **C.** lagu kebangsaan hanya bisa dilihat warnanya
+- **D.** bendera merupakan nama pencipta lagu
 
-## 31. Sedang
+**Kunci: A.** Kedua simbol mewakili Indonesia dalam bentuk berbeda. Bendera dapat dilihat dan dikibarkan, sedangkan lagu kebangsaan dinyanyikan atau diperdengarkan.
 
-Sebelum upacara dimulai, guru meminta barisan tenang karena lagu Indonesia Raya akan diperdengarkan. Apa yang perlu dilakukan anak-anak?
+## 32. Sedang — ID 9070
 
-A. Berhenti bermain dan bersiap dengan tertib
-B. Tetap berlari di antara barisan
-C. Mengajak teman menyanyi lagu lain
-D. Meninggalkan lapangan tanpa izin
+Di aula, rekaman Indonesia Raya diperdengarkan tanpa suara penyanyi. Tito sudah berdiri dengan sikap hormat, tetapi tidak diminta menyanyi. Apa yang sebaiknya dilakukan Tito?
 
-**Kunci: A.** Anak-anak mengikuti arahan guru agar kegiatan berlangsung tertib.
+- **A.** duduk karena tidak ada penyanyi
+- **B.** tetap berdiri dengan hormat dan menyimak sampai selesai
+- **C.** memilih lagu lain untuk mengisi suara yang kosong
+- **D.** mengobrol selama musik diperdengarkan
 
-## 32. Sedang
+**Kunci: B.** Rekaman instrumental tetap merupakan penyajian lagu kebangsaan. Sikap hormat tidak bergantung pada ada tidaknya suara penyanyi.
 
-Suara lagu kebangsaan terdengar ketika Sari sedang mengobrol. Apa sikap yang lebih baik?
+## 33. Sedang — ID 9072
 
-A. Menutup pengeras suara
-B. Menghentikan obrolan dan mendengarkan dengan hormat
-C. Mengeraskan suara agar terdengar
-D. Mengajak semua orang tertawa
+Ica membaca dua keterangan: “W.R. Supratman — pencipta Indonesia Raya” dan “Dina — penyanyi dalam latihan sekolah”. Keterangan mana yang menjelaskan siapa yang membuat lagu itu?
 
-**Kunci: B.** Kita memberi perhatian ketika lagu kebangsaan diperdengarkan.
+- **A.** keterangan tentang Dina
+- **B.** kedua nama berarti pencipta bersama
+- **C.** keterangan tentang W.R. Supratman
+- **D.** tidak satu pun karena hanya sekolah yang mencipta lagu
 
-## 33. Sedang
+**Kunci: C.** W.R. Supratman menggubah lagu Indonesia Raya; Dina membawakan lagu yang sudah ada dalam latihan.
 
-Kelompok Rani akan membuka acara kelas dengan lagu Indonesia Raya. Sikap penonton yang sesuai adalah ...
+## 34. Sedang — ID 9074
 
-A. Berjalan ke depan untuk bercanda
-B. Melempar kertas ke panggung
-C. Menjaga suasana tenang dan menghargai yang bernyanyi
-D. Menyela dengan teriakan
+Raka memiliki dua rekaman yang belum dikenalnya. Satu berasal dari bahan latihan guru dengan judul jelas Indonesia Raya. Satu lagi diberi nama “lagu bagus” tanpa keterangan isi. Mana yang sebaiknya diperiksa terlebih dahulu untuk persiapan upacara?
 
-**Kunci: C.** Pendengar bersikap tertib agar lagu dan penyanyi dihormati.
+- **A.** rekaman tanpa keterangan karena lebih menarik
+- **B.** rekaman yang ukurannya lebih kecil tanpa memeriksa isinya
+- **C.** keduanya diputar bersama agar pasti benar
+- **D.** rekaman bahan latihan guru karena rujukannya lebih jelas
 
-## 34. Sedang
+**Kunci: D.** Bahan dengan identitas dan sumber jelas lebih mudah diperiksa kesesuaiannya. Petugas tetap perlu memastikan isi rekaman sebelum digunakan.
 
-Saat latihan, Citra belum hafal seluruh lagu. Apa yang tetap dapat ia lakukan?
+## 35. Sedang — ID 9076
 
-A. Membuat lirik sendiri lalu berteriak
-B. Mengejek teman yang bernyanyi
-C. Mengganggu barisan karena belum hafal
-D. Mendengarkan dengan tertib dan belajar mengikuti bersama guru
+Ketika Indonesia Raya mulai diputar, penghapus Roni jatuh di dekat sepatunya. Penghapus itu tidak menghalangi siapa pun. Mengapa Roni sebaiknya menunggu sampai lagu selesai untuk mengambilnya?
 
-**Kunci: D.** Belum hafal bukan alasan mengganggu; ia dapat belajar sambil bersikap hormat.
+- **A.** supaya ia dapat tetap mengikuti penghormatan tanpa membungkuk atau berjalan ketika lagu berlangsung
+- **B.** karena penghapus menjadi milik guru selama upacara
+- **C.** karena setiap benda yang jatuh harus dibuang
+- **D.** karena hanya petugas upacara yang boleh memakai penghapus
 
-## 35. Sedang
+**Kunci: A.** Penghapus bukan kebutuhan mendesak. Menunda pengambilannya sampai lagu selesai membantu Roni menjaga sikap hormat.
 
-Lagu kebangsaan diputar di aula sekolah. Seorang murid ingin mengambil pensil yang jatuh di ujung aula. Apa pilihan yang tepat?
+## 36. Sedang — ID 9078
 
-A. Bergerak dengan tenang hanya jika perlu, tanpa mengganggu kegiatan
-B. Berlari melintasi barisan
-C. Mendorong teman agar cepat
-D. Berteriak memanggil seluruh kelas
+Guru memutar Indonesia Raya di ruang kelas untuk membantu anak-anak mengenali lagu kebangsaan. Seorang murid mengira lagu itu hanya boleh diperdengarkan di halaman upacara. Apa penjelasan yang tepat?
 
-**Kunci: A.** Jika perlu bergerak, lakukan dengan tenang dan tidak mengganggu orang lain.
+- **A.** Indonesia Raya harus diganti dengan lagu lain jika diputar di kelas
+- **B.** Indonesia Raya juga dapat diperdengarkan dalam kegiatan pembelajaran
+- **C.** lagu kebangsaan hanya boleh dipelajari oleh petugas upacara
+- **D.** setiap lagu yang diputar di kelas otomatis menjadi lagu kebangsaan
 
-## 36. Sedang
+**Kunci: B.** Lagu kebangsaan dapat diperdengarkan untuk pendidikan selain pada acara resmi. Penggunaannya dalam kegiatan belajar tetap perlu menghormati lagu tersebut.
 
-Pada acara kelas ada lagu Indonesia Raya dan lagu permainan. Kapan murid perlu menunjukkan hormat khusus kepada lagu kebangsaan?
+## 37. Sedang — ID 9080
 
-A. Hanya jika ada hadiah
-B. Saat lagu kebangsaan diperdengarkan
-C. Hanya saat lagu permainan dinyanyikan
-D. Tidak pernah saat ada lagu
+Ayu melihat kartu lagu berjudul Garuda Pancasila dan kartu berjudul Indonesia Raya. Teman mengatakan bahwa keduanya lagu kebangsaan resmi karena bertema Indonesia. Bagaimana memperbaiki pernyataan itu?
 
-**Kunci: B.** Saat Indonesia Raya diperdengarkan, murid mendengarkan dengan tertib. Saat lagu lain, mereka tetap mengikuti aturan kegiatan.
+- **A.** keduanya merupakan lagu kebangsaan yang dapat bergantian
+- **B.** hanya Garuda Pancasila merupakan lagu kebangsaan
+- **C.** hanya Indonesia Raya merupakan lagu kebangsaan yang ditetapkan
+- **D.** judul lagu kebangsaan boleh berubah sesuai tema kegiatan
 
-## 37. Sedang
+**Kunci: C.** Indonesia mempunyai berbagai lagu bertema kebangsaan, termasuk lagu Garuda Pancasila. Lagu kebangsaan resminya adalah Indonesia Raya.
 
-Intan salah menyebut lagu kebangsaan sebagai Garuda Pancasila. Bagaimana membantunya?
+## 38. Sedang — ID 9082
 
-A. Mengatakan semua nama itu sama
-B. Mengganti judul lagu dengan nama lambang
-C. Jelaskan bahwa Indonesia Raya adalah lagu, sedangkan Garuda Pancasila lambang negara
-D. Menyuruhnya diam tanpa penjelasan
+Kartu sejarah menyebut sebuah kongres pemuda dan permainan biola. Tokoh pada kartu itu memperdengarkan lagu yang kelak menjadi lagu kebangsaan Indonesia. Nama tokoh dan lagu yang sesuai ialah ...
 
-**Kunci: C.** Indonesia Raya adalah lagu kebangsaan; Garuda Pancasila adalah lambang negara.
+- **A.** W.R. Supratman dan Balonku
+- **B.** Ki Hajar Dewantara dan Indonesia Raya
+- **C.** Mohammad Hatta dan Garuda Pancasila
+- **D.** W.R. Supratman dan Indonesia Raya
 
-## 38. Sedang
+**Kunci: D.** W.R. Supratman memainkan Indonesia Raya dengan biola pada Kongres Pemuda II tahun 1928.
 
-Saat upacara, beberapa anak di barisan belakang bercanda sehingga teman sulit mendengar lagu. Apa tindakan yang tepat?
+## 39. Sedang — ID 9084
 
-A. Membalas bercanda lebih keras
-B. Mendorong mereka
-C. Menertawakan teman yang terganggu
-D. Mengingatkan dengan sopan lalu kembali mendengarkan
+Aldi belum mengetahui tanda untuk mulai bernyanyi. Dara sudah memahaminya. Guru memberi waktu satu menit sebelum latihan berikutnya. Bagaimana Dara dapat membantu?
 
-**Kunci: D.** Pengingat santun menjaga ketertiban tanpa membuat suasana makin gaduh.
+- **A.** menunjukkan arti aba-aba dan mengajak Aldi memperhatikan guru saat latihan
+- **B.** bernyanyi lebih keras agar Aldi menebak saat mulai
+- **C.** menggantikan Aldi sepanjang kegiatan
+- **D.** menunggu sampai latihan berjalan, lalu bercakap terus dengan Aldi
 
-## 39. Sedang
+**Kunci: A.** Penjelasan singkat sebelum kegiatan memungkinkan Aldi mengikuti aba-aba sendiri tanpa mengganggu kelompok.
 
-Nisa diminta menggambar kegiatan yang cocok ketika lagu kebangsaan diperdengarkan. Adegan mana yang tepat?
+## 40. Sedang — ID 9086
 
-A. Murid mengikuti upacara dengan tertib
-B. Murid berebut bola di tengah barisan
-C. Murid membuang sampah ke panggung
-D. Murid mematikan pengeras suara
+Tomi lebih suka lagu permainan daripada Indonesia Raya. Bagaimana ia dapat menunjukkan penghargaan saat lagu kebangsaan diperdengarkan?
 
-**Kunci: A.** Upacara merupakan salah satu kegiatan yang memuat lagu kebangsaan.
+- **A.** mengikuti penghormatan hanya jika lagu itu menjadi favoritnya
+- **B.** tetap mengikuti penghormatan, walaupun lagu favoritnya berbeda
+- **C.** meminta lagu permainan menggantikan lagu kebangsaan pada upacara
+- **D.** mencatat bahwa semua teman harus menyukai lagu yang sama
 
-## 40. Sedang
+**Kunci: B.** Kesukaan terhadap sebuah lagu berbeda dari kedudukannya sebagai simbol negara. Tomi tetap dapat menghormati Indonesia Raya walaupun memiliki lagu favorit lain.
 
-Teman baru bertanya mengapa murid tidak bermain saat lagu Indonesia Raya diputar. Jawaban sederhana yang tepat adalah ...
+## 41. Sedang — ID 66802
 
-A. Karena murid tidak boleh bernyanyi
-B. Karena kita menghormati lagu kebangsaan dan kegiatan bersama
-C. Karena bermain selalu dilarang di semua tempat
-D. Karena lagu itu milik guru saja
+Dalam latihan kuis, Nia mengatakan Indonesia Raya dibuat oleh seorang penyanyi di sekolahnya. Apa tanggapan yang membantu Nia memahami perbedaannya?
 
-**Kunci: B.** Sikap tertib menunjukkan hormat pada identitas bangsa dan kegiatan bersama.
+- **A.** “Setiap orang yang bernyanyi menjadi pencipta baru.”
+- **B.** “Karena dinyanyikan di sekolah, penciptanya pasti kepala sekolah.”
+- **C.** “Nama pencipta tidak boleh dipelajari.”
+- **D.** “Penyanyi di sekolah membawakan lagu itu. Penciptanya W.R. Supratman.”
 
-## 41. Sedang
+**Kunci: D.** Mengoreksi informasi tentang peran pencipta dan penyanyi membantu teman mengenal lagu dengan tepat tanpa mempermalukannya.
 
-Lagu mulai diputar, tetapi dua teman masih berbincang. Cara mengingatkan yang tepat ialah ...
+## 42. Sedang — ID 66804
 
-A. berteriak mengejek mereka
-B. mematikan alat tanpa izin
-C. menarik rambut mereka
-D. mengajak mereka menghentikan obrolan dengan sopan
+Kartu pameran berjudul “28 Oktober 1928: Kongres Pemuda II dan Indonesia Raya”. Papan kelas memiliki dua bagian, “Hari Sumpah Pemuda — 28 Oktober” dan “Hari Kemerdekaan — 17 Agustus”. Pada bagian mana kartu itu sebaiknya dipasang agar tanggal dan peristiwanya cocok?
 
-**Kunci: D.** Ajakan sopan menjaga ketertiban tanpa mengganggu kegiatan.
+- **A.** Hari Sumpah Pemuda
+- **B.** Hari Kemerdekaan
+- **C.** kedua bagian sebagai satu peristiwa yang sama
+- **D.** bagian ulang tahun sekolah
 
-## 42. Sedang
+**Kunci: A.** Kongres Pemuda II berhubungan dengan peringatan Sumpah Pemuda pada 28 Oktober. Peristiwa tersebut mendahului Proklamasi Kemerdekaan pada 17 Agustus 1945.
 
-Dua kartu bertuliskan Indonesia Raya dan Bintang Kecil. Guru meminta kartu lagu kebangsaan. Kartu yang diberikan ialah ...
+## 43. Sedang — ID 66806
 
-A. Indonesia Raya
-B. Bintang Kecil
-C. keduanya selalu sama
-D. tidak satu pun
+Dodi tidak menyimak aba-aba selama latihan, sehingga mulai bernyanyi saat kelompok lain masih bersiap. Apa penyebab masalah yang dapat diperbaiki Dodi?
 
-**Kunci: A.** Hanya Indonesia Raya merupakan lagu kebangsaan.
+- **A.** judul Indonesia Raya terlalu panjang
+- **B.** belum memperhatikan tanda mulai bersama
+- **C.** jumlah murid terlalu banyak untuk mengenali lagu
+- **D.** lagu kebangsaan harus diganti ketika ada murid baru
 
-## 43. Sedang
+**Kunci: B.** Memperhatikan aba-aba membantu Dodi memulai bersama kelompok. Masalah bukan pada judul lagu atau keberadaan murid lain.
 
-Dian salah menyebut judul lagu kebangsaan. Temannya sebaiknya ...
+## 44. Sedang — ID 66808
 
-A. mengganti tugas dengan hukuman sendiri
-B. memberi tahu judul yang benar tanpa mengejek
-C. merekam untuk mempermalukannya
-D. melarangnya ikut belajar
+Rani sulit membaca kartu judul Indonesia Raya yang berada terlalu jauh. Ia dapat mendengar arahan guru dengan jelas. Apa bantuan yang sesuai kebutuhannya?
 
-**Kunci: B.** Koreksi yang sopan membantu teman belajar.
+- **A.** memperkeras pengeras suara meskipun ia sudah mendengar jelas
+- **B.** mengganti isi kartu dengan nama alat musik
+- **C.** mendekatkan kartu atau memberikan salinan tulisan yang mudah dibaca
+- **D.** meminta Rani menunggu tanpa kesempatan membaca
 
-## 44. Sedang
+**Kunci: C.** Kendala Rani adalah jarak tulisan, bukan suara. Bahan yang lebih mudah dibaca membantunya mengenali judul dengan tetap mengikuti kegiatan.
 
-Guru belum memberi tanda mulai, tetapi sebagian anak sudah bernyanyi. Agar latihan bersama rapi, mereka perlu ...
+## 45. Sedang — ID 66810
 
-A. mempercepat lagu sendiri
-B. menyalahkan teman yang diam
-C. kembali mengikuti aba-aba guru
-D. bernyanyi semakin keras
+Kelompok A menyanyikan Indonesia Raya dengan iringan piano. Kelompok B menyanyikan lagu yang sama tanpa alat musik. Apa persamaan keduanya?
 
-**Kunci: C.** Aba-aba bersama membantu menyatukan awal lagu.
+- **A.** kelompok A menyanyikan lagu kebangsaan, B pasti lagu anak
+- **B.** kelompok B menjadi pencipta lagu yang baru
+- **C.** keduanya harus mengganti judul karena cara bernyanyinya berbeda
+- **D.** keduanya membawakan lagu Indonesia Raya, dengan iringan yang berbeda
 
-## 45. Sedang
+**Kunci: D.** Iringan dapat ada atau tidak. Jika lagu yang dibawakan tetap Indonesia Raya, judul dan penciptanya tidak berubah.
 
-Adi belum hafal dan takut ditertawakan. Bantuan yang paling sesuai ialah ...
+## 46. Sedang — ID 66812
 
-A. meninggalkannya sendirian
-B. menyuruhnya berpura-pura mengejek
-C. meminta semua teman menertawakan
-D. mengajaknya berlatih pelan bersama guru
+Saat latihan, pemutar rekaman berhenti tiba-tiba. Anak-anak belum tahu apakah latihan akan diulang. Apa cara menjaga ketertiban sekaligus memberi kesempatan petugas mengatasi gangguan?
 
-**Kunci: D.** Latihan yang didampingi mendukung belajar tanpa mempermalukan.
+- **A.** langsung mulai lagu permainan yang disukai sendiri
+- **B.** mengakhiri kegiatan dan mengembalikan buku tanpa arahan
+- **C.** membuat dugaan siapa yang sengaja menghentikan pemutar
+- **D.** tetap tenang dan tunggu arahan guru setelah gangguan diperiksa
 
-## 46. Sedang
+**Kunci: D.** Guru atau petugas memeriksa masalah sebelum memberi aba-aba berikutnya. Anak-anak tidak perlu menuduh atau mengambil alih alat.
 
-Siti dan Made memiliki bahasa daerah berbeda. Saat belajar lagu kebangsaan, mereka sebaiknya ...
+## 47. Sedang — ID 66814
 
-A. melarang teman berbeda daerah bernyanyi
-B. berdebat bahwa lagu milik daerah tertentu
-C. memilih hanya satu daerah yang boleh ikut
-D. belajar bersama dan saling mendukung
+Kartu A berjudul Indonesia Raya, kartu B bertuliskan “lagu kebangsaan Indonesia”, dan kartu C bertuliskan W.R. Supratman. Bagaimana menuliskan A dan C pada kartu identitas karya?
 
-**Kunci: D.** Lagu kebangsaan menjadi identitas bersama dari berbagai daerah.
+- **A.** A adalah judul, C adalah nama pencipta
+- **B.** A adalah pencipta, C adalah judul
+- **C.** A dan C merupakan dua judul lagu kebangsaan
+- **D.** A dan C adalah nama alat musik
 
-## 47. Sedang
+**Kunci: A.** Judul karya adalah Indonesia Raya. Nama penggubah atau penciptanya ialah W.R. Supratman; kartu B menyebut jenis lagunya.
 
-Petugas kesulitan menemukan rekaman Indonesia Raya. Apa bantuan yang tepat dari murid?
+## 48. Sedang — ID 66816
 
-A. memberi tahu guru dan menunggu arahan
-B. menarik kabel agar cepat
-C. mengejek petugas
-D. memilih rekaman acak tanpa memeriksa
+Nanda mengalami cedera kaki dan guru mengatur agar ia mengikuti upacara sambil duduk dengan tertib. Apa sikap teman di sekitarnya?
 
-**Kunci: A.** Guru dapat membantu memeriksa rekaman dengan tertib.
+- **A.** memaksa Nanda berdiri agar posisinya sama
+- **B.** menganggap ia tidak menyukai lagu kebangsaan
+- **C.** menutup pandangannya karena ia berada pada posisi berbeda
+- **D.** memberi ruang aman dan tetap menghargai keikutsertaan Nanda
 
-## 48. Sedang
+**Kunci: D.** Kondisi fisik dapat memerlukan pengaturan yang aman. Teman mendukung Nanda mengikuti penghormatan secara aman sesuai arahan, bukan menilai rasa hormat hanya dari kemampuannya berdiri.
 
-Alya sedang duduk karena kakinya sakit dan guru sudah mengetahuinya. Ketika lagu kebangsaan dinyanyikan, ia dapat menghargai dengan ...
+## 49. Sedang — ID 66818
 
-A. mengganggu teman karena duduk
-B. meninggalkan tempat tanpa memberi tahu
-C. memaksa berdiri meski sakit
-D. tetap tertib sesuai arahan guru
+Pada tayangan pertandingan olahraga internasional, lagu kebangsaan Indonesia diperdengarkan untuk mewakili negara dalam acara resmi. Mengapa lagu pribadi atlet tidak digunakan sebagai pengganti?
 
-**Kunci: D.** Penghargaan tetap dapat dilakukan sesuai kondisi dan kemampuan.
+- **A.** karena semua atlet dilarang menyukai lagu lain
+- **B.** karena judul lagu negara berubah mengikuti pemenang
+- **C.** karena semua negara menggunakan lagu kebangsaan yang sama
+- **D.** karena Indonesia Raya merupakan lagu kebangsaan yang mewakili Indonesia, bukan kesukaan seorang atlet
 
-## 49. Sedang
+**Kunci: D.** Indonesia Raya mempunyai kedudukan resmi dalam kegiatan yang mewakili Indonesia. Pilihan lagu pribadi tidak mengganti kedudukan tersebut.
 
-Rafi berkata hanya anak bersuara bagus boleh belajar lagu kebangsaan. Pendapat itu ...
+## 50. Sedang — ID 66820
 
-A. benar, hanya penyanyi boleh ikut
-B. keliru karena tidak seorang pun boleh belajar
-C. benar, suara menentukan kebangsaan
-D. keliru, semua anak boleh belajar
+Bima sudah dapat mengikuti lagu Indonesia Raya, tetapi Sari baru mempelajari beberapa bagiannya. Mereka mendapat waktu latihan bersama. Apa pilihan yang membuat keduanya tetap belajar?
 
-**Kunci: D.** Kesempatan belajar tidak dibatasi mutu suara.
+- **A.** Bima berlatih sendiri sepanjang waktu dan Sari hanya menunggu
+- **B.** Bima membantu Sari mengikuti contoh guru; keduanya mencoba bersama
+- **C.** Sari meniru judul lagu lain agar terlihat cepat hafal
+- **D.** Bima menggantikan semua giliran Sari untuk selalu bernyanyi
 
-## 50. Sedang
+**Kunci: B.** Bantuan yang sabar memberi Sari kesempatan berlatih dan Bima kesempatan menguatkan kemampuannya.
 
-Ada rekaman lagu anak dan rekaman lagu kebangsaan. Apa yang harus dicek sebelum latihan Indonesia Raya?
+## 51. Sedang — ID 66822
 
-A. warna sepatu operator
-B. judul dan isi rekaman yang akan diputar
-C. merek pensil teman
-D. jumlah kursi kosong saja
+Panitia memerlukan lagu untuk penghormatan kepada bendera Indonesia dalam upacara. Daftar persiapan berisi musik instrumental Indonesia Raya, lagu daerah pembuka pameran, dan lagu permainan kelas. Pilihan mana sesuai tujuan pertama?
 
-**Kunci: B.** Pengecekan judul dan isi memastikan rekaman sesuai tujuan.
+- **A.** lagu daerah pembuka pameran
+- **B.** lagu permainan kelas
+- **C.** musik instrumental Indonesia Raya
+- **D.** gabungan ketiga lagu
 
-## 51. Sedang
+**Kunci: C.** Indonesia Raya dapat diperdengarkan dalam bentuk musik tanpa nyanyian dan sesuai untuk penghormatan kepada bendera negara.
 
-Fani ingin mengenalkan identitas bangsa. Pasangan yang tepat ialah ...
+## 52. Sedang — ID 66824
 
-A. Naik Delman dan kotak makan
-B. Pelangi dan tas sekolah
-C. Indonesia Raya dan Merah Putih
-D. Balonku dan bola karet
+Sebuah foto menunjukkan anak-anak berdiri dekat pengeras suara. Foto tidak memiliki keterangan lagu. Teman menyimpulkan bahwa alat itu pasti sedang memperdengarkan Indonesia Raya. Informasi apa yang diperlukan sebelum memastikan?
 
-**Kunci: C.** Lagu kebangsaan serta bendera merupakan identitas bangsa.
+- **A.** suara rekaman atau keterangan kegiatan yang menyebutkan lagunya
+- **B.** warna baju anak-anak
+- **C.** jumlah kaki meja tempat pemutar
+- **D.** nama anak yang paling tinggi
 
-## 52. Sedang
+**Kunci: A.** Gambar tanpa suara tidak cukup untuk memastikan lagu yang sedang diperdengarkan. Rekaman atau keterangan yang dapat dipercaya diperlukan.
 
-Saat latihan, Beni tertinggal dari kelompok. Cara melanjutkan yang tepat ialah ...
+## 53. Sedang — ID 66826
 
-A. mengikuti arahan guru untuk kembali bersama
-B. berteriak menutupi kelompok
-C. mengganti kata sesuka hati
-D. mendorong teman agar ikut tertinggal
+Dua kartu sejarah berbunyi “Indonesia Raya diperdengarkan di Kongres Pemuda II, 1928” dan “Indonesia memproklamasikan kemerdekaan, 1945”. Peristiwa mana terjadi lebih dahulu?
 
-**Kunci: A.** Arahan guru membantu kembali mengikuti kelompok.
+- **A.** kedua peristiwa berlangsung pada tahun yang sama
+- **B.** Proklamasi Kemerdekaan terjadi lebih dahulu
+- **C.** urutan tidak dapat diketahui dari kedua tahun
+- **D.** Indonesia Raya diperdengarkan di Kongres Pemuda II
 
-## 53. Sedang
+**Kunci: D.** Tahun 1928 lebih awal daripada 1945. Lagu Indonesia Raya telah dikenal dalam perjuangan persatuan sebelum Proklamasi Kemerdekaan.
 
-Papan judul lagu kebangsaan tertulis Indonesia Rasa. Bagian yang diperbaiki ialah ...
+## 54. Sedang — ID 66828
 
-A. tidak perlu ada perubahan
-B. seluruh judul menjadi Pelangi
-C. Indonesia menjadi sekolah
-D. Rasa menjadi Raya
+Sewaktu Indonesia Raya diperdengarkan, Lala melihat kertas catatannya jatuh tanpa mengganggu barisan. Di dekat guru, ada teman yang mengaku pusing. Masalah mana perlu segera diberitahukan kepada guru?
 
-**Kunci: D.** Judul yang benar adalah Indonesia Raya.
+- **A.** kertas harus diambil segera, sedangkan teman menunggu sampai pulang
+- **B.** keduanya dibiarkan tanpa diketahui guru
+- **C.** teman yang pusing; kertas dapat diambil setelah kegiatan
+- **D.** keduanya harus ditangani dengan berlari melintasi petugas
 
-## 54. Sedang
+**Kunci: C.** Kondisi teman yang kurang sehat perlu perhatian orang dewasa. Kertas yang tidak membahayakan dapat diurus setelah penghormatan selesai.
 
-Raka hendak membantu teman menghafal. Waktu yang lebih sesuai ialah ...
+## 55. Sedang — ID 66830
 
-A. sambil mengganggu upacara berlangsung
-B. saat teman sedang tidur tanpa izin
-C. saat latihan yang disepakati
-D. ketika guru meminta mendengarkan pengumuman
+Pada daftar latihan, satu rekaman bertuliskan “Indonesia Raya, paduan suara sekolah” dan satu rekaman bertuliskan “Indonesia Raya, musik tiup”. Apa arti keterangan setelah judul pada kedua rekaman?
 
-**Kunci: C.** Latihan dilakukan pada waktu yang sesuai dan disepakati.
+- **A.** dua nama lagu kebangsaan yang berbeda
+- **B.** satu keterangan negara, satu keterangan tanggal
+- **C.** nama pencipta yang menggantikan W.R. Supratman
+- **D.** cara lagu dibawakan, bukan nama pencipta lagu
 
-## 55. Sedang
+**Kunci: D.** Kedua rekaman diberi judul yang sama. Keterangan paduan suara dan musik tiup menjelaskan bentuk penyajian, bukan pencipta.
 
-Seorang teman lupa nama pencipta lagu kebangsaan. Pasangan judul dan pencipta yang benar ialah ...
+## 56. Sedang — ID 66832
 
-A. Indonesia Raya — Pak Kasur
-B. Balonku — W.R. Supratman
-C. Bintang Kecil — W.R. Supratman
-D. Indonesia Raya — W.R. Supratman
+Dalam kegiatan kelas, guru mengajarkan lagu Indonesia Raya. Seorang teman mengusulkan mengganti kata-katanya dengan gurauan yang merendahkan teman dan lagu itu. Bagaimana menanggapi?
 
-**Kunci: D.** Indonesia Raya diciptakan W.R. Supratman.
+- **A.** ubah kata-kata agar semua orang bebas mengejek
+- **B.** gunakan contoh yang benar dan pilih lagu permainan lain untuk kegiatan bercanda yang pantas
+- **C.** ganti judulnya tanpa memeriksa bahan belajar
+- **D.** berhenti mempelajari semua lagu nasional
 
-## 56. Sedang
+**Kunci: B.** Indonesia Raya dipelajari dengan menghargai bentuk dan kedudukannya. Permainan dapat memakai lagu lain yang tidak merendahkan orang atau simbol negara.
 
-Rekaman terputus di tengah latihan. Anak-anak sebaiknya ...
+## 57. Sedang — ID 66834
 
-A. menuduh petugas tanpa bukti
-B. tetap tenang dan mengikuti petunjuk guru
-C. berebut alat pemutar
-D. berlari ke luar kelas
+Sebelum upacara, Rino menjadi petugas yang memeriksa rekaman dan Maya memimpin aba-aba peserta. Tugas siapa memberi tanda kepada peserta agar siap saat lagu akan diperdengarkan?
 
-**Kunci: B.** Gangguan alat ditangani dengan tenang melalui pendamping.
+- **A.** Rino karena memeriksa nama file
+- **B.** setiap anak memberi tanda berbeda
+- **C.** tidak ada, semua mulai kapan saja
+- **D.** Maya sesuai pembagian tugas
 
-## 57. Sedang
+**Kunci: D.** Dalam skenario ini Maya bertanggung jawab atas aba-aba peserta, sedangkan Rino menyiapkan rekaman. Keduanya membantu kegiatan dengan peran berbeda.
 
-Murid baru belum tahu kebiasaan sekolah saat menyanyikan lagu kebangsaan. Teman yang baik akan ...
+## 58. Sedang — ID 66836
 
-A. menyembunyikan informasi
-B. mengejek asal sekolahnya
-C. memaksanya tanpa penjelasan
-D. menjelaskan arahan guru dengan ramah
+Pada akhir latihan guru meminta masukan. Kelompok telah memakai lagu yang benar, tetapi beberapa murid tidak mendengar tanda mulai. Apa perbaikan yang sesuai masalahnya?
 
-**Kunci: D.** Penjelasan ramah membantu murid baru mengikuti kegiatan.
+- **A.** ganti judul lagu kebangsaan
+- **B.** ubah nama penciptanya pada kartu
+- **C.** perjelas aba-aba sebelum kelompok mencoba lagi
+- **D.** latih lagu lain tanpa membahas tanda mulai
 
-## 58. Sedang
+**Kunci: C.** Masalah yang terjadi ialah tanda mulai kurang jelas, bukan pemilihan lagu. Memperjelas komando membantu peserta bersiap bersama.
 
-Mira dapat menyebut judul lagu, tetapi belum tahu mengapa perlu menghargainya. Penjelasan yang tepat ialah ...
+## 59. Sedang — ID 66838
 
-A. lagu hanya milik pemilik speaker
-B. lagu hanya untuk murid tertinggi
-C. lagu kebangsaan merupakan identitas bangsa bersama
-D. lagu dipakai agar teman takut
+Kelas mendapat kunjungan pelajar dari negara lain. Mereka memperkenalkan lagu kebangsaan masing-masing. Mengapa kartu nama Indonesia Raya bermanfaat dalam perkenalan itu?
 
-**Kunci: C.** Penghargaan berkaitan dengan makna lagu sebagai identitas bangsa.
+- **A.** memberi tahu lagu favorit semua anak secara pribadi
+- **B.** memberi informasi tentang lagu kebangsaan Indonesia kepada tamu
+- **C.** memastikan lagu negara tamu menjadi lagu Indonesia
+- **D.** menetapkan bahwa semua lagu harus memiliki judul sama
 
-## 59. Sedang
+**Kunci: B.** Setiap negara mempunyai identitas. Nama Indonesia Raya memperkenalkan salah satu identitas kebangsaan Indonesia tanpa meniadakan identitas negara tamu.
 
-Guru meminta murid menyimak untuk mengenali lagu. Perilaku yang membantu ialah ...
+## 60. Sedang — ID 66840
 
-A. mematikan rekaman diam-diam
-B. mendengarkan lalu bertanya setelah rekaman selesai
-C. berbicara keras sepanjang rekaman
-D. mengejek nada teman
+Sari ingin bertanya arti salah satu kata ketika Indonesia Raya diperdengarkan dalam upacara. Guru akan menyediakan waktu tanya jawab setelah upacara. Apa pilihan tepat?
 
-**Kunci: B.** Menyimak dan bertanya pada waktunya mendukung belajar.
+- **A.** simpan pertanyaan sampai sesi tanya jawab dan ikut penghormatan dahulu
+- **B.** tanya keras di tengah lagu agar langsung dijawab
+- **C.** minta petugas mengulang kata itu saat upacara
+- **D.** tinggalkan lapangan untuk mencari kamus sendiri
 
-## 60. Sedang
+**Kunci: A.** Penghormatan diikuti sampai selesai. Pertanyaan belajar tetap penting dan dapat disampaikan pada waktu yang sudah disediakan.
 
-Tomo berhasil menghafal lebih dulu. Sikap yang tepat kepada teman yang masih belajar ialah ...
+## 61. Sulit — ID 9128
 
-A. menawarkan bantuan tanpa menyombongkan diri
-B. merahasiakan semua petunjuk
-C. menertawakan kesalahan
-D. mengaku hanya dirinya yang boleh bernyanyi
+Empat kelompok akan memandu latihan. P: memilih Indonesia Raya karya W.R. Supratman dan menyiapkan aba-aba. Q: memilih lagu lain, tetapi aba-abanya jelas. R: memilih judul yang benar, namun nama pencipta ditulis salah. S: nama pencipta dan judul benar, tetapi semua murid diminta mulai sesuka hati. Kelompok mana memenuhi tiga ketentuan guru sekaligus: judul, pencipta, dan aba-aba?
 
-**Kunci: A.** Keberhasilan dapat digunakan untuk membantu teman.
+- **A.** Q
+- **B.** R
+- **C.** P
+- **D.** S
 
-## 61. Sulit
+**Kunci: C.** P memenuhi identitas lagu dan penciptanya serta mempunyai tanda mulai. Q salah lagu, R salah nama pencipta, dan S tidak menyiapkan aba-aba bersama.
 
-Barisan sudah siap. Tiba-tiba ada kertas jatuh di dekat kaki Tono ketika Indonesia Raya mulai diputar. Ia ingin mengambilnya. Apa yang paling tepat?
+## 62. Sulit — ID 9130
 
-A. Melempar kertas ke depan
-B. Mengajak teman berebut mengambilnya
-C. Menunggu sampai kegiatan selesai jika kertas itu tidak membahayakan
-D. Membungkuk dan berlari ke tempat sampah
+Tio belum hafal satu bagian lagu, sedangkan Lita hafal tetapi belum memahami tanda mulai. Guru memberi lima menit khusus untuk latihan; setelahnya semua akan mencoba bersama. Apa rencana yang menangani kedua kesulitan?
 
-**Kunci: C.** Jika tidak mendesak, ia dapat mengambilnya setelah lagu agar tetap tertib.
+- **A.** ulang bagian sulit saja tanpa memperjelas tanda mulai
+- **B.** jelaskan aba-aba saja dan anggap Tio sudah hafal
+- **C.** langsung adakan penampilan tanpa latihan tambahan
+- **D.** gunakan waktu untuk mengulang bagian yang sulit dan menjelaskan aba-aba, lalu mencoba bersama
 
-## 62. Sulit
+**Kunci: D.** Tio membutuhkan contoh bagian lagu; Lita membutuhkan petunjuk waktu mulai. Rencana yang lengkap mengatasi kedua kendala sebelum latihan bersama.
 
-Di aula ada murid yang belum bisa bernyanyi, murid yang suaranya pelan, dan murid yang sudah hafal. Sikap apa yang dapat dilakukan semua murid saat lagu kebangsaan?
+## 63. Sulit — ID 9132
 
-A. Hanya yang hafal boleh berada di aula
-B. Yang suaranya pelan harus keluar
-C. Semua harus bernyanyi keras tanpa memperhatikan guru
-D. Mengikuti dengan tertib sesuai kemampuan dan tidak mengganggu teman
+Dua rekaman diberi gambar padi dan kapas pada sampulnya. Rekaman A diberi keterangan lengkap Indonesia Raya karya W.R. Supratman, rekaman B tidak memiliki judul. Teman mengatakan keduanya pasti lagu kebangsaan karena gambar sampulnya sama. Apa keputusan yang lebih cermat?
 
-**Kunci: D.** Setiap murid dapat menghormati lagu dengan tertib; kemampuan bernyanyi berbeda.
+- **A.** gunakan keterangan A sebagai petunjuk awal, lalu periksa isi sebelum memilih
+- **B.** pilih B karena tidak memiliki judul sehingga tidak mungkin salah
+- **C.** anggap keduanya benar tanpa mendengarkan isi
+- **D.** pilih berdasarkan gambar sampul yang lebih besar
 
-## 63. Sulit
+**Kunci: A.** Ciri sampul dapat sama untuk karya berbeda. Keterangan yang jelas membantu pemeriksaan, tetapi isi audio tetap perlu dipastikan.
 
-Panitia meminta penonton tetap tenang, tetapi seorang teman mengajak Bima bermain tebak-tebakan saat Indonesia Raya diperdengarkan. Apa pilihan terbaik?
+## 64. Sulit — ID 9134
 
-A. Menolak ajakan dengan sopan dan menyimak lagu
-B. Ikut bermain agar tidak dianggap sombong
-C. Berteriak agar panitia berhenti
-D. Meninggalkan teman sambil mendorong
+Kelas mengenal anak-anak dari berbagai daerah. Semua mengikuti penghormatan Indonesia Raya. Seorang murid beranggapan mereka harus berhenti menggunakan bahasa daerah saat berbincang di rumah agar menunjukkan persatuan. Apa penjelasan yang tepat?
 
-**Kunci: A.** Menolak dengan baik tetap menjaga persahabatan sekaligus menghormati lagu.
+- **A.** anak yang masih memakai bahasa daerah tidak boleh mengenal Indonesia Raya
+- **B.** persatuan bangsa dapat berjalan bersama keberagaman bahasa daerah dan penghormatan lagu kebangsaan
+- **C.** penghormatan baru terjadi ketika seluruh keluarga menggunakan satu lagu daerah
+- **D.** bahasa daerah menentukan siapa yang boleh mendengarkan lagu kebangsaan
 
-## 64. Sulit
+**Kunci: B.** Indonesia Raya merupakan identitas bersama. Menghargai keberagaman bahasa keluarga tidak bertentangan dengan rasa kebangsaan.
 
-Guru memperdengarkan lagu kebangsaan untuk latihan, bukan upacara. Bagaimana sikap murid?
+## 65. Sulit — ID 9136
 
-A. Meminta teman menutup telinga
-B. Tetap mendengarkan dengan tertib karena lagunya tetap lagu kebangsaan
-C. Boleh mengganggu karena bukan upacara
-D. Mengubah lagu sesuka hati
+Di papan tertulis “Indonesia Raya — bendera negara”, “Sang Merah Putih — lagu kebangsaan”, dan “Garuda Pancasila — lambang negara”. Ketiga nama tetap digunakan. Perbaikan mana diperlukan?
 
-**Kunci: B.** Sikap hormat berkaitan dengan lagu kebangsaan, bukan hanya tempat acaranya.
+- **A.** tukar keterangan untuk Indonesia Raya dan Garuda Pancasila saja
+- **B.** ganti semua keterangan menjadi lagu kebangsaan
+- **C.** tukar keterangan untuk Indonesia Raya dan Sang Merah Putih, pertahankan keterangan Garuda Pancasila
+- **D.** pertahankan semua karena ketiganya simbol Indonesia
 
-## 65. Sulit
+**Kunci: C.** Indonesia Raya adalah lagu kebangsaan, Sang Merah Putih adalah bendera negara, Garuda Pancasila adalah nama lambang negara. Dua label pertama tertukar.
 
-Dua kelompok membuat poster: satu menulis “Indonesia Raya—lagu kebangsaan”, lainnya menulis “Garuda Pancasila—lagu kebangsaan”. Poster mana yang perlu diperbaiki?
+## 66. Sulit — ID 9138
 
-A. Keduanya benar
-B. Tidak ada yang perlu diperbaiki
-C. Poster yang menyebut Garuda Pancasila sebagai lagu kebangsaan
-D. Poster Indonesia Raya
+Rafi menerima dua tugas: memeriksa nama lagu pada kartu pembawa acara sebelum upacara dan membantu Bima berlatih satu bagian setelah upacara. Ia melihat judul kartu salah ketika acara belum dimulai. Bagaimana melaksanakan kedua tugas pada waktunya?
 
-**Kunci: C.** Indonesia Raya adalah lagu kebangsaan; Garuda Pancasila adalah lambang negara.
+- **A.** tinggalkan kartu salah dan latihan dengan Bima selama upacara
+- **B.** selesaikan kedua tugas setelah upacara meskipun judul salah sudah dibacakan
+- **C.** betulkan kartu kemudian batalkan latihan Bima tanpa alasan
+- **D.** beri tahu pembawa acara atau guru tentang judul yang salah sekarang, lalu bantu Bima setelahnya
 
-## 66. Sulit
+**Kunci: D.** Perbaikan judul diperlukan sebelum dibaca. Bantuan belajar Bima mempunyai waktu sesudah kegiatan sehingga keduanya dapat terlaksana sesuai urutan.
 
-Saat acara sekolah, musik berhenti sebentar karena pengeras suara bermasalah. Murid-murid bingung. Apa yang sebaiknya dilakukan?
+## 67. Sulit — ID 9140
 
-A. Berteriak ramai-ramai
-B. Membubarkan barisan tanpa izin
-C. Mengejek petugas suara
-D. Tetap tenang dan menunggu arahan guru
+Guru menerangkan tiga contoh: (1) Indonesia Raya dinyanyikan bersama piano, (2) Indonesia Raya dinyanyikan tanpa alat musik, (3) melodi Indonesia Raya diperdengarkan tanpa penyanyi. Cara mana yang masih dapat menyajikan lagu kebangsaan?
 
-**Kunci: D.** Tetap tertib sambil menunggu arahan membantu kegiatan berjalan aman.
+- **A.** 1, 2, dan 3
+- **B.** 1 dan 2 saja
+- **C.** 2 dan 3 saja
+- **D.** 1 dan 3 saja
 
-## 67. Sulit
+**Kunci: A.** Lagu kebangsaan dapat disajikan dengan iringan musik, tanpa iringan, atau sebagai instrumental. Ketiganya berbeda cara, bukan berbeda identitas lagu.
 
-Farhan ingin menghormati lagu tetapi temannya tidak tahu aturan kegiatan. Apa yang paling membantu?
+## 68. Sulit — ID 9142
 
-A. Memberi contoh sikap tertib dan menjelaskan dengan ramah
-B. Memarahinya di depan semua orang
-C. Mendorongnya supaya berdiri
-D. Mengganggu dia balik
+Dua foto pameran mempunyai keterangan berbeda. Foto A: kegiatan Kongres Pemuda II pada 1928, W.R. Supratman memainkan biola. Foto B: latihan Indonesia Raya di kelas pada masa sekarang. Pernyataan mana mencakup keduanya tanpa mencampur waktu peristiwa?
 
-**Kunci: A.** Teladan dan penjelasan ramah lebih membantu daripada mempermalukan teman.
+- **A.** A dan B menunjukkan W.R. Supratman berlatih di kelas sekarang
+- **B.** A berkaitan dengan pengenalan lagu di masa perjuangan; B menunjukkan pembelajaran lagu pada masa kini
+- **C.** B merupakan bukti bahwa Kongres Pemuda II berlangsung di kelas itu
+- **D.** A dan B menunjukkan lagu baru diciptakan pada tahun ini
 
-## 68. Sulit
+**Kunci: B.** Keterangan tahun dan kegiatan membedakan peristiwa bersejarah dari latihan masa kini. Keduanya berhubungan dengan Indonesia Raya tetapi bukan satu peristiwa.
 
-Di kelas, guru menanyakan perbedaan lagu kebangsaan dan lagu kesukaan. Jawaban yang paling tepat?
+## 69. Sulit — ID 9144
 
-A. Lagu kesukaan harus sama dengan teman
-B. Lagu kebangsaan mewakili negara; lagu kesukaan dapat berbeda bagi tiap orang
-C. Semua lagu kesukaan adalah lagu kebangsaan
-D. Lagu kebangsaan hanya disukai guru
+Maya berdiri mengikuti Indonesia Raya. Di barisan lain, teman mengangkat tangan kepada guru sambil mengatakan merasa pusing. Guru berada paling dekat dengan anak itu. Apa yang dapat Maya lakukan tanpa mengabaikan keselamatan atau mengacaukan barisan?
 
-**Kunci: B.** Lagu kebangsaan merupakan identitas bersama, sedangkan kesukaan pribadi bisa beragam.
+- **A.** memotong seluruh barisan untuk membawa teman keluar tanpa arahan
+- **B.** menunda memberitahu guru karena lagu belum selesai meskipun kesehatan teman perlu ditangani
+- **C.** pastikan guru mengetahui keadaan teman, tetap di tempat jika guru sudah menangani, dan mengikuti arahan
+- **D.** meminta anak yang pusing berdiri terus sampai semua pulang
 
-## 69. Sulit
+**Kunci: C.** Keselamatan perlu diperhatikan segera oleh guru. Maya tidak perlu berlari mengambil alih jika orang dewasa sudah menangani keadaan itu; ia tetap mengikuti kegiatan sesuai arahan.
 
-Hana perlu melintas untuk membantu teman yang merasa kurang sehat saat lagu diperdengarkan. Bagaimana ia sebaiknya bergerak?
+## 70. Sulit — ID 9146
 
-A. Meninggalkan teman dan terus bernyanyi
-B. Mendorong barisan agar terbuka
-C. Meminta izin atau bantuan guru lalu berjalan tenang
-D. Berlari sambil berteriak
+Dini dapat berdiri serta hafal lagu. Raka juga dapat berdiri tetapi belum hafal. Sinta harus duduk karena kondisi kaki dan guru mengetahuinya. Apa bentuk keikutsertaan yang tepat bagi ketiganya?
 
-**Kunci: C.** Keselamatan teman perlu dibantu tanpa membuat keributan; mintalah bantuan guru.
+- **A.** Dini dan Raka harus menghafal sebelum boleh mengikuti upacara; Sinta tidak dihitung sebagai peserta
+- **B.** Dini dapat duduk sambil bermain; Raka harus mengarang kata yang lupa; Sinta dipaksa berdiri
+- **C.** ketiganya memilih sendiri posisi dan kegiatan tanpa memperhatikan penghormatan
+- **D.** Dini berdiri hormat sambil bernyanyi; Raka berdiri hormat sambil menyimak; Sinta mengikuti penghormatan sesuai pengaturan guru
 
-## 70. Sulit
+**Kunci: D.** Murid yang mampu berdiri mengikuti sikap hormat. Belum hafal tidak menghalangi Raka menyimak, dan kebutuhan fisik Sinta ditangani dengan pengaturan aman.
 
-Tiga murid memiliki cara berbeda untuk ikut menghormati lagu: bernyanyi pelan, mendengarkan tenang, dan mengobrol keras. Mana yang tidak sesuai?
+## 71. Sulit — ID 9148
 
-A. Bernyanyi pelan dengan tertib
-B. Mendengarkan dengan tenang
-C. Mengikuti arahan guru
-D. Mengobrol keras hingga mengganggu
+Papan kegiatan kelas memuat dua rencana: memperdengarkan Indonesia Raya untuk pelajaran tentang identitas negara dan menggunakan lagu itu sebagai musik iklan jualan mainan. Mana penilaian yang sesuai?
 
-**Kunci: D.** Mengobrol keras mengganggu orang lain dan tidak menghormati kegiatan.
+- **A.** rencana pembelajaran sesuai; penggunaan sebagai iklan komersial tidak sesuai
+- **B.** keduanya sesuai hanya karena memakai lagu yang dikenal
+- **C.** penggunaan iklan sesuai, pembelajaran tidak boleh dilakukan
+- **D.** keduanya harus memakai lagu anak sebagai pengganti
 
-## 71. Sulit
+**Kunci: A.** Indonesia Raya dapat digunakan untuk pendidikan dan pengajaran. UU 24/2009 juga melarang pemakaiannya untuk iklan bertujuan komersial.
 
-Seorang murid menyangka lagu Indonesia Raya hanya boleh dihormati jika ia hafal semua kata. Apa penjelasan yang benar?
+## 72. Sulit — ID 9150
 
-A. Ia tetap dapat menghormati dengan bersikap tertib sambil belajar
-B. Ia harus meninggalkan kegiatan
-C. Ia boleh bercanda karena belum hafal
-D. Ia harus mengganti kata-katanya
+Beni tahu judul Indonesia Raya dan nama penciptanya. Ia mengatakan bahwa pengetahuan itu sudah cukup sehingga saat upacara ia tetap boleh mengobrol. Bagaimana menilai alasan Beni?
 
-**Kunci: A.** Sikap tertib dapat dilakukan siapa pun, termasuk yang masih belajar lagunya.
+- **A.** pengetahuannya salah karena anak yang hafal tidak boleh mengobrol di mana pun
+- **B.** pengetahuannya benar, tetapi sikap mengobrol saat penghormatan perlu diperbaiki
+- **C.** sikapnya benar sebab hafal judul menggantikan penghormatan
+- **D.** ia harus mengganti nama pencipta agar boleh mengikuti upacara
 
-## 72. Sulit
+**Kunci: B.** Mengenal lagu tidak menggantikan perilaku hormat. Ia dapat menggunakan pengetahuannya dan tetap mengikuti penghormatan dengan tertib.
 
-Pada saat latihan lagu, satu anak batuk dan perlu minum. Apa sikap teman yang baik?
+## 73. Sulit — ID 9152
 
-A. Merebut botol minumnya
-B. Memberi ruang dan meminta bantuan guru tanpa membuat gaduh
-C. Menertawakan anak itu
-D. Menyuruhnya tetap bernyanyi keras
+Kartu pameran memuat nama W.R. Supratman, guru pemimpin latihan, dan murid penyanyi dalam acara. Jika tiga orang atau kelompok itu ditulis dalam catatan, urutan perannya adalah ...
 
-**Kunci: B.** Kesehatan teman perlu diperhatikan dengan tenang sambil menjaga kegiatan.
+- **A.** pemimpin latihan, pencipta lagu, pembawa lagu
+- **B.** pembawa lagu, pemimpin latihan, pencipta lagu
+- **C.** pencipta lagu, pemimpin latihan, pembawa lagu
+- **D.** ketiganya sama-sama pencipta lagu kebangsaan
 
-## 73. Sulit
+**Kunci: C.** W.R. Supratman menggubah Indonesia Raya. Guru memimpin kegiatan belajar, sedangkan murid menyanyikan karya yang telah ada.
 
-Guru berkata, “Dengarkan lagu kebangsaan dengan baik.” Dua tindakan berikut muncul: memperhatikan lagu dan menirukan suara burung untuk bercanda. Apa pilihan yang sesuai?
+## 74. Sulit — ID 9154
 
-A. Melakukan keduanya bersamaan
-B. Meminta lagu diganti
-C. Memperhatikan lagu
-D. Menirukan suara untuk bercanda
+Sebelum latihan, guru meminta dua hal: judul benar dan suara pemutar dapat didengar semua anak tanpa terlalu keras. Alat A memutar lagu lain dengan suara nyaman. Alat B memutar Indonesia Raya tetapi suaranya terlalu keras. Apa tindakan yang memenuhi kedua ketentuan?
 
-**Kunci: C.** Mendengarkan adalah cara sederhana menghormati Indonesia Raya.
+- **A.** langsung gunakan A karena volumenya sudah nyaman
+- **B.** gunakan B tanpa menyesuaikan suara
+- **C.** nyalakan kedua alat bersama agar suara lebih banyak
+- **D.** minta guru menyesuaikan volume alat B, lalu gunakan rekaman yang benar
 
-## 74. Sulit
+**Kunci: D.** Judul yang benar dan tingkat suara yang nyaman perlu dipenuhi sekaligus. Guru dapat menyesuaikan alat B tanpa mengganti lagu.
 
-Teman mengira ia harus berteriak agar dianggap semangat saat lagu kebangsaan. Apa saran yang tepat?
+## 75. Sulit — ID 9156
 
-A. Berteriak lebih keras dari pengeras suara
-B. Menyanyi lagu lain
-C. Membuat suara lucu
-D. Ikuti lagu dengan tertib dan suara yang wajar
+Seorang teman memberi catatan “Indonesia Raya pertama kali diperdengarkan dalam Kongres Pemuda II”. Teman lain mencatat “Pertama kali diperdengarkan dalam upacara sekolah tahun ini”. Bahan sejarah guru mencantumkan Kongres Pemuda II tahun 1928 dan permainan biola W.R. Supratman. Bagaimana memperbaiki catatan kedua?
 
-**Kunci: D.** Semangat dapat ditunjukkan tanpa mengganggu atau berteriak.
+- **A.** jelaskan bahwa yang terjadi di sekolah tahun ini merupakan pembawaan ulang, bukan peristiwa pertama yang dicatat dalam sejarah
+- **B.** pindahkan tanggal Kongres Pemuda II ke tahun ini
+- **C.** sebut kedua kegiatan berlangsung saat Kongres Pemuda II
+- **D.** ubah nama pencipta menjadi nama guru
 
-## 75. Sulit
+**Kunci: A.** Bahan sejarah menunjukkan peristiwa terdahulu pada tahun 1928, melalui permainan biola. Latihan atau upacara sekarang memakai lagu yang sudah dikenal.
 
-Sebelum lagu diputar, kelas masih ramai. Apa urutan yang membantu semua siap?
+## 76. Sulit — ID 9158
 
-A. Berhenti bermain, mendengarkan arahan guru, lalu mengikuti kegiatan
-B. Tetap bermain sampai lagu selesai
-C. Menyalakan musik lain lebih dahulu
-D. Menyuruh teman keluar kelas
+Rina mengikuti acara yang menampilkan rekaman Indonesia Raya melalui pengeras suara di belakang panggung. Ia tidak dapat melihat penyanyi atau alat itu. Teman berkata tidak perlu mengikuti penghormatan karena sumber suara tidak terlihat. Apa yang tepat?
 
-**Kunci: A.** Berhenti bermain dan mendengar arahan membuat suasana tertib.
+- **A.** hanya memberi hormat jika layar menampilkan penyanyi
+- **B.** tetap mengikuti penghormatan karena yang diperdengarkan ialah lagu kebangsaan, walaupun sumber suaranya tidak terlihat
+- **C.** meminta semua orang berpindah mendekati pengeras suara
+- **D.** menunggu hingga alat dikeluarkan dari belakang panggung
 
-## 76. Sulit
+**Kunci: B.** Sikap hormat berkaitan dengan lagu kebangsaan yang diperdengarkan. Tidak perlu melihat penyanyi atau alat pemutar untuk menghargainya.
 
-Oki menjadi pembawa acara. Ia lupa judul lagu kebangsaan, tetapi acara akan segera dimulai. Apa cara terbaik?
+## 77. Sulit — ID 9160
 
-A. Menyalahkan peserta
-B. Bertanya singkat kepada guru sebelum menyebut judul yang benar
-C. Mengarang judul sendiri
-D. Menyebut nama bendera sebagai judul lagu
+Acara kelas mencantumkan urutan: pembukaan, Indonesia Raya, pengantar guru, permainan. Rudi menjadi pembawa acara; ia melihat kartu permainan tertukar dengan kartu Indonesia Raya. Perbaikan mana mempertahankan urutan acara yang disepakati?
 
-**Kunci: B.** Memastikan informasi kepada guru mencegah kekeliruan.
+- **A.** tempatkan permainan kedua agar lebih menyenangkan
+- **B.** letakkan Indonesia Raya dan permainan bersamaan
+- **C.** tempatkan Indonesia Raya setelah pembukaan, dan permainan setelah pengantar guru
+- **D.** tempatkan permainan sebelum pembukaan dan Indonesia Raya terakhir
 
-## 77. Sulit
+**Kunci: C.** Rudi menjaga rangkaian penghormatan dan kegiatan kelas sesuai jadwal. Kartu ditempatkan pada posisi yang telah disepakati.
 
-Lagu kebangsaan sudah selesai, lalu guru meminta murid kembali duduk. Apa yang menunjukkan mereka mengikuti kegiatan dengan baik?
+## 78. Sulit — ID 9162
 
-A. Berlari meninggalkan lapangan
-B. Mengganggu teman yang masih tertib
-C. Menunggu lagu selesai, lalu mengikuti arahan guru
-D. Duduk dan bermain sebelum lagu selesai
+Dalam kuis terdapat dua kalimat: “W.R. Supratman menggubah Indonesia Raya” dan “Supratman memainkan lagu dengan biola dalam Kongres Pemuda II pada 1928”. Berdasarkan keterangan sejarah yang dipelajari, mana penilaiannya?
 
-**Kunci: C.** Menyelesaikan kegiatan dengan tenang dan mengikuti arahan adalah sikap yang baik.
+- **A.** kalimat pertama tepat, tetapi biola mengubah judul karya
+- **B.** kalimat kedua tepat, tetapi penciptanya pasti peserta kongres yang lain
+- **C.** keduanya salah karena lagu hanya dikenal setelah merdeka
+- **D.** kedua kalimat tepat; kalimat kedua memberi contoh peristiwa ketika karya itu diperdengarkan
 
-## 78. Sulit
+**Kunci: D.** Pencipta Indonesia Raya adalah W.R. Supratman. Riwayat Kongres Pemuda II juga mencatat ia memperdengarkannya melalui permainan biola.
 
-Seorang teman menghormati lagu dengan berdiri, sedangkan teman lain melakukannya dengan mendengarkan sesuai arahan guru. Apa yang sebaiknya dinilai?
+## 79. Sulit — ID 9164
 
-A. Hanya satu cara boleh dilakukan di semua keadaan
-B. Yang mendengar pasti tidak hormat
-C. Yang berdiri boleh mengganggu
-D. Keduanya menunjukkan hormat jika mengikuti aturan kegiatan dengan tertib
+Sebuah kartu aturan latihan bertuliskan “Yang belum hafal tidak boleh ikut.” Guru ingin memperbaiki kartu agar semua anak mendapat kesempatan belajar, namun kegiatan tetap tertib. Tulisan mana cocok?
 
-**Kunci: D.** Kegiatan dan arahan guru menentukan sikap; inti utamanya tertib dan hormat.
+- **A.** “Ikuti aba-aba, hormati lagu, dan belajar bersama sesuai kemampuan.”
+- **B.** “Hanya anak yang hafal yang boleh masuk ruang latihan.”
+- **C.** “Yang lupa boleh membuat suara gurauan selama lagu.”
+- **D.** “Tidak ada aba-aba karena semua anak harus bebas berbuat apa saja.”
 
-## 79. Sulit
+**Kunci: A.** Tulisan baru menjaga aturan penghormatan sambil membuka kesempatan belajar bagi seluruh murid.
 
-Saat lagu diputar di lapangan, angin menerbangkan topi seorang anak ke dekat barisan. Apa tindakan aman?
+## 80. Sulit — ID 9166
 
-A. Minta bantuan guru setelah memastikan tidak mengganggu kegiatan
-B. Menyelinap berlari di depan barisan
-C. Melempar benda ke arah topi
-D. Mendorong teman agar mengambilnya
+Panitia telah mengetahui bahwa lagu kebangsaan Indonesia berjudul Indonesia Raya. Mereka belum tahu apakah rekaman latihan berisi lagu itu atau lagu lain. Apa pertanyaan yang membantu menyelesaikan informasi yang belum diketahui?
 
-**Kunci: A.** Barang yang terbang dapat diambil dengan aman dan mengikuti arahan guru.
+- **A.** “Apa warna kesukaan petugas audio?”
+- **B.** “Apakah isi rekaman ini benar Indonesia Raya?”
+- **C.** “Siapa nama teman yang duduk paling depan?”
+- **D.** “Apakah judul lagu kebangsaan berubah setiap hari?”
 
-## 80. Sulit
+**Kunci: B.** Nama lagu kebangsaan sudah diketahui. Yang harus diperiksa ialah isi rekaman yang hendak dipakai.
 
-Kelompok membuat aturan penonton: tidak berteriak, mendengarkan lagu, dan memberi ruang bagi yang sakit. Mana alasan aturan itu paling sesuai?
+## 81. Sulit — ID 66842
 
-A. Agar murid tidak boleh menyukai lagu lain
-B. Agar lagu dihormati dan semua orang merasa aman
-C. Agar hanya ketua kelas boleh mendengar
-D. Agar acara cepat selesai tanpa peserta
+Tiga anak membantu guru menyiapkan pembelajaran. Ani membaca kartu lagu, Bima menyiapkan tempat duduk peserta, Citra memeriksa daftar rekaman bersama guru. Mereka mendapati kartu bertulis Indonesia Rasa dan bahan rekaman belum diperiksa, sedangkan tempat duduk sudah siap. Apa pembagian perbaikan yang efisien?
 
-**Kunci: B.** Aturan membantu menjaga hormat, ketertiban, dan keselamatan bersama.
+- **A.** Bima mengubah tempat duduk lagi; Ani membiarkan judul salah; Citra memutar tanpa memeriksa
+- **B.** Ani membetulkan kartu bersama guru; Citra memastikan isi rekaman; Bima mempertahankan tempat yang sudah siap
+- **C.** ketiganya hanya menata tempat duduk karena sudah selesai
+- **D.** Ani mengganti nama pencipta; Citra menghapus semua rekaman; Bima meninggalkan kelas
 
-## 81. Sulit
+**Kunci: B.** Dua kesalahan berkaitan dengan judul kartu dan rekaman. Perbaikan dilakukan pada dua hal tersebut, bukan mengulang pekerjaan yang sudah selesai.
 
-Kelas hendak berlatih. Rekaman belum diperiksa dan dua teman belum tahu aba-aba. Rencana yang menyelesaikan keduanya ialah ...
+## 82. Sulit — ID 66844
 
-A. langsung mulai agar cepat selesai
-B. guru memeriksa rekaman lalu menjelaskan aba-aba sebelum mulai
-C. memutar lagu acak sambil berebut
-D. menyalahkan dua teman dan membatalkan belajar
+Dalam catatan sejarah tertulis: 1. Indonesia Raya, 2. W.R. Supratman, 3. biola, 4. Kongres Pemuda II. Guru memberi tiga label, yaitu judul, pencipta, dan peristiwa. Urutan nomor yang sesuai dengan tiga label itu adalah ...
 
-**Kunci: B.** Rekaman yang tepat dan petunjuk yang jelas sama-sama dibutuhkan.
+- **A.** 1, 3, 2
+- **B.** 1, 2, 4
+- **C.** 2, 1, 3
+- **D.** 4, 2, 1
 
-## 82. Sulit
+**Kunci: B.** Indonesia Raya ialah judul, W.R. Supratman pencipta, dan Kongres Pemuda II peristiwa yang berhubungan dengan sejarah lagu. Biola adalah alat musik, bukan salah satu dari ketiga label itu.
 
-Sari hafal lagunya, Dodi tahu aba-aba, dan Nisa belum hafal. Mereka ingin semua bisa belajar. Pembagian bantuan terbaik ialah ...
+## 83. Sulit — ID 66846
 
-A. Sari bernyanyi sendiri dan mengusir teman
-B. Sari membantu latihan lagu, Dodi menjelaskan aba-aba, Nisa ikut mencoba
-C. Dodi menyimpan petunjuk untuk dirinya
-D. Nisa dilarang ikut sampai hafal sendiri
+Lia hendak meminjam buku lagu dari Arif. Ia melihat Indonesia Raya sedang diperdengarkan dan buku tidak diperlukan sampai jam pelajaran berikutnya. Apa alasan paling kuat untuk menunggu sebelum meminta buku?
 
-**Kunci: B.** Pembagian peran memanfaatkan kemampuan anggota tanpa mengecualikan Nisa.
+- **A.** Arif tidak boleh meminjamkan buku setelah mengenal lagu kebangsaan
+- **B.** setiap permintaan hanya boleh disampaikan pada hari berikutnya
+- **C.** buku itu pasti bukan milik Arif jika dibawa saat upacara
+- **D.** penghormatan sedang berlangsung, sedangkan keperluan buku tidak mendesak
 
-## 83. Sulit
+**Kunci: D.** Lia dapat memenuhi kebutuhannya setelah penghormatan. Menunggu tidak menghilangkan kesempatan meminjam buku dan mencegah gangguan yang tidak perlu.
 
-Rina dapat menyanyi tetapi tidak bisa berdiri lama. Guru sudah mengizinkannya duduk. Apa cara kelompok menjaga penghargaan dan kenyamanan?
+## 84. Sulit — ID 66848
 
-A. memaksa Rina berdiri agar sama
-B. melarang Rina ikut karena duduk
-C. menertawakan Rina ketika lagu mulai
-D. menerima izin itu dan tetap berlatih tertib bersama
+Selama latihan ada tiga sesi singkat. Sesi pertama untuk memahami judul dan pencipta, sesi kedua untuk mengikuti aba-aba, sesi ketiga untuk mencoba bersama. Riko sudah memahami judul dan aba-aba, sedangkan Dina masih bingung keduanya. Bagaimana Riko dapat memakai kesempatan latihan tanpa mengambil hak Dina?
 
-**Kunci: D.** Kegiatan tertib dapat berlangsung sambil menghormati kebutuhan kesehatan.
+- **A.** menggunakan tiga sesi untuk memperlihatkan bahwa ia lebih hafal, tanpa memberi Dina kesempatan
+- **B.** meminta Dina hanya hadir pada sesi ketiga walaupun masalahnya belum dijelaskan
+- **C.** memindahkan seluruh latihan ke sesi pertama supaya tidak ada pembagian tugas
+- **D.** membantu Dina memahami kartu pada sesi pertama dan aba-aba pada sesi kedua, lalu mencoba bersama pada sesi ketiga
 
-## 84. Sulit
+**Kunci: D.** Setiap sesi memiliki tujuan. Siapnya Riko dapat digunakan untuk membantu Dina pada dua bagian yang diperlukan sebelum mencoba bersama.
 
-Kartu A menuliskan Indonesia Raya, kartu B W.R. Supratman, dan kartu C Balonku. Untuk membuat pasangan lagu kebangsaan dan penciptanya, pilih ...
+## 85. Sulit — ID 66850
 
-A. C saja
-B. A dan C
-C. B dan C
-D. A dan B
+Di tengah latihan, petugas tanpa sengaja memilih rekaman lagu lain, kemudian menghentikannya. Seorang teman menuduh petugas sengaja menghina Indonesia Raya. Bagaimana menilai keadaan itu dengan adil?
 
-**Kunci: D.** A berisi judul lagu kebangsaan dan B nama penciptanya.
+- **A.** langsung tetapkan bahwa petugas bermaksud menghina karena hasilnya salah
+- **B.** betulkan pilihan rekaman; kesalahan memilih file tidak otomatis membuktikan niat merendahkan
+- **C.** abaikan semua masalah karena petugas berkata tidak sengaja
+- **D.** ganti judul lagu lain menjadi Indonesia Raya agar tidak terlihat salah
 
-## 85. Sulit
+**Kunci: B.** Kesalahan teknis perlu diperbaiki. Menuduh niat tanpa bukti tidak adil; guru dapat membantu memeriksa dan menyiapkan rekaman yang sesuai.
 
-Dua anak berebut tugas memutar rekaman. Keduanya sudah berlatih dan hanya ada satu alat. Kesepakatan yang adil ialah ...
+## 86. Sulit — ID 66852
 
-A. mengeluarkan salah satu dari kelompok
-B. bergantian pada dua kesempatan latihan
-C. yang lebih keras berteriak selalu mendapat tugas
-D. menarik alat dari dua sisi
+Dalam buku ada dua informasi: “Indonesia Raya adalah lagu kebangsaan Indonesia” dan “Lagu daerah dapat dikenalkan dalam pameran budaya.” Seorang anak menyimpulkan semua lagu yang dipelajari di sekolah adalah lagu kebangsaan. Apa catatan perbaikan yang tepat?
 
-**Kunci: B.** Dua kesempatan memungkinkan keduanya mendapat giliran tanpa berebut alat.
+- **A.** semua lagu daerah berubah menjadi Indonesia Raya setelah dipelajari
+- **B.** kedua jenis lagu dapat dipelajari, tetapi status lagu kebangsaan Indonesia khusus untuk Indonesia Raya
+- **C.** lagu daerah tidak dapat memiliki judul sendiri
+- **D.** Indonesia Raya hanya lagu daerah karena dipelajari di sekolah
 
-## 86. Sulit
+**Kunci: B.** Tujuan belajar dan kedudukan lagu merupakan hal berbeda. Lagu daerah dapat dipelajari tanpa menjadi lagu kebangsaan resmi.
 
-Guru meminta judul benar dan sikap tertib. Kelompok P judulnya benar tetapi mengejek teman; Q judulnya salah tetapi tenang. Kesimpulan yang tepat ialah ...
+## 87. Sulit — ID 66854
 
-A. P sudah memenuhi semua syarat
-B. P perlu memperbaiki sikap dan Q perlu memperbaiki judul
-C. keduanya tidak perlu belajar lagi
-D. Q sudah memenuhi semua syarat
+Pada satu latihan, anak-anak mengikuti tanda mulai sehingga nyanyian dimulai bersama. Pada latihan berikutnya, dua anak mulai sendiri sebelum tanda. Kelompok menjadi tidak serempak. Apa langkah yang berkaitan langsung dengan penyebab masalah?
 
-**Kunci: B.** Setiap kelompok memenuhi satu syarat dan perlu memperbaiki syarat lainnya.
+- **A.** ganti judul Indonesia Raya supaya lebih pendek
+- **B.** ubah susunan kursi tanpa menjelaskan aba-aba
+- **C.** ulangi latihan dengan tanda mulai yang sama dan semua memperhatikannya
+- **D.** hilangkan tanda mulai dan minta semua menebak sendiri
 
-## 87. Sulit
+**Kunci: C.** Latihan sebelumnya menunjukkan manfaat aba-aba yang sama. Penyebab ketidakteraturan ada pada waktu mulai, sehingga perbaikannya berkaitan dengan aba-aba.
 
-Dina mendengar lagu kebangsaan tetapi belum yakin judulnya. Teman menyuruhnya menebak lalu mengejek jika salah. Apa pilihan yang membantu belajar?
+## 88. Sulit — ID 66856
 
-A. memilih jawaban asal agar cepat
-B. berhenti belajar selamanya
-C. memeriksa bersama guru dan menghindari ejekan
-D. menyalahkan teman yang diam
+Tiga kartu rencana pembelajaran berisi: A, menyanyikan Indonesia Raya dengan contoh benar; B, mendengarkan musik instrumental Indonesia Raya; C, memutar lagu permainan lalu menyebutnya Indonesia Raya. Mana rencana yang memperkenalkan lagu kebangsaan melalui bentuk penyajian yang berbeda tanpa mengganti lagunya?
 
-**Kunci: C.** Memeriksa sumber yang tepat memberi kepastian tanpa mempermalukan.
+- **A.** A dan C
+- **B.** B dan C
+- **C.** C saja
+- **D.** A dan B
 
-## 88. Sulit
+**Kunci: D.** A dan B sama-sama menggunakan karya Indonesia Raya. C menggunakan karya lain sehingga tidak memenuhi tujuan mengenali lagu kebangsaan.
 
-Kelompok memiliki waktu singkat. Dua murid belum hafal, yang lain sudah hafal. Apa latihan yang paling mendukung semua?
+## 89. Sulit — ID 66858
 
-A. hanya memberi kesempatan yang sudah hafal
-B. menyuruh dua murid keluar
-C. mempercepat rekaman agar segera habis
-D. mengulang bagian yang sulit dengan bimbingan, lalu mencoba bersama
+Seorang anak menulis “Indonesia Raya diciptakan oleh ketua kelas”. Ketika lagunya berlangsung, ia juga mengobrol. Guru ingin teman menasihatinya setelah acara. Masukan mana membahas kedua hal dengan tepat?
 
-**Kunci: D.** Latihan terarah membantu bagian yang sulit lalu menyatukan kelompok.
+- **A.** “Judulnya benar, jadi semua sikapmu sudah tepat.”
+- **B.** “Ketua kelas adalah pencipta, tetapi jangan menulis judulnya.”
+- **C.** “Penciptanya W.R. Supratman. Saat lagu diperdengarkan, kita perlu ikut menghormati.”
+- **D.** “Kamu cukup diam saat upacara; nama pencipta tidak perlu diperbaiki.”
 
-## 89. Sulit
+**Kunci: C.** Nama pencipta yang salah memerlukan koreksi fakta. Obrolan ketika penghormatan memerlukan perbaikan sikap. Keduanya dijelaskan tanpa merendahkan anak.
 
-Ari salah menyebut pencipta lagu dan juga mengganggu temannya. Apa bantuan yang lengkap?
+## 90. Sulit — ID 66860
 
-A. mengajak seluruh kelas mengejek
-B. membiarkan keduanya tanpa penjelasan
-C. memberi informasi yang benar dan mengingatkan sikapnya dengan sopan
-D. hanya mengganti sepatu Ari
+Dalam latihan, tanda tangan terangkat berarti bersiap; tanda tangan diturunkan berarti mulai mengikuti lagu. Guru sedang mengangkat tangan, tetapi Ciko mengira tanda itu berarti mulai. Teman melihat kesalahan tersebut sebelum musik diputar. Apa bantuan yang sesuai aturan latihan?
 
-**Kunci: C.** Masalah pengetahuan dan perilaku memerlukan dua perbaikan yang sesuai.
+- **A.** ajak Ciko memulai lebih cepat agar tidak tertinggal
+- **B.** jelaskan bahwa tangan terangkat berarti bersiap dan tunggu tanda berikutnya bersama Ciko
+- **C.** minta guru mengganti seluruh lagu agar tanda tidak diperlukan
+- **D.** abaikan aturan dan mulai ketika teman mana pun bersuara
 
-## 90. Sulit
+**Kunci: B.** Makna kedua tanda telah ditetapkan dalam kegiatan. Mengingatkan perbedaannya sebelum mulai membantu Ciko mengikuti latihan bersama.
 
-Speaker terlalu keras sehingga telinga teman tidak nyaman. Lagu kebangsaan tetap perlu dipelajari. Keputusan terbaik ialah ...
+## 91. Sulit — ID 66862
 
-A. menertawakan teman yang terganggu
-B. memberi tahu guru untuk menyesuaikan suara lalu melanjutkan dengan tertib
-C. menarik kabel sambil berlari
-D. membiarkan suara menyakitkan karena harus menghargai lagu
+Satu kelompok mengatakan Indonesia Raya dihormati karena mewakili bangsa. Kelompok lain mengatakan lagu itu baru perlu dihormati jika penyanyinya seorang juara. Apa kesimpulan yang tepat?
 
-**Kunci: B.** Mengatur suara menjaga kenyamanan tanpa menghilangkan tujuan belajar.
+- **A.** lagu harus berubah judul ketika penyanyinya bukan juara
+- **B.** penghormatan hanya berlaku jika penyanyi sudah dewasa
+- **C.** kemenangan penyanyi dapat mengubah lagu pribadi menjadi lagu kebangsaan
+- **D.** kedudukan lagu sebagai identitas negara tidak bergantung pada kemampuan atau prestasi penyanyinya
 
-## 91. Sulit
+**Kunci: D.** Penghormatan kepada lagu kebangsaan berkaitan dengan identitas negara. Penyanyi boleh memiliki tingkat kemampuan yang berbeda.
 
-Lani berkata menghargai Indonesia Raya cukup dengan hafal judulnya, meski ia mengejek saat teman bernyanyi. Tanggapan yang tepat ialah ...
+## 92. Sulit — ID 66864
 
-A. hafal judul membolehkan semua ejekan
-B. ejekan wajib agar lagu terdengar
-C. judul lagu tidak perlu dipelajari
-D. pengetahuan judul perlu disertai sikap menghargai
+Guru menyediakan tiga kegiatan: mengenal nama pencipta pada kartu, menyimak rekaman yang tepat, dan mencoba bernyanyi dengan aba-aba. Ia meminta anak mengenal informasi sebelum menyimak, lalu mencoba setelah mendengar contoh. Mana urutan yang sesuai?
 
-**Kunci: D.** Penghargaan tampak dalam pengetahuan dan perilaku.
+- **A.** kartu pencipta, menyimak, mencoba dengan aba-aba
+- **B.** mencoba, kartu pencipta, menyimak
+- **C.** menyimak, mencoba, kartu pencipta
+- **D.** kartu pencipta, mencoba, menyimak
 
-## 92. Sulit
+**Kunci: A.** Urutan tersebut mengikuti petunjuk belajar: mengenal informasi, menerima contoh, kemudian mencoba menurut aba-aba.
 
-Tiga teman ingin belajar bersama. Satu perlu membaca judul dari dekat, satu perlu mendengar aba-aba jelas. Pengaturan yang membantu ialah ...
+## 93. Sulit — ID 66866
 
-A. menempatkan bahan agar terlihat dan menyampaikan aba-aba dengan jelas
-B. menyembunyikan bahan agar semua menghafal
-C. memberi aba-aba tanpa suara
-D. melarang keduanya ikut
+Dalam pameran, kartu sejarah Kongres Pemuda II menjelaskan pertemuan pemuda dari berbagai daerah. Pada masa kini, kelas dengan murid dari berbagai daerah juga bersama-sama menghormati Indonesia Raya. Apa hubungan kedua contoh?
 
-**Kunci: A.** Kebutuhan melihat bahan dan mendengar petunjuk dapat dipenuhi bersama.
+- **A.** kedua kegiatan terjadi di tempat dan tahun yang sama
+- **B.** kedua kegiatan membuktikan semua murid berasal dari daerah yang sama
+- **C.** keduanya memberi gambaran tentang kebersamaan Indonesia di tengah perbedaan, pada waktu yang berbeda
+- **D.** kegiatan masa kini menggantikan sejarah Kongres Pemuda II
 
-## 93. Sulit
+**Kunci: C.** Sejarah Kongres Pemuda memperlihatkan gagasan persatuan, sementara penghormatan bersama pada masa kini dapat mencerminkan kebersamaan dalam keberagaman.
 
-Petugas tidak sengaja memutar lagu anak. Teman-teman sudah bersiap. Tindakan paling tepat ialah ...
+## 94. Sulit — ID 66868
 
-A. berebut tombol pemutar
-B. mengejek petugas di depan semua orang
-C. tetap tenang, memberi tahu guru, lalu menunggu rekaman yang sesuai
-D. berpura-pura judulnya Indonesia Raya
+Ari hendak membuat kartu tentang pencipta lagu, dan Rina hendak belajar mengenali bunyi Indonesia Raya. Guru memiliki buku sejarah yang mencantumkan nama W.R. Supratman serta rekaman yang sudah diperiksa. Sumber apa yang paling sesuai dengan kebutuhan masing-masing?
 
-**Kunci: C.** Kesalahan rekaman diperbaiki dengan informasi dan ketertiban.
+- **A.** Ari menggunakan informasi buku; Rina menggunakan rekaman
+- **B.** Ari menggunakan gambar sampul saja; Rina hanya membaca nama pencipta
+- **C.** keduanya menggunakan daftar hadir murid
+- **D.** Ari menebak bunyi; Rina menebak nama pencipta
 
-## 94. Sulit
+**Kunci: A.** Keterangan buku membantu mengenali pencipta, sedangkan rekaman memberikan bunyi lagu yang ingin dikenali. Sumber dipilih sesuai kebutuhan belajar.
 
-Satu buku latihan hanya boleh dipakai dua murid bergantian. Nisa sudah memakai, Rudi belum. Keduanya ingin belajar judul lagu kebangsaan. Apa langkah adil?
+## 95. Sulit — ID 66870
 
-A. memberi Rudi giliran lalu belajar bersama sesuai aturan
-B. Rudi merebut hingga buku robek
-C. Nisa terus menyimpan buku
-D. keduanya meninggalkan buku di lantai
+Panitia ingin menggunakan Indonesia Raya dalam penghormatan negara. Setelahnya mereka ingin membuat yel-yel kelas yang lucu tanpa merendahkan siapa pun. Pilihan mana menjaga kedua tujuan?
 
-**Kunci: A.** Giliran bagi yang belum memakai memenuhi aturan dan kesempatan belajar.
+- **A.** jadikan kata-kata Indonesia Raya sebagai bahan ejekan dalam yel-yel
+- **B.** pakai yel-yel untuk menggantikan lagu kebangsaan pada bagian penghormatan
+- **C.** gunakan Indonesia Raya dengan hormat pada bagian penghormatan; gunakan yel-yel buatan kelas pada bagian permainan
+- **D.** hapus seluruh permainan karena lagu kebangsaan melarang kegiatan bermain
 
-## 95. Sulit
+**Kunci: C.** Penghormatan dapat berlangsung dengan lagu yang sesuai. Yel-yel dapat menjadi karya terpisah tanpa mengubah atau merendahkan lagu kebangsaan.
 
-Guru ingin murid mengenali dua hal: lagu kebangsaan dan bendera. Rencana kegiatan yang tepat ialah ...
+## 96. Sulit — ID 66872
 
-A. mewarnai seluruh gambar biru tanpa menyimak lagu
-B. hanya menghitung kursi
-C. mengenali Indonesia Raya lewat rekaman dan Merah Putih lewat gambar
-D. memutar lagu anak lalu menyebutnya bendera
+Satu kelompok menyiapkan kartu berbunyi “Indonesia Raya, W.R. Supratman, pertama diperkenalkan dalam Kongres Pemuda II pada tahun kemerdekaan Indonesia”. Mana yang perlu dikoreksi?
 
-**Kunci: C.** Rekaman sesuai untuk lagu, sedangkan gambar membantu mengenali bendera.
+- **A.** tahun peristiwa: Kongres Pemuda II terjadi 1928, bukan tahun kemerdekaan 1945
+- **B.** judulnya diubah menjadi lagu daerah
+- **C.** nama pencipta diganti dengan nama petugas upacara
+- **D.** semua informasi harus dihapus karena tahun tidak dapat diketahui
 
-## 96. Sulit
+**Kunci: A.** Judul dan pencipta benar. Keterangan peristiwa perlu dibedakan dari tahun Proklamasi Kemerdekaan.
 
-Rafi mengingat judulnya Indonesia Raya, sedangkan temannya ragu dan mengusulkan Indonesia Rasa. Bagaimana mengambil keputusan?
+## 97. Sulit — ID 66874
 
-A. memeriksa tulisan resmi pada bahan belajar bersama guru
-B. memilih judul yang paling lucu
-C. berganti judul setiap giliran
-D. mengikuti yang bersuara paling keras
+Satu buku lagu tersedia untuk latihan berpasangan. Nia memakainya pada giliran pertama dan Dodi mendapat giliran kedua. Guru meminta buku dikembalikan sesudah kedua giliran. Rencana mana menghargai kesempatan mereka dan menjaga bahan belajar?
 
-**Kunci: A.** Bahan belajar yang benar menyelesaikan keraguan, bukan kerasnya suara.
+- **A.** Nia menyimpan buku sepanjang kegiatan karena ia lebih dahulu memegangnya
+- **B.** Dodi memakai buku sebelum giliran dengan merebutnya
+- **C.** Nia mengembalikan buku sebelum Dodi mendapat kesempatan yang telah disepakati
+- **D.** Nia selesai pada waktu gilirannya, menyerahkan buku kepada Dodi, lalu Dodi mengembalikan buku sesuai arahan
 
-## 97. Sulit
+**Kunci: D.** Giliran yang disepakati memberi kedua anak kesempatan belajar. Buku kemudian dikembalikan sesuai tanggung jawab.
 
-Kelompok sudah tertib tetapi belum mulai bersamaan. Hal yang perlu dilatih berikutnya ialah ...
+## 98. Sulit — ID 66876
 
-A. mengganti lagu kebangsaan
-B. mengejek suara teman
-C. menghilangkan semua petunjuk
-D. menanggapi aba-aba mulai yang sama
+Beni hafal lirik dan terus bercakap saat rekaman diperdengarkan. Lia belum hafal, tetapi mampu berdiri dengan hormat dan menyimak. Dari keterangan ini, apa yang dapat dinilai secara tepat?
 
-**Kunci: D.** Masalah yang tersisa ialah keserempakan awal, sehingga aba-aba perlu dilatih.
+- **A.** Beni menunjukkan kemampuan menghafal, tetapi Lia lebih sesuai dalam sikap penghormatan yang digambarkan
+- **B.** Beni pasti lebih menghormati karena hafal semua kata
+- **C.** Lia tidak boleh berada di kegiatan karena belum hafal
+- **D.** keduanya tidak bisa belajar karena sikap dan hafalan berbeda
 
-## 98. Sulit
+**Kunci: A.** Hafalan dan perilaku penghormatan adalah hal berbeda. Lia menunjukkan sikap yang tepat walau ia masih belajar; Beni perlu memperbaiki sikapnya.
 
-Mira lupa satu bagian saat latihan. Teman ingin membantu tanpa memutus kegiatan seluruh kelas. Cara yang tepat ialah ...
+## 99. Sulit — ID 66878
 
-A. mengikuti arahan guru dan menawarkan latihan ulang setelahnya
-B. menghentikan semua teman tanpa izin
-C. mengambil buku Mira sebagai hukuman
-D. berteriak menyalahkan Mira
+Guru meminta pengumuman yang memberi nama lagu, menyebut pencipta, dan mengajak peserta yang mampu berdiri untuk mengikuti penghormatan. Kalimat mana memenuhi ketiganya secara tepat?
 
-**Kunci: A.** Kegiatan tetap tertib dan bantuan dapat diberikan pada waktu yang sesuai.
+- **A.** “Garuda Pancasila, karya W.R. Supratman. Mari berdiri.”
+- **B.** “Indonesia Raya, karya kepala sekolah. Mari berdiri.”
+- **C.** “Indonesia Raya, karya W.R. Supratman. Mari terus mengobrol.”
+- **D.** “Indonesia Raya, karya W.R. Supratman. Mari berdiri dengan sikap hormat.”
 
-## 99. Sulit
+**Kunci: D.** Kalimat pertama menyampaikan judul resmi, nama penggubah, dan ajakan penghormatan. Tiga pilihan lain masing-masing keliru pada salah satu bagian.
 
-Dua kegiatan berlangsung: latihan lagu kebangsaan dan menyiapkan buku berikutnya. Guru meminta menyelesaikan latihan dahulu. Pilihan yang sesuai ialah ...
+## 100. Sulit — ID 66880
 
-A. mengajak teman bicara keras
-B. meninggalkan latihan tanpa memberi tahu
-C. membanting buku saat lagu berjalan
-D. mengikuti latihan tertib lalu menyiapkan buku setelah diarahkan
+Tiga keterangan dikumpulkan untuk laporan kelas: (1) buku resmi menyebut Indonesia Raya karya W.R. Supratman; (2) kartu sejarah menyebut Kongres Pemuda II tahun 1928 dan biolanya; (3) guru mengarahkan anak untuk menghormati lagu pada upacara sekarang. Catatan mana membedakan fakta sejarah dan kegiatan masa kini tanpa menukar perannya?
 
-**Kunci: D.** Mengikuti urutan kegiatan memenuhi arahan sekaligus menjaga ketertiban.
+- **A.** Guru menggubah lagu pada 1928, sedangkan W.R. Supratman mengajar kelas sekarang.
+- **B.** W.R. Supratman menggubah lagu setelah kemerdekaan; guru memperdengarkannya pada Kongres Pemuda II.
+- **C.** Guru dan murid kelas sekarang adalah penggubah baru setiap kali menyanyikan Indonesia Raya.
+- **D.** W.R. Supratman menggubah dan memperdengarkan lagu pada masa perjuangan, sedangkan guru membimbing penghormatan masa kini.
 
-## 100. Sulit
-
-Guru meminta tanggapan yang benar dan sopan terhadap teman yang menyebut Balonku sebagai lagu kebangsaan. Kalimat terbaik ialah ...
-
-A. “Kamu tidak boleh ikut belajar.”
-B. “Aku akan menyembunyikan bukumu.”
-C. “Semua lagu judulnya sama.”
-D. “Balonku lagu anak; lagu kebangsaan kita Indonesia Raya.”
-
-**Kunci: D.** Kalimat itu memperbaiki informasi secara jelas tanpa merendahkan teman.
+**Kunci: D.** Keterangan pertama mengenali pencipta; keterangan kedua menghubungkan lagu dengan peristiwa sejarah sebelum kemerdekaan; keterangan ketiga menggambarkan pembelajaran dan penghormatan masa kini.

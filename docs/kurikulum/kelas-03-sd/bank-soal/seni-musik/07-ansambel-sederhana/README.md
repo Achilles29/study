@@ -9,3 +9,13 @@
 7. Penulis belum mengimpor ke basis data. Pengelola utama meninjau checksum pada [review.json](review.json) sebelum impor dan pemeriksaan hasilnya.
 
 8. Setelah review pusat, butir 64/71/88 diganti: menunggu frasa pertanyaan lengkap setelah pengulangan, memeriksa respons terhadap acuan yang terlalu awal, dan menyelidiki hubungan pasangan yang bermasalah tanpa langsung menyalahkan satu pemain. Pendengar tetap pada perbandingan 75 dibuat eksplisit.
+
+
+<!-- language-review-20261204-263 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 63 soal direvisi dan 37 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 7 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-263.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

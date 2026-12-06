@@ -7,3 +7,13 @@
 5. Soal sulit menuntut pencarian contoh tandingan minimal, penggabungan syarat, audit semua kemungkinan, pelacakan waktu serta benda, dan pemilahan dukungan bagi klaim berbeda. Seluruh aturan rekaan dinyatakan di soal; istilah logika tingkat lanjut tidak wajib dihafal.
 6. Penulis membaca seluruh 100 stimulus–kunci–pembahasan, lalu seluruh 100 set empat opsi beserta pembahasan. Butir berubah dibaca kembali. Verifier memeriksa 37 aspek terbatas pada soal sulit; tiga lainnya ditelaah manual. Model tidak menggantikan pembacaan semantik maupun mengukur kesulitan empiris.
 7. Status siap impor hanya diberikan sesudah pemeriksaan silang dan penyelesaian temuannya. Label sulit adalah target pengayaan bernalar sesuai usia, bukan klaim soal resmi lomba atau kalibrasi peserta didik.
+
+
+<!-- language-review-20261204-288 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 72 soal direvisi dan 28 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 3 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-288.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

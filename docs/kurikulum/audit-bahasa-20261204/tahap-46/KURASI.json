@@ -1,0 +1,305 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "41d456d2e0d2f07e6b9f4e80687d661c07b57aa28eda4b20bc510e720750740b",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 original questions are repeated blocks; old23/27/29 omit actual order, old60 key follows song rather than explicit stop, old62 unclear boundary, old69/70 near duplicates, old87 omits first beat, old80 ignores missing element of pictured card. Distractors often reference unsafe motions. Rewritten body sound versus silent gesture, regular pulse versus rhythm, patterns, echoes, rests, cues, inclusive participation, group roles, evidence, and actual digital timing and cue-pattern examples.",
+  "selected_post_reading_corrections": {
+    "4": "Actual three tones.",
+    "8": "High/low cue explicitly assigned; first high.",
+    "12": "Actual four tones with three equal gaps.",
+    "16": "Endpoints stated, missing beat3 inferred from 0.55/1.10 gaps.",
+    "20": "Actual high-low-high.",
+    "25": "Same two-note motif repeated.",
+    "31": "Three sounds four beats.",
+    "34": "Largest gap between third and fourth.",
+    "37": "Pulse continuous despite rests.",
+    "41": "Actual second group alternates twice.",
+    "48": "Four sounds versus three.",
+    "53": "Seated, comfortable motion without tools.",
+    "54": "Middle relative accent.",
+    "56": "Keep timing, accommodate movement.",
+    "64": "Same sequence, second faster.",
+    "67": "T at1,6,7.",
+    "70": "Unique swap1,4.",
+    "76": "Actual group patterns differ middle swap.",
+    "77": "One silent beat and two types on4.",
+    "80": "Actual missing tepuk and six total.",
+    "84": "Decoded sound slots1,2,4,6; rests3,5.",
+    "90": "Visual cue plus partner provides sound.",
+    "92": "Four movements, two produce sound.",
+    "94": "Second actual reverse.",
+    "95": "Three-card motif with specified repeat.",
+    "99": "Explicit motion or rest per beat.",
+    "100": "Complementary even beats except final common rest."
+  },
+  "audio": {
+    "manifest_sha256": "2f3d695aa045cebf82609206f2f8204757e6b455a952113a807a7618c2351a21",
+    "review_sha256": "c4934bce7ef3a860d95ace7eb7f67e499ce74156cbe68a37b72dc39cb756af55",
+    "mp3_files": 14,
+    "decoded_events": 68,
+    "audio_type": "original digital timing and high/low cues, not actual body percussion",
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "decoded_answer_review": {
+      "status": "decoded_answer_reference_verified",
+      "audio_manifest_sha256": "2f3d695aa045cebf82609206f2f8204757e6b455a952113a807a7618c2351a21",
+      "checks": [
+        {
+          "number": 4,
+          "derived_answer": "Tiga",
+          "group_codes": [
+            "NNN"
+          ],
+          "decoded_intervals": [
+            [
+              0.6,
+              0.6
+            ]
+          ],
+          "sha256": "1b4f9573879e0bce39f0f331ea82119e08247fc4f5654db521757b00c85059a0"
+        },
+        {
+          "number": 8,
+          "derived_answer": "Tepuk tangan",
+          "group_codes": [
+            "TK"
+          ],
+          "decoded_intervals": [
+            [
+              0.6
+            ]
+          ],
+          "sha256": "f5ec800599c4ea5407f697b47d25f5dc56fa22cea4cfe3ebb2555a4d83a1c88a"
+        },
+        {
+          "number": 12,
+          "derived_answer": "Teratur, dengan jarak yang sama",
+          "group_codes": [
+            "NNNN"
+          ],
+          "decoded_intervals": [
+            [
+              0.7,
+              0.7,
+              0.7
+            ]
+          ],
+          "sha256": "882cc3231634e964f89d5518e2f3b90ddf344203d2f5e5d941ac6a73d9972369"
+        },
+        {
+          "number": 16,
+          "derived_answer": "Hitungan 3",
+          "group_codes": [
+            "NNN"
+          ],
+          "decoded_intervals": [
+            [
+              0.55,
+              1.1
+            ]
+          ],
+          "sha256": "13789af3f7bc3913b6afcac7e094ed8c2c1db3ced4360bdb96f46668b726a8ce"
+        },
+        {
+          "number": 20,
+          "derived_answer": "tepuk, ketuk paha, tepuk",
+          "group_codes": [
+            "TKT"
+          ],
+          "decoded_intervals": [
+            [
+              0.6,
+              0.6
+            ]
+          ],
+          "sha256": "9c0bc03fa496f167b13468bf8569a2532da2a1b57bc46b1afd342739819984ea"
+        },
+        {
+          "number": 25,
+          "derived_answer": "Ya, urutannya sama.",
+          "group_codes": [
+            "KTKT"
+          ],
+          "decoded_intervals": [
+            [
+              0.6,
+              0.6,
+              0.6
+            ]
+          ],
+          "sha256": "373b23ceb3d7fa25f16b0b36ecfb6c3ea49faf0fe3468184dc1188a779348156"
+        },
+        {
+          "number": 34,
+          "derived_answer": "ketiga dan keempat",
+          "group_codes": [
+            "NNNNN"
+          ],
+          "decoded_intervals": [
+            [
+              0.45,
+              0.45,
+              1.35,
+              0.45
+            ]
+          ],
+          "sha256": "938ea680c88f1af85bb7be289477addef14cb9aa14bd584f05529b4506c0cb5c"
+        },
+        {
+          "number": 41,
+          "derived_answer": "Kelompok kedua",
+          "group_codes": [
+            "TTKK",
+            "TKTK"
+          ],
+          "decoded_intervals": [
+            [
+              0.6,
+              0.6,
+              0.6
+            ],
+            [
+              0.6,
+              0.6,
+              0.6
+            ]
+          ],
+          "sha256": "7a2a9b0a54cfc1309a764b5c2cfc177d343a863bab132f0d1bb5f8e09c02d4a3"
+        },
+        {
+          "number": 48,
+          "derived_answer": "Kelompok pertama",
+          "group_codes": [
+            "NNNN",
+            "NNN"
+          ],
+          "decoded_intervals": [
+            [
+              0.52,
+              0.52,
+              0.52
+            ],
+            [
+              0.52,
+              0.52
+            ]
+          ],
+          "sha256": "cda86c390625d2a0e7cc041e963a168eb3167dd58259e42e09fb6ec8970e9012"
+        },
+        {
+          "number": 54,
+          "derived_answer": "Posisi kedua",
+          "group_codes": [
+            "NNN"
+          ],
+          "decoded_intervals": [
+            [
+              0.6,
+              0.6
+            ]
+          ],
+          "sha256": "8c83843e8dd23256f3dc23aed715425b44fd00614a19b269dcead06dd53a1715"
+        },
+        {
+          "number": 64,
+          "derived_answer": "Urutan gerak sama; kelompok kedua lebih cepat.",
+          "group_codes": [
+            "TKTK",
+            "TKTK"
+          ],
+          "decoded_intervals": [
+            [
+              0.78,
+              0.78,
+              0.78
+            ],
+            [
+              0.42,
+              0.42,
+              0.42
+            ]
+          ],
+          "sha256": "9853d39f97a1004acd51fdfc8ab4a431a133c51d8c3f9119f573ec3e875e7c9f"
+        },
+        {
+          "number": 76,
+          "derived_answer": "2 dan 3",
+          "group_codes": [
+            "KKTT",
+            "KTKT"
+          ],
+          "decoded_intervals": [
+            [
+              0.6,
+              0.6,
+              0.6
+            ],
+            [
+              0.6,
+              0.6,
+              0.6
+            ]
+          ],
+          "sha256": "bbed0c539840f18ea64f812184d81b494d399baae78fb406a8318df903501426"
+        },
+        {
+          "number": 84,
+          "derived_answer": "tepuk, ketuk, jeda, tepuk, jeda, ketuk",
+          "group_codes": [
+            "TKTK"
+          ],
+          "decoded_intervals": [
+            [
+              0.56,
+              1.12,
+              1.12
+            ]
+          ],
+          "sha256": "96b12e788c044a2f04f7941b4535feebf51c10e2febf1e89e49ad1456c5bf26a"
+        },
+        {
+          "number": 94,
+          "derived_answer": "Ya, urutan kedua adalah kebalikan urutan pertama.",
+          "group_codes": [
+            "TKK",
+            "KKT"
+          ],
+          "decoded_intervals": [
+            [
+              0.6,
+              0.6
+            ],
+            [
+              0.6,
+              0.6
+            ]
+          ],
+          "sha256": "27a3d2099def414d4dfbff86fe1132961011db14c74cdcb6de6c6d69bb97cd6d"
+        }
+      ],
+      "scope": "Decoded tone types, relative RMS, onset intervals, group length and gaps verified against each key. No actual body sound or human listening claim."
+    }
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      80
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original image Pola bunyi tubuh, URUTAN and DIULANG tepuk-hentak-tepuk; BERIKUT tepuk-hentak-?. Used actual missing element and count across three cards. Source/native pixels matched."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-musik.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+    "guide_read": "Fase A lines592–615 and 946–1007,1023–1050 previously read: active listening, rhythmic or melodic patterns and body sound exploration, musical collaboration/reflection. Local grade1 grouping.",
+    "limits": "Fourteen digital clips, decoded cue type, onset, count, gaps, relative RMS and answer verified. No human audition or browser playback claim. Movement adaptations and comfortable participation, no forced movement. Selected-response questions do not replace body rhythm practice. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; fourteen original digital audio references added; one original image retained. Rest of bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. No original files removed."
+  ]
+}

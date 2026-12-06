@@ -8,3 +8,13 @@
 
 6. Aset asli tersedia di [gambar](gambar) dalam pasangan SVG sumber dan PNG siap impor. Tujuh PNG digunakan pada 8 soal: 4/17/27/34/61/70/79/99 (nomor 61 memakai empat gambar opsi).
 7. [verify_models.py](verify_models.py) berisi 36 pemeriksaan aspek terbatas; seluruhnya lulus.
+
+
+<!-- language-review-20261204-294 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 78 soal direvisi dan 22 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 2 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-294.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

@@ -1,0 +1,64 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+  "questions_read": 100,
+  "questions_reauthored": 61,
+  "questions_retained": 39,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "428a4a897353119b35bfae5fcbea9d0be29c6fc19c08f63664b6d2d3d7da384e",
+  "findings": "100 original and final items read. 61 revised,39 retained. Category membership, hierarchy, boundaries, overlap, grouping, coverage, minimum checks. #24 now tests inference from holes, not merely reading answer in caption. #45 ordinary habitat category, #50 unique fictional ID; #75/85/92/94/99 symbolic card models. Eighteen image references preserved, no new images needed.",
+  "images": {
+    "source_image_references": 18,
+    "kept_numbers": [
+      2,
+      8,
+      14,
+      24,
+      25,
+      28,
+      34,
+      46,
+      59,
+      61,
+      63,
+      69,
+      71,
+      72,
+      76,
+      82,
+      83,
+      90
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "new_source_count": 0,
+    "retained_media_sha256": "4b58ac46d335138d345261548016f285d79d45084a1f78160d00a8c21a9fa941",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "f5ba0b9761e2712dac222ec99562ada4595cfb369ebf81e20a10efeb1fba4c6c",
+    "media_native_sha256": "bc724c2bcfebd36ecda87fdf86347cd62c373a015d0a9fe4d2cc8d7f21219213",
+    "media_design_sha256": "fed47a9f64cfb58f35720764afa41361c18549c7d2d7e1a260a5fd9e175546b8",
+    "visual_review": "Three original diagrams visually checked; exact native pixels; no new media.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_03_10_2025_Revisi%204.pdf",
+    "support_sources": [
+      "https://www.oise.utoronto.ca/robertson/lesson-plans/introduction-venn-diagrams",
+      "https://nrich.maths.org/problems/venn-diagrams?tab=help"
+    ],
+    "guide_read": "Local enrichment semester1 unit2, original RESEARCH and freshly opened official Fase B IPAS guide at stage281. Secondary pedagogical resources cited from original research. No replication of their tasks. Not a compulsory separate national subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct attributes and simple hierarchy,30 applied grouping and boundaries,40 combinatorial constraints, overlap, classification, tree structures and minimum checks",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 70 shared export rows in one packet, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

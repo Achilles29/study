@@ -7,3 +7,19 @@
 5. [Kurasi](KURASI.json), [bukti impor](import-receipt.json), [status pemeriksaan](review.json), [checksum](impor.csv.sha256).
 6. [Kurikulum](../../../informatika-dan-literasi-digital.md), [riset](../../RESEARCH-TAHAP-5.md), [ringkasan tahap](../../TAHAP-5.md), [katalog mapel](../README.md).
 7. Jalur pengayaan editorial, bukan daftar bab wajib pemerintah. Kesulitan belum dikalibrasi pada peserta atau seleksi tertentu; praktik dan pendampingan tetap diperlukan.
+
+
+<!-- shared-language-20261204-291 -->
+
+## Sinkronisasi ID bersama — tahap 291
+
+1. 36 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 64 baris lain tidak berubah pada tahap ini. Kumulatif 36 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-291.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).
+
+
+<!-- shared-language-20261204-292 -->
+
+## Sinkronisasi ID bersama — tahap 292
+
+1. 24 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 76 baris lain tidak berubah pada tahap ini. Kumulatif 60 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-292.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

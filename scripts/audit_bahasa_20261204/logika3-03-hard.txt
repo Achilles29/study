@@ -1,0 +1,40 @@
+61|P–Q–P–Q–P–Q, P–Q–P–Q–Q–P, P–Q–Q–P–Q–P|Six blocks require three each; additional P positions 3/5,3/6,4/6.
+62|Tahap 4 seharusnya 15, dengan tambahan tetap 4.|One wrong digit affects at most two adjacent differences; repeated step4 fits only correction at 4.
+63|Jumlah 78; tidak selalu membesar, misalnya posisi 2 ke 3 turun dari 16 menjadi 5.|Odd positions sum26, even52; adjacent 16 then5 disproves increase.
+64|Posisi 4 dan 6.|Pair codes AB/AA/BA distinguish three candidates; one binary read cannot.
+65|Ganti tanda keenam menjadi A; unitnya ABA.|Congruent positions 3,6,9 show A/B/A; majority A and one error.
+66|Maju 1 tempat; hitungan 3 seharusnya D.|Cycle one step yields C,D,A; two yields A,C,A; three C,B,A; exactly one mismatch only one-step.
+67|hasil terakhir 7 B; seluruh catatan bersama 11 B|Counts 0→1→3→7; saved snapshots sum11.
+68|tidak dapat dicapai; semua keadaan yang mungkin hanya 3 A/0 B, 2 A/2 B, 1 A/4 B, 0 A/6 B|Invariant 2A+B=6; all four nonnegative integral solutions reachable.
+69|3 uji; misalnya 1, 3, 4, kemudian pilih aturan yang sesuai sedikitnya dua hasil.|Three distinct prediction codes each distance3; one error correctable, two observations ambiguous.
+70|Selisih 1, A=5 dan B=6; ada 6 urutan.|Four adds to one of two; A chosen exactly twice minimizes difference, six orderings.
+71|merah; 10 merah dan 12 biru|First six blocks sum21 (9/12), 22nd starts red block seven.
+72|3, 6, 9|3↔6 cycle, 9→12→6; remaining six starts reach1.
+73|13 tanda: 9 A dan 4 C.|Four ABAC units plus AB yield 9A5B4C; remove 5B.
+74|AABA, ABAA, BABB, BBAB.|Each three-identical majority must have minority at position2/3 to avoid triple.
+75|5 atau 6, bergantung awal unit|Overlapping windows force period3; AAB/ABA/BAA give counts6/5/5.
+76|Tahap 5, kiri 15 dan kanan 10; tahap 6 total 36.|Pairs of opposite rows each n, n pairs =>n², 25 gives5; totals15/10 and36.
+77|benar; baris 2/2/2 akan memaksa dua baris lain berisi hanya 1/3 yang jumlah tiganya ganjil, bukan 6|Row sum6 permits123 or222; 222 leaves all remaining row entries odd, sum odd.
+78|6 baris, 14 hitam.|Three row cycle gives one per column; two cycles necessary/sufficient, fourteen marks.
+79|4 petak: bentuk 1×4 berkeliling 10 dan 2×2 berkeliling 8|Areas1–3 have no distinct unordered side pairs; area4 has two.
+80|1 pasangan merah–merah, dengan 4 susunan|Five red split into at most four runs by three blue, one doubled run in four possible positions.
+81|P selalu 2 lebih besar daripada Q; tidak ada masukan dalam rentang itu yang membuat hasil sama.|P=2n+4, Q=2n+2, difference2 for every n.
+82|2 manik biru.|First two red require two blue initially; each completed RRBBB increases balance1.
+83|13 tahap; pertama biru, terakhir merah.|Length14 from initial1 gives13 flips of first, last newly red; alternating colors.
+84|14 tanda dan 7 A|B fourth at14, C fourth at16, final B forces length14 among14/15.
+85|berubah di tempat 5; tempat 4=7 dan tempat 7=22|Baseline at6=11; six extra needs two switched additions, places5/6.
+86|9 susunan|Four runs A B A B, positive compositions of4 into2 each three choices, nine.
+87|2 perubahan: RRBBBBRR atau RBRBBRBR.|Mirror pairs2/7,3/6 differ, two fixes; one becomes RR and other BB to retain4 each.
+88|4 tanda|At most six alternating runs usable before final R; choose one from each of first six.
+89|Kali 2 lalu tambah 3; hasil 17.|Change input3 output6 gives multiplier2; input2→7 fixes offset3.
+90|hanya Q, angka awal 4|P result always odd; Q reverse from10 gives6 then4.
+91|Sedikitnya lima anak; belum pasti semua pasangan bertukar, sebab lima anak mempunyai sepuluh pasangan.|Four children six distinct pairs; five ten pairs so nine possible without all.
+92|jumlah pasti 35; angka keempat mungkin 9 atau 10|Symmetric around third7, pair sums14; allowed starting/step combos 1/3 and3/2.
+93|Tidak; semuanya harus A. Pada lima posisi saja AABAA masih mungkin, tetapi posisi keenam membuat posisi ketiga harus A.|Edges1–5–2–6–3 and1–4 connect all six; with five 3 isolated.
+94|4–3–4–3–4–3–4, lalu 3|Three disjoint neighbor pairs total21, final4, alternating 4/3 forced.
+95|4, 6, atau 8; belum pasti 6|Four steps total8 require two increments3 and two1; initial2, intermediate4/6/8.
+96|unit A–B–A; hasil 9 tanda berisi 6 A/3 B|Odd indices create ABA repeatedly; nine selected entries, 6A3B.
+97|6 nilai berbeda; tidak selalu lebih besar karena beberapa posisi berturut-turut sama nilainya.|Values 1,5,5,9,9,13,13,17,17,21; equal adjacent at even→odd positions.
+98|sama tahap 4, P pertama lebih banyak pada tahap 5|P+3 Q+2 per stage; starting gap3 closes after three steps.
+99|Kurangi 2 menjadi 21; bilangan 5,7,9.|Consecutive odd triples sum9,15,21,27; nearest23 is21.
+100|Tidak; empat petak kiri atas selalu memiliki banyak hitam genap, tetapi sasaran mengharuskan satu.|Row/column toggles hit zero or two upper-left square cells; parity invariant, target odd.

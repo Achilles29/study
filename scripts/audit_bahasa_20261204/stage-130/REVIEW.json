@@ -1,0 +1,57 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "8c175d1ce3b589d1150b6f1b3ef1b98e14dc5842a7db4f215d5afeba9cf3848f",
+  "questions_read": 100,
+  "questions_reauthored": 62,
+  "questions_retained": 38,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "ba5a667212677a81c8bb295a3ca1128e18f99b7df91f044e0dc50cf96110f2ba",
+  "findings": "All 100 original prompts, options, keys and explanations read individually. 38 valid items retained; 62 revised for natural phrasing, meaningful alternatives, explicit scope and timing, evidence and fair responsibilities. #72 uses explicit time/place requirements; #67 avoids claiming causality where two factors change; #89 tests completeness and record accuracy. Eight original poster references retained and six new illustrations checked.",
+  "images": {
+    "source_image_references": 8,
+    "kept_numbers": [
+      3,
+      9,
+      32,
+      41,
+      51,
+      61,
+      72,
+      93
+    ],
+    "new_numbers": [
+      10,
+      43,
+      63,
+      67,
+      89,
+      95
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "48cb78d04dbd1741b7510372c22158b0e0783d41c546ed19450a9d9b8f88fab0",
+    "media_source_sha256": "7b64e5fb55c12eedb497b971293bf60b4be0c18a6ba01c386d36747795e06b66",
+    "media_native_sha256": "7471a8e524bf412718e8d9963c97717308b10eacdcb86e04c15cc1478ca52fad",
+    "media_design_sha256": "e983e6acfb4f75957c3863137da87fb8f9d0072920ccfd51a9fc845c3b1f4767",
+    "visual_review": "Original family poster viewed; new illustrations viewed on two contact sheets: blocks, book condition, durations, two simultaneous changes, checklist, measurement boundaries. Source and native pixels identical. All old refs kept.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/pendidikan-pancasila.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33626/1/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Earlier stage25 Panduan Pendidikan Pancasila2025 lines240–244,1666–1700,1769–1800: Fase A recognize rules in family, explain and demonstrate compliance; grade2 local semester1 unit02. Earlier official June2026 clarification only religious CP changes. Local sequence not national chapter mandate."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct rules and everyday purposes;30 scope, evidence and responsibility;40 multiple constraints, timing, fairness, counterexamples and measurement",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 62 revised and 38 retained without version change. No new questions.",
+    "Eight original poster references kept; six new original illustrations. No original files removed.",
+    "Poster represents an example family agreement, not universal rules. Avoid treating mere appearance as proof of compliance.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

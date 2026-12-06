@@ -1,0 +1,40 @@
+61|mulai 0 dan hitung semua benda|Awal1 dengan melewatkan pertama menghitung positif tepat namun kosong 1; awal0 dan hitung semua memecahkan kedua kesalahan.
+62|2 dan 4|Nomor 2 mengenai P/Q, nomor4 R/S; satu nomor tidak mencakup seluruh kemungkinan.
+63|3|0 menyamakan R/S,1 P/R,2 Q/R,3 memberi 4,5,6,3 semuanya berbeda.
+64|3 tindakan|Target MMKMMK unik dari empat maju dua putar, K posisi2,4 ke3,6 perlu tiga tukar tetangga.
+65|kartu 2 dan 4|Selisih 1,0,1,2,1 memperlihatkan kartu kedua dan keempat tidak memberi satu.
+66|angka 4 dari utara, lalu angka 3 dari timur|4-utara dan3-timur memberi P gagal-lulus, Q lulus-gagal, R lulus-lulus.
+67|12 titik; kalikan angka kedua dengan 2 sebelum dikirim sebagai banyak titik|Dua pasangan titik per baris berarti4 per baris, tiga baris total12; ubah satuan angka kedua.
+68|baris 2|Baris kedua 3/4/0 membedakan semua, sedangkan baris Satu/tiga memiliki hasil sama pada dua versi.
+69|uji biru–biru–merah, harapan tetap 2; pada merah biarkan penghitung tetap|Biru-biru-merah seharusnya dua, tetapi reset merah menimpa; merah harus membiarkan nilai.
+70|5; P dan Q memberi 7, target 6|n≤4 kedua versi tepat; n5 kedua memberi7 bukan target6, paling kecil.
+71|3|Delapan posisi membutuhkan setidaknya tiga pembacaan biner; belah empat kemudian dua lalu satu.
+72|sesudah langkah 2 dan 3|Langkah2 membedakan Q dari P/R; langkah3 membedakan P dari Q/R; pasangan hasil unik.
+73|angka genap|Genap dalam domain0..5 persis 0,2,4 sehingga setara target; alternatif lain salah cakupan.
+74|kesalahan pada 0 sudah pulih, tetapi revisi menimbulkan kesalahan pada 2|Target1,2,3. Lama salah0, baru salah2; perubahan memulihkan satu dan menambah satu kegagalan.
+75|hasil 4, seharusnya 5; tukar kembali kedua nilai penambahan|Dua merah satu biru seharusnya5, bobot tertukar menghasilkan4; kembalikan bobot dua dan satu.
+76|tepat dua tanda benar harus diterima; tepat satu harus ditolak|Tepat dua diterima target tetapi ditolak lama; tepat satu ditolak target tapi diterima revisi.
+77|pita P; semua tambahan terjadi tetapi catatan terakhir diambil sebelum tambahan ketiga|P mencatat sebelum penambahan: 0,2,4 dan akhir6; Q mencatat 2,4,6, sehingga P tidak kehilangan tambahan.
+78|2 uji: 2-atas dan 0-bawah|Enam pasangan mungkin, empat dicoba, tersisa 2-atas serta 0-bawah.
+79|ketiga syarat tidak dapat dipenuhi sekaligus; jumlah total yang mungkin selalu 1 lebih dari kelipatan 3|A=B+1 dan C=B berarti jumlah 3B+1, tidak mungkin lima untuk jumlah cap bulat.
+80|uji [3,2] dengan harapan 3 baris berisi 2; samakan urutan arti kedua data pada sambungan|3 baris2 cap berbeda dari2 baris3 cap meskipun total6; samakan arti urutan masukan.
+81|ganti salah satu sentuhan 2 menjadi 3; pada program lama lampu 2 disentuh dua kali dan 3 belum pernah|Sentuhan 2 dua kali kembali mati, 3 belum disentuh; ganti satu 2→3 membuat semuanya sekali.
+82|n=2; pada 4 seharusnya 10|3n=2n+2 tepat ketika n2; target untuk4 yaitu 2×4+2=10.
+83|3 jenis|Tiap dua kolom memberi empat hasil unik. Jika hanya dua diuji dan satu hilang, dua nilai tidak memisahkan empat versi.
+84|kosongkan daftar warna pada awal tiap kotak, kemudian hitung warna berbeda dalam kotak itu|Tanpa pengosongan daftar, biru kotak kedua terabaikan karena sudah tercatat pada kotak satu; reset per kotak.
+85|3→4, lalu 2→3, lalu 1→2|Salin 3→4 sebelum 2→3 sebelum1→2, supaya B dan C asli masih ada saat disalin.
+86|4 langkah: T←A, A←B, B←C, C←T|Tiga tujuan harus ditulis dan sedikitnya satu salinan sementara sebelum menimpa nilai yang dibutuhkan; empat cukup.
+87|ganti pilihan hanya jika nomor baru lebih kecil, bukan ketika sama|Pilihan yang sudah bernilai minimum tidak boleh diganti saat sama; hanya ganti ketika lebih kecil.
+88|pada biru-biru-merah-merah-merah jumlah benar 2, tetapi revisi akan memberi 3 dan tetap tidak membaca semua kartu|BBRRR seharusnya2, tetapi aturan berhenti lalu set2→3 salah dan tidak membaca seluruh kartu.
+89|nomor 1 dan 3, biaya 3 kupon|Uji1 menyasar P, uji3 Q/R. Dua uji minimum, dua biaya terkecil1+2 sehingga tiga optimal.
+90|periksa jejak: 3→4→5 sudah keluar; perbaiki arti kanan satu, lalu uji ulang tanpa penutup kesalahan|Gerak dua dari3 melewati4 lalu5 di luar papan; akhir paksa3 tak menghapus pelanggaran; perbaiki satuan perintah.
+91|simpan nomor kartu yang sudah dihitung, lalu abaikan hanya nomor yang sudah tercatat|Nomor kartu unik membedakan laporan ulang ID yang sama dari benda dengan warna sama; hitung berdasarkan nomor.
+92|putaran kedua|Putaran keliru pertama memberi (0,2), kedua (2,2), ketiga (2,0); semuanya hadap timur, hanya kedua cocok.
+93|2 dan 6|n2 tidak ada wadah penuh tetapi perlu satu; n6 dua wadah penuh dan tanpa sisa sehingga ekstra Q keliru.
+94|6 pasangan|Dua penghapusan harus satu jenis agar jumlah A/B tetap ganjil; pilih dua dari tiga A atau tiga B, total enam.
+95|tidak ada masukan sah yang membedakan P dan Q; keduanya sesuai, sedangkan R selalu lebih 2|P=2n+2, Q=2(n+1) sama, R=2(n+2) lebih2; seluruh rentang.
+96|arah hadap setelah putaran pertama: P timur, Q barat|Setelah maju pertama keduanya posisi utara; putaran pertama P timur Q barat, paling awal berbeda.
+97|ingat keadaan sebelumnya; tambah hanya ketika sekarang tekan dan sebelumnya lepas|Peralihan lepas ke tekan terjadi pertama dan keempat, tahan tidak menambah; baca keadaan sebelumnya.
+98|tambah 1 hanya untuk masukan ganjil|Hasil genap sudah tepat, ganjil kurang satu; tambah1 hanya pada ganjil menjaga tiga hasil benar.
+99|3 tindakan: A–C–D–B, A–C–B–D, A–B–C–D|Tiga inversi C-A,C-B,D-B, tiap tukar bersebelahan mengubah satu; tiga langkah kunci mencapai target.
+100|uji U; jika gagal lanjut V, jika lulus lanjut W|U membagi dua pasang. Cabang gagal diuji V, cabang lulus W; hasil kedua memisahkan calon.

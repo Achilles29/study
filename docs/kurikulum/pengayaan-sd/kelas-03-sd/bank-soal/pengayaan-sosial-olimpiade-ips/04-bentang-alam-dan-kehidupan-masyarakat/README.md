@@ -7,3 +7,13 @@
 5. Tantangan sulit mencakup penyamaan dasar perbandingan,cakupan wilayah/kategori/waktu,penjadwalan akses,pembagian sumber,dua jenis galat data,optimasi dengan beberapa batas,serta pembuktian jaminan dan batas minimum.
 6. Dua pembacaan penuh ekspor100set/400opsi diselesaikan setelah telaah draf. Revisi akhir dibaca kembali. Model hanya memeriksa aspek formal yang terbatas;empat soal konseptual diperiksa semantik.
 7. Angka biaya,air,jadwal dan kapasitas merupakan aturan kasus rekaan. Tidak menggantikan petunjuk pendamping atau informasi resmi lokasi nyata. Label sulit sasaran pengayaan bernalar usia kelas3,bukan soal resmi atau kalibrasi empiris kompetisi.
+
+
+<!-- language-review-20261204-308 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 37 soal direvisi dan 63 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 2 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-308.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

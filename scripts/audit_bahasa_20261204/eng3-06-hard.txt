@@ -1,0 +1,40 @@
+61|G–D–A–B–C|Toy board edges G-D,D-A,A-B,B-C each unit; B included, E not used. Other candidate sequences fail one of the printed game constraints.
+62|satu petak east dari awal; menghadap south|Start east, left=>north2, right=>east1, right=>south2; displacement (1,0), final south.
+63|B; STAR|Printed marker order start,A,star,B,circle makes B first left arrow after star, not first after start.
+64|east one, south one, west two|Invert last move west1 to east1, north1 to south1, east2 to west2, in reverse order on abstract board.
+65|4 ruas|Toy board D-A erased; G-D-A invalid, G-D-E-B-A valid4. Grid bipartite parity prevents3; no two-step alternative.
+66|arah hadap masing-masing pion saat di X|Position X fixed but left is relative, so require direction both arrow tokens face before turn; other data not sufficient.
+67|R north; B south|Each pair right+left and left+right sums zero quarter turns. R stays north, B stays south.
+68|The star is on your right.|Start east arrow turns around west; north vector lies to right of west-facing arrow, star position unchanged.
+69|dua petak south; menghadap west|New turns all right: north→east1→south2→west1. Horizontal cancels; south2 and final west.
+70|I–H–G–D–A|On abstract board four unit edges, visits H and avoids omitted E. Other sequences fail bonus or unavailable E.
+71|Go past the tree and stop at the bench.|Marker row: start, tree, bench, bridge, cafe. Only bench strictly between tree and bridge.
+72|tujuan sama; urutan ruas berbeda|Vector addition east2+north1 commutes with north1+east2 for target, first legs different on toy grid.
+73|B; north|G facing north moves D; right east to E; left north to B. Endpoint B facing north.
+74|The shop is between the school and the clinic.|On stated card row, school west of shop, clinic east of shop. Middle card shop.
+75|satu petak east dari A, menghadap west|Right turn north→east, two units; around west, one unit back gives net east1 final west.
+76|A kini di kanan, B kini di kiri; kedua tanda tetap pada tempatnya|North facing left=west, right=east. South facing left=east and right=west, so side names swap while fixed marks don't.
+77|sama-sama E dari titik awal berbeda|D to east adjacent E; H to north adjacent E. Distinct starts, same letter.
+78|aksi go past dan turn right tertukar; tujuan square sudah benar|Source circle passed, star turns, square stop; copy circle turn, star passed. First two action-to-marker links wrong; last preserved.
+79|satu ruas east dari B|Token R net (east3,north0), B net east2, difference east1.
+80|4 ruas; ya, lewat B–C–F|Toy A to I Manhattan distance4; sequence A-B-C-F-I has4 and uses no E, achieves lower bound.
+81|one left turn|Three right quarter turns =+3 mod4=−1 quarter. Equivalent orientation one left.
+82|A lalu B dan B lalu A sama-sama berakhir east|Left −1, around+2; sum+1 either order from north, final east.
+83|B; panah hijau pertama pada deret A–B–C|Filter green among A(gray),B,C(green); earliest B, not last or all arrows.
+84|kanan M dan kanan G|G faces south, right west; M initially north sees west left, after half-turn faces south, right west like G.
+85|H–E–D–G|Toy directed connector permits G→H only. H-E-D-G three legal edges; H-I-G lacks I-G; long alternative five. Three is minimum for this board.
+86|east lalu north|Circle west of star so first east; square north of star so second north. Relative card positions, not actual site.
+87|tujuan sama; R memakai dua ruas lebih banyak|R vector north2+east1−north1 = (1,1), path length4; L same vector length2. Difference2.
+88|SQUARE|Bottom row HEART,SQUARE,DIAMOND. Middle column opposite CIRCLE, directly adjacent HEART and west of DIAMOND uniquely square.
+89|I; east|E facing west turns left south to H; next left east to I. Endpoint I orientation east.
+90|dua: east–north dan north–east|Two unit moves to offset(1,1) require one east one north. Exactly two permutations.
+91|empat menit; B|START index0 to C index3 three lines, return B index2 one line. Four minutes at one per line.
+92|Wait here.|First north1 and third south1 cancel. Need middle zero displacement; Wait here supplies it, other positive moves do not.
+93|09.02; pion biru menunggu satu menit|Toy red A→B duration2 gives09:02; blue C→B duration1 gives09:01. Max arrival09:02, blue waits1.
+94|START→A→B; ruas terakhir ke C tidak dipakai|Instead B for C updates terminal point; prefix START,A,B retained as required.
+95|ya, empat ruas lewat D–A–B|On toy board with central E and incident connectors absent, G-D-A-B-C remains valid4. No diagonals.
+96|Q dan panah B; STAR dilewati lebih dahulu|Verified source move past star then next left arrow gives after relation and B, not A before star.
+97|masih satu petak east; gerak east dua hanya dibalas west satu|east2−west1=east1; north1−south1=0. Presence of opposing directions alone not cancellation.
+98|2 ruas tambahan|Toy D→F ordinarily two via E; omitted E requires4 along top or bottom row; delta4−2=2.
+99|north|Left−1 + around2 + right1 =2 quarter turns. If final south, initial opposite north.
+100|Turn right, move to I; turn left, move past F to C.|H north→right east to I; left north to F then C; exactly three edges, F bonus and E excluded.

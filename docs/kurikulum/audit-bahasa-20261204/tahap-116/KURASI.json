@@ -1,0 +1,115 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "5318ceeec3f02ab5f7f10b6d18db042ce675f07363e68e0d5e6a46a1f0b63335",
+  "questions_read": 100,
+  "questions_reauthored": 29,
+  "questions_retained": 71,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "439f49fc55227f73b2dc863c12ac92bc54d953fde6c75a4e24813646e765090a",
+  "findings": "All 100 originals individually read. 71 retained with specific rationale; 29 revised for visual sharing, group count and size, remaining amount, exact/maximum groups, minimal changes, multiple constraints and transfers. #18 equal count not height, #43 equal share per color, #49/#54 minimal addition, #99 maximal groups with remainder strictly smaller than group size, excludes size1 and changes answer from five to four. All100 keys including40 hard independently computed.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "new_numbers": [
+      2,
+      4,
+      8,
+      9,
+      16,
+      27,
+      37,
+      40,
+      43,
+      54,
+      64,
+      80
+    ],
+    "new_source_count": 12,
+    "media_design_sha256": "0d7330f32b727beb843fe7529bd8ee0f15edccd4845cf99bb99b2c4756db618e",
+    "media_source_sha256": "8b6e341d5033a869b422857f2a0789c4d6bcdac649e05444ef4a2fe4a57573c1",
+    "media_native_sha256": "4ca7c5e8c82d024a44e3fa0a6464103c2dc95da9c22266bfa8fbc855d70396ac",
+    "visual_review": "All 12 illustrations viewed in three sheets. Verified 20 pencils, four boxes, 4x4 seedlings, 18 counters, 4x5 seats, 16 drawings, ten counters/five recipients, 5x6 plus1, 7x4 plus1, 12 red and18 blue, 4x6 plus5, capacity4 and remainder, and transfer table.",
+    "cards": {
+      "2": {
+        "file": "revisi-mat2-bagi-002.png",
+        "answer": "5",
+        "description": "20 pencils and4 empty boxes"
+      },
+      "4": {
+        "file": "revisi-mat2-bagi-004.png",
+        "answer": "4",
+        "description": "4 rows each4 seedling icons"
+      },
+      "8": {
+        "file": "revisi-mat2-bagi-008.png",
+        "answer": "6",
+        "description": "18 counters 6 per row times3"
+      },
+      "9": {
+        "file": "revisi-mat2-bagi-009.png",
+        "answer": "4",
+        "description": "four rows five seat icons"
+      },
+      "16": {
+        "file": "revisi-mat2-bagi-016.png",
+        "answer": "8",
+        "description": "16 visible drawings"
+      },
+      "27": {
+        "file": "revisi-mat2-bagi-027.png",
+        "answer": "2",
+        "description": "ten counters for5 containers"
+      },
+      "37": {
+        "file": "revisi-mat2-bagi-037.png",
+        "answer": "tidak, satu keping tersisa",
+        "description": "5 boxes6 and one extra"
+      },
+      "40": {
+        "file": "revisi-mat2-bagi-040.png",
+        "answer": "1",
+        "description": "seven groups4 and one leftover"
+      },
+      "43": {
+        "file": "revisi-mat2-bagi-043.png",
+        "answer": "4 kartu merah dan 6 kartu biru",
+        "description": "12 red18 blue, three recipients"
+      },
+      "54": {
+        "file": "revisi-mat2-bagi-054.png",
+        "answer": "1",
+        "description": "four groups6 and five loose"
+      },
+      "64": {
+        "file": "revisi-mat2-bagi-064.png",
+        "answer": "8",
+        "description": "seven full groups4 and one leftover needs another"
+      },
+      "80": {
+        "file": "revisi-mat2-bagi-080.png",
+        "answer": "4",
+        "description": "A to B2, A to C1, D to A1 from equal6"
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/matematika.md",
+    "guide_sha256": "0b35d66142f98d3d3c3afa299cfb30085bc8e314e2b2086964ae216e2045f306",
+    "guide_read": "Official Panduan Matematika Fase A lines668–698, number sense to100, reading, writing, place value, ordering, composition/decomposition; concrete formal operations to20. Local semester1 unit04; division as equal sharing and grouping is local enrichment, not compulsory formal Fase A division, not a claim of compulsory Fase A arithmetic beyond20."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 equal sharing and grouping;30 remainders, comparison and inverse;40 bounded remainder conditions, balancing, enumerated allocations and sharing changes",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 29 revised and 71 retained with exact original content and versions; no new questions.",
+    "12 new illustrations; none removed.",
+    "Equal sharing, formal division and advanced counting here are local enrichment beyond Fase A; no empirical Olympiad calibration.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

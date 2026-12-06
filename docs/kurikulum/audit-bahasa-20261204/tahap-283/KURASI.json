@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+  "questions_read": 100,
+  "questions_reauthored": 45,
+  "questions_retained": 55,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "16427b7880bc18534c94d0007bcef91e15fbf959ee53c306850f913d3b657f3b",
+  "findings": "100 original and final items read. 45 revised,55 retained. Pattern inference, counterexample, sequence restoration, multiple rules, data and invariants. Three original diagrams retained, three original new illustrations. #76 example stage3 avoids disclosing target answer. Source already independently reviewed; retain substantive sound questions as individual choices.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      61,
+      66,
+      100
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      2,
+      36,
+      76
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "9e19cad6cbfc924af12ae5de9d06c93230d0960e4550ed17f5132997cd894983",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "ef4a4d51a1c38afecfcc8609bc6502794658f1afa1d59f3a2683a5e57dc54492",
+    "media_native_sha256": "aef46134baae9db09176a421fa0500ad9491fe83e2d08bc60e2c25fe110ede10",
+    "media_design_sha256": "a1920a6b8aadcc546fd3b4e8bf5af477de4ff8391a67e90099ec8091b25815ce",
+    "visual_review": "Three original diagrams and three new diagrams inspected; exact native pixels. No answer shown on images.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+    "support_sources": [
+      "https://nrich.maths.org/articles/mastering-mathematics-challenge-generalising-and-proof"
+    ],
+    "guide_read": "Local enrichment semester1 unit3 and original RESEARCH CP2025 Fase B Matematika/BI, pattern and generalization. Secondary pedagogical reference from original research. Not a compulsory separate national subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct patterns and simple claim reading,30 applied pattern comparisons and evidence,40 constraints, reconstruction, counting, general reasoning and invariants",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 70 shared export rows in one packet, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

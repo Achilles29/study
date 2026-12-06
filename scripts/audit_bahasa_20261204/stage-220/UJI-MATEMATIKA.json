@@ -1,0 +1,812 @@
+{
+  "status": "passed",
+  "count": 100,
+  "hard_count": 40,
+  "retained_verified": 61,
+  "revised_verified": 39,
+  "exact_fraction_choice_checks": 50,
+  "plan_sha256": "dbf463006ee5e05be88386e491708c92378b9145b28f0b6eca259852ab037e0d",
+  "method": "Exact independent fractions, count grids/overlap, whole and subsets, enumeration and equality/reversed arithmetic; numeric-equivalent options checked, all100 keys, visual inputs and retention hashes.",
+  "checks": [
+    {
+      "number": 1,
+      "id": 26442,
+      "answer": "1/4",
+      "reference": "1/4",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 2,
+      "id": 26444,
+      "answer": "2/8",
+      "reference": "1/4",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 3,
+      "id": 26446,
+      "answer": "Jumlah bagian sama besar dalam satu utuh.",
+      "reference": "Jumlah bagian sama besar dalam satu utuh.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 4,
+      "id": 26448,
+      "answer": "3",
+      "reference": "3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 5,
+      "id": 26450,
+      "answer": "1/3",
+      "reference": "1/3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 6,
+      "id": 26452,
+      "answer": "setengah jeruk",
+      "reference": "setengah jeruk",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 7,
+      "id": 26454,
+      "answer": "bagian harus sama besar untuk menyatakan sepertiga",
+      "reference": "bagian harus sama besar untuk menyatakan sepertiga",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 8,
+      "id": 26456,
+      "answer": "1/7",
+      "reference": "1/7",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 9,
+      "id": 26458,
+      "answer": "1/2",
+      "reference": "1/2",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 10,
+      "id": 26460,
+      "answer": "3/6",
+      "reference": "1/2",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 11,
+      "id": 26462,
+      "answer": "3",
+      "reference": "3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 12,
+      "id": 26464,
+      "answer": "3/7",
+      "reference": "3/7",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 13,
+      "id": 26466,
+      "answer": "8",
+      "reference": "8",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 14,
+      "id": 26468,
+      "answer": "4/5",
+      "reference": "4/5",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 15,
+      "id": 26470,
+      "answer": "2/3",
+      "reference": "2/3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 16,
+      "id": 26472,
+      "answer": "1 utuh",
+      "reference": "1 utuh",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 17,
+      "id": 26474,
+      "answer": "3",
+      "reference": "3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 18,
+      "id": 26476,
+      "answer": "1/10",
+      "reference": "1/10",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 19,
+      "id": 26478,
+      "answer": "1/6",
+      "reference": "1/6",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 20,
+      "id": 26480,
+      "answer": "1/2",
+      "reference": "1/2",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 21,
+      "id": 26482,
+      "answer": "tetap",
+      "reference": "tetap",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 22,
+      "id": 26484,
+      "answer": "Potongan pita B.",
+      "reference": "Potongan pita B.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 23,
+      "id": 26486,
+      "answer": "6/6",
+      "reference": "1",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 24,
+      "id": 26488,
+      "answer": "1/2",
+      "reference": "1/2",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 25,
+      "id": 26490,
+      "answer": "1/8, 1/6, 1/4",
+      "reference": "1/8, 1/6, 1/4",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 26,
+      "id": 26492,
+      "answer": "3/5",
+      "reference": "3/5",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 27,
+      "id": 26494,
+      "answer": "0/5",
+      "reference": "0",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 28,
+      "id": 26496,
+      "answer": "1/5",
+      "reference": "1/5",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 29,
+      "id": 26498,
+      "answer": "1/6",
+      "reference": "1/6",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 30,
+      "id": 26500,
+      "answer": "3/8 < 5/8",
+      "reference": "3/8 < 5/8",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 31,
+      "id": 26502,
+      "answer": "9",
+      "reference": "9",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 32,
+      "id": 26504,
+      "answer": "9",
+      "reference": "9",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 33,
+      "id": 26506,
+      "answer": "3/6 dan 4/8",
+      "reference": "3/6 dan 4/8",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 34,
+      "id": 26508,
+      "answer": "A lebih besar karena setengah sama dengan 3 dari 6 petak.",
+      "reference": "A lebih besar karena setengah sama dengan 3 dari 6 petak.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 35,
+      "id": 26510,
+      "answer": "3",
+      "reference": "3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 36,
+      "id": 26512,
+      "answer": "1/12",
+      "reference": "1/12",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 37,
+      "id": 26514,
+      "answer": "1/3",
+      "reference": "1/3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 38,
+      "id": 26516,
+      "answer": "1/2, 1/4, 1/6",
+      "reference": "1/2, 1/4, 1/6",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 39,
+      "id": 26518,
+      "answer": "5/7",
+      "reference": "5/7",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 40,
+      "id": 26520,
+      "answer": "3/4",
+      "reference": "3/4",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 41,
+      "id": 26522,
+      "answer": "2",
+      "reference": "2",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 42,
+      "id": 26524,
+      "answer": "3",
+      "reference": "3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 43,
+      "id": 26526,
+      "answer": "12",
+      "reference": "12",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 44,
+      "id": 26528,
+      "answer": "2",
+      "reference": "2",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 45,
+      "id": 26530,
+      "answer": "3",
+      "reference": "3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 46,
+      "id": 26532,
+      "answer": "1/4",
+      "reference": "1/4",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 47,
+      "id": 26534,
+      "answer": "24",
+      "reference": "24",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 48,
+      "id": 26536,
+      "answer": "Tidak, karena setengah dari dua wadah berukuran berbeda belum tentu sama banyak.",
+      "reference": "Tidak, karena setengah dari dua wadah berukuran berbeda belum tentu sama banyak.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 49,
+      "id": 26538,
+      "answer": "2",
+      "reference": "2",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 50,
+      "id": 26540,
+      "answer": "Keduanya menutup luas yang sama pada dua lembar dengan luas utuh sama.",
+      "reference": "Keduanya menutup luas yang sama pada dua lembar dengan luas utuh sama.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 51,
+      "id": 26542,
+      "answer": "4",
+      "reference": "4",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 52,
+      "id": 26544,
+      "answer": "3",
+      "reference": "3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 53,
+      "id": 26546,
+      "answer": "5/9",
+      "reference": "5/9",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 54,
+      "id": 26548,
+      "answer": "6",
+      "reference": "6",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 55,
+      "id": 26550,
+      "answer": "6",
+      "reference": "6",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 56,
+      "id": 26552,
+      "answer": "1/4",
+      "reference": "1/4",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 57,
+      "id": 26554,
+      "answer": "Keduanya sama panjang.",
+      "reference": "Keduanya sama panjang.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 58,
+      "id": 26556,
+      "answer": "16",
+      "reference": "16",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 59,
+      "id": 26558,
+      "answer": "3/8",
+      "reference": "3/8",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 60,
+      "id": 26560,
+      "answer": "Ada 3 petak berwarna dan 9 putih.",
+      "reference": "Ada 3 petak berwarna dan 9 putih.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 61,
+      "id": 26562,
+      "answer": "1/2",
+      "reference": "1/2",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 62,
+      "id": 26564,
+      "answer": "3/4",
+      "reference": "3/4",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 63,
+      "id": 26566,
+      "answer": "24 cm",
+      "reference": "24 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 64,
+      "id": 26568,
+      "answer": "30",
+      "reference": "30",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 65,
+      "id": 26570,
+      "answer": "7/12",
+      "reference": "7/12",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 66,
+      "id": 26572,
+      "answer": "8/25",
+      "reference": "8/25",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 67,
+      "id": 26574,
+      "answer": "5",
+      "reference": "5",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 68,
+      "id": 26576,
+      "answer": "12",
+      "reference": "12",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 69,
+      "id": 26578,
+      "answer": "1/3",
+      "reference": "1/3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 70,
+      "id": 26580,
+      "answer": "2/5",
+      "reference": "2/5",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 71,
+      "id": 26582,
+      "answer": "11",
+      "reference": "11",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 72,
+      "id": 26584,
+      "answer": "2/3",
+      "reference": "2/3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 73,
+      "id": 26586,
+      "answer": "1/4",
+      "reference": "1/4",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 74,
+      "id": 26588,
+      "answer": "Tidak, karena tiap potong berwarna hanya setengah luas satu potong putih.",
+      "reference": "Tidak, karena tiap potong berwarna hanya setengah luas satu potong putih.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 75,
+      "id": 26590,
+      "answer": "3 potong dan 1/3 utuh",
+      "reference": "3 potong dan 1/3 utuh",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 76,
+      "id": 26592,
+      "answer": "1/10",
+      "reference": "1/10",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 77,
+      "id": 26594,
+      "answer": "1/7",
+      "reference": "1/7",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 78,
+      "id": 26596,
+      "answer": "potongan A dan B saja",
+      "reference": "potongan A dan B saja",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 79,
+      "id": 26598,
+      "answer": "3",
+      "reference": "3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 80,
+      "id": 26600,
+      "answer": "6",
+      "reference": "6",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 81,
+      "id": 26602,
+      "answer": "1/6",
+      "reference": "1/6",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 82,
+      "id": 26604,
+      "answer": "1/2",
+      "reference": "1/2",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 83,
+      "id": 26606,
+      "answer": "24",
+      "reference": "24",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 84,
+      "id": 26608,
+      "answer": "5/12",
+      "reference": "5/12",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 85,
+      "id": 26610,
+      "answer": "7/24",
+      "reference": "7/24",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 86,
+      "id": 26612,
+      "answer": "7/12",
+      "reference": "7/12",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 87,
+      "id": 26614,
+      "answer": "1/8",
+      "reference": "1/8",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 88,
+      "id": 26616,
+      "answer": "24",
+      "reference": "24",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 89,
+      "id": 26618,
+      "answer": "2/5",
+      "reference": "2/5",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 90,
+      "id": 26620,
+      "answer": "1/2",
+      "reference": "1/2",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 91,
+      "id": 26622,
+      "answer": "2 petak satuan",
+      "reference": "2 petak satuan",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 92,
+      "id": 26624,
+      "answer": "1/3",
+      "reference": "1/3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 93,
+      "id": 26626,
+      "answer": "1/24",
+      "reference": "1/24",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 94,
+      "id": 26628,
+      "answer": "1/3",
+      "reference": "1/3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 95,
+      "id": 26630,
+      "answer": "29/40",
+      "reference": "29/40",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 96,
+      "id": 26632,
+      "answer": "1/3",
+      "reference": "1/3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 97,
+      "id": 26634,
+      "answer": "Panjang berwarna 2 cm dari 6 cm, dan empat bagian tidak sama panjang.",
+      "reference": "Panjang berwarna 2 cm dari 6 cm, dan empat bagian tidak sama panjang.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 98,
+      "id": 26636,
+      "answer": "1/60",
+      "reference": "1/60",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 99,
+      "id": 26638,
+      "answer": "1/3 dan 1/4",
+      "reference": "1/3 dan 1/4",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 100,
+      "id": 26640,
+      "answer": "24",
+      "reference": "24",
+      "action": "retain",
+      "key_correct": true
+    }
+  ]
+}

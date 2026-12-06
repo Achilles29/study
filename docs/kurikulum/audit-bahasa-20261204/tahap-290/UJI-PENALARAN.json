@@ -1,0 +1,332 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "f8bd67c9cb8a8071de5200a8ca23f110bbe410b825b7f6dd5a43a6dd466addfd",
+  "scope": "All forty semantic checks; original 37 bounded aspects rerun before revision; #83 replaced with independent enumeration; manual 76/88/99.",
+  "original_verifier_sha256": "7cea19775ff414aa78e0f1fa5a05c2872a1b921e44627aea6d7226d8ed6f9f66",
+  "records": [
+    {
+      "number": 61,
+      "id": 39162,
+      "key": "D",
+      "answer": "5 berkas.",
+      "reason": "Bunga contains FotoA, FotoB, and Catatan under Ukuran; Pameran already contains Poster and Daftar. Total five.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 39164,
+      "key": "A",
+      "answer": "A dan C berisi cerita awal; B memuat judul dan paragraf tambahan.",
+      "reason": "Simpan Sebagai writes B and switches target to B; subsequent save adds paragraph only to B. A is original and C copies A.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 39166,
+      "key": "B",
+      "answer": "Topik, kelompok, dan hari.",
+      "reason": "Rows I/II require day, I/III require group, I/IV require topic; all three features sufficient.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 39168,
+      "key": "A",
+      "answer": "2 langsung di Foto dan 5 di Pilihan.",
+      "reason": "Four photos minus two leaves two directly in Foto; Pilihan has two plus three nested in Catatan, total five.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 39170,
+      "key": "B",
+      "answer": "Tiga langkah: A menjadi T, B menjadi A, T menjadi B.",
+      "reason": "First move must use unused label, since both final labels initially occupied. A→T, B→A, T→B reaches goal in three.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 39172,
+      "key": "D",
+      "answer": "8 atau 12 ruang.",
+      "reason": "A/B same, C/D same and distinct from A. E either adds a third class or not; retained 3×4 or 2×4, free 8 or12.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 39174,
+      "key": "C",
+      "answer": "Pilih semua yang wajib dan catatan baru; B versi 1 tidak perlu dimasukkan, sisa 1 ruang.",
+      "reason": "Required A1,A2,B2,Petunjuk sum17; new card adds2 =19, spare1; B1 not required.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 39176,
+      "key": "B",
+      "answer": "03-12, 04-15, 12-03; pola bulan-tanggal.",
+      "reason": "15 impossible month, hence month-day. March12 before April15 before December3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 39178,
+      "key": "B",
+      "answer": "P dan T; Q mengandung Lama, R di luar Foto, S tidak mengandung Kebun.",
+      "reason": "P and T match all. Q has Lama, R lies outside Foto, S name lacks Kebun.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 39180,
+      "key": "C",
+      "answer": "3 langkah: naik ke Foto, ikuti pintasan Pameran, lalu buka Judul; atau naik dua kali ke Kebun lalu ikuti pintasan Judul.",
+      "reason": "Initial position has only parent Foto; after second move can reach Kebun or Pameran but not Judul. Third via either shortcut route reaches destination.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 39182,
+      "key": "D",
+      "answer": "3 berkas, 2 isi berbeda.",
+      "reason": "A copied, B moved and copied back, A withdrawn from Kerja. Kerja B, Cadangan A/B, three files and two contents.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 39184,
+      "key": "B",
+      "answer": "Tidak; setiap media sendirian masih kekurangan satu jenis isi.",
+      "reason": "Any single surviving selected medium must itself contain all three types. Each candidate lacks one.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 39186,
+      "key": "A",
+      "answer": "3 media",
+      "reason": "Six files total28 space implies at least three media; pairs 6+4,6+4,4+4 fit within ten each.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 39188,
+      "key": "D",
+      "answer": "Proyek/Catatan/Pilihan/B.",
+      "reason": "After Foto→Gambar, Pilihan moves out of Gambar to Catatan. A renamed B; final Proyek/Catatan/Pilihan/B.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 39190,
+      "key": "B",
+      "answer": "P adalah awal dan Q akhir; jalur dapat melalui R atau S, tetapi bukan keduanya.",
+      "reason": "Two allowed operations yield P-R-Q or P-S-Q. Both middle states require undoing one change to pass between them; impossible.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 39192,
+      "key": "C",
+      "answer": "A dari Q, B dari P.",
+      "reason": "P retains original B and old A; Q contains updated A but lost B. Both readable; retrieve A from Q and B from P."
+    },
+    {
+      "number": 77,
+      "id": 39194,
+      "key": "C",
+      "answer": "Audio, teks, gambar.",
+      "reason": "B neither image nor audio, hence text; A not image and text occupied, hence audio; C image.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 39196,
+      "key": "D",
+      "answer": "Pada tanggal yang sama ada dua pengamatan, pagi dan siang. A serta C mewakili kejadian yang sama.",
+      "reason": "A and C are one morning observation, B a different midday observation; same date cannot distinguish both.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 39198,
+      "key": "C",
+      "answer": "Keadaan sebelum kedua perubahan dan keadaan setelah judul serta foto diperbarui.",
+      "reason": "Before both changes is stored in 08.00 backup; 10.30 has both. No file stores just intermediate title change.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 39200,
+      "key": "B",
+      "answer": "2 pintasan ke P dan R; 4 berkas isi asal.",
+      "reason": "Direct entries P and R require two distinct shortcuts; shortcuts do not copy file contents, four original files remain.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 39202,
+      "key": "A",
+      "answer": "Foto dan Pilihan sama-sama langsung di bawah Proyek.",
+      "reason": "First rejected move leaves tree unchanged; second valid move makes Pilihan and Foto siblings under Proyek.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 39204,
+      "key": "B",
+      "answer": "Dua isi foto utuh, tetapi pintasan tidak menyimpan isi Cerita.",
+      "reason": "Folder copy includes two actual photo contents and a shortcut; shortcut cannot supply unavailable target story content.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 39206,
+      "key": "C",
+      "answer": "2 kartu, satu menjadi CX dan satu menjadi CY.",
+      "reason": "AX,AY,BX,BY are four distinct suffixes, with two extra repeated cards; two changes needed. CX and CY unused complete six distinct.",
+      "new_model_minimum_changes": 2,
+      "new_suffixes": [
+        "CX",
+        "CY"
+      ],
+      "optimal_assignments": 8,
+      "old_model_not_applied": "Redesigned to minimum changes and six allowable two-letter suffixes."
+    },
+    {
+      "number": 84,
+      "id": 39208,
+      "key": "A",
+      "answer": "3 perubahan.",
+      "reason": "Case/spaces merge group Foto three cards, two change; Foto1 two cards one change; Foto01 independent; total three.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 39210,
+      "key": "A",
+      "answer": "5 entri tepat, 7 berkas sekarang.",
+      "reason": "Five old entries match, one does not; five old remaining plus two new yields seven.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 39212,
+      "key": "A",
+      "answer": "L memperlihatkan daun; jalur tertulis memperlihatkan bunga.",
+      "reason": "L follows object of leaf photo; written old path points to location now occupied by flower photo. They refer to different objects.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 39214,
+      "key": "C",
+      "answer": "Kerja berisi P, Cadangan berisi P, Selesai kosong.",
+      "reason": "Undo move returns Q to Kerja; undo rename Q→P; initial copy remains, both Kerja and Cadangan P, Selesai empty.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 39216,
+      "key": "B",
+      "answer": "Tidak; hanya keadaan isi yang sudah tersedia dapat diperbanyak, belum ada keadaan yang memuat keduanya.",
+      "reason": "All operations preserve or duplicate one whole content state. None of D/N/R contains both changes; no action introduces union of contents."
+    },
+    {
+      "number": 89,
+      "id": 39218,
+      "key": "B",
+      "answer": "Arsip/Kebun/Foto/A.",
+      "reason": "Moving Kebun includes Foto/A inside; after move path Arsip/Kebun/Foto/A, not existing Arsip/Foto.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 39220,
+      "key": "D",
+      "answer": "4 folder.",
+      "reason": "Four Poster with same name require four folders. Distribute three Cerita and two Foto among those four, distinct labels per folder.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 39222,
+      "key": "D",
+      "answer": "Ganti pintasan C dengan salinan utuh C; kapasitas 15 tepat terpakai.",
+      "reason": "Three full-size copies use 6+5+4=15. One shortcut instead of C leaves C content missing.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 39224,
+      "key": "B",
+      "answer": "2 paket, total 7 berkas.",
+      "reason": "Each package has three report slots, so five reports need two packages. Five reports plus two instructions yields seven files.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 39226,
+      "key": "C",
+      "answer": "R, karena masih memuat isi v3 dan kedua bagian telah diperiksa.",
+      "reason": "R inherits checked title of v3 Q and has numbers checked. P and S still v2; Q lacks number check. R meets both constraints.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 39228,
+      "key": "D",
+      "answer": "B berisi daun dan A berisi akar.",
+      "reason": "R/A leaf content retained after attempted move rejected. Rename to B leaf. Q/A root moves successfully; final R/B leaf and R/A root.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 39230,
+      "key": "C",
+      "answer": "3 tidak tersedia, awalnya 10 isi unik.",
+      "reason": "A-exclusive eight−five=3. Union 8+7−5=10. Loss of A doesn't eliminate contents also in B.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 39232,
+      "key": "B",
+      "answer": "P hanya B; Q memuat A dan salinan B.",
+      "reason": "After label exchange P has B and Q has A. Copy B from P to Q gives P B and Q A/B.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 39234,
+      "key": "C",
+      "answer": "3 berkas: B+D+E atau C+D+E.",
+      "reason": "Four fastest sum10, three fastest sum7. Only BDE or CDE with 3+2+2 meet seven, A plus two fastest needs8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 39236,
+      "key": "A",
+      "answer": "4 urutan.",
+      "reason": "E last, ABC fixed relative order. D may precede A or appear in any of three gaps before E; four valid permutations.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 39238,
+      "key": "B",
+      "answer": "Catatan asal kiriman tidak sesuai dengan isi; riwayat penyerahan perlu diperiksa.",
+      "reason": "Whole Q copy without changes must contain table, observed complete delivery lacks table. Claim incompatible; cause/person not established."
+    },
+    {
+      "number": 100,
+      "id": 39240,
+      "key": "D",
+      "answer": "3 folder, misalnya A/B, C/D, E/F menurut topik atau A/E, B/C, D/F menurut hari.",
+      "reason": "Each topic or day occurs exactly twice, every valid folder holds at most two. Three folder partition by all topics or all days suffices.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

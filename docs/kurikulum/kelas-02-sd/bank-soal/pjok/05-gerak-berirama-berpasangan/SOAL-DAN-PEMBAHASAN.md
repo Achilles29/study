@@ -1,1123 +1,1198 @@
-## 1. Mudah
+# Gerak berirama berpasangan — revisi bahasa 4 Desember 2026
 
-Nina dan Rafi berjalan di tempat mengikuti ketukan yang tetap. Hal yang mereka selaraskan dengan ketukan ialah ....
+Pilihan ganda ini melatih pemahaman dan pengamatan mengenai pola gerak berirama, ketukan, koordinasi pasangan, ruang dan refleksi. Penilaian keterampilan gerak tetap memerlukan praktik aman dengan bimbingan guru.
 
-A. waktu melakukan langkah
-B. warna tali sepatu
-C. jumlah penonton yang datang
-D. nama pasangan di daftar
+## 1. Mudah — ID 54042
 
-**Kunci: A.** Ketukan memberi acuan waktu agar langkah dapat diatur. Nama dan penampilan bukan petunjuk kapan kaki bergerak.
+Nina dan Rafi melakukan langkah di tempat. Guru mengetuk meja secara teratur sebagai pengiring. Bagian gerak manakah yang perlu diselaraskan dengan ketukan?
 
-## 2. Mudah
+- **A.** Waktu kaki melakukan langkah.
+- **B.** Lebar langkah setiap anak.
+- **C.** Jumlah ayunan tangan yang bebas dipilih.
+- **D.** Arah hadap kedua anak.
 
-Musik latihan diperdengarkan dengan ketukan lebih cepat, tetapi tetap teratur. Perubahan itu berkaitan dengan ....
+**Kunci: A.** Ketukan memberi acuan waktu. Lebar, ayunan, dan arah dapat disesuaikan dengan tugas serta kemampuan anak.
 
-A. tempo
-B. warna pakaian
-C. arah hadap penonton
-D. banyak alat yang disimpan
+## 2. Mudah — ID 54044
 
-**Kunci: A.** Tempo menerangkan cepat atau lambatnya ketukan. Musik yang lebih keras belum tentu berketukan lebih cepat.
+Ketukan pengiring kedua terdengar lebih rapat daripada pengiring pertama, meski keras suaranya sama. Istilah untuk perbedaan itu adalah ...
 
-## 3. Mudah
+- **A.** tempo
+- **B.** volume
+- **C.** arah gerak
+- **D.** ukuran gerak
 
-Papan pola memakai L untuk langkah di tempat, T untuk tepuk, D untuk diam selama satu ketukan. 
+**Kunci: A.** Tempo berkaitan dengan cepat atau lambatnya ketukan. Keras-lembut suara disebut volume.
 
-![Ilustrasi soal](gambar/pola-ketukan.png)
+## 3. Mudah — ID 54046
 
- Pada ketukan 3, gerak A ialah ....
 
-A. diam terencana
-B. langkah di tempat
-C. dua langkah sekaligus
-D. tepuk
 
-**Kunci: A.** Pada baris A kotak ketiga bertuliskan D. Artinya diam selama satu ketukan, bukan urutan yang hilang.
+![Diagram pola gerak](gambar/pola-ketukan.png)
 
-## 4. Mudah
 
-Pada hitungan 1–2–3–4, Sari diminta diam di hitungan 4. Diam itu dapat berfungsi sebagai ....
+Rafi mengikuti baris A. Apa gerak yang dilakukan pada ketukan pertama dan kedua?
 
-A. bukti bahwa hitungan tidak lagi berjalan
-B. tanda bahwa seluruh kegiatan pasti gagal
-C. perintah meninggalkan ruang latihan tanpa arahan
-D. bagian yang direncanakan dalam rangkaian gerak
+- **A.** Langkah di tempat lalu tepuk.
+- **B.** Tepuk lalu langkah di tempat.
+- **C.** Diam lalu tepuk.
+- **D.** Langkah di tempat lalu diam.
 
-**Kunci: D.** Diam terencana dapat menjadi bagian pola. Ketukan tetap dapat berjalan walau tubuh menahan gerak pada hitungan tertentu.
+**Kunci: A.** Kotak A pada 1 berisi L; pada 2 berisi T. Menurut legenda, L langkah di tempat dan T tepuk.
 
-## 5. Mudah
+## 4. Mudah — ID 54048
 
-Sebelum berlatih gerak berpasangan, keduanya perlu memastikan ....
+Saat hitungan keempat, Sari menahan gerak sesuai contoh guru. Temannya mengira Sari berhenti mengikuti pola. Apa yang sebenarnya terjadi?
 
-A. semua gerak harus seluas mungkin tanpa melihat ruang
-B. ruang cukup dan masing-masing siap
-C. satu orang mulai diam-diam agar tampak lebih cepat
-D. pasangan tidak perlu mengetahui urutan
+- **A.** Hitungan keempat harus dihapus sebab tidak ada gerak.
+- **B.** Sari perlu mengganti bagian diam dengan tepuk.
+- **C.** Pola selesai sebelum hitungan keempat.
+- **D.** Sari masih mengikuti pola karena diam termasuk bagian yang direncanakan.
 
-**Kunci: B.** Kesiapan dan ruang membantu gerak terkendali. Gerak tidak dipaksa lebar ketika tempatnya terbatas.
+**Kunci: D.** Diam dapat menjadi satu bagian gerak berirama. Ketukan keempat tetap berlangsung meski tidak ada gerak baru.
 
-## 6. Mudah
+## 5. Mudah — ID 54050
 
-Guru menghitung teratur satu, dua, tiga, empat. Anak menepuk tepat satu kali pada setiap hitungan. Tepukan selama empat hitungan berjumlah ....
+Lani sudah siap mengikuti gerak, tetapi Tito masih belum tahu posisi awalnya. Apa yang perlu dilakukan sebelum mulai?
 
-A. 3
-B. 4
-C. 2
-D. 8
+- **A.** Mulai Lani dahulu dan biarkan Tito menyusul tanpa contoh.
+- **B.** Tunggu Tito memahami posisi, pastikan ruang keduanya cukup, lalu ikuti tanda guru.
+- **C.** Ubah gerak menjadi lebih lebar agar Tito mudah melihat.
+- **D.** Tentukan posisi baru setelah musik berjalan.
 
-**Kunci: B.** Satu tepukan pada masing-masing empat hitungan berarti empat tepukan. Tidak menghitung sekali lagi hanya karena ada dua telapak.
+**Kunci: B.** Gerak bersama memerlukan kesiapan pasangan dan ruang yang sesuai. Keduanya dipastikan sebelum mengikuti aba-aba mulai.
 
-## 7. Mudah
+## 6. Mudah — ID 54052
 
-Pasangan berlatih saling mencontoh. Supaya pergantian pemimpin jelas, mereka dapat ....
 
-A. menebak siapa pemimpin berdasarkan warna pakaian
-B. mengganti pemimpin tanpa memberi tanda saat apa pun
-C. menetapkan giliran dan tanda pergantian
-D. membiarkan keduanya memberi perintah berbeda bersamaan
 
-**Kunci: C.** Giliran dan tanda yang diketahui membantu pasangan memahami siapa yang memimpin dan kapan berganti. Pergantian tidak bergantung pada tebakan.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-006.png)
 
-## 8. Mudah
+
+Guru meminta satu tepuk pada setiap tanda lingkaran. Berapa ketukan yang dilewati tanpa tepuk?
+
+- **A.** 1 ketukan
+- **B.** 2 ketukan
+- **C.** 3 ketukan
+- **D.** 4 ketukan
+
+**Kunci: B.** Lingkaran terdapat pada ketukan 1, 3, dan 5. Ketukan 2 dan 4 diisi diam, jadi dua tanpa tepuk.
+
+## 7. Mudah — ID 54054
+
+Ayu memimpin gerak pada bagian pertama. Beni akan memimpin kemudian. Bagaimana keduanya dapat mengetahui saat berganti?
+
+- **A.** Berganti ketika Beni menebak bagian akhir.
+- **B.** Keduanya mulai memberi contoh sendiri bersamaan.
+- **C.** Gunakan tanda pergantian yang sudah disepakati.
+- **D.** Selalu berganti saat musik terdengar lebih keras.
+
+**Kunci: C.** Tanda pergantian membantu kedua anak menyiapkan peran berikutnya pada waktu yang sama.
+
+## 8. Mudah — ID 54056
 
 Lengan kanan atau kiri anak ditentukan berdasarkan ....
 
-A. sisi kanan penonton sebagai pengganti tetap
-B. siapa yang berdiri paling dekat pintu
-C. arah kamera pada setiap saat
-D. tubuh anak itu sendiri
+- **A.** sisi kanan penonton sebagai pengganti tetap
+- **B.** siapa yang berdiri paling dekat pintu
+- **C.** arah kamera pada setiap saat
+- **D.** tubuh anak itu sendiri
 
 **Kunci: D.** Kanan/kiri tubuh tetap mengacu pada orang yang disebut. Letaknya pada pandangan orang lain dapat berbeda bila saling berhadapan.
 
-## 9. Mudah
+## 9. Mudah — ID 54058
 
-Rangkaian terdiri atas langkah di tempat lalu tepuk. Kartu yang sesuai urutan ialah ....
+Kartu gerak berbunyi “langkah, tepuk, diam”. Tiga tindakan dilakukan berurutan, masing-masing satu ketukan. Apa tindakan setelah langkah?
 
-A. diam–diam
-B. tepuk–langkah
-C. tepuk–tepuk
-D. langkah–tepuk
+- **A.** Diam.
+- **B.** Langkah lagi sebelum tepuk.
+- **C.** Tepuk dan diam sekaligus.
+- **D.** Tepuk.
 
-**Kunci: D.** Kata lalu menetapkan langkah lebih dahulu dan tepuk sesudahnya. Dua jenis gerak tidak ditukar urutannya tanpa perubahan tugas.
+**Kunci: D.** Tepuk berada tepat setelah langkah, dan bagian diam baru menyusul.
 
-## 10. Mudah
+## 10. Mudah — ID 54060
 
-Nanda mulai kesulitan menjaga keseimbangan ketika gerak dipercepat. Tindakan yang layak ialah ....
+Saat mengikuti ketukan baru, Nanda mulai kehilangan kendali keseimbangannya. Apa yang sebaiknya dilakukan?
 
-A. memberi tahu guru dan menyesuaikan latihan agar tetap terkendali
-B. mempercepat lagi sambil memaksa tubuh
-C. mengabaikan rasa tidak nyaman sampai jatuh
-D. menutup mata agar tidak melihat pasangan
+- **A.** Berhenti dengan aman, beri tahu guru, dan coba penyesuaian yang sesuai.
+- **B.** Terus mengikuti gerak sambil mengurangi perhatian pada keseimbangan.
+- **C.** Mengganti pola sendiri tanpa memberi tahu pasangannya.
+- **D.** Menyuruh pasangan mengubah bagian geraknya agar Nanda dapat terus mengikuti tanpa jeda.
 
-**Kunci: A.** Kesulitan disampaikan agar guru dapat menyesuaikan tempo atau gerak. Ketepatan pola tidak dikejar dengan mengabaikan kendali dan kenyamanan.
+**Kunci: A.** Kesulitan mengikuti gerak perlu ditanggapi melalui jeda aman dan bantuan guru, bukan terus mengejar ketukan ketika kendali berkurang.
 
-## 11. Mudah
+## 11. Mudah — ID 54062
 
-Dua anak bergerak pada waktu yang sama, tetapi satu menepuk dan satu berjalan di tempat sesuai tugas. Mereka ....
+Rafi menepuk pada hitungan pertama sementara Nia melangkah di tempat pada hitungan pertama yang sama. Keduanya mengikuti tugas berbeda yang diberikan guru. Bagaimana koordinasi mereka?
 
-A. pasti bergerak pada tempo berbeda
-B. dapat tetap terkoordinasi walau jenis geraknya berbeda
-C. pasti tidak bekerja sama karena geraknya berbeda
-D. harus berhenti karena semua pasangan wajib menepuk
+- **A.** Tidak mungkin tepat waktu karena jenis geraknya berbeda.
+- **B.** Dapat tepat waktu meskipun geraknya berbeda.
+- **C.** Harus mengganti pola supaya keduanya selalu tepuk.
+- **D.** Tempo Nia pasti lebih lambat daripada Rafi.
 
-**Kunci: B.** Koordinasi dapat berupa dua peran berbeda yang waktunya disepakati. Berbeda gerak tidak otomatis berarti berbeda waktu atau tidak bekerja sama.
+**Kunci: B.** Kerja berpasangan dapat memadukan dua jenis gerak pada waktu yang telah disepakati. Jenis gerak berbeda tidak otomatis berarti waktu tidak sesuai.
 
-## 12. Mudah
+## 12. Mudah — ID 54064
 
-Langkah di tempat berarti kaki bergerak, sedangkan tempat utama tubuh ....
+Guru meminta pasangan berlatih langkah di tempat karena ruang antarkelompok terbatas. Mana contoh yang sesuai?
 
-A. berputar mengelilingi seluruh ruangan
-B. harus selalu menuju pintu
-C. tidak berpindah ke lokasi lain
-D. wajib mendekati pasangan setiap ketukan
+- **A.** Kaki bergantian melangkah menuju tanda di seberang ruang.
+- **B.** Dua langkah ke samping menjauhi posisi awal.
+- **C.** Kaki bergantian melangkah tanpa berpindah ke tempat lain.
+- **D.** Berjalan mengelilingi pasangan.
 
-**Kunci: C.** Pada langkah di tempat, anak tidak menempuh lintasan menuju lokasi lain. Penempatan dan besar gerak tetap disesuaikan guru.
+**Kunci: C.** Gerak langkah di tempat tidak memindahkan posisi utama tubuh ke lokasi lain. Luas gerak tetap menyesuaikan ruang dan arahan guru.
 
-## 13. Mudah
+## 13. Mudah — ID 54066
 
-Bila suara pengiring dinaikkan volumenya tetapi jarak waktu antar-ketukan tetap, yang berubah langsung ialah ....
+Pengeras suara diatur sedikit lebih keras. Pengamat melihat jeda antar-ketukan tetap sama. Perubahan yang terjadi ialah ...
 
-A. urutan semua gerak
-B. cepat-lambat ketukan
-C. jumlah hitungan dalam pola
-D. keras-lembut suara
+- **A.** tempo meningkat, volume tetap
+- **B.** volume dan tempo sama-sama meningkat
+- **C.** tempo melambat karena volume meningkat
+- **D.** volume meningkat, tempo tetap
 
-**Kunci: D.** Volume berkaitan dengan keras-lembut bunyi. Ketukan yang tetap jaraknya tidak otomatis menjadi lebih cepat karena suaranya lebih keras.
+**Kunci: D.** Keras-lembut suara berkaitan dengan volume. Karena jeda ketukan tetap, tempo tidak berubah.
 
-## 14. Mudah
+## 14. Mudah — ID 54068
 
-Rani dan Dita berjanji mulai pada hitungan 1 sesudah tanda guru. Tindakan sesuai kesepakatan ialah ....
+Guru memberi tanda siap, kemudian menghitung “satu, dua, tiga, empat”. Rani dan Dita bersepakat mulai ketika hitungan satu terdengar. Apa yang dilakukan ketika baru ada tanda siap?
 
-A. menunggu tanda lalu mulai bersama pada hitungan 1
-B. mulai sebelum tanda agar lebih banyak gerak
-C. memulai pada hitungan berbeda tanpa memberi tahu
-D. menunggu sampai seluruh pola selesai baru bergerak
+- **A.** Persiapkan posisi dan tunggu hitungan satu.
+- **B.** Mulai langsung pada tanda siap.
+- **C.** Tunggu sampai hitungan dua agar pasangan sempat menyusul.
+- **D.** Hitung empat langkah sendiri dari tanda siap.
 
-**Kunci: A.** Tanda dan hitungan awal memberi acuan bersama. Memulai lebih dahulu tanpa kesepakatan membuat waktu keduanya tidak selaras dengan tugas.
+**Kunci: A.** Tanda siap mendahului hitungan awal. Gerak dimulai bersama pada hitungan yang disepakati guru.
 
-## 15. Mudah
+## 15. Mudah — ID 54070
 
-Gerak kecil dan gerak besar membedakan terutama ....
+Rangkaian P dan Q memakai ketukan yang sama. Pada P, gerak lengan kecil; pada Q, gerak lengan agak lebih lebar sesuai ruang. Apa yang berbeda?
 
-A. luas atau ukuran gerak
-B. kepemilikan alat suara
-C. nama pengiring
-D. jumlah kata dalam nama anak
+- **A.** Luas gerak lengan.
+- **B.** Tempo pengiring.
+- **C.** Jumlah ketukan.
+- **D.** Waktu mulai ketukan pertama.
 
-**Kunci: A.** Ukuran gerak berkaitan dengan luas jangkauan. Gerak kecil dapat lambat maupun cepat; ukurannya tidak sendirian menentukan tempo.
+**Kunci: A.** Ukuran gerak merupakan jangkauan gerakan. Ketukan sama tidak mengharuskan ukuran gerak sama.
 
-## 16. Mudah
+## 16. Mudah — ID 54072
 
-Satu anak diminta mengikuti gerak pasangannya sesudah contoh selesai. Hal yang perlu diamati ialah ....
+Sebelum menjadi pengikut, Intan melihat contoh dari Niko. Guru ingin Intan mengulang pola pada hitungan yang tepat. Apa yang perlu ia ingat?
 
-A. urutan dan waktu gerak pada contoh
-B. hanya suara penonton
-C. nomor sepatu tanpa melihat gerak
-D. hanya warna pakaian pasangan
+- **A.** Jenis gerak, urutan dan letaknya pada hitungan.
+- **B.** Gerak terakhir saja.
+- **C.** Jumlah hitungan tanpa mengetahui jenis gerak.
+- **D.** Ukuran ruang tanpa mengetahui urutan gerak.
 
-**Kunci: A.** Contoh memberikan informasi tindakan dan urutannya. Pengamatan diarahkan ke gerak yang akan diikuti.
+**Kunci: A.** Menirukan pola memerlukan informasi jenis tindakan, urutan dan waktu setiap tindakan.
 
-## 17. Mudah
+## 17. Mudah — ID 54074
 
-Pada papan pola, tiap kotak adalah satu ketukan. 
 
-![Ilustrasi soal](gambar/pola-ketukan.png)
 
- Huruf T berarti ....
+![Diagram pola gerak](gambar/pola-ketukan.png)
 
-A. berpindah tempat tanpa batas
-B. berhenti mengikuti semua ketukan berikut
-C. tepuk satu kali pada ketukan itu
-D. tiga langkah setiap kotak
 
-**Kunci: C.** Legenda menyatakan T adalah tepuk. Huruf dibaca sesuai arti dalam model, bukan dianggap angka atau singkatan yang ditebak sendiri.
+Seorang murid mengikuti baris B. Kartu D muncul pada ketukan pertama. Bagaimana ia menjalankan ketukan itu menurut legenda?
 
-## 18. Mudah
+- **A.** Melakukan langkah di tempat.
+- **B.** Melakukan satu tepuk.
+- **C.** Diam terencana selama ketukan tersebut.
+- **D.** Lewati hitungan satu dan mulai menghitung dari dua.
 
-Lala menahan tubuh pada posisi yang nyaman selama dua hitungan sesuai tugas. Jumlah hitungan untuk bagian diam itu ialah ....
+**Kunci: C.** D berarti diam terencana; hitungan tetap berjalan sebagai satu ketukan dalam rangkaian.
 
-A. 2
-B. 3
-C. 1
-D. 4
+## 18. Mudah — ID 54076
 
-**Kunci: A.** Durasi bagian tersebut sudah ditetapkan dua hitungan. Diam yang direncanakan tetap dihitung waktunya.
+Nara diam selama ketukan 1 dan 2, kemudian menepuk pada ketukan 3. Berapa ketukan digunakan untuk bagian diam sebelum tepuk?
 
-## 19. Mudah
+- **A.** 2 ketukan
+- **B.** 1 ketukan
+- **C.** 3 ketukan
+- **D.** 4 ketukan
 
-Pasangan hendak bergerak ke samping. Sebelum mulai, jalur samping perlu ....
+**Kunci: A.** Bagian diam menempati ketukan pertama dan kedua. Ketukan ketiga merupakan tindakan berikutnya.
 
-A. diisi alat agar lebih menantang tanpa arahan
-B. diperiksa agar tidak mengganggu orang atau benda
-C. dilalui secepat mungkin tanpa melihat
-D. dianggap kosong hanya karena musik sudah mulai
+## 19. Mudah — ID 54078
 
-**Kunci: B.** Gerak ke samping menggunakan ruang di luar posisi awal. Memeriksa ruang membantu menghindari benturan.
+Dita dan Wina akan bergerak ke samping dengan bimbingan guru. Kelompok lain berdiri dekat batas ruang. Apa yang perlu diperiksa?
 
-## 20. Mudah
+- **A.** Apakah semua kelompok mempunyai jumlah ketukan yang sama.
+- **B.** Apakah ruang gerak mereka cukup dan tidak mengganggu kelompok lain.
+- **C.** Apakah Dita dan Wina memakai gerak identik setiap waktu.
+- **D.** Apakah pengiring terdengar lebih keras daripada sebelumnya.
 
-Pada pola tepuk–diam–tepuk, tindakan di bagian tengah ialah ....
+**Kunci: B.** Gerak ke samping memakai ruang di luar posisi awal. Guru menata tempat yang cukup sehingga kedua kelompok dapat berlatih aman.
 
-A. tepuk dua kali
-B. ulang dari awal
-C. langkah jauh
-D. diam
+## 20. Mudah — ID 54080
 
-**Kunci: D.** Bagian tengah terletak di antara dua tepuk, yaitu diam. Semua bagian pola mempunyai tempat dalam urutan.
+Tiga kartu menunjukkan tepuk–diam–tepuk. Teman mencontoh dengan tiga tepuk. Bagian mana yang berbeda dari tugas?
 
-## 21. Mudah
+- **A.** Ketukan pertama seharusnya diam.
+- **B.** Ketukan terakhir seharusnya langkah.
+- **C.** Seluruh ketukan seharusnya diisi langkah.
+- **D.** Ketukan kedua seharusnya diam.
 
-Saat teman memimpin dua hitungan, pasangan diminta mengikuti dan tidak menambah gerak baru. Peran pengikut ialah ....
+**Kunci: D.** Hanya tindakan tengah berbeda; tepuk pertama dan terakhir sudah sesuai.
 
-A. memulai pola lain tanpa tanda
-B. menyuruh pemimpin menebak geraknya
-C. mengubah pola sendiri pada setiap hitungan
-D. mengikuti contoh yang disepakati pada dua hitungan itu
+## 21. Mudah — ID 54082
 
-**Kunci: D.** Peran pengikut menjalankan pola yang telah disepakati. Gagasan baru dapat dibahas pada waktu yang sesuai, bukan mengganti tugas diam-diam.
+Pada dua hitungan pertama, Rudi memimpin dan Nala mengikuti contoh. Nala ingin mencoba gerak lain. Apa yang sesuai dengan pembagian perannya?
 
-## 22. Mudah
+- **A.** Mulai pola usulannya sebelum Rudi selesai.
+- **B.** Ganti pemimpin ketika usul baru muncul tanpa tanda.
+- **C.** Hentikan hitungan agar pola Rudi tidak perlu diikuti.
+- **D.** Ikuti contoh pada dua hitungan itu, lalu usulkan gerak saat membahas bagian berikut.
 
-Guru meminta akhir rangkaian yang terkendali. Sesudah hitungan terakhir, anak sebaiknya ....
+**Kunci: D.** Pengikut menjalankan contoh yang disepakati. Gagasan baru dapat digunakan pada bagian lain setelah dibicarakan.
 
-A. berlari melintasi jalur kelompok lain
-B. langsung menarik tangan pasangan
-C. menjatuhkan diri tanpa pengaman
-D. mengakhiri gerak dengan seimbang sesuai arahan
+## 22. Mudah — ID 54084
 
-**Kunci: D.** Akhir gerak tetap membutuhkan kendali tubuh dan perhatian ruang. Berhentinya pengiring bukan alasan melakukan gerak mendadak yang tidak aman.
+Hitungan terakhir telah berbunyi. Guru meminta pasangan mengakhiri gerak di tempat masing-masing. Sikap yang sesuai adalah ...
 
-## 23. Mudah
+- **A.** langsung memulai putaran baru tanpa tanda
+- **B.** berpindah ke posisi pasangan saat pengiring berhenti
+- **C.** melanjutkan gerak yang belum direncanakan
+- **D.** berhenti dalam posisi nyaman dan terkendali
 
-Membandingkan gerak cepat dan lambat terutama memerlukan pengamatan ....
+**Kunci: D.** Pengakhiran gerak juga membutuhkan kendali tubuh dan perhatian terhadap ruang serta pasangan.
 
-A. nama lengkap kedua anak
-B. besar pengeras suara saja
-C. warna garis lantai saja
-D. waktu yang dipakai untuk gerak yang dibandingkan
+## 23. Mudah — ID 54086
 
-**Kunci: D.** Cepat-lambat berkaitan dengan waktu, bukan nama atau warna. Untuk perbandingan yang jelas, geraknya dan satuan waktu perlu diketahui.
+Dua rekaman memperlihatkan rangkaian tiga tepuk yang sama. Untuk mengetahui rangkaian mana lebih cepat, informasi terpenting ialah ...
 
-## 24. Mudah
+- **A.** banyak anak yang melihat rekaman
+- **B.** besar gerak tangan pada satu tepuk
+- **C.** keras suara tepuk pertama
+- **D.** waktu yang dibutuhkan untuk menyelesaikan tiga tepuk
 
-Urutan hitungan berulang 1–2–3–4, lalu kembali 1. Sesudah hitungan 4 berikutnya ialah ....
+**Kunci: D.** Lama waktu untuk rangkaian yang sama membantu membandingkan cepat-lambat gerak. Keras suara bukan ukuran tempo.
 
-A. 1 pada putaran baru
-B. 5 pada putaran yang sama
-C. 4 lagi tanpa berpindah hitungan
-D. 0 lalu berhenti selamanya
+## 24. Mudah — ID 54088
 
-**Kunci: A.** Aturan model menyebut pola empat hitungan berulang. Setelah keempat dimulai putaran baru pada satu; jumlah ketukan keseluruhan tetap dapat terus bertambah.
+Guru menggunakan hitungan 1–2–3–4, kemudian mengulang dari awal. Rani sudah sampai 4. Hitungan berikutnya terdengar sebagai ...
 
-## 25. Mudah
+- **A.** satu pada putaran berikut
+- **B.** lima pada putaran yang sama
+- **C.** empat pada putaran baru
+- **D.** nol sebelum melanjutkan
 
-Ruang latihan lebih sempit dari sebelumnya. Dengan arahan guru, pasangan dapat ....
+**Kunci: A.** Pola hitungan empat kembali ke satu sesuai kesepakatan. Jumlah waktu keseluruhan tetap bertambah.
 
-A. menganggap gerak kecil pasti tidak berirama
-B. memaksakan ayunan terlebar walau hampir berbenturan
-C. menyesuaikan luas gerak dan penempatan agar tetap aman
-D. menutup mata agar ruang terasa luas
+## 25. Mudah — ID 54090
 
-**Kunci: C.** Penyesuaian ruang tidak menghilangkan tujuan gerak berirama. Besar gerak dipilih agar sesuai ruang dan kemampuan.
+Tempat latihan lebih sempit dari biasanya. Tujuannya tetap mengikuti ketukan bersama pasangan. Usulan yang sesuai ialah ...
 
-## 26. Mudah
+- **A.** ganti ketukan cepat agar ruang menjadi lebih luas
+- **B.** gunakan semua ruang tanpa pembagian kelompok
+- **C.** gunakan gerak lebih kecil atau gerak di tempat dengan arahan guru
+- **D.** hilangkan kerja pasangan meskipun penyesuaian masih mungkin
 
-Tugas meminta tepuk pada hitungan 2. Menepuk pada hitungan 3 menunjukkan bagian yang perlu dicocokkan ialah ....
+**Kunci: C.** Luas gerak dapat diubah tanpa menghilangkan unsur waktu atau koordinasi. Guru memastikan ruang dan gerak sesuai kebutuhan.
 
-A. waktu tepuk terhadap hitungan
-B. warna telapak tangan
-C. jumlah penonton di belakang
-D. nama pola yang lebih panjang
+## 26. Mudah — ID 54092
 
-**Kunci: A.** Jenis geraknya sama-sama tepuk, tetapi waktunya berbeda dari tugas. Perbaikannya diarahkan pada hitungan yang dituju.
+Pada tugas, Bima seharusnya menepuk pada ketukan 2. Ia menepuk pada ketukan 3. Masukan paling tepat adalah ...
 
-## 27. Mudah
+- **A.** cocokkan saat menepuk dengan ketukan kedua
+- **B.** ubah tepuk menjadi langkah pada ketukan ketiga
+- **C.** perbesar gerak tangan tanpa mengubah waktu tepuk
+- **D.** ubah nama ketukan ketiga menjadi ketukan kedua
 
-Dua anak akan bertukar peran pemimpin dan pengikut. Tujuan pertukaran ialah ....
+**Kunci: A.** Jenis tindakan sudah benar; letaknya pada waktu belum sesuai. Umpan balik terarah pada ketukan kedua.
 
-A. pengikut kehilangan semua giliran
-B. keduanya memperoleh pengalaman memimpin dan mengikuti
-C. gerak harus dibuat lebih berbahaya
-D. pemimpin pertama tidak boleh belajar lagi
+## 27. Mudah — ID 54094
 
-**Kunci: B.** Pergantian membuka pengalaman dua peran yang saling mendukung. Tugas dan tanda tetap dijelaskan agar keduanya memahami perubahan.
+Setelah dua bagian, Rani sudah dua kali menjadi pemimpin, sedangkan Seno selalu mengikuti. Guru ingin Seno juga mengalami tugas pemimpin. Perubahan berikut yang tepat adalah ...
 
-## 28. Mudah
+- **A.** Rani memimpin lagi dengan gerak baru.
+- **B.** Seno menjadi pemimpin dan Rani mengikuti saat tanda pergantian.
+- **C.** Seno tetap mengikuti, tetapi memilih warna kartu.
+- **D.** Keduanya menjadi pengikut tanpa contoh.
 
-Pasangan mencatat gerak yang sudah sesuai dan bagian yang belum tepat waktunya. Catatan itu dapat dipakai untuk ....
+**Kunci: B.** Memberi Seno peran memimpin memenuhi kesempatan baru, sementara Rani belajar mengikuti dengan tanda yang sama.
 
-A. menyatakan semua bagian pasti gagal
-B. menentukan bahwa pasangan tak boleh mencoba lagi
-C. memilih bagian yang perlu dilatih kembali
-D. menghapus usaha yang sudah dilakukan
+## 28. Mudah — ID 54096
 
-**Kunci: C.** Catatan membantu meninjau bagian tertentu. Temuan pada satu bagian tidak menghapus bagian lain yang sudah sesuai.
+Pengamat menulis bahwa awal gerak pasangan sudah sesuai, tetapi tepuk terakhir terlambat. Apa manfaat catatan itu?
 
-## 29. Mudah
+- **A.** Menyimpulkan seluruh pola gagal karena satu tepuk terlambat.
+- **B.** Mengganti ukuran semua gerak tanpa melihat waktu.
+- **C.** Menentukan bagian akhir yang perlu dilatih sambil mempertahankan awal yang sudah sesuai.
+- **D.** Meniadakan tepuk terakhir dari tugas.
 
-Satu pola berisi dua langkah di tempat lalu satu tepuk. Banyak tindakan dalam satu pola ialah ....
+**Kunci: C.** Catatan membedakan keberhasilan awal dan kesulitan pada akhir. Masukan dapat diarahkan pada bagian yang memang perlu diperbaiki.
 
-A. 3
-B. 2
-C. 1
-D. 4
+## 29. Mudah — ID 54098
 
-**Kunci: A.** Ada dua tindakan langkah dan satu tindakan tepuk, total tiga. Dua gerak sejenis tetap dihitung sebagai dua kejadian.
+Pola pendek berisi langkah, langkah, tepuk. Berapa tindakan berupa langkah sebelum tepuk?
 
-## 30. Mudah
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 4
 
-Guru memberi contoh gerak yang nyaman dan dapat disesuaikan kemampuan. Anak sebaiknya ....
+**Kunci: A.** Urutan menunjukkan dua langkah yang berbeda waktunya, kemudian satu tepuk.
 
-A. menyamakan gerak dengan anak lain walau terasa nyeri
-B. memaksa semua gerak dilakukan seluas mungkin
-C. mengikuti contoh dengan penyesuaian yang dibimbing
-D. menambah tarikan pada sendi pasangan
+## 30. Mudah — ID 54100
 
-**Kunci: C.** Tujuan belajar disesuaikan dengan kesiapan. Nyeri atau gerak sendi yang dipaksa bukan ukuran keberhasilan mengikuti irama.
+Guru memberikan contoh rangkaian gerak tangan. Nara dapat mengikuti ketukannya dengan gerak lebih kecil, sesuai penyesuaian guru. Bagaimana menilai pilihan itu?
 
-## 31. Sedang
+- **A.** Nara belum mengikuti irama karena ukuran geraknya berbeda.
+- **B.** Nara harus memilih tempo lebih cepat agar ukuran gerak sama.
+- **C.** Nara tetap berlatih gerak berirama melalui jangkauan yang sesuai kemampuannya.
+- **D.** Nara perlu menghilangkan semua gerak tangan.
 
-Pada papan, A dan B memiliki pola berbeda. 
+**Kunci: C.** Tujuan waktu dan koordinasi dapat dilatih dengan bentuk gerak yang disesuaikan. Ukuran gerak bukan satu-satunya dasar penilaian.
 
-![Ilustrasi soal](gambar/pola-ketukan.png)
+## 31. Sedang — ID 54102
 
- Pada ketukan 3, apa pasangan gerak yang benar?
 
-A. keduanya tepuk
-B. A langkah di tempat, B diam
-C. A diam, B langkah di tempat
-D. A tepuk, B diam
 
-**Kunci: C.** Kotak ketiga A adalah D dan B adalah L. Beda peran ini memang ada pada pola; bukan otomatis salah koordinasi.
+![Diagram pola gerak](gambar/pola-ketukan.png)
 
-## 32. Sedang
 
-Satu rangkaian memakai langkah 2 hitungan lalu tepuk 2 hitungan. Sesudah keduanya dilakukan, bagian diam 1 hitungan menutup rangkaian. Jumlah hitungan seluruhnya ialah ....
+Pada ketukan ketiga, kedua pemain menjalankan tugas berbeda. Bagaimana pasangan gerak yang sesuai dengan papan?
 
-A. 6
-B. 3
-C. 4
-D. 5
+- **A.** A langkah di tempat, B diam.
+- **B.** A dan B menepuk.
+- **C.** A diam, B langkah di tempat.
+- **D.** A menepuk, B melangkah di tempat.
 
-**Kunci: D.** Dua untuk langkah ditambah dua untuk tepuk, lalu satu diam:2+2+1=5. Bagian diam tetap mempunyai durasi sehingga tidak dihilangkan dari total.
+**Kunci: C.** A memiliki D pada ketukan3; B memiliki L. Perbedaan sesuai pembagian tugas dan bukan kesalahan waktu.
 
-## 33. Sedang
+## 32. Sedang — ID 54104
+
+Ayu melakukan dua ketukan langkah lalu dua ketukan tepuk. Rani melakukan dua ketukan tepuk lalu dua ketukan langkah. Guru meminta keduanya menambahkan satu ketukan diam sebagai penutup bersama. Pilihan mana menunjukkan durasi dan tempat diam yang sesuai?
+
+- **A.** Empat ketukan; diam pada ketukan keempat.
+- **B.** Lima ketukan; diam pada ketukan pertama.
+- **C.** Enam ketukan; penutup pada ketukan keenam.
+- **D.** Lima ketukan; diam pada ketukan kelima.
+
+**Kunci: D.** Kedua urutan awal menggunakan empat ketukan. Satu ketukan diam ditambahkan setelahnya, menjadi ketukan kelima.
+
+## 33. Sedang — ID 54106
 
 A dan B saling berhadapan tanpa berputar. A mengangkat tangan kanan. B diminta menjadi bayangan cermin, mengangkat tangan pada sisi ruang yang sama dengan tangan A. Tangan B yang diangkat ialah ....
 
-A. tidak ada tangan yang dapat mengikuti
-B. kedua tangan diangkat bersama
-C. kiri
-D. kanan
+- **A.** tidak ada tangan yang dapat mengikuti
+- **B.** kedua tangan diangkat bersama
+- **C.** kiri
+- **D.** kanan
 
 **Kunci: C.** Saat berhadapan, kanan tubuh A berada di sisi ruang yang sama dengan kiri tubuh B. Bayangan cermin mengikuti sisi ruang, bukan selalu nama sisi tubuh yang sama. Karena hanya satu tangan A diangkat, mengangkat dua tangan tidak sama dengan bentuk contoh.
 
-## 34. Sedang
+## 34. Sedang — ID 54108
 
 Tempo pengiring tetap. Anak melakukan satu langkah pada tiap ketukan, tetapi langkahnya dibuat lebih kecil. Yang dapat tetap sama ialah ....
 
-A. jarak tempuh yang harus bertambah
-B. luas langkah yang pasti sama
-C. jumlah langkah pada setiap ketukan
-D. kekuatan hentak yang wajib meningkat
+- **A.** jarak tempuh yang harus bertambah
+- **B.** luas langkah yang pasti sama
+- **C.** jumlah langkah pada setiap ketukan
+- **D.** kekuatan hentak yang wajib meningkat
 
 **Kunci: C.** Ukuran langkah berubah, sedangkan penempatan satu langkah per ketukan tetap dapat dipertahankan. Gerak kecil tidak otomatis berarti jumlah langkah lebih sedikit.
 
-## 35. Sedang
+## 35. Sedang — ID 54110
 
-Pola empat hitungan ialah tepuk–diam–langkah–diam. Anak melakukan tepuk–langkah–diam–diam. Dua bagian yang terbalik ialah ....
 
-A. hitungan 1 dan 2
-B. hitungan 1 dan 4
-C. hitungan 2 dan 3
-D. hitungan 3 dan 4
 
-**Kunci: C.** Bagian pertama dan keempat sudah sama. Pada kedua/ketiga, diam dan langkah tertukar; menukar keduanya mengembalikan pola yang diminta.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-035.png)
 
-## 36. Sedang
+
+Baris atas menunjukkan pola guru. Baris bawah catatan gerak Rudi. Kedua baris mempunyai jenis gerak sama, tetapi pada dua bagian penempatannya tertukar. Bagian mana perlu ditukar pada baris Rudi?
+
+- **A.** Ketukan 1 dan 2.
+- **B.** Ketukan 1 dan 4.
+- **C.** Ketukan 2 dan 3.
+- **D.** Ketukan 3 dan 4.
+
+**Kunci: C.** Pada pola guru, ketukan2 diam dan 3 langkah. Rudi melakukan langkah pada2 dan diam pada3. Menukar keduanya mencocokkan pola.
+
+## 36. Sedang — ID 54112
 
 Dua anak memulai bersamaan. A melakukan rangkaian 4 hitungan, B 6 hitungan dengan lama ketukan sama. Keduanya lalu diam sampai yang lain selesai. Berapa hitungan A menunggu agar akhir bersama?
 
-A. 4
-B. 2
-C. 1
-D. 6
+- **A.** 4
+- **B.** 2
+- **C.** 1
+- **D.** 6
 
 **Kunci: B.** B selesai pada hitungan 6 dan A 4. A perlu menunggu dua hitungan lagi. Ini perbandingan durasi, bukan menambah gerak A yang belum diminta.
 
-## 37. Sedang
+## 37. Sedang — ID 54114
 
-Guru ingin melihat ketepatan waktu, bukan menilai ukuran gerak. Pengamatan yang paling sesuai ialah ....
+Guru melihat Rani mengikuti tepuk pembuka tepat pada waktunya, tetapi belum mengetahui ketepatan langkah berikut. Apa pengamatan tambahan yang diperlukan?
 
-A. apakah awal langkah jatuh pada ketukan yang ditentukan
-B. berapa warna pada pakaian
-C. seberapa tinggi badan pasangan
-D. seberapa lebar ayunan lengan saja
+- **A.** Waktu setiap langkah dibandingkan dengan ketukan yang ditentukan.
+- **B.** Lebar setiap langkah tanpa membandingkannya dengan ketukan.
+- **C.** Waktu penonton mulai bertepuk tangan.
+- **D.** Keras suara pengiring sepanjang bagian akhir.
 
-**Kunci: A.** Ketepatan waktu dibandingkan dengan ketukan acuan. Ukuran gerak dan tinggi badan tidak sendirian menunjukkan kapan langkah dimulai.
+**Kunci: A.** Untuk penempatan waktu, bukti yang relevan ialah kapan tindakan mulai dibandingkan dengan waktu yang diminta.
 
-## 38. Sedang
+## 38. Sedang — ID 54116
 
 Pada latihan A, anak menepuk 4 kali dalam empat ketukan. Pada latihan B, ia menepuk pada ketukan 1 dan 3 saja, dengan ketukan tetap. Jumlah tepuk dan laju ketukan ialah ....
 
-A. tepuk B lebih sedikit, tetapi ketukan pengiring dapat tetap sama
-B. tepuk sama banyak karena ada empat ketukan
-C. ketukan B pasti lebih lambat karena tepuknya sedikit
-D. ketukan A pasti lebih keras karena tepuknya banyak
+- **A.** tepuk B lebih sedikit, tetapi ketukan pengiring dapat tetap sama
+- **B.** tepuk sama banyak karena ada empat ketukan
+- **C.** ketukan B pasti lebih lambat karena tepuknya sedikit
+- **D.** ketukan A pasti lebih keras karena tepuknya banyak
 
 **Kunci: A.** Jumlah gerak dalam sebuah rentang tidak sama dengan cepat-lambat ketukan. B mempunyai dua tepuk, A empat, tetapi jarak antar-ketukan dinyatakan tetap.
 
-## 39. Sedang
+## 39. Sedang — ID 54118
 
 Seorang pengamat melihat dua anak selesai bersama. Ia belum melihat kapan masing-masing mulai. Kesimpulan tentang waktu mulai ialah ....
 
-A. pasti sama karena akhir sama
-B. keduanya tidak pernah mulai
-C. pasti berbeda karena ada dua orang
-D. belum dapat dipastikan sama hanya dari akhir bersama
+- **A.** pasti sama karena akhir sama
+- **B.** keduanya tidak pernah mulai
+- **C.** pasti berbeda karena ada dua orang
+- **D.** belum dapat dipastikan sama hanya dari akhir bersama
 
 **Kunci: D.** Akhir bersama dapat terjadi dari awal sama maupun berbeda dengan durasi berbeda. Untuk menyatakan mulai bersama perlu bukti bagian awal juga.
 
-## 40. Sedang
+## 40. Sedang — ID 54120
 
-Lala mulai memimpin, Miko mengikuti. Sesudah empat hitungan, peran ditukar dan empat hitungan lagi dijalankan. Banyak hitungan Miko sebagai pemimpin ialah ....
 
-A. 8
-B. 4
-C. 0
-D. 2
 
-**Kunci: B.** Miko menjadi pemimpin pada bagian kedua yang panjangnya empat hitungan. Delapan adalah total kedua bagian, bukan lama memimpin setiap orang.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-040.png)
 
-## 41. Sedang
 
-Pada latihan ini maju 1 petak lalu mundur 1 mengembalikan penanda model ke awal. Dua pasangan mengulang urutan itu dua kali. Untuk satu penanda, banyak perpindahan dan letak akhirnya ialah ....
+Dua bagian rangkaian menggunakan hitungan yang terus berjalan. Papan menunjukkan siapa yang memimpin. Berapa ketukan Miko menjalankan peran pemimpin, dan pada rentang mana?
 
-A. 4 perpindahan, kembali ke awal
-B. 2 perpindahan, kembali ke awal
-C. 2 perpindahan, satu petak mundur
-D. 4 perpindahan, dua petak maju
+- **A.** Empat; ketukan 1–4.
+- **B.** Empat; ketukan 5–8.
+- **C.** Delapan; ketukan 1–8.
+- **D.** Dua; ketukan 7–8.
 
-**Kunci: A.** Satu urutan memuat dua perpindahan, dua urutan berarti empat. Setiap maju dipasangkan mundur yang sama, sehingga akhirnya kembali ke awal. Penanda dipakai sebagai model, bukan kewajiban langkah fisik.
+**Kunci: B.** Lala memimpin bagian pertama 1–4. Miko memimpin pada 5,6,7,8, sehingga empat ketukan.
 
-## 42. Sedang
+## 41. Sedang — ID 54122
+
+Ayu bergerak kecil ke samping lalu kembali ke posisi semula sesuai dua ketukan model yang diperlihatkan guru. Nara melakukan gerak yang sama, tetapi baru mulai pada ketukan kedua. Mengapa akhir mereka tidak bersamaan?
+
+- **A.** Pola sama, tetapi awal pelaksanaan berbeda satu ketukan.
+- **B.** Gerak yang kembali ke posisi awal tidak mempunyai durasi.
+- **C.** Nara pasti melakukan gerak lebih luas karena mulai belakangan.
+- **D.** Ayu dan Nara menggunakan arah tubuh yang berbeda.
+
+**Kunci: A.** Jika kedua pola berdurasi sama, awal yang terlambat satu ketukan menyebabkan akhir terlambat satu ketukan pula. Ini tidak otomatis menunjukkan perbedaan ukuran gerak.
+
+## 42. Sedang — ID 54124
 
 Dua pasangan memakai rangkaian gerak sama. P berlatih dengan ketukan tetap dan arahan awal; Q dengan ketukan yang berubah-ubah tanpa arahan perubahan. Mengapa hasil belum membandingkan kemampuan pasangan saja?
 
-A. jenis gerak sama menjamin kondisi lain sama
-B. semua pasangan pasti mempunyai kemampuan sama
-C. ketukan tidak pernah berkaitan dengan koordinasi
-D. kejelasan acuan waktu juga berbeda
+- **A.** jenis gerak sama menjamin kondisi lain sama
+- **B.** semua pasangan pasti mempunyai kemampuan sama
+- **C.** ketukan tidak pernah berkaitan dengan koordinasi
+- **D.** kejelasan acuan waktu juga berbeda
 
 **Kunci: D.** Kejelasan pengiring ikut memengaruhi tugas yang dihadapi. Perbandingan perlu memperhatikan kondisi acuan, bukan menyimpulkan kemampuan hanya dari hasil yang berbeda.
 
-## 43. Sedang
+## 43. Sedang — ID 54126
 
 Pada kartu, T berarti tepuk satu ketukan dan D diam satu ketukan. Pola T–D–D diulang dua kali tanpa jeda tambahan. Banyak tepuk dan seluruh ketukan ialah ....
 
-A. 6 tepuk dan 6 ketukan
-B. 2 tepuk dan 6 ketukan
-C. 4 tepuk dan 6 ketukan
-D. 2 tepuk dan 4 ketukan
+- **A.** 6 tepuk dan 6 ketukan
+- **B.** 2 tepuk dan 6 ketukan
+- **C.** 4 tepuk dan 6 ketukan
+- **D.** 2 tepuk dan 4 ketukan
 
 **Kunci: B.** Satu pola panjangnya tiga ketukan dengan satu tepuk. Dua pengulangan memberi enam ketukan dan dua tepuk. Dua diam per pola tidak dihapus dari hitungan waktu.
 
-## 44. Sedang
+## 44. Sedang — ID 54128
 
-Perhatikan delapan ketukan pada papan. 
 
-![Ilustrasi soal](gambar/pola-ketukan.png)
 
- B menepuk pada ketukan ....
+![Diagram pola gerak](gambar/pola-ketukan.png)
 
-A. 1,3,5,7
-B. 1,4,5,8
-C. 2,4,6,8
-D. 2,3,6,7
 
-**Kunci: C.** Baris B mempunyai T pada setiap nomor genap yang ditampilkan. Kotak 1/5 diam dan 3/7 langkah; semua tetap menempati satu ketukan.
+Sari mengikuti baris B. Ia ingin memastikan pada ketukan mana harus bertepuk, bukan melangkah. Nomor yang benar ialah ...
 
-## 45. Sedang
+- **A.** 1, 3, 5, dan 7
+- **B.** 1, 4, 5, dan 8
+- **C.** 2, 4, 6, dan 8
+- **D.** 2, 3, 6, dan 7
 
-Pasangan diminta sama-sama menepuk pada hitungan 4. A menepuk tepat 4, B tepat 5, dengan awal hitungan yang sama. Perbaikan paling langsung ialah ....
+**Kunci: C.** T berada di posisi 2,4,6,8 pada B. Kotak lain berisi diam atau langkah.
 
-A. keduanya menghapus hitungan 4 dari tugas
-B. A memperlebar lengan tanpa mengubah waktu
-C. B menambah volume tepuk pada ketukan 5
-D. B menepuk satu ketukan lebih awal dari percobaan tadi
+## 45. Sedang — ID 54130
 
-**Kunci: D.** Perbedaan ada pada waktu tepuk B yang terlambat satu ketukan. Ukuran atau keras tepuk tidak menggeser waktunya ke hitungan yang diminta.
 
-## 46. Sedang
 
-Rangkaian pertama diulang tepat dua kali. Kemudian ada penutup 2 hitungan. Jika rangkaian pertama panjangnya 3 hitungan, panjang keseluruhan ialah ....
+![Diagram pola gerak](gambar/revisi-pjok2-irama-045.png)
 
-A. 6 hitungan
-B. 5 hitungan
-C. 8 hitungan
-D. 10 hitungan
 
-**Kunci: C.** Dua ulangan memberi 3+3=6 hitungan, ditambah penutup 2 menjadi 8. Penutup hanya sekali, bukan ditambahkan pada setiap ulangan.
+Guru meminta kedua anak menepuk pada ketukan4. Tabel menunjukkan waktu tepuk yang terjadi. Perubahan paling langsung adalah ...
 
-## 47. Sedang
+- **A.** A menunda tepuk satu ketukan agar sama dengan B.
+- **B.** B tetap pada 5 tetapi membuat tepuk lebih terdengar.
+- **C.** Keduanya memindahkan tepuk ke ketukan3.
+- **D.** B menempatkan tepuk satu ketukan lebih awal; A tetap.
+
+**Kunci: D.** A sudah tepat pada4, B terlambat satu ketukan. Memajukan B ke4 membuat keduanya sesuai sasaran.
+
+## 46. Sedang — ID 54132
+
+Satu pola berisi langkah–tepuk–diam dengan setiap tindakan satu ketukan. Guru meminta pola itu dijalankan dua kali, kemudian kedua anak melakukan penutup selama dua ketukan. Kapan penutup dimulai?
+
+- **A.** Ketukan 5.
+- **B.** Ketukan 6.
+- **C.** Ketukan 7.
+- **D.** Ketukan 8.
+
+**Kunci: C.** Dua pola tiga ketukan mengisi ketukan1–6. Penutup dua ketukan dimulai pada7 dan selesai pada8.
+
+## 47. Sedang — ID 54134
 
 Pada satu pola, pasangan saling menghadap; pada pola lain keduanya menghadap depan yang sama. Saat diminta memakai tangan kanan masing-masing, acuannya ....
 
-A. berubah menjadi tangan kiri bila musik lebih cepat
-B. ditentukan oleh siapa lebih dahulu bergerak
-C. tetap kanan tubuh masing-masing, walau letaknya pada pandangan dapat berubah
-D. selalu sisi kiri penonton untuk semua posisi
+- **A.** berubah menjadi tangan kiri bila musik lebih cepat
+- **B.** ditentukan oleh siapa lebih dahulu bergerak
+- **C.** tetap kanan tubuh masing-masing, walau letaknya pada pandangan dapat berubah
+- **D.** selalu sisi kiri penonton untuk semua posisi
 
 **Kunci: C.** Nama sisi tubuh tidak berubah karena arah hadap. Yang berubah adalah tampilan sisi itu dari arah pengamat atau pasangan.
 
-## 48. Sedang
+## 48. Sedang — ID 54136
 
 Satu bagian meminta langkah, langkah, diam. Anak membuat langkah, diam, diam. Catatan yang tepat ialah ....
 
-A. tidak ada satu pun bagian yang sesuai
-B. seluruh pola sesuai karena jumlah bagian sama
-C. langkah pada bagian kedua belum dilakukan, diam terakhir sudah sesuai
-D. kedua diam pasti salah karena gerak harus terus ada
+- **A.** tidak ada satu pun bagian yang sesuai
+- **B.** seluruh pola sesuai karena jumlah bagian sama
+- **C.** langkah pada bagian kedua belum dilakukan, diam terakhir sudah sesuai
+- **D.** kedua diam pasti salah karena gerak harus terus ada
 
 **Kunci: C.** Bandingkan posisi tiap tindakan. Pertama langkah sesuai, kedua seharusnya langkah, ketiga diam sesuai. Jumlah tiga bagian saja belum membuktikan susunannya benar.
 
-## 49. Sedang
+## 49. Sedang — ID 54138
 
 A diberi urutan tepuk–diam, B diam–tepuk. Kedua urutan dilaksanakan bersamaan dengan awal sama. Dalam dua ketukan itu, kapan keduanya menepuk bersamaan?
 
-A. kedua ketukan
-B. ketukan 1
-C. ketukan 2
-D. tidak ada ketukan yang keduanya menepuk
+- **A.** kedua ketukan
+- **B.** ketukan 1
+- **C.** ketukan 2
+- **D.** tidak ada ketukan yang keduanya menepuk
 
 **Kunci: D.** Pada pertama hanya A menepuk, pada kedua hanya B. Keduanya tetap dapat terkoordinasi lewat tepuk bergantian sesuai tugas; bukan berarti harus tepuk bersama.
 
-## 50. Sedang
+## 50. Sedang — ID 54140
 
-Sebelum melakukan bagian berpasangan, satu anak belum memahami tanda pergantian, meski sudah hafal geraknya. Yang perlu diperjelas khususnya ialah ....
+Rani sudah hafal gerak, tetapi berhenti setiap kali harus berubah dari pengikut menjadi pemimpin. Guru ingin memberi satu bantuan khusus. Apa yang tepat?
 
-A. kapan peran berpindah dan arti tandanya
-B. nama seluruh lagu yang pernah dipakai
-C. warna alat pengiring sebagai pengganti penjelasan
-D. jumlah penonton yang akan hadir
+- **A.** Peragakan tanda pergantian, kapan peran berpindah, dan siapa yang memulai berikutnya.
+- **B.** Ulangi semua gerak tanpa membahas perubahan peran.
+- **C.** Ganti lagu tetapi pertahankan tanda yang belum dipahami.
+- **D.** Minta Rani memimpin sepanjang seluruh rangkaian.
 
-**Kunci: A.** Hafal gerak belum sama dengan memahami pergantian peran. Penjelasan diarahkan pada waktu dan arti tanda yang dibutuhkan untuk bekerja berpasangan.
+**Kunci: A.** Kesulitan muncul pada pergantian peran, bukan hafalan gerak. Penjelasan serta contoh perubahan membantu Rani mengikuti dan memimpin.
 
-## 51. Sedang
+## 51. Sedang — ID 54142
 
 Rekaman menunjukkan langkah sudah mengikuti ketukan, tetapi gerak lengan hampir mengenai pasangan. Tinjauan yang sesuai ialah ....
 
-A. ketepatan waktu dapat dipertahankan, ruang dan luas lengan perlu disesuaikan
-B. semua gerak pasti salah waktunya karena lengan terlalu dekat
-C. ruang tidak perlu diperbaiki karena ketukan sudah tepat
-D. pasti harus mengganti seluruh musik tanpa meninjau posisi
+- **A.** ketepatan waktu dapat dipertahankan, ruang dan luas lengan perlu disesuaikan
+- **B.** semua gerak pasti salah waktunya karena lengan terlalu dekat
+- **C.** ruang tidak perlu diperbaiki karena ketukan sudah tepat
+- **D.** pasti harus mengganti seluruh musik tanpa meninjau posisi
 
 **Kunci: A.** Dua aspek dinilai terpisah: waktu sesuai, ruang belum memadai. Penyesuaian ruang dengan guru menjaga bagian yang sudah baik tanpa mengabaikan risiko benturan.
 
-## 52. Sedang
+## 52. Sedang — ID 54144
 
-Pada model lantai, A dan B menghadap arah yang sama. Keduanya bergeser satu petak ke kanan pada waktu yang sama dari dua posisi yang berbeda. Jika jarak awal mereka 2 petak, jarak akhir ialah ....
 
-A. 3 petak
-B. 2 petak
-C. 4 petak
-D. 1 petak
 
-**Kunci: B.** Kedua posisi bertambah satu ke arah sama, jadi selisihnya tetap dua. Berbeda jika hanya satu bergerak atau keduanya bergerak saling mendekat; model ini menyatakan perpindahan yang sama.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-052.png)
 
-## 53. Sedang
+
+Pada kartu rencana, pasangan P dan Q mengikuti ketukan yang sama. Guru ingin mengetahui apakah mereka mempunyai ruang masing-masing sebelum berlatih. Apa yang dapat dibaca dari gambar, dan apa yang masih perlu diperiksa?
+
+- **A.** Q memiliki ruang lebih luas karena dua tanda berada lebih dekat.
+- **B.** P mempunyai ruang terpisah pada rencana; Q perlu penyesuaian. Ruang nyata tetap harus diperiksa guru.
+- **C.** Kedua rencana pasti aman karena ketukan sama.
+- **D.** P pasti lebih tepat mengikuti ketukan karena letak kedua tanda terpisah.
+
+**Kunci: B.** P memperlihatkan dua bidang gerak terpisah, sedangkan Q bidangnya bertumpuk. Diagram membantu meninjau ruang; ketepatan waktu dan keamanan nyata belum dibuktikan.
+
+## 53. Sedang — ID 54146
 
 Satu kartu gerak berlangsung 2 ketukan dan satu kartu diam 1 ketukan. Guru meminta keduanya disambung, dengan diam setelah gerak. Pilihan penempatan waktunya ialah ....
 
-A. gerak pada 1–2, diam pada 3
-B. diam pada 1, gerak pada 2–3
-C. gerak pada 1, diam pada 2–3
-D. gerak pada 1–3, tanpa diam
+- **A.** gerak pada 1–2, diam pada 3
+- **B.** diam pada 1, gerak pada 2–3
+- **C.** gerak pada 1, diam pada 2–3
+- **D.** gerak pada 1–3, tanpa diam
 
 **Kunci: A.** Durasi gerak dua, lalu diam satu, total tiga. Urutan maupun panjang tiap bagian perlu dipenuhi, bukan hanya total ketukannya.
 
-## 54. Sedang
+## 54. Sedang — ID 54148
 
-Dua anak mulai menepuk bersamaan pada ketukan 1. A menepuk tiap ketukan, B hanya pada hitungan ganjil 1,3,5. Selama lima ketukan, banyak tepuk bersamaan ialah ....
 
-A. 4
-B. 3
-C. 5
-D. 2
 
-**Kunci: B.** A ada pada semua lima, B pada 1/3/5. Pertemuan waktunya tiga kali. Menghitung semua tepuk A tidak sama dengan menghitung ketukan yang memuat tepuk keduanya.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-054.png)
 
-## 55. Sedang
+
+Guru meminta A dan B menepuk sesuai baris masing-masing. Pada ketukan berapa tepuk kedua anak terjadi bersamaan?
+
+- **A.** Ketukan 2 dan 4.
+- **B.** Ketukan 1, 3, dan 5.
+- **C.** Ketukan 1 sampai 5 semua.
+- **D.** Ketukan 3 saja.
+
+**Kunci: B.** A menepuk pada kelima ketukan. B menepuk pada 1,3,5; pada ketiga nomor itu A juga menepuk.
+
+## 55. Sedang — ID 54150
 
 Satu anak mengusulkan mengganti langkah berpindah menjadi langkah di tempat karena ruang sempit. Tujuannya tetap mengikuti ketukan bersama pasangan. Usul yang dinilai tepat ialah ....
 
-A. membolehkan anak tak memperhatikan pasangan lagi
-B. harus ditolak karena setiap tugas wajib berpindah tempat
-C. dapat dibahas dengan guru karena ruang diubah tanpa harus menghilangkan acuan ketukan
-D. pasti menghilangkan seluruh unsur irama
+- **A.** membolehkan anak tak memperhatikan pasangan lagi
+- **B.** harus ditolak karena setiap tugas wajib berpindah tempat
+- **C.** dapat dibahas dengan guru karena ruang diubah tanpa harus menghilangkan acuan ketukan
+- **D.** pasti menghilangkan seluruh unsur irama
 
 **Kunci: C.** Gerak di tempat tetap dapat mengikuti waktu dan bekerja berpasangan. Penyesuaian ruang tidak otomatis menghapus tujuan irama; bentuknya disepakati dan dibimbing.
 
-## 56. Sedang
+## 56. Sedang — ID 54152
 
-Dua kartu masing-masing berbunyi langkah–tepuk dan langkah–diam. Keduanya mempunyai ....
+Pola A langkah–tepuk–diam. Pola B langkah–diam–tepuk. Guru meminta mencatat bagian yang sama, tanpa mengubah tugas kedua anak. Apa catatan yang benar?
 
-A. jumlah tindakan berbeda
-B. semua bagian sama
-C. awal sama, akhir berbeda
-D. awal berbeda, akhir sama
+- **A.** Keduanya menepuk pada ketukan kedua.
+- **B.** Kedua pola berbeda jenis gerak pada ketukan pertama saja.
+- **C.** Keduanya langkah pada ketukan pertama; tepuk dan diam bertukar waktu.
+- **D.** Ketiga ketukan selalu sama karena kedua pola mempunyai tiga jenis gerak.
 
-**Kunci: C.** Bandingkan dua posisi: langkah pertama sama, bagian kedua tepuk dan diam berbeda. Keduanya tetap berisi dua tindakan.
+**Kunci: C.** Awalnya sama-sama langkah. Pada pola A tepuk terjadi kedua, diam ketiga. Pada B urutannya terbalik.
 
-## 57. Sedang
+## 57. Sedang — ID 54154
 
 Tempo tetap dan kedua anak mengerjakan 4 gerak yang sama, dengan lama tiap gerak juga sama. A mulai satu ketukan lebih lambat daripada B tanpa menyingkat durasi geraknya. Saat B selesai, A ....
 
-A. harus mengulang seluruh rangkaian dari awal
-B. tidak pernah dapat menyelesaikan rangkaian
-C. pasti sudah selesai lebih dahulu
-D. masih memerlukan satu ketukan untuk selesai
+- **A.** harus mengulang seluruh rangkaian dari awal
+- **B.** tidak pernah dapat menyelesaikan rangkaian
+- **C.** pasti sudah selesai lebih dahulu
+- **D.** masih memerlukan satu ketukan untuk selesai
 
 **Kunci: D.** Dengan durasi rangkaian sama, keterlambatan awal satu ketukan terbawa ke akhir jika tidak ada perubahan tempo atau pemendekan. Ini tidak berarti A perlu mengulang semua.
 
-## 58. Sedang
+## 58. Sedang — ID 54156
 
 Guru meminta masing-masing anak memimpin satu kali. Catatan dua bagian menyebut pemimpin A lalu A, sementara B mengikuti keduanya. Yang perlu diubah agar tujuan peran terpenuhi ialah ....
 
-A. B tetap mengikuti namun namanya ditulis pemimpin
-B. pemimpin pada bagian kedua menjadi B
-C. kedua bagian dihapus walau satu masih dapat dipakai
-D. jenis gerak A diperbesar tetapi pemimpin tetap A
+- **A.** B tetap mengikuti namun namanya ditulis pemimpin
+- **B.** pemimpin pada bagian kedua menjadi B
+- **C.** kedua bagian dihapus walau satu masih dapat dipakai
+- **D.** jenis gerak A diperbesar tetapi pemimpin tetap A
 
 **Kunci: B.** A sudah memperoleh peran pemimpin, B belum. Mengubah pembagian bagian kedua memberi kesempatan nyata, bukan sekadar mengganti nama pada catatan.
 
-## 59. Sedang
+## 59. Sedang — ID 54158
 
-Pasangan membahas hasil: waktu mulai sudah sama, tetapi pola akhir berbeda. Bukti yang paling diperlukan untuk menemukan perbedaan urutannya ialah ....
+Pasangan memulai bersama, tetapi pada akhir pola satu anak masih menepuk sedangkan yang lain sudah diam sesuai tugas yang seharusnya sama. Apa catatan yang perlu dilihat untuk mengetahui letak perbedaan?
 
-A. hanya warna pakaian akhir
-B. jumlah orang di luar ruang
-C. catatan gerak tiap hitungan pada masing-masing anak
-D. hanya nama pengiring
+- **A.** Hanya banyak tepuk seluruh rangkaian tanpa urutannya.
+- **B.** Hanya waktu musik mulai.
+- **C.** Gerak setiap anak pada setiap ketukan, berikut pola yang diminta.
+- **D.** Hanya hasil akhir tanpa melihat ketukan sebelumnya.
 
-**Kunci: C.** Urutan dapat dibandingkan dari tindakan yang ditempatkan pada tiap hitungan. Awal yang sama belum berarti semua bagian selanjutnya sama.
+**Kunci: C.** Membandingkan tindakan per ketukan dengan tugas memungkinkan letak dan jenis kesalahan diketahui. Awal bersama tidak menjamin urutan selanjutnya benar.
 
-## 60. Sedang
+## 60. Sedang — ID 54160
 
-Empat hitungan berisi dua tepuk dan dua diam. Seorang anak menulis hanya dua hitungan karena tidak menghitung diam. Perbaikannya ialah ....
 
-A. menjadi 2 hitungan karena hanya gerak berbunyi dihitung
-B. menjadi 6 hitungan karena diam dihitung dua kali
-C. tetap 4 hitungan; diam juga memakai waktu
-D. tidak dapat dihitung walau jumlah bagian diketahui
 
-**Kunci: C.** Dua tepuk dan dua diam masing-masing memakai satu ketukan dalam model. Waktu diam tidak dihapus, jadi total empat hitungan.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-060.png)
 
-## 61. Sulit
+
+Satu rangkaian memuat dua tepuk dan dua diam. Pencatat menghapus dua ketukan diam dari laporan durasi. Apa perbaikannya?
+
+- **A.** Rangkaian dua ketukan karena diam tidak berbunyi.
+- **B.** Rangkaian enam ketukan karena diam dihitung dua kali.
+- **C.** Rangkaian tetap empat ketukan meski hanya dua tepuk.
+- **D.** Rangkaian tiga ketukan karena kedua diam dihitung sebagai satu.
+
+**Kunci: C.** Gambar menunjukkan empat kotak yang masing-masing satu ketukan. Bagian diam memiliki durasi dan tidak boleh dihapus.
+
+## 61. Sulit — ID 54162
 
 Dalam animasi, A menepuk pada hitungan 1,4,7,10 dan seterusnya dengan sela yang tetap. B menepuk pada 2,6,10 dan seterusnya dengan sela tetap. Hitungan terus berjalan bersama, dan pola dilanjutkan. Tepuk bersama pertama serta banyak tepuk A sampai saat itu ialah ....
 
-A. hitungan 10, tepuk A ketiga
-B. hitungan 12, tepuk A kelima
-C. hitungan 7, tepuk A ketiga
-D. hitungan 10, tepuk A keempat
+- **A.** hitungan 10, tepuk A ketiga
+- **B.** hitungan 12, tepuk A kelima
+- **C.** hitungan 7, tepuk A ketiga
+- **D.** hitungan 10, tepuk A keempat
 
 **Kunci: D.** Sebelum 10, A menepuk 1/4/7, sedangkan B 2/6, belum bertemu. Pada 10 keduanya menepuk. Daftar A sampai 10 memuat 1,4,7,10: empat kejadian. Awal kedua pola berbeda sehingga tidak cukup hanya mengalikan selanya.
 
-## 62. Sulit
+## 62. Sulit — ID 54164
 
 A dan B saling berhadapan. Dalam tugas cermin, tangan kanan A dipasangkan dengan tangan kiri B. A melakukan kanan–kiri–diam, lalu urutan tiga tindakan itu dibaca dari belakang ke depan. B menirukan rangkaian baru sebagai cermin. Urutan B ialah ....
 
-A. diam–kiri–kanan
-B. kiri–kanan–diam
-C. kanan–kiri–diam
-D. diam–kanan–kiri
+- **A.** diam–kiri–kanan
+- **B.** kiri–kanan–diam
+- **C.** kanan–kiri–diam
+- **D.** diam–kanan–kiri
 
 **Kunci: D.** Urutan A dibalik menjadi diam–kiri–kanan. Setelah dicerminkan, kiri A berpasangan kanan B, kanan A berpasangan kiri B; diam tetap. Jadi diam–kanan–kiri. Membalik urutan dan mengganti sisi adalah dua perubahan berbeda yang keduanya diperlukan.
 
-## 63. Sulit
+## 63. Sulit — ID 54166
 
-Pola delapan ketukan ada pada gambar. 
 
-![Ilustrasi soal](gambar/pola-ketukan.png)
 
- Pada tiap baris boleh dipilih tepat satu kotak yang BUKAN T untuk diganti menjadi T. Kotak lain tetap. Banyak tepuk bersama paling besar dan banyak pilihan pasangan nomor yang mencapai maksimum itu ialah ....
+![Diagram pola gerak](gambar/pola-ketukan.png)
 
-A. 5 tepuk bersama; ada 2 pasangan pilihan nomor
-B. 5 tepuk bersama; ada 4 pasangan pilihan nomor
-C. 4 tepuk bersama; ada 4 pasangan pilihan nomor
-D. 6 tepuk bersama; ada 4 pasangan pilihan nomor
 
-**Kunci: B.** Semula bersama pada 2/4/6/8, empat kejadian. Kedua baris hanya menambah satu T masing-masing. Tambahan bersama terjadi bila keduanya memilih nomor ganjil yang sama:1,3,5,atau 7. Jadi maksimum lima dan empat pasangan pilihan. Jika memilih nomor berbeda, tambahan dua tepuk terpisah tidak menjadi tepuk bersama.
+Guru mempertahankan empat tepuk bersama dalam pola. Masing-masing anak boleh mengubah tepat satu L atau D pada barisnya menjadi T. Agar jumlah tepuk bersama bertambah satu, apa syarat kedua perubahan dan berapa pilihan nomornya?
 
-## 64. Sulit
+- **A.** Keduanya memilih nomor genap yang sama; ada empat pilihan.
+- **B.** Keduanya memilih nomor ganjil yang sama; ada empat pilihan.
+- **C.** Masing-masing memilih nomor ganjil berbeda; ada empat pilihan.
+- **D.** A memilih nomor ganjil dan B nomor genap; hanya satu pilihan.
+
+**Kunci: B.** Tepuk bersama semula pada 2,4,6,8. Kedua baris tidak memiliki T pada 1,3,5,7. Satu tepuk bersama tambahan hanya dapat muncul bila mereka mengubah kotak ganjil yang sama, dengan empat kemungkinan.
+
+## 64. Sulit — ID 54168
 
 Satu kartu langkah berlangsung 1 ketukan dan satu kartu ayun berlangsung 2 ketukan. Tiga kartu harus berjumlah 5 ketukan, dengan kartu ayun tidak berdampingan. Urutan yang dapat dipakai ialah ....
 
-A. ayun–ayun–langkah
-B. langkah–ayun–langkah
-C. langkah–ayun–ayun
-D. ayun–langkah–ayun
+- **A.** ayun–ayun–langkah
+- **B.** langkah–ayun–langkah
+- **C.** langkah–ayun–ayun
+- **D.** ayun–langkah–ayun
 
 **Kunci: D.** Tiga kartu berjumlah lima memerlukan dua ayun dan satu langkah:2+2+1. Dua ayun tidak boleh berdampingan sehingga langkah harus berada di tengah. Urutan lain bernilai empat atau membuat dua ayun bersebelahan.
 
-## 65. Sulit
+## 65. Sulit — ID 54170
 
 A mengulang pola tepuk–langkah–diam, satu tindakan per ketukan, mulai pada hitungan 1. B akan memakai pola sama dan sama cepat, tetapi mulai 2 sampai 4 ketukan lebih lambat. Agar setelah B mulai keduanya selalu berada pada tindakan yang sama, penundaan paling kecil ialah ....
 
-A. 2 ketukan
-B. 3 ketukan
-C. 1 ketukan
-D. 4 ketukan
+- **A.** 2 ketukan
+- **B.** 3 ketukan
+- **C.** 1 ketukan
+- **D.** 4 ketukan
 
 **Kunci: B.** Pola A panjangnya tiga. Menunda tiga menempatkan awal B pada awal pengulangan A berikutnya, sehingga tepuk bertemu tepuk dan seterusnya. Tunda dua atau empat membuat fase berbeda. Satu juga tidak cocok dan berada di luar batas penundaan yang diminta.
 
-## 66. Sulit
+## 66. Sulit — ID 54172
 
 Pada model, ketukan 1–4 masing-masing berlangsung 2 detik, ketukan 5–8 masing-masing 1 detik. Dua tepuk A terjadi pada AWAL ketukan 3 dan 6; dua tepuk B pada AWAL ketukan 4 dan 8. Perbandingan selang waktu antara dua tepuk masing-masing anak ialah ....
 
-A. A 6 detik dan B 8 detik
-B. A 5 detik dan B 4 detik
-C. A 3 detik dan B 4 detik
-D. sama-sama 5 detik, walau banyak ketukan yang dilalui berbeda
+- **A.** A 6 detik dan B 8 detik
+- **B.** A 5 detik dan B 4 detik
+- **C.** A 3 detik dan B 4 detik
+- **D.** sama-sama 5 detik, walau banyak ketukan yang dilalui berbeda
 
 **Kunci: D.** A melewati ketukan 3/4/5:2+2+1=5 detik. B melewati 4/5/6/7:2+1+1+1=5 detik. Titik akhir pada awal 6 atau 8 tidak menambahkan durasi ketukan terakhir itu. Jadi selang sama walau A melewati tiga ketukan dan B empat, karena lama ketukannya berubah.
 
-## 67. Sulit
+## 67. Sulit — ID 54174
 
-Pada animasi satu garis, A mulai di 0 dan B di 5. Setiap ketukan A bergerak satu petak ke kanan, B satu ke kiri, secara bersamaan sepanjang garis lurus. Mereka tidak boleh berpapasan atau melewati satu sama lain. Setelah dua ketukan, guru perlu menghentikan gerak sebelum ketukan berikut karena ....
 
-A. langkah ketiga akan membuat jalur mereka saling berpapasan walau titik akhirnya berbeda
-B. dua langkah pertama pasti sudah melewati satu sama lain
-C. setelah ketukan kedua mereka sudah berada pada petak yang sama
-D. langkah ketiga membuat keduanya diam di tempat
 
-**Kunci: A.** Setelah dua ketukan A 2/B 3, masih berbeda dan belum berpapasan. Berikutnya A menuju 3 dan B menuju 2, jadi keduanya melewati bagian garis yang sama dari arah berlawanan. Memeriksa titik akhir saja melewatkan pertemuan di tengah lintasan. Ini aturan animasi, bukan anjuran mencoba gerak berpapasan dekat.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-067.png)
 
-## 68. Sulit
+
+Guru meninjau empat rencana gerak berirama. Targetnya kedua anak mulai pada ketukan yang sama, setiap anak mempunyai ruang yang cukup, dan akhir gerak terkendali. Kartu mana memenuhi ketiga sasaran pada rencana yang sama?
+
+- **A.** R saja.
+- **B.** P saja.
+- **C.** Q saja.
+- **D.** S saja.
+
+**Kunci: A.** R mencatat awal bersama, ruang masing-masing, dan akhir terkendali. P belum cocok pada ruang, Q pada awal, S pada akhir. Rencana masih perlu dicoba aman dengan guru.
+
+## 68. Sulit — ID 54176
 
 A menepuk pada hitungan 2 dan 6; B pada 3 dan 6. Seluruh pola B boleh digeser seragam lebih awal atau lambat, tetapi sela kedua tepuknya tidak boleh diubah. Apakah kedua tepuk B dapat tepat bersama kedua tepuk A?
 
-A. tidak; sela A 4 ketukan dan sela B 3 ketukan tetap berbeda setelah digeser
-B. bisa dengan menggeser seluruh pola B satu ketukan lebih lambat
-C. bisa dengan menggeser seluruh pola B tiga ketukan lebih awal
-D. bisa dengan menggeser seluruh pola B satu ketukan lebih awal
+- **A.** tidak; sela A 4 ketukan dan sela B 3 ketukan tetap berbeda setelah digeser
+- **B.** bisa dengan menggeser seluruh pola B satu ketukan lebih lambat
+- **C.** bisa dengan menggeser seluruh pola B tiga ketukan lebih awal
+- **D.** bisa dengan menggeser seluruh pola B satu ketukan lebih awal
 
 **Kunci: A.** Menggeser seragam mempertahankan sela B 6−3=3. Sela A 6−2=4, jadi dua pasang waktu tidak dapat sekaligus sama. Memajukan B satu menjadi 2/5 hanya membetulkan tepuk awal; tepuk kedua justru tidak cocok. Perlu mengubah bentuk sela, bukan hanya posisi awal, jika tujuan diubah menjadi menyelaraskan keduanya.
 
-## 69. Sulit
+## 69. Sulit — ID 54178
 
-Pada rangkaian 4 ketukan, tepat dua ketukan berisi tepuk dan dua berisi diam. Tidak boleh ada dua tepuk berdampingan. Berapa pola berbeda yang dapat disusun?
+Ayu dan Rani menyusun empat ketukan dengan tepat dua tepuk dan dua diam. Tepuk tidak boleh berdampingan. Mereka ingin salah satu tepuk berada pada ketukan4. Di ketukan mana tepuk lainnya dapat ditempatkan?
 
-A. 6 pola
-B. 3 pola
-C. 2 pola
-D. 4 pola
+- **A.** 1 atau 3
+- **B.** 1 atau 2
+- **C.** 2 atau 3
+- **D.** hanya 3
 
-**Kunci: B.** Dua posisi tepuk yang tidak bertetangga ialah 1/3,1/4,2/4. Masing-masing menentukan dua posisi diam sisanya, jadi tiga pola. Pasangan 1/2,2/3,3/4 melanggar batas berdampingan. Urutan tepuk pertama/kedua tidak dihitung ulang sebagai pola baru.
+**Kunci: B.** Jika ketukan4 tepuk, ketukan3 harus diam. Tepuk yang lain dapat berada pada1 atau2. Kedua pilihan memberikan dua tepuk tanpa bersebelahan.
 
-## 70. Sulit
+## 70. Sulit — ID 54180
 
 Pada dua percobaan, pasangan mengubah gerak langkah lebar menjadi langkah kecil DAN memperlambat ketukan. Hasil kedua lebih tepat waktu. Untuk menilai pengaruh ukuran langkah tanpa mencampurkannya dengan tempo, pasangan perlu membandingkan ....
 
-A. langkah kecil lambat dengan langkah lebar cepat sekali lagi
-B. langkah lebar pada dua lantai berbeda dengan tempo berbeda
-C. langkah lebar dan kecil pada tempo yang sama serta kondisi lain sebanding
-D. langkah kecil pada dua tempo tanpa pernah memakai langkah lebar
+- **A.** langkah kecil lambat dengan langkah lebar cepat sekali lagi
+- **B.** langkah lebar pada dua lantai berbeda dengan tempo berbeda
+- **C.** langkah lebar dan kecil pada tempo yang sama serta kondisi lain sebanding
+- **D.** langkah kecil pada dua tempo tanpa pernah memakai langkah lebar
 
 **Kunci: C.** Pertanyaannya ukuran langkah, maka dua ukuran perlu dicoba pada acuan tempo yang sama. Mengubah ukuran dan tempo bersamaan mengulang campuran awal. Hanya mengubah tempo pada satu ukuran menjawab pertanyaan lain. Penyesuaian latihan nyata tetap dibimbing guru.
 
-## 71. Sulit
+## 71. Sulit — ID 54182
 
 A melakukan gerak pada ketukan 1–3 lalu diam 4–6. B diam 1–2 lalu bergerak 3–5 dan diam 6. Masing-masing kotak sama panjang. Banyak ketukan yang keduanya bergerak dan yang keduanya diam ialah ....
 
-A. 1 bergerak bersama, 2 diam bersama
-B. 1 ketukan bergerak bersama, 1 ketukan diam bersama
-C. 3 bergerak bersama, 3 diam bersama
-D. 2 bergerak bersama, 1 diam bersama
+- **A.** 1 bergerak bersama, 2 diam bersama
+- **B.** 1 ketukan bergerak bersama, 1 ketukan diam bersama
+- **C.** 3 bergerak bersama, 3 diam bersama
+- **D.** 2 bergerak bersama, 1 diam bersama
 
 **Kunci: B.** Gerak A pada 1/2/3, B 3/4/5: hanya 3 bertemu. Diam A 4/5/6, B 1/2/6: hanya 6 bertemu. Banyak gerak masing-masing tiga tidak berarti seluruh tiga dilakukan bersamaan. Periksa irisan untuk gerak dan diam secara terpisah.
 
-## 72. Sulit
+## 72. Sulit — ID 54184
 
-Sebuah rangkaian diulang tanpa jeda. Dalam 12 ketukan terdapat 4 tepuk dan 8 langkah. Satu ulangan harus mempunyai jumlah tepuk serta langkah yang sama dengan setiap ulangan lain dan memuat keduanya. Banyak ulangan terbanyak yang mungkin ialah ....
+Dalam 12 ketukan, pengamat mencatat empat tepuk dan delapan langkah. Setiap ulangan pendek yang sama persis memuat sekurang-kurangnya satu tepuk dan satu langkah. Guru ingin memakai sebanyak mungkin ulangan utuh. Bentuk manakah mungkin?
 
-A. 4 ulangan, masing-masing 1 tepuk dan 2 langkah
-B. 8 ulangan, masing-masing 1 tepuk dan 1 langkah
-C. 6 ulangan, masing-masing 1 tepuk dan 1 langkah
-D. 3 ulangan, masing-masing 1 tepuk dan 3 langkah
+- **A.** Empat ulangan, tiap ulangan satu tepuk dan dua langkah.
+- **B.** Empat ulangan, tiap ulangan dua tepuk dan satu langkah.
+- **C.** Enam ulangan, tiap ulangan satu tepuk dan satu langkah.
+- **D.** Tiga ulangan, tiap ulangan satu tepuk dan tiga langkah.
 
-**Kunci: A.** Setiap ulangan membutuhkan sedikitnya satu tepuk, padahal hanya ada empat, jadi paling banyak empat. Empat dapat dibuat dengan satu tepuk dan dua langkah per ulangan:total 4 tepuk/8 langkah/12 ketukan. Tiga ulangan pada opsi tidak menghasilkan hitungan awal karena hanya tiga tepuk. Panjang pola bukan satu-satunya batas; isi tiap pola juga harus sesuai.
+**Kunci: A.** Setiap ulangan membutuhkan paling sedikit satu tepuk, sehingga maksimal empat ulangan. Empat kali pola satu tepuk dan dua langkah menghasilkan tepat empat tepuk serta delapan langkah.
 
-## 73. Sulit
+## 73. Sulit — ID 54186
 
 Pada latihan model, setiap gerak kanan harus diikuti tepat satu diam sebelum gerak berikutnya. Setiap gerak kiri boleh langsung disusul gerak lain. Tiga gerak yang wajib dipakai adalah kanan, kanan, kiri; tidak perlu diam sesudah gerak terakhir. Jumlah ketukan paling sedikit untuk tiga gerak itu beserta diam wajib ialah ....
 
-A. 5, karena dua kanan selalu diikuti diam termasuk sesudah akhir
-B. 3, karena diam tidak pernah termasuk ketukan
-C. 6, karena setiap gerak harus mendapat satu diam
-D. 4, jika salah satu kanan ditempatkan terakhir
+- **A.** 5, karena dua kanan selalu diikuti diam termasuk sesudah akhir
+- **B.** 3, karena diam tidak pernah termasuk ketukan
+- **C.** 6, karena setiap gerak harus mendapat satu diam
+- **D.** 4, jika salah satu kanan ditempatkan terakhir
 
 **Kunci: D.** Jika kanan terakhir, hanya kanan yang lebih awal perlu diikuti diam sebelum gerak selanjutnya. Contoh kanan–diam–kiri–kanan memakai empat. Tiga tidak cukup karena paling sedikit satu kanan berada sebelum gerak lain dan membutuhkan diam. Diam sesudah gerak akhir tidak diwajibkan.
 
-## 74. Sulit
+## 74. Sulit — ID 54188
 
-A dan B menghadap depan yang sama. A mulai pada petak 1 dan B pada 4. Dalam satu bagian, A bergeser kanan 2 petak, B kiri 1 petak, sehingga keduanya akan menuju petak 3. Bagian berikut hanya boleh dimulai bila akhir bagian sebelumnya berbeda petak. Perubahan rencana yang memenuhi syarat dengan mengubah tepat satu tujuan ialah ....
 
-A. A tetap menuju 3, B menuju 4
-B. A tetap menuju 3, B tetap menuju 3
-C. A menuju 2 dan B menuju 4
-D. A menuju 4 dan B menuju 2
 
-**Kunci: A.** Akhir awal sama-sama 3, tidak boleh dipakai. Menjaga A 3 dan mengubah tujuan B menjadi 4 membuat akhir berbeda dengan satu perubahan. Dua usul lain memang dapat memberi akhir berbeda tetapi mengubah tujuan A dan B sekaligus, bukan tepat satu. Jalur nyata tetap diatur guru agar tidak bertabrakan.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-074.png)
 
-## 75. Sulit
+
+Pola awal meminta A dan B menjalankan gerak yang sama pada saat yang sama, tetapi ruang B kurang. Guru ingin kedua anak tetap bergerak pada ketukan 1–4 yang sama dan menjaga ruang masing-masing. Rencana mana paling sesuai?
+
+- **A.** Q; B memakai gerak kecil pada ketukan yang sama, A mempertahankan geraknya.
+- **B.** P; B menunda awal gerak tanpa mengubah luasnya.
+- **C.** R; keduanya memperbesar gerak dengan ruang sama.
+- **D.** S; B hanya diam sepanjang empat ketukan.
+
+**Kunci: A.** Q menyesuaikan luas gerak B sambil menjaga waktu dan partisipasi kedua anak; pelaksanaan tetap perlu arahan guru. P mengubah waktu, R tidak memperbaiki ruang, S menghilangkan tugas gerak B.
+
+## 75. Sulit — ID 54190
 
 Pola A pada enam ketukan ialah tepuk–langkah–diam–tepuk–langkah–diam. Pola B dimulai dari bagian kedua pola A lalu mengulang bentuk yang sama. Kedua anak boleh memilih posisi mulai berbeda, tetapi bukan tempo berbeda. Pola B yang sesuai ialah ....
 
-A. diam–tepuk–langkah–diam–tepuk–langkah
-B. langkah–tepuk–diam–langkah–tepuk–diam
-C. tepuk–langkah–diam–tepuk–langkah–diam
-D. langkah–diam–tepuk–langkah–diam–tepuk
+- **A.** diam–tepuk–langkah–diam–tepuk–langkah
+- **B.** langkah–tepuk–diam–langkah–tepuk–diam
+- **C.** tepuk–langkah–diam–tepuk–langkah–diam
+- **D.** langkah–diam–tepuk–langkah–diam–tepuk
 
 **Kunci: D.** Mulai dari bagian kedua berarti langkah, dilanjutkan diam, lalu kembali tepuk. Pola tiga tindakan tetap dalam urutan melingkar langkah–diam–tepuk. Mulai dari diam atau mengulang awal A tidak memenuhi posisi mulai yang diminta, walau masih memakai tindakan yang sama.
 
-## 76. Sulit
+## 76. Sulit — ID 54192
 
 Rani berlatih 4 bagian dengan durasi sama. Dua bagian harus dipimpin Rani, dua oleh Seno. Tidak boleh pemimpin yang sama pada dua bagian bertetangga. Seno sudah dipastikan memimpin bagian terakhir. Pemimpin bagian pertama dan ketiga ialah ....
 
-A. Rani lalu Seno
-B. keduanya Rani
-C. keduanya Seno
-D. Seno lalu Rani
+- **A.** Rani lalu Seno
+- **B.** keduanya Rani
+- **C.** keduanya Seno
+- **D.** Seno lalu Rani
 
 **Kunci: B.** Agar tak ada pemimpin sama bertetangga dengan terakhir Seno, bagian ketiga Rani. Bagian kedua harus Seno dan pertama Rani. Pola Rani–Seno–Rani–Seno memenuhi dua bagian tiap orang. Dua informasi jumlah dan larangan bertetangga tidak boleh diganti sekadar bebas bergantian kapan saja.
 
-## 77. Sulit
+## 77. Sulit — ID 54194
 
 Seorang pencatat menulis tiga bagian berurutan: tepuk 2 ketukan, langkah 3 ketukan, diam 1 ketukan. Ia menulis awal bagian diam pada hitungan 5, dengan hitungan pertama rangkaian adalah 1. Pembetulan yang tepat ialah ....
 
-A. diam mulai hitungan 5 karena 2+3=5
-B. diam mulai hitungan 7 karena jumlah bagian tiga
-C. diam mulai hitungan 6; lima ketukan sebelumnya untuk tepuk dan langkah
-D. diam mulai hitungan 3 karena merupakan bagian ketiga
+- **A.** diam mulai hitungan 5 karena 2+3=5
+- **B.** diam mulai hitungan 7 karena jumlah bagian tiga
+- **C.** diam mulai hitungan 6; lima ketukan sebelumnya untuk tepuk dan langkah
+- **D.** diam mulai hitungan 3 karena merupakan bagian ketiga
 
 **Kunci: C.** Tepuk menempati 1–2, langkah 3–5, diam 6. Angka 2+3=5 menyatakan banyak ketukan yang sudah terpakai sebelum diam, bukan nomor awal diam. Membedakan jumlah yang berlalu dan nomor bagian berikut mencegah pergeseran satu hitungan.
 
-## 78. Sulit
+## 78. Sulit — ID 54196
 
 Kartu P berisi tepuk–diam–tepuk. Kartu Q berisi diam–tepuk–diam–diam–tepuk. Tiap tindakan satu ketukan. Keduanya harus disambung tepat sekali tanpa tumpang tindih. Tidak boleh ada dua tepuk berdampingan, termasuk pada sambungan kartu. Urutan yang sah dan seluruh tepuk ialah ....
 
-A. tidak ada urutan sah karena masing-masing memuat 2 tepuk
-B. kedua urutan sah, dengan 4 tepuk
-C. P lalu Q, dengan 4 tepuk
-D. Q lalu P, dengan 4 tepuk
+- **A.** tidak ada urutan sah karena masing-masing memuat 2 tepuk
+- **B.** kedua urutan sah, dengan 4 tepuk
+- **C.** P lalu Q, dengan 4 tepuk
+- **D.** Q lalu P, dengan 4 tepuk
 
 **Kunci: C.** Di dalam tiap kartu tidak ada dua tepuk bersebelahan. Sambungan P→Q mempertemukan akhir tepuk dengan awal diam sehingga sah. Q→P mempertemukan akhir tepuk dan awal tepuk, melanggar batas. Total tepuk 2+2=4 dan lama 3+5=8 ketukan, tetapi kesamaan total tidak menjamin kedua urutan sama-sama sah.
 
-## 79. Sulit
+## 79. Sulit — ID 54198
 
 Video memperlihatkan dua anak menepuk bersama pada awal dan akhir, tetapi bagian tengah tertutup papan. Pengamat ingin menilai apakah seluruh ketukan di antaranya juga selaras. Pernyataan yang paling kuat ialah ....
 
-A. dua titik bersama cukup membuktikan setiap ketukan tengah selaras
-B. rekaman tanpa acuan waktu apa pun sudah dapat membuktikan selaras pada semua ketukan
-C. bagian tengah pasti tidak selaras karena tertutup
-D. awal dan akhir sesuai belum membuktikan seluruh bagian tengah; perlu rekaman bagian itu dengan acuan ketukan
+- **A.** dua titik bersama cukup membuktikan setiap ketukan tengah selaras
+- **B.** rekaman tanpa acuan waktu apa pun sudah dapat membuktikan selaras pada semua ketukan
+- **C.** bagian tengah pasti tidak selaras karena tertutup
+- **D.** awal dan akhir sesuai belum membuktikan seluruh bagian tengah; perlu rekaman bagian itu dengan acuan ketukan
 
 **Kunci: D.** Dua titik tidak memperlihatkan semua kejadian di antaranya. Kedua anak bisa berbeda di tengah lalu bertemu lagi pada akhir. Pemeriksaan memerlukan bukti bagian tengah dan acuan waktunya; tidak langsung menyatakan berhasil ataupun gagal ketika tak terlihat.
 
-## 80. Sulit
+## 80. Sulit — ID 54200
 
-Dalam model, mula-mula jarak dua penanda 6 petak. Pada setiap ketukan, penanda A maju 1 petak menuju B, sedangkan B tetap. Sesudah dua ketukan, keduanya harus menjaga jarak paling sedikit 3 petak. Banyak ketukan maju tambahan A yang masih boleh dilakukan ialah ....
+Pada rekaman P, kedua anak mulai bersamaan dan menjalankan pola guru sesuai setiap ketukan. Pada Q, anak kedua mulai satu ketukan terlambat, tetapi menghilangkan satu bagian diam sehingga akhir mereka bersamaan. Tugas guru meminta semua bagian pola, termasuk diam, dijalankan pada waktunya. Apa perbandingan yang tepat?
 
-A. 3
-B. 2
-C. 1
-D. 0
+- **A.** P dan Q sama-sama memenuhi karena akhirnya selesai bersama.
+- **B.** Q lebih tepat karena tidak memakai waktu diam.
+- **C.** P memenuhi urutan dan awal bersama; Q mencapai akhir bersama dengan mengubah pola.
+- **D.** P dan Q pasti mempunyai jumlah ketukan per bagian yang berbeda.
 
-**Kunci: C.** Dua ketukan mengurangi jarak 6 menjadi 4. A masih boleh maju satu lagi agar jarak 3. Dua tambahan membuat jarak 2 dan melanggar batas. Penanda hanya model ruang; ukuran petak dan jarak bukan patokan fisik wajib untuk pasangan.
+**Kunci: C.** Q mengubah durasi serta menghapus tindakan diam yang diwajibkan. Akhir bersamaan tidak menggantikan ketepatan seluruh pola dan awal. P memenuhi kedua sasaran menurut rekaman.
 
-## 81. Sulit
+## 81. Sulit — ID 54202
 
 Pada bagian pertama A dan B berhadapan. A mengangkat kanan, B menjadi cermin dengan mengangkat tangan pada sisi ruang yang sama. Sesudah itu keduanya menghadap depan yang sama. B menjadi pemimpin dan memakai tangan yang baru diangkatnya; A mengikuti dengan nama sisi tubuh yang sama dengan B. Tangan yang diangkat A pada bagian kedua ialah ....
 
-A. kanan, sebab A selalu mempertahankan tangan pertama
-B. kanan, sebab B sebelumnya pasti mengangkat kanan juga
-C. dua tangan, sebab pergantian arah hadap menggandakan contoh
-D. kiri, sebab B sebelumnya mengangkat kiri dan kini menjadi pemimpin
+- **A.** kanan, sebab A selalu mempertahankan tangan pertama
+- **B.** kanan, sebab B sebelumnya pasti mengangkat kanan juga
+- **C.** dua tangan, sebab pergantian arah hadap menggandakan contoh
+- **D.** kiri, sebab B sebelumnya mengangkat kiri dan kini menjadi pemimpin
 
 **Kunci: D.** Pada bagian pertama cermin berhadapan membuat kanan A dipasangkan kiri B. Setelah arah hadap berubah, tangan B tetap bernama kiri. Kini B memimpin dengan tangan kiri itu dan A mencontoh nama sisi yang sama, jadi A kiri. Perlu menelusuri tangan B dari bagian pertama, lalu aturan mengikuti pada bagian kedua.
 
-## 82. Sulit
+## 82. Sulit — ID 54204
 
-Pola dua baris pada gambar harus dipertahankan. 
 
-![Ilustrasi soal](gambar/pola-ketukan.png)
 
- Pencatat keliru menulis baris A ketukan 1 sebagai D dan ketukan 3 sebagai L; baris B tetap benar. Jika hanya boleh menukar dua isi kotak A, perbaikan yang mengembalikan pola serta tepuk bersama semula ialah ....
+![Diagram pola gerak](gambar/pola-ketukan.png)
 
-A. tukar kotak 1 dan 2; lima tepuk bersama menjadi benar
-B. tukar kotak 1 dan 3; empat tepuk bersama tetap pada 2,4,6,8
-C. tidak perlu ditukar karena tepuk bersama masih empat berarti semua pola sudah benar
-D. tukar kotak 3 dan 4; empat tepuk bersama tetap sesuai seluruh pola
 
-**Kunci: B.** D/L pada A 1/A 3 tertukar, jadi tukar keduanya memulihkan langkah serta diam. T tidak berubah pada empat nomor genap, sehingga hitungan tepuk bersama sama sebelum/sesudah koreksi. Kesamaan satu ukuran hasil belum membuktikan seluruh urutan benar. Pertukaran yang melibatkan kotak T justru mengubah bagian yang sudah benar.
+Dalam catatan latihan, isi A pada ketukan1 dan 3 tertukar. Baris B dicatat benar, dan semua T pada A juga benar. Hanya satu pertukaran dua kotak A diizinkan. Pembetulan mana mengembalikan pola lengkap dan mempertahankan jumlah tepuk bersama?
 
-## 83. Sulit
+- **A.** Tukar A1 dan A2; menjadi lima tepuk bersama.
+- **B.** Tukar A1 dan A3; tetap empat tepuk bersama.
+- **C.** Tukar A3 dan A4; tetap empat tepuk bersama dan pola benar.
+- **D.** Biarkan catatan karena jumlah tepuk bersama sudah benar.
+
+**Kunci: B.** Papan meminta A1 langkah, A3 diam, tetapi catatan tertukar. Pertukaran memulihkan keduanya. T pada2,4,6,8 tidak berubah, sehingga tepuk bersama tetap empat.
+
+## 83. Sulit — ID 54206
 
 Tiga kartu gerak harus dipakai tepat sekali, satu per satu tanpa jeda tambahan: tepuk 1 ketukan, langkah 2 ketukan, diam 3 ketukan. Seluruhnya mulai pada hitungan 1. Tepuk harus mulai tepat pada hitungan 3. Banyak urutan kartu yang memenuhi ialah ....
 
-A. 2 urutan
-B. 6 urutan
-C. 1 urutan
-D. 3 urutan
+- **A.** 2 urutan
+- **B.** 6 urutan
+- **C.** 1 urutan
+- **D.** 3 urutan
 
 **Kunci: C.** Agar tepuk mulai pada 3, tepat dua ketukan harus terpakai sebelumnya. Hanya kartu langkah yang lamanya dua dapat mengisi bagian itu. Jadi langkah menempati 1–2, tepuk 3, lalu diam 4–6. Meletakkan diam dahulu membuat tepuk paling awal 4; tepuk di awal mulai 1. Durasi kartu, bukan sekadar nama urutan, menentukan posisi tepuk.
 
-## 84. Sulit
+## 84. Sulit — ID 54208
 
-Animasi memuat 8 ketukan. Beberapa ketukan lambat masing-masing 2 detik, sisanya cepat masing-masing 1 detik. Lama seluruhnya 12 detik. Pasangan menepuk sekali pada awal setiap ketukan lambat saja. Banyak tepuk masing-masing ialah ....
 
-A. 2
-B. 6
-C. 4
-D. 8
 
-**Kunci: C.** Jika semua delapan ketukan cepat, waktunya 8 detik. Setiap ketukan yang dijadikan lambat menambah 1 detik. Untuk mencapai 12 perlu empat tambahan, jadi empat ketukan lambat dan empat cepat. Masing-masing anak menepuk empat kali, bukan delapan hanya karena ada delapan ketukan.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-084.png)
 
-## 85. Sulit
+
+Pengiring model mempunyai delapan ketukan, terdiri atas ketukan lambat dua satuan waktu dan cepat satu satuan waktu. Diagram menunjukkan seluruhnya berlangsung dua belas satuan waktu. Jika kedua anak hanya menepuk pada awal tiap ketukan lambat, berapa tepuk masing-masing?
+
+- **A.** Dua tepuk.
+- **B.** Enam tepuk.
+- **C.** Empat tepuk.
+- **D.** Delapan tepuk.
+
+**Kunci: C.** Delapan ketukan cepat akan menghabiskan delapan satuan waktu. Empat satuan tambahan berarti empat ketukan dibuat dua satuan waktu. Maka empat kali tepuk pada awal ketukan lambat.
+
+## 85. Sulit — ID 54210
 
 Kartu rangkaian A berbunyi langkah–diam–tepuk–diam, B tepuk–diam–langkah–diam. Keduanya diulang dari awal setiap empat ketukan. Dua anak mulai bersama, satu memakai A, satu B. Yang benar tentang kecocokan gerak ialah ....
 
-A. semua tindakannya sama karena jumlah tiap jenis sama
-B. diamnya selalu bersama, tetapi langkah dan tepuk saling bertukar waktu
-C. tepuk selalu bersama karena masing-masing sekali per pola
-D. tidak ada satu ketukan pun dengan tindakan sama
+- **A.** semua tindakannya sama karena jumlah tiap jenis sama
+- **B.** diamnya selalu bersama, tetapi langkah dan tepuk saling bertukar waktu
+- **C.** tepuk selalu bersama karena masing-masing sekali per pola
+- **D.** tidak ada satu ketukan pun dengan tindakan sama
 
 **Kunci: B.** Kedua pola diam pada 2 dan 4, sehingga cocok pada bagian itu tiap pengulangan. Pada 1, A langkah/B tepuk; pada 3,A tepuk/B langkah. Jumlah tiap jenis memang sama, tetapi penempatannya tidak seluruhnya sama. Catatan perlu membedakan bagian cocok dari yang berbeda.
 
-## 86. Sulit
+## 86. Sulit — ID 54212
 
 Tiga calon pola empat ketukan ialah P tepuk–diam–langkah–diam, Q tepuk–langkah–diam–diam, R diam–tepuk–langkah–diam. Guru hanya dapat melihat SATU nomor ketukan dari pola yang sedang dipakai. Nomor mana membedakan ketiga calon sekaligus?
 
-A. 4
-B. 1
-C. 3
-D. 2
+- **A.** 4
+- **B.** 1
+- **C.** 3
+- **D.** 2
 
 **Kunci: D.** Pada ketukan 2, P diam,Q langkah,R tepuk: tiga hasil berbeda sehingga satu pengamatan cukup menentukan calon. Pada 1,P/Q sama-sama tepuk; pada 3,P/R sama-sama langkah; pada 4 semua diam. Jadi tidak semua nomor memberi informasi pembeda yang sama.
 
-## 87. Sulit
+## 87. Sulit — ID 54214
 
-A melakukan pola tiga ketukan langkah–tepuk–diam berulang. B melakukan pola yang sama tetapi dua ketukan lebih lambat. Dalam 12 ketukan pertama A, B belum bergerak pada dua ketukan pertama, lalu mulai polanya. Banyak ketukan ketika KEDUANYA sedang diam karena kartu D, bukan karena belum mulai, ialah ....
 
-A. 2
-B. 0
-C. 4
-D. 3
 
-**Kunci: B.** Diam terencana A pada 3/6/9/12. B mulai pada 3, jadi diam terencananya 5/8/11. Tidak ada nomor sama. Dua ketukan sebelum B mulai tidak dihitung sebagai kartu diam dan A pun belum sampai bagian diam pada 1/2. Sela awal dua membuat fase berbeda sepanjang rentang itu.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-087.png)
 
-## 88. Sulit
+
+A dan B memakai pola langkah–tepuk–diam. B memulai dua ketukan setelah A, sementara hitungan pengiring terus sama. Dari ketukan1 hingga12, kapan keduanya menjalankan D pada waktu yang sama, tidak termasuk saat B belum mulai?
+
+- **A.** Ketukan 3 dan 6.
+- **B.** Tidak pernah.
+- **C.** Ketukan 5, 8 dan 11.
+- **D.** Ketukan 3, 6, 9 dan 12.
+
+**Kunci: B.** A diam terencana pada3,6,9,12. B pada5,8,11. Tidak ada nomor yang bertemu. Awal yang tertunda bukan bagian D dalam pola B.
+
+## 88. Sulit — ID 54216
 
 Dua pasangan berlatih tugas sama. Pasangan P empat kali mencoba, dua kali tepat pada semua ketukan. Q enam kali mencoba, tiga kali tepat pada semua ketukan. Pernyataan yang didukung data ialah ....
 
-A. Q punya jumlah berhasil lebih banyak; keduanya berhasil pada separuh kesempatan yang dicatat
-B. P berhasil lebih sering secara bagian kesempatan karena dua lebih kecil dari tiga
-C. kedua pasangan mempunyai jumlah berhasil sama karena bagiannya sama
-D. Q pasti selalu lebih mampu pada setiap tugas karena berhasil tiga kali
+- **A.** Q punya jumlah berhasil lebih banyak; keduanya berhasil pada separuh kesempatan yang dicatat
+- **B.** P berhasil lebih sering secara bagian kesempatan karena dua lebih kecil dari tiga
+- **C.** kedua pasangan mempunyai jumlah berhasil sama karena bagiannya sama
+- **D.** Q pasti selalu lebih mampu pada setiap tugas karena berhasil tiga kali
 
 **Kunci: A.** P dua dari empat, Q tiga dari enam, masing-masing separuh. Namun jumlah keberhasilan Q 3 lebih banyak dari P 2. Data ini tidak menjamin hasil masa depan atau semua jenis tugas. Pisahkan banyak kejadian dan bagian kesempatan; keduanya dapat memberi perbandingan berbeda.
 
-## 89. Sulit
+## 89. Sulit — ID 54218
 
 Rangkaian tujuh ketukan hanya memakai tepuk atau diam. Ketukan pertama dan terakhir wajib diam. Tidak boleh ada dua tepuk berdampingan. Banyak tepuk paling banyak dan salah satu letaknya ialah ....
 
-A. 4 tepuk pada 2,3,5,6
-B. 3 tepuk pada 2,4,6
-C. 2 tepuk pada 2 dan 6 sebagai maksimum
-D. 5 tepuk pada 2,3,4,5,6
+- **A.** 4 tepuk pada 2,3,5,6
+- **B.** 3 tepuk pada 2,4,6
+- **C.** 2 tepuk pada 2 dan 6 sebagai maksimum
+- **D.** 5 tepuk pada 2,3,4,5,6
 
 **Kunci: B.** Sesudah kedua ujung diisi diam, lima tempat 2–6 tersisa. Tiga tepuk dapat dipisah dengan dua diam, yaitu 2/4/6. Empat tepuk memerlukan sedikitnya tiga pemisah di antara mereka, sehingga membutuhkan tujuh tempat dalam bagian tengah yang hanya lima. Dua tepuk mungkin tetapi bukan maksimum.
 
-## 90. Sulit
+## 90. Sulit — ID 54220
 
-Satu bagian gerak terdiri dari satu langkah kanan, satu kiri, satu diam, masing-masing satu ketukan. Dalam suatu urutan, diam tidak boleh pertama dan kanan harus sebelum kiri. Banyak urutan yang memenuhi ialah ....
+Tiga bagian gerak memakai peran berbeda: Rani memimpin kanan, Seno memimpin kiri, kemudian salah satu memimpin pada bagian diam terencana. Guru meminta gerak kanan muncul sebelum kiri, diam bukan bagian pertama. Dalam kartu jenis gerak, berapa urutan yang memenuhi?
 
-A. 3
-B. 2
-C. 1
-D. 4
+- **A.** Satu: kanan–kiri–diam saja.
+- **B.** Dua: kanan–kiri–diam atau kanan–diam–kiri.
+- **C.** Tiga: semua susunan yang diawali kanan atau diam.
+- **D.** Empat: semua susunan tanpa diam terakhir.
 
-**Kunci: B.** Kanan–kiri–diam dan kanan–diam–kiri memenuhi. Diam–kanan–kiri melanggar diam tidak pertama; tiga urutan lain meletakkan kiri sebelum kanan. Maka dua urutan, bukan seluruh enam susunan tiga kartu.
+**Kunci: B.** Kanan mesti mendahului kiri, dan diam tidak boleh membentuk awal. Diam dapat setelah gerak kiri atau di antara kanan dan kiri. Penentuan pemimpin diam dibahas terpisah.
 
-## 91. Sulit
+## 91. Sulit — ID 54222
 
 Pada simulasi delapan ketukan, A bergerak pada 1,2,5,6; B bergerak pada 3,4,5,6. Ketukan lain masing-masing diisi diam. Regu ingin pada setiap ketukan ada TEPAT satu yang bergerak. Rencana dengan jumlah perubahan paling sedikit ialah ....
 
-A. ubah A pada 1 dan 2 menjadi diam saja
-B. empat perubahan: ubah A 5/6 menjadi diam dan A 7/8 menjadi gerak
-C. ubah A pada 5 dan 6 menjadi diam saja
-D. ubah B pada 7 dan 8 menjadi gerak saja
+- **A.** ubah A pada 1 dan 2 menjadi diam saja
+- **B.** empat perubahan: ubah A 5/6 menjadi diam dan A 7/8 menjadi gerak
+- **C.** ubah A pada 5 dan 6 menjadi diam saja
+- **D.** ubah B pada 7 dan 8 menjadi gerak saja
 
 **Kunci: B.** Ketukan 1–4 sudah tepat satu bergerak. Pada 5/6 keduanya bergerak, jadi perlu satu perubahan tiap ketukan itu. Pada 7/8 keduanya diam, jadi perlu satu perubahan tiap ketukan itu juga. Empat nomor berbeda masing-masing perlu diperbaiki; empat perubahan cukup, misalnya hapus gerak A 5/6 dan tambah gerak A 7/8. Dua perubahan tidak dapat memperbaiki keempat nomor.
 
-## 92. Sulit
+## 92. Sulit — ID 54224
 
-Rangkaian panjang 4 ketukan harus diulang dan disusul penutup 2 ketukan. Seluruh kegiatan paling lama 15 ketukan; pengulangan tidak boleh dipotong. Banyak ulangan utuh terbanyak dan sisa ketukan yang tidak dipakai ialah ....
 
-A. 3 ulangan, sisa 1
-B. 3 ulangan, sisa 3
-C. 2 ulangan, sisa 5
-D. 4 ulangan, sisa 1
 
-**Kunci: A.** Sesudah menyediakan penutup 2, tersisa 13 untuk ulangan. Tiga ulangan memakai 12, total 14 dan sisa 1. Empat memakai 16 sebelum penutup, sudah melewati batas. Dua ulangan mungkin tetapi bukan jumlah terbanyak; bagian sisa tidak dipaksa menjadi ulangan yang terpotong.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-092.png)
 
-## 93. Sulit
+
+Guru memakai hitungan model 1–15. Setiap putaran pola pasangan terdiri atas empat ketukan, dan dua ketukan terakhir dalam rangkaian harus menjadi penutup. Putaran tidak boleh dipotong. Bila sebanyak mungkin putaran utuh dimulai pada ketukan 1 dan tanpa jeda antarputaran, kapan penutup dimulai dan berapa ketukan yang tersisa sesudahnya?
+
+- **A.** Ketukan 13; tersisa satu.
+- **B.** Ketukan 12; tersisa dua.
+- **C.** Ketukan 14; tidak tersisa ketukan.
+- **D.** Ketukan 9; tersisa lima sebagai pilihan dengan putaran terbanyak.
+
+**Kunci: A.** Tiga putaran utuh paling banyak menempati 1–12, karena putaran keempat akan memerlukan 16 ketukan saja sebelum penutup. Maka penutup pada13–14 dan tersisa15.
+
+## 93. Sulit — ID 54226
 
 Ketukan 1 sampai 8 ditulis berurutan. Pasangan harus menaruh dua diam yang tidak bertetangga, keduanya setelah ketukan 4. Ketukan 8 wajib gerak untuk penutup. Banyak pilihan letak dua diam ialah ....
 
-A. 1 pilihan:5 dan 7
-B. 4 pilihan termasuk ketukan 8
-C. 2 pilihan:5/6 atau 6/7
-D. 3 pilihan:5/6,5/7,6/7
+- **A.** 1 pilihan:5 dan 7
+- **B.** 4 pilihan termasuk ketukan 8
+- **C.** 2 pilihan:5/6 atau 6/7
+- **D.** 3 pilihan:5/6,5/7,6/7
 
 **Kunci: A.** Setelah 4 tersedia 5/6/7/8, tetapi 8 wajib gerak. Dari 5/6/7, hanya 5 dan 7 tidak bertetangga.5/6 dan 6/7 berdampingan, sehingga hanya satu pilihan memenuhi dua syarat. Memakai 8 mengabaikan penutup yang sudah ditentukan.
 
-## 94. Sulit
+## 94. Sulit — ID 54228
 
-A menghadap utara pada papan, B menghadap selatan. Keduanya mendapat dua perintah “maju 1, geser kanan 1”, kanan menurut tubuh masing-masing. A mulai di(1,1), B di(3,3); angka pertama posisi ke timur, kedua ke utara. Akhir mereka ialah ....
 
-A. A(2,2), B(4,2), sehingga selalu berbeda
-B. A(2,0), B(2,4), sehingga menjauh
-C. A(0,2), B(4,2), karena kanan selalu arah barat
-D. A(2,2), B(2,2), sehingga rencana perlu diubah agar tidak satu petak
 
-**Kunci: D.** A maju utara ke(1,2), kanan tubuhnya ke timur menjadi(2,2). B maju selatan ke(3,2), kanan tubuhnya ke barat menjadi(2,2). Perintah sama menurut tubuh dapat menuju titik yang sama jika arah hadap berlawanan. Koordinat hanya model; guru menata ruang nyata sebelum praktik.
+![Diagram pola gerak](gambar/revisi-pjok2-irama-094.png)
 
-## 95. Sulit
 
-Pasangan memilih dua kartu gerak dari P 1 ketukan, Q 2 ketukan, R 3 ketukan, S 4 ketukan. Kartu berbeda, urutan boleh mana saja. Total harus 5 ketukan dan R tidak boleh pertama. Banyak urutan sah ialah ....
+Dua anak sudah sepakat melakukan gerak cermin ketika berhadapan. A mengangkat tangan kanannya dan B tangan kirinya. Pengamat P berdiri di belakang A; Q berdiri di belakang B. Keduanya melihat tangan yang terangkat pada sisi ruang yang sama, tetapi menyebut sisi pandang berbeda. Jika P menyebut kanan pandangannya, apa catatan Q dan bagaimana nama tangan kedua anak?
 
-A. 5 urutan
-B. 3 urutan
-C. 4 urutan
-D. 2 urutan
+- **A.** Q menyebut kanan pandangannya; A dan B keduanya kanan tubuh.
+- **B.** Q menyebut kiri pandangannya; A berubah menjadi kiri tubuh, B kanan tubuh.
+- **C.** Q menyebut kanan pandangannya; nama tangan kedua anak tidak dapat ditentukan.
+- **D.** Q menyebut kiri pandangannya; A tetap kanan tubuh, B tetap kiri tubuh.
 
-**Kunci: B.** Pasangan durasi yang berjumlah lima ialah P/S dan Q/R. P–S atau S–P dua urutan. Untuk Q/R, Q–R sah tetapi R–Q melanggar larangan R pertama. Jadi total tiga. Dua kartu tidak boleh dihitung ulang hanya dengan mengganti nama, tetapi urutannya memang dibedakan pada tugas ini.
+**Kunci: D.** P menghadap arah yang sama dengan A, Q arah yang sama dengan B dan berlawanan P. Sisi pandang berubah, tetapi nama tangan tetap berdasarkan tubuh masing-masing: kanan A, kiri B.
 
-## 96. Sulit
+## 95. Sulit — ID 54230
+
+Empat kartu: P satu ketukan tepuk, Q dua ketukan langkah, R tiga ketukan diam, S empat ketukan langkah. Dua kartu berbeda dipilih dengan total lima ketukan. Kartu diam R, jika dipilih, harus menjadi bagian akhir. Di antara pilihan berdurasi lima itu, berapa urutan yang mungkin?
+
+- **A.** Dua: P–S dan Q–R saja.
+- **B.** Tiga: P–S, S–P, dan Q–R.
+- **C.** Empat: P–S, S–P, Q–R, R–Q.
+- **D.** Lima: termasuk P–R.
+
+**Kunci: B.** Pasangan durasi satu dan empat atau dua dan tiga memenuhi lima ketukan. P/S boleh dua urutan; Q/R hanya Q–R karena R harus akhir. Jadi tiga.
+
+## 96. Sulit — ID 54232
 
 Pada rekaman 6 ketukan, A salah waktu pada 2 dan 5, B pada 3 dan 5. Pengamat akan memilih tepat dua potongan, setiap potongan berisi dua nomor ketukan bertetangga. Kedua potongan harus mencakup seluruh nomor yang memuat kesalahan. Urutan memilih potongan diabaikan. Banyak pasangan potongan yang dapat dipilih ialah ....
 
-A. 3 pasangan
-B. 4 pasangan
-C. 2 pasangan
-D. 1 pasangan
+- **A.** 3 pasangan
+- **B.** 4 pasangan
+- **C.** 2 pasangan
+- **D.** 1 pasangan
 
 **Kunci: C.** Semua nomor yang perlu dilihat adalah 2/3/5. Satu potongan yang meliputi 2 dan 3 sekaligus harus 2–3. Potongan lain yang memuat 5 dapat 4–5 atau 5–6. Jadi ada dua pasangan. Bila dua potongan awal dipisah menjadi 1–2 dan 3–4, nomor 5 justru belum tercakup; semua kesalahan harus termuat.
 
-## 97. Sulit
+## 97. Sulit — ID 54234
 
 Pola mempunyai 6 tindakan. Tepat dua langkah, dua tepuk, dua diam, tetapi urutannya belum diketahui. Tiga tindakan pertama semuanya berbeda. Tiga terakhir juga semuanya berbeda dan merupakan urutan terbalik tiga awal. Jika tindakan kedua tepuk dan terakhir langkah, tindakan keempat ialah ....
 
-A. tidak dapat ditentukan karena semua pola berbeda
-B. diam
-C. langkah
-D. tepuk
+- **A.** tidak dapat ditentukan karena semua pola berbeda
+- **B.** diam
+- **C.** langkah
+- **D.** tepuk
 
 **Kunci: B.** Akhir adalah kebalikan awal. Terakhir langkah berarti pertama langkah; kedua tepuk sudah diberi, maka ketiga harus diam karena tiga awal semua berbeda. Tiga akhir terbalik menjadi diam–tepuk–langkah, jadi keempat diam. Jumlah dua tiap jenis juga terpenuhi.
 
-## 98. Sulit
+## 98. Sulit — ID 54236
 
-Tiga bagian masing-masing boleh berupa diam 1 ketukan atau langkah 2 ketukan. Seluruh rangkaian harus tepat 4 ketukan. Gerak langkah tidak boleh pada bagian terakhir. Banyak urutan tiga bagian yang mungkin ialah ....
+Tiga kartu berurutan masing-masing dapat berisi D (diam satu ketukan) atau L (langkah di tempat dua ketukan). Total empat ketukan, dan bagian terakhir harus D agar kedua anak mengakhiri dengan diam. Guru ingin menentukan kemungkinan titik awal gerak L. Apa yang masih mungkin?
 
-A. 1 urutan
-B. 2 urutan
-C. 3 urutan
-D. 4 urutan
+- **A.** Ketukan 1 atau 3.
+- **B.** Ketukan 1 atau 2.
+- **C.** Ketukan 2 atau 3.
+- **D.** Hanya ketukan 3.
 
-**Kunci: B.** Tiga bagian minimal 1+1+1=3. Agar total 4, tepat satu bagian berupa langkah 2 dan dua diam 1. Langkah boleh di bagian pertama atau kedua, tetapi tidak terakhir. Jadi langkah–diam–diam atau diam–langkah–diam: dua urutan. Menambah langkah kedua membuat total 5.
+**Kunci: B.** Tiga bagian minimal tiga ketukan. Tambahan satu berarti tepat satu L berdurasi dua, dengan dua D. L–D–D memulai L pada1; D–L–D memulai L pada2; D–D–L dilarang karena akhir L.
 
-## 99. Sulit
+## 99. Sulit — ID 54238
 
-Pada satu baris, A di 0 dan B di 4, menghadap arah kanan papan. Keduanya akan bergerak dengan aturan: A maju 2 petak per bagian, B maju 1 petak per bagian. Gerak selalu ke kanan dan setiap bagian selesai bersama. Jarak sesudah dua bagian dan sesudah satu bagian tambahan ialah ....
+Pada dua percobaan, P melakukan langkah kecil dan ketukan tetap. Q mulai dengan langkah lebar, lalu memperkecil gerak ketika ruang terasa kurang; ketukannya juga berubah. Kedua percobaan terlihat berakhir pada waktu sama. Guru ingin mengetahui apakah Q tetap mengikuti ketukan setelah gerak diperkecil. Bukti mana paling tepat?
 
-A. 2 petak lalu 1 petak
-B. 6 petak lalu 7 petak
-C. 2 petak lalu 0 petak
-D. 4 petak lalu 4 petak
+- **A.** Waktu langkah Q sebelum dan sesudah perubahan dibandingkan dengan ketukan yang terdengar pada masing-masing bagian.
+- **B.** Ukuran langkah Q pada awal dan akhir tanpa melihat ketukan.
+- **C.** Hanya akhir kedua percobaan karena akhir sama menjamin seluruh waktu sama.
+- **D.** Jumlah total langkah Q tanpa mencatat letaknya pada ketukan.
 
-**Kunci: A.** Dua bagian membawa A ke 4 dan B ke 6, jarak 2. Bagian ketiga A ke 6 dan B ke 7, jarak 1. A mendekat karena tiap bagian menambah satu petak lebih banyak dari B. Jangan menganggap sama arah selalu menjaga jarak; jarak tetap hanya jika perpindahannya sama.
+**Kunci: A.** Perubahan ukuran dan tempo dapat terjadi bersama. Untuk menilai ketepatan waktu, tindakan Q perlu dibandingkan dengan pengiring pada bagian yang bersesuaian, bukan hanya keseluruhan durasi atau ukuran langkah.
 
-## 100. Sulit
+## 100. Sulit — ID 54240
 
-Empat kartu berisi K = kanan, L = kiri, T = tepuk, D = diam. K dan L masing-masing satu langkah pada model satu garis. Semua kartu digunakan sekali. Penanda mulai di petak tengah tiga petak, tidak boleh keluar, dan tepuk harus langsung diikuti diam. Banyak urutan sah ialah ....
+Empat kartu berbeda harus digunakan sekali: K gerak tangan kanan, L gerak tangan kiri, T tepuk, D diam. Tepuk harus segera diikuti diam. Guru juga meminta K muncul sebelum L, tetapi keduanya tidak harus berdekatan. Berapa urutan kartu yang memenuhi kedua aturan?
 
-A. 8 urutan
-B. 12 urutan
-C. 4 urutan
-D. 6 urutan
+- **A.** Dua urutan.
+- **B.** Enam urutan.
+- **C.** Empat urutan.
+- **D.** Tiga urutan.
 
-**Kunci: D.** Gabungkan T–D sebagai satu blok tetap. Tiga unsur yang diurutkan ialah K,L,blok TD, sehingga ada enam susunan. Dari tengah, satu kanan dan satu kiri selalu dapat dilakukan tanpa keluar, di mana pun blok diam/tepuk diletakkan, dan akhirnya kembali ke tengah. Memisahkan T/D atau membalik urutannya tidak sah.
+**Kunci: D.** T–D menjadi satu blok yang tidak dapat dipisahkan. K harus mendahului L. Blok dapat berada sebelum K, di antara K dan L, atau setelah L. Urutannya T–D–K–L, K–T–D–L, dan K–L–T–D.

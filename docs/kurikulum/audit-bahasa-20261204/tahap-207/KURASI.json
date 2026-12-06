@@ -1,0 +1,49 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "2ca23c5a1a789b4b0b31918855abcd5fc006d03287d3613522d438889b03c5d9",
+  "questions_read": 100,
+  "questions_reauthored": 24,
+  "questions_retained": 76,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "2876a18328d3f3526edbbe5dbdc1ec3471927e872081ca8a839368aa9d69ff27",
+  "findings": "All original 100 prompts, choices, keys, explanations and original four-houses PNG read. Preserve variation, labels, meaningful access, respect, consent, incident-specific evidence and counts. Revise repetitive and awkward wording with concrete examples. #14 denominator, #25 results by type, #42 no ability stereotyping, #45 toy crossed features, #58 accessible text, #65/69 symbolic comparison, #75/89 graphical groups. #63/66/88 explicit per-group criteria rather than universal fairness metrics; #94 impossible pair-preserving 3/3 split; #98 unique bounded 2/2/1. No actual participant data collection, identification, profiling or offensive automation.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      8,
+      34,
+      76
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      75,
+      89
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "f12f98e749747da483b4f79fad35cf0a41b27b5bbd79727aa6e720062e2b6d19",
+    "detached_media_sha256": "279c3cb0d85a9c32cd0fb5d1c6974938c9bcc82281c7a24ff1c370d4732a4ca4",
+    "media_source_sha256": "1d15568c68d0d0199c7d8b26235a5fe7cde610717658b3d2c22060fc00cd6f08",
+    "media_native_sha256": "28d44ef0d11c1580dbcd20733da6c48937fbf2bafa479b7b6ab0c101113c25c0",
+    "media_design_sha256": "999c645e2ff502bdc328b1b615927fe7a3dc9ce329d7ee53280a8bde9c41f2de",
+    "visual_review": "Original stylized house P and S same design sizes, P/Q/R red and S blue. New printed writing comparison 6/8 vs3/4 and grouped results 4/4 vs 2/4 viewed; check/cross readable. Source/native pixels match, originals preserved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "https://ai4k12.org/wp-content/uploads/2022/12/AI4K12-Big-Idea-5-Progression-Chart-Working-Draft_v.0.1_12.22.2022.pdf",
+    "guide_read": "Fase A semester2 unit7, original RESEARCH and prior AI4K12 Societal Impact working draft K–2 plus Day of AI Data All Around Us. General accessibility, fair participation and meaningful variation; not legal or universal AI fairness requirements."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 examples and equitable access;30 comparisons, diversity and reference;40 counts, constrained coverage, group evaluation, limits and evidence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,24 revised,76 retained. No new IDs.",
+    "Three original refs kept and two new diagrams. Files preserved.",
+    "Difficulty editorial, not empirical Olympiad calibration. Benign conceptual examples only."
+  ]
+}

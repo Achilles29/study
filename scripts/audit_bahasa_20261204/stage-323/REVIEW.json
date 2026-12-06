@@ -1,0 +1,44 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "9390bc672ca523c10d83efd653f921f4dd7776b3faffdbd46706c92923a66e5a",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "questions_retained": 0,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "80720635deff7576bfe1d2f7ea0de77bd1a94cbe0e64072fb3bc67901e954c34",
+  "findings": "Read all 100 original and final items. Original regularly asked an unsupported assumption and used weak distractors; explanations #31/35/36/37/41/43/72/73/76/80/81/83/92/94/95/99 referred incorrectly to the first option after shuffling. Replaced with 25 varied coherent observation records covering reporting methods, time and place, source distinction, observation vs plan, inventories, measurement units, chronology, scope, missing evidence, and editing. Hard items integrate multiple facts and require careful reconstruction. Fictional records; school object observations only, ordinary nondangerous household and plant observations; case20 paper group codes rather than personally identifiable data. No shared IDs.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      11,
+      12,
+      71,
+      72
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "e08cd13bd27d82a468d1f8b67550ac8488aa706dd6b77e137e28e7d95564ce18",
+    "visual_review": "Original image visually read, 5/7 pots flowering on Friday. All source/native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/bahasa-indonesia.md",
+    "source": "Local curriculum Fase B semester2 topic2 and original guide citation; no claim of new source verification.",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/33598/1/4.%20Panduan%20Mata%20Pelajaran%20Bahasa%20Indonesia_16_09_2025_Revisi%203.pdf"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct reading,30 relations and reporting choices,40 synthesis, editing, evidence and data interpretation",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs; no shared source rows.",
+    "Written reports skill still needs open writing practice.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

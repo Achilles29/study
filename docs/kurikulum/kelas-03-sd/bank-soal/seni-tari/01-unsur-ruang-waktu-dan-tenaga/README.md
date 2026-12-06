@@ -11,3 +11,13 @@
 9. [audit.json](audit.json) dan [review.json](review.json) memuat checksum CSV serta SHA256 raw PNG. Penulis belum mengimpor. Tinjauan silang, pemeriksaan native, impor dan baca balik ditangani pengelola utama.
 
 10. Tinjauan silang mengganti empat soal yang terlalu langsung atau dekat: nomor 75 menjadi pembagian gerak dengan tiga kelompok syarat; 79 pilihan variasi dengan pembatas; 90 rute yang mempertimbangkan ukuran pose; dan 97 kesamaan waktu serta arah pada dua siklus. Nomor 86 memperjelas panjang lintasan. Kelima set lengkap dibaca ulang, 39 model lulus, dan satu diagram baru nomor 90 dibuka. Tiga PNG sebelumnya tetap identik.
+
+
+<!-- language-review-20261204-273 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 53 soal direvisi dan 47 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 7 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-273.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

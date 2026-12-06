@@ -8,3 +8,13 @@
 6. Hubungan sebab yang pasti dibatasi pada simulasi dengan aturan tertutup yang diberikan. Pada contoh pengamatan kelas, hubungan yang belum terpisah dari faktor lain tidak dianggap membuktikan sebab tunggal. Paket merupakan pengayaan asli, bukan soal resmi olimpiade atau penetapan seluruh isinya sebagai tuntutan minimum nasional.
 7. Penulis telah menelaah draf, membaca seluruh stimulus–kunci–bahasan dari CSV, kemudian seluruh 100 set opsi pada putaran berikut; semua set sulit ditinjau ulang sesudah perbaikan. Empat puluh pemeriksaan model memeriksa aspek terbatas, bukan menjamin seluruh mutu bahasa atau kesulitan secara otomatis.
 8. Status pemeriksaan silang dan impor dicatat pada review.json. Jangan mengimpor versi yang masih menunggu audit silang.
+
+
+<!-- language-review-20261204-286 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 73 soal direvisi dan 27 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 3 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-286.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

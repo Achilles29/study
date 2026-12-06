@@ -1,1101 +1,1173 @@
-# Soal dan pembahasan — 03-garuda-dan-simbol-pancasila
+# Garuda dan Simbol Pancasila — Pendidikan Pancasila kelas 1 SD
 
-## 1. Mudah
+Revisi bahasa 5 Desember 2026. Materi mengenalkan lambang negara, bagian perisai dan pita, lima simbol sila, makna semboyan, serta hubungan bentuk Garuda dengan sejarah kemerdekaan. Empat belas kartu gambar merupakan ilustrasi belajar orisinal untuk mengenali konsep simbol, bukan salinan lengkap bentuk resmi Garuda Pancasila.
 
-Lambang negara Indonesia bernama ...
+## 1. Mudah — ID 9208
 
-A. Bhinneka Tunggal Ika
-B. Garuda Pancasila
-C. Merah Putih
-D. Indonesia Raya
+Di dinding kelas terdapat lambang berbentuk burung berwarna emas dengan perisai di dadanya. Nama lambang negara Indonesia itu adalah ...
 
-**Kunci: B.** Garuda Pancasila adalah lambang negara Indonesia.
+- **A.** Sang Merah Putih
+- **B.** Garuda Pancasila
+- **C.** Indonesia Raya
+- **D.** Bhinneka Tunggal Ika
 
-## 2. Mudah
+**Kunci: B.** Garuda Pancasila ialah lambang negara Indonesia. Sang Merah Putih merupakan bendera, Indonesia Raya lagu kebangsaan, dan Bhinneka Tunggal Ika semboyan.
 
-Simbol bintang pada perisai Garuda Pancasila berada pada sila ke ...
+## 2. Mudah — ID 9210
 
-A. Tiga
-B. Lima
-C. Satu
-D. Dua
 
-**Kunci: C.** Bintang merupakan simbol sila pertama.
 
-## 3. Mudah
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-002.png)
 
-Simbol rantai pada perisai menunjukkan sila ke ...
 
-A. Satu
-B. Tiga
-C. Empat
-D. Dua
+Ilustrasi pada kartu ini menunjukkan simbol sila Pancasila yang bernomor ...
 
-**Kunci: D.** Rantai merupakan simbol sila kedua.
+- **A.** 2
+- **B.** 3
+- **C.** 1
+- **D.** 5
 
-## 4. Mudah
+**Kunci: C.** Bintang bersudut lima melambangkan sila pertama, Ketuhanan Yang Maha Esa. Kartu ini merupakan ilustrasi satu simbol, bukan gambar seluruh perisai resmi.
 
-Pohon beringin menjadi simbol sila ke ...
+## 3. Mudah — ID 9212
 
-A. Tiga
-B. Satu
-C. Dua
-D. Lima
+Kelima simbol sila Pancasila terdapat pada benda yang tergantung di dada Garuda. Apa nama benda tersebut?
 
-**Kunci: A.** Pohon beringin melambangkan sila ketiga.
+- **A.** pita semboyan
+- **B.** sayap
+- **C.** cakar
+- **D.** perisai
 
-## 5. Mudah
+**Kunci: D.** Perisai Garuda memuat lima gambar yang melambangkan sila-sila Pancasila.
 
-Kepala banteng merupakan simbol sila ke ...
+## 4. Mudah — ID 9214
 
-A. Lima
-B. Empat
-C. Satu
-D. Dua
 
-**Kunci: B.** Kepala banteng adalah simbol sila keempat.
 
-## 6. Mudah
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-004.png)
 
-Padi dan kapas menjadi simbol sila ke ...
 
-A. Tiga
-B. Empat
-C. Lima
-D. Satu
+Perhatikan ilustrasi pada kartu. Simbol dengan bentuk seperti itu melambangkan sila ke ...
 
-**Kunci: C.** Padi dan kapas adalah simbol sila kelima.
+- **A.** dua
+- **B.** satu
+- **C.** tiga
+- **D.** empat
 
-## 7. Mudah
+**Kunci: A.** Rantai merupakan simbol sila kedua, Kemanusiaan yang Adil dan Beradab. Gambar ini adalah ilustrasi ringkas untuk mengenali bentuk, bukan jumlah mata rantai dalam lambang resmi.
 
-Di mana kita dapat melihat simbol-simbol sila Pancasila pada lambang negara?
+## 5. Mudah — ID 9216
 
-A. Pada sayap burung saja
-B. Pada kaki meja
-C. Di balik bendera Merah Putih
-D. Pada perisai di dada Garuda
+Pada satu lambang Garuda Pancasila terdapat satu perisai. Berapa sila yang dilambangkan melalui bagian-bagian perisai itu?
 
-**Kunci: D.** Lima simbol sila ditampilkan pada perisai Garuda Pancasila.
+- **A.** tiga
+- **B.** lima
+- **C.** empat
+- **D.** enam
 
-## 8. Mudah
+**Kunci: B.** Pancasila terdiri atas lima sila. Perisai Garuda memuat simbol masing-masing sila.
 
-Burung pada lambang negara Indonesia adalah ...
+## 6. Mudah — ID 9218
 
-A. Garuda
-B. Elang laut
-C. Merpati putih
-D. Ayam jantan
 
-**Kunci: A.** Lambang negara Indonesia menampilkan Garuda Pancasila.
 
-## 9. Mudah
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-006.png)
 
-Simbol yang berbentuk bintang pada perisai adalah lambang sila ...
 
-A. Kelima
-B. Pertama
-C. Kedua
-D. Keempat
+Pohon pada kartu memiliki tajuk lebar dan akar yang menggantung. Dalam kartu belajar Pancasila, pohon ini dimaksudkan sebagai simbol ...
 
-**Kunci: B.** Bintang ditempatkan sebagai simbol sila pertama.
+- **A.** Ketuhanan Yang Maha Esa
+- **B.** Kemanusiaan yang Adil dan Beradab
+- **C.** Persatuan Indonesia
+- **D.** Keadilan Sosial bagi Seluruh Rakyat Indonesia
 
-## 10. Mudah
+**Kunci: C.** Ilustrasi pohon beringin mewakili simbol sila ketiga, yaitu Persatuan Indonesia.
 
-Simbol sila kelima mudah dikenali dari simbol ...
+## 7. Mudah — ID 9220
 
-A. Pohon beringin
-B. Kepala banteng
-C. Padi dan kapas
-D. Rantai
+Burung Garuda mencengkeram pita bertuliskan semboyan negara. Apa tulisan semboyan pada pita itu?
 
-**Kunci: C.** Padi dan kapas menandai sila kelima.
+- **A.** Indonesia Raya
+- **B.** Sang Merah Putih
+- **C.** Hari Merdeka
+- **D.** Bhinneka Tunggal Ika
 
-## 11. Mudah
+**Kunci: D.** Bhinneka Tunggal Ika merupakan semboyan yang tertulis pada pita dalam lambang Garuda Pancasila.
 
-Pada perisai Garuda ada simbol bintang. Bintang melambangkan sila ke ...
+## 8. Mudah — ID 9222
 
-A. tiga
-B. dua
-C. satu
-D. empat
 
-**Kunci: C.** Bintang merupakan simbol sila pertama.
 
-## 12. Mudah
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-008.png)
 
-Simbol rantai pada perisai Garuda berkaitan dengan sila ke ...
 
-A. dua
-B. lima
-C. tiga
-D. satu
+Gambar pada kartu merupakan ilustrasi salah satu simbol Pancasila. Nomor sila yang sesuai ialah ...
 
-**Kunci: A.** Rantai melambangkan sila kedua.
+- **A.** 4
+- **B.** 1
+- **C.** 2
+- **D.** 5
 
-## 13. Mudah
+**Kunci: A.** Kepala banteng adalah simbol sila keempat. Sila ini berkaitan dengan musyawarah.
 
-Pohon beringin merupakan simbol sila ke ...
+## 9. Mudah — ID 9224
 
-A. satu
-B. dua
-C. empat
-D. tiga
+Guru ingin memperlihatkan Garuda Pancasila dengan warna resmi burung Garudanya. Warna utama tubuh Garuda ialah ...
 
-**Kunci: D.** Pohon beringin melambangkan sila ketiga.
+- **A.** biru muda
+- **B.** kuning emas
+- **C.** hijau tua
+- **D.** merah muda
 
-## 14. Mudah
+**Kunci: B.** Burung Garuda pada lambang negara berwarna kuning emas sesuai ketentuan bentuk dan warna lambang negara.
 
-Simbol kepala banteng melambangkan sila ke ...
+## 10. Mudah — ID 9226
 
-A. dua
-B. tiga
-C. empat
-D. satu
 
-**Kunci: C.** Kepala banteng merupakan simbol sila keempat.
 
-## 15. Mudah
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-010.png)
 
-Padi dan kapas merupakan simbol sila ke ...
 
-A. dua
-B. lima
-C. empat
-D. satu
+Dua jenis tumbuhan pada kartu ini bersama-sama melambangkan sila ke ...
 
-**Kunci: B.** Padi dan kapas melambangkan sila kelima.
+- **A.** dua
+- **B.** tiga
+- **C.** lima
+- **D.** empat
 
-## 16. Mudah
+**Kunci: C.** Padi bersama kapas merupakan satu simbol sila kelima, Keadilan Sosial bagi Seluruh Rakyat Indonesia.
 
-Garuda Pancasila adalah ...
+## 11. Mudah — ID 66882
 
-A. nama permainan
-B. bendera negara
-C. nama lagu anak
-D. lambang negara Indonesia
+Rani membawa kartu judul Indonesia Raya dan gambar Garuda Pancasila ke meja guru. Kartu mana yang berkaitan dengan lambang negara, bukan lagu kebangsaan?
 
-**Kunci: D.** Garuda Pancasila merupakan lambang negara Indonesia.
+- **A.** judul Indonesia Raya
+- **B.** keduanya merupakan lagu kebangsaan
+- **C.** gambar Garuda Pancasila
+- **D.** keduanya merupakan bendera negara
 
-## 17. Mudah
+**Kunci: C.** Garuda Pancasila adalah lambang negara; Indonesia Raya adalah lagu kebangsaan.
 
-Bagian dada Garuda membawa sebuah ...
+## 12. Mudah — ID 66884
 
-A. perisai
-B. mahkota daun
-C. payung
-D. keranjang
+Pada Garuda Pancasila, semboyan tidak ditulis pada bulu sayap. Bagian yang memuat tulisan Bhinneka Tunggal Ika adalah ...
 
-**Kunci: A.** Simbol sila Pancasila terletak pada perisai di dada Garuda.
+- **A.** pita yang dicengkeram Garuda
+- **B.** bintang pada perisai
+- **C.** paruh Garuda
+- **D.** batang pohon beringin
 
-## 18. Mudah
+**Kunci: A.** Pita di bagian bawah Garuda dicengkeram kedua cakarnya. Pada pita itulah semboyan tercantum.
 
-Pancasila memiliki berapa sila?
+## 13. Mudah — ID 66886
 
-A. enam
-B. lima
-C. tiga
-D. dua
+Anak-anak mengurutkan lima kalimat sila Pancasila. Kalimat pembuka, yang berada pada urutan pertama, adalah ...
 
-**Kunci: B.** Panca berarti lima; Pancasila terdiri atas lima sila.
+- **A.** Persatuan Indonesia
+- **B.** Kemanusiaan yang Adil dan Beradab
+- **C.** Keadilan Sosial bagi Seluruh Rakyat Indonesia
+- **D.** Ketuhanan Yang Maha Esa
 
-## 19. Mudah
+**Kunci: D.** Sila pertama berbunyi Ketuhanan Yang Maha Esa dan dilambangkan dengan bintang.
 
-Kartu simbol sila pertama seharusnya menampilkan ...
+## 14. Mudah — ID 66888
 
-A. bintang
-B. kepala banteng
-C. beringin
-D. rantai
+Tika dan Dodi mempunyai kegemaran yang berbeda, tetapi tetap dapat menjadi teman dan bekerja bersama. Semboyan yang menggambarkan persatuan dalam perbedaan itu adalah ...
 
-**Kunci: A.** Simbol sila pertama ialah bintang.
+- **A.** Indonesia Raya
+- **B.** Sang Merah Putih
+- **C.** Bhinneka Tunggal Ika
+- **D.** nama kelas satu
 
-## 20. Mudah
+**Kunci: C.** Bhinneka Tunggal Ika mengingatkan kita bahwa perbedaan dapat tetap ada dalam satu kesatuan.
 
-Guru meminta kartu simbol sila kedua. Kartu yang diambil ialah ...
+## 15. Mudah — ID 66890
 
-A. beringin
-B. bintang
-C. padi kapas
-D. rantai
+Ketika memperhatikan Garuda Pancasila, bagian manakah yang dicengkeram kedua cakarnya?
 
-**Kunci: D.** Simbol sila kedua ialah rantai.
+- **A.** perisai di dada
+- **B.** pita semboyan
+- **C.** bintang di tengah perisai
+- **D.** sayap kanan
 
-## 21. Mudah
+**Kunci: B.** Cakar Garuda mencengkeram pita yang memuat Bhinneka Tunggal Ika.
 
-Lani memilih simbol persatuan pada perisai Garuda. Pilihannya adalah ...
+## 16. Mudah — ID 66892
 
-A. rantai
-B. kepala banteng
-C. pohon beringin
-D. padi kapas
+Dari lima sila Pancasila, sila yang berbunyi Kemanusiaan yang Adil dan Beradab berada pada urutan ...
 
-**Kunci: C.** Pohon beringin melambangkan sila Persatuan Indonesia.
+- **A.** pertama
+- **B.** ketiga
+- **C.** kelima
+- **D.** kedua
 
-## 22. Mudah
+**Kunci: D.** Kemanusiaan yang Adil dan Beradab adalah bunyi sila kedua. Rantai merupakan simbolnya.
 
-Bunyi sila ketiga ialah ...
+## 17. Mudah — ID 66894
 
-A. Keadilan sosial bagi seluruh rakyat Indonesia
-B. Ketuhanan Yang Maha Esa
-C. Kemanusiaan yang adil dan beradab
-D. Persatuan Indonesia
+Berapa ujung runcing paling luar pada bintang yang melambangkan sila pertama?
 
-**Kunci: D.** Persatuan Indonesia merupakan bunyi sila ketiga.
+- **A.** lima
+- **B.** tiga
+- **C.** empat
+- **D.** enam
 
-## 23. Mudah
+**Kunci: A.** Bintang simbol sila pertama mempunyai lima ujung runcing. Kelima ujung luar itulah yang dimaksud, bukan lekukan di antara ujung.
 
-Bunyi sila pertama diawali kata ...
+## 18. Mudah — ID 66896
 
-A. Kerakyatan
-B. Ketuhanan
-C. Persatuan
-D. Keadilan
+Di perpustakaan ada kartu bertuliskan “Persatuan Indonesia”. Apa nomor sila yang dapat ditulis pada kartu itu?
 
-**Kunci: B.** Sila pertama berbunyi Ketuhanan Yang Maha Esa.
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-## 24. Mudah
+**Kunci: B.** Persatuan Indonesia merupakan bunyi sila ketiga yang dilambangkan pohon beringin.
 
-Pada gambar simbol sila kelima, padi dipasangkan dengan ...
+## 19. Mudah — ID 66898
 
-A. rantai
-B. kepala banteng
-C. kapas
-D. bintang
+Gambar Garuda Pancasila di dinding kelas mulai longgar. Nino tidak dapat menjangkaunya dengan aman. Apa bantuan yang dapat ia berikan?
 
-**Kunci: C.** Padi dan kapas bersama-sama menjadi simbol sila kelima.
+- **A.** memberi tahu guru agar pemasangannya diperbaiki
+- **B.** memanjat meja sendiri
+- **C.** menarik gambar dari bawah
+- **D.** membiarkan gambar jatuh di lantai
 
-## 25. Mudah
+**Kunci: A.** Menyampaikan masalah kepada guru menjaga lambang tetap terawat dan menghindari pemanjatan yang berbahaya.
 
-Sari menggambar pohon untuk simbol sila ketiga. Pohon yang dimaksud ialah ...
+## 20. Mudah — ID 66900
 
-A. kelapa
-B. mangga
-C. pisang
-D. beringin
+Saat masuk ruang kelas, Sinta melihat lambang Garuda Pancasila dipasang pada dinding. Apa yang diperkenalkan lambang itu?
 
-**Kunci: D.** Simbol sila ketiga adalah pohon beringin.
+- **A.** nama pribadi guru
+- **B.** merek meja sekolah
+- **C.** lambang kelompok olahraga saja
+- **D.** identitas negara Indonesia
 
-## 26. Mudah
+**Kunci: D.** Garuda Pancasila mewakili negara Indonesia, bukan satu guru atau satu kelompok saja.
 
-Kepala hewan apa yang menjadi simbol sila keempat?
+## 21. Mudah — ID 66902
 
-A. banteng
-B. kucing
-C. kelinci
-D. kambing
+Pada kartu sila kelima, Nia sudah menggambar kapas. Tumbuhan apa yang menjadi pasangannya agar simbol lengkap?
 
-**Kunci: A.** Kepala banteng melambangkan sila keempat.
+- **A.** pohon kelapa
+- **B.** pohon beringin
+- **C.** padi
+- **D.** bunga mawar
 
-## 27. Mudah
+**Kunci: C.** Simbol kelima terdiri atas dua tumbuhan, padi dan kapas, yang bersama-sama menjadi lambang satu sila.
 
-Simbol sila-sila Pancasila dapat dilihat pada ...
+## 22. Mudah — ID 66904
 
-A. setiap sampul makanan
-B. perisai Garuda Pancasila
-C. semua papan skor
-D. semua rambu jalan
+Sila yang memuat kata “permusyawaratan” merupakan sila bernomor ...
 
-**Kunci: B.** Perisai Garuda memuat kelima simbol Pancasila.
+- **A.** satu
+- **B.** dua
+- **C.** lima
+- **D.** empat
 
-## 28. Mudah
+**Kunci: D.** Sila keempat tentang kerakyatan, hikmat kebijaksanaan, permusyawaratan, dan perwakilan. Simbolnya kepala banteng.
 
-Saat guru menjelaskan lambang negara, murid sebaiknya ...
+## 23. Mudah — ID 66906
 
-A. mengganggu teman
-B. menyimak dengan tertib
-C. merobek poster
-D. mengejek gambar
+Padi pada simbol sila kelima mengingatkan kita pada salah satu kebutuhan pokok manusia. Kebutuhan itu adalah ...
 
-**Kunci: B.** Menyimak membantu memahami lambang negara.
+- **A.** alat bermain
+- **B.** makanan
+- **C.** hiasan dinding
+- **D.** alat musik
 
-## 29. Mudah
+**Kunci: B.** Padi merupakan sumber makanan. Bersama kapas yang melambangkan kebutuhan pakaian, padi mengingatkan tujuan kesejahteraan.
 
-Lambang negara dan bendera Indonesia merupakan dua hal berbeda. Yang merupakan lambang negara ialah ...
+## 24. Mudah — ID 66908
 
-A. Indonesia Raya
-B. Merah Putih
-C. peta tempat duduk
-D. Garuda Pancasila
+Serat kapas dapat diolah menjadi bahan pakaian. Kapas muncul bersama padi sebagai simbol sila yang berkaitan dengan ...
 
-**Kunci: D.** Garuda Pancasila adalah lambang, Merah Putih adalah bendera, dan Indonesia Raya lagu kebangsaan.
+- **A.** persatuan Indonesia saja
+- **B.** nama pencipta lagu negara
+- **C.** keadilan sosial
+- **D.** semboyan pada pita Garuda
 
-## 30. Mudah
+**Kunci: C.** Padi dan kapas melambangkan sila kelima tentang keadilan sosial. Keduanya mengingatkan kebutuhan dasar dan kesejahteraan.
 
-Ada lima kartu simbol Pancasila. Jika kartu bintang dipilih untuk sila pertama, kartu itu berkaitan dengan ...
+## 25. Mudah — ID 66910
 
-A. sila keempat
-B. Persatuan Indonesia
-C. sila kelima
-D. Ketuhanan Yang Maha Esa
+Sebuah keluarga mendengarkan usul setiap anggota sebelum memilih kegiatan bersama. Jika guru ingin menghubungkan kegiatan itu dengan simbol sila tentang musyawarah, simbol mana yang dipilih?
 
-**Kunci: D.** Bintang melambangkan sila pertama, Ketuhanan Yang Maha Esa.
+- **A.** bintang
+- **B.** rantai
+- **C.** pohon beringin
+- **D.** kepala banteng
 
-## 31. Sedang
+**Kunci: D.** Musyawarah paling langsung berkaitan dengan sila keempat yang berlambang kepala banteng.
 
-Pada kartu belajar, Damar melihat simbol rantai. Jika ia memasangkan simbol dengan nomor sila, nomor mana yang dipilih?
+## 26. Mudah — ID 66912
 
-A. Sila pertama
-B. Sila ketiga
-C. Sila kelima
-D. Sila kedua
+Kartu bertuliskan “Keadilan Sosial bagi Seluruh Rakyat Indonesia” perlu dipasangkan dengan nomor sila ...
 
-**Kunci: D.** Rantai adalah simbol sila kedua.
+- **A.** 5
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-## 32. Sedang
+**Kunci: A.** Keadilan Sosial bagi Seluruh Rakyat Indonesia merupakan bunyi sila kelima, yang bersimbol padi dan kapas.
 
-Guru menunjukkan bintang, pohon beringin, dan kepala banteng. Simbol yang berpasangan dengan sila ketiga adalah ...
+## 27. Mudah — ID 66914
 
-A. Pohon beringin
-B. Bintang
-C. Kepala banteng
-D. Padi dan kapas
+Dira meminjam kartu simbol Pancasila, lalu selesai menggunakannya. Apa yang menunjukkan tanggung jawab terhadap bahan belajar itu?
 
-**Kunci: A.** Pohon beringin adalah simbol sila ketiga.
+- **A.** mengubah nama kartu tanpa izin
+- **B.** mengembalikan kartu dalam keadaan rapi
+- **C.** menaruhnya di lantai tempat orang berjalan
+- **D.** membawa semua kartu pulang tanpa memberi tahu
 
-## 33. Sedang
+**Kunci: B.** Kartu belajar merupakan alat bersama. Menjaga dan mengembalikannya membantu murid lain menggunakan bahan yang sama.
 
-Saat menyusun simbol perisai, Hana menaruh padi dan kapas pada bagian sila keempat. Apa yang perlu ia lakukan?
+## 28. Mudah — ID 66916
 
-A. Membiarkannya karena urutan tidak penting
-B. Memindahkan padi dan kapas ke bagian sila kelima
-C. Mengganti kepala banteng menjadi sila kelima
-D. Memindahkan semua gambar ke bendera
+Guru menjelaskan bahwa jumlah bulu pada bagian-bagian Garuda Pancasila mengingatkan pada tanggal Proklamasi. Tanggal itu ialah ...
 
-**Kunci: B.** Padi dan kapas merupakan simbol sila kelima, bukan keempat.
+- **A.** 28 Oktober 1928
+- **B.** 17 Agustus 1945
+- **C.** 1 Juni 1945
+- **D.** 10 November 1945
 
-## 34. Sedang
+**Kunci: B.** Jumlah bulu di sayap, ekor, pangkal ekor, dan leher melambangkan tanggal Proklamasi 17 Agustus 1945.
 
-Satu kartu menampilkan kepala banteng dan kartu lain bertuliskan “sila empat”. Pasangan itu ...
+## 29. Mudah — ID 66918
 
-A. Tidak sesuai; kepala banteng sila satu
-B. Tidak sesuai; kepala banteng sila lima
-C. Sesuai
-D. Tidak sesuai; kepala banteng sila dua
+Apa hubungan antara gambar bintang dan Garuda Pancasila?
 
-**Kunci: C.** Kepala banteng menjadi lambang sila keempat.
+- **A.** bintang merupakan nama lain seluruh lambang negara
+- **B.** Garuda adalah nama lain bintang sila pertama
+- **C.** keduanya merupakan dua bendera negara
+- **D.** bintang adalah salah satu simbol sila di dalam perisai Garuda
 
-## 35. Sedang
+**Kunci: D.** Garuda Pancasila adalah keseluruhan lambang negara. Bintang merupakan satu dari lima simbol sila pada perisainya.
 
-Dari bintang dan rantai, mana yang menjadi simbol sila pertama?
+## 30. Mudah — ID 66920
 
-A. Rantai
-B. Keduanya sila lima
-C. Tidak ada yang termasuk simbol
-D. Bintang
+Pada satu perisai Garuda terdapat lima gambar yang berbeda. Apa tujuan perbedaan gambar tersebut?
 
-**Kunci: D.** Bintang merupakan simbol sila pertama.
+- **A.** menunjukkan lima negara yang terpisah
+- **B.** menentukan lima lagu kesukaan kelas
+- **C.** menandai lima hari yang tidak berkaitan
+- **D.** menunjukkan lima sila yang berbeda dalam satu Pancasila
 
-## 36. Sedang
+**Kunci: D.** Kelima gambar melambangkan sila-sila Pancasila, tetapi seluruhnya menjadi bagian dari satu dasar negara dan satu lambang negara.
 
-Niko ingin mencari lambang sila ketiga pada Garuda. Simbol mana yang perlu ia cari?
+## 31. Sedang — ID 9268
 
-A. Pohon beringin
-B. Padi dan kapas
-C. Bintang
-D. Rantai
 
-**Kunci: A.** Pohon beringin menunjukkan sila ketiga.
 
-## 37. Sedang
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-031.png)
 
-Lambang negara dan bendera sama-sama simbol Indonesia. Mana pasangan yang benar?
 
-A. Semua nama itu berarti bendera
-B. Garuda Pancasila adalah lambang negara; Merah Putih adalah bendera
-C. Garuda Pancasila adalah lagu; Merah Putih adalah sila
-D. Indonesia Raya adalah perisai; Garuda adalah warna
+Guru meminta kartu untuk sila Kemanusiaan yang Adil dan Beradab. Kartu berhuruf apa yang perlu diserahkan?
 
-**Kunci: B.** Garuda Pancasila dan Merah Putih memiliki nama serta bentuk yang berbeda.
+- **A.** A
+- **B.** B
+- **C.** D
+- **D.** C
 
-## 38. Sedang
+**Kunci: D.** Kartu C memperlihatkan rantai, simbol sila kedua. A adalah beringin, B bintang, dan D padi serta kapas.
 
-Raka melihat bintang, rantai, pohon beringin, kepala banteng, serta padi dan kapas pada perisai Garuda. Berapa jumlah simbol sila di sana?
+## 32. Sedang — ID 9270
 
-A. Tiga
-B. Empat
-C. Lima
-D. Dua
+Pada gambar resmi Garuda Pancasila, Tia menghitung lima simbol pada perisai. Ia juga membaca semboyan pada pita. Apakah pita itu menjadi simbol sila keenam?
 
-**Kunci: C.** Ada lima simbol pada perisai Garuda, masing-masing untuk satu sila Pancasila.
+- **A.** tidak, pita memuat semboyan negara; jumlah sila tetap lima
+- **B.** ya, setiap bagian Garuda adalah satu sila tambahan
+- **C.** ya, karena tulisan semboyan berada di luar perisai
+- **D.** tidak, karena Pancasila hanya mempunyai empat sila
 
-## 39. Sedang
+**Kunci: A.** Perisai memuat lima simbol sila. Tulisan Bhinneka Tunggal Ika pada pita mempunyai fungsi berbeda sebagai semboyan negara.
 
-Pada perisai ada bintang, rantai, pohon beringin, kepala banteng, serta padi dan kapas. Simbol mana yang cocok dengan sila kelima?
+## 33. Sedang — ID 9272
 
-A. Bintang
-B. Rantai
-C. Pohon beringin
-D. Padi dan kapas
+Untuk papan belajar, Riko menulis “Persatuan Indonesia” pada bagian sila ketiga. Gambar apa yang sesuai untuk melengkapi tulisan itu?
 
-**Kunci: D.** Simbol sila kelima adalah padi dan kapas.
+- **A.** kepala banteng
+- **B.** pohon beringin
+- **C.** bintang
+- **D.** rantai
 
-## 40. Sedang
+**Kunci: B.** Simbol sila ketiga adalah pohon beringin. Bunyi sila dan gambar harus saling cocok.
 
-Dua anak menyebut simbol sila kedua: seorang memilih rantai, seorang memilih bintang. Siapa yang benar?
+## 34. Sedang — ID 9274
 
-A. Anak yang memilih rantai
-B. Anak yang memilih bintang
-C. Keduanya benar untuk sila dua
-D. Tidak ada yang benar
+Lia mengira Garuda Pancasila adalah foto seekor burung yang pernah ditemukan di halaman sekolah. Guru menjelaskan bahwa Garuda dikenal dalam cerita dan kebudayaan lama. Apa kesimpulan yang tepat?
 
-**Kunci: A.** Rantai adalah simbol sila kedua; bintang adalah simbol sila pertama.
+- **A.** Garuda Pancasila adalah nama semua burung yang ditemukan di sekolah
+- **B.** lambang negara berubah setiap ditemukan jenis burung baru
+- **C.** Garuda pada lambang negara merupakan sosok burung dalam mitologi, bukan foto burung tertentu di sekolah
+- **D.** Garuda pada lambang merupakan gambar pohon beringin yang diperbesar
 
-## 41. Sedang
+**Kunci: C.** Garuda merupakan sosok burung yang dikenal melalui mitologi dan digunakan sebagai lambang negara. Bentuknya bukan penanda satu burung nyata tertentu di halaman sekolah.
 
-Ari memasangkan rantai dengan sila ketiga. Apa perbaikannya?
+## 35. Sedang — ID 9276
 
-A. rantai dipasangkan dengan sila kedua
-B. rantai dipasangkan dengan sila kelima
-C. rantai dihapus dari semua simbol
-D. sila ketiga diganti menjadi sila pertama
 
-**Kunci: A.** Rantai melambangkan sila kedua, bukan ketiga.
 
-## 42. Sedang
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-035.png)
 
-Dua kartu menampilkan padi-kapas dan pohon beringin. Guru meminta simbol sila ketiga. Kartu yang diberikan ialah ...
 
-A. pohon beringin
-B. padi-kapas
-C. keduanya
-D. tidak satu pun
+Keluarga Danu akan menentukan kegiatan akhir pekan dengan mendengarkan usul setiap anggota. Untuk menunjukkan sila tentang musyawarah, kartu mana yang dipilih?
 
-**Kunci: A.** Hanya pohon beringin melambangkan sila ketiga.
+- **A.** A
+- **B.** C
+- **C.** D
+- **D.** B
 
-## 43. Sedang
+**Kunci: D.** Kartu B adalah kepala banteng, simbol sila keempat tentang kerakyatan dan musyawarah.
 
-Rina punya kartu bintang dan rantai. Jika ingin mengurutkan simbol sila pertama lalu kedua, ia menyusun ...
+## 36. Sedang — ID 9278
 
-A. dua bintang
-B. rantai lalu bintang
-C. bintang lalu rantai
-D. dua rantai
+Dua anak berbicara tentang Bhinneka Tunggal Ika. Satu mengatakan semua orang harus memiliki hobi yang sama. Anak lain mengatakan mereka boleh berbeda hobi dan tetap bersatu. Siapa yang lebih memahami semboyan pada pita Garuda?
 
-**Kunci: C.** Sila pertama berlambang bintang dan sila kedua rantai.
+- **A.** anak kedua
+- **B.** anak pertama
+- **C.** keduanya, karena semboyan melarang perbedaan
+- **D.** tidak keduanya, karena semboyan hanya nama burung
 
-## 44. Sedang
+**Kunci: A.** Semboyan menekankan persatuan tanpa menghapus keberagaman. Hobi berbeda tidak menghalangi persahabatan atau kerja sama.
 
-Kalimat Persatuan Indonesia dipasangkan dengan gambar ...
+## 37. Sedang — ID 9280
 
-A. pohon beringin
-B. kepala banteng
-C. padi dan kapas
-D. rantai
+Di pameran sekolah ada gambar lambang Garuda Pancasila dan kartu berjudul lagu Garuda Pancasila. Teman mengira judul lagu itu berarti lagu kebangsaan Indonesia. Apa penjelasannya?
 
-**Kunci: A.** Pohon beringin melambangkan sila Persatuan Indonesia.
+- **A.** semua lagu bernama sama dengan lambang menjadi lagu kebangsaan
+- **B.** Garuda Pancasila adalah nama lambang negara dan juga judul lagu lain; lagu kebangsaan ialah Indonesia Raya
+- **C.** nama lambang negara ialah Indonesia Raya
+- **D.** lagu kebangsaan dipilih ulang oleh setiap sekolah
 
-## 45. Sedang
+**Kunci: B.** Garuda Pancasila mempunyai dua penggunaan nama: lambang resmi negara dan judul sebuah lagu nasional. Lagu kebangsaan yang ditetapkan ialah Indonesia Raya.
 
-Seno menulis Garuda sebagai nama bendera. Kalimat yang benar ialah ...
+## 38. Sedang — ID 9282
 
-A. Merah Putih adalah nama burung Garuda
-B. Garuda Pancasila adalah lagu kebangsaan
-C. Garuda Pancasila adalah lambang negara
-D. Indonesia Raya adalah perisai
+Guru menyediakan gambar bintang serta gambar beberapa mata rantai yang saling terhubung. Ia ingin membuat dua kartu untuk sila pertama dan kedua menurut urutan sila. Bagaimana memasangnya?
 
-**Kunci: C.** Garuda Pancasila merupakan lambang negara, bukan nama bendera.
+- **A.** rantai pada kartu pertama, bintang pada kartu kedua
+- **B.** bintang pada kedua kartu
+- **C.** bintang pada kartu pertama, rantai pada kartu kedua
+- **D.** rantai pada kedua kartu
 
-## 46. Sedang
+**Kunci: C.** Bintang mewakili Ketuhanan Yang Maha Esa pada sila pertama. Rantai adalah simbol Kemanusiaan yang Adil dan Beradab pada sila kedua.
 
-Kartu simbol sila keempat hilang dari urutan. Gambar yang perlu dicari ialah ...
+## 39. Sedang — ID 9284
 
-A. bintang
-B. beringin
-C. rantai
-D. kepala banteng
+Di tengah perisai Garuda terdapat garis hitam tebal yang melambangkan garis istimewa yang melintasi Indonesia. Garis apakah yang dimaksud?
 
-**Kunci: D.** Sila keempat dilambangkan kepala banteng.
+- **A.** garis batas halaman sekolah
+- **B.** garis tengah lapangan olahraga
+- **C.** garis finish perlombaan
+- **D.** khatulistiwa
 
-## 47. Sedang
+**Kunci: D.** Garis hitam pada perisai melukiskan khatulistiwa, garis khayal yang membelah bumi menjadi bagian utara dan selatan serta melintasi Indonesia.
 
-Poster kelima sila sudah lengkap, tetapi kotor. Bantuan yang tepat ialah ...
+## 40. Sedang — ID 9286
 
-A. menambah coretan
-B. merobek simbol yang kotor
-C. memberi tahu guru untuk merawatnya
-D. menginjak poster
 
-**Kunci: C.** Guru dapat mengatur perawatan tanpa merusak poster.
 
-## 48. Sedang
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-040.png)
 
-Teman berkata padi dan kapas adalah dua sila yang terpisah. Penjelasan yang benar ialah ...
 
-A. padi bukan bagian simbol
-B. keduanya bersama-sama menjadi simbol sila kelima
-C. padi sila pertama dan kapas sila kedua
-D. kapas merupakan simbol sila ketiga
+Tiga kartu pada gambar sudah tersedia. Dua gambar apa yang perlu ditambahkan agar semua sila terwakili?
 
-**Kunci: B.** Padi dan kapas membentuk satu simbol sila kelima.
+- **A.** kepala banteng serta padi dan kapas
+- **B.** bintang serta kepala banteng
+- **C.** rantai serta padi dan kapas
+- **D.** pohon beringin serta kepala banteng
 
-## 49. Sedang
+**Kunci: A.** A bergambar bintang, B rantai, C pohon beringin. Simbol keempat dan kelima, kepala banteng serta padi dan kapas, belum tersedia.
 
-Lima kartu akan diurutkan menurut nomor sila. Kartu yang diletakkan setelah rantai ialah ...
+## 41. Sedang — ID 66922
 
-A. bintang
-B. padi kapas
-C. kepala banteng
-D. pohon beringin
+Papan pameran berjudul Kebutuhan Dasar menampilkan makanan dan pakaian. Guru ingin menambahkan satu simbol Pancasila yang mengingatkan kesejahteraan melalui kedua kebutuhan itu. Apa simbol yang sesuai?
 
-**Kunci: D.** Sesudah sila kedua adalah sila ketiga yang bersimbol beringin.
+- **A.** padi dan kapas
+- **B.** pohon beringin
+- **C.** kepala banteng
+- **D.** bintang
 
-## 50. Sedang
+**Kunci: A.** Padi berkaitan dengan pangan, sedangkan kapas berkaitan dengan bahan sandang. Pasangan itu merupakan simbol sila kelima.
 
-Raka memilih bintang untuk sila pertama, tetapi menyebutnya simbol sila kelima. Bagian yang perlu diperbaiki ialah ...
+## 42. Sedang — ID 66924
 
-A. nomor sila yang disebut
-B. bentuk bintang menjadi lingkaran
-C. jumlah sila menjadi enam
-D. nama negara
+Seorang teman menulis “Bhinneka Tunggal Ika” sebagai nama lambang keseluruhan. Teman lain menulis Garuda Pancasila sebagai nama lambang dan Bhinneka Tunggal Ika sebagai semboyan. Catatan siapa yang tepat?
 
-**Kunci: A.** Bintang sudah tepat sebagai simbol pertama, sehingga nomor yang disebut perlu dibetulkan.
+- **A.** teman kedua
+- **B.** teman pertama
+- **C.** keduanya sama tepat
+- **D.** tidak keduanya, karena nama lambang adalah Indonesia Raya
 
-## 51. Sedang
+**Kunci: A.** Nama lambang negara adalah Garuda Pancasila. Bhinneka Tunggal Ika merupakan semboyan yang terdapat pada pitanya.
 
-Tia ingin membantu teman mengingat pasangan kepala banteng dan nomor silanya. Ucapan yang benar ialah ...
+## 43. Sedang — ID 66926
 
-A. “Kepala banteng untuk sila pertama.”
-B. “Kepala banteng untuk sila keempat.”
-C. “Pancasila tidak punya urutan.”
-D. “Semua simbol bernomor dua.”
+Pada papan belajar tertulis “Setiap sayap Garuda: 17 helai bulu”. Dua anak mengira angka itu hanya berlaku untuk satu sayap. Apa penjelasan yang tepat?
 
-**Kunci: B.** Kepala banteng merupakan simbol sila keempat.
+- **A.** kedua sayap jika dijumlahkan hanya memiliki 17 bulu
+- **B.** angka 17 hanya jumlah bulu ekor
+- **C.** sayap kanan dan sayap kiri masing-masing memiliki 17 bulu pada lambang resmi
+- **D.** sayap kiri tidak mempunyai bulu pada lambang
 
-## 52. Sedang
+**Kunci: C.** Ketentuan menyebutkan 17 helai bulu pada masing-masing sayap. Angka itu bukan jumlah gabungan kedua sayap.
 
-Ada kartu beringin, kepala banteng, dan padi-kapas. Urutan nomor silanya ialah ...
+## 44. Sedang — ID 66928
 
-A. satu, dua, tiga
-B. tiga, empat, lima
-C. lima, empat, tiga
-D. dua, tiga, empat
+Kartu simbol yang digunakan kelompok tercampur dengan potongan kertas bekas. Besok kartu diperlukan lagi untuk belajar. Apa tindakan yang tepat?
 
-**Kunci: B.** Ketiga gambar itu berturut-turut melambangkan sila ketiga, keempat, dan kelima.
+- **A.** pisahkan kartu utuh untuk disimpan, lalu rapikan kertas bekas
+- **B.** buang semuanya tanpa memeriksa
+- **C.** potong kartu belajar agar sama dengan kertas bekas
+- **D.** beri nomor baru pada semua kartu tanpa melihat isi
 
-## 53. Sedang
+**Kunci: A.** Memilah benda berguna dan kertas bekas menjaga bahan belajar tetap tersedia tanpa merusaknya.
 
-Bunyi sila kedua memuat kata kemanusiaan. Simbol yang mendampinginya ialah ...
+## 45. Sedang — ID 66930
 
-A. padi kapas
-B. beringin
-C. bintang
-D. rantai
+Dito memegang satu gambar bintang untuk bermain mencocokkan sila. Ia menyebut gambar itu lambang negara Indonesia secara lengkap. Apa koreksi yang tepat?
 
-**Kunci: D.** Kemanusiaan yang adil dan beradab dilambangkan rantai.
+- **A.** gambar bintang tersebut adalah seluruh perisai dengan lima simbol
+- **B.** bintang merupakan nama semboyan negara
+- **C.** itu satu gambar simbol sila pertama, bukan seluruh Garuda Pancasila
+- **D.** Garuda Pancasila hanya memiliki gambar bintang tanpa bagian lain
 
-## 54. Sedang
+**Kunci: C.** Lambang negara secara keseluruhan mencakup Garuda, perisai dan semboyan. Bintang merupakan bagian dari simbol sila pada perisai.
 
-Beni menggambar padi tanpa kapas untuk kartu sila kelima. Agar simbolnya lengkap, ia perlu menambahkan ...
+## 46. Sedang — ID 66932
 
-A. pohon kelapa
-B. kapas
-C. kepala banteng
-D. rantai sepeda
+Sari melihat gambar pohon besar pada kartu tanpa judul. Ia ingin memastikan bahwa gambar tersebut dimaksudkan sebagai simbol Persatuan Indonesia. Apa petunjuk tambahan yang membantu?
 
-**Kunci: B.** Simbol sila kelima memuat padi dan kapas bersama.
+- **A.** jumlah meja di kelas
+- **B.** warna baju pembuat kartu
+- **C.** tanggal kartu dibawa ke sekolah saja
+- **D.** keterangan bahwa gambar itu pohon beringin dan bagian dari kartu simbol sila ketiga
 
-## 55. Sedang
+**Kunci: D.** Tidak setiap gambar pohon besar merupakan simbol Pancasila. Nama pohon dan konteks kartu membantu mengenali gambar sebagai simbol sila ketiga.
 
-Semua anggota keluarga boleh memberi usul sebelum memilih kegiatan. Nilai bermusyawarah ini paling langsung berkaitan dengan simbol ...
+## 47. Sedang — ID 66934
 
-A. rantai
-B. bintang
-C. beringin
-D. kepala banteng
+Guru menyiapkan lima kartu bunyi sila. Ia meminta satu kartu yang secara langsung memuat kata Kemanusiaan. Gambar yang perlu menyertai kartu itu ialah ...
 
-**Kunci: D.** Kepala banteng melambangkan sila keempat yang berkaitan dengan musyawarah.
+- **A.** kepala banteng
+- **B.** padi dan kapas
+- **C.** rantai
+- **D.** pohon beringin
 
-## 56. Sedang
+**Kunci: C.** Kemanusiaan yang Adil dan Beradab adalah sila kedua. Simbolnya rantai.
 
-Lima kartu simbol sudah benar, tetapi ditempel acak. Yang perlu dilakukan ialah ...
+## 48. Sedang — ID 66936
 
-A. mengubah jumlah sila
-B. menata sesuai urutan sila
-C. menambahkan sila keenam
-D. mengganti semua gambar
 
-**Kunci: B.** Gambarnya sudah benar; urutannya yang perlu ditata.
 
-## 57. Sedang
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-048.png)
 
-Satu anak membawa kartu bintang, satu lagi kartu beringin. Nomor sila mereka berbeda karena ...
 
-A. keduanya sila pertama
-B. bintang sila kelima dan beringin sila kedua
-C. bintang sila pertama dan beringin sila ketiga
-D. semua gambar mewakili sila yang sama
+Kartu A hingga D telah siap untuk kelompok belajar. Agar tersedia satu set lima simbol sila, simbol apa yang masih perlu dibuat?
 
-**Kunci: C.** Setiap simbol memiliki pasangan sila tertentu.
+- **A.** bintang
+- **B.** padi dan kapas
+- **C.** rantai
+- **D.** pohon beringin
 
-## 58. Sedang
+**Kunci: B.** A beringin, B rantai, C bintang, dan D kepala banteng. Simbol padi dan kapas belum ditampilkan.
 
-Tiga nama ditulis: Merah Putih, Indonesia Raya, Garuda Pancasila. Nama yang dipasang di bawah gambar lambang negara ialah ...
+## 49. Sedang — ID 66938
 
-A. ketiganya dipakai sebagai nama yang sama
-B. Indonesia Raya
-C. Merah Putih
-D. Garuda Pancasila
+Sebuah poster menamai gambar kepala banteng sebagai gambar sila Persatuan Indonesia. Judul setiap sila boleh dicetak ulang, tetapi gambar tidak akan diganti. Apa judul tema yang sesuai bagi gambar banteng?
 
-**Kunci: D.** Ketiganya identitas bangsa dengan jenis yang berbeda.
+- **A.** Persatuan Indonesia (sila ketiga)
+- **B.** Ketuhanan Yang Maha Esa (sila pertama)
+- **C.** kemanusiaan (sila kedua)
+- **D.** kerakyatan dan musyawarah (sila keempat)
 
-## 59. Sedang
+**Kunci: D.** Kepala banteng adalah simbol sila keempat. Tema musyawarah dan perwakilan lebih langsung sesuai dengan sila tersebut.
 
-Kartu berlabel sila kedua justru bergambar beringin. Untuk mempertahankan labelnya, gambar perlu diganti menjadi ...
+## 50. Sedang — ID 66940
 
-A. rantai
-B. padi kapas
-C. bintang
-D. kepala banteng
+Raka melihat Garuda Pancasila di ruang kelas dan pada dokumen resmi Indonesia. Teman berkata itu dua lambang negara yang berbeda karena tempatnya tidak sama. Bagaimana menjawabnya?
 
-**Kunci: A.** Label sila kedua harus dipasangkan dengan gambar rantai.
+- **A.** Garuda Pancasila tetap lambang negara yang sama walaupun tampil di tempat atau media berbeda
+- **B.** lambang negara berubah mengikuti nama tempatnya
+- **C.** Garuda pada dokumen adalah lagu kebangsaan
+- **D.** Garuda di kelas hanya dapat mewakili ketua kelas
 
-## 60. Sedang
+**Kunci: A.** Lambang negara dapat digunakan pada berbagai tempat dan dokumen sesuai ketentuan. Tempat penggunaan tidak mengubah identitas Garuda Pancasila.
 
-Ada gambar rantai dan kepala banteng. Keduanya melambangkan sila ...
+## 51. Sedang — ID 66942
 
-A. kedua dan keempat
-B. pertama dan ketiga
-C. ketiga dan kelima
-D. keempat dan kelima
+Bu Guru memberi tema “menghargai manusia dengan adil dan beradab” pada satu kartu. Kelompok harus memasangkan tema yang disebut dengan simbol sila yang sesuai secara langsung. Pilihan yang tepat adalah ...
 
-**Kunci: A.** Rantai untuk sila kedua, kepala banteng untuk sila keempat.
+- **A.** bintang
+- **B.** rantai
+- **C.** beringin
+- **D.** kepala banteng
 
-## 61. Sulit
+**Kunci: B.** Tema tersebut mengacu pada bunyi sila kedua, Kemanusiaan yang Adil dan Beradab. Lambangnya rantai.
 
-Pada papan, simbol sila pertama sampai keempat sudah terpasang: bintang, rantai, beringin, banteng. Simbol yang melengkapi urutan sila kelima ialah ...
+## 52. Sedang — ID 66944
 
-A. Pohon beringin
-B. Padi dan kapas
-C. Bintang
-D. Rantai
+Tia mengenali gambar padi dan kapas sebagai simbol kelima, tetapi menyebut namanya “pohon beringin”. Bagian mana yang perlu dibetulkan?
 
-**Kunci: B.** Padi dan kapas melengkapi urutan sebagai simbol sila kelima.
+- **A.** nomor menjadi tiga; nama beringin dipertahankan
+- **B.** nama gambar; nomor sila kelima tetap benar
+- **C.** nomor menjadi dua dan gambar diganti rantai
+- **D.** kedua informasi sudah sesuai
 
-## 62. Sulit
+**Kunci: B.** Gambar yang dimaksud adalah padi dan kapas. Nomor kelima sudah tepat, tetapi nama gambar yang diucapkan tertukar.
 
-Jati mendapat dua petunjuk: simbol itu berupa tumbuhan dan mewakili sila ketiga. Simbol apa itu?
+## 53. Sedang — ID 66946
 
-A. Bintang
-B. Kepala banteng
-C. Pohon beringin
-D. Padi dan kapas
+Dua keterangan disiapkan untuk gambar Garuda: “tempat lima simbol sila” dan “bagian yang mencengkeram pita”. Pasangannya secara berurutan ialah ...
 
-**Kunci: C.** Petunjuk sila ketiga menunjuk pohon beringin, bukan padi dan kapas di sila kelima.
+- **A.** cakar dan perisai
+- **B.** sayap dan ekor
+- **C.** pita dan paruh
+- **D.** perisai dan cakar
 
-## 63. Sulit
+**Kunci: D.** Kelima lambang sila terdapat pada perisai di dada. Cakar di bagian bawah mencengkeram pita semboyan.
 
-Kartu sila kedua tertukar dengan kartu simbol sila pertama. Agar benar, pasangan mana yang harus dibuat?
+## 54. Sedang — ID 66948
 
-A. Sila satu–rantai dan sila dua–bintang
-B. Sila satu–padi dan sila dua–banteng
-C. Sila satu–beringin dan sila dua–kapas
-D. Sila satu–bintang dan sila dua–rantai
 
-**Kunci: D.** Bintang untuk sila pertama; rantai untuk sila kedua.
 
-## 64. Sulit
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-054.png)
 
-Reno melihat sebuah simbol berkaki empat dengan tanduk pada kartu. Ia juga tahu simbol itu milik sila keempat. Nama simbol yang paling sesuai adalah ...
 
-A. Kepala banteng
-B. Pohon beringin
-C. Padi dan kapas
-D. Rantai
+Kartu ini baru memperlihatkan satu dari dua tumbuhan yang menjadi simbol sila kelima. Gambar apa yang perlu ditambahkan?
 
-**Kunci: A.** Kepala banteng adalah lambang sila keempat.
+- **A.** beringin
+- **B.** kapas
+- **C.** kepala banteng
+- **D.** bintang
 
-## 65. Sulit
+**Kunci: B.** Kartu memperlihatkan padi. Pasangannya dalam simbol sila kelima adalah kapas.
 
-Ada dua kartu tanaman: satu pohon besar dan satu simbol padi bersama kapas. Jika tugasnya mencari simbol sila kelima, kartu mana dipilih?
+## 55. Sedang — ID 66950
 
-A. Tidak satu pun karena tanaman bukan simbol
-B. Gambar padi dan kapas
-C. Pohon besar
-D. Keduanya simbol sila pertama
+Guru menempel tiga kartu berturut-turut: “Ketuhanan Yang Maha Esa”, “Kemanusiaan yang Adil dan Beradab”, dan “Persatuan Indonesia”. Setelah dua kartu pertama dipasangi bintang serta rantai, apa gambar untuk kartu ketiga?
 
-**Kunci: B.** Padi dan kapas menandai sila kelima; pohon beringin untuk sila ketiga.
+- **A.** kepala banteng
+- **B.** padi dan kapas
+- **C.** rantai kedua
+- **D.** pohon beringin
 
-## 66. Sulit
+**Kunci: D.** Kartu ketiga menyebut Persatuan Indonesia. Pohon beringin adalah simbol sila ketiga.
 
-Seorang teman mengira nomor sila ditentukan dari letak gambar di perisai. Bagaimana menjelaskan simbol bintang?
+## 56. Sedang — ID 66952
 
-A. Bintang melambangkan sila kelima.
-B. Bintang bukan bagian dari simbol Pancasila.
-C. Bintang melambangkan sila pertama; nomor sila tidak ditentukan dari letaknya.
-D. Gambar yang paling atas selalu melambangkan sila pertama.
+Di kelas, murid mempunyai usul yang berbeda tentang permainan yang akan dipilih. Mereka tetap bekerja sama sesudah memilih permainan bersama. Bagaimana menghubungkan keadaan itu dengan semboyan pada lambang negara?
 
-**Kunci: C.** Nomor sila tidak ditentukan dari letak gambar. Bintang adalah simbol sila pertama.
+- **A.** agar bersatu, semua pendapat sejak awal harus selalu sama
+- **B.** perbedaan pendapat dapat dihargai sambil menjaga persatuan
+- **C.** semboyan hanya berlaku bagi murid yang menang permainan
+- **D.** perbedaan pendapat berarti tidak boleh bekerja bersama
 
-## 67. Sulit
+**Kunci: B.** Bhinneka Tunggal Ika menekankan kebersamaan di tengah perbedaan. Pendapat berbeda tidak perlu memutus kerja sama.
 
-Manakah yang bukan simbol sila pada perisai Garuda?
+## 57. Sedang — ID 66954
 
-A. Bintang
-B. Rantai
-C. Kepala banteng
-D. Bendera Merah Putih
+Pada kartu sejarah Garuda tercantum 17 untuk setiap sayap dan 8 untuk ekor. Guru menjelaskan kedua angka awal itu melambangkan tanggal dan bulan Proklamasi. Tanggal serta bulan yang dimaksud ialah ...
 
-**Kunci: D.** Merah Putih adalah bendera negara; tiga pilihan lain merupakan simbol sila.
+- **A.** 8 Agustus
+- **B.** 17 Oktober
+- **C.** 17 Agustus
+- **D.** 8 Januari
 
-## 68. Sulit
+**Kunci: C.** Angka 17 melambangkan tanggal 17 dan angka 8 menunjukkan bulan kedelapan, yaitu Agustus. Jumlah bulu lainnya berkaitan dengan tahun 1945.
 
-Empat kelompok sudah memegang simbol bintang, rantai, beringin, dan banteng. Mereka hendak mewakili kelima sila tanpa ada yang sama. Apa yang masih dibutuhkan?
+## 58. Sedang — ID 66956
 
-A. Padi dan kapas untuk sila kelima
-B. Bintang kedua untuk sila kelima
-C. Bendera Merah Putih
-D. Lagu Indonesia Raya
+Nina ingin mewarnai gambar resmi Garuda Pancasila. Ia hanya menemukan kartu satu simbol bintang berwarna emas. Apa yang diperlukan sebelum mewarnai keseluruhan lambang?
 
-**Kunci: A.** Simbol yang belum diwakili adalah padi dan kapas.
+- **A.** bintang itu saja, sebab semua bagian Garuda harus sama dengan bintang
+- **B.** judul lagu Indonesia Raya sebagai pengganti contoh gambar
+- **C.** warna kesukaan Nina saja
+- **D.** contoh resmi lengkap agar warna dan semua bagian dapat diperiksa
 
-## 69. Sulit
+**Kunci: D.** Satu kartu simbol tidak memberikan informasi seluruh warna dan bagian lambang. Contoh resmi lengkap membantu mengenali bentuk dan warna yang sesuai.
 
-Seorang murid mengira Garuda Pancasila adalah nama lagu kebangsaan. Bagaimana menjelaskannya?
+## 59. Sedang — ID 66958
 
-A. Keduanya nama lagu yang sama
-B. Garuda Pancasila adalah lambang negara, sedangkan Indonesia Raya adalah lagu kebangsaan.
-C. Garuda Pancasila adalah bendera; lagu kebangsaan Merah Putih
-D. Garuda adalah sila kelima
+Pada kartu simbol ketiga terdapat satu pohon. Pada simbol kelima terdapat padi bersama kapas. Apa perbedaan keduanya?
 
-**Kunci: B.** Indonesia Raya adalah lagu kebangsaan. Garuda Pancasila adalah lambang negara.
+- **A.** beringin mewakili Persatuan Indonesia; padi dan kapas mewakili Keadilan Sosial
+- **B.** keduanya merupakan dua simbol untuk sila ketiga
+- **C.** padi dan kapas menjadi lambang sila pertama; beringin sila kelima
+- **D.** semua gambar tumbuhan pada kartu pasti mewakili sila yang sama
 
-## 70. Sulit
+**Kunci: A.** Walaupun sama-sama menggunakan gambar tumbuhan, simbol ketiga adalah pohon beringin dan simbol kelima adalah pasangan padi serta kapas.
 
-Urutan kartu simbol yang diminta guru adalah sila 2, sila 4, lalu sila 5. Susunan yang tepat ialah ...
+## 60. Sedang — ID 66960
 
-A. Padi dan kapas, bintang, pohon beringin
-B. Kepala banteng, rantai, bintang
-C. Rantai, kepala banteng, padi dan kapas
-D. Bintang, pohon beringin, rantai
+Mengapa kartu gambar padi dan kapas tidak dipisah menjadi dua nomor sila yang berbeda?
 
-**Kunci: C.** Sila kedua–rantai, sila keempat–kepala banteng, sila kelima–padi dan kapas.
+- **A.** karena kedua tumbuhan bersama-sama mewakili satu sila, yaitu sila kelima
+- **B.** karena padi mewakili sila keenam yang belum dikenal
+- **C.** karena kapas sebenarnya merupakan bagian simbol bintang
+- **D.** karena dua gambar tidak boleh berada dalam satu simbol
 
-## 71. Sulit
+**Kunci: A.** Padi dan kapas membentuk satu lambang sila kelima. Pancasila tidak mempunyai sila tambahan karena terdapat dua tumbuhan pada gambar tersebut.
 
-Tiga simbol tersisa di meja: bintang, padi-kapas, dan pohon beringin. Jika tempat kosong bertuliskan sila ketiga, pilihan yang tepat adalah ...
+## 61. Sulit — ID 9328
 
-A. Bintang
-B. Padi dan kapas
-C. Ketiganya harus ditaruh bersama
-D. Pohon beringin
+Empat catatan tentang Garuda dibuat oleh kelompok. A: lambang negara tanpa semboyan. B: lambang negara dengan perisai lima simbol dan pita Bhinneka Tunggal Ika. C: bendera negara dengan lima simbol. D: lagu kebangsaan dengan pita. Catatan mana menjelaskan keseluruhan yang dipelajari secara tepat?
 
-**Kunci: D.** Pohon beringin adalah simbol sila ketiga.
+- **A.** A
+- **B.** B
+- **C.** C
+- **D.** D
 
-## 72. Sulit
+**Kunci: B.** B memuat jenis identitas, perisai berisi lima simbol sila, dan semboyan yang benar. Ketiga bagian informasi cocok dengan Garuda Pancasila.
 
-Tono menemukan simbol rantai pada bahan belajar. Ia ingin mengetahui apakah itu simbol sila pertama atau kedua. Apa cara yang paling tepat?
+## 62. Sulit — ID 9330
 
-A. Cocokkan dengan kartu pasangan simbol dan sila: rantai untuk sila kedua
-B. Tentukan dari warna bajunya
-C. Tebak berdasarkan ukuran gambar
-D. Tanya teman yang paling cepat menjawab tanpa melihat
+Di lembar kerja tertulis “sila pertama — bintang”, “sila kedua — beringin”, dan “Bhinneka Tunggal Ika — judul lagu kebangsaan”. Dua catatan mana yang perlu dibetulkan?
 
-**Kunci: A.** Pasangan yang dipelajari adalah rantai–sila kedua.
+- **A.** sila pertama menjadi rantai; sila kedua tetap beringin
+- **B.** nama semboyan diubah menjadi Sang Merah Putih; kedua simbol dibiarkan
+- **C.** sila kedua menjadi rantai; Bhinneka Tunggal Ika disebut semboyan
+- **D.** cukup ganti bintang dengan kepala banteng
 
-## 73. Sulit
+**Kunci: C.** Pasangan bintang dan sila pertama sudah benar. Sila kedua dilambangkan rantai, sedangkan Bhinneka Tunggal Ika adalah semboyan negara, bukan nama lagu kebangsaan.
 
-Sebuah perisai latihan memuat bintang, rantai, beringin, banteng, dan simbol kapas saja. Bagian yang kurang lengkap adalah ...
+## 63. Sulit — ID 9332
 
-A. Tidak ada bagian yang perlu diperiksa
-B. Simbol sila kelima perlu memperlihatkan padi dan kapas
-C. Simbol sila pertama harus diganti rantai
-D. Simbol sila ketiga harus jadi bendera
+Kelas membuat tiga sudut belajar: satu bertema persatuan, satu bertema musyawarah, dan satu bertema keadilan sosial. Tiga simbol diletakkan mengikuti urutan tema tersebut. Susunan mana yang cocok?
 
-**Kunci: B.** Simbol sila kelima berupa padi dan kapas, bukan kapas saja.
+- **A.** rantai, bintang, padi dan kapas
+- **B.** kepala banteng, beringin, bintang
+- **C.** padi dan kapas, rantai, beringin
+- **D.** beringin, kepala banteng, padi dan kapas
 
-## 74. Sulit
+**Kunci: D.** Persatuan Indonesia adalah sila ketiga dengan simbol beringin. Musyawarah merupakan tema utama sila keempat berlambang kepala banteng. Keadilan sosial adalah sila kelima dengan simbol padi dan kapas.
 
-Dua simbol berbeda: satu menunjukkan kepala banteng, satu menunjukkan pohon beringin. Jika petunjuknya “sila yang gambarnya hewan”, mana yang dipilih?
+## 64. Sulit — ID 9334
 
-A. Keduanya tanaman
-B. Keduanya simbol sila pertama
-C. Kepala banteng
-D. Pohon beringin
+Ira melihat gambar seekor banteng utuh pada buku hewan. Ia ingin membuat kartu simbol Pancasila yang sesuai, bukan sekadar gambar hewan. Bagian tubuh manakah yang perlu ditampilkan, dan untuk sila mana?
 
-**Kunci: C.** Banteng adalah hewan; simbol tersebut berkaitan dengan sila keempat.
+- **A.** kepala banteng untuk sila keempat
+- **B.** seluruh tubuh banteng untuk sila kedua
+- **C.** tanduk banteng saja untuk sila pertama
+- **D.** kaki banteng untuk sila kelima
 
-## 75. Sulit
+**Kunci: A.** Simbol sila keempat pada perisai berupa kepala banteng, bukan seluruh tubuh banteng atau bagian kaki dan tanduk saja.
 
-Pada kartu tidak tertulis nomor sila. Simbol rantai tampak, lalu ada pilihan sila 1, sila 2, dan sila 5. Nomor mana yang tepat?
+## 65. Sulit — ID 9336
 
-A. Sila 1
-B. Sila 5
-C. Ketiganya sama
-D. Sila 2
 
-**Kunci: D.** Rantai menunjukkan sila kedua.
 
-## 76. Sulit
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-065.png)
 
-Damar menempel bintang pada sila kelima dan padi-kapas pada sila pertama. Bagaimana memperbaiki dua pasangan itu?
 
-A. Tukar keduanya: bintang ke sila satu, padi-kapas ke sila lima
-B. Tukar dengan rantai dan banteng
-C. Hapus seluruh simbol
-D. Biarkan sebab semua simbol dapat dipertukarkan
+Kartu tidak disusun menurut nomor sila. Guru hendak mengambil simbol bagi sila pertama, ketiga, lalu kelima. Urutan huruf mana yang tepat?
 
-**Kunci: A.** Bintang adalah sila pertama dan padi-kapas sila kelima.
+- **A.** A, C, D
+- **B.** C, E, B
+- **C.** C, D, B
+- **D.** E, A, B
 
-## 77. Sulit
+**Kunci: B.** C menunjukkan bintang (1); E pohon beringin (3); B padi dan kapas (5). Jadi urutannya C, E, B.
 
-Apa perbedaan Garuda Pancasila dan simbol-simbol sila pada perisainya?
+## 66. Sulit — ID 9338
 
-A. Indonesia Raya adalah lambang di dada Garuda
-B. Garuda Pancasila adalah lambang negara; bintang, rantai, dan lainnya adalah simbol sila
-C. Bintang adalah lagu kebangsaan
-D. Merah Putih adalah gambar sila keempat
+Pada penjelasan Garuda, angka lima dipakai untuk jumlah sila, sedangkan angka 17, 8, 19, dan 45 berkaitan dengan bulu-bulunya. Teman berkata angka 17 menjadikan Pancasila memiliki 17 sila. Apa tanggapan yang tepat?
 
-**Kunci: B.** Garuda menjadi lambang negara dan perisainya memuat simbol-simbol sila.
+- **A.** setiap bulu merupakan simbol sila baru
+- **B.** Pancasila mempunyai lima sila hanya ketika 17 bulu tidak digambar
+- **C.** angka bulu melambangkan tanggal kemerdekaan; jumlah sila tetap lima
+- **D.** angka 17 merupakan jumlah ruang pada perisai
 
-## 78. Sulit
+**Kunci: C.** Jumlah bulu mempunyai makna sejarah Proklamasi Kemerdekaan. Lima ruang simbol pada perisai menunjukkan lima sila; keduanya berbeda.
 
-Seseorang mengingat “padi dan kapas” tetapi lupa apakah nomor tiga atau lima. Petunjuk lain mengatakan simbol itu melengkapi urutan terakhir. Nomor yang tepat adalah ...
+## 67. Sulit — ID 9340
 
-A. Dua
-B. Tiga
-C. Lima
-D. Satu
+Dalam kartu belajar, keterangan “17 pada masing-masing sayap; 8 pada ekor; 19 pada pangkal ekor; 45 pada leher” dibaca sebagai angka sejarah. Tanggal sejarah manakah yang dilambangkan?
 
-**Kunci: C.** Padi dan kapas adalah simbol sila kelima.
+- **A.** 17 Agustus 4519
+- **B.** 8 Agustus 1945
+- **C.** 17 Oktober 1945
+- **D.** 17 Agustus 1945
 
-## 79. Sulit
+**Kunci: D.** Angka 17 dan 8 merujuk tanggal dan bulan. Angka 19 dan 45 digabung menjadi tahun 1945.
 
-Dalam permainan mencocokkan, ada empat pasangan benar dan satu pasangan salah: bintang–1, rantai–2, beringin–3, banteng–4, padi-kapas–4. Pasangan mana perlu diperbaiki?
+## 68. Sulit — ID 9342
 
-A. Bintang harus dipasangkan dengan sila 2
-B. Rantai harus dipasangkan dengan sila 3
-C. Beringin harus dipasangkan dengan sila 1
-D. Padi dan kapas harus dipasangkan dengan sila 5
+Guru meminta satu gambar yang menunjukkan lambang negara lengkap dan satu kartu yang menunjukkan simbol sila pertama. Dito memilih gambar Garuda dengan perisai dan pita, lalu satu kartu bintang. Santi memilih dua gambar bintang. Mana rencana yang memenuhi kedua tugas?
 
-**Kunci: D.** Padi dan kapas adalah simbol sila kelima.
+- **A.** rencana Dito
+- **B.** rencana Santi
+- **C.** keduanya karena setiap bintang adalah gambar Garuda lengkap
+- **D.** tidak keduanya, karena bintang bukan simbol Pancasila
 
-## 80. Sulit
+**Kunci: A.** Dito membedakan lambang negara sebagai keseluruhan dan simbol salah satu sila sebagai bagian. Santi belum menyediakan gambar keseluruhan lambang.
 
-Guru menyebut “simbol di perisai” dan “burung yang menjadi lambang negara”. Apa jawaban yang membedakan keduanya?
+## 69. Sulit — ID 9344
 
-A. Simbol sila ada pada perisai; burung pada lambang negara adalah Garuda
-B. Keduanya adalah lagu Indonesia Raya
-C. Simbol sila adalah bendera; burungnya Merah Putih
-D. Tidak ada perbedaan sama sekali
+Guru meminta dua kelompok membuat pajangan bertema semboyan pada pita Garuda. Satu kelompok menulis “Berbeda-beda, tetap satu” dan membuka tempat untuk karya semua teman. Kelompok lain menulis “Satu bangsa, semua harus punya hobi yang sama” dan hanya menerima satu jenis karya. Apa penilaian yang tepat?
 
-**Kunci: A.** Perisai memuat simbol-simbol sila, sedangkan Garuda adalah burung pada lambang negara.
+- **A.** kelompok kedua lebih tepat karena perbedaan selalu memecah persatuan
+- **B.** kelompok pertama lebih sesuai dengan makna Bhinneka Tunggal Ika
+- **C.** keduanya tepat karena lambang negara tidak berhubungan dengan persatuan
+- **D.** keduanya salah karena semboyan hanya menyebut nama burung
 
-## 81. Sulit
+**Kunci: B.** Kelompok pertama menjaga kebersamaan tanpa menghapus keberagaman. Kelompok kedua keliru mengartikan persatuan sebagai kewajiban memiliki hobi yang sama.
 
-Lima kartu sudah berurutan, tetapi simbol sila kedua dan ketiga tertukar. Perbaikan paling tepat ialah ...
+## 70. Sulit — ID 9346
 
-A. membuang kepala banteng
-B. menukar letak rantai dan beringin
-C. mengganti semua label menjadi satu
-D. menukar bintang dan padi kapas
+Kartu X membahas sila tentang kemanusiaan, sedangkan kartu Y membahas sila tentang keadilan sosial. Dua gambar terlepas dari kartu-kartu itu. Mana pasangan X dan Y yang tepat?
 
-**Kunci: B.** Hanya rantai dan beringin yang perlu dipertukarkan.
+- **A.** X beringin; Y kepala banteng
+- **B.** X padi dan kapas; Y rantai
+- **C.** X rantai; Y padi dan kapas
+- **D.** X bintang; Y beringin
 
-## 82. Sulit
+**Kunci: C.** Kemanusiaan yang Adil dan Beradab adalah sila kedua berlambang rantai. Keadilan Sosial bagi Seluruh Rakyat Indonesia adalah sila kelima berlambang padi dan kapas.
 
-Rani memiliki bintang, rantai, dan kepala banteng. Dua gambar apa yang kurang agar kelima simbol lengkap?
+## 71. Sulit — ID 9348
 
-A. beringin serta padi-kapas
-B. dua kepala banteng
-C. bintang serta rantai
-D. kepala banteng serta bintang
+Papan pameran memuat “Sang Merah Putih”, “Garuda Pancasila”, “Indonesia Raya” dan “Bhinneka Tunggal Ika”. Guru meminta judul tiga sudut: bendera, lambang, lagu kebangsaan. Keterangan mana dipasang pada sudut masing-masing, sedangkan satu nama disiapkan untuk sudut semboyan?
 
-**Kunci: A.** Simbol yang belum ada adalah beringin untuk sila ketiga serta padi-kapas untuk sila kelima.
+- **A.** Garuda Pancasila, Sang Merah Putih, Bhinneka Tunggal Ika; Indonesia Raya disiapkan untuk semboyan
+- **B.** Indonesia Raya, Garuda Pancasila, Sang Merah Putih; Bhinneka Tunggal Ika disiapkan untuk semboyan
+- **C.** Sang Merah Putih, Indonesia Raya, Garuda Pancasila; Bhinneka Tunggal Ika disiapkan untuk semboyan
+- **D.** Sang Merah Putih, Garuda Pancasila, Indonesia Raya; Bhinneka Tunggal Ika disiapkan untuk semboyan
 
-## 83. Sulit
+**Kunci: D.** Nama-nama tersebut memiliki kedudukan berbeda sebagai identitas Indonesia. Bendera Sang Merah Putih, lambang Garuda Pancasila, lagu kebangsaan Indonesia Raya, dan semboyan Bhinneka Tunggal Ika.
 
-Tiga kartu berlabel 1, 3, dan 5 akan dipasangkan. Urutan gambar yang benar ialah ...
+## 72. Sulit — ID 9350
 
-A. bintang, beringin, padi-kapas
-B. rantai, bintang, banteng
-C. beringin, rantai, bintang
-D. padi-kapas, banteng, rantai
+Dari lima gambar pada perisai, guru ingin memilih simbol yang berupa tumbuhan tetapi bukan lambang sila kelima. Apa simbol yang tersisa, dan apa bunyi silanya?
 
-**Kunci: A.** Ketiga nomor tersebut sesuai dengan bintang, beringin, serta padi-kapas.
+- **A.** pohon beringin — Persatuan Indonesia
+- **B.** padi dan kapas — Persatuan Indonesia
+- **C.** bintang — Ketuhanan Yang Maha Esa
+- **D.** rantai — Kemanusiaan yang Adil dan Beradab
 
-## 84. Sulit
+**Kunci: A.** Simbol berbentuk tumbuhan ditemukan pada sila ketiga dan kelima. Jika simbol sila kelima dikeluarkan, tersisa pohon beringin dengan bunyi Persatuan Indonesia.
 
-Kartu A berlabel sila keempat dan bergambar beringin. Kartu B berlabel sila ketiga dan bergambar banteng. Tanpa mengganti gambar, bagaimana memperbaikinya?
+## 73. Sulit — ID 9352
 
-A. menukar label kedua kartu
-B. menambah dua gambar bintang
-C. menukar warna meja
-D. menghapus semua label
+Pada satu kartu Garuda, gambar pita masih jelas tetapi tulisan semboyan terpotong karena kertas robek. Kartu lain utuh tetapi nama lambangnya tertulis Indonesia Raya. Guru menyiapkan salinan resmi sebagai acuan. Perbaikan mana tepat?
 
-**Kunci: A.** Beringin perlu label ketiga, sedangkan banteng label keempat.
+- **A.** ganti kedua semboyan menjadi Indonesia Raya
+- **B.** siapkan pengganti kartu yang robek dengan semboyan lengkap; betulkan nama kartu kedua menjadi Garuda Pancasila
+- **C.** hapus nama dari semua kartu karena satu kartu robek
+- **D.** cukup warnai kartu robek tanpa melengkapi tulisan; biarkan nama kedua
 
-## 85. Sulit
+**Kunci: B.** Kartu pertama bermasalah pada kelengkapan fisik tulisan. Kartu kedua bermasalah pada nama lambang. Setiap masalah memerlukan perbaikan yang sesuai dengan contoh resmi.
 
-Guru meminta dua simbol yang nomor silanya berada sebelum sila ketiga. Pilihan yang memenuhi ialah ...
+## 74. Sulit — ID 9354
 
-A. bintang dan padi-kapas
-B. bintang dan rantai
-C. beringin dan banteng
-D. banteng dan padi-kapas
 
-**Kunci: B.** Nomor sebelum tiga adalah satu dan dua, yaitu bintang dan rantai.
 
-## 86. Sulit
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-074.png)
 
-Dari lima simbol, Raka mengelompokkan bintang dan rantai sebagai sila pertama-kedua. Kelompok tiga simbol sisanya harus berisi ...
 
-A. beringin, kepala banteng, padi-kapas
-B. rantai, banteng, bintang
-C. bintang, beringin, rantai
-D. dua bintang dan satu rantai
+Tiga kartu menunjukkan sebagian dari urutan sila. Untuk melengkapi urutan sila 1–5 tanpa mengulang gambar, dua kartu mana yang harus ditambahkan?
 
-**Kunci: A.** Tiga simbol yang tersisa mewakili sila ketiga sampai kelima.
+- **A.** 1 — rantai dan 5 — kepala banteng
+- **B.** 2 — bintang dan 4 — padi serta kapas
+- **C.** 1 — bintang dan 5 — padi serta kapas
+- **D.** 3 — beringin dan 5 — bintang
 
-## 87. Sulit
+**Kunci: C.** Kartu 2 rantai, 3 beringin, dan 4 kepala banteng sudah lengkap. Yang belum ada adalah simbol sila pertama dan kelima.
 
-Ada label sila pertama, kedua, dan ketiga. Kartu rantai sudah benar. Bintang dan beringin tertukar. Apa yang dipertahankan saat memperbaiki?
+## 75. Sulit — ID 9356
 
-A. beringin pada sila pertama
-B. semua letak yang salah
-C. bintang pada sila ketiga
-D. pasangan rantai dengan sila kedua
+Guru menerangkan bahwa bintang berada di tengah perisai, tetapi bintang mewakili sila pertama. Seorang teman menyangka simbol paling atas selalu nomor satu. Apa kesimpulan terbaik?
 
-**Kunci: D.** Pasangan yang sudah benar tidak perlu diubah.
+- **A.** semua simbol yang berada di tengah harus bernomor tiga
+- **B.** bintang merupakan sila kelima karena letaknya di tengah
+- **C.** sila pertama berpindah setiap kali gambar diputar
+- **D.** nomor sila ditentukan oleh pasangan resmi simbol dan sila, bukan urutan tempat teratas pada gambar
 
-## 88. Sulit
+**Kunci: D.** Susunan pada perisai tidak sama dengan barisan kartu dari awal sampai akhir. Bintang tetap melambangkan sila pertama walaupun berada di tengah perisai.
 
-Dina berkata semua gambar di perisai harus sama karena bangsanya satu. Tanggapan yang tepat ialah ...
+## 76. Sulit — ID 9358
 
-A. Pancasila tidak memiliki kesatuan
-B. jumlah simbol harus satu saja
-C. setiap simbol milik negara berbeda
-D. simbol berbeda mewakili lima sila dalam satu Pancasila
+Kartu A menampilkan urutan angka 17, 8, 19, 45 dari bulu Garuda. Kartu B bertuliskan “17 Agustus 1945: Proklamasi Kemerdekaan”. Apa alasan kedua kartu dapat dipasang berdampingan?
 
-**Kunci: D.** Lima simbol berbeda tetap menjadi bagian satu lambang dan dasar negara.
+- **A.** angka bulu Garuda mengingatkan tanggal Proklamasi yang tertulis pada kartu B
+- **B.** keduanya menunjukkan jumlah sila Pancasila
+- **C.** tanggal pada kartu B adalah jumlah mata rantai yang digambar pada kartu A
+- **D.** kedua kartu merupakan judul lagu yang sama
 
-## 89. Sulit
+**Kunci: A.** Jumlah bulu pada bagian Garuda melambangkan tanggal kemerdekaan. Kartu A berupa petunjuk angka, kartu B menjelaskan makna tanggalnya.
 
-Kartu 1 bintang, kartu 2 rantai, kartu 3 beringin, kartu 4 banteng. Jika guru meminta simbol sila terakhir, apa yang masih harus dibuat?
+## 77. Sulit — ID 9360
 
-A. bintang kedua
-B. pohon kelapa
-C. padi dan kapas
-D. rantai kedua
+Dalam kelompok belajar, dua anak berasal dari daerah berbeda. Satu sudah hafal semua simbol, yang lain belum. Guru ingin keduanya belajar dengan semangat Bhinneka Tunggal Ika tanpa membiarkan gambar diberi label salah. Apa rencana yang memenuhi kedua tujuan?
 
-**Kunci: C.** Simbol terakhir dalam urutan lima sila adalah padi dan kapas.
+- **A.** hanya anak yang hafal boleh mengerjakan; temannya menunggu tanpa belajar
+- **B.** belajar bersama, saling membantu memeriksa gambar dan menghargai asal daerah masing-masing
+- **C.** biarkan semua label salah karena setiap orang bebas memilih
+- **D.** pilih satu anak berdasarkan daerahnya sebagai pemilik lambang
 
-## 90. Sulit
+**Kunci: B.** Persatuan dalam keberagaman berjalan bersama ketepatan belajar. Anak yang sudah paham dapat menolong temannya memeriksa simbol tanpa merendahkan perbedaan.
 
-Kiki ingin membuat dua pasangan yang sama-sama benar. Pilihan yang sesuai ialah ...
+## 78. Sulit — ID 9362
 
-A. sila kedua–bintang dan sila pertama–padi
-B. sila kedua–rantai dan sila kelima–padi kapas
-C. sila pertama–rantai dan sila ketiga–bintang
-D. sila keempat–beringin dan sila kelima–banteng
+Dalam pameran, kartu A menampilkan beras dan kain, kartu B menampilkan padi serta kapas sebagai simbol sila kelima. Seorang teman mengatakan kartu A adalah lambang negara lengkap karena maknanya mirip. Apa jawaban tepat?
 
-**Kunci: B.** Kedua pasangan pada jawaban benar sesuai nomor dan simbolnya.
+- **A.** kartu A dan B merupakan dua lambang negara yang berbeda
+- **B.** kartu A adalah lambang sila pertama; B adalah semboyan negara
+- **C.** kartu A menunjukkan contoh kebutuhan; kartu B mengilustrasikan simbol sila kelima, keduanya bukan gambar lengkap Garuda
+- **D.** kartu A menggantikan seluruh simbol dalam perisai
 
-## 91. Sulit
+**Kunci: C.** Beras dan kain adalah contoh kebutuhan pangan dan sandang. Padi dan kapas melambangkan kesejahteraan sebagai satu simbol sila, bukan keseluruhan lambang Garuda.
 
-Simbol sila di antara rantai dan kepala banteng pada urutan yang benar ialah ...
+## 79. Sulit — ID 9364
 
-A. pohon beringin
-B. bintang
-C. padi dan kapas
-D. rantai lain
+Kartu pertama berlabel sila ketiga dan bergambar pohon beringin. Kartu kedua berlabel sila kelima dan bergambar pohon beringin. Guru meminta satu kartu diperbaiki tanpa mengubah nomor yang tertulis. Apa yang dilakukan?
 
-**Kunci: A.** Urutannya sila kedua rantai, ketiga beringin, keempat kepala banteng.
+- **A.** pertahankan kartu kedua; ubah gambar kartu pertama menjadi kepala banteng
+- **B.** ganti gambar keduanya dengan bintang
+- **C.** ubah kedua nomor menjadi tiga meskipun diminta tetap
+- **D.** pertahankan kartu pertama; ubah gambar kartu kedua menjadi padi dan kapas
 
-## 92. Sulit
+**Kunci: D.** Kartu pertama sesuai dengan sila ketiga. Sila kelima memiliki simbol padi dan kapas, sehingga hanya gambar kartu kedua perlu diganti.
 
-Kelompok memiliki gambar yang benar, tetapi label urutannya 1, 2, 4, 3, 5. Jika gambar tetap mengikuti urutan sila, label mana ditukar?
+## 80. Sulit — ID 9366
 
-A. 1 dan 2
-B. 3 dan 4
-C. 2 dan 5
-D. 1 dan 5
+Tiga kartu menunjukkan konsep “Garuda Pancasila”, “perisai di dada”, dan “simbol bintang”. Bagaimana hubungan ketiganya?
 
-**Kunci: B.** Kesalahan hanya terjadi pada label ketiga dan keempat.
+- **A.** perisai adalah bagian dari Garuda Pancasila; bintang salah satu simbol di dalam perisai
+- **B.** Garuda Pancasila merupakan bagian dari bintang; perisai negara lain
+- **C.** bintang adalah nama lain perisai; Garuda nama lagunya
+- **D.** ketiganya tidak memiliki hubungan karena bentuknya berbeda
 
-## 93. Sulit
+**Kunci: A.** Garuda Pancasila adalah lambang keseluruhan. Perisai di dadanya memuat lima simbol, termasuk bintang untuk sila pertama.
 
-Dua teman menyebut nama lambang dan lagu kebangsaan secara terbalik. Penjelasan yang memperbaiki keduanya ialah ...
+## 81. Sulit — ID 66962
 
-A. Merah Putih nama kedua hal itu
-B. Garuda Pancasila lambang negara, Indonesia Raya lagu kebangsaan
-C. keduanya bendera negara
-D. keduanya lagu kebangsaan
+Guru ingin keterangan untuk pameran menyebutkan bentuk burung, nama semboyan, dan tempat lima simbol. Pilihan mana tidak menukar ketiga informasi itu?
 
-**Kunci: B.** Penjelasan memisahkan jenis identitas bangsa dengan tepat.
+- **A.** Garuda; Indonesia Raya; pita
+- **B.** Garuda; Bhinneka Tunggal Ika; perisai
+- **C.** Banteng; Bhinneka Tunggal Ika; sayap
+- **D.** Beringin; Sang Merah Putih; perisai
 
-## 94. Sulit
+**Kunci: B.** Burung pada lambang adalah Garuda. Pitanya memuat Bhinneka Tunggal Ika, dan perisainya memuat lima simbol sila.
 
-Lima kartu akan disimpan dalam dua map: sila 1–2 dan sila 3–5. Map kedua seharusnya memuat ...
+## 82. Sulit — ID 66964
 
-A. bintang dan kepala banteng
-B. rantai dan padi-kapas
-C. bintang dan rantai
-D. beringin, kepala banteng, padi-kapas
+Tono menerima dua foto. Foto pertama menunjukkan lambang Garuda Pancasila di dinding sekolah dengan perisai dan pita yang tampak jelas. Foto kedua menunjukkan gambar burung berwarna kuning tanpa perisai atau pita. Ia mengatakan keduanya pasti lambang negara karena warna burungnya sama. Apa perbaikan cara mengenalinya?
 
-**Kunci: D.** Map kedua memuat tiga simbol untuk sila ketiga sampai kelima.
+- **A.** perhatikan nama dan bentuk lengkap, bukan hanya warna burung
+- **B.** cukup pilih gambar yang warnanya paling terang
+- **C.** setiap burung kuning otomatis menjadi lambang negara
+- **D.** jumlah foto menentukan apakah lambangnya benar
 
-## 95. Sulit
+**Kunci: A.** Warna adalah salah satu ciri, tetapi Garuda Pancasila memiliki bagian-bagian tertentu. Gambar seekor burung berwarna kuning saja belum membuktikan identitasnya.
 
-Satu kartu rantai diganti kartu bintang sehingga ada dua bintang. Agar kembali lengkap, yang dilakukan ialah ...
+## 83. Sulit — ID 66966
 
-A. menambah bintang ketiga
-B. mengganti satu bintang dengan rantai
-C. mengganti padi kapas dengan bintang
-D. membuang beringin
+Keterangan A berbunyi “lima gambar untuk sila-sila Pancasila”. Keterangan B berbunyi “tulisan yang menyatakan persatuan dalam keberagaman”. Di bagian lambang mana keterangan A dan B ditempatkan?
 
-**Kunci: B.** Rantai yang hilang dikembalikan dengan mengganti bintang berlebih.
+- **A.** A pada perisai, B pada pita semboyan
+- **B.** A pada pita, B pada perisai
+- **C.** A pada sayap, B pada ekor
+- **D.** A pada cakar, B pada paruh
 
-## 96. Sulit
+**Kunci: A.** Perisai menampung simbol kelima sila. Pita yang dicengkeram Garuda memuat tulisan Bhinneka Tunggal Ika.
 
-Guru meminta simbol sila keempat tanpa menyebut nama gambarnya. Petunjuknya, “Letaknya setelah sila Persatuan Indonesia.” Pilihan yang tepat ialah ...
+## 84. Sulit — ID 66968
 
-A. bintang
-B. pohon beringin
-C. kepala banteng
-D. rantai
+Raka mengamati gambar lambang resmi. Ia menemukan bintang di tengah dan pohon beringin pada ruang lain. Saat menata kartu satu per satu, guru meminta bintang diikuti rantai kemudian beringin. Mengapa urutan ini tetap benar walaupun letak gambar pada perisai tidak berupa satu baris?
 
-**Kunci: C.** Sesudah sila ketiga ialah sila keempat yang bersimbol kepala banteng.
+- **A.** urutan kartu mengikuti nomor sila satu, dua, dan tiga
+- **B.** urutan sah hanya jika semua simbol berada di tengah perisai
+- **C.** urutan harus mengikuti warna latar yang paling terang
+- **D.** nomor sila berubah ketika simbol dibuat pada kartu
 
-## 97. Sulit
+**Kunci: A.** Kartu diberi urutan menurut sila yang diwakilinya: bintang (1), rantai (2), dan beringin (3). Letak gambar pada perisai tidak mengubah nomor sila.
 
-Roni menyusun bintang, rantai, beringin, padi-kapas, banteng. Dua kartu akhir perlu ditukar karena ...
+## 85. Sulit — ID 66970
 
-A. kepala banteng sila keempat dan padi-kapas sila kelima
-B. beringin harus di tempat terakhir
-C. padi-kapas sila pertama
-D. banteng bukan simbol Pancasila
+Saat merapikan kelas, Sari melihat kartu kepala banteng tertukar dengan kartu beringin pada papan belajar. Ia tidak tahu siapa yang memindahkannya. Bagaimana membantu kelas memperbaiki papan tanpa menuduh teman?
 
-**Kunci: A.** Urutan sila keempat dan kelima perlu diperbaiki.
+- **A.** menuduh anak yang berdiri paling dekat meskipun belum tahu penyebabnya
+- **B.** periksa label sila dan kembalikan kartu ke pasangan yang benar bersama guru
+- **C.** biarkan kedua kartu tertukar sampai pelakunya ditemukan
+- **D.** ganti semua gambar dengan kepala banteng supaya tidak perlu memeriksa
 
-## 98. Sulit
+**Kunci: B.** Kepala banteng untuk sila keempat, beringin untuk sila ketiga. Kesalahan pasangan dapat diperbaiki tanpa menyimpulkan siapa yang sengaja melakukannya.
 
-Nala ingin mengingat lambang negara tanpa menyamakan semua identitas bangsa. Pernyataan yang tepat ialah ...
+## 86. Sulit — ID 66972
 
-A. Garuda Pancasila memuat perisai, Merah Putih adalah bendera
-B. Merah Putih adalah lagu dengan perisai
-C. Indonesia Raya adalah nama bendera
-D. semua identitas bangsa berupa burung
+Kartu belajar berjudul “Garuda Pancasila” hanya memperlihatkan perisai dengan lima simbol. Tia diminta menjelaskan bagian utama yang belum tampak agar kartu menjadi gambaran lambang lengkap. Apa yang perlu disebutkan?
 
-**Kunci: A.** Garuda Pancasila dan Merah Putih memiliki jenis dan bentuk berbeda.
+- **A.** burung Garuda dan pita semboyan yang dicengkeram cakarnya
+- **B.** padi dan kapas saja, sebab keduanya bukan simbol di perisai
+- **C.** enam simbol baru di luar perisai
+- **D.** bendera dan pengulangan gambar bintang sebagai sayap
 
-## 99. Sulit
+**Kunci: A.** Perisai adalah bagian penting, tetapi lambang lengkap juga mencakup burung Garuda dan pita Bhinneka Tunggal Ika.
 
-Kelompok selesai menggambar lima simbol, tetapi satu anak menamai pohon beringin sebagai sila kelima. Bagaimana memberi koreksi lengkap?
+## 87. Sulit — ID 66974
 
-A. ganti nama Pancasila menjadi tiga sila
-B. hapus semua gambar yang benar
-C. jelaskan beringin sila ketiga dan padi-kapas sila kelima
-D. katakan semua pohon sila kelima
+Guru menyebut dua petunjuk tentang sebuah simbol: mempunyai gambar bahan pangan dan bahan sandang; mewakili sila yang membicarakan keadilan sosial. Kelompok mana memberi nama serta nomor yang tepat?
 
-**Kunci: C.** Koreksi menjelaskan posisi simbol yang keliru sekaligus pasangan sila kelima yang benar.
+- **A.** pohon beringin, sila ketiga
+- **B.** rantai, sila kedua
+- **C.** padi dan kapas, sila ketiga
+- **D.** padi dan kapas, sila kelima
 
-## 100. Sulit
+**Kunci: D.** Kedua petunjuk mengarah pada padi dan kapas. Simbol tersebut berpasangan dengan sila kelima, bukan sila ketiga yang bersimbol beringin.
 
-Ada tiga kartu: X rantai, Y banteng, Z padi-kapas. Jika diurutkan menurut nomor sila dari kecil ke besar, hasilnya ...
+## 88. Sulit — ID 66976
 
-A. X, Z, Y
-B. X, Y, Z
-C. Y, X, Z
-D. Z, Y, X
+Kelas hendak membuat dua kartu. Kartu X bertema “tetap rukun meskipun berbeda daerah”; kartu Y bertema “mendengarkan usul sebelum memilih bersama”. Guru ingin memakai simbol sila yang paling langsung sesuai tema yang disebut. Apa gambar X dan Y?
 
-**Kunci: B.** Nomor sila ketiganya adalah 2, 4, dan 5 sehingga urutannya X, Y, Z.
+- **A.** X kepala banteng, Y pohon beringin
+- **B.** X bintang, Y padi dan kapas
+- **C.** X rantai, Y bintang
+- **D.** X pohon beringin, Y kepala banteng
+
+**Kunci: D.** Tema X menekankan persatuan, sila ketiga berlambang beringin. Tema Y menekankan musyawarah, sila keempat berlambang kepala banteng.
+
+## 89. Sulit — ID 66978
+
+Di kartu keterangan Garuda tertulis “bulu setiap sayap 17, bulu ekor 8, bulu pangkal ekor 45, bulu leher 19”. Guru menunjukkan contoh resmi. Apa yang perlu dilakukan agar angka membentuk petunjuk tanggal yang benar?
+
+- **A.** tukar keterangan 17 dan 8; pangkal ekor dan leher tetap
+- **B.** ganti semua angka menjadi 17
+- **C.** tukar keterangan 45 dan 19; sayap dan ekor tetap
+- **D.** tukar keterangan sayap dan leher saja
+
+**Kunci: C.** Jumlah resmi pada pangkal ekor 19 dan pada leher 45. Keterangan sayap 17 serta ekor 8 sudah sesuai.
+
+## 90. Sulit — ID 66980
+
+
+
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-090.png)
+
+
+Tempat A sampai E dimaksudkan untuk sila 1 sampai 5 berturut-turut. A, D, dan E sudah benar, tetapi B dan C belum sesuai. Bagaimana betulkan kedua tempat itu?
+
+- **A.** B menjadi bintang, C menjadi rantai
+- **B.** B menjadi rantai, C menjadi pohon beringin
+- **C.** B tetap pohon beringin, C menjadi kepala banteng
+- **D.** B menjadi padi dan kapas, C tetap bintang
+
+**Kunci: B.** B adalah tempat sila kedua, sehingga harus bergambar rantai. C tempat sila ketiga, sehingga harus bergambar beringin. A bintang, D kepala banteng, E padi dan kapas sudah benar.
+
+## 91. Sulit — ID 66982
+
+Sebuah bahan belajar memperlihatkan bintang emas serta pohon hijau sebagai contoh gambar simbol Pancasila. Teman menyimpulkan seluruh burung Garuda resmi berwarna hijau karena ada pohon hijau pada perisai. Apa yang perlu diperbaiki?
+
+- **A.** warna gambar simbol dan warna tubuh Garuda dibedakan; tubuh Garuda resmi berwarna kuning emas
+- **B.** seluruh tubuh Garuda diberi warna hijau agar cocok dengan pohon
+- **C.** bintang tidak perlu dibedakan dari tubuh Garuda
+- **D.** warna Garuda berubah mengikuti warna setiap kartu yang diangkat
+
+**Kunci: A.** Gambar pada perisai memiliki bentuk dan warna masing-masing. Burung Garuda sendiri menggunakan warna pokok kuning emas.
+
+## 92. Sulit — ID 66984
+
+Kartu sejarah memiliki dua keterangan: “angka 17, 8, 19, 45 mengingatkan tanggal 17 Agustus 1945” dan “garis hitam tebal melukiskan khatulistiwa”. Bagian mana pada lambang yang berkaitan dengan keterangan pertama dan kedua?
+
+- **A.** pita semboyan; warna kuning emas burung
+- **B.** jumlah bulu Garuda; garis pada perisai
+- **C.** garis pada perisai; jumlah huruf Indonesia Raya
+- **D.** lima simbol sila; nama pembuat kartu
+
+**Kunci: B.** Makna tanggal Proklamasi ditunjukkan jumlah bulu pada beberapa bagian Garuda. Garis hitam melukiskan khatulistiwa pada perisainya.
+
+## 93. Sulit — ID 66986
+
+Papan pameran berjudul “Bhinneka Tunggal Ika” memiliki catatan bahwa semboyan dikenal melalui ungkapan lama yang pernah dipakai Mpu Tantular. Teman lain menulis bahwa semboyan itu adalah judul lagu ciptaan W.R. Supratman. Apa koreksi yang tepat?
+
+- **A.** Bhinneka Tunggal Ika dan Indonesia Raya adalah dua judul lagu kebangsaan
+- **B.** Bhinneka Tunggal Ika adalah semboyan; W.R. Supratman dikenal sebagai pencipta Indonesia Raya
+- **C.** W.R. Supratman merupakan nama burung pada lambang negara
+- **D.** Mpu Tantular adalah nama salah satu simbol sila
+
+**Kunci: B.** Semboyan Bhinneka Tunggal Ika dikenal melalui ungkapan lama yang dipakai Mpu Tantular. W.R. Supratman menggubah lagu kebangsaan Indonesia Raya, bukan pencipta semboyan itu.
+
+## 94. Sulit — ID 66988
+
+Rani ingin mengetahui arti semboyan pada pita. Deni ingin mengenali bentuk kelima simbol sila. Guru menyediakan catatan makna Bhinneka Tunggal Ika dan contoh resmi perisai. Bagaimana menggunakan kedua sumber sesuai kebutuhan?
+
+- **A.** Rani menghitung bulu; Deni melihat daftar judul lagu
+- **B.** Rani membaca catatan makna; Deni juga tidak perlu melihat bentuk gambar
+- **C.** keduanya memilih warna kesukaan untuk menentukan makna
+- **D.** Rani membaca catatan makna; Deni memeriksa contoh perisai
+
+**Kunci: D.** Catatan menjelaskan arti semboyan, sedangkan contoh perisai memperlihatkan bentuk kelima simbol. Sumber dipilih sesuai informasi yang dicari.
+
+## 95. Sulit — ID 66990
+
+Kelompok membuat pajangan kelas dengan gambar resmi Garuda Pancasila dan kartu hiasan daerah. Mereka ingin menunjukkan persatuan tanpa kehilangan gambar serta tulisan pada lambang. Bagaimana menata pajangan?
+
+- **A.** ganti salah satu simbol dengan hiasan daerah agar semua gambar sama besar
+- **B.** pasang lambang utuh, letakkan hiasan daerah pada bagian sekeliling yang tidak menutupi perisai atau pita
+- **C.** tutupi pita semboyan dengan nama kelompok
+- **D.** gunakan hiasan daerah sebagai pengganti keseluruhan Garuda
+
+**Kunci: B.** Keragaman karya dapat ditampilkan di sekeliling gambar lambang. Bagian resmi seperti perisai dan semboyan tetap dibiarkan utuh.
+
+## 96. Sulit — ID 66992
+
+Seorang teman memasangkan pernyataan “Persatuan Indonesia” dengan kepala banteng karena mengira setiap kegiatan bersama hanya berkaitan dengan musyawarah. Guru meminta pasangan resmi sesuai bunyi sila, bukan sekadar contoh kegiatan. Mana perbaikannya?
+
+- **A.** Persatuan Indonesia adalah sila keempat dengan simbol kepala banteng
+- **B.** Persatuan Indonesia adalah sila kelima dengan simbol padi dan kapas
+- **C.** Persatuan Indonesia adalah sila ketiga dengan simbol pohon beringin
+- **D.** Persatuan Indonesia adalah sila kedua dengan simbol rantai
+
+**Kunci: C.** Pasangan resmi ditentukan oleh bunyi sila yang disebut. Persatuan Indonesia ialah sila ketiga dan simbolnya beringin; contoh kerja bersama dapat mencerminkan lebih dari satu nilai Pancasila.
+
+## 97. Sulit — ID 66994
+
+
+
+![Ilustrasi belajar simbol sila Pancasila](gambar/revisi-garuda-097.png)
+
+
+Empat kartu tersedia. Pilih satu kartu yang telah memuat kedua unsur simbol sila kelima, bukan hanya salah satunya.
+
+- **A.** D
+- **B.** A
+- **C.** B
+- **D.** C
+
+**Kunci: A.** D memperlihatkan padi bersama kapas. A hanya padi, B hanya kapas, dan C pohon beringin.
+
+## 98. Sulit — ID 66996
+
+Guru meminta dua kelompok menyiapkan satu set simbol sila dan satu gambar Garuda lengkap. Kelompok pertama mempunyai lima kartu, tetapi dua kartu sama-sama gambar bintang. Kelompok kedua mempunyai gambar Garuda tanpa pita. Apa yang perlu mereka lakukan sebelum pameran?
+
+- **A.** periksa simbol yang hilang dan ganti kartu bintang berlebih; kelompok kedua mencari gambar lengkap dengan pita semboyan
+- **B.** tambah kartu bintang lagi; kelompok kedua menghapus perisai
+- **C.** kelompok pertama hanya menghitung kartu tanpa memeriksa isi; kelompok kedua membiarkan pita hilang
+- **D.** semua kartu diganti menjadi burung Garuda tanpa perisai
+
+**Kunci: A.** Lima kartu belum menjamin lima simbol berbeda. Set harus diperiksa untuk menemukan gambar yang hilang. Lambang lengkap juga memerlukan pita dengan semboyannya.
+
+## 99. Sulit — ID 66998
+
+Satu kelompok memilih judul “Garuda Pancasila dan Persatuan dalam Perbedaan”. Mereka harus menyebut nama lambang, letak lima simbol, dan semboyan yang sesuai judul. Manakah keterangan yang paling lengkap?
+
+- **A.** Garuda Pancasila adalah bendera dengan semboyan Indonesia Raya.
+- **B.** Garuda Pancasila memiliki lima simbol pada sayap, sedangkan pita menyebut lagu kebangsaan.
+- **C.** Garuda Pancasila mempunyai perisai dengan lima simbol sila dan pita bertuliskan Bhinneka Tunggal Ika.
+- **D.** Bintang merupakan seluruh lambang negara dan Bhinneka Tunggal Ika adalah salah satu bulu.
+
+**Kunci: C.** Keterangan pertama membedakan keseluruhan lambang, perisai, dan semboyan yang menggambarkan persatuan dalam perbedaan.
+
+## 100. Sulit — ID 67000
+
+Laporan kelas menyebutkan lima simbol pada perisai dan empat kelompok angka pada bulu Garuda. Satu murid ingin menjelaskan mengapa kedua hal itu dapat ditemukan dalam satu lambang tanpa menambah jumlah sila. Apa jawaban yang tepat?
+
+- **A.** angka bulu menjadi empat sila tambahan sehingga jumlah sila berubah
+- **B.** lima simbol mewakili sila-sila Pancasila, sedangkan angka bulu mengingatkan sejarah kemerdekaan; keduanya menjadi bagian Garuda Pancasila
+- **C.** lima simbol menggantikan seluruh tanggal kemerdekaan sehingga angka bulu tidak memiliki arti
+- **D.** pita semboyan menjadi simbol keenam karena memuat tulisan
+
+**Kunci: B.** Perisai memuat lima simbol dasar negara. Jumlah bulu mengingatkan tanggal Proklamasi, bukan menambah sila. Kedua unsur berbeda makna namun berada dalam lambang yang sama.

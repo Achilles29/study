@@ -12,3 +12,13 @@
 10. Pemeriksaan mandiri: `python3 verifikasi_model.py`. Ada 32 pemeriksaan model pada 31 butir berbeda, termasuk satu contoh nonbulat tambahan. Sembilan butir sulit lainnya dinilai melalui pembacaan konsep/sumber, bukan dipaksakan menjadi hitungan.
 11. SHA-256 CSV: `97b7442765ac7a653a92eeaeea2cbe411293426c93ae703a977123593f2a8265`.
 12. Status: kurasi dan impor selesai; 100 soal aktif, dengan baca balik cocok 100/100. Bukti: [rekam impor](import-receipt.json).
+
+
+<!-- language-review-20261204-298 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 49 soal direvisi dan 51 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 6 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-298.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

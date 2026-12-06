@@ -7,3 +7,11 @@
 5. [Kurasi](KURASI.json), [bukti impor](import-receipt.json), [status pemeriksaan](review.json), [checksum](impor.csv.sha256).
 6. [Kurikulum](../../../logika-dan-berpikir-kritis.md), [riset](../../RESEARCH-TAHAP-6.md), [ringkasan tahap](../../TAHAP-6.md), [katalog mapel](../README.md).
 7. Pengayaan editorial, bukan daftar bab wajib pemerintah. Kesulitan belum dikalibrasi peserta atau seleksi tertentu; praktik serta penjelasan lisan tetap diperlukan.
+
+
+<!-- shared-language-20261204-287 -->
+
+## Sinkronisasi ID bersama — tahap 287
+
+1. 60 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 40 baris lain tidak berubah pada tahap ini. Kumulatif 60 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-287.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

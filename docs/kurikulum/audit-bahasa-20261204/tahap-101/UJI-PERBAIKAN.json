@@ -1,0 +1,312 @@
+{
+  "status": "passed",
+  "count": 76,
+  "plan_sha256": "ed6c2c1e9c9e9e10af9f67195bcbd8abddce12f9e9f367da872be906ac9c74d3",
+  "scope": "Selected paper-card comparisons, test coverage, minimum edits and arithmetic traces",
+  "checks": {
+    "3": {
+      "answer": "posisi 2",
+      "proof": "[2]"
+    },
+    "5": {
+      "answer": "satu",
+      "proof": "1"
+    },
+    "7": {
+      "answer": "kotak",
+      "proof": "['q']"
+    },
+    "11": {
+      "answer": "A dan C",
+      "proof": "BAC"
+    },
+    "15": {
+      "answer": "Q",
+      "proof": "Q"
+    },
+    "19": {
+      "answer": "U",
+      "proof": "[4]"
+    },
+    "20": {
+      "answer": "dua posisi",
+      "proof": "[2, 4]"
+    },
+    "22": {
+      "answer": "4",
+      "proof": "4"
+    },
+    "23": {
+      "answer": "satu kelompok dua bintang",
+      "proof": "1"
+    },
+    "25": {
+      "answer": "gambar",
+      "proof": "only missing"
+    },
+    "26": {
+      "answer": "A",
+      "proof": "{'A': 2, 'B': 1, 'C': 1}"
+    },
+    "27": {
+      "answer": "hapus satu garis",
+      "proof": "1"
+    },
+    "30": {
+      "answer": "kesalahan pada contoh A sudah terkoreksi",
+      "proof": "only A retested"
+    },
+    "31": {
+      "answer": "ketika B muncul",
+      "proof": "1"
+    },
+    "32": {
+      "answer": "tukar posisi 2 dan 3 pada hasil",
+      "proof": "cqst"
+    },
+    "33": {
+      "answer": "Q",
+      "proof": "1"
+    },
+    "34": {
+      "answer": "tambah 2",
+      "proof": "2"
+    },
+    "35": {
+      "answer": "Q",
+      "proof": "Q"
+    },
+    "38": {
+      "answer": "kartu 4",
+      "proof": "4"
+    },
+    "39": {
+      "answer": "langkah pertama",
+      "proof": "2"
+    },
+    "41": {
+      "answer": "R",
+      "proof": "number missing"
+    },
+    "42": {
+      "answer": "pindahkan satu bintang dari Q ke P",
+      "proof": "(2, 2)"
+    },
+    "44": {
+      "answer": "B",
+      "proof": "B"
+    },
+    "45": {
+      "answer": "satu kartu lingkaran",
+      "proof": "only untested category"
+    },
+    "46": {
+      "answer": "ubah tambah kedua menjadi kurang 1",
+      "proof": "(3, 5)"
+    },
+    "47": {
+      "answer": "kelompok Q",
+      "proof": "[3]"
+    },
+    "48": {
+      "answer": "kedua operasi tertukar",
+      "proof": "[-1, 1]"
+    },
+    "50": {
+      "answer": "angka B menjadi 2 dan bentuk D menjadi bintang",
+      "proof": "([2], [4])"
+    },
+    "51": {
+      "answer": "tiga A dan tiga B",
+      "proof": "{'A': 3, 'B': 3}"
+    },
+    "52": {
+      "answer": "tukar Q dan R",
+      "proof": "PQR"
+    },
+    "53": {
+      "answer": "R",
+      "proof": "R"
+    },
+    "55": {
+      "answer": "tukar isi Q dan R",
+      "proof": "ABC"
+    },
+    "56": {
+      "answer": "satu lingkaran pada Q",
+      "proof": "{'c': 1}"
+    },
+    "57": {
+      "answer": "selipkan 4 di antara 3 dan 5",
+      "proof": "12345"
+    },
+    "58": {
+      "answer": "ubah huruf kedua menjadi B",
+      "proof": "[2]"
+    },
+    "59": {
+      "answer": "percobaan kedua tidak sesuai target; perlu diketahui penyebab perbedaan",
+      "proof": "AA target PP actual PQ"
+    },
+    "60": {
+      "answer": "tiga titik total bisa terbagi salah, misalnya dua pada satu kartu dan nol pada kartu lain",
+      "proof": "3"
+    },
+    "61": {
+      "answer": "satu perubahan",
+      "proof": "{'c': 1}"
+    },
+    "62": {
+      "answer": "4",
+      "proof": "4"
+    },
+    "63": {
+      "answer": "ke-5 menjadi lingkaran",
+      "proof": "[5]"
+    },
+    "64": {
+      "answer": "langkah kedua, seharusnya kurangi 1",
+      "proof": "3"
+    },
+    "65": {
+      "answer": "1 dan 4",
+      "proof": "ABCD"
+    },
+    "66": {
+      "answer": "langkah 2",
+      "proof": "[2]"
+    },
+    "67": {
+      "answer": "dua",
+      "proof": "2"
+    },
+    "68": {
+      "answer": "1, 3, 4",
+      "proof": "[1, 3, 4]"
+    },
+    "69": {
+      "answer": "kotak polos",
+      "proof": "four combinations minus tested 3"
+    },
+    "70": {
+      "answer": "pindahkan satu dari baki ketiga ke pertama",
+      "proof": "(2, 2, 2)"
+    },
+    "71": {
+      "answer": "AB",
+      "proof": "ABABAB"
+    },
+    "72": {
+      "answer": "6",
+      "proof": "[6]"
+    },
+    "73": {
+      "answer": "A:1, B:2, C:3",
+      "proof": "123"
+    },
+    "74": {
+      "answer": "salinan berbeda dari target dan hasil juga berbeda dari salinan",
+      "proof": "(True, True)"
+    },
+    "75": {
+      "answer": "ganti bentuk di bawah kartu ke-3 menjadi lingkaran",
+      "proof": "[3]"
+    },
+    "76": {
+      "answer": "posisi 2 menjadi A",
+      "proof": "[2]"
+    },
+    "77": {
+      "answer": "angka 3",
+      "proof": "{'R', 'P'}"
+    },
+    "78": {
+      "answer": "langkah 3",
+      "proof": "3"
+    },
+    "79": {
+      "answer": "satu",
+      "proof": "['AB', 'AB', 'AB']"
+    },
+    "80": {
+      "answer": "ganti angka ketiga menjadi 3",
+      "proof": "[3]"
+    },
+    "81": {
+      "answer": "Q",
+      "proof": "Q"
+    },
+    "82": {
+      "answer": "ubah label kedua menjadi A",
+      "proof": "ubah label kedua menjadi A"
+    },
+    "83": {
+      "answer": "satu huruf",
+      "proof": "[1]"
+    },
+    "84": {
+      "answer": "belum; baris R berbeda dari target",
+      "proof": "[3]"
+    },
+    "85": {
+      "answer": "usul B",
+      "proof": "usul B"
+    },
+    "86": {
+      "answer": "2, 3, 4",
+      "proof": "2, 3, 4"
+    },
+    "87": {
+      "answer": "P",
+      "proof": "P"
+    },
+    "88": {
+      "answer": "angka 5 yang semula bertanda menjadi tanpa tanda",
+      "proof": "[5]"
+    },
+    "89": {
+      "answer": "dua",
+      "proof": "(4, 'qcsc')"
+    },
+    "90": {
+      "answer": "satu bintang dari Q ke P",
+      "proof": "({'s': 1}, {'s': 1})"
+    },
+    "91": {
+      "answer": "angka 1,2,3 yang benar akan ikut berubah menjadi salah",
+      "proof": "[1, 2, 3]"
+    },
+    "92": {
+      "answer": "bahwa tiap A menghasilkan satu simbol, bukan satu A menghasilkan dua dan lainnya nol",
+      "proof": "2"
+    },
+    "93": {
+      "answer": "R",
+      "proof": "R"
+    },
+    "94": {
+      "answer": "dua jenis: angka 1 dan 3",
+      "proof": "[1, 3]"
+    },
+    "95": {
+      "answer": "tukar posisi 1 dan 3",
+      "proof": "tukar posisi 1 dan 3"
+    },
+    "96": {
+      "answer": "S",
+      "proof": "[4]"
+    },
+    "98": {
+      "answer": "pemilihan label setelah perubahan nilai",
+      "proof": "True"
+    },
+    "99": {
+      "answer": "dua",
+      "proof": "[2, 3]"
+    },
+    "100": {
+      "answer": "4 kemudian 3",
+      "proof": "(4, 3)"
+    }
+  }
+}

@@ -7,3 +7,13 @@
 5. [Riset sebelum penulisan](RESEARCH.md), [rekam kurasi](review.json), [audit struktur](audit.json), dan [model pemeriksaan terbatas](verify.py) tersedia untuk ditelaah. Model menilai batas kasus, tidak menggantikan pembacaan semantik atau menetapkan kesulitan secara empiris.
 6. Dua pembacaan penuh penulis dan audit silang penuh independen selesai. Empat soal sulit ditingkatkan serta satu batas identitas diperjelas, lalu lima set final dibaca ulang dan disetujui. Status: kurasi dan impor selesai; 100 soal aktif, dengan baca balik cocok 100/100. Bukti: [rekam impor](import-receipt.json).
 7. Semua angka, responden, keadaan dan gambar merupakan rekaan asli untuk pembelajaran. Petunjuk metode survei adalah acuan penulis, tanpa menyalin soal atau contoh sumber. Aturan simulasi bukan izin mengubah jawaban warga yang nyata.
+
+
+<!-- language-review-20261204-312 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 36 soal direvisi dan 64 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 2 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-312.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

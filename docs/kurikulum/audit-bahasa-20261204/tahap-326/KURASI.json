@@ -1,0 +1,42 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "d6ac26adb2360a506b64ee4eade6b2f62a2e640f43edf36c29850533fdac941c",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "questions_retained": 0,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "80720635deff7576bfe1d2f7ea0de77bd1a94cbe0e64072fb3bc67901e954c34",
+  "findings": "All 100 original prompts, options, equations and explanations read. Original repeated ten easy/medium designs three times and twenty difficult designs twice, mostly with numerals substituted. All 100 questions rewritten with distinct presentation and reasoning, especially constraints and boundary models. Three original grids #4/14/24 retained with altered tasks so their geometry is useful. Hundredths and tenths maintained, no third-decimal results. No actual money spending or science claims.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      4,
+      14,
+      24
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "075aebdd35754a3bf6cb6ceef19c06471ab45da32707f1d30d2bdbe5d39d033e",
+    "visual_review": "Three grids visually read: 13,27,48 blue cells of 100; all native source pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/matematika.md",
+    "source": "Local curriculum Fase B semester1 topic4 and original guide citation; no claim of new source verification.",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 tenths/hundredths,30 comparisons and calculations,40 bounded constraints and multi-step mathematical reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs; no shared source rows.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

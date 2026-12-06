@@ -1,0 +1,57 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "058cbf6d77f19bb10924e489f0d1cdaee251b2182df362e5e152ea3ccd4dab82",
+  "questions_read": 100,
+  "questions_reauthored": 60,
+  "questions_retained": 40,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "37d9c20ed3a8dcd2887514a5dd622fa41ee47e933e0aae2d73b0909fba7de213",
+  "findings": "All100 original prompts, options, explanations and keys read and final versions reviewed. 60 revised,40 retained. Root, stem, leaf, flower, fruit, seed, petiole/veins, and conceptual transport. Replaced destructive or growth-condition demonstrations and dispersal data with descriptive illustrations, count/classification/evidence, no practical propagation or manipulation. #15 orange seed vs fruit, #63/66/73/94/95/100 conceptual diagrams, #69 paper protection, #74 scoring organ functions, #76 coverage, #78/85 counts, #80 identity after losing labels, #96 natural vegetative example, #98 seed structure, #99 original vs paper. 15 new diagrams visually inspected, no aliases.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      2,
+      8,
+      11,
+      15,
+      25,
+      32,
+      56,
+      63,
+      66,
+      72,
+      78,
+      85,
+      94,
+      98,
+      100
+    ],
+    "new_source_count": 15,
+    "retained_media_sha256": "5bf38718f2fe17e3b281ca7e80cdf9f8d83ab719257013a36c66be5593d9ff4c",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "e04fc250427c3e609173327ae92ce5439db6c11c56ec18f1a5118e2a07a08aa0",
+    "media_native_sha256": "17d4af1d4144442d1046b4d9daeb846e489e832f1ba503a79db04f2bceb908e7",
+    "media_design_sha256": "7a8c07501db55e525217abba9ec1555da3731452976c0c50ed1fa2f26f906381",
+    "visual_review": "15 original organ anatomy diagrams, tables, conceptual flows and counting cards inspected against prompts and keys; native pixels identical.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/ipas.md",
+    "source": "https://static.perangkat-ajar.belajar.id/Buku%20Murid%20IPAS%20-%20Ilmu%20Pengetahuan%20Alam%20dan%20Sosial%20Bab%201%20-%20Fase%20B.pdf",
+    "guide_read": "Original RESEARCH and official Fase B book 2021 class IV, page1–8, lines94–123,175–187: organ roles. Local grade III semester1 unit3 introductory foundation; official 2025 Fase B guide life cycles and preservation https://repositori.kemendikdasmen.go.id/33599/1/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_12_09_2025_Revisi%203.pdf. Does not imply mandated national class III chapter."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct organ identification,30 contextual roles and interpretation,40 evidence, relationship paths, sets, counts, scores, model limits and counterexamples",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs,0 extra source rows.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "ec483204b6dbfb9c1aa58f45861b2f31a69d387d8d038d8402c17ce822a8dd70",
+  "scope": "Independent reasoning and bounded enumeration for all forty difficult items; benign paper puzzle models, editorial calibration only.",
+  "records": [
+    {
+      "number": 61,
+      "id": 53962,
+      "key": "C",
+      "answer": "atas, kanan, atas, kanan",
+      "reason": "Fictional 3x3 sheet: visits 5 and ends3; other listed forward paths omit5."
+    },
+    {
+      "number": 62,
+      "id": 53964,
+      "key": "A",
+      "answer": "2",
+      "reason": "Two orders after P Q."
+    },
+    {
+      "number": 63,
+      "id": 53966,
+      "key": "D",
+      "answer": "merah–kuning–biru",
+      "reason": "Rotate then swap ends."
+    },
+    {
+      "number": 64,
+      "id": 53968,
+      "key": "A",
+      "answer": "kuning–biru–merah",
+      "reason": "Top to bottom of abstract stack."
+    },
+    {
+      "number": 65,
+      "id": 53970,
+      "key": "D",
+      "answer": "tidak ada urutan yang memenuhi ketiga syarat",
+      "reason": "Cycle of three prerequisites impossible."
+    },
+    {
+      "number": 66,
+      "id": 53972,
+      "key": "A",
+      "answer": "keduanya berakhir di 3 tetapi melewati petak antara berbeda",
+      "reason": "Two toy-grid paths share only endpoints."
+    },
+    {
+      "number": 67,
+      "id": 53974,
+      "key": "A",
+      "answer": "A merah–kuning, B biru",
+      "reason": "Top of A to B then bottom of B to A."
+    },
+    {
+      "number": 68,
+      "id": 53976,
+      "key": "B",
+      "answer": "persegi–lingkaran–segitiga–bintang",
+      "reason": "Fixed endpoints and adjacent LS."
+    },
+    {
+      "number": 69,
+      "id": 53978,
+      "key": "A",
+      "answer": "Biru–merah atau biru–kuning.",
+      "reason": "Two initial permutations match final after add left/remove right."
+    },
+    {
+      "number": 70,
+      "id": 53980,
+      "key": "C",
+      "answer": "A 3, B 2, C 1.",
+      "reason": "Unique precursor by enumeration."
+    },
+    {
+      "number": 71,
+      "id": 53982,
+      "key": "C",
+      "answer": "2",
+      "reason": "Adjacent LS pair before or after P."
+    },
+    {
+      "number": 72,
+      "id": 53984,
+      "key": "A",
+      "answer": "2",
+      "reason": "Finite paper-grid puzzle: two monotone sequences avoid middle."
+    },
+    {
+      "number": 73,
+      "id": 53986,
+      "key": "A",
+      "answer": "Lingkaran biru dan segitiga merah.",
+      "reason": "All pair combinations: only blue circle/red triangle."
+    },
+    {
+      "number": 74,
+      "id": 53988,
+      "key": "B",
+      "answer": "3 urutan.",
+      "reason": "Three permutations ending D with A preceding C."
+    },
+    {
+      "number": 75,
+      "id": 53990,
+      "key": "C",
+      "answer": "Ke bawah.",
+      "reason": "Three clockwise minus one counterclockwise quarter rotations = two."
+    },
+    {
+      "number": 76,
+      "id": 53992,
+      "key": "D",
+      "answer": "sama-sama merah–biru–kuning",
+      "reason": "Adding to opposite ends commutes."
+    },
+    {
+      "number": 77,
+      "id": 53994,
+      "key": "A",
+      "answer": "Jumlah sama, tetapi urutan P–Q menghasilkan C–A–B dan Q–P menghasilkan A–C–B.",
+      "reason": "Both sequences length three but differing orders."
+    },
+    {
+      "number": 78,
+      "id": 53996,
+      "key": "B",
+      "answer": "keduanya menghasilkan empat, meskipun jumlah antara berbeda",
+      "reason": "Intermediate 2 or5, end4."
+    },
+    {
+      "number": 79,
+      "id": 53998,
+      "key": "B",
+      "answer": "kuning–biru–merah",
+      "reason": "Swap left pair then move last to first."
+    },
+    {
+      "number": 80,
+      "id": 54000,
+      "key": "C",
+      "answer": "biru–merah–kuning",
+      "reason": "Reverse is self-inverse."
+    },
+    {
+      "number": 81,
+      "id": 54002,
+      "key": "C",
+      "answer": "5 dan 6",
+      "reason": "Paper-grid positions trace separately."
+    },
+    {
+      "number": 82,
+      "id": 54004,
+      "key": "B",
+      "answer": "3",
+      "reason": "R last; P before Q gives three placements for S."
+    },
+    {
+      "number": 83,
+      "id": 54006,
+      "key": "C",
+      "answer": "hanya A memenuhi seluruh tujuan yang disebut",
+      "reason": "A alone meets both fictional puzzle constraints."
+    },
+    {
+      "number": 84,
+      "id": 54008,
+      "key": "B",
+      "answer": "A 3, B 1.",
+      "reason": "Net move one from A to B; only 3/1 ends2/2."
+    },
+    {
+      "number": 85,
+      "id": 54010,
+      "key": "A",
+      "answer": "kanan–kiri–kanan–kanan",
+      "reason": "Listed toy row sequences: unique valid with three rights."
+    },
+    {
+      "number": 86,
+      "id": 54012,
+      "key": "B",
+      "answer": "2 urutan.",
+      "reason": "Two valid balanced sequences of abstract cards."
+    },
+    {
+      "number": 87,
+      "id": 54014,
+      "key": "C",
+      "answer": "2",
+      "reason": "Blue at position2 or3, indistinguishable red."
+    },
+    {
+      "number": 88,
+      "id": 54016,
+      "key": "B",
+      "answer": "kedua kartu ujung sama warna dan kartu tengah tetap di tengah",
+      "reason": "Palindrome because equal endpoints."
+    },
+    {
+      "number": 89,
+      "id": 54018,
+      "key": "A",
+      "answer": "arah hadap awal pion",
+      "reason": "Relative move needs initial heading of paper token."
+    },
+    {
+      "number": 90,
+      "id": 54020,
+      "key": "B",
+      "answer": "3 urutan.",
+      "reason": "BD block placed before/between/after ordered A,C."
+    },
+    {
+      "number": 91,
+      "id": 54022,
+      "key": "A",
+      "answer": "2",
+      "reason": "Two yes/no answers enough for four shapes/colors; one insufficient."
+    },
+    {
+      "number": 92,
+      "id": 54024,
+      "key": "D",
+      "answer": "jaga kondisi awal yang disepakati dan periksa instruksi, jangan menyembunyikan perubahan kondisi",
+      "reason": "Repeat test consistently, disclose changes."
+    },
+    {
+      "number": 93,
+      "id": 54026,
+      "key": "C",
+      "answer": "Informasi bentuk, warna, dan letak belum menentukan ukuran",
+      "reason": "Unspecified sizes may vary."
+    },
+    {
+      "number": 94,
+      "id": 54028,
+      "key": "C",
+      "answer": "kuning–hijau–merah–biru",
+      "reason": "Move pair to end without reversed order."
+    },
+    {
+      "number": 95,
+      "id": 54030,
+      "key": "B",
+      "answer": "6",
+      "reason": "Every transfer conserves combined count."
+    },
+    {
+      "number": 96,
+      "id": 54032,
+      "key": "A",
+      "answer": "semua perintah menjaga pion pada baris tengah, sedangkan 2 di baris atas",
+      "reason": "Toy sheet horizontal moves never change row."
+    },
+    {
+      "number": 97,
+      "id": 54034,
+      "key": "D",
+      "answer": "2",
+      "reason": "R fixed; PQ block and S two orders."
+    },
+    {
+      "number": 98,
+      "id": 54036,
+      "key": "B",
+      "answer": "2 susunan.",
+      "reason": "Enumerated all four-card layouts with adjacent M and first B."
+    },
+    {
+      "number": 99,
+      "id": 54038,
+      "key": "C",
+      "answer": "kuning–biru; biru–merah",
+      "reason": "Swap/erase in either order yields different results."
+    },
+    {
+      "number": 100,
+      "id": 54040,
+      "key": "A",
+      "answer": "ganti rujukan P menjadi “di atas segitiga”, lalu uji kedua rencana dari bahan awal sama",
+      "reason": "Disambiguate reference then compare from same initial state."
+    }
+  ]
+}

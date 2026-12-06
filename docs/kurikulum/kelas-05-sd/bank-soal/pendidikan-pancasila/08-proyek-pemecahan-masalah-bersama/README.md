@@ -7,3 +7,11 @@
 5. [Data penulisan](AUTHORING.json), [asal butir](ASAL-BUTIR.json), [kurasi](KURASI.json), [review](review.json), [bukti impor](import-receipt.json).
 6. [Riset dan batas cakupan](../RESEARCH.md), [pemeriksaan](../VERIFIKASI.json), [audit impor](../AUDIT-IMPOR.json). Seluruh 100 butir cocok dengan bank setelah impor.
 7. Paket terbit dibekukan; koreksi berikutnya harus memakai revisi tercatat yang mempertahankan ID dan memperhatikan kelas lain pada butir bersama.
+
+
+<!-- shared-language-20261204-240 -->
+
+## Sinkronisasi ID bersama — tahap 240
+
+1. 60 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 40 baris lain tidak berubah pada tahap ini. Kumulatif 60 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-240.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

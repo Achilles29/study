@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+  "scope": "Independent reasoning for forty classification items, formal enumeration of card models, constraints, matching, grouping, trees and counts.",
+  "records": [
+    {
+      "number": 61,
+      "id": 47762,
+      "key": "D",
+      "answer": "9",
+      "reason": "A can match B/C/E; each gives exactly three remaining perfect matchings, nine."
+    },
+    {
+      "number": 62,
+      "id": 47764,
+      "key": "A",
+      "answer": "16 poin.",
+      "reason": "Eight color tests each cost one; four blue cards need shape tests cost two each."
+    },
+    {
+      "number": 63,
+      "id": 47766,
+      "key": "B",
+      "answer": "A, B, D, F",
+      "reason": "Priority order red-big-round vs round-big-red changes A B D F only."
+    },
+    {
+      "number": 64,
+      "id": 47768,
+      "key": "B",
+      "answer": "2 koreksi, 4 hasil.",
+      "reason": "Each of X/Y violates exactly one hierarchy constraint, each has two one-bit fixes."
+    },
+    {
+      "number": 65,
+      "id": 47770,
+      "key": "C",
+      "answer": "L menjadi 3 atau M menjadi 2.",
+      "reason": "Parent totals already sum10. L+M must equal6; decrease either L or M by one."
+    },
+    {
+      "number": 66,
+      "id": 47772,
+      "key": "B",
+      "answer": "4",
+      "reason": "A=1 B=3 partitions 1/4/4; maximum3 cannot fit repeated length2 together with others."
+    },
+    {
+      "number": 67,
+      "id": 47774,
+      "key": "A",
+      "answer": "2 kartu: C dan E",
+      "reason": "Remove the conflicting bridge C and E; both partitions then AB/D/FG, unique minimum."
+    },
+    {
+      "number": 68,
+      "id": 47776,
+      "key": "B",
+      "answer": "X bukan Q, jadi wajib P; anggota P di luar Q pasti masuk R.",
+      "reason": "Exhaustive P or Q forces P; definition of R includes every member P outside Q."
+    },
+    {
+      "number": 69,
+      "id": 47778,
+      "key": "D",
+      "answer": "3",
+      "reason": "Complement all three attributes maps old match count k to 3−k; fewer fail."
+    },
+    {
+      "number": 70,
+      "id": 47780,
+      "key": "B",
+      "answer": "5 kombinasi.",
+      "reason": "Only red-round-small allowed for red; four blue combinations unconstrained."
+    },
+    {
+      "number": 71,
+      "id": 47782,
+      "key": "B",
+      "answer": "16",
+      "reason": "For each of four reds, four of six pairs of blue cover both shapes and sizes."
+    },
+    {
+      "number": 72,
+      "id": 47784,
+      "key": "D",
+      "answer": "Tidak; A wajib bersama B, B bersama D, tetapi A dan D hanya sama warna.",
+      "reason": "A/B share red round, B/D share red big, A/D only red; transitivity conflicts."
+    },
+    {
+      "number": 73,
+      "id": 47786,
+      "key": "A",
+      "answer": "R 4, S 1.",
+      "reason": "Intersection partition AB/C/D/EF; union of grouping equivalences links all six."
+    },
+    {
+      "number": 74,
+      "id": 47788,
+      "key": "D",
+      "answer": "R pasti panjang; jumlah seluruh yang panjang dapat 1 atau 2, tidak 3",
+      "reason": "R≥7; three long require total≥19; examples 4/5/9 or5/6/7."
+    },
+    {
+      "number": 75,
+      "id": 47790,
+      "key": "B",
+      "answer": "4.",
+      "reason": "Red and round marginal totals each need two changes; one each and one double achieves four."
+    },
+    {
+      "number": 76,
+      "id": 47792,
+      "key": "C",
+      "answer": "3/2/2/1 atau 4/1/1/2",
+      "reason": "L=x, M=N=5−x, O=x−2; positive counts force x3 or4."
+    },
+    {
+      "number": 77,
+      "id": 47794,
+      "key": "A",
+      "answer": "4",
+      "reason": "Q ACDF or ACEF; P contains A and one of the two non-C additional books."
+    },
+    {
+      "number": 78,
+      "id": 47796,
+      "key": "A",
+      "answer": "Q; merah berlubang seharusnya tidak, biru tanpa lubang ya.",
+      "reason": "Blue only rule has one disagreement, hole or blue-or-hole have zero."
+    },
+    {
+      "number": 79,
+      "id": 47798,
+      "key": "B",
+      "answer": "D, karena besar dan bulat tetapi tidak merah.",
+      "reason": "P={A,B,D}; Q={A,B}; difference D has round and big, not red."
+    },
+    {
+      "number": 80,
+      "id": 47800,
+      "key": "B",
+      "answer": "7 dan 14",
+      "reason": "Unlabeled nonempty two-way partition (2^4−2)/2=7, two label orders double."
+    },
+    {
+      "number": 81,
+      "id": 47802,
+      "key": "C",
+      "answer": "8 anak tepat satu; 2 anak tepat dua",
+      "reason": "18 memberships minus12=6 extras; triple memberships contribute4, double2, singles8."
+    },
+    {
+      "number": 82,
+      "id": 47804,
+      "key": "C",
+      "answer": "ukuran",
+      "reason": "After removing A/B, grouping color and shape yields CD EF GH, each two."
+    },
+    {
+      "number": 83,
+      "id": 47806,
+      "key": "B",
+      "answer": "B, C, E, H; Q tidak seluruhnya berada di P",
+      "reason": "Red xor round gives CDEF; xor big BDFH gives BCEH."
+    },
+    {
+      "number": 84,
+      "id": 47808,
+      "key": "A",
+      "answer": "Tiga: PRR, QPR, dan QQP.",
+      "reason": "Concatenations 0+10+10, 01+0+10, 01+01+0 are the only length5 strips."
+    },
+    {
+      "number": 85,
+      "id": 47810,
+      "key": "D",
+      "answer": "3 kartu, 7 kelompok.",
+      "reason": "Every attribute must occur twice; ABC or D with AB/AC/BC/AG/BF/CE."
+    },
+    {
+      "number": 86,
+      "id": 47812,
+      "key": "D",
+      "answer": "Setiap buku yang bukan cerita sudah dibaca.",
+      "reason": "R=P∩notQ subset S=notQ; equality iff no nonstory unread remains."
+    },
+    {
+      "number": 87,
+      "id": 47814,
+      "key": "D",
+      "answer": "4",
+      "reason": "Two merges plus two splits suffice; one merge and one split leaves an original pair intact."
+    },
+    {
+      "number": 88,
+      "id": 47816,
+      "key": "B",
+      "answer": "1, 2, atau 3 murid.",
+      "reason": "Story counts3/2/0,3/1/1,2/2/1 give one/two/three mixed; zero impossible at total5."
+    },
+    {
+      "number": 89,
+      "id": 47818,
+      "key": "C",
+      "answer": "3 dan 6.",
+      "reason": "All four middle6 would force total≥47; extrema attained by given 45-sum lists."
+    },
+    {
+      "number": 90,
+      "id": 47820,
+      "key": "D",
+      "answer": "L, M, atau N; O tidak mungkin",
+      "reason": "Red and hole labels plus xor; L/M/N each exactly one false, O three false."
+    },
+    {
+      "number": 91,
+      "id": 47822,
+      "key": "D",
+      "answer": "5 benda.",
+      "reason": "Five pairwise disjoint nonempty blocks: animal story, other story, recipe, science, nonbook."
+    },
+    {
+      "number": 92,
+      "id": 47824,
+      "key": "B",
+      "answer": "3 kartu.",
+      "reason": "Two triples overlap at least one pair, at most five of six pairs; ABC ABD CD cover all."
+    },
+    {
+      "number": 93,
+      "id": 47826,
+      "key": "A",
+      "answer": "P/Q/R mempunyai anggota sama; S berbagi tepat 4 dengan ketiganya tetapi tidak sama dengan mereka",
+      "reason": "Equal subset cardinalities force P=Q=R; S has two outside hence four inside."
+    },
+    {
+      "number": 94,
+      "id": 47828,
+      "key": "C",
+      "answer": "Satu; memeriksa salah satu dari tiga ciri sudah cukup.",
+      "reason": "Only star/red/no-stripe and no-star/blue/stripe are consistent, differ on each attribute."
+    },
+    {
+      "number": 95,
+      "id": 47830,
+      "key": "C",
+      "answer": "5",
+      "reason": "Binary ordered tree split after one/two/three leaves: 2+1+2 arrangements."
+    },
+    {
+      "number": 96,
+      "id": 47832,
+      "key": "B",
+      "answer": "Hapus satu label: P atau Q.",
+      "reason": "P and Q overlap without containment; removing either restores laminar family."
+    },
+    {
+      "number": 97,
+      "id": 47834,
+      "key": "D",
+      "answer": "2/4/3, 1/5/3, atau 2/5/2; Q selalu lebih banyak daripada P dan R",
+      "reason": "Enumerate positive sums9 satisfying exactly two reports, three cases with Q largest."
+    },
+    {
+      "number": 98,
+      "id": 47836,
+      "key": "B",
+      "answer": "I tidak mungkin; II mungkin dengan pola P/R ya dan Q/S tidak, atau sebaliknya.",
+      "reason": "Odd complement cycle inconsistent, even cycle alternates and closes."
+    },
+    {
+      "number": 99,
+      "id": 47838,
+      "key": "C",
+      "answer": "4 kartu, 2 kelompok.",
+      "reason": "At least four before loss; ABCE and ABDE allow distinct assignment after every possible removal."
+    },
+    {
+      "number": 100,
+      "id": 47840,
+      "key": "A",
+      "answer": "11 dan 12.",
+      "reason": "Root one, first-level two, second-level 3–4, third-level five; both extrema attainable."
+    }
+  ]
+}

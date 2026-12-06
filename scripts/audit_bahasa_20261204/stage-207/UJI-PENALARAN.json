@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "2ca23c5a1a789b4b0b31918855abcd5fc006d03287d3613522d438889b03c5d9",
+  "scope": "Independent reasoning and bounded enumeration for all forty difficult items; conceptual fairness and nonpersonal toy example sets, editorial calibration only.",
+  "records": [
+    {
+      "number": 61,
+      "id": 57162,
+      "key": "D",
+      "answer": "2",
+      "reason": "Two replacements move 6/2 to 4/4, size fixed."
+    },
+    {
+      "number": 62,
+      "id": 57164,
+      "key": "C",
+      "answer": "Q, R, dan salah satu P/S",
+      "reason": "Both valid triples, Q and R mandatory plus either front."
+    },
+    {
+      "number": 63,
+      "id": 57166,
+      "key": "A",
+      "answer": "hanya versi kedua",
+      "reason": "All group minimum criterion first; first fails B."
+    },
+    {
+      "number": 64,
+      "id": 57168,
+      "key": "D",
+      "answer": "B gagal satu dari dua, sedangkan A satu dari enam; jumlah kesempatan berbeda",
+      "reason": "Different denominators, 1/2 vs1/6."
+    },
+    {
+      "number": 65,
+      "id": 57170,
+      "key": "B",
+      "answer": "Dua ilustrasi mainan yang sama, satu berlatar putih dan satu berlatar kuning, dengan acuan tetap.",
+      "reason": "Only background changes in matched toy illustration pair."
+    },
+    {
+      "number": 66,
+      "id": 57172,
+      "key": "D",
+      "answer": "Q, walau totalnya lebih kecil",
+      "reason": "Q only with each subgroup success >=1."
+    },
+    {
+      "number": 67,
+      "id": 57174,
+      "key": "C",
+      "answer": "dua foto dari satu benda ditempatkan pada bagian yang sama",
+      "reason": "Grouping by object identity avoids same original in both stated sets."
+    },
+    {
+      "number": 68,
+      "id": 57176,
+      "key": "C",
+      "answer": "total naik satu, tetapi besar kehilangan satu dan kecil mendapat dua",
+      "reason": "Aggregate+1, subgroup large−1 small+2."
+    },
+    {
+      "number": 69,
+      "id": 57178,
+      "key": "A",
+      "answer": "Bentuk dan latar selalu berubah bersama pada dua kumpulan itu.",
+      "reason": "Two features perfectly associated, cannot distinguish their contribution from stated outcomes."
+    },
+    {
+      "number": 70,
+      "id": 57180,
+      "key": "B",
+      "answer": "1, pilih R",
+      "reason": "One card covers both missing values."
+    },
+    {
+      "number": 71,
+      "id": 57182,
+      "key": "A",
+      "answer": "4 dari P",
+      "reason": "Largest balanced remaining count is 2+2; removals4 excess P."
+    },
+    {
+      "number": 72,
+      "id": 57184,
+      "key": "D",
+      "answer": "semua gambar dari penulis itu selalu gagal dikenali",
+      "reason": "Two observed successes refute universal failure."
+    },
+    {
+      "number": 73,
+      "id": 57186,
+      "key": "C",
+      "answer": "2, 1, 0",
+      "reason": "Unique additions achieve equal two turns each."
+    },
+    {
+      "number": 74,
+      "id": 57188,
+      "key": "C",
+      "answer": "periksa lalu betulkan label P/Q; nilai R/S sesuai kebutuhan lain",
+      "reason": "Preserve relevant diversity while repairing false labels; old duplicates may have other value."
+    },
+    {
+      "number": 75,
+      "id": 57190,
+      "key": "C",
+      "answer": "Bagian keberhasilan sama: tiga dari empat pada setiap bagian.",
+      "reason": "Illustration 3 checks each row, print6/8 equal3/4."
+    },
+    {
+      "number": 76,
+      "id": 57192,
+      "key": "A",
+      "answer": "P dan S, karena desain dan ukurannya sama tetapi dinding berbeda warna",
+      "reason": "Original stylized illustration P/S same drawing geometry except color; others change proportions."
+    },
+    {
+      "number": 77,
+      "id": 57194,
+      "key": "B",
+      "answer": "A mencakup empat jenis, B hanya satu",
+      "reason": "Distinct types rather than number of attempts."
+    },
+    {
+      "number": 78,
+      "id": 57196,
+      "key": "A",
+      "answer": "setidaknya satu peserta belum memiliki jalan akses untuk memulai",
+      "reason": "Observed accessibility limitation refutes universal access claim."
+    },
+    {
+      "number": 79,
+      "id": 57198,
+      "key": "C",
+      "answer": "3",
+      "reason": "Equal group sizes, one of three groups untested."
+    },
+    {
+      "number": 80,
+      "id": 57200,
+      "key": "A",
+      "answer": "apakah model baru lebih baik pada gambar kecil yang dimaksud",
+      "reason": "New model only big input, no evidence for target small comparison."
+    },
+    {
+      "number": 81,
+      "id": 57202,
+      "key": "A",
+      "answer": "2: segitiga biru dan persegi merah",
+      "reason": "Two missing combos out of six."
+    },
+    {
+      "number": 82,
+      "id": 57204,
+      "key": "B",
+      "answer": "kesalahan acuan dapat membuat hasil tepat dihitung salah; perlu menilai ulang dengan acuan benar",
+      "reason": "Incorrect reference invalidates comparative scoring."
+    },
+    {
+      "number": 83,
+      "id": 57206,
+      "key": "C",
+      "answer": "P/S atau Q/R",
+      "reason": "Only both-feature-opposite pairs satisfy two-dimensional coverage."
+    },
+    {
+      "number": 84,
+      "id": 57208,
+      "key": "D",
+      "answer": "A, B, C, D, A, B, C, D",
+      "reason": "Each code twice and no adjacent repeated code in fictional turns."
+    },
+    {
+      "number": 85,
+      "id": 57210,
+      "key": "C",
+      "answer": "jumlah label benar naik dua, variasi warna tetap",
+      "reason": "Two corrections, same image count and red/blue variety."
+    },
+    {
+      "number": 86,
+      "id": 57212,
+      "key": "B",
+      "answer": "2; pasangan mana pun dari P/Q/R",
+      "reason": "Each set only two; any pair covers all three."
+    },
+    {
+      "number": 87,
+      "id": 57214,
+      "key": "D",
+      "answer": "penilaian memakai ciri yang tidak menjadi kriteria tugas",
+      "reason": "Inconsistent outcomes assigned to identical shapes using irrelevant author label."
+    },
+    {
+      "number": 88,
+      "id": 57216,
+      "key": "C",
+      "answer": "Y, karena batas terendahnya 3 sedangkan X 2",
+      "reason": "Explicit maximin criterion, both total six."
+    },
+    {
+      "number": 89,
+      "id": 57218,
+      "key": "A",
+      "answer": "Kedua kegagalan berada pada kelompok B; kelompok A semuanya benar.",
+      "reason": "Visual table A4/4, B2/4; hidden distribution."
+    },
+    {
+      "number": 90,
+      "id": 57220,
+      "key": "A",
+      "answer": "Q mengisi variasi yang kurang, bukan hanya jumlah berkas",
+      "reason": "New relevant variations cover missing types; no guarantee model perfect."
+    },
+    {
+      "number": 91,
+      "id": 57222,
+      "key": "B",
+      "answer": "3 kasus dari A/B",
+      "reason": "A1 B2 C0 failures."
+    },
+    {
+      "number": 92,
+      "id": 57224,
+      "key": "D",
+      "answer": "hasil berubah pada perubahan latar yang tidak mengubah acuan jenis",
+      "reason": "Same illustrated object different background; output change shown, no intent inference."
+    },
+    {
+      "number": 93,
+      "id": 57226,
+      "key": "B",
+      "answer": "dua kegagalan redup dikeluarkan dari jumlah yang dilaporkan",
+      "reason": "Original4/6 vs filtered4/4, scope altered not corrected."
+    },
+    {
+      "number": 94,
+      "id": 57228,
+      "key": "D",
+      "answer": "Tidak; tiap benda harus menyumbang dua foto ke satu bagian, sehingga jumlah tiap bagian harus genap",
+      "reason": "Unsplit pairs only even part sizes."
+    },
+    {
+      "number": 95,
+      "id": 57230,
+      "key": "D",
+      "answer": "variasi ketebalan garis berbeda dan berkaitan dengan hasil pada uji itu",
+      "reason": "Uneven composition explains group counts under stated rule, not group identity."
+    },
+    {
+      "number": 96,
+      "id": 57232,
+      "key": "D",
+      "answer": "P saja",
+      "reason": "Only relevance and permission jointly met."
+    },
+    {
+      "number": 97,
+      "id": 57234,
+      "key": "A",
+      "answer": "jumlah sudah seimbang, tetapi kesamaan kinerja belum terbukti",
+      "reason": "Balanced data count not guarantee equal accuracy."
+    },
+    {
+      "number": 98,
+      "id": 57236,
+      "key": "A",
+      "answer": "2 dari P, 2 dari Q, 1 dari R",
+      "reason": "Unique feasible allocation within stated limits."
+    },
+    {
+      "number": 99,
+      "id": 57238,
+      "key": "D",
+      "answer": "keduanya berada pada B; satu lagi di S atau T",
+      "reason": "Two possibilities, both errors in B."
+    },
+    {
+      "number": 100,
+      "id": 57240,
+      "key": "B",
+      "answer": "jumlah, cakupan, hasil, dan batas uji memberi informasi berbeda yang perlu dinilai terhadap tujuan",
+      "reason": "Quantity is only one dimension; explicit scope and outcomes also needed."
+    }
+  ]
+}

@@ -1,1101 +1,1174 @@
-# Proses inkuiri dan pencatatan data — kelas 4 SD
+# Proses inkuiri dan pencatatan data — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Lina ingin mengetahui warna daun yang baru dipetik guru. Indra apa yang paling sesuai?
+## 1. Mudah — ID 24242
 
-A. pendengaran
-B. pengecapan
-C. penciuman
-D. penglihatan
+Pada gambar, daun P berwarna hijau, daun Q kuning. Indra yang digunakan untuk membedakan warna keduanya adalah ...
 
-**Kunci: D.** Warna dikenali dengan melihat; daun tidak perlu dicicipi untuk mengetahui warnanya.
 
-## 2. Mudah
+![Ilustrasi soal](gambar/revisi-ipas3-amati-001-v1.png)
+
+
+
+- **A.** penciuman
+- **B.** pendengaran
+- **C.** peraba
+- **D.** penglihatan
+
+**Kunci: D.** Warna dikenali melalui penglihatan. Kita tidak perlu menyentuh, mencium, atau mencicipi benda untuk mengenali warna yang tampak.
+
+## 2. Mudah — ID 24244
 
 Benda apa yang membantu mengukur panjang pensil?
 
-A. timbangan
-B. penggaris
-C. jam pasir
-D. gelas ukur
+- **A.** timbangan
+- **B.** penggaris
+- **C.** jam pasir
+- **D.** gelas ukur
 
 **Kunci: B.** Penggaris mempunyai skala panjang yang dapat dibandingkan dengan panjang pensil.
 
-## 3. Mudah
+## 3. Mudah — ID 24246
 
 Catatan mana yang berisi hasil pengamatan, bukan dugaan?
 
-A. Bunga itu senang diberi air.
-B. Ada tiga bunga yang terbuka.
-C. Besok semua bunga akan mekar.
-D. Bunga itu pasti paling sehat.
+- **A.** Bunga itu senang diberi air.
+- **B.** Ada tiga bunga yang terbuka.
+- **C.** Besok semua bunga akan mekar.
+- **D.** Bunga itu pasti paling sehat.
 
 **Kunci: B.** Jumlah bunga terbuka dapat dilihat dan dihitung langsung, sedangkan pilihan lain merupakan dugaan.
 
-## 4. Mudah
+## 4. Mudah — ID 24248
 
-Doni mengukur waktu air menetes dari sebuah wadah. Alat mana yang dibutuhkan?
+Dalam video pembelajaran, sebuah tetes air jatuh setiap beberapa saat. Guru ingin mencatat lama kejadian itu dalam detik. Alat yang tepat ialah ...
 
-A. kaca pembesar
-B. penggaris kayu
-C. jam dengan penunjuk detik
-D. timbangan dapur
+- **A.** penggaris
+- **B.** neraca
+- **C.** jam yang menunjukkan detik
+- **D.** termometer
 
-**Kunci: C.** Penunjuk detik digunakan untuk mencatat lama suatu kejadian.
+**Kunci: C.** Jam dapat menunjukkan waktu awal dan akhir. Selisih waktunya menunjukkan lama kejadian; penggaris, neraca, dan termometer mengukur besaran lain.
 
-## 5. Mudah
+## 5. Mudah — ID 24250
 
 Satuan mana yang tepat untuk menulis panjang daun kecil?
 
-A. sentimeter
-B. kilogram
-C. menit
-D. liter
+- **A.** sentimeter
+- **B.** kilogram
+- **C.** menit
+- **D.** liter
 
 **Kunci: A.** Sentimeter merupakan satuan panjang yang sesuai untuk daun kecil.
 
-## 6. Mudah
+## 6. Mudah — ID 24252
 
-Dua kancing tampak sama dari jauh. Apa yang dapat membantu melihat lubang kecilnya?
+Dua kancing pada gambar berbeda jumlah lubangnya, tetapi lubang itu sulit dilihat dari jauh. Alat apa membantu mengamati bagian kecil tersebut?
 
-A. stoples tertutup
-B. neraca
-C. peluit
-D. kaca pembesar
 
-**Kunci: D.** Kaca pembesar membantu melihat bagian kecil tanpa harus mendekatkan benda ke mata secara berlebihan.
+![Ilustrasi soal](gambar/revisi-ipas3-amati-006-v1.png)
 
-## 7. Mudah
 
-Sebelum memegang benda yang belum dikenal di halaman, apa yang perlu dilakukan?
 
-A. mencicipi sedikit permukaannya
-B. menggosokkannya pada kulit
-C. meminta guru memeriksa keamanannya
-D. memasukkannya ke saku
+- **A.** neraca
+- **B.** jam pasir
+- **C.** penggaris
+- **D.** kaca pembesar
 
-**Kunci: C.** Pemeriksaan guru membantu memastikan benda tidak tajam, kotor, beracun, atau berbahaya disentuh.
+**Kunci: D.** Kaca pembesar membuat rincian kecil tampak lebih besar. Alat ini tidak mengukur massa, waktu, atau panjang secara langsung.
 
-## 8. Mudah
+## 7. Mudah — ID 24254
 
-Kalimat mana merupakan pertanyaan yang dapat diselidiki dengan pengamatan?
+Di halaman, seorang anak melihat benda yang belum dikenal. Ia ingin mengetahui cirinya. Apa langkah awal yang aman?
 
-A. Apakah bunga ini ingin menjadi merah?
-B. Berapa helai daun pada tanaman ini?
-C. Apakah tanaman ini paling baik sedunia?
-D. Apakah pot ini merasa kesepian?
+- **A.** catat benda pasti aman hanya karena warnanya cerah
+- **B.** isi nama benda berdasarkan tebakan tanpa memeriksa
+- **C.** amati dari jarak yang sesuai dan minta guru memeriksa benda sebelum ada tindakan lebih lanjut
+- **D.** anggap kemiripan dengan mainan membuktikan jenis dan keamanannya
 
-**Kunci: B.** Jumlah daun dapat dihitung, sehingga pertanyaan itu mempunyai cara pemeriksaan yang jelas.
+**Kunci: C.** Penampilan saja tidak menentukan keamanan atau jenis benda. Guru dapat membantu menentukan cara mengamati yang aman. Anak tidak perlu memegang atau mencoba benda tak dikenal.
 
-## 9. Mudah
+## 8. Mudah — ID 24256
 
-Siska menulis, “Panjang ulat mainan 6.” Apa yang belum ada pada catatan itu?
+Perhatikan gambar tiga tanaman rekaan. Pertanyaan mana dapat dijawab dengan menghitung ciri yang terlihat?
 
-A. nama toko
-B. satuan panjang
-C. harga mainan
-D. nama warna kesukaan
 
-**Kunci: B.** Angka ukuran perlu disertai satuan agar pembaca memahami panjang yang dimaksud.
+![Ilustrasi soal](gambar/revisi-ipas3-amati-008-v1.png)
 
-## 10. Mudah
 
-Daun terlepas ketika pengamatan berlangsung. Bagaimana mencatat kejadian itu?
 
-A. mengganti hasil dengan milik teman
-B. menulis seolah daun masih menempel
-C. menghapus semua catatan sebelumnya
-D. menulis bahwa daun terlepas saat pengamatan
+- **A.** apakah tanaman B merasa paling gembira?
+- **B.** berapa helai daun yang terlihat pada tanaman B?
+- **C.** apakah B akan selalu lebih tinggi daripada tanaman lain?
+- **D.** apakah tanaman B merupakan tanaman terbaik di dunia?
 
-**Kunci: D.** Kejadian yang benar-benar terjadi harus dicatat agar laporan jujur dan dapat dipahami.
+**Kunci: B.** Jumlah daun yang terlihat dapat dihitung berdasarkan gambar. Perasaan, keadaan masa depan, atau penilaian terbaik tidak dapat ditentukan dari satu pengamatan itu.
 
-## 11. Mudah
+## 9. Mudah — ID 24258
+
+Kartu catatan mainan memuat “Panjang: 6” tanpa keterangan lain. Apa yang diperlukan agar ukurannya dapat dipahami?
+
+- **A.** harga mainan
+- **B.** satuan panjang, misalnya cm jika memang diukur dalam sentimeter
+- **C.** warna kartu catatan
+- **D.** waktu anak membaca kartu
+
+**Kunci: B.** Angka ukuran harus disertai satuan. Enam sentimeter dan enam meter memiliki makna panjang berbeda.
+
+## 10. Mudah — ID 24260
+
+Dalam rangkaian gambar, awalnya satu daun menempel pada ranting, lalu tampak terlepas. Catatan pengamatan yang tepat adalah ...
+
+- **A.** daun masih menempel pada kedua gambar
+- **B.** ranting pasti tidak pernah mempunyai daun
+- **C.** daun terlepas karena angin kencang, meskipun angin tidak diperlihatkan
+- **D.** daun terlepas dari ranting pada gambar kedua
+
+**Kunci: D.** Perubahan yang tampak dapat dicatat sesuai urutan gambar. Penyebab belum dapat ditentukan hanya dari dua gambar.
+
+## 11. Mudah — ID 24262
 
 Mira ingin membedakan bunyi lonceng dan ketukan kayu. Ia terutama memakai ...
 
-A. indra penciuman
-B. indra pengecapan
-C. indra peraba
-D. indra pendengaran
+- **A.** indra penciuman
+- **B.** indra pengecapan
+- **C.** indra peraba
+- **D.** indra pendengaran
 
 **Kunci: D.** Perbedaan bunyi dikenali dengan pendengaran pada tingkat suara yang nyaman.
 
-## 12. Mudah
+## 12. Mudah — ID 24264
 
-Setelah dihitung satu per satu, terdapat dua belas semut mainan di meja. Bentuk catatan mana yang paling jelas?
+Pada meja model terdapat 12 kancing. Setelah dihitung, bagaimana catatan hasil yang paling jelas?
 
-A. semutnya lebih baik dari kemarin
-B. semutnya mungkin ratusan
-C. semutnya sangat banyak sekali
-D. 12 semut mainan
+- **A.** kancing sangat banyak
+- **B.** kancing mungkin lebih banyak daripada kemarin walaupun belum dibandingkan
+- **C.** jumlah kancing belum diketahui padahal telah dihitung
+- **D.** 12 kancing
 
-**Kunci: D.** Catatan jumlah yang terukur lebih jelas daripada kata banyak atau perkiraan tanpa penghitungan.
+**Kunci: D.** Jumlah yang tercatat 12 merupakan informasi terukur. Kata banyak atau perkiraan lampau tidak menggantikan hasil hitungan.
 
-## 13. Mudah
+## 13. Mudah — ID 24266
 
-Tinggi kecambah dicatat pada Senin dan Selasa. Mengapa tanggal pengamatan perlu ditulis?
+Catatan foto tanaman rekaan memuat tinggi pada Senin dan Selasa. Mengapa label hari dicantumkan?
 
-A. agar angka tingginya menjadi lebih besar
-B. agar semua tanaman tampak sama
-C. agar tanaman tidak perlu diukur
-D. agar perubahan dapat dihubungkan dengan waktunya
+- **A.** agar angka tinggi bertambah ketika tanggal ditulis
+- **B.** agar semua tanaman memiliki tinggi sama
+- **C.** agar ukuran tidak perlu dicatat lagi
+- **D.** agar setiap ukuran dapat dikaitkan dengan waktu pengamatannya
 
-**Kunci: D.** Tanggal menunjukkan kapan tiap ukuran diperoleh sehingga urutan perubahan tidak tertukar.
+**Kunci: D.** Hari atau tanggal memberi urutan waktu. Pembaca dapat mengetahui hasil yang lebih awal dan lebih akhir tanpa mencampurkannya.
 
-## 14. Mudah
+## 14. Mudah — ID 24268
 
-Saat membandingkan massa dua buah jeruk, alat yang tepat ialah ...
+Dua balok mainan mempunyai ukuran hampir sama. Guru ingin mengetahui balok mana bermassa lebih besar. Alat apa yang sesuai?
 
-A. termometer
-B. penggaris
-C. jam dinding
-D. neraca
 
-**Kunci: D.** Neraca membantu membandingkan massa, bukan panjang, suhu, atau waktu.
+![Ilustrasi soal](gambar/revisi-ipas3-amati-014-v1.png)
 
-## 15. Mudah
 
-Beni melihat empat kaki pada kursi. Catatan yang sesuai ialah ...
 
-A. Kursi memiliki empat kaki.
-B. Kursi lebih mahal dari meja.
-C. Kursi tidak akan pernah rusak.
-D. Kursi pasti dibuat kemarin.
+- **A.** termometer
+- **B.** penggaris
+- **C.** jam
+- **D.** neraca
 
-**Kunci: A.** Jumlah kaki dapat dilihat langsung; umur, harga, dan ketahanan tidak ditentukan oleh pengamatan itu.
+**Kunci: D.** Neraca digunakan untuk mengukur atau membandingkan massa. Ukuran panjang atau waktu tidak langsung memberikan massa.
 
-## 16. Mudah
+## 15. Mudah — ID 24270
 
-Mengapa hasil percobaan sebaiknya dicatat saat diamati?
+Pada foto kursi, keempat kakinya terlihat. Pernyataan mana didukung foto itu?
 
-A. agar rinciannya tidak terlupa
-B. agar hasil selalu sesuai tebakan
-C. agar percobaan tidak boleh diulang
-D. agar alat tidak perlu digunakan
+- **A.** kursi mempunyai empat kaki yang terlihat
+- **B.** kursi dibuat kemarin
+- **C.** kursi pasti lebih mahal daripada meja
+- **D.** kursi tidak akan pernah rusak
 
-**Kunci: A.** Mencatat segera mengurangi risiko lupa atau tertukar antara hasil beberapa pengamatan.
+**Kunci: A.** Empat kaki dapat diamati dari foto. Harga, waktu pembuatan, dan ketahanan membutuhkan informasi lain.
 
-## 17. Mudah
+## 16. Mudah — ID 24272
 
-Kegiatan mana yang termasuk mengelompokkan benda?
+Rina mengamati tiga benda satu per satu. Ia ingin mengingat ciri tiap benda dengan tepat. Mengapa catatan dibuat segera ketika pengamatan berlangsung?
 
-A. mengukur waktu batu dijatuhkan
-B. memisahkan batu berdasarkan permukaan halus dan kasar
-C. menebak siapa yang membawa batu
-D. menggambar nama pemilik batu
+- **A.** mengurangi kemungkinan lupa atau tertukar rincian antarobjek
+- **B.** membuat hasil selalu sesuai dugaan awal
+- **C.** menggantikan kebutuhan menggunakan alat ukur
+- **D.** membuat setiap pengamatan tidak boleh diulang
 
-**Kunci: B.** Pengelompokan memakai ciri yang disepakati untuk menempatkan benda dalam kelompok.
+**Kunci: A.** Catatan langsung membantu menjaga rincian dan hubungan antara objek dengan hasil. Angka yang dicatat tetap dapat diperiksa ulang.
 
-## 18. Mudah
+## 17. Mudah — ID 24274
 
-Rani menyebut, “Air ini bening.” Ia terutama mengamati ...
+Enam kartu batu mempunyai permukaan halus atau kasar. Kegiatan mana disebut pengelompokan?
 
-A. penampakan air
-B. massa wadah
-C. rasa air
-D. lama air disimpan
+- **A.** mencatat waktu setiap kartu diambil tanpa membandingkan cirinya
+- **B.** menaruh kartu halus dalam satu kelompok dan kartu kasar dalam kelompok lain
+- **C.** menuliskan nama pemilik setiap kartu
+- **D.** menentukan kartu paling disukai teman tanpa mengamati permukaannya
 
-**Kunci: A.** Kata bening menggambarkan penampakan, tetapi tidak membuktikan air aman diminum.
+**Kunci: B.** Pengelompokan memakai ciri sebagai aturan. Di sini cirinya tekstur permukaan, bukan waktu pengambilan atau kesukaan.
 
-## 19. Mudah
+## 18. Mudah — ID 24276
+
+Pada dua gambar wadah, A memperlihatkan air bening dan B tampak keruh. Apa yang sedang dibandingkan?
+
+- **A.** penampakan air
+- **B.** rasa air
+- **C.** massa wadah
+- **D.** lama air telah disimpan
+
+**Kunci: A.** Bening dan keruh merupakan ciri penampakan. Warna atau kejernihan saja tidak membuktikan keamanan air untuk diminum.
+
+## 19. Mudah — ID 24278
 
 Guru meminta perkiraan sebelum percobaan. Perkiraan tersebut disebut ...
 
-A. prediksi
-B. hasil pengukuran
-C. kesimpulan akhir
-D. salinan laporan
+- **A.** prediksi
+- **B.** hasil pengukuran
+- **C.** kesimpulan akhir
+- **D.** salinan laporan
 
 **Kunci: A.** Prediksi dibuat sebelum hasil diperoleh dan nantinya dibandingkan dengan pengamatan.
 
-## 20. Mudah
+## 20. Mudah — ID 24280
 
-Apa yang sebaiknya dilakukan jika belum tahu nama benda yang diamati?
+Satu benda pada foto belum diketahui namanya, tetapi bentuk dan warnanya dapat diamati. Apa catatan yang paling tepat?
 
-A. memberi nama pasti tanpa pemeriksaan
-B. melewatkan semua cirinya
-C. mencatat cirinya dan menanyakan namanya
-D. mengubahnya menjadi benda lain
+- **A.** beri nama pasti berdasarkan kemiripan tanpa memeriksa
+- **B.** hapus semua ciri karena nama belum diketahui
+- **C.** catat ciri yang terlihat, kemudian periksa namanya melalui sumber yang sesuai
+- **D.** ubah gambar agar sesuai nama yang ditebak
 
-**Kunci: C.** Ciri dapat dicatat meski namanya belum diketahui; nama kemudian diperiksa dari sumber yang sesuai.
+**Kunci: C.** Ciri yang teramati tetap merupakan informasi berguna walaupun nama benda belum diketahui. Sumber tambahan dapat membantu mengenalinya.
 
-## 21. Mudah
+## 21. Mudah — ID 24282
 
-Hasil pengukuran panjang tali adalah 25 cm. Catatan mana yang tepat?
+Kartu hasil ukur menunjukkan 25 cm untuk seutas tali. Manakah judul besaran yang sesuai?
 
-A. Suhu tali 25 cm.
-B. Massa tali 25 cm.
-C. Waktu tali 25 cm.
-D. Panjang tali 25 cm.
+- **A.** massa
+- **B.** suhu
+- **C.** waktu
+- **D.** panjang
 
-**Kunci: D.** Sentimeter menunjukkan panjang; nama besaran pada catatan harus sesuai dengan satuannya.
+**Kunci: D.** Sentimeter adalah satuan panjang. Massa, suhu, dan waktu mempunyai satuan yang berbeda.
 
-## 22. Mudah
+## 22. Mudah — ID 24284
 
-Andi mengamati es tanpa menyentuhnya. Informasi mana yang dapat diperoleh dengan melihat?
+Dua panel gambar memperlihatkan es: panel awal berbentuk kubus, panel berikut menunjukkan kubus lebih kecil disertai air. Informasi apa dapat diperoleh melalui penglihatan?
 
-A. dingin yang terasa di tangan
-B. rasa es di lidah
-C. massa es dengan pasti
-D. ukuran es tampak mengecil
 
-**Kunci: D.** Perubahan bentuk atau ukuran tampak dapat dilihat, sedangkan rasa, suhu sentuhan, dan massa membutuhkan cara lain.
+![Ilustrasi soal](gambar/revisi-ipas3-amati-022-v1.png)
 
-## 23. Mudah
 
-Satu hasil pengamatan berbeda dari perkiraan awal. Sikap yang tepat ialah ...
 
-A. mengganti hasil agar cocok
-B. menyimpan hasil dan memeriksa sebab perbedaannya
-C. membuang percobaan itu diam-diam
-D. menyalin prediksi sebagai hasil
+- **A.** suhu es diketahui tepat tanpa alat
+- **B.** massa es diketahui tepat dari warna
+- **C.** rasa air dapat ditentukan dari gambar
+- **D.** ukuran bagian es tampak mengecil
 
-**Kunci: B.** Hasil nyata tetap dilaporkan; perbedaannya menjadi bahan untuk meninjau prediksi atau cara kerja.
+**Kunci: D.** Bentuk dan ukuran tampak dapat dibandingkan dari dua gambar. Suhu, massa, dan rasa tidak dapat diukur tepat hanya dengan melihatnya.
 
-## 24. Mudah
+## 23. Mudah — ID 24286
 
-Apa kegunaan judul pada tabel pengamatan?
+Rafi menduga benda A akan lebih panjang. Pengukuran menunjukkan benda B ternyata lebih panjang. Apa yang perlu dilakukan?
 
-A. menjelaskan data apa yang disajikan
-B. menentukan hasil sebelum diukur
-C. menggantikan semua satuan
-D. menambah banyaknya hasil
+- **A.** ganti hasil pengukuran sesuai dugaan awal
+- **B.** catat hasil nyata dan periksa mengapa berbeda dari dugaan
+- **C.** hapus pengukuran B agar laporan tampak benar
+- **D.** salin perkiraan sebagai hasil yang sudah diperoleh
 
-**Kunci: A.** Judul membantu pembaca mengenali isi tabel, tetapi angka dan satuan tetap diperlukan.
+**Kunci: B.** Hasil pengamatan harus dicatat apa adanya. Selisih dari dugaan menjadi bahan untuk memperbaiki pemahaman atau memeriksa cara pengukuran.
 
-## 25. Mudah
+## 24. Mudah — ID 24288
 
-Dua daun akan dibandingkan warnanya. Tempat mana yang membantu pengamatan?
+Sebuah tabel memuat kode benda dan panjang dalam cm. Apa judul yang sesuai?
 
-A. tempat dengan penerangan yang sama
-B. tempat yang membuat keduanya tidak terlihat
-C. dua kotak yang tertutup rapat
-D. satu di tempat gelap dan satu terang
 
-**Kunci: A.** Penerangan yang sama mengurangi perbedaan tampak yang berasal dari kondisi cahaya.
+![Ilustrasi soal](gambar/revisi-ipas3-amati-024-v1.png)
 
-## 26. Mudah
+
+
+- **A.** Panjang benda yang diamati
+- **B.** Waktu pengamatan dalam detik
+- **C.** Massa benda di meja
+- **D.** Daftar warna favorit
+
+**Kunci: A.** Judul menunjukkan jenis data yang disajikan. Isi tabel adalah panjang, bukan waktu, massa, atau kesukaan.
+
+## 25. Mudah — ID 24290
+
+Dua benda akan dibandingkan warna tampaknya. Benda P diterangi lampu terang, Q berada di tempat lebih gelap. Apa yang membantu perbandingan?
+
+- **A.** gunakan penerangan yang sebanding untuk kedua benda
+- **B.** letakkan P lebih terang lagi dibanding Q
+- **C.** pilih warna yang lebih disukai pengamat
+- **D.** catat warna P tanpa pernah melihat Q
+
+**Kunci: A.** Penerangan dapat memengaruhi warna yang tampak. Kondisi cahaya yang sebanding membantu mengurangi pengaruh yang tidak sedang dibandingkan.
+
+## 26. Mudah — ID 24292
 
 Pertanyaan “Berapa lama gula larut?” memerlukan catatan tentang ...
 
-A. panjang
-B. jumlah jendela
-C. arah mata angin
-D. waktu
+- **A.** panjang
+- **B.** jumlah jendela
+- **C.** arah mata angin
+- **D.** waktu
 
 **Kunci: D.** Kata lama menanyakan waktu yang berlalu sampai gula larut.
 
-## 27. Mudah
+## 27. Mudah — ID 24294
 
-Catatan mana yang paling jelas untuk permukaan batu?
+Pada ilustrasi, batu mempunyai beberapa garis beralur kecil dan permukaan tidak rata. Mana catatan yang paling jelas?
 
-A. Permukaannya beralur kecil dan tidak rata.
-B. Batunya bagus sekali.
-C. Batunya seperti milik temanku.
-D. Batunya pasti sangat tua.
+- **A.** permukaan terlihat beralur kecil dan tidak rata
+- **B.** batu itu sangat bagus
+- **C.** batu pasti sangat tua
+- **D.** batu kemungkinan milik orang tertentu
 
-**Kunci: A.** Alur dan kerataan menggambarkan ciri permukaan yang dapat diperiksa langsung.
+**Kunci: A.** Alur dan kerataan adalah ciri yang dapat diperiksa. Keindahan, usia dan kepemilikan memerlukan penilaian atau bukti lain.
 
-## 28. Mudah
+## 28. Mudah — ID 24296
 
-Saat akan memakai penggaris, bagian mana yang perlu disejajarkan dengan ujung benda?
+Sebuah penggaris utuh memiliki tanda nol. Untuk membaca panjang pensil secara langsung, bagian mana harus sejajar dengan salah satu ujung pensil?
 
-A. bagian tengah tanpa skala
-B. ujung tulisan merek
-C. tanda nol
-D. angka terbesar
 
-**Kunci: C.** Pengukuran panjang langsung dimulai dengan menempatkan salah satu ujung benda pada tanda nol.
+![Ilustrasi soal](gambar/revisi-ipas3-amati-028-v1.png)
 
-## 29. Mudah
 
-Mengapa alat pengamatan perlu dikembalikan setelah digunakan?
 
-A. agar alat terjaga dan dapat dipakai kembali
-B. agar hasil pengamatan berubah
-C. agar satuan tidak diperlukan
-D. agar orang lain tidak boleh belajar
+- **A.** nama merek
+- **B.** angka terbesar
+- **C.** tanda 0
+- **D.** bagian tengah tanpa skala
 
-**Kunci: A.** Penyimpanan yang baik menjaga alat tetap tersedia dan layak untuk pengamatan berikutnya.
+**Kunci: C.** Jika ujung benda berimpit dengan tanda nol, bacaan ujung lain menunjukkan panjangnya. Jika tidak mulai nol, ambil selisih kedua posisi.
 
-## 30. Mudah
+## 29. Mudah — ID 24298
 
-Sebuah pengamatan belum selesai. Kalimat mana yang jujur dalam laporan?
+Kaca pembesar sudah dipakai untuk melihat kartu benda. Mengapa alat perlu disimpan kembali sesuai arahan?
 
-A. Kami belum memperoleh hasil akhir.
-B. Kesimpulan teman selalu sama dengan hasil kami.
-C. Percobaan berhasil meski belum dilakukan.
-D. Semua hasil pasti benar.
+- **A.** agar terjaga dan tersedia bagi pengamatan berikutnya
+- **B.** agar hasil pengamatan berubah setelah alat disimpan
+- **C.** agar catatan tidak perlu satuan
+- **D.** agar pengguna lain tidak mendapat kesempatan
 
-**Kunci: A.** Laporan perlu menyatakan batas pekerjaan yang benar-benar telah dilakukan.
+**Kunci: A.** Penyimpanan yang benar menjaga alat siap digunakan. Hal itu tidak mengubah hasil yang telah diperoleh.
 
-## 31. Sedang
+## 30. Mudah — ID 24300
 
-Kelas ingin mengetahui apakah daun A lebih panjang daripada daun B. Apa yang dibandingkan?
+Pengukuran tiga balok direncanakan. Baru dua balok diperiksa ketika waktu habis. Mana kalimat laporan jujur?
 
-A. warna pot dan jumlah airnya
-B. lama daun berada di meja saja
-C. nama tanaman dan harga pot
-D. panjang kedua daun dengan satuan yang sama
+- **A.** dua balok telah diukur, balok ketiga belum memperoleh hasil
+- **B.** ketiganya telah diukur walaupun satu belum
+- **C.** ukuran balok ketiga pasti sama dengan yang kedua
+- **D.** semua hasil telah lengkap karena daftar memuat tiga baris
 
-**Kunci: D.** Perbandingan panjang memerlukan besaran dan satuan yang sama pada kedua daun.
+**Kunci: A.** Laporan menyebut kemajuan nyata dan bagian belum tersedia. Data ketiga tidak dapat diisi dari dugaan.
 
-## 32. Sedang
+## 31. Sedang — ID 24302
 
-Tali membentang dari angka 3 cm sampai 11 cm pada penggaris. Berapa panjangnya?
+Lina hendak menentukan daun mana yang lebih panjang di antara dua daun rekaan pada gambar berskala sama. Apa data yang perlu dibandingkan?
 
-A. 3 cm
-B. 14 cm
-C. 11 cm
-D. 8 cm
+- **A.** warna kedua daun saja
+- **B.** asal nama pot tanpa ukuran daun
+- **C.** massa satu daun dan panjang daun lainnya
+- **D.** panjang kedua daun menggunakan satuan yang sama
 
-**Kunci: D.** Panjang adalah selisih posisi kedua ujung: 11 − 3 = 8 cm.
+**Kunci: D.** Perbandingan panjang memerlukan jenis besaran dan satuan yang sama. Warna atau massa tidak menjawab pertanyaan panjang.
 
-## 33. Sedang
+## 32. Sedang — ID 24304
 
-Pada pukul 09.00, tinggi kecambah 4 cm. Sehari kemudian tingginya 5 cm. Pernyataan mana sesuai data?
+Ujung tali pada gambar berimpit dengan angka 3 cm dan 11 cm. Berapa panjang tali?
 
-A. Kecambah bertambah tinggi 1 cm dalam satu hari.
-B. Kecambah selalu tumbuh 5 cm setiap hari.
-C. Air pasti satu-satunya penyebab pertumbuhan.
-D. Semua tanaman bertambah 1 cm sehari.
 
-**Kunci: A.** Data menunjukkan perubahan pada satu kecambah selama satu hari, bukan aturan untuk seluruh tanaman.
+![Ilustrasi soal](gambar/revisi-ipas3-amati-032-v1.png)
 
-## 34. Sedang
 
-Ada 8 daun lebar dan 5 daun sempit dalam koleksi. Apa yang boleh disimpulkan?
 
-A. Semua pohon berdaun lebar.
-B. Setiap kebun memiliki jumlah yang sama.
-C. Daun lebar lebih banyak pada koleksi itu.
-D. Daun sempit tidak dapat tumbuh.
+- **A.** 11 cm
+- **B.** 14 cm
+- **C.** 3 cm
+- **D.** 8 cm
 
-**Kunci: C.** Hasil penghitungan berlaku untuk koleksi yang diamati dan menunjukkan selisih tiga daun.
+**Kunci: D.** Panjang di antara dua ujung adalah 11−3=8 cm. Angka pada ujung akhir tidak langsung menunjukkan panjang karena pengukuran tidak dimulai dari nol.
 
-## 35. Sedang
+## 33. Sedang — ID 24306
 
-Rafa membandingkan air di wadah terbuka dan tertutup. Ia ingin mengetahui perubahan banyak air selama sehari. Apa yang harus dicatat?
+Tabel foto rekaan menunjukkan tinggi tanaman pada Senin 4 cm dan Selasa 5 cm. Apa simpulan yang pasti dari dua pengukuran ini?
 
-A. banyak air awal dan akhir pada kedua wadah
-B. warna baju pengamat saja
-C. harga tutup wadah saja
-D. banyak air akhir di satu wadah saja
+- **A.** tingginya bertambah 1 cm pada selang dua pengukuran
+- **B.** tanaman selalu bertambah 5 cm setiap hari
+- **C.** seluruh tanaman di tempat itu bertambah 1 cm setiap hari
+- **D.** satu penyebab pertambahan telah dipastikan tanpa data lain
 
-**Kunci: A.** Ukuran awal dan akhir memungkinkan perubahan tiap wadah dibandingkan secara jelas.
+**Kunci: A.** Selisih tinggi 5−4=1 cm. Catatan berlaku pada tanaman dan kedua waktu tersebut. Tidak cukup untuk menyimpulkan perubahan hari lain atau penyebabnya.
 
-## 36. Sedang
+## 34. Sedang — ID 24308
 
-Satu kelompok menulis panjang meja 120 cm, kelompok lain 12 cm. Langkah terbaik berikutnya ialah ...
+Pada foto koleksi daun, terlihat delapan daun lebar dan lima daun sempit. Apa yang didukung data?
 
-A. memilih hasil kelompok terbesar
-B. mengukur ulang dengan cara yang disepakati
-C. menjumlahkan kedua hasil
-D. memakai angka yang lebih disukai
+- **A.** semua tanaman di lingkungan memiliki daun lebar
+- **B.** setiap koleksi di tempat lain mempunyai jumlah yang sama
+- **C.** daun lebar lebih banyak tiga dibanding daun sempit pada koleksi ini
+- **D.** daun sempit tidak dapat tumbuh
 
-**Kunci: B.** Selisih besar perlu ditelusuri lewat pengukuran ulang, bukan memilih berdasarkan jumlah orang atau selera.
+**Kunci: C.** Selisih koleksi adalah 8−5=3. Jumlah ini berlaku pada objek yang dihitung, bukan seluruh tanaman atau koleksi lain.
 
-## 37. Sedang
+## 35. Sedang — ID 24310
 
-Kartu benda memuat merah, biru, dan merah-biru. Kelompok “merah” dan “biru” belum mengatur benda dua warna. Apa perbaikannya?
+Pada video rekaan, dua wadah berisi air yang volumenya berubah selama sehari. Guru ingin membandingkan perubahan masing-masing wadah. Data apa diperlukan?
 
-A. menyembunyikan kartu dua warna
-B. mengubah warna pada kartu
-C. memaksa semua kartu masuk merah
-D. menetapkan aturan untuk benda dua warna sebelum mengelompokkan
+- **A.** volume awal dan akhir setiap wadah dengan satuan sama
+- **B.** hanya volume akhir salah satu wadah
+- **C.** nama wadah tanpa ukuran air
+- **D.** warna label saja
 
-**Kunci: D.** Aturan yang jelas mencegah satu benda ditempatkan secara tidak konsisten oleh pengamat berbeda.
+**Kunci: A.** Perubahan dihitung dari selisih volume awal dan akhir. Kedua wadah perlu diukur dengan satuan yang dapat dibandingkan.
 
-## 38. Sedang
+## 36. Sedang — ID 24312
 
-Dua anak mengukur daun yang sama. Yang satu memakai cm, yang lain memakai jengkal. Mengapa angkanya sulit dibandingkan langsung?
+Dua kelompok mengukur meja yang sama. Hasilnya 120 cm dan 12 cm. Apa langkah berikutnya?
 
-A. jumlah pengamat terlalu sedikit
-B. daun pasti tumbuh saat diukur
-C. penggaris selalu salah
-D. satuan yang digunakan berbeda
+- **A.** pilih hasil yang lebih besar karena lebih mendekati ukuran meja
+- **B.** periksa cara membaca satuan dan posisi penggaris, lalu ukur ulang dengan cara sama
+- **C.** jumlahkan 120 dan 12 sebagai panjang meja
+- **D.** hapus hasil yang lebih kecil tanpa pemeriksaan
 
-**Kunci: D.** Angka ukuran bergantung pada satuan; keduanya harus memakai satuan yang sama atau dikonversi dengan tepat.
+**Kunci: B.** Perbedaan besar dapat berasal dari salah satuan, salah baca, atau cara pengukuran. Pengukuran ulang membantu memeriksa sebab, tanpa langsung menentukan hasil mana benar.
 
-## 39. Sedang
+## 37. Sedang — ID 24314
 
-Biji A mulai bertunas pada hari ketiga; biji B pada hari kelima. Kesimpulan mana didukung?
+Kartu P merah, Q biru, R merah-biru. Daftar kelompok hanya “merah” dan “biru”. Sebelum menyortir, apa yang perlu ditetapkan?
 
-A. Semua biji A selalu lebih baik.
-B. Dalam pengamatan ini, A bertunas lebih dahulu.
-C. B tidak mungkin tumbuh besar.
-D. A tidak membutuhkan air.
 
-**Kunci: B.** Hari munculnya tunas menunjukkan urutan kejadian, bukan mutu keseluruhan atau semua kebutuhan biji.
+![Ilustrasi soal](gambar/revisi-ipas3-amati-037-v1.png)
 
-## 40. Sedang
 
-Seorang anak menulis, “Saya menduga permukaan kasar membuat mobil mainan melaju lebih pendek.” Bagaimana memeriksanya?
 
-A. mengganti mobil dan permukaan sekaligus tanpa catatan
-B. mengukur warna mobil
-C. membandingkan jarak mobil yang sama pada permukaan berbeda dengan cara melepas yang sama
-D. bertanya warna kesukaan teman
+- **A.** semua kartu dua warna harus dianggap merah tanpa kesepakatan
+- **B.** ubah kartu R agar hanya berwarna biru
+- **C.** hapus R dari daftar jumlah kartu
+- **D.** apakah kartu dua warna termasuk keduanya atau mempunyai kelompok tersendiri
 
-**Kunci: C.** Mobil dan cara melepas dibuat sama agar perbedaan permukaan dapat dibandingkan lebih adil.
+**Kunci: D.** Kartu R memenuhi dua ciri. Aturan pengelompokan perlu menentukan apakah kelompok boleh tumpang tindih atau harus terpisah supaya semua pencatat konsisten.
 
-## 41. Sedang
+## 38. Sedang — ID 24316
 
-Dua botol diberi label sebelum diisi. Mengapa label tetap perlu dipakai sepanjang pengamatan?
+Panjang daun yang sama dicatat “12 cm” oleh Rina dan “1 jengkal” oleh Beni. Mengapa kedua angka tidak langsung dibandingkan sebagai 12 dan 1?
 
-A. agar hasil tiap botol tidak tertukar
-B. agar botol menjadi lebih berat
-C. agar isi kedua botol pasti sama
-D. agar air tidak menguap
+- **A.** daun pasti menjadi lebih pendek ketika Beni mengukur
+- **B.** penggaris selalu menghasilkan angka yang salah
+- **C.** jengkal dan sentimeter memiliki panjang yang selalu sama
+- **D.** ukuran satuannya berbeda dan perlu disamakan dahulu
 
-**Kunci: A.** Label menjaga hubungan antara perlakuan, wadah, dan catatan hasilnya.
+**Kunci: D.** Angka bergantung satuan. Jengkal juga dapat berbeda antarorang. Perbandingan memerlukan satuan yang sama atau konversi yang diketahui.
 
-## 42. Sedang
+## 39. Sedang — ID 24318
 
-Nina ingin menghitung burung yang datang selama sepuluh menit. Mengapa waktu pengamatan perlu ditentukan?
+Dalam dua rangkaian video model, benda A mulai bergerak pada detik 3, B pada detik 5. Apa kesimpulan sesuai data?
 
-A. agar semua burung pasti datang
-B. agar jenis burung berubah
-C. agar tak perlu mencatat waktu mulai
-D. agar jumlah yang dihitung memiliki batas waktu jelas
+- **A.** A selalu bergerak lebih cepat pada semua rekaman
+- **B.** A mulai bergerak dua detik lebih dahulu pada rekaman ini
+- **C.** B tidak akan bergerak lebih jauh daripada A
+- **D.** A tidak memerlukan sebab gerak karena mulai dulu
 
-**Kunci: D.** Jumlah kunjungan baru bermakna jika lama pengamatan diketahui.
+**Kunci: B.** Posisi waktu menunjukkan urutan: 3 < 5, selisih dua detik. Data itu tidak memberi jarak, laju, atau sebab benda bergerak pada keadaan lain.
 
-## 43. Sedang
+## 40. Sedang — ID 24320
 
-Massa benda yang terbaca pada dua neraca berbeda sedikit. Apa yang perlu diperiksa lebih dahulu?
+Dalam percobaan model, guru ingin memeriksa apakah jenis alas berkaitan dengan jarak yang ditempuh mobil mainan. Mana dua catatan paling sesuai?
 
-A. apakah hasil yang besar lebih menarik
-B. apakah nama bendanya pendek
-C. apakah neraca sudah menunjukkan nol sebelum benda diletakkan
-D. apakah warna neraca sama
+- **A.** mobil berbeda dan alas berbeda, cara mulai tidak dicatat
+- **B.** dua mobil berbeda tetapi alasnya sama
+- **C.** mobil dan cara mulai sama, hanya jenis alas berbeda
+- **D.** warna mobil diukur tanpa data jarak
 
-**Kunci: C.** Posisi nol yang keliru dapat menggeser hasil meskipun benda yang diukur sama.
+**Kunci: C.** Agar membandingkan jenis alas, faktor lain seperti mobil dan cara mulai dibuat sebanding. Data jarak kemudian dapat dibandingkan pada kondisi tersebut.
 
-## 44. Sedang
+## 41. Sedang — ID 24322
 
-Pagi ditemukan lantai basah dekat jendela. Kalimat mana sebaiknya dipakai sebelum penyebab diperiksa?
+Tiga wadah model diberi kode A, B, C sebelum diamati. Mengapa kode perlu tetap dicantumkan pada catatan?
 
-A. Jendela pasti rusak.
-B. Seseorang pasti menumpahkan air.
-C. Hujan pasti masuk meski belum diperiksa.
-D. Lantai dekat jendela basah; penyebabnya belum diketahui.
+- **A.** agar hasil masing-masing wadah tidak tertukar
+- **B.** agar massa semua wadah otomatis sama
+- **C.** agar isi wadah tidak pernah berubah
+- **D.** agar alat pengukuran tidak diperlukan
 
-**Kunci: D.** Lantai basah adalah pengamatan; penyebabnya memerlukan bukti tambahan.
+**Kunci: A.** Label menghubungkan objek dengan hasilnya. Tanpa kode yang jelas, angka dapat salah dipasangkan dengan wadah.
 
-## 45. Sedang
+## 42. Sedang — ID 24324
 
-Hasil pengamatan ditulis 7, 9, dan 8 cm untuk tiga batang. Apa informasi tambahan terpenting?
+Pada video animasi burung, penonton menghitung berapa kali burung muncul selama sepuluh menit. Mengapa waktu mulai dan selesai perlu dicatat?
 
-A. label batang yang sesuai dengan tiap ukuran
-B. jumlah huruf nama pengamat
-C. harga penggaris
-D. warna sampul buku catatan
+- **A.** agar setiap burung pasti muncul pada waktu yang sama
+- **B.** agar jenis burung dapat ditentukan tanpa melihatnya
+- **C.** agar semua rekaman yang lebih panjang menghasilkan angka sama
+- **D.** agar jumlah kejadian yang dihitung mempunyai batas waktu yang jelas
 
-**Kunci: A.** Label menghubungkan tiap angka dengan objek yang diukur sehingga data dapat digunakan.
+**Kunci: D.** Jumlah kejadian bergantung pada selang pengamatan. Waktu awal dan akhir memberi batas sehingga hasil dapat dibandingkan dengan catatan lain.
 
-## 46. Sedang
+## 43. Sedang — ID 24326
 
-Murid akan menguji bahan yang menyerap air. Apa yang membuat perbandingan lebih adil?
+Dua neraca model memberi angka sedikit berbeda untuk benda yang sama. Pemeriksaan awal apa yang paling berkaitan dengan ketepatan bacaan?
 
-A. meneteskan air lebih banyak pada bahan favorit
-B. memakai potongan sama besar dan jumlah air yang sama
-C. menghitung hanya bahan yang berhasil
-D. memakai ukuran bahan sesuka hati
+- **A.** apakah warna kedua neraca sama
+- **B.** apakah hasil yang lebih besar terlihat menarik
+- **C.** apakah neraca menunjukkan nol ketika belum ada beban
+- **D.** apakah kode benda terdiri dari huruf yang sama
 
-**Kunci: B.** Luas bahan dan jumlah air awal perlu disamakan agar kemampuan menyerap lebih mudah dibandingkan.
+**Kunci: C.** Jika bacaan kosong bukan nol, hasil ketika benda diletakkan dapat bergeser. Pemeriksaan nol membantu menilai apakah alat perlu disesuaikan.
 
-## 47. Sedang
+## 44. Sedang — ID 24328
 
-Empat pengamatan embun dilakukan pukul 06.00. Hari kelima dilakukan pukul 10.00. Apa yang perlu ditulis?
+Foto pagi memperlihatkan bagian meja dekat wadah yang basah. Tidak ada rekaman bagaimana air sampai ke sana. Catatan yang tepat ialah ...
 
-A. hasil hari kelima harus dibuang tanpa catatan
-B. semua hasil pasti tetap sama
-C. waktunya tidak perlu dicatat
-D. waktu hari kelima berbeda sehingga hasil tidak langsung sebanding
+- **A.** wadah pasti bocor
+- **B.** seorang anak pasti menumpahkan air
+- **C.** air pasti berasal dari hujan
+- **D.** bagian meja dekat wadah basah; penyebabnya belum diketahui
 
-**Kunci: D.** Perbedaan waktu dapat memengaruhi embun; catatan perubahan cara kerja membantu menafsirkan hasil.
+**Kunci: D.** Kondisi basah tampak pada foto. Penyebab membutuhkan bukti tambahan dan tidak dapat dipastikan dari keadaan akhir saja.
 
-## 48. Sedang
+## 45. Sedang — ID 24330
 
-Kalimat “Daun ini lebih harum” terlalu umum untuk laporan perbandingan. Perbaikan mana lebih jelas?
+Laporan memuat ukuran 7 cm, 9 cm dan 8 cm untuk batang model A, B, C. Namun catatan tidak menunjukkan angka milik batang mana. Apa yang perlu diperbaiki?
 
-A. Daun A beraroma lebih kuat daripada daun B saat diperiksa dengan cara yang sama.
-B. Daun B pasti tidak berguna.
-C. Daun A harus berharga mahal.
-D. Daun ini paling disukai semua orang.
+- **A.** pasangkan tiap ukuran dengan kode batang yang benar
+- **B.** ganti semua ukuran menjadi satu angka yang sama
+- **C.** catat harga penggaris sebagai pembeda
+- **D.** urutkan nama pengamat tanpa menghubungkan dengan batang
 
-**Kunci: A.** Penyebutan objek pembanding dan cara pemeriksaan memperjelas maksud lebih kuat.
+**Kunci: A.** Kode benda membantu mengetahui objek yang mempunyai hasil tertentu. Tanpa pasangan itu, angka tidak dapat digunakan untuk membandingkan batang A/B/C secara tepat.
 
-## 49. Sedang
+## 46. Sedang — ID 24332
 
-Dalam daftar pengamatan, jumlah kuncup dicatat 5 lalu 3, sedangkan bunga terbuka 2 lalu 4. Apa perubahan yang tampak?
+Guru menyiapkan data pengamatan dua bahan penyerap air. Agar jenis bahan menjadi perbedaan utama, kondisi apa perlu sebanding?
 
-A. Semua bunga telah layu.
-B. Tanaman kehilangan empat bunga.
-C. Kuncup berkurang dua dan bunga terbuka bertambah dua.
-D. Jumlah seluruh kuncup dan bunga berubah dari tujuh menjadi sembilan.
+- **A.** ukuran bahan berbeda tetapi air awal sama
+- **B.** ukuran potongan dan volume air awal
+- **C.** air lebih banyak pada satu bahan dengan ukuran sama
+- **D.** hasil bahan tertentu saja dicatat
 
-**Kunci: C.** Masing-masing jumlah berubah dua; total kuncup dan bunga tetap tujuh pada kedua catatan.
+**Kunci: B.** Ukuran dan volume awal dapat memengaruhi hasil penyerapan. Kondisi yang sebanding membantu perbandingan jenis bahan, dengan pengamatan didampingi guru.
 
-## 50. Sedang
+## 47. Sedang — ID 24334
 
-Sari memperoleh hasil yang mengejutkan. Ia hendak mengulang percobaan. Apa yang perlu dipertahankan?
+Empat foto embun dibuat pada 06.00, foto kelima 10.00. Apa keterangan yang penting pada laporan?
 
-A. semua kesalahan lama tanpa dicatat
-B. angka hasil yang diinginkan
-C. cara kerja yang dicatat agar hasil dapat dibandingkan
-D. jawaban teman sebagai hasil
+- **A.** foto kelima harus dibuang tanpa menjelaskan
+- **B.** semua foto pasti memperlihatkan kondisi yang sama
+- **C.** waktu tidak perlu dicatat karena objeknya sama
+- **D.** foto kelima diambil pada waktu berbeda; perbandingannya perlu hati-hati
 
-**Kunci: C.** Pengulangan dengan cara yang jelas membantu menilai apakah hasil dapat diperoleh kembali.
+**Kunci: D.** Waktu yang berbeda dapat berkaitan dengan keadaan embun berbeda. Mencatat perbedaan membantu membatasi kesimpulan dari foto.
 
-## 51. Sedang
+## 48. Sedang — ID 24336
 
-Murid meneliti benda yang tenggelam atau mengapung. Catatan mana paling membantu?
+Catatan “Benda ini lebih halus” belum menyebut benda pembanding. Mana perbaikannya?
 
-A. nama benda dan posisi akhirnya di air
-B. warna buku tulis saja
-C. nama murid tercepat saja
-D. dugaan tanpa hasil pengujian
+- **A.** permukaan A terlihat lebih rata daripada B pada gambar dengan pembesaran sebanding
+- **B.** A paling bagus dan pasti disukai semua orang
+- **C.** B pasti lebih tua karena permukaannya berbeda
+- **D.** A lebih mahal karena memiliki permukaan halus
 
-**Kunci: A.** Objek dan hasil uji diperlukan agar pengelompokan tenggelam atau mengapung dapat diperiksa.
+**Kunci: A.** Keterangan pembanding dan kondisi pengamatan membantu menjelaskan maksud lebih rata. Harga, usia, atau kesukaan tidak langsung mengikuti tampilan permukaan.
 
-## 52. Sedang
+## 49. Sedang — ID 24338
 
-Wadah A diamati selama 5 menit, wadah B selama 15 menit. Keduanya kehilangan air berbeda. Mengapa kesimpulan perlu hati-hati?
+Pada foto rekaan pertama tercatat 5 kuncup dan 2 bunga terbuka. Foto berikutnya menunjukkan 3 kuncup dan 4 bunga terbuka. Apa perubahan jumlah yang terlihat?
 
-A. semua wadah pasti sama
-B. air tidak dapat diamati
-C. angka besar selalu lebih benar
-D. lama pengamatannya berbeda
 
-**Kunci: D.** Perubahan banyak air bergantung juga pada waktu, sehingga lama pengamatan perlu disamakan.
+![Ilustrasi soal](gambar/revisi-ipas3-amati-049-v1.png)
 
-## 53. Sedang
 
-Satu tanaman memiliki daun kuning. Bukti tambahan mana paling berguna untuk menelaah perubahannya?
 
-A. nama jalan terdekat
-B. harga meja tempat pot
-C. warna sepatu pemiliknya
-D. catatan kondisi daun sebelumnya dan perawatan tanaman
+- **A.** jumlah gabungan bertambah menjadi 9
+- **B.** kuncup dan bunga keduanya berkurang dua
+- **C.** kuncup berkurang 2, bunga terbuka bertambah 2, jumlah gabungan tetap 7
+- **D.** semua bunga telah layu
 
-**Kunci: D.** Keadaan sebelumnya dan perawatan berkaitan dengan perubahan tanaman; informasi lain tidak langsung membantu.
+**Kunci: C.** Kuncup 5→3 berkurang dua, bunga terbuka 2→4 bertambah dua. Total awal 5+2=7 dan akhir 3+4=7. Data tidak menunjukkan riwayat tiap bunga secara terpisah.
 
-## 54. Sedang
+## 50. Sedang — ID 24340
 
-Dua murid menyentuh kain aman yang sama dan memberi deskripsi berbeda. Cara memperjelas laporan ialah ...
+Hasil satu uji mainan berbeda dari dugaan. Guru hendak mengulang uji untuk memeriksa hasil. Apa yang perlu dipertahankan dan dicatat?
 
-A. menghapus kedua nama pengamat
-B. menyepakati ciri yang diperiksa lalu mencoba kembali
-C. mengganti hasil dengan kata bagus
-D. menyatakan murid yang lebih tua pasti benar
+- **A.** angka yang diharapkan walaupun data berbeda
+- **B.** kesalahan cara kerja tanpa dicatat
+- **C.** cara kerja dan kondisi yang sebanding agar hasil ulangan dapat dibandingkan
+- **D.** hasil kelompok lain sebagai pengganti ulangan
 
-**Kunci: B.** Kesepakatan ciri seperti beralur atau rata membuat perbandingan pengamatan lebih jelas.
+**Kunci: C.** Pengulangan dengan cara yang jelas dapat memperlihatkan apakah hasil sebelumnya muncul kembali. Perbedaan kondisi atau kesalahan perlu dicatat.
 
-## 55. Sedang
+## 51. Sedang — ID 24342
 
-Penggaris patah tidak memiliki tanda nol, tetapi angka 2 sampai 20 masih terbaca. Bagaimana mengukur pensil?
+Pada video model beberapa benda diletakkan di air. Untuk menyortir menurut posisi akhirnya, catatan apa paling berguna?
 
-A. membaca ujung akhir tanpa memperhatikan awal
-B. menganggap angka 2 sebagai panjang pensil
-C. meletakkan ujung pada angka 2 lalu mengurangi posisi ujung akhir dengan 2
-D. selalu mengurangi hasil dengan 20
+- **A.** kode tiap benda serta apakah pada akhirnya terapung atau tenggelam
+- **B.** warna buku catatan tanpa kode benda
+- **C.** nama orang yang paling cepat menonton video
+- **D.** dugaan awal tanpa hasil video
 
-**Kunci: C.** Selisih dua posisi tetap memberi panjang meskipun ujung nol penggaris hilang.
+**Kunci: A.** Pengelompokan memerlukan identitas objek dan ciri yang diperiksa. Posisi akhir dari video memberi dasar menempatkan tiap benda pada kelompok sesuai definisi.
 
-## 56. Sedang
+## 52. Sedang — ID 24344
 
-Dalam laporan terdapat prediksi dan hasil yang berbeda. Apa yang perlu dikomunikasikan?
+Wadah A diamati lima menit dan B lima belas menit. Volume air akhirnya berbeda. Mengapa data ini belum langsung menunjukkan perubahan yang lebih cepat?
 
-A. angka baru yang tidak pernah diamati
-B. hasil teman saja
-C. keduanya, lalu jelaskan perbedaannya berdasarkan pengamatan
-D. prediksi saja supaya tampak benar
+- **A.** volume terbesar selalu menunjukkan laju tercepat
+- **B.** jumlah wadah tidak dapat dibandingkan
+- **C.** kedua bahan pasti mempunyai hasil sama
+- **D.** lama pengamatannya berbeda; perlu memperhatikan waktu dan perubahan volume
 
-**Kunci: C.** Membandingkan prediksi dengan hasil merupakan bagian penyelidikan yang jujur dan berguna.
+**Kunci: D.** Besarnya perubahan terkait selang waktu. Untuk membandingkan perubahan, informasi ukuran awal/akhir dan durasi sebanding diperlukan.
 
-## 57. Sedang
+## 53. Sedang — ID 24346
 
-Murid meneliti jumlah kendaraan lewat depan sekolah. Cara mana mengurangi risiko menghitung kendaraan yang sama dua kali?
+Foto daun saat ini memperlihatkan satu bagian berwarna kuning. Guru ingin mengetahui apakah warna itu berubah dari pengamatan sebelumnya. Bukti mana paling langsung membantu?
 
-A. menghitung dari tempat yang terus berpindah
-B. menetapkan satu garis batas dan menghitung kendaraan saat melewatinya
-C. menghitung lagi setiap kendaraan yang masih terlihat
-D. memilih kendaraan yang warnanya terang saja
+- **A.** harga meja tempat foto dipasang
+- **B.** nama jalan dekat asal foto
+- **C.** warna sepatu orang yang memegang kartu
+- **D.** foto terdahulu dari daun yang sama, dengan waktu dan kondisi penerangan tercatat
 
-**Kunci: B.** Garis batas yang tetap memberi aturan kapan satu kendaraan dihitung satu kali.
+**Kunci: D.** Foto terdahulu dengan objek dan kondisi pembandingan yang jelas dapat menunjukkan perubahan warna. Dari satu foto saja belum diketahui kapan atau mengapa perubahan terjadi.
 
-## 58. Sedang
+## 54. Sedang — ID 24348
 
-Raka ingin tahu “Bahan mana paling cepat menyerap satu sendok air?” Besaran apa yang paling perlu diukur?
+Dua anak mengamati kain model yang sama. Satu menulis “kasar”, satu “beralur”. Bagaimana membuat laporan lebih jelas?
 
-A. harga semua bahan
-B. arah letak meja
-C. panjang nama bahan
-D. waktu penyerapan tiap bahan
+- **A.** pilih jawaban anak yang paling tua
+- **B.** sepakati ciri yang diperiksa, misalnya garis atau kerataan, lalu bandingkan kembali
+- **C.** ganti semua ciri dengan kata bagus
+- **D.** hapus catatan keduanya agar perbedaan tidak terlihat
 
-**Kunci: D.** Kata paling cepat menuntut perbandingan waktu, dengan jumlah air dan ukuran bahan yang disamakan.
+**Kunci: B.** Deskripsi yang memakai ciri terdefinisi membantu pengamat saling memahami. Catat perbedaan hasil dan periksa kembali dengan acuan yang sama.
 
-## 59. Sedang
+## 55. Sedang — ID 24350
 
-Satu hasil uji hilang karena buku terkena air. Tindakan mana menjaga kejujuran data?
+Penggaris model hanya memperlihatkan angka 2 sampai 20. Ujung pertama pensil sejajar dengan 2 cm, ujung kedua 13 cm. Berapa panjangnya?
 
-A. menandai data hilang dan mengulang uji jika memungkinkan
-B. menyalin angka dari baris lain
-C. menghapus catatan bahwa data hilang
-D. menebak lalu menyebutnya hasil
 
-**Kunci: A.** Data yang tidak terbaca tidak boleh dibuat seolah telah diketahui.
+![Ilustrasi soal](gambar/revisi-ipas3-amati-055-v1.png)
 
-## 60. Sedang
 
-Ada lima pot, tetapi laporan menyebut hasil empat pot saja. Apa yang perlu diperiksa?
 
-A. siapa yang paling cepat selesai
-B. alasan hasil pot kelima belum tercantum
-C. warna tinta yang paling bagus
-D. apakah empat angka dapat dibuat lebih besar
+- **A.** 13 cm
+- **B.** 15 cm
+- **C.** 11 cm
+- **D.** 18 cm
 
-**Kunci: B.** Kelengkapan data perlu ditelusuri sebelum kesimpulan tentang seluruh pot dibuat.
+**Kunci: C.** Panjang adalah selisih bacaan kedua ujung, 13−2=11 cm. Tanda nol tidak diperlukan jika skala awal dan akhir diketahui.
 
-## 61. Sulit
+## 56. Sedang — ID 24352
 
-Empat gelas berisi air sama banyak. P dan Q terbuka; R dan S tertutup. P serta R diletakkan di bawah kipas, Q serta S tidak. Setelah sejam, P kehilangan 12 mL, Q 5 mL, R 1 mL, S 1 mL. Pasangan mana paling tepat untuk menelaah pengaruh kipas pada gelas terbuka?
+Draf mencatat prediksi mainan membutuhkan 8 detik, tetapi hasil video 10 detik. Apa yang perlu disampaikan?
 
-A. P dan Q, sebab penutupnya sama dan keadaan kipas berbeda
-B. P dan R, sebab keduanya mendapat aliran kipas.
-C. Q dan R, sebab keduanya kehilangan air lebih sedikit dari P.
-D. R dan S, sebab keadaan kipas berbeda meski keduanya tertutup.
+- **A.** ubah prediksi menjadi 10 seolah sudah tepat sejak awal
+- **B.** laporkan prediksi saja untuk menghindari hasil berbeda
+- **C.** prediksi 8 detik, hasil 10 detik, lalu jelaskan perbedaan berdasarkan pemeriksaan
+- **D.** gunakan hasil teman yang paling sesuai dugaan
 
-**Kunci: A.** P dan Q sama-sama terbuka; perbedaan utama yang dibandingkan adalah penggunaan kipas. P–R justru membandingkan penutup.
+**Kunci: C.** Prediksi dan hasil merupakan tahap berbeda. Menyebut keduanya menunjukkan apakah dugaan didukung data dan membantu refleksi.
 
-## 62. Sulit
+## 57. Sedang — ID 24354
 
-A menguji kain besar dengan 20 mL air, B menguji tisu kecil dengan 5 mL air. B lebih cepat kering. Apa perbaikan paling penting sebelum membandingkan bahan?
+Dalam animasi mobil mainan, beberapa kendaraan melintasi garis pada papan. Untuk menghitung jumlah perlintasan, aturan mana mencegah kendaraan yang masih tampak dihitung berkali-kali?
 
-A. samakan ukuran potongan saja, lalu gunakan banyak air awal semula
-B. samakan ukuran bahan dan air awal, lalu catat waktu dengan cara yang sama
-C. samakan air awal saja, lalu pertahankan ukuran potongan yang berbeda
-D. ulangi dengan cara lama dan pilih bahan dengan waktu paling singkat
+- **A.** hitung setiap mobil lagi pada setiap gambar selama masih terlihat
+- **B.** catat satu kejadian setiap kali mobil melintasi garis yang ditetapkan
+- **C.** ubah posisi garis pada tiap gambar tanpa dicatat
+- **D.** hitung hanya mobil berwarna terang
 
-**Kunci: B.** Ukuran potongan dan jumlah air berbeda dapat menjelaskan hasil. Keduanya harus dikendalikan sebelum pengaruh jenis bahan ditelaah.
+**Kunci: B.** Garis tetap memberi definisi kejadian perlintasan. Mobil yang sama tetap terlihat tidak otomatis berarti menambah kejadian baru, kecuali benar-benar melintasi lagi.
 
-## 63. Sulit
+## 58. Sedang — ID 24356
 
-Tinggi kecambah dicatat hari 1: 2 cm; hari 2: 3 cm; hari 3: 5 cm; hari 4: 8 cm. Pernyataan mana paling kuat?
+Dua bahan diuji oleh guru dengan volume air sama. Pertanyaannya “Bahan mana mencapai kondisi penyerapan yang ditentukan lebih cepat?” Besaran apa yang diperlukan?
 
-A. Pertambahan tinggi pada tiga selang selalu 2 cm.
-B. Catatan tersebut memastikan tinggi hari 5 menjadi 12 cm.
-C. Pada hari 4, kecambah bertambah 8 cm sejak hari 3.
-D. Pertambahannya pada tiga selang pengamatan adalah 1, 2, dan 3 cm.
+- **A.** harga masing-masing bahan
+- **B.** panjang nama bahan
+- **C.** warna wadah setelah digunakan
+- **D.** waktu sampai kondisi penyerapan yang sama tercapai
 
-**Kunci: D.** Selisih yang benar-benar diukur ialah 1, 2, dan 3 cm. Hari berikutnya dan kecambah lain belum diamati.
+**Kunci: D.** Paling cepat berkaitan dengan lama waktu. Definisi kondisi akhir dan kondisi awal perlu setara agar waktu dapat dibandingkan.
 
-## 64. Sulit
+## 59. Sedang — ID 24358
 
-Murid mencatat 10 kupu-kupu di taman selama 20 menit dan 8 di halaman selama 10 menit. Ia menyimpulkan taman selalu lebih ramai. Apa masalah utama dan perbaikannya?
+Salah satu angka pada catatan hasil uji tidak terbaca akibat halaman rusak. Apa tindakan yang jujur?
 
-A. jumlah taman lebih besar, sehingga pengulangan tidak perlu
-B. lama pengamatan berbeda; amati kedua tempat selama waktu yang sama dan ulangi
-C. amati kedua tempat lagi tetapi gunakan durasi lama yang tetap berbeda
-D. bagi tiap jumlah dengan waktu lalu nyatakan tempat yang unggul pasti selalu lebih ramai
+- **A.** tandai data tidak terbaca dan ulangi pengamatan jika memungkinkan
+- **B.** salin ukuran dari baris lain sebagai hasil yang hilang
+- **C.** tebak angkanya lalu tulis sebagai hasil pasti
+- **D.** hapus keterangan bahwa angka tidak terbaca
 
-**Kunci: B.** Jumlah yang berbeda diperoleh dalam waktu berbeda. Penyamaan waktu dan pengulangan membantu perbandingan, tetapi tidak menjamin satu tempat selalu lebih ramai.
+**Kunci: A.** Data hilang harus dinyatakan belum tersedia. Pengamatan ulang dapat memberi data baru, tetapi tidak boleh dianggap angka lama yang pasti.
 
-## 65. Sulit
+## 60. Sedang — ID 24360
 
-Tiga pengukuran meja menghasilkan 81, 80, dan 81 cm. Pengamat keempat mendapat 8 cm. Semua memakai meja yang sama. Apa langkah paling masuk akal?
+Kelompok mengamati lima kartu benda, tetapi tabel hanya memuat data A, B, C, D. Sebelum menarik simpulan tentang kelima kartu, apa yang perlu diperiksa?
 
-A. hapus hasil 8 cm karena tiga angka lain lebih berdekatan
-B. periksa satuan serta posisi awal pengamat keempat, kemudian ukur ulang
-C. gunakan hasil 8 cm karena itu pengukuran paling baru
-D. jumlahkan keempat hasil lalu gunakan jumlahnya sebagai ukuran meja
+- **A.** apakah empat angka dapat dibuat lebih besar
+- **B.** mengapa data E belum tercantum dan apakah dapat diperoleh
+- **C.** warna judul agar E tidak perlu dicatat
+- **D.** nama pengamat paling cepat
 
-**Kunci: B.** Hasil 8 jauh dari tiga hasil lain. Pemeriksaan cara membaca dan pengukuran ulang diperlukan sebelum angka itu dipakai atau ditolak.
+**Kunci: B.** Tabel belum mencakup E. Simpulan tentang seluruh objek perlu menunggu data lengkap atau menyebutkan bahwa satu hasil belum tersedia.
 
-## 66. Sulit
+## 61. Sulit — ID 24362
 
-Dua siswa menghitung satu pot pada waktu yang sama. Siswa pertama menghitung semua kuncup dan bunga terbuka: 14. Siswa kedua hanya bunga terbuka: 9. Catatan gabungan mana paling tepat?
+Empat gelas dalam catatan pengamatan berawal dari volume air yang sama. P dan Q terbuka, R dan S tertutup. P dan R berada dekat kipas, Q dan S jauh dari kipas. Air berkurang berturut-turut 12, 5, 1 dan 1 mL. Pasangan mana paling tepat untuk membahas perbedaan hasil pada gelas terbuka ketika posisi terhadap kipas berbeda?
 
-A. 14 bunga terbuka dan 5 kuncup; catat keduanya terpisah
-B. 9 bunga terbuka dan 5 kuncup; catat keduanya sebagai kategori terpisah.
-C. 9 kuncup dan 5 bunga terbuka; kedua catatan lalu sama
-D. 23 bunga seluruhnya; tambahkan kedua penghitungan pengamat
+- **A.** P dan Q
+- **B.** P dan S
+- **C.** R dan Q
+- **D.** Q dan S
 
-**Kunci: B.** Empat belas mencakup sembilan bunga terbuka; sisanya 14 − 9 = 5 kuncup. Kedua kategori tidak boleh dijumlahkan dengan total awal lagi.
+**Kunci: A.** P dan Q sama-sama terbuka dan berbeda posisi terhadap kipas. Hasil yang dicatat berbeda 7 mL; pasangan lain mengubah tutup atau tidak membandingkan dua gelas terbuka.
 
-## 67. Sulit
+## 62. Sulit — ID 24364
 
-Panjang daun A 7 cm dan B 70 mm. C panjangnya 8 cm. Seorang murid mengurutkan B, C, A berdasarkan besar angka. Urutan yang benar ialah ...
+Sari membaca hasil uji dua lembar kertas. Lembar P lebih besar daripada Q dan mendapat lebih banyak air. P tampak lebih basah. Mengapa belum cukup bukti bahwa jenis kertas P adalah penyebabnya?
 
-A. A dan C sama panjang, sedangkan B lebih panjang
-B. C dan B sama panjang, sedangkan A lebih pendek
-C. A dan B sama panjang, lalu C paling panjang
-D. B paling panjang, kemudian C, lalu A
+- **A.** kertas P pasti memiliki massa lebih kecil
+- **B.** ukuran lembar dan banyak air juga berbeda
+- **C.** pengamatan dengan mata selalu keliru
+- **D.** banyak air tidak mungkin berpengaruh
 
-**Kunci: C.** 70 mm sama dengan 7 cm; jadi A dan B sama, sedangkan C 8 cm lebih panjang. Angka harus dibandingkan sesudah satuannya disamakan.
+**Kunci: B.** Ukuran dan jumlah air merupakan kondisi yang berbeda selain jenis kertas. Hasil tersebut belum memisahkan pengaruh masing-masing kondisi.
 
-## 68. Sulit
+## 63. Sulit — ID 24366
 
-Empat botol diberi kode. Catatan awal semuanya 100 mL; akhir A 80, B 95, C 85, D 90 mL. Hanya catatan B ditulis “bertambah 5 mL”. Apa koreksi yang sesuai bukti?
+Empat foto menunjukkan tinggi susunan balok pada empat tahap: 2 cm, 3 cm, 5 cm, dan 8 cm. Selisih tinggi terbesar terjadi pada ...
 
-A. B bertambah 5 mL; botol lain kehilangan air
-B. B berkurang 5 mL; semua botol pada catatan itu kehilangan air
-C. B berkurang 95 mL; angka akhir adalah banyak air yang hilang
-D. B tidak berubah; hanya botol yang kehilangan lebih dari 10 mL dicatat
+- **A.** tahap 1 ke tahap 2
+- **B.** tahap 2 ke tahap 3
+- **C.** ketiga perpindahan sama
+- **D.** tahap 3 ke tahap 4
 
-**Kunci: B.** 100 menjadi 95 berarti berkurang 5, bukan bertambah. Semua nilai akhir lebih kecil daripada nilai awal.
+**Kunci: D.** Selisih masing-masing adalah 1 cm, 2 cm, dan 3 cm. Nilai 3 cm terbesar; tidak otomatis menunjukkan perubahan tahap berikutnya.
 
-## 69. Sulit
+## 64. Sulit — ID 24368
 
-Kelas menduga biji lebih cepat bertunas di tempat hangat. Wadah hangat memakai biji kacang hijau, wadah sejuk biji jagung. Keduanya disiram sama. Mengapa uji ini belum memisahkan pengaruh tempat?
+Dalam dua rekaman, 10 mobil mainan melintasi garis dalam 20 menit pertama video A, sedangkan 8 melintas dalam 10 menit pertama video B. Apa perbaikan yang membuat perbandingan hitungan paling langsung?
 
-A. jenis biji juga berbeda, sehingga perlu biji sejenis pada kedua tempat
-B. penyiraman perlu dibedakan agar pertumbuhan kedua jenis biji sama
-C. cukup tambah jumlah biji jagung tanpa menyamakan jenisnya
-D. gunakan jenis biji sama tetapi ubah juga banyak air di kedua tempat
+- **A.** bandingkan 10 dengan 8 tanpa mencatat durasi
+- **B.** hitung perlintasan pada rentang waktu yang sama dengan aturan pencatatan yang sama
+- **C.** tambahkan 10 pada hitungan B karena durasinya pendek
+- **D.** hitung semua mobil yang terlihat termasuk yang tidak melintas
 
-**Kunci: A.** Perbedaan jenis biji dapat memengaruhi waktu bertunas. Gunakan jenis yang sama agar pengaruh tempat lebih dapat dibandingkan.
+**Kunci: B.** Hitungan berasal dari rentang berbeda. Menyamakan durasi serta definisi kejadian membantu membandingkan jumlah perlintasan tanpa menebak pola kedatangan.
 
-## 70. Sulit
+## 65. Sulit — ID 24370
 
-Guru ingin mengetahui apakah tutup memengaruhi kehilangan air. Pilihan wadah: A terbuka 100 mL di meja; B tertutup 100 mL di meja; C tertutup 50 mL di jendela. Pasangan uji terbaik dan alasannya ialah ...
+Empat catatan panjang benda yang sama berturut-turut 81, 80, 81 dan 8 cm. Apa langkah paling tepat sebelum menyimpulkan panjang benda?
 
-A. A–C, sebab tutupnya berbeda meski air awal dan tempat juga berbeda
-B. A–B, sebab tempat dan air awal sama, sedangkan tutup berbeda
-C. A–B, tetapi tambahkan air hanya pada A sebelum memulai pengamatan
-D. B–C, sebab tutup sama sehingga perbedaan kehilangan air menunjukkan pengaruh tutup
+- **A.** hapus 8 tanpa pemeriksaan karena berbeda sendiri
+- **B.** periksa satuan dan titik awal pengukuran, lalu ukur ulang
+- **C.** nyatakan panjangnya pasti 8 cm
+- **D.** ubah tiga nilai besar menjadi 8 cm
 
-**Kunci: B.** A dan B mengendalikan tempat serta volume awal, sehingga keberadaan tutup menjadi hal yang dibandingkan.
+**Kunci: B.** Nilai 8 cm jauh berbeda. Kemungkinan salah satuan, titik awal atau pencatatan perlu diperiksa. Pengukuran ulang memberi dasar untuk menilai hasil itu.
 
-## 71. Sulit
+## 66. Sulit — ID 24372
 
-Pada tiga ulangan, mobil melaju di alas halus 60, 62, 61 cm dan di alas kasar 31, 30, 32 cm. Mobil serta cara melepas sama. Kesimpulan mana paling tepat?
+Pada gambar pengamatan terdapat 14 bunga. Sembilan telah membuka kelopak, sisanya masih berupa kuncup. Berapa kuncup yang harus tercatat jika setiap bunga dihitung satu kali?
 
-A. Jarak alas halus dua kali alas kasar pada setiap ulangan.
-B. Dalam uji ini, jarak pada alas halus selalu lebih jauh daripada pada alas kasar.
-C. Alas halus selalu memberi jarak tepat 61 cm dan alas kasar tepat 31 cm.
-D. Kedua alas sama karena hasil tiap ulangan tidak persis sama.
+- **A.** 4
+- **B.** 5
+- **C.** 9
+- **D.** 23
 
-**Kunci: B.** Setiap hasil pada alas halus melebihi setiap hasil pada alas kasar; angka yang sedikit berubah juga menunjukkan pentingnya beberapa ulangan.
+**Kunci: B.** Jumlah kuncup adalah 14 dikurangi 9, yaitu 5. Dua kelompok mencakup seluruh bunga tanpa penghitungan ganda.
 
-## 72. Sulit
+## 67. Sulit — ID 24374
 
-Murid akan meneliti bayangan tiang pagi dan siang. Ia memakai tiang yang sama, tetapi memindahkan tiang ke tempat miring pada siang hari. Apa yang perlu diperbaiki?
+Panjang pita P dicatat 70 mm, sedangkan pita Q dicatat 8 cm. Pernyataan mana yang benar?
 
-A. pertahankan tempat, tetapi gunakan tiang lebih tinggi pada siang hari
-B. pindahkan juga tiang pagi ke tempat lain supaya tiap pengukuran berbeda
-C. pertahankan tempat serta posisi tiang, lalu ukur bayangan pada dua waktu
-D. gunakan dua tiang berbeda tempat dan cukup catat panjang bayangan akhirnya
+- **A.** P lebih panjang 62 cm
+- **B.** kedua pita sama panjang
+- **C.** Q lebih panjang 1 cm
+- **D.** Q lebih panjang 7 cm
 
-**Kunci: C.** Tempat miring dan posisi yang berubah dapat memengaruhi ukuran bayangan. Waktu sebaiknya menjadi perbedaan yang ditelaah.
+**Kunci: C.** 70 mm sama dengan 7 cm. Selisih 8 cm dan 7 cm adalah 1 cm.
 
-## 73. Sulit
+## 68. Sulit — ID 24376
 
-Jumlah daun yang menempel pada tanaman dicatat Senin 6, Rabu 8, Jumat 9. Antara Rabu dan Jumat, satu daun lama gugur dan tidak ada daun yang dipetik. Berapa daun baru muncul pada selang Rabu–Jumat?
+Empat wadah mula-mula berisi 100 mL air. Hasil catatan akhir: A 80 mL, B 95 mL, C 85 mL, D 90 mL. Wadah mana kehilangan paling sedikit air, dan berapa banyak?
 
-A. 2 daun baru, karena pertambahan satu daun menutupi satu daun yang gugur.
-B. 4 daun baru, karena jumlah Senin dan Rabu berbeda dua
-C. 1 daun baru, karena jumlah akhirnya bertambah satu dari Rabu
-D. 3 daun baru, karena jumlah Jumat lebih banyak tiga daripada Senin
+- **A.** A, 20 mL
+- **B.** B, 5 mL
+- **C.** D, 90 mL
+- **D.** C, 85 mL
 
-**Kunci: A.** Dari 8 daun, satu gugur sehingga tersisa 7 daun lama. Agar jumlah Jumat 9, perlu 9 − 7 = 2 daun baru.
+**Kunci: B.** Perubahan dihitung dari volume awal dikurangi volume akhir: A 20, B 5, C 15, D 10 mL. B kehilangan paling sedikit.
 
-## 74. Sulit
+## 69. Sulit — ID 24378
 
-Kecambah A setinggi 1 cm pada hari 2 dan 4 cm pada hari 5. B setinggi 1 cm pada hari 4 dan 3 cm pada hari 5. Perbandingan mana sesuai selang pengukuran masing-masing?
+Dalam dua video model lintasan mainan, lintasan A lebih miring daripada B, tetapi bola A juga berbeda dari bola B. Bola A tiba lebih dahulu. Kesimpulan yang paling hati-hati adalah ...
 
-A. pertambahan total A lebih besar, tetapi pertambahan per hari pada selang itu lebih besar pada B
-B. pertambahan total dan pertambahan per hari B keduanya lebih besar
-C. pertambahan total dan pertambahan per hari A keduanya lebih besar
-D. pertambahan total A dan B sama karena keduanya sudah bertunas
+- **A.** belum diketahui apakah kemiringan saja menjelaskan perbedaan waktu
+- **B.** kemiringan pasti satu-satunya penyebab
+- **C.** jenis bola pasti tidak berpengaruh
+- **D.** bola B pasti tidak pernah bergerak
 
-**Kunci: A.** A bertambah 3 cm selama 3 hari, atau 1 cm per hari pada selang itu. B bertambah 2 cm selama 1 hari, sehingga total A lebih besar tetapi pertambahan per hari B lebih besar.
+**Kunci: A.** Dua kondisi berbeda sekaligus. Dari data tersebut kita belum dapat memisahkan pengaruh kemiringan dan perbedaan bola.
 
-## 75. Sulit
+## 70. Sulit — ID 24380
 
-Tisu pada wadah A dan B sama besar serta menerima air sama banyak. A ditempatkan dekat jendela terbuka, B dalam lemari. A mengering dulu. Apa pertanyaan lanjutan terbaik untuk memisahkan pengaruh aliran udara dari cahaya?
+Catatan tiga wadah: A terbuka dan berisi 100 mL, B tertutup dan berisi 100 mL, C tertutup dan berisi 50 mL. Ketiganya diamati pada tempat dan rentang waktu yang sama. Pasangan yang tepat untuk membandingkan kondisi tutup dengan volume awal setara adalah ...
 
-A. Bagaimana hasilnya jika wadah dekat jendela mendapat lebih banyak air daripada wadah lemari?
-B. Bagaimana hasilnya jika dua wadah mendapat cahaya sama, tetapi hanya satu terkena aliran udara?
-C. Bagaimana hasilnya jika dua wadah hanya ditukar tempat tanpa mengubah perbedaan cahaya dan udara?
-D. Bagaimana hasilnya jika aliran udara sama tetapi hanya satu wadah mendapat cahaya?
+- **A.** A dan C
+- **B.** A dan B
+- **C.** B dan C
+- **D.** A, B, dan C pasti setara
 
-**Kunci: B.** Jendela dan lemari berbeda pada cahaya serta aliran udara. Uji lanjutan perlu menyamakan cahaya untuk menelaah aliran udara.
+**Kunci: B.** A dan B berbeda pada kondisi tutup tetapi sama volume awalnya. A dan C juga berbeda volume awal; B dan C sama-sama tertutup.
 
-## 76. Sulit
+## 71. Sulit — ID 24382
 
-Dua kelompok melaporkan panjang cacing mainan 15 cm dan 18 cm. Kelompok pertama mengukur lurus, kelompok kedua mengikuti lekuk tali yang mewakili panjang tubuh. Apa yang harus disepakati dahulu?
+Jarak gerak mainan pada permukaan halus tercatat 60, 62 dan 61 cm. Pada permukaan kasar tercatat 31, 30 dan 32 cm. Klaim yang didukung seluruh enam angka adalah ...
 
-A. apakah yang dicari panjang mengikuti tubuh atau jarak lurus antarujungnya
-B. apakah dua hasil cukup dirata-ratakan tanpa menyepakati arti panjang
-C. apakah cukup menyamakan satuan meski yang diukur mengikuti bagian tubuh berbeda
-D. apakah pengukuran mengikuti lekuk selalu benar untuk semua pertanyaan panjang
+- **A.** setiap hasil halus tepat dua kali hasil kasar
+- **B.** ketiga jarak pada permukaan halus lebih besar daripada ketiga jarak pada permukaan kasar
+- **C.** jarak terpendek terjadi pada permukaan halus
+- **D.** hasil semua pengulangan sama persis
 
-**Kunci: A.** Dua cara itu mengukur hal berbeda. Definisi panjang yang dimaksud perlu ditetapkan sebelum hasil dibandingkan.
+**Kunci: B.** Nilai halus terkecil ialah 60, nilai kasar terbesar 32. Jadi semua hasil halus lebih besar, tetapi tidak semuanya tepat dua kali.
 
-## 77. Sulit
+## 72. Sulit — ID 24384
 
-Pada pukul 07.00 tercatat 12 siswa di halaman. Pukul 07.10 tercatat 18 siswa; tepat 6 di antaranya sudah dihitung pukul 07.00, sedangkan sisanya siswa lain. Berapa siswa berbeda yang teramati?
+Tiga gambar model menunjukkan bayangan sebuah balok pada waktu yang berbeda. Pada gambar ketiga ternyata balok telah dipindah dan diputar. Apa masalah jika ketiganya digunakan untuk menilai perubahan bayangan akibat waktu saja?
 
-A. 6 siswa berbeda, karena hanya mereka terlihat pada kedua waktu
-B. 18 siswa berbeda, karena hanya hitungan terakhir dipakai
-C. 24 siswa berbeda, karena enam siswa yang terhitung dua kali dikurangi sekali
-D. 30 siswa berbeda, karena 12 ditambah 18
+- **A.** bayangan pada gambar tidak dapat memiliki panjang
+- **B.** waktu tidak dapat dituliskan
+- **C.** posisi dan arah balok juga telah berubah
+- **D.** balok seharusnya selalu berwarna merah
 
-**Kunci: C.** Jumlah dua catatan 12 + 18 = 30, tetapi enam siswa masuk keduanya. Banyak siswa berbeda adalah 30 − 6 = 24.
+**Kunci: C.** Perubahan posisi dan arah menjadi kondisi tambahan. Untuk mengaitkan perubahan dengan waktu saja, kondisi objek perlu tetap sama atau perubahannya diperhitungkan.
 
-## 78. Sulit
+## 73. Sulit — ID 24386
 
-Untuk meneliti pemanjangan bayangan, siswa mencatat 10, 14, lalu 18 cm pada tiga waktu berjarak sama. Ia menulis “besok pasti 22 cm”. Mengapa kalimat itu perlu diubah?
+Foto pohon rekaan mencatat enam daun pada Senin, delapan pada Rabu dan sembilan pada Jumat. Satu daun lepas antara Rabu dan Jumat; tidak ada daun lain yang lepas. Berapa daun baru terlihat pada selang Rabu hingga Jumat?
 
-A. pola yang diamati mendukung perkiraan, tetapi hasil besok perlu diukur dan waktunya dicatat
-B. ukur pada waktu lain tanpa mencatat waktunya karena tiang tetap sama
-C. gunakan 18 cm sebagai hasil besok karena itu catatan paling baru
-D. perpanjang pola angka saja lalu laporkan 22 cm sebagai hasil besok
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 9
 
-**Kunci: A.** Data lampau dapat membantu prediksi, tetapi bukan kepastian untuk hari lain dengan kondisi yang belum diperiksa.
+**Kunci: A.** Setelah satu daun lepas dari delapan, tersisa tujuh. Untuk mencapai sembilan perlu dua daun baru.
 
-## 79. Sulit
+## 74. Sulit — ID 24388
 
-Dua wadah masing-masing berisi sepuluh biji sejenis. A diberi air, B tidak; tempat dan wadah sama. Delapan biji A dan dua biji B bertunas. Ringkasan mana memuat perbandingan dan batas kesimpulan yang tepat?
+Tinggi susunan balok A berubah dari 1 cm pada hari ke-2 menjadi 4 cm pada hari ke-5. Susunan B berubah dari 1 cm pada hari ke-4 menjadi 3 cm pada hari ke-5. Manakah perubahan tinggi rata-rata per hari yang lebih besar selama selang masing-masing?
 
-A. A dan B berbeda 6 kecambah, sehingga semua biji kering pasti tidak hidup.
-B. A memiliki 8 kecambah lebih banyak dan seluruh biji lembap bertunas.
-C. A memiliki 6 kecambah lebih banyak; hasil ini tidak menunjukkan semua biji lembap akan bertunas.
-D. A memiliki 6 kecambah lebih banyak, sehingga jenis biji tidak memengaruhi hasil uji mana pun.
+- **A.** B, 2 cm per hari
+- **B.** A, 3 cm per hari
+- **C.** A dan B, 1 cm per hari
+- **D.** B, 1 cm per hari
 
-**Kunci: C.** Selisih 8 − 2 = 6 kecambah. Karena dua dari sepuluh biji A belum bertunas, hasil tidak boleh diubah menjadi klaim semua biji lembap selalu bertunas.
+**Kunci: A.** A bertambah 3 cm selama 3 hari atau 1 cm per hari rata-rata. B bertambah 2 cm selama satu hari; data tidak menyatakan perubahan yang sama setiap hari.
 
-## 80. Sulit
+## 75. Sulit — ID 24390
 
-Ujung tali berada pada angka 3 cm dan 15 cm di penggaris. Pengukuran waktu kegiatan dimulai pukul 09.00.30 dan selesai pukul 09.01.10. Pasangan panjang dan lama mana yang benar?
+Pada empat kartu hasil model, P bertanda terang dan aliran udara, Q terang tanpa aliran udara, R redup dan aliran udara, S redup tanpa aliran udara. Jika hendak membandingkan pengaruh aliran udara pada kondisi redup, pasangan yang sesuai adalah ...
 
-A. panjang 12 cm dan waktu 80 detik
-B. panjang 18 cm dan waktu 40 detik
-C. panjang 15 cm dan waktu 40 detik
-D. panjang 12 cm dan waktu 40 detik
+- **A.** P dan S
+- **B.** R dan S
+- **C.** P dan R
+- **D.** Q dan S
 
-**Kunci: D.** Panjang tali 15 − 3 = 12 cm. Dari detik 30 ke menit berikut ada 30 detik, lalu 10 detik lagi; seluruhnya 40 detik.
+**Kunci: B.** R dan S sama-sama redup; perbedaannya adalah aliran udara. Pasangan P dan S mengubah dua kondisi.
 
-## 81. Sulit
+## 76. Sulit — ID 24392
 
-Agar mengetahui pola kunjungan burung, kelas mengamati taman pada Senin pagi saja lalu menyatakan “burung hanya datang pagi”. Bukti apa yang masih dibutuhkan?
+Dua murid mengukur tali melengkung. Deni mengukur sepanjang tali, Ayu mengukur jarak lurus dari satu ujung ke ujung lain. Mengapa hasil dapat berbeda meskipun mereka membaca penggaris dengan benar?
 
-A. bandingkan pagi sepuluh menit dengan sore tiga puluh menit lalu pakai jumlah langsung
-B. amati pagi dan sore sama lama, tetapi pilih taman berbeda untuk masing-masing waktu
-C. pengamatan pada waktu lain dengan lama dan cara menghitung yang sebanding
-D. amati hanya pada pagi di hari lain tanpa pernah mengamati waktu berbeda
+- **A.** mereka mengukur dua besaran yang didefinisikan berbeda
+- **B.** jarak lurus selalu lebih panjang daripada lintasan melengkung
+- **C.** penggaris hanya bekerja pada benda berwarna
+- **D.** ukuran tali pasti berubah saat dicatat
 
-**Kunci: C.** Klaim hanya pagi menyangkut waktu yang belum diamati. Pengamatan pembanding diperlukan sebelum membatasi waktu kunjungan.
+**Kunci: A.** Panjang sepanjang lengkungan tidak sama dengan jarak lurus antarkedua ujung. Definisi ukuran perlu disepakati sebelum membandingkan.
 
-## 82. Sulit
+## 77. Sulit — ID 24394
 
-Satu pengamat mencatat kertas A menyerap air dalam 8 detik, B 12 detik. Pengamat lain baru memulai jam setelah air dituangkan beberapa saat. Apa perbaikan yang menyelesaikan masalah pencatatan?
+Sebuah kartu gambar menampilkan 12 keping bergaris, kartu lain menampilkan 18 keping berwarna biru. Enam keping yang sama terdapat pada kedua daftar karena biru sekaligus bergaris. Berapa keping berbeda yang tercatat dalam gabungan kedua daftar?
 
-A. samakan waktu mulai tetapi beri air lebih banyak pada bahan yang lebih cepat
-B. gunakan jumlah air sama tetapi mulai jam kapan pun tiap pengamat siap
-C. mulai jam setelah air selesai dituangkan meski lama menuang berbeda-beda
-D. sepakati waktu mulai saat air menyentuh bahan dan ulangi dengan jumlah air sama
+- **A.** 30
+- **B.** 18
+- **C.** 24
+- **D.** 36
 
-**Kunci: D.** Awal penghitungan waktu harus sama, dan jumlah air perlu dikendalikan agar waktu penyerapan dapat dibandingkan.
+**Kunci: C.** Gabungan daftar dihitung 12 + 18 − 6 = 24 karena enam keping telah dihitung dua kali.
 
-## 83. Sulit
+## 78. Sulit — ID 24396
 
-Delapan batu terdiri atas 3 merah-kasar, 2 merah-halus, 1 biru-kasar, dan 2 biru-halus. Batu dikelompokkan menurut warna, lalu menurut tekstur. Catatan mana sesuai dengan kedua cara pengelompokan?
+Tiga pengukuran tinggi penanda pada gambar berturut-turut 10, 14, dan 18 cm. Seseorang menduga angka berikutnya 22 cm. Pernyataan yang tepat sebelum gambar keempat terlihat adalah ...
 
-A. Ada 5 batu merah dan 5 batu kasar, tanpa batu yang masuk keduanya.
-B. Ada 4 batu merah, 5 batu kasar, dan 3 batu merah-kasar.
-C. Ada 5 batu merah, 4 batu kasar, dan 3 batu yang merah sekaligus kasar.
-D. Ada 9 batu berbeda ketika kelompok merah dan kasar digabungkan.
+- **A.** 22 cm merupakan prediksi jika pola bertambah 4 cm berlanjut
+- **B.** 22 cm sudah terbukti sebagai hasil pengukuran
+- **C.** gambar keempat pasti setinggi 18 cm
+- **D.** tidak ada pola pada tiga angka
 
-**Kunci: C.** Batu merah berjumlah 3 + 2 = 5; batu kasar 3 + 1 = 4. Tiga batu masuk kedua kelompok sehingga tidak boleh dihitung sebagai benda berbeda dua kali.
+**Kunci: A.** Dua selisih sama-sama 4 cm. Melanjutkan pola menghasilkan 22 cm sebagai dugaan, bukan hasil yang sudah diamati.
 
-## 84. Sulit
+## 79. Sulit — ID 24398
 
-Tiga tanaman sejenis mula-mula sama tinggi, 5 cm. Setelah seminggu, P 8 cm, Q 9 cm, R 7 cm. Penyiraman dan cahaya berbeda tetapi tidak dicatat. Apa yang dapat dan belum dapat disimpulkan?
+Dua kelompok model berisi masing-masing 10 keping. Pada kelompok P, delapan keping cocok dengan kartu contoh; pada Q, dua keping cocok. Apa pernyataan yang persis didukung data?
 
-A. R paling pendek setelah seminggu, jadi tingginya tidak bertambah
-B. Q bertambah paling tinggi, jadi ia pasti menerima air paling banyak
-C. P bertambah lebih tinggi daripada R, jadi cahaya P pasti lebih kuat
-D. Q bertambah paling tinggi, tetapi penyebab perbedaan belum dapat dipisahkan
+- **A.** semua keping P cocok
+- **B.** kelompok Q tidak mempunyai keping yang cocok
+- **C.** jumlah yang cocok di P lebih banyak 6 keping daripada di Q
+- **D.** semua kelompok lain pasti sama dengan P
 
-**Kunci: D.** Pertambahan P 3, Q 4, R 2 cm. Karena perlakuan air dan cahaya tidak dicatat, penyebab perbedaan tidak dapat dipilih dari angka tinggi saja.
+**Kunci: C.** Selisih jumlah kecocokan adalah 8 − 2 = 6. Kesimpulan hanya berlaku pada kedua kelompok model yang dicatat.
 
-## 85. Sulit
+## 80. Sulit — ID 24400
 
-Siswa menilai tiga kain memakai air 10 mL tiap kain. Ukurannya sama; waktu menyerap A 4, B 7, C 5 detik. Guru meminta pilihan tercepat dan satu cara memperkuat bukti. Jawabannya ...
 
-A. B, lalu ulangi semua bahan dengan air lebih banyak hanya pada B
-B. C, lalu ulangi hanya C karena hasil yang lambat dianggap paling mudah diperiksa
-C. A, lalu ulangi uji dengan kondisi yang sama
-D. A, lalu ulangi hanya hasil tercepat A tanpa memeriksa B dan C
 
-**Kunci: C.** Empat detik adalah waktu paling pendek. Pengulangan terkontrol memperkuat perbandingan tanpa menyembunyikan data lain.
+![Ilustrasi soal](gambar/revisi-ipas3-amati-080-v1.png)
 
-## 86. Sulit
+ Ujung penanda berada di angka 3 dan 15 cm. Rekaman dimulai pukul 09.00.30 dan berakhir 09.01.10. Pasangan hasil panjang dan lama rekaman yang benar adalah ...
 
-Dalam satu kunjungan, lima serangga ditemukan di bawah batu dan dua di rumput. Batu itu baru dipindah, sehingga pengamatan berikutnya mengubah tempat persembunyian. Apa catatan paling penting untuk ulangan?
+- **A.** 15 cm dan 40 detik
+- **B.** 12 cm dan 80 detik
+- **C.** 18 cm dan 30 detik
+- **D.** 12 cm dan 40 detik
 
-A. biarkan batu tetap berpindah agar kondisi sebelum dan sesudah dianggap sama
-B. hitung hanya serangga di rumput agar gangguan di bawah batu tidak perlu dilaporkan
-C. kembalikan batu dengan hati-hati dan catat gangguan habitat saat menafsirkan hasil
-D. amati tempat berbeda setiap ulangan tanpa mencatat lokasi baru
+**Kunci: D.** Panjang adalah 15 − 3 = 12 cm. Dari detik 30 ke menit berikutnya 30 detik, lalu 10 detik lagi: total 40 detik.
 
-**Kunci: C.** Pengamatan sendiri dapat mengubah lingkungan. Mengurangi gangguan serta mencatatnya membantu menjelaskan perubahan jumlah yang ditemukan.
+## 81. Sulit — ID 24402
 
-## 87. Sulit
+Pada dua bingkai animasi terlihat tiga mainan hewan pada bingkai awal dan empat pada bingkai akhir. Dua mainan mempunyai identitas yang sama di kedua bingkai. Berapa mainan berbeda yang dapat dipastikan pernah tampak?
 
-Neraca menunjukkan 5 g saat kosong. Ketika dipakai tanpa diatur ulang, pembacaan A 65 g, B 50 g, C 75 g. Benda mana yang massa sebenarnya lebih dari 50 g tetapi kurang dari 65 g?
+- **A.** 7
+- **B.** 3
+- **C.** 5
+- **D.** 2
 
-A. A, karena pembacaan 65 g dikurangi 5 g menjadi 55 g
-B. A, karena massa sebenarnya 65 − 5 = 60 g.
-C. C, karena setelah dikurangi 5 g massanya menjadi 60 g
-D. B, karena pembacaan 50 g langsung dipakai tanpa koreksi nol
+**Kunci: C.** Gabungan identitas terdiri dari 3 + 4 − 2 = 5. Dua yang muncul di kedua bingkai tidak dihitung dua kali.
 
-**Kunci: B.** Pembacaan dikurangi posisi kosong 5 g: A 60 g, B 45 g, C 70 g. Hanya 60 g lebih dari 50 dan kurang dari 65.
+## 82. Sulit — ID 24404
 
-## 88. Sulit
+Dari video guru, kelompok A mulai menghitung ketika air menyentuh kertas; kelompok B mulai menghitung tiga detik sebelum air menyentuh kertas. Kedua kelompok menilai keadaan akhir yang sama. Apa koreksi agar hasil durasi dapat dibandingkan?
 
-Pengamatan buah dilakukan pada hari 1, 3, dan 5. Banyak bercak berturut-turut 0, 2, dan 6. Kalimat mana membedakan hasil dan dugaan?
+- **A.** kurangi tiga detik dari A karena mulai lebih lambat
+- **B.** tambahkan tiga detik pada B
+- **C.** anggap kedua durasi sudah mempunyai titik mulai sama
+- **D.** gunakan titik mulai saat air menyentuh kertas untuk keduanya
 
-A. Hari 7 ada enam bercak karena angka terakhir pasti tetap.
-B. Hari 5 ada enam bercak; pertambahan pada semua selang selalu dua bercak.
-C. Hari 3 ada dua bercak; hari 7 ada sepuluh bercak sebagai hasil pengamatan.
-D. Hari 5 ada enam bercak; bertambahnya bercak pada hari 7 masih merupakan prediksi.
+**Kunci: D.** B memasukkan waktu tunggu tambahan tiga detik. Titik awal bersama menghasilkan durasi yang sebanding; bila memakai catatan lama, kurangi tiga detik dari B, bukan A.
 
-**Kunci: D.** Enam bercak pada hari 5 telah dicatat, sedangkan hari 7 belum diamati. Pertambahan antarselang juga tidak tetap.
+## 83. Sulit — ID 24406
 
-## 89. Sulit
 
-Dua kelompok menggunakan sendok berbeda untuk memberi air. Masing-masing menulis “dua sendok”, tetapi wadah awal berbeda banyak air. Bagaimana membuat ukuran yang dapat dibandingkan?
 
-A. samakan banyak sendok, walaupun kapasitas sendok tetap berbeda
-B. samakan air awal, lalu tambahkan air memakai sendok berbeda tanpa mengukur isinya
-C. gunakan alat berskala mL dan samakan air awal sebelum memberi perlakuan
-D. gunakan alat berskala mL tetapi biarkan air awal berbeda tanpa dicatat
+![Ilustrasi soal](gambar/revisi-ipas3-amati-083-v1.png)
 
-**Kunci: C.** Sendok berbeda dapat mempunyai kapasitas berbeda. Satuan mL dan keadaan awal yang sama memperjelas besaran yang dibandingkan.
+ Tabel mencatat benda model menurut warna dan tekstur. Pilih pernyataan yang benar.
 
-## 90. Sulit
+- **A.** semua benda kasar berwarna merah
+- **B.** jumlah benda biru dua
+- **C.** ada lima benda merah dan tiga di antaranya bertekstur kasar
+- **D.** jumlah benda halus lima
 
-Tiga uji memakai senter yang sama dan arah sinar sama: P kertas putih pada jarak 10 cm, Q kertas hitam pada 10 cm, R kertas putih pada 20 cm. Pasangan mana menelaah warna dan pasangan mana menelaah jarak?
+**Kunci: C.** Merah kasar 3, merah halus 2, biru kasar 1, biru halus 2. Merah total 5; tiga merah kasar. Halus total 4, biru total 3.
 
-A. P–Q menelaah warna, P–R menelaah jarak
-B. Q–R menelaah warna, P–Q menelaah jarak
-C. P–Q menelaah warna, Q–R menelaah jarak
-D. P–R menelaah warna, P–Q menelaah jarak
+## 84. Sulit — ID 24408
 
-**Kunci: A.** P dan Q berbeda warna tetapi jaraknya sama. P dan R berwarna sama tetapi jaraknya berbeda. Q–R mengubah warna serta jarak sekaligus.
+Tiga kolom kertas P, Q, R mula-mula setinggi 5 cm. Dalam model tahap akhir tingginya berturut-turut 8, 9, dan 7 cm. Kondisi penyusunan tiap kolom tidak dicatat. Apa simpulan yang dapat dibuat?
 
-## 91. Sulit
+- **A.** P bertambah 8 cm karena kondisi sama
+- **B.** R bertambah paling banyak, yaitu 7 cm
+- **C.** Q lebih tinggi semata-mata karena warna kertas
+- **D.** Q bertambah paling banyak, yaitu 4 cm; penyebab belum diketahui
 
-Tiga daun diukur dengan penggaris yang sama. Ujung A berada pada angka 1 dan 5 cm, B pada 3 dan 9 cm, C pada 0 dan 8 cm. Ringkasan panjang yang benar ialah ...
+**Kunci: D.** Penambahan P 3 cm, Q 4 cm, R 2 cm. Kondisi tidak diketahui sehingga penyebab perbedaan belum dapat ditentukan dari angka saja.
 
-A. A 4 cm, B 6 cm, C 8 cm; C paling panjang
-B. B paling panjang 9 cm; A dan C masing-masing 5 dan 8 cm.
-C. A dan B sama panjang 4 cm; C paling panjang 8 cm.
-D. B paling panjang 6 cm; A dan C sama-sama 4 cm.
+## 85. Sulit — ID 24410
 
-**Kunci: A.** Kurangi posisi awal dari akhir: A 5 − 1 = 4, B 9 − 3 = 6, C 8 − 0 = 8 cm. Membandingkan angka ujung saja akan keliru.
+Tiga catatan waktu dari video penyerapan pada bahan A, B, C adalah 4, 7, 5 detik. A paling cepat pada catatan itu. Untuk menilai apakah hasil tersebut konsisten, apa pemeriksaan berikutnya yang paling berguna?
 
-## 92. Sulit
+- **A.** hanya ulangi A sampai waktunya dua detik
+- **B.** abaikan B dan C karena bukan tercepat
+- **C.** ulang penilaian pada masing-masing bahan dengan kondisi dan titik akhir setara
+- **D.** ubah definisi selesai hanya untuk A
 
-Empat anak bersama-sama mengamati satu perjalanan siput sejauh 3 cm, lalu satu perjalanan berikutnya 4 cm. Masing-masing menulis kedua hasil. Berapa perjalanan berbeda dan jumlah jarak siput yang sebenarnya diamati?
+**Kunci: C.** Pengulangan yang sebanding memberi informasi tentang konsistensi. Mengubah kriteria pada satu bahan mengganggu perbandingan.
 
-A. delapan perjalanan berbeda dengan jumlah jarak 7 cm
-B. dua perjalanan berbeda dengan jumlah jarak 7 cm
-C. dua perjalanan berbeda dengan jumlah jarak 28 cm
-D. delapan perjalanan berbeda dengan jumlah jarak 28 cm
+## 86. Sulit — ID 24412
 
-**Kunci: B.** Ada dua perjalanan, bukan delapan. Empat pengamat mencatat kejadian yang sama; jumlah jaraknya 3 + 4 = 7 cm, bukan empat kali nilai itu.
+Sebuah kotak model berisi keping-keping. Foto pertama diambil ketika bagian bening terbuka seluruhnya. Pada foto kedua separuh bagian bening tertutup kertas dan keping yang terlihat lebih sedikit. Apa yang dapat disimpulkan?
 
-## 93. Sulit
+- **A.** keping di balik kertas pasti telah hilang
+- **B.** jumlah keping selalu sama dengan jumlah yang tampak
+- **C.** jumlah keping yang terlihat berkurang, tetapi jumlah total belum dapat dipastikan berkurang
+- **D.** kertas pasti mengubah warna semua keping
 
-Sebuah laporan menyebut pot tertutup lebih lembap daripada pot terbuka. Namun label kedua pot jatuh sebelum hasil ditulis. Apa tindakan yang paling dapat dipertanggungjawabkan?
+**Kunci: C.** Perubahan keterlihatan bukan bukti perubahan jumlah total. Bagian yang tertutup tidak dapat dinilai dari foto kedua saja.
 
-A. pasangkan pot yang lebih basah sebagai tertutup berdasarkan hasil yang diharapkan
-B. gabungkan kedua hasil tanpa identitas lalu simpulkan pengaruh tutup
-C. tandai identitas hasil tidak pasti dan ulangi dengan label yang aman
-D. gunakan label pengamatan kemarin tanpa memastikan pot hari ini sama
+## 87. Sulit — ID 24414
 
-**Kunci: C.** Tanpa identitas yang dapat dipastikan, hasil tidak boleh dipasangkan dengan perlakuan hanya berdasarkan harapan.
+Timbangan menunjukkan 5 g ketika kosong. Benda P, Q, R terbaca 65, 50, 75 g. Jika kesalahan nol tetap 5 g, pasangan benda dan massa terkoreksi mana yang tepat serta berada di antara 50 dan 65 g (tidak termasuk batas)?
 
-## 94. Sulit
+- **A.** Q, 50 g
+- **B.** P, 60 g
+- **C.** R, 70 g
+- **D.** P, 65 g
 
-Saat membandingkan dua bahan pelindung es, satu kelompok memakai es kecil pada bahan A dan es besar pada B. Es A habis dulu. Apa kesimpulan yang tepat?
+**Kunci: B.** Kurangi semua bacaan dengan 5 g: P 60, Q 45, R 70. Hanya P yang berada di antara 50 dan 65 g.
 
-A. kedua bahan sama baik karena es di keduanya sama-sama berkurang
-B. B lebih baik karena es yang lebih besar masih tersisa
-C. Belum dapat menentukan bahan lebih baik karena ukuran es awal berbeda.
-D. A lebih baik karena es kecilnya mencair lebih dahulu
+## 88. Sulit — ID 24416
 
-**Kunci: C.** Es awal yang berbeda dapat memengaruhi waktu habis; ukuran perlu disamakan sebelum kemampuan bahan dibandingkan.
+Tiga kartu pola yang telah dibuka memiliki 0, 2, dan 6 titik. Kartu berikutnya masih tertutup. Manakah isi catatan yang benar?
 
-## 95. Sulit
+- **A.** kartu berikutnya dipastikan memiliki 12 titik
+- **B.** kartu pertama mempunyai 2 titik
+- **C.** kartu berikutnya tidak mungkin memiliki 6 titik
+- **D.** tiga kartu terlihat mempunyai 0, 2, dan 6 titik; isi kartu berikutnya belum diamati
 
-Dalam pencarian, 6 biji berduri ditemukan di baju, 2 biji berduri di tanah, dan 4 biji halus di tanah. Catatan mana benar tentang jumlah biji di tanah serta batas kesimpulan penyebaran?
+**Kunci: D.** Hanya tiga kartu pertama yang diketahui. Dugaan pola dapat diajukan, namun isi kartu tertutup belum merupakan data.
 
-A. Tanah memuat 4 biji; semua biji berduri hanya berada di baju.
-B. Tanah memuat 8 biji; biji berduri ditemukan di dua lokasi.
-C. Tanah memuat 6 biji; data tidak mendukung klaim biji berduri hanya ditemukan di baju.
-D. Tanah memuat 6 biji; semua biji berduri selalu menyebar lewat baju.
+## 89. Sulit — ID 24418
 
-**Kunci: C.** Biji di tanah berjumlah 2 + 4 = 6. Dua biji berduri ditemukan di tanah, sehingga klaim hanya di baju bertentangan dengan pengamatan.
+A memakai dua sendok besar, B memakai tiga sendok kecil. Ukuran kedua jenis sendok belum diketahui. Apa yang perlu diperiksa untuk membandingkan volume airnya?
 
-## 96. Sulit
+- **A.** anggap tiga sendok selalu lebih banyak dari dua
+- **B.** jumlahkan dua dan tiga sebagai volume 5 mL
+- **C.** ukur volume kedua jumlah air dalam satuan mL yang sama
+- **D.** bandingkan warna sendok tanpa mengukur volume
 
-Kelompok ingin menyelidiki suara tepukan pada jarak berbeda. Mereka mengubah jarak sekaligus kekuatan tepukan. Mengapa rancangan itu perlu diubah?
+**Kunci: C.** Jumlah sendok bukan satuan yang sebanding bila kapasitas berbeda. Pengukuran dalam mL memungkinkan perbandingan langsung.
 
-A. samakan jarak tetapi tetap ubah kekuatan tepukan untuk menelaah jarak
-B. kekuatan tepukan harus dibuat sebanding agar pengaruh jarak lebih jelas
-C. samakan pengamat saja, lalu anggap semua perbedaan pasti berasal dari jarak
-D. ubah jarak dan kekuatan lagi dengan urutan kebalikan tanpa memisahkannya
+## 90. Sulit — ID 24420
 
-**Kunci: B.** Dua hal yang berubah bersama membuat penyebab sulit dipisahkan. Gunakan suara nyaman dan kekuatan sebanding pada tiap jarak.
+Pada model pengamatan pantulan cahaya, kartu P putih berjarak 10 cm dari sumber, Q hitam berjarak 10 cm, R putih berjarak 20 cm. Pasangan terbaik untuk membandingkan warna kartu dengan jarak yang sama ialah ...
 
-## 97. Sulit
+- **A.** P dan Q
+- **B.** P dan R
+- **C.** Q dan R
+- **D.** P, Q dan R mempunyai jarak sama
 
-Waktu roda tercatat 8, 9, dan 8 detik pada tiga ulangan. Pada setiap ulangan, jam baru dimulai 2 detik sesudah roda mulai bergerak, tetapi dihentikan tepat ketika roda berhenti. Rentang waktu sebenarnya ialah ...
+**Kunci: A.** P dan Q berbeda warna dan sama jarak. P dan R sama warna tetapi berbeda jarak; Q dan R mengubah keduanya.
 
-A. 6 sampai 7 detik karena keterlambatan harus dikurangkan
-B. 8 sampai 9 detik karena angka jam sudah menyatakan seluruh waktu
-C. 10 sampai 11 detik karena tiap catatan kehilangan dua detik awal
-D. tepat 10 detik karena hanya hasil yang muncul dua kali dipakai
+## 91. Sulit — ID 24422
 
-**Kunci: C.** Catatan belum memasukkan dua detik sebelum jam dimulai. Tambahkan 2 pada tiap hasil: 10, 11, dan 10 detik; rentangnya 10–11 detik.
 
-## 98. Sulit
 
-Waktu penyerapan tiga ulangan: kertas A 4, 5, 4 detik; B 3, 12, 4 detik; C 6, 6, 6 detik. Murid menyebut B selalu tercepat berdasarkan angka 3. Tanggapan mana paling tepat?
+![Ilustrasi soal](gambar/revisi-ipas3-amati-091-v1.png)
 
-A. C paling lambat pada semua ulangan karena ketiga angkanya sama.
-B. B pernah paling cepat tetapi hasilnya berubah besar; semua ulangan perlu dilaporkan dan cara uji diperiksa.
-C. B selalu tercepat karena hasil terpendeknya lebih kecil dari A dan C.
-D. A dan B sama pada semua ulangan karena keduanya pernah mencatat 4 detik.
+ Manakah urutan panjang penanda dari yang terpendek sampai terpanjang?
 
-**Kunci: B.** B lebih lambat dari A dan C pada ulangan kedua. Satu hasil tercepat tidak membuktikan selalu tercepat; variasi besar perlu ditelusuri tanpa menghapus data.
+- **A.** A, B, C
+- **B.** B, A, C
+- **C.** C, A, B
+- **D.** A, C, B
 
-## 99. Sulit
+**Kunci: A.** A berada dari angka 1 ke 5 (4 cm), B dari 3 ke 9 (6 cm), C dari 0 ke 8 (8 cm).
 
-Dua penyelidikan berlangsung: satu menghitung daun seluruh pot kelas, satu menghitung daun dua pot dekat jendela. Keduanya menemukan 40 daun. Apa yang harus disertakan saat membandingkan?
+## 92. Sulit — ID 24424
 
-A. anggap seluruh pot kelas berdaun 40 karena dua pot dekat jendela berdaun 40
-B. bagi kedua jumlah dengan dua meskipun jumlah pot kelompok pertama belum diketahui
-C. jumlah serta identitas pot yang diamati, karena cakupan pengamatannya berbeda
-D. jumlah 40 saja karena hasil yang sama selalu mewakili cakupan sama
+Dalam video model, penanda bergeser 3 cm pada kejadian I dan 4 cm pada kejadian II. Dua pengamat masing-masing mencatat kedua kejadian tersebut. Berapa total jarak kedua pergeseran jika setiap kejadian dihitung sekali?
 
-**Kunci: C.** Angka yang sama dapat berasal dari cakupan berbeda. Jumlah dan pot yang diamati diperlukan untuk menafsirkan hasil.
+- **A.** 14 cm
+- **B.** 7 cm
+- **C.** 4 cm
+- **D.** 10 cm
 
-## 100. Sulit
+**Kunci: B.** Jarak dua kejadian unik adalah 3 + 4 = 7 cm. Empat catatan adalah dua salinan bagi masing-masing kejadian.
 
-Dua pengamat mencatat lebah dari jarak aman pada waktu awal dan akhir yang sama. Pengamat pertama memakai turus per kunjungan; pengamat kedua mencatat banyak lebah yang terlihat tiap menit. Mengapa hasil mereka bisa berbeda meskipun jujur?
+## 93. Sulit — ID 24426
 
-A. keduanya pasti mengamati lama berbeda meski waktu awal dan akhir sama
-B. yang satu menghitung kunjungan, yang lain jumlah yang tampak pada waktu tertentu
-C. hasil terbesar pasti jumlah lebah berbeda dan hasil kecil pasti jumlah kunjungan
-D. turus per kunjungan pasti menghitung tiap lebah sekali, sedangkan catatan per menit hanya kunjungan baru
+Dua wadah rekaan diberi label A dan B. Sesudah catatan diisi, label terlepas, sehingga pengamat tak tahu angka mana milik wadah yang mana. Apa laporan yang paling jujur?
 
-**Kunci: B.** Satuan kejadian yang dihitung berbeda; satu lebah bisa membuat beberapa kunjungan atau terlihat pada beberapa menit.
+- **A.** tetapkan angka besar untuk A karena A disebut pertama
+- **B.** pilih identitas sesuai dugaan awal dan nyatakan pasti
+- **C.** laporkan kedua angka dengan identitas belum pasti, lalu ulangi pencatatan berlabel jika memungkinkan
+- **D.** tukar label sampai hasil tampak cocok
+
+**Kunci: C.** Hubungan identitas dan data tidak boleh direka. Catatan masih dapat menyebut dua angka serta keterbatasannya, dan pemeriksaan ulang dapat memberi data baru.
+
+## 94. Sulit — ID 24428
+
+Dalam catatan dua potong es, potong P mula-mula lebih besar daripada Q. Setelah selang waktu sama, P masih lebih besar. Keduanya memakai pembungkus berbeda. Mengapa hasil itu belum menunjukkan pembungkus P lebih baik dalam memperlambat perubahan?
+
+- **A.** ukuran awal pasti tidak berpengaruh
+- **B.** potong P pasti tidak mengalami perubahan
+- **C.** ukuran awal berbeda sehingga besar akhir saja tidak cukup untuk membandingkan perubahan
+- **D.** banyaknya pembungkus telah membuktikan hasil
+
+**Kunci: C.** Besar akhir dipengaruhi ukuran awal. Perlu data perubahan serta kondisi yang sebanding sebelum menilai pembungkus.
+
+## 95. Sulit — ID 24430
+
+Dalam diagram benda kertas, alas A memuat enam keping kasar. Baki B memuat dua keping kasar dan empat keping halus. Pernyataan yang tepat adalah ...
+
+- **A.** semua keping kasar hanya ada di A
+- **B.** B mempunyai dua keping secara keseluruhan
+- **C.** jumlah keping A dan B sama, tetapi keping kasar terdapat di keduanya
+- **D.** seluruh keping B bertekstur halus
+
+**Kunci: C.** A memuat 6, B 2 + 4 = 6. Keping kasar tercatat pada A dan B.
+
+## 96. Sulit — ID 24432
+
+Dua catatan model suara diambil pada jarak berbeda, tetapi pengaturan sumbernya ikut diubah. Apa yang harus disamakan sebelum membandingkan hasil berdasarkan jarak?
+
+- **A.** jarak harus dihapus dari laporan
+- **B.** pengaturan sumber suara; gunakan catatan dengan keadaan lain yang sebanding
+- **C.** hasil yang paling besar saja
+- **D.** warna huruf pada judul
+
+**Kunci: B.** Perubahan pengaturan sumber merupakan perbedaan tambahan. Untuk menilai jarak, data harus membandingkan sumber yang setara.
+
+## 97. Sulit — ID 24434
+
+Tiga putaran roda model dicatat 8, 9, dan 8 detik. Ternyata setiap catatan dimulai dua detik setelah putaran benar-benar mulai. Berapa rentang lama putaran setelah dikoreksi?
+
+- **A.** 6 sampai 7 detik
+- **B.** 8 sampai 9 detik
+- **C.** 10 sampai 11 detik
+- **D.** 10 sampai 12 detik
+
+**Kunci: C.** Tambahkan dua detik pada setiap angka, menghasilkan 10, 11, 10. Terkecil 10 dan terbesar 11.
+
+## 98. Sulit — ID 24436
+
+
+
+![Ilustrasi soal](gambar/revisi-ipas3-amati-098-v1.png)
+
+ Setiap angka menunjukkan lama mencapai keadaan akhir yang sama; lebih kecil berarti lebih cepat. Pernyataan mana benar?
+
+- **A.** B selalu paling cepat pada ketiga pengulangan
+- **B.** B mencatat waktu tercepat pada salah satu pengulangan, tetapi tidak selalu tercepat
+- **C.** C pernah mencapai 3 detik
+- **D.** A mempunyai selisih terbesar antara hasil terlama dan tercepat
+
+**Kunci: B.** B memiliki waktu 3, 12, 4 detik. Nilai 3 tercepat pada uji pertama, namun 12 paling lambat pada uji kedua. Rentang B 9 detik lebih besar daripada A 1 detik dan C 0.
+
+## 99. Sulit — ID 24438
+
+Dua kumpulan foto masing-masing memuat 40 gambar daun. Tidak ada informasi apakah foto berasal dari satu pohon atau banyak pohon. Mengapa hasil belum cukup untuk menyatakan perbedaan seluruh pohon di dua tempat?
+
+- **A.** 40 gambar pasti berarti 40 pohon
+- **B.** semua gambar daun pasti identik
+- **C.** jumlah pohon berbeda yang terwakili belum diketahui
+- **D.** asal setiap foto tidak perlu dipertimbangkan
+
+**Kunci: C.** Banyak foto tidak sama dengan banyak pohon yang berbeda. Tanpa cakupan sumber foto, simpulan tentang seluruh pohon di dua tempat terlalu luas.
+
+## 100. Sulit — ID 24440
+
+Rekaman animasi mencatat mainan P melewati garis dua kali dan mainan Q sekali. Setiap perlintasan terlihat pada beberapa bingkai. Apa pasangan jumlah perlintasan dan jumlah mainan berbeda yang benar?
+
+- **A.** 2 perlintasan dan 3 mainan
+- **B.** 3 perlintasan dan 2 mainan
+- **C.** 3 perlintasan dan 3 mainan
+- **D.** jumlah perlintasan sama dengan jumlah bingkai
+
+**Kunci: B.** P menghasilkan dua kejadian, Q satu: total tiga perlintasan oleh dua identitas. Bingkai yang berulang menampilkan satu kejadian tidak menambah hitungan.

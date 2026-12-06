@@ -1,0 +1,811 @@
+{
+  "status": "passed",
+  "count": 100,
+  "hard_count": 40,
+  "retained_verified": 51,
+  "revised_verified": 49,
+  "plan_sha256": "76c978691ea2d65d7f7cc62e001ead85035a7286d594b9993319a72cc63dd53e",
+  "method": "Independent arithmetic, chart values and symbol counts, exact fractions and rates, frequency counters, finite enumeration of missing values and constraints, set inclusion-exclusion and bounds, consistency and limited survey inference. All100 verified; thirteen visual inputs and exact retained hashes.",
+  "checks": [
+    {
+      "number": 1,
+      "id": 30242,
+      "answer": "buku cerita",
+      "reference": "buku cerita",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 2,
+      "id": 30244,
+      "answer": "13 orang",
+      "reference": "13 orang",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 3,
+      "id": 30246,
+      "answer": "4",
+      "reference": 4,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 4,
+      "id": 30248,
+      "answer": "2 roti",
+      "reference": "2 roti",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 5,
+      "id": 30250,
+      "answer": "kelinci",
+      "reference": "kelinci",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 6,
+      "id": 30252,
+      "answer": "A",
+      "reference": "A",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 7,
+      "id": 30254,
+      "answer": "jumlah pengunjung",
+      "reference": "jumlah pengunjung",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 8,
+      "id": 30256,
+      "answer": "empat garis",
+      "reference": "empat garis",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 9,
+      "id": 30258,
+      "answer": "merah dan biru",
+      "reference": "merah dan biru",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 10,
+      "id": 30260,
+      "answer": "6",
+      "reference": 6,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 11,
+      "id": 30262,
+      "answer": "7",
+      "reference": 7,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 12,
+      "id": 30264,
+      "answer": "7",
+      "reference": 7,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 13,
+      "id": 30266,
+      "answer": "keranjang 11 apel",
+      "reference": "keranjang 11 apel",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 14,
+      "id": 30268,
+      "answer": "8",
+      "reference": 8,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 15,
+      "id": 30270,
+      "answer": "6",
+      "reference": 6,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 16,
+      "id": 30272,
+      "answer": "banyak pemilih setiap permainan",
+      "reference": "banyak pemilih setiap permainan",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 17,
+      "id": 30274,
+      "answer": "jumlah buku di setiap rak",
+      "reference": "jumlah buku di setiap rak",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 18,
+      "id": 30276,
+      "answer": "A, C, B",
+      "reference": "A, C, B",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 19,
+      "id": 30278,
+      "answer": "14",
+      "reference": 14,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 20,
+      "id": 30280,
+      "answer": "7",
+      "reference": 7,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 21,
+      "id": 30282,
+      "answer": "besar nilai data",
+      "reference": "besar nilai data",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 22,
+      "id": 30284,
+      "answer": "kelompok C belum mengumpulkan botol pada catatan itu",
+      "reference": "kelompok C belum mengumpulkan botol pada catatan itu",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 23,
+      "id": 30286,
+      "answer": "4",
+      "reference": 4,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 24,
+      "id": 30288,
+      "answer": "jumlah kedua hari sama",
+      "reference": "jumlah kedua hari sama",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 25,
+      "id": 30290,
+      "answer": "3",
+      "reference": 3,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 26,
+      "id": 30292,
+      "answer": "menetapkan batas tiap kategori dengan jelas",
+      "reference": "menetapkan batas tiap kategori dengan jelas",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 27,
+      "id": 30294,
+      "answer": "20 orang",
+      "reference": "20 orang",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 28,
+      "id": 30296,
+      "answer": "12 butir kelereng",
+      "reference": "12 butir kelereng",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 29,
+      "id": 30298,
+      "answer": "tinggi tanaman dengan satuan yang sama",
+      "reference": "tinggi tanaman dengan satuan yang sama",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 30,
+      "id": 30300,
+      "answer": "4",
+      "reference": 4,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 31,
+      "id": 30302,
+      "answer": "7 botol",
+      "reference": "7 botol",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 32,
+      "id": 30304,
+      "answer": "10",
+      "reference": 10,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 33,
+      "id": 30306,
+      "answer": "12",
+      "reference": 12,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 34,
+      "id": 30308,
+      "answer": "1 buku",
+      "reference": "1 buku",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 35,
+      "id": 30310,
+      "answer": "14",
+      "reference": 14,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 36,
+      "id": 30312,
+      "answer": "4",
+      "reference": 4,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 37,
+      "id": 30314,
+      "answer": "naik 5 lalu turun 3",
+      "reference": "naik 5 lalu turun 3",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 38,
+      "id": 30316,
+      "answer": "12",
+      "reference": 12,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 39,
+      "id": 30318,
+      "answer": "6",
+      "reference": 6,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 40,
+      "id": 30320,
+      "answer": "6 buku",
+      "reference": "6 buku",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 41,
+      "id": 30322,
+      "answer": "hari kedua",
+      "reference": "hari kedua",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 42,
+      "id": 30324,
+      "answer": "A 10, B 11",
+      "reference": "A 10, B 11",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 43,
+      "id": 30326,
+      "answer": "jeruk dan pisang",
+      "reference": "jeruk dan pisang",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 44,
+      "id": 30328,
+      "answer": "20 orang dan 5 orang",
+      "reference": "20 orang dan 5 orang",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 45,
+      "id": 30330,
+      "answer": "9",
+      "reference": 9,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 46,
+      "id": 30332,
+      "answer": "15",
+      "reference": 15,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 47,
+      "id": 30334,
+      "answer": "Rabu ke Jumat, 4 cm",
+      "reference": "Rabu ke Jumat, 4 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 48,
+      "id": 30336,
+      "answer": "C, A, B, D",
+      "reference": "C, A, B, D",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 49,
+      "id": 30338,
+      "answer": "3",
+      "reference": 3,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 50,
+      "id": 30340,
+      "answer": "4 kartu",
+      "reference": "4 kartu",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 51,
+      "id": 30342,
+      "answer": "4 dan 3",
+      "reference": "4 dan 3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 52,
+      "id": 30344,
+      "answer": "8",
+      "reference": 8,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 53,
+      "id": 30346,
+      "answer": "pembagian tiap jenis masih berbeda walau total 20",
+      "reference": "pembagian tiap jenis masih berbeda walau total 20",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 54,
+      "id": 30348,
+      "answer": "3 lingkaran",
+      "reference": "3 lingkaran",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 55,
+      "id": 30350,
+      "answer": "6 buku",
+      "reference": "6 buku",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 56,
+      "id": 30352,
+      "answer": "9 kartu",
+      "reference": "9 kartu",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 57,
+      "id": 30354,
+      "answer": "pemilih membaca 4 lebih banyak",
+      "reference": "pemilih membaca 4 lebih banyak",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 58,
+      "id": 30356,
+      "answer": "5 botol",
+      "reference": "5 botol",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 59,
+      "id": 30358,
+      "answer": "3",
+      "reference": 3,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 60,
+      "id": 30360,
+      "answer": "naik, lalu tetap, lalu turun",
+      "reference": "naik, lalu tetap, lalu turun",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 61,
+      "id": 30362,
+      "answer": "11",
+      "reference": 11,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 62,
+      "id": 30364,
+      "answer": "B 14, C 18; C lebih banyak 4 daripada B",
+      "reference": "B 14, C 18; C lebih banyak 4 daripada B",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 63,
+      "id": 30366,
+      "answer": "18",
+      "reference": 18,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 64,
+      "id": 30368,
+      "answer": "A 12, B 12, C 6",
+      "reference": "A 12, B 12, C 6",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 65,
+      "id": 30370,
+      "answer": "4",
+      "reference": 4,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 66,
+      "id": 30372,
+      "answer": "C 17 karya",
+      "reference": "C 17 karya",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 67,
+      "id": 30374,
+      "answer": "11",
+      "reference": 11,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 68,
+      "id": 30376,
+      "answer": "satu koreksi: pindahkan satu turus dari 5 ke 4",
+      "reference": "satu koreksi: pindahkan satu turus dari 5 ke 4",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 69,
+      "id": 30378,
+      "answer": "□ 5 dan △ 7",
+      "reference": "□ 5 dan △ 7",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 70,
+      "id": 30380,
+      "answer": "B lebih banyak pemilih, tetapi bagian yang memilih lebih besar di A",
+      "reference": "B lebih banyak pemilih, tetapi bagian yang memilih lebih besar di A",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 71,
+      "id": 30382,
+      "answer": "rata-rata keduanya 4 gelas per jam; jumlah total berbeda belum membuktikan klaim itu",
+      "reference": "rata-rata keduanya 4 gelas per jam; jumlah total berbeda belum membuktikan klaim itu",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 72,
+      "id": 30384,
+      "answer": "16",
+      "reference": 16,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 73,
+      "id": 30386,
+      "answer": "C, B, D, A",
+      "reference": "C, B, D, A",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 74,
+      "id": 30388,
+      "answer": "22",
+      "reference": 22,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 75,
+      "id": 30390,
+      "answer": "nilai Selasa dan Rabu tidak konsisten; belum dapat dipastikan catatan hari mana yang salah",
+      "reference": "nilai Selasa dan Rabu tidak konsisten; belum dapat dipastikan catatan hari mana yang salah",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 76,
+      "id": 30392,
+      "answer": "16",
+      "reference": 16,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 77,
+      "id": 30394,
+      "answer": "6",
+      "reference": 6,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 78,
+      "id": 30396,
+      "answer": "11",
+      "reference": 11,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 79,
+      "id": 30398,
+      "answer": "13",
+      "reference": 13,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 80,
+      "id": 30400,
+      "answer": "B dan C, meski urutan atau kesamaannya belum pasti",
+      "reference": "B dan C, meski urutan atau kesamaannya belum pasti",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 81,
+      "id": 30402,
+      "answer": "C, selisih 6",
+      "reference": "C, selisih 6",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 82,
+      "id": 30404,
+      "answer": "12 dan 22",
+      "reference": "12 dan 22",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 83,
+      "id": 30406,
+      "answer": "3 dan 3",
+      "reference": "3 dan 3",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 84,
+      "id": 30408,
+      "answer": "4",
+      "reference": 4,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 85,
+      "id": 30410,
+      "answer": "melibatkan murid berbagai kelas, termasuk yang tidak berada di perpustakaan saat istirahat",
+      "reference": "melibatkan murid berbagai kelas, termasuk yang tidak berada di perpustakaan saat istirahat",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 86,
+      "id": 30412,
+      "answer": "Senin 6, Kamis 4",
+      "reference": "Senin 6, Kamis 4",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 87,
+      "id": 30414,
+      "answer": "total tabel 22, lebih 2 dari jumlah kartu; rincian perlu diperiksa",
+      "reference": "total tabel 22, lebih 2 dari jumlah kartu; rincian perlu diperiksa",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 88,
+      "id": 30416,
+      "answer": "3",
+      "reference": 3,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 89,
+      "id": 30418,
+      "answer": "6",
+      "reference": 6,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 90,
+      "id": 30420,
+      "answer": "3 menang dan 1 seri",
+      "reference": "3 menang dan 1 seri",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 91,
+      "id": 30422,
+      "answer": "6",
+      "reference": 6,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 92,
+      "id": 30424,
+      "answer": "18",
+      "reference": 18,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 93,
+      "id": 30426,
+      "answer": "B lebih besar totalnya, tetapi jumlah tertinggi seorang anak ada di A",
+      "reference": "B lebih besar totalnya, tetapi jumlah tertinggi seorang anak ada di A",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 94,
+      "id": 30428,
+      "answer": "9 dan 8",
+      "reference": "9 dan 8",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 95,
+      "id": 30430,
+      "answer": "satu simbol = 2 benda; total 19 simbol",
+      "reference": "satu simbol = 2 benda; total 19 simbol",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 96,
+      "id": 30432,
+      "answer": "6",
+      "reference": 6,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 97,
+      "id": 30434,
+      "answer": "3",
+      "reference": 3,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 98,
+      "id": 30436,
+      "answer": "A setidaknya seri terbanyak, tetapi belum tentu unggul sendirian",
+      "reference": "A setidaknya seri terbanyak, tetapi belum tentu unggul sendirian",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 99,
+      "id": 30438,
+      "answer": "jumlah 73 menghitung setiap benda dua kali, sehingga seharusnya genap",
+      "reference": "jumlah 73 menghitung setiap benda dua kali, sehingga seharusnya genap",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 100,
+      "id": 30440,
+      "answer": "C 7, total 17",
+      "reference": "C 7, total 17",
+      "action": "revise",
+      "key_correct": true
+    }
+  ]
+}

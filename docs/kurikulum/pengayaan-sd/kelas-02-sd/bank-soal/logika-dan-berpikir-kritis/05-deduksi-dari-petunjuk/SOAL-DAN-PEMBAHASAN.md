@@ -1,1111 +1,1143 @@
-## 1. Mudah
+# Deduksi dari petunjuk — revisi bahasa 4 Desember 2026
 
-Satu kelereng berada di salah satu dari dua kotak, P atau Q. Kotak P terbukti kosong. Kelereng ada di ...
+Pilihan ganda ini melatih deduksi dari calon yang terbatas, pemadanan, gabungan petunjuk, ketidakcukupan dan kontradiksi. Semua teka-teki berupa angka, gambar, dan label fiktif; diskusikan alasan, bukan sekadar menebak.
 
-A. Q
-B. di luar kedua kotak pasti
-C. P
-D. kedua kotak
-
-**Kunci: A.** Calonnya hanya P dan Q, tepat satu berisi kelereng. Setelah P kosong, Q menjadi satu-satunya kemungkinan.
-
-## 2. Mudah
-
-Tiga buah di meja ialah apel, pisang, jeruk. Buah pilihan Rani berkulit kuning memanjang; pada kumpulan ini hanya pisang berciri itu. Yang dipilih Rani ialah ...
-
-A. pisang
-B. jeruk
-C. semua buah
-D. apel
-
-**Kunci: A.** Petunjuk ciri cocok hanya dengan pisang dalam kumpulan yang disebut. Tidak perlu menebak berdasarkan buah kesukaan orang lain.
-
-## 3. Mudah
-
-Kartu rahasia salah satu dari angka 3, 5, 8. Petunjuknya lebih besar dari 6. Kartu itu ...
-
-A. 8
-B. 5
-C. 3
-D. 6
-
-**Kunci: A.** Tiga dan lima tidak lebih besar dari enam. Di antara calon yang tersedia, hanya delapan cocok.
-
-## 4. Mudah
-
-Tepat satu dari tiga tas P, Q, R milik Ari. Ari berkata tasnya bukan P dan bukan R. Tas Ari ialah ...
-
-A. R
-B. P
-C. Q
-D. belum dapat dipilih walau hanya tiga tas
-
-**Kunci: C.** Singkirkan P dan R sesuai dua petunjuk. Q satu-satunya tas yang belum tersingkir.
-
-## 5. Mudah
-
-Di antara lingkaran, segitiga, persegi, bentuk yang dicari punya tepat tiga sisi lurus. Pilih ...
-
-A. segitiga
-B. ketiganya
-C. lingkaran
-D. persegi
-
-**Kunci: A.** Segitiga mempunyai tiga sisi lurus, persegi empat, dan lingkaran tidak bersisi lurus. Satu ciri itu sudah cukup pada tiga calon ini.
-
-## 6. Mudah
-
-Bela dan Cici masing-masing membawa satu payung; satu merah dan satu biru. Bela membawa merah. Payung Cici berwarna ...
-
-A. merah dan biru sekaligus
-B. biru
-C. merah
-D. kuning
-
-**Kunci: B.** Satu merah sudah dipakai Bela. Karena kedua payung berbeda dan masing-masing satu, Cici mendapat biru.
-
-## 7. Mudah
-
-Tiga bilangan 2, 4, 7 menjadi calon. Bilangan yang dicari ganjil. Jawabannya ...
-
-A. semua
-B. 4
-C. 2
-D. 7
-
-**Kunci: D.** Dua dan empat dapat dibagi menjadi dua kelompok sama banyak, sedangkan tujuh ganjil. Hanya tujuh memenuhi ciri.
-
-## 8. Mudah
+## 1. Mudah — ID 60642
 
 
 
-![Ilustrasi soal](gambar/05-kartu-pengamatan.png)
+![Ilustrasi kartu petunjuk](gambar/revisi-logika2-deduksi-001.png)
 
- Pilih kartu yang sekaligus berbentuk bintang dan berbingkai putus-putus.
+ Dua kartu P dan Q adalah calon jawaban teka-teki. Petunjuk meminta kartu bergambar bunga. P tidak bergambar bunga. Kartu apa yang cocok?
 
-A. R
-B. P
-C. Q
-D. S
+- **A.** Q
+- **B.** P
+- **C.** P dan Q
+- **D.** Tidak satu pun
 
-**Kunci: C.** P dan Q sama-sama bintang, tetapi hanya Q bingkainya putus-putus. R dan S bergambar daun. Dua ciri harus cocok bersama.
+**Kunci: A.** Q bergambar bunga, sedangkan P bergambar daun. Hanya Q sesuai petunjuk.
 
-## 9. Mudah
+## 2. Mudah — ID 60644
 
-Kotak kue berisi tepat satu rasa: cokelat atau keju. Rasa cokelat sudah disingkirkan dari kemungkinan. Yang tersisa ialah ...
+Di kartu gambar buah, ada apel bulat, pisang memanjang dan jeruk bulat. Rani memilih gambar yang memanjang. Apa gambar pilihannya?
 
-A. cokelat
-B. keju
-C. keduanya wajib ada
-D. stroberi pasti
+- **A.** Pisang
+- **B.** Apel
+- **C.** Jeruk
+- **D.** Apel dan jeruk
 
-**Kunci: B.** Hanya dua rasa menjadi calon dan tepat satu dipilih. Karena bukan cokelat, pilihan yang tersisa keju; tidak menambah calon baru yang tidak disebut.
+**Kunci: A.** Hanya gambar pisang mempunyai ciri memanjang pada kumpulan yang disebutkan.
 
-## 10. Mudah
+## 3. Mudah — ID 60646
 
-Dua angka pada kartu ialah 6 dan 9. Angka rahasia kurang dari 8. Angka itu ...
+Calon angka adalah 3, 5 dan 8. Petunjuk tertulis lebih besar dari 6. Angka mana yang belum tersingkir?
 
-A. 8
-B. 9
-C. keduanya
-D. 6
+- **A.** 8
+- **B.** 3
+- **C.** 5
+- **D.** 3 dan 5
 
-**Kunci: D.** Enam kurang dari delapan, sembilan tidak. Gunakan petunjuk terhadap daftar calon, bukan memilih angka pembatas delapan yang tidak tersedia.
+**Kunci: A.** Tiga dan lima lebih kecil dari enam. Delapan satu-satunya angka lebih dari enam dalam daftar.
 
-## 11. Mudah
+## 4. Mudah — ID 60648
 
-Di kelas hanya ada dua penghapus di meja, satu bulat dan satu persegi. Salah satu dari keduanya milik Nia, dan bukan bulat. Bentuknya ...
+Nino ingin memilih satu motif dari P, Q, R. Petunjuk menyatakan bukan P dan bukan R. Motif pilihannya ialah ...
 
-A. bulat
-B. keduanya
-C. segitiga pasti
-D. persegi
+- **A.** P
+- **B.** R
+- **C.** Q
+- **D.** P atau R
 
-**Kunci: D.** Daftar bentuk dibatasi dua kemungkinan. Menolak bulat menyisakan persegi.
+**Kunci: C.** P dan R tersingkir, sehingga hanya Q tersedia.
 
-## 12. Mudah
+## 5. Mudah — ID 60650
 
-Satu buku berada dalam salah satu laci atas, tengah, bawah. Laci atas dan tengah sudah diperiksa kosong. Buku berada di ...
 
-A. laci tengah
-B. laci atas
-C. semua laci
-D. laci bawah
 
-**Kunci: D.** Dua dari tiga tempat sudah tersingkir. Dengan jaminan buku ada di salah satu laci itu, laci bawah menjadi jawaban.
+![Ilustrasi kartu petunjuk](gambar/revisi-logika2-deduksi-005.png)
 
-## 13. Mudah
+ Pada tiga kartu bangun, pilih gambar dengan tepat tiga sisi lurus yang menutup bangun.
+
+- **A.** Segitiga
+- **B.** Persegi
+- **C.** Lingkaran
+- **D.** Persegi dan segitiga
+
+**Kunci: A.** Segitiga mempunyai tepat tiga sisi lurus. Persegi empat dan lingkaran tidak memiliki sisi lurus.
+
+## 6. Mudah — ID 60652
+
+Kartu motif A dan B masing-masing akan diberi warna berbeda, merah dan biru. A sudah merah. Warna B harus ...
+
+- **A.** Merah
+- **B.** Biru
+- **C.** Merah dan biru
+- **D.** Hijau
+
+**Kunci: B.** Dua warna digunakan sekali. Merah sudah terpakai pada A, sehingga B biru.
+
+## 7. Mudah — ID 60654
+
+Dari angka 2, 4, dan 7, hanya satu yang ganjil. Angka manakah itu?
+
+- **A.** 2
+- **B.** 4
+- **C.** 2 dan 4
+- **D.** 7
+
+**Kunci: D.** Dua dan empat genap, sedangkan tujuh ganjil.
+
+## 8. Mudah — ID 60656
+
+
+
+![Ilustrasi kartu petunjuk](gambar/05-kartu-pengamatan.png)
+
+ Kartu bintang berbingkai putus-putus akan dipakai untuk sampul. Kartu apa yang dipilih?
+
+- **A.** P
+- **B.** R
+- **C.** Q
+- **D.** S
+
+**Kunci: C.** Q bergambar bintang dan berbingkai putus-putus. P hanya memenuhi gambar, S hanya bingkai, R tidak keduanya.
+
+## 9. Mudah — ID 60658
+
+Rani memilih tepat satu dari motif daun atau bunga. Ia sudah mencoret pilihan daun. Apa calon yang tersisa?
+
+- **A.** Daun
+- **B.** Bunga
+- **C.** Daun dan bunga
+- **D.** Bintang
+
+**Kunci: B.** Daun dan bunga merupakan daftar lengkap. Setelah daun dicoret, bunga satu-satunya pilihan.
+
+## 10. Mudah — ID 60660
+
+Dua calon angka bertuliskan 6 dan 9. Petunjuk meminta angka kurang dari 8 dan tidak sama dengan 6. Apakah ada angka yang cocok?
+
+- **A.** 6 saja
+- **B.** 9 saja
+- **C.** 6 dan 9
+- **D.** Tidak ada.
+
+**Kunci: D.** Angka 6 memenuhi kurang dari 8 tetapi dilarang sama dengan 6; angka 9 tidak kurang dari 8.
+
+## 11. Mudah — ID 60662
+
+Dua kartu bergambar lingkaran dan persegi. Kartu yang dipilih bukan lingkaran. Bentuknya adalah ...
+
+- **A.** Lingkaran
+- **B.** Segitiga
+- **C.** Lingkaran dan persegi
+- **D.** Persegi
+
+**Kunci: D.** Pilihan bentuk hanya lingkaran atau persegi. Menyingkirkan lingkaran menyisakan persegi.
+
+## 12. Mudah — ID 60664
+
+Pada daftar calon judul, ada A, B dan C. Guru mencoret A dan B karena tidak memenuhi petunjuk. Judul yang masih mungkin adalah ...
+
+- **A.** A
+- **B.** B
+- **C.** A dan B
+- **D.** C
+
+**Kunci: D.** Dua dari tiga calon sudah ditolak, sehingga C tersisa.
+
+## 13. Mudah — ID 60666
 
 Pilihan warna hanya merah, biru, hijau. Jika petunjuk baru mengatakan “bukan merah”, kesimpulan yang tepat ialah ...
 
-A. masih mungkin biru atau hijau
-B. tidak ada warna yang mungkin
-C. pasti hijau
-D. pasti biru
+- **A.** masih mungkin biru atau hijau
+- **B.** tidak ada warna yang mungkin
+- **C.** pasti hijau
+- **D.** pasti biru
 
 **Kunci: A.** Menolak satu dari tiga calon menyisakan dua. Belum ada petunjuk untuk memilih salah satunya.
 
-## 14. Mudah
+## 14. Mudah — ID 60668
 
-Dua anak masing-masing memakai satu topi berbeda: lebar atau sempit. Topi Ari lebar. Topi Bela ialah ...
+Dua ilustrasi P dan Q masing-masing mendapat satu label berbeda: lebar dan sempit. P telah diberi label lebar. Apa label Q?
 
-A. lebar
-B. dua topi sekaligus
-C. tidak ada topi untuk Bela
-D. sempit
+- **A.** Lebar
+- **B.** Keduanya
+- **C.** Tidak diketahui
+- **D.** Sempit
 
-**Kunci: D.** Kedua jenis dipakai sekali. Setelah lebar menjadi milik Ari, sempit menjadi milik Bela.
+**Kunci: D.** Karena tiap label digunakan sekali, sempit tersisa untuk Q.
 
-## 15. Mudah
+## 15. Mudah — ID 60670
 
 Tiga kartu bernomor 1, 4, 9. Petunjuk menyebut angka rahasia lebih besar dari 2 tetapi lebih kecil dari 7. Yang cocok ialah ...
 
-A. 9
-B. 1
-C. 4
-D. 7
+- **A.** 9
+- **B.** 1
+- **C.** 4
+- **D.** 7
 
 **Kunci: C.** Satu terlalu kecil, sembilan terlalu besar. Empat berada di antara kedua batas; tujuh bukan calon dan juga tidak lebih kecil dari tujuh.
 
-## 16. Mudah
+## 16. Mudah — ID 60672
 
-Semua kotak yang bertanda bintang di rak ini sudah dibuka. Kotak P bertanda bintang. Apa yang dapat dipastikan?
+Aturan permainan berbunyi: setiap kartu berbintang diberi garis bawah pada labelnya. P berbintang. Apa yang dapat disimpulkan tentang P?
 
-A. P belum dibuka
-B. semua kotak tanpa bintang belum dibuka
-C. P tidak punya isi
-D. P sudah dibuka
+- **A.** P tidak diberi garis bawah.
+- **B.** Semua kartu tanpa bintang bergaris bawah.
+- **C.** P harus berwarna merah.
+- **D.** Label P bergaris bawah.
 
-**Kunci: D.** Aturan semua kotak berbintang berlaku pada P yang memang berbintang. Aturan tidak menyatakan isi P atau keadaan seluruh kotak tanpa bintang.
+**Kunci: D.** P termasuk kartu berbintang sehingga aturan garis bawah berlaku. Aturan tidak menjelaskan warna atau semua kartu lainnya.
 
-## 17. Mudah
+## 17. Mudah — ID 60674
 
-Hanya salah satu dari P atau Q yang menyimpan bola. P menyimpan bola. Keadaan Q ialah ...
+Tepat satu dari kartu P dan Q memperoleh tanda centang. P sudah diketahui mendapat centang. Apakah Q juga mendapat centang?
 
-A. tidak menyimpan bola itu
-B. belum tentu meskipun tepat satu tempat
-C. juga menyimpan bola yang sama
-D. bola pasti hilang
+- **A.** Tidak.
+- **B.** Ya.
+- **C.** Keduanya belum tentu bercentang.
+- **D.** Q pasti memiliki tanda bintang.
 
-**Kunci: A.** Tepat satu tempat menolak kemungkinan kedua tempat berisi bola yang dimaksud. Jika P sudah terpilih, Q tidak terpilih.
+**Kunci: A.** Tepat satu berarti tanda centang hanya dimiliki satu kartu. Jika P sudah memilikinya, Q tidak.
 
-## 18. Mudah
+## 18. Mudah — ID 60676
 
-Di atas meja ada pensil panjang, pensil pendek, dan kapur pendek. Yang dicari sebuah pensil tetapi tidak panjang. Pilih ...
+Pada gambar ada pensil panjang, pensil pendek, dan kapur pendek. Petunjuk meminta benda berupa pensil tetapi tidak panjang. Pilihan yang cocok adalah ...
 
-A. semua benda pendek
-B. kapur pendek
-C. pensil pendek
-D. pensil panjang
+- **A.** Pensil panjang
+- **B.** Kapur pendek
+- **C.** Pensil pendek
+- **D.** Pensil panjang dan kapur pendek
 
-**Kunci: C.** Syaratnya jenis pensil serta tidak panjang. Kapur pendek cocok pada ukuran saja, tetapi bukan pensil.
+**Kunci: C.** Pensil pendek memenuhi jenis pensil dan ukuran tidak panjang. Kapur hanya cocok dengan syarat pendek.
 
-## 19. Mudah
+## 19. Mudah — ID 60678
 
-Rani mencari angka dari 2, 5, 8 yang bukan 2 dan bukan 5. Pilihannya ...
+Dari 2, 5, 8, Edo mencoret angka yang ganjil. Angka mana masih mungkin setelah itu?
 
-A. tidak ada angka yang tersisa
-B. 5
-C. 8
-D. 2
+- **A.** 2 saja
+- **B.** 5 saja
+- **C.** 2 dan 8
+- **D.** 8 saja
 
-**Kunci: C.** Setelah dua calon disingkirkan, delapan masih tersisa dan memenuhi kedua larangan.
+**Kunci: C.** Lima ganjil, dua dan delapan genap. Menolak angka ganjil belum memilih satu di antara dua yang tersisa.
 
-## 20. Mudah
+## 20. Mudah — ID 60680
 
-Pesan menyebut tanaman dipilih dari mawar atau melati. Tanaman itu melati. Pernyataan yang pasti benar ialah ...
+Kartu gambar ditetapkan sebagai melati dari dua calon mawar atau melati. Pernyataan mana pasti benar tentang gambar pilihan?
 
-A. tanaman itu pasti berduri
-B. tanaman pilihan bukan mawar
-C. semua melati selalu milik Rani
-D. mawar tidak pernah ditanam siapa pun
+- **A.** Gambarnya mawar dan melati.
+- **B.** Gambarnya bukan mawar.
+- **C.** Melati merupakan satu-satunya gambar pada seluruh buku.
+- **D.** Kartu mawar tidak boleh dipakai pada permainan lain.
 
-**Kunci: B.** Identitas satu pilihan sudah jelas melati, sehingga bukan mawar. Petunjuk tidak memberi sifat atau kepemilikan tanaman lain.
+**Kunci: B.** Pilihan tunggal melati bukan mawar. Tidak ada informasi tentang kartu lain di luar pilihan ini.
 
-## 21. Mudah
+## 21. Mudah — ID 60682
 
 Ada tiga stiker: lingkaran merah, lingkaran biru, bintang biru. Stiker pilihan berbentuk bintang. Warnanya ...
 
-A. biru
-B. merah atau biru
-C. merah
-D. hijau
+- **A.** biru
+- **B.** merah atau biru
+- **C.** merah
+- **D.** hijau
 
 **Kunci: A.** Pada daftar ini hanya bintang biru yang berbentuk bintang. Jangan menganggap hubungan bentuk dan warna itu berlaku untuk semua stiker di luar daftar.
 
-## 22. Mudah
+## 22. Mudah — ID 60684
 
-Kunci berada tepat di satu kantong kiri atau kanan. Kantong kanan kosong. Apa alasan memilih kantong kiri?
+Pada permainan gambar, kartu jawaban hanya dapat A atau B. Petunjuk menolak B. Mengapa A dapat dipilih?
 
-A. kiri selalu lebih baik untuk menyimpan kunci
-B. dua kemungkinan dibatasi, kanan sudah gugur
-C. warna kantong menentukan kuncinya
-D. semua benda hilang selalu di kiri
+- **A.** Huruf A selalu benar.
+- **B.** Daftar calon lengkap, hanya A belum ditolak.
+- **C.** A mempunyai nama lebih pendek daripada B.
+- **D.** Kartu A lebih besar.
 
-**Kunci: B.** Pilihan kiri mengikuti eliminasi pada dua tempat yang diizinkan. Bukan kebiasaan universal tentang tempat kunci.
+**Kunci: B.** Karena pilihan dibatasi dua dan B gugur, A satu-satunya yang masih mungkin.
 
-## 23. Mudah
+## 23. Mudah — ID 60686
 
-Tiga kotak bertuliskan P, Q, R. Kotak pilihan bukan Q. Apakah P sudah pasti terpilih?
+Tiga calon motif P, Q, R. Petunjuk mengatakan motif bukan Q. Apa yang diketahui?
 
-A. Tidak; Q justru pasti terpilih
-B. Belum; R juga masih mungkin
-C. Ya, karena huruf P lebih awal
-D. Ya, sebab semua larangan memilih P
+- **A.** P saja pasti.
+- **B.** P atau R masih mungkin.
+- **C.** R saja pasti.
+- **D.** Q tetap satu-satunya calon.
 
-**Kunci: B.** Menolak Q saja tidak membedakan P dan R. Dua calon masih cocok dengan petunjuk.
+**Kunci: B.** Menolak Q meninggalkan dua calon. Belum ada syarat yang membedakan P dari R.
 
-## 24. Mudah
+## 24. Mudah — ID 60688
 
-Semua kartu pada baki ini bergambar hewan. Kartu burung ada pada baki itu. Apakah petunjuk tersebut cocok?
+Semua kartu dalam kelompok H bergambar hewan. Salah satu kartunya bergambar burung. Apakah kartu itu sesuai aturan?
 
-A. Ya; berarti semua hewan adalah burung
-B. Ya; burung termasuk hewan
-C. Tidak; semua hewan harus kucing
-D. Tidak; baki tidak boleh berisi burung
+- **A.** Tidak, semua kartu harus bergambar ikan.
+- **B.** Ya, burung termasuk hewan.
+- **C.** Ya, berarti semua hewan burung.
+- **D.** Tidak, burung adalah tumbuhan.
 
-**Kunci: B.** Burung termasuk hewan, jadi kartu burung tidak bertentangan dengan syarat. Petunjuk semua hewan tidak membatasi hanya satu jenis hewan.
+**Kunci: B.** Gambar burung memenuhi kategori hewan, tanpa mengharuskan semua anggota bergambar burung.
 
-## 25. Mudah
+## 25. Mudah — ID 60690
 
-Tiga anak A, B, C masing-masing mendapat satu nomor 1, 2, 3, semuanya berbeda. A mendapat 1 dan B mendapat 3. Nomor C ialah ...
+Tiga gambar A, B, C diberi nomor berbeda 1, 2, 3. A diberi 1 dan B diberi 3. Nomor C ialah ...
 
-A. 3
-B. 2
-C. 4
-D. 1
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-**Kunci: B.** Nomor 1 dan 3 sudah terpakai. Nomor 2 tersisa untuk C karena tiap nomor dipakai sekali dan semua anak mendapat satu.
+**Kunci: B.** Nomor 1 dan 3 sudah digunakan, sehingga 2 tersisa untuk C.
 
-## 26. Mudah
+## 26. Mudah — ID 60692
 
-Benda rahasia dipilih dari sendok, bola, buku. Petunjuk menyatakan benda itu dapat dibuka menjadi halaman. Yang cocok pada daftar ialah ...
+Teka-teki gambar menyediakan sendok, bola dan buku. Petunjuk berbunyi “Memiliki halaman untuk dibaca”. Gambar mana cocok?
 
-A. buku
-B. semuanya
-C. bola
-D. sendok
+- **A.** Buku
+- **B.** Sendok
+- **C.** Bola
+- **D.** Bola dan buku
 
-**Kunci: A.** Buku mempunyai halaman yang dapat dibuka. Ciri khusus ini memisahkan buku dari dua benda lain pada daftar.
+**Kunci: A.** Di antara tiga benda, buku memiliki halaman untuk dibaca.
 
-## 27. Mudah
+## 27. Mudah — ID 60694
 
-Seorang teman menebak kotak P sebelum membaca dua petunjuk yang tersedia. Langkah berikut yang membantu memastikan tebakannya ialah ...
+Tio memilih kartu P karena warnanya sesuai. Petunjuk lain masih meminta bentuk segitiga. Apa yang harus ia lakukan sebelum memastikan jawaban?
 
-A. anggap tebakan awal selalu benar
-B. periksa apakah P memenuhi kedua petunjuk
-C. buang kedua petunjuk agar mudah
-D. pilih kotak berhuruf paling pendek saja
+- **A.** Pilih P tanpa meninjau bentuk.
+- **B.** Periksa apakah P juga segitiga.
+- **C.** Ubah petunjuk menjadi warna saja.
+- **D.** Hitung jumlah semua kartu tanpa membaca bentuk.
 
-**Kunci: B.** Calon jawaban harus diuji terhadap semua petunjuk yang berlaku. Tebakan boleh menjadi awal pencarian, tetapi belum menjadi kesimpulan yang pasti.
+**Kunci: B.** Memenuhi satu syarat belum cukup bila ada dua. P harus diperiksa terhadap bentuk yang diminta.
 
-## 28. Mudah
+## 28. Mudah — ID 60696
 
 Kartu angka hanya 4, 6, 9. Petunjuk berkata genap dan lebih besar dari 5. Angkanya ...
 
-A. 9
-B. 6
-C. 5
-D. 4
+- **A.** 9
+- **B.** 6
+- **C.** 5
+- **D.** 4
 
 **Kunci: B.** Empat genap tetapi terlalu kecil; sembilan cukup besar tetapi ganjil. Enam memenuhi kedua syarat bersama.
 
-## 29. Mudah
+## 29. Mudah — ID 60698
 
-Bola ada di kotak P. Pesan lain menyebut bola bukan di P. Jika kedua pesan membahas bola dan waktu yang sama, keduanya ...
+Dua laporan mengenai satu gambar yang sama menyatakan “berwarna merah” dan “tidak berwarna merah”. Bagaimana hubungan kedua laporan itu?
 
-A. menyebut dua warna bola
-B. pasti sama-sama benar
-C. bertentangan
-D. membuktikan bola ada di Q
+- **A.** Keduanya pasti benar.
+- **B.** Keduanya menjelaskan jumlah gambar.
+- **C.** Bertentangan
+- **D.** Keduanya membuktikan gambar biru.
 
-**Kunci: C.** Satu menyatakan P dan satu menolak P untuk keadaan yang sama. Tidak dapat menerima keduanya bersama; tempat lain belum ditentukan hanya oleh pertentangan itu.
+**Kunci: C.** Keterangan merah dan bukan merah tentang ciri yang sama tidak bisa sama-sama benar. Warna sebenarnya masih perlu bukti.
 
-## 30. Mudah
-
-Tiga kue berbeda bentuk ialah bulat, bintang, hati. Kue pilihan bukan bulat dan bukan hati. Bentuknya ...
-
-A. ketiganya
-B. hati
-C. bulat
-D. bintang
-
-**Kunci: D.** Dua penolakan menyisakan bintang dari tiga bentuk yang diizinkan. Kesimpulan bergantung pada daftar lengkap yang diberikan.
-
-## 31. Sedang
-
-Ari, Bela, Cici masing-masing memiliki satu tas berbeda warna: merah, biru, hijau. Ari bukan merah dan bukan biru. Bela bukan merah. Warna tas Cici ialah ...
-
-A. belum dapat ditentukan
-B. biru
-C. hijau
-D. merah
-
-**Kunci: D.** Ari harus hijau. Bela bukan merah dan hijau sudah dipakai, jadi Bela biru. Merah tersisa untuk Cici.
-
-## 32. Sedang
-
-Tiga kotak P, Q, R masing-masing berisi satu benda berbeda: kunci, pensil, koin. Kunci bukan di P; pensil di P; koin bukan di R. Isi R ialah ...
-
-A. koin
-B. kunci
-C. pensil
-D. pensil dan koin
-
-**Kunci: B.** P berisi pensil sehingga kunci/koin menempati Q/R. Koin bukan R, maka koin Q dan kunci R. Larangan kunci bukan P konsisten dengan hasil itu.
-
-## 33. Sedang
-
-Angka rahasia dipilih dari 4, 7, 10, 13. Angka itu lebih besar dari 6, kurang dari 12, dan genap. Angkanya ...
-
-A. 13
-B. 4
-C. 10
-D. 7
-
-**Kunci: C.** Batas 6–12 menyisakan 7 dan 10. Syarat genap menyingkirkan 7. Gunakan tiga petunjuk, bukan berhenti setelah satu.
-
-## 34. Sedang
+## 30. Mudah — ID 60700
 
 
 
-![Ilustrasi soal](gambar/05-kartu-pengamatan.png)
+![Ilustrasi kartu petunjuk](gambar/revisi-logika2-deduksi-030.png)
 
- Dita memilih kartu berbingkai utuh. Gambar pada pilihannya bukan bintang. Kartu yang dipilih ialah ...
+ Dari tiga kartu bentuk, petunjuk menolak hati dan lingkaran. Kartu yang tersisa bergambar ...
 
-A. R
-B. P
-C. S
-D. Q
+- **A.** Hati
+- **B.** Lingkaran
+- **C.** Hati dan lingkaran
+- **D.** Bintang
 
-**Kunci: A.** Bingkai utuh ada pada P dan R. P berbintang sehingga gugur; R berdaun memenuhi kedua petunjuk.
+**Kunci: D.** Hati dan lingkaran ditolak. Bintang menjadi satu-satunya calon.
 
-## 35. Sedang
+## 31. Sedang — ID 60702
+
+Tiga bendera A, B, C masing-masing memakai tepat satu warna berbeda: merah, biru, hijau. A bukan merah dan bukan biru; B bukan merah. Warna C ialah ...
+
+- **A.** Biru
+- **B.** Hijau
+- **C.** Belum diketahui
+- **D.** Merah
+
+**Kunci: D.** A harus hijau. B harus biru karena merah dilarang dan hijau terpakai. C mendapat merah.
+
+## 32. Sedang — ID 60704
+
+Tiga panel P, Q, R diberi motif berbeda: daun, bunga, bintang. P bergambar bunga dan bintang bukan di R. Motif panel R apa?
+
+- **A.** Bunga
+- **B.** Daun
+- **C.** Bintang
+- **D.** Daun dan bintang
+
+**Kunci: B.** Bunga sudah P. Bintang tidak boleh R, jadi Q bintang. R mendapat daun.
+
+## 33. Sedang — ID 60706
+
+Dari angka 4, 7, 10, 13, cari angka yang lebih besar dari 6, lebih kecil dari 12, sekaligus genap.
+
+- **A.** 4
+- **B.** 7
+- **C.** 10
+- **D.** 13
+
+**Kunci: C.** Batas memilih 7 atau 10. Syarat genap menyingkirkan 7, sehingga 10 tersisa.
+
+## 34. Sedang — ID 60708
+
+
+
+![Ilustrasi kartu petunjuk](gambar/05-kartu-pengamatan.png)
+
+ Dita memilih kartu berbingkai utuh yang tidak bergambar bintang. Kartu apa sesuai?
+
+- **A.** R
+- **B.** P
+- **C.** Q
+- **D.** S
+
+**Kunci: A.** P dan R berbingkai utuh. P bergambar bintang, sehingga R memenuhi kedua syarat.
+
+## 35. Sedang — ID 60710
 
 Empat kartu kata ialah buku, baju, bola, kaca. Kata rahasia dimulai huruf b dan huruf keduanya u. Kata yang cocok ialah ...
 
-A. buku
-B. baju
-C. bola
-D. kaca
+- **A.** buku
+- **B.** baju
+- **C.** bola
+- **D.** kaca
 
 **Kunci: A.** Huruf kedua buku ialah u. Baju dan bola dimulai b tetapi huruf keduanya a dan o, sedangkan kaca tidak dimulai b. Periksa dua posisi huruf, bukan sekadar jenis benda.
 
-## 36. Sedang
+## 36. Sedang — ID 60712
 
 Lina, Mita, Nuri masing-masing memilih satu buah berbeda: apel, pisang, jeruk. Lina memilih apel; Nuri tidak memilih pisang. Pilihan Mita ialah ...
 
-A. jeruk
-B. apel
-C. belum pasti
-D. pisang
+- **A.** jeruk
+- **B.** apel
+- **C.** belum pasti
+- **D.** pisang
 
 **Kunci: D.** Apel sudah dipilih Lina. Nuri harus jeruk karena bukan pisang. Pisang tersisa bagi Mita.
 
-## 37. Sedang
+## 37. Sedang — ID 60714
 
-Tiga kunci bernomor 1, 2, 3. Pintu hanya dapat dibuka oleh satu kunci. Kunci 1 dan 2 sudah dicoba dengan benar dan tidak membuka pintu. Dengan jaminan salah satu dari ketiganya cocok, pilih ...
+Empat kartu motif A, B, C, D diajukan. Aturan meminta tepat satu motif dengan pola berulang. Dari lembar periksa, A, B dan D sudah dipastikan bukan pola berulang. Dengan jaminan satu dari keempatnya cocok, mana yang tersisa?
 
-A. ketiga kunci harus dipakai bersamaan
-B. kunci 1 lagi pasti
-C. kunci 2 lagi pasti
-D. kunci 3
+- **A.** A
+- **B.** B
+- **C.** D
+- **D.** C
 
-**Kunci: D.** Dua kegagalan uji menyingkirkan 1 dan 2. Jaminan adanya satu kunci cocok di antara tiga calon membuat 3 menjadi kesimpulan; tanpa jaminan itu semua mungkin tidak cocok.
+**Kunci: D.** Tiga calon sudah gugur menurut lembar. Karena tepat satu dijamin cocok, C tersisa.
 
-## 38. Sedang
+## 38. Sedang — ID 60716
 
 Ari membawa tepat satu dari buku atau bola. Bela membawa benda satunya. Ari terlihat sedang membuka halaman benda yang dibawanya. Apa yang dibawa Bela?
 
-A. belum dapat dipilih karena kedua benda sama
-B. bola
-C. buku dan bola
-D. buku
+- **A.** belum dapat dipilih karena kedua benda sama
+- **B.** bola
+- **C.** buku dan bola
+- **D.** buku
 
 **Kunci: B.** Halaman mengidentifikasi buku milik Ari. Karena dua benda dibagi sekali masing-masing, Bela mendapat bola. Dua langkahnya mengenali benda lalu menentukan sisanya.
 
-## 39. Sedang
+## 39. Sedang — ID 60718
 
-Semua pengunjung dengan kartu P boleh masuk ruang baca. Rani memiliki kartu P. Kesimpulan yang sesuai petunjuk ialah ...
+Aturan penilaian gambar: setiap kartu bernomor genap mendapat stiker bintang. Rani memeriksa kartu bernomor 4. Apa yang harus tercatat?
 
-A. orang tanpa P pasti tidak boleh masuk
-B. Rani pasti membaca semua buku
-C. Rani pasti sudah berada di dalam
-D. Rani boleh masuk ruang baca
+- **A.** Kartu 4 tidak memiliki stiker.
+- **B.** Semua nomor ganjil tanpa stiker.
+- **C.** Kartu 4 berubah menjadi nomor ganjil.
+- **D.** Kartu 4 mendapat stiker bintang.
 
-**Kunci: D.** Aturan memberi izin masuk kepada pemegang P. Izin tidak menyatakan Rani sudah masuk atau apa yang ia kerjakan; kemungkinan izin jenis lain juga tidak dibahas.
+**Kunci: D.** Empat genap, sehingga aturan bintang berlaku. Aturan belum menyatakan keadaan nomor ganjil.
 
-## 40. Sedang
+## 40. Sedang — ID 60720
 
-Kotak rahasia dipilih dari P, Q, R, S. Satu petunjuk menolak P dan Q; petunjuk lain menolak Q dan S. Kotak yang masih mungkin ialah ...
+Empat motif P,Q,R,S menjadi pilihan. Petunjuk pertama mencoret P dan Q, petunjuk kedua mencoret Q dan S. Motif yang masih mungkin ialah ...
 
-A. R
-B. P dan S
-C. Q
-D. R dan S
+- **A.** R
+- **B.** P dan S
+- **C.** Q
+- **D.** R dan S
 
-**Kunci: A.** Gabungan penolakan mencakup P, Q, S. Q disebut dua kali tetapi bukan dua kotak berbeda; R satu-satunya yang tidak ditolak.
+**Kunci: A.** Gabungan calon yang dicoret adalah P,Q,S. Q tercoret dua kali tetapi tetap satu motif. Hanya R tersisa.
 
-## 41. Sedang
+## 41. Sedang — ID 60722
 
 Empat kartu bernomor 2, 5, 8, 11. Ani menuliskan dua calon yang memenuhi “lebih dari 4 dan kurang dari 10”. Daftar Ani yang lengkap ialah ...
 
-A. 5 dan 8
-B. 8 saja
-C. 5, 8, 11
-D. 2 dan 5
+- **A.** 5 dan 8
+- **B.** 8 saja
+- **C.** 5, 8, 11
+- **D.** 2 dan 5
 
 **Kunci: A.** Kedua batas menyingkirkan 2 dan 11. Lima dan delapan sama-sama cocok sehingga memilih salah satunya saja belum membuat daftar lengkap.
 
-## 42. Sedang
+## 42. Sedang — ID 60724
 
-Buku bersampul biru pasti berada di rak atas atau tengah. Rak tengah hanya berisi buku merah. Di rak mana buku biru itu?
+Satu kartu pilihan hanya boleh A atau B. A bergambar segitiga dan B bergambar lingkaran. Petunjuk melarang lingkaran. Apa yang dapat dipastikan?
 
-A. bawah
-B. tengah
-C. atas
-D. belum dapat disimpulkan walau dua syarat lengkap
+- **A.** Pilihan B
+- **B.** A dan B
+- **C.** Pilihan A
+- **D.** Belum dapat diketahui
 
-**Kunci: C.** Buku biru tidak dapat di tengah yang hanya berisi merah. Dari dua pilihan rak yang diizinkan, atas tersisa. Tidak menambah rak bawah yang sudah di luar calon.
+**Kunci: C.** B tidak memenuhi petunjuk karena lingkaran. A satu-satunya calon lain.
 
-## 43. Sedang
+## 43. Sedang — ID 60726
 
 Rani, Sari, Tono masing-masing mendapat satu hewan mainan berbeda: kucing, kelinci, ikan. Rani bukan pemilik ikan; Sari memiliki kelinci. Pemilik kucing ialah ...
 
-A. belum pasti antara Rani dan Tono
-B. Rani
-C. Tono
-D. Sari
+- **A.** belum pasti antara Rani dan Tono
+- **B.** Rani
+- **C.** Tono
+- **D.** Sari
 
 **Kunci: B.** Kelinci sudah di Sari. Rani tidak boleh ikan, jadi ia mendapat kucing. Ikan tersisa bagi Tono. Larangan Rani menjadi cukup setelah kelinci ditetapkan pada Sari.
 
-## 44. Sedang
+## 44. Sedang — ID 60728
 
 Ari, Bela, Cici masing-masing memakai satu nomor 2, 4, 6 berbeda. Nomor Ari lebih kecil daripada nomor Bela; Cici mendapat 4. Nomor Bela ialah ...
 
-A. 4
-B. 2
-C. 6
-D. belum pasti
+- **A.** 4
+- **B.** 2
+- **C.** 6
+- **D.** belum pasti
 
 **Kunci: C.** Nomor tersisa 2 dan 6 untuk Ari/Bela. Karena Ari lebih kecil, Ari 2 dan Bela 6. Syarat perbandingan baru menentukan setelah 4 dikeluarkan.
 
-## 45. Sedang
+## 45. Sedang — ID 60730
 
-Dalam permainan, tepat satu lampu menyala: merah, biru, atau hijau. Pengamat memastikan bukan merah, lalu bukan hijau. Pesan manakah yang cocok dengan kedua pengamatan?
+Dalam permainan kertas, satu warna terpilih dari merah, biru, hijau. Dua petunjuk menyatakan bukan merah dan bukan hijau. Apa warna yang cocok?
 
-A. dua lampu menyala sekaligus
-B. semua lampu mati
-C. lampu biru menyala
-D. lampu merah menyala
+- **A.** Merah
+- **B.** Hijau
+- **C.** Biru
+- **D.** Tidak ada
 
-**Kunci: C.** Tepat satu menyala dan dua warna sudah gugur. Biru yang tersisa. Semua mati bertentangan dengan jaminan awal, bukan pilihan aman untuk menghindari kesimpulan.
+**Kunci: C.** Dua warna tersingkir. Biru tersisa karena pilihan hanya tiga itu.
 
-## 46. Sedang
+## 46. Sedang — ID 60732
 
-Jika kartu memiliki stempel bintang, petugas memeriksanya. Kartu Q diperiksa. Apakah Q pasti memiliki bintang?
+Setiap kartu bergambar bintang masuk daftar A. Kartu Q terdapat dalam daftar A. Apakah bentuk bintang sudah pasti?
 
-A. Pasti, sebab aturan boleh dibalik
-B. Belum tentu; kartu lain juga mungkin diperiksa
-C. Pasti tidak berbintang
-D. Pasti kartu itu rusak
+- **A.** Ya, semua yang terdaftar pasti bintang.
+- **B.** Belum; daftar A mungkin juga menerima gambar lain.
+- **C.** Tidak, Q pasti daun.
+- **D.** Ya, Q juga pasti merah.
 
-**Kunci: B.** Aturan hanya menjamin kartu berbintang diperiksa, bukan bahwa hanya kartu itu yang diperiksa. Pemeriksaan Q belum menetapkan capnya.
+**Kunci: B.** Aturan bintang menjamin masuk A, tetapi tidak mengatakan hanya bintang yang boleh masuk. Kebalikannya belum diketahui.
 
-## 47. Sedang
+## 47. Sedang — ID 60734
 
 Pada baki P ada kartu 1, 3, 5; pada Q ada 3, 4, 6. Satu angka rahasia ada pada kedua baki. Angka itu ialah ...
 
-A. 6
-B. 3
-C. 1
-D. 4
+- **A.** 6
+- **B.** 3
+- **C.** 1
+- **D.** 4
 
 **Kunci: B.** Bandingkan anggota kedua daftar. Tiga satu-satunya anggota yang muncul pada keduanya; nama baki tidak memengaruhi nilai angkanya.
 
-## 48. Sedang
+## 48. Sedang — ID 60736
 
-Benda pilihan harus sekaligus kecil dan terbuat dari kayu. Ada sendok kayu besar, balok kayu kecil, dan bola karet kecil. Pilih ...
 
-A. dua benda kecil sekaligus
-B. bola karet kecil
-C. balok kayu kecil
-D. sendok kayu besar
 
-**Kunci: C.** Hanya balok memenuhi ukuran dan bahan. Dua calon lain masing-masing memenuhi satu syarat saja, belum keduanya.
+![Ilustrasi kartu petunjuk](gambar/revisi-logika2-deduksi-048.png)
 
-## 49. Sedang
+ Kartu P bergambar persegi besar, Q persegi kecil, R lingkaran kecil. Petunjuk meminta persegi yang kecil. Kartu mana cocok?
 
-Ada tepat satu bola dalam satu dari kotak P, Q, R. P belum diperiksa. Q kosong. Apa yang dapat dipastikan sekarang?
+- **A.** P
+- **B.** R
+- **C.** Q
+- **D.** Q dan R
 
-A. bola pasti Q
-B. bola mungkin P atau R
-C. bola pasti R
-D. bola pasti P
+**Kunci: C.** P cocok bentuk saja, R cocok ukuran saja. Hanya Q memenuhi keduanya.
 
-**Kunci: B.** Q gugur tetapi P dan R masih calon. Belum memeriksa P bukan bukti P berisi bola dan bukan pula bukti P kosong.
+## 49. Sedang — ID 60738
 
-## 50. Sedang
+Teka-teki memilih satu dari kartu P,Q,R. Q diketahui tidak sesuai. P belum ditinjau. Apa calon yang masih mungkin?
+
+- **A.** P saja
+- **B.** P atau R
+- **C.** R saja
+- **D.** Q saja
+
+**Kunci: B.** Q gugur, sementara P dan R belum tersingkir. Belum ditinjau berbeda dari sudah gagal.
+
+## 50. Sedang — ID 60740
 
 Nomor yang mungkin ialah 1, 2, 3, 4. Satu petunjuk berkata bukan 1; petunjuk kedua bukan 4; petunjuk ketiga lebih besar dari 2. Nomor yang tersisa ialah ...
 
-A. 4
-B. 2
-C. 3
-D. 1
+- **A.** 4
+- **B.** 2
+- **C.** 3
+- **D.** 1
 
 **Kunci: C.** Setelah menolak 1 dan 4, tinggal 2/3. Lebih besar dari 2 menolak 2, menyisakan 3. Lebih besar berbeda dari sama dengan.
 
-## 51. Sedang
+## 51. Sedang — ID 60742
 
-Tiga kotak P, Q, R masing-masing berisi satu pita berbeda: panjang, sedang, pendek. P bukan panjang, Q berisi panjang. Apakah isi P sudah pasti?
+Tiga pita P,Q,R masing-masing berlabel panjang, sedang atau pendek, tanpa pengulangan. Q panjang dan P bukan panjang. Apakah label P sudah pasti?
 
-A. Pasti pendek
-B. Pasti sedang
-C. Belum; P bisa sedang atau pendek
-D. Pasti panjang
+- **A.** P pasti sedang.
+- **B.** P pasti pendek.
+- **C.** Belum; bisa sedang atau pendek.
+- **D.** P pasti panjang.
 
-**Kunci: C.** Pita panjang sudah di Q. Dua pita lain dapat bertukar antara P/R karena tidak ada petunjuk pembeda. Larangan P bukan panjang tidak menambah pemisahan itu.
+**Kunci: C.** Dua label sedang dan pendek dapat dipertukarkan antara P/R. Petunjuk P bukan panjang belum membedakan keduanya.
 
-## 52. Sedang
+## 52. Sedang — ID 60744
 
 Semua bola pada keranjang ini biru. Bola A ada di keranjang, bola B di luar. Mana yang pasti benar?
 
-A. A biru; warna B belum ditentukan
-B. B tidak mungkin biru
-C. A dan B pasti biru
-D. A biru dan B pasti merah
+- **A.** A biru; warna B belum ditentukan
+- **B.** B tidak mungkin biru
+- **C.** A dan B pasti biru
+- **D.** A biru dan B pasti merah
 
 **Kunci: A.** Aturan mencakup anggota keranjang, jadi A biru. B di luar lingkup itu bisa biru atau warna lain. Jangan mengubah aturan semua anggota menjadi aturan semua benda di dunia.
 
-## 53. Sedang
+## 53. Sedang — ID 60746
 
 Kartu rahasia dari 6, 8, 10, 12. Nilainya genap dan lebih kecil dari 9. Berapa calon yang tersisa?
 
-A. 2 calon
-B. 3 calon
-C. 4 calon
-D. 1 calon
+- **A.** 2 calon
+- **B.** 3 calon
+- **C.** 4 calon
+- **D.** 1 calon
 
 **Kunci: A.** Semua angka pada daftar memang genap. Batas kurang dari 9 menyisakan 6 dan 8. Petunjuk genap tidak selalu mengurangi pilihan jika semua calon sudah memenuhinya.
 
-## 54. Sedang
+## 54. Sedang — ID 60748
 
 Tiga anak A, B, C masing-masing memegang satu kartu berbeda X, Y, Z. Kartu A bukan X. Kartu B bukan X. Kartu C ialah ...
 
-A. X
-B. Y
-C. Z
-D. belum pasti di antara ketiganya
+- **A.** X
+- **B.** Y
+- **C.** Z
+- **D.** belum pasti di antara ketiganya
 
 **Kunci: A.** X harus dipegang salah satu anak. A/B menolaknya, sehingga C memegang X. Y/Z masih dapat bertukar pada A/B tanpa mengubah jawaban C.
 
-## 55. Sedang
+## 55. Sedang — ID 60750
 
-Dua catatan membahas satu kotak pada waktu sama: “isinya tepat 3 bola” dan “isinya tepat 5 bola”. Penilaian yang tepat ialah ...
+Satu gambar diberi dua catatan, “tepat 3 bintang” dan “tepat 5 bintang”. Kedua catatan membahas gambar yang sama. Mana kesimpulan tepat?
 
-A. keduanya benar jika dibaca cepat
-B. kedua catatan tidak dapat sama-sama benar
-C. berarti kotak pasti kosong
-D. berarti pasti ada 8 bola
+- **A.** Gambar memiliki 8 bintang.
+- **B.** Kedua catatan tidak dapat sama-sama benar.
+- **C.** Gambar pasti tidak memiliki bintang.
+- **D.** Kedua catatan benar karena angka berbeda.
 
-**Kunci: B.** Jumlah tepat 3 dan tepat 5 tidak dapat berlaku serentak pada kumpulan yang sama. Menjumlahkan isi dua laporan bukan menyelesaikan pertentangan.
+**Kunci: B.** Jumlah tepat tiga dan tepat lima saling bertentangan. Jumlah benar perlu diketahui dari gambar.
 
-## 56. Sedang
+## 56. Sedang — ID 60752
 
-Paket dipilih dari P, Q, R. Berat P 4, Q 7, R 7 satuan; tanda P bintang, Q daun, R bintang. Paket rahasia berbobot 7 dan bertanda bintang. Pilih ...
 
-A. P
-B. R
-C. Q
-D. Q atau R sama-sama cocok
 
-**Kunci: B.** Bobot tujuh menyisakan Q/R. Tanda bintang menolak Q yang berdaun. P berbintang tetapi bobotnya empat, jadi belum memenuhi kedua syarat.
+![Ilustrasi kartu petunjuk](gambar/revisi-logika2-deduksi-056.png)
 
-## 57. Sedang
+ Tiga kartu P,Q,R memiliki angka dan bentuk. Kartu pilihan harus bernomor 7 dan bertanda bintang. Kartu yang memenuhi ialah ...
+
+- **A.** P
+- **B.** R
+- **C.** Q
+- **D.** Q atau R
+
+**Kunci: B.** Angka 7 ada pada Q dan R. Hanya R bertanda bintang; P bintang tetapi angka 4.
+
+## 57. Sedang — ID 60754
 
 Ari memilih satu dari apel atau jeruk. Jika memilih apel, ia memakai piring merah; jika memilih jeruk, piring biru. Tidak ada pilihan lain dan aturan selalu diikuti. Ari memakai piring biru. Ia memilih ...
 
-A. apel
-B. jeruk
-C. keduanya
-D. tidak memilih buah
+- **A.** apel
+- **B.** jeruk
+- **C.** keduanya
+- **D.** tidak memilih buah
 
 **Kunci: B.** Setiap pilihan punya akibat berbeda yang ditentukan lengkap. Apel akan memberi merah, bertentangan dengan pengamatan biru; jadi jeruk. Ini berbeda dari aturan satu arah tunggal yang tidak menutup sebab lain.
 
-## 58. Sedang
+## 58. Sedang — ID 60756
 
 Rani mencari kartu dari 3, 4, 7, 8. Syarat pertama ganjil, syarat kedua lebih besar dari 5. Mengapa kartu 3 gugur?
 
-A. bukan angka yang tersedia
-B. tidak ganjil
-C. ganjil tetapi tidak lebih besar dari 5
-D. semua angka ganjil dilarang
+- **A.** bukan angka yang tersedia
+- **B.** tidak ganjil
+- **C.** ganjil tetapi tidak lebih besar dari 5
+- **D.** semua angka ganjil dilarang
 
 **Kunci: C.** Tiga memang memenuhi satu syarat tetapi gagal syarat batas nilai. Tujuh yang memenuhi keduanya. Alasan eliminasi perlu menunjuk syarat yang benar-benar gagal.
 
-## 59. Sedang
+## 59. Sedang — ID 60758
 
-Tiga kotak P, Q, R masing-masing berisi tepat satu benda berbeda: pensil, buku, bola. P berisi buku. Q bukan bola. Benda di R ialah ...
+Tiga panel P,Q,R masing-masing memuat satu bentuk berbeda: lingkaran, persegi, segitiga. P persegi. Q bukan segitiga. Bentuk R adalah ...
 
-A. buku
-B. buku dan bola
-C. bola
-D. pensil
+- **A.** Persegi
+- **B.** Lingkaran
+- **C.** Segitiga
+- **D.** Lingkaran dan segitiga
 
-**Kunci: C.** Buku sudah di P. Q harus pensil karena bukan bola dan tidak boleh mendapat buku lagi. Bola tersisa di R.
+**Kunci: C.** P sudah persegi. Q harus lingkaran karena segitiga dilarang, sehingga R segitiga.
 
-## 60. Sedang
+## 60. Sedang — ID 60760
 
 Selembar petunjuk menyatakan “pilih benda yang berkaki 4”. Daftar calon hanya gambar kucing dan meja, keduanya berkaki 4. Apa yang masih diperlukan agar salah satu pasti dipilih?
 
-A. mengulang petunjuk berkaki 4 saja
-B. nama warna pensil penulis
-C. menganggap meja bukan benda
-D. petunjuk pembeda lain, misalnya harus hewan
+- **A.** mengulang petunjuk berkaki 4 saja
+- **B.** nama warna pensil penulis
+- **C.** menganggap meja bukan benda
+- **D.** petunjuk pembeda lain, misalnya harus hewan
 
 **Kunci: D.** Kedua calon masih memenuhi syarat yang sama. Petunjuk hewan memisahkan kucing dari meja, sedangkan mengulang informasi lama tidak mengurangi pilihan.
 
-## 61. Sulit
+## 61. Sulit — ID 60762
 
-Ari, Bela, Cici, Danu masing-masing membawa satu tas berbeda warna: merah, biru, hijau, kuning. Bela merah; Cici bukan hijau dan bukan kuning; Ari bukan biru; Danu bukan hijau. Tas Ari berwarna ...
+Empat kartu A,B,C,D berwarna berbeda: merah, biru, hijau, kuning. B merah. C bukan hijau dan bukan kuning. A bukan biru. D bukan hijau. Warna A ialah ...
 
-A. merah
-B. biru
-C. hijau
-D. kuning
+- **A.** Merah
+- **B.** Biru
+- **C.** Hijau
+- **D.** Kuning
 
-**Kunci: C.** Bela sudah merah. Cici hanya bisa biru karena dua warna lain dilarang dan merah terpakai. Danu tidak hijau, jadi kuning; hijau tersisa untuk Ari. Petunjuk Ari bukan biru konsisten, tetapi bukan satu-satunya dasar jawaban.
+**Kunci: C.** C harus biru setelah merah dipakai B. D harus kuning karena hijau dilarang. A mendapat hijau yang tersisa.
 
-## 62. Sulit
+## 62. Sulit — ID 60764
 
-Satu bola berada tepat di salah satu kotak P, Q, R. Tiga pesan berbunyi: “bola di P”, “bola bukan di P”, “bola bukan di Q”. Tepat satu pesan benar. Bola berada di ...
+Satu huruf dipilih dari P,Q,R. Tiga kalimat tentang pilihan: pilihannya P; bukan P; bukan Q. Tepat satu kalimat benar. Huruf terpilih adalah ...
 
-A. R
-B. P
-C. belum pasti antara P dan R
-D. Q
+- **A.** P
+- **B.** R
+- **C.** P atau R
+- **D.** Q
 
-**Kunci: D.** Jika bola P, pesan pertama dan ketiga benar, terlalu banyak. Jika R, pesan kedua dan ketiga benar. Jika Q, hanya pesan kedua benar. Maka Q satu-satunya lokasi yang memenuhi jumlah pesan benar.
+**Kunci: D.** Jika P, kalimat pertama dan ketiga benar. Jika R, kedua dan ketiga benar. Jika Q, hanya kedua benar. Maka Q.
 
-## 63. Sulit
+## 63. Sulit — ID 60766
 
-Tiga kotak berisi manik: P berlabel “merah saja”, Q “biru saja”, R “campuran merah dan biru”. Isi nyata ialah satu kotak semua merah, satu semua biru, satu campuran; semua label salah. Satu manik diambil dari R dan ternyata merah. Isi Q ialah ...
+Tiga lembar pola P,Q,R memiliki isi berbeda: hanya merah, hanya biru, atau campuran merah dan biru. Label P merah saja, Q biru saja, R campuran. Semua label keliru. Satu bulatan yang terlihat pada lembar R berwarna merah. Apa isi Q?
 
-A. belum pasti antara merah dan biru
-B. biru saja
-C. campuran merah dan biru
-D. merah saja
+- **A.** Merah saja
+- **B.** Biru saja
+- **C.** Campuran merah dan biru
+- **D.** Belum pasti merah atau biru
 
-**Kunci: C.** R bukan campuran karena labelnya salah. Manik merah membuat R semua merah. Q tidak boleh semua biru sesuai label salah, dan semua merah sudah di R, jadi Q campuran. Semua biru tersisa di P.
+**Kunci: C.** Label R salah, jadi R bukan campuran. Bulatan merah berarti R hanya merah. Q bukan biru saja dan merah saja sudah di R, maka Q campuran.
 
-## 64. Sulit
+## 64. Sulit — ID 60768
 
-Kotak P, Q, R masing-masing berisi 1, 2, 3 kelereng, semuanya berbeda. P bukan 1, Q bukan 2, R bukan 3. Kemungkinan jumlah kelereng P ialah ...
+Angka 1,2,3 ditulis pada kartu P,Q,R, masing-masing berbeda. P bukan 1, Q bukan 2, R bukan 3. Apa kemungkinan angka P?
 
-A. 1 saja
-B. 2 atau 3
-C. 2 saja
-D. 3 saja
+- **A.** 1 saja
+- **B.** 2 atau 3
+- **C.** 2 saja
+- **D.** 3 saja
 
-**Kunci: B.** Penugasan P 2/Q 3/R 1 dan P 3/Q 1/R 2 keduanya memenuhi tiga larangan. P tidak 1, tetapi belum dapat dipilih satu dari dua angka lain. Masing-masing contoh memakai 1/2/3 sekali.
+**Kunci: B.** Dua penugasan sah ialah P2,Q3,R1 dan P3,Q1,R2. Jadi P bisa 2 atau 3.
 
-## 65. Sulit
+## 65. Sulit — ID 60770
 
-Tiga anak A, B, C masing-masing mendapat salah satu angka 1, 2, 3 berbeda. A tidak mendapat 1, dan angka C lebih besar daripada B. Siapa pasti mendapat 1?
+Tiga kartu A,B,C masing-masing bernomor 1,2,3 berbeda. A bukan 1 dan C lebih besar dari B. Kartu mana pasti bernomor 1?
 
-A. C
-B. A
-C. B
-D. belum pasti antara B dan C
+- **A.** A
+- **B.** C
+- **C.** B
+- **D.** B atau C
 
-**Kunci: C.** A menolak 1. C juga tidak dapat 1 karena harus lebih besar daripada angka B yang paling sedikit 1. Maka B mendapat 1; A/C masih dapat bertukar 2/3 sesuai batasnya.
+**Kunci: C.** A dilarang 1. C harus lebih besar dari B, tidak bisa menjadi angka terkecil 1. Jadi B bernomor 1.
 
-## 66. Sulit
+## 66. Sulit — ID 60772
 
 Dua kartu A dan B bernilai berbeda dari 1 sampai 6. Jumlah nilainya 7, nilai A lebih besar dari B, A genap, dan B bukan 1. Nilai A ialah ...
 
-A. 4
-B. 6
-C. 2
-D. 5
+- **A.** 4
+- **B.** 6
+- **C.** 2
+- **D.** 5
 
 **Kunci: A.** Pasangan dengan A lebih besar dan total 7 ialah A 6/B 1, A 5/B 2, A 4/B 3. A genap menolak 5, B bukan 1 menolak pasangan 6/1. Jadi A 4 dan B 3. Menilai satu syarat saja menyisakan lebih dari satu calon.
 
-## 67. Sulit
+## 67. Sulit — ID 60774
 
 Angka N salah satu 0, 1, 2, 3, 4, 5, 6. Tiga pernyataan ialah N lebih besar dari 2; N lebih kecil dari 5; N sama dengan 4. Tepat dua pernyataan benar. Nilai N ialah ...
 
-A. 4
-B. 2
-C. 3
-D. 5
+- **A.** 4
+- **B.** 2
+- **C.** 3
+- **D.** 5
 
 **Kunci: C.** N 3 memenuhi dua batas tetapi bukan 4, jadi tepat dua benar. N 4 justru membuat ketiganya benar. N 0/1/2 hanya memenuhi batas kurang dari 5; N 5/6 hanya lebih dari 2. Semua calon lain gagal hitungan kebenarannya.
 
-## 68. Sulit
+## 68. Sulit — ID 60776
 
 
 
-![Ilustrasi soal](gambar/05-kartu-pengamatan.png)
+![Ilustrasi kartu petunjuk](gambar/05-kartu-pengamatan.png)
 
- Tentang satu kartu rahasia, tepat satu dari dua ucapan benar: “gambarnya daun” dan “bingkainya utuh”. Setelah diketahui kartu itu bukan bintang, pilih ...
+ Kartu pilihan bukan bintang. Tepat satu dari kalimat “bergambar daun” dan “berbingkai utuh” benar. Kartu yang terpilih adalah ...
 
-A. R
-B. Q
-C. S
-D. P
+- **A.** P
+- **B.** Q
+- **C.** S
+- **D.** R
 
-**Kunci: C.** Bukan bintang menyisakan R/S yang keduanya daun. Ucapan daun sudah benar, jadi bingkai utuh harus salah agar tepat satu benar. Maka kartu S berbingkai putus-putus. R membuat dua ucapan benar.
+**Kunci: C.** Bukan bintang menyisakan R dan S, keduanya daun. Agar hanya satu kalimat benar, bingkai utuh harus salah. S bergaris putus-putus, sehingga cocok.
 
-## 69. Sulit
+## 69. Sulit — ID 60778
 
-Satu hadiah berada di salah satu kotak X, Y, Z. Tiga pesan ialah hadiah di X; hadiah bukan Y; hadiah bukan X. Tepat dua pesan benar. Pengamatan tambahan memastikan kotak X kosong. Hadiah ada di ...
+Salah satu motif X,Y,Z terpilih. Tiga kalimat: pilihannya X; bukan Y; bukan X. Tepat dua kalimat benar, dan diketahui X tidak dipilih. Motif terpilih ialah ...
 
-A. Y
-B. Z
-C. masih mungkin Y atau Z
-D. X
+- **A.** X
+- **B.** Z
+- **C.** Y
+- **D.** Y atau Z
 
-**Kunci: B.** Pesan pertama dan ketiga yang membahas X selalu saling berlawanan, sehingga tepat satu dari keduanya benar. Agar total dua, pesan bukan Y harus benar. Hadiah bukan Y dan X kosong, jadi Z.
+**Kunci: B.** Kalimat X dan bukan X berlawanan, tepat satu benar. Kalimat bukan Y juga harus benar. Karena bukan X dan bukan Y, pilihan Z.
 
-## 70. Sulit
+## 70. Sulit — ID 60780
 
-Aturan lengkap mesin: kartu diterima bila sekaligus berbintang dan bernomor genap; semua kartu lain ditolak. Kartu P ditolak; nomornya 6. Apa yang dapat disimpulkan?
+Aturan kartu menerima tepat yang berbintang sekaligus bernomor genap. Semua yang lain ditolak. Kartu P ditolak, tetapi angkanya 6. Informasi apa yang dipastikan?
 
-A. P tidak berbintang
-B. P tidak genap
-C. penolakan tidak memberi informasi apa pun tentang bentuk
-D. P pasti berbintang
+- **A.** P tidak bergambar bintang.
+- **B.** P bukan genap.
+- **C.** P justru bergambar bintang.
+- **D.** P memenuhi kedua syarat.
 
-**Kunci: A.** Enam sudah memenuhi syarat genap. Karena mesin selalu menerima jika kedua syarat terpenuhi, penolakan berarti syarat bintang gagal. Aturan yang hanya menjamin sebagian kartu diterima tanpa ketentuan lengkap tidak cukup untuk kesimpulan ini.
+**Kunci: A.** Enam memenuhi genap. Penolakan berarti syarat bintang tidak terpenuhi karena aturan menerima semua kartu yang memenuhi keduanya.
 
-## 71. Sulit
+## 71. Sulit — ID 60782
 
-Empat kunci A, B, C, D masing-masing cocok dengan satu pintu 1, 2, 3, 4 berbeda. A untuk 1; B bukan 2 dan bukan 4; C bukan 4. Kunci untuk pintu 4 ialah ...
+Empat kartu A,B,C,D masing-masing mendapat satu nomor berbeda 1,2,3,4. A diberi 1. B bukan 2 atau 4. C bukan 4. Kartu nomor 4 adalah ...
 
-A. D
-B. A
-C. B
-D. C
+- **A.** D
+- **B.** A
+- **C.** B
+- **D.** C
 
-**Kunci: A.** Pintu 1 sudah untuk A. B harus 3 karena 2/4 dilarang. C bukan 4, jadi 2; pintu 4 tersisa untuk D. Setiap pemadanan mengurangi calon pintu bagi kunci lain.
+**Kunci: A.** A memakai 1. B harus 3; C bukan 4 sehingga 2. Nomor 4 tersisa pada D.
 
-## 72. Sulit
+## 72. Sulit — ID 60784
 
-Tiga kantong P, Q, R berisi masing-masing 2, 3, 4 manik berbeda. P dan Q bersama berisi 6 manik, sedangkan P lebih banyak daripada Q. Isi R ialah ...
+Tiga kartu P,Q,R mempunyai angka berbeda 2,3,4. Angka P dan Q berjumlah 6; P lebih besar dari Q. Angka R ialah ...
 
-A. 4 manik
-B. 5 manik
-C. 2 manik
-D. 3 manik
+- **A.** 2
+- **B.** 4
+- **C.** 5
+- **D.** 3
 
-**Kunci: D.** Dari angka 2/3/4, hanya 2 dan 4 yang dapat berjumlah 6 dengan nilai berbeda. P lebih banyak sehingga P 4, Q 2. Angka 3 tidak dipakai keduanya dan menjadi isi R.
+**Kunci: D.** Satu-satunya pasangan berbeda berjumlah 6 ialah 2 dan 4. Karena P lebih besar, P4 dan Q2, sehingga R3.
 
-## 73. Sulit
+## 73. Sulit — ID 60786
 
 Empat kartu 1, 2, 3, 4 dibagikan satu per anak A, B, C, D. Jumlah angka A dan B ialah 5; A genap; C lebih kecil dari D; C bukan 1. Nilai D ialah ...
 
-A. 4
-B. 1
-C. 2
-D. 3
+- **A.** 4
+- **B.** 1
+- **C.** 2
+- **D.** 3
 
 **Kunci: D.** A/B dapat 2/3 atau 4/1. Jika A 2/B 3, C/D tersisa 1/4 dan C lebih kecil memaksa C 1, melanggar larangan. Maka A 4/B 1 dan C/D tersisa 2/3; C 2, D 3.
 
-## 74. Sulit
+## 74. Sulit — ID 60788
 
 Dari empat calon angka 2, 4, 6, 8, guru menyatakan tepat satu dari dua petunjuk salah: “lebih besar dari 5” dan “bukan 8”. Angka yang masih mungkin ialah ...
 
-A. 2, 4, 6
-B. 6 saja
-C. 8 saja
-D. 2, 4, 8
+- **A.** 2, 4, 6
+- **B.** 6 saja
+- **C.** 8 saja
+- **D.** 2, 4, 8
 
 **Kunci: D.** Angka 2/4 membuat petunjuk pertama salah dan kedua benar. Angka 8 membuat pertama benar, kedua salah. Angka 6 membuat keduanya benar sehingga tidak memenuhi tepat satu salah. Jawabannya satu daftar lengkap berisi tiga calon.
 
-## 75. Sulit
+## 75. Sulit — ID 60790
 
-Tiga anak memilih tiga makanan berbeda, satu tiap anak: nasi, roti, jagung. Ari bukan nasi; Bela bukan nasi; Cici bukan roti. Makanan Ari ...
+Tiga kartu A,B,C masing-masing dilabeli merah, biru, hijau, semua berbeda. A dan B bukan merah; C bukan biru. Label A adalah ...
 
-A. pasti roti
-B. pasti jagung
-C. pasti nasi
-D. belum pasti, bisa roti atau jagung
+- **A.** Merah saja
+- **B.** Biru saja
+- **C.** Hijau saja
+- **D.** Belum pasti; biru atau hijau.
 
-**Kunci: D.** Nasi harus Cici karena dua anak lain menolaknya. Roti dan jagung dapat dipertukarkan antara Ari/Bela tanpa melanggar syarat. Mengetahui satu pasangan pasti belum berarti seluruh pemadanan sudah pasti.
+**Kunci: D.** Merah harus C karena A dan B menolaknya. Biru dan hijau dapat ditukar antara A/B tanpa melanggar petunjuk.
 
-## 76. Sulit
+## 76. Sulit — ID 60792
 
 Kartu P, Q, R memuat masing-masing satu bentuk berbeda: lingkaran, segitiga, persegi. P bukan persegi, Q bukan lingkaran. Bila R ternyata segitiga, bentuk Q ialah ...
 
-A. belum pasti
-B. lingkaran
-C. persegi
-D. segitiga
+- **A.** belum pasti
+- **B.** lingkaran
+- **C.** persegi
+- **D.** segitiga
 
 **Kunci: C.** Segitiga sudah di R. P harus lingkaran karena bukan persegi dan segitiga terpakai. Maka Q persegi. Penemuan isi R mengubah dua calon sebelumnya menjadi pasangan yang pasti.
 
-## 77. Sulit
+## 77. Sulit — ID 60794
 
-Buku ada tepat di satu laci A, B, C. Pesan 1 berkata buku bukan A; pesan 2 berkata buku bukan B. Diketahui kedua pesan benar. Seorang anak menambahkan “maka semua laci selain C selalu kosong”. Penilaian tepat ialah ...
+Satu kartu dipilih dari A,B,C. Petunjuk berkata bukan A dan bukan B. Rino menyimpulkan C terpilih, lalu menyatakan A dan B tidak pernah bisa terpilih dalam teka-teki lain. Mana penilaian tepat?
 
-A. buku pasti ada di dua laci
-B. lokasi buku C pasti, tetapi isi benda lain pada A/B belum diketahui
-C. seluruh tambahan pasti benar untuk semua benda
-D. lokasi buku juga tidak dapat ditentukan
+- **A.** C tidak dapat dipilih.
+- **B.** C terpilih pada teka-teki ini; pernyataan tentang teka-teki lain tidak didukung.
+- **C.** A dan B pasti tidak boleh dipilih di semua teka-teki.
+- **D.** Semua tiga kartu bisa terpilih pada teka-teki ini.
 
-**Kunci: B.** Dua pesan hanya menyingkirkan tempat buku yang dimaksud. Buku di C, tetapi laci A/B boleh berisi benda lain. Jangan memperluas keterangan satu benda menjadi pernyataan semua isi laci.
+**Kunci: B.** Penolakan A dan B berlaku untuk pilihan yang sedang dibahas, tidak untuk semua teka-teki lainnya.
 
-## 78. Sulit
+## 78. Sulit — ID 60796
 
 Tiga kartu tertutup memuat angka 2, 5, 8 satu tiap kartu P, Q, R. P lebih kecil dari Q; Q lebih kecil dari R. Seseorang membuka R dan melihat 5. Apa masalahnya?
 
-A. P pasti 8 sehingga semua syarat terpenuhi
-B. hasil pasti sah karena 5 memang ada dalam daftar
-C. hasil itu bertentangan dengan gabungan daftar dan urutan
-D. tidak ada masalah jika Q juga 5
+- **A.** P pasti 8 sehingga semua syarat terpenuhi
+- **B.** hasil pasti sah karena 5 memang ada dalam daftar
+- **C.** hasil itu bertentangan dengan gabungan daftar dan urutan
+- **D.** tidak ada masalah jika Q juga 5
 
 **Kunci: C.** Dua perbandingan memaksa P 2/Q 5/R 8. Jika R 5, angka 8 tidak bisa diletakkan di P atau Q yang harus lebih kecil. Melihat angka yang tersedia saja tidak cukup; tempatnya juga harus sesuai.
 
-## 79. Sulit
+## 79. Sulit — ID 60798
 
-Empat kartu P, Q, R, S memiliki dua ciri. P merah-bulat, Q merah-bintang, R biru-bulat, S biru-bintang. Kartu rahasia bukan merah, dan tepat satu dari “biru” serta “bintang” benar. Kartu itu ...
 
-A. R
-B. Q
-C. P
-D. S
 
-**Kunci: A.** Bukan merah menyisakan R/S, keduanya biru. Agar tepat satu ciri biru/bintang benar, bintang harus salah. R bulat memenuhi; S membuat keduanya benar.
+![Ilustrasi kartu petunjuk](gambar/revisi-logika2-deduksi-079.png)
 
-## 80. Sulit
+ Empat kartu P,Q,R,S terlihat pada gambar. Pilihan bukan merah, dan tepat satu dari “biru” dan “bintang” benar. Kartu mana cocok?
 
-Tiga calon kode ialah AB, AC, BA. Setiap pertanyaan hanya boleh menanyakan apakah satu huruf pada satu posisi sama dengan huruf tertentu, dengan jawaban ya/tidak. Strategi untuk mengenali kode dengan paling banyak dua pertanyaan ialah ...
+- **A.** R
+- **B.** P
+- **C.** Q
+- **D.** S
 
-A. tanya apakah posisi pertama A dua kali saja
-B. tanya apakah posisi pertama B lalu berhenti pada semua jawaban
-C. tanya apakah posisi pertama A; jika ya, tanya apakah posisi kedua B
-D. tanya apakah posisi pertama A lalu berhenti pada semua jawaban
+**Kunci: A.** R dan S biru. Agar satu kalimat saja benar, bintang harus salah. R biru berbentuk bulat memenuhi.
 
-**Kunci: C.** Jika posisi pertama bukan A, hanya BA yang cocok. Jika pertama A, tersisa AB/AC; pertanyaan apakah posisi kedua B membedakan keduanya. Mengulangi pertanyaan pertama tidak memisahkan dua calon yang masih tersisa.
+## 80. Sulit — ID 60800
 
-## 81. Sulit
+Tiga motif dua huruf: AB, AC, BA. Pada permainan gambar, setiap pertanyaan hanya menanyakan huruf pada salah satu posisi. Jawaban hanya ya atau tidak. Mana cara yang bisa membedakan semua motif dengan paling banyak dua pertanyaan?
 
-Tiga kotak P, Q, R masing-masing berisi satu angka berbeda 1, 3, 5. Jumlah angka P dan Q ialah 8; jumlah Q dan R ialah 4. Angka dalam Q ialah ...
+- **A.** Tanya huruf pertama A dua kali.
+- **B.** Tanya apakah huruf pertama B, lalu berhenti pada setiap jawaban.
+- **C.** Tanya apakah huruf pertama A; jika ya, tanya apakah huruf kedua B.
+- **D.** Tanya apakah huruf pertama A, lalu berhenti pada setiap jawaban.
 
-A. 4
-B. 1
-C. 5
-D. 3
+**Kunci: C.** Jika huruf pertama bukan A, hanya BA tersisa. Jika A, motif AB dan AC dibedakan oleh huruf kedua B atau C. Ini teka-teki motif pada kertas.
 
-**Kunci: D.** Jumlah delapan harus berasal dari 3 dan 5, sehingga P/Q memakai pasangan itu. Jumlah empat harus 1 dan 3, sehingga Q/R memakai pasangan tersebut. Angka yang dipakai bersama oleh kedua pasangan hanya 3, jadi Q 3, P 5, R 1.
+## 81. Sulit — ID 60802
 
-## 82. Sulit
+Tiga kartu P,Q,R memakai angka berbeda 1,3,5. P+Q=8 dan Q+R=4. Angka Q berapa?
 
-Satu dari empat kotak P, Q, R, S berisi bintang. P dan Q kosong; R belum dibuka. Petugas boleh membuka satu kotak lagi untuk pasti menemukan lokasinya, tanpa perlu melihat bintang langsung. Kotak yang dapat dibuka ialah ...
+- **A.** 1
+- **B.** 4
+- **C.** 5
+- **D.** 3
 
-A. harus P dan Q sekaligus
-B. R atau S
-C. P saja
-D. Q saja
+**Kunci: D.** Pasangan berjumlah 8 adalah 3 dan 5; pasangan berjumlah 4 adalah 1 dan 3. Q termasuk keduanya, sehingga Q3, P5, R1.
 
-**Kunci: B.** Tersisa R/S. Membuka salah satunya: jika berisi, lokasi diketahui; jika kosong, kotak lainnya pasti berisi. Yang dicari kepastian lokasi, bukan jaminan bintang terlihat di dalam kotak yang dibuka.
+## 82. Sulit — ID 60804
 
-## 83. Sulit
+Dari empat kartu, P dan Q sudah ditolak. R bergambar daun berbingkai utuh, S bergambar daun berbingkai putus-putus. Keduanya masih calon. Informasi tambahan mana cukup membedakan R dari S?
 
-Satu kartu rahasia dipilih dari P, Q, R, S. P dan Q bergambar daun; R dan S bintang. P dan R bernomor 1; Q dan S bernomor 2. Apakah gambar saja selalu cukup untuk menentukan satu kartu?
+- **A.** Apakah bentuknya daun.
+- **B.** Apakah bingkainya putus-putus.
+- **C.** Apakah kartu pernah muncul dalam daftar.
+- **D.** Apakah P dan Q sudah ditolak.
 
-A. Ya, karena gambar selalu berbeda
-B. Tidak; tiap gambar masih dimiliki dua calon
-C. Ya, asalkan memilih daun lebih dahulu
-D. Tidak; berarti gambar tidak memberi informasi sama sekali
+**Kunci: B.** R berbingkai utuh dan S putus-putus. Bentuk daun sama, sehingga hanya informasi bingkai membedakan kedua calon.
 
-**Kunci: B.** Gambar daun menyisakan P/Q, bintang menyisakan R/S. Informasi mengurangi calon dari empat menjadi dua tetapi belum satu. Nomor tambahan akan membedakan dua calon pada masing-masing kelompok.
+## 83. Sulit — ID 60806
 
-## 84. Sulit
+
+
+![Ilustrasi kartu petunjuk](gambar/revisi-logika2-deduksi-083.png)
+
+ P dan Q bergambar daun; R dan S bintang. P/R bernomor 1, Q/S bernomor 2. Apakah bentuk gambar saja cukup menentukan satu kartu?
+
+- **A.** Ya, setiap bentuk berbeda.
+- **B.** Tidak; setiap bentuk dimiliki dua kartu.
+- **C.** Ya, jika memilih daun.
+- **D.** Tidak, bentuk tidak mengurangi calon sama sekali.
+
+**Kunci: B.** Daun menyisakan P/Q dan bintang R/S. Bentuk mengurangi empat calon menjadi dua, tetapi masih perlu ciri lain.
+
+## 84. Sulit — ID 60808
 
 Kartu 1, 2, 3 dibagikan satu tiap anak A, B, C. Ada catatan A bukan 1, B bukan 2, C bukan 3. Sesudah kartu A dibuka ternyata 2. Isi B dan C yang pasti ialah ...
 
-A. B 2 dan C 1
-B. B 1 dan C 3
-C. B 3 dan C 2
-D. B 3 dan C 1
+- **A.** B 2 dan C 1
+- **B.** B 1 dan C 3
+- **C.** B 3 dan C 2
+- **D.** B 3 dan C 1
 
 **Kunci: D.** A 2 menyisakan 1/3 untuk B/C. C tidak 3, jadi C 1 dan B 3. Jangan sekadar mencari beda nomor; semua larangan dan pemakaian sekali perlu tetap berlaku.
 
-## 85. Sulit
+## 85. Sulit — ID 60810
 
-Dalam empat amplop ada tepat satu kupon pada salah satu P, Q, R, S. Dua pesan benar: “kupon P atau Q” dan “kupon Q atau R”. Lokasinya ...
+Dari empat judul P,Q,R,S, satu terpilih. Petunjuk pertama menyatakan P atau Q; petunjuk kedua Q atau R. Keduanya benar. Judul terpilih adalah ...
 
-A. Q
-B. S
-C. R
-D. P
+- **A.** Q
+- **B.** P
+- **C.** R
+- **D.** S
 
-**Kunci: A.** Kupon harus memenuhi kedua daftar sekaligus. P hanya cocok pesan pertama, R hanya pesan kedua, S tidak keduanya. Q satu-satunya calon yang ada pada kedua daftar.
+**Kunci: A.** Q satu-satunya huruf yang termasuk dalam kedua daftar calon.
 
-## 86. Sulit
+## 86. Sulit — ID 60812
 
-Tiga kotak P, Q, R masing-masing berisi satu angka berbeda 1, 2, 3. Tepat satu dari ucapan “P berisi 1” dan “Q berisi 2” benar. Jika R berisi 3, isi P ialah ...
+Tiga kartu P,Q,R memakai nomor berbeda 1,2,3. Tepat satu dari kalimat “P bernomor 1” dan “Q bernomor 2” benar. Diketahui R bernomor 3. Apakah ada penugasan sah?
 
-A. 3 pasti
-B. 2 pasti
-C. 1 pasti
-D. tidak ada penugasan yang memenuhi seluruh petunjuk
+- **A.** P pasti 1.
+- **B.** P pasti 2.
+- **C.** P pasti 3.
+- **D.** Tidak ada penugasan yang memenuhi semua petunjuk.
 
-**Kunci: D.** R 3 menyisakan 1/2 untuk P/Q. P 1/Q 2 membuat kedua ucapan benar; P 2/Q 1 membuat keduanya salah. Tidak ada keadaan dengan tepat satu benar. Petunjuk baru dapat membuat masalah bertentangan, bukan selalu memperjelas jawaban.
+**Kunci: D.** Jika P1 dan Q2, kedua kalimat benar. Jika P2 dan Q1, keduanya salah. Tidak ada keadaan tepat satu benar.
 
-## 87. Sulit
+## 87. Sulit — ID 60814
 
 Empat angka yang mungkin ialah 1, 3, 5, 7. Tepat dua dari tiga ucapan benar: “lebih besar dari 2”, “lebih kecil dari 6”, “bukan 3”. Angka yang mungkin ialah ...
 
-A. 5 saja
-B. 1, 5, 7
-C. 3 saja
-D. 1, 3, 7
+- **A.** 5 saja
+- **B.** 1, 5, 7
+- **C.** 3 saja
+- **D.** 1, 3, 7
 
 **Kunci: D.** Untuk 1, dua ucapan terakhir benar. Untuk 3, dua batas benar tetapi bukan 3 salah. Untuk 7, lebih dari 2 dan bukan 3 benar. Lima membuat ketiganya benar sehingga gugur. Tiga calon tetap mungkin, bukan satu angka yang harus dipaksakan.
 
-## 88. Sulit
+## 88. Sulit — ID 60816
 
-Empat benda P, Q, R, S masing-masing mengisi satu dari kotak 1, 2, 3, 4. Setiap kotak harus berisi tepat satu benda. P hanya boleh 1 atau 2; Q hanya boleh 1 atau 2; R boleh 2 atau 3; S boleh 3 atau 4. Tempat S yang pasti ialah ...
+Empat kartu P,Q,R,S mendapat label berbeda 1,2,3,4. P dan Q masing-masing hanya boleh 1 atau 2; R boleh 2 atau 3; S boleh 3 atau 4. Label S yang pasti ialah ...
 
-A. 3
-B. 2
-C. belum pasti antara 3 dan 4
-D. 4
+- **A.** 2
+- **B.** 3
+- **C.** 3 atau 4
+- **D.** 4
 
-**Kunci: D.** P/Q bersama menghabiskan 1 dan 2 meski urutannya belum diketahui. R tidak bisa 2 yang sudah terpakai, jadi 3. S kemudian wajib 4. Menetapkan satu pasangan khusus P 1/Q 2 tidak diperlukan untuk kesimpulan ini.
+**Kunci: D.** P dan Q memakai 1 dan 2. R harus 3, sehingga S harus 4. Urutan P/Q tidak perlu diketahui.
 
-## 89. Sulit
+## 89. Sulit — ID 60818
 
 Empat benda A, B, C, D masing-masing mendapat satu label 1, 2, 3, 4. A dan B hanya boleh 1 atau 2, C hanya boleh 2 atau 3, D hanya boleh 1 atau 3. Dapatkah semua benda mendapat label berbeda sesuai larangan?
 
-A. Ya; membagi label 2 kepada dua benda tetap memenuhi
-B. Tidak; label 4 tak boleh dipakai benda mana pun
-C. Ya; A 1, B 2, C 3, D 4
-D. Ya; A 2, B 1, C 4, D 3
+- **A.** Ya; membagi label 2 kepada dua benda tetap memenuhi
+- **B.** Tidak; label 4 tak boleh dipakai benda mana pun
+- **C.** Ya; A 1, B 2, C 3, D 4
+- **D.** Ya; A 2, B 1, C 4, D 3
 
 **Kunci: B.** Keempat label harus digunakan sekali, tetapi tak satu benda mengizinkan 4. Jadi tidak ada pemadanan lengkap. Tiga label untuk empat benda juga tidak cukup bila semuanya harus berbeda.
 
-## 90. Sulit
+## 90. Sulit — ID 60820
 
 Ada lima kartu bernomor 1, 2, 3, 4, 5, satu kartu tiap nomor. Pilih dua kartu berbeda. Jumlahnya 6 dan keduanya ganjil. Pasangan yang memenuhi ialah ...
 
-A. 1 dan 5
-B. 3 dan 3
-C. 1 dan 4
-D. 2 dan 4
+- **A.** 1 dan 5
+- **B.** 3 dan 3
+- **C.** 1 dan 4
+- **D.** 2 dan 4
 
 **Kunci: A.** Pasangan berbeda berjumlah 6 ialah 1/5 dan 2/4. Hanya 1/5 keduanya ganjil. Tiga/tiga bukan dua nilai berbeda dan hanya satu kartu 3 tersedia.
 
-## 91. Sulit
+## 91. Sulit — ID 60822
 
-Tiga anak A, B, C masing-masing membawa tepat satu benda berbeda: buku, bola, kotak. A tidak membawa bola; B tidak membawa buku. C membawa benda yang namanya tidak dimulai huruf b. B membawa ...
+Tiga gambar A,B,C masing-masing diberi satu judul berbeda: buku, bola, kotak. A bukan bola; B bukan buku; C judulnya tidak mulai B. Judul B ialah ...
 
-A. bola
-B. buku
-C. belum pasti antara bola dan kotak
-D. kotak
+- **A.** Bola
+- **B.** Buku
+- **C.** Kotak
+- **D.** Bola atau kotak
 
-**Kunci: A.** Di antara tiga nama, hanya kotak tidak dimulai b, jadi C kotak. A bukan bola sehingga A buku; B bola. Huruf menjadi petunjuk objek, bukan alasan menebak kesukaan anak.
+**Kunci: A.** C pasti kotak, satu-satunya judul tanpa awal b. A bukan bola sehingga buku, menyisakan bola untuk B.
 
-## 92. Sulit
+## 92. Sulit — ID 60824
 
 Semua kartu bergambar daun di baki memiliki nomor genap. Kartu P di baki bernomor 5. Yang dapat dipastikan ialah ...
 
-A. P pasti berwarna merah
-B. P bukan kartu karena bernomor ganjil
-C. P pasti bergambar bintang
-D. P tidak bergambar daun
+- **A.** P pasti berwarna merah
+- **B.** P bukan kartu karena bernomor ganjil
+- **C.** P pasti bergambar bintang
+- **D.** P tidak bergambar daun
 
 **Kunci: D.** Jika P daun, nomornya harus genap, berlawanan dengan 5. Jadi P bukan daun. Bentuk lainnya masih bisa banyak; aturan tidak membatasi hanya daun dan bintang.
 
-## 93. Sulit
+## 93. Sulit — ID 60826
 
 Semua kartu pada baki yang bukan bintang memiliki nomor ganjil. P ada di baki dan bernomor 8. Apa yang dapat dipastikan?
 
-A. P pasti merah
-B. P pasti satu-satunya kartu di baki
-C. P bukan bintang
-D. P bergambar bintang
+- **A.** P pasti merah
+- **B.** P pasti satu-satunya kartu di baki
+- **C.** P bukan bintang
+- **D.** P bergambar bintang
 
 **Kunci: D.** Nomor 8 tidak ganjil. Jika P bukan bintang, ia harus ganjil sehingga bertentangan. Karena P memang pada baki, P harus bintang. Tidak perlu menganggap semua kartu bintang selalu genap.
 
-## 94. Sulit
+## 94. Sulit — ID 60828
 
-Tiga pesan tentang lokasi satu bola berbunyi “di P”, “di Q”, “bukan di R”. Bola pasti di salah satu P, Q, R. Diketahui tepat dua pesan benar. Lokasinya ...
+Pilih satu dari simbol P,Q,R. Tiga kalimat tentang pilihan: “pilihannya P”, “pilihannya Q”, “bukan R”. Tepat dua benar. Simbol mana mungkin dipilih?
 
-A. P atau Q, belum dapat dipilih satu
-B. Q saja
-C. R saja
-D. P saja
+- **A.** P atau Q
+- **B.** P saja
+- **C.** Q saja
+- **D.** R saja
 
-**Kunci: A.** Jika P, pesan di P dan bukan R benar. Jika Q, pesan di Q dan bukan R benar. Jika R, semua pesan salah. Dua lokasi sama-sama memenuhi tepat dua benar; tidak ada dasar memilih hanya P atau hanya Q.
+**Kunci: A.** P membuat kalimat pertama dan ketiga benar; Q membuat kedua dan ketiga benar. R membuat ketiganya salah. P dan Q sama-sama mungkin.
 
-## 95. Sulit
+## 95. Sulit — ID 60830
 
-Ada tepat satu hadiah pada salah satu P, Q, R, S. Tiga petunjuk benar: bukan P; Q atau R; bukan R. Sebuah catatan tambahan berkata hadiah S. Bagian mana bertentangan dengan tiga petunjuk awal?
+Dari empat motif P,Q,R,S, tiga petunjuk benar: bukan P; Q atau R; bukan R. Catatan tambahan menyebut S. Bagaimana menilai catatan tambahan?
 
-A. catatan hadiah S
-B. petunjuk Q atau R pasti salah
-C. ketiganya awal pasti salah bersama
-D. petunjuk bukan P pasti salah
+- **A.** Catatan S bertentangan dengan ketiga petunjuk awal.
+- **B.** Petunjuk Q atau R pasti salah.
+- **C.** Semua petunjuk awal tidak mungkin benar bersama.
+- **D.** Petunjuk bukan P pasti salah.
 
-**Kunci: A.** Tiga petunjuk awal konsisten dan memaksa Q: R ditolak dari Q/R. Catatan S yang baru bertentangan dengan hasil itu. Tidak perlu menyalahkan petunjuk awal yang sudah saling cocok.
+**Kunci: A.** Tiga petunjuk awal menentukan Q. Catatan S bertentangan dengan hasil yang sudah konsisten itu.
 
-## 96. Sulit
+## 96. Sulit — ID 60832
 
 Dari empat angka 2, 3, 4, 5, pilih angka A dan B berbeda. A+B=7 dan A lebih kecil dari B. Manakah petunjuk tambahan yang akan membuat A pasti 3?
 
-A. jumlah A dan B ganjil
-B. B lebih besar dari A
-C. A genap
-D. A ganjil
+- **A.** jumlah A dan B ganjil
+- **B.** B lebih besar dari A
+- **C.** A genap
+- **D.** A ganjil
 
 **Kunci: D.** Dua pasangan awal A 2/B 5 dan A 3/B 4. A ganjil memilih pasangan 3/4. A genap memilih 2/5, sedangkan dua petunjuk lain sudah benar pada kedua pasangan dan tidak membedakan.
 
-## 97. Sulit
+## 97. Sulit — ID 60834
 
-Ari, Bela, Cici masing-masing memiliki satu kotak berbeda P, Q, R. Ari bukan P, Bela bukan Q, Cici bukan R. Seorang anak menyimpulkan Ari pasti Q. Apa contoh yang membantah kepastian itu?
+Tiga kartu A,B,C masing-masing mempunyai satu label berbeda P,Q,R. A bukan P, B bukan Q, C bukan R. Rani mengatakan A pasti Q. Susunan mana membantahnya?
 
-A. Ari R, Bela P, Cici Q
-B. Ari Q, Bela P, Cici R
-C. Ari P, Bela R, Cici Q
-D. Ari R, Bela Q, Cici P
+- **A.** A–R, B–P, C–Q
+- **B.** A–Q, B–P, C–R
+- **C.** A–P, B–R, C–Q
+- **D.** A–R, B–Q, C–P
 
-**Kunci: A.** Contoh Ari R/Bela P/Cici Q memenuhi semua larangan, tetapi Ari bukan Q. Satu contoh tandingan cukup membantah pasti, tanpa mengatakan Ari tidak pernah mungkin Q.
+**Kunci: A.** Penugasan R,P,Q memenuhi tiga larangan dan memakai semua label sekali, tetapi A tidak Q. Satu contoh cukup untuk membantah pasti.
 
-## 98. Sulit
+## 98. Sulit — ID 60836
 
 Empat kartu berbeda bernilai 1, 2, 3, 4 dibagikan satu per anak A, B, C, D. A dan B bernilai genap; C lebih besar daripada D. Nilai C ialah ...
 
-A. 2
-B. 1
-C. 3
-D. 4
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 4
 
 **Kunci: C.** A/B memakai 2 dan 4 dalam urutan yang belum diketahui. C/D menyisakan 1 dan 3; C lebih besar sehingga 3. Menentukan tiap anak genap tidak perlu sebelum memecahkan pasangan ganjil.
 
-## 99. Sulit
+## 99. Sulit — ID 60838
 
-Tiga kotak P, Q, R masing-masing berisi satu angka berbeda 2, 4, 6. Catatan lengkapnya: P lebih kecil dari Q; Q lebih kecil dari R; P lebih kecil dari R. Satu petunjuk mana dapat dihapus tanpa mengubah pemadanan tunggal?
+Tiga kartu P,Q,R bernomor berbeda 2,4,6. Petunjuk: P lebih kecil dari Q; Q lebih kecil dari R; P lebih kecil dari R. Mana yang bisa dilepas tanpa mengubah susunan tunggal?
 
-A. P lebih kecil dari Q
-B. P lebih kecil dari R
-C. Q lebih kecil dari R
-D. semuanya dapat dihapus sekaligus
+- **A.** P lebih kecil dari Q
+- **B.** P lebih kecil dari R
+- **C.** Q lebih kecil dari R
+- **D.** Ketiga petunjuk sekaligus
 
-**Kunci: B.** Hubungan P lebih kecil dari Q dan Q lebih kecil dari R sudah memaksa angka 2/4/6. Jadi P lebih kecil dari R mengikuti keduanya. Menghapus salah satu hubungan bertetangga masih menyisakan kemungkinan pertukaran. Hanya hubungan langsung P/R yang berlebih.
+**Kunci: B.** Dua hubungan pertama sudah memaksa P2,Q4,R6. Hubungan P lebih kecil dari R mengikuti dua petunjuk tersebut.
 
-## 100. Sulit
+## 100. Sulit — ID 60840
 
-Satu hadiah berada di salah satu dari empat kotak P, Q, R, S. Petugas boleh bertanya ya/tidak apakah hadiah berada dalam kelompok kotak yang ia sebut. Berapa pertanyaan paling sedikit yang dapat menjamin lokasi diketahui untuk semua kemungkinan?
+Empat gambar berbeda: bintang merah, bintang biru, lingkaran merah, lingkaran biru. Satu gambar dipilih. Setiap pertanyaan ya/tidak hanya boleh menanyakan bentuk atau warna. Paling sedikit berapa pertanyaan yang menjamin gambar pilihan dapat dikenali?
 
-A. 3 pertanyaan
-B. 1 pertanyaan
-C. 2 pertanyaan
-D. 4 pertanyaan
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-**Kunci: C.** Tanya apakah hadiah P atau Q. Jika ya, tanya apakah P; jika tidak, tanya apakah R. Dua jawaban menentukan satu kotak. Satu pertanyaan hanya punya dua kemungkinan jawaban, tidak dapat membedakan empat lokasi yang semula sama-sama mungkin.
+**Kunci: C.** Satu pertanyaan bentuk membagi calon menjadi dua, lalu satu pertanyaan warna membedakan sisanya. Satu jawaban ya/tidak saja tidak dapat membedakan empat calon.

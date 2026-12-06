@@ -1,0 +1,260 @@
+{
+  "status": "passed",
+  "count": 63,
+  "plan_sha256": "bbc2b58f19bda423870f9fd68000cfc9910b24177c898f40835a9410f7184e5d",
+  "scope": "Independent reference arithmetic, enumerations and state traces for selected questions; editorial re-reading covers other questions.",
+  "checks": {
+    "2": {
+      "answer": "Q",
+      "proof": "one step"
+    },
+    "7": {
+      "answer": "satu",
+      "proof": "3-2"
+    },
+    "8": {
+      "answer": "R",
+      "proof": "two steps"
+    },
+    "10": {
+      "answer": "dua",
+      "proof": "count triangles"
+    },
+    "15": {
+      "answer": "satu",
+      "proof": "one before stop"
+    },
+    "17": {
+      "answer": "dua",
+      "proof": "remaining repetitions"
+    },
+    "23": {
+      "answer": "T",
+      "proof": "left one"
+    },
+    "25": {
+      "answer": "satu",
+      "proof": "unmarked"
+    },
+    "27": {
+      "answer": "↑",
+      "proof": "one to house"
+    },
+    "30": {
+      "answer": "tiga",
+      "proof": "five drawn, remove two"
+    },
+    "32": {
+      "answer": "→ lalu ↑",
+      "proof": "enumerated four routes"
+    },
+    "34": {
+      "answer": "merah, hijau, merah, hijau",
+      "proof": "repeat pair"
+    },
+    "36": {
+      "answer": "P dua, Q dua",
+      "proof": "two action orders"
+    },
+    "37": {
+      "answer": "dua",
+      "proof": "two square cards"
+    },
+    "38": {
+      "answer": "Q",
+      "proof": "before third"
+    },
+    "41": {
+      "answer": "dua",
+      "proof": "one canceled"
+    },
+    "42": {
+      "answer": "empat",
+      "proof": "time sum"
+    },
+    "43": {
+      "answer": "Catat",
+      "proof": "precedence"
+    },
+    "44": {
+      "answer": "S",
+      "proof": "replace second"
+    },
+    "45": {
+      "answer": "tiga",
+      "proof": "five down to two"
+    },
+    "47": {
+      "answer": "tiga",
+      "proof": "three geometry cards"
+    },
+    "49": {
+      "answer": "ya, di petak T",
+      "proof": "same endpoint"
+    },
+    "50": {
+      "answer": "empat",
+      "proof": "intermediate count"
+    },
+    "51": {
+      "answer": "angkat tangan",
+      "proof": "after second clap"
+    },
+    "54": {
+      "answer": "Q",
+      "proof": "two circles one square"
+    },
+    "55": {
+      "answer": "empat",
+      "proof": "condition twice"
+    },
+    "57": {
+      "answer": "Q",
+      "proof": "move first to last"
+    },
+    "60": {
+      "answer": "dua",
+      "proof": "stop at house"
+    },
+    "61": {
+      "answer": "kartu kedua dan ketiga",
+      "proof": "enumerated swaps"
+    },
+    "62": {
+      "answer": "A, B, D, C",
+      "proof": "permutations"
+    },
+    "63": {
+      "answer": "ambil lingkaran dan tambah persegi",
+      "proof": "difference (-1,+1)"
+    },
+    "65": {
+      "answer": "dua tindakan, lima kartu",
+      "proof": "stop on threshold"
+    },
+    "66": {
+      "answer": "↓, →, →",
+      "proof": "enumerated routes"
+    },
+    "67": {
+      "answer": "ambil satu lalu tambah dua",
+      "proof": "capacity"
+    },
+    "68": {
+      "answer": "tiga tepuk, dua angkat tangan",
+      "proof": "repeat and extra"
+    },
+    "69": {
+      "answer": "empat",
+      "proof": "trace four shape cards"
+    },
+    "70": {
+      "answer": "A berada sebelum C",
+      "proof": "all 4 possible orders"
+    },
+    "71": {
+      "answer": "hanya P",
+      "proof": "visit required waypoint"
+    },
+    "72": {
+      "answer": "tulis judul dan latih kalimat dalam tiga menit",
+      "proof": "2+1"
+    },
+    "73": {
+      "answer": "tukar B dan C",
+      "proof": "unique swap"
+    },
+    "74": {
+      "answer": "T",
+      "proof": "repeat movement pair"
+    },
+    "75": {
+      "answer": "dua",
+      "proof": "two valid orderings"
+    },
+    "76": {
+      "answer": "empat",
+      "proof": "conditional state"
+    },
+    "77": {
+      "answer": "↑",
+      "proof": "exact route"
+    },
+    "78": {
+      "answer": "Q saja",
+      "proof": "stop on goal vs fixed count"
+    },
+    "79": {
+      "answer": "pemeriksaan",
+      "proof": "fourth minute"
+    },
+    "80": {
+      "answer": "R",
+      "proof": "time constraints"
+    },
+    "81": {
+      "answer": "dua petak ke kiri dan satu ke bawah",
+      "proof": "reverse move"
+    },
+    "82": {
+      "answer": "Q saja",
+      "proof": "capacity and lower bound"
+    },
+    "83": {
+      "answer": "tidak perlu tambahan, biru sudah pasti di tengah",
+      "proof": "unique shape sequence"
+    },
+    "84": {
+      "answer": "tiga",
+      "proof": "stop threshold"
+    },
+    "85": {
+      "answer": "T",
+      "proof": "all permutations"
+    },
+    "86": {
+      "answer": "sesudah kartu keempat",
+      "proof": "second return"
+    },
+    "87": {
+      "answer": "P tetap sebelum R dan Q tetap sebelum S",
+      "proof": "check two constraints"
+    },
+    "88": {
+      "answer": "ambil satu persegi",
+      "proof": "difference of shape counts"
+    },
+    "90": {
+      "answer": "dua",
+      "proof": "circle visits"
+    },
+    "91": {
+      "answer": "Gambar, Judul, Periksa",
+      "proof": "unique ordering"
+    },
+    "92": {
+      "answer": "C, B, D, E, A",
+      "proof": "two list operations"
+    },
+    "93": {
+      "answer": "↑, →, ↑, →",
+      "proof": "fixed first + endpoint"
+    },
+    "94": {
+      "answer": "tersisa satu keping merah setelah satu tindakan mengambil",
+      "proof": "stop below 2"
+    },
+    "95": {
+      "answer": "Q",
+      "proof": "enumerated valid states"
+    },
+    "97": {
+      "answer": "tiga",
+      "proof": "Manhattan distance"
+    },
+    "100": {
+      "answer": "dua",
+      "proof": "stop after fourth"
+    }
+  }
+}

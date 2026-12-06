@@ -1,0 +1,56 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "76c978691ea2d65d7f7cc62e001ead85035a7286d594b9993319a72cc63dd53e",
+  "questions_read": 100,
+  "questions_reauthored": 49,
+  "questions_retained": 51,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "d5b828f9122c2d6d380768559baa52353a95c6436b8d9897727126fd7eb5754d",
+  "findings": "All100 read;49 revised51 retained. #19 distinguish visits from unique people, #21 same baseline, #26 overlapping categories, #62/65/68/71/72/84/90 spacing and terminology, #71 hourly mean not each hour exactly equal, #74 unique visitors, #81 separate and labelled truncated axes, #85 respondent coverage not guarantee, #87 total mismatch not assign blame, #91 exactly two reports, #97 actual tally diagram. Thirteen visual diagrams confirmed, all native pixels exact. Entire 100 SD4 data08 shared IDs, no double counting.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      3,
+      7,
+      10,
+      32,
+      36,
+      40,
+      43,
+      59,
+      63,
+      72,
+      77,
+      81,
+      97
+    ],
+    "new_source_count": 13,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "701a32db00be0c379be6a9694178e56ec7a4865c59accf8a876a44e8d94c9037",
+    "media_native_sha256": "d6fab31d29ac83c67d9063ab4cbd3f2c85eda058c6fc07fddb311dc6b5c94042",
+    "media_design_sha256": "b2bf7e0df383e068b7e37c743bccafcc414c1e8dd738ba5d8d34b28bfe7bdbbb",
+    "visual_review": "Thirteen diagrams: reading4, day-axis labels, A6, baskets5, A5/B9, A4/B2 circles, fruit7/11/9, axis5 with values10/7, full/half circles, unknown scale, class/time table, three independently labelled baselines 5/0/10 endpoints9/6/12, tallies8/10/6. All values, legends, axis ticks and symbols visually confirmed.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/matematika.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33608/",
+    "guide_read": "Original RESEARCH and prior Math2025 guide Fase B Analisis Data/Peluang, unit8 sem2; tables, pictograms, unit-scale bars and comparisons. Extended relative frequencies, aggregate rates and limited survey inference as local enrichment. Shared grade4 scope retained."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct reading and comparison,30 multistep totals and changes,40 missing values, intersections, bounds, consistency, relative comparisons, survey reasoning and optimization",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique existing IDs reviewed,100 shared additional rows synchronized without double counting.",
+    "49 revised,51 retained; thirteen new diagrams.",
+    "Difficulty editorial, not empirical Olympiad calibration; advanced relative comparison and data inference are local enrichment."
+  ]
+}

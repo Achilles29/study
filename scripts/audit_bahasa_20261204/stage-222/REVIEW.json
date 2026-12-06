@@ -1,0 +1,49 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "9b6d4c9200c156d4323b73b72bfc388fb719fc8bbf1ff499366db3b566429c5d",
+  "questions_read": 100,
+  "questions_reauthored": 39,
+  "questions_retained": 61,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "4de2eb9c82298726f1e21de8a5c97f33de0f3066e50eeddfca5177e88eee58c5",
+  "findings": "All100 read,39 revised61 retained with evidence. Natural object length/mass/time tasks; #15 asks largest mass, #32 explicit nonzero ruler, #61 overlap no other overlap, #63 ends exactly at20, #66/89/90 thousand formatting and units, #69 fixed offset, #82 material loss stated as paper model, #85 abstract line, #88 different rolls, #97 simulation 24h reading after noon, #99 union and #100 simultaneous preparation and cleanup. Replace selected real routes with neutral paper/class schedule examples. No human weight/diet calculations. Six diagrams with corrected balance pans (v1 retained), all100 numeric checks including hard constraints/time.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      11,
+      18,
+      32,
+      42,
+      48,
+      59
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "e24a8a2a9d3e32c7f3c295479c6582d6e2f4db665455b180ed675a2bb03da4fa",
+    "media_native_sha256": "6f5846f29fc2d2ca8b529353d49aefeed5fa75180c3c1cd6ad40a64a86f42a0b",
+    "media_design_sha256": "d7b9eb92262c71c344907a2f21d26519311cf06117f7f0db00edffe2b5bc3d26",
+    "visual_review": "Analog 4:00; ruler0..8; ruler3..17; unequal mass scale A450/B375; analog4:00→4:20; balanced A vs 200+200+200+50g. V2 scale objects rest on pans, initial drafts retained. All inspected and native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/matematika.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33608/",
+    "guide_read": "Fase B grade3 semester2 unit6, original RESEARCH and prior Math2025 and CP/TP. BIPM SI units and SI brochure and NIST writing SI units prior research; 1m=100cm,1kg=1000g,1h=60min,1min=60s. Time local syllabus, not assertion national separate semester."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 simple units and analog time,30 conversions, differences and durations,40 overlap, fixed error, balanced objects, time across boundaries, constrained capacity and shared materials",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique existing IDs reviewed,39 revised61 retained.",
+    "Six new diagrams. No extra shared source rows.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

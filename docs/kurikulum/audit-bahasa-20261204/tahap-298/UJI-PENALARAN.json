@@ -1,0 +1,396 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "5ddd5f41918f73c5723141b332ee82964272ac4acff87e24b59a9dc70a5ef3ed",
+  "scope": "40 semantic checks; 32 original finite checks before revision; four new or adapted proofs; no empirical sensory test.",
+  "original_verifier_sha256": "fe79c6641598b673be1c882b9f65f88df18ee39156926843b520a47df88fd6ca",
+  "records": [
+    {
+      "number": 61,
+      "id": 38762,
+      "key": "D",
+      "answer": "2",
+      "reason": "Empat objek adalah semua pasangan dua ciri; setiap satu pertanyaan menyisakan dua, dua pertanyaan cukup.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 38764,
+      "key": "D",
+      "answer": "Keduanya meningkat, tetapi jumlah tambahan pengenalan lebih besar pada huruf kecil.",
+      "reason": "Kenaikan kecil 6−2=4 dan besar 9−8=1, keduanya positif tetapi berbeda.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 38766,
+      "key": "A",
+      "answer": "Biru redup dan hijau terang",
+      "reason": "Biru redup memberi ya/tidak, hijau terang tidak/ya pada dua dugaan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 38768,
+      "key": "D",
+      "answer": "Papan dan rekaman, 4 kupon",
+      "reason": "III memaksa papan, II perlu rekaman atau getaran; rekaman dua lebih murah dari getaran lima.",
+      "updated_model": {
+        "solutions": [
+          [
+            4,
+            [
+              "papan",
+              "rekaman"
+            ]
+          ],
+          [
+            7,
+            [
+              "papan",
+              "getaran"
+            ]
+          ],
+          [
+            9,
+            [
+              "papan",
+              "rekaman",
+              "getaran"
+            ]
+          ]
+        ]
+      },
+      "original_finite_aspect_rerun": true,
+      "old_model_not_applied": "Original model rerun for baseline only; superseded by independently checked new event or coverage rules."
+    },
+    {
+      "number": 65,
+      "id": 38770,
+      "key": "C",
+      "answer": "A pada jumlah waktu, B pada waktu terlama.",
+      "reason": "Jumlah A8 B9; maksimum A5 B3; pilihan berbeda menurut ukuran.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 38772,
+      "key": "B",
+      "answer": "Tanda sudah dikenali ketiganya, tetapi tugas tanggapannya berbeda atau belum dijelaskan",
+      "reason": "Ketiganya menyebut tanda; Edo diminta angkat, Lili angguk, Seno tugas belum ada.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 38774,
+      "key": "C",
+      "answer": "5",
+      "reason": "Tiga asam di ujung dan tiga manis di sisi melawan poster; paling banyak satu keliru sehingga minimum lima benar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 38776,
+      "key": "B",
+      "answer": "Minuman yang sama dengan dan tanpa petunjuk aroma, sementara warna tidak diperlihatkan pada keduanya.",
+      "reason": "Kondisi minuman dan akses warna dibuat sama; hanya informasi aroma berbeda.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 38778,
+      "key": "D",
+      "answer": "Pada kartu kata, ia mengikuti bacaan kata; hasil itu belum membuktikan ia tidak dapat membedakan kedua warna",
+      "reason": "Dua kasus kata dan tinta berbeda dijawab sesuai kata; kotak polos membuktikan ia dapat menyebut warna pada uji itu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 38780,
+      "key": "B",
+      "answer": "Hiasan dapat memengaruhi kesan panjang, tanpa perubahan panjang garis sebenarnya.",
+      "reason": "Panjang terukur tetap sama; perubahan kesan setelah hiasan ditutup mendukung pengaruh konteks visual."
+    },
+    {
+      "number": 71,
+      "id": 38782,
+      "key": "B",
+      "answer": "Bagian yang benar sama-sama tiga per empat; jumlah percobaannya berbeda",
+      "reason": "9/12 disederhanakan menjadi3/4 dan 6/8 juga3/4; selisih jumlah bukan selisih proporsi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 38784,
+      "key": "A",
+      "answer": "P; LL",
+      "reason": "P menghasilkan 0101 vs rekaman0111, satu beda LL. Q,R,S masing-masing tiga beda.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 38786,
+      "key": "B",
+      "answer": "Periksa catatan bunyi; X mungkin P atau R.",
+      "reason": "P berbeda hanya warna, R hanya bunyi; Q dua perbedaan. Gemerincing membedakan P/R.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 38788,
+      "key": "A",
+      "answer": "Pada B, saraf membawa sinyal; pada C, otak mengolah informasi tekstur.",
+      "reason": "Saraf tidak memindahkan udara dari telinga; tekstur kulit diproses sistem saraf bukan lidah."
+    },
+    {
+      "number": 75,
+      "id": 38790,
+      "key": "D",
+      "answer": "Tambahkan tunggu guru dengan huruf besar pada Q; pertahankan R.",
+      "reason": "Lela memerlukan huruf besar, Q baru berisi bagian1; rekaman R tetap lengkap untuk Damar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 38792,
+      "key": "C",
+      "answer": "Tepat 4 detik pada aturan bulat; belum tentu 4 detik jika pecahan diizinkan.",
+      "reason": "Satu-satunya bilangan bulat 3 dan7; pecahan 2,5 dan7,5 memenuhi batas dengan selisih5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 38794,
+      "key": "D",
+      "answer": "Dua jalur; setiap pasangan dari tiga jalur cukup.",
+      "reason": "Masing-masing satu jalur gagal pada satu penerima; dua jalur mana pun beririsan dengan semua himpunan akses.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 38796,
+      "key": "A",
+      "answer": "Getaran dapat dikenali lewat sentuhan pada video pertama; tidak mendengar bunyi belum membuktikan sumber berhenti.",
+      "reason": "Getaran merupakan bukti lain pada cuplikan pertama, bunyi dikenali setelah latar berkurang."
+    },
+    {
+      "number": 79,
+      "id": 38798,
+      "key": "A",
+      "answer": "Peran lampu belum terpisah dari terbuka-tutupnya wadah; samakan keadaan wadah saat membandingkan penerangan",
+      "reason": "Dua faktor berubah bersama, sebab tidak dapat ditentukan hanya dari dua kondisi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 38800,
+      "key": "C",
+      "answer": "1",
+      "reason": "Cakupan unik enam tambah enam kurang tiga adalah sembilan; satu dari sepuluh tidak tercakup.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 38802,
+      "key": "A",
+      "answer": "Pengamatan melemahkan P dan sesuai Q, tanpa mengukur seluruh cahaya yang masuk hanya dari ukuran bukaan",
+      "reason": "Bukaan berubah ketika tidak berkedip, membantah selalu tetap; tidak ada pengukuran luminositas."
+    },
+    {
+      "number": 82,
+      "id": 38804,
+      "key": "B",
+      "answer": "Ia mencampur dua jam yang berbeda; kedua rekaman sebenarnya menunjukkan selang 2 detik.",
+      "reason": "Setiap selisih internal 2; jam B bergeser tetap +3, sehingga selisih lintas jam mencampur offset.",
+      "updated_model": {
+        "correct_intervals": [
+          2,
+          2,
+          2
+        ],
+        "wrong_cross_clock": 5
+      },
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 38806,
+      "key": "D",
+      "answer": "Tingkat 5 cukup; batas P tidak lebih tinggi daripada batas Q",
+      "reason": "P dalam3/4, Q4/5; maksimum lima diperlukan, P selalu kurang atau sama.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 38808,
+      "key": "D",
+      "answer": "B saja, sebab catatan halus benar untuk kedua kain sehingga catatan aroma harus salah",
+      "reason": "Kedua kain halus; tepat satu salah memaksa bukan vanila, hanya B.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 38810,
+      "key": "C",
+      "answer": "Hasil kartu kecil dan besar pada tingkat pengalaman latihan yang sama",
+      "reason": "Perbandingan lama berubah ukuran dan pengalaman; menyamakan pengalaman memisahkan ukuran.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 38812,
+      "key": "D",
+      "answer": "Kesan dingin tadi tidak membuktikan suhu logam lebih rendah; pada keadaan kedua, logam dapat terasa lebih hangat karena panas masuk ke kulit lebih cepat",
+      "reason": "Dalam model arah panas dari suhu tinggi ke rendah; konduksi logam lebih cepat, arah berbalik saat benda lebih hangat.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 38814,
+      "key": "B",
+      "answer": "Tidak menoleh pada kejadian 2 membuktikan Bayu tidak dapat melihat lampu itu sama sekali",
+      "reason": "Kejadian tiga menunjukkan lampu dikenali dari depan; klaim ketidakmampuan mutlak dibantah."
+    },
+    {
+      "number": 88,
+      "id": 38816,
+      "key": "D",
+      "answer": "Aroma yang terus hadir dapat terasa makin lemah; kesan Lala tidak membuktikan aroma sudah hilang dari ruangan",
+      "reason": "Pengamat baru masih mencium saat Lala melemah, dan Lala kembali mengenali setelah jeda; cocok dengan adaptasi."
+    },
+    {
+      "number": 89,
+      "id": 38818,
+      "key": "A",
+      "answer": "Lampu menyala; belum diketahui siapa yang menyalakannya",
+      "reason": "Bel diam menyisakan P dan S; tanda aktif menghapus S. Pelaku tidak tercatat.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 38820,
+      "key": "C",
+      "answer": "P tampak berukuran 4 × 6, tetapi luas aslinya tetap sama dengan luas asli Q.",
+      "reason": "Lebar dan tinggi P masing-masing dikali2, luas asli P2×3=6 sama dengan Q3×2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 38822,
+      "key": "C",
+      "answer": "Bintang, bulan, lingkaran, segitiga, bulan",
+      "reason": "Balik urutan kanan, gabungkan lingkaran yang sama di tengah; urutan kiri unik.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 38824,
+      "key": "B",
+      "answer": "3; jumlah penerima pada kedua jalur sekaligus.",
+      "reason": "Irisan maksimum5 berarti cakupan minimum5 dan belum3; irisan aktual menentukan gabungan melalui 10−irisan.",
+      "updated_model": {
+        "max_not_covered": 3,
+        "aggregate_only": true
+      },
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 38826,
+      "key": "C",
+      "answer": "P–Q untuk jarak, P–R untuk latar; hasil jauh dengan latar tinggi belum diketahui.",
+      "reason": "P/Q hanya jarak berbeda, P/R hanya latar; kombinasi keduanya belum diamati."
+    },
+    {
+      "number": 94,
+      "id": 38828,
+      "key": "D",
+      "answer": "Dua kesalahan pada kartu 4–6; kartu 4 belum tentu salah",
+      "reason": "Tiga awal benar; pasangan salah45,46,56 masih mungkin, pasangan56 membiarkan nomor4 benar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 38830,
+      "key": "A",
+      "answer": "Dua kartu pertama tetap memberi bukti pengenalan lewat sentuhan; dua terakhir belum memisahkan sentuhan dari petunjuk suara",
+      "reason": "Petunjuk suara hanya muncul pada pasangan akhir; sumber jawaban pada dua itu tidak terisolasi."
+    },
+    {
+      "number": 96,
+      "id": 38832,
+      "key": "B",
+      "answer": "8",
+      "reason": "Di antara empat slot perubahan, pilih jumlah ganjil satu atau tiga; 4+4=8.",
+      "updated_model": {
+        "valid_changesets": [
+          [
+            4
+          ],
+          [
+            3
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      "original_finite_aspect_rerun": true,
+      "old_model_not_applied": "Original model rerun for baseline only; superseded by independently checked new event or coverage rules."
+    },
+    {
+      "number": 97,
+      "id": 38834,
+      "key": "D",
+      "answer": "Tanggapan kedua selesai detik 5, bukan 6; tanggapan ketiga tetap selesai detik 9.",
+      "reason": "Awal selesai3,6,9; baru tanda kedua menunggu sampai3 lalu selesai5, tanda ketiga tetap7–9.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 38836,
+      "key": "B",
+      "answer": "B–A–C, B–C–A, atau C–A–B",
+      "reason": "Dari enam permutasi, dua awal A gugur dan CBA gugur karena tengah B; sisa BAC BCA CAB.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 38838,
+      "key": "C",
+      "answer": "Pada uji lanjut, P tidak cocok dan Q lebih sesuai; belum cukup untuk menjelaskan semua kejadian masa lalu",
+      "reason": "Kode dapat diulang saat uji baru, tombol yang dijelaskan membuat tanggapan tepat; data awal tak dipastikan."
+    },
+    {
+      "number": 100,
+      "id": 38840,
+      "key": "A",
+      "answer": "Warna; keadaan tersulit menyisakan 2, sedangkan tekstur dapat menyisakan 3",
+      "reason": "Pembagian warna 2/2 memberi maksimum2, tekstur3/1 memberi maksimum3; minimaks memilih warna.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

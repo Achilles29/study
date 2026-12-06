@@ -1,0 +1,58 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "bdc92ac482144c8ffaf1b0d5d3d8c301214d850fa28e934653378c7d41b61668",
+  "questions_read": 100,
+  "questions_reauthored": 76,
+  "questions_retained": 24,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "72eb308b97751a716229edbec226ae34bff29dac66b32bbd633ea706e4f754c7",
+  "findings": "All 100 original questions, options, keys, explanations, and both old PNGs read. Use static paper art, captions, story order, accessibility, public-approved examples, readable output, correct pictogram legends and evidence boundaries. Replace planting steps, physical event/timing/location, photo redaction and physical optimization. #25 spelling segitiga, #62 story panel order, #64/73/78/84 static page cell constraints, #65 multiple changed attributes not causal certainty, #66 old legend one symbol=one conflicts with new two: new graph explicit legend, #69 wrong labels, #70 correct version rather than relabel falsely, #72 overlap2, #75 approved substitute, #80 total14 after correction, #85 contradiction, #87 two readers, #89 four content requirements, #93 three words, #95 same data different symbols, #99 worst case five paper labels with known error counts, #100 C only. No photographing people, privacy processing, system actions or physical route/schedule optimization.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      23,
+      40
+    ],
+    "detached_numbers": [
+      8,
+      66
+    ],
+    "new_numbers": [
+      8,
+      64,
+      66,
+      73,
+      80,
+      82,
+      95,
+      98
+    ],
+    "new_source_count": 8,
+    "retained_media_sha256": "2dbf10257d2a1b818172b055c37e2d53eda1a420a375a4a04321a327d146559b",
+    "detached_media_sha256": "93b39c72b46e2797fd4959c12072ad5b7a2c82976645a242190d4f435e231cb6",
+    "media_source_sha256": "98b44af9b3c0f3f13e0a60d7689df368094639298d24cd9fe2fe377599d1e2ab",
+    "media_native_sha256": "7c4270294b44ded2055e54011b0596f26934b1171e1ea26847c2250d9cfe66a1",
+    "media_design_sha256": "5f8585fe3d9c125d175214dd2a8e2c53d43ded534e27d162b0fd078557cda9c0",
+    "visual_review": "Both original PNGs and all eight new diagrams individually viewed. Validate figures, equal-cell blocks, labels, matching, pictogram symbol counts and explicit legends. Original graph retained for questions23/40; #66 correct replacement. Native/source pixels matched. All original files preserved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/informatika-dan-literasi-digital.md",
+    "source": "https://teachcomputing.org/curriculum/key-stage-1/data-and-information-pictograms",
+    "guide_read": "Local Fase A semester2 unit8 and original RESEARCH.md read. Prior Teach Computing digital writing Year1, digital photography Year2, pictograms Year2; general clear media, matching text, image and legend, not operational photography or software-specific instruction. No current legal or curricular assertion."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 clear title/label/image and audience;30 diagnosis, layout and data evidence;40 multiple constraints, count legends, finite arrangement, coverage, worst-case label inference and evidence limits",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,76 revised,24 retained. No new IDs.",
+    "Two old refs retained, two detached, eight new diagrams; original files preserved.",
+    "Static learning media only, no actual personal data, targeting, optimization or system operations.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "933aff5b2a57c5ab40bbad34047788bcb8f19d99139d21478b83dad53a739603",
+  "questions_read": 100,
+  "questions_reauthored": 84,
+  "questions_retained": 16,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "498d6f04ec92b74b5b1ed8234aee319b0e7f11fa80e328344d9fc965171ed4aa",
+  "findings": "All 100 original prompts, choices, keys, explanations and both original PNGs reviewed. Correct distinctions between physical device, instructions and content; avoid actual system probing, hardware acquisition, recording, deletion or privacy bypass. #25 distinct distractors, #38 two types vs four copies, #64 BOLA/POLA, #68 uppercase vs exact copying, #74 BATA/KAKU. #47 later display not proof of durable storage; #51 fictional catalog; #72 arrow image not physical movement; #77/80 paper costs; #79/87/96 abstract paper rules; #94 no repair or probing; #100 teacher-approved paper copies.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      24,
+      39,
+      83
+    ],
+    "detached_numbers": [
+      80
+    ],
+    "new_numbers": [
+      1,
+      10,
+      37,
+      41,
+      61,
+      64,
+      80,
+      97
+    ],
+    "new_source_count": 8,
+    "retained_media_sha256": "dea5dbf3848f6818e6823313fbcc86a25ba2c44ce1f43e01dd9c80c90132b82b",
+    "detached_media_sha256": "f42908b34c6051cce629710016ecc2047db1c3b7cded830eb3c420be16b36dd8",
+    "media_source_sha256": "7ec8dee2f7167f24fe4f6dc0fe251c9131080b3417d3632e59aa893524437d13",
+    "media_native_sha256": "c2221615f99dac609441ebcd75fab4d23f28b92914ad7bb3e10e76c0861a29db",
+    "media_design_sha256": "05ea1b44e543850332a428d9939ce9e6a2a2f46700985faf5df7c57185cd4aa7",
+    "visual_review": "Both originals and all eight new static diagrams individually viewed. Letter labels, matching matrices and cost cards checked. Source/native pixels match. One original procurement reference replaced with paper model.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/informatika-dan-literasi-digital.md",
+    "source": "https://teachcomputing.org/curriculum/key-stage-1/computing-systems-and-networks-it-around-us",
+    "guide_read": "Local Fase A semester1 Unit1 and original RESEARCH.md read. Prior Teach Computing Year2 and CS Unplugged Kidbots general concepts; paper representations only. Local enrichment, not asserted compulsory standalone subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic concept and categorization;30 comparison, multiple categories and evidence;40 matching, constraints, data/rule distinction, counterexamples and finite paper puzzles",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,84 revised,16 retained. No new IDs.",
+    "One original reference detached; eight new diagrams. Original files preserved.",
+    "No actual system testing, acquisition, recording or unauthorized action.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

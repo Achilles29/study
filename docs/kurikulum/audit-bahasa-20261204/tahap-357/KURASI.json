@@ -1,0 +1,32 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "4aa0eba83dffd18238fcb91ca542f5755ee2e93d0480e89432cae315a7d01539",
+  "questions_read": 30,
+  "questions_reauthored": 30,
+  "questions_retained": 0,
+  "original_questions_read": 30,
+  "editorial_passes": 2,
+  "content_and_editorial_readings": true,
+  "previously_reviewed_rows_preserved": 70,
+  "findings": "Read30 original prompts, options, keys and explanations; revised nine easy,nine moderate,twelve difficult. Scope, units, missing vs zero, pictogram scale, truncated axes, fair-share mean, range, updated and weighted totals, constrained distribution, prediction status and set intersection. Prior70 stage285 exactly preserved. No new media. Foundational graph and sample-summary questions shared in SD5 (18) and SD6/SMP7/SMP8 (10 each), 48 shared rows reconciled.",
+  "images": {
+    "retained_numbers": [],
+    "retained_media_sha256": "1e90b05c47c214e1efe88d9d65dcf76575c443267d826aed51b3fc547b512dc0",
+    "source_image_references": 0,
+    "new": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-04-sd/logika-dan-berpikir-kritis.md",
+    "source": "Local Fase B enrichment semester1 unit4 and RESEARCH; ABS central tendency and statistical presentation, NRICH Bird Watch on mean limits, fictional data only. No national mandatory topic claim.",
+    "support_sources": [
+      "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/measures-central-tendency",
+      "https://www.abs.gov.au/ausstats/abs%40.nsf/lookup/1500.0chapter92010",
+      "https://nrich.maths.org/problems/bird-watch"
+    ]
+  },
+  "limits": [
+    "30 newly reviewed unique IDs; previously reviewed 70 preserved exactly.",
+    "Editorial difficulty, not empirically calibrated competition items.",
+    "No empirical contest calibration; arithmetic independently enumerated."
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "afe6d7bf32b2b567dc75657839d16afedefd867cfa7e178ee7f3b7dcb5601550",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 original items recycled 10-row blocks. Old58 gives no middle strong cue although key assumes it, old14/20 ambiguity of slow versus soft, old62 assumes slow tempo not specified, old71 does not map 3 dynamic labels to 4 beats, old80 repeats image and references missing recordings, old83 light force and timing conflated, old100 assumes only final volume changed with incomplete evidence. Rewritten distinct relative volume, duration, pitch and tempo, intentional expression, accents, rests, balance, pattern constraints, evidence and accessible auditory exercises.",
+  "selected_post_reading_corrections": {
+    "4": "First stronger actual clip.",
+    "8": "First softer actual clip.",
+    "9": "Distinct distractors, fixed pitch.",
+    "12": "Three rising amplitude levels.",
+    "16": "Second strongest of three.",
+    "19": "Relative strength not discomfort.",
+    "20": "Alternating K-L.",
+    "25": "Equal same waveform.",
+    "34": "Falling amplitudes, last softer.",
+    "38": "Do not add beat.",
+    "41": "Actual LKL versus KLK groups.",
+    "48": "Only group1 has single final strong.",
+    "49": "Listener distance confounding.",
+    "54": "Last higher pitch but second stronger.",
+    "58": "Descending 4 to1.",
+    "63": "Third too early with other beats correct; move to middle and soften.",
+    "64": "Same dynamics different tempo.",
+    "67": "Explicit six counts two performances of pattern.",
+    "71": "Four distinct cards with position constraints.",
+    "76": "Actual group1 LKKL group2 LKLK.",
+    "79": "Three distinct criteria.",
+    "80": "Actual visual three sections two beats each.",
+    "82": "Reverse then invert.",
+    "84": "Actual first longer second stronger.",
+    "86": "Unique 2-3-1-4.",
+    "89": "Clear two signs from each card.",
+    "94": "Actual ascending then descending.",
+    "95": "Delete one adjacent early K.",
+    "100": "Independent discrepancies per group."
+  },
+  "audio": {
+    "manifest_sha256": "a50cd837b70f8b9ff85a2b8b3f4f04248142701dfeed68cd058fe00ea5407db1",
+    "review_sha256": "6f81e1db2141610eefa0d533e9a70705696fbf4d4f9ee6fa1d4ffde244fcaa13",
+    "mp3_files": 14,
+    "decoded_events": 59,
+    "audio_type": "original digital tones with relative amplitude, some pitch and duration variations, not real instrument recordings",
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "decoded_answer_review": {
+      "status": "decoded_answer_reference_verified",
+      "audio_manifest_sha256": "a50cd837b70f8b9ff85a2b8b3f4f04248142701dfeed68cd058fe00ea5407db1",
+      "checks": [
+        {
+          "number": 4,
+          "derived_answer": "Bunyi pertama",
+          "group_codes": [
+            "KL"
+          ],
+          "decoded_intervals": [
+            [
+              0.61
+            ]
+          ],
+          "sha256": "5082c322f1bdf340c3c541f533e25577a83fde90bdb67d8bca921408086ced96"
+        },
+        {
+          "number": 8,
+          "derived_answer": "Bunyi pertama",
+          "group_codes": [
+            "LK"
+          ],
+          "decoded_intervals": [
+            [
+              0.59
+            ]
+          ],
+          "sha256": "7d63987cccf236446a2e83d8590c6f2f440a2a12fa5bde78400335d2f9478805"
+        },
+        {
+          "number": 12,
+          "derived_answer": "makin kuat",
+          "group_codes": [
+            "LMK"
+          ],
+          "decoded_intervals": [
+            [
+              0.59,
+              0.6
+            ]
+          ],
+          "sha256": "14667a6c26896177b016a5b46967e6d21be22efad8cf8fbf7cd557221914138e"
+        },
+        {
+          "number": 16,
+          "derived_answer": "Kedua",
+          "group_codes": [
+            "LKL"
+          ],
+          "decoded_intervals": [
+            [
+              0.59,
+              0.61
+            ]
+          ],
+          "sha256": "6ab5c63d50ac1f4271eca908263bcebffe832b5f619d3fc166edb34ad01569ae"
+        },
+        {
+          "number": 20,
+          "derived_answer": "Kuat, lembut, kuat, lembut",
+          "group_codes": [
+            "KLKL"
+          ],
+          "decoded_intervals": [
+            [
+              0.61,
+              0.59,
+              0.61
+            ]
+          ],
+          "sha256": "a4cad11bc5f64653f85749d5fee17e95ec0afd125d9369a0cb50a387b1d4974f"
+        },
+        {
+          "number": 25,
+          "derived_answer": "Kedua bunyi sama kuat",
+          "group_codes": [
+            "MM"
+          ],
+          "decoded_intervals": [
+            [
+              0.6
+            ]
+          ],
+          "sha256": "04327307aad05873f4e602b9767551f12b01691bc862ce20238216875e0bc0ea"
+        },
+        {
+          "number": 34,
+          "derived_answer": "Lebih lembut",
+          "group_codes": [
+            "KML"
+          ],
+          "decoded_intervals": [
+            [
+              0.6,
+              0.61
+            ]
+          ],
+          "sha256": "8df9873f203f352536e6097bc373cff2b2e171638752bf2f712f9b09fe94969c"
+        },
+        {
+          "number": 41,
+          "derived_answer": "Kelompok kedua",
+          "group_codes": [
+            "LKL",
+            "KLK"
+          ],
+          "decoded_intervals": [
+            [
+              0.59,
+              0.61
+            ],
+            [
+              0.61,
+              0.59
+            ]
+          ],
+          "sha256": "7bd51e081c64b86ba8ef1793a5c56b5808921011ef859185987ea488186a2ab2"
+        },
+        {
+          "number": 48,
+          "derived_answer": "Kelompok pertama",
+          "group_codes": [
+            "LLLK",
+            "KLLK"
+          ],
+          "decoded_intervals": [
+            [
+              0.6,
+              0.6,
+              0.59
+            ],
+            [
+              0.61,
+              0.6,
+              0.59
+            ]
+          ],
+          "sha256": "f48d11d6f6f3f1810f2352aec0b37a518f4e34ef47dd610ca5700623659da3f7"
+        },
+        {
+          "number": 54,
+          "derived_answer": "Tidak; bunyi kedua yang lebih kuat.",
+          "group_codes": [
+            "LKL"
+          ],
+          "decoded_intervals": [
+            [
+              0.59,
+              0.61
+            ]
+          ],
+          "sha256": "263a482fffa4d40f08cd5f9c024f180cdad207c92598c7eca9c05c7e9f569441"
+        },
+        {
+          "number": 64,
+          "derived_answer": "Pola dinamika sama, kelompok kedua lebih cepat.",
+          "group_codes": [
+            "KLK",
+            "KLK"
+          ],
+          "decoded_intervals": [
+            [
+              0.81,
+              0.79
+            ],
+            [
+              0.41,
+              0.39
+            ]
+          ],
+          "sha256": "52b97d295c103af4e5e61455d1720d1325fea343e285f63c6845f5c5322e49f2"
+        },
+        {
+          "number": 76,
+          "derived_answer": "Pada kelompok pertama, tukar tingkat bunyi 3 dan 4.",
+          "group_codes": [
+            "LKKL",
+            "LKLK"
+          ],
+          "decoded_intervals": [
+            [
+              0.59,
+              0.6,
+              0.61
+            ],
+            [
+              0.59,
+              0.61,
+              0.59
+            ]
+          ],
+          "sha256": "08e14817ae3d6a4e59becb0aac09f39568aae8ff7d5d1e85499c21cde8df95b9"
+        },
+        {
+          "number": 84,
+          "derived_answer": "Bunyi pertama paling panjang; bunyi kedua paling kuat.",
+          "group_codes": [
+            "LKM"
+          ],
+          "decoded_intervals": [
+            [
+              0.79,
+              0.8
+            ]
+          ],
+          "sha256": "4f031dbd737641da7166165b23886985de80d571ab39ae1840d33b1c01c7d2fe"
+        },
+        {
+          "number": 94,
+          "derived_answer": "Rangkaian pertama naik, kedua turun.",
+          "group_codes": [
+            "LMK",
+            "KML"
+          ],
+          "decoded_intervals": [
+            [
+              0.59,
+              0.6
+            ],
+            [
+              0.6,
+              0.61
+            ]
+          ],
+          "sha256": "e11184ce3fa571c9d22f2bc3f54df74bd5f44185d36f09e5ba41f5f9798083fd"
+        }
+      ],
+      "scope": "Decoded RMS levels, onsets, durations and FFT pitch compared to reference and written key. No human listening or absolute loudness claim."
+    }
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      80
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original source opened: Urutan kuat dan lemah; AWAL pelan, TENGAH kuat, AKHIR pelan. Assign two beats per section, middle positions3,4. Source/native pixels matched."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-musik.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+    "guide_read": "Fase A lines592–615,946–1007,1023–1050 read earlier; sound exploration, beat/pitch/music patterns and reflection. Local grade1 grouping introduces strong/soft dynamics in simple everyday language. Formal advanced dynamic markings not tested.",
+    "limits": "Fourteen actual digital listening clips, decoded RMS amplitude, onset, duration and pitch verified against keys. No human audition, absolute loudness measurements or browser playback claim. Comfortable volume, no forced loud playing. Written assessment does not replace practice. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; fourteen original digital audio references added; one original image retained. Rest of bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. No original files removed."
+  ]
+}

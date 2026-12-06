@@ -9,3 +9,13 @@
 7. Bahasan diperiksa agar tidak mengandalkan letak opsi sebelum pengacakan. Tidak ada ketergantungan gambar/audio luar. Penulis belum mengimpor; [review.json](review.json) mencatat checksum untuk peninjauan pengelola utama.
 
 8. Setelah review pusat, lima butir diganti agar tidak mengulang pola materi Musik sebelumnya: pertentangan dua laporan pada satu ketukan, urutan waktu pemakaian tanda, ringkasan yang menjaga pembatas, sasaran yang berubah tanpa hasil meningkat, serta sembilan jawaban positif yang tidak berarti sembilan orang berbeda.
+
+
+<!-- language-review-20261204-264 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 66 soal direvisi dan 34 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 7 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-264.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

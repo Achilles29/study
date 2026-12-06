@@ -1,0 +1,65 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "1103ddede55cf93cb3ad303ee1e628676d7b95730e651bc0d598453b462037b9",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 originals repeat 10-row choice/explanation blocks and unsafe or implausible distractors. Old #5 splash of clean water not necessarily dirty, #71 ambiguous whether rinse completed, #94 references absent images. Revisions broaden daily hygiene, hands and nails, clothes and towels, storage, oral care, cough etiquette, accessible facilities, body boundaries and adult help. No clinical diagnosis, medication, chemical methods, pathogen-specific procedures or absolute health guarantees.",
+  "selected_post_reading_corrections": {
+    "5": "After toilet wash, even no visible dirt.",
+    "7": "Sweat/dirt specified rather than clean-water splash.",
+    "13": "Tissue for nose/mouth, dispose and clean hands.",
+    "19": "Trusted adult and ability to communicate boundaries.",
+    "22": "Include backs and between fingers.",
+    "23": "After breakfast, before bed reference.",
+    "26": "Inner elbow if no tissue, wash afterwards.",
+    "29": "Use labeled appropriate product, no mixing.",
+    "30": "Hygiene helps, no guaranteed disease prevention.",
+    "31": "Post-toilet wash again even if before meal.",
+    "34": "Labels distinguish personal tools.",
+    "43": "Dropped towel may change condition.",
+    "46": "Accessible facilities/adult support.",
+    "48": "Privacy and assistance compatible.",
+    "54": "Gentle face care and clean hands.",
+    "55": "Report tooth pain, not diagnose or treat.",
+    "57": "Personal brush dropped, ask for clean suitable one.",
+    "61": "Actual cards D-B-C-A, no invented visual.",
+    "66": "Two daily dental times individually.",
+    "68": "20 seconds applies to rubbing with soap, not total wash.",
+    "71": "Previous stages explicitly completed.",
+    "74": "Wrinkles vs cleanliness and dryness.",
+    "79": "Privacy and trusted adult help.",
+    "80": "Avoid unknown unlabeled liquids.",
+    "85": "Illness is not proof of poor hygiene.",
+    "87": "Report discomfort; no diagnosis.",
+    "90": "Trusted adult and safe place when uncomfortable.",
+    "94": "Compare written evidence, no absent illustrations.",
+    "98": "Evidence of stages, not assumption about unobserved action.",
+    "100": "Current readiness of hands, table and utensils assessed separately."
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      61
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original 1000x400 opened title Kartu cuci tangan belum urut; A Keringkan, B Sabuni dan gosok, C Bilas, D Basahi. Source/native pixels matched. New question requires reading actual letter labels."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/pjok.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33612/1/6.%20Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "PDF layout extraction previously read for Fase A lines774–797,1028–1056,1215–1290, healthy living and seeking trusted adult help, local grade1 grouping.",
+    "handwashing": "https://www.cdc.gov/clean-hands/about/index.html actual read lines39–59, key times, wet, soap, rub all surfaces for at least20 seconds, rinse, dry.",
+    "kemenkes_ctps": "https://ayosehat.kemkes.go.id/kapan-sih-waktu-yang-tepat-untuk-mencuci-tangan-pakai-sabun search extract, full open unavailable.",
+    "kemenkes_dental": "https://kemkes.go.id/app_asset/file_content_download/17169067256655eae5553985.98376730.pdf#page=373 search extract SKI2023 confirms after breakfast and before sleep; https://keslan.kemkes.go.id/view_artikel/3189/pencegahan-penyakit-gigi-dan-mulut-agar-terhindar-dari-karies-gigi search extract.",
+    "kemenkes_cough": "https://keslan.kemkes.go.id/read/3702/rsup-dr-m-djamil-ajak-pasien-terapkan-etika-batuk-dan-bersin-yang-benar actual read lines37–41 tissue/inner elbow/disposal/wash hands.",
+    "kemenkes_hygiene": "https://ayosehat.kemkes.go.id/list-perangkat-ajar/menjaga-kebersihan-diri search extract; full open unavailable.",
+    "limits": "General age-appropriate preventive hygiene, no diagnosis or treatment, product quantities, pathogen-specific or hazardous procedures. Children deserve privacy, access and adult support. No actual clinical assessment; difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. One original image retained, no files removed."
+  ]
+}

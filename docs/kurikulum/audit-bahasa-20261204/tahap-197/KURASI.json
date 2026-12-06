@@ -1,0 +1,56 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "4534498202d8da87d2bf06e6a78c88308b7a6d2299d50540d94a934a985f0e80",
+  "questions_read": 100,
+  "questions_reauthored": 11,
+  "questions_retained": 89,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "02723394f10a7fdca22c8342cd6602eb50e963eb80d259fb91c056ab461f21de",
+  "findings": "All original 100 prompts, choices, keys, explanations and original coupon kiosk PNG reviewed. Retain natural, correct fictional coupon/nominal arithmetic, price and value, expenses, change, needs, savings, possession and consent, package and bounded cost choices. Correct #1 tautological nominal prompt, #11 unnecessary location labels, #37 generic craft needs, #48 basic need/water without restriction, #49 awkward wording, #72 exhaustive minimum proof all package counts, #74 missing initial wallet condition, #76 incomplete group label not blind-purchase advice, #77 balance versus price, #84 mandatory extra fee range, #85 safe printed card packages. #61–100 independently calculate all feasible stated choices, compare minimum/maximum and evidence, verify ownership and permitted transactions. No real transactions, current prices, private family financial data, loans, investments, gambling or fraud.",
+  "images": {
+    "source_image_references": 9,
+    "kept_numbers": [
+      8,
+      9,
+      31,
+      32,
+      49,
+      55,
+      61,
+      80,
+      93
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      72,
+      85
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "b20d30d0b7f24adaaff3cb96d4c8fafeaafeb78d32d45e28b27f4bd29b28f511",
+    "detached_media_sha256": "921693328103117b7875faea26e65bda006fe196f315dd1444a0025003ef6b6f",
+    "media_source_sha256": "531879bb313af2ef03570bd1f0b45a73c74d40807d16330dde328d0db8e83af7",
+    "media_native_sha256": "6615e184d0e9f45d6279b8ee0f33ea6f0dab2d0a0db51f2606dd3b6c5d17fb49",
+    "media_design_sha256": "dd39e79eb39ff14afc487d684fbe85d0cf53abd2064f1a3738582a6695ec389f",
+    "visual_review": "Original kiosk A pencil2, B eraser3, C book6, D two pencils3 and stock/whole package conditions inspected. Two new static fictional coupon package images viewed; counts and prices match. No reproduction of actual banknote, actual prices or transaction. Source/native pixels matched, originals preserved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/pengayaan-sosial-olimpiade-ips.md",
+    "source": "https://www.bi.go.id/id/rupiah/cinta-bangga-paham-rupiah/default.aspx",
+    "guide_read": "Local Fase A semester2 unit5 and prior local SD2 mathematics scope, original RESEARCH.md read. Prior BI Cinta Bangga Paham Rupiah general value/payment/saving concepts. Fictional coupon arithmetic and needs, no current prices, financial products, real transaction advice or private finances."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic value, needs and change;30 comparisons, savings and package totals;40 constrained arithmetic, minimum cost, multiple conditions, conditional ranges and consent",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,11 revised,89 retained. No new IDs.",
+    "Nine original references retained and two new static package illustrations. Files preserved.",
+    "Fictional coupon arithmetic and generalized money literacy only; no current financial advice, real transactions, private finances or gambling.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

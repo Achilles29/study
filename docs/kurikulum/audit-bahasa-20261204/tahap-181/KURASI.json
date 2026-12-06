@@ -1,0 +1,57 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "8da4c325b6fb7453155389bb4694f8ece713ba13fc12fa6f38c2235beffec127",
+  "questions_read": 100,
+  "questions_reauthored": 59,
+  "questions_retained": 41,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "da8eeeba41842a6b21e69e6997d66a02ea91d1210f3b467e36672fde320a29fe",
+  "findings": "100 original prompts, options, keys, explanations and all three original diagrams reviewed. Separate advertising, fiction, explanation, evidence, preference, author and copier. Replace physical location, occupancy, real-scale inference and experiment optimization with static printed symbols, artwork and fictional versions. #33/70 edition-aware counts, #64 ratio of printed colored cells only, #65 counterexample, #68 three claims, #69 authorship and consent, #75/92 confounding without optimization, #76 two permutations, #83 both origin and scope, #84 overlap 3–5 fictional cards, #89 union 4–6, #93 six source-pair possibilities, #95 fictional diary time reference, #97 tie, #100 two supported claims. #21/26/68/100 original simple illustrations retained; #64 old scale image reference detached. No profiling or real-world measurements.",
+  "images": {
+    "source_image_references": 5,
+    "kept_numbers": [
+      21,
+      26,
+      68,
+      100
+    ],
+    "detached_numbers": [
+      64
+    ],
+    "new_numbers": [
+      33,
+      64,
+      65,
+      76,
+      84,
+      97
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "e8aa3e18380ea0248b8d6a68ab29a9c610a95153f519ba8395983c3e8c8ce19a",
+    "detached_media_sha256": "32f143872e95fccbd82b5f50cb1c180b758f4ec6a8e243bdbc022f9d3b074726",
+    "media_source_sha256": "873f48f335b13b0531b5ff83a84be3231136a6c5c8eae95b09ff64a849a47694",
+    "media_native_sha256": "11602720316714d8015658b1d12113563717fe1871ea5175caa261d48f06654a",
+    "media_design_sha256": "453d4fab9628dfb4436aba9b4861975976308e7e9c35b929a3bba5228c64dc11",
+    "visual_review": "All three original PNGs and six new diagrams viewed individually, verify count of colored cells, stars, labels, shape versions and equal-cell lengths; source/native pixels matched. One original reference replaced, file retained.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/informatika-dan-literasi-digital.md",
+    "source": "https://www.esafety.gov.au/educators/classroom-resources/mighty-heroes/investigating-the-truth-a-mighty-heroes-resource",
+    "guide_read": "Local Fase A semester2 unit5 and original RESEARCH.md read. Previous eSafety lower primary evidence and adult-support principles; Media Smart An Introduction to Advertising age7–11 general intent and source description, not legal authority. No primary source claims of current law."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 facts, opinion and type of source;30 context, comparison and partial evidence;40 multiple claims, counterexample, independent sources, finite bounds and attribution",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,59 revised,41 retained. No new IDs.",
+    "Four original refs retained, one detached, six new diagrams; original files preserved.",
+    "Static symbols and fictional text, no real-person inference, measurement or targeted searching.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

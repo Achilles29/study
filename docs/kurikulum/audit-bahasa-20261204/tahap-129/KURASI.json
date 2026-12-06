@@ -1,0 +1,55 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "c8620155814d134ccc6cc5bf96268441ee29e392f4f911843e6d84f0ce32b5fb",
+  "questions_read": 100,
+  "questions_reauthored": 64,
+  "questions_retained": 36,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "dd39f29a659f99db97ea1821075b3e111c9f2f7d62310b23d9e6040c4776de81",
+  "findings": "All100 original prompts, options, keys and explanations individually read. 36 prior valid items retained;64 revised for natural conversations, more plausible alternatives, distinction between memorizing and applying values, limits of evidence, multi-condition fair distribution, participation, mutually agreed roles and respect. #9 and #48 require reading symbols; #41 and #90 explicitly show values interrelate rather than one exclusive sila; #97 distinguishes copies of learning cards from national emblem. Six new illustrations and six retained original media references verified.",
+  "images": {
+    "source_image_references": 6,
+    "kept_numbers": [
+      3,
+      9,
+      35,
+      48,
+      61,
+      97
+    ],
+    "new_numbers": [
+      31,
+      58,
+      70,
+      74,
+      79,
+      81
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "f6ad22c88d5193bb0d5a2241cae1270106a054252a0e9dc7c059350c4b712120",
+    "media_source_sha256": "47e39d1459d40c956af171989799de66305ae82709605149cb3bcd1add5c3721",
+    "media_native_sha256": "68c506919298143f643986710e8132b48f71900d5ffe8f9d12fe659b506ce859",
+    "media_design_sha256": "27ac68e6e24846ecc9acc7b56d8d8c0f4eb75c95ed32ed6d489e57ca17e2b22f",
+    "visual_review": "Original learning cards viewed: A star, B bull head, C rice/cotton, D chain, E banyan. Six new original illustrations viewed on two contact sheets: film dialogue, three player cards and one reserve, four children/three tools, two game capacities, three discussion statements, book features/time/ownership. Source and native pixels identical. All old refs kept.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/pendidikan-pancasila.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33626/1/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Earlier stage25 Panduan Pendidikan Pancasila2025 lines240–244,1666–1700,1769–1800: Fase A recognition Pancasila and symbols, practice values in family and daily life; grade2 local semester1 unit01. Earlier official June2026 clarification only religious CP changes. Local sequence not national chapter mandate."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 principles, names, symbols and basic everyday decisions;30 evidence, intentions, participation and different needs;40 multiple constraints, time, roles, consent, fair opportunity and combined values",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 64 revised and 36 retained without version change. No new questions.",
+    "Six original learning-card references kept; six new original illustrations. No original files removed.",
+    "Illustration is pedagogic, not official full national emblem. Values overlap and cannot be treated as exclusive action categories.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

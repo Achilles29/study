@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+  "questions_read": 100,
+  "questions_reauthored": 36,
+  "questions_retained": 64,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "68c5b6ab9aa910b8b56a97f18ec3ed104f8fa373d1708c9534448f3c5b20568e",
+  "findings": "All100 read;36 revised64 retained. #4 clearer definition, #23 unambiguous square, #24 simple polygon, #30 angle not corner shape, #38 explicitly exact coverage, #46 paper craft border, #54 genuine rearrangement, #56 identical units, #65/66/67 corner/edge/hole, #70 checkerboard parity, #78/92 abstract token on toy grid, #83/84 distinguish cutting and regions, #87 count four within-row and four between-row shared pairs, #92 and #95 spacing, #94 abstract polygon rather than physical garden, #100 include hole boundaries. Ten diagrams visually reviewed and exact native pixels. 81 shared SD4 records, not counted twice.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      15,
+      34,
+      47,
+      65,
+      66,
+      67,
+      70,
+      76,
+      85,
+      99
+    ],
+    "new_source_count": 10,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "92649b124778da5b140e17adebb4ad69823e9c9f8967d36244c500242d3a0652",
+    "media_native_sha256": "7adc8e41f35fc963dadcba63ee5496caf57c8c56cc9dd950bdf4ea80d880fdcb",
+    "media_design_sha256": "e2441241004a39027fae1a4994168dccf9085e3a4ee0fa258e50af984acdb78b",
+    "visual_review": "Ten diagrams: square diagonal; two squares each3cm; L triomino; single corner/edge/center removed; checkerboard opposite corners removed with cross marks; two diagonal colors and top row; mirror asymmetry; cross union. Counts, lines and colors match questions.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/matematika.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33608/",
+    "guide_read": "Original RESEARCH and prior Math2025 guide Fase B geometry/area, grade3 semester2 unit7; perimeter as local early enrichment (explicit national perimeter Fase C), positive integer dimensions, shape composition and area by unit squares. Shared grade4 scopes preserved."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 properties and direct area/length,30 multi-step comparison and composition,40 counting, area/edge invariants, parity, optimization, symmetry, packing, finite cases",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique existing IDs reviewed,81 shared additional rows synchronized without double counting.",
+    "36 revised,64 retained; ten new diagrams.",
+    "Difficulty editorial, not empirical Olympiad calibration; perimeter is local early enrichment."
+  ]
+}

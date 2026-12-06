@@ -1,0 +1,250 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 30,
+  "plan_sha256": "05538e139b6a9393dc02cc4b94393ae5fa8935330addc391c7a2eb72632e4356",
+  "scope": "30 independent arithmetic / factor / enumeration checks; human editorial review across all 30. No empirical contest calibration.",
+  "records": [
+    {
+      "number": 22,
+      "id": 69202,
+      "model_result": "[7]",
+      "answer": "7",
+      "key": "D",
+      "reason": "Only 7 has two positive factors."
+    },
+    {
+      "number": 23,
+      "id": 69204,
+      "model_result": "[1]",
+      "answer": "1 hanya mempunyai satu faktor positif",
+      "key": "B",
+      "reason": "One distinct divisor excludes primality."
+    },
+    {
+      "number": 24,
+      "id": 69206,
+      "model_result": "[2]",
+      "answer": "2",
+      "key": "B",
+      "reason": "Even primes: only 2."
+    },
+    {
+      "number": 25,
+      "id": 69208,
+      "model_result": "[(1, 11)]",
+      "answer": "1 × 11",
+      "key": "C",
+      "reason": "Unordered factor pair enumeration."
+    },
+    {
+      "number": 26,
+      "id": 69210,
+      "model_result": "(15, True, True)",
+      "answer": "15 = 3 × 5",
+      "key": "B",
+      "reason": "Nontrivial factor pair proves composite."
+    },
+    {
+      "number": 27,
+      "id": 69212,
+      "model_result": "[13]",
+      "answer": "13",
+      "key": "D",
+      "reason": "No eligible divisor for 13."
+    },
+    {
+      "number": 28,
+      "id": 69214,
+      "model_result": "[4]",
+      "answer": "4",
+      "key": "A",
+      "reason": "Sole integer between 3 and 5 is composite."
+    },
+    {
+      "number": 29,
+      "id": 69216,
+      "model_result": "13",
+      "answer": "13",
+      "key": "A",
+      "reason": "12 composite; 13 prime."
+    },
+    {
+      "number": 30,
+      "id": 69218,
+      "model_result": "[1, 17]",
+      "answer": "prima",
+      "key": "D",
+      "reason": "Rectangle pairing yields exactly two factors."
+    },
+    {
+      "number": 52,
+      "id": 69220,
+      "model_result": "(1, False, 21)",
+      "answer": "21 = 3 × 7, jadi ganjil tetapi bukan prima.",
+      "key": "A",
+      "reason": "Odd composite counterexample greater than one."
+    },
+    {
+      "number": 53,
+      "id": 69222,
+      "model_result": "[10, 12, 14, 15, 16, 18, 20]",
+      "answer": "7",
+      "key": "D",
+      "reason": "Seven unmarked integer cards."
+    },
+    {
+      "number": 54,
+      "id": 69224,
+      "model_result": "[2, 3, 7]",
+      "answer": "2, 3, 7",
+      "key": "C",
+      "reason": "Prime divisors of 42."
+    },
+    {
+      "number": 55,
+      "id": 69226,
+      "model_result": "59",
+      "answer": "59",
+      "key": "B",
+      "reason": "17+19+23=59."
+    },
+    {
+      "number": 56,
+      "id": 69228,
+      "model_result": "(6, 5)",
+      "answer": "1",
+      "key": "A",
+      "reason": "Six composites minus five primes."
+    },
+    {
+      "number": 57,
+      "id": 69230,
+      "model_result": "(5, [1, 2, 1, 4], 36)",
+      "answer": "Jika 29 mempunyai pasangan faktor selain 1 dan 29, faktor yang lebih kecil paling besar 5, karena 6 × 6 > 29.",
+      "key": "B",
+      "reason": "A nontrivial factor pair must have a smaller factor at most floor sqrt."
+    },
+    {
+      "number": 58,
+      "id": 69232,
+      "model_result": "[(3, 13), (5, 11)]",
+      "answer": "5 dan 11",
+      "key": "D",
+      "reason": "Only offered pair 5 and 11 both prime and odd smaller. 3 and 13 also satisfy but not offered."
+    },
+    {
+      "number": 59,
+      "id": 69234,
+      "model_result": "(True, 0, False)",
+      "answer": "5 membagi 35 tanpa sisa, dan 35 bukan prima.",
+      "key": "A",
+      "reason": "Prime divisor of composite 35."
+    },
+    {
+      "number": 60,
+      "id": 69236,
+      "model_result": "(23, 37)",
+      "answer": "14",
+      "key": "C",
+      "reason": "Difference 14."
+    },
+    {
+      "number": 89,
+      "id": 69238,
+      "model_result": "[(13, 29), (19, 23)]",
+      "answer": "2",
+      "key": "D",
+      "reason": "Two qualifying unordered pairs."
+    },
+    {
+      "number": 90,
+      "id": 69240,
+      "model_result": "203",
+      "answer": "203",
+      "key": "B",
+      "reason": "Complete unordered pair computation."
+    },
+    {
+      "number": 91,
+      "id": 69242,
+      "model_result": "[(25, [1, 5, 25])]",
+      "answer": "25",
+      "key": "C",
+      "reason": "Only square of prime with prime divisor sum in range."
+    },
+    {
+      "number": 92,
+      "id": 69244,
+      "model_result": "[(11, 17, 23), (17, 23, 29), (31, 37, 43)]",
+      "answer": "3",
+      "key": "C",
+      "reason": "Enumerate every possible smallest term."
+    },
+    {
+      "number": 93,
+      "id": 69246,
+      "model_result": "[3, 13]",
+      "answer": "2",
+      "key": "A",
+      "reason": "All candidates tested, both primes below 40."
+    },
+    {
+      "number": 94,
+      "id": 69248,
+      "model_result": "128",
+      "answer": "128",
+      "key": "A",
+      "reason": "Complete permutation enumeration."
+    },
+    {
+      "number": 95,
+      "id": 69250,
+      "model_result": "set()",
+      "answer": "0",
+      "key": "C",
+      "reason": "No permutation yields two valid primes."
+    },
+    {
+      "number": 96,
+      "id": 69252,
+      "model_result": "42",
+      "answer": "42",
+      "key": "D",
+      "reason": "48 fails as 49 composite."
+    },
+    {
+      "number": 97,
+      "id": 69254,
+      "model_result": "[]",
+      "answer": "Tidak ada hasil yang memenuhi",
+      "key": "A",
+      "reason": "Smallest eligible product 105; enumeration confirms."
+    },
+    {
+      "number": 98,
+      "id": 69256,
+      "model_result": "[5]",
+      "answer": "5",
+      "key": "B",
+      "reason": "Prime interval divisibility."
+    },
+    {
+      "number": 99,
+      "id": 69258,
+      "model_result": "[11, 17, 29, 41]",
+      "answer": "4",
+      "key": "A",
+      "reason": "Four first members of twin-prime pairs remain."
+    },
+    {
+      "number": 100,
+      "id": 69260,
+      "model_result": "403",
+      "answer": "403",
+      "key": "D",
+      "reason": "Enumerate pairs greater than 5 summing to 44."
+    }
+  ]
+}

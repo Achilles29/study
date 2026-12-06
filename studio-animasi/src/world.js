@@ -1,7 +1,8 @@
 import * as T from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {HDRLoader} from 'three/addons/loaders/HDRLoader.js';
-import {actorPerformance,ease} from './performance.js';
+import {actorPerformance,speechAt,ease} from './performance.js';
+import {cameraAt} from './direction.js';
 import {makeCharacter,animateCharacter,box,tube,mat,CAST} from './characters.js';
 
 // Background props need fewer segments than the close-up character faces.
@@ -92,15 +93,6 @@ export function createWorld(){
   const actors=new Map();
   const placements={bima:[-1.65,.35,1.1,.10],nara:[1.65,.35,1.1,-.10],pijar:[0,.8,.45,0],cipta:[-3.9,.35,-.1,.15],tegar:[-2.35,.35,-1.0,.10],rukun:[3.0,.35,-.9,-.12],waskita:[4.15,.35,-.1,-.15]};
   for(const c of CAST){const a=makeCharacter(c.id);const p=placements[c.id];a.root.position.set(...p.slice(0,3));a.root.rotation.y=p[3];a.home=a.root.position.clone();a.baseYaw=p[3];scene.add(a.root);actors.set(c.id,a);}
-  const demo=new T.Group();demo.position.set(0,.35,1);scene.add(demo);demo.visible=false;
-  const panel=box(demo,'#185e56',[0,2.95,-.1],[4.8,3.8,.17]);
-  const demoLabel=sign(demo,'100 keping','HARGA AWAL: Rp100.000',[0,4.55,.02],4.4,.63);
-  const demoLabels={100:demoLabel.material.map,50:textTexture('50 keping','SETELAH POTONGAN PERTAMA'),40:textTexture('40 keping','HARGA AKHIR: Rp40.000')};
-  const coins=[];
-  for(let i=0;i<100;i++){
-    const mesh=new T.Mesh(new T.CylinderGeometry(.115,.115,.055,16),mat('#edc46b',.36,.2));
-    mesh.rotation.x=Math.PI/2;mesh.scale.setScalar(.88);mesh.position.set(-1.50+(i%10)*.333,4.05-Math.floor(i/10)*.21,.06);mesh.castShadow=true;demo.add(mesh);coins.push({mesh,home:mesh.position.clone()});
-  }
   const dust=new T.Group();scene.add(dust);for(let i=0;i<25;i++)ball(dust,new T.MeshBasicMaterial({color:'#fff1b5',transparent:true,opacity:.6}),[Math.sin(i*3.7)*9,1+(i%7)*.7,Math.cos(i*2.2)*7],[.018,.018,.018]);
   let orbit={yaw:0,pitch:0,zoom:1},mode='sunset',width=1280,height=720;
   function resize(w,h){width=w;height=h;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();}
@@ -117,73 +109,67 @@ export function createWorld(){
     texture.mapping=T.EquirectangularReflectionMapping;sky=texture;scene.environment=texture;scene.backgroundBlurriness=.12;
     scene.environmentRotation.y=.7;scene.backgroundRotation.y=.7;lighting(mode);return true;
   }).catch(error=>{console.warn('Sky environment unavailable:',error.message);return false;});
-  function render(time,{shot=null,episode=null,focus=null,cameraMode='auto',gesture='idle',explore=false}={}){
-    const shotIndex=episode?.shots.findIndex(s=>s.id===shot?.id)??-1;
-    const previous=shotIndex>0?episode.shots[shotIndex-1]:null,next=episode?.shots[shotIndex+1];
-    const local=shot?time-shot.start:0,blend=previous?ease(local/.65):1;
-    const portrait=width/height<.8,teaching=!!shot?.demo;
-    const modeFor=s=>cameraMode==='auto'?(s?.camera||'wide'):cameraMode;
-    const close=!!(explore&&focus)||modeFor(shot)==='close';
-    demo.visible=teaching;
-    const positionFor=(a,s)=>{
-      const p=a.home.clone();
-      if(s?.demo){
-        const side=a.home.x<0?-1:1;p.x=side*(3.0+Math.abs(a.home.x)*.48);
-        if(a.id==='tegar')p.set(-2.2,.35,3.8);if(a.id==='rukun')p.set(2.2,.35,3.8);
-        const companion=s.listener||(s.speaker==='bima'?'nara':'bima');
-        if(a.id===s.speaker||a.id===companion){
-          const partner=actors.get(a.id===s.speaker?companion:s.speaker);
-          // Preserve the pair's left/right relationship when the speaker changes.
-          p.set(a.home.x<(partner?.home.x??0)?-1.5:1.5,a.id==='pijar'?.45:.35,4.7);
-        }
-        else if(portrait)p.x=a.home.x<0?-7:7;
+  function render(time,{shot=null,episode=null,focus=null,cameraMode='auto',gesture='idle',expression='neutral',explore=false,audition=null}={}){
+    const format=width/height<.8?'portrait':width/height>1.3?'landscape':'square';
+    const index=episode?.shots.indexOf(shot)??-1,previous=episode?.shots[index-1],next=episode?.shots[index+1];
+    const posFor=(a,s)=>new T.Vector3(...(s?.actors?.[a.id]?.position||episode?.staging?.[a.id]||a.home.toArray()));
+    const dir=explore?{type:focus&&cameraMode==='auto'?'close':cameraMode==='auto'?'wide':cameraMode,focus}:cameraAt(shot,time,format,cameraMode);
+    const pose=(direction,s)=>{
+      const f=direction.focus||s?.speaker||CAST[0].id,a=actors.get(f)||actors.values().next().value;
+      const actor=posFor(a,s),portrait=format==='portrait',square=format==='square';
+      let target=new T.Vector3(0,1.6,1),pos=new T.Vector3(0,3.4,portrait?9.5:square?10:11),lens=portrait?28:square?33:38;
+      if(['close','reaction'].includes(direction.type)){
+        target.copy(actor).add(new T.Vector3(0,a.headHome.y-.12,0));
+        pos.copy(target).add(new T.Vector3(actor.x<0?.12:-.12,.02,portrait?3.0:square?3.5:4.0));lens=portrait?40:square?44:48;
+        // Lift face into the upper half, leaving a fixed subtitle safe area.
+        target.y-=portrait?.18:square?.10:.08;
+        if(a.wings){target.y=actor.y+a.headHome.y-.1;pos.copy(target).add(new T.Vector3(0,.04,portrait?3.8:square?4.2:5.2));lens=portrait?36:square?38:34;}
+      }else if(direction.type==='two'){
+        const ids=[s?.speaker,s?.listener].filter(id=>actors.has(id));const points=ids.map(id=>posFor(actors.get(id),s));
+        if(points.length)target.copy(points.reduce((n,p)=>n.add(p),new T.Vector3()).multiplyScalar(1/points.length));
+        target.y=portrait?1.8:square?1.95:2.2;target.z=1.1;
+        pos.copy(target).add(new T.Vector3(0,.08,portrait?4.3:square?4.3:4.8));lens=portrait?32:square?38:45;
+      }else if(direction.type==='detail'){
+        target.set(0,1.9,1);pos.set(0,2.2,9);lens=35;
+      }else if(direction.type==='eye'){
+        target.set(0,1.95,1);pos.set(0,1.95,12);lens=22;
+      }else if(direction.type==='top'){
+        target.set(0,.4,1);pos.set(0,13,5);lens=30;
       }
-      return p;
-    };
-    for(const [id,a] of actors){
-      const dest=positionFor(a,shot),from=positionFor(a,previous);a.root.position.copy(previous&&!explore?from.lerp(dest,blend):dest);
-      a.root.rotation.y=a.baseYaw;
-      const listeners=[shot?.speaker,shot?.listener||(shot?.speaker==='bima'?'nara':'bima')];
-      if(previous&&local<.65)listeners.push(previous.speaker,previous.listener);
-      a.root.visible=explore&&focus?id===focus:!close||listeners.includes(id);
-      const performance=explore?{gesture:id===focus?gesture:'idle',localTime:time}:actorPerformance(id,time,shot,previous,next);
-      const targetActor=actors.get(performance.lookAt);
-      let lookX=targetActor?T.MathUtils.clamp((targetActor.home.x-a.home.x)/3,-1,1):0;
-      if(previous&&!explore){
-        const old=actorPerformance(id,previous.start+previous.duration-.001,previous),oldTarget=actors.get(old.lookAt);
-        const oldLook=oldTarget?T.MathUtils.clamp((oldTarget.home.x-a.home.x)/3,-1,1):0;
-        lookX=T.MathUtils.lerp(oldLook,lookX,blend);
-      }
-      animateCharacter(a,time,{...performance,lookX:explore?0:lookX,lookY:targetActor?Math.sign(targetActor.focusY-a.focusY)*.3:0});
-      a.root.scale.setScalar(1);
-    }
-    if(teaching){
-      const keep=shot.demo===100?100:shot.demo===50?50:40;
-      const prior=shot.id==='shot-5'||keep===40?50:100;
-      demoLabel.material.map=demoLabels[local<1.0?prior:keep];
-      coins.forEach(({mesh,home},i)=>{mesh.position.copy(home);const removed=i>=keep,progress=ease((local-.18-(i-keep)*.008)/.55);mesh.visible=i<prior&&(!removed||progress<1);mesh.scale.setScalar(.88*(removed?Math.max(.001,1-progress):1));if(removed)mesh.position.y-=progress*.4;});
-    }
-    dust.children.forEach((m,i)=>{m.position.y=1+(i%7)*.7+Math.sin(time*.7+i)*.12;});
-    const cameraPose=s=>{
-      const view=modeFor(s),target=new T.Vector3(0,1.95,1),pos=new T.Vector3(.4,1.95,portrait?16:13),lens=22;
-      if(view==='top'){pos.set(0,17,8);target.set(0,0,0);return {pos,target,lens:30};}
-      if((explore&&focus&&cameraMode==='auto')||view==='close'){
-        const a=actors.get(focus||s?.speaker)||actors.get('pijar');target.copy(positionFor(a,s)).add(new T.Vector3(0,a.focusY+.12,0));
-        target.x*=.84;pos.copy(target).add(new T.Vector3(a.home.x<0?-.25:.25,.02,portrait?6.4:6.8));return {pos,target,lens:portrait?43:42};
-      }
-      if(s?.demo&&view!=='eye'){
-        target.set(0,2.35,1);pos.set(.10,3.25,portrait?15.7:13.3);return {pos,target,lens:portrait?30:34};
-      }
+      if(direction.position)pos.set(...direction.position);if(direction.target)target.set(...direction.target);if(direction.lens)lens=direction.lens;
       return {pos,target,lens};
     };
-    let {pos,target,lens}=cameraPose(shot);
-    if(previous&&!explore&&cameraMode==='auto'){
-      const before=cameraPose(previous);pos=before.pos.lerp(pos,blend);target=before.target.lerp(target,blend);lens=T.MathUtils.lerp(before.lens,lens,blend);
+    let {pos,target,lens}=pose(dir,shot);
+    // Only author-selected moves interpolate the camera. Actor roots never slide.
+    const local=shot?time-shot.start:0;
+    if(!explore&&previous&&shot.transition?.type==='move'&&local<shot.transition.duration){
+      const before=pose(cameraAt(previous,previous.start+previous.duration-.001,format),previous),u=ease(local/shot.transition.duration);
+      pos=before.pos.lerp(pos,u);target=before.target.lerp(target,u);lens=T.MathUtils.lerp(before.lens,lens,u);
     }
-    if(explore){
-      const diff=pos.clone().sub(target),spherical=new T.Spherical().setFromVector3(diff);spherical.theta+=orbit.yaw;spherical.phi=T.MathUtils.clamp(spherical.phi+orbit.pitch,.18,1.68);spherical.radius*=orbit.zoom;pos.copy(target).add(new T.Vector3().setFromSpherical(spherical));
-    }else pos.x+=Math.sin(time*.16)*.035;
-    camera.position.copy(pos);camera.setFocalLength(lens);camera.lookAt(target);renderer.render(scene,camera);
+    if(!explore&&dir.transition==='move'&&dir.atTime>0&&local-dir.atTime<dir.duration){const before=pose(cameraAt(shot,shot.start+dir.atTime-.0001,format,cameraMode),shot),u=ease((local-dir.atTime)/dir.duration);pos=before.pos.lerp(pos,u);target=before.target.lerp(target,u);lens=T.MathUtils.lerp(before.lens,lens,u);}
+    if(explore){const spherical=new T.Spherical().setFromVector3(pos.clone().sub(target));spherical.theta+=orbit.yaw;spherical.phi=T.MathUtils.clamp(spherical.phi+orbit.pitch,.18,1.68);spherical.radius*=orbit.zoom;pos.copy(target).add(new T.Vector3().setFromSpherical(spherical));}
+    camera.position.copy(pos);camera.setFocalLength(lens);camera.lookAt(target);
+    for(const a of actors.values()){
+      a.root.position.copy(posFor(a,shot));a.root.rotation.y=a.baseYaw;
+      const close=['close','reaction'].includes(dir.type),two=dir.type==='two';
+      a.root.visible=dir.cast&&!dir.cast.includes(a.id)?false:explore&&focus?a.id===focus:dir.type==='detail'?false:close?a.id===dir.focus:two?[shot?.speaker,shot?.listener].includes(a.id):true;
+    }
+    for(const [id,a] of actors){
+      const performance=explore?{gesture:id===focus?gesture:'idle',expressions:[{name:expression,weight:1}],localTime:time,...(audition&&id===focus?speechAt(audition,time):{})}:actorPerformance(id,time,shot,previous,next);
+      const targetActor=actors.get(performance.lookAt),prop=episode?.props?.find(p=>p.id===performance.lookAt);
+      const gaze=targetActor?targetActor.root.position.clone().add(new T.Vector3(0,targetActor.headHome.y,targetActor.headHome.z)):prop?.position?new T.Vector3(...prop.position):performance.lookAt==='camera'?camera.position:null;
+      const eye=a.root.position.clone().add(new T.Vector3(0,a.headHome.y,a.headHome.z));
+      const lookX=gaze?T.MathUtils.clamp((gaze.x-eye.x)/1.5,-1,1):0,lookY=gaze?T.MathUtils.clamp((gaze.y-eye.y),-.6,.6):0;
+      animateCharacter(a,time,{...performance,lookX:explore?0:lookX,lookY});
+      const pointing=performance.actions?.find(x=>x.gesture==='point'&&x.target&&x.weight>.001),object=episode?.props?.find(p=>p.id===pointing?.target);
+      if(object?.position&&a.arms.length){
+        a.root.updateMatrixWorld(true);const side=object.position[0]>=a.root.position.x?1:0,arm=a.arms[side]||a.arms[0];
+        const aim=arm.parent.worldToLocal(new T.Vector3(...object.position)).sub(arm.position).normalize();
+        const q=new T.Quaternion().setFromUnitVectors(new T.Vector3(0,-1,0),aim);arm.quaternion.slerp(q,pointing.weight);
+        if(arm.userData.elbow)arm.userData.elbow.rotation.x=-.12;
+      }
+    }
+    dust.visible=explore;renderer.render(scene,camera);
   }
   resize(width,height);
   return {renderer,scene,camera,actors,ready,resize,render,lighting,orbit,resetOrbit(){orbit.yaw=0;orbit.pitch=0;orbit.zoom=1;},dispose(){sky?.dispose();scene.traverse(o=>{o.geometry?.dispose();});renderer.dispose();}};

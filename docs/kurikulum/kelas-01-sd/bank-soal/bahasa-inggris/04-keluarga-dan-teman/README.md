@@ -21,3 +21,17 @@ Semester 1. Berkas `impor.csv` memuat 100 soal pilihan ganda: 30 mudah, 30 sedan
 2. [Panduan Mata Pelajaran Bahasa Inggris 2025](https://repositori.kemendikdasmen.go.id/33628/1/3.%20Final%20Panduan%20Mata%20Pelajaran%20Bahasa%20Inggris_12_09_2025_Revisi%203.pdf), khususnya keterangan bahwa Bahasa Inggris diwajibkan mulai Fase B, sedangkan Fase A dapat diajarkan bila sekolah siap dan difokuskan pada pengenalan serta kemampuan lisan.
 3. [Ketentuan masa transisi Bahasa Inggris SD](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/55607998287001-Apa-itu-Program-Program-Pengembangan-Kompetensi-Guru-Sekolah-Dasar-Mengajar-Bahasa-Inggris-PKGSD-MBI): pilihan sampai tahun ajaran 2026/2027 dan wajib mulai 2027/2028.
 4. [Direktorat Sekolah Dasar — contoh modul ajar Fase A kelas 1](https://ditsd.kemendikdasmen.go.id/direktori/modul-dan-panduan): My Classroom, Let's Do It, Let's Answer the Color, dan Classroom Instruction.
+
+
+<!-- language-review-20261204-20 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. Tidak ada perubahan media.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-20.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+### Rekaman revisi
+
+Dua puluh soal menggunakan audio Inggris dengan model Piper LJSpeech (medium). Tidak ada gambar dalam paket awal atau versi ini. [Manifest](REVISI-AUDIO.json), [kurasi audio](REVISI-AUDIO-REVIEW.json), [transkripsi](REVISI-TRANSKRIPSI.json), [uji pemutar](REVISI-PEMUTAR.json). Model dan dataset dinyatakan domain publik oleh [pembuat model](https://brycebeattie.com/files/tts/) dan [sumber dataset](https://keithito.com/LJ-Speech-Dataset/). Pemeriksaan transkripsi bukan penilaian pendengaran manusia.

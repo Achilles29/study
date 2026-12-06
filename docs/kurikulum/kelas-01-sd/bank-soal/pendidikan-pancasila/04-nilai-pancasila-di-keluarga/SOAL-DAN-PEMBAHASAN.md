@@ -1,1101 +1,1103 @@
-# Soal dan pembahasan — 04-nilai-pancasila-di-keluarga
+# Nilai Pancasila di Keluarga — Pendidikan Pancasila kelas 1 SD
 
-## 1. Mudah
+Revisi bahasa 5 Desember 2026. Materi memakai situasi rumah tangga yang konkret untuk mengenal rasa syukur, toleransi, kepedulian, persatuan dalam perbedaan, musyawarah, keadilan, tanggung jawab, batas pribadi dan keselamatan. Pemahaman soal tidak menggantikan praktik serta refleksi sehari-hari.
 
-Adik kesulitan merapikan balok yang jatuh. Sikap yang baik adalah ...
+## 1. Mudah — ID 9408
 
-A. Membantu adik
-B. Menertawakan adik
-C. Menyembunyikan balok
-D. Menyuruh adik menyerah
+Dani sedang menyusun balok. Beberapa balok jatuh dan ia meminta bantuan. Apa yang dapat dilakukan saudaranya?
 
-**Kunci: A.** Membantu anggota keluarga menunjukkan sikap peduli.
+- **A.** membantu mengumpulkan balok yang jatuh
+- **B.** menyusun bangunan baru tanpa mendengarkan Dani
+- **C.** meminta Dani menghentikan permainan padahal ia ingin melanjutkan
+- **D.** mengambil balok yang jatuh untuk permainan sendiri
 
-## 2. Mudah
+**Kunci: A.** Dani meminta bantuan mengumpulkan balok. Menolong sesuai kebutuhan membuatnya tetap dapat melanjutkan usahanya.
 
-Kakak sedang bercerita. Apa sikap yang menghargainya?
+## 2. Mudah — ID 9410
 
-A. Merebut barangnya
-B. Mendengarkan dengan baik
-C. Memotong cerita terus-menerus
-D. Menutup telinga sambil mengejek
+Saat Sari bercerita tentang pengalaman di sekolah, adiknya ingin menceritakan pengalamannya juga. Apa cara agar cerita Sari tetap didengar?
 
-**Kunci: B.** Mendengarkan menunjukkan kita menghargai orang yang berbicara.
+- **A.** menceritakan keduanya pada waktu bersamaan
+- **B.** menunggu Sari selesai sebelum memulai cerita sendiri
+- **C.** memulai cerita dengan suara yang lebih keras
+- **D.** meminta Sari langsung mengakhiri ceritanya
 
-## 3. Mudah
+**Kunci: B.** Memberi kesempatan seseorang menyelesaikan cerita menunjukkan bahwa pendapat dan pengalamannya dihargai.
 
-Ibu membawa beberapa kantong belanja. Jika diminta dan aman, Bima dapat ...
+## 3. Mudah — ID 9412
 
-A. Membiarkan barang jatuh sambil tertawa
-B. Menyebarkan belanjaan
-C. Membantu membawa kantong yang ringan
-D. Menarik semua kantong dari tangan ibu
+Lina dan keluarganya mendapat makanan secukupnya untuk makan malam. Lina ingin menunjukkan rasa syukur melalui tindakan. Apa yang dapat ia lakukan sesuai kebiasaan keluarganya?
 
-**Kunci: C.** Bantuan sederhana meringankan pekerjaan keluarga.
+- **A.** mengambil makanan paling banyak agar semua melihatnya bersyukur
+- **B.** membandingkan makanannya untuk merendahkan tetangga
+- **C.** berdoa sesuai keyakinannya dan mengambil makanan secukupnya
+- **D.** hanya menghargai makanan jika merupakan makanan favorit
 
-## 4. Mudah
+**Kunci: C.** Bersyukur dapat diwujudkan melalui doa sesuai keyakinan dan menjaga agar makanan tidak terbuang sia-sia.
 
-Kakak dan adik sama-sama ingin memakai satu krayon. Apa tindakan yang baik?
+## 4. Mudah — ID 9414
 
-A. Merebutnya lebih dahulu
-B. Menyembunyikan krayon
-C. Melarang adik menggambar selamanya
-D. Bergantian memakai krayon
+Kotak krayon merupakan milik bersama. Ari sudah memakainya dan waktu gilirannya selesai. Nia menunggu giliran berikutnya. Apa yang dilakukan Ari?
 
-**Kunci: D.** Bergantian adalah cara adil saat memakai barang bersama.
+- **A.** menambah waktu sendiri tanpa berbicara kepada Nia
+- **B.** memilih semua warna terbaik dan menyimpan sisanya
+- **C.** memberikan krayon kepada orang lain meskipun giliran Nia
+- **D.** menyerahkan krayon kepada Nia sesuai kesepakatan
 
-## 5. Mudah
+**Kunci: D.** Menepati giliran memberi Nia kesempatan yang telah disepakati. Ari tetap dapat memakai krayon lagi pada waktu berikutnya.
 
-Nenek sedang beristirahat. Sikap yang menjaga kenyamanannya adalah ...
+## 5. Mudah — ID 9416
 
-A. Berbicara dengan suara pelan
-B. Menjerit dekat telinganya
-C. Menyalakan suara sangat keras
-D. Melompat di samping tempat tidurnya
+Nenek sedang tidur di kamar dekat ruang keluarga. Dika tetap ingin bermain. Kegiatan mana yang dapat ia pilih tanpa mengganggu nenek?
 
-**Kunci: A.** Suara pelan membantu orang yang sedang beristirahat.
+- **A.** menyusun puzzle dengan tenang
+- **B.** mencoba drum dekat pintu kamar
+- **C.** menonton acara dengan suara sampai ke kamar
+- **D.** mengajak nenek menjadi teman bermain saat itu
 
-## 6. Mudah
+**Kunci: A.** Permainan yang tenang memungkinkan Dika bermain sambil menghargai waktu istirahat nenek.
 
-Keluarga akan makan bersama. Apa yang dapat dilakukan anak untuk membantu?
+## 6. Mudah — ID 9418
 
-A. Mengotori makanan
-B. Menyiapkan alat makan sesuai arahan
-C. Melempar sendok ke meja
-D. Menyembunyikan piring
+Menjelang makan bersama, gelas dan sendok bersih sudah disiapkan di meja rendah. Orang tua meminta Beni membantu. Tugas yang dapat dilakukan Beni dengan aman adalah ...
 
-**Kunci: B.** Menyiapkan alat makan dengan arahan merupakan bantuan yang aman.
+- **A.** mengangkat panci masak yang masih panas
+- **B.** menata sendok sesuai tempat duduk
+- **C.** menyimpan alat makan di tempat yang belum diketahui
+- **D.** menambah tugas tanpa memahami arahan
 
-## 7. Mudah
+**Kunci: B.** Menata sendok merupakan bantuan sederhana yang dapat dilakukan dengan aman sesuai arahan.
 
-Kakak mendapat giliran bercerita lebih dahulu. Apa yang dilakukan adik sambil menunggu?
+## 7. Mudah — ID 9420
 
-A. Berteriak agar didahulukan
-B. Menyobek kertas cerita
-C. Menunggu giliran dengan tenang
-D. Memaksa kakak berhenti
+Tari belum bisa memasang ritsleting tasnya. Apa ucapan yang menghargai orang yang hendak ia mintai pertolongan?
 
-**Kunci: C.** Menunggu giliran membuat semua anggota keluarga mendapat kesempatan.
+- **A.** “Tutup tas ini sekarang, jangan lakukan hal lain!”
+- **B.** “Kalau tidak mau, tasmu akan kuambil.”
+- **C.** “Boleh minta tolong menutup tas ini?”
+- **D.** “Semua barangku harus selalu kamu rapikan.”
 
-## 8. Mudah
+**Kunci: C.** Permintaan tolong yang sopan menyampaikan kebutuhan tanpa memaksa orang lain.
 
-Ayah tidak menemukan kacamata yang biasa diletakkan di meja. Sikap peduli yang dapat dilakukan adalah ...
+## 8. Mudah — ID 9422
 
-A. Menyembunyikan kacamata
-B. Menyalahkan ayah
-C. Membiarkannya terinjak
-D. Membantu mencari sambil bertanya dengan sopan
+Paman sedang berdoa dengan tenang. Rani ingin mengambil buku yang berada di ruang sebelah. Jalur dekat paman tidak diperlukan. Apa yang sebaiknya dilakukan Rani?
 
-**Kunci: D.** Menolong mencari barang adalah bentuk kepedulian.
+- **A.** memanggil paman agar mengantar mengambil buku
+- **B.** membuat suara keras agar paman menoleh
+- **C.** menunggu di dekat paman sambil meminta ia segera selesai
+- **D.** mengambil buku melalui jalur lain dengan tenang
 
-## 9. Mudah
+**Kunci: D.** Rani tetap dapat mengambil buku tanpa mengganggu doa atau memaksa paman menghentikan ibadah.
 
-Saat saudara sedang sedih, tindakan yang baik ialah ...
+## 9. Mudah — ID 9424
 
-A. Menanyakan kabarnya dan menemani jika ia mau
-B. Mengejeknya agar berhenti sedih
-C. Memaksa mengambil barangnya
-D. Meninggalkannya sambil tertawa
+Ayu terlihat sedih setelah gambarnya sobek. Ia tidak ingin langsung bercerita. Apa yang dapat dilakukan sepupunya?
 
-**Kunci: A.** Menunjukkan perhatian dapat membuat saudara merasa didukung.
+- **A.** menawarkan menemani dan menghormati jika Ayu belum ingin bercerita
+- **B.** memaksa Ayu menjawab agar masalah cepat selesai
+- **C.** mengumumkan masalah Ayu kepada semua orang
+- **D.** mengambil gambarnya tanpa meminta izin
 
-## 10. Mudah
+**Kunci: A.** Kepedulian tidak berarti memaksa orang menceritakan perasaannya. Ia dapat menawarkan dukungan dan memberi ruang.
 
-Mainan bersama sudah selesai dipakai. Agar ruang keluarga nyaman, anak sebaiknya ...
+## 10. Mudah — ID 9426
 
-A. Menyembunyikannya di bawah karpet
-B. Mengembalikan mainan ke tempatnya
-C. Meninggalkannya di jalan
-D. Melemparkannya ke kamar orang lain
+Setelah dua anak bermain di ruang keluarga, beberapa balok berada di jalan menuju pintu. Apa tindakan yang bermanfaat bagi semua penghuni rumah?
 
-**Kunci: B.** Mengembalikan barang bersama merupakan tanggung jawab keluarga.
+- **A.** memindahkan balok ke depan pintu lain
+- **B.** mengembalikan balok ke kotak penyimpanan
+- **C.** menunggu orang lain melewati balok dulu
+- **D.** meninggalkannya karena permainan telah selesai
 
-## 11. Mudah
+**Kunci: B.** Menyimpan mainan pada tempatnya menjaga jalur berjalan tetap rapi dan dapat digunakan bersama.
 
-Ibu sedang membawa belanjaan ringan. Rani dapat membantu dengan ...
+## 11. Mudah — ID 67002
 
-A. menambah barang ke tangan ibu
-B. menghalangi pintu
-C. membawa barang yang aman sesuai kemampuannya
-D. menyembunyikan tas
+Bima suka memasak bersama orang tuanya. Lala suka membuat kerajinan. Teman mereka berkata semua anak harus mempunyai hobi yang sama. Apa jawaban yang tepat?
 
-**Kunci: C.** Bantuan disesuaikan dengan kemampuan dan keselamatan anak.
+- **A.** hobi Lala harus menggantikan hobi Bima
+- **B.** anak hanya boleh memilih hobi berdasarkan jenis kelaminnya
+- **C.** setiap anak boleh memiliki hobi berbeda dan tetap saling menghargai
+- **D.** perbedaan hobi berarti mereka tidak dapat menjadi sahabat
 
-## 12. Mudah
+**Kunci: C.** Kegemaran boleh beragam. Anak tidak perlu meniru kesukaan orang lain atau dibatasi oleh anggapan tentang jenis kelamin.
 
-Adik belum bisa membuka buku bergambar. Sikap kakak yang baik ialah ...
+## 12. Mudah — ID 67004
 
-A. membantu membukanya dengan hati-hati
-B. merobek bukunya
-C. mengejek adik
-D. menyembunyikan semua buku
+Kakek memberi Riko sebuah buku bekas yang masih bagus. Buku itu bukan buku baru. Bagaimana Riko dapat menghargai perhatian kakek?
 
-**Kunci: A.** Membantu adik merupakan tindakan peduli.
+- **A.** mengucapkan terima kasih dan menjaga buku itu
+- **B.** membandingkan harganya agar kakek merasa malu
+- **C.** meminta buku baru sebelum mengucapkan terima kasih
+- **D.** menilai bantuan kakek hanya dari harga buku
 
-## 13. Mudah
+**Kunci: A.** Menghargai perhatian tidak harus bergantung pada harga atau kebaruan barang yang diberikan.
 
-Sebelum memakai pensil kakak, Tia perlu ...
+## 13. Mudah — ID 67006
 
-A. meminta izin
-B. menyembunyikannya
-C. mematahkannya
-D. langsung mengambil diam-diam
+Nisa membutuhkan pensil. Pensil milik kakaknya ada di meja, sedangkan pensil bersama ada di kotak. Jika Nisa ingin memakai pensil kakak, apa yang perlu dilakukan?
 
-**Kunci: A.** Meminta izin menunjukkan penghargaan terhadap milik orang lain.
+- **A.** meminta izin kepada kakak terlebih dahulu
+- **B.** mengambilnya karena benda berada di ruang bersama
+- **C.** mengaku pensil itu miliknya sendiri
+- **D.** menukar pensil kakak dengan pensil lain tanpa membicarakannya
 
-## 14. Mudah
+**Kunci: A.** Barang pribadi tetap perlu izin pemiliknya. Letaknya di tempat bersama tidak membuatnya bebas diambil.
 
-Ayah sedang beristirahat. Jika ingin bermain dekat kamar, Bima sebaiknya ...
+## 14. Mudah — ID 67008
 
-A. berteriak di pintu
-B. mengetuk keras terus-menerus
-C. memilih kegiatan yang tenang
-D. memukul benda agar bising
+Reno ingin meminta bantuan membuka buku, tetapi pengasuhnya sedang berbicara dengan tamu. Buku tidak perlu dibuka segera. Apa yang dapat Reno lakukan?
 
-**Kunci: C.** Kegiatan tenang menghargai orang yang sedang beristirahat.
+- **A.** memotong pembicaraan agar segera didahulukan
+- **B.** berbicara terus tanpa memberi kesempatan orang lain
+- **C.** menunggu jeda percakapan, lalu meminta bantuan dengan sopan
+- **D.** mengambil barang tamu agar mereka berhenti bicara
 
-## 15. Mudah
+**Kunci: C.** Kebutuhan Reno dapat disampaikan ketika ada kesempatan. Karena tidak mendesak, menunggu jeda menghargai kedua orang yang berbicara.
 
-Keluarga membiasakan berdoa sesuai agamanya. Sikap kepada anggota yang sedang berdoa ialah ...
+## 15. Mudah — ID 67010
 
-A. tidak mengganggu
-B. mengejek doanya
-C. menarik bajunya
-D. mengambil perlengkapannya
+Keluarga Dini menerima tamu yang memiliki cara berdoa berbeda. Apa sikap yang menunjukkan penghargaan?
 
-**Kunci: A.** Tidak mengganggu menunjukkan penghargaan terhadap ibadah.
+- **A.** memberi kesempatan tamu berdoa sesuai keyakinannya tanpa gangguan
+- **B.** memaksa tamu mengikuti cara berdoa keluarga Dini
+- **C.** mengira cara berdoa yang berbeda harus ditertawakan
+- **D.** mengajak tamu membandingkan keyakinan untuk mencari yang harus dipermalukan
 
-## 16. Mudah
+**Kunci: A.** Setiap orang berhak menjalankan ibadah sesuai keyakinannya. Menghormati ibadah orang lain tidak mengharuskan mengikuti cara berdoanya.
 
-Sisa kue akan dibagi dengan saudara. Sikap yang baik adalah ...
+## 16. Mudah — ID 67012
 
-A. membuang bagian saudara
-B. melarang saudara makan
-C. mengambil semua diam-diam
-D. membagi sesuai kesepakatan
+Ada enam potong pepaya untuk tiga saudara. Mereka sepakat mendapat sama banyak. Jika masing-masing mendapat dua potong, bagaimana pembagiannya?
 
-**Kunci: D.** Berbagi sesuai kesepakatan menunjukkan keadilan.
+- **A.** belum adil karena saudara tertua harus mendapat lebih banyak
+- **B.** hanya sesuai bila semua potong diberikan kepada satu anak
+- **C.** belum sesuai karena semuanya harus disimpan untuk orang lain
+- **D.** sesuai kesepakatan ketiga saudara
 
-## 17. Mudah
+**Kunci: D.** Dua potong untuk setiap anak menghabiskan enam potong dan memenuhi kesepakatan pembagian sama banyak.
 
-Nisa tidak sengaja menumpahkan air. Tindakan yang bertanggung jawab ialah ...
+## 17. Mudah — ID 67014
 
-A. menyalahkan adik
-B. mengaku lalu meminta bantuan membersihkan
-C. bersembunyi
-D. meninggalkan lantai basah
+Mira tidak sengaja menjatuhkan buku cerita milik sepupunya hingga sampulnya terlipat. Apa yang menunjukkan kejujuran?
 
-**Kunci: B.** Mengaku dan membantu menangani akibatnya merupakan tanggung jawab.
+- **A.** mengatakan buku itu sudah rusak sebelum dipinjam padahal ia tahu tidak demikian
+- **B.** memberitahu sepupunya apa yang terjadi
+- **C.** menyembunyikan lipatan agar pemilik tidak melihatnya
+- **D.** mengaku belum pernah memegang buku itu
 
-## 18. Mudah
+**Kunci: B.** Menyampaikan kejadian sebenarnya menunjukkan kejujuran. Perbaikan buku dapat dibicarakan dengan pemiliknya.
 
-Saat nenek bercerita, Riko menunjukkan hormat dengan ...
+## 18. Mudah — ID 67016
 
-A. berteriak mengejek
-B. mendengarkan
-C. memotong setiap kalimat
-D. menutup buku nenek tanpa izin
+Kakek sedang menjelaskan cara memainkan permainan keluarga. Beni hendak mengajukan pertanyaan tentang aturan yang belum jelas. Kapan ia dapat bertanya?
 
-**Kunci: B.** Mendengarkan merupakan sikap menghargai orang yang berbicara.
+- **A.** ketika kakek baru mulai setiap kalimat
+- **B.** sesudah kakek menyelesaikan penjelasan bagian itu
+- **C.** setelah mengganti aturan tanpa memberi tahu
+- **D.** hanya setelah permainan selesai meskipun sebelumnya belum mengerti
 
-## 19. Mudah
+**Kunci: B.** Menunggu penjelasan bagian selesai memberi kesempatan kakek berbicara. Setelah itu Beni dapat meminta keterangan sebelum bermain.
 
-Kakak membantu mengikat tali sepatu. Ucapan yang tepat ialah ...
+## 19. Mudah — ID 67018
 
-A. bantuanmu tidak perlu dihargai
-B. kamu harus selalu melayaniku
-C. aku akan menyembunyikan sepatumu
-D. terima kasih
+Tali sepatu Sinta sulit dipasang. Kakaknya memberikan bantuan. Ucapan apa yang menunjukkan bahwa bantuan itu dihargai?
 
-**Kunci: D.** Ucapan terima kasih menghargai bantuan.
+- **A.** “Besok kamu harus mengerjakan semuanya.”
+- **B.** “Bantuanmu tidak penting bagiku.”
+- **C.** “Aku tidak perlu berterima kasih kepada keluarga.”
+- **D.** “Terima kasih sudah membantuku.”
 
-## 20. Mudah
+**Kunci: D.** Ucapan terima kasih menghargai waktu dan usaha orang yang membantu.
 
-Mainan telah dipakai bersama. Setelah selesai, anak-anak sebaiknya ...
+## 20. Mudah — ID 67020
 
-A. meninggalkannya di tangga
-B. merapikannya bersama
-C. menyembunyikan milik saudara
-D. membuangnya
+Buku cerita dipakai bergantian oleh penghuni rumah. Setelah selesai membaca, Dodi meletakkannya di rak yang telah disepakati. Nilai yang paling langsung ditunjukkan oleh tindakan menjaga barang bersama itu ialah ...
 
-**Kunci: B.** Merapikan bersama menjaga ruang dan barang keluarga.
+- **A.** memaksakan kehendak
+- **B.** tanggung jawab
+- **C.** mementingkan diri sendiri
+- **D.** mengabaikan kebutuhan orang lain
 
-## 21. Mudah
+**Kunci: B.** Dodi menjaga buku dan mengembalikannya agar anggota keluarga lain bisa menemukannya. Ia menjalankan tanggung jawab terhadap barang bersama.
 
-Adik sedang sedih karena gambarnya robek. Sikap yang peduli ialah ...
+## 21. Mudah — ID 67022
 
-A. menertawakannya
-B. merobek gambar lain
-C. menenangkan dan menawarkan bantuan
-D. mengatakan ia tidak boleh menggambar lagi
+Sebelum memilih permainan, anggota keluarga mendengarkan usul satu demi satu. Kegiatan mencari pilihan bersama dengan berbicara dan saling mendengarkan itu disebut ...
 
-**Kunci: C.** Perhatian dan bantuan menunjukkan kepedulian.
+- **A.** perlombaan suara
+- **B.** hukuman
+- **C.** musyawarah
+- **D.** perebutan giliran
 
-## 22. Mudah
+**Kunci: C.** Musyawarah merupakan cara membicarakan persoalan dan mengambil keputusan bersama dengan menghargai pendapat.
 
-Saat keluarga menentukan tempat duduk, setiap orang dapat ...
+## 22. Mudah — ID 67024
 
-A. menutup telinga sepanjang pembicaraan
-B. mengejek usul lain
-C. menyampaikan usul dengan sopan
-D. memaksa semua mengikuti dirinya
+Keluarga mencari tempat makan bersama. Riko ingin duduk di tempat yang tidak terlalu ramai karena adiknya mudah terganggu suara bising. Apa ucapan yang menyampaikan usul dengan sopan?
 
-**Kunci: C.** Usul yang sopan mendukung musyawarah sederhana.
+- **A.** “Semua harus menuruti tempat pilihanku.”
+- **B.** “Aku tidak akan mendengar usul yang lain.”
+- **C.** “Bagaimana jika kita memilih tempat yang lebih tenang?”
+- **D.** “Tempat yang berbeda dari pilihanku pasti buruk.”
 
-## 23. Mudah
+**Kunci: C.** Usul disampaikan sebagai ajakan untuk dipertimbangkan bersama, bukan perintah yang meniadakan pendapat lain.
 
-Raka bersalah mengambil mainan tanpa izin. Ia sebaiknya ...
+## 23. Mudah — ID 67026
 
-A. menyembunyikannya lebih lama
-B. menuduh saudaranya
-C. merusaknya sebelum kembali
-D. mengembalikan dan meminta maaf
+Tio mengambil mainan sepupunya tanpa meminta izin. Sekarang ia ingin memperbaiki kesalahannya. Apa yang sebaiknya ia lakukan?
 
-**Kunci: D.** Mengembalikan barang dan meminta maaf memperbaiki kesalahan.
+- **A.** menyimpan mainan sampai pemilik meminta kembali
+- **B.** menyebut mainan itu barang bersama tanpa bertanya
+- **C.** meminta pemilik meminta maaf terlebih dahulu
+- **D.** mengembalikan mainan dan meminta maaf
 
-## 24. Mudah
+**Kunci: D.** Tio perlu menghormati hak pemilik mainan. Mengembalikan barang dan meminta maaf merupakan cara memperbaiki kesalahan.
 
-Kakak dan adik memiliki kegemaran berbeda. Keduanya tetap perlu ...
+## 24. Mudah — ID 67028
 
-A. saling menghargai
-B. saling mengejek
-C. memutuskan tidak boleh bermain
-D. memaksa kegemaran sama
+Nina ingin mewarnai, sedangkan paman ingin membaca. Mereka dapat memakai meja bersama jika masing-masing mempunyai ruang. Sikap yang menunjukkan kebersamaan adalah ...
 
-**Kunci: A.** Perbedaan kegemaran tidak menghapus kewajiban saling menghargai.
+- **A.** menata tempat agar kegiatan keduanya dapat dilakukan
+- **B.** meminta semua orang melakukan kegiatan Nina
+- **C.** menganggap orang yang membaca tidak boleh duduk bersama
+- **D.** menggunakan seluruh meja meskipun sisi lain kosong
 
-## 25. Mudah
+**Kunci: A.** Bekerja dan berada bersama tidak selalu berarti melakukan hal yang sama. Berbagi ruang memungkinkan kedua kegiatan tetap berlangsung.
 
-Keluarga membersihkan meja makan. Tugas yang sesuai untuk anak ialah ...
+## 25. Mudah — ID 67030
 
-A. memanjat lemari tinggi
-B. mengangkat meja berat sendiri
-C. memainkan pisau tajam
-D. merapikan sendok bersih dengan arahan
+Keluarga merapikan ruang tamu. Ada buku ringan di meja dan lemari berat yang perlu dipindahkan. Tugas mana sesuai untuk anak kelas satu?
 
-**Kunci: D.** Tugas rumah dipilih sesuai kemampuan dan keselamatan.
+- **A.** memindahkan lemari berat sendiri
+- **B.** memilih tugas hanya berdasarkan benda terbesar
+- **C.** mengambil barang yang ada di atas lemari tinggi
+- **D.** menyusun buku di tempat yang mudah dijangkau
 
-## 26. Mudah
+**Kunci: D.** Anak dapat ikut membantu melalui tugas ringan yang dapat dilakukan dengan aman. Benda berat atau tempat tinggi ditangani orang dewasa.
 
-Mira menerima hadiah kecil dari kakak. Ia menunjukkan rasa syukur dengan ...
+## 26. Mudah — ID 67032
 
-A. mengucapkan terima kasih dan merawatnya
-B. membuangnya di depan kakak
-C. merusaknya seketika
-D. menghina harganya
+Makanan untuk sepupu yang sedang berkunjung telah disiapkan di piring tersendiri sesuai arahan orang tua. Rani melihat makanan itu menarik. Apa tindakan yang menghargai kebutuhan sepupunya?
 
-**Kunci: A.** Menghargai pemberian tampak lewat ucapan dan perawatan.
+- **A.** membiarkan makanan itu untuk sepupunya dan bertanya jika ingin makanan tambahan
+- **B.** menukar makanannya tanpa meminta izin
+- **C.** mengambil bagian sepupunya karena ia sudah makan sebelumnya
+- **D.** menentukan sendiri bahwa semua piring harus sama
 
-## 27. Mudah
+**Kunci: A.** Makanan yang disiapkan untuk seseorang perlu dihargai. Bila menginginkan tambahan, Rani dapat membicarakannya dengan orang dewasa.
 
-Orang tua sedang berbicara. Jika anak perlu meminta bantuan yang tidak mendesak, ia dapat ...
+## 27. Mudah — ID 67034
 
-A. berteriak terus-menerus
-B. mengejek pembicaraan
-C. menarik semua barang
-D. menunggu jeda lalu berbicara sopan
+Adik menolong Bima mengambil buku. Besok, adik sendiri meminta bantuan menyusun pensil. Mengapa Bima boleh menawarkan bantuan jika mampu?
 
-**Kunci: D.** Menunggu jeda menunjukkan kesopanan dalam berbicara.
+- **A.** pertolongan hanya boleh datang dari anak yang lebih kecil
+- **B.** Bima harus meminta seluruh barang adik sebagai balasan
+- **C.** bantuan hanya diberikan kepada orang yang selalu mengikuti keinginan Bima
+- **D.** membantu satu sama lain menunjukkan kepedulian
 
-## 28. Mudah
+**Kunci: D.** Tolong-menolong merupakan bentuk perhatian. Seseorang dapat membantu karena peduli, bukan untuk menguasai barang atau hak orang lain.
 
-Dua saudara bergantian memakai buku. Sikap yang sesuai ialah ...
+## 28. Mudah — ID 67036
 
-A. menyerahkan buku saat giliran selesai
-B. menolak semua kesepakatan
-C. merobek halaman untuk dibagi
-D. menyimpan buku selamanya
+Dua anak sepakat memakai buku bergantian. Giliran Leli berakhir setelah membaca satu cerita. Cerita sudah selesai. Apa yang menunjukkan Leli menepati kesepakatan?
 
-**Kunci: A.** Menepati giliran menghargai hak saudara.
+- **A.** menyerahkan buku kepada saudara yang menunggu
+- **B.** membuka cerita baru tanpa membicarakannya
+- **C.** menyimpan buku sampai malam karena ia memegangnya dahulu
+- **D.** mengganti arti kesepakatan setelah giliran selesai
 
-## 29. Mudah
+**Kunci: A.** Kesepakatan menyatakan batas satu cerita. Menyerahkan buku setelah mencapai batas menghormati giliran orang lain.
 
-Nala ingin meminjam selimut adik. Apa yang perlu dihargai?
+## 29. Mudah — ID 67038
 
-A. izin dan kebutuhan adik
-B. keinginan Nala saja
-C. ukuran lemari saja
-D. warna lantai
+Ari menawarkan kepada sepupunya untuk memakai krayon hijau. Sepupunya memilih warna kuning yang juga tersedia. Apa tanggapan Ari yang menghargai pilihan sepupunya?
 
-**Kunci: A.** Meminjam perlu mempertimbangkan pemilik dan kebutuhannya.
+- **A.** menghargai pilihan warna sepupunya
+- **B.** memaksa warna hijau dipakai karena ia menawarkan lebih dahulu
+- **C.** menganggap warna kuning tidak boleh disukai anak lain
+- **D.** mengambil gambar sepupunya agar sesuai warna pilihannya
 
-## 30. Mudah
+**Kunci: A.** Pilihan warna dapat berbeda tanpa mengganggu kegiatan. Menghargai pilihan orang lain membantu belajar bersama.
 
-Roni melihat nenek mencari kacamatanya. Bantuan yang aman ialah ...
+## 30. Mudah — ID 67040
 
-A. memanjat atap
-B. membantu mencari di tempat yang dapat dijangkau
-C. membongkar listrik
-D. menyembunyikan kacamata
+Lampu ruang keluarga masih menyala setelah semua orang pindah ke ruang makan. Guru pernah menjelaskan kebiasaan hemat di rumah. Apa yang dapat dilakukan Dini jika sakelar mudah dijangkau dan aman?
 
-**Kunci: B.** Bantuan sederhana diberikan tanpa mengambil risiko.
+- **A.** menyalakan lampu ruangan lain agar sama-sama terang
+- **B.** mematikan lampu yang tidak diperlukan atau mengingatkan orang dewasa
+- **C.** membiarkan lampu menyala karena tidak sedang dipakai
+- **D.** mengubah semua lampu tanpa arahan agar rumah gelap
 
-## 31. Sedang
+**Kunci: B.** Menghemat listrik saat penerangan tidak diperlukan merupakan bentuk tanggung jawab terhadap sumber daya keluarga. Anak menggunakan sakelar yang aman atau meminta bantuan.
 
-Rara ingin bercerita, tetapi kakaknya sedang menyelesaikan kalimat. Bagaimana Rara menunjukkan hormat?
+## 31. Sedang — ID 9468
 
-A. Menarik bukunya
-B. Pergi sambil membanting pintu
-C. Menunggu kakak selesai lalu berbicara bergantian
-D. Berteriak menutupi suara kakak
+Nia meminta bantuan mencari halaman tertentu dalam buku. Raka sudah menemukannya, tetapi Nia ingin membaca sendiri. Bagaimana Raka dapat menolongnya?
 
-**Kunci: C.** Menunggu giliran memberi kesempatan kakak menyampaikan pikirannya.
+- **A.** membacakan semua halaman walaupun Nia ingin membaca sendiri
+- **B.** menentukan buku lain untuk Nia tanpa bertanya
+- **C.** membuka halaman yang dicari dan menyerahkan kembali bukunya
+- **D.** mengerjakan seluruh tugas membaca Nia
 
-## 32. Sedang
+**Kunci: C.** Bantuan yang sesuai kebutuhan memungkinkan Nia tetap berusaha sendiri. Raka cukup menunjukkan halaman yang dicari.
 
-Dua saudara ingin duduk di kursi yang sama. Ada kursi lain yang aman di dekatnya. Apa jalan yang baik?
+## 32. Sedang — ID 9470
 
-A. Mendorong saudara dari kursi
-B. Merebut kursi tanpa bicara
-C. Merusak kursi agar tak dipakai
-D. Menyepakati giliran atau memakai kursi lain
+Saat bermain di rumah sepupunya, Amir melihat buku catatan tertutup di meja. Ia ingin mengetahui isinya. Apa langkah yang menghargai pemilik buku?
 
-**Kunci: D.** Berunding atau memilih kursi lain mencegah pertengkaran.
+- **A.** membuka bagian pertama karena buku tidak dikunci
+- **B.** mengambil foto halaman agar dapat dibaca di rumah
+- **C.** memindahkan buku tanpa memberi tahu pemiliknya
+- **D.** meminta izin kepada pemilik sebelum membuka buku
 
-## 33. Sedang
+**Kunci: D.** Buku catatan dapat berisi hal pribadi. Keingintahuan tidak menggantikan izin pemiliknya.
 
-Kakek meminta bantuan mengambilkan air, tetapi gelas berada dekat kompor panas. Apa yang sebaiknya dilakukan anak?
+## 33. Sedang — ID 9472
 
-A. Memanggil orang dewasa untuk mengambilkannya
-B. Meraih gelas melewati api sendiri
-C. Mematikan kompor tanpa izin
-D. Membiarkan kakek kehausan sambil tertawa
+Dua anak membantu menata pakaian. Lia dapat melipat kain kecil, tetapi tangan Deni sedang cedera dan ia hanya bisa menunjukkan tempat penyimpanan. Bagaimana pembagian yang adil?
 
-**Kunci: A.** Menolong perlu tetap aman; orang dewasa membantu mengambil gelas dekat kompor.
+- **A.** Lia melipat, Deni menunjukkan tempat sesuai kemampuannya
+- **B.** keduanya harus melipat jumlah sama meskipun tangan Deni cedera
+- **C.** Deni bertugas melipat semuanya agar cepat membaik
+- **D.** Lia tidak diberi kesempatan membantu karena Deni belum bisa melipat
 
-## 34. Sedang
+**Kunci: A.** Keadilan dalam kerja bersama mempertimbangkan kondisi dan kemampuan. Keduanya dapat berperan tanpa memaksa Deni melakukan sesuatu yang menyulitkan tangannya.
 
-Adik belum bisa memasang puzzle. Kakaknya sudah selesai. Pilihan yang membantu adik belajar adalah ...
+## 34. Sedang — ID 9474
 
-A. Mengatakan adik pasti tidak bisa
-B. Menunjukkan satu petunjuk lalu membiarkan adik mencoba
-C. Menyelesaikan semuanya tanpa bertanya
-D. Menyembunyikan kepingan puzzle
+Keluarga sepakat memilih permainan melalui pembicaraan. Setelah semua usul didengar, mereka memilih permainan yang bukan usul Bima. Bima masih boleh menyampaikan perasaannya. Apa yang tepat dilakukan?
 
-**Kunci: B.** Petunjuk kecil membantu tanpa mengambil alih seluruh pekerjaan.
+- **A.** mengganti permainan diam-diam karena usulnya tidak dipilih
+- **B.** menghargai pilihan bersama dan mengusulkan kegiatannya untuk kesempatan lain
+- **C.** menganggap semua orang harus membatalkan kesepakatan saat itu
+- **D.** menolak mendengarkan alasan pilihan lain
 
-## 35. Sedang
+**Kunci: B.** Musyawarah bukan jaminan setiap usul akan dipilih. Pendapat Bima tetap berharga dan dapat dibahas pada kesempatan berikutnya.
 
-Saat membereskan meja, semua orang mendapat tugas. Sari selesai lebih dulu. Apa yang paling berguna?
+## 35. Sedang — ID 9476
 
-A. Mengacak barang yang sudah rapi
-B. Langsung meninggalkan meja penuh barang
-C. Bertanya apakah ada bantuan lain yang diperlukan
-D. Menyuruh orang lain mengerjakan bagiannya
+Anisa melihat gelas terletak di lantai. Ia tidak melihat siapa yang menjatuhkannya. Ketika ditanya, apa yang dapat ia sampaikan dengan jujur?
 
-**Kunci: C.** Menawarkan bantuan membuat kerja bersama lebih lancar.
+- **A.** “Gelas itu pasti dijatuhkan adik.”
+- **B.** “Tidak ada gelas di lantai.”
+- **C.** “Aku melihat gelas di lantai, tetapi tidak tahu siapa yang menjatuhkannya.”
+- **D.** “Aku tahu pelakunya karena dia pernah menjatuhkan benda lain.”
 
-## 36. Sedang
+**Kunci: C.** Anisa mengetahui keadaan gelas, bukan penyebabnya. Kejujuran mencakup mengakui informasi yang belum diketahui.
 
-Adik tidak sengaja menumpahkan air. Apa tanggapan yang baik?
+## 36. Sedang — ID 9478
 
-A. Mengejek lalu membiarkan lantai licin
-B. Mendorongnya berjalan di atas genangan
-C. Menyalahkan tanpa membantu
-D. Membantu mengeringkan dan mengingatkan agar berhati-hati
+Di rumah nenek, dua tamu menjalankan kebiasaan ibadah berbeda. Keluarga menyediakan tempat tenang bagi mereka pada waktu yang diperlukan. Sikap itu menunjukkan ...
 
-**Kunci: D.** Membersihkan genangan mengurangi bahaya dan mengingatkan dengan baik.
+- **A.** keharusan semua tamu mengganti keyakinannya
+- **B.** aturan hanya tamu tertentu boleh dihormati
+- **C.** permintaan agar semua orang beribadah dengan cara serupa
+- **D.** penghargaan terhadap keyakinan dan kebutuhan beribadah
 
-## 37. Sedang
+**Kunci: D.** Memberi kesempatan beribadah secara tenang merupakan bentuk penghormatan terhadap orang lain dan keyakinannya.
 
-Kakak meminjam pensil Citra dan lupa mengembalikannya. Bagaimana Citra dapat menyelesaikannya dengan baik?
+## 37. Sedang — ID 9480
 
-A. Meminta pensilnya kembali dengan sopan
-B. Mengambil barang lain milik kakak sebagai balasan
-C. Berteriak dan merusak pensil
-D. Tidak pernah bicara lagi kepada kakak
+Ayu ingin membaca buku bersama paman. Paman sedang menyelesaikan pekerjaan dan bersedia membaca setelahnya. Apa tanggapan Ayu yang menghargai kesediaan paman?
 
-**Kunci: A.** Permintaan sopan menyampaikan kebutuhan tanpa membalas dengan tindakan buruk.
+- **A.** menyepakati waktu kemudian dan memilih kegiatan sendiri sementara itu
+- **B.** memulai cerita sekarang meskipun paman belum dapat mendengar
+- **C.** membatalkan semua rencana tanpa mendengar kesediaannya
+- **D.** menentukan bahwa paman harus meninggalkan pekerjaan
 
-## 38. Sedang
+**Kunci: A.** Kesepakatan waktu memperhatikan keinginan Ayu serta kebutuhan paman. Menunggu dapat dilakukan dengan kegiatan lain.
 
-Keluarga ingin menentukan permainan malam ini. Satu anak mengusulkan kartu, yang lain ingin menggambar. Apa cara adil?
+## 38. Sedang — ID 9482
 
-A. Menyembunyikan kartu dan alat gambar
-B. Mendengarkan usul lalu menyepakati pilihan atau bergiliran
-C. Mengikuti anak yang berteriak paling keras
-D. Membatalkan semua permainan
+Nino dan Sari masing-masing memiliki dua potong buah. Sari ingin berbagi satu potong kepada sepupunya, sedangkan Nino belum ingin berbagi karena masih lapar. Apa sikap yang menghargai keduanya?
 
-**Kunci: B.** Mendengarkan dan membuat kesepakatan memberi ruang bagi semua.
+- **A.** Sari harus membagikan bagian Nino juga tanpa izin
+- **B.** Sari boleh berbagi bagiannya sendiri; bagian Nino tetap dihargai
+- **C.** Nino harus melarang Sari berbagi bagiannya
+- **D.** setiap anak wajib memberikan semua makanannya
 
-## 39. Sedang
+**Kunci: B.** Sari berhak memilih cara menggunakan bagiannya, dan Nino juga berhak atas bagiannya. Berbagi dapat dilakukan secara sukarela tanpa mengambil hak orang lain.
 
-Ibu sedang berbicara di telepon. Anak perlu bertanya tentang jadwal. Apa yang sebaiknya dilakukan?
+## 39. Sedang — ID 9484
 
-A. Berteriak dekat telinga ibu
-B. Memutus telepon tanpa izin
-C. Menunggu sebentar atau memberi tanda tanpa berteriak
-D. Merebut telepon
+Dodi mengira saudaranya mengambil pensilnya, tetapi ia belum memeriksa kotak pensil. Ucapan mana membantu mencari penjelasan tanpa menuduh?
 
-**Kunci: C.** Menunggu atau memberi isyarat sopan menghargai percakapan.
+- **A.** “Kamu pasti mengambil pensilku, kembalikan sekarang!”
+- **B.** “Aku tidak mau mencari karena pasti ada yang bersalah.”
+- **C.** “Kamu tahu pensilku ada di mana? Aku akan memeriksa kotaknya juga.”
+- **D.** “Mulai sekarang semua pensil di rumah milikku.”
 
-## 40. Sedang
+**Kunci: C.** Dodi dapat meminta informasi dan memeriksa tempat penyimpanan. Ia belum mempunyai bukti bahwa saudaranya mengambil pensil.
 
-Kakak memakai alat mewarnai milik bersama. Adik ingin memakainya juga. Apa langkah yang tepat?
+## 40. Sedang — ID 9486
 
-A. Mengambil paksa dari tangan kakak
-B. Menyembunyikan semua alat
-C. Mencoret gambar kakak
-D. Bertanya kapan kakak selesai lalu menunggu giliran
+Saudara Rani membantu membawa buku ke rak. Masih ada tiga buku ringan yang merupakan tugas Rani. Ia sanggup menatanya. Bagaimana Rani menghargai bantuan itu sekaligus menyelesaikan tugasnya?
 
-**Kunci: D.** Kesepakatan giliran membuat penggunaan barang bersama lebih adil.
+- **A.** meminta saudaranya selalu menyelesaikan sisa tugas
+- **B.** membiarkan buku karena sudah menerima bantuan
+- **C.** mengganti tugas saudaranya tanpa membicarakannya
+- **D.** berterima kasih dan menata sisa buku sendiri
 
-## 41. Sedang
+**Kunci: D.** Bantuan dapat meringankan tugas, tetapi tidak menghapus tanggung jawab yang masih mampu dilakukan. Rani berterima kasih dan menuntaskan bagiannya.
 
-Adik ingin bermain, tetapi kakak sedang mengerjakan tugas. Kesepakatan yang baik ialah ...
+## 41. Sedang — ID 67042
 
-A. merusak tugas kakak
-B. melarang adik bermain selamanya
-C. memaksa kakak berhenti belajar
-D. menentukan waktu bermain setelah tugas dan memilih kegiatan tenang sementara
+Ketika sepupunya kecewa karena kalah bermain, Deni menawarkan pelukan. Sepupunya mengatakan ingin duduk sendiri dahulu. Apa respons yang menghormati sepupunya?
 
-**Kunci: D.** Kesepakatan mempertimbangkan kebutuhan belajar dan bermain.
+- **A.** memeluknya walaupun ia meminta ruang sendiri
+- **B.** menuntut sepupunya segera tersenyum
+- **C.** menganggap ia harus berhenti bermain selamanya
+- **D.** menghargai permintaan itu dan tetap siap menemani bila diminta
 
-## 42. Sedang
+**Kunci: D.** Deni dapat tetap peduli sambil menghargai batas orang lain. Dukungan tidak selalu memerlukan sentuhan atau percakapan saat itu juga.
 
-Dua anak mendapat tugas merapikan mainan. Salah satunya belum mengerti tempat penyimpanan. Yang lain sebaiknya ...
+## 42. Sedang — ID 67044
 
-A. meninggalkan semua tugas
-B. mengejeknya lambat
-C. menunjukkan tempatnya lalu bekerja bersama
-D. mengerjakan sambil melarangnya belajar
+Di ruang makan ada satu teko ringan berisi air minum yang dapat diisi kembali oleh orang dewasa. Nia mendapat giliran menuangkan air untuk dirinya dan tiga anggota keluarga. Apa cara yang memperhatikan semua orang?
 
-**Kunci: C.** Petunjuk membantu pembagian tugas dapat dijalankan.
+- **A.** mengisi gelasnya sampai meluap sebelum melayani yang lain
+- **B.** membagikan air berdasarkan siapa yang pertama meminta tanpa melihat ketersediaan
+- **C.** menuangkan secukupnya dan memastikan masih tersedia untuk yang lain
+- **D.** membuang sisa air agar tidak ada yang meminta lagi
 
-## 43. Sedang
+**Kunci: C.** Menggunakan air secukupnya mempertimbangkan kebutuhan bersama. Bila kurang, keluarga dapat meminta bantuan mengisi kembali teko.
 
-Rina menemukan uang di ruang keluarga. Ia tidak tahu pemiliknya. Apa yang sebaiknya dilakukan?
+## 43. Sedang — ID 67046
 
-A. memberi tahu orang tua dan tidak langsung memakainya
-B. menuduh adik mengambil uang
-C. membeli jajanan diam-diam
-D. mengaku sebagai miliknya
+Ibu guru meminta contoh keluarga yang menggunakan musyawarah, bukan sekadar menyelesaikan pekerjaan ringan. Manakah contoh yang sesuai?
 
-**Kunci: A.** Uang yang belum jelas pemiliknya diperiksa bersama orang tua.
+- **A.** anggota keluarga membahas beberapa usul sebelum memilih tempat piknik
+- **B.** seorang anak menyapu ruang keluarga sendirian
+- **C.** kakak membantu mengikat tali sepatu adik
+- **D.** nenek menyimpan buku di rak setelah membaca
 
-## 44. Sedang
+**Kunci: A.** Musyawarah melibatkan pertukaran dan pertimbangan pendapat untuk menentukan pilihan bersama. Contoh lain merupakan tindakan baik, tetapi tidak secara langsung menunjukkan proses itu.
 
-Kakak beribadah, sedangkan adik ingin menyalakan musik keras. Apa pilihan yang menghargai keduanya?
+## 44. Sedang — ID 67048
 
-A. memilih kegiatan tenang sampai waktu yang disepakati
-B. mengganggu ibadah agar cepat selesai
-C. melarang semua musik selamanya
-D. menyembunyikan perlengkapan ibadah
+Saat berkumpul, nenek menggunakan bahasa daerah. Dita belum memahami salah satu kata. Apa yang dapat dilakukan Dita?
 
-**Kunci: A.** Kebutuhan bermain dapat diatur tanpa mengganggu ibadah.
+- **A.** meminta nenek menjelaskan artinya dengan ramah
+- **B.** meminta nenek tidak memakai bahasa daerah lagi
+- **C.** meniru kata itu hanya untuk menertawakan nenek
+- **D.** menetapkan bahwa semua anggota keluarga harus memakai cara berbicaranya
 
-## 45. Sedang
+**Kunci: A.** Bertanya dengan hormat membantu memahami bahasa yang berbeda dan mempertahankan hubungan baik di keluarga.
 
-Empat potong buah akan dibagi rata untuk dua saudara. Sikap adil ialah ...
+## 45. Sedang — ID 67050
 
-A. semua buah dibuang
-B. masing-masing mendapat dua potong
-C. satu anak mendapat empat
-D. yang lebih cepat mengambil semuanya
+Tersedia delapan kartu gambar untuk dua saudara yang sepakat mendapat sama banyak. Setelah dibagikan, Rani memiliki lima dan Rudi tiga. Apa perbaikan tanpa mengambil kartu tambahan?
 
-**Kunci: B.** Pembagian dua-dua memenuhi kesepakatan sama banyak.
+- **A.** Rudi menyerahkan satu kartu kepada Rani
+- **B.** Rani menyerahkan satu kartu kepada Rudi
+- **C.** Rani menyerahkan dua kartu kepada Rudi
+- **D.** keduanya menyerahkan satu kartu kepada orang lain
 
-## 46. Sedang
+**Kunci: B.** Memindahkan satu kartu dari bagian lima ke bagian tiga menghasilkan empat kartu untuk masing-masing anak, sesuai kesepakatan.
 
-Tia ingin menonton, tetapi keluarga sudah sepakat makan bersama dahulu. Ia perlu ...
+## 46. Sedang — ID 67052
 
-A. menyembunyikan makanan
-B. menepati kesepakatan lalu menonton pada waktunya
-C. berteriak memaksa semua menonton
-D. menyalahkan adik
+Keluarga biasanya bermain setelah makan. Hari ini orang tua meminta kegiatan ditunda karena tamu perlu berbicara di ruang keluarga. Bagaimana anak dapat memahami perubahan itu?
 
-**Kunci: B.** Menepati kesepakatan menjaga ketertiban keluarga.
+- **A.** menganggap semua kesepakatan lama tidak berlaku selamanya
+- **B.** bertanya kapan permainan dapat dimulai dan mencari kegiatan tenang sementara
+- **C.** tetap memainkan permainan bising di samping tamu
+- **D.** menolak bertanya karena hanya orang dewasa boleh menyampaikan kebutuhan
 
-## 47. Sedang
+**Kunci: B.** Anak dapat meminta keterangan dan ikut mencari waktu yang sesuai. Menghargai tamu tidak menghapus kebutuhan bermain.
 
-Ayah keliru mengira Rafi yang menumpahkan air. Rafi dapat menjelaskan dengan ...
+## 47. Sedang — ID 67054
 
-A. merusak gelas lain
-B. berbohong bahwa tidak ada air
-C. menuduh siapa pun agar cepat selesai
-D. tenang dan jujur tentang yang ia ketahui
+Sebuah buku bersama terkena noda ketika dipakai Beni. Ia telah mengatakan kejadian itu kepada keluarga, tetapi buku belum diperiksa. Apa tindakan berikutnya yang melengkapi tanggung jawabnya?
 
-**Kunci: D.** Penjelasan tenang dan jujur membantu menyelesaikan salah paham.
+- **A.** hanya mengulangi pengakuan tanpa peduli keadaan buku
+- **B.** menukar buku dengan milik orang lain diam-diam
+- **C.** memutuskan sendiri bahwa buku tidak boleh digunakan lagi oleh siapa pun
+- **D.** membicarakan cara merawat atau memperbaiki buku bersama orang dewasa
 
-## 48. Sedang
+**Kunci: D.** Kejujuran telah dilakukan. Ia dapat melengkapi tanggung jawabnya dengan membicarakan cara memperbaiki atau merawat barang.
 
-Kakak ingin semua mainan untuk dirinya karena lebih tua. Tanggapan yang tepat ialah ...
+## 48. Sedang — ID 67056
 
-A. giliran hanya untuk yang paling kuat
-B. kakak bebas mengambil semua barang
-C. usia lebih tua tidak menghapus hak adik untuk mendapat giliran
-D. adik tidak boleh memiliki mainan
+Raka dan Lia sedang mengunjungi kakek. Raka ingin membaca, Lia ingin menyusun balok. Kedua kegiatan tenang dan tempatnya cukup. Apa kesepakatan yang tidak mengorbankan pilihan salah satu?
 
-**Kunci: C.** Setiap anggota keluarga perlu diperlakukan dengan adil.
+- **A.** Lia harus membaca karena Raka mengusulkan lebih dahulu
+- **B.** Raka harus menyusun balok agar kegiatan selalu sama
+- **C.** masing-masing melakukan kegiatan pilihannya dan dapat berkumpul setelah selesai
+- **D.** keduanya berhenti bermain karena usulnya berbeda
 
-## 49. Sedang
+**Kunci: C.** Kedua kegiatan dapat berlangsung berdampingan dengan tenang. Perbedaan pilihan tidak perlu dijadikan pertengkaran.
 
-Nenek sedang kesulitan mendengar. Agar pesannya dipahami, cucu sebaiknya ...
+## 49. Sedang — ID 67058
 
-A. berbicara dari tempat yang jauh sambil membelakangi
-B. marah karena perlu mengulang
-C. mengejek nenek
-D. berbicara jelas dengan sopan sesuai kebutuhan nenek
+Tita meminta meminjam sisir pribadi sepupunya. Sepupunya menolak dan menawarkan sisir bersih yang memang disiapkan untuk tamu. Bagaimana Tita merespons?
 
-**Kunci: D.** Komunikasi disesuaikan dengan kebutuhan pendengar secara hormat.
+- **A.** mengambil sisir pribadi karena ia telah meminta izin
+- **B.** membujuk sampai sepupunya merasa terpaksa
+- **C.** menganggap penolakan itu berarti sepupu tidak peduli
+- **D.** menghargai penolakan dan menggunakan sisir lain bila diperlukan
 
-## 50. Sedang
+**Kunci: D.** Meminta izin berarti siap menerima jawaban tidak. Alternatif yang ditawarkan memungkinkan Tita memenuhi kebutuhannya tanpa melanggar batas pemilik.
 
-Mira merusakkan kotak pensil pinjaman tanpa sengaja. Apa tindakan yang tepat?
+## 50. Sedang — ID 67060
 
-A. mengembalikan diam-diam seolah tidak rusak
-B. menyembunyikan kotak itu
-C. menyalahkan pemiliknya
-D. mengaku, meminta maaf, dan membicarakan perbaikannya
+Saat membantu menata lemari, Rino melihat botol obat tergeletak di tempat yang mudah dijangkau anak kecil. Apa bantuan yang sesuai untuk anak kelas satu?
 
-**Kunci: D.** Kejujuran dan upaya memperbaiki merupakan tanggung jawab.
+- **A.** menunggu sampai ada anak yang hendak mengambilnya
+- **B.** menanyakan kepada adik apakah botol itu miliknya
+- **C.** melanjutkan menata lemari tanpa memberitahu orang dewasa
+- **D.** segera beri tahu orang dewasa agar obat diamankan
 
-## 51. Sedang
+**Kunci: D.** Obat perlu ditangani dan diamankan oleh orang dewasa. Rino membantu dengan melaporkan keadaan, bukan membuka atau memindahkan obat sendiri.
 
-Keluarga memilih permainan. Usul Riko tidak dipilih setelah semua didengar. Sikap yang baik ialah ...
+## 51. Sedang — ID 67062
 
-A. menghancurkan alat permainan
-B. mengejek semua usul
-C. menerima keputusan bersama dan ikut dengan baik
-D. menolak anggota lain boleh bicara
+Dodi telah menunggu giliran bermain sesuai aturan keluarga. Saudaranya belum menyerahkan alat permainan setelah waktunya habis. Apa yang dapat Dodi lakukan pertama kali?
 
-**Kunci: C.** Musyawarah mencakup mendengar usul dan menghargai keputusan.
+- **A.** membuat kesepakatan baru sendiri untuk mengambil semua giliran
+- **B.** mengambil alat tanpa memberi kesempatan saudaranya merespons
+- **C.** mengingatkan kesepakatan dengan sopan
+- **D.** meninggalkan semua aturan karena satu giliran terlambat
 
-## 52. Sedang
+**Kunci: C.** Mengingatkan aturan memberi kesempatan saudaranya menepati kesepakatan. Jika sulit diselesaikan, mereka dapat meminta bantuan orang dewasa.
 
-Saudara belum bisa membaca petunjuk permainan. Bantuan yang tepat ialah ...
+## 52. Sedang — ID 67064
 
-A. menertawakan kesalahannya
-B. melarangnya mencoba
-C. mengubah aturan diam-diam agar ia kalah
-D. menjelaskan petunjuk dengan sabar
+Guru meminta contoh tindakan keluarga yang membantu seseorang tetap dapat belajar. Mana yang memenuhi tujuan itu secara langsung?
 
-**Kunci: D.** Penjelasan sabar memberi kesempatan belajar.
+- **A.** anak mengambil bagian makanan sesuai kesepakatan
+- **B.** keluarga mematikan lampu yang tidak dipakai
+- **C.** sepupu menyimpan mainannya sendiri setelah bermain
+- **D.** kakak membacakan petunjuk permainan yang belum dipahami adik dan membiarkannya mencoba
 
-## 53. Sedang
+**Kunci: D.** Contoh pertama membantu adik memahami informasi dan memperoleh kesempatan mencoba. Pilihan lain baik, tetapi tidak secara langsung mengatasi kesulitan belajar seseorang.
 
-Ibu meminta anak memilih tugas ringan. Pilihan yang paling sesuai ialah ...
+## 53. Sedang — ID 67066
 
-A. mengangkat tabung gas
-B. menggoreng sendiri tanpa pendamping
-C. melipat saputangan bersih
-D. memperbaiki kabel terbuka
+Keluarga sepakat bermain di halaman. Sesaat sebelum keluar, seseorang melihat bagian halaman licin setelah hujan. Apa yang tepat dilakukan anak?
 
-**Kunci: C.** Tugas disesuaikan dengan usia dan keselamatan anak.
+- **A.** tetap bermain di bagian licin karena kesepakatan tidak boleh berubah
+- **B.** membatalkan seluruh kegiatan tanpa memberi tahu
+- **C.** memberi tahu orang dewasa dan membahas tempat bermain yang lebih aman
+- **D.** mengubah permainan menjadi perlombaan di tempat licin
 
-## 54. Sedang
+**Kunci: C.** Kesepakatan dibuat untuk kebaikan bersama. Ketika ada kondisi berbahaya, anggota keluarga dapat membahas perubahan agar kegiatan tetap aman.
 
-Beni menolak membagi tugas karena merasa semua harus dilayani. Apa yang perlu dipahami?
+## 54. Sedang — ID 67068
 
-A. setiap anggota dapat membantu sesuai kemampuannya
-B. orang tua tidak boleh beristirahat
-C. membantu selalu berarti hukuman
-D. hanya adik yang perlu bekerja
+Mira dan Beni memakai meja belajar yang sama pada dua waktu yang telah disepakati. Mira selesai lebih awal dan tidak memerlukan meja lagi. Beni sudah siap belajar. Apa tindakan yang memberi Beni kesempatan lebih awal tanpa merugikan Mira?
 
-**Kunci: A.** Kerja sama keluarga memberi peran sesuai kemampuan.
+- **A.** memberi tahu Beni bahwa meja sudah dapat dipakai lebih awal
+- **B.** tetap menahan meja kosong sampai Beni tidak punya waktu belajar
+- **C.** menaruh barang di seluruh meja supaya tidak dapat digunakan
+- **D.** mengganti jadwal Beni tanpa membicarakannya
 
-## 55. Sedang
+**Kunci: A.** Jika tidak mengganggu kebutuhan Mira, menyerahkan meja lebih awal memberi Beni kesempatan menggunakan waktu. Kesepakatan perlu dijaga dan dapat disesuaikan secara terbuka.
 
-Kakak meminta maaf setelah tidak sengaja merusak gambar. Adik dapat ...
+## 55. Sedang — ID 67070
 
-A. memukul kakak
-B. menjelaskan perasaannya dan membicarakan perbaikan
-C. membalas merusak semua buku
-D. menyembunyikan barang selamanya
+Di meja makan ada satu makanan yang menurut orang tua tidak boleh dimakan oleh sepupu karena alerginya. Raka ingin berbagi camilan. Bagaimana Raka menunjukkan kepedulian?
 
-**Kunci: B.** Perasaan dapat disampaikan tanpa membalas kerusakan.
+- **A.** menawarkan camilan sebelum memastikan jenisnya aman
+- **B.** tanya orang dewasa tentang camilan yang aman sebelum menawarkannya
+- **C.** menukar makanan sepupu tanpa memberi tahu orang tua
+- **D.** menganggap semua orang harus makan jenis camilan yang sama
 
-## 56. Sedang
+**Kunci: B.** Berbagi perlu memperhatikan kebutuhan kesehatan. Raka meminta arahan orang dewasa dan tidak menawarkan makanan yang diketahui tidak aman bagi sepupunya.
 
-Seorang anggota keluarga tidak boleh makan bahan tertentu karena alergi yang sudah diketahui orang tua. Sikap peduli ialah ...
+## 56. Sedang — ID 67072
 
-A. menukar makanannya diam-diam
-B. mengikuti arahan orang tua tentang makanannya
-C. memaksanya mencoba sebagai lelucon
-D. mengejek kebutuhannya
+Ari ingin membuat adiknya senang dengan memilihkan permainan. Adik mengatakan lebih ingin menggambar. Apa tindakan yang menunjukkan perhatian pada pilihan adik?
 
-**Kunci: B.** Kebutuhan kesehatan dihargai sesuai arahan orang dewasa.
+- **A.** memutuskan permainan Ari harus dipilih karena niatnya baik
+- **B.** menawarkan alat gambar atau menyepakati waktu bermain bersama nanti
+- **C.** menyimpan alat gambar adik supaya ia mau ikut bermain
+- **D.** mengatakan adik tidak boleh menolak bantuan
 
-## 57. Sedang
+**Kunci: B.** Perhatian ditunjukkan dengan mendengar kebutuhan orang yang ingin dibantu. Niat baik tidak memberi hak untuk memaksakan pilihan.
 
-Dua saudara bertengkar karena salah paham. Apa langkah awal yang membantu?
+## 57. Sedang — ID 67074
 
-A. memanggil teman untuk mengejek
-B. menyembunyikan barang lawan
-C. menambah tuduhan tanpa bukti
-D. berhenti saling membentak dan mendengar penjelasan
+Dini mengatakan akan mengembalikan buku sepupunya sebelum sore. Menjelang sore ia belum selesai membaca. Apa jalan yang jujur dan bertanggung jawab?
 
-**Kunci: D.** Mendengar penjelasan membantu memahami masalah.
+- **A.** mengubah janji tanpa memberitahu sepupunya
+- **B.** menganggap buku sudah menjadi miliknya karena dipinjam lama
+- **C.** mengatakan ia telah mengembalikan buku padahal belum
+- **D.** menghubungi sepupunya untuk mengembalikan buku atau meminta izin memperpanjang waktu
 
-## 58. Sedang
+**Kunci: D.** Dini dapat menepati janji atau meminta persetujuan perubahan. Ia tidak boleh mengubah kesepakatan secara sepihak.
 
-Tugas Nisa selesai lebih cepat, sedangkan adik kesulitan mengelompokkan mainan. Ia dapat ...
+## 58. Sedang — ID 67076
 
-A. menawarkan bantuan tanpa merendahkan
-B. menyembunyikan kotak penyimpanan
-C. menertawakan adik
-D. merusak hasil adik
+Dua anggota keluarga membuat hiasan bersama. Mereka menggunakan warna kesukaan yang berbeda dan sepakat menggabungkan keduanya. Apa yang ditunjukkan oleh tindakan itu?
 
-**Kunci: A.** Bantuan sukarela mendukung kerja sama keluarga.
+- **A.** mereka bekerja sama sambil tetap menghargai perbedaan pilihan
+- **B.** kerja sama hanya berhasil jika warna kesukaannya berubah menjadi sama
+- **C.** menghargai perbedaan berarti tidak perlu bekerja sama
+- **D.** hasil bersama harus menjadi milik satu orang saja
 
-## 59. Sedang
+**Kunci: A.** Persatuan tidak menuntut selera yang sama. Kesepakatan memungkinkan perbedaan menjadi bagian dari hasil bersama.
 
-Keluarga ingin bersantai tanpa mengganggu tetangga. Pilihan yang tepat ialah ...
+## 59. Sedang — ID 67078
 
-A. memperkeras suara agar semua terpaksa mendengar
-B. mengatur suara hiburan secukupnya
-C. berteriak di depan rumah tetangga
-D. memukul pagar terus-menerus
+Tomi masih ingin belajar, sedangkan keluarganya akan mendengarkan musik di ruang yang sama. Ada ruangan lain yang aman dan tersedia untuk mendengarkan musik. Apa usulan yang memenuhi keduanya?
 
-**Kunci: B.** Kenyamanan keluarga juga mempertimbangkan orang lain.
+- **A.** Tomi meninggalkan belajar agar tidak ada perbedaan kebutuhan
+- **B.** musik dapat diputar di ruangan lain sementara Tomi belajar
+- **C.** semua orang dilarang mendengarkan musik sepanjang hari
+- **D.** musik diputar lebih keras supaya Tomi berhenti membaca
 
-## 60. Sedang
+**Kunci: B.** Pindah tempat memanfaatkan ruang yang tersedia. Tomi dapat belajar tenang dan keluarga tetap menikmati musik.
 
-Raka meminjam buku lalu selesai menggunakannya. Apa yang menunjukkan kejujuran dan tanggung jawab?
+## 60. Sedang — ID 67080
 
-A. mengembalikan dalam keadaan terawat sesuai janji
-B. menyimpannya tanpa izin
-C. menghilangkan nama pemilik
-D. mengaku buku itu hadiah
+Di rumah terdapat tumpukan kertas yang sebagian masih kosong di bagian belakang. Rani memerlukan kertas untuk berlatih menggambar. Apa pilihan yang membantu menghemat bahan tanpa memakai dokumen pribadi?
 
-**Kunci: A.** Mengembalikan sesuai janji menghargai pemilik dan kesepakatan.
+- **A.** gunakan kertas yang diizinkan orang dewasa dan bagian kosongnya memang boleh dipakai
+- **B.** ambil sembarang dokumen dari meja orang lain
+- **C.** pakai kertas baru setiap kali satu garis digambar
+- **D.** buang seluruh tumpukan tanpa memeriksa apakah masih dapat digunakan
 
-## 61. Sulit
+**Kunci: A.** Memakai kembali kertas yang diizinkan dapat mengurangi pemborosan. Dokumen atau barang milik orang lain tetap memerlukan izin.
 
-Keluarga akan berangkat. Adik belum menemukan sepatu, sementara ibu sedang menggendong bayi dan kakak menyiapkan tas. Apa bantuan yang aman untuk Raka?
+## 61. Sulit — ID 9528
 
-A. Membantu adik mencari sepatu tanpa mengganggu bayi atau barang kakak
-B. Menggendong bayi sambil berlari ke luar
-C. Mengambil tas kakak lalu menyembunyikannya
-D. Menyalahkan adik dan pergi sendiri
+Dua anak hendak memakai meja keluarga. Rani harus mengerjakan tugas sebelum makan, sedangkan Riko ingin menyusun puzzle tanpa batas waktu. Meja cukup untuk satu kegiatan. Rencana mana memenuhi kedua kebutuhan dan jadwal?
 
-**Kunci: A.** Raka dapat membantu adik mencari sepatu. Ibu tetap menjaga bayi dan kakak tetap menyiapkan tas.
+- **A.** Rani mengerjakan tugas lebih dulu; Riko menyusun puzzle setelah meja kosong
+- **B.** Riko memakai meja hingga makan; Rani belajar sesudahnya
+- **C.** Rani memakai meja hingga malam; Riko menunggu besok
+- **D.** Rani dan Riko memulai bersama di meja yang sama
 
-## 62. Sulit
+**Kunci: A.** Tugas Rani mempunyai batas waktu sebelum makan, sedangkan puzzle lebih fleksibel. Memberi giliran sesuai kebutuhan waktu memungkinkan keduanya memakai meja.
 
-Satu potong kue tersisa. Kakak belum mendapat bagian dan adik berkata ia masih lapar. Apa penyelesaian yang paling baik?
+## 62. Sulit — ID 9530
 
-A. Membuang kue agar tak ada yang mendapat
-B. Bicarakan bersama orang dewasa cara membagi atau mencari tambahan
-C. Adik mengambilnya diam-diam
-D. Kakak memaksa adik menyerahkan semua
+Keluarga sepakat membagi enam buku gambar kepada tiga anak. Dina sudah menerima dua, Lala satu, dan Amir tiga. Bila hanya satu buku boleh dipindahkan, apa keputusan untuk memenuhi kesepakatan dua buku masing-masing?
 
-**Kunci: B.** Berbicara bersama membantu mencari pembagian yang adil tanpa merebut atau membuang.
+- **A.** Dina memberikan satu buku kepada Lala
+- **B.** Amir memberikan satu buku kepada Lala
+- **C.** Amir memberikan satu buku kepada Dina
+- **D.** Lala memberikan satu buku kepada Amir
 
-## 63. Sulit
+**Kunci: B.** Dina sudah mendapat dua. Amir memiliki satu buku lebih dari bagian dua, sedangkan Lala kekurangan satu; transfer dari Amir ke Lala memenuhi kesepakatan.
 
-Tono sedang membaca, sedangkan adiknya mengajak bermain. Adik belum tahu Tono perlu menyelesaikan satu halaman. Apa respons yang menghargai keduanya?
+## 63. Sulit — ID 9532
 
-A. Adik terus mengganggu sampai Tono marah
-B. Tono berteriak dan pergi tanpa penjelasan
-C. Tono menjelaskan dengan lembut kapan ia selesai, lalu mengajak bermain
-D. Tono merobek buku adik
+Keluarga akan memilih tempat berkunjung. Semua anggota telah menyampaikan pilihan, tetapi mereka belum membahas jarak dan waktu yang tersedia. Sebelum menetapkan tujuan, apa langkah yang paling sesuai?
 
-**Kunci: C.** Penjelasan tenang menyampaikan kebutuhan Tono sekaligus memberi waktu untuk bermain bersama.
+- **A.** pilih tempat terdekat tanpa mengetahui waktu kunjungannya
+- **B.** pilih tempat dengan waktu terpanjang tanpa mengetahui jaraknya
+- **C.** bandingkan pilihan berdasarkan jarak dan waktu bersama-sama
+- **D.** tanya pilihan semua anggota sekali lagi tanpa membahas jarak
 
-## 64. Sulit
+**Kunci: C.** Musyawarah mencakup mendengarkan usul dan mempertimbangkan informasi yang berkaitan. Jarak dan waktu perlu dibahas untuk mencapai pilihan yang dapat dijalankan.
 
-Nenek meminta Rani menyimpan obat di meja tinggi. Rani tidak dapat menjangkaunya dan ada adik kecil di dekat meja. Apa keputusan paling bijak?
+## 64. Sulit — ID 9534
 
-A. Memanjat kursi sambil menggendong adik
-B. Memberikan obat kepada adik
-C. Menyembunyikan obat di lantai
-D. Memanggil orang dewasa agar obat disimpan dengan aman
+Ketika keluarga menata rumah, sebuah buku ringan terjatuh di meja dan sebuah kaca pecah di lantai dekatnya. Rina ingin membantu mengambil buku. Apa cara yang menghargai keselamatan dan kerja bersama?
 
-**Kunci: D.** Obat perlu dijauhkan dari anak kecil; orang dewasa harus membantu.
+- **A.** membiarkan buku dan pecahan tanpa memberitahu siapa pun
+- **B.** melaporkan pecahan setelah mengumpulkan buku di dekatnya
+- **C.** meminta anak lain mengambil buku sebelum orang dewasa memeriksa
+- **D.** jauhi pecahan, beri tahu orang dewasa, dan ambil buku hanya setelah tempat dinyatakan aman
 
-## 65. Sulit
+**Kunci: D.** Pecahan kaca perlu ditangani orang dewasa. Rina dapat membantu setelah bahaya disingkirkan dan tempat aman.
 
-Dua anggota keluarga sedang berbicara dan keduanya ingin didengar. Cara mana yang menjaga percakapan tetap baik?
+## 65. Sulit — ID 9536
 
-A. Bergantian berbicara dan mendengarkan sampai selesai
-B. Berbicara bersamaan makin keras
-C. Meninggalkan ruangan sambil marah
-D. Meminta satu orang tidak boleh bicara lagi
+Dalam permainan keluarga, Reni melihat Ari mengambil kartu setelah aba-aba. Ia tidak melihat apakah Ari pernah mendapat giliran sebelumnya. Reni diminta memberi keterangan. Apa yang dapat ia katakan?
 
-**Kunci: A.** Bergiliran memungkinkan kedua orang menyampaikan pikiran.
+- **A.** “Aku melihat Ari mengambil kartu setelah aba-aba. Aku tidak melihat giliran sebelumnya.”
+- **B.** “Ari pasti sudah bermain dua kali.”
+- **C.** “Ari pasti belum pernah bermain.”
+- **D.** “Semua anak sudah bermain karena Ari mendapat kartu.”
 
-## 66. Sulit
+**Kunci: A.** Keterangan yang jujur membedakan hal yang terlihat dari informasi yang tidak diketahui. Reni tidak dapat memastikan jumlah giliran Ari sebelumnya.
 
-Saat bermain, Citra menang dan adiknya kalah. Adik tampak kecewa. Apa yang paling menunjukkan kasih sayang?
+## 66. Sulit — ID 9538
 
-A. Menyembunyikan alat permainan
-B. Menghibur adik dan mengajaknya bermain lagi dengan aturan yang sama
-C. Mengejek kekalahannya
-D. Mengubah aturan agar adik selalu kalah
+Untuk menghias kartu ucapan keluarga, Lala memilih pita dan Tomi memilih gambar bunga. Bahan cukup, kedua hiasan muat jika diletakkan berdampingan, dan pemilik kartu menyukai keduanya. Manakah hasil musyawarah yang mengakomodasi kedua usul?
 
-**Kunci: B.** Citra dapat menghibur adik dan mengajaknya bermain lagi. Keduanya tetap mengikuti aturan permainan.
+- **A.** memakai pita saja di dua bagian kartu
+- **B.** memakai pita dan gambar bunga pada bagian yang berbeda
+- **C.** memakai gambar bunga saja di dua bagian kartu
+- **D.** menyisakan satu gambar untuk dibuat di kartu lain
 
-## 67. Sulit
+**Kunci: B.** Kedua ide dapat digabung tanpa merugikan satu sama lain. Musyawarah dapat menghasilkan pilihan yang mengakomodasi lebih dari satu usul.
 
-Ayah meminta Damar menyapu remah, tetapi ia melihat lantai basah dekat stopkontak. Apa urutan tindakan aman?
+## 67. Sulit — ID 9540
 
-A. Menyentuh kabel dengan tangan basah
-B. Menutup genangan dengan kertas lalu berlari
-C. Memberi tahu ayah tentang lantai basah, lalu menunggu bantuan sebelum menyapu dekat situ
-D. Menyapu air ke stopkontak
+Riko ingin menanyakan aturan permainan kepada pengasuhnya. Pada saat yang sama, sepupunya jatuh dan meminta pertolongan orang dewasa. Pengasuh berada di dekat mereka. Apa yang sebaiknya diprioritaskan?
 
-**Kunci: C.** Air dekat listrik berbahaya; orang dewasa perlu menangani sebelum pekerjaan dilanjutkan.
+- **A.** selesaikan pertanyaan permainan sebelum memberi tahu pengasuh
+- **B.** minta sepupu menunda pertolongan sampai permainan selesai
+- **C.** segera beri tahu pengasuh tentang sepupu; pertanyaan permainan dapat menunggu
+- **D.** menangani sendiri semua kebutuhan sepupu tanpa melapor
 
-## 68. Sulit
+**Kunci: C.** Kebutuhan pertolongan lebih mendesak daripada pertanyaan permainan. Orang dewasa harus segera diberi tahu; Riko dapat menanyakan aturan kemudian.
 
-Kakak lupa mengembalikan buku pinjaman. Eka membutuhkan buku itu untuk belajar. Apa cara menyelesaikan masalah sambil menjaga hubungan?
+## 68. Sulit — ID 9542
 
-A. Mengambil semua buku kakak
-B. Mencoret bukunya sebagai balasan
-C. Menyembunyikan buku keluarga
-D. Mengingatkan kakak dengan jelas dan sopan bahwa buku dibutuhkan
+Guru menyiapkan dua tema kegiatan: “memberi kesempatan beribadah sesuai keyakinan” dan “membagi kesempatan memakai barang bersama secara adil”. Dua kelompok diminta memilih nilai yang paling langsung sesuai tema pertama dan kedua. Pasangan mana yang tepat?
 
-**Kunci: D.** Mengingatkan dengan sopan menyelesaikan kebutuhan tanpa membalas dengan merusak.
+- **A.** musyawarah; persatuan karena semua harus memilih barang sama
+- **B.** keadilan; mengutamakan pilihan pribadi
+- **C.** persatuan; memaksa orang lain mengikuti keyakinan
+- **D.** penghargaan terhadap keyakinan; keadilan
 
-## 69. Sulit
+**Kunci: D.** Tema pertama menekankan penghormatan terhadap keyakinan beragama atau berkepercayaan. Tema kedua menekankan hak dan kesempatan yang adil. Keduanya dapat berjalan bersama dalam keluarga.
 
-Ibu meminta bantuan merapikan ruang tamu. Farhan memilih menyusun bantal, sedangkan adik ingin mengangkat meja berat. Apa pembagian yang tepat?
+## 69. Sulit — ID 9544
 
-A. Farhan merapikan bantal dan meminta orang dewasa menangani meja berat
-B. Membiarkan adik mengangkat meja sendirian
-C. Farhan mengangkat meja berat sambil berlari
-D. Mereka mendorong meja dekat tangga
+Nia meminjam kotak krayon milik sepupu. Ia tidak sengaja mematahkan satu krayon. Ia sudah mengaku dan meminta maaf. Sepupunya meminta agar mereka membicarakan penyelesaian dengan pengasuh. Apa tindakan selanjutnya?
 
-**Kunci: A.** Pekerjaan ringan dapat dilakukan anak; benda berat perlu bantuan orang dewasa.
+- **A.** ikuti pembicaraan untuk mencari perbaikan atau penggantian yang disepakati
+- **B.** menganggap permintaan maaf membatalkan seluruh tanggung jawab
+- **C.** mengambil krayon milik sepupu yang lain sebagai pengganti tanpa izin
+- **D.** memutuskan tidak perlu mendengar pendapat pemilik
 
-## 70. Sulit
+**Kunci: A.** Pengakuan dan permintaan maaf sudah menjadi langkah awal. Pembicaraan perbaikan menghargai pemilik dan membantu menyelesaikan akibat kerusakan.
 
-Saat keluarga berdiskusi, usul Gita belum dipilih. Apa cara yang menunjukkan ia tetap menghormati kesepakatan?
+## 70. Sulit — ID 9546
 
-A. Mengganggu orang yang berbeda pendapat
-B. Mendengarkan alasan pilihan bersama dan ikut menjalankannya
-C. Membatalkan kegiatan diam-diam
-D. Berteriak sampai usulnya diterima
+Kakak dan adik sepakat masing-masing mendapat satu giliran memakai permainan. Kakak menyelesaikan gilirannya, tetapi ingin satu giliran lagi karena menang. Adik belum pernah bermain. Apa keputusan yang memenuhi kesepakatan awal?
 
-**Kunci: B.** Menghormati kesepakatan bersama tidak berarti semua usul harus menang.
+- **A.** beri kakak giliran lagi, kemudian adik dua giliran
+- **B.** berikan giliran kepada adik sebelum membahas tambahan giliran
+- **C.** beri keduanya setengah giliran tambahan sekarang
+- **D.** akhiri permainan sekarang dan beri adik giliran pada hari lain
 
-## 71. Sulit
+**Kunci: B.** Kesepakatan menyebut satu giliran masing-masing. Hasil permainan tidak menghilangkan kesempatan adik; tambahan giliran dapat dibahas sesudah keduanya mendapat giliran.
 
-Adik ingin meminjam boneka yang sedang dipakai kakak. Kakak masih bermain sebentar lagi. Apa kesepakatan yang masuk akal?
+## 71. Sulit — ID 9548
 
-A. Kakak melarang adik memakai selamanya
-B. Boneka dibuang agar tidak diperebutkan
-C. Kakak memberi tahu kapan selesai, kemudian adik mendapat giliran
-D. Adik merebut boneka sekarang
+Beni diajak membantu menyiapkan buku oleh nenek. Di saat yang sama, sepupunya meminta bantuan mencari penghapus. Buku sudah berada di meja dan nenek mengatakan tugasnya boleh dilakukan setelah mencari penghapus. Apa rencana yang menghargai dua permintaan?
 
-**Kunci: C.** Gilirannya jelas dan kedua anak dapat menggunakan barang bersama.
+- **A.** bantu mencari penghapus, lalu langsung pergi bermain
+- **B.** siapkan buku, lalu gunakan seluruh waktu tersisa untuk kegiatan sendiri
+- **C.** bantu mencari penghapus, lalu kembali menyiapkan buku seperti yang dijanjikan
+- **D.** minta sepupu menyiapkan buku menggantikan Beni tanpa kesepakatan
 
-## 72. Sulit
+**Kunci: C.** Nenek menyetujui perubahan urutan, sehingga dua kebutuhan dapat dipenuhi. Beni tetap harus kembali menyelesaikan tugas yang disepakati.
 
-Keluarga sedang membersihkan rumah. Intan melihat nenek membawa keranjang penuh, tetapi ia juga sedang menjaga adik di dekat tangga. Apa langkah paling tepat?
+## 72. Sulit — ID 9550
 
-A. Meninggalkan adik sendirian di tangga
-B. Membawa keranjang berat sambil menggendong adik
-C. Menyuruh nenek berlari sendiri
-D. Meminta orang dewasa lain membantu nenek dan tetap menjaga adik aman
+Keluarga menyiapkan ruangan. Rani dapat menata buku ringan, Tio dapat memilah kartu, dan lemari berat perlu dipindahkan. Orang dewasa ada untuk membantu. Pembagian mana memberi kedua anak peran sekaligus menjaga keselamatan?
 
-**Kunci: D.** Intan tetap menjaga adik di dekat tangga. Ia dapat meminta orang dewasa lain membantu nenek.
+- **A.** Rani menata buku, Tio memindahkan lemari, orang dewasa memilah kartu
+- **B.** Rani memilah semua kartu dan menata buku, Tio menunggu, orang dewasa memindahkan lemari
+- **C.** Tio memilah kartu, orang dewasa menata buku, Rani memindahkan lemari
+- **D.** Rani menata buku, Tio memilah kartu, orang dewasa menangani lemari
 
-## 73. Sulit
+**Kunci: D.** Pembagian tugas memanfaatkan kemampuan masing-masing anak. Perpindahan lemari yang berat merupakan tanggung jawab orang dewasa.
 
-Rani ingin meminta maaf karena tidak sengaja merusak karya kakak. Apa tindakan yang paling bertanggung jawab?
+## 73. Sulit — ID 9552
 
-A. Mengakui kesalahan, meminta maaf, lalu menawarkan membantu memperbaiki
-B. Menyembunyikan gambar dan menyalahkan adik
-C. Mengatakan gambar itu memang jelek
-D. Merobek gambar lain supaya sama
+Dua anggota keluarga memiliki waktu ibadah yang berbeda. Anak-anak ingin memainkan musik di ruang bersama, tetapi suaranya akan terdengar di tempat kedua anggota keluarga beribadah. Ruang lain tersedia untuk bermain musik tanpa mengganggu ibadah dan waktu berakhirnya ibadah telah diketahui. Apa kesepakatan yang menghargai semua kebutuhan?
 
-**Kunci: A.** Mengakui dan mencoba memperbaiki kesalahan merupakan sikap bertanggung jawab.
+- **A.** gunakan ruang lain atau tunggu waktu ibadah selesai sesuai pembicaraan bersama
+- **B.** gunakan ruang bersama ketika ibadah orang pertama selesai walau orang kedua masih beribadah
+- **C.** pilih waktu bermain musik tanpa memeriksa jadwal ibadah siapa pun
+- **D.** tunda semua kegiatan musik tanpa membahas pilihan ruang lain
 
-## 74. Sulit
+**Kunci: A.** Kebutuhan ibadah dapat dihormati dengan mengatur tempat atau waktu. Anak-anak masih dapat menikmati musik tanpa mengganggu orang lain.
 
-Kakak ingin belajar tenang; adik ingin memainkan drum mainan. Mereka berada di kamar yang sama. Apa jalan keluar yang baik?
+## 74. Sulit — ID 9554
 
-A. Keduanya berteriak lebih keras
-B. Buat waktu bermain bergantian atau pindah ke tempat yang tidak mengganggu
-C. Adik harus membuang drum
-D. Kakak merusak mainan
+Tiga sepupu membahas aturan penggunaan buku gambar. Dua sepupu sudah setuju, tetapi sepupu ketiga belum sempat memahami usul karena sedang mengambil air. Apa yang perlu dilakukan sebelum menetapkan aturan bersama?
 
-**Kunci: B.** Kesepakatan waktu atau tempat menghargai kebutuhan keduanya.
+- **A.** tetapkan persetujuan dua orang sebagai bukti bahwa orang ketiga juga setuju
+- **B.** terangkan usul kepadanya dan beri kesempatan menyampaikan pendapat
+- **C.** hapus kesempatan sepupu ketiga karena belum berada di ruangan
+- **D.** buat aturan hanya untuk dua orang tetapi wajibkan sepupu ketiga mengikutinya
 
-## 75. Sulit
+**Kunci: B.** Musyawarah memberi setiap pihak yang akan mengikuti aturan kesempatan memahami dan menanggapi sebelum keputusan ditetapkan.
 
-Saat makan bersama, Lukman melihat piring nenek jauh dari jangkauan. Ia dapat membantu tanpa membuat suasana terganggu dengan cara ...
+## 75. Sulit — ID 9556
 
-A. Menyodorkan piring sambil berlari
-B. Mengambil makanan dari piring nenek tanpa bertanya
-C. Menawarkan mengambilkan piring atau meminta izin sebelum membantu
-D. Menarik taplak meja agar piring mendekat
+Tiga anak mendapat kesempatan mengambil satu buku sesuai minat. Dua anak memilih buku hewan dan satu anak memilih buku cerita. Semua buku tersedia. Seseorang mengusulkan agar adil, ketiganya harus mendapat buku yang sama. Apa tanggapan yang tepat?
 
-**Kunci: C.** Menawarkan bantuan dan meminta izin menunjukkan perhatian serta hormat.
+- **A.** kedua anak yang memilih buku hewan berbagi satu buku supaya semua mendapat jenis yang berbeda
+- **B.** anak yang berbeda pilihan mendapat dua buku agar pilihannya sama banyak dengan pilihan kelompok
+- **C.** kesempatan memilih tetap sama meskipun jenis buku yang dipilih berbeda
+- **D.** semua anak mengikuti jenis buku pertama yang dipilih meskipun pilihannya tersedia
 
-## 76. Sulit
+**Kunci: C.** Keadilan dalam aturan tersebut adalah kesempatan yang sama untuk memilih satu buku. Pilihan pribadi yang berbeda tidak membuat pembagiannya tidak adil.
 
-Kakak sedang kesal setelah bermain. Adik ingin bertanya tetapi khawatir membuatnya makin marah. Apa yang paling baik?
+## 76. Sulit — ID 9558
 
-A. Memaksa kakak menjawab saat itu juga
-B. Mengejeknya agar segera tersenyum
-C. Mengambil barang kakak tanpa izin
-D. Menunggu sampai kakak lebih tenang lalu bertanya dengan suara lembut
+Dina mengembalikan mainan pinjaman dalam keadaan satu roda terlepas. Ia tahu roda itu lepas ketika dimainkan, tetapi tidak tahu mengapa. Apa penjelasan paling lengkap yang jujur kepada pemilik?
 
-**Kunci: D.** Memilih waktu dan cara bicara yang baik membantu percakapan berlangsung tenang.
+- **A.** “Rodanya pasti lepas karena pemilik tidak merawat mainan.”
+- **B.** “Aku tidak tahu sebabnya, jadi tidak perlu menyebut roda yang lepas.”
+- **C.** “Mainan itu sudah baik kembali walaupun rodanya masih terlepas.”
+- **D.** “Rodanya lepas saat kupakai. Aku tidak tahu sebab tepatnya. Mari kita bicarakan perbaikannya.”
 
-## 77. Sulit
+**Kunci: D.** Dina menyebut kondisi yang ia ketahui, mengakui batas pengetahuannya, dan mengajak mencari penyelesaian tanpa menuduh orang lain.
 
-Semua anggota keluarga mendapat tugas kecil. Pekerjaan Niko selesai, tetapi pekerjaan adiknya masih banyak. Apa yang patut ia lakukan?
+## 77. Sulit — ID 9560
 
-A. Menawarkan bantuan setelah memastikan tugasnya sendiri sudah beres
-B. Meninggalkan semua pekerjaan begitu saja
-C. Mengambil alih sambil memarahi adik
-D. Mengacak tugas orang lain
+Setelah makan bersama, keluarga bersyukur atas makanan yang tersedia. Ada porsi yang belum tersentuh dan masih aman untuk disimpan oleh orang dewasa. Riko ingin menghargai makanan serta memperhatikan anggota keluarga yang belum pulang. Apa yang dapat ia usulkan?
 
-**Kunci: A.** Menawarkan bantuan setelah tanggung jawab sendiri selesai menjaga kerja sama.
+- **A.** minta orang dewasa menyimpan porsi tersebut untuk anggota keluarga yang belum pulang
+- **B.** menghabiskannya sendiri walaupun sudah kenyang dan porsi itu diperlukan orang lain
+- **C.** membuangnya agar setiap piring terlihat kosong
+- **D.** menganggap ucapan syukur cukup sehingga tidak perlu memperhatikan bagian orang lain
 
-## 78. Sulit
+**Kunci: A.** Menghargai makanan dapat diwujudkan dengan menghindari pemborosan dan memperhatikan kebutuhan orang lain. Penyimpanan makanan ditangani orang dewasa.
 
-Adik salah memahami aturan permainan dan teman-teman mulai kesal. Apa yang bisa dilakukan kakak?
+## 78. Sulit — ID 9562
 
-A. Menertawakan adik di depan keluarga
-B. Menjelaskan aturan dengan sabar lalu mengulang permainan bersama
-C. Mengeluarkan adik tanpa penjelasan
-D. Mengubah aturan diam-diam agar kakak menang
+Keluarga mempunyai satu meja yang juga digunakan untuk makan. Waktu sebelum makan cukup untuk menggambar, menulis, serta merapikan alat jika mereka berbagi tugas. Rina ingin menggambar dan Udin ingin menulis. Mereka sepakat membuat satu kartu lalu mengosongkan meja. Bagaimana membagi kegiatan agar pilihan keduanya dihargai, kartu selesai, dan meja siap?
 
-**Kunci: B.** Penjelasan sabar membantu adik memahami aturan dan kembali ikut bermain.
+- **A.** Rina menggambar, Udin menulis, lalu alat dibiarkan sampai setelah makan
+- **B.** Rina menggambar, Udin menyiapkan tulisan dan membantu merapikan sebelum makan
+- **C.** Rina menggambar dan menulis sendiri; Udin merapikan sebelum makan
+- **D.** Rina dan Udin hanya merapikan meja tanpa membuat kartu
 
-## 79. Sulit
+**Kunci: B.** Pembagian kerja membantu menyelesaikan satu kartu. Merapikan alat pada waktunya menghormati kebutuhan makan bersama.
 
-Ibu sedang membawa minuman panas. Anak ingin membantu membuka pintu. Apa bantuan yang aman?
+## 79. Sulit — ID 9564
 
-A. Berlari di depan ibu
-B. Menutup pintu dengan keras
-C. Membukakan pintu sambil memberi jalan tanpa menyentuh minuman panas
-D. Mengambil gelas panas dari tangan ibu
+Beni membantu sepupunya mengerjakan satu model. Setelah itu sepupunya meminta Beni membuat seluruh bagian lain, tetapi Beni masih mempunyai tugas sendiri. Apa ucapan yang peduli sekaligus menjaga batas tanggung jawabnya?
 
-**Kunci: C.** Anak dapat membantu membuka jalan; minuman panas tetap dipegang orang dewasa.
+- **A.** “Aku akan mengerjakan semuanya walaupun tugasku sendiri harus ditinggalkan.”
+- **B.** “Karena aku pernah membantu, semua hasilmu harus menjadi milikku.”
+- **C.** “Aku bisa menunjukkan caranya, tetapi bagian lain kamu coba sendiri karena aku juga punya tugas.”
+- **D.** “Kamu tidak boleh meminta bantuan siapa pun lagi.”
 
-## 80. Sulit
+**Kunci: C.** Beni dapat memberi petunjuk tanpa mengambil alih tugas sepupunya dan tanpa mengabaikan kewajibannya sendiri.
 
-Pada akhir hari, mainan bersama berserakan. Satu anak lelah dan satu anak masih kuat. Apa rencana yang adil?
+## 80. Sulit — ID 9566
 
-A. Memaksa yang lelah mengerjakan semuanya
-B. Meninggalkan mainan agar orang lain tersandung
-C. Menyembunyikan mainan milik bersama
-D. Mulai merapikan bersama sesuai kemampuan, lalu minta bantuan bila perlu
+Raka melihat saudaranya menyimpan pensil bersama di kotak yang salah. Ia ingin memberi tahu fakta yang tepat dan menjaga perasaan saudaranya. Ucapan mana memenuhi kedua tujuan?
 
-**Kunci: D.** Setiap anggota berkontribusi sesuai kemampuan dan menjaga rumah tetap aman.
+- **A.** “Kamu tidak pernah bisa menyimpan barang.”
+- **B.** “Semua barangmu salah walaupun hanya kotaknya yang tertukar.”
+- **C.** “Tidak ada aturan penyimpanan, jadi biarkan kotaknya salah.”
+- **D.** “Pensil bersama tempatnya di kotak biru. Mari kita pindahkan.”
 
-## 81. Sulit
+**Kunci: D.** Ucapan pertama menjelaskan kesalahan yang nyata dan memberi cara memperbaikinya. Ia tidak memberi label negatif kepada saudaranya.
 
-Kakak perlu belajar, adik perlu bermain, dan hanya ada satu ruang. Kesepakatan yang memenuhi keduanya ialah ...
+## 81. Sulit — ID 67082
 
-A. keduanya berebut meja terus-menerus
-B. kakak melarang semua permainan sepanjang hari
-C. adik berteriak sampai kakak menyerah
-D. adik memilih permainan tenang sementara kakak belajar, lalu bermain bersama sesuai waktu
+Keluarga berdiskusi sebelum memilih kegiatan, lalu membagi tugas ringan sesuai kemampuan. Guru meminta contoh musyawarah dan contoh kerja sama dari cerita itu. Mana pasangan yang tepat?
 
-**Kunci: D.** Kegiatan dan waktu disesuaikan agar dua kebutuhan tetap terpenuhi.
+- **A.** membicarakan pilihan ialah kerja sama saja; melaksanakan tugas ialah musyawarah
+- **B.** kedua contoh hanya menggambarkan musyawarah sebelum ada keputusan
+- **C.** membagi tugas ialah musyawarah saja; menjalankan pilihan tidak termasuk kerja sama
+- **D.** membicarakan pilihan ialah musyawarah; menjalankan pembagian tugas ialah kerja sama
 
-## 82. Sulit
+**Kunci: D.** Proses membahas pilihan merupakan musyawarah. Pembagian dan pelaksanaan tugas menunjukkan kerja sama; nilai-nilai tersebut saling mendukung.
 
-Tiga anak akan merapikan rumah. Satu belum kuat membawa kotak, tetapi bisa memilah buku. Pembagian yang adil ialah ...
+## 82. Sulit — ID 67084
 
-A. memberinya seluruh pekerjaan
-B. memaksanya membawa kotak berat
-C. memberinya tugas memilah buku dan membagi tugas lain sesuai kemampuan
-D. membiarkannya diejek tanpa tugas
+Lia dan Rudi sepakat bermain bersama setelah membaca. Ketika selesai membaca, Lia merasa tidak sehat dan ingin istirahat. Rudi masih ingin bermain. Apa perubahan rencana yang tetap menghargai kesepakatan dan kebutuhan mereka?
 
-**Kunci: C.** Adil mempertimbangkan kemampuan, bukan selalu memberi tugas yang sama persis.
+- **A.** minta Lia bermain karena kesepakatan tidak boleh diubah walaupun ia sakit
+- **B.** tetapkan bahwa Lia kehilangan seluruh kesempatan bermain selamanya
+- **C.** beri tahu pengasuh, sepakati waktu lain, dan beri Lia kesempatan istirahat
+- **D.** tinggalkan Lia tanpa memberi tahu pengasuh tentang kondisi yang mengganggunya
 
-## 83. Sulit
+**Kunci: C.** Kesepakatan dapat dibicarakan kembali ketika keadaan berubah. Pengasuh dapat memperhatikan kondisi Lia, dan waktu bermain bersama dibicarakan kembali ketika Lia sudah siap.
 
-Ada empat potong buah untuk dua anak, tetapi satu anak belum pulang. Apa keputusan yang menghargai hak keduanya?
+## 83. Sulit — ID 67086
 
-A. menyembunyikan buah agar tak seorang pun mendapat
-B. memakan semuanya karena saudara belum datang
-C. membuang dua potong
-D. mengambil bagian sendiri sesuai kesepakatan dan menyimpan bagian saudara
+Di ruang keluarga terdapat spidol milik Dita dan spidol bersama yang boleh dipakai bergantian. Nino ingin memakai satu spidol, sedangkan Dita masih memakai spidol pribadinya. Spidol bersama sedang bebas. Pilihan mana memenuhi kebutuhan Nino tanpa mengganggu hak Dita?
 
-**Kunci: D.** Hak saudara tetap dijaga meskipun ia belum hadir.
+- **A.** gunakan spidol pribadi Dita terlebih dahulu tanpa menunggu izin
+- **B.** gunakan spidol bersama lalu simpan sebagai milik pribadi
+- **C.** menunda Dita menggunakan barangnya sendiri agar Nino mendapat spidol lebih dahulu
+- **D.** gunakan spidol bersama sesuai aturan dan kembalikan setelah digunakan
 
-## 84. Sulit
+**Kunci: D.** Spidol bersama tersedia sehingga Nino dapat memakai sesuai aturan. Spidol pribadi tetap memerlukan izin pemilik, terutama ketika sedang digunakan.
 
-Rani tidak sengaja merusak pensil kakak dan takut dimarahi. Apa tindakan yang memenuhi kejujuran serta tanggung jawab?
+## 84. Sulit — ID 67088
 
-A. mengganti cerita agar tidak ketahuan
-B. menyalahkan adik lalu bersembunyi
-C. mengambil pensil lain diam-diam
-D. mengaku lalu bersama orang tua membicarakan perbaikan
+Satu orang dewasa sedang membantu Riko membaca. Dina juga ingin dibantu menghitung, tetapi tugasnya dapat menunggu lima menit. Orang dewasa mengatakan ia akan membantu Dina setelah Riko selesai. Apa respons yang menghargai kesempatan keduanya?
 
-**Kunci: D.** Mengaku dan mencari penyelesaian memenuhi kedua nilai.
+- **A.** meminta bantuan segera dengan memutus latihan Riko
+- **B.** menyatakan Riko tidak boleh mendapat bantuan lagi
+- **C.** memutuskan orang dewasa harus menyelesaikan kedua tugas secara bersamaan
+- **D.** menyiapkan pertanyaan Dina sambil menunggu giliran yang telah ditentukan
 
-## 85. Sulit
+**Kunci: D.** Dina mempunyai kesempatan yang jelas setelah Riko. Menyiapkan pertanyaan sambil menunggu membuat waktu belajar berikutnya lebih efektif.
 
-Dua saudara ingin acara televisi berbeda. Waktu menonton terbatas dan keduanya belum mendapat giliran. Rencana yang adil ialah ...
+## 85. Sulit — ID 67090
 
-A. menyepakati giliran atau pilihan bersama dalam batas waktu
-B. yang menangis paling keras mendapat semuanya
-C. menonton melewati semua batas waktu tanpa izin
-D. yang lebih tua selalu menang
+Seorang teman berkata, “Anak laki-laki tidak perlu membantu menata meja, dan anak perempuan tidak boleh menyusun balok.” Keluarga Rani memilih tugas sesuai kemampuan dan kesepakatan. Apa yang dapat Rani jelaskan?
 
-**Kunci: A.** Kesepakatan memperhatikan kesempatan keduanya serta aturan waktu.
+- **A.** semua anak dapat belajar melakukan tugas yang aman dan memilih hobi tanpa batasan berdasarkan jenis kelamin
+- **B.** tugas rumah hanya ditentukan oleh jenis kelamin
+- **C.** hobi anak harus ditentukan oleh siapa yang paling tua
+- **D.** jika hobi berbeda, anak tidak boleh bekerja sama
 
-## 86. Sulit
+**Kunci: A.** Sikap adil menghargai kemampuan dan minat setiap anak. Memilih kegiatan karena jenis kelamin saja dapat menghilangkan kesempatan yang sebenarnya dapat diperoleh semua.
 
-Ayah sedang beribadah dan ibu beristirahat. Anak-anak ingin bermain bersama. Pilihan yang memenuhi dua kebutuhan keluarga ialah ...
+## 86. Sulit — ID 67092
 
-A. memilih permainan tenang di tempat yang disepakati
-B. menyalakan musik keras dekat keduanya
-C. membangunkan ibu untuk menjadi wasit
-D. mengganggu ayah agar ikut bermain
+Keluarga hendak membaca cerita bersama. Nenek dapat mendengar suara dekat dengan jelas tetapi kesulitan jika orang berbicara dari jauh. Sepupu Rani dapat mendengar dengan baik, namun sulit melihat gambar kecil. Apa pengaturan yang membantu keduanya?
 
-**Kunci: A.** Permainan tenang tetap memungkinkan bermain sambil menghargai ibadah dan istirahat.
+- **A.** duduk dekat nenek ketika membaca dan sediakan gambar yang lebih mudah dilihat sepupu
+- **B.** duduk dekat nenek dan gunakan gambar yang tetap terlalu kecil bagi sepupu
+- **C.** sediakan gambar besar, tetapi bacakan cerita dari jauh
+- **D.** bacakan cerita dari jauh dan berikan gambar kecil kepada sepupu
 
-## 87. Sulit
+**Kunci: A.** Kebutuhan nenek berkaitan dengan kejelasan suara, dan kebutuhan sepupu berkaitan dengan akses gambar. Pengaturan yang sesuai membantu keduanya ikut menikmati cerita.
 
-Nisa sudah menepati giliran, tetapi kakak belum mau menyerahkan buku. Apa langkah yang tegas dan sopan?
+## 87. Sulit — ID 67094
 
-A. merebut sampai buku robek
-B. menyembunyikan seluruh bukunya
-C. mengingatkan kesepakatan lalu meminta bantuan orang tua bila perlu
-D. memukul kakak
+Tiga catatan tertulis: Nia berjanji menyerahkan buku setelah satu cerita; Nia selesai membaca satu cerita; Nia mengembalikan buku kepada saudara yang menunggu. Apa kesimpulan berdasarkan ketiga catatan?
 
-**Kunci: C.** Kesepakatan diingatkan tanpa kekerasan; orang tua dapat membantu.
+- **A.** Nia menepati janji hanya jika menyerahkan semua buku miliknya
+- **B.** Nia belum menepati janji karena membaca buku terlebih dahulu
+- **C.** Nia menepati janji yang sudah disepakati
+- **D.** Nia harus mengganti kesepakatan walaupun semua langkah sudah sesuai
 
-## 88. Sulit
+**Kunci: C.** Ketiga catatan menunjukkan batas giliran dan pelaksanaannya. Nia selesai sesuai batas satu cerita dan menyerahkan buku sebagaimana dijanjikan.
 
-Keluarga sepakat semua usul didengar sebelum memilih kegiatan. Dua anak sudah bicara, satu belum. Apa yang perlu dilakukan sebelum memutuskan?
+## 88. Sulit — ID 67096
 
-A. mengejeknya karena belum bicara
-B. menganggap anak yang diam pasti setuju
-C. langsung memilih usul pertama
-D. memberi kesempatan anak yang belum bicara
+Dua saudara saling mengira bahwa orang lain memakai barang yang hilang. Mereka belum mencari tempat penyimpanan. Pengasuh akan membantu jika keduanya tidak berhasil. Urutan mana mendukung kejujuran dan penyelesaian tanpa tuduhan?
 
-**Kunci: D.** Musyawarah memberi kesempatan menyampaikan pendapat sebelum keputusan.
+- **A.** tuduh seorang anak dahulu, lalu cari bukti untuk membenarkan tuduhan
+- **B.** ganti barang hilang secara diam-diam, kemudian menolak membicarakan kejadian
+- **C.** tunggu pengasuh menyalahkan seseorang sebelum mencoba mencari
+- **D.** sampaikan hal yang masing-masing diketahui, cari bersama, minta bantuan pengasuh jika perlu
 
-## 89. Sulit
+**Kunci: D.** Penyelesaian dimulai dari informasi yang diketahui dan pemeriksaan bersama. Bantuan pengasuh dapat digunakan jika masalah belum teratasi.
 
-Adik menumpahkan air dekat kabel. Raka ingin membantu tetapi belum tahu cara aman. Keputusan terbaik ialah ...
+## 89. Sulit — ID 67098
 
-A. menutupinya dengan tangan
-B. langsung menyentuh kabel basah
-C. meminta adik memegang kabel
-D. menjauh dari area itu dan segera memberi tahu orang dewasa
+Rani mengucapkan rasa syukur ketika menerima hadiah buku. Ia lalu menjaga buku dan bersedia menggunakannya untuk belajar. Nia juga mengucapkan terima kasih, tetapi belum tahu bagaimana merawat buku. Guru meminta saran agar ucapan syukur diikuti tindakan. Apa saran sesuai?
 
-**Kunci: D.** Bantuan harus tetap aman; orang dewasa menangani bahaya listrik.
+- **A.** nilai rasa syukur hanya dari seberapa mahal bukunya
+- **B.** minta Nia mengganti buku dengan hadiah lain
+- **C.** anggap merawat buku tidak berhubungan dengan menghargai pemberian
+- **D.** ajarkan cara menggunakan dan menyimpan buku dengan baik setelah menghargai pemberian
 
-## 90. Sulit
+**Kunci: D.** Rasa syukur dapat terlihat melalui ucapan dan tindakan menjaga barang. Nia dapat belajar merawat tanpa dianggap tidak bersyukur hanya karena belum tahu caranya.
 
-Satu anak sudah membantu tetapi hasilnya belum rapi. Saudara ingin rumah rapi sekaligus anak itu tetap belajar. Tindakan yang sesuai ialah ...
+## 90. Sulit — ID 67100
 
-A. menunjukkan cara memperbaiki lalu mencoba bersama
-B. merusak hasil yang sudah benar
-C. mengejek agar ia malu
-D. menghapus semua kesempatannya
+Empat lembar kertas akan digunakan untuk kartu keluarga. Dua anak masing-masing perlu satu lembar untuk tugasnya. Satu lembar dibutuhkan untuk kartu bersama, dan satu lembar akan disimpan untuk perbaikan bila ada kesalahan. Riko ingin mengambil dua lembar untuk membuat hiasan tambahan. Apa jawaban sesuai kesepakatan?
 
-**Kunci: A.** Bimbingan menjaga tujuan pekerjaan dan kesempatan belajar.
+- **A.** sisihkan empat lembar sesuai kebutuhan yang telah disepakati; bicarakan bahan tambahan jika Riko ingin membuat hiasan
+- **B.** beri Riko lembar kartu bersama dan lembar cadangan
+- **C.** beri masing-masing anak satu lembar, sisanya dua untuk Riko
+- **D.** buat kartu bersama dan satu hiasan Riko, tetapi tanpa menyisakan cadangan
 
-## 91. Sulit
+**Kunci: A.** Empat lembar telah memiliki keperluan yang disepakati. Hiasan tambahan dapat dibahas tanpa mengambil bahan yang diperlukan anggota lain.
 
-Ibu meminta jujur. Rino melihat siapa yang menjatuhkan gelas tetapi tidak melihat apakah sengaja. Apa yang dapat ia sampaikan?
+## 91. Sulit — ID 67102
 
-A. bahwa semua orang bersalah
-B. orang yang terlihat menjatuhkan, tanpa mengarang niatnya
-C. bahwa orang itu pasti sengaja
-D. cerita baru agar tampak hebat
+Saat keluarga makan, seorang tamu belum siap makan karena akan berdoa sesuai keyakinannya. Anak-anak ingin segera memulai dan orang dewasa mengatakan mereka dapat menunggu sebentar. Apa alasan paling sesuai untuk menunggu?
 
-**Kunci: B.** Kejujuran membedakan kejadian yang dilihat dari niat yang belum diketahui.
+- **A.** memaksa semua anak mengikuti doa tamu
+- **B.** memberi kesempatan tamu menjalankan keyakinannya tanpa menghilangkan waktu makan bersama
+- **C.** menganggap makan hanya boleh dilakukan dengan cara ibadah yang sama
+- **D.** membatalkan kegiatan makan karena kebiasaan tamu berbeda
 
-## 92. Sulit
+**Kunci: B.** Menunggu sebentar sesuai arahan menjaga penghormatan kepada tamu. Menghargai keyakinan tidak berarti wajib mengikuti ibadah orang lain.
 
-Kakak sudah mengembalikan mainan, tetapi belum mengakui bahwa satu bagian hilang. Tindakan apa yang masih diperlukan?
+## 92. Sulit — ID 67104
 
-A. memberi tahu bagian yang hilang dan mencari penyelesaian
-B. menyalahkan pemilik mainan
-C. menganggap mengembalikan kotak sudah cukup
-D. menyembunyikan bagian lain
+Keluarga mempunyai dua sesi bermain. Catatan A: Rina mendapat sesi pertama, Dodi mendapat sesi kedua. Catatan B: Rina mendapat dua sesi karena lebih tua, padahal kesepakatan awal masing-masing satu sesi. Catatan mana sesuai kesepakatan, dan alasannya?
 
-**Kunci: A.** Tanggung jawab mencakup kondisi barang yang dikembalikan.
+- **A.** A, karena setiap anak mendapat satu sesi sesuai aturan bersama
+- **B.** B, karena usia selalu menentukan jumlah kesempatan
+- **C.** A, karena Dodi harus selalu bermain terakhir dalam segala keadaan
+- **D.** B, karena kesepakatan hanya berlaku untuk anak yang lebih muda
 
-## 93. Sulit
+**Kunci: A.** Kesepakatan mengatur satu sesi bagi masing-masing anak. Catatan A memenuhi pembagian yang telah disetujui, bukan karena urutan atau usia menentukan hak secara umum.
 
-Keluarga ingin berbagi tugas dan menjaga keselamatan. Pasangan pembagian yang tepat ialah ...
+## 93. Sulit — ID 67106
 
-A. semua tugas berbahaya diberikan pada yang termuda
-B. anak memegang pisau tajam tanpa arahan
-C. anak merapikan buku ringan, orang dewasa menangani rak berat
-D. anak memanjat lemari, orang dewasa menonton
+Rino pernah meninggalkan mainan di jalur berjalan. Ia mengaku dan meminta maaf, lalu menetapkan tempat penyimpanan bersama keluarga. Pada permainan berikutnya, tindakan mana menunjukkan perbaikan yang benar-benar dijalankan?
 
-**Kunci: C.** Pembagian mempertimbangkan kerja sama dan tingkat risiko.
+- **A.** hanya meminta maaf lagi tanpa memindahkan mainan
+- **B.** mengganti letak penyimpanan sesuka hati sehingga orang lain sulit menemukan mainan
+- **C.** mengembalikan mainan ke tempat yang disepakati setelah bermain
+- **D.** menunggu anggota lain selalu merapikan mainannya
 
-## 94. Sulit
+**Kunci: C.** Perubahan perilaku melengkapi permintaan maaf. Menggunakan tempat penyimpanan yang telah disepakati menunjukkan bahwa Rino menjalankan perbaikan.
 
-Mira dan Sasa berbeda pilihan warna untuk kartu keluarga. Keduanya boleh memberi usul dan bahan cukup untuk dua warna. Penyelesaian yang paling baik ialah ...
+## 94. Sulit — ID 67108
 
-A. Mira menyembunyikan warna Sasa
-B. Sasa merobek kartu Mira
-C. membahas rancangan yang dapat memakai dua warna secara serasi
-D. keduanya melarang orang lain membantu
+Dalam cerita pertama, dua sepupu tetap akrab meski mempunyai hobi berbeda. Dalam cerita kedua, seluruh keluarga mendengar usul sebelum memilih tujuan kunjungan. Jika guru meminta tema yang paling langsung sesuai masing-masing cerita, mana pasangannya?
 
-**Kunci: C.** Musyawarah dapat mencari rancangan yang mempertimbangkan kedua usul.
+- **A.** musyawarah; persatuan karena semua hobi harus sama
+- **B.** keadilan membagi makanan; ketertiban penyimpanan
+- **C.** persatuan dalam perbedaan; musyawarah
+- **D.** penghargaan hadiah; keselamatan bermain
 
-## 95. Sulit
+**Kunci: C.** Cerita pertama menekankan tetap rukun dalam keberagaman. Cerita kedua menekankan pembicaraan dan pertimbangan pendapat untuk keputusan bersama. Keduanya bernilai baik dan dapat saling berkaitan.
 
-Seseorang berkata adil berarti semua harus mendapat tugas berat yang sama, termasuk anak kecil. Tanggapan yang tepat ialah ...
+## 95. Sulit — ID 67110
 
-A. anak kecil wajib membawa barang terberat
-B. tugas disesuaikan kemampuan agar semua dapat membantu dengan aman
-C. keselamatan tidak perlu dipikirkan
-D. hanya yang kuat boleh dianggap keluarga
+Kakak mengajari adik menyusun puzzle. Setelah adik memahami caranya, kakak berkata bahwa sebagai balasan ia berhak mengambil buku cerita adik tanpa izin. Apa yang perlu dibetulkan dari pernyataan itu?
 
-**Kunci: B.** Keadilan dalam tugas mempertimbangkan kebutuhan dan kemampuan.
+- **A.** setiap pertolongan otomatis mengubah kepemilikan barang
+- **B.** bantuan dapat dihargai dengan terima kasih; mengambil buku tetap memerlukan izin pemilik
+- **C.** adik tidak boleh mengucapkan terima kasih kecuali menyerahkan semua barangnya
+- **D.** karena kakak membantu, semua giliran adik harus dibatalkan
 
-## 96. Sulit
+**Kunci: B.** Pertolongan tidak memberi seseorang hak mengambil barang pribadi orang lain. Adik dapat menghargai bantuan sambil mempertahankan haknya.
 
-Rani sudah meminta maaf karena berteriak saat nenek istirahat. Apa tindakan berikut yang menunjukkan perubahan?
+## 96. Sulit — ID 67112
 
-A. memindahkan barang nenek tanpa izin
-B. menyalahkan nenek yang tidur
-C. bermain lebih tenang pada waktu istirahat
-D. mengulang teriakan lalu meminta maaf lagi
+Empat anggota keluarga memilih tempat bersantai. Nenek perlu tempat dekat yang memiliki bangku, anak-anak ingin ruang untuk bermain, dan orang dewasa menemukan taman dekat rumah dengan bangku serta area bermain aman. Pilihan mana mempertimbangkan kebutuhan yang disebut?
 
-**Kunci: C.** Permintaan maaf perlu diikuti perbaikan perilaku.
+- **A.** taman dekat rumah tanpa bangku maupun tempat beristirahat
+- **B.** taman dengan bangku dan area bermain, tetapi harus berjalan jauh
+- **C.** taman dekat rumah dengan bangku dan tempat bermain
+- **D.** tempat dekat rumah dengan bangku, namun tidak mempunyai tempat bermain
 
-## 97. Sulit
+**Kunci: C.** Taman yang dekat, mempunyai bangku, dan menyediakan area bermain aman sesuai dua kebutuhan utama. Keputusan bersama dapat memperhitungkan semua anggota.
 
-Dua saudara sama-sama mengaku belum memakai mainan, tetapi keduanya belum yakin urutan tadi. Apa cara menyelesaikannya?
+## 97. Sulit — ID 67114
 
-A. menuduh yang lebih kecil berbohong
-B. mengubah cerita agar menang
-C. membahas dengan tenang dan membuat urutan giliran yang jelas
-D. berebut sampai rusak
+Rini menerima aturan dari saudara yang lebih besar: ia harus selalu menyerahkan mainan pribadi kepada siapa pun yang memintanya. Rini merasa tidak nyaman dan ingin mencari bantuan. Apa tanggapan yang menghargai dirinya serta hubungan keluarga?
 
-**Kunci: C.** Kesepakatan urutan baru membantu saat kejadian sebelumnya belum jelas.
+- **A.** ikuti semua permintaan tanpa boleh menyampaikan keberatan
+- **B.** sembunyikan semua mainan orang lain sebagai balasan
+- **C.** sampaikan bahwa mainan pribadi memerlukan izin dan bicarakan aturan itu dengan orang dewasa tepercaya
+- **D.** anggap setiap penolakan berarti tidak mencintai keluarga
 
-## 98. Sulit
+**Kunci: C.** Rini berhak menyampaikan batas terkait barang pribadinya. Pembicaraan dengan orang dewasa tepercaya dapat membantu membuat aturan yang adil tanpa membalas dengan tindakan merugikan.
 
-Ayah meminta alat rumah disimpan, tetapi satu benda tajam tersisa. Anak ingin menyelesaikan tugas dengan aman. Apa yang dilakukan?
+## 98. Sulit — ID 67116
 
-A. meminta adik memegang ujungnya
-B. menjaga jarak dan meminta orang dewasa menyimpan benda tajam
-C. melemparnya ke kotak
-D. memasukkannya ke saku
+Setelah bermain, tiga anggota keluarga memiliki tugas: Nia mengumpulkan kartu, Bimo memasukkan ke kotak, dan pengasuh menaruh kotak di rak tinggi. Nia menemukan satu kartu di bawah meja yang dapat dijangkau, sedangkan Bimo sudah menunggu. Apa langkah yang menjaga urutan kerja dan keselamatan?
 
-**Kunci: B.** Tugas yang berisiko diserahkan kepada orang dewasa.
+- **A.** Bimo menaruh kotak di rak tinggi sendiri sebelum Nia selesai
+- **B.** Nia mengambil kartu yang aman dijangkau, Bimo memasukkannya, pengasuh menyimpan kotak
+- **C.** Nia mengabaikan kartu tersisa, lalu pengasuh menutup kotak
+- **D.** ketiganya berpindah tugas tanpa membicarakan kebutuhan rak tinggi
 
-## 99. Sulit
+**Kunci: B.** Urutan mengikuti peran yang disepakati. Kartu dikumpulkan dahulu, dimasukkan ke kotak, lalu orang dewasa menyimpan kotak di rak tinggi.
 
-Kakak menolong adik hanya jika boleh mengambil seluruh kuenya. Mengapa bantuan itu perlu dibicarakan lagi?
+## 99. Sulit — ID 67118
 
-A. adik tidak memiliki hak
-B. kakak boleh menetapkan aturan apa saja
-C. pertolongan seharusnya tidak dipakai untuk merampas hak adik
-D. semua bantuan wajib ditukar seluruh makanan
+Kelas meminta laporan tentang nilai Pancasila di keluarga. Rina ingin mencatat bahwa tiap keluarga dapat mempunyai kebiasaan berbeda, tetapi semua anggota dapat belajar saling menghormati, berbicara dengan baik, dan membantu sesuai kemampuan. Apa alasan catatan itu sesuai materi?
 
-**Kunci: C.** Tolong-menolong tetap menghargai hak orang yang dibantu.
+- **A.** nilai Pancasila hanya berlaku pada keluarga yang memiliki kebiasaan persis sama
+- **B.** semua keluarga harus membagi tugas berdasarkan jenis kelamin
+- **C.** nilai bersama dapat diterapkan dalam kebiasaan keluarga yang beragam tanpa menuntut semua rumah sama
+- **D.** saling menghargai hanya diperlukan ketika hobi anggota keluarga sama
 
-## 100. Sulit
+**Kunci: C.** Pancasila dapat menjadi pedoman tindakan dalam lingkungan keluarga yang beragam. Bentuk penerapan dapat berbeda, sementara nilai kepedulian, penghargaan dan kerja sama tetap penting.
 
-Keluarga sepakat bermain setelah merapikan mainan. Dua anak selesai, satu masih bekerja sesuai kemampuannya. Pilihan yang menunjukkan kebersamaan ialah ...
+## 100. Sulit — ID 67120
 
-A. menawarkan bantuan agar pekerjaan bersama selesai
-B. membuat berantakan lagi
-C. menyembunyikan kotaknya
-D. mengejek yang belum selesai
+Dalam keluarga, anak-anak akan membuat satu kartu bersama. Mereka ingin setiap usul didengar, tugas dibagi sesuai kemampuan, dan alat pinjaman dikembalikan kepada pemilik. Rencana mana memenuhi semua tujuan?
 
-**Kunci: A.** Bantuan mempercepat penyelesaian tanpa merendahkan anggota lain.
+- **A.** dengarkan usul sebelum memilih desain, bagi tugas yang aman, lalu kembalikan alat sesuai izin
+- **B.** pilih desain sebelum semua usul didengar, bagi tugas, kembalikan alat
+- **C.** dengarkan usul, bagi tugas, lalu simpan alat pinjaman di rumah sendiri
+- **D.** dengarkan usul, gunakan alat sesuai izin, tetapi berikan semua tugas kepada satu anak
+
+**Kunci: A.** Rencana pertama menggabungkan musyawarah, keadilan dalam pembagian kerja, serta tanggung jawab terhadap barang pinjaman. Ketiganya dinyatakan melalui tindakan yang dapat dilakukan di rumah.

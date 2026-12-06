@@ -1,0 +1,44 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "940447c0ef2378ec00c37d456242bf56727772de471394e1888bce960cd3211a",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "questions_retained": 0,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "80720635deff7576bfe1d2f7ea0de77bd1a94cbe0e64072fb3bc67901e954c34",
+  "findings": "All 100 original prompts, options, equations and explanations read. Original repeated twenty passages, five questions per passage; rewritten with unique contexts. 30 direct civic project questions, 30 applied questions, 40 bounded decisions and multi-step models. Preserve five stock infographic references, each now asks a distinct derived quantity or conditional conclusion. No risky tasks for children, no unsupported environmental causal claims.",
+  "images": {
+    "source_image_references": 5,
+    "kept_numbers": [
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "56a9eea64f711e27156e5c9fae54d9773ae4d7db07673df34335d25b08bf853f",
+    "visual_review": "Stock infographic visually read; all five native source pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/pendidikan-pancasila.md",
+    "source": "Local curriculum Fase B semester2 topic4 and original guide citation; no claim of new source verification.",
+    "support_sources": [
+      "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct civic project,30 applied evidence and fairness,40 constrained decisions and multi-step project reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs; no shared source rows.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

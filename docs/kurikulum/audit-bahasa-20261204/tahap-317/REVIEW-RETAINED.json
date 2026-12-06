@@ -1,0 +1,302 @@
+{
+  "status": "editorially_reviewed_no_mutation",
+  "count": 37,
+  "records": [
+    {
+      "number": 3,
+      "id": 35446,
+      "correct": "A",
+      "answer": "dikembalikan ke posisi dan hadap awal yang ditentukan",
+      "reason": "Uji ulang memakai posisi dan hadap yang sama agar masukan tidak berubah.",
+      "original_content_sha256": "66223d58e10852beb3459389e2e239d70bc80125504a661b83db420dfd77a996"
+    },
+    {
+      "number": 15,
+      "id": 35470,
+      "correct": "C",
+      "answer": "C di antara B dan D",
+      "reason": "Urutan A,B,D dibanding A,B,C,D menunjukkan hanya C belum ada.",
+      "original_content_sha256": "b73165819cf9962721214469aba84fde185c9edd30eb78acc9b946240cbdf588"
+    },
+    {
+      "number": 16,
+      "id": 35472,
+      "correct": "C",
+      "answer": "kotak kosong dengan hasil harapan 0",
+      "reason": "Kasus kosong seharusnya nol, berbeda dari satu benda dan beberapa benda.",
+      "original_content_sha256": "259a6caf0e9c2cce6d167c26026fb91dca5f5125c7fdb459565e0eabab3cfc33"
+    },
+    {
+      "number": 17,
+      "id": 35474,
+      "correct": "B",
+      "answer": "urutan hurufnya",
+      "reason": "Jumlah tiap simbol sama, posisi ketiga keempat beda sehingga urutan perlu dicek.",
+      "original_content_sha256": "8e5ebb7b4df9fde6ebbf2cae2600acb51162c9f1f520fe4cd243c78e7442c540"
+    },
+    {
+      "number": 19,
+      "id": 35478,
+      "correct": "D",
+      "answer": "untuk memeriksa apakah revisi mengganggu bagian yang semula sesuai",
+      "reason": "Uji lama yang berhasil membantu menemukan dampak revisi pada bagian lain.",
+      "original_content_sha256": "3deef0996330564bd145028d4b2402f726b8a49a080c5f5a7a5db47fda2286c9"
+    },
+    {
+      "number": 24,
+      "id": 35488,
+      "correct": "D",
+      "answer": "dibedakan dan diberi catatan perubahan",
+      "reason": "Versi lama dan baru dibedakan agar hasil ditautkan ke perubahan aktual.",
+      "original_content_sha256": "4e52f7f7904ab9969ad33af79fb2890eefb8b5798cb78a0567b4a25de63b1298"
+    },
+    {
+      "number": 26,
+      "id": 35492,
+      "correct": "A",
+      "answer": "arah hadap sebelum dan sesudah putaran",
+      "reason": "Putaran mengubah hadap tanpa petak berpindah, arah hadap perlu dicatat.",
+      "original_content_sha256": "f971bff91408c086cde366e16949ab60a7ff211bafc5c1268148321a17fd5ba2"
+    },
+    {
+      "number": 35,
+      "id": 35510,
+      "correct": "A",
+      "answer": "mulai tepat di petak target dengan harapan nol langkah",
+      "reason": "Keadaan mulai tepat target harus nol langkah, membedakan pemeriksaan terlambat.",
+      "original_content_sha256": "75a603b17518b60edbc41fb3fca23581abfb65eb569384e9628a03fc4b4d8538"
+    },
+    {
+      "number": 37,
+      "id": 35514,
+      "correct": "A",
+      "answer": "tempatkan pemeriksaan batas setelah penambahan",
+      "reason": "Pembatas harus diterapkan setelah penambahan agar skor tetap ≤10.",
+      "original_content_sha256": "2def09506eb04d0193aff5b017835ff874bd556e128900eeda15bb228d24b5d6"
+    },
+    {
+      "number": 46,
+      "id": 35532,
+      "correct": "C",
+      "answer": "A 5 cm, B 5 cm; harapan A",
+      "reason": "Dua pita sama panjang harus memilih A; cabang lebih panjang memilih B keliru.",
+      "original_content_sha256": "4c62e3d80ed47bc306b0fe864e5df731b86ab019c6278f3a24c882e7f6c73890"
+    },
+    {
+      "number": 48,
+      "id": 35536,
+      "correct": "A",
+      "answer": "langkah kanan kedua menuju petak 6 yang terlarang sebelum kembali",
+      "reason": "Posisi sementara 6 melanggar batas meski akhir 5; jejak diperiksa.",
+      "original_content_sha256": "4084ce004cbe2ee9353a930d49ebd9e9fcc183afe309717a0e44b49c7e369fe3"
+    },
+    {
+      "number": 50,
+      "id": 35540,
+      "correct": "A",
+      "answer": "bawah–kanan–kanan",
+      "reason": "Gambar A1 S, A2 tertutup, B3 T; rute bawah-kanan-kanan sah, lainnya gagal.",
+      "original_content_sha256": "6fa60c007cc461735f0cd15857d536bdee43f3a86f70377ed4f43e3a14e2c788"
+    },
+    {
+      "number": 51,
+      "id": 35542,
+      "correct": "A",
+      "answer": "jangan membuang huruf terakhir saat menyalin",
+      "reason": "Menyalin seluruh huruf termasuk huruf tunggal, bukan hasil tetap dari satu contoh.",
+      "original_content_sha256": "4bde7abd216b7c93ba499dd5164b22c07f9e4f5c7b99c5e031814c1d79e47042"
+    },
+    {
+      "number": 58,
+      "id": 35556,
+      "correct": "A",
+      "answer": "belum membuktikan kesalahan terhadap masukan sah; perilaku di luar rentang perlu ketentuan sendiri",
+      "reason": "Masukan luar domain belum membuktikan kesalahan untuk masukan yang dijanjikan.",
+      "original_content_sha256": "2b62902f74971b451b94c6d8eb52918b93a7defd3090d97de5911053df59d011"
+    },
+    {
+      "number": 61,
+      "id": 35562,
+      "correct": "A",
+      "answer": "mulai 0 dan hitung semua benda",
+      "reason": "Pada jumlah positif dua kesalahan saling menutupi; mulai nol dan hitung semua diperlukan.",
+      "original_content_sha256": "4d801b0ca04c123cb29a88a884d4982ebc8337b73fc4d5ecf57e0bc9b2ca7b0f"
+    },
+    {
+      "number": 62,
+      "id": 35564,
+      "correct": "C",
+      "answer": "2 dan 4",
+      "reason": "Nomor2 mencakup P/Q,4 mencakup R/S; opsi lain melewatkan sedikitnya satu.",
+      "original_content_sha256": "5c551489a63ab929a27a10d27d84bf0a943f60c49e7465566562b74e53c23002"
+    },
+    {
+      "number": 63,
+      "id": 35566,
+      "correct": "A",
+      "answer": "3",
+      "reason": "n0/1/2 menghasilkan tumbukan keluaran, n3 pertama empat nilai berbeda.",
+      "original_content_sha256": "74526b824191632965f5e275caec4c6eb5dab60a71be5240a476b023fee9007f"
+    },
+    {
+      "number": 66,
+      "id": 35572,
+      "correct": "A",
+      "answer": "angka 4 dari utara, lalu angka 3 dari timur",
+      "reason": "4 utara dan 3 timur membedakan tiga kemungkinan dari jejak abstrak.",
+      "original_content_sha256": "18433d56a0bf10f229c49f6e40d8f24b0eccab1c12b3460a5467b02e590831f9"
+    },
+    {
+      "number": 68,
+      "id": 35576,
+      "correct": "B",
+      "answer": "baris 2",
+      "reason": "Baris kedua bernilai 3/4/0, baris lain tidak membedakan semua.",
+      "original_content_sha256": "f3b662af5d11e4cd9c6396b8d29a86e2181e435bb7ee3817602c529dc835afe0"
+    },
+    {
+      "number": 69,
+      "id": 35578,
+      "correct": "C",
+      "answer": "uji biru–biru–merah, harapan tetap 2; pada merah biarkan penghitung tetap",
+      "reason": "Biru-biru-merah menunjukkan reset keliru; merah harus tidak mengubah penghitung.",
+      "original_content_sha256": "8b80e3d31176a78bce7b69b24bb7553dbb2fa08d71c4fe3f2759755668b765be"
+    },
+    {
+      "number": 71,
+      "id": 35582,
+      "correct": "C",
+      "answer": "3",
+      "reason": "Tiga pembacaan biner diperlukan untuk delapan posisi; pembagian empat/dua/satu mencapainya.",
+      "original_content_sha256": "957b850c96f25e9adb0974419e29b8dff493489fac6fb3e9d385be8eb71c11fe"
+    },
+    {
+      "number": 74,
+      "id": 35588,
+      "correct": "B",
+      "answer": "kesalahan pada 0 sudah pulih, tetapi revisi menimbulkan kesalahan pada 2",
+      "reason": "V lama gagal 0, V baru gagal 2; jumlah uji lulus sama namun kasus berbeda.",
+      "original_content_sha256": "2a9bf6ce165a27082006a782823261ac6652779d5dfced3ea64294101f944802"
+    },
+    {
+      "number": 75,
+      "id": 35590,
+      "correct": "A",
+      "answer": "hasil 4, seharusnya 5; tukar kembali kedua nilai penambahan",
+      "reason": "Campuran dua merah satu biru mengungkap bobot tertukar, nyata4 harapan5.",
+      "original_content_sha256": "350ab44dd5b51954cd8d34709b75eb05f4fe24e76bd272bf4b87c4778e8681c1"
+    },
+    {
+      "number": 76,
+      "id": 35592,
+      "correct": "C",
+      "answer": "tepat dua tanda benar harus diterima; tepat satu harus ditolak",
+      "reason": "Kasus tepat dua membedakan lama, tepat satu membedakan revisi dari target.",
+      "original_content_sha256": "4d7c486e2b0be4a6246552e5ec38a04448a4b850a749ab4cd122566f587e4269"
+    },
+    {
+      "number": 79,
+      "id": 35598,
+      "correct": "D",
+      "answer": "ketiga syarat tidak dapat dipenuhi sekaligus; jumlah total yang mungkin selalu 1 lebih dari kelipatan 3",
+      "reason": "Total 3x+1 tidak bisa sama lima; tidak ada susunan yang memenuhi target.",
+      "original_content_sha256": "f344214db5a58653c0c4c8dec18907d9e4cbef4d03c5a6e7df540284a0beb851"
+    },
+    {
+      "number": 80,
+      "id": 35600,
+      "correct": "D",
+      "answer": "uji [3,2] dengan harapan 3 baris berisi 2; samakan urutan arti kedua data pada sambungan",
+      "reason": "Jumlah sama pada 3×2 dan2×3, periksa baris dan isi per baris secara terpisah.",
+      "original_content_sha256": "a915deb4733815a2769083bcee0d3d94ad88d47a8a861dbbad5425f0aeda2e34"
+    },
+    {
+      "number": 81,
+      "id": 35602,
+      "correct": "D",
+      "answer": "ganti salah satu sentuhan 2 menjadi 3; pada program lama lampu 2 disentuh dua kali dan 3 belum pernah",
+      "reason": "Empat sentuhan tidak selalu empat lampu, dua sentuhan 2 membalik kembali. Ganti satu 2 menjadi3.",
+      "original_content_sha256": "43ec4729c61b12c5f3242283406c8368b29e22fc29f43d581ec8b906bb2b735b"
+    },
+    {
+      "number": 84,
+      "id": 35608,
+      "correct": "C",
+      "answer": "kosongkan daftar warna pada awal tiap kotak, kemudian hitung warna berbeda dalam kotak itu",
+      "reason": "Daftar warna harus reset per kotak agar warna yang sama pada kotak berbeda tetap dihitung.",
+      "original_content_sha256": "bcc404a85097d5d036b50d9db5a4397863e24c2a7c1404b3679728ad14c7b864"
+    },
+    {
+      "number": 85,
+      "id": 35610,
+      "correct": "B",
+      "answer": "3→4, lalu 2→3, lalu 1→2",
+      "reason": "Salin kanan ke kiri mempertahankan huruf asli yang masih perlu disalin.",
+      "original_content_sha256": "12baaa23323b5ed84d1b5d38ec8056a142ed274f4ddb7f5141a4043f69d7c5c9"
+    },
+    {
+      "number": 87,
+      "id": 35614,
+      "correct": "A",
+      "answer": "ganti pilihan hanya jika nomor baru lebih kecil, bukan ketika sama",
+      "reason": "Minimum pertama harus dipertahankan pada seri, hanya ganti jika lebih kecil.",
+      "original_content_sha256": "3f6e4a1d02525a1a941f7a5f626af0fce212def09d8217de15696787187f64f7"
+    },
+    {
+      "number": 88,
+      "id": 35616,
+      "correct": "A",
+      "answer": "pada biru-biru-merah-merah-merah jumlah benar 2, tetapi revisi akan memberi 3 dan tetap tidak membaca semua kartu",
+      "reason": "Dua biru awal memberi nilai 2; memaksa 3 salah dan tetap tidak membaca semua kartu.",
+      "original_content_sha256": "0e51e7d001951f8d9a7c8979da46ec242bdf3e536c6940fc889840a734035514"
+    },
+    {
+      "number": 90,
+      "id": 35620,
+      "correct": "A",
+      "answer": "periksa jejak: 3→4→5 sudah keluar; perbaiki arti kanan satu, lalu uji ulang tanpa penutup kesalahan",
+      "reason": "Papan petak secara abstrak; jejak ke5 melanggar 1–4 meski akhir dipaksa3, perbaiki arti.",
+      "original_content_sha256": "ff3f5ae55ae0ac1ccd8f519a6303ed67ee50e2490b800274e15d143c13781ee0"
+    },
+    {
+      "number": 91,
+      "id": 35622,
+      "correct": "C",
+      "answer": "simpan nomor kartu yang sudah dihitung, lalu abaikan hanya nomor yang sudah tercatat",
+      "reason": "ID nomor kartu rekaan membedakan duplikasi catatan dari dua benda sewarna.",
+      "original_content_sha256": "0083b3fe6db3b930d136bdef5a192027ce56d0d687908a66e679b8b153a81ad8"
+    },
+    {
+      "number": 95,
+      "id": 35630,
+      "correct": "B",
+      "answer": "tidak ada masukan sah yang membedakan P dan Q; keduanya sesuai, sedangkan R selalu lebih 2",
+      "reason": "P dan Q setara dua kali n plus2; R dua kali n plus4, beda dua.",
+      "original_content_sha256": "0b65f0fdfce3ceb2bea27626d3e24c6cae593554fe73e28090c764b7496e1488"
+    },
+    {
+      "number": 96,
+      "id": 35632,
+      "correct": "D",
+      "answer": "arah hadap setelah putaran pertama: P timur, Q barat",
+      "reason": "Setelah maju pertama sama posisi utara; putaran kiri/kanan membedakan hadap pertama.",
+      "original_content_sha256": "6906a07cbdc983f99696b7565f6ee58e5344bd3c26d7f7eb085b6fe1cb92dc83"
+    },
+    {
+      "number": 97,
+      "id": 35634,
+      "correct": "B",
+      "answer": "ingat keadaan sebelumnya; tambah hanya ketika sekarang tekan dan sebelumnya lepas",
+      "reason": "Model tombol mainan menghitung peralihan lepas ke tekan bukan pembacaan tahan; dua peristiwa.",
+      "original_content_sha256": "2d6d7eeaecb4e43d4b3e03cf2048ffc3d82700db5d5a098e4b94eb1b12a22fdd"
+    },
+    {
+      "number": 100,
+      "id": 35640,
+      "correct": "D",
+      "answer": "uji U; jika gagal lanjut V, jika lulus lanjut W",
+      "reason": "U membagi P/Q dan R/S; V/W berikut sesuai cabang memastikan dua uji maksimum.",
+      "original_content_sha256": "77d61a0e3dae50c9e025e41dba951be06ccb504c91792716f49bf36d802b80ea"
+    }
+  ]
+}

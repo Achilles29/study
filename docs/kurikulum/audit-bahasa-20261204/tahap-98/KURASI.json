@@ -1,0 +1,243 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "41b0936c5402822b8347ef88f7c6b7240dd8c9191094f36dad96a6529e0f1774",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "All originals and revisions read. Replaced repetitive next-symbol questions and incomplete assumptions with explicit block count, repeated groups, prefix/suffix, total actions, order vs counts, partial block, missing or excess operation, minimal repeated block, two pattern attributes, nested loops and basic finite tabletop traces. Corrected ambiguities in original #42,52,66,77,80,90,93,100. #63 old image retained with supplemental ID12332 and two-position inference; #79,#85,#90,#93 rely on visual data. No actual machine control, offensive access, hazardous activities or food restriction.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      63
+    ],
+    "new_numbers": [
+      3,
+      7,
+      11,
+      15,
+      21,
+      26,
+      32,
+      35,
+      38,
+      41,
+      44,
+      47,
+      50,
+      53,
+      56,
+      59,
+      62,
+      67,
+      70,
+      73,
+      76,
+      79,
+      82,
+      85,
+      87,
+      90,
+      93,
+      97
+    ],
+    "new_source_count": 28,
+    "media_design_sha256": "d27542e90df48e68e576b08d052fbfe5bcae07287101177bdea6cda21395d1e8",
+    "media_source_sha256": "95dabf7fccae042d1ded526ae7d2ad45e4838c4cc99972d428d6551850f34a59",
+    "media_native_sha256": "039c0455e7ddf4c8d8796f6503464b0ace63d31e06aeacb2a42140e2b55704f6",
+    "visual_review": "All28 original illustrations viewed in seven contact sheets and old #63 viewed. Checked block boundaries, shape counts, numbering, patterned fills, finite repeat boxes, direction and labels. Native pixel/hash and marker verified.",
+    "cards": {
+      "3": {
+        "file": "revisi-koding-ulang-003.png",
+        "answer": "lingkaran",
+        "description": "star square circle",
+        "authored_number": 3
+      },
+      "7": {
+        "file": "revisi-koding-ulang-007.png",
+        "answer": "Q",
+        "description": "square circle repeated twice",
+        "authored_number": 7
+      },
+      "11": {
+        "file": "revisi-koding-ulang-011.png",
+        "answer": "tiga blok",
+        "description": "three enclosed blocks",
+        "authored_number": 11
+      },
+      "15": {
+        "file": "revisi-koding-ulang-015.png",
+        "answer": "kotak besar",
+        "description": "first position per block large",
+        "authored_number": 15
+      },
+      "21": {
+        "file": "revisi-koding-ulang-021.png",
+        "answer": "bintang dan lingkaran",
+        "description": "one each per block times2",
+        "authored_number": 21
+      },
+      "26": {
+        "file": "revisi-koding-ulang-026.png",
+        "answer": "R",
+        "description": "right3",
+        "authored_number": 26
+      },
+      "32": {
+        "file": "revisi-koding-ulang-032.png",
+        "answer": "segitiga berbintik",
+        "description": "alternating shape, pair-fill",
+        "authored_number": 32
+      },
+      "35": {
+        "file": "revisi-koding-ulang-035.png",
+        "answer": "R",
+        "description": "square star star",
+        "authored_number": 35
+      },
+      "38": {
+        "file": "revisi-koding-ulang-038.png",
+        "answer": "tiga bintang",
+        "description": "3 loops one star each",
+        "authored_number": 38
+      },
+      "41": {
+        "file": "revisi-koding-ulang-041.png",
+        "answer": "S",
+        "description": "right up twice",
+        "authored_number": 41
+      },
+      "44": {
+        "file": "revisi-koding-ulang-044.png",
+        "answer": "enam kartu",
+        "description": "two squares per block",
+        "authored_number": 44
+      },
+      "47": {
+        "file": "revisi-koding-ulang-047.png",
+        "answer": "bulan",
+        "description": "period3 index8",
+        "authored_number": 47
+      },
+      "50": {
+        "file": "revisi-koding-ulang-050.png",
+        "answer": "P",
+        "description": "prefix triangle then SC twice and square",
+        "authored_number": 50
+      },
+      "53": {
+        "file": "revisi-koding-ulang-053.png",
+        "answer": "Q",
+        "description": "CTCT",
+        "authored_number": 53
+      },
+      "56": {
+        "file": "revisi-koding-ulang-056.png",
+        "answer": "P",
+        "description": "four stars vs two",
+        "authored_number": 56
+      },
+      "59": {
+        "file": "revisi-koding-ulang-059.png",
+        "answer": "S",
+        "description": "mismatches P0 Q2 R3 S1",
+        "authored_number": 59
+      },
+      "62": {
+        "file": "revisi-koding-ulang-062.png",
+        "answer": "A-A-X-B-C-B-C",
+        "description": "AA X BCBC",
+        "authored_number": 62
+      },
+      "67": {
+        "file": "revisi-koding-ulang-067.png",
+        "answer": "2 bintang, 6 lingkaran",
+        "description": "outer2 inner3",
+        "authored_number": 67
+      },
+      "70": {
+        "file": "revisi-koding-ulang-070.png",
+        "answer": "segitiga berbintik",
+        "description": "shape cycle C,T; fill G,D,D",
+        "authored_number": 70
+      },
+      "73": {
+        "file": "revisi-koding-ulang-073.png",
+        "answer": "R",
+        "description": "right/down then down/left => (1,2)",
+        "authored_number": 73
+      },
+      "76": {
+        "file": "revisi-koding-ulang-076.png",
+        "answer": "Q",
+        "description": "BS BS BS T",
+        "authored_number": 76
+      },
+      "79": {
+        "file": "revisi-koding-ulang-079.png",
+        "answer": "angka 2 dan bintang",
+        "description": "index11: cycle3 slot2, odd star",
+        "authored_number": 79
+      },
+      "82": {
+        "file": "revisi-koding-ulang-082.png",
+        "answer": "posisi 8; segitiga",
+        "description": "mismatch8",
+        "authored_number": 82
+      },
+      "85": {
+        "file": "revisi-koding-ulang-085.png",
+        "answer": "empat",
+        "description": "12 other /3",
+        "authored_number": 85
+      },
+      "87": {
+        "file": "revisi-koding-ulang-087.png",
+        "answer": "S",
+        "description": "only S counts and ends square",
+        "authored_number": 87
+      },
+      "90": {
+        "file": "revisi-koding-ulang-090.png",
+        "answer": "A-B-A-B",
+        "description": "do only first block",
+        "authored_number": 90
+      },
+      "93": {
+        "file": "revisi-koding-ulang-093.png",
+        "answer": "enam bintang",
+        "description": "9 /3*2",
+        "authored_number": 93
+      },
+      "97": {
+        "file": "revisi-koding-ulang-097.png",
+        "answer": "R",
+        "description": "CSB CSB check",
+        "authored_number": 97
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-01-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "kemendikdasmen": "https://kodingka.kemendikdasmen.go.id/pembelajaran/",
+    "guide": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/33.%20Final%20Panduan%20Mata%20Pelajaran%20Panduan%20Mata%20Pelajaran%20Koding%20dan%20Kecerdasan%20Artifisial_12_Sep_2025_revisi%203.pdf#page=16",
+    "comparative": "https://lesson-plans.code.org/coursea-2024/20240711160604/teacher-lesson-plans/Happy-Loops.pdf#page=1",
+    "comparative2": "https://code.org/curriculum/course1/12/Teacher.pdf#page=1",
+    "guide_read": "Official learning lines29–53 Fase C+ elective and unplugged; guide lines374–425 sequence and pattern recognition. Comparative Happy Loops lines4–25,112–129 and Getting Loopy 5–7,19–23,65–72; concept references only, all exercises and diagrams original, no proprietary materials or characters copied. Local Fase A enrichment."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "ordering_sha256": "32ed873758c31f76dde14df210330ab4c5e6b244f887cfcf657870e79777fe36",
+    "draft_tiers": "30 simple repeated instructions and groups;30 expand/compact, count, partial blocks and sequence checks;40 nested groups, inverse counts, state, two pattern cycles and multiple constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions only; remaining pending.",
+    "IDs, option IDs, key positions, scopes, status and difficulty preserved. 28 new illustrations; one old retained.",
+    "No original or unrelated media removed.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "c86f4ada2f3e0b7d5f1e22a33af39a537603c99e0229097dabde18aee85e390c",
+  "questions_read": 100,
+  "questions_reauthored": 90,
+  "questions_retained": 10,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "7bd77d394a40a801b21bc9f60835130476adadd3a6cd7bc9f6699240254e5c01",
+  "findings": "All100 read;90 revised10 retained. Replace repetitive kamu ingin templates with actual short card/role-play/dialogue completion, drafting and editing. #3 permission before borrowing, #19 toy display context, #28 receipt distinct from reading, #32/35/51 missing place/day, #36 lending direction, #45 promise, #59 not finished no unsupported time, #61 fictional time intersection, #64 edits, #65 greeting/reference/close, #72 no agreement yet, #73 per group, #78 can is not promise, #80 fictional board markers, #83 three descriptors, #84 one book/it, #86 two ambiguous facts, #88 tool allocation, #89 fictional role perspective book delivery not actual pickup details, #90 two deadlines, #95 query revision not assume access, #97/100 multiple constraints. Thirteen new images, four original refs exact pixels. 100 shared SD4 English07 all rows synchronized, no double count. Hard40 separately checked. Multiple choice cannot replace free writing.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      14,
+      41,
+      68,
+      95
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      2,
+      4,
+      9,
+      12,
+      26,
+      27,
+      35,
+      61,
+      64,
+      65,
+      83,
+      88,
+      97
+    ],
+    "new_source_count": 13,
+    "retained_media_sha256": "12bf7af754c8784227b86dc70a13bc503cd1aee1111612bfb8e0bca3560693f7",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "30736fbb9c1d4c35dbf4d9fd5bf737805be118efdff20dfe2ce8bbf2d5055ccc",
+    "media_native_sha256": "29e236372eabc6948b0c633fd45bec2675fbe10881c5ce26e1e3b7428d0c2a15",
+    "media_design_sha256": "d6de71de36e76fe3ce2fe5128af997c70a79eadfdc88f6c5e73c34f94e3bdd53",
+    "visual_review": "Original three-note fictional card image retained four references with Tues→Wed agreed and same library3pm. New 13: greeting blank, From blank, Day field, birthday, signature, two books, incomplete invitation, time bars, source/draft fields, four message bits, four book cards, tool stage table, corrections. All visual text and values checked; source/native pixels exact.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/",
+    "guide_read": "Original RESEARCH and prior English2025 Fase B CP046 local grade3 sem2 unit8, British Council Writing practice/A1 writing and invitation context sources documented. Short fictional labels, requests, responses, informal messages, role, intention and revisions; MC assesses editing/selection rather than independent writing."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic message purpose/phrase,30 two linked details, editing and reference,40 multiple constraints, changes, roles, deadlines, precise drafting and uncertainty",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique existing IDs reviewed,100 shared extra rows synchronized without double counting.",
+    "90 revised,10 retained; thirteen new diagrams and four retained references.",
+    "Difficulty editorial, not empirical Olympiad calibration; higher difficulty combines evidence rather than advanced English."
+  ]
+}

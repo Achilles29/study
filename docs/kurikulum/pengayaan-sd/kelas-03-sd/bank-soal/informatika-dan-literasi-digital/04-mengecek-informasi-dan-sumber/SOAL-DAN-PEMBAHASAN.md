@@ -1,1209 +1,1123 @@
-# Mengecek informasi dan sumber — kelas 3 SD
+# Mengecek informasi dan sumber — revisi bahasa 4 Desember 2026
 
-Semester 1, Informatika Dasar dan Literasi Digital; pengayaan lokal.
+Pilihan ganda ini melatih pemeriksaan asal dan waktu informasi, kesesuaian bukti, konteks, perbandingan data, riwayat koreksi dan ketidakpastian. Penelusuran sumber umum sebaiknya didampingi guru atau orang dewasa tepercaya.
 
-## 1. Mudah
+## 1. Mudah — ID 40842
 
-Siapa yang menulis artikel merupakan pertanyaan tentang ...
+Tia membaca artikel tentang burung dan ingin tahu siapa yang bertanggung jawab atas tulisan itu. Bagian apa yang dapat diperiksa lebih dahulu?
 
-A. jumlah warna pada layar
-B. ukuran huruf artikel saja
-C. panjang kabel komputer
-D. pembuat atau penulis sumber
+- **A.** Warna dan ukuran judul.
+- **B.** Jumlah gambar pada artikel.
+- **C.** Urutan paragraf terakhir.
+- **D.** Nama penulis atau pembuat artikel.
 
-Kunci: D
-Pembahasan: Identitas pembuat membantu menelusuri asal dan pengetahuan yang mendasari tulisan. Nama yang ditemukan masih perlu dikaitkan dengan topik serta bukti, bukan langsung menjadi jaminan semua isi benar.
+**Kunci: D.** Identitas penulis membantu menelusuri asal tulisan. Kesesuaian pengetahuan penulis dan bukti yang dipakai tetap perlu diperiksa.
 
-## 2. Mudah
+## 2. Mudah — ID 40844
 
 Jadwal perpustakaan dapat berubah. Untuk kunjungan pekan ini, tanggal yang terutama perlu diperiksa ialah ...
 
-A. masa berlaku jadwal dan pembaruan dari pengelola
-B. tahun pembuatan kursi perpustakaan
-C. ulang tahun pembaca jadwal
-D. tanggal acak yang paling disukai
+- **A.** masa berlaku jadwal dan pembaruan dari pengelola
+- **B.** tahun pembuatan kursi perpustakaan
+- **C.** ulang tahun pembaca jadwal
+- **D.** tanggal acak yang paling disukai
 
-Kunci: A
-Pembahasan: Jadwal harus berlaku pada waktu kunjungan. Tulisan lama dapat tetap bermanfaat untuk sejarah, tetapi belum cukup menentukan jam layanan saat ini.
+**Kunci: A.** Jadwal harus berlaku pada waktu kunjungan. Tulisan lama dapat tetap bermanfaat untuk sejarah, tetapi belum cukup menentukan jam layanan saat ini.
 
-## 3. Mudah
+## 3. Mudah — ID 40846
 
-Sebuah poster menyebut “Pupuk kami paling hebat, beli sekarang!” Tujuan yang tampak paling kuat ialah ...
+Sebuah iklan pensil bertuliskan “Pensil kami paling hebat, beli sekarang!” Apa tujuan yang paling jelas dari ajakan itu?
 
-A. menyajikan daftar semua pupuk tanpa penilaian
-B. membuktikan semua penjual lain pasti salah
-C. mencatat seluruh hasil percobaan secara lengkap
-D. membujuk orang membeli produk
+- **A.** Membandingkan semua hasil pengujian pensil.
+- **B.** Melaporkan jumlah pensil pada suatu inventaris.
+- **C.** Menjelaskan semua jenis pensil yang tersedia.
+- **D.** Membujuk pembaca membeli pensil.
 
-Kunci: D
-Pembahasan: Ajakan membeli menunjukkan tujuan promosi. Itu alasan memeriksa bukti klaim, bukan alasan menganggap setiap isi iklan pasti salah.
+**Kunci: D.** Ajakan membeli menunjukkan tujuan promosi. Klaim paling hebat masih perlu pembanding dan bukti sebelum dianggap fakta.
 
-## 4. Mudah
+## 4. Mudah — ID 40848
 
-Bukti yang paling langsung mendukung pernyataan “ada enam pot di meja pada pukul sembilan” ialah ...
+Raka hendak membuktikan bahwa tepat pukul sembilan terdapat enam pot di meja. Bukti mana paling langsung membantu?
 
-A. banyaknya tanda seru di judul
-B. nama warna kesukaan penulis
-C. catatan penghitungan atau foto utuh meja pada waktu itu
-D. ukuran iklan di sebelah tulisan
+- **A.** Foto satu pot tanpa tanggal.
+- **B.** Daftar jenis pot dari toko.
+- **C.** Catatan penghitungan seluruh pot di meja pada pukul sembilan.
+- **D.** Catatan jumlah meja di kelas lain.
 
-Kunci: C
-Pembahasan: Bukti perlu berhubungan dengan hal yang diklaim. Catatan hitung atau foto yang jelas waktu dan cakupannya dapat diperiksa, sedangkan penampilan tulisan tidak menghitung pot.
+**Kunci: C.** Catatan lengkap pada tempat dan waktu yang sama mendukung jumlah pot yang diklaim. Bukti lain tidak mencakup seluruh pot atau waktu tepat.
 
-## 5. Mudah
+## 5. Mudah — ID 40850
 
-Kalimat “menurutku taman ini paling indah” terutama menyatakan ...
+Lia berkata, “Menurutku, taman melati sekolah paling indah.” Kalimat itu terutama mengungkapkan ...
 
-A. jumlah pohon yang pasti di semua taman
-B. jadwal resmi pengelola
-C. pendapat tentang keindahan
-D. ukuran luas taman yang telah dihitung
+- **A.** Hasil pengukuran luas taman.
+- **B.** Banyaknya tanaman melati yang dihitung.
+- **C.** Pendapat Lia tentang keindahan taman.
+- **D.** Jadwal resmi pengelola taman.
 
-Kunci: C
-Pembahasan: Kata menurutku dan penilaian paling indah menunjukkan selera. Pendapat dapat dihargai tanpa diperlakukan sebagai hasil pengukuran yang berlaku bagi semua orang.
+**Kunci: C.** Kata menurutku dan paling indah mengungkapkan penilaian pribadi. Selera Lia tidak otomatis menjadi simpulan pengukuran untuk semua orang.
 
-## 6. Mudah
+## 6. Mudah — ID 40852
 
-Judul sebuah laman cocok dengan tugas, tetapi isi belum dibaca. Langkah berikut yang masuk akal ialah ...
+Judul halaman cocok dengan pertanyaan IPA, tetapi isi belum dibaca. Apa yang perlu dilakukan sebelum mengutip jawaban?
 
-A. salin kalimat apa pun yang paling panjang
-B. baca bagian relevan dan periksa dukungannya
-C. anggap seluruh tugas sudah terjawab dari judul
-D. hitung warna judul sebagai bukti isi
+- **A.** Gunakan judul sebagai jawaban lengkap.
+- **B.** Baca bagian yang relevan dan periksa bukti pendukungnya.
+- **C.** Pilih kalimat terpanjang tanpa memeriksa makna.
+- **D.** Anggap tampilan halaman menjamin isi benar.
 
-Kunci: B
-Pembahasan: Judul memberi petunjuk topik, bukan seluruh jawaban. Isi dapat mempunyai syarat, waktu, atau objek yang berbeda dari kebutuhan tugas.
+**Kunci: B.** Judul membantu menemukan topik. Penjelasan, batas, dan bukti tersedia pada isi yang perlu diperiksa.
 
-## 7. Mudah
+## 7. Mudah — ID 40854
 
-Foto lama diberi tulisan “kejadian pagi ini”. Apa yang perlu diperiksa?
+Sebuah foto diberi keterangan “kejadian pagi ini”, padahal Nala pernah melihat foto yang sangat mirip pada album lama. Apa yang sebaiknya diperiksa?
 
-A. banyaknya orang yang menyukai tulisan
-B. warna bingkai yang paling menarik
-C. nama aplikasi pengubah ukuran saja
-D. asal foto, waktu, dan tempat pengambilannya
+- **A.** Warna bingkai album.
+- **B.** Jumlah tanda suka pada kiriman baru.
+- **C.** Panjang kalimat keterangannya.
+- **D.** Asal gambar serta waktu dan tempat pengambilannya.
 
-Kunci: D
-Pembahasan: Gambar nyata dapat ditempatkan dalam konteks waktu atau lokasi yang keliru. Menelusuri foto asal membantu membedakan keaslian gambar dari kecocokan keterangannya.
+**Kunci: D.** Foto yang asli pun dapat memiliki keterangan waktu atau tempat keliru. Menelusuri asal membantu memeriksa apakah label terbaru sesuai.
 
-## 8. Mudah
+## 8. Mudah — ID 40856
 
-Pesan berantai meminta diteruskan segera, tetapi tidak memberi asal berita. Tindakan awal yang tepat ialah ...
+Pesan berantai tidak menyebut asal berita, tetapi meminta pembaca segera meneruskannya. Apa sikap yang bertanggung jawab?
 
-A. hapus sumber yang belum dibaca dari ingatan lalu anggap benar
-B. tambahkan nama teman sebagai penulis tanpa bertanya
-C. tahan penyebaran dan periksa bersama orang dewasa tepercaya
-D. teruskan karena kata segera menjamin kebenaran
+- **A.** Nilai kebenaran hanya dari kata segera.
+- **B.** Anggap banyaknya tanda seru membuktikan berita.
+- **C.** Jangan meneruskan sebelum sumber diperiksa bersama orang dewasa tepercaya.
+- **D.** Tandai berita sudah diperiksa karena pernah melihat pesan serupa.
 
-Kunci: C
-Pembahasan: Desakan menyebarkan bukan bukti. Jeda memberi kesempatan menelusuri asal serta memastikan konteks sebelum menambah penyebaran informasi yang belum jelas.
+**Kunci: C.** Desakan tidak menggantikan bukti. Menunda penyebaran memberi kesempatan memastikan asal dan isi pesan.
 
-## 9. Mudah
+## 9. Mudah — ID 40858
 
-Rafi belum menemukan siapa pembuat sebuah pengumuman. Pernyataan yang jujur ialah ...
+Rafi telah membaca sebuah pengumuman namun belum menemukan siapa pembuatnya. Bagaimana menuliskan hasil pemeriksaannya dengan jujur?
 
-A. pembuatnya pasti guru kelas Rafi
-B. pembuatnya belum diketahui dari bahan yang diperiksa
-C. semua isi otomatis sudah terbukti salah
-D. pembuatnya pasti tidak pernah ada
+- **A.** Pembuat pasti petugas sekolah.
+- **B.** Pembuat belum diketahui dari bahan yang sudah diperiksa.
+- **C.** Pembuat pasti tidak ada.
+- **D.** Seluruh isi sudah terbukti keliru.
 
-Kunci: B
-Pembahasan: Ketiadaan informasi pada penelusuran saat ini berbeda dari bukti bahwa sesuatu tidak ada atau salah. Kekurangan itu dicatat dan dapat ditanyakan kepada pihak yang tepat.
+**Kunci: B.** Yang diketahui adalah identitas belum ditemukan. Itu tidak menentukan benar-salah seluruh isi atau memastikan pembuatnya tidak ada.
 
-## 10. Mudah
+## 10. Mudah — ID 40860
 
-Dua laman memakai foto dan kalimat yang sama persis dari satu laporan. Mengapa asalnya perlu ditelusuri?
+Dua situs memuat foto serta kalimat persis sama dari satu laporan. Mengapa keduanya belum tentu termasuk dua bukti mandiri?
 
-A. dua alamat menjamin semua kesimpulan benar
-B. keduanya mungkin mengulang satu sumber, bukan dua pemeriksaan mandiri
-C. kalimat yang sama selalu membuktikan dua percobaan berbeda
-D. foto yang sama membuat tanggal tidak penting
+- **A.** Alamat berbeda selalu berarti percobaan dilakukan dua kali.
+- **B.** Kedua situs mungkin mengulang pengamatan dari satu sumber yang sama.
+- **C.** Foto sama membuktikan penulisnya mengukur secara terpisah.
+- **D.** Teks sama menjamin waktu kejadian identik tanpa pemeriksaan.
 
-Kunci: B
-Pembahasan: Jumlah alamat tidak selalu sama dengan jumlah asal informasi. Salinan dapat membantu menemukan laporan, tetapi belum menambah pengamatan mandiri.
+**Kunci: B.** Salinan tidak menambah pengamatan baru dengan sendirinya. Asal laporan perlu ditelusuri untuk menilai jumlah bukti mandiri.
 
-## 11. Mudah
+## 11. Mudah — ID 40862
 
-Penulis artikel tanaman dikenal ahli membuat sepatu. Untuk menilai tulisan tanamannya, murid sebaiknya ...
+Seorang pembuat sepatu menulis artikel tentang pertumbuhan tanaman. Bagaimana menilai klaim tanamannya secara adil?
 
-A. menganggap keahlian sepatu otomatis membuktikan semua klaim tanaman
-B. memilih berdasarkan jumlah huruf namanya
-C. menolak membaca bukti karena pekerjaannya berbeda
-D. memeriksa pengetahuan terkait tanaman dan bukti yang dipakai
+- **A.** Terima semua klaim karena pembuatnya ahli sepatu.
+- **B.** Tolak klaim hanya karena pekerjaan penulis berbeda.
+- **C.** Pilih berdasarkan jumlah pengikut penulis tanpa membaca isi.
+- **D.** Periksa pengetahuan yang berhubungan dengan tanaman dan bukti yang digunakan.
 
-Kunci: D
-Pembahasan: Keahlian perlu sesuai pertanyaan. Pekerjaan yang berbeda tidak otomatis membuat tulisan salah, tetapi tidak menggantikan bukti yang relevan.
+**Kunci: D.** Keahlian perlu dinilai menurut topik. Pekerjaan berbeda bukan bukti salah, tetapi bukan pula jaminan klaim tentang tanaman.
 
-## 12. Mudah
+## 12. Mudah — ID 40864
 
-Angka “10” pada grafik belum diberi satuan. Sebelum menggunakannya, tanyakan ...
+Grafik berjudul Hasil Pengamatan menampilkan angka 10 tanpa satuan atau keterangan. Apa yang harus jelas sebelum angka itu digunakan?
 
-A. mengapa angka itu bukan warna merah
-B. siapa yang paling menyukai angka sepuluh
-C. sepuluh apa yang dihitung atau diukur
-D. berapa tombol pada perangkat pembaca
+- **A.** Warna batang pada grafik lain.
+- **B.** Jumlah halaman buku yang memuat grafik.
+- **C.** Apa yang diukur atau dihitung, termasuk satuannya.
+- **D.** Bentuk huruf judul grafik.
 
-Kunci: C
-Pembahasan: Angka memerlukan arti: misalnya sepuluh buku atau sepuluh sentimeter. Tanpa satuan dan keterangan, pembaca dapat membandingkan hal yang berbeda.
+**Kunci: C.** Angka sepuluh dapat berarti sepuluh sentimeter, sepuluh benda, atau ukuran lain. Satuan dan objek perlu diketahui agar tidak salah membandingkan.
 
-## 13. Mudah
+## 13. Mudah — ID 40866
 
-Sumber memperbaiki angka 18 menjadi 16 disertai alasan salah hitung. Catatan murid sebaiknya ...
+Laporan kelas semula mencatat 18 buku. Penghitungan ulang memperbaikinya menjadi 16 dan menunjukkan bahwa dua buku sempat dihitung dua kali. Angka mana sebaiknya dicatat beserta riwayatnya?
 
-A. menghapus seluruh tanggal agar perubahan tak terlihat
-B. memakai angka yang telah dikoreksi sambil mencatat perubahan
-C. mencampur 18 dan 16 menjadi 34 tanpa alasan
-D. tetap memakai 18 karena pertama dilihat
+- **A.** 18, karena muncul lebih dahulu.
+- **B.** 16, dengan keterangan hasil penghitungan ulang.
+- **C.** 34, jumlah angka lama dan baru.
+- **D.** 17, rata-rata angka lama dan baru.
 
-Kunci: B
-Pembahasan: Koreksi yang jelas membantu pembaca mengikuti pembaruan. Kesalahan lama tidak dipertahankan hanya karena dibaca lebih dahulu; alasan perbaikannya juga diperiksa.
+**Kunci: B.** Koreksi mengatasi duplikasi yang ditemukan. Angka 16 didukung hitung ulang, sementara riwayat perubahan membantu menjelaskan mengapa catatan terdahulu berbeda.
 
-## 14. Mudah
+## 14. Mudah — ID 40868
 
-Tulisan panjang tampak rapi dan berwarna indah. Apa yang belum dijamin oleh kerapian itu?
+Halaman P rapi dengan gambar menarik; halaman Q hanya teks sederhana. Kedua sumber membahas topik sama. Bagaimana menentukan sumber yang tepat?
 
-A. adanya unsur tampilan
-B. kemudahan melihat warna tertentu
-C. ketepatan isi serta bukti pendukungnya
-D. jumlah warna yang terlihat
+- **A.** Pasti P karena lebih rapi.
+- **B.** Pasti Q karena tidak memakai gambar.
+- **C.** Periksa asal, isi, dan bukti keduanya.
+- **D.** Keduanya benar karena topiknya sama.
 
-Kunci: C
-Pembahasan: Tampilan dapat membantu membaca, tetapi ketepatan memerlukan pemeriksaan isi, asal, dan bukti. Tulisan rapi maupun sederhana sama-sama perlu dinilai dengan alasan yang sesuai.
+**Kunci: C.** Kerapian membantu keterbacaan, tetapi tidak menjamin ketepatan. Kesesuaian sumber ditentukan melalui isi serta dukungannya.
 
-## 15. Mudah
+## 15. Mudah — ID 40870
 
-Di buku dongeng, burung dapat berbicara kepada bulan. Ketika membaca bagian itu, murid perlu ...
+Dalam dongeng, seekor burung berbicara kepada Bulan. Apa yang perlu diingat saat menggunakan cerita itu untuk tugas tentang hewan?
 
-A. menjadikannya jadwal bulan berbicara
-B. menyatakan seluruh buku berisi data pengukuran
-C. mengenali konteks cerita rekaan
-D. menganggapnya rekaman percobaan semua burung
+- **A.** Percakapan itu membuktikan semua burung dapat berbicara kepada Bulan.
+- **B.** Dongeng otomatis menjadi laporan percobaan jika diberi ilustrasi.
+- **C.** Peristiwa tersebut adalah bagian cerita rekaan, bukan hasil pengamatan burung.
+- **D.** Seluruh informasi sains di buku lain pasti mengikuti dongeng.
 
-Kunci: C
-Pembahasan: Cerita mempunyai tujuan imajinatif. Mengenali jenis sumber mencegah memperlakukan peristiwa rekaan sebagai laporan pengamatan nyata.
+**Kunci: C.** Cerita imajinatif dapat dinikmati sebagai karya sastra. Peristiwa tokohnya tidak otomatis menjadi fakta pengamatan dunia nyata.
 
-## 16. Mudah
+## 16. Mudah — ID 40872
 
-Informasi di internet berbeda dengan buku yang dibaca Tia. Respons yang paling membantu ialah ...
+Buku dan halaman internet memberi penjelasan berbeda tentang satu topik. Langkah apa paling membantu sebelum menentukan penjelasan yang sesuai?
 
-A. pilih buku karena semua buku tak mungkin keliru
-B. cocokkan pertanyaan, waktu, dan bukti keduanya
-C. anggap perbedaan selesai dengan memilih sampul favorit
-D. pilih internet karena semua laman pasti lebih benar
+- **A.** Pilih buku hanya karena berbentuk cetak.
+- **B.** Bandingkan objek, waktu, pertanyaan yang dijawab, serta bukti pada kedua sumber.
+- **C.** Pilih halaman internet hanya karena diterbitkan daring.
+- **D.** Pilih yang judulnya lebih menarik.
 
-Kunci: B
-Pembahasan: Media tidak sendirinya menentukan kebenaran. Perbedaan dapat berasal dari konteks atau pembaruan, sehingga isi serta dasarnya perlu dibandingkan.
+**Kunci: B.** Media bukan ukuran tunggal kebenaran. Perbedaan dapat disebabkan konteks, pembaruan, metode, atau kesalahan yang perlu diperiksa.
 
-## 17. Mudah
+## 17. Mudah — ID 40874
 
 Seorang murid menulis bahwa hasil pengukuran berasal dari buku tertentu. Keterangan asal itu membantu pembaca ...
 
-A. menemukan dan memeriksa informasi yang dipakai
-B. menghapus kewajiban membaca konteks
-C. membuktikan semua isi buku tanpa membacanya
-D. mengubah pendapat menjadi angka otomatis
+- **A.** menemukan dan memeriksa informasi yang dipakai
+- **B.** menghapus kewajiban membaca konteks
+- **C.** membuktikan semua isi buku tanpa membacanya
+- **D.** mengubah pendapat menjadi angka otomatis
 
-Kunci: A
-Pembahasan: Menyebut sumber memberi jejak pemeriksaan. Sumber yang disebut tetap perlu dibuka dan dinilai kesesuaiannya.
+**Kunci: A.** Menyebut sumber memberi jejak pemeriksaan. Sumber yang disebut tetap perlu dibuka dan dinilai kesesuaiannya.
 
-## 18. Mudah
+## 18. Mudah — ID 40876
 
-Pengumuman memuat tanggal unggah dan tanggal pelaksanaan. Untuk mengetahui kapan kegiatan berlangsung, gunakan ...
+Pengumuman diunggah pada 3 Agustus. Isi pengumuman menyebut lomba membaca akan diadakan 15 Agustus. Kapan lomba dijadwalkan berlangsung?
 
-A. tanggal lahir pembuat pengumuman
-B. tanggal unggah tanpa melihat isi
-C. tanggal paling besar tanpa mengetahui artinya
-D. tanggal pelaksanaan yang tertulis
+- **A.** 3 Agustus.
+- **B.** 12 Agustus.
+- **C.** 18 Agustus.
+- **D.** 15 Agustus.
 
-Kunci: D
-Pembahasan: Tanggal yang berbeda menunjukkan hal berbeda. Unggahan hari ini dapat mengumumkan kegiatan pekan depan atau menceritakan kegiatan yang sudah lewat.
+**Kunci: D.** Tanggal unggah adalah waktu pengumuman diterbitkan. Jadwal kegiatan tercantum pada isi, yaitu 15 Agustus.
 
-## 19. Mudah
+## 19. Mudah — ID 40878
 
-Kata “semua” pada klaim “semua anak memilih merah” perlu didukung oleh ...
+Seorang anggota kelas berkata, “Semua anak di kelas memilih merah,” setelah baru melihat pilihan satu teman. Informasi apa yang perlu diperiksa untuk mendukung klaim seluruh kelas?
 
-A. data seluruh kelompok yang dimaksud atau alasan yang memadai untuk cakupan itu
-B. warna judul formulir
-C. satu anak saja yang kebetulan memakai merah
-D. jumlah orang yang meneruskan klaim
+- **A.** Data pilihan seluruh anak yang dimaksud.
+- **B.** Foto seorang anak berpakaian merah.
+- **C.** Jumlah pensil merah di kotak guru.
+- **D.** Banyaknya orang yang pernah mendengar kalimat itu.
 
-Kunci: A
-Pembahasan: Klaim yang mencakup seluruh kelompok tidak cukup dibuktikan satu contoh. Batas kelompok serta kelengkapan pengamatan perlu jelas.
+**Kunci: A.** Klaim semua mencakup setiap anak kelas. Satu contoh hanya menunjukkan pilihan satu orang dan belum membuktikan pilihan yang lain.
 
-## 20. Mudah
+## 20. Mudah — ID 40880
 
-Tulisan “bersponsor” memberi petunjuk bahwa ...
+Di awal sebuah ulasan alat tulis tertulis “konten bersponsor”. Apa informasi yang diberikan tanda tersebut kepada pembaca?
 
-A. penulis pasti tidak boleh memberi bukti
-B. isi pasti merupakan pengumuman sekolah
-C. ada dukungan promosi yang perlu diketahui pembaca
-D. setiap angka dalam tulisan pasti palsu
+- **A.** Seluruh angka pada ulasan pasti salah.
+- **B.** Produk tersebut pasti sudah lulus semua pengujian.
+- **C.** Ada hubungan dukungan promosi yang perlu diperhatikan saat menilai klaim.
+- **D.** Pembaca tidak perlu memeriksa bukti lagi.
 
-Kunci: C
-Pembahasan: Keterangan dukungan membantu memahami tujuan atau hubungan pembuat dengan produk. Klaimnya tetap dinilai berdasarkan bukti, tidak otomatis dibenarkan atau disalahkan.
+**Kunci: C.** Sponsor membantu menjelaskan hubungan pembuat konten dengan promosi. Klaim masih harus dinilai melalui bukti, bukan langsung dipercaya atau ditolak.
 
-## 21. Mudah
+## 21. Mudah — ID 40882
 
 Bacaan menyebut “hasil ini berlaku pada dua pot yang diamati”. Ringkasan yang menjaga batasnya ialah ...
 
-A. hasil sudah berlaku pada semua musim tanpa pemeriksaan
-B. seluruh tanaman di dunia pasti sama
-C. tidak satu pun pot menunjukkan hasil
-D. dua pot pengamatan menunjukkan hasil itu
+- **A.** hasil sudah berlaku pada semua musim tanpa pemeriksaan
+- **B.** seluruh tanaman di dunia pasti sama
+- **C.** tidak satu pun pot menunjukkan hasil
+- **D.** dua pot pengamatan menunjukkan hasil itu
 
-Kunci: D
-Pembahasan: Ringkasan tidak memperluas cakupan melebihi bahan. Dua pot memberi informasi tentang pengamatan itu, bukan otomatis semua tanaman dan semua musim.
+**Kunci: D.** Ringkasan tidak memperluas cakupan melebihi bahan. Dua pot memberi informasi tentang pengamatan itu, bukan otomatis semua tanaman dan semua musim.
 
-## 22. Mudah
+## 22. Mudah — ID 40884
 
-Nama lembaga tercetak pada gambar yang diteruskan orang lain. Untuk memeriksa apakah gambar benar dari lembaga itu, murid dapat ...
+Gambar jadwal yang diteruskan memuat logo perpustakaan. Murid belum tahu apakah jadwal benar-benar diterbitkan oleh perpustakaan tersebut. Cara apa yang paling membantu?
 
-A. menghitung jumlah penerus gambar sebagai pengesahan
-B. percaya pada logo saja tanpa menelusuri
-C. menggambar logo lebih besar agar sah
-D. mencari pengumuman asal melalui kanal lembaga yang sudah dikenal bersama pendamping
+- **A.** Anggap logo cukup sebagai bukti asal.
+- **B.** Hitung jumlah kiriman untuk menentukan keaslian.
+- **C.** Pilih gambar beresolusi paling besar sebagai sumber resmi.
+- **D.** Minta pendamping memeriksa pengumuman asal dari kanal perpustakaan yang sudah dikenal.
 
-Kunci: D
-Pembahasan: Logo dapat disalin. Menelusuri asal pengumuman membantu memeriksa apakah lembaga memang menerbitkannya dan apakah isi masih sama.
+**Kunci: D.** Logo pada kiriman dapat berasal dari tempat lain. Pemeriksaan melalui kanal pengelola yang tepercaya membantu menelusuri penerbit dan versi informasi.
 
-## 23. Mudah
+## 23. Mudah — ID 40886
 
-Dalam catatan pengamatan, kalimat “mungkin karena kurang air” berbeda dari “tanah terukur kering” karena ...
+Catatan A menyatakan “tanah terukur kering”. Catatan B berbunyi “mungkin daun layu karena kurang air”. Apa perbedaan kedua catatan?
 
-A. kalimat kedua pasti pendapat selera
-B. keduanya selalu bukti penyebab yang sudah pasti
-C. yang pertama dugaan penjelasan, yang kedua laporan pengamatan
-D. kata mungkin berarti pengamatan tak pernah dilakukan
+- **A.** A adalah selera pribadi, B hasil pengukuran pasti.
+- **B.** Keduanya membuktikan sebab layu secara pasti.
+- **C.** A melaporkan pengamatan, sedangkan B mengajukan dugaan penyebab.
+- **D.** B membuktikan bahwa pengamatan tidak pernah dilakukan.
 
-Kunci: C
-Pembahasan: Dugaan sebab dapat diuji lebih lanjut. Pengamatan tentang keadaan belum sendirinya membuktikan penyebabnya.
+**Kunci: C.** Pengamatan mencatat keadaan yang terukur. Dugaan mengenai penyebab masih perlu bukti dan tidak boleh dianggap pasti hanya dari satu keadaan.
 
-## 24. Mudah
+## 24. Mudah — ID 40888
 
-Seseorang tidak setuju dengan pendapat Rina. Cara menanggapi informasi secara baik ialah ...
+Rina dan Ari berbeda pendapat tentang hasil pengamatan. Bagaimana mendiskusikannya secara baik?
 
-A. menganggap ketidaksukaan sebagai hasil percobaan
-B. memeriksa alasan dan bukti tanpa mengejek orangnya
-C. menghapus semua bukti yang tidak disukai
-D. menghina nama Rina agar angkanya berubah
+- **A.** Pilih pendapat yang disampaikan dengan suara paling keras.
+- **B.** Bandingkan alasan dan bukti, tanpa menyerang pribadi teman.
+- **C.** Nilai informasi berdasarkan kedekatan dengan penulis.
+- **D.** Anggap perbedaan pendapat membuktikan keduanya salah.
 
-Kunci: B
-Pembahasan: Penilaian ditujukan pada klaim serta dukungannya. Menghina pembuat tidak memeriksa ketepatan informasi dan menyulitkan diskusi.
+**Kunci: B.** Pembahasan informasi perlu diarahkan pada klaim dan bukti. Sikap hormat membantu kedua pihak meninjau alasan tanpa menyalahkan orangnya.
 
-## 25. Mudah
+## 25. Mudah — ID 40890
 
 Di bawah grafik tertulis “data latihan, bukan hasil survei nyata”. Artinya ...
 
-A. grafik dipakai untuk belajar dan tidak boleh disebut survei nyata kelas
-B. judul grafik menghapus keterangan itu
-C. angka latihan selalu berasal dari pemerintah
-D. grafik pasti menggambarkan semua sekolah
+- **A.** grafik dipakai untuk belajar dan tidak boleh disebut survei nyata kelas
+- **B.** judul grafik menghapus keterangan itu
+- **C.** angka latihan selalu berasal dari pemerintah
+- **D.** grafik pasti menggambarkan semua sekolah
 
-Kunci: A
-Pembahasan: Data rekaan dapat berguna untuk belajar membaca grafik. Asalnya harus tetap dinyatakan agar pembaca tidak mengira angka itu hasil pengumpulan lapangan.
+**Kunci: A.** Data rekaan dapat berguna untuk belajar membaca grafik. Asalnya harus tetap dinyatakan agar pembaca tidak mengira angka itu hasil pengumpulan lapangan.
 
-## 26. Mudah
+## 26. Mudah — ID 40892
 
-Laman menyebut “paling cepat” tanpa menjelaskan dibandingkan dengan apa. Kekurangan pentingnya ialah ...
+Satu iklan menyatakan “penghapus paling cepat membersihkan tulisan”, tetapi tidak menyebut produk pembanding atau cara mengukurnya. Apa yang belum jelas?
 
-A. huruf pada kata cepat terlalu sedikit
-B. dasar pembanding dan cara pengujiannya belum jelas
-C. judul belum diulang sepuluh kali
-D. warna gambar belum cukup cerah
+- **A.** Warna huruf pada ungkapan paling cepat.
+- **B.** Pembanding serta cara pengujiannya.
+- **C.** Jumlah kata dalam nama produk.
+- **D.** Ukuran gambar logo.
 
-Kunci: B
-Pembahasan: Klaim perbandingan membutuhkan pembanding dan ukuran yang sesuai. Tanpa itu, pembaca belum tahu apa yang benar-benar diuji.
+**Kunci: B.** Klaim paling cepat membutuhkan ukuran waktu serta produk yang dibandingkan dalam keadaan sebanding.
 
-## 27. Mudah
+## 27. Mudah — ID 40894
 
-Informasi yang belum sempat diperiksa sebaiknya diberi catatan ...
+Guru meminta menandai data yang belum sempat diperiksa. Label yang jujur ialah ...
 
-A. sudah diuji oleh semua orang
-B. belum terverifikasi pada pemeriksaan ini
-C. pasti benar karena sudah tersimpan
-D. pasti bohong karena belum dibuka
+- **A.** Terbukti benar.
+- **B.** Belum diverifikasi.
+- **C.** Terbukti salah.
+- **D.** Sudah diperiksa semua pihak.
 
-Kunci: B
-Pembahasan: Belum diperiksa merupakan status pengetahuan, bukan vonis benar atau salah. Catatan itu mencegah dugaan ditulis sebagai kepastian.
+**Kunci: B.** Belum diverifikasi berarti pemeriksaan belum selesai. Itu bukan penetapan bahwa isi salah atau benar.
 
-## 28. Mudah
+## 28. Mudah — ID 40896
 
-Untuk mengetahui aturan peminjaman buku di perpustakaan sekolahnya, sumber awal yang paling langsung ialah ...
+Kelas hendak mengetahui aturan meminjam buku di perpustakaan sekolah sendiri. Sumber awal mana paling tepat?
 
-A. iklan toko tas di kota lain
-B. komentar tentang perpustakaan yang tidak disebut tempatnya
-C. dongeng tanpa kaitan dengan perpustakaan
-D. aturan dan petugas perpustakaan sekolah tersebut
+- **A.** Ulasan sebuah toko buku.
+- **B.** Aturan perpustakaan kota lain.
+- **C.** Cerita tentang perpustakaan rekaan.
+- **D.** Aturan terkini dan petugas perpustakaan sekolah tersebut.
 
-Kunci: D
-Pembahasan: Pengelola setempat mengetahui aturan layanan yang menjadi tanggung jawabnya. Tetap periksa masa berlaku serta apakah aturan itu memang untuk perpustakaan yang dimaksud.
+**Kunci: D.** Pengelola setempat bertanggung jawab atas aturan layanannya. Masa berlaku dan ketentuan untuk perpustakaan yang dimaksud perlu dipastikan.
 
-## 29. Mudah
+## 29. Mudah — ID 40898
 
-Satu gambar hanya memperlihatkan sudut halaman sekolah. Kesimpulan yang aman dari gambar itu ialah ...
+Foto hanya memperlihatkan satu sudut taman sekolah. Pernyataan mana yang paling dapat didukung oleh foto itu?
 
-A. apa yang tampak pada bagian dan waktu yang direkam
-B. semua sekolah lain mempunyai halaman serupa
-C. semua sudut sekolah pada setiap waktu pasti sama
-D. bagian yang tak tampak pasti kosong
+- **A.** Keadaan yang terlihat pada sudut tersebut saat foto diambil.
+- **B.** Seluruh taman pasti mempunyai keadaan sama setiap saat.
+- **C.** Bagian taman yang di luar bingkai pasti kosong.
+- **D.** Semua taman sekolah lain berbentuk sama.
 
-Kunci: A
-Pembahasan: Cakupan gambar dibatasi bingkai serta waktu pengambilan. Bagian di luar bingkai belum dapat ditentukan hanya dari foto itu.
+**Kunci: A.** Foto hanya mencatat bagian dan waktu tertentu. Keadaan di luar bingkai atau waktu lain belum bisa disimpulkan dari gambar.
 
-## 30. Mudah
+## 30. Mudah — ID 40900
 
-Setelah mengetahui informasi yang ia bagikan keliru, tindakan yang bertanggung jawab ialah ...
+Dita membagikan jadwal kelas yang ternyata sudah salah. Ia memperoleh koreksi dari guru. Apa tindakan yang membantu penerima tidak memakai jadwal lama?
 
-A. mengganti nama penulis menjadi teman
-B. memberi koreksi yang jelas kepada penerima melalui pendamping bila perlu
-C. menyalahkan pembaca tanpa menyampaikan koreksi
-D. diam-diam menambah penerima agar kesalahan tampak umum
+- **A.** Biarkan penerima mencari tahu sendiri tanpa pemberitahuan.
+- **B.** Sampaikan koreksi yang jelas kepada penerima dengan bantuan pendamping bila perlu.
+- **C.** Ganti topik pembicaraan tanpa menjelaskan kekeliruan.
+- **D.** Anggap jadwal lama tidak masalah karena sudah tersebar.
 
-Kunci: B
-Pembahasan: Koreksi perlu menjangkau orang yang mungkin memakai informasi lama. Penjelasan yang jelas membantu memperbaiki pemahaman tanpa mempermalukan orang lain.
+**Kunci: B.** Koreksi perlu menjangkau orang yang menerima informasi lama. Penjelasan tentang versi yang benar mencegah penggunaan jadwal yang keliru.
 
-## 31. Sedang
+## 31. Sedang — ID 40902
 
 Pada 8 Mei, perpustakaan mengunggah jadwal yang berlaku mulai 12 Mei. Tia akan datang 10 Mei. Mengapa unggahan baru itu belum langsung menentukan jam kunjungannya?
 
-A. tanggal unggah sama dengan setiap tanggal layanan
-B. jadwal 12 Mei pasti berlaku mundur sejak 8 Mei
-C. jadwal tersebut baru berlaku sesudah tanggal kunjungan
-D. semua unggahan baru selalu tidak berguna
+- **A.** tanggal unggah sama dengan setiap tanggal layanan
+- **B.** jadwal 12 Mei pasti berlaku mundur sejak 8 Mei
+- **C.** jadwal tersebut baru berlaku sesudah tanggal kunjungan
+- **D.** semua unggahan baru selalu tidak berguna
 
-Kunci: C
-Pembahasan: Tanggal penerbitan dan masa berlaku berbeda. Untuk 10 Mei perlu aturan yang masih berlaku saat itu, atau konfirmasi pengelola, bukan otomatis jadwal mulai 12 Mei.
+**Kunci: C.** Tanggal penerbitan dan masa berlaku berbeda. Untuk 10 Mei perlu aturan yang masih berlaku saat itu, atau konfirmasi pengelola, bukan otomatis jadwal mulai 12 Mei.
 
-## 32. Sedang
+## 32. Sedang — ID 40904
 
-Pernyataan awal: “Lima bibit di baki A tumbuh.” Ringkasan Raka: “Semua bibit di sekolah tumbuh.” Apa yang berubah tanpa dukungan?
+Catatan pengamatan menyebut “lima bibit di baki A tumbuh”. Ringkasan Raka berbunyi “seluruh bibit sekolah tumbuh”. Bagian mana yang tidak sesuai dukungan catatan?
 
-A. nama baki berubah menjadi ukuran tinggi
-B. cakupan dari lima bibit di satu baki menjadi seluruh sekolah
-C. waktu pengamatan menjadi lebih singkat secara pasti
-D. jumlah lima tetap hanya lima tanpa perubahan
+- **A.** Nama baki dianggap jenis tanaman.
+- **B.** Cakupan berubah dari lima bibit di satu baki menjadi seluruh bibit sekolah.
+- **C.** Jumlah lima menjadi waktu pengamatan.
+- **D.** Ringkasan tetap mencakup lima bibit saja.
 
-Kunci: B
-Pembahasan: Pengamatan terbatas pada lima bibit di A. Belum ada data seluruh bibit sekolah; memperluas cakupan mengubah kekuatan klaim.
+**Kunci: B.** Catatan hanya memberi informasi tentang lima bibit di baki A. Tidak ada pemeriksaan yang dinyatakan terhadap seluruh bibit di sekolah.
 
-## 33. Sedang
+## 33. Sedang — ID 40906
 
-Artikel P memuat cara pengukuran dan daftar hasil. Artikel Q menyebut P lalu menyalin hasilnya. Untuk mengetahui bagaimana angka diperoleh, sumber paling langsung di antara keduanya ialah ...
+Artikel P menunjukkan daftar data dan cara mengukurnya. Artikel Q mengutip P, tetapi hanya menyajikan hasil. Sumber mana lebih langsung untuk memeriksa proses pengukuran?
 
-A. Q pasti lebih langsung karena diterbitkan belakangan
-B. P, dengan tetap menelaah cara dan kelengkapan catatannya
-C. keduanya pasti berasal dari percobaan terpisah
-D. tidak satu pun boleh diperiksa karena ada angka
+- **A.** Q, karena terbit sesudah P.
+- **B.** P, karena memuat catatan dan metode asal.
+- **C.** Keduanya pasti berasal dari pengukuran berbeda.
+- **D.** Q, karena tidak memuat cara ukur sehingga lebih ringkas.
 
-Kunci: B
-Pembahasan: P memuat catatan asal yang diringkas Q. Kedekatan pada sumber membantu memeriksa proses, tetapi tidak membuat metode atau hasil P kebal dari kesalahan.
+**Kunci: B.** P memberi akses pada metode dan hasil yang mendasari Q. Kedekatan dengan pengukuran membantu pemeriksaan, tanpa menjamin metodenya pasti benar.
 
-## 34. Sedang
+## 34. Sedang — ID 40908
 
-Sebuah iklan menyatakan satu botol cukup untuk delapan pot. Keterangan kecil berbunyi “masing-masing pot memakai satu sendok”. Mengapa keterangan kecil itu penting?
+Brosur perlengkapan kerajinan menyatakan satu bungkus berisi stiker untuk delapan kartu, dengan syarat setiap kartu diberi dua stiker. Mengapa syarat dua stiker penting?
 
-A. jumlah pot bergantung pada takaran yang digunakan
-B. takaran hanya hiasan tanpa kaitan jumlah pemakaian
-C. huruf kecil selalu berarti tidak perlu dibaca
-D. delapan pot pasti sama pada setiap takaran
+- **A.** Jumlah kartu yang dapat dihias bergantung pada banyak stiker per kartu.
+- **B.** Delapan kartu tetap dapat dihias walaupun tiap kartu memakai seluruh stiker.
+- **C.** Jumlah stiker per kartu tidak berkaitan dengan isi bungkus.
+- **D.** Syarat itu hanya menjelaskan warna kartu.
 
-Kunci: A
-Pembahasan: Batas pemakaian menjelaskan kondisi klaim. Mengabaikan takaran dapat membuat pembaca mengira botol cukup pada jumlah berapa pun yang diberikan per pot.
+**Kunci: A.** Klaim cukup untuk delapan kartu bergantung pada pemakaian dua stiker masing-masing. Jika penggunaan berbeda, jumlah kartu yang dapat dihias juga dapat berubah.
 
-## 35. Sedang
+## 35. Sedang — ID 40910
 
 Unggahan foto bertanggal Senin menunjukkan aula kosong. Unggahan lain pada Selasa menunjukkan aula ramai. Apakah kedua foto harus bertentangan?
 
-A. belum; keadaan dapat berbeda pada waktu pengambilan yang berbeda
-B. ya, foto yang lebih lama pasti palsu
-C. ya, aula harus sama ramai pada setiap hari
-D. tidak mungkin dinilai meskipun waktu tersedia
+- **A.** belum; keadaan dapat berbeda pada waktu pengambilan yang berbeda
+- **B.** ya, foto yang lebih lama pasti palsu
+- **C.** ya, aula harus sama ramai pada setiap hari
+- **D.** tidak mungkin dinilai meskipun waktu tersedia
 
-Kunci: A
-Pembahasan: Perbandingan harus mempertimbangkan waktu. Dua keadaan berbeda pada hari berbeda dapat sama-sama benar, walaupun asal dan keterangan foto tetap perlu dicek.
+**Kunci: A.** Perbandingan harus mempertimbangkan waktu. Dua keadaan berbeda pada hari berbeda dapat sama-sama benar, walaupun asal dan keterangan foto tetap perlu dicek.
 
-## 36. Sedang
+## 36. Sedang — ID 40912
 
 Untuk menghitung kursi sekarang, sumber P merupakan foto utuh ruangan pekan lalu. Q daftar inventaris hari ini yang sudah dihitung petugas, tetapi kursi rusak dicatat terpisah. Pertanyaan tambahan yang penting ialah ...
 
-A. apakah yang diminta seluruh kursi atau kursi yang dapat dipakai
-B. mengapa warna foto P tidak sama dengan Q
-C. siapa yang paling menyukai angka pada daftar
-D. apakah tulisan terbaru selalu harus dibuang
+- **A.** apakah yang diminta seluruh kursi atau kursi yang dapat dipakai
+- **B.** mengapa warna foto P tidak sama dengan Q
+- **C.** siapa yang paling menyukai angka pada daftar
+- **D.** apakah tulisan terbaru selalu harus dibuang
 
-Kunci: A
-Pembahasan: Definisi kursi yang dihitung memengaruhi jawaban. Q lebih mutakhir, tetapi kategori utuh dan layak pakai perlu disamakan dengan kebutuhan sebelum memilih angka.
+**Kunci: A.** Definisi kursi yang dihitung memengaruhi jawaban. Q lebih mutakhir, tetapi kategori utuh dan layak pakai perlu disamakan dengan kebutuhan sebelum memilih angka.
 
-## 37. Sedang
+## 37. Sedang — ID 40914
 
-Kutipan utuh berbunyi “Jangan gunakan jalan timur saat hujan.” Potongan yang tersebar hanya “gunakan jalan timur”. Kesalahan utamanya ialah ...
+Petunjuk pameran berbunyi “Pinjam buku ini hanya dengan izin petugas.” Potongan yang dicatat Nara berbunyi “Pinjam buku ini.” Apa informasi penting yang hilang?
 
-A. menambahkan nama penulis yang memang tersedia
-B. meringkas dengan makna tetap sama persis
-C. menghilangkan larangan dan kondisi sehingga maknanya berubah
-D. mengubah warna tulisan tanpa memengaruhi pesan
+- **A.** Judul buku yang tidak tercantum pada keduanya.
+- **B.** Warna huruf petunjuk.
+- **C.** Syarat izin petugas sebelum peminjaman.
+- **D.** Jumlah buku yang disebut dalam kutipan.
 
-Kunci: C
-Pembahasan: Bagian jangan serta saat hujan menentukan maksud. Ringkasan yang menghapusnya membalik pesan, bukan sekadar memendekkan kalimat.
+**Kunci: C.** Kata hanya dengan izin membatasi tindakan yang diperbolehkan. Ringkasan tanpa batas itu tidak lagi menyatakan ketentuan lengkap.
 
-## 38. Sedang
+## 38. Sedang — ID 40916
 
 Hasil survei menyebut 8 dari 10 pengunjung pagi memilih buku cerita. Dapatkah langsung ditulis “8 dari 10 seluruh pengunjung sehari memilih buku cerita”?
 
-A. belum; pengunjung waktu lain belum terwakili oleh data itu
-B. boleh karena pagi pasti mewakili semua jam
-C. boleh karena angka 8 dan 10 tidak berubah
-D. tidak, sebab semua survei pengunjung pasti salah
+- **A.** belum; pengunjung waktu lain belum terwakili oleh data itu
+- **B.** boleh karena pagi pasti mewakili semua jam
+- **C.** boleh karena angka 8 dan 10 tidak berubah
+- **D.** tidak, sebab semua survei pengunjung pasti salah
 
-Kunci: A
-Pembahasan: Kelompok yang diamati hanya pengunjung pagi. Angka yang sama tidak mengesahkan perluasan ke seluruh hari tanpa informasi tambahan.
+**Kunci: A.** Kelompok yang diamati hanya pengunjung pagi. Angka yang sama tidak mengesahkan perluasan ke seluruh hari tanpa informasi tambahan.
 
-## 39. Sedang
+## 39. Sedang — ID 40918
 
-Nama penulis P dapat ditemukan, tetapi bukti yang dirujuk tidak dapat dibuka. P mengaku “telah diperiksa”. Catatan pembaca yang tepat ialah ...
+Nama penulis artikel P dapat ditelusuri. Namun tautan data pendukungnya belum dapat dibuka. Artikel tersebut mengklaim bahwa hasilnya telah diperiksa. Bagaimana mencatat status saat ini?
 
-A. klaim pasti salah karena tautannya belum terbuka
-B. seluruh bukti sudah dibaca karena penulis menyatakannya
-C. pembuat diketahui, tetapi dukungan klaim belum dapat ditelaah pada pemeriksaan ini
-D. nama diketahui membuat bukti tidak diperlukan
+- **A.** Seluruh bukti telah diperiksa karena penulis menyatakannya.
+- **B.** Semua isi pasti salah karena salah satu tautan belum terbuka.
+- **C.** Identitas penulis diketahui, tetapi dukungan klaim belum dapat ditelaah.
+- **D.** Nama penulis menggantikan kebutuhan membaca bukti.
 
-Kunci: C
-Pembahasan: Transparansi identitas berbeda dari keterjangkauan bukti. Status yang jujur mencatat apa yang berhasil dan belum berhasil diperiksa, tanpa memberi kepastian melebihi bahan.
+**Kunci: C.** Mengetahui penulis dan memeriksa alasan pendukung merupakan dua hal berbeda. Catat batas pemeriksaan tanpa memberi vonis yang belum didukung.
 
-## 40. Sedang
+## 40. Sedang — ID 40920
 
-Buku lama menjelaskan cara membaca legenda peta. Peta layanan angkutan lama menunjukkan rute yang telah diganti. Mengapa umur sumber tidak dinilai dengan satu aturan yang sama?
+Buku tahun lama menjelaskan arti simbol peta. Peta angkutan dari tahun sama mencantumkan rute yang telah diganti. Mengapa kedua sumber tidak harus diperlakukan dengan cara sama?
 
-A. semua peta lama selalu berlaku hari ini
-B. tanggal tidak penting pada semua topik
-C. kebutuhan pembaruan bergantung pada jenis informasi dan pertanyaan
-D. semua buku lama otomatis tidak berguna
+- **A.** Semua sumber lama selalu tidak berguna.
+- **B.** Semua rute lama pasti masih berlaku.
+- **C.** Konsep simbol dapat tetap berlaku, sedangkan rute saat ini perlu informasi mutakhir.
+- **D.** Tanggal tidak penting untuk semua informasi.
 
-Kunci: C
-Pembahasan: Penjelasan konsep dapat tetap berguna jika isinya masih tepat. Rute perjalanan kini memerlukan informasi berlaku sekarang; usia dinilai bersama konteks, bukan sebagai cap tunggal.
+**Kunci: C.** Kebutuhan pembaruan bergantung pada jenis fakta. Konsep yang tetap dapat dibaca dari sumber lama, tetapi layanan yang berubah memerlukan versi berlaku.
 
-## 41. Sedang
+## 41. Sedang — ID 40922
 
-Laman menulis 25 peserta, sedangkan daftar yang dilampirkan hanya memuat 23 nama. Apa yang perlu dilakukan sebelum menyalin angka?
+Pengumuman menyebut 25 peserta. Lampiran daftar hanya menampilkan 23 nama. Apa yang sebaiknya ditanyakan sebelum menentukan angka peserta?
 
-A. pilih 23 sebagai pasti lengkap tanpa membaca keterangan
-B. jumlahkan keduanya menjadi 48 peserta
-C. pilih 25 karena ditulis lebih dahulu
-D. tanyakan dasar selisih dan periksa apakah daftar lengkap serta memakai definisi peserta yang sama
+- **A.** Apakah judul pengumuman mempunyai 25 huruf.
+- **B.** Apakah 23 dan 25 dapat dijumlahkan untuk menjadi total.
+- **C.** Apakah angka pertama selalu lebih benar.
+- **D.** Apakah daftar lengkap dan apakah kedua angka memakai definisi peserta sama.
 
-Kunci: D
-Pembahasan: Selisih bisa berasal dari daftar belum lengkap, kategori berbeda, atau kesalahan. Tanpa penjelasan, memilih satu angka sebagai pasti benar mengabaikan ketidakcocokan yang perlu ditelusuri.
+**Kunci: D.** Daftar bisa belum lengkap atau memakai kategori berbeda, dan mungkin ada kesalahan. Pemeriksaan cakupan serta dasar hitung diperlukan sebelum menyalin angka.
 
-## 42. Sedang
+## 42. Sedang — ID 40924
 
-Sumber A menyatakan tinggi tanaman 12 cm pada hari ke-7. B menyatakan 15 cm pada hari ke-10 untuk tanaman yang sama. Ringkasan yang tepat ialah ...
+Catatan A menunjukkan satu tanaman setinggi 12 cm pada hari ketujuh. B menunjukkan tanaman sama setinggi 15 cm pada hari kesepuluh. Mengapa angka berbeda belum tentu merupakan pertentangan?
 
-A. keduanya pasti bertentangan karena angka tidak sama
-B. tinggi berbeda dilaporkan pada hari pengamatan berbeda, jadi belum tentu saling membantah
-C. salah satunya harus dihapus sebelum tanggal dibaca
-D. tinggi tanaman pasti berkurang tiga sentimeter
+- **A.** Setiap tanaman harus memiliki tinggi sama pada seluruh hari.
+- **B.** Catatan merujuk waktu pengamatan berbeda dan tinggi dapat berubah.
+- **C.** Sumber terakhir selalu benar dan menghapus keadaan sebelumnya.
+- **D.** Bukti yang berbeda angka selalu berasal dari tanaman berbeda.
 
-Kunci: B
-Pembahasan: Perbedaan waktu memungkinkan perubahan tinggi. Data tidak langsung bertentangan; untuk membandingkan atau menghitung pertambahan, identitas tanaman dan metode ukur juga perlu cocok.
+**Kunci: B.** Waktu adalah bagian konteks pengukuran. Dua keadaan yang berbeda hari dapat sama-sama benar.
 
-## 43. Sedang
+## 43. Sedang — ID 40926
 
-Tiga alamat menyebarkan pengumuman jadwal yang sama. Ketiganya menyebut satu akun pengelola sebagai asal. Untuk memeriksa perubahan jadwal, langkah terarah ialah ...
+Tiga kiriman mengulang jadwal dari satu pengumuman pengelola. Kelas ingin tahu apakah jadwalnya sudah berubah. Sumber mana perlu diperiksa?
 
-A. telusuri pengumuman pengelola beserta pembaruannya
-B. hitung tiga salinan sebagai tiga konfirmasi terpisah
-C. ganti nama pengelola dengan nama pengirim terakhir
-D. anggap salinan terakhir pasti mempunyai data lapangan baru
+- **A.** Pengumuman dari pengelola serta koreksi terbarunya.
+- **B.** Kiriman yang paling banyak disalin tanpa melihat asal.
+- **C.** Ketiga kiriman sebagai tiga pengamatan mandiri.
+- **D.** Nama pengirim terakhir sebagai pengganti pengelola.
 
-Kunci: A
-Pembahasan: Tiga salinan dapat mempunyai satu asal. Memeriksa kanal pengelola membantu menemukan versi serta masa berlaku, bukan sekadar menambah salinan dengan angka yang sama.
+**Kunci: A.** Salinan bisa menggunakan satu pengumuman lama. Kanal pengelola merupakan tempat menelusuri perubahan serta masa berlaku.
 
-## 44. Sedang
+## 44. Sedang — ID 40928
 
-Mira menemukan dua ulasan pensil: satu membahas warna, satu ketahanan ujung. Tugasnya menilai pensil mana tahan dipakai menulis. Mengapa ulasan kedua lebih relevan?
+Ulasan pensil P membahas pilihan warna, Q membahas ketahanan ujung saat dipakai menulis. Guru meminta membandingkan ketahanan. Mana bahan yang lebih relevan untuk diperiksa?
 
-A. warna tidak pernah dapat menjadi informasi yang benar
-B. ulasan kedua pasti benar karena diletakkan paling bawah
-C. ulasan warna pasti dibuat tanpa penulis
-D. ukurannya lebih dekat pada kebutuhan ketahanan, tetapi bukti pengujiannya tetap perlu dicek
+- **A.** P, karena pilihan warna menentukan ketahanan secara otomatis.
+- **B.** Q, karena setiap ulasan tentang ujung pasti benar.
+- **C.** P dan Q pasti mengukur ketahanan dengan cara sama.
+- **D.** Q, karena aspek yang dinilai sesuai tugas; bukti pengujiannya tetap perlu ditinjau.
 
-Kunci: D
-Pembahasan: Relevansi berkaitan dengan pertanyaan, berbeda dari kebenaran. Ulasan ketahanan membahas kebutuhan yang sesuai, namun mutu dasar penilaiannya masih harus ditelaah.
+**Kunci: D.** Relevansi ditentukan oleh aspek tugas. Q menilai ketahanan, tetapi kebenaran metode dan hasil masih harus diperiksa.
 
-## 45. Sedang
+## 45. Sedang — ID 40930
 
-Video memperlihatkan percobaan dari awal lalu melompat ke hasil akhir tanpa menampilkan waktu di antaranya. Klaim “selesai dalam satu menit” memerlukan ...
+Video menunjukkan awal pembuatan hiasan, kemudian langsung melompat ke hasil akhir. Keterangan mengklaim pekerjaan selesai dalam satu menit. Bukti tambahan apa yang diperlukan?
 
-A. catatan waktu atau bukti proses yang cukup untuk memeriksa durasi
-B. warna baju pembuat sebagai penentu durasi
-C. musik cepat agar satu menit dianggap pasti
-D. jumlah tanda suka sebagai pengganti waktu
+- **A.** Catatan durasi proses yang lengkap dan dapat ditelusuri.
+- **B.** Musik yang diputar pada video.
+- **C.** Jumlah gambar hasil akhir yang ditampilkan.
+- **D.** Warna meja pembuat hiasan.
 
-Kunci: A
-Pembahasan: Potongan video dapat menghilangkan waktu menunggu. Durasi keseluruhan tidak dapat ditentukan hanya dari panjang tayangan jika proses dipotong.
+**Kunci: A.** Potongan video dapat melewati sebagian proses atau waktu menunggu. Durasi tayangan tidak otomatis sama dengan durasi pekerjaan sebenarnya.
 
-## 46. Sedang
+## 46. Sedang — ID 40932
 
-Poster meminta “kirim nama lengkap dan alamat rumah agar berita ini dinyatakan benar”. Respons yang sesuai ialah ...
+Sebuah poster daring mengaku bahwa berita akan terbukti benar setelah pembaca mengisi informasi pribadi. Apa yang sebaiknya dilakukan anak?
 
-A. jangan menyerahkan data; minta pendamping memeriksa berita melalui sumber yang tepat
-B. kirim data teman agar identitas sendiri aman
-C. kirim alamat karena data pribadi membuktikan fakta
-D. anggap semua permintaan data merupakan bukti berita
+- **A.** Jangan isi permintaan itu; minta pendamping memeriksa sumber dan bukti berita.
+- **B.** Anggap panjang formulir menjadi ukuran kebenaran.
+- **C.** Percaya hanya karena poster menyebut kata terbukti.
+- **D.** Nilai berita berdasarkan jumlah isian formulir tanpa memeriksa asal.
 
-Kunci: A
-Pembahasan: Kebenaran berita tidak ditentukan oleh pemberian alamat anak. Pemeriksaan dapat dilakukan melalui asal informasi dan bukti, tanpa memenuhi permintaan data yang tidak berhubungan.
+**Kunci: A.** Kebenaran informasi dinilai melalui bukti dan sumber, bukan pengumpulan informasi pribadi pembaca. Pendamping dapat membantu dengan cara yang aman.
 
-## 47. Sedang
+## 47. Sedang — ID 40934
 
 Dua penulis berbeda sama-sama mengutip catatan ukur kelas A. Mereka tidak mengukur sendiri. Untuk jumlah asal pengamatan yang diketahui, catatan itu dihitung ...
 
-A. tiga pengamatan karena kelas A ikut disebut
-B. nol pengamatan karena hasil pernah dikutip
-C. satu asal pengamatan, walaupun ada dua tulisan penjelasan
-D. dua pengamatan baru karena penulis berbeda
+- **A.** tiga pengamatan karena kelas A ikut disebut
+- **B.** nol pengamatan karena hasil pernah dikutip
+- **C.** satu asal pengamatan, walaupun ada dua tulisan penjelasan
+- **D.** dua pengamatan baru karena penulis berbeda
 
-Kunci: C
-Pembahasan: Penjelasan dapat dibuat lebih dari satu penulis, tetapi data lapangannya tetap dari satu kegiatan yang diketahui. Kemandirian bukti tidak ditentukan hanya oleh nama penulis.
+**Kunci: C.** Penjelasan dapat dibuat lebih dari satu penulis, tetapi data lapangannya tetap dari satu kegiatan yang diketahui. Kemandirian bukti tidak ditentukan hanya oleh nama penulis.
 
-## 48. Sedang
+## 48. Sedang — ID 40936
 
-Nala membaca “sebagian halaman rusak” lalu menulis “buku itu tidak dapat dibaca sama sekali”. Apa yang perlu diperbaiki?
+Nara membaca catatan “sebagian halaman buku rusak”. Ia merangkum “seluruh buku tidak dapat dibaca”. Apa yang perlu dibetulkan?
 
-A. ganti kata sebagian menjadi semua tanpa memeriksa
-B. jangan mengubah kerusakan sebagian menjadi ketidakmungkinan membaca seluruh buku
-C. hapus kondisi buku dari catatan meski relevan
-D. tambahkan tanda seru agar simpulan lebih kuat
+- **A.** Tambahkan kata seluruh pada sumber agar cocok dengan ringkasan.
+- **B.** Jangan menyimpulkan semua halaman tidak terbaca; hanya sebagian kerusakan dinyatakan.
+- **C.** Anggap dua kalimat sama karena sama-sama menyebut buku.
+- **D.** Hilangkan keterangan kerusakan dari ringkasan.
 
-Kunci: B
-Pembahasan: Kerusakan sebagian belum menunjukkan seluruh isi tidak terbaca. Ringkasan perlu menjaga batas informasi dan tidak menambahkan akibat yang belum dibuktikan.
+**Kunci: B.** Keterangan sebagian membatasi cakupan. Tidak ada bukti dalam catatan bahwa keseluruhan isi buku tidak dapat dibaca.
 
-## 49. Sedang
+## 49. Sedang — ID 40938
 
 Artikel mencantumkan tahun pembaruan 2026, tetapi tabelnya berjudul “penghitungan 2022” dan belum diubah. Untuk jumlah pada 2026, tabel itu ...
 
-A. harus ditambah empat agar menjadi data 2026
-B. tidak mungkin digunakan untuk mempelajari keadaan 2022
-C. belum menjadi data 2026 hanya karena halaman diperbarui
-D. pasti merupakan penghitungan baru 2026
+- **A.** harus ditambah empat agar menjadi data 2026
+- **B.** tidak mungkin digunakan untuk mempelajari keadaan 2022
+- **C.** belum menjadi data 2026 hanya karena halaman diperbarui
+- **D.** pasti merupakan penghitungan baru 2026
 
-Kunci: C
-Pembahasan: Pembaruan halaman dan waktu pengumpulan data berbeda. Tabel lama tetap bisa berguna untuk masa yang dicatat, tetapi tidak otomatis menggambarkan tahun pembaruan.
+**Kunci: C.** Pembaruan halaman dan waktu pengumpulan data berbeda. Tabel lama tetap bisa berguna untuk masa yang dicatat, tetapi tidak otomatis menggambarkan tahun pembaruan.
 
-## 50. Sedang
+## 50. Sedang — ID 40940
 
-Kotak saran berisi enam kartu dari lima anak karena satu anak mengirim dua kali. Artikel menyebut “enam anak memberi saran”. Kekeliruannya ialah ...
+Enam kartu saran berasal dari lima anak; satu anak menyerahkan dua kartu. Laporan mengatakan enam anak memberi saran. Apa kekeliruannya?
 
-A. menyamakan jumlah kartu dengan jumlah anak berbeda
-B. membedakan pengirim dari bentuk sarannya
-C. menyatakan satu anak tidak pernah boleh mempunyai dua gagasan
-D. menghitung lima anak sebagai lima kartu pasti
+- **A.** Jumlah kartu diperlakukan sebagai jumlah anak yang berbeda.
+- **B.** Lima anak pasti hanya boleh menyerahkan lima kartu.
+- **C.** Enam kartu berarti dua anak harus dihapus dari penghitungan.
+- **D.** Jumlah kartu membuktikan semua saran mempunyai isi sama.
 
-Kunci: A
-Pembahasan: Satu orang dapat mengirim lebih dari satu kartu. Jika yang diklaim jumlah anak, identitas pengirim berbeda perlu dihitung tanpa menggandakan orang yang sama.
+**Kunci: A.** Kartu dan pengirim adalah satuan berbeda. Satu anak dapat menghasilkan lebih dari satu kartu tanpa menambah jumlah anak.
 
-## 51. Sedang
+## 51. Sedang — ID 40942
 
-Situs mengaku dibuat oleh perpustakaan P, tetapi tautan pada situs perpustakaan P yang sudah dikenal menuju alamat lain. Apa yang paling membantu?
+Situs yang belum dikenal mengaku sebagai katalog perpustakaan P. Guru mempunyai alamat katalog P yang sudah dipastikan. Bagaimana memeriksa klaim situs tersebut dengan aman?
 
-A. anggap alamat yang lebih panjang pasti benar
-B. periksa identitas melalui alamat atau kontak P yang sudah dikenal bersama pendamping
-C. percaya pada pengakuan pertama karena namanya sama
-D. masukkan kata sandi untuk menanyakan apakah situs asli
+- **A.** Percaya pada pengakuan nama saja.
+- **B.** Gunakan jalur perpustakaan P yang sudah dikenal bersama guru untuk memastikan alamat dan informasi.
+- **C.** Pilih alamat dengan tulisan paling panjang.
+- **D.** Anggap tampilan yang lebih menarik pasti resmi.
 
-Kunci: B
-Pembahasan: Pengakuan identitas dapat disalin. Menggunakan jalur yang telah dikenal memberi pemeriksaan di luar pengakuan situs itu sendiri tanpa menyerahkan rahasia akun.
+**Kunci: B.** Pengakuan pada satu halaman belum membuktikan identitasnya. Pemeriksaan melalui sumber pengelola yang telah dikenal tidak memerlukan pemberian data pribadi.
 
-## 52. Sedang
+## 52. Sedang — ID 40944
 
-Catatan P menyebut 7 kotak buku. Catatan Q menyebut 42 buku. Apa yang belum bisa disimpulkan tanpa keterangan tambahan?
+P mencatat tujuh kotak buku. Q mencatat 42 buku. Keduanya membahas persediaan pada waktu sama, tetapi tidak menjelaskan jumlah buku per kotak. Penilaian mana tepat?
 
-A. perlu mengetahui isi kotak bila hendak menghubungkan angkanya
-B. keduanya memakai satuan berbeda
-C. kedua catatan pasti bertentangan
-D. P menghitung kotak dan Q menghitung buku
+- **A.** Kedua catatan pasti bertentangan karena 7 tidak sama dengan 42.
+- **B.** Jumlah persediaan pasti 49 karena dua angka dijumlahkan.
+- **C.** Angka belum bisa dibandingkan langsung karena satu catatan menghitung kotak dan satu menghitung buku.
+- **D.** P membuktikan setiap kotak memuat tepat satu buku.
 
-Kunci: C
-Pembahasan: Tujuh kotak dapat berisi 42 buku atau jumlah lain. Perbedaan satuan belum merupakan pertentangan. Untuk menghubungkan angka perlu isi tiap kotak dan cakupan yang sama.
+**Kunci: C.** Tujuh kotak mungkin berisi 42 buku, tetapi dapat pula berisi jumlah lain. Perlu mengetahui jumlah isi tiap kotak serta cakupannya.
 
-## 53. Sedang
+## 53. Sedang — ID 40946
 
-Seorang pembuat menghapus gambar asli setelah mengakui label waktu salah, lalu memasang koreksi yang jelas. Murid hendak membahas kesalahan lama. Cara yang jujur ialah ...
+Sebuah pengumuman lama menggunakan tanggal foto yang salah. Pembuat mengakui kesalahan dan menerbitkan koreksi yang jelas. Saat membahas kasus ini, apa yang perlu disampaikan murid?
 
-A. jelaskan bahwa label lama telah dikoreksi dan gunakan keterangan terbaru yang terverifikasi
-B. hapus semua jejak asal dari catatan sendiri
-C. sebut koreksi sebagai bukti gambar lama tetap benar
-D. sebarkan gambar lama seolah belum pernah dikoreksi
+- **A.** Jelaskan label waktu lama telah dikoreksi dan gunakan keterangan terbaru yang terverifikasi.
+- **B.** Sebut keterangan lama sebagai informasi yang masih berlaku.
+- **C.** Hilangkan riwayat koreksi sehingga pembaca tidak mengetahui perubahan.
+- **D.** Anggap koreksi menunjukkan semua karya pembuatnya pasti salah.
 
-Kunci: A
-Pembahasan: Riwayat kesalahan dapat dibahas, tetapi status koreksi tidak disembunyikan. Pembaca perlu mengetahui versi yang sedang berlaku serta apa yang diperbaiki.
+**Kunci: A.** Riwayat menjelaskan apa yang berubah dan mengapa. Informasi lama tidak boleh diperlakukan sebagai versi berlaku setelah koreksinya dipastikan.
 
-## 54. Sedang
+## 54. Sedang — ID 40948
 
-Pernyataan “produk ini pernah diuji” tidak menyebut hasil uji. Yang belum dapat disimpulkan ialah ...
+Iklan menyebut “pensil ini pernah diuji” tanpa menyebut hasilnya. Simpulan mana yang belum didukung oleh pernyataan itu?
 
-A. hasil pengujian masih perlu diperiksa
-B. produk itu pasti berhasil memenuhi klaimnya
-C. klaim keberhasilan memerlukan dukungan hasil
-D. ada pengakuan kegiatan pengujian
+- **A.** Iklan mengaku ada kegiatan pengujian.
+- **B.** Pensil pasti memenuhi semua klaim ketahanan.
+- **C.** Hasil pengujian belum dijelaskan.
+- **D.** Keterangan hasil diperlukan untuk menilai klaim keberhasilan.
 
-Kunci: B
-Pembahasan: Pernah diuji tidak sama dengan lulus uji. Bahkan kegiatan pengujian yang diklaim perlu ditelusuri, dan hasilnya belum dinyatakan oleh kalimat tersebut.
+**Kunci: B.** Pernah diuji tidak sama dengan lulus. Hasil pengujian harus diketahui sebelum menyimpulkan ketahanan produk.
 
-## 55. Sedang
+## 55. Sedang — ID 40950
 
 Catatan “tidak ditemukan dalam tiga bahan yang dibaca” diubah menjadi “tidak ada di mana pun”. Apa masalahnya?
 
-A. kalimat awal sudah menyatakan semua tempat
-B. tiga bahan pasti mewakili semua bahan dunia
-C. batas pencarian dihapus sehingga simpulan melampaui pemeriksaan
-D. membaca tiga bahan selalu melarang membaca sumber lain
+- **A.** kalimat awal sudah menyatakan semua tempat
+- **B.** tiga bahan pasti mewakili semua bahan dunia
+- **C.** batas pencarian dihapus sehingga simpulan melampaui pemeriksaan
+- **D.** membaca tiga bahan selalu melarang membaca sumber lain
 
-Kunci: C
-Pembahasan: Tidak menemukan pada cakupan terbatas tidak membuktikan ketiadaan universal. Catatan yang baik menyatakan batas penelusuran agar kepastian tidak dibesar-besarkan.
+**Kunci: C.** Tidak menemukan pada cakupan terbatas tidak membuktikan ketiadaan universal. Catatan yang baik menyatakan batas penelusuran agar kepastian tidak dibesar-besarkan.
 
-## 56. Sedang
+## 56. Sedang — ID 40952
 
-Klip hujan disertai suara pembicara dari hari lain untuk tugas seni. Pembuat sudah menulis bahwa keduanya digabung. Bila dipakai sebagai berita satu peristiwa, murid perlu ...
+Pada tugas seni, klip hujan digabung dengan narasi yang direkam pada hari lain. Pembuat menjelaskan bahwa keduanya merupakan bagian karya berbeda waktu. Saat menilai apakah klip dapat menjadi bukti satu kejadian nyata, apa yang harus diperhatikan?
 
-A. mempertahankan keterangan gabungan dan tidak menyebutnya rekaman utuh satu kejadian
-B. menghapus keterangan agar penonton mengira satu waktu
-C. menganggap semua video gabungan tidak pernah berguna
-D. menyatakan suara membuktikan tanggal gambar
+- **A.** Asal bagian-bagiannya berbeda waktu; pertahankan keterangan itu dan jangan menyebutnya rekaman utuh satu peristiwa.
+- **B.** Narasi selalu membuktikan waktu gambar cocok.
+- **C.** Setiap klip gabungan pasti tidak dapat digunakan sebagai karya seni.
+- **D.** Panjang video menentukan waktu semua bagian direkam.
 
-Kunci: A
-Pembahasan: Gabungan media bisa menjadi karya yang sah bila konteksnya jelas. Masalah muncul jika ia dipakai sebagai bukti satu kejadian tanpa mengakui asal bagian yang berbeda.
+**Kunci: A.** Karya gabungan dapat sah sebagai seni dengan konteks jelas. Bukti satu kejadian memerlukan hubungan waktu bagian-bagian yang dapat dipastikan.
 
-## 57. Sedang
+## 57. Sedang — ID 40954
 
-Dua kelompok mengukur panjang pita yang sama. A memakai sentimeter, B memakai jumlah klip. Langkah awal sebelum menyebut hasil berbeda ialah ...
+Dua kelompok mengukur pita sama. Kelompok A memakai sentimeter, B memakai panjang klip. Apa yang diperlukan sebelum membandingkan angka mereka?
 
-A. rata-ratakan angka tanpa menyamakan satuan
-B. cocokkan satuan serta cara ukur dan ketahui panjang klip yang dipakai
-C. pilih angka lebih besar sebagai pengukuran lebih benar
-D. hapus angka kecil karena alatnya berbeda
+- **A.** Ambil angka terbesar sebagai ukuran yang pasti benar.
+- **B.** Ketahui panjang klip dan cocokkan satuan serta cara pengukuran.
+- **C.** Rata-ratakan kedua angka apa adanya.
+- **D.** Tentukan pemenang berdasarkan jenis alat yang disukai.
 
-Kunci: B
-Pembahasan: Angka dari satuan berbeda tidak langsung dibandingkan. Menyamakan arti ukuran membantu menilai apakah hasil memang berbeda atau hanya cara menyatakannya.
+**Kunci: B.** Satuan berbeda tidak dapat dibandingkan sebagai angka mentah. Panjang satu klip diperlukan untuk mengubah ukuran menjadi satuan yang sebanding.
 
-## 58. Sedang
+## 58. Sedang — ID 40956
 
-Sumber mengutip tiga komentar pujian dan tidak menunjukkan bagaimana komentar dipilih. Klaim “semua pengguna puas” perlu ditanggapi ...
+Sebuah ulasan menampilkan tiga pujian pilihan, kemudian menyimpulkan semua pengguna puas. Apa kelemahan simpulannya?
 
-A. tiga pujian belum menunjukkan pendapat seluruh pengguna atau cara pemilihannya
-B. adanya pujian membuktikan tidak mungkin ada keluhan
-C. tiga komentar pasti berasal dari semua pengguna
-D. setiap komentar negatif pasti bohong
+- **A.** Tiga pujian belum menunjukkan seluruh tanggapan ataupun cara pemilihan komentar.
+- **B.** Tiga pujian menjamin tidak ada keluhan.
+- **C.** Jumlah komentar yang ditampilkan sama dengan seluruh jumlah pengguna.
+- **D.** Komentar positif tidak boleh menjadi bagian sumber apa pun.
 
-Kunci: A
-Pembahasan: Pilihan contoh dapat menghilangkan pandangan lain. Cakupan pengguna dan cara mengumpulkan tanggapan perlu diketahui sebelum membuat klaim semua.
+**Kunci: A.** Contoh terpilih dapat tidak mewakili orang lain. Klaim semua pengguna memerlukan cakupan dan cara pengumpulan yang memadai.
 
-## 59. Sedang
+## 59. Sedang — ID 40958
 
-Raka punya foto tanpa tanggal dan petunjuk tanggal dari pesan pengirim. Keduanya belum ditelusuri. Apa isi catatan pemeriksaan yang tepat?
+Raka menerima foto tanpa tanggal. Pesan pengirim menyebut tanggal tertentu, tetapi catatan asal foto belum ditemukan. Bagaimana mencatat waktunya?
 
-A. pesan pengirim selalu sama dengan waktu foto
-B. foto otomatis palsu karena tidak bertanggal di bingkai
-C. tanggal masih berdasarkan keterangan pengirim, belum cocok dengan rekaman asal
-D. tanggal sudah pasti hanya karena disebut dua kali
+- **A.** Foto pasti palsu karena tanggal tidak terlihat.
+- **B.** Tanggal telah pasti karena ada pesan pengirim.
+- **C.** Tanggal masih berdasarkan keterangan pengirim, belum terverifikasi dari catatan asal.
+- **D.** Foto pasti diambil pada hari diteruskan.
 
-Kunci: C
-Pembahasan: Menyebut asal petunjuk membantu membedakan keterangan yang tersedia dari hasil verifikasi. Tidak ada tanggal pada bingkai tidak langsung membuktikan kepalsuan foto.
+**Kunci: C.** Keterangan pengirim dapat menjadi petunjuk, tetapi bukan hasil verifikasi. Catat tingkat kepastian tanpa menebak waktu sebenarnya.
 
-## 60. Sedang
+## 60. Sedang — ID 40960
 
-Kelas hendak menyampaikan jadwal baru kepada orang tua. Sumber pengelola sudah diperiksa, tetapi ada dua versi: versi lama masih tersimpan di grup. Apa yang perlu disertakan?
+Guru telah mengonfirmasi jadwal perpustakaan baru. Jadwal lama masih ada pada catatan kelas. Apa yang perlu ditulis ketika membagikan jadwal terbaru?
 
-A. versi baru tanpa tanggal karena pernah ada tanggal lama
-B. kedua versi tanpa penjelasan agar semua memilih sendiri
-C. jadwal tempat lain yang tampak lebih lengkap
-D. masa berlaku versi baru dan penjelasan bahwa ia menggantikan versi lama
+- **A.** Jadwal baru saja tanpa tanggal.
+- **B.** Kedua jadwal tanpa penjelasan perbedaannya.
+- **C.** Informasi tempat lain yang tampak lebih lengkap.
+- **D.** Masa berlaku serta keterangan bahwa jadwal baru menggantikan versi lama.
 
-Kunci: D
-Pembahasan: Koreksi perlu menjelaskan hubungan versi dan kapan perubahan berlaku. Itu membantu penerima yang masih mengandalkan jadwal lama tanpa harus menebak sendiri.
+**Kunci: D.** Masa berlaku dan riwayat pergantian membantu penerima menentukan jadwal yang harus digunakan dan mencegah penerapan versi lama.
 
-## 61. Sulit
+## 61. Sulit — ID 40962
 
-Bagan menunjukkan asal empat tulisan. Panah X→Y berarti Y memakai data pengamatan X; menyalin tidak menambah pengamatan. P dan Q dibuat dari pengamatan masing-masing, sedangkan R menyalin P dan S merangkum R serta Q. Tugas memerlukan dua pengamatan mandiri untuk saling memeriksa. Pasangan bahan yang paling langsung memberi dua catatan asal itu ialah ...
-[GAMBAR: 61-asal-catatan.png]
 
-![Diagram soal 61](gambar/61-asal-catatan.png)
 
-A. P dan Q
-B. P dan S
-C. P dan R
-D. R dan S
+![Kartu pengalaman](gambar/61-asal-catatan.png)
 
-Kunci: A
-Pembahasan: P dan Q mempunyai dua pengamatan asal. R hanya membawa P, sedangkan S mencampurkan keduanya dan perlu dibuka rujukannya untuk memeriksa rincian. P+R masih satu asal; kemutakhiran tulisan tidak menciptakan pengamatan baru. Dua asal belum menjamin semua klaim benar, tetapi memenuhi kebutuhan membandingkan catatan mandiri.
+ P dan Q mencatat jumlah buku dari dua rak berbeda. P mula-mula menulis 10, Q menulis 6. R menyalin P, kemudian S merangkum angka R dan Q menjadi jumlah 16. Sesudah kedua tulisan itu terbit, P mengoreksi jumlah raknya menjadi 8 berdasarkan hitung ulang; Q tidak berubah. Salinan belum diperbarui. Dua catatan asal mana yang perlu diperiksa, dan berapa jumlah terbaru yang didukung keduanya?
 
-## 62. Sulit
+- **A.** P dan Q; jumlah terbaru 14 buku.
+- **B.** P dan R; jumlah terbaru 18 buku.
+- **C.** R dan Q; jumlah terbaru 16 buku.
+- **D.** Q dan S; jumlah terbaru 22 buku.
 
-Jadwal rekaan: pengumuman A diunggah 2 Juni, berlaku 5–12 Juni: buka 08.00. Koreksi B diunggah 4 Juni: pada 7 Juni saja buka 10.00, hari lain tetap A. Pesan C diteruskan 6 Juni tetapi menyalin A tanpa menyebut B. Sinta akan datang 7 Juni pukul 09.00. Berdasarkan pengumuman pengelola yang telah dipastikan asli, penilaian yang tepat ialah ...
+**Kunci: A.** P serta Q merupakan catatan dari rak berbeda. P telah dikoreksi 10 menjadi 8 dan Q tetap 6, sehingga jumlah terbaru 8+6=14. R dan S masih memakai angka lama; keduanya bukan pengamatan tambahan.
 
-A. belum buka pada setiap hari 5–12 Juni karena B mengubah seluruh rentang
-B. belum buka pada 09.00; B mengubah jam khusus 7 Juni, dan waktu penerusan C bukan aturan baru
-C. tidak dapat memakai B karena diunggah sebelum mulai jadwal A
-D. sudah buka karena C dikirim paling akhir dan menyebut 08.00
+## 62. Sulit — ID 40964
 
-Kunci: B
-Pembahasan: A berlaku pada rentang termasuk 7 Juni, tetapi B memberi pengecualian hari itu menjadi 10.00. C hanya menyalin versi lama; tanggal penerusannya tidak menghapus koreksi. Sinta datang satu jam sebelum pembukaan khusus tersebut. Menilai versi memerlukan isi perubahan dan masa berlaku, bukan sekadar pesan terakhir.
+Jadwal rekaan A diunggah 2 Juni, berlaku 5–12 Juni dengan jam buka 08.00. Koreksi B dari pengelola diunggah 4 Juni: khusus 7 Juni buka 10.00, hari lain tetap seperti A. Pesan C diteruskan 6 Juni tetapi hanya menyalin A. Sinta akan datang pada 7 Juni pukul 09.00. Menurut pengumuman asli yang telah diperiksa, apakah layanan sudah buka?
 
-## 63. Sulit
+- **A.** Sudah; C diteruskan paling akhir dan memuat 08.00.
+- **B.** Belum; koreksi B menetapkan jam 10.00 pada 7 Juni.
+- **C.** Sudah; B diunggah sebelum masa berlaku A sehingga tidak berlaku.
+- **D.** Belum pada semua tanggal 5–12 Juni karena B mengganti seluruh jadwal.
 
-Dua poster tentang percobaan rekaan menulis “banyak yang berhasil”. A mencoba 4 alat dan 3 berhasil. B mencoba 8 alat dan 5 berhasil. Semua alat diuji dengan syarat sama. Kesimpulan manakah didukung jika membandingkan BAGIAN alat yang berhasil, bukan jumlah berhasil saja?
+**Kunci: B.** B membuat pengecualian khusus 7 Juni, sehingga 09.00 satu jam terlalu awal. C lebih akhir diteruskan, tetapi isinya tidak membawa perubahan pengelola.
 
-A. bagian berhasil B lebih besar karena 5 lebih banyak daripada 3 tanpa melihat jumlah dicoba
-B. keduanya sama karena sama-sama mempunyai alat gagal
-C. bagian berhasil A lebih besar: jika pola A digandakan menjadi 8 alat, ada 6 berhasil dibanding 5 pada B
-D. A pasti menghasilkan lebih banyak alat berhasil pada percobaan yang dilaporkan
+## 63. Sulit — ID 40966
 
-Kunci: C
-Pembahasan: Untuk jumlah percobaan setara delapan, pola A adalah enam berhasil dan dua gagal; B lima berhasil dan tiga gagal. Jadi bagian berhasil A lebih besar walau jumlah keberhasilan yang benar-benar dilaporkan B lebih banyak. Menyamakan pembanding membantu membaca klaim tanpa membingungkan jumlah dengan bagian. Ini perbandingan data rekaan, bukan jaminan uji berikutnya.
+Dua kelompok menguji alat tulis rekaan dengan syarat sama. Kelompok A mencoba empat alat, tiga berhasil. B mencoba delapan alat, lima berhasil. Jika yang dibandingkan bagian keberhasilan terhadap jumlah diuji, bagaimana hasilnya?
 
-## 64. Sulit
+- **A.** Bagian berhasil B lebih besar karena 5 lebih besar daripada 3.
+- **B.** Keduanya sama karena masing-masing mempunyai alat gagal.
+- **C.** Bagian berhasil A lebih besar; setara 6 dari 8, dibanding B 5 dari 8.
+- **D.** A mencatat lebih banyak alat berhasil daripada B.
 
-Aturan pemeriksaan latihan: gunakan dua laporan yang berasal dari pengamatan berbeda DAN keduanya tentang kolam Timur pada pagi ini. Daftar: P pengamatan Rani di Timur pagi ini; Q salinan P; R pengamatan Bima di Barat pagi ini; S pengamatan Sari di Timur kemarin; T pengamatan Tono di Timur pagi ini. Pemeriksa telanjur memilih Q dan R. Penggantian paling sedikit agar aturan dipenuhi ialah ...
+**Kunci: C.** Tiga dari empat sama dengan enam dari delapan. Itu lebih besar daripada lima dari delapan. Jumlah berhasil B memang lima, lebih besar daripada tiga pada A, tetapi pembaginya juga berbeda.
 
-A. tidak perlu mengganti laporan
-B. ganti R dengan T saja
-C. ganti Q dengan P saja
-D. ganti Q dengan S saja
+## 64. Sulit — ID 40968
 
-Kunci: B
-Pembahasan: Q/R memang dua asal, tetapi R salah lokasi. Mengganti R dengan T memberi pengamatan Rani lewat Q dan pengamatan Tono lewat T, keduanya sesuai waktu serta lokasi. S gagal waktu. Mengganti Q dengan P saja tidak memperbaiki lokasi R. Sumber salinan bisa dipakai jika asal dan isinya telah diperiksa, walaupun lebih langsung membuka catatan asal.
+Tugas membutuhkan dua pengamatan berbeda yang sama-sama mengenai kolam Timur pagi ini. Ada P catatan Rani di Timur pagi ini, Q salinan P, R catatan Bima di Barat pagi ini, S catatan Sari di Timur kemarin, T catatan Tono di Timur pagi ini. Semua isi dan asal sudah diperiksa. Murid telah memilih Q dan R. Penggantian satu catatan mana memenuhi tugas?
 
-## 65. Sulit
+- **A.** Ganti Q dengan P; P dan R sama-sama pagi ini.
+- **B.** Ganti R dengan T; Q dan T memiliki dua asal yang sesuai.
+- **C.** Ganti Q dengan S; S dan R mempunyai asal berbeda.
+- **D.** Ganti R dengan P; Q dan P membahas tempat sama.
 
-Artikel menyatakan: “Jika kartu diberi cap petugas, kartu pasti telah diperiksa.” Dalam pemeriksaan rekaan, cap hanya boleh dipasang sesudah pemeriksaan, tetapi kartu yang sudah diperiksa BOLEH belum dicap. Tersedia tiga kartu: A bercap; B tanpa cap dengan catatan pemeriksaan yang sah; C tanpa cap tanpa keterangan lain. Kesimpulan paling kuat ialah ...
+**Kunci: B.** Q merujuk pengamatan Rani di Timur pagi ini. T memberi pengamatan berbeda dan cocok tempat/waktu. R salah lokasi, S berbeda hari, sedangkan P dan Q hanya satu asal.
 
-A. A dan B diperiksa; C belum dapat dipastikan
-B. ketiganya sudah diperiksa
-C. ketiganya belum dapat dipastikan
-D. A saja diperiksa; B/C belum diperiksa
+## 65. Sulit — ID 40970
 
-Kunci: A
-Pembahasan: Aturan cap menjamin pemeriksaan A. Catatan sah langsung menunjukkan B diperiksa walau cap belum dipasang. Tanpa cap dan tanpa catatan pada C belum berarti belum diperiksa, sebab aturan mengizinkan jeda sebelum cap. Arah aturan tidak boleh dibalik.
+Pada papan administrasi rekaan, cap hanya diberikan setelah suatu kartu diperiksa. Kartu yang telah diperiksa boleh belum diberi cap. A bercap, B tidak bercap tapi memiliki catatan pemeriksaan yang sah, C tidak bercap dan tanpa keterangan lain. Apa yang dapat dipastikan?
 
-## 66. Sulit
+- **A.** A dan B sudah diperiksa; keadaan C belum diketahui.
+- **B.** Hanya A diperiksa; B dan C belum diperiksa.
+- **C.** Semua kartu sudah diperiksa.
+- **D.** Tidak satu pun kartu dapat dipastikan diperiksa.
 
-Laporan daftar hadir: ada 12 kartu, tepat dua kartu milik tamu, sisanya kartu anak kelas. Setiap anak kelas yang hadir mengirim satu atau dua kartu. Empat kartu anak kelas sudah dipastikan berasal dari empat anak berbeda; identitas enam kartu kelas lainnya belum dibuka. Tanpa menambah asumsi, jumlah anak kelas yang hadir mungkin antara ...
+**Kunci: A.** Cap membuktikan A diperiksa menurut aturan. Catatan sah membuktikan B diperiksa. Tidak bercap belum membuktikan C belum diperiksa, karena pemberian cap dapat tertunda.
 
-A. 5 sampai 10 anak
-B. 6 sampai 12 anak
-C. tepat 10 anak
-D. 4 sampai 10 anak
+## 66. Sulit — ID 40972
 
-Kunci: A
-Pembahasan: Ada sepuluh kartu kelas. Karena paling banyak dua per anak, perlu sedikitnya lima anak; ini mungkin dengan lima pasang, termasuk empat identitas berbeda yang diketahui. Paling banyak sepuluh anak bila tiap kartu berbeda orang. Kedua batas sesuai syarat, sehingga jumlah kartu tidak boleh langsung ditulis sebagai jumlah peserta.
+Papan kehadiran mempunyai 12 kartu, tepat dua dari tamu dan sisanya dari anak kelas. Setiap anak kelas yang datang menyerahkan satu atau dua kartu. Empat kartu kelas diketahui berasal dari empat anak berbeda; enam lainnya belum dikelompokkan menurut pengirim. Berapa rentang jumlah anak kelas yang mungkin hadir?
 
-## 67. Sulit
+- **A.** 5 sampai 10 anak.
+- **B.** 4 sampai 10 anak.
+- **C.** 6 sampai 12 anak.
+- **D.** Tepat 10 anak.
 
-Gambar memperlihatkan dua potongan dari foto rak yang SAMA, tanpa benda berpindah. Kotak A memuat buku bernomor 1/2/3/4; kotak B memuat 3/4/5. Semua nomor menunjuk buku berbeda dan potongan tidak memperlihatkan seluruh rak. Kesimpulan paling kuat tentang jumlah buku di rak ialah ...
-[GAMBAR: 67-potongan-rak.png]
+**Kunci: A.** Ada sepuluh kartu dari anak kelas. Jika tiap anak menyerahkan dua, perlu lima anak; empat identitas yang diketahui dapat masuk ke lima kelompok. Jika tiap anak menyerahkan satu, ada sepuluh anak. Semua batas memenuhi aturan.
 
-![Diagram soal 67](gambar/67-potongan-rak.png)
+## 67. Sulit — ID 40974
 
-A. sedikitnya 5 buku; jumlah seluruh rak belum dipastikan
-B. tepat 5 buku di seluruh rak
-C. tepat 7 buku di seluruh rak
-D. tepat 4 buku di seluruh rak
 
-Kunci: A
-Pembahasan: Nomor 3/4 muncul di kedua potongan dan tidak dihitung ulang. Gabungannya 1/2/3/4/5, memberi lima buku yang pasti ada. Batas bingkai berarti mungkin ada buku lain di luar dua potongan. Menghilangkan hitungan ganda dan menjaga cakupan gambar diperlukan sekaligus.
 
-## 68. Sulit
+![Kartu pengalaman](gambar/67-potongan-rak.png)
 
-Aturan asli O membolehkan meminjam dua buku jika buku lama sudah kembali DAN kartu masih berlaku; selain itu hanya membaca di tempat. Ringkasan Q mengganti DAN menjadi ATAU. Ringkasan R hanya mensyaratkan kartu masih berlaku. Data: Ana sudah mengembalikan tetapi kartunya kedaluwarsa; Beni belum mengembalikan tetapi kartunya berlaku; Cici memenuhi keduanya. Anak yang diizinkan Q tetapi ditolak O maupun R ialah ...
+ Kedua potongan berasal dari gambar rak yang sama, tanpa buku dipindah. Nomor yang sama menunjukkan buku yang sama, dan gambar tidak memperlihatkan seluruh rak. Apa yang dapat dipastikan tentang jumlah buku di rak?
 
-A. Beni saja
-B. Cici saja
-C. Ana saja
-D. Ana dan Beni
+- **A.** Sedikitnya 5 buku; jumlah seluruh rak belum diketahui.
+- **B.** Tepat 5 buku di seluruh rak.
+- **C.** Tepat 7 buku di seluruh rak.
+- **D.** Tepat 4 buku di seluruh rak.
 
-Kunci: C
-Pembahasan: Ana memenuhi satu syarat pengembalian, sehingga lolos ATAU pada Q. Ia gagal O yang membutuhkan keduanya dan R yang membutuhkan kartu berlaku. Beni gagal O tetapi lolos Q/R, jadi bukan ditolak keduanya. Cici lolos ketiga aturan. Mengubah kata penghubung serta menghilangkan syarat dapat menghasilkan izin yang berbeda; tidak semua pemendekan memperluas dengan cara sama.
+**Kunci: A.** Potongan A dan B bersama memperlihatkan 1, 2, 3, 4, 5. Nomor 3 dan 4 tidak dihitung dua kali. Karena ada bagian rak yang tidak terlihat, lima adalah batas minimum, bukan jumlah total pasti.
 
-## 69. Sulit
+## 68. Sulit — ID 40976
 
-Dua dugaan tentang hasil rekaan: warna pot menentukan hasil, atau letak pot menentukan hasil. Data awal: pot putih di jendela berhasil, pot hitam di tempat teduh tidak. Dua uji tambahan memakai bibit dan perlakuan lain yang sama: A pot putih di teduh, B pot hitam di jendela. Hasil tambahan mana sesuai dugaan LETAK tetapi tidak sesuai dugaan WARNA yang meramalkan putih berhasil/hitam tidak?
+Aturan asli O memberi label LENGKAP jika kartu tugas memuat gambar DAN judul. Ringkasan Q mengganti kata dan menjadi atau. Ringkasan R hanya memerlukan judul. Ana memiliki gambar tanpa judul, Beni judul tanpa gambar, Cici keduanya. Kartu siapa dianggap lengkap oleh Q tetapi tidak oleh O maupun R?
 
-A. A berhasil, B tidak berhasil
-B. A dan B keduanya berhasil
-C. A dan B keduanya tidak berhasil
-D. A tidak berhasil, B berhasil
+- **A.** Beni saja.
+- **B.** Cici saja.
+- **C.** Ana saja.
+- **D.** Ana dan Beni.
 
-Kunci: D
-Pembahasan: Dugaan letak meramalkan teduh tidak/jendela berhasil, sehingga A tidak dan B berhasil. Dugaan warna memberi ramalan kebalikannya pada dua uji itu. Data awal saja tidak membedakan sebab karena warna dan letak selalu berpasangan. Hasil baru dapat membedakan kedua dugaan yang dibatasi soal, tanpa membuktikan tidak ada faktor lain pada semua tanaman nyata.
+**Kunci: C.** Ana memenuhi satu syarat gambar, sehingga Q menerimanya. O dan R menuntut judul. Beni memenuhi Q serta R, jadi bukan jawabannya. Cici memenuhi ketiganya.
 
-## 70. Sulit
+## 69. Sulit — ID 40978
 
-Ada dua laporan kejadian rekaan. P menyebut lampu padam sesudah 09.10 tetapi sebelum 09.20. Q menyebut padam sesudah 09.15 tetapi sebelum 09.25. Kedua jam sudah disamakan dan keduanya melaporkan pemadaman yang sama secara tepat. Pernyataan waktu yang pasti sesuai kedua laporan ialah ...
+Dalam permainan bentuk, keping putih di kolom kiri mendapat tanda berhasil; keping hitam di kanan tidak. Dua dugaan: aturan memilih warna putih atau aturan memilih kolom kiri. Uji baru A putih di kanan dan B hitam di kiri. Hasil mana sesuai dugaan kolom, tetapi bukan dugaan warna?
 
-A. tidak mungkin kedua laporan benar karena batasnya berbeda
-B. tepat 09.15 karena itu waktu terakhir yang disebut sebagai batas awal
-C. sesudah 09.15 dan sebelum 09.20; belum ada menit tepat yang dipastikan
-D. sesudah 09.10 dan sebelum 09.25 sebagai rentang paling sempit
+- **A.** A berhasil, B tidak berhasil.
+- **B.** A dan B sama-sama berhasil.
+- **C.** A dan B sama-sama tidak berhasil.
+- **D.** A tidak berhasil, B berhasil.
 
-Kunci: C
-Pembahasan: Waktu kejadian harus berada dalam irisan dua rentang: lebih dari 09.15 sekaligus kurang dari 09.20. Rentang masih memuat beberapa kemungkinan, jadi tidak menentukan satu menit. Batas berbeda tidak bertentangan selama ada irisan yang dapat ditempati kejadian yang sama.
+**Kunci: D.** Jika posisi menentukan tanda, hanya B di kiri yang berhasil. Jika warna menentukan, A putih yang berhasil. Dua hasil uji baru dapat membedakan dugaan yang sebelumnya sama-sama cocok.
 
-## 71. Sulit
+## 70. Sulit — ID 40980
 
-Catatan pagi menyebut empat kotak, masing-masing enam buku. Siang dua kotak tambahan datang, masing-masing tiga buku. Tidak ada buku keluar. Laman Q menulis “enam kotak berisi 24 buku”, menyalin jumlah buku pagi tetapi jumlah kotak siang. Pasangan koreksi yang benar untuk keadaan siang ialah ...
+Dua catatan dari jam yang sama melaporkan satu kejadian: P menyebut waktunya sesudah 09.10 tetapi sebelum 09.20, Q sesudah 09.15 tetapi sebelum 09.25. Kedua laporan dinyatakan tepat. Kesimpulan waktu yang didukung keduanya ialah ...
 
-A. empat kotak dan 30 buku karena angka awal kotak tidak boleh berubah
-B. enam kotak dan 36 buku karena semua kotak pasti berisi enam
-C. enam kotak dan 24 buku tetap tepat karena kedua angka pernah benar sendiri-sendiri
-D. enam kotak dan 30 buku; jumlah kotak serta buku harus merujuk keadaan siang yang sama
+- **A.** Tepat pukul 09.15.
+- **B.** Sesudah 09.10 dan sebelum 09.25 sebagai rentang tersempit.
+- **C.** Sesudah 09.15 dan sebelum 09.20, belum menentukan menit tepat.
+- **D.** Tidak mungkin kedua laporan benar karena batas berbeda.
 
-Kunci: D
-Pembahasan: Pagi ada 4×6=24 buku. Tambahan siang 2×3=6 buku membuat 30 dalam enam kotak. Kotak tambahan tidak sama isinya dengan kotak pagi, sehingga enam kotak tidak otomatis 36. Menggabungkan angka dari waktu berbeda menghasilkan gambaran yang tidak sesuai keadaan mana pun yang dinyatakan.
+**Kunci: C.** Waktu harus lebih akhir daripada kedua batas awal dan lebih awal daripada kedua batas akhir. Irisannya setelah 09.15 sebelum 09.20, dengan beberapa kemungkinan waktu.
 
-## 72. Sulit
+## 71. Sulit — ID 40982
 
-Sembilan kartu informasi diperiksa pada dua ciri: enam mencantumkan tanggal peristiwa, lima mencantumkan pembuat. Catatan aturan tidak menjamin semua kartu mempunyai bukti yang dapat dibuka. Berapa kartu PALING SEDIKIT yang pasti mempunyai tanggal serta pembuat, dan apakah jumlah itu sudah menjamin isi benar?
+Pagi ada empat kotak, masing-masing enam buku. Siang dua kotak tambahan tiba, masing-masing tiga buku, tanpa buku keluar. Laporan siang menulis “enam kotak berisi 24 buku”. Apa pasangan angka yang perlu diperbaiki?
 
-A. 2 kartu; belum menjamin isi benar karena dua ciri tersedia tidak menggantikan pemeriksaan bukti
-B. 5 kartu; semua kartu berpembuat pasti bertanggal dan benar
-C. 0 kartu; enam dan lima dapat seluruhnya terpisah pada sembilan kartu
-D. 2 kartu; keduanya pasti benar hanya dari adanya tanggal serta pembuat
+- **A.** 4 kotak, 30 buku.
+- **B.** 6 kotak, 36 buku.
+- **C.** 6 kotak, 24 buku.
+- **D.** 6 kotak, 30 buku.
 
-Kunci: A
-Pembahasan: Enam ditambah lima memberi sebelas pencatatan ciri dalam sembilan kartu, sehingga minimal dua dihitung pada keduanya. Dua bisa terjadi: dua punya keduanya, empat hanya tanggal, tiga hanya pembuat. Namun dua ciri itu tidak mengatakan isi telah terbukti tepat; bukti serta konteksnya masih perlu dinilai.
+**Kunci: D.** Jumlah pagi 4×6=24. Tambahan 2×3=6 membuat jumlah siang 30 buku dalam enam kotak. Laporan lama mencampur jumlah kotak siang dengan jumlah buku pagi.
 
-## 73. Sulit
+## 72. Sulit — ID 40984
 
-Sebuah pengumuman mencatat 10 keluarga: masing-masing menyatakan hadir atau tidak hadir, satu jawaban per keluarga. Enam jawaban telah dibuka: hadir 4, tidak hadir 2. Empat jawaban lainnya masih tertutup. Kalimat “sedikitnya separuh keluarga menyatakan hadir” ...
+Dari sembilan kartu sumber, enam memuat tanggal dan lima memuat nama pembuat. Tepat empat kartu mempunyai bukti yang dapat dibuka; setiap kartu berbukti juga mempunyai tanggal atau nama pembuat. Dari empat kartu berbukti itu, tiga mempunyai tanggal dan dua mempunyai pembuat. 
 
-A. pasti salah karena baru 4 hadir terlihat
-B. pasti benar karena jawaban tertutup wajib mengikuti yang terbanyak
-C. belum pasti; jumlah hadir dapat 4 sampai 8, sedangkan separuh dari 10 adalah 5
-D. pasti benar karena 4 lebih banyak daripada 2 pada bagian yang dibuka
+![Kartu pengalaman](gambar/revisi-digital3-sumber-072-v1.png)
 
-Kunci: C
-Pembahasan: Empat tertutup dapat semuanya tidak hadir sehingga total hadir empat, atau semuanya hadir sehingga delapan. Nilai lima dibutuhkan untuk sedikitnya separuh. Data yang dibuka menunjukkan kecenderungan bagian itu, tetapi belum memastikan klaim bagi sepuluh keluarga.
+ Berapa kartu pasti memenuhi ketiga ciri sekaligus?
 
-## 74. Sulit
+- **A.** 1 kartu; adanya tiga ciri belum membuktikan isi benar.
+- **B.** 2 kartu; adanya tiga ciri membuktikan isi benar.
+- **C.** 3 kartu; semua kartu bertanggal pasti berpembuat.
+- **D.** 4 kartu; setiap kartu berbukti pasti memiliki tanggal dan pembuat.
 
-Empat laman membahas hasil percobaan bibit. P mencatat pengamatan sendiri: 9 bibit tumbuh. Q menyalin P. R menyalin Q. S memakai pengamatan berbeda dan mencatat 7 bibit tumbuh, tetapi yang diuji jenis serta jumlah bibit awalnya berbeda. Penilaian yang tepat tentang “tiga lawan satu berarti 9 pasti benar” ialah ...
+**Kunci: A.** Di antara empat kartu berbukti, tiga bertanggal dan dua berpembuat. Semua empat berada pada gabungan dua ciri itu. Dengan demikian irisan tanggal+pembuat dalam kelompok berbukti ialah 3+2−4=1. Satu kartu punya ketiga ciri, tetapi bukti masih perlu dinilai isinya.
 
-A. tiga tulisan tiga pengamatan; angka 9 terkonfirmasi tanpa memeriksa rincian
-B. tiga tulisan satu asal; data S juga berbeda objek dan jumlah awal
-C. satu tulisan berbeda cukup memastikan semua catatan berangka 9 keliru
-D. asal P/Q/R sama, jadi angka 9 pasti salah sedangkan 7 pasti benar
+## 73. Sulit — ID 40986
 
-Kunci: B
-Pembahasan: P/Q/R membawa satu pengamatan, bukan tiga uji mandiri. S memang asal berbeda, tetapi objek serta jumlah awalnya berbeda, sehingga 7 dan 9 belum membahas ukuran yang sama. Menghitung suara laman mengabaikan baik ketergantungan sumber maupun kesesuaian pertanyaan.
+Sepuluh keluarga masing-masing memberi satu jawaban hadir atau tidak. Enam jawaban yang telah dibuka menunjukkan empat hadir dan dua tidak. Empat lainnya masih tertutup. Apakah klaim “sedikitnya separuh keluarga menyatakan hadir” sudah pasti benar?
 
-## 75. Sulit
+- **A.** Pasti benar karena 4 lebih banyak daripada 2 pada jawaban yang dibuka.
+- **B.** Pasti salah karena baru terlihat 4 jawaban hadir.
+- **C.** Belum; jumlah hadir bisa 4 sampai 8, dan klaim memerlukan sedikitnya 5.
+- **D.** Pasti benar karena empat jawaban tertutup harus mengikuti pilihan terbanyak.
 
-Permainan membatasi tepat satu dari tiga kemungkinan: K foto baru yang tidak diubah pada musim daun gugur; L foto lama yang tidak diubah tetapi diberi tanggal baru; M foto baru yang daunnya dihapus lewat penyuntingan. Dua pemeriksaan yang tersedia: X menelusuri tanggal berkas asal, membedakan L dari K/M; Y membandingkan foto asal dengan tayangan, membedakan M dari K/L. Pada permainan ini hasil keduanya selalu tepat. Strategi paling hemat yang pasti membedakan ketiganya pada keadaan tersulit ialah ...
+**Kunci: C.** Jika semua empat jawaban tertutup tidak hadir, total hadir hanya empat. Jika semuanya hadir, total delapan. Jumlah minimal lima yang diperlukan belum terjamin.
 
-A. wajib tiga pemeriksaan karena ada tiga dugaan
-B. paling banyak dua pemeriksaan: X dahulu; jika bukan L, gunakan Y untuk membedakan K/M
-C. satu pemeriksaan Y selalu cukup karena perbedaan gambar menentukan semua tanggal
-D. satu pemeriksaan X selalu cukup karena tanggal menjelaskan semua perubahan gambar
+## 74. Sulit — ID 40988
 
-Kunci: B
-Pembahasan: X memberi dua kelompok: L dan K/M. Jika L, selesai; bila bukan L, Y memisahkan K dari M. Dua cukup dan satu belum selalu cukup sebab tiap pemeriksaan menyisakan sepasang pada salah satu hasil. Ini model tiga kemungkinan yang dibatasi soal, bukan jaminan dua pemeriksaan dapat mengesahkan semua foto nyata.
+Empat tulisan: P berasal dari pengamatan bibit sendiri dan mencatat sembilan tumbuh; Q menyalin P; R menyalin Q. S berasal dari pengamatan lain dengan tujuh bibit tumbuh, tetapi jenis serta jumlah bibit awal berbeda. Apa kelemahan klaim “tiga tulisan menyebut sembilan, berarti sembilan pasti benar”?
 
-## 76. Sulit
+- **A.** Tiga tulisan adalah tiga pengamatan mandiri yang membuktikan angka sembilan.
+- **B.** P/Q/R hanya satu asal pengamatan; S juga tidak langsung sebanding karena konteksnya berbeda.
+- **C.** S membuktikan sembilan salah hanya karena tujuh lebih kecil.
+- **D.** P/Q/R pasti salah karena semuanya saling berhubungan.
 
-Enam tangkapan layar kartu tanggapan memakai kode pengirim unik: A pujian, B pujian, A pujian, C keluhan, D pujian, B pujian. Kode sama berarti kartu yang sama ditampilkan ulang; tidak ada tanggapan lain. Poster menulis “lima dari enam anak memuji”. Koreksi lengkap yang sesuai ialah ...
+**Kunci: B.** Q dan R tidak menambah pengamatan baru di luar P. S memberikan asal berbeda, tetapi jenis dan jumlah awalnya berbeda. Jumlah tulisan yang setuju belum membuktikan kebenaran angka atau kesesuaian konteks.
 
-A. tiga anak berbeda; dua memuji dan satu mengeluh
-B. enam anak berbeda; lima memuji dan satu mengeluh
-C. empat anak berbeda; keempatnya memuji
-D. empat anak berbeda; tiga memuji dan satu mengeluh
+## 75. Sulit — ID 40990
 
-Kunci: D
-Pembahasan: Ada empat pengirim A/B/C/D. A/B yang tampil dua kali tidak menjadi anak baru, sehingga yang memuji A/B/D tiga dan yang mengeluh C satu. Lima dari enam benar jika menghitung tampilan pujian, tetapi bukan jumlah anak. Memeriksa identitas asal mencegah angka tayangan disajikan sebagai pendapat enam orang.
+Permainan menyiapkan salah satu dari tiga kartu kondisi: K gambar baru dan tidak berubah, L gambar lama dengan label tanggal baru, M gambar baru yang berbeda dari gambar asal. Tes X menentukan apakah tanggal gambar asal lebih lama, membedakan L dari K/M. Tes Y membandingkan gambar asal dengan salinan, membedakan M dari K/L. Kedua tes selalu tepat pada model. Berapa tes minimum pada keadaan tersulit agar kondisi dapat diketahui?
 
-## 77. Sulit
+- **A.** 1 tes X selalu cukup untuk semua kondisi.
+- **B.** 2 tes: X lebih dulu; bila bukan L, pakai Y.
+- **C.** 1 tes Y selalu cukup untuk semua kondisi.
+- **D.** 3 tes wajib karena terdapat tiga keadaan.
 
-Artikel menyatakan pupuk P menyebabkan tanaman lebih tinggi. Catatan menunjukkan kelompok P mulai 8 cm dan berakhir 14 cm; kelompok Q tanpa P mulai 3 cm dan berakhir 11 cm. Selain pupuk, jenis tanaman serta tempatnya juga berbeda. Kesimpulan paling kuat dari data itu ialah ...
+**Kunci: B.** Satu tes hanya memberi dua kelompok sehingga belum memisahkan tiga kondisi. X dapat langsung mengenali L; bila bukan L, hasil Y membedakan K dan M. Dua tes menjamin identifikasi.
 
-A. akhir P lebih tinggi, tetapi pertambahan Q lebih besar; perbedaan jenis/tempat juga membuat sebab pupuk belum terisolasi
-B. P bertambah paling banyak dan pupuknya pasti penyebab tunggal
-C. kedua kelompok bertambah sama dan semua kondisi uji sama
-D. Q bertambah 11 cm karena tinggi awal diabaikan
+## 76. Sulit — ID 40992
 
-Kunci: A
-Pembahasan: Pertambahan P 14−8=6 cm, Q 11−3=8 cm. Jadi tinggi akhir tidak sama dengan pertambahan. Selain itu jenis dan tempat tidak disamakan, sehingga angka tidak mengisolasi pengaruh pupuk. Dua kekurangan alasan perlu diperhatikan sekaligus, tanpa menyimpulkan pupuk pasti tidak berpengaruh.
+Enam tampilan tanggapan: A pujian, B pujian, A pujian, C keluhan, D pujian, B pujian. Kode sama berarti tanggapan dari anak yang sama dan hanya ditampilkan ulang. Tidak ada tanggapan lain. Bagaimana memperbaiki laporan “lima dari enam anak memuji”?
 
-## 78. Sulit
+- **A.** Enam anak berbeda, lima memuji dan satu mengeluh.
+- **B.** Empat anak berbeda, semuanya memuji.
+- **C.** Tiga anak berbeda, dua memuji dan satu mengeluh.
+- **D.** Empat anak berbeda, tiga memuji dan satu mengeluh.
 
-Riwayat laporan rekaan: pukul 08.00 P menulis 14 buku; 08.10 Q menyalin P; 08.20 P mengoreksi menjadi 12 disertai hitung ulang; 08.30 R menyalin Q; 08.40 Q mengadopsi koreksi P. Semua penyalinan tepat pada saat tersebut dan tidak otomatis diperbarui. Pukul 08.45, pasangan angka yang tampak pada Q dan R ialah ...
+**Kunci: D.** Pengirim unik A/B/C/D berjumlah empat. A/B/D memuji dan C mengeluh. Lima tampilan pujian bukan lima pengirim karena A dan B masing-masing tampil dua kali.
 
-A. Q 14 dan R 12
-B. Q 12 dan R 12
-C. Q 12 dan R 14
-D. Q 14 dan R 14
+## 77. Sulit — ID 40994
 
-Kunci: C
-Pembahasan: R mengambil Q pada 08.30 ketika Q masih 14. Perubahan Q pukul 08.40 tidak mengubah salinan R yang tetap. Saat 08.45 Q sudah 12 dan R masih 14. Penilaian memerlukan jejak waktu salinan dan sifat pembaruan, bukan memilih angka dari waktu unggah saja.
+Dua kelas latihan membaca mengikuti kegiatan berbeda. P menggunakan kartu kata, nilai awal 8 dan akhir 14; Q tidak memakai kartu, nilai awal 3 dan akhir 11. Semua nilai dinyatakan pada skala yang sama, tetapi lama kegiatan dan kumpulan bacaan kedua kelas berbeda. Laporan menyatakan kartu kata terbukti menyebabkan peningkatan terbesar. Apa yang didukung data?
 
-## 79. Sulit
+- **A.** P mempunyai nilai akhir lebih tinggi, tetapi peningkatan Q lebih besar; lama dan bahan berbeda sehingga penyebab belum terpisahkan.
+- **B.** P meningkat 14 poin sehingga kartu terbukti penyebab tunggal.
+- **C.** Q meningkat lebih sedikit karena nilai akhirnya di bawah P.
+- **D.** Kedua kelas meningkat sama, dan kondisi lain telah disamakan.
 
-Aturan latihan memberi label hijau tepat jika identitas pembuat DAPAT ditelusuri DAN bukti pendukung DAPAT dibuka; selain itu abu-abu. Label ini tidak menilai benar-salah isi. P pembuat jelas/bukti tertutup; Q pembuat belum jelas/bukti terbuka; R keduanya tersedia; S keduanya belum. Dua label yang keliru pada daftar “P hijau, Q abu-abu, R abu-abu, S abu-abu” ialah ...
+**Kunci: A.** P meningkat 14−8=6 dan Q meningkat 11−3=8. Nilai akhir dan perubahan berbeda. Karena lama kegiatan dan bahan bacaan juga berbeda, perbandingan belum mengisolasi pengaruh kartu kata.
 
-A. P dan Q; label memastikan kebenaran isi
-B. P dan R; label belum memastikan kebenaran isi
-C. R dan S; abu-abu berarti pembuat pasti tidak ada
-D. Q dan S; abu-abu berarti isi pasti salah
+## 78. Sulit — ID 40996
 
-Kunci: B
-Pembahasan: P gagal satu syarat sehingga abu-abu; R memenuhi keduanya sehingga hijau. Q/S sudah abu-abu sesuai aturan. Label hanya menunjukkan dua hal tersedia untuk diperiksa, bukan hasil penilaian seluruh isi. Memisahkan syarat label dari arti kebenaran mencegah dua jenis kekeliruan sekaligus.
+P menulis 14 buku pukul 08.00. Q menyalin P pukul 08.10. P mengoreksi menjadi 12 pukul 08.20; R menyalin Q pukul 08.30; Q baru mengadopsi koreksi pukul 08.40. Salinan tidak diperbarui otomatis. Pukul 08.45, angka pada Q dan R berturut-turut ialah ...
 
-## 80. Sulit
+- **A.** 14 dan 12.
+- **B.** 12 dan 12.
+- **C.** 12 dan 14.
+- **D.** 14 dan 14.
 
-Tiga tulisan membentuk rujukan P→Q→R→P. Panah berarti “angka saya dari tulisan berikutnya”; tidak ada angka hasil ukur baru di ketiganya. R juga menyebut buku catatan N yang belum dibuka. N, bila ditemukan, mungkin memuat pengamatan asal tetapi isinya belum dipastikan. Pada posisi P, murid dapat memilih salah satu dari dua tautan: P→Q atau P→N melalui daftar pustaka P yang baru tersedia. Tujuan menutup celah asal angka, bukan membaca ulang salinan. Keputusan paling kuat ialah ...
+**Kunci: C.** Saat R menyalin Q pukul 08.30, Q masih memuat 14. Q berubah menjadi 12 pukul 08.40, tetapi salinan R tidak ikut berubah.
 
-A. buka N dan anggap semua isinya tepat karena berada di luar lingkaran
-B. baca ulang P lalu Q untuk mengesahkan angka dari banyaknya pembukaan
-C. buka Q lalu R dan hitung setiap nama sebagai asal pengamatan baru
-D. buka N dan periksa pengamat, cara, waktu, serta hubungan angkanya
+## 79. Sulit — ID 40998
 
-Kunci: D
-Pembahasan: P/Q/R saling mengulang rujukan tanpa catatan ukur baru, sehingga membaca lingkaran tidak menemukan dasar angka. Jalur baru langsung ke N memberi kesempatan memeriksa catatan yang mungkin mendasari. N belum otomatis benar atau relevan hanya karena berada di luar lingkaran; pengamat, cara, waktu, dan hubungan angkanya tetap ditelaah. Keputusan mencari bukti dibedakan dari memastikan hasilnya lebih dahulu.
+Pada kartu latihan, label hijau diberikan jika nama pembuat dapat ditelusuri dan bukti dapat dibuka. Selain itu label abu-abu. Label bukan penilaian kebenaran isi. P pembuat jelas/bukti tertutup; Q pembuat tidak diketahui/bukti terbuka; R keduanya tersedia; S keduanya belum tersedia. Daftar petugas: P hijau, Q abu-abu, R abu-abu, S abu-abu. Apa dua koreksinya?
 
-## 81. Sulit
+- **A.** P dan Q harus hijau karena satu syarat cukup.
+- **B.** P harus abu-abu, R harus hijau; label belum memastikan kebenaran isi.
+- **C.** R dan S harus hijau karena label abu-abu menunjukkan data salah.
+- **D.** Q dan S harus hijau karena keduanya belum diperiksa.
 
-Catatan asli O menyebut: 6 buku cerita dan 4 buku puisi. P merangkumnya menjadi “10 buku, 4 di antaranya puisi”. Q menyalin P menjadi “10 buku puisi”. R merangkum O menjadi “6 cerita, 4 puisi”; S menyalin R menjadi “10 buku dengan dua jenis”. Semua membahas rak yang sama pada waktu sama. Jalur yang pertama mengubah JUMLAH buku puisi ialah ...
+**Kunci: B.** P gagal syarat bukti, jadi abu-abu. R memenuhi keduanya, jadi hijau. Q dan S sudah tepat. Label menyatakan apakah dua bahan pemeriksaan tersedia, bukan isi telah benar.
 
-A. O→P
-B. P→Q
-C. R→S
-D. O→R
+## 80. Sulit — ID 41000
 
-Kunci: B
-Pembahasan: O mempunyai total sepuluh dengan empat puisi. P mempertahankan kedua angka, kemudian Q menghapus hubungan sebagian dan mengubah sepuluh menjadi jumlah puisi. R sesuai O; S kurang rinci tetapi tidak mengklaim seluruhnya puisi. Kehilangan rincian tidak selalu sama dengan menyatakan angka yang keliru.
+Dalam katalog rekaan, P menyebut angka dari Q, Q dari R, dan R kembali dari P. Tidak ada pengamatan baru pada ketiganya. Daftar pustaka baru menampilkan tautan ke catatan N yang mungkin menjadi sumber pengamatan awal, tetapi belum dibaca. Apa langkah paling berguna untuk menelusuri dasar angka?
 
-## 82. Sulit
+- **A.** Buka N lalu anggap seluruh isinya benar sebelum membaca.
+- **B.** Baca lagi P dan Q, lalu hitung keduanya sebagai pengamatan mandiri.
+- **C.** Buka Q dan R terus berulang sampai salah satu angka dianggap pasti.
+- **D.** Buka N dan periksa siapa pengamatnya, waktu, metode serta hubungan angkanya.
 
-Dalam teka-teki audit, kotak berisi tepat salah satu jumlah: 6, 7, atau 8 pensil. Tiga laporan: P “jumlahnya paling sedikit 7”; Q “jumlahnya 7”; R “jumlahnya bukan 6”. Diketahui tepat DUA laporan benar dan satu keliru. Jumlah yang sesuai seluruh keterangan ialah ...
+**Kunci: D.** P/Q/R hanya membentuk rujukan melingkar. N memberi kesempatan menemukan catatan awal; isi dan hubungannya masih perlu diperiksa, bukan langsung dianggap benar.
 
-A. 7 pensil
-B. 6 dan 7 sama-sama memenuhi
-C. 6 pensil
-D. 8 pensil
+## 81. Sulit — ID 41002
 
-Kunci: D
-Pembahasan: Jika enam, ketiganya salah. Jika tujuh, ketiganya benar. Jika delapan, P/R benar sedangkan Q salah, tepat dua laporan benar. Maka hanya delapan memenuhi aturan teka-teki. Dalam pemeriksaan nyata kita tidak boleh menganggap jumlah laporan benar diketahui tanpa dasar; batas itu sengaja diberikan pada permainan ini.
+O mencatat 6 buku cerita dan 4 buku puisi. P merangkum “10 buku, 4 di antaranya puisi”. Q menyalin P menjadi “10 buku puisi”. R merangkum O “6 cerita, 4 puisi”; S menyalin R menjadi “10 buku dalam dua jenis”. Semua menggambarkan rak dan waktu sama. Di langkah mana jumlah buku puisi pertama kali berubah menjadi angka yang keliru?
 
-## 83. Sulit
+- **A.** O→P.
+- **B.** P→Q.
+- **C.** O→R.
+- **D.** R→S.
 
-Aturan latihan: periksa dukungan bagi tiga klaim K tentang waktu, L tentang jumlah, M tentang tempat. Bahan A memeriksa K/L, B memeriksa L/M, C memeriksa K saja, D memeriksa M saja. Satu pemeriksa membaca bahan bergantian; waktu tidak dapat dipersingkat. Semua hasil pemeriksaan tepat dan satu bahan boleh mendukung lebih dari satu klaim. A memerlukan 4 menit, B 4, C 1, D 1. Waktu paling sedikit untuk memeriksa ketiganya ialah ...
+**Kunci: B.** O dan P sama-sama menyatakan empat puisi dari sepuluh buku. Q mengubah jumlah keseluruhan menjadi jumlah puisi. R sesuai O, sedangkan S hanya mengurangi rincian tanpa menyebut angka puisi yang salah.
 
-A. 2 menit dengan C+D
-B. 4 menit dengan A saja
-C. 8 menit wajib dengan A+B
-D. 5 menit, dengan A+D atau B+C
+## 82. Sulit — ID 41004
 
-Kunci: D
-Pembahasan: A+D menutup K/L/M dalam lima menit, begitu juga B+C. C+D dua menit tetapi belum memeriksa L. Untuk L harus mengambil A atau B, sekurangnya empat menit, dan keduanya sendiri masih menyisakan satu klaim. Jadi batas lima tercapai. Cakupan pemeriksaan, bukan jumlah bahan, menentukan kelengkapan.
+Dalam teka-teki, kotak berisi tepat salah satu jumlah: 6, 7, atau 8 pensil. Laporan P menyatakan “sedikitnya 7”, Q “tepat 7”, R “bukan 6”. Tepat dua laporan benar. Berapa isi kotak?
 
-## 84. Sulit
+- **A.** 6 pensil.
+- **B.** 7 pensil.
+- **C.** Belum dapat ditentukan antara 6 dan 7.
+- **D.** 8 pensil.
 
-Laporan rekaan menyebut 10 pot semuanya diberi tepat satu label: tinggi atau pendek. Enam label yang terbaca memuat tinggi 4/pendek 2. Empat label belum dibuka. Pembaca hendak memastikan “tinggi lebih banyak daripada pendek” dengan membuka label satu per satu. Pada keadaan tersulit, berapa label tambahan yang harus diperiksa untuk selalu MENENTUKAN apakah klaim itu benar atau tidak, termasuk kemungkinan seri?
+**Kunci: D.** Jika enam, semua laporan salah. Jika tujuh, semuanya benar. Jika delapan, P dan R benar sedangkan Q salah. Hanya delapan memenuhi batas tepat dua.
 
-A. 3 label selalu cukup
-B. 1 label selalu cukup
-C. 2 label selalu cukup
-D. 4 label tambahan
+## 83. Sulit — ID 41006
 
-Kunci: D
-Pembahasan: Agar tinggi lebih banyak dari sepuluh pot, perlu sedikitnya enam tinggi. Dari empat yang belum, perlu sedikitnya dua tinggi. Jika tiga tambahan memperlihatkan satu tinggi dan dua pendek, total sementara tinggi lima/pendek empat; label terakhir dapat memberi 6–4 atau 5–5. Jadi tiga belum selalu menentukan, sedangkan membuka keempatnya selalu cukup.
+Tiga klaim perlu diperiksa: K waktu, L jumlah, M tempat. A memeriksa K/L dalam 4 menit, B L/M dalam 4 menit, C K dalam 1 menit, D M dalam 1 menit, E L dalam 2 menit. Bukti L pada A dan B berasal dari satu catatan yang sama; E memiliki catatan L mandiri. Tugas meminta satu pemeriksaan K/M masing-masing dan dua asal berbeda untuk L. Seorang pemeriksa membaca bergantian. Rencana waktu minimum mana memenuhi semua syarat?
 
-## 85. Sulit
+- **A.** 4 menit, C+D+E.
+- **B.** 6 menit, A+E atau B+E.
+- **C.** 8 menit, A+B tanpa E.
+- **D.** 7 menit, A+D+E atau B+C+E.
 
-Rak rekaan hanya berisi buku merah atau biru; buku dua warna masuk kedua daftar. Catatan lengkap yang telah diperiksa: daftar merah 4 buku, biru 3 buku, tepat 1 buku ada pada kedua daftar. Empat kartu ringkasan: A “ada 6 buku; menurutku semuanya seru”, B “ada 7 buku; menurutku semuanya seru”, C “ada 7 buku, semuanya dipinjam”, D “ada 6 buku, semuanya dipinjam”. Tidak ada data peminjaman. Kartu yang mempunyai jumlah tepat serta dengan jujur memisahkan penilaian selera, tanpa menambah fakta lain yang belum diketahui, ialah ...
+**Kunci: D.** Untuk dua asal L, E wajib bersama A atau B. Biaya awal minimal 2+4=6 menit. A masih kekurangan M yang dapat diperiksa D, sedangkan B masih kekurangan K dari C; keduanya menambah satu menit. C+D+E hanya menyediakan satu asal L, dan A+B masih satu asal L walau ada dua dokumen.
 
-A. kartu D
-B. kartu C
-C. kartu A
-D. kartu B
+## 84. Sulit — ID 41008
 
-Kunci: C
-Pembahasan: Buku berbeda berjumlah 4+3−1=6 karena satu buku dua warna semula terhitung dua kali. A memakai jumlah enam dan menandai seru sebagai pendapat. D mempunyai jumlah tepat tetapi menambahkan semua dipinjam tanpa data. B/C salah jumlah, dan C juga menambah peminjaman. Membetulkan hitungan tidak otomatis mengesahkan semua bagian pada kartu.
+Sepuluh kartu tanaman berlabel tinggi atau pendek. Enam label yang sudah dilihat memuat empat tinggi dan dua pendek. Empat label tertutup. Tujuannya menentukan apakah jumlah tinggi lebih banyak daripada pendek, termasuk kemungkinan seri. Pada keadaan tersulit, berapa label tambahan harus diperiksa agar keputusan selalu pasti?
 
-## 86. Sulit
+- **A.** 1 label.
+- **B.** 2 label.
+- **C.** 3 label.
+- **D.** 4 label.
 
-Dalam model direktori kebun sekolah, P mengaku alamat resmi Kebun Timur dan Q mengulangnya; P/Q ditulis pengelola yang sama. Direktori S yang identitasnya sudah diperiksa menyebut P resmi sampai 30 Juni. Pembaruan T dari pengelola kebun yang telah diverifikasi menyebut alamat baru V berlaku mulai 1 Juli. P memasang ulang klaimnya 2 Juli tanpa mandat baru. Untuk alamat resmi pada 3 Juli, penilaian yang sesuai seluruh data ialah ...
+**Kunci: D.** Jika tiga label berikutnya memuat satu tinggi dan dua pendek, hitungan sementara adalah lima tinggi dan empat pendek. Label terakhir dapat membuat 6–4 atau 5–5. Tiga belum selalu cukup; empat menentukan hasil seluruhnya.
 
-A. V sesuai pembaruan yang berlaku; P/Q satu asal dan tanggal unggah P tidak memperpanjang mandat lamanya
-B. P dan V sama-sama resmi karena dua catatan pengelola pernah menyebut keduanya
-C. P sesuai karena unggahannya 2 Juli lebih akhir daripada mulai berlakunya T
-D. Q menjadi alamat resmi karena ia halaman lain yang mengulang P
+## 85. Sulit — ID 41010
 
-Kunci: A
-Pembahasan: S memberi masa berlaku P sampai 30 Juni, sedangkan T yang telah diverifikasi menetapkan V mulai 1 Juli. Unggahan ulang klaim P pada 2 Juli tidak memuat mandat baru dan tidak mengubah batas S. P/Q juga bukan dua pengesahan mandiri. Untuk 3 Juli V didukung aturan direktori kasus, sementara P tetap dapat dicatat sebagai alamat lama. Ini model layanan rekaan, bukan prosedur hukum penetapan alamat situs.
+Rak hanya memuat buku merah atau biru; buku dua warna masuk kedua daftar. Daftar merah 4 buku, biru 3 buku, tepat satu buku terdaftar pada keduanya. Belum ada data peminjaman. Manakah ringkasan yang menghitung buku dengan tepat serta memisahkan pendapat dari fakta?
 
-## 87. Sulit
+- **A.** Ada 7 buku; menurutku semuanya menarik.
+- **B.** Ada 7 buku; semuanya dipinjam.
+- **C.** Ada 6 buku; menurutku semuanya menarik.
+- **D.** Ada 6 buku; semuanya dipinjam.
 
-Aturan pengelola rekaan: “Kegiatan di luar hanya dibatalkan bila hujan DAN angin kencang; jika syarat gabungan itu tidak terjadi, kegiatan tetap berjalan.” Catatan yang sudah diperiksa: pagi hujan tanpa angin kencang; siang tidak hujan tetapi angin kencang. Ringkasan “kegiatan dibatalkan dua kali karena tiap waktu ada satu gangguan” ialah ...
+**Kunci: C.** Buku dua warna terhitung dua kali sehingga total unik 4+3−1=6. Kalimat menurutku menandai selera. Klaim semua dipinjam tidak memiliki data pendukung.
 
-A. tepat karena dua gangguan pada waktu berbeda boleh digabung menjadi satu keadaan
-B. keliru hanya pada pagi; siang angin sendiri memenuhi dua syarat
-C. tepat karena DAN berarti cukup salah satu gangguan
-D. keliru: pada kedua waktu syarat gabungan tidak terpenuhi, jadi menurut aturan kegiatan tetap berjalan
+## 86. Sulit — ID 41012
 
-Kunci: D
-Pembahasan: Aturan menuntut dua kondisi bersamaan pada waktu kegiatan yang sama. Pagi hanya hujan, siang hanya angin, sehingga keduanya tidak memenuhi gabungan. Menggabungkan kondisi dari waktu berbeda mengubah aturan. Ini aturan kegiatan rekaan, bukan petunjuk keselamatan cuaca nyata.
+Dalam permainan katalog, lokasi koleksi Kebun Timur memiliki kode P yang berlaku sampai 30 Juni, menurut catatan pengelola yang sudah diperiksa. Q hanya mengulang kode P. Pembaruan resmi menetapkan kode baru V mulai 1 Juli. P muncul ulang dalam daftar tertanggal 2 Juli, tetapi tanpa perpanjangan aturan. Kode mana didukung untuk 3 Juli?
 
-## 88. Sulit
+- **A.** V, karena masa berlakunya mulai 1 Juli; kemunculan ulang P tidak memperpanjang aturan lama.
+- **B.** P, karena daftar yang memuatnya bertanggal 2 Juli.
+- **C.** P dan V sama-sama berlaku karena pernah tercatat.
+- **D.** Q, karena pengulangan P menjadi aturan baru.
 
-Grafik rekaan A dimulai dari angka 0, grafik B dari 8. Keduanya menunjukkan jumlah buku kemarin 9 dan hari ini 12 dengan satuan buku yang sama. Pada B, batang tampak 1 dan 4 kotak di atas garis awal. Kesimpulan yang tepat ialah ...
+**Kunci: A.** P hanya berlaku sampai 30 Juni. V mulai 1 Juli sesuai pembaruan. Menyalin atau menampilkan kode lama lagi tidak mengubah aturan masa berlakunya.
 
-A. jumlah buku naik 3, bukan menjadi empat kali; B memotong bagian 0–8 sehingga bentuk batang dapat menyesatkan bila dasar diabaikan
-B. jumlah buku hari ini empat kali kemarin karena 4 kotak dibanding 1
-C. jumlah buku bertambah 8 karena angka awal grafik B delapan
-D. grafik A pasti menunjukkan angka berbeda karena mulai dari nol
+## 87. Sulit — ID 41014
 
-Kunci: A
-Pembahasan: Nilai sebenarnya 9 dan 12, selisih tiga. Tinggi di atas garis delapan adalah satu dan empat, tetapi itu bukan jumlah buku keseluruhan. Memeriksa dasar skala menjelaskan bagaimana dua grafik data sama dapat memberi kesan perbedaan yang berbeda.
+Pada permainan ilustrasi, kartu diberi bingkai emas hanya jika memuat bintang DAN lingkaran pada ronde yang sama; jika tidak, bingkai tetap biasa. Ronde pagi kartu memuat bintang tanpa lingkaran. Ronde siang kartu memuat lingkaran tanpa bintang. Ringkasan menyatakan kartu mendapat bingkai emas dua kali. Benarkah?
 
-## 89. Sulit
+- **A.** Ya, bintang di pagi dan lingkaran di siang dapat digabung untuk kedua ronde.
+- **B.** Ya, kata dan berarti satu syarat saja cukup.
+- **C.** Hanya ronde siang mendapat emas karena lingkaran sudah cukup.
+- **D.** Tidak; pada setiap ronde hanya satu syarat terpenuhi.
 
-Laporan memuat empat pot dengan jumlah bunga 2, 3, 4, dan satu angka tertutup. Diketahui total bunga keempat pot 15, tetapi artikel menyatakan “setiap pot sedikitnya 3 bunga”. Penilaian setelah memulihkan angka tertutup ialah ...
+**Kunci: D.** Aturan memerlukan kedua bentuk pada kartu dalam ronde yang sama. Tidak ada ronde dengan keduanya, sehingga bingkai emas tidak diberikan pada kedua kesempatan.
 
-A. angka tertutup 9; klaim setiap pot sedikitnya 3 benar
-B. angka tertutup 6; total 15 membuat klaim setiap pot sedikitnya 3 benar
-C. angka tertutup belum dapat dihitung; klaim pasti benar
-D. angka tertutup 6; klaim setiap pot sedikitnya 3 tetap salah
+## 88. Sulit — ID 41016
 
-Kunci: D
-Pembahasan: Tiga angka tampak berjumlah sembilan, sehingga yang tertutup 15−9=6. Namun klaim setiap pot minimal tiga sudah gagal pada pot berbunga dua; total besar tidak memperbaiki pengecualian itu. Memulihkan data hilang dan memeriksa klaim seluruh anggota adalah dua langkah berbeda.
+Dua grafik menunjukkan jumlah buku kemarin 9 dan hari ini 12. Grafik A mulai pada nol; grafik B mulai pada 8, sehingga batang B tampak setinggi 1 dan 4 petak. 
 
-## 90. Sulit
+![Kartu pengalaman](gambar/revisi-digital3-sumber-088-v1.png)
 
-Kartu definisi menyebut “pengunjung baru” berarti belum pernah terdaftar sebelum bulan ini. P terdaftar bulan lalu dan datang dua kali bulan ini; Q pertama terdaftar bulan ini dan datang tiga kali. Laporan menulis “lima pengunjung baru” dari jumlah kedatangan P/Q. Untuk dua orang ini, pasangan hitungan yang benar ialah ...
+ Apa interpretasi yang benar?
 
-A. 5 pengunjung baru dan 2 kedatangan
-B. 2 pengunjung baru dan 5 kedatangan karena keduanya datang bulan ini
-C. 1 pengunjung baru dan 5 kedatangan, bila tiap kedatangan yang disebut dihitung satu
-D. 1 pengunjung baru dan 3 kedatangan karena kedatangan P tidak pernah dihitung
+- **A.** Jumlah naik tiga buku, bukan menjadi empat kali; tinggi batang B diukur dari dasar delapan.
+- **B.** Jumlah buku hari ini empat kali kemarin karena batang 4 dibanding 1.
+- **C.** Jumlah buku naik delapan karena dasar B delapan.
+- **D.** Grafik A pasti mempunyai nilai data berbeda dari B.
 
-Kunci: C
-Pembahasan: Hanya Q memenuhi definisi baru, jadi satu orang. Kedatangan P dua ditambah Q tiga tetap lima kunjungan, meskipun P bukan pengunjung baru. Definisi kelompok orang dan satuan kejadian perlu dijaga; angka kedatangan tidak sama dengan jumlah orang baru.
+**Kunci: A.** Nilai sebenarnya sama pada kedua grafik: 9 dan 12. Selisihnya tiga. Pada B, tinggi di atas dasar 8 adalah 1 dan 4, bukan jumlah buku keseluruhan.
 
-## 91. Sulit
+## 89. Sulit — ID 41018
 
-Tugas memeriksa apakah papan berisi 8 atau 10 judul kemarin pukul 10.00. P foto kemarin 09.00 memuat 8 judul; Q foto kemarin 11.00 memuat 10. Catatan proses yang sudah diperiksa: dua judul ditambah tepat 10.30; tidak ada perubahan lain antara 09.00–11.00. R unggahan hari ini menyalin Q dan diberi teks “10 judul sepanjang kemarin”. Simpulan yang didukung ialah ...
+Empat pot memuat 2, 3, 4 dan satu angka bunga yang tertutup. Jumlah bunga seluruh pot adalah 15. Laporan mengatakan setiap pot sedikitnya mempunyai tiga bunga. Setelah angka tertutup dihitung, apa hasil pemeriksaan?
 
-A. pukul 10.00 ada 10 judul karena Q lebih baru daripada P
-B. pukul 10.00 ada 9 judul karena harus merata-ratakan dua foto
-C. pukul 10.00 belum dapat ditentukan meskipun waktu perubahan dan tiadanya perubahan lain sudah dipastikan
-D. pukul 10.00 ada 8 judul; Q menunjukkan keadaan sesudah penambahan, dan R memperluas keadaan itu ke waktu yang belum sesuai
+- **A.** Angka tertutup 6; total 15 membuktikan klaim benar.
+- **B.** Angka tertutup 9; semua pot minimal tiga.
+- **C.** Angka tertutup belum bisa dihitung, tetapi klaim pasti benar.
+- **D.** Angka tertutup 6; klaim tetap salah karena satu pot hanya mempunyai dua bunga.
 
-Kunci: D
-Pembahasan: Pukul 10.00 berada setelah foto P tetapi sebelum penambahan 10.30, jadi masih delapan. Sesudah tambahan dua menjadi sepuluh seperti Q pukul 11.00. Unggahan R menghapus batas waktu perubahan sehingga klaim sepanjang kemarin tidak didukung. Foto di luar waktu target dapat dipakai bersama catatan perubahan yang tepat, tanpa merata-rata dua keadaan.
+**Kunci: D.** Jumlah tiga angka terlihat 2+3+4=9, jadi angka keempat 15−9=6. Pot dengan dua bunga tetap menjadi contoh yang membantah klaim setiap pot minimal tiga.
 
-## 92. Sulit
+## 90. Sulit — ID 41020
 
-Jam Kota B selalu 1 jam lebih cepat daripada A. Perpustakaan di A buka 08.00–11.00 menurut A. Dua catatan perjalanan dari B: P berangkat 10.20 menurut B lalu menempuh 35 menit; Q berangkat 11.10 menurut B lalu menempuh 35 menit. Waktu tempuh tepat pada kedua perjalanan. Pengunjung perlu sedikitnya 30 menit di perpustakaan sebelum tutup. Catatan yang memberi waktu cukup ialah ...
+Katalog rekaan menyebut pengunjung baru sebagai orang yang baru pertama terdaftar bulan ini. Kartu P sudah terdaftar bulan lalu dan datang dua kali bulan ini; kartu Q baru terdaftar bulan ini dan datang tiga kali. Berapa pengunjung baru serta total kunjungan dari dua orang itu?
 
-A. P saja; tiba 09.55 menurut A, sedangkan Q tiba 10.45 dan tinggal 15 menit
-B. Q saja; tiba 10.45 menurut A, sedangkan P tiba 11.55
-C. tidak keduanya; jam keberangkatan B harus ditambah 1 jam lagi untuk menjadi A
-D. P dan Q; masing-masing berangkat sebelum angka 11.00 pada catatannya
+- **A.** 2 pengunjung baru dan 5 kunjungan.
+- **B.** 5 pengunjung baru dan 2 kunjungan.
+- **C.** 1 pengunjung baru dan 5 kunjungan.
+- **D.** 1 pengunjung baru dan 3 kunjungan.
 
-Kunci: A
-Pembahasan: P 10.20 menurut B sama dengan 09.20 menurut A, ditambah perjalanan 35 menit menjadi 09.55: masih 65 menit sebelum tutup. Q 11.10 B sama dengan 10.10 A, tiba 10.45: tersisa 15 menit. Jadi hanya P memenuhi minimal 30 menit. Jam acuan disamakan dahulu, lalu waktu tiba dan kesempatan membaca dibandingkan.
+**Kunci: C.** Q memenuhi definisi pengunjung baru, P tidak. Jumlah kunjungan kedua orang tetap 2+3=5, bukan lima orang berbeda.
 
-## 93. Sulit
+## 91. Sulit — ID 41022
 
-Kartu koreksi P memuat angka 8. Q menyalin P. R menyalin Q tetapi keliru menulis 9. S menyalin R. T membaca P langsung dan menulis 8. Semua membahas catatan yang sama, tanpa perubahan hasil. Petugas hanya dapat memberi SATU koreksi, yang kemudian diteruskan otomatis kepada semua turunan penerima koreksi; salinan di jalur lain tidak berubah. Agar R dan S tepat dengan penerima awal paling dekat kesalahannya, koreksi dikirim ke ...
+P adalah foto papan kemarin pukul 09.00 dengan delapan judul. Q foto kemarin pukul 11.00 dengan sepuluh judul. Catatan proses terverifikasi: dua judul ditambah tepat 10.30 dan tidak ada perubahan lain antara kedua foto. R unggahan hari ini menyalin Q dan menyebut “10 judul sepanjang kemarin”. Apa keadaan papan kemarin pada 10.00?
 
-A. T, lalu koreksi mengalir ke semua jalur yang tidak ditautkan kepadanya
-B. R, lalu koreksi diteruskan kepada S
-C. Q diubah menjadi 9 untuk menyamakan semua salinan
-D. S, lalu koreksi otomatis kembali kepada R
+- **A.** 10 judul karena Q lebih baru daripada P.
+- **B.** 9 judul karena kedua foto perlu dirata-ratakan.
+- **C.** Belum dapat ditentukan meski waktu perubahan sudah diketahui.
+- **D.** 8 judul; unggahan R memperluas keadaan setelah penambahan ke waktu lain.
 
-Kunci: B
-Pembahasan: Kesalahan pertama pada Q→R. Mengoreksi R memulihkan R lalu S melalui aturan penerusan turunan. S tidak mengirim balik ke R, T jalur terpisah, sedangkan Q sudah benar. Menentukan tempat intervensi memerlukan arah aliran serta lokasi perubahan, bukan jumlah salinan yang tampak sepakat.
+**Kunci: D.** Pukul 10.00 berada sebelum tambahan 10.30 dan setelah foto P. Maka masih delapan judul. Q menunjukkan keadaan setelah tambahan dua, dan tidak mendukung klaim sepanjang hari.
 
-## 94. Sulit
+## 92. Sulit — ID 41024
 
-Catatan peminjaman rekaan: pagi 6 buku dipinjam, siang 2 dari keenamnya dikembalikan, sore 3 buku lain dipinjam. Tidak ada transaksi lain. Laman menulis “hari ini ada 7 peminjaman” karena 6−2+3=7. Penilaian yang tepat ialah ...
+Pada peta waktu rekaan, jam kota B satu jam lebih cepat daripada A. Rumah baca di A buka 08.00–11.00 menurut A. P berangkat 10.20 menurut B, Q berangkat 11.10 menurut B. Keduanya menempuh 35 menit. Setiap orang membutuhkan sedikitnya 30 menit membaca sebelum tutup. Siapa memiliki waktu cukup?
 
-A. ada 3 peminjaman karena hanya sore yang terbaru
-B. ada 11 peminjaman karena pengembalian dihitung sebagai peminjaman
-C. ada 7 peminjaman dan 9 buku belum kembali
-D. ada 9 kejadian buku dipinjam, dan 7 buku masih di peminjam sesudah sore; laman mencampur transaksi pinjam dengan sisa yang belum kembali
+- **A.** P saja; tiba 09.55 menurut A, Q tiba 10.45.
+- **B.** Q saja; P tiba setelah jam tutup.
+- **C.** Keduanya cukup karena waktu tempuh sama.
+- **D.** Tidak keduanya karena jam B harus ditambah satu jam untuk menjadi A.
 
-Kunci: D
-Pembahasan: Buku yang dipinjam hari ini dihitung 6+3=9. Dua pengembalian mengurangi jumlah yang masih di peminjam menjadi tujuh, bukan menghapus bahwa peminjaman awal pernah terjadi. Nama ukuran perlu sesuai operasi agar angka benar tidak dipakai untuk pertanyaan yang berbeda.
+**Kunci: A.** P berangkat 09.20 menurut A, tiba 09.55, tersisa 65 menit. Q berangkat 10.10 menurut A, tiba 10.45, tersisa 15 menit. Hanya P punya minimal 30 menit.
 
-## 95. Sulit
+## 93. Sulit — ID 41026
 
-Arsip versi 1 pada 1 April mencatat 8 petak. Hasil audit versi 2 pada 10 April memperbaiki catatan: pada 1 April sebenarnya 7 petak karena satu entri terhitung dua kali. Catatan perubahan yang juga terverifikasi: 5 April ditambah 2 petak baru, 8 April 1 petak dibongkar dan tidak lagi dihitung; tidak ada perubahan lain. Artikel Q masih memakai versi 1 lalu menghitung 8/10/9 untuk tanggal 1, 5, dan 8 April. Koreksi urutan jumlahnya ialah ...
+Kartu P mencatat 8. Q menyalin P. R menyalin Q tetapi menulis 9 secara keliru. S menyalin R, sementara T membaca P langsung dan mencatat 8. Dalam permainan, satu koreksi diteruskan hanya ke turunan penerima pada bagan. Agar R dan S tepat tanpa mengubah catatan yang sudah benar, dan penerima pertama berada pada tempat awal kesalahan, kirim koreksi ke ...
 
-A. 8, 10, 9 petak
-B. 7, 9, 8 petak
-C. 7, 8, 10 petak
-D. 8, 9, 7 petak
+- **A.** S, lalu koreksi bergerak kembali ke R.
+- **B.** R, lalu S menerima koreksi melalui R.
+- **C.** T, lalu seluruh jalur lain ikut berubah.
+- **D.** Q dengan angka 9 sehingga semua salinan sama.
 
-Kunci: B
-Pembahasan: Audit memperbaiki dasar keadaan 1 April dari delapan menjadi tujuh, bukan menambah atau menutup petak pada 10 April. Dari dasar benar tujuh, tambahan dua pada 5 April memberi sembilan; pembongkaran satu pada 8 April memberi delapan. Versi baru dapat mengoreksi kekeliruan catatan masa lalu; itu berbeda dari menganggap setiap keadaan baru sudah terjadi sejak dahulu.
+**Kunci: B.** Kesalahan pertama ada pada salinan R. Memperbaiki R membuat S yang turunannya ikut mendapat nilai 8. Q dan T sudah benar; koreksi ke S saja tidak mengubah asalnya.
 
-## 96. Sulit
+## 94. Sulit — ID 41028
 
-Dalam foto rekaan, gelas A tampak setinggi 6 petak dan B 4 petak. Kartu skala yang sudah diperiksa: pada jarak A, 2 petak foto mewakili 1 cm; pada jarak B, 1 petak foto mewakili 1 cm. Tidak ada penyuntingan dan skala itu tepat untuk tinggi kedua gelas. Klaim “A lebih tinggi karena 6 lebih besar dari 4” diperbaiki menjadi ...
+Pagi enam buku dipinjam. Siang dua dari buku itu dikembalikan. Sore tiga buku lain dipinjam. Tidak ada transaksi lain. Laporan menyebut tujuh peminjaman hari itu karena menghitung 6−2+3. Apa dua ukuran yang benar?
 
-A. A 12 cm, B 4 cm karena petak A dikali 2
-B. A 3 cm, B 4 cm; B sebenarnya lebih tinggi meskipun tampak lebih pendek pada foto
-C. A 6 cm, B 4 cm; ukuran foto selalu ukuran sebenarnya
-D. A 3 cm, B 2 cm karena kedua gelas harus memakai skala A
+- **A.** 7 buku dipinjam dan 9 masih di peminjam.
+- **B.** 11 buku dipinjam dan 7 masih di peminjam.
+- **C.** 3 buku dipinjam dan 3 masih di peminjam.
+- **D.** 9 buku dipinjam dalam sehari dan 7 buku masih di peminjam pada sore hari.
 
-Kunci: B
-Pembahasan: Enam petak A dibagi dua petak per sentimeter memberi 3 cm. Empat petak B memakai skala sendiri satu per sentimeter sehingga 4 cm. B lebih tinggi satu sentimeter. Skala berbeda harus dipakai pada benda masing-masing; tampilan foto tanpa penyesuaian dapat membalik perbandingan ukuran nyata.
+**Kunci: D.** Jumlah buku yang pernah dipinjam hari itu 6+3=9. Dua pengembalian mengurangi jumlah yang masih dibawa menjadi tujuh, tetapi tidak menghapus kejadian peminjaman sebelumnya.
 
-## 97. Sulit
+## 95. Sulit — ID 41030
 
-Dalam teka-teki tiga lokasi rekaan, pameran hanya di aula, kelas, atau taman. Catatan P “bukan taman”, Q “kelas”, R “bukan aula”. Diketahui tepat DUA dari tiga catatan benar. Hasil audit konsistensi ketiga catatan dengan aturan jumlah benar itu ialah ...
+Catatan 1 April semula menyebut delapan petak kebun. Audit 10 April menemukan bahwa satu petak telah terhitung dua kali, jadi sebenarnya tujuh pada 1 April. Pada 5 April dua petak baru ditambah; pada 8 April satu petak berhenti digunakan dan tidak dihitung lagi. Tidak ada perubahan lain. Berapa jumlah pada 1, 5 dan 8 April setelah koreksi?
 
-A. kelas saja
-B. aula saja
-C. taman saja
-D. tidak ada lokasi yang memenuhi; catatan dan aturan jumlah benarnya belum konsisten
+- **A.** 8, 10, 9 petak.
+- **B.** 7, 9, 8 petak.
+- **C.** 7, 8, 10 petak.
+- **D.** 8, 9, 7 petak.
 
-Kunci: D
-Pembahasan: Jika aula: hanya P benar, jumlah satu. Jika kelas: P/Q/R semuanya benar, jumlah tiga. Jika taman: hanya R benar, jumlah satu. Tidak ada jumlah dua, sehingga rangkaian informasi belum konsisten. Pemeriksa perlu menelusuri keterangan atau aturan yang keliru, bukan memaksakan salah satu lokasi. Jumlah catatan benar diberikan khusus pada teka-teki, bukan diasumsikan dalam berita nyata.
+**Kunci: B.** Dasar 1 April yang benar tujuh. Tambahan dua memberi sembilan pada 5 April, kemudian pengurangan satu menjadi delapan pada 8 April. Tanggal audit bukan tanggal perubahan jumlah.
 
-## 98. Sulit
+## 96. Sulit — ID 41032
 
-Tugas membandingkan dua hasil percobaan mensyaratkan jenis bibit, umur, dan lama pengamatan sama. P: kacang/umur 3 hari/dilihat 4 hari. Q: jagung/umur 3 hari/dilihat 5 hari. R: kacang/umur 4 hari/dilihat 4 hari. S: kacang/umur 3 hari/dilihat 5 hari. Murid memilih P dan Q. Satu penggantian yang membuat pasangan memenuhi ketiga syarat ialah ...
+Pada ilustrasi, tinggi gelas A terlihat 6 petak dan B 4 petak. Keterangan yang sudah diperiksa menyatakan dua petak A mewakili 1 cm, sedangkan satu petak B mewakili 1 cm. 
 
-A. ganti Q dengan R; kesamaan dua dari tiga ciri sudah cukup
-B. ganti Q dengan S; kesamaan jenis serta umur sudah cukup
-C. tidak ada satu penggantian dari daftar yang langsung memenuhi ketiga syarat
-D. ganti P dengan S; kesamaan umur serta lama sudah cukup
+![Kartu pengalaman](gambar/revisi-digital3-sumber-096-v1.png)
 
-Kunci: C
-Pembahasan: P/Q gagal jenis dan lama. P/R gagal umur, P/S gagal lama. Q/R gagal ketiganya, Q/S gagal jenis. R/S gagal umur dan lama. Tidak ada pasangan dua catatan berbeda yang cocok pada ketiga syarat. Mengganti salah satu dengan yang lebih mirip belum cukup; perlu bahan baru atau pengamatan ulang yang benar-benar sebanding.
+ Berapa tinggi sebenarnya?
 
-## 99. Sulit
+- **A.** A 12 cm dan B 4 cm; A lebih tinggi.
+- **B.** A 3 cm dan B 4 cm; B lebih tinggi.
+- **C.** A 6 cm dan B 4 cm; A lebih tinggi.
+- **D.** A 3 cm dan B 2 cm; A lebih tinggi.
 
-Dua kemungkinan tersisa untuk asal gambar: K dibuat di sekolah atau L dibuat di studio. Dalam permainan, tes X pada label lokasi selalu membedakan K/L jika label asli, tetapi label yang ada belum dipastikan asli. Tes Y memeriksa keaslian label secara tepat, dan tes Z memeriksa lokasi langsung secara tepat. Waktu: X 1 menit, Y 3, Z 3. Strategi yang paling cepat menjamin lokasi pada batas permainan ini ialah ...
+**Kunci: B.** Untuk A, enam petak dibagi dua petak per sentimeter menghasilkan tiga sentimeter. B memakai satu petak per sentimeter, sehingga empat sentimeter. Banyak petak pada gambar tidak dapat langsung dibandingkan jika skala berbeda.
 
-A. X saja, 1 menit
-B. Y saja, 3 menit
-C. Y lalu X, 4 menit sebagai waktu minimum
-D. Z saja, 3 menit
+## 97. Sulit — ID 41034
 
-Kunci: D
-Pembahasan: X menjawab lokasi dengan jaminan hanya bila label asli. Y lalu X memakai empat menit jika keasliannya terbukti, tetapi jika label ternyata tidak asli, X belum menjamin lokasi dan Z masih diperlukan. Y sendiri hanya menguji label. Z langsung menilai lokasi secara tepat dalam tiga menit, sehingga paling cepat menjamin hasil pada model ini. Pemeriksaan lokasi gambar nyata dapat lebih rumit.
+Rak permainan hanya memuat buku merah atau biru, setiap buku tepat satu warna. Tiga catatan: P “jumlah seluruh buku 8”, Q “buku merah 5”, R “buku biru 4”. Diketahui tepat satu dari tiga catatan salah. Apa yang dapat ditentukan tentang catatan salah?
 
-## 100. Sulit
+- **A.** P pasti salah, karena 5+4=9 dan Q/R pasti benar.
+- **B.** Q pasti salah, karena hanya merah yang mungkin salah hitung.
+- **C.** R pasti salah, karena jumlah biru selalu mengikuti jumlah merah.
+- **D.** Ketiganya tidak mungkin benar bersamaan, tetapi P, Q, atau R masing-masing masih mungkin menjadi satu-satunya catatan yang salah.
 
-Aturan latihan: klaim keadaan kebun pagi ini baru dapat ditulis “terkonfirmasi pada kasus ini” bila ada dua pengamatan mandiri pada pagi ini yang cocok, dan semua catatan relevan yang tersedia telah ditelaah. P pengamatan pagi ini: 8 petak; Q salinan P; R pengamatan mandiri kemarin: 8 petak; S pengamatan mandiri pagi ini yang belum dibuka. P/Q/R sudah ditelaah. Jika S nanti juga menyebut 8 petak, bagaimana perubahan status yang tepat?
+**Kunci: D.** Jika P salah, jumlahnya bisa 9 dengan merah 5 dan biru 4. Jika Q salah, merah bisa 4 dengan total 8 dan biru 4. Jika R salah, biru bisa 3 dengan total 8 dan merah 5. Semua keadaan mempunyai tepat satu catatan salah. Bukti belum menentukan catatan mana.
 
-A. sudah lengkap sebelum S karena P/Q/R tiga asal pagi ini
-B. sudah lengkap sebelum S karena P/R dua pengamatan pada pagi yang sama
-C. tetap tidak lengkap sesudah S karena adanya salinan Q membatalkan P/S
-D. belum lengkap sebelum S; lengkap sesudah S sesuai konteks dan hasil
+## 98. Sulit — ID 41036
 
-Kunci: D
-Pembahasan: P/Q hanya satu asal pagi ini. R mandiri tetapi berbeda hari, jadi belum menjadi pembanding keadaan pagi ini. S belum dibaca membuat syarat penelaahan juga tertunda. Bila S setelah dibuka benar-benar pengamatan mandiri pagi ini yang cocok, dua syarat tercapai melalui P/S. Q tidak menambah asal, tetapi keberadaan salinan juga tidak merusak dua asal yang sesuai. Label ini mengikuti aturan latihan, bukan jaminan semua klaim nyata mutlak benar.
+Tugas membandingkan catatan tumbuhan dengan jenis, umur awal dan lama pengamatan sama. P kacang/3 hari/4 hari, Q jagung/3 hari/5 hari, R kacang/4 hari/4 hari, S kacang/3 hari/5 hari. P dan Q dipilih mula-mula. Dapatkah satu penggantian dari R atau S membuat pasangan memenuhi semua syarat?
+
+- **A.** Bisa, ganti Q dengan R karena jenis dan lama sama.
+- **B.** Bisa, ganti Q dengan S karena jenis dan umur sama.
+- **C.** Tidak; tidak ada pasangan dalam daftar yang sama pada ketiga ciri.
+- **D.** Bisa, ganti P dengan S karena umur dan lama sama.
+
+**Kunci: C.** P/R berbeda umur, P/S berbeda lama. Q/R berbeda ketiga ciri, Q/S berbeda jenis. R/S juga berbeda umur dan lama. Kesamaan dua ciri tidak cukup untuk ketiga syarat.
+
+## 99. Sulit — ID 41038
+
+Dalam teka-teki gambar rekaan, asal gambar hanya K dari sekolah atau L dari studio. Tes X membaca label lokasi (1 menit) tetapi tepat hanya bila label asli. Tes Y memeriksa keaslian label (3 menit). Tes Z menentukan lokasi secara langsung dan selalu tepat pada model (3 menit). Label belum dipastikan asli. Rencana tercepat yang menjamin lokasi ialah ...
+
+- **A.** X saja, 1 menit.
+- **B.** Y saja, 3 menit.
+- **C.** Y lalu X, 4 menit sebagai jaminan minimum.
+- **D.** Z saja, 3 menit.
+
+**Kunci: D.** X belum menjamin lokasi bila label tidak asli. Y hanya mengetahui status keaslian, belum lokasi. Z memberi lokasi langsung dalam tiga menit, sedangkan jalur Y lalu X memerlukan sedikitnya empat menit dan belum memadai jika label tidak asli.
+
+## 100. Sulit — ID 41040
+
+Dalam permainan pemeriksaan sumber, klaim jumlah benda pagi ini disebut terkonfirmasi jika ada dua pengamatan mandiri pagi ini yang cocok dan seluruh catatan relevan telah dibaca. P mencatat 8 pagi ini, Q salinan P, R pengamatan mandiri kemarin 8, S pengamatan mandiri pagi ini yang belum dibaca. P/Q/R sudah diperiksa. Jika S setelah dibuka juga menunjukkan 8, bagaimana statusnya?
+
+- **A.** Lengkap sebelum S karena P/Q/R adalah tiga pengamatan pagi ini.
+- **B.** Lengkap sebelum S karena P dan R selalu sebanding walau hari berbeda.
+- **C.** Tetap belum lengkap setelah S karena adanya Q membatalkan P dan S.
+- **D.** Belum lengkap sebelum S; lengkap menurut aturan kasus setelah S dibaca dan cocok.
+
+**Kunci: D.** P/Q mempunyai satu asal, R berbeda hari. Sebelum S dibaca, belum ada dua pengamatan mandiri pagi ini. Sesudah S dibaca dan cocok dengan P, kedua syarat terpenuhi; salinan Q tidak menghapus dua asal mandiri.

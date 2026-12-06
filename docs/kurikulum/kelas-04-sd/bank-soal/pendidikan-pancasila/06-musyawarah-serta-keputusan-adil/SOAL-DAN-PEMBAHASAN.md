@@ -1,1101 +1,1213 @@
-# Musyawarah serta keputusan adil — kelas 4 SD
+# Musyawarah serta keputusan adil — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
+
+## 1. Mudah — ID 39642
 
 Musyawarah dilakukan untuk ....
 
-A. mengganti semua pendapat teman tanpa penjelasan
-B. menilai orang hanya dari keras suaranya
-C. menentukan bahwa satu orang selalu benar
-D. membahas persoalan dan mencari keputusan bersama
+- **A.** mengganti semua pendapat teman tanpa penjelasan
+- **B.** menilai orang hanya dari keras suaranya
+- **C.** menentukan bahwa satu orang selalu benar
+- **D.** membahas persoalan dan mencari keputusan bersama
 
 **Kunci: D.** Musyawarah memberi ruang membahas persoalan dengan alasan serta perhatian pada kepentingan bersama. Tujuannya bukan menguasai suara orang lain atau menetapkan kebenaran dari volume suara.
 
-## 2. Mudah
+## 2. Mudah — ID 39644
 
 Dalam rapat kelompok, usul berarti ....
 
-A. hasil yang pasti sudah disetujui semua anggota
-B. pemberitahuan bahwa pembahasan tidak diperlukan lagi
-C. gagasan yang diajukan untuk dipertimbangkan
-D. daftar orang yang telah selesai bekerja
+- **A.** hasil yang pasti sudah disetujui semua anggota
+- **B.** pemberitahuan bahwa pembahasan tidak diperlukan lagi
+- **C.** gagasan yang diajukan untuk dipertimbangkan
+- **D.** daftar orang yang telah selesai bekerja
 
 **Kunci: C.** Usul diajukan sebelum menjadi keputusan. Ia perlu didengar serta dipertimbangkan, tidak dianggap otomatis menjadi persetujuan semua anggota.
 
-## 3. Mudah
+## 3. Mudah — ID 39646
 
-Nara mendapat giliran mengusulkan kegiatan. Ia perlu ....
+Rapat kelas mencari kegiatan yang dapat dilakukan dengan kertas sisa. Nara ingin mengusulkan membuat penanda buku. Kalimat mana memuat usul dan alasan yang jelas?
 
-A. mengganti nama pengusul lain dengan namanya
-B. memotong setiap tanggapan sebelum mendengar isinya
-C. menyatakan semua yang belum bicara pasti setuju
-D. menyampaikan gagasan dengan jelas serta alasan yang berkaitan
+- **A.** “Kita harus memilih usulku sebelum mendengar yang lain.”
+- **B.** “Aku akan mencatat semua setuju membuat penanda buku.”
+- **C.** “Aku suka mendengar pendapat, jadi kita tidak perlu menentukan kegiatan.”
+- **D.** “Kita bisa membuat penanda buku karena potongan kertas masih dapat dipakai.”
 
-**Kunci: D.** Kejelasan dan alasan membantu kelompok menimbang gagasan. Giliran bicara tidak memberi kewenangan memotong orang lain atau mengarang persetujuan.
+**Kunci: D.** Kalimat pertama menyebut gagasan yang diajukan dan alasan yang berkaitan dengan persediaan. Usul belum menjadi keputusan sebelum dibahas.
 
-## 4. Mudah
+## 4. Mudah — ID 39648
 
-Saat orang lain sedang menjelaskan usul, sikap mendengarkan ialah ....
+Seno mulai menjelaskan mengapa kelompoknya memilih kartu cerita. Rina mempunyai pertanyaan, tetapi Seno belum selesai berbicara. Tindakan Rina ialah ...
 
-A. segera menuliskan bahwa pendapatnya pasti salah
-B. menimpali terus agar waktu pembicara berkurang
-C. memberinya kesempatan menuntaskan penjelasan
-D. mengubah ringkasan sebelum mengetahui maksudnya
+- **A.** jawab pertanyaan Rina sendiri sebelum mendengar alasan Seno
+- **B.** tulis bahwa Seno telah menyetujui pandangan Rina
+- **C.** dengarkan penjelasan Seno sampai selesai, lalu ajukan pertanyaan
+- **D.** minta Seno menghapus bagian yang belum sempat dijelaskan
 
-**Kunci: C.** Mendengarkan membantu memahami isi sebelum menanggapi. Sesudah penjelasan, pertanyaan atau ketidaksetujuan dapat disampaikan dengan tertib.
+**Kunci: C.** Mendengarkan sampai selesai membantu memahami maksud usul. Rina tetap dapat memberi tanggapan setelah kesempatan Seno terpenuhi.
 
-## 5. Mudah
+## 5. Mudah — ID 39650
 
 Kata mufakat berkaitan dengan ....
 
-A. hasil tebakan tentang niat teman
-B. kesukaan pribadi yang belum diajukan
-C. jumlah kursi tanpa pembahasan
-D. kesepakatan bersama
+- **A.** hasil tebakan tentang niat teman
+- **B.** kesukaan pribadi yang belum diajukan
+- **C.** jumlah kursi tanpa pembahasan
+- **D.** kesepakatan bersama
 
 **Kunci: D.** Mufakat berarti kesepakatan yang dicapai bersama. Kesepakatan perlu diketahui dari proses serta keterangan anggota, bukan dari benda atau dugaan semata.
 
-## 6. Mudah
+## 6. Mudah — ID 39652
 
-Satu kelompok hendak memilih tempat membaca bersama. Informasi yang paling terkait ialah ....
+Kelompok ingin membaca bersama selama 15 menit. Dua papan model menyediakan tempat yang berbeda. Informasi apa paling membantu sebelum memilih salah satunya?
 
-A. apakah nama tempat mudah diucapkan, tanpa memeriksa izin pemakaiannya
-B. apakah pengusul menyukai tempat itu, tanpa memeriksa kapasitasnya
-C. apakah tempatnya cukup dan dapat digunakan pada waktunya
-D. apakah tempat itu sering disebut pada rapat lama tanpa memeriksa kondisinya hari ini
+- **A.** warna judul papan dan panjang nama pengusul
+- **B.** tempat yang pertama disebut dalam rapat sebelumnya
+- **C.** apakah tempat cukup untuk peserta dan tersedia selama kegiatan
+- **D.** jumlah peserta yang mengenal nama tempat tanpa mengetahui kapasitas
 
-**Kunci: C.** Kapasitas serta waktu pemakaian berhubungan langsung dengan kegiatan. Riwayat penyebutan, kesukaan pengusul, atau mudahnya nama diucapkan belum memastikan tempat itu dapat menampung kelompok dan boleh digunakan sekarang.
+**Kunci: C.** Tujuan membaca membutuhkan tempat yang cukup dan dapat digunakan selama waktu yang ditentukan. Kesukaan atau urutan menyebut nama belum membuktikan kedua syarat.
 
-## 7. Mudah
+## 7. Mudah — ID 39654
 
 Kalimat yang menyampaikan ketidaksetujuan dengan alasan ialah ....
 
-A. “Yang tidak memilih usulku tidak boleh berbicara.”
-B. “Usulmu tidak perlu didengar karena berbeda dariku.”
-C. “Aku khawatir waktunya terlalu singkat. Bisakah kita memeriksa durasinya?”
-D. “Aku akan mengganti catatanmu supaya sama dengan pilihanku.”
+- **A.** “Yang tidak memilih usulku tidak boleh berbicara.”
+- **B.** “Usulmu tidak perlu didengar karena berbeda dariku.”
+- **C.** “Aku khawatir waktunya terlalu singkat. Bisakah kita memeriksa durasinya?”
+- **D.** “Aku akan mengganti catatanmu supaya sama dengan pilihanku.”
 
 **Kunci: C.** Kunci menyebut persoalan yang dapat diperiksa dan membuka pembahasan. Berbeda pendapat tidak membenarkan menghapus suara atau memaksa catatan.
 
-## 8. Mudah
+## 8. Mudah — ID 39656
 
-Sebelum kelompok mengambil keputusan, anggota yang belum memahami usul dapat ....
+Bima belum memahami cara permainan yang diusulkan Nala. Pemandu hendak meminta pilihan setiap anggota. Apa yang perlu Bima lakukan dahulu?
 
-A. meminta penjelasan bagian yang belum jelas
-B. kehilangan hak bertanya tentang tugas itu
-C. diminta berpura-pura memahami agar rapat cepat selesai
-D. ditulis sudah setuju hanya karena hadir
+- **A.** minta penjelasan bagian aturan yang belum dipahami
+- **B.** menulis sudah setuju karena sudah hadir
+- **C.** menganggap usul pasti salah karena ia belum mengerti
+- **D.** mengganti aturan permainan tanpa berbicara dengan Nala
 
-**Kunci: A.** Pertanyaan membantu keputusan dipahami. Kehadiran bukan bukti sudah mengerti, dan kecepatan rapat bukan alasan mengarang pemahaman.
+**Kunci: A.** Meminta penjelasan memberi Bima dasar untuk memahami usul lalu menentukan pilihan. Kehadiran atau ketidaktahuan bukan persetujuan atau penolakan.
 
-## 9. Mudah
+## 9. Mudah — ID 39658
 
-Pencatat rapat bertugas ....
+Pada rapat, Nala mengusulkan A dan Rafi mengusulkan B. Belum ada keputusan. Rina bertugas mencatat. Catatan yang benar adalah ...
 
-A. memilih usul sendiri lalu menyebutnya persetujuan semua
-B. menulis keterangan pembahasan serta keputusan sesuai yang terjadi
-C. mengubah alasan teman agar menguntungkan kelompoknya sendiri
-D. menghitung semua diam sebagai suara setuju
+- **A.** “Rina: usul A dan B. Keputusan: A.”
+- **B.** “Nala: usul A. Rafi: usul B. Keputusan belum ada.”
+- **C.** “Nala dan Rafi sudah menyetujui A.”
+- **D.** “Kedua kegiatan telah selesai.”
 
-**Kunci: B.** Catatan membantu kelompok mengingat dan memeriksa proses. Pencatat tidak menciptakan persetujuan, alasan, atau pilihan yang tidak pernah diberikan.
+**Kunci: B.** Pencatat harus mempertahankan asal gagasan dan keadaan keputusan yang benar-benar terjadi. Ia tidak boleh mengganti usul atau mengarang keputusan.
 
-## 10. Mudah
+## 10. Mudah — ID 39660
 
-Pemimpin musyawarah sebaiknya membantu ....
+Dua orang berbicara bersamaan ketika anggota ketiga baru hendak menyampaikan tanggapan. Apa yang perlu dilakukan pemimpin rapat?
 
-A. mengatur kesempatan bicara dan menjaga pembahasan pada persoalan
-B. memastikan hanya usulnya yang dapat disebut
-C. menukar pendapat teman tanpa memberitahunya
-D. memutuskan siapa paling berharga berdasarkan pilihan usul
+- **A.** atur giliran agar masing-masing dapat menyampaikan gagasan dengan jelas
+- **B.** izinkan kedua orang terus berbicara lalu catat yang bersuara paling keras
+- **C.** anggap anggota ketiga sudah menanggapi karena hadir
+- **D.** ambil semua waktu bicara bagi pemimpin agar rapat cepat selesai
 
-**Kunci: A.** Pemimpin mengelola proses supaya anggota dapat berpartisipasi. Perannya bukan mengambil seluruh kesempatan atau menilai martabat orang dari pendapatnya.
+**Kunci: A.** Pemimpin membantu pembahasan terarah dan memberi kesempatan semua anggota. Keras suara tidak menjadi ukuran pendapat yang patut dipilih.
 
-## 11. Mudah
+## 11. Mudah — ID 39662
 
 Rina berkata, “Aku mengusulkan membaca karena buku sudah tersedia.” Bagian yang menjadi alasan ialah ....
 
-A. nama Rina
-B. kata aku saja
-C. buku sudah tersedia
-D. bahwa rapat pasti sudah selesai
+- **A.** nama Rina
+- **B.** kata aku saja
+- **C.** buku sudah tersedia
+- **D.** bahwa rapat pasti sudah selesai
 
 **Kunci: C.** Ketersediaan buku menjelaskan mengapa usul dianggap mungkin dilakukan. Nama pembicara dan kata aku tidak menjelaskan kelayakan kegiatan.
 
-## 12. Mudah
+## 12. Mudah — ID 39664
 
-Keputusan yang sudah disepakati sebaiknya ....
+Kelompok telah sepakat menata buku pada Jumat. Manakah catatan yang paling berguna untuk menjalankan keputusan?
 
-A. dicatat jelas agar dapat dilaksanakan serta diperiksa
-B. dibuat berbeda untuk tiap anggota tanpa penjelasan
-C. disebut selesai tanpa pelaksanaan
-D. diganti diam-diam sesuai kesukaan pencatat
+- **A.** jadwal Jumat, tugas tiap anggota, dan bagian yang perlu dilengkapi
+- **B.** judul kegiatan tanpa waktu atau pembagian tugas
+- **C.** nama pengusul saja sebagai tanda seluruh pekerjaan selesai
+- **D.** keputusan berbeda untuk tiap anggota tanpa membicarakannya
 
-**Kunci: A.** Catatan jelas membantu pembagian tindakan dan pemeriksaan hasil. Kesepakatan merupakan dasar pelaksanaan, bukan bukti semua pekerjaan sudah terjadi.
+**Kunci: A.** Catatan waktu dan tanggung jawab memudahkan pelaksanaan serta tindak lanjut. Menuliskan kesepakatan tidak berarti pekerjaan telah dilakukan.
 
-## 13. Mudah
+## 13. Mudah — ID 39666
 
-Tiga anggota memberi pendapat berbeda. Keadaan ini ....
+Lela mengusulkan membaca, Nara mengusulkan menggambar, dan Seno mengusulkan bercerita. Ketiganya belum membahas alasan. Apa langkah yang membantu?
 
-A. membuktikan mereka tidak boleh bekerja bersama
-B. membuat semua usul harus dihapus tanpa didengar
-C. menentukan salah satu orang tidak berhak dihormati
-D. dapat menjadi bahan pembahasan untuk mencari keputusan
+- **A.** hapus dua usul sebelum alasan diberikan
+- **B.** putuskan bahwa tiga anak tidak dapat bekerja sama karena gagasan berbeda
+- **C.** hanya dengarkan usul yang disebut terakhir
+- **D.** dengarkan alasan ketiga usul, lalu bandingkan dengan tujuan kegiatan
 
-**Kunci: D.** Perbedaan gagasan lazim dalam pembahasan. Alasan serta kebutuhan dapat diperiksa bersama tanpa menghapus kesempatan atau merendahkan orang.
+**Kunci: D.** Perbedaan memberi beberapa kemungkinan yang dapat dipertimbangkan. Mengetahui alasan dan tujuan bersama membantu memilih tanpa merendahkan pengusul.
 
-## 14. Mudah
+## 14. Mudah — ID 39668
 
 Seorang anggota diam karena belum dipanggil. Dari keadaan itu saja, pencatat belum boleh menyimpulkan ....
 
-A. ia masih berada dalam proses menunggu giliran
-B. ia sudah menyetujui semua usul
-C. namanya belum dipanggil menurut cerita
-D. ia belum berbicara pada saat diamati
+- **A.** ia masih berada dalam proses menunggu giliran
+- **B.** ia sudah menyetujui semua usul
+- **C.** namanya belum dipanggil menurut cerita
+- **D.** ia belum berbicara pada saat diamati
 
 **Kunci: B.** Diam karena menunggu tidak menyatakan persetujuan. Informasi yang tersedia perlu dibedakan dari pilihan atau alasan yang belum disampaikan.
 
-## 15. Mudah
+## 15. Mudah — ID 39670
 
-Ketika usul teman dipilih, anggota lain dapat ....
+Rafi lebih menyukai gambar, tetapi kelompok telah sepakat membuat kartu cerita setelah membahas alasan. Ia bersedia menyiapkan karton untuk kegiatan itu. Apa yang ditunjukkan Rafi?
 
-A. membantu pelaksanaan sesuai kesepakatan sambil tetap menghargai perbedaan pendapat
-B. mengganti hasil rapat diam-diam menjadi usulnya
-C. menulis bahwa usul teman berasal darinya
-D. menyatakan semua tugas tidak berlaku hanya karena usulnya tidak dipilih
+- **A.** ia membantu melaksanakan keputusan walaupun usul awalnya tidak terpilih
+- **B.** ia harus mengubah catatan agar usul awalnya menjadi kartu cerita
+- **C.** ia mempunyai hak memilih seluruh kegiatan berikutnya karena membantu
+- **D.** ia tidak lagi boleh memberi tanggapan pada evaluasi kegiatan
 
-**Kunci: A.** Kerja bersama dapat berlangsung setelah keputusan meskipun usul awal berbeda. Perubahan hasil dan kepengarangan tidak dibuat secara sepihak.
+**Kunci: A.** Pilihan awal dan tindakan setelah keputusan berbeda. Rafi dapat berkontribusi pada kegiatan yang disepakati sambil tetap memiliki pendapat sendiri.
 
-## 16. Mudah
+## 16. Mudah — ID 39672
 
-Pertanyaan “Berapa bahan yang sudah tersedia?” berguna untuk ....
+Kelas memilih usul membuat kolase. Sari bertanya, “Berapa lembar sisa kertas yang bisa kita pakai?” Mengapa pertanyaan ini berguna?
 
-A. memeriksa kemungkinan melaksanakan usul
-B. menggantikan seluruh penjelasan tujuan kegiatan
-C. menghapus kebutuhan mendengar anggota lain
-D. menentukan bahwa pemilik bahan selalu berhak memutuskan semua
+- **A.** jawabannya membantu memeriksa apakah bahan untuk usul itu mencukupi
+- **B.** jawabannya menentukan bahwa pemilik kertas selalu berhak memilih kegiatan
+- **C.** pertanyaan itu menggantikan seluruh penjelasan tujuan kolase
+- **D.** jumlah kertas menentukan bahwa semua anggota sudah menyetujui usul
 
-**Kunci: A.** Data bahan membantu menimbang kelayakan. Ia tidak memberi kekuasaan otomatis kepada pemilik atau menggantikan tujuan serta kesempatan berpendapat.
+**Kunci: A.** Persediaan berhubungan dengan kemampuan menjalankan usul, bukan siapa yang berhak mengambil keputusan atau apakah semua telah memilih.
 
-## 17. Mudah
+## 17. Mudah — ID 39674
 
-Jika ada hambatan baru pada rencana yang disepakati, langkah yang membantu ialah ....
+Kelompok setuju membuat lima pajangan. Kemudian petugas memberi tahu bahwa bahan yang tersedia lebih sedikit dari perkiraan. Tindakan yang bertanggung jawab ialah ...
 
-A. mengubah rencana sendiri lalu menyebut semua setuju
-B. menyembunyikan hambatan agar tidak ada pertanyaan
-C. mencatat rencana sudah berhasil walaupun belum dikerjakan
-D. memberi tahu kelompok dan meminta pembahasan tindak lanjut
+- **A.** ubah jumlah pajangan sendiri dan tulis semua sudah setuju
+- **B.** pertahankan catatan persediaan lama meskipun sudah diketahui salah
+- **C.** nyatakan lima pajangan selesai sebelum kegiatan dimulai
+- **D.** sampaikan keadaan baru dan ajak kelompok membahas penyesuaian
 
-**Kunci: D.** Informasi baru dapat memerlukan peninjauan. Kelompok perlu mengetahuinya untuk menentukan langkah bersama dengan catatan yang jujur.
+**Kunci: D.** Informasi baru memengaruhi kelayakan rencana. Anggota perlu mengetahui kendala dan mengambil keputusan penyesuaian bersama.
 
-## 18. Mudah
+## 18. Mudah — ID 39676
 
-Dalam musyawarah, kritik yang relevan ditujukan pada ....
+Usul Beni membutuhkan sepuluh lembar karton. Persediaan hanya enam. Tanggapan mana membahas masalah usul, bukan menyerang pengusul?
 
-A. seberapa dekat pengusul dengan pemimpin, tanpa memeriksa kebutuhan kegiatan
-B. isi usul dan kemungkinan pelaksanaannya
-C. siapa yang menyampaikan lebih dahulu, tanpa menimbang isi alasannya
-D. apakah pengusul pernah berbeda pilihan pada rapat lain
+- **A.** “Beni pernah berbeda pendapat. Usulnya pasti keliru.”
+- **B.** “Kartonnya enam lembar. Bisakah kita mengubah ukuran karya agar cukup?”
+- **C.** “Beni bukan ketua, jadi tidak perlu menghitung kartonnya.”
+- **D.** “Kita pilih usul Beni karena ia duduk paling dekat denganku.”
 
-**Kunci: B.** Alasan tentang isi serta kelayakan dapat dibicarakan dan diperiksa. Serangan terhadap pribadi tidak menjelaskan masalah usul dan tidak mendukung pembahasan yang menghargai anggota.
+**Kunci: B.** Tanggapan pertama menghubungkan keterbatasan bahan dengan kemungkinan penyesuaian. Ciri pribadi dan kedekatan pengusul tidak menjelaskan kebutuhan karton.
 
-## 19. Mudah
+## 19. Mudah — ID 39678
 
-Usul “Kita membuat poster” belum sama dengan ....
+“Kita membuat poster,” ujar Mila ketika rapat baru dimulai. Apa yang belum dapat dicatat dari kalimat tersebut saja?
 
-A. gagasan yang dapat dibahas
-B. keputusan semua anggota telah setuju membuat poster
-C. satu pilihan kegiatan
-D. pendapat yang dapat diminta alasannya
+- **A.** Mila mengajukan kegiatan membuat poster
+- **B.** seluruh anggota telah memutuskan membuat poster
+- **C.** ada satu gagasan yang dapat dibahas
+- **D.** kelompok dapat menanyakan alasan Mila
 
-**Kunci: B.** Kalimat menyampaikan gagasan, bukan catatan persetujuan semua orang. Gagasan dapat dibahas, dibandingkan, serta ditanyakan alasannya sebelum menjadi keputusan.
+**Kunci: B.** Ucapan itu merupakan usul dari Mila. Keputusan bersama membutuhkan informasi mengenai pembahasan dan persetujuan, yang belum diberikan.
 
-## 20. Mudah
+## 20. Mudah — ID 39680
 
-Agar dua usul dapat dibandingkan, kelompok perlu ....
+Dua usul kegiatan tertulis pada kartu. A baru mencantumkan nama kegiatan; B mencantumkan nama, tujuan dan kebutuhan alat. Agar dapat dibandingkan secara adil, apa langkah berikutnya?
 
-A. menghapus usul yang belum selesai dijelaskan
-B. mengetahui tujuan serta rincian yang relevan pada keduanya
-C. memakai ciri pribadi sebagai satu-satunya ukuran
-D. menulis nama pengusul pertama sebagai pemenang sejak awal
 
-**Kunci: B.** Perbandingan membutuhkan informasi yang sepadan tentang kebutuhan dan pelaksanaan. Urutan berbicara atau ciri pribadi tidak menggantikan pemeriksaan itu.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-020-v1.png)
 
-## 21. Mudah
 
-Rapat membahas jadwal piket. Ketika pembicaraan bergeser ke mainan yang tidak terkait, pemimpin dapat ....
 
-A. mengubah jadwal tanpa membahasnya
-B. menyatakan semua yang berbicara harus dikeluarkan dari pelajaran
-C. mencatat cerita mainan sebagai persetujuan jadwal
-D. mengajak kembali ke persoalan jadwal dengan sopan
+- **A.** hapus tujuan dan kebutuhan alat B supaya kedua kartu sama singkat
+- **B.** lengkapi tujuan dan kebutuhan alat A sebelum menimbang kedua usul
+- **C.** pilih B karena jumlah tulisannya lebih banyak
+- **D.** pilih A karena muncul lebih dahulu pada kartu
 
-**Kunci: D.** Menjaga topik membantu persoalan diselesaikan. Pengingat dapat disampaikan tanpa penghinaan atau catatan yang tidak sesuai isi pembicaraan.
+**Kunci: B.** Perbandingan membutuhkan rincian sepadan. Melengkapi informasi A lebih membantu daripada menghapus informasi yang sudah tersedia pada B.
 
-## 22. Mudah
+## 21. Mudah — ID 39682
 
-Salah satu cara memeriksa apakah keputusan dipahami ialah ....
+Rapat sedang menyusun jadwal piket. Pembicaraan tiba-tiba beralih ke permainan kesukaan yang tidak berkaitan. Kalimat pemimpin yang tepat ialah ...
 
-A. hanya menghitung jumlah orang di ruangan
-B. menyatakan penjelasan tidak perlu karena keputusan sudah ditulis
-C. menganggap semua anggukan pasti berarti sudah memahami rincian
-D. meminta anggota menjelaskan kembali tindakan yang disepakati
+- **A.** “Karena kalian membicarakan permainan, jadwal piket sudah disepakati.”
+- **B.** “Siapa pun yang ingin bercerita tidak boleh ikut pelajaran.”
+- **C.** “Kita ganti jadwal tanpa menanyakan hari yang dapat kalian jalankan.”
+- **D.** “Ceritanya menarik. Sekarang mari kita kembali membahas jadwal piket.”
 
-**Kunci: D.** Penjelasan kembali memberi petunjuk tentang pemahaman tindakan. Kehadiran dan tanda singkat belum selalu menunjukkan rincian sudah dimengerti.
+**Kunci: D.** Pemimpin dapat mengembalikan pembahasan ke persoalan dengan sopan. Percakapan yang tidak terkait bukan bukti jadwal telah disepakati.
 
-## 23. Mudah
+## 22. Mudah — ID 39684
 
-Gagasan tertulis dari anggota yang sulit berbicara dapat ....
+Keputusan tentang pembagian bahan telah dibacakan. Ketua ingin mengetahui apakah anggota memahami tugasnya, bukan hanya mendengar. Cara yang tepat adalah ...
 
-A. menjadi milik pembaca tanpa menyebut penulisnya
-B. dibacakan dengan persetujuannya lalu dibahas seperti usul lain
-C. ditulis sebagai persetujuan terhadap usul orang lain
-D. dianggap tidak pernah ada hanya karena tidak disampaikan langsung
+- **A.** hitung orang yang hadir tanpa menanyakan tugas
+- **B.** anggap satu anggukan mewakili seluruh rincian tugas
+- **C.** minta pencatat mengisi semua kolom paham sebelum bertanya
+- **D.** minta tiap anggota menjelaskan kembali tugas yang akan dilakukan
 
-**Kunci: B.** Cara menyampaikan dapat disesuaikan agar anggota tetap berpartisipasi. Persetujuan pembacaan dan kepengarangan dijaga; bentuk tulisan tidak membatalkan isi usul.
+**Kunci: D.** Menjelaskan kembali tugas menunjukkan apakah isi keputusan dipahami. Mendengar atau hadir belum otomatis membuktikan pemahaman.
 
-## 24. Mudah
+## 23. Mudah — ID 39686
 
-Menuliskan pembagian tugas sesudah keputusan bertujuan ....
+Ika lebih mudah menulis daripada berbicara. Ia menyerahkan gagasan kepada pemimpin dan mengizinkannya membacakan. Bagaimana usul itu diperlakukan?
 
-A. menghapus kebutuhan membicarakan hambatan
-B. membuktikan semua tugas sudah selesai pada saat tulisan dibuat
-C. memperjelas siapa melakukan apa dan tindak lanjutnya
-D. menganggap tugas yang belum ditulis pasti sudah dikerjakan orang lain
+- **A.** dicatat sebagai usul pemimpin karena pemimpin membacakannya
+- **B.** dibacakan sebagai usul Ika dan diberi kesempatan pembahasan seperti usul lain
+- **C.** diganti menjadi tanda Ika setuju pada setiap usul
+- **D.** ditunda sampai keputusan selesai hanya karena disampaikan lewat tulisan
 
-**Kunci: C.** Pembagian yang jelas membantu pelaksanaan serta tanggung jawab. Rencana tugas tidak disamakan dengan hasil dan tetap dapat dibahas bila muncul kendala.
+**Kunci: B.** Tulisan adalah salah satu cara menyampaikan gagasan. Izin pembacaan tidak memindahkan asal usul atau menghilangkan kesempatan membahasnya.
 
-## 25. Mudah
+## 24. Mudah — ID 39688
 
-Dua usul sama-sama mungkin dilakukan. Dari informasi itu saja, kita belum tahu ....
+Keputusan kelompok adalah membuat kartu baca. Draf pembagian tugas menunjukkan kolom nama kosong pada bagian “menyiapkan kertas”. Mengapa kolom itu perlu dibahas?
 
-A. usul mana yang telah disepakati kelompok
-B. bahwa keduanya dapat dibahas
-C. bahwa ada lebih dari satu pilihan layak
-D. bahwa kelompok perlu menentukan pilihan melalui proses yang sesuai
 
-**Kunci: A.** Kelayakan berbeda dari status terpilih. Dua pilihan dapat sama-sama layak, sementara kesepakatan masih perlu diketahui melalui pembahasan.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-024-v1.png)
 
-## 26. Mudah
+
+
+- **A.** agar keputusan membuat kartu dianggap tidak pernah ada
+- **B.** agar semua tugas yang sudah jelas dibatalkan
+- **C.** agar jelas siapa yang akan menyiapkan kertas sebelum kegiatan
+- **D.** agar nama pencatat otomatis menjadi pemilik seluruh bahan
+
+**Kunci: C.** Keputusannya sudah ada, tetapi bagian pelaksanaan masih belum lengkap. Menetapkan penanggung jawab melalui pembicaraan membuat tugas tersebut dapat ditindaklanjuti.
+
+## 25. Mudah — ID 39690
+
+Usul A dan B sama-sama memenuhi batas bahan serta waktu. Belum ada pembahasan persetujuan. Apa yang masih belum diketahui?
+
+- **A.** usul mana yang akhirnya disepakati
+- **B.** bahwa ada dua usul yang memenuhi syarat bahan dan waktu
+- **C.** bahwa keduanya dapat dipertimbangkan
+- **D.** bahwa pilihan akhir perlu dibahas
+
+**Kunci: A.** Kelayakan memberikan pilihan yang dapat dilaksanakan. Belum ada data mengenai keputusan akhir kelompok.
+
+## 26. Mudah — ID 39692
 
 Catatan “Nara mengusulkan A; Beni mengusulkan B” menunjukkan ....
 
-A. dua kegiatan pasti telah selesai dilakukan
-B. ada dua usul dari dua anggota
-C. semua anggota menolak B
-D. kelompok sudah menyetujui A
+- **A.** dua kegiatan pasti telah selesai dilakukan
+- **B.** ada dua usul dari dua anggota
+- **C.** semua anggota menolak B
+- **D.** kelompok sudah menyetujui A
 
 **Kunci: B.** Catatan tersebut menyebut asal usul, belum memberi hasil persetujuan atau pelaksanaan. Tahap-tahap itu tidak digabung sebagai satu kejadian.
 
-## 27. Mudah
+## 27. Mudah — ID 39694
 
-Kalimat yang membuka tanggapan ialah ....
+Mila mengusulkan membuat kartu cerita. Nara belum mengetahui manfaatnya. Manakah pertanyaan yang membantu pembahasan?
 
-A. “Aku sudah menulis semua setuju sebelum kalian berbicara.”
-B. “Pendapat yang berbeda tidak perlu dicatat.”
-C. “Apa alasanmu memilih tempat itu?”
-D. “Tidak ada yang boleh menjelaskan alasan.”
+- **A.** “Apakah boleh aku menulis semua setuju sebelum alasannya dijelaskan?”
+- **B.** “Karena berbeda dari usulku, bolehkah kartu itu langsung dihapus?”
+- **C.** “Apa manfaat kartu cerita untuk kegiatan kita?”
+- **D.** “Bisakah alasanmu tidak dicatat supaya rapat lebih singkat?”
 
-**Kunci: C.** Pertanyaan alasan membuka informasi yang dapat ditimbang. Tiga pilihan lain menutup penjelasan atau mengarang persetujuan.
+**Kunci: C.** Pertanyaan tentang manfaat memberi ruang kepada Mila menjelaskan hubungan usul dan tujuan. Pertanyaan yang sopan membantu kelompok mencari informasi.
 
-## 28. Mudah
+## 28. Mudah — ID 39696
 
-Jika pencatat salah menulis pilihan seorang anggota, yang perlu dilakukan ialah ....
+Pencatat menulis Rafi mengusulkan A. Rafi memeriksa catatan dan menunjukkan usulnya sebenarnya B. Apa tindakan yang sesuai?
 
-A. memeriksa keterangannya dan membetulkan catatan sesuai fakta
-B. membiarkan karena catatan pertama tidak boleh dikoreksi
-C. meminta anggota mengubah pilihan agar cocok dengan tulisan salah
-D. menghapus semua pendapat anggota lain tanpa memeriksa
+- **A.** cocokkan keterangan dengan sumber, lalu perbaiki bagian Rafi menjadi B
+- **B.** ubah pilihan Rafi agar sama dengan catatan awal
+- **C.** hapus seluruh pendapat anggota lain yang sudah benar
+- **D.** anggap Rafi menolak semua kegiatan karena catatan pernah salah
 
-**Kunci: A.** Catatan mengikuti keterangan yang benar, bukan memaksa kenyataan mengikuti salah tulis. Pembetulan menyasar bagian yang keliru tanpa merusak data lain.
+**Kunci: A.** Catatan harus mengikuti keterangan yang benar. Koreksi ditujukan pada bagian yang keliru tanpa mengubah keterangan lain atau menebak sikap Rafi.
 
-## 29. Mudah
+## 29. Mudah — ID 39698
 
-Penafsiran keliru atas permintaan alasan yang disampaikan dengan sopan ialah ....
+Nala bertanya dengan sopan mengapa usul kegiatan Rafi membutuhkan bahan baru. Teman berkata Nala pasti tidak menghargai Rafi. Apa yang keliru pada kesimpulan itu?
 
-A. memakainya untuk memperjelas hubungan usul dengan tujuan
-B. memberi informasi kebutuhan yang belum diketahui penanya
-C. melihatnya sebagai kesempatan menjelaskan pertimbangan
-D. menganggap pertanyaan itu pasti merendahkan orang yang mengusul
+- **A.** setiap pertanyaan pasti menunjukkan persetujuan penuh terhadap usul
+- **B.** meminta alasan membuat Nala menjadi pemilik usul Rafi
+- **C.** pertanyaan membuktikan pilihan seluruh anggota telah berubah
+- **D.** meminta alasan dapat membantu memahami usul tanpa berarti merendahkan pengusul
 
-**Kunci: D.** Pertanyaan alasan dapat mendukung pemahaman dan pembahasan. Ia tidak otomatis menjadi penolakan atau serangan terhadap pribadi.
+**Kunci: D.** Pertanyaan yang relevan memberi kesempatan menjelaskan alasan. Dari pertanyaan saja, sikap setuju, menolak, atau niat merendahkan belum diketahui.
 
-## 30. Mudah
+## 30. Mudah — ID 39700
 
-Musyawarah yang baik perlu memperhatikan anggota yang ....
+Empat anggota sudah menggunakan giliran awal. Dito belum mendapat kesempatan. Pemimpin ingin memulai putaran tanggapan kedua. Apa yang perlu dilakukan sebelum putaran baru?
 
-A. selalu memilih usul pemimpin, sementara kesempatan anggota lain diabaikan
-B. belum memperoleh kesempatan menyampaikan pendapat
-C. sudah berbicara dua kali, sementara ada yang belum didengar
-D. mendukung usul terbanyak saja, sementara pendapat lain belum dijelaskan
+- **A.** anggap Dito sudah bicara karena namanya terdaftar
+- **B.** beri Dito giliran awal sesuai kesepakatan
+- **C.** beri semua yang sudah berbicara giliran tambahan terlebih dahulu
+- **D.** hapus nama Dito dari daftar agar putaran terlihat selesai
 
-**Kunci: B.** Kesempatan tidak dibatasi pada kedekatan dengan pemimpin atau ciri pribadi. Anggota yang belum didengar perlu diberi ruang melalui cara yang sesuai.
+**Kunci: B.** Kehadiran tidak menggantikan kesempatan menyampaikan gagasan. Putaran awal harus mencakup Dito sebelum kesempatan tambahan diberikan.
 
-## 31. Sedang
+## 31. Sedang — ID 39702
 
-Kelompok hendak membaca selama 20 menit. Ruang A tersedia 30 menit tetapi sedang dibersihkan. Ruang B tersedia 25 menit dan sudah dapat dipakai. Informasi apa yang masih perlu ditanyakan sebelum memilih A?
+Kegiatan membaca model memerlukan 20 menit. Ruang A tercatat tersedia 30 menit tetapi belum siap; ruang B tersedia 25 menit dan sudah siap. Informasi apa yang masih diperlukan untuk menilai A?
 
-A. apakah ruang B sudah dapat dipakai
-B. apakah ruang A tersedia lebih dari 20 menit
-C. berapa lama kegiatan membaca direncanakan
-D. kapan pembersihan A selesai dan ruangnya boleh digunakan
+- **A.** berapa lama kelompok perlu membaca, yang sudah disebut
+- **B.** apakah B siap, yang sudah dinyatakan
+- **C.** apakah A memiliki rentang terjadwal lebih dari 20 menit, yang sudah diketahui
+- **D.** kapan A selesai disiapkan dan boleh digunakan selama 20 menit
 
-**Kunci: D.** Lama ketersediaan belum menjawab kapan A dapat mulai digunakan. Informasi tentang B, durasi kegiatan, dan panjang waktu A sudah dinyatakan dalam cerita.
+**Kunci: D.** Lama slot A belum menjelaskan kapan ruang siap. Kelayakan A harus dinilai dari waktu nyata yang dapat digunakan, bukan panjang slot yang tertulis saja.
 
-## 32. Sedang
+## 32. Sedang — ID 39704
 
-Lima anggota hadir. Empat berkata setuju terhadap usul Tika. Satu meminta penjelasan dan belum memberi pilihan. Catatan yang tepat ialah ....
+Lima kartu tanggapan P menunjukkan empat setuju dan satu berisi pertanyaan, “Bolehkah dijelaskan lagi?” tanpa pilihan. Mana ringkasan yang tepat?
 
-A. empat setuju dan satu menolak
-B. empat setuju, satu belum menentukan pilihan
-C. lima setuju karena semuanya hadir
-D. satu menolak sehingga tidak ada yang setuju
 
-**Kunci: B.** Permintaan penjelasan bukan suara setuju maupun penolakan. Catatan perlu mempertahankan empat persetujuan yang benar-benar diberikan dan satu pilihan yang belum diketahui.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-032-v1.png)
 
-## 33. Sedang
 
-Sebelum memilih kegiatan, kelompok menyepakati syarat: biaya paling banyak 8 kupon. Usul A memerlukan 10 kupon, B memerlukan 8, C memerlukan 6. Manakah yang masih memenuhi syarat biaya?
 
-A. A dan C
-B. B dan C
-C. A dan B
-D. hanya C
+- **A.** empat setuju; satu menolak
+- **B.** empat setuju; satu belum menentukan pilihan
+- **C.** lima setuju karena semua menyerahkan kartu
+- **D.** tiga setuju; dua belum memilih
 
-**Kunci: B.** B tepat pada batas 8 dan C di bawah batas. A melampaui batas. Memenuhi syarat biaya belum berarti salah satu usul otomatis menjadi keputusan.
+**Kunci: B.** Empat kartu jelas menyatakan persetujuan. Kartu kelima meminta kejelasan, bukan setuju atau menolak. Hitungan yang tepat membedakan ketiga status.
 
-## 34. Sedang
+## 33. Sedang — ID 39706
 
-Damar mengusulkan diskusi di halaman karena luas. Sita menambahkan bahwa halaman terkena hujan. Tanggapan yang membahas persoalan mereka ialah ....
+Tiga usul kegiatan menggunakan jumlah kupon pada gambar. Kelompok telah sepakat mengeluarkan paling banyak 8 kupon. Usul mana memenuhi batas biaya?
 
-A. “Siapa di antara kalian yang paling dahulu datang?”
-B. “Apakah nama tempat menentukan siapa harus memimpin rapat?”
-C. “Bolehkah alasan tentang hujan dihapus agar usul awal tetap sama?”
-D. “Apakah ada bagian terlindung yang tetap cukup luas?”
 
-**Kunci: D.** Pertanyaan tentang tempat terlindung menghubungkan kebutuhan ruang dan hambatan hujan. Urutan datang, penghapusan informasi, serta nama tempat tidak menyelesaikan hubungan kedua alasan itu.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-033-v1.png)
 
-## 35. Sedang
 
-Keputusan tertulis: “Besok kelompok membawa kertas bekas yang bersih.” Keesokan harinya kertas belum terkumpul. Pernyataan yang sesuai ialah ....
 
-A. keputusan belum pernah ada karena kertas belum terkumpul
-B. keputusan sudah dicatat, pelaksanaannya belum terpenuhi
-C. semua anggota pasti menolak keputusan sejak awal
-D. kertas pasti terkumpul karena keputusan sudah tertulis
+- **A.** A dan C
+- **B.** B dan C
+- **C.** A dan B
+- **D.** hanya C
 
-**Kunci: B.** Catatan membuktikan isi keputusan, sedangkan pengumpulan merupakan pelaksanaannya. Belum terkumpul tidak cukup untuk menyimpulkan riwayat penolakan semua anggota.
+**Kunci: B.** A memerlukan 10 kupon dan melewati batas. B memerlukan tepat 8, yang masih diperbolehkan, C memerlukan 6. Kelayakan biaya belum menentukan keputusan akhir.
 
-## 36. Sedang
+## 34. Sedang — ID 39708
 
-Ari menyampaikan usul lewat tulisan. Ketua membacakannya dengan izin Ari. Bima kemudian menambahkan alasan baru yang berasal darinya sendiri. Bagaimana mencatatnya?
+Damar menginginkan tempat yang luas untuk diskusi. Sita mengingatkan bahwa tempat terbuka akan terkena hujan. Pertanyaan mana mencari kemungkinan yang mempertimbangkan kedua alasan?
 
-A. usul berpindah kepada Bima karena ia menambahkan alasan
-B. usul dan semua alasan menjadi milik ketua karena ia membacakan
-C. usul Ari dibacakan ketua; alasan tambahan disampaikan Bima
-D. nama Ari tidak perlu dicatat karena ia tidak berbicara langsung
+- **A.** “Siapa yang lebih dahulu menyebut tempat?”
+- **B.** “Apakah kita bisa menghapus informasi hujan dari catatan?”
+- **C.** “Apakah tempat yang namanya pendek harus dipilih?”
+- **D.** “Apakah ada tempat terlindung yang tetap cukup luas?”
 
-**Kunci: C.** Cara penyampaian berbeda dari asal gagasan. Catatan mempertahankan Ari sebagai pengusul dan membedakan tambahan Bima tanpa mengambil kepengarangan oleh pembaca.
+**Kunci: D.** Tempat terlindung dapat menjawab persoalan hujan, sedangkan luas tetap memperhatikan alasan Damar. Pertanyaan itu membuka alternatif tanpa menyingkirkan salah satu kebutuhan.
 
-## 37. Sedang
+## 35. Sedang — ID 39710
 
-Dalam kelompok ini, pemungutan suara baru boleh dilakukan sesudah setiap anggota mendapat kesempatan menanggapi dua usul. Empat dari lima anggota sudah mendapat kesempatan. Apa langkah berikutnya?
+Catatan keputusan Jumat berbunyi “Kelompok membawa kertas bekas bersih pada Sabtu.” Sabtu tiba, kertas belum terkumpul. Mana laporan kemajuan yang benar?
 
-A. menyamakan hadir dengan sudah mendapat kesempatan menanggapi
-B. menghapus usul yang dibahas terakhir tanpa menunggu tanggapan
-C. memberi kesempatan kepada anggota kelima sebelum pemungutan suara
-D. langsung menghitung suara karena sebagian besar sudah berbicara
+- **A.** keputusan tidak pernah dibuat karena kertas belum ada
+- **B.** keputusan sudah tercatat, pengumpulan kertas belum terlaksana
+- **C.** pengumpulan selesai karena sudah tertulis Jumat
+- **D.** semua anggota pasti menolak keputusan sejak awal
 
-**Kunci: C.** Aturan proses kelompok mensyaratkan kesempatan bagi setiap anggota. Karena satu anggota belum mendapatkannya, tahap tersebut perlu dipenuhi sebelum menghitung suara.
+**Kunci: B.** Keputusan Jumat merupakan rencana yang telah disepakati. Pengumpulan Sabtu merupakan tahap berbeda; belum adanya hasil tidak menghapus riwayat keputusan.
 
-## 38. Sedang
+## 36. Sedang — ID 39712
+
+Dengan izin Ari, ketua membacakan usul tertulisnya. Bima kemudian memberi alasan baru dari dirinya sendiri. Bagaimana notulen mencatat ketiganya?
+
+- **A.** ketua mengusulkan dan memberi seluruh alasan
+- **B.** Bima mengusulkan semua karena memberikan alasan terakhir
+- **C.** Ari mengusulkan; ketua membacakan; Bima menambahkan alasan
+- **D.** Ari tidak disebut karena tidak membacakan tulisannya sendiri
+
+**Kunci: C.** Gagasan berasal dari Ari, pembacaan dilakukan ketua, dan alasan baru berasal dari Bima. Membedakan peran mengakui kontribusi tiap anggota secara tepat.
+
+## 37. Sedang — ID 39714
+
+Aturan permainan memilih kegiatan kelas menyatakan, “Setiap anggota menanggapi dua usul sebelum kartu pilihan dikumpulkan.” Empat dari lima anggota telah menanggapi keduanya. Langkah berikutnya adalah ...
+
+- **A.** kumpulkan pilihan segera karena empat anggota merupakan mayoritas
+- **B.** catat anggota kelima sudah menanggapi karena hadir
+- **C.** beri anggota kelima kesempatan menanggapi sebelum mengumpulkan pilihan
+- **D.** hapus usul kedua agar tidak perlu menunggu tanggapan
+
+**Kunci: C.** Cara pemilihan telah disepakati dengan syarat kesempatan setiap peserta. Tahap itu belum lengkap sampai anggota kelima mendapat giliran.
+
+## 38. Sedang — ID 39716
 
 Nina berkata, “Aku bersedia membuat poster jika kita memakai kertas yang sudah ada.” Pencatat menulis, “Nina bersedia membuat poster dengan kertas baru.” Perbaikannya ialah ....
 
-A. mengganti kertas baru menjadi kertas yang sudah ada
-B. menyatakan Nina sudah membeli kertas baru
-C. menghapus semua keterangan tentang kesediaan Nina
-D. mengganti nama Nina dengan nama pencatat
+- **A.** mengganti kertas baru menjadi kertas yang sudah ada
+- **B.** menyatakan Nina sudah membeli kertas baru
+- **C.** menghapus semua keterangan tentang kesediaan Nina
+- **D.** mengganti nama Nina dengan nama pencatat
 
 **Kunci: A.** Syarat kesediaan Nina adalah memakai persediaan yang ada. Catatan perlu mengembalikan syarat itu, bukan menghapus kesediaannya atau menambah tindakan pembelian yang tidak terjadi.
 
-## 39. Sedang
+## 39. Sedang — ID 39718
 
-Kelompok menilai dua tempat dengan syarat yang sama: cukup untuk enam orang dan boleh dipakai hari ini. Tempat A cukup tetapi baru boleh dipakai besok. Tempat B cukup dan boleh dipakai hari ini. Kesimpulannya ....
+Tempat model A dan B masing-masing dapat menampung enam tokoh. Kegiatan direncanakan hari ini. A hanya boleh dipakai besok, B boleh dipakai hari ini. Mana hasil pemeriksaan kedua syarat?
 
-A. tidak ada tempat yang cukup untuk enam orang
-B. hanya B memenuhi kedua syarat saat ini
-C. hanya A memenuhi kedua syarat saat ini
-D. A dan B memenuhi kedua syarat saat ini
 
-**Kunci: B.** Kapasitas keduanya cukup. Perbedaannya pada izin waktu: A belum boleh dipakai hari ini, sedangkan B memenuhi kapasitas serta izin hari ini.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-039-v1.png)
 
-## 40. Sedang
 
-Dua anggota berbeda usul. Lala menyarankan waktu pagi agar tidak panas. Rudi menyarankan waktu sore karena pagi ia bertugas. Informasi tambahan yang paling membantu mencari waktu bersama ialah ....
 
-A. siapa yang dahulu mengusulkan waktu pagi, tanpa menanyakan kendala waktunya
-B. apakah nama kegiatan tetap sama bila jamnya diganti, tanpa memeriksa ketersediaan mereka
-C. apakah satu pengusul bersedia dianggap setuju sebelum waktu baru dijelaskan
-D. jam tugas Rudi selesai serta pilihan waktu yang tidak terlalu panas
+- **A.** hanya A memenuhi kedua syarat
+- **B.** hanya B memenuhi kapasitas dan waktu sekarang
+- **C.** A dan B memenuhi keduanya karena kapasitas sama
+- **D.** tidak ada tempat yang memenuhi kapasitas enam
 
-**Kunci: D.** Kompromi memerlukan rincian kendala keduanya. Waktu selesai tugas serta kondisi waktu lain membantu mencari pertemuan kebutuhan, bukan membandingkan ciri pengusul.
+**Kunci: B.** Kedua tempat mempunyai kapasitas yang cukup. Izin waktunya berbeda: A belum tersedia hari ini, sedangkan B tersedia sesuai rencana.
 
-## 41. Sedang
+## 40. Sedang — ID 39720
 
-Dalam rapat, Joko berkata, “Aku belum paham pembagian tugasnya.” Ketua menjelaskan kembali. Dari dua kejadian itu saja, apa yang belum dapat dipastikan?
+Lala memilih waktu pagi agar kegiatan tidak terlalu panas. Rudi bertugas pada pagi hari dan mengusulkan sore. Informasi tambahan mana paling membantu kelompok menentukan waktu bersama?
 
-A. pembagian tugas menjadi hal yang ditanyakan Joko
-B. Joko telah memahami penjelasan ulang tersebut
-C. Joko semula meminta kejelasan tentang pembagian tugas
-D. ketua memberikan penjelasan kembali
+- **A.** siapa yang lebih dahulu menyebut pilihan jam
+- **B.** apakah nama kegiatan akan berubah bila waktunya berganti
+- **C.** siapa yang dapat dianggap setuju sebelum jam baru dijelaskan
+- **D.** kapan tugas Rudi selesai dan waktu lain mana yang tidak terlalu panas
 
-**Kunci: B.** Penjelasan sudah diberikan, tetapi hasil pemahaman Joko belum dinyatakan. Kelompok dapat memeriksanya melalui pertanyaan atau penjelasan kembali dari Joko.
+**Kunci: D.** Kompromi perlu mempertimbangkan dua kendala: tugas Rudi dan keadaan yang diinginkan Lala. Data waktu serta kondisi membantu menemukan pilihan yang mengakomodasi keduanya.
 
-## 42. Sedang
+## 41. Sedang — ID 39722
 
-Kesepakatan kelompok: dua orang menyusun buku dan satu orang mencatat jumlahnya. Saat pelaksanaan, buku sudah tersusun tetapi jumlahnya belum dicatat. Tindak lanjut yang paling sesuai ialah ....
+Joko berkata ia belum paham pembagian tugas. Ketua memberikan penjelasan ulang. Apa yang belum dapat dipastikan setelah dua kejadian itu?
 
-A. menyatakan tidak ada bagian kesepakatan yang sudah dikerjakan
-B. memastikan tugas mencatat diselesaikan, tanpa menyebut seluruh pekerjaan sudah tuntas
-C. mengganti keputusan menjadi menyusun saja tanpa memberi tahu anggota
-D. menulis bahwa pencatatan selesai karena buku terlihat rapi
+- **A.** bahwa Joko meminta penjelasan pembagian tugas
+- **B.** apakah Joko benar-benar memahami bagian yang dijelaskan ulang
+- **C.** bahwa ketua telah menjelaskan lagi
+- **D.** bahwa pembagian tugas menjadi topik pertanyaan Joko
 
-**Kunci: B.** Hasil menyusun dan mencatat merupakan dua bagian berbeda. Pengakuan atas penyusunan tetap benar, sementara bagian pencatatan perlu ditindaklanjuti.
+**Kunci: B.** Tindakan meminta dan memberi penjelasan telah terjadi. Hasil pemahaman Joko masih perlu diperiksa, misalnya meminta ia menjelaskan tugas dengan kata sendiri.
 
-## 43. Sedang
+## 42. Sedang — ID 39724
 
-“Kita memilih tempat yang paling dekat,” kata Iwan. “Tetapi semua anggota harus dapat masuk,” kata Hana. Kelompok belum mengetahui akses pintunya. Apa yang perlu dilakukan?
+Keputusan: dua anggota menata buku, seorang anggota mencatat jumlah. Buku sudah tertata, tetapi lembar jumlah masih kosong. Apa yang patut dicatat?
 
-A. memeriksa akses sebelum menyimpulkan tempat dekat itu sesuai
-B. menganggap dekat selalu berarti semua orang dapat masuk
-C. menyebut Hana menolak seluruh kegiatan meskipun ia hanya menambah syarat
-D. mencoret jarak dari pembahasan tanpa menilai pilihan lain
+- **A.** seluruh keputusan selesai karena buku sudah rapi
+- **B.** penataan selesai; pencatatan jumlah perlu diselesaikan
+- **C.** seluruh keputusan gagal sehingga penataan tidak dihitung
+- **D.** ubah keputusan menjadi menata saja tanpa membicarakannya
 
-**Kunci: A.** Jarak dekat dan kemudahan akses adalah hal berbeda. Pemeriksaan akses diperlukan untuk menilai kedua kebutuhan, bukan menyimpulkan salah satunya dari yang lain.
+**Kunci: B.** Dua tugas berbeda membentuk satu kegiatan. Penataan yang sudah dilakukan tetap diakui dan pencatatan yang belum dilakukan perlu ditindaklanjuti.
 
-## 44. Sedang
+## 43. Sedang — ID 39726
 
-Usul P mendapat tiga suara, usul Q mendapat dua suara. Kelompok memang telah sepakat memilih usul dengan suara terbanyak. Pernyataan yang tepat ialah ....
+Iwan mengusulkan tempat terdekat. Hana mengingatkan semua peserta harus dapat masuk dan menggunakan tempat itu. Belum ada pemeriksaan pada model akses. Apa langkah paling tepat?
 
-A. semua anggota sebenarnya memilih P
-B. P terpilih menurut aturan kelompok, tetapi dua suara Q tetap dicatat
-C. Q tidak pernah diusulkan dalam rapat
-D. P pasti paling benar untuk setiap kelompok lain
+- **A.** periksa apakah tempat dekat itu dapat digunakan semua peserta sebelum menilainya layak
+- **B.** anggap jarak dekat membuktikan semua peserta dapat menggunakannya
+- **C.** anggap Hana menolak tujuan kegiatan meski hanya menambah kriteria
+- **D.** hapus pertimbangan jarak tanpa membahas pilihan lain
 
-**Kunci: B.** Hasil memilih mengikuti aturan lokal yang telah disepakati. Ia tidak mengubah dua pilihan Q menjadi persetujuan P dan tidak membuktikan kebenaran untuk semua keadaan.
+**Kunci: A.** Jarak dan akses merupakan dua faktor. Memeriksa keduanya membantu memilih tempat yang tidak mengabaikan peserta.
 
-## 45. Sedang
+## 44. Sedang — ID 39728
 
-Kelompok meminta satu alasan untuk setiap usul. Manakah pasangan usul dan alasan yang berkaitan langsung?
+Kelompok sepakat memilih permainan yang memperoleh kartu terbanyak. P mendapat tiga kartu dan Q dua. Bagaimana hasilnya dilaporkan?
 
-A. menggunakan karton karena semua anggota pernah hadir pada rapat, tanpa memeriksa kebutuhan bahan
-B. membuat penanda buku karena buku sering kehilangan penanda halaman
-C. membaca berpasangan karena usul itu tertulis lebih dahulu, tanpa menjelaskan manfaatnya
-D. memilih sore karena pengusulnya mempunyai tiga pensil
 
-**Kunci: B.** Kebutuhan menjaga penanda halaman menjelaskan manfaat penanda buku. Jumlah pensil, kehadiran pada rapat, serta urutan penulisan usul tidak menjelaskan hubungan bahan atau kegiatan dengan kebutuhannya.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-044-v1.png)
 
-## 46. Sedang
 
-Lima menit pertama dipakai menjelaskan usul. Sesudah itu, pemimpin membuka tanggapan. Nuri menyela penjelasan pada menit kedua, padahal belum ada keadaan mendesak. Tindakan yang sesuai kesepakatan ialah ....
 
-A. menyimpan pertanyaan dan mengajukannya ketika tanggapan dibuka
-B. menganggap pertanyaannya otomatis sudah dijawab
-C. menghapus usul hanya karena pertanyaan belum disampaikan
-D. mencatat Nuri sudah menyetujui usul sejak menit kedua
+- **A.** P terpilih dan seluruh lima anak dianggap memilih P
+- **B.** P terpilih menurut aturan; dua pilihan Q tetap dicatat
+- **C.** Q tidak pernah menjadi pilihan karena mendapat lebih sedikit kartu
+- **D.** P pasti cocok untuk semua kelas karena menang di kelompok ini
 
-**Kunci: A.** Waktu penjelasan dan tanggapan sudah dibedakan. Pertanyaan tetap dapat diajukan pada tahapnya tanpa mengarang jawaban atau pilihan Nuri.
+**Kunci: B.** Tiga lebih banyak dari dua, sehingga P terpilih sesuai ketentuan permainan kelas. Dua pilihan Q tetap merupakan pendapat yang nyata.
 
-## 47. Sedang
+## 45. Sedang — ID 39730
 
-Rapat menyepakati membuat pojok baca. Catatan belum menyebut siapa membawa alas. Mengapa hal itu masih perlu dibahas?
+Tujuan kegiatan adalah menjaga halaman buku agar mudah ditemukan lagi. Usul mana mempunyai alasan langsung terkait tujuan itu?
 
-A. keputusan kegiatannya ada, tetapi bagian pelaksanaannya belum jelas
-B. tanpa nama pembawa alas berarti semua anggota menolak pojok baca
-C. pembawa alas otomatis menjadi pemilik seluruh buku
-D. semua tugas lain harus dianggap tidak pernah disepakati
+- **A.** memilih waktu sore karena pengusul memiliki tiga pensil
+- **B.** membuat penanda buku karena pembaca sering lupa halaman terakhir
+- **C.** membaca berpasangan karena usul tertulis paling awal
+- **D.** membeli karton karena semua anggota hadir saat rapat
 
-**Kunci: A.** Rincian pelaksanaan dapat belum lengkap walaupun kegiatan telah diputuskan. Pembahasan dapat melengkapi bagian alas tanpa menghapus keputusan atau mengarang penolakan.
+**Kunci: B.** Penanda buku membantu menemukan halaman terakhir. Alasan lain tidak menjelaskan bagaimana pilihan membantu tujuan tersebut.
 
-## 48. Sedang
+## 46. Sedang — ID 39732
 
-Tama mengira kegiatan perlu biaya baru. Setelah diperiksa, bahan yang diperlukan ternyata sudah tersedia dan boleh dipakai. Bagaimana menanggapi alasan biaya Tama?
+Dalam rapat permainan, lima menit pertama khusus penjelasan. Sesudahnya dibuka tanggapan. Nuri mempunyai pertanyaan pada menit kedua dan dapat menunggu. Apa yang sesuai aturan?
 
-A. mengabaikan temuan bahan agar catatan awal tidak berubah
-B. menyatakan semua alasan Tama pada masa depan pasti keliru
-C. memperbarui penilaian biaya berdasarkan data baru sambil tetap memeriksa kebutuhan lain
-D. langsung menyimpulkan semua anggota telah setuju kegiatan itu
+- **A.** catat pertanyaannya lalu ajukan ketika tanggapan dibuka
+- **B.** anggap pertanyaan sudah dijawab karena terdengar saat penjelasan
+- **C.** hapus usul karena pertanyaan belum dapat dijawab sekarang
+- **D.** catat Nuri setuju sebelum ia sempat bertanya
 
-**Kunci: C.** Data baru dapat memperbaiki satu pertimbangan. Ia tidak otomatis menentukan persetujuan kelompok atau membenarkan penilaian terhadap seluruh pendapat seseorang.
+**Kunci: A.** Pertanyaan masih dapat disampaikan pada tahap tanggapan. Menunggu tahap yang sesuai menjaga kesempatan penjelasan tanpa mengarang jawaban atau pilihan Nuri.
 
-## 49. Sedang
+## 47. Sedang — ID 39734
 
-Dua usul memenuhi batas waktu dan bahan. Namun usul A belum dijelaskan tujuannya, sedangkan tujuan B sudah jelas. Agar perbandingan lebih sepadan, kelompok perlu ....
+Kelompok sepakat membuat pojok baca. Sudah ada tugas menata buku dan menulis label, tetapi belum ada yang menyiapkan alas. Mengapa bagian yang terakhir perlu dibahas?
 
-A. meminta tujuan A dijelaskan sebelum membandingkan manfaat keduanya
-B. menghapus tujuan B agar kedua catatan sama-sama kosong
-C. menetapkan A menang karena penjelasannya lebih sedikit
-D. menulis bahwa A tidak mempunyai tujuan sama sekali
+- **A.** keputusan telah ada, tetapi satu rincian pelaksanaan masih belum jelas
+- **B.** seluruh keputusan harus dianggap tidak pernah dibuat
+- **C.** penata buku otomatis menjadi pemilik seluruh pojok baca
+- **D.** semua anggota dianggap menolak karena satu tugas belum terbagi
 
-**Kunci: A.** Belum ada keterangan tujuan berbeda dari tidak mempunyai tujuan. Melengkapi informasi A membantu perbandingan tanpa merusak data B.
+**Kunci: A.** Satu tugas pelaksanaan masih perlu ditentukan. Hal itu tidak menghapus keberadaan keputusan maupun tugas lain yang sudah jelas.
 
-## 50. Sedang
+## 48. Sedang — ID 39736
 
-Sari tidak memilih usul yang terpilih. Setelah keputusan, ia menyelesaikan tugas sesuai pembagian. Catatan yang sesuai ialah ....
+Tama mengira usul membutuhkan kupon baru. Setelah diperiksa, bahan yang diperlukan tersedia dan boleh digunakan tanpa biaya. Apa simpulan yang tepat?
 
-A. Sari tidak melaksanakan keputusan karena usul awalnya tidak terpilih
-B. semua anggota kini mempunyai pilihan awal yang sama
-C. Sari pasti mengubah suara awalnya karena ia bekerja
-D. pilihan awal Sari berbeda, tetapi ia ikut melaksanakan keputusan
+- **A.** perkiraan lama tetap benar karena dicatat pertama kali
+- **B.** semua pendapat Tama berikutnya pasti salah
+- **C.** perkiraan biaya perlu diperbarui; kriteria lain serta persetujuan masih perlu dibahas
+- **D.** seluruh anggota otomatis sepakat setelah biaya diketahui
 
-**Kunci: D.** Pilihan dalam rapat dan tindakan pelaksanaan dibedakan. Kerja Sari membuktikan keterlibatan pelaksanaan, bukan perubahan riwayat suaranya.
+**Kunci: C.** Temuan baru memperbaiki satu informasi tentang biaya. Ia tidak membuktikan semua usul atau pendapat lain maupun persetujuan kelompok.
 
-## 51. Sedang
+## 49. Sedang — ID 39738
 
-Kelompok akan menilai usul berdasarkan keamanan tempat dan ketersediaan bahan. Catatan hanya berisi banyaknya bahan untuk tiap usul. Apa kekurangannya?
+A dan B sama-sama memenuhi batas bahan dan waktu, tetapi tujuan A belum dijelaskan. Apa yang perlu dilakukan agar perbandingan manfaat lebih sepadan?
 
-A. kelompok belum mempunyai kriteria apa pun
-B. semua usul pasti tidak aman
-C. banyaknya bahan tidak pernah dapat menjadi informasi
-D. data keamanan tempat belum ada
+- **A.** minta tujuan A dijelaskan lalu bandingkan dengan tujuan B
+- **B.** hapus tujuan B agar kedua catatan sama kosong
+- **C.** pilih A karena belum banyak informasi yang perlu dibaca
+- **D.** anggap A pasti tidak mempunyai tujuan karena kolomnya kosong
 
-**Kunci: D.** Kriteria sudah ada dua, tetapi catatan baru memenuhi bagian bahan. Kekurangan data keamanan perlu diisi tanpa menganggap semua usul berbahaya.
+**Kunci: A.** Tujuan yang belum dicatat tidak sama dengan tidak memiliki tujuan. Penjelasan A diperlukan sebelum menilai manfaatnya dibanding B.
 
-## 52. Sedang
+## 50. Sedang — ID 39740
 
-Usul awal: membaca di teras. Sesudah pembahasan, semua menyetujui membaca di ruang dalam jika hujan. Pada hari kegiatan turun hujan. Pilihan yang mengikuti kesepakatan ialah ....
+Sari memilih membuat poster. Kelompok akhirnya menetapkan kartu cerita sesuai aturan yang disepakati. Sari kemudian menyelesaikan tugas memotong kartu yang sesuai arahan. Mana catatan tepat?
 
-A. menganggap keputusan pasti tetap teras dalam segala keadaan
-B. menulis kegiatan sudah terlaksana hanya karena hujan turun
-C. membaca di ruang dalam sesuai syarat yang disetujui
-D. menyatakan belum pernah ada kesepakatan tentang hujan
+- **A.** Sari pasti memilih kartu cerita sejak awal karena ikut mengerjakan
+- **B.** Sari tidak menjalankan keputusan karena usul awalnya berbeda
+- **C.** pilihan seluruh anggota otomatis berubah menjadi sama
+- **D.** pilihan awal Sari berbeda, tetapi ia ikut menjalankan keputusan
 
-**Kunci: C.** Kesepakatan akhir mengandung cabang jika hujan. Karena kondisi itu terjadi, tempat ruang dalam mengikuti keputusan; pelaksanaan nyata tetap perlu dilakukan.
+**Kunci: D.** Tindakan setelah keputusan merupakan bukti pelaksanaan, bukan bukti perubahan pilihan yang diberikan sebelumnya.
 
-## 53. Sedang
+## 51. Sedang — ID 39742
 
-Catatan rapat menyebut “empat anggota mendukung A”. Rekaman menunjukkan tiga mendukung A dan satu masih bertanya. Apa koreksi yang tepat?
+Dua usul hendak dibandingkan dengan dua kriteria: alat aman digunakan dan jumlah bahan cukup. Catatan baru memuat jumlah bahan. Apa yang belum tersedia?
 
-A. tidak ada dukungan A karena catatan semula keliru
-B. empat mendukung A karena orang yang bertanya juga hadir
-C. tiga mendukung A dan satu belum menyatakan pilihan
-D. tiga mendukung A dan satu pasti menolak A
+- **A.** kriteria jumlah bahan, meskipun sudah ditetapkan dan dicatat
+- **B.** nama kedua usul, meski sudah dibandingkan
+- **C.** bukti seluruh usul pasti tidak aman
+- **D.** hasil pemeriksaan keamanan alat pada kedua usul
 
-**Kunci: C.** Koreksi mengikuti isi rekaman, bukan mempertahankan hitungan salah. Pertanyaan tidak ditafsirkan sebagai dukungan maupun penolakan tanpa keterangan lain.
+**Kunci: D.** Data bahan hanya memenuhi satu bagian. Keamanan alat perlu ditanyakan atau diperiksa sesuai arahan; tidak adanya data bukan bukti alat berbahaya.
 
-## 54. Sedang
+## 52. Sedang — ID 39744
 
-Seorang anggota memakai alat bantu dengar dan meminta pembicara bergantian agar penjelasan dapat diikuti. Penyesuaian yang membantu ialah ....
+Kelompok menyepakati membaca di teras saat cuaca cerah, dan membaca di ruang yang telah disetujui jika hujan. Pada waktu kegiatan model kartu cuaca menunjukkan hujan. Mana tindakan yang mengikuti keputusan?
 
-A. meniadakan semua tanggapannya agar rapat cepat selesai
-B. mengatur satu pembicara pada satu waktu dan memastikan penjelasan dapat diikuti
-C. mencatat ia setuju sebelum ia mengetahui isi usul
-D. memberinya giliran tetapi membiarkan orang lain berbicara bersamaan
+- **A.** tetap gunakan teras karena teras disebut pada usul awal
+- **B.** anggap kegiatan telah selesai hanya karena hujan terjadi
+- **C.** gunakan ruang yang telah disetujui untuk keadaan hujan
+- **D.** nyatakan tidak pernah ada keputusan tentang perubahan cuaca
 
-**Kunci: B.** Kesempatan yang dapat digunakan memerlukan cara penyampaian yang bisa diikuti. Hadir atau mendapat urutan saja belum membantu jika suara saling menutupi.
+**Kunci: C.** Rencana akhir memuat pilihan untuk dua keadaan. Karena hujan, gunakan pilihan yang disepakati untuk hujan. Kegiatan masih harus benar-benar dilakukan.
 
-## 55. Sedang
+## 53. Sedang — ID 39746
 
-Sesudah rapat, ketua menulis “semua usul berasal dariku”. Padahal catatan awal menyebut dua usul dari teman lain. Pembetulan yang diperlukan ialah ....
+Catatan menyebut empat anggota mendukung kegiatan A. Pemeriksaan kartu tanggapan menunjukkan tiga mendukung dan satu hanya bertanya tentang waktu. Bagaimana catatan perlu diubah?
 
-A. mengembalikan nama pengusul sesuai asal tiap gagasan
-B. memindahkan semua usul kepada pencatat karena ia menulis
-C. mengganti nama kelompok agar asal usul tidak perlu diperiksa
-D. menghapus gagasan teman agar cocok dengan pengakuan ketua
+- **A.** empat mendukung sebab empat kartu tersedia
+- **B.** tiga mendukung, satu pasti menolak
+- **C.** tiga mendukung A, satu belum menyatakan pilihan
+- **D.** tidak ada dukungan karena catatan pernah keliru
 
-**Kunci: A.** Ketua mengatur rapat, bukan otomatis pencipta setiap gagasan. Kepengarangan dipertahankan berdasarkan data, termasuk gagasan dari anggota lain.
+**Kunci: C.** Tiga pilihan A terkonfirmasi. Pertanyaan waktu bukan suara setuju maupun penolakan. Koreksi jumlah tidak menghapus tiga persetujuan yang sudah ada.
 
-## 56. Sedang
+## 54. Sedang — ID 39748
 
-Kelompok belum sepakat: sebagian ingin taman, sebagian ingin aula. Tiba-tiba petugas memberi tahu bahwa aula ditutup. Apa yang dapat disimpulkan?
+Nala meminta satu pembicara pada satu waktu karena sulit mengikuti beberapa suara sekaligus. Bagaimana pemimpin dapat menjaga kesempatan Nala dan anggota lain?
 
-A. anggota yang mengusulkan aula pasti sengaja memberi informasi salah
-B. aula kini mempunyai hambatan baru yang perlu dibahas
-C. semua anggota telah sepakat memilih taman sejak awal
-D. kegiatan taman pasti sudah dilaksanakan
+- **A.** beri Nala giliran tetapi izinkan orang lain terus bicara bersamaan
+- **B.** atur giliran seorang demi seorang dan pastikan penjelasan dapat diikuti
+- **C.** catat Nala setuju tanpa memeriksa apakah ia memahami
+- **D.** hapus seluruh tanggapan Nala agar rapat lebih singkat
 
-**Kunci: B.** Penutupan aula mengubah kelayakan pilihan, bukan riwayat persetujuan, niat pengusul, atau hasil pelaksanaan. Kelompok perlu membahas pilihan berdasarkan keadaan baru.
+**Kunci: B.** Penyesuaian cara penyampaian menjaga pemahaman dan kesempatan nyata. Semua anggota tetap dapat berbicara pada giliran masing-masing.
 
-## 57. Sedang
+## 55. Sedang — ID 39750
 
-Rapat membahas tempat menyimpan hasil karya. Dito bertanya, “Apakah rak itu cukup lebar?” Ketua menjawab, “Dito tidak menyukai pembuat karya.” Apa masalah tanggapan ketua?
+Ketua menulis “Semua gagasan berasal dariku.” Catatan awal menunjukkan Mila mengusulkan P dan Beni mengusulkan Q. Apa koreksi yang diperlukan?
 
-A. ukuran rak telah diperiksa dan ternyata tidak cukup
-B. pembuat karya sudah memberikan izin memakai rak
-C. pertanyaan tentang ukuran rak diubah menjadi dugaan perasaan terhadap orang
-D. Dito sudah menyatakan menolak semua karya
+- **A.** tulis Mila sebagai pengusul P dan Beni sebagai pengusul Q
+- **B.** catat semua usul atas nama pencatat karena ia menulis
+- **C.** hapus P dan Q agar klaim ketua tidak perlu diperbaiki
+- **D.** ganti nama Mila dan Beni dengan nama kelompok tanpa mencatat kontribusinya
 
-**Kunci: C.** Pertanyaan Dito menyangkut kecocokan tempat. Cerita tidak menyatakan perasaan terhadap pembuat karya, hasil ukuran, atau izin pemakaian.
+**Kunci: A.** Memimpin pembahasan tidak menjadikan semua gagasan milik pemimpin. Pengakuan perlu mengikuti sumber tiap usul.
 
-## 58. Sedang
+## 56. Sedang — ID 39752
 
-Aturan diskusi kelompok: tiap anggota mendapat satu giliran awal, lalu boleh mendapat giliran tambahan. Rara sudah mendapat giliran awal dan meminta lagi, sedangkan Beni belum mendapat giliran awal. Urutan yang sesuai ialah ....
+Sebagian anggota memilih model kegiatan A, sebagian memilih B. Sebelum ada kesepakatan, pemandu menyatakan perlengkapan B belum siap digunakan. Apa yang dapat dipastikan?
 
-A. menghapus giliran Beni karena ia belum sempat berbicara
-B. menghitung permintaan Rara sebagai giliran Beni
-C. memberi Rara tambahan dahulu karena sudah pernah berbicara
-D. memberi Beni giliran awal sebelum giliran tambahan Rara
+- **A.** semua anggota telah sepakat A sejak awal
+- **B.** B mempunyai hambatan baru yang perlu dibahas sebelum keputusan
+- **C.** anggota yang memilih B pasti tahu perlengkapan akan bermasalah
+- **D.** kegiatan A sudah dilaksanakan
 
-**Kunci: D.** Aturan membedakan putaran awal dan tambahan. Kesempatan awal Beni perlu dipenuhi terlebih dahulu, tanpa menghilangkan hak Rara mendapat tambahan setelah putaran selesai.
+**Kunci: B.** Informasi baru mengubah kemungkinan menjalankan B. Ia belum memberikan bukti tentang niat pengusul, hasil persetujuan, atau pelaksanaan A.
 
-## 59. Sedang
+## 57. Sedang — ID 39754
 
-Keputusan menyebut “membersihkan rak pada Jumat setelah pelajaran”. Pengumuman baru tertulis “membersihkan rak pada Jumat sebelum pelajaran”. Bagian yang perlu dikoreksi ialah ....
+Dito bertanya, “Apakah rak itu cukup lebar untuk karya kita?” Ketua menulis, “Dito tidak menyukai pembuat karya.” Mengapa ringkasan itu tidak tepat?
 
-A. sebelum pelajaran menjadi setelah pelajaran
-B. Jumat menjadi setiap hari
-C. rak menjadi semua ruangan
-D. membersihkan menjadi membeli
+- **A.** ukuran rak telah terbukti kurang lebar saat Dito bertanya
+- **B.** Dito telah menyatakan tidak akan pernah mengikuti kegiatan
+- **C.** pertanyaan tentang ukuran diubah menjadi dugaan perasaan pribadi
+- **D.** pemilik rak telah memberikan izin untuk seluruh karya
 
-**Kunci: A.** Perubahan sebelum menjadi setelah mengembalikan waktu sesuai keputusan. Hari, tempat kerja, dan jenis tindakan tidak perlu diganti karena pada pengumuman itu sudah sesuai.
+**Kunci: C.** Dito hanya menanyakan kecocokan ukuran rak. Dari pertanyaan itu tidak diketahui perasaannya, hasil pengukuran, atau izin pemakaian.
 
-## 60. Sedang
+## 58. Sedang — ID 39756
 
-Dua anggota mengusulkan kegiatan yang sama, tetapi alasannya berbeda: satu ingin memakai bahan sisa, satu ingin membuat hadiah. Cara merangkum yang jujur ialah ....
+Aturan menyebut setiap anggota memperoleh satu giliran awal, baru setelah itu ada giliran tambahan. Rara sudah berbicara dan ingin menambah alasan. Beni belum mendapat giliran awal. Apa urutan yang sesuai?
 
-A. menghapus salah satu orang dari catatan tanpa memeriksa
-B. menulis alasan keduanya pasti sama karena kegiatannya sama
-C. mencatat satu kegiatan yang sama beserta dua alasan yang berbeda
-D. menganggap dua alasan itu membuktikan kegiatan sudah selesai
+- **A.** Rara mendapat tambahan dahulu karena sudah mengetahui cara bicara
+- **B.** catat permintaan Rara sebagai giliran Beni
+- **C.** hapus giliran Beni karena belum sempat berbicara
+- **D.** Beni mendapat giliran awal dahulu, lalu tambahan Rara setelah putaran lengkap
 
-**Kunci: C.** Kesamaan usul tidak mengharuskan alasan sama. Ringkasan dapat menggabungkan kegiatan sambil mempertahankan perbedaan alasan dan belum menyamakannya dengan pelaksanaan.
+**Kunci: D.** Kesempatan awal harus dipenuhi setiap anggota. Rara tetap dapat mendapat kesempatan tambahan sesuai aturan setelah putaran awal selesai.
 
-## 61. Sulit
+## 59. Sedang — ID 39758
 
-Kelompok hanya akan membuat keputusan jika keempat anggota menyetujui rencana yang sama. Ana setuju bila tidak ada biaya baru. Beni setuju bila semua mendapat tugas. Cici setuju bila selesai sebelum pukul 11.00. Danu sudah setuju pada rencana mana pun yang memenuhi ketiga syarat itu. Rencana mana yang dapat disepakati berdasarkan keterangan ini?
+Keputusan tertulis menyebut “Jumat setelah pelajaran”. Draf pengumuman menyebut “Jumat sebelum pelajaran”. Jika tindakan dan tempatnya sudah benar, apa koreksi minimum?
 
-A. membeli bahan baru, membagi tugas kepada empat orang, selesai 10.30
-B. memakai bahan sisa tanpa biaya, membagi tugas kepada empat orang, selesai 11.10
-C. memakai bahan sisa tanpa biaya, membagi tugas kepada empat orang, selesai 10.50
-D. memakai bahan sisa tanpa biaya, memberi tugas kepada tiga orang, selesai 10.40
+- **A.** ganti sebelum pelajaran menjadi setelah pelajaran
+- **B.** ganti Jumat menjadi setiap hari
+- **C.** ganti tempat menjadi ruang yang berbeda
+- **D.** ubah kegiatan agar sesuai waktu yang keliru
 
-**Kunci: C.** Kesediaan tiap anggota mempunyai syarat berbeda yang harus bertemu pada satu rencana. Hanya rencana tanpa biaya baru, melibatkan empat orang, dan selesai sebelum 11.00 memenuhi semuanya; pilihan lain masing-masing gagal pada satu syarat.
+**Kunci: A.** Hanya waktu relatif terhadap pelajaran yang salah. Koreksi satu frasa mempertahankan hari dan bagian lain yang sudah sesuai.
 
-## 62. Sulit
+## 60. Sedang — ID 39760
 
-Rapat mulai 10.00 dan harus selesai paling lambat 10.12. Ada dua usul; masing-masing perlu 2 menit penjelasan. Sesudah kedua penjelasan, tiga anggota masing-masing perlu 2 menit tanggapan. Menulis keputusan perlu 2 menit dan dilakukan paling akhir. Pemimpin ingin menambah rangkuman 3 menit sebelum pencatatan. Apakah seluruh rencana itu muat?
+Mila dan Nino sama-sama mengusulkan membuat kartu. Mila ingin menggunakan bahan sisa; Nino ingin membuat hadiah kelas. Mana ringkasan yang menjaga isi kedua pendapat?
 
-A. tidak; kegiatan wajib tepat 12 menit, sehingga tambahan 3 menit perlu perubahan yang dibahas
-B. ya; semua kegiatan termasuk rangkuman hanya memerlukan 11 menit
-C. tidak; tanpa rangkuman pun kegiatan wajib memerlukan 15 menit
-D. ya; rangkuman menggantikan tiga tanggapan meskipun tidak pernah disepakati
+- **A.** dua kegiatan berbeda karena alasan tidak sama
+- **B.** satu usul dengan satu alasan yang pasti sama untuk keduanya
+- **C.** satu usul membuat kartu dengan dua alasan yang berbeda
+- **D.** dua alasan yang menunjukkan kartu sudah selesai dibuat
 
-**Kunci: A.** Dua penjelasan memerlukan 4 menit, tiga tanggapan 6 menit, dan pencatatan 2 menit: total 12. Rentang 10.00–10.12 tepat menampungnya. Rangkuman tambahan membuat 15; penggantian kesempatan tanggapan tidak dapat diasumsikan sebagai keputusan yang sudah ada.
+**Kunci: C.** Kesamaan kegiatan tidak berarti kesamaan alasan. Kedua pertimbangan dapat dicatat bersama sebagai alasan untuk satu usul yang belum dilaksanakan.
 
-## 63. Sulit
+## 61. Sulit — ID 39762
 
-Aturan suara kelompok: setiap anak mempunyai satu kartu bernomor; jika memperbaiki pilihan, hanya kartu terbarunya yang dihitung. Kotak memuat 01:A, 02:B, 03:A, lalu perbaikan 02:A, serta 04:B. Pemilik kartu 05 belum memilih. A dipilih hanya jika memperoleh sedikitnya tiga suara sah. Kesimpulan saat ini ialah ....
+Empat anggota hanya akan menyetujui satu rencana yang sama. Ana setuju jika tanpa biaya baru, Beni jika setiap orang mendapat tugas, Cici jika selesai sebelum 11.00. Danu setuju bila ketiga syarat dipenuhi. Mana rencana yang sesuai dengan seluruh kesediaan itu?
 
-A. A belum mencapai syarat karena dua kartu 02 saling membatalkan seluruh pilihannya
-B. A memperoleh empat suara sah karena kedua kartu 02 tetap dihitung
-C. A dan B masing-masing memperoleh dua suara sah, sedangkan 05 dianggap menolak
-D. A sudah mencapai syarat dengan tiga suara sah; suara B satu dan 05 belum memilih
 
-**Kunci: D.** Untuk 02 yang berlaku adalah perbaikan A, bukan B yang lama. Suara sah menjadi 01 A, 02 A, 03 A, 04 B. Jadi A tiga dan B satu. Kartu 05 belum memberi suara dan tidak diubah menjadi penolakan; aturan mensyaratkan tiga suara, bukan wajib menunggu semua memilih.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-061-v1.png)
 
-## 64. Sulit
 
-Usul awal berbunyi “Setiap kelompok boleh meminjam satu kotak saat istirahat.” Setelah pembahasan, kalimatnya menjadi “Setiap kelompok boleh meminjam satu kotak saat istirahat setelah penjaga mencatatnya.” Seorang anggota menyebut keduanya sama persis. Contoh yang menunjukkan perbedaannya ialah ....
 
-A. kelompok meminjam satu kotak saat istirahat setelah dicatat penjaga
-B. kelompok mengembalikan kotak setelah kegiatan selesai
-C. kelompok hendak mengambil satu kotak saat istirahat ketika penjaga belum mencatatnya
-D. kelompok ingin meminjam dua kotak sekaligus pada jam pelajaran
+- **A.** beli bahan baru, empat orang bertugas, selesai 10.30
+- **B.** bahan sisa tanpa biaya, empat orang bertugas, selesai 11.10
+- **C.** bahan sisa tanpa biaya, empat orang bertugas, selesai 10.50
+- **D.** bahan sisa tanpa biaya, tiga orang bertugas, selesai 10.40
 
-**Kunci: C.** Usul akhir menambah syarat pencatatan. Kasus satu kotak saat istirahat tanpa pencatatan lolos bunyi usul awal tetapi belum lolos usul akhir. Kasus yang memenuhi keduanya atau tidak memenuhi keduanya tidak membedakan izin kedua rumusan.
+**Kunci: C.** Rencana kunci memenuhi tiga persyaratan sekaligus: tanpa biaya baru, semua empat anggota berperan, selesai lebih awal dari 11.00. Pilihan lain masing-masing gagal dalam biaya, waktu, atau pembagian tugas.
 
-## 65. Sulit
+## 62. Sulit — ID 39764
 
-Tiga anak mengurutkan kesukaan kegiatan. Ana: P lalu Q lalu R. Beni: Q lalu R lalu P. Cici: R lalu P lalu Q. Ketika membandingkan dua kegiatan, tiap anak memilih yang lebih ia sukai; kegiatan dengan suara lebih banyak dinyatakan mengalahkan lawannya. Apakah ada satu kegiatan yang mengalahkan kedua kegiatan lain dalam perbandingan berpasangan?
+Rapat model mulai 10.00 dan harus selesai 10.12. Dua usul masing-masing membutuhkan 2 menit penjelasan, tiga anggota masing-masing 2 menit tanggapan, pencatatan akhir 2 menit. Pemimpin ingin menambah rangkuman 3 menit tanpa mengurangi tahap lain. Apakah rencana baru muat?
 
-A. tidak; P mengalahkan Q, Q mengalahkan R, tetapi R mengalahkan P
-B. ada, P mengalahkan Q dan R karena Ana menaruhnya pertama
-C. ada, R mengalahkan P dan Q karena Cici menaruhnya pertama
-D. ada, Q mengalahkan P dan R karena Beni menaruhnya pertama
 
-**Kunci: A.** P lebih disukai daripada Q oleh Ana/Cici; Q lebih disukai daripada R oleh Ana/Beni; R lebih disukai daripada P oleh Beni/Cici. Hasilnya berputar, bukan satu pemenang yang mengalahkan semua. Kelompok masih perlu menyepakati cara melanjutkan, bukan mengarang urutan bersama dari satu anak.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-062-v1.png)
 
-## 66. Sulit
 
-Empat anggota harus memberi persetujuan pada rumusan akhir. Ana dan Beni setuju versi 1. Versi 2 kemudian menambah kewajiban membawa bahan dari rumah. Cici dan Danu setuju versi 2. Ana belum membaca perubahan; Beni menyatakan belum dapat memastikan bahan tersedia. Catatan apa yang menjaga batas bukti persetujuan?
 
-A. versi 2 ditolak Ana dan Beni karena belum ada persetujuan baru dari mereka
-B. versi 2 baru mendapat persetujuan Cici dan Danu; persetujuan Ana/Beni untuk versi 1 belum mengesahkan tambahan baru
-C. versi 1 memperoleh empat persetujuan karena Cici dan Danu setuju versi yang lebih baru
-D. versi 2 sudah mendapat empat persetujuan karena setiap anggota pernah setuju pada suatu versi
+- **A.** tidak; tahap wajib tepat 12 menit, tambahan membuat total 15 menit
+- **B.** ya; tahap wajib dan rangkuman hanya 11 menit
+- **C.** tidak; tahap wajib sebelum rangkuman sudah 15 menit
+- **D.** ya; ketiga tanggapan otomatis dapat dihapus untuk memberi ruang
 
-**Kunci: B.** Persetujuan berlaku pada isi yang diketahui dan disetujui. Versi 2 mengubah kewajiban, sehingga dua persetujuan versi 1 tidak otomatis mencakupnya. Belum membaca atau belum memastikan bahan bukan pernyataan menolak.
+**Kunci: A.** Penjelasan total 4 menit, tanggapan 6 menit, pencatatan 2 menit. Jumlahnya 12. Tambahan 3 menit membuat 15 menit, sehingga perlu pembahasan penyesuaian jika akan dilakukan.
 
-## 67. Sulit
+## 63. Sulit — ID 39766
 
-Kelompok mencari waktu rapat selama 15 menit tanpa jeda. Ana tersedia 10.00–10.30, Beni 10.10–10.40, Cici 10.05–10.25. Rapat harus selesai sebelum giliran Danu memakai ruang pada 10.30. Pilihan waktu yang memenuhi semuanya ialah ....
+Aturan memilih permainan kelas: setiap peserta memiliki satu kode kartu, dan hanya pilihan terbaru tiap kode yang dihitung. Kotak berisi kartu pada gambar. A dinyatakan terpilih jika sedikitnya tiga kartu sah memilih A. Kode 05 belum mengirim kartu. Apa hasil sementara?
 
-A. 10.10–10.25
-B. 10.00–10.15
-C. 10.15–10.30
-D. 10.05–10.20
 
-**Kunci: A.** Waktu bersama tiga anggota adalah 10.10–10.25, tepat 15 menit dan berakhir sebelum 10.30. Mulai 10.05 mendahului ketersediaan Beni; sampai 10.30 melampaui ketersediaan Cici; mulai 10.00 juga terlalu awal bagi Beni dan Cici.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-063-v1.png)
 
-## 68. Sulit
 
-Kelompok menyepakati aturan ini sebelum memilih: putaran pertama memakai satu suara tiap anak. Jika seri pada urutan terbanyak, hanya dua usul yang seri itu masuk putaran kedua; semua lima anak boleh memilih lagi. Putaran pertama A 2, B 2, C 1. Pada putaran kedua satu pendukung A berpindah ke B, pendukung C memilih A, yang lain tetap. Hasil yang sesuai ialah ....
 
-A. A dan B tetap seri 2–2 karena pendukung C tidak boleh ikut memilih lagi
-B. C menang karena hanya satu usul yang tidak seri pada putaran pertama
-C. A menang dengan 3 karena satu pendukung C menambah dua suara A tanpa mengurangi perpindahan ke B
-D. B menang putaran kedua dengan 3 suara, A 2; C tidak menjadi pilihan pada putaran kedua
+- **A.** A mendapat 4 kartu karena kedua kartu 02 tetap dihitung
+- **B.** A dan B masing-masing 2 karena perubahan kartu dibatalkan
+- **C.** A belum memenuhi syarat karena kode 02 kehilangan semua suara
+- **D.** A memenuhi syarat dengan 3 kartu, B 1 kartu; 05 belum memilih
 
-**Kunci: D.** Putaran kedua mengizinkan semua anak memilih antara A/B. Dari dua A, satu tetap A dan satu pindah B. Dua B tetap B, pendukung C memilih A. Hasilnya A 2 dan B 3. Suara lama tidak ditambah begitu saja tanpa memperhitungkan perpindahan.
+**Kunci: D.** Untuk kode 02, pilihan terbaru A menggantikan B. Kode 01,02,03 memilih A; 04 memilih B. A mencapai tiga; 05 belum memilih, bukan berarti menolak.
 
-## 69. Sulit
+## 64. Sulit — ID 39768
 
-Ketua menyatakan, “Semua anggota yang diam saat 09.00 sudah menyetujui A pada saat itu.” Empat catatan diperiksa. Manakah yang membantah pernyataannya dengan bukti waktu dan pilihan yang jelas?
+Draf P: “Boleh mengambil satu kotak saat istirahat.” Draf Q: “Boleh mengambil satu kotak saat istirahat setelah petugas mencatatnya.” Manakah contoh yang diizinkan P tetapi belum memenuhi Q?
 
-A. Danu diam 09.00 dan belum ada catatan tentang pilihannya
-B. Beni berbicara 09.00 dan menyatakan belum memilih A
-C. Cici diam 09.00 tetapi sebelum itu sudah mengirim persetujuan tertulis untuk A yang tidak berubah
-D. Ana diam 09.00 karena belum memilih; ia baru menyatakan setuju A pada 09.10 setelah penjelasan
+- **A.** mengambil satu kotak saat istirahat setelah dicatat
+- **B.** mengambil dua kotak saat istirahat setelah petugas mencatat
+- **C.** mengambil satu kotak saat istirahat tanpa pencatatan petugas
+- **D.** mengambil satu kotak pada jam pelajaran
 
-**Kunci: D.** Ana termasuk kelompok yang diam 09.00 tetapi saat itu belum setuju. Persetujuan 09.10 tidak dipindahkan mundur ke 09.00. Beni tidak termasuk kelompok yang diam; Cici sudah setuju; pilihan Danu belum diketahui sehingga belum menjadi contoh pembantah yang pasti.
+**Kunci: C.** Q menambah satu syarat, yakni pencatatan sebelum pengambilan. Satu kotak pada saat istirahat memenuhi P, tetapi tanpa pencatatan belum memenuhi Q. Pilihan lain memenuhi keduanya atau gagal pada keduanya.
 
-## 70. Sulit
+## 65. Sulit — ID 39770
 
-Kelompok menyepakati: tempat boleh masuk daftar pilihan bila cukup untuk enam orang DAN mendapat izin pemilik. Tempat P cukup, izin belum dijawab. Q sudah diizinkan tetapi hanya cukup empat orang. R cukup dan sudah diizinkan. Pernyataan yang tepat ialah ....
+Tiga anak mengurutkan pilihan permainan P, Q, R dari paling disukai pada kartu masing-masing. Saat dua permainan dibandingkan, tiap anak memilih yang lebih ia sukai. Yang mendapat lebih banyak pilihan memenangkan perbandingan. Apakah ada permainan yang menang melawan kedua permainan lain?
 
-A. Q dan R sudah memenuhi syarat karena izin mengalahkan batas kapasitas
-B. hanya P memenuhi syarat karena menunggu izin sama dengan menerima izin
-C. R sudah memenuhi syarat; P belum dapat dipastikan, Q tidak memenuhi kapasitas
-D. P dan R sudah memenuhi syarat karena belum ada penolakan izin P
 
-**Kunci: C.** Dua syarat harus terpenuhi sekaligus. R sudah mempunyai keduanya. P bukan pasti ditolak, tetapi izin belum diketahui; Q mempunyai izin namun kapasitasnya kurang. Belum pasti dibedakan dari sudah gagal satu syarat.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-065-v1.png)
 
-## 71. Sulit
 
-Catatan awal: Lala mengusulkan membaca berpasangan; Bimo mengusulkan kartu pertanyaan. Catatan tambahan keliru menulis bahwa Lala menolak kartu dan Dita menambah pencatatan hasil. Rekaman menunjukkan Lala sebenarnya mengusulkan menggabungkan kartu dengan membaca berpasangan; saran pencatatan berasal dari Bimo, lalu Dita menyetujuinya. Bagian mana perlu dikoreksi tanpa merusak data awal yang benar?
 
-A. ubah tanggapan Lala menjadi penggabungan, dan pengusul pencatatan menjadi Bimo; dua pengusul awal tetap
-B. ubah pengusul pencatatan menjadi Bimo, tetapi tetap sebut Lala menolak kartu
-C. ubah pengusul membaca menjadi Bimo dan pengusul kartu menjadi Lala; catatan tambahan tetap
-D. ubah tanggapan Lala menjadi penggabungan, tetapi tetap sebut Dita sebagai pengusul pencatatan
+- **A.** tidak; P menang atas Q, Q atas R, dan R atas P
+- **B.** ada; P menang atas Q dan R karena Ana menempatkannya pertama
+- **C.** ada; R menang atas P dan Q karena Cici menempatkannya pertama
+- **D.** ada; Q menang atas P dan R karena Beni menempatkannya pertama
 
-**Kunci: A.** Dua kesalahan ada pada catatan tambahan: sikap Lala serta asal saran pencatatan. Rekaman membedakan pengusul Bimo dan pihak yang menyetujui, Dita. Catatan awal tentang usul membaca dan kartu sudah benar, sehingga tidak ditukar.
+**Kunci: A.** Dalam P lawan Q, Ana dan Cici memilih P. Dalam Q lawan R, Ana dan Beni memilih Q. Dalam R lawan P, Beni dan Cici memilih R. Hasil berputar, sehingga tidak ada satu yang mengalahkan keduanya.
 
-## 72. Sulit
+## 66. Sulit — ID 39772
 
-Tujuh anggota semuanya wajib memilih tepat satu dari dua usul, A atau B. Empat yang sudah memilih memberi A 2 dan B 2. Tiga suara belum diketahui. Aturan memilih usul dengan suara lebih banyak, tanpa mengubah empat suara lama. Kesimpulan yang dapat dipastikan ialah ....
+Empat anggota harus menyetujui rumusan akhir. Ana dan Beni menyetujui versi 1. Versi 2 menambah kewajiban membawa bahan dari rumah. Cici dan Danu menyetujui versi 2; Ana belum membaca perubahan dan Beni belum memastikan bahan tersedia. Catatan yang tepat ialah ...
 
-A. A atau B masih dapat menang; sekurangnya dua dari tiga suara tersisa menentukan pemenang
-B. B sudah pasti menang karena suara yang belum diketahui harus dihitung sebagai penyeimbang
-C. A sudah pasti menang karena tiga suara tersisa belum dicatat sebagai B
-D. hasil akhir masih dapat seri karena tiga suara tersisa mungkin membagi sama banyak
+- **A.** keempatnya sudah setuju versi 2 karena setiap orang setuju suatu versi
+- **B.** versi 2 disetujui Cici dan Danu; persetujuan Ana dan Beni untuk versi 2 belum ada
+- **C.** Ana dan Beni telah menyatakan menolak versi 2
+- **D.** versi 1 memperoleh empat persetujuan karena versi 2 disetujui dua orang lain
 
-**Kunci: A.** Tiga suara tersisa dibagi ke dua pilihan; paling sedikit satu pilihan memperoleh dua. Jika A mendapat dua atau tiga, A menang; jika B mendapat dua atau tiga, B menang. Tidak ada seri akhir karena total tujuh suara, dan belum diketahui ke mana tiga suara diberikan.
+**Kunci: B.** Versi 2 mengubah kewajiban, sehingga persetujuan versi lama tidak otomatis mencakupnya. Cici dan Danu telah menyetujui versi baru. Ana dan Beni belum memberi persetujuan, tetapi juga belum dinyatakan menolak.
 
-## 73. Sulit
+## 67. Sulit — ID 39774
 
-Kelompok ingin satu rencana yang tetap dapat dijalankan baik hujan maupun tidak, tanpa mengganti kegiatan. P: menggambar di teras yang tidak terlindung. Q: membaca di aula yang dapat dipakai dalam kedua cuaca, tetapi kunci baru tersedia sesudah 09.30. R: membuat kartu di ruang kelas yang boleh dipakai sampai 09.30. Bahan semua kegiatan sudah tersedia. Kegiatan berlangsung 09.00–09.20. Rencana mana sudah memenuhi waktu serta kedua keadaan cuaca?
+Tiga tokoh perlu rapat 15 menit tanpa jeda. Pada gambar tercantum ketersediaan mereka. Jadwal harus selesai sebelum Danu memakai ruang model pukul 10.30. Mana waktu yang memenuhi?
 
-A. Q, karena tahan hujan membuat waktu tersedianya kunci tidak perlu diperiksa
-B. P dan Q, karena tempat R harus kosong sesudah 09.30
-C. P, karena satu keadaan cuaca yang baik cukup menjamin kedua keadaan
-D. R; waktunya cukup dan tempatnya dapat digunakan dalam kedua cuaca
 
-**Kunci: D.** P belum menjamin kegiatan ketika hujan. Q sesuai cuaca tetapi belum dapat diakses pada 09.00. R memakai ruang kelas dan selesai 09.20 sebelum batas 09.30; bahannya tersedia. Jadi R memenuhi seluruh informasi yang diperlukan.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-067-v1.png)
 
-## 74. Sulit
 
-Daftar bicara awal Ana–Beni–Cici–Danu. Aturan: setiap orang tetap mendapat satu giliran; orang yang belum siap boleh pindah tepat ke belakang satu orang berikutnya. Ana meminta pindah ke belakang Beni. Sesudah urutan baru terbentuk, Cici meminta pindah ke belakang Danu. Siapa mendapat giliran kedua dan ketiga?
 
-A. Ana kedua, Cici ketiga
-B. Beni kedua, Cici ketiga
-C. Cici kedua, Ana ketiga
-D. Ana kedua, Danu ketiga
+- **A.** 10.10–10.25
+- **B.** 10.00–10.15
+- **C.** 10.15–10.30
+- **D.** 10.05–10.20
 
-**Kunci: D.** Perubahan pertama membuat Beni–Ana–Cici–Danu. Perubahan kedua membuat Beni–Ana–Danu–Cici. Jadi Ana kedua dan Danu ketiga; perubahan kedua tidak mengembalikan urutan awal atau menghilangkan giliran Cici.
+**Kunci: A.** Ketiganya baru sama-sama tersedia pada 10.10, saat Beni siap. Waktu bersama berakhir 10.25, saat Cici harus selesai. Rentang itu tepat 15 menit dan berakhir sebelum giliran Danu.
 
-## 75. Sulit
+## 68. Sulit — ID 39776
 
-Kriteria awal memilih tempat: muat enam orang dan biaya paling banyak 4 kupon. A muat 6/biaya 4, B muat 8/biaya 5, C muat 5/biaya 3. Kelompok kemudian sepakat boleh memakai 5 kupon, tetapi tetap perlu enam tempat. Seorang anak berkata “Sekarang semua tempat memenuhi.” Perbaikannya ialah ....
+Aturan permainan kelas: satu kartu per anak. Jika pemenang putaran pertama seri, hanya dua permainan itu masuk putaran kedua, semua lima anak memilih lagi. Hasil pertama A 2, B 2, C 1. Pada putaran kedua satu pemilih A pindah ke B, pemilih C beralih ke A, sisanya tetap. Hasil akhir?
 
-A. hanya A memenuhi karena perubahan batas biaya tidak pernah boleh berlaku
-B. B dan C memenuhi; A gugur karena biayanya di bawah batas baru
-C. A dan B memenuhi; C tetap kurang kapasitas meskipun biayanya sesuai
-D. semua memenuhi karena satu perubahan syarat menghapus syarat lainnya
 
-**Kunci: C.** B menjadi layak setelah batas biaya naik. A tetap layak karena 4 tidak melebihi 5. C masih hanya memuat 5 orang, sementara syarat 6 tidak diubah. Perubahan satu kriteria tidak menghapus kriteria lain.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-068-v1.png)
 
-## 76. Sulit
 
-Agar semua dapat memahami usul, kelompok memilih bahan penjelasan. Ana dapat memakai teks besar atau audio; Beni dapat memakai teks kecil/besar tetapi tidak audio; Cici hanya dapat memakai audio; Danu dapat memakai ketiganya. Teks kecil memerlukan 1 kupon, teks besar 2, audio 2. Satu bahan dapat digunakan beberapa anak. Pilihan dengan biaya paling sedikit yang memberi cara sesuai bagi semua ialah ....
 
-A. teks kecil dan besar, total 3 kupon, karena menyediakan dua ukuran
-B. teks kecil dan audio, total 3 kupon
-C. audio saja, total 2 kupon, karena melayani tiga anak
-D. teks besar dan audio, total 4 kupon, sebagai biaya paling sedikit
+- **A.** A dan B tetap 2–2 karena pemilih C tidak boleh ikut lagi
+- **B.** A mendapat 3, B 2 karena perubahan pilihan lama tidak mengurangi kartu A
+- **C.** C otomatis terpilih karena tidak seri pada putaran pertama
+- **D.** B mendapat 3 kartu dan A 2; C bukan pilihan putaran kedua
 
-**Kunci: B.** Cici mewajibkan audio 2 kupon. Beni masih membutuhkan teks, dengan pilihan termurah teks kecil 1 kupon. Ana dapat memakai audio dan Danu keduanya, sehingga total 3 cukup. Teks besar+audio juga mencakup semua tetapi biayanya 4; dua teks tanpa audio belum melayani Cici.
+**Kunci: D.** A mula-mula memiliki dua, kehilangan satu dan memperoleh satu dari C: tetap dua. B memiliki dua ditambah satu dari A: tiga. Total lima dan C tidak ikut sebagai pilihan putaran kedua.
 
-## 77. Sulit
+## 69. Sulit — ID 39778
 
-Delapan anggota masing-masing memberi satu kartu. Sebelum pemeriksaan, kotak berisi A 5 dan B 5. Ditemukan dua kartu tambahan dari tamu; belum diketahui pilihan pada kedua kartu itu. Tidak ada kesalahan lain. Sesudah dua kartu tamu dikeluarkan, kemungkinan hasil delapan anggota ialah ....
+Ketua menyatakan, “Semua peserta yang diam pukul 09.00 sudah setuju pada A saat itu.” Dari catatan berikut, mana contoh tandingan yang benar-benar membantah pernyataan itu?
 
-A. B pasti menang karena membuang dua kartu selalu mengurangi A
-B. A dapat menang, B dapat menang, atau seri; semuanya masih mungkin
-C. hasil pasti seri 4–4 karena dua kartu yang dibuang wajib berbeda
-D. A pasti menang karena lima kartu A mula-mula sudah tercatat
+- **A.** Danu diam pukul 09.00, tetapi pilihan saat itu belum diketahui
+- **B.** Beni berbicara pukul 09.00 dan belum memilih A
+- **C.** Cici diam pukul 09.00, persetujuan tertulis A telah dikirim sebelum itu
+- **D.** Ana diam pukul 09.00 karena belum memilih, baru setuju A pukul 09.10 setelah penjelasan
 
-**Kunci: B.** Jika kartu tamu keduanya A, hasil anggota A 3–B 5; jika keduanya B, A 5–B 3; jika satu tiap pilihan, A 4–B 4. Jadi kemenangan salah satu atau seri sama-sama mungkin. Tidak ada keterangan yang mewajibkan dua tamu memilih sama atau berbeda.
+**Kunci: D.** Ana termasuk peserta diam dan saat itu belum memilih; persetujuan setelah penjelasan tidak berlaku surut. Danu belum diketahui pilihannya, Beni tidak diam, Cici telah setuju.
 
-## 78. Sulit
+## 70. Sulit — ID 39780
 
-Kelompok memilih antara poster dan kartu. Syarat bersama: tidak membeli bahan baru DAN semua anggota dapat mengikuti petunjuk. Semula poster diperkirakan memerlukan bahan baru; sesudah diperiksa ternyata cukup bahan sisa. Petunjuk poster masih tulisan kecil yang belum diperiksa aksesnya. Kartu sudah memenuhi dua syarat. Apa dampak data baru itu?
+Pilihan tempat untuk permainan model harus cukup untuk enam peserta DAN mendapat izin. P cukup tetapi permintaan izinnya belum dijawab. Q berizin tetapi hanya cukup empat. R cukup dan berizin. Mana hasil penyaringan?
 
-A. biaya poster sudah sesuai; akses dianggap ikut terpenuhi karena bahan yang dibutuhkan sudah cukup
-B. dugaan biaya poster tetap berlaku meskipun pemeriksaan berbeda; kartu tetap memenuhi dua syarat
-C. hambatan biaya poster terjawab, tetapi akses petunjuknya masih perlu diperiksa; belum cukup menyatakan kedua usul sama-sama memenuhi
-D. biaya poster sudah sesuai, tetapi aksesnya pasti gagal karena belum pernah diperiksa; kartu tetap layak
 
-**Kunci: C.** Perubahan data hanya menyelesaikan satu pertimbangan pada poster, yaitu bahan. Akses tulisan kecil belum diketahui, sehingga tidak otomatis lolos atau gagal. Status kartu tetap memenuhi dua syarat karena tidak ada informasi baru yang mengubahnya. Membahas lagi tidak berarti mengarang persetujuan maupun kelayakan penuh.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-070-v1.png)
 
-## 79. Sulit
 
-Tersedia 12 menit tanggapan untuk Ana, Beni, Cici. Aturan yang disepakati: penuhi kebutuhan minimum tiap orang, lalu bagi semua sisa sama rata. Minimum awal Ana 1, Beni 2, Cici 3 menit. Sebelum pembagian dijalankan, Beni menjelaskan kebutuhannya kini 5 menit dan kelompok menerima perubahan itu. Dengan aturan pembagian tetap, waktu akhir Ana/Beni/Cici ialah ....
 
-A. 3, 4, 5 menit
-B. 2, 6, 4 menit
-C. 4, 5, 3 menit
-D. 1, 5, 6 menit
+- **A.** P dan R memenuhi karena belum ada penolakan P
+- **B.** Q dan R memenuhi karena sudah berizin
+- **C.** R memenuhi; P belum dapat dipastikan; Q gagal pada kapasitas
+- **D.** hanya P memenuhi karena menunggu jawaban berarti berizin
 
-**Kunci: B.** Minimum terbaru 1+5+3=9, menyisakan 3 dari 12. Setiap orang mendapat tambahan 1, sehingga 2/6/4. Pembagian 3/4/5 masih memakai kebutuhan awal dan tidak cukup bagi Beni. Pembagian 1/5/6 atau 4/5/3 menghabiskan waktu tetapi tidak membagi sisa sama rata di atas minimum terbaru.
+**Kunci: C.** R memenuhi kedua syarat. P belum diketahui status izinnya; Q tidak memenuhi kapasitas meskipun sudah berizin. Belum memperoleh jawaban tidak sama dengan memperoleh izin.
 
-## 80. Sulit
+## 71. Sulit — ID 39782
 
-Agar boleh dipakai dalam kegiatan, alat harus disetujui pemilik DAN memenuhi salah satu hal: sudah diperiksa guru ATAU dipakai dengan pendamping. P: izin ada, belum diperiksa, pendamping ada. Q: izin belum ada, sudah diperiksa, pendamping ada. R: izin ada, belum diperiksa, pendamping tidak ada. Alat yang memenuhi rumusan ialah ....
+Catatan awal: Lala mengusulkan membaca berpasangan, Bimo kartu pertanyaan. Catatan tambahan salah menyebut Lala menolak kartu, Dita mengusulkan pencatatan hasil. Rekaman menunjukkan Lala ingin menggabungkan kedua kegiatan; Bimo mengusulkan pencatatan hasil dan Dita menyetujui. Dua koreksi yang perlu ialah ...
 
-A. P dan Q
-B. P saja
-C. P dan R
-D. Q dan R
+- **A.** ubah tanggapan Lala menjadi penggabungan dan pengusul pencatatan menjadi Bimo
+- **B.** ubah pengusul pencatatan menjadi Bimo, tetap sebut Lala menolak kartu
+- **C.** ubah tanggapan Lala menjadi penggabungan, tetapi pertahankan Dita sebagai pengusul pencatatan
+- **D.** tukar kedua pengusul pada catatan awal dan biarkan tambahan
 
-**Kunci: B.** P memiliki izin serta jalur pendamping, jadi memenuhi. Q tidak mempunyai izin walaupun dua keadaan lain terpenuhi. R mempunyai izin tetapi tidak memenuhi pemeriksaan maupun pendamping. Salah satu pilihan dalam kurung tetap harus disertai izin pemilik.
+**Kunci: A.** Catatan awal telah benar. Dua kesalahan ada pada tanggapan Lala dan siapa membuat saran pencatatan. Dita adalah penyetuju, bukan pengusul tambahan.
 
-## 81. Sulit
+## 72. Sulit — ID 39784
 
-Kelompok ingin menggabungkan dua usul yang benar-benar sama pelaksanaannya. P: setiap anak membaca satu kartu lalu menuliskan jawabannya. Q: setiap anak membaca satu kartu lalu menjawab dengan cara lisan atau tulisan pilihannya. R: setiap anak membaca satu kartu lalu mencatat jawabannya dalam tulisan. Jika belum ada ketentuan lain, pasangan yang dapat digabung tanpa mengubah cara menjawab ialah ....
+Tujuh peserta wajib memilih satu permainan A atau B. Empat kartu sudah dihitung: A dua, B dua. Tiga kartu lain belum diketahui. Pemenang adalah yang memperoleh lebih banyak kartu. Apa yang masih mungkin?
 
-A. semua sama karena jumlah kartu yang dibaca sama
-B. P dan Q; kata pilihan tidak mengubah bentuk jawaban yang diperbolehkan
-C. Q dan R; semua jawaban lisan pasti merupakan tulisan
-D. P dan R; Q menyediakan pilihan lisan yang tidak dinyatakan pada P/R
+- **A.** A atau B dapat menang, tidak mungkin seri jika semua tujuh kartu dihitung
+- **B.** A pasti menang karena tiga kartu belum tercatat memilih B
+- **C.** B pasti menang karena kartu tersisa digunakan sebagai penyeimbang
+- **D.** hasil akhir bisa seri jika tiga kartu terbagi sama banyak
 
-**Kunci: D.** P/R sama-sama mewajibkan jawaban tertulis sesudah membaca satu kartu. Q membuka pilihan lisan, sehingga orang yang menjawab lisan mengikuti Q namun belum mengikuti P/R. Kesamaan bagian membaca tidak membuat keseluruhan aturan sama.
+**Kunci: A.** Tiga adalah bilangan ganjil: pembagiannya antara A dan B selalu 0/3 atau 1/2 atau 2/1 atau 3/0. Karena awal 2–2, salah satu mendapat lebih banyak, tetapi belum diketahui siapa.
 
-## 82. Sulit
+## 73. Sulit — ID 39786
 
-Rencana diskusi terdiri dari menjelaskan P, menjelaskan Q, memberi tanggapan terhadap masing-masing sesudah penjelasannya, lalu membandingkan keduanya setelah dua tanggapan selesai. Mana urutan yang sah walaupun berbeda dari kebiasaan menjelaskan semua usul lebih dahulu?
+Kegiatan model berlangsung 09.00–09.20 dan harus dapat dilakukan baik hujan maupun cerah. P menggambar di teras tanpa pelindung. Q membaca di aula terlindung, tetapi baru boleh dipakai setelah 09.30. R membuat kartu di ruang dalam yang boleh digunakan sampai 09.30 dan tidak terpengaruh hujan. Bahan semua tersedia. Mana rencana sesuai?
 
-A. jelaskan P → tanggapi P → jelaskan Q → tanggapi Q → bandingkan
-B. jelaskan P → jelaskan Q → bandingkan → tanggapi P → tanggapi Q
-C. jelaskan Q → tanggapi Q → bandingkan → jelaskan P → tanggapi P
-D. jelaskan P → tanggapi Q → jelaskan Q → tanggapi P → bandingkan
+- **A.** P, karena dapat digunakan jika cerah
+- **B.** Q, karena terlindung meskipun baru tersedia setelah kegiatan
+- **C.** P dan Q, karena sama-sama dapat memenuhi salah satu syarat
+- **D.** R, ruang sesuai kedua cuaca dan cukup waktunya
 
-**Kunci: A.** Syarat hanya mewajibkan tiap tanggapan sesudah penjelasan usulnya dan perbandingan sesudah kedua tanggapan. Kunci memenuhi seluruh hubungan walaupun tanggapan P mendahului penjelasan Q. Pilihan lain menanggapi yang belum dijelaskan atau membandingkan sebelum semua tanggapan selesai.
+**Kunci: D.** P tidak menjamin kegiatan saat hujan. Q melampaui awal kegiatan karena belum tersedia. R cocok bagi kedua cuaca dan dapat selesai 09.20 sebelum batas 09.30.
 
-## 83. Sulit
+## 74. Sulit — ID 39788
 
-Pukul 09.00 rapat menyetujui taman. Rekaman berikutnya hilang. Catatan yang ditandatangani semua anggota pukul 09.20 menyebut kelas sebagai pengganti taman. Foto papan pukul 09.10 masih menampilkan taman, tetapi papan tidak diperbarui selama rapat. Apa yang dapat dipastikan tanpa mengisi bagian yang hilang?
+Urutan awal Ana–Beni–Cici–Danu. Peserta yang belum siap boleh bertukar posisi tepat dengan satu peserta berikutnya. Ana meminta pindah ke belakang Beni. Setelah itu Cici meminta pindah ke belakang Danu. Siapa urutan kedua dan ketiga?
 
-A. kelas pasti disetujui sejak 09.00 karena catatan akhir memuat kelas
-B. taman masih keputusan akhir 09.20 karena foto papan lebih jelas daripada catatan yang ditandatangani
-C. perubahan pasti dibahas setelah 09.10 karena foto papan pada 09.10 masih menampilkan taman
-D. paling lambat 09.20 kelas sudah disetujui sebagai pengganti; foto papan lama belum memastikan kapan perubahan dibahas
 
-**Kunci: D.** Persetujuan tercatat 09.20 memastikan status akhir pada waktu itu. Foto papan tidak membatasi waktu pembahasan karena papan diketahui tidak diperbarui. Kita belum dapat memastikan perubahan sebelum atau sesudah 09.10, dan keputusan awal 09.00 tetap taman sebagai riwayat.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-074-v1.png)
 
-## 84. Sulit
 
-Survei awal kepada empat dari delapan anggota menghasilkan A 3 dan B 1. Pada rapat kemudian, delapan anggota memberi suara baru; hasilnya belum dihitung. Ketua menyatakan A sudah menang karena survei awal. Penilaian yang tepat ialah ....
 
-A. hasil rapat cukup memakai angka survei karena orang yang pernah ditanya tidak boleh mengubah pilihan
-B. A sudah pasti menang karena tiga dari empat jawaban lama cukup mewakili delapan suara baru
-C. survei hanya menjelaskan empat jawaban awal; hasil delapan suara baru masih perlu dihitung
-D. B sudah pasti menang karena suara anggota yang tidak disurvei dianggap kebalikan survei
+- **A.** Ana kedua, Cici ketiga
+- **B.** Beni kedua, Cici ketiga
+- **C.** Cici kedua, Ana ketiga
+- **D.** Ana kedua, Danu ketiga
 
-**Kunci: C.** Survei mencakup empat jawaban awal, sedangkan pemilihan baru melibatkan delapan anggota. Bahkan pilihan lama mereka belum dinyatakan tetap. Delapan suara baru perlu dihitung, bukan diisi dengan dugaan dari sampel atau larangan berganti pilihan yang tidak pernah dibuat.
+**Kunci: D.** Perubahan pertama menghasilkan Beni–Ana–Cici–Danu. Perubahan kedua menghasilkan Beni–Ana–Danu–Cici. Jadi urutan kedua Ana dan ketiga Danu.
 
-## 85. Sulit
+## 75. Sulit — ID 39790
 
-Penjajakan membolehkan dukungan ganda. Daftar: Ana mendukung P/Q, Beni P, Cici Q, Danu P/Q. Kelompok kemudian sepakat pemilihan akhir harus tepat satu pilihan tiap orang dan tidak boleh menebak pilihan mereka. Apa yang diperlukan sebelum hasil akhir dapat dihitung?
+Tiga tempat model mempunyai kapasitas dan biaya pada gambar. Syarat awal: muat minimal enam peserta dan biaya paling banyak 4 kupon. Kelompok kemudian menaikkan batas biaya menjadi 5 kupon, kapasitas tetap. Mana yang memenuhi kedua syarat terbaru?
 
-A. hitung P 3 dan Q 3 langsung sebagai enam suara dari empat pemilih akhir
-B. minta Ana dan Danu menentukan satu pilihan; pilihan tunggal Beni/Cici dapat dipakai jika mereka menegaskan tetap
-C. hapus semua dukungan Ana/Danu lalu nyatakan dua suara tersisa mewakili seluruh kelompok
-D. hitung dukungan pertama Ana sebagai P dan Danu sebagai Q tanpa meminta pilihan mereka
 
-**Kunci: B.** Penjajakan P/Q tidak menunjukkan satu pilihan akhir bagi Ana/Danu. Beni/Cici sudah memberi satu pilihan, tetapi penegasan menjaga bahwa jawaban lama memang dipakai pada tahap baru. Urutan penulisan bukan urutan kesukaan; menghapus dua orang atau menggandakan suaranya tidak memenuhi aturan satu suara tiap anggota.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-075-v1.png)
 
-## 86. Sulit
 
-Rencana 1 memakai meja sekolah tanpa biaya; semua setuju. Rencana 2 menambahkan kain milik Dita. Dita hanya mengizinkan kain dipakai di dalam ruangan, sementara rencana 2 tertulis untuk halaman. Belum ada persetujuan lain dari Dita. Apa yang perlu diperbaiki sebelum menyebut rencana 2 siap dijalankan?
 
-A. ganti bahan tambahan tanpa menanyakan izin pemilik pengganti lalu catat rencana 2 siap
-B. tetap di halaman dan sebut izin Dita terpenuhi karena hanya sebagian kain terkena lantai
-C. pindahkan kain ke halaman dengan mengandalkan persetujuan rencana 1 saja
-D. ubah tempat sesuai izin atau bahas alternatif kain dengan izin yang tepat; persetujuan rencana 1 belum mencakup tambahan ini
+- **A.** A saja
+- **B.** B dan C
+- **C.** A dan B
+- **D.** A, B dan C
 
-**Kunci: D.** Tambahan benda pribadi membawa batas izin yang belum dipenuhi oleh tempat halaman. Persetujuan rencana 1 tidak otomatis mengizinkan penggunaan baru. Bagian lama yang sah tetap dapat diakui sambil membahas tambahan yang bermasalah.
+**Kunci: C.** A muat enam dan biaya empat. B muat delapan dan biaya lima, sehingga kini memenuhi. C biaya tiga tetapi hanya muat lima, tetap gagal kapasitas enam. Naiknya biaya tidak mengubah batas kapasitas.
 
-## 87. Sulit
+## 76. Sulit — ID 39792
 
-Kelompok memilih lokasi yang dapat dimasuki seluruh anggota dan selesai menyiapkannya paling lambat 09.20. Kegiatan dimulai 09.30. P mempunyai pintu sempit; perbaikannya perlu 30 menit. Q sudah dapat diakses, tetapi kuncinya baru tiba 09.25. R dapat diakses; setelah kunci tiba 09.00, penataan perlu 15 menit. Pemeriksaan dilakukan 09.00 dan alat R sudah tersedia. Pilihan yang memenuhi kesepakatan tanpa mengabaikan salah satu anggota ialah ....
+Kelompok menyediakan tiga jenis penjelasan: teks kecil 1 kupon, teks besar 2, audio 2. Setiap jenis bisa digunakan beberapa anak. Gambar menunjukkan kebutuhan para peserta. Pilihan paling murah yang dapat melayani semua adalah ...
 
-A. R, karena aksesnya sesuai dan siap 09.15 sebelum batas persiapan
-B. Q, karena kunci tiba sebelum kegiatan sehingga batas persiapan tidak perlu dipakai
-C. P dan Q, karena mempunyai kemungkinan dipakai setelah 09.20
-D. P, karena perbaikan selesai tepat saat kegiatan 09.30 walaupun melewati batas persiapan
 
-**Kunci: A.** R sudah dapat diakses dan penataannya selesai 09.15. P baru selesai 09.30, melewati batas persiapan 09.20. Q baru memperoleh kunci 09.25, juga terlambat untuk batas itu meskipun sebelum kegiatan. Semua syarat waktu serta akses harus dipenuhi bersama.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-076-v1.png)
 
-## 88. Sulit
 
-Ana bersedia menyusun alat jika Beni membantu memeriksa. Beni bersedia memeriksa jika ada pendamping yang mengenal alat selama 10 menit pertama. Danu mengenal alat tetapi baru datang sesudah 10 menit pertama. Cici mengenal alat dan hadir dari awal sampai akhir. Semua setuju tugas pendamping dapat diisi siapa pun yang memenuhi syarat itu. Susunan yang memenuhi rangkaian kesediaan tanpa mengubah syarat ialah ....
 
-A. Ana menyusun, Beni memeriksa, Cici mendampingi 10 menit pertama
-B. Ana menyusun, Beni memeriksa, Danu mendampingi sesudah 10 menit pertama sebagai pengganti waktu awal
-C. Beni hanya menjadi pendamping bagi dirinya sendiri sehingga tidak ada pendamping lain pada 10 menit pertama
-D. Ana menyusun sendiri; kesediaan Beni dianggap tidak diperlukan walaupun Ana mensyaratkannya
+- **A.** audio saja, 2 kupon
+- **B.** teks kecil dan audio, 3 kupon
+- **C.** teks kecil dan besar, 3 kupon
+- **D.** teks besar dan audio, 4 kupon
 
-**Kunci: A.** Cici tersedia pada awal serta mengenal alat, jadi memenuhi kebutuhan pendamping. Dengan pendamping itu Beni bersedia memeriksa, sehingga syarat Ana untuk menyusun juga terpenuhi. Danu datang terlalu lambat untuk bagian awal, dan menghilangkan Beni atau pendamping memutus rangkaian kesediaan.
+**Kunci: B.** Cici hanya dapat memakai audio, sehingga audio wajib. Beni membutuhkan teks; teks kecil termurah. Ana dapat memakai audio dan Danu dapat memakai keduanya. Total minimum dua ditambah satu sama dengan tiga kupon.
 
-## 89. Sulit
+## 77. Sulit — ID 39794
 
-Ada dua peran, pembaca dan pencatat, masing-masing satu anak yang berbeda. Ana bersedia membaca atau mencatat. Beni hanya bersedia mencatat. Cici hanya bersedia membaca, tetapi tidak hadir pada hari pertama. Pada hari kedua semua hadir. Tanpa memaksa pilihan peran, apa perubahan pilihan susunan dari hari pertama ke hari kedua?
+Dalam pemilihan permainan, delapan anggota masing-masing memberi satu kartu. Kotak awal berisi 5 kartu A dan 5 kartu B. Dua kartu berasal dari tamu, tetapi pilihan keduanya belum diketahui. Setelah dua kartu tamu dikeluarkan, kemungkinan hasilnya adalah ...
 
-A. dari satu susunan menjadi tiga: Ana–Beni, Cici–Ana, atau Cici–Beni, dengan urutan pembaca–pencatat
-B. tetap satu karena Beni selalu harus dipilih ketika ia hadir
-C. dari satu menjadi dua karena Ana tidak boleh tetap menjadi pembaca setelah Cici hadir
-D. menjadi empat karena Ana dapat sekaligus membaca dan mencatat
+- **A.** A pasti menang karena awalnya mempunyai lima kartu
+- **B.** A menang, B menang, atau seri; ketiganya masih mungkin
+- **C.** B pasti menang karena kartu tamu selalu berasal dari A
+- **D.** pasti seri 4–4 karena kartu tamu wajib berbeda
 
-**Kunci: A.** Hari pertama hanya Ana membaca dan Beni mencatat. Hari kedua pembaca Ana dapat dipasangkan dengan Beni; pembaca Cici dapat dipasangkan dengan Ana atau Beni. Satu anak tidak boleh mengisi kedua peran. Jadi ada tiga susunan yang sesuai, tanpa kewajiban memilih Beni setiap saat.
+**Kunci: B.** Jika kedua kartu tamu memilih A, hasil 3–5. Jika kedua memilih B, hasil 5–3. Jika masing-masing satu, hasil 4–4. Tanpa mengetahui kartu tamu, semua tiga hasil masih mungkin.
 
-## 90. Sulit
+## 78. Sulit — ID 39796
 
-Anggota menyetujui waktu 09.00 atau 10.00 dan memberi wakil wewenang memilih salah satunya, tanpa wewenang mengubah tempat aula. Wakil boleh meminta Rani menyampaikan hasil pilihannya, tetapi Rani tidak boleh mengubah isi. Wakil memilih 10.00. Dalam pesan, Rani menulis 11.00 di kelas. Perbaikan mana tepat berdasarkan batas wewenang yang diberikan?
+Kedua usul harus memenuhi syarat: tanpa bahan baru dan petunjuk dapat digunakan semua anggota. Poster semula dianggap membutuhkan bahan baru; pemeriksaan membuktikan bahan sisa cukup. Petunjuk poster berupa tulisan kecil dan belum diperiksa aksesnya. Kartu sudah memenuhi dua syarat. Apa pembaruan statusnya?
 
-A. kembalikan hanya tempat menjadi aula; 11.00 tetap sah karena Rani menyampaikan atas permintaan wakil
-B. kembalikan hanya waktu menjadi 10.00; kelas otomatis sah karena tempat tidak disebut dalam pilihan waktu
-C. kembalikan pesan menjadi 10.00 di aula; kewenangan menyampaikan tidak mencakup mengganti waktu atau tempat
-D. ubah menjadi 09.00 di kelas karena anggota pernah menyetujui 09.00 sebelum wakil memilih
+- **A.** poster dan kartu pasti sama-sama memenuhi karena bahan poster cukup
+- **B.** dugaan biaya lama tetap berlaku walaupun pemeriksaan membuktikan lain
+- **C.** biaya poster sudah memenuhi; akses petunjuk perlu diperiksa, sedangkan kartu tetap memenuhi kedua syarat
+- **D.** poster pasti gagal akses karena belum diperiksa
 
-**Kunci: C.** Pilihan wakil 10.00 berada dalam mandat, dan tempat tetap aula. Rani hanya meneruskan hasil, sehingga dua perubahan pada pesan tidak berwenang. Memilih ulang 09.00 atau mengganti hanya satu unsur belum memulihkan hasil yang benar.
+**Kunci: C.** Temuan menyelesaikan masalah bahan poster. Akses tulisan belum diketahui, tidak otomatis sesuai ataupun gagal. Status kartu tetap berdasarkan dua kriteria yang sudah dipenuhi.
 
-## 91. Sulit
+## 79. Sulit — ID 39798
 
-Rapat Senin menyepakati taman. Pada Selasa kelompok menulis: “Jika taman ditutup Rabu, pindah ke kelas; jika tetap buka, taman tetap dipakai.” Rabu pagi taman ditutup selama satu jam, tetapi sudah buka kembali sebelum waktu kegiatan. Kelompok hanya menambahkan bahwa yang diperiksa adalah keadaan pada waktu kegiatan, bukan sebelumnya. Keputusan yang berlaku saat kegiatan ialah ....
+Waktu tanggapan 12 menit untuk Ana, Beni dan Cici. Aturan: penuhi minimum masing-masing, lalu bagi sisa sama rata. Minimum awal 1, 2, 3 menit; sebelum pembagian, Beni memerlukan 5 menit dan kelompok menyetujui perubahan. Berapa jatah akhir Ana, Beni, Cici?
 
-A. taman, sebab pada waktu yang dijadikan patokan taman sudah buka
-B. belum pernah ada keputusan tentang tempat karena aturan Selasa bersyarat
-C. dua tempat wajib dipakai karena kelas pernah disebut sebagai pengganti
-D. kelas, karena taman pernah tutup pada hari Rabu meskipun sudah buka pada waktu patokan
 
-**Kunci: A.** Patokan yang disepakati adalah keadaan taman ketika kegiatan. Saat itu taman buka, jadi cabang taman tetap berlaku. Penutupan satu jam sebelumnya tidak mengaktifkan cabang kelas pada waktu lain setelah patokan dijelaskan. Usul pengganti bersyarat bukan kewajiban memakai dua tempat.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-079-v1.png)
 
-## 92. Sulit
 
-Kesepakatan: jika hujan, gunakan aula apabila izin aula sudah ada; jika hujan tetapi izin belum ada, tunda kegiatan. Jika tidak hujan, gunakan halaman. Pagi ini hujan dan izin aula baru berlaku mulai siang, sedangkan kegiatan dijadwalkan pagi. Tindakan yang mengikuti keputusan untuk pagi ini ialah ....
 
-A. gunakan halaman karena aula belum boleh dipakai pagi
-B. anggap tidak ada keputusan tentang hujan karena izinnya belum berlaku
-C. gunakan aula pagi karena izin siang sama dengan izin untuk setiap waktu
-D. tunda sesuai cabang hujan tanpa izin yang sudah berlaku
+- **A.** 3, 4, 5 menit
+- **B.** 2, 6, 4 menit
+- **C.** 4, 5, 3 menit
+- **D.** 1, 5, 6 menit
 
-**Kunci: D.** Saat kegiatan pagi, hujan terjadi dan izin aula belum berlaku. Itu memenuhi cabang penundaan. Izin yang baru berlaku siang tidak mengizinkan penggunaan pagi, dan halaman hanya dipilih pada keadaan tidak hujan.
+**Kunci: B.** Minimum sekarang 1+5+3=9, menyisakan 12−9=3 menit. Dibagi tiga masing-masing tambah satu, sehingga 2,6,4 menit. Jatah itu memenuhi minimum terbaru dan pembagian sisa yang disepakati.
 
-## 93. Sulit
+## 80. Sulit — ID 39800
 
-Lila mendukung membaca tetapi menunda persetujuan tempat sampai pintu diperiksa. Pintu kemudian dinyatakan sesuai. Lila berkata, “Aksesnya sudah sesuai, tetapi aku masih perlu tahu apakah tempat itu tersedia pada jam kita.” Ringkasan manakah mengubah keterangannya secara keliru?
+Alat model boleh digunakan dengan dua syarat: izin pemilik wajib ada; selain itu, alat sudah diperiksa guru atau dipakai bersama pendamping. Data P, Q, R pada gambar. Mana yang memenuhi?
 
-A. pertanyaan akses Lila sudah dijawab, tetapi ketersediaan waktu masih belum jelas baginya
-B. dukungan Lila terhadap kegiatan membaca sudah disampaikan sebelum pintu diperiksa
-C. setelah pintu sesuai, Lila menyetujui tempat tanpa memerlukan keterangan waktu lagi
-D. Lila belum memberi persetujuan lengkap terhadap tempat meskipun satu kekhawatirannya terjawab
 
-**Kunci: C.** Pemeriksaan pintu menjawab akses, tetapi Lila menambahkan bahwa waktu masih perlu diketahui. Jadi belum ada persetujuan tempat tanpa syarat. Tiga ringkasan lain menjaga perbedaan dukungan kegiatan, informasi akses, dan persetujuan tempat.
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-080-v1.png)
 
-## 94. Sulit
 
-Dalam musyawarah, dua alasan dipertimbangkan. Rani berkata, “Paling murah belum tentu cocok jika ada anggota tidak dapat ikut.” Tono berkata, “Bisa diikuti semua belum tentu cukup jika biayanya melewati dana.” Dana 4 kupon. P biaya 3 tetapi satu anggota tidak dapat ikut. Q biaya 5 dan semua dapat ikut. R biaya 4 dan semua dapat ikut. Kesimpulan mana menggunakan kedua alasan secara bersama?
 
-A. P dipilih karena keberatan Rani hanya berlaku ketika biaya lebih dari 4
-B. R memenuhi dua pertimbangan; P/Q masing-masing menunjukkan mengapa satu pertimbangan saja belum cukup
-C. P/Q sama-sama memenuhi karena setiap usul cukup menjawab salah satu pembicara
-D. Q dipilih karena keberatan Tono tidak berlaku pada kegiatan yang dapat diikuti semua
+- **A.** P dan Q
+- **B.** P saja
+- **C.** P dan R
+- **D.** Q dan R
 
-**Kunci: B.** Alasan Rani menahan pilihan P yang murah tetapi tidak dapat diikuti semua. Alasan Tono menahan Q yang inklusif tetapi melewati dana. R tepat 4 dan semua dapat ikut, sehingga memenuhi keduanya. Menggabungkan pertimbangan berbeda dari memilih salah satunya saja.
+**Kunci: B.** P berizin dan memiliki pendamping. Q tidak berizin meski dua syarat lain tersedia. R berizin tetapi belum diperiksa dan tidak didampingi. Jadi P satu-satunya yang memenuhi rumusan.
 
-## 95. Sulit
+## 81. Sulit — ID 39802
 
-Dua kelompok mencoba tata letak meja yang berbeda. Kelompok 1 memakai tata A di ruang sejuk. Kelompok 2 memakai tata B di ruang panas. Kelompok 1 selesai lebih cepat. Seorang anak menyimpulkan tata A pasti penyebabnya. Pertanyaan mana paling membantu menguji kesimpulan itu?
+Usul P: tiap peserta membaca satu kartu lalu menulis jawaban. Q: membaca satu kartu lalu boleh menjawab lisan atau tulisan. R: membaca satu kartu lalu mencatat jawaban tertulis. Pasangan mana dapat digabung tanpa mengubah cara menjawab?
 
-A. bagaimana hasil jika kedua tata dicoba dalam kondisi ruang yang sebanding dan tugas sama?
-B. bagaimana jika tata A dipakai lagi di ruang sejuk dan tata B di ruang panas, lalu selisih yang sama dianggap membuktikan tata satu-satunya penyebab?
-C. apakah semua anggota kelompok 1 sudah menyukai tata A sebelum mencoba, tanpa membandingkan hasil pada kondisi sebanding?
-D. apakah suhu ruang saja cukup dianggap tidak berpengaruh tanpa melakukan pemeriksaan lain?
+- **A.** P dan Q
+- **B.** Q dan R
+- **C.** P, Q dan R semuanya sama
+- **D.** P dan R
 
-**Kunci: A.** Selain tata meja, kondisi ruang juga berbeda. Perbandingan dengan tugas serta kondisi sebanding membantu menilai hubungan tata dengan hasil. Mengulang dua kondisi yang tetap berbeda belum memisahkan pengaruhnya; kesukaan awal dan anggapan suhu tidak berpengaruh juga belum menjadi pengujian yang sepadan.
+**Kunci: D.** P dan R sama-sama menetapkan jawaban tertulis. Q menambah pilihan lisan, sehingga orang yang memilih lisan dapat mengikuti Q tetapi tidak memenuhi P atau R.
 
-## 96. Sulit
+## 82. Sulit — ID 39804
 
-Sebelum keputusan, tiap anggota perlu memperoleh isi usul terbaru, memahami rinciannya, lalu mendapat kesempatan menanggapi. Empat anggota telah menyelesaikan tiga tahap untuk versi 1. Ema baru menerima versi 1 dan belum memahami. Saat itu versi 2 hanya mengubah tempat; waktu dan bahan tetap. Apa tindak lanjut yang menjaga bagian lama sekaligus tidak melewati bagian baru?
+Rencana rapat menetapkan tiap usul ditanggapi setelah usul itu dijelaskan. Perbandingan akhir dilakukan setelah kedua tanggapan selesai. Mana urutan yang memenuhi, meskipun tidak semua penjelasan diletakkan di awal?
 
-A. beri tanggapan hanya kepada Ema; empat anggota lain sudah menanggapi versi 1 sehingga tidak perlu mengetahui tempat baru
-B. jelaskan versi 2 kepada empat anggota saja; Ema dianggap memahami karena telah menerima versi 1
-C. jelaskan perubahan tempat kepada semua; bantu Ema memahami rincian lain yang belum dipahami, lalu beri kesempatan menanggapi versi 2
-D. ulang seluruh tahap versi 1 kepada empat anggota, lalu putuskan versi 2 tanpa menjelaskan perubahan tempat
+- **A.** jelaskan P → tanggapi P → jelaskan Q → tanggapi Q → bandingkan
+- **B.** jelaskan P → jelaskan Q → bandingkan → tanggapi P → tanggapi Q
+- **C.** jelaskan Q → tanggapi Q → bandingkan → jelaskan P → tanggapi P
+- **D.** jelaskan P → tanggapi Q → jelaskan Q → tanggapi P → bandingkan
 
-**Kunci: C.** Empat anggota sudah mempunyai informasi lama, tetapi belum tempat baru pada versi 2. Ema masih membutuhkan bantuan pemahaman rincian lama dan perubahan baru. Kesempatan menanggapi perlu berhubungan dengan isi terbaru yang dipahami, bukan digantikan tanggapan versi 1 atau penerimaan bahan semata.
+**Kunci: A.** Setiap tanggapan pada kunci terjadi setelah penjelasan usulnya. Perbandingan berada di akhir setelah kedua tanggapan. Tidak ada syarat semua penjelasan harus mendahului semua tanggapan.
 
-## 97. Sulit
+## 83. Sulit — ID 39806
 
-Ana sudah menyetujui rencana akhir: tempat kelas, waktu 10.00, bahan kain. Masih perlu persetujuan Beni tentang kain, Cici tentang kelas, dan Danu tentang 10.00. Beni boleh menyetujui kain untuk dirinya, tetapi mandat Cici kepadanya hanya untuk aula. Ema mendapat mandat Cici untuk kelas dan Danu untuk 10.00. Rani mendapat mandat Beni untuk kain, tetapi mandat Danu kepadanya hanya 11.00. Tiap orang yang dihubungi dapat menjawab seluruh unsur dalam mandatnya. Bila semuanya menjawab setuju, siapa paling sedikit perlu dihubungi untuk melengkapi persetujuan yang kurang?
+Dalam permainan rapat rekaan, pukul 09.00 disepakati kegiatan P. Rekaman berikutnya hilang. Catatan yang disetujui seluruh anggota pukul 09.20 mengganti P dengan Q. Foto papan 09.10 masih berisi P, tetapi papan tidak pernah diperbarui selama rapat. Apa yang dapat dipastikan?
 
-A. dua orang: Beni bersama Rani, karena keduanya membawa mandat dari anggota lain
-B. tiga orang wajib: Beni, Ema, Rani, karena satu mandat tidak dapat mencakup dua anggota
-C. satu orang: Beni, karena pernah mendapat mandat Cici untuk suatu tempat
-D. dua orang: Ema bersama Beni, atau Ema bersama Rani
+- **A.** Q pasti sudah disetujui sejak 09.00 karena tercatat di akhir
+- **B.** P tetap keputusan pukul 09.20 karena foto papan menunjukkan P
+- **C.** Q pasti baru dibahas sesudah 09.10 karena papan saat itu masih menampilkan P
+- **D.** Q telah disetujui sebagai pengganti paling lambat 09.20; waktu pembahasan perubahan belum dapat ditentukan dari foto papan lama
 
-**Kunci: D.** Ema dapat mengesahkan kelas untuk Cici dan 10.00 untuk Danu. Kain untuk Beni dapat dikonfirmasi kepada Beni sendiri atau Rani sesuai mandatnya. Jadi dua kontak cukup dengan dua pasangan itu. Beni tidak berwenang menyetujui kelas atas nama Cici karena mandatnya hanya aula; Rani tidak berwenang mengesahkan 10.00 untuk Danu karena mandat waktunya hanya 11.00. Satu orang belum mencakup seluruh bagian yang kurang.
+**Kunci: D.** Persetujuan akhir membuktikan Q sudah disepakati pada 09.20. Papan yang tidak diperbarui tidak menunjukkan kapan perubahan terjadi. Riwayat keputusan P pada 09.00 tetap benar.
 
-## 98. Sulit
+## 84. Sulit — ID 39808
 
-Pemilihan berlangsung bertahap. Kegiatan membaca menang 4–3 atas melukis. Tempat baru boleh dipilih dari yang sesuai untuk kegiatan pemenang. Aula hanya boleh untuk melukis; kelas dan teras boleh untuk membaca. Dalam penjajakan sebelum penyaringan, aula mendapat 4 dukungan, kelas 2, teras 1. Kelompok belum memilih lagi sesudah memeriksa izin. Apa yang dapat dinyatakan?
+Dalam penjajakan permainan, empat dari delapan anggota ditanya: 3 menyukai A, 1 B. Kemudian semua delapan anggota memberikan pilihan baru, belum dihitung. Ketua mengumumkan A menang berdasarkan penjajakan. Apa yang harus diperiksa?
 
-A. melukis menggantikan membaca karena aula tidak boleh untuk membaca
-B. kelas otomatis terpilih karena setelah aula dikeluarkan 2 dukungannya selalu berarti keputusan akhir
-C. membaca sudah terpilih; tempat masih perlu dipilih antara kelas dan teras, tanpa memakai 4 dukungan aula sebagai izin
-D. membaca di aula sudah menjadi keputusan karena aula memperoleh dukungan tempat terbanyak
+- **A.** gunakan empat jawaban awal karena orang yang pernah ditanya tidak boleh berubah pikiran
+- **B.** anggap A sudah pasti menang dengan tiga jawaban awal
+- **C.** hitung delapan kartu baru; penjajakan hanya menunjukkan empat jawaban awal
+- **D.** anggap B pasti menang karena empat orang lain dianggap memilih kebalikan penjajakan
 
-**Kunci: C.** Tahap kegiatan telah selesai memilih membaca. Aula tidak sesuai izin untuk kegiatan itu sehingga tidak masuk pilihan tahap tempat. Penjajakan lama belum menjadi pemilihan baru antara kelas/teras; pendukung aula belum memberikan pilihan barunya. Karena itu tempat belum ditetapkan dan hasil kegiatan tidak dibalik untuk menyesuaikan aula.
+**Kunci: C.** Pilihan baru diberikan oleh delapan peserta. Tidak diketahui pilihan baru mereka, termasuk yang telah ditanya sebelumnya. Penjajakan tidak menetapkan hasil tahap yang berbeda.
 
-## 99. Sulit
+## 85. Sulit — ID 39810
 
-Kelompok hendak memilih dua kegiatan berbeda dengan total paling banyak 7 kupon. Kegiatan P membaca biaya 2, Q menggambar biaya 4, R bercerita biaya 3, S membuat kartu biaya 5. Mereka sepakat sedikitnya satu dari dua kegiatan harus menggunakan gambar, yaitu Q atau S. Selain itu membaca P wajib disertakan karena menjadi tujuan pertemuan. Semua pasangan yang memenuhi ialah ....
+Penjajakan permainan membolehkan memilih beberapa usul: Ana P/Q, Beni P, Cici Q, Danu P/Q. Pada putaran akhir tiap orang harus memilih tepat satu, tanpa menebak. Apa yang diperlukan?
 
-A. P+Q saja karena biaya tepat 7 selalu dilarang
-B. P+Q, P+R, dan P+S
-C. Q+R saja
-D. P+Q dan P+S
+- **A.** jumlahkan P tiga dan Q tiga sebagai enam pilihan akhir dari empat orang
+- **B.** minta Ana dan Danu memilih satu; pastikan Beni dan Cici menegaskan pilihan tunggalnya untuk putaran akhir
+- **C.** hapus suara Ana dan Danu lalu hitung dua orang saja sebagai hasil lengkap
+- **D.** tetapkan P untuk Ana dan Q untuk Danu berdasarkan urutan penulisan
 
-**Kunci: D.** P wajib. Pasangannya harus Q atau S agar ada kegiatan bergambar, sehingga P+Q biayanya 6 dan P+S 7, keduanya tidak melebihi 7. P+R tidak memenuhi unsur gambar; Q+R tidak memuat P. Batas paling banyak mengizinkan tepat 7.
+**Kunci: B.** Dua dukungan tidak menunjukkan satu pilihan akhir. Ana dan Danu harus memilih satu. Beni dan Cici perlu memastikan pilihan lama memang digunakan pada tahap akhir agar semua empat pilihan sah.
 
-## 100. Sulit
+## 86. Sulit — ID 39812
 
-Tiga anggota mencari cara membacakan karya. Ana setuju jika nama penulis disebut. Beni setuju jika tiap penulis boleh memilih membaca sendiri atau dibacakan dengan izinnya. Cici setuju jika semua karya mendapat kesempatan yang sama panjang. Rencana awal menyebut nama penulis dan memberi 2 menit tiap karya, tetapi mewajibkan semua dibacakan ketua. Perbaikan terkecil yang memenuhi ketiganya ialah ....
+Rencana 1 memakai meja sekolah tanpa biaya dan telah disepakati. Rencana 2 menambah kain milik Dita, tetapi kegiatan ditulis untuk tempat terbuka. Dita hanya mengizinkan kain digunakan di dalam ruangan. Bagaimana meninjau rencana baru?
 
-A. perpanjang karya ketua menjadi 4 menit dan anggap pilihan cara membaca tidak diperlukan
-B. pertahankan ketua sebagai satu-satunya pembaca; hapus nama agar waktu tiap karya tetap sama
-C. pertahankan penyebutan nama dan 2 menit; beri penulis pilihan membaca sendiri atau diwakili dengan izin
-D. beri pilihan cara membaca, tetapi hanya karya yang dibaca sendiri mendapat 2 menit
+- **A.** tetap gunakan kain di luar karena rencana 1 sudah disetujui
+- **B.** ganti kain dengan barang milik orang lain tanpa menanyakan izin
+- **C.** anggap izin Dita tidak diperlukan karena hanya sebagian kain dipakai
+- **D.** bahas perubahan tempat sesuai izin atau bahan pengganti yang diizinkan sebelum menetapkan rencana 2
 
-**Kunci: C.** Rencana awal sudah memenuhi nama dan durasi sama, tetapi belum memberi pilihan cara penyampaian. Mengganti kewajiban dibacakan ketua dengan pilihan penulis menutup satu kekurangan itu sambil menjaga dua syarat yang sudah dipenuhi. Pilihan lain menghilangkan atau melanggar syarat lain.
+**Kunci: D.** Rencana 2 menambah benda pribadi dan batas penggunaannya. Kesepakatan lama tidak mencakup perubahan tersebut. Penyesuaian harus menghormati izin pemilik dan dibahas bersama.
+
+## 87. Sulit — ID 39814
+
+Model kegiatan harus dapat digunakan semua tokoh dan selesai disiapkan paling lambat menit 20. Kegiatan dimulai menit 30. Pada menit 0, model P belum sesuai kebutuhan akses dan penyesuaian memerlukan 30 menit; Q sesuai akses tetapi baru tersedia menit 25; R sesuai akses, tersedia sejak menit 0 dan memerlukan penataan 15 menit. Mana pilihan layak?
+
+- **A.** R karena siap pada menit 15 dan memenuhi akses
+- **B.** Q karena tersedia sebelum menit 30 walau melewati batas persiapan
+- **C.** P karena selesai saat mulai menit 30
+- **D.** P dan Q karena bisa digunakan setelah menit 20
+
+**Kunci: A.** R memenuhi akses dan selesai ditata pada menit 15, sebelum batas 20. P baru selesai menit 30, Q baru tersedia menit 25. Keduanya melewati tenggat persiapan.
+
+## 88. Sulit — ID 39816
+
+Ana bersedia menyusun alat apabila Beni memeriksa. Beni bersedia memeriksa apabila ada pendamping lain yang mengenal alat selama 10 menit pertama. Danu mengenal alat tetapi baru hadir setelah 10 menit; Cici mengenal alat dan hadir sepanjang kegiatan. Mana susunan memenuhi rangkaian syarat?
+
+- **A.** Ana menyusun, Beni memeriksa, Cici mendampingi selama 10 menit pertama
+- **B.** Ana menyusun, Beni memeriksa, Danu mendampingi setelah 10 menit pertama
+- **C.** Beni memeriksa tanpa pendamping lain dan dianggap memenuhi syaratnya sendiri
+- **D.** Ana menyusun sendirian tanpa pemeriksaan Beni
+
+**Kunci: A.** Cici tersedia pada waktu awal dan memenuhi pengetahuan yang diperlukan. Beni dengan pendamping Cici memenuhi syarat memeriksa, sehingga syarat Ana untuk menyusun juga terpenuhi.
+
+## 89. Sulit — ID 39818
+
+Dua peran untuk dua orang berbeda: pembaca lalu pencatat. Ana bersedia keduanya; Beni hanya mencatat; Cici hanya membaca dan baru hadir hari kedua. Berapa susunan pada hari pertama dan kedua?
+
+
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-089-v1.png)
+
+
+
+- **A.** 1 lalu 3: Ana–Beni, kemudian Ana–Beni, Cici–Ana, atau Cici–Beni
+- **B.** tetap 1 karena Beni harus selalu mencatat ketika hadir
+- **C.** 1 lalu 2 karena Ana tidak boleh membaca saat Cici hadir
+- **D.** 1 lalu 4 karena Ana dapat sekaligus menjadi pembaca dan pencatat
+
+**Kunci: A.** Hari pertama pembaca Ana, pencatat Beni. Hari kedua Ana tetap bisa membaca dengan Beni, atau Cici membaca dengan Ana maupun Beni sebagai pencatat. Tidak boleh merangkap dua peran.
+
+## 90. Sulit — ID 39820
+
+Anggota mengizinkan wakil memilih pukul 09.00 atau 10.00, tempat tetap aula. Wakil menetapkan 10.00 dan meminta Rani menyampaikan tanpa mengubah isi. Pesan Rani tertulis 11.00 di kelas. Apa koreksinya?
+
+- **A.** ubah hanya tempat menjadi aula, pertahankan 11.00
+- **B.** ubah hanya waktu menjadi 10.00 dan pertahankan kelas
+- **C.** ubah menjadi 10.00 di aula sesuai pilihan wakil yang sah
+- **D.** ubah menjadi 09.00 di kelas karena 09.00 pernah termasuk pilihan
+
+**Kunci: C.** Wakil boleh memilih waktu dalam dua opsi dan memilih 10.00. Tempat tidak dapat diubah oleh wakil ataupun penyampai. Rani hanya berwenang meneruskan hasil, sehingga kedua unsur pesan perlu diperbaiki.
+
+## 91. Sulit — ID 39822
+
+Rencana permainan menetapkan P pada keadaan tersedia dan Q bila P tidak tersedia pada waktu kegiatan. P sempat ditahan lebih awal, tetapi telah tersedia kembali sebelum waktu yang menjadi patokan. Q hanya pengganti bersyarat. Mana pilihan yang berlaku?
+
+- **A.** P, karena P tersedia pada waktu yang disepakati sebagai patokan
+- **B.** Q, karena P sempat tidak tersedia lebih awal
+- **C.** keduanya harus dipakai karena P dan Q disebut dalam rencana
+- **D.** belum ada keputusan karena rumusan bersyarat tidak memilih apa pun
+
+**Kunci: A.** Syarat diperiksa pada waktu kegiatan, bukan waktu sebelumnya. P sudah tersedia saat itu sehingga berlaku cabang P. Q diperlukan hanya jika P tidak tersedia pada saat patokan.
+
+## 92. Sulit — ID 39824
+
+Kesepakatan: jika hujan dan izin aula berlaku saat kegiatan, gunakan aula; jika hujan dan izin belum berlaku, tunda; jika cerah, gunakan halaman. Pagi ini hujan, izin aula baru berlaku siang, kegiatan dijadwalkan pagi. Mana keputusan untuk pagi ini?
+
+- **A.** gunakan aula pagi karena ada izin untuk siang
+- **B.** gunakan halaman karena aula belum boleh digunakan pagi
+- **C.** anggap belum ada keputusan tentang hujan
+- **D.** tunda kegiatan sesuai cabang hujan dan izin belum berlaku
+
+**Kunci: D.** Keadaan hujan dan belum berlakunya izin pada waktu pagi memenuhi cabang penundaan. Izin siang tidak berlaku pada pagi, sedangkan halaman dipakai pada keadaan cerah.
+
+## 93. Sulit — ID 39826
+
+Lila mendukung kegiatan membaca tetapi belum menyetujui tempat. Pemeriksaan akses menyatakan tempat sesuai. Lila berkata, “Aksesnya sudah sesuai. Aku masih perlu tahu apakah waktunya tersedia.” Ringkasan mana keliru?
+
+- **A.** Lila mendukung kegiatan membaca sebelum tempat diperiksa
+- **B.** akses sudah terjawab, ketersediaan waktu belum jelas bagi Lila
+- **C.** Lila sudah menyetujui tempat tanpa memerlukan informasi waktu
+- **D.** persetujuan lengkap tentang tempat belum diberikan oleh Lila
+
+**Kunci: C.** Lila secara jelas masih membutuhkan informasi waktu. Memenuhi satu syarat belum mengubah persetujuan bersyarat menjadi persetujuan lengkap.
+
+## 94. Sulit — ID 39828
+
+Rani mengingatkan bahwa kegiatan murah belum layak jika ada anggota tidak dapat ikut. Tono mengingatkan kegiatan yang dapat diikuti semua harus tetap sesuai dana. Dana 4 kupon. Gambar menunjukkan tiga usul. Mana penilaian yang menggunakan kedua alasan?
+
+
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-094-v1.png)
+
+
+
+- **A.** P dipilih sebab murah meski satu anggota tidak dapat ikut
+- **B.** R memenuhi biaya dan partisipasi; P gagal partisipasi, Q melebihi biaya
+- **C.** Q dipilih sebab semua ikut meski melebihi dana
+- **D.** P dan Q sama-sama memenuhi karena masing-masing menjawab satu alasan
+
+**Kunci: B.** P berbiaya tiga tetapi tidak mencakup semua peserta. Q mencakup semua tetapi biaya lima. R mencakup semua dan biaya empat, tepat batas. Kedua pertimbangan dipenuhi bersama.
+
+## 95. Sulit — ID 39830
+
+Dua kelompok mencoba pola meja model. Kelompok 1 menggunakan pola A dan mendapat petunjuk lengkap; kelompok 2 pola B tetapi petunjuknya belum lengkap. Kelompok 1 lebih cepat selesai. Pertanyaan apa membantu menilai apakah pola meja penyebab perbedaan?
+
+- **A.** bagaimana hasil jika kedua pola dicoba dengan tugas dan kelengkapan petunjuk yang sebanding?
+- **B.** bagaimana jika ulangi A dengan petunjuk lengkap dan B dengan petunjuk belum lengkap lalu anggap selisih disebabkan pola saja?
+- **C.** apakah anggota kelompok 1 sejak awal menyukai bentuk A tanpa membandingkan kondisi?
+- **D.** apakah perbedaan petunjuk boleh dianggap tidak berpengaruh tanpa pemeriksaan?
+
+**Kunci: A.** Ada dua faktor berbeda, pola dan kelengkapan petunjuk. Perbandingan dengan tugas serta petunjuk yang sebanding lebih membantu menilai pengaruh pola. Hasil awal belum menentukan satu penyebab.
+
+## 96. Sulit — ID 39832
+
+Syarat keputusan: semua memperoleh usul terbaru, memahami, lalu memperoleh kesempatan menanggapi. Empat anggota menyelesaikan tiga tahap untuk versi 1. Ema baru menerima versi 1 dan belum memahami. Versi 2 hanya mengubah tempat; waktu dan bahan tetap. Apa langkah yang diperlukan?
+
+- **A.** beri hanya Ema kesempatan menanggapi karena anggota lain pernah menanggapi versi 1
+- **B.** jelaskan versi 2 kepada empat anggota saja karena Ema telah menerima versi 1
+- **C.** jelaskan perubahan tempat kepada semua, bantu Ema memahami rincian, lalu beri kesempatan semua menanggapi versi 2
+- **D.** ulang pembahasan versi 1 dan tetapkan versi 2 tanpa menyampaikan perubahan tempat
+
+**Kunci: C.** Empat anggota memahami rincian lama tetapi perlu mengetahui perubahan dan menanggapi versi 2. Ema membutuhkan bantuan pemahaman tambahan. Persetujuan atau tanggapan perlu sesuai isi terbaru.
+
+## 97. Sulit — ID 39834
+
+Rencana akhir permainan: tempat kelas, waktu 10.00, bahan kain. Persetujuan yang masih kurang: Beni tentang kain, Cici tentang kelas, Danu tentang 10.00. Beni dapat menjawab untuk dirinya; perwakilan yang diberi mandat tertera pada kartu. Jika semua yang diminta menyetujui sesuai mandatnya, berapa orang paling sedikit dan siapa?
+
+
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-097-v1.png)
+
+
+
+- **A.** satu: Beni karena memiliki mandat Cici untuk suatu tempat
+- **B.** dua: Beni dan Rani karena keduanya bisa menjawab persetujuan kain
+- **C.** tiga wajib: Beni, Ema, Rani karena satu orang tidak boleh menjawab dua mandat
+- **D.** dua: Ema dengan Beni, atau Ema dengan Rani
+
+**Kunci: D.** Ema berwenang menjawab kelas untuk Cici dan 10.00 untuk Danu. Kain untuk Beni dapat dijawab Beni sendiri atau Rani dengan mandat yang sesuai. Mandat aula atau 11.00 bukan persetujuan tempat/waktu akhir. Tidak satu pun mencakup semua tiga unsur.
+
+## 98. Sulit — ID 39836
+
+Permainan kelas memilih bacaan atau lukisan. Bacaan terpilih 4–3. Tahap berikut memilih tempat yang diizinkan untuk bacaan; aula hanya untuk lukisan, kelas dan teras diizinkan untuk bacaan. Penjajakan tempat lama aula 4, kelas 2, teras 1. Belum ada pilihan baru. Apa statusnya?
+
+- **A.** lukisan mengganti bacaan karena aula hanya untuk lukisan
+- **B.** kelas langsung terpilih karena setelah aula disaring mempunyai dua suara lama
+- **C.** bacaan sudah terpilih; tempat masih harus dipilih dari kelas atau teras
+- **D.** bacaan di aula sudah ditetapkan karena aula memperoleh empat dukungan lama
+
+**Kunci: C.** Kemenangan tahap kegiatan tetap berlaku. Aula tidak cocok dengan kegiatan pemenang sehingga harus dikeluarkan dari pilihan tempat. Dukungan penjajakan lama tidak menggantikan pilihan baru antara dua tempat yang diizinkan.
+
+## 99. Sulit — ID 39838
+
+Kelompok harus memilih dua kegiatan berbeda, biaya total paling banyak 7 kupon. Membaca P wajib karena tujuan pertemuan. Sedikitnya satu kegiatan bergambar, yaitu Q atau S. Gambar memuat biaya seluruh pilihan. Semua pasangan yang memenuhi adalah ...
+
+
+![Ilustrasi soal](gambar/revisi-panc3-musyawarah-099-v1.png)
+
+
+
+- **A.** P+Q saja karena biaya tepat 7 tidak diperbolehkan
+- **B.** P+Q, P+R dan P+S
+- **C.** Q+R saja
+- **D.** P+Q dan P+S
+
+**Kunci: D.** P harus ada. Untuk kegiatan bergambar pilih Q atau S. Biaya P+Q=2+4=6 dan P+S=2+5=7, keduanya tidak melebihi batas. P+R tidak bergambar; Q+R tidak memuat P.
+
+## 100. Sulit — ID 39840
+
+Ana setuju jika nama setiap penulis disebut; Beni jika penulis boleh membaca sendiri atau diwakili dengan izin; Cici jika durasi setiap karya sama. Rencana awal menyebut nama, memberi dua menit tiap karya, tetapi semua wajib dibacakan ketua. Revisi minimum yang memenuhi ketiganya?
+
+- **A.** beri karya ketua empat menit karena ia membacakan semua karya
+- **B.** hapus nama penulis, pertahankan ketua sebagai satu-satunya pembaca
+- **C.** pertahankan nama dan dua menit; beri penulis pilihan membaca sendiri atau diwakili dengan izin
+- **D.** beri pilihan cara baca, tetapi hanya yang membaca sendiri mendapat dua menit
+
+**Kunci: C.** Dua syarat sudah dipenuhi, nama dan durasi. Satu perubahan pada cara membaca memberi pilihan penulis tanpa menghilangkan dua syarat yang sudah sesuai.

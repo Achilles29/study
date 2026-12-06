@@ -30,3 +30,11 @@
 5. [smp7-tahap4-seni-tari-04.png](gambar/smp7-tahap4-seni-tari-04.png).
 
 [Kembali ke mata pelajaran](../README.md).
+
+
+<!-- shared-language-20261204-276 -->
+
+## Sinkronisasi ID bersama — tahap 276
+
+1. 60 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 40 baris lain tidak berubah pada tahap ini. Kumulatif 60 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-276.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

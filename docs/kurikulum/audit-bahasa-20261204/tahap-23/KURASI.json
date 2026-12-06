@@ -1,0 +1,312 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "9e8902bd452f0e260b9556847239557f21fc859636f82281b09b07fa7e15cd4e",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_review_extent": "Read all 100 previous prompts, four options, keys, explanations, and twelve story-sequence cards. Numerous original prompts ask what happens next from an incomplete story, assume a verse or recording not supplied, or repeat the same pattern with changed nouns. The revisions supply the actual mini-story, written original verse, caption or spoken utterance. Distinguish a caption from an assumption about the stylized icon. Skills include character, object, location, sequence, refrain, main event, dialogue, possession, correction, completing a verse with stated constraints, matching short text to pictures and distinguishing stated and unstated information. 28 oral stimuli added, four with pictures.",
+  "audio": {
+    "manifest_sha256": "25a59737c79bb49b828bd23ceb2d9781c06bb1a6b311cffa061f8ba2d583f940",
+    "review_sha256": "d35902cdc58952b8a1e0004af2304a1d45e501478edf359d45c824dca3afc3b0",
+    "mp3_files": 28,
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "recognizer_review": {
+      "status": "semantic_review_passed",
+      "audio_manifest_sha256": "25a59737c79bb49b828bd23ceb2d9781c06bb1a6b311cffa061f8ba2d583f940",
+      "transcript_sha256": "95cc72fa009053d82d29358e8444782cbbe9f4cd09432fd0e152d9b511c189cd",
+      "clips": 28,
+      "reviewed_all_transcripts": true,
+      "human_listening_claim": false,
+      "refined_numbers": [
+        1,
+        61,
+        88,
+        97
+      ],
+      "refined_again": [],
+      "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+      "voice_license": {
+        "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+        "trainer_url": "https://brycebeattie.com/files/tts/",
+        "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+        "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Same LJSpeech medium model as stage17; no Lessac clips used."
+      },
+      "checks": [
+        {
+          "number": 1,
+          "sha256": "5a001e106d09e12fec7f7679d40a41e6930910937534230d738fafcba70b615d",
+          "transcript": "I plant a seed, then I give it water.",
+          "answer": "B",
+          "note": "Plant seed, then give water; card B shows water caption.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 4,
+          "sha256": "e495a28743ffaaff0be6fe40400d1f6400e284adefe3851ab650920b5560274b",
+          "transcript": "I take out my ball, I play with it, then I put it in my bag.",
+          "answer": "C",
+          "note": "Ball out, play, put in bag; last card C.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 7,
+          "sha256": "b261fe35563611ded7377c8e5a9d285596addabe60b5087de5d884eb35c17cc4",
+          "transcript": "I find a toy. I play with it. Then I put it on the shelf.",
+          "answer": "on the shelf",
+          "note": "Toy found, played with, then on shelf.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 10,
+          "sha256": "ef8c366b38996335514a76111e69fee1521385ce6a4740499d7ab8dc30355873",
+          "transcript": "I put on my shoes before I go outside.",
+          "answer": "A",
+          "note": "Shoes put on before going outside; card A.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 13,
+          "sha256": "c96574a7213b1a6497e8cb123bc02b6b4d5f6131038391fdafb7f8d8a3e4c04b",
+          "transcript": "A little cat sits on a chair. The cat is black.",
+          "answer": "hitam",
+          "note": "Little cat black.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 16,
+          "sha256": "04b69027e1519ffe9ce1b1899c83ba8a590d1b84d3864fd3355c8c1d164021e7",
+          "transcript": "Lucy and her sister play in the yard.",
+          "answer": "saudara perempuannya",
+          "note": "Lucy and her sister in yard.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 19,
+          "sha256": "5edd40d4d53d8051c4476b8c16339f63fa3a7a4cdf3f8c16e78a7010686b53a0",
+          "transcript": "Tap the desk. Tap the desk. Now, clap your hands.",
+          "answer": "mengetuk meja",
+          "note": "Tap desk repeated twice before clap.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 22,
+          "sha256": "d18c2f35d18522c70c7f87302be807e7f4fa51ac2d2b01034e2018c1b86a0f48",
+          "transcript": "Tom sees a flower. He gives the flower to mom.",
+          "answer": "ibunya",
+          "note": "Flower given to Mum (recognizer spells mom).",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 25,
+          "sha256": "171b88320514ab330c8cec5e21a061c719ff0c249cc2aa6881daf2f20af0dea5",
+          "transcript": "Red leaf here. Green leaf there. Red leaf here.",
+          "answer": "Red leaf here.",
+          "note": "Red leaf here twice, green leaf there once.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 28,
+          "sha256": "b5d9dfc115f4baf30f6439470a7798e64697e1066b4356893e1f950fbe5493bd",
+          "transcript": "The kite is on the grass. Jack picks it up. He puts it in the box.",
+          "answer": "di dalam kotak",
+          "note": "Kite initially grass, picked up, placed in box.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 32,
+          "sha256": "8a74b7d6ef30f6d6c4f2d59ab4683358a1f0fc66466d6145553ce79d7057e68f",
+          "transcript": "Touch your nose, touch your ears, touch your nose again.",
+          "answer": "hidung",
+          "note": "Nose, ears, nose again.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 38,
+          "sha256": "705828a240a3fb4832b6c1fbc794c2de72be14567b65d812439146d4fe9b41ec",
+          "transcript": "a red ball rolls under the bench. Lucy picks up the ball. She smiles.",
+          "answer": "mengambil bola",
+          "note": "Red ball rolls under bench; Lucy picks it up.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 44,
+          "sha256": "c2e6a6bddc2ee6088f891b140ac028e01a1e7c3aa99e6b061ffacdd6eef33420",
+          "transcript": "Mom reads a story to Anna. Anna looks at the pictures.",
+          "answer": "Mum membaca, Anna melihat gambar.",
+          "note": "Mum reads to Anna; Anna looks at pictures.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 50,
+          "sha256": "6f43d003a06dd6ae6d5788eecf3b4fcda2ec2aaba2a40ea76c28743915b828c0",
+          "transcript": "My cat was on the chair. The cat jumps down. Now it sits under the chair.",
+          "answer": "under the chair",
+          "note": "Cat moves down from on chair to under chair.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 56,
+          "sha256": "3b7fad37520bb1c0f81a4e9a88ba6958915b5743d2525fd8d8e82a8ed266b0c9",
+          "transcript": "Red means \"stop\" in our game. Green means \"go.\" Red means \"stop.\"",
+          "answer": "red",
+          "note": "Game chant red stop, green go, red stop.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 60,
+          "sha256": "acccb9bc98724b9e3655cef94a379433b969b4a8130513e2ccedd27270af68ee",
+          "transcript": "I put the red pen in the bag. I put the blue pen on the desk. Then I closed the bag.",
+          "answer": "the red pen",
+          "note": "Red pen bag, blue pen desk, bag closed; tense recognition does not affect answer.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 61,
+          "sha256": "fe7b197ddaadea7e8e51f6efec4fff7c85bd31cdbbf700491967592223e12aa2",
+          "transcript": "Anna finds a blue kite. It is for her brother Ben. She gives the kite to Ben.",
+          "answer": "layang-layang itu untuk Ben, saudara Anna",
+          "note": "Blue kite for brother Ben, given to Ben.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 64,
+          "sha256": "8e75e3b4a6992834db02bbbc4330c57d2fe81b3683a80c93eacc90da30a9633f",
+          "transcript": "I see a cat by the door. No, it is a toy cat. My real cat is sleeping on the chair.",
+          "answer": "kucing di pintu adalah mainan, kucing di kursi sungguhan",
+          "note": "Toy cat by door, real cat sleeping on chair.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 67,
+          "sha256": "5f6fa06db16a57b995b678f83469e8d0f9fd631e9607b9c6b37293c0a21a8897",
+          "transcript": "One clap, one tap, one clap, one tap, now two claps at the end.",
+          "answer": "tepuk, ketuk, tepuk, ketuk; lalu dua tepuk",
+          "note": "Clap tap clap tap, then two claps.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 70,
+          "sha256": "ca13fa8a200596f3e4afe7d970f0f1d8186edc20c9c46ccc74d2ce2cb467c29f",
+          "transcript": "Ben has a red book and a blue book. He gives the red book to his sister. He keeps the blue book.",
+          "answer": "buku biru tetap; buku merah untuk saudaranya",
+          "note": "Red book given to sister; Ben keeps blue book.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 73,
+          "sha256": "c5c7cd930b5d84de8f13e4010044d0192129951bc24800105b5f9f1964bfb63c",
+          "transcript": "There is a yellow flower in the garden. Lucy draws it. She puts the picture on the wall.",
+          "answer": "gambar bunga, bukan bunga sungguhan",
+          "note": "Yellow flower drawn; picture put on wall.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 76,
+          "sha256": "d0f777da00f24ee331a80210337c9d4c561f58f5b08a2d7aff05075d1d32db2e",
+          "transcript": "wave your hands, clap your hands, keep your hands still, now wave your hands again.",
+          "answer": "melambaikan tangan",
+          "note": "Wave, clap, keep still, wave again.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 79,
+          "sha256": "7f0fb5467299997001049d5a343cfdaeaf52c20721885e637ae7bceb5ec5e153",
+          "transcript": "Max takes a toy car from the shelf. He puts the car on the desk. At the end, he puts it back on the shelf.",
+          "answer": "on the shelf",
+          "note": "Toy car from shelf to desk, then back on shelf.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 82,
+          "sha256": "9059bd3d6fb14dae9643bec845b903fc37407e1a4f8e314900b19f81d46894b9",
+          "transcript": "I am in the garden with my brother. He draws a tree. I draw a flower. We show our pictures to Grandma.",
+          "answer": "saudara menggambar pohon, pembicara bunga; kepada nenek",
+          "note": "Brother draws tree, speaker flower, both pictures shown to Grandma.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 85,
+          "sha256": "46b6c9fa48ec5bdf98a371ee40da18c4e781c1c8bf00c8da7b5303ff0027870a",
+          "transcript": "I see a small bird on the fence. It has blue wings. Then the bird flies away.",
+          "answer": "How old is the bird?",
+          "note": "Small bird on fence, blue wings, flies away; no age mentioned.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 88,
+          "sha256": "c301d1c9de8545a14be3b5f8bbe08a4f64b627a0a15ce7c4aa86b13634f075e1",
+          "transcript": "Lily sees two bags on the desk. The red bag is hers. The blue bag is Anna's. Lily takes her bag.",
+          "answer": "tas merah diambil; tas biru Anna tetap",
+          "note": "Lily red bag hers, Anna blue bag, Lily takes own bag.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 94,
+          "sha256": "84d544825ee90e4c640df8396f885dcac6f7b0a1c488ce78c29739a14092837b",
+          "transcript": "First, draw a red star. Sorry, draw a yellow star instead. Then draw a green leaf next to the star.",
+          "answer": "bintang kuning dengan daun hijau di sampingnya",
+          "note": "Red star corrected to yellow star, green leaf next to star.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 97,
+          "sha256": "c78ac373adff7b00fbe34221ecd54a2ddbf4db1c8164fb9a7b00e84865276d79",
+          "transcript": "Tom wants to see his friend in the morning. His friend says, \"See you this afternoon.\" Tom agrees.",
+          "answer": "siang atau sore hari ini",
+          "note": "Tom wants morning but agrees to this afternoon.",
+          "semantic_key_supported": true
+        }
+      ]
+    }
+  },
+  "images": {
+    "source_image_references": 12,
+    "kept_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "visual_review": "All12 cards opened and source/native pixels matched. Caption sequences: plant/water/flower, open/read/put away, wash hands/eat snack/put plate away, take out ball/play/put in bag, see bird/watch it fly/wave goodbye, take pencil/draw star/show picture, find toy/play/put on shelf, hear bell/close book/walk to door, see plant/fill cup/water plant, put on shoes/go outside/come home; first two repeated. Questions use caption, sequence or clear objects instead of assuming that differences in icon color convey a plot. No new images."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/1/3.%20Final%20Panduan%20Mata%20Pelajaran%20Bahasa%20Inggris_12_09_2025_Revisi%203.pdf",
+    "actually_read": "Prior Fase A optional oral introduction lines551–577 and918–924. Local semester2 topic3 songs and picture stories.",
+    "supplementary_sources": [
+      "https://learnenglishkids.britishcouncil.org/parents/helping-your-child/how-children-learn",
+      "https://learnenglishkids.britishcouncil.org/parents/helping-your-child/how-start-teaching-kids-english-home",
+      "https://learnenglishkids.britishcouncil.org/parents/helping-your-child/learning-english-through-sharing-rhymes",
+      "https://learnenglishkids.britishcouncil.org/parents/helping-your-child/pronunciation-activities"
+    ],
+    "supplementary_read": "Short, familiar, varied activities, repeated rhymes, action words, illustrated stories and oral chants. No existing song lyrics, questions or images copied.",
+    "limits": "English Fase A optional enrichment. Written verses are original; recordings are spoken word (not melody or singing). Actual singing and speaking practice still needed. Difficulty is editorial, not empirical competition calibration."
+  },
+  "selected_post_reading_corrections": {
+    "1": "Provide actual spoken first and second actions, use card caption.",
+    "11": "Describe visible flower rather than assume motion/growth shown.",
+    "27": "Ask recipient the picture is shown to, not who definitely looked.",
+    "33": "Distinguish placed objects and their locations.",
+    "54": "Ask explicitly preserved information, not unsupported claims about all preferences.",
+    "66": "Natural first-person ending with prior location stated.",
+    "69": "Compare wording of place phrases, not infer mutually exclusive actual locations.",
+    "76": "Provide all four spoken actions including a pause.",
+    "85": "Use question about initial location instead of assuming posture.",
+    "90": "Explicit replacement of second sentence.",
+    "94": "Wait for entire instruction before drawing.",
+    "95": "Correct meaning of has and ownership in explanation."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; 28 spoken stimuli added; 12 original picture references retained.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty retained. Whole bank remains pending."
+  ]
+}

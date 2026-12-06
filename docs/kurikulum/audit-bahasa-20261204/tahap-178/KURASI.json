@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "949369527b60f62fee1e7c19c1dd9115d52df0902a5e08fd07473c4099692dab",
+  "questions_read": 100,
+  "questions_reauthored": 47,
+  "questions_retained": 53,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "031d8eba3be76687998522b11a11f9de3b9ac870abcf3f3eba9b24a269e2a006",
+  "findings": "All 100 existing prompts, choices, keys, explanations, and both PNGs read. Preserve accurate, natural questions; revise template phrasing, unclear distractors and concrete device actions into school paper examples. #48 identical recording through two speakers not two different stories; #71 correct the explanation pointing to wrong option, replace button/lamp with static card comparison; #70 copy paper symbols not photography; #79 one shape change, #84 two samples do not establish universal rule; #88 non-destructive symbolic replacement; #90 sum of fictional numbers; #93 paper trace. No real system probing, access, collection or operation.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      31,
+      56
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      15,
+      33,
+      39,
+      64,
+      70,
+      88
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "81b7306d37fafbdf90962ecf7faf879a2ae7c6f22a14175cf5ba4f3b3b5dc98a",
+    "detached_media_sha256": "7dca94ce49f7eaa3e90de1427df77ae74dc4de1cf9479f0c9aa22d55073c9cbf",
+    "media_source_sha256": "d80839f6262b5a29199dc8ef94024780641f8c5700ba6c653eaf4d137b030208",
+    "media_native_sha256": "1c556268d1851d60b8df756469c4f0a4305f3b8f41e7c76d1c46b3f7f8e62474",
+    "media_design_sha256": "7a48bbef502b74aec78e48832d986cec0ff43bfb4905f13158da17d45ad08d80",
+    "visual_review": "Both original PNGs and six new paper tables individually inspected. Symbols, missing field, step order, and labels checked. Source/native pixels match; no old files removed.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/informatika-dan-literasi-digital.md",
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study",
+    "guide_read": "Local Fase A semester1 unit2 and original RESEARCH.md read. Prior KS1 reference and CS Unplugged Kidbots conceptual modeling, precise rules and prediction. No current statutory requirements asserted."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 one-stage concepts and basic rules, 30 comparisons and sequence constraints, 40 multistage operations, inverse reasoning, evidence bounds and finite symbolic puzzles",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,47 revised,53 retained. No new IDs.",
+    "Two original diagrams retained; six new diagrams. Original files preserved.",
+    "Abstract paper puzzles, no system testing or operation.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

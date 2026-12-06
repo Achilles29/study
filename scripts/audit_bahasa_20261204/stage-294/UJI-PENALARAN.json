@@ -1,0 +1,358 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "ea78f1f1079798e1d6416c304937f9df58ba02f2150dd8c643612eba40e601f4",
+  "scope": "All forty semantic checks; 35 original bounded aspects rerun excluding superseded #95. #61/79/95 independently checked with new models and all four option graphics verified.",
+  "original_verifier_sha256": "51b79ec54404d968799d472f989e35132bb55ae4337249c80b3a387778e2beb4",
+  "records": [
+    {
+      "number": 61,
+      "id": 43562,
+      "key": "A",
+      "answer": "[GAMBAR:1]",
+      "reason": "R known zero, P+Q=9 and Q=P+1 yields P4/Q5. Only original option A chart shows 4/5/0, D has unknown R. All four charts examined.",
+      "updated_model": {
+        "values": [
+          [
+            4,
+            5,
+            0
+          ]
+        ],
+        "correct_media_marker": 1
+      },
+      "old_model_not_applied": "New model; #95 protects group-level privacy and skips old individual-choice inference."
+    },
+    {
+      "number": 62,
+      "id": 43564,
+      "key": "D",
+      "answer": "Setiap kegiatan disukai minimal 12 peserta; kesukaan tiga penjawab tidak belum diketahui secara terpisah.",
+      "reason": "Twelve yes means likes both; three no may like only one or neither, so each category at least12, not exact.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 43566,
+      "key": "D",
+      "answer": "8 sampai 12; angka tepatnya belum dapat dipulihkan hanya dari ringkasan ini",
+      "reason": "Last two values6–8 yield sum12–16; remaining four sum24−last=8–12. Original endpoint examples both satisfy interval counts and total.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 43568,
+      "key": "D",
+      "answer": "Satu kartu tanpa nama dengan dua pertanyaan terpisah; sajikan ringkasan pasangan jawaban bersama guru.",
+      "reason": "One anonymous card with two independent questions preserves paired choices without name; separate totals cannot establish pair count, combined yes/no loses single choices.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 43570,
+      "key": "C",
+      "answer": "Timur 3/Barat 6/Selatan 4; Barat+Selatan seharusnya 10, bukan 9",
+      "reason": "Given total13 and exactly two pair sums correct, possibilities (3,6,4),(4,5,4),(4,6,3). Only first makes East minimum alone; West+South10.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 43572,
+      "key": "B",
+      "answer": "Tidak; P mengukur hari, Q mengukur durasi. Definisi harus disamakan terlebih dahulu.",
+      "reason": "P measures frequency days, Q duration minutes; same title does not mean same underlying question or category."
+    },
+    {
+      "number": 67,
+      "id": 43574,
+      "key": "B",
+      "answer": "satu gambar 2 jawaban; A 3 gambar penuh+setengah, B 5 penuh",
+      "reason": "At two per full symbol, A7=3.5 symbols and B10=5, both within limit. Other scales cannot satisfy exact values and space.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 43576,
+      "key": "D",
+      "answer": "R 4, P 7, Q 7; posisi lama P/Q belum diketahui, tetapi jumlah keduanya sama.",
+      "reason": "R known4, remaining two values7 both, so P/Q both7 even if original positions unknown.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 43578,
+      "key": "B",
+      "answer": "kolom pertama pasti cuaca; pilih kasus baru dengan angka lokasi berbeda dari pilihan agar dua kolom terakhir dapat dibedakan",
+      "reason": "Weather pattern1,2 matches first exported column; other original fields share pattern2,1. New row with distinct location and choice discriminates their order.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 43580,
+      "key": "B",
+      "answer": "Teras 4, pojok 5, taman 4; total 13.",
+      "reason": "Original5/4/3; move one from terrace to garden yields4/4/4 total12; add corner one gives4/5/4 total13.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 43582,
+      "key": "B",
+      "answer": "empat perubahan A ke B tanpa arah balik memang mungkin, tetapi bukan satu-satunya; dapat juga semua 20 berganti arah, jadi angka tepat 4 belum terbukti",
+      "reason": "Aggregate transitions either four A→B only or all12 A→B and all8 B→A; both give final8/12. Exact person transitions not known.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 43584,
+      "key": "B",
+      "answer": "Skala tampilan dapat berubah tanpa jumlah sumber berubah.",
+      "reason": "Changing visible axis range changes physical heights while numeric labels stay same; no new values implied by filter."
+    },
+    {
+      "number": 73,
+      "id": 43586,
+      "key": "A",
+      "answer": "tidak ada olahraga lain yang dapat melebihi sepak bola 4, tetapi satu di antaranya mungkin menyamai 4; sepak bola belum pasti terbanyak sendirian",
+      "reason": "Other six distributed positively across three sports; one can max6−1−1=4. Thus no exceed four but tie possible.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 43588,
+      "key": "A",
+      "answer": "Tempat yang Pernah Dikunjungi; delapan tanda belum membuktikan delapan orang berbeda.",
+      "reason": "Visited not favorite; multiple choices per person mean eight marks not necessarily eight persons. Source question determines title.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 43590,
+      "key": "D",
+      "answer": "Jumlah ketiga kategori adalah 12.",
+      "reason": "P exceeds R by4, Q exceeds R by2; subtract those from total12 leaves six shared across three equal values, R2/Q4/P6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 43592,
+      "key": "B",
+      "answer": "12, 6, 5.",
+      "reason": "S after additions A2,B4,C6 total12; G counts only A+B=6; static E retained morning5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 43594,
+      "key": "C",
+      "answer": "periksa satu kartu ganda; jika A sudah cukup memastikan A unggul, jika B periksa satu kartu ganda sisanya; paling banyak dua klarifikasi",
+      "reason": "Two uncertain cards yield possible outcomes7/3,6/4,5/5. First A makes win guaranteed; first B requires second; worst2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 43596,
+      "key": "A",
+      "answer": "P setara 18 per 60 menit, lebih besar daripada Q 12; angka 18 merupakan perhitungan model.",
+      "reason": "Doubling 9 per30 to 18 per60 compares model with Q12 per60; not actual new observed data.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 43598,
+      "key": "A",
+      "answer": "Nilai A 10 dan B 12, selisih 2; tinggi dari dasar 6 menjadi 4 dan 6 satuan.",
+      "reason": "Original actual8/10, equal increment2 gives10/12, difference remains2. Baseline6 makes visible heights4 and6.",
+      "updated_model": {
+        "actual": [
+          10,
+          12
+        ],
+        "visible_from_six": [
+          4,
+          6
+        ],
+        "difference": 2
+      },
+      "old_model_not_applied": "New model; #95 protects group-level privacy and skips old individual-choice inference."
+    },
+    {
+      "number": 80,
+      "id": 43600,
+      "key": "C",
+      "answer": "Taman Baca 3, Taman Sekolah 2, satu kartu perlu klarifikasi.",
+      "reason": "Three normalize to Taman Baca; two Taman Sekolah; lone Taman unclear. Preserve unresolved category instead of guessing.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 43602,
+      "key": "A",
+      "answer": "P6, Q4, R8.",
+      "reason": "Only Q4 can yield P6 and R8 among distinct values4,6,8; other Q require R12 or16.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 43604,
+      "key": "C",
+      "answer": "X memuat pilihan favorit A 5/B 4/C 3; Y memuat kunjungan, dan jumlah 16 pada Y bukan 16 peserta berbeda",
+      "reason": "Complete exactly-one survey with twelve participants must total12, so X. Y16 can be multi-answer survey and not sixteen unique people.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 43606,
+      "key": "B",
+      "answer": "Jelaskan bahwa tiga lambang adalah perkiraan 15, sertakan angka tepat 13/14 untuk melihat selisih satu.",
+      "reason": "13 and14 both round to nearest5=15, not exact equality. Source difference1, must retain exact data and mark approximation.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 43608,
+      "key": "A",
+      "answer": "ganti label 7 menjadi 6; data P 8/Q 6",
+      "reason": "Uniform scale step2 from 0 to8 over four steps. Third label7 incorrect→6. Left height6 right8, swapped names → P8 Q6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 43610,
+      "key": "C",
+      "answer": "P sah, Q sah sebagai lompatan yang direncanakan, R bertentangan dengan durasi positif, S masih kekurangan jawaban durasi",
+      "reason": "P yes3 positive valid; Q no skipped as intended; R yes0 violates positive; S yes blank missing. These three states distinct.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 43612,
+      "key": "A",
+      "answer": "A.",
+      "reason": "Extra2 to A raises X only, to B raises both, to C raises Y only. Observed X+2,Y unchanged uniquely A.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 43614,
+      "key": "B",
+      "answer": "Sudah pernah 5, belum pernah 7.",
+      "reason": "Correction yes→no yields yes7/no5; question negative maps yes to never, no to has visited. Already5, never7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 43616,
+      "key": "A",
+      "answer": "A3, B5, delapan peserta.",
+      "reason": "Four spoken A2/B2 plus four written A1/B3 yields A3/B5 total8. Copies of spoken not additional answers.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 43618,
+      "key": "C",
+      "answer": "A4, B6, C10 petak; C terbesar, lalu B, lalu A.",
+      "reason": "A4 and B6 at unit1; C5 cells×2=10. Replot scale1 gives heights4/6/10 and ordering C>B>A.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 43620,
+      "key": "D",
+      "answer": "sedikitnya 5 dan paling banyak 7 peserta dapat termasuk kedua keterangan itu; angka tepatnya belum diketahui",
+      "reason": "8 group usual-A,7 tomorrow-B in total10 => intersection min5 max7; both feasible aggregate patterns, not individual data.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 43622,
+      "key": "B",
+      "answer": "Gunakan sumber awal untuk membedakan nol, data belum diketahui, dan kategori di luar pertanyaan.",
+      "reason": "Original zero, unknown, out-of-scope all distinct. Mapping all to0 loses information; recover from source instead of guessed conversion."
+    },
+    {
+      "number": 92,
+      "id": 43624,
+      "key": "B",
+      "answer": "16 peserta",
+      "reason": "Q8 minus2 late=6 timely; among three duplicates one late, two remain. P12+Q6−duplicates2=16.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 43626,
+      "key": "A",
+      "answer": "A lalu C, biaya 3.",
+      "reason": "A repairs persistent T and updates G, C afterward fixes static E, cost3. B one-time leaves T wrong; C before A leaves E wrong.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 43628,
+      "key": "A",
+      "answer": "R apa adanya, atau Q dengan tambahan keterangan waktu Senin yang sudah diperiksa.",
+      "reason": "Need exact difference and timing. R already meets both; Q exact but one extra date needed. P rounded loses difference1."
+    },
+    {
+      "number": 95,
+      "id": 43630,
+      "key": "B",
+      "answer": "Satu ringkasan seluruh 12 peserta; tidak ada pembagian dua ringkasan yang memenuhi batas.",
+      "reason": "Total 12 whole fictional group sizes4/3/5. Two permitted summaries each minimum6 would require 6+6, no subset6. One aggregate all12 satisfies constraints.",
+      "updated_model": {
+        "proper_nonempty_group_totals": [
+          4,
+          3,
+          5,
+          7,
+          9,
+          8
+        ],
+        "minimum_allowed": 6,
+        "max_permitted_summaries": 1
+      },
+      "old_model_not_applied": "New model; #95 protects group-level privacy and skips old individual-choice inference."
+    },
+    {
+      "number": 96,
+      "id": 43632,
+      "key": "D",
+      "answer": "2 peserta; setiap paket gabungan menambah satu tanda pada ekspor.",
+      "reason": "11 one-choice participants, exported13 because combined option adds one extra mark per instance; exactly two combined.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 43634,
+      "key": "C",
+      "answer": "Selasa lebih banyak; Senin mungkin 8–10 sehingga selisih Selasa atas Senin antara 2 dan 4, belum tepat 4",
+      "reason": "Missing hour0–2 gives Monday8–10; Tuesday12 is always greater by2–4, exact difference uncertain.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 43636,
+      "key": "C",
+      "answer": "Perjelas batas potongan dan tampilkan skala penuh atau nilai sumber 11/13; B dan C berselisih dua.",
+      "reason": "Actual 8,11,13 clipped to8,10,10 at display cutoff. B/C differ2 despite same visible height; full range or source labels required.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 43638,
+      "key": "D",
+      "answer": "T 1, G 1, T 2, G 2, E 2: lima tindakan",
+      "reason": "G1 requires T1 then G1; E2 requires T2,G2,E2. Distinct branches, five update actions minimum; E1 unnecessary.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 43640,
+      "key": "C",
+      "answer": "R 6, P 4, Q 3 jawaban.",
+      "reason": "P cell difference2×2=4, Q3×1=3, R2×3=6. Order R,P,Q.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

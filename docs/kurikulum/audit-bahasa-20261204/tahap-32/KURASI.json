@@ -1,0 +1,73 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "e5938241b6e33618759cb4997ddb6672e3ca44b621d487ceb03158027f4daa2a",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_review_extent": "All100 old prompts, choices, keys, explanations and one original image read. Repeated cleanup and generic safety choices even hard, few actual local environment features or NKRI context. Original #3 visual overlaps stylized trees/building, asks generic plant care rather than using visible text. Old61 allergy requires approved roles by adults; old69 drain cleaning is adult task; old83 checked vs unverified and old100 separate completion evidence are valuable kept as principles. Revised physical/social surroundings, local facilities and signs, public/private use, home/school as NKRI, collective care and maintenance, roles, prevention, safe participation, permissions, resource sharing, limited evidence, accessibility, schedules and explicit multi-criteria. No detailed hazardous procedure or plant diagnosis.",
+  "selected_post_reading_corrections": {
+    "3": "Ask purpose of visible SAMPAH label, not assume exact stylized tree placement.",
+    "5": "Explicit school in Indonesia, part of NKRI.",
+    "9": "Different natural surroundings not different citizenship or value.",
+    "12": "Direct joint goal vs individual activity.",
+    "16": "Adult handles broken glass; child reports from safe place.",
+    "17": "Permission for private yard with adult support.",
+    "18": "Use water appropriately, safe reachable switch or adult.",
+    "19": "Natural vs constructed surroundings.",
+    "25": "Local facility sign and function.",
+    "26": "Mixed backgrounds can work together.",
+    "30": "Local care as concrete civic responsibility.",
+    "31": "Specific observations, no generalization that every village/city is alike.",
+    "32": "Report observation, ask adult before deciding plant care.",
+    "33": "Count safe contribution, not only heavy work.",
+    "39": "Tap after use only if safe/allowed; otherwise adult.",
+    "42": "Give newcomer accurate facility information.",
+    "45": "Explicit equal resources and needs.",
+    "46": "Recheck after change.",
+    "47": "Report condition not culpability or intent.",
+    "51": "Collective goal does not waive private permission.",
+    "52": "Use task records before repeated care.",
+    "61": "Approved separate safe role for child avoiding dust.",
+    "62": "Report unsafe route/drain and use adult-approved route; no child drain work.",
+    "63": "Approved interim bin, access kept clear.",
+    "66": "Reuse authorized clean paper; discard others as directed.",
+    "68": "Unknown plot not permission to remove plants.",
+    "70": "Match arrival/departure availability to two needed tasks.",
+    "72": "Closed hazard zone handled by adults.",
+    "73": "Prevent repeated litter through reminders/roles/check.",
+    "74": "Plant care does not establish path safety.",
+    "75": "Respect supervised area boundaries.",
+    "77": "Safe visitor area; care extends beyond home.",
+    "78": "Distinguish maintenance from unjustified exclusion.",
+    "83": "Unassigned and uninspected are distinct; do not assume completed.",
+    "84": "Three explicit placement criteria.",
+    "86": "Credit actual contribution.",
+    "87": "Sequential use of shared tool.",
+    "89": "Cleanup and unknown responsibility separate.",
+    "91": "Accessible route and readable sign.",
+    "93": "Clean does not necessarily mean safe.",
+    "97": "Consent before helping in private space.",
+    "98": "Checked pots do not establish watering; report only verified actions.",
+    "99": "Use permitted reusable material as needed.",
+    "100": "Two known requirements, third not verified."
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      3
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original image #3 opened: title Merawat lingkungan, subtitle Lingkungan dijaga bersama, stylized building and round trees partly overlapping roof, visible blue container labelled SAMPAH. Pixels matched source/native. New question uses visible label only, not infer exact plant position or site layout. No new media required."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/pendidikan-pancasila.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33626/1/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Fase A PDF lines870–972: physical and social environment, school and home as NKRI, public functions, care, cooperation and classroom/environment projects, safe concrete tasks, observations and reflection. Earlier ATP examples grade1 local environment recognition/care and describing cooperation. Project Pintar local grouping within common Fase A.",
+    "current_cp_confirmation": "https://www.kemendikdasmen.go.id/siaran-pers/15636-capaian-pembelajaran-baru-telah-terbit-yang-berubah-hanya-mata-pelajaran-agama-dan-budi-pekerti",
+    "limits": "Civic responsibility, cooperation and local observations, not botanical treatment, repair instructions or hazardous cleanup training. Health/safety under adult supervision. Written questions do not assess conduct directly; no empirical competition calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. One original image retained, no files removed."
+  ]
+}

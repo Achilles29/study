@@ -1,0 +1,565 @@
+{
+  "status": "passed",
+  "count": 100,
+  "revised_reference_checks": 45,
+  "retained_editorial_records_verified": 55,
+  "plan_sha256": "32b267158049260ba88f6799437c47360f70cc3bb5815fd2cdd78c2e57e3da99",
+  "scope": "Individually checked instructions, sequence, labels, conditions, updated schedules and textual limits and keys; retained items verified exact content and original evidence.",
+  "checks": {
+    "1": {
+      "id": 39842,
+      "answer": "warnai",
+      "editorial_rationale": "visible imperative"
+    },
+    "2": {
+      "id": 39844,
+      "answer": "pita",
+      "editorial_rationale": "PITA label"
+    },
+    "3": {
+      "id": 39846,
+      "answer": "sesudah bentuk selesai dicocokkan",
+      "editorial_rationale": "after = following completion"
+    },
+    "5": {
+      "id": 39850,
+      "answer": "membaca judul",
+      "editorial_rationale": "judul precedes isi"
+    },
+    "7": {
+      "id": 39854,
+      "answer": "membaca cerita",
+      "editorial_rationale": "09.00 in schedule"
+    },
+    "8": {
+      "id": 39856,
+      "answer": "map Karya",
+      "editorial_rationale": "exact label"
+    },
+    "9": {
+      "id": 39858,
+      "answer": "lembar kosong",
+      "editorial_rationale": "must be blank"
+    },
+    "13": {
+      "id": 39866,
+      "answer": "lantai basah dan tunggu arahan orang dewasa",
+      "editorial_rationale": "explicit board warning and wait"
+    },
+    "14": {
+      "id": 39868,
+      "answer": "penggaris",
+      "editorial_rationale": "listed item"
+    },
+    "15": {
+      "id": 39870,
+      "answer": "draf cerita",
+      "editorial_rationale": "exact label"
+    },
+    "16": {
+      "id": 39872,
+      "answer": "kartu Q",
+      "editorial_rationale": "Q has star"
+    },
+    "17": {
+      "id": 39874,
+      "answer": "gambar tanpa bingkai",
+      "editorial_rationale": "tanpa excludes frame"
+    },
+    "18": {
+      "id": 39876,
+      "answer": "pensil",
+      "editorial_rationale": "Selasa book and pencil"
+    },
+    "19": {
+      "id": 39878,
+      "answer": "bentuk ditambahkan satu per satu",
+      "editorial_rationale": "one each time"
+    },
+    "21": {
+      "id": 39882,
+      "answer": "bagian Q",
+      "editorial_rationale": "arrow points to Q"
+    },
+    "22": {
+      "id": 39884,
+      "answer": "Kirana",
+      "editorial_rationale": "source letter order"
+    },
+    "24": {
+      "id": 39888,
+      "answer": "menulis judul gambar",
+      "editorial_rationale": "after selecting drawing"
+    },
+    "27": {
+      "id": 39894,
+      "answer": "kartu R",
+      "editorial_rationale": "small square intersection"
+    },
+    "30": {
+      "id": 39900,
+      "answer": "ruang cerita",
+      "editorial_rationale": "place row"
+    },
+    "31": {
+      "id": 39902,
+      "answer": "memilih dua bentuk",
+      "editorial_rationale": "step2 after finished step1"
+    },
+    "33": {
+      "id": 39906,
+      "answer": "dua kartu bintang",
+      "editorial_rationale": "P group only"
+    },
+    "36": {
+      "id": 39912,
+      "answer": "kartu S",
+      "editorial_rationale": "blank field only S"
+    },
+    "37": {
+      "id": 39914,
+      "answer": "meminta pemeriksaan guru",
+      "editorial_rationale": "between writing title and pajangan"
+    },
+    "42": {
+      "id": 39924,
+      "answer": "membandingkan susunan dengan contoh",
+      "editorial_rationale": "last action"
+    },
+    "45": {
+      "id": 39930,
+      "answer": "isi daftar bahan",
+      "editorial_rationale": "check list before choosing"
+    },
+    "46": {
+      "id": 39932,
+      "answer": "Rabu",
+      "editorial_rationale": "B updated Wednesday"
+    },
+    "50": {
+      "id": 39940,
+      "answer": "membaca judul kartu",
+      "editorial_rationale": "step2"
+    },
+    "51": {
+      "id": 39942,
+      "answer": "wadah Q",
+      "editorial_rationale": "PENSIL vs PENGHAPUS"
+    },
+    "52": {
+      "id": 39944,
+      "answer": "menurut jadwal, waktu mulai latihan masih sesudah istirahat",
+      "editorial_rationale": "describes schedule only"
+    },
+    "54": {
+      "id": 39948,
+      "answer": "satu kartu segitiga",
+      "editorial_rationale": "two circles fulfilled"
+    },
+    "57": {
+      "id": 39954,
+      "answer": "menggambar satu bintang pada kartu itu",
+      "editorial_rationale": "selected blank number2 then one star"
+    },
+    "61": {
+      "id": 39962,
+      "answer": "Tia menambahkan gambar; Riko menulis judul lalu menambahkan gambar",
+      "editorial_rationale": "Tia has1+2; Riko has1; check is4"
+    },
+    "67": {
+      "id": 39974,
+      "answer": "dua pasangan dapat memperoleh kedua kartu; satu pasangan belum mendapat kartu judul",
+      "editorial_rationale": "two title and five image cards; min(2,5)=2 complete sets"
+    },
+    "70": {
+      "id": 39980,
+      "answer": "R ke Q, lalu Q ke P",
+      "editorial_rationale": "fictional paper row reverse via Q"
+    },
+    "76": {
+      "id": 39992,
+      "answer": "Q masih memerlukan gambar dan R masih memerlukan judul",
+      "editorial_rationale": "P both; Q title only; R picture only"
+    },
+    "79": {
+      "id": 39998,
+      "answer": "P perlu menulis judul terlebih dahulu; Q dapat lanjut mencocokkan gambar",
+      "editorial_rationale": "P next2; Q next3"
+    },
+    "80": {
+      "id": 40000,
+      "answer": "empat judul dan sembilan gambar",
+      "editorial_rationale": "2x2 titles,3x3 pics; source reverse types"
+    },
+    "82": {
+      "id": 40004,
+      "answer": "B dan E",
+      "editorial_rationale": "only B and E both Ya"
+    },
+    "87": {
+      "id": 40014,
+      "answer": "bintang masuk A dengan label Judul, kotak tetap B dengan label Isi",
+      "editorial_rationale": "star maps A and Judul; square maps B and Isi"
+    },
+    "88": {
+      "id": 40016,
+      "answer": "Nina membaca; Sari dan Dito menggambar",
+      "editorial_rationale": "two alternatives; Nina reading, Sari different, Dito same Sari"
+    },
+    "91": {
+      "id": 40022,
+      "answer": "P lengkap, Q belum lengkap",
+      "editorial_rationale": "P gains missing picture; Q loses title"
+    },
+    "92": {
+      "id": 40024,
+      "answer": "Sela, Nisa, Rafi, Dito",
+      "editorial_rationale": "Sela < Nisa adjacent Rafi < Dito last"
+    },
+    "93": {
+      "id": 40026,
+      "answer": "buku tetap perlu dibawa pada Rabu dan Kamis",
+      "editorial_rationale": "Wednesday rule explicitly remains plus Thursday same book"
+    },
+    "96": {
+      "id": 40032,
+      "answer": "Farhan saja",
+      "editorial_rationale": "both selection and consent satisfied only Farhan"
+    },
+    "99": {
+      "id": 40038,
+      "answer": "lihat judul, perhatikan gambar, baca, ceritakan kembali",
+      "editorial_rationale": "title < image < read < retell"
+    },
+    "4": {
+      "id": 39848,
+      "answer": "Baju olahraga.",
+      "editorial_rationale": "Explicit Friday clothing announcement; sports attire uniquely identified, age-appropriate.",
+      "action": "retain"
+    },
+    "6": {
+      "id": 39852,
+      "answer": "Kertas yang sudah digunakan.",
+      "editorial_rationale": "Label Kertas bekas specifies content typed; alternatives different materials, no hazardous handling instruction.",
+      "action": "retain"
+    },
+    "10": {
+      "id": 39860,
+      "answer": "Satu daun.",
+      "editorial_rationale": "Each child one leaf in craft notice; exact quantity and scope, no collection/growing procedure.",
+      "action": "retain"
+    },
+    "11": {
+      "id": 39862,
+      "answer": "berjalan di lorong.",
+      "editorial_rationale": "Written prohibition no running in corridor; walking is directly compatible, general safe conduct.",
+      "action": "retain"
+    },
+    "12": {
+      "id": 39864,
+      "answer": "Selasa.",
+      "editorial_rationale": "Two days and activities; Selasa drawing exactly as specified.",
+      "action": "retain"
+    },
+    "20": {
+      "id": 39880,
+      "answer": "Dina.",
+      "editorial_rationale": "Picket schedule Rabu Ali, Kamis Dina; asks clear explicit pair.",
+      "action": "retain"
+    },
+    "23": {
+      "id": 39886,
+      "answer": "Rabu.",
+      "editorial_rationale": "Rabu lies within Senin–Jumat, other days outside or unspecified; schedule interpretation.",
+      "action": "retain"
+    },
+    "25": {
+      "id": 39890,
+      "answer": "Di keranjang itu.",
+      "editorial_rationale": "Basket label for books already read; precisely matches requested destination in classroom.",
+      "action": "retain"
+    },
+    "26": {
+      "id": 39892,
+      "answer": "Orang dewasa.",
+      "editorial_rationale": "Sign specifies adult accompaniment at pool; no instructions for water entry or swimming, safe adult support.",
+      "action": "retain"
+    },
+    "28": {
+      "id": 39896,
+      "answer": "Pegangan tangga.",
+      "editorial_rationale": "Sign names handrail; straightforward safe general stair behavior, no actual route.",
+      "action": "retain"
+    },
+    "29": {
+      "id": 39898,
+      "answer": "Nina.",
+      "editorial_rationale": "Semicolon separates Nina sweep vs Damar wipe; role explicit.",
+      "action": "retain"
+    },
+    "32": {
+      "id": 39904,
+      "answer": "sedang buka.",
+      "editorial_rationale": "10.00 within 08.00–12.00 timetable; wording menurut jadwal avoids actual guarantee.",
+      "action": "retain"
+    },
+    "34": {
+      "id": 39908,
+      "answer": "Menulis nama pada kartu.",
+      "editorial_rationale": "Before condition specifies name written before placing card; missing action explicitly stated.",
+      "action": "retain"
+    },
+    "35": {
+      "id": 39910,
+      "answer": "Bernyanyi.",
+      "editorial_rationale": "Selasa drawing, following day Rabu singing; basic sequence from schedule.",
+      "action": "retain"
+    },
+    "38": {
+      "id": 39916,
+      "answer": "Rabu.",
+      "editorial_rationale": "Updated announcement moves Tuesday to Wednesday; old date superseded.",
+      "action": "retain"
+    },
+    "39": {
+      "id": 39918,
+      "answer": "Melipat kertas menjadi dua.",
+      "editorial_rationale": "Sequence of benign paper folding and drawing, next step clear, no tools.",
+      "action": "retain"
+    },
+    "40": {
+      "id": 39920,
+      "answer": "Tidak, karena dua kurang dari tiga.",
+      "editorial_rationale": "Max three days includes two; boundary interpretation.",
+      "action": "retain"
+    },
+    "41": {
+      "id": 39922,
+      "answer": "Jumat.",
+      "editorial_rationale": "Only Mon/Wed/Fri, Thursday closed, next listed Friday; conditional if unchanged.",
+      "action": "retain"
+    },
+    "43": {
+      "id": 39926,
+      "answer": "Satu lem.",
+      "editorial_rationale": "List has paper and glue; paper quantity already met, glue remains; no use instructions.",
+      "action": "retain"
+    },
+    "44": {
+      "id": 39928,
+      "answer": "Ruang musik.",
+      "editorial_rationale": "Identifies room name vs clock time in notice; explicit place, no navigation.",
+      "action": "retain"
+    },
+    "47": {
+      "id": 39934,
+      "answer": "Keranjang cokelat.",
+      "editorial_rationale": "Two material-to-container labels; dried leaves to brown; nonhazardous ordinary disposal, no collection procedure.",
+      "action": "retain"
+    },
+    "48": {
+      "id": 39936,
+      "answer": "Mengembalikan buku ke rak.",
+      "editorial_rationale": "Permission to read paired with obligation return book afterward; unique next behavior.",
+      "action": "retain"
+    },
+    "49": {
+      "id": 39938,
+      "answer": "Sabtu pukul 09.00.",
+      "editorial_rationale": "Fictional invitation day and time Saturday 09; both retained, no personal location details.",
+      "action": "retain"
+    },
+    "53": {
+      "id": 39946,
+      "answer": "Dua kali.",
+      "editorial_rationale": "First fold plus one more equals two; explicit counting actions.",
+      "action": "retain"
+    },
+    "55": {
+      "id": 39950,
+      "answer": "Mengambil nomor, lalu duduk.",
+      "editorial_rationale": "Queue instruction requires number first then sit; harmless everyday order inference.",
+      "action": "retain"
+    },
+    "56": {
+      "id": 39952,
+      "answer": "Jam dimulai.",
+      "editorial_rationale": "Announcement has activity, room, day but no starting time; clear missing field.",
+      "action": "retain"
+    },
+    "58": {
+      "id": 39956,
+      "answer": "Kegiatan luar ruang dibatalkan.",
+      "editorial_rationale": "Cancelled outdoor activity if raining; condition satisfied, no replacement date inferred.",
+      "action": "retain"
+    },
+    "59": {
+      "id": 39958,
+      "answer": "Buku biru tipis.",
+      "editorial_rationale": "Book must simultaneously thin and blue; only thin blue option fits.",
+      "action": "retain"
+    },
+    "60": {
+      "id": 39960,
+      "answer": "Kertas yang satu sisinya digunakan dan sisi lain kosong.",
+      "editorial_rationale": "Exactly one used side of paper, other empty; alternatives clearly violate.",
+      "action": "retain"
+    },
+    "62": {
+      "id": 39964,
+      "answer": "Pukul 13.25.",
+      "editorial_rationale": "10 minutes morning <25 required, next interval begins 13.00, +25=13.25; explicit uninterrupted interval, schedule comprehension.",
+      "action": "retain"
+    },
+    "63": {
+      "id": 39966,
+      "answer": "Kedua petunjuk bertentangan sehingga perlu diklarifikasi.",
+      "editorial_rationale": "Contradicting simultaneous book labels A vs B with exclusive requirements; requires clarification, no bypass or access.",
+      "action": "retain"
+    },
+    "64": {
+      "id": 39968,
+      "answer": "Kotak B.",
+      "editorial_rationale": "All three criteria uniquely B; A missing label, C open, D large; one clear solution.",
+      "action": "retain"
+    },
+    "65": {
+      "id": 39970,
+      "answer": "Selasa.",
+      "editorial_rationale": "Three unique days and constraints A<B<C, B Tuesday; no ambiguous timing.",
+      "action": "retain"
+    },
+    "66": {
+      "id": 39972,
+      "answer": "Melukis dan bercerita.",
+      "editorial_rationale": "Melukis ends exactly when bercerita starts 08.20; switching explicitly allowed; music overlaps both.",
+      "action": "retain"
+    },
+    "68": {
+      "id": 39976,
+      "answer": "Merah.",
+      "editorial_rationale": "Two explicit swaps of fictional envelopes red/blue/green; Nita ends red, no identities/content.",
+      "action": "retain"
+    },
+    "69": {
+      "id": 39978,
+      "answer": "Belum dapat dipastikan apakah buku Tono boleh dibawa pulang.",
+      "editorial_rationale": "Necessary record not sufficient for borrowing permission; avoids claiming authorization.",
+      "action": "retain"
+    },
+    "71": {
+      "id": 39982,
+      "answer": "Beni menyerahkan formulir; Dina menerima bukti.",
+      "editorial_rationale": "Multi-step service queue and distinct statuses, next actions Beni form/Dina receipt; no actual personal form data.",
+      "action": "retain"
+    },
+    "72": {
+      "id": 39984,
+      "answer": "Ani dan Cici.",
+      "editorial_rationale": "Ani and Cici remaining recorded books; Beni already departed, Danu not recorded. Explicit constraints.",
+      "action": "retain"
+    },
+    "73": {
+      "id": 39986,
+      "answer": "Kotak B.",
+      "editorial_rationale": "A and not-A mutually exclusive, exact two true forces B; simple logical interpretation.",
+      "action": "retain"
+    },
+    "74": {
+      "id": 39988,
+      "answer": "7.",
+      "editorial_rationale": "Toy numbered paper game +2−1+2 from4→7, reading instruction chain; no actual physical route.",
+      "action": "retain"
+    },
+    "75": {
+      "id": 39990,
+      "answer": "Penghapus.",
+      "editorial_rationale": "Exactly one each of stationery types, blue ruler, red not pencil, green not eraser ⇒ red eraser.",
+      "action": "retain"
+    },
+    "77": {
+      "id": 39994,
+      "answer": "Senin.",
+      "editorial_rationale": "Thurs singing, Wed drawing, Mon reading; two relative time clauses.",
+      "action": "retain"
+    },
+    "78": {
+      "id": 39996,
+      "answer": "Biru, hijau, biru.",
+      "editorial_rationale": "Priority choose blue while available, otherwise green; return blue before Cici; clear state sequence.",
+      "action": "retain"
+    },
+    "81": {
+      "id": 40002,
+      "answer": "Maya bisa berasal dari kelas A atau kelas lain.",
+      "editorial_rationale": "Red ribbon shared by class A and others; cannot infer individual membership from indicator alone.",
+      "action": "retain"
+    },
+    "83": {
+      "id": 40006,
+      "answer": "Dua.",
+      "editorial_rationale": "Both middle tasks may be done in either order, start/end fixed; exactly two orderings.",
+      "action": "retain"
+    },
+    "84": {
+      "id": 40008,
+      "answer": "Lomba akan diadakan di mana dan berlangsung berapa lama?",
+      "editorial_rationale": "Update day and hour known, new location and duration missing; asks exactly both.",
+      "action": "retain"
+    },
+    "85": {
+      "id": 40010,
+      "answer": "Nuri.",
+      "editorial_rationale": "Universal notebook requirement and conditional pencil for drawing role; only Nuri missing pencil.",
+      "action": "retain"
+    },
+    "86": {
+      "id": 40012,
+      "answer": "Jumat pukul 09.10.",
+      "editorial_rationale": "08.00 +30 +40=09.10 on unchanged Friday; correct update and duration.",
+      "action": "retain"
+    },
+    "89": {
+      "id": 40018,
+      "answer": "Empat.",
+      "editorial_rationale": "Explicit readiness only name and closed; per-action one field, missing counts 1+1+0+2=4.",
+      "action": "retain"
+    },
+    "90": {
+      "id": 40020,
+      "answer": "Buku yang diambil Lala pasti bergambar.",
+      "editorial_rationale": "Statement picture books on left does not mean every left book pictured; inference limit.",
+      "action": "retain"
+    },
+    "94": {
+      "id": 40028,
+      "answer": "Jumat.",
+      "editorial_rationale": "Relative changes Wed−2=Mon, +4=Fri; both changes applied to updated date.",
+      "action": "retain"
+    },
+    "95": {
+      "id": 40030,
+      "answer": "Tiga.",
+      "editorial_rationale": "Each package1 card 2 ribbons, stock5/7, min(5,3)=3; exact criteria.",
+      "action": "retain"
+    },
+    "97": {
+      "id": 40034,
+      "answer": "Beni dan Dito.",
+      "editorial_rationale": "Two named exceptions, remaining four obligated; only Beni/Dito missing; scoped wording.",
+      "action": "retain"
+    },
+    "98": {
+      "id": 40036,
+      "answer": "Kelompok B.",
+      "editorial_rationale": "A/C swap then A/B swap gives Wed B; exact updated state, not original.",
+      "action": "retain"
+    },
+    "100": {
+      "id": 40040,
+      "answer": "Dina dan Beni.",
+      "editorial_rationale": "At least one from two, both allowed; Dina+ Beni qualify, Caca neither. No travel/medical advice.",
+      "action": "retain"
+    }
+  }
+}

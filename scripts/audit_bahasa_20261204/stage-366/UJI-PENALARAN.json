@@ -1,0 +1,857 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 47,
+  "plan_sha256": "e03e356dbc956f30038d8caf4912d07f0a5773d349fbf6096aa2d80585b01eee",
+  "scope": "100 individually reasoned water, weather and resource questions,53 revised/47 retained; model balances, measurement, uncertainty, scale, intervals, budgets and evidence. No actual field safety or water quality claims.",
+  "records": [
+    {
+      "number": 1,
+      "id": 75240,
+      "answer": "penguapan",
+      "key": "B",
+      "reason": "Penguapan ialah perubahan air cair menjadi gas, dapat berlangsung tanpa mendidih.",
+      "action": "retain"
+    },
+    {
+      "number": 2,
+      "id": 75242,
+      "answer": "pengembunan",
+      "key": "A",
+      "reason": "Pengembunan merupakan perubahan uap menjadi cair, bukan pelelehan padat.",
+      "action": "retain"
+    },
+    {
+      "number": 3,
+      "id": 75244,
+      "answer": "butir air sangat kecil atau kristal es",
+      "key": "D",
+      "reason": "Awan tampak dari butir air sangat kecil atau kristal es, bukan uap tak terlihat saja.",
+      "action": "retain"
+    },
+    {
+      "number": 4,
+      "id": 75246,
+      "answer": "infiltrasi atau peresapan",
+      "key": "B",
+      "reason": "Air hujan masuk tanah melalui peresapan atau infiltrasi; sebagian dapat mengalir di permukaan.",
+      "action": "retain"
+    },
+    {
+      "number": 5,
+      "id": 75248,
+      "answer": "Cuaca pada waktu dan tempat tertentu.",
+      "key": "D",
+      "reason": "Cuaca menggambarkan keadaan udara dalam waktu dan tempat tertentu. Keadaannya dapat berubah dalam satu hari.",
+      "action": "revise"
+    },
+    {
+      "number": 6,
+      "id": 75250,
+      "answer": "pola keadaan cuaca dalam waktu panjang",
+      "key": "A",
+      "reason": "Iklim menggambarkan pola cuaca dalam jangka panjang, bukan satu foto atau menit.",
+      "action": "retain"
+    },
+    {
+      "number": 7,
+      "id": 75252,
+      "answer": "suhu",
+      "key": "A",
+      "reason": "Termometer dirancang mengukur suhu, bukan arah angin atau jumlah penduduk.",
+      "action": "retain"
+    },
+    {
+      "number": 8,
+      "id": 75254,
+      "answer": "Curah hujan pada tempat dan selang pengamatan.",
+      "key": "D",
+      "reason": "Penakar hujan digunakan untuk mengukur curah hujan. Lokasi, rentang waktu, satuan, dan metode membatasi makna hasilnya.",
+      "action": "revise"
+    },
+    {
+      "number": 9,
+      "id": 75256,
+      "answer": "penguapan",
+      "key": "D",
+      "reason": "Penguapan dapat mengurangi genangan; peresapan dan aliran tetap mungkin, tidak memastikan satu sebab.",
+      "action": "retain"
+    },
+    {
+      "number": 10,
+      "id": 75258,
+      "answer": "uap air udara yang mengembun",
+      "key": "A",
+      "reason": "Tetes air luar gelas dingin tak bocor dapat berasal dari uap udara yang mengembun.",
+      "action": "retain"
+    },
+    {
+      "number": 11,
+      "id": 75260,
+      "answer": "Air yang tersedia pada tempat, waktu, dan mutu yang diperlukan tidak selalu mencukupi.",
+      "key": "A",
+      "reason": "Daur air merupakan perpindahan air. Ketersediaan air bersih tetap dipengaruhi jumlah, waktu, lokasi, dan mutu.",
+      "action": "revise"
+    },
+    {
+      "number": 12,
+      "id": 75262,
+      "answer": "mengurangi air terbuang yang tidak diperlukan",
+      "key": "A",
+      "reason": "Menutup keran mengurangi pemborosan yang dapat dikendalikan, bukan menyebabkan hujan pasti.",
+      "action": "retain"
+    },
+    {
+      "number": 13,
+      "id": 75264,
+      "answer": "Jumlah air meresap dan mengalir pada kondisi hujan yang sebanding.",
+      "key": "D",
+      "reason": "Perbedaan permukaan dapat memengaruhi peresapan dan aliran. Data dengan kondisi pembanding yang sebanding diperlukan.",
+      "action": "revise"
+    },
+    {
+      "number": 14,
+      "id": 75266,
+      "answer": "daerah itu tidak pernah hujan",
+      "key": "C",
+      "reason": "Satu hari kering tidak membuktikan daerah tersebut tidak pernah mengalami hujan.",
+      "action": "retain"
+    },
+    {
+      "number": 15,
+      "id": 75268,
+      "answer": "Arti panah pada legenda peta.",
+      "key": "B",
+      "reason": "Panah dapat menunjukkan arah menuju atau asal bergantung pada aturan diagram. Legenda menentukan cara membacanya.",
+      "action": "revise"
+    },
+    {
+      "number": 16,
+      "id": 75270,
+      "answer": "samakan atau jelaskan rentang waktunya",
+      "key": "B",
+      "reason": "Total hujan untuk satu jam dan satu hari memerlukan rentang jelas sebelum diperbandingkan.",
+      "action": "retain"
+    },
+    {
+      "number": 17,
+      "id": 75272,
+      "answer": "terbawa aliran pada kondisi tertentu",
+      "key": "B",
+      "reason": "Akar dan penutup tumbuhan dapat membantu mengurangi tanah terbawa aliran, bukan mencegah semua banjir.",
+      "action": "retain"
+    },
+    {
+      "number": 18,
+      "id": 75274,
+      "answer": "Air",
+      "key": "B",
+      "reason": "Penguapan menjelaskan perubahan fase air. Garam terlarut tidak ikut berubah menjadi uap air dalam model ini. Ini bukan petunjuk untuk menentukan kelayakan air minum.",
+      "action": "revise"
+    },
+    {
+      "number": 19,
+      "id": 75276,
+      "answer": "Tempat dan waktu pengamatan.",
+      "key": "B",
+      "reason": "Keadaan langit dapat berbeda menurut lokasi dan waktu. Konteks membuat catatan mudah ditafsirkan.",
+      "action": "revise"
+    },
+    {
+      "number": 20,
+      "id": 75278,
+      "answer": "mempertimbangkan kebutuhan serta dampak pada pihak berbeda",
+      "key": "C",
+      "reason": "Kebutuhan manusia, tumbuhan dan hewan serta dampak pengelolaan perlu dipertimbangkan.",
+      "action": "retain"
+    },
+    {
+      "number": 21,
+      "id": 75280,
+      "answer": "merupakan perkiraan yang dapat berubah dengan informasi serta kondisi",
+      "key": "B",
+      "reason": "Prediksi ialah perkiraan yang berbeda dari pengamatan yang sudah berlangsung; dapat diperbarui.",
+      "action": "retain"
+    },
+    {
+      "number": 22,
+      "id": 75282,
+      "answer": "Ukuran wadah, jumlah air, dan lama pengamatan.",
+      "key": "C",
+      "reason": "Jika jenis tanah dibedakan, faktor lain yang memengaruhi hasil perlu dibuat sebanding. Kesimpulan baru dibuat setelah melihat data.",
+      "action": "revise"
+    },
+    {
+      "number": 23,
+      "id": 75284,
+      "answer": "belum ada data, bukan otomatis nol",
+      "key": "C",
+      "reason": "Hari tanpa data tidak otomatis nol hujan; catat belum ada data.",
+      "action": "retain"
+    },
+    {
+      "number": 24,
+      "id": 75286,
+      "answer": "semua tempat selalu mempunyai air bersih cukup setiap saat",
+      "key": "D",
+      "reason": "Daur air tidak menjamin mutu, tempat, waktu, dan jumlah air bersih selalu cukup.",
+      "action": "retain"
+    },
+    {
+      "number": 25,
+      "id": 75288,
+      "answer": "banyak air dan kesesuaian mutu adalah hal berbeda",
+      "key": "A",
+      "reason": "Banyak air fisik belum menetapkan mutu atau kesesuaian penggunaan; perlukan pemeriksaan tepat.",
+      "action": "retain"
+    },
+    {
+      "number": 26,
+      "id": 75290,
+      "answer": "cara dan lokasi ukur yang sebanding",
+      "key": "D",
+      "reason": "Cara dan lokasi suhu diukur perlu sebanding untuk menelaah perbedaan waktu.",
+      "action": "retain"
+    },
+    {
+      "number": 27,
+      "id": 75292,
+      "answer": "Tidak; jumlah tiap hari dapat berbeda meskipun rata-ratanya 8 mm.",
+      "key": "B",
+      "reason": "Rata-rata menunjukkan total yang dibagi banyak hari. Nilai tiap hari tidak harus sama dengan rata-ratanya.",
+      "action": "revise",
+      "bounded_model": "Fraction(8, 1)"
+    },
+    {
+      "number": 28,
+      "id": 75294,
+      "answer": "Tiga titik hanya memberikan data di lokasi yang diperiksa.",
+      "key": "C",
+      "reason": "Pengamatan setempat memiliki cakupan terbatas. Kesimpulan tentang wilayah lebih luas membutuhkan bukti yang sesuai.",
+      "action": "revise"
+    },
+    {
+      "number": 29,
+      "id": 75296,
+      "answer": "data dan model aliran yang aman",
+      "key": "A",
+      "reason": "Pelajaran aliran dapat memakai data dan model aman, bukan anak masuk saluran atau mencoba air tak diketahui.",
+      "action": "retain"
+    },
+    {
+      "number": 30,
+      "id": 75298,
+      "answer": "pembaca tahu dasar serta tingkat kepastian setiap bagian",
+      "key": "B",
+      "reason": "Memisahkan pengamatan dan dugaan membuat status bukti serta batas kepastian jelas.",
+      "action": "retain"
+    },
+    {
+      "number": 31,
+      "id": 75300,
+      "answer": "10 mm",
+      "key": "B",
+      "reason": "Nilai 4,6,0 mm terukur memberi total 10 mm; nol berbeda dari data hilang.",
+      "action": "retain",
+      "bounded_model": "10"
+    },
+    {
+      "number": 32,
+      "id": 75302,
+      "answer": "Isi berkurang 6 unit; pembagian kedua jalur kehilangan belum diketahui.",
+      "key": "C",
+      "reason": "Selisih awal dan akhir 24−18=6. Data jumlah tidak menunjukkan berapa yang keluar melalui masing-masing jalur.",
+      "action": "revise",
+      "bounded_model": "6"
+    },
+    {
+      "number": 33,
+      "id": 75304,
+      "answer": "P 10, Q 5 mm per hari",
+      "key": "D",
+      "reason": "P 10 mm pada satu hari, Q 15 pada tiga hari, rata-rata masing-masing 10 dan 5.",
+      "action": "retain",
+      "bounded_model": "(Fraction(10, 1), Fraction(5, 1))"
+    },
+    {
+      "number": 34,
+      "id": 75306,
+      "answer": "bandingkan angin berbeda pada suhu serta kondisi lain sebanding",
+      "key": "A",
+      "reason": "Angin dibandingkan pada suhu dan kondisi lain sama agar tidak mencampur dua faktor.",
+      "action": "retain"
+    },
+    {
+      "number": 35,
+      "id": 75308,
+      "answer": "naik 6, turun 3",
+      "key": "A",
+      "reason": "Dari 24 ke 30 naik6 derajat, 30 ke27 turun3; bukan angka akhir.",
+      "action": "retain",
+      "bounded_model": "(6, 3)"
+    },
+    {
+      "number": 36,
+      "id": 75310,
+      "answer": "Tidak; 7+8=15 sesuai masukan.",
+      "key": "C",
+      "reason": "Dua angka keluaran model berjumlah sama dengan masukan. Ini kecocokan neraca hitungan, bukan bukti semua alat ukur selalu benar.",
+      "action": "revise",
+      "bounded_model": "0"
+    },
+    {
+      "number": 37,
+      "id": 75312,
+      "answer": "P 6, Q 3 mm",
+      "key": "A",
+      "reason": "Total 60 pada sepuluh hari dan dua puluh hari memberi rerata pengamatan 6 dan3.",
+      "action": "retain",
+      "bounded_model": "(Fraction(6, 1), Fraction(3, 1))"
+    },
+    {
+      "number": 38,
+      "id": 75314,
+      "answer": "tidak mengikuti karena keadaan dapat berubah",
+      "key": "C",
+      "reason": "Hujan pagi dan cerah siang tidak saling bertentangan karena waktu berbeda.",
+      "action": "retain"
+    },
+    {
+      "number": 39,
+      "id": 75316,
+      "answer": "P 3 dan Q 5 unit.",
+      "key": "A",
+      "reason": "Dalam model tanpa jalur lain, air tertahan sama dengan masukan dikurangi yang keluar. P 12−9=3, Q 12−7=5.",
+      "action": "revise",
+      "bounded_model": "(3, 5)"
+    },
+    {
+      "number": 40,
+      "id": 75318,
+      "answer": "6 unit",
+      "key": "A",
+      "reason": "Isi20 dikurangi penggunaan6 dan8, sisa6 unit, belum menjamin cukup untuk kebutuhan lain.",
+      "action": "retain",
+      "bounded_model": "6"
+    },
+    {
+      "number": 41,
+      "id": 75320,
+      "answer": "baca nilai melalui skala masing-masing",
+      "key": "B",
+      "reason": "Tinggi batang dengan skala berbeda tidak cukup menentukan nilai; baca skala masing-masing.",
+      "action": "retain"
+    },
+    {
+      "number": 42,
+      "id": 75322,
+      "answer": "Satu hasil cerah tidak membuktikan bahwa pernyataan kemungkinan selalu keliru.",
+      "key": "A",
+      "reason": "Prakiraan kemungkinan tidak menjanjikan kejadian pasti. Penilaian mutunya membutuhkan data dan definisi yang sesuai, bukan satu hasil saja.",
+      "action": "revise"
+    },
+    {
+      "number": 43,
+      "id": 75324,
+      "answer": "belum dipisahkan dari dua perubahan lain",
+      "key": "A",
+      "reason": "Penutup, bahan dan tempat berubah bersama, belum mengisolasi pengaruh penutup.",
+      "action": "retain"
+    },
+    {
+      "number": 44,
+      "id": 75326,
+      "answer": "Total Senin dan Rabu 14 mm; total tiga hari belum pasti.",
+      "key": "A",
+      "reason": "Dua hasil yang diketahui berjumlah 8+6=14. Tidak ada data Selasa, jadi jumlah tiga hari belum dapat ditetapkan tepat.",
+      "action": "revise",
+      "bounded_model": "14"
+    },
+    {
+      "number": 45,
+      "id": 75328,
+      "answer": "Ada 3 unit yang belum terjelaskan dalam catatan; jalurnya perlu ditelusuri.",
+      "key": "B",
+      "reason": "Jumlah yang tercatat 9+6=15, kurang tiga dibanding masukan 18. Sisa tidak boleh langsung dikaitkan dengan satu proses yang belum diukur.",
+      "action": "revise",
+      "bounded_model": "3"
+    },
+    {
+      "number": 46,
+      "id": 75330,
+      "answer": "kondisi permukaan tempat pengembunan",
+      "key": "B",
+      "reason": "Contoh gelas berbeda kondisi suhu permukaan untuk menelaah perbedaan pengembunan.",
+      "action": "retain"
+    },
+    {
+      "number": 47,
+      "id": 75332,
+      "answer": "kelayakan air untuk kebutuhan tertentu",
+      "key": "B",
+      "reason": "Simbol sungai/hutan tidak memberi mutu air; kelayakan kebutuhan tertentu belum dapat dipastikan.",
+      "action": "retain"
+    },
+    {
+      "number": 48,
+      "id": 75334,
+      "answer": "rencana 12 saja",
+      "key": "B",
+      "reason": "Sisa rencana 12 adalah8 memenuhi minimal6, rencana15 menyisa5 gagal.",
+      "action": "retain",
+      "bounded_model": "[12]"
+    },
+    {
+      "number": 49,
+      "id": 75336,
+      "answer": "bedakan arah menuju dan asal sesuai legenda",
+      "key": "D",
+      "reason": "Panah menuju timur bukan berasal dari timur; ikuti legenda arah.",
+      "action": "retain"
+    },
+    {
+      "number": 50,
+      "id": 75338,
+      "answer": "kondisi ukur belum sebanding",
+      "key": "C",
+      "reason": "Suhu di tempat teduh dan permukaan panas tidak langsung sebanding untuk dua wilayah.",
+      "action": "retain"
+    },
+    {
+      "number": 51,
+      "id": 75340,
+      "answer": "Total keduanya 10 mm, tetapi hujan tersebar berbeda menurut hari.",
+      "key": "B",
+      "reason": "P mengumpulkan 5×2=10 mm. Q juga 10 mm, tetapi seluruhnya tercatat pada satu hari. Total sama tidak berarti pola harian sama.",
+      "action": "revise",
+      "bounded_model": "(10, 10)"
+    },
+    {
+      "number": 52,
+      "id": 75342,
+      "answer": "kemiringan serta perlakuan air dibuat sebanding",
+      "key": "C",
+      "reason": "Pengaruh penutup tanah perlu dibandingkan pada kemiringan dan air sebanding dalam model.",
+      "action": "retain"
+    },
+    {
+      "number": 53,
+      "id": 75344,
+      "answer": "13 unit",
+      "key": "D",
+      "reason": "Ikuti perubahan bertahap: 10+6−4+3−2=13. Masukan menambah, keluaran mengurangi.",
+      "action": "revise",
+      "bounded_model": "13"
+    },
+    {
+      "number": 54,
+      "id": 75346,
+      "answer": "cakupan waktu bukti belum cukup",
+      "key": "D",
+      "reason": "Data cuaca sehari tidak cukup untuk menetapkan pola iklim jangka panjang.",
+      "action": "retain"
+    },
+    {
+      "number": 55,
+      "id": 75348,
+      "answer": "Volume dipengaruhi luas tangkapan; diperlukan metode yang menghasilkan ukuran curah hujan sebanding.",
+      "key": "A",
+      "reason": "Perbandingan volume dipengaruhi luas penampung dan metode. Curah hujan memerlukan pengukuran kedalaman atau ukuran yang setara.",
+      "action": "revise"
+    },
+    {
+      "number": 56,
+      "id": 75350,
+      "answer": "pertahankan data sah dan jelaskan pola yang benar-benar tampak",
+      "key": "B",
+      "reason": "Data sah harus dipertahankan meski tidak sesuai dugaan; koreksi perlu bukti.",
+      "action": "retain"
+    },
+    {
+      "number": 57,
+      "id": 75352,
+      "answer": "Ya, melalui S→B→T.",
+      "key": "C",
+      "reason": "Jalur kedua tetap ada pada diagram. Kesimpulan tentang diagram tidak menentukan kapasitas air atau keamanan saluran nyata.",
+      "action": "revise",
+      "bounded_model": "['SBT']"
+    },
+    {
+      "number": 58,
+      "id": 75354,
+      "answer": "belum dipisahkan dari waktu pengamatan",
+      "key": "A",
+      "reason": "Waktu 07 dan13 serta lokasi berbeda; belum dapat mengisolasi faktor lokasi.",
+      "action": "retain"
+    },
+    {
+      "number": 59,
+      "id": 75356,
+      "answer": "kebutuhan dan masukan/keluaran mendatang juga perlu diperkirakan",
+      "key": "B",
+      "reason": "Cadangan saat ini positif tidak menjamin cukup kelak tanpa kebutuhan serta masukan/keluaran.",
+      "action": "retain"
+    },
+    {
+      "number": 60,
+      "id": 75358,
+      "answer": "bagan beberapa jalur, air tanah belum ditampilkan",
+      "key": "C",
+      "reason": "Air tanah belum ditampilkan pada model, bukan bukti air tanah tidak ada.",
+      "action": "retain"
+    },
+    {
+      "number": 61,
+      "id": 75360,
+      "answer": "26 unit",
+      "key": "D",
+      "reason": "Hari pertama 36+5−9=32. Hari kedua 32+4−8−2=26. Semua masukan dan keluaran dicatat satu kali.",
+      "action": "revise",
+      "bounded_model": "26"
+    },
+    {
+      "number": 62,
+      "id": 75362,
+      "answer": "6 unit",
+      "key": "C",
+      "reason": "Tanpa kehilangan tambahan, isi seharusnya 28+8−11=25. Catatan akhir 19, sehingga kehilangan yang belum tercatat 25−19=6.",
+      "action": "revise",
+      "bounded_model": "6"
+    },
+    {
+      "number": 63,
+      "id": 75364,
+      "answer": "Q dan R",
+      "key": "D",
+      "reason": "P gagal hari pertama dengan lima. Q memenuhi enam atau lebih setiap hari, R delapan setiap hari. Total sama tidak menggantikan batas harian.",
+      "action": "revise",
+      "bounded_model": "([24, 24, 24], ['Q', 'R'])"
+    },
+    {
+      "number": 64,
+      "id": 75366,
+      "answer": "6 unit",
+      "key": "C",
+      "reason": "Total air 14+22=36 dan luas gabungan 2+4=6. Nilai gabungan 36÷6=6, bukan rata-rata sederhana dari dua kepadatan ketika luas berbeda.",
+      "action": "revise",
+      "bounded_model": "Fraction(6, 1)"
+    },
+    {
+      "number": 65,
+      "id": 75368,
+      "answer": "Rata-rata P dan Q sama 4 unit, tetapi rentang P 2 dan Q 4.",
+      "key": "D",
+      "reason": "P 3+4+5=12 dan Q 2+4+6=12, masing-masing tiga ulangan, rata-rata empat. Rentang P 5−3=2, Q 6−2=4.",
+      "action": "revise",
+      "bounded_model": "(Fraction(4, 1), Fraction(4, 1), 2, 4)"
+    },
+    {
+      "number": 66,
+      "id": 75370,
+      "answer": "11 unit",
+      "key": "D",
+      "reason": "Total masukan 2+4+0=6, total pemakaian 3×5=15. Cadangan akhir 20+6−15=11 unit.",
+      "action": "revise",
+      "bounded_model": "11"
+    },
+    {
+      "number": 67,
+      "id": 75372,
+      "answer": "A–B dan D–C",
+      "key": "D",
+      "reason": "A-B pada hangat, D-C pada sejuk, tiap pasangan berbeda penutup saja.",
+      "action": "retain",
+      "bounded_model": "[('A', 'B'), ('C', 'D')]"
+    },
+    {
+      "number": 68,
+      "id": 75374,
+      "answer": "17, 18, atau 19 mm",
+      "key": "B",
+      "reason": "Irisan harus lebih dari 16 dan kurang dari 20. Nilai bilangan bulat yang mungkin ialah 17,18,19, bukan batasnya.",
+      "action": "revise",
+      "bounded_model": "[17, 18, 19]"
+    },
+    {
+      "number": 69,
+      "id": 75376,
+      "answer": "B saja",
+      "key": "A",
+      "reason": "A dan C menjumlah 18. B hanya menjumlah 17, ada satu unit yang belum terjelaskan. Perlu memeriksa catatan atau metode B, bukan mengisi angka tanpa bukti.",
+      "action": "revise",
+      "bounded_model": "['B']"
+    },
+    {
+      "number": 70,
+      "id": 75378,
+      "answer": "P, Q, R",
+      "key": "A",
+      "reason": "P+Q+R=12 tepat tiga petak. Semua empat membutuhkan 18. Tiga petak lain yang memuat S paling sedikit 6+3+4=13, sehingga hanya P/Q/R mencapai tiga. Pembagian nyata tidak cukup dinilai dari permainan jumlah.",
+      "action": "revise",
+      "bounded_model": "[('P', 'Q', 'R')]"
+    },
+    {
+      "number": 71,
+      "id": 75380,
+      "answer": "8 mm dan 7 mm",
+      "key": "C",
+      "reason": "Tiga angka diketahui berjumlah 20, maka angka tertutup 28−20=8. Rata-rata empat hari 28÷4=7, berbeda dari angka tertutup.",
+      "action": "revise",
+      "bounded_model": "(8, Fraction(7, 1))"
+    },
+    {
+      "number": 72,
+      "id": 75382,
+      "answer": "dapat tampak lebih berbeda; selisih nyata tetap 2",
+      "key": "D",
+      "reason": "Pemotongan sumbu mengubah kesan visual, tetapi selisih angka 12−10 tetap2.",
+      "action": "retain",
+      "bounded_model": "(2, 2)"
+    },
+    {
+      "number": 73,
+      "id": 75384,
+      "answer": "18, 21, 16 unit",
+      "key": "C",
+      "reason": "Hari pertama 24−6=18. Kedua 18+8−5=21. Ketiga 21+2−7=16.",
+      "action": "revise",
+      "bounded_model": "(18, 21, 16)"
+    },
+    {
+      "number": 74,
+      "id": 75386,
+      "answer": "Bandingkan lebar saluran yang berbeda pada simulasi dengan jumlah masukan dan kondisi lain sama.",
+      "key": "D",
+      "reason": "Dua variabel berubah bersamaan. Simulasi dengan masukan sama membantu menelaah pengaruh lebar. Ini tidak menjadi petunjuk memasuki saluran atau menilai keselamatan suatu lokasi.",
+      "action": "revise"
+    },
+    {
+      "number": 75,
+      "id": 75388,
+      "answer": "P 4, Q 5 unit per satuan luas.",
+      "key": "D",
+      "reason": "Luas P 3×4=12, Q 5×2=10. P 48÷12=4, Q 50÷10=5. Banyak petak gambar bukan luas yang sama tanpa skala.",
+      "action": "revise",
+      "bounded_model": "(Fraction(4, 1), Fraction(5, 1))"
+    },
+    {
+      "number": 76,
+      "id": 75390,
+      "answer": "20 dan 34 mm",
+      "key": "A",
+      "reason": "Jumlah tiga hari yang diketahui 20. Dua yang belum tercatat minimal nol dan maksimal 7+7=14. Jadi batas total 20 sampai 34.",
+      "action": "revise",
+      "bounded_model": "(20, 34)"
+    },
+    {
+      "number": 77,
+      "id": 75392,
+      "answer": "P 5,Q 4, bukan Q lebih besar hanya dari volume",
+      "key": "B",
+      "reason": "P volume10/luas2=5, Q16/luas4=4; normalisasi model, bukan alat langsung.",
+      "action": "retain",
+      "bounded_model": "(Fraction(5, 1), Fraction(4, 1))"
+    },
+    {
+      "number": 78,
+      "id": 75394,
+      "answer": "4",
+      "key": "C",
+      "reason": "Semula ada S-A-T, S-B-T, S-A-B-T. Panah tambahan menambah S-T, menjadi empat jalur. Ini jumlah lintasan pada diagram.",
+      "action": "revise",
+      "bounded_model": "['SABT', 'SAT', 'SBT', 'ST']"
+    },
+    {
+      "number": 79,
+      "id": 75396,
+      "answer": "A–B–C",
+      "key": "B",
+      "reason": "Air cair dapat menguap, uap mengembun membentuk butir air awan, lalu air dapat turun sebagai hujan jika kondisi mendukung. Tidak semua awan segera menghasilkan hujan.",
+      "action": "revise",
+      "bounded_model": "[('A', 'B', 'C')]"
+    },
+    {
+      "number": 80,
+      "id": 75398,
+      "answer": "P dan R",
+      "key": "D",
+      "reason": "Sisa P 30−16−3=11, Q 30−15−6=9, R 30−13−7=10. Tepat sepuluh memenuhi batas minimal, sehingga P/R sesuai.",
+      "action": "revise",
+      "bounded_model": "['P', 'R']"
+    },
+    {
+      "number": 81,
+      "id": 75400,
+      "answer": "perbedaan tercatat pada gabungan tanah/kemiringan, belum sebab tunggal",
+      "key": "A",
+      "reason": "Jenis tanah dan kemiringan berubah bersama; penafsiran satu sebab belum didukung.",
+      "action": "retain"
+    },
+    {
+      "number": 82,
+      "id": 75402,
+      "answer": "Salah; P lebih lambat pada kondisi pertama, sama pada kedua, dan lebih cepat pada ketiga.",
+      "key": "B",
+      "reason": "Bandingkan tiap pasangan: 9>8 berarti P lebih lambat pertama, 6=6 sama, 4<5 P lebih cepat ketiga. Satu kondisi unggul tidak menetapkan semua.",
+      "action": "revise",
+      "bounded_model": "['Q', '=', 'P']"
+    },
+    {
+      "number": 83,
+      "id": 75404,
+      "answer": "B dan D",
+      "key": "C",
+      "reason": "B memuat waktu dan alat; D satuan dan tempat. B-C tidak memiliki tempat; C-D tidak memiliki waktu. B-D lengkap menurut model.",
+      "action": "revise",
+      "bounded_model": "[('B', 'D')]"
+    },
+    {
+      "number": 84,
+      "id": 75406,
+      "answer": "13 unit",
+      "key": "B",
+      "reason": "Masukan pertama 20−14=6. Sesudah pemakaian, isi 16; masukan kedua 23−16=7. Total masukan 6+7=13.",
+      "action": "revise",
+      "bounded_model": "13"
+    },
+    {
+      "number": 85,
+      "id": 75408,
+      "answer": "Klaim hanya penguapan terbantah, karena ada jalur kehilangan lain yang terverifikasi.",
+      "key": "A",
+      "reason": "Kata hanya mengecualikan jalur lain. Satu contoh sah adanya aliran keluar cukup membantah klaim universal itu, tanpa meniadakan kemungkinan penguapan juga terjadi.",
+      "action": "revise"
+    },
+    {
+      "number": 86,
+      "id": 75410,
+      "answer": "Q saja",
+      "key": "D",
+      "reason": "Rentang disyaratkan25–27; P mencakup24 dan28, hanya Q 26,26,26 memenuhi.",
+      "action": "retain",
+      "bounded_model": "['Q']"
+    },
+    {
+      "number": 87,
+      "id": 75412,
+      "answer": "P dan Q",
+      "key": "C",
+      "reason": "P menolak adanya hujan sepanjang rentang yang mencakup 10.00, sedangkan Q menyatakan hujan pada waktu itu. R berada di luar rentang P, jadi tidak otomatis bertentangan.",
+      "action": "revise",
+      "bounded_model": "['Q']"
+    },
+    {
+      "number": 88,
+      "id": 75414,
+      "answer": "4 unit",
+      "key": "B",
+      "reason": "Kebutuhan minimum 8+3×4=20, dari24 sisa maksimum4; model jumlah tertentu.",
+      "action": "retain",
+      "bounded_model": "4"
+    },
+    {
+      "number": 89,
+      "id": 75416,
+      "answer": "Lima hari teramati tanpa hujan; keadaan hari keenam belum diketahui.",
+      "key": "C",
+      "reason": "Nol yang terukur berbeda dari data kosong. Status hari keenam tidak memberi kepastian apakah hujan atau tidak.",
+      "action": "revise"
+    },
+    {
+      "number": 90,
+      "id": 75418,
+      "answer": "R",
+      "key": "B",
+      "reason": "P melebihi batas biaya tiga. Q dan R memenuhi batas. R menghemat tujuh, lebih banyak daripada Q enam. Pilihan mengikuti dua kriteria model.",
+      "action": "revise",
+      "bounded_model": "'R'"
+    },
+    {
+      "number": 91,
+      "id": 75420,
+      "answer": "3 mm, B lebih tinggi nilainya.",
+      "key": "B",
+      "reason": "A menunjukkan 6×2=12 mm, B 3×5=15 mm. Selisih tiga, meski batang B lebih pendek pada kertas.",
+      "action": "revise",
+      "bounded_model": "3"
+    },
+    {
+      "number": 92,
+      "id": 75422,
+      "answer": "5 unit",
+      "key": "D",
+      "reason": "Jumlah tersedia selama model 22+3×4=34. Agar akhir 19, total keluar 15. Tiga hari dengan pemakaian sama berarti 15÷3=5.",
+      "action": "revise",
+      "bounded_model": "Fraction(5, 1)"
+    },
+    {
+      "number": 93,
+      "id": 75424,
+      "answer": "Samakan volume awal, lama pengamatan, dan kondisi lain yang relevan; bedakan penutup.",
+      "key": "D",
+      "reason": "Perubahan beberapa faktor sekaligus membatasi simpulan. Menjaga kondisi selain penutup membuat perbandingan lebih terarah.",
+      "action": "revise"
+    },
+    {
+      "number": 94,
+      "id": 75426,
+      "answer": "Jumlah air keluar A sama dengan jumlah tertahan B, dan sebaliknya.",
+      "key": "C",
+      "reason": "A keluar 20−8=12, B keluar 20−12=8. Keduanya mempunyai kategori yang bertukar nilainya, dengan masukan sama.",
+      "action": "revise",
+      "bounded_model": "(12, 8)"
+    },
+    {
+      "number": 95,
+      "id": 75428,
+      "answer": "Belum siap dinyatakan menurut aturan karena satu syarat belum diketahui.",
+      "key": "A",
+      "reason": "Aturan meminta dua syarat terpenuhi. Belum diperiksa berbeda dari gagal atau lulus. Untuk kegiatan nyata, keputusan keselamatan berada pada pendamping yang berwenang.",
+      "action": "revise"
+    },
+    {
+      "number": 96,
+      "id": 75430,
+      "answer": "12 mm, sesuai angka P pada rentang 06–08.",
+      "key": "B",
+      "reason": "Q mencatat 18 mm selama dua rentang. Bagian 08–10 sebesar 6, jadi 06–08 sebesar 18−6=12 mm. Kecocokan pada satu rentang bukan jaminan kedua alat selalu tepat.",
+      "action": "revise",
+      "bounded_model": "12"
+    },
+    {
+      "number": 97,
+      "id": 75432,
+      "answer": "Q dan R",
+      "key": "D",
+      "reason": "P gagal karena satu sisa sembilan. Q mencapai 12 dan tepat 10, R 11 pada keduanya. Batas berlaku per skenario, bukan pada rata-rata.",
+      "action": "revise",
+      "bounded_model": "['Q', 'R']"
+    },
+    {
+      "number": 98,
+      "id": 75434,
+      "answer": "2: A dan D",
+      "key": "C",
+      "reason": "A, B, C berasal dari satu pengukuran yang sama. D berasal dari pengukuran lain. Dua asal data perlu dicocokkan cakupan/metodenya sebelum dibandingkan.",
+      "action": "revise",
+      "bounded_model": "2"
+    },
+    {
+      "number": 99,
+      "id": 75436,
+      "answer": "saluran,peresapan,keadaan tanah serta kondisi wilayah yang ditinjau",
+      "key": "D",
+      "reason": "Saluran, peresapan, kondisi tanah dan wilayah memberi informasi tambahan tentang potensi dampak hujan.",
+      "action": "retain"
+    },
+    {
+      "number": 100,
+      "id": 75438,
+      "answer": "Awan dapat terbentuk dari butir air atau kristal es; hujan memerlukan kondisi yang mendukung, tidak selalu terjadi segera.",
+      "key": "D",
+      "reason": "Terbentuknya awan tidak otomatis menghasilkan hujan. Kondisi butir air dan proses di atmosfer menentukan apakah terjadi presipitasi; teks perlu membatasi klaim.",
+      "action": "revise"
+    }
+  ]
+}

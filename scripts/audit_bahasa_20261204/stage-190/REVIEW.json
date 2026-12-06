@@ -1,0 +1,58 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "e123811c0d6b5ed230aaa749b3155dc37b104c4cf2ce31ceac9b0dcf36c44c25",
+  "questions_read": 100,
+  "questions_reauthored": 70,
+  "questions_retained": 30,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "964d5334ed5822db5b3f5492a4da5967fb81e8da4655aae6ad1510b40c9d227f",
+  "findings": "All 100 original questions, options, keys, explanations and original trace PNG reviewed. Retain basic sound source and vibration, ear, pitch/loudness/duration distinctions, musical examples and abstract static unscaled trace reading. Replace acoustic transmission, physical apparatus, material or resonance tuning, source/distance, gain, schedules, real timing, optimization and unsafe distractors with musical vocabulary, conceptual examples, printed symbols, classification and evidence. #61/86 static trace comparison, #62/69/73/81/85/87/94/97 count reconciliation, #63/64/67/76/79/80/91 compare categories, #65/74/77/89/95 printed patterns and sets, #66/68/70/71/78/82/83/84/92/93/99/100 logical order and permutations, #72/90 counterexample, #75/96 finite pairs, #88 topic coverage, #98 missing heading.",
+  "images": {
+    "source_image_references": 10,
+    "kept_numbers": [
+      9,
+      10,
+      19,
+      30,
+      33,
+      39,
+      48,
+      55,
+      61,
+      86
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      65,
+      74,
+      77
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "e045718951fadea7b6d5b022b6ddeb127ec56921a7099e76353683cc2daf6727",
+    "detached_media_sha256": "b652190fca5c505160f5e6530cf5d9c45ae718e377a7e8b3fc28f82a7fd9d7eb",
+    "media_source_sha256": "9e17be6ec9f54e73260e6ffbea69058398011fe661d95665baa1be5e3653dea6",
+    "media_native_sha256": "49343f030a81c36a9784c7bddc4faf19f3fe547ab55d31a37a9362dacc5208f2",
+    "media_design_sha256": "0f25291fae69aa866f9a9fc7683d0c409d36b7a3df79ace2e075439fc17e3595",
+    "visual_review": "Original unscaled abstract trace diagram A4 small, B8 small, C4 large, D8 large. Three new static printed symbol diagrams individually viewed. Counts and labels match options. Source/native pixels matched; original files preserved. No actual acoustic frequency, dB, engineering or transmission instructions.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+    "guide_read": "Local Fase A semester2 unit6 and original RESEARCH.md read. Prior NIDCD How Do We Hear and How is Sound Measured general source/ear, pitch/loudness/duration distinctions and basic auditory wellbeing. No medical limits or actual acoustic experimental parameters."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic sound concepts;30 compare definitions, descriptive evidence and static patterns;40 logical label assignment, contradictions, finite cases, count bounds and printed patterns",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,70 revised,30 retained. No new IDs.",
+    "Ten original references retained and three new static illustrations. Original files preserved.",
+    "General sound and music concepts, no hardware, propagation optimization, gain, actual timing or exposure thresholds.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

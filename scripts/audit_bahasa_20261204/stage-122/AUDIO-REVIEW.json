@@ -1,0 +1,149 @@
+{
+  "status": "semantic_review_passed",
+  "audio_manifest_sha256": "a3001cba81608579a30bf485b8c3ad3005aac684363cea7db855bbf6ec975ce1",
+  "transcript_sha256": "ba671c08ccb261c1402ec3973ddf783c512a2c6b6a2d9f8edd022276c3de1e21",
+  "clips": 16,
+  "reviewed_all_transcripts": true,
+  "human_listening_claim": false,
+  "refined_numbers": [
+    5
+  ],
+  "refined_again": [],
+  "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+  "voice_license": {
+    "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+    "trainer_url": "https://brycebeattie.com/files/tts/",
+    "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+    "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Lessac model considered but rejected due to restrictive underlying dataset terms; none of its clips published."
+  },
+  "checks": [
+    {
+      "number": 1,
+      "sha256": "e933c711254587693f4deadd3324c19d10191e78540a1beabc8b4a68997c93f0",
+      "transcript": "I have six buttons.",
+      "answer": "6 kancing",
+      "note": "Six buttons recognized, not sixteen.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 3,
+      "sha256": "ba9e8f0dd8178fa6bf0925cf2fb8f9f37938f7f47bdbe77fe25355356249ddc0",
+      "transcript": "There are 10 pencils in the box.",
+      "answer": "10 pensil",
+      "note": "10 pencils represented as numeric transcription; ten correct.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 5,
+      "sha256": "02f7ae95aceef4ea2e4aa045b2091d060cc970b1b0c6a91ba20edb90ebb6621c",
+      "transcript": "I can see eight shells on the beach.",
+      "answer": "8",
+      "note": "Final redo clearly eight shells on the beach; first ASR did not recognize number and is not installed.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 8,
+      "sha256": "517e028659577fb09c867c8cfe7619fe714750a6c933f7d0074ec7595f937a1f",
+      "transcript": "Our art class is on Wednesday.",
+      "answer": "Rabu",
+      "note": "Art class on Wednesday.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 11,
+      "sha256": "9c6eccf20d25abaa878054b751a4e0046e9342801bb1dd380d605969a42788c0",
+      "transcript": "It's four o'clock.",
+      "answer": "Pukul empat tepat",
+      "note": "Four o’clock, no morning/evening information.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 16,
+      "sha256": "74b9edd7dbd51d6662739ceeeaadcb0505bc4f1e6338b56459c0796d89ee4040",
+      "transcript": "We will have a picnic on Saturday.",
+      "answer": "Sabtu",
+      "note": "Picnic on Saturday.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 17,
+      "sha256": "61d22de8a279219d4c010821fe1522fba426e2b02d3bd755238abdfacf42a0e9",
+      "transcript": "My number is 19.",
+      "answer": "19",
+      "note": "Number 19, nineteen recognized.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 20,
+      "sha256": "9e512ecd5bac6d1249aac567e7d05bcfe71598eb6172c8a5dde4cb211d68cd4a",
+      "transcript": "The game starts at 2 o'clock.",
+      "answer": "Pukul dua tepat",
+      "note": "Game starts at 2 o’clock.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 24,
+      "sha256": "dd28a853148e05f6073fe7f4b4ccdf0dd54b8800ff6b366d63b4b6688eb32ec3",
+      "transcript": "There are 15 stars on the page.",
+      "answer": "15",
+      "note": "15 stars, fifteen recognized.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 32,
+      "sha256": "077372633edd5fc5a72ca101e49d9c45c3c9e9712ecc510f33d498c9344eb713",
+      "transcript": "I have sixteen shells. My little sister has six.",
+      "answer": "ten",
+      "note": "Sixteen shells and sister has six, difference ten.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 34,
+      "sha256": "3864b0cba963a5800f6ba55631bbad2ea4b298db396d1a34f16252f813d21f08",
+      "transcript": "The book club meets on Friday at 9 o'clock in the morning.",
+      "answer": "Jumat pukul sembilan pagi",
+      "note": "Friday at 9 in the morning, all three fields.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 37,
+      "sha256": "348893b1fffb993522efca5997ddf97773cd526b8b0b0a9c83d90a08bc606dfa",
+      "transcript": "Come to the art class at three o'clock in the afternoon.",
+      "answer": "15.00",
+      "note": "Three o’clock in afternoon, 15.00.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 46,
+      "sha256": "68e68cb44236757fba85e02097b2d10f237d2a49eb30983e98fd71739f6d339d",
+      "transcript": "Number 18, please, not 80.",
+      "answer": "18",
+      "note": "18 explicitly requested, not 80.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 48,
+      "sha256": "6c4bd4e3f61b781a5abab63b8e528213f6fc23ead02107d4fbda72ab4d83b018",
+      "transcript": "See you on Tuesday. Oh, sorry, on Thursday instead.",
+      "answer": "Thursday",
+      "note": "Tuesday corrected to Thursday instead.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 59,
+      "sha256": "828d021c177d580f1724b27359a3b4ac8aa509a8c3893df0342c65acb39b3f5a",
+      "transcript": "The party is on Sunday at 11 o'clock.",
+      "answer": "Sunday",
+      "note": "Sunday at 11; day requested, Sunday.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 77,
+      "sha256": "9b30910d2cbdb49f99c3bcbf875a79483964dc4c80bf8b9e0c0600aa0be51973",
+      "transcript": "See you tomorrow at 8 o'clock in the morning. Sorry, I mean one day after that at the same time.",
+      "answer": "Monday at eight o'clock in the morning",
+      "note": "Tomorrow at 8 morning, then one day after that same time; Saturday source day supplied.",
+      "semantic_key_supported": true
+    }
+  ]
+}

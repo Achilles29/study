@@ -1,1209 +1,1127 @@
-# Menyimpan, mengelola, dan menamai data — kelas 3 SD
+# Menyimpan mengelola dan menamai data — revisi bahasa 4 Desember 2026
 
-Semester 1, Informatika Dasar dan Literasi Digital; pengayaan lokal.
+Pilihan ganda ini melatih pengelompokan berkas, penamaan, struktur folder, salinan, versi, kapasitas, dan penelusuran riwayat. Kegiatan mengelola berkas kelas perlu dilakukan atas izin serta arahan guru.
 
-## 1. Mudah
+## 1. Mudah — ID 39042
 
-Rina menyimpan puisi digital agar dapat dibuka lagi. Hasil simpan yang berisi puisinya disebut ...
+Rina membuka dokumen puisi yang disimpan kemarin. Dalam komputer, dokumen yang memiliki isi serta nama itu disebut ...
 
-A. orang yang membaca puisi
-B. laci meja tempat duduk
-C. papan ketik fisik
-D. berkas atau file
+- **A.** Folder.
+- **B.** Pintasan folder.
+- **C.** Program pengolah kata.
+- **D.** Berkas.
 
-Kunci: D
-Pembahasan: Berkas merupakan kumpulan data yang disimpan dengan identitas tertentu. Isi puisi dapat menjadi berkas, sedangkan alat dan pengguna mempunyai peran lain.
+**Kunci: D.** Berkas menyimpan data tertentu, misalnya dokumen puisi. Folder mengatur tempat berkas dan program membantu membuka atau menyuntingnya.
 
-## 2. Mudah
+## 2. Mudah — ID 39044
 
-Folder membantu mengatur pekerjaan digital dengan cara ...
+Di layar terdapat folder Gambar. Di dalamnya ada tiga ilustrasi kelas dengan nama masing-masing. Apa gunanya folder Gambar?
 
-A. mengubah semua gambar menjadi bunyi
-B. mengganti seluruh isi berkas dengan nama folder
-C. mengelompokkan berkas pada tempat yang diberi nama
-D. memastikan setiap berkas selalu mempunyai isi sama
+- **A.** Menentukan ketiga ilustrasi memiliki isi yang sama.
+- **B.** Menentukan aplikasi yang menciptakan setiap gambar.
+- **C.** Mengelompokkan tiga berkas pada tempat yang sama.
+- **D.** Mengubah ukuran ketiga ilustrasi.
 
-Kunci: C
-Pembahasan: Folder menjadi wadah pengelompokan dalam sistem berkas. Menaruh beberapa karya di satu folder tidak menyamakan isi atau mengubah jenis semua karya itu.
+**Kunci: C.** Folder mengatur lokasi berkas agar mudah ditemukan. Isi, aplikasi pembuat dan ukuran berkas tidak ditentukan hanya oleh foldernya.
 
-## 3. Mudah
+## 3. Mudah — ID 39046
 
 Empat nama berikut dipakai untuk laporan pengamatan kacang minggu pertama. Nama yang paling membantu mengenali isi ialah ...
 
-A. Kacang_Minggu01
-B. baru_banget
-C. coba_lagi
-D. yang_ini
+- **A.** Kacang_Minggu01
+- **B.** baru_banget
+- **C.** coba_lagi
+- **D.** yang_ini
 
-Kunci: A
-Pembahasan: Nama yang memuat topik serta waktu pengamatan memberi petunjuk isi. Kata baru atau ini dapat membingungkan ketika ada banyak pekerjaan; nama tidak menggantikan pemeriksaan isi bila ketepatannya penting.
+**Kunci: A.** Nama yang memuat topik serta waktu pengamatan memberi petunjuk isi. Kata baru atau ini dapat membingungkan ketika ada banyak pekerjaan; nama tidak menggantikan pemeriksaan isi bila ketepatannya penting.
 
-## 4. Mudah
+## 4. Mudah — ID 39048
 
-Dalam kegiatan ini, perintah SALIN membuat berkas kedua dan membiarkan asal tetap. Sesudah menyalin gambar dari folder Karya ke Cadangan, yang terjadi ialah ...
+Draf poster milik kelas ada di Karya. Guru menyalinnya ke folder Cadangan yang kosong. Tidak ada perubahan lain. Di mana poster kini tersedia?
 
-A. seluruh folder Karya berubah nama menjadi Cadangan
-B. gambar pasti hanya ada di Cadangan karena asal otomatis hilang
-C. gambar ada pada Karya dan salinannya pada Cadangan
-D. kedua folder menjadi satu folder yang sama
+- **A.** Hanya di Karya.
+- **B.** Hanya di Cadangan.
+- **C.** Di Karya dan Cadangan.
+- **D.** Pada folder induk Karya saja.
 
-Kunci: C
-Pembahasan: SALIN pada skenario membuat salinan terpisah. Berkas asal tetap di Karya; cara ini berbeda dari PINDAH yang mengubah lokasi asal tanpa meninggalkan salinan di tempat lama.
+**Kunci: C.** Menyalin membuat berkas tambahan tanpa mengeluarkan asal. Kedua folder kini memiliki poster.
 
-## 5. Mudah
+## 5. Mudah — ID 39050
 
-Perintah PINDAH pada aplikasi latihan mengubah lokasi tanpa membuat salinan tambahan. Sesudah P dipindah dari KotakA ke KotakB, letaknya ialah ...
+Karya digital P semula berada di folder Draf. Setelah diperiksa, pembuat memindahkannya ke folder Selesai. Tidak ada penyalinan. Di manakah P sekarang?
 
-A. di kedua kotak sebagai dua salinan baru
-B. tetap hanya di KotakA karena nama P sama
-C. di luar semua folder dan pasti tidak dapat ditemukan
-D. di KotakB, tanpa P pada KotakA
+- **A.** Draf saja.
+- **B.** Draf dan Selesai.
+- **C.** Folder induk Selesai.
+- **D.** Selesai saja.
 
-Kunci: D
-Pembahasan: Pindah memindahkan berkas dari sumber ke tujuan menurut aturan yang diberikan. Nama sama tidak berarti lokasinya tidak berubah; berkas juga tidak otomatis terhapus dari seluruh sistem.
+**Kunci: D.** Pemindahan mengubah lokasi berkas. Karena tidak disalin, berkas tidak tertinggal di Draf.
 
-## 6. Mudah
+## 6. Mudah — ID 39052
 
-Guru menamai folder kelas “Kebun”, lalu menaruh folder “Foto” di dalamnya. Foto merupakan ...
+Folder Kebun mempunyai subfolder Foto. Di dalam Foto ada dua gambar. Manakah wadah yang langsung berisi kedua gambar itu?
 
-A. nama baru untuk seluruh komputer
-B. berkas yang pasti hanya satu halaman
-C. subfolder dalam Kebun
-D. alat untuk memotret tanaman secara fisik
+- **A.** Kebun.
+- **B.** Folder induk Kebun.
+- **C.** Foto.
+- **D.** Salah satu gambar.
 
-Kunci: C
-Pembahasan: Subfolder adalah folder di dalam folder lain. Hubungan tempat ini tidak menentukan banyak berkas atau alat yang dipakai membuatnya.
+**Kunci: C.** Foto merupakan subfolder Kebun yang berisi kedua gambar secara langsung.
 
-## 7. Mudah
+## 7. Mudah — ID 39054
 
-Pada model, GANTI NAMA hanya mengubah nama, bukan isi. Lukisan burung diganti namanya dari A menjadi Kebun. Yang tetap ialah ...
+Draf lukisan burung bernama A. Rani mengubah nama berkas menjadi Burung_Pipit tanpa menyunting gambarnya. Pernyataan mana yang benar?
 
-A. gambar otomatis menjadi foto kebun nyata
-B. berkas berubah menjadi alat penyimpan baru
-C. isi lukisan burung pada berkas itu
-D. nama A masih menjadi satu-satunya nama yang tampil
+- **A.** Berkas lama otomatis mempunyai salinan dengan nama A.
+- **B.** Gambar berubah menjadi foto burung sungguhan.
+- **C.** Gambar di dalam berkas tetap lukisan burung yang sama.
+- **D.** Nama baru mengubah lukisan menjadi berkas suara.
 
-Kunci: C
-Pembahasan: Nama memberi petunjuk, tetapi perubahan nama saja tidak menggambar ulang isi. Karena aturan model menyatakan isi tetap, label baru Kebun tidak membuktikan gambar di dalamnya sudah berbeda.
+**Kunci: C.** Perubahan hanya terjadi pada nama. Isi gambar yang tersimpan tidak digambar ulang.
 
-## 8. Mudah
+## 8. Mudah — ID 39056
 
-Sebelum menutup program yang tidak menyimpan otomatis, Seno ingin hasil terakhir dapat dibuka lagi. Langkah yang sesuai ialah ...
+Program menggambar yang digunakan Seno tidak menyimpan secara otomatis. Ia hendak melanjutkan karyanya besok dari versi terakhir. Apa yang perlu dilakukan sebelum menutup program?
 
-A. simpan perubahan dan periksa tempat berkasnya
-B. menutup program lalu menganggap semua perubahan pasti tersimpan
-C. cukup menyebut nama berkas dengan suara keras
-D. mengganti warna meja tanpa menyimpan
+- **A.** Simpan perubahan dan pastikan lokasi berkas diketahui.
+- **B.** Periksa warna gambar tanpa menyimpannya.
+- **C.** Catat nama program yang dibuka.
+- **D.** Buka folder gambar tanpa menyimpan perubahan.
 
-Kunci: A
-Pembahasan: Penyimpanan perlu dijalankan pada program yang tidak otomatis menyimpan. Memeriksa nama serta lokasi membantu menemukan hasil, sedangkan tampilan atau ucapan saja tidak menulis berkas.
+**Kunci: A.** Perubahan harus disimpan agar tersedia pada sesi berikutnya. Mengetahui lokasi mempermudah menemukan berkas.
 
-## 9. Mudah
+## 9. Mudah — ID 39058
 
-Di folder ada catatan “v1 = versi pertama, v2 = versi kedua”. Dua berkas berjudul Kebun_v1 dan Kebun_v2 menunjukkan ...
+Kelompok menuliskan “v1 = versi pertama, v2 = versi kedua” pada petunjuk kerja. Bagian v2 dari nama Kebun_v2 memberi tahu apa?
 
-A. nomor versi menurut kesepakatan itu
-B. v1 pasti tidak boleh dibaca lagi
-C. dua berkas pasti mempunyai foto dengan warna berbeda
-D. v2 selalu dua kali lebih besar ruangnya daripada v1
+- **A.** Tahap versi kedua.
+- **B.** Banyak gambar di dalam laporan.
+- **C.** Banyak pembuat laporan.
+- **D.** Waktu tepat laporan dibuka.
 
-Kunci: A
-Pembahasan: Nomor versi membantu mengenali tahap penyusunan menurut aturan kelompok. Nomor itu tidak menentukan ukuran berkas, isi perubahan, atau izin membaca; hal tersebut perlu informasi lain.
+**Kunci: A.** Penanda versi mempunyai arti sesuai kesepakatan. Jumlah gambar, penulis dan waktu akses perlu informasi lain.
 
-## 10. Mudah
+## 10. Mudah — ID 39060
 
-Dua anak sama-sama menyimpan berkas bernama Cerita, masing-masing pada folder pribadi yang berbeda. Informasi tambahan untuk menunjuk salah satunya ialah ...
+Terdapat dua dokumen bernama Cerita. Satu berada dalam folder Nino, satu lagi pada folder Lia. Informasi apa yang paling membantu memilih dokumen Lia?
 
-A. nama semua printer yang tidak dipakai
-B. warna seragam pembaca tanpa melihat lokasi
-C. jumlah kursi di ruangan
-D. folder tempat Cerita yang dimaksud
+- **A.** Nama aplikasi pembaca.
+- **B.** Jenis huruf dalam nama Cerita.
+- **C.** Tanggal hari ini.
+- **D.** Nama folder tempat dokumen berada.
 
-Kunci: D
-Pembahasan: Nama pendek sama dapat muncul pada lokasi berbeda. Identitas tempat membantu menentukan berkas yang dicari; satu nama saja belum selalu menunjuk satu berkas di seluruh komputer.
+**Kunci: D.** Nama pendek sama belum membedakan dua berkas. Lokasi folder Lia menunjukkan berkas yang dimaksud.
 
-## 11. Mudah
+## 11. Mudah — ID 39062
 
-Berkas yang baru selesai diperbaiki perlu dibedakan dari draf sebelumnya. Tujuan penanda versi ialah ...
+Pada akhir kegiatan, guru ingin membedakan draf awal, draf setelah koreksi, dan naskah selesai. Mengapa label v1, v2, v3 dapat membantu?
 
-A. menghapus kebutuhan memeriksa isi akhir
-B. menjamin setiap perubahan pasti lebih benar tanpa dibaca
-C. membantu mengenali tahap perubahan
-D. mengubah nama menjadi kata rahasia yang harus dibagikan
+- **A.** Menunjukkan jumlah kata setiap naskah.
+- **B.** Menandakan ukuran berkas masing-masing.
+- **C.** Menunjukkan urutan tahap sesuai kesepakatan.
+- **D.** Menjelaskan semua isi tanpa perlu membuka naskah.
 
-Kunci: C
-Pembahasan: Penanda versi membantu urutan dan hubungan antarhasil. Mutu isi tetap diperiksa; versi lebih baru dapat memuat kesalahan baru maupun perbaikan.
+**Kunci: C.** Penanda versi membuat urutan perubahan lebih jelas, tetapi isi dan mutu tetap perlu diperiksa.
 
-## 12. Mudah
+## 12. Mudah — ID 39064
 
 Salinan cadangan dipakai terutama agar ...
 
-A. ada bahan yang dapat dipulihkan bila salinan kerja bermasalah
-B. komputer tidak memerlukan penyimpanan sama sekali
-C. nama berkas tidak perlu lagi dicatat
-D. semua kesalahan isi otomatis diperbaiki tanpa pemeriksaan
+- **A.** ada bahan yang dapat dipulihkan bila salinan kerja bermasalah
+- **B.** komputer tidak memerlukan penyimpanan sama sekali
+- **C.** nama berkas tidak perlu lagi dicatat
+- **D.** semua kesalahan isi otomatis diperbaiki tanpa pemeriksaan
 
-Kunci: A
-Pembahasan: Cadangan menyediakan salinan untuk pemulihan. Nilainya bergantung isi, waktu, keterbacaan, dan tempat penyimpanan; ia tidak otomatis memperbaiki ejaan atau menggantikan seluruh pengelolaan.
+**Kunci: A.** Cadangan menyediakan salinan untuk pemulihan. Nilainya bergantung isi, waktu, keterbacaan, dan tempat penyimpanan; ia tidak otomatis memperbaiki ejaan atau menggantikan seluruh pengelolaan.
 
-## 13. Mudah
+## 13. Mudah — ID 39066
 
-Folder bersama berisi karya beberapa teman. Sebelum menghapus berkas yang belum dikenali, sikap yang tepat ialah ...
+Di folder kelas, Tia menemukan dokumen yang namanya tidak dikenal. Ia ingin merapikan folder bersama. Apa yang paling tepat dilakukan terhadap dokumen itu?
 
-A. anggap tidak dikenali berarti pasti tidak berguna
-B. periksa identitas dan bicarakan dengan guru atau penanggung jawab
-C. hapus dahulu agar daftar tampak pendek
-D. ganti semua nama menjadi milik sendiri
+- **A.** Tangani hanya karya miliknya dan anggap dokumen lain sudah diperiksa.
+- **B.** Cari tahu isi atau pemiliknya bersama guru sebelum mengubah apa pun.
+- **C.** Beri tanda Selesai meski isi belum diketahui.
+- **D.** Buat salinan baru tanpa mengetahui kegunaannya.
 
-Kunci: B
-Pembahasan: Berkas yang belum dikenali dapat masih dibutuhkan orang lain. Pemeriksaan serta persetujuan pengelola membantu mencegah kehilangan; kerapian bukan sekadar mengurangi jumlah tampilan.
+**Kunci: B.** Dokumen bersama mungkin masih diperlukan. Identifikasi serta kesepakatan dengan pengelola perlu dilakukan sebelum perubahan.
 
-## 14. Mudah
+## 14. Mudah — ID 39068
 
-Aplikasi latihan mempunyai tempat sampah. Berkas yang terhapus biasa masih dapat dipulihkan selama belum dihapus permanen. Setelah keliru menghapus, langkah awal ialah ...
+Sebuah gambar kelas keliru masuk tempat sampah aplikasi. Aplikasi masih menyediakan pemulihan dan berkas belum hilang permanen. Bagaimana mengusahakan gambar kembali?
 
-A. menghapus permanen semua isi tempat sampah agar rapi
-B. membuat nama berkas sama dan menganggap isi lama otomatis kembali
-C. langsung menyatakan semua berkas selamanya hilang
-D. minta pendamping memeriksa tempat sampah dan memulihkan berkas yang tepat
+- **A.** Cari ikon aplikasi lain yang mirip.
+- **B.** Buat judul baru untuk gambar kosong.
+- **C.** Catat nama gambar sebagai bukti isi telah kembali.
+- **D.** Minta guru memeriksa dan memulihkan gambar yang benar.
 
-Kunci: D
-Pembahasan: Kemungkinan pulih diberikan oleh aturan aplikasi ini. Memulihkan berkas berbeda dari membuat berkas baru bernama sama; nama baru tidak menciptakan kembali isi lama yang hilang.
+**Kunci: D.** Menurut kondisi aplikasi, berkas masih tersedia untuk dipulihkan. Nama baru atau ikon serupa tidak menggantikan isi yang tersimpan.
 
-## 15. Mudah
+## 15. Mudah — ID 39070
 
-Di ujung nama foto tertulis .png. Bagian tersebut umumnya membantu menunjukkan ...
+Nama berkas Bunga.png memiliki bagian .png. Informasi apa yang biasanya diberikan bagian itu?
 
-A. jumlah teman yang boleh melihat secara pasti
-B. umur pembuat foto
-C. jenis atau format berkas gambar
-D. nama folder yang wajib dipakai semua sekolah
+- **A.** Lokasi pasti tempat foto disimpan.
+- **B.** Jumlah piksel gambar.
+- **C.** Format berkas berupa gambar.
+- **D.** Kepastian siapa pembuat gambar.
 
-Kunci: C
-Pembahasan: Ekstensi dapat memberi petunjuk format dan aplikasi yang sesuai. Ia tidak menjamin isi, kepemilikan, izin, atau umur pembuat. Paket tidak meminta anak menghafal banyak ekstensi teknis.
+**Kunci: C.** Ekstensi lazim menjadi petunjuk format. Ukuran, isi, lokasi, dan pembuat perlu informasi lain.
 
-## 16. Mudah
+## 16. Mudah — ID 39072
 
-Mengubah nama foto.png menjadi foto.mp3 tanpa mengonversi isi tidak otomatis membuatnya ...
+Dalam kartu latihan, isi foto.png tetap berupa gambar walaupun label akhirnya diganti menjadi foto.mp3. Apakah foto itu sudah menjadi rekaman suara?
 
-A. rekaman suara yang benar
-B. berbeda tulisan pada bagian akhir nama
-C. memerlukan pemeriksaan bila sulit dibuka
-D. memiliki nama baru
+- **A.** Belum, karena perubahan nama tidak mengubah format isi.
+- **B.** Sudah, karena setiap nama berakhir .mp3 menentukan isi secara pasti.
+- **C.** Sudah, asalkan gambar pernah dibuka sebelumnya.
+- **D.** Belum, karena gambar perlu lebih banyak ruang daripada suara.
 
-Kunci: A
-Pembahasan: Mengganti ekstensi saja bukan proses mengubah isi format gambar menjadi audio. Nama akhir baru dapat membuat pemilihan aplikasi keliru; konversi yang sesuai berbeda dari sekadar penamaan.
+**Kunci: A.** Mengganti nama bukan mengubah data gambar menjadi audio. Ekstensi baru bahkan dapat tidak cocok dengan format asli.
 
-## 17. Mudah
+## 17. Mudah — ID 39074
 
-Petunjuk mencari berkas berbunyi “Kelas3, lalu Bunga, lalu Catatan”. Urutan itu menjelaskan ...
+Petunjuk pencarian dokumen menunjukkan Kelas3 → Bunga → Catatan. Apa arti susunan nama tersebut?
 
-A. jumlah halaman yang pasti tiga
-B. tiga versi yang selalu sama isi
-C. jalur lokasi melalui folder
-D. nama tiga pemilik yang harus berbeda
+- **A.** Urutan tiga penulis.
+- **B.** Tiga nomor versi.
+- **C.** Urutan lokasi yang ditelusuri.
+- **D.** Jumlah isi dokumen.
 
-Kunci: C
-Pembahasan: Jalur memberi petunjuk urutan tempat yang dibuka. Banyak nama dalam jalur bukan otomatis banyak halaman, versi, atau pemilik berkas.
+**Kunci: C.** Jalur menyatakan hubungan lokasi dari folder ke isi berikutnya, bukan jumlah pembuat atau versi.
 
-## 18. Mudah
+## 18. Mudah — ID 39076
 
-Setelah mengganti isi laporan, guru meminta judul berkas tetap mudah dipahami. Pilihan yang sesuai ialah ...
+Untuk proyek tumbuhan, setiap kelompok menyimpan laporan mingguan. Nama mana paling mudah dipahami saat semua laporan terkumpul?
 
-A. nama singkat yang menyebut topik dan penanda versi yang disepakati
-B. semua berkas diberi nama Ini supaya tidak ada perbedaan
-C. nama yang hanya berisi banyak tanda seru tanpa arti
-D. nama dipilih agar tidak seorang pun dapat mengenali topiknya
+- **A.** Kacang_K2_Minggu03.
+- **B.** Laporan_baru.
+- **C.** Dokumen_terakhir.
+- **D.** Karya_kelompok.
 
-Kunci: A
-Pembahasan: Tujuan penamaan ialah membantu menemukan serta membedakan berkas. Aturan kelas dapat berbeda, tetapi nama perlu dipahami bersama dan sesuai kebutuhan, bukan sengaja menyembunyikan topik.
+**Kunci: A.** Nama pertama menyatakan topik, kelompok dan waktu secara langsung. Tiga lainnya belum membedakan laporan secara cukup.
 
-## 19. Mudah
+## 19. Mudah — ID 39078
 
 Daftar berkas dapat disusun menurut nama atau tanggal perubahan. Mengapa petugas perlu tahu cara urut yang sedang dipakai?
 
-A. posisi paling atas belum selalu berarti versi isi paling baru
-B. setiap daftar otomatis selalu urut menurut nomor versi
-C. urutan tampilan selalu mengubah isi semua berkas
-D. berkas terbawah pasti rusak
+- **A.** posisi paling atas belum selalu berarti versi isi paling baru
+- **B.** setiap daftar otomatis selalu urut menurut nomor versi
+- **C.** urutan tampilan selalu mengubah isi semua berkas
+- **D.** berkas terbawah pasti rusak
 
-Kunci: A
-Pembahasan: Tampilan bergantung pilihan urut. Nama dan tanggal juga perlu ditafsirkan sesuai riwayat; posisi atas sendiri tidak membuktikan isi atau mutu berkas.
+**Kunci: A.** Tampilan bergantung pilihan urut. Nama dan tanggal juga perlu ditafsirkan sesuai riwayat; posisi atas sendiri tidak membuktikan isi atau mutu berkas.
 
-## 20. Mudah
+## 20. Mudah — ID 39080
 
-Karya disalin ke media cadangan sebelum perbaikan. Setelah itu salinan kerja diedit, tanpa sinkronisasi otomatis. Salinan cadangan ...
+Pameran mempunyai satu draf poster dan satu salinan terpisah. Kelompok ingin mencoba dua susunan gambar berbeda tanpa perubahan pada salah satu memengaruhi yang lain. Pengaturan apa yang sesuai?
 
-A. tetap berisi keadaan saat disalin sampai diperbarui lagi
-B. berubah menjadi program pengedit tanpa perintah
-C. pasti langsung mengikuti semua perubahan di mana pun
-D. tidak lagi dapat disebut salinan karena kerja sudah diedit
+- **A.** Salinan terpisah tanpa pembaruan otomatis antarberkas.
+- **B.** Dua pintasan menuju draf yang sama.
+- **C.** Dua ikon untuk folder yang sama.
+- **D.** Dua anggota membuka satu berkas bersama dengan perubahan disinkronkan.
 
-Kunci: A
-Pembahasan: Salinan terpisah merekam keadaan saat dibuat. Perubahan berikut pada satu berkas tidak otomatis menyebar ke berkas lain kecuali ada mekanisme yang dinyatakan; soal tidak memakai sinkronisasi otomatis.
+**Kunci: A.** Kedua karya perlu dapat disunting secara mandiri. Pintasan atau satu berkas yang dibuka bersama tetap mengarah pada sumber yang sama, berbeda dari salinan terpisah.
 
-## 21. Mudah
+## 21. Mudah — ID 39082
 
-Dita ingin melihat isi berkas sebelum memutuskan apakah itu draf yang dicari. Perintah yang sesuai ialah ...
+Dita mendapat dua draf cerita dari guru. Ia belum tahu yang mana memuat bagian penutup. Bagaimana memastikan draf yang dimaksud?
 
-A. ganti nama semua folder tanpa melihat isi
-B. buka berkas dengan aplikasi yang cocok
-C. pindah ke tempat sampah agar isinya terlihat benar
-D. hapus permanen berkas
+- **A.** Bandingkan nama tanpa membaca isi.
+- **B.** Buka berkas yang diizinkan dengan aplikasi sesuai dan baca isinya.
+- **C.** Pilih berkas dengan ikon lebih besar.
+- **D.** Pilih berkas yang terletak paling atas tanpa melihat aturan urut.
 
-Kunci: B
-Pembahasan: Membuka berkas melalui aplikasi sesuai membantu memeriksa isi. Mengubah lokasi atau nama tidak sendirian memastikan isinya cocok dengan yang dicari.
+**Kunci: B.** Isi penutup hanya dapat dipastikan melalui isi berkas atau pemeriksaan yang sah, bukan bentuk ikon atau posisi daftar saja.
 
-## 22. Mudah
+## 22. Mudah — ID 39084
 
-Pada model folder, satu folder dapat berisi ...
+Mana contoh susunan folder yang dapat membantu organisasi laporan kelas?
 
-A. hanya satu huruf yang tidak boleh diubah
-B. hanya benda fisik seperti buku kertas
-C. selalu tepat satu berkas tanpa subfolder
-D. beberapa berkas dan subfolder
+- **A.** Satu laporan wajib menjadi satu folder kosong.
+- **B.** Semua laporan ditulis sebagai nama program yang sama.
+- **C.** Folder hanya berfungsi sebagai nama satu berkas.
+- **D.** Folder Kebun berisi beberapa laporan dan subfolder Foto.
 
-Kunci: D
-Pembahasan: Folder mengatur kumpulan berkas serta dapat mempunyai folder di dalamnya. Isi nyata dan batas kapasitas bergantung sistem, tetapi tidak ada aturan satu folder wajib tepat satu berkas pada model ini.
+**Kunci: D.** Dalam satu folder dapat dikelompokkan beberapa berkas dan subfolder. Pemisahan membantu menemukan jenis isi.
 
-## 23. Mudah
+## 23. Mudah — ID 39086
 
-Petugas menulis “Foto daun disimpan di folder Daun, bukan folder Akar”. Catatan itu terutama memperjelas ...
+Catatan guru menyebut gambar daun berada di Daun, sedangkan gambar akar di Akar. Bila mencari berkas daun, informasi utama dari catatan itu ialah ...
 
-A. semua foto lain harus dihapus
-B. ukuran setiap foto dalam sentimeter
-C. jenis kamera yang pasti dipakai
-D. lokasi penyimpanan yang dimaksud
+- **A.** Ukuran gambar.
+- **B.** Tanggal pemotretan.
+- **C.** Jenis kamera.
+- **D.** Folder tempat mencarinya.
 
-Kunci: D
-Pembahasan: Nama folder memberi letak yang bisa diikuti. Ia tidak sendirian menunjukkan ukuran objek, asal kamera, atau nasib berkas lain.
+**Kunci: D.** Nama Daun menunjukkan lokasi yang perlu dituju, bukan rincian teknis foto.
 
-## 24. Mudah
+## 24. Mudah — ID 39088
 
 Berkas asal rusak, tetapi salinan cadangan yang sesuai masih dapat dibuka. Kegunaan salinan itu ialah ...
 
-A. menyediakan isi yang dapat dipakai untuk pemulihan sesuai waktu cadangannya
-B. membuktikan tidak pernah terjadi kerusakan pada asal
-C. menjamin semua perubahan setelah pencadangan sudah ada
-D. menghapus perlunya memeriksa isi salinan
+- **A.** menyediakan isi yang dapat dipakai untuk pemulihan sesuai waktu cadangannya
+- **B.** membuktikan tidak pernah terjadi kerusakan pada asal
+- **C.** menjamin semua perubahan setelah pencadangan sudah ada
+- **D.** menghapus perlunya memeriksa isi salinan
 
-Kunci: A
-Pembahasan: Cadangan yang terbaca dapat memulihkan isi sampai keadaan yang dicadangkan. Perubahan yang belum pernah disalin tidak otomatis ikut; pemeriksaan kesesuaian tetap diperlukan.
+**Kunci: A.** Cadangan yang terbaca dapat memulihkan isi sampai keadaan yang dicadangkan. Perubahan yang belum pernah disalin tidak otomatis ikut; pemeriksaan kesesuaian tetap diperlukan.
 
-## 25. Mudah
+## 25. Mudah — ID 39090
 
-Satu judul berkas tertulis “Laporan_Anggrek”, tetapi isinya foto batu. Mana tindakan yang memperbaiki pengelompokan berdasarkan isi?
+Berkas latihan bernama Laporan_Anggrek ternyata berisi foto batu. Guru meminta penataan berdasarkan isi. Apa tindakan yang tepat?
 
-A. anggap mengganti nama pasti mengubah foto batu menjadi anggrek
-B. tetap nyatakan isinya anggrek karena namanya begitu
-C. periksa berkas lalu sesuaikan nama atau lokasi dengan isi yang benar
-D. hapus seluruh folder anggrek tanpa memeriksa berkas lain
+- **A.** Tandai sebagai laporan anggrek yang sudah benar.
+- **B.** Kelompokkan berdasarkan panjang nama saja.
+- **C.** Periksa dan sepakati nama serta lokasi yang sesuai dengan foto batu.
+- **D.** Anggap foto batu telah berubah karena labelnya anggrek.
 
-Kunci: C
-Pembahasan: Nama dapat salah atau tidak sesuai. Memeriksa isi lalu memperbaiki pengelompokan menjaga hubungan keduanya; nama tidak mengubah benda yang difoto.
+**Kunci: C.** Nama harus membantu mengenali isi. Kesalahan label perlu diperbaiki berdasarkan pemeriksaan, bukan dianggap mengubah data.
 
-## 26. Mudah
+## 26. Mudah — ID 39092
 
 Dalam latihan, pintasan adalah tautan menuju berkas asal, bukan salinan isinya. Jika guru memerlukan cadangan terpisah, yang perlu dibuat ialah ...
 
-A. pintasan kedua tanpa menyalin isi
-B. salinan berkas, bukan hanya pintasan
-C. ikon kosong yang menyerupai berkas asal
-D. nama berkas di kertas tanpa menyimpan data
+- **A.** pintasan kedua tanpa menyalin isi
+- **B.** salinan berkas, bukan hanya pintasan
+- **C.** ikon kosong yang menyerupai berkas asal
+- **D.** nama berkas di kertas tanpa menyimpan data
 
-Kunci: B
-Pembahasan: Tautan membantu akses tetapi masih bergantung pada tujuan asal. Cadangan terpisah memerlukan isi tersalin; memperbanyak jalan menuju satu sumber bukan memperbanyak salinan isi.
+**Kunci: B.** Tautan membantu akses tetapi masih bergantung pada tujuan asal. Cadangan terpisah memerlukan isi tersalin; memperbanyak jalan menuju satu sumber bukan memperbanyak salinan isi.
 
-## 27. Mudah
+## 27. Mudah — ID 39094
 
-Sebelum menyimpan berkas baru ke folder bersama, Arga memeriksa nama yang sudah ada. Tujuannya ialah ...
+Arga menyiapkan poster baru untuk folder kelas. Mengapa perlu mengecek nama berkas yang sudah ada sebelum menyimpan?
 
-A. mengganti nama pembuat semua karya
-B. membuktikan semua isi bernama sama pasti sama
-C. memastikan berkas baru harus menghapus folder lama
-D. menghindari menimpa atau tertukar dengan karya lain
+- **A.** Agar semua poster memiliki warna sama.
+- **B.** Agar folder selalu diurutkan menurut tanggal.
+- **C.** Agar semua poster dianggap satu versi yang sama.
+- **D.** Agar karya baru tidak tertukar atau menimpa karya lain dengan nama sama.
 
-Kunci: D
-Pembahasan: Pemeriksaan nama serta lokasi membantu membedakan berkas dan menanggapi peringatan penimpaan dengan tepat. Kesamaan nama belum membuktikan kesamaan isi atau kepemilikan.
+**Kunci: D.** Nama dan lokasi menentukan tujuan penyimpanan. Pemeriksaan mencegah salah memilih tujuan, terutama bila ada peringatan benturan nama.
 
-## 28. Mudah
+## 28. Mudah — ID 39096
 
 Aturan kelas memakai nomor dua digit: Sesi01, Sesi02, dan seterusnya. Nama yang sesuai untuk sesi ketiga ialah ...
 
-A. Sesi03
-B. Sesi3terakhir
-C. Sesi00
-D. Sesi30
+- **A.** Sesi03
+- **B.** Sesi3terakhir
+- **C.** Sesi00
+- **D.** Sesi30
 
-Kunci: A
-Pembahasan: Angka 03 berarti urutan tiga dan mengikuti pola dua digit. Nol di depan menjaga bentuk penamaan yang seragam; 30 menunjukkan urutan berbeda.
+**Kunci: A.** Angka 03 berarti urutan tiga dan mengikuti pola dua digit. Nol di depan menjaga bentuk penamaan yang seragam; 30 menunjukkan urutan berbeda.
 
-## 29. Mudah
+## 29. Mudah — ID 39098
 
-Rencana penyimpanan kelas disepakati agar semua anggota dapat menemukan hasil. Mengapa aturan nama perlu dijelaskan kepada anggota baru?
+Teman baru membaca nama K2_S1_v3 tetapi tidak tahu arti K dan S. Apa yang paling membantu?
 
-A. kode yang belum dipahami belum membantu orang menafsirkan isi dan urutan
-B. anggota baru harus menebak tanpa boleh bertanya
-C. setiap orang otomatis mengetahui semua singkatan kelas
-D. nama yang sulit dipahami selalu membuat berkas lebih benar
+- **A.** Berikan petunjuk arti kode yang dipakai kelas.
+- **B.** Gunakan kode yang lebih panjang tanpa penjelasan.
+- **C.** Jelaskan hanya ukuran berkas.
+- **D.** Minta teman menebak apakah v3 nama mata pelajaran.
 
-Kunci: A
-Pembahasan: Kesepakatan nama bekerja jika maknanya dapat dipahami. Penjelasan kode membantu penggunaan bersama, sedangkan penamaan konsisten yang tidak dijelaskan dapat tetap membingungkan.
+**Kunci: A.** Penamaan bersama berguna jika anggota memahami makna tiap bagian. Petunjuk membantu menafsirkan kode dengan konsisten.
 
-## 30. Mudah
+## 30. Mudah — ID 39100
 
-Guru meminta anak menyerahkan versi yang sudah diperiksa. Sebelum mengirim, kegiatan yang paling membantu ialah ...
+Guru meminta naskah revisi yang sudah memuat penutup. Sebelum menyerahkan satu berkas, apa yang perlu dipastikan?
 
-A. mengirim seluruh folder meskipun hanya satu berkas diminta
-B. memilih nama paling panjang tanpa melihat isi
-C. menganggap semua berkas dalam satu folder pasti sudah diperiksa
-D. membuka berkas tujuan dan mencocokkan isi dengan versi yang diminta
+- **A.** Nama berkas paling panjang.
+- **B.** Berkas paling sering dibuka.
+- **C.** Semua draf dimasukkan ke dalam satu kiriman.
+- **D.** Berkas yang dipilih benar-benar memuat penutup yang diminta.
 
-Kunci: D
-Pembahasan: Pemeriksaan berkas tujuan menjaga hubungan nama, isi, serta status. Panjang nama atau letak dalam folder tidak cukup membuktikan bahwa versi itu sudah sesuai permintaan.
+**Kunci: D.** Dengan membuka berkas tujuan dan mencocokkan isi, siswa dapat memastikan revisi yang diminta benar-benar tersimpan.
 
-## 31. Sedang
+## 31. Sedang — ID 39102
 
-Folder Kebun berisi subfolder Foto dan Catatan. Berkas Tinggi berada di Catatan. Jalur yang tepat untuk membukanya dari Kebun ialah ...
+Dalam folder Kebun ada Foto dan Catatan. Catatan berisi dokumen Tinggi. Rute dari folder Kebun ke Tinggi ialah ...
 
-A. Tinggi → Foto → Kebun
-B. Kebun → Catatan → Tinggi
-C. Kebun → Foto → Tinggi
-D. Catatan → Kebun → Foto
+- **A.** Kebun → Foto → Tinggi.
+- **B.** Kebun → Catatan → Tinggi.
+- **C.** Kebun → Tinggi → Catatan.
+- **D.** Kebun → Foto → Catatan → Tinggi.
 
-Kunci: B
-Pembahasan: Tinggi berada pada Catatan yang ada di dalam Kebun. Jalur mengikuti hubungan wadah dari luar ke dalam, bukan hanya menyebut seluruh nama yang tersedia secara acak.
+**Kunci: B.** Tinggi berada langsung di Catatan, dan Catatan berada dalam Kebun. Jalur mengikuti hierarki folder tersebut.
 
-## 32. Sedang
+## 32. Sedang — ID 39104
 
-Nala mempunyai gambar versi 1, lalu ingin mencoba warna baru sambil mempertahankan versi 1. Aplikasi tidak punya riwayat otomatis. Rencana yang sesuai ialah ...
+Nala hendak mencoba latar baru pada gambar tanpa mengubah draf pertama. Aplikasi tidak punya riwayat otomatis. Rencana mana cocok?
 
-A. ganti nama versi 1 menjadi versi 2 tanpa membuat salinan, lalu anggap dua versi ada
-B. buat salinan terpisah bernama versi 2, lalu ubah salinan itu
-C. timpa satu-satunya versi 1 lalu harap warna lama tersimpan sendiri
-D. pindah versi 1 ke folder lain lalu anggap pemindahan membuat isi lama dan baru sekaligus
+- **A.** Ganti nama draf awal menjadi versi kedua dan ubah latarnya.
+- **B.** Buat salinan versi kedua dan ubah latar hanya pada salinan itu.
+- **C.** Pindahkan draf ke folder yang berbeda dan ubah latarnya.
+- **D.** Beri penanda versi kedua di daftar tanpa membuat berkas kerja terpisah.
 
-Kunci: B
-Pembahasan: Percobaan warna perlu berkas kerja lain jika keadaan lama hendak dijaga dan tidak ada riwayat. Salin membuat dua isi yang dapat berbeda setelah diedit; pindah atau ganti nama saja tidak menambah versi isi.
+**Kunci: B.** Salinan memungkinkan penyuntingan satu berkas sambil mempertahankan berkas pertama. Mengganti label atau lokasi saja tidak menambah salinan.
 
-## 33. Sedang
+## 33. Sedang — ID 39106
 
 Pada daftar yang diurutkan menurut huruf satu per satu, Sesi1, Sesi10, Sesi2 muncul dalam urutan itu. Guru hendak menjaga urutan nomor 1, 2, 10 pada nama. Pola yang membantu ialah ...
 
-A. Sesi01, Sesi02, Sesi10
-B. Sesi10, Sesi02, Sesi01 sambil menyatakan nomor terkecil di belakang
-C. SesiA, SesiA, SesiA tanpa penanda nomor
-D. Sesi1, Sesi2, Sesi10 tanpa mengubah aturan urut
+- **A.** Sesi01, Sesi02, Sesi10
+- **B.** Sesi10, Sesi02, Sesi01 sambil menyatakan nomor terkecil di belakang
+- **C.** SesiA, SesiA, SesiA tanpa penanda nomor
+- **D.** Sesi1, Sesi2, Sesi10 tanpa mengubah aturan urut
 
-Kunci: A
-Pembahasan: Pada pola dua digit, 01/02/10 dapat mengikuti urutan nomor dalam perbandingan karakter yang dinyatakan. Tanpa nol di depan, bagian awal Sesi1 juga dimiliki Sesi10 sehingga urutan nama berbeda dari urutan nilai angka.
+**Kunci: A.** Pada pola dua digit, 01/02/10 dapat mengikuti urutan nomor dalam perbandingan karakter yang dinyatakan. Tanpa nol di depan, bagian awal Sesi1 juga dimiliki Sesi10 sehingga urutan nama berbeda dari urutan nilai angka.
 
-## 34. Sedang
+## 34. Sedang — ID 39108
 
-Terdapat Puisi pada folder Nala dan Puisi pada folder Rafi. Guru meminta milik Rafi. Nala mengganti nama foldernya menjadi RafiLama. Apakah itu memindahkan kepemilikan isi Puisinya?
+Ada dokumen Puisi karya Nala dalam folder Nala, serta Puisi karya Rafi dalam folder Rafi. Nala mengganti nama foldernya menjadi RafiLama. Apa yang dapat disimpulkan?
 
-A. ya; setiap nama folder otomatis menentukan siapa penulis sebenarnya
-B. tidak; folder tidak pernah boleh diganti nama pada sistem apa pun
-C. tidak; perubahan nama folder tidak membuktikan puisi di dalam dibuat Rafi
-D. ya; semua isi dua folder bernama mirip menjadi satu berkas
+- **A.** Puisi Nala otomatis menjadi karya Rafi.
+- **B.** Kedua puisi kini menjadi satu berkas.
+- **C.** Nama lokasi berubah, tetapi kepengarangan puisi Nala tidak berubah.
+- **D.** Nama kedua dokumen otomatis menjadi RafiLama.
 
-Kunci: C
-Pembahasan: Nama wadah adalah label lokasi, bukan bukti pengarang. Mengenali pemilik karya dapat memerlukan isi atau catatan proses; penggantian nama tidak memindahkan kepengarangan.
+**Kunci: C.** Label folder tidak menetapkan siapa penulis karya. Perubahan nama wadah tidak menyatukan isi folder atau memindahkan kepengarangan.
 
-## 35. Sedang
+## 35. Sedang — ID 39110
 
-Berkas A disalin dari Kerja ke Cadangan pada pukul 09.00. Pukul 09.10 A di Kerja diperbaiki tanpa sinkronisasi. Pukul 09.15 yang dibuka ialah salinan pada Cadangan. Isi yang terlihat berasal dari ...
+Pada pukul 09.00, salinan terpisah draf dibuat ketika judul belum diisi. Judul ditambahkan pada draf kerja pukul 09.10 dan disimpan. Seorang anggota membuka salinan pukul 09.15, tanpa ada sinkronisasi. Ia belum melihat judul. Apakah keadaan ini sesuai catatan?
 
-A. keadaan asal sebelum A pertama kali dibuat
-B. keadaan A pada saat 09.00, belum memuat perbaikan 09.10
-C. keadaan A pada 09.10 karena semua salinan otomatis mengikuti
-D. keadaan kosong karena salinan tidak dapat dibuka setelah asal diedit
+- **A.** Tidak, setiap berkas otomatis mengikuti draf kerja.
+- **B.** Ya, salinan dibuat sebelum judul ditambahkan.
+- **C.** Tidak, waktu buka menunjukkan isi pada pukul 09.15.
+- **D.** Ya, karena semua berkas yang dibuka pagi hari harus tanpa judul.
 
-Kunci: B
-Pembahasan: Salinan terpisah menangkap keadaan saat disalin. Membuka Cadangan setelah perbaikan tidak mengubah waktunya menjadi salinan terbaru bila tidak ada pembaruan atau sinkronisasi.
+**Kunci: B.** Salinan merekam keadaan saat dibuat. Waktu berkas dibuka bukan waktu isi salinan diperbarui.
 
-## 36. Sedang
+## 36. Sedang — ID 39112
 
-Simpan baru akan memakai nama yang sama dengan berkas teman pada folder bersama. Aplikasi memberi pilihan TIMPA atau BATAL. Anak belum mengetahui isi berkas teman. Tindakan yang menjaga pekerjaan keduanya ialah ...
+Poster baru Dini akan disimpan ke folder kelas, tetapi aplikasi memperingatkan bahwa nama yang sama sudah digunakan. Isi karya lama belum diketahui. Keputusan yang paling baik ialah ...
 
-A. ganti nama pembuat dalam isi berkas teman tanpa izin
-B. batalkan dahulu, periksa dengan pendamping, lalu pilih nama berbeda bila memang dua karya
-C. hapus folder agar tidak muncul peringatan lagi
-D. langsung timpa karena nama sama menjamin isi sama
+- **A.** Anggap kedua poster sama hanya berdasarkan nama.
+- **B.** Tunda penyimpanan ke nama itu, periksa bersama guru, lalu gunakan nama berbeda bila perlu.
+- **C.** Anggap peringatan membuktikan poster baru salah.
+- **D.** Simpan poster ke folder lain tanpa mencatat lokasinya.
 
-Kunci: B
-Pembahasan: Peringatan menunjukkan benturan tujuan simpan, bukan kesamaan isi. Memeriksa dan membedakan nama dapat menjaga kedua karya; keputusan timpa memerlukan kepastian tentang berkas yang hendak diganti.
+**Kunci: B.** Peringatan menunjukkan benturan nama di tujuan, bukan kesamaan karya. Pemeriksaan dan penamaan yang jelas melindungi hasil kedua pembuat.
 
-## 37. Sedang
+## 37. Sedang — ID 39114
 
 Sebuah pintasan bernama Puisi berada pada folder Pameran dan menunjuk berkas di folder Kerja. Berkas asal diperbaiki. Pintasan bukan salinan isi dan masih mengarah ke berkas yang sama. Saat dibuka, ia mengakses ...
 
-A. berkas asal yang kini diperbaiki
-B. isi lama yang pasti dibekukan saat pintasan dibuat
-C. berkas baru tanpa hubungan ke asal
-D. dua puisi sekaligus karena ada dua ikon
+- **A.** berkas asal yang kini diperbaiki
+- **B.** isi lama yang pasti dibekukan saat pintasan dibuat
+- **C.** berkas baru tanpa hubungan ke asal
+- **D.** dua puisi sekaligus karena ada dua ikon
 
-Kunci: A
-Pembahasan: Pintasan menjadi jalan akses ke sumber, bukan snapshot tersendiri. Jika masih menunjuk sumber yang sama, yang diakses adalah keadaan sumber saat dibuka, sesuai kemampuan model.
+**Kunci: A.** Pintasan menjadi jalan akses ke sumber, bukan snapshot tersendiri. Jika masih menunjuk sumber yang sama, yang diakses adalah keadaan sumber saat dibuka, sesuai kemampuan model.
 
-## 38. Sedang
+## 38. Sedang — ID 39116
 
-Satu berkas 4 ruang disalin dua kali menjadi dua salinan terpisah pada media yang sama. Pada model tiap salinan memakai 4 ruang penuh, tanpa pemampatan. Ruang untuk asal beserta dua salinan ialah ...
+Satu berkas membutuhkan empat ruang penyimpanan. Dua salinan utuh ditambahkan pada media yang sama, masing-masing juga empat ruang. Berapa ruang yang diperlukan untuk seluruh berkas itu?
 
-A. 6 ruang
-B. 4 ruang
-C. 12 ruang
-D. 8 ruang
+- **A.** 4 ruang.
+- **B.** 8 ruang.
+- **C.** 12 ruang.
+- **D.** 16 ruang.
 
-Kunci: C
-Pembahasan: Terdapat tiga berkas: satu asal serta dua salinan. Masing-masing 4 ruang, jadi 3×4=12. Kata dua salinan tidak menghilangkan berkas asal; model tidak memakai deduplikasi atau pemampatan.
+**Kunci: C.** Ada tiga berkas dengan ukuran masing-masing empat, yaitu asal dan dua salinan. Total 3 × 4 = 12 ruang.
 
-## 39. Sedang
+## 39. Sedang — ID 39118
 
-Daftar menunjukkan Gambar_v3 terakhir dibuka hari Senin dan Gambar_v2 terakhir dibuka hari Selasa. Nomor versi sudah ditetapkan sesuai tahap isi, tidak diganti lagi. Mengapa yang terakhir dibuka belum tentu versi isi terbaru?
+Daftar menunjukkan Gambar_v3 dibuka Senin, sedangkan Gambar_v2 dibuka Selasa. Nomor versi sudah ditetapkan berdasarkan tahap isi. Mengapa v2 dapat memiliki waktu akses lebih baru?
 
-A. hariSelasa selalu berarti tahap isi kedua lebih baru daripada tahap ketiga
-B. semua versi otomatis berubah nomor saat dibuka
-C. membuka berkas lama dapat terjadi setelah versi lebih baru dibuat
-D. tanggal akses pasti sama dengan tanggal semua perubahan isi
+- **A.** Nomor versi selalu turun ketika berkas dibuka.
+- **B.** Waktu akses menggantikan nomor versi pada nama.
+- **C.** Seseorang dapat membaca draf lama setelah versi baru dibuat.
+- **D.** Versi ketiga otomatis berubah menjadi versi kedua pada hari Selasa.
 
-Kunci: C
-Pembahasan: Waktu akses menunjukkan kapan dibuka, bukan urutan isi bila berkas lama dapat dibuka kembali. Nomor versi yang ditetapkan memberi urutan tahap, sementara isi tetap perlu diperiksa jika ada keraguan.
+**Kunci: C.** Waktu akses menggambarkan kapan suatu berkas dibuka. Itu bukan bukti tahap penyuntingan lebih baru.
 
-## 40. Sedang
+## 40. Sedang — ID 39120
 
-Guru memindahkan folder Foto yang berisi A dan B dari Kebun ke Pameran. Pada model semua isi ikut berpindah dan tidak ada salinan tertinggal. Letak A kini ialah ...
+Foto berisi A dan B di dalam Kebun. Guru memindahkan folder Foto beserta semua isinya ke Pameran. Jalur A sekarang ialah ...
 
-A. Kebun → Foto → A
-B. Kebun → Pameran → A
-C. Pameran → A, karena folder Foto otomatis hilang
-D. Pameran → Foto → A
+- **A.** Kebun → Foto → A.
+- **B.** Pameran → A.
+- **C.** Pameran → A → Foto.
+- **D.** Pameran → Foto → A.
 
-Kunci: D
-Pembahasan: Memindahkan wadah beserta isinya mempertahankan hubungan A di dalam Foto, tetapi mengganti induk Foto menjadi Pameran. Berkas tidak langsung meloncat keluar dari subfoldernya.
+**Kunci: D.** Folder yang berpindah membawa isinya. Berkas A tetap di Foto, tetapi induk Foto telah menjadi Pameran.
 
-## 41. Sedang
+## 41. Sedang — ID 39122
 
 Lima berkas berada di folder Kerja. Cadangan dan Selesai mula-mula kosong. Dua disalin ke Cadangan, lalu satu dari lima asal dipindah ke Selesai. Tidak ada penghapusan lain. Banyak berkas di Kerja, Cadangan, Selesai berturut-turut ialah ...
 
-A. 2, 2, 1
-B. 4, 1, 2
-C. 5, 2, 1
-D. 4, 2, 1
+- **A.** 2, 2, 1
+- **B.** 4, 1, 2
+- **C.** 5, 2, 1
+- **D.** 4, 2, 1
 
-Kunci: D
-Pembahasan: Salin dua tidak mengurangi Kerja. Pindah satu kemudian menguranginya dari lima menjadi empat dan menambah Selesai satu. Cadangan tetap dua; jumlah salinan keseluruhan kini tujuh.
+**Kunci: D.** Salin dua tidak mengurangi Kerja. Pindah satu kemudian menguranginya dari lima menjadi empat dan menambah Selesai satu. Cadangan tetap dua; jumlah salinan keseluruhan kini tujuh.
 
-## 42. Sedang
+## 42. Sedang — ID 39124
 
 Nama berkas memuat 2026-08-03. Kesepakatan kelompok adalah tahun-bulan-tanggal. Catatan waktu yang sesuai ialah ...
 
-A. 3 Agustus 2026
-B. 8 Maret 2026
-C. 26 Agustus 2003
-D. 3 Agustus 2028
+- **A.** 3 Agustus 2026
+- **B.** 8 Maret 2026
+- **C.** 26 Agustus 2003
+- **D.** 3 Agustus 2028
 
-Kunci: A
-Pembahasan: Urutan tahun-bulan-tanggal berarti 2026 sebagai tahun, 08 bulan Agustus, 03 tanggal. Arti diberikan oleh kesepakatan, sehingga tidak dibaca dengan pola tanggal-bulan yang berbeda.
+**Kunci: A.** Urutan tahun-bulan-tanggal berarti 2026 sebagai tahun, 08 bulan Agustus, 03 tanggal. Arti diberikan oleh kesepakatan, sehingga tidak dibaca dengan pola tanggal-bulan yang berbeda.
 
-## 43. Sedang
+## 43. Sedang — ID 39126
 
-Ada tiga file bernama Akhir, AkhirBaru, dan AkhirBenar. Dua kali revisi berikutnya masih akan dibuat. Masalah penamaan yang paling perlu diperbaiki ialah ...
+Sebuah kelompok mempunyai Akhir, AkhirBaru, dan AkhirBenar. Masih ada dua putaran perbaikan. Mengapa penamaan itu kurang membantu?
 
-A. nama AkhirBenar membuktikan isi bebas salah
-B. label relatif itu belum menjelaskan urutan revisi secara konsisten
-C. kata Baru berarti berkas selalu diperbarui otomatis
-D. tiga nama berbeda selalu membuat satu aturan urut yang jelas
+- **A.** Nama ketiganya sudah menunjukkan tanggal perubahan.
+- **B.** Urutan versi tidak jelas ketika semakin banyak revisi.
+- **C.** Nama Akhir hanya bisa digunakan pada satu folder kosong.
+- **D.** Kata Benar menjelaskan semua pemeriksaan yang sudah selesai.
 
-Kunci: B
-Pembahasan: Kata baru atau benar bergantung konteks dan dapat terus bertambah tanpa urutan tegas. Penanda versi atau tanggal yang disepakati membantu; nama bagus tidak menjamin isi telah diperiksa.
+**Kunci: B.** Label relatif tidak menetapkan urutan yang konsisten. Penanda versi atau tanggal menurut kesepakatan membantu menelusuri tahap.
 
-## 44. Sedang
+## 44. Sedang — ID 39128
 
-Nino membuat salinan kerja dari draf, lalu menghapus satu paragraf hanya pada salinan kerja. Draf asal tidak terhubung sinkronisasi. Paragraf itu ...
+Nino mempunyai dua salinan draf terpisah yang berisi pembuka, isi dan penutup. Pada salinan kerja, ia memperpendek pembuka. Tidak ada sinkronisasi. Apa yang dapat dibaca pada draf asal?
 
-A. berpindah menjadi nama folder
-B. tetap ada pada draf asal yang tidak diubah
-C. otomatis muncul pada printer walau tidak dicetak
-D. pasti hilang dari semua salinan lain
+- **A.** Pembuka versi pendek.
+- **B.** Pembuka dalam keadaan sebelum diperpendek.
+- **C.** Hanya penutup.
+- **D.** Dua versi pembuka dalam satu draf.
 
-Kunci: B
-Pembahasan: Penghapusan pada satu salinan terpisah tidak menyebar sendiri ke sumber lain. Isi draf lama tetap sesuai keadaan yang disimpan, walau bukan berarti seluruh versi baru harus kembali ke draf tersebut.
+**Kunci: B.** Perubahan hanya dilakukan pada salinan kerja, sehingga draf asal tetap memuat pembuka lama.
 
-## 45. Sedang
+## 45. Sedang — ID 39130
 
 Sistem latihan hanya menerima satu berkas dengan nama persis sama dalam satu folder. Dua karya berbeda sama-sama bernama Poster. Cara menjaga keduanya sesuai aturan itu ialah ...
 
-A. beri nama yang membedakan atau simpan di folder berbeda sesuai kesepakatan
-B. hapus satu karya tanpa memeriksa karena jumlah nama hanya satu
-C. ganti semua berkas lain menjadi Poster juga
-D. paksa dua nama persis sama di folder yang sama tanpa menanggapi aturan
+- **A.** beri nama yang membedakan atau simpan di folder berbeda sesuai kesepakatan
+- **B.** hapus satu karya tanpa memeriksa karena jumlah nama hanya satu
+- **C.** ganti semua berkas lain menjadi Poster juga
+- **D.** paksa dua nama persis sama di folder yang sama tanpa menanggapi aturan
 
-Kunci: A
-Pembahasan: Batas diberikan untuk sistem latihan ini. Nama berbeda atau lokasi berbeda dapat membedakan karya; tidak diklaim semua layanan mempunyai aturan penamaan identik.
+**Kunci: A.** Batas diberikan untuk sistem latihan ini. Nama berbeda atau lokasi berbeda dapat membedakan karya; tidak diklaim semua layanan mempunyai aturan penamaan identik.
 
-## 46. Sedang
+## 46. Sedang — ID 39132
 
 Folder berwarna hijau menampung gambar. Guru mengganti warnanya menjadi kuning tanpa memindah isi. Kesimpulan yang tepat ialah ...
 
-A. warna penanda berubah; lokasi dan isi berkas tetap
-B. semua foto yang semula hijau otomatis dihapus
-C. semua gambar berubah menjadi kuning di dalam berkas
-D. folder pasti mempunyai salinan baru di tempat lain
+- **A.** warna penanda berubah; lokasi dan isi berkas tetap
+- **B.** semua foto yang semula hijau otomatis dihapus
+- **C.** semua gambar berubah menjadi kuning di dalam berkas
+- **D.** folder pasti mempunyai salinan baru di tempat lain
 
-Kunci: A
-Pembahasan: Warna folder adalah penanda tampilan pada sistem yang mendukungnya. Ia tidak sama dengan warna isi gambar dan tidak sendirian menunjukkan peristiwa salin atau pindah.
+**Kunci: A.** Warna folder adalah penanda tampilan pada sistem yang mendukungnya. Ia tidak sama dengan warna isi gambar dan tidak sendirian menunjukkan peristiwa salin atau pindah.
 
-## 47. Sedang
+## 47. Sedang — ID 39134
 
-Berkas terakhir tidak bisa dibuka. Salinan kemarin bisa dibuka tetapi belum memuat paragraf yang ditulis pagi ini. Rencana pemulihan yang sesuai fakta ialah ...
+Draf pagi tidak dapat dibuka lagi. Cadangan kemarin bisa dibuka, tetapi belum memuat paragraf penutup yang ditulis pagi ini. Bagian mana masih memerlukan pekerjaan?
 
-A. klaim tambahan pagiini pasti sudah ada karena salinan bisa dibuka
-B. hapus cadangan kemarin karena belum lengkap
-C. ganti nama salinan kemarin menjadi terbaru dan anggap isi bertambah
-D. gunakan salinan kemarin sebagai dasar dan telusuri atau buat ulang tambahan pagi ini dengan penjelasan
+- **A.** Seluruh isi, karena cadangan kemarin tidak memiliki manfaat.
+- **B.** Tidak ada, karena nama baru akan menambahkan paragraf penutup.
+- **C.** Draf kemarin otomatis memiliki paragraf dari pagi ini.
+- **D.** Paragraf penutup; gunakan draf kemarin sebagai dasar dan susun ulang bila tidak ada salinan lain yang sah.
 
-Kunci: D
-Pembahasan: Cadangan lama tetap berguna untuk bagian yang ada, namun tidak menciptakan perubahan yang belum disalin. Pemulihan perlu membedakan isi yang terselamatkan dari tambahan yang masih harus ditelusuri.
+**Kunci: D.** Cadangan yang terbaca menyelamatkan bagian yang tersedia ketika disalin. Perubahan setelahnya belum tentu tercakup; bagian yang kurang perlu dipulihkan dari sumber sah atau ditulis ulang.
 
-## 48. Sedang
+## 48. Sedang — ID 39136
 
 Dua salinan berada di dua folder tetapi keduanya pada satu flashdisk. Flashdisk itu tidak dapat diakses karena rusak. Mengapa ini menunjukkan perlunya memperhatikan tempat cadangan?
 
-A. dua nama folder menjamin media tidak pernah rusak
-B. dua lokasi folder belum tentu memberi perlindungan dari kerusakan media yang sama
-C. salinan pada satu media selalu mempunyai isi berbeda
-D. cadangan tidak boleh berada pada media apa pun
+- **A.** dua nama folder menjamin media tidak pernah rusak
+- **B.** dua lokasi folder belum tentu memberi perlindungan dari kerusakan media yang sama
+- **C.** salinan pada satu media selalu mempunyai isi berbeda
+- **D.** cadangan tidak boleh berada pada media apa pun
 
-Kunci: B
-Pembahasan: Folder berbeda membantu organisasi, tetapi keduanya masih bergantung pada media yang sama. Cadangan untuk gangguan media memerlukan pertimbangan media terpisah yang dikelola pendamping; soal tidak menghapus kegunaan salinan terhadap jenis kekeliruan lain.
+**Kunci: B.** Folder berbeda membantu organisasi, tetapi keduanya masih bergantung pada media yang sama. Cadangan untuk gangguan media memerlukan pertimbangan media terpisah yang dikelola pendamping; soal tidak menghapus kegunaan salinan terhadap jenis kekeliruan lain.
 
-## 49. Sedang
+## 49. Sedang — ID 39138
 
-Daftar berkas asli memuat Puisi_A dan Puisi_B. Petugas hanya menyembunyikan tampilan Puisi_B dengan penyaring, tanpa menghapus atau memindah. Pernyataan yang sesuai ialah ...
+Daftar Folder Puisi semula menunjukkan Puisi_A dan Puisi_B. Setelah penyaring nama diterapkan, hanya Puisi_A terlihat. Tidak ada berkas yang dipindah atau dihapus. Di manakah Puisi_B?
 
-A. Puisi_A otomatis memuat seluruh isi Puisi_B
-B. Puisi_B pasti terhapus permanen
-C. Puisi_B tidak terlihat pada daftar tersaring tetapi tetap tersimpan
-D. penyaring pasti membuat salinan fisik ke media baru
+- **A.** Berpindah ke folder lain secara otomatis.
+- **B.** Tergabung sebagai isi Puisi_A.
+- **C.** Tetap tersimpan pada folder Puisi tetapi tidak terlihat di daftar tersaring.
+- **D.** Menjadi salinan pada media cadangan.
 
-Kunci: C
-Pembahasan: Penyaring mengatur yang ditampilkan. Ketidakhadiran dari satu daftar tidak langsung berarti berkas tidak ada; perlu memeriksa cakupan tampilan serta lokasi sumber.
+**Kunci: C.** Penyaring mengatur daftar yang terlihat, bukan mengubah keberadaan atau lokasi berkas pada skenario ini.
 
-## 50. Sedang
+## 50. Sedang — ID 39140
 
 Rencana folder memakai satu folder untuk tiap mata pelajaran, kemudian subfolder semester. Berkas Matematika semester 2 ditempatkan pada ...
 
-A. Bahasa → Semester2
-B. Matematika → Semester1
-C. Matematika → Semester2
-D. Semester2 → SemuaNama tanpa folder mata pelajaran
+- **A.** Bahasa → Semester2
+- **B.** Matematika → Semester1
+- **C.** Matematika → Semester2
+- **D.** Semester2 → SemuaNama tanpa folder mata pelajaran
 
-Kunci: C
-Pembahasan: Urutan yang disepakati adalah mata pelajaran dahulu, kemudian semester. Jalur harus mencocokkan dua unsur, bukan hanya angka semester atau topik secara terpisah.
+**Kunci: C.** Urutan yang disepakati adalah mata pelajaran dahulu, kemudian semester. Jalur harus mencocokkan dua unsur, bukan hanya angka semester atau topik secara terpisah.
 
-## 51. Sedang
+## 51. Sedang — ID 39142
 
-Pada model, HAPUS memindahkan ke tempat sampah, dan PULIHKAN mengembalikan berkas beserta isi terakhir sebelum terhapus. Cerita diedit dan disimpan, terhapus, lalu dipulihkan. Isi yang kembali ialah ...
+Sistem kartu latihan mengembalikan berkas terhapus dengan isi terakhir yang disimpan sebelum terhapus. Cerita mula-mula tanpa penutup, kemudian penutup ditambahkan dan disimpan. Berkas terhapus karena tidak sengaja. Apa isi cerita setelah dipulihkan?
 
-A. isi yang baru dikarang dari nama Cerita
-B. versi sebelum semua perubahan meskipun versi edit sudah disimpan
-C. isi kosong karena semua pemulihan selalu mulai dari nol
-D. hasil yang telah diedit dan disimpan sebelum terhapus
+- **A.** Cerita tanpa penutup seperti draf awal.
+- **B.** Isi kosong dengan nama Cerita.
+- **C.** Dua cerita, masing-masing dengan dan tanpa penutup.
+- **D.** Cerita beserta penutup yang telah disimpan.
 
-Kunci: D
-Pembahasan: Aturan pemulihan model mengembalikan berkas dengan keadaan terakhir sebelum terhapus. Pemulihan bukan pemilihan versi lama secara otomatis atau penciptaan isi dari nama.
+**Kunci: D.** Aturan menyatakan isi terakhir sebelum terhapus yang kembali. Penutup sudah tersimpan saat itu.
 
-## 52. Sedang
+## 52. Sedang — ID 39144
 
-Satu folder bernama Cadangan sudah dibuat, tetapi masih kosong. Laporan mengatakan karya telah dicadangkan hanya karena folder itu ada. Penilaian yang tepat ialah ...
+Folder Cadangan sudah dibuat, tetapi masih kosong. Seorang anggota melaporkan semua poster sudah dicadangkan. Apakah keberadaan folder itu membuktikan laporannya?
 
-A. folder bernama Cadangan otomatis membuat semua salinan
-B. nama folder belum membuktikan isi karya sudah disalin dan dapat dibuka
-C. folder kosong pasti memuat salinan tersembunyi tanpa informasi lain
-D. semua folder kosong dilarang pada setiap komputer
+- **A.** Ya, karena nama Cadangan selalu membuat salinan secara otomatis.
+- **B.** Tidak. Harus ada salinan isi yang dapat diperiksa.
+- **C.** Ya, folder kosong menandakan seluruh isi sudah tersimpan tersembunyi.
+- **D.** Tidak, karena folder cadangan hanya boleh berisi satu berkas.
 
-Kunci: B
-Pembahasan: Pencadangan perlu tindakan terhadap isi serta pemeriksaan hasil. Membuat wadah atau memberinya nama belum memindahkan data apa pun ke dalamnya.
+**Kunci: B.** Folder adalah wadah. Pencadangan baru dapat dipastikan melalui salinan berkas yang benar dan terbaca.
 
-## 53. Sedang
+## 53. Sedang — ID 39146
 
 Berkas diberi nama Bunga_v2, tetapi catatan pemeriksa menyebut isi masih sama dengan v1 karena perubahan belum disimpan. Sebelum dianggap versi 2 yang selesai, perlu ...
 
-A. cukup menambah kata Benar pada nama tanpa mengubah isi
-B. memasukkan dan menyimpan perubahan yang dimaksud, lalu memeriksa hasil
-C. menganggap nomor 2 sendiri bukti perubahan isi
-D. menghapus catatan pemeriksa agar nama tampak sesuai
+- **A.** cukup menambah kata Benar pada nama tanpa mengubah isi
+- **B.** memasukkan dan menyimpan perubahan yang dimaksud, lalu memeriksa hasil
+- **C.** menganggap nomor 2 sendiri bukti perubahan isi
+- **D.** menghapus catatan pemeriksa agar nama tampak sesuai
 
-Kunci: B
-Pembahasan: Label versi perlu cocok dengan keadaan isi. Jika perubahan belum tersimpan, penamaan saja tidak menyelesaikan revisi; hasil yang disimpan harus dibuka dan diperiksa.
+**Kunci: B.** Label versi perlu cocok dengan keadaan isi. Jika perubahan belum tersimpan, penamaan saja tidak menyelesaikan revisi; hasil yang disimpan harus dibuka dan diperiksa.
 
-## 54. Sedang
+## 54. Sedang — ID 39148
 
 Dalam latihan, PINDAH berkas mempertahankan nama serta isi kecuali petugas memilih penggantian. Berkas Cuaca_v1 dipindah dari folder Hari1 ke Hari2 tanpa mengganti apa pun. Mana yang benar?
 
-A. nomor versi pasti menjadi v2
-B. waktu pengamatan asli otomatis berubah menjadi hari 2
-C. lokasi berubah ke Hari2, tetapi isi belum menjadi pengamatan hari 2 hanya karena tempatnya berubah
-D. isi pasti menjadi data hari 2 yang baru
+- **A.** nomor versi pasti menjadi v2
+- **B.** waktu pengamatan asli otomatis berubah menjadi hari 2
+- **C.** lokasi berubah ke Hari2, tetapi isi belum menjadi pengamatan hari 2 hanya karena tempatnya berubah
+- **D.** isi pasti menjadi data hari 2 yang baru
 
-Kunci: C
-Pembahasan: Lokasi dan isi adalah dua unsur berbeda. Menaruh catatan lama di folder baru dapat membuat pengelompokan keliru, tetapi tidak mengubah peristiwa pengamatan yang direkam.
+**Kunci: C.** Lokasi dan isi adalah dua unsur berbeda. Menaruh catatan lama di folder baru dapat membuat pengelompokan keliru, tetapi tidak mengubah peristiwa pengamatan yang direkam.
 
-## 55. Sedang
+## 55. Sedang — ID 39150
 
-Dua teman membuka berkas yang mereka kira sama. Satu dari Kerja/Poster, satu dari Cadangan/Poster. Hasilnya berbeda. Pemeriksaan awal yang membantu ialah ...
+Ari melihat Poster dari Kerja, sedangkan Nala membuka Poster dari Cadangan. Gambar mereka berbeda meski nama sama. Catatan apa yang paling berguna untuk menjelaskan perbedaan?
 
-A. anggap nama sama menjamin keduanya satu objek yang sama
-B. hapus salah satu layar dari meja
-C. cocokkan jalur serta riwayat salin/perubahan sebelum menganggap satu layar salah
-D. ganti semua folder menjadi nama Poster tanpa membaca
+- **A.** Ukuran meja kedua teman.
+- **B.** Jumlah folder lain yang tidak terkait.
+- **C.** Jalur dan riwayat penyuntingan masing-masing berkas.
+- **D.** Urutan nama aplikasi di layar.
 
-Kunci: C
-Pembahasan: Nama identik dapat menunjuk salinan berbeda pada lokasi berbeda. Riwayat perubahan membantu menjelaskan isi berbeda; layar tidak otomatis menjadi penyebab hanya karena hasil yang ditampilkan tidak sama.
+**Kunci: C.** Nama yang sama dapat berlaku untuk dua salinan berbeda. Lokasi dan waktu perubahan membantu menjelaskan isi yang terlihat.
 
-## 56. Sedang
+## 56. Sedang — ID 39152
 
 Aturan kelas meminta nama berisi topik, kelompok, dan versi. Berkas Kacang_K2_v3 memenuhi aturan itu, tetapi guru belum memeriksa isinya. Kesimpulan yang tepat ialah ...
 
-A. versi 3 berarti diperiksa tiga guru
-B. seluruh isi pasti benar karena nama lengkap
-C. kelompok lain pasti tidak mempunyai topik kacang
-D. struktur nama sesuai, status isi sudah diperiksa belum dapat dipastikan
+- **A.** versi 3 berarti diperiksa tiga guru
+- **B.** seluruh isi pasti benar karena nama lengkap
+- **C.** kelompok lain pasti tidak mempunyai topik kacang
+- **D.** struktur nama sesuai, status isi sudah diperiksa belum dapat dipastikan
 
-Kunci: D
-Pembahasan: Nama dapat memuat petunjuk yang sesuai aturan tanpa membuktikan semua fakta di dalamnya. Pemeriksaan isi serta riwayat persetujuan merupakan informasi berbeda.
+**Kunci: D.** Nama dapat memuat petunjuk yang sesuai aturan tanpa membuktikan semua fakta di dalamnya. Pemeriksaan isi serta riwayat persetujuan merupakan informasi berbeda.
 
-## 57. Sedang
+## 57. Sedang — ID 39154
 
-Gambar tiga tanaman disimpan dalam satu berkas poster. Dua salinan terpisah poster dibuat tanpa perubahan. Banyak berkas poster dan banyak gambar tanaman di setiap berkas ialah ...
+Satu poster berisi tiga gambar tanaman. Poster itu disalin utuh dua kali, tanpa mengubah isinya. Berapa poster yang tersedia, dan berapa gambar tanaman dalam masing-masing?
 
-A. tiga berkas, masing-masing sembilan gambar
-B. dua berkas, masing-masing satu gambar
-C. sembilan berkas karena tiga gambar dikali tiga
-D. tiga berkas, masing-masing tiga gambar
+- **A.** 2 berkas poster, masing-masing 3 gambar.
+- **B.** 3 berkas poster, masing-masing 9 gambar.
+- **C.** 9 berkas poster, masing-masing 1 gambar.
+- **D.** 3 berkas poster, masing-masing 3 gambar.
 
-Kunci: D
-Pembahasan: Asal ditambah dua salinan menjadi tiga berkas. Menyalin isi utuh mempertahankan tiga gambar dalam tiap berkas, bukan memecah gambar menjadi berkas atau menggandakan gambar di dalam satu salinan.
+**Kunci: D.** Asal ditambah dua salinan menjadi tiga berkas. Menyalin poster utuh mempertahankan tiga gambar dalam tiap salinan.
 
-## 58. Sedang
+## 58. Sedang — ID 39156
 
 Pada pohon folder, A ada di dalam B, dan B di dalam C. Petugas mengganti nama C menjadi Kebun tanpa memindah isi. Hubungan yang tetap benar ialah ...
 
-A. A menjadi induk semua folder karena namanya paling pendek
-B. B hilang karena nama C tidak dipakai lagi
-C. B berpindah menjadi isi langsung A
-D. A masih di dalam B, dan B kini berada pada folder bernama Kebun
+- **A.** A menjadi induk semua folder karena namanya paling pendek
+- **B.** B hilang karena nama C tidak dipakai lagi
+- **C.** B berpindah menjadi isi langsung A
+- **D.** A masih di dalam B, dan B kini berada pada folder bernama Kebun
 
-Kunci: D
-Pembahasan: Penggantian nama wadah tidak membalik hubungan isi. B tetap dalam wadah yang sama yang kini bernama Kebun, dan A tetap berada di dalam B.
+**Kunci: D.** Penggantian nama wadah tidak membalik hubungan isi. B tetap dalam wadah yang sama yang kini bernama Kebun, dan A tetap berada di dalam B.
 
-## 59. Sedang
+## 59. Sedang — ID 39158
 
-Guru memberi catatan bahwa versi 4 membetulkan judul tetapi belum memeriksa angka pada laporan. Murid menyebut “semua bagian sudah diperiksa pada versi 4”. Perbaikan laporan status yang tepat ialah ...
+Catatan versi 4 menyebut judul sudah dibetulkan, tetapi angka pada laporan belum diperiksa. Rafi menulis status “semua bagian selesai diperiksa”. Bagaimana memperbaiki status itu?
 
-A. judul sudah dibetulkan; pemeriksaan angka belum dinyatakan selesai
-B. versi 4 tidak boleh dibuka karena tidak semua bagian selesai
-C. judul pasti belum dibetulkan karena angka belum diperiksa
-D. semua angka pasti salah karena belum diperiksa
+- **A.** Judul sudah dibetulkan; angka masih perlu diperiksa.
+- **B.** Judul dan angka dipastikan benar karena versi 4.
+- **C.** Angka pasti salah karena belum diperiksa.
+- **D.** Seluruh bagian belum dikerjakan.
 
-Kunci: A
-Pembahasan: Status pemeriksaan bersifat per bagian. Belum diperiksa bukan bukti salah, dan selesainya satu bagian tidak mengesahkan semua bagian; catatan membantu mengarahkan pemeriksaan berikutnya.
+**Kunci: A.** Status harus sesuai catatan per bagian. Belum diperiksa tidak berarti hasil sudah benar atau pasti salah.
 
-## 60. Sedang
+## 60. Sedang — ID 39160
 
-Di dua folder ada Puisi dengan ukuran ruang sama. Belum ada pemeriksaan isi. Apakah ukuran sama cukup untuk memastikan keduanya duplikat yang salah satunya boleh dihapus?
+Puisi dari dua folder mempunyai nama dan ukuran penyimpanan sama. Guru belum membandingkan isi. Apakah informasi itu cukup untuk menyebutnya salinan identik?
 
-A. belum; semua berkas selamanya wajib disimpan tanpa keputusan pengelola
-B. ya; ukuran sama selalu berarti setiap kata sama
-C. ya; satu nama Puisi selalu hanya boleh ada di seluruh perangkat
-D. belum; berkas berbeda isi dapat memakai ruang sama dan kebutuhan penyimpanannya perlu diperiksa
+- **A.** Cukup, ukuran yang sama menjamin setiap kata sama.
+- **B.** Cukup, nama berkas menunjukkan asal isi yang sama.
+- **C.** Belum, karena salinan identik tidak mungkin berada di folder berbeda.
+- **D.** Belum, isi perlu dibandingkan dan kebutuhan kedua berkas juga diperhatikan.
 
-Kunci: D
-Pembahasan: Ukuran serta nama merupakan petunjuk, bukan pembandingan isi lengkap atau keputusan kebutuhan. Pemeriksaan pengelola diperlukan sebelum menghapus; tidak berarti semua berkas harus dipertahankan tanpa batas.
+**Kunci: D.** Nama serta ukuran hanyalah petunjuk. Dua teks berbeda dapat menggunakan jumlah ruang sama, sehingga penilaian memerlukan perbandingan isi.
 
-## 61. Sulit
+## 61. Sulit — ID 39162
 
-Perhatikan pohon folder. Hitung berkas saja, termasuk yang berada di subfolder, tetapi jangan menghitung folder sebagai berkas. Jika folder Bunga dipindah seluruhnya ke dalam Pameran, berapa berkas yang berada di dalam Pameran sesudahnya? Tidak ada salinan tambahan.
-[GAMBAR: 61-pohon-folder.png]
 
-![Diagram soal 61](gambar/61-pohon-folder.png)
 
-A. 3 berkas
-B. 6 berkas
-C. 8 berkas
-D. 5 berkas
+![Kartu pengalaman](gambar/61-pohon-folder.png)
 
-Kunci: D
-Pembahasan: Pameran mula-mula mempunyai Poster dan Daftar, dua berkas. Bunga mempunyai FotoA, FotoB, dan Catatan yang ada di subfolder Ukuran, tiga berkas. Semua isi Bunga ikut pindah, sehingga Pameran menampung lima berkas. Folder Bunga/Ukuran sendiri tidak dihitung sebagai berkas pada tugas ini.
+ Bunga akan dipindah sebagai subfolder Pameran. Semua isinya ikut berpindah dan tidak ada salinan tambahan. Berapa berkas yang nantinya dapat ditemukan di Pameran beserta seluruh subfoldernya? Jangan menghitung kotak biru sebagai berkas.
 
-## 62. Sulit
+- **A.** 3 berkas.
+- **B.** 6 berkas.
+- **C.** 8 berkas.
+- **D.** 5 berkas.
 
-Aplikasi model membuka berkas A yang berisi cerita awal. Anak menambah judul tetapi belum menyimpan, lalu memakai SIMPAN SEBAGAI B. Perintah itu menyimpan isi kerja sebagai B dan mengarahkan penyimpanan selanjutnya ke B, tanpa mengubah A. Anak menambah satu paragraf dan memakai SIMPAN, lalu menyalin A menjadi C. Tidak ada sinkronisasi. Isi akhir yang tepat ialah ...
+**Kunci: D.** Pameran berisi Poster dan Daftar. Isi Bunga adalah FotoA, FotoB dan Catatan di dalam Ukuran. Ketiganya ikut berpindah, sehingga totalnya 2+3=5 berkas. Kotak biru adalah folder.
 
-A. A dan C masih cerita awal; B memiliki judul serta paragraf tambahan
-B. A memiliki judul saja, B memiliki tambahan, C memiliki judul saja
-C. A/B/C semuanya memiliki judul serta paragraf tambahan
-D. B masih cerita awal karena berasal dari A dan tidak dapat berubah
+## 62. Sulit — ID 39164
 
-Kunci: A
-Pembahasan: SIMPAN SEBAGAI B membuat berkas kerja bernama B dengan judul. SIMPAN berikutnya memperbarui B dengan paragraf tambahan, bukan A. A masih awal dan penyalinannya ke C juga awal. Target simpan mengikuti aturan aplikasi yang dijelaskan, bukan otomatis semua berkas yang pernah dibuka.
+Draf A berisi cerita awal. Nara menambahkan judul di layar, kemudian memakai Simpan Sebagai B. Pada aplikasi latihan, tindakan ini membuat B dan menetapkan B sebagai berkas yang akan diperbarui oleh Simpan berikutnya. Ia menambahkan satu paragraf, memilih Simpan, lalu menyalin A menjadi C. Tidak ada sinkronisasi. Manakah catatan isi akhir yang benar?
 
-## 63. Sulit
+- **A.** A dan C berisi cerita awal; B memuat judul dan paragraf tambahan.
+- **B.** A dan C memuat judul; B memuat judul dan paragraf.
+- **C.** A, B, C semuanya memuat judul serta paragraf.
+- **D.** A dan B tetap cerita awal; C hanya memuat judul.
 
-Empat catatan mempunyai ciri (topik, kelompok, hari): (Kacang, A, Senin), (Kacang, A, Selasa), (Kacang, B, Senin), (Jagung, A, Senin). Nama harus dibuat dengan memilih jenis ciri yang sama untuk semua catatan, tanpa nomor tambahan. Agar keempat nama pasti berbeda, paling sedikit perlu menyertakan ...
+**Kunci: A.** Judul disimpan pada B, bukan A. Penambahan paragraf juga masuk B sesuai tujuan Simpan. A tidak berubah sehingga salinan utuh C dari A berisi cerita awal.
 
-A. topik dan kelompok saja
-B. ketiga ciri: topik, kelompok, hari
-C. kelompok dan hari saja
-D. topik dan hari saja
+## 63. Sulit — ID 39166
 
-Kunci: B
-Pembahasan: Tanpa hari, dua catatan pertama sama. Tanpa kelompok, catatan pertama dan ketiga sama. Tanpa topik, pertama dan keempat sama. Jadi setiap ciri diperlukan; memakai ketiganya membedakan empat catatan. Menemukan satu pasangan berbeda belum membuktikan seluruh daftar unik.
+Empat catatan mempunyai ciri berikut.
+I. Kacang, A, Senin
+II. Kacang, A, Selasa
+III. Kacang, B, Senin
+IV. Jagung, A, Senin 
 
-## 64. Sulit
+![Kartu pengalaman](gambar/revisi-digital3-berkas-063-v1.png)
 
-Folder proyek mula-mula mempunyai dua subfolder: Foto berisi empat berkas, Catatan berisi tiga. Guru membuat subfolder Pilihan dalam Foto, lalu memindahkan dua foto ke Pilihan. Setelah itu seluruh Catatan dipindah ke dalam Pilihan. Tidak ada salin atau hapus. Berapa berkas berada langsung dalam Foto, dan berapa di dalam Pilihan termasuk subfoldernya?
+ Nama tiap catatan akan disusun dari jenis ciri yang sama, tanpa nomor tambahan. Ciri apa saja yang diperlukan agar semua nama berbeda?
 
-A. 2 langsung dalam Foto; 5 di dalam Pilihan
-B. 4 langsung dalam Foto; 3 di dalam Pilihan
-C. 7 langsung dalam Foto; 5 di dalam Pilihan
-D. 2 langsung dalam Foto; 2 di dalam Pilihan
+- **A.** Topik dan kelompok.
+- **B.** Topik, kelompok, dan hari.
+- **C.** Topik dan hari.
+- **D.** Kelompok dan hari.
 
-Kunci: A
-Pembahasan: Dua dari empat foto dipindah ke Pilihan, menyisakan dua langsung di Foto. Pilihan menampung dua foto dan subfolder Catatan dengan tiga berkas, total lima berkas. Jumlah seluruh proyek tetap tujuh; hitungan langsung berbeda dari hitungan semua keturunan folder.
+**Kunci: B.** I dan II hanya berbeda hari. I dan III hanya berbeda kelompok. I dan IV hanya berbeda topik. Masing-masing ciri wajib dipakai; tiga ciri bersama membuat semua nama unik.
 
-## 65. Sulit
+## 64. Sulit — ID 39168
 
-Dalam satu folder, berkas bernama A dan B harus bertukar nama tanpa kehilangan isi. Sistem menolak memakai nama yang masih dipakai berkas lain. Satu tindakan hanya mengganti nama satu berkas, dan nama sementara T belum dipakai. Tanpa memindah atau menyalin, tindakan paling sedikit ialah ...
+Di Proyek ada folder Foto dengan empat berkas dan folder Catatan dengan tiga berkas. Folder Pilihan baru dibuat di dalam Foto, lalu dua foto dipindah ke Pilihan. Catatan beserta seluruh isinya juga dipindah ke Pilihan. Berapa berkas yang berada langsung di Foto serta yang berada di Pilihan jika semua subfoldernya disertakan?
 
-A. 2: langsung A→B dan B→A
-B. 3: A→T, B→A, T→B
-C. 1: ubah nama folder induk
-D. 4 wajib, karena nama sementara harus dipakai dua berkas sekaligus
+- **A.** 2 langsung di Foto dan 5 di Pilihan.
+- **B.** 4 langsung di Foto dan 3 di Pilihan.
+- **C.** 7 langsung di Foto dan 5 di Pilihan.
+- **D.** 2 langsung di Foto dan 2 di Pilihan.
 
-Kunci: B
-Pembahasan: Tidak bisa langsung memakai A/B sebagai tujuan awal karena keduanya masih terpakai. Pindahkan nama A ke T, nama B ke A yang kini bebas, lalu T ke B. Tiga cukup; dua tindakan hanya menyentuh masing-masing sekali dan langkah pertama pasti berbenturan. Isi berkas mengikuti berkasnya, bukan label lama.
+**Kunci: A.** Dua foto tetap langsung di Foto. Pilihan memuat dua foto dan tiga berkas melalui Catatan, sehingga jumlahnya lima. Subfoldernya tidak dihitung sebagai berkas.
 
-## 66. Sulit
+## 65. Sulit — ID 39170
 
-Lima berkas A/B/C/D/E masing-masing memakai 4 ruang. Pemeriksaan memastikan A sama isi dengan B; C sama dengan D; isi A berbeda dari C. E belum dibandingkan dan boleh sama dengan salah satu kelompok atau berbeda dari keduanya. Pengelola hanya akan menghapus salinan identik setelah isi dipastikan, menjaga setiap isi berbeda. Jika perbandingan E diselesaikan, banyak ruang yang mungkin dapat dibebaskan ialah ...
+Dua kartu karya pada papan simulasi diberi label A dan B. Satu langkah dapat mengganti label satu kartu saja, tetapi dua kartu tidak boleh memiliki label sama pada waktu yang sama. Label sementara T belum digunakan. Apa cara tersingkat untuk menukar label kedua kartu?
 
-A. 10 ruang karena jumlah yang belum pasti harus dirata-ratakan
-B. selalu 8 ruang karena semua lima nama berbeda
-C. selalu 12 ruang karena E belum diketahui pasti sama
-D. 8 atau 12 ruang, bergantung apakah E berisi hal baru
+- **A.** Dua langkah: A menjadi B, kemudian B menjadi A.
+- **B.** Tiga langkah: A menjadi T, B menjadi A, T menjadi B.
+- **C.** Satu langkah: ganti nama papan menjadi B.
+- **D.** Empat langkah wajib karena A dan B harus diberi label sementara bersamaan.
 
-Kunci: D
-Pembahasan: Dua kelompok isi yang pasti adalah A/B dan C/D. Jika E isi baru, tiga berkas perlu tetap, memakai 12 dari 20 ruang sehingga 8 bebas. Jika E sama salah satu kelompok, cukup dua berkas memakai 8 ruang, sehingga 12 bebas. Tidak ada hasil 10 karena tiap berkas utuh memakai 4 ruang; belum diperiksa bukan berarti pasti baru atau pasti sama.
+**Kunci: B.** Jika langsung mengganti A menjadi B, label B masih digunakan. T membuka tempat label A, lalu B dapat berubah menjadi A, dan T menjadi B. Minimal tiga perubahan karena langkah pertama tidak mungkin memakai label akhir yang masih terpakai.
 
-## 67. Sulit
+## 66. Sulit — ID 39172
 
-Media berkapasitas 20 ruang memuat A-versi 1 ukuran 4, A-versi 2 ukuran 6, B-versi 1 ukuran 3, B-versi 2 ukuran 5, dan petunjuk ukuran 2. Semua isi ini terpisah. Harus mempertahankan kedua versi A, versi 2 B, serta petunjuk. Akan ditambah catatan baru ukuran 2. Apakah cukup dengan menghapus hanya berkas yang boleh dilepas?
+Lima kartu berkas A sampai E masing-masing mewakili empat ruang. Pemeriksaan menunjukkan isi A=B dan C=D, sedangkan A berbeda dari C. Isi E belum diketahui: dapat sama dengan A, sama dengan C, atau berbeda dari keduanya. Dalam katalog model, hanya satu wakil tiap isi unik yang perlu masuk rak. Berapa ruang dari total 20 yang mungkin tidak diperlukan?
 
-A. tidak; semua lima berkas wajib tetap karena namanya berbeda
-B. cukup; hapus A-versi 1 agar sisa ruang 2
-C. cukup; hapus B-versi 1, lalu sisa ruang 1 setelah catatan baru disimpan
-D. tidak; menghapus B-versi 1 tidak pernah membebaskan ruang
+- **A.** Selalu 8 ruang.
+- **B.** Selalu 12 ruang.
+- **C.** 10 ruang.
+- **D.** 8 atau 12 ruang.
 
-Kunci: C
-Pembahasan: Jumlah awal 4+6+3+5+2=20. Satu-satunya yang tidak wajib ialah B-versi 1 ukuran 3. Menghapusnya memberi tiga ruang; catatan baru memakai dua, tersisa satu. A-versi 1 tidak boleh dilepas meski lebih besar, karena syarat menjaga kedua versi A.
+**Kunci: D.** Jika E berbeda, rak perlu tiga wakil, memakai 12 ruang sehingga 8 bebas. Jika E sama dengan salah satu kelompok, dua wakil memakai 8 ruang sehingga 12 bebas.
 
-## 68. Sulit
+## 67. Sulit — ID 39174
 
-Nama tiga pengamatan berakhir dengan 12-03, 03-12, dan 04-15; semuanya pada tahun yang sama. Kelompok lupa apakah pola dua bagian itu tanggal-bulan atau bulan-tanggal, tetapi memastikan SEMUA nama memakai satu pola yang sama dan tanggalnya sah. Nomor bulan hanya 1 sampai 12. Urutan pengamatan dari awal tahun ke akhir yang benar ialah ...
+Rak pameran virtual muat 20 ruang. Lima kartu berkas yang tersedia: A versi 1 (4), A versi 2 (6), B versi 1 (3), B versi 2 (5), dan Petunjuk (2). Kedua versi A, versi 2 B serta Petunjuk wajib masuk rak. Ada catatan baru berukuran 2 ruang yang juga harus dimasukkan. Bagaimana susunannya?
 
-A. 12-03, 03-12, 04-15; polanya tanggal-bulan
-B. 03-12, 04-15, 12-03; polanya bulan-tanggal
-C. 03-12, 12-03, 04-15; polanya bulan-tanggal
-D. belum dapat memilih pola karena kedua pola pasti mengizinkan bulan 15
+- **A.** Pilih A versi 2, kedua versi B, Petunjuk dan catatan baru; sisa 2 ruang.
+- **B.** Semua lima kartu asal wajib ditambah catatan baru dan muat tepat.
+- **C.** Pilih semua yang wajib dan catatan baru; B versi 1 tidak perlu dimasukkan, sisa 1 ruang.
+- **D.** Pilih kedua A, B versi 1, Petunjuk, catatan baru; sisa 3 ruang.
 
-Kunci: B
-Pembahasan: 04-15 tidak dapat dibaca tanggal-bulan karena bulan 15 tidak ada. Maka semua memakai bulan-tanggal: 03-12 adalah 12 Maret, 04-15 adalah 15 April, 12-03 adalah 3 Desember. Urutannya Maret, April, Desember. Satu nama yang membatasi pola membantu membaca dua nama lain yang semula dapat ditafsirkan dua cara.
+**Kunci: C.** Jumlah yang wajib 4+6+5+2=17. Catatan baru menambah 2 menjadi 19. B versi 1 bukan syarat rak, sehingga rencana dapat memuat semua isi wajib dan menyisakan satu ruang.
 
-## 69. Sulit
+## 68. Sulit — ID 39176
 
-Penyaring berkas model meminta nama memuat Kebun, lokasi dalam Foto termasuk subfolder, DAN nama tidak memuat Lama. Daftar: P KebunBaru di Foto; Q KebunLama di Foto; R KebunBaru di Catatan; S Daun di Foto; T Kebun di Foto/Pilihan. Hasil serta alasan yang lengkap ialah ...
+Nama tiga dokumen berakhir -12-03, -03-12, dan -04-15. Semuanya berasal dari satu tahun dan menggunakan pola dua bagian yang sama. Kelompok lupa apakah polanya tanggal-bulan atau bulan-tanggal. Semua tanggal sah. Urutan dari kejadian paling awal adalah ...
 
-A. P saja, karena subfolder selalu di luar cakupan walau petunjuk menyertakannya
-B. P/T tampil; Q ditolak oleh Lama, R oleh lokasi, S oleh nama
-C. P/R/T tampil karena nama lebih penting sehingga aturan lokasi diabaikan
-D. P/Q/T tampil karena semuanya memuat Kebun dan berada dalam Foto
+- **A.** 12-03, 03-12, 04-15; pola tanggal-bulan.
+- **B.** 03-12, 04-15, 12-03; pola bulan-tanggal.
+- **C.** 03-12, 12-03, 04-15; pola bulan-tanggal.
+- **D.** 12-03, 04-15, 03-12; pola bulan-tanggal.
 
-Kunci: B
-Pembahasan: P/T memenuhi ketiga syarat. Q memang lolos kata Kebun serta lokasi, tetapi memuat Lama yang dikecualikan. R tidak berada dalam Foto; S tidak memuat Kebun. Nama serta lokasi harus diperiksa bersama larangan, bukan memilih sebagian syarat yang mendukung satu berkas.
+**Kunci: B.** Jika tanggal-bulan, 04-15 berarti bulan 15, yang tidak ada. Maka polanya bulan-tanggal: 12 Maret, 15 April, 3 Desember. Ketiga tanggal itu sudah dalam urutan kalender.
 
-## 70. Sulit
+## 69. Sulit — ID 39178
 
-Penjelajah folder mulai di Proyek/Kebun/Foto/Pilihan. Tujuannya folder Proyek/Pameran/Judul. Satu tindakan dapat naik ke induk, membuka satu subfolder, atau membuka satu pintasan ke folder tujuannya; tidak dapat langsung mengetik jalur. Di Foto ada pintasan menuju Pameran, dan di Kebun ada pintasan menuju Judul. Tidak ada pintasan lain. Tindakan paling sedikit dan cara yang mencapainya ialah ...
+Guru ingin menemukan berkas latihan yang memenuhi tiga syarat: namanya memuat Kebun, lokasinya di Foto atau subfolder Foto, dan namanya tidak memuat Lama. Perhatikan daftar berikut. 
 
-A. 4 tindakan wajib karena pintasan tidak pernah mengubah folder yang dibuka
-B. 5 tindakan wajib mengikuti seluruh jalur induk meskipun pintasan tersedia
-C. 3 tindakan: naik ke Foto, buka pintasan Pameran, buka Judul; atau naik dua kali ke Kebun lalu pintasan Judul
-D. 2 tindakan: dari Pilihan naik langsung ke Proyek lalu buka Judul
+![Kartu pengalaman](gambar/revisi-digital3-berkas-069-v1.png)
 
-Kunci: C
-Pembahasan: Rute pertama memakai naik satu kali, pintasan satu, subfolder satu. Rute kedua naik dua kali lalu pintasan satu. Keduanya tiga. Dalam dua tindakan, dari Pilihan baru bisa mencapai Kebun lewat dua kenaikan atau Pameran lewat Foto/pintasan, belum Judul. Pintasan memudahkan navigasi tanpa menyalin isi folder tujuan.
+ Berkas mana yang akan muncul dan apa alasan tiga lainnya tidak muncul?
 
-## 71. Sulit
+- **A.** P saja; T tidak termasuk karena ada di dalam subfolder.
+- **B.** P dan T; Q mengandung Lama, R di luar Foto, S tidak mengandung Kebun.
+- **C.** P, R, T; lokasi R tidak memengaruhi hasil.
+- **D.** P, Q, T; Q tetap lolos karena mengandung Kebun.
 
-Mula-mula folder Kerja berisi A dan B, Cadangan kosong. Isi A dan B berbeda, dan penyalinan mempertahankan isi. Urutan: salin A ke Cadangan; pindah B ke Cadangan; salin B dari Cadangan kembali ke Kerja; hapus A dari Kerja ke tempat sampah. Yang dihitung hanya berkas di Kerja/Cadangan, tidak tempat sampah. Banyak berkas dan banyak isi berbeda yang masih ada pada kedua folder itu ialah ...
+**Kunci: B.** P dan T memenuhi seluruh kriteria. Q gagal karena kata Lama, R gagal pada lokasi, S gagal pada kata Kebun. Semua syarat berlaku bersamaan.
 
-A. 3 berkas; 3 isi berbeda
-B. 2 berkas; 2 isi berbeda
-C. 4 berkas; 2 isi berbeda
-D. 3 berkas; 2 isi berbeda
+## 70. Sulit — ID 39180
 
-Kunci: D
-Pembahasan: A tetap ada satu di Cadangan. B ada di Cadangan dan salinan di Kerja. Jadi tiga berkas memuat dua jenis isi A/B. Menghapus A pada satu lokasi tidak menghapus salinannya; PINDAH B pada langkah kedua juga bukan salin tambahan sampai langkah ketiga.
+Pada peta folder kelas yang boleh digunakan semua kelompok, posisi awal Proyek/Kebun/Foto/Pilihan dan tujuan Proyek/Pameran/Judul. Satu langkah dapat naik ke induk, membuka subfolder langsung, atau mengikuti pintasan yang tergambar. Di Foto ada pintasan ke Pameran; di Kebun ada pintasan ke Judul. Tidak ada pintasan lain. Berapa langkah minimum dan contoh lintasannya?
 
-## 72. Sulit
+- **A.** 2 langkah: naik dari Pilihan langsung ke Proyek, lalu buka Judul.
+- **B.** 4 langkah, karena pintasan hanya menghitung satu nama tetapi tidak mengubah posisi.
+- **C.** 3 langkah: naik ke Foto, ikuti pintasan Pameran, lalu buka Judul; atau naik dua kali ke Kebun lalu ikuti pintasan Judul.
+- **D.** 5 langkah, karena harus kembali sampai Proyek.
 
-Dua media cadangan akan dipilih dari P, Q, R. P mempunyai salinan foto serta suara, Q foto serta teks, R suara serta teks. Semua salinan sudah diperiksa dan tidak ada isi lain. Guru ingin setiap jenis isi tetap ada setelah salah satu dari DUA media yang dipilih rusak seluruhnya. Pilihan dua media ...
+**Kunci: C.** Sesudah satu langkah dari Pilihan, posisi baru paling jauh Foto. Setelah dua langkah bisa mencapai Kebun atau Pameran, tetapi belum Judul. Kedua lintasan pada jawaban mencapai Judul dalam tiga langkah.
 
-A. Q+R menjamin karena teks ada dua kali
-B. belum ada yang menjamin; setiap pasangan kehilangan satu jenis bila media tertentu rusak
-C. P+R menjamin karena suara ada dua kali
-D. P+Q menjamin karena gabungannya memuat ketiga jenis
+## 71. Sulit — ID 39182
 
-Kunci: B
-Pembahasan: Ketahanan terhadap rusaknya salah satu berarti setiap media yang tersisa sendiri harus mempunyai semua jenis. P tidak punya teks, Q tidak suara, R tidak foto. Gabungan yang lengkap sebelum rusak belum menjamin lengkap sesudahnya. Masalah dapat diatasi dengan menambah jenis yang kurang pada media, tetapi tindakan itu belum dilakukan.
+Papan berkas mempunyai Kerja berisi A dan B, serta Cadangan kosong. A dan B berbeda isi. Urutannya: A disalin ke Cadangan; B dipindah ke Cadangan; salinan B dibuat kembali di Kerja; lalu kartu A dikeluarkan dari Kerja ke wadah terpisah yang tidak dihitung. Berapa berkas dan berapa isi berbeda pada gabungan Kerja serta Cadangan?
 
-## 73. Sulit
+- **A.** 3 berkas, 3 isi berbeda.
+- **B.** 2 berkas, 2 isi berbeda.
+- **C.** 4 berkas, 2 isi berbeda.
+- **D.** 3 berkas, 2 isi berbeda.
+
+**Kunci: D.** Kerja akhirnya hanya memuat B. Cadangan memuat A dan B. Jadi ada tiga berkas yang mewakili dua isi, A serta B.
+
+## 72. Sulit — ID 39184
+
+Penyimpanan P memuat foto dan suara, Q memuat foto dan teks, R memuat suara dan teks. Guru boleh memilih tepat dua media. Syaratnya, bila salah satu media pilihan tidak lagi dapat dibuka, ketiga jenis isi harus masih tersedia. Apakah ada pasangan yang memenuhi syarat?
+
+- **A.** P+Q memenuhi karena foto tersedia pada keduanya.
+- **B.** Tidak; setiap media sendirian masih kekurangan satu jenis isi.
+- **C.** P+R memenuhi karena suara tersedia pada keduanya.
+- **D.** Q+R memenuhi karena teks tersedia pada keduanya.
+
+**Kunci: B.** Jika salah satu media tidak tersedia, media yang lain harus memuat ketiga jenis isi. Ketiganya hanya memiliki dua jenis. Gabungan lengkap sebelum gangguan tidak cukup membuktikan isi lengkap sesudahnya.
+
+## 73. Sulit — ID 39186
 
 Enam berkas berukuran 6, 6, 4, 4, 4, 4 ruang perlu disalin ke media kosong yang masing-masing muat 10 ruang. Berkas tidak boleh dipecah atau diperkecil; semua perlu satu salinan. Media paling sedikit yang diperlukan ialah ...
 
-A. 3 media
-B. 5 media wajib
-C. 2 media
-D. 4 media wajib
+- **A.** 3 media
+- **B.** 5 media wajib
+- **C.** 2 media
+- **D.** 4 media wajib
 
-Kunci: A
-Pembahasan: Total 28 ruang memerlukan sedikitnya tiga media berkapasitas 10. Tiga cukup: 6+4, 6+4, 4+4. Batas total saja belum selalu membuktikan bisa ditata, sehingga susunan yang memenuhi kapasitas juga ditunjukkan.
+**Kunci: A.** Total 28 ruang memerlukan sedikitnya tiga media berkapasitas 10. Tiga cukup: 6+4, 6+4, 4+4. Batas total saja belum selalu membuktikan bisa ditata, sehingga susunan yang memenuhi kapasitas juga ditunjukkan.
 
-## 74. Sulit
+## 74. Sulit — ID 39188
 
-Jalur awal ialah Proyek/Foto/Pilihan/A. Guru mengganti nama Foto menjadi Gambar, memindah Pilihan ke dalam folder Catatan yang langsung ada pada Proyek, lalu mengganti nama A menjadi B. Jalur akhir yang cocok ialah ...
+Jalur sebuah berkas mula-mula Proyek/Foto/Pilihan/A. Foto berganti nama menjadi Gambar. Pilihan kemudian dipindah ke folder Catatan yang langsung berada di Proyek. Terakhir A berubah nama menjadi B. Bagaimana jalur akhirnya?
 
-A. Proyek/Gambar/Pilihan/B
-B. Proyek/Catatan/Gambar/B
-C. Proyek/Foto/Pilihan/A
-D. Proyek/Catatan/Pilihan/B
+- **A.** Proyek/Gambar/Pilihan/B.
+- **B.** Proyek/Catatan/Gambar/B.
+- **C.** Proyek/Foto/Pilihan/A.
+- **D.** Proyek/Catatan/Pilihan/B.
 
-Kunci: D
-Pembahasan: Pemindahan Pilihan mengeluarkannya dari Gambar dan menaruhnya di Catatan. B tetap berada di Pilihan sesudah penggantian nama A. Riwayat nama Foto→Gambar tidak berarti nama Gambar harus muncul pada jalur akhir benda yang kemudian dipindah keluar.
+**Kunci: D.** Pilihan sudah keluar dari Gambar dan menjadi subfolder Catatan. Berkas terakhir bernama B dan tetap dalam Pilihan, sehingga jalurnya mengikuti susunan baru.
 
-## 75. Sulit
+## 75. Sulit — ID 39190
 
-Draf P mempunyai judul lama dan dua foto. Satu revisi hanya mengganti judul menjadi baru; satu revisi lain hanya menambah foto ketiga. Dua tindakan itu masing-masing dilakukan tepat sekali pada satu jalur kerja, tanpa URUNG atau penghapusan. Empat berkas tersimpan: P lama/2 foto, Q baru/3 foto, R lama/3 foto, S baru/2 foto. Petugas mengaku keempatnya berurutan pada jalur kerja yang sama. Penilaian yang tepat ialah ...
+Empat kartu menunjukkan keadaan sebuah poster: P judul lama/2 foto, Q judul baru/3 foto, R judul lama/3 foto, S judul baru/2 foto. Dalam satu jalur revisi, judul diganti sekali dan satu foto ditambahkan sekali. Perubahan tidak dibalik. Apa yang mungkin terjadi?
 
-A. P→S→R→Q selalu sah meski foto tidak boleh dihapus dan judul tidak boleh dikembalikan
-B. P awal dan Q akhir; R atau S dapat menjadi tahap tengah, tetapi tidak keduanya pada satu jalur dengan aturan itu
-C. hanya P dan Q yang mungkin; berkas antara tidak pernah dapat disimpan
-D. P→R→S→Q selalu sah karena semua nama berbeda
+- **A.** P→S→R→Q cocok dengan aturan dua tindakan.
+- **B.** P adalah awal dan Q akhir; jalur dapat melalui R atau S, tetapi bukan keduanya.
+- **C.** P→R→S→Q cocok dengan aturan dua tindakan.
+- **D.** Semua keadaan harus dilalui dalam urutan P→Q→R→S.
 
-Kunci: B
-Pembahasan: Jika menambah foto dahulu, urutannya P→R→Q. Jika mengganti judul dahulu, P→S→Q. Memasukkan R dan S berurutan memerlukan mengembalikan salah satu perubahan, yang dilarang. Kedua berkas tengah dapat ada dari cabang berbeda, tetapi tidak semuanya menjadi satu urutan tiga revisi pada jalur dua tindakan.
+**Kunci: B.** Jika penambahan foto dilakukan lebih dulu, P→R→Q. Jika judul diperbaiki lebih dulu, P→S→Q. Berpindah antara R dan S menuntut membalik salah satu perubahan.
 
-## 76. Sulit
+## 76. Sulit — ID 39192
 
-Mula-mula kerja mempunyai A judul lama dan B utuh. Media P dibuat sebagai salinan terpisah keduanya, tanpa pembaruan otomatis. Media Q lalu disetel mencerminkan kerja, TERMASUK mengikuti perubahan dan penghapusan. Sesudah judul A diperbaiki, Q sudah mengikuti. B kemudian keliru dihapus dari kerja dan Q ikut menghapusnya; P tidak berubah. Sinkronisasi Q dihentikan, lalu media kerja rusak; P/Q tetap dapat dibuka. Untuk memulihkan A dengan judul baru dan B sebelum salah hapus, bahan yang diperlukan ialah ...
+Pada model cadangan, draf kerja berisi A dengan judul lama dan B utuh. P merupakan salinan mandiri keduanya. Q mengikuti perubahan draf kerja secara otomatis, termasuk penghapusan yang tidak disengaja. Judul A diperbaiki dan Q telah diperbarui. B kemudian hilang dari draf kerja dan juga dari Q. P tidak berubah. Hubungan pembaruan Q sudah berhenti ketika media kerja tidak dapat dibuka; P dan Q keduanya masih terbaca. Dari mana memperoleh A berjudul baru dan B utuh?
 
-A. A dari P dan B dari Q, karena kedua media selalu mempunyai isi sama
-B. A/B hanya dari Q karena cermin selalu mempertahankan berkas yang dihapus
-C. A dari Q dan B dari P
-D. A/B hanya dari P sambil menganggap judul A otomatis ikut diperbarui
+- **A.** Keduanya dari P tanpa perlu memperbaiki judul.
+- **B.** Keduanya dari Q, karena Q mengikuti kerja.
+- **C.** A dari Q, B dari P.
+- **D.** A dari P, B dari Q.
 
-Kunci: C
-Pembahasan: Q sudah mempunyai A yang diperbarui, tetapi B ikut terhapus karena sifat cermin dinyatakan mencakup penghapusan. P mempertahankan A lama dan B sebelum salah hapus. Jadi sumber perlu dipilih per berkas: A terbaru dari Q dan B dari P. Salinan terpisah dan cermin otomatis mempunyai akibat berbeda pada model ini; tidak disamakan semua layanan cadangan.
+**Kunci: C.** Q memiliki A dengan judul baru tetapi tidak lagi memuat B. P mempertahankan B dari sebelum kehilangan, tetapi judul A masih lama. Mengambil isi yang sesuai dari dua salinan memulihkan keadaan yang diminta.
 
-## 77. Sulit
+## 77. Sulit — ID 39194
 
-Tiga berkas A.png, B.mp3, C.txt masing-masing sebenarnya satu gambar, satu audio, satu teks, tepat satu tiap jenis; nama akhirnya mungkin keliru. Aplikasi gambar pada model hanya dapat membuka data gambar, aplikasi audio hanya data audio, dan kegagalan bukan akibat kerusakan lain. Uji: aplikasi gambar gagal membuka A dan B; aplikasi audio juga gagal membuka B. Format sebenarnya A/B/C ialah ...
+Tiga kartu berkas A.png, B.mp3, C.txt berisi satu gambar, satu audio, dan satu teks, tepat satu tiap jenis. Label ekstensi pada kartu mungkin keliru. Dalam aplikasi latihan, pemeriksa format gambar menerima hanya isi gambar; pemeriksa audio menerima hanya isi audio. Pemeriksa gambar menolak A dan B; pemeriksa audio menolak B. Tidak ada sebab penolakan lain. Format A, B, C berturut-turut ialah ...
 
-A. teks, audio, gambar
-B. audio, gambar, teks
-C. audio, teks, gambar
-D. gambar, audio, teks
+- **A.** Teks, audio, gambar.
+- **B.** Audio, gambar, teks.
+- **C.** Audio, teks, gambar.
+- **D.** Gambar, audio, teks.
 
-Kunci: C
-Pembahasan: B bukan gambar dan bukan audio, sehingga teks. A bukan gambar dan teks sudah milik B, sehingga A audio. C tersisa gambar. Ekstensi yang tertulis tidak mengubah isi atau mengalahkan hasil pengujian yang dinyatakan andal; koreksi nama perlu mengikuti format asli, bukan mengonversi isi dengan ketikan.
+**Kunci: C.** B bukan gambar maupun audio, jadi teks. A juga bukan gambar dan teks sudah milik B, maka A audio. C tersisa gambar. Label ekstensi tidak menentukan isi sebenarnya.
 
-## 78. Sulit
+## 78. Sulit — ID 39196
 
-Kelompok memerlukan satu berkas untuk setiap pengamatan berbeda. Catatan pada tanggal yang sama: A mengamati pagi, B siang, C pagi; A dan C mengamati tanaman yang sama, sedangkan B juga tanaman itu. Pada pemeriksaan, A/C berisi catatan lengkap yang identik dan memang satu pengamatan yang sama; B pengamatan lain. Nama tanggal saja tidak cukup karena ...
+Pada satu tanggal, kelompok membuat catatan A tentang pengamatan tanaman pagi hari, B tentang tanaman yang sama siang hari, dan C berupa salinan utuh A. Kelompok ingin memberi satu nama arsip untuk setiap kejadian pengamatan berbeda. Mengapa tanggal saja belum cukup?
 
-A. A/C yang identik membuktikan pengamatan B juga sama
-B. tanggal sama selalu menandakan satu waktu yang persis sama
-C. setiap berkas pasti satu pengamatan berbeda sehingga harus tiga tanggal
-D. satu tanggal masih memuat dua pengamatan berbeda, walaupun tiga berkas lama hanya mewakili dua pengamatan
+- **A.** Tiga berkas berarti ada tiga pengamatan berbeda.
+- **B.** A dan C yang sama membuktikan B juga sama.
+- **C.** Karena tanaman sama, semua pengamatan wajib memakai satu berkas.
+- **D.** Pada tanggal yang sama ada dua pengamatan, pagi dan siang. A serta C mewakili kejadian yang sama.
 
-Kunci: D
-Pembahasan: A/C sudah dipastikan dua salinan satu pengamatan, B berbeda waktunya. Jadi perlu membedakan dua pengamatan dalam tanggal yang sama, misalnya penanda waktu yang disepakati. Menghitung tiga berkas sebagai tiga kejadian juga salah; hubungan isi dan riwayat harus diperhatikan.
+**Kunci: D.** A dan C telah ditetapkan mewakili satu pengamatan, sedangkan B pengamatan lain. Penanda pagi/siang dapat membedakan dua kejadian dalam satu hari.
 
-## 79. Sulit
+## 79. Sulit — ID 39198
 
-Cadangan lengkap dibuat pukul 08.00. Pukul 09.00 judul berkas kerja diperbaiki, pukul 10.00 foto ditambah. Pukul 10.30 hanya versi kerja terbaru disalin ke media kedua. Media pertama masih memuat 08.00, media kedua memuat 10.30. Jika versi kerja rusak pukul 11.00 tetapi kedua media baik, mana yang dapat dikatakan?
+Salinan lengkap laporan dibuat pukul 08.00. Judul draf kerja dibetulkan pukul 09.00, foto ditambahkan pukul 10.00. Salinan lengkap kedua dibuat pukul 10.30. Draf kerja tidak dapat dibuka pada pukul 11.00, tetapi dua salinan masih baik. Keadaan isi apa yang benar-benar tersedia?
 
-A. foto baru tidak terselamatkan karena media pertama masih lama
-B. media kedua hanya menyimpan foto, bukan judul, karena foto perubahan terakhir
-C. versi 10.30 dapat memulihkan judul dan tambahan foto; versi 08.00 berguna untuk keadaan sebelum keduanya
-D. dua media pasti memuat keadaan 09.00 karena itu waktu di tengah
+- **A.** Hanya keadaan setelah perbaikan judul, tanpa foto baru.
+- **B.** Keadaan sebelum perubahan, setelah judul saja, dan setelah kedua perubahan semuanya tersedia.
+- **C.** Keadaan sebelum kedua perubahan dan keadaan setelah judul serta foto diperbarui.
+- **D.** Hanya keadaan awal karena draf kerja sudah tidak dapat dibuka.
 
-Kunci: C
-Pembahasan: Salinan lengkap 10.30 memuat keadaan setelah perbaikan 09.00 serta penambahan 10.00. Cadangan 08.00 tetap keadaan awal. Dua salinan tidak otomatis menyediakan setiap keadaan antara keduanya, seperti 09.00 tanpa foto, kecuali ada versi tersendiri.
+**Kunci: C.** Salinan 08.00 sebelum judul dan foto berubah. Salinan 10.30 setelah kedua perubahan tersimpan. Tidak terdapat salinan tersendiri dari pukul 09.00, jadi keadaan antara kedua perubahan belum tersedia sebagai berkas.
 
-## 80. Sulit
+## 80. Sulit — ID 39200
 
-Empat berkas asli disimpan satu kali menurut topik: P foto tanaman dan Q teks tanaman di folder Tanaman; R foto hewan dan S suara hewan di Hewan. Guru membuat folder Foto untuk mengakses P/R bersama, tetapi semua berkas asli harus tetap di tempatnya dan tidak boleh dibuat salinan isi. Pintasan diizinkan dan hanya menaut ke asal. Foto harus mempunyai entri langsung ke masing-masing P/R; tidak boleh memakai pintasan ke folder induk. Tambahan paling sedikit dan jumlah berkas ASLI sesudahnya ialah ...
+Empat berkas kelas yang diizinkan digunakan bersama disimpan sekali: P foto tanaman dan Q teks tanaman di Tanaman; R foto hewan dan S audio hewan di Hewan. Folder album Foto baru harus menyediakan entri langsung untuk masing-masing foto P dan R. Semua berkas tetap berada di folder asal dan tidak disalin isinya. Pintasan boleh digunakan. Berapa entri tambahan minimum serta berapa berkas isi asal yang tetap ada?
 
-A. 4 pintasan untuk P/Q/R/S wajib walau hanya foto yang dibutuhkan
-B. 2 pintasan, menuju P dan R; berkas asli tetap 4
-C. 2 salinan isi, menuju P dan R; berkas asli menjadi 6
-D. 1 pintasan ke P saja; otomatis juga mengakses R yang berbeda lokasi
+- **A.** 1 pintasan ke P; 4 berkas isi asal.
+- **B.** 2 pintasan ke P dan R; 4 berkas isi asal.
+- **C.** 2 salinan isi P dan R; 6 berkas isi asal.
+- **D.** 4 pintasan ke P, Q, R, S; 4 berkas isi asal.
 
-Kunci: B
-Pembahasan: P/R berada di dua lokasi dan merupakan dua berkas berbeda, sehingga masing-masing memerlukan satu pintasan dalam Foto. Itu menjaga asal tetap dan tidak menambah salinan isi. Dua pintasan menambah entri akses, bukan mengubah empat berkas asli menjadi enam; Q/S tidak perlu ditaut karena bukan foto.
+**Kunci: B.** Setiap foto perlu satu entri langsung, sehingga dua pintasan cukup dan diperlukan. Tautan tidak memperbanyak data isi, membuat keempat berkas asal tetap empat.
 
-## 81. Sulit
+## 81. Sulit — ID 39202
 
-Pohon folder model tidak boleh melingkar: folder tidak dapat dipindah ke dalam dirinya atau salah satu keturunannya. Awal: Proyek mempunyai Foto; Foto mempunyai Pilihan. Petugas hendak memindah Foto ke dalam Pilihan. Sistem menolak tanpa mengubah apa pun. Sesudahnya ia memindah Pilihan ke dalam Proyek. Keadaan yang benar ialah ...
+Pada papan hierarki Proyek memiliki subfolder Foto, dan Foto memiliki Pilihan. Aturan papan melarang suatu folder ditempatkan dalam keturunannya. Percobaan menempatkan Foto di Pilihan ditolak tanpa perubahan. Guru lalu memindah Pilihan ke Proyek dan berhasil. Apa susunan akhirnya?
 
-A. Foto dan Pilihan sama-sama langsung dalam Proyek
-B. Foto hilang karena tindakan pertama ditolak
-C. Proyek berada dalam Pilihan lalu dalam Foto
-D. Pilihan tetap dalam Foto karena semua pemindahan berikut pasti ditolak
+- **A.** Foto dan Pilihan sama-sama langsung di bawah Proyek.
+- **B.** Pilihan tetap di dalam Foto karena percobaan pertama gagal.
+- **C.** Foto berada di dalam Pilihan, dan Pilihan langsung di bawah Proyek.
+- **D.** Proyek menjadi subfolder Foto.
 
-Kunci: A
-Pembahasan: Tindakan pertama membuat Foto masuk keturunannya sehingga ditolak, keadaan awal tetap. Tindakan kedua mengeluarkan Pilihan dari Foto ke induk Proyek, tidak membuat lingkaran. Penolakan satu tindakan tidak berarti semua langkah berikutnya ditolak atau sebagian isi otomatis hilang.
+**Kunci: A.** Percobaan pertama tidak mengubah susunan. Pemindahan kedua mengeluarkan Pilihan dari Foto, sehingga Foto dan Pilihan menjadi dua subfolder Proyek yang terpisah.
 
-## 82. Sulit
+## 82. Sulit — ID 39204
 
-Folder Pameran memuat dua foto asli dan satu pintasan menuju berkas Cerita yang ada di luar folder. Pada sistem latihan, SALIN FOLDER menyalin berkas asli serta pintasannya, bukan isi tujuan pintasan. Guru menyalin Pameran ke media lain, lalu berkas Cerita asal tidak dapat diakses. Apa yang dapat dipastikan dari salinan itu?
+Pameran berisi dua foto asli dan satu pintasan ke cerita yang disimpan di luar Pameran. Pada model, menyalin folder menyalin dua foto dan pintasan, tetapi tidak isi tujuan pintasan. Salinan Pameran sudah dibuat di media terpisah, sedangkan berkas Cerita asal tidak lagi dapat dibuka. Apa yang dipastikan tersedia dari cadangan Pameran?
 
-A. ada tiga salinan isi lengkap karena tiga ikon tercatat
-B. dua foto mempunyai salinan isi; pintasan Cerita belum menjadi cadangan isi Cerita
-C. pintasan berubah menjadi berkas Cerita lengkap saat asal tidak dapat diakses
-D. tidak ada foto tersalin karena satu pintasan gagal
+- **A.** Tiga salinan isi utuh karena terdapat tiga entri.
+- **B.** Dua isi foto utuh, tetapi pintasan tidak menyimpan isi Cerita.
+- **C.** Isi Cerita saja karena pintasan merupakan salinan penuh.
+- **D.** Satu isi foto dan satu isi Cerita.
 
-Kunci: B
-Pembahasan: Salin folder membawa dua isi foto dan sebuah tautan. Ketika target Cerita tidak tersedia, tautan tidak menyediakan isi sendiri pada model ini. Banyak ikon atau entri dalam folder berbeda dari banyak isi berkas yang benar-benar dicadangkan.
+**Kunci: B.** Dua foto disalin utuh. Pintasan tetap merupakan tautan ke Cerita asal, sehingga tidak menjadi cadangan isi Cerita pada model.
 
-## 83. Sulit
+## 83. Sulit — ID 39206
 
-Delapan berkas mempunyai nama dasar yang sama. Aturan nama baru menambah tepat tiga tanda, masing-masing A atau B, dan semua delapan nama harus berbeda. Empat sudah memakai AAA, AAB, ABA, BAA. Nama tambahan yang melengkapi aturan tanpa bentrok ialah ...
+Enam kartu karya harus mempunyai enam nama berbeda dengan akhiran dua huruf. Huruf pertama dipilih dari A, B, C; kedua dari X, Y. Tercatat AX, AY, AX, BX, BY, BY. Setiap langkah mengubah akhiran satu kartu ke akhiran yang belum dipakai. Berapa kartu paling sedikit harus diubah dan akhiran baru apa yang digunakan?
 
-A. AB, BA, BB, AAA
-B. AAB, ABB, BAB, BBA
-C. ABB, BAB, BBA, BBB
-D. ABA, ABB, BAA, BBB
+- **A.** 1 kartu, menjadi CX.
+- **B.** 2 kartu, keduanya menjadi CX.
+- **C.** 2 kartu, satu menjadi CX dan satu menjadi CY.
+- **D.** 3 kartu, menjadi AX, BY, CY.
 
-Kunci: C
-Pembahasan: Tiga tempat dengan dua pilihan memberi delapan pola: AAA/AAB/ABA/ABB/BAA/BAB/BBA/BBB. Empat yang belum dipakai adalah ABB/BAB/BBA/BBB. Pilihan lain mengulang nama terpakai atau mempunyai tanda kurang dari tiga. Aturan kode buatan ini untuk membedakan berkas, bukan kode sandi pribadi.
+**Kunci: C.** Empat akhiran berbeda telah digunakan (AX, AY, BX, BY), dua kartu masih berulang. Dengan mengganti satu AX dan satu BY menjadi CX serta CY, keenamnya berbeda. Satu perubahan hanya dapat menambah paling banyak satu akhiran berbeda.
 
-## 84. Sulit
+## 84. Sulit — ID 39208
 
-Enam berkas mempunyai nama: Foto, foto, [spasi]Foto[spasi], Foto1, FOTO1, Foto01. Tulisan [spasi] berarti satu spasi nyata di awal/akhir, bukan bagian kata. Sistem tujuan mengabaikan besar-kecil huruf dan mengabaikan spasi awal/akhir saat memeriksa nama bentrok; angka 01 tetap berbeda dari 1. Semua isi berbeda dan akan disimpan satu folder tanpa menimpa. Paling sedikit berapa berkas perlu diberi nama baru yang tidak bentrok?
+Enam kartu berisi nama berkas: Foto, foto, “ Foto ”, Foto1, FOTO1, Foto01. Tanda petik hanya memperlihatkan spasi di awal/akhir. Rak tujuan menganggap huruf kapital sama dengan huruf kecil dan mengabaikan spasi luar, tetapi tetap membedakan angka 1 dari 01. Isi semua kartu berbeda dan setiap kartu harus mendapat nama unik. Berapa perubahan nama paling sedikit?
 
-A. 3 berkas
-B. 2 berkas
-C. 5 berkas wajib
-D. 4 berkas wajib
+- **A.** 3 perubahan.
+- **B.** 2 perubahan.
+- **C.** 4 perubahan.
+- **D.** 5 perubahan.
 
-Kunci: A
-Pembahasan: Tiga nama Foto/foto/spasiFoto dianggap satu kelompok: pertahankan satu, ubah dua. Foto1/FOTO1 satu kelompok: ubah satu. Foto01 berbeda karena 01 tidak disamakan dengan 1. Total tiga perubahan cukup dengan nama baru unik, dan kurang dari itu masih menyisakan benturan. Ini aturan sistem tujuan dalam soal, bukan semua komputer.
+**Kunci: A.** Foto, foto dan “ Foto ” dianggap satu nama sehingga dua harus diubah. Foto1/FOTO1 dianggap satu sehingga satu perlu diubah. Foto01 berbeda. Total minimal tiga perubahan dengan tiga nama baru yang tidak bentrok.
 
-## 85. Sulit
+## 85. Sulit — ID 39210
 
-Katalog pencarian lama mencantumkan enam berkas. Pemeriksaan langsung pada folder sekarang menemukan lima dari enam itu masih ada; satu sudah dipindah ke tempat sampah. Dua berkas baru belum masuk katalog. Tidak ada berkas lain pada folder. Dari daftar katalog lama, berapa yang masih cocok dengan isi folder dan berapa isi folder sekarang?
+Katalog lama mencantumkan enam berkas dalam satu folder. Pemeriksaan isi folder hari ini menunjukkan lima berkas lama masih berada di sana, satu sudah ada di tempat lain, serta dua berkas baru belum masuk katalog. Tidak ada berkas lain. Berapa entri lama masih tepat lokasinya dan berapa jumlah berkas di folder sekarang?
 
-A. 5 cocok; isi folder sekarang 7 berkas
-B. 6 cocok; isi folder sekarang 8
-C. 7 cocok; isi folder sekarang 7
-D. 5 cocok; isi folder sekarang 6
+- **A.** 5 entri tepat, 7 berkas sekarang.
+- **B.** 6 entri tepat, 8 berkas sekarang.
+- **C.** 5 entri tepat, 6 berkas sekarang.
+- **D.** 7 entri tepat, 7 berkas sekarang.
 
-Kunci: A
-Pembahasan: Lima entri lama tetap sesuai lokasi sekarang, satu tidak. Folder kini mempunyai lima yang bertahan ditambah dua baru, total tujuh. Katalog lama dan keadaan nyata tidak otomatis sama; yang ditanya cocok lokasi bukan isi tempat sampah atau jumlah semua entri yang pernah ada.
+**Kunci: A.** Satu dari enam entri lama tidak sesuai lagi, sehingga lima masih tepat. Dua berkas baru menambah lima menjadi tujuh.
 
-## 86. Sulit
+## 86. Sulit — ID 39212
 
-Awal berkas A bergambar daun berada di Proyek/Foto/A. Pintasan L pada model mengikuti identitas berkas itu meski dipindah. Petugas juga menulis jalur Proyek/Foto/A pada kertas, yang tidak diperbarui otomatis. Daun A kemudian dipindah ke Arsip/Daun/A. Setelahnya foto bunga yang berbeda disalin dengan nama A ke Proyek/Foto. Saat L dan jalur kertas dibuka, hasilnya ...
+Pada simulasi folder karya kelas, foto daun bernama A ada di Proyek/Foto. Pintasan L mengikuti identitas foto itu ketika dipindah. Catatan jalur tertulis Proyek/Foto/A tidak diperbarui. Foto daun kemudian dipindah ke Arsip/Daun/A. Foto bunga yang berbeda kini disimpan di Proyek/Foto/A. Semua foto merupakan bahan kelas yang diizinkan. Apa yang diperlihatkan oleh L dan oleh jalur tertulis sekarang?
 
-A. L menuju daun; jalur kertas kini menuju bunga, meskipun keduanya dahulu menunjuk berkas yang sama
-B. keduanya pasti daun karena nama A tetap dipakai
-C. L tidak mungkin berfungsi karena semua pintasan selalu berhenti ketika berkas dipindah
-D. keduanya pasti bunga karena nama yang paling lama selalu menunjuk salinan baru
+- **A.** L memperlihatkan daun; jalur tertulis memperlihatkan bunga.
+- **B.** Keduanya memperlihatkan daun.
+- **C.** Keduanya memperlihatkan bunga.
+- **D.** L memperlihatkan bunga; jalur tertulis memperlihatkan daun.
 
-Kunci: A
-Pembahasan: L tetap mengikuti berkas daun sesuai aturan model. Jalur tertulis menunjuk lokasi lama yang kini ditempati foto bunga bernama A. Identitas berkas dan tulisan jalur dapat berbeda setelah pemindahan serta penggunaan ulang nama; nama sama tidak menjamin isi sama. Kemampuan L mengikuti pemindahan dinyatakan khusus pada model ini.
+**Kunci: A.** L mengikuti identitas foto daun sesuai aturan model. Jalur tertulis menunjuk posisi yang sekarang ditempati foto bunga. Nama akhir sama tidak menjamin objek yang dirujuk sama.
 
-## 87. Sulit
+## 87. Sulit — ID 39214
 
-Aplikasi latihan menyediakan URUNG yang membatalkan tepat tindakan terakhir yang belum dibatalkan; boleh dipakai berulang. Awal folder Kerja memuat P saja. Cadangan dan Selesai kosong. Tindakan: salin P ke Cadangan; ganti nama P di Kerja menjadi Q; pindah Q ke Selesai. Lalu URUNG dipakai dua kali, tidak tiga. Keadaan akhirnya ialah ...
+Pada papan latihan, Kerja memuat P, sedangkan Cadangan dan Selesai masih kosong. Tiga tindakan dilakukan: salin P ke Cadangan, ganti nama P di Kerja menjadi Q, pindah Q ke Selesai. Perintah Urung membatalkan satu tindakan terakhir yang belum dibatalkan. Setelah dua kali Urung, apa isi tiga folder?
 
-A. Q di Kerja dan P di Cadangan
-B. P hanya di Kerja, Cadangan kosong
-C. P di Kerja dan salinan P di Cadangan; Selesai tidak memuat Q
-D. Q di Selesai dan P di Cadangan
+- **A.** Kerja berisi Q, Cadangan berisi P, Selesai kosong.
+- **B.** Kerja berisi P, Cadangan dan Selesai kosong.
+- **C.** Kerja berisi P, Cadangan berisi P, Selesai kosong.
+- **D.** Kerja kosong, Cadangan berisi P, Selesai berisi Q.
 
-Kunci: C
-Pembahasan: URUNG pertama membatalkan pindah, membawa Q kembali ke Kerja. URUNG kedua membatalkan ganti nama, menjadi P. Penyalinan awal belum dibatalkan, jadi Cadangan tetap mempunyai P. Fungsi URUNG ini aturan aplikasi model, bukan jaminan semua program dapat membatalkan semua tindakan berkas.
+**Kunci: C.** Urung pertama membawa Q kembali ke Kerja. Urung kedua mengembalikan namanya menjadi P. Penyalinan awal belum dibatalkan, sehingga Cadangan masih berisi salinan P.
 
-## 88. Sulit
+## 88. Sulit — ID 39216
 
-Pada bagan, tidak ada berkas yang sekaligus mempunyai judul baru DAN tabel baru: N hanya perubahan judul, R hanya tambahan tabel, D masih awal. Untuk sementara alat hanya boleh menyalin SELURUH isi satu berkas menimpa berkas lain, mengganti nama, atau memindah lokasi. Tidak boleh menyunting sebagian isi atau menggabungkan. Bisakah urutan tindakan itu saja membuat satu berkas memuat kedua perubahan?
-[GAMBAR: 88-cabang-versi.png]
 
-![Diagram soal 88](gambar/88-cabang-versi.png)
 
-A. ya; pindah D/N/R ke satu folder membuat seluruh bagian otomatis bergabung
-B. tidak; tindakan yang tersedia hanya memindahkan atau memperbanyak keadaan isi yang sudah ada, belum menyatukan bagiannya
-C. ya; salin R ke N lalu N ke R pasti mempertahankan judul baru N yang sudah tertimpa
-D. ya; salin N ke R lalu R ke N pasti mempertahankan tabel R yang sudah tertimpa
+![Kartu pengalaman](gambar/88-cabang-versi.png)
 
-Kunci: B
-Pembahasan: Salin utuh mengganti isi dengan satu keadaan sumber, bukan mengambil sebagian dari dua keadaan. Jika N menimpa R, tabel baru hilang dari R; arah sebaliknya menghilangkan judul baru pada N. Memindah atau mengganti nama tidak membuat isi gabungan. Maka perlu kemampuan menyunting/menggabungkan yang tepat untuk menghasilkan kedua perbaikan, yang belum diizinkan pada tugas ini.
+ Tiga kartu D, N, R mewakili keadaan isi versi yang berbeda. Pada permainan kertas, kartu hanya boleh diperbanyak seluruhnya atau diberi label dan lokasi baru; tidak boleh menyunting sebagian isi. Dapatkah kegiatan tersebut saja menghasilkan satu kartu yang memuat judul baru sekaligus tabel baru?
 
-## 89. Sulit
+- **A.** Ya, jika ketiga kartu diletakkan dalam satu folder.
+- **B.** Tidak; hanya keadaan isi yang sudah tersedia dapat diperbanyak, belum ada keadaan yang memuat keduanya.
+- **C.** Ya, jika dua kartu mendapat label N yang sama.
+- **D.** Ya, jika satu kartu dipindah dari folder judul ke folder tabel.
 
-Tiga folder bernama Foto berada di dalam Kebun, Pameran, dan Arsip. Berkas A hanya ada pada Foto dalam Kebun. Seluruh Kebun kemudian dipindah ke dalam Arsip, tanpa menggabungkan folder Foto yang namanya sama. Jalur baru A ialah ...
+**Kunci: B.** N berisi perbaikan judul tanpa tabel baru, R berisi tabel baru tanpa perbaikan judul. Perbanyakan utuh mempertahankan keadaan satu sumber. Perubahan label atau tempat tidak menggabungkan isi kedua sumber.
 
-A. Arsip/Pameran/Foto/A
-B. Arsip/Kebun/Foto/A
-C. Arsip/Foto/A
-D. Kebun/Arsip/Foto/A
+## 89. Sulit — ID 39218
 
-Kunci: B
-Pembahasan: Pemindahan Kebun membawa wadahnya beserta Foto dan A. Folder Foto yang sudah langsung dalam Arsip tidak otomatis bergabung dengan Foto di dalam Kebun. Nama terakhir sama belum menunjukkan wadah yang sama; jalur lengkap mengikuti setiap tingkat.
+Kebun, Pameran, dan Arsip masing-masing memiliki folder anak bernama Foto. Foto di Kebun berisi A. Keseluruhan Kebun dipindah ke dalam Arsip, tanpa menyatukan folder Foto yang berlainan. Jalur mana menunjuk A?
 
-## 90. Sulit
+- **A.** Arsip/Pameran/Foto/A.
+- **B.** Arsip/Kebun/Foto/A.
+- **C.** Arsip/Foto/A.
+- **D.** Kebun/Arsip/Foto/A.
 
-Sembilan karya akan dibagi ke folder. Nama berkas tidak boleh diubah dan satu folder tidak boleh memuat dua nama persis sama. Empat karya bernama Poster, tiga Cerita, dua Foto; isinya semua berbeda dan tidak boleh ditimpa. Folder dapat mencampur nama berbeda. Paling sedikit diperlukan ...
+**Kunci: B.** Kebun beserta Foto dan A tetap sebagai satu cabang. Setelah menjadi subfolder Arsip, jalur A mengikuti setiap tingkat yang baru.
 
-A. 3 folder
-B. 2 folder
-C. 9 folder wajib
-D. 4 folder
+## 90. Sulit — ID 39220
 
-Kunci: D
-Pembahasan: Empat karya bernama Poster harus dipisah ke empat folder, sehingga sedikitnya empat. Itu cukup: sebar Poster satu tiap folder, Cerita pada tiga folder pertama, Foto pada dua folder pertama. Di setiap folder nama berbeda, walau satu folder dapat memuat beberapa jenis.
+Sembilan kartu isi berbeda memiliki label empat Poster, tiga Cerita, dan dua Foto. Setiap folder model boleh menampung nama berbeda, tetapi tidak boleh menyimpan dua kartu dengan nama persis sama. Nama kartu tidak dapat diubah. Berapa folder paling sedikit diperlukan?
 
-## 91. Sulit
+- **A.** 2 folder.
+- **B.** 3 folder.
+- **C.** 9 folder.
+- **D.** 4 folder.
 
-Media kosong memuat paling banyak 15 ruang. Tiga berkas wajib dicadangkan: A 6 ruang, B 5 ruang, C 4 ruang. Pintasan masing-masing hanya 1 ruang tetapi tidak menyimpan isi target. Rencana “salin A/B dan buat pintasan C” memakai 12 ruang. Penilaian yang tepat ialah ...
+**Kunci: D.** Empat Poster wajib berada di empat folder berbeda. Tiga Cerita bisa dibagikan satu per folder pada tiga dari empat folder itu, serta dua Foto pada dua folder. Empat cukup dan merupakan batas minimum.
 
-A. tidak mungkin lengkap karena 6+5+4 lebih dari 15
-B. harus membuat pintasan A/B/C karena salinan utuh tidak dapat dibuat
-C. sudah lengkap karena tiga nama ada walau C hanya pintasan
-D. belum mencadangkan isi C; tiga salinan isi utuh tepat muat 15 ruang
+## 91. Sulit — ID 39222
 
-Kunci: D
-Pembahasan: A/B utuh memakai 11, pintasan C menambah 1 tetapi masih bergantung pada sumber C. Mengganti pintasan dengan salinan utuh C membuat 6+5+4=15, tepat muat. Penghematan ruang tidak memenuhi tujuan cadangan bila isi target belum tersalin.
+Media latihan muat 15 ruang. Berkas A, B, C masing-masing berukuran 6, 5, 4. Setiap berkas perlu salinan isi utuh; pintasan berukuran 1 tetapi hanya memuat tautan. Rencana pertama menyalin A dan B serta membuat pintasan C, memakai 12 ruang. Bagaimana memenuhi kebutuhan semua isi?
 
-## 92. Sulit
+- **A.** Tambahkan pintasan A, B, dan C; tiga tautan mencadangkan semua isi.
+- **B.** Cukup dengan rencana awal karena tiga nama sudah tercatat.
+- **C.** Tidak ada rencana yang muat karena A+B+C melebihi kapasitas.
+- **D.** Ganti pintasan C dengan salinan utuh C; kapasitas 15 tepat terpakai.
 
-Lima laporan berbeda akan dikirim. Setiap waktu kirim memuat paling banyak empat berkas isi; sebuah folder pembungkus tidak mengurangi hitungan. Setiap waktu kirim WAJIB menyertakan satu berkas Petunjuk sebagai tambahan, dan setiap laporan cukup dikirim sekali. Tidak boleh menggabungkan isi laporan. Waktu kirim paling sedikit dan total berkas yang terkirim termasuk pengulangan Petunjuk ialah ...
+**Kunci: D.** Ketiga ukuran utuh berjumlah 6+5+4=15. Pintasan C tidak menyimpan isi C. Menyalin ketiga berkas sepenuhnya memenuhi tujuan dan kapasitas.
 
-A. 3 waktu kirim wajib; total 8 berkas
-B. 2 waktu kirim; total 7 berkas
-C. 2 waktu kirim; total 6 berkas
-D. 1 waktu kirim; total 6 berkas
+## 92. Sulit — ID 39224
 
-Kunci: B
-Pembahasan: Satu tempat dari empat dipakai Petunjuk, jadi satu waktu kirim menampung paling banyak tiga laporan. Lima laporan perlu dua waktu: tiga+Petunjuk, lalu dua+Petunjuk. Total 5 laporan+2 salinan Petunjuk=7 berkas terkirim. Berkas Petunjuk memang diulang sesuai aturan; folder pembungkus tidak menghapus batas isi.
+Dalam permainan penyerahan laporan kelas, setiap paket boleh memuat paling banyak empat berkas. Di tiap paket harus ada satu berkas Petunjuk serta laporan yang belum diserahkan. Ada lima laporan berbeda, masing-masing cukup satu kali dan tidak boleh digabung. Berapa paket minimum dan total berkas dalam semua paket?
 
-## 93. Sulit
+- **A.** 2 paket, total 6 berkas.
+- **B.** 2 paket, total 7 berkas.
+- **C.** 1 paket, total 6 berkas.
+- **D.** 3 paket, total 8 berkas.
 
-Empat berkas memuat isi serta status berikut: P v2 diperiksa judul dan angka; Q v3 diperiksa judul saja; R salinan Q yang angka-angkanya diperiksa kemudian dan dinyatakan sesuai; S salinan P yang hanya dinamai v4. Semua perubahan dinyatakan lengkap pada catatan ini. Guru meminta isi revisi paling baru dengan dua bagian sudah diperiksa. Pilihan yang sesuai ialah ...
+**Kunci: B.** Satu tempat setiap paket untuk Petunjuk, sehingga maksimal tiga laporan. Lima laporan dapat dibagi tiga dan dua. Totalnya lima laporan ditambah dua Petunjuk, tujuh berkas.
 
-A. P: pemeriksaan pada salinan R tidak pernah dapat berlaku pada R itu sendiri
-B. S: nama v4 pasti isi lebih baru daripada v3
-C. R: isi v3 dengan judul serta angka diperiksa
-D. Q: tulisan v3 membuat pemeriksaan angka tidak perlu
+## 93. Sulit — ID 39226
 
-Kunci: C
-Pembahasan: Q membawa isi v3 serta pemeriksaan judul; R salinannya lalu mendapat pemeriksaan angka sehingga dua bagian lengkap pada isi v3. P lebih lama v2. S hanya nama baru untuk isi P, jadi belum isi v4. Pemeriksaan ditelusuri pada salinan serta isi yang benar.
+Catatan pemeriksaan kelas: P berisi v2 dengan judul dan angka diperiksa; Q berisi v3 dengan judul saja diperiksa; R salinan utuh Q yang kemudian angka-angkanya diperiksa dan sesuai; S salinan P yang hanya diberi label v4. Tidak ada perubahan lain. Guru memerlukan isi revisi terbaru dengan judul dan angka telah diperiksa. Berkas mana memenuhi kriteria?
 
-## 94. Sulit
+- **A.** P, karena isi v2 lebih baru daripada salinan isi v3.
+- **B.** Q, karena judul v3 membuat pemeriksaan angka tidak diperlukan.
+- **C.** R, karena masih memuat isi v3 dan kedua bagian telah diperiksa.
+- **D.** S, karena label v4 membuktikan isi baru.
 
-Folder saudara P dan Q masing-masing mempunyai subfolder A. Di P/A ada foto daun, di Q/A foto akar. Urutan: ganti nama P menjadi R; coba pindah A dari Q ke R tetapi ditolak karena R sudah mempunyai A, tanpa perubahan; ganti nama A di R menjadi B; ulangi pemindahan A dari Q ke R dan berhasil. Di dalam R akhirnya ...
+**Kunci: C.** P memuat isi lebih lama; Q belum diperiksa angkanya. R mewarisi isi judul Q yang sudah diperiksa, lalu angkanya diperiksa. S hanya berubah nama tanpa memperbarui isi.
 
-A. hanya B memuat daun karena pemindahan yang pernah ditolak tidak dapat berhasil lagi
-B. B memuat daun serta akar yang otomatis bergabung
-C. A memuat daun; B memuat akar
-D. B memuat daun; A memuat akar
+## 94. Sulit — ID 39228
 
-Kunci: D
-Pembahasan: R mula-mula membawa A berisi daun. Percobaan gagal tidak mengubah isi Q/A atau R/A. Sesudah R/A menjadi R/B, nama A pada R bebas dan pemindahan Q/A berhasil. Dua wadah tetap terpisah: B daun, A akar. Penolakan awal tidak menjadi larangan permanen setelah benturannya diperbaiki.
+Dua folder saudara P dan Q masing-masing mempunyai anak A. P/A memuat daun, Q/A memuat akar. P berganti nama menjadi R. Penataan A dari Q ke R pertama kali ditolak karena nama A sudah digunakan, tanpa perubahan. Anak A yang ada di R kemudian diberi nama B. Pemindahan A dari Q ke R berikutnya berhasil. Bagaimana isi dua subfolder R sekarang?
 
-## 95. Sulit
+- **A.** A berisi daun dan B berisi akar.
+- **B.** B berisi daun dan akar sekaligus.
+- **C.** R hanya berisi B dengan daun.
+- **D.** B berisi daun dan A berisi akar.
 
-Cadangan A memuat 8 berkas berbeda, B memuat 7 berkas berbeda. Lima berkas terdapat di keduanya dengan isi identik yang sudah diperiksa; sisanya tidak ada yang sama. Setiap berkas dihitung satu kali menurut isi. Hanya dua media ini yang diperhitungkan. Jika A hilang, berapa isi berbeda yang kehilangan seluruh salinan tersedia, dan berapa isi berbeda semula tersedia pada gabungan A/B?
+**Kunci: D.** R mula-mula memuat anak A berisi daun. Percobaan gagal tidak mengubah kedua cabang. Mengganti nama anak lama menjadi B memberi tempat bagi A dari Q yang memuat akar.
 
-A. 5 hilang; semula 10 isi berbeda
-B. 8 hilang; semula 15 isi berbeda
-C. 3 hilang dari ketersediaan; semula 10 isi berbeda
-D. 3 hilang; semula 15 isi berbeda
+## 95. Sulit — ID 39230
 
-Kunci: C
-Pembahasan: A punya 8, lima di antaranya juga ada di B, sehingga hanya tiga bergantung pada A. Gabungan berisi 8+7−5=10 isi berbeda. Menghitung lima salinan bersama dua kali menaikkan jumlah gabungan, sedangkan rusaknya A tidak menghilangkan salinan yang masih ada di B.
+Media A memuat delapan isi unik, media B tujuh isi unik. Lima di antaranya ada pada kedua media dengan isi sama yang sudah diperiksa. Tidak ada salinan lain dalam perhitungan. Bila A tidak tersedia lagi, berapa isi unik tidak dapat ditemukan di B, dan berapa total isi unik kedua media sebelum A tidak tersedia?
 
-## 96. Sulit
+- **A.** 5 tidak tersedia, awalnya 10 isi unik.
+- **B.** 8 tidak tersedia, awalnya 15 isi unik.
+- **C.** 3 tidak tersedia, awalnya 10 isi unik.
+- **D.** 3 tidak tersedia, awalnya 15 isi unik.
 
-Awal folder Proyek berisi dua folder saudara P/Q. P mempunyai A, Q mempunyai B. Guru menukar NAMA dua folder memakai nama sementara yang sah; isi tidak dipindah antarwadah. Sesudah pertukaran nama selesai, berkas B disalin dari folder yang kini bernama P ke folder yang kini bernama Q. Berapa berkas pada P dan Q terakhir?
+**Kunci: C.** Dari delapan isi A, lima juga ada di B; tiga bergantung pada A. Gabungan unik 8+7−5=10.
 
-A. P/Q masing-masing hanya A karena nama P semula memuat A
-B. P satu B; Q mempunyai A dan salinan B
-C. P satu A; Q satu B
-D. P mempunyai A dan B; Q satu B
+## 96. Sulit — ID 39232
 
-Kunci: B
-Pembahasan: Pertukaran nama membuat wadah B bernama P, wadah A bernama Q. Menyalin B dari P ke Q meninggalkan B asal pada P dan menambah salinannya bersama A pada Q. Mengikuti nama lama tanpa menelusuri wadah akan menukar asal tindakan.
+Dalam Proyek, folder P berisi A dan folder Q berisi B. Label kedua folder ditukar secara sah tanpa memindah isi satu sama lain. Setelah itu B disalin dari folder yang sekarang bernama P ke folder yang sekarang bernama Q. Apa isi akhir P dan Q?
 
-## 97. Sulit
+- **A.** P hanya A; Q hanya B.
+- **B.** P hanya B; Q memuat A dan salinan B.
+- **C.** P memuat A dan B; Q hanya B.
+- **D.** P dan Q masing-masing hanya A.
 
-Lima berkas terakhir A/B/C/D/E perlu dicadangkan. Waktu salin utuh masing-masing 4, 3, 3, 2, 2 menit. Hanya satu proses berjalan, tidak dapat dijeda, dan media tersedia 7 menit. Guru mengutamakan banyak berkas lengkap, bukan jumlah nama yang mulai disalin. Banyak maksimum dan semua pilihan yang mencapainya ialah ...
+**Kunci: B.** Pertukaran label membuat wadah B bernama P, dan wadah A bernama Q. Salinan B ke Q menambah isi di Q, sedangkan B asal tetap di P.
 
-A. 3 berkas: A+D+E juga memenuhi 7 menit
-B. 4 berkas: B+C+D+E karena empat nama berbeda
-C. 3 berkas: B+D+E atau C+D+E
-D. 2 berkas saja: A+B atau A+C
+## 97. Sulit — ID 39234
 
-Kunci: C
-Pembahasan: Empat yang tercepat perlu 2+2+3+3=10 menit, jadi empat tidak muat. Tiga dapat memakai 2+2+3=7, dengan berkas tiga menit B atau C. Tiga yang memuat A sedikitnya 4+2+2=8, melampaui batas. Jadi hanya B/D/E atau C/D/E mencapai tiga berkas lengkap; proses sebagian tidak dihitung.
+Lima berkas A, B, C, D, E memerlukan waktu salin utuh berturut-turut 4, 3, 3, 2, 2 menit. Tersedia tujuh menit, hanya satu berkas dapat diproses setiap saat dan proses harus selesai agar berkas dihitung. Berapa banyak berkas paling banyak yang dapat disalin, dan pilihan mana saja yang mencapainya?
 
-## 98. Sulit
+- **A.** 3 berkas: A+D+E atau B+C+E.
+- **B.** 4 berkas: B+C+D+E.
+- **C.** 3 berkas: B+D+E atau C+D+E.
+- **D.** 2 berkas saja: A+B atau A+C.
 
-Lima kartu langkah akan dijalankan satu per satu: A membuat folder Kerja; B menyimpan cerita baru di Kerja; C memeriksa cerita itu; D membuat folder Cadangan; E menyalin cerita yang sudah diperiksa ke Cadangan. Folder awal belum ada. B harus sesudah A, C sesudah B, dan E sesudah C serta D. Tidak ada syarat urutan lain. Banyak urutan lima kartu yang memenuhi semua ketergantungan ialah ...
+**Kunci: C.** Empat berkas tercepat memakai 2+2+3+3=10 menit. Tiga berkas tercepat memakai tujuh menit, harus D dan E ditambah salah satu dari B/C. Dengan A, tiga berkas minimal delapan menit.
 
-A. 4 urutan
-B. 5 urutan
-C. 2 urutan
-D. 3 urutan
+## 98. Sulit — ID 39236
 
-Kunci: A
-Pembahasan: A/B/C harus berurutan menurut hubungan sebelum-sesudah, walau boleh disela D. E harus paling akhir karena membutuhkan cerita yang sudah diperiksa serta Cadangan. D dapat disisipkan sebelum A, antara A/B, antara B/C, atau sesudah C sebelum E. Empat kemungkinan DABCE, ADBCE, ABDCE, ABCDE memenuhi seluruh syarat; bukan hanya satu urutan kebiasaan.
+Lima kartu tugas: A membuat folder Kerja, B menyimpan cerita di Kerja, C memeriksa cerita, D membuat folder Cadangan, E menyalin cerita yang sudah diperiksa ke Cadangan. Folder belum ada. A harus mendahului B, B mendahului C, dan C serta D mendahului E. Setiap kartu digunakan sekali. Berapa urutan yang sah?
 
-## 99. Sulit
+- **A.** 4 urutan.
+- **B.** 2 urutan.
+- **C.** 3 urutan.
+- **D.** 5 urutan.
 
-Dua salinan akhir sama nama. Pemeriksa memiliki tiga catatan: P memuat judul baru tetapi belum tabel; Q memuat judul baru serta tabel; surat pengantar menyebut yang dikirim hanya salinan Q, tanpa perubahan setelahnya. Berkas kiriman ternyata tidak memuat tabel. Semua catatan isi P/Q benar dan kiriman dapat dibuka lengkap. Apa yang perlu ditinjau?
+**Kunci: A.** E selalu terakhir karena harus sesudah C dan D. A-B-C harus tetap berurutan. D dapat diletakkan sebelum A, antara A/B, antara B/C, atau setelah C sebelum E. Ada empat urutan.
 
-A. P/Q pasti sebenarnya identik meskipun pemeriksaan lengkap menyatakan berbeda
-B. klaim asal kiriman hanya dari Q belum cocok dengan isi; nama sama tidak membuktikan salinan benar
-C. tabel Q pasti hilang hanya karena berkas dibuka
-D. nama sama mengesahkan surat pengantar walau isi bertentangan
+## 99. Sulit — ID 39238
 
-Kunci: B
-Pembahasan: Jika benar salinan utuh Q tanpa perubahan, tabel harus ada. Ketiadaan tabel pada kiriman lengkap bertentangan dengan klaim asal itu, sehingga perlu memeriksa penyerahan atau riwayat yang dilaporkan. Belum cukup memastikan siapa salah atau sengaja, tetapi ketidakcocokannya dapat dinyatakan.
+Dua versi akhir mempunyai nama sama. Catatan pemeriksaan P menyebut judul baru tanpa tabel; Q judul baru dengan tabel. Surat penyerahan menyatakan berkas yang dikirim adalah salinan utuh Q dan tidak diubah lagi. Berkas kiriman terbuka lengkap tetapi tidak mempunyai tabel. Apa simpulan yang didukung fakta itu?
 
-## 100. Sulit
+- **A.** P dan Q pasti memiliki isi yang sama.
+- **B.** Catatan asal kiriman tidak sesuai dengan isi; riwayat penyerahan perlu diperiksa.
+- **C.** Tabel Q pasti hilang hanya karena kiriman dibuka.
+- **D.** Berkas kiriman pasti berasal dari Q karena namanya sama.
 
-Enam berkas akan dikelompokkan satu kali masing-masing: A kacang/Senin, B kacang/Selasa, C jagung/Selasa, D jagung/Rabu, E sawi/Senin, F sawi/Rabu. Pada tampilan awal ini, setiap folder boleh memakai SATU kesamaan: seluruh isinya satu topik ATAU seluruhnya satu hari. Berkas tidak boleh digandakan, dan satu folder tidak boleh memuat campuran tanpa salah satu kesamaan itu. Folder paling sedikit serta contoh yang mencapai batas ialah ...
+**Kunci: B.** Salinan utuh Q tanpa perubahan seharusnya mempunyai tabel. Isi kiriman yang terbukti tidak bertabel bertentangan dengan klaim tersebut. Belum ada bukti yang menetapkan siapa yang keliru.
 
-A. 2 folder; satu menampung A/B/C dan satu D/E/F
-B. 6 folder wajib karena dua berkas dengan salah satu ciri berbeda tidak pernah boleh satu folder
-C. 3 folder; kacang menampung A/B, Selasa B/C, Rabu D/F
-D. 3 folder; dapat menurut kacang/jagung/sawi atau menurut Senin/Selasa/Rabu
+## 100. Sulit — ID 39240
 
-Kunci: D
-Pembahasan: Setiap topik muncul dua kali dan setiap hari juga dua kali, sehingga satu folder sah paling banyak dua berkas. Enam berkas membutuhkan sedikitnya tiga folder. Tiga dapat dicapai lewat A/B, C/D, E/F menurut topik; atau A/E, B/C, D/F menurut hari. Satu ciri yang berbeda tidak melarang pengelompokan jika ciri lain sama, tetapi semua berkas tetap wajib ditempatkan.
+Enam berkas mempunyai pasangan topik/hari: A kacang/Senin, B kacang/Selasa, C jagung/Selasa, D jagung/Rabu, E sawi/Senin, F sawi/Rabu. 
+
+![Kartu pengalaman](gambar/revisi-digital3-berkas-100-v1.png)
+
+ Satu folder sah jika seluruh isinya mempunyai topik sama atau hari sama. Semua berkas dikelompokkan tepat satu kali. Berapa folder paling sedikit, dan contoh susunan mana mencapainya?
+
+- **A.** 2 folder, A/B/C dan D/E/F.
+- **B.** 6 folder, karena setiap berkas memiliki pasangan ciri berbeda.
+- **C.** 3 folder, A/B, B/C, D/F.
+- **D.** 3 folder, misalnya A/B, C/D, E/F menurut topik atau A/E, B/C, D/F menurut hari.
+
+**Kunci: D.** Setiap topik muncul tepat dua kali dan setiap hari tepat dua kali. Maka satu folder paling banyak memuat dua berkas, jadi enam berkas perlu minimal tiga folder. Kedua pembagian pada jawaban mencapai batas tanpa pengulangan.

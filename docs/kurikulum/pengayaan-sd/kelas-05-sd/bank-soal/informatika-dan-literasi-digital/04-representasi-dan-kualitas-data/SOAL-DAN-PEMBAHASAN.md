@@ -1,816 +1,818 @@
-# Representasi dan kualitas data — kelas 5 SD
+# Representasi dan kualitas data — naskah sinkron
 
-## 1. Mudah
+60 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Kelas ingin mengetahui tempat membaca yang dipilih teman-teman. Langkah awal yang sesuai ialah ....
+## 1. Mudah — ID 43442
 
-A. memilih hasil terbanyak lebih dahulu lalu mencari jawaban yang cocok
-B. menganggap tempat kesukaan pencatat pasti dipilih semua orang
-C. menentukan pertanyaan yang jelas lalu mengumpulkan jawaban sesuai pertanyaan itu
-D. menggambar batang sebelum mengetahui apa yang dihitung
+Kelas ingin menata sudut baca menurut pilihan murid. Sebelum mengumpulkan jawaban, hal apa yang perlu ditetapkan?
 
-**Kunci: C.** Tujuan menentukan data yang perlu dikumpulkan. Hasil diperoleh dari jawaban, bukan ditetapkan lebih dahulu agar sesuai kesukaan pencatat.
+- **A.** Tempat yang sudah dianggap akan mendapat suara terbanyak.
+- **B.** Warna batang untuk hasil yang belum dihitung.
+- **C.** Pertanyaan tentang tempat membaca yang ingin diketahui pilihannya.
+- **D.** Jumlah kursi dari kelas lain.
 
-## 2. Mudah
+**Kunci: C.** Tujuan yang jelas membantu menentukan data yang harus dicatat. Hasil diperoleh dari jawaban, bukan diputus lebih dahulu.
 
-Daftar “teras, taman, teras, pojok” merupakan ....
+## 2. Mudah — ID 43444
 
-A. urutan nilai ujian seluruh kelas
-B. jumlah akhir empat tempat yang berbeda
-C. bukti bahwa semua tempat dipilih sama banyak
-D. jawaban yang belum diringkas menjadi banyak pilihan tiap tempat
+Empat kartu pilihan bertuliskan teras, taman, teras, pojok. Apa langkah yang diperlukan agar menjadi tabel jumlah pilihan?
 
-**Kunci: D.** Daftar itu memuat empat jawaban, dengan teras muncul dua kali. Jawaban perlu dikelompokkan sebelum menjadi ringkasan frekuensi; empat jawaban bukan empat kategori berbeda.
+- **A.** Anggap ada empat tempat berbeda karena tersedia empat kartu.
+- **B.** Beri urutan tempat menurut panjang katanya saja.
+- **C.** Ganti dua kartu teras menjadi dua tempat baru.
+- **D.** Kelompokkan pilihan yang sama dan hitung kemunculan masing-masing.
 
-## 3. Mudah
+**Kunci: D.** Teras muncul dua kali, taman dan pojok sekali. Daftar mentah perlu dikelompokkan untuk memperoleh jumlah setiap kategori.
 
-Untuk menghitung banyak pensil menurut warna, informasi yang diperlukan ialah ....
+## 3. Mudah — ID 43446
 
-A. warna pensil dan jumlah pada tiap warna
-B. kata sandi akun pemilik pensil
-C. tanggal lahir seluruh anggota kelas
-D. alamat rumah pemilik setiap pensil
+Guru meminta banyak pensil merah, biru dan hijau yang ada di wadah kelas, tanpa mengumpulkan identitas pemilik. Apa yang perlu dicatat?
 
-**Kunci: A.** Data perlu dibatasi sesuai tujuan. Pengelompokan warna serta jumlah tidak memerlukan alamat, kata sandi, atau tanggal lahir anak.
+- **A.** Warna serta jumlah pensil pada setiap warna.
+- **B.** Harga seluruh pensil tanpa informasi warna.
+- **C.** Nama toko yang mungkin menjual pensil.
+- **D.** Letak kursi tempat pencatat duduk.
 
-## 4. Mudah
+**Kunci: A.** Warna dan jumlah menjawab pertanyaan langsung. Data tambahan yang tidak berkaitan dengan pengelompokan tidak diperlukan.
 
-Menurut grafik ini, tempat yang memperoleh jawaban terbanyak ialah ....
-
-
-![Ilustrasi soal](gambar/004-1.png)
+## 4. Mudah — ID 43448
 
 
 
-A. pojok
-B. ketiganya sama
-C. taman
-D. teras
+![Ilustrasi soal](gambar/06-pilihan-tempat.png)
 
-**Kunci: D.** Teras mendapat 5 jawaban, pojok 4, taman 3. Lima merupakan jumlah terbesar; warna atau posisi batang tidak mengubah jumlah tersebut.
+ Tiga tempat dipilih untuk membaca pada data latihan. Manakah tempat dengan jawaban paling banyak?
 
-## 5. Mudah
+- **A.** Pojok.
+- **B.** Taman.
+- **C.** Ketiganya sama.
+- **D.** Teras.
+
+**Kunci: D.** Batang Teras bernilai 5, Pojok 4, dan Taman 3. Lima adalah jumlah terbesar.
+
+## 5. Mudah — ID 43450
 
 Pada pencatatan turus, empat garis tegak diberi satu garis silang sebagai satu kelompok lima. Dua kelompok lengkap itu mewakili ....
 
-A. 2 jawaban
-B. 10 jawaban
-C. 8 jawaban
-D. 5 jawaban
+- **A.** 2 jawaban
+- **B.** 10 jawaban
+- **C.** 8 jawaban
+- **D.** 5 jawaban
 
 **Kunci: B.** Setiap kelompok memuat lima turus. Dua kelompok lengkap berarti 5+5=10 jawaban, bukan hanya dua gambar kelompok.
 
-## 6. Mudah
+## 6. Mudah — ID 43452
 
-Judul kolom “jumlah botol” membantu pembaca mengetahui ....
+Sebuah tabel persediaan mempunyai kolom warna dan jumlah botol. Apa tujuan label “jumlah botol”?
 
-A. bahwa semua angka pasti sudah diperiksa
-B. benda serta ukuran hitungan yang dimaksud oleh angka
-C. warna kesukaan orang yang mengetik
-D. bahwa setiap botol berisi jumlah air sama
+- **A.** Menyatakan setiap botol memiliki isi sama.
+- **B.** Memperjelas bahwa angka menghitung banyak botol.
+- **C.** Memastikan semua angka sudah diperiksa.
+- **D.** Menunjukkan banyak warna pada judul.
 
-**Kunci: B.** Label menerangkan makna angka sebagai banyak botol. Ia belum membuktikan pemeriksaan angka atau kesamaan isi air di tiap botol.
+**Kunci: B.** Label menyatakan objek dan satuan hitungan. Isi setiap botol atau ketepatan angka perlu pemeriksaan terpisah.
 
-## 7. Mudah
+## 7. Mudah — ID 43454
 
-Pertanyaan yang paling jelas untuk satu pilihan kegiatan ialah ....
+Guru ingin mencatat satu kegiatan yang ingin dilakukan murid pada Jumat. Kalimat pertanyaan yang paling jelas ialah ...
 
-A. “Apa yang kamu sukai dan tidak sukai sejak dulu sampai nanti?”
-B. “Dari kegiatan yang tersedia, pilih satu yang ingin kamu coba pada Jumat ini.”
-C. “Berapa kegiatan dan berapa lama dan dengan siapa?”
-D. “Setuju kan semua harus memilih menggambar?”
+- **A.** Apa yang kamu sukai, tidak sukai, dan pernah lakukan setiap hari?
+- **B.** Dari daftar kegiatan ini, pilih satu yang ingin kamu coba pada Jumat.
+- **C.** Berapa lama dan dengan siapa kamu melakukan beberapa kegiatan?
+- **D.** Mengapa menggambar harus menjadi pilihan semua murid?
 
-**Kunci: B.** Pertanyaan yang tepat menyebut pilihan, waktu, dan satu tugas menjawab. Pertanyaan lain menggabungkan banyak hal atau mengarahkan jawaban sebelum pilihan diberikan.
+**Kunci: B.** Pertanyaan pertama menyebut satu pilihan serta waktu yang jelas. Alternatif lain menggabungkan beberapa kebutuhan atau mengarahkan jawaban.
 
-## 8. Mudah
+## 8. Mudah — ID 43456
 
-Lembar digital memakai tanda “belum diamati” untuk kotak kosong. Petugas belum melihat petak R. Isian yang sesuai ialah ....
+Lembar petak kebun memakai tanda “belum diamati” ketika belum ada hasil. Petak R belum diperiksa. Apa isian paling jujur?
 
-A. pertahankan status belum diamati sampai ada pengamatan
-B. isi 0 agar semua kotak menjadi angka
-C. isi angka yang paling sering muncul pada petak lain
-D. salin angka petak sebelah karena letaknya dekat
+- **A.** Belum diamati.
+- **B.** 0 benda.
+- **C.** Jumlah yang sama dengan petak sebelah.
+- **D.** Jumlah yang paling sering muncul di tabel.
 
-**Kunci: A.** Belum diamati merupakan keadaan informasi, bukan hasil nol. Angka perlu berasal dari pengamatan yang dimaksud, bukan dari kebutuhan merapikan tampilan.
+**Kunci: A.** Belum diamati berarti nilainya belum diketahui. Mengisi nol atau menyalin data lain berarti mengarang hasil.
 
-## 9. Mudah
+## 9. Mudah — ID 43458
 
-Kalimat yang tidak mengarahkan pilihan murid ialah ....
+Kalimat mana memberi kesempatan murid menentukan tempat membaca tanpa diarahkan pada pilihan tertentu?
 
-A. “Pilih taman supaya hasil kelompok kita menang.”
-B. “Teras paling nyaman, jadi kamu pilih teras, ya?”
-C. “Tempat membaca mana yang kamu pilih dari daftar ini?”
-D. “Kamu tentu tidak memilih pojok yang kurang bagus itu, kan?”
+- **A.** Pilih taman supaya kelompok kita menang.
+- **B.** Teras paling nyaman, apakah kamu memilih teras?
+- **C.** Dari daftar ini, tempat membaca mana yang kamu pilih?
+- **D.** Pojok kurang menarik, bukankah kamu akan memilih tempat lain?
 
-**Kunci: C.** Pertanyaan netral memberi ruang jawaban tanpa menyebut pilihan tertentu lebih patut atau menguntungkan kelompok. Tujuannya mencatat pilihan, bukan mengubahnya.
+**Kunci: C.** Pertanyaan netral menggunakan daftar pilihan tanpa menyatakan jawaban yang dianggap lebih baik atau lebih diinginkan pencatat.
 
-## 10. Mudah
+## 10. Mudah — ID 43460
 
-Pada formulir, “belum ingin memilih” disediakan terpisah dari “pilihan lain”. Ini membantu ....
+Kartu survei memuat pilihan kegiatan, pilihan lain, dan belum memilih. Mengapa dua pilihan terakhir dipisahkan?
 
-A. memastikan setiap orang pasti mempunyai pilihan yang sama
-B. mengubah jawaban lain menjadi tidak sah tanpa membacanya
-C. menyamakan semua jawaban kosong dengan satu kegiatan tertentu
-D. membedakan belum memberi pilihan dari memberi pilihan di luar nama yang tersedia
+- **A.** Semua peserta harus memiliki kegiatan yang sama.
+- **B.** Pilihan lain berarti seluruh nama kegiatan tidak berlaku.
+- **C.** Belum memilih pasti berarti memilih kegiatan pertama.
+- **D.** Belum memilih berbeda dari sudah memilih kegiatan di luar daftar.
 
-**Kunci: D.** Belum memilih dan memilih hal lain mempunyai makna berbeda. Kategori yang jelas membantu pencatatan tanpa menebak isi jawaban.
+**Kunci: D.** Pilihan lain menyatakan ada pilihan yang berbeda. Belum memilih menyatakan peserta belum memberi pilihan. Keduanya perlu dicatat berbeda.
 
-## 11. Mudah
+## 11. Mudah — ID 43462
 
-Survei rekaan memberi satu kupon jawaban untuk satu peserta, tanpa menuliskan nama. Tujuan kupon satu kali pakai ialah ....
+Pada survei kelas rekaan, tiap peserta memperoleh satu kupon jawaban tanpa nama. Setelah digunakan, kupon tidak dipakai lagi. Apa fungsi pengaturan itu?
 
-A. membantu menghindari satu peserta memberi lebih dari satu jawaban pada kegiatan itu
-B. membuat setiap kupon harus berisi nama lengkap
-C. membuktikan semua jawaban pasti mewakili seluruh sekolah
-D. menentukan pilihan yang harus ditulis peserta
+- **A.** Membantu menjaga satu kesempatan menjawab untuk setiap peserta.
+- **B.** Menentukan kegiatan mana harus dipilih.
+- **C.** Membuktikan hasil mewakili seluruh sekolah.
+- **D.** Menentukan identitas peserta dari jawaban.
 
-**Kunci: A.** Kupon dapat membantu satu kesempatan menjawab dalam model. Ini tidak menentukan isi jawaban, mewajibkan identitas, atau menjamin keterwakilan seluruh sekolah.
+**Kunci: A.** Kupon satu kali pakai menjaga banyak kesempatan menjawab tanpa menentukan isi pilihan atau meminta nama.
 
-## 12. Mudah
+## 12. Mudah — ID 43464
 
-Grafik perlu diberi keterangan waktu karena ....
+Dua grafik pilihan tempat mempunyai jumlah berbeda, satu dibuat dari jawaban Senin dan satu dari Jumat. Mengapa tanggal pengumpulan perlu dicantumkan?
 
-A. waktu menggantikan nama kategori
-B. semua grafik selalu harus memakai data setiap tahun
-C. tanggal otomatis membuat angka menjadi lebih besar
-D. hasil dapat berbeda pada waktu pengumpulan yang berbeda
+- **A.** Tanggal menentukan warna semua batang.
+- **B.** Setiap survei harus dilakukan sekali setahun.
+- **C.** Tanggal membuktikan hasil selalu meningkat.
+- **D.** Pembaca dapat membedakan hasil dari waktu yang berbeda.
 
-**Kunci: D.** Waktu membatasi cakupan hasil. Pembaca perlu mengetahui kapan data dikumpulkan, tetapi tidak semua kegiatan harus berlangsung tahunan.
+**Kunci: D.** Pilihan dapat berubah dari waktu ke waktu. Catatan waktu menjelaskan kapan data diperoleh.
 
-## 13. Mudah
+## 13. Mudah — ID 43466
 
-Delapan anak yang hadir menjawab, sedangkan empat yang tidak hadir belum dimintai jawaban. Laporan yang sesuai ialah ....
+Dari 12 murid dalam kelompok, delapan hadir dan memberi jawaban. Empat tidak hadir belum ditanya. Judul laporan mana tepat untuk hasil sementara?
 
-A. pilihan pasti seluruh dua belas anak
-B. empat yang tidak hadir pasti tidak menyukai kegiatan itu
-C. pilihan delapan anak yang telah menjawab
-D. pilihan semua anak di Indonesia
+- **A.** Pilihan seluruh dua belas murid.
+- **B.** Empat murid yang tidak menyukai kegiatan.
+- **C.** Pilihan delapan murid yang telah menjawab.
+- **D.** Pilihan seluruh sekolah.
 
-**Kunci: C.** Data yang masuk baru delapan jawaban. Ketidakhadiran tidak memberi informasi pilihan, sehingga cakupan laporan tidak boleh diperluas tanpa data.
+**Kunci: C.** Hanya delapan jawaban yang tersedia. Tidak hadir tidak menunjukkan pilihan apa pun, sehingga kelompok yang belum ditanya tidak boleh dimasukkan sebagai jawaban.
 
-## 14. Mudah
+## 14. Mudah — ID 43468
 
 Legenda satu lingkaran berarti satu jawaban. Baris yang berisi enam lingkaran mewakili ....
 
-A. 12 jawaban
-B. 6 jawaban
-C. 1 jawaban
-D. jumlah yang tidak dapat dibaca meskipun legenda tersedia
+- **A.** 12 jawaban
+- **B.** 6 jawaban
+- **C.** 1 jawaban
+- **D.** jumlah yang tidak dapat dibaca meskipun legenda tersedia
 
 **Kunci: B.** Nilai simbol ditetapkan legenda. Enam simbol bernilai satu masing-masing memberi enam jawaban.
 
-## 15. Mudah
+## 15. Mudah — ID 43470
 
-Pada diagram batang, angka menunjukkan jumlah sedangkan nama di bawah batang menunjukkan ....
+Sebuah diagram menampilkan batang Teras, Pojok, dan Taman. Nama di bawah tiap batang bertujuan menunjukkan ...
 
-A. nama pribadi seluruh responden
-B. alasan mengapa setiap orang memilih kategori itu
-C. kategori yang memiliki jumlah tersebut
-D. jumlah kategori yang pasti sama dengan tinggi batang
+- **A.** Nama orang yang memilihnya.
+- **B.** Alasan semua orang memilih kategori.
+- **C.** Kategori yang mewakili nilai batang tersebut.
+- **D.** Jumlah buku yang tersedia di tempat itu.
 
-**Kunci: C.** Nama kategori dan nilai perlu dibaca berpasangan. Diagram jumlah tidak otomatis menerangkan identitas atau alasan pilihan.
+**Kunci: C.** Nama kategori perlu dibaca bersama tinggi atau nilai batang agar jumlah tidak salah dipasangkan.
 
-## 16. Mudah
+## 16. Mudah — ID 43472
 
 Di bawah grafik tertulis “data rekaan untuk latihan”. Catatan itu berarti ....
 
-A. angka dipakai sebagai contoh belajar, bukan diklaim hasil survei nyata
-B. semua angka rekaan pasti sama dengan keadaan sekolah
-C. pembaca perlu mengganti angka sampai sesuai keinginannya
-D. angka tidak boleh dijumlahkan dalam latihan
+- **A.** angka dipakai sebagai contoh belajar, bukan diklaim hasil survei nyata
+- **B.** semua angka rekaan pasti sama dengan keadaan sekolah
+- **C.** pembaca perlu mengganti angka sampai sesuai keinginannya
+- **D.** angka tidak boleh dijumlahkan dalam latihan
 
 **Kunci: A.** Data rekaan sah untuk latihan bila asalnya jelas. Perhitungan tetap perlu benar dan tidak diubah seolah menjadi hasil nyata yang belum dikumpulkan.
 
-## 17. Mudah
-
-Grafik berisi dua belas jawaban tanpa nama pada gambar ini. Angka 5 pada teras menyatakan ....
-
-
-![Ilustrasi soal](gambar/017-1.png)
+## 17. Mudah — ID 43474
 
 
 
-A. setiap anak wajib membaca lima buku di teras
-B. lima anak tertentu dapat dikenali dari warna batang
-C. teras mempunyai lima kursi
-D. lima jawaban memilih teras dalam data itu
+![Ilustrasi soal](gambar/06-pilihan-tempat.png)
 
-**Kunci: D.** Judul dan catatan menyebut pilihan tempat membaca. Angka bukan jumlah kursi atau buku, dan grafik rekaan ini tidak mengungkap siapa lima pemilih tersebut.
+ Angka 5 tertera di atas batang Teras. Apa yang diwakilinya?
 
-## 18. Mudah
+- **A.** Lima kursi tersedia di teras.
+- **B.** Lima buku dipinjam di teras.
+- **C.** Lima nama murid ditampilkan pada grafik.
+- **D.** Lima jawaban memilih teras.
+
+**Kunci: D.** Judul grafik mengukur pilihan tempat membaca, bukan persediaan kursi atau buku. Angka 5 adalah banyak jawaban pada kategori Teras.
+
+## 18. Mudah — ID 43476
 
 Menyusun ulang kategori grafik dari kiri ke kanan tanpa mengubah pasangan nama–jumlah ....
 
-A. dapat mempertahankan data yang sama dengan tata letak berbeda
-B. selalu mengubah jumlah setiap kategori
-C. otomatis menambah peserta baru
-D. membuat legenda tidak diperlukan lagi
+- **A.** dapat mempertahankan data yang sama dengan tata letak berbeda
+- **B.** selalu mengubah jumlah setiap kategori
+- **C.** otomatis menambah peserta baru
+- **D.** membuat legenda tidak diperlukan lagi
 
 **Kunci: A.** Perubahan tata letak dapat dilakukan sambil menjaga pasangan kategori dan jumlah. Pembaca tetap memerlukan label serta skala yang jelas.
 
-## 19. Mudah
+## 19. Mudah — ID 43478
 
-Supaya grafik tetap terbaca oleh orang yang sulit membedakan warna, pembuat dapat ....
+Diagram akan dicetak hitam putih. Warna dua batang tampak hampir sama. Apa yang membantu pembaca tetap mengenali setiap kategori?
 
-A. memakai warna saja tanpa keterangan lain
-B. menghapus semua nama kategori agar warnanya lebih menonjol
-C. memberi nama atau pola penanda yang jelas selain warna
-D. menganggap semua orang melihat warna dengan cara persis sama
+- **A.** Hanya pertahankan warna tanpa nama kategori.
+- **B.** Hilangkan nama yang panjang sehingga tersisa batang polos.
+- **C.** Gunakan label yang jelas pada batang, serta pola bila diperlukan.
+- **D.** Besarkan seluruh batang tanpa mengikuti angka.
 
-**Kunci: C.** Label atau pola membantu pembacaan yang tidak bergantung pada warna saja. Warna dapat tetap dipakai, tetapi perlu dukungan informasi lain yang jelas.
+**Kunci: C.** Nama atau pola menyediakan penanda selain warna. Pembaca dapat membedakan kategori tanpa bergantung pada warna tertentu.
 
-## 20. Mudah
+## 20. Mudah — ID 43480
 
 Pada diagram batang jumlah benda, dasar nol membantu ....
 
-A. membuktikan kategori pertama selalu terbesar
-B. menjadikan semua jumlah harus nol
-C. membandingkan panjang batang sesuai banyak benda
-D. menghapus kebutuhan angka pada skala
+- **A.** membuktikan kategori pertama selalu terbesar
+- **B.** menjadikan semua jumlah harus nol
+- **C.** membandingkan panjang batang sesuai banyak benda
+- **D.** menghapus kebutuhan angka pada skala
 
 **Kunci: C.** Batang menyatakan jumlah melalui panjang dari dasar. Dasar nol membantu perbandingan tanpa membesar-besarkan kesan selisih; angka serta label tetap diperlukan.
 
-## 21. Mudah
+## 21. Mudah — ID 43482
 
-Untuk mengetahui kegiatan yang disukai peserta, petugas sebaiknya ....
+Tim ingin mengetahui kegiatan yang disukai peserta. Cara memperoleh data yang paling langsung ialah ...
 
-A. menganggap semua memilih kegiatan pencatat
-B. menebak dari warna pakaian peserta
-C. mengganti setiap jawaban yang berbeda dari dugaan
-D. menanyakan pilihannya melalui cara yang dapat dipahami
+- **A.** Tebak pilihan dari warna pakaian.
+- **B.** Gunakan kesukaan pencatat untuk semua peserta.
+- **C.** Pilih kegiatan yang tampak paling ramai tanpa bertanya.
+- **D.** Ajukan pertanyaan pilihan yang dapat dipahami dan catat jawabannya.
 
-**Kunci: D.** Kesukaan diperoleh dari jawaban yang sesuai, bukan tebakan penampilan. Bahasa dan cara menjawab perlu dapat diikuti peserta.
+**Kunci: D.** Kesukaan diperoleh melalui jawaban tentang kesukaan, tidak dapat ditentukan dari pakaian atau dugaan pencatat.
 
-## 22. Mudah
+## 22. Mudah — ID 43484
 
-Catatan angka “4” belum jelas bila tidak disebut apakah itu 4 orang atau 4 kunjungan. Hal yang perlu dilengkapi ialah ....
+Tabel hanya menulis angka 4 di dekat judul Kunjungan, tetapi belum menjelaskan apakah empat orang atau empat kali datang. Apa yang perlu ditambahkan?
 
-A. nama aplikasi yang paling panjang
-B. urutan hiasan pada judul
-C. warna garis tepi kertas saja
-D. satuan serta objek yang dihitung
+- **A.** Warna latar kolom.
+- **B.** Nama aplikasi pembuat tabel.
+- **C.** Jumlah huruf pada judul.
+- **D.** Satuan dan definisi objek yang dihitung.
 
-**Kunci: D.** Satu orang dapat melakukan beberapa kunjungan. Label satuan membantu agar angka tidak ditafsirkan sebagai ukuran berbeda.
+**Kunci: D.** Satu orang dapat datang beberapa kali. Angka empat orang berbeda dari empat kejadian kunjungan.
 
-## 23. Mudah
+## 23. Mudah — ID 43486
 
 Satu kategori sudah diamati dan hasilnya nol. Pada grafik, yang paling jelas ialah ....
 
-A. tetap menulis nama kategori dan menunjukkan nilai 0
-B. menyalin jumlah kategori lain agar grafik seimbang
-C. menghapus kategorinya tanpa catatan agar dianggap belum ditanyakan
-D. mengganti nol menjadi satu supaya ada batang
+- **A.** tetap menulis nama kategori dan menunjukkan nilai 0
+- **B.** menyalin jumlah kategori lain agar grafik seimbang
+- **C.** menghapus kategorinya tanpa catatan agar dianggap belum ditanyakan
+- **D.** mengganti nol menjadi satu supaya ada batang
 
 **Kunci: A.** Nol merupakan hasil yang diketahui. Kategori tetap perlu dikenali; tidak ada tinggi batang bukan alasan mengganti nilainya atau membuatnya tampak belum diamati.
 
-## 24. Mudah
+## 24. Mudah — ID 43488
 
-Jika total pada tabel berbeda dari jumlah kartu sumber, langkah yang tepat ialah ....
+Jumlah kartu sumber tidak cocok dengan total pada tabel. Apa yang perlu dilakukan sebelum mengubah grafik?
 
-A. mengganti semua kartu agar mengikuti total yang telanjur diketik
-B. menelusuri pengelompokan serta hitungan sumber sebelum memperbaiki
-C. memilih total yang membuat batang tampak paling rapi
-D. menghapus kategori terkecil tanpa memeriksa
+- **A.** Pilih total yang membuat gambar paling seimbang.
+- **B.** Periksa ulang cara mengelompokkan serta menghitung kartu sumber.
+- **C.** Gunakan angka terbanyak tanpa menjelaskan dasar.
+- **D.** Anggap kategori terkecil selalu penyebab selisih.
 
-**Kunci: B.** Ketidaksesuaian perlu ditelusuri ke sumber dan cara menghitung. Perbaikan tidak didasarkan pada keindahan grafik atau penghilangan data tanpa bukti.
+**Kunci: B.** Selisih dapat berasal dari penghitungan atau pemetaan kategori. Perbaikan harus berdasarkan sumber yang diperiksa.
 
-## 25. Mudah
+## 25. Mudah — ID 43490
 
-Sebelum menyajikan grafik, judul “buku” sebaiknya diperjelas jika datanya menghitung ....
+Sumber menghitung berapa buku dipinjam antara pukul 08.00 dan 09.00. Judul diagram yang paling tepat ialah ...
 
-A. jenis huruf pada sampul laporan
-B. banyak warna yang dipakai menghias judul
-C. letak meja orang yang menggambar
-D. buku yang dipinjam selama jam tertentu, bukan seluruh buku yang tersedia
+- **A.** Persediaan seluruh buku perpustakaan.
+- **B.** Jumlah pembaca selama satu tahun.
+- **C.** Jenis sampul buku yang paling disukai.
+- **D.** Jumlah buku dipinjam pukul 08.00–09.00.
 
-**Kunci: D.** Judul perlu memberi ukuran serta cakupan yang benar. Jumlah pinjaman dalam waktu tertentu berbeda dari seluruh persediaan buku.
+**Kunci: D.** Judul pertama menyatakan objek hitungan dan waktu. Pinjaman satu jam bukan persediaan seluruh buku atau jumlah semua pembaca.
 
-## 26. Mudah
+## 26. Mudah — ID 43492
 
-Kategori “lainnya” bermanfaat ketika ....
+Survei kegiatan memuat Membaca, Menggambar, dan Menari. Peserta ingin memilih Menanam yang belum tercantum. Apa fungsi kategori Lainnya apabila disertai keterangan pilihan?
 
-A. jawaban yang sama hendak dihitung dua kali
-B. semua angka harus menjadi sama
-C. pencatat ingin menyembunyikan semua jawaban yang tidak disukainya
-D. ada jawaban sah di luar pilihan bernama yang disediakan
+- **A.** Mengubah semua pilihan menjadi satu kegiatan sama.
+- **B.** Menandai setiap jawaban berbeda sebagai tidak sah.
+- **C.** Menghitung jawaban Menanam dua kali.
+- **D.** Mencatat jawaban sah di luar daftar pilihan bernama.
 
-**Kunci: D.** Kategori lain dapat menampung jawaban yang belum disebut. Isinya tetap dicatat jujur, bukan dijadikan tempat membuang pilihan yang dianggap kurang menarik.
+**Kunci: D.** Lainnya dapat menampung kegiatan yang tidak disebut langsung. Keterangan perlu dipertahankan agar makna jawabannya tidak hilang.
 
-## 27. Mudah
-
-Murid diminta menyampaikan satu temuan dari grafik. Contoh temuan berbasis data ialah ....
-
-
-![Ilustrasi soal](gambar/027-1.png)
+## 27. Mudah — ID 43494
 
 
 
-A. “Dalam data ini, teras dipilih lebih banyak daripada taman.”
-B. “Semua orang selamanya lebih suka teras.”
-C. “Yang memilih taman pasti belum pernah ke teras.”
-D. “Warna batang membuktikan teras paling sehat untuk semua orang.”
+![Ilustrasi soal](gambar/06-pilihan-tempat.png)
 
-**Kunci: A.** Temuan mengikuti jumlah dalam cakupan grafik. Grafik pilihan tidak membuktikan kesukaan selamanya, keadaan kesehatan, atau pengalaman yang tidak ditanyakan.
+ Kalimat mana dapat ditulis sebagai temuan dari grafik ini?
 
-## 28. Mudah
+- **A.** Pada data yang ditampilkan, teras mendapat lebih banyak pilihan daripada taman.
+- **B.** Semua anak di setiap sekolah menyukai teras lebih daripada taman.
+- **C.** Pemilih taman pasti tidak pernah ke teras.
+- **D.** Teras mempunyai kursi terbanyak karena batangnya tertinggi.
 
-Pertanyaan sumber berbunyi “Tempat mana yang pernah kamu kunjungi?” Judul grafik “tempat kesukaan” perlu ditinjau karena ....
+**Kunci: A.** Teras mendapat 5 dan taman 3 pada 12 jawaban latihan. Data pilihan tidak menjelaskan pengalaman, kursi, atau kesukaan orang di luar kelompok.
 
-A. pernah mengunjungi belum tentu berarti paling menyukai tempat itu
-B. pengalaman berkunjung tidak dapat dicatat dalam bentuk apa pun
-C. kata tempat selalu berarti jumlah buku
-D. semua tempat yang pernah dikunjungi pasti tidak disukai
+## 28. Mudah — ID 43496
 
-**Kunci: A.** Pengalaman dan kesukaan merupakan hal berbeda. Judul perlu mengikuti pertanyaan yang benar-benar diajukan, tanpa menganggap pengalaman otomatis menentukan kesukaan.
+Pertanyaan pada kartu berbunyi “Tempat mana yang pernah kamu kunjungi?” Pembuat grafik memberi judul Tempat Kesukaan. Mengapa judul itu perlu diperbaiki?
 
-## 29. Mudah
+- **A.** Pernah berkunjung tidak selalu berarti menyukai tempat tersebut.
+- **B.** Kunjungan selalu berarti jumlah buku yang dibaca.
+- **C.** Setiap pilihan yang pernah dikunjungi pasti tidak disukai.
+- **D.** Judul lebih penting daripada pertanyaan asli.
 
-Mengganti gambar lambang menjadi lebih menarik boleh dilakukan jika ....
+**Kunci: A.** Pengalaman dan kesukaan mengukur dua hal berbeda. Judul harus menunjukkan informasi yang benar-benar dikumpulkan.
 
-A. angka sumber ikut diubah agar cocok dengan ukuran gambar
-B. semua kategori yang sedikit dibuang dari tampilan
-C. nilai legenda dan hitungan data tetap sesuai serta mudah dibaca
-D. gambar terbesar selalu dihitung paling banyak tanpa legenda
+## 29. Mudah — ID 43498
 
-**Kunci: C.** Tampilan dapat diperbaiki tanpa mengubah informasi. Bentuk dan ukuran hiasan tidak menjadi pengganti nilai legenda atau alasan membuang kategori.
+Tim ingin mengganti lambang lingkaran dalam piktogram dengan gambar daun. Syarat apa yang perlu dijaga?
 
-## 30. Mudah
+- **A.** Setiap gambar baru dihitung dua kali lebih banyak.
+- **B.** Kategori yang jumlahnya kecil otomatis digabung.
+- **C.** Arti legenda dan banyak data tetap sesuai.
+- **D.** Ukuran hiasan menggantikan legenda.
 
-Tabel kecil di samping grafik dapat membantu pembaca ....
+**Kunci: C.** Bentuk simbol dapat berubah selama nilai per lambang dan jumlah yang diwakili tetap benar dan mudah dibaca.
 
-A. mengecek angka tepat saat tinggi gambar sulit dibedakan
-B. memastikan jumlah orang sama dengan jumlah semua kejadian
-C. menganggap semua grafik pasti salah
-D. mengubah angka tanpa menelusuri sumber
+## 30. Mudah — ID 43500
 
-**Kunci: A.** Tabel yang cocok dengan grafik memberi cara lain membaca nilai tepat. Ia tidak otomatis membuktikan kesalahan atau menyamakan dua ukuran yang berbeda.
+Grafik kecil sulit dibaca pada layar, terutama jika dua batang hampir sama tinggi. Apa guna menambahkan tabel angka di sampingnya?
 
-## 31. Sedang
+- **A.** Pembaca dapat memeriksa nilai tepat setiap kategori.
+- **B.** Tabel membuat semua jumlah menjadi sama.
+- **C.** Grafik tidak perlu lagi mengikuti angka sumber.
+- **D.** Jumlah kategori otomatis bertambah.
 
-Survei berbunyi “Apakah kamu suka membaca dan menggambar?” Seorang peserta suka membaca tetapi tidak menggambar. Perbaikan yang menghasilkan dua informasi jelas ialah ....
+**Kunci: A.** Tabel yang sesuai dengan grafik memberikan cara lain untuk membaca nilai secara tepat.
 
-A. pilih kegiatan yang disukai pencatat sebagai arti jawaban peserta
-B. minta satu jawaban ya lalu anggap berlaku pada kedua kegiatan
-C. ubah kata dan menjadi atau lalu tetap anggap semua jawaban menerangkan keduanya
-D. pisahkan pertanyaan kesukaan membaca dari kesukaan menggambar
+## 31. Sedang — ID 43502
 
-**Kunci: D.** Satu jawaban tidak menunjukkan dua sikap yang dapat berbeda. Dua pertanyaan terpisah memungkinkan mencatat keadaan membaca dan menggambar tanpa menebak.
+Pada kartu survei tertulis “Apakah kamu suka membaca dan menggambar?” Seorang peserta suka membaca, tetapi tidak suka menggambar. Bagaimana mengubah formulir agar jawabannya tercatat jelas?
 
-## 32. Sedang
+- **A.** Tanyakan keduanya sekaligus dan anggap satu jawaban ya berlaku untuk dua kegiatan.
+- **B.** Ganti dan menjadi atau tetapi tetap anggap jawaban menjelaskan kedua kesukaan secara tepat.
+- **C.** Pilih kesukaan peserta berdasarkan jawaban orang lain.
+- **D.** Tanyakan kesukaan membaca dan menggambar dalam dua pertanyaan terpisah.
 
-Sumber menyebut teras 5, pojok 4, taman 3. Editor ingin mengurutkan batang dari jumlah paling sedikit ke paling banyak. Pasangan urutan nama dan jumlah yang tepat ialah ....
+**Kunci: D.** Dua sikap dapat berbeda. Dua pertanyaan terpisah menghindari kehilangan informasi ketika seseorang menyukai hanya satu kegiatan.
 
-A. taman 5, pojok 4, teras 3
-B. teras 3, pojok 4, taman 5
-C. taman 3, pojok 4, teras 5
-D. pojok 3, taman 4, teras 5
+## 32. Sedang — ID 43504
 
-**Kunci: C.** Urutan jumlah meningkat ialah 3/4/5, tetapi nama harus tetap terpasang pada nilai sumber: taman/pojok/teras. Mengurutkan angka saja lalu membiarkan nama lama mengubah informasi.
+Tabel sumber: teras 5, pojok 4, taman 3. Pembuat diagram hendak mengurutkan batang dari jumlah terkecil ke terbesar. Apa urutan yang benar?
 
-## 33. Sedang
+- **A.** Taman 5, pojok 4, teras 3.
+- **B.** Teras 3, pojok 4, taman 5.
+- **C.** Taman 3, pojok 4, teras 5.
+- **D.** Pojok 3, taman 4, teras 5.
 
-Kelas menanyakan satu pilihan tempat istirahat. Pilihannya hanya “di luar” dan “di taman”. Mengapa kategori perlu diperbaiki?
+**Kunci: C.** Urutan nilai meningkat 3,4,5 harus membawa nama kategori masing-masing. Mengurutkan angka tanpa nama dapat menukar isi data.
 
-A. taman dapat termasuk di luar sehingga satu jawaban dapat cocok dengan dua kategori
-B. semua tempat di luar pasti berada di taman
-C. dua kategori selalu terlalu banyak untuk satu pilihan
-D. taman harus dikeluarkan walaupun merupakan pilihan sah peserta
+## 33. Sedang — ID 43506
 
-**Kunci: A.** Kategori perlu dibedakan sesuai tujuan agar pengelompokan jelas. Taman merupakan salah satu tempat di luar, jadi dua label itu bertumpang tindih jika dimaksudkan sebagai kategori yang terpisah.
+Formulir meminta satu pilihan tempat istirahat dengan kategori “di luar” dan “di taman”. Mengapa dua pilihan ini dapat membingungkan?
 
-## 34. Sedang
+- **A.** Taman dapat termasuk di luar, sehingga satu jawaban bisa cocok dengan kedua kategori.
+- **B.** Semua tempat di luar pasti merupakan taman.
+- **C.** Dua pilihan selalu terlalu banyak untuk satu jawaban.
+- **D.** Taman tidak dapat menjadi tempat istirahat.
 
-Grafik ini akan dijelaskan dalam dua kalimat. Pernyataan yang sesuai jumlah dan cakupannya ialah ....
+**Kunci: A.** Jika kategorinya dimaksudkan saling terpisah, gunakan batas yang jelas, misalnya taman atau area luar selain taman.
 
-
-![Ilustrasi soal](gambar/034-1.png)
-
+## 34. Sedang — ID 43508
 
 
-A. taman mendapat dua lebih banyak daripada teras; data hanya 12 jawaban
-B. teras mendapat dua jawaban lebih banyak daripada taman; ini pilihan 12 jawaban yang tercatat
-C. teras dan taman sama-sama lima; posisi batang saja yang berbeda
-D. teras mendapat dua jawaban lebih banyak; berarti semua kelas lain pasti sama
 
-**Kunci: B.** Nilai 5 dan 3 berselisih 2 memihak teras. Grafik berasal dari 12 jawaban rekaan itu, sehingga tidak memberi kepastian tentang kelas lain.
+![Ilustrasi soal](gambar/06-pilihan-tempat.png)
 
-## 35. Sedang
+ Murid hendak menjelaskan perbandingan dua tempat sekaligus menyebut cakupan data. Kalimat mana tepat?
 
-Untuk menilai pemakaian sudut baca, kelompok P menghitung setiap kunjungan, Q menghitung orang berbeda. Seorang anak datang tiga kali. Penjelasan yang tepat ialah ....
+- **A.** Taman mendapat dua lebih banyak daripada teras, dari 12 jawaban.
+- **B.** Teras mendapat dua jawaban lebih banyak daripada taman, dalam 12 jawaban yang dicatat.
+- **C.** Teras dan taman masing-masing mendapat lima jawaban.
+- **D.** Teras lebih banyak dua, sehingga seluruh kelas lain pasti sama.
 
-A. anak itu hanya masuk satu pada P dan tidak masuk Q
-B. anak itu dapat masuk tiga pada P tetapi satu pada Q; judul ukuran perlu dibedakan
-C. kedua tabel pasti salah karena satu orang tidak boleh datang ulang
-D. anak itu harus masuk tiga pada kedua kelompok karena datang tiga kali
+**Kunci: B.** Nilai teras 5 dan taman 3 berselisih dua. Dua belas merupakan cakupan data latihan. Tidak tersedia data tentang kelas lain.
 
-**Kunci: B.** Kunjungan menghitung kejadian, orang berbeda menghitung individu tanpa pengulangan. Kedua ukuran dapat sah bila diberi judul serta cara menghitung yang tepat.
+## 35. Sedang — ID 43510
 
-## 36. Sedang
+Di sudut baca, P menghitung setiap kunjungan, sedangkan Q menghitung orang yang berbeda. Satu peserta datang tiga kali. Bagaimana kegiatan itu dicatat?
 
-Lembar mengelompokkan banyak buku menjadi “1–3” dan “3–5”. Seorang peserta membaca 3 buku. Perbaikan yang membuat dua kelompok terpisah tanpa menghilangkan nilai 1 sampai 5 ialah ....
+- **A.** Satu pada P dan tiga pada Q.
+- **B.** Tiga pada P dan satu pada Q.
+- **C.** Tiga pada kedua catatan.
+- **D.** Satu pada kedua catatan.
 
-A. gunakan 1–2 dan 3–5
-B. gunakan 1–2 dan 4–5 sehingga 3 tidak perlu dicatat
-C. gunakan 1–4 dan 2–5 agar semua angka lebih sering terlihat
-D. tetap 1–3 dan 3–5 lalu hitung jawaban 3 dua kali
+**Kunci: B.** Setiap kedatangan merupakan satu kunjungan menurut P, tetapi Q menghitung orang yang sama sekali. Ukuran harus diberi label berbeda.
 
-**Kunci: A.** Batas 3 pada dua rentang membuatnya masuk ganda. Rentang 1–2 serta 3–5 menutup seluruh 1 sampai 5 tepat sekali. Tidak perlu membuang atau menggandakan jawaban 3.
+## 36. Sedang — ID 43512
 
-## 37. Sedang
+Kartu angka 1 sampai 5 ingin dikelompokkan ke dua rentang. Rancangan awal 1–3 dan 3–5 membuat angka 3 masuk dua kelompok. Pilihan rentang mana menempatkan setiap nilai tepat satu kali?
+
+- **A.** 1–2 dan 3–5.
+- **B.** 1–2 dan 4–5.
+- **C.** 1–4 dan 2–5.
+- **D.** 1–3 dan 3–5.
+
+**Kunci: A.** Rentang pertama mencakup 1,2; rentang kedua 3,4,5. Seluruh nilai tersedia tanpa pengulangan.
+
+## 37. Sedang — ID 43514
 
 Satu piktogram memakai satu daun untuk dua pot tanaman. Catatan sumber ada 7 pot, sedangkan pembuat hanya boleh memakai daun penuh atau setengah. Tampilan yang tepat ialah ....
 
-A. dua daun penuh dan setengah daun
-B. tujuh daun penuh dengan legenda tetap dua pot per daun
-C. tiga daun penuh disertai tulisan “7 pot”
-D. tiga daun penuh dan setengah daun
+- **A.** dua daun penuh dan setengah daun
+- **B.** tujuh daun penuh dengan legenda tetap dua pot per daun
+- **C.** tiga daun penuh disertai tulisan “7 pot”
+- **D.** tiga daun penuh dan setengah daun
 
 **Kunci: D.** Tiga daun penuh bernilai 6 pot, ditambah setengah daun bernilai 1, total 7. Legenda harus tetap cocok dengan jumlah serta bagian lambang yang digunakan.
 
-## 38. Sedang
+## 38. Sedang — ID 43516
 
-Sebuah formulir memaksa semua peserta memilih musik atau tari, padahal beberapa ingin membaca. Agar jawaban mereka tetap dapat dicatat tanpa menebak, kelompok dapat ....
+Kartu survei hanya menyediakan Musik dan Tari, tetapi beberapa peserta ingin memilih Membaca. Apa perbaikan agar data tidak berasal dari tebakan pencatat?
 
-A. memindahkan semua pilihan membaca ke musik tanpa bertanya
-B. menghapus seluruh jawaban musik dan tari yang sudah jelas
-C. menambahkan pilihan yang relevan atau jalur lainnya dengan keterangan
-D. menghitung mereka sebagai tidak mempunyai kegiatan kesukaan
+- **A.** Gabungkan semua pemilih Membaca dengan Musik tanpa bertanya.
+- **B.** Anggap mereka tidak mempunyai kegiatan kesukaan.
+- **C.** Sediakan Membaca atau pilihan lain yang dapat dijelaskan peserta.
+- **D.** Perlakukan satu nama kegiatan sebagai jawaban seluruh peserta.
 
-**Kunci: C.** Pilihan perlu menampung jawaban sesuai tujuan. Menambah kategori atau jalur lain yang jelas menjaga isi jawaban; kategori yang tersedia tidak boleh menjadi alasan mengarang pilihan.
+**Kunci: C.** Kategori harus mendukung jawaban yang ditanyakan. Jawaban sah di luar daftar perlu dicatat tanpa dipaksa menjadi pilihan lain.
 
-## 39. Sedang
+## 39. Sedang — ID 43518
 
-Pada dua diagram dengan nilai sama, warna teras dan taman tertukar, tetapi nama serta angka masih tepat. Jika tidak ada legenda yang mengaitkan warna dengan tempat, apa yang tetap benar?
+Pada dua versi diagram, warna batang Teras dan Taman tertukar. Nama kategori serta nilainya tetap tepat dan warna tidak dipakai sebagai kode khusus. Apakah data jumlah berubah?
 
-A. nilai teras otomatis menjadi nilai taman karena warnanya berpindah
-B. semua angka perlu dijumlahkan ulang karena warna berubah
-C. data jumlah per tempat tetap sama; warna baru tidak mengubah pasangan nama–angka
-D. jumlah peserta menjadi lebih banyak karena ada warna baru
+- **A.** Ya; warna yang tertukar otomatis menukar nilai kategori.
+- **B.** Ya; jumlah peserta bertambah karena warna baru.
+- **C.** Tidak; pasangan nama dengan angka tetap sama.
+- **D.** Tidak, tetapi nama kategori tak lagi diperlukan.
 
-**Kunci: C.** Pada keadaan ini makna dibawa nama serta angka, bukan kode warna tetap. Mengubah warna dapat menjaga data bila tidak menimbulkan konflik dengan legenda; syarat tidak adanya legenda warna disebut agar penafsiran jelas.
+**Kunci: C.** Jika warna hanya hiasan, nilai dipahami melalui label dan tinggi batang. Warna baru tidak mengubah data yang diwakili.
 
-## 40. Sedang
+## 40. Sedang — ID 43520
 
-Dua tim mencatat “buku dibaca”. Tim A menghitung buku yang selesai, tim B menghitung buku yang baru dibuka. Sebelum membuat satu grafik perbandingan, mereka perlu ....
+Tim A menghitung buku yang selesai dibaca, Tim B menghitung buku yang baru dibuka, tetapi keduanya menamai kolom “dibaca”. Sebelum membandingkan nilai, apa yang perlu dilakukan?
 
-A. langsung menjumlah karena kata bukunya sama
-B. mengganti warna batang tanpa membahas arti dibaca
-C. memilih definisi dari tim dengan angka terbesar saja
-D. menyamakan definisi sesuai tujuan dan mengecek data yang memenuhi definisi tersebut
+- **A.** Jumlahkan angka karena nama kolomnya sama.
+- **B.** Pilih definisi tim dengan angka terbesar.
+- **C.** Ganti warna batang agar perbedaan ukuran hilang.
+- **D.** Sepakati definisi yang sama sesuai tujuan, atau tampilkan dua ukuran dengan label berbeda.
 
-**Kunci: D.** Membuka dan menyelesaikan merupakan tahap berbeda. Perbandingan perlu ukuran yang sepadan atau dua label yang terang, bukan satu kata yang menyembunyikan perbedaan tahap.
+**Kunci: D.** Selesai membaca berbeda dari baru membuka buku. Dua data dapat dibandingkan setelah mengukur hal yang sepadan atau dibedakan secara jujur.
 
-## 41. Sedang
+## 41. Sedang — ID 43522
 
-Pencatat ingin mengetahui jumlah pilihan, tetapi lembar jawaban meminta nama lengkap, alamat, dan nomor telepon. Usul perbaikan yang sesuai ialah ....
+Formulir pilihan kegiatan memuat kolom identitas pribadi yang tidak diperlukan untuk menghitung jumlah pilihan. Apa rancangan yang lebih sesuai?
 
-A. ganti nama kolom alamat menjadi catatan lalu tetap kumpulkan alamat
-B. pertahankan semua rincian karena formulir yang panjang pasti lebih tepat
-C. hapus rincian identitas yang tidak diperlukan dan gunakan ringkasan pilihan dengan pendamping
-D. tambahkan foto agar jumlah pilihan lebih mudah dijumlahkan
+- **A.** Pertahankan setiap kolom karena formulir panjang pasti akurat.
+- **B.** Ubah nama kolom identitas tanpa meninjau data yang dikumpulkan.
+- **C.** Gunakan hanya jawaban pilihan yang dibutuhkan dan sajikan ringkasan bersama guru.
+- **D.** Tampilkan seluruh kartu jawaban sebagai pengganti ringkasan.
 
-**Kunci: C.** Tujuan menghitung pilihan tidak memerlukan rincian pribadi itu. Mengganti judul kolom tanpa mengubah isi tidak mengurangi data identitas yang dikumpulkan.
+**Kunci: C.** Tujuan hanya menghitung pilihan. Pengumpulan serta tampilan data perlu dibatasi pada informasi yang diperlukan.
 
-## 42. Sedang
+## 42. Sedang — ID 43524
 
-Data empat pot diperiksa: dua berbunga merah, satu putih, satu belum dapat dikenali warnanya. Jika grafik bertujuan warna bunga yang sudah dikenali, ringkasan yang tepat ialah ....
+Empat pot telah dilihat: dua berbunga merah, satu putih, warna satu pot belum bisa dipastikan. Diagram hendak menampilkan warna yang sudah dikenali. Ringkasan mana jujur?
 
-A. hanya merah 2 karena kategori kecil tidak perlu dilaporkan
-B. merah 2, putih 1; satu belum dikenali dijelaskan terpisah, bukan dianggap warna lain yang sudah diketahui
-C. merah 2, putih 2 agar seluruh pot masuk dua warna
-D. merah 2, putih 1, kuning 1 karena warna tersisa harus diisi
+- **A.** Merah 2, putih 2.
+- **B.** Merah 2, putih 1, satu pot belum diketahui warnanya.
+- **C.** Merah 3, putih 1.
+- **D.** Merah 2, putih 1, kuning 1.
 
-**Kunci: B.** Tiga pot sudah dapat dikelompokkan, sedangkan satu belum diketahui. Keterangan ketidakpastian menjaga total pot tetap terlacak tanpa mengarang warna atau membuang yang kurang banyak.
+**Kunci: B.** Tiga pot sudah masuk kategori warna, satu masih belum terklasifikasi. Keterangan terpisah menjaga total empat tanpa mengarang warna.
 
-## 43. Sedang
+## 43. Sedang — ID 43526
 
-Formulir rekaan meminta satu pilihan. Dari 10 kartu, delapan mempunyai satu tanda dan dua mempunyai tanda yang belum jelas. Tim ingin langsung membuat grafik pilihan sah. Tindakan yang tepat ialah ....
+Dari 10 kartu satu pilihan, delapan jelas dan dua tanda belum dapat dipahami. Tim ingin menampilkan hasil saat ini. Apa catatan yang paling tepat?
 
-A. nyatakan seluruh 10 sudah memberi pilihan yang sama
-B. tampilkan delapan yang jelas dan jelaskan dua masih perlu diperiksa, atau perjelas dulu sebelum menyatakan total lengkap
-C. hapus dua kartu beserta catatan keberadaannya agar tidak ada pertanyaan
-D. hitung semua tanda yang samar sebagai kategori paling besar
+- **A.** Anggap kedua tanda samar merupakan pilihan terbesar.
+- **B.** Tampilkan delapan pilihan yang jelas dan sebut dua masih perlu diperiksa, atau selesaikan pemeriksaan dulu sebelum menyebut hasil lengkap.
+- **C.** Sebut sepuluh pilihan jelas karena semua kartu telah terkumpul.
+- **D.** Gabungkan dua kartu sebagai satu jawaban pasti.
 
-**Kunci: B.** Jawaban yang belum jelas tidak boleh dikarang. Delapan yang jelas dapat dilaporkan dengan cakupan terbatas, sementara dua sisanya ditelusuri tanpa menyembunyikan kekurangan.
+**Kunci: B.** Kartu yang masih samar belum menghasilkan pilihan yang dapat dipastikan. Cakupan hasil sementara harus dijelaskan sebelum grafik dianggap lengkap.
 
-## 44. Sedang
+## 44. Sedang — ID 43528
 
-Grafik batang menampilkan nilai 8 dan 10, tetapi pembuat memperlebar batang 8 dua kali batang 10. Catatan menyebut jumlah hanya diwakili tinggi dari dasar yang sama. Apa perbaikan desain yang membantu perbandingan?
+Diagram menunjukkan jumlah A 8 dan B 10; tinggi batang sudah mengikuti angka. Batang A dibuat dua kali selebar B walaupun lebar bukan ukuran data. 
 
-A. tinggikan batang 8 menjadi 16 agar cocok dengan lebarnya
-B. hapus angka 10 karena batangnya lebih sempit
-C. anggap luas warna sudah menjadi satuan baru tanpa keterangan
-D. samakan lebar batang dan tetap gunakan tinggi yang sesuai angka
+![Ilustrasi soal](gambar/revisi-digital3-data-044-v1.png)
 
-**Kunci: D.** Lebar yang tidak perlu dapat memberi kesan berlebihan. Menyamakan lebar membantu pembaca memakai tinggi sesuai ukuran yang ditentukan, tanpa mengubah angka sumber.
+ Bagaimana memperjelas perbandingan?
 
-## 45. Sedang
+- **A.** Naikkan tinggi A menjadi 16 agar sebanding dengan lebarnya.
+- **B.** Ubah B menjadi 8 agar kedua batang seimbang.
+- **C.** Gunakan luas warna sebagai nilai tambahan tanpa menjelaskan.
+- **D.** Samakan lebar batang serta pertahankan tinggi 8 dan 10 sesuai sumber.
 
-Pada daftar jawaban terdapat “Taman”, “taman”, dan “TAMAN”; petunjuk menyatakan semuanya merujuk tempat yang sama. Saat menghitung kategori, petugas perlu ....
+**Kunci: D.** Pada diagram batang ini hanya tinggi mewakili jumlah. Lebar seragam mengurangi kesan berlebihan dan menjaga data.
 
-A. membuat tiga tempat berbeda hanya karena hurufnya berbeda
-B. menghapus semua tulisan dengan huruf besar
-C. menggabungkannya sebagai kategori taman sambil mempertahankan semua jawaban
-D. menghitung satu jawaban saja untuk seluruh kategori
+## 45. Sedang — ID 43530
 
-**Kunci: C.** Penyeragaman nama kategori tidak berarti menghapus jawaban. Semua kemunculan tetap dihitung, tetapi perbedaan bentuk huruf yang dinyatakan tidak bermakna tidak membuat tempat baru.
+Tiga kartu bertuliskan Taman, taman, dan TAMAN. Petunjuk kelompok menyatakan ketiganya menunjuk tempat sama. Bagaimana menyajikan data?
 
-## 46. Sedang
+- **A.** Tiga kategori berbeda, masing-masing satu jawaban.
+- **B.** Satu kategori Taman dengan satu jawaban.
+- **C.** Satu kategori Taman dengan tiga jawaban.
+- **D.** Dua kategori berdasarkan bentuk huruf kecil dan kapital.
 
-Kelompok memakai lima tanda centang untuk lima jawaban. Setelah mengganti centang menjadi gambar buku, mereka memberi legenda satu buku berarti dua jawaban tanpa mengubah banyak gambar. Akibatnya ialah ....
+**Kunci: C.** Perbedaan kapital tidak mengubah arti menurut petunjuk. Ketiga kemunculan dihitung dalam satu kategori, bukan dihapus.
 
-A. tetap lima karena bentuk gambar tidak pernah memengaruhi makna legenda
-B. menjadi tujuh karena lima ditambah dua
-C. tidak berubah selama warna gambarnya sama
-D. tampilan baru menyatakan 10 jawaban, sehingga tidak lagi cocok dengan sumber lima
+## 46. Sedang — ID 43532
 
-**Kunci: D.** Lima gambar dengan nilai 2 masing-masing menyatakan 10. Untuk mempertahankan data, jumlah/bagian gambar atau legendanya perlu disesuaikan; mengganti simbol saja tidak cukup bila nilainya ikut berubah.
+Awalnya lima tanda centang mewakili lima jawaban. Tim mengganti tiap centang dengan gambar buku dan menetapkan satu buku berarti dua jawaban, tetapi tetap memakai lima gambar. Berapa jawaban terbaca dari tampilan baru?
 
-## 47. Sedang
+- **A.** 5 jawaban karena banyak tanda sama.
+- **B.** 7 jawaban karena lima ditambah dua.
+- **C.** 2 jawaban karena legenda bernilai dua.
+- **D.** 10 jawaban, sehingga tidak cocok dengan sumber lima.
+
+**Kunci: D.** Lima gambar dikali dua berarti sepuluh jawaban. Jumlah simbol atau legenda harus disesuaikan agar mempertahankan data lima.
+
+## 47. Sedang — ID 43534
 
 Catatan petak P menyebut “0 ulat, sudah diperiksa”, petak Q “belum diperiksa”. Dalam laporan untuk pembaca, cara yang tepat ialah ....
 
-A. gabungkan keduanya sebagai nol karena tidak ada angka positif
-B. gabungkan keduanya sebagai belum diperiksa karena nilainya kosong
-C. isi Q dengan nol setelah melihat P hasilnya nol
-D. bedakan nol hasil pengamatan P dan status belum ada data Q
+- **A.** gabungkan keduanya sebagai nol karena tidak ada angka positif
+- **B.** gabungkan keduanya sebagai belum diperiksa karena nilainya kosong
+- **C.** isi Q dengan nol setelah melihat P hasilnya nol
+- **D.** bedakan nol hasil pengamatan P dan status belum ada data Q
 
 **Kunci: D.** Tidak menemukan ulat pada pemeriksaan berbeda dari belum memeriksa. Tetangga atau kemiripan petak tidak menggantikan data Q.
 
-## 48. Sedang
+## 48. Sedang — ID 43536
 
-Survei diadakan saat klub menggambar, lalu judul laporan menyebut “kesukaan seluruh siswa sekolah”. Kekurangan yang perlu disebut ialah ....
+Kartu kesukaan diisi saat klub menggambar berlangsung. Laporan hendak diberi judul Kesukaan Seluruh Sekolah. Apa kelemahan judul tersebut?
 
-A. grafik tidak boleh dibuat dari kelompok kecil meski cakupannya disebut
-B. setiap jawaban anggota klub pasti palsu
-C. peserta survei baru anggota yang hadir di klub itu; jawaban mereka belum langsung mewakili seluruh sekolah
-D. seluruh sekolah pasti tidak suka menggambar
+- **A.** Jawaban kelompok kecil selalu tidak sah.
+- **B.** Semua anggota sekolah pasti tidak suka menggambar.
+- **C.** Data hanya berasal dari anggota klub yang hadir; belum mewakili semua murid sekolah.
+- **D.** Jumlah klub selalu sama dengan jumlah seluruh murid.
 
-**Kunci: C.** Jawaban kelompok dapat sah dalam cakupannya, tetapi cara pemilihan peserta membatasi perluasan klaim. Tidak perlu menyatakan semua jawaban salah atau menebak pilihan orang yang belum ditanya.
+**Kunci: C.** Data dapat benar bagi kelompok yang ditanya. Cara memilih peserta membatasi perluasan klaim ke seluruh sekolah.
 
-## 49. Sedang
+## 49. Sedang — ID 43538
 
-Seorang anak memilih teras karena dekat ruang kelas. Data grafik hanya menyimpan pilihan tempat tanpa alasan. Kalimat yang sesuai ialah ....
+Seorang peserta memilih teras karena dekat ruang kelas. Grafik hanya menyimpan banyak pilihan tempat, tanpa pertanyaan alasan. Apa yang dapat dikatakan?
 
-A. alasan anak itu dapat dicatat bila memang ditanyakan, tetapi grafik jumlah saja belum memberi alasan semua pemilih teras
-B. semua alasan selain kedekatan ruang kelas tidak mungkin
-C. semua pemilih teras pasti mempunyai alasan sama
-D. angka pada grafik otomatis berubah menjadi jumlah alasan
+- **A.** Alasan peserta itu diketahui dari keterangannya, tetapi grafik belum menunjukkan alasan semua pemilih teras.
+- **B.** Seluruh pemilih teras pasti mempunyai alasan sama.
+- **C.** Grafik menunjukkan teras paling dekat untuk semua peserta.
+- **D.** Jumlah pilihan otomatis menjadi jumlah alasan berbeda.
 
-**Kunci: A.** Pilihan dan alasan merupakan data berbeda. Satu keterangan anak tidak menjadi bukti alasan seluruh kelompok, terutama bila grafik tidak mengumpulkannya.
+**Kunci: A.** Pilihan dan alasan merupakan dua jenis data. Keterangan satu peserta tidak dapat diperluas menjadi alasan semua orang tanpa informasi lain.
 
-## 50. Sedang
+## 50. Sedang — ID 43540
 
-Editor memotong kategori yang bernilai 0 dari grafik tetapi tetap menulis “semua pilihan yang ditanyakan”. Apa yang perlu dipertimbangkan?
+Dalam survei empat kegiatan, satu pilihan memperoleh nol jawaban. Editor menghilangkan kategori itu dari diagram yang diberi judul Semua Pilihan yang Ditanyakan. Bagaimana membuat cakupan tetap jelas?
 
-A. anggap data nol sama dengan belum menanyakan
-B. pertahankan label nol atau jelaskan penghilangan agar pembaca tidak mengira kategori itu tidak pernah ditanyakan
-C. hapus juga seluruh kategori lain yang sedikit
-D. ganti nol menjadi satu supaya terlihat
+- **A.** Anggap kategori itu tidak pernah ditanyakan.
+- **B.** Cantumkan label kategori nol atau jelaskan secara terbuka bahwa nilainya nol dan tidak ditampilkan.
+- **C.** Ubah nol menjadi satu agar muncul batang.
+- **D.** Gabungkan nol ke kategori terbesar.
 
-**Kunci: B.** Kategori nol menunjukkan pernah ditanyakan atau diamati sesuai sumber. Menghilangkannya tanpa keterangan dapat mengaburkan cakupan; angka tidak perlu diubah untuk membuat batang terlihat.
+**Kunci: B.** Nol adalah hasil yang diketahui, bukan data hilang. Pembaca perlu tahu kategori itu termasuk pertanyaan walaupun tidak mendapat jawaban.
 
-## 51. Sedang
+## 51. Sedang — ID 43542
 
-Grafik dibuat dari 12 kartu, setiap kartu berisi satu pilihan. Pembuat ingin judul “Pilihan 12 peserta berbeda”. Hal yang masih perlu dipastikan ialah ....
+Tabel dibuat dari 12 kartu, masing-masing berisi satu pilihan. Pembuat ingin menyebut “12 peserta berbeda”. Apa yang harus diperiksa terlebih dahulu?
 
-A. setiap peserta hanya menyumbang satu dari 12 kartu itu, bukan sekadar satu pilihan pada setiap kartu
-B. jumlah kategori sama dengan banyak kartu
-C. kategori yang terbanyak dipilih pencatat paling awal
-D. semua kartu mempunyai ukuran kertas sama
+- **A.** Apakah setiap peserta hanya menyerahkan satu kartu pada kegiatan itu.
+- **B.** Apakah semua kartu sama besar.
+- **C.** Apakah jumlah kategori sama dengan 12.
+- **D.** Apakah nama kategori ditulis dengan huruf kapital.
 
-**Kunci: A.** Satu pilihan per kartu tidak memastikan satu kartu per orang. Seseorang dapat saja mengisi dua kartu jika pembagian kesempatan tidak dikendalikan. Kepastian peserta berbeda perlu berasal dari cara pengumpulan yang sesuai, tanpa harus menampilkan nama pribadi.
+**Kunci: A.** Satu pilihan per kartu tidak menjamin satu kartu per peserta. Perlu aturan pengumpulan yang mencegah pengulangan tanpa meminta identitas yang tidak diperlukan.
 
-## 52. Sedang
+## 52. Sedang — ID 43544
 
-Satu gambar data diberi label “hari ini”, tetapi sumbernya berasal dari pengamatan Senin pekan lalu. Cara memperbaiki ialah ....
+Diagram berlabel Hari Ini, tetapi angka berasal dari pengamatan Senin pekan lalu. Bagaimana menjaga keterangan tetap tepat?
 
-A. ganti warna gambar agar data pekan lalu menjadi data hari ini
-B. sebut tanggal/cakupan sumber yang benar atau kumpulkan data hari ini sebelum memakai label itu
-C. anggap seluruh hasil pengamatan selalu sama setiap hari
-D. hapus tanggal tanpa meninjau judul hari ini
+- **A.** Ganti warna batang sehingga angka lama menjadi hasil hari ini.
+- **B.** Cantumkan waktu sumber sebenarnya, atau kumpulkan dan periksa data hari ini sebelum memakai label itu.
+- **C.** Anggap hasil pasti sama setiap hari.
+- **D.** Hilangkan tanggal dan tetap nyatakan data Hari Ini.
 
-**Kunci: B.** Waktu merupakan bagian makna data. Pembaruan tampilan tidak memperbarui pengamatan; label harus sesuai sumber atau didukung pengumpulan baru.
+**Kunci: B.** Waktu pengumpulan merupakan bagian makna data. Perubahan tampilan tidak memperbarui pengamatan.
 
-## 53. Sedang
+## 53. Sedang — ID 43546
 
-Dua warna batang tampak hampir sama saat dicetak hitam putih. Nilai serta nama kategori sudah benar. Revisi yang menjaga data dan membantu pembaca ialah ....
+Dua batang memakai warna yang hampir sama setelah dicetak hitam putih. Nilai dan nama kategori benar. Perbaikan yang sesuai ialah ...
 
-A. nyatakan warna paling gelap selalu kategori terbanyak
-B. hapus satu kategori agar hanya satu warna tersisa
-C. tambahkan pola atau label yang jelas tanpa mengubah jumlah
-D. ubah salah satu jumlah agar tingginya jauh berbeda
+- **A.** Perbesar salah satu jumlah agar tinggi lebih berbeda.
+- **B.** Gabungkan dua kategori karena warnanya mirip.
+- **C.** Tambahkan pola atau label jelas tanpa mengubah data.
+- **D.** Anggap warna paling gelap mewakili jumlah terbesar tanpa memeriksa label.
 
-**Kunci: C.** Masalahnya pembedaan visual, bukan jumlah sumber. Pola/label membantu akses pembacaan tanpa mengubah atau membuang informasi.
+**Kunci: C.** Masalahnya keterbacaan, bukan data. Pola dan label dapat membuat kategori mudah dibedakan.
 
-## 54. Sedang
+## 54. Sedang — ID 43548
 
-Petugas mengubah jawaban “belum memilih” menjadi “lainnya” agar semua kolom berisi kategori kegiatan. Mengapa perubahan itu tidak tepat?
+Formulir memisahkan Belum Memilih dan Lainnya. Pencatat mengganti semua Belum Memilih menjadi Lainnya supaya tabel rapi. Apa masalahnya?
 
-A. kata lainnya selalu dilarang pada setiap survei
-B. jawaban kosong harus selalu menjadi kategori terbanyak
-C. setiap peserta boleh diganti jawabannya oleh pencatat
-D. belum memberi pilihan berbeda dari memberi pilihan kegiatan lain, sehingga arti jawaban berubah
+- **A.** Lainnya selalu dilarang dalam setiap formulir.
+- **B.** Semua jawaban menjadi lebih tepat ketika kategorinya sama.
+- **C.** Belum memilih pasti merupakan pilihan terbanyak.
+- **D.** Arti jawaban berubah; belum memilih bukan pilihan kegiatan lain.
 
-**Kunci: D.** Kategori perlu mengikuti isi sumber. Belum memilih bukan sebuah kegiatan di luar daftar; kebutuhan merapikan kolom tidak membenarkan perubahan makna.
+**Kunci: D.** Kategori harus mengikuti isi asli. Merapikan tampilan tidak membenarkan perubahan makna jawaban.
 
-## 55. Sedang
+## 55. Sedang — ID 43550
 
-Kelas ingin mengetahui warna pot yang paling banyak, bukan warna kesukaan anak. Cara pengumpulan yang paling sesuai ialah ....
+Kelas ingin mengetahui jumlah pot menurut warna yang tersedia di taman, bukan warna kesukaan murid. Cara mana sesuai?
 
-A. tanyakan warna kesukaan anak lalu anggap sama dengan warna pot
-B. minta satu anak memilih warna paling bagus
-C. amati dan hitung pot menurut warna yang ditetapkan
-D. hitung banyak warna pada judul grafik
+- **A.** Tanyakan warna kesukaan setiap murid.
+- **B.** Hitung warna pada sampul laporan taman.
+- **C.** Amati pot dan kelompokkan jumlahnya berdasarkan warna.
+- **D.** Pilih sendiri warna yang dianggap paling menarik.
 
-**Kunci: C.** Pertanyaannya mengenai benda yang ada, sehingga perlu pengamatan pot. Kesukaan manusia dan keindahan judul tidak mengukur persediaan pot.
+**Kunci: C.** Pertanyaan menyasar keadaan benda. Pengamatan dan penghitungan pot menjawabnya langsung.
 
-## 56. Sedang
+## 56. Sedang — ID 43552
 
-Sumber lengkap menyebut A 4/B 6/C 2. Pada grafik, angka ditulis 4/6/2 tetapi tinggi batangnya 6/4/2. Apa yang perlu diperbaiki?
+Sumber menunjukkan A 4, B 6, C 2. Diagram menuliskan angka benar, tetapi tinggi batangnya A 6, B 4, C 2. Apa yang harus diperbaiki?
 
-A. pasangan tinggi dengan label A/B, sambil tetap menjaga angka sumber 4/6/2
-B. ubah angka sumber menjadi 6/4/2 agar sama dengan gambar keliru
-C. hapus C karena tingginya sudah benar
-D. ubah semua kategori menjadi sama tinggi
+- **A.** Tinggi batang A dan B agar sesuai dengan angka 4 dan 6.
+- **B.** Ubah angka sumber menjadi 6 dan 4.
+- **C.** Buat C setinggi 4 agar semua kategori berubah.
+- **D.** Samakan semua batang pada tinggi 2.
 
-**Kunci: A.** Angka sumber dan tulisan sudah cocok; tinggi A/B justru tertukar. Perbaikan mengembalikan representasi ke sumber, bukan mengubah data agar mengikuti gambar salah.
+**Kunci: A.** Tulisan angka sudah benar, tetapi tinggi A/B tertukar. Perbaikan representasi mengikuti data sumber.
 
-## 57. Sedang
+## 57. Sedang — ID 43554
 
-Piktogram satu lambang bernilai dua jawaban. Kelompok A memiliki 3 lambang, B 2 lambang. Jika ditambahkan satu jawaban baru kepada B, tampilan yang tepat ialah ....
+Legenda satu gambar mewakili dua jawaban. A memiliki tiga gambar penuh, B dua penuh; setengah gambar bernilai satu jawaban. Satu jawaban baru untuk B masuk. Bagaimana tampilan terbaru?
 
-A. B tetap 2 lambang karena satu jawaban baru belum boleh dicatat
-B. A tetap 3, B menjadi 3 lambang penuh
-C. A kembali 2 lambang, B menjadi 3 lambang agar total tetap sama
-D. A tetap 3 lambang, B menjadi 2 lambang penuh dan setengah
+- **A.** A tiga penuh, B tiga penuh.
+- **B.** A dua penuh, B tiga penuh.
+- **C.** A tiga penuh, B dua penuh tanpa perubahan.
+- **D.** A tetap tiga penuh, B dua penuh dan setengah.
 
-**Kunci: D.** A mewakili 6 dan B semula 4. Tambahan satu membuat B 5, yaitu dua penuh bernilai 4 ditambah setengah bernilai 1. Jawaban baru tidak perlu dibuang atau memindahkan jawaban A.
+**Kunci: D.** A tetap enam jawaban. B bertambah dari empat menjadi lima, diwakili dua gambar penuh ditambah setengah.
 
-## 58. Sedang
+## 58. Sedang — ID 43556
 
-Kartu data berjudul “satu pilihan per peserta”. Pencatat menggabungkan tabel “pilihan pertama” dengan “pilihan kedua” dari kegiatan lain seolah satu survei. Langkah yang perlu dilakukan ialah ....
+Data pilihan pertama dari hari Senin digabung dengan pilihan kedua dari kegiatan Jumat, lalu disebut satu survei satu pilihan per orang. Apa yang perlu ditinjau?
 
-A. hapus seluruh pilihan kedua tanpa memastikan tujuan laporan
-B. pisahkan atau jelaskan dua pertanyaan dan cakupannya sebelum menyusun satu ringkasan
-C. jumlahkan langsung lalu sebut hasilnya jumlah orang berbeda
-D. anggap judul satu pilihan boleh berarti berapa pun pertanyaan
+- **A.** Jumlahkan seluruh tanda sebagai orang berbeda tanpa pemeriksaan.
+- **B.** Pisahkan pertanyaan dan waktu atau jelaskan cakupannya sebelum membuat ringkasan.
+- **C.** Gunakan hanya pertanyaan terakhir tanpa mencatat sumber.
+- **D.** Anggap satu pilihan berarti semua pertanyaan boleh digabung.
 
-**Kunci: B.** Dua pertanyaan dapat memuat orang yang sama dan arti pilihan berbeda. Ringkasan perlu mengikuti tujuan serta definisi, bukan menyamakan semua baris sebagai satu pertanyaan atau satu orang baru.
+**Kunci: B.** Peserta bisa sama dan pertanyaannya berbeda. Ringkasan perlu mengikuti makna dan cakupan setiap kegiatan.
 
-## 59. Sedang
+## 59. Sedang — ID 43558
 
-Tim hendak memeriksa apakah pembaca memahami grafik. Cara yang memberi bukti paling langsung ialah ....
+Tim telah menyusun diagram untuk teman kelas. Cara mana memberi bukti bahwa pembaca memahami isinya?
 
-A. anggap semua paham karena gambar sudah ditempel
-B. minta pembaca menunjukkan nilai dan menjelaskan satu perbandingan, lalu cocokkan dengan sumber
-C. hitung banyak warna yang disukai pembuat grafik
-D. nilai pemahaman dari ukuran kertas saja
+- **A.** Hitung jumlah warna yang ada pada diagram.
+- **B.** Minta pembaca membaca nilai satu kategori dan menjelaskan satu perbandingan, lalu cocokkan dengan sumber.
+- **C.** Nilai tinggi kertas tempat diagram ditempel.
+- **D.** Anggap semua paham karena gambar sudah terlihat.
 
-**Kunci: B.** Menunjukkan nilai dan perbandingan memberi informasi pembacaan isi. Keberadaan, warna, serta ukuran tidak otomatis membuktikan pemahaman.
+**Kunci: B.** Membaca angka dan menjelaskan perbandingan menunjukkan pemahaman terhadap informasi yang dimaksud, bukan sekadar melihat gambar.
 
-## 60. Sedang
+## 60. Sedang — ID 43560
 
-Tabel memuat empat petak, tetapi grafik hanya tiga karena satu petak belum diamati. Agar pembaca tetap mengetahui kekurangan data, pembuat sebaiknya ....
+Tabel berisi empat petak. Diagram baru mempunyai tiga batang karena petak keempat belum diamati. Keterangan apa yang penting ditambahkan?
 
-A. menambah satu benda pada petak itu tanpa pengamatan
-B. menghapus nama petak dari sumber agar tabel terlihat lengkap
-C. menyebut petak yang belum diamati serta membedakannya dari hasil nol
-D. mengarang tinggi batang keempat dari rata-rata gambar yang tampak
+- **A.** Angka satu untuk petak keempat supaya batang lengkap.
+- **B.** Rata-rata tiga batang sebagai angka sebenarnya petak keempat.
+- **C.** Petak yang belum diamati dan statusnya berbeda dari hasil nol.
+- **D.** Keterangan bahwa seluruh empat petak sudah diperiksa.
 
-**Kunci: C.** Kelengkapan informasi mencakup menyatakan bagian yang belum diketahui. Menebak nilai atau mengubah sumber tidak menggantikan pengamatan yang belum ada.
+**Kunci: C.** Data belum tersedia harus dibedakan dari nol hasil penghitungan. Keterangan terbuka mempertahankan cakupan sumber.
 
-## 61. Sulit
+## 61. Sulit — ID 87678
 
 Enam jawaban tempat membaca disimpan sebagai teks: “teras”, “Teras”, “T”, “taman”, “taman”, “belum memilih”. Petunjuk sumber menetapkan T berarti teras; huruf besar/kecil tidak membedakan tempat. Belum memilih bukan nama tempat dan tetap dicatat terpisah.
 
 Ringkasan yang sesuai ialah ....
 
-A. teras 3, taman 3
-B. teras 2, taman 2, lainnya 2
-C. teras 1, Teras 1, T 1, taman 2, belum memilih 1 sebagai enam tempat
-D. teras 3, taman 2, belum memilih 1
+- **A.** teras 3, taman 3
+- **B.** teras 2, taman 2, lainnya 2
+- **C.** teras 1, Teras 1, T 1, taman 2, belum memilih 1 sebagai enam tempat
+- **D.** teras 3, taman 2, belum memilih 1
 
 **Kunci: D.** Normalisasi menyatukan tiga bentuk penulisan teras, tanpa mengubah status belum memilih menjadi tempat lain.
 
-## 62. Sulit
+## 62. Sulit — ID 87680
 
 Enam jawaban tempat membaca disimpan sebagai teks: “teras”, “Teras”, “T”, “taman”, “taman”, “belum memilih”. Petunjuk sumber menetapkan T berarti teras; huruf besar/kecil tidak membedakan tempat. Belum memilih bukan nama tempat dan tetap dicatat terpisah.
 
 Mengapa jawaban asli tetap berguna disimpan terbatas?
 
-A. agar jumlah jawaban otomatis bertambah
-B. agar semua ejaan dihitung sebagai tempat berbeda
-C. agar pemetaan ke kategori dapat ditelusuri jika ada pertanyaan
-D. agar petugas boleh mengganti pilihan peserta
+- **A.** agar jumlah jawaban otomatis bertambah
+- **B.** agar semua ejaan dihitung sebagai tempat berbeda
+- **C.** agar pemetaan ke kategori dapat ditelusuri jika ada pertanyaan
+- **D.** agar petugas boleh mengganti pilihan peserta
 
 **Kunci: C.** Data sumber membantu audit pengelompokan, bukan memberi izin mengubah maksud jawaban.
 
-## 63. Sulit
+## 63. Sulit — ID 87682
 
 Enam jawaban tempat membaca disimpan sebagai teks: “teras”, “Teras”, “T”, “taman”, “taman”, “belum memilih”. Petunjuk sumber menetapkan T berarti teras; huruf besar/kecil tidak membedakan tempat. Belum memilih bukan nama tempat dan tetap dicatat terpisah.
 
 Jika arti T belum pernah disepakati pada sumber, ....
 
-A. T perlu dikonfirmasi sebelum dimasukkan ke teras
-B. T boleh dihapus tanpa catatan
-C. T pasti berarti taman karena huruf awal sama
-D. seluruh jawaban lain tidak dapat dihitung
+- **A.** T perlu dikonfirmasi sebelum dimasukkan ke teras
+- **B.** T boleh dihapus tanpa catatan
+- **C.** T pasti berarti taman karena huruf awal sama
+- **D.** seluruh jawaban lain tidak dapat dihitung
 
 **Kunci: A.** Singkatan tidak boleh ditebak sebagai fakta. Jawaban yang jelas tetap dapat dicatat dengan batasnya.
 
-## 64. Sulit
+## 64. Sulit — ID 87684
 
 Enam jawaban tempat membaca disimpan sebagai teks: “teras”, “Teras”, “T”, “taman”, “taman”, “belum memilih”. Petunjuk sumber menetapkan T berarti teras; huruf besar/kecil tidak membedakan tempat. Belum memilih bukan nama tempat dan tetap dicatat terpisah.
 
 Apakah ringkasan tersebut membuktikan tiga peserta menyukai teras sepanjang tahun?
 
-A. belum, karena hanya jawaban taman yang sah
-B. belum, data hanya menyatakan jawaban pada kegiatan yang dicatat
-C. ya, setelah hurufnya diseragamkan
-D. ya, setiap pilihan berlaku sepanjang tahun
+- **A.** belum, karena hanya jawaban taman yang sah
+- **B.** belum, data hanya menyatakan jawaban pada kegiatan yang dicatat
+- **C.** ya, setelah hurufnya diseragamkan
+- **D.** ya, setiap pilihan berlaku sepanjang tahun
 
 **Kunci: B.** Pengolahan ejaan tidak memperluas waktu atau makna pertanyaan sumber.
 
-## 65. Sulit
+## 65. Sulit — ID 87686
 
 Enam jawaban tempat membaca disimpan sebagai teks: “teras”, “Teras”, “T”, “taman”, “taman”, “belum memilih”. Petunjuk sumber menetapkan T berarti teras; huruf besar/kecil tidak membedakan tempat. Belum memilih bukan nama tempat dan tetap dicatat terpisah.
 
 Jika judul grafik menjadi “pilihan lima jawaban tempat yang jelas”, ....
 
-A. taman otomatis menjadi pilihan semua peserta
-B. jumlah teras berubah menjadi dua
-C. satu status belum memilih perlu dijelaskan terpisah
-D. seluruh enam jawaban hilang
+- **A.** taman otomatis menjadi pilihan semua peserta
+- **B.** jumlah teras berubah menjadi dua
+- **C.** satu status belum memilih perlu dijelaskan terpisah
+- **D.** seluruh enam jawaban hilang
 
 **Kunci: C.** Judul dapat membatasi cakupan, tetapi status yang dikeluarkan harus tetap dijelaskan agar pembaca memahami data lengkap.
 
-## 66. Sulit
+## 66. Sulit — ID 87688
 
 Catatan buku selesai dibaca empat peserta: P=1, Q=2, R=4, S=5. Petugas hanya menyimpan kelompok 1–2 dan 3–5, masing-masing dua peserta. Nama serta angka per peserta tidak ikut tabel ringkas. Setiap peserta masuk tepat satu kelompok.
 
 Informasi yang masih dapat diketahui dari ringkasan ialah ....
 
-A. jumlah seluruh buku pasti 12 tanpa data sumber
-B. setiap peserta membaca tepat tiga buku
-C. P pasti membaca dua buku dari ringkasan saja
-D. dua peserta berada pada masing-masing rentang
+- **A.** jumlah seluruh buku pasti 12 tanpa data sumber
+- **B.** setiap peserta membaca tepat tiga buku
+- **C.** P pasti membaca dua buku dari ringkasan saja
+- **D.** dua peserta berada pada masing-masing rentang
 
 **Kunci: D.** Tabel rentang mempertahankan jumlah anggota kelompok, bukan nilai tepat setiap peserta atau identitasnya.
 
-## 67. Sulit
+## 67. Sulit — ID 87690
 
 Catatan buku selesai dibaca empat peserta: P=1, Q=2, R=4, S=5. Petugas hanya menyimpan kelompok 1–2 dan 3–5, masing-masing dua peserta. Nama serta angka per peserta tidak ikut tabel ringkas. Setiap peserta masuk tepat satu kelompok.
 
 Apakah jumlah buku tepat dapat dipulihkan dari dua frekuensi itu saja?
 
-A. ya, kalikan semua batas bawah lalu anggap pasti
-B. belum, karena jumlah peserta juga hilang
-C. belum, beberapa kumpulan angka dapat menghasilkan frekuensi sama
-D. ya, pakai nilai tengah sebagai pengamatan nyata
+- **A.** ya, kalikan semua batas bawah lalu anggap pasti
+- **B.** belum, karena jumlah peserta juga hilang
+- **C.** belum, beberapa kumpulan angka dapat menghasilkan frekuensi sama
+- **D.** ya, pakai nilai tengah sebagai pengamatan nyata
 
 **Kunci: C.** Frekuensi dua-dua juga dapat berasal dari angka lain dalam tiap rentang. Jumlah peserta empat tetap diketahui.
 
-## 68. Sulit
+## 68. Sulit — ID 87692
 
 Catatan buku selesai dibaca empat peserta: P=1, Q=2, R=4, S=5. Petugas hanya menyimpan kelompok 1–2 dan 3–5, masing-masing dua peserta. Nama serta angka per peserta tidak ikut tabel ringkas. Setiap peserta masuk tepat satu kelompok.
 
 Kelompok alternatif mana tetap menghasilkan frekuensi yang sama?
 
-A. 3, 3, 4, 5
-B. 1, 1, 3, 3
-C. 1, 1, 2, 2
-D. 1, 2, 2, 5
+- **A.** 3, 3, 4, 5
+- **B.** 1, 1, 3, 3
+- **C.** 1, 1, 2, 2
+- **D.** 1, 2, 2, 5
 
 **Kunci: B.** Dua angka pertama masuk 1–2 dan dua terakhir 3–5, sama seperti frekuensi awal meski jumlah bukunya berbeda.
 
-## 69. Sulit
+## 69. Sulit — ID 87694
 
 Catatan buku selesai dibaca empat peserta: P=1, Q=2, R=4, S=5. Petugas hanya menyimpan kelompok 1–2 dan 3–5, masing-masing dua peserta. Nama serta angka per peserta tidak ikut tabel ringkas. Setiap peserta masuk tepat satu kelompok.
 
 Jika tujuan baru menghitung jumlah seluruh buku secara tepat, ....
 
-A. cukup ganti judul rentang menjadi jumlah tepat
-B. perlu angka sumber yang sesuai atau pencatatan lain yang masih menyimpannya
-C. setiap rentang diganti angka terbesar tanpa penjelasan
-D. jumlah frekuensi empat dianggap empat buku
+- **A.** cukup ganti judul rentang menjadi jumlah tepat
+- **B.** perlu angka sumber yang sesuai atau pencatatan lain yang masih menyimpannya
+- **C.** setiap rentang diganti angka terbesar tanpa penjelasan
+- **D.** jumlah frekuensi empat dianggap empat buku
 
 **Kunci: B.** Representasi yang memadatkan data dapat kehilangan rincian yang dibutuhkan untuk tugas baru.
 
-## 70. Sulit
+## 70. Sulit — ID 87696
 
 Catatan buku selesai dibaca empat peserta: P=1, Q=2, R=4, S=5. Petugas hanya menyimpan kelompok 1–2 dan 3–5, masing-masing dua peserta. Nama serta angka per peserta tidak ikut tabel ringkas. Setiap peserta masuk tepat satu kelompok.
 
 Mengapa kategori 1–3 dan 3–5 bermasalah bila harus satu kelompok per peserta?
 
-A. nilai 5 masuk dua kategori
-B. nilai 1 tidak termasuk kategori mana pun
-C. kedua kategori tidak memuat angka bulat
-D. nilai 3 termasuk kedua kategori
+- **A.** nilai 5 masuk dua kategori
+- **B.** nilai 1 tidak termasuk kategori mana pun
+- **C.** kedua kategori tidak memuat angka bulat
+- **D.** nilai 3 termasuk kedua kategori
 
 **Kunci: D.** Batas beririsan perlu diperbaiki agar penempatan nilai tiga tidak ganda atau bergantung tebakan.
 
-## 71. Sulit
+## 71. Sulit — ID 87698
 
 Piktogram mengartikan satu kotak penuh sebagai 4 kunjungan, setengah kotak sebagai 2. Baris A memuat dua kotak penuh dan setengah, B satu kotak penuh dan setengah. Tidak ada simbol lain. Judul menyebut kunjungan, bukan orang berbeda.
 
@@ -821,386 +823,386 @@ Jumlah kunjungan A dan B ialah ....
 
 
 
-A. 6 dan 4
-B. 8 dan 4
-C. 10 dan 6
-D. 12 dan 8
+- **A.** 6 dan 4
+- **B.** 8 dan 4
+- **C.** 10 dan 6
+- **D.** 12 dan 8
 
 **Kunci: C.** A bernilai 4+4+2=10, B 4+2=6. Nilai simbol harus mengikuti legenda yang sama.
 
-## 72. Sulit
+## 72. Sulit — ID 87700
 
 Piktogram mengartikan satu kotak penuh sebagai 4 kunjungan, setengah kotak sebagai 2. Baris A memuat dua kotak penuh dan setengah, B satu kotak penuh dan setengah. Tidak ada simbol lain. Judul menyebut kunjungan, bukan orang berbeda.
 
 Selisih kunjungan A terhadap B ialah ....
 
-A. 4
-B. 2
-C. 6
-D. 1
+- **A.** 4
+- **B.** 2
+- **C.** 6
+- **D.** 1
 
 **Kunci: A.** Sepuluh dikurangi enam adalah empat, setara satu kotak penuh pada legenda ini.
 
-## 73. Sulit
+## 73. Sulit — ID 87702
 
 Piktogram mengartikan satu kotak penuh sebagai 4 kunjungan, setengah kotak sebagai 2. Baris A memuat dua kotak penuh dan setengah, B satu kotak penuh dan setengah. Tidak ada simbol lain. Judul menyebut kunjungan, bukan orang berbeda.
 
 Jika legenda diganti satu penuh berarti 2 tanpa mengubah gambar, ....
 
-A. angka tetap karena gambar sama
-B. jumlah kunjungan sumber otomatis ikut turun
-C. seluruh simbol menjadi tidak dapat dibaca
-D. angka yang dinyatakan gambar menjadi setengah dari semula
+- **A.** angka tetap karena gambar sama
+- **B.** jumlah kunjungan sumber otomatis ikut turun
+- **C.** seluruh simbol menjadi tidak dapat dibaca
+- **D.** angka yang dinyatakan gambar menjadi setengah dari semula
 
 **Kunci: D.** Nilai simbol menentukan angka penyajian. Mengganti legenda mengubah arti tampilan, bukan data sumber nyata.
 
-## 74. Sulit
+## 74. Sulit — ID 87704
 
 Piktogram mengartikan satu kotak penuh sebagai 4 kunjungan, setengah kotak sebagai 2. Baris A memuat dua kotak penuh dan setengah, B satu kotak penuh dan setengah. Tidak ada simbol lain. Judul menyebut kunjungan, bukan orang berbeda.
 
 Jika B mendapat dua kunjungan tambahan, tampilan yang sesuai ialah ....
 
-A. B menjadi satu penuh saja
-B. B menjadi tiga kotak penuh
-C. B menjadi dua kotak penuh
-D. B tetap satu penuh dan setengah
+- **A.** B menjadi satu penuh saja
+- **B.** B menjadi tiga kotak penuh
+- **C.** B menjadi dua kotak penuh
+- **D.** B tetap satu penuh dan setengah
 
 **Kunci: C.** B semula enam, ditambah dua menjadi delapan. Dua penuh masing-masing empat menyatakan delapan.
 
-## 75. Sulit
+## 75. Sulit — ID 87706
 
 Piktogram mengartikan satu kotak penuh sebagai 4 kunjungan, setengah kotak sebagai 2. Baris A memuat dua kotak penuh dan setengah, B satu kotak penuh dan setengah. Tidak ada simbol lain. Judul menyebut kunjungan, bukan orang berbeda.
 
 Apa yang belum dapat disimpulkan?
 
-A. A empat kunjungan lebih banyak daripada B
-B. B mencatat enam kunjungan
-C. A mencatat sepuluh kunjungan
-D. A dikunjungi sepuluh orang berbeda
+- **A.** A empat kunjungan lebih banyak daripada B
+- **B.** B mencatat enam kunjungan
+- **C.** A mencatat sepuluh kunjungan
+- **D.** A dikunjungi sepuluh orang berbeda
 
 **Kunci: D.** Seseorang dapat berkunjung berulang. Catatan kunjungan tidak otomatis menyimpan jumlah orang unik.
 
-## 76. Sulit
+## 76. Sulit — ID 87708
 
 Dua poster menampilkan nilai A=6 dan B=8. Poster P memakai sumbu mulai nol dengan panjang batang sesuai nilai. Poster Q memotong sumbu mulai lima, sehingga panjang yang terlihat untuk A satu satuan dan B tiga satuan. Label angka 6 dan 8 tetap benar pada keduanya.
 
 Kesan “B tiga kali A” dari panjang tampak Q ....
 
-A. membuktikan jumlah B memang 18
-B. tidak sesuai perbandingan jumlah sumber 8 terhadap 6
-C. membuktikan label A seharusnya 1
-D. berlaku karena semua sumbu mempunyai dasar nol
+- **A.** membuktikan jumlah B memang 18
+- **B.** tidak sesuai perbandingan jumlah sumber 8 terhadap 6
+- **C.** membuktikan label A seharusnya 1
+- **D.** berlaku karena semua sumbu mempunyai dasar nol
 
 **Kunci: B.** Panjang potongan dihitung dari lima, bukan nol. Tiga banding satu tidak mewakili jumlah keseluruhan delapan banding enam.
 
-## 77. Sulit
+## 77. Sulit — ID 87710
 
 Dua poster menampilkan nilai A=6 dan B=8. Poster P memakai sumbu mulai nol dengan panjang batang sesuai nilai. Poster Q memotong sumbu mulai lima, sehingga panjang yang terlihat untuk A satu satuan dan B tiga satuan. Label angka 6 dan 8 tetap benar pada keduanya.
 
 Perbaikan yang paling langsung untuk perbandingan jumlah ialah ....
 
-A. perlebar batang B saja
-B. gunakan dasar nol dan ukuran sumbu yang sama
-C. hapus semua angka sumber
-D. ganti A dan B dengan warna lebih mencolok
+- **A.** perlebar batang B saja
+- **B.** gunakan dasar nol dan ukuran sumbu yang sama
+- **C.** hapus semua angka sumber
+- **D.** ganti A dan B dengan warna lebih mencolok
 
 **Kunci: B.** Dasar nol menjaga panjang batang sebanding jumlah yang dinyatakan untuk tugas ini.
 
-## 78. Sulit
+## 78. Sulit — ID 87712
 
 Dua poster menampilkan nilai A=6 dan B=8. Poster P memakai sumbu mulai nol dengan panjang batang sesuai nilai. Poster Q memotong sumbu mulai lima, sehingga panjang yang terlihat untuk A satu satuan dan B tiga satuan. Label angka 6 dan 8 tetap benar pada keduanya.
 
 Mengapa label angka benar belum cukup menilai desain?
 
-A. setiap sumbu terpotong selalu menyatakan nilai yang sama
-B. pembaca juga dapat menafsirkan panjang serta skala visual
-C. warna otomatis membetulkan skala
-D. angka tidak pernah dapat diperiksa
+- **A.** setiap sumbu terpotong selalu menyatakan nilai yang sama
+- **B.** pembaca juga dapat menafsirkan panjang serta skala visual
+- **C.** warna otomatis membetulkan skala
+- **D.** angka tidak pernah dapat diperiksa
 
 **Kunci: B.** Penyajian dapat memberi kesan yang berbeda dari angka, sehingga hubungan visual perlu ditinjau.
 
-## 79. Sulit
+## 79. Sulit — ID 87714
 
 Dua poster menampilkan nilai A=6 dan B=8. Poster P memakai sumbu mulai nol dengan panjang batang sesuai nilai. Poster Q memotong sumbu mulai lima, sehingga panjang yang terlihat untuk A satu satuan dan B tiga satuan. Label angka 6 dan 8 tetap benar pada keduanya.
 
 Selisih yang didukung angka sumber ialah ....
 
-A. B dua lebih banyak daripada A
-B. A lima lebih banyak daripada B
-C. A sama dengan B
-D. B tiga kali A
+- **A.** B dua lebih banyak daripada A
+- **B.** A lima lebih banyak daripada B
+- **C.** A sama dengan B
+- **D.** B tiga kali A
 
 **Kunci: A.** Delapan dikurangi enam adalah dua. Kesan panjang potongan tidak mengubah hitungan sumber.
 
-## 80. Sulit
+## 80. Sulit — ID 87716
 
 Dua poster menampilkan nilai A=6 dan B=8. Poster P memakai sumbu mulai nol dengan panjang batang sesuai nilai. Poster Q memotong sumbu mulai lima, sehingga panjang yang terlihat untuk A satu satuan dan B tiga satuan. Label angka 6 dan 8 tetap benar pada keduanya.
 
 Uji pemahaman pembaca yang relevan ialah ....
 
-A. periksa siapa tercepat membuka gambar
-B. minta membaca nilai, selisih, dan arti awal sumbu lalu cocokkan dengan sumber
-C. hitung jumlah huruf judul
-D. tanya warna mana paling disukai saja
+- **A.** periksa siapa tercepat membuka gambar
+- **B.** minta membaca nilai, selisih, dan arti awal sumbu lalu cocokkan dengan sumber
+- **C.** hitung jumlah huruf judul
+- **D.** tanya warna mana paling disukai saja
 
 **Kunci: B.** Pengujian menyentuh makna yang ingin disampaikan, bukan hanya daya tarik tampilan.
 
-## 81. Sulit
+## 81. Sulit — ID 87718
 
 Survei meminta satu pilihan alat untuk proyek kelas. Dari 12 kartu, 5 memilih kertas, 4 memilih kain, 1 memilih bahan lain, dan 2 bertanda ganda yang belum dikonfirmasi. Semua kartu berasal dari peserta berbeda. Dua tanda ganda belum dimasukkan sebagai pilihan sah.
 
 Jumlah pilihan sah yang sudah jelas ialah ....
 
-A. 11
-B. 10
-C. 9
-D. 12
+- **A.** 11
+- **B.** 10
+- **C.** 9
+- **D.** 12
 
 **Kunci: B.** Lima kertas, empat kain, dan satu lain berjumlah sepuluh. Dua kartu masih belum dapat ditempatkan sesuai aturan satu pilihan.
 
-## 82. Sulit
+## 82. Sulit — ID 87720
 
 Survei meminta satu pilihan alat untuk proyek kelas. Dari 12 kartu, 5 memilih kertas, 4 memilih kain, 1 memilih bahan lain, dan 2 bertanda ganda yang belum dikonfirmasi. Semua kartu berasal dari peserta berbeda. Dua tanda ganda belum dimasukkan sebagai pilihan sah.
 
 Laporan yang menjaga kelengkapan informasi ialah ....
 
-A. 10 pilihan jelas, 2 kartu masih perlu konfirmasi
-B. semua 12 sudah memilih satu dengan jelas
-C. 2 kartu ganda pasti memilih kain
-D. hanya 9 peserta yang menjawab
+- **A.** 10 pilihan jelas, 2 kartu masih perlu konfirmasi
+- **B.** semua 12 sudah memilih satu dengan jelas
+- **C.** 2 kartu ganda pasti memilih kain
+- **D.** hanya 9 peserta yang menjawab
 
 **Kunci: A.** Status belum jelas dibedakan dari tidak adanya kartu maupun pilihan yang telah sah.
 
-## 83. Sulit
+## 83. Sulit — ID 87722
 
 Survei meminta satu pilihan alat untuk proyek kelas. Dari 12 kartu, 5 memilih kertas, 4 memilih kain, 1 memilih bahan lain, dan 2 bertanda ganda yang belum dikonfirmasi. Semua kartu berasal dari peserta berbeda. Dua tanda ganda belum dimasukkan sebagai pilihan sah.
 
 Apakah kertas pasti tetap terbanyak setelah dua kartu dikonfirmasi?
 
-A. belum, dua jawaban kain dapat membuat kain menjadi 6
-B. ya, karena kertas sudah 5
-C. belum, karena seluruh angka sumber harus dibuang
-D. ya, karena kartu ganda tidak boleh diperiksa
+- **A.** belum, dua jawaban kain dapat membuat kain menjadi 6
+- **B.** ya, karena kertas sudah 5
+- **C.** belum, karena seluruh angka sumber harus dibuang
+- **D.** ya, karena kartu ganda tidak boleh diperiksa
 
 **Kunci: A.** Kain saat ini empat. Dua konfirmasi kain akan melewati kertas lima, sehingga peringkat akhir belum pasti.
 
-## 84. Sulit
+## 84. Sulit — ID 87724
 
 Survei meminta satu pilihan alat untuk proyek kelas. Dari 12 kartu, 5 memilih kertas, 4 memilih kain, 1 memilih bahan lain, dan 2 bertanda ganda yang belum dikonfirmasi. Semua kartu berasal dari peserta berbeda. Dua tanda ganda belum dimasukkan sebagai pilihan sah.
 
 Cara yang tepat menangani kartu ganda ialah ....
 
-A. anggap keduanya bukan peserta berbeda
-B. bagi otomatis setengah suara tiap bahan meski aturan satu pilihan
-C. ubah keduanya menjadi pilihan lain tanpa bertanya
-D. konfirmasi melalui cara yang diizinkan atau nyatakan batasnya bila belum terselesaikan
+- **A.** anggap keduanya bukan peserta berbeda
+- **B.** bagi otomatis setengah suara tiap bahan meski aturan satu pilihan
+- **C.** ubah keduanya menjadi pilihan lain tanpa bertanya
+- **D.** konfirmasi melalui cara yang diizinkan atau nyatakan batasnya bila belum terselesaikan
 
 **Kunci: D.** Aturan satu pilihan tidak memberi izin pembagian atau penebakan. Penanganan perlu menjaga maksud jawaban.
 
-## 85. Sulit
+## 85. Sulit — ID 87726
 
 Survei meminta satu pilihan alat untuk proyek kelas. Dari 12 kartu, 5 memilih kertas, 4 memilih kain, 1 memilih bahan lain, dan 2 bertanda ganda yang belum dikonfirmasi. Semua kartu berasal dari peserta berbeda. Dua tanda ganda belum dimasukkan sebagai pilihan sah.
 
 Jika grafik hanya memuat 10 pilihan sah, judul/catatan perlu ....
 
-A. mengganti jumlah peserta menjadi 10 tanpa keterangan
-B. menghapus kategori lain yang sah
-C. menyebut hasil lengkap 12 pilihan
-D. menyebut cakupan tersebut serta dua kartu belum terkonfirmasi
+- **A.** mengganti jumlah peserta menjadi 10 tanpa keterangan
+- **B.** menghapus kategori lain yang sah
+- **C.** menyebut hasil lengkap 12 pilihan
+- **D.** menyebut cakupan tersebut serta dua kartu belum terkonfirmasi
 
 **Kunci: D.** Cakupan penyajian harus jelas agar pembaca tidak menganggap seluruh peserta telah terwakili dalam angka grafik.
 
-## 86. Sulit
+## 86. Sulit — ID 87728
 
 Dua kelas mempunyai ukuran berbeda. Kelas P: 6 dari 10 pengisi memilih membaca. Kelas Q: 12 dari 20 pengisi memilih membaca. Satu jawaban per pengisi; seluruh jawaban kedua survei sah. Tugas membandingkan bagian pemilih membaca di antara pengisi, bukan jumlah sekolah keseluruhan.
 
 Perbandingan bagian pemilih membaca ialah ....
 
-A. P dua kali bagian Q
-B. tidak ada yang memilih membaca
-C. Q dua kali bagian P
-D. sama besar
+- **A.** P dua kali bagian Q
+- **B.** tidak ada yang memilih membaca
+- **C.** Q dua kali bagian P
+- **D.** sama besar
 
 **Kunci: D.** Enam dari sepuluh dapat diperluas dua kali menjadi dua belas dari dua puluh. Banyak orang berbeda, bagiannya sama.
 
-## 87. Sulit
+## 87. Sulit — ID 87730
 
 Dua kelas mempunyai ukuran berbeda. Kelas P: 6 dari 10 pengisi memilih membaca. Kelas Q: 12 dari 20 pengisi memilih membaca. Satu jawaban per pengisi; seluruh jawaban kedua survei sah. Tugas membandingkan bagian pemilih membaca di antara pengisi, bukan jumlah sekolah keseluruhan.
 
 Pernyataan yang juga benar tentang banyak pemilih ialah ....
 
-A. P memiliki lebih banyak pemilih karena kelasnya kecil
-B. Q memiliki sepuluh pemilih membaca lebih banyak
-C. Q memiliki enam pemilih membaca lebih banyak daripada P
-D. P dan Q memiliki jumlah pemilih sama
+- **A.** P memiliki lebih banyak pemilih karena kelasnya kecil
+- **B.** Q memiliki sepuluh pemilih membaca lebih banyak
+- **C.** Q memiliki enam pemilih membaca lebih banyak daripada P
+- **D.** P dan Q memiliki jumlah pemilih sama
 
 **Kunci: C.** Jumlah Q dua belas dan P enam, selisih enam. Kesamaan bagian tidak berarti kesamaan jumlah.
 
-## 88. Sulit
+## 88. Sulit — ID 87732
 
 Dua kelas mempunyai ukuran berbeda. Kelas P: 6 dari 10 pengisi memilih membaca. Kelas Q: 12 dari 20 pengisi memilih membaca. Satu jawaban per pengisi; seluruh jawaban kedua survei sah. Tugas membandingkan bagian pemilih membaca di antara pengisi, bukan jumlah sekolah keseluruhan.
 
 Judul yang membedakan tugas secara jelas ialah ....
 
-A. bagian pengisi yang memilih membaca pada masing-masing kelas
-B. semua kesukaan anak di kedua kota
-C. jumlah seluruh murid sekolah yang pasti membaca setiap hari
-D. kemampuan membaca berdasarkan jumlah pilihan
+- **A.** bagian pengisi yang memilih membaca pada masing-masing kelas
+- **B.** semua kesukaan anak di kedua kota
+- **C.** jumlah seluruh murid sekolah yang pasti membaca setiap hari
+- **D.** kemampuan membaca berdasarkan jumlah pilihan
 
 **Kunci: A.** Data menyatakan pilihan pengisi, bukan kebiasaan harian, seluruh populasi lain, atau kemampuan.
 
-## 89. Sulit
+## 89. Sulit — ID 87734
 
 Dua kelas mempunyai ukuran berbeda. Kelas P: 6 dari 10 pengisi memilih membaca. Kelas Q: 12 dari 20 pengisi memilih membaca. Satu jawaban per pengisi; seluruh jawaban kedua survei sah. Tugas membandingkan bagian pemilih membaca di antara pengisi, bukan jumlah sekolah keseluruhan.
 
 Jika hanya angka 6 dan 12 ditampilkan tanpa jumlah pengisi, ....
 
-A. ukuran kedua kelas pasti sama
-B. pembaca belum mendapat informasi cukup untuk membandingkan bagian
-C. bagian Q pasti dua kali P
-D. kedua angka tidak dapat dibandingkan sebagai jumlah
+- **A.** ukuran kedua kelas pasti sama
+- **B.** pembaca belum mendapat informasi cukup untuk membandingkan bagian
+- **C.** bagian Q pasti dua kali P
+- **D.** kedua angka tidak dapat dibandingkan sebagai jumlah
 
 **Kunci: B.** Dua jumlah dapat dibandingkan sebagai banyak orang, tetapi bagian memerlukan penyebut masing-masing.
 
-## 90. Sulit
+## 90. Sulit — ID 87736
 
 Dua kelas mempunyai ukuran berbeda. Kelas P: 6 dari 10 pengisi memilih membaca. Kelas Q: 12 dari 20 pengisi memilih membaca. Satu jawaban per pengisi; seluruh jawaban kedua survei sah. Tugas membandingkan bagian pemilih membaca di antara pengisi, bukan jumlah sekolah keseluruhan.
 
 Untuk menyimpulkan tentang murid yang tidak mengisi, ....
 
-A. ubah jumlah pengisi menjadi jumlah seluruh murid
-B. dibutuhkan dasar tambahan; data pengisi saja belum menentukan pilihan mereka
-C. anggap semuanya tidak suka membaca
-D. anggap pilihannya sama persis dengan pengisi
+- **A.** ubah jumlah pengisi menjadi jumlah seluruh murid
+- **B.** dibutuhkan dasar tambahan; data pengisi saja belum menentukan pilihan mereka
+- **C.** anggap semuanya tidak suka membaca
+- **D.** anggap pilihannya sama persis dengan pengisi
 
 **Kunci: B.** Cakupan kesimpulan mengikuti orang yang tercatat, kecuali ada rancangan dan bukti lain yang mendukung perluasan.
 
-## 91. Sulit
+## 91. Sulit — ID 87738
 
 Daftar hasil memuat dua ukuran: buku berbeda dan peminjaman. Buku K dipinjam tiga kali, L dua kali, M sekali pada minggu yang sama. Semua transaksi sah. Ringkasan P berjudul “6 buku berbeda dipinjam”; ringkasan Q “6 transaksi peminjaman atas 3 buku berbeda”.
 
 Ringkasan yang sesuai ialah ....
 
-A. P dan Q sama maknanya
-B. keduanya salah karena K dipinjam berulang
-C. Q
-D. P saja
+- **A.** P dan Q sama maknanya
+- **B.** keduanya salah karena K dipinjam berulang
+- **C.** Q
+- **D.** P saja
 
 **Kunci: C.** Ada enam kejadian peminjaman, tetapi identitas buku hanya K, L, dan M.
 
-## 92. Sulit
+## 92. Sulit — ID 87740
 
 Daftar hasil memuat dua ukuran: buku berbeda dan peminjaman. Buku K dipinjam tiga kali, L dua kali, M sekali pada minggu yang sama. Semua transaksi sah. Ringkasan P berjudul “6 buku berbeda dipinjam”; ringkasan Q “6 transaksi peminjaman atas 3 buku berbeda”.
 
 Banyak buku berbeda ialah ....
 
-A. 3
-B. 6
-C. 1
-D. 2
+- **A.** 3
+- **B.** 6
+- **C.** 1
+- **D.** 2
 
 **Kunci: A.** Identitas yang dihitung sebagai berbeda tidak bertambah karena satu buku dipinjam beberapa kali.
 
-## 93. Sulit
+## 93. Sulit — ID 87742
 
 Daftar hasil memuat dua ukuran: buku berbeda dan peminjaman. Buku K dipinjam tiga kali, L dua kali, M sekali pada minggu yang sama. Semua transaksi sah. Ringkasan P berjudul “6 buku berbeda dipinjam”; ringkasan Q “6 transaksi peminjaman atas 3 buku berbeda”.
 
 Jika satu transaksi K dibatalkan dan dikeluarkan dari data, ....
 
-A. buku berbeda menjadi 2
-B. transaksi sah menjadi 5, buku berbeda tetap 3
-C. transaksi sah menjadi 3, buku berbeda 5
-D. seluruh transaksi K harus dihapus
+- **A.** buku berbeda menjadi 2
+- **B.** transaksi sah menjadi 5, buku berbeda tetap 3
+- **C.** transaksi sah menjadi 3, buku berbeda 5
+- **D.** seluruh transaksi K harus dihapus
 
 **Kunci: B.** K masih mempunyai dua peminjaman sah. Pembatalan satu kejadian tidak menghapus identitas K dari kumpulan.
 
-## 94. Sulit
+## 94. Sulit — ID 87744
 
 Daftar hasil memuat dua ukuran: buku berbeda dan peminjaman. Buku K dipinjam tiga kali, L dua kali, M sekali pada minggu yang sama. Semua transaksi sah. Ringkasan P berjudul “6 buku berbeda dipinjam”; ringkasan Q “6 transaksi peminjaman atas 3 buku berbeda”.
 
 Struktur data yang membantu menghasilkan dua ukuran ialah ....
 
-A. nama folder laporan saja
-B. jumlah keseluruhan tanpa identitas buku
-C. warna sampul tanpa transaksi
-D. kode buku pada setiap transaksi beserta statusnya
+- **A.** nama folder laporan saja
+- **B.** jumlah keseluruhan tanpa identitas buku
+- **C.** warna sampul tanpa transaksi
+- **D.** kode buku pada setiap transaksi beserta statusnya
 
 **Kunci: D.** Hubungan transaksi dengan buku memungkinkan hitungan kejadian dan identitas berbeda serta penyaringan transaksi batal.
 
-## 95. Sulit
+## 95. Sulit — ID 87746
 
 Daftar hasil memuat dua ukuran: buku berbeda dan peminjaman. Buku K dipinjam tiga kali, L dua kali, M sekali pada minggu yang sama. Semua transaksi sah. Ringkasan P berjudul “6 buku berbeda dipinjam”; ringkasan Q “6 transaksi peminjaman atas 3 buku berbeda”.
 
 Mengapa unit hitung perlu ditulis pada judul?
 
-A. jumlah buku selalu sama dengan transaksi
-B. semua pembaca pasti menebak unit yang sama
-C. judul dapat menggantikan seluruh angka sumber
-D. angka sama dapat menyatakan hal berbeda seperti benda atau kejadian
+- **A.** jumlah buku selalu sama dengan transaksi
+- **B.** semua pembaca pasti menebak unit yang sama
+- **C.** judul dapat menggantikan seluruh angka sumber
+- **D.** angka sama dapat menyatakan hal berbeda seperti benda atau kejadian
 
 **Kunci: D.** Judul menjaga pembaca menafsirkan angka menurut pertanyaan yang benar.
 
-## 96. Sulit
+## 96. Sulit — ID 87748
 
 Dua tim mengukur panjang pita yang sama. Tim A mencatat dalam cm: 5, 8, 10. Tim B mencatat dalam mm: 50, 80, 100. Urutan kedua daftar merujuk pita yang sama dan 1 cm sama dengan 10 mm. Tabel draf meletakkan semua angka tanpa kolom satuan.
 
 Apakah daftar itu menunjukkan hasil ukur yang saling berbeda?
 
-A. tidak, nilainya setara setelah satuan disamakan
-B. tidak, karena satuan boleh diabaikan pada setiap perbandingan
-C. ya, B selalu mengukur sepuluh pita sekaligus
-D. ya, A kehilangan semua angka nol
+- **A.** tidak, nilainya setara setelah satuan disamakan
+- **B.** tidak, karena satuan boleh diabaikan pada setiap perbandingan
+- **C.** ya, B selalu mengukur sepuluh pita sekaligus
+- **D.** ya, A kehilangan semua angka nol
 
 **Kunci: A.** Lima cm setara lima puluh mm, begitu juga pasangan berikut. Kesetaraan diperiksa melalui konversi, bukan pengabaian satuan.
 
-## 97. Sulit
+## 97. Sulit — ID 87750
 
 Dua tim mengukur panjang pita yang sama. Tim A mencatat dalam cm: 5, 8, 10. Tim B mencatat dalam mm: 50, 80, 100. Urutan kedua daftar merujuk pita yang sama dan 1 cm sama dengan 10 mm. Tabel draf meletakkan semua angka tanpa kolom satuan.
 
 Pasangan angka 8 dan 80 seharusnya ditampilkan sebagai ....
 
-A. 8 dan 80 tanpa satuan sebagai dua panjang berbeda
-B. 8 cm lebih panjang daripada 80 mm
-C. 8 cm = 80 mm
-D. 8 mm = 80 cm
+- **A.** 8 dan 80 tanpa satuan sebagai dua panjang berbeda
+- **B.** 8 cm lebih panjang daripada 80 mm
+- **C.** 8 cm = 80 mm
+- **D.** 8 mm = 80 cm
 
 **Kunci: C.** Satuan membuat arti angka jelas. Kedua nilai menyatakan panjang yang sama.
 
-## 98. Sulit
+## 98. Sulit — ID 87752
 
 Dua tim mengukur panjang pita yang sama. Tim A mencatat dalam cm: 5, 8, 10. Tim B mencatat dalam mm: 50, 80, 100. Urutan kedua daftar merujuk pita yang sama dan 1 cm sama dengan 10 mm. Tabel draf meletakkan semua angka tanpa kolom satuan.
 
 Jika grafik memakai cm, nilai B yang digunakan ialah ....
 
-A. 50, 80, 100
-B. 55, 88, 110
-C. 5, 8, 10
-D. 0,5; 0,8; 1
+- **A.** 50, 80, 100
+- **B.** 55, 88, 110
+- **C.** 5, 8, 10
+- **D.** 0,5; 0,8; 1
 
 **Kunci: C.** Angka milimeter dibagi sepuluh untuk dinyatakan dalam sentimeter.
 
-## 99. Sulit
+## 99. Sulit — ID 87754
 
 Dua tim mengukur panjang pita yang sama. Tim A mencatat dalam cm: 5, 8, 10. Tim B mencatat dalam mm: 50, 80, 100. Urutan kedua daftar merujuk pita yang sama dan 1 cm sama dengan 10 mm. Tabel draf meletakkan semua angka tanpa kolom satuan.
 
 Data sumber sebaiknya ....
 
-A. dianggap salah karena berbeda angka
-B. tetap menyimpan satuan asal dan mencatat hasil penyetaraan
-C. dihapus setelah warna grafik dipilih
-D. diganti seluruhnya tanpa catatan agar tak ada dua angka
+- **A.** dianggap salah karena berbeda angka
+- **B.** tetap menyimpan satuan asal dan mencatat hasil penyetaraan
+- **C.** dihapus setelah warna grafik dipilih
+- **D.** diganti seluruhnya tanpa catatan agar tak ada dua angka
 
 **Kunci: B.** Jejak sumber dan konversi membantu pemeriksaan bila pembaca menemukan perbedaan tampilan.
 
-## 100. Sulit
+## 100. Sulit — ID 87756
 
 Dua tim mengukur panjang pita yang sama. Tim A mencatat dalam cm: 5, 8, 10. Tim B mencatat dalam mm: 50, 80, 100. Urutan kedua daftar merujuk pita yang sama dan 1 cm sama dengan 10 mm. Tabel draf meletakkan semua angka tanpa kolom satuan.
 
 Jika angka 100 diberi label cm pada draf, masalahnya ialah ....
 
-A. pita menjadi lebih panjang secara nyata
-B. nama pita hilang dari seluruh kegiatan
-C. semua angka daftar A harus dikalikan seratus
-D. satuan ditempel tidak sesuai sumber dan mengubah arti panjang
+- **A.** pita menjadi lebih panjang secara nyata
+- **B.** nama pita hilang dari seluruh kegiatan
+- **C.** semua angka daftar A harus dikalikan seratus
+- **D.** satuan ditempel tidak sesuai sumber dan mengubah arti panjang
 
 **Kunci: D.** Kesalahan label satuan pada data tidak mengubah benda, tetapi membuat informasi yang disajikan keliru.

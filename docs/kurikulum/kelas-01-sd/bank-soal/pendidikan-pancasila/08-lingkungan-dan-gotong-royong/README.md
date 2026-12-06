@@ -24,3 +24,15 @@ Materi diambil dari capaian Fase A dengan bahasa, situasi, dan penalaran yang di
 1. [Baca soal dan pembahasan terkini](SOAL-DAN-PEMBAHASAN.md).
 2. `review.json` dan `import-receipt.json` mencatat checksum serta ID soal aktif yang sudah dicocokkan dengan database.
 3. Berkas `audit.json` lama merupakan catatan penyusunan awal; hasil rekonsiliasi terkini tersedia pada [laporan kelas 1](../../AUDIT-REKONSILIASI-20261117.json).
+
+
+<!-- language-review-20261204-32 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. Tidak ada perubahan media.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-32.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+5. Revisi menilai lingkungan rumah/sekolah, fasilitas bersama, peran warga, pembagian tugas yang aman, penghematan bahan, akses, dan bukti penyelesaian; anak tidak diberi tugas berisiko. Gambar asli nomor 3 dibaca dan dipakai untuk mengenali label SAMPAH. Acuan [Panduan Pendidikan Pancasila Fase A 2025](https://repositori.kemendikdasmen.go.id/33626/1/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf), hasil ekstraksi baris 870–972.

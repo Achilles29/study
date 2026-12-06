@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "b2d7e81b3e7f935d37949ac08a7b3361b8f65572a608df2b8a5b306a22126b7e",
+  "questions_read": 100,
+  "questions_reauthored": 37,
+  "questions_retained": 63,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "89f9919e40d569afabed86a0d34c9112f1e09f69553f4a2726ab0ece6a984ab1",
+  "findings": "All100 original and final items individually read. 37 revised,63 retained. Fitness, heart and pulse, data units, context, inclusive participation, comfort, hydration and rest. #2/3/4/5/6/8/9/11/15/16/17/18/19/20 use precise age-level concepts and distractors; #25/29/31/35/37/43/47/56 remove harmful or absurd answers and emphasize seeking adult support, no self-diagnosis. #63/67/68/73/77/80/82/89/91/100 model records and cards, not optimization of physical routines. #90 model equality is not proof of recovery or readiness. #98 coordination and timing criteria, not targeting. Six diagrams with fictional values, no thresholds, no weight or calorie targets. 298 additional shared rows SD4/5/6/SMP7/8, not extra IDs.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      2,
+      8,
+      65,
+      69,
+      71,
+      90
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "5bf38718f2fe17e3b281ca7e80cdf9f8d83ab719257013a36c66be5593d9ff4c",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "24056aba285513f54234b5c9b891e980a6b05e7a93b883dbf38460379148831c",
+    "media_native_sha256": "37812731dd19049bc5fab02972c7fd3497bb0768199987d9b225954a9f696ade",
+    "media_design_sha256": "f862761c089ea1ccc7007acdb2e242776d152da8ffe64b830bc040467dbee3a3",
+    "visual_review": "6 original labelled organ icons and fictional data tables/timeline inspected; #2 described as icons, no anatomical procedure. Native pixels identical.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/pjok.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "health_sources": [
+      "https://keslan.kemkes.go.id/view_artikel/3252/denyut-nadi-normal-dan-cara-",
+      "https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
+    ],
+    "guide_read": "Original RESEARCH and Fase B guide; Kemenkes lines35–40,51,81–97; AHA lines13,30–32,45–48,52–64 read 6 Dec2026 for variable pulse, light wrist touch, activity and context, concerning symptoms. TKSI page returned verification challenge, not a fresh confirmation. Local semester2 unit2. No clinical ranges or diagnosis, no pressure, exercise dose, weight loss or body comparison. Arithmetic only fictional model and record interpretation."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct fitness and pulse concepts,30 interpretation and safety,40 fixed-rate mathematical models, timing, overlap, metadata, uncertainty, sets, matching and constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs,298 extra shared source rows, not extra IDs.",
+    "Difficulty editorial, no empirical Olympiad calibration or mandatory physical performance targets."
+  ]
+}

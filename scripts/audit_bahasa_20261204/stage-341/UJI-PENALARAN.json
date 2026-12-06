@@ -1,0 +1,385 @@
+{
+  "status": "passed",
+  "checks": 50,
+  "difficult_semantic_checks": 20,
+  "bounded_models": 25,
+  "plan_sha256": "64754e470f6c26a827f61cd8b2e3537a3ea0c8415d6bed9c80115e8db9757886",
+  "scope": "50 individually reasoned keys; 20 route models based on manually inspected maps, distance and shortest path enumeration, plus elementary scale and label checks. Prior50 unchanged. Fictional maps, not actual navigation.",
+  "records": [
+    {
+      "number": 16,
+      "id": 70400,
+      "answer": "Sumatra, Kalimantan, Papua.",
+      "key": "C",
+      "reason": "Read map north upward; Sumatra left of Kalimantan left of Papua."
+    },
+    {
+      "number": 17,
+      "id": 70402,
+      "answer": "Sulawesi.",
+      "key": "C",
+      "reason": "Sulawesi label lies between Kalimantan and Papua horizontally."
+    },
+    {
+      "number": 18,
+      "id": 70404,
+      "answer": "Utara.",
+      "key": "C",
+      "reason": "Kalimantan mostly above Jawa, north by arrow; broad relative direction."
+    },
+    {
+      "number": 19,
+      "id": 70406,
+      "answer": "Daratan negara lain.",
+      "key": "B",
+      "reason": "Gray explicitly means other countries' land in legend."
+    },
+    {
+      "number": 20,
+      "id": 70408,
+      "answer": "Ke bawah kertas.",
+      "key": "D",
+      "reason": "South opposite arrow north."
+    },
+    {
+      "number": 21,
+      "id": 70410,
+      "answer": "Lima.",
+      "key": "D",
+      "reason": "Five labels Sumatra/Kalimantan/Sulawesi/Jawa/Papua; Laut Jawa is water label.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 22,
+      "id": 70412,
+      "answer": "Kepulauan.",
+      "key": "A",
+      "reason": "Many islands separated and linked by waters define archipelago."
+    },
+    {
+      "number": 23,
+      "id": 70414,
+      "answer": "Timur.",
+      "key": "C",
+      "reason": "Right with north up denotes east."
+    },
+    {
+      "number": 24,
+      "id": 70416,
+      "answer": "Barat.",
+      "key": "D",
+      "reason": "Opposite east is west."
+    },
+    {
+      "number": 25,
+      "id": 70418,
+      "answer": "Legenda.",
+      "key": "D",
+      "reason": "Symbol meanings are legend, not title, date, orientation."
+    },
+    {
+      "number": 26,
+      "id": 70420,
+      "answer": "Bulatan.",
+      "key": "B",
+      "reason": "Round shape denotes table in given legend."
+    },
+    {
+      "number": 27,
+      "id": 70422,
+      "answer": "Wilayah dan jenis informasi yang digambarkan.",
+      "key": "B",
+      "reason": "Title identifies location and theme, not unlisted attributes."
+    },
+    {
+      "number": 28,
+      "id": 70424,
+      "answer": "100 meter.",
+      "key": "C",
+      "reason": "Two equal 50-m represented segments sum 100.",
+      "bounded_model": "100"
+    },
+    {
+      "number": 29,
+      "id": 70426,
+      "answer": "Tanggal pembaruan informasi peta.",
+      "key": "A",
+      "reason": "Updated date gives date of refresh."
+    },
+    {
+      "number": 30,
+      "id": 70428,
+      "answer": "Peta sungai.",
+      "key": "A",
+      "reason": "River map directly represents streams; choice suited to information requested."
+    },
+    {
+      "number": 46,
+      "id": 70430,
+      "answer": "Laut Jawa.",
+      "key": "A",
+      "reason": "Laut Jawa lies in the labeled water between Jawa/Kalimantan."
+    },
+    {
+      "number": 47,
+      "id": 70432,
+      "answer": "Terdapat daratan berwarna biru tua serta abu-abu pada masing-masing pulau.",
+      "key": "C",
+      "reason": "Both illustrated islands have gray and blue portions; infer legend categories only."
+    },
+    {
+      "number": 48,
+      "id": 70434,
+      "answer": "Dua petak ke timur.",
+      "key": "B",
+      "reason": "Reverse the two westward moves: two east."
+    },
+    {
+      "number": 49,
+      "id": 70436,
+      "answer": "225 meter.",
+      "key": "B",
+      "reason": "Three 75-m model edges total 225.",
+      "bounded_model": "225"
+    },
+    {
+      "number": 50,
+      "id": 70438,
+      "answer": "Sungai dan batas wilayah saling bersinggungan atau berpotongan pada peta.",
+      "key": "C",
+      "reason": "The two separate symbols intersect; that doesn't prove river stops or changes type."
+    },
+    {
+      "number": 51,
+      "id": 70440,
+      "answer": "Peta hanya menampilkan desa yang sesuai tema ruang baca.",
+      "key": "B",
+      "reason": "Theme shows only villages with reading rooms, not full set of villages."
+    },
+    {
+      "number": 52,
+      "id": 70442,
+      "answer": "Timur.",
+      "key": "B",
+      "reason": "Rotate north from top to right; east rotates to bottom.",
+      "bounded_model": "((0, -1), (1, 0))"
+    },
+    {
+      "number": 53,
+      "id": 70444,
+      "answer": "Hijau, lalu hitam.",
+      "key": "A",
+      "reason": "Interpret green in A, black in B as paths by their own legends."
+    },
+    {
+      "number": 54,
+      "id": 70446,
+      "answer": "Jadwal buka kios dari pengelola atau penjual.",
+      "key": "D",
+      "reason": "A map without hours cannot establish hours; request schedule."
+    },
+    {
+      "number": 55,
+      "id": 70448,
+      "answer": "Foto menunjukkan kegiatan yang dapat berkaitan dengan bentang alam, tetapi tidak membuktikan seluruh jenis pekerjaan penduduk.",
+      "key": "D",
+      "reason": "Photos evidence examples not entire occupational composition."
+    },
+    {
+      "number": 56,
+      "id": 70450,
+      "answer": "Jalan berpindah dari P ke Q, tetapi masih di dalam daerah D.",
+      "key": "D",
+      "reason": "P and Q inside D, road crosses inner boundary, not D boundary."
+    },
+    {
+      "number": 57,
+      "id": 70452,
+      "answer": "Mengikuti informasi penutupan dan menyesuaikan rencana bersama pendamping.",
+      "key": "C",
+      "reason": "Current confirmed closure overrides stale route; plan with adult."
+    },
+    {
+      "number": 58,
+      "id": 70454,
+      "answer": "Cakupannya lebih kecil sehingga dapat menampilkan rincian setempat.",
+      "key": "C",
+      "reason": "Local smaller scope can show street detail omitted on national overview."
+    },
+    {
+      "number": 59,
+      "id": 70456,
+      "answer": "Peta Y karena memuat keadaan terbaru yang telah dikonfirmasi.",
+      "key": "C",
+      "reason": "Current confirmed location matches current-state task, old map historic only."
+    },
+    {
+      "number": 60,
+      "id": 70458,
+      "answer": "Satu petak ke timur dan tiga petak ke utara.",
+      "key": "B",
+      "reason": "East 2 then west 1 net east 1; north 3 unchanged.",
+      "bounded_model": "(1, 3)"
+    },
+    {
+      "number": 81,
+      "id": 70460,
+      "answer": "Satu belokan, di A4.",
+      "key": "C",
+      "reason": "Via A4 route turns once; M and T require both axes, one turn minimum.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 82,
+      "id": 70462,
+      "answer": "Tiga.",
+      "key": "C",
+      "reason": "Four six-edge paths, one via pos A4; remaining three.",
+      "bounded_model": "(6, 3)"
+    },
+    {
+      "number": 83,
+      "id": 70464,
+      "answer": "600 m, dua pilihan.",
+      "key": "C",
+      "reason": "Closing D2 eliminates upper two paths, lower two intact at distance6.",
+      "bounded_model": "(600, 2)"
+    },
+    {
+      "number": 84,
+      "id": 70466,
+      "answer": "Tmr–Tmr–Tmr–S–S–S.",
+      "key": "B",
+      "reason": "EEE SSS traverses valid top/east edges with one turn and minimum length.",
+      "bounded_model": "[('A1', 'B1', 'C1', 'D1', 'D2', 'D3', 'D4')]"
+    },
+    {
+      "number": 85,
+      "id": 70468,
+      "answer": "Enam ruas.",
+      "key": "C",
+      "reason": "Open B2 close B1; six-edge path via B2 exists, Manhattan lower bound6.",
+      "bounded_model": "(6, True)"
+    },
+    {
+      "number": 86,
+      "id": 70470,
+      "answer": "14 token.",
+      "key": "C",
+      "reason": "Seven edges outbound and same reverse, each one token; 14.",
+      "bounded_model": "14"
+    },
+    {
+      "number": 87,
+      "id": 70472,
+      "answer": "Satu jalur.",
+      "key": "A",
+      "reason": "Only one of eight optimal paths passes E1; forces four east then three south.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 88,
+      "id": 70474,
+      "answer": "Sama, masing-masing 650 m.",
+      "key": "B",
+      "reason": "Compute pairwise distances with T excluded until final leg; both orders yield 4+6+3=13 edges.",
+      "bounded_model": "[650, 650]"
+    },
+    {
+      "number": 89,
+      "id": 70476,
+      "answer": "Jalur A1–A2–A3–A4–B4–C4–D4–E4, tujuh ruas tanpa C1.",
+      "key": "B",
+      "reason": "First route is legal and minimum 7 while omitting C1, a counterexample.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 90,
+      "id": 70478,
+      "answer": "Sembilan.",
+      "key": "C",
+      "reason": "Original eight, new seventeen, difference nine; all added via C2.",
+      "bounded_model": "(7, 7, 9, 9)"
+    },
+    {
+      "number": 91,
+      "id": 70480,
+      "answer": "Satu, yaitu C1; M tidak dapat lagi mencapai T.",
+      "key": "C",
+      "reason": "Only C1 connects columns B and D, closing it makes destination inaccessible.",
+      "bounded_model": "None"
+    },
+    {
+      "number": 92,
+      "id": 70482,
+      "answer": "Empat.",
+      "key": "D",
+      "reason": "Nine minimum routes total, four contain both B2 and D2.",
+      "bounded_model": "(8, 4)"
+    },
+    {
+      "number": 93,
+      "id": 70484,
+      "answer": "C3, 400 m.",
+      "key": "C",
+      "reason": "Open C3 yields 4 (absolute lower bound), other options six.",
+      "bounded_model": "[600, 400, 600]"
+    },
+    {
+      "number": 94,
+      "id": 70486,
+      "answer": "Keduanya 600 m.",
+      "key": "C",
+      "reason": "Open C2 or C4 individually each yields 6 edges=600 meters.",
+      "bounded_model": "[600, 600]"
+    },
+    {
+      "number": 95,
+      "id": 70488,
+      "answer": "200 m.",
+      "key": "A",
+      "reason": "Direct eight edges; via P one plus nine=10, difference2*100.",
+      "bounded_model": "200"
+    },
+    {
+      "number": 96,
+      "id": 70490,
+      "answer": "200 m.",
+      "key": "C",
+      "reason": "12 edges minus hypothetical 4, difference8×25=200.",
+      "bounded_model": "200"
+    },
+    {
+      "number": 97,
+      "id": 70492,
+      "answer": "20 jalur.",
+      "key": "B",
+      "reason": "Of 25 shortest, 20 have B4; 4 inbound variants and 5 outbound.",
+      "bounded_model": "(25, 20)"
+    },
+    {
+      "number": 98,
+      "id": 70494,
+      "answer": "100 m; usul A lebih pendek.",
+      "key": "C",
+      "reason": "Opening C2 gives6, C4 gives10, difference4×25=100, A shorter.",
+      "bounded_model": "[150, 250]"
+    },
+    {
+      "number": 99,
+      "id": 70496,
+      "answer": "B5 dan D5.",
+      "key": "C",
+      "reason": "Closing B5 or D5 separately disconnects grid; required for every legal path, not just shortest.",
+      "bounded_model": "[None, None]"
+    },
+    {
+      "number": 100,
+      "id": 70498,
+      "answer": "100 m lalu 100 m.",
+      "key": "C",
+      "reason": "Original12 then 8 after C3 then 4 after C1, both differences4×25=100.",
+      "bounded_model": "(100, 100)"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "c784f74b948dadd003bb61694ccaf1ff9cfb4c8cb7d4870c238c47720bdd113e",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 originals use repeated 10-row blocks of identical choices and explanations. Old sleep questions lack varied concrete decisions and age-specific guidance; old67 partial pair count ambiguous, old87 explanation incorrectly says first order for answer B, old63 shade/safety not fully specified. Revisions address adequate sleep, regular routines, rest, water and food access, weather and space, equipment, adult supervision, current-state evidence, reporting, inclusive participation and safe decisions. No clinical procedures or dangerous instructions.",
+  "selected_post_reading_corrections": {
+    "2": "Age6–12 9–12 hours per24, general guidance.",
+    "5": "Hydration and break, adult.",
+    "11": "Shade helps, not substitute for water.",
+    "14": "Call teacher, provide space, no injury treatment.",
+    "19": "Helmet for ordinary supervised cycling; protective gear not guarantee.",
+    "25": "Food, rest both needed.",
+    "31": "Adequate sleep does not remove need for breaks.",
+    "36": "Weather changes invalidate stale readiness.",
+    "37": "Stillness not proof of comfort.",
+    "45": "Protective equipment specific to activity.",
+    "46": "Inclusive safe space and adaptation.",
+    "47": "Report continuing dizziness, no diagnosis.",
+    "54": "Sleep supports learning, no guarantee.",
+    "55": "Stop and notify adult about heat discomfort.",
+    "61": "Complete feasible evening activities without delaying sleep.",
+    "62": "Total sleep 9+1=10 hours in24, not diagnosis.",
+    "63": "All three shade, safe and adult supervision criteria explicit.",
+    "64": "Missing confirmation, adult follows up.",
+    "67": "Use individual names, not ambiguous pair count.",
+    "68": "Food, water and rest access.",
+    "71": "Read actual labels of three options in image.",
+    "74": "Same sleep duration does not establish same current comfort.",
+    "78": "Report both place and health concerns.",
+    "82": "Adult handles broken item.",
+    "84": "Call teacher from safe place.",
+    "86": "Accessible route and adult guidance.",
+    "87": "Two conditions changed simultaneously.",
+    "88": "Set overlap from two participant lists.",
+    "89": "Follow updated rest-location and stop cue.",
+    "93": "Distinguish physically seen but not marked vs not seen.",
+    "98": "Either reason to stop suffices.",
+    "100": "New location checked, other criteria still needed."
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      71
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original 1000x400 source opened: Pilihan tempat bermain, A Jalur kendaraan, B Ruang datar aman, berizin, C Tangga. Source/native pixels matched. Uses actual written labels, not unsupported visual inference."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/pjok.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33612/1/6.%20Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "Previously read Fase A lines774–797 and1028–1056, safe activity, healthy habits, trusted adults and assessing observed behavior; local grade1 grouping.",
+    "sleep": "https://www.cdc.gov/healthy-schools/sleep/ actual read lines27–53,82–86 age6–12 9–12h per24 and routine; https://keslan.kemkes.go.id/view_artikel/3237/manfaat-tidur-siang-untuk-anak actual read lines55–66 same age range/recommendation. Other clinical claims not used.",
+    "child_safety": "https://www.cdc.gov/early-care/safety/index.html actual read lines26–44 supervision/injury prevention; https://www.cdc.gov/heads-up/prevention/ search excerpt appropriate equipment and supervision.",
+    "heat": "https://www.cdc.gov/extreme-heat/risk-factors/extreme-heat-and-children.html search extract child cooling/hydration adult support and https://portugues.cdc.gov/early-care/communication-resources/outdoor-play-and-safety-for-children-in-ece.html search extract shade, rest, water. No clinical heat treatment or numerical activity prescription.",
+    "limits": "General age-appropriate rest and safety education, teacher/adult support. No harmful activity, violent methods, clinical treatment, exercise or weight-loss plans. Written questions do not assess real physical ability or clinical status; difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. One original image retained, no files removed."
+  ]
+}

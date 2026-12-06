@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+  "questions_read": 100,
+  "questions_reauthored": 48,
+  "questions_retained": 52,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "fefbaebda12f39af8ee0066d431d2f58afd34934ba86b4418b448f33f8825cae",
+  "findings": "100 original and final items read. 48 revised,52 retained. Data, units, times, scope, graphic scales, data correction, counts and uncertainty. #69 explanation corrected: two A→C plus three C→B, no unsupported claim which particular cards end B. #41 harmless fictional categories; #49/59/76/90/98 anonymous simulation and codes. Two original images kept, four new diagrams, #43 deliberately inconsistent source chart for audit. Original independently reviewed finite models rerun.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      61,
+      69
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      1,
+      11,
+      39,
+      43
+    ],
+    "new_source_count": 4,
+    "retained_media_sha256": "f3bae3d96bb27600896480ff1c2b98c1cf9ab7924e52ac820d3ad64a3924cbd7",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "fcfc0575f45ad467b742359fdea620d18c1b24ca2df119c569bef16530c90f17",
+    "media_native_sha256": "37696228cbf7fb8f5fce7fcf077a8105d9292b7ae64849a816d02ab44ec140ae",
+    "media_design_sha256": "32ef0444247d44768f3991754d0d16532279dfa8eec88b0e9550adff0db534fd",
+    "visual_review": "Two original diagrams and four new diagrams inspected; exact native pixels. #11 intentionally unequal widths; #43 bar midpoint deliberate audit case.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf",
+    "support_sources": [
+      "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+      "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+    ],
+    "guide_read": "Local enrichment semester2 unit1 (annual5); original RESEARCH Matematika Fase B printed13–14,92–93 and CP. Enrichment scales beyond single units distinguished from national minimum expectation. Year3 England comparative reference from original research. Not a compulsory separate subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct data/legend reading,30 applied scales and coverage,40 constraints, comparisons, uncertainty, correction and combined reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 172 shared export rows in five packets, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

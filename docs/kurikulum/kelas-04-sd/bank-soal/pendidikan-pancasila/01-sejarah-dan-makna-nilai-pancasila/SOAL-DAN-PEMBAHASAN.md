@@ -1,1161 +1,1132 @@
-# Sejarah dan makna nilai pancasila — kelas 4 SD
+# Sejarah dan makna nilai pancasila — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 40 ID telah diperiksa melalui paket sumber sebelumnya dan 60 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
 
-Pancasila dijadikan pedoman ketika hidup bersama. Contoh penggunaannya ialah ...
+## 1. Mudah — ID 37042
 
-A. menganggap hafalan menggantikan seluruh tindakan sehari-hari
-B. mempertimbangkan sikap adil saat memakai fasilitas bersama
-C. menilai keadilan hanya dari kesamaan jumlah benda meski kebutuhannya berbeda
-D. menjalankan keputusan pribadi sebagai keputusan kelompok tanpa pembicaraan
+Saat dua kelompok ingin memakai meja karya yang sama, pengurus kelas perlu menentukan cara yang baik. Keputusan yang mencerminkan nilai Pancasila ialah ...
 
-**Kunci: B.** Pancasila menjadi pedoman tindakan dalam hubungan sehari-hari. Mempertimbangkan keadilan pemakaian fasilitas ialah penerapannya. Hafalan tidak menggantikan seluruh tindakan, kesamaan jumlah belum selalu memenuhi kebutuhan berbeda, dan keputusan pribadi belum menjadi persetujuan kelompok.
+- **A.** membaca teks Pancasila lalu membiarkan kelompok menentukan giliran sendiri-sendiri
+- **B.** menetapkan giliran dengan mendengar kebutuhan kedua kelompok
+- **C.** memberi giliran pertama kepada kelompok yang menyerahkan daftar paling tebal
+- **D.** membagi alat sama banyak tanpa memeriksa meja yang diperlukan
 
-## 2. Mudah
+**Kunci: B.** Pancasila menjadi pedoman tindakan, bukan hanya hafalan. Mendengar kebutuhan kedua kelompok dan mengatur giliran secara adil membantu mereka memakai fasilitas bersama.
+
+## 2. Mudah — ID 37044
 
 Simbol sila Ketuhanan Yang Maha Esa pada perisai Garuda Pancasila ialah ...
 
-A. rantai
-B. kepala banteng
-C. bintang
-D. pohon beringin
+- **A.** rantai
+- **B.** kepala banteng
+- **C.** bintang
+- **D.** pohon beringin
 
 **Kunci: C.** Bintang melambangkan sila pertama, Ketuhanan Yang Maha Esa. Simbol lain berkaitan dengan sila berbeda, sehingga tidak ditukar hanya karena berada dalam perisai yang sama.
 
-## 3. Mudah
+## 3. Mudah — ID 37046
 
 Sila kedua, Kemanusiaan yang Adil dan Beradab, dilambangkan dengan ...
 
-A. pohon beringin
-B. padi dan kapas
-C. bintang
-D. rantai
+- **A.** pohon beringin
+- **B.** padi dan kapas
+- **C.** bintang
+- **D.** rantai
 
 **Kunci: D.** Rantai menjadi simbol sila kedua. Sila ini mengingatkan hubungan antarmanusia dengan penghormatan terhadap martabat dan perlakuan yang beradab.
 
-## 4. Mudah
+## 4. Mudah — ID 37048
 
 Pohon beringin menjadi simbol sila yang menekankan ...
 
-A. Keadilan Sosial bagi Seluruh Rakyat Indonesia
-B. Kemanusiaan yang Adil dan Beradab
-C. Ketuhanan Yang Maha Esa
-D. Persatuan Indonesia
+- **A.** Keadilan Sosial bagi Seluruh Rakyat Indonesia
+- **B.** Kemanusiaan yang Adil dan Beradab
+- **C.** Ketuhanan Yang Maha Esa
+- **D.** Persatuan Indonesia
 
 **Kunci: D.** Pohon beringin melambangkan sila ketiga, Persatuan Indonesia. Keragaman warga tidak menghalangi mereka hidup dalam satu bangsa.
 
-## 5. Mudah
+## 5. Mudah — ID 37050
 
 Kepala banteng pada perisai Garuda Pancasila merupakan simbol sila ...
 
-A. kelima
-B. pertama
-C. keempat
-D. kedua
+- **A.** kelima
+- **B.** pertama
+- **C.** keempat
+- **D.** kedua
 
 **Kunci: C.** Kepala banteng melambangkan sila keempat, yang berkaitan dengan kerakyatan dan pengambilan keputusan melalui permusyawaratan/perwakilan. Nomornya tidak ditentukan ukuran gambar.
 
-## 6. Mudah
+## 6. Mudah — ID 37052
 
-Simbol padi dan kapas berkaitan dengan sila kelima. Gagasan yang ditekankan sila itu ialah ...
+Padi dan kapas melambangkan dua kebutuhan pokok, pangan dan sandang. Nilai apa yang ditekankan oleh lambang sila kelima?
 
-A. keputusan hanya boleh dibuat oleh satu teman
-B. keadilan sosial bagi seluruh rakyat Indonesia
-C. nilai seseorang ditentukan dari banyaknya barang
-D. keharusan semua orang mempunyai selera sama
+- **A.** persatuan bangsa
+- **B.** keadilan sosial bagi seluruh rakyat Indonesia
+- **C.** permusyawaratan dalam mengambil keputusan
+- **D.** penghormatan terhadap perbedaan keyakinan
 
-**Kunci: B.** Sila kelima menekankan keadilan sosial. Ini tidak berarti semua selera harus sama atau seseorang lebih bermartabat karena memiliki banyak barang.
+**Kunci: B.** Sila kelima berkaitan dengan keadilan sosial dan kesejahteraan bagi seluruh rakyat. Ketiga nilai lain juga penting, tetapi bukan makna utama lambang padi dan kapas.
 
-## 7. Mudah
+## 7. Mudah — ID 37054
 
-Saat temannya menjalankan ibadah, Rani menjaga suara agar tidak mengganggu. Sikap yang tampak ialah ...
+Ketika seorang teman sedang beribadah di tempat yang diizinkan, Rani dan teman-temannya hendak melanjutkan latihan membaca. Apa tindakan yang menunjukkan penghormatan?
 
-A. menyeragamkan cara melakukan ibadah
-B. menentukan jadwal ibadah temannya
-C. menghormati kegiatan ibadah orang lain
-D. mengajak kelas membahas bentuk ibadah teman
+- **A.** mengajak teman yang beribadah berhenti agar ikut latihan
+- **B.** meminta teman menjelaskan tata cara ibadahnya sebelum boleh melanjutkan latihan
+- **C.** memilih cara berlatih yang tidak mengganggu ibadah temannya
+- **D.** mengubah waktu ibadah teman tanpa berdiskusi
 
-**Kunci: C.** Rani memberi kesempatan temannya beribadah dengan tenang. Menghormati ibadah tidak berarti menebak keyakinan atau mengganti bentuk ibadah orang lain.
+**Kunci: C.** Rani dapat tetap berkegiatan dengan menjaga ketenangan di sekitar orang yang beribadah. Penghormatan berarti memberi ruang kepada teman untuk menjalankan agamanya atau kepercayaannya.
 
-## 8. Mudah
+## 8. Mudah — ID 37056
 
-Teman baru belum mengetahui tempat menyimpan buku kelas. Respons yang membantu ialah ...
+Di kelas baru, Rafi belum tahu tempat buku cerita dipinjam dan dikembalikan. Bagaimana teman sekelas dapat membantu agar Rafi mampu menggunakan rak itu sendiri?
 
-A. menunjukkan rak yang salah agar ia mencoba sendiri
-B. menunjukkan tempatnya dan menjelaskan cara memakainya
-C. menyimpan semua buku sebelum ia sempat melihat
-D. meminta ia menebak tanpa memberi informasi yang diketahui
+- **A.** mengambil semua buku untuk Rafi setiap hari tanpa menjelaskan rak
+- **B.** menunjukkan rak dan menjelaskan aturan peminjaman serta pengembalian
+- **C.** menyuruh Rafi menunggu sampai jam baca selesai
+- **D.** menunjukkan rak saja, meskipun Rafi masih belum memahami aturannya
 
-**Kunci: B.** Memberi petunjuk yang benar membantu teman menggunakan fasilitas bersama. Teman baru tidak harus sudah mengetahui semua kebiasaan sebelum diberi bantuan.
+**Kunci: B.** Bantuan yang baik menjelaskan letak dan cara menggunakan fasilitas, sehingga teman dapat belajar mandiri. Membantu tidak harus mengambil alih semua kegiatannya.
 
-## 9. Mudah
+## 9. Mudah — ID 37058
 
 Kelompok mendengarkan usul anggota sebelum memilih rencana. Kegiatan itu disebut ...
 
-A. pengumuman keputusan sepihak
-B. pembacaan hasil yang tidak lagi dibahas
-C. pengulangan aturan lama tanpa menerima usul
-D. musyawarah
+- **A.** pengumuman keputusan sepihak
+- **B.** pembacaan hasil yang tidak lagi dibahas
+- **C.** pengulangan aturan lama tanpa menerima usul
+- **D.** musyawarah
 
 **Kunci: D.** Musyawarah ialah membahas persoalan bersama untuk mencari keputusan. Mendengarkan dan menimbang usul merupakan bagian prosesnya, bukan sekadar menerima pengumuman yang sudah selesai.
 
-## 10. Mudah
+## 10. Mudah — ID 37060
 
-Lima anak memakai satu set pensil warna secara bergiliran. Agar kesempatan memakai tetap jelas, mereka dapat ...
+Lima anak memakai satu set pensil warna. Perhatikan dua hal yang masih kosong pada kartu kesepakatan. Apa yang perlu ditentukan agar giliran semua anak jelas?
 
-A. membiarkan pensil dipegang siapa pun selama mungkin
-B. menyebut giliran tanpa memberi kesempatan anak berikutnya
-C. menyepakati urutan dan lama giliran
-D. mengganti urutan setiap ada teman yang meminta lebih keras
 
-**Kunci: C.** Urutan serta lama giliran membantu tiap anak mengetahui kapan boleh memakai. Janji bergiliran perlu diikuti perpindahan nyata, bukan hanya nama giliran.
+![Ilustrasi soal](gambar/revisi-panc3-tindakan-010-v1.png)
 
-## 11. Mudah
 
-Rafi menemukan penghapus yang jelas bertuliskan nama Nala. Tindakan jujur ialah ...
 
-A. mengembalikannya kepada Nala
-B. memberikannya sebagai hadiah tanpa menanyakan pemilik
-C. menganggap benda di lantai tidak mempunyai pemilik
-D. mengganti nama Nala dengan namanya sendiri
+- **A.** siapa yang memegang kotak pertama saja
+- **B.** jumlah warna yang disukai setiap anak
+- **C.** urutan pemakai dan lama satu giliran
+- **D.** siapa yang memiliki gambar paling bagus
 
-**Kunci: A.** Nama Nala memberi petunjuk pemilik yang jelas. Menemukan benda tidak otomatis memindahkan kepemilikan kepada penemu.
+**Kunci: C.** Urutan menentukan siapa yang memakai lebih dahulu. Lama giliran menentukan kapan alat berpindah. Kedua hal membantu semua anak memperoleh kesempatan, bukan hanya anak pertama.
 
-## 12. Mudah
+## 11. Mudah — ID 37062
 
-Persatuan di kelas yang beragam dapat terlihat ketika murid ...
+Rafi menemukan penghapus dengan tulisan nama Nala. Nala tidak sedang berada di ruangan. Bagaimana Rafi menjaga barang tersebut?
 
-A. menganggap perbedaan kesukaan selalu memutus pertemanan
-B. baru bekerja bersama setelah semua asal daerah sama
-C. memilih teman hanya yang pernah bersekolah di tempat sama
-D. bekerja bersama meskipun bahasa rumah mereka berbeda
+- **A.** menitipkannya kepada guru untuk dikembalikan kepada Nala
+- **B.** memakainya untuk tugas lalu menyimpannya sebagai milik sendiri
+- **C.** meletakkannya di kotak hadiah bagi teman
+- **D.** menghapus nama pada penghapus agar bisa dipakai bersama
 
-**Kunci: D.** Persatuan memungkinkan kerja bersama dalam perbedaan. Tidak diperlukan keseragaman asal daerah, bahasa keluarga, atau seluruh kesukaan untuk menjadi satu kelompok.
+**Kunci: A.** Tulisan memberi petunjuk pemilik. Jika Nala tidak ada, guru dapat membantu mengembalikan barang. Menemukan penghapus tidak membuat Rafi berhak memberi atau memilikinya.
 
-## 13. Mudah
+## 12. Mudah — ID 37064
+
+Kelompok cerita beranggotakan anak yang memakai bahasa keluarga berbeda. Mereka membuat satu poster bersama. Sikap mana mendukung persatuan kelompok?
+
+- **A.** meminta semua anggota mengganti bahasa yang digunakan di rumah
+- **B.** membagi kelompok berdasarkan bahasa keluarga agar tidak perlu berbicara bersama
+- **C.** memberi tugas hanya kepada anggota yang memiliki logat serupa
+- **D.** memilih bahasa yang dapat dipahami semua anggota sambil menghargai bahasa keluarga
+
+**Kunci: D.** Bahasa bersama memudahkan kerja sama. Persatuan tidak menghapus bahasa keluarga maupun ciri asal anggota.
+
+## 13. Mudah — ID 70540
 
 
 
 ![Ilustrasi soal](gambar/linimasa-pancasila.png)
 
+ Pada linimasa ini, peristiwa manakah yang menjadi dasar peringatan Hari Lahir Pancasila setiap 1 Juni?
 
-Pada 1 Juni 1945, Sukarno menyampaikan pidato tentang dasar negara dalam sidang BPUPK. Peristiwa ini menjadi dasar peringatan ...
+- **A.** Panitia Sembilan menyepakati Piagam Jakarta.
+- **B.** PPKI mengesahkan UUD 1945.
+- **C.** Proklamasi Kemerdekaan Indonesia.
+- **D.** Pidato Sukarno tentang dasar negara dalam sidang BPUPK.
 
-A. Hari Pendidikan Nasional
-B. Hari Kesaktian Pancasila
-C. Hari Kemerdekaan Indonesia
-D. Hari Lahir Pancasila
+**Kunci: D.** Pidato Sukarno pada 1 Juni 1945 memperkenalkan Pancasila sebagai dasar negara. Piagam Jakarta dan pengesahan UUD merupakan tahap sesudahnya.
 
-**Kunci: D.** Hari Lahir Pancasila diperingati pada 1 Juni, sesuai peristiwa pidato mengenai dasar negara tersebut.
+## 14. Mudah — ID 70542
 
-## 14. Mudah
+Rani menyiapkan tulisan untuk kartu “22 Juni 1945 — Piagam Jakarta”. Nama panitia yang tepat dicantumkan ialah ... .
 
-Panitia Sembilan menyepakati Piagam Jakarta pada 22 Juni 1945. Nama kelompok penyusunnya adalah ...
+- **A.** Panitia Sembilan
+- **B.** PPKI
+- **C.** Panitia pameran kelas
+- **D.** Panitia kegiatan hari kemerdekaan
 
-A. Panitia Sembilan
-B. PPKI
-C. Komite Olahraga
-D. Dewan Kelas
+**Kunci: A.** Piagam Jakarta dirumuskan oleh Panitia Sembilan pada 22 Juni 1945.
 
-**Kunci: A.** Piagam Jakarta pada peristiwa yang disebut dirumuskan Panitia Sembilan, bukan kelompok yang mengesahkan UUD pada Agustus.
+## 15. Mudah — ID 70544
 
-## 15. Mudah
+Saat membaca Pembukaan UUD NRI Tahun 1945, pada bagian manakah murid menemukan rumusan lima sila Pancasila?
 
-Rumusan Pancasila sebagai dasar negara tercantum pada Pembukaan UUD NRI Tahun 1945. Bagian yang memuat lima sila itu ialah ...
+- **A.** alinea keempat
+- **B.** alinea pertama
+- **C.** judul
+- **D.** alinea kedua
 
-A. alinea keempat
-B. daftar isi
-C. alinea pertama saja
-D. judul sampul
+**Kunci: A.** Rumusan Pancasila sebagai dasar negara termuat dalam alinea keempat Pembukaan UUD NRI Tahun 1945.
 
-**Kunci: A.** Lima sila termuat dalam alinea keempat Pembukaan UUD NRI Tahun 1945.
+## 16. Mudah — ID 70546
 
-## 16. Mudah
+Lembaga yang mengesahkan UUD 1945 pada tanggal 18 Agustus 1945 ialah ... .
 
-Kartu peristiwa berbunyi “18 Agustus 1945: UUD 1945 disahkan”. Lembaga yang sesuai pada kartu itu ialah ...
+- **A.** BPUPK
+- **B.** Panitia Sembilan
+- **C.** Panitia pameran arsip
+- **D.** PPKI
 
-A. kelompok belajar kelas IV
-B. BPUPK pada 1 Juni
-C. Panitia Sembilan pada 22 Juni
-D. PPKI
+**Kunci: D.** Pengesahan UUD pada 18 Agustus dilakukan Panitia Persiapan Kemerdekaan Indonesia (PPKI).
 
-**Kunci: D.** PPKI mengesahkan UUD 1945 pada 18 Agustus 1945; tiga tahap sejarah itu perlu dibedakan.
+## 17. Mudah — ID 70548
 
-## 17. Mudah
+Dari empat peristiwa tahun 1945 berikut, manakah yang berlangsung paling awal?
 
-Dari kartu 1 Juni, 22 Juni, dan 18 Agustus 1945, kartu yang paling awal ialah ...
+- **A.** Piagam Jakarta 22 Juni.
+- **B.** Pidato Sukarno 1 Juni.
+- **C.** Proklamasi 17 Agustus.
+- **D.** Pengesahan UUD 18 Agustus.
 
-A. 22 Juni 1945
-B. 1 Juni 1945
-C. 18 Agustus 1945
-D. ketiganya terjadi pada hari yang sama
+**Kunci: B.** Tanggal 1 Juni lebih awal daripada 22 Juni dan kedua tanggal pada Agustus.
 
-**Kunci: B.** Dalam tahun yang sama, 1 Juni mendahului 22 Juni dan kedua tanggal Juni mendahului Agustus.
+## 18. Mudah — ID 70550
 
-## 18. Mudah
+Dalam sidang BPUPK pada 1 Juni 1945, Sukarno menyampaikan gagasan mengenai ... .
 
-Nama Sukarno dikaitkan dengan pidato 1 Juni 1945. Pada contoh sumber itu, Sukarno berperan sebagai ...
+- **A.** jadwal peringatan kemerdekaan pada tahun berikutnya
+- **B.** penyelenggaraan suatu lomba sekolah
+- **C.** dasar negara Indonesia merdeka
+- **D.** pembentukan pameran arsip masa kini
 
-A. satu-satunya peserta seluruh peristiwa kemerdekaan
-B. pembuat aturan kelas IV
-C. penyampai gagasan dasar negara dalam sidang
-D. pencetak semua buku Pancasila masa kini
+**Kunci: C.** Pidato tersebut membahas dasar yang diperlukan bagi negara Indonesia merdeka; bukan satu-satunya tahap perumusan.
 
-**Kunci: C.** Sumber mengaitkan Sukarno dengan penyampaian gagasan, tanpa menyatakan semua pekerjaan dan semua peristiwa dilakukan olehnya sendiri.
+## 19. Mudah — ID 70552
 
-## 19. Mudah
+Pada kartu Piagam Jakarta tercantum tanggal 22 Juni 1945. Kartu pengesahan UUD harus diberi tanggal ... .
 
-Piagam Jakarta dan pengesahan UUD 1945 mempunyai tanggal berbeda. Catatan yang tepat ialah ...
+- **A.** 17 Agustus 1945
+- **B.** 1 Juni 1945
+- **C.** 18 Agustus 1945
+- **D.** 22 Juni 1945
 
-A. Piagam Jakarta 18 Agustus; pengesahan UUD 22 Juni
-B. keduanya 17 Agustus 1945
-C. Piagam Jakarta 22 Juni 1945; pengesahan UUD 18 Agustus 1945
-D. keduanya 1 Juni 1945
+**Kunci: C.** Piagam Jakarta dan pengesahan UUD adalah dua tahap. PPKI mengesahkan UUD pada 18 Agustus 1945.
 
-**Kunci: C.** Dua tanggal menunjukkan tahap perumusan dan tahap pengesahan yang berbeda, sehingga tidak boleh saling ditukar.
+## 20. Mudah — ID 70554
 
-## 20. Mudah
+Guru meminta kelompok membuat garis waktu dari pidato dasar negara hingga pengesahan UUD. Hal utama yang harus tampak pada karya itu ialah ... .
 
-Kelas membuat linimasa kelahiran, perumusan, dan pengesahan dasar negara. Tujuan linimasa itu terutama untuk ...
+- **A.** urutan tokoh menurut panjang namanya
+- **B.** warna berbeda untuk setiap kelompok
+- **C.** urutan kejadian sesuai tanggalnya
+- **D.** banyak gambar tanpa keterangan waktu
 
-A. menentukan urutan giliran piket saja
-B. mengukur panjang sidang dari ukuran kartu
-C. memperlihatkan urutan tahap sejarah
-D. menentukan tokoh terpenting dari warna tinta
+**Kunci: C.** Linimasa menyajikan hubungan urutan peristiwa berdasarkan waktu.
 
-**Kunci: C.** Linimasa menempatkan peristiwa menurut waktunya. Warna dan ukuran kartu bukan ukuran peran tokoh atau lama sidang.
+## 21. Mudah — ID 70556
 
-## 21. Mudah
+Sebuah kartu berjudul “Piagam Jakarta” mencatat 22 Juni 1945. Apabila tanggal ini diambil dari penjelasan sejarah mengenai penyusunannya, apa arti tanggal tersebut?
 
-Pada kartu tertulis “Piagam Jakarta, 22 Juni 1945”. Keterangan 22 Juni 1945 menunjukkan ...
+- **A.** tanggal cetak semua salinan Piagam Jakarta
+- **B.** lama rapat berlangsung selama 22 hari
+- **C.** waktu peristiwa perumusan yang dicatat
+- **D.** tanggal lahir seluruh anggota panitia
 
-A. lama rapat selama 22 hari
-B. tanggal pencetakan semua salinan
-C. waktu peristiwa yang dicatat
-D. tanggal lahir semua perumus
+**Kunci: C.** Tanggal yang dipakai untuk peristiwa sejarah menunjukkan kapan kejadian berlangsung, bukan waktu semua salinan dicetak.
 
-**Kunci: C.** Tanggal diikuti tahun merupakan penanda waktu peristiwa, bukan jumlah hari atau keterangan pribadi seluruh perumus.
+## 22. Mudah — ID 70558
 
-## 22. Mudah
+Setelah peristiwa 17 Agustus 1945, pada 18 Agustus PPKI melakukan pengesahan UUD. Bagaimana hubungan waktu kedua peristiwa itu?
 
-Satu kartu menyebut Proklamasi 17 Agustus 1945, kartu lain pengesahan UUD 18 Agustus 1945. Keduanya ...
+- **A.** Keduanya terjadi pada tanggal 17 Agustus.
+- **B.** Pengesahan UUD terjadi sehari setelah Proklamasi.
+- **C.** Pengesahan UUD mendahului Proklamasi sehari.
+- **D.** Keduanya merupakan dua nama bagi peristiwa 22 Juni.
 
-A. terjadi pada 22 Juni
-B. peristiwa berbeda dengan tanggal berurutan
-C. peristiwa sama dengan dua nama
-D. selalu boleh diberi tanggal yang sama
+**Kunci: B.** Proklamasi pada 17 Agustus, pengesahan UUD pada 18 Agustus. Berjarak satu hari, keduanya tetap peristiwa berbeda.
 
-**Kunci: B.** Proklamasi dan pengesahan UUD merupakan dua peristiwa berbeda. Selisih satu hari tidak membuat keduanya menjadi satu peristiwa.
+## 23. Mudah — ID 70560
 
-## 23. Mudah
+Andi melihat nama Panitia Sembilan pada buku sejarah. Ia mengira jumlah sila Pancasila ada sembilan. Apa koreksinya?
 
-Panitia Sembilan adalah nama sebuah panitia. Angka sembilan dalam nama itu bukan jumlah sila Pancasila, sebab Pancasila terdiri atas ...
+- **A.** Panitia Sembilan adalah nama kelompok perumus; Pancasila mempunyai lima sila.
+- **B.** Panitia Sembilan berarti lima nama lembaga dan sembilan sila.
+- **C.** Pancasila baru memiliki sila setelah sembilan tahun.
+- **D.** Angka pada nama panitia sama dengan jumlah sila Pancasila.
 
-A. lima sila
-B. sembilan sila
-C. delapan belas sila
-D. tiga sila
+**Kunci: A.** Nama panitia bukan jumlah sila. Pancasila terdiri atas lima sila.
 
-**Kunci: A.** Jumlah sila Pancasila lima. Nama panitia tidak boleh dipakai untuk mengganti jumlah sila.
+## 24. Mudah — ID 70562
 
-## 24. Mudah
+Murid mencari informasi tentang isi dan tanggal pidato 1 Juni 1945. Bahan mana yang paling layak dijadikan titik awal?
 
-Seorang murid ingin memeriksa sejarah perumusan Pancasila. Bahan yang paling berkaitan ialah ...
+- **A.** poster hiasan tanpa keterangan tanggal
+- **B.** catatan lomba pidato kelas tahun ini
+- **C.** foto panggung tanpa keterangan peristiwa
+- **D.** sumber arsip atau penjelasan sejarah dari lembaga yang mencantumkan rujukan
 
-A. daftar harga alat tulis
-B. hasil lomba lari kelas
-C. tebakan berdasarkan warna poster
-D. arsip dan penjelasan lembaga sejarah yang dapat diperiksa
+**Kunci: D.** Sumber yang dapat ditelusuri dan berhubungan dengan pidato 1945 membantu memeriksa fakta sejarah.
 
-**Kunci: D.** Arsip serta penjelasan yang sumbernya jelas membantu memeriksa peristiwa sejarah; bahan lain tidak menjawab pertanyaan sejarah itu.
+## 25. Mudah — ID 70564
 
-## 25. Mudah
+Dalam kerja kelompok membuat pameran Pancasila, Rini mempunyai usul berbeda dari teman-temannya. Cara menerapkan nilai musyawarah adalah ... .
 
-Dalam cerita rekaan kelas, beberapa usul berbeda didengar sebelum keputusan bersama dibuat. Sikap teladan yang sedang dilatih ialah ...
+- **A.** langsung memilih karena suara Rini paling pelan
+- **B.** mendengarkan alasan Rini sebelum membahas keputusan
+- **C.** menuliskan keputusan sebelum semua usul dibaca
+- **D.** meminta Rini berganti usul tanpa menjelaskan alasan
 
-A. mengganti alasan dengan ejekan
-B. menghargai pendapat dan mencari kesepakatan
-C. menyamakan semua suara dengan pendapat ketua
-D. menolak usul yang belum pernah didengar
+**Kunci: B.** Musyawarah mengajak mendengar dan menimbang alasan sebelum mencapai keputusan bersama.
 
-**Kunci: B.** Contoh ini melatih penghargaan terhadap pendapat dan kesepakatan. Cerita rekaan tidak diklaim sebagai kutipan sidang sejarah.
+## 26. Mudah — ID 70566
 
-## 26. Mudah
+Judul “Para Perumus Pancasila” mengingatkan pengunjung bahwa sejarah kelahiran dan perumusan dasar negara melibatkan ... .
 
-Kelas menamai pameran “Mengenal Para Perumus Pancasila”. Kata para menunjukkan bahwa pameran membahas ...
+- **A.** satu orang yang menjalankan semua pekerjaan
+- **B.** sejumlah kartu tanpa nama
+- **C.** peristiwa yang hanya berlangsung sehari
+- **D.** sumbangan lebih dari satu tokoh
 
-A. hanya satu buku tanpa tokoh
-B. tanggal yang sama untuk semua peristiwa
-C. satu nama yang boleh menggantikan semua tokoh
-D. lebih dari satu tokoh perumus
+**Kunci: D.** Sejarah dasar negara merupakan rangkaian proses dengan kontribusi banyak tokoh dan lembaga.
 
-**Kunci: D.** Para merupakan penanda jamak pada manusia. Judul mengajak mengenali kontribusi beberapa tokoh, bukan menghapus peran selain satu orang.
+## 27. Mudah — ID 70568
 
-## 27. Mudah
+Kelas mendapat satu papan pajangan untuk seluruh kelompok. Agar kebutuhan bersama diperhatikan, apa yang sebaiknya dilakukan?
 
-Meneladani kepedulian pada kepentingan bangsa dapat dimulai di sekolah dengan ...
+- **A.** menggunakan semua ruang untuk karya ketua kelas
+- **B.** membagi tempat menurut siapa yang berbicara paling keras
+- **C.** membagi tempat setelah mengetahui ukuran karya setiap kelompok
+- **D.** membiarkan kelompok terakhir tidak memiliki tempat tanpa membahasnya
 
-A. menutup kesempatan teman yang berbeda latar
-B. mengutamakan keuntungan kelompok sendiri pada semua keputusan
-C. memikirkan kebutuhan bersama saat merencanakan kegiatan
-D. menganggap fasilitas bersama milik ketua saja
+**Kunci: C.** Memeriksa kebutuhan dan membahas pembagian membantu semua kelompok mendapatkan kesempatan menampilkan karya.
 
-**Kunci: C.** Kepedulian diwujudkan dengan mempertimbangkan kepentingan bersama dalam tindakan yang dekat dengan kehidupan murid.
+## 28. Mudah — ID 70570
 
-## 28. Mudah
+Dina menyiapkan gambar sejarah, Nino mengetik penjelasan, dan Tia membacakan hasil. Bagian nama pembuat di bawah poster sebaiknya ... .
 
-Tim pameran menulis nama pengusul asli dan nama pembaca usul pada bagian berbeda. Kebiasaan ini membantu ...
+- **A.** menulis nama Tia saja karena ia membacakan poster
+- **B.** menulis nama Nino sebagai pembuat gambar juga
+- **C.** mencantumkan sumbangan masing-masing sesuai pekerjaannya
+- **D.** menuliskan semua nama sebagai pembaca poster
 
-A. menganggap pembaca pasti pencipta semua usul
-B. menghilangkan nama pengusul tertulis
-C. menghargai kontribusi sesuai perannya
-D. menentukan kebenaran dari kerasnya suara
+**Kunci: C.** Penghargaan terhadap kerja bersama dilakukan dengan mencatat peran secara tepat.
 
-**Kunci: C.** Pencatatan peran yang tepat memberi pengakuan pada sumbangan orang yang mengusulkan maupun yang membacakan.
+## 29. Mudah — ID 70572
 
-## 29. Mudah
+Gambar Garuda pada sampul buku menunjukkan tema nasional. Untuk mengetahui tanggal lahir Pancasila, bagian mana yang masih perlu dibaca?
 
-Sebuah gambar burung Garuda dipakai sebagai hiasan sampul. Apakah gambar itu saja sudah menerangkan tanggal perumusan Pancasila?
+- **A.** ukuran gambar Garuda
+- **B.** keterangan sejarah beserta tanggal dan rujukannya
+- **C.** warna sampul buku
+- **D.** jumlah halaman kosong
 
-A. sudah, semua tanggal dapat ditebak dari warna
-B. belum, keterangan peristiwa dan sumber waktunya tetap diperlukan
-C. sudah, ukuran gambar menunjukkan tahunnya
-D. belum, karena gambar tidak boleh ada pada buku sejarah
+**Kunci: B.** Ilustrasi mendukung tema, tetapi tanggal sejarah memerlukan keterangan dan sumber yang menunjang.
 
-**Kunci: B.** Lambang pada sampul tidak menggantikan keterangan peristiwa dan sumber sejarah. Gambar tetap boleh mendukung penyajian.
+## 30. Mudah — ID 70574
 
-## 30. Mudah
+Setelah membaca proses perumusan dasar negara, guru mengajak siswa memilih cara kerja untuk pameran kelas. Pilihan yang mencerminkan penghargaan terhadap proses bersama ialah ... .
 
-Pesan pameran adalah “Mempelajari proses bersama, lalu menerapkan nilainya”. Kegiatan yang paling sesuai ialah ...
+- **A.** memilih rencana ketua tanpa melihat usul lain
+- **B.** menutup pembicaraan ketika ada pendapat berbeda
+- **C.** menimbang usul semua anggota dan mencatat hasil kesepakatan
+- **D.** membagi tugas tanpa memberi kesempatan anggota memahami tujuan
 
-A. menghafal tanggal sambil menutup suara teman
-B. menghapus proses sejarah agar poster cepat selesai
-C. membaca urutan sejarah dan memberi kesempatan semua anggota menyumbang
-D. menyalin nama tokoh tanpa memeriksa ejaan
+**Kunci: C.** Kepedulian bersama dan penghargaan terhadap pendapat diterapkan lewat diskusi yang terbuka, bukan penyeragaman paksa.
 
-**Kunci: C.** Tujuan memuat dua bagian: memahami proses dan menerapkan nilai dalam kerja bersama. Keduanya dapat dilakukan dalam kegiatan tersebut.
+## 31. Sedang — ID 37102
 
-## 31. Sedang
+Empat anak menjalankan doa menurut agama dan kepercayaannya masing-masing sebelum membuat poster bersama. Apa nilai yang tampak dari kegiatan itu?
 
-Sebelum diskusi, empat anak berdoa menurut agama dan kepercayaannya masing-masing. Setelah itu mereka mengerjakan poster bersama. Pernyataan mana sesuai dua kegiatan itu?
+- **A.** kerja bersama baru sah jika cara doa disamakan
+- **B.** tujuan kelompok harus berbeda bagi setiap keyakinan
+- **C.** penghormatan keyakinan dapat berjalan bersama kerja sama
+- **D.** orang yang tidak menjelaskan doanya tidak boleh mengusulkan ide
 
-A. kerja sama baru mungkin jika semua doa harus diseragamkan
-B. poster hanya boleh dibuat oleh satu cara berdoa yang dipilih ketua
-C. menghormati cara berdoa yang berbeda dapat berjalan bersama kerja sama
-D. berdoa berbeda berarti tujuan posternya tidak boleh sama
+**Kunci: C.** Perbedaan cara menjalankan keyakinan tidak menghalangi kerja sama pada tujuan umum. Kelompok tidak perlu menyeragamkan ibadah untuk menyusun poster.
 
-**Kunci: C.** Penghormatan keyakinan dan tujuan kegiatan umum dapat berlangsung bersama. Tidak ada kebutuhan menyeragamkan ibadah untuk membuat poster kelompok.
+## 32. Sedang — ID 37104
 
-## 32. Sedang
+Tangan Rina diperban dan guru meminta ia tidak mengangkat kursi. Ia memilih mencatat alat yang digunakan kelompok. Bagaimana peran Rina dinilai?
 
-Rina menyetujui tujuan kelompok membersihkan kelas, tetapi tangannya sedang diperban sehingga ia tidak boleh mengangkat kursi. Guru memperbolehkannya mencatat alat yang dikembalikan. Penilaian mana tepat?
+- **A.** tidak termasuk kerja sama karena tidak mengangkat benda
+- **B.** tetap merupakan kontribusi jika catatan itu membantu kegiatan kelompok
+- **C.** harus diganti dengan tugas yang sama beratnya seperti teman lain
+- **D.** cukup dicatat namanya meski ia belum mengerjakan peran apa pun
 
-A. mencatat alat tidak berkaitan dengan kerja kelompok sama sekali
-B. peran berbeda tetap memberi kontribusi sesuai keadaan
-C. semua anak harus diberi tugas mengangkat agar tampak sama
-D. Rina tidak ikut gotong royong karena tidak mengangkat kursi
+**Kunci: B.** Kerja sama tidak harus memakai tenaga atau tugas yang sama. Catatan alat adalah kontribusi nyata dan sesuai batas keadaan Rina.
 
-**Kunci: B.** Kontribusi dapat berupa pekerjaan yang berbeda, selama mendukung tujuan dan sesuai kemampuan. Larangan mengangkat perlu dihormati; kesamaan tugas bukan syarat satu-satunya keterlibatan.
+## 33. Sedang — ID 37106
 
-## 33. Sedang
+Kelompok sepakat membagi peran setelah Nala selesai beribadah. Sementara itu, Rafi menyusun kertas di meja tanpa menetapkan siapa memakai apa. Bagaimana tindakannya terhadap kesepakatan?
 
-Kelompok sepakat menunggu Nala selesai ibadah sebelum mulai membagikan peran. Rafi sudah menyiapkan kertas sementara menunggu. Tindakan Rafi ...
+- **A.** Rafi sudah boleh memutuskan semua tugas karena ia menyiapkan kertas
+- **B.** persiapan itu dapat dilakukan tanpa mengurangi kesempatan Nala memilih peran
+- **C.** Nala otomatis mendapat tugas terakhir karena belum datang
+- **D.** semua persiapan harus dibatalkan meski pembagian peran belum dimulai
 
-A. pasti membatalkan kesepakatan karena semua gerakan harus berhenti
-B. dapat mendukung persiapan tanpa mengambil kesempatan Nala memilih peran
-C. mengubah menunggu menjadi izin menetapkan semua peran sendiri
-D. membuktikan Nala harus menerima peran terakhir tanpa pendapat
+**Kunci: B.** Menyusun bahan bukan membagi peran. Rafi tetap dapat menyiapkan pekerjaan, selama pembagian menunggu Nala sesuai kesepakatan.
 
-**Kunci: B.** Menyiapkan bahan tidak sama dengan membagi peran yang sengaja ditunda. Rafi dapat membantu persiapan sambil tetap menjaga kesempatan Nala saat pembagian dimulai.
+## 34. Sedang — ID 37108
 
-## 34. Sedang
+Dua usul karya membutuhkan jenis kertas berbeda. Satu jenis sudah tersedia, jenis lain harus diperoleh. Mengapa kelompok perlu memeriksa persediaan sebelum memilih?
 
-Dua usul kegiatan membutuhkan biaya berbeda. Sebelum menentukan pilihan, kelas perlu mengetahui biaya dan bahan yang sudah tersedia. Mengapa?
+- **A.** agar keputusan mempertimbangkan kebutuhan dan kemungkinan pelaksanaan
+- **B.** agar pemilik kertas terbanyak otomatis memilih jadwal
+- **C.** agar gagasan yang memerlukan bahan baru selalu ditolak tanpa alasan
+- **D.** agar anggota tidak perlu menjelaskan tujuan usulnya
 
-A. agar keputusan mempertimbangkan kemungkinan pelaksanaan, bukan kesukaan saja
-B. agar pemilik barang terbanyak boleh memutus tanpa diskusi
-C. agar usul yang paling mahal otomatis harus menang
-D. agar alasan yang berbeda tidak perlu didengar
+**Kunci: A.** Persediaan membantu menilai apakah rencana dapat dijalankan. Bukan berarti bahan yang ada atau biaya saja menentukan semua keputusan; alasan dan tujuan tetap perlu didiskusikan.
 
-**Kunci: A.** Keputusan bersama memerlukan informasi yang berhubungan dengan tujuan dan sumber daya. Memeriksa biaya tidak berarti mengutamakan yang paling mahal atau memberi kekuasaan kepada pemilik barang.
+## 35. Sedang — ID 37110
 
-## 35. Sedang
+Dalam permainan toko kelas, Rafi mendapat satu kupon lebih dari jumlah yang semestinya. Tidak ada yang melihat. Ia mengembalikannya. Apa makna tindakannya?
 
-Rafi mengembalikan uang kembalian berlebih kepada penjaga kantin, walaupun tidak ada teman yang melihat. Kesimpulan yang paling sesuai ialah ...
+- **A.** mengembalikan kupon hanya berguna jika petugas menegur
+- **B.** tetap jujur walau kesalahan pembagian tidak diketahui orang lain
+- **C.** kupon lebih dapat dianggap hadiah tanpa keterangan
+- **D.** kebaikan baru berarti setelah diumumkan kepada semua teman
 
-A. tindakan baik hanya bernilai jika diumumkan lebih dahulu
-B. tindakan jujur tetap dilakukan meskipun teman tidak menyaksikan
-C. uang berlebih otomatis menjadi hadiah bagi pembeli
-D. pengembalian uang hanya perlu jika penjaga kantin menegur lebih dahulu
+**Kunci: B.** Kupon tambahan bukan hak Rafi. Mengembalikannya menunjukkan kejujuran yang tidak bergantung pada pengawasan atau pengumuman.
 
-**Kunci: B.** Rafi mengembalikan uang yang bukan haknya meskipun tidak ada teman menyaksikan. Teks tidak menunggu syarat penjaga harus menegur dahulu atau tindakan diumumkan lebih dahulu. Kembalian berlebih juga tidak dinyatakan sebagai hadiah.
+## 36. Sedang — ID 37112
 
-## 36. Sedang
+Dalam proyek kelas, anggota memilih bahasa Indonesia agar semua memahami penjelasan. Beberapa anggota tetap memakai bahasa daerah di rumah. Apa kesimpulan tepat?
 
-Kelompok memakai bahasa Indonesia saat berdiskusi karena ada anggota yang belum memahami bahasa daerah beberapa teman. Di rumah mereka tetap dapat memakai bahasa keluarga. Sikap itu ...
+- **A.** pilihan bahasa diskusi menetapkan larangan memakai bahasa daerah di rumah
+- **B.** anggota harus mempunyai asal keluarga sama agar diskusi berjalan
+- **C.** logat yang berbeda menjadi alasan mengurangi giliran bicara
+- **D.** bahasa Indonesia membantu kerja sama tanpa menghilangkan bahasa keluarga
 
-A. membuktikan bahasa daerah dilarang pada semua tempat
-B. memaksa semua anggota mempunyai asal keluarga sama
-C. menentukan nilai seseorang dari satu logat
-D. memakai bahasa bersama untuk komunikasi tanpa meniadakan bahasa keluarga
+**Kunci: D.** Bahasa Indonesia berfungsi sebagai sarana persatuan dan komunikasi bersama. Bahasa daerah serta keluarga tetap patut dihargai.
 
-**Kunci: D.** Pilihan bahasa dalam diskusi membantu semua memahami isi. Penggunaan bahasa persatuan pada konteks itu tidak berarti menolak bahasa daerah atau menuntut kesamaan asal.
+## 37. Sedang — ID 37114
 
-## 37. Sedang
+Kelompok Tia memperoleh waktu sepuluh menit untuk memakai alat. Tia datang ketika tersisa tiga menit, sementara kelompok berikutnya sudah menunggu. Langkah yang menjaga hak semua ialah ...
 
-Tia datang terlambat ketika giliran memakai komputer kelompoknya hampir habis. Aturan awal memberi setiap kelompok sepuluh menit dan kelompok lain sudah menunggu. Tanggapan yang menjaga kesepakatan ialah ...
+- **A.** memakai sisa tiga menit dan membicarakan tambahan waktu tanpa mengambil giliran berikutnya
+- **B.** memulai sepuluh menit baru karena Tia baru datang
+- **C.** menyerahkan tiga menit kepada kelompok berikutnya dan mencatat Tia sudah mencoba
+- **D.** meminta kelompok berikutnya menunggu tanpa persetujuan sampai Tia selesai
 
-A. memakai sisa waktu kelompoknya dan membicarakan giliran tambahan tanpa mengambil hak tunggu kelompok berikutnya
-B. menganggap keterlambatan satu orang menghapus semua aturan giliran
-C. memulai sepuluh menit baru seketika tanpa menanyakan kelompok lain
-D. mencatat bahwa kelompok berikutnya sudah memakai meskipun belum
+**Kunci: A.** Giliran semula tetap berlaku. Kebutuhan Tia dapat dibicarakan untuk kesempatan tambahan, tetapi waktu kelompok lain tidak boleh diambil sepihak.
 
-**Kunci: A.** Sisa waktu kelompok tetap mengikuti kesepakatan. Kebutuhan tambahan dapat dibicarakan melalui jalur yang tidak sepihak menyingkirkan kelompok yang menunggu.
+## 38. Sedang — ID 37116
 
-## 38. Sedang
+Nala mengusulkan kegiatan A dan Rafi B. Setelah menimbang alasan, kelompok sepakat mencoba B terlebih dahulu lalu mengevaluasi hasil. Nala membantu menyiapkan bahan. Apa yang terlihat?
 
-Nala mengusulkan permainan A, Rafi permainan B. Setelah mendengar alasan, mereka sepakat mencoba B dahulu lalu mengevaluasi. Nala tetap membantu menyiapkan alat. Sikap Nala menunjukkan ...
+- **A.** Nala harus menghapus catatan usul A dari laporan
+- **B.** Nala bebas mengubah urutan kegiatan tanpa memberi tahu kelompok
+- **C.** menjalankan keputusan bersama tanpa kehilangan kesempatan menyampaikan pendapat saat evaluasi
+- **D.** Nala tidak lagi berhak mengevaluasi pilihan B
 
-A. persetujuannya memberi hak mengubah jadwal tanpa pemberitahuan
-B. harus berpura-pura bahwa ia tidak pernah mengusulkan A
-C. dapat menjalankan kesepakatan meskipun usul awalnya berbeda
-D. tidak boleh menyampaikan alasan baru saat evaluasi nanti
+**Kunci: C.** Persetujuan pada rencana B tidak menghapus usul awal Nala. Ia dapat menjalankan kesepakatan sekarang dan tetap memberi masukan saat evaluasi yang disepakati.
 
-**Kunci: C.** Menjalankan keputusan tidak mengharuskan menghapus riwayat pendapat. Evaluasi tetap memberi ruang menilai hasil sesuai kesepakatan, sementara persiapan bersama dapat dilaksanakan sekarang.
+## 39. Sedang — ID 37118
 
-## 39. Sedang
+Rina memperbaiki sampul buku dan Beni membuat ilustrasi. Rina memperoleh selotip, Beni pensil warna. Apakah pembagian berbeda jenis ini pasti tidak adil?
 
-Dua siswa mendapat bahan berbeda: satu sedang memperbaiki sampul buku, satu menggambar. Yang pertama menerima selotip, yang kedua pensil warna. Mengapa ini belum otomatis tidak adil?
+- **A.** tidak; perlu melihat apakah tiap alat sesuai kebutuhan tugas
+- **B.** ya; setiap anggota harus menerima benda yang sama persis
+- **C.** ya; tugas gambar selalu lebih penting sehingga semua alat untuk Beni
+- **D.** tidak; yang menentukan hanya banyaknya benda, bukan kebutuhan
 
-A. jenis bahan dapat disesuaikan dengan kebutuhan tugas yang berbeda
-B. pemilik tugas menggambar pasti lebih berharga daripada yang lain
-C. adil selalu berarti setiap orang menerima benda yang sama persis
-D. perbedaan benda membuktikan salah satu tidak mendapat kesempatan
+**Kunci: A.** Keadilan tidak selalu berarti benda sama. Selotip mendukung pekerjaan memperbaiki sampul, sedangkan pensil warna mendukung ilustrasi; keduanya perlu kesempatan menyelesaikan tugas.
 
-**Kunci: A.** Kesesuaian kebutuhan merupakan bagian pertimbangan adil. Menilai pembagian perlu melihat apakah masing-masing dapat menjalankan tugas, bukan hanya apakah nama bendanya sama.
+## 40. Sedang — ID 37120
 
-## 40. Sedang
+Kelompok ingin membantu merapikan koleksi buku kelas. Usul pertama berfoto sambil memegang buku, usul kedua memeriksa susunan yang perlu dirapikan lalu bekerja. Jika tujuan utamanya membantu, rencana mana lebih tepat?
 
-Kelas ingin membantu perpustakaan. Usul pertama hanya mengambil foto semua anak memegang buku, usul kedua mencatat kebutuhan pustakawan lalu membantu sesuai arahan. Jika tujuannya bantuan yang nyata, langkah mana lebih kuat?
+- **A.** mengambil foto setiap anak sebelum tugas dimulai lalu menutup kegiatan
+- **B.** mencatat jumlah foto sebagai jumlah buku yang telah dirapikan
+- **C.** memilih nama kelompok yang berfoto paling lama sebagai satu-satunya hasil
+- **D.** memeriksa kebutuhan susunan buku dan menyelesaikan pekerjaan yang diperlukan
 
-A. menulis nama semua anak tanpa memastikan kegiatan dilakukan
-B. menganggap semua buku sudah rapi setelah difoto
-C. menghitung banyak foto sebagai satu-satunya hasil bantuan
-D. memeriksa kebutuhan lalu mengerjakan bantuan yang sesuai
+**Kunci: D.** Foto dapat menjadi dokumentasi, tetapi pekerjaan nyata perlu diperiksa. Rencana yang menanggapi kebutuhan dan benar-benar merapikan koleksi memenuhi tujuan bantuan.
 
-**Kunci: D.** Bukti bantuan berkaitan dengan kebutuhan yang ditangani serta pekerjaan yang benar-benar dilakukan. Dokumentasi bisa berguna, tetapi tidak menggantikan tindakan sesuai tujuan.
+## 41. Sedang — ID 37122
 
-## 41. Sedang
+Beni berkata, “Bahan untuk usul Rina belum ada. Bagaimana kalau memakai kertas yang tersisa?” Rina merasa usulnya ditolak. Penilaian yang tepat ialah ...
 
-Dalam diskusi, Beni menyanggah usul Rina karena bahan yang dibutuhkan belum tersedia. Ia menjelaskan dengan sopan dan menawarkan bahan pengganti. Perbuatan Beni ...
+- **A.** Beni setuju pada seluruh usul karena berbicara sopan
+- **B.** Beni dapat menyanggah kelayakan usul sambil tetap menghargai Rina
+- **C.** Rina kehilangan kesempatan menanggapi setelah Beni memberi alternatif
+- **D.** kritik terhadap bahan selalu berarti merendahkan orang yang mengusulkan
 
-A. membuat Rina tidak berhak memberi tanggapan berikutnya
-B. dapat menghargai Rina sambil mengkritik kelayakan usul
-C. harus dianggap setuju karena nada bicaranya sopan
-D. pasti merendahkan Rina hanya karena tidak setuju
+**Kunci: B.** Alasan Beni berkaitan dengan bahan dan alternatif, bukan sifat pribadi Rina. Menanggapi gagasan dengan sopan tidak mengharuskan persetujuan pada setiap usul.
 
-**Kunci: B.** Menghargai orang tidak berarti harus menyetujui semua gagasan. Alasan tentang bahan dan alternatif berkaitan dengan usul, sedangkan nada sopan menjaga hubungan antaranggota.
+## 42. Sedang — ID 37124
 
-## 42. Sedang
+Ketua mencatat empat nama pada daftar diskusi. Salah satu anggota belum bicara. Sebelum mengatakan semua sudah didengar, apa yang perlu diperiksa?
 
-Ada murid belum memperoleh giliran bicara meskipun namanya ada pada daftar. Ketua berkata semua sudah didengar karena daftar lengkap. Pemeriksaan yang lebih tepat ialah ...
+- **A.** apakah nama ketua ditulis paling awal
+- **B.** apakah daftar berisi empat baris dengan panjang sama
+- **C.** apakah seluruh anggota mempunyai pendapat yang sama
+- **D.** apakah tiap anggota benar-benar memperoleh kesempatan menyampaikan pendapat
 
-A. menganggap nama tertulis sama dengan sudah berbicara
-B. mengulang hanya pendapat ketua karena paling mudah dicatat
-C. menghapus nama yang belum bicara agar catatan selesai
-D. mencocokkan daftar dengan kesempatan bicara yang benar-benar terjadi
+**Kunci: D.** Daftar nama hanya menunjukkan siapa yang tercatat. Pelaksanaan perlu diperiksa berdasarkan kesempatan nyata, bukan jumlah baris atau kesamaan isi pendapat.
 
-**Kunci: D.** Daftar merupakan rencana atau catatan, bukan otomatis bukti pelaksanaan. Kesempatan nyata perlu diperiksa agar tidak ada suara yang terlewat.
+## 43. Sedang — ID 70576
 
-## 43. Sedang
+Dalam draf poster tertulis “1 Juni 1945: PPKI mengesahkan UUD 1945.” Bagaimana pasangan tanggal dan peristiwa seharusnya diperbaiki?
 
-Judul poster “Pancasila selesai disahkan pada 1 Juni 1945” mencampur tahap kelahiran dan pengesahan. Koreksi yang sesuai ialah ...
+- **A.** 1 Juni: pidato Sukarno di BPUPK; 18 Agustus: pengesahan UUD oleh PPKI.
+- **B.** 1 Juni: pengesahan UUD oleh PPKI; 18 Agustus: pidato Sukarno di BPUPK.
+- **C.** 1 Juni: Piagam Jakarta; 22 Juni: pengesahan UUD oleh PPKI.
+- **D.** 17 Agustus: pidato Sukarno; 18 Agustus: Piagam Jakarta.
 
-A. 1 Juni menandai kelahiran; rumusan pada Pembukaan UUD disahkan 18 Agustus
-B. 1 Juni dan 18 Agustus pasti peristiwa yang sama
-C. pengesahan diganti menjadi 22 Juni tanpa memeriksa peristiwanya
-D. semua tanggal dihapus karena proses tidak penting
+**Kunci: A.** Tanggal 1 Juni menandai pidato dasar negara; pengesahan UUD oleh PPKI berlangsung 18 Agustus. Dua tahap perlu dicatat terpisah.
 
-**Kunci: A.** Pembedaan kelahiran, perumusan dan pengesahan menjaga urutan sejarah. Penggantian satu tanggal tanpa membaca peristiwa dapat menimbulkan kekeliruan baru.
+## 44. Sedang — ID 70578
 
-## 44. Sedang
+Empat kartu sejarah belum diberi tanggal: K pengesahan UUD, L pidato Sukarno tentang dasar negara, M Proklamasi, N Piagam Jakarta. Urutan berdasarkan waktu pada 1945 ialah ... .
 
-Kartu A: pidato 1 Juni; B: Piagam Jakarta 22 Juni; C: pengesahan UUD 18 Agustus. Semua tahun 1945. Urutan A–C–B perlu diperbaiki menjadi ...
+- **A.** L–N–M–K
+- **B.** L–M–N–K
+- **C.** N–L–K–M
+- **D.** M–K–L–N
 
-A. A–B–C
-B. C–B–A
-C. B–A–C
-D. C–A–B
+**Kunci: A.** Urutan tanggal: 1 Juni (L), 22 Juni (N), 17 Agustus (M), 18 Agustus (K).
 
-**Kunci: A.** B terjadi sesudah A dan sebelum C. Menempatkan Agustus sebelum akhir Juni tidak mengikuti waktu peristiwanya.
+## 45. Sedang — ID 70580
 
-## 45. Sedang
+Di sudut foto pada buku tertulis “Peristiwa 1 Juni 1945”; pada halaman hak cipta tertulis “Terbitan 2024”. Bagaimana kedua tahun itu digunakan dalam pameran?
 
-Buku dicetak pada 2024 dan menceritakan sidang pada 1945. Mengapa kedua tahun tidak otomatis bertentangan?
+- **A.** 1945 menerangkan waktu peristiwa; 2024 menerangkan penerbitan buku.
+- **B.** Peristiwa terjadi 2024 karena buku dicetak tahun itu.
+- **C.** Tahun 1945 harus menjadi tanggal pencetakan buku.
+- **D.** Salah satu tahun harus dihapus karena keduanya tidak mungkin benar.
 
-A. tahun cetak dan tahun peristiwa menyatakan hal berbeda
-B. semua buku yang baru pasti menceritakan peristiwa baru
-C. tahun cetak selalu lebih penting daripada isi sejarah
-D. tahun peristiwa berubah saat buku dicetak ulang
+**Kunci: A.** Tahun terbit karya dan tahun kejadian berfungsi berbeda. Buku yang diterbitkan 2024 dapat membahas peristiwa 1945.
 
-**Kunci: A.** Satu tahun menandai penerbitan, satu lagi kejadian yang dibahas. Buku baru dapat menjelaskan peristiwa lama.
+## 46. Sedang — ID 70582
 
-## 46. Sedang
+Seorang penyunting menulis bahwa Pancasila menjadi rumusan final seluruhnya melalui pidato satu orang pada 1 Juni. Mengapa rincian 22 Juni dan 18 Agustus penting ditambahkan?
 
-Kelompok menulis “Sukarno berpidato pada 1 Juni, maka semua tahap penyusunan dilakukan Sukarno sendiri.” Bagian simpulan yang belum didukung ialah ...
+- **A.** Kedua tanggal membuktikan pidato 1 Juni tidak pernah terjadi.
+- **B.** Keduanya menunjukkan seluruh proses dilakukan satu tokoh yang sama tanpa panitia.
+- **C.** Kedua tanggal menunjukkan tahap lanjutan perumusan dan pengesahan yang melibatkan lembaga berbeda.
+- **D.** Keduanya menandai peristiwa yang tidak terkait dengan dasar negara.
 
-A. pidato merupakan bagian dari proses
-B. Sukarno berpidato pada 1 Juni
-C. semua tahap dilakukan satu orang saja
-D. ada pidato yang dibahas
+**Kunci: C.** Pidato, Piagam Jakarta, dan pengesahan UUD merupakan rangkaian proses. Pencatatan tahap lanjutan menghindari pengabaian kontribusi panitia dan PPKI.
 
-**Kunci: C.** Informasi tentang satu kontribusi tidak membuktikan bahwa seluruh proses tanpa sumbangan pihak lain.
+## 47. Sedang — ID 70584
 
-## 47. Sedang
+Satu buku menggunakan BPUPK dan buku lain menggunakan BPUPKI untuk sidang tempat Sukarno berpidato pada 1 Juni. Kedua buku menjelaskan badan yang sama. Apa cara menuliskan isi pameran?
 
-Teks sumber memakai BPUPK, sedangkan buku pendamping menjelaskan singkatan BPUPKI untuk badan yang sama dalam pembahasan tersebut. Langkah belajar yang tepat ialah ...
+- **A.** Buat dua peristiwa 1 Juni karena singkatannya berbeda.
+- **B.** Gunakan satu bentuk singkatan yang dijelaskan lengkap dan nyatakan bahwa sumber lain memakai penyebutan berbeda.
+- **C.** Ubah nama lembaga menjadi PPKI untuk menghindari perbedaan.
+- **D.** Hapus seluruh keterangan mengenai sidang.
 
-A. menggandakan setiap peristiwa karena singkatannya berbeda
-B. memeriksa penjelasan nama dan konteks, bukan langsung menyimpulkan dua peristiwa berbeda
-C. menghapus tanggal pada kedua sumber
-D. memilih singkatan yang lebih panjang tanpa membaca
+**Kunci: B.** Perbedaan penyebutan tidak otomatis berarti dua badan atau peristiwa. Penjelasan lengkap membantu pembaca memahami konteks.
 
-**Kunci: B.** Perbedaan bentuk penyebutan dapat diperiksa melalui keterangan nama dan konteks. Singkatan berbeda saja tidak menentukan peristiwa berbeda.
+## 48. Sedang — ID 70586
 
-## 48. Sedang
+Beni memiliki foto pameran sejarah tahun 2018 dan salinan arsip yang diperlihatkan pada pameran tersebut. Mana cara menuliskan sumber yang paling jelas?
 
-Poster memuat tanggal benar tetapi urutan dipilih berdasarkan panjang nama tokoh. Apa yang perlu diperbaiki agar menjadi linimasa?
+- **A.** Sebut kedua benda sebagai foto langsung sidang tahun 1945.
+- **B.** Bedakan foto pameran modern dengan salinan arsip peristiwa sejarah yang dipamerkan.
+- **C.** Sebut semua salinan sebagai benda yang dibuat pada tahun 2018 tanpa memeriksa asalnya.
+- **D.** Gunakan satu tanggal terbaru untuk semua peristiwa pada kedua benda.
 
-A. jumlah gambar tanpa melihat tanggal
-B. susunan peristiwa menurut waktunya
-C. semua tanggal agar sama dengan panjang nama
-D. warna nama yang paling panjang saja
+**Kunci: B.** Foto pameran merekam kegiatan pameran; salinan arsip merujuk dokumen yang memiliki asal sendiri. Keterangan sumber harus membedakan keduanya.
 
-**Kunci: B.** Linimasa membutuhkan urutan waktu. Tanggal yang benar belum menjamin susunan benar bila dasar pengurutannya berbeda.
+## 49. Sedang — ID 70588
 
-## 49. Sedang
+Nara menemukan satu tanggal pada poster timnya tidak sesuai sumber. Setelah kelompok memeriksa rujukan bersama, ia bersedia memperbaikinya. Sikap apa yang ditunjukkan?
 
-Saat membuat pameran, Nara memperbaiki tanggal yang salah setelah kelompok memeriksa sumber. Tindakan ini menunjukkan ...
+- **A.** menganggap seluruh pendapat awalnya harus selalu ditolak
+- **B.** mengabaikan sumber karena ia sudah membuat poster
+- **C.** mengutamakan kecepatan daripada ketepatan
+- **D.** mengutamakan ketepatan hasil bersama dan bersedia menerima koreksi
 
-A. bahwa Nara tidak boleh memberi usul berikutnya
-B. bahwa setiap pendapat awal harus dihapus semuanya
-C. bahwa sumber tidak diperlukan lagi
-D. kesediaan mengutamakan ketepatan bersama daripada mempertahankan kekeliruan
+**Kunci: D.** Kesediaan memperbaiki kesalahan yang terbukti membantu kepentingan bersama tanpa mengurangi hak Nara memberi usul.
 
-**Kunci: D.** Memperbaiki bagian yang keliru berdasarkan bukti membantu tujuan bersama. Itu tidak menghapus sumbangan yang sudah benar atau hak berpendapat selanjutnya.
+## 50. Sedang — ID 70590
 
-## 50. Sedang
+Dalam garis waktu, Proklamasi dan pengesahan UUD ditempatkan pada satu kotak bertanggal 17 Agustus. Apa perubahan yang membuat informasi lebih cermat?
 
-Tiga kartu menggunakan satu tanggal yang sama untuk pidato, Piagam Jakarta, dan pengesahan UUD. Sumber menunjukkan ketiganya terjadi pada waktu berbeda. Perbaikan utama ialah ...
+- **A.** Letakkan kedua peristiwa pada 18 Agustus karena dilakukan berdekatan.
+- **B.** Ganti keduanya dengan kartu Piagam Jakarta 22 Juni.
+- **C.** Pisahkan Proklamasi 17 Agustus dari pengesahan UUD 18 Agustus.
+- **D.** Pertahankan satu tanggal dan tambahkan nama PPKI pada Proklamasi.
 
-A. menyamakan nama semua lembaga
-B. mengubah warna ketiga kartu saja
-C. memisahkan tanggal sesuai masing-masing peristiwa
-D. memilih tanggal paling awal untuk ketiganya
+**Kunci: C.** Kedua peristiwa berlangsung berurutan dan mempunyai tindakan berbeda, sehingga pasangan tanggal serta peristiwa harus dipisah.
 
-**Kunci: C.** Penyederhanaan tidak boleh menghilangkan perbedaan waktu. Setiap peristiwa perlu dipasangkan dengan tanggalnya sendiri.
+## 51. Sedang — ID 70592
 
-## 51. Sedang
+Lina meringkas isi buku sejarah. Rafi hanya membacakan ringkasan Lina pada pameran. Catatan kontribusi yang sesuai ialah ... .
 
-Seorang teman menyampaikan ringkasan buku, teman lain membaca arsip yang dirujuk buku itu. Mengapa peran keduanya perlu dicatat berbeda?
+- **A.** Sumber sejarah dan seluruh ringkasan: Rafi karena ia membacakan.
+- **B.** Ringkasan dan pembacaan: buku sejarah itu sendiri.
+- **C.** Sumber sejarah: buku yang dirujuk; ringkasan: Lina; penyampaian: Rafi.
+- **D.** Sumber sejarah: Lina sebagai pelaku peristiwa 1945.
 
-A. pembaca arsip pasti pencipta peristiwa
-B. semua yang membacakan teks menjadi pengarangnya
-C. meringkas dan membaca sumber rujukan merupakan kegiatan berbeda
-D. peringkas pasti hadir dalam sidang 1945
+**Kunci: C.** Buku merupakan asal informasi, Lina menyusun ringkasan, dan Rafi menyampaikannya. Ketiganya tidak boleh dipertukarkan.
 
-**Kunci: C.** Membedakan peran membantu memahami asal informasi tanpa mengubah pembaca atau peringkas menjadi pelaku sejarah.
+## 52. Sedang — ID 70594
 
-## 52. Sedang
+Dua kelompok memilih isi pameran: satu ingin menampilkan garis waktu, satu ingin menjelaskan kontribusi tokoh. Waktu cukup untuk dua bagian singkat. Keputusan melalui musyawarah yang masuk akal ialah ... .
 
-Satu halaman membahas cara para tokoh mencari titik temu. Tugas yang paling berkaitan dengan maknanya ialah ...
+- **A.** memilih usul yang paling keras disampaikan tanpa membaca isinya
+- **B.** menghapus semua tokoh demi membuat garis waktu kosong
+- **C.** membahas kekuatan masing-masing usul dan merancang dua bagian yang saling melengkapi
+- **D.** membuat dua pameran sekaligus tanpa membagi waktu yang ada
 
-A. meminta hanya ketua membaca tanpa mendengar tanggapan
-B. menghapus semua perbedaan sebelum dibahas
-C. membandingkan alasan usul lalu mencari kebutuhan bersama dalam simulasi kelas
-D. menentukan pemenang dari jumlah huruf namanya
+**Kunci: C.** Linimasa dan penjelasan tokoh dapat saling melengkapi. Musyawarah menimbang alasan dan kemampuan pelaksanaan.
 
-**Kunci: C.** Simulasi menghubungkan pembahasan titik temu dengan keterampilan mendengar dan mencari kebutuhan bersama, bukan menyeragamkan pendapat tanpa alasan.
+## 53. Sedang — ID 70596
 
-## 53. Sedang
+Kelompok memperbaiki ejaan nama seorang tokoh setelah memeriksa sumber. Tanggal dan uraian peristiwa telah benar. Bagaimana laporan revisinya?
 
-Pada pembaruan poster, hanya ejaan nama yang dikoreksi; tanggal dan uraian peristiwa tetap. Laporan perubahan yang tepat ialah ...
+- **A.** Seluruh isi poster ditulis ulang karena semua tanggal salah.
+- **B.** Tanggal diganti, sedangkan ejaan nama tetap salah.
+- **C.** Ejaan nama diperbaiki, tanggal dan uraian peristiwa tetap.
+- **D.** Sumber dihapus karena nama sudah diperbaiki.
 
-A. poster tidak pernah diperiksa sebelumnya
-B. seluruh sejarah dibatalkan
-C. ejaan nama diperbaiki, isi waktu dan peristiwa tetap
-D. semua tanggal berubah
+**Kunci: C.** Laporan menyebut perubahan sebenarnya, tanpa menghapus rujukan atau mengganti informasi yang sudah benar.
 
-**Kunci: C.** Laporan perlu menyebut ruang perubahan yang sebenarnya. Koreksi ejaan tidak otomatis mengubah bagian lain yang tetap.
+## 54. Sedang — ID 70598
 
-## 54. Sedang
+Dua tulisan akan ditempel pada kartu berbeda: “menyusun Piagam Jakarta” dan “mengesahkan UUD 1945”. Pasangan lembaganya secara berurutan ialah ... .
 
-Panitia Sembilan merumuskan Piagam Jakarta; PPKI mengesahkan UUD pada tahap berikutnya. Mengapa satu nama lembaga tidak tepat dipasang pada semua kartu?
+- **A.** PPKI, lalu Panitia Sembilan
+- **B.** BPUPK, lalu panitia kelas
+- **C.** PPKI untuk keduanya
+- **D.** Panitia Sembilan, lalu PPKI
 
-A. semua singkatan boleh saling menggantikan
-B. nama lembaga hanya hiasan tanpa makna
-C. setiap peristiwa harus memiliki tahun berbeda
-D. tugas dan tahap kedua lembaga berbeda
+**Kunci: D.** Panitia Sembilan terkait Piagam Jakarta 22 Juni. PPKI mengesahkan UUD 18 Agustus.
 
-**Kunci: D.** Keterangan lembaga membantu menghubungkan tindakan dengan pelakunya. Peristiwa dalam satu rangkaian tetap dapat melibatkan lembaga berbeda.
+## 55. Sedang — ID 70600
 
-## 55. Sedang
+Kelompok membuat pameran dengan anggota yang mempunyai kebiasaan keluarga berbeda. Mereka menyepakati satu pembagian tugas yang dapat dipahami dan dijalankan semua. Mengapa ini mencerminkan persatuan?
 
-Kelas membahas persatuan sambil memberi ruang belajar bagi teman dari latar berbeda. Pernyataan yang mempertahankan keduanya ialah ...
+- **A.** Semua anggota harus meninggalkan kebiasaan keluarganya sebelum bekerja.
+- **B.** Persatuan berarti tidak ada teman yang boleh memberi pendapat berbeda.
+- **C.** Mereka bekerja menuju tujuan bersama tanpa menuntut semua kebiasaan keluarga menjadi sama.
+- **D.** Kerja bersama cukup dilakukan oleh satu anggota yang paling kuat.
 
-A. penghargaan berarti tidak pernah boleh bekerja sama
-B. persatuan mengharuskan semua keluarga mempunyai kebiasaan sama
-C. bekerja untuk tujuan bersama sambil menghargai perbedaan
-D. tujuan bersama membolehkan mengejek satu kelompok
+**Kunci: C.** Persatuan mendukung kerja sama untuk tujuan bersama sambil tetap menghargai latar yang berbeda.
 
-**Kunci: C.** Persatuan tidak menuntut penghapusan latar keluarga. Kerja bersama dapat dibangun dengan penghargaan terhadap perbedaan.
+## 56. Sedang — ID 70602
 
-## 56. Sedang
+Poster A menampilkan tiga tanggal dengan catatan rujukan yang dapat diperiksa. Poster B menampilkan tanggal sama tanpa menyebut sumber. Mengapa A lebih mudah ditelaah?
 
-Dua poster memuat peristiwa sama. Poster A mencantumkan sumber dan membedakan tiga tahap; B mencampur tahap tanpa rujukan. Untuk pemeriksaan awal, A lebih membantu karena ...
+- **A.** Rujukan otomatis menjamin semua bagian poster A benar.
+- **B.** Poster B pasti salah hanya karena tidak ada gambar.
+- **C.** Poster A tidak perlu diperiksa lagi oleh penyunting.
+- **D.** Pembaca dapat menelusuri asal tiap informasi, meskipun isi tetap perlu diperiksa.
 
-A. B tidak mungkin pernah diperbaiki
-B. setiap poster dengan sumber pasti bebas salah
-C. warna A pasti membuktikan semua isinya benar
-D. informasinya dapat ditelusuri dan tahapnya dibedakan
+**Kunci: D.** Rujukan memudahkan pemeriksaan, bukan jaminan mutlak. Ketepatan setiap informasi tetap dinilai.
 
-**Kunci: D.** Sumber dan pembedaan tahap memudahkan peninjauan, tanpa menjamin A mustahil memiliki kesalahan lain atau B tak dapat diperbaiki.
+## 57. Sedang — ID 70604
 
-## 57. Sedang
+Tiga kelompok menyalin isi tanggal sejarah dari buku yang sama ke tiga lembar pameran. Apakah tiga lembar itu menjadi tiga sumber mandiri?
 
-Kelompok menyalin tiga peristiwa dari satu buku ke tiga poster. Apakah tiga poster berarti tiga sumber sejarah mandiri?
+- **A.** Ya; jumlah sumber sama dengan jumlah lembar.
+- **B.** Ya; penulis nama berbeda berarti sejarahnya berasal dari arsip berbeda.
+- **C.** Tidak; ketiga lembar masih bertumpu pada satu asal informasi.
+- **D.** Tidak; karena semua salinan pasti tidak benar.
 
-A. tidak, sehingga buku itu pasti salah
-B. ya, setiap warna poster sumber mandiri
-C. tidak, ketiganya masih bertumpu pada satu sumber buku
-D. ya, jika pembacanya tiga orang
+**Kunci: C.** Jumlah salinan berbeda dari jumlah sumber asal. Mengetahui asal yang sama membantu menilai bukti tanpa otomatis menolak isinya.
 
-**Kunci: C.** Banyak salinan tidak sama dengan banyak asal informasi. Kesamaan sumber tidak membuat isinya otomatis salah, tetapi perlu dikenali.
+## 58. Sedang — ID 70606
 
-## 58. Sedang
+Ringkasan sejarah terdiri atas pidato 1 Juni, Piagam Jakarta 22 Juni, lalu pengesahan UUD 18 Agustus. Kata penghubung yang paling sesuai antara tahap kedua dan ketiga ialah ... .
 
-Pidato dan perumusan lebih dahulu dibahas, lalu pengesahan UUD. Kata penghubung yang sesuai untuk menyatakan urutan ialah ...
+- **A.** pada saat yang persis sama
+- **B.** sebelumnya
+- **C.** walaupun tanggalnya sama
+- **D.** kemudian
 
-A. sebaliknya pada waktu yang sama
-B. karena semua terjadi serentak
-C. tanpa hubungan waktu
-D. kemudian
+**Kunci: D.** Kemudian menunjukkan tahap sesudahnya, sesuai 22 Juni mendahului 18 Agustus.
 
-**Kunci: D.** Kemudian menandai tahap sesudahnya. Penghubung lain pada pilihan justru menyamakan waktu atau meniadakan hubungan yang dijelaskan.
+## 59. Sedang — ID 70608
 
-## 59. Sedang
+Kelas melakukan simulasi musyawarah untuk memahami cara menghargai perbedaan pendapat. Apa label yang tepat untuk foto kegiatan mereka?
 
-Murid hanya diminta mengenali makna teladan tokoh, bukan menirukan sidang secara persis. Kegiatan yang sesuai ialah ...
+- **A.** Foto asli sidang para perumus tahun 1945.
+- **B.** Salinan resmi pidato Sukarno tanggal 1 Juni.
+- **C.** Bukti setiap tokoh sejarah menggunakan cara yang tepat sama dengan murid.
+- **D.** Foto simulasi kelas untuk belajar musyawarah.
 
-A. menilai teladan dari banyaknya hiasan poster
-B. mengubah nama tokoh nyata tanpa penjelasan
-C. mengaku simulasi kelas adalah rekaman sidang asli
-D. berlatih mendengar alasan teman dan mencatat persetujuan kelompok
+**Kunci: D.** Simulasi masa kini membantu mempraktikkan nilai, tetapi tidak menjadi arsip sidang 1945.
 
-**Kunci: D.** Keterampilan sikap dapat dilatih melalui contoh masa kini. Simulasi tetap dibedakan dari arsip peristiwa yang benar-benar terjadi.
+## 60. Sedang — ID 70610
 
-## 60. Sedang
+Teman baru menanyakan arti kata pengesahan pada kartu 18 Agustus 1945. Jawaban yang sesuai konteks ialah ... .
 
-Tiga kartu sejarah benar, tetapi pembaca baru tidak tahu arti pengesahan. Tambahan yang paling membantu ialah ...
+- **A.** kegiatan memberi warna pada sampul poster
+- **B.** tahap ditetapkannya UUD oleh PPKI
+- **C.** tahap memilih ketua kelas melalui piket
+- **D.** jumlah hari yang diperlukan untuk membuat kartu sejarah
 
-A. perintah menghafal tanpa menjelaskan makna
-B. penjelasan sederhana tentang tahap ditetapkannya UUD oleh PPKI
-C. daftar harga cetak poster
-D. jumlah huruf tiap judul
+**Kunci: B.** Pada peristiwa 18 Agustus 1945, PPKI mengesahkan UUD. Penjelasan ini mengenalkan istilah sesuai konteks sejarahnya.
 
-**Kunci: B.** Kebutuhan pembaca adalah memahami istilah tahap sejarah. Penjelasan sederhana menjawab kebutuhan itu secara langsung.
+## 61. Sulit — ID 37162
 
-## 61. Sulit
+Tiga anggota perlu berdiskusi sepuluh menit penuh dengan semua hadir. Kartu waktu pada gambar menunjukkan kapan masing-masing tersedia. Ketua mengusulkan 08.10–08.20. Apa hasil pemeriksaan jadwal?
 
-Tiga anggota memerlukan diskusi utuh sepuluh menit, dengan semua hadir. Rina luang 08.00–08.15, Nala 08.10–08.25, Beni 08.00–08.25. 
-Ketua mengusulkan 08.10–08.20. Laporan mana tepat sebagai dasar memperbaiki jadwal secara bersama?
 
-A. sudah memenuhi jika dipindah ke 08.15–08.25
-B. belum memenuhi; waktu bersama hanya 08.00–08.10
-C. belum memenuhi; waktu bersama hanya 08.10–08.15
-D. sudah memenuhi pada 08.10–08.20
+![Ilustrasi soal](gambar/revisi-panc3-tindakan-061-v1.png)
 
-**Kunci: C.** Irisan ketiga rentang ialah 08.10–08.15, hanya lima menit. Usul ketua melewati batas Rina; jadwal 08.15–08.25 juga tidak diikuti Rina. Menghitung waktu luang tiap orang terpisah belum membuktikan sepuluh menit kebersamaan tersedia. Informasi yang tepat membantu mencari perubahan yang disepakati.
 
-## 62. Sulit
 
-Rafi perlu buku bercetakan besar; tiga teman lain dapat memakai cetakan kecil. Keempatnya perlu membaca bersama sekurangnya sepuluh menit, selesai paling lambat 09.25. Satu buku besar masih dipakai peminjam sah sampai 09.15; tiga buku kecil tersedia. Peminjam tidak bersedia mengakhiri lebih awal. 
-Rencana mana memberi akses sambil menjaga pinjaman lama?
+- **A.** sudah cukup jika pindah ke 08.15–08.25
+- **B.** belum cukup; waktu bersama hanya 08.00–08.10
+- **C.** belum cukup; ketiganya hanya sama-sama tersedia 08.10–08.15
+- **D.** sudah cukup pada 08.10–08.20
 
-A. semua mulai 09.20 dan berhenti 09.25 setelah buku besar kembali
-B. Rafi memakai buku besar 09.15–09.25; ketiga teman memakai buku kecil pada waktu itu
-C. semua mulai 09.10 dan berhenti 09.20 dengan buku besar yang sama
-D. semua mulai 09.05 dengan mengambil buku besar dari peminjam
+**Kunci: C.** Waktu paling awal ketika ketiganya tersedia adalah 08.10 karena Nala baru tersedia saat itu. Waktu bersama berakhir 08.15 karena Rina harus selesai. Irisannya lima menit; kelompok perlu mencari perubahan bersama, bukan mengambil waktu salah satu anggota.
 
-**Kunci: B.** Buku besar baru tersedia 09.15. Sampai 09.25 tersisa tepat sepuluh menit, sehingga Rafi dan tiga teman dapat membaca bersama dengan ukuran yang sesuai. Dua awal lebih dini mengambil masa pinjaman yang belum berakhir; mulai 09.20 hanya memberi lima menit.
+## 62. Sulit — ID 37164
 
-## 63. Sulit
+Rafi memerlukan buku bercetakan besar; tiga temannya dapat membaca buku cetakan kecil. Semua perlu membaca bersama sepuluh menit, selesai paling lambat 09.25. Buku cetakan besar dipinjam hingga 09.15 dan tidak dapat dikembalikan lebih awal. Tiga buku kecil tersedia. Rencana yang memenuhi kebutuhan semua ialah ...
 
-Ketua menyatakan semua usul sudah dicatat. Rekaman memperlihatkan Rina menyampaikan usul lisan, Nala menyerahkan usul tertulis dengan izin dibacakan, dan Beni belum mendapat giliran. Daftar hanya berisi Rina serta ketua yang membacakan tulisan Nala. Dua perbaikan mana paling sesuai agar kesempatan serta sumber usul dihargai?
+- **A.** semua mulai 09.20–09.25 agar buku sudah tersedia
+- **B.** Rafi memakai buku besar 09.15–09.25 dan ketiga teman membaca buku kecil pada waktu sama
+- **C.** semua mulai 09.10–09.20, termasuk Rafi memakai buku besar sejak awal
+- **D.** semua mulai 09.05 dengan meminta peminjam berhenti tanpa persetujuannya
 
-A. pengusul tulisan=ketua; Beni dicatat menyetujui
-B. pengusul tulisan=Nala; Beni diberi giliran
-C. pengusul tulisan=ketua; Beni diberi giliran
-D. pengusul tulisan=Nala; giliran Beni dianggap selesai
+**Kunci: B.** Buku besar tersedia mulai 09.15. Sampai batas 09.25 ada tepat sepuluh menit. Rafi memperoleh bahan yang dapat dibacanya, teman lain memakai buku kecil, dan hak peminjam lama tetap dihormati.
 
-**Kunci: B.** Usul tertulis tetap berasal dari Nala, bukan otomatis pembacanya. Beni yang belum memperoleh giliran tidak boleh dianggap sudah didengar. Kunci membenahi dua persoalan berbeda: kepengarangan dan kesempatan nyata.
+## 63. Sulit — ID 37166
 
-## 64. Sulit
+Catatan rapat: Rina menyampaikan usul; Nala menulis usul dan mengizinkan ketua membacakannya; Beni belum mendapat giliran. Daftar hasil hanya menulis Rina dan ketua. Dua perbaikan yang diperlukan adalah ...
 
-Ada klaim, “Setiap kelompok yang bekerja sama pasti mempunyai cara ibadah sama.” Contoh tandingan harus benar-benar memuat kerja sama DAN perbedaan cara ibadah. 
-Catatan mana cukup menjadi contoh tandingan?
+- **A.** pertahankan ketua sebagai pengusul tulisan dan beri Beni giliran
+- **B.** catat Nala sebagai pengusul tulisan dan beri Beni kesempatan menyampaikan usul
+- **C.** catat Nala sebagai pengusul tulisan tetapi anggap Beni sudah didengar
+- **D.** catat ketua sebagai pengusul tulisan dan Beni sebagai penyetuju
 
-A. dua kelompok beribadah dengan cara sama lalu merapikan halaman bersama
-B. dua kelompok merapikan halaman bersama dan tetap beribadah dengan cara berbeda
-C. dua kelompok duduk di halaman yang sama, sedangkan cara ibadahnya belum diketahui
-D. dua kelompok berbeda cara ibadah tetapi belum pernah melakukan pekerjaan bersama
+**Kunci: B.** Pembaca catatan bukan selalu pembuat usul. Nala tetap pengusulnya. Beni belum mendapat kesempatan nyata sehingga harus diberi giliran, bukan dicatat telah setuju.
 
-**Kunci: B.** Contoh tandingan perlu memenuhi kejadian bekerja sama tetapi tidak memenuhi akibat yang diklaim, yakni cara ibadah sama. Kunci menyediakan kedua bukti itu. Sama cara ibadah tidak membantah klaim; berbeda cara tanpa kerja sama belum menguji kelompok yang dimaksud; lokasi sama belum menjadi bukti dua hal tersebut.
+## 64. Sulit — ID 37168
 
-## 65. Sulit
+Seseorang menyatakan, “Kelompok yang bekerja bersama pasti beribadah dengan cara yang sama.” Peristiwa mana menunjukkan bahwa pernyataan itu tidak selalu benar?
 
-Lina membuat rancangan poster dan mengizinkan Rafi menjelaskan kepada kelompok. Rafi menambahkan satu saran warna lalu mempresentasikan gabungannya. Catatan menulis “seluruh rancangan dibuat Rafi”. Revisi mana mengakui dua kontribusi tanpa menghapus asal rancangan?
+- **A.** dua kelompok merapikan rak bersama dan memiliki cara ibadah sama
+- **B.** dua kelompok merapikan rak bersama, tetapi menjalankan ibadah dengan cara masing-masing yang berbeda
+- **C.** dua kelompok duduk berdekatan, tetapi belum pernah mengerjakan tugas bersama
+- **D.** dua kelompok beribadah berbeda, tetapi tidak ada informasi kegiatan bersama
 
-A. awal Lina; tambahan warna dan penyampaian Rafi
-B. seluruh rancangan Lina; saran Rafi dianggap tidak ada
-C. seluruh rancangan Rafi karena penyampai selalu menjadi satu-satunya pembuat
-D. rancangan awal Rafi; Lina hanya mendengar
+**Kunci: B.** Contoh tandingan perlu menunjukkan kerja sama sekaligus perbedaan cara ibadah. Merapikan rak bersama memenuhi kerja sama, sementara ibadah berbeda membantah anggapan bahwa mereka harus sama.
 
-**Kunci: A.** Izin menjelaskan tidak memindahkan pencipta rancangan awal. Saran warna Rafi tetap kontribusi nyata yang dapat dicatat, begitu pula penyampaiannya. Pengakuan yang jujur tidak perlu memilih hanya satu nama ketika perannya berbeda.
+## 65. Sulit — ID 37170
 
-## 66. Sulit
+Lina membuat rancangan gambar. Dengan izinnya, Rafi menjelaskan kepada kelompok dan menambahkan satu saran warna. Laporan menyebut semua rancangan dibuat Rafi. Bagaimana revisi paling jujur?
 
-Pameran dimulai 09.15. Guru menetapkan jalur masuk harus rata, cukup lebar, dan siap sebelum mulai. A rata tetapi sempit; B lebar tetapi bertangga; C rata dan lebar, hanya tertutup meja yang dapat dipindah dengan izin selama lima menit. Sekarang 09.08 dan guru siap memberi izin. 
-Penyesuaian mana memenuhi tiga syarat tanpa membatalkan akses teman?
+- **A.** rancangan awal Lina; saran warna dan penyampaian Rafi
+- **B.** seluruh rancangan Lina; saran Rafi tidak dicatat
+- **C.** seluruh rancangan Rafi karena ia yang mempresentasikan
+- **D.** rancangan awal Rafi; Lina hanya mendengarkan
 
-A. mulai memindah meja C 09.12; siap 09.17
-B. pindahkan meja di C dengan izin; siap 09.13
-C. gunakan B tanpa perubahan; siap 09.08
-D. gunakan A tanpa perubahan; siap 09.08
+**Kunci: A.** Izin presentasi tidak mengalihkan pencipta rancangan awal. Tambahan warna dan penyampaian juga kontribusi nyata Rafi. Laporan seharusnya menghargai kedua peran tersebut.
 
-**Kunci: B.** A gagal pada lebar, B pada permukaan rata. Meja C dapat dipindah lima menit mulai 09.08 sehingga siap 09.13, sebelum 09.15. Memulai 09.12 baru selesai 09.17 dan terlambat. Kunci memeriksa tiga syarat akses sekaligus, bukan hanya satu kelebihan jalur.
+## 66. Sulit — ID 37172
 
-## 67. Sulit
+Pameran model kelas memakai tiga meja: A terlalu tinggi untuk beberapa peserta, B terlalu kecil untuk karya, C sesuai tinggi dan ukuran tetapi belum ditata. Guru menyatakan C dapat ditata dalam lima menit. Kegiatan mulai 09.15; sekarang 09.08. Rencana mana memenuhi kebutuhan semua dan batas waktu?
 
-Kelompok ingin menolong teman yang kekurangan buku. Mereka perlu mengetahui jenis buku yang dibutuhkan, menjaga cerita keluarga tetap pribadi, dan mendapat izin sebelum menyerahkan bantuan. Cara memperoleh informasi mana memenuhi tiga tujuan?
+- **A.** tata meja C mulai 09.12, selesai 09.17
+- **B.** tata meja C mulai sekarang dengan arahan guru, selesai 09.13
+- **C.** gunakan meja B tanpa perubahan karena sudah siap
+- **D.** gunakan meja A tanpa perubahan karena ukurannya cukup
 
-A. tanya kebutuhan secara pribadi melalui guru, lalu pastikan kesediaan penerima
-B. tanya kebutuhan tahun lalu secara pribadi, lalu anggap jenis yang sama pasti masih dibutuhkan
-C. tanya jenis buku secara pribadi, tetapi kirim bantuan atas nama penerima tanpa menanyakan kesediaannya
-D. umumkan dugaan keadaan keluarga, lalu minta penerima membenarkannya di depan kelas
+**Kunci: B.** A gagal pada tinggi dan B pada ukuran. C memenuhi kedua kebutuhan setelah ditata. Dari 09.08 tambah lima menit menjadi 09.13, sebelum kegiatan dimulai. Memulai 09.12 terlambat.
 
-**Kunci: A.** Kunci memeriksa kebutuhan sekarang, menjaga informasi pribadi melalui guru, dan memastikan kesediaan penerima. Pengumuman keluarga membuka privasi, pengiriman tanpa konfirmasi mengabaikan kesediaan, dan catatan tahun lalu belum memastikan kebutuhan kini. Bantuan perlu sesuai orang serta waktunya.
+## 67. Sulit — ID 37174
 
-## 68. Sulit
+Kelas ingin menyediakan buku bagi teman yang memerlukan bantuan. Mereka perlu mengetahui jenis buku, tidak menyebarkan cerita keluarga, dan memastikan penerima bersedia. Cara yang tepat ialah ...
 
-Gotong royong membuat papan kelas mempunyai tiga tahap. Beni menyiapkan bahan dua menit. Setelah bahan siap, Rina menulis tiga menit dan Nala menggambar empat menit pada bagian terpisah sehingga dapat bersamaan. Sesudah kedua bagian selesai, ketiganya memasang papan selama dua menit. Berapa waktu paling singkat jika setiap anak menjalankan perannya?
+- **A.** bertanya secara pribadi melalui guru tentang kebutuhan sekarang dan memastikan kesediaannya
+- **B.** menggunakan kebutuhan tahun lalu tanpa menanyakan apakah masih sama
+- **C.** bertanya secara pribadi tetapi langsung menyerahkan tanpa konfirmasi
+- **D.** mengumumkan dugaan keadaan keluarga agar teman dapat membenarkannya
 
-A. 11 menit
-B. 8 menit
-C. 7 menit
-D. 6 menit
+**Kunci: A.** Kebutuhan bisa berubah. Menanyakan kebutuhan dengan bantuan guru menjaga privasi, sedangkan kesediaan penerima menghormati pilihannya. Tidak perlu membuka cerita keluarga untuk menyiapkan bantuan.
 
-**Kunci: B.** Persiapan selesai menit 2. Menulis dan menggambar bersamaan, sehingga menunggu tahap yang lebih lama empat menit sampai menit 6. Pemasangan dua menit selesai menit 8. Menjumlahkan tiga dan empat mengabaikan kerja paralel; menghilangkan persiapan atau pemasangan menghilangkan peran yang diperlukan.
+## 68. Sulit — ID 37176
 
-## 69. Sulit
+Diagram tugas membuat papan karya menunjukkan persiapan 2 menit. Sesudahnya menulis 3 menit dan menggambar 4 menit dapat dilakukan bersamaan. Setelah keduanya selesai, semua memasang papan 2 menit. Berapa waktu tercepat jika semua peran dikerjakan?
 
-Latihan bersuara memerlukan dua tahap masing-masing sepuluh menit; kedua tahap boleh dipisah. Aula tersedia 09.00–09.10 dan 09.15–09.30. Ruang baca harus tenang. Ruang ibadah tidak dapat dipakai hingga 09.15, lalu tersedia hanya sampai 09.30. Semua latihan harus selesai 09.30. 
-Rencana mana memenuhi waktu dan menghormati penggunaan lain?
 
-A. aula 09.00–09.10 lalu 09.15–09.25
-B. ruang ibadah 09.15–09.30 saja
-C. aula 09.00–09.20 tanpa berhenti
-D. ruang baca 09.00–09.10 lalu 09.15–09.25
+![Ilustrasi soal](gambar/revisi-panc3-tindakan-068-v1.png)
 
-**Kunci: A.** Dua tahap pada kunci memakai dua masa aula yang tersedia dan total dua puluh menit. Berjalan terus 09.00–09.20 memasuki masa aula tidak tersedia. Ruang ibadah setelah 09.15 hanya memberi lima belas menit; ruang baca tidak sesuai latihan bersuara meskipun waktunya cukup.
 
-## 70. Sulit
 
-Lima paket bantuan disiapkan. Rina, Nala, Beni menerima masing-masing satu. Paket Nala dikembalikan kepada guru untuk mengganti isinya, bukan menolak bantuan. Sesudah itu Tia menerima satu dari dua paket yang belum pernah diserahkan; paket Dito tetap belum diserahkan. 
-Status akhir mana membuat laporan penyaluran jujur?
+- **A.** 11 menit
+- **B.** 8 menit
+- **C.** 7 menit
+- **D.** 6 menit
 
-A. 3 diterima; 1 dikembalikan untuk perbaikan; 1 belum diserahkan
-B. 2 diterima; 1 dikembalikan; 2 belum diserahkan
-C. 4 diterima; 0 dikembalikan; 1 belum diserahkan
-D. 3 diterima; 2 menolak bantuan
+**Kunci: B.** Persiapan selesai pada menit 2. Menulis dan menggambar berlangsung bersamaan; bagian lebih lama membutuhkan 4 menit, sampai menit 6. Pemasangan 2 menit terakhir selesai menit 8. Kerja bersama yang teratur memanfaatkan waktu tanpa menghilangkan tugas.
 
-**Kunci: A.** Rina dan Beni tetap menerima, Tia menambah satu menjadi tiga. Paket Nala sedang di guru untuk diperbaiki, satu status yang berbeda dari penolakan. Paket Dito belum diserahkan. Total 3+1+1 tetap lima; catatan perlu memutakhirkan pengembalian dan penyerahan berikutnya.
+## 69. Sulit — ID 37178
 
-## 71. Sulit
+Dalam rencana kegiatan bersama, dua tahap latihan membaca nyaring masing-masing perlu 10 menit dan boleh dipisah. Aula model tersedia 09.00–09.10 dan 09.15–09.30; ruang baca harus tenang, ruang ibadah sedang dipakai sampai 09.15 dan hanya tersedia hingga 09.30. Semua tahap harus selesai 09.30. Rencana mana memenuhi kebutuhan sekaligus menghormati penggunaan ruang lain?
 
-Rina dan Nala masing-masing memerlukan kuas; Beni dan Tia masing-masing pensil. Pembagian awal keliru: Rina serta Nala memegang pensil, Beni serta Tia memegang kuas. Setiap tindakan hanya boleh menukar dua alat antara dua anak, tanpa mengambil alat baru. Perbaikan dengan tindakan paling sedikit yang benar ialah ...
+- **A.** aula 09.00–09.10 lalu 09.15–09.25
+- **B.** ruang ibadah 09.15–09.30 saja
+- **C.** aula 09.00–09.20 tanpa berhenti
+- **D.** ruang baca 09.00–09.10 lalu 09.15–09.25
 
-A. 1 pertukaran: Rina–Beni saja
-B. 2 pertukaran: Rina–Beni, lalu Nala–Tia
-C. 1 pertukaran: Nala–Rina saja
-D. 2 pertukaran: Rina–Nala, lalu Beni–Tia
+**Kunci: A.** Dua tahap aula memberi total 20 menit pada dua masa tersedia. Aula tanpa jeda memakai rentang yang tidak tersedia. Ruang ibadah setelah 09.15 hanya 15 menit, sedangkan ruang baca memerlukan ketenangan.
 
-**Kunci: B.** Empat anak mula-mula memegang alat yang tidak cocok. Satu pertukaran hanya dapat memperbaiki paling banyak dua anak, jadi sedikitnya dua diperlukan. Rina–Beni memperbaiki dua, Nala–Tia memperbaiki dua sisanya. Menukar dua pemegang jenis alat sama tidak memperbaiki kecocokan kebutuhan.
+## 70. Sulit — ID 37180
 
-## 72. Sulit
+Papan lima paket menunjukkan tiga sudah diserahkan kepada Rina, Nala, Beni. Nala mengembalikan satu untuk diperbaiki, bukan menolak. Tia kemudian menerima satu paket yang belum diserahkan. Dito belum menerima. Catatan akhir mana jujur?
 
-Dalam diskusi tersedia delapan menit. Tiga anggota masing-masing perlu dua menit menyampaikan usul; satu anggota perlu menyampaikan melalui catatan yang dibacakan dua menit dengan izinnya. Pembicaraan ketua yang berisi usulnya sendiri termasuk salah satu dari empat usul, bukan tambahan. Penjadwalan mana memenuhi kesempatan semua?
 
-A. empat usul masing-masing dua menit ditambah dua menit lagi untuk usul ketua yang sama
-B. empat usul masing-masing dua menit, termasuk usul ketua dan catatan anggota
-C. ketua empat menit, dua usul lisan masing-masing dua menit, catatan tidak dibaca
-D. tiga usul lisan dua menit, lalu anggap catatan sudah didengar tanpa dibaca
+![Ilustrasi soal](gambar/revisi-panc3-tindakan-070-v1.png)
 
-**Kunci: B.** Empat usul memerlukan delapan menit. Salah satu usul disampaikan melalui pembaca yang diizinkan, dan usul ketua tidak dihitung dua kali. Bentuk penyampaian berbeda tetap mendapat tempat; menuliskan adanya catatan belum membuat isinya didengar.
 
-## 73. Sulit
 
-Prioritas giliran ialah yang belum mencoba alat dan dapat hadir pada sesi hari ini 10.00–10.10. Rina sudah mencoba, Nala baru melihat demonstrasi tetapi tidak bisa hadir sesi ini, Beni belum mencoba dan dapat hadir. Tidak ada sesi lain hari ini. Catatan prioritas mana tepat tanpa menghapus kebutuhan Nala pada kesempatan lain?
+- **A.** 3 diterima; 1 dikembalikan untuk perbaikan; 1 belum diserahkan
+- **B.** 2 diterima; 1 dikembalikan; 2 belum diserahkan
+- **C.** 4 diterima; 0 dikembalikan; 1 belum diserahkan
+- **D.** 3 diterima; 2 menolak bantuan
 
-A. Beni untuk sesi ini; Nala tetap belum mencoba
-B. Nala untuk sesi ini; demonstrasi dihitung sebagai mencoba
-C. Rina untuk sesi ini; Beni tetap dianggap sudah mendapat kesempatan
-D. Beni untuk sesi ini; Nala dicatat sudah mencoba karena tidak hadir
+**Kunci: A.** Setelah Nala mengembalikan paket, dua masih diterima. Tia menerima satu sehingga tiga diterima. Paket Nala sedang diperbaiki, Dito belum menerima. Kelima paket tercatat tanpa menyamakan perbaikan dengan penolakan.
 
-**Kunci: A.** Dua syarat menentukan sesi sekarang: belum mencoba dan tersedia pada waktunya. Beni memenuhi keduanya. Nala belum mencoba juga, tetapi tidak hadir; ketidaktersediaannya tidak boleh diubah menjadi catatan sudah mencoba atau hilangnya kebutuhan giliran berikutnya.
+## 71. Sulit — ID 37182
 
-## 74. Sulit
+Pada gambar, Rina dan Nala membutuhkan kuas tetapi menerima pensil; Beni dan Tia memerlukan pensil tetapi menerima kuas. Satu tindakan hanya boleh menukar alat dua anak. Perbaikan paling sedikit yang memenuhi semua kebutuhan ialah ...
 
-Nala menolak usul warna merah karena judul sulit terbaca pada latar merah. Rina menjawab, “Nala menolak bekerja sama dengan kami.” Bukti tambahan mana sekaligus menunjukkan kritik yang relevan DAN pelaksanaan tugas nyata, sehingga menolak simpulan Rina?
 
-A. Nala meminta judul lebih terbaca tetapi belum ada informasi pengerjaan bagiannya
-B. Nala telah mengambil alat, tetapi belum ada informasi apakah tugasnya dikerjakan
-C. Nala mendengarkan usul merah sampai selesai, tanpa catatan peran sesudahnya
-D. Nala menawarkan warna lain yang terbaca dan tetap menyelesaikan bagian tugasnya
+![Ilustrasi soal](gambar/revisi-panc3-tindakan-071-v1.png)
 
-**Kunci: D.** Menawarkan perbaikan yang relevan lalu benar-benar menyelesaikan bagian tugas memberi bukti langsung kerja sama pada tujuan. Mengambil alat, mendengar, atau mengkritik dapat mendukung proses, tetapi belum sama kuat dengan bukti pekerjaan nyata yang diminta. Ketidaksetujuan warna tidak otomatis menolak anggota kelompok.
 
-## 75. Sulit
 
-Rani menyumbangkan atlas dengan syarat sampulnya diperbaiki guru sebelum diserahkan. Tono bersedia menerima setelah perbaikan itu. Bima hanya mendapat izin mengantar, bukan mengubah kesepakatan. Kini sampul belum diperbaiki, sedangkan Tono perlu atlas segera. Tindakan Bima mana menjaga kebutuhan penerima serta batas tanggung jawabnya?
+- **A.** 1 pertukaran: Rina–Beni saja
+- **B.** 2 pertukaran: Rina–Beni, kemudian Nala–Tia
+- **C.** 1 pertukaran: Nala–Rina saja
+- **D.** 2 pertukaran: Rina–Nala, kemudian Beni–Tia
 
-A. antar sekarang dengan catatan perbaikan menyusul, memakai izin mengantar sebagai izin mengubah syarat
-B. sampaikan kebutuhan baru kepada guru dan keduanya, lalu minta peninjauan syarat sebelum mengantar
-C. tunggu tanpa menyampaikan kebutuhan baru, lalu nyatakan syarat penerimaan pasti sudah tidak dapat ditinjau
-D. minta Tono menerima sekarang, lalu anggap persetujuan Tono otomatis mengganti syarat Rani
+**Kunci: B.** Empat anak mendapat alat yang keliru. Satu pertukaran paling banyak membetulkan dua anak, sehingga sedikitnya dua. Pertukaran Rina dengan Beni membetulkan dua orang, lalu Nala dengan Tia membetulkan dua lainnya.
 
-**Kunci: B.** Kebutuhan segera merupakan informasi baru yang layak disampaikan, tetapi Bima tidak berwenang mengubah syarat sendiri. Guru, pemberi, dan penerima perlu membahas cara memenuhi atau meninjau kesepakatan sebelum penyerahan. Persetujuan salah satu pihak atau izin mengantar saja tidak menggantikan batas yang telah disepakati; menunggu tanpa memberi informasi juga tidak membuktikan peninjauan mustahil.
+## 72. Sulit — ID 37184
 
-## 76. Sulit
+Diskusi menyediakan 8 menit. Empat usul, termasuk usul ketua, masing-masing memerlukan 2 menit. Salah satu usul tertulis akan dibacakan dengan izin penulisnya. Penjadwalan mana memberi kesempatan seluruh pengusul?
 
-Pagi hari Rina berkata setuju, Nala belum memahami, Beni belum ditanya. Siang hari Nala mendapat penjelasan lalu berkata setuju. Beni menulis usul alternatif, tetapi belum menyatakan menerima atau menolak rencana yang sedang diputuskan. 
-Catatan mana menjaga pembaruan dan batas persetujuan?
+- **A.** empat usul masing-masing 2 menit ditambah usul ketua yang sama 2 menit lagi
+- **B.** empat usul masing-masing 2 menit, termasuk usul ketua dan catatan
+- **C.** ketua 4 menit, dua usul lisan masing-masing 2 menit, catatan tidak dibaca
+- **D.** tiga usul lisan masing-masing 2 menit, catatan dianggap sudah dibaca
 
-A. 2 setuju; Beni pasti menolak karena mengusulkan alternatif
-B. 3 setuju karena semua sudah menghasilkan ucapan atau tulisan
-C. 1 setuju; Nala masih belum memahami; Beni belum memberi usul
-D. 2 setuju; Beni mengusulkan alternatif, sikap pada rencana belum dipastikan
+**Kunci: B.** Empat kali dua menit tepat delapan. Usul ketua termasuk empat, bukan tambahan. Catatan perlu dibacakan agar penulis memperoleh kesempatan setara.
 
-**Kunci: D.** Persetujuan Nala memperbarui keadaan pagi, sehingga bersama Rina ada dua yang setuju. Usul alternatif Beni merupakan partisipasi tetapi tidak otomatis setuju atau menolak rencana tertentu. Catatan yang tepat mengakui kontribusi itu tanpa mengarang keputusan pribadinya.
+## 73. Sulit — ID 37186
 
-## 77. Sulit
+Giliran alat hari ini diberikan kepada anak yang belum mencoba dan dapat hadir pada sesi. Rina sudah mencoba, Nala baru melihat demonstrasi tetapi tidak dapat hadir, Beni belum mencoba dan tersedia. Apa catatan prioritas yang tepat?
 
-Tim pameran memakai tiga kartu tahun 1945. Kartu A bertanggal 1 Juni dan berjudul “Pidato Sukarno tentang dasar negara”; B bertanggal 22 Juni tetapi berjudul “PPKI mengesahkan UUD”; C bertanggal 18 Agustus tetapi berjudul “Panitia Sembilan menyepakati Piagam Jakarta”. Tanggal sudah diperiksa benar. Satu perbaikan dihitung sebagai mengganti judul satu kartu; tanggal tidak boleh diubah.
+- **A.** Beni mencoba pada sesi ini; Nala tetap tercatat belum mencoba
+- **B.** Nala mencoba sesi ini walau tidak hadir dan demonstrasi dihitung sebagai mencoba
+- **C.** Rina mencoba lagi karena sudah mengenal alat, Beni dianggap selesai
+- **D.** Beni mencoba sesi ini, Nala dicatat sudah mencoba karena absen
 
-Perbaikan paling sedikit agar semua pasangan tanggal dan judul sesuai ialah ...
+**Kunci: A.** Beni memenuhi dua syarat sekaligus. Nala belum pernah mencoba, tetapi tidak dapat hadir pada kesempatan ini. Catatan harus menjaga kebutuhannya untuk kesempatan yang akan datang.
 
-A. tiga judul termasuk A
-B. satu judul saja pada A
-C. tidak ada karena semua tahun sama
-D. dua judul, yaitu B dan C
+## 74. Sulit — ID 37188
 
-**Kunci: D.** A sudah sesuai. B perlu menjadi Piagam Jakarta dan C pengesahan UUD; masing-masing satu penggantian, sehingga dua diperlukan dan cukup.
+Nala menolak latar merah karena huruf judul sulit terbaca. Rina menyimpulkan Nala tidak mau bekerja sama. Bukti tambahan mana menunjukkan Nala memberi kritik relevan sekaligus ikut bekerja?
 
-## 78. Sulit
+- **A.** Nala menyebut masalah keterbacaan tanpa catatan bahwa ia mengerjakan tugas
+- **B.** Nala mengambil alat, tetapi belum mulai mengerjakan bagiannya
+- **C.** Nala mendengarkan usul awal, tetapi belum ada catatan tindakannya
+- **D.** Nala menawarkan latar yang lebih terbaca dan menyelesaikan bagian tugasnya
 
-Tim pameran memakai tiga kartu tahun 1945. Kartu A bertanggal 1 Juni dan berjudul “Pidato Sukarno tentang dasar negara”; B bertanggal 22 Juni tetapi berjudul “PPKI mengesahkan UUD”; C bertanggal 18 Agustus tetapi berjudul “Panitia Sembilan menyepakati Piagam Jakarta”. Tanggal sudah diperiksa benar. Satu perbaikan dihitung sebagai mengganti judul satu kartu; tanggal tidak boleh diubah.
+**Kunci: D.** Menawarkan solusi terkait keterbacaan dan menyelesaikan tugas memberi bukti dua hal: masukan yang relevan dan kontribusi nyata. Perbedaan gagasan sendiri bukan bukti menolak kerja sama.
 
-Jika hanya judul B diperbaiki, pernyataan paling tepat tentang keseluruhan set ialah ...
+## 75. Sulit — ID 37190
 
-A. tanggal C juga otomatis berubah
-B. A dan B sesuai; C masih salah pasangan
-C. hanya A yang sesuai
-D. semua sudah sesuai
+Rani menyumbangkan atlas dengan syarat sampul diperbaiki guru sebelum diserahkan. Tono setuju menerima setelah diperbaiki. Bima hanya diizinkan mengantar. Kini atlas belum diperbaiki dan Tono memerlukannya segera. Apa yang dapat Bima lakukan?
 
-**Kunci: B.** Penggantian satu judul hanya memperbaiki satu kartu. C masih mengaitkan 18 Agustus dengan judul Piagam Jakarta yang seharusnya 22 Juni.
+- **A.** antar atlas sekarang karena izin mengantar dianggap izin mengubah syarat
+- **B.** sampaikan kebutuhan baru kepada guru, pemberi, dan penerima; minta syarat ditinjau bersama sebelum mengantar
+- **C.** minta Tono menerima sekarang tanpa menyampaikan perubahan kepada Rani
+- **D.** menunda tanpa memberi tahu siapa pun dan menganggap kesepakatan tidak boleh ditinjau
 
-## 79. Sulit
+**Kunci: B.** Kebutuhan baru layak diketahui semua pihak. Bima tidak berhak mengubah syarat sepihak. Guru, Rani, dan Tono dapat membicarakan penyesuaian sebelum penyerahan.
 
-Tim pameran memakai tiga kartu tahun 1945. Kartu A bertanggal 1 Juni dan berjudul “Pidato Sukarno tentang dasar negara”; B bertanggal 22 Juni tetapi berjudul “PPKI mengesahkan UUD”; C bertanggal 18 Agustus tetapi berjudul “Panitia Sembilan menyepakati Piagam Jakarta”. Tanggal sudah diperiksa benar. Satu perbaikan dihitung sebagai mengganti judul satu kartu; tanggal tidak boleh diubah.
+## 76. Sulit — ID 37192
 
-Petugas mengusulkan menukar tanggal B dan C saja. Mengapa usul itu tidak memenuhi tugas meskipun pasangan akhirnya bisa cocok?
+Pagi: Rina setuju, Nala belum memahami, Beni belum ditanya. Siang: setelah mendapat penjelasan, Nala setuju. Beni menulis usul alternatif tanpa menyatakan sikap pada rencana pertama. Catatan akhir yang tepat ialah ...
 
-A. semua pasangan akhir tetap pasti salah
-B. judul A harus selalu diubah dahulu
-C. tugas mensyaratkan tanggal tetap karena telah diperiksa
-D. satu kartu tidak boleh mempunyai tanggal
+- **A.** 2 setuju; Beni pasti menolak karena mengusulkan alternatif
+- **B.** 3 setuju karena semua telah memberi ucapan atau tulisan
+- **C.** 1 setuju; Nala belum paham dan Beni belum memberi apa pun
+- **D.** 2 setuju; Beni memberi alternatif, tetapi sikapnya pada rencana belum diketahui
 
-**Kunci: C.** Pasangan B dan C dapat cocok bila tanggal ditukar, tetapi cara itu melanggar batas tugas bahwa tanggal tidak boleh diubah. Hasil dan kepatuhan cara dinilai terpisah.
+**Kunci: D.** Persetujuan Nala memperbarui keadaan pagi, sehingga dua anak setuju. Beni berpartisipasi melalui usul, tetapi usul berbeda belum menetapkan penerimaan atau penolakan pada rencana pertama.
 
-## 80. Sulit
+## 77. Sulit — ID 70612
 
-Tim pameran memakai tiga kartu tahun 1945. Kartu A bertanggal 1 Juni dan berjudul “Pidato Sukarno tentang dasar negara”; B bertanggal 22 Juni tetapi berjudul “PPKI mengesahkan UUD”; C bertanggal 18 Agustus tetapi berjudul “Panitia Sembilan menyepakati Piagam Jakarta”. Tanggal sudah diperiksa benar. Satu perbaikan dihitung sebagai mengganti judul satu kartu; tanggal tidak boleh diubah.
+Empat label pada papan: A — 1 Juni, pidato Sukarno; B — 22 Juni, pengesahan UUD; C — 17 Agustus, Proklamasi; D — 18 Agustus, Piagam Jakarta. Tanggal setiap label sudah diperiksa dan tidak boleh diubah. Bagaimana memperbaiki papan dengan mengganti judul sesedikit mungkin?
 
-Laporan selesai yang sesuai sesudah perbaikan minimal ialah ...
+- **A.** Ganti judul A menjadi Piagam Jakarta dan C menjadi pengesahan UUD; B dan D tetap.
+- **B.** Ganti judul B saja karena D terjadi pada bulan Agustus.
+- **C.** Ganti keempat judul meskipun A dan C sudah sesuai.
+- **D.** Ganti judul B menjadi Piagam Jakarta dan D menjadi pengesahan UUD; A dan C tetap.
 
-A. tiga tanggal diganti dan A dihapus
-B. dua judul diselaraskan; ketiga tanggal tetap seperti hasil pemeriksaan
-C. hanya tahun yang diperbaiki
-D. semua kartu dibuat ulang karena A juga pasti salah
+**Kunci: D.** A benar pada 1 Juni, C benar pada 17 Agustus. Judul B dan D tertukar. Dua penggantian cukup dan diperlukan untuk memperbaiki tanggal yang tetap.
 
-**Kunci: B.** Perbaikan minimal mengganti B/C tanpa mengubah tanggal dan A yang benar. Laporan tidak boleh memperluas perubahan yang tidak terjadi.
+## 78. Sulit — ID 70614
 
-## 81. Sulit
+Sebuah tabel mencatat 1 Juni–BPUPK, 22 Juni–PPKI, 18 Agustus–Panitia Sembilan. Penyunting telah mengubah lembaga pada 22 Juni menjadi Panitia Sembilan, tetapi bagian lain belum disentuh. Apa pemeriksaan tersisa?
 
-Papan sejarah memakai ringkasan R terbit 2024 yang membahas peristiwa 1945. Poster P menyalin R; poster Q menyalin P. Ketiganya menyebut 1 Juni sebagai kelahiran, 22 Juni sebagai Piagam Jakarta, dan 18 Agustus sebagai pengesahan UUD. Rekaman wawancara W dibuat 2025 dengan seorang peneliti yang menjelaskan tiga tahap itu dari arsip. W bukan rekaman sidang 1945.
+- **A.** Lembaga pada 1 Juni juga perlu diubah menjadi PPKI.
+- **B.** Lembaga pada 18 Agustus masih perlu diubah menjadi PPKI.
+- **C.** Ketiga lembaga sudah cocok dengan tanggalnya.
+- **D.** Panitia Sembilan pada 22 Juni harus kembali diubah menjadi BPUPK.
 
-Kesimpulan mana membedakan banyak salinan dan banyak asal informasi?
+**Kunci: B.** Sesudah koreksi, 1 Juni–BPUPK dan 22 Juni–Panitia Sembilan sesuai. Pasangan 18 Agustus masih salah; lembaganya PPKI.
 
-A. R/P/Q pasti tiga arsip sidang berbeda
-B. P dan Q berasal dari R; menambah poster tidak menambah sumber asal yang mandiri
-C. Q pasti lebih benar karena disalin terakhir
-D. W pasti rekaman suara sidang 1945
+## 79. Sulit — ID 70616
 
-**Kunci: B.** R adalah asal rangkaian salinan P/Q. Banyak media tidak otomatis memberi banyak sumber mandiri, sedangkan W adalah wawancara baru tentang arsip.
+Empat kartu tidak bertanggal. P menyebut pidato Sukarno, Q menyebut PPKI mengesahkan UUD, R menyebut Proklamasi, S menyebut Piagam Jakarta. Sumber menyatakan R tepat sehari sebelum Q, P terjadi pada awal Juni, dan S sesudah P tetapi sebelum kedua peristiwa Agustus. Urutan yang memenuhi semua petunjuk ialah ... .
 
-## 82. Sulit
+- **A.** S–P–R–Q
+- **B.** P–R–S–Q
+- **C.** P–S–R–Q
+- **D.** P–S–Q–R
 
-Papan sejarah memakai ringkasan R terbit 2024 yang membahas peristiwa 1945. Poster P menyalin R; poster Q menyalin P. Ketiganya menyebut 1 Juni sebagai kelahiran, 22 Juni sebagai Piagam Jakarta, dan 18 Agustus sebagai pengesahan UUD. Rekaman wawancara W dibuat 2025 dengan seorang peneliti yang menjelaskan tiga tahap itu dari arsip. W bukan rekaman sidang 1945.
+**Kunci: C.** P adalah 1 Juni, S 22 Juni, R 17 Agustus, Q 18 Agustus. Urutan menjaga semua petunjuk dan peristiwa.
 
-Tulisan “R salah sebab terbit 2024, bukan 1945” perlu dikoreksi karena ...
+## 80. Sulit — ID 70618
 
-A. semua tanggal pada R harus menjadi 2024
-B. tahun 1945 tidak boleh dicantumkan di poster
-C. tahun terbit berbeda fungsi dari tahun kejadian yang dibahas
-D. setiap terbitan baru pasti benar seluruhnya
+Pameran mengangkat satu tema: proses perumusan dasar negara. Satu papan memuat tahap 1 Juni, 22 Juni, dan 18 Agustus. Agar kaitannya dengan Proklamasi mudah dipahami tanpa mencampur dua peristiwa Agustus, tambahan paling tepat adalah ... .
 
-**Kunci: C.** Terbitan 2024 dapat membahas kejadian 1945. Perbedaan dua tahun bukan kontradiksi dengan sendirinya dan tidak menjamin seluruh isi benar.
+- **A.** mengganti kartu 18 Agustus menjadi Proklamasi 17 Agustus tanpa menyebut pengesahan
+- **B.** kartu Proklamasi 17 Agustus di antara Piagam Jakarta dan pengesahan UUD, dengan keterangan sebagai peristiwa terkait
+- **C.** meletakkan Proklamasi sebelum pidato 1 Juni sebagai tahap kelahiran
+- **D.** melebur Proklamasi dan pengesahan UUD pada kartu 18 Agustus
 
-## 83. Sulit
+**Kunci: B.** Proklamasi penting dalam rangkaian sejarah dan terjadi sehari sebelum pengesahan UUD, tetapi tidak menggantikan tahap pengesahan.
 
-Papan sejarah memakai ringkasan R terbit 2024 yang membahas peristiwa 1945. Poster P menyalin R; poster Q menyalin P. Ketiganya menyebut 1 Juni sebagai kelahiran, 22 Juni sebagai Piagam Jakarta, dan 18 Agustus sebagai pengesahan UUD. Rekaman wawancara W dibuat 2025 dengan seorang peneliti yang menjelaskan tiga tahap itu dari arsip. W bukan rekaman sidang 1945.
+## 81. Sulit — ID 70620
 
-Label yang paling akurat untuk W ialah ...
+R merupakan buku ringkasan yang dirujuk poster P dan Q. Poster S menyalin Q, lalu poster T menyalin isi S. Arsip X ditelaah secara terpisah oleh kelompok lain. Jika hanya memperhitungkan asal rujukan yang dinyatakan, berapa asal informasi yang berbeda digunakan oleh P, Q, S, T, dan kelompok arsip?
 
-A. wawancara peneliti tahun 2025 yang menjelaskan sejarah berdasarkan arsip
-B. rekaman langsung sidang BPUPK tahun 1945
-C. dokumen pengesahan UUD asli
-D. pidato Sukarno yang direkam pada 1 Juni
+- **A.** lima, satu untuk setiap hasil kerja
+- **B.** dua: R dan X
+- **C.** empat, karena P, Q, S, dan T merupakan empat poster
+- **D.** satu, karena arsip X pasti berasal dari poster T
 
-**Kunci: A.** Tanggal serta peran W dinyatakan jelas. Penjelasan peneliti tentang arsip tidak mengubah wawancara menjadi rekaman langsung peristiwa lama.
+**Kunci: B.** P dan Q memperoleh informasi dari R; S dan T meneruskan salinannya. Kelompok X menggunakan arsip secara terpisah. Ada dua asal rujukan yang dinyatakan, bukan lima sumber mandiri teruji.
 
-## 84. Sulit
+## 82. Sulit — ID 70622
 
-Papan sejarah memakai ringkasan R terbit 2024 yang membahas peristiwa 1945. Poster P menyalin R; poster Q menyalin P. Ketiganya menyebut 1 Juni sebagai kelahiran, 22 Juni sebagai Piagam Jakarta, dan 18 Agustus sebagai pengesahan UUD. Rekaman wawancara W dibuat 2025 dengan seorang peneliti yang menjelaskan tiga tahap itu dari arsip. W bukan rekaman sidang 1945.
+Sebuah pameran tahun 2026 memajang buku terbit 2024 yang memuat penjelasan tentang pidato Sukarno 1 Juni 1945. Label mana mempertahankan ketiga keterangan secara tepat?
 
-Jika R dikoreksi pada satu nama tokoh, apa tindak lanjut yang tepat bagi P dan Q?
+- **A.** Peristiwa: 2026; buku: terbit 1945; pameran: 2024.
+- **B.** Peristiwa dan terbitan: 2024; pameran: 1945.
+- **C.** Peristiwa: 1 Juni 1945; buku: terbit 2024; pameran: 2026.
+- **D.** Ketiganya harus bertanggal 1 Juni 1945 karena topik sama.
 
-A. menghapus seluruh tanggal pada semua media
-B. menelusuri nama yang disalin dan memperbarui bagian terkait pada kedua poster
-C. menganggap Q otomatis telah benar tanpa diperiksa
-D. memperbaiki P saja karena Q bukan salinan R secara langsung
+**Kunci: C.** Tanggal peristiwa, penerbitan, dan pameran mempunyai fungsi berbeda. Ketiganya dapat benar sekaligus.
 
-**Kunci: B.** Q bergantung pada R melalui P. Perubahan isi asal perlu ditelusuri pada semua salinan terkait, tanpa mengubah bagian yang tetap benar.
+## 83. Sulit — ID 70624
 
-## 85. Sulit
+Dalam pameran ada dua bahan: A, salinan arsip pidato 1945 dengan catatan asalnya; B, rekaman peneliti masa kini yang menjelaskan arsip itu. Seorang pengunjung ingin mengetahui bagaimana sumber sejarah diolah menjadi penjelasan. Pernyataan mana paling cermat?
 
-Empat kartu dibuat untuk pameran: A pidato 1 Juni, B Piagam Jakarta 22 Juni, C Proklamasi 17 Agustus, D pengesahan UUD 18 Agustus, semuanya tahun 1945. Ruang papan hanya cukup tiga kartu. Guru meminta tiga tahap rangkaian kelahiran, perumusan, dan pengesahan dasar negara. Kartu yang tidak dipajang tetap disimpan sebagai bahan sejarah terkait.
+- **A.** A membantu memeriksa isi sumber yang dirujuk, B membantu memahami penjelasan peneliti; keduanya perlu diberi label berbeda.
+- **B.** B merupakan rekaman asli pidato 1945 karena membahasnya.
+- **C.** A dan B adalah dua peristiwa berbeda hanya karena bentuk medianya berbeda.
+- **D.** A tidak perlu dicatat sebab rekaman B otomatis membuktikan semua isinya.
 
-Tiga kartu yang langsung memenuhi tiga tahap yang diminta ialah ...
+**Kunci: A.** Salinan arsip dan wawancara peneliti memiliki peran serta waktu berbeda. Penyajian perlu membedakannya agar asal informasi jelas.
 
-A. B, C, dan D
-B. A, B, dan C
-C. A, B, dan D
-D. A, C, dan D
+## 84. Sulit — ID 70626
 
-**Kunci: C.** A kelahiran, B perumusan Piagam Jakarta, dan D pengesahan UUD. Proklamasi pada C adalah peristiwa penting terkait, tetapi tidak menggantikan B atau D pada tiga tahap ini.
+Poster A mengutip buku R. Poster B mengutip A. Poster C menggunakan buku S yang membahas topik lain. Setelah satu tanggal yang disalin dari R terbukti salah, perbaikan perlu dilakukan tepat pada poster yang memuat tanggal itu. Mana rencana yang benar?
 
-## 86. Sulit
+- **A.** Perbaiki hanya A, karena B bukan salinan langsung R.
+- **B.** Periksa serta perbaiki tanggal pada A dan B; pertahankan C bila memang tidak memuat kesalahan itu.
+- **C.** Perbaiki tanggal pada semua poster termasuk C tanpa membaca isinya.
+- **D.** Hapus semua rujukan pada A, B, dan C untuk menyeragamkan bentuk.
 
-Empat kartu dibuat untuk pameran: A pidato 1 Juni, B Piagam Jakarta 22 Juni, C Proklamasi 17 Agustus, D pengesahan UUD 18 Agustus, semuanya tahun 1945. Ruang papan hanya cukup tiga kartu. Guru meminta tiga tahap rangkaian kelahiran, perumusan, dan pengesahan dasar negara. Kartu yang tidak dipajang tetap disimpan sebagai bahan sejarah terkait.
+**Kunci: B.** Perubahan pada informasi asal dapat memengaruhi salinan langsung dan tidak langsung. C tidak otomatis salah karena menggunakan sumber/topik lain.
 
-Mengapa tidak dipajangnya C tidak berarti Proklamasi dianggap tidak penting?
+## 85. Sulit — ID 70628
 
-A. Proklamasi boleh diganti judulnya menjadi pengesahan UUD
-B. pemilihan dibatasi tujuan dan ruang, bukan penilaian bahwa peristiwa lain tidak berharga
-C. semua peristiwa yang tidak dipajang pasti tidak pernah terjadi
-D. C memiliki tanggal sama dengan D
+Bahan tersedia: A (pidato 1 Juni dan keterangan BPUPK), B (Piagam Jakarta 22 Juni dan Panitia Sembilan), C (Proklamasi 17 Agustus), D (pengesahan UUD 18 Agustus dan PPKI), E (foto pameran modern). Guru hanya menyediakan tiga tempat untuk masing-masing satu tahap kelahiran, perumusan, dan pengesahan. Pilihan yang memenuhi semuanya ialah ... .
 
-**Kunci: B.** Pameran memilih bahan sesuai tujuan tiga tahap dan kapasitas papan. Keterbatasan pajangan bukan bukti ketiadaan atau ketidakpentingan kejadian lain.
+- **A.** A, C, D
+- **B.** B, C, D
+- **C.** A, B, D
+- **D.** A, B, E
 
-## 87. Sulit
+**Kunci: C.** Tiga tahap dimaksud dicantumkan pada A, B, dan D. C peristiwa penting terkait; E sumber dokumentasi modern, keduanya tidak menggantikan salah satu tahap.
 
-Empat kartu dibuat untuk pameran: A pidato 1 Juni, B Piagam Jakarta 22 Juni, C Proklamasi 17 Agustus, D pengesahan UUD 18 Agustus, semuanya tahun 1945. Ruang papan hanya cukup tiga kartu. Guru meminta tiga tahap rangkaian kelahiran, perumusan, dan pengesahan dasar negara. Kartu yang tidak dipajang tetap disimpan sebagai bahan sejarah terkait.
+## 86. Sulit — ID 70630
 
-Jika ruang kemudian cukup empat kartu, urutan waktu lengkap yang tepat ialah ...
+Rina membuat bagian 1 Juni, Beni membuat bagian 22 Juni, dan Tia membuat bagian 18 Agustus. Papan cukup memuat dua dari tiga bagian, tetapi ketiganya diperlukan. Semua bagian dapat diringkas menjadi ukuran lebih kecil oleh pemiliknya dalam waktu yang tersedia. Keputusan yang paling tepat ialah ... .
 
-A. C–D–A–B
-B. B–A–D–C
-C. A–B–C–D
-D. A–C–B–D
+- **A.** menghapus bagian milik anggota yang paling pendiam tanpa meminta pendapat
+- **B.** membahas ringkasan masing-masing dengan ketiga pembuat agar seluruh tahap dan kontribusi tetap tercantum
+- **C.** memilih dua bagian menurut kedekatan tanggal dan menganggap yang ketiga tidak penting
+- **D.** menggabungkan ketiganya lalu mencatat seluruh karya sebagai milik ketua saja
 
-**Kunci: C.** Dua kejadian Juni mendahului Agustus; 17 Agustus mendahului 18 Agustus. Urutan lengkapnya A, B, C, D.
+**Kunci: B.** Keterbatasan ruang dapat diatasi tanpa menutup salah satu tahap atau menghilangkan kontribusi. Musyawarah dan ringkasan yang disepakati memberi ruang bagi ketiganya.
 
-## 88. Sulit
+## 87. Sulit — ID 70632
 
-Empat kartu dibuat untuk pameran: A pidato 1 Juni, B Piagam Jakarta 22 Juni, C Proklamasi 17 Agustus, D pengesahan UUD 18 Agustus, semuanya tahun 1945. Ruang papan hanya cukup tiga kartu. Guru meminta tiga tahap rangkaian kelahiran, perumusan, dan pengesahan dasar negara. Kartu yang tidak dipajang tetap disimpan sebagai bahan sejarah terkait.
+Pada papan, empat peristiwa 1 Juni, 22 Juni, 17 Agustus, 18 Agustus digambar berjarak sama. Tim ingin mengubahnya menjadi garis waktu yang jarak antartandanya sebanding dengan lama waktu sebenarnya. Dua peristiwa mana harus digambar paling dekat?
 
-Seorang penyunting menyamakan C dan D karena berselisih satu hari. Perbaikan yang paling tepat ialah ...
+- **A.** Pidato 1 Juni dan Piagam Jakarta 22 Juni.
+- **B.** Piagam Jakarta 22 Juni dan Proklamasi 17 Agustus.
+- **C.** Proklamasi 17 Agustus dan pengesahan UUD 18 Agustus.
+- **D.** Pidato 1 Juni dan pengesahan UUD 18 Agustus.
 
-A. pertahankan keduanya sebagai peristiwa berbeda dengan tanggal masing-masing
-B. hapus nama lembaga agar terlihat satu peristiwa
-C. pilih salah satu tanggal untuk semua kejadian Agustus
-D. gabungkan tanggal menjadi 17 setengah Agustus
+**Kunci: C.** 17 dan 18 Agustus hanya berselang sehari, sedangkan dua tanggal Juni berselang 21 hari dan 22 Juni ke 17 Agustus lebih lama lagi.
 
-**Kunci: A.** Dekatnya waktu tidak menyamakan Proklamasi dan pengesahan UUD. Identitas peristiwa serta tanggal perlu tetap dibedakan.
+## 88. Sulit — ID 70634
 
-## 89. Sulit
+Seorang penyusun membuat satu kartu bertuliskan “Agustus 1945 — Kemerdekaan dan Dasar Negara”. Ia hendak memberi dua keterangan kecil agar tanggal serta tindakan tidak tertukar. Pasangan yang paling cermat adalah ... .
 
-Untuk proyek sejarah, sumber diperiksa pada tahap S, judul ditulis pada J, dan poster dipajang pada P. S harus selesai sebelum J; J sebelum P. Dua anak dapat bekerja bersamaan pada kartu berbeda. Setiap tahap memerlukan satu putaran penuh, satu anak hanya mengerjakan satu tahap per putaran. Ada dua kartu, semua tahap masing-masing wajib dilakukan; belum ada yang dimulai.
+- **A.** 17 Agustus: Proklamasi Kemerdekaan; 18 Agustus: PPKI mengesahkan UUD 1945.
+- **B.** 17 Agustus: PPKI menyusun Piagam Jakarta; 18 Agustus: Proklamasi Kemerdekaan.
+- **C.** 17 Agustus: pidato Sukarno di BPUPK; 18 Agustus: Panitia Sembilan menyusun Piagam Jakarta.
+- **D.** 17 dan 18 Agustus: pengesahan UUD yang sama berlangsung tanpa peristiwa lain.
 
-Waktu paling sedikit sampai kedua kartu dapat dipajang ialah ...
+**Kunci: A.** Kesamaan bulan dan kaitan sejarah tidak menyamakan tindakan. Proklamasi serta pengesahan UUD perlu dicatat menurut tanggal dan kegiatan masing-masing.
 
-A. dua putaran
-B. tiga putaran
-C. empat putaran
-D. enam putaran wajib
+## 89. Sulit — ID 70636
 
-**Kunci: B.** Dua anak dapat menyelesaikan S untuk dua kartu pada putaran 1, J pada 2, dan P pada 3. Satu kartu sendiri membutuhkan tiga tahap berurutan, jadi dua putaran mustahil.
+Tiga kartu sejarah harus disiapkan. Tiap kartu perlu diperiksa sumbernya, diringkas, lalu diperiksa akhir sebelum dipajang. Setiap tahap memerlukan satu giliran penuh; dua murid dapat bekerja bersamaan pada kartu berbeda, tetapi satu murid hanya satu tahap tiap giliran dan tahap suatu kartu berurutan. Paling sedikit berapa giliran untuk tiga kartu?
 
-## 90. Sulit
+- **A.** empat giliran
+- **B.** lima giliran
+- **C.** tiga giliran
+- **D.** enam giliran
 
-Untuk proyek sejarah, sumber diperiksa pada tahap S, judul ditulis pada J, dan poster dipajang pada P. S harus selesai sebelum J; J sebelum P. Dua anak dapat bekerja bersamaan pada kartu berbeda. Setiap tahap memerlukan satu putaran penuh, satu anak hanya mengerjakan satu tahap per putaran. Ada dua kartu, semua tahap masing-masing wajib dilakukan; belum ada yang dimulai.
+**Kunci: B.** Total sembilan pekerjaan tahap, dua murid dapat menyelesaikan paling banyak dua tiap giliran, sehingga sekurangnya lima. Contoh: 1 periksa A/B; 2 ringkas A dan periksa C; 3 periksa akhir A dan ringkas B; 4 periksa akhir B dan ringkas C; 5 periksa akhir C.
 
-Pada akhir putaran pertama S kedua kartu selesai. Satu judul ditulis tanpa memeriksa hasil sumber. Apa yang perlu dinilai?
+## 90. Sulit — ID 70638
 
-A. urutan waktu saja menjamin isi judul pasti benar
-B. penulisan harus memakai hasil pemeriksaan, bukan sekadar terjadi setelah waktunya
-C. semua sumber harus dibuang karena satu judul salah
-D. poster boleh dipajang sebelum judul diperbaiki
+Dua murid selesai memeriksa sumber kartu A dan B. Mereka kemudian menulis judul, tetapi baru diketahui bahwa salah satu judul menukar Piagam Jakarta dengan pengesahan UUD. Kelas ingin memajang kartu yang valid tanpa menunda bagian yang sudah benar. Apa langkahnya?
 
-**Kunci: B.** Prasyarat S sebelum J mempunyai tujuan ketepatan isi. Waktu berurutan tidak menjamin penulis benar-benar menggunakan hasil pemeriksaan.
+- **A.** Pajang keduanya segera karena tahap menulis sudah berlangsung setelah pemeriksaan.
+- **B.** Tinjau dan betulkan kartu yang keliru berdasarkan sumber, sementara kartu lain dapat diperiksa akhir jika siap.
+- **C.** Batalkan hasil pemeriksaan kedua kartu dan hapus semua sumber.
+- **D.** Tukar judul kartu yang benar agar bentuk kedua judul terlihat sama.
 
-## 91. Sulit
+**Kunci: B.** Urutan tahap saja tidak membuktikan isi benar. Perbaikan menargetkan kartu keliru, dan kartu yang sudah sesuai tetap dapat melanjutkan pemeriksaan akhir.
 
-Untuk proyek sejarah, sumber diperiksa pada tahap S, judul ditulis pada J, dan poster dipajang pada P. S harus selesai sebelum J; J sebelum P. Dua anak dapat bekerja bersamaan pada kartu berbeda. Setiap tahap memerlukan satu putaran penuh, satu anak hanya mengerjakan satu tahap per putaran. Ada dua kartu, semua tahap masing-masing wajib dilakukan; belum ada yang dimulai.
+## 91. Sulit — ID 70640
 
-Jika satu anak tidak hadir sejak awal, dan satu anak tersisa harus mengerjakan semua enam tahap satu per satu, waktu minimum ialah ...
+Kelas memerlukan seorang pembaca arsip, seorang penyusun linimasa, dan seorang penyaji. Tia hanya dapat membaca arsip; Rani dapat menyusun linimasa atau menyaji; Beni hanya dapat menyaji. Setiap murid mengisi tepat satu peran. Pembagian yang memenuhi seluruh tugas ialah ... .
 
-A. dua putaran
-B. empat putaran
-C. enam putaran
-D. tiga putaran
+- **A.** Tia menyusun linimasa, Rani membaca, Beni menyaji.
+- **B.** Tia membaca dan menyaji, Rani menyusun linimasa, Beni tidak bekerja.
+- **C.** Tia membaca, Rani menyusun linimasa, Beni menyaji.
+- **D.** Tia membaca, Rani menyaji, Beni menyusun linimasa.
 
-**Kunci: C.** Ada dua kartu dengan masing-masing tiga tahap. Tanpa pekerjaan bersamaan, satu anak memerlukan enam putaran untuk enam pekerjaan penuh.
+**Kunci: C.** Tia hanya memiliki peran membaca, Beni menyaji, Rani menyusun linimasa. Ketiganya berkontribusi sesuai kemampuan yang dinyatakan.
 
-## 92. Sulit
+## 92. Sulit — ID 70642
 
-Untuk proyek sejarah, sumber diperiksa pada tahap S, judul ditulis pada J, dan poster dipajang pada P. S harus selesai sebelum J; J sebelum P. Dua anak dapat bekerja bersamaan pada kartu berbeda. Setiap tahap memerlukan satu putaran penuh, satu anak hanya mengerjakan satu tahap per putaran. Ada dua kartu, semua tahap masing-masing wajib dilakukan; belum ada yang dimulai.
+Tiga kartu harus memenuhi pemeriksaan sumber dan pemeriksaan tanggal sebelum dipajang. Buku catatan menyatakan A lolos keduanya, B sudah diperiksa sumber tetapi belum tanggal, C sudah diperiksa tanggal tetapi sumber belum ditelusuri. Tim sudah memajang ketiganya. Klaim mana dapat dipertanggungjawabkan saat ini?
 
-Laporan “dua poster dipajang sehingga semua sumber pasti diperiksa” dapat diterima hanya jika ...
+- **A.** Hanya A terbukti memenuhi dua pemeriksaan; B dan C memerlukan pemeriksaan yang belum selesai.
+- **B.** Seluruh kartu memenuhi pemeriksaan karena sudah dipajang.
+- **C.** B siap karena sumbernya telah diperiksa, tetapi A belum siap.
+- **D.** C siap karena tanggal benar, sehingga pemeriksaan sumber tidak diperlukan.
 
-A. ada catatan pelaksanaan yang memastikan S dan J tiap kartu, bukan hasil pajang saja
-B. poster berada di papan paling atas
-C. ukuran kedua poster sama
-D. semua nama ditulis dengan warna sama
+**Kunci: A.** A lolos kedua syarat. B dan C masing-masing masih kurang satu tahap; pajangan tidak menggantikan bukti pemeriksaan.
 
-**Kunci: A.** Hasil pajangan tidak sendirinya membuktikan seluruh tahap sebelumnya dilakukan. Catatan pelaksanaan perlu mendukung klaim pemeriksaan sumber.
+## 93. Sulit — ID 70644
 
-## 93. Sulit
+Enam murid menyiapkan pameran. Semuanya membaca versi awal, empat telah menanggapinya. Versi baru memperbaiki satu pasang tanggal dan peristiwa. Baru dua murid, keduanya telah menanggapi versi awal, yang juga sudah melihat serta menanggapi koreksi itu. Semua murid wajib mendapat kesempatan menanggapi versi terbaru. Berapa murid yang masih perlu diberi kesempatan atas versi terbaru?
 
-Enam murid menyiapkan pameran Pancasila. Setiap murid wajib mendapat satu kesempatan menyampaikan tanggapan terhadap isi terbaru. Empat sudah menanggapi versi 1. Dua lainnya baru membaca versi 1 dan belum menanggapi. Versi 2 hanya membetulkan pasangan nama lembaga pada satu kartu; tanggal, urutan, dan kartu lain tetap.
+- **A.** dua
+- **B.** empat
+- **C.** enam
+- **D.** tiga
 
-Rencana yang memenuhi kesempatan atas isi terbaru tanpa mengulang semua bagian yang tetap ialah ...
+**Kunci: B.** Hanya dua orang telah menanggapi koreksi baru. Empat sisanya belum memiliki kesempatan yang tercatat pada versi terbaru, walaupun sebagian sudah menanggapi versi awal.
 
-A. minta hanya dua murid membaca koreksi dan langsung pajang
-B. jelaskan koreksi kepada semua, beri kesempatan menanggapi bagian baru; dua murid tetap mendapat kesempatan atas isi lain yang belum ditanggapi
-C. hapus semua tanggapan lama meskipun tidak terkait bagian yang berubah
-D. anggap empat tanggapan lama otomatis mencakup semua isi baru
+## 94. Sulit — ID 70646
 
-**Kunci: B.** Semua perlu mengetahui serta mendapat ruang menanggapi perubahan. Dua murid juga belum memiliki kesempatan pada bagian tetap, sementara empat murid tidak harus mengulang seluruh tanggapan yang masih relevan.
+Enam murid berdiskusi. Empat telah berbicara masing-masing satu kali, satu menulis dua usul yang dibacakan dengan izinnya, dan satu belum menyampaikan usul. Pencatat berkata “sudah ada enam usul, berarti keenam murid telah didengar”. Bagaimana memperbaiki catatan?
 
-## 94. Sulit
+- **A.** Lima murid telah menyampaikan usul melalui lisan atau tulisan; satu murid masih perlu kesempatan.
+- **B.** Keenam murid telah didengar karena ada enam usul.
+- **C.** Hanya empat murid telah didengar karena usul tertulis tidak layak dihitung.
+- **D.** Dua murid belum didengar karena tulisan selalu dihitung sebagai milik pembaca.
 
-Enam murid menyiapkan pameran Pancasila. Setiap murid wajib mendapat satu kesempatan menyampaikan tanggapan terhadap isi terbaru. Empat sudah menanggapi versi 1. Dua lainnya baru membaca versi 1 dan belum menanggapi. Versi 2 hanya membetulkan pasangan nama lembaga pada satu kartu; tanggal, urutan, dan kartu lain tetap.
+**Kunci: A.** Empat pembicara dan satu penulis usul adalah lima orang berbeda. Dua usul dari satu penulis tidak menjadi dua orang; satu anggota masih perlu kesempatan.
 
-Pencatat menyebut keenam murid sudah menanggapi karena semuanya sudah membaca. Kekeliruannya ialah ...
+## 95. Sulit — ID 70648
 
-A. menyamakan kesempatan membaca dengan pelaksanaan tanggapan
-B. menganggap membaca selalu tidak bermanfaat
-C. menghitung enam sebagai angka ganjil
-D. menganggap empat tanggapan lama tidak pernah terjadi
+Kelompok memilih judul pameran setelah enam murid membaca sumber. Empat setuju dengan judul A; seorang menilai judul B lebih tepat karena mencantumkan tanggal yang tidak ada di A; satu belum memberi tanggapan. Guru meminta semua usul didengar dan diperiksa sebelum keputusan dibuat. Tindakan yang memenuhi syarat ialah ... .
 
-**Kunci: A.** Membaca dan menanggapi merupakan dua tahap berbeda. Data hanya menyebut empat sudah menanggapi versi lama, bukan enam sudah menanggapi versi terbaru.
+- **A.** langsung memilih A karena empat suara sudah lebih banyak tanpa menelaah usul B
+- **B.** menghapus usul B karena satu orang belum menanggapi
+- **C.** memaksa dua murid lainnya memilih A agar dapat segera dipajang
+- **D.** memeriksa alasan dan sumber pada judul B, memberi murid keenam kesempatan menanggapi, lalu membahas keputusan
 
-## 95. Sulit
+**Kunci: D.** Jumlah pendukung tidak menghapus kebutuhan menilai alasan dan memastikan akses tanggapan setiap anggota. Pilihan akhir perlu mempertimbangkan sumber serta suara yang belum didengar.
 
-Enam murid menyiapkan pameran Pancasila. Setiap murid wajib mendapat satu kesempatan menyampaikan tanggapan terhadap isi terbaru. Empat sudah menanggapi versi 1. Dua lainnya baru membaca versi 1 dan belum menanggapi. Versi 2 hanya membetulkan pasangan nama lembaga pada satu kartu; tanggal, urutan, dan kartu lain tetap.
+## 96. Sulit — ID 70650
 
-Koreksi nama lembaga harus dicatat sebagai ...
+Lima anggota membuat poster. Empat menerima draf baru pada pagi hari dan mendiskusikannya, tetapi satu anggota baru menerima draf lama. Rencananya kelompok akan mengambil keputusan sore hari. Apa yang perlu dilakukan agar keputusan benar-benar mengenai draf terbaru?
 
-A. penghapusan hak dua murid berpendapat
-B. perubahan semua tanggal sejarah
-C. bukti bahwa seluruh kartu tak pernah benar
-D. perubahan pada satu bagian isi, dengan tanggal serta urutan tetap
+- **A.** Berikan draf terbaru kepada anggota yang belum mendapatkannya dan beri kesempatan menanggapi sebelum keputusan.
+- **B.** Hitung draf lama sebagai persetujuan atas draf baru karena keduanya bertema Pancasila.
+- **C.** Ajak anggota itu menandatangani hasil tanpa menjelaskan koreksi.
+- **D.** Batalkan masukan empat anggota lain meskipun mereka telah menerima draf terbaru.
 
-**Kunci: D.** Ruang koreksi dinyatakan terbatas. Catatan tidak boleh menjadikannya perubahan semua bagian atau alasan meniadakan kesempatan murid.
+**Kunci: A.** Kesempatan yang adil memerlukan akses pada informasi yang sama. Anggota dengan draf lama belum dapat dianggap memahami perubahan terbaru.
 
-## 96. Sulit
+## 97. Sulit — ID 70652
 
-Enam murid menyiapkan pameran Pancasila. Setiap murid wajib mendapat satu kesempatan menyampaikan tanggapan terhadap isi terbaru. Empat sudah menanggapi versi 1. Dua lainnya baru membaca versi 1 dan belum menanggapi. Versi 2 hanya membetulkan pasangan nama lembaga pada satu kartu; tanggal, urutan, dan kartu lain tetap.
+Pameran mewajibkan setiap kartu mempunyai tanggal tepat, uraian peristiwa tepat, dan rujukan. A sudah lengkap. B uraiannya benar, tetapi salah tanggal dan belum mencantumkan rujukan. C tanggalnya benar dan sudah bersumber tetapi salah uraian; D tanggal dan uraian sudah benar, belum ada rujukan. Satu tindakan memperbaiki tepat satu kekurangan. Berapa tindakan minimum untuk menyiapkan semua kartu?
 
-Jika satu murid sudah menanggapi versi 1 tetapi absen saat koreksi dijelaskan, apa langkah sebelum mengklaim semua mendapat akses isi terbaru?
+- **A.** tiga
+- **B.** empat
+- **C.** lima
+- **D.** enam
 
-A. menyediakan cara agar ia menerima koreksi dan kesempatan menanggapinya
-B. mengganti namanya dengan nama pencatat
-C. menghapus kebutuhan akses karena mayoritas hadir
-D. menghitung kehadirannya kemarin sebagai akses hari ini
+**Kunci: B.** B perlu dua tindakan (tanggal, rujukan), C satu (uraian), D satu (rujukan). A tidak perlu diubah. Total minimum empat.
 
-**Kunci: A.** Klaim semua memerlukan pemenuhan pada tiap murid, termasuk yang absen saat pembaruan. Kesempatan lama belum mencakup informasi koreksi baru.
+## 98. Sulit — ID 70654
 
-## 97. Sulit
+Empat kartu sejarah harus mempunyai tanggal cocok, uraian benar, dan sumber. A lengkap; B hanya kurang sumber; C salah tanggal dan kurang sumber; D hanya salah uraian. Waktu tersedia untuk tepat dua perbaikan, masing-masing memperbaiki satu kekurangan. Agar jumlah kartu siap menjadi paling banyak, perbaiki ... .
 
-Catatan pameran menetapkan tiga syarat per kartu: tanggal cocok, peristiwa cocok, dan sumber dicantumkan. Kartu A memenuhi ketiganya. B tanggal/peristiwa cocok tetapi belum bersumber. C bersumber dan tanggal cocok tetapi peristiwanya tertukar. D peristiwa/sumber cocok tetapi salah tahun. Satu tindakan memperbaiki tepat satu kekurangan pada satu kartu; bagian benar dipertahankan.
+- **A.** tanggal dan sumber C, sehingga A dan C siap
+- **B.** tanggal C dan sumber B, sehingga A dan B siap
+- **C.** sumber B dan uraian D, sehingga A, B, D siap
+- **D.** sumber C dan uraian D, sehingga hanya A dan D siap
 
-Jumlah tindakan paling sedikit agar keempat kartu siap ialah ...
+**Kunci: C.** B dan D masing-masing memerlukan satu tindakan, sehingga dua tindakan dapat menambah dua kartu siap. C sendiri memerlukan dua; memilih C tidak menyiapkan dua kartu tambahan.
 
-A. empat tindakan
-B. tiga tindakan
-C. dua tindakan
-D. satu tindakan
+## 99. Sulit — ID 70656
 
-**Kunci: B.** B, C dan D masing-masing punya satu kekurangan berbeda. Tiga tindakan diperlukan dan cukup; A sudah siap tanpa diubah.
+Tim X memiliki tiga kartu masing-masing dengan sumber dicantumkan; salah satunya salah menghubungkan 22 Juni dengan pengesahan UUD. Tim Y memiliki tiga pasangan tanggal-peristiwa yang benar tetapi belum mencatat sumber pada salah satu. Guru meminta semua pasangan benar dan semua rujukan lengkap. Apa catatan yang tepat?
 
-## 98. Sulit
+- **A.** Tim X sudah siap hanya karena semua sumber ada; Y pasti salah seluruh tanggal.
+- **B.** Kedua tim perlu satu jenis perbaikan berbeda: X pada pasangan peristiwa, Y pada rujukan yang belum dicatat.
+- **C.** Tim Y sudah siap karena pasangan tepat; X harus menghapus semua sumber.
+- **D.** Kedua tim harus mengganti ketiga tanggal karena salah satu kartu belum siap.
 
-Catatan pameran menetapkan tiga syarat per kartu: tanggal cocok, peristiwa cocok, dan sumber dicantumkan. Kartu A memenuhi ketiganya. B tanggal/peristiwa cocok tetapi belum bersumber. C bersumber dan tanggal cocok tetapi peristiwanya tertukar. D peristiwa/sumber cocok tetapi salah tahun. Satu tindakan memperbaiki tepat satu kekurangan pada satu kartu; bagian benar dipertahankan.
+**Kunci: B.** X memiliki rujukan lengkap tetapi satu pasangan belum benar. Y pasangan benar tetapi satu rujukan belum ada. Syarat terpisah harus dipenuhi semuanya.
 
-Jika hanya sumber B ditambahkan, berapa kartu yang sudah memenuhi tiga syarat?
+## 100. Sulit — ID 70658
 
-A. tiga kartu, A/B/C
-B. empat kartu
-C. dua kartu, A dan B
-D. satu kartu, B saja
+Sebelum pameran, pemeriksa menemukan: kartu 1 Juni benar, kartu 22 Juni menyebut lembaga salah, kartu 18 Agustus belum memiliki sumber. Tim memperbaiki lembaga pada kartu kedua dan menambahkan sumber pada kartu ketiga. Seorang pembaca ikut membaca ketiga kartu, tetapi tidak menulis revisi. Laporan akhir yang akurat adalah ... .
 
-**Kunci: C.** A sejak awal lengkap. Menambahkan sumber B melengkapi B, sedangkan kesalahan peristiwa C dan tahun D belum diperbaiki.
+- **A.** Kartu 1 Juni dipertahankan; lembaga 22 Juni diperbaiki; sumber 18 Agustus ditambahkan; pembaca dicatat terpisah dari penyunting.
+- **B.** Ketiga tanggal diganti dan pembaca disebut satu-satunya pembuat seluruh isi.
+- **C.** Kartu 22 Juni dan 18 Agustus dihapus, semua sumber dipertahankan tanpa perubahan.
+- **D.** Semua kartu diperbaiki oleh pembaca karena ia menyampaikan hasilnya.
 
-## 99. Sulit
-
-Catatan pameran menetapkan tiga syarat per kartu: tanggal cocok, peristiwa cocok, dan sumber dicantumkan. Kartu A memenuhi ketiganya. B tanggal/peristiwa cocok tetapi belum bersumber. C bersumber dan tanggal cocok tetapi peristiwanya tertukar. D peristiwa/sumber cocok tetapi salah tahun. Satu tindakan memperbaiki tepat satu kekurangan pada satu kartu; bagian benar dipertahankan.
-
-Mengapa adanya sumber pada C tidak cukup untuk menyatakan C sudah benar?
-
-A. semua kartu bersumber tidak boleh dipajang
-B. kecocokan peristiwa merupakan syarat terpisah yang masih gagal
-C. sumber selalu membuat tanggal salah
-D. kartu C pasti menyalin B
-
-**Kunci: B.** Sumber membantu penelusuran tetapi tidak otomatis menjamin penyalinan peristiwa tepat. Data menunjukkan C masih mempunyai kekurangan pada pasangan peristiwa.
-
-## 100. Sulit
-
-Catatan pameran menetapkan tiga syarat per kartu: tanggal cocok, peristiwa cocok, dan sumber dicantumkan. Kartu A memenuhi ketiganya. B tanggal/peristiwa cocok tetapi belum bersumber. C bersumber dan tanggal cocok tetapi peristiwanya tertukar. D peristiwa/sumber cocok tetapi salah tahun. Satu tindakan memperbaiki tepat satu kekurangan pada satu kartu; bagian benar dipertahankan.
-
-Catatan akhir setelah tiga tindakan yang tepat seharusnya menyebut ...
-
-A. sumber B ditambah, peristiwa C diperbaiki, tahun D diperbaiki; A dipertahankan
-B. seluruh sumber dihapus agar seragam
-C. hanya gambar A diperbesar
-D. semua kartu diubah tahunnya
-
-**Kunci: A.** Tiga tindakan menyasar tiga kekurangan sebenarnya dan mempertahankan bagian yang sudah benar. Keseragaman tampilan tidak menggantikan ketepatan isi.
+**Kunci: A.** Catatan revisi perlu membatasi perubahan pada dua kekurangan nyata dan menghargai kontribusi setiap peran. Membacakan bukan sama dengan menyunting.

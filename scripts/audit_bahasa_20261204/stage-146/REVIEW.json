@@ -1,0 +1,60 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "e120123a309b35ead8f25d2b4347cb529a7278392b25f088c379a1ae6121b9f8",
+  "questions_read": 100,
+  "questions_reauthored": 32,
+  "questions_retained": 68,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "c4058815ba4593541ba8a946942c21b50ba845f0aa4caec8975a3f9a9b6c9f3f",
+  "findings": "All 100 originals read individually. 68 retained,32 revised. Clarify beat timing versus note density (#1/#13/#16/#28/#30/#33), tempo vs dynamics and pitch, duration versus onset intervals, two time scales, sync/phase and evidence. Remove repetitive short arithmetic wording, clarify #68 ketuk not tepuk, #75 comparison labels, #86 exact ratio wording, #100 constant tempo for each of two rounds. Three existing image refs,14 new diagrams checked; no fake audio.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      12,
+      37,
+      53
+    ],
+    "new_numbers": [
+      4,
+      7,
+      15,
+      24,
+      26,
+      33,
+      35,
+      38,
+      40,
+      50,
+      68,
+      75,
+      86,
+      100
+    ],
+    "new_source_count": 14,
+    "retained_media_sha256": "4627c739764ac7f082b0a9d7cd0fef39a359e94d38c1e8d95c2241f9403ef66e",
+    "media_source_sha256": "e2f4f3e1ebe3322547d9174d11a7aa14d36f4fb2a760ff261b55feef3174e81f",
+    "media_native_sha256": "80796d67f806e11b5f5d43949fb41565892aa4990a4f11b2af31969d61cb6bf2",
+    "media_design_sha256": "33cc4327b79abbbd3eb5ee28160d5abad996d809fc9fd0b163e3c80408530a29",
+    "visual_review": "Two original tempo diagrams and 14 new charts viewed on four contact sheets. Source/native pixels matched. No original files removed.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/seni-musik.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+    "guide_read": "Official CP Fase A XVIII.1 and Panduan Seni Musik 2025 printed19–24 plus p38 definition of tempo from Fase C used only as definition (not grade2 competency). https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf ; original RESEARCH.md, local semester1 unit02. Basic fast/slow pulse, body/objects, imitation and observation. No audio playback claims."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 tempo recognition and distinction from volume, note density, pitch;30 applied timing, comparisons and evidence;40 combined elapsed duration, constraints, phase, missing records and counterexamples",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited,32 revised and68 retained without version change. No new IDs.",
+    "Three original refs and fourteen new diagrams; no originals removed.",
+    "Written and diagram-based understanding, not a live listening or performance test. Seconds are symbolic music examples, not physical activity goals.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

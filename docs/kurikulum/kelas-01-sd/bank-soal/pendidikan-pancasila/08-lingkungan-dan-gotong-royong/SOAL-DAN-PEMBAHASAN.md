@@ -1,1106 +1,1108 @@
-# Soal dan pembahasan — 08-lingkungan-dan-gotong-royong
+# Lingkungan dan gotong royong — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Soal ini melatih pengenalan lingkungan rumah dan sekolah sebagai bagian NKRI, kepedulian terhadap fasilitas bersama, pembagian peran, dan penilaian rencana gotong royong. Kegiatan nyata bersama pendamping tetap diperlukan untuk menilai praktik.
 
-Menjaga lingkungan sekolah dapat dimulai dengan ...
+## 1. Mudah — ID 10208
 
-A. Membuang sampah pada tempatnya
-B. Melempar sampah ke halaman
-C. Mencoret dinding
-D. Merusak tanaman
+Di sekitar rumah Rani terdapat rumah tetangga, jalan kecil, dan taman yang dipakai warga. Ketiga tempat itu merupakan bagian dari ...
 
-**Kunci: A.** Membuang sampah pada tempatnya menjaga lingkungan tetap bersih.
+- **A.** lingkungan tempat tinggal Rani
+- **B.** ruang kelas Rani saja
+- **C.** barang pribadi milik Rani
+- **D.** isi tas sekolah Rani
 
-## 2. Mudah
+**Kunci: A.** Lingkungan tempat tinggal mencakup tempat dan orang di sekitarnya, termasuk jalan serta fasilitas yang digunakan warga bersama.
 
-Jika melihat sampah di lantai dan aman untuk diambil, kita dapat ...
+## 2. Mudah — ID 10210
 
-A. Menyembunyikannya di pot tanaman
-B. Memungut dan membuangnya pada tempat yang benar
-C. Menendangnya ke bawah meja
-D. Membiarkannya di jalan
+Warga sepakat menata taman. Ada yang mengumpulkan daun, ada yang menyiapkan wadah, dan ada yang merapikan alat. Kegiatan itu disebut ...
 
-**Kunci: B.** Memungut sampah membantu menjaga kebersihan.
+- **A.** perlombaan mencari pemenang
+- **B.** gotong royong
+- **C.** pekerjaan pribadi yang tidak saling berkaitan
+- **D.** pergantian nama tempat tinggal
 
-## 3. Mudah
+**Kunci: B.** Gotong royong ialah kerja bersama untuk mencapai tujuan yang bermanfaat bagi orang banyak. Tugas berbeda dapat mendukung tujuan yang sama.
 
+## 3. Mudah — ID 10212
 
 
-![Ilustrasi soal](gambar/ditinjau-003-1.png)
 
+![Kartu pengalaman](gambar/ditinjau-003-1.png)
 
-Tanaman di halaman perlu ...
 
-A. Diinjak setiap hari
-B. Ditutup dengan sampah
-C. Dirawat dan tidak dirusak
-D. Dicabut untuk bermain
+Pada ilustrasi “Merawat lingkungan”, terdapat wadah bertuliskan SAMPAH. Apa kegunaan wadah itu bagi orang yang memakai lingkungan bersama?
 
-**Kunci: C.** Merawat tanaman menjaga lingkungan sekolah.
+- **A.** tempat menyimpan alat tulis yang digunakan setiap murid
+- **B.** tempat menampung bahan untuk semua tanaman
+- **C.** tempat membuang sampah yang sesuai agar lingkungan tetap bersih
+- **D.** tempat meletakkan sepatu orang yang masuk
 
-## 4. Mudah
+**Kunci: C.** Tulisan SAMPAH menunjukkan fungsi wadah. Memakainya sesuai fungsi membantu menjaga lingkungan bersama tanpa menyebarkan sampah.
 
-Gotong royong berarti ...
+## 4. Mudah — ID 10214
 
-A. Bekerja sendiri sambil mengganggu
-B. Berebut tugas
-C. Menyuruh satu anak bekerja semuanya
-D. Bekerja bersama untuk tujuan baik
+Dodi selesai bermain di taman kampung dengan membawa bungkus makanan kosong. Siapa yang bertanggung jawab menjaga agar bungkus itu tidak tertinggal?
 
-**Kunci: D.** Gotong royong adalah bekerja bersama.
+- **A.** hanya warga yang datang paling awal
+- **B.** hanya petugas taman meskipun Dodi masih di sana
+- **C.** anak lain yang tidak membawa makanan
+- **D.** Dodi sebagai pengguna taman
 
-## 5. Mudah
+**Kunci: D.** Pengguna ruang bersama dapat menjaga lingkungan melalui tindakan sederhana, termasuk membuang sampahnya pada tempat yang sesuai.
 
-Setelah bermain di taman, alat permainan sebaiknya ...
+## 5. Mudah — ID 10216
 
-A. Dikembalikan ke tempatnya
-B. Ditinggalkan di jalan
-C. Dilempar ke tanaman
-D. Dibawa pulang tanpa izin
+Sebuah sekolah berada di wilayah Indonesia. Halaman, ruang kelas, dan lingkungan yang mengelilingi sekolah merupakan bagian dari wilayah ...
 
-**Kunci: A.** Merapikan alat menjaga tempat bersama.
+- **A.** Negara Kesatuan Republik Indonesia
+- **B.** satu rumah pribadi murid saja
+- **C.** satu negara yang ditentukan ketua kelas
+- **D.** wilayah di luar Indonesia karena digunakan untuk belajar
 
-## 6. Mudah
+**Kunci: A.** Lingkungan sekolah berada dalam wilayah NKRI. Menjaga tempat belajar juga menjadi bentuk kepedulian terhadap lingkungan Indonesia.
 
-Di lingkungan rumah, daun kering menumpuk di halaman. Keluarga dapat ...
+## 6. Mudah — ID 10218
 
-A. Membiarkan jalan tertutup
-B. Membersihkannya bersama sesuai kemampuan
-C. Mendorong daun ke jalan
-D. Membakar sendiri tanpa bantuan orang dewasa
+Di perkampungan ada rumah warga, halaman pribadi, dan jalan yang dipakai semua warga. Manakah contoh tempat yang perlu dijaga untuk kepentingan orang yang melintas bersama?
 
-**Kunci: B.** Kerja bersama membantu membersihkan lingkungan; kegiatan berbahaya perlu pendampingan.
+- **A.** lemari pribadi di rumah Nia
+- **B.** jalan kampung
+- **C.** tas sekolah milik Riko
+- **D.** kotak mainan milik satu anak
 
-## 7. Mudah
+**Kunci: B.** Jalan kampung digunakan oleh banyak orang. Warga mempunyai tanggung jawab bersama menjaga agar jalan tetap layak dan aman dilalui.
 
-Kelas yang bersih dan nyaman merupakan tanggung jawab ...
+## 7. Mudah — ID 10220
 
-A. Hanya petugas kebersihan
-B. Tidak ada seorang pun
-C. Semua warga kelas sesuai tugasnya
-D. Hanya satu murid yang tidak bermain
+Kelas merawat tanaman pada pot yang diletakkan di halaman. Apa cara anak ikut menjaga tanaman sesuai arahan guru?
 
-**Kunci: C.** Setiap orang dapat ikut menjaga ruang bersama sesuai kemampuannya.
+- **A.** memindahkan pot ke tempat yang dipilih sendiri tanpa izin
+- **B.** mengambil daun tanaman untuk permainan tanpa arahan
+- **C.** membantu perawatan sesuai jadwal yang disepakati
+- **D.** menaruh alat kelas di dalam pot
 
-## 8. Mudah
+**Kunci: C.** Tanaman milik bersama dirawat sesuai petunjuk dan pembagian tugas agar tetap dapat digunakan sebagai bagian lingkungan kelas.
 
-Jika teman sedang menyiram tanaman, bantuan yang sesuai adalah ...
+## 8. Mudah — ID 10222
 
-A. Menginjak tanaman
-B. Membuka keran sampai meluap
-C. Menumpahkan air ke teman
-D. Membantu membawa air jika aman dan diminta
+Petugas kebersihan baru selesai merapikan ruang kelas. Murid akan kembali menggunakan ruangan itu. Apa bentuk penghargaan terhadap pekerjaan petugas?
 
-**Kunci: D.** Bantuan aman mendukung perawatan tanaman.
+- **A.** menganggap semua sampah selalu menjadi tugas petugas
+- **B.** memindahkan hasil sapuan ke ruang kelas lain
+- **C.** menggunakan alat petugas tanpa meminta izin
+- **D.** menjaga kelas tetap rapi dan tidak meninggalkan sampah baru
 
-## 9. Mudah
+**Kunci: D.** Penghargaan terhadap petugas dapat ditunjukkan dengan menjaga hasil kerjanya. Murid juga mempunyai tanggung jawab menjaga ruang bersama.
 
-Di lingkungan tempat tinggal ada rumah, jalan, dan tempat bermain. Semuanya perlu ...
+## 9. Mudah — ID 10224
 
-A. Dijaga agar nyaman digunakan bersama
-B. Dicoret agar berbeda
-C. Dikotori saat ramai
-D. Dibiarkan rusak
+Nina tinggal di daerah dekat pantai, sedangkan Riko tinggal dekat perbukitan. Apa yang dapat dipelajari dari dua contoh tempat tinggal itu?
 
-**Kunci: A.** Lingkungan bersama perlu dijaga oleh orang yang menggunakannya.
+- **A.** lingkungan alam di Indonesia dapat memiliki ciri berbeda
+- **B.** semua tempat tinggal di Indonesia harus berada di dekat pantai
+- **C.** perbedaan bentuk alam membuat salah satu tempat bukan bagian Indonesia
+- **D.** semua warga harus tinggal di lokasi yang sama
 
-## 10. Mudah
+**Kunci: A.** Indonesia memiliki lingkungan yang beragam. Pantai dan perbukitan dapat menjadi ciri tempat tinggal yang berbeda dalam satu negara.
 
-Apa contoh kerja sama di kelas?
+## 10. Mudah — ID 10226
 
-A. Membiarkan satu teman bekerja sendiri
-B. Menyusun buku bersama setelah dipakai
-C. Menyebarkan buku ke lantai
-D. Menyembunyikan alat teman
+Setelah bermain di halaman rumah, Amir meninggalkan sepeda kecil di tengah jalur masuk. Mengapa sepeda perlu dipindahkan ke tempat yang disediakan?
 
-**Kunci: B.** Menyusun buku bersama adalah kerja sama menjaga kelas.
+- **A.** agar sepeda tidak lagi boleh digunakan
+- **B.** agar jalan masuk tetap mudah dan aman dilalui
+- **C.** agar setiap warga harus memiliki sepeda sama
+- **D.** agar permainan berikutnya selalu dilakukan di tengah pintu
 
-## 11. Mudah
+**Kunci: B.** Jalur masuk digunakan oleh anggota keluarga dan tamu. Menaruh barang di tempat yang tepat membantu menjaga akses bersama.
 
-Daun kering berserakan di halaman. Bantuan yang sesuai untuk anak ialah ...
+## 11. Mudah — ID 67482
 
-A. menaruhnya di tas teman
-B. membakarnya sendiri
-C. melemparnya ke jalan
-D. menyapunya dengan arahan
+Orang yang tinggal di rumah dekat rumah kita dapat disebut ...
 
-**Kunci: D.** Menyapu sesuai arahan merupakan bantuan yang aman.
+- **A.** petugas perpustakaan semata
+- **B.** semua anggota keluarga kita
+- **C.** murid dari satu kelas saja
+- **D.** tetangga
 
-## 12. Mudah
+**Kunci: D.** Tetangga adalah orang yang tinggal di lingkungan sekitar. Mereka dapat saling menghargai dan bekerja sama menjaga lingkungan tempat tinggal.
 
-Sampah plastik di halaman sebaiknya ...
+## 12. Mudah — ID 67484
 
-A. dimasukkan ke tempat sampah yang sesuai
-B. dimasukkan ke pot tanaman
-C. dibiarkan di pintu
-D. dilempar ke selokan
+Guru meminta contoh gotong royong di sekolah. Manakah contoh yang menunjukkan beberapa orang bekerja untuk tujuan yang sama?
 
-**Kunci: A.** Sampah disimpan pada tempat yang disediakan.
+- **A.** murid mengumpulkan buku dan menatanya bersama agar pojok baca siap dipakai
+- **B.** seorang anak membaca buku untuk dirinya sendiri
+- **C.** dua murid menyimpan alat masing-masing tanpa kegiatan bersama
+- **D.** seorang murid memilih warna gambar kesukaannya
 
-## 13. Mudah
+**Kunci: A.** Gotong royong melibatkan kerja bersama untuk kepentingan bersama. Menata pojok baca yang akan digunakan kelas merupakan contoh yang sesuai.
 
-Saat kerja bakti, warga melakukan pekerjaan ...
+## 13. Mudah — ID 67486
 
-A. untuk mengganggu tetangga
-B. agar halaman lebih kotor
-C. bersama sesuai peran
-D. dengan saling mengejek
+Pada kerja bakti, Rani menata kartu perlengkapan, sementara Bimo mempersiapkan kotak penyimpanannya. Mengapa peran mereka dapat saling membantu?
 
-**Kunci: C.** Kerja bakti merupakan kegiatan bersama untuk kepentingan lingkungan.
+- **A.** hanya tugas menyiapkan kotak yang boleh diakui
+- **B.** keduanya harus melakukan pekerjaan sama persis
+- **C.** keduanya mendukung tujuan menyimpan perlengkapan dengan rapi
+- **D.** alat tidak perlu disimpan jika tugas berbeda
 
-## 14. Mudah
+**Kunci: C.** Pembagian pekerjaan sesuai kemampuan dapat saling melengkapi. Hasil rapi tercapai melalui kontribusi masing-masing.
 
-Tugas menyiram pot ringan dapat dilakukan anak dengan ...
+## 14. Mudah — ID 67488
 
-A. memanjat pagar
-B. menyiram kabel
-C. berlari membawa ember penuh
-D. arahan pendamping
+Di taman ada bangku yang boleh digunakan warga. Setelah makan di sana, Riko melihat bungkus bekalnya di dekat bangku. Apa yang seharusnya ia lakukan?
 
-**Kunci: D.** Arahan membantu pekerjaan dilakukan dengan aman.
+- **A.** pindahkan bungkus ke bangku berikutnya
+- **B.** simpan di bawah bangku agar tidak terlihat
+- **C.** tinggalkan bungkus karena bangku bukan miliknya
+- **D.** masukkan bungkus ke tempat sampah yang sesuai
 
-## 15. Mudah
+**Kunci: D.** Fasilitas bersama perlu dijaga oleh pengguna. Membawa atau membuang bungkus pada tempat yang tepat membantu orang berikutnya menikmati taman.
 
-Selokan tersumbat sampah. Anak sebaiknya ...
+## 15. Mudah — ID 67490
 
-A. mendorong teman masuk
-B. menambah sampah
-C. masuk ke selokan sendiri
-D. memberi tahu orang dewasa
+Tetangga sedang beristirahat. Ani dan teman-temannya dapat bermain di halaman dengan cara yang tidak mengganggu. Apa pilihan yang tepat?
 
-**Kunci: D.** Pembersihan area berisiko ditangani orang dewasa.
+- **A.** memainkan musik keras dekat jendela tetangga
+- **B.** meminta tetangga ikut bermain saat sedang beristirahat
+- **C.** menganggap tempat tinggal bersama tidak memerlukan perhatian kepada orang lain
+- **D.** pilih permainan yang tenang di tempat yang telah diizinkan
 
-## 16. Mudah
+**Kunci: D.** Menjaga lingkungan juga berarti menjaga kenyamanan penghuninya. Pilihan permainan dapat disesuaikan agar tidak mengganggu tetangga.
 
-Jalan masuk rumah perlu dijaga agar ...
+## 16. Mudah — ID 67492
 
-A. penuh sampah
-B. licin oleh air
-C. selalu tertutup mainan
-D. mudah dan aman dilalui
+Saat mengamati halaman, Tia melihat pecahan kaca di dekat jalan. Apa bantuan yang dapat diberikan anak kelas satu dengan aman?
 
-**Kunci: D.** Jalur yang lapang membantu keselamatan orang lewat.
+- **A.** menunggu sampai teman menginjaknya agar diketahui letaknya
+- **B.** membiarkan pecahan tanpa mengatakan kepada siapa pun
+- **C.** meminta anak lain mengambil pecahan sendiri
+- **D.** menjauh dari pecahan dan memberi tahu orang dewasa
 
-## 17. Mudah
+**Kunci: D.** Pecahan kaca perlu ditangani orang dewasa. Melaporkan lokasi membantu pengelola menjaga keselamatan lingkungan.
 
-Teman sedang membawa kotak ringan bersama pendamping. Sikap yang membantu ialah ...
+## 17. Mudah — ID 67494
 
-A. mendorong dari belakang
-B. memberi jalan
-C. menghalangi pintu
-D. menarik kotaknya
+Bola Rino menggelinding ke halaman tetangga. Ia tidak mempunyai izin masuk. Apa yang perlu dilakukan?
 
-**Kunci: B.** Memberi jalan membantu membawa barang dengan aman.
+- **A.** masuk karena bola milik Rino sendiri
+- **B.** minta bantuan orang dewasa untuk meminta izin mengambil bola
+- **C.** menganggap semua halaman merupakan tempat umum
+- **D.** mengambil barang lain milik tetangga sebagai ganti
 
-## 18. Mudah
+**Kunci: B.** Menjaga hubungan dengan warga berarti menghormati batas tempat pribadi. Orang dewasa dapat membantu meminta izin dan mengambil bola dengan aman.
 
-Tanaman bersama perlu dirawat. Tindakan yang tepat ialah ...
+## 18. Mudah — ID 67496
 
-A. menyiram secukupnya sesuai arahan
-B. menginjak pot
-C. mencabut semua daun
-D. menuang sabun
+Guru meminta murid menggunakan air seperlunya saat mencuci alat yang aman. Mengapa air yang tidak lagi diperlukan sebaiknya tidak dibiarkan mengalir?
 
-**Kunci: A.** Tanaman dirawat dengan cara sesuai kebutuhannya.
+- **A.** agar tidak terbuang sia-sia dan dapat dimanfaatkan sesuai kebutuhan
+- **B.** agar setiap orang tidak lagi boleh memakai air
+- **C.** agar alat menjadi milik orang terakhir yang menggunakan air
+- **D.** agar seluruh pekerjaan pembersihan dihentikan
 
-## 19. Mudah
+**Kunci: A.** Penggunaan air secukupnya merupakan tanggung jawab terhadap sumber daya bersama. Menjaga keran dilakukan sesuai arahan dan dengan cara aman.
 
-Setelah kerja bakti, alat pinjaman perlu ...
+## 19. Mudah — ID 67498
 
-A. disembunyikan
-B. dibawa pulang tanpa izin
-C. dibersihkan dan dikembalikan sesuai arahan
-D. dilempar ke selokan
+Dina mengamati sekitar sekolah bersama guru. Ia melihat ruang kelas, halaman, dan pohon. Manakah yang merupakan contoh bagian alami dari lingkungan itu?
 
-**Kunci: C.** Perawatan dan pengembalian merupakan tanggung jawab pemakai.
+- **A.** pintu ruang kelas
+- **B.** papan pengumuman
+- **C.** pohon
+- **D.** bangku buatan
 
-## 20. Mudah
+**Kunci: C.** Pohon merupakan unsur alam, sedangkan pintu, papan, dan bangku merupakan benda buatan manusia. Semua dapat dijaga sebagai bagian lingkungan sekolah.
 
-Bekerja sama membersihkan lingkungan dapat membuat pekerjaan ...
+## 20. Mudah — ID 67500
 
-A. boleh dilakukan dengan saling mendorong
-B. selalu harus dilakukan satu orang
-C. lebih terbantu karena peran dibagi
-D. tidak memerlukan aturan
+Dalam lingkungan kampung, warga saling bertegur sapa dan merencanakan kegiatan bersama. Contoh itu menunjukkan hubungan ...
 
-**Kunci: C.** Pembagian peran mendukung penyelesaian pekerjaan bersama.
+- **A.** antara semua benda mati di halaman
+- **B.** antara warna pagar dan jenis tas sekolah
+- **C.** antara orang-orang di lingkungan tempat tinggal
+- **D.** antara tanaman tanpa adanya manusia
 
-## 21. Mudah
+**Kunci: C.** Lingkungan sosial mencakup orang dan hubungan di antara mereka, misalnya tetangga yang bekerja bersama menjaga tempat tinggal.
 
-Rina ingin membantu tetapi belum tahu tugasnya. Ia perlu ...
+## 21. Mudah — ID 67502
 
-A. bertanya kepada pendamping
-B. memakai semua alat tanpa izin
-C. mengangkat benda terberat
-D. menyalahkan teman
+Guru mengajak kelas menata taman. Lala belum tahu bagian yang boleh ia kerjakan. Apa yang dapat dilakukannya sebelum mulai?
 
-**Kunci: A.** Pendamping dapat memberi tugas sesuai kemampuan.
+- **A.** bertanya kepada guru tentang tugas ringan dan aman
+- **B.** memilih sendiri alat yang tidak dikenalnya
+- **C.** mengambil pekerjaan orang lain tanpa pembicaraan
+- **D.** menentukan seluruh tugas teman tanpa arahan
 
-## 22. Mudah
+**Kunci: A.** Pembagian tugas dengan pendamping membantu murid mengetahui perannya dan ikut bekerja sesuai kemampuan.
 
-Kaca pecah terlihat di halaman. Anak sebaiknya ...
+## 22. Mudah — ID 67504
 
-A. menendangnya
-B. meminta adik memungut
-C. menjauh dan memberi tahu orang dewasa
-D. mengambil dengan tangan kosong
+Warga meminjamkan sapu untuk kegiatan bersama. Apa yang perlu dilakukan setelah pemakaian selesai?
 
-**Kunci: C.** Pecahan kaca berbahaya dan perlu ditangani orang dewasa.
+- **A.** masukkan sapu ke tas pribadi karena pernah digunakan
+- **B.** ganti nama pemilik pada sapu
+- **C.** kembalikan sapu sesuai kesepakatan dan hargai bantuan pemilik
+- **D.** biarkan sapu di jalur keluar sampai warga mencarinya
 
-## 23. Mudah
+**Kunci: C.** Alat pinjaman tetap milik pemberi pinjaman. Pengguna menjaga dan mengembalikannya setelah kegiatan selesai.
 
-Tetangga sedang beristirahat. Saat bermain di dekatnya, kita ...
+## 23. Mudah — ID 67506
 
-A. menjaga suara agar tidak mengganggu
-B. mengetuk pagar keras
-C. memutar musik sekerasnya
-D. berteriak di jendela
+Sekolah menyediakan tempat untuk barang setelah bermain. Apa kebiasaan yang dapat mencegah alat berserakan sebelum pelajaran berikutnya?
 
-**Kunci: A.** Kenyamanan lingkungan perlu diperhatikan.
+- **A.** mengembalikan alat setiap selesai bermain
+- **B.** menunggu alat hilang dahulu sebelum mencari tempat
+- **C.** mengubah tempat penyimpanan tanpa memberi tahu
+- **D.** membuat aturan hanya untuk anak yang datang terlambat
 
-## 24. Mudah
+**Kunci: A.** Mengembalikan barang setelah setiap penggunaan menjaga kerapian dan membantu pengguna berikutnya menemukan alat.
 
-Keran taman masih mengalir setelah digunakan. Tindakan yang tepat jika aman dan diizinkan ialah ...
+## 24. Mudah — ID 67508
 
-A. menyembunyikan pegangannya
-B. menutupnya
-C. membiarkannya sepanjang hari
-D. mengalirkannya ke rak buku
+Di taman sekolah ada jalur berjalan yang digunakan murid. Guru meminta semua orang melewati jalur itu, bukan area tanaman. Apa tujuan tindakan tersebut?
 
-**Kunci: B.** Menutup keran menghindari pemborosan air.
+- **A.** agar taman tidak pernah boleh dikunjungi
+- **B.** menjaga tanaman sekaligus memungkinkan orang berjalan dengan tertib
+- **C.** agar setiap murid harus memiliki pot sendiri
+- **D.** agar semua tanaman menjadi milik pribadi murid
 
-## 25. Mudah
+**Kunci: B.** Jalur berjalan membantu melindungi area tanaman yang dirawat. Anak tetap dapat menikmati taman tanpa merusak tanaman.
 
-Nama jalan membantu orang mengenali ...
+## 25. Mudah — ID 67510
 
-A. nilai rapor semua warga
-B. kata sandi rumah
-C. lokasi suatu tempat
-D. makanan kesukaan semua orang
+Di lingkungan kampung ada papan bertuliskan “Ruang Baca Warga”. Mengapa papan itu bermanfaat?
 
-**Kunci: C.** Nama jalan merupakan penanda lokasi lingkungan.
+- **A.** menentukan buku kesukaan setiap warga
+- **B.** menunjukkan siapa yang boleh tinggal di kampung
+- **C.** membantu warga menemukan tempat membaca bersama
+- **D.** menjadi nama pribadi semua orang yang membaca
 
-## 26. Mudah
+**Kunci: C.** Penanda tempat memberi informasi tentang fasilitas dan fungsinya. Warga dapat menemukan ruang baca tanpa harus menebak lokasinya.
 
-Sekolah termasuk bagian dari ...
+## 26. Mudah — ID 67512
 
-A. daerah tanpa aturan
-B. lingkungan yang perlu dijaga
-C. tempat membuang sampah sembarangan
-D. milik satu murid saja
+Warga dari berbagai daerah mengumpulkan buku untuk ruang baca bersama. Apa yang mereka tunjukkan?
 
-**Kunci: B.** Lingkungan sekolah dijaga bersama oleh penggunanya.
+- **A.** semua warga harus mempunyai buku kesukaan sama dahulu
+- **B.** perbedaan asal tidak menghalangi kerja sama untuk tujuan baik
+- **C.** hanya satu daerah boleh menggunakan ruang baca
+- **D.** perbedaan asal menentukan siapa yang boleh membantu
 
-## 27. Mudah
+**Kunci: B.** Gotong royong dapat dilakukan oleh orang dari berbagai latar. Tujuan bersama membantu mereka saling melengkapi.
 
-Sebelum masuk halaman tetangga untuk mengambil bola, anak perlu ...
+## 27. Mudah — ID 67514
 
-A. meminta izin dengan pendamping
-B. bersembunyi
-C. merusak tanaman
-D. memanjat pagar
+Kelas menyisakan kertas bersih yang sisi belakangnya masih kosong. Guru mengizinkan kertas itu digunakan untuk latihan menggambar. Apa manfaat menyimpannya?
 
-**Kunci: A.** Izin menghargai pemilik tempat dan membantu menjaga keselamatan.
+- **A.** kertas yang masih berguna dapat dimanfaatkan kembali
+- **B.** semua kertas harus menjadi sampah setelah sekali dipakai
+- **C.** kertas dipakai untuk menutup jalur berjalan
+- **D.** tidak ada manfaat karena hanya kertas baru boleh dipakai
 
-## 28. Mudah
+**Kunci: A.** Menggunakan kembali bahan yang diizinkan mengurangi pemborosan. Bahan disimpan dengan rapi agar siap digunakan kembali.
 
-Teman mendapat tugas berbeda saat bersih-bersih. Perbedaan tugas dapat ...
+## 28. Mudah — ID 67516
 
-A. menjadi alasan mengejek
-B. menghapus kebutuhan kerja sama
-C. saling melengkapi
-D. membuat semua tugas tak penting
+Saat kerja bakti, satu anak mengumpulkan kertas ringan dan satu anak membuat tanda pengingat kebersihan atas arahan guru. Apa hubungan kedua tugas tersebut?
 
-**Kunci: C.** Tugas berbeda dapat mendukung satu tujuan bersama.
+- **A.** hanya pengumpul kertas boleh dianggap membantu
+- **B.** membuat tanda selalu menggantikan semua pekerjaan kebersihan
+- **C.** keduanya mendukung upaya menjaga lingkungan
+- **D.** anak yang memakai alat berbeda tidak dapat bekerja sama
 
-## 29. Mudah
+**Kunci: C.** Kerja bakti dapat mencakup perawatan langsung dan pengingat untuk menjaga hasilnya. Setiap tugas membantu tujuan bersama.
 
-Bungkus makanan jatuh dari tangan Riko. Ia bertanggung jawab dengan ...
+## 29. Mudah — ID 67518
 
-A. menendangnya ke selokan
-B. mengambil jika aman lalu membuang pada tempatnya
-C. menyembunyikannya di pot
-D. menyalahkan angin saja
+Di dekat rumah Dito terdapat halaman rumah nenek dan taman umum yang boleh digunakan warga. Tempat mana yang disediakan untuk dipakai bersama menurut cerita?
 
-**Kunci: B.** Sampah sendiri ditangani agar lingkungan tetap bersih.
+- **A.** halaman rumah nenek tanpa izin
+- **B.** taman umum
+- **C.** kamar pribadi tetangga
+- **D.** rak buku milik nenek
 
-## 30. Mudah
+**Kunci: B.** Taman umum disediakan untuk warga sesuai aturan pengelolanya. Tempat pribadi memerlukan izin pemilik.
 
-Saat melihat petugas lingkungan bekerja, anak menunjukkan hormat dengan ...
+## 30. Mudah — ID 67520
 
-A. mengganggu alatnya
-B. menghargai pekerjaan dan tidak menambah sampah
-C. mengejek pekerjaannya
-D. mengotori tempat yang sudah bersih
+Kelas menjaga halaman sekolah di Indonesia melalui jadwal tugas yang ringan. Mengapa kegiatan kecil ini juga berkaitan dengan cinta tanah air?
 
-**Kunci: B.** Penghargaan tampak melalui sikap dan kebiasaan menjaga kebersihan.
+- **A.** cinta tanah air hanya dapat ditunjukkan dengan pergi ke tempat jauh
+- **B.** mereka menunjukkan kepedulian pada lingkungan terdekat yang merupakan bagian dari Indonesia
+- **C.** halaman sekolah tidak berkaitan dengan negara tempatnya berada
+- **D.** kerja sama baru penting jika semua berasal dari satu daerah
 
-## 31. Sedang
+**Kunci: B.** Cinta tanah air dapat diwujudkan melalui kepedulian pada lingkungan sekitar. Sekolah dan lingkungan tempat tinggal merupakan bagian dari wilayah Indonesia.
 
-Setelah kegiatan seni, kertas bekas berserakan di kelas. Kelompok mana yang membantu menyelesaikannya?
+## 31. Sedang — ID 10268
 
-A. Meninggalkan kelas tanpa memberi tahu
-B. Melemparnya ke halaman
-C. Anak-anak mengumpulkan kertas dan memilah sesuai arahan guru
-D. Mendorong kertas ke bawah lemari
+Saat berkunjung ke desa, Rani melihat kebun dan jalan kecil. Di lingkungan sekolahnya di kota, ia lebih sering melihat gedung dan jalan besar. Apa kesimpulan yang tepat?
 
-**Kunci: C.** Mengumpulkan dan memilah sampah menjaga kelas serta mengikuti arahan.
+- **A.** semua tempat di Indonesia harus memiliki kebun yang sama
+- **B.** lingkungan kota tidak mempunyai tanggung jawab kebersihan
+- **C.** tempat tinggal dapat memiliki ciri berbeda dan semuanya perlu dijaga
+- **D.** perbedaan bentuk tempat menandakan warga tidak boleh bekerja sama
 
-## 32. Sedang
+**Kunci: C.** Lingkungan fisik dapat berbeda menurut tempat. Kepedulian dan kerja sama tetap diperlukan di setiap lingkungan.
 
-Tanaman kelas terlihat layu, tetapi tanahnya masih basah. Apa yang sebaiknya dilakukan sebelum menyiram lagi?
+## 32. Sedang — ID 10270
 
-A. Tuang banyak air tanpa memeriksa
-B. Cabut tanamannya
-C. Letakkan tanaman di tempat tertutup gelap selamanya
-D. Tanyakan kepada guru cara merawatnya agar tidak terlalu banyak air
+Riko melihat pot di sekolah yang daunnya tampak layu. Ia belum mengetahui perawatan yang diperlukan tanaman itu. Apa bantuan yang dapat diberikan?
 
-**Kunci: D.** Memeriksa dan meminta arahan membantu merawat tanaman dengan tepat.
+- **A.** menganggap semua pot harus diberi air lebih banyak tanpa arahan
+- **B.** menetapkan tanaman sudah tidak berguna lalu membuangnya
+- **C.** mengganti jadwal semua pot berdasarkan dugaan sendiri
+- **D.** sampaikan keadaan yang terlihat kepada guru dan tanyakan perawatan yang sesuai
 
-## 33. Sedang
+**Kunci: D.** Keadaan daun dapat dilaporkan tanpa langsung menyimpulkan penyebabnya. Guru atau pengelola menentukan perawatan yang sesuai.
 
-Warga sekitar akan membersihkan taman. Anak-anak ingin ikut. Apa bentuk bantuan yang sesuai?
+## 33. Sedang — ID 10272
 
-A. Mengumpulkan sampah ringan bersama orang dewasa
-B. Memotong dahan dengan pisau sendiri
-C. Membakar sampah tanpa pendamping
-D. Bermain di tengah pekerjaan
+Pada hari kerja bakti, orang dewasa menangani pekerjaan yang memerlukan alat besar. Anak-anak menyiapkan tanda pengingat kebersihan. Apakah anak-anak juga membantu lingkungan?
 
-**Kunci: A.** Anak dapat mengambil tugas ringan dan aman dengan pendampingan.
+- **A.** ya, tanda pengingat dapat mendukung kebiasaan menjaga lingkungan
+- **B.** tidak, karena semua warga harus memakai alat besar agar disebut bekerja sama
+- **C.** tidak, karena hanya pekerjaan di luar rumah yang bernilai
+- **D.** ya, tetapi mereka harus menggantikan tugas orang dewasa
 
-## 34. Sedang
+**Kunci: A.** Gotong royong mencakup kontribusi sesuai kemampuan. Tanda pengingat membantu warga mempertahankan lingkungan yang dirawat.
 
-Dua teman berebut sapu saat jadwal piket. Apa cara kerja sama yang baik?
+## 34. Sedang — ID 10274
 
-A. Menyuruh satu teman melakukan semuanya
-B. Bagi tugas, misalnya satu menyapu dan satu merapikan kursi
-C. Tarik sapu sampai patah
-D. Biarkan semua tugas tidak dikerjakan
+Dua murid hendak menata pojok kelas. Ada satu wadah kosong untuk kartu dan satu kotak untuk buku. Rani ingin merapikan kartu, Dodi ingin menata buku. Apa pembagian yang tepat?
 
-**Kunci: B.** Membagi tugas mengurangi rebutan dan membantu pekerjaan selesai.
+- **A.** Rani dan Dodi hanya berebut wadah kartu sementara buku dibiarkan
+- **B.** Rani memasukkan kartu ke wadah, Dodi menata buku di kotak, lalu periksa hasil bersama
+- **C.** keduanya menata buku lalu meninggalkan kartu
+- **D.** Rani menggunakan kedua wadah sendiri tanpa tugas untuk Dodi
 
-## 35. Sedang
+**Kunci: B.** Dua jenis alat memungkinkan kedua tugas berjalan bersamaan. Pembagian sesuai kebutuhan membantu menyelesaikan pojok kelas.
 
-Air minum tumpah di lantai kelas. Apa yang harus dilakukan agar tidak ada yang terpeleset?
+## 35. Sedang — ID 10276
 
-A. Menutupinya dengan buku
-B. Menambah air sambil bermain
-C. Beri tahu guru dan keringkan dengan alat yang sesuai
-D. Berlari melewati genangan
+Di dekat pintu ruang baca terdapat genangan yang belum diperiksa. Beberapa teman akan lewat. Apa yang dapat dilakukan anak dengan aman?
 
-**Kunci: C.** Lantai basah dapat membuat orang terpeleset; guru membantu penanganan aman.
+- **A.** tunggu sampai jalur digunakan tanpa memberitahu siapa pun
+- **B.** menganggap masalah selesai karena lantai bagian lain bersih
+- **C.** beri tahu guru atau petugas, ingatkan teman dari tempat aman, dan ikuti arahan
+- **D.** ajak teman memindahkan semua barang melewati genangan
 
-## 36. Sedang
+**Kunci: C.** Jalur yang berisiko perlu dilaporkan kepada pengelola. Anak membantu menjaga diri dan orang lain melalui peringatan yang aman serta arahan orang dewasa.
 
-Pohon di dekat jalan kecil menghalangi pandangan. Anak melihat ranting rendah. Apa tindakan yang tepat?
+## 36. Sedang — ID 10278
 
-A. Memanjat dan memotong sendiri
-B. Menarik ranting sampai patah
-C. Mengikat ranting ke kabel
-D. Beri tahu orang dewasa agar mereka memeriksa dan menangani pohon
+Sekolah mempunyai halaman bermain dan ruang baca. Guru meminta murid memilih tempat sesuai kegiatan. Bagaimana memanfaatkan kedua tempat tanpa mengganggu pengguna lain?
 
-**Kunci: D.** Pohon dekat jalan perlu ditangani orang dewasa demi keselamatan.
+- **A.** gunakan ruang baca untuk permainan ramai agar halaman kosong
+- **B.** gunakan halaman untuk menyimpan semua buku tanpa izin
+- **C.** tutup kedua tempat karena ada dua kegiatan berbeda
+- **D.** gunakan halaman untuk bermain sesuai aturan dan ruang baca untuk membaca dengan tertib
 
-## 37. Sedang
+**Kunci: D.** Fasilitas bersama mempunyai fungsi. Menggunakannya secara tepat membantu menjaga kenyamanan orang lain.
 
-Saat kerja bakti, seorang anak belum tahu tugasnya. Apa yang dapat ia lakukan?
+## 37. Sedang — ID 10280
 
-A. Bertanya kepada guru atau ketua kelompok lalu memilih tugas yang aman
-B. Mengambil alat tajam sendiri
-C. Mengganggu teman yang bekerja
-D. Pulang tanpa memberi tahu
+Dalam kerja bakti, Tia menyiapkan daftar tugas sementara Rino mengumpulkan benda ringan yang boleh dirapikannya. Apa alasan keduanya berperan?
 
-**Kunci: A.** Bertanya membantu anak berkontribusi secara aman.
+- **A.** daftar membantu mengatur pekerjaan dan pengumpulan membantu merapikan tempat
+- **B.** hanya pekerjaan yang dilakukan di luar gedung dihitung sebagai bantuan
+- **C.** daftar membuat tugas pembersihan tidak perlu dilakukan
+- **D.** orang yang menulis tidak dapat bekerja untuk lingkungan
 
-## 38. Sedang
+**Kunci: A.** Persiapan dan pelaksanaan sama-sama mendukung tujuan kerja bersama. Kontribusi tidak harus berupa tindakan fisik yang sama.
 
-Sampah plastik ringan tertiup ke taman bunga. Bagaimana membantu tanpa merusak tanaman?
+## 38. Sedang — ID 10282
 
-A. Dorong sampah ke selokan
-B. Ambil sampah dengan hati-hati dari jalur yang aman
-C. Injak bunga untuk menjangkaunya
-D. Gali seluruh taman
+Sebuah bungkus bersih berada di tepi jalur taman dan dapat dijangkau tanpa masuk area tanaman. Guru telah mengizinkan anak mengambil sampah ringan di jalur itu. Bagaimana menjaga kebersihan tanpa merusak taman?
 
-**Kunci: B.** Sampah dapat diambil tanpa menginjak atau merusak tanaman.
+- **A.** pindahkan bungkus ke bagian taman agar jalur terlihat bersih
+- **B.** ambil bungkus dari jalur yang diizinkan dan masukkan ke wadah yang sesuai
+- **C.** injak area tanaman untuk memeriksa semua bagian
+- **D.** anggap tanaman tidak perlu dilindungi saat membersihkan
 
-## 39. Sedang
+**Kunci: B.** Jalur aman memungkinkan anak mengambil bungkus tanpa memasuki area tanaman. Menjaga kebersihan tidak perlu merusak bagian lingkungan lain.
 
-Kelas ingin menjaga air. Kebiasaan mana yang dapat dilakukan setelah mencuci tangan?
+## 39. Sedang — ID 10284
 
-A. Bermain air sepanjang istirahat
-B. Membuka keran lain
-C. Menutup keran sampai air berhenti mengalir
-D. Membiarkan keran terbuka
+Setelah kegiatan perawatan lingkungan selesai, Rani melihat keran yang biasa digunakan masih mengalir. Semua pengguna sudah selesai. Apa yang dapat dilakukan?
 
-**Kunci: C.** Menutup keran mencegah air terbuang.
+- **A.** anggap keran boleh tetap mengalir karena kegiatan selesai
+- **B.** tunggu sampai air habis tanpa melapor
+- **C.** tutup keran jika aman dan diizinkan, atau beri tahu pendamping
+- **D.** ubah aturan agar semua keran selalu terbuka
 
-## 40. Sedang
+**Kunci: C.** Menutup keran yang tidak dipakai mencegah air terbuang. Jika tidak dapat melakukannya dengan aman, anak meminta bantuan orang dewasa.
 
-Tetangga sedang membersihkan jalan bersama. Qori tidak boleh memakai alat berat. Bagaimana ia tetap dapat membantu?
+## 40. Sedang — ID 10286
 
-A. Membawa alat berat sendirian
-B. Menghalangi jalan yang dibersihkan
-C. Menyebarkan kembali daun yang terkumpul
-D. Mengumpulkan daun ringan ke wadah dengan izin orang dewasa
+Guru mengajak anak mengamati kebersihan halaman sekolah. Ia membatasi pengamatan pada jalur dekat kelas dan taman yang aman. Mengapa anak perlu mengikuti batas itu?
 
-**Kunci: D.** Tugas ringan sesuai kemampuan tetap memberi sumbangan.
+- **A.** supaya bagian lain sekolah tidak perlu dirawat siapa pun
+- **B.** supaya anak boleh meninggalkan sekolah tanpa memberi tahu guru
+- **C.** supaya semua murid memilih lokasi sendiri di luar pendampingan
+- **D.** supaya pengamatan berjalan aman di bagian yang telah diperiksa pendamping
 
-## 41. Sedang
+**Kunci: D.** Batas area membantu guru menjaga keselamatan peserta. Bagian lain yang memerlukan perawatan dapat dilaporkan tanpa anak memasuki tempat yang tidak diizinkan.
 
-Dua anak menyapu, tetapi debu diarahkan ke teman yang duduk. Apa yang perlu diperbaiki?
+## 41. Sedang — ID 67522
 
-A. warna dinding
-B. cara dan arah menyapu agar tidak mengganggu
-C. nama kedua anak
-D. jumlah mainan di rumah
+Buku di ruang baca warga disusun menurut label agar mudah ditemukan. Dua anak selesai membaca pada waktu berbeda. Apa kebiasaan yang mendukung pengelolaan ruang baca?
 
-**Kunci: B.** Tujuan bersih dicapai dengan cara yang memperhatikan orang lain.
+- **A.** menata semua buku sesuai warna kesukaan sendiri
+- **B.** masing-masing mengembalikan buku pada label yang sesuai setelah selesai
+- **C.** menunggu sampai ada pengguna tidak menemukan buku
+- **D.** memilih tempat baru tanpa memberi tahu pengelola
 
-## 42. Sedang
+**Kunci: B.** Pengembalian pada tempat yang telah ditentukan membantu pengguna berikut. Kebiasaan kecil meringankan pekerjaan pengelola bersama.
 
-Jalan sudah disapu, tetapi alat diletakkan melintang di pintu. Tindak lanjut yang tepat ialah ...
+## 42. Sedang — ID 67524
 
-A. menutup mata saat lewat
-B. menyimpan alat di tempat aman
-C. mengotori jalan lagi
-D. menambah alat di pintu
+Di kampung, warga baru belum mengetahui lokasi tempat penampungan sampah yang boleh digunakan. Seorang tetangga mengetahui keterangannya. Apa bantuan yang tepat?
 
-**Kunci: B.** Kebersihan belum cukup jika jalur masih terhalang.
+- **A.** menentukan bahwa warga baru tidak boleh memakai fasilitas kampung
+- **B.** menunjukkan informasi lokasi dan aturan yang berlaku kepada warga baru
+- **C.** menganggap mereka sengaja tidak peduli sebelum mengetahui aturan
+- **D.** mengubah tempat pembuangan supaya hanya warga lama yang tahu
 
-## 43. Sedang
+**Kunci: B.** Berbagi informasi yang benar membantu orang memahami kebiasaan lingkungan. Warga baru dapat ikut menjaga tempat bersama.
 
-Pot besar perlu dipindahkan. Anak ingin membantu tetapi pot terlalu berat. Ia sebaiknya ...
+## 43. Sedang — ID 67526
 
-A. mengajak adik menarik batang tanaman
-B. meminta orang dewasa menangani dan membantu bagian ringan
-C. menendang pot
-D. mengangkat sendiri dengan memaksa
+Empat murid akan menata meja bersama. Seorang mampu menata kartu, seorang menyiapkan wadah, dan dua lainnya dapat mengatur buku ringan. Apa rencana yang mencerminkan gotong royong?
 
-**Kunci: B.** Tugas berat diserahkan kepada orang yang mampu menanganinya dengan aman.
+- **A.** tugaskan seluruh pekerjaan kepada satu murid yang paling cepat
+- **B.** beri masing-masing peran yang disepakati untuk mencapai hasil yang sama
+- **C.** minta tiga murid hanya menilai pekerjaan temannya
+- **D.** ganti semua peran menjadi tugas yang hanya dapat dilakukan dua murid
 
-## 44. Sedang
+**Kunci: B.** Gotong royong memberi kesempatan berkontribusi sesuai kemampuan. Pekerjaan yang terbagi mendukung tujuan bersama tanpa membebani satu anak.
 
-Kelompok merawat taman. Satu anak menyiram, satu menata label. Kegiatan itu menunjukkan ...
+## 44. Sedang — ID 67528
 
-A. hanya penyiram yang bekerja
-B. peran berbeda dapat mendukung tujuan sama
-C. label tidak pernah berguna
-D. semua harus memakai alat sama
+Pada papan kampung tertulis “Taman warga: bermain pada area yang ditentukan; tanaman dijaga bersama.” Apa kesimpulan yang tepat?
 
-**Kunci: B.** Dua peran dapat sama-sama membantu perawatan taman.
+- **A.** tanaman merupakan alat bermain yang boleh dirusak
+- **B.** warga dapat bermain pada area yang disediakan sambil menjaga tanaman
+- **C.** taman hanya boleh dipakai orang yang menanamnya
+- **D.** semua permainan harus dilakukan pada area tanaman
 
-## 45. Sedang
+**Kunci: B.** Papan menjelaskan hak menggunakan taman dan tanggung jawab merawatnya. Kedua hal dapat dilaksanakan bersamaan.
 
-Teman ingin menghabiskan semua air karena mendapat giliran pertama. Sikap yang tepat ialah ...
+## 45. Sedang — ID 67530
 
-A. membenarkan karena ia paling awal
-B. membuang sisa air
-C. menyembunyikan wadah lain
-D. menggunakan secukupnya agar pengguna berikut tetap mendapat bagian
+Ada enam lembar kertas bersih yang boleh dipakai ulang. Tiga kelompok masing-masing memerlukan dua lembar untuk membuat tanda lingkungan. Bagaimana membaginya sesuai kebutuhan yang disebut?
 
-**Kunci: D.** Penggunaan sumber bersama mempertimbangkan kebutuhan orang berikutnya.
+- **A.** kelompok pertama mendapat tiga, kelompok kedua dua, kelompok ketiga satu
+- **B.** kelompok pertama satu, kedua tiga, ketiga dua
+- **C.** kelompok pertama dan kedua tiga masing-masing, kelompok ketiga tidak mendapat
+- **D.** setiap kelompok mendapat dua lembar
 
-## 46. Sedang
+**Kunci: D.** Jumlah kertas cukup untuk memenuhi kebutuhan ketiga kelompok. Membagi dua lembar per kelompok menghindari kekurangan dan perebutan.
 
-Halaman bersih pagi hari, lalu dipakai bermain siang. Untuk mengetahui keadaan setelah bermain, perlu ...
+## 46. Sedang — ID 67532
 
-A. menghitung warna baju
-B. memeriksa lagi
-C. hanya mengandalkan keadaan pagi
-D. menebak semua pasti sama
+Pada pagi hari, jalan menuju ruang baca masih kosong. Siang hari sebuah kotak perlengkapan dipindah ke dekat pintu. Apa yang diperlukan untuk memastikan jalan masih dapat digunakan?
 
-**Kunci: B.** Pemakaian dapat mengubah keadaan sehingga perlu pemeriksaan terbaru.
+- **A.** gunakan catatan pagi sebagai bukti pasti keadaan siang
+- **B.** periksa keadaan jalan setelah pemindahan dan laporkan jika terhalang
+- **C.** hitung semua buku tanpa melihat jalan
+- **D.** anggap kotak tidak pernah berpengaruh terhadap ruang berjalan
 
-## 47. Sedang
+**Kunci: B.** Keadaan dapat berubah setelah barang dipindahkan. Pemeriksaan terbaru membantu memastikan fasilitas tetap dapat digunakan.
 
-Rani melihat sampah tetapi tidak melihat siapa yang membuang. Laporan yang tepat ialah ...
+## 47. Sedang — ID 67534
 
-A. “Tetangga itu pasti sengaja membuang.”
-B. “Semua teman pasti pelakunya.”
-C. “Tidak ada sampah.”
-D. “Ada sampah di dekat pagar.”
+Anak-anak melihat sejumlah bungkus makanan di taman setelah kegiatan umum. Mereka tidak melihat siapa yang meninggalkannya. Apa laporan yang jujur?
 
-**Kunci: D.** Laporan menyebut keadaan yang dilihat tanpa mengarang pelaku.
+- **A.** semua warga yang hadir pasti sengaja meninggalkan bungkus
+- **B.** kelompok yang datang terakhir pasti penyebabnya
+- **C.** taman tidak memerlukan perawatan karena belum ada saksi
+- **D.** ada bungkus makanan di taman; orang yang meninggalkannya belum diketahui
 
-## 48. Sedang
+**Kunci: D.** Keadaan lingkungan dapat dilaporkan tanpa menuduh orang. Kepedulian tetap dapat dilakukan melalui penanganan yang sesuai.
 
-Keluarga ingin halaman rapi dan jalan tetap terbuka. Tempat yang tepat untuk mainan ialah ...
+## 48. Sedang — ID 67536
 
-A. bawah kaki orang berjalan
-B. tengah tangga
-C. tepat di pintu
-D. kotak penyimpanan di luar jalur lewat
+Teman-teman akan menggunakan pojok permainan setelah kelompok Rani selesai. Kelompok Rani masih mempunyai kartu dan balok di lantai. Mengapa mereka perlu mengembalikannya dahulu?
 
-**Kunci: D.** Penyimpanan menjaga kerapian tanpa menghalangi jalur.
+- **A.** agar kelompok berikut tidak dapat menggunakan alat apa pun
+- **B.** agar semua alat menjadi milik kelompok pertama
+- **C.** agar orang tidak perlu mengetahui aturan penggunaan ruang
+- **D.** agar ruang aman dan alat dapat ditemukan kelompok berikutnya
 
-## 49. Sedang
+**Kunci: D.** Ruang dan peralatan dipakai bersama secara bergantian. Mengembalikan barang menjaga akses serta kenyamanan pengguna selanjutnya.
 
-Saat kerja bakti, anak belum memahami cara memakai sapu. Bantuan yang tepat ialah ...
+## 49. Sedang — ID 67538
 
-A. mengambil semua kesempatan belajar
-B. menertawakannya
-C. menunjukkan cara aman dengan sabar
-D. memaksanya memakai alat tajam
+Dodi ingin membantu membuat label tempat alat kebersihan, tetapi belum mengetahui kata yang harus ditulis. Rina tahu label yang disepakati guru. Apa bentuk kerja sama yang sesuai?
 
-**Kunci: C.** Bimbingan memungkinkan anak belajar sambil membantu.
+- **A.** Rina membuat semua label dan melarang Dodi ikut mencoba
+- **B.** Dodi membuat nama baru untuk seluruh alat tanpa arahan
+- **C.** Rina menjelaskan label, Dodi menyiapkannya dengan bantuan sesuai kebutuhan
+- **D.** keduanya mengabaikan label karena kemampuan menulis berbeda
 
-## 50. Sedang
+**Kunci: C.** Pengetahuan Rina dapat menjadi dukungan bagi Dodi. Keduanya berkontribusi dan memakai label yang telah disepakati.
 
-Warga berbeda daerah menata ruang baca bersama. Hal itu menunjukkan ...
+## 50. Sedang — ID 67540
 
-A. hanya satu daerah boleh berperan
-B. kerja sama dapat berlangsung dalam keberagaman
-C. perbedaan selalu melarang bantuan
-D. asal daerah harus sama dahulu
+Dua sekolah di Indonesia berada di lingkungan berbeda: satu dekat pesisir, satu dekat kawasan pegunungan. Kedua sekolah melakukan kegiatan merawat halaman. Apa yang sama dari mereka?
 
-**Kunci: B.** Tujuan bersama dapat dikerjakan oleh warga beragam.
+- **A.** keduanya pasti mempunyai bentuk halaman dan tanaman sama
+- **B.** keduanya menjaga lingkungan sekolah sebagai bagian dari wilayah Indonesia
+- **C.** hanya sekolah dekat pesisir yang termasuk wilayah Indonesia
+- **D.** sekolah harus berada pada lingkungan alam yang sama dahulu untuk bekerja sama
 
-## 51. Sedang
+**Kunci: B.** Perbedaan ciri alam tidak menghapus kesamaan sebagai bagian Indonesia. Kegiatan menjaga lingkungan dapat dilakukan di setiap tempat sesuai keadaan.
 
-Bola masuk ke jalan ramai. Anak yang ingin menjaga keselamatan perlu ...
+## 51. Sedang — ID 67542
 
-A. berhenti dan meminta bantuan orang dewasa
-B. langsung mengejar
-C. melempar barang ke kendaraan
-D. menyuruh teman kecil berlari
+Warga ingin membersihkan jalur umum dekat taman. Satu alat terletak di halaman pribadi yang bersebelahan dengan jalur. Apa yang dilakukan sebelum mengambil alat itu?
 
-**Kunci: A.** Bahaya jalan memerlukan bantuan orang dewasa.
+- **A.** minta izin pemilik melalui pendamping atau pengelola kegiatan
+- **B.** anggap semua barang dekat jalur umum bebas diambil
+- **C.** masuk ke halaman pribadi karena kegiatan untuk kepentingan bersama
+- **D.** pindahkan perlengkapan warga agar dapat mengambil alat tanpa berbicara
 
-## 52. Sedang
+**Kunci: A.** Tujuan baik tidak menghapus hak pemilik barang atau tempat pribadi. Izin diperlukan walaupun kegiatan dilakukan untuk kepentingan bersama.
 
-Satu pot sudah disiram sesuai arahan. Teman hendak menyiram lagi tanpa mengecek. Apa langkah tepat?
+## 52. Sedang — ID 67544
 
-A. memastikan kebutuhan pot dan memberi tahu penyiraman sebelumnya
-B. menyalahkan penyiram pertama
-C. menyembunyikan pot
-D. menuang semua air agar cepat
+Guru memberi daftar pot yang perlu disiram hari ini. Rani memberi tanda setelah menyelesaikan satu pot. Dodi ingin membantu pada pot yang sama. Apa yang perlu diperiksa dahulu?
 
-**Kunci: A.** Perawatan perlu disesuaikan kebutuhan, bukan mengulang tanpa pemeriksaan.
+- **A.** catatan penyiraman dan arahan guru sebelum mengulangi pekerjaan
+- **B.** warna pot, lalu anggap semua yang berwarna sama belum disiram
+- **C.** jumlah teman yang hadir tanpa memeriksa catatan
+- **D.** hapus tanda yang dibuat Rani agar semua pekerjaan dimulai kembali
 
-## 53. Sedang
+**Kunci: A.** Catatan pekerjaan memberi informasi apa yang sudah dilakukan. Pengecekan mencegah pengulangan yang tidak diperlukan.
 
-Kursi taman dipakai bersama. Setelah makan di sana, pengguna perlu ...
+## 53. Sedang — ID 67546
 
-A. mencoret nama orang
-B. meninggalkan bungkus
-C. membersihkan sisa makanan
-D. merusak sandaran
+Warga diberi kesempatan menggunakan meja taman sampai sore. Setelah menyelesaikan kegiatan, Riko melihat kertas miliknya tertinggal di meja. Apa tanggung jawab sebelum meninggalkan taman?
 
-**Kunci: C.** Pengguna bertanggung jawab menjaga ruang bersama.
+- **A.** tunggu petugas menemukan kertas tanpa memberitahunya
+- **B.** pindahkan kertas ke tempat duduk orang lain
+- **C.** rapikan kertas miliknya sesuai aturan tempat
+- **D.** anggap penggunaan meja tidak mempunyai tanggung jawab setelah selesai
 
-## 54. Sedang
+**Kunci: C.** Kesempatan memakai fasilitas diiringi kewajiban menjaga tempat. Merapikan bahan sendiri memudahkan pengguna berikut.
 
-Kerja bakti dimulai setelah guru memberi arahan. Anak datang lebih dulu. Apa yang sebaiknya dilakukan?
+## 54. Sedang — ID 67548
 
-A. membakar sampah
-B. menunggu di tempat aman dan bertanya tugas
-C. memakai alat berat tanpa izin
-D. menangani pecahan kaca sendiri
+Keluarga akan ikut kegiatan membersihkan lingkungan. Pendamping meminta anak menyiapkan topi dan botol minum pribadi, lalu menunggu pembagian tugas. Apa yang sesuai arahan?
 
-**Kunci: B.** Arahan menentukan tugas dan cara yang aman.
+- **A.** memilih alat kebersihan yang belum diizinkan sebelum tahu tugas
+- **B.** siapkan perlengkapan sendiri dan tunggu petunjuk tugas di tempat yang ditentukan
+- **C.** berangkat ke wilayah lain tanpa pendamping
+- **D.** mengganti tugas orang dewasa agar semua bekerja sama
 
-## 55. Sedang
+**Kunci: B.** Persiapan dan pembagian tugas membantu kerja bersama berlangsung tertib dan aman.
 
-Tempat sampah sudah penuh. Tindakan anak yang tepat ialah ...
+## 55. Sedang — ID 67550
 
-A. melempar semua ke selokan
-B. membakar sendiri
-C. memberi tahu petugas atau guru untuk penanganan
-D. menekan sampah dengan tangan kosong
+Dua tempat sampah berada di lingkungan sekolah. Wadah pertama sudah penuh; guru menunjukkan wadah lain yang sesuai dan masih tersedia. Apa yang dilakukan?
 
-**Kunci: C.** Petugas dapat menangani tempat sampah penuh dengan aman.
+- **A.** tinggalkan sampah di samping wadah penuh supaya terlihat
+- **B.** campurkan sampah dengan perlengkapan kelas jika wadah pertama penuh
+- **C.** gunakan wadah yang ditunjukkan guru dan laporkan keadaan wadah penuh
+- **D.** menentukan tempat baru sendiri di dekat jalur masuk
 
-## 56. Sedang
+**Kunci: C.** Wadah lain yang sesuai dapat digunakan. Pemberitahuan tentang wadah penuh membantu petugas menangani keadaan dan menjaga lingkungan.
 
-Dua anak memiliki kemampuan berbeda. Cara membagi tugas yang adil ialah ...
+## 56. Sedang — ID 67552
 
-A. melarang yang lambat ikut membantu
-B. menyesuaikan tugas aman dengan kemampuan
-C. memberi semua tugas berat pada yang kecil
-D. memaksa semua mengangkat benda sama
+Tio dapat menulis daftar tugas tetapi belum dapat membawa kotak. Nia dapat menata benda ringan. Orang dewasa menangani kotak berat. Bagaimana mereka tetap ikut gotong royong?
 
-**Kunci: B.** Keadilan mempertimbangkan kemampuan dan keselamatan.
+- **A.** Tio dan Nia harus membawa kotak yang sama berat
+- **B.** Tio mencatat, Nia menata benda ringan, orang dewasa menangani kotak
+- **C.** Tio tidak mendapat peran karena tidak membawa kotak
+- **D.** Nia menata semua sambil mengambil alih tugas orang dewasa
 
-## 57. Sedang
+**Kunci: B.** Pembagian pekerjaan mempertimbangkan kemampuan dan keamanan. Menulis daftar juga dapat mendukung kegiatan bersama.
 
-Tugas menata buku selesai, tetapi satu label terbalik. Perbaikan yang tepat ialah ...
+## 57. Sedang — ID 67554
 
-A. membetulkan label itu
-B. membuang semua label
-C. menganggap salah satu label tak boleh diperbaiki
-D. mengacak semua buku
+Label “Ruang Baca” tertutup kertas yang terlepas dari papan hias. Guru mengizinkan penataan kertas di bagian yang mudah dijangkau anak. Apa yang dilakukan supaya penanda kembali berguna?
 
-**Kunci: A.** Bagian yang salah diperbaiki tanpa merusak hasil yang benar.
+- **A.** pindahkan kertas yang terlepas sesuai arahan tanpa mengubah label yang sudah benar
+- **B.** ganti nama ruang baca karena label sempat tertutup
+- **C.** tutup seluruh papan agar hasilnya seragam
+- **D.** memindahkan label ke tempat yang tidak berkaitan dengan ruang baca
 
-## 58. Sedang
+**Kunci: A.** Fungsi penanda ialah memberi informasi. Perbaikan dilakukan pada penghalangnya, bukan mengubah nama fasilitas tanpa alasan.
 
-Tetangga meminjamkan sapu untuk kegiatan bersama. Setelah selesai, kelompok perlu ...
+## 58. Sedang — ID 67556
 
-A. menyalahkan pemilik bila mencari
-B. menyembunyikannya
-C. menganggapnya menjadi milik kelompok
-D. memeriksa dan mengembalikan dengan ucapan terima kasih
+Tetangga meminjamkan wadah untuk kerja bakti hingga kegiatan selesai. Kelompok masih ingin menggunakannya besok. Apa langkah yang tepat?
 
-**Kunci: D.** Barang pinjaman dikembalikan serta bantuan dihargai.
+- **A.** anggap izin hari ini berlaku terus tanpa menanyakan
+- **B.** menukar wadah dengan barang lain tanpa persetujuan
+- **C.** mengubah tanda pemilik menjadi nama kelompok
+- **D.** kembalikan sesuai janji atau minta izin pemilik terlebih dahulu untuk memakainya besok
 
-## 59. Sedang
+**Kunci: D.** Peminjaman mempunyai batas sesuai kesepakatan. Perpanjangan penggunaan perlu mendapat persetujuan pemilik.
 
-Ada tanaman yang tidak dikenal dan diduga berduri. Anak sebaiknya ...
+## 59. Sedang — ID 67558
 
-A. mencabut dengan tangan kosong
-B. memegang erat untuk memastikan
-C. menyuruh adik mencobanya
-D. tidak menyentuh sebelum mendapat arahan
+Dalam pengamatan, guru menunjukkan pohon, jalan setapak, dan bangku taman. Murid ingin menjaga semuanya. Apa yang paling tepat?
 
-**Kunci: D.** Benda yang belum dikenal diperlakukan hati-hati dengan bantuan pendamping.
+- **A.** hanya pohon perlu diperhatikan karena berasal dari alam
+- **B.** hanya bangku perlu dirawat karena dibuat manusia
+- **C.** jalur boleh dihalangi jika pohon serta bangku terawat
+- **D.** pohon dirawat, jalur serta bangku digunakan dan dijaga sesuai aturan
 
-## 60. Sedang
+**Kunci: D.** Lingkungan terdiri dari unsur alam dan fasilitas buatan. Keduanya perlu dijaga agar tempat tetap nyaman dan aman.
 
-Satu anggota selesai lebih cepat. Cara membantu kelompok yang baik ialah ...
+## 60. Sedang — ID 67560
 
-A. membuat berantakan lagi
-B. mengejek yang belum selesai
-C. menawarkan bantuan sesuai kebutuhan
-D. mengambil semua alat pulang
+Pada kerja bakti kelas, Tia sudah menyelesaikan tugas menata kartu. Satu kelompok belum selesai merapikan buku ringan, dan guru masih memberi waktu. Apa yang dapat Tia lakukan?
 
-**Kunci: C.** Bantuan diberikan tanpa merendahkan anggota lain.
+- **A.** langsung mengganti seluruh pembagian tugas tanpa pembicaraan
+- **B.** mengulang penataan kartu yang sudah selesai sambil membiarkan kelompok lain kesulitan
+- **C.** tawarkan bantuan yang dibutuhkan kelompok tanpa mengganggu tugasnya
+- **D.** menganggap pekerjaan teman tidak penting karena tugas Tia selesai
 
-## 61. Sulit
+**Kunci: C.** Setelah tanggung jawab sendiri selesai, Tia dapat membantu sesuai kesepakatan. Hal itu mendukung penyelesaian tujuan bersama.
 
-Kelompok piket punya tiga tugas: menyapu, merapikan buku, dan menyiram tanaman. Ada anak yang alergi debu. Bagaimana membagi pekerjaan?
+## 61. Sulit — ID 10328
 
-A. Anak itu merapikan buku atau menyiram; teman lain menyapu
-B. Paksa anak itu menyapu
-C. Batalkan semua piket
-D. Suruh satu anak mengerjakan semuanya
+Guru menetapkan tiga tugas: menata buku, membuat pengingat, dan membersihkan area berdebu yang ditangani petugas. Sinta perlu menghindari debu sesuai arahan orang dewasa dan suka membuat kartu. Meja untuk buku serta pengingat berada di ruang terpisah dari area berdebu. Dodi dapat menata buku. Mana pembagian yang memenuhi tujuan dan kebutuhan?
 
-**Kunci: A.** Pembagian tugas dapat mempertimbangkan kebutuhan kesehatan tanpa menghilangkan partisipasi.
+- **A.** Sinta membuat pengingat, Dodi menata buku, petugas menangani area berdebu
+- **B.** Sinta membuat pengingat di area berdebu, Dodi menata buku, petugas menunggu
+- **C.** Sinta menata buku dan membersihkan area berdebu, Dodi membuat pengingat
+- **D.** petugas membuat semua pengingat dan menata buku, murid masuk area berdebu
 
-## 62. Sulit
+**Kunci: A.** Tugas Sinta sesuai minat dan tidak menempatkannya di area yang harus dihindari. Dodi serta petugas menjalankan peran sesuai pembagian aman.
 
-Setelah hujan, jalan menuju kelas licin dan ada daun menutup selokan. Apa urutan tindakan yang aman?
+## 62. Sulit — ID 10330
 
-A. Menutup selokan dengan sampah
-B. Beri tahu guru, gunakan jalur aman, dan biarkan orang dewasa menangani selokan
-C. Masuk berlari sambil membersihkan selokan dengan tangan
-D. Mendorong teman melewati genangan
+Setelah hujan, jalur depan kelas licin dan saluran air tampak tertutup daun. Guru menunjuk jalur lain yang telah diperiksa. Kelompok masih mempunyai tugas merapikan bahan di kelas. Apa rencana yang sesuai?
 
-**Kunci: B.** Guru perlu mengetahui bahaya; selokan licin sebaiknya ditangani orang dewasa.
+- **A.** masuk melalui jalur licin karena lebih dekat, lalu kerjakan tugas kelas
+- **B.** laporkan saluran yang tertutup, gunakan jalur aman, dan kerjakan tugas kelas sesuai arahan
+- **C.** masuk dengan jalur aman tetapi abaikan masalah saluran tanpa melapor
+- **D.** menunda tugas kelas untuk menangani saluran sendiri
 
-## 63. Sulit
+**Kunci: B.** Laporan memungkinkan orang dewasa memeriksa masalah saluran. Jalur yang dinyatakan aman digunakan untuk mencapai kelas, dan tugas lain dapat dilakukan sesuai arahan.
 
-Dua anak mengumpulkan sampah, tetapi tempat sampah penuh. Apa keputusan paling bertanggung jawab?
+## 63. Sulit — ID 10332
 
-A. Lempar ke taman
-B. Masukkan ke selokan
-C. Tanyakan tempat pembuangan lain kepada guru dan simpan sampah sementara dengan aman
-D. Tumpuk sampah di depan pintu
+Sebelum pameran, kelompok perlu membuang sampah ringan dan memastikan pintu bebas barang. Tempat sampah biasa penuh. Guru memberikan wadah sementara di tempat yang tidak menghalangi pintu untuk digunakan sampai petugas datang. Apa tindakan tepat?
 
-**Kunci: C.** Mencari tempat yang benar mencegah sampah kembali mengotori lingkungan.
+- **A.** letakkan sampah di depan pintu agar mudah diambil petugas
+- **B.** letakkan wadah sementara di jalur keluar karena lebih dekat
+- **C.** gunakan wadah sementara sesuai arahan dan pastikan jalur pintu tetap kosong
+- **D.** pakai wadah sementara, tetapi simpan alat lain di depan pintu agar pameran rapi
 
-## 64. Sulit
+**Kunci: C.** Wadah yang disediakan membantu mengatasi tempat penuh. Letaknya yang tidak menghalangi jalan menjaga syarat keselamatan dan kebersihan.
 
-Kelompok ingin menanam bunga, tetapi halaman yang dipilih sering dilewati orang. Apa yang perlu dipikirkan sebelum menanam?
+## 64. Sulit — ID 10334
 
-A. Tanam tepat di tengah jalan
-B. Gali tanpa izin dekat pipa
-C. Pilih tempat yang membuat orang tersandung
-D. Pilih tempat yang aman dan minta persetujuan guru atau orang dewasa
+Guru mempunyai tiga lokasi untuk pot. Tempat A telah disetujui untuk tanaman dan tidak menghalangi jalur. B berada di jalur menuju pintu. C tidak menghalangi jalur, tetapi digunakan untuk penyimpanan tas. Mana yang memenuhi syarat persetujuan tempat dan jalur tetap lapang?
 
-**Kunci: D.** Tempat tanaman perlu aman, sesuai, dan disepakati pengelola lingkungan.
+- **A.** B
+- **B.** C
+- **C.** A dan B
+- **D.** A
 
-## 65. Sulit
+**Kunci: D.** A disetujui untuk tanaman dan tidak mengganggu jalan. B menghalangi jalur, sedangkan C mempunyai fungsi lain dan belum disetujui untuk pot.
 
-Saat kerja bakti, Raka melihat temannya mengangkat benda berat sendirian. Apa tindakan terbaik?
+## 65. Sulit — ID 10336
 
-A. Minta ia berhenti sejenak dan panggil orang dewasa untuk membantu
-B. Ikut menarik dari sisi berlawanan tanpa arahan
-C. Tertawakan karena lambat
-D. Dorong benda itu ke tangga
+Rani dan Dodi sedang membuat tanda kebersihan di meja. Mereka melihat seorang warga membutuhkan bantuan memindahkan kotak berat. Orang dewasa lain berada di dekat mereka. Apa yang dapat dilakukan tanpa mengambil risiko dan tanpa meninggalkan tujuan mereka?
 
-**Kunci: A.** Benda berat perlu bantuan orang dewasa agar tidak mencederai anak.
+- **A.** beri tahu orang dewasa yang dapat membantu kotak, lalu lanjutkan tanda di tempat aman
+- **B.** tinggalkan tugas tanda dan ikut mengangkat kotak sendiri
+- **C.** selesaikan tanda dahulu tanpa memberitahu adanya kebutuhan bantuan
+- **D.** minta anak yang lebih kecil memindahkan kotak sementara mereka membuat tanda
 
-## 66. Sulit
+**Kunci: A.** Orang dewasa menangani kotak berat. Rani dan Dodi dapat membantu dengan menyampaikan kebutuhan, lalu meneruskan pekerjaan yang aman.
 
-Kertas bersih masih dapat dipakai untuk menggambar, sedangkan kertas basah kotor tidak layak dipakai. Bagaimana kelompok mengelolanya?
+## 66. Sulit — ID 10338
 
-A. Bakar kertas tanpa pengawasan
-B. Pisahkan kertas yang dapat digunakan kembali dan buang sisanya sesuai arahan
-C. Campur semua lalu buang ke taman
-D. Simpan kertas basah di tas teman
+Dua tumpukan kertas dari kegiatan kelas diperiksa bersama guru. A bersih dan sisi belakang masih kosong. B sudah kotor serta ditentukan untuk dibuang sesuai arahan. Kelompok ingin merapikan tempat dan mengurangi pemborosan. Mana rencana yang tepat?
 
-**Kunci: B.** Memilah sesuai kondisi mengurangi pemborosan dan menjaga kebersihan.
+- **A.** buang A dan simpan B untuk menggambar
+- **B.** simpan A di tempat bahan pakai ulang; buang B sesuai aturan
+- **C.** simpan keduanya di kotak alat tanpa membedakan kondisi
+- **D.** buang keduanya meskipun A masih dapat digunakan
 
-## 67. Sulit
+**Kunci: B.** Pemilahan menurut kondisi memungkinkan bahan yang layak digunakan lagi. Sampah yang tidak layak ditangani sesuai arahan agar tempat bersih.
 
-Sekolah ingin membuat kebun kecil. Sebagian anak menyiram, sebagian mengumpulkan daun. Apa yang membuat kegiatan itu gotong royong?
+## 67. Sulit — ID 10340
 
-A. Satu anak bekerja sementara lainnya mengganggu
-B. Anak memilih tugas untuk mengejek teman
-C. Tugas berbeda saling membantu mencapai kebun yang terawat
-D. Semua harus melakukan tugas yang sama
+Satu kelompok membuat jadwal perawatan tanaman, satu menyiapkan label, dan satu lagi merawat tanaman sesuai arahan guru. Mengapa ketiganya dapat disebut kegiatan gotong royong?
 
-**Kunci: C.** Kerja sama dapat terdiri atas tugas berbeda yang mendukung tujuan bersama.
+- **A.** kelompok jadwal memiliki tujuan berbeda sehingga tidak berhubungan dengan kebun
+- **B.** hanya kegiatan menyiram termasuk kerja bersama
+- **C.** semua peran mendukung kebun yang tertata dan terawat
+- **D.** ketiganya baru bekerja sama jika menggunakan alat yang sama
 
-## 68. Sulit
+**Kunci: C.** Jadwal mengatur pembagian waktu, label membantu mengenali tempat, dan perawatan menjaga tanaman. Peran berbeda tersebut mempunyai tujuan bersama.
 
-Teman ingin mencabut tanaman liar, tetapi tidak tahu mana tanaman yang ditanam sekolah. Apa yang harus dilakukan?
+## 68. Sulit — ID 10342
 
-A. Cabut semua tanaman kecil
-B. Minta teman menebak lalu mencabut
-C. Injak tanaman agar terlihat jelas
-D. Tanyakan kepada guru sebelum mencabut tanaman apa pun
+Guru menunjukkan dua petak: satu berisi tanaman sekolah yang dirawat, satu belum diperiksa. Murid diminta merapikan bahan ringan di jalur. Seorang teman ingin mencabut tumbuhan pada petak yang belum diperiksa. Apa langkah sesuai pembagian tugas?
 
-**Kunci: D.** Memastikan lebih dulu mencegah tanaman yang dirawat ikut rusak.
+- **A.** anggap semua tumbuhan di petak kedua boleh dicabut karena belum diperiksa
+- **B.** pindahkan label tanaman sembarangan agar petak tampak rapi
+- **C.** hentikan seluruh tugas jalur dan tangani sendiri semua tumbuhan
+- **D.** jangan mencabut sebelum guru memastikan dan lanjutkan pekerjaan jalur yang diizinkan
 
-## 69. Sulit
+**Kunci: D.** Keadaan petak belum diketahui, sehingga tidak tepat menyimpulkan tanaman boleh dicabut. Tugas yang sudah diizinkan dapat diteruskan dengan aman.
 
-Sampah menyumbat selokan setelah kegiatan kelas. Anak ingin segera membersihkannya dengan tangan. Apa langkah paling baik?
+## 69. Sulit — ID 10344
 
-A. Laporkan kepada guru dan tunggu alat serta bantuan yang aman
-B. Masukkan tangan ke selokan
-C. Gunakan ranting tajam tanpa izin
-D. Ajak teman bermain di dalam selokan
+Warga akan merapikan ruang terbuka. Anak-anak dapat menyusun kartu pengingat, tetapi ada bagian saluran yang harus diperiksa karena terdapat benda tak dikenal. Pengelola dan orang dewasa ada di lokasi. Apa pembagian yang tepat?
 
-**Kunci: A.** Selokan dapat berbahaya dan kotor; orang dewasa menyiapkan cara aman.
+- **A.** orang dewasa memeriksa saluran; anak-anak membuat pengingat di area aman
+- **B.** anak-anak memeriksa isi saluran, orang dewasa membuat pengingat
+- **C.** semua anak mendekati saluran agar dapat menentukan benda yang ada
+- **D.** membatalkan seluruh kegiatan meskipun tugas aman masih dapat dilakukan
 
-## 70. Sulit
+**Kunci: A.** Saluran dengan kondisi belum diketahui perlu ditangani orang dewasa. Anak tetap dapat menyumbang melalui pekerjaan sesuai usia di tempat aman.
 
-Kelompok merencanakan kerja bakti, tetapi seorang anak perlu pulang lebih cepat. Bagaimana ia tetap berkontribusi?
+## 70. Sulit — ID 10346
 
-A. Mengatakan kegiatan tidak penting
-B. Mengerjakan tugas ringan lebih awal atau membantu menyiapkan alat dengan izin
-C. Menyembunyikan alat sebelum pergi
-D. Memaksa tetap tinggal tanpa memberi tahu keluarga
+Kerja bakti dilaksanakan pagi. Rani hanya bisa hadir pada awal kegiatan, sementara Dodi dapat berada sampai akhir. Ada tugas membuat pengingat sebelum kegiatan dan mencatat perlengkapan yang kembali sesudahnya. Apa pembagian yang sesuai ketersediaan mereka?
 
-**Kunci: B.** Tugas dapat dibagi menurut waktu dan kemampuan tiap anggota.
+- **A.** Dodi menyiapkan pengingat pada awal; Rani mencatat pengembalian pada akhir
+- **B.** Rani membantu menyiapkan pengingat di awal; Dodi mencatat pengembalian di akhir
+- **C.** Rani dan Dodi membuat pengingat saja, tanpa petugas pencatatan di akhir
+- **D.** Dodi mencatat pengembalian; Rani pulang tanpa ikut menyiapkan pengingat
 
-## 71. Sulit
+**Kunci: B.** Peran dapat disesuaikan dengan waktu yang tersedia. Kedua kebutuhan kegiatan tetap terpenuhi tanpa memaksa Rani tinggal di luar jadwalnya.
 
-Ada genangan dekat pintu kelas, dan murid lain akan segera keluar. Apa tindakan paling tepat?
+## 71. Sulit — ID 10348
 
-A. Dorong teman berjalan cepat
-B. Tutup genangan dengan kertas licin
-C. Beri tahu guru dan minta jalur itu dijaga sampai dibersihkan
-D. Berlari melewati genangan sambil membawa barang
+Sebelum murid keluar kelas, petugas melihat air di dekat pintu yang belum ditangani. Di meja masih ada dua kertas bekas yang tidak menghalangi jalan. Guru berada di kelas. Mana urutan bantuan yang memperhatikan urgensi?
 
-**Kunci: C.** Peringatan dan bantuan guru mencegah teman terpeleset.
+- **A.** rapikan kertas dahulu dan baru melapor setelah semua murid keluar
+- **B.** abaikan pintu karena jumlah kertas lebih mudah dihitung
+- **C.** laporkan keadaan pintu kepada guru dahulu; rapikan kertas setelah mendapat arahan
+- **D.** ajak teman keluar melalui bagian yang belum diperiksa
 
-## 72. Sulit
+**Kunci: C.** Jalur yang akan digunakan segera memerlukan perhatian. Guru dapat menangani bahayanya; kertas yang tidak menghalangi dapat dirapikan pada waktu yang aman.
 
-Saat membersihkan taman, kelompok menemukan pecahan kaca. Bagaimana mereka menjaga diri dan lingkungan?
+## 72. Sulit — ID 10350
 
-A. Pungut dengan tangan kosong
-B. Tendang ke jalan
-C. Sembunyikan di bawah tanah
-D. Jangan menyentuhnya; beri tahu guru agar dibersihkan dengan alat aman
+Di taman warga, pengelola membagi area aman untuk membuat tanda dan area yang sementara ditutup karena ditemukan pecahan kaca. Anak-anak ingin membantu kedua tujuan: informasi kebersihan dan penanganan pecahan. Peran apa yang sesuai?
 
-**Kunci: D.** Pecahan kaca dapat melukai; orang dewasa harus menangani dengan alat.
+- **A.** anak masuk ke zona tertutup untuk memeriksa pecahan sambil membuat tanda
+- **B.** anak membuat tanda dan mengalihkan perhatian petugas dari pecahan
+- **C.** anak membuat tanda di zona aman tetapi meminta teman lain menangani pecahan
+- **D.** anak membuat tanda di zona yang diizinkan; orang dewasa menangani pecahan di zona tertutup
 
-## 73. Sulit
+**Kunci: D.** Area tertutup tidak digunakan anak sampai pengelola menyatakan aman. Orang dewasa menangani pecahan, sedangkan murid dapat menyelesaikan tugas informasi.
 
-Taman sekolah tampak bersih, tetapi tempat sampah dekatnya meluap. Apa tindakan bersama yang paling masuk akal?
+## 73. Sulit — ID 10352
 
-A. Hentikan menambah sampah di sana dan minta petugas atau guru mengosongkannya
-B. Dorong sampah ke tanah
-C. Pindahkan ke selokan
-D. Injak agar muat lebih banyak
+Setelah dua kegiatan, petugas kembali menemukan banyak bungkus di sekitar ruang bermain. Wadah sampah sudah tersedia di tempat yang disetujui. Kelompok ingin menjaga hasil kerja bakti lebih lama. Apa rencana yang langsung mendukung tujuan itu?
 
-**Kunci: A.** Tempat penuh perlu dikosongkan dengan bantuan pengelola, bukan dipadatkan sembarangan.
+- **A.** buat pengingat penggunaan wadah, ajak semua merapikan bungkus sendiri, dan periksa kembali setelah kegiatan
+- **B.** bersihkan sekali lagi tetapi tidak membahas kebiasaan pengguna
+- **C.** pindahkan wadah ke tempat yang sulit ditemukan tanpa memberi informasi
+- **D.** hentikan penggunaan taman meskipun masalah dapat ditangani melalui kebiasaan bersama
 
-## 74. Sulit
+**Kunci: A.** Pencegahan melibatkan kebiasaan pengguna, pengingat, dan pengecekan. Membersihkan saja tidak mengatasi kebiasaan yang membuat sampah kembali berserakan.
 
-Seorang anak menyiram tanaman, tetapi air mengalir ke lantai dan membuat jalur licin. Apa yang sebaiknya dilakukan?
+## 74. Sulit — ID 10354
 
-A. Tinggalkan tanpa memberi tahu
-B. Berhenti menyiram, beri tahu guru, dan keringkan jalur dengan bantuan aman
-C. Terus menyiram lebih banyak
-D. Ajak teman meluncur di lantai
+Kelompok menyelesaikan perawatan pot sesuai arahan. Saat pemeriksaan, air tumpah pada jalur dan guru belum mengetahuinya. Catatan tanaman sudah selesai. Apa tindak lanjut yang memenuhi perawatan serta keamanan?
 
-**Kunci: B.** Menghentikan bahaya dan melapor menjaga keselamatan semua orang.
+- **A.** tambah catatan bahwa jalur pasti aman karena tanaman sudah dirawat
+- **B.** laporkan tumpahan kepada guru dan biarkan petugas menangani jalur; catatan tanaman tetap sesuai
+- **C.** hapus catatan perawatan kemudian tinggalkan tumpahan
+- **D.** ulang penyiraman agar pekerjaan terlihat lebih banyak
 
-## 75. Sulit
+**Kunci: B.** Perawatan tanaman dan keamanan jalur merupakan dua hal berbeda. Tumpahan memerlukan perhatian orang dewasa tanpa mengulang tugas tanaman yang telah selesai.
 
-Warga ingin membersihkan area bermain, tetapi anak-anak tidak tahu batas halaman yang aman. Apa yang perlu dilakukan?
+## 75. Sulit — ID 10356
 
-A. Masuk ke tempat konstruksi
-B. Memanjat pagar untuk melihat
-C. Minta orang dewasa menunjukkan area tugas sebelum mulai
-D. Berjalan sendiri jauh mencari sampah
+Peta kerja bakti yang diberikan guru menetapkan halaman depan untuk kelompok anak, sedangkan sisi bangunan yang sedang diperbaiki tidak boleh dimasuki. Murid melihat kertas tertiup ke sisi bangunan. Apa cara menjaga lingkungan tanpa melanggar batas?
 
-**Kunci: C.** Arahan orang dewasa membantu menjaga anak tetap di area aman.
+- **A.** masuk ke area perbaikan untuk membantu mengambil kertas sebelum guru tahu
+- **B.** pindahkan tanda batas agar area tugas lebih luas
+- **C.** laporkan lokasi kertas kepada pendamping dan tetap membantu di area depan yang diizinkan
+- **D.** tinggalkan tugas yang aman karena kertas berada di luar batas
 
-## 76. Sulit
+**Kunci: C.** Kepedulian dapat diwujudkan dengan melaporkan masalah di luar area yang boleh dimasuki. Anak tetap berpartisipasi pada tugas yang aman.
 
-Teman bekerja lebih lambat karena menggunakan alat yang lebih kecil. Bagaimana kelompok dapat menyelesaikan tugas tanpa mengejeknya?
+## 76. Sulit — ID 10358
 
-A. Ambil alatnya sambil menyalahkan
-B. Tinggalkan dia sendirian
-C. Buat tugas tambahan sebagai hukuman
-D. Sesuaikan pembagian dan tetap bekerja bersama sampai cukup bersih
+Tiga anak mengumpulkan bahan ringan untuk digunakan ulang. Dodi selesai lebih cepat, Sari belum selesai memilah, dan Lala sedang menyiapkan wadah. Guru membolehkan mereka saling membantu. Apa tindakan yang mempertahankan peran Sari sekaligus membantu kelompok?
 
-**Kunci: D.** Kerja sama memperhitungkan kemampuan tiap anak dan tetap menghargai semua.
+- **A.** Dodi mengambil semua bahan Sari dan menyatakan Sari tidak berperan
+- **B.** Lala berhenti menyiapkan wadah agar semua memilah satu tumpukan
+- **C.** Sari harus bekerja sendiri meskipun kelompok boleh saling membantu
+- **D.** Dodi menawarkan bantuan memeriksa bahan bersama Sari, sementara Lala menyiapkan wadah
 
-## 77. Sulit
+**Kunci: D.** Dodi dapat meringankan tugas dengan persetujuan tanpa menghapus kontribusi Sari. Lala tetap menyelesaikan perannya.
 
-Anak-anak ingin membersihkan pantai saat kunjungan keluarga. Mereka melihat benda tajam dan ombak cukup tinggi. Apa keputusan yang tepat?
+## 77. Sulit — ID 10360
 
-A. Menjauh dari benda tajam dan ombak, lalu laporkan kepada orang dewasa
-B. Ambil semua benda tajam sendiri
-C. Masuk ke air untuk mengejar sampah
-D. Saling dorong agar cepat selesai
+Keluarga berkunjung ke pesisir dan melihat dua area: tempat duduk yang disediakan bagi pengunjung, serta bagian dekat air yang tidak boleh dimasuki anak menurut pendamping. Anak ingin membantu menjaga kebersihan setelah makan. Apa yang tepat?
 
-**Kunci: A.** Keselamatan anak didahulukan; orang dewasa menentukan cara membersihkan.
+- **A.** rapikan sampah sendiri di area tempat duduk dengan arahan pendamping
+- **B.** masuk ke bagian dekat air untuk memeriksa seluruh sampah
+- **C.** pindahkan sampah dari area duduk ke luar tempat yang dikelola
+- **D.** anggap menjaga lingkungan hanya berlaku di kampung sendiri
 
-## 78. Sulit
+**Kunci: A.** Kepedulian terhadap lingkungan juga berlaku saat berkunjung. Anak tetap mengikuti batas yang ditetapkan pendamping dan merapikan bagian yang aman.
 
-Pohon kecil di halaman perlu disiram, sedangkan keran jauh. Dua anak membawa wadah kecil dan berjalan di jalur aman. Sikap apa yang ditunjukkan?
+## 78. Sulit — ID 10362
 
-A. Membiarkan wadah terbuka di jalan
-B. Bekerja sama merawat lingkungan dengan tugas yang sesuai kemampuan
-C. Bersaing menumpahkan air
-D. Menginjak tanaman saat berjalan
+Dua kelompok membuat pesan untuk ruang baca. A menulis “Kembalikan buku pada rak setelah membaca”. B menulis “Ruang baca hanya untuk anggota kelompok kami”, padahal ruang baca disediakan semua warga. Mana pesan yang mendukung perawatan dan hak pengguna?
 
-**Kunci: B.** Mereka berbagi pekerjaan untuk merawat tanaman tanpa membahayakan orang.
+- **A.** B, karena ruang menjadi milik siapa yang membuat papan
+- **B.** A, karena menjaga alat bersama tanpa membatasi akses warga lain
+- **C.** keduanya sesuai sebab semua kelompok boleh mengubah akses ruang
+- **D.** tidak keduanya karena buku tidak perlu dikembalikan
 
-## 79. Sulit
+**Kunci: B.** Pesan A membantu menjaga kerapian dan kesempatan penggunaan bersama. Pesan B membatasi akses tanpa dasar sesuai fungsi ruang.
 
-Setelah kegiatan, alat kebersihan harus disimpan dan lantai perlu diperiksa. Bagaimana kelompok menuntaskan pekerjaan?
+## 79. Sulit — ID 10364
 
-A. Sembunyikan alat agar kelompok lain mencari
-B. Keluar sebelum lantai diperiksa
-C. Simpan alat pada tempatnya, lalu periksa bersama apakah ada bahaya tersisa
-D. Tinggalkan alat di tengah jalan
+Daftar akhir kegiatan: alat tersimpan, lantai aman, dan penanda ruang baca terlihat. Catatan menyebut alat sudah tersimpan dan penanda terlihat. Lantai belum diperiksa. Apa yang harus dilakukan?
 
-**Kunci: C.** Merapikan alat dan memeriksa area memastikan lingkungan siap dipakai lagi.
+- **A.** buka ruang karena dua catatan sudah memenuhi semua ketentuan
+- **B.** buat penanda baru tanpa memeriksa lantai
+- **C.** minta pendamping memeriksa lantai sebelum ruang dinyatakan siap
+- **D.** keluarkan alat yang tersimpan agar pemeriksaan dimulai dari awal
 
-## 80. Sulit
+**Kunci: C.** Dua ketentuan telah terpenuhi. Pemeriksaan lantai masih diperlukan untuk memastikan ruang benar-benar siap digunakan.
 
-Hujan membuat halaman kotor, tetapi bel masuk sudah berbunyi. Apa yang paling baik dilakukan murid?
+## 80. Sulit — ID 10366
 
-A. Berlari-lari bermain lumpur
-B. Menyuruh adik membersihkan sendirian
-C. Mendorong tanah ke pintu kelas
-D. Masuk dengan hati-hati, beri tahu guru tentang bagian kotor atau licin, lalu bersihkan saat aman
+Hujan membuat halaman belum dapat digunakan. Guru meminta anak tetap mengikuti pelajaran dan menyediakan waktu lain untuk tugas lingkungan setelah kondisi diperiksa. Apa rencana yang menjaga tanggung jawab belajar dan lingkungan?
 
-**Kunci: D.** Belajar tetap aman; guru dapat mengatur waktu dan bantuan untuk membersihkan.
+- **A.** tetap berada di halaman selama pelajaran untuk membersihkan sendiri
+- **B.** ikuti pelajaran tetapi anggap tugas lingkungan dibatalkan selamanya
+- **C.** mengabaikan kondisi halaman karena tidak ada kegiatan luar
+- **D.** ikuti pelajaran, laporkan kondisi halaman, lalu bantu pada waktu aman yang disediakan
 
-## 81. Sulit
+**Kunci: D.** Perubahan kondisi memerlukan penyesuaian waktu dan keselamatan. Kegiatan belajar tetap dapat berjalan, sedangkan perawatan dilakukan setelah guru memastikan keadaan.
 
-Sebelum ruang dibuka, jalan harus lapang dan buku harus rapi. Buku sudah rapi, tetapi satu kotak menutup jalan. Apa yang perlu dilakukan?
+## 81. Sulit — ID 67562
 
-A. mengambil semua buku dari rak
-B. memindahkan kotak ke tempat aman tanpa mengacak buku
-C. membuka ruang karena buku sudah rapi
-D. menambah kotak di jalan
+Sebelum ruang warga dibuka, pengelola memeriksa bahwa rak buku rapi dan jalur masuk bebas barang. Rak sudah rapi, tetapi wadah kecil yang dapat dipindahkan dengan aman berada di jalur. Apa keputusan yang memenuhi kedua syarat?
 
-**Kunci: B.** Dua syarat harus dipenuhi; jalur masih perlu dilapangkan.
+- **A.** pindahkan buku dari rak ke wadah yang masih berada di jalur
+- **B.** pindahkan wadah ke tempat penyimpanan yang disetujui tanpa mengacak rak
+- **C.** buka ruang sekarang karena rak sudah rapi
+- **D.** pindahkan wadah ke bagian jalur lain agar rak tidak terganggu
 
-## 82. Sulit
+**Kunci: B.** Rak telah memenuhi syarat. Wadah perlu disimpan di tempat yang tidak menghalangi jalan sehingga kedua ketentuan terpenuhi.
 
-Tiga anak membantu: Rani bisa menata buku, Seno bisa membuat label, Tia belum kuat membawa kotak tetapi bisa memilah kartu. Pembagian yang sesuai ialah ...
+## 82. Sulit — ID 67564
 
-A. memberi semua tugas pada Rani
-B. memberi masing-masing tugas sesuai kemampuan itu
-C. memaksa Tia membawa kotak berat
-D. melarang Seno membantu
+Tugas membuat papan pengingat lingkungan memerlukan tulisan, gambar, dan penataan kartu rendah. Rani ingin menggambar, Tio bersedia menulis, dan Mira lebih nyaman menata kartu di meja. Apa pembagian yang cocok?
 
-**Kunci: B.** Pembagian menggunakan kemampuan anggota sambil menjaga keselamatan.
+- **A.** Rani menulis, Tio menata kartu, Mira menggambar meskipun pilihannya berbeda
+- **B.** Rani menggambar, Tio menulis, Mira menata kartu
+- **C.** Rani menggambar dan menulis, Tio menata kartu, Mira tidak ikut
+- **D.** Rani menata kartu, Tio menggambar, Mira menulis
 
-## 83. Sulit
+**Kunci: B.** Ketiga tugas mempunyai peran yang dibutuhkan. Pembagian sesuai kesediaan memberi semua kesempatan berkontribusi.
 
-Pot A sudah disiram, pot B belum, pot C belum diperiksa. Semua perlu diperiksa sebelum selesai. Catatan yang tepat ialah ...
+## 83. Sulit — ID 67566
 
-A. C pasti sudah disiram
-B. A sudah disiram, B perlu ditangani sesuai kebutuhan, C perlu diperiksa
-C. A harus selalu disiram lagi
-D. ketiganya sudah selesai
+Catatan perawatan guru: pot A sudah dirawat sesuai arahan; perawatan pot B belum ditentukan; pot C belum diperiksa. Kelompok akan menyusun daftar pekerjaan berikut. Mana catatan yang tidak mengarang keadaan?
 
-**Kunci: B.** Catatan membedakan keadaan yang diketahui dan yang masih perlu diperiksa.
+- **A.** A sudah selesai; B dan C dianggap tidak memerlukan pemeriksaan atau arahan
+- **B.** tugas A sudah selesai; tanyakan perawatan yang diperlukan B; periksa C bersama guru
+- **C.** semua pot harus dirawat ulang tanpa membaca catatan
+- **D.** C pasti belum dirawat dan harus langsung disiram
 
-## 84. Sulit
+**Kunci: B.** A sudah tercatat selesai. B perlu petunjuk perawatan, sedangkan C belum diperiksa. Keadaan yang belum diketahui tidak boleh dianggap pasti selesai atau membutuhkan perlakuan tertentu.
 
-Kelompok ingin papan mudah dilihat dan pintu tidak terhalang. Tempat A terlihat tetapi menutup pintu; B terlihat dan tidak menutup pintu. Pilihan tepat ialah ...
+## 84. Sulit — ID 67568
 
-A. keduanya sama-sama memenuhi
-B. tidak ada tempat yang perlu diperiksa
-C. A
-D. B
+Pengelola ingin memasang papan kegiatan di tempat yang mudah dilihat, disetujui untuk papan, dan tidak menghalangi jalan. A disetujui dan terlihat, tetapi menutup pintu. B disetujui dan tidak menutup jalan tetapi tertutup lemari. C terlihat, disetujui, dan tidak menghalangi jalan. D terlihat dan tidak menutup jalan, tetapi belum disetujui. Mana paling sesuai?
 
-**Kunci: D.** Hanya B memenuhi kedua syarat.
+- **A.** A
+- **B.** B
+- **C.** D
+- **D.** C
 
-## 85. Sulit
+**Kunci: D.** Hanya C memenuhi ketiga syarat. A bermasalah pada jalan, B pada keterlihatan, dan D belum mendapat persetujuan.
 
-Pagi jalan lapang. Siang pot dipindahkan ke dekat pintu. Sebelum kegiatan berikut, apa yang perlu diperiksa?
+## 85. Sulit — ID 67570
 
-A. jalan setelah pemindahan pot
-B. warna sepatu peserta saja
-C. nama pemilik pot saja
-D. laporan pagi saja
+Sebelum kegiatan, jalur taman dinyatakan lapang. Kemudian dua wadah kecil diubah letaknya untuk menyiapkan pameran. Mengapa kelompok tidak cukup memakai catatan pemeriksaan pertama?
 
-**Kunci: A.** Perubahan letak pot dapat mengubah kelapangan jalan.
+- **A.** perubahan letak dapat mengubah kelapangan jalur sehingga keadaan terbaru perlu diperiksa
+- **B.** setiap perubahan selalu membuktikan catatan pertama salah
+- **C.** wadah yang ringan pasti tidak dapat menghalangi siapa pun
+- **D.** catatan pertama berlaku selamanya walaupun tempat berubah
 
-## 86. Sulit
+**Kunci: A.** Catatan pertama menunjukkan keadaan sebelum pemindahan. Pemeriksaan setelah perubahan memberikan informasi yang diperlukan pengguna saat ini.
 
-Rani menyapu dan Seno mengumpulkan sampah. Catatan hanya menyebut Seno membersihkan seluruh halaman. Perbaikan yang adil ialah ...
+## 86. Sulit — ID 67572
 
-A. menganggap penyapu tidak bekerja
-B. mencatat peran Rani dan Seno sesuai pekerjaan
-C. menghapus semua nama
-D. menambah nama yang tidak ikut
+Pada kerja bakti, Dodi menyiapkan tempat kertas, Rani memilah bahan yang layak, dan Nia membuat pesan pengingat. Laporan awal hanya menyebut “Rani menyelesaikan seluruh pekerjaan”. Apa perbaikan yang adil?
 
-**Kunci: B.** Penghargaan diberikan berdasarkan peran yang benar-benar dilakukan.
+- **A.** hapus nama Rani lalu catat Dodi menyelesaikan seluruh tugas
+- **B.** sebut peran Dodi, Rani, dan Nia sesuai pekerjaan yang benar-benar dilakukan
+- **C.** catat bahwa Nia memilah semua bahan karena menulis pesan
+- **D.** anggap tidak perlu mencatat siapa pun yang bekerja
 
-## 87. Sulit
+**Kunci: B.** Ketiga peran berkontribusi pada hasil. Laporan yang jujur menghargai pekerjaan tiap orang tanpa menganggap satu tugas sebagai seluruh kegiatan.
 
-Ada satu sapu dan dua tempat yang perlu dibersihkan. Dua anak bersedia bergiliran. Rencana yang tepat ialah ...
+## 87. Sulit — ID 67574
 
-A. satu menyapu, satu mengumpulkan sampah aman, lalu bertukar sesuai kesepakatan
-B. satu anak menyembunyikan sapu
-C. keduanya meninggalkan tugas
-D. keduanya menarik sapu
+Kelompok mempunyai satu penggaris untuk membuat dua papan tanda. A dapat menyiapkan tulisan dahulu tanpa penggaris, sedangkan B sudah siap mengukur kartu. Keduanya perlu memakai penggaris dan waktu cukup untuk dua giliran. Apa rencana yang memenuhi kebutuhan?
 
-**Kunci: A.** Peran sementara dan giliran memungkinkan alat dipakai tanpa berebut.
+- **A.** B memakai penggaris dahulu sementara A menyiapkan tulisan, lalu A memakainya setelah B selesai
+- **B.** A mengambil penggaris untuk mempersiapkan tulisan dan menggunakannya sampai kegiatan selesai
+- **C.** B mengukur kartu selama kedua giliran, A hanya menyiapkan tulisan
+- **D.** A menyiapkan tulisan sambil menunggu, tetapi B menyimpan penggaris setelah mengukur
 
-## 88. Sulit
+**Kunci: A.** Kedua tugas dapat berjalan bergantian. Menyiapkan tulisan saat penggaris dipakai menghindari perebutan dan menjaga setiap kelompok memperoleh kesempatan.
 
-Kaca pecah dan daun kering bercampur. Anak diminta membantu lingkungan tetap bersih. Apa keputusan yang aman?
+## 88. Sulit — ID 67576
 
-A. menyapu keras ke arah teman
-B. menyuruh adik mengambil bagian kecil
-C. menjaga jarak dan meminta orang dewasa menangani area bercampur kaca
-D. memungut semuanya dengan tangan
+Di halaman, satu bagian ditutup pengelola karena ada pecahan benda tajam. Bagian lain telah dinyatakan aman untuk membuat tanda kebersihan. Anak-anak mempunyai tugas ringan di bagian aman. Apa keputusan yang sesuai?
 
-**Kunci: C.** Adanya kaca membuat area perlu penanganan orang dewasa.
+- **A.** tetap masuk bagian tertutup hanya untuk memastikan benda apa yang pecah
+- **B.** memindahkan batas agar pekerjaan anak terlihat lebih luas
+- **C.** jaga batas area tertutup, beri tahu pendamping jika diperlukan, dan selesaikan tugas di area aman
+- **D.** menyelesaikan tugas di bagian aman tetapi mengajak anak lain memasuki area tertutup
 
-## 89. Sulit
+**Kunci: C.** Area berisiko ditangani pengelola atau orang dewasa. Tugas yang telah diizinkan tetap dapat dilakukan tanpa melanggar batas keselamatan.
 
-Sampah ditemukan setelah dua kelompok memakai halaman. Tidak ada saksi pembuangnya. Kesimpulan yang tepat ialah ...
+## 89. Sulit — ID 67578
 
-A. kelompok pertama pasti berbohong
-B. semua anggota kedua kelompok pasti bersalah
-C. kelompok terakhir pasti sengaja mengotori
-D. halaman perlu dibersihkan, tetapi pelaku belum diketahui
+Halaman digunakan Kelompok A pada pagi dan B pada siang. Sore ditemukan sampah kertas. Tidak ada catatan keadaan tepat sesudah keduanya menggunakan halaman. Apa kesimpulan yang tepat?
 
-**Kunci: D.** Keadaan sampah tidak otomatis memastikan siapa pelakunya.
+- **A.** B pasti meninggalkan sampah karena datang terakhir
+- **B.** A pasti meninggalkan sampah karena memakai halaman dahulu
+- **C.** keduanya pasti bebas tanggung jawab merawat lingkungan karena tidak ada saksi
+- **D.** sampah perlu ditangani, tetapi belum dapat dipastikan kelompok yang meninggalkannya
 
-## 90. Sulit
+**Kunci: D.** Temuan menunjukkan keadaan sore, bukan siapa penyebabnya. Kedua kelompok dapat diajak menjaga ruang bersama tanpa tuduhan tanpa bukti.
 
-Guru meminta alat dikembalikan dan keran ditutup. Alat sudah tersimpan, keran masih mengalir. Apa tindakan berikut?
+## 90. Sulit — ID 67580
 
-A. menganggap semua tugas selesai
-B. meninggalkan keran sampai besok
-C. mengeluarkan alat lagi
-D. menutup keran bila aman dan diizinkan, atau memberi tahu guru
+Guru menyiapkan jadwal: kelompok A merawat dua pot yang telah ditentukan, kelompok B mencuci alat yang diizinkan sesudahnya. A selesai lebih dahulu dan keran belum ditutup. B belum mulai. Apa yang tepat dilakukan?
 
-**Kunci: D.** Satu tugas selesai tidak menggantikan tugas lain yang masih terbuka.
+- **A.** biarkan air mengalir sepanjang waktu tunggu tanpa memberi tahu guru
+- **B.** gunakan sisa waktu untuk menyiram semua pot tanpa arahan
+- **C.** hapus tugas B agar tidak perlu berbagi air lagi
+- **D.** tutup keran bila aman dan diizinkan sampai B siap, atau beri tahu guru untuk mengaturnya
 
-## 91. Sulit
+**Kunci: D.** Air tidak perlu mengalir ketika belum digunakan. Kelompok mengikuti arahan guru untuk menjaga sumber daya, sementara B tetap mendapat kesempatan pada waktunya.
 
-Taman akan dipakai semua anak. Satu jalur sempit bagi teman yang memakai alat bantu gerak. Usul yang menghargai semua ialah ...
+## 91. Sulit — ID 67582
 
-A. membahas penataan jalur aman yang dapat dilalui bersama pendamping
-B. mengejek jalannya
-C. melarang teman itu datang
-D. memaksanya meninggalkan alat bantu
+Pengelola ruang baca ingin semua warga termasuk pengguna alat bantu gerak dapat masuk. Papan hias baru terlihat menarik tetapi mempersempit jalur yang sebelumnya lapang. Apa usul yang menjaga kedua tujuan?
 
-**Kunci: A.** Penataan ruang mempertimbangkan kebutuhan pengguna yang berbeda.
+- **A.** bahas letak baru papan bersama pengelola agar tetap terlihat dan jalur kembali lapang
+- **B.** biarkan papan karena tampilan menarik dianggap lebih penting daripada akses
+- **C.** pindahkan pengguna alat bantu ke luar ruang baca agar papan tetap di sana
+- **D.** hilangkan semua penanda meskipun informasi masih diperlukan
 
-## 92. Sulit
+**Kunci: A.** Papan menarik dapat dipasang pada tempat yang tidak mengurangi akses. Penataan bersama menjaga fungsi informasi dan kesempatan warga memakai fasilitas.
 
-Rino ingin membantu menempel label, tetapi tembok yang dituju terlalu tinggi. Ia bisa menyiapkan label di meja. Pembagian yang aman ialah ...
+## 92. Sulit — ID 67584
 
-A. adik mengangkat Rino
-B. Rino naik tumpukan kursi
-C. Rino memanjat jendela
-D. Rino menyiapkan label, orang dewasa memasang di tempat tinggi
+Rino dapat menggambar label di meja, tetapi titik pemasangan label terlalu tinggi baginya. Orang dewasa bertugas memasang label di tempat yang disetujui. Apa pembagian yang menjaga kontribusi Rino?
 
-**Kunci: D.** Pembagian tugas mempertahankan bantuan anak tanpa risiko memanjat.
+- **A.** Rino harus memasang label tinggi agar pekerjaannya dianggap lengkap
+- **B.** orang dewasa membuat dan memasang semuanya, Rino tidak dapat memberi kontribusi
+- **C.** Rino memindahkan label ke tempat lain tanpa persetujuan
+- **D.** Rino menyiapkan label di meja dan orang dewasa memasangnya
 
-## 93. Sulit
+**Kunci: D.** Pekerjaan dapat dibagi menjadi persiapan dan pemasangan. Rino berperan pada tahap yang aman, sedangkan tempat tinggi ditangani orang dewasa.
 
-Kelompok menilai hasil dari kebersihan dan keamanan. Halaman bebas sampah tetapi alat tajam tertinggal. Penilaian yang tepat ialah ...
+## 93. Sulit — ID 67586
 
-A. kebersihan sudah baik, keamanan masih perlu ditangani pendamping
-B. alat tajam tidak perlu diperhatikan
-C. halaman harus dikotori lagi
-D. semua syarat sudah terpenuhi
+Catatan pemeriksaan taman: tidak ada bungkus di jalur, tetapi petugas menemukan alat yang belum disimpan dan meminta area itu tidak digunakan dahulu. Apa laporan akhir yang tepat?
 
-**Kunci: A.** Bebas sampah tidak otomatis berarti bebas bahaya.
+- **A.** kebersihan jalur sudah baik; keselamatan masih perlu ditangani pengelola
+- **B.** taman siap dipakai karena tidak ada bungkus
+- **C.** tugas kebersihan belum dilakukan sama sekali karena alat belum disimpan
+- **D.** alat perlu diabaikan karena bukan sampah
 
-## 94. Sulit
+**Kunci: A.** Tidak adanya sampah tidak selalu berarti tempat siap dipakai dengan aman. Kedua kriteria perlu diperhatikan secara terpisah.
 
-Pot dipindah agar jalan lapang, tetapi kini menutup label ruang baca. Apa yang perlu dibahas?
+## 94. Sulit — ID 67588
 
-A. memindahkan pot kembali ke pintu tanpa menilai
-B. letak yang menjaga jalan lapang dan label tetap terlihat
-C. menutup semua label
-D. menganggap satu tujuan cukup
+Satu pot dipindahkan agar jalur menuju taman lapang. Letak baru ternyata menutupi papan yang menunjukkan arah ruang baca. Pengelola menyediakan tempat lain yang tidak menghalangi jalur dan papan. Apa yang dilakukan?
 
-**Kunci: B.** Penataan perlu mempertimbangkan dua kebutuhan sekaligus.
+- **A.** kembalikan pot ke jalur sempit supaya papan terlihat
+- **B.** minta pengelola memindahkan pot ke tempat lain tersebut
+- **C.** biarkan papan tertutup karena jalur sudah bebas
+- **D.** ubah tulisan ruang baca menjadi arah yang tidak terlihat pengunjung
 
-## 95. Sulit
+**Kunci: B.** Ada lokasi yang memenuhi kedua fungsi. Pengelola dapat menata pot sehingga jalur tetap lapang dan informasi dapat dibaca.
 
-Dua anak sepakat semua tugas disebut dalam laporan. Tia baru datang dan membantu merapikan kartu. Laporan akhir yang adil ialah ...
+## 95. Sulit — ID 67590
 
-A. menambahkan bantuan Tia sesuai perannya
-B. mengaku Tia mengerjakan seluruh kegiatan
-C. tidak menyebut Tia karena datang belakangan
-D. menghapus peran anak yang lebih dulu
+Kelompok pagi membuat tanda kebersihan, kelompok siang menata tempatnya, dan Tia datang menjelang akhir untuk memeriksa apakah tanda masih terlihat. Apa laporan kerja sama yang tepat?
 
-**Kunci: A.** Kontribusi dinilai dari pekerjaan, bukan hanya waktu kedatangan.
+- **A.** sebut kontribusi setiap kelompok dan Tia sesuai tugas masing-masing
+- **B.** hanya kelompok pagi disebut karena memulai lebih awal
+- **C.** hanya Tia dinilai bekerja karena memeriksa hasil akhir
+- **D.** semua dianggap membuat tanda walaupun tugasnya berbeda
 
-## 96. Sulit
+**Kunci: A.** Waktu kedatangan berbeda tidak menghapus kontribusi. Pembuatan, penataan, dan pengecekan membantu tujuan yang sama.
 
-Aturan meminta jalan tidak terhalang saat dipakai. Kotak dipindahkan setelah pemeriksaan pertama. Mengapa perlu memeriksa ulang?
+## 96. Sulit — ID 67592
 
-A. kotak selalu tidak berpengaruh
-B. keadaan setelah perubahan bisa berbeda dari pemeriksaan awal
-C. jalan tak pernah berubah
-D. pemeriksaan pertama pasti bohong
+Pada Senin, sudut tempat alat terlihat rapi setelah kerja bakti. Selasa, tempat itu kembali berantakan setelah dipakai dan aturan pengembalian ternyata belum dipahami beberapa pengguna. Apa usulan yang membantu menjaga hasil kerja?
 
-**Kunci: B.** Pemeriksaan baru menilai keadaan terbaru setelah perubahan.
+- **A.** rapikan tempat tetapi jangan memberi informasi kepada pengguna berikutnya
+- **B.** rapikan dengan arahan pengelola dan jelaskan kembali tempat pengembalian kepada semua pengguna
+- **C.** menganggap catatan Senin pasti bohong karena Selasa berbeda
+- **D.** menutup fasilitas setiap hari tanpa membicarakan kebutuhan pengguna
 
-## 97. Sulit
+**Kunci: B.** Pemakaian dapat mengubah keadaan. Perawatan langsung dan pengingat aturan pengembalian membantu menjaga kerapian sesudah kegiatan.
 
-Anak-anak ingin membantu satu tetangga yang kesulitan merapikan buku. Tetangga belum memberi izin masuk. Langkah awal yang tepat ialah ...
+## 97. Sulit — ID 67594
 
-A. mengumumkan semua urusan pribadinya
-B. memindahkan semua buku tanpa bertanya
-C. meminta izin bersama pendamping dan menanyakan bantuan yang dibutuhkan
-D. masuk diam-diam
+Sebuah kelompok ingin membantu tetangga menata koleksi buku di ruang pribadinya. Tetangga belum menerima atau menolak tawaran, dan anak-anak didampingi orang dewasa. Apa langkah awal?
 
-**Kunci: C.** Niat membantu tetap perlu izin serta kejelasan kebutuhan.
+- **A.** masuk dan menata buku lebih dahulu supaya niat baik terlihat
+- **B.** pilih sendiri buku yang harus disingkirkan tanpa berbicara
+- **C.** bersama pendamping tanyakan apakah bantuan diinginkan dan pekerjaan apa yang diperbolehkan
+- **D.** umumkan bahwa tetangga pasti tidak mau menjaga ruang
 
-## 98. Sulit
+**Kunci: C.** Gotong royong bersifat membantu, bukan mengambil alih tempat atau barang orang lain. Persetujuan dan kebutuhan pemilik diperjelas terlebih dahulu.
 
-Satu anggota menyiram tanpa tahu pot mana sudah mendapat air. Apa yang perlu dilakukan agar tidak sekadar mengulang?
+## 98. Sulit — ID 67596
 
-A. memeriksa catatan atau bertanya kepada penyiram sebelumnya
-B. menuang semua sisa air ke satu pot
-C. menghapus tanda penyiraman
-D. menebak pot terdekat pasti belum
+Catatan A: tiga pot telah diperiksa bersama guru dan dua dirawat sesuai arahan. Catatan B hanya menyebut “Tiga pot sudah diberi air”. Belum ada keterangan tentang pemberian air pada pot ketiga. Apa perbaikan catatan B?
 
-**Kunci: A.** Informasi pekerjaan sebelumnya membantu menentukan tindak lanjut yang sesuai.
+- **A.** tulis tiga pot diperiksa, dua tercatat dirawat; jenis perawatan dan keadaan pot ketiga tidak boleh ditambah tanpa keterangan
+- **B.** tulis semua pot dirawat sama karena jumlah yang diperiksa tiga
+- **C.** tulis tidak ada pot dirawat karena satu belum diketahui
+- **D.** hapus catatan A agar laporan cukup satu baris
 
-## 99. Sulit
+**Kunci: A.** Pemeriksaan dan tindakan perawatan tidak selalu sama. Catatan harus mempertahankan informasi yang diketahui dan tidak menambah tindakan yang belum terbukti.
 
-Kelas ingin merapikan lingkungan dan mengurangi pemborosan. Ada kertas bekas yang masih bisa dipakai menggambar di sisi kosong. Pilihan yang tepat ialah ...
+## 99. Sulit — ID 67598
 
-A. merobek semua menjadi sampah
-B. menaruhnya di selokan
-C. membuang semuanya tanpa memilah
-D. memisahkannya untuk digunakan kembali sesuai arahan
+Kelas mempunyai kertas pakai ulang yang bersih untuk dua pesan kebersihan. Guru ingin tempat belajar rapi, bahan digunakan secukupnya, dan bagian kosong kertas dimanfaatkan. Mana rencana sesuai?
 
-**Kunci: D.** Pemilahan dapat menjaga kerapian sekaligus memanfaatkan bahan yang masih berguna.
+- **A.** ambil seluruh tumpukan untuk satu pesan dan biarkan sisa kertas berserakan
+- **B.** pakai kertas baru untuk kedua pesan serta buang seluruh bahan pakai ulang
+- **C.** simpan kertas bersih tanpa memanfaatkannya meski tugas membutuhkan bahan
+- **D.** ambil kertas yang diizinkan secukupnya untuk dua pesan dan simpan sisanya di tempat berlabel
 
-## 100. Sulit
+**Kunci: D.** Bahan yang masih berguna dapat dipakai sesuai kebutuhan dan sisanya disimpan rapi. Kegiatan memenuhi tujuan pesan sekaligus mengurangi pemborosan.
 
-Dua kelompok selesai bekerja. A sudah merapikan alat, B sudah membersihkan meja. Keduanya perlu memenuhi dua tugas itu. Kesimpulan yang tepat ialah ...
+## 100. Sulit — ID 67600
 
-A. kedua kelompok pasti sudah lengkap
-B. A masih memeriksa meja, B masih merapikan alat
-C. B harus mengotori meja lagi
-D. A tidak melakukan apa pun
+Kegiatan warga akan dianggap siap ketika ruang rapi, jalur aman, dan semua alat pinjaman dikembalikan. Catatan A menyatakan ruang rapi, B menyatakan jalur aman, sedangkan pengembalian alat belum diperiksa. Apa kesimpulan yang tepat?
 
-**Kunci: B.** Setiap kelompok baru memiliki bukti satu tugas; tugas lainnya perlu dipastikan.
+- **A.** seluruh syarat sudah selesai karena dua catatan positif
+- **B.** dua syarat sudah tercatat; periksa dan kembalikan alat sesuai kesepakatan sebelum kegiatan ditutup
+- **C.** kembali mengotori ruang agar penutupan bisa diulang
+- **D.** pengembalian alat tidak diperlukan karena jalur sudah aman
+
+**Kunci: B.** Kesiapan memerlukan seluruh ketentuan. Dua telah terbukti, tetapi pengembalian barang pinjaman masih harus dipastikan. Menuntaskan semua tugas merupakan tanggung jawab bersama.

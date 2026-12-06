@@ -1,0 +1,61 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "e7320a05cbacc42dad3187d5e714276b150ec1720998a04cae5b43e5b4336baf",
+  "questions_read": 100,
+  "questions_reauthored": 76,
+  "questions_retained": 24,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "b5c349f7d2acc17faa5bcebac62e86f0e0c65b63f497f85ba34604c8e90048ac",
+  "findings": "All 100 original questions, options, keys, explanations and original distance-shadow PNG reviewed. Retain general light source/reflection, transparent/translucent/opaque, everyday shadow and silhouette concepts. Replace physical source/object/screen placement, direction, size, coverage, target/visibility, path inference, alignment and layer optimization with descriptive examples, non-operational illustrations and question-specific evidence and logical classifications. #9/10/18/27/32/46/58/61 replace original diagrams; #64/69/75/83 label correction; #65/73/74/77/81/82/91/97/99 counts and bounds; #62/84 unions; #67/94 topic coverage; #68/70/80/85/90 examples against universal rules; #71/79/89/96 combinations; #72/93/100 bounded evidence; #76 definitions; #78 source versus reflector only; #86 category match; #87 two consistent labels and inconsistent sentence; #92 unknown transparent/translucent; #95 contradictory definitions; #98 classification. No applied optics optimization.",
+  "images": {
+    "source_image_references": 8,
+    "kept_numbers": [],
+    "detached_numbers": [
+      9,
+      10,
+      18,
+      27,
+      32,
+      46,
+      58,
+      61
+    ],
+    "new_numbers": [
+      9,
+      10,
+      18,
+      27,
+      32,
+      46,
+      58,
+      61
+    ],
+    "new_source_count": 8,
+    "retained_media_sha256": "91b439cda2946d1868bb3b1ad3b2cf45d4b0514204f4a6f9d368ed7484a22629",
+    "detached_media_sha256": "afe2650287a4ea79af3f350fc5e315e81475414932c0affedddaba57f0dbbb97",
+    "media_source_sha256": "615fd748efab4df4a3d092964064d9f8f06ea1b22d05369ea2916c2b915063a4",
+    "media_native_sha256": "9e449d657512b42915d562590cc265eb4dda2d21bda3678854063aead9878291",
+    "media_design_sha256": "407ec93ebb01dad17a7d6230c15d1ed58239fb71546402b8337bb6748898c0c2",
+    "visual_review": "Original distance-size diagram and all eight new static visual examples individually inspected. Names, lit lamp symbols, shadow illustration, material labels and outlines match options. Historical original files preserved; no operational diagram in replacements.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "https://science.nasa.gov/moon/moonlight/",
+    "guide_read": "Local Fase A semester2 unit5 and original RESEARCH.md read. Prior NASA Moonlight general reflection, Waikato sciencelearn transparent/translucent/opaque general descriptive concepts. No use of physical size/position geometry or applied experiments."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic light concepts;30 descriptive comparisons and evidence;40 logical category matching, bounds, finite sets, counterexamples and interpretation",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,76 revised,24 retained. No new IDs.",
+    "Eight distance-size references replaced with eight new static illustrations; original files preserved.",
+    "General light concepts, no position, size or visibility optimization.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

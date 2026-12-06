@@ -1,0 +1,3173 @@
+{
+  "stage": "365",
+  "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk",
+  "headers": [
+    "mapel",
+    "kelas",
+    "tingkat",
+    "soal",
+    "a",
+    "b",
+    "c",
+    "d",
+    "kunci",
+    "bahasan",
+    "gambar",
+    "kesulitan"
+  ],
+  "source_csv_sha256": "1e83c35ea25ba3bdd47b8811af0b367c2666a2662fc939907aa4f76ac869a66a",
+  "source_files": {
+    "ASAL-BUTIR.json": "fe720a41204d8609b1d7623baf256f183d2e27f4da40fbbc5d724f41b9135f7b",
+    "VERIFIKASI.json": "af3ff93d94e81a39f76490b1a9bf9ab59081083ce5c1a1b77e22132bc9307db2",
+    "SHARED-LANGUAGE-20261204-303.json": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+    "review.json": "8b5fa639669b5c5eb214e410a1a2022ccf2ea501d78426e14d6cf3d0c1efd035",
+    "impor.csv.sha256": "97d0bad43ba4429ff81b3d5203d8ee994776f184dfbc932bd59029ba2b3fc71e",
+    "README.md": "af357c085f0e9ecc7b2a4fc4115b69559bd0ada7f9d230e109dcbca7fef4f475",
+    "SOAL-DAN-PEMBAHASAN.md": "ed43531acab7aa8481f68adf767aeedd8f734c282fc627dc9b4ae12d40cc9406",
+    "import-receipt.json": "8ae35e611ab96644bc7d70922c18bb4facb30ebd225687d11c35cfbc164de80d",
+    "impor.csv": "1e83c35ea25ba3bdd47b8811af0b367c2666a2662fc939907aa4f76ac869a66a"
+  },
+  "baseline_sha256": "268685d1d6f70f4102da5359e71cc58158a5348d724043fd3128b74143f70e28",
+  "authored_sha256": "61b65564e6dab9b3b944469d6da9c04bb03646f1ce61011aa22b5b55f7499e95",
+  "questions": 30,
+  "source_row_count": 100,
+  "source_row_ids": [
+    44042,
+    44044,
+    44046,
+    44048,
+    44050,
+    44052,
+    44054,
+    44056,
+    44058,
+    44062,
+    44064,
+    44066,
+    44068,
+    44070,
+    44072,
+    44074,
+    44076,
+    44080,
+    44084,
+    44086,
+    44088,
+    75180,
+    75182,
+    75184,
+    75186,
+    75188,
+    75190,
+    75192,
+    75194,
+    75196,
+    44102,
+    44104,
+    44106,
+    44108,
+    44110,
+    44112,
+    44114,
+    44116,
+    44118,
+    44120,
+    44122,
+    44124,
+    44126,
+    44128,
+    44130,
+    44132,
+    44134,
+    44136,
+    44138,
+    44140,
+    44142,
+    75198,
+    75200,
+    75202,
+    75204,
+    75206,
+    75208,
+    75210,
+    75212,
+    75214,
+    44162,
+    44164,
+    44166,
+    44168,
+    44170,
+    44172,
+    44174,
+    44176,
+    44178,
+    44180,
+    44182,
+    44184,
+    44186,
+    44188,
+    44190,
+    44192,
+    44194,
+    44196,
+    44198,
+    44200,
+    44202,
+    44204,
+    44206,
+    44208,
+    44210,
+    44212,
+    44214,
+    44216,
+    75216,
+    75218,
+    75220,
+    75222,
+    75224,
+    75226,
+    75228,
+    75230,
+    75232,
+    75234,
+    75236,
+    75238
+  ],
+  "prior_reviewed": [
+    {
+      "number": 1,
+      "id": 44042,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "9d0986e021c137f1851cb7ae11c30884a4ef5cfd0aa2684607295c26a771b1af"
+    },
+    {
+      "number": 2,
+      "id": 44044,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "feba212dd494588b9ab55cac45614059e4b1103c25dab1313ad31f95e82b04ab"
+    },
+    {
+      "number": 3,
+      "id": 44046,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "33fc2f10da7fde20be969010f81bb5276850b3d3dee5c5e9824c311a30560087"
+    },
+    {
+      "number": 4,
+      "id": 44048,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "5845a1d845d34d779e4dfd79b616c697d59511e10c21b8fdd19b8940eb993a50"
+    },
+    {
+      "number": 5,
+      "id": 44050,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "66df5032708c09db769fde4989de0097bc958ee91097b121d82c108838fd0fe6"
+    },
+    {
+      "number": 6,
+      "id": 44052,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "c8fc9bbcf78258a45b09e1497f357a583d7249679c3f2938c6bf13690dc9cc45"
+    },
+    {
+      "number": 7,
+      "id": 44054,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "026a67d9b63c1025f8695355960b19abbd76bfd5841e299eaf0f8a5559358f73"
+    },
+    {
+      "number": 8,
+      "id": 44056,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "20e550e092f8c1af478c62e8e75007089748e4dbad79c8542e0b0360b10f29e8"
+    },
+    {
+      "number": 9,
+      "id": 44058,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "3c8c436b5550f34484de3b406b17d39bdaee91baf9f7db1d338075f37a73fe59"
+    },
+    {
+      "number": 10,
+      "id": 44062,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "8b3cc178671bd3f22be8c027e7f1858955c579d4958ab0df1b0f78bb40edc79d"
+    },
+    {
+      "number": 11,
+      "id": 44064,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "1e40bbdefa7699662a24157a38f7161d27224180423811e812c2ad74a1d3f457"
+    },
+    {
+      "number": 12,
+      "id": 44066,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "56528632c56fcd5934c2dea1df8ed1511c3244aaf39036b97764a0839ca5d08d"
+    },
+    {
+      "number": 13,
+      "id": 44068,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "edecb3645a57b77742295ffcc1fba649c5068305d21dd834ae4df2dcf26551ca"
+    },
+    {
+      "number": 14,
+      "id": 44070,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "9e5542f59fe541a57e661850422cec9e1aac93aed7151cad252aae8a061044f2"
+    },
+    {
+      "number": 15,
+      "id": 44072,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "1d5cb950fb292e444d7a69d6952f73f0013d1355bd5a53358bc6657bf4935d97"
+    },
+    {
+      "number": 16,
+      "id": 44074,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "35f12515a285365baa864a09c767d6a59ddce670d668f5bd85f17f913836cb0b"
+    },
+    {
+      "number": 17,
+      "id": 44076,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "a6e8828e6242e7a8430777849300a0500d3cdabdef4fd50c55bae5263ebfaf5a"
+    },
+    {
+      "number": 18,
+      "id": 44080,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "bbbfe32e68ab20fb792a3ae8558e210488d216cab15ecb246d76a204d328325d"
+    },
+    {
+      "number": 19,
+      "id": 44084,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "70ca4e37c5dcd3c8e57d218291d040b13fa529a06b7b09f77f8be60b4815492f"
+    },
+    {
+      "number": 20,
+      "id": 44086,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "586c0e16b3e7e1b7bf7dc2b003fb66af2cbcb707eec11c4c410bc7a1b8ac56fe"
+    },
+    {
+      "number": 21,
+      "id": 44088,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "98fedd23b040107869b61e52a7d608e10470c62e69e3a098556039ae72b9891e"
+    },
+    {
+      "number": 31,
+      "id": 44102,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "4d500fe1b71c099fa670bc07d9f67c25f6fb4699eb9c382dc45e24de7a744fed"
+    },
+    {
+      "number": 32,
+      "id": 44104,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "65a9a9d085b5978ba5e588f1c90071ec623313ce9365cf1110f459eb78d403d7"
+    },
+    {
+      "number": 33,
+      "id": 44106,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "efabbeb28f5b2a0f1766e3102346d5a6fa7ef7e29f44ece4b8baab544592ba1f"
+    },
+    {
+      "number": 34,
+      "id": 44108,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "170679d88f9227ffc22b82fdf893ebb6e4ed01b0c3b9ebb85448ae3559b69f9a"
+    },
+    {
+      "number": 35,
+      "id": 44110,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "441449558387b6ebee86d9d712797bdc994b8bb763b4160680c0ef7083dcca12"
+    },
+    {
+      "number": 36,
+      "id": 44112,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "e88d75631d0131ba477312c822e969a4f4d7b01829722508f1788f548b41df92"
+    },
+    {
+      "number": 37,
+      "id": 44114,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "ecb4c262809b7176de9aead709a45bb4cd4e5f6a1154ec7cc1fa29595889c38d"
+    },
+    {
+      "number": 38,
+      "id": 44116,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "3ef0f4ca49d726b994572f790fd5a24aa4e52f424254072605fb8e5518b57463"
+    },
+    {
+      "number": 39,
+      "id": 44118,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "7702ce1c5f5a074d7981aeced822f16762ae8e974fd7041a67f83c0386affef2"
+    },
+    {
+      "number": 40,
+      "id": 44120,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "b4a362a4c1415e0dd8da25e7d17860878c2dd00379954fef8a340e31686b3aa9"
+    },
+    {
+      "number": 41,
+      "id": 44122,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "af781c61be1f192742d7bcf691aa667aef68c46b8387686f82d9085d73114a01"
+    },
+    {
+      "number": 42,
+      "id": 44124,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "ce5b4524701ab938593e33fabbbcfcb9840b70bb35b070114f4196b1e36e4c1d"
+    },
+    {
+      "number": 43,
+      "id": 44126,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "83097f4cd442e330d7ef7aba1c583141eeb7cd7b986c7a660d3bf63430349f42"
+    },
+    {
+      "number": 44,
+      "id": 44128,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "8edcb7ee9a7015b1acc76e5e9b38654e679a2cc8231309749f0a2e8ea14ddebe"
+    },
+    {
+      "number": 45,
+      "id": 44130,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "cf223b8ed7f7ddfb02af7068ac960e1a5ac480393fb3ecfd03cd533593129f4c"
+    },
+    {
+      "number": 46,
+      "id": 44132,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "965e710d0ab59a478f1f03dd4b479acfafb659320915a04992a7f49e3e95d673"
+    },
+    {
+      "number": 47,
+      "id": 44134,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "d061c492460cbf3f16de82d40e051a4d564601c69d6f8f3a44b57191504b1a13"
+    },
+    {
+      "number": 48,
+      "id": 44136,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "6e91805b83df1a23fff3c32a667dce2a0e8f3eae74d2929a926ad749ccab7f28"
+    },
+    {
+      "number": 49,
+      "id": 44138,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "a8f8462bd5521595cc6c0b1a4249e11f56d7a3a3e02e9b02ac03bccf1aeaa517"
+    },
+    {
+      "number": 50,
+      "id": 44140,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "4dfaf899676033857d60768aa378eada54ed14163cbce97cda76d7e050919d66"
+    },
+    {
+      "number": 51,
+      "id": 44142,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "d98c25a7fae81896e700587121c39b42ad51d1a3113179f907ae1063436ee146"
+    },
+    {
+      "number": 61,
+      "id": 44162,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "43e2060d925ae4e0136cd6de0aa28995e29b4f9432f47d640fc1bde75f7edf74"
+    },
+    {
+      "number": 62,
+      "id": 44164,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "3c1b75b3b2e78213aafea67f953b18b3620ed3d54ea3e1e5235fc757b997fa65"
+    },
+    {
+      "number": 63,
+      "id": 44166,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "db7d8d4ea4ed763379f72e41f921ef82abeee1aeffbc1b5701ac47d60369f7c5"
+    },
+    {
+      "number": 64,
+      "id": 44168,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "87b76a8c91d8b5f17badafd8a2dda5c76a94e4e48a2f65b9f4bb55f63fa9e53a"
+    },
+    {
+      "number": 65,
+      "id": 44170,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "8bae36ec6f20a5c6a2f1655b7ce5829f5222f3fb6638b53af1203ab37c208c52"
+    },
+    {
+      "number": 66,
+      "id": 44172,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "3685936b0711a6b21fd66a5132f615aa4ecdc79d4a9b7792b414433792c0ccd2"
+    },
+    {
+      "number": 67,
+      "id": 44174,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "745f05e85a1c499b3649c2b885470a7b7691de0aae270ef0bc710aa60fc2ad5a"
+    },
+    {
+      "number": 68,
+      "id": 44176,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "711295a21bf602336baa1a296de6cfd750f7c55f3b1026f18288a0e5e7f38d32"
+    },
+    {
+      "number": 69,
+      "id": 44178,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "b4a179876068f3601f87e58c8fc58a05876e6bd00b6e573b850d9ef7e46ff96a"
+    },
+    {
+      "number": 70,
+      "id": 44180,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "7d7c9611de29955a8810912038ecc2fd5803e50d83760fa73530f07e534db37b"
+    },
+    {
+      "number": 71,
+      "id": 44182,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "e3a4b200015582ae5a295fc5df98f17d4f49c77985a22ed02076c8d4100fa573"
+    },
+    {
+      "number": 72,
+      "id": 44184,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "af10cf332d6cea8e7efa93594ae288ccf8d1afdfdb248f851749fc86e7c37580"
+    },
+    {
+      "number": 73,
+      "id": 44186,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "be19b81bc2a1a65c09337f1026e15973197419a90995841ab61f98e873c880fb"
+    },
+    {
+      "number": 74,
+      "id": 44188,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "ee3567b506bbff441938a5978f1fd94f9a42acd40b68807ce442ac882a001659"
+    },
+    {
+      "number": 75,
+      "id": 44190,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "7a8546e97c2d6d8ba0ffe1d8b2e35df40c5bc4660abb230c8406a9383641c3f8"
+    },
+    {
+      "number": 76,
+      "id": 44192,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "5fc98e7b6714efbad857c258114e68f1c3a6576af134cdc0b08c3b0bc8bd3407"
+    },
+    {
+      "number": 77,
+      "id": 44194,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "afa48a7832e26b39c8a3982e30af61f8d0d3bfac840e50a8ebd7f3c13ae1cd2d"
+    },
+    {
+      "number": 78,
+      "id": 44196,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "15004b682b041b7b6cb0d47545c68799b2c3b8b12e0d03db8ebcaa85c9d249ad"
+    },
+    {
+      "number": 79,
+      "id": 44198,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "16f47f3f75d857a0edd34098f17efc395f0f560f8bb933bbda578ef09a9f38bd"
+    },
+    {
+      "number": 80,
+      "id": 44200,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "0e30c9ef717110cc2e2371897f82fa1afde197e2852c5f730db35dd14a185c1e"
+    },
+    {
+      "number": 81,
+      "id": 44202,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "c7eeae801197006c6ee39c01441706049f61b79648c0b1b88743c3e935e27072"
+    },
+    {
+      "number": 82,
+      "id": 44204,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "4780ca879f674c9f34b790ad81d127541669f34da8e114a8ebd94ac295866972"
+    },
+    {
+      "number": 83,
+      "id": 44206,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "2588c28058c8e3e4c8f70e34774412d0cb3d7584c573957a9b33f4f7ca8ff86a"
+    },
+    {
+      "number": 84,
+      "id": 44208,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "8b8cb809efee2d9702507ed00aed2e29704a53fbd5a4e587bfbbdfb0eb9b192b"
+    },
+    {
+      "number": 85,
+      "id": 44210,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "1a8e1a11361b840e88e43f53499f9af1ce307105c18a730e2e604397d6ba41d0"
+    },
+    {
+      "number": 86,
+      "id": 44212,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "7f7acf43d4506fc0894509b9b4ce4262d6cd626a600685de27718f9d48029b93"
+    },
+    {
+      "number": 87,
+      "id": 44214,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "1",
+      "fingerprint": "43298429f7ad7f346f14143db880cf04bb5c1a4b40fb6eb15388c5d06988c37f"
+    },
+    {
+      "number": 88,
+      "id": 44216,
+      "stage": "303",
+      "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+      "shared_receipt_sha256": "4904a7c90df42672db45eff3c336c80832fda1431c2841247debabb282a318c1",
+      "version": "2",
+      "fingerprint": "211a51bc6f13b5d5bca70434047b41a260888e8d4cbebcff51470355c0d10c9b"
+    }
+  ],
+  "prior_proof_sha256": "52c2afbd100be4caea0aa18e300619547ec718d4a4822aa5c87b3de0b23ccaf5",
+  "retained_media_sha256": "1e90b05c47c214e1efe88d9d65dcf76575c443267d826aed51b3fc547b512dc0",
+  "entries": [
+    {
+      "id": 75180,
+      "number": 22,
+      "action": "revise",
+      "competency": "Gaya dan bentuk",
+      "old": {
+        "id": "75180",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Saat plastisin ditekan, bentuknya menjadi pipih. Pengaruh gaya yang tampak ialah ....",
+        "explanation": "Gaya dapat mengubah bentuk. Pengamatan pipih tidak membuktikan perubahan bahan atau massa menjadi hilang.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "e54d165901f22461a15d5af8b83f9d5ddb9a5f2f6794fe27ece38dfe920ecf99",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "300714",
+            "question_id": "75180",
+            "option_text": "perubahan menjadi logam",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300716",
+            "question_id": "75180",
+            "option_text": "perubahan bentuk",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "300718",
+            "question_id": "75180",
+            "option_text": "hilangnya semua massa",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300720",
+            "question_id": "75180",
+            "option_text": "bertambahnya jumlah benda pasti",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75180",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Maya menekan plastisin berbentuk bola hingga pipih. Perubahan apa yang langsung tampak akibat gaya tekan?",
+      "new_options": [
+        "Bahan plastisin berubah menjadi logam.",
+        "Bentuk plastisin berubah.",
+        "Massa plastisin pasti hilang seluruhnya.",
+        "Satu bola pasti berubah menjadi dua benda terpisah."
+      ],
+      "new_explanation": "Tekanan dapat mengubah bentuk benda. Menjadi pipih tidak membuktikan plastisin berubah bahan atau kehilangan seluruh massanya.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75182,
+      "number": 23,
+      "action": "revise",
+      "competency": "Manfaat gesekan",
+      "old": {
+        "id": "75182",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Gesekan antara telapak sepatu dan lantai dapat membantu ....",
+        "explanation": "Gesekan tidak selalu merugikan; cengkeraman merupakan salah satu manfaatnya dalam kegiatan tertentu.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "2a78bb4faec27b2b38cecb253c7d845dfd2b56554a3234dd5f1312fb267a240e",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "300722",
+            "question_id": "75182",
+            "option_text": "cengkeraman saat berjalan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "300724",
+            "question_id": "75182",
+            "option_text": "menghilangkan tarikan bumi",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300726",
+            "question_id": "75182",
+            "option_text": "mengubah kaki menjadi roda",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300728",
+            "question_id": "75182",
+            "option_text": "semua benda meluncur tanpa hambatan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75182",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Mengapa telapak sepatu dengan cengkeraman yang baik membantu saat berjalan di lantai yang sesuai?",
+      "new_options": [
+        "Gesekan antara sepatu dan lantai membantu mencegah kaki mudah tergelincir.",
+        "Gesekan menghilangkan tarikan gravitasi.",
+        "Sepatu mengubah lantai menjadi roda.",
+        "Gesekan membuat setiap benda bebas meluncur."
+      ],
+      "new_explanation": "Gesekan dapat membantu kaki memperoleh cengkeraman. Pengaruhnya pada gerak bergantung pada kondisi dan tujuan.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75184,
+      "number": 24,
+      "action": "revise",
+      "competency": "Uji permukaan",
+      "old": {
+        "id": "75184",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "P ada uji mainan, dua permukaan ingin dibandingkan. Hal yang sebaiknya sama ialah ....",
+        "explanation": "Faktor lain dibuat sebanding agar pengaruh permukaan dapat ditelaah lebih terarah. Hasil belum ditentukan sebelum diukur.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "744126f5df6118e5e045b1d90f519461636b5ca65a4944034645a0576b4faf2f",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "300730",
+            "question_id": "75184",
+            "option_text": "warna tabel saja",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300732",
+            "question_id": "75184",
+            "option_text": "semua permukaan harus diganti bahan lain sekaligus",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300734",
+            "question_id": "75184",
+            "option_text": "mainan dan cara melepasnya",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "300736",
+            "question_id": "75184",
+            "option_text": "nama pengamat saja",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75184",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Rancangan membandingkan jarak gerak mobil mainan pada alas kayu dan kain. Agar perbandingan fokus pada jenis alas, apa yang dijaga sama?",
+      "new_options": [
+        "Jenis alas, tetapi ganti mobil setiap kali.",
+        "Kemiringan lintasan yang berubah bersama jenis alas.",
+        "Mobil dan cara pelepasannya, serta kondisi lain yang relevan.",
+        "Hanya warna tabel pencatatan."
+      ],
+      "new_explanation": "Karena jenis alas sengaja dibedakan, faktor lain seperti mobil, kemiringan, dan cara pelepasan dijaga sebanding.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75186,
+      "number": 25,
+      "action": "revise",
+      "competency": "Sifat elastis",
+      "old": {
+        "id": "75186",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Karet ditarik lalu kembali mendekati bentuk awal setelah dilepas pada demonstrasi aman. Yang diamati ialah ....",
+        "explanation": "Contoh menunjukkan sifat bahan tertentu pada keadaan uji, bukan hukum bahwa semua benda pulih sama.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "1d706a51cb6db3b515275d5e47cffbf67cd9112d5b6e9ceca41f496541577f1e",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "300738",
+            "question_id": "75186",
+            "option_text": "gaya tidak pernah berpengaruh",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300740",
+            "question_id": "75186",
+            "option_text": "semua bahan selalu berperilaku sama",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300742",
+            "question_id": "75186",
+            "option_text": "respons bentuk terhadap tarikan dan pelepasannya",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "300744",
+            "question_id": "75186",
+            "option_text": "karet berubah jenis",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75186",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dalam demonstrasi guru, karet berbentuk pita diregangkan sedikit lalu dilepas. Pita kembali mendekati panjang awal. Sifat apa yang ditunjukkan?",
+      "new_options": [
+        "Semua bahan selalu pulih setelah ditarik.",
+        "Karet tidak berubah selama diberi gaya.",
+        "Karet dapat pulih bentuk pada kondisi tarikan yang diperagakan.",
+        "Karet berubah menjadi bahan lain saat dilepas."
+      ],
+      "new_explanation": "Karet menunjukkan respons elastis pada kondisi uji. Kemampuan pulih memiliki batas dan berbeda antar bahan.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75188,
+      "number": 26,
+      "action": "revise",
+      "competency": "Gaya meski tidak bergerak",
+      "old": {
+        "id": "75188",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kotak didorong tetapi tidak bergeser. Ini tidak membuktikan ....",
+        "explanation": "Gaya dapat bekerja tanpa menghasilkan perpindahan tampak, misalnya ada gaya lain yang menahan. Diam bukan bukti semua gaya tidak ada.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "57bf1d1d9c9f7d9ee4e7a49b3cb1a927a5fbf09d75135dae5cafd552460a4201",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "300746",
+            "question_id": "75188",
+            "option_text": "posisi belum berubah menurut catatan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300748",
+            "question_id": "75188",
+            "option_text": "tidak ada gaya dorong",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "300750",
+            "question_id": "75188",
+            "option_text": "perlu informasi gaya lain untuk menjelaskan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300752",
+            "question_id": "75188",
+            "option_text": "kotak teramati tetap",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75188",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada contoh gambar, seseorang mendorong kotak, tetapi kotak tetap di tempat. Apakah kotak pasti tidak menerima gaya?",
+      "new_options": [
+        "Ya; benda yang diam tidak pernah menerima gaya apa pun.",
+        "Tidak; gaya dorong dapat dilawan gaya lain sehingga posisi tidak berubah.",
+        "Ya; gaya hanya ada setelah benda berpindah.",
+        "Tidak; kotak pasti sudah berpindah meskipun gambar menyatakan tetap."
+      ],
+      "new_explanation": "Benda dapat diam ketika gaya-gaya yang bekerja seimbang. Gesekan dapat menahan dorongan pada kondisi tertentu.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75190,
+      "number": 27,
+      "action": "revise",
+      "competency": "Kelenturan",
+      "old": {
+        "id": "75190",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua benda dibandingkan kelenturannya. Yang langsung relevan ialah ....",
+        "explanation": "Kelenturan berkaitan dengan perubahan bentuk dan kondisi pembebanan. Data tidak relevan tidak menggantikannya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "a8c533d63c0fb8dcb142fb51c4fc015e85d4a3176c920f2f6ac63df4368a1b8a",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "300754",
+            "question_id": "75190",
+            "option_text": "cara bentuk berubah pada perlakuan sebanding",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "300756",
+            "question_id": "75190",
+            "option_text": "jumlah penonton",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300758",
+            "question_id": "75190",
+            "option_text": "panjang nama benda",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300760",
+            "question_id": "75190",
+            "option_text": "warna tas pembawa",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75190",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Guru menyediakan catatan perubahan bentuk dua bahan pada perlakuan yang sama. Data apa yang paling berguna untuk membandingkan kelenturannya?",
+      "new_options": [
+        "Besarnya perubahan bentuk pada beban dan cara uji sebanding.",
+        "Jumlah huruf nama setiap bahan.",
+        "Warna meja tempat catatan.",
+        "Banyak orang yang melihat hasil tanpa data bentuk."
+      ],
+      "new_explanation": "Kelenturan berkaitan dengan respons bentuk terhadap gaya. Perbandingan perlu memakai kondisi dan ukuran yang sebanding.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75192,
+      "number": 28,
+      "action": "revise",
+      "competency": "Gesekan dan rem",
+      "old": {
+        "id": "75192",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Guru memperagakan rem mengurangi gerak roda. Hubungan gesekan pada contoh itu ialah ....",
+        "explanation": "Gesekan pada rem mendukung tujuan memperlambat. Peran gaya dibaca dari kondisi dan tujuan, bukan selalu buruk atau selalu mempercepat.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "406c2f191fb616ff293fe8c64ad8ad5149bc837bbdffc449dfc4a4be20e7dc8e",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "300762",
+            "question_id": "75192",
+            "option_text": "membantu memperlambat gerak",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "300764",
+            "question_id": "75192",
+            "option_text": "membuktikan semua roda harus berhenti selamanya",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300766",
+            "question_id": "75192",
+            "option_text": "menghapus waktu",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300768",
+            "question_id": "75192",
+            "option_text": "selalu menambah kecepatan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75192",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada model roda yang sedang berputar, rem digunakan untuk memperlambat putarannya. Bagaimana gesekan membantu tujuan ini?",
+      "new_options": [
+        "Gesekan pada rem menentang gerakan relatif dan membantu mengurangi putaran.",
+        "Gesekan selalu menambah laju roda.",
+        "Gesekan mengubah roda menjadi benda tanpa massa.",
+        "Gesekan menghilangkan seluruh energi dari alam."
+      ],
+      "new_explanation": "Gesekan pada rem membantu memperlambat gerak; sebagian energi gerak berubah menjadi bentuk lain, antara lain panas.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75194,
+      "number": 29,
+      "action": "revise",
+      "competency": "Satuan ukuran",
+      "old": {
+        "id": "75194",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Untuk mengukur panjang karet sebelum dan sesudah tarikan pada data demonstrasi, satuan yang sesuai ialah ....",
+        "explanation": "Panjang memerlukan satuan panjang. Waktu atau hitungan orang mengukur hal berbeda walau dapat muncul pada percobaan yang sama.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "c69a1c049936e1b025b92941098108faf8782338e0aead03e827e44f19c0c6a2",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "300770",
+            "question_id": "75194",
+            "option_text": "jumlah orang",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300772",
+            "question_id": "75194",
+            "option_text": "detik",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300774",
+            "question_id": "75194",
+            "option_text": "derajat arah mata angin",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300776",
+            "question_id": "75194",
+            "option_text": "sentimeter",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75194",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Laporan mencatat panjang karet sebelum dan sesudah peregangan. Satuan mana paling sesuai untuk menyatakan kedua panjang tersebut?",
+      "new_options": [
+        "Detik",
+        "Gram",
+        "Derajat Celsius",
+        "Sentimeter"
+      ],
+      "new_explanation": "Sentimeter mengukur panjang. Detik mengukur waktu, gram massa, dan derajat Celsius suhu.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75196,
+      "number": 30,
+      "action": "revise",
+      "competency": "Membaca video gerak",
+      "old": {
+        "id": "75196",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Membandingkan gerak dari video perlu memastikan ....",
+        "explanation": "Pemutaran mundur atau dipercepat mengubah kesan arah/waktu. Rekaman perlu dibaca dengan informasi yang sesuai.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "c9ecdfc60c60c2717cfc0ab7306901f9f7e281356d79051a0bf6c48e4884c649",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "300778",
+            "question_id": "75196",
+            "option_text": "semua baju sama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300780",
+            "question_id": "75196",
+            "option_text": "urutan dan kecepatan pemutaran sesuai data asli",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "300782",
+            "question_id": "75196",
+            "option_text": "judul video paling pendek",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300784",
+            "question_id": "75196",
+            "option_text": "angka terbesar dipilih",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75196",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Rekaman mainan pertama diputar normal. Rekaman kedua dipercepat saat ditonton. Apa yang perlu diperiksa sebelum membandingkan gerak aslinya?",
+      "new_options": [
+        "Warna judul kedua video.",
+        "Kecepatan pemutaran dan waktu pada rekaman asli.",
+        "Jumlah penonton rekaman.",
+        "Nama pembuat video saja."
+      ],
+      "new_explanation": "Pemutaran yang dipercepat mengubah durasi tampak. Perbandingan gerak asli memerlukan waktu atau skala pemutaran yang benar.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75198,
+      "number": 52,
+      "action": "revise",
+      "competency": "Faktor yang ikut berubah",
+      "old": {
+        "id": "75198",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Mainan P melaju lebih jauh di permukaan A daripada B, tetapi dorongan awal juga lebih kuat pada A. Kesimpulan pengaruh permukaan saja ....",
+        "explanation": "Dua kondisi berubah bersama. Untuk memisahkan permukaan, cara melepas atau mendorong perlu sebanding.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "12f15e7815f54624f33b6428d0d4c26cb1926e18b7acb167e2f15d9ffbcb32b4",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "300786",
+            "question_id": "75198",
+            "option_text": "belum terpisah dari dorongan awal",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "300788",
+            "question_id": "75198",
+            "option_text": "membuktikan semua mainan sama",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300790",
+            "question_id": "75198",
+            "option_text": "membuktikan B tidak punya gesekan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300792",
+            "question_id": "75198",
+            "option_text": "sudah pasti hanya permukaan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75198",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dua model uji menunjukkan mainan bergerak lebih jauh pada alas A daripada B. Tetapi pada A mainan juga mendapat dorongan awal yang lebih besar. Mengapa belum boleh menyimpulkan alas A satu-satunya penyebab?",
+      "new_options": [
+        "Jenis alas dan dorongan awal sama-sama berbeda.",
+        "Kedua model memakai mainan sehingga tidak dapat diukur.",
+        "Alas B pasti tidak menghasilkan gesekan.",
+        "Jarak yang lebih jauh selalu ditentukan alas saja."
+      ],
+      "new_explanation": "Dua faktor berubah bersamaan. Untuk menilai pengaruh alas, dorongan atau keadaan awal perlu dibuat sebanding.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75200,
+      "number": 53,
+      "action": "revise",
+      "competency": "Gaya seimbang pada model",
+      "old": {
+        "id": "75200",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "P ada model gaya satu garis, dorong kanan 5 dan kiri 5, benda tidak berputar. Hasil gabungan dorongan ialah ....",
+        "explanation": "Dua besaran sama berlawanan arah saling menyeimbangkan pada model. Ini tidak menyatakan semua gaya lain di dunia nyata hilang.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "f04932d52baf749729600686318ab886fdbfc4c535279ebf5af95cd018f0f1b1",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "300794",
+            "question_id": "75200",
+            "option_text": "seimbang pada garis itu",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "300796",
+            "question_id": "75200",
+            "option_text": "kiri 10",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300798",
+            "question_id": "75200",
+            "option_text": "kanan 10",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300800",
+            "question_id": "75200",
+            "option_text": "kanan 5 pasti",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75200",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada diagram satu garis, sebuah balok memperoleh dua gaya mendatar yang besarnya sama: 6 satuan ke kanan dan 6 ke kiri. Tidak ada gaya mendatar lain. Berapa gabungan gaya mendatar?",
+      "new_options": [
+        "0 satuan",
+        "12 satuan ke kanan",
+        "12 satuan ke kiri",
+        "6 satuan ke kanan"
+      ],
+      "new_explanation": "Gaya berlawanan arah dengan besar sama saling meniadakan pada arah mendatar. Gabungan nol tidak berarti masing-masing gaya tidak ada.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75202,
+      "number": 54,
+      "action": "revise",
+      "competency": "Perubahan panjang",
+      "old": {
+        "id": "75202",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Benda P panjang awal 6 sesudah tarikan 9, Q awal 8 sesudah 10. Pertambahan panjang lebih besar ialah ....",
+        "explanation": "Bandingkan perubahan akhir kurang awal, bukan panjang akhir. P 9−6=3,Q 10−8=2.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "c7ba25b1a6c74fd68744cddff0a9af6156b3989aaeb4ac0b15c40bb3932f9fce",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "300802",
+            "question_id": "75202",
+            "option_text": "keduanya sama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300804",
+            "question_id": "75202",
+            "option_text": "Q 10 dibanding P 9",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300806",
+            "question_id": "75202",
+            "option_text": "P 9 dibanding Q 10",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300808",
+            "question_id": "75202",
+            "option_text": "P 3 dibanding Q 2",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75202",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Panjang pita P semula 5 cm dan berubah menjadi 9 cm dalam catatan model. Pita Q semula 7 cm menjadi 10 cm. Mana mengalami pertambahan lebih besar?",
+      "new_options": [
+        "Q bertambah 10 cm, P 9 cm.",
+        "P bertambah 5 cm, Q 7 cm.",
+        "Keduanya bertambah 4 cm.",
+        "P bertambah 4 cm, Q 3 cm."
+      ],
+      "new_explanation": "Pertambahan P ialah 9−5=4 cm, Q 10−7=3 cm. Panjang akhir lebih besar belum tentu pertambahan lebih besar.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75204,
+      "number": 55,
+      "action": "revise",
+      "competency": "Kesimpulan terbatas",
+      "old": {
+        "id": "75204",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kain kasar pada uji tertentu membuat mainan berhenti lebih dekat daripada kain halus dengan pelepasan sebanding. Laporan yang tepat ialah ....",
+        "explanation": "Kesimpulan dibatasi bahan serta kondisi uji. Tidak ada bukti gesekan nol atau hubungan universal semua permukaan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "838843d1365fe7d109f44e2dbc1095e3f12f0c266ee50a0643b325f81abe4c86",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "300810",
+            "question_id": "75204",
+            "option_text": "semua bahan kasar selalu memberi angka sama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300812",
+            "question_id": "75204",
+            "option_text": "nama kain menentukan semua hasil",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300814",
+            "question_id": "75204",
+            "option_text": "jarak pada kain kasar lebih pendek dalam uji itu",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "300816",
+            "question_id": "75204",
+            "option_text": "kain halus pasti tanpa gesekan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75204",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Catatan guru menunjukkan balok meluncur lebih pendek pada permukaan kain kasar dibanding kain halus dengan pelepasan sebanding. Kalimat mana didukung catatan itu?",
+      "new_options": [
+        "Seluruh permukaan halus di dunia pasti tanpa gesekan.",
+        "Setiap kain kasar selalu membuat jarak sama persis.",
+        "Pada uji tersebut, balok berhenti lebih dekat pada kain kasar.",
+        "Balok tidak mendapat gaya apa pun pada kain kasar."
+      ],
+      "new_explanation": "Hasil menunjukkan perbedaan jarak pada dua permukaan yang diuji. Tidak cukup untuk menyatakan semua bahan berperilaku identik.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75206,
+      "number": 56,
+      "action": "revise",
+      "competency": "Bentuk setelah gaya dilepas",
+      "old": {
+        "id": "75206",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Satu bahan pulih setelah ditekan, bahan lain tetap pipih. Yang dapat dilaporkan ialah ....",
+        "explanation": "Perubahan yang tampak memberi informasi sifat pada kondisi uji. Label bahaya atau aturan semua benda memerlukan bukti lain.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "6274e94173942c43ca076cb9262b726cc63d30fac260032a96474db8802ba758",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "300818",
+            "question_id": "75206",
+            "option_text": "respons dua bahan berbeda pada perlakuan yang dicatat",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "300820",
+            "question_id": "75206",
+            "option_text": "semua benda harus pulih",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300822",
+            "question_id": "75206",
+            "option_text": "bahan pipih pasti rusak berbahaya",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300824",
+            "question_id": "75206",
+            "option_text": "gaya tidak memengaruhi keduanya",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75206",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dua model bahan ditekan dengan perlakuan sebanding. Setelah dilepas, A kembali mendekati bentuk awal dan B tetap pipih. Apa yang dapat disimpulkan?",
+      "new_options": [
+        "Respons bentuk kedua bahan berbeda setelah gaya dilepas.",
+        "Semua bahan pasti kembali ke bentuk awal.",
+        "Gaya tidak memengaruhi bahan A karena akhirnya pulih.",
+        "B pasti berubah jenis bahan menjadi logam."
+      ],
+      "new_explanation": "A berubah lalu pulih, sedangkan B mempertahankan perubahan bentuk. Hasil hanya menjelaskan respons pada kondisi yang diberikan.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75208,
+      "number": 57,
+      "action": "revise",
+      "competency": "Pengaruh massa",
+      "old": {
+        "id": "75208",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dorongan sama diberikan pada benda berbeda massa dan permukaan berbeda. Untuk menelaah pengaruh massa saja, perlu ....",
+        "explanation": "Perbandingan dua faktor sekaligus belum mengisolasi massa. Rancangan terarah menjaga faktor lain yang memengaruhi hasil.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "18330cc44bd8bc9470c52c4d910458024762837e11346f2bb9fe00ff7dbe3c98",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "300826",
+            "question_id": "75208",
+            "option_text": "pertahankan semua perbedaan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300828",
+            "question_id": "75208",
+            "option_text": "hanya lihat warna",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300830",
+            "question_id": "75208",
+            "option_text": "ganti arah dan waktu lagi",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300832",
+            "question_id": "75208",
+            "option_text": "samakan permukaan serta kondisi lain sambil membandingkan massa",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75208",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada data model, sebuah balok ringan bergerak di alas halus, sedangkan balok berat di alas kasar. Kelompok hendak menelaah pengaruh massa. Pembanding tambahan mana tepat terhadap balok ringan?",
+      "new_options": [
+        "Balok berat pada alas lain dan dorongan berbeda.",
+        "Balok ringan pada alas kasar saja.",
+        "Balok baru dengan massa serta jenis alas yang belum diketahui.",
+        "Balok berat pada alas halus dengan keadaan awal dan cara uji sebanding."
+      ],
+      "new_explanation": "Untuk membandingkan massa dengan balok ringan pada alas halus, massa diubah tetapi alas dan keadaan awal dipertahankan.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75210,
+      "number": 58,
+      "action": "revise",
+      "competency": "Jarak dan perubahan posisi",
+      "old": {
+        "id": "75210",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "P ada garis, tanda mainan berpindah dari 2 ke 8 lalu 5. Jarak lintasan dan perubahan posisi akhir ialah ....",
+        "explanation": "Lintasan 2→8 enam,8→5 tiga,total 9. Posisi akhir 5 dikurangi awal 2 memberi 3 ke kanan. Dua ukuran berbeda tidak boleh disamakan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "d049388ee35a50ba5c05225db530b538cac806c351ae79112d4bc185ae184bf8",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "300834",
+            "question_id": "75210",
+            "option_text": "3 petak; akhir 9 petak",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300836",
+            "question_id": "75210",
+            "option_text": "9 petak; akhir 3 petak di kanan awal",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "300838",
+            "question_id": "75210",
+            "option_text": "9 petak; akhir 5 petak",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300840",
+            "question_id": "75210",
+            "option_text": "6 petak; akhir 3 petak",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75210",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Titik mainan pada garis bernomor bergerak dari 1 ke 7, lalu kembali ke 4. Arah angka membesar menuju kanan. Berapa total lintasan dan perubahan posisi dari awal?",
+      "new_options": [
+        "6 petak; 4 petak ke kanan.",
+        "9 petak; 3 petak ke kanan.",
+        "3 petak; 9 petak ke kanan.",
+        "9 petak; 3 petak ke kiri."
+      ],
+      "new_explanation": "Gerak 1→7 menempuh enam petak, 7→4 tiga petak, total sembilan. Posisi akhir 4 dibanding awal 1 berarti tiga petak ke kanan.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75212,
+      "number": 59,
+      "action": "revise",
+      "competency": "Konversi satuan",
+      "old": {
+        "id": "75212",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dalam dua uji, satuan panjang cm dan mm dipakai. Sebelum membandingkan angka, perlu ....",
+        "explanation": "Satuan berbeda memberi angka berbeda untuk panjang sama. Satu sentimeter sama sepuluh milimeter, sehingga angka mentah belum langsung sebanding.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "d969fb22f83f133ce98d141d2a1b44c5a56c81cdf3e46b158b9dc813fda7838c",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "300842",
+            "question_id": "75212",
+            "option_text": "samakan satuan atau ubah dengan hubungan yang benar",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "300844",
+            "question_id": "75212",
+            "option_text": "anggap 1 cm sama 1 mm",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300846",
+            "question_id": "75212",
+            "option_text": "hapus label satuan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300848",
+            "question_id": "75212",
+            "option_text": "pilih angka lebih besar tanpa satuan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75212",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Perubahan panjang pada model P tercatat 3 cm, sedangkan Q 25 mm. Mana perubahan lebih besar jika dibandingkan dalam satuan sama?",
+      "new_options": [
+        "P lebih besar 5 mm.",
+        "Q lebih besar 22 mm.",
+        "Keduanya sama panjang.",
+        "P lebih besar 25 mm."
+      ],
+      "new_explanation": "Tiga sentimeter sama dengan 30 mm. Selisih 30−25=5 mm, jadi P lebih besar.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75214,
+      "number": 60,
+      "action": "revise",
+      "competency": "Keamanan dan acuan",
+      "old": {
+        "id": "75214",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Alas licin membuat alat uji mudah bergeser dari tempatnya. Tindakan yang tepat ialah ....",
+        "explanation": "Metode serta penataan perlu sesuai dan aman. Pergeseran alat juga memengaruhi acuan pengukuran, sehingga tidak diabaikan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "11d16dfd6d3115e0be3fe4c38e627d1b825dadc2e18a36e1524df8140d0a3f62",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "300850",
+            "question_id": "75214",
+            "option_text": "minta pendamping menata alat agar stabil sebelum melanjutkan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "300852",
+            "question_id": "75214",
+            "option_text": "mengubah data seolah alat tidak bergeser",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300854",
+            "question_id": "75214",
+            "option_text": "menahan sendiri sambil mencoba gerak berisiko",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300856",
+            "question_id": "75214",
+            "option_text": "melanjutkan agar cepat",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75214",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Penggaris pada demonstrasi bergeser ketika pengukuran sedang dilakukan. Apa langkah berikut agar pengamatan tetap aman dan dapat dipercaya?",
+      "new_options": [
+        "Hentikan pengukuran sementara, minta pendamping menata alat, lalu periksa acuan sebelum melanjutkan.",
+        "Catat angka seolah posisi penggaris tetap.",
+        "Selesaikan semua pengukuran tanpa memedulikan pergeseran.",
+        "Ubah judul laporan tanpa meninjau alat."
+      ],
+      "new_explanation": "Alat yang bergeser mengubah acuan pengukuran. Pendamping membantu menata alat secara stabil dan mengulangi pengukuran jika diperlukan.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75216,
+      "number": 89,
+      "action": "revise",
+      "competency": "Konsistensi hasil",
+      "old": {
+        "id": "75216",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Model permukaan P memberi jarak 7,8,9; Q 6,8,10. Total sama 24. Jika tujuan rentang hasil paling kecil, yang dipilih ialah ....",
+        "explanation": "Rentang P 9−7=2,Q 10−6=4. Total sama tidak menyamakan variasi; pilihan mengikuti kriteria rentang, bukan satu nilai maksimum.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "12b1074b50b4453ed71ec288f105e6d34cfdd20f1683c09e48e881d79773cfe4",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300858",
+            "question_id": "75216",
+            "option_text": "P rentang 2 dibanding Q 4",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "300860",
+            "question_id": "75216",
+            "option_text": "keduanya sama pada semua ukuran",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300862",
+            "question_id": "75216",
+            "option_text": "Q karena 10 terbesar",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300864",
+            "question_id": "75216",
+            "option_text": "P karena totalnya lebih besar",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75216",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga model alas menunjukkan jarak gerak berikut: P 6, 8, 10 cm; Q 7, 8, 9 cm; R 5, 7, 12 cm. Ketiganya berjumlah 24 cm. Menurut kriteria rentang terkecil, mana paling konsisten pada data ini?",
+      "new_options": [
+        "Q, rentang 2 cm.",
+        "P, rentang 4 cm.",
+        "R, rentang 7 cm.",
+        "Ketiganya sama karena totalnya sama."
+      ],
+      "new_explanation": "Rentang P 10−6=4, Q 9−7=2, R 12−5=7. Rata-rata sama tidak menentukan variasi. Q terpilih hanya menurut data dan kriteria yang diberikan.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75218,
+      "number": 90,
+      "action": "revise",
+      "competency": "Dua pasangan pembanding",
+      "old": {
+        "id": "75218",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat uji: A massa ringan/alas kasar, B ringan/halus, C berat/halus, D berat/kasar. Pasangan untuk menelaah alas pada tiap massa ialah ....",
+        "explanation": "A-B menjaga massa ringan; D-C menjaga berat. Masing-masing hanya berbeda alas, sehingga lebih terarah daripada perubahan dua faktor.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "09bfd5c21c9ea2d74207bab61d95da9a72d890f6fc1a4c8ebeaa3a9c0be2daa3",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300866",
+            "question_id": "75218",
+            "option_text": "A–D dan B–C",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300868",
+            "question_id": "75218",
+            "option_text": "A–B dan D–C",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "300870",
+            "question_id": "75218",
+            "option_text": "A–B dan B–C",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300872",
+            "question_id": "75218",
+            "option_text": "A–C dan B–D",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75218",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Empat model uji: P balok ringan pada alas kayu, Q ringan pada alas kain, R berat pada kayu, S berat pada kain. Untuk menelaah pengaruh massa pada masing-masing alas, pasangan mana digunakan?",
+      "new_options": [
+        "P–Q dan R–S",
+        "P–R dan Q–S",
+        "P–S dan Q–R",
+        "P–Q dan Q–S"
+      ],
+      "new_explanation": "P-R menjaga alas kayu sementara massa berbeda. Q-S menjaga alas kain sementara massa berbeda. Pasangan lain mengubah alas atau kedua faktor sekaligus.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75220,
+      "number": 91,
+      "action": "revise",
+      "competency": "Gabungan gaya model",
+      "old": {
+        "id": "75220",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "P ada model satu garis, dua dorongan ke kanan 3 dan 4, satu ke kiri 5. Semua memakai satuan gaya rekaan sama. Gabungan ialah ....",
+        "explanation": "Gabungan kanan 3+4=7 dikurangi kiri 5 memberi 2 ke kanan. Menjumlah besar tanpa arah menghilangkan informasi yang diperlukan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "929b8b99019530e7bdcfca3a2f7c26b65b2a035bb901248f8f52b6c2e03f49c8",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300874",
+            "question_id": "75220",
+            "option_text": "0",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300876",
+            "question_id": "75220",
+            "option_text": "2 satuan ke kanan",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "300878",
+            "question_id": "75220",
+            "option_text": "2 ke kiri",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300880",
+            "question_id": "75220",
+            "option_text": "12 ke kanan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75220",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada diagram satu garis, gaya ke kanan adalah 4 dan 7 satuan, gaya ke kiri adalah 3 dan satu nilai yang belum diketahui. Tidak ada gaya mendatar lain. Agar gabungan mendatar 2 satuan ke kanan, berapa besar gaya kiri yang belum diketahui?",
+      "new_options": [
+        "4 satuan",
+        "6 satuan",
+        "8 satuan",
+        "10 satuan"
+      ],
+      "new_explanation": "Jumlah gaya kanan 11. Agar gabungan 2 ke kanan, jumlah kiri harus 9. Gaya kiri yang belum diketahui ialah 9−3=6 satuan.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75222,
+      "number": 92,
+      "action": "revise",
+      "competency": "Perbandingan perubahan",
+      "old": {
+        "id": "75222",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga keadaan panjang bahan A awal 4 akhir 7, B awal 6 akhir 8, C awal 3 akhir 6. Yang mempunyai pertambahan sama dan paling besar ialah ....",
+        "explanation": "A 7−4=3,B 8−6=2,C 6−3=3. Panjang akhir terbesar B tidak membuat pertambahan terbesar.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "a70a22f6a3982434a5ffa6f950dc1b6e0e5c20deb0cd1f1fa15a6dae4d8fc0ae",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300882",
+            "question_id": "75222",
+            "option_text": "semua sama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300884",
+            "question_id": "75222",
+            "option_text": "A dan C, masing-masing 3",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "300886",
+            "question_id": "75222",
+            "option_text": "A dan B, masing-masing 4",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300888",
+            "question_id": "75222",
+            "option_text": "B saja, akhir 8",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75222",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga pita dalam data sebelum dan sesudah perlakuan: A 4→8 cm, B 6→11 cm, C 7→11 cm. Pasangan mana mengalami perubahan sama meski panjang awal berbeda?",
+      "new_options": [
+        "B dan C, karena keduanya berakhir 11 cm.",
+        "A dan C, masing-masing bertambah 4 cm.",
+        "A dan B, masing-masing bertambah 5 cm.",
+        "Ketiganya berubah sama."
+      ],
+      "new_explanation": "A bertambah 4, B 5, C 4. Panjang akhir sama pada B dan C tidak berarti pertambahannya sama.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75224,
+      "number": 93,
+      "action": "revise",
+      "competency": "Model langkah",
+      "old": {
+        "id": "75224",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Mainan pada petak 0 harus mencapai 6 dalam empat langkah. Tiap langkah maju 1 atau 2, tanpa mundur. Ada berapa urutan panjang langkah?",
+        "explanation": "Empat langkah satu awalnya 4,perlu tambah dua melalui dua langkah bernilai 2. Pilih dua posisi dari empat,ada enam urutan. Ini model gerak diskret, bukan hukum percepatan benda.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "8012775eb7e5e6402cfef0d37adbe5a71b749108469a4a7020b0ca3ec23208b8",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300890",
+            "question_id": "75224",
+            "option_text": "8",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300892",
+            "question_id": "75224",
+            "option_text": "3",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300894",
+            "question_id": "75224",
+            "option_text": "6",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "300896",
+            "question_id": "75224",
+            "option_text": "4",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75224",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada permainan angka, titik mulai 0 dan harus mencapai 7 dalam lima langkah maju. Tiap langkah bernilai 1 atau 2 petak. Langkah pertama dan terakhir harus bernilai 1. Berapa urutan panjang langkah yang memenuhi?",
+      "new_options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "new_explanation": "Lima langkah satu petak memberi 5. Agar mencapai 7 diperlukan dua langkah bernilai 2. Keduanya harus berada pada tiga posisi tengah. Memilih dua dari tiga memberi tiga urutan.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75226,
+      "number": 94,
+      "action": "revise",
+      "competency": "Acuan waktu rekaman",
+      "old": {
+        "id": "75226",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua kamera merekam kejadian sama. P mainan mulai 3 dan berhenti 11, Q mulai pada 7 dan angka akhir belum dicatat. Skala waktu sama dan rekaman utuh. Angka berhenti Q ialah ....",
+        "explanation": "Durasi P 11−3=8. Awal Q 7 ditambah 8 menjadi 15. Angka awal berbeda tidak mengubah durasi kejadian yang sama pada skala setara.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "7828550afdc62a7118a2a40245cf7b74b03c57a3f3ef7a94c17cbbd580d84623",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300898",
+            "question_id": "75226",
+            "option_text": "12",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300900",
+            "question_id": "75226",
+            "option_text": "18",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300902",
+            "question_id": "75226",
+            "option_text": "15",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "300904",
+            "question_id": "75226",
+            "option_text": "11",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75226",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dua rekaman utuh menunjukkan peristiwa model yang sama, dengan skala waktu sama tetapi angka waktu awal berbeda. Rekaman A mulai pada tanda 5 dan selesai pada 13. Rekaman B mulai pada tanda 9. Pada tanda berapa B selesai?",
+      "new_options": [
+        "13",
+        "14",
+        "17",
+        "18"
+      ],
+      "new_explanation": "Peristiwa pada A berlangsung 13−5=8 satuan waktu. Dengan durasi sama, waktu selesai B ialah 9+8=17.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75228,
+      "number": 95,
+      "action": "revise",
+      "competency": "Penguji klaim hubungan",
+      "old": {
+        "id": "75228",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga bahan dimodelkan menerima beban berturut 1,2,3. Ukuran perubahan P 2,4,6; Q 1,3,5. Klaim “P selalu berubah dua kali Q” ....",
+        "explanation": "P ada beban 1,2=2×1. Beban 2,4 bukan 2×3; beban 3,6 bukan 2×5. Satu contoh cocok tidak cukup membuktikan semua.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "0dcdb0d396e33f14f28b45c1dd72e94a6cec6999ff475ccab30a607b8e708a96",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300906",
+            "question_id": "75228",
+            "option_text": "berarti Q tidak berubah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300908",
+            "question_id": "75228",
+            "option_text": "terbantah pada beban 2 dan 3, meski cocok beban 1",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "300910",
+            "question_id": "75228",
+            "option_text": "tidak dapat diuji sama sekali",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300912",
+            "question_id": "75228",
+            "option_text": "terbukti dari beban 1",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75228",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Data ilustrasi perubahan panjang dua bahan: pada beban model 1, P berubah 3 dan Q 1 satuan; pada beban 2, P 6 dan Q 2; pada beban 3, P 8 dan Q 3. Seorang anak menyatakan P selalu berubah tiga kali Q pada ketiga beban. Penilaian yang tepat ialah ...",
+      "new_options": [
+        "Klaim benar karena cocok pada dua dari tiga data.",
+        "Klaim terbantah pada beban 3, meski cocok pada beban 1 dan 2.",
+        "Klaim terbantah pada beban 1 saja.",
+        "Klaim benar karena P selalu lebih besar daripada Q."
+      ],
+      "new_explanation": "Pada beban 1, 3=3×1; pada 2, 6=3×2; pada 3, 8 tidak sama dengan 3×3=9. Satu contoh yang berbeda membantah kata selalu dalam cakupan itu.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75230,
+      "number": 96,
+      "action": "revise",
+      "competency": "Dua ukuran keberhasilan",
+      "old": {
+        "id": "75230",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Model uji menilai jarak dan bentuk. P jarak sesuai/bentuk tidak, Q bentuk sesuai/jarak tidak, R keduanya sesuai. Keputusan yang menjaga dua kriteria ialah ....",
+        "explanation": "Kriteria berlaku pada tiap rancangan. Informasi satu aspek tidak menggantikan aspek lain; status R dibatasi uji model yang diberikan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "64041c808d0c4499e8155fe9fdad8f1fe3480876a20a885dcfc5a9a0e8283fb3",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300914",
+            "question_id": "75230",
+            "option_text": "Q selalu terbaik karena bentuk",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300916",
+            "question_id": "75230",
+            "option_text": "P selalu terbaik karena jarak",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300918",
+            "question_id": "75230",
+            "option_text": "semua lulus karena dua kriteria tersebar",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300920",
+            "question_id": "75230",
+            "option_text": "R memenuhi model; P/Q perlu perbaikan berbeda bukan menggabungkan kelebihannya untuk meluluskan masing-masing",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75230",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Empat rancangan model dinilai dari jarak sesuai dan bentuk tetap sesuai setelah uji. P gagal jarak saja, Q gagal kedua ukuran, R gagal bentuk saja, S memenuhi keduanya. Jika tersedia dua perbaikan, masing-masing menuntaskan satu kriteria pada satu rancangan, mana pilihan agar jumlah rancangan lengkap sebanyak mungkin?",
+      "new_options": [
+        "Gunakan dua perbaikan pada Q; bersama S tersedia lebih banyak rancangan.",
+        "Perbaiki satu kriteria Q, satu kriteria P; seluruh empat lengkap.",
+        "Perbaiki S dua kali karena sudah memenuhi keduanya.",
+        "Perbaiki P dan R; bersama S tersedia tiga rancangan lengkap."
+      ],
+      "new_explanation": "P dan R masing-masing perlu satu perbaikan. Dengan keduanya dan S, tiga rancangan lengkap. Dua perbaikan pada Q hanya menuntaskan satu rancangan tambahan.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75232,
+      "number": 97,
+      "action": "revise",
+      "competency": "Jarak dalam lintasan bolak-balik",
+      "old": {
+        "id": "75232",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "P ada data demonstrasi, benda mulai 2, bergerak ke 7, kembali 4, lalu 6. Lintasan total serta posisi akhir relatif awal ialah ....",
+        "explanation": "Lintasan 5+3+2=10. Perubahan posisi 6−2=4 ke kanan. Bergerak kembali menambah lintasan meskipun mengurangi perubahan posisi.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "0db0af146f8b5e66a9a5bcbdd3de7ce67f5b33fc8ff9ff7893a62214dd1977ac",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300922",
+            "question_id": "75232",
+            "option_text": "10 petak; 4 petak ke kanan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "300924",
+            "question_id": "75232",
+            "option_text": "4 petak; 10 petak",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300926",
+            "question_id": "75232",
+            "option_text": "10 petak; 2 petak",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300928",
+            "question_id": "75232",
+            "option_text": "12 petak; 6 petak",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75232",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada garis bernomor, tanda mainan bergerak 3→9→5→8. Jika angka makin besar berarti ke kanan, berapa total jarak lintasan dan perubahan posisi akhir terhadap awal?",
+      "new_options": [
+        "13 petak; 5 petak ke kanan.",
+        "5 petak; 13 petak ke kanan.",
+        "9 petak; 5 petak ke kiri.",
+        "13 petak; 8 petak ke kanan."
+      ],
+      "new_explanation": "Jarak 6+4+3=13 petak. Posisi akhir 8 dikurangi awal 3 menghasilkan lima petak ke kanan. Jarak tidak sama dengan perubahan posisi.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75234,
+      "number": 98,
+      "action": "revise",
+      "competency": "Kesalahan acuan",
+      "old": {
+        "id": "75234",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Guru ingin membedakan perubahan bahan dan kesalahan acuan. Uji kedua memakai penggaris yang titik nolnya bergeser serta tarikan lebih besar. Langkah pembeda paling relevan ialah ....",
+        "explanation": "Acuan dan perlakuan berubah bersama. Pemeriksaan standar membantu menilai alat, kemudian metode sebanding menelaah bahan tanpa mencampur dua pengaruh.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "8fb43543ba71d63c9eecd20a06d6bab220b6f62626220fa7c3cfc8cea473801c",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300930",
+            "question_id": "75234",
+            "option_text": "periksa acuan pada panjang standar dan ulangi perbandingan dengan cara tarik sebanding",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "300932",
+            "question_id": "75234",
+            "option_text": "anggap semua perubahan akibat bahan",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300934",
+            "question_id": "75234",
+            "option_text": "abaikan nol karena angka ada",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300936",
+            "question_id": "75234",
+            "option_text": "ganti nama bahan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75234",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Satu penggaris pada data model memiliki titik awal bergeser. Pengukuran berikut juga memakai tarikan berbeda. Kelompok ingin mengetahui apakah perbedaan berasal dari alat ukur atau perlakuan. Langkah mana membantu?",
+      "new_options": [
+        "Periksa penggaris terhadap benda acuan, kemudian bandingkan perlakuan dengan metode ukur sebanding.",
+        "Ubah hasil lama agar cocok dengan hasil baru.",
+        "Anggap semua selisih hanya berasal dari tarikan.",
+        "Anggap seluruh alat pasti benar tanpa pemeriksaan."
+      ],
+      "new_explanation": "Acuan dan perlakuan merupakan dua faktor yang berubah. Pemeriksaan alat terhadap acuan dan perbandingan terarah membantu membedakan pengaruhnya.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75236,
+      "number": 99,
+      "action": "revise",
+      "competency": "Pertambahan bagian dan keseluruhan",
+      "old": {
+        "id": "75236",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Karet model dibagi tiga bagian tanpa tumpang tindih:2,3,4 petak. Sesudah perlakuan, masing-masing menjadi 3,5,5. Pertambahan total serta bagian bertambah terbanyak ialah ....",
+        "explanation": "Total awal 9 akhir 13,selisih 4. Per bagian bertambah 1,2,1,sehingga tengah terbesar. Panjang akhir sama dua lima tidak membuktikan pertambahan sama.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "3439df889200e7a6da46e4aeb279e3b704e4c634898dc968a9201818375c980f",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300938",
+            "question_id": "75236",
+            "option_text": "3 petak total; semua 1",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300940",
+            "question_id": "75236",
+            "option_text": "13 petak total; bagian terakhir",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300942",
+            "question_id": "75236",
+            "option_text": "4 petak total; bagian tengah bertambah 2",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "300944",
+            "question_id": "75236",
+            "option_text": "4 petak total; bagian terakhir 2",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75236",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Model pita dibagi menjadi empat bagian berurutan tanpa tumpang tindih: 2, 3, 4, dan 5 cm. Setelah perubahan, bagian-bagiannya menjadi 3, 5, 5, dan 7 cm. Berapa pertambahan total dan bagian mana bertambah paling besar?",
+      "new_options": [
+        "5 cm; hanya bagian keempat.",
+        "20 cm; hanya bagian keempat.",
+        "6 cm; bagian kedua dan keempat, masing-masing 2 cm.",
+        "6 cm; semua bagian bertambah sama."
+      ],
+      "new_explanation": "Panjang awal 14 dan akhir 20, bertambah enam cm. Tambahan per bagian 1,2,1,2; terbesar pada kedua dan keempat.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    },
+    {
+      "id": 75238,
+      "number": 100,
+      "action": "revise",
+      "competency": "Peran gesekan menurut tujuan",
+      "old": {
+        "id": "75238",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pernyataan “gesekan selalu merugikan” ditinjau lewat dua konteks: sepatu perlu cengkeraman, mainan ingin meluncur jauh. Kesimpulan beralasan ialah ....",
+        "explanation": "Dua tujuan memberi penilaian berbeda atas pengaruh gaya. Tidak tepat mengubah satu contoh menjadi aturan baik/buruk universal.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/05-gaya-gesekan-dan-perubahan-bentuk; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:39",
+        "updated_at": "2026-11-18 10:22:39",
+        "answer_key": null,
+        "fingerprint": "b351838fde35245ae6d941d7c73584ab1a0b8f9d8ffe12697dbc7990925c7400",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "300946",
+            "question_id": "75238",
+            "option_text": "gesekan pasti selalu baik untuk semua",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "300948",
+            "question_id": "75238",
+            "option_text": "semua gesekan harus dihapus",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "300950",
+            "question_id": "75238",
+            "option_text": "cengkeraman tidak berhubungan gerak",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "300952",
+            "question_id": "75238",
+            "option_text": "peran gesekan bergantung tujuan; membantu cengkeraman tetapi dapat membatasi luncur",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "75238",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Sepatu perlu cengkeraman agar tidak mudah tergelincir. Pada model mainan meluncur, gesekan dapat mengurangi jarak gerak. Apa yang dapat disimpulkan?",
+      "new_options": [
+        "Gesekan selalu merugikan semua gerakan.",
+        "Gesekan selalu menguntungkan semua benda.",
+        "Cengkeraman sepatu tidak berkaitan dengan gesekan.",
+        "Gesekan dapat membantu atau menghambat tujuan tertentu; pengaruhnya dinilai sesuai konteks."
+      ],
+      "new_explanation": "Dalam contoh sepatu, gesekan membantu cengkeraman. Pada mainan meluncur, gesekan dapat memperpendek luncuran. Satu penilaian tidak berlaku untuk seluruh tujuan.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural force, friction and shape reasoning, controlled comparisons, changes in length and timing, conceptual toy and signed models; ID and tier preserved."
+    }
+  ],
+  "alias_sources": []
+}

@@ -1,0 +1,48 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "1712ec04bedd68b81096f83ef2d2f878a58b693378dd03245004edef1c6bc5e0",
+  "questions_read": 100,
+  "questions_reauthored": 31,
+  "questions_retained": 69,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "43e9c999f5ce5f9713903fc88b3217da6d38b8085a7fed169d72e6a489fd654c",
+  "findings": "All 100 prompts, options, keys, explanations and original repeated card groups inspected. Revise ambiguous or unnatural distractors and redaction, scope and written versus executed counts. #66 solve two group types; #72 bounded remainder; #75 nested group; #80 reconstructed count from graphic; #88 incomplete rows; #94 complete groups and remainders. #95 independently enumerate single-repeat compressions and show minimum five. Preserve sound toy paper and symbolic sequence logic. No actual cyber exploit, credentials, offensive automation or physical security scenario.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      7,
+      28,
+      34
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      80
+    ],
+    "new_source_count": 1,
+    "retained_media_sha256": "2d492c7b6c3a570b647d69accb886741f66013b6608362419e5e2e6498e1ff94",
+    "detached_media_sha256": "14fd9d399d984bb3e8977207a22c946706cec47fbf2b0e8251f07a8c43653992",
+    "media_source_sha256": "d90283dad1987c28da624fca587b16481e0ca75085247d5a79fa0ac86ba18c82",
+    "media_native_sha256": "73bd382d0d74d0ec0ebec997724e4c830a4af1127aab4c52621dec96c4501cbc",
+    "media_design_sha256": "ef73fd1b8cdd45268dfc2039607747f842d0b2826b465b4a9547a42b72e39765",
+    "visual_review": "Original two groups each red-blue-yellow viewed, labels readable. New diagram displays four red six blue by category, not initial ordering. Source/native pixels matched and all files preserved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "https://lesson-plans.code.org/coursea-2024/20240711160604/teacher-lesson-plans/Happy-Loops.pdf",
+    "guide_read": "Fase A semester1 unit2 and original RESEARCH, prior Happy Loops 2024 teacher guide as notes, CS Unplugged Kidbots. Educational patterns, count written and actual steps, no assumption shorter text implies faster runtime."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic loops and clear scope;30 expanded sequences and counts;40 trace, constraints, periodicity, nested groups and compression",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,31 revised,69 retained. No new IDs.",
+    "Three original references kept and one new diagram. Files preserved.",
+    "Difficulty editorial, not empirical Olympiad calibration. Benign paper puzzles only."
+  ]
+}

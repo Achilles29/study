@@ -1,0 +1,45 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "b5be9e23e8deb0a025ded9ffc8339dfb149c029eb765345844ee60cf7f0fe201",
+  "questions_read": 100,
+  "questions_reauthored": 71,
+  "questions_retained": 29,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "0eceb509dd2e64fee2b6ffc8113390b2592ebc4449aaf2e5f8584349eb4e67d1",
+  "findings": "All 100 read, 71 revised and 29 retained with per-item reasons. More natural written instructions, school crafts, paper cards and abstract puzzles: clarify tools, action, sequence, quantity, referent, conditions, missing steps, and final check. #34 now actual incorrect sequence; #44 explicit prerequisite; #74 B now empty and units cards; #80 corrected explanation; #84 explicitly attach both B and C before final; #86 lines span card. Replace biological process, personal data and unsafe tool use with harmless visual/text exercises. Shared SD4 and SMP7 scopes: preserve foundation level and labels; not claim full SMP rigor.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      70,
+      84
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "3242ef627d11370dcac776ea6d0853feb07266ec9d407b5ec4de27c7bf612cb8",
+    "media_native_sha256": "4da4a13e023196bea09dd316ae6bc314fdfbf6fd2e94716e2692fcd76e4d4235",
+    "media_design_sha256": "81ae2da65c10c0cf77ff8e89eb678becfd75ae818019f094ce20367c2ee9792a",
+    "visual_review": "Two condition tables visually checked. A/B dry/wet and names unchecked; A match/dry, B match/wet, C mismatch/dry. Native pixels checked.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/bahasa-indonesia.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33598/",
+    "guide_read": "Fase B grade3 semester1 unit4, original RESEARCH and prior official Bahasa Indonesia guide2025/CP046 context. Procedure fundamentals applicable to shared grade4 and grade7."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 recognize instructions, order, tools and qualifiers;30 repair unclear or incomplete steps;40 compare conditional states, several dependencies, missing checks, quantities and revisions",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing IDs reviewed; 160 shared extra export rows synchronized without double-counting.",
+    "71 revised,29 retained; two new images.",
+    "Difficulty editorial, not empirical Olympiad calibration; independent procedural writing requires practice."
+  ]
+}

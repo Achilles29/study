@@ -1,0 +1,243 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "ed6c2c1e9c9e9e10af9f67195bcbd8abddce12f9e9f367da872be906ac9c74d3",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "All 100 originals and revisions read. Replaced repetitive, contradictory and ambiguous prompts, two-valid-option items and incomplete route evidence with distinct paper symbol comparisons, target versus written instruction versus execution, exact missing/extra/mismatched items, intermediate traces, minimum specified edits, checklists, complete input categories, test coverage, partial evidence and retesting after correction. #63 removed answer-disclosing image, exact supplemental ID12932. #62 and #85 explicit comparison outputs, #90 unordered counts, #99 initial state explicit. No actual software debugging or real-world machine control.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [],
+    "replaced_numbers": [
+      63
+    ],
+    "new_numbers": [
+      3,
+      7,
+      11,
+      15,
+      20,
+      25,
+      32,
+      35,
+      38,
+      41,
+      44,
+      47,
+      50,
+      53,
+      56,
+      59,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93,
+      96
+    ],
+    "new_source_count": 28,
+    "media_design_sha256": "8b320de45084b4e77f910b0cb88376fc54b81753d5d48a22c7ccc0ee5001cb10",
+    "media_source_sha256": "fccecdd144e79e987b0cc4fc9909b0af9d94786cd993429a9f92f8c2aef5c524",
+    "media_native_sha256": "18904681bad857d5dd15093ae188cb66d2b0950433fd9d89d210a5d1ecf1bc27",
+    "visual_review": "All 28 original illustrations viewed in seven contact sheets and old #63 viewed; compared shapes, quantities, positions, expected versus actual, trace and table values. No answer highlight. Native pixel/hash and marker verified.",
+    "cards": {
+      "3": {
+        "file": "revisi-koding-perbaikan-003.png",
+        "answer": "posisi 2",
+        "description": "target triangle; actual circle at2",
+        "authored_number": 3
+      },
+      "7": {
+        "file": "revisi-koding-perbaikan-007.png",
+        "answer": "kotak",
+        "description": "only square deficit",
+        "authored_number": 7
+      },
+      "11": {
+        "file": "revisi-koding-perbaikan-011.png",
+        "answer": "A dan C",
+        "description": "B left; C middle; A right",
+        "authored_number": 11
+      },
+      "15": {
+        "file": "revisi-koding-perbaikan-015.png",
+        "answer": "Q",
+        "description": "square Q incorrectly dotted",
+        "authored_number": 15
+      },
+      "20": {
+        "file": "revisi-koding-perbaikan-020.png",
+        "answer": "dua posisi",
+        "description": "mismatch2,4",
+        "authored_number": 20
+      },
+      "25": {
+        "file": "revisi-koding-perbaikan-025.png",
+        "answer": "gambar",
+        "description": "picture absent",
+        "authored_number": 25
+      },
+      "32": {
+        "file": "revisi-koding-perbaikan-032.png",
+        "answer": "tukar posisi 2 dan 3 pada hasil",
+        "description": "swap2,3",
+        "authored_number": 32
+      },
+      "35": {
+        "file": "revisi-koding-perbaikan-035.png",
+        "answer": "Q",
+        "description": "first mismatch Q",
+        "authored_number": 35
+      },
+      "38": {
+        "file": "revisi-koding-perbaikan-038.png",
+        "answer": "kartu 4",
+        "description": "circle card4 in Q",
+        "authored_number": 38
+      },
+      "41": {
+        "file": "revisi-koding-perbaikan-041.png",
+        "answer": "R",
+        "description": "missing number",
+        "authored_number": 41
+      },
+      "44": {
+        "file": "revisi-koding-perbaikan-044.png",
+        "answer": "B",
+        "description": "3+2=5 not4",
+        "authored_number": 44
+      },
+      "47": {
+        "file": "revisi-koding-perbaikan-047.png",
+        "answer": "kelompok Q",
+        "description": "third shape Q mismatch",
+        "authored_number": 47
+      },
+      "50": {
+        "file": "revisi-koding-perbaikan-050.png",
+        "answer": "angka B menjadi 2 dan bentuk D menjadi bintang",
+        "description": "B number D shape",
+        "authored_number": 50
+      },
+      "53": {
+        "file": "revisi-koding-perbaikan-053.png",
+        "answer": "R",
+        "description": "3 should Q",
+        "authored_number": 53
+      },
+      "56": {
+        "file": "revisi-koding-perbaikan-056.png",
+        "answer": "satu lingkaran pada Q",
+        "description": "Q missing circle",
+        "authored_number": 56
+      },
+      "59": {
+        "file": "revisi-koding-perbaikan-059.png",
+        "answer": "percobaan kedua tidak sesuai target; perlu diketahui penyebab perbedaan",
+        "description": "same input, different output",
+        "authored_number": 59
+      },
+      "63": {
+        "file": "revisi-koding-perbaikan-063.png",
+        "answer": "ke-5 menjadi lingkaran",
+        "description": "target c q s c c q actual c q s c s q",
+        "authored_number": 63
+      },
+      "66": {
+        "file": "revisi-koding-perbaikan-066.png",
+        "answer": "langkah 2",
+        "description": "source mismatch at step2",
+        "authored_number": 66
+      },
+      "69": {
+        "file": "revisi-koding-perbaikan-069.png",
+        "answer": "kotak polos",
+        "description": "missing test",
+        "authored_number": 69
+      },
+      "72": {
+        "file": "revisi-koding-perbaikan-072.png",
+        "answer": "6",
+        "description": "only6 mismatch",
+        "authored_number": 72
+      },
+      "75": {
+        "file": "revisi-koding-perbaikan-075.png",
+        "answer": "ganti bentuk di bawah kartu ke-3 menjadi lingkaran",
+        "description": "ABAB; c q q q",
+        "authored_number": 75
+      },
+      "78": {
+        "file": "revisi-koding-perbaikan-078.png",
+        "answer": "langkah 3",
+        "description": "first mismatch 4-2=2 not3",
+        "authored_number": 78
+      },
+      "81": {
+        "file": "revisi-koding-perbaikan-081.png",
+        "answer": "Q",
+        "description": "Q only target and one edit",
+        "authored_number": 81
+      },
+      "84": {
+        "file": "revisi-koding-perbaikan-084.png",
+        "answer": "belum; baris R berbeda dari target",
+        "description": "R only mismatch",
+        "authored_number": 84
+      },
+      "87": {
+        "file": "revisi-koding-perbaikan-087.png",
+        "answer": "P",
+        "description": "both true only P",
+        "authored_number": 87
+      },
+      "90": {
+        "file": "revisi-koding-perbaikan-090.png",
+        "answer": "satu bintang dari Q ke P",
+        "description": "P missing star, Q extra star",
+        "authored_number": 90
+      },
+      "93": {
+        "file": "revisi-koding-perbaikan-093.png",
+        "answer": "R",
+        "description": "swap positions2,4",
+        "authored_number": 93
+      },
+      "96": {
+        "file": "revisi-koding-perbaikan-096.png",
+        "answer": "S",
+        "description": "S still mismatch",
+        "authored_number": 96
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-01-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "kemendikdasmen": "https://kodingka.kemendikdasmen.go.id/pembelajaran/",
+    "guide": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/33.%20Final%20Panduan%20Mata%20Pelajaran%20Panduan%20Mata%20Pelajaran%20Koding%20dan%20Kecerdasan%20Artifisial_12_Sep_2025_revisi%203.pdf#page=16",
+    "comparative": "https://www.csunplugged.org/en/computational-thinking/",
+    "guide_read": "Official learning lines29–53 Fase C+ elective and unplugged; guide lines374–425 computational thinking and unplugged foundations. CS Unplugged University of Canterbury lines72–83 evaluation, testing varied inputs and logical reasoning as comparative concepts; all original questions and diagrams. Local Fase A enrichment."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "ordering_sha256": "3bd4504cf933b7283f4c5c018a6c605e7f15a58c3129ef33190ab78a292884ab",
+    "draft_tiers": "30 direct mismatch/step/evidence checks;30 partial traces and correction, goals vs instructions and outputs;40 multiple constraints, test coverage and state-dependent corrections",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions only; remaining pending.",
+    "IDs, option IDs, key positions, scopes, status and difficulty preserved. 28 new illustrations; one old replaced.",
+    "No original or unrelated media removed.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

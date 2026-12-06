@@ -1,0 +1,510 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "0a1d35318bfaf2ad6dda60fb85455fab8cc437cb290784ad32fcc14370008e4d",
+  "scope": "All forty semantic reasoning checks, original 32 finite aspects rerun with old #72 excluded/replaced by updated proof; five cross-subject numeric bounds independently checked.",
+  "cross_subject_checks": [
+    {
+      "number": 17,
+      "id": 43074,
+      "proof": "5≤x≤7, only6"
+    },
+    {
+      "number": 20,
+      "id": 43080,
+      "proof": "x≤3, P2 and R3"
+    },
+    {
+      "number": 23,
+      "id": 43086,
+      "proof": "4≤t≤6, only5"
+    },
+    {
+      "number": 43,
+      "id": 43126,
+      "proof": "cost≤6 AND permit, Q only"
+    },
+    {
+      "number": 45,
+      "id": 43130,
+      "proof": "max distance must≤4; P7 and Q5 fail"
+    }
+  ],
+  "original_verifier_sha256": "2a5aa39fe6bbd0dc43ad9d5fd2b38ac421ce4b0f822d7eb853a27ac580fe3785",
+  "records": [
+    {
+      "number": 61,
+      "id": 43162,
+      "key": "C",
+      "answer": "R, S, U: tiga wakil",
+      "reason": "Any two delegates carry at most four statements; R/S/U union ABCDE, only offered valid trio.",
+      "finite_case": 3,
+      "calculation_aspect": "Minimum delegates to read explicitly entrusted statements"
+    },
+    {
+      "number": 62,
+      "id": 43164,
+      "key": "D",
+      "answer": "Q kini dapat digunakan keempat peserta; pilihan pertama A/B/D tetap P/P/R, jadi kelayakan Q tidak berarti mereka mengganti kesukaan pertama",
+      "reason": "Q after low table meets all known needs; ability to use differs from preference.",
+      "finite_case": [
+        "Q"
+      ],
+      "calculation_aspect": "Confirmed usability intersection after supplied low table"
+    },
+    {
+      "number": 63,
+      "id": 43166,
+      "key": "D",
+      "answer": "P satu, Q satu, satu belum memilih; kesediaan C menilai ulang belum menjadi dukungan P",
+      "reason": "B explicitly P, C explicitly Q, A undecided; conditional reconsideration not change."
+    },
+    {
+      "number": 64,
+      "id": 43168,
+      "key": "B",
+      "answer": "Q; jarak terbesarnya 4, lebih kecil daripada jarak terbesar P dan R yang masing-masing 5.",
+      "reason": "Maximum per option5,4,5; minimax Q regardless of lower sum R.",
+      "finite_case": "Q",
+      "calculation_aspect": "Minimize longest journey before total"
+    },
+    {
+      "number": 65,
+      "id": 43170,
+      "key": "A",
+      "answer": "Jadwal berasal dari ucapan Dini; penjelasan langsung dari laporan pendamping; dugaan pembatalan belum terkonfirmasi.",
+      "reason": "Direct statement, second-hand account after inquiry, and unconfirmed guess distinct."
+    },
+    {
+      "number": 66,
+      "id": 43172,
+      "key": "B",
+      "answer": "B dan D",
+      "reason": "Two mandatory sets ABD and BCD overlap exactly B/D; attendance irrelevant.",
+      "finite_case": [
+        "B",
+        "D"
+      ],
+      "calculation_aspect": "Consent and review intersection"
+    },
+    {
+      "number": 67,
+      "id": 43174,
+      "key": "D",
+      "answer": "M, C, R, R.",
+      "reason": "Listed sequence has consecutive R, C first relative R and M not immediately before R; other offered invalid.",
+      "finite_case": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "calculation_aspect": "Offered four schedules"
+    },
+    {
+      "number": 68,
+      "id": 43176,
+      "key": "C",
+      "answer": "3 keping; periksa R, jika gagal lanjut periksa Q.",
+      "reason": "P already fails; worst both R/Q fail requires both checks cost1+2.",
+      "finite_case": 3,
+      "calculation_aspect": "Two distinct unresolved predicates in worst-case total cost"
+    },
+    {
+      "number": 69,
+      "id": 43178,
+      "key": "D",
+      "answer": "5 keping, Q dan R.",
+      "reason": "Missing T/N/A, Q covers N/A, R T, costs3+2; cheaper pair R/S lacks N.",
+      "finite_case": [
+        5,
+        "QR"
+      ],
+      "calculation_aspect": "Minimum supplementary features with access fixed"
+    },
+    {
+      "number": 70,
+      "id": 43180,
+      "key": "A",
+      "answer": "P menang atas Q, Q atas R, R atas P; masing-masing 2 lawan 1, tidak ada yang mengalahkan keduanya.",
+      "reason": "Ana/Cici prefer P over Q, Ana/Bayu Q over R, Bayu/Cici R over P.",
+      "finite_case": [
+        2,
+        2,
+        2
+      ],
+      "calculation_aspect": "Cyclic pairwise preferences"
+    },
+    {
+      "number": 71,
+      "id": 43182,
+      "key": "B",
+      "answer": "tetap 6 baris; hapus satu salinan C, tambah F, sedangkan E sudah ada",
+      "reason": "Six rows before, C duplicate removed, union adds F not E, six unique after.",
+      "finite_case": [
+        6,
+        6
+      ],
+      "calculation_aspect": "Invitation rows vs unique people"
+    },
+    {
+      "number": 72,
+      "id": 43184,
+      "key": "A",
+      "answer": "P atau Q dapat menjadi terbanyak sendirian, tidak mungkin seri teratas.",
+      "reason": "Two R fixed gives3, split remaining two across P/Q yields5/6/3,6/5/3,7/4/3.",
+      "finite_case_updated": [
+        [
+          5,
+          6,
+          3
+        ],
+        [
+          6,
+          5,
+          3
+        ],
+        [
+          7,
+          4,
+          3
+        ]
+      ],
+      "old_model_not_applied": "Redesigned question now fixes two R and splits remaining two across P/Q."
+    },
+    {
+      "number": 73,
+      "id": 43186,
+      "key": "C",
+      "answer": "P setelah nomor pribadi dihilangkan, total biaya 4.",
+      "reason": "P after privacy correction costs4 and meets3 conditions; Q5; R no permission.",
+      "finite_case": [
+        4,
+        "P+fix"
+      ],
+      "calculation_aspect": "Complete poster cost after mandatory remedy"
+    },
+    {
+      "number": 74,
+      "id": 43188,
+      "key": "D",
+      "answer": "Tinjau keputusan dengan mempertimbangkan D; Q memenuhi data akses dan masih dalam anggaran.",
+      "reason": "D new accessibility condition, Q covers all and added cost2≤3; not infer consent."
+    },
+    {
+      "number": 75,
+      "id": 43190,
+      "key": "B",
+      "answer": "X dan Z, dua pertanyaan.",
+      "reason": "X addresses route and tools, Z support; each alone incomplete, two suffice.",
+      "finite_case": [
+        2,
+        "XZ"
+      ],
+      "calculation_aspect": "Minimum questions to confirm three distinct concerns"
+    },
+    {
+      "number": 76,
+      "id": 43192,
+      "key": "B",
+      "answer": "P dan R",
+      "reason": "P setABC, R setDE cover all five; P/Q miss E, Q/R missA/B.",
+      "finite_case": [
+        "PR"
+      ],
+      "calculation_aspect": "Pair of sessions covering all five individuals"
+    },
+    {
+      "number": 77,
+      "id": 43194,
+      "key": "B",
+      "answer": "Dua memilih P, C belum menentukan pilihan, D belum memberi jawaban karena lembar belum diterima.",
+      "reason": "Two affirmative choices, C undecided, D lacks opportunity; latter not automatically votes."
+    },
+    {
+      "number": 78,
+      "id": 43196,
+      "key": "D",
+      "answer": "Tidak; penilaian gambar lama tidak menggantikan U atas versi revisi. Urutan I–G–U–V masih diperlukan.",
+      "reason": "Permission must precede revised drawing, feedback on revised precedes final, old view not equivalent.",
+      "finite_case": [
+        "IGUV"
+      ],
+      "calculation_aspect": "Stage order over all permutations"
+    },
+    {
+      "number": 79,
+      "id": 43198,
+      "key": "B",
+      "answer": "Bima memperluas kebutuhan saat membaca menjadi sepanjang hari; akibatnya alasan Cici untuk membatalkan sore juga belum berdasar, dan tempat latihan sore masih perlu dibahas dengan Nina",
+      "reason": "Original one-hour requirement became all day at Bima, then Cici unsupported conclusion."
+    },
+    {
+      "number": 80,
+      "id": 43200,
+      "key": "A",
+      "answer": "Sari belum memilih; P sedang dipertimbangkan untuk sore ini jika jalan samping tetap terbuka.",
+      "reason": "Conditional maybe, specific afternoon, never final; all boundaries preserved."
+    },
+    {
+      "number": 81,
+      "id": 43202,
+      "key": "B",
+      "answer": "daftar lengkap itu belum terjamin; misalnya tempat R boleh saja menjadi kesukaan pertama Ana tanpa menentang P lebih disukai daripada Q",
+      "reason": "Single ordered pair P/Q leaves R first/middle/last possible.",
+      "finite_case": [
+        "PQR",
+        "PRQ",
+        "RPQ"
+      ],
+      "calculation_aspect": "Unspecified third option in a partial ranking"
+    },
+    {
+      "number": 82,
+      "id": 43204,
+      "key": "C",
+      "answer": "P.",
+      "reason": "Possible needs4/2,3/3,2/4 require capacity≥4 on both; only P4/4.",
+      "finite_case": [
+        "P"
+      ],
+      "calculation_aspect": "Robust capacities for all two-person need assignments"
+    },
+    {
+      "number": 83,
+      "id": 43206,
+      "key": "D",
+      "answer": "Dari satu sampai dua orang; B pasti, A masih belum diketahui.",
+      "reason": "Exactly one of A choosing Q or undecided; B guaranteed Q, totals1/2.",
+      "finite_case": [
+        1,
+        2
+      ],
+      "calculation_aspect": "Range of known Q support from A/B only"
+    },
+    {
+      "number": 84,
+      "id": 43208,
+      "key": "B",
+      "answer": "14 orang",
+      "reason": "Inclusion-exclusion 8+7+5−3−2−2+1=14; shared individuals counted once.",
+      "finite_case": 14,
+      "calculation_aspect": "Seven disjoint parts of three overlapping stakeholder sets"
+    },
+    {
+      "number": 85,
+      "id": 43210,
+      "key": "B",
+      "answer": "kebersihan 1, baca 2, cerita 3",
+      "reason": "Cleaning before both forces first; reading cannot3 so second; story third.",
+      "finite_case": [
+        "KBC"
+      ],
+      "calculation_aspect": "Cleaning before two available activities"
+    },
+    {
+      "number": 86,
+      "id": 43212,
+      "key": "A",
+      "answer": "3 cara",
+      "reason": "A only written, D only voice, F only direct; all three mandatory, union six.",
+      "finite_case": [
+        3,
+        "PQR"
+      ],
+      "calculation_aspect": "Necessary channels for users A,D,F"
+    },
+    {
+      "number": 87,
+      "id": 43214,
+      "key": "B",
+      "answer": "buka kedua sesi; A ke pagi, B ke sore, C dapat ditempatkan agar masing-masing sesi tidak melebihi 3",
+      "reason": "A and B need opposite sessions. D either one, C flexible; choose two each, capacity3.",
+      "finite_case": [
+        true,
+        true
+      ],
+      "calculation_aspect": "Flexible C can fit both possible D time requirements"
+    },
+    {
+      "number": 88,
+      "id": 43216,
+      "key": "A",
+      "answer": "Q; selisih nol, dibanding P empat dan R dua.",
+      "reason": "Absolute differences4,0,2, Q minimum, total equal irrelevant secondary.",
+      "finite_case": "Q",
+      "calculation_aspect": "Minimize difference before sum"
+    },
+    {
+      "number": 89,
+      "id": 43218,
+      "key": "B",
+      "answer": "Bima memiliki izin; Ana belum dapat dipastikan punya izin atau tidak; Cici belum tentu memasang",
+      "reason": "Permission necessary for poster action; not sufficient to require action.",
+      "finite_case": [
+        [
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "calculation_aspect": "Necessary permission does not imply acting"
+    },
+    {
+      "number": 90,
+      "id": 43220,
+      "key": "C",
+      "answer": "Q saja, biaya 5.",
+      "reason": "P3 slots fails4; correction cost6 above5; Q4 at5 meets both.",
+      "finite_case": [
+        [
+          5,
+          "Q"
+        ]
+      ],
+      "calculation_aspect": "Eligible complete-rack costs under budget"
+    },
+    {
+      "number": 91,
+      "id": 43222,
+      "key": "B",
+      "answer": "P2, Q2, satu belum memilih; peran ganda B/C tidak membuat orang tambahan.",
+      "reason": "Count persons A/B P, C/D Q, E undecided, not overlapping role rows.",
+      "finite_case": {
+        "P": 2,
+        "Q": 2,
+        "undecided": 1
+      },
+      "calculation_aspect": "Individual choices do not duplicate by role"
+    },
+    {
+      "number": 92,
+      "id": 43224,
+      "key": "D",
+      "answer": "A dan D berubah status pilihannya; P dua orang (C/D), Q dua orang (A/B).",
+      "reason": "A update09.50 and D09.55 valid; C10.10 too late; B stays Q.",
+      "finite_case": [
+        2,
+        2
+      ],
+      "calculation_aspect": "Latest valid choice before deadline"
+    },
+    {
+      "number": 93,
+      "id": 43226,
+      "key": "B",
+      "answer": "9 sampai 10 orang; menyiapkan hanya 9 kontak belum menjamin cukup",
+      "reason": "First union7, four more overlap1 or2 yields10 or9, worst10.",
+      "finite_case": [
+        10,
+        9
+      ],
+      "calculation_aspect": "Two possible neighbor overlaps after merging first two lists"
+    },
+    {
+      "number": 94,
+      "id": 43228,
+      "key": "D",
+      "answer": "Satu orang menyampaikan dua kebutuhan dari dua peran; belum ada pilihan lokasi tertentu.",
+      "reason": "Same individual Raka twice, two needs, no expressed location choice."
+    },
+    {
+      "number": 95,
+      "id": 43230,
+      "key": "A",
+      "answer": "dua kondisi yang disebut Mira tetap terpenuhi, tetapi keterangannya tidak memperpanjang izin pemilik; waktu setelah 10.00 perlu izin yang sesuai atau rencana waktu diperbaiki",
+      "reason": "Access needs and owner's time permission separate, extension past10 not covered."
+    },
+    {
+      "number": 96,
+      "id": 43232,
+      "key": "D",
+      "answer": "P dan R, total 5",
+      "reason": "A only P and D only R; combined P/R covers all, minimum mandatory cost5.",
+      "finite_case": [
+        5,
+        "PR"
+      ],
+      "calculation_aspect": "Minimum equivalent information channels"
+    },
+    {
+      "number": 97,
+      "id": 43234,
+      "key": "A",
+      "answer": "waktu 1 dan 3: A/B pada 1, C/D pada 3",
+      "reason": "A only1, D only3; B and C flexible within selected sessions, each2.",
+      "finite_case": [
+        [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            3,
+            3
+          ]
+        ]
+      ],
+      "calculation_aspect": "Two full sessions with individual availability"
+    },
+    {
+      "number": 98,
+      "id": 43236,
+      "key": "B",
+      "answer": "‘Jika rak P dipindah sehingga jalan lega tetapi bentuknya tetap, apakah keberatanmu sudah teratasi?’",
+      "reason": "Change only location in two-case hypothetical gives yes for H1, no H2; both/neither changes do not distinguish.",
+      "finite_case": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "calculation_aspect": "Direct versus reversed yes/no question semantics for exclusive objections"
+    },
+    {
+      "number": 99,
+      "id": 43238,
+      "key": "D",
+      "answer": "Ana belum memilih, Bima juga belum memilih, dan Cici belum mempunyai pilihan akhir; keberatan Cici terhadap Q belum membuktikan dukungan P",
+      "reason": "Closure condition returns Ana undecided, Bima waits per own statement; Cici never final.",
+      "finite_case": [
+        null,
+        null,
+        null
+      ],
+      "calculation_aspect": "Two-stage confirmed choice updates under road closure"
+    },
+    {
+      "number": 100,
+      "id": 43240,
+      "key": "B",
+      "answer": "P setelah penyesuaian suara: total5, sisa1.",
+      "reason": "P3+2=5, Q2+4=6, R4+2+4=10; P cheapest feasible, remaining1.",
+      "finite_case": [
+        5,
+        "P"
+      ],
+      "calculation_aspect": "Complete plans before budget comparison"
+    }
+  ]
+}

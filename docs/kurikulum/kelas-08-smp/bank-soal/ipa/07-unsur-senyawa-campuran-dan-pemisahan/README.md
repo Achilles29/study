@@ -35,3 +35,12 @@
 4. [smp8-tahap1-ipa-07.png](gambar/smp8-tahap1-ipa-07.png).
 
 [Kembali ke mapel](../README.md).
+
+
+<!-- shared-language-20261204-301 -->
+
+## Sinkronisasi ID bersama — tahap 301
+
+1. 60 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 40 baris lain tidak berubah pada tahap ini. Kumulatif 60 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-301.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).
+3. Baris 61–80 pada ekspor lama dipertahankan utuh (ID historis 104550–104569); gunakan [ekspor revisi 1 Desember](revisi-20261201/impor.csv) untuk cakupan aktif kelas 8. Baris historis itu bukan hit audit bersama.

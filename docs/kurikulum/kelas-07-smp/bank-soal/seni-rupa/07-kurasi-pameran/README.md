@@ -27,3 +27,11 @@
 2. [smp7-tahap4-seni-rupa-07.png](gambar/smp7-tahap4-seni-rupa-07.png).
 
 [Kembali ke mata pelajaran](../README.md).
+
+
+<!-- shared-language-20261204-352 -->
+
+## Sinkronisasi ID bersama — tahap 352
+
+1. 60 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 40 baris lain tidak berubah pada tahap ini. Kumulatif 60 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-352.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

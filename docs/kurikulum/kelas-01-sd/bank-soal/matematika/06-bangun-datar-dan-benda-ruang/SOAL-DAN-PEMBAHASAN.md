@@ -1,1191 +1,1193 @@
-# Soal dan pembahasan — 06-bangun-datar-dan-benda-ruang
+# Bangun datar dan benda ruang — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Latihan ini melatih pengenalan ciri bangun datar dan benda ruang, menentukan posisi, menyusun serta mengurai bangun. Tabung dan beberapa tantangan susunan merupakan pengayaan lokal; gunakan kertas, batang dan kubus konkret bila diperlukan.
 
+## 1. Mudah — ID 6632
 
 
-![Ilustrasi soal](gambar/ditinjau-001-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-001-1.png)
 
-Nama bentuk pada gambar adalah ...
 
-A. bintang
-B. lingkaran
-C. segitiga
-D. segi empat
+Bentuk apa yang terlihat pada kartu?
 
-**Kunci: B.** Bentuk pada kartu tersebut adalah lingkaran.
+- **A.** segitiga
+- **B.** lingkaran
+- **C.** persegi
+- **D.** persegi panjang
 
-## 2. Mudah
+**Kunci: B.** Batas bentuk melengkung dan tidak memiliki pojok. Ini adalah lingkaran.
 
-Bentuk tertutup pada bendera kecil memiliki 3 sisi lurus. Namanya ...
+## 2. Mudah — ID 6634
 
-A. segitiga
-B. lingkaran
-C. bintang
-D. garis
+Satu potongan kertas memiliki tepat tiga sisi lurus dan tiga pojok. Apa nama bentuknya?
 
-**Kunci: A.** Bentuk dengan 3 sisi lurus disebut segitiga.
+- **A.** segitiga
+- **B.** persegi
+- **C.** lingkaran
+- **D.** persegi panjang
 
-## 3. Mudah
+**Kunci: A.** Tiga sisi lurus yang bertemu di tiga pojok membentuk segitiga.
 
-Bentuk bidang yang paling mirip muka roda adalah ...
+## 3. Mudah — ID 6636
 
-A. segitiga
-B. segi empat
-C. bintang
-D. lingkaran
+Sisi depan sebuah koin bundar dicetak di kertas. Bentuk garis batas cetakan itu adalah ...
 
-**Kunci: D.** Muka roda paling dekat dengan bentuk lingkaran.
+- **A.** persegi
+- **B.** segitiga
+- **C.** persegi panjang
+- **D.** lingkaran
 
-## 4. Mudah
+**Kunci: D.** Jika dilihat tegak lurus pada mukanya, tepi koin bundar membentuk lingkaran.
 
-Sebuah ubin berbentuk segi empat. Berapa sudut yang dimiliki bentuk itu?
+## 4. Mudah — ID 6638
 
-A. 5
-B. 2
-C. 4
-D. 3
+Berapa pojok pada selembar kertas berbentuk persegi panjang?
 
-**Kunci: C.** Segi empat mempunyai empat pojok atau sudut.
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 5
 
-## 5. Mudah
+**Kunci: C.** Persegi panjang mempunyai empat pojok tempat dua sisi bertemu.
 
+## 5. Mudah — ID 6640
 
 
-![Ilustrasi soal](gambar/ditinjau-005-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-005-1.png)
 
-Bentuk yang berada paling kiri pada gambar adalah ...
 
-A. bintang
-B. lingkaran
-C. segitiga
-D. segi empat
+Bentuk biru terletak di sebelah mana dari bentuk merah?
 
-**Kunci: B.** Dari kiri ke kanan, bentuk pertama adalah lingkaran.
+- **A.** kiri
+- **B.** kanan
+- **C.** atas
+- **D.** bawah
 
-## 6. Mudah
+**Kunci: B.** Lingkaran merah di kiri dan segitiga biru di kanan.
 
-Benda berupa dadu paling menyerupai bangun ruang ...
+## 6. Mudah — ID 6642
 
-A. kubus
-B. balok
-C. tabung
-D. bola
+Dadu berbentuk kotak dengan enam permukaan persegi yang sama besar. Bangun apa yang menyerupainya?
 
-**Kunci: A.** Bentuk ruang yang mendekati dadu adalah kubus.
+- **A.** kubus
+- **B.** bola
+- **C.** kerucut
+- **D.** tabung
 
-## 7. Mudah
+**Kunci: A.** Kubus mempunyai enam permukaan persegi sama besar.
 
+## 7. Mudah — ID 6644
 
 
-![Ilustrasi soal](gambar/ditinjau-007-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-007-1.png)
 
-Nama bentuk pada gambar adalah ...
 
-A. lingkaran
-B. segi empat
-C. bintang
-D. segitiga
+Jika setiap pojok diberi tanda titik, berapa titik yang diperlukan?
 
-**Kunci: D.** Bentuk pada kartu tersebut adalah segitiga.
+- **A.** 2
+- **B.** 4
+- **C.** 5
+- **D.** 3
 
-## 8. Mudah
+**Kunci: D.** Segitiga pada kartu memiliki tiga pojok.
 
-Bentuk tertutup pada hiasan kelas memiliki 4 sisi lurus. Namanya ...
+## 8. Mudah — ID 6646
 
-A. bintang
-B. garis
-C. segi empat
-D. lingkaran
+Di antara bentuk ini, mana yang tidak mempunyai sisi lurus?
 
-**Kunci: C.** Bentuk dengan 4 sisi lurus disebut segi empat.
+- **A.** segitiga
+- **B.** persegi
+- **C.** lingkaran
+- **D.** persegi panjang
 
-## 9. Mudah
+**Kunci: C.** Tepi lingkaran seluruhnya melengkung. Tiga bangun lain memiliki sisi lurus.
 
-Bentuk bidang yang paling mirip muka rambu peringatan adalah ...
+## 9. Mudah — ID 6648
 
-A. bintang
-B. segitiga
-C. lingkaran
-D. segi empat
+Di rak, kotak merah ada di atas kotak hijau. Kotak mana yang berada di bawah?
 
-**Kunci: B.** Muka rambu peringatan paling dekat dengan bentuk segitiga.
+- **A.** kotak merah
+- **B.** kotak hijau
+- **C.** keduanya di atas
+- **D.** keduanya sejajar
 
-## 10. Mudah
+**Kunci: B.** Jika merah berada di atas hijau, maka hijau berada di bawah merah.
 
-Sebuah jendela berbentuk segi empat. Berapa sudut yang dimiliki bentuk itu?
+## 10. Mudah — ID 6650
 
-A. 4
-B. 3
-C. 5
-D. 2
+Empat batang korek sama panjang menyusun bingkai dengan empat pojok seperti pojok buku. Bentuk bingkai itu adalah ...
 
-**Kunci: A.** Segi empat mempunyai empat pojok atau sudut.
+- **A.** persegi
+- **B.** segitiga
+- **C.** lingkaran
+- **D.** persegi panjang yang tidak persegi
 
-## 11. Mudah
+**Kunci: A.** Keempat sisi sama panjang dan keempat pojok siku-siku merupakan ciri persegi.
 
+## 11. Mudah — ID 6652
 
 
-![Ilustrasi soal](gambar/ditinjau-011-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-011-1.png)
 
-Bentuk yang berada paling kiri pada gambar adalah ...
 
-A. lingkaran
-B. segi empat
-C. bintang
-D. segitiga
+Bentuk apa yang terletak di sebelah kiri persegi?
 
-**Kunci: D.** Dari kiri ke kanan, bentuk pertama adalah segitiga.
+- **A.** lingkaran
+- **B.** persegi
+- **C.** bintang
+- **D.** segitiga
 
-## 12. Mudah
+**Kunci: D.** Segitiga merah berada tepat di kiri persegi biru.
 
-Benda berupa kotak sepatu paling menyerupai bangun ruang ...
+## 12. Mudah — ID 6654
 
-A. tabung
-B. bola
-C. balok
-D. kubus
+Kotak sepatu tertutup mempunyai permukaan datar berbentuk persegi panjang. Jika panjang dan tingginya berbeda, bentuk ruang manakah yang paling sesuai?
 
-**Kunci: C.** Bentuk ruang yang mendekati kotak sepatu adalah balok.
+- **A.** kubus
+- **B.** bola
+- **C.** balok
+- **D.** kerucut
 
-## 13. Mudah
+**Kunci: C.** Kotak dengan permukaan persegi panjang dan ukuran tidak semuanya sama menyerupai balok.
 
+## 13. Mudah — ID 6656
 
 
-![Ilustrasi soal](gambar/ditinjau-013-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-013-1.png)
 
-Nama bentuk pada gambar adalah ...
 
-A. bintang
-B. segi empat
-C. lingkaran
-D. segitiga
+Berapa sisi lurus yang membatasi bentuk pada kartu?
 
-**Kunci: B.** Bentuk pada kartu tersebut adalah segi empat.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
-## 14. Mudah
+**Kunci: B.** Persegi di gambar memiliki empat sisi lurus.
 
-Bentuk tertutup pada potongan kertas memiliki 3 sisi lurus. Namanya ...
+## 14. Mudah — ID 6658
 
-A. segitiga
-B. lingkaran
-C. bintang
-D. garis
+Manakah benda yang paling menyerupai bola?
 
-**Kunci: A.** Bentuk dengan 3 sisi lurus disebut segitiga.
+- **A.** kelereng
+- **B.** dadu
+- **C.** buku
+- **D.** kotak tisu
 
-## 15. Mudah
+**Kunci: A.** Kelereng bulat ke segala arah, menyerupai bangun ruang bola.
 
-Bentuk bidang yang paling mirip muka papan catur adalah ...
+## 15. Mudah — ID 6660
 
-A. lingkaran
-B. segitiga
-C. bintang
-D. segi empat
+Topi pesta yang ujungnya runcing dan alasnya bundar menyerupai ...
 
-**Kunci: D.** Muka papan catur paling dekat dengan bentuk segi empat.
+- **A.** balok
+- **B.** kubus
+- **C.** bola
+- **D.** kerucut
 
-## 16. Mudah
+**Kunci: D.** Kerucut memiliki alas lingkaran dan satu ujung runcing.
 
-Sebuah kartu berbentuk segi empat. Berapa sudut yang dimiliki bentuk itu?
+## 16. Mudah — ID 6662
 
-A. 5
-B. 2
-C. 4
-D. 3
+Potongan mana yang memiliki empat sisi, dengan dua sisi panjang sama panjang dan dua sisi pendek sama panjang serta semua pojok seperti pojok buku?
 
-**Kunci: C.** Segi empat mempunyai empat pojok atau sudut.
+- **A.** segitiga
+- **B.** persegi
+- **C.** persegi panjang yang bukan persegi
+- **D.** lingkaran
 
-## 17. Mudah
+**Kunci: C.** Empat pojok siku-siku serta dua pasang sisi berbeda panjang membentuk persegi panjang yang bukan persegi.
 
+## 17. Mudah — ID 6664
 
 
-![Ilustrasi soal](gambar/ditinjau-017-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-017-1.png)
 
-Bentuk yang berada paling kiri pada gambar adalah ...
 
-A. bintang
-B. segi empat
-C. lingkaran
-D. segitiga
+Bentuk di bagian kanan tidak memiliki pojok. Bentuk itu bernama ...
 
-**Kunci: B.** Dari kiri ke kanan, bentuk pertama adalah segi empat.
+- **A.** persegi
+- **B.** lingkaran
+- **C.** segitiga
+- **D.** persegi panjang
 
-## 18. Mudah
+**Kunci: B.** Benda biru di kanan bergaris tepi bundar tanpa pojok.
 
-Benda berupa kaleng paling menyerupai bangun ruang ...
+## 18. Mudah — ID 6666
 
-A. tabung
-B. kubus
-C. balok
-D. bola
+Nina meletakkan kotak di meja, lalu menaruh buku tepat di atas kotak. Benda apa yang langsung menyangga buku?
 
-**Kunci: A.** Bentuk ruang yang mendekati kaleng adalah tabung.
+- **A.** kotak
+- **B.** meja
+- **C.** buku
+- **D.** lantai
 
-## 19. Mudah
+**Kunci: A.** Buku diletakkan langsung di atas kotak, sehingga kotak menyangga buku.
 
-Sebuah bentuk memiliki tiga sisi lurus. Bentuk itu adalah ...
+## 19. Mudah — ID 66498
 
-A. lingkaran
-B. persegi panjang
-C. persegi
-D. segitiga
+Bangun ruang mana yang semua permukaan luarnya melengkung?
 
-**Kunci: D.** Segitiga mempunyai tiga sisi lurus. Lingkaran tidak bersisi lurus, sedangkan dua pilihan lain mempunyai empat sisi.
+- **A.** balok
+- **B.** kubus
+- **C.** kerucut
+- **D.** bola
 
-## 20. Mudah
+**Kunci: D.** Bola tidak mempunyai permukaan datar. Kubus dan balok datar, kerucut memiliki alas datar.
 
-Bentuk tertutup pada rambu memiliki 4 sisi lurus. Namanya ...
+## 20. Mudah — ID 6668
 
-A. bintang
-B. garis
-C. segi empat
-D. lingkaran
+Bingkai berbentuk segilima dibuat dari lima batang lurus yang bertemu di pojok tanpa celah. Berapa sisi bingkai itu?
 
-**Kunci: C.** Bentuk dengan 4 sisi lurus disebut segi empat.
+- **A.** 3
+- **B.** 4
+- **C.** 5
+- **D.** 6
 
-## 21. Mudah
+**Kunci: C.** Setiap batang merupakan satu sisi. Lima batang membentuk lima sisi.
 
-Bentuk bidang yang paling mirip muka piring bundar adalah ...
+## 21. Mudah — ID 6670
 
-A. bintang
-B. lingkaran
-C. segitiga
-D. segi empat
+Sebuah pensil berada di antara penghapus di kiri dan buku di kanan. Benda mana yang ada di tengah?
 
-**Kunci: B.** Muka piring bundar paling dekat dengan bentuk lingkaran.
+- **A.** penghapus
+- **B.** pensil
+- **C.** buku
+- **D.** tidak ada
 
-## 22. Mudah
+**Kunci: B.** Pensil diapit penghapus dan buku, jadi berada di tengah.
 
-Sebuah buku berbentuk segi empat. Berapa sudut yang dimiliki bentuk itu?
+## 22. Mudah — ID 6672
 
-A. 4
-B. 3
-C. 5
-D. 2
+Satu permukaan dadu berbentuk kubus ditempelkan datar di atas kertas. Bentuk garis yang mengelilingi permukaan itu adalah ...
 
-**Kunci: A.** Segi empat mempunyai empat pojok atau sudut.
+- **A.** persegi
+- **B.** lingkaran
+- **C.** segitiga
+- **D.** persegi panjang yang bukan persegi
 
-## 23. Mudah
+**Kunci: A.** Setiap permukaan kubus merupakan persegi.
 
-Permukaan depan koin berbentuk bulat. Bentuk datar yang menyerupainya adalah ...
+## 23. Mudah — ID 66500
 
-A. persegi
-B. persegi panjang
-C. segitiga
-D. lingkaran
+Kertas berbentuk persegi diputar sehingga salah satu pojoknya menghadap ke atas. Nama bentuknya kini ...
 
-**Kunci: D.** Permukaan koin menyerupai lingkaran, yaitu bentuk datar bulat tanpa sudut.
+- **A.** segitiga
+- **B.** lingkaran
+- **C.** segi lima
+- **D.** persegi
 
-## 24. Mudah
+**Kunci: D.** Memutar persegi tidak mengubah panjang sisi maupun sudutnya.
 
-Benda berupa bola paling menyerupai bangun ruang ...
+## 24. Mudah — ID 6674
 
-A. balok
-B. tabung
-C. bola
-D. kubus
+Manakah benda yang paling mudah diletakkan dengan permukaan datar menempel rata pada meja?
 
-**Kunci: C.** Bentuk ruang yang mendekati bola adalah bola.
+- **A.** bola karet
+- **B.** kelereng
+- **C.** kubus kayu
+- **D.** bola pingpong
 
-## 25. Mudah
+**Kunci: C.** Kubus mempunyai permukaan datar. Ketiga benda berbentuk bola tidak mempunyai muka datar.
 
-Dua sisi panjang dan dua sisi pendek membentuk sebuah bingkai. Bentuk bingkai itu paling sesuai disebut ...
+## 25. Mudah — ID 66502
 
-A. segitiga
-B. persegi panjang
-C. lingkaran
-D. bola
+Segitiga dan persegi sama-sama memiliki ...
 
-**Kunci: B.** Persegi panjang dapat mempunyai sepasang sisi panjang dan sepasang sisi pendek.
+- **A.** tiga sisi
+- **B.** sisi lurus
+- **C.** empat pojok
+- **D.** tepi melengkung seluruhnya
 
-## 26. Mudah
+**Kunci: B.** Keduanya berbatas sisi lurus, tetapi jumlah sisi dan pojoknya berbeda.
 
-Bentuk tertutup pada pola mosaik memiliki 3 sisi lurus. Namanya ...
+## 26. Mudah — ID 6676
 
-A. segitiga
-B. lingkaran
-C. bintang
-D. garis
+Tono berdiri tepat di depan Beni dalam barisan yang menghadap pintu. Siapa berada di belakang Tono?
 
-**Kunci: A.** Bentuk dengan 3 sisi lurus disebut segitiga.
+- **A.** Beni
+- **B.** Tono
+- **C.** keduanya di depan
+- **D.** tidak ada
 
-## 27. Mudah
+**Kunci: A.** Karena Tono di depan Beni, Beni berada di belakang Tono.
 
-Bentuk bidang yang paling mirip muka hiasan segitiga adalah ...
+## 27. Mudah — ID 6678
 
-A. lingkaran
-B. segi empat
-C. bintang
-D. segitiga
+Sebuah tutup berbentuk lingkaran. Berapa banyak pojok pada garis tepinya?
 
-**Kunci: D.** Muka hiasan segitiga paling dekat dengan bentuk segitiga.
+- **A.** 1
+- **B.** 2
+- **C.** 4
+- **D.** 0
 
-## 28. Mudah
+**Kunci: D.** Garis tepi lingkaran melengkung terus, tanpa pojok.
 
-Sebuah papan tulis berbentuk segi empat. Berapa sudut yang dimiliki bentuk itu?
+## 28. Mudah — ID 6680
 
-A. 5
-B. 2
-C. 4
-D. 3
+Dua potongan kertas persegi sama besar diletakkan berdampingan. Satu sisi penuh masing-masing bertemu tanpa saling menutupi. Bentuk luar gabungan itu adalah ...
 
-**Kunci: C.** Segi empat mempunyai empat pojok atau sudut.
+- **A.** lingkaran
+- **B.** segitiga
+- **C.** persegi panjang
+- **D.** persegi
 
-## 29. Mudah
+**Kunci: C.** Gabungan memiliki panjang dua sisi persegi dan lebar satu sisi persegi, dengan empat pojok siku-siku.
 
-Benda mana yang berbentuk bola?
+## 29. Mudah — ID 66504
 
-A. penggaris
-B. kotak sepatu
-C. buku tulis
-D. kelereng
+Benda berbentuk kaleng lurus dengan dua ujung lingkaran yang sama besar menyerupai bangun ...
 
-**Kunci: D.** Kelereng berbentuk bola. Benda lain memiliki permukaan datar dan bentuk yang berbeda.
+- **A.** kubus
+- **B.** kerucut
+- **C.** bola
+- **D.** tabung
 
-## 30. Mudah
+**Kunci: D.** Tabung memiliki dua permukaan datar berbentuk lingkaran dan permukaan samping melengkung.
 
-Benda berupa kerucut mainan paling menyerupai bangun ruang ...
+## 30. Mudah — ID 6682
 
-A. kerucut
-B. kubus
-C. balok
-D. tabung
+Jika lampu tergantung tepat di atas meja, meja berada di ...
 
-**Kunci: A.** Bentuk ruang yang mendekati kerucut mainan adalah kerucut.
+- **A.** bawah lampu
+- **B.** atas lampu
+- **C.** kiri lampu
+- **D.** kanan lampu
 
-## 31. Sedang
+**Kunci: A.** Hubungan atas dan bawah berlaku terbalik untuk kedua benda.
 
+## 31. Sedang — ID 6684
 
 
-![Ilustrasi soal](gambar/ditinjau-031-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-031-1.png)
 
-Bentuk pada gambar mempunyai berapa sisi lurus?
 
-A. 1
-B. 2
-C. 3
-D. 0
+Kedua potongan tidak sama warna. Apa yang tetap sama pada keduanya?
 
-**Kunci: D.** Bentuk lingkaran mempunyai 0 sisi lurus.
+- **A.** warna isi
+- **B.** letak pada kartu
+- **C.** arah kiri dan kanan
+- **D.** bentuk tepinya
 
-## 32. Sedang
+**Kunci: D.** Kedua potongan berbentuk lingkaran walaupun warnanya berbeda.
 
-Benda seperti dadu paling dekat dengan bangun ruang ...
+## 32. Sedang — ID 6686
 
-A. tabung
-B. bola
-C. kubus
-D. balok
+Ada bola, kubus, balok, dan kerucut mainan. Jika yang dikumpulkan harus memiliki setidaknya satu permukaan datar, mana yang tidak ikut dikumpulkan?
 
-**Kunci: C.** Dadu menyerupai bangun kubus.
+- **A.** kubus
+- **B.** balok
+- **C.** bola
+- **D.** kerucut
 
-## 33. Sedang
+**Kunci: C.** Bola hanya mempunyai permukaan melengkung. Kerucut mempunyai alas datar.
 
-Ada 1 segi empat terpisah. Berapa seluruh sisinya jika tidak ada sisi berhimpit?
+## 33. Sedang — ID 6688
 
-A. 6
-B. 4
-C. 3
-D. 5
+Kertas persegi digunting lurus dari satu pojok ke pojok yang berhadapan. Bentuk apakah kedua potongannya?
 
-**Kunci: B.** Setiap segi empat memiliki 4 sisi; 1 kelompok memberi 1×4=4.
+- **A.** dua lingkaran
+- **B.** dua segitiga
+- **C.** dua persegi
+- **D.** dua persegi panjang
 
-## 34. Sedang
+**Kunci: B.** Garis dari pojok ke pojok yang berhadapan membagi persegi menjadi dua daerah segitiga.
 
+## 34. Sedang — ID 6690
 
 
-![Ilustrasi soal](gambar/ditinjau-034-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-034-1.png)
 
-Bentuk di sebelah kanan lingkaran pada gambar adalah ...
 
-A. segitiga
-B. lingkaran
-C. segi empat
-D. bintang
+Letakkan persegi baru tepat di tengah ruang kosong antara kedua bentuk. Apa urutan ketiganya dari kiri?
 
-**Kunci: A.** Bentuk sesudah lingkaran dari kiri ke kanan ialah segitiga.
+- **A.** lingkaran, persegi, segitiga
+- **B.** persegi, lingkaran, segitiga
+- **C.** segitiga, persegi, lingkaran
+- **D.** lingkaran, segitiga, persegi
 
-## 35. Sedang
+**Kunci: A.** Lingkaran sudah di kiri dan segitiga di kanan. Persegi yang baru berada di tengah.
 
-Benda kelereng paling menyerupai bangun ruang ...
+## 35. Sedang — ID 6692
 
-A. kubus
-B. balok
-C. tabung
-D. bola
+Budi mempunyai cetakan bola, kubus, kerucut, dan balok. Ia ingin menempelkan satu permukaan datar berbentuk lingkaran pada tanah liat. Bangun mana yang harus dipilih?
 
-**Kunci: D.** Benda kelereng menyerupai bangun ruang bola.
+- **A.** bola
+- **B.** kubus
+- **C.** balok
+- **D.** kerucut
 
-## 36. Sedang
+**Kunci: D.** Alas kerucut berbentuk lingkaran datar, sedangkan tiga pilihan lain tidak memiliki muka lingkaran datar.
 
-Ada 1 lingkaran dan 2 segitiga di meja. Berapa seluruh bentuknya?
+## 36. Sedang — ID 6694
 
-A. 4
-B. 5
-C. 3
-D. 2
+Papan persegi panjang dipotong lurus melalui bagian tengah, sejajar salah satu sisinya, dari tepi ke tepi. Kedua potongannya masing-masing merupakan ...
 
-**Kunci: C.** Jumlah bentuk adalah 1+2=3.
+- **A.** segitiga
+- **B.** lingkaran
+- **C.** segi empat
+- **D.** segi lima
 
-## 37. Sedang
+**Kunci: C.** Potongan lurus sejajar tepi membentuk dua bagian dengan empat sisi lurus. Keduanya segi empat, bisa berupa persegi atau persegi panjang.
 
+## 37. Sedang — ID 6696
 
 
-![Ilustrasi soal](gambar/ditinjau-037-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-037-1.png)
 
-Bentuk pada gambar mempunyai berapa sisi lurus?
 
-A. 1
-B. 3
-C. 4
-D. 0
+Kedua segitiga akan ditempeli satu stiker pada setiap pojok. Berapa stiker dibutuhkan?
 
-**Kunci: B.** Bentuk segitiga mempunyai 3 sisi lurus.
+- **A.** 3
+- **B.** 6
+- **C.** 4
+- **D.** 8
 
-## 38. Sedang
+**Kunci: B.** Masing-masing memiliki tiga pojok. Dua segitiga memerlukan 3 + 3 = 6 stiker.
 
-Benda seperti kotak sepatu paling dekat dengan bangun ruang ...
+## 38. Sedang — ID 6698
 
-A. balok
-B. kubus
-C. tabung
-D. bola
+Kubus dan balok bukan kubus memiliki kesamaan apa?
 
-**Kunci: A.** Kotak sepatu menyerupai bangun balok.
+- **A.** keduanya mempunyai enam permukaan datar
+- **B.** keduanya mempunyai seluruh permukaan melengkung
+- **C.** keduanya mempunyai alas lingkaran
+- **D.** seluruh permukaan keduanya berbentuk persegi
 
-## 39. Sedang
+**Kunci: A.** Keduanya mempunyai enam muka datar, tetapi muka balok tidak harus persegi.
 
-Ada 2 segi empat terpisah. Berapa seluruh sisinya jika tidak ada sisi berhimpit?
+## 39. Sedang — ID 6700
 
-A. 7
-B. 9
-C. 10
-D. 8
+Empat persegi kecil sama besar disusun menjadi dua baris. Tiap baris berisi dua persegi dengan sisi penuh saling bertemu. Bentuk luar susunan adalah ...
 
-**Kunci: D.** Setiap segi empat memiliki 4 sisi; 2 kelompok memberi 2×4=8.
+- **A.** segitiga
+- **B.** lingkaran
+- **C.** persegi panjang yang bukan persegi
+- **D.** persegi
 
-## 40. Sedang
+**Kunci: D.** Susunan memiliki lebar dua sisi persegi kecil serta tinggi dua sisi persegi kecil, sehingga berbentuk persegi.
 
+## 40. Sedang — ID 6702
 
 
-![Ilustrasi soal](gambar/ditinjau-040-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-040-1.png)
 
-Bentuk di sebelah kanan segitiga pada gambar adalah ...
 
-A. segitiga
-B. bintang
-C. segi empat
-D. lingkaran
+Jika kedua bentuk bertukar tempat, bentuk apa yang berada di kanan?
 
-**Kunci: C.** Bentuk sesudah segitiga dari kiri ke kanan ialah segi empat.
+- **A.** persegi
+- **B.** lingkaran
+- **C.** segitiga
+- **D.** bintang
 
-## 41. Sedang
+**Kunci: C.** Segitiga semula di kiri. Setelah bertukar, segitiga menempati sisi kanan.
 
-Benda kaleng paling menyerupai bangun ruang ...
+## 41. Sedang — ID 6704
 
-A. bola
-B. tabung
-C. kubus
-D. balok
+Sebuah guntingan segitiga memiliki satu garis lurus dari pojok atas ke tengah sisi bawah. Bila digunting tepat pada garis itu, ada berapa segitiga kecil?
 
-**Kunci: B.** Benda kaleng menyerupai bangun ruang tabung.
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-## 42. Sedang
+**Kunci: B.** Garis membagi bangun awal menjadi dua bagian yang masing-masing mempunyai tiga sisi.
 
-Ada 2 lingkaran dan 3 segitiga di meja. Berapa seluruh bentuknya?
+## 42. Sedang — ID 6706
 
-A. 5
-B. 4
-C. 6
-D. 7
+Di atas rak ada tiga kotak. Kotak merah di kiri hijau, dan hijau di kiri biru. Jika biru dicari, di sebelah mana dari merah letaknya?
 
-**Kunci: A.** Jumlah bentuk adalah 2+3=5.
+- **A.** kanan
+- **B.** kiri
+- **C.** atas
+- **D.** bawah
 
-## 43. Sedang
+**Kunci: A.** Susunan kiri ke kanan adalah merah, hijau, biru.
 
+## 43. Sedang — ID 6708
 
 
-![Ilustrasi soal](gambar/ditinjau-043-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-043-1.png)
 
-Bentuk pada gambar mempunyai berapa sisi lurus?
 
-A. 0
-B. 1
-C. 2
-D. 4
+Anggap kedua persegi dapat digeser hingga satu sisi penuh saling menyentuh. Apakah batas luarnya masih memiliki empat pojok?
 
-**Kunci: D.** Bentuk segi empat mempunyai 4 sisi lurus.
+- **A.** tidak, menjadi segitiga
+- **B.** tidak, menjadi bentuk enam pojok
+- **C.** ya, tetap persegi dengan ukuran semula
+- **D.** ya, menjadi persegi panjang
 
-## 44. Sedang
+**Kunci: D.** Dua persegi sama besar yang disambung sisi penuh menjadi persegi panjang lebih lebar, tetap memiliki empat pojok.
 
-Benda seperti kaleng paling dekat dengan bangun ruang ...
+## 44. Sedang — ID 6710
 
-A. balok
-B. bola
-C. tabung
-D. kubus
+Di meja ada segitiga, persegi, dan segilima. Bentuk apa yang memiliki satu sisi lebih banyak daripada persegi?
 
-**Kunci: C.** Kaleng menyerupai bangun tabung.
+- **A.** segitiga
+- **B.** persegi
+- **C.** segilima
+- **D.** lingkaran
 
-## 45. Sedang
+**Kunci: C.** Persegi memiliki empat sisi. Segilima mempunyai lima sisi.
 
-Ada 3 segi empat terpisah. Berapa seluruh sisinya jika tidak ada sisi berhimpit?
+## 45. Sedang — ID 6712
 
-A. 14
-B. 12
-C. 11
-D. 13
+Sebuah kerucut pejal berdiri di alas lingkarannya. Jika dilihat tegak lurus dari arah atas ujung runcingnya, garis batas luarnya berbentuk ...
 
-**Kunci: B.** Setiap segi empat memiliki 4 sisi; 3 kelompok memberi 3×4=12.
+- **A.** persegi
+- **B.** lingkaran
+- **C.** segitiga
+- **D.** persegi panjang
 
-## 46. Sedang
+**Kunci: B.** Dari atas, batas terluar adalah tepi alas bundar, sehingga bentuk luarnya lingkaran.
 
+## 46. Sedang — ID 6714
 
 
-![Ilustrasi soal](gambar/ditinjau-046-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-046-1.png)
 
-Bentuk di sebelah kanan segi empat pada gambar adalah ...
 
-A. lingkaran
-B. segitiga
-C. segi empat
-D. bintang
+Mana yang tetap mempunyai jumlah pojok sama setelah kedua gambar diputar?
 
-**Kunci: A.** Bentuk sesudah segi empat dari kiri ke kanan ialah lingkaran.
+- **A.** keduanya
+- **B.** hanya persegi
+- **C.** hanya lingkaran
+- **D.** tidak satu pun
 
-## 47. Sedang
+**Kunci: A.** Memutar tidak menambah atau menghilangkan pojok. Persegi tetap empat, lingkaran tetap nol.
 
-Benda dadu paling menyerupai bangun ruang ...
+## 47. Sedang — ID 6716
 
-A. balok
-B. tabung
-C. bola
-D. kubus
+Buku merah berada di atas buku hijau. Buku biru ada di bawah buku hijau. Buku mana yang berada paling atas dari ketiganya?
 
-**Kunci: D.** Benda dadu menyerupai bangun ruang kubus.
+- **A.** buku hijau
+- **B.** buku biru
+- **C.** tidak bisa ditentukan
+- **D.** buku merah
 
-## 48. Sedang
+**Kunci: D.** Urutannya dari atas adalah merah, hijau, biru.
 
-Ada 3 lingkaran dan 4 segitiga di meja. Berapa seluruh bentuknya?
+## 48. Sedang — ID 6718
 
-A. 8
-B. 9
-C. 7
-D. 6
+Dua potongan segitiga yang diperoleh dari membelah satu persegi sepanjang diagonalnya disatukan lagi tepat pada tepi bekas potongan. Bentuk apa yang terbentuk?
 
-**Kunci: C.** Jumlah bentuk adalah 3+4=7.
+- **A.** lingkaran
+- **B.** dua persegi
+- **C.** persegi semula
+- **D.** segilima
 
-## 49. Sedang
+**Kunci: C.** Menyambung tepat pada bekas potongan mengembalikan persegi asal.
 
-Ada 2 segitiga terpisah di meja. Berapa jumlah sisi lurus kedua segitiga itu?
+## 49. Sedang — ID 66506
 
-A. 8
-B. 4
-C. 6
-D. 5
+Satu segitiga dan satu persegi tergeletak terpisah. Berapa sisi lurus seluruhnya?
 
-**Kunci: C.** Satu segitiga mempunyai tiga sisi. Dua segitiga terpisah mempunyai 3 + 3 = 6 sisi.
+- **A.** 6
+- **B.** 8
+- **C.** 7
+- **D.** 9
 
-## 50. Sedang
+**Kunci: C.** Segitiga mempunyai tiga sisi dan persegi empat sisi. Jumlahnya tujuh.
 
-Benda seperti bola paling dekat dengan bangun ruang ...
+## 50. Sedang — ID 6720
 
-A. bola
-B. kubus
-C. balok
-D. tabung
+Sari ingin sebuah bangun yang berbentuk bulat ke segala arah dan tidak memiliki permukaan datar. Manakah yang cocok?
 
-**Kunci: A.** Bola menyerupai bangun bola.
+- **A.** bola
+- **B.** kubus
+- **C.** balok
+- **D.** kerucut
 
-## 51. Sedang
+**Kunci: A.** Bola melengkung ke segala arah dan tidak mempunyai muka datar.
 
-Ada 4 segi empat terpisah. Berapa seluruh sisinya jika tidak ada sisi berhimpit?
+## 51. Sedang — ID 6722
 
-A. 15
-B. 17
-C. 18
-D. 16
+Sebuah tabung pejal diletakkan berdiri di alasnya. Manakah bentuk yang tampak jika hanya garis tepi paling luarnya dilihat tepat dari atas?
 
-**Kunci: D.** Setiap segi empat memiliki 4 sisi; 4 kelompok memberi 4×4=16.
+- **A.** segitiga
+- **B.** persegi
+- **C.** persegi panjang
+- **D.** lingkaran
 
-## 52. Sedang
+**Kunci: D.** Tepi alas dan tutup tabung bundar. Tampak atas batasnya berupa lingkaran.
 
-Kartu diurutkan dari kiri: persegi, lingkaran, segitiga. Bentuk yang tepat di antara dua bentuk bersisi lurus adalah ...
+## 52. Sedang — ID 66508
 
-A. lingkaran
-B. persegi panjang
-C. segitiga
-D. persegi
+Sebuah segi empat digambar dengan empat sisi lurus. Satu sisinya lebih panjang dari sisi di sebelahnya. Pernyataan mana yang pasti benar?
 
-**Kunci: A.** Persegi berada di kiri dan segitiga di kanan. Lingkaran berada di antara keduanya.
+- **A.** bentuk tersebut bukan persegi
+- **B.** bentuk tersebut pasti persegi panjang
+- **C.** semua sisinya sama panjang
+- **D.** semua pojoknya pasti siku-siku
 
-## 53. Sedang
+**Kunci: A.** Persegi mewajibkan semua sisi sama panjang. Bentuk empat sisi yang panjang sisinya tidak seluruhnya sama bukan persegi.
 
-Benda buku paling menyerupai bangun ruang ...
+## 53. Sedang — ID 6724
 
-A. bola
-B. balok
-C. kubus
-D. tabung
+Dari arah pintu, urutan tiga anak dalam satu barisan ialah Ali, Bela, Cici. Siapa yang berada di belakang Ali tetapi di depan Cici?
 
-**Kunci: B.** Benda buku menyerupai bangun ruang balok.
+- **A.** Ali
+- **B.** Bela
+- **C.** Cici
+- **D.** tidak ada
 
-## 54. Sedang
+**Kunci: B.** Bela ada di tengah barisan dan memenuhi kedua hubungan.
 
-Ada 4 lingkaran dan 5 segitiga di meja. Berapa seluruh bentuknya?
+## 54. Sedang — ID 6726
 
-A. 9
-B. 8
-C. 10
-D. 11
+Garis luar persegi panjang terbentuk dari dua pasang batang. Di meja terdapat dua batang panjang dan tiga batang pendek. Berapa batang pendek yang tersisa setelah bingkai selesai?
 
-**Kunci: A.** Jumlah bentuk adalah 4+5=9.
+- **A.** 1
+- **B.** 0
+- **C.** 2
+- **D.** 3
 
-## 55. Sedang
+**Kunci: A.** Bingkai memakai dua batang panjang dan dua batang pendek. Dari tiga batang pendek, satu tidak dipakai.
 
-Bola dan kubus diletakkan pada lantai rata. Benda mana yang lebih mudah menggelinding ketika didorong pelan?
+## 55. Sedang — ID 66510
 
-A. keduanya selalu sama
-B. kubus
-C. tidak satu pun
-D. bola
+Kubus kayu dan bola kayu diletakkan di permukaan meja yang rata. Apa yang membedakan bagian yang menyentuh meja ketika keduanya diletakkan dengan tenang?
 
-**Kunci: D.** Permukaan bola melengkung sehingga dapat menggelinding. Kubus memiliki permukaan datar.
+- **A.** bola menempel lewat muka persegi, kubus tidak
+- **B.** kedua bangun menempel lewat muka persegi
+- **C.** kedua bangun tidak punya muka datar
+- **D.** kubus dapat menempel lewat satu muka datar, bola tidak
 
-## 56. Sedang
+**Kunci: D.** Kubus dapat berdiri pada satu permukaan perseginya. Bola tidak mempunyai muka datar.
 
-Benda seperti balok mainan paling dekat dengan bangun ruang ...
+## 56. Sedang — ID 6728
 
-A. tabung
-B. bola
-C. kubus
-D. balok
+Rangkaian tiga kotak kecil persegi dijajarkan satu baris. Setiap persegi berukuran sama dan sisi penuh saling bertemu. Berapa persegi kecil diperlukan agar susunan menjadi dua baris penuh dengan masing-masing tiga persegi?
 
-**Kunci: C.** Balok mainan menyerupai bangun kubus.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 6
 
-## 57. Sedang
+**Kunci: C.** Baris pertama sudah lengkap dengan tiga. Baris kedua membutuhkan tiga persegi lagi.
 
-Ada 5 segi empat terpisah. Berapa seluruh sisinya jika tidak ada sisi berhimpit?
+## 57. Sedang — ID 6730
 
-A. 17
-B. 20
-C. 19
-D. 18
+Dari potongan persegi, lingkaran, segitiga, dan segilima, dua bentuk mana yang jumlah pojoknya paling sedikit dan paling banyak?
 
-**Kunci: B.** Setiap segi empat memiliki 4 sisi; 5 kelompok memberi 5×4=20.
+- **A.** segitiga dan persegi
+- **B.** lingkaran dan segilima
+- **C.** persegi dan segilima
+- **D.** lingkaran dan segitiga
 
-## 58. Sedang
+**Kunci: B.** Lingkaran tidak punya pojok, sedangkan segilima punya lima, terbanyak dari daftar.
 
-Rani mencari bentuk dengan empat sisi sama panjang dan empat sudut siku-siku. Bentuk yang dipilih adalah ...
+## 58. Sedang — ID 66512
 
-A. lingkaran
-B. persegi
-C. persegi panjang dengan sisi panjang dan pendek berbeda
-D. segitiga
+Dari empat benda, ada pembungkus berbentuk kubus, balok, kerucut, dan bola. Benda mana yang bentuk luarnya dapat memiliki enam muka persegi sama besar?
 
-**Kunci: B.** Persegi mempunyai empat sisi sama panjang serta empat sudut siku-siku.
+- **A.** pembungkus bola
+- **B.** pembungkus kubus
+- **C.** pembungkus kerucut
+- **D.** pembungkus balok yang bukan kubus
 
-## 59. Sedang
+**Kunci: B.** Enam muka persegi sama besar merupakan ciri kubus.
 
-Benda topi pesta paling menyerupai bangun ruang ...
+## 59. Sedang — ID 6732
 
-A. kubus
-B. balok
-C. tabung
-D. kerucut
+Gambar hati berada tepat di atas bintang. Bulan berada tepat di kanan bintang. Manakah yang berada di sebelah kiri bulan?
 
-**Kunci: D.** Benda topi pesta menyerupai bangun ruang kerucut.
+- **A.** hati
+- **B.** bulan
+- **C.** tidak ada
+- **D.** bintang
 
-## 60. Sedang
+**Kunci: D.** Bulan tepat di kanan bintang. Maka bintang di sebelah kiri bulan.
 
-Ada 5 lingkaran dan 6 segitiga di meja. Berapa seluruh bentuknya?
+## 60. Sedang — ID 6734
 
-A. 12
-B. 13
-C. 11
-D. 10
+Sebuah segitiga dengan dua sisi miring ditempelkan sebagai atap di atas persegi. Alas segitiga menempel tepat sepanjang sisi atas persegi, tanpa tumpang tindih. Batas luar seperti rumah sederhana mempunyai berapa sisi lurus jika sisi miring segitiga tidak segaris dengan sisi persegi?
 
-**Kunci: C.** Jumlah bentuk adalah 5+6=11.
+- **A.** 4
+- **B.** 6
+- **C.** 5
+- **D.** 7
 
-## 61. Sulit
+**Kunci: C.** Sisi atas persegi dan alas segitiga menjadi bagian dalam. Tiga sisi persegi di luar ditambah dua sisi miring segitiga menjadi lima.
 
-Ada 1 lingkaran dan dua segitiga. Satu bentuk ditutup. Berapa yang masih terlihat?
+## 61. Sulit — ID 6736
 
-A. 4
-B. 2
-C. 1
-D. 3
+Empat gambar hanya diletakkan satu baris. Persegi ada di paling kiri. Segitiga tepat di kanan lingkaran. Bintang ada di paling kanan. Urutan lengkap dari kiri adalah ...
 
-**Kunci: B.** Seluruhnya 1+2=3; setelah satu ditutup, terlihat 3-1=2.
+- **A.** persegi, segitiga, lingkaran, bintang
+- **B.** persegi, lingkaran, segitiga, bintang
+- **C.** lingkaran, persegi, segitiga, bintang
+- **D.** persegi, lingkaran, bintang, segitiga
 
-## 62. Sulit
+**Kunci: B.** Setelah mengisi tempat pertama dan terakhir, dua tempat tengah harus lingkaran lalu segitiga agar segitiga tepat di kanannya.
 
+## 62. Sulit — ID 6738
 
 
-![Ilustrasi soal](gambar/ditinjau-062-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-062-1.png)
 
-Bentuk pertama muncul lagi pada posisi ketiga. Bentuk yang sama seperti posisi kedua adalah ...
 
-A. segitiga
-B. lingkaran
-C. segi empat
-D. bintang
+Tukar bentuk di kedua ujung secara fisik (warna ikut berpindah). Setelah itu, pindahkan segitiga ke ujung kiri dengan menggeser bentuk lain ke kanan. Apa susunan warna dari kiri ke kanan?
 
-**Kunci: A.** Susunan bergantian dua bentuk; setelah bentuk pertama, bentuk kedua yang lain muncul lagi.
+- **A.** biru, kuning, merah
+- **B.** biru, merah, kuning
+- **C.** kuning, biru, merah
+- **D.** merah, kuning, biru
 
-## 63. Sulit
+**Kunci: A.** Awalnya warna merah-biru-kuning. Tukar ujung sehingga kuning-biru-merah. Pindahkan biru ke kiri, menjadi biru-kuning-merah.
 
-Jumlah sisi dari beberapa segi empat terpisah adalah 4. Berapa banyak segi empatnya?
+## 63. Sulit — ID 6740
 
-A. 2
-B. 3
-C. 4
-D. 1
+Tersedia enam persegi kecil yang sama besar. Kamu ingin membuat satu persegi besar tanpa tumpang tindih, seluruh bagiannya tersusun dari persegi kecil dalam baris dan kolom. Berapa paling banyak persegi kecil yang bisa dipakai?
 
-**Kunci: D.** Setiap segi empat memiliki 4 sisi. 4 sisi membentuk 1 kelompok empat.
+- **A.** 3
+- **B.** 5
+- **C.** 6
+- **D.** 4
 
-## 64. Sulit
+**Kunci: D.** Persegi besar harus memiliki jumlah persegi kecil yang sama pada baris dan kolom. Dua baris dua kolom memakai empat; tiga baris tiga kolom memerlukan sembilan.
 
-Bangun ruang yang paling cocok untuk model dadu adalah ...
+## 64. Sulit — ID 6742
 
-A. tabung
-B. bola
-C. kubus
-D. balok
+Rina mencari bangun ruang yang garis batasnya tampak lingkaran jika dilihat tepat dari depan dan tepat dari atas. Ia juga tidak ingin bangun itu memiliki permukaan datar. Manakah pilihannya?
 
-**Kunci: C.** Benda dadu paling mendekati bentuk kubus.
+- **A.** tabung
+- **B.** kerucut
+- **C.** bola
+- **D.** kubus
 
-## 65. Sulit
+**Kunci: C.** Bola tampak bundar dari segala arah dan seluruh permukaannya melengkung. Tabung dan kerucut memiliki alas datar.
 
+## 65. Sulit — ID 6744
 
 
-![Ilustrasi soal](gambar/ditinjau-065-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-065-1.png)
 
-Jika urutan gambar dibaca dari kanan ke kiri, bentuk paling kiri adalah ...
 
-A. bintang
-B. segi empat
-C. lingkaran
-D. segitiga
+Pindahkan lingkaran ke tepat setelah persegi, tanpa mengubah urutan dua bentuk lain. Lalu balik urutan ketiga bentuk. Apa bentuk di tengah hasil akhir?
 
-**Kunci: B.** Urutan semula lingkaran, segitiga, segi empat; saat dibalik bentuk paling kiri menjadi segi empat.
+- **A.** lingkaran
+- **B.** persegi
+- **C.** segitiga
+- **D.** bintang
 
-## 66. Sulit
+**Kunci: B.** Awalnya lingkaran-segitiga-persegi. Setelah dipindahkan menjadi segitiga-persegi-lingkaran. Dibalik menjadi lingkaran-persegi-segitiga, persegi tetap di tengah.
 
-Segitiga satu lebih banyak daripada lingkaran. Jumlah kedua bentuk 3. Berapa lingkarannya?
+## 66. Sulit — ID 6746
 
-A. 1
-B. 0
-C. 2
-D. 3
+Tiga persegi sama besar disusun berjajar satu baris. Di setiap tempat sambungan, dua sisi penuh berimpit. Berapa ruas sepanjang sisi satu persegi yang membentuk tepi luar, jika garis panjang atas dan bawah masing-masing dihitung per persegi kecil?
 
-**Kunci: A.** Jika lingkaran 1, segitiga 2; jumlahnya 1+2=3.
+- **A.** 8
+- **B.** 6
+- **C.** 10
+- **D.** 12
 
-## 67. Sulit
+**Kunci: A.** Di atas tiga ruas, di bawah tiga, dan di ujung kiri serta kanan masing-masing satu. Total delapan ruas.
 
-1 segi empat tidak bertumpuk. Berapa sisi yang tampak seluruhnya?
+## 67. Sulit — ID 6748
 
-A. 3
-B. 5
-C. 6
-D. 4
+Tiga kubus kecil sama besar disusun menumpuk lurus. Satu muka penuh setiap kubus yang bertetangga saling menempel. Berapa permukaan persegi kecil yang dapat dicat dari luar, termasuk bagian paling bawah?
 
-**Kunci: D.** Tiap segi empat punya empat sisi; 1×4=4.
+- **A.** 12
+- **B.** 16
+- **C.** 18
+- **D.** 14
 
-## 68. Sulit
+**Kunci: D.** Tiga kubus terpisah punya 18 muka. Dua sambungan menutup masing-masing dua muka, sehingga tersisa 18 − 4 = 14.
 
-Benda dadu paling cocok dimodelkan dengan bangun ruang ...
+## 68. Sulit — ID 6750
 
-A. tabung
-B. bola
-C. kubus
-D. balok
+Di dalam kotak ada satu kubus, satu bola, satu kerucut, dan satu tabung. Rina mengambil semua bangun yang punya permukaan datar berbentuk lingkaran. Dari yang tersisa, ia mengambil bangun yang tidak punya permukaan lengkung. Bangun apa yang masih di kotak?
 
-**Kunci: C.** Dadu paling dekat dengan bangun kubus.
+- **A.** kubus
+- **B.** kerucut
+- **C.** bola
+- **D.** tabung
 
-## 69. Sulit
+**Kunci: C.** Kerucut dan tabung diambil lebih dahulu karena beralas bundar. Kubus diambil berikutnya karena seluruh mukanya datar. Tinggal bola.
 
-Ada 2 lingkaran dan dua segitiga. Satu bentuk ditutup. Berapa yang masih terlihat?
+## 69. Sulit — ID 6752
 
-A. 5
-B. 3
-C. 2
-D. 4
+Empat persegi kecil disusun sebagai persegi besar berisi dua baris dan dua kolom. Persegi kecil sudut kanan atas dihilangkan. Berapa banyak pojok batas luar bangun yang tersisa, termasuk pojok lekukan ke dalam?
 
-**Kunci: B.** Seluruhnya 2+2=4; setelah satu ditutup, terlihat 4-1=3.
+- **A.** 4
+- **B.** 6
+- **C.** 5
+- **D.** 8
 
-## 70. Sulit
+**Kunci: B.** Ketiga persegi membentuk huruf L. Mengikuti garis batas luarnya, ada enam tempat berbelok, termasuk pojok pada lekukan yang masuk.
 
+## 70. Sulit — ID 6754
 
 
-![Ilustrasi soal](gambar/ditinjau-070-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-070-1.png)
 
-Bentuk pertama muncul lagi pada posisi ketiga. Bentuk yang sama seperti posisi kedua adalah ...
 
-A. segi empat
-B. lingkaran
-C. segitiga
-D. bintang
+Buang segitiga paling kanan, kemudian taruh lingkaran di tempat kosong tadi. Setelah itu tukarkan bentuk paling kiri dengan bentuk tengah. Dari kiri, urutan bentuk menjadi ...
 
-**Kunci: A.** Susunan bergantian dua bentuk; setelah bentuk pertama, bentuk kedua yang lain muncul lagi.
+- **A.** persegi, segitiga, lingkaran
+- **B.** segitiga, persegi, lingkaran
+- **C.** persegi, lingkaran, segitiga
+- **D.** lingkaran, segitiga, persegi
 
-## 71. Sulit
+**Kunci: A.** Awalnya segitiga-persegi-segitiga. Penggantian terakhir memberi segitiga-persegi-lingkaran. Tukar dua yang pertama sehingga persegi-segitiga-lingkaran.
 
-Jumlah sisi dari beberapa segi empat terpisah adalah 8. Berapa banyak segi empatnya?
+## 71. Sulit — ID 6756
 
-A. 1
-B. 3
-C. 4
-D. 2
+Empat persegi kecil disusun membentuk persegi besar dengan dua baris dua kolom. Buat satu garis gunting lurus tepat pada batas dua baris, dari kiri ke kanan. Apa dua bentuk hasil guntingan?
 
-**Kunci: D.** Setiap segi empat memiliki 4 sisi. 8 sisi membentuk 2 kelompok empat.
+- **A.** dua persegi kecil
+- **B.** dua segitiga
+- **C.** satu persegi dan satu persegi panjang
+- **D.** dua persegi panjang yang sama besar
 
-## 72. Sulit
+**Kunci: D.** Setiap bagian terdiri atas dua persegi kecil berdampingan. Kedua bagian adalah persegi panjang yang sama besar.
 
-Bangun ruang yang paling cocok untuk model kotak sepatu adalah ...
+## 72. Sulit — ID 6758
 
-A. tabung
-B. bola
-C. balok
-D. kubus
+Dua persegi sama besar disusun berjajar dan satu persegi lagi ditambahkan tepat di atas persegi kiri. Agar gabungan berbentuk persegi besar, di mana persegi keempat harus ditambahkan?
 
-**Kunci: C.** Benda kotak sepatu paling mendekati bentuk balok.
+- **A.** tepat di kanan persegi kanan
+- **B.** tepat di bawah persegi kiri
+- **C.** tepat di atas persegi kanan
+- **D.** tepat di kiri persegi kiri
 
-## 73. Sulit
+**Kunci: C.** Susunannya sudah mengisi kiri bawah, kanan bawah, dan kiri atas. Satu-satunya tempat kosong dalam persegi dua kali dua adalah kanan atas.
 
+## 73. Sulit — ID 6760
 
 
-![Ilustrasi soal](gambar/ditinjau-073-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-073-1.png)
 
-Jika urutan gambar dibaca dari kanan ke kiri, bentuk paling kiri adalah ...
 
-A. bintang
-B. lingkaran
-C. segitiga
-D. segi empat
+Pilih satu bentuk dari gambar untuk disalin. Letakkan salinannya di kanan sehingga lingkaran tepat diapit dua bentuk bersisi empat. Bentuk mana yang perlu disalin?
 
-**Kunci: B.** Urutan semula segitiga, segi empat, lingkaran; saat dibalik bentuk paling kiri menjadi lingkaran.
+- **A.** lingkaran
+- **B.** persegi
+- **C.** segitiga
+- **D.** tidak ada pilihan yang cocok
 
-## 74. Sulit
+**Kunci: B.** Urutan awal segitiga-persegi-lingkaran. Kanan lingkaran masih kosong. Menambah persegi membuat lingkaran berada tepat di antara dua persegi.
 
-Segitiga satu lebih banyak daripada lingkaran. Jumlah kedua bentuk 5. Berapa lingkarannya?
+## 74. Sulit — ID 6762
 
-A. 2
-B. 1
-C. 3
-D. 4
+Tersedia enam batang sama panjang. Raka memakai tiga batang untuk membuat satu segitiga, lalu ingin membuat segitiga kedua di sebelah segitiga pertama dengan memakai satu sisi penuh sebagai sisi bersama. Berapa batang tersisa jika kedua segitiga memakai sisi bersama yang sama?
 
-**Kunci: A.** Jika lingkaran 2, segitiga 3; jumlahnya 2+3=5.
+- **A.** 1
+- **B.** 0
+- **C.** 2
+- **D.** 3
 
-## 75. Sulit
+**Kunci: A.** Tiga batang untuk segitiga pertama. Segitiga kedua hanya perlu dua tambahan karena satu sisi dipakai bersama. Lima batang terpakai, satu tersisa.
 
-2 segi empat tidak bertumpuk. Berapa sisi yang tampak seluruhnya?
+## 75. Sulit — ID 6764
 
-A. 7
-B. 9
-C. 10
-D. 8
+Empat kubus kecil sama besar disusun dalam dua tumpukan. Tiap tumpukan berisi dua kubus, dan keduanya berdampingan tepat sejajar. Jika dilihat tepat dari atas, berapa permukaan kubus bagian atas yang terlihat?
 
-**Kunci: D.** Tiap segi empat punya empat sisi; 2×4=8.
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-## 76. Sulit
+**Kunci: D.** Kubus bawah tertutup oleh kubus di atasnya. Setiap tumpukan memperlihatkan satu muka atas; dua tumpukan memperlihatkan dua muka.
 
-Benda kotak paling cocok dimodelkan dengan bangun ruang ...
+## 76. Sulit — ID 6766
 
-A. tabung
-B. bola
-C. balok
-D. kubus
+Ada tiga kotak beralas berbeda: segitiga, persegi, dan lingkaran. Setiap tutup dapat dipasang pada kotak dengan bentuk alas yang sama, tetapi tidak pada bentuk lain. Tersedia dua tutup persegi dan satu tutup lingkaran. Setelah memasang tutup sebanyak mungkin, apa yang tersisa?
 
-**Kunci: C.** Kotak paling dekat dengan bangun balok.
+- **A.** satu kotak persegi dan satu tutup lingkaran
+- **B.** satu kotak lingkaran dan satu tutup persegi
+- **C.** satu kotak segitiga dan satu tutup persegi
+- **D.** satu kotak segitiga dan satu tutup lingkaran
 
-## 77. Sulit
+**Kunci: C.** Pasang tutup persegi pada kotak persegi dan tutup lingkaran pada kotak lingkaran. Kotak segitiga tidak memiliki tutup, dan satu tutup persegi berlebih.
 
-Ada 3 lingkaran dan dua segitiga. Satu bentuk ditutup. Berapa yang masih terlihat?
+## 77. Sulit — ID 6768
 
-A. 6
-B. 4
-C. 3
-D. 5
+Mira menggambar persegi panjang yang tersusun dari enam persegi sama besar dalam dua baris, tiap baris tiga. Ia ingin membuat persegi tanpa menggeser potongan, hanya menghilangkan satu kolom penuh. Berapa persegi kecil harus dihilangkan?
 
-**Kunci: B.** Seluruhnya 3+2=5; setelah satu ditutup, terlihat 5-1=4.
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-## 78. Sulit
+**Kunci: B.** Satu kolom berisi dua persegi. Sisanya empat persegi membentuk dua baris dua kolom.
 
+## 78. Sulit — ID 6770
 
 
-![Ilustrasi soal](gambar/ditinjau-078-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-078-1.png)
 
-Bentuk pertama muncul lagi pada posisi ketiga. Bentuk yang sama seperti posisi kedua adalah ...
 
-A. lingkaran
-B. segitiga
-C. segi empat
-D. bintang
+Ambil bentuk yang tidak memiliki pojok. Tambahkan satu salinan bentuk paling kiri pada sisi kanan. Berapa jumlah pojok dari semua potongan yang kini tersisa jika dihitung terpisah?
 
-**Kunci: A.** Susunan bergantian dua bentuk; setelah bentuk pertama, bentuk kedua yang lain muncul lagi.
+- **A.** 12
+- **B.** 8
+- **C.** 10
+- **D.** 16
 
-## 79. Sulit
+**Kunci: A.** Lingkaran diambil. Dua persegi tetap ada dan ditambah satu persegi lagi. Tiga persegi masing-masing mempunyai empat pojok, jumlahnya dua belas.
 
-Jumlah sisi dari beberapa segi empat terpisah adalah 12. Berapa banyak segi empatnya?
+## 79. Sulit — ID 6772
 
-A. 2
-B. 4
-C. 5
-D. 3
+Gambar persegi berada tepat di atas lingkaran. Gambar segitiga berada tepat di kanan lingkaran. Jika persegi dan segitiga bertukar tempat, apa yang berada tepat di atas lingkaran?
 
-**Kunci: D.** Setiap segi empat memiliki 4 sisi. 12 sisi membentuk 3 kelompok empat.
+- **A.** persegi
+- **B.** lingkaran
+- **C.** tidak ada
+- **D.** segitiga
 
-## 80. Sulit
+**Kunci: D.** Persegi semula di atas. Setelah pertukaran, segitiga menempati tempat tersebut.
 
-Bangun ruang yang paling cocok untuk model kaleng adalah ...
+## 80. Sulit — ID 6774
 
-A. balok
-B. bola
-C. tabung
-D. kubus
+Sebuah kubus dan kerucut masing-masing ditekan pada plastisin yang rata memakai satu permukaan datarnya. Bekas bidang kubus dan bekas alas kerucut yang terbentuk berturut-turut adalah ...
 
-**Kunci: C.** Benda kaleng paling mendekati bentuk tabung.
+- **A.** persegi dan segitiga
+- **B.** lingkaran dan persegi
+- **C.** persegi dan lingkaran
+- **D.** lingkaran dan segitiga
 
-## 81. Sulit
+**Kunci: C.** Muka kubus persegi. Alas kerucut berbentuk lingkaran.
 
+## 81. Sulit — ID 6776
 
 
-![Ilustrasi soal](gambar/ditinjau-081-1.png)
 
+![Gambar bentuk dan posisi](gambar/ditinjau-081-1.png)
 
-Jika urutan gambar dibaca dari kanan ke kiri, bentuk paling kiri adalah ...
 
-A. bintang
-B. segitiga
-C. lingkaran
-D. segi empat
+Susun ulang ketiga bentuk agar bentuk yang tidak memiliki pojok berada di kiri dan bentuk dengan pojok terbanyak berada di kanan. Bentuk apa harus menempati tengah?
 
-**Kunci: B.** Urutan semula segi empat, lingkaran, segitiga; saat dibalik bentuk paling kiri menjadi segitiga.
+- **A.** persegi
+- **B.** segitiga
+- **C.** lingkaran
+- **D.** bintang
 
-## 82. Sulit
+**Kunci: B.** Lingkaran punya nol pojok, persegi empat dan segitiga tiga. Maka lingkaran di kiri dan persegi di kanan; segitiga di tengah.
 
-Segitiga satu lebih banyak daripada lingkaran. Jumlah kedua bentuk 7. Berapa lingkarannya?
+## 82. Sulit — ID 6778
 
-A. 3
-B. 2
-C. 4
-D. 5
+Satu kertas persegi dilipat tepat menjadi dua bagian sama besar sehingga dua sisi yang berhadapan bertumpuk. Lalu kertas dibuka dan digunting mengikuti garis lipat. Dua potongan itu berbentuk ...
 
-**Kunci: A.** Jika lingkaran 3, segitiga 4; jumlahnya 3+4=7.
+- **A.** dua persegi panjang yang bukan persegi
+- **B.** dua segitiga
+- **C.** dua lingkaran
+- **D.** dua persegi yang sama dengan semula
 
-## 83. Sulit
+**Kunci: A.** Lipatan menghubungkan titik tengah dua sisi berhadapan, sehingga tiap potongan selebar separuh sisi awal dan sepanjang sisi awal.
 
-3 segi empat tidak bertumpuk. Berapa sisi yang tampak seluruhnya?
+## 83. Sulit — ID 6780
 
-A. 11
-B. 13
-C. 14
-D. 12
+Dua persegi kecil dijajarkan satu baris dan satu persegi ditambahkan di atas yang kiri. Garis batas tiap persegi kecil digambar. Berapa sisi kecil yang menjadi garis pemisah di bagian dalam gabungan, bukan garis tepi luarnya?
 
-**Kunci: D.** Tiap segi empat punya empat sisi; 3×4=12.
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-## 84. Sulit
+**Kunci: D.** Ada satu sambungan kiri bawah dengan kanan bawah, dan satu sambungan kiri bawah dengan kiri atas. Keduanya merupakan garis dalam.
 
-Benda kaleng paling cocok dimodelkan dengan bangun ruang ...
+## 84. Sulit — ID 6782
 
-A. balok
-B. bola
-C. tabung
-D. kubus
+Ada empat tempat membentuk dua baris dua kolom. Bintang ada di kiri atas, lingkaran di kanan bawah, segitiga tepat di bawah bintang. Di mana persegi harus diletakkan untuk mengisi tempat kosong?
 
-**Kunci: C.** Kaleng paling dekat dengan bangun tabung.
+- **A.** kiri atas
+- **B.** kiri bawah
+- **C.** kanan atas
+- **D.** kanan bawah
 
-## 85. Sulit
+**Kunci: C.** Tiga tempat terisi kiri atas, kanan bawah, dan kiri bawah. Yang kosong kanan atas.
 
-Ada 4 lingkaran dan dua segitiga. Satu bentuk ditutup. Berapa yang masih terlihat?
+## 85. Sulit — ID 6784
 
-A. 7
-B. 5
-C. 4
-D. 6
+Empat kubus mainan sama besar membentuk satu baris lurus, tanpa tumpang tindih. Jika satu kubus pada ujung kiri dipindah ke atas kubus ujung kanan, berapa tempat berbeda yang masih ditempati kubus jika dilihat tepat dari atas?
 
-**Kunci: B.** Seluruhnya 4+2=6; setelah satu ditutup, terlihat 6-1=5.
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 5
 
-## 86. Sulit
+**Kunci: B.** Kubus yang dipindahkan tidak lagi menempati dasar baru. Dasar tersisa tiga tempat; dari atas tampak tiga tumpukan.
 
-Mira menyusun 3 kartu: lingkaran di kiri persegi, dan segitiga di kanan persegi. Jika urutan dibalik, bentuk di tengah adalah ...
+## 86. Sulit — ID 66514
 
-A. tidak ada
-B. persegi
-C. lingkaran
-D. segitiga
+Lia punya dua segitiga dan dua persegi yang tidak saling menutupi. Ia menukar satu segitiga miliknya dengan persegi milik temannya. Apa perubahan jumlah seluruh pojok potongan Lia?
 
-**Kunci: B.** Urutan semula lingkaran-persegi-segitiga. Setelah dibalik menjadi segitiga-persegi-lingkaran, persegi tetap di tengah.
+- **A.** berkurang satu
+- **B.** bertambah satu
+- **C.** bertambah empat
+- **D.** tetap
 
-## 87. Sulit
+**Kunci: B.** Satu segitiga mempunyai tiga pojok, satu persegi mempunyai empat. Pertukaran mengganti tiga dengan empat sehingga total bertambah satu.
 
-Jumlah sisi dari beberapa segi empat terpisah adalah 16. Berapa banyak segi empatnya?
+## 87. Sulit — ID 6786
 
-A. 3
-B. 5
-C. 6
-D. 4
+Dua lingkaran dan satu segitiga disusun sebaris. Satu lingkaran berada tepat di kanan segitiga. Lingkaran lain tidak boleh berada di kanan segitiga. Susunan yang memenuhi adalah ...
 
-**Kunci: D.** Setiap segi empat memiliki 4 sisi. 16 sisi membentuk 4 kelompok empat.
+- **A.** segitiga, lingkaran, lingkaran
+- **B.** lingkaran, lingkaran, segitiga
+- **C.** segitiga, segitiga, lingkaran
+- **D.** lingkaran, segitiga, lingkaran
 
-## 88. Sulit
+**Kunci: D.** Agar tepat satu lingkaran ada di kanan segitiga, satu lagi harus di kiri. Segitiga berada di tengah.
 
-Bangun ruang yang paling cocok untuk model bola adalah ...
+## 88. Sulit — ID 6788
 
-A. balok
-B. tabung
-C. bola
-D. kubus
+Persegi digunting dari satu pojok ke pojok yang berhadapan. Kedua segitiga hasilnya kemudian dihitung pojoknya secara terpisah. Berapa lebih banyak jumlah pojok kedua potongan dibandingkan jumlah pojok persegi semula?
 
-**Kunci: C.** Benda bola paling mendekati bentuk bola.
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-## 89. Sulit
+**Kunci: C.** Dua segitiga mempunyai enam pojok jika dihitung terpisah. Persegi semula empat. Perbedaannya dua.
 
-Dua persegi kertas yang sama besar diletakkan berdampingan, sisi penuh bertemu tanpa tumpang tindih. Bentuk luar gabungannya adalah ...
+## 89. Sulit — ID 66516
 
-A. lingkaran
-B. persegi panjang
-C. persegi yang sama besar dengan satu kertas
-D. segitiga
+Dua persegi panjang sama besar, masing-masing tersusun dari dua persegi kecil. Seseorang ingin menggabungkan keduanya menjadi persegi besar dengan menyatukan satu sisi penuh dari tiap potongan. Sisi mana harus dipertemukan?
 
-**Kunci: B.** Dua persegi yang disambung sepanjang satu sisi membentuk persegi panjang dengan panjang dua kali sisi persegi.
+- **A.** dua sisi pendek
+- **B.** dua sisi panjang
+- **C.** sisi pendek dan sisi panjang
+- **D.** dua pojok saja
 
-## 90. Sulit
+**Kunci: B.** Jika sisi panjang bertemu, terbentuk dua baris yang masing-masing memiliki dua persegi kecil. Itu membentuk persegi besar.
 
-Segitiga satu lebih banyak daripada lingkaran. Jumlah kedua bentuk 9. Berapa lingkarannya?
+## 90. Sulit — ID 6790
 
-A. 4
-B. 3
-C. 5
-D. 6
+Empat bangun terdiri dari satu bola, satu kerucut, satu kubus, dan satu balok bukan kubus. Susun dua bangun agar dua permukaan datar bersentuhan, boleh hanya sebagian muka. Kedua permukaan yang bersentuhan harus berbentuk segi empat. Pasangan mana yang mungkin?
 
-**Kunci: A.** Jika lingkaran 4, segitiga 5; jumlahnya 4+5=9.
+- **A.** kubus dan balok
+- **B.** kubus dan bola
+- **C.** kerucut dan balok
+- **D.** bola dan kerucut
 
-## 91. Sulit
+**Kunci: A.** Bola tidak memiliki muka datar. Muka datar kerucut berupa lingkaran, bukan segi empat. Kubus dan balok memiliki muka segi empat.
 
-4 segi empat tidak bertumpuk. Berapa sisi yang tampak seluruhnya?
+## 91. Sulit — ID 6792
 
-A. 15
-B. 17
-C. 18
-D. 16
+Ada bentuk segitiga, segi empat, segilima dan lingkaran, masing-masing satu. Ambil dua bentuk dengan sisi lurus. Jumlah sisi kedua bentuk tepat delapan. Bentuk mana yang harus dipilih?
 
-**Kunci: D.** Tiap segi empat punya empat sisi; 4×4=16.
+- **A.** segitiga dan segi empat
+- **B.** segi empat dan segilima
+- **C.** lingkaran dan segilima
+- **D.** segitiga dan segilima
 
-## 92. Sulit
+**Kunci: D.** Segitiga mempunyai tiga sisi, segilima lima. Tiga ditambah lima menjadi delapan.
 
-Benda bola paling cocok dimodelkan dengan bangun ruang ...
+## 92. Sulit — ID 6794
 
-A. balok
-B. tabung
-C. bola
-D. kubus
+Ada empat gambar di empat pojok kertas: lingkaran kiri atas, persegi kanan atas, segitiga kanan bawah, dan bintang kiri bawah. Kertas diputar setengah putaran sehingga bagian atas menjadi bawah dan kiri menjadi kanan. Bentuk apa kini di kiri atas?
 
-**Kunci: C.** Bola paling dekat dengan bangun bola.
+- **A.** lingkaran
+- **B.** persegi
+- **C.** segitiga
+- **D.** bintang
 
-## 93. Sulit
+**Kunci: C.** Setengah putaran menukar pojok kiri atas dengan kanan bawah. Segitiga pindah ke kiri atas.
 
-Ada 5 lingkaran dan dua segitiga. Satu bentuk ditutup. Berapa yang masih terlihat?
+## 93. Sulit — ID 6796
 
-A. 8
-B. 6
-C. 5
-D. 7
+Empat persegi kecil berjajar satu baris. Satu persegi harus diangkat. Agar sisanya masih satu persegi panjang utuh tanpa celah, ada berapa pilihan tempat persegi yang dapat diangkat?
 
-**Kunci: B.** Seluruhnya 5+2=7; setelah satu ditutup, terlihat 7-1=6.
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-## 94. Sulit
+**Kunci: B.** Mengangkat persegi ujung kiri atau ujung kanan menyisakan tiga persegi yang berdampingan. Mengangkat salah satu dari dua persegi tengah meninggalkan celah.
 
-Dari 4 kartu, ada 2 lingkaran, 1 persegi, dan 1 segitiga. Semua kartu yang memiliki sisi lurus diambil. Berapa kartu yang tersisa?
+## 94. Sulit — ID 66518
 
-A. 3
-B. 2
-C. 1
-D. 4
+Ada enam persegi kecil sama besar. Semuanya disusun sebagai persegi panjang penuh, dua baris dengan tiga persegi per baris. Jika ingin memperbesar menjadi persegi dengan tetap menggunakan susunan tersebut, berapa tambahan persegi kecil paling sedikit yang dibutuhkan?
 
-**Kunci: B.** Persegi dan segitiga diambil karena bersisi lurus. Dua lingkaran tidak diambil sehingga tersisa dua kartu.
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-## 95. Sulit
+**Kunci: B.** Persegi panjang sudah memiliki lebar tiga persegi dan tinggi dua. Persegi besar terkecil yang dapat memuatnya mempunyai tiga baris dan tiga kolom. Tambahkan satu baris berisi tiga.
 
-Jumlah sisi dari beberapa segi empat terpisah adalah 20. Berapa banyak segi empatnya?
+## 95. Sulit — ID 6798
 
-A. 4
-B. 6
-C. 7
-D. 5
+Pada papan 2 baris dan 2 kolom, ada empat persegi kecil. Rina ingin membagi papan menjadi dua bagian, masing-masing terdiri dari dua persegi kecil yang bersentuhan sepanjang sisi. Ada berapa cara membaginya dengan satu garis lurus pada sambungan persegi?
 
-**Kunci: D.** Setiap segi empat memiliki 4 sisi. 20 sisi membentuk 5 kelompok empat.
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-## 96. Sulit
+**Kunci: D.** Satu cara memakai garis mendatar di tengah, menghasilkan dua baris. Cara lain memakai garis tegak di tengah, menghasilkan dua kolom. Garis miring tidak memisahkan persegi kecil secara utuh.
 
-Bangun ruang yang paling cocok untuk model corong adalah ...
+## 96. Sulit — ID 6800
 
-A. balok
-B. tabung
-C. kerucut
-D. kubus
+Empat kubus kecil sama besar disusun satu lapis membentuk dua baris dan dua kolom. Berapa muka persegi kecil yang tertutup karena saling bersentuhan?
 
-**Kunci: C.** Benda corong paling mendekati bentuk kerucut.
+- **A.** 4
+- **B.** 6
+- **C.** 8
+- **D.** 10
 
-## 97. Sulit
+**Kunci: C.** Ada satu sambungan untuk tiap baris, serta dua sambungan antara baris. Jumlah empat sambungan. Masing-masing menutupi dua muka, jadi delapan.
 
-Satu persegi dan satu segitiga dihitung terpisah. Raka berkata jumlah sisinya 8. Berapa seharusnya?
+## 97. Sulit — ID 66520
 
-A. 9
-B. 7
-C. 6
-D. 5
+Sebuah persegi dipotong menjadi dua segitiga sama besar melalui sebuah diagonal. Kedua segitiga diletakkan terpisah. Satu dari segitiga itu dipotong lagi dari sebuah pojok ke tengah sisi di hadapannya. Berapa potongan segitiga yang sekarang ada?
 
-**Kunci: B.** Persegi mempunyai empat sisi dan segitiga mempunyai tiga sisi. Jumlahnya 4 + 3 = 7, bukan delapan.
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 5
 
-## 98. Sulit
+**Kunci: B.** Awalnya dua segitiga. Satu dipisah lagi menjadi dua, sedangkan lainnya tetap utuh; jadi total tiga.
 
-Segitiga satu lebih banyak daripada lingkaran. Jumlah kedua bentuk 11. Berapa lingkarannya?
+## 98. Sulit — ID 6802
 
-A. 5
-B. 4
-C. 6
-D. 7
+Ada empat kartu berbaris: lingkaran, persegi, segitiga, bintang, masing-masing satu. Bintang tepat di kanan persegi. Lingkaran tidak di ujung. Segitiga ada di paling kiri. Kartu apa di paling kanan?
 
-**Kunci: A.** Jika lingkaran 5, segitiga 6; jumlahnya 5+6=11.
+- **A.** bintang
+- **B.** lingkaran
+- **C.** segitiga
+- **D.** persegi
 
-## 99. Sulit
+**Kunci: A.** Segitiga mengisi tempat pertama. Jika persegi-bintang mengisi tempat kedua dan ketiga, lingkaran berada di ujung, melanggar aturan. Maka lingkaran kedua, persegi ketiga, bintang keempat.
 
-5 segi empat tidak bertumpuk. Berapa sisi yang tampak seluruhnya?
+## 99. Sulit — ID 6804
 
-A. 19
-B. 18
-C. 17
-D. 20
+Dua potongan kertas dibuat dengan memotong persegi sepanjang satu garis dari pojok ke pojok yang berhadapan. Saat kedua segitiga disambung lagi pada garis potong tanpa tumpang tindih sehingga kembali menjadi persegi, berapa sisi bekas potongan yang tidak lagi menjadi bagian garis batas luar?
 
-**Kunci: D.** Tiap segi empat punya empat sisi; 5×4=20.
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-## 100. Sulit
+**Kunci: D.** Setiap segitiga memiliki satu sisi bekas potongan diagonal. Ketika kedua sisi itu disatukan, keduanya berada di bagian dalam, bukan batas luar.
 
-Benda corong paling cocok dimodelkan dengan bangun ruang ...
+## 100. Sulit — ID 6806
 
-A. balok
-B. tabung
-C. kerucut
-D. kubus
+Lima persegi kecil sama besar disusun seperti tanda tambah: satu di tengah, masing-masing satu tepat di atas, bawah, kiri, dan kanan, dengan sisi penuh bersentuhan. Berapa ruas sepanjang satu sisi persegi kecil terdapat di batas luar?
 
-**Kunci: C.** Corong paling dekat dengan bangun kerucut.
+- **A.** 8
+- **B.** 10
+- **C.** 12
+- **D.** 16
+
+**Kunci: C.** Lima persegi terpisah memiliki 20 sisi kecil. Empat sambungan dengan persegi tengah menghilangkan dua sisi dari batas luar per sambungan. Hasilnya 20 − 8 = 12 ruas.

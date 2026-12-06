@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "ee72617d5aa0df31c0f5f371a2109f31670edf47bb16f948b754500193f24056",
+  "scope": "Separate semantic rereading of all40 difficult items; temporal relations, conversation adjacency, frequency, referents, exceptions, conditions, causal versus sequential language, clock and duration calculations. Manual reasoned checks, not empirical Olympiad calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 32162,
+      "key": "B",
+      "answer": "breakfast–pack bag–put on shoes–leave",
+      "reason": "The three after relations are breakfast<pack, pack<shoes, shoes<leave. A linear order is forced."
+    },
+    {
+      "number": 62,
+      "id": 32164,
+      "key": "C",
+      "answer": "Biasanya membaca sesudah makan malam; hari ini membaca sebelum makan malam dan kelas musik sesudahnya.",
+      "reason": "Usually gives normal pattern after dinner. Today Monday changes reading to before dinner, keeps music after dinner."
+    },
+    {
+      "number": 63,
+      "id": 32166,
+      "key": "A",
+      "answer": "lunch–help Aunt–read–rest",
+      "reason": "Constraints lunch<read, help<read, read<rest. Lunch vs help unspecified; only presented order fulfills all three."
+    },
+    {
+      "number": 64,
+      "id": 32168,
+      "key": "C",
+      "answer": "I draw after choosing my pencils. I finish drawing before tidying the desk.",
+      "reason": "Original choose<draw and finish drawing<tidy. Correct revision changes grammatical orientation but preserves both inequalities."
+    },
+    {
+      "number": 65,
+      "id": 32170,
+      "key": "A",
+      "answer": "Bayu. Before dan after mengacu pada waktu makan masing-masing.",
+      "reason": "Compare actual reading times 17:30 and18:30; Bayu is an hour earlier despite his reading being after his own dinner."
+    },
+    {
+      "number": 66,
+      "id": 32172,
+      "key": "D",
+      "answer": "What time do you start reading? Where do you help your uncle?",
+      "reason": "Known day Saturday, person uncle, help before reading. Missing start time plus location of help."
+    },
+    {
+      "number": 67,
+      "id": 32174,
+      "key": "B",
+      "answer": "Reading at three; homework at four; dinner at six.",
+      "reason": "Only reading changes five→three. Sort by3,4,6; other two pairings remain."
+    },
+    {
+      "number": 68,
+      "id": 32176,
+      "key": "B",
+      "answer": "make paper shapes, not draw",
+      "reason": "Except Tuesday excludes drawing that day. Tuesday's named substitute is make paper shapes, not cancellation or all days."
+    },
+    {
+      "number": 69,
+      "id": 32178,
+      "key": "C",
+      "answer": "Rina washes; her brother dries, then puts the cups away.",
+      "reason": "First-person I Rina washes; brother dries objects referred by them=cups; before putting them away gives dry<store."
+    },
+    {
+      "number": 70,
+      "id": 32180,
+      "key": "D",
+      "answer": "read at home",
+      "reason": "Rain makes first conditional true, dry condition false despite homework done. Choose reading not outdoor play."
+    },
+    {
+      "number": 71,
+      "id": 32182,
+      "key": "B",
+      "answer": "urutan sarapan dan berangkat terbalik; dua jenis kegiatan tetap sama",
+      "reason": "Before breakfast<leave, after leave<breakfast. Same I and same two activities, changed relation."
+    },
+    {
+      "number": 72,
+      "id": 32184,
+      "key": "A",
+      "answer": "pack the bag–read–go to bed",
+      "reason": "Read image A/read, B/pack, C/bed. Swap first two meanings; A,B,C positions unchanged."
+    },
+    {
+      "number": 73,
+      "id": 32186,
+      "key": "A",
+      "answer": "Tuesday: draw, then read; Monday reading stays.",
+      "reason": "Move Thursday reading to Tuesday after drawing, retain Monday. Do not cancel Monday or reverse Tuesday order."
+    },
+    {
+      "number": 74,
+      "id": 32188,
+      "key": "A",
+      "answer": "Lani packs at night and checks in the morning; Dito packs in the morning and checks before leaving.",
+      "reason": "Lani pack/night, check/morning; Dito pack/morning, check/before leaving. Four facts preserved."
+    },
+    {
+      "number": 75,
+      "id": 32190,
+      "key": "A",
+      "answer": "I let the lunch box dry before filling it.",
+      "reason": "Referent it is box, not lunch/bag. Wash<dry<fill<place in bag."
+    },
+    {
+      "number": 76,
+      "id": 32192,
+      "key": "C",
+      "answer": "Urutan kejadian berubah menjadi klaim sebab, padahal belum ada bukti menggambar membuat jam berbunyi.",
+      "reason": "After that states a temporal relation; Because of that would assert causality not entailed by two sequential events."
+    },
+    {
+      "number": 77,
+      "id": 32194,
+      "key": "D",
+      "answer": "Membaca di perpustakaan dahulu, lalu menggambar bersama saudara di ruang seni; jam tepat belum disebut.",
+      "reason": "Read at library, draw at art room with brother, after reading. No actual clock time given."
+    },
+    {
+      "number": 78,
+      "id": 32196,
+      "key": "A",
+      "answer": "Membantu di perpustakaan sebelum membaca; jam kegiatan belum diketahui.",
+      "reason": "Those days includes Tuesday; helping at library precedes read; no start time."
+    },
+    {
+      "number": 79,
+      "id": 32198,
+      "key": "D",
+      "answer": "Lina tidies her desk before reading and puts her books away after reading.",
+      "reason": "Original facts tidy<read<put away. Both temporal markers reversed in draft, restore both without moving subjects/actions."
+    },
+    {
+      "number": 80,
+      "id": 32200,
+      "key": "A",
+      "answer": "Selasa: membantu nenek sebelum makan siang, lalu membaca sesudah makan siang",
+      "reason": "Tomorrow relative to Monday Tuesday; help<lunch<read."
+    },
+    {
+      "number": 81,
+      "id": 32202,
+      "key": "A",
+      "answer": "2–3–4–5–6–1",
+      "reason": "Question about activity2 matches read story3, location4 matches library5, time6 matches seven1; prescribed sequence."
+    },
+    {
+      "number": 82,
+      "id": 32204,
+      "key": "A",
+      "answer": "swap get dressed and have breakfast",
+      "reason": "Original middle dress,breakfast; required breakfast,dress; swap two only, preserve wake first and leave last."
+    },
+    {
+      "number": 83,
+      "id": 32206,
+      "key": "D",
+      "answer": "Dina helps her aunt on Friday. They wash the cups.",
+      "reason": "Third person female Dina uses her and third singular helps; we includes aunt+Dina => they; Friday remains."
+    },
+    {
+      "number": 84,
+      "id": 32208,
+      "key": "B",
+      "answer": "pemeriksaan mendahului sekolah, tetapi jam tepatnya belum dapat ditetapkan",
+      "reason": "Before gives order check<school. No school start time or duration known, so no clock estimate."
+    },
+    {
+      "number": 85,
+      "id": 32210,
+      "key": "D",
+      "answer": "Hari ini memilih tempat di dalam dan masih menunggu; belum disebut apakah menggambar sudah dimulai.",
+      "reason": "Rain selects indoors; wait inside reflects current action. Art room not ready doesn't imply outdoor switching or completed drawing."
+    },
+    {
+      "number": 86,
+      "id": 32212,
+      "key": "B",
+      "answer": "klaim menjadi selalu membaca sebelum tidur; penggantian kata belum membuktikan perubahan rutinitas nyata",
+      "reason": "Sometimes occasional, always universal. Editing language expands claim but no additional real-world observation."
+    },
+    {
+      "number": 87,
+      "id": 32214,
+      "key": "C",
+      "answer": "Keduanya menyatakan tiba di rumah sebelum makan siang.",
+      "reason": "First get home then lunch implies home<lunch; have lunch after get home same relation."
+    },
+    {
+      "number": 88,
+      "id": 32216,
+      "key": "C",
+      "answer": "kunjungan biasanya Sabtu; pekan ini Jumat menggantikannya dan Sabtu di rumah",
+      "reason": "Instead plus this week means substitute Friday for Saturday within current week. Normal pattern unchanged for other weeks."
+    },
+    {
+      "number": 89,
+      "id": 32218,
+      "key": "B",
+      "answer": "B only",
+      "reason": "Clock cards show A3pm,B5pm,C7pm; strict after4 and before6 includes only5."
+    },
+    {
+      "number": 90,
+      "id": 32220,
+      "key": "B",
+      "answer": "Rafi reads after dinner on the two recorded days.",
+      "reason": "Only observations Monday and Tuesday support after-dinner on those days. No evidence for all or none other days."
+    },
+    {
+      "number": 91,
+      "id": 32222,
+      "key": "D",
+      "answer": "use cup–wash cup–put cup on shelf",
+      "reason": "Cup is antecedent of every it; use before wash, wash before put on shelf."
+    },
+    {
+      "number": 92,
+      "id": 32224,
+      "key": "C",
+      "answer": "terbangun pukul 6, beranjak dari tempat tidur pukul 6.10, lalu mencuci muka",
+      "reason": "Illustration eyes open still in bed at6 versus upright out at6.10. Stated wash face after get up."
+    },
+    {
+      "number": 93,
+      "id": 32226,
+      "key": "A",
+      "answer": "read–pack book–put pencil case in–close bag",
+      "reason": "Constraints read<pack<close, pencilcase<close. No extra requirement pencilcase relative to read."
+    },
+    {
+      "number": 94,
+      "id": 32228,
+      "key": "D",
+      "answer": "angka jam sama, tetapi bagian hari berbeda sehingga bukan waktu yang sama",
+      "reason": "7 morning vs7 evening = distinct portions of day; no dates given for chronological day order."
+    },
+    {
+      "number": 95,
+      "id": 32230,
+      "key": "A",
+      "answer": "pemeriksaan telah selesai, tetapi syarat memajang belum terpenuhi",
+      "reason": "Check completed known, partner not completed. Do not display before partner finishes means condition still false."
+    },
+    {
+      "number": 96,
+      "id": 32232,
+      "key": "C",
+      "answer": "membaca direncanakan sesudah makan malam, tetapi belum dimulai pada catatan itu",
+      "reason": "Planned after dinner; actual dinner done and reading not yet started. Plan alone is not completion evidence."
+    },
+    {
+      "number": 97,
+      "id": 32234,
+      "key": "B",
+      "answer": "B–C–A",
+      "reason": "B supplies lunch, C after lunch wash plate, A after that put clean plate away. Antecedent sequence fixed."
+    },
+    {
+      "number": 98,
+      "id": 32236,
+      "key": "C",
+      "answer": "Where do you do homework? When do you do homework?",
+      "reason": "At home location and after lunch timing; no duration, menu, or other person."
+    },
+    {
+      "number": 99,
+      "id": 32238,
+      "key": "C",
+      "answer": "Tidak bermain sebelum tugas; bila bermain, kegiatan itu tidak mendahului tugas.",
+      "reason": "Negative before constrains permitted temporal relation only, not assertion play must happen or never occurs."
+    },
+    {
+      "number": 100,
+      "id": 32240,
+      "key": "C",
+      "answer": "draw 3.30–3.40; read 3.40–3.55; finish by 4.00",
+      "reason": "Start15:30+10=15:40; immediate reading+15=15:55; <=16:00. Remaining five minutes allowed, no changed order."
+    }
+  ]
+}

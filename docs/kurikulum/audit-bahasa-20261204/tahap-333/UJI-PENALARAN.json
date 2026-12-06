@@ -1,0 +1,1026 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 15,
+  "unique_recordings": 20,
+  "plan_sha256": "920c6579a3898de46fedb8b0286ba1ce607b71dffb79595fd66412f95ecac85f",
+  "scope": "100 keys reasoned against original scripts and ASR; no claim of human auditory or empirical Olympiad calibration.",
+  "records": [
+    {
+      "number": 1,
+      "id": 71660,
+      "case": 1,
+      "answer": "the school garden",
+      "key": "C",
+      "reason": "Opening identifies school garden and remaining details concern its potted plants.",
+      "story_sha256": "e24123352623d0a8a1925284f52fd66f3028b2758b4f953beaf43864637285e3",
+      "audio_sha256": "5f6441e6fde07733d8115d42097b8d35cd4f3aa703649176ec68511255df0f54"
+    },
+    {
+      "number": 2,
+      "id": 71662,
+      "case": 1,
+      "answer": "beans",
+      "key": "D",
+      "reason": "The named plant is beans, grown in small pots.",
+      "story_sha256": "e24123352623d0a8a1925284f52fd66f3028b2758b4f953beaf43864637285e3",
+      "audio_sha256": "5f6441e6fde07733d8115d42097b8d35cd4f3aa703649176ec68511255df0f54"
+    },
+    {
+      "number": 3,
+      "id": 71664,
+      "case": 1,
+      "answer": "Tuesday",
+      "key": "A",
+      "reason": "The group checks the pots on Tuesday, not the other days offered.",
+      "story_sha256": "e24123352623d0a8a1925284f52fd66f3028b2758b4f953beaf43864637285e3",
+      "audio_sha256": "5f6441e6fde07733d8115d42097b8d35cd4f3aa703649176ec68511255df0f54"
+    },
+    {
+      "number": 4,
+      "id": 71666,
+      "case": 1,
+      "answer": "cards",
+      "key": "C",
+      "reason": "Plant names are written on cards according to the fourth information sentence.",
+      "story_sha256": "e24123352623d0a8a1925284f52fd66f3028b2758b4f953beaf43864637285e3",
+      "audio_sha256": "5f6441e6fde07733d8115d42097b8d35cd4f3aa703649176ec68511255df0f54"
+    },
+    {
+      "number": 5,
+      "id": 71668,
+      "case": 1,
+      "answer": "by thanking the listeners",
+      "key": "D",
+      "reason": "Thank you for listening closes the talk politely.",
+      "story_sha256": "e24123352623d0a8a1925284f52fd66f3028b2758b4f953beaf43864637285e3",
+      "audio_sha256": "5f6441e6fde07733d8115d42097b8d35cd4f3aa703649176ec68511255df0f54"
+    },
+    {
+      "number": 6,
+      "id": 71670,
+      "case": 2,
+      "answer": "a toy cat",
+      "key": "C",
+      "reason": "This is my toy cat specifically identifies the object.",
+      "story_sha256": "1145d3b1181417f5762ea5dba610256f345737294c0b1f432851c4712b3249a7",
+      "audio_sha256": "0c14c1ec75e888c54880b42a90c886df7fd53705e7c999e997e9e52ac85755b7"
+    },
+    {
+      "number": 7,
+      "id": 71672,
+      "case": 2,
+      "answer": "gray and white",
+      "key": "D",
+      "reason": "Gray and white describe the cat; blue describes its separate scarf.",
+      "story_sha256": "1145d3b1181417f5762ea5dba610256f345737294c0b1f432851c4712b3249a7",
+      "audio_sha256": "0c14c1ec75e888c54880b42a90c886df7fd53705e7c999e997e9e52ac85755b7"
+    },
+    {
+      "number": 8,
+      "id": 71674,
+      "case": 2,
+      "answer": "on a shelf in the bedroom",
+      "key": "B",
+      "reason": "Its name is Snow, and its stated storage is a shelf in the bedroom.",
+      "story_sha256": "1145d3b1181417f5762ea5dba610256f345737294c0b1f432851c4712b3249a7",
+      "audio_sha256": "0c14c1ec75e888c54880b42a90c886df7fd53705e7c999e997e9e52ac85755b7"
+    },
+    {
+      "number": 9,
+      "id": 71676,
+      "case": 2,
+      "answer": "the speaker's sister",
+      "key": "C",
+      "reason": "My sister made the small blue scarf, a distinct contributor.",
+      "story_sha256": "1145d3b1181417f5762ea5dba610256f345737294c0b1f432851c4712b3249a7",
+      "audio_sha256": "0c14c1ec75e888c54880b42a90c886df7fd53705e7c999e997e9e52ac85755b7"
+    },
+    {
+      "number": 10,
+      "id": 71678,
+      "case": 2,
+      "answer": "What is your toy cat's name?",
+      "key": "C",
+      "reason": "Snow answers the question about the toy's name rather than its colour, location or scarf maker.",
+      "story_sha256": "1145d3b1181417f5762ea5dba610256f345737294c0b1f432851c4712b3249a7",
+      "audio_sha256": "0c14c1ec75e888c54880b42a90c886df7fd53705e7c999e997e9e52ac85755b7"
+    },
+    {
+      "number": 11,
+      "id": 71680,
+      "case": 3,
+      "answer": "a paper project",
+      "key": "B",
+      "reason": "The opening describes a paper project on the poster.",
+      "story_sha256": "a0afa8f861ed34f808c957a5ad7fd8378273775b1dd2625a7ff755cdecd0e3f0",
+      "audio_sha256": "d43d167ed31f1987e51b8c6dc76c7d48ce8bd61dfb44a120f77f094679e10969"
+    },
+    {
+      "number": 12,
+      "id": 71682,
+      "case": 3,
+      "answer": "the clean side",
+      "key": "A",
+      "reason": "The clean side of old paper is used for initial drawings.",
+      "story_sha256": "a0afa8f861ed34f808c957a5ad7fd8378273775b1dd2625a7ff755cdecd0e3f0",
+      "audio_sha256": "d43d167ed31f1987e51b8c6dc76c7d48ce8bd61dfb44a120f77f094679e10969"
+    },
+    {
+      "number": 13,
+      "id": 71684,
+      "case": 3,
+      "answer": "drawings",
+      "key": "B",
+      "reason": "The first drawings are the initial work, not the final folder.",
+      "story_sha256": "a0afa8f861ed34f808c957a5ad7fd8378273775b1dd2625a7ff755cdecd0e3f0",
+      "audio_sha256": "d43d167ed31f1987e51b8c6dc76c7d48ce8bd61dfb44a120f77f094679e10969"
+    },
+    {
+      "number": 14,
+      "id": 71686,
+      "case": 3,
+      "answer": "blue",
+      "key": "D",
+      "reason": "The final pictures are kept in a blue folder.",
+      "story_sha256": "a0afa8f861ed34f808c957a5ad7fd8378273775b1dd2625a7ff755cdecd0e3f0",
+      "audio_sha256": "d43d167ed31f1987e51b8c6dc76c7d48ce8bd61dfb44a120f77f094679e10969"
+    },
+    {
+      "number": 15,
+      "id": 71688,
+      "case": 3,
+      "answer": "They work together.",
+      "key": "D",
+      "reason": "The speaker explicitly says picture team and word team work together.",
+      "story_sha256": "a0afa8f861ed34f808c957a5ad7fd8378273775b1dd2625a7ff755cdecd0e3f0",
+      "audio_sha256": "d43d167ed31f1987e51b8c6dc76c7d48ce8bd61dfb44a120f77f094679e10969"
+    },
+    {
+      "number": 16,
+      "id": 71690,
+      "case": 4,
+      "answer": "drawing",
+      "key": "D",
+      "reason": "My hobby is drawing names the activity directly.",
+      "story_sha256": "663b14a3abd7e3993add26239528ecad0a2a339cb8713474ef3189ecc0a4dfd8",
+      "audio_sha256": "61d2a51eb8c2f5b5ce5ad0b9b13e3a66b83bc9faef4f54c56e2f6db05cbc21db"
+    },
+    {
+      "number": 17,
+      "id": 71692,
+      "case": 4,
+      "answer": "small houses",
+      "key": "B",
+      "reason": "The speaker often draws small houses after school.",
+      "story_sha256": "663b14a3abd7e3993add26239528ecad0a2a339cb8713474ef3189ecc0a4dfd8",
+      "audio_sha256": "61d2a51eb8c2f5b5ce5ad0b9b13e3a66b83bc9faef4f54c56e2f6db05cbc21db"
+    },
+    {
+      "number": 18,
+      "id": 71694,
+      "case": 4,
+      "answer": "pencils",
+      "key": "C",
+      "reason": "Uses pencils, not paint, makes the contrast explicit.",
+      "story_sha256": "663b14a3abd7e3993add26239528ecad0a2a339cb8713474ef3189ecc0a4dfd8",
+      "audio_sha256": "61d2a51eb8c2f5b5ce5ad0b9b13e3a66b83bc9faef4f54c56e2f6db05cbc21db"
+    },
+    {
+      "number": 19,
+      "id": 71696,
+      "case": 4,
+      "answer": "a cousin",
+      "key": "D",
+      "reason": "Saturday drawing companion is the speaker's cousin.",
+      "story_sha256": "663b14a3abd7e3993add26239528ecad0a2a339cb8713474ef3189ecc0a4dfd8",
+      "audio_sha256": "61d2a51eb8c2f5b5ce5ad0b9b13e3a66b83bc9faef4f54c56e2f6db05cbc21db"
+    },
+    {
+      "number": 20,
+      "id": 71698,
+      "case": 4,
+      "answer": "They show the pictures to each other.",
+      "key": "A",
+      "reason": "We show our pictures to each other means reciprocal showing.",
+      "story_sha256": "663b14a3abd7e3993add26239528ecad0a2a339cb8713474ef3189ecc0a4dfd8",
+      "audio_sha256": "61d2a51eb8c2f5b5ce5ad0b9b13e3a66b83bc9faef4f54c56e2f6db05cbc21db"
+    },
+    {
+      "number": 21,
+      "id": 71700,
+      "case": 5,
+      "answer": "a reading corner",
+      "key": "C",
+      "reason": "The described classroom feature is a reading corner.",
+      "story_sha256": "237d7a10c5fa0337fe95213c60ea3853587923c2e47373773d3306d358b456c0",
+      "audio_sha256": "f3eefc09af0b5197f8f7b90fbe2d15c2685133e532316a40c4c43cad512d0bce"
+    },
+    {
+      "number": 22,
+      "id": 71702,
+      "case": 5,
+      "answer": "near the window",
+      "key": "D",
+      "reason": "The reading corner is located near the window.",
+      "story_sha256": "237d7a10c5fa0337fe95213c60ea3853587923c2e47373773d3306d358b456c0",
+      "audio_sha256": "f3eefc09af0b5197f8f7b90fbe2d15c2685133e532316a40c4c43cad512d0bce"
+    },
+    {
+      "number": 23,
+      "id": 71704,
+      "case": 5,
+      "answer": "storybooks and animal books",
+      "key": "B",
+      "reason": "Storybooks and animal books are the two mentioned categories.",
+      "story_sha256": "237d7a10c5fa0337fe95213c60ea3853587923c2e47373773d3306d358b456c0",
+      "audio_sha256": "f3eefc09af0b5197f8f7b90fbe2d15c2685133e532316a40c4c43cad512d0bce"
+    },
+    {
+      "number": 24,
+      "id": 71706,
+      "case": 5,
+      "answer": "on Wednesday after lunch",
+      "key": "C",
+      "reason": "Wednesday and after lunch must both be preserved.",
+      "story_sha256": "237d7a10c5fa0337fe95213c60ea3853587923c2e47373773d3306d358b456c0",
+      "audio_sha256": "f3eefc09af0b5197f8f7b90fbe2d15c2685133e532316a40c4c43cad512d0bce"
+    },
+    {
+      "number": 25,
+      "id": 71708,
+      "case": 5,
+      "answer": "return it to the right box",
+      "key": "B",
+      "reason": "The speaker says to return each book to the right box when finished.",
+      "story_sha256": "237d7a10c5fa0337fe95213c60ea3853587923c2e47373773d3306d358b456c0",
+      "audio_sha256": "f3eefc09af0b5197f8f7b90fbe2d15c2685133e532316a40c4c43cad512d0bce"
+    },
+    {
+      "number": 26,
+      "id": 71710,
+      "case": 6,
+      "answer": "a lunch poster",
+      "key": "B",
+      "reason": "The object introduced is a lunch poster.",
+      "story_sha256": "8d7e247b99650ed81e7b928a350d03a8ac51f02cac7e5d6a1dd2f14e67d52683",
+      "audio_sha256": "457004b9c95154e1c0dbf59186475d493efd67369010c0966a1216fc7011cd16"
+    },
+    {
+      "number": 27,
+      "id": 71712,
+      "case": 6,
+      "answer": "a banana",
+      "key": "C",
+      "reason": "Banana is the fruit among the four foods named on the poster.",
+      "story_sha256": "8d7e247b99650ed81e7b928a350d03a8ac51f02cac7e5d6a1dd2f14e67d52683",
+      "audio_sha256": "457004b9c95154e1c0dbf59186475d493efd67369010c0966a1216fc7011cd16"
+    },
+    {
+      "number": 28,
+      "id": 71714,
+      "case": 6,
+      "answer": "a cup of water",
+      "key": "A",
+      "reason": "Cup of water is drawn beside the plate.",
+      "story_sha256": "8d7e247b99650ed81e7b928a350d03a8ac51f02cac7e5d6a1dd2f14e67d52683",
+      "audio_sha256": "457004b9c95154e1c0dbf59186475d493efd67369010c0966a1216fc7011cd16"
+    },
+    {
+      "number": 29,
+      "id": 71716,
+      "case": 6,
+      "answer": "the cup",
+      "key": "B",
+      "reason": "The friend helped draw the cup, not all parts of the poster.",
+      "story_sha256": "8d7e247b99650ed81e7b928a350d03a8ac51f02cac7e5d6a1dd2f14e67d52683",
+      "audio_sha256": "457004b9c95154e1c0dbf59186475d493efd67369010c0966a1216fc7011cd16"
+    },
+    {
+      "number": 30,
+      "id": 71718,
+      "case": 6,
+      "answer": "Enjoy your lunch.",
+      "key": "C",
+      "reason": "The large printed words are quoted as Enjoy your lunch.",
+      "story_sha256": "8d7e247b99650ed81e7b928a350d03a8ac51f02cac7e5d6a1dd2f14e67d52683",
+      "audio_sha256": "457004b9c95154e1c0dbf59186475d493efd67369010c0966a1216fc7011cd16"
+    },
+    {
+      "number": 31,
+      "id": 71720,
+      "case": 7,
+      "answer": "in the hall",
+      "key": "B",
+      "reason": "If it rains, the alternative meeting place is hall.",
+      "story_sha256": "3244a3ca7090e72ad39035d1b11c212199aa17f2e34ba7bcc0101cc82e2dc320",
+      "audio_sha256": "0c3a72759a454865ece44ecb4012c2ede7b73be98b9053ca1596bcf658776ea9"
+    },
+    {
+      "number": 32,
+      "id": 71722,
+      "case": 7,
+      "answer": "ten o'clock",
+      "key": "B",
+      "reason": "At the same time preserves the announced ten o'clock meeting.",
+      "story_sha256": "3244a3ca7090e72ad39035d1b11c212199aa17f2e34ba7bcc0101cc82e2dc320",
+      "audio_sha256": "0c3a72759a454865ece44ecb4012c2ede7b73be98b9053ca1596bcf658776ea9"
+    },
+    {
+      "number": 33,
+      "id": 71724,
+      "case": 7,
+      "answer": "Friday at ten: garden, or hall if it rains.",
+      "key": "C",
+      "reason": "Friday at ten is fixed; garden normally, hall in rain.",
+      "story_sha256": "3244a3ca7090e72ad39035d1b11c212199aa17f2e34ba7bcc0101cc82e2dc320",
+      "audio_sha256": "0c3a72759a454865ece44ecb4012c2ede7b73be98b9053ca1596bcf658776ea9"
+    },
+    {
+      "number": 34,
+      "id": 71726,
+      "case": 7,
+      "answer": "after everyone sits down",
+      "key": "A",
+      "reason": "The game is explained only after everyone sits down.",
+      "story_sha256": "3244a3ca7090e72ad39035d1b11c212199aa17f2e34ba7bcc0101cc82e2dc320",
+      "audio_sha256": "0c3a72759a454865ece44ecb4012c2ede7b73be98b9053ca1596bcf658776ea9"
+    },
+    {
+      "number": 35,
+      "id": 71728,
+      "case": 7,
+      "answer": "How long will the meeting last?",
+      "key": "A",
+      "reason": "Duration is not stated, while meeting day, rain location and item to bring are.",
+      "story_sha256": "3244a3ca7090e72ad39035d1b11c212199aa17f2e34ba7bcc0101cc82e2dc320",
+      "audio_sha256": "0c3a72759a454865ece44ecb4012c2ede7b73be98b9053ca1596bcf658776ea9"
+    },
+    {
+      "number": 36,
+      "id": 71730,
+      "case": 8,
+      "answer": "in the lost-and-found box",
+      "key": "A",
+      "reason": "The cap was under a chair initially, then put in the lost-and-found box.",
+      "story_sha256": "8b804320f2acf5b0917ab4215cfae449a3a1953df2e2793861c8f0dfbfaabb82",
+      "audio_sha256": "c289e0cb4b24e2c1766554c0d9b8f0a36d0206f129d9bd21a745b256032bfbf5"
+    },
+    {
+      "number": 37,
+      "id": 71732,
+      "case": 8,
+      "answer": "The cap went from under a chair into the box, which is beside the office door.",
+      "key": "B",
+      "reason": "Original cap location under chair, current cap inside box, box beside office door.",
+      "story_sha256": "8b804320f2acf5b0917ab4215cfae449a3a1953df2e2793861c8f0dfbfaabb82",
+      "audio_sha256": "c289e0cb4b24e2c1766554c0d9b8f0a36d0206f129d9bd21a745b256032bfbf5"
+    },
+    {
+      "number": 38,
+      "id": 71734,
+      "case": 8,
+      "answer": "ask the teacher",
+      "key": "A",
+      "reason": "Ask the teacher before taking anything is the explicit instruction.",
+      "story_sha256": "8b804320f2acf5b0917ab4215cfae449a3a1953df2e2793861c8f0dfbfaabb82",
+      "audio_sha256": "c289e0cb4b24e2c1766554c0d9b8f0a36d0206f129d9bd21a745b256032bfbf5"
+    },
+    {
+      "number": 39,
+      "id": 71736,
+      "case": 8,
+      "answer": "to introduce the lost-and-found box and tell pupils how to use it",
+      "key": "A",
+      "reason": "The talk introduces the lost-and-found box and its use with a cap example.",
+      "story_sha256": "8b804320f2acf5b0917ab4215cfae449a3a1953df2e2793861c8f0dfbfaabb82",
+      "audio_sha256": "c289e0cb4b24e2c1766554c0d9b8f0a36d0206f129d9bd21a745b256032bfbf5"
+    },
+    {
+      "number": 40,
+      "id": 71738,
+      "case": 8,
+      "answer": "a place for items that have been found after someone lost them",
+      "key": "D",
+      "reason": "The example illustrates recovering a lost item and holding it for the owner.",
+      "story_sha256": "8b804320f2acf5b0917ab4215cfae449a3a1953df2e2793861c8f0dfbfaabb82",
+      "audio_sha256": "c289e0cb4b24e2c1766554c0d9b8f0a36d0206f129d9bd21a745b256032bfbf5"
+    },
+    {
+      "number": 41,
+      "id": 71740,
+      "case": 9,
+      "answer": "Ben",
+      "key": "A",
+      "reason": "Ben made the picture, while the speaker reads the poster.",
+      "story_sha256": "9995064186c2cf1c58e05a34a7ae4d3ed2104ac285bc96c867f2358d9c01be09",
+      "audio_sha256": "22c3eae0e95d64cd5feaa3275026d26a5948d3db42a469a8a9a1e0d41163087d"
+    },
+    {
+      "number": 42,
+      "id": 71742,
+      "case": 9,
+      "answer": "She checked the words with the teacher.",
+      "key": "A",
+      "reason": "Anna checked the words with the teacher; medium ASR confirms checked.",
+      "story_sha256": "9995064186c2cf1c58e05a34a7ae4d3ed2104ac285bc96c867f2358d9c01be09",
+      "audio_sha256": "22c3eae0e95d64cd5feaa3275026d26a5948d3db42a469a8a9a1e0d41163087d"
+    },
+    {
+      "number": 43,
+      "id": 71744,
+      "case": 9,
+      "answer": "Ben: picture; Anna: word check; speaker: reading.",
+      "key": "B",
+      "reason": "Keep picture maker, checker and reader separate, not all credited to reader.",
+      "story_sha256": "9995064186c2cf1c58e05a34a7ae4d3ed2104ac285bc96c867f2358d9c01be09",
+      "audio_sha256": "22c3eae0e95d64cd5feaa3275026d26a5948d3db42a469a8a9a1e0d41163087d"
+    },
+    {
+      "number": 44,
+      "id": 71746,
+      "case": 9,
+      "answer": "Reading the poster does not mean the speaker made every part.",
+      "key": "C",
+      "reason": "The conclusion explicitly denies that reading means making every part.",
+      "story_sha256": "9995064186c2cf1c58e05a34a7ae4d3ed2104ac285bc96c867f2358d9c01be09",
+      "audio_sha256": "22c3eae0e95d64cd5feaa3275026d26a5948d3db42a469a8a9a1e0d41163087d"
+    },
+    {
+      "number": 45,
+      "id": 71748,
+      "case": 9,
+      "answer": "How did Ben, Anna and the speaker help with the poster?",
+      "key": "A",
+      "reason": "A question about distribution of contributions stays relevant to the poster talk.",
+      "story_sha256": "9995064186c2cf1c58e05a34a7ae4d3ed2104ac285bc96c867f2358d9c01be09",
+      "audio_sha256": "22c3eae0e95d64cd5feaa3275026d26a5948d3db42a469a8a9a1e0d41163087d"
+    },
+    {
+      "number": 46,
+      "id": 71750,
+      "case": 10,
+      "answer": "Monday: 6 cm; Friday: 9 cm.",
+      "key": "C",
+      "reason": "Monday six centimetres, Friday nine, same plant and measuring mark.",
+      "story_sha256": "d73847ea901a94346cb215840bdd7d943948a6da0e84ff326480114d9fa98f63",
+      "audio_sha256": "c9b4f4103ccad8f293a691e0415b1f498f9d0459c5a497ad0b189d963e172bfd"
+    },
+    {
+      "number": 47,
+      "id": 71752,
+      "case": 10,
+      "answer": "three centimetres",
+      "key": "C",
+      "reason": "Nine minus six gives three centimetres of measured difference.",
+      "story_sha256": "d73847ea901a94346cb215840bdd7d943948a6da0e84ff326480114d9fa98f63",
+      "audio_sha256": "c9b4f4103ccad8f293a691e0415b1f498f9d0459c5a497ad0b189d963e172bfd",
+      "bounded_arithmetic_or_structure": "3"
+    },
+    {
+      "number": 48,
+      "id": 71754,
+      "case": 10,
+      "answer": "It makes the two height readings more comparable.",
+      "key": "B",
+      "reason": "Using the same reference point supports comparison, not an inference about daily rate.",
+      "story_sha256": "d73847ea901a94346cb215840bdd7d943948a6da0e84ff326480114d9fa98f63",
+      "audio_sha256": "c9b4f4103ccad8f293a691e0415b1f498f9d0459c5a497ad0b189d963e172bfd"
+    },
+    {
+      "number": 49,
+      "id": 71756,
+      "case": 10,
+      "answer": "This bean plant was taller on Friday than on Monday.",
+      "key": "C",
+      "reason": "Only this plant was shown taller at Friday measurement, no general all-plants claim.",
+      "story_sha256": "d73847ea901a94346cb215840bdd7d943948a6da0e84ff326480114d9fa98f63",
+      "audio_sha256": "c9b4f4103ccad8f293a691e0415b1f498f9d0459c5a497ad0b189d963e172bfd"
+    },
+    {
+      "number": 50,
+      "id": 71758,
+      "case": 10,
+      "answer": "Did you measure any other bean plants on those days?",
+      "key": "D",
+      "reason": "Measuring another plant on same days is the missing evidence for comparison.",
+      "story_sha256": "d73847ea901a94346cb215840bdd7d943948a6da0e84ff326480114d9fa98f63",
+      "audio_sha256": "c9b4f4103ccad8f293a691e0415b1f498f9d0459c5a497ad0b189d963e172bfd"
+    },
+    {
+      "number": 51,
+      "id": 71760,
+      "case": 11,
+      "answer": "No, the speaker is describing a plan for next week.",
+      "key": "C",
+      "reason": "The speaker identifies a plan for next week rather than describing a completed trip.",
+      "story_sha256": "3c0ff63e1d6711d432ccd4f33e466dde4005ff7e55f70ee76f9c134d4a56ef92",
+      "audio_sha256": "46452384b0563afecac56595acc93b8c6fa9e2e7f8d0f4d4fe60af7f2dff25bc"
+    },
+    {
+      "number": 52,
+      "id": 71762,
+      "case": 11,
+      "answer": "their own lunch and a bottle of water",
+      "key": "D",
+      "reason": "Each person brings a personal lunch and one bottle of water.",
+      "story_sha256": "3c0ff63e1d6711d432ccd4f33e466dde4005ff7e55f70ee76f9c134d4a56ef92",
+      "audio_sha256": "46452384b0563afecac56595acc93b8c6fa9e2e7f8d0f4d4fe60af7f2dff25bc"
+    },
+    {
+      "number": 53,
+      "id": 71764,
+      "case": 11,
+      "answer": "at the school gate",
+      "key": "B",
+      "reason": "The named meeting place is the school gate.",
+      "story_sha256": "3c0ff63e1d6711d432ccd4f33e466dde4005ff7e55f70ee76f9c134d4a56ef92",
+      "audio_sha256": "46452384b0563afecac56595acc93b8c6fa9e2e7f8d0f4d4fe60af7f2dff25bc"
+    },
+    {
+      "number": 54,
+      "id": 71766,
+      "case": 11,
+      "answer": "check the place",
+      "key": "B",
+      "reason": "The teacher will check the place before departure.",
+      "story_sha256": "3c0ff63e1d6711d432ccd4f33e466dde4005ff7e55f70ee76f9c134d4a56ef92",
+      "audio_sha256": "46452384b0563afecac56595acc93b8c6fa9e2e7f8d0f4d4fe60af7f2dff25bc"
+    },
+    {
+      "number": 55,
+      "id": 71768,
+      "case": 11,
+      "answer": "Our Picnic Plan for Next Week",
+      "key": "B",
+      "reason": "Title must retain future plan status and picnic topic, rather than past report.",
+      "story_sha256": "3c0ff63e1d6711d432ccd4f33e466dde4005ff7e55f70ee76f9c134d4a56ef92",
+      "audio_sha256": "46452384b0563afecac56595acc93b8c6fa9e2e7f8d0f4d4fe60af7f2dff25bc"
+    },
+    {
+      "number": 56,
+      "id": 71770,
+      "case": 12,
+      "answer": "the size of the words",
+      "key": "C",
+      "reason": "The issue is small words for back row; picture large and date/place correct.",
+      "story_sha256": "d7faa3a54c57dd30b2b4a1d6f05d08c85b0f4d161615e24ea36c470598e65629",
+      "audio_sha256": "2b044320379a5c539725e73d58c1ff116992a31bc52a6f7d3687ed669fe2b046"
+    },
+    {
+      "number": 57,
+      "id": 71772,
+      "case": 12,
+      "answer": "the readability of the words",
+      "key": "B",
+      "reason": "Revision aims to make words readable from the back row, not alter factual content.",
+      "story_sha256": "d7faa3a54c57dd30b2b4a1d6f05d08c85b0f4d161615e24ea36c470598e65629",
+      "audio_sha256": "2b044320379a5c539725e73d58c1ff116992a31bc52a6f7d3687ed669fe2b046"
+    },
+    {
+      "number": 58,
+      "id": 71774,
+      "case": 12,
+      "answer": "Make the words bigger; keep the date and place as they are.",
+      "key": "B",
+      "reason": "Enlarge words and preserve date and place explicitly already correct.",
+      "story_sha256": "d7faa3a54c57dd30b2b4a1d6f05d08c85b0f4d161615e24ea36c470598e65629",
+      "audio_sha256": "2b044320379a5c539725e73d58c1ff116992a31bc52a6f7d3687ed669fe2b046"
+    },
+    {
+      "number": 59,
+      "id": 71776,
+      "case": 12,
+      "answer": "It is an early version that still needs a revision.",
+      "key": "C",
+      "reason": "First version is an early draft with an announced future revision.",
+      "story_sha256": "d7faa3a54c57dd30b2b4a1d6f05d08c85b0f4d161615e24ea36c470598e65629",
+      "audio_sha256": "2b044320379a5c539725e73d58c1ff116992a31bc52a6f7d3687ed669fe2b046"
+    },
+    {
+      "number": 60,
+      "id": 71778,
+      "case": 12,
+      "answer": "Ask pupils at the back if they can read the words now.",
+      "key": "C",
+      "reason": "Check readability from the back row targets the stated defect.",
+      "story_sha256": "d7faa3a54c57dd30b2b4a1d6f05d08c85b0f4d161615e24ea36c470598e65629",
+      "audio_sha256": "2b044320379a5c539725e73d58c1ff116992a31bc52a6f7d3687ed669fe2b046"
+    },
+    {
+      "number": 61,
+      "id": 71780,
+      "case": 13,
+      "answer": "Table by the window; book box by the door; return books as before.",
+      "key": "D",
+      "reason": "New table by window, box still by door, return rule unchanged.",
+      "story_sha256": "08b40f32b68e6441fdeaa2f484fc28e41c3df7bb05b5fbb41090be27a8edf72c",
+      "audio_sha256": "b6c80b953dabe90a71e785b994a674e59259331357b7cecb5c9b3012e00c1bb5"
+    },
+    {
+      "number": 62,
+      "id": 71782,
+      "case": 13,
+      "answer": "Change the reading table's location to beside the window.",
+      "key": "D",
+      "reason": "Only the outdated table location needs correction; the other two details already valid.",
+      "story_sha256": "08b40f32b68e6441fdeaa2f484fc28e41c3df7bb05b5fbb41090be27a8edf72c",
+      "audio_sha256": "b6c80b953dabe90a71e785b994a674e59259331357b7cecb5c9b3012e00c1bb5"
+    },
+    {
+      "number": 63,
+      "id": 71784,
+      "case": 13,
+      "answer": "Reading table: window; book box: shelf; keep the return rule.",
+      "key": "A",
+      "reason": "Additional hypothetical box move changes only box to shelf; table by window and rule persist.",
+      "story_sha256": "08b40f32b68e6441fdeaa2f484fc28e41c3df7bb05b5fbb41090be27a8edf72c",
+      "audio_sha256": "b6c80b953dabe90a71e785b994a674e59259331357b7cecb5c9b3012e00c1bb5"
+    },
+    {
+      "number": 64,
+      "id": 71786,
+      "case": 13,
+      "answer": "The table has moved to the window, not the door. The box is still beside the door, and the return rule has not changed.",
+      "key": "B",
+      "reason": "A correct message to old-map user revises table location and preserves box location and rule.",
+      "story_sha256": "08b40f32b68e6441fdeaa2f484fc28e41c3df7bb05b5fbb41090be27a8edf72c",
+      "audio_sha256": "b6c80b953dabe90a71e785b994a674e59259331357b7cecb5c9b3012e00c1bb5"
+    },
+    {
+      "number": 65,
+      "id": 71788,
+      "case": 13,
+      "answer": "How many chairs are at the table now?",
+      "key": "B",
+      "reason": "Chair count is not given; it is needed to assess seating for six.",
+      "story_sha256": "08b40f32b68e6441fdeaa2f484fc28e41c3df7bb05b5fbb41090be27a8edf72c",
+      "audio_sha256": "b6c80b953dabe90a71e785b994a674e59259331357b7cecb5c9b3012e00c1bb5"
+    },
+    {
+      "number": 66,
+      "id": 71790,
+      "case": 14,
+      "answer": "six",
+      "key": "D",
+      "reason": "Four photographed at ten and two newly joined at eleven give six mentioned unique pupils.",
+      "story_sha256": "37b2603dbbbbc8ff69b2e3e704a5757408c85ebbe88b5b3ada55f529253d6722",
+      "audio_sha256": "d42ce00071affdc3071c48c6187b4447208dbcfa648a9103709ee37a80976637",
+      "bounded_arithmetic_or_structure": "6"
+    },
+    {
+      "number": 67,
+      "id": 71792,
+      "case": 14,
+      "answer": "five",
+      "key": "B",
+      "reason": "Explicit one departure and two arrivals with others staying yields four minus one plus two equals five.",
+      "story_sha256": "37b2603dbbbbc8ff69b2e3e704a5757408c85ebbe88b5b3ada55f529253d6722",
+      "audio_sha256": "d42ce00071affdc3071c48c6187b4447208dbcfa648a9103709ee37a80976637",
+      "bounded_arithmetic_or_structure": "5"
+    },
+    {
+      "number": 68,
+      "id": 71794,
+      "case": 14,
+      "answer": "Four pupils in our ten o'clock photo; two more joined at eleven.",
+      "key": "C",
+      "reason": "The four in the earlier photo and two later arrivals must be reported separately.",
+      "story_sha256": "37b2603dbbbbc8ff69b2e3e704a5757408c85ebbe88b5b3ada55f529253d6722",
+      "audio_sha256": "d42ce00071affdc3071c48c6187b4447208dbcfa648a9103709ee37a80976637"
+    },
+    {
+      "number": 69,
+      "id": 71796,
+      "case": 14,
+      "answer": "The photo is from ten, and the talk says two more joined at eleven.",
+      "key": "D",
+      "reason": "One photo at ten cannot represent eleven's arrivals or the full morning.",
+      "story_sha256": "37b2603dbbbbc8ff69b2e3e704a5757408c85ebbe88b5b3ada55f529253d6722",
+      "audio_sha256": "d42ce00071affdc3071c48c6187b4447208dbcfa648a9103709ee37a80976637"
+    },
+    {
+      "number": 70,
+      "id": 71798,
+      "case": 14,
+      "answer": "At least nine different pupils came; the photo still shows only four at ten.",
+      "key": "C",
+      "reason": "Three distinct earlier visitors added to six mentioned gives at least nine, while the old photo remains four.",
+      "story_sha256": "37b2603dbbbbc8ff69b2e3e704a5757408c85ebbe88b5b3ada55f529253d6722",
+      "audio_sha256": "d42ce00071affdc3071c48c6187b4447208dbcfa648a9103709ee37a80976637",
+      "bounded_arithmetic_or_structure": "9"
+    },
+    {
+      "number": 71,
+      "id": 71800,
+      "case": 15,
+      "answer": "three ready, two waiting",
+      "key": "A",
+      "reason": "Five pictures, three checked and ready, two waiting; display only three now.",
+      "story_sha256": "544d1c9e5f931719d9ad2079adf529a2f6ff3902ccc3eca4e8def39bee42da68",
+      "audio_sha256": "11d91f658676a754dd4687c7c3306ac602a75e227a306d3fc07d5587e23b069a"
+    },
+    {
+      "number": 72,
+      "id": 71802,
+      "case": 15,
+      "answer": "four ready, one waiting; five cards in all",
+      "key": "A",
+      "reason": "One waiting card becomes approved, so ready four and waiting one, total five.",
+      "story_sha256": "544d1c9e5f931719d9ad2079adf529a2f6ff3902ccc3eca4e8def39bee42da68",
+      "audio_sha256": "11d91f658676a754dd4687c7c3306ac602a75e227a306d3fc07d5587e23b069a",
+      "bounded_arithmetic_or_structure": "(4, 1, 5)"
+    },
+    {
+      "number": 73,
+      "id": 71804,
+      "case": 15,
+      "answer": "Keep only the three checked cards in the ready box; place the other two in the waiting box.",
+      "key": "C",
+      "reason": "Only checked cards go into ready box; pictures alone do not satisfy status.",
+      "story_sha256": "544d1c9e5f931719d9ad2079adf529a2f6ff3902ccc3eca4e8def39bee42da68",
+      "audio_sha256": "11d91f658676a754dd4687c7c3306ac602a75e227a306d3fc07d5587e23b069a"
+    },
+    {
+      "number": 74,
+      "id": 71806,
+      "case": 15,
+      "answer": "seven cards with pictures; three ready, four waiting",
+      "key": "D",
+      "reason": "New two pictured but unchecked increase total to seven and waiting to four while ready remains three.",
+      "story_sha256": "544d1c9e5f931719d9ad2079adf529a2f6ff3902ccc3eca4e8def39bee42da68",
+      "audio_sha256": "11d91f658676a754dd4687c7c3306ac602a75e227a306d3fc07d5587e23b069a",
+      "bounded_arithmetic_or_structure": "(7, 3, 4)"
+    },
+    {
+      "number": 75,
+      "id": 71808,
+      "case": 15,
+      "answer": "The teacher has finished checking and approved both remaining cards, and all three earlier ready cards remain ready.",
+      "key": "D",
+      "reason": "All five ready requires approval of remaining two plus unchanged earlier three.",
+      "story_sha256": "544d1c9e5f931719d9ad2079adf529a2f6ff3902ccc3eca4e8def39bee42da68",
+      "audio_sha256": "11d91f658676a754dd4687c7c3306ac602a75e227a306d3fc07d5587e23b069a"
+    },
+    {
+      "number": 76,
+      "id": 71810,
+      "case": 16,
+      "answer": "Rose reads; Tom holds the poster.",
+      "key": "C",
+      "reason": "Rose and Tom are available and have known reader/holder skills respectively; Alex is unavailable.",
+      "story_sha256": "a9f20140f5506e140d51ae2f08354dd25fc67319704a6db74ad1139e80913cc2",
+      "audio_sha256": "3cebcd90c71d4c2ae745a1a47972b80258595f93b1eda87147095df35de59a70"
+    },
+    {
+      "number": 77,
+      "id": 71812,
+      "case": 16,
+      "answer": "three",
+      "key": "D",
+      "reason": "Possible ordered pairs from known skills are Alex–Tom, Rose–Alex, Rose–Tom; same person excluded.",
+      "story_sha256": "a9f20140f5506e140d51ae2f08354dd25fc67319704a6db74ad1139e80913cc2",
+      "audio_sha256": "3cebcd90c71d4c2ae745a1a47972b80258595f93b1eda87147095df35de59a70",
+      "bounded_arithmetic_or_structure": "[('Alex', 'Tom'), ('Rose', 'Alex'), ('Rose', 'Tom')]"
+    },
+    {
+      "number": 78,
+      "id": 71814,
+      "case": 16,
+      "answer": "Rose reads, Alex holds.",
+      "key": "D",
+      "reason": "With Tom unavailable, Rose reads and Alex holds, using separate known abilities.",
+      "story_sha256": "a9f20140f5506e140d51ae2f08354dd25fc67319704a6db74ad1139e80913cc2",
+      "audio_sha256": "3cebcd90c71d4c2ae745a1a47972b80258595f93b1eda87147095df35de59a70",
+      "bounded_arithmetic_or_structure": "[('Rose', 'Alex')]"
+    },
+    {
+      "number": 79,
+      "id": 71816,
+      "case": 16,
+      "answer": "Tom, are you ready to hold the poster now?",
+      "key": "D",
+      "reason": "Tom's skill is known but readiness not yet confirmed; ask about the specific current job.",
+      "story_sha256": "a9f20140f5506e140d51ae2f08354dd25fc67319704a6db74ad1139e80913cc2",
+      "audio_sha256": "3cebcd90c71d4c2ae745a1a47972b80258595f93b1eda87147095df35de59a70"
+    },
+    {
+      "number": 80,
+      "id": 71818,
+      "case": 16,
+      "answer": "First: Rose reads, Tom holds. Second: Rose reads, Alex holds.",
+      "key": "D",
+      "reason": "First event Rose/Tom; second Rose/Alex; ability alone does not establish performance.",
+      "story_sha256": "a9f20140f5506e140d51ae2f08354dd25fc67319704a6db74ad1139e80913cc2",
+      "audio_sha256": "3cebcd90c71d4c2ae745a1a47972b80258595f93b1eda87147095df35de59a70"
+    },
+    {
+      "number": 81,
+      "id": 71820,
+      "case": 17,
+      "answer": "nine twenty-five",
+      "key": "D",
+      "reason": "Start 9:30 minus five minutes at 9:25, after room opens 9:20.",
+      "story_sha256": "03b8bf8cf6a1be383373ce4f8c1a55f443f696b2285ab673bceb0064a3066b4a",
+      "audio_sha256": "96378dd0c1b79da3de8377f35e5c03ab51906425cc9e2e5dee683d07f5baab97",
+      "bounded_arithmetic_or_structure": "565"
+    },
+    {
+      "number": 82,
+      "id": 71822,
+      "case": 17,
+      "answer": "Even starting at 9:26, we would finish at 9:31, one minute too late.",
+      "key": "B",
+      "reason": "New earliest entry 9:26 plus full five minutes = 9:31, which misses 9:30.",
+      "story_sha256": "03b8bf8cf6a1be383373ce4f8c1a55f443f696b2285ab673bceb0064a3066b4a",
+      "audio_sha256": "96378dd0c1b79da3de8377f35e5c03ab51906425cc9e2e5dee683d07f5baab97",
+      "bounded_arithmetic_or_structure": "571"
+    },
+    {
+      "number": 83,
+      "id": 71824,
+      "case": 17,
+      "answer": "Begin setup at 9:23, finish it at 9:28, then check until 9:30.",
+      "key": "B",
+      "reason": "Serial setup plus label check totals seven minutes, start 9:23 is latest feasible.",
+      "story_sha256": "03b8bf8cf6a1be383373ce4f8c1a55f443f696b2285ab673bceb0064a3066b4a",
+      "audio_sha256": "96378dd0c1b79da3de8377f35e5c03ab51906425cc9e2e5dee683d07f5baab97",
+      "bounded_arithmetic_or_structure": "563"
+    },
+    {
+      "number": 84,
+      "id": 71826,
+      "case": 17,
+      "answer": "five minutes; it is not part of the talk",
+      "key": "A",
+      "reason": "Setup finished 9:25, talk begins 9:30, five-minute wait; setup is expressly not talk.",
+      "story_sha256": "03b8bf8cf6a1be383373ce4f8c1a55f443f696b2285ab673bceb0064a3066b4a",
+      "audio_sha256": "96378dd0c1b79da3de8377f35e5c03ab51906425cc9e2e5dee683d07f5baab97",
+      "bounded_arithmetic_or_structure": "5"
+    },
+    {
+      "number": 85,
+      "id": 71828,
+      "case": 17,
+      "answer": "How long will the talk last?",
+      "key": "B",
+      "reason": "Only duration of speaking remains unstated to calculate the end.",
+      "story_sha256": "03b8bf8cf6a1be383373ce4f8c1a55f443f696b2285ab673bceb0064a3066b4a",
+      "audio_sha256": "96378dd0c1b79da3de8377f35e5c03ab51906425cc9e2e5dee683d07f5baab97"
+    },
+    {
+      "number": 86,
+      "id": 71830,
+      "case": 18,
+      "answer": "Thursday, two o'clock, hall; bring the same picture card.",
+      "key": "C",
+      "reason": "Only meeting place changes from garden to hall; Thursday, two and same card remain.",
+      "story_sha256": "7c1a36ec4c43f6faecaffa938546ba6ec7855b8b171e15a71df5053a268cf3b8",
+      "audio_sha256": "9555a84fe9f41584f3c1350b1fc82118b5dce4f6a49acb6ca888d353c893ce7c"
+    },
+    {
+      "number": 87,
+      "id": 71832,
+      "case": 18,
+      "answer": "Cara and Dan",
+      "key": "C",
+      "reason": "Cara and Dan know old plan only; the source asks specifically to update those pupils.",
+      "story_sha256": "7c1a36ec4c43f6faecaffa938546ba6ec7855b8b171e15a71df5053a268cf3b8",
+      "audio_sha256": "9555a84fe9f41584f3c1350b1fc82118b5dce4f6a49acb6ca888d353c893ce7c"
+    },
+    {
+      "number": 88,
+      "id": 71834,
+      "case": 18,
+      "answer": "Thursday at three in the hall; bring the same picture card.",
+      "key": "A",
+      "reason": "The hypothetical later time change moves two to three while hall, Thursday and card unchanged.",
+      "story_sha256": "7c1a36ec4c43f6faecaffa938546ba6ec7855b8b171e15a71df5053a268cf3b8",
+      "audio_sha256": "9555a84fe9f41584f3c1350b1fc82118b5dce4f6a49acb6ca888d353c893ce7c"
+    },
+    {
+      "number": 89,
+      "id": 71836,
+      "case": 18,
+      "answer": "three",
+      "key": "C",
+      "reason": "Five old copies minus two corrected leaves three needing the place correction.",
+      "story_sha256": "7c1a36ec4c43f6faecaffa938546ba6ec7855b8b171e15a71df5053a268cf3b8",
+      "audio_sha256": "9555a84fe9f41584f3c1350b1fc82118b5dce4f6a49acb6ca888d353c893ce7c",
+      "bounded_arithmetic_or_structure": "3"
+    },
+    {
+      "number": 90,
+      "id": 71838,
+      "case": 18,
+      "answer": "Three pupils have confirmed the place update; two have not confirmed it yet.",
+      "key": "D",
+      "reason": "Three positive replies establish three confirmations; two without reply remain unknown.",
+      "story_sha256": "7c1a36ec4c43f6faecaffa938546ba6ec7855b8b171e15a71df5053a268cf3b8",
+      "audio_sha256": "9555a84fe9f41584f3c1350b1fc82118b5dce4f6a49acb6ca888d353c893ce7c",
+      "bounded_arithmetic_or_structure": "2"
+    },
+    {
+      "number": 91,
+      "id": 71840,
+      "case": 19,
+      "answer": "Monday plan; school gate; bus time not yet confirmed.",
+      "key": "A",
+      "reason": "Monday is the planned day, school gate meeting place, bus time still unconfirmed.",
+      "story_sha256": "7b7a0e68573b7d18748ec0f0d6a39219fe56b214555555c0dc259165380f7166",
+      "audio_sha256": "cff8fcb80630190b02f492d042f203f7efcf5a74a5ce92151280784d10b1c4cd"
+    },
+    {
+      "number": 92,
+      "id": 71842,
+      "case": 19,
+      "answer": "Keep the Monday plan and school gate, but leave the bus time unconfirmed until the teacher tells us.",
+      "key": "B",
+      "reason": "Usual class start cannot establish bus time, which requires teacher confirmation.",
+      "story_sha256": "7b7a0e68573b7d18748ec0f0d6a39219fe56b214555555c0dc259165380f7166",
+      "audio_sha256": "cff8fcb80630190b02f492d042f203f7efcf5a74a5ce92151280784d10b1c4cd"
+    },
+    {
+      "number": 93,
+      "id": 71844,
+      "case": 19,
+      "answer": "Meet at the school gate at 8:00 on Monday; bus leaves at 8:15.",
+      "key": "D",
+      "reason": "A later confirmed 8:15 departure minus fifteen minutes yields 8:00 meeting at gate Monday.",
+      "story_sha256": "7b7a0e68573b7d18748ec0f0d6a39219fe56b214555555c0dc259165380f7166",
+      "audio_sha256": "cff8fcb80630190b02f492d042f203f7efcf5a74a5ce92151280784d10b1c4cd",
+      "bounded_arithmetic_or_structure": "480"
+    },
+    {
+      "number": 94,
+      "id": 71846,
+      "case": 19,
+      "answer": "The speaker needs to share the confirmed time with the pupils.",
+      "key": "A",
+      "reason": "Teacher confirmation has occurred in scenario, so the next planned sharing step remains.",
+      "story_sha256": "7b7a0e68573b7d18748ec0f0d6a39219fe56b214555555c0dc259165380f7166",
+      "audio_sha256": "cff8fcb80630190b02f492d042f203f7efcf5a74a5ce92151280784d10b1c4cd"
+    },
+    {
+      "number": 95,
+      "id": 71848,
+      "case": 19,
+      "answer": "Monday's Trip Plan — Meeting Place Known, Bus Time to Follow",
+      "key": "D",
+      "reason": "Title identifies current plan and established meeting location while leaving bus time pending.",
+      "story_sha256": "7b7a0e68573b7d18748ec0f0d6a39219fe56b214555555c0dc259165380f7166",
+      "audio_sha256": "cff8fcb80630190b02f492d042f203f7efcf5a74a5ce92151280784d10b1c4cd"
+    },
+    {
+      "number": 96,
+      "id": 71850,
+      "case": 20,
+      "answer": "One visitor said the poster was easy to read; that morning the teacher could read the big words from the back row.",
+      "key": "D",
+      "reason": "One visitor's opinion plus teacher's morning check of big words from back row must remain distinct.",
+      "story_sha256": "c86e3c01d55b6ad29840fb899f2f61b1dec2d96feb7fbeb2ebf7469596fcd328",
+      "audio_sha256": "315653e10c1138656b5f125195f1f3f5857100f839ee7abeda431e929125d3a9"
+    },
+    {
+      "number": 97,
+      "id": 71852,
+      "case": 20,
+      "answer": "The big words were readable from the back row in the morning; at noon two small words were hard to read there.",
+      "key": "B",
+      "reason": "Earlier big-word check and noon difficulty of two small words are different time and item evidence.",
+      "story_sha256": "c86e3c01d55b6ad29840fb899f2f61b1dec2d96feb7fbeb2ebf7469596fcd328",
+      "audio_sha256": "315653e10c1138656b5f125195f1f3f5857100f839ee7abeda431e929125d3a9"
+    },
+    {
+      "number": 98,
+      "id": 71854,
+      "case": 20,
+      "answer": "The talk gives one visitor's comment and a check of big words from one place, not evidence for all people and words.",
+      "key": "B",
+      "reason": "A single visitor and limited teacher check do not warrant every person or word.",
+      "story_sha256": "c86e3c01d55b6ad29840fb899f2f61b1dec2d96feb7fbeb2ebf7469596fcd328",
+      "audio_sha256": "315653e10c1138656b5f125195f1f3f5857100f839ee7abeda431e929125d3a9"
+    },
+    {
+      "number": 99,
+      "id": 71856,
+      "case": 20,
+      "answer": "Ask someone at the last row to read the small words and record the result.",
+      "key": "A",
+      "reason": "The missing condition is readability of small words from last row; a direct check there addresses it.",
+      "story_sha256": "c86e3c01d55b6ad29840fb899f2f61b1dec2d96feb7fbeb2ebf7469596fcd328",
+      "audio_sha256": "315653e10c1138656b5f125195f1f3f5857100f839ee7abeda431e929125d3a9"
+    },
+    {
+      "number": 100,
+      "id": 71858,
+      "case": 20,
+      "answer": "The big words were readable in the morning, and the enlarged words were readable in the teacher's afternoon check from the back row.",
+      "key": "D",
+      "reason": "Morning big-word reading and afternoon teacher reading enlarged words must be separately attributed, not universal.",
+      "story_sha256": "c86e3c01d55b6ad29840fb899f2f61b1dec2d96feb7fbeb2ebf7469596fcd328",
+      "audio_sha256": "315653e10c1138656b5f125195f1f3f5857100f839ee7abeda431e929125d3a9"
+    }
+  ]
+}

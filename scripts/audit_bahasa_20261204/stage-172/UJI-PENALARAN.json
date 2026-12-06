@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: independently enumerate finite paper ordering and comparisons",
+  "plan_sha256": "50f237f10d404bf061969be0928566bdd3b533076b62ea00acad547d9c6397bc",
+  "checks": [
+    {
+      "number": 61,
+      "id": 59962,
+      "key": "A",
+      "answer": "A",
+      "reason": "['DCAB']"
+    },
+    {
+      "number": 62,
+      "id": 59964,
+      "key": "C",
+      "answer": "A",
+      "reason": "['ABCD', 'ACBD']"
+    },
+    {
+      "number": 63,
+      "id": 59966,
+      "key": "B",
+      "answer": "D",
+      "reason": "['CABDE']"
+    },
+    {
+      "number": 64,
+      "id": 59968,
+      "key": "A",
+      "answer": "2 susunan",
+      "reason": "['ABCD', 'CDAB']"
+    },
+    {
+      "number": 65,
+      "id": 59970,
+      "key": "C",
+      "answer": "6 susunan",
+      "reason": "['ABCD', 'ACBD', 'ACDB', 'CABD', 'CADB', 'CDAB']"
+    },
+    {
+      "number": 66,
+      "id": 59972,
+      "key": "A",
+      "answer": "D, A, B, C",
+      "reason": "['DABC']; only listed DABC meets constraints."
+    },
+    {
+      "number": 67,
+      "id": 59974,
+      "key": "C",
+      "answer": "Tidak, titik tengah berada di antara 3 dan 4.",
+      "reason": "Paper midpoint 3.5 is not an integer mark."
+    },
+    {
+      "number": 68,
+      "id": 59976,
+      "key": "D",
+      "answer": "3 langkah",
+      "reason": "Three inverted pairs; adjacent swap changes only one."
+    },
+    {
+      "number": 69,
+      "id": 59978,
+      "key": "B",
+      "answer": "3",
+      "reason": "D passes three symbolic cards by adjacency only."
+    },
+    {
+      "number": 70,
+      "id": 59980,
+      "key": "D",
+      "answer": "2",
+      "reason": "No single remove-and-insert reaches target; DABCE then DAEBC."
+    },
+    {
+      "number": 71,
+      "id": 59982,
+      "key": "B",
+      "answer": "A, D, B, E, C",
+      "reason": "Move C after E; swap B,D."
+    },
+    {
+      "number": 72,
+      "id": 59984,
+      "key": "B",
+      "answer": "Kedua dari kiri, keempat dari kanan",
+      "reason": "Left2−1=1; right5−2=3; positions2 and4."
+    },
+    {
+      "number": 73,
+      "id": 59986,
+      "key": "D",
+      "answer": "5",
+      "reason": "B initially8, intervening4, remove1 add2."
+    },
+    {
+      "number": 74,
+      "id": 59988,
+      "key": "C",
+      "answer": "9",
+      "reason": "T position6 and three to its right; total9."
+    },
+    {
+      "number": 75,
+      "id": 59990,
+      "key": "A",
+      "answer": "B, D, C, A",
+      "reason": "['BDCA']"
+    },
+    {
+      "number": 76,
+      "id": 59992,
+      "key": "D",
+      "answer": "mana lebih berat antara A dan C",
+      "reason": "['DBAC', 'DBCA']"
+    },
+    {
+      "number": 77,
+      "id": 59994,
+      "key": "B",
+      "answer": "B dengan C",
+      "reason": "Swap BC gives ACBD, only offered swap preserving constraints."
+    },
+    {
+      "number": 78,
+      "id": 59996,
+      "key": "D",
+      "answer": "4",
+      "reason": "['ABCDE', 'ACBDE']"
+    },
+    {
+      "number": 79,
+      "id": 59998,
+      "key": "A",
+      "answer": "D sebelum A",
+      "reason": "Target violates only DA."
+    },
+    {
+      "number": 80,
+      "id": 60000,
+      "key": "C",
+      "answer": "B sebelum C",
+      "reason": "['ABCD']"
+    },
+    {
+      "number": 81,
+      "id": 60002,
+      "key": "B",
+      "answer": "Belum; A, B, C, D dan A, C, B, D sama-sama sah",
+      "reason": "['ABCD', 'ACBD', 'ACDB', 'CABD', 'CADB']"
+    },
+    {
+      "number": 82,
+      "id": 60004,
+      "key": "D",
+      "answer": "A, D, C",
+      "reason": "Swap endpoints then read reverse."
+    },
+    {
+      "number": 83,
+      "id": 60006,
+      "key": "A",
+      "answer": "11 satuan",
+      "reason": "Add static drawn-line length differences7+4."
+    },
+    {
+      "number": 84,
+      "id": 60008,
+      "key": "A",
+      "answer": "6",
+      "reason": "Number line midpoint6, Q8, difference from2 is6."
+    },
+    {
+      "number": 85,
+      "id": 60010,
+      "key": "B",
+      "answer": "keempat saja",
+      "reason": "['ABCED']"
+    },
+    {
+      "number": 86,
+      "id": 60012,
+      "key": "B",
+      "answer": "A, B, C, D",
+      "reason": "['ABCD']"
+    },
+    {
+      "number": 87,
+      "id": 60014,
+      "key": "C",
+      "answer": "Pertama",
+      "reason": "A moves to position7 from left, only right card removed."
+    },
+    {
+      "number": 88,
+      "id": 60016,
+      "key": "D",
+      "answer": "R",
+      "reason": "['PQRS', 'QPRS']"
+    },
+    {
+      "number": 89,
+      "id": 60018,
+      "key": "B",
+      "answer": "2",
+      "reason": "['TPQRS', 'TQPRS']"
+    },
+    {
+      "number": 90,
+      "id": 60020,
+      "key": "D",
+      "answer": "C",
+      "reason": "['ABDCE', 'ADBCE']"
+    },
+    {
+      "number": 91,
+      "id": 60022,
+      "key": "B",
+      "answer": "E",
+      "reason": "['CBEAD']"
+    },
+    {
+      "number": 92,
+      "id": 60024,
+      "key": "A",
+      "answer": "2",
+      "reason": "Static number-line distance inequality."
+    },
+    {
+      "number": 93,
+      "id": 60026,
+      "key": "C",
+      "answer": "A dan B",
+      "reason": "Possible last C,D only."
+    },
+    {
+      "number": 94,
+      "id": 60028,
+      "key": "C",
+      "answer": "Kedua atau ketiga",
+      "reason": "All four placements of D preserve chain ABC; B position2 or3."
+    },
+    {
+      "number": 95,
+      "id": 60030,
+      "key": "C",
+      "answer": "2",
+      "reason": "Two inverted pairs; adjacent swap changes one."
+    },
+    {
+      "number": 96,
+      "id": 60032,
+      "key": "D",
+      "answer": "A, C, B, D",
+      "reason": "['ACBD', 'BDAC', 'DACB']; only listed valid arrangement."
+    },
+    {
+      "number": 97,
+      "id": 60034,
+      "key": "B",
+      "answer": "Ketiga",
+      "reason": "A moved from2 to4, then removal first shifts left by1."
+    },
+    {
+      "number": 98,
+      "id": 60036,
+      "key": "D",
+      "answer": "kedua atau keempat saja",
+      "reason": "['ABCDE', 'ABDEC', 'ADEBC']"
+    },
+    {
+      "number": 99,
+      "id": 60038,
+      "key": "D",
+      "answer": "keempat",
+      "reason": "['ABCD']"
+    },
+    {
+      "number": 100,
+      "id": 60040,
+      "key": "C",
+      "answer": "D sesudah A",
+      "reason": "['ABCD', 'ABDC', 'ADBC']"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard items independently checked using fictional visual geometry, enumeration, net directions, BFS, fractions and evidence; not empirical difficulty",
+  "plan_sha256": "de44305a16d0324e4321cedf624d325e9150b91434584f9d5f46318036c26160",
+  "checks": [
+    {
+      "number": 61,
+      "id": 59362,
+      "key": "D",
+      "answer": "Sembilan stiker",
+      "reason": "12 faces minus two in full contact and bottom on table."
+    },
+    {
+      "number": 62,
+      "id": 59364,
+      "key": "D",
+      "answer": "Pita 7 saja, tumpukan 1 satuan.",
+      "reason": "[(7, 1)]"
+    },
+    {
+      "number": 63,
+      "id": 59366,
+      "key": "A",
+      "answer": "Merah, hijau, hitam",
+      "reason": "One from each opposite pair meets at a corner."
+    },
+    {
+      "number": 64,
+      "id": 59368,
+      "key": "A",
+      "answer": "2 gelang",
+      "reason": "Minimum two rings involved in all three new links in path; middle pair covers all."
+    },
+    {
+      "number": 65,
+      "id": 59370,
+      "key": "B",
+      "answer": "7 kali",
+      "reason": "BFS of art cube stack arrangements finds shortest 7 moves."
+    },
+    {
+      "number": 66,
+      "id": 59372,
+      "key": "D",
+      "answer": "Tiga susunan",
+      "reason": "[(1, 3, 2, 2), (2, 3, 1, 2), (2, 3, 2, 1)]"
+    },
+    {
+      "number": 67,
+      "id": 59374,
+      "key": "B",
+      "answer": "Empat bidang",
+      "reason": "Each corner cube has 3 uncolored faces; join one uncolored face each hides2 of6, leaves4 minimum."
+    },
+    {
+      "number": 68,
+      "id": 59376,
+      "key": "B",
+      "answer": "P kerucut, Q bola, R tabung.",
+      "reason": "Ideal orthographic axial circle for all; perpendicular triangle, circle, rectangle respectively."
+    },
+    {
+      "number": 69,
+      "id": 59378,
+      "key": "C",
+      "answer": "Dua uji",
+      "reason": "Three hypotheses require more than one binary result; test each factor individually, worst case2."
+    },
+    {
+      "number": 70,
+      "id": 59380,
+      "key": "C",
+      "answer": "3 foto",
+      "reason": "No pair covers all six; P/Q miss left, P/R back, Q/R top."
+    },
+    {
+      "number": 71,
+      "id": 59382,
+      "key": "A",
+      "answer": "D di atas, F di belakang.",
+      "reason": "Net opposite pairs A/C B/D E/F; B bottom, E front so D top F back."
+    },
+    {
+      "number": 72,
+      "id": 59384,
+      "key": "A",
+      "answer": "B 3 dan C 2",
+      "reason": "Would force D1, violating neither extreme."
+    },
+    {
+      "number": 73,
+      "id": 59386,
+      "key": "A",
+      "answer": "P dan Q saja",
+      "reason": "[('P', 'Q')]"
+    },
+    {
+      "number": 74,
+      "id": 59388,
+      "key": "A",
+      "answer": "3 pilihan",
+      "reason": "[(('B', 'H'), ('B', 'T')), (('B', 'H'), ('B', 'L')), (('B', 'H'), ('B', 'R'))]"
+    },
+    {
+      "number": 75,
+      "id": 59390,
+      "key": "B",
+      "answer": "5 sambungan; tangan tetap tersambung ke badan",
+      "reason": "Five non-body parts independently connected to body, removing head does not affect hands."
+    },
+    {
+      "number": 76,
+      "id": 59392,
+      "key": "D",
+      "answer": "Tiga perempat gumpal",
+      "reason": "Three remaining equal lumps divided across four feet."
+    },
+    {
+      "number": 77,
+      "id": 59394,
+      "key": "D",
+      "answer": "Q pasti muat, P belum pasti, R tidak muat.",
+      "reason": "Fictional decorative capacities P2–4 Q3 R1–2."
+    },
+    {
+      "number": 78,
+      "id": 59396,
+      "key": "B",
+      "answer": "Keliling 8, pita 11 memakai tumpukan paling panjang.",
+      "reason": "Common circumference8, overlaps1,2,3."
+    },
+    {
+      "number": 79,
+      "id": 59398,
+      "key": "B",
+      "answer": "4 hiasan",
+      "reason": "Union5 with complete coverage, remove one distinct ->4."
+    },
+    {
+      "number": 80,
+      "id": 59400,
+      "key": "A",
+      "answer": "P tabung, Q bola; kesimpulan Q memakai catatan bahwa masing-masing jenis hanya satu",
+      "reason": "P has flat face, sphere excluded; one of each means Q sphere."
+    },
+    {
+      "number": 81,
+      "id": 59402,
+      "key": "A",
+      "answer": "Tujuh kubus; bidang luar tetap 24.",
+      "reason": "Count exposed unit faces via neighboring cells; remove corner reveals3 and loses3."
+    },
+    {
+      "number": 82,
+      "id": 59404,
+      "key": "D",
+      "answer": "3 kali",
+      "reason": "P1.5 Q0.5 original units, ratio3."
+    },
+    {
+      "number": 83,
+      "id": 59406,
+      "key": "C",
+      "answer": "Tidak; setiap stiker menutup dua bidang, sehingga jumlah yang tertutup tanpa tumpukan selalu genap",
+      "reason": "Five required faces odd, intact pairs cannot cover exactly."
+    },
+    {
+      "number": 84,
+      "id": 59408,
+      "key": "D",
+      "answer": "1 batang",
+      "reason": "Two wireframe cube counts24 minus4 shared perimeter edges gives20."
+    },
+    {
+      "number": 85,
+      "id": 59410,
+      "key": "C",
+      "answer": "Sama dengan satu gumpal.",
+      "reason": "One half hand plus two quarter ears =1."
+    },
+    {
+      "number": 86,
+      "id": 59412,
+      "key": "D",
+      "answer": "Puncak 2; tiap menara tinggi 4",
+      "reason": "[(3, 2, 1)]"
+    },
+    {
+      "number": 87,
+      "id": 59414,
+      "key": "B",
+      "answer": "3 warna",
+      "reason": "Cube face adjacency minimum3, opposite pairs one color each."
+    },
+    {
+      "number": 88,
+      "id": 59416,
+      "key": "B",
+      "answer": "Hijau di atas, biru di depan.",
+      "reason": "{'top': 'green', 'bottom': 'yellow', 'front': 'blue', 'back': 'red', 'right': 'black', 'left': 'white'}"
+    },
+    {
+      "number": 89,
+      "id": 59418,
+      "key": "B",
+      "answer": "Catatan bahwa P penuh dan Q berongga; P memakai lebih banyak bahan",
+      "reason": "Same outer shape/material and density, hollow Q has strictly less material."
+    },
+    {
+      "number": 90,
+      "id": 59420,
+      "key": "D",
+      "answer": "Sembilan satuan",
+      "reason": "[(9, 11)]"
+    },
+    {
+      "number": 91,
+      "id": 59422,
+      "key": "C",
+      "answer": "1 tindakan",
+      "reason": "One swap (right hand with left foot or left hand with right foot) suffices; initial not symmetric."
+    },
+    {
+      "number": 92,
+      "id": 59424,
+      "key": "B",
+      "answer": "C, A, D, B",
+      "reason": "['CADB']"
+    },
+    {
+      "number": 93,
+      "id": 59426,
+      "key": "A",
+      "answer": "Hanya sepanjang salah satu dari empat tepi papan",
+      "reason": "Enumerated configurations: only four edge positions permit full board coverage."
+    },
+    {
+      "number": 94,
+      "id": 59428,
+      "key": "B",
+      "answer": "B lebih tinggi satu kubus.",
+      "reason": "Actual B4, A3, despite differing display scales."
+    },
+    {
+      "number": 95,
+      "id": 59430,
+      "key": "D",
+      "answer": "Dua catatan: Q dengan P, atau Q dengan R.",
+      "reason": "Q fixes A,C correct; one failed combination with B suffices."
+    },
+    {
+      "number": 96,
+      "id": 59432,
+      "key": "C",
+      "answer": "2 kucing",
+      "reason": "Five total, each cat adds2 feet above baseline10; two cats."
+    },
+    {
+      "number": 97,
+      "id": 59434,
+      "key": "B",
+      "answer": "A plastisin, B tanah liat",
+      "reason": "[('P', 'L', 'K')]"
+    },
+    {
+      "number": 98,
+      "id": 59436,
+      "key": "C",
+      "answer": "Putih di atas, kuning di kanan.",
+      "reason": "{'top': 'white', 'front': 'red', 'bottom': 'black', 'back': 'blue', 'right': 'yellow', 'left': 'green'}"
+    },
+    {
+      "number": 99,
+      "id": 59438,
+      "key": "A",
+      "answer": "Dua kolom",
+      "reason": "Any three cells of2×2 occupy both rows/columns, no more than2 in orthographic view."
+    },
+    {
+      "number": 100,
+      "id": 59440,
+      "key": "B",
+      "answer": "Tiga bidang",
+      "reason": "Enumerated shelf-image arrangements: restricted pair7+3 cannot share, three fields minimum."
+    }
+  ]
+}

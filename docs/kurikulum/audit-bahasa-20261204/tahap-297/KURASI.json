@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+  "questions_read": 100,
+  "questions_reauthored": 76,
+  "questions_retained": 24,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "5b00af610805f918b2358ef7d80966ceadd660c0a005120e97a15e8c554392a0",
+  "findings": "100 original and final items read; 76 revised and 24 retained after editorial and key review. Units, measurement, observation, comparison, recording, evidence and limits. #1 teacher-guided shadows without looking at the sun, #11 adult handles unknown bottle, #36/48/69/83 teacher-supplied records, #58 supervised distant observation, #64 symbolic water puzzle, #71 paper pattern prediction instead of load capacity, #78/87 animation, #88 shadow model, #97 pre-existing fictional height records. #72 rate values equivalent to original, #82 asks count of large cards, #91 asks feasibility, all answers uniquely supported. #64 minimum BFS layers explicitly explained. #63/70/76/94 distinct offset conditions. No unsafe practical experimentation.",
+  "images": {
+    "source_image_references": 5,
+    "kept_numbers": [
+      18,
+      31,
+      52,
+      62,
+      74
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      34,
+      68,
+      86,
+      93
+    ],
+    "new_source_count": 4,
+    "retained_media_sha256": "7d0604dd477358fbe2e960b9b51a262595e1f9a68a7e18937981f2d05c7cf67b",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "c12e2cc847b085d08faa26cc7ae5c3213b3aac4683bbd602157c4962a4df3fff",
+    "media_native_sha256": "400eae8cebc9513e10942d19f4e19d435396aac240e9e4f9a49cb40cc5f7eb97",
+    "media_design_sha256": "8b239bc62a7e8dd331cd5eb359fad0cf311f5b52a9d54de38e2791e5bc36e638",
+    "visual_review": "Two original diagrams and four new graphics visually checked; exact original and new native pixel matching. No third-party art used.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "Original RESEARCH.md and local CP IPAS 2025 previously reviewed; local semester1 unit1",
+    "guide_read": "CP IPAS Fase B process skills and observations, questions, planning, measurement, processing, evaluation and communication; original NIST ruler and NASA measurement references. OSN 2026 material not accessible in original research; no claim of official Olympic calibration. Shared scopes SD3–6 and SMP7 IPA are measurement/process skills, not factual new curriculum claims."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct observation, units and records, 30 applied comparison and measurement, 40 multi-constraint inference, bounded observations and reasoning puzzles",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 226 shared export rows across six packets, not extra IDs.",
+    "Editorial tier and independence review, no empirical Olympiad calibration."
+  ]
+}

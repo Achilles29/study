@@ -1,0 +1,370 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "a325bb5ba69f56fff0cd11de0232a8f308ea5fb947b7542b71b21521a261598b",
+  "scope": "All forty semantic checks; 32 original bounded aspects rerun excluding superseded #68/94/98, #68/85/94/98 independently checked. #51 additional cross-program check.",
+  "original_verifier_sha256": "b5de0e4cee6b6dc60496118118e9f864903df3248f2feed1c50a1b598d3e7db9",
+  "cross_program_checks": [
+    {
+      "number": 51,
+      "id": 45142,
+      "key": "C",
+      "answer": "Gunakan satu daftar langkah untuk mode teks dan audio yang dapat dipilih, lalu uji keduanya bersama pengguna dan guru setelah perubahan isi.",
+      "reason": "Literasi digital: aksesibilitas dan penghargaan kebutuhan pengguna. Koding/KA proyek: sumber data langkah bersama untuk dua mode keluaran, pilihan pengguna, uji kesetaraan setelah perubahan dan perbaikan berdasarkan masukan. Tidak mengasumsikan diagnosis atau kemampuan pengguna."
+    }
+  ],
+  "records": [
+    {
+      "number": 61,
+      "id": 45162,
+      "key": "D",
+      "answer": "P dan R, dua kartu.",
+      "reason": "Paper field selection: P covers N/T, R covers A, neither J. No single covers all; Q excludes required J. Final approved output has only J.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 45164,
+      "key": "C",
+      "answer": "Danu; terusan ke Eni sudah menggunakan jadwal terkini.",
+      "reason": "Danu received old fixed forwarded copy before correction. Source displays B/C updated and Eni forwarded after correction, so Danu needs correction.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 45166,
+      "key": "C",
+      "answer": "12 menit.",
+      "reason": "Tablet9 and television6 overlap3, union12. Time with at least one screen count only once.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 45168,
+      "key": "B",
+      "answer": "Kode K7, waktu dari P, isi masalah dari Q; rincian tidak terkait tidak disertakan.",
+      "reason": "P/Q share same fictional incident K7; time from P, issue from Q. Neither unrelated detail needed, seek adult help privately."
+    },
+    {
+      "number": 65,
+      "id": 45170,
+      "key": "D",
+      "answer": "Daftar Sampai berasal dari undangan lain; E pasti menerima undangan ini, penerimaan D belum diketahui.",
+      "reason": "E occurs in opened and attends but absent from received. If either latter list alone wrong, contradiction persists through other; only received list misplaced. D receiving unresolved.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 45172,
+      "key": "B",
+      "answer": "“Rika kesulitan langkah 2 pada layar kecil. Bima selesai tetapi perlu contoh tanda bintang. Bisakah dua hal ini ditinjau?”",
+      "reason": "Rika specified step2/small screen; Bima completed and needs star example. Correct summary retains separate experiences, not generalized complaint."
+    },
+    {
+      "number": 67,
+      "id": 45174,
+      "key": "D",
+      "answer": "A 09.00–09.06, simpan/akhiri 09.06–09.08, B 09.10–09.14.",
+      "reason": "A starts0 ends6, close by8. B available at10, four minutes ends14, earliest and before15. Earlier B invalid, later not earliest.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 45176,
+      "key": "D",
+      "answer": "Satu ringkasan kelas A untuk 9 peserta dan satu kelas B untuk 8 peserta.",
+      "reason": "Class A total2+3+4=9, B6+2=8. Each less than10 so cannot split into two groups each minimum5. One approved summary per class, all groups included once.",
+      "updated_model": {
+        "whole_group_counts": {
+          "A": 9,
+          "B": 8
+        },
+        "max_permitted_reports": 2
+      },
+      "old_model_not_applied": "Old matching/person-inference, sensitive keyword or redaction model replaced; new privacy-protective or benign model."
+    },
+    {
+      "number": 69,
+      "id": 45178,
+      "key": "A",
+      "answer": "J dan R.",
+      "reason": "Intersection of three authorized field sets is J/R only. K or P omitted because at least one recipient not permitted.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 45180,
+      "key": "A",
+      "answer": "5 sampai 6 orang.",
+      "reason": "Known Ana/B/C/D/E five. B→D would repeat D, only possible additional F, range5–6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 45182,
+      "key": "B",
+      "answer": "Tambah dua menit jeda A/B dan satu menit jeda C/D; total tiga menit.",
+      "reason": "A+B10 exceeds9, gap A/B must increase2. B+C+D12 after cut requires another gap; C/D only1 vs B/C3. Total3 minimum yields6,9,3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 45184,
+      "key": "D",
+      "answer": "Nia tidak termasuk yang menyetujui; persetujuan Rafi belum ditentukan hanya dari menerima L.",
+      "reason": "Approval implies D and L; Nia lacks L so not approved under exact model. Receiving L also outside D, Rafi unknown; actual consent directly verify.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 45186,
+      "key": "B",
+      "answer": "Ana 6, Banu 4, Cici 4 menit.",
+      "reason": "Personal intervals Ana04–10=6, Banu11–17 intersects shared ending15=4, Cici previous58–04 intersects from00 gives4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 45188,
+      "key": "D",
+      "answer": "Ruang B, 16.15–16.30; cocok dengan ketersediaan, bukan bukti kehadiran.",
+      "reason": "Intersection of availability15–30 gives exactly15 minutes; B requires Room B, A/C permit it. Availability not actual attendance.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 45190,
+      "key": "A",
+      "answer": "P untuk kelas dan R untuk laman; Q belum sesuai untuk salah satunya.",
+      "reason": "P A/B both agree class; R A/C both agree online; Q B/C share neither approved medium. No one person's agreement substitutes others.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 45192,
+      "key": "A",
+      "answer": "Grup: Selasa 16.30, Ruang B. Kepada guru: hanya Adi telah menyatakan dapat; tiga lainnya belum diketahui.",
+      "reason": "Updated16.30 B. Only Adi explicitly available. Bela approval of forwarding not availability, Cici read, Danu unanswered; private details only to teacher.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 45194,
+      "key": "C",
+      "answer": "Keluarkan bagian 2 dan ubah rujukan pada 3 menjadi meja layanan sekolah; dua tindakan.",
+      "reason": "Remove private field2 from public version and replace reference in mandatory step3 with approved school service desk; both necessary, two edits.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 45196,
+      "key": "A",
+      "answer": "Rabu/Ruang 2; hari tetap Rabu, ruang mengikuti catatan terkini.",
+      "reason": "B forwards A 09.40 snapshot Rabu/Ruang1, later forwarding not source refresh. D current room2 and no change after, day remained Rabu. Correct Rabu/2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 45198,
+      "key": "C",
+      "answer": "19.02.",
+      "reason": "Maximum simulated round trip4+1+1=6min, deadline19.08 ⇒ latest19.02 outside quiet interval. Urgent help always exempt.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 45200,
+      "key": "C",
+      "answer": "5 menit, dengan jeda empat menit.",
+      "reason": "A8+B6+save2=16. Required break4 means total20, remaining5 of25. Any longer break reduces remainder.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 45202,
+      "key": "D",
+      "answer": "Siapkan versi Q saja pada B dan C sebelum pengiriman; dua tindakan.",
+      "reason": "Each of B/C required to deliver only Q; source A cannot remove P due teacher need. Prepare Q-only on both independent branches; two actions minimum.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 45204,
+      "key": "D",
+      "answer": "Tujuan, penerima dan konteks berbeda: P mencari pertolongan, Q memperluas dampak ejekan.",
+      "reason": "Same quotation has different function in limited help versus public ridicule. Purpose and recipients matter; adult can support safe reporting."
+    },
+    {
+      "number": 83,
+      "id": 45206,
+      "key": "A",
+      "answer": "A di layar, B kartu cetak, C di layar; total24, B menjadi pemisah tujuh menit.",
+      "reason": "A+B16 exceeds12 and B+C15 exceeds12. All screen with two4 breaks32, over30. B paper7 splits A9 and C8, total24.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 45208,
+      "key": "D",
+      "answer": "Q untuk kelompok kelas pada Kamis dan Q untuk lembar cetak Jumat.",
+      "reason": "P revoked starting Thu. Q allowed class Thu/Fri, new print Fri only. No public page. Correct Q class Thu and print Fri.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 45210,
+      "key": "A",
+      "answer": "5 kupon; Q+S atau R+T.",
+      "reason": "Approved narration from Q cost4 or R3; Q needs J from S1, R needs G from T2. Both cost5; no cheaper approved complete coverage.",
+      "updated_model": {
+        "cost": 5,
+        "approved_optimal_assets": [
+          [
+            "Q",
+            "S"
+          ],
+          [
+            "R",
+            "T"
+          ]
+        ]
+      },
+      "old_model_not_applied": "Old matching/person-inference, sensitive keyword or redaction model replaced; new privacy-protective or benign model."
+    },
+    {
+      "number": 86,
+      "id": 45212,
+      "key": "D",
+      "answer": "Teks terbaru dan daftar jadwal B/C; daftar kontak umum tidak otomatis mengganti daftar yang telah ditetapkan.",
+      "reason": "Live text updated before schedule, frozen list remains B/C despite general contact removal; recheck planned recipients with administrator before send.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 45214,
+      "key": "C",
+      "answer": "A, B, D, E.",
+      "reason": "Among old A/B/C/D/E only C receives correction; attempted B failed, A/D/E absent. Four old recipients A/B/D/E still need it.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 45216,
+      "key": "C",
+      "answer": "P perlu peninjauan Y; Q belum memenuhi persetujuan tujuan; R memenuhi tiga pemeriksaan tetapi belum menjamin semua risiko lain selesai.",
+      "reason": "P A yes means consent+no X, B no forces Y issue. Q B yes means neither X norY, A no forces consent issue. R all three checks met, not universal safety.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 45218,
+      "key": "D",
+      "answer": "Ruang baru terkonfirmasi; klaim permintaan lokasi dibantah sekolah; identitas pengirim belum diketahui dan anak tidak perlu memberi lokasi.",
+      "reason": "Known school confirms room change but denies personal location request; identity of sender unknown. No data disclosure or child investigation needed."
+    },
+    {
+      "number": 90,
+      "id": 45220,
+      "key": "B",
+      "answer": "4 menit; bila tugas ternyata singkat, penyesuaian dapat dibicarakan lagi sampai batas enam.",
+      "reason": "Worst task8, plus2 break+1 save=11; 15−11=4 guaranteed. Short4 permits later discussion up to6 but not promise upfront.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 45222,
+      "key": "B",
+      "answer": "Berkas lengkap hanya untuk guru dan file ringkasan J saja untuk kelas, setelah isi keduanya diperiksa.",
+      "reason": "Teacher needs J/K, class only J. Standalone J-only approved summary, full source only teacher. Hidden display isn't removal of private contents.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 45224,
+      "key": "C",
+      "answer": "Tiga tindakan: Q/R/T dalam urutan mana pun, atau P/S/T dengan S setelah P.",
+      "reason": "T required for slide. To disable camera/mic either Q+R or P and S after P to restore output. With T total3, two insufficient.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 45226,
+      "key": "A",
+      "answer": "Tanyakan setuju hadir; jika ya, tanyakan setuju pajang. Jika tidak, H2 diketahui. Paling banyak dua pertanyaan.",
+      "reason": "Ask attendance: no identifies H2; yes leaves H1/H3, ask display yes/no. Worst2, one binary cannot distinguish3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 45228,
+      "key": "D",
+      "answer": "P diberi tanda meski hanya membahas cara membuat jadwal; Q tidak diberi tanda walaupun memuat waktu kegiatan. Isi masih perlu ditelaah.",
+      "reason": "Word-only schedule tool flags P because literal word but lacks actual event time; Q contains event time with no keyword, semantic check needed. Harmless example.",
+      "updated_model": {
+        "word_flagged": [
+          "P"
+        ],
+        "actual_event_time": [
+          "Q"
+        ]
+      },
+      "old_model_not_applied": "Old matching/person-inference, sensitive keyword or redaction model replaced; new privacy-protective or benign model."
+    },
+    {
+      "number": 95,
+      "id": 45230,
+      "key": "D",
+      "answer": "3 menit.",
+      "reason": "Previous displayed screen6+5=11; permitted figure16 leaves5, mandatory saving2 leaves play3. Ends16.19 within time20. Fictional calculation.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 45232,
+      "key": "A",
+      "answer": "X/I/Y/P/K, dua tindakan.",
+      "reason": "Order I before X and P before Y are two distinct reversed pairs, one move cannot fix both. XIYPK achieved by two moves with K last.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 45234,
+      "key": "B",
+      "answer": "TV 16.03–16.08; latihan mulai 16.11.",
+      "reason": "Total durations6+5=11, union8 gives overlap3. Tablet finishes06, TV starts03 and ends08; full no-screen 3 ends11.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 45236,
+      "key": "A",
+      "answer": "P dan Q; lima baris, keduanya merujuk ringkasan Senin yang disetujui.",
+      "reason": "P approved chart Monday3 lines plus Q approved textual Monday2 lines =5≤6, same snapshot and audience. R unapproved filter, S wrong time, T internal and over budget with P.",
+      "updated_model": {
+        "approved_public_outputs": [
+          [
+            "P",
+            "Q"
+          ]
+        ],
+        "lines": 5
+      },
+      "old_model_not_applied": "Old matching/person-inference, sensitive keyword or redaction model replaced; new privacy-protective or benign model."
+    },
+    {
+      "number": 99,
+      "id": 45238,
+      "key": "B",
+      "answer": "I dan III bertentangan dengan bukti; II belum diketahui.",
+      "reason": "Complete A send log refutes I, actual C reply refutes III, B records missing leaves II unknown. No unjustified accusation."
+    },
+    {
+      "number": 100,
+      "id": 45240,
+      "key": "B",
+      "answer": "Kuis, video membaca, gambar kertas: total17 menit, layar10 menit.",
+      "reason": "Both paper choices total19 infeasible. Video+paper total17 screen10; paper+app total17 screen11; both screens total15 screen15. Minimum10.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

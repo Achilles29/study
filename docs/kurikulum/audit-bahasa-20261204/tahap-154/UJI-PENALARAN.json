@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard items independently checked by visual constraints, geometry and evidence, selected enumeration; not empirical difficulty",
+  "plan_sha256": "1c1859d34d8274b3d73c197a6ae44e0c40c3d5fd6bd634101837f5b8db1a0260",
+  "checks": [
+    {
+      "number": 61,
+      "id": 55962,
+      "key": "D",
+      "answer": "Empat kancing",
+      "reason": "Union of visible red button sets with exactly one overlap and complete coverage."
+    },
+    {
+      "number": 62,
+      "id": 55964,
+      "key": "B",
+      "answer": "Dapat; C karena hanya A dan C berujung atas runcing, dan A bukan pilihan.",
+      "reason": "Original chart pointed A,C; exclude A."
+    },
+    {
+      "number": 63,
+      "id": 55966,
+      "key": "C",
+      "answer": "Jika depan tanpa tanda, pasti R; jika bertanda, periksa belakang untuk membedakan P dan Q",
+      "reason": "Front distinguishes R; rear separates P/Q."
+    },
+    {
+      "number": 64,
+      "id": 55968,
+      "key": "D",
+      "answer": "Kurangi lebar pegangan satu petak.",
+      "reason": "Original body/handle4/2, scaled8/4, actual5, reduce1."
+    },
+    {
+      "number": 65,
+      "id": 55970,
+      "key": "C",
+      "answer": "Masih ada empat pasangan warna tengah yang mungkin",
+      "reason": "Two hidden buttons independently two colors."
+    },
+    {
+      "number": 66,
+      "id": 55972,
+      "key": "C",
+      "answer": "P satu langkah, Q dua langkah.",
+      "reason": "P whole rotated invert one; Q correct other shape/handle, two independent band corrections; rotation alone cannot restore others."
+    },
+    {
+      "number": 67,
+      "id": 55974,
+      "key": "D",
+      "answer": "Belum dapat dipastikan; garis luar yang sama dapat mewakili benda berbeda dan perlu petunjuk tambahan",
+      "reason": "Circle outline consistent with sphere or flat circular lid."
+    },
+    {
+      "number": 68,
+      "id": 55976,
+      "key": "A",
+      "answer": "Empat bintik",
+      "reason": "Previously visible 3 minus1 now occluded +2 formerly hidden."
+    },
+    {
+      "number": 69,
+      "id": 55978,
+      "key": "A",
+      "answer": "Lima tanda; jumlah seluruh pot belum diketahui.",
+      "reason": "One known new distinct, other uncertain overlap, hidden sides not covered."
+    },
+    {
+      "number": 70,
+      "id": 55980,
+      "key": "A",
+      "answer": "A, lalu B, lalu C dari terpanjang",
+      "reason": "Measured A>B>C, perspective image not physical measure."
+    },
+    {
+      "number": 71,
+      "id": 55982,
+      "key": "C",
+      "answer": "Lihat belakang: bintang berarti A, lingkaran berarti B.",
+      "reason": "Entire right face one dot identifies A/B, rear distinctions unique."
+    },
+    {
+      "number": 72,
+      "id": 55984,
+      "key": "C",
+      "answer": "Dua baru terlihat; belum pasti seluruh benda hanya memiliki lima",
+      "reason": "Q includes P; two additional observed, no complete coverage."
+    },
+    {
+      "number": 73,
+      "id": 55986,
+      "key": "D",
+      "answer": "Enam kubus",
+      "reason": "Enumerate all four nonempty stacks with both column maxima 2."
+    },
+    {
+      "number": 74,
+      "id": 55988,
+      "key": "C",
+      "answer": "Tepat satu dari belakang, kiri, bawah biru, tetapi belum diketahui yang mana",
+      "reason": "Exactly two blue total, front one, others visible not blue."
+    },
+    {
+      "number": 75,
+      "id": 55990,
+      "key": "D",
+      "answer": "Ukuran nyata kedua kertas atau ukuran gambar dalam satuan sama",
+      "reason": "Half widths depend on actual paper widths, same fraction not same absolute."
+    },
+    {
+      "number": 76,
+      "id": 55992,
+      "key": "B",
+      "answer": "Enam tanda",
+      "reason": "12 sightings, each sign appears exactly twice and coverage complete."
+    },
+    {
+      "number": 77,
+      "id": 55994,
+      "key": "D",
+      "answer": "B atau C",
+      "reason": "['B', 'C']"
+    },
+    {
+      "number": 78,
+      "id": 55996,
+      "key": "B",
+      "answer": "C tersingkir; periksa apakah garis lanjut pada tinggi sama atau naik untuk membedakan A dan B.",
+      "reason": "A/B connected seam; C gap; same height vs ascends distinguishing."
+    },
+    {
+      "number": 79,
+      "id": 55998,
+      "key": "C",
+      "answer": "Ujung dan tulang; tepi masih perlu diperiksa ulang",
+      "reason": "Only edge observation conflicts, other specified fields not contradicted."
+    },
+    {
+      "number": 80,
+      "id": 56000,
+      "key": "D",
+      "answer": "Empat kancing dengan dua merah, atau empat kancing semuanya merah",
+      "reason": "[2, 4]"
+    },
+    {
+      "number": 81,
+      "id": 56002,
+      "key": "B",
+      "answer": "Belum; menggeser seluruh gambar tidak mengubah hubungan pegangan terhadap mulut",
+      "reason": "Uniform translation preserves relative vertical displacement."
+    },
+    {
+      "number": 82,
+      "id": 56004,
+      "key": "D",
+      "answer": "Keduanya merah",
+      "reason": "Both yellow petals already in crop, two omitted must red."
+    },
+    {
+      "number": 83,
+      "id": 56006,
+      "key": "B",
+      "answer": "Pegangan kiri, bintik kanan.",
+      "reason": "Original right handle/left dot; mirror swaps both sides."
+    },
+    {
+      "number": 84,
+      "id": 56008,
+      "key": "C",
+      "answer": "Belum; kedua benda cocok dengan catatan umum itu",
+      "reason": "Both have red body and blue element above, element identity differs."
+    },
+    {
+      "number": 85,
+      "id": 56010,
+      "key": "A",
+      "answer": "P saja",
+      "reason": "{'P': (3, 6), 'Q': (3, 5)}"
+    },
+    {
+      "number": 86,
+      "id": 56012,
+      "key": "B",
+      "answer": "Luas bagian yang tampak dapat berubah meski jumlah benda tetap",
+      "reason": "Occlusion changes with view, not object count by itself."
+    },
+    {
+      "number": 87,
+      "id": 56014,
+      "key": "A",
+      "answer": "A dan D; B dan C.",
+      "reason": "[('A', 'D'), ('B', 'C')]"
+    },
+    {
+      "number": 88,
+      "id": 56016,
+      "key": "C",
+      "answer": "Tidak mungkin; pemindahan mempertahankan lima cabang yang tidak dapat dibagi sama ke dua sisi",
+      "reason": "Odd total cannot split equally without changing number."
+    },
+    {
+      "number": 89,
+      "id": 56018,
+      "key": "D",
+      "answer": "Tidak; setelah arah foto disamakan, letak warna dapat cocok",
+      "reason": "Oki swapped top/bottom due 180° rotation, matches Nia after undo."
+    },
+    {
+      "number": 90,
+      "id": 56020,
+      "key": "B",
+      "answer": "Bawah biru, belakang kuning.",
+      "reason": "Opposite pairs top red/bottom blue, front green/back yellow. Grey unrecorded right."
+    },
+    {
+      "number": 91,
+      "id": 56022,
+      "key": "D",
+      "answer": "Dapat; kedua ujung biru dan satu dari dua tengah merah",
+      "reason": "[('B', 'R', 'B', 'B'), ('B', 'B', 'R', 'B')]"
+    },
+    {
+      "number": 92,
+      "id": 56024,
+      "key": "A",
+      "answer": "Belum tentu; catatan Oki dapat disimpulkan dari catatan Nia dan jumlah tali, tanpa melihat tali tersembunyi",
+      "reason": "Data one each; visible blue implies hidden red without direct second observation."
+    },
+    {
+      "number": 93,
+      "id": 56026,
+      "key": "B",
+      "answer": "A",
+      "reason": "{'A': (1, 2), 'B': (2, 1), 'C': (1, 1)}"
+    },
+    {
+      "number": 94,
+      "id": 56028,
+      "key": "C",
+      "answer": "Sembilan diketahui; belum pasti seluruhnya tanpa jaminan semua sisi tercakup",
+      "reason": "3 initial + 3 new positions ×2 distinct each."
+    },
+    {
+      "number": 95,
+      "id": 56030,
+      "key": "D",
+      "answer": "Lebar fisik keduanya tiga sentimeter; belum membuktikan keduanya benda yang sama.",
+      "reason": "Equal per-photo scale applies; calibration P .5cm per cell, Q 1cm per cell, same width not identity."
+    },
+    {
+      "number": 96,
+      "id": 56032,
+      "key": "A",
+      "answer": "Q diputar setengah putaran; lingkaran dan segitiga bertukar sisi, dua bintang tetap tampak di atas/bawah.",
+      "reason": "{'top': 'star4', 'bottom': 'star4', 'left': 'triangle-down', 'right': 'circle'}"
+    },
+    {
+      "number": 97,
+      "id": 56034,
+      "key": "D",
+      "answer": "bulat–bintang–kotak–segitiga–hati",
+      "reason": "[('O', 'B', 'K', 'T', 'H')]"
+    },
+    {
+      "number": 98,
+      "id": 56036,
+      "key": "A",
+      "answer": "P dan R",
+      "reason": "[('P', 'R')]"
+    },
+    {
+      "number": 99,
+      "id": 56038,
+      "key": "C",
+      "answer": "Satu berisi satu dan satu berisi dua; belum diketahui yang di depan atau belakang.",
+      "reason": "[(1, 1, 2, 2), (1, 2, 2, 1)]"
+    },
+    {
+      "number": 100,
+      "id": 56040,
+      "key": "C",
+      "answer": "Kembalikan benda ke penerangan semula dan bandingkan warna dengan catatan awal",
+      "reason": "Compare same object with initial lighting; evidence not assumed."
+    }
+  ]
+}

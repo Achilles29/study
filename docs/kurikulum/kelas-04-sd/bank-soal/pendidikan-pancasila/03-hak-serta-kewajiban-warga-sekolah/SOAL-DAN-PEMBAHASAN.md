@@ -1,1131 +1,1193 @@
-# Hak serta kewajiban warga sekolah — kelas 4 SD
+# Hak serta kewajiban warga sekolah — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
+
+## 1. Mudah — ID 38242
 
 Mendapat kesempatan mengikuti pelajaran merupakan contoh ....
 
-A. kewajiban merapikan halaman
-B. kewajiban menjaga ketenangan
-C. hak murid di sekolah
-D. tanggung jawab mengembalikan alat
+- **A.** kewajiban merapikan halaman
+- **B.** kewajiban menjaga ketenangan
+- **C.** hak murid di sekolah
+- **D.** tanggung jawab mengembalikan alat
 
 **Kunci: C.** Kesempatan belajar merupakan hak murid. Ia bukan hadiah khusus bagi juara atau izin menguasai barang bersama.
 
-## 2. Mudah
+## 2. Mudah — ID 38244
 
-Dalam kehidupan keluarga, anak berhak mendapat ....
+Dua anak dalam sebuah cerita memiliki kesukaan dan tugas rumah yang berbeda. Apa yang tetap diperlukan keduanya sebagai anak?
 
-A. semua barang pribadi anggota keluarga
-B. kasih sayang dan perlindungan
-C. tugas orang dewasa yang membahayakan
-D. kewenangan memutuskan seluruh urusan rumah sendiri
+- **A.** semua barang yang dimiliki anggota keluarga
+- **B.** kasih sayang dan perlindungan dari keluarga
+- **C.** giliran menentukan semua keputusan keluarga
+- **D.** hadiah yang sama untuk setiap kegiatan
 
-**Kunci: B.** Kasih sayang serta perlindungan merupakan hak anak. Hak tidak berarti memiliki semua benda atau mengambil alih setiap keputusan keluarga.
+**Kunci: B.** Kasih sayang dan perlindungan merupakan kebutuhan dan hak anak, bukan tergantung pada kesukaan atau banyak sedikit tugasnya.
 
-## 3. Mudah
+## 3. Mudah — ID 38246
 
 Kewajiban berarti sesuatu yang ....
 
-A. perlu dilaksanakan sesuai peran dan ketentuan yang patut
-B. hadiah khusus setelah memperoleh nilai tertinggi
-C. sesuatu yang selalu sama dengan kesukaan pribadi
-D. sesuatu yang dapat diterima sebagai hak
+- **A.** perlu dilaksanakan sesuai peran dan ketentuan yang patut
+- **B.** hadiah khusus setelah memperoleh nilai tertinggi
+- **C.** sesuatu yang selalu sama dengan kesukaan pribadi
+- **D.** sesuatu yang dapat diterima sebagai hak
 
 **Kunci: A.** Kewajiban berkaitan dengan tindakan yang perlu dijalankan. Pelaksanaannya perlu sesuai peran, kemampuan, dan ketentuan yang menghargai orang lain.
 
-## 4. Mudah
+## 4. Mudah — ID 38248
 
-Tania selesai memakai buku perpustakaan. Menjaga buku agar tidak rusak merupakan contoh ....
+Tania memperoleh giliran memakai buku perpustakaan. Manakah yang merupakan tanggung jawabnya sebagai peminjam?
 
-A. hak menerima penjelasan guru
-B. kesempatan memilih buku bacaan
-C. hak menyampaikan pendapat
-D. kewajiban merawat fasilitas yang digunakan
+- **A.** memilih judul yang hendak dibaca
+- **B.** bertanya jika isi bacaan belum dipahami
+- **C.** mendapat tempat membaca yang nyaman
+- **D.** menjaga halaman tetap utuh dan mengembalikan buku sesuai kesepakatan
 
-**Kunci: D.** Pemakai mempunyai kewajiban merawat barang bersama. Kesempatan memakai tidak mengubah kepemilikan atau membenarkan perusakan.
+**Kunci: D.** Memilih, bertanya dan memperoleh tempat membaca adalah kesempatan yang mendukung belajar. Merawat dan mengembalikan buku merupakan kewajiban peminjam.
 
-## 5. Mudah
+## 5. Mudah — ID 38250
 
-Tanggung jawab terlihat ketika seseorang ....
+Pada papan tugas kelas, Rafi tercatat sebagai penata kartu. Apa bukti terbaik bahwa ia menjalankan tanggung jawabnya?
 
-A. mengganti nama penanggung jawab tanpa bertanya
-B. menilai dirinya bebas dari akibat setiap tindakan
-C. menganggap catatan rencana selalu sama dengan hasil
-D. mengakui tugasnya dan mengurus pelaksanaannya dengan sungguh-sungguh
+- **A.** nama Rafi ditulis paling besar pada papan
+- **B.** Rafi berjanji akan menatanya minggu depan
+- **C.** Rafi menerima kartu tugas tanpa membacanya
+- **D.** kartu benar-benar ditata dan hasilnya diperiksa
 
-**Kunci: D.** Tanggung jawab mencakup perhatian pada pelaksanaan serta akibat yang relevan. Menulis nama atau rencana belum membuktikan pekerjaan terlaksana.
+**Kunci: D.** Tanggung jawab terlihat dari pelaksanaan dan pemeriksaan hasil. Nama, janji dan kartu tugas hanya menunjukkan penugasan atau rencana.
 
-## 6. Mudah
+## 6. Mudah — ID 38252
 
 
 
-![Ilustrasi soal](gambar/006-1.png)
+![Ilustrasi soal](gambar/03-giliran-buku.png)
 
 
 Pada bagian A, kesempatan yang diterima Raka ialah ....
 
-A. membaca untuk belajar
-B. merawat halaman buku
-C. mengembalikan buku sesuai giliran
-D. memberi Nisa giliran berikutnya
+- **A.** membaca untuk belajar
+- **B.** merawat halaman buku
+- **C.** mengembalikan buku sesuai giliran
+- **D.** memberi Nisa giliran berikutnya
 
 **Kunci: A.** Bagian A menunjukkan Raka mendapat kesempatan membaca. Pengembalian, perawatan, dan giliran Nisa berada pada bagian lain dalam gambar.
 
-## 7. Mudah
+## 7. Mudah — ID 38254
 
 
 
-![Ilustrasi soal](gambar/007-1.png)
+![Ilustrasi soal](gambar/03-giliran-buku.png)
 
 
 Bagian yang secara khusus menunjukkan pengembalian sesuai waktu giliran ialah ....
 
-A. C
-B. B
-C. A
-D. D
+- **A.** C
+- **B.** B
+- **C.** A
+- **D.** D
 
 **Kunci: A.** Bagian C memuat tindakan Raka mengembalikan buku sesuai waktu giliran. Bagian lain menunjukkan kesempatan membaca atau perawatan halaman.
 
-## 8. Mudah
+## 8. Mudah — ID 38256
 
-Saat teman menyampaikan pendapat, kewajiban yang mendukung haknya didengar ialah ....
+Nisa tidak setuju dengan usul Beni. Beni masih menjelaskan alasannya. Bagaimana Nisa menjaga hak keduanya untuk menyampaikan pendapat?
 
-A. menyiapkan jawaban sambil memotong alasan teman
-B. mengubah maksud teman pada catatan agar sama dengan pendapat sendiri
-C. mendengarkan dan tidak memotong sebelum selesai
-D. menganggap semua orang sudah setuju sebelum penjelasan selesai
+- **A.** ikuti semua pendapat Beni tanpa menyampaikan alasannya sendiri
+- **B.** potong penjelasan Beni agar pendapat Nisa cepat diketahui
+- **C.** dengarkan Beni sampai selesai, kemudian sampaikan alasan berbeda
+- **D.** sebut Beni sudah setuju pada pendapat Nisa sebelum ia selesai
 
-**Kunci: C.** Mendengarkan memberi ruang bagi penyampaian gagasan. Hak didengar tidak berarti orang lain harus menyetujui semua isi pendapat.
+**Kunci: C.** Hak didengar tidak sama dengan kewajiban menyetujui isi pendapat. Kedua anak dapat menyatakan alasan secara bergiliran.
 
-## 9. Mudah
+## 9. Mudah — ID 38258
 
-Satu meja belajar digunakan kakak dan adik bergiliran. Setelah memakai, tindakan yang mendukung pengguna berikutnya ialah ....
+Kakak selesai berkarya dan adik akan memakai meja yang sama. Kertas sisa dan alat Kakak masih di meja. Apa yang perlu dilakukan Kakak?
 
-A. menulis kata rapi tanpa memeriksa meja
-B. menganggap giliran selesai membuat semua sisa menjadi tanggung jawab adik
-C. merapikan sisa kegiatannya sesuai kesepakatan
-D. menaruh semua barang pada kursi pengguna berikutnya
+- **A.** memberi tahu jadwal giliran adik tanpa merapikan alat
+- **B.** memindahkan semua sisa ke samping buku adik
+- **C.** merapikan alat dan bahan sisa agar meja dapat dipakai adik
+- **D.** meminta adik menuliskan bahwa meja telah bersih
 
-**Kunci: C.** Merapikan sisa sendiri membantu meja siap digunakan. Pergantian pengguna tidak otomatis memindahkan seluruh kewajiban kepada orang berikutnya.
+**Kunci: C.** Giliran harus disertai tempat yang siap digunakan. Memberi tahu jadwal tidak menggantikan tanggung jawab merapikan sisa kegiatan.
 
-## 10. Mudah
+## 10. Mudah — ID 38260
 
-Anak yang kesulitan memahami petunjuk belajar dapat ....
+Petunjuk sebuah tugas memuat kata yang belum dipahami Wati. Ia ingin mengerjakan tugas sendiri. Apa tindakan yang mendukung hak belajarnya?
 
-A. menganggap dirinya tidak boleh belajar lagi
-B. meminta penjelasan kepada guru dengan cara yang sesuai
-C. menyatakan sudah paham agar pertanyaan tidak terlihat
-D. menentukan bahwa semua teman wajib mengerjakan tugasnya
+- **A.** meminta teman menyelesaikan seluruh tugas untuknya
+- **B.** minta guru menjelaskan bagian yang belum dipahami
+- **C.** mengisi jawaban asal supaya terlihat sudah memahami
+- **D.** menunda bertanya sampai semua pelajaran telah selesai
 
-**Kunci: B.** Meminta penjelasan membantu anak memperoleh kesempatan belajar yang bermakna. Kesulitan tidak menghilangkan hak belajar atau membenarkan laporan pemahaman yang tidak benar.
+**Kunci: B.** Bertanya membantu Wati memahami petunjuk sehingga dapat mencoba sendiri. Bantuan yang menjelaskan berbeda dari mengambil alih seluruh tugas.
 
-## 11. Mudah
+## 11. Mudah — ID 38262
 
-Menjaga kebersihan ruang kelas merupakan kewajiban ....
+Di kelas ada tugas menyusun buku, mengumpulkan potongan kertas, dan mencatat perlengkapan. Siapa yang ikut bertanggung jawab menjaga kelas?
 
-A. hanya anak yang duduk paling dekat pintu
-B. hanya murid yang mempunyai alat kebersihan pribadi
-C. orang yang kebetulan datang paling akhir tanpa pembagian
-D. warga kelas sesuai peran serta kemampuannya
+- **A.** anak yang memiliki alat tulis terbanyak
+- **B.** anak yang duduk paling dekat tempat penyimpanan
+- **C.** anak yang terakhir selesai belajar, tanpa pembagian peran
+- **D.** warga kelas melalui peran yang disepakati dan sesuai kemampuan
 
-**Kunci: D.** Pengguna kelas ikut menjaga lingkungan melalui peran yang sesuai. Kepemilikan alat atau letak tempat duduk bukan satu-satunya dasar membebankan seluruh tugas.
+**Kunci: D.** Kebersihan dan keteraturan merupakan tanggung jawab bersama. Tugas dapat dibagi sesuai kebutuhan serta kemampuan, bukan semata-mata tempat duduk atau jumlah barang.
 
-## 12. Mudah
+## 12. Mudah — ID 38264
 
 Sita mengakui air minumnya tumpah dan meminta arahan untuk membereskannya. Sikap itu menunjukkan ....
 
-A. kesempatan menerima giliran membaca
-B. tanggung jawab terhadap akibat tindakannya
-C. hak memperoleh penjelasan tugas
-D. kesukaan memilih kegiatan
+- **A.** kesempatan menerima giliran membaca
+- **B.** tanggung jawab terhadap akibat tindakannya
+- **C.** hak memperoleh penjelasan tugas
+- **D.** kesukaan memilih kegiatan
 
 **Kunci: B.** Mengakui serta ikut mengurus akibat tumpahan sesuai arahan merupakan tanggung jawab. Hak menerima penjelasan atau giliran adalah contoh kesempatan yang diterima, bukan nama tindakan mengurus tumpahan ini.
 
-## 13. Mudah
+## 13. Mudah — ID 38266
 
-Di rumah, contoh tugas yang patut dibicarakan sesuai kemampuan anak ialah ....
+Orang tua meminta Raka memilih tugas rumah yang dapat ia kerjakan sendiri setelah belajar. Pilihan yang sesuai adalah ...
 
-A. merapikan buku belajarnya
-B. menentukan obat untuk anggota keluarga
-C. memperbaiki kabel listrik yang rusak sendirian
-D. mengangkat perabot yang sangat berat sendirian
+- **A.** menata buku belajarnya di tempat penyimpanan
+- **B.** mengurus semua pekerjaan rumah yang belum dibagi
+- **C.** mengatur jadwal kerja seluruh anggota keluarga
+- **D.** mengganti seluruh tugas orang tua tanpa pembicaraan
 
-**Kunci: A.** Merapikan buku merupakan contoh tugas ringan yang dapat disesuaikan dengan kemampuan. Pekerjaan yang berisiko atau memerlukan keahlian tidak dibebankan kepada anak tanpa pendamping yang tepat.
+**Kunci: A.** Menata buku merupakan pekerjaan ringan sesuai peran anak. Tugas lain memerlukan pertimbangan kemampuan, peran, bantuan, dan kesepakatan keluarga.
 
-## 14. Mudah
+## 14. Mudah — ID 38268
 
-Teman sedang belajar memperbaiki kesalahan tugas. Sikap yang patut diberikan kepadanya ialah ....
+Salah satu jawaban Mila keliru. Dua teman ingin membantunya. Ucapan yang menghargai Mila sekaligus membantu belajar ialah ...
 
-A. membahas kesalahan dengan julukan yang merendahkan
-B. tetap menghormatinya sambil membahas perbaikan perilaku
-C. menganggap seluruh usahanya selalu salah sejak itu
-D. menjadikan hadiah sebagai syarat agar ia boleh dijelaskan
+- **A.** “Jawabanmu salah, jadi semua usahamu tidak dihitung.”
+- **B.** “Mari kita periksa bagian ini. Kamu bisa mencoba lagi.”
+- **C.** “Aku akan mengganti jawabanmu tanpa menjelaskan apa yang salah.”
+- **D.** “Kamu boleh belajar lagi kalau sudah menjawab semuanya dengan benar.”
 
-**Kunci: B.** Kekeliruan dapat dibahas secara jelas dan diperbaiki sambil tetap menghargai orangnya. Penghormatan tidak dijadikan hadiah untuk anak yang selalu berhasil atau membawa sesuatu.
+**Kunci: B.** Kesalahan tertentu dapat diperiksa tanpa merendahkan anak atau menghilangkan kesempatan belajar. Kesempatan mencoba dan alasan yang jelas membantu perbaikan.
 
-## 15. Mudah
+## 15. Mudah — ID 38270
 
 Hak memakai fasilitas bersama disertai perhatian agar ....
 
-A. pemakai boleh menentukan semua aturan sendiri
-B. fasilitas menjadi milik pemakai pertama
-C. orang lain juga dapat menggunakannya sesuai pengaturan
-D. pengguna berikutnya tidak perlu diberi tahu perubahan
+- **A.** pemakai boleh menentukan semua aturan sendiri
+- **B.** fasilitas menjadi milik pemakai pertama
+- **C.** orang lain juga dapat menggunakannya sesuai pengaturan
+- **D.** pengguna berikutnya tidak perlu diberi tahu perubahan
 
 **Kunci: C.** Fasilitas bersama mendukung banyak pengguna. Perawatan dan pengaturan giliran menjaga kesempatan orang lain, bukan memberi kepemilikan penuh pada satu pemakai.
 
-## 16. Mudah
+## 16. Mudah — ID 38272
 
-Tugas menyiram sudah disepakati untuk sore ini. Menulis “akan menyiram” pada pagi hari berarti ....
+Kartu tanggung jawab menyebut “Sore ini: menata buku.” Pagi hari Rina menulis “akan kukerjakan”. Manakah status yang tepat saat itu?
 
-A. tugas telah selesai hanya karena ditulis
-B. semua tugas anggota lain ikut selesai
-C. tanaman pasti sudah disiram pada pagi hari
-D. rencana sudah ada, tetapi pelaksanaan sore belum dibuktikan
+- **A.** pekerjaan selesai karena sudah tertulis
+- **B.** semua buku pasti sudah ditata pagi itu
+- **C.** tidak ada rencana karena belum ada hasil
+- **D.** sudah ada rencana, pekerjaan masih menunggu pelaksanaan
 
-**Kunci: D.** Catatan akan menyatakan rencana. Pelaksanaan perlu dibuktikan dengan tindakan pada waktunya, tidak hanya keberadaan tulisan.
+**Kunci: D.** Kata akan menunjukkan rencana. Pekerjaan baru dinyatakan selesai ketika benar-benar dikerjakan.
 
-## 17. Mudah
+## 17. Mudah — ID 38274
 
-Perbedaan hak dan kesukaan tampak pada pernyataan ....
+Nala senang membaca buku bersampul biru, sedangkan Rafi menyukai sampul hijau. Pernyataan mana tepat tentang hak mereka?
 
-A. menyukai sebuah buku berarti boleh menyimpannya tanpa izin
-B. semua kesukaan pribadi harus diikuti seluruh kelas
-C. hak belajar hanya dimiliki yang menyukai sampul biru
-D. hak belajar dimiliki murid; warna sampul favorit dapat berbeda
+- **A.** hanya Nala berhak belajar jika buku biru tersedia
+- **B.** Rafi dapat memiliki buku hijau bersama tanpa izin
+- **C.** warna yang dipilih paling banyak menjadi syarat memperoleh hak belajar
+- **D.** keduanya berhak belajar meskipun kesukaan terhadap sampul berbeda
 
-**Kunci: D.** Hak tidak bergantung pada kesukaan warna atau benda tertentu. Keinginan terhadap barang juga tidak otomatis menjadi izin memiliki atau menggunakan tanpa batas.
+**Kunci: D.** Hak belajar berlaku bagi keduanya, bukan tergantung kesukaan. Suka suatu benda tidak berarti mendapat izin memilikinya.
 
-## 18. Mudah
+## 18. Mudah — ID 38276
 
-Waktu istirahat yang diatur sekolah membantu murid ....
+Jadwal kelas memiliki waktu belajar dan waktu istirahat. Mengapa jeda istirahat penting bagi murid?
 
-A. menggantikan semua waktu belajar sepanjang hari
-B. menetapkan bahwa hanya anak yang selesai lebih dulu boleh lelah
-C. membuat pengguna berikutnya tidak perlu diberi kesempatan
-D. memenuhi kebutuhan jeda di sela kegiatan belajar
+- **A.** menggantikan semua pelajaran yang belum selesai
+- **B.** menjadi hadiah hanya bagi murid yang selesai pertama
+- **C.** memindahkan semua tanggung jawab anak kepada teman yang masih belajar
+- **D.** memberi kesempatan beristirahat di sela kegiatan belajar
 
-**Kunci: D.** Jeda merupakan bagian pengaturan kegiatan yang memperhatikan kebutuhan murid. Ia tidak membatalkan seluruh tanggung jawab atau kebutuhan orang lain.
+**Kunci: D.** Jeda memperhatikan kebutuhan anak untuk beristirahat. Istirahat tidak harus diperoleh lewat kemenangan atau menjadi alasan menghapus seluruh tanggung jawab.
 
-## 19. Mudah
+## 19. Mudah — ID 38278
 
 Pensil itu milik Dina. Raka meminjamnya dari Dina dengan izin, bukan menerima hadiah. Siapa tetap pemilik pensil itu?
 
-A. Dina
-B. orang yang paling lama melihat pensil
-C. pencatat pinjaman
-D. Raka sejak pertama memakainya
+- **A.** Dina
+- **B.** orang yang paling lama melihat pensil
+- **C.** pencatat pinjaman
+- **D.** Raka sejak pertama memakainya
 
 **Kunci: A.** Pinjaman memberikan kesempatan penggunaan dengan batas tertentu. Ia berbeda dari pemberian barang, sehingga kepemilikan tidak berpindah hanya karena dipakai.
 
-## 20. Mudah
+## 20. Mudah — ID 38280
 
-Keluarga membagi pekerjaan ringan. Jika Wati belum memahami tugasnya, langkah yang bertanggung jawab ialah ....
+Dalam daftar tugas keluarga, Wati diminta menata “perlengkapan”. Ia tidak tahu benda mana yang dimaksud. Apa langkah yang tepat?
 
-A. langsung menulis nama orang lain sebagai pelaksana
-B. mengira tugas yang belum dipahami pasti tidak perlu dibahas
-C. meminta penjelasan agar dapat mengerjakannya dengan tepat
-D. mengaku selesai sebelum mengetahui tugasnya
+- **A.** pindahkan semua benda yang terlihat ke satu wadah
+- **B.** tulis nama orang lain sebagai penata tanpa bertanya
+- **C.** tanyakan benda yang perlu ditata dan tempat penyimpanannya
+- **D.** beri tanda selesai pada daftar sebelum mulai
 
-**Kunci: C.** Meminta penjelasan membantu pelaksanaan yang benar. Mengakui belum memahami lebih berguna daripada mengarang hasil atau memindahkan penugasan sendiri.
+**Kunci: C.** Tanggung jawab memerlukan pemahaman yang jelas mengenai tugas. Pertanyaan membantu mengetahui benda dan tempat yang dimaksud.
 
-## 21. Mudah
+## 21. Mudah — ID 38282
 
-Keamanan tempat belajar berkaitan dengan ....
+Guru mengetahui ada bagian meja belajar model yang longgar dan meminta anak memilih tempat lain. Tujuan tindakan itu ialah ...
 
-A. hak memakai setiap barang pribadi tanpa izin
-B. jaminan semua hasil tugas selalu sama
-C. hak belajar dalam lingkungan yang terlindungi
-D. kesamaan semua pendapat murid
+- **A.** mengurangi hak belajar anak yang melapor
+- **B.** memindahkan hak milik meja kepada murid
+- **C.** menjaga kesempatan belajar dalam lingkungan yang aman
+- **D.** membuat semua anak mendapat hasil tugas sama
 
-**Kunci: C.** Lingkungan belajar perlu dikelola agar anak terlindungi. Menyampaikan penghalang atau kerusakan kepada pendamping mendukung tujuan ini.
+**Kunci: C.** Anak memerlukan lingkungan belajar yang terlindungi. Menangani masalah fasilitas dan menyediakan tempat belajar lain menjaga kebutuhan tersebut.
 
-## 22. Mudah
+## 22. Mudah — ID 38284
 
-Apabila mendapati fasilitas kelas rusak, murid dapat membantu dengan ....
+Nala melihat penggaris kelas retak ketika hendak memakainya. Ia tidak tahu siapa yang membuatnya retak. Apa yang dapat ia sampaikan?
 
-A. mencatat alat itu pasti baru tanpa memeriksa
-B. meminta teman menggunakannya untuk membuktikan
-C. memberi tahu guru tentang keadaan yang diketahui
-D. menganggap semua pengguna pasti sengaja merusak
+- **A.** laporkan penggaris masih baik karena belum dipakai Nala
+- **B.** sebut pengguna sebelumnya pasti penyebabnya
+- **C.** laporkan retaknya penggaris kepada guru tanpa menebak penyebab
+- **D.** minta teman memakai penggaris dulu agar penyebabnya diketahui
 
-**Kunci: C.** Laporan yang benar membantu pendamping memeriksa dan menentukan tindak lanjut. Kondisi rusak tidak otomatis membuktikan niat setiap pengguna.
+**Kunci: C.** Kondisi retak dapat dilaporkan sesuai pengamatan. Penyebab belum diketahui, dan guru dapat menentukan tindak lanjut terhadap alat.
 
-## 23. Mudah
+## 23. Mudah — ID 38286
 
-Tio sudah mendapat satu giliran berbicara. Teman lain belum. Jika pengaturannya semua mendapat satu giliran lebih dahulu, Tio perlu ....
+Pada permainan berbagi gagasan, setiap anak memperoleh satu kartu giliran sebelum siapa pun mendapat giliran kedua. Tio sudah memakai kartunya. Dito belum. Tindakan Tio ialah ...
 
-A. menganggap hadir berarti teman sudah berbicara
-B. memberi ruang bagi teman yang belum mendapat giliran
-C. mengulang terus agar pendapatnya paling diingat
-D. mengubah daftar supaya semua tampak telah mendapat giliran
+- **A.** minta kartu kedua karena sudah memiliki gagasan baru
+- **B.** tunggu sampai Dito dan peserta lain mendapat giliran pertama
+- **C.** beri tanda giliran Dito selesai karena ia sudah hadir
+- **D.** menentukan bahwa giliran kedua dimulai sebelum semua kartu pertama dipakai
 
-**Kunci: B.** Menghargai pengaturan kesempatan membantu hak teman berpendapat. Kehadiran atau daftar nama tidak menggantikan penyampaian yang nyata.
+**Kunci: B.** Aturan menjaga kesempatan semua peserta. Tio masih dapat menyampaikan ide baru setelah peserta lain memperoleh giliran pertama.
 
-## 24. Mudah
+## 24. Mudah — ID 38288
 
-Ketika sakit, anak tetap memerlukan ....
+Nuri merasa tidak sehat ketika sedang mengerjakan tugas ringan di rumah. Apa yang perlu ia lakukan?
 
-A. kewajiban memilih obat sendiri tanpa bertanya
-B. larangan memberi tahu keadaan tubuhnya
-C. tugas fisik yang makin berat sebagai bukti bersungguh-sungguh
-D. perhatian dan perlindungan dari orang dewasa yang bertanggung jawab
+- **A.** menyembunyikan kondisinya agar tugas tidak berubah
+- **B.** menyelesaikan semua tugas anggota keluarga sebelum boleh meminta bantuan
+- **C.** menyatakan ia tidak memerlukan pendampingan walau belum mengetahui keadaannya
+- **D.** memberi tahu orang dewasa yang bertanggung jawab dan mengikuti arahan yang sesuai
 
-**Kunci: D.** Anak dapat menyampaikan keadaannya dan memperoleh pendampingan yang sesuai. Keluhan tidak dijadikan alasan memperberat tugas atau memaksa penanganan sendiri.
+**Kunci: D.** Anak tetap berhak mendapat perhatian dan perlindungan. Menyampaikan keadaan kepada orang dewasa membantu pengaturan kegiatan sesuai kebutuhannya.
 
-## 25. Mudah
+## 25. Mudah — ID 38290
 
-Laporan tugas yang bertanggung jawab menyebut ....
+Laporan kegiatan Nino perlu mencatat pekerjaan yang sudah selesai dan yang belum. Ia sudah menyiapkan kertas, tetapi belum mengisi label. Kalimat yang benar ialah ...
 
-A. semua rencana sebagai pekerjaan yang sudah selesai
-B. hanya bagian yang berhasil agar kekurangan tidak terlihat
-C. nama teman sebagai pengganti tanpa mengetahui pelaksana sebenarnya
-D. bagian yang sudah dikerjakan serta bagian yang belum
+- **A.** “Kertas dan label sudah siap.”
+- **B.** “Belum ada pekerjaan yang dilakukan.”
+- **C.** “Label siap, kertas belum disiapkan.”
+- **D.** “Kertas siap. Label belum diisi.”
 
-**Kunci: D.** Ketepatan laporan membantu mengetahui kemajuan dan kebutuhan tindak lanjut. Rencana dan pekerjaan nyata perlu dibedakan.
+**Kunci: D.** Menyiapkan kertas merupakan kemajuan nyata. Label belum selesai, sehingga laporan perlu menyebut kedua status apa adanya.
 
-## 26. Mudah
+## 26. Mudah — ID 38292
 
 Teman mempunyai pendapat berbeda. Menghargai hak berpendapat berarti ....
 
-A. harus menganggap semua pendapatnya selalu benar
-B. mengganti pendapatnya dalam catatan agar sama
-C. memberinya kesempatan menyampaikan alasan dengan tertib
-D. menghapus kesempatan orang yang tidak setuju
+- **A.** harus menganggap semua pendapatnya selalu benar
+- **B.** mengganti pendapatnya dalam catatan agar sama
+- **C.** memberinya kesempatan menyampaikan alasan dengan tertib
+- **D.** menghapus kesempatan orang yang tidak setuju
 
 **Kunci: C.** Hak berpendapat memberi ruang untuk menyampaikan gagasan. Isinya masih dapat ditanggapi melalui alasan dan pembahasan yang menghargai orangnya.
 
-## 27. Mudah
+## 27. Mudah — ID 38294
 
-Merawat buku kelas membantu hubungan antara ....
+Buku kelas berisi cerita yang akan dibaca oleh dua kelompok. Mengapa kelompok pertama perlu menjaga buku tetap utuh?
 
-A. kewajiban pemakai dan hak menguasai seluruh giliran
-B. kewajiban pemakai dan kesempatan pembaca lain
-C. hak menggunakan dan kepemilikan permanen buku oleh peminjam
-D. kesempatan membaca dan pembatalan semua tugas perawatan
+- **A.** kelompok pertama memperoleh hak memiliki buku selamanya
+- **B.** kelompok berikutnya juga dapat membaca semua bagian cerita
+- **C.** kelompok berikutnya tidak perlu mengembalikan buku
+- **D.** buku yang telah dipakai tidak boleh diperiksa lagi
 
-**Kunci: B.** Perawatan menjaga buku dapat dipakai oleh pembaca berikutnya. Ia tidak memberi penguasaan seluruh giliran, membatalkan tugas perawatan, atau mengubah pinjaman menjadi kepemilikan permanen.
+**Kunci: B.** Perawatan menjaga bahan bacaan tetap dapat digunakan. Tanggung jawab pemakai mendukung hak pembaca berikutnya.
 
-## 28. Mudah
+## 28. Mudah — ID 38296
 
-Dani lupa tugas merapikan dan ingin memperbaikinya. Respons yang mendukung tanggung jawab ialah ....
+Dani lupa mengembalikan kartu sebelum pelajaran berikutnya. Guru mengetahui kartu masih pada Dani. Langkah yang tepat ialah ...
 
-A. membahas bagian yang terlewat lalu mengerjakannya sesuai arahan
-B. menuliskan tugas selesai agar masalah tidak terlihat
-C. menganggap sekali lupa berarti semua usahanya selalu salah
-D. menyatakan ia tidak berhak mengikuti pelajaran lagi
+- **A.** kembalikan kartu sesuai arahan dan lanjutkan kegiatan belajar sebagaimana diatur
+- **B.** catat kartu sudah kembali meski masih dipegang Dani
+- **C.** hapus semua kemajuan yang pernah dilakukan Dani
+- **D.** larang Dani mengikuti seluruh pelajaran berikutnya
 
-**Kunci: A.** Pembetulan menargetkan tugas yang belum dilakukan. Kekeliruan tidak menghapus hak belajar dan tidak membenarkan catatan palsu atau label menyeluruh pada pribadi.
+**Kunci: A.** Perbaikan diarahkan pada kartu yang belum kembali. Kesalahan tertentu tidak membuat hak belajar hilang atau membenarkan catatan palsu.
 
-## 29. Mudah
+## 29. Mudah — ID 38298
 
-Menerima bantuan teman tidak otomatis berarti ....
+Lela membantu Rafi menata buku hari ini. Besok Rafi kembali mendapat tugas yang sama. Apa yang belum dapat disimpulkan dari bantuan hari ini?
 
-A. tugas yang dibantu tetap perlu diselesaikan
-B. terima kasih dapat disampaikan
-C. semua tugas berikutnya menjadi kewajiban teman itu
-D. bantuan yang nyata patut diakui
+- **A.** Rafi menerima bantuan nyata hari ini
+- **B.** ucapan terima kasih kepada Lela sesuai dengan keadaan
+- **C.** Lela telah menyetujui untuk menggantikan seluruh tugas berikutnya
+- **D.** tugas yang dibantu perlu diselesaikan
 
-**Kunci: C.** Bantuan tertentu belum menjadi persetujuan untuk mengambil seluruh tugas berikutnya. Mengakui bantuan dan menyelesaikan pekerjaan tetap dapat dilakukan.
+**Kunci: C.** Kesediaan membantu satu kali tidak otomatis menjadi persetujuan untuk semua kesempatan berikutnya.
 
-## 30. Mudah
+## 30. Mudah — ID 38300
 
-Menjaga waktu giliran memakai alat kelas merupakan contoh ....
+Satu set kartu digunakan bergiliran. Beni mengembalikannya tepat saat giliran Mila mulai. Nilai tanggung jawab yang terlihat adalah ...
 
-A. larangan bertanya tentang cara memakai alat
-B. tanggung jawab yang mendukung kesempatan pemakai berikutnya
-C. izin mengabaikan kondisi alat asal waktunya tepat
-D. pemindahan hak milik alat kepada semua pencatat
+- **A.** memindahkan kepemilikan kartu kepada Mila secara permanen
+- **B.** menghargai waktu pemakaian sehingga Mila mendapat kesempatan
+- **C.** membuktikan bahwa kartu tidak perlu diperiksa kondisinya
+- **D.** menghapus semua aturan perawatan pada giliran Mila
 
-**Kunci: B.** Waktu giliran menjaga pembagian kesempatan. Kondisi, cara penggunaan, dan kebutuhan bertanya tetap perlu diperhatikan; satu unsur tidak menggantikan semuanya.
+**Kunci: B.** Pengembalian tepat waktu membantu giliran berikutnya berjalan. Hak pinjam tidak mengubah kepemilikan dan aturan perawatan tetap berlaku.
 
-## 31. Sedang
+## 31. Sedang — ID 38302
 
-Reni belum membereskan kertas prakarya, sementara pelajaran berikutnya segera dimulai. Guru akan membahas waktu perbaikannya. Teman berkata Reni tidak boleh belajar lagi sampai akhir semester. Penilaian yang tepat ialah ....
+Reni belum membereskan kertas prakarya ketika pelajaran selanjutnya akan dimulai. Guru akan mengatur perbaikan tugas tersebut. Teman mengusulkan agar Reni tidak mengikuti pelajaran lagi. Tanggapan mana tepat?
 
-A. hak belajar hanya dimiliki anak yang tidak pernah lupa tugas
-B. tugas perlu diselesaikan, tetapi usul menghilangkan hak belajar tidak patut
-C. semua tugas Reni dianggap selesai karena pelajaran berikutnya dimulai
-D. teman dapat menentukan hilangnya semua kesempatan belajar Reni
+- **A.** tugas dianggap selesai karena Reni telah datang ke pelajaran baru
+- **B.** tugas yang belum selesai perlu diurus tanpa menghilangkan hak Reni untuk belajar
+- **C.** Reni bebas dari semua tugas kelas setelah pelajaran dimulai
+- **D.** kesempatan belajar diberikan hanya setelah setiap tugas kebersihan sempurna
 
-**Kunci: B.** Tanggung jawab atas kertas tetap dibahas dan diatur perbaikannya. Kesalahan tugas tidak menjadi dasar mencabut hak belajar atau memberi teman kewenangan menghukum tanpa batas.
+**Kunci: B.** Hak belajar dan tanggung jawab atas sisa prakarya merupakan dua hal. Guru dapat menentukan waktu perbaikan yang patut tanpa mengambil hak belajar.
 
-## 32. Sedang
+## 32. Sedang — ID 38304
 
-Kakak dan adik memakai satu meja. Kakak sudah memindahkan bukunya, tetapi potongan bahan kerajinan masih ada. Apa yang perlu diperiksa agar kesempatan adik benar-benar tersedia?
+Meja bersama diperlukan untuk menggambar oleh adik. Kakak telah menyelesaikan gilirannya dan mengambil buku, tetapi sisa kertas masih memenuhi meja. Apa yang harus dipastikan sebelum adik mulai?
 
-A. kesiapan meja setelah seluruh sisa kegiatan dibereskan
-B. apakah nama adik sudah ditulis pada jadwal saja
-C. apakah waktu giliran habis tanpa melihat keadaan meja
-D. apakah Kakak sudah berjanji merapikan walaupun sisa masih ada
+- **A.** sisa bahan dibereskan sehingga tempat menggambar benar-benar tersedia
+- **B.** nama adik sudah tercetak pada jadwal
+- **C.** jadwal Kakak telah berakhir meskipun meja belum siap
+- **D.** Kakak telah berjanji pada waktu lain untuk merapikan
 
-**Kunci: A.** Jadwal dan niat membantu pengaturan, tetapi meja perlu siap digunakan secara nyata. Memindahkan satu jenis barang belum memastikan semua sisa sudah tertangani.
+**Kunci: A.** Jadwal menentukan waktu giliran; keadaan meja menentukan apakah kesempatan benar-benar dapat digunakan. Keduanya perlu terpenuhi.
 
-## 33. Sedang
+## 33. Sedang — ID 38306
 
-Bima bertugas mengangkat bahan, tetapi hari itu lengannya sedang dalam pemulihan dan guru membatasi tugas angkat. Ia dapat mencatat dan membacakan daftar. Pilihan yang menjaga tanggung jawab serta kebutuhannya ialah ....
+Guru membatasi tugas angkat bagi Bima yang sedang memulihkan lengannya. Bima sanggup membaca daftar dan mencocokkan bahan. Apa penyesuaian yang tetap memberi Bima kesempatan berkontribusi?
 
-A. memaksanya mengangkat agar semua melakukan gerakan identik
-B. menulis bahwa ia sudah mengangkat padahal tidak
-C. membahas penyesuaian peran yang tetap mendukung pekerjaan kelompok
-D. menyatakan ia tidak boleh ikut belajar karena tugasnya berubah
+- **A.** beri tugas angkat yang sama seperti semua teman meskipun guru membatasi
+- **B.** tulis Bima telah mengangkat tanpa benar-benar mengerjakannya
+- **C.** beri peran membaca dan mencocokkan daftar yang membantu tugas kelompok
+- **D.** hapus nama Bima dari kegiatan belajar
 
-**Kunci: C.** Kebutuhan yang telah dinyatakan perlu diperhatikan. Penyesuaian dapat memberi jalan berkontribusi melalui tugas yang sesuai, dengan laporan yang jujur.
+**Kunci: C.** Peran dapat disesuaikan dengan keadaan dan kemampuan. Membaca serta mencocokkan daftar adalah pekerjaan nyata tanpa melanggar batas yang telah ditetapkan.
 
-## 34. Sedang
+## 34. Sedang — ID 38308
 
-Empat anak masing-masing mendapat dua kesempatan mencoba alat. Satu anak belum memahami petunjuk, meskipun sudah dua kali dipanggil. Mengapa jumlah panggilan saja belum cukup menilai kesempatan belajarnya?
+Mila mendapat dua giliran mencoba alat model, sama seperti tiga teman lain. Namun, sampai giliran berakhir ia belum memahami petunjuk dan belum dapat mencoba. Apa yang masih diperlukan?
 
-A. dua panggilan berarti semua kebutuhan pasti telah terpenuhi
-B. yang belum paham sebaiknya tidak dimasukkan dalam kegiatan
-C. jumlah kesempatan hanya dihitung dari banyaknya nama di daftar
-D. ia juga memerlukan petunjuk yang dapat dipahami untuk menjalankan tugas
+- **A.** cukup tulis dua giliran karena semua anak menerima jumlah sama
+- **B.** berikan satu tugas lain tanpa menjelaskan petunjuk
+- **C.** anggap Mila sudah mampu karena telah dipanggil dua kali
+- **D.** penjelasan yang dapat dipahami dan kesempatan mencoba setelahnya
 
-**Kunci: D.** Kesempatan yang bermakna mempertimbangkan akses pada petunjuk dan kesiapan menjalankan kegiatan. Jumlah panggilan tidak menjelaskan apakah anak dapat memahami tugas yang diminta.
+**Kunci: D.** Kesempatan yang bermakna membutuhkan petunjuk yang dapat dipahami dan pelaksanaan nyata, bukan hanya jumlah pemanggilan.
 
-## 35. Sedang
+## 35. Sedang — ID 38310
 
 
 
-![Ilustrasi soal](gambar/035-1.png)
+![Ilustrasi soal](gambar/03-giliran-buku.png)
 
 
 Hubungan bagian C dengan D paling tepat dijelaskan sebagai ....
 
-A. kesempatan Raka pada A menghapus giliran Nisa pada D
-B. pengembalian sesuai giliran membantu Nisa memperoleh kesempatan membaca
-C. giliran Nisa membuat Raka dianggap belum pernah mendapat kesempatan membaca
-D. perawatan halaman pada B berarti pengembalian C boleh dihilangkan
+- **A.** kesempatan Raka pada A menghapus giliran Nisa pada D
+- **B.** pengembalian sesuai giliran membantu Nisa memperoleh kesempatan membaca
+- **C.** giliran Nisa membuat Raka dianggap belum pernah mendapat kesempatan membaca
+- **D.** perawatan halaman pada B berarti pengembalian C boleh dihilangkan
 
 **Kunci: B.** C menunjukkan pengembalian sesuai giliran sehingga D dapat berlangsung. B menjaga kondisi, tetapi tidak mengganti pengembalian; giliran Nisa juga tidak menghapus kesempatan Raka yang telah terjadi pada A.
 
-## 36. Sedang
+## 36. Sedang — ID 38312
 
-Keluarga membagi pekerjaan tanpa menetapkan bahwa memasak hanya tugas perempuan atau merapikan hanya tugas laki-laki. Mereka mempertimbangkan kemampuan serta pendampingan. Prinsip yang tampak ialah ....
+Keluarga membagi tugas ringan antara dua kakak dan satu adik. Mereka membahas kemampuan masing-masing, bukan menetapkan tugas menurut jenis kelamin. Prinsip pembagian itu ialah ...
 
-A. kemampuan tidak perlu dibahas jika nama sudah tercatat
-B. orang yang paling kecil selalu mendapat tugas terbanyak
-C. semua anggota harus mengerjakan tugas berisiko yang sama
-D. pembagian tanggung jawab tidak semata-mata ditentukan jenis kelamin
+- **A.** menetapkan semua pekerjaan menurut siapa paling tua
+- **B.** memberikan semua tugas kepada satu orang yang paling cepat
+- **C.** membagi tugas hanya dari kesukaan tanpa melihat kemampuan
+- **D.** menyesuaikan tanggung jawab dengan kemampuan dan kebutuhan nyata
 
-**Kunci: D.** Tugas dipertimbangkan menurut keadaan nyata, kemampuan, dan pendampingan. Jenis kelamin saja bukan alasan membebankan atau melarang seluruh jenis kontribusi.
+**Kunci: D.** Pembagian patut mempertimbangkan kebutuhan, kemampuan, dan pendampingan. Jenis kelamin tidak menentukan semua tugas yang dapat dilakukan seseorang.
 
-## 37. Sedang
+## 37. Sedang — ID 38314
 
-Raka memakai ruang baca sesuai jadwal, tetapi berbicara keras sampai mengganggu pembaca lain. Apa yang perlu dibedakan?
+Raka berada di ruang baca sesuai jadwal, tetapi suaranya mengganggu teman yang sedang membaca. Apa yang dapat diakui dan apa yang perlu diperbaiki?
 
-A. hak memakai ruang dan kewajiban menghormati kegiatan pengguna lain
-B. hak memakai ruang berarti bebas menentukan suara semua orang
-C. pembaca lain kehilangan hak belajar karena datang belakangan
-D. jadwal yang tepat membuktikan seluruh cara pemakaian tepat
+- **A.** waktu penggunaan sesuai; cara memakai ruang perlu menghormati ketenangan pembaca lain
+- **B.** waktu penggunaan belum sesuai hanya karena suara Raka keras
+- **C.** seluruh cara penggunaan sesuai karena Raka mendapat jadwal
+- **D.** pembaca lain perlu kehilangan giliran jika merasa terganggu
 
-**Kunci: A.** Waktu pemakaian dapat sesuai sementara cara memakai belum menghargai orang lain. Hak penggunaan tidak membenarkan gangguan terhadap kesempatan pengguna lain.
+**Kunci: A.** Jadwal dan cara pemakaian merupakan dua unsur. Waktu sesuai tidak menghapus tanggung jawab menjaga kesempatan orang lain membaca.
 
-## 38. Sedang
+## 38. Sedang — ID 38316
 
-Sari membantu merapikan meja setelah kegiatan, lalu meminta seluruh usulnya selalu dipilih dalam rapat kelas sebagai balasan. Mengapa permintaan itu perlu ditinjau?
+Sari telah membantu menata meja. Ia kemudian meminta semua usulnya dipilih pada rapat kelas sebagai balasan. Cara menghargai kontribusi Sari yang tepat adalah ...
 
-A. kontribusi merapikan bukan hak menentukan semua keputusan
-B. hasil keputusan cukup dilihat dari siapa paling banyak merapikan
-C. kontribusi merapikan menjadi tidak berguna jika usul tidak dipilih
-D. hanya yang belum membantu boleh memberi alasan dalam rapat
+- **A.** akui bantuan menata meja dan tetap bahas usul semua anggota menurut alasannya
+- **B.** akui bantuan hanya jika usul Sari kalah
+- **C.** pilih usul Sari tanpa membahas alasan teman
+- **D.** minta Sari tidak lagi memberi usul karena sudah berkontribusi
 
-**Kunci: A.** Bantuan patut diakui tanpa menjadi kewenangan menguasai keputusan. Usul tetap dibahas berdasarkan alasan dan kesempatan semua anggota.
+**Kunci: A.** Bantuan patut dihargai sesuai tindakan yang terjadi. Menentukan keputusan bersama tetap memerlukan kesempatan dan pertimbangan alasan seluruh anggota.
 
-## 39. Sedang
+## 39. Sedang — ID 38318
 
-Tugas Nisa sudah dikerjakan, tetapi ia mencatat seluruh hasil kelompok sebagai pekerjaannya sendiri. Bagian tanggung jawab yang masih perlu diperbaiki ialah ....
+Nisa mewarnai judul, Rafi menggambar, dan Beni menulis isi poster. Nisa menuliskan “Seluruh poster dibuat oleh Nisa”. Perbaikan yang tepat ialah ...
 
-A. waktu penyelesaian bagiannya yang sudah dinyatakan selesai
-B. jumlah halaman hasil kelompok tanpa memeriksa siapa mengerjakan
-C. penghapusan semua perannya karena satu laporan belum tepat
-D. kejujuran pengakuan kontribusi
+- **A.** hapus nama Nisa karena laporannya keliru
+- **B.** catat hanya Nisa karena ia menulis laporan
+- **C.** tukar nama Nisa dan Beni tanpa mengubah peran lain
+- **D.** catat ketiga peran sesuai pekerjaan yang benar-benar dilakukan
 
-**Kunci: D.** Fakta tugas Nisa selesai dapat diakui; bagian yang belum tepat adalah klaim mengerjakan seluruh hasil. Laporan perlu mengakui tugas anggota lain tanpa menghapus peran Nisa atau hanya menghitung halaman.
+**Kunci: D.** Mewarnai judul tetap merupakan kontribusi nyata Nisa. Laporan harus membatasi pengakuan pada peran sebenarnya dan menyebut kontribusi teman.
 
-## 40. Sedang
+## 40. Sedang — ID 38320
 
 Murid ingin memberi pendapat, tetapi belum mendapat giliran. Mana yang sekaligus menjaga suaranya dan kesempatan teman?
 
-A. menandai ingin berbicara lalu meminta giliran melalui pengaturan yang disepakati
-B. memotong setiap kalimat teman agar suaranya tidak terlewat
-C. menghapus semua giliran teman karena dirinya belum bicara
-D. menulis dirinya sudah berbicara agar catatan tampak seimbang
+- **A.** menandai ingin berbicara lalu meminta giliran melalui pengaturan yang disepakati
+- **B.** memotong setiap kalimat teman agar suaranya tidak terlewat
+- **C.** menghapus semua giliran teman karena dirinya belum bicara
+- **D.** menulis dirinya sudah berbicara agar catatan tampak seimbang
 
 **Kunci: A.** Hak berpendapat dapat diperjuangkan dengan cara yang tidak mengambil kesempatan orang lain. Catatan perlu tetap membedakan keinginan berbicara dan giliran yang sudah terjadi.
 
-## 41. Sedang
+## 41. Sedang — ID 38322
 
-Ada bahan yang harus dibawa untuk tugas, tetapi keluarga Tio belum dapat menyediakannya. Apa yang membantu hak belajarnya sambil tetap mengurus tugas?
+Tio belum membawa bahan prakarya karena keluarganya belum dapat menyediakan. Kelas tetap akan belajar membuat kolase. Apa langkah yang mendukung hak belajar Tio tanpa mengabaikan kebutuhan tugas?
 
-A. menuntut teman menyerahkan barang pribadi tanpa persetujuan
-B. menulis bahwa Tio sudah membawa bahan meskipun belum ada
-C. menyuruh Tio tidak datang belajar tanpa membicarakan hambatan
-D. menjelaskan kebutuhan kepada guru untuk membahas bahan pengganti atau dukungan
+- **A.** catat Tio sudah membawa bahan meskipun belum ada
+- **B.** minta Tio memakai barang pribadi teman tanpa izin
+- **C.** tunda semua pelajaran Tio sampai ia dapat membawa bahan sendiri
+- **D.** bicarakan dengan guru bahan pengganti atau bantuan yang tersedia dan diizinkan
 
-**Kunci: D.** Pembicaraan membuka kemungkinan dukungan atau cara lain yang sesuai. Kendala bahan bukan alasan menghilangkan kesempatan belajar, dan bantuan perlu memperhatikan izin pemilik barang.
+**Kunci: D.** Kendala bahan dapat dibahas agar ada dukungan yang layak. Hak belajar tidak bergantung pada kepemilikan bahan tertentu, dan barang pribadi tetap membutuhkan izin.
 
-## 42. Sedang
+## 42. Sedang — ID 38324
 
-Piket kelas telah dibagi. Mira absen dengan alasan yang diketahui guru. Teman ingin menulis bahwa ia sudah menjalankan piket agar semua kolom terisi. Mengapa itu bukan penyelesaian yang tepat?
+Mira absen dengan alasan yang telah diketahui guru. Kolom piketnya belum terisi. Kelompok hendak memperbarui catatan. Mana yang tepat?
 
-A. Mira harus kehilangan semua giliran belajar berikutnya
-B. catatan perlu mencerminkan pelaksanaan; pengganti atau tindak lanjut dibahas secara jelas
-C. kolom terisi selalu lebih penting daripada pekerjaan yang terjadi
-D. ketidakhadiran membuat semua tugas sekelas ikut selesai
+- **A.** beri tanda sudah piket sendiri meskipun Mira tidak hadir
+- **B.** catat Mira berhalangan dan bicarakan penyesuaian tugas dengan guru
+- **C.** anggap tugas semua anggota selesai karena Mira absen
+- **D.** hapus Mira dari seluruh jadwal belajar berikutnya
 
-**Kunci: B.** Mengakui alasan absen berbeda dari mengarang tugas telah dilakukan. Pelaksanaan tetap perlu diatur bersama dengan catatan yang jujur dan penyesuaian yang patut.
+**Kunci: B.** Catatan menjelaskan keadaan nyata. Penyesuaian tugas dapat dibicarakan secara patut, tanpa mengarang pelaksanaan atau menghilangkan kesempatan belajar.
 
-## 43. Sedang
+## 43. Sedang — ID 38326
 
-Rudi sudah berhenti memakai komputer pada akhir gilirannya, tetapi akunnya masih terbuka. Guru meminta setiap pemakai keluar dari akun sebelum pengguna lain masuk. Tindakan yang melengkapi tanggung jawab ialah ....
+Rudi telah selesai memakai perangkat belajar bersama pada waktunya, tetapi sesi pribadi masih terbuka. Guru meminta setiap pengguna menutup sesinya sebelum giliran berikut. Apa tindak lanjut yang sesuai?
 
-A. menulis waktu selesai tanpa menutup akun
-B. membagikan kata sandi kepada pengguna berikutnya
-C. keluar dari akun mengikuti arahan sebelum menyerahkan penggunaan
-D. menganggap waktu giliran menghapus kebutuhan menjaga akun
+- **A.** minta teman berikut memakai sesi Rudi meskipun bukan miliknya
+- **B.** hanya tulis bahwa waktu penggunaan telah selesai
+- **C.** tutup sesi pribadi sesuai arahan sebelum menyerahkan perangkat
+- **D.** anggap semua data pribadi berubah menjadi milik kelas setelah giliran berakhir
 
-**Kunci: C.** Pergantian waktu dan penutupan akun merupakan dua langkah berbeda. Mengikuti arahan keluar dari akun menjaga penggunaan berikutnya tanpa membagikan akses pribadi.
+**Kunci: C.** Waktu giliran dan penutupan sesi merupakan langkah terpisah. Menutup sesi pribadi menjaga data dan mempersilakan pengguna berikut memakai akses yang sesuai.
 
-## 44. Sedang
+## 44. Sedang — ID 38328
 
-Kiki belum memahami satu bagian tugas. Teman bersedia menjelaskan, tetapi mengusulkan menulis jawaban atas nama Kiki seolah-olah Kiki telah memahami. Perbaikan bantuan yang tepat ialah ....
+Kiki belum memahami satu langkah tugas. Temannya menawarkan mengisi semua jawaban atas nama Kiki. Bentuk bantuan yang lebih tepat ialah ...
 
-A. ubah nama pemilik tugas menjadi nama penolong tanpa pembahasan
-B. tulis jawaban agar semua kesulitan tercatat hilang
-C. jelaskan langkah lalu beri Kiki kesempatan mencoba dan menyatakan bagian yang masih sulit
-D. anggap Kiki tidak perlu menerima penjelasan karena sudah ada teman membantu
+- **A.** isi seluruh jawaban dan laporkan Kiki sudah memahami
+- **B.** tukar nama pada lembar kerja agar hasil tampak berasal dari penolong
+- **C.** jelaskan langkah yang belum dipahami, lalu beri Kiki kesempatan mencoba sendiri
+- **D.** berikan jawaban akhir saja tanpa memberi Kiki kesempatan menanyakan bagian sulit
 
-**Kunci: C.** Bantuan belajar bertujuan mendukung pemahaman serta kesempatan mencoba. Hasil yang ditulis orang lain belum menjadi bukti pemahaman Kiki dan tidak boleh dilaporkan demikian.
+**Kunci: C.** Bantuan belajar mendukung pemahaman, bukan hanya menghasilkan lembar jawaban. Percobaan dan pertanyaan Kiki memberikan informasi mengenai kemajuannya.
 
-## 45. Sedang
+## 45. Sedang — ID 38330
 
-Pada jadwal, ruang dipakai kelas A hingga pukul sepuluh, lalu B. A ingin tambahan waktu, sedangkan B sudah menunggu. Cara bertanggung jawab menyampaikan kebutuhan ialah ....
+Dalam jadwal permainan model, A memakai papan hingga pukul 10.00, lalu B. A ingin tambahan waktu dan B sudah siap. Bagaimana A menyampaikan kebutuhan?
 
-A. mengubah jadwal lama diam-diam menjadi nama A
-B. langsung menutup pintu agar B tidak masuk
-C. membicarakan penyesuaian tanpa mengambil giliran B sepihak
-D. menganggap kebutuhan A membuat kebutuhan B tidak ada
+- **A.** ubah semua jadwal menjadi nama A karena permintaan tambahan telah diajukan
+- **B.** gunakan papan pada giliran B sambil menunggu jawaban
+- **C.** minta penyesuaian kepada pemandu dan B tanpa mengambil waktu B sepihak
+- **D.** tulis bahwa B telah setuju meski belum ditanya
 
-**Kunci: C.** Kebutuhan tambahan dapat dibicarakan melalui pengelola dan pihak terkait. Pengakuan kebutuhan satu pihak tidak menghapus kesempatan pihak lain atau membenarkan perubahan tersembunyi.
+**Kunci: C.** Kebutuhan tambahan dapat dibicarakan, tetapi giliran B masih berlaku sampai ada persetujuan. Keinginan satu pihak bukan keputusan bersama.
 
-## 46. Sedang
+## 46. Sedang — ID 38332
 
-Seorang murid melaporkan kerusakan meja yang baru ditemukannya. Teman langsung berkata pelapor pasti perusaknya. Apa kekeliruan penilaian itu?
+Dodi menemukan meja karya rusak dan melapor kepada guru. Teman menuduh Dodi pasti penyebabnya karena pertama melapor. Apa yang keliru pada tuduhan itu?
 
-A. pelapor pasti bukan penyebab karena selalu yang pertama berbicara
-B. penemuan kerusakan membuat pemeriksaan sebab tidak diperlukan
-C. mengetahui atau melaporkan kerusakan belum membuktikan penyebabnya
-D. orang yang terakhir memakai pasti sengaja merusak tanpa perlu bukti
+- **A.** semua orang yang melapor pasti tidak pernah menyebabkan kerusakan
+- **B.** orang pertama yang melapor selalu bertanggung jawab atas kejadian
+- **C.** laporan Dodi tidak membuktikan apakah ia menyebabkan kerusakan
+- **D.** guru tidak perlu memeriksa penyebab jika sudah menerima laporan
 
-**Kunci: C.** Menemukan dan melaporkan berbeda dari menyebabkan kerusakan. Pelapor tidak boleh langsung dituduh ataupun dinyatakan pasti bukan penyebab hanya dari perannya sebagai pelapor. Penyebab serta niat memerlukan bukti kejadian.
+**Kunci: C.** Mengetahui kondisi dan menyebabkan kondisi adalah hal berbeda. Bukti yang lebih lengkap diperlukan sebelum menetapkan siapa yang menyebabkan kerusakan.
 
-## 47. Sedang
+## 47. Sedang — ID 38334
 
-Dua anak mendapat buku dengan isi sama, tetapi satu memerlukan cetakan besar agar dapat membacanya. Mengapa buku besar dapat menjadi penyesuaian yang adil?
+Rina membaca cetakan biasa dan Mila membaca cetakan besar karena memerlukan huruf yang lebih mudah dilihat. Keduanya menerima cerita yang sama. Mengapa penyesuaian itu adil?
 
-A. semua bentuk bantuan harus identik meskipun kebutuhan berbeda
-B. ukuran besar membuat penerima berhak menguasai semua buku
-C. cetakan kecil pasti dilarang untuk setiap murid
-D. bentuk disesuaikan supaya keduanya memperoleh akses pada isi
+- **A.** cetakan besar menunjukkan hak Mila lebih besar dalam setiap kegiatan
+- **B.** semua anak harus membaca cetakan besar walau tidak memerlukannya
+- **C.** keduanya baru memiliki akses yang sama jika buku berukuran sama
+- **D.** ukuran huruf berbeda memberi keduanya kesempatan menggunakan isi bacaan
 
-**Kunci: D.** Keadilan akses melihat apakah anak dapat menggunakan bahan untuk belajar. Perbedaan bentuk yang relevan pada kebutuhan tidak otomatis berarti keistimewaan tanpa dasar.
+**Kunci: D.** Akses dinilai dari kemampuan menggunakan bahan belajar. Bentuk yang berbeda dapat mendukung kesempatan atas isi yang setara.
 
-## 48. Sedang
+## 48. Sedang — ID 38336
 
-Nala tidak setuju dengan rencana kelompok dan menjelaskan alasannya dengan sopan. Kelompok tetap memberi giliran kepadanya. Ini menunjukkan ....
+Nala menyatakan keberatan terhadap sebuah rencana kelompok dan memberi alasan. Anggota lain mendengar meskipun belum setuju. Apa yang ditunjukkan?
 
-A. setiap pendapat harus langsung menjadi keputusan akhir
-B. ketidaksetujuan menghapus semua tugas kelompok Nala
-C. kelompok tidak dapat bekerja jika ada dua pendapat
-D. hak berpendapat dapat dijaga meskipun isi usul belum disepakati
+- **A.** seluruh usul Nala harus otomatis dipilih
+- **B.** Nala tidak lagi mempunyai kewajiban kelompok karena berbeda pendapat
+- **C.** mendengarkan berarti semua anggota telah menyetujui usul Nala
+- **D.** kesempatan berpendapat tetap dijaga walaupun hasil keputusan belum sama
 
-**Kunci: D.** Ruang menyampaikan alasan berbeda dari jaminan usul terpilih. Musyawarah memungkinkan membahas perbedaan sambil tetap menjaga kerja sama dan tanggung jawab.
+**Kunci: D.** Hak berpendapat menjamin kesempatan menyampaikan alasan, bukan hak memenangkan setiap keputusan. Diskusi tetap dapat berlangsung ketika isi usul berbeda.
 
-## 49. Sedang
+## 49. Sedang — ID 38338
 
-Selesai menyiram, Tika lupa menutup keran. Air masih mengalir. Ia menulis “menyiram selesai” lalu pergi. Bagian yang perlu diperiksa ialah ....
+Tika selesai mencuci kuas. Wadah air bekas dan kuas bersih masih di meja, padahal kesepakatan meminta keduanya dikembalikan ke tempat masing-masing. Apa yang belum tuntas?
 
-A. apakah catatan sudah diberi judul menyiram tanpa mengecek keadaan keran
-B. tindak lanjut menutup keran sesuai tugas, bukan hanya kegiatan menyiram
-C. apakah tugas sudah diberi nama pengganti tanpa meminta persetujuan
-D. apakah tanaman sudah disiram, lalu menganggap keran bukan bagian tindak lanjut
+- **A.** mencuci kuas lagi karena nama tugas sudah dicatat
+- **B.** mengurus wadah air bekas dan mengembalikan kuas sesuai arahan
+- **C.** menganggap semua peralatan telah kembali karena kuas bersih
+- **D.** menulis judul tugas baru agar sisa pekerjaan tidak tercatat
 
-**Kunci: B.** Kegiatan inti selesai belum membuktikan seluruh tanggung jawab penggunaan air selesai. Keadaan keran perlu ditangani sesuai pengaturan yang berlaku dan pendampingan bila diperlukan.
+**Kunci: B.** Mencuci kuas sudah dilakukan. Kondisi meja dan pengembalian alat merupakan tanggung jawab lanjutan yang belum diselesaikan.
 
-## 50. Sedang
+## 50. Sedang — ID 38340
 
-Keluarga memberi Alif tugas ringan merapikan mainan setelah bermain. Alif berkata ia berhak bermain sehingga tidak perlu merapikan. Penjelasan yang tepat ialah ....
+Alif berhak menggunakan waktu bermain yang telah disepakati. Setelah bermain, mainannya masih tersebar di meja keluarga. Mana penjelasan yang tepat?
 
-A. merapikan satu kali menghapus kesempatan bermain selamanya
-B. hak bermain membuat semua barang selalu boleh ditinggal di jalur
-C. kesempatan bermain dapat berjalan bersama tanggung jawab atas sisa kegiatan
-D. semua mainan harus dibawa ke sekolah sebagai pengganti tugas
+- **A.** hak bermain menghapus tugas merapikan semua benda yang ia pakai
+- **B.** merapikan sekali menghilangkan hak bermain untuk hari-hari berikutnya
+- **C.** ia tetap boleh menikmati kesempatan bermain dan bertanggung jawab mengurus sisa kegiatannya
+- **D.** mainan harus disumbangkan sebagai pengganti tugas merapikan
 
-**Kunci: C.** Hak dan tanggung jawab dapat dijalankan bersama. Merapikan dilakukan secara patut dan sesuai kemampuan, tanpa mengubahnya menjadi larangan bermain tanpa batas.
+**Kunci: C.** Hak dan tanggung jawab dapat berjalan bersama. Merapikan dilakukan sesuai kemampuan dan kesepakatan tanpa menghapus hak bermain.
 
-## 51. Sedang
+## 51. Sedang — ID 38342
 
-Beni menyatakan berhak didengarkan tetapi terus menertawakan ucapan teman. Apa yang perlu dipelajarinya?
+Beni ingin pendapatnya didengarkan, tetapi setiap kali Nala mulai bicara ia menertawakannya. Perbaikan perilaku yang menjaga hak keduanya ialah ...
 
-A. hak suaranya disertai kewajiban menghormati kesempatan bicara orang lain
-B. orang yang berbicara lebih keras memiliki hak lebih besar
-C. temannya harus meniru ejekan agar hak mereka sama
-D. satu ejekan membuat ia tidak boleh mendapat penjelasan lagi
+- **A.** Beni mendengar alasan Nala dengan hormat dan tetap mendapat kesempatan memberi pendapat
+- **B.** Beni memperoleh semua waktu bicara karena memiliki lebih banyak pendapat
+- **C.** Nala menertawakan Beni kembali supaya perlakuannya sama
+- **D.** Beni tidak boleh lagi mendapat penjelasan apa pun
 
-**Kunci: A.** Hak berpendapat berlaku bagi Beni dan teman-temannya. Perilaku mengejek perlu diperbaiki tanpa mencabut hak dasar atau menjadikan ejekan sebagai cara memperoleh kesetaraan.
+**Kunci: A.** Kesempatan menyampaikan pendapat berlaku untuk setiap anak. Ejekan perlu dihentikan, tetapi hak dasar Beni untuk didengar tetap dijaga.
 
-## 52. Sedang
+## 52. Sedang — ID 38344
 
-Sebelum tugas angkat barang, Nuri menyampaikan bahwa beban yang diminta terlalu berat baginya. Respons yang mendukung tanggung jawab ialah ....
+Nuri menjelaskan bahwa tugas memindahkan satu kotak bahan terlalu berat baginya. Ia mampu mencocokkan isi daftar. Tanggapan yang bertanggung jawab ialah ...
 
-A. menghapus seluruh kesempatan Nuri ikut proyek
-B. menulis bahwa Nuri pasti malas tanpa mendengar penjelasan
-C. meminta Nuri membuktikan keberanian dengan mengangkat sendirian
-D. memeriksa kebutuhan dan membagi pekerjaan sesuai kemampuan bersama guru
+- **A.** beri tanda seluruh pekerjaan Nuri selesai tanpa memeriksa peran lain
+- **B.** katakan Nuri menolak semua tugas tanpa mendengar alasannya
+- **C.** hapus Nuri dari semua kesempatan mengikuti proyek
+- **D.** bahas dengan guru penyesuaian peran, misalnya mencocokkan daftar
 
-**Kunci: D.** Menyampaikan batas kemampuan membantu perencanaan yang aman dan bertanggung jawab. Guru dapat menyesuaikan peran atau cara, bukan menguji anak melalui beban yang tidak sesuai.
+**Kunci: D.** Menyampaikan batas kemampuan membantu pembagian tugas yang patut. Tugas yang berbeda tetap dapat memberi kontribusi nyata dan menjaga kesempatan berpartisipasi.
 
-## 53. Sedang
+## 53. Sedang — ID 38346
 
-Kelas menilai hasil tugas melalui catatan serta pemeriksaan pekerjaan. Dodi telah menulis rencana lengkap, tetapi pemeriksaan menunjukkan pekerjaan belum dimulai. Laporan yang akurat ialah ....
+Dodi telah membuat jadwal serta daftar bahan yang lengkap. Pemeriksaan menunjukkan karya belum dimulai. Ringkasan yang tepat ialah ...
 
-A. semua selesai karena rencananya panjang
-B. tidak ada perencanaan karena pekerjaan belum mulai
-C. perencanaan sudah dilakukan; pelaksanaan masih perlu ditindaklanjuti
-D. semua anggota pasti sudah menyetujui hasil yang belum dibuat
+- **A.** semua karya selesai karena jadwal lengkap
+- **B.** belum ada perencanaan karena karya belum dibuat
+- **C.** perencanaan selesai; pelaksanaan karya belum dimulai
+- **D.** semua anggota telah menyetujui hasil karya
 
-**Kunci: C.** Perencanaan dan pelaksanaan adalah tahap berbeda yang sama-sama dapat diakui sesuai bukti. Mengakui rencana tidak berarti mengarang hasil, dan belum terlaksana tidak menghapus rencana yang ada.
+**Kunci: C.** Perencanaan merupakan kemajuan yang nyata, tetapi bukan bukti karya telah dibuat. Catatan perlu menunjukkan tahapan masing-masing.
 
-## 54. Sedang
+## 54. Sedang — ID 38348
 
-Papan kegiatan memuat peran penyapu, pengumpul kertas, dan pencatat. Pencatat sudah bekerja tetapi tidak tampak pada foto pembersihan. Cara mengakui kontribusi yang tepat ialah ....
+Tiga peran dalam kegiatan adalah penata meja, pengumpul kertas, dan pemeriksa daftar. Foto memperlihatkan dua orang pertama; pemeriksa daftar bekerja di tempat lain. Bagaimana peran dinilai?
 
-A. menganggap foto pasti memuat setiap pekerjaan yang terjadi
-B. menghapus peran pencatat karena foto tidak memperlihatkannya
-C. memberi pencatat semua kredit tugas penyapu juga
-D. memeriksa tugas nyata dan tetap mencatat peran yang tidak terlihat di foto
+- **A.** anggap hanya dua orang dalam foto yang bekerja
+- **B.** beri seluruh kredit kepada pemeriksa karena ia memegang daftar
+- **C.** anggap foto menunjukkan semua peran tanpa memeriksa pekerjaan lain
+- **D.** cocokkan catatan dengan pekerjaan nyata, termasuk pemeriksaan daftar yang tidak tampak di foto
 
-**Kunci: D.** Foto mempunyai batas pandangan. Pekerjaan dapat diketahui melalui pemeriksaan dan catatan lain tanpa menghapus peran yang nyata atau menambah tugas yang tidak dikerjakan.
+**Kunci: D.** Foto mempunyai cakupan terbatas. Pekerjaan pemeriksa daftar tetap dapat diakui melalui bukti yang relevan meskipun tidak ada di foto.
 
-## 55. Sedang
+## 55. Sedang — ID 38350
 
-Dana kelas dipakai membeli bahan bersama. Mengapa catatan pengeluaran perlu sesuai pembelian yang nyata?
+Kelas menggunakan kupon model untuk membeli alat. Catatan memuat jumlah kupon, barang diterima, dan kembalian. Mengapa ketiganya perlu sesuai kejadian?
 
-A. penggunaan sumber daya bersama dapat diperiksa dan dipertanggungjawabkan
-B. jumlah tulisan dapat menggantikan pemeriksaan pembelian
-C. harga dapat diganti agar sisa uang selalu tampak habis
-D. pencatat otomatis mempunyai izin untuk menambah semua pengeluaran
+- **A.** agar penggunaan sumber daya dapat diperiksa dan dipertanggungjawabkan
+- **B.** agar pencatat boleh menentukan harga sendiri setelah pembelian
+- **C.** agar setiap catatan menunjukkan tidak ada kupon tersisa
+- **D.** agar barang yang belum diterima dapat dianggap telah dibeli
 
-**Kunci: A.** Laporan yang benar membantu kelompok memeriksa penggunaan dana. Banyak tulisan tidak menggantikan pembelian nyata; tugas mencatat bukan izin belanja tanpa batas atau alasan mengganti harga agar sisa tampak habis.
+**Kunci: A.** Pencatatan membantu memeriksa penggunaan, barang yang diterima, dan sisa. Catatan harus mengikuti kejadian, bukan menggantikan atau mengubahnya.
 
-## 56. Sedang
+## 56. Sedang — ID 38352
 
-Ana membantu teman yang belum mendapat buku. Ia ingin menyebut nama lengkap dan keadaan keluarga teman itu pada pengumuman umum, padahal belum ada persetujuan. Bagian yang perlu dibahas ialah ....
+Ana menyumbang buku untuk kegiatan kelas. Ia ingin menyampaikan laporan kegiatan, tetapi belum mendapat persetujuan untuk mengumumkan cerita pribadi penerima. Apa yang dapat dilaporkan?
 
-A. cara melaporkan bantuan sambil menjaga informasi pribadi penerima
-B. bahwa penerima wajib membuka semua cerita pribadi sebagai balasan
-C. bahwa bantuan yang terjadi harus dianggap tidak pernah ada
-D. bahwa semua pengumuman harus menyebut keadaan keluarga
+- **A.** jenis dan jumlah bantuan tanpa identitas atau cerita pribadi yang tidak disetujui
+- **B.** cerita keluarga penerima karena pemberi telah menyumbang
+- **C.** nama penerima sebagai syarat ia boleh menerima buku
+- **D.** hanya nama keluarga penerima tanpa data bantuan
 
-**Kunci: A.** Pengakuan bantuan dapat diberikan tanpa membuka informasi pribadi yang tidak disetujui. Menerima bantuan tidak berarti melepaskan penghargaan atau privasi.
+**Kunci: A.** Pengakuan terhadap bantuan tidak memerlukan pembukaan informasi pribadi penerima. Kesediaan menerima bantuan tidak otomatis menjadi izin publikasi.
 
-## 57. Sedang
+## 57. Sedang — ID 38354
 
-Satu anak mendapat giliran membaca, tetapi teman merobek halaman yang diperlukan sebelum gilirannya. Hak serta kewajiban yang saling berkaitan ialah ....
+Kelompok A selesai membaca buku. Kelompok B berikutnya membutuhkan halaman yang sama. Tindakan A yang mendukung hak belajar B ialah ...
 
-A. kesempatan membaca dan kewajiban menjaga bahan bacaan
-B. kesempatan membaca dan izin menyimpan buku bersama tanpa batas
-C. hak belajar dan pembatalan semua tanggung jawab pemakai buku
-D. giliran membaca dan hak merobek halaman setelah dibaca
+- **A.** menjaga halaman tetap utuh dan mengembalikan buku
+- **B.** menandai halaman dengan mengubah isi cerita
+- **C.** menyimpan buku sebagai tanda sudah selesai membaca
+- **D.** mengganti buku dengan daftar judul meskipun B memerlukan isi halaman
 
-**Kunci: A.** Bahan yang terawat mendukung kesempatan membaca. Hak belajar dan giliran tidak membatalkan perawatan, memberi kepemilikan permanen, atau memberi izin merobek halaman setelah dipakai.
+**Kunci: A.** Bahan yang utuh dan tersedia membuat pembaca berikutnya dapat belajar. Perawatan serta pengembalian mendukung hak mereka.
 
-## 58. Sedang
+## 58. Sedang — ID 38356
 
-Tugas kelompok tertunda karena bahan belum tersedia, bukan karena anak tidak mau bekerja. Tindakan yang bertanggung jawab ialah ....
+Kelompok belum mulai membuat karya karena bahan yang disepakati belum tersedia. Semua anggota sudah siap bekerja. Bagaimana kemajuan dan kendalanya dilaporkan?
 
-A. menjelaskan hambatan dan membahas langkah yang dapat dilakukan dengan sumber daya yang ada
-B. menulis tugas selesai tanpa bahan atau hasil
-C. menganggap setiap keterlambatan berarti seluruh anggota tidak boleh belajar
-D. mencatat semua menolak bekerja meskipun sebabnya berbeda
+- **A.** anggota siap; bahan belum tersedia; bahas dukungan atau langkah yang dapat dilakukan
+- **B.** anggota menolak bekerja sehingga karya belum dibuat
+- **C.** karya dianggap selesai karena semua telah hadir
+- **D.** seluruh anggota tidak boleh mengikuti pelajaran sebelum bahan tersedia
 
-**Kunci: A.** Penyebab hambatan menentukan bantuan yang relevan. Ketidaktersediaan bahan perlu dibedakan dari penolakan, lalu ditindaklanjuti dengan rencana yang jujur dan layak.
+**Kunci: A.** Kesiapan anggota berbeda dari ketersediaan bahan. Laporan yang tepat memudahkan bantuan dan penyesuaian tanpa menyalahkan orang secara tidak berdasar.
 
-## 59. Sedang
+## 59. Sedang — ID 38358
 
-Hak menggunakan halaman sekolah bersama tidak berarti satu kelompok boleh ....
+Kelompok bermain menggunakan papan bersama secara bergiliran. Manakah tindakan yang tidak sesuai dengan hak pengguna lain?
 
-A. merawat alat yang dipakainya
-B. meminta penjelasan lokasi kegiatan
-C. menanyakan jadwal pemakaian kepada guru
-D. menutup seluruh akses kelompok lain tanpa pengaturan bersama
+- **A.** menanyakan jadwal kepada pemandu
+- **B.** merawat papan selama dipakai
+- **C.** melaporkan kondisi papan sebelum mengembalikan
+- **D.** menahan papan untuk seluruh giliran berikutnya tanpa persetujuan
 
-**Kunci: D.** Pemakaian bersama perlu memperhatikan kesempatan serta akses orang lain. Bertanya dan merawat justru mendukung penggunaan yang bertanggung jawab.
+**Kunci: D.** Pemakaian fasilitas bersama tidak memberi kewenangan menguasai semua giliran. Bertanya, merawat, dan melaporkan justru mendukung akses pengguna lain.
 
-## 60. Sedang
+## 60. Sedang — ID 38360
 
 
 
-![Ilustrasi soal](gambar/060-1.png)
+![Ilustrasi soal](gambar/03-giliran-buku.png)
 
 
 Raka mengatakan bagian B sudah dikerjakan, jadi bagian C tidak perlu. Mengapa alasan itu belum tepat?
 
-A. merawat halaman dan mengembalikan sesuai giliran merupakan dua tanggung jawab yang berbeda
-B. merawat pada B membuktikan pengembalian C sudah dilakukan tanpa pemeriksaan
-C. C hanya perlu dijalankan bila buku pada B rusak
-D. C dapat diganti menulis nama Nisa meski buku masih dipakai Raka
+- **A.** merawat halaman dan mengembalikan sesuai giliran merupakan dua tanggung jawab yang berbeda
+- **B.** merawat pada B membuktikan pengembalian C sudah dilakukan tanpa pemeriksaan
+- **C.** C hanya perlu dijalankan bila buku pada B rusak
+- **D.** C dapat diganti menulis nama Nisa meski buku masih dipakai Raka
 
 **Kunci: A.** B menjaga keutuhan buku; C menjaga pergantian pengguna. Perawatan tidak membuktikan buku sudah kembali. Buku yang utuh tetap dikembalikan, dan nama Nisa pada catatan belum menggantikan penyerahan nyata.
 
-## 61. Sulit
+## 61. Sulit — ID 38362
 
 
 
-![Ilustrasi soal](gambar/061-1.png)
+![Ilustrasi soal](gambar/03-giliran-buku.png)
 
 
-Buku pada alur itu hanya satu. Raka merawat halaman, tetapi belum mengembalikannya saat giliran Nisa tiba. Guru menyediakan buku cadangan yang isinya sama agar Nisa tetap dapat belajar. Laporan mana memisahkan perbaikan akses dan tanggung jawab Raka?
+Pada cerita bergambar, Raka telah melakukan B tetapi belum C saat giliran Nisa tiba. Guru memberikan buku cadangan berisi bacaan yang sama. Apa status kedua anak?
 
-A. Nisa mendapat cadangan; pengembalian buku pertama dianggap sudah terlaksana
-B. Nisa belum mendapat kesempatan apa pun meskipun buku cadangan dapat dipakainya
-C. Nisa mendapat bahan cadangan; pengembalian buku pertama masih perlu diselesaikan
-D. Raka bebas menyimpan buku pertama tanpa batas karena kebutuhan Nisa telah dibantu
+- **A.** pengembalian Raka dianggap selesai karena Nisa sudah membaca cadangan
+- **B.** Nisa belum mendapat kesempatan belajar meskipun bacaan cadangan tersedia dan dipakai
+- **C.** Nisa memperoleh bacaan cadangan; Raka masih harus mengurus pengembalian buku pertama
+- **D.** Raka menjadi pemilik buku pertama karena ada buku lain untuk Nisa
 
-**Kunci: C.** Buku cadangan membantu akses Nisa pada isi pelajaran. Ia tidak membuat peristiwa pengembalian buku pertama terjadi dan tidak memindahkan kepemilikannya. Tanggung jawab Raka masih perlu dibahas tanpa mengabaikan dukungan belajar yang sudah diberikan.
+**Kunci: C.** Buku cadangan memenuhi kebutuhan belajar Nisa. Tindakan C pada buku pertama belum terjadi; perawatan pada B dan dukungan untuk Nisa tidak menghapus kewajiban mengembalikan.
 
-## 62. Sulit
+## 62. Sulit — ID 38364
 
-Tiga anak perlu menerima isi bacaan yang sama. A hanya dapat memakai cetakan besar; B dapat memakai cetakan besar atau pembacaan suara; C memerlukan pembacaan suara. Satu cetakan besar untuk satu anak berbiaya 2 kupon. Satu sesi suara berbiaya 3 kupon dan dapat didengar dua anak bersamaan. Bahan tidak dipakai bergantian dalam kegiatan ini. Rencana berbiaya paling sedikit yang mencukupi semuanya ialah ....
+Dalam model kegiatan membaca, A membutuhkan cetakan besar, C membutuhkan pembacaan suara, B dapat menggunakan salah satunya. Satu cetakan besar untuk satu anak berbiaya 2 kupon; satu sesi suara dapat diikuti dua anak dan berbiaya 3 kupon. Semua harus mendapat bahan secara bersamaan. Pilih biaya minimum yang memenuhi ketiganya.
 
-A. dua cetakan untuk A/B dan satu sesi suara C, biaya 7
-B. satu sesi suara untuk A/B/C tanpa cetakan, biaya 3
-C. satu cetakan untuk A/B bergantian dan satu sesi suara C, biaya 5
-D. satu cetakan untuk A dan satu sesi suara bersama B/C, biaya 5
 
-**Kunci: D.** A harus memperoleh cetakan besar, sedikitnya 2 kupon. C memerlukan sesi suara, sedikitnya 3 kupon. Kebutuhan B dapat digabung pada sesi yang sama karena kapasitasnya dua anak. Jadi batas minimum 5 tercapai tanpa menunggu bergantian. Pilihan 7 memenuhi kebutuhan tetapi bukan minimum; dua pilihan lain tidak memberi akses sesuai ketentuan.
+![Ilustrasi soal](gambar/revisi-panc3-hak-062-v1.png)
 
-## 63. Sulit
 
-Enam anak perlu satu buku masing-masing pada waktu yang sama. Dita dan Evan hanya dapat membaca cetakan besar; empat teman lain dapat membaca cetakan besar atau biasa. Tersedia dua buku besar dan empat biasa dengan isi sama. Sebelum pembagian, satu buku besar telanjur diberikan kepada teman yang dapat memakai keduanya. Pembagian akhir mana memenuhi semua kebutuhan?
 
-A. tiga anak berbagi dua buku besar dan satu buku biasa dibiarkan, meski tiap anak perlu satu saat bersamaan
-B. satu buku besar untuk Dita; Evan mendapat buku biasa agar jenisnya bergantian
-C. dua buku besar tetap pada pemegang awal tanpa memeriksa kemampuan membaca
-D. dua buku besar untuk Dita dan Evan; empat buku biasa untuk teman lain
+- **A.** 7 kupon: cetakan besar untuk A dan B, sesi suara untuk C
+- **B.** 3 kupon: satu sesi suara untuk A, B dan C
+- **C.** 5 kupon: satu cetakan besar dipakai A dan B bergantian, sesi suara untuk C
+- **D.** 5 kupon: cetakan besar untuk A, sesi suara untuk B dan C
 
-**Kunci: D.** Hanya Dita dan Evan bergantung pada cetakan besar. Menempatkan dua buku besar pada keduanya menyisakan tepat empat buku biasa bagi empat teman. Pembagian awal dapat dibahas untuk diperbaiki; mempertahankannya tidak membuktikan semua memperoleh akses yang sesuai.
+**Kunci: D.** A memerlukan sedikitnya satu cetakan besar seharga 2 kupon, C satu sesi suara seharga 3. B dapat ikut sesi suara yang masih punya satu tempat. Biaya minimum 2+3=5, tanpa harus menunggu giliran.
 
-## 64. Sulit
+## 63. Sulit — ID 38366
 
-Dalam kelompok, “penanggung jawab” bertugas memastikan pekerjaan diperiksa dan dilaporkan, sedangkan “pelaksana” melakukan langkahnya. Alya penanggung jawab pengembalian. Beno membawa alat ke petugas dengan izin Alya. Petugas menyatakan satu alat masih kurang. Siapa perlu mengurus tindak lanjut menurut pembagian ini?
+Enam pembaca perlu satu buku serentak. Dita dan Evan hanya dapat membaca cetakan besar; empat teman dapat memakai cetakan biasa. Buku tersedia dua besar dan empat biasa, dengan isi sama. Salah satu buku besar terlanjur diberikan kepada teman yang dapat membaca biasa. Bagaimana pembagian diperbaiki?
 
-A. Beno menjadi penanggung jawab tunggal sejak membawa alat atas izin Alya
-B. Alya memastikan pemeriksaan kekurangan dan laporan; Beno dapat membantu mencari sesuai arahan
-C. petugas harus menyatakan jumlah lengkap karena sudah menerima sebagian alat
-D. Alya selesai memastikan pengembalian hanya dengan memberi izin kepada Beno
 
-**Kunci: B.** Izin mendelegasikan langkah membawa tidak dinyatakan memindahkan peran memastikan serta melaporkan. Alya perlu mengurus tindak lanjut dengan informasi petugas, dan Beno dapat membantu pada langkah yang sesuai. Nama peran berbeda dari siapa yang kebetulan menyentuh alat terakhir.
+![Ilustrasi soal](gambar/revisi-panc3-hak-063-v1.png)
 
-## 65. Sulit
 
-Dua usul perbaikan akses belajar dibandingkan. P menyediakan cetakan besar bagi Naya, tetapi memisahkannya dari seluruh diskusi padahal ia dapat ikut. Q menyediakan cetakan besar dan mengatur tempat agar Naya tetap dapat berdiskusi. Tujuan kelas adalah memahami bacaan serta bertukar alasan. Perbedaan penentu antara dua usul ialah ....
 
-A. Q hanya memenuhi diskusi, sehingga cetakan besar yang disediakan tidak termasuk akses membaca
-B. Q mendukung dua kegiatan; P baru memperbaiki akses membaca
-C. P lebih lengkap karena membatasi diskusi dianggap sudah memenuhi tujuan bertukar alasan
-D. P dan Q sama lengkap karena keduanya menyediakan bahan yang terbaca
+- **A.** satu buku besar untuk Dita, satu tetap pada pemegang awal; Evan memakai cetakan biasa
+- **B.** dua buku besar untuk tiga anak bergantian, satu buku biasa tidak dipakai
+- **C.** kedua buku besar pada kelompok yang dapat memakai cetakan biasa
+- **D.** dua buku besar untuk Dita dan Evan, empat biasa untuk teman lainnya
 
-**Kunci: B.** Kebutuhan cetakan besar dipenuhi keduanya, tetapi diskusi juga tujuan yang dinyatakan. Q menjaga akses terhadap keduanya. Tidak ada informasi bahwa Naya perlu dipisah dari diskusi; membantu satu unsur tidak berarti meniadakan kesempatan unsur lain.
+**Kunci: D.** Dita dan Evan masing-masing membutuhkan satu dari dua buku besar. Empat buku biasa cukup untuk empat anak lain. Meninjau pembagian awal menjaga hak semua untuk menggunakan bahan yang sesuai pada saat yang sama.
 
-## 66. Sulit
+## 64. Sulit — ID 38368
 
-Tiga anak perlu mendapat giliran merapikan buku dan mengumpulkan mainan, masing-masing satu kali untuk tiap tugas. Tiap sore hanya tersedia dua tempat tugas, seorang per tugas; satu anak tidak boleh mengerjakan dua tugas pada sore yang sama. Pasangan anak boleh bertemu lagi. Jadwal tiga sore mana menuntaskan kesempatan serta tanggung jawab itu?
+Alya bertugas memastikan alat kembali lengkap dan melaporkan hasil. Beno, dengan persetujuannya, membawa alat ke petugas. Petugas menghitung satu masih kurang. Siapa yang bertanggung jawab menindaklanjuti menurut peran yang sudah dibagi?
 
-A. Senin Rafi buku/Lela mainan; Selasa Lela buku/Seno mainan; Rabu Seno buku/Rafi mainan
-B. Senin Rafi buku/Lela mainan; Selasa Seno buku/Rafi mainan; Rabu Lela buku/Rafi mainan
-C. Senin Rafi buku/Rafi mainan; Selasa Lela buku/Lela mainan; Rabu Seno buku/Seno mainan
-D. Senin Rafi buku/Lela mainan; Selasa Rafi buku/Seno mainan; Rabu Seno buku/Lela mainan
+- **A.** Beno mengambil seluruh tanggung jawab hanya karena membawa alat
+- **B.** Alya memeriksa kekurangan dan membuat laporan; Beno dapat membantu mencocokkan alat
+- **C.** petugas harus menulis lengkap karena sebagian alat telah diterima
+- **D.** Alya tidak perlu memeriksa lagi karena sudah memberi izin kepada Beno
 
-**Kunci: A.** Ada enam kesempatan untuk tiga anak kali dua jenis tugas. Jadwal kunci memberi setiap anak satu buku dan satu mainan pada sore berbeda. Jadwal lain mengulang jenis untuk anak tertentu, memberi dua tugas pada sore sama, atau membuat satu anak berlebih dan anak lain kehilangan jenis tugas.
+**Kunci: B.** Langkah membawa dapat dikerjakan Beno, tetapi tugas Alya untuk memastikan dan melaporkan tidak otomatis berpindah. Temuan satu alat kurang perlu ditindaklanjuti dengan data tepat.
 
-## 67. Sulit
+## 65. Sulit — ID 38370
 
-Guru menjanjikan pertanyaan tertulis Tia dibahas setelah contoh pertama. Catatan yang tersedia: Tia sudah menyerahkan pertanyaan; guru sudah menulis judulnya pada daftar; contoh pertama belum selesai. Teman menyimpulkan kesempatan Tia pasti sudah dipenuhi seluruhnya. Bukti tambahan mana paling langsung diperlukan untuk menilai janji yang belum jatuh waktunya?
+Usul P memberi Naya buku besar, tetapi tidak mengikutsertakannya dalam diskusi yang mampu ia ikuti. Usul Q memberi buku besar dan kesempatan mengikuti diskusi. Tujuan pelajaran adalah memahami teks dan bertukar alasan. Bagaimana kedua usul dibandingkan?
 
-A. rekaman guru menjawab pertanyaan anak lain, tanpa menunjukkan tindak lanjut pertanyaan Tia
-B. catatan pembahasan sesudah contoh, termasuk apakah Tia dapat menyampaikan bagian yang belum jelas
-C. catatan Tia berencana mengulang pertanyaan, tanpa bukti pembahasan waktu yang dijanjikan
-D. foto pertanyaan Tia sudah masuk daftar sebelum contoh pertama selesai
+- **A.** P dan Q sama lengkap karena kedua buku dapat dibaca
+- **B.** Q mendukung dua tujuan; P baru menyediakan akses membaca
+- **C.** P lebih lengkap karena diskusi dihilangkan untuk Naya
+- **D.** Q hanya mendukung diskusi meskipun buku besar tersedia
 
-**Kunci: B.** Penyerahan dan daftar membuktikan persiapan, bukan pelaksanaan pembahasan setelah contoh. Bukti yang diperlukan menyasar janji terhadap Tia pada tahap yang dijanjikan, termasuk kesempatan memperjelas. Jawaban untuk anak lain atau rencana bertanya lagi tidak memastikan janji tersebut terpenuhi.
+**Kunci: B.** Kedua usul menyediakan bacaan yang dapat digunakan Naya. Namun hanya Q juga memberinya kesempatan mengikuti diskusi; dua tujuan perlu dinilai terpisah.
 
-## 68. Sulit
+## 66. Sulit — ID 38372
 
-Dana kelompok 60 kupon. Pembelian sah: empat map masing-masing 5 kupon dan dua spidol masing-masing 8 kupon. Satu spidol dikembalikan dan toko mengembalikan 8 kupon. Petugas menyerahkan 20 kupon kembali kepada kelompok; masih ada kupon lain yang belum dilaporkan. Berapa sisa kupon yang perlu ditelusuri serta berapa spidol yang benar-benar dipertahankan?
+Rafi, Lela, dan Seno masing-masing perlu satu giliran menata buku dan satu giliran mengumpulkan kartu dalam tiga hari. Tiap hari dua tugas diisi oleh dua orang berbeda. Jadwal mana memenuhi semuanya?
 
-A. 20 kupon; satu spidol
-B. 12 kupon; dua spidol
-C. 12 kupon; satu spidol
-D. 4 kupon; satu spidol
 
-**Kunci: C.** Belanja awal 20+16=36, sisa 24. Pengembalian satu spidol menambah 8 menjadi 32 kupon yang harus dipertanggungjawabkan. Baru 20 diserahkan, jadi masih 12. Spidol awal dua dikurangi satu yang dikembalikan menyisakan satu. Catatan benda serta uang diperbarui bersama.
+![Ilustrasi soal](gambar/revisi-panc3-hak-066-v1.png)
 
-## 69. Sulit
 
-Mila meminjamkan atlas pribadinya untuk dipakai kelas hingga Jumat. Seno menyumbangkan kertas sampul dan membantu memperbaiki sampul atlas dengan izin Mila. Jumat tiba; atlas masih dibutuhkan kelas. Ketua mengusulkan menyimpannya permanen karena sampul kini memakai kertas sumbangan. Penilaian yang tepat terhadap dua jenis pemberian itu ialah ....
 
-A. atlas otomatis dipinjam lebih lama karena manfaat bersama menggantikan batas Jumat
-B. atlas menjadi milik Seno karena perbaikannya membuat benda itu dapat dipakai lagi
-C. kertas disumbangkan; atlas tetap pinjaman sehingga kebutuhan tambahan perlu dibicarakan dengan Mila
-D. kertas serta atlas menjadi sumbangan karena kini menjadi satu benda bersampul
+- **A.** P
+- **B.** Q
+- **C.** R
+- **D.** S
 
-**Kunci: C.** Sumbangan bahan sampul dan pinjaman atlas mempunyai status berbeda. Izin memperbaiki tidak dinyatakan mengubah kepemilikan atlas atau batas pinjaman. Kebutuhan kelas dapat disampaikan kepada Mila untuk membahas perpanjangan, bukan menganggap bahan sumbangan memindahkan seluruh benda menjadi milik kelas.
+**Kunci: A.** Pada P, Rafi menata buku Senin dan kartu Rabu; Lela mengumpulkan kartu Senin dan buku Selasa; Seno mengumpulkan kartu Selasa dan buku Rabu. Tiap anak mendapat masing-masing satu giliran setiap jenis tugas pada hari berbeda. Q mengulang tugas Rafi, R menugaskan satu anak dua tugas sekaligus, S tidak meratakan jenis.
 
-## 70. Sulit
+## 67. Sulit — ID 38374
 
-Draf kesepakatan menyebut “Murid boleh berpendapat jika usulnya akan dipilih; mendapat giliran berarti bebas dari tugas kelompok.” Tujuan kelas justru menjamin kesempatan memberi alasan dan menjaga tugas yang disepakati, sambil membahas hambatan bila ada. Revisi mana sesuai kedua tujuan?
+Guru akan membahas pertanyaan tertulis Tia setelah contoh pertama selesai. Saat ini pertanyaan sudah masuk daftar tetapi contoh belum selesai. Bukti mana paling langsung menunjukkan bahwa kesempatan Tia benar-benar diberikan?
 
-A. giliran berarti usul dipilih; tugas tetap berlaku tanpa boleh menyampaikan hambatan
-B. setiap murid dapat memberi alasan; pilihan usul dan peninjauan tugas dibahas tersendiri
-C. semua dapat memberi alasan; tugas otomatis hapus setelah murid mendapat giliran
-D. hanya usul terpilih boleh dijelaskan; tugas dapat ditinjau bila ada hambatan
+- **A.** foto daftar yang mencantumkan pertanyaan Tia sebelum contoh selesai
+- **B.** catatan bahwa setelah contoh selesai pertanyaan Tia dibahas dan ia dapat memperjelas bagian yang sulit
+- **C.** catatan jawaban guru untuk pertanyaan teman lainnya
+- **D.** rencana Tia mengajukan pertanyaan yang sama pada pertemuan lain
 
-**Kunci: B.** Kesempatan memberi alasan tidak menunggu usul menang dan tidak menjamin kemenangan. Giliran juga tidak menghapus tugas. Peninjauan terhadap hambatan dapat dibahas sebagai proses tersendiri; revisi perlu membenahi dua hubungan yang keliru tanpa menutup ruang penjelasan.
+**Kunci: B.** Daftar pertanyaan membuktikan persiapan. Janji menyangkut pembahasan setelah contoh, sehingga perlu bukti pembahasan pada tahap tersebut dan kesempatan Tia menanggapi.
 
-## 71. Sulit
+## 68. Sulit — ID 38376
 
-Lima anak masing-masing perlu menulis sendiri selama dua menit utuh. Waktu yang tersedia empat menit; pensil boleh berpindah tangan setelah satu anak selesai. Semua siap sejak awal dan tidak ada anak yang menulis dua jawaban. Berapa pensil paling sedikit agar kelimanya mendapat kesempatan lengkap?
+Dana kegiatan 60 kupon. Empat map dibeli 5 kupon per map, dua spidol 8 kupon per spidol. Satu spidol dikembalikan dengan pengembalian 8 kupon. Petugas baru menyerahkan 20 kupon kepada kelompok. Berapa kupon yang masih perlu ditelusuri dan spidol yang tetap dibeli?
 
-A. lima pensil wajib; setiap anak harus mulai pada saat yang sama
-B. tiga pensil; tiga anak menulis dahulu, dua anak sesudahnya
-C. dua pensil; satu pensil cukup untuk tiga anak dalam empat menit
-D. empat pensil wajib; pergantian pemakai tidak boleh membantu meski diizinkan
 
-**Kunci: B.** Satu pensil hanya melayani paling banyak dua anak dalam empat menit. Dua pensil baru melayani empat anak, belum lima. Tiga pensil cukup: tiga anak pada menit 0–2, dua sisanya 2–4. Jumlah alat minimum ditentukan kesempatan yang benar-benar dapat dilayani, bukan semua harus mulai bersamaan.
+![Ilustrasi soal](gambar/revisi-panc3-hak-068-v1.png)
 
-## 72. Sulit
 
-Ruang belajar mempunyai dua tujuan: semua anak dapat melihat contoh dan tidak ada jalan keluar terhalang. Susunan A membuat semua melihat tetapi menutup jalan. Susunan B membebaskan jalan tetapi satu anak tidak melihat. Susunan C semula memenuhi keduanya; sesudah papan dipindah, belum diketahui apakah anak paling belakang masih melihat. Apa yang dapat diputuskan dari bukti ini?
 
-A. A memenuhi dua tujuan karena pandangan yang jelas dianggap sekaligus membebaskan jalan
-B. B memenuhi dua tujuan karena satu anak yang tidak melihat tetap dapat dihitung menerima contoh
-C. A dan B belum memenuhi dua tujuan; C perlu pemeriksaan penglihatan terbaru
-D. C pasti memenuhi tujuan karena pemeriksaan sebelum papan dipindah sudah pernah dilakukan
+- **A.** 20 kupon, 1 spidol
+- **B.** 12 kupon, 2 spidol
+- **C.** 12 kupon, 1 spidol
+- **D.** 4 kupon, 1 spidol
 
-**Kunci: C.** A dan B masing-masing memiliki kekurangan yang dinyatakan. C telah berubah pada unsur yang memengaruhi pandangan, sehingga hasil lama belum memastikan keadaan baru. Pemeriksaan menyasar akses belajar sekaligus jalur, tanpa membuang salah satu tujuan.
+**Kunci: C.** Belanja awal 4×5+2×8=36. Kupon yang tersisa 60−36+8=32. Baru 20 diserahkan, jadi 12 belum tercatat. Spidol tersisa 2−1=1.
 
-## 73. Sulit
+## 69. Sulit — ID 38378
 
-Rina menyerahkan lima alat, Niko menghitungnya, Salma melaporkan kondisi yang diperiksa petugas. Niko menulis “lima kembali”. Petugas kemudian menyatakan empat siap pakai dan satu retak; Salma hanya menyalin “lima siap pakai”. Berapa pernyataan inti yang perlu dibetulkan jika jumlah penyerahan memang sudah diperiksa benar?
+Mila meminjamkan atlas pribadinya kepada kelas hingga Jumat. Seno menyumbang kertas sampul dan membantu memasangnya dengan izin Mila. Jumat tiba, kelas masih ingin membaca atlas. Mana catatan yang tepat?
 
-A. tiga: penyerahan Rina harus dianggap tidak terjadi dan dua laporan dihapus
-B. tidak ada: semua alat yang kembali otomatis siap pakai
-C. satu: laporan Salma tentang kondisi
-D. dua: laporan Salma dan jumlah Niko harus dikurangi menjadi empat
+- **A.** sumbangan sampul otomatis menjadikan atlas milik kelas
+- **B.** atlas menjadi milik Seno karena ia memperbaiki sampul
+- **C.** kertas adalah sumbangan; atlas tetap pinjaman yang perlu diperpanjang dengan persetujuan Mila
+- **D.** semua pinjaman kelas dapat dipertahankan tanpa batas selama bermanfaat
 
-**Kunci: C.** Lima benar-benar kembali, sehingga catatan jumlah Niko dan peristiwa penyerahan tetap benar. Kondisinya bukan lima siap, melainkan empat siap dan satu retak. Hanya klaim kondisi Salma yang keliru. Tidak siap pakai berbeda dari belum kembali; menilai tanggung jawab tidak boleh menghapus data yang benar.
+**Kunci: C.** Perbaikan dan sumbangan bahan tidak mengubah kepemilikan atlas. Jika kelas perlu waktu tambahan, permintaan perpanjangan dibicarakan dengan pemilik.
 
-## 74. Sulit
+## 70. Sulit — ID 38380
 
-Ada tiga kebutuhan dalam tugas: Lia perlu teks besar, Danu perlu penjelasan lisan, dan keduanya ingin memberi pendapat. Rencana pertama hanya memperbesar teks. Rencana kedua menambah penjelasan lisan, tetapi semua pendapat harus ditulis kecil tanpa cara lain. Rencana ketiga menyediakan dua penyampaian materi serta membolehkan tanggapan lisan atau tulisan yang dapat dibaca. Rencana yang paling memenuhi keseluruhan ialah ....
+Draf: “Usul hanya boleh dijelaskan bila akan dipilih. Setelah mendapat giliran bicara, tugas kelompok tidak berlaku.” Tujuan sebenarnya memberi setiap murid kesempatan beralasan sekaligus menjalankan tugas yang patut. Kalimat pengganti yang sesuai ialah ...
 
-A. pertama dan kedua sama lengkap karena masing-masing mempunyai satu tambahan
-B. ketiga, karena akses menerima dan menyampaikan sama-sama diperhatikan
-C. kedua, karena dua cara menerima otomatis menjamin semua dapat menanggapi
-D. pertama, karena kebutuhan teks besar selalu dapat mengganti penjelasan lisan
+- **A.** usul hanya boleh dijelaskan bila terpilih; setiap tugas tetap tanpa peninjauan
+- **B.** setiap murid boleh memberi alasan; pilihan usul dan penyesuaian tugas dibahas secara terpisah
+- **C.** setiap murid boleh memberi alasan, tetapi tugasnya langsung dihapus
+- **D.** usul terpilih saja boleh dibahas; setiap tugas dapat ditinjau
 
-**Kunci: B.** Kebutuhan menerima informasi berbeda dari kesempatan menyampaikan pendapat. Rencana ketiga menyediakan bentuk materi yang sesuai serta jalur tanggapan. Menambah cara menerima saja belum memeriksa akses pada tugas tanggapan yang masih dibatasi.
+**Kunci: B.** Hak didengar tidak bergantung pada keputusan akhir. Giliran bicara juga tidak menghapus tugas. Jika ada hambatan, penyesuaian tanggung jawab dibahas tersendiri.
 
-## 75. Sulit
+## 71. Sulit — ID 38382
 
-Guru ingin membedakan empat keadaan tugas: ada rencana/tidak ada rencana, dan sudah dilakukan/belum dilakukan. Pekerjaan dapat dilakukan spontan tanpa rencana tertulis. Tiap pertanyaan hanya boleh dijawab ya atau tidak dengan jujur. Rencana pemeriksaan paling sedikit yang selalu membedakan empat keadaan ialah ....
+Lima anak perlu menulis selama dua menit utuh. Waktu total empat menit. Pensil dapat dipakai bergantian setelah satu anak selesai. Berapa pensil paling sedikit yang diperlukan agar kelimanya bisa menyelesaikan kesempatan menulis?
 
-A. dua pertanyaan yang sama-sama menanyakan ada tidaknya rencana
-B. dua pertanyaan: apakah ada rencana dan apakah pekerjaan sudah dilakukan
-C. satu pertanyaan tentang apakah nama tugas ada dalam rencana
-D. satu pertanyaan tentang apakah pekerjaan sudah dilakukan
+- **A.** 2 pensil
+- **B.** 3 pensil
+- **C.** 4 pensil
+- **D.** 5 pensil
 
-**Kunci: B.** Satu jawaban ya/tidak hanya memisahkan dua kelompok, belum empat keadaan. Dua pertanyaan tentang unsur berbeda memberi empat pasangan jawaban: ya/ya, ya/tidak, tidak/ya, tidak/tidak. Mengulang pertanyaan rencana tidak memberi informasi pelaksanaan. Model membantu memisahkan perencanaan dari tindakan yang dipertanggungjawabkan.
+**Kunci: B.** Satu pensil melayani paling banyak dua anak dalam empat menit. Dua pensil belum cukup untuk lima. Tiga pensil dapat melayani tiga anak pada dua menit pertama dan dua anak berikutnya pada dua menit terakhir.
 
-## 76. Sulit
+## 72. Sulit — ID 38384
 
-Satu alat dipakai dua kelompok masing-masing delapan menit, tanpa tumpang tindih. Setelah kelompok pertama, petugas perlu dua menit memeriksa sebelum kelompok kedua mulai. Alat tersedia 10.00–10.20. Papan jadwal menulis A 10.00–10.08 dan B 10.08–10.16. Perubahan minimum yang memenuhi pemeriksaan serta waktu tiap kelompok ialah ....
+Model pajangan kertas harus terlihat oleh semua tokoh dan jalur pada model harus bebas. Model A semua tokoh melihat tetapi jalur tertutup. B jalur bebas tetapi satu tokoh tidak dapat melihat. C semula memenuhi keduanya; setelah papan dipindah, jalur tetap bebas, tetapi pandangan tokoh belakang belum diperiksa. Mana penilaian yang tepat?
 
-A. A tetap dan pemeriksaan dianggap dilakukan saat kedua kelompok memakai bersama
-B. B menjadi 10.10–10.16 agar seluruh jadwal tetap berakhir 10.16
-C. B menjadi 10.10–10.18, A tetap
-D. A menjadi 10.02–10.10 dan B tetap 10.08–10.16
+- **A.** A memenuhi keduanya karena semua tokoh dapat melihat
+- **B.** B memenuhi keduanya karena jalur bebas
+- **C.** A dan B belum memenuhi kedua kriteria; C perlu pemeriksaan pandangan terbaru
+- **D.** C pasti memenuhi keduanya berdasarkan pemeriksaan sebelum perubahan
 
-**Kunci: C.** A berakhir 10.08, pemeriksaan 10.08–10.10, lalu delapan menit B hingga 10.18 masih dalam ketersediaan. Menunda B dua menit menjaga dua kebutuhan. Memendekkan durasi, menumpuk jadwal, atau menyebut pemeriksaan terjadi tanpa langkah nyata tidak memenuhi ketentuan.
+**Kunci: C.** A gagal pada jalur, B pada pandangan. C mengalami perubahan yang dapat memengaruhi pandangan, maka perlu pemeriksaan kondisi terkini sebelum dianggap memenuhi kedua tujuan.
 
-## 77. Sulit
+## 73. Sulit — ID 38386
 
+Rina menyerahkan lima alat. Niko menghitung dan mencatat “5 kembali”. Petugas menemukan empat siap pakai dan satu rusak, tetapi Salma menulis “5 siap pakai”. Berapa klaim inti yang perlu diperbaiki?
 
+- **A.** 0, karena semua benda yang kembali pasti berfungsi
+- **B.** 2, karena jumlah yang kembali perlu dikurangi menjadi empat juga
+- **C.** 1, yaitu laporan kondisi Salma
+- **D.** 3, karena penyerahan lima alat harus dihapus
 
-![Ilustrasi soal](gambar/077-1.png)
+**Kunci: C.** Jumlah lima yang kembali terkonfirmasi benar. Hanya laporan kondisi Salma salah: empat siap dan satu rusak. Barang rusak tetap termasuk barang yang telah kembali.
+
+## 74. Sulit — ID 38388
+
+Lia memerlukan teks besar, Danu membutuhkan penjelasan lisan, dan keduanya harus memberi tanggapan. Rencana P hanya memperbesar teks. Q menyediakan teks besar serta penjelasan lisan, tetapi hanya menerima tanggapan tulisan kecil. R menyediakan teks besar, penjelasan lisan, serta tanggapan lisan atau tulisan terbaca. Mana rencana lengkap?
+
+- **A.** Q, karena menerima isi menjamin setiap anak dapat memberi tanggapan
+- **B.** R, karena menyediakan akses materi dan cara menanggapi
+- **C.** P, karena memperbesar huruf memenuhi semua kebutuhan
+- **D.** P dan Q, karena tambahan satu bentuk penyampaian sudah cukup
+
+**Kunci: B.** Lia dan Danu membutuhkan bentuk informasi yang berbeda. Selain menerima materi, keduanya perlu cara menanggapi yang dapat digunakan. Hanya R mencakup kedua bagian.
+
+## 75. Sulit — ID 38390
+
+Tugas dapat direncanakan atau tidak, dan dapat sudah dikerjakan atau belum. Petugas hanya dapat mengajukan pertanyaan ya/tidak. Berapa dan pertanyaan apa yang paling sedikit agar empat keadaan dapat dibedakan?
+
+
+![Ilustrasi soal](gambar/revisi-panc3-hak-075-v1.png)
+
+
+
+- **A.** dua: dua pertanyaan yang sama-sama menanyakan rencana
+- **B.** dua: “Apakah ada rencana?” dan “Apakah tugas sudah dilakukan?”
+- **C.** satu: “Apakah sudah ada rencana?”
+- **D.** satu: “Apakah tugas sudah dilakukan?”
+
+**Kunci: B.** Satu pertanyaan biner memberi dua kemungkinan jawaban saja. Dua pertanyaan berbeda menghasilkan empat pasangan: ya-ya, ya-tidak, tidak-ya, tidak-tidak. Mengulang pertanyaan yang sama tidak menambah informasi tentang tahap lain.
+
+## 76. Sulit — ID 38392
+
+Satu papan model digunakan kelompok A dan B masing-masing delapan menit tanpa bertumpuk. Setelah A selesai perlu dua menit pemeriksaan. Papan tersedia 10.00–10.20. Jadwal awal A 10.00–10.08 dan B 10.08–10.16. Perubahan paling kecil yang memenuhi seluruh syarat adalah ...
+
+
+![Ilustrasi soal](gambar/revisi-panc3-hak-076-v1.png)
+
+
+
+- **A.** A tetap, B dipendekkan menjadi 10.10–10.16
+- **B.** A digeser 10.02–10.10, B tetap 10.08–10.16
+- **C.** A tetap, B digeser menjadi 10.10–10.18
+- **D.** A dan B tetap, pemeriksaan dianggap sudah terjadi
+
+**Kunci: C.** A berakhir 10.08; pemeriksaan sampai 10.10. B memerlukan delapan menit sehingga selesai 10.18, masih sebelum 10.20. Menunda awal dan akhir B dua menit menjaga semua durasi.
+
+## 77. Sulit — ID 38394
+
+
+
+![Ilustrasi soal](gambar/03-giliran-buku.png)
 
 
 Buku pada diagram diberi kode P. Giliran Nisa mulai 09.30 dan buku P harus kembali paling lambat 09.30. Nisa kini membaca P, tetapi keadaan itu saja belum membuktikan tindakan Raka pada C. Catatan penerimaan mana cukup untuk memastikan buku yang tepat dikembalikan Raka sesuai waktu?
 
-A. P diterima dari Raka pukul 09.25
-B. P diterima dari Tio pukul 09.25
-C. Q diterima dari Raka pukul 09.25
-D. P diterima dari Raka pukul 09.35
+- **A.** P diterima dari Raka pukul 09.25
+- **B.** P diterima dari Tio pukul 09.25
+- **C.** Q diterima dari Raka pukul 09.25
+- **D.** P diterima dari Raka pukul 09.35
 
 **Kunci: A.** C memuat tiga unsur yang perlu cocok: buku P yang sama, tindakan pengembalian oleh Raka, dan batas 09.30. Catatan pada kunci memenuhi ketiganya. Pilihan lain masing-masing berbeda pada waktu, identitas buku, atau pelaku. Nisa berhasil mendapat buku tidak otomatis membuktikan siapa yang mengembalikannya.
 
-## 78. Sulit
+## 78. Sulit — ID 38396
 
-Daftar area sudah diperiksa berisi A, B, C. Petugas baru memastikan A dan B; C ternyata disalin dari kemarin. Sesudah itu petugas memeriksa C lalu mendapati B kembali kotor karena tumpahan baru. Tujuan laporan adalah menunjukkan area yang bersih berdasarkan pemeriksaan yang masih sesuai keadaan sekarang. Ringkasan terakhir ialah ....
+Pemeriksaan pertama menyatakan A dan B bersih; C hanya disalin dari catatan kemarin. Kemudian petugas memeriksa C dan menyatakan bersih. Sesudah itu B terkena tumpahan; tidak ada perubahan pada A dan C. Apa ringkasan keadaan sekarang?
 
-A. A dan C terkonfirmasi; B perlu penanganan serta pemeriksaan ulang
-B. A, B, C terkonfirmasi karena masing-masing pernah diperiksa sebelum atau sesudah tumpahan
-C. hanya C terkonfirmasi; pemeriksaan C menghapus hasil A walaupun A tidak berubah
-D. A dan B terkonfirmasi; C tetap belum karena pernah disalin dari kemarin
+- **A.** A dan C bersih terkonfirmasi; B membutuhkan penanganan dan pemeriksaan ulang
+- **B.** A, B dan C bersih karena semua pernah tercatat diperiksa
+- **C.** C saja bersih karena hasilnya paling baru
+- **D.** A dan B bersih; C belum terkonfirmasi karena pernah disalin
 
-**Kunci: A.** C kini mempunyai pemeriksaan baru sehingga status salinan lama diperbarui. B berubah setelah pemeriksaan, jadi hasil sebelumnya belum memastikan keadaan kini. A tidak dilaporkan berubah dan pemeriksaannya tetap relevan. Laporan mengikuti bagian dan tahap waktu, bukan menganggap semua yang pernah diperiksa selalu tetap bersih.
+**Kunci: A.** C kini benar-benar diperiksa dan hasilnya bersih. Keadaan B berubah setelah pemeriksaan, jadi perlu ditangani. A tetap sesuai hasil pemeriksaan yang dinyatakan tidak berubah.
 
-## 79. Sulit
+## 79. Sulit — ID 38398
 
-Lala dan Miko bergiliran memakai satu meja. Tugas Lala: menggambar 5 menit di meja, menunggu karyanya di baki terpisah 10 menit, lalu menulis 5 menit di meja. Miko perlu 15 menit utuh di meja. Selama karya Lala menunggu di baki, meja boleh dipakai Miko. Keduanya siap 16.00. Waktu paling cepat semua tugas selesai ialah ....
+Lala perlu menggambar di meja selama 5 menit, meletakkan hasil di baki terpisah untuk menunggu setidaknya 10 menit, lalu menulis di meja 5 menit. Miko butuh meja 15 menit tanpa jeda. Keduanya siap pukul 16.00; satu meja hanya untuk satu anak dalam satu waktu. Pukul berapa paling cepat keduanya selesai?
 
-A. 16.30
-B. 16.35
-C. 16.20
-D. 16.25
 
-**Kunci: D.** Jumlah pemakaian meja 5+15+5=25 menit, sehingga tidak mungkin selesai sebelum 16.25. Batas ini tercapai: Lala 16.00–16.05, Miko 16.05–16.20, lalu Lala 16.20–16.25. Masa tunggu Lala sudah berakhir 16.15. Memberi giliran Miko saat karya di baki menjaga kesempatan keduanya tanpa pemakaian meja bersamaan.
+![Ilustrasi soal](gambar/revisi-panc3-hak-079-v1.png)
 
-## 80. Sulit
 
-Rencana bantuan kelas mempunyai dua ketentuan: buku diberikan kepada penerima yang bersedia, dan laporan umum tidak menyebut identitas pribadi tanpa izin. Satu penerima bersedia menerima buku tetapi belum menyetujui namanya diumumkan. Pilihan yang memenuhi batas persetujuannya ialah ....
 
-A. berikan buku sesuai persetujuan; laporkan kegiatan tanpa membuka identitasnya
-B. buku tidak diberikan meskipun penerima bersedia, sebab izin publikasi harus dijadikan syarat tambahan
-C. catat buku ditolak agar laporan tanpa nama dianggap cocok meskipun penerima menyatakan bersedia
-D. buku diberikan dan nama diumumkan karena izin menerima mencakup laporan identitas
+- **A.** 16.20
+- **B.** 16.30
+- **C.** 16.35
+- **D.** 16.25
 
-**Kunci: A.** Persetujuan menerima benda dan persetujuan pengumuman identitas merupakan dua hal. Buku dapat diberikan sesuai kesediaan sambil menjaga batas laporan umum. Tidak menyetujui publikasi bukan penolakan bantuan, dan penerima tidak perlu menukar privasinya untuk mendapat dukungan.
+**Kunci: D.** Meja perlu dipakai total 5+15+5=25 menit, batas tercepat 16.25. Lala menggambar 16.00–16.05, Miko memakai 16.05–16.20 sementara karya Lala menunggu, lalu Lala menulis 16.20–16.25.
 
-## 81. Sulit
+## 80. Sulit — ID 38400
 
-Anak berhak memperoleh penjelasan, dan guru menyediakan waktu tanya setelah contoh. Ada tiga catatan: K “sudah mengajukan pertanyaan”, L “sudah menerima jawaban”, M “sudah dapat menjelaskan dengan kata sendiri”. Roni baru memenuhi K dan L; Sasa memenuhi K dan M tetapi jawabannya dipelajari dari pendamping, bukan guru. Pernyataan mana tepat?
+Seorang penerima bersedia mendapat buku bantuan, tetapi tidak memberi izin mengumumkan identitasnya. Laporan umum harus menghormati dua batas persetujuan itu. Apa yang dapat dilakukan?
 
-A. keduanya belum mengajukan pertanyaan karena salah satu unsur lain belum disebut terpenuhi
-B. Sasa belum memahami karena jawaban berasal dari pendamping, bukan guru
-C. Roni belum terbukti memahami; Sasa menunjukkan pemahaman meski sumber bantuannya berbeda
-D. Roni pasti memahami karena sudah menerima jawaban
+- **A.** berikan buku sesuai kesediaan dan laporkan bantuan tanpa membuka identitas
+- **B.** batalkan bantuan karena penerima tidak mengizinkan publikasi
+- **C.** catat ia menolak bantuan karena tidak boleh disebut namanya
+- **D.** umumkan nama karena kesediaan menerima buku dianggap izin publikasi
 
-**Kunci: C.** Menerima jawaban belum menjadi bukti bahwa Roni dapat menjelaskan maknanya. Sasa sudah menunjukkan pemahaman melalui penjelasan sendiri, walaupun bantuan berasal dari pendamping. Catatan perlu membedakan akses bantuan, sumber jawaban, serta hasil pemahaman.
+**Kunci: A.** Izin menerima bantuan dan izin mengungkap identitas adalah dua hal. Buku dapat diserahkan tanpa mewajibkan penerima melepaskan privasinya.
 
-## 82. Sulit
+## 81. Sulit — ID 38402
 
-Empat kelas membahas akses belajar. A memperoleh waktu dan bahan yang dapat dipakai; B waktu sama tetapi tulisan belum terbaca; C waktu berbeda namun cukup untuk tugasnya dan bahan dapat dipakai; D bahan dapat dipakai tetapi tidak diberi waktu mencoba sama sekali. Tujuan yang diuji adalah dapat menerima isi dan melakukan tugas. Kelompok bukti yang mendukung tujuan itu ialah ....
+Roni telah bertanya dan menerima jawaban tetapi belum menjelaskan kembali. Sasa telah bertanya kepada pendamping, lalu menjelaskan dengan kata sendiri secara benar. Manakah simpulan sesuai bukti?
 
-A. A dan C
-B. A dan B
-C. B dan D
-D. A, C, dan D
+- **A.** Roni pasti paham karena menerima jawaban
+- **B.** Sasa belum paham karena penjelasannya berasal dari pendamping
+- **C.** Sasa menunjukkan pemahaman; pemahaman Roni belum terbukti hanya dari menerima jawaban
+- **D.** keduanya belum bertanya karena belum memakai sumber bantuan yang sama
 
-**Kunci: A.** A memenuhi sarana dan kesempatan menjalankan tugas. C berbeda durasi tetapi dinyatakan cukup serta dapat memakai bahan. B masih terhambat akses tulisan, D tidak mempunyai waktu mencoba. Ukuran setara bukan sekadar semua waktu sama atau bahan tersedia, melainkan kebutuhan yang dinyatakan benar-benar terlayani.
+**Kunci: C.** Mengajukan atau mendapat jawaban berbeda dari menunjukkan pemahaman. Sasa sudah menjelaskan dengan tepat; Roni masih perlu kesempatan memperlihatkan pemahamannya.
 
-## 83. Sulit
+## 82. Sulit — ID 38404
 
-Tugas menulis memerlukan pensil dan tempat meletakkan kertas. A sudah mempunyai pensil tetapi belum punya alas yang dapat dijangkau; B mempunyai alas tetapi pensilnya rusak; C mempunyai keduanya. Persediaan tambahan hanya satu pensil berfungsi dan satu alas yang sesuai untuk A. Pembagian yang memenuhi tiga anak tanpa menambah barang lain ialah ....
+Empat kelompok menerima bahan belajar. A mendapat bahan terbaca dan waktu cukup. B waktu cukup tetapi bahan belum terbaca. C durasinya berbeda dari A namun cukup dan bahan terbaca. D bahan terbaca tetapi tidak mendapat waktu mencoba sama sekali. Mana kelompok yang memenuhi kedua tujuan, menerima isi dan mengerjakan tugas?
 
-A. kedua tambahan untuk C agar persediaannya sama-sama baru
-B. pensil untuk A, alas untuk B; C memakai yang sudah ada
-C. alas untuk A, pensil tetap disimpan; B dihitung terlayani karena punya pensil meskipun rusak
-D. alas untuk A, pensil untuk B; C memakai yang sudah ada
+- **A.** A dan C
+- **B.** A dan B
+- **C.** B dan D
+- **D.** A, C dan D
 
-**Kunci: D.** A membutuhkan alas, bukan pensil kedua. B membutuhkan pensil berfungsi, bukan alas kedua. C sudah memiliki dua unsur. Pembagian menutup kekurangan yang berbeda dengan dua barang yang tepat, bukan menyamakan hadiah atau menghitung benda rusak sebagai akses yang berfungsi.
+**Kunci: A.** A dan C mendapat bahan yang dapat digunakan serta waktu cukup. B gagal pada akses isi, D gagal pada waktu mencoba. Durasi bisa berbeda selama kebutuhan yang diberikan dalam soal terpenuhi.
 
-## 84. Sulit
+## 83. Sulit — ID 38406
 
-Empat pekerjaan diperiksa. K sudah selesai tetapi dicatat belum; L baru rencana tetapi dicatat selesai; M selesai dan dicatat selesai; N belum dimulai dan dicatat belum. Satu edit mengubah status satu pekerjaan pada laporan, tanpa mengubah kenyataan. Perbaikan minimum yang membuat laporan cocok ialah ....
+A memiliki pensil berfungsi tetapi belum punya alas tulis yang dapat digunakan. B punya alas, pensilnya tidak berfungsi. C punya keduanya. Persediaan tambahan hanya satu pensil berfungsi dan satu alas yang cocok untuk A. Bagaimana pembagian paling tepat?
 
-A. dua edit: K menjadi selesai, N menjadi selesai
-B. dua edit: K menjadi selesai dan L menjadi rencana
-C. satu edit: K menjadi selesai, L tetap selesai
-D. dua edit: L menjadi rencana, M menjadi belum
 
-**Kunci: B.** K dan L masing-masing mempunyai status tidak cocok, sehingga dua edit diperlukan. M serta N sudah benar dan tidak diubah. Memperbaiki K saja masih menyisakan klaim L; mengubah N atau M justru merusak informasi yang sudah tepat. Pembetulan laporan tidak mengubah kenyataan pekerjaan.
+![Ilustrasi soal](gambar/revisi-panc3-hak-083-v1.png)
 
-## 85. Sulit
 
-Tiga anak perlu menjalankan dua tahap belajar. Tahap 1 membaca petunjuk; tahap 2 mencatat hasil, masing-masing harus dilakukan oleh setiap anak setelah memahami petunjuk. Arif dan Bunga sudah paham; Cika belum dan pendamping membutuhkan tiga menit untuk menjelaskan. Setelah itu Cika akan mencoba menjelaskan kembali. Rencana yang menjaga proses belajar tanpa melaporkan kemampuan yang belum diuji ialah ....
 
-A. Arif/Bunga mulai tahap 2; Cika belajar dengan pendamping lalu diperiksa pemahamannya sebelum tahap 2
-B. Arif mencatat untuk Cika dan laporkan Cika paham tanpa mencoba menjelaskan
-C. Cika menunggu seluruh kegiatan selesai; kesempatan belajar dianggap diberikan karena ia tetap hadir
-D. semuanya langsung tahap 2 karena dua dari tiga sudah memahami petunjuk
+- **A.** pensil untuk A dan alas untuk B
+- **B.** kedua tambahan untuk C karena ia telah mempunyai alat
+- **C.** alas untuk A, pensil disimpan karena B tercatat sudah punya pensil
+- **D.** alas untuk A, pensil untuk B, C memakai miliknya
 
-**Kunci: A.** Tujuan mencakup setiap anak memahami lalu mencatat, bukan hanya hasil kelompok jadi. Arif/Bunga dapat melanjutkan, sementara Cika memperoleh bantuan dan pemeriksaan sebelum melanjutkan. Penjelasan tiga menit belum otomatis menjadi bukti paham, dan catatan orang lain atau kehadiran saja tidak menggantikan prosesnya.
+**Kunci: D.** A hanya kekurangan alas, B hanya kekurangan pensil berfungsi. C sudah lengkap. Dua tambahan menutup dua kebutuhan yang berbeda tanpa mengurangi kesempatan C.
 
-## 86. Sulit
+## 84. Sulit — ID 38408
 
-Pada lembar tanggung jawab, kewajiban pengelola adalah membagi bahan kepada tiap anak yang hadir. Terdapat enam nama pada daftar, satu tercatat dua kali untuk anak yang sama. Dari lima anak berbeda itu, satu tidak hadir; tiga anak hadir sudah menerima. Berapa anak hadir yang belum menerima dan perlu ditindaklanjuti?
+Empat pekerjaan mempunyai status nyata dan catatan yang terlihat pada gambar. Satu edit memperbarui catatan satu pekerjaan; tidak mengubah pekerjaan nyata. Berapa edit minimum agar seluruh laporan sesuai?
 
-A. tidak ada karena enam baris dianggap enam penerimaan
-B. satu anak
-C. tiga anak
-D. dua anak
 
-**Kunci: B.** Enam baris memuat satu pengulangan sehingga ada lima anak berbeda. Satu tidak hadir menyisakan empat hadir, dan tiga di antaranya telah menerima. Jadi satu anak hadir belum menerima. Jumlah baris, kehadiran, dan penerimaan merupakan tiga hitungan berbeda.
+![Ilustrasi soal](gambar/revisi-panc3-hak-084-v1.png)
 
-## 87. Sulit
 
-Pojok belajar dipakai satu anak pada satu waktu. Lani perlu dua sesi masing-masing lima menit yang boleh terpisah; Bima satu sesi utuh delapan menit. Pojok tersedia 08.00–08.10 dan 08.12–08.20, sedangkan Bima baru hadir 08.05. Rencana mana memberi keduanya waktu sesuai kebutuhan?
 
-A. Bima 08.00–08.08; Lani 08.08–08.10 dan 08.12–08.20
-B. Bima 08.05–08.13; Lani 08.00–08.05 dan 08.13–08.18
-C. Lani 08.00–08.05 dan 08.12–08.17; Bima 08.05–08.10
-D. Lani 08.00–08.10; Bima 08.12–08.20
+- **A.** dua: K menjadi selesai, N menjadi selesai
+- **B.** dua: K menjadi selesai, L menjadi rencana
+- **C.** satu: K saja menjadi selesai
+- **D.** dua: L menjadi rencana, M menjadi belum
 
-**Kunci: D.** Lani dapat menempatkan dua sesi lima menit berurutan pada masa pertama, total sepuluh. Bima sudah hadir untuk masa kedua yang utuh delapan menit. Pilihan lain memakai jeda tidak tersedia, memendekkan sesi Bima, atau mulai sebelum ia hadir. Hak penggunaan dikelola sesuai kebutuhan yang dinyatakan, bukan sekadar membagi jumlah menit sama.
+**Kunci: B.** K sudah selesai tetapi tercatat belum. L baru rencana tetapi tercatat selesai. M dan N sudah cocok. Dua ketidaksesuaian memerlukan dua edit.
 
-## 88. Sulit
+## 85. Sulit — ID 38410
 
-Sumbangan buku bersifat sukarela; setiap murid tetap mendapat akses membaca. Ketua menulis “Yang tidak menyumbang berarti tidak peduli dan tidak perlu mendapat giliran.” Data: Mita tidak menyumbang karena tidak punya buku yang dapat diberikan, tetapi membantu menata; Joni menyumbang satu buku. Perbaikan yang paling tepat ialah ....
+Setiap anak harus memahami petunjuk, lalu mencatat hasil sendiri. Arif dan Bunga sudah paham. Cika masih memerlukan penjelasan pendamping selama tiga menit, kemudian perlu menjelaskan kembali untuk diperiksa. Apa rencana yang menjaga kesempatan ketiga anak?
 
-A. nilai Mita pasti lebih peduli daripada Joni hanya dari perbedaan bentuk bantuannya
-B. beri giliran hanya Joni karena bantuan menata belum merupakan sumbangan buku
-C. hapus sumbangan Joni dari catatan agar tidak perlu membedakan kontribusi dan akses membaca
-D. pertahankan akses membaca keduanya dan nilai kontribusi menurut bukti, tanpa menebak kepedulian dari sumbangan saja
+- **A.** Arif dan Bunga mulai mencatat; Cika diberi penjelasan dan diperiksa pemahamannya sebelum mencatat
+- **B.** Arif menuliskan hasil untuk Cika dan laporkan bahwa Cika memahami
+- **C.** seluruh anak langsung mencatat karena mayoritas sudah paham
+- **D.** Cika menunggu sampai kegiatan selesai karena masih memiliki waktu untuk belajar besok
 
-**Kunci: D.** Sukarela tidak dijadikan syarat hilangnya akses belajar. Data Mita menunjukkan bentuk kontribusi lain serta hambatan kepemilikan; ia tidak membuktikan siapa lebih peduli. Pengakuan sumbangan Joni juga tetap benar tanpa menjadi dasar menghapus giliran teman.
+**Kunci: A.** Arif dan Bunga siap melanjutkan. Cika perlu memperoleh bantuan dan kesempatan memperlihatkan pemahaman lebih dahulu; menerima penjelasan saja belum membuktikan paham.
 
-## 89. Sulit
+## 86. Sulit — ID 38412
 
-Ada tiga bukti tentang tugas yang harus diselesaikan: foto menunjukkan bagian 1 selesai; laporan saksi mengulang bagian 1 yang sama; pemeriksaan guru menunjukkan bagian 2 selesai dan bagian 3 belum. Tanpa bukti lain, umpan balik mana tidak meremehkan kemajuan maupun melebihkannya?
+Daftar enam baris memuat satu nama yang dicatat dua kali untuk orang yang sama. Satu dari lima anak berbeda tidak hadir. Tiga anak hadir sudah menerima bahan. Berapa anak hadir yang masih belum menerima?
 
-A. tidak ada kemajuan karena masih ada satu bagian belum selesai
-B. dua bagian selesai; bagian 3 perlu tindak lanjut
-C. satu bagian selesai karena dua sumber untuk bagian 1 harus saling membatalkan
-D. tiga bagian selesai karena ada foto, saksi, dan pemeriksaan guru
+- **A.** 2 anak
+- **B.** 1 anak
+- **C.** 3 anak
+- **D.** 0 anak
 
-**Kunci: B.** Foto serta saksi merujuk bagian 1 yang sama, bukan dua bagian. Pemeriksaan menambahkan bagian 2 yang selesai dan membatasi klaim pada bagian 3. Mengakui dua bagian menjaga kemajuan nyata, sedangkan tindak lanjut diarahkan pada bagian yang belum, bukan menghapus seluruh hasil.
+**Kunci: B.** Jumlah anak berbeda 6−1=5. Setelah satu tidak hadir, empat hadir. Tiga sudah mendapat bahan, sehingga satu masih perlu dilayani.
 
-## 90. Sulit
+## 87. Sulit — ID 38414
 
-Tugas membaca contoh berlangsung 09.00–09.10. Perapian meja perlu empat menit utuh sebelum kelas berikutnya masuk 09.15. Deni baru siap 08.58; semua langkah perapian harus berurutan dan tidak boleh bersamaan dengan membaca contoh. Jika ia tetap mengikuti contoh penuh, paling lambat kapan perapian dapat dimulai?
+Pada model pojok belajar, Lani perlu dua sesi lima menit, boleh berurutan ataupun terpisah. Bima memerlukan delapan menit utuh dan baru hadir 08.05. Pojok tersedia 08.00–08.10 dan 08.12–08.20. Pilih jadwal yang memenuhi keduanya.
 
-A. 09.15
-B. 09.11
-C. 09.12
-D. 08.58
 
-**Kunci: B.** Sebelum 09.00 hanya dua menit, tidak cukup untuk empat menit utuh. Sesudah contoh, perapian perlu selesai paling lambat 09.15, sehingga mulai paling lambat 09.11. Mulai 09.12 selesai 09.16 dan terlambat; mulai 08.58 memotong contoh. Jaminan belajar dan tugas peralihan diperiksa sebagai dua rentang yang tidak boleh bertumpuk.
+![Ilustrasi soal](gambar/revisi-panc3-hak-087-v1.png)
 
-## 91. Sulit
 
-Hak didengar dijaga melalui tiga cara yang telah disetujui: berbicara sendiri, menyerahkan tulisan yang dibacakan dengan izin, atau memakai gambar lalu menjelaskan maksudnya dengan pendamping. Sinta menyerahkan tulisan tanpa membolehkan orang lain membacanya dulu; Wawan memberi izin membacakan tulisannya; Tika baru menggambar tanpa menjelaskan maksud. Kesimpulan yang tepat tentang penyampaian yang siap dilakukan sekarang ialah ....
 
-A. tulisan Wawan siap dibacakan; izin Sinta serta maksud gambar Tika perlu diperjelas
-B. Sinta siap dibacakan tanpa izin karena sudah menyerahkan kertas
-C. Wawan belum boleh menanggapi isi karena orang lain membacakan tulisannya
-D. semua siap karena menghasilkan bentuk tulisan atau gambar
+- **A.** Bima 08.00–08.08; Lani 08.08–08.10 dan 08.12–08.20
+- **B.** Bima 08.05–08.13; Lani 08.00–08.05 dan 08.13–08.18
+- **C.** Lani 08.00–08.05 dan 08.12–08.17; Bima 08.05–08.10
+- **D.** Lani 08.00–08.10; Bima 08.12–08.20
 
-**Kunci: A.** Jalur tulisan tetap memerlukan persetujuan pembacaan; Wawan sudah memberi izin, Sinta belum. Jalur gambar perlu penjelasan maksud yang belum dilakukan Tika. Cara berbeda dapat mendukung suara anak tanpa mengubah izin atau menganggap produk saja sudah menyampaikan makna.
+**Kunci: D.** Lani dapat menempati dua sesi lima menit berurutan pada rentang pertama; Bima telah tersedia ketika rentang kedua dimulai dan dapat memakai delapan menit utuh. Jadwal lain melanggar kehadiran, jeda, atau panjang sesi.
 
-## 92. Sulit
+## 88. Sulit — ID 38416
 
-Di rumah berlaku kewajiban mengurus barang yang dipakai bersama. Uang keluarga dibelanjakan untuk dua kotak pensil bersama dan satu buku pribadi yang diizinkan terpisah. Laporan menyebut semua pembelian “alat bersama”. Mana koreksi yang menjaga batas laporan tanpa menghapus pembelian yang sah?
+Draf ketua menyebut anak yang tidak menyumbang buku tidak perlu mendapat giliran membaca. Mita tidak memiliki buku untuk diberikan tetapi membantu menatanya. Joni menyumbang satu buku. Apa revisi yang adil?
 
-A. catat seluruh pembelian sebagai pribadi karena satu buku dipakai pribadi
-B. hapus pembelian buku pribadi dari seluruh laporan meskipun izinnya sah
-C. pisahkan dua kotak bersama dari satu buku pribadi berizin
-D. catat dua kotak sebagai pribadi dan buku sebagai bersama agar ada dua kategori
+- **A.** Mita lebih peduli daripada Joni karena bentuk bantuannya berbeda
+- **B.** giliran hanya untuk Joni karena hanya ia menyumbang benda
+- **C.** hapus sumbangan Joni agar tidak perlu membahas peran
+- **D.** keduanya tetap mendapat akses membaca; catat kontribusi masing-masing berdasarkan pekerjaan nyata
 
-**Kunci: C.** Dua jenis pembelian mempunyai tujuan berbeda yang sudah diizinkan. Laporan perlu mempertahankan perbedaannya agar penggunaan sumber daya dapat diperiksa. Memisahkan kategori tidak berarti menolak keabsahan izin atau mengarang jumlah baru.
+**Kunci: D.** Pemberian sukarela tidak menjadi syarat hak membaca. Mita dan Joni sama-sama dapat memperoleh kesempatan belajar; bentuk kontribusi dapat diakui tanpa menebak niat atau kepedulian mereka.
 
-## 93. Sulit
+## 89. Sulit — ID 38418
 
-Tiga tugas berbeda perlu satu penanggung jawab masing-masing: menata, memeriksa, dan melapor. Satu anak tidak boleh merangkap. Arga bersedia menata atau memeriksa; Bella bersedia memeriksa atau melapor; Citra hanya bersedia melapor. Ketua memilih Arga memeriksa lebih dahulu, lalu menyatakan pembagian pasti sudah dapat dilengkapi tanpa mengubah pilihan itu. Penilaian yang tepat ialah ....
+Foto menunjukkan bagian 1 selesai dan laporan seorang saksi menyebut pekerjaan bagian 1 yang sama. Pemeriksaan guru menyatakan bagian 2 selesai, bagian 3 belum. Berapa bagian selesai yang terkonfirmasi dan apa tindak lanjutnya?
 
-A. pilihan awal perlu ditinjau; Arga menata, Bella memeriksa, Citra melapor memungkinkan semua peran
-B. pilihan awal dapat dipertahankan; Bella menata meskipun peran itu tidak termasuk kesediaannya
-C. pilihan awal dapat dipertahankan; Citra merangkap menata dan melapor agar semua tugas tertutup
-D. pilihan awal membuktikan seluruh tugas mustahil dibagi meskipun keputusan Arga boleh diubah
+- **A.** tiga bagian selesai karena ada tiga sumber informasi
+- **B.** dua bagian selesai; lanjutkan bagian 3
+- **C.** satu bagian selesai karena laporan dan foto saling membatalkan
+- **D.** tidak ada bagian selesai selama bagian 3 belum tuntas
 
-**Kunci: A.** Citra hanya melapor, sehingga Bella harus memeriksa jika semua mendapat peran berbeda. Arga kemudian menata. Mengunci Arga pada memeriksa menyisakan menata yang tidak ada pada kesediaan dua anak lain. Hambatan pilihan awal bukan bukti bahwa semua pembagian mustahil; peninjauan dapat menjaga kontribusi yang sungguh disepakati.
+**Kunci: B.** Foto dan saksi membuktikan satu bagian yang sama, bukan dua pekerjaan. Bagian 2 menambah satu hasil yang selesai. Bagian 3 masih perlu ditindaklanjuti.
 
-## 94. Sulit
+## 90. Sulit — ID 38420
 
-Dalam laporan tugas, “belum diketahui” harus dibedakan dari “belum dilakukan”. Petugas melihat meja Rani sudah rapi; keadaan meja Seno tertutup tirai dan belum diperiksa; meja Vika terlihat masih penuh sisa. Tabel mana paling sesuai?
+Contoh bacaan berlangsung 09.00–09.10. Deni baru siap 08.58. Perapian meja butuh empat menit tanpa jeda, tidak boleh bersamaan dengan contoh, dan harus selesai paling lambat 09.15. Agar tetap mengikuti semua contoh, kapan paling lambat mulai merapikan?
 
-A. Rani selesai; Seno selesai; Vika belum selesai karena yang tertutup dianggap sudah diperiksa
-B. Rani belum diketahui; Seno selesai; Vika belum selesai
-C. Rani selesai; Seno belum selesai; Vika belum diketahui
-D. Rani selesai; Seno belum diketahui; Vika belum selesai
+- **A.** 09.12
+- **B.** 09.11
+- **C.** 09.15
+- **D.** 08.58
 
-**Kunci: D.** Keadaan Rani mendukung rapi, Vika menunjukkan perapian belum selesai, sedangkan Seno belum dapat dinilai dari pandangan yang tertutup. Kehadiran petugas tidak membuat semua hasil diketahui. Ketidakpastian perlu dilaporkan sebagai ketidakpastian.
+**Kunci: B.** Sebelum contoh hanya ada dua menit, tidak cukup untuk perapian utuh. Setelah contoh, mulai 09.11 memberi empat menit sampai 09.15. Mulai sesudahnya terlambat.
 
-## 95. Sulit
+## 91. Sulit — ID 38422
 
-Ada delapan murid dan dua cara penyampaian penjelasan dengan isi setara. Lima dapat memahami penjelasan tertulis; tiga dapat memahami penjelasan lisan. Belum diketahui apakah ada anak yang termasuk kedua kelompok itu. Dari data tersebut saja, jumlah murid yang dapat memahami setidaknya satu cara mungkin paling sedikit dan paling banyak ....
+Peserta boleh bicara sendiri, menyerahkan tulisan untuk dibacakan dengan izin, atau menunjukkan gambar yang dijelaskan maknanya. Sinta menyerahkan tulisan tetapi meminta jangan dibaca dahulu. Wawan mengizinkan tulisannya dibaca. Tika baru menunjukkan gambar tanpa menjelaskan. Mana status sekarang?
 
-A. delapan dan delapan
-B. lima dan delapan
-C. tiga dan lima
-D. nol dan delapan
+- **A.** tulisan Wawan siap dibacakan; izin Sinta dan maksud gambar Tika masih perlu diperjelas
+- **B.** tulisan Sinta dan Wawan sama-sama siap dibaca karena sudah diserahkan
+- **C.** Wawan tidak berhak lagi menanggapi tulisannya setelah dibacakan orang lain
+- **D.** ketiga peserta sudah menyampaikan ide lengkap karena menghasilkan karya
 
-**Kunci: B.** Paling sedikit lima bila ketiga yang memahami lisan termasuk dalam lima yang memahami tulisan. Paling banyak delapan bila kedua kelompok tidak bertumpang tindih. Data ini belum memastikan seluruh delapan terlayani; guru masih perlu memeriksa siapa yang membutuhkan dukungan lain.
+**Kunci: A.** Cara penyampaian berbeda tetap perlu menjaga persetujuan dan makna. Wawan telah memenuhi izin; Sinta belum. Gambar Tika belum dilengkapi penjelasan yang diperlukan.
 
-## 96. Sulit
+## 92. Sulit — ID 38424
 
-Enam anak memerlukan buku siap pakai. Tiga buku sudah siap. Buku A dan B masing-masing perlu satu tahap perbaikan sampul. Buku T perlu tahap T1 lalu T2; harus ada DUA tahap penuh di antaranya untuk menunggu, ketika A/B boleh diperbaiki. Guru hanya mengerjakan satu perbaikan per tahap. Urutan tercepat yang membuat seluruh enam buku siap ialah ....
+Uang keluarga dipakai untuk dua kotak pensil bersama dan satu buku pribadi dengan persetujuan yang terpisah. Daftar belanja mencatat ketiganya sebagai “barang bersama”. Koreksi yang tepat ialah ...
 
-A. T1–A–tunggu–B–T2, lima tahap
-B. T1–A–B–T2, empat tahap
-C. A–B–T1–T2, empat tahap
-D. A–T1–B–T2, empat tahap
+- **A.** tiga barang pribadi karena salah satunya untuk pribadi
+- **B.** hapus buku pribadi agar hanya dua barang tercatat
+- **C.** dua kotak pensil bersama; satu buku pribadi berizin
+- **D.** dua kotak pensil pribadi dan satu buku bersama
 
-**Kunci: B.** Ada empat pekerjaan perbaikan: A, B, T1, T2, sehingga sedikitnya empat tahap. Menempatkan T1 pertama dan T2 keempat memberi dua tahap penuh di antara keduanya, yang dipakai A/B. Jadi empat cukup. Dua urutan empat tahap lain terlalu dekat untuk T1/T2; urutan lima tahap sesuai jeda tetapi bukan tercepat.
+**Kunci: C.** Catatan harus memisahkan tujuan pembelian. Buku pribadi telah diizinkan dan tetap masuk daftar belanja; statusnya bukan barang bersama.
 
-## 97. Sulit
+## 93. Sulit — ID 38426
 
-Tiga peran berurutan: pemakai menyerahkan alat; petugas memeriksa setelah diterima; koordinator memberi giliran berikut hanya sesudah pemeriksaan. Pemakai sudah menyerahkan, tetapi catatan penerimaan belum ditulis. Petugas belum memeriksa; koordinator telanjur memberi giliran berikut. Dua langkah perbaikan prosedur yang perlu dibahas ialah ....
+Tiga peran masing-masing untuk satu anak: menata, memeriksa, melapor. Arga bersedia menata atau memeriksa; Bella memeriksa atau melapor; Citra hanya melapor. Ketua semula memilih Arga memeriksa. Apakah pembagian dapat dilengkapi tanpa meninjau pilihan awal?
 
-A. anggap alat belum diserahkan karena catatan kosong; langsung teruskan giliran berikut
-B. hapus semua giliran masa lalu dan anggap pemakai pertama tidak pernah memakai alat
-C. lengkapi catatan penyerahan nyata; lakukan pemeriksaan sebelum pemakaian giliran berikut
-D. lengkapi catatan; anggap pemberian giliran membuktikan pemeriksaan sudah dilakukan
 
-**Kunci: C.** Tindakan nyata penyerahan tidak dihapus hanya karena catatannya kosong; catatan dilengkapi sesuai fakta. Tahap pemeriksaan belum terjadi dan merupakan syarat sebelum giliran berikut memakai. Pemberian giliran yang terlalu awal bukan bukti syaratnya sudah dipenuhi. Prosedur diperbaiki tanpa mengarang pemeriksaan atau menghapus kejadian lama.
+![Ilustrasi soal](gambar/revisi-panc3-hak-093-v1.png)
 
-## 98. Sulit
 
-Anak diberi kesempatan memilih tugas ringan yang dapat dijalankan, masing-masing satu tugas. Ada menyusun kartu dan menghitung kartu. Ruri memilih menyusun, Seno menghitung. Sesudah menghitung, Seno menemukan kartu kurang; Ruri belum selesai menyusun dan bilang tugas menghitung berarti Seno harus menyediakan semua kartu dengan uang pribadi. Tindak lanjut yang sesuai pembagian ialah ....
 
-A. nyatakan tugas Ruri selesai karena ada hambatan yang diketahui dari hasil hitungan Seno
-B. Seno mengganti kekurangan dengan uang pribadi karena ia bertugas menghitung
-C. hapus angka kurang dan nyatakan tugas semua selesai tanpa memeriksa kebutuhan bahan
-D. laporkan jumlah kurang dan bahas sumber pengganti bersama; jangan mengubah tugas menghitung menjadi utang pribadi
+- **A.** tidak; Arga perlu menata, Bella memeriksa, Citra melapor
+- **B.** ya; Bella dapat menata meski tidak memilih peran itu
+- **C.** ya; Citra dapat memegang dua peran sekaligus
+- **D.** tidak; semua pembagian mustahil meskipun pilihan Arga diubah
 
-**Kunci: D.** Menghitung serta melaporkan kekurangan adalah tugas yang dinyatakan. Tidak ada kesepakatan bahwa pencatat harus membeli dengan uang pribadi atau bukti ia menyebabkan kekurangan. Hambatan perlu diurus bersama dengan data jujur, sambil tetap menilai kemajuan tugas Ruri.
+**Kunci: A.** Citra hanya bersedia melapor. Jika Arga memeriksa, Bella tidak dapat menata. Meninjau pilihan awal memberi solusi: Arga menata, Bella memeriksa, Citra melapor. Semua peran terisi tanpa rangkap.
 
-## 99. Sulit
+## 94. Sulit — ID 38428
 
-Kelas ingin murid yang tertinggal tetap mengikuti bacaan hari ini dan memperbaiki tugas lama. Dukungan tersedia: A penjelasan tugas lama sebelum 08.50, B bacaan bersama 09.00–09.10, C bantuan tugas lama 09.00–09.15, D bantuan tugas lama 09.15–09.25. Rani baru hadir 08.55 dan tidak dapat mengikuti dua kegiatan bersamaan. Dari pasangan berikut, mana menjaga dua kesempatan tersebut?
+Meja Rani terlihat rapi. Meja Seno belum terlihat karena tertutup tirai. Meja Vika masih penuh sisa kegiatan. Apa ringkasan pemeriksaan yang jujur?
 
-A. A dan B
-B. B dan D
-C. A dan C
-D. B dan C
+- **A.** Rani selesai; Seno selesai; Vika belum selesai
+- **B.** Rani belum diketahui; Seno selesai; Vika belum selesai
+- **C.** Rani selesai; Seno belum selesai; Vika belum diketahui
+- **D.** Rani selesai; Seno belum diketahui; Vika belum selesai
 
-**Kunci: B.** A sudah lewat sebelum Rani hadir, sedangkan C bertumpuk dengan bacaan B. Rani dapat mengikuti bacaan 09.00–09.10 lalu bantuan tugas lama 09.15–09.25. Pasangan B dan D menjaga kelanjutan belajar serta tindak lanjut tanggung jawab tanpa mengaku hadir pada waktu yang tidak diikuti.
+**Kunci: D.** Rani dan Vika mempunyai bukti kondisi nyata. Seno belum dapat diperiksa sehingga belum diketahui, tidak dipastikan rapi atau belum rapi.
 
-## 100. Sulit
+## 95. Sulit — ID 38430
 
-Kartu refleksi dinilai pada dua unsur terpisah: kesempatan belajar diterima dan tugas perapian dilakukan. Nala menerima kesempatan tetapi tugas belum; Beni merapikan tetapi kesempatan belum diberikan. Sesudah itu Nala merapikan, sementara Beni mendapat jadwal kesempatan besok yang belum terlaksana. Status terkini yang tepat ialah ....
+Dari delapan peserta, lima memahami penjelasan tertulis dan tiga memahami penjelasan lisan. Belum diketahui tumpang tindih kedua kelompok. Berapa jumlah paling sedikit dan paling banyak peserta yang memahami setidaknya satu cara?
 
-A. Nala memenuhi dua unsur; Beni baru unsur tugas
-B. keduanya memenuhi dua unsur karena jadwal besok sudah tertulis
-C. keduanya belum memenuhi satu unsur pun karena masih ada kesempatan yang belum terlaksana
-D. Nala baru kesempatan; Beni memenuhi dua unsur
+- **A.** paling sedikit 3, paling banyak 5
+- **B.** paling sedikit 5, paling banyak 8
+- **C.** paling sedikit 0, paling banyak 8
+- **D.** paling sedikit 8, paling banyak 8
 
-**Kunci: A.** Perapian Nala memperbarui statusnya menjadi dua unsur. Beni sudah merapikan, tetapi jadwal besok baru rencana kesempatan, belum pengalaman yang diterima. Penilaian mengikuti tindakan terbaru dan membedakan jadwal dari pelaksanaan tanpa menghapus tugas yang telah dikerjakan.
+**Kunci: B.** Jumlah minimum lima terjadi jika ketiga peserta yang memahami lisan juga termasuk lima yang memahami tulisan. Maksimum delapan terjadi bila tidak ada tumpang tindih. Jadi belum dapat dipastikan semua delapan telah terlayani.
+
+## 96. Sulit — ID 38432
+
+Enam buku diperlukan, tiga sudah siap. Buku A dan B masing-masing perlu satu tahap perbaikan. Buku T perlu T1 lalu T2, dengan dua tahap penuh di antaranya. A dan B boleh diperbaiki saat T menunggu. Hanya satu pekerjaan per tahap. Pilih urutan tercepat agar semua enam buku siap.
+
+- **A.** T1–A–tunggu–B–T2
+- **B.** T1–A–B–T2
+- **C.** A–B–T1–T2
+- **D.** A–T1–B–T2
+
+**Kunci: B.** Empat pekerjaan harus selesai, sehingga sedikitnya empat tahap. T1 pada tahap pertama dan T2 pada tahap keempat memiliki persis dua tahap di antaranya, yang dapat dipakai memperbaiki A dan B. Urutan itu mencapai minimum.
+
+## 97. Sulit — ID 38434
+
+Alat telah diserahkan pemakai pertama, tetapi penerimaan belum dicatat. Pemeriksaan belum dilakukan; koordinator telanjur memanggil pemakai berikut. Aturan meminta pemeriksaan sebelum alat digunakan lagi. Mana dua langkah perbaikan?
+
+- **A.** anggap alat belum diserahkan karena catatan kosong dan teruskan penggunaan
+- **B.** lengkapi catatan lalu anggap pemeriksaan telah terjadi karena giliran sudah diumumkan
+- **C.** catat penyerahan yang sudah terjadi dan lakukan pemeriksaan sebelum penggunaan berikutnya
+- **D.** hapus seluruh giliran sebelumnya dan anggap alat belum pernah dipakai
+
+**Kunci: C.** Penyerahan sudah benar-benar terjadi, sehingga catat fakta itu. Pemeriksaan masih harus dilakukan sebelum penggunaan berikut; panggilan terlalu dini tidak membuktikan prosedur selesai.
+
+## 98. Sulit — ID 38436
+
+Ruri menyusun kartu, Seno menghitungnya. Seno melaporkan bahwa kartu kurang dan Ruri belum dapat menyelesaikan susunan. Ruri mengatakan Seno harus membeli kartu pengganti dengan uang pribadi karena ia menghitung. Apa tindak lanjut yang sesuai?
+
+- **A.** anggap tugas menyusun sudah selesai karena Seno telah mengetahui jumlahnya
+- **B.** minta Seno membayar karena setiap pencatat harus mengganti barang kurang
+- **C.** ubah angka jumlah kartu agar cocok dengan rencana
+- **D.** catat kekurangan dan bahas sumber pengganti bersama tanpa membebankan pembelian sepihak kepada Seno
+
+**Kunci: D.** Menghitung menunjukkan keadaan persediaan, bukan penyebab kekurangan. Tidak ada kesepakatan Seno harus membayar. Kelompok dapat mencari dukungan dengan laporan jujur dan tetap mengurus pekerjaan Ruri.
+
+## 99. Sulit — ID 38438
+
+Rani baru tersedia 08.55. Kegiatan B membaca bersama 09.00–09.10 harus tetap diikuti. Ia juga perlu satu sesi bantuan tugas lama dan tidak dapat mengikuti dua kegiatan serentak. Kartu jadwal menyediakan A, C dan D. Pasangan kegiatan yang dapat diikuti adalah ...
+
+
+![Ilustrasi soal](gambar/revisi-panc3-hak-099-v1.png)
+
+
+
+- **A.** A dan B
+- **B.** B dan D
+- **C.** A dan C
+- **D.** B dan C
+
+**Kunci: B.** A berakhir sebelum Rani tersedia. C bertabrakan dengan B, sementara D dimulai 09.15 setelah bacaan selesai 09.10. B dan D memenuhi kedua kebutuhan tanpa tumpang tindih.
+
+## 100. Sulit — ID 38440
+
+Kartu refleksi menilai kesempatan belajar yang benar-benar diterima dan tugas merapikan yang sudah dilakukan. Nala telah mendapat kesempatan tetapi belum merapikan. Beni telah merapikan tetapi belum mendapat kesempatan. Kemudian Nala merapikan; Beni baru diberi jadwal belajar besok. Apa status terkini?
+
+- **A.** Nala memenuhi dua unsur; Beni baru menyelesaikan tugas merapikan
+- **B.** keduanya memenuhi dua unsur karena jadwal Beni sudah ada
+- **C.** keduanya belum memenuhi unsur apa pun karena Beni belum belajar
+- **D.** Nala baru memperoleh kesempatan; Beni memenuhi keduanya
+
+**Kunci: A.** Nala kini memenuhi dua unsur. Jadwal belajar Beni baru berupa rencana, sedangkan tugas merapikannya benar-benar selesai. Catatan harus membedakan jadwal dan pelaksanaan.

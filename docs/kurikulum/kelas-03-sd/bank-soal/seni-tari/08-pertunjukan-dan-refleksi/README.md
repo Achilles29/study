@@ -7,3 +7,13 @@
 5. Tiga putaran kurasi penulis telah membaca 100 set lengkap/400 opsi dan membaca ulang seluruh 40 sulit serta bagian berubah. `verify.py` memeriksa 38 model terbatas; `audit.json` memeriksa struktur. Pembacaan sumber dan semantik tetap dilakukan terpisah.
 6. SHA256 CSV: `3cf448c26bd23cb4abf24710c497042563c4786a662b3812ff94424936422f6c`. Manifest PNG ada di `review.json`.
 7. Rincian sumber serta batas konteks ada di `RESEARCH.md`. Angka pada kasus bukan nilai baku atau ukuran tunggal kualitas artistik.
+
+
+<!-- language-review-20261204-280 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 44 soal direvisi dan 56 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 4 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-280.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

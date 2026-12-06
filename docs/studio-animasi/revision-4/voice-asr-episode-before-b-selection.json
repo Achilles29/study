@@ -1,0 +1,492 @@
+{
+  "method": "Local faster-whisper small, CPU int8, language=id, no initial prompt, no VAD, beam size 5.",
+  "humanListeningPerformed": false,
+  "limitation": "ASR can check intelligibility and numbers; it cannot establish that the voices feel natural to a human listener.",
+  "model": "/tmp/pintar-supertonic/asr-model/models--Systran--faster-whisper-small/snapshots/536b0662742c02347bc0e980a01041f333bce120",
+  "items": [
+    {
+      "id": "shot-1",
+      "audio": "assets/audio/conversation-v4-bima-53f79a2c7cd3.wav",
+      "expected": "Diskon lima puluh persen, terus dua puluh persen. Jadi tujuh puluh, ya?",
+      "transcript": "Diskone 50 persen, terus 20 persen. Jadi tujuh puluh, ya?",
+      "duration": 5.33,
+      "words": [
+        {
+          "text": "Diskone",
+          "start": 0.0,
+          "end": 0.46,
+          "probability": 0.6106
+        },
+        {
+          "text": "50",
+          "start": 0.46,
+          "end": 0.78,
+          "probability": 0.9282
+        },
+        {
+          "text": "persen,",
+          "start": 0.78,
+          "end": 1.52,
+          "probability": 0.5376
+        },
+        {
+          "text": "terus",
+          "start": 1.52,
+          "end": 1.78,
+          "probability": 0.963
+        },
+        {
+          "text": "20",
+          "start": 1.78,
+          "end": 2.14,
+          "probability": 0.9885
+        },
+        {
+          "text": "persen.",
+          "start": 2.14,
+          "end": 2.98,
+          "probability": 0.9978
+        },
+        {
+          "text": "Jadi",
+          "start": 3.22,
+          "end": 3.9,
+          "probability": 0.9076
+        },
+        {
+          "text": "tujuh",
+          "start": 3.9,
+          "end": 4.24,
+          "probability": 0.7156
+        },
+        {
+          "text": "puluh,",
+          "start": 4.24,
+          "end": 4.64,
+          "probability": 0.9988
+        },
+        {
+          "text": "ya?",
+          "start": 4.82,
+          "end": 5.1,
+          "probability": 0.9055
+        }
+      ]
+    },
+    {
+      "id": "shot-2",
+      "audio": "assets/audio/conversation-v4-nara-7435625adcfa.wav",
+      "expected": "Sebentar, Bim. Dua puluh persennya dari harga yang mana?",
+      "transcript": "Sementar, BIM, 20 persennya dari harga yang mana?",
+      "duration": 5.19,
+      "words": [
+        {
+          "text": "Sementar,",
+          "start": 0.0,
+          "end": 0.82,
+          "probability": 0.5768
+        },
+        {
+          "text": "BIM,",
+          "start": 1.16,
+          "end": 1.62,
+          "probability": 0.7766
+        },
+        {
+          "text": "20",
+          "start": 2.18,
+          "end": 3.06,
+          "probability": 0.8582
+        },
+        {
+          "text": "persennya",
+          "start": 3.06,
+          "end": 3.72,
+          "probability": 0.881
+        },
+        {
+          "text": "dari",
+          "start": 3.72,
+          "end": 3.98,
+          "probability": 0.9871
+        },
+        {
+          "text": "harga",
+          "start": 3.98,
+          "end": 4.4,
+          "probability": 0.9978
+        },
+        {
+          "text": "yang",
+          "start": 4.4,
+          "end": 4.64,
+          "probability": 0.9564
+        },
+        {
+          "text": "mana?",
+          "start": 4.64,
+          "end": 4.9,
+          "probability": 0.9977
+        }
+      ]
+    },
+    {
+      "id": "shot-3",
+      "audio": "assets/audio/conversation-v4-pijar-111993a9959f.wav",
+      "expected": "Misalnya, harga awal seratus ribu rupiah.",
+      "transcript": "Misalnya harga awal 100 ribu rupiah.",
+      "duration": 3.73,
+      "words": [
+        {
+          "text": "Misalnya",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.8401
+        },
+        {
+          "text": "harga",
+          "start": 0.64,
+          "end": 1.68,
+          "probability": 0.7056
+        },
+        {
+          "text": "awal",
+          "start": 1.68,
+          "end": 2.06,
+          "probability": 0.9975
+        },
+        {
+          "text": "100",
+          "start": 2.06,
+          "end": 2.4,
+          "probability": 0.7158
+        },
+        {
+          "text": "ribu",
+          "start": 2.4,
+          "end": 2.98,
+          "probability": 0.9336
+        },
+        {
+          "text": "rupiah.",
+          "start": 2.98,
+          "end": 3.46,
+          "probability": 0.986
+        }
+      ]
+    },
+    {
+      "id": "shot-4",
+      "audio": "assets/audio/conversation-v4-bima-c0cf245b2be9.wav",
+      "expected": "Diskon separuh, tinggal lima puluh ribu. Terus?",
+      "transcript": "Discon separuh, tinggal 50 ribu. Terus…",
+      "duration": 3.95,
+      "words": [
+        {
+          "text": "Discon",
+          "start": 0.0,
+          "end": 0.4,
+          "probability": 0.4788
+        },
+        {
+          "text": "separuh,",
+          "start": 0.4,
+          "end": 0.88,
+          "probability": 0.7189
+        },
+        {
+          "text": "tinggal",
+          "start": 1.16,
+          "end": 1.6,
+          "probability": 0.99
+        },
+        {
+          "text": "50",
+          "start": 1.6,
+          "end": 1.86,
+          "probability": 0.7675
+        },
+        {
+          "text": "ribu.",
+          "start": 1.86,
+          "end": 2.86,
+          "probability": 0.8595
+        },
+        {
+          "text": "Terus…",
+          "start": 3.06,
+          "end": 3.88,
+          "probability": 0.7241
+        }
+      ]
+    },
+    {
+      "id": "shot-5",
+      "audio": "assets/audio/conversation-v4-nara-afffab068b3e.wav",
+      "expected": "Nah, dua puluh persen dari lima puluh ribu itu sepuluh ribu.",
+      "transcript": "Nah, 20% dari 50 ribu itu 10 ribu.",
+      "duration": 4.51,
+      "words": [
+        {
+          "text": "Nah,",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.9681
+        },
+        {
+          "text": "20",
+          "start": 0.86,
+          "end": 1.38,
+          "probability": 0.9484
+        },
+        {
+          "text": "%",
+          "start": 1.38,
+          "end": 1.7,
+          "probability": 0.7088
+        },
+        {
+          "text": "dari",
+          "start": 1.7,
+          "end": 2.06,
+          "probability": 0.9903
+        },
+        {
+          "text": "50",
+          "start": 2.06,
+          "end": 2.6,
+          "probability": 0.8319
+        },
+        {
+          "text": "ribu",
+          "start": 2.6,
+          "end": 3.08,
+          "probability": 0.8611
+        },
+        {
+          "text": "itu",
+          "start": 3.08,
+          "end": 3.26,
+          "probability": 0.9934
+        },
+        {
+          "text": "10",
+          "start": 3.26,
+          "end": 3.76,
+          "probability": 0.7391
+        },
+        {
+          "text": "ribu.",
+          "start": 3.76,
+          "end": 4.38,
+          "probability": 0.9829
+        }
+      ]
+    },
+    {
+      "id": "shot-6",
+      "audio": "assets/audio/conversation-v4-bima-c70b8e84b034.wav",
+      "expected": "Oh, jadi bayar empat puluh ribu.",
+      "transcript": "Oh, jadi bayar 40 ribu.",
+      "duration": 2.26,
+      "words": [
+        {
+          "text": "Oh,",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.8478
+        },
+        {
+          "text": "jadi",
+          "start": 0.6,
+          "end": 0.98,
+          "probability": 0.9836
+        },
+        {
+          "text": "bayar",
+          "start": 0.98,
+          "end": 1.34,
+          "probability": 0.9917
+        },
+        {
+          "text": "40",
+          "start": 1.34,
+          "end": 1.6,
+          "probability": 0.5621
+        },
+        {
+          "text": "ribu.",
+          "start": 1.6,
+          "end": 2.1,
+          "probability": 0.8741
+        }
+      ]
+    },
+    {
+      "id": "shot-7",
+      "audio": "assets/audio/conversation-v4-pijar-37f0b5bcd3ab.wav",
+      "expected": "Betul, hematnya enam puluh ribu. Berarti enam puluh persen.",
+      "transcript": "Betul, hematnya 60 ribu, berarti 60 persen.",
+      "duration": 5.93,
+      "words": [
+        {
+          "text": "Betul,",
+          "start": 0.0,
+          "end": 0.54,
+          "probability": 0.9222
+        },
+        {
+          "text": "hematnya",
+          "start": 1.06,
+          "end": 1.6,
+          "probability": 0.9042
+        },
+        {
+          "text": "60",
+          "start": 1.6,
+          "end": 2.2,
+          "probability": 0.8553
+        },
+        {
+          "text": "ribu,",
+          "start": 2.2,
+          "end": 3.12,
+          "probability": 0.87
+        },
+        {
+          "text": "berarti",
+          "start": 3.66,
+          "end": 4.42,
+          "probability": 0.9728
+        },
+        {
+          "text": "60",
+          "start": 4.42,
+          "end": 5.14,
+          "probability": 0.9855
+        },
+        {
+          "text": "persen.",
+          "start": 5.14,
+          "end": 5.74,
+          "probability": 0.9687
+        }
+      ]
+    },
+    {
+      "id": "shot-8",
+      "audio": "assets/audio/conversation-v4-bima-7dc90b2444f0.wav",
+      "expected": "Hampir aja aku menjumlahkan dua diskonnya.",
+      "transcript": "Hampir aja aku menjumlahkan 2 diskonnya.",
+      "duration": 2.38,
+      "words": [
+        {
+          "text": "Hampir",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.9542
+        },
+        {
+          "text": "aja",
+          "start": 0.36,
+          "end": 0.62,
+          "probability": 0.5311
+        },
+        {
+          "text": "aku",
+          "start": 0.62,
+          "end": 0.86,
+          "probability": 0.9681
+        },
+        {
+          "text": "menjumlahkan",
+          "start": 0.86,
+          "end": 1.44,
+          "probability": 0.8281
+        },
+        {
+          "text": "2",
+          "start": 1.44,
+          "end": 1.6,
+          "probability": 0.7228
+        },
+        {
+          "text": "diskonnya.",
+          "start": 1.6,
+          "end": 2.14,
+          "probability": 0.7436
+        }
+      ]
+    },
+    {
+      "id": "shot-9",
+      "audio": "assets/audio/conversation-v4-nara-b8034079baa2.wav",
+      "expected": "Sekarang paham, kan? Yuk, coba soal lain di Projek Pintar.",
+      "transcript": "Sekarang paham, kan? Yuk, coba soal lain di proyek pintar.",
+      "duration": 5.98,
+      "words": [
+        {
+          "text": "Sekarang",
+          "start": 0.0,
+          "end": 0.66,
+          "probability": 0.9444
+        },
+        {
+          "text": "paham,",
+          "start": 0.66,
+          "end": 1.14,
+          "probability": 0.9933
+        },
+        {
+          "text": "kan?",
+          "start": 1.52,
+          "end": 1.82,
+          "probability": 0.9919
+        },
+        {
+          "text": "Yuk,",
+          "start": 2.88,
+          "end": 3.16,
+          "probability": 0.651
+        },
+        {
+          "text": "coba",
+          "start": 3.56,
+          "end": 3.98,
+          "probability": 0.9835
+        },
+        {
+          "text": "soal",
+          "start": 3.98,
+          "end": 4.38,
+          "probability": 0.9557
+        },
+        {
+          "text": "lain",
+          "start": 4.38,
+          "end": 4.62,
+          "probability": 0.9973
+        },
+        {
+          "text": "di",
+          "start": 4.62,
+          "end": 4.8,
+          "probability": 0.9868
+        },
+        {
+          "text": "proyek",
+          "start": 4.8,
+          "end": 5.26,
+          "probability": 0.6905
+        },
+        {
+          "text": "pintar.",
+          "start": 5.26,
+          "end": 5.76,
+          "probability": 0.9305
+        }
+      ]
+    }
+  ],
+  "elapsedSeconds": 28.91
+}

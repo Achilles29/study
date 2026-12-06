@@ -1,1321 +1,1333 @@
-# Membaca teks informasi dan menemukan gagasan utama — kelas 4 SD
+# Membaca teks informasi dan menemukan gagasan utama — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Dua puluh lima bacaan informasi digunakan untuk 100 pertanyaan berbeda: menemukan detail, menghubungkan informasi, menentukan gagasan utama, menilai simpulan, dan meringkas isi. Jadwal, tempat, dan angka kegiatan merupakan contoh rekaan.
 
-Perpustakaan membuka pojok baca di teras setiap Selasa dan Kamis. Buku di teras boleh dibaca di tempat, sedangkan peminjaman untuk dibawa pulang tetap dilayani di ruang utama. Ketika hujan, kegiatan teras dipindah ke aula. Jadwal peminjaman di ruang utama tidak berubah.
+## 1. Mudah — ID 69700
 
-Apa yang dibuka di teras perpustakaan?
+Setiap Selasa dan Kamis, Perpustakaan Bintang menggelar pojok baca di teras pukul 14.00–16.00. Pengunjung dapat memilih buku dari dua rak kecil dan membacanya di tempat. Buku yang hendak dipinjam untuk dibawa pulang dilayani di ruang utama sampai pukul 17.00. Pada hari Kamis, hujan turun sebelum kegiatan dimulai. Petugas pun membawa kedua rak kecil ke aula. Ruang utama tetap melayani peminjaman seperti biasa.
 
-A. pojok baca
-B. ruang peminjaman pulang
-C. tempat parkir
-D. kantin
+Pada hari biasa sesuai jadwal, pukul berapa pojok baca mulai dibuka?
 
-**Kunci: A.** Kalimat pertama menyebut pembukaan pojok baca di teras.
+- **A.** 14.00
+- **B.** 13.00
+- **C.** 16.00
+- **D.** 17.00
 
-## 2. Mudah
+**Kunci: A.** Kegiatan di teras berlangsung pukul 14.00–16.00. Pukul 17.00 adalah batas peminjaman di ruang utama.
 
-Sekolah menyediakan dua tempat isi ulang air minum. Tempat dekat kantin melayani saat istirahat pertama, sedangkan tempat dekat taman melayani saat istirahat kedua. Murid membawa botol pribadi yang bersih. Guru mengingatkan bahwa air dari keran penyiram tanaman tidak disediakan untuk diminum.
+## 2. Mudah — ID 69702
 
-Perlengkapan apa yang perlu dibawa murid?
+Mulai pekan ini, sekolah menambah tempat isi ulang air minum di dekat taman. Loket dekat kantin tetap melayani istirahat pertama, sedangkan loket baru dibuka saat istirahat kedua. Murid membawa botol sendiri yang sudah bersih. Papan bergambar botol dipasang agar tempat isi ulang mudah dikenali. Keran untuk menyiram tanaman mempunyai tanda berbeda; keran itu tidak disediakan sebagai sumber air minum. Petugas akan mencatat antrean selama satu pekan sebelum menilai perubahan layanan.
 
-A. gelas bekas siapa saja
-B. ember kebun
-C. botol pribadi yang bersih
-D. selang penyiram
+Di mana letak tempat isi ulang yang baru?
 
-**Kunci: C.** Teks menyebut murid membawa botol pribadi yang bersih.
+- **A.** di dekat kantin
+- **B.** di ruang utama
+- **C.** di dekat taman
+- **D.** di keran penyiram
 
-## 3. Mudah
+**Kunci: C.** Sekolah menambah lokasi dekat taman. Lokasi dekat kantin sudah ada dan tetap melayani istirahat pertama.
 
-Kelompok kebun menandai petak yang sudah ditanami dengan papan kecil. Papan hijau untuk petak berisi sayur dan papan kuning untuk bunga. Petak tanpa papan belum tentu kosong karena sebagian papan masih dibuat. Daftar penanaman disimpan di dekat pintu kebun agar keadaan tiap petak dapat diperiksa.
+## 3. Mudah — ID 69704
 
-Apa warna papan untuk petak bunga?
+Di kebun sekolah, kelompok Melati sedang membuat jalur pengamatan bagi pengunjung. Papan hijau menunjukkan petak sayuran dan papan kuning menunjukkan petak bunga. Di dekat pintu, ada peta kecil dengan nomor setiap petak. Saat papan petak 6 belum selesai, peta tetap mencatat bahwa petak itu berisi bunga. Semua petak diperiksa kembali sebelum kunjungan. Pengunjung diminta mengikuti jalur tanpa menginjak tanah di antara tanaman.
 
-A. kuning
-B. putih
-C. hijau
-D. biru
+Tanda apa menunjukkan petak bunga?
 
-**Kunci: A.** Papan kuning digunakan untuk bunga.
+- **A.** papan kuning
+- **B.** papan hijau
+- **C.** nomor pintu kebun
+- **D.** peta tanpa nomor
 
-## 4. Mudah
+**Kunci: A.** Papan kuning digunakan pada petak bunga, sedangkan papan hijau menunjukkan sayuran.
 
-Kotak pengembalian buku tersedia di depan ruang baca. Buku dimasukkan dengan sampul tertutup, tanpa makanan atau benda lain. Petugas mencocokkan isi kotak dengan catatan pinjaman pada akhir hari. Buku yang berada di kotak belum langsung tercatat kembali sebelum pemeriksaan petugas selesai.
+## 4. Mudah — ID 69706
 
-Di mana kotak pengembalian disediakan?
+Hari Jumat, taman baca mengadakan pertukaran buku cerita. Pengunjung menyerahkan satu buku yang masih lengkap kepada petugas. Setelah petugas menuliskan judul pada daftar, pengunjung mendapat satu kupon untuk memilih buku lain. Buku dengan halaman lepas masuk meja perawatan terlebih dahulu dan belum menghasilkan kupon. Kegiatan ini bertujuan memperpanjang masa pemakaian buku: cerita yang dahulu dibaca satu keluarga dapat dinikmati pembaca lain.
 
-A. di rumah petugas
-B. di depan ruang baca
-C. di taman belakang
-D. di dalam kantin
+Pengunjung mendapat apa setelah buku lengkapnya tercatat?
 
-**Kunci: B.** Lokasinya disebut pada kalimat pertama.
+- **A.** satu buku tambahan tanpa kupon
+- **B.** satu kupon untuk memilih buku lain
+- **C.** daftar semua pengunjung
+- **D.** alat untuk memperbaiki sampul
 
-## 5. Mudah
+**Kunci: B.** Petugas mencatat judul, lalu memberikan satu kupon yang ditukar dengan buku lain.
 
-Pada pameran kelas, benda temuan dipajang bersama keterangan tempat dan tanggal ditemukan. Nama penemu dicatat terpisah dari nama pemilik jika pemiliknya diketahui. Barang yang belum diketahui pemiliknya tidak diberi nama pemilik berdasarkan tebakan. Petugas menerima informasi tambahan sebelum memperbarui label.
+## 5. Mudah — ID 69708
 
-Dua keterangan apa yang menyertai benda temuan?
+Kelas mengumpulkan benda lama milik keluarga yang telah diizinkan untuk dipamerkan, misalnya timbangan kecil, kotak kayu, dan lampu meja. Tiap label menyebut nama benda, bahan, serta kegunaan yang telah ditanyakan kepada pemilik. Jika tahun pembuatan belum diketahui, petugas menulis “belum diketahui”. Sebuah kotak kayu tampak sangat tua, tetapi pemiliknya belum mengetahui kapan kotak itu dibuat. Kotak tetap dapat dipajang dengan keterangan bahan dan kegunaannya.
 
-A. alamat semua pengunjung dan menu makan
-B. harga rumah penemu dan nomor rekening
-C. nilai ujian pemilik dan warna sepatu
-D. tempat dan tanggal ditemukan
+Apa saja yang tertulis pada label benda setelah petugas bertanya kepada pemilik?
 
-**Kunci: D.** Kalimat pertama menyebut tempat dan tanggal penemuan.
+- **A.** nama penjual, harga, dan tahun pembelian
+- **B.** bentuk ruangan, alamat, dan tanggal kunjungan
+- **C.** nama keluarga, berat benda, dan warna meja
+- **D.** nama benda, bahan, dan kegunaan
 
-## 6. Mudah
+**Kunci: D.** Ketiga keterangan itu disebut dalam bacaan. Tahun pembuatan dapat dicatat jika sudah diketahui, bukan diisi berdasarkan tebakan.
 
-Pengelola pasar memasang dua papan informasi. Papan di pintu utara memuat letak kios, sedangkan papan dekat kantor memuat jam pelayanan pengelola. Perubahan letak kios diperbarui pada papan pintu utara. Pedagang diminta tidak menutup papan dengan barang agar pengunjung mudah menemukan informasi.
+## 6. Mudah — ID 69710
 
-Papan yang memuat letak kios berada di ...
+Pasar Rukun memasang papan kunjungan yang baru. Di pintu utara, peta kecil membagi kios menjadi kelompok sayur, buah, dan peralatan rumah. Papan dekat kantor memuat jam pelayanan dan tempat mengajukan pertanyaan. Ketika sebagian kios buah pindah sementara ke lorong tengah, petugas mengganti peta di pintu utara. Pedagang sepakat tidak meletakkan barang di depan kedua papan, agar tulisan mudah terbaca.
 
-A. rumah pedagang
-B. dalam setiap kios
-C. tempat parkir selatan
-D. pintu utara
+Peta kelompok kios dipasang di ... .
 
-**Kunci: D.** Lokasi papan letak kios disebutkan di pintu utara.
+- **A.** lorong tengah
+- **B.** kantor pengelola
+- **C.** meja penjual buah
+- **D.** pintu utara
 
-## 7. Mudah
+**Kunci: D.** Teks menyebut peta di pintu utara. Lorong tengah adalah lokasi sementara kios buah, bukan letak peta.
 
-Sanggar anyaman mencatat bahan setiap karya pada label. Keranjang A dibuat dari bambu, sedangkan tikar B dibuat dari pandan. Nama pengrajin dicatat pada baris lain. Dua karya yang dibuat orang sama dapat menggunakan bahan berbeda; karena itu nama pembuat tidak dipakai sebagai pengganti keterangan bahan.
+## 7. Mudah — ID 69712
 
-Bahan tikar B ialah ...
+Di ruang pamer sanggar, sebuah keranjang bambu diletakkan berdampingan dengan tikar pandan. Pengrajin menjelaskan bahwa keranjang perlu mempertahankan bentuknya saat diisi, sedangkan tikar perlu mudah digulung. Label koleksi mencatat bahan dan fungsi masing-masing karya. Pengunjung boleh mengamati bentuk serta tekstur dari meja pamer. Dua karya itu memperlihatkan bagaimana pilihan bahan berkaitan dengan kegunaan benda, bukan sekadar perbedaan warna.
 
-A. besi
-B. bambu
-C. pandan
-D. kaca
+Bahan yang dipakai pada tikar di ruang pamer adalah ... .
 
-**Kunci: C.** Teks menyebut tikar B dibuat dari pandan.
+- **A.** bambu
+- **B.** kayu
+- **C.** pandan
+- **D.** kertas
 
-## 8. Mudah
+**Kunci: C.** Teks memperkenalkan tikar pandan berdampingan dengan keranjang bambu.
 
-Balai warga menerima sumbangan buku pada pagi hari dan pakaian pada sore hari. Buku diperiksa kelengkapan halamannya, sedangkan pakaian diperiksa kebersihannya. Barang yang perlu diperbaiki ditempatkan terpisah sebelum dibagikan. Semua barang yang diterima belum tentu langsung siap digunakan penerima.
+## 8. Mudah — ID 69714
 
-Sumbangan apa yang diterima pada pagi hari?
+Balai warga mengadakan pengumpulan buku cerita sebanyak dua tahap. Pada Sabtu pagi, petugas menerima dan mencatat semua buku. Siang harinya, tiga relawan memeriksa halaman, sampul, serta keterbacaan tulisan. Buku yang lengkap dikelompokkan menurut jenis bacaan. Buku dengan sampul terlepas dibawa ke meja perawatan; buku yang selesai diperbaiki diperiksa lagi sebelum dimasukkan ke rak. Pojok baca baru akan dibuka pada Minggu sore.
 
-A. pakaian
-B. alat kendaraan
-C. buku
-D. sayuran
+Kegiatan yang dilakukan relawan pada Sabtu siang ialah ... .
 
-**Kunci: C.** Penerimaan pagi ditujukan untuk buku.
+- **A.** membuka pojok baca untuk pengunjung
+- **B.** menerima semua buku tanpa pencatatan
+- **C.** memeriksa halaman, sampul, dan keterbacaan buku
+- **D.** membagikan buku rusak langsung
 
-## 9. Mudah
+**Kunci: C.** Penerimaan berlangsung pagi, kemudian pemeriksaan siang. Pojok baca dibuka Minggu sore.
 
-Pada jadwal kunjungan museum, ruang keramik dibuka pagi dan ruang kain dibuka siang. Ruang kayu ditutup sementara untuk perawatan. Pengunjung boleh membaca salinan keterangannya di lobi, tetapi salinan itu bukan berarti ruang kayu telah dibuka. Jadwal akan diperbarui jika perawatan selesai.
+## 9. Mudah — ID 69716
 
-Ruang mana yang ditutup sementara?
+Rombongan kelas akan mengunjungi museum Taman Kota. Ruang keramik dibuka pukul 09.00–11.00; ruang kain dibuka pukul 13.00–15.00. Di antara dua kunjungan, rombongan boleh membaca panel informasi di aula dan mengikuti kegiatan menggambar motif di aula pada pukul 11.30. Ruang kayu sedang dirawat sehingga koleksinya hanya dapat dipelajari melalui foto pada panel aula. Guru memilih kegiatan sesuai jadwal, bukan jumlah ruangan yang terbuka.
 
-A. lobi
-B. ruang kain
-C. ruang keramik
-D. ruang kayu
+Pada pukul berapa kegiatan menggambar motif berlangsung?
 
-**Kunci: D.** Penutupan sementara berlaku untuk ruang kayu.
+- **A.** 09.00
+- **B.** 13.00
+- **C.** 15.00
+- **D.** 11.30
 
-## 10. Mudah
+**Kunci: D.** Kegiatan menggambar motif disebut pukul 11.30 di antara dua kunjungan ruang museum.
 
-Kebun bibit membagikan benih dalam amplop berlabel jenis dan tanggal pengemasan. Benih dari satu jenis dapat dikemas pada hari berbeda. Petugas menyimpan catatan jumlah amplop, bukan jumlah benih satu per satu. Untuk mengetahui jumlah seluruh benih, isi tiap amplop masih perlu diperiksa.
+## 10. Mudah — ID 69718
 
-Apa dua keterangan pada label amplop?
+Dalam stan permainan mengenal satuan, panitia memakai biji-bijian tiruan dari kertas. Biji kertas diletakkan di dua jenis bungkus: bungkus kecil berisi 5 keping, bungkus besar berisi 10 keping. Label bungkus mencantumkan ukuran dan jumlah keping. Pada rak awal tersedia empat bungkus kecil dan tiga bungkus besar. Setelah sebagian dibagikan, panitia mencatat banyak bungkus yang tersisa menurut ukuran. Tujuannya melatih pengunjung membedakan jumlah wadah dan jumlah isinya.
 
-A. jenis dan tanggal pengemasan
-B. tinggi kebun dan lebar jalan
-C. nama semua penanam dan alamat rumah
-D. warna sepatu petugas dan harga rak
+Berapa keping biji kertas terdapat dalam satu bungkus besar?
 
-**Kunci: A.** Kedua keterangan itu disebut pada kalimat pertama.
+- **A.** 10
+- **B.** 3
+- **C.** 4
+- **D.** 5
 
-## 11. Mudah
+**Kunci: A.** Bungkus besar berisi sepuluh keping; angka lima berlaku untuk bungkus kecil.
 
-Jadwal ruang belajar warga dibagi menjadi dua bagian. Pagi dipakai untuk membaca tenang, sore untuk latihan bercerita. Buku boleh digunakan pada kedua waktu, tetapi latihan suara dilakukan pada sore hari. Pembagian ini dibuat agar pembaca pagi tidak terganggu oleh latihan berbicara.
+## 11. Mudah — ID 69720
 
-Kegiatan utama pada pagi hari ialah ...
+Pengurus balai warga ingin menyediakan tempat bagi pembaca yang membutuhkan suasana tenang dan kelompok yang berlatih tampil. Mereka membagi kegiatan: pukul 09.00–11.00 untuk membaca tenang, pukul 15.00–17.00 untuk mendongeng dan latihan pembacaan nyaring. Buku boleh dipakai pada kedua sesi. Sudut baca di dekat jendela tetap terbuka bagi pembaca pada sesi sore, tetapi pembaca dapat memilih meja yang jauh dari kelompok latihan.
 
-A. memindahkan seluruh buku
-B. latihan suara keras
-C. membaca tenang
-D. latihan bercerita
+Sesi membaca tenang berlangsung pada ... .
 
-**Kunci: C.** Jadwal pagi ditujukan untuk membaca tenang.
+- **A.** 11.00–13.00
+- **B.** 15.00–17.00
+- **C.** 09.00–11.00
+- **D.** 17.00–19.00
 
-## 12. Mudah
+**Kunci: C.** Pukul 09.00–11.00 digunakan membaca tenang; latihan pembacaan nyaring berlangsung pada sore hari.
 
-Jadwal ruang belajar warga dibagi menjadi dua bagian. Pagi dipakai untuk membaca tenang, sore untuk latihan bercerita. Buku boleh digunakan pada kedua waktu, tetapi latihan suara dilakukan pada sore hari. Pembagian ini dibuat agar pembaca pagi tidak terganggu oleh latihan berbicara.
+## 12. Mudah — ID 69722
 
-Kapan buku boleh digunakan?
+Pengurus balai warga ingin menyediakan tempat bagi pembaca yang membutuhkan suasana tenang dan kelompok yang berlatih tampil. Mereka membagi kegiatan: pukul 09.00–11.00 untuk membaca tenang, pukul 15.00–17.00 untuk mendongeng dan latihan pembacaan nyaring. Buku boleh dipakai pada kedua sesi. Sudut baca di dekat jendela tetap terbuka bagi pembaca pada sesi sore, tetapi pembaca dapat memilih meja yang jauh dari kelompok latihan.
 
-A. hanya saat ruang tutup
-B. pagi dan sore
-C. sore saja
-D. pagi saja
+Di mana sudut baca yang tetap terbuka pada sore hari?
 
-**Kunci: B.** Teks menyebut buku boleh digunakan pada kedua waktu.
+- **A.** dekat panggung luar
+- **B.** dekat jendela
+- **C.** di meja masuk
+- **D.** di ruangan yang tutup
 
-## 13. Mudah
+**Kunci: B.** Sudut baca di dekat jendela disebut tetap terbuka bagi pembaca sore.
 
-Pada kegiatan mendata pohon, relawan menulis letak pohon dan keadaan daun. Tinggi pohon tidak diukur. Catatan “daun rimbun” berarti daun tampak banyak pada saat diamati, bukan ukuran tinggi pohon. Pengamatan berikutnya akan memakai lembar yang sama agar keterangan dari waktu berbeda mudah dibandingkan.
+## 13. Mudah — ID 69724
 
-Apa dua hal yang dicatat relawan?
+Murid kelas empat mengamati tiga pohon di halaman sekolah pada awal dan akhir bulan. Pada setiap pengamatan, mereka mencatat nomor pohon, keadaan daun, serta apakah tanah di sekitarnya lembap atau kering. Pengamatan pertama mendapati daun pohon P rimbun dan tanah lembap; pada akhir bulan, tanah di sekitarnya kering. Mereka tidak mengukur tinggi pohon. Guru meminta tabel kedua memakai kolom yang sama agar perbedaan dari dua waktu dapat dibaca dengan mudah.
 
-A. letak pohon dan keadaan daun
-B. nama semua pemilik kebun
-C. harga tanah dan panjang jalan
-D. tinggi pasti dan usia semua pohon
+Ketika diamati pertama kali, bagaimana keadaan daun pohon P?
 
-**Kunci: A.** Teks menyebut dua jenis keterangan itu.
+- **A.** rimbun
+- **B.** gugur seluruhnya
+- **C.** kering seluruhnya
+- **D.** belum terlihat
 
-## 14. Mudah
+**Kunci: A.** Pengamatan pertama menyebut daun rimbun dan tanah lembap. Pada akhir bulan tanah menjadi kering, bukan daun yang disebut berubah.
 
-Pada kegiatan mendata pohon, relawan menulis letak pohon dan keadaan daun. Tinggi pohon tidak diukur. Catatan “daun rimbun” berarti daun tampak banyak pada saat diamati, bukan ukuran tinggi pohon. Pengamatan berikutnya akan memakai lembar yang sama agar keterangan dari waktu berbeda mudah dibandingkan.
+## 14. Mudah — ID 69726
 
-Pengukuran apa yang secara tegas dinyatakan belum dilakukan?
+Murid kelas empat mengamati tiga pohon di halaman sekolah pada awal dan akhir bulan. Pada setiap pengamatan, mereka mencatat nomor pohon, keadaan daun, serta apakah tanah di sekitarnya lembap atau kering. Pengamatan pertama mendapati daun pohon P rimbun dan tanah lembap; pada akhir bulan, tanah di sekitarnya kering. Mereka tidak mengukur tinggi pohon. Guru meminta tabel kedua memakai kolom yang sama agar perbedaan dari dua waktu dapat dibaca dengan mudah.
 
-A. keadaan daun
-B. tinggi pohon
-C. letak pohon
-D. waktu pengamatan dalam rencana
+Data yang tidak dikumpulkan oleh murid adalah ... .
 
-**Kunci: B.** Kalimat kedua menyatakan tinggi pohon tidak diukur.
+- **A.** nomor pohon
+- **B.** tinggi pohon
+- **C.** keadaan daun
+- **D.** keadaan tanah (lembap atau kering)
 
-## 15. Mudah
+**Kunci: B.** Teks menyatakan tinggi tidak diukur. Nomor, keadaan daun, serta tanah dicatat.
 
-Petugas taman menghitung pengunjung pada dua pintu. Catatan pintu timur memuat orang yang masuk, sedangkan catatan pintu barat memuat orang yang keluar. Satu pengunjung dapat tercatat pada kedua pintu selama kunjungannya. Dua catatan itu tidak langsung dijumlahkan untuk menentukan banyak orang yang berbeda.
+## 15. Mudah — ID 69728
 
-Catatan pintu timur menunjukkan orang yang ...
+Pada pameran model bangunan, setiap pengunjung menerima satu tiket kertas berkode yang sudah disiapkan panitia, tanpa mencantumkan identitas pribadi. Tiket ditandai di meja masuk dan di meja demonstrasi bila pemegangnya melihat demonstrasi. Pada siang hari tercatat 18 tanda masuk dan 12 tanda demonstrasi. Sebagian pengunjung hanya melihat pajangan, dan satu tiket tidak boleh ditandai dua kali pada meja yang sama. Kedua meja menggunakan kelompok tiket yang sama.
 
-A. mengurus tanaman
-B. tinggal di sekitar taman
-C. masuk
-D. keluar
+Apa yang diterima setiap pengunjung pameran?
 
-**Kunci: C.** Pintu timur mencatat pengunjung masuk.
+- **A.** dua tiket demonstrasi
+- **B.** satu model bangunan
+- **C.** satu tiket kertas berkode
+- **D.** kartu nama pribadi
 
-## 16. Mudah
+**Kunci: C.** Tiap pengunjung menerima satu tiket kertas berkode tanpa identitas pribadi.
 
-Petugas taman menghitung pengunjung pada dua pintu. Catatan pintu timur memuat orang yang masuk, sedangkan catatan pintu barat memuat orang yang keluar. Satu pengunjung dapat tercatat pada kedua pintu selama kunjungannya. Dua catatan itu tidak langsung dijumlahkan untuk menentukan banyak orang yang berbeda.
+## 16. Mudah — ID 69730
 
-Mengapa satu orang dapat tercatat dua kali?
+Pada pameran model bangunan, setiap pengunjung menerima satu tiket kertas berkode yang sudah disiapkan panitia, tanpa mencantumkan identitas pribadi. Tiket ditandai di meja masuk dan di meja demonstrasi bila pemegangnya melihat demonstrasi. Pada siang hari tercatat 18 tanda masuk dan 12 tanda demonstrasi. Sebagian pengunjung hanya melihat pajangan, dan satu tiket tidak boleh ditandai dua kali pada meja yang sama. Kedua meja menggunakan kelompok tiket yang sama.
 
-A. ia dapat masuk melalui timur dan keluar melalui barat
-B. pintu barat tidak pernah dibuka
-C. semua orang mempunyai dua tiket pasti
-D. petugas selalu salah menulis
+Sebuah tiket ditandai di meja demonstrasi ketika ... .
 
-**Kunci: A.** Teks menjelaskan pencatatan pada dua tahap kunjungan.
+- **A.** pemegang tiket melihat demonstrasi
+- **B.** pemegang tiket keluar dari ruang pamer
+- **C.** panitia menyiapkan model bangunan
+- **D.** pemegang tiket hanya melihat pajangan
 
-## 17. Mudah
+**Kunci: A.** Tanda demonstrasi hanya diberikan jika pemegang tiket melihat demonstrasi.
 
-Warga menguji dua letak papan petunjuk. Di tempat A, tulisan terbaca dari dekat, tetapi tertutup tanaman jika dilihat dari persimpangan. Di tempat B, tulisan terlihat dari kedua arah, tetapi papan menghalangi jalan sempit. Warga belum menetapkan letak akhir dan akan mencoba tempat lain.
+## 17. Mudah — ID 69732
 
-Apa masalah papan di tempat A?
+Tim kelas menguji tiga letak papan penunjuk di dalam ruang pamer. Tempat A mudah terbaca dari meja masuk, tetapi tidak terlihat dari lorong samping. Tempat B terlihat dari kedua arah, tetapi menutup sebagian jalur kursi roda. Tempat C terlihat dari kedua arah dan tidak menghalangi jalur, tetapi tulisannya terlalu kecil bagi pembaca dari meja masuk. Tim ingin papan terbaca dari dua arah tanpa menghambat pergerakan pengunjung. Mereka dapat memilih letak dan memperbesar tulisan bila diperlukan.
 
-A. selalu jatuh saat dibaca
-B. tidak memiliki tulisan
-C. tertutup tanaman dari persimpangan
-D. menghalangi semua pintu rumah
+Kekurangan tempat A ketika diuji ialah ... .
 
-**Kunci: C.** Masalah A berkaitan dengan keterlihatan dari salah satu arah.
+- **A.** papan menghalangi jalur kursi roda
+- **B.** tulisan terlalu kecil dari meja masuk
+- **C.** papan tidak terlihat dari lorong samping
+- **D.** semua pengunjung tidak bisa melihat dari mana pun
 
-## 18. Mudah
+**Kunci: C.** Tempat A mudah dibaca dari meja masuk, tetapi tidak terlihat dari lorong samping. Dua kekurangan lain masing-masing terjadi di B dan C.
 
-Warga menguji dua letak papan petunjuk. Di tempat A, tulisan terbaca dari dekat, tetapi tertutup tanaman jika dilihat dari persimpangan. Di tempat B, tulisan terlihat dari kedua arah, tetapi papan menghalangi jalan sempit. Warga belum menetapkan letak akhir dan akan mencoba tempat lain.
+## 18. Mudah — ID 69734
 
-Apa masalah papan di tempat B?
+Tim kelas menguji tiga letak papan penunjuk di dalam ruang pamer. Tempat A mudah terbaca dari meja masuk, tetapi tidak terlihat dari lorong samping. Tempat B terlihat dari kedua arah, tetapi menutup sebagian jalur kursi roda. Tempat C terlihat dari kedua arah dan tidak menghalangi jalur, tetapi tulisannya terlalu kecil bagi pembaca dari meja masuk. Tim ingin papan terbaca dari dua arah tanpa menghambat pergerakan pengunjung. Mereka dapat memilih letak dan memperbesar tulisan bila diperlukan.
 
-A. menghalangi jalan sempit
-B. tidak terbaca dari dekat
-C. belum pernah diuji
-D. tertutup tanaman dari semua arah
+Tempat mana terlihat dari dua arah dan tidak menghalangi jalur?
 
-**Kunci: A.** B terlihat dari kedua arah, tetapi menghalangi jalan.
+- **A.** C
+- **B.** A
+- **C.** B
+- **D.** tidak satu pun
 
-## 19. Mudah
+**Kunci: A.** C memenuhi dua hal itu walau tulisan perlu diperbesar. B mengganggu jalur, sedangkan A tidak terlihat dari lorong.
 
-Dalam pembuatan acara radio sekolah, Nisa menyusun naskah, Rafi membacakannya, dan petugas merekam suara. Naskah baru diputar setelah guru memeriksa isinya. Suara yang terdengar di rekaman menunjukkan pembaca naskah, bukan otomatis orang yang menyusun seluruh informasi di dalamnya.
+## 19. Mudah — ID 69736
 
-Siapa yang menyusun naskah?
+Buletin radio sekolah menyiapkan siaran tentang pameran seni. Rani mengumpulkan jadwal dari panitia, lalu Seno menyusun naskah berdasarkan jadwal itu. Dini membacakan naskah di depan mikrofon. Guru menemukan satu jam pembukaan salah ditulis, sehingga Seno memperbaiki naskah sebelum Dini mengulang rekaman bagian itu. Petugas audio menyambung rekaman baru dengan bagian lain yang sudah sesuai. Siaran diputar setelah guru memeriksa versi akhir.
 
-A. Nisa
-B. orang yang namanya tidak disebut
-C. semua pendengar pasti
-D. Rafi
+Siapa menyusun naskah berdasarkan jadwal panitia?
 
-**Kunci: A.** Peran penulis naskah diberikan kepada Nisa.
+- **A.** Seno
+- **B.** Rani
+- **C.** Dini
+- **D.** petugas audio
 
-## 20. Mudah
+**Kunci: A.** Rani mengumpulkan jadwal, Seno menyusun naskah, Dini membacakannya.
 
-Dalam pembuatan acara radio sekolah, Nisa menyusun naskah, Rafi membacakannya, dan petugas merekam suara. Naskah baru diputar setelah guru memeriksa isinya. Suara yang terdengar di rekaman menunjukkan pembaca naskah, bukan otomatis orang yang menyusun seluruh informasi di dalamnya.
+## 20. Mudah — ID 69738
 
-Kapan rekaman boleh diputar?
+Buletin radio sekolah menyiapkan siaran tentang pameran seni. Rani mengumpulkan jadwal dari panitia, lalu Seno menyusun naskah berdasarkan jadwal itu. Dini membacakan naskah di depan mikrofon. Guru menemukan satu jam pembukaan salah ditulis, sehingga Seno memperbaiki naskah sebelum Dini mengulang rekaman bagian itu. Petugas audio menyambung rekaman baru dengan bagian lain yang sudah sesuai. Siaran diputar setelah guru memeriksa versi akhir.
 
-A. kapan saja tanpa pemeriksaan
-B. setelah guru memeriksa isinya
-C. sebelum naskah dibuat
-D. sebelum pembaca datang
+Siaran baru diputar setelah ... .
 
-**Kunci: B.** Teks menetapkan pemeriksaan isi sebelum pemutaran.
+- **A.** Rani baru mengumpulkan jadwal
+- **B.** guru memeriksa versi akhir
+- **C.** Dini pertama kali membacakan naskah
+- **D.** petugas audio belum menyambung rekaman
 
-## 21. Mudah
+**Kunci: B.** Bacaan menegaskan pemeriksaan versi akhir sebagai tahap sebelum pemutaran.
 
-Pengelola ruang alat memberi tanda siap pakai setelah alat diperiksa. Tanda hijau dipasang pada benda yang telah lolos pemeriksaan, sedangkan benda yang menunggu pemeriksaan diletakkan di rak khusus. Benda di rak khusus belum dinyatakan rusak; keadaannya masih perlu ditelusuri sebelum digunakan.
+## 21. Mudah — ID 69740
 
-Apa arti tanda hijau dalam bacaan?
+Pusat alat kelas menyediakan penggaris, gunting kertas berujung tumpul, dan pensil. Alat dengan tanda hijau sudah diperiksa dan boleh dipakai dengan pendamping sesuai ketentuan. Benda yang tanda hijaunya lepas diletakkan pada rak pemeriksaan. Pada hari Senin, tiga penggaris masuk rak itu karena tanda hilang, bukan karena penggaris terbukti rusak. Setelah petugas memastikan keadaannya baik, dua diberi tanda hijau baru; satu masih menunggu pemeriksaan.
 
-A. alat pasti baru dibeli
-B. alat hanya boleh dipakai satu orang selamanya
-C. alat belum dilihat petugas
-D. alat telah lolos pemeriksaan
+Tanda hijau pada alat menunjukkan ... .
 
-**Kunci: D.** Arti tanda hijau ditetapkan pada kalimat kedua.
+- **A.** alat baru dibeli pada hari Senin
+- **B.** alat masih menunggu giliran pemeriksaan
+- **C.** alat harus disimpan tanpa pernah dipakai
+- **D.** alat telah diperiksa dan boleh dipakai sesuai ketentuan
 
-## 22. Mudah
+**Kunci: D.** Tanda hijau diberikan setelah alat diperiksa. Penggunaan tetap mengikuti ketentuan pendampingan.
 
-Pengelola ruang alat memberi tanda siap pakai setelah alat diperiksa. Tanda hijau dipasang pada benda yang telah lolos pemeriksaan, sedangkan benda yang menunggu pemeriksaan diletakkan di rak khusus. Benda di rak khusus belum dinyatakan rusak; keadaannya masih perlu ditelusuri sebelum digunakan.
+## 22. Mudah — ID 69742
 
-Benda yang menunggu pemeriksaan diletakkan di ...
+Pusat alat kelas menyediakan penggaris, gunting kertas berujung tumpul, dan pensil. Alat dengan tanda hijau sudah diperiksa dan boleh dipakai dengan pendamping sesuai ketentuan. Benda yang tanda hijaunya lepas diletakkan pada rak pemeriksaan. Pada hari Senin, tiga penggaris masuk rak itu karena tanda hilang, bukan karena penggaris terbukti rusak. Setelah petugas memastikan keadaannya baik, dua diberi tanda hijau baru; satu masih menunggu pemeriksaan.
 
-A. rumah peminjam
-B. pintu keluar
-C. kotak makanan
-D. rak khusus
+Berapa penggaris yang masih menunggu pemeriksaan setelah dua diberi tanda hijau baru?
 
-**Kunci: D.** Teks menyebut rak khusus untuk alat yang belum diperiksa.
+- **A.** 2
+- **B.** 3
+- **C.** 5
+- **D.** 1
 
-## 23. Mudah
+**Kunci: D.** Tiga penggaris masuk rak pemeriksaan. Dua mendapat tanda baru, sehingga tinggal satu menunggu.
 
-Pada pendataan koleksi kain, petugas menulis asal pembelian dan keterangan pembuat jika tersedia. Kain yang dibeli di sebuah kota belum tentu dibuat di kota tersebut. Untuk menyebut tempat pembuatan, petugas mencari keterangan khusus, bukan hanya melihat lokasi toko tempat kain dibeli.
+## 23. Mudah — ID 69744
 
-Apa salah satu hal yang dicatat petugas?
+Dalam pameran kerajinan, petugas memperlihatkan kain yang dibeli di Kota R. Berdasarkan label pembuatan yang disertakan penjual, kain itu ditenun di Desa P dan diberi motif akhir di Sanggar Q. Petugas menuliskan ketiga lokasi pada bagian berbeda: tempat penenunan, tempat penyelesaian motif, dan tempat pembelian. Keterangan itu membantu pengunjung memahami perjalanan kain sebelum sampai di ruang pamer. Tempat penjualan merupakan salah satu bagian perjalanan, bukan seluruh asal pembuatannya.
 
-A. alamat semua pemakai kain
-B. nilai ujian penjual
-C. daftar semua pengunjung kota
-D. asal pembelian
+Kain pada pameran dibeli di ... .
 
-**Kunci: D.** Asal pembelian disebut sebagai salah satu keterangan koleksi.
+- **A.** Desa P
+- **B.** Sanggar Q
+- **C.** ruang penenunan
+- **D.** Kota R
 
-## 24. Mudah
+**Kunci: D.** Tempat pembelian adalah Kota R. Desa P tempat menenun dan Sanggar Q tempat menyelesaikan motif.
 
-Pada pendataan koleksi kain, petugas menulis asal pembelian dan keterangan pembuat jika tersedia. Kain yang dibeli di sebuah kota belum tentu dibuat di kota tersebut. Untuk menyebut tempat pembuatan, petugas mencari keterangan khusus, bukan hanya melihat lokasi toko tempat kain dibeli.
+## 24. Mudah — ID 69746
 
-Untuk memastikan tempat pembuatan, petugas perlu ...
+Dalam pameran kerajinan, petugas memperlihatkan kain yang dibeli di Kota R. Berdasarkan label pembuatan yang disertakan penjual, kain itu ditenun di Desa P dan diberi motif akhir di Sanggar Q. Petugas menuliskan ketiga lokasi pada bagian berbeda: tempat penenunan, tempat penyelesaian motif, dan tempat pembelian. Keterangan itu membantu pengunjung memahami perjalanan kain sebelum sampai di ruang pamer. Tempat penjualan merupakan salah satu bagian perjalanan, bukan seluruh asal pembuatannya.
 
-A. keterangan khusus tentang pembuatan
-B. urutan kain di lemari saja
-C. nama jalan menuju toko saja
-D. warna tas pembeli
+Di manakah motif akhir kain diselesaikan?
 
-**Kunci: A.** Teks membedakan sumber informasi tempat pembuatan dari lokasi pembelian.
+- **A.** Sanggar Q
+- **B.** Desa P
+- **C.** Kota R
+- **D.** ruang pamer
 
-## 25. Mudah
+**Kunci: A.** Label pembuatan menyatakan motif akhir dikerjakan di Sanggar Q, bukan lokasi toko atau penenunan.
 
-Di kebun sekolah, hasil panen dibagi menjadi tiga catatan: dipetik, layak dibagikan, dan masih perlu dipilah. Catatan pertama memuat semua hasil yang dibawa dari kebun. Catatan kedua hanya memuat hasil yang sudah diperiksa. Perbedaan jumlah kedua catatan tidak langsung berarti ada hasil panen yang hilang.
+## 25. Mudah — ID 69748
 
-Catatan mana memuat seluruh hasil yang dibawa dari kebun?
+Kelas menyediakan dua kotak untuk kertas yang akan digunakan kembali. Kotak A berisi lembar yang salah satu sisinya masih kosong, sedangkan kotak B berisi potongan kecil yang dapat dipakai membuat kolase. Pada awal pekan, kelompok menerima 30 lembar. Setelah dipilah, 18 dapat masuk kotak A dan 7 masuk kotak B. Lima lembar lainnya terlalu basah dan dipisahkan untuk diperiksa petugas. Kelompok mencatat ketiga hasil pemilahan agar jumlah awal dapat dibandingkan dengan hasilnya.
 
-A. hanya nama pembawa
-B. masih perlu dipilah saja
-C. dipetik
-D. layak dibagikan saja
+Kertas yang satu sisinya masih kosong ditempatkan di ... .
 
-**Kunci: C.** Teks menyebut catatan pertama memuat semua hasil yang dibawa.
+- **A.** kotak B
+- **B.** meja untuk lembar basah
+- **C.** kotak A
+- **D.** rak buku
 
-## 26. Mudah
+**Kunci: C.** Kotak A diperuntukkan lembar yang masih dapat ditulis pada sisi kosong. Kotak B menampung potongan kolase.
 
-Di kebun sekolah, hasil panen dibagi menjadi tiga catatan: dipetik, layak dibagikan, dan masih perlu dipilah. Catatan pertama memuat semua hasil yang dibawa dari kebun. Catatan kedua hanya memuat hasil yang sudah diperiksa. Perbedaan jumlah kedua catatan tidak langsung berarti ada hasil panen yang hilang.
+## 26. Mudah — ID 69750
 
-Apa syarat masuk catatan layak dibagikan?
+Kelas menyediakan dua kotak untuk kertas yang akan digunakan kembali. Kotak A berisi lembar yang salah satu sisinya masih kosong, sedangkan kotak B berisi potongan kecil yang dapat dipakai membuat kolase. Pada awal pekan, kelompok menerima 30 lembar. Setelah dipilah, 18 dapat masuk kotak A dan 7 masuk kotak B. Lima lembar lainnya terlalu basah dan dipisahkan untuk diperiksa petugas. Kelompok mencatat ketiga hasil pemilahan agar jumlah awal dapat dibandingkan dengan hasilnya.
 
-A. dibawa oleh ketua saja
-B. pasti paling besar
-C. dipetik pada waktu yang tidak disebut
-D. sudah diperiksa
+Berapa lembar terlalu basah sehingga dipisahkan?
 
-**Kunci: D.** Hasil diperiksa sebelum masuk catatan kedua.
+- **A.** 7
+- **B.** 18
+- **C.** 30
+- **D.** 5
 
-## 27. Mudah
+**Kunci: D.** Bacaan menyebut lima lembar yang terlalu basah. Tujuh merupakan jumlah yang masuk kotak B, delapan belas masuk A.
 
-Kelas menyiapkan pameran gambar dengan dua syarat: karya diberi judul dan pemilik mengizinkan dipajang. Sebagian gambar sudah memiliki judul, tetapi izin pemilik belum ditanyakan. Judul membantu pengunjung memahami karya, sedangkan izin menentukan apakah karya boleh ditampilkan. Kedua keterangan dicatat terpisah.
+## 27. Mudah — ID 69752
 
-Apa kegunaan judul karya menurut teks?
+Panitia pameran gambar ingin setiap karya diterangkan dengan judul dan nama kelompok pembuat yang sudah disetujui untuk ditampilkan. Mereka menerima enam karya dari kelompok P dan empat dari Q. Semua karya telah diberi judul. Pemilik dua karya dari P meminta kedua karya itu tidak dipajang; satu karya Q masih menunggu persetujuan. Tujuh karya lainnya sudah memperoleh persetujuan. Panitia menyiapkan daftar akhir berdasarkan karya yang judulnya lengkap dan persetujuannya sudah diterima, bukan sekadar jumlah karya yang terkumpul.
 
-A. menentukan semua warna harus sama
-B. membuktikan karya paling mahal
-C. membantu pengunjung memahami karya
-D. menggantikan izin pemilik
+Berapa karya yang diterima dari kelompok Q?
 
-**Kunci: C.** Fungsi judul disebut dengan jelas dalam paragraf.
+- **A.** 2
+- **B.** 6
+- **C.** 4
+- **D.** 10
 
-## 28. Mudah
+**Kunci: C.** Panitia menerima enam karya P dan empat karya Q. Sepuluh adalah jumlah seluruhnya.
 
-Kelas menyiapkan pameran gambar dengan dua syarat: karya diberi judul dan pemilik mengizinkan dipajang. Sebagian gambar sudah memiliki judul, tetapi izin pemilik belum ditanyakan. Judul membantu pengunjung memahami karya, sedangkan izin menentukan apakah karya boleh ditampilkan. Kedua keterangan dicatat terpisah.
+## 28. Mudah — ID 69754
 
-Siapa yang perlu dimintai izin?
+Panitia pameran gambar ingin setiap karya diterangkan dengan judul dan nama kelompok pembuat yang sudah disetujui untuk ditampilkan. Mereka menerima enam karya dari kelompok P dan empat dari Q. Semua karya telah diberi judul. Pemilik dua karya dari P meminta kedua karya itu tidak dipajang; satu karya Q masih menunggu persetujuan. Tujuh karya lainnya sudah memperoleh persetujuan. Panitia menyiapkan daftar akhir berdasarkan karya yang judulnya lengkap dan persetujuannya sudah diterima, bukan sekadar jumlah karya yang terkumpul.
 
-A. semua orang yang kebetulan lewat
-B. orang yang tidak berkaitan
-C. pemilik karya
-D. pengunjung pertama saja
+Selain memiliki judul, syarat karya boleh masuk daftar akhir ialah ... .
 
-**Kunci: C.** Teks mensyaratkan izin pemilik untuk memajang karya.
+- **A.** karya harus berasal dari kelompok P
+- **B.** karya telah dilihat semua pengunjung
+- **C.** persetujuan untuk dipajang telah diterima
+- **D.** karya harus paling besar
 
-## 29. Mudah
+**Kunci: C.** Panitia memakai dua syarat bersama: judul lengkap dan persetujuan diterima.
 
-Laporan perbaikan buku memisahkan pekerjaan sampul dan halaman. Sampul sebuah buku sudah direkatkan, tetapi dua halaman masih perlu dipasang kembali. Buku itu belum masuk rak peminjaman. Petugas menyatakan buku siap dipinjam setelah semua perbaikan selesai dan hasilnya diperiksa.
+## 29. Mudah — ID 69756
 
-Bagian apa yang sudah direkatkan?
+Bengkel kecil perpustakaan menerima satu buku dengan sampul lepas dan dua halaman yang terpisah. Petugas A merekatkan sampul, lalu petugas B memasang kembali kedua halaman sesuai urutan. Sebelum masuk rak peminjaman, petugas C harus memeriksa apakah seluruh halaman hadir dan sampul melekat baik. Pada laporan Selasa, pekerjaan A dan B sudah selesai, tetapi pemeriksaan C dijadwalkan Rabu. Laporan menyebut buku telah diperbaiki, namun belum dinyatakan siap dipinjam.
 
-A. sampul
-B. dua halaman yang masih lepas
-C. seluruh rak
-D. semua buku lain
+Siapa memasang kembali halaman buku yang terpisah?
 
-**Kunci: A.** Keadaan sampul disebut sudah diperbaiki.
+- **A.** Petugas B
+- **B.** Petugas A
+- **C.** Petugas C
+- **D.** seluruh pengunjung
 
-## 30. Mudah
+**Kunci: A.** Petugas B bertugas memasang halaman sesuai urutan, sedangkan A menangani sampul dan C pemeriksaan.
 
-Laporan perbaikan buku memisahkan pekerjaan sampul dan halaman. Sampul sebuah buku sudah direkatkan, tetapi dua halaman masih perlu dipasang kembali. Buku itu belum masuk rak peminjaman. Petugas menyatakan buku siap dipinjam setelah semua perbaikan selesai dan hasilnya diperiksa.
+## 30. Mudah — ID 69758
 
-Apa yang masih perlu dikerjakan pada buku itu?
+Bengkel kecil perpustakaan menerima satu buku dengan sampul lepas dan dua halaman yang terpisah. Petugas A merekatkan sampul, lalu petugas B memasang kembali kedua halaman sesuai urutan. Sebelum masuk rak peminjaman, petugas C harus memeriksa apakah seluruh halaman hadir dan sampul melekat baik. Pada laporan Selasa, pekerjaan A dan B sudah selesai, tetapi pemeriksaan C dijadwalkan Rabu. Laporan menyebut buku telah diperbaiki, namun belum dinyatakan siap dipinjam.
 
-A. menyembunyikan sampul
-B. memasang kembali dua halaman
-C. mengganti semua judul
-D. membeli rak baru
+Kapan pemeriksaan akhir dijadwalkan?
 
-**Kunci: B.** Dua halaman masih perlu dipasang kembali.
+- **A.** Senin
+- **B.** Rabu
+- **C.** Selasa
+- **D.** Jumat
 
-## 31. Sedang
+**Kunci: B.** Laporan Selasa menyatakan A/B selesai; pemeriksaan oleh C dijadwalkan Rabu.
 
-Perpustakaan membuka pojok baca di teras setiap Selasa dan Kamis. Buku di teras boleh dibaca di tempat, sedangkan peminjaman untuk dibawa pulang tetap dilayani di ruang utama. Ketika hujan, kegiatan teras dipindah ke aula. Jadwal peminjaman di ruang utama tidak berubah.
+## 31. Sedang — ID 69760
 
-Jika seseorang ingin membawa buku pulang, ke mana ia perlu menuju?
+Setiap Selasa dan Kamis, Perpustakaan Bintang menggelar pojok baca di teras pukul 14.00–16.00. Pengunjung dapat memilih buku dari dua rak kecil dan membacanya di tempat. Buku yang hendak dipinjam untuk dibawa pulang dilayani di ruang utama sampai pukul 17.00. Pada hari Kamis, hujan turun sebelum kegiatan dimulai. Petugas pun membawa kedua rak kecil ke aula. Ruang utama tetap melayani peminjaman seperti biasa.
 
-A. teras saja
-B. halaman belakang
-C. aula setiap hari
-D. ruang utama
+Pengunjung tiba Kamis pukul 15.00 ketika hujan dan hanya ingin membaca dari rak kecil. Ia sebaiknya pergi ke ... .
 
-**Kunci: D.** Layanan membawa pulang tetap berada di ruang utama.
+- **A.** teras
+- **B.** ruang utama untuk meminjam
+- **C.** kantin
+- **D.** aula
 
-## 32. Sedang
+**Kunci: D.** Hujan memindahkan pojok baca ke aula, dan pukul 15.00 masih berada dalam jadwal kegiatan rak kecil.
 
-Perpustakaan membuka pojok baca di teras setiap Selasa dan Kamis. Buku di teras boleh dibaca di tempat, sedangkan peminjaman untuk dibawa pulang tetap dilayani di ruang utama. Ketika hujan, kegiatan teras dipindah ke aula. Jadwal peminjaman di ruang utama tidak berubah.
+## 32. Sedang — ID 69762
 
-Informasi mana yang paling tepat menjadi gagasan utama paragraf?
+Setiap Selasa dan Kamis, Perpustakaan Bintang menggelar pojok baca di teras pukul 14.00–16.00. Pengunjung dapat memilih buku dari dua rak kecil dan membacanya di tempat. Buku yang hendak dipinjam untuk dibawa pulang dilayani di ruang utama sampai pukul 17.00. Pada hari Kamis, hujan turun sebelum kegiatan dimulai. Petugas pun membawa kedua rak kecil ke aula. Ruang utama tetap melayani peminjaman seperti biasa.
 
-A. pengaturan pojok baca teras dan layanan perpustakaan
-B. hujan menghentikan seluruh layanan
-C. semua buku kini hanya boleh dibaca di aula
-D. perpustakaan tidak lagi meminjamkan buku
+Judul paling sesuai bagi informasi perpustakaan di atas ialah ... .
 
-**Kunci: A.** Paragraf menjelaskan tempat, waktu, serta pengaturan layanan, bukan penghentian layanan.
+- **A.** Pojok Baca Teras dan Penyesuaian Layanan Saat Hujan
+- **B.** Perpustakaan Tutup Lebih Awal Ketika Hujan
+- **C.** Peminjaman Buku Hanya dari Dua Rak Kecil
+- **D.** Ruang Utama Digantikan oleh Teras
 
-## 33. Sedang
+**Kunci: A.** Teks menjelaskan jadwal serta perpindahan pojok baca, dengan peminjaman ruang utama tetap berjalan. Judul tidak boleh menambahkan penutupan atau perubahan peminjaman.
 
-Sekolah menyediakan dua tempat isi ulang air minum. Tempat dekat kantin melayani saat istirahat pertama, sedangkan tempat dekat taman melayani saat istirahat kedua. Murid membawa botol pribadi yang bersih. Guru mengingatkan bahwa air dari keran penyiram tanaman tidak disediakan untuk diminum.
+## 33. Sedang — ID 69764
 
-Di manakah layanan isi ulang pada istirahat kedua?
+Mulai pekan ini, sekolah menambah tempat isi ulang air minum di dekat taman. Loket dekat kantin tetap melayani istirahat pertama, sedangkan loket baru dibuka saat istirahat kedua. Murid membawa botol sendiri yang sudah bersih. Papan bergambar botol dipasang agar tempat isi ulang mudah dikenali. Keran untuk menyiram tanaman mempunyai tanda berbeda; keran itu tidak disediakan sebagai sumber air minum. Petugas akan mencatat antrean selama satu pekan sebelum menilai perubahan layanan.
 
-A. semua keran penyiram
-B. dekat kantin
-C. dekat taman
-D. di ruang yang tidak disebut
+Mengapa tempat isi ulang dekat taman disebut sebagai loket baru, bukan pengganti kantin?
 
-**Kunci: C.** Tempat dekat taman khusus melayani pada istirahat kedua.
+- **A.** karena semua murid harus mengisi dua botol sekaligus
+- **B.** karena loket kantin sudah berubah menjadi keran tanaman
+- **C.** karena kedua loket melayani waktu istirahat yang berbeda
+- **D.** karena loket baru buka pada kedua waktu istirahat
 
-## 34. Sedang
+**Kunci: C.** Sekolah menambah lokasi taman pada istirahat kedua, sementara kantin tetap berfungsi pada istirahat pertama.
 
-Sekolah menyediakan dua tempat isi ulang air minum. Tempat dekat kantin melayani saat istirahat pertama, sedangkan tempat dekat taman melayani saat istirahat kedua. Murid membawa botol pribadi yang bersih. Guru mengingatkan bahwa air dari keran penyiram tanaman tidak disediakan untuk diminum.
+## 34. Sedang — ID 69766
 
-Mengapa keterangan tentang keran penyiram penting dicantumkan?
+Mulai pekan ini, sekolah menambah tempat isi ulang air minum di dekat taman. Loket dekat kantin tetap melayani istirahat pertama, sedangkan loket baru dibuka saat istirahat kedua. Murid membawa botol sendiri yang sudah bersih. Papan bergambar botol dipasang agar tempat isi ulang mudah dikenali. Keran untuk menyiram tanaman mempunyai tanda berbeda; keran itu tidak disediakan sebagai sumber air minum. Petugas akan mencatat antrean selama satu pekan sebelum menilai perubahan layanan.
 
-A. agar sumber air minum tidak disamakan dengan keran untuk tanaman
-B. agar semua keran ditutup selamanya
-C. agar layanan taman dianggap tidak ada
-D. agar murid mengganti botol dengan selang
+Papan bergambar botol dan tanda pada keran tanaman berfungsi bersama untuk ... .
 
-**Kunci: A.** Teks membedakan fungsi sumber air yang tersedia.
+- **A.** membantu murid membedakan tempat isi ulang dari keran yang tidak disediakan untuk minum
+- **B.** menunjukkan bahwa semua keran mempunyai fungsi sama
+- **C.** membuktikan loket taman lebih cepat daripada kantin
+- **D.** menjelaskan bahwa botol pribadi tidak diperlukan
 
-## 35. Sedang
+**Kunci: A.** Tanda membantu mengenali fasilitas sesuai kegunaannya. Teks tidak memberikan hasil perbandingan kecepatan antrean.
 
-Kelompok kebun menandai petak yang sudah ditanami dengan papan kecil. Papan hijau untuk petak berisi sayur dan papan kuning untuk bunga. Petak tanpa papan belum tentu kosong karena sebagian papan masih dibuat. Daftar penanaman disimpan di dekat pintu kebun agar keadaan tiap petak dapat diperiksa.
+## 35. Sedang — ID 69768
 
-Untuk mengetahui isi petak yang belum berpapan, sumber mana paling sesuai menurut teks?
+Di kebun sekolah, kelompok Melati sedang membuat jalur pengamatan bagi pengunjung. Papan hijau menunjukkan petak sayuran dan papan kuning menunjukkan petak bunga. Di dekat pintu, ada peta kecil dengan nomor setiap petak. Saat papan petak 6 belum selesai, peta tetap mencatat bahwa petak itu berisi bunga. Semua petak diperiksa kembali sebelum kunjungan. Pengunjung diminta mengikuti jalur tanpa menginjak tanah di antara tanaman.
 
-A. daftar penanaman
-B. jumlah pintu sekolah
-C. tebakan dari warna tanah
-D. warna sepatu penjaga
+Pengunjung melihat petak 6 belum mempunyai papan. Menurut peta, apa yang dapat dipastikannya tentang petak tersebut?
 
-**Kunci: A.** Daftar disediakan untuk memeriksa keadaan setiap petak.
+- **A.** petak 6 berisi bunga
+- **B.** petak 6 berisi sayuran
+- **C.** petak 6 hanya boleh diinjak untuk melihat isinya
+- **D.** petak 6 tidak tercantum pada peta
 
-## 36. Sedang
+**Kunci: A.** Peta tetap mencatat bunga pada petak 6, meskipun papan belum selesai. Pengunjung tak perlu menginjak tanaman untuk mengetahui isinya.
 
-Kelompok kebun menandai petak yang sudah ditanami dengan papan kecil. Papan hijau untuk petak berisi sayur dan papan kuning untuk bunga. Petak tanpa papan belum tentu kosong karena sebagian papan masih dibuat. Daftar penanaman disimpan di dekat pintu kebun agar keadaan tiap petak dapat diperiksa.
+## 36. Sedang — ID 69770
 
-Kalimat mana menjelaskan alasan adanya daftar penanaman?
+Di kebun sekolah, kelompok Melati sedang membuat jalur pengamatan bagi pengunjung. Papan hijau menunjukkan petak sayuran dan papan kuning menunjukkan petak bunga. Di dekat pintu, ada peta kecil dengan nomor setiap petak. Saat papan petak 6 belum selesai, peta tetap mencatat bahwa petak itu berisi bunga. Semua petak diperiksa kembali sebelum kunjungan. Pengunjung diminta mengikuti jalur tanpa menginjak tanah di antara tanaman.
 
-A. kebun hanya menanam bunga
-B. sebagian papan belum selesai sehingga papan saja belum menunjukkan semua isi petak
-C. semua petak dipastikan kosong
-D. warna papan tidak pernah mempunyai arti
+Paragraf kebun terutama menjelaskan ... .
 
-**Kunci: B.** Papan belum lengkap, sehingga perlu sumber tambahan.
+- **A.** cara menanam setiap jenis bunga dan sayur
+- **B.** cara kelompok menyiapkan penanda dan jalur pengamatan kebun
+- **C.** hasil panen terbesar kelompok Melati
+- **D.** cara mengganti semua petak kebun menjadi jalan
 
-## 37. Sedang
+**Kunci: B.** Papan, peta, pemeriksaan petak dan jalur pengunjung merupakan bagian persiapan kunjungan. Tidak ada petunjuk menanam atau data panen.
 
-Kotak pengembalian buku tersedia di depan ruang baca. Buku dimasukkan dengan sampul tertutup, tanpa makanan atau benda lain. Petugas mencocokkan isi kotak dengan catatan pinjaman pada akhir hari. Buku yang berada di kotak belum langsung tercatat kembali sebelum pemeriksaan petugas selesai.
+## 37. Sedang — ID 69772
 
-Apa yang dilakukan petugas pada akhir hari?
+Hari Jumat, taman baca mengadakan pertukaran buku cerita. Pengunjung menyerahkan satu buku yang masih lengkap kepada petugas. Setelah petugas menuliskan judul pada daftar, pengunjung mendapat satu kupon untuk memilih buku lain. Buku dengan halaman lepas masuk meja perawatan terlebih dahulu dan belum menghasilkan kupon. Kegiatan ini bertujuan memperpanjang masa pemakaian buku: cerita yang dahulu dibaca satu keluarga dapat dinikmati pembaca lain.
 
-A. membagikan semua buku secara cuma-cuma
-B. mencocokkan buku dengan catatan pinjaman
-C. memindahkan makanan ke kotak buku
-D. menghapus semua nama peminjam
+Mengapa buku dengan halaman lepas belum menghasilkan kupon?
 
-**Kunci: B.** Pemeriksaan petugas menghubungkan buku yang masuk dengan catatan pinjaman.
+- **A.** petugas hanya menerima buku dengan sampul warna sama
+- **B.** buku perlu dirawat dahulu agar memenuhi ketentuan buku lengkap
+- **C.** kupon diberikan tanpa perlu mencatat judul
+- **D.** kegiatan buku lepas baru berlangsung hari Minggu
 
-## 38. Sedang
+**Kunci: B.** Syarat pertukaran ialah menyerahkan buku masih lengkap. Buku berhalaman lepas harus melewati meja perawatan terlebih dahulu.
 
-Kotak pengembalian buku tersedia di depan ruang baca. Buku dimasukkan dengan sampul tertutup, tanpa makanan atau benda lain. Petugas mencocokkan isi kotak dengan catatan pinjaman pada akhir hari. Buku yang berada di kotak belum langsung tercatat kembali sebelum pemeriksaan petugas selesai.
+## 38. Sedang — ID 69774
 
-Pernyataan mana paling tepat menjelaskan fungsi paragraf?
+Hari Jumat, taman baca mengadakan pertukaran buku cerita. Pengunjung menyerahkan satu buku yang masih lengkap kepada petugas. Setelah petugas menuliskan judul pada daftar, pengunjung mendapat satu kupon untuk memilih buku lain. Buku dengan halaman lepas masuk meja perawatan terlebih dahulu dan belum menghasilkan kupon. Kegiatan ini bertujuan memperpanjang masa pemakaian buku: cerita yang dahulu dibaca satu keluarga dapat dinikmati pembaca lain.
 
-A. menjelaskan cara dan proses pencatatan pengembalian buku
-B. menceritakan lomba membaca yang sudah selesai
-C. membandingkan harga buku baru
-D. mengajak membawa makanan ke ruang baca
+Kalimat yang merangkum tujuan dan cara pertukaran buku adalah ... .
 
-**Kunci: A.** Teks menjelaskan penggunaan kotak dan pemeriksaan pengembalian.
+- **A.** Pengunjung menyerahkan buku lengkap untuk memperoleh kupon memilih buku lain agar bacaan dapat dinikmati kembali.
+- **B.** Pengunjung membeli buku baru dengan uang lalu menitipkan kupon kepada petugas.
+- **C.** Taman baca mengumpulkan buku rusak untuk disimpan tanpa pembaca baru.
+- **D.** Semua pengunjung membawa pulang buku tanpa menyerahkan buku atau mengikuti pencatatan.
 
-## 39. Sedang
+**Kunci: A.** Ringkasan perlu memuat mekanisme pertukaran dan manfaat pemakaian buku kembali. Pilihan lain mengubah langkah atau tujuan.
 
-Pada pameran kelas, benda temuan dipajang bersama keterangan tempat dan tanggal ditemukan. Nama penemu dicatat terpisah dari nama pemilik jika pemiliknya diketahui. Barang yang belum diketahui pemiliknya tidak diberi nama pemilik berdasarkan tebakan. Petugas menerima informasi tambahan sebelum memperbarui label.
+## 39. Sedang — ID 69776
 
-Mengapa nama penemu dan pemilik dicatat terpisah?
+Kelas mengumpulkan benda lama milik keluarga yang telah diizinkan untuk dipamerkan, misalnya timbangan kecil, kotak kayu, dan lampu meja. Tiap label menyebut nama benda, bahan, serta kegunaan yang telah ditanyakan kepada pemilik. Jika tahun pembuatan belum diketahui, petugas menulis “belum diketahui”. Sebuah kotak kayu tampak sangat tua, tetapi pemiliknya belum mengetahui kapan kotak itu dibuat. Kotak tetap dapat dipajang dengan keterangan bahan dan kegunaannya.
 
-A. pemilik tidak boleh memberikan informasi
-B. semua benda pasti milik penemu
-C. nama penemu selalu sama dengan tanggal
-D. orang yang menemukan belum tentu pemilik benda
+Tulisan “belum diketahui” pada tahun pembuatan kotak kayu menunjukkan ... .
 
-**Kunci: D.** Teks membedakan kedua peran tersebut.
+- **A.** kotak baru saja dibuat oleh petugas
+- **B.** kotak tidak boleh dipamerkan sama sekali
+- **C.** bahan kotak tidak diketahui walau kayu disebut dalam teks
+- **D.** petugas belum memiliki keterangan tahun yang dapat dipastikan
 
-## 40. Sedang
+**Kunci: D.** Tahun belum diketahui berbeda dari bahan dan kegunaan yang sudah tercatat. Kotak masih bisa dipajang.
 
-Pada pameran kelas, benda temuan dipajang bersama keterangan tempat dan tanggal ditemukan. Nama penemu dicatat terpisah dari nama pemilik jika pemiliknya diketahui. Barang yang belum diketahui pemiliknya tidak diberi nama pemilik berdasarkan tebakan. Petugas menerima informasi tambahan sebelum memperbarui label.
+## 40. Sedang — ID 69778
 
-Jika pemilik belum diketahui, apa yang dilakukan pada label?
+Kelas mengumpulkan benda lama milik keluarga yang telah diizinkan untuk dipamerkan, misalnya timbangan kecil, kotak kayu, dan lampu meja. Tiap label menyebut nama benda, bahan, serta kegunaan yang telah ditanyakan kepada pemilik. Jika tahun pembuatan belum diketahui, petugas menulis “belum diketahui”. Sebuah kotak kayu tampak sangat tua, tetapi pemiliknya belum mengetahui kapan kotak itu dibuat. Kotak tetap dapat dipajang dengan keterangan bahan dan kegunaannya.
 
-A. memakai nama pengunjung pertama
-B. memakai nama penemu sebagai pemilik pasti
-C. tidak mengisi nama pemilik dengan tebakan
-D. menghapus seluruh keterangan penemuan
+Mengapa label museum mini dibuat?
 
-**Kunci: C.** Teks secara langsung melarang penetapan pemilik berdasarkan tebakan.
+- **A.** agar usia semua benda dipastikan dari penampilan luar
+- **B.** agar setiap keluarga menyerahkan benda tanpa persetujuan
+- **C.** agar pengunjung memperoleh keterangan benda lama berdasarkan informasi yang tersedia
+- **D.** agar petugas hanya menuliskan nama pemilik tanpa jenis benda
 
-## 41. Sedang
+**Kunci: C.** Label menjelaskan nama, bahan, dan fungsi serta memberi tanda saat informasi belum diketahui. Usia tidak disimpulkan dari penampilan saja.
 
-Pengelola pasar memasang dua papan informasi. Papan di pintu utara memuat letak kios, sedangkan papan dekat kantor memuat jam pelayanan pengelola. Perubahan letak kios diperbarui pada papan pintu utara. Pedagang diminta tidak menutup papan dengan barang agar pengunjung mudah menemukan informasi.
+## 41. Sedang — ID 69780
 
-Informasi apa yang dicari di papan dekat kantor?
+Pasar Rukun memasang papan kunjungan yang baru. Di pintu utara, peta kecil membagi kios menjadi kelompok sayur, buah, dan peralatan rumah. Papan dekat kantor memuat jam pelayanan dan tempat mengajukan pertanyaan. Ketika sebagian kios buah pindah sementara ke lorong tengah, petugas mengganti peta di pintu utara. Pedagang sepakat tidak meletakkan barang di depan kedua papan, agar tulisan mudah terbaca.
 
-A. nama pemilik setiap kendaraan
-B. semua harga barang
-C. daftar nilai murid
-D. jam pelayanan pengelola
+Pengunjung ingin mengetahui jam pelayanan kantor pengelola. Papan mana yang paling relevan?
 
-**Kunci: D.** Papan dekat kantor khusus memuat jam pelayanan pengelola.
+- **A.** peta pintu utara
+- **B.** tanda pada kios buah
+- **C.** papan harga sayuran
+- **D.** papan dekat kantor
 
-## 42. Sedang
+**Kunci: D.** Jam pelayanan dan tempat mengajukan pertanyaan tercantum pada papan dekat kantor.
 
-Pengelola pasar memasang dua papan informasi. Papan di pintu utara memuat letak kios, sedangkan papan dekat kantor memuat jam pelayanan pengelola. Perubahan letak kios diperbarui pada papan pintu utara. Pedagang diminta tidak menutup papan dengan barang agar pengunjung mudah menemukan informasi.
+## 42. Sedang — ID 69782
 
-Apa alasan barang tidak boleh menutup papan?
+Pasar Rukun memasang papan kunjungan yang baru. Di pintu utara, peta kecil membagi kios menjadi kelompok sayur, buah, dan peralatan rumah. Papan dekat kantor memuat jam pelayanan dan tempat mengajukan pertanyaan. Ketika sebagian kios buah pindah sementara ke lorong tengah, petugas mengganti peta di pintu utara. Pedagang sepakat tidak meletakkan barang di depan kedua papan, agar tulisan mudah terbaca.
 
-A. agar kantor tidak perlu membuka layanan
-B. agar letak kios tidak dapat berubah
-C. agar papan menjadi milik pedagang
-D. agar informasi mudah ditemukan pengunjung
+Mengapa peta di pintu utara perlu diganti ketika kios buah berpindah?
 
-**Kunci: D.** Larangan menutup papan berkaitan dengan kemudahan akses informasi.
+- **A.** agar semua jam pelayanan juga berubah
+- **B.** agar barang di depan papan tidak lagi perlu dipindah
+- **C.** agar kelompok kios sayur tidak dapat ditemukan
+- **D.** agar lokasi yang ditampilkan sesuai perubahan letak kios
 
-## 43. Sedang
+**Kunci: D.** Peta menjelaskan letak kios. Ketika kios buah pindah ke lorong tengah, informasi lokasi harus diperbarui.
 
-Sanggar anyaman mencatat bahan setiap karya pada label. Keranjang A dibuat dari bambu, sedangkan tikar B dibuat dari pandan. Nama pengrajin dicatat pada baris lain. Dua karya yang dibuat orang sama dapat menggunakan bahan berbeda; karena itu nama pembuat tidak dipakai sebagai pengganti keterangan bahan.
+## 43. Sedang — ID 69784
 
-Informasi bahan dan nama pembuat ditulis pada baris berbeda karena ...
+Di ruang pamer sanggar, sebuah keranjang bambu diletakkan berdampingan dengan tikar pandan. Pengrajin menjelaskan bahwa keranjang perlu mempertahankan bentuknya saat diisi, sedangkan tikar perlu mudah digulung. Label koleksi mencatat bahan dan fungsi masing-masing karya. Pengunjung boleh mengamati bentuk serta tekstur dari meja pamer. Dua karya itu memperlihatkan bagaimana pilihan bahan berkaitan dengan kegunaan benda, bukan sekadar perbedaan warna.
 
-A. bahan selalu menentukan nama orang
-B. satu orang hanya boleh memakai satu bahan
-C. keduanya menjelaskan hal yang berbeda tentang karya
-D. semua label harus memuat harga yang sama
+Bagaimana teks mengaitkan tikar dengan kegunaannya?
 
-**Kunci: C.** Bahan menjelaskan unsur karya, sedangkan nama menunjukkan pembuatnya.
+- **A.** tikar harus tetap berbentuk keranjang saat diisi
+- **B.** tikar dibuat hanya untuk menggantikan label koleksi
+- **C.** tikar perlu mudah digulung
+- **D.** tikar harus memakai bahan yang sama persis dengan keranjang
 
-## 44. Sedang
+**Kunci: C.** Teks membedakan kebutuhan keranjang mempertahankan bentuk dan tikar mudah digulung.
 
-Sanggar anyaman mencatat bahan setiap karya pada label. Keranjang A dibuat dari bambu, sedangkan tikar B dibuat dari pandan. Nama pengrajin dicatat pada baris lain. Dua karya yang dibuat orang sama dapat menggunakan bahan berbeda; karena itu nama pembuat tidak dipakai sebagai pengganti keterangan bahan.
+## 44. Sedang — ID 69786
 
-Gagasan utama bacaan ialah ...
+Di ruang pamer sanggar, sebuah keranjang bambu diletakkan berdampingan dengan tikar pandan. Pengrajin menjelaskan bahwa keranjang perlu mempertahankan bentuknya saat diisi, sedangkan tikar perlu mudah digulung. Label koleksi mencatat bahan dan fungsi masing-masing karya. Pengunjung boleh mengamati bentuk serta tekstur dari meja pamer. Dua karya itu memperlihatkan bagaimana pilihan bahan berkaitan dengan kegunaan benda, bukan sekadar perbedaan warna.
 
-A. semua anyaman dibuat dari bambu
-B. tikar lebih mahal daripada keranjang
-C. pencatatan bahan dan pembuat karya secara jelas
-D. pengrajin tidak boleh membuat dua karya
+Pokok penjelasan pada teks anyaman ialah ... .
 
-**Kunci: C.** Paragraf menjelaskan label agar bahan dan pembuat tidak tertukar.
+- **A.** cara membeli keranjang dengan harga tertentu
+- **B.** aturan bahwa semua karya harus satu warna
+- **C.** hubungan bahan dan fungsi pada dua karya anyaman
+- **D.** perbandingan jumlah pengunjung sanggar
 
-## 45. Sedang
+**Kunci: C.** Keranjang bambu dan tikar pandan merupakan contoh kaitan pilihan bahan dengan kegunaan benda.
 
-Balai warga menerima sumbangan buku pada pagi hari dan pakaian pada sore hari. Buku diperiksa kelengkapan halamannya, sedangkan pakaian diperiksa kebersihannya. Barang yang perlu diperbaiki ditempatkan terpisah sebelum dibagikan. Semua barang yang diterima belum tentu langsung siap digunakan penerima.
+## 45. Sedang — ID 69788
 
-Mengapa barang yang perlu diperbaiki dipisahkan?
+Balai warga mengadakan pengumpulan buku cerita sebanyak dua tahap. Pada Sabtu pagi, petugas menerima dan mencatat semua buku. Siang harinya, tiga relawan memeriksa halaman, sampul, serta keterbacaan tulisan. Buku yang lengkap dikelompokkan menurut jenis bacaan. Buku dengan sampul terlepas dibawa ke meja perawatan; buku yang selesai diperbaiki diperiksa lagi sebelum dimasukkan ke rak. Pojok baca baru akan dibuka pada Minggu sore.
 
-A. agar semua barang lain dianggap rusak
-B. agar ditangani sebelum dibagikan
-C. agar dihitung sebagai barang hilang
-D. agar tidak pernah diperiksa
+Mengapa buku yang sampulnya sudah diperbaiki tetap perlu diperiksa lagi?
 
-**Kunci: B.** Pemisahan merupakan bagian penanganan sebelum pembagian.
+- **A.** untuk menghapus catatan semua buku yang diterima
+- **B.** untuk memastikan buku siap masuk rak sesuai ketentuan kelengkapan
+- **C.** agar waktu pengumpulan pagi berubah menjadi siang
+- **D.** agar seluruh buku dipisahkan dari pembaca
 
-## 46. Sedang
+**Kunci: B.** Teks menetapkan pemeriksaan ulang sesudah perawatan sebelum buku dimasukkan ke rak.
 
-Balai warga menerima sumbangan buku pada pagi hari dan pakaian pada sore hari. Buku diperiksa kelengkapan halamannya, sedangkan pakaian diperiksa kebersihannya. Barang yang perlu diperbaiki ditempatkan terpisah sebelum dibagikan. Semua barang yang diterima belum tentu langsung siap digunakan penerima.
+## 46. Sedang — ID 69790
 
-Ringkasan yang tepat ialah ...
+Balai warga mengadakan pengumpulan buku cerita sebanyak dua tahap. Pada Sabtu pagi, petugas menerima dan mencatat semua buku. Siang harinya, tiga relawan memeriksa halaman, sampul, serta keterbacaan tulisan. Buku yang lengkap dikelompokkan menurut jenis bacaan. Buku dengan sampul terlepas dibawa ke meja perawatan; buku yang selesai diperbaiki diperiksa lagi sebelum dimasukkan ke rak. Pojok baca baru akan dibuka pada Minggu sore.
 
-A. pakaian diterima pagi dan buku sore
-B. balai hanya menerima buku yang baru dibeli
-C. semua sumbangan langsung dibagikan tanpa pemeriksaan
-D. balai menerima dua jenis sumbangan pada waktu berbeda dan memeriksa kelayakannya
+Kalimat mana mencakup dua tahap pada Sabtu serta tujuan tindak lanjutnya?
 
-**Kunci: D.** Ringkasan mencakup jenis, waktu, serta pemeriksaan tanpa membalik informasi.
+- **A.** Pojok baca dibuka Sabtu pagi dan seluruh buku langsung dipinjamkan.
+- **B.** Relawan memperbaiki buku sebelum buku dikumpulkan, lalu semua pencatatan dibuang.
+- **C.** Buku hanya diterima Minggu dan tidak perlu diperiksa.
+- **D.** Buku diterima pagi, diperiksa siang, dan yang perlu dirawat ditangani sebelum pojok baca dibuka.
 
-## 47. Sedang
+**Kunci: D.** Ringkasan mempertahankan penerimaan, pemeriksaan/perawatan dan pembukaan pojok baca sesudahnya, tanpa menukar waktu.
 
-Pada jadwal kunjungan museum, ruang keramik dibuka pagi dan ruang kain dibuka siang. Ruang kayu ditutup sementara untuk perawatan. Pengunjung boleh membaca salinan keterangannya di lobi, tetapi salinan itu bukan berarti ruang kayu telah dibuka. Jadwal akan diperbarui jika perawatan selesai.
+## 47. Sedang — ID 69792
 
-Apa yang dapat dibaca pengunjung di lobi?
+Rombongan kelas akan mengunjungi museum Taman Kota. Ruang keramik dibuka pukul 09.00–11.00; ruang kain dibuka pukul 13.00–15.00. Di antara dua kunjungan, rombongan boleh membaca panel informasi di aula dan mengikuti kegiatan menggambar motif di aula pada pukul 11.30. Ruang kayu sedang dirawat sehingga koleksinya hanya dapat dipelajari melalui foto pada panel aula. Guru memilih kegiatan sesuai jadwal, bukan jumlah ruangan yang terbuka.
 
-A. izin masuk tanpa pemeriksaan
-B. jadwal yang pasti berlaku selamanya
-C. salinan keterangan ruang kayu
-D. catatan bahwa semua ruang tutup
+Jika rombongan tiba pukul 11.30 setelah ruang keramik ditutup, kegiatan yang telah disebut tersedia saat itu ialah ... .
 
-**Kunci: C.** Teks menyebut salinan keterangan tersedia di lobi.
+- **A.** masuk ruang kain pukul 11.30
+- **B.** mengunjungi ruang kayu yang sedang dirawat
+- **C.** menggambar motif di aula
+- **D.** mengulang kunjungan keramik sampai pukul 15.00
 
-## 48. Sedang
+**Kunci: C.** Kegiatan menggambar motif ditetapkan pukul 11.30. Ruang kain belum buka hingga pukul 13.00.
 
-Pada jadwal kunjungan museum, ruang keramik dibuka pagi dan ruang kain dibuka siang. Ruang kayu ditutup sementara untuk perawatan. Pengunjung boleh membaca salinan keterangannya di lobi, tetapi salinan itu bukan berarti ruang kayu telah dibuka. Jadwal akan diperbarui jika perawatan selesai.
+## 48. Sedang — ID 69794
 
-Kata sementara pada bacaan menunjukkan bahwa ...
+Rombongan kelas akan mengunjungi museum Taman Kota. Ruang keramik dibuka pukul 09.00–11.00; ruang kain dibuka pukul 13.00–15.00. Di antara dua kunjungan, rombongan boleh membaca panel informasi di aula dan mengikuti kegiatan menggambar motif di aula pada pukul 11.30. Ruang kayu sedang dirawat sehingga koleksinya hanya dapat dipelajari melalui foto pada panel aula. Guru memilih kegiatan sesuai jadwal, bukan jumlah ruangan yang terbuka.
 
-A. semua salinan harus dibuang
-B. ruang kayu pasti ditutup selamanya
-C. penutupan berkaitan dengan masa perawatan dan dapat berubah
-D. ruang keramik tidak pernah dibuka
+Bagaimana rombongan masih dapat mempelajari koleksi kayu saat ruangan dirawat?
 
-**Kunci: C.** Informasi perawatan dan pembaruan jadwal menjelaskan sifat sementara penutupan.
+- **A.** membuka ruang tanpa menunggu perawatan
+- **B.** menganggap koleksi tidak pernah ada
+- **C.** membaca panel aula yang memuat foto koleksi
+- **D.** menukar jadwal ruang kain menjadi ruang kayu
 
-## 49. Sedang
+**Kunci: C.** Teks menyediakan foto koleksi pada panel aula sebagai cara belajar tanpa memasuki ruang yang sedang ditutup.
 
-Kebun bibit membagikan benih dalam amplop berlabel jenis dan tanggal pengemasan. Benih dari satu jenis dapat dikemas pada hari berbeda. Petugas menyimpan catatan jumlah amplop, bukan jumlah benih satu per satu. Untuk mengetahui jumlah seluruh benih, isi tiap amplop masih perlu diperiksa.
+## 49. Sedang — ID 69796
 
-Apa yang dihitung dalam catatan petugas?
+Dalam stan permainan mengenal satuan, panitia memakai biji-bijian tiruan dari kertas. Biji kertas diletakkan di dua jenis bungkus: bungkus kecil berisi 5 keping, bungkus besar berisi 10 keping. Label bungkus mencantumkan ukuran dan jumlah keping. Pada rak awal tersedia empat bungkus kecil dan tiga bungkus besar. Setelah sebagian dibagikan, panitia mencatat banyak bungkus yang tersisa menurut ukuran. Tujuannya melatih pengunjung membedakan jumlah wadah dan jumlah isinya.
 
-A. semua benih satu per satu
-B. semua daun
-C. amplop
-D. seluruh tanaman dewasa
+Apa yang harus diketahui selain jumlah bungkus jika panitia ingin menentukan jumlah keping sisa?
 
-**Kunci: C.** Teks secara tegas membedakan jumlah amplop dari jumlah benih.
+- **A.** warna rak selama permainan
+- **B.** nama semua pengunjung stan
+- **C.** berapa bungkus kecil dan besar yang masih ada
+- **D.** tanggal seluruh keping kertas dibuat
 
-## 50. Sedang
+**Kunci: C.** Bungkus kecil dan besar berisi jumlah keping berbeda. Rincian menurut ukuran diperlukan untuk menghitung total tepat.
 
-Kebun bibit membagikan benih dalam amplop berlabel jenis dan tanggal pengemasan. Benih dari satu jenis dapat dikemas pada hari berbeda. Petugas menyimpan catatan jumlah amplop, bukan jumlah benih satu per satu. Untuk mengetahui jumlah seluruh benih, isi tiap amplop masih perlu diperiksa.
+## 50. Sedang — ID 69798
 
-Pernyataan mana sesuai isi bacaan?
+Dalam stan permainan mengenal satuan, panitia memakai biji-bijian tiruan dari kertas. Biji kertas diletakkan di dua jenis bungkus: bungkus kecil berisi 5 keping, bungkus besar berisi 10 keping. Label bungkus mencantumkan ukuran dan jumlah keping. Pada rak awal tersedia empat bungkus kecil dan tiga bungkus besar. Setelah sebagian dibagikan, panitia mencatat banyak bungkus yang tersisa menurut ukuran. Tujuannya melatih pengunjung membedakan jumlah wadah dan jumlah isinya.
 
-A. tanggal sama selalu berarti jenis sama
-B. benih sejenis dapat memiliki tanggal pengemasan berbeda
-C. setiap amplop pasti berisi satu benih
-D. catatan amplop sudah menunjukkan jumlah seluruh benih
+Apa tujuan stan permainan yang diterangkan teks?
 
-**Kunci: B.** Jenis dan hari pengemasan tidak harus selalu berpasangan satu-satu.
+- **A.** menentukan harga biji sungguhan berdasarkan bentuk
+- **B.** membedakan jumlah wadah dengan jumlah isi
+- **C.** mengajarkan bahwa semua bungkus berisi lima keping
+- **D.** mengganti seluruh label menjadi warna rak
 
-## 51. Sedang
+**Kunci: B.** Panitia mencatat bungkus menurut ukuran karena jumlah wadah belum langsung menyatakan jumlah isi. Itulah tujuan permainan satuan.
 
+## 51. Sedang — ID 69800
 
+Pada percobaan dalam gambar, lampu menerangi dinding dan kartu tebal berada di antara keduanya. Kartu menghalangi sebagian cahaya, sehingga daerah di belakang kartu lebih gelap daripada bagian dinding yang menerima cahaya langsung. Kelompok mencoba menggeser kartu dan melihat letak atau ukuran bayangan berubah. Ketika kartu diambil dari jalur cahaya, bayangan kartu tidak lagi terlihat. Hasil pengamatan memusatkan perhatian pada hubungan lampu, penghalang, dan bayangan, bukan pada warna kartu.
 
-![Ilustrasi soal](gambar/bayangan-kartu.png)
 
+![Kartu pengalaman](gambar/bayangan-kartu.png)
 
-Cahaya dari satu lampu mengenai kartu tebal di depan dinding. Kartu menghalangi sebagian cahaya sehingga terbentuk bayangan pada dinding. Ketika kartu dipindahkan, letak atau ukuran bayangannya dapat berubah. Bayangan bukan gambar yang dicetak pada kartu, melainkan bagian dinding yang tidak menerima cahaya secara langsung karena terhalang kartu.
 
-Gagasan utama paragraf ialah ...
 
-A. terbentuk dan berubahnya bayangan karena cahaya terhalang kartu
-B. cara mencetak gambar pada kartu
-C. semua dinding harus dicat gelap
-D. lampu hanya berguna untuk membaca
+Pernyataan yang merangkum hubungan benda-benda pada percobaan adalah ... .
 
-**Kunci: A.** Seluruh kalimat menjelaskan hubungan cahaya, kartu penghalang, dan bayangan.
+- **A.** lampu, kartu penghalang, dan dinding berperan dalam muncul serta berubahnya bayangan
+- **B.** warna kartu menentukan bahwa dinding menghasilkan cahaya sendiri
+- **C.** dinding membuat bayangan sebelum lampu dinyalakan
+- **D.** lampu hanya digunakan untuk melihat tulisan pada kartu
 
-## 52. Sedang
+**Kunci: A.** Seluruh penjelasan membahas cahaya terhalang dan bayangan yang dapat berubah. Warna kartu bukan pokok pengamatan.
 
+## 52. Sedang — ID 69802
 
+Pada percobaan dalam gambar, lampu menerangi dinding dan kartu tebal berada di antara keduanya. Kartu menghalangi sebagian cahaya, sehingga daerah di belakang kartu lebih gelap daripada bagian dinding yang menerima cahaya langsung. Kelompok mencoba menggeser kartu dan melihat letak atau ukuran bayangan berubah. Ketika kartu diambil dari jalur cahaya, bayangan kartu tidak lagi terlihat. Hasil pengamatan memusatkan perhatian pada hubungan lampu, penghalang, dan bayangan, bukan pada warna kartu.
 
-![Ilustrasi soal](gambar/bayangan-kartu.png)
 
+![Kartu pengalaman](gambar/bayangan-kartu.png)
 
-Cahaya dari satu lampu mengenai kartu tebal di depan dinding. Kartu menghalangi sebagian cahaya sehingga terbentuk bayangan pada dinding. Ketika kartu dipindahkan, letak atau ukuran bayangannya dapat berubah. Bayangan bukan gambar yang dicetak pada kartu, melainkan bagian dinding yang tidak menerima cahaya secara langsung karena terhalang kartu.
 
-Kata terhalang pada bacaan berarti ...
 
-A. tertutup jalannya oleh benda
-B. berubah menjadi suara
-C. dicetak menjadi tulisan
-D. ditambah jumlahnya
+Pada kalimat “kartu menghalangi sebagian cahaya”, kata menghalangi bermakna ... .
 
-**Kunci: A.** Kartu menutup jalannya sebagian cahaya ke dinding.
+- **A.** menahan jalannya cahaya menuju bagian dinding
+- **B.** menambah jumlah lampu yang menyala
+- **C.** menempelkan warna kartu pada dinding
+- **D.** memindahkan dinding mendekati lampu
 
-## 53. Sedang
+**Kunci: A.** Kartu berada di antara lampu dan dinding sehingga sebagian cahaya langsung tidak mencapai dinding.
 
-Benih kacang ditanam pada kapas lembap agar mudah diamati. Air diberikan secukupnya sehingga kapas tetap lembap dan tidak tergenang. Setelah kecambah tumbuh, pengamat mencatat perubahan akar dan batang dari hari ke hari. Catatan dipakai untuk melihat urutan pertumbuhan, bukan hanya membandingkan tinggi pada satu hari.
+## 53. Sedang — ID 69804
 
-Mengapa kapas dipakai dalam kegiatan yang dijelaskan?
+Kelompok membaca laporan pengamatan benih kacang selama beberapa hari. Hari pertama, belum tampak perubahan besar. Hari ketiga, akar kecil terlihat; hari kelima, batang mulai tampak. Pengamat mencatat ciri yang terlihat pada waktu berbeda dan menggambar keadaan setiap hari. Pada akhir kegiatan, tinggi kecambah juga dicatat. Gambar dan catatan harian membantu pembaca mengetahui urutan perubahan, sedangkan ukuran terakhir hanya menggambarkan keadaan pada waktu pengukuran terakhir.
 
-A. agar kecambah tidak mungkin berubah
-B. agar air tidak diperlukan
-C. agar pertumbuhan mudah diamati
-D. agar semua hasil selalu sama tinggi
+Ciri mana tercatat lebih dahulu dalam laporan: akar kecil atau batang mulai tampak?
 
-**Kunci: C.** Tujuan pemakaian kapas disebut secara langsung.
+- **A.** batang, pada hari pertama
+- **B.** keduanya pada hari kelima
+- **C.** akar kecil, pada hari ketiga
+- **D.** batang, pada hari ketiga
 
-## 54. Sedang
+**Kunci: C.** Akar kecil tercatat hari ketiga; batang mulai terlihat pada hari kelima. Urutan data memberi jawaban.
 
-Benih kacang ditanam pada kapas lembap agar mudah diamati. Air diberikan secukupnya sehingga kapas tetap lembap dan tidak tergenang. Setelah kecambah tumbuh, pengamat mencatat perubahan akar dan batang dari hari ke hari. Catatan dipakai untuk melihat urutan pertumbuhan, bukan hanya membandingkan tinggi pada satu hari.
+## 54. Sedang — ID 69806
 
-Apa perbedaan catatan harian dan satu catatan tinggi saja menurut bacaan?
+Kelompok membaca laporan pengamatan benih kacang selama beberapa hari. Hari pertama, belum tampak perubahan besar. Hari ketiga, akar kecil terlihat; hari kelima, batang mulai tampak. Pengamat mencatat ciri yang terlihat pada waktu berbeda dan menggambar keadaan setiap hari. Pada akhir kegiatan, tinggi kecambah juga dicatat. Gambar dan catatan harian membantu pembaca mengetahui urutan perubahan, sedangkan ukuran terakhir hanya menggambarkan keadaan pada waktu pengukuran terakhir.
 
-A. satu catatan tinggi pasti memuat seluruh urutan
-B. keduanya pasti menunjukkan semua akar sama
-C. catatan harian membantu melihat urutan perubahan dari waktu ke waktu
-D. catatan harian tidak berhubungan dengan pertumbuhan
+Mengapa catatan harian dan gambar diperlukan selain tinggi akhir?
 
-**Kunci: C.** Urutan pertumbuhan memerlukan keterangan dari beberapa waktu.
+- **A.** agar tinggi akhir tidak perlu dicatat sama sekali
+- **B.** agar kecambah selalu mempunyai tinggi sama
+- **C.** agar pembaca dapat mengetahui urutan ciri yang muncul
+- **D.** agar pembaca dapat menghitung umur semua tanaman tanpa data waktu
 
-## 55. Sedang
+**Kunci: C.** Ukuran terakhir hanya menunjukkan keadaan pada satu waktu. Catatan berurutan memperlihatkan kapan ciri mulai terlihat.
 
-Kertas anyaman dibuat dari dua kelompok pita. Pita pertama disusun berjajar, sedangkan pita kedua diselipkan bergantian di atas dan di bawahnya. Pergantian itu membentuk jalinan. Jika satu jalur selalu berada di atas tanpa diselipkan ke bawah, jalur itu belum mengikuti pola selang-seling yang sama.
+## 55. Sedang — ID 69808
 
-Apa makna selang-seling dalam paragraf?
+Anyaman pada karya sekolah tersusun dari pita-pita kertas. Pita dasar diletakkan sejajar, sedangkan pita selipan masuk bergantian melalui bagian atas dan bawah pita dasar. Pada baris selipan berikutnya, posisi awal dibuat berlawanan dari baris sebelumnya agar jalinan berselang-seling. Kelompok membandingkan dua contoh: pada contoh pertama terdapat pergantian atas-bawah, pada contoh kedua satu pita hanya menumpang di atas permukaan. Contoh kedua perlu diperbaiki karena belum membentuk pola jalinan yang sama.
 
-A. semua pita dipotong pendek
-B. bergantian di atas dan di bawah
-C. seluruhnya di bawah
-D. seluruhnya di atas
+Apa arti berselang-seling pada susunan pita kertas?
 
-**Kunci: B.** Bacaan menjelaskan pergantian posisi pita terhadap pita lain.
+- **A.** semua pita selipan berada di atas
+- **B.** bergantian posisi atas dan bawah menurut pola
+- **C.** semua pita dasar digulung menjadi satu
+- **D.** pita hanya disusun berdasarkan warna
 
-## 56. Sedang
+**Kunci: B.** Teks menjelaskan pergantian posisi atas dan bawah serta posisi awal berlawanan pada baris berikutnya.
 
-Kertas anyaman dibuat dari dua kelompok pita. Pita pertama disusun berjajar, sedangkan pita kedua diselipkan bergantian di atas dan di bawahnya. Pergantian itu membentuk jalinan. Jika satu jalur selalu berada di atas tanpa diselipkan ke bawah, jalur itu belum mengikuti pola selang-seling yang sama.
+## 56. Sedang — ID 69810
 
-Kalimat mana menyatakan pokok informasi?
+Anyaman pada karya sekolah tersusun dari pita-pita kertas. Pita dasar diletakkan sejajar, sedangkan pita selipan masuk bergantian melalui bagian atas dan bawah pita dasar. Pada baris selipan berikutnya, posisi awal dibuat berlawanan dari baris sebelumnya agar jalinan berselang-seling. Kelompok membandingkan dua contoh: pada contoh pertama terdapat pergantian atas-bawah, pada contoh kedua satu pita hanya menumpang di atas permukaan. Contoh kedua perlu diperbaiki karena belum membentuk pola jalinan yang sama.
 
-A. setiap pita harus selalu berada di atas
-B. jalinan anyaman terbentuk melalui susunan dan selipan pita yang bergantian
-C. pita berjajar tidak pernah digunakan
-D. harga kertas menentukan semua pola
+Informasi yang menjadi inti bacaan anyaman ialah ... .
 
-**Kunci: B.** Pokok paragraf adalah cara dua kelompok pita membentuk jalinan.
+- **A.** semua karya kertas harus menggunakan satu warna
+- **B.** pita dasar dan pita selipan membentuk jalinan melalui pola pergantian posisi
+- **C.** kekuatan anyaman hanya ditentukan oleh harga pita
+- **D.** menumpuk pita tanpa selipan menghasilkan pola yang sama
 
-## 57. Sedang
+**Kunci: B.** Rangkaian informasi menjelaskan dua kelompok pita, pola selipan, dan perlunya memperbaiki bagian yang menyimpang.
 
-Mata air adalah tempat air tanah keluar ke permukaan. Dari tempat itu, air dapat mengalir ke saluran atau sungai. Kata mata pada istilah mata air tidak menyebut anggota tubuh. Dalam teks tentang lingkungan, pembaca perlu memahami istilah sebagai satu kesatuan agar tidak salah menafsirkan informasi.
+## 57. Sedang — ID 69812
 
-Arti mata air dalam paragraf ialah ...
+Sumber air dapat dibahas dengan istilah yang mempunyai arti khusus. Mata air, misalnya, adalah tempat air tanah keluar ke permukaan. Air dari tempat tersebut dapat mengalir menuju saluran atau sungai. Istilah mata air dipahami sebagai satu kesatuan, bukan sebagai mata manusia yang mengandung air. Dalam kamus, pembaca dapat mencari istilah utuh dan membandingkan definisinya dengan konteks paragraf. Cara itu membantu memahami bacaan lingkungan tanpa menebak arti dari satu kata saja.
 
-A. gambar mata pada botol
-B. tempat air tanah keluar ke permukaan
-C. anggota tubuh yang berisi air
-D. semua air yang berada di mata manusia
+Arti mata air sesuai konteks bacaan adalah ... .
 
-**Kunci: B.** Pengertian istilah dijelaskan pada kalimat pertama.
+- **A.** bagian mata manusia yang mengeluarkan air mata
+- **B.** tempat air tanah keluar ke permukaan
+- **C.** gambar mata pada saluran air
+- **D.** semua air yang berada di sungai
 
-## 58. Sedang
+**Kunci: B.** Definisi istilah utuh diberikan pada paragraf. Tidak tepat menafsirkan mata sebagai organ penglihatan.
 
-Mata air adalah tempat air tanah keluar ke permukaan. Dari tempat itu, air dapat mengalir ke saluran atau sungai. Kata mata pada istilah mata air tidak menyebut anggota tubuh. Dalam teks tentang lingkungan, pembaca perlu memahami istilah sebagai satu kesatuan agar tidak salah menafsirkan informasi.
+## 58. Sedang — ID 69814
 
-Apa tujuan dua kalimat terakhir?
+Sumber air dapat dibahas dengan istilah yang mempunyai arti khusus. Mata air, misalnya, adalah tempat air tanah keluar ke permukaan. Air dari tempat tersebut dapat mengalir menuju saluran atau sungai. Istilah mata air dipahami sebagai satu kesatuan, bukan sebagai mata manusia yang mengandung air. Dalam kamus, pembaca dapat mencari istilah utuh dan membandingkan definisinya dengan konteks paragraf. Cara itu membantu memahami bacaan lingkungan tanpa menebak arti dari satu kata saja.
 
-A. melarang membaca teks lingkungan
-B. menyatakan sungai tidak berisi air
-C. mengingatkan pembaca agar memahami istilah sesuai konteks
-D. mengubah semua istilah menjadi nama anggota tubuh
+Apa manfaat mencari istilah utuh di kamus dan mencocokkannya dengan konteks?
 
-**Kunci: C.** Kalimat itu menekankan pemaknaan satu kesatuan istilah, bukan arti kata terpisah saja.
+- **A.** mengganti semua kata lingkungan dengan nama anggota tubuh
+- **B.** menentukan jumlah seluruh sungai di suatu tempat
+- **C.** membantu memahami arti khusus yang dimaksud dalam paragraf
+- **D.** membuktikan tiap kata selalu memiliki satu arti saja
 
-## 59. Sedang
+**Kunci: C.** Kamus dan konteks membantu memaknai gabungan kata, seperti mata air, tanpa menggunakan makna kata yang tidak sesuai.
 
-Dalam teks tentang penyerbukan, serbuk sari dijelaskan berpindah ke kepala putik. Pada berbagai tumbuhan, perpindahan dapat dibantu angin atau hewan. Lebah dan kupu-kupu dapat membawa serbuk sari ketika mengunjungi bunga. Karena cara perpindahannya beragam, satu contoh bantuan lebah tidak berarti semua tumbuhan hanya bergantung pada lebah.
+## 59. Sedang — ID 69816
 
-Informasi umum yang diikuti contoh dalam paragraf ialah ...
+Penyerbukan adalah perpindahan serbuk sari ke kepala putik pada tumbuhan berbunga. Cara perpindahannya dapat berbeda antara jenis tumbuhan. Angin dapat membantu membawa serbuk sari, sementara hewan seperti lebah atau kupu-kupu juga dapat membawa serbuk sari saat mengunjungi bunga. Kedua contoh hewan itu tidak mencakup semua kemungkinan. Dalam bacaan ini, contoh angin dan hewan digunakan untuk menjelaskan bahwa penyerbukan dapat berlangsung melalui beragam cara, bukan untuk menyatakan keberhasilan satu cara pada seluruh tumbuhan.
 
-A. semua bunga hanya didatangi lebah
-B. angin merupakan nama hewan
-C. penyerbukan dapat dibantu dengan beragam cara
-D. kupu-kupu tidak pernah mengunjungi bunga
+Pernyataan umum mana diperjelas oleh contoh angin, lebah, dan kupu-kupu?
 
-**Kunci: C.** Pernyataan umum tentang berbagai cara diikuti contoh angin serta hewan.
+- **A.** semua tumbuhan berbunga selalu menggunakan cara sama
+- **B.** angin merupakan contoh hewan dalam penyerbukan
+- **C.** perpindahan serbuk sari dapat dibantu melalui beragam cara
+- **D.** lebah dan kupu-kupu adalah seluruh jenis hewan di dunia
 
-## 60. Sedang
+**Kunci: C.** Contoh angin dan hewan mengikuti pernyataan bahwa cara perpindahan dapat beragam.
 
-Dalam teks tentang penyerbukan, serbuk sari dijelaskan berpindah ke kepala putik. Pada berbagai tumbuhan, perpindahan dapat dibantu angin atau hewan. Lebah dan kupu-kupu dapat membawa serbuk sari ketika mengunjungi bunga. Karena cara perpindahannya beragam, satu contoh bantuan lebah tidak berarti semua tumbuhan hanya bergantung pada lebah.
+## 60. Sedang — ID 69818
 
-Peran contoh lebah dan kupu-kupu ialah ...
+Penyerbukan adalah perpindahan serbuk sari ke kepala putik pada tumbuhan berbunga. Cara perpindahannya dapat berbeda antara jenis tumbuhan. Angin dapat membantu membawa serbuk sari, sementara hewan seperti lebah atau kupu-kupu juga dapat membawa serbuk sari saat mengunjungi bunga. Kedua contoh hewan itu tidak mencakup semua kemungkinan. Dalam bacaan ini, contoh angin dan hewan digunakan untuk menjelaskan bahwa penyerbukan dapat berlangsung melalui beragam cara, bukan untuk menyatakan keberhasilan satu cara pada seluruh tumbuhan.
 
-A. mengganti penjelasan kepala putik dengan nama hewan
-B. membuktikan tidak ada bantuan angin
-C. memperjelas bantuan hewan dalam perpindahan serbuk sari
-D. menyebut semua jenis tumbuhan di dunia
+Hubungan antara lebah/kupu-kupu dan kalimat umum tentang penyerbukan adalah ... .
 
-**Kunci: C.** Kedua hewan merupakan contoh, bukan daftar lengkap semua cara penyerbukan.
+- **A.** keduanya membuktikan angin tidak dapat membawa serbuk sari
+- **B.** keduanya harus selalu hadir bersama pada setiap bunga
+- **C.** keduanya merupakan contoh bantuan hewan, bukan daftar seluruh kemungkinan
+- **D.** keduanya menggantikan pengertian kepala putik
 
-## 61. Sulit
+**Kunci: C.** Teks memberi dua contoh bantuan hewan dan menyebut bahwa daftar itu tidak mencakup semua cara.
 
-Perpustakaan membuka pojok baca di teras setiap Selasa dan Kamis. Buku di teras boleh dibaca di tempat, sedangkan peminjaman untuk dibawa pulang tetap dilayani di ruang utama. Ketika hujan, kegiatan teras dipindah ke aula. Jadwal peminjaman di ruang utama tidak berubah.
+## 61. Sulit — ID 69820
 
-Pada Selasa hujan, seorang pembaca melihat teras kosong lalu menyimpulkan perpustakaan tidak melayani peminjaman. Apa kelemahan simpulannya?
+Setiap Selasa dan Kamis, Perpustakaan Bintang menggelar pojok baca di teras pukul 14.00–16.00. Pengunjung dapat memilih buku dari dua rak kecil dan membacanya di tempat. Buku yang hendak dipinjam untuk dibawa pulang dilayani di ruang utama sampai pukul 17.00. Pada hari Kamis, hujan turun sebelum kegiatan dimulai. Petugas pun membawa kedua rak kecil ke aula. Ruang utama tetap melayani peminjaman seperti biasa.
 
-A. ia mengira aula hanya dipakai pada Kamis, padahal semua layanan selalu berada di aula
-B. ia mencampur perpindahan pojok baca dengan layanan peminjaman yang jadwalnya tetap
-C. ia belum memastikan apakah buku teras telah dipindahkan ke ruang utama untuk dipinjam
-D. ia perlu menyamakan jadwal pojok baca dengan jadwal peminjaman agar teras tidak kosong
+Pada Kamis hujan, pembaca tiba 15.35. Ia ingin membaca selama 20 menit dari rak kecil, kemudian menggunakan layanan pinjam pulang. Rencana mana sesuai kedua jadwal dan perubahan lokasi?
 
-**Kunci: B.** Teras kosong dapat terjadi karena pindah ke aula. Peminjaman ruang utama tetap mengikuti jadwalnya.
+- **A.** Membaca di ruang utama sampai 15.55, lalu meminjam dari rak kecil di aula.
+- **B.** Membaca di aula sampai 15.55, lalu menuju ruang utama sebelum 17.00.
+- **C.** Membaca di teras sampai 15.55, lalu meminjam di ruang utama.
+- **D.** Membaca di aula mulai 16.30, lalu meminjam di ruang utama sebelum 17.00.
 
-## 62. Sulit
+**Kunci: B.** Hujan memindahkan rak kecil ke aula. Dua puluh menit dari 15.35 berakhir 15.55, masih sebelum pojok baca tutup 16.00. Peminjaman tetap di ruang utama sampai 17.00, bukan di rak kecil.
 
-Sekolah menyediakan dua tempat isi ulang air minum. Tempat dekat kantin melayani saat istirahat pertama, sedangkan tempat dekat taman melayani saat istirahat kedua. Murid membawa botol pribadi yang bersih. Guru mengingatkan bahwa air dari keran penyiram tanaman tidak disediakan untuk diminum.
+## 62. Sulit — ID 69822
 
-Judul mana mencakup isi bacaan tanpa menambahkan klaim baru?
+Mulai pekan ini, sekolah menambah tempat isi ulang air minum di dekat taman. Loket dekat kantin tetap melayani istirahat pertama, sedangkan loket baru dibuka saat istirahat kedua. Murid membawa botol sendiri yang sudah bersih. Papan bergambar botol dipasang agar tempat isi ulang mudah dikenali. Keran untuk menyiram tanaman mempunyai tanda berbeda; keran itu tidak disediakan sebagai sumber air minum. Petugas akan mencatat antrean selama satu pekan sebelum menilai perubahan layanan.
 
-A. Layanan Kantin dan Taman Selalu Berlangsung Bersamaan
-B. Tempat, Waktu, dan Ketentuan Isi Ulang Air Minum
-C. Isi Ulang Taman Melayani Kedua Waktu Istirahat
-D. Membawa Botol Menggantikan Pemeriksaan Sumber Air
+Redaksi majalah sekolah hendak menulis judul “Antrean Berkurang Setelah Loket Taman Dibuka”. Apakah judul sudah didukung teks, dan alternatif yang lebih cermat?
 
-**Kunci: B.** Bacaan memuat lokasi, waktu, botol, dan batas penggunaan keran; tidak membandingkan mutu air kedua layanan.
+- **A.** Sudah; adanya loket kedua membuktikan waktu tunggu lebih singkat.
+- **B.** Belum; gunakan “Sekolah Menambah Loket Isi Ulang, Antrean Akan Dicatat”.
+- **C.** Belum; gunakan “Loket Kantin Digantikan oleh Loket Taman”.
+- **D.** Sudah; petugas telah melaporkan hasil pencatatan selama satu pekan.
 
-## 63. Sulit
+**Kunci: B.** Teks mengumumkan penambahan tempat dan rencana mengamati antrean, belum menyampaikan hasil antrean. Judul yang cermat membedakan perubahan layanan yang terjadi dari hasil yang akan dinilai.
 
-Kelompok kebun menandai petak yang sudah ditanami dengan papan kecil. Papan hijau untuk petak berisi sayur dan papan kuning untuk bunga. Petak tanpa papan belum tentu kosong karena sebagian papan masih dibuat. Daftar penanaman disimpan di dekat pintu kebun agar keadaan tiap petak dapat diperiksa.
+## 63. Sulit — ID 69824
 
-Ada petak tanpa papan. Seno menulis “Petak itu belum ditanami.” Perbaikan paling cermat ialah ...
+Di kebun sekolah, kelompok Melati sedang membuat jalur pengamatan bagi pengunjung. Papan hijau menunjukkan petak sayuran dan papan kuning menunjukkan petak bunga. Di dekat pintu, ada peta kecil dengan nomor setiap petak. Saat papan petak 6 belum selesai, peta tetap mencatat bahwa petak itu berisi bunga. Semua petak diperiksa kembali sebelum kunjungan. Pengunjung diminta mengikuti jalur tanpa menginjak tanah di antara tanaman.
 
-A. semua petak belum berpapan harus dianggap kosong sampai papan terpasang
-B. isi petak belum dapat dipastikan dari papan; periksa daftar penanaman
-C. daftar penanaman hanya diperlukan untuk petak yang sudah berpapan
-D. petak tanpa papan dapat langsung dicatat sebagai bunga karena papan kuning belum dibuat
+Sebelum kunjungan, seorang murid melihat petak 6 dan petak 8 sama-sama belum berpapan. Ia menulis “Keduanya berisi bunga”. Bagian laporan mana yang dapat dipertahankan berdasarkan teks?
 
-**Kunci: B.** Ketiadaan papan tidak membuktikan petak kosong karena papan masih dibuat.
+- **A.** Kedua petak berisi bunga karena papan kuning belum selesai.
+- **B.** Petak 6 berisi bunga menurut peta; isi petak 8 masih perlu dicocokkan dengan peta.
+- **C.** Petak 6 berisi bunga, sedangkan petak 8 pasti sayuran karena nomornya berbeda.
+- **D.** Keduanya belum ditanami karena belum ada papan.
 
-## 64. Sulit
+**Kunci: B.** Peta secara khusus menetapkan isi petak 6. Tidak ada informasi isi petak 8 dalam paragraf. Dua petak tanpa papan belum tentu mempunyai jenis tanaman sama atau sama-sama kosong.
 
-Kotak pengembalian buku tersedia di depan ruang baca. Buku dimasukkan dengan sampul tertutup, tanpa makanan atau benda lain. Petugas mencocokkan isi kotak dengan catatan pinjaman pada akhir hari. Buku yang berada di kotak belum langsung tercatat kembali sebelum pemeriksaan petugas selesai.
+## 64. Sulit — ID 69826
 
-Rani memasukkan buku pada pagi hari lalu berkata, “Catatanku pasti sudah diperbarui.” Tanggapan yang sesuai bacaan ialah ...
+Hari Jumat, taman baca mengadakan pertukaran buku cerita. Pengunjung menyerahkan satu buku yang masih lengkap kepada petugas. Setelah petugas menuliskan judul pada daftar, pengunjung mendapat satu kupon untuk memilih buku lain. Buku dengan halaman lepas masuk meja perawatan terlebih dahulu dan belum menghasilkan kupon. Kegiatan ini bertujuan memperpanjang masa pemakaian buku: cerita yang dahulu dibaca satu keluarga dapat dinikmati pembaca lain.
 
-A. catatan berubah hanya jika peminjam memeriksa kotaknya sendiri
-B. catatan pasti diperbarui tepat ketika buku menyentuh dasar kotak
-C. buku sudah dimasukkan, tetapi pembaruan catatan menunggu pemeriksaan petugas
-D. pengembalian melalui kotak tidak pernah dicatat petugas
+Tiga pengunjung membawa buku: dua lengkap, satu berhalaman lepas. Ketiganya ingin langsung menukar buku pada meja yang sama. Kalimat laporan yang menjaga ketentuan dan tujuan kegiatan ialah ... .
 
-**Kunci: C.** Memasukkan buku dan memperbarui catatan merupakan dua tahap yang berbeda.
+- **A.** Tiga buku menghasilkan tiga kupon karena semua telah diserahkan, lalu satu kupon dipakai untuk memperbaiki halaman.
+- **B.** Dua buku lengkap dapat ditukar, tetapi buku berhalaman lepas tidak boleh pernah kembali ke kegiatan.
+- **C.** Dua buku lengkap dapat menghasilkan dua kupon setelah judul dicatat; buku ketiga perlu dirawat terlebih dahulu.
+- **D.** Hanya satu kupon akan dibagikan karena dua buku lengkap harus dianggap satu buku.
 
-## 65. Sulit
+**Kunci: C.** Satu kupon diberikan per buku lengkap yang telah dicatat. Buku lepas belum memenuhi syarat saat ini, tetapi teks menempatkannya di meja perawatan, bukan menyatakan tidak akan pernah dapat dipakai lagi.
 
-Pada pameran kelas, benda temuan dipajang bersama keterangan tempat dan tanggal ditemukan. Nama penemu dicatat terpisah dari nama pemilik jika pemiliknya diketahui. Barang yang belum diketahui pemiliknya tidak diberi nama pemilik berdasarkan tebakan. Petugas menerima informasi tambahan sebelum memperbarui label.
+## 65. Sulit — ID 69828
 
-Beni menemukan pensil bertuliskan “R”. Ia ingin menulis Rani sebagai pemilik karena nama Rani berawalan R. Penilaian yang tepat ialah ...
+Kelas mengumpulkan benda lama milik keluarga yang telah diizinkan untuk dipamerkan, misalnya timbangan kecil, kotak kayu, dan lampu meja. Tiap label menyebut nama benda, bahan, serta kegunaan yang telah ditanyakan kepada pemilik. Jika tahun pembuatan belum diketahui, petugas menulis “belum diketahui”. Sebuah kotak kayu tampak sangat tua, tetapi pemiliknya belum mengetahui kapan kotak itu dibuat. Kotak tetap dapat dipajang dengan keterangan bahan dan kegunaannya.
 
-A. nama penemu lebih tepat dipakai sebagai pemilik sementara tanpa pemeriksaan
-B. huruf R cukup karena setiap orang hanya memiliki satu benda berinisial R
-C. nama Rani dapat dipastikan jika penemu mengenalnya meski belum ada informasi lain
-D. huruf awal belum cukup memastikan pemilik; petugas perlu informasi tambahan
+Contoh label kotak berbunyi “Kotak kayu tua, dibuat pada tahun 1920, digunakan untuk menyimpan benda kecil.” Pemilik sudah mengonfirmasi bahan dan kegunaan, tetapi tidak tahu tahun pembuatan. Revisi mana tetap informatif tanpa memasukkan informasi yang belum terbukti?
 
-**Kunci: D.** Satu huruf dapat cocok dengan banyak nama dan belum menjadi bukti kepemilikan tunggal.
+- **A.** Kotak kayu; digunakan untuk menyimpan benda kecil; tahun 1920 dipertahankan karena bentuknya tua.
+- **B.** Kotak lama; seluruh keterangan bahan dan fungsi belum diketahui.
+- **C.** Kotak kayu; tahun 1920 mungkin; pemilik pasti mengetahui tahun pembuatannya.
+- **D.** Kotak kayu; digunakan untuk menyimpan benda kecil; tahun pembuatan belum diketahui.
 
-## 66. Sulit
+**Kunci: D.** Bahan dan fungsi telah dikonfirmasi sehingga tetap berguna. Tahun 1920 tidak didukung hanya oleh penampilan tua. Menandai tahun belum diketahui mempertahankan informasi yang dapat dipertanggungjawabkan.
 
-Pengelola pasar memasang dua papan informasi. Papan di pintu utara memuat letak kios, sedangkan papan dekat kantor memuat jam pelayanan pengelola. Perubahan letak kios diperbarui pada papan pintu utara. Pedagang diminta tidak menutup papan dengan barang agar pengunjung mudah menemukan informasi.
+## 66. Sulit — ID 69830
 
-Judul “Daftar Harga Semua Barang di Pasar” hendak dipakai untuk bacaan ini. Mengapa kurang tepat?
+Pasar Rukun memasang papan kunjungan yang baru. Di pintu utara, peta kecil membagi kios menjadi kelompok sayur, buah, dan peralatan rumah. Papan dekat kantor memuat jam pelayanan dan tempat mengajukan pertanyaan. Ketika sebagian kios buah pindah sementara ke lorong tengah, petugas mengganti peta di pintu utara. Pedagang sepakat tidak meletakkan barang di depan kedua papan, agar tulisan mudah terbaca.
 
-A. papan letak kios dapat dianggap daftar harga karena keduanya berada di pasar
-B. bacaan harus membahas satu kios saja agar dapat diberi judul tentang pasar
-C. jam pelayanan pengelola otomatis sama dengan harga semua barang
-D. bacaan membahas papan letak kios dan jam pelayanan, bukan daftar harga
+Sesudah kios buah dipindah ke lorong tengah, pengelola juga mengubah jam pelayanan kantor. Seorang murid akan menulis pengumuman. Perubahan apa yang harus dicatat pada kedua papan sesuai fungsi masing-masing?
 
-**Kunci: D.** Judul harus mewakili pokok isi yang benar-benar dijelaskan.
+- **A.** Perbarui jam pelayanan pada peta utara dan lokasi kios buah pada papan dekat kantor.
+- **B.** Perbarui hanya peta utara karena semua perubahan terjadi di pasar.
+- **C.** Ganti kedua papan menjadi daftar harga dan sisakan perubahan lokasi sebagai kabar lisan.
+- **D.** Perbarui lokasi kios buah pada peta utara dan jam pelayanan pada papan dekat kantor.
 
-## 67. Sulit
+**Kunci: D.** Peta utara menunjukkan letak kios, papan kantor menjelaskan jam pelayanan. Dua perubahan menyentuh jenis informasi berbeda, sehingga harus ditulis pada papan yang sesuai.
 
-Sanggar anyaman mencatat bahan setiap karya pada label. Keranjang A dibuat dari bambu, sedangkan tikar B dibuat dari pandan. Nama pengrajin dicatat pada baris lain. Dua karya yang dibuat orang sama dapat menggunakan bahan berbeda; karena itu nama pembuat tidak dipakai sebagai pengganti keterangan bahan.
+## 67. Sulit — ID 69832
 
-Pengunjung melihat dua karya buatan pengrajin yang sama, tetapi label salah satunya hilang. Simpulan mana yang masih memerlukan bukti?
+Di ruang pamer sanggar, sebuah keranjang bambu diletakkan berdampingan dengan tikar pandan. Pengrajin menjelaskan bahwa keranjang perlu mempertahankan bentuknya saat diisi, sedangkan tikar perlu mudah digulung. Label koleksi mencatat bahan dan fungsi masing-masing karya. Pengunjung boleh mengamati bentuk serta tekstur dari meja pamer. Dua karya itu memperlihatkan bagaimana pilihan bahan berkaitan dengan kegunaan benda, bukan sekadar perbedaan warna.
 
-A. kedua karya pasti memakai bahan yang sama
-B. pengrajin yang sama dapat memakai bahan berbeda pada dua karya
-C. nama pengrajin dan bahan perlu dicatat sebagai informasi yang berbeda
-D. keranjang A dan tikar B pasti memakai bahan berbeda sesuai contoh yang tertulis
+Sesudah membaca bacaan, Nara menulis “Semua kerajinan yang dibuat dari bambu harus berbentuk keranjang, dan semua tikar pasti terbuat dari pandan.” Apa kelemahan utamanya?
 
-**Kunci: A.** Teks menegaskan pembuat sama tidak memastikan bahan sama.
+- **A.** Teks memberi dua contoh hubungan bahan dan fungsi, tetapi tidak menetapkan satu bentuk atau bahan untuk seluruh kerajinan.
+- **B.** Teks membuktikan bentuk keranjang ditentukan warna, bukan bahan, sehingga bahan tidak perlu dicatat.
+- **C.** Nara seharusnya menukar kedua bahan karena tikar perlu mempertahankan bentuk saat diisi.
+- **D.** Teks hanya membahas warna benda, sehingga keranjang dan tikar tidak berhubungan dengan fungsi.
 
-## 68. Sulit
+**Kunci: A.** Dua karya pada ruang pamer dipakai sebagai contoh. Penjelasan kebutuhan bentuk keranjang dan keluwesan tikar belum menjadi aturan universal bagi semua karya lain yang terbuat dari bahan itu.
 
-Balai warga menerima sumbangan buku pada pagi hari dan pakaian pada sore hari. Buku diperiksa kelengkapan halamannya, sedangkan pakaian diperiksa kebersihannya. Barang yang perlu diperbaiki ditempatkan terpisah sebelum dibagikan. Semua barang yang diterima belum tentu langsung siap digunakan penerima.
+## 68. Sulit — ID 69834
 
-Seseorang berkata banyak barang diterima berarti jumlah barang siap dibagikan pasti sama banyak. Mengapa belum dapat disimpulkan demikian?
+Balai warga mengadakan pengumpulan buku cerita sebanyak dua tahap. Pada Sabtu pagi, petugas menerima dan mencatat semua buku. Siang harinya, tiga relawan memeriksa halaman, sampul, serta keterbacaan tulisan. Buku yang lengkap dikelompokkan menurut jenis bacaan. Buku dengan sampul terlepas dibawa ke meja perawatan; buku yang selesai diperbaiki diperiksa lagi sebelum dimasukkan ke rak. Pojok baca baru akan dibuka pada Minggu sore.
 
-A. semua pakaian pasti perlu perbaikan sedangkan semua buku tidak
-B. pemeriksaan jumlah barang saja sudah menentukan kelayakan tanpa melihat kondisi
-C. sebagian barang mungkin masih memerlukan perbaikan
-D. barang yang diterima pagi selalu siap lebih dahulu daripada semua barang sore
+Catatan tambahan Sabtu sore: 20 buku diterima, 12 langsung dinyatakan lengkap, 5 selesai dirawat dan lolos pemeriksaan ulang, 3 masih dirawat. Kalimat laporan mana mencakup jumlah dan batas kesiapan sesuai bacaan?
 
-**Kunci: C.** Penerimaan dan kesiapan pakai merupakan keadaan yang berbeda.
+- **A.** Semua 20 buku telah siap karena penerimaan pagi telah selesai.
+- **B.** Hanya 12 buku dapat masuk rak; lima buku yang lolos setelah dirawat tidak boleh dihitung lagi.
+- **C.** Sebanyak 17 dari 20 buku sudah dapat masuk rak; tiga masih dirawat sebelum pembukaan pojok baca.
+- **D.** Sebanyak 17 buku telah dipinjam pengunjung walaupun pojok baca belum dibuka.
 
-## 69. Sulit
+**Kunci: C.** Dua belas yang langsung lengkap dan lima yang sudah diperbaiki serta lolos pemeriksaan menghasilkan 17 siap masuk rak. Tiga masih dirawat. Kesiapan rak tidak sama dengan peminjaman yang telah berlangsung.
 
-Pada jadwal kunjungan museum, ruang keramik dibuka pagi dan ruang kain dibuka siang. Ruang kayu ditutup sementara untuk perawatan. Pengunjung boleh membaca salinan keterangannya di lobi, tetapi salinan itu bukan berarti ruang kayu telah dibuka. Jadwal akan diperbarui jika perawatan selesai.
+## 69. Sulit — ID 69836
 
-Pengunjung selesai membaca salinan di lobi lalu mengajak masuk ruang kayu karena “keterangannya sudah tersedia”. Kesalahan penalarannya ialah ...
+Rombongan kelas akan mengunjungi museum Taman Kota. Ruang keramik dibuka pukul 09.00–11.00; ruang kain dibuka pukul 13.00–15.00. Di antara dua kunjungan, rombongan boleh membaca panel informasi di aula dan mengikuti kegiatan menggambar motif di aula pada pukul 11.30. Ruang kayu sedang dirawat sehingga koleksinya hanya dapat dipelajari melalui foto pada panel aula. Guru memilih kegiatan sesuai jadwal, bukan jumlah ruangan yang terbuka.
 
-A. mencampur jadwal ruang keramik dengan jadwal ruang kain
-B. menganggap salinan di lobi hanya boleh dibaca pada pagi hari
-C. menyamakan tersedianya informasi dengan izin membuka ruang
-D. menyamakan ruang kayu dengan ruang kain yang jadwalnya siang
+Rombongan tiba pada 10.45 dan ingin mengamati ruang keramik selama 30 menit utuh, kemudian mengikuti kegiatan menggambar motif. Penilaian rencana yang tepat ialah ... .
 
-**Kunci: C.** Ketersediaan salinan tidak mengubah status ruang yang masih ditutup.
+- **A.** Tiga puluh menit pengamatan selesai 11.15, sehingga ruang keramik tetap terbuka sesuai jadwal.
+- **B.** Rombongan dapat mengganti keramik dengan ruang kayu yang dibuka pukul 11.15.
+- **C.** Waktu ruang keramik tinggal 15 menit; pengamatan 30 menit tidak dapat selesai sebelum tutup, tetapi motif pukul 11.30 masih dapat diikuti.
+- **D.** Kegiatan menggambar motif harus dilewatkan karena ruang kain baru dibuka pukul 13.00.
 
-## 70. Sulit
+**Kunci: C.** Dari 10.45 sampai 11.00 hanya 15 menit. Durasi 30 menit melampaui jam tutup keramik. Kegiatan motif berlangsung sebelum ruang kain dibuka, jadi masih dapat diikuti.
 
-Kebun bibit membagikan benih dalam amplop berlabel jenis dan tanggal pengemasan. Benih dari satu jenis dapat dikemas pada hari berbeda. Petugas menyimpan catatan jumlah amplop, bukan jumlah benih satu per satu. Untuk mengetahui jumlah seluruh benih, isi tiap amplop masih perlu diperiksa.
+## 70. Sulit — ID 69838
 
-Catatan menunjukkan sepuluh amplop. Informasi tambahan apa yang diperlukan untuk menentukan jumlah seluruh benih tanpa menebak?
+Dalam stan permainan mengenal satuan, panitia memakai biji-bijian tiruan dari kertas. Biji kertas diletakkan di dua jenis bungkus: bungkus kecil berisi 5 keping, bungkus besar berisi 10 keping. Label bungkus mencantumkan ukuran dan jumlah keping. Pada rak awal tersedia empat bungkus kecil dan tiga bungkus besar. Setelah sebagian dibagikan, panitia mencatat banyak bungkus yang tersisa menurut ukuran. Tujuannya melatih pengunjung membedakan jumlah wadah dan jumlah isinya.
 
-A. jumlah petugas yang bertugas mengemas tanpa data isi amplop
-B. banyak benih dalam setiap amplop
-C. tanggal pengemasan saja tanpa banyak benih per amplop
-D. jumlah amplop menurut warna tanpa mengetahui isinya
+Sesudah permainan, rak menyisakan dua bungkus kecil dan satu bungkus besar. Ringkasan mana menyatakan jumlah isi yang terbagi dan sesuai tujuan bacaan?
 
-**Kunci: B.** Jumlah wadah belum menentukan isi total jika banyak benih per wadah belum diketahui.
+- **A.** Tiga bungkus tersisa berarti tepat tiga keping belum dibagikan; sisanya 47.
+- **B.** Tiga bungkus tersisa berisi 20 keping; dari 50 keping awal, 30 telah dibagikan.
+- **C.** Awalnya tujuh bungkus, sehingga isi awal 70 keping dan isi tersisa 30.
+- **D.** Dua bungkus kecil dan satu besar tersisa berisi 15 keping, karena bungkus dianggap sama ukuran.
 
-## 71. Sulit
+**Kunci: B.** Isi awal 4×5+3×10=50. Sisa 2×5+1×10=20, sehingga yang dibagikan 30 keping. Menghitung bungkus saja tidak sama dengan menghitung isinya.
 
-Jadwal ruang belajar warga dibagi menjadi dua bagian. Pagi dipakai untuk membaca tenang, sore untuk latihan bercerita. Buku boleh digunakan pada kedua waktu, tetapi latihan suara dilakukan pada sore hari. Pembagian ini dibuat agar pembaca pagi tidak terganggu oleh latihan berbicara.
+## 71. Sulit — ID 69840
 
-Kalimat mana paling tepat merangkum hubungan jadwal dan tujuannya?
+Pengurus balai warga ingin menyediakan tempat bagi pembaca yang membutuhkan suasana tenang dan kelompok yang berlatih tampil. Mereka membagi kegiatan: pukul 09.00–11.00 untuk membaca tenang, pukul 15.00–17.00 untuk mendongeng dan latihan pembacaan nyaring. Buku boleh dipakai pada kedua sesi. Sudut baca di dekat jendela tetap terbuka bagi pembaca pada sesi sore, tetapi pembaca dapat memilih meja yang jauh dari kelompok latihan.
 
-A. jadwal membaca pagi dipindah sore setiap kali ada latihan suara
-B. buku hanya dipakai pagi agar latihan bercerita sore tidak memerlukan buku
-C. latihan suara ditempatkan sore agar kegiatan membaca tenang pagi tetap nyaman
-D. semua pembaca sore wajib ikut latihan bercerita karena ruang dipakai bersama
+Ringkasan “Balai warga menyediakan dua waktu khusus membaca dan melarang buku digunakan sore” hendak dimuat di buletin. Revisi yang paling tepat adalah ... .
 
-**Kunci: C.** Ringkasan memuat pengaturan suara serta alasan pengaturannya tanpa menambah larangan baru.
+- **A.** Waktu pagi dan sore hanya untuk membaca tenang, sehingga latihan mendongeng dipindah ke luar balai.
+- **B.** Buku pada pagi hari dipakai pendongeng, sedangkan pembaca hanya boleh menggunakan buku sore.
+- **C.** Waktu pagi disediakan untuk membaca tenang, sore untuk latihan mendongeng; buku tetap dapat digunakan pada keduanya.
+- **D.** Pagi dan sore digunakan untuk latihan nyaring, tetapi sudut baca dekat jendela tutup.
 
-## 72. Sulit
+**Kunci: C.** Tujuan pembagian ialah memberi ruang membaca tenang dan latihan tampil. Buku tetap boleh digunakan pada kedua sesi, sehingga ringkasan tidak boleh menjadikan sore larangan membaca.
 
-Jadwal ruang belajar warga dibagi menjadi dua bagian. Pagi dipakai untuk membaca tenang, sore untuk latihan bercerita. Buku boleh digunakan pada kedua waktu, tetapi latihan suara dilakukan pada sore hari. Pembagian ini dibuat agar pembaca pagi tidak terganggu oleh latihan berbicara.
+## 72. Sulit — ID 69842
 
-Nara ingin membaca buku pada sore hari dan berbicara keras pada pagi hari. Bagaimana menilai kedua rencananya?
+Pengurus balai warga ingin menyediakan tempat bagi pembaca yang membutuhkan suasana tenang dan kelompok yang berlatih tampil. Mereka membagi kegiatan: pukul 09.00–11.00 untuk membaca tenang, pukul 15.00–17.00 untuk mendongeng dan latihan pembacaan nyaring. Buku boleh dipakai pada kedua sesi. Sudut baca di dekat jendela tetap terbuka bagi pembaca pada sesi sore, tetapi pembaca dapat memilih meja yang jauh dari kelompok latihan.
 
-A. keduanya diperbolehkan karena buku tersedia pada dua waktu
-B. keduanya dilarang karena kegiatan pribadi tidak disebut dalam jadwal
-C. membaca sore diperbolehkan, tetapi latihan suara tidak sesuai pembagian pagi
-D. membaca sore dilarang, sedangkan latihan suara pagi diperbolehkan jika memakai buku
+Seorang pembaca hanya memiliki waktu pukul 15.30 dan perlu suasana tenang. Temannya hendak berlatih membaca nyaring saat 10.00. Saran yang paling sesuai bacaan adalah ... .
 
-**Kunci: C.** Izin memakai buku berlaku dua waktu; pembatasan latihan suara tetap khusus sore.
+- **A.** Pembaca sore harus datang pagi karena semua buku ditutup pada sore; teman dapat berlatih nyaring pukul 10.00.
+- **B.** Keduanya dapat memakai kegiatan yang diinginkan di kedua waktu karena buku tersedia sepanjang hari.
+- **C.** Pembaca sore dapat memilih meja jauh dari kelompok latihan; teman perlu memilih sesi sore untuk membaca nyaring.
+- **D.** Pembaca harus duduk dekat kelompok latihan, sedangkan teman tidak boleh membaca nyaring pada sesi mana pun.
 
-## 73. Sulit
+**Kunci: C.** Buku dan sudut baca masih tersedia sore, dengan pilihan duduk jauh dari latihan. Pukul 10.00 berada dalam waktu membaca tenang sehingga latihan nyaring perlu dipindah ke sesi sore.
 
-Pada kegiatan mendata pohon, relawan menulis letak pohon dan keadaan daun. Tinggi pohon tidak diukur. Catatan “daun rimbun” berarti daun tampak banyak pada saat diamati, bukan ukuran tinggi pohon. Pengamatan berikutnya akan memakai lembar yang sama agar keterangan dari waktu berbeda mudah dibandingkan.
+## 73. Sulit — ID 69844
 
-Usul judul “Pohon Tertinggi di Lingkungan Kami” kurang sesuai karena ...
+Murid kelas empat mengamati tiga pohon di halaman sekolah pada awal dan akhir bulan. Pada setiap pengamatan, mereka mencatat nomor pohon, keadaan daun, serta apakah tanah di sekitarnya lembap atau kering. Pengamatan pertama mendapati daun pohon P rimbun dan tanah lembap; pada akhir bulan, tanah di sekitarnya kering. Mereka tidak mengukur tinggi pohon. Guru meminta tabel kedua memakai kolom yang sama agar perbedaan dari dua waktu dapat dibaca dengan mudah.
 
-A. perbandingan tinggi cukup memakai lembar pengamatan yang sama meski tinggi tidak dicatat
-B. tinggi dapat langsung diketahui dari letak pohon tanpa pengukuran
-C. judul itu harus dipakai karena daun rimbun selalu menjadi ukuran tinggi
-D. catatan tidak memuat pengukuran tinggi untuk menentukan yang tertinggi
+Judul laporan yang paling mencerminkan data dua waktu dan tujuan lembar yang sama adalah ... .
 
-**Kunci: D.** Menentukan tertinggi memerlukan data tinggi yang justru belum dikumpulkan.
+- **A.** Daftar Pohon Tertinggi dari Awal hingga Akhir Bulan
+- **B.** Penyebab Semua Pohon Kehilangan Daun pada Akhir Bulan
+- **C.** Peta Pemilik Pohon Berdasarkan Kelembapan Tanah
+- **D.** Perbandingan Kondisi Daun dan Tanah Tiga Pohon dari Dua Waktu Pengamatan
 
-## 74. Sulit
+**Kunci: D.** Kolom pencatatan berisi nomor pohon, kondisi daun, dan tanah; tinggi tidak diukur dan sebab perubahan belum diteliti. Judul tersebut mencakup objek, keadaan yang dicatat, dan perbandingan waktu.
 
-Pada kegiatan mendata pohon, relawan menulis letak pohon dan keadaan daun. Tinggi pohon tidak diukur. Catatan “daun rimbun” berarti daun tampak banyak pada saat diamati, bukan ukuran tinggi pohon. Pengamatan berikutnya akan memakai lembar yang sama agar keterangan dari waktu berbeda mudah dibandingkan.
+## 74. Sulit — ID 69846
 
-Ari membaca “daun rimbun” lalu menulis “pohon itu paling tinggi”. Apa perbaikannya?
+Murid kelas empat mengamati tiga pohon di halaman sekolah pada awal dan akhir bulan. Pada setiap pengamatan, mereka mencatat nomor pohon, keadaan daun, serta apakah tanah di sekitarnya lembap atau kering. Pengamatan pertama mendapati daun pohon P rimbun dan tanah lembap; pada akhir bulan, tanah di sekitarnya kering. Mereka tidak mengukur tinggi pohon. Guru meminta tabel kedua memakai kolom yang sama agar perbedaan dari dua waktu dapat dibaca dengan mudah.
 
-A. mengubah keterangan daun menjadi ukuran tinggi tanpa menambah pemeriksaan
-B. menganggap pohon paling rimbun pasti paling tinggi pada setiap waktu
-C. pertahankan keterangan daun dan pisahkan dari tinggi yang belum diukur
-D. menentukan tinggi dari banyaknya lembar catatan, bukan data pohon
+Catatan akhir murid berbunyi “Tanah di pohon P mengering; jadi daun pasti makin sedikit dan pohon memendek.” Berdasarkan paragraf, bagaimana kalimat itu sebaiknya dibetulkan?
 
-**Kunci: C.** Keadaan daun dan tinggi merupakan ciri berbeda; yang satu tidak membuktikan yang lain.
+- **A.** Tanah menjadi kering dan daun rimbun membuktikan pohon telah memendek.
+- **B.** Tanah lembap pada awal bulan memastikan semua daun tetap rimbun selamanya.
+- **C.** Tanah di sekitar P tercatat berubah dari lembap menjadi kering; perubahan jumlah daun dan tinggi belum dapat dinyatakan dari keterangan itu.
+- **D.** Tinggi pohon pasti bertambah karena pengamatan dilakukan pada akhir bulan.
 
-## 75. Sulit
+**Kunci: C.** Teks memberikan perubahan kelembapan tanah untuk P, tetapi belum memberi catatan akhir tentang daun P dan tidak mengukur tinggi. Tidak tepat menarik dua kesimpulan tambahan dari perubahan tanah saja.
 
-Petugas taman menghitung pengunjung pada dua pintu. Catatan pintu timur memuat orang yang masuk, sedangkan catatan pintu barat memuat orang yang keluar. Satu pengunjung dapat tercatat pada kedua pintu selama kunjungannya. Dua catatan itu tidak langsung dijumlahkan untuk menentukan banyak orang yang berbeda.
+## 75. Sulit — ID 69848
 
-Ada dua belas catatan masuk dan delapan catatan keluar. Mengapa belum tepat menyebut dua puluh orang berbeda?
+Pada pameran model bangunan, setiap pengunjung menerima satu tiket kertas berkode yang sudah disiapkan panitia, tanpa mencantumkan identitas pribadi. Tiket ditandai di meja masuk dan di meja demonstrasi bila pemegangnya melihat demonstrasi. Pada siang hari tercatat 18 tanda masuk dan 12 tanda demonstrasi. Sebagian pengunjung hanya melihat pajangan, dan satu tiket tidak boleh ditandai dua kali pada meja yang sama. Kedua meja menggunakan kelompok tiket yang sama.
 
-A. angka masuk dan keluar harus selalu sama meskipun waktunya berbeda
-B. semua catatan keluar pasti milik orang yang belum pernah masuk
-C. sebagian orang dapat muncul dalam kedua catatan
-D. catatan dari pintu berbeda tidak mungkin menyebut orang yang sama
+Panitia mengumumkan “Hingga siang ada 30 pengunjung berbeda karena 18 tanda masuk ditambah 12 tanda demonstrasi.” Bila semua demonstrasi diikuti pemegang tiket yang sudah tercatat masuk, rumusan yang tepat ialah ... .
 
-**Kunci: C.** Penjumlahan catatan dapat menghitung orang yang sama dua kali.
+- **A.** 30 pengunjung tercatat karena dua meja selalu mencatat kelompok orang yang berbeda.
+- **B.** 12 pengunjung tercatat masuk; enam lainnya tidak memiliki tiket.
+- **C.** 18 pengunjung telah tercatat masuk; 12 di antaranya telah melihat demonstrasi hingga siang.
+- **D.** 18 pengunjung mengikuti demonstrasi; 12 di antaranya baru datang siang.
 
-## 76. Sulit
+**Kunci: C.** Tiket yang sama dapat tercatat pada masuk dan demonstrasi. Dua belas tanda demonstrasi termasuk dalam kelompok 18 tanda masuk, bukan tambahan 12 pengunjung baru. Waktu laporan masih sampai siang.
 
-Petugas taman menghitung pengunjung pada dua pintu. Catatan pintu timur memuat orang yang masuk, sedangkan catatan pintu barat memuat orang yang keluar. Satu pengunjung dapat tercatat pada kedua pintu selama kunjungannya. Dua catatan itu tidak langsung dijumlahkan untuk menentukan banyak orang yang berbeda.
+## 76. Sulit — ID 69850
 
-Informasi tambahan paling membantu menghitung orang berbeda ialah ...
+Pada pameran model bangunan, setiap pengunjung menerima satu tiket kertas berkode yang sudah disiapkan panitia, tanpa mencantumkan identitas pribadi. Tiket ditandai di meja masuk dan di meja demonstrasi bila pemegangnya melihat demonstrasi. Pada siang hari tercatat 18 tanda masuk dan 12 tanda demonstrasi. Sebagian pengunjung hanya melihat pajangan, dan satu tiket tidak boleh ditandai dua kali pada meja yang sama. Kedua meja menggunakan kelompok tiket yang sama.
 
-A. penanda yang menunjukkan catatan mana milik orang sama
-B. jam mulai petugas tanpa penanda orang pada catatan
-C. rata-rata lama berada di taman tanpa pengaitan orang
-D. jumlah seluruh baris catatan pada dua pintu saja
+Dari 18 tanda masuk dan 12 tanda demonstrasi hingga siang, apa simpulan paling cermat tentang enam tiket lainnya jika demonstrasi hanya dicatat setelah seseorang masuk?
 
-**Kunci: A.** Penanda keterkaitan catatan membantu menghindari hitungan ganda orang.
+- **A.** Enam pemegang tiket masuk belum tercatat mengikuti demonstrasi hingga siang, tetapi belum diketahui keputusan mereka hingga pameran selesai.
+- **B.** Enam pengunjung pasti tidak akan pernah mengikuti demonstrasi sampai akhir pameran.
+- **C.** Enam pengunjung pasti baru saja keluar dari ruang pamer saat siang.
+- **D.** Enam tiket tidak sah karena tidak ditandai pada kedua meja.
 
-## 77. Sulit
+**Kunci: A.** Selisih tanda 18−12=6 menunjukkan tiket yang belum mempunyai tanda demonstrasi pada waktu laporan. Paragraf tidak menutup kemungkinan pemegangnya mengikuti demonstrasi setelah siang atau memilih hanya melihat pajangan.
 
-Warga menguji dua letak papan petunjuk. Di tempat A, tulisan terbaca dari dekat, tetapi tertutup tanaman jika dilihat dari persimpangan. Di tempat B, tulisan terlihat dari kedua arah, tetapi papan menghalangi jalan sempit. Warga belum menetapkan letak akhir dan akan mencoba tempat lain.
+## 77. Sulit — ID 69852
 
-Kesimpulan mana paling sesuai dengan seluruh hasil uji?
+Tim kelas menguji tiga letak papan penunjuk di dalam ruang pamer. Tempat A mudah terbaca dari meja masuk, tetapi tidak terlihat dari lorong samping. Tempat B terlihat dari kedua arah, tetapi menutup sebagian jalur kursi roda. Tempat C terlihat dari kedua arah dan tidak menghalangi jalur, tetapi tulisannya terlalu kecil bagi pembaca dari meja masuk. Tim ingin papan terbaca dari dua arah tanpa menghambat pergerakan pengunjung. Mereka dapat memilih letak dan memperbesar tulisan bila diperlukan.
 
-A. papan baru pasti berhasil jika warnanya sama dengan papan lama
-B. B sudah pasti menjadi letak akhir karena tulisan paling terlihat
-C. A perlu dipilih karena terbaca dari dekat sudah memenuhi semua kebutuhan
-D. belum ada tempat yang memenuhi kebutuhan terlihat dan tidak menghalangi jalan
 
-**Kunci: D.** Masing-masing tempat masih memiliki satu masalah dan keputusan akhir belum ditetapkan.
+![Kartu pengalaman](gambar/revisi-indonesia4-informasi-077-v1.png)
 
-## 78. Sulit
 
-Warga menguji dua letak papan petunjuk. Di tempat A, tulisan terbaca dari dekat, tetapi tertutup tanaman jika dilihat dari persimpangan. Di tempat B, tulisan terlihat dari kedua arah, tetapi papan menghalangi jalan sempit. Warga belum menetapkan letak akhir dan akan mencoba tempat lain.
 
-Rencana tindak lanjut yang paling berkaitan dengan masalah bacaan ialah ...
+Tim boleh mengubah ukuran tulisan sekali dan tidak boleh menghalangi jalur pengunjung. Pilihan mana paling sesuai dengan tujuan yang tercantum dalam bacaan?
 
-A. menetapkan A karena tidak disebut menghalangi jalan meski tulisan tertutup
-B. menguji tempat lain dari dua arah sambil memeriksa kelapangan jalan
-C. memilih B hanya karena dua arah terlihat tanpa mengecek jalur lewat
-D. mengganti tulisan lalu menganggap semua persoalan letak selesai tanpa uji ulang
+- **A.** Pilih A dan perbesar tulisan agar lorong yang tidak melihat papan otomatis terbuka.
+- **B.** Pilih B tanpa perubahan karena dapat dilihat dari dua arah meski mengurangi jalur kursi roda.
+- **C.** Pilih C tanpa perubahan karena terlihat dari kedua arah sudah berarti tulisan terbaca.
+- **D.** Pilih C dan perbesar tulisan agar dapat dibaca dari meja masuk; jalur tetap tidak terhalang.
 
-**Kunci: B.** Uji berikut perlu menilai dua kebutuhan yang belum terpenuhi bersama.
+**Kunci: D.** C sudah terlihat dari dua arah tanpa mengganggu jalur. Masalahnya hanya ukuran tulisan, sehingga memperbesar tulisan menargetkannya. A masih mempunyai masalah letak, B masalah kelapangan jalur.
 
-## 79. Sulit
+## 78. Sulit — ID 69854
 
-Dalam pembuatan acara radio sekolah, Nisa menyusun naskah, Rafi membacakannya, dan petugas merekam suara. Naskah baru diputar setelah guru memeriksa isinya. Suara yang terdengar di rekaman menunjukkan pembaca naskah, bukan otomatis orang yang menyusun seluruh informasi di dalamnya.
+Tim kelas menguji tiga letak papan penunjuk di dalam ruang pamer. Tempat A mudah terbaca dari meja masuk, tetapi tidak terlihat dari lorong samping. Tempat B terlihat dari kedua arah, tetapi menutup sebagian jalur kursi roda. Tempat C terlihat dari kedua arah dan tidak menghalangi jalur, tetapi tulisannya terlalu kecil bagi pembaca dari meja masuk. Tim ingin papan terbaca dari dua arah tanpa menghambat pergerakan pengunjung. Mereka dapat memilih letak dan memperbesar tulisan bila diperlukan.
 
-Pendengar berkata, “Suara Rafi terdengar, jadi Rafi pasti menyusun semua informasi.” Apa koreksinya?
+Seorang anggota menulis “C adalah letak terbaik, sehingga tidak perlu diperiksa ulang”. Kalimat pengganti mana menjaga hasil uji dan langkah berikut?
 
-A. Nisa baru dapat dianggap penulis jika suaranya ikut terdengar
-B. Rafi pembaca, sedangkan penyusun naskah yang disebut ialah Nisa
-C. peran pembaca menggantikan semua peran lain setelah rekaman diputar
-D. suara Rafi membuktikan petugas rekaman juga menyusun naskah
+- **A.** B harus dipilih karena papan terlihat, sementara jalur kursi roda tidak berkaitan dengan tujuan.
+- **B.** C memenuhi syarat keterlihatan dan kelapangan jalur, tetapi ukuran tulisan perlu diperbaiki dan keterbacaan diperiksa lagi.
+- **C.** A sudah memenuhi semua kriteria karena tulisan terbaca dari meja masuk.
+- **D.** C harus ditolak selamanya karena tulisan kecil tidak dapat diperbaiki.
 
-**Kunci: B.** Teks memisahkan penulis, pembaca, dan perekam.
+**Kunci: B.** Keterlihatan letak berbeda dari keterbacaan tulisan. C memenuhi dua syarat letak, tetapi belum semua tujuan sampai tulisan diperbesar dan dicoba kembali.
 
-## 80. Sulit
+## 79. Sulit — ID 69856
 
-Dalam pembuatan acara radio sekolah, Nisa menyusun naskah, Rafi membacakannya, dan petugas merekam suara. Naskah baru diputar setelah guru memeriksa isinya. Suara yang terdengar di rekaman menunjukkan pembaca naskah, bukan otomatis orang yang menyusun seluruh informasi di dalamnya.
+Buletin radio sekolah menyiapkan siaran tentang pameran seni. Rani mengumpulkan jadwal dari panitia, lalu Seno menyusun naskah berdasarkan jadwal itu. Dini membacakan naskah di depan mikrofon. Guru menemukan satu jam pembukaan salah ditulis, sehingga Seno memperbaiki naskah sebelum Dini mengulang rekaman bagian itu. Petugas audio menyambung rekaman baru dengan bagian lain yang sudah sesuai. Siaran diputar setelah guru memeriksa versi akhir.
 
-Catatan peran yang paling lengkap dan tepat ialah ...
+Setelah rekaman baru bagian jadwal dibuat, seorang pendengar beranggapan Dini yang membetulkan informasi karena suaranya terdengar. Penjelasan paling lengkap sesuai bacaan ialah ... .
 
-A. guru memeriksa isi sehingga otomatis menjadi penulis dan pembaca naskah
-B. Nisa menulis dan Rafi membaca, sehingga pemeriksaan guru tidak diperlukan
-C. Rafi membaca, petugas menulis, Nisa memeriksa, guru merekam
-D. Nisa menulis, Rafi membaca, petugas merekam, guru memeriksa isi
+- **A.** Dini mengumpulkan jadwal awal, memperbaiki naskah dan menyambung rekaman sendiri.
+- **B.** Seno membetulkan naskah berdasarkan temuan guru, Dini merekam ulang bagian itu, petugas audio menyambungnya.
+- **C.** Rani membetulkan jadwal dan memutar rekaman tanpa pemeriksaan akhir.
+- **D.** Guru membaca naskah ulang, sedangkan Seno hanya menyambung suara.
 
-**Kunci: D.** Catatan pertama mempertahankan setiap peran sesuai informasi bacaan.
+**Kunci: B.** Bacaan memisahkan pemeriksaan guru, revisi naskah oleh Seno, pembacaan ulang oleh Dini, serta penyambungan oleh petugas audio. Suara yang terdengar tidak menunjukkan semua bagian kerja.
 
-## 81. Sulit
+## 80. Sulit — ID 69858
 
-Pengelola ruang alat memberi tanda siap pakai setelah alat diperiksa. Tanda hijau dipasang pada benda yang telah lolos pemeriksaan, sedangkan benda yang menunggu pemeriksaan diletakkan di rak khusus. Benda di rak khusus belum dinyatakan rusak; keadaannya masih perlu ditelusuri sebelum digunakan.
+Buletin radio sekolah menyiapkan siaran tentang pameran seni. Rani mengumpulkan jadwal dari panitia, lalu Seno menyusun naskah berdasarkan jadwal itu. Dini membacakan naskah di depan mikrofon. Guru menemukan satu jam pembukaan salah ditulis, sehingga Seno memperbaiki naskah sebelum Dini mengulang rekaman bagian itu. Petugas audio menyambung rekaman baru dengan bagian lain yang sudah sesuai. Siaran diputar setelah guru memeriksa versi akhir.
 
-Mengapa kalimat “Semua benda di rak khusus rusak” tidak tepat?
+Ringkasan yang mencakup sumber informasi, pembuatan, dan pemeriksaan siaran tanpa menghapus tahap revisi ialah ... .
 
-A. rak khusus hanya menunjukkan pemilik, bukan status yang disebut dalam teks
-B. alat yang belum diperiksa pasti rusak karena belum menerima tanda hijau
-C. rak itu menunjukkan status pemeriksaan, bukan keputusan kerusakan
-D. benda di rak khusus pasti lolos karena sudah dipisahkan dari benda lain
+- **A.** Dini menulis jadwal sendiri lalu merekam seluruh siaran; rekaman pertama langsung diputar.
+- **B.** Rani mengumpulkan jadwal dan Seno menulis naskah, tetapi pemeriksaan guru hanya dilakukan setelah siaran diputar.
+- **C.** Guru mengoreksi jam pembukaan, sehingga seluruh naskah lama tidak boleh digunakan lagi.
+- **D.** Jadwal panitia dikumpulkan Rani dan ditulis Seno; bagian salah diperbaiki serta direkam ulang sebelum versi akhir diperiksa dan diputar.
 
-**Kunci: C.** Belum diperiksa tidak sama dengan sudah dinyatakan rusak.
+**Kunci: D.** Kunci mempertahankan asal jadwal, penulisan, koreksi bagian yang salah, rekaman ulang dan pemeriksaan sebelum pemutaran. Pilihan lain menukar peran, waktu pemeriksaan atau cakupan revisi.
 
-## 82. Sulit
+## 81. Sulit — ID 69860
 
-Pengelola ruang alat memberi tanda siap pakai setelah alat diperiksa. Tanda hijau dipasang pada benda yang telah lolos pemeriksaan, sedangkan benda yang menunggu pemeriksaan diletakkan di rak khusus. Benda di rak khusus belum dinyatakan rusak; keadaannya masih perlu ditelusuri sebelum digunakan.
+Pusat alat kelas menyediakan penggaris, gunting kertas berujung tumpul, dan pensil. Alat dengan tanda hijau sudah diperiksa dan boleh dipakai dengan pendamping sesuai ketentuan. Benda yang tanda hijaunya lepas diletakkan pada rak pemeriksaan. Pada hari Senin, tiga penggaris masuk rak itu karena tanda hilang, bukan karena penggaris terbukti rusak. Setelah petugas memastikan keadaannya baik, dua diberi tanda hijau baru; satu masih menunggu pemeriksaan.
 
-Seseorang memindahkan alat dari rak khusus ke meja tanpa pemeriksaan. Apa yang berubah dan apa yang belum terbukti?
+Seorang murid menyebut “Ketiga penggaris rusak, lalu dua berhasil diperbaiki.” Apa perbaikan laporan berdasarkan sebab masuk rak dan hasil pemeriksaan?
 
-A. alat pasti siap karena kini berada di tempat yang digunakan pemakai
-B. perpindahan ke meja membuktikan petugas telah menyelesaikan pemeriksaan
-C. alat pasti rusak meskipun belum diperiksa karena tempat sebelumnya rak khusus
-D. letaknya berubah, tetapi kesiapan pakainya belum terbukti
+- **A.** Ketiga penggaris terbukti rusak, tetapi dua tidak perlu diperbaiki karena tanda sudah dibuat.
+- **B.** Hanya satu penggaris masuk rak karena dua lain rusak sebelum diperiksa.
+- **C.** Ketiga penggaris kehilangan tanda; dua telah diperiksa baik dan diberi tanda baru, satu belum selesai diperiksa.
+- **D.** Dua penggaris terbukti rusak setelah diperiksa, sedangkan satu penggaris langsung dinyatakan siap.
 
-**Kunci: D.** Perpindahan tempat tidak menggantikan proses pemeriksaan.
+**Kunci: C.** Masuk rak terjadi karena tanda hilang, bukan bukti kerusakan. Pemeriksaan dua menunjukkan keadaan baik, satu masih menunggu; tidak ada laporan perbaikan kerusakan.
 
-## 83. Sulit
+## 82. Sulit — ID 69862
 
-Pada pendataan koleksi kain, petugas menulis asal pembelian dan keterangan pembuat jika tersedia. Kain yang dibeli di sebuah kota belum tentu dibuat di kota tersebut. Untuk menyebut tempat pembuatan, petugas mencari keterangan khusus, bukan hanya melihat lokasi toko tempat kain dibeli.
+Pusat alat kelas menyediakan penggaris, gunting kertas berujung tumpul, dan pensil. Alat dengan tanda hijau sudah diperiksa dan boleh dipakai dengan pendamping sesuai ketentuan. Benda yang tanda hijaunya lepas diletakkan pada rak pemeriksaan. Pada hari Senin, tiga penggaris masuk rak itu karena tanda hilang, bukan karena penggaris terbukti rusak. Setelah petugas memastikan keadaannya baik, dua diberi tanda hijau baru; satu masih menunggu pemeriksaan.
 
-Rani membeli kain di Kota P lalu menulis “dibuat di Kota P”. Kesimpulan itu ...
+Petugas meletakkan penggaris terakhir di meja agar mudah diperiksa, tetapi belum menuntaskan pemeriksaannya. Teman melihatnya di meja dan hendak memakai. Kesimpulan yang tepat dari bacaan ialah ... .
 
-A. belum cukup didukung karena tempat beli belum memastikan tempat pembuatan
-B. dapat dipastikan dari kesamaan nama toko dengan nama kota
-C. dapat dipastikan benar jika kain dibeli langsung di toko tanpa perantara
-D. cukup didukung oleh alamat penjual tanpa informasi tentang pembuat
+- **A.** Benda di meja otomatis boleh dipakai karena bukan lagi di rak khusus.
+- **B.** Benda itu pasti rusak karena tanda lamanya hilang.
+- **C.** Pemeriksaan satu penggaris boleh diwakili tanda hijau pada dua penggaris lain.
+- **D.** Letaknya telah berubah untuk diperiksa, namun belum memperoleh tanda siap pakai sesuai ketentuan.
 
-**Kunci: A.** Lokasi toko tidak otomatis sama dengan tempat karya dibuat.
+**Kunci: D.** Tanda hijau menandai alat yang telah diperiksa. Perpindahan meja belum memenuhi pemeriksaan, dan hasil dua alat lain tidak membuktikan kondisi penggaris terakhir.
 
-## 84. Sulit
+## 83. Sulit — ID 69864
 
-Pada pendataan koleksi kain, petugas menulis asal pembelian dan keterangan pembuat jika tersedia. Kain yang dibeli di sebuah kota belum tentu dibuat di kota tersebut. Untuk menyebut tempat pembuatan, petugas mencari keterangan khusus, bukan hanya melihat lokasi toko tempat kain dibeli.
+Dalam pameran kerajinan, petugas memperlihatkan kain yang dibeli di Kota R. Berdasarkan label pembuatan yang disertakan penjual, kain itu ditenun di Desa P dan diberi motif akhir di Sanggar Q. Petugas menuliskan ketiga lokasi pada bagian berbeda: tempat penenunan, tempat penyelesaian motif, dan tempat pembelian. Keterangan itu membantu pengunjung memahami perjalanan kain sebelum sampai di ruang pamer. Tempat penjualan merupakan salah satu bagian perjalanan, bukan seluruh asal pembuatannya.
 
-Judul paling tepat untuk bacaan ialah ...
+Label sementara berbunyi “Kain dibuat di Kota R, kemudian dibeli di Desa P dan diberi motif di Sanggar Q”. Apa koreksi tepat berdasarkan perjalanan kain yang diterangkan?
 
-A. Menentukan Pembuat Kain Hanya dari Alamat Toko
-B. Asal Pembelian Selalu Menunjukkan Asal Pembuatan
-C. Membedakan Tempat Pembelian dan Tempat Pembuatan Kain
-D. Nama Kota Pembelian Menggantikan Semua Keterangan Koleksi
+- **A.** Kain ditenun di Desa P, diselesaikan motifnya di Sanggar Q, lalu dibeli di Kota R.
+- **B.** Kain ditenun di Sanggar Q, seluruh motif dibuat di Kota R, kemudian dibeli di Desa P.
+- **C.** Kain seluruhnya dibuat di Kota R karena toko berada di sana; Desa P hanya tempat pajangan.
+- **D.** Kain dibeli di Sanggar Q dan diberi motif di Desa P, sedangkan Kota R tempat penenunan.
 
-**Kunci: C.** Judul pertama merangkum perbedaan informasi yang dijelaskan.
+**Kunci: A.** Teks menyatakan tiga lokasi yang berbeda sesuai tahap. Kunci mengikuti penenunan P, motif Q dan pembelian R; lokasi beli bukan lokasi penenunan.
 
-## 85. Sulit
+## 84. Sulit — ID 69866
 
-Di kebun sekolah, hasil panen dibagi menjadi tiga catatan: dipetik, layak dibagikan, dan masih perlu dipilah. Catatan pertama memuat semua hasil yang dibawa dari kebun. Catatan kedua hanya memuat hasil yang sudah diperiksa. Perbedaan jumlah kedua catatan tidak langsung berarti ada hasil panen yang hilang.
+Dalam pameran kerajinan, petugas memperlihatkan kain yang dibeli di Kota R. Berdasarkan label pembuatan yang disertakan penjual, kain itu ditenun di Desa P dan diberi motif akhir di Sanggar Q. Petugas menuliskan ketiga lokasi pada bagian berbeda: tempat penenunan, tempat penyelesaian motif, dan tempat pembelian. Keterangan itu membantu pengunjung memahami perjalanan kain sebelum sampai di ruang pamer. Tempat penjualan merupakan salah satu bagian perjalanan, bukan seluruh asal pembuatannya.
 
-Mengapa jumlah dipetik dapat lebih besar daripada jumlah layak dibagikan tanpa ada yang hilang?
+Judul yang paling tepat untuk membantu pembaca melihat keterkaitan tiga tempat adalah ... .
 
-A. sebagian hasil mungkin masih menunggu pemilahan atau pemeriksaan
-B. selisih jumlah selalu menunjukkan petugas tidak mencatat panen
-C. semua hasil yang dipetik pasti langsung memenuhi syarat dibagikan
-D. catatan layak dibagikan harus memuat semua hasil yang belum diperiksa
+- **A.** Kota R sebagai Satu-satunya Asal Seluruh Karya Kain
+- **B.** Perbandingan Harga Toko Kain di Desa P dan Kota R
+- **C.** Perjalanan Kain: dari Penenunan dan Penyelesaian Motif hingga Pembelian
+- **D.** Daftar Nama Pengrajin Semua Kain dalam Pameran
 
-**Kunci: A.** Perbedaan tahap proses dapat menjelaskan selisih jumlah.
+**Kunci: C.** Teks berfokus pada perjalanan kain melalui beberapa tahap dan tempat berbeda. Tidak ada informasi harga atau daftar semua pengrajin, sehingga judul harus mencakup tahap-tahap yang memang disebut.
 
-## 86. Sulit
+## 85. Sulit — ID 69868
 
-Di kebun sekolah, hasil panen dibagi menjadi tiga catatan: dipetik, layak dibagikan, dan masih perlu dipilah. Catatan pertama memuat semua hasil yang dibawa dari kebun. Catatan kedua hanya memuat hasil yang sudah diperiksa. Perbedaan jumlah kedua catatan tidak langsung berarti ada hasil panen yang hilang.
+Kelas menyediakan dua kotak untuk kertas yang akan digunakan kembali. Kotak A berisi lembar yang salah satu sisinya masih kosong, sedangkan kotak B berisi potongan kecil yang dapat dipakai membuat kolase. Pada awal pekan, kelompok menerima 30 lembar. Setelah dipilah, 18 dapat masuk kotak A dan 7 masuk kotak B. Lima lembar lainnya terlalu basah dan dipisahkan untuk diperiksa petugas. Kelompok mencatat ketiga hasil pemilahan agar jumlah awal dapat dibandingkan dengan hasilnya.
 
-Laporan yang paling hati-hati terhadap selisih kedua catatan ialah ...
+Sebuah laporan menyebut “Lima dari 30 lembar hilang karena kotak A dan B hanya berisi 25.” Bagaimana menggunakan tiga hasil pemilahan untuk membetulkannya?
 
-A. langsung menyebut selisih sebagai kehilangan karena dua angka berbeda
-B. periksa hasil yang masih dipilah dan catatan proses sebelum menyimpulkan kehilangan
-C. mengubah jumlah dipetik agar sama tanpa menelusuri tahap pemeriksaan
-D. menyamakan semua hasil yang belum dipilah dengan hasil rusak pasti
+- **A.** 18 masuk A, 7 masuk B, 5 dipisahkan karena basah; ketiganya berjumlah 30, sehingga belum ada dasar menyebut lima hilang.
+- **B.** Lima hilang karena hanya dua kotak yang boleh dianggap tempat penyimpanan dalam semua keadaan.
+- **C.** Seluruh 30 lembar sudah siap digunakan ulang karena semua tercatat.
+- **D.** Jumlah yang masuk A dan B seharusnya 30; hapus catatan lembar basah agar laporan sama.
 
-**Kunci: B.** Teks memberi kemungkinan tahap yang belum selesai sehingga perlu penelusuran, bukan tuduhan.
+**Kunci: A.** Catatan awal memuat seluruh 30 lembar. Dua kotak menampung 25 dan lima lainnya masih dipisahkan. Seluruh jumlah dapat dijelaskan, tetapi kesiapan lembar basah belum ditetapkan.
 
-## 87. Sulit
+## 86. Sulit — ID 69870
 
-Kelas menyiapkan pameran gambar dengan dua syarat: karya diberi judul dan pemilik mengizinkan dipajang. Sebagian gambar sudah memiliki judul, tetapi izin pemilik belum ditanyakan. Judul membantu pengunjung memahami karya, sedangkan izin menentukan apakah karya boleh ditampilkan. Kedua keterangan dicatat terpisah.
+Kelas menyediakan dua kotak untuk kertas yang akan digunakan kembali. Kotak A berisi lembar yang salah satu sisinya masih kosong, sedangkan kotak B berisi potongan kecil yang dapat dipakai membuat kolase. Pada awal pekan, kelompok menerima 30 lembar. Setelah dipilah, 18 dapat masuk kotak A dan 7 masuk kotak B. Lima lembar lainnya terlalu basah dan dipisahkan untuk diperiksa petugas. Kelompok mencatat ketiga hasil pemilahan agar jumlah awal dapat dibandingkan dengan hasilnya.
 
-Satu gambar sudah berjudul tetapi izinnya belum ditanyakan. Status yang paling tepat ialah ...
+Petugas kemudian memeriksa lima lembar basah. Dua dapat dimasukkan ke A dan satu ke B, sedangkan dua tetap dipisahkan. Ringkasan akhir yang sesuai dengan jumlah awal adalah ... .
 
-A. izin pasti ada jika pemilik belum menyampaikan penolakan
-B. judul dan izin sama-sama belum ada karena satu syarat belum selesai
-C. judul membuat izin tidak diperlukan karena pengunjung sudah memahami karya
-D. syarat judul terpenuhi, syarat izin belum dipastikan
+- **A.** A 20, B 7, dan tiga masih dipisahkan, total 30.
+- **B.** A 20, B 8, dan dua masih dipisahkan, total 30.
+- **C.** A 18, B 8, dan empat dipisahkan karena pemeriksaan baru tidak mengubah A.
+- **D.** A 20, B 8, dan lima dipisahkan, total 33.
 
-**Kunci: D.** Dua syarat berbeda harus diperiksa terpisah.
+**Kunci: B.** Dua tambahan menaikkan A dari 18 ke 20. Satu menaikkan B dari 7 ke 8. Tiga dari lima dipindah, menyisakan dua. Total tetap 30; hasil baru tidak dihitung lagi bersama catatan lama.
 
-## 88. Sulit
+## 87. Sulit — ID 69872
 
-Kelas menyiapkan pameran gambar dengan dua syarat: karya diberi judul dan pemilik mengizinkan dipajang. Sebagian gambar sudah memiliki judul, tetapi izin pemilik belum ditanyakan. Judul membantu pengunjung memahami karya, sedangkan izin menentukan apakah karya boleh ditampilkan. Kedua keterangan dicatat terpisah.
+Panitia pameran gambar ingin setiap karya diterangkan dengan judul dan nama kelompok pembuat yang sudah disetujui untuk ditampilkan. Mereka menerima enam karya dari kelompok P dan empat dari Q. Semua karya telah diberi judul. Pemilik dua karya dari P meminta kedua karya itu tidak dipajang; satu karya Q masih menunggu persetujuan. Tujuh karya lainnya sudah memperoleh persetujuan. Panitia menyiapkan daftar akhir berdasarkan karya yang judulnya lengkap dan persetujuannya sudah diterima, bukan sekadar jumlah karya yang terkumpul.
 
-Kalimat mana merangkum paragraf tanpa menghilangkan salah satu syarat?
+Pada sore hari, pemilik karya Q yang masih menunggu akhirnya menyetujui pajangan. Dua karya P tetap tidak disetujui. Pengumuman mana sesuai perubahan tersebut?
 
-A. pameran memerlukan judul yang jelas sehingga semua gambar berjudul langsung dipajang
-B. izin cukup diberikan untuk semua gambar sekaligus oleh pembuat judul
-C. pameran menyiapkan judul dan persetujuan pemilik sebelum memajang karya
-D. pemilik yang belum menjawab dianggap memberi izin agar persiapan cepat
+- **A.** Sepuluh karya dapat dipajang karena semuanya telah diberi judul.
+- **B.** Tujuh karya dapat dipajang; persetujuan baru Q tidak mengubah daftar akhir.
+- **C.** Delapan karya dapat dipajang: enam dari P dan dua dari Q.
+- **D.** Delapan karya dapat dipajang: empat dari P dan empat dari Q; dua karya P tidak dipajang.
 
-**Kunci: C.** Ringkasan harus mempertahankan syarat judul dan izin sekaligus.
+**Kunci: D.** P mempunyai enam karya, tetapi dua tetap tidak diizinkan, sehingga empat. Semua empat karya Q kini disetujui. Judul telah lengkap sejak awal. Delapan karya memenuhi kedua syarat.
 
-## 89. Sulit
+## 88. Sulit — ID 69874
 
-Laporan perbaikan buku memisahkan pekerjaan sampul dan halaman. Sampul sebuah buku sudah direkatkan, tetapi dua halaman masih perlu dipasang kembali. Buku itu belum masuk rak peminjaman. Petugas menyatakan buku siap dipinjam setelah semua perbaikan selesai dan hasilnya diperiksa.
+Panitia pameran gambar ingin setiap karya diterangkan dengan judul dan nama kelompok pembuat yang sudah disetujui untuk ditampilkan. Mereka menerima enam karya dari kelompok P dan empat dari Q. Semua karya telah diberi judul. Pemilik dua karya dari P meminta kedua karya itu tidak dipajang; satu karya Q masih menunggu persetujuan. Tujuh karya lainnya sudah memperoleh persetujuan. Panitia menyiapkan daftar akhir berdasarkan karya yang judulnya lengkap dan persetujuannya sudah diterima, bukan sekadar jumlah karya yang terkumpul.
 
-Mengapa buku belum masuk rak peminjaman meskipun sampulnya rapi?
+Ringkasan mana membedakan karya yang diterima dan karya yang telah memenuhi seluruh syarat sebelum ada persetujuan tambahan?
 
-A. buku yang belum berada di rak selalu berarti belum diperbaiki sama sekali
-B. pemeriksaan akhir hanya diperlukan untuk buku yang sampulnya belum direkatkan
-C. perbaikan halaman dan pemeriksaan akhir belum selesai
-D. sampul rapi membuktikan halaman pasti sudah terpasang tanpa pemeriksaan
+- **A.** Sepuluh karya telah disetujui karena penyiapan judul selesai; tiga hanya belum diterima panitia.
+- **B.** Tujuh karya telah diterima, sedangkan tiga karya tidak dapat disebut karya pameran sama sekali.
+- **C.** Dari sepuluh karya berjudul, tujuh telah disetujui untuk dipajang; dua ditolak pemilik dan satu masih menunggu.
+- **D.** Semua karya P tidak boleh dipajang, tetapi seluruh karya Q pasti mendapat izin.
 
-**Kunci: C.** Kesiapan buku memerlukan seluruh perbaikan dan pemeriksaan akhir, bukan sampul saja.
+**Kunci: C.** Bacaan awal menyebut sepuluh karya terkumpul, semua berjudul, dua P tidak diizinkan dan satu Q belum mendapat jawaban. Tujuh memenuhi kedua ketentuan. Jumlah terkumpul tidak sama dengan siap dipajang.
 
-## 90. Sulit
+## 89. Sulit — ID 69876
 
-Laporan perbaikan buku memisahkan pekerjaan sampul dan halaman. Sampul sebuah buku sudah direkatkan, tetapi dua halaman masih perlu dipasang kembali. Buku itu belum masuk rak peminjaman. Petugas menyatakan buku siap dipinjam setelah semua perbaikan selesai dan hasilnya diperiksa.
+Bengkel kecil perpustakaan menerima satu buku dengan sampul lepas dan dua halaman yang terpisah. Petugas A merekatkan sampul, lalu petugas B memasang kembali kedua halaman sesuai urutan. Sebelum masuk rak peminjaman, petugas C harus memeriksa apakah seluruh halaman hadir dan sampul melekat baik. Pada laporan Selasa, pekerjaan A dan B sudah selesai, tetapi pemeriksaan C dijadwalkan Rabu. Laporan menyebut buku telah diperbaiki, namun belum dinyatakan siap dipinjam.
 
-Tanggapan paling tepat terhadap kalimat “Buku itu sudah selesai karena sampulnya direkatkan” ialah ...
+Pada Selasa, pembaca melihat buku yang sudah memiliki sampul rapi dan kedua halaman terpasang. Ia ingin meminjam pada hari yang sama. Penjelasan petugas sesuai laporan ialah ... .
 
-A. benar jika sampul terlihat rapi meskipun dua halaman masih lepas
-B. benar karena pemeriksaan halaman boleh diwakili hasil pemeriksaan sampul
-C. salah karena seluruh buku harus disebut belum pernah dikerjakan meski sampul selesai
-D. satu bagian selesai, tetapi keadaan halaman dan pemeriksaan akhir masih perlu diperhatikan
+- **A.** Buku belum pernah diperbaiki karena pemeriksaan belum dilakukan.
+- **B.** Buku langsung siap karena sampul dan halaman selesai, sehingga C tidak perlu memeriksa.
+- **C.** Perbaikan fisik telah selesai, tetapi buku masih perlu pemeriksaan C yang dijadwalkan Rabu sebelum dinyatakan siap dipinjam.
+- **D.** Pemeriksaan C dilakukan Selasa sebelum petugas A mulai merekatkan sampul.
 
-**Kunci: D.** Simpulan tidak boleh mengubah selesai sebagian menjadi selesai seluruhnya.
+**Kunci: C.** Bacaan memisahkan hasil perbaikan A/B dari penetapan siap pinjam setelah pemeriksaan C. Kesiapan belum dinyatakan pada hari Selasa.
 
-## 91. Sulit
+## 90. Sulit — ID 69878
 
+Bengkel kecil perpustakaan menerima satu buku dengan sampul lepas dan dua halaman yang terpisah. Petugas A merekatkan sampul, lalu petugas B memasang kembali kedua halaman sesuai urutan. Sebelum masuk rak peminjaman, petugas C harus memeriksa apakah seluruh halaman hadir dan sampul melekat baik. Pada laporan Selasa, pekerjaan A dan B sudah selesai, tetapi pemeriksaan C dijadwalkan Rabu. Laporan menyebut buku telah diperbaiki, namun belum dinyatakan siap dipinjam.
 
+Editor ingin menambahkan satu kalimat setelah laporan Selasa: hubungan apa antara perbaikan dan pemeriksaan harus dijaga?
 
-![Ilustrasi soal](gambar/bayangan-kartu.png)
+- **A.** Pemeriksaan akhir membuat perbaikan sebelumnya tidak pernah terjadi.
+- **B.** Sampul yang rapi selalu membuktikan seluruh halaman lengkap dan tidak perlu diperiksa.
+- **C.** Karena pemeriksaan dilakukan Rabu, petugas A dan B baru mulai bekerja pada Rabu.
+- **D.** Pemeriksaan akhir diperlukan untuk memastikan hasil perbaikan benar sebelum buku dikembalikan ke rak.
 
+**Kunci: D.** Kunci menjelaskan fungsi pemeriksaan setelah dua jenis perbaikan; tidak menghapus pekerjaan yang sudah selesai atau menganggap tampilan sampul cukup membuktikan kelengkapan.
 
-Cahaya dari satu lampu mengenai kartu tebal di depan dinding. Kartu menghalangi sebagian cahaya sehingga terbentuk bayangan pada dinding. Ketika kartu dipindahkan, letak atau ukuran bayangannya dapat berubah. Bayangan bukan gambar yang dicetak pada kartu, melainkan bagian dinding yang tidak menerima cahaya secara langsung karena terhalang kartu.
+## 91. Sulit — ID 69880
 
-Penjelasan mana menghubungkan penyebab dan hasil paling tepat?
+Pada percobaan dalam gambar, lampu menerangi dinding dan kartu tebal berada di antara keduanya. Kartu menghalangi sebagian cahaya, sehingga daerah di belakang kartu lebih gelap daripada bagian dinding yang menerima cahaya langsung. Kelompok mencoba menggeser kartu dan melihat letak atau ukuran bayangan berubah. Ketika kartu diambil dari jalur cahaya, bayangan kartu tidak lagi terlihat. Hasil pengamatan memusatkan perhatian pada hubungan lampu, penghalang, dan bayangan, bukan pada warna kartu.
 
-A. kartu menghalangi cahaya ke sebagian dinding sehingga bagian itu tampak sebagai bayangan
-B. cahaya melewati kartu tanpa terhalang sehingga bayangan merupakan salinan cetak
-C. perpindahan kartu membuktikan dinding menghasilkan cahaya sendiri
-D. kartu mengubah semua cahaya lampu menjadi gambar yang sudah ada di permukaannya
 
-**Kunci: A.** Hubungan sebab-akibat dalam bacaan dimulai dari cahaya yang dihalangi kartu.
+![Kartu pengalaman](gambar/bayangan-kartu.png)
 
-## 92. Sulit
 
 
+Apabila seseorang mengira bayangan adalah gambar yang sudah tercetak pada dinding, hasil pengamatan mana paling kuat dari bacaan untuk menilai dugaan itu?
 
-![Ilustrasi soal](gambar/bayangan-kartu.png)
+- **A.** Bayangan kartu berubah ketika kartu digeser dan tidak tampak lagi ketika kartu diambil dari jalur cahaya.
+- **B.** Lampu berada di sebelah kiri pada ilustrasi, sementara dinding berada di kanan.
+- **C.** Kartu mempunyai warna tertentu, sehingga warna dinding pasti sama.
+- **D.** Dinding diterangi lampu selama kegiatan; ini membuktikan gambar cetak selalu berpindah.
 
+**Kunci: A.** Perubahan bayangan mengikuti posisi penghalang serta hilang ketika penghalang diambil. Hal itu mendukung hubungan cahaya terhalang, bukan gambar yang tetap dicetak di dinding.
 
-Cahaya dari satu lampu mengenai kartu tebal di depan dinding. Kartu menghalangi sebagian cahaya sehingga terbentuk bayangan pada dinding. Ketika kartu dipindahkan, letak atau ukuran bayangannya dapat berubah. Bayangan bukan gambar yang dicetak pada kartu, melainkan bagian dinding yang tidak menerima cahaya secara langsung karena terhalang kartu.
+## 92. Sulit — ID 69882
 
-Jika paragraf diringkas menjadi dua kalimat, pasangan mana mempertahankan pokok isi dan penjelas penting?
+Pada percobaan dalam gambar, lampu menerangi dinding dan kartu tebal berada di antara keduanya. Kartu menghalangi sebagian cahaya, sehingga daerah di belakang kartu lebih gelap daripada bagian dinding yang menerima cahaya langsung. Kelompok mencoba menggeser kartu dan melihat letak atau ukuran bayangan berubah. Ketika kartu diambil dari jalur cahaya, bayangan kartu tidak lagi terlihat. Hasil pengamatan memusatkan perhatian pada hubungan lampu, penghalang, dan bayangan, bukan pada warna kartu.
 
-A. Kartu mencetak gambar pada dinding. Lampu hanya memperjelas gambar cetakan itu.
-B. Bayangan muncul ketika kartu menghalangi cahaya lampu ke dinding. Pemindahan kartu dapat mengubah bayangannya.
-C. Bayangan muncul pada dinding. Karena itu pemindahan kartu pasti membuat ukuran selalu sama.
-D. Kartu menghalangi cahaya. Semua benda yang dipindah selalu menghasilkan bentuk bayangan identik.
 
-**Kunci: B.** Pasangan pertama memuat cara terbentuk dan kemungkinan perubahan bayangan tanpa mengubah hubungan penyebabnya.
+![Kartu pengalaman](gambar/bayangan-kartu.png)
 
-## 93. Sulit
 
-Benih kacang ditanam pada kapas lembap agar mudah diamati. Air diberikan secukupnya sehingga kapas tetap lembap dan tidak tergenang. Setelah kecambah tumbuh, pengamat mencatat perubahan akar dan batang dari hari ke hari. Catatan dipakai untuk melihat urutan pertumbuhan, bukan hanya membandingkan tinggi pada satu hari.
 
-Judul yang paling mewakili kegiatan sekaligus tujuannya ialah ...
+Ringkasan dua kalimat yang menjaga penyebab bayangan dan hasil ketika penghalang diubah adalah ... .
 
-A. Memilih Kecambah Tertinggi Hanya dari Satu Hari
-B. Membuat Kecambah Tidak Berubah dengan Kapas
-C. Mengamati Urutan Pertumbuhan Kecambah pada Kapas Lembap
-D. Menentukan Urutan Pertumbuhan dari Tinggi Akhir Saja
+- **A.** Lampu menerangi dinding sehingga kartu mencetak gambar pada dinding. Menggeser kartu membuat gambar asli tetap pada tempatnya.
+- **B.** Kartu tebal menghalangi sebagian cahaya ke dinding sehingga terbentuk bagian lebih gelap. Menggeser atau mengambil kartu dapat mengubah atau menghilangkan bayangan kartu.
+- **C.** Bayangan terjadi karena dinding menghalangi cahaya menuju kartu. Mengambil kartu tidak dapat mengubah bayangan karena dinding tetap sama.
+- **D.** Kartu berada di dekat lampu sehingga bayangan terbentuk; setiap perpindahan kartu pasti hanya mengubah warna, tidak letak atau ukuran.
 
-**Kunci: C.** Judul pertama mencakup objek, kondisi pengamatan, serta urutan pertumbuhan yang menjadi tujuan.
+**Kunci: B.** Kunci mempertahankan sebab cahaya langsung terhalang dan perubahan yang diamati saat kartu digeser atau diambil. Tidak menyatakan setiap perpindahan selalu mengubah satu sifat saja.
 
-## 94. Sulit
+## 93. Sulit — ID 69884
 
-Benih kacang ditanam pada kapas lembap agar mudah diamati. Air diberikan secukupnya sehingga kapas tetap lembap dan tidak tergenang. Setelah kecambah tumbuh, pengamat mencatat perubahan akar dan batang dari hari ke hari. Catatan dipakai untuk melihat urutan pertumbuhan, bukan hanya membandingkan tinggi pada satu hari.
+Kelompok membaca laporan pengamatan benih kacang selama beberapa hari. Hari pertama, belum tampak perubahan besar. Hari ketiga, akar kecil terlihat; hari kelima, batang mulai tampak. Pengamat mencatat ciri yang terlihat pada waktu berbeda dan menggambar keadaan setiap hari. Pada akhir kegiatan, tinggi kecambah juga dicatat. Gambar dan catatan harian membantu pembaca mengetahui urutan perubahan, sedangkan ukuran terakhir hanya menggambarkan keadaan pada waktu pengukuran terakhir.
 
-Ringkasan “Benih diberi air, lalu pengamat memilih satu tinggi pada satu hari” menghilangkan unsur penting berupa ...
+Manakah judul paling sesuai untuk laporan yang menjelaskan ciri kecambah pada hari pertama, ketiga, kelima, serta alasan mencatat tiap hari?
 
-A. pencatatan perubahan akar dan batang dari hari ke hari untuk melihat urutan
-B. kesimpulan bahwa seluruh kecambah pasti sama tinggi pada hari yang sama
-C. perintah memilih satu kecambah tanpa melihat perubahan akar dan batang
-D. pembatasan bahwa kapas tidak boleh diamati saat lembap
+- **A.** Menentukan Semua Kecambah Tertinggi dari Satu Pengukuran
+- **B.** Membuktikan Setiap Benih Pasti Tumbuh pada Hari Ketiga
+- **C.** Mengikuti Urutan Perubahan Kecambah melalui Catatan Harian
+- **D.** Menjelaskan Perbedaan Tinggi dari Gambar Terakhir Saja
 
-**Kunci: A.** Unsur yang hilang justru proses pencatatan berurutan yang ditekankan bacaan.
+**Kunci: C.** Laporan menjelaskan ciri yang tampak pada waktu berbeda dan fungsi catatan untuk urutan. Tidak mengklaim seluruh benih dunia mengikuti waktu yang sama atau hanya mengukur tinggi.
 
-## 95. Sulit
+## 94. Sulit — ID 69886
 
-Kertas anyaman dibuat dari dua kelompok pita. Pita pertama disusun berjajar, sedangkan pita kedua diselipkan bergantian di atas dan di bawahnya. Pergantian itu membentuk jalinan. Jika satu jalur selalu berada di atas tanpa diselipkan ke bawah, jalur itu belum mengikuti pola selang-seling yang sama.
+Kelompok membaca laporan pengamatan benih kacang selama beberapa hari. Hari pertama, belum tampak perubahan besar. Hari ketiga, akar kecil terlihat; hari kelima, batang mulai tampak. Pengamat mencatat ciri yang terlihat pada waktu berbeda dan menggambar keadaan setiap hari. Pada akhir kegiatan, tinggi kecambah juga dicatat. Gambar dan catatan harian membantu pembaca mengetahui urutan perubahan, sedangkan ukuran terakhir hanya menggambarkan keadaan pada waktu pengukuran terakhir.
 
-Seorang pembaca merangkum “Kedua kelompok pita cukup ditumpuk agar pola benar.” Mengapa ringkasannya kurang tepat?
+Kelompok lain memiliki tinggi kecambah akhir yang sama, tetapi hanya mencatat tinggi saat kegiatan selesai. Mereka mengklaim urutan perubahan kedua kelompok juga sama. Data apa yang masih harus diperoleh untuk memeriksa klaim itu?
 
-A. ia belum menetapkan ukuran pita, padahal ukuran satu-satunya pokok bacaan
-B. ia menyebut dua kelompok pita meskipun anyaman cukup memakai satu jalur saja
-C. ia seharusnya menyimpulkan warna pita otomatis menentukan semua letak selipan
-D. ia menghilangkan pergantian atas-bawah yang membentuk pola
+- **A.** Catatan waktu kemunculan ciri, misalnya akar dan batang, pada beberapa hari pengamatan kelompok lain.
+- **B.** Tinggi akhir yang sama dicatat dua kali tanpa informasi hari lain.
+- **C.** Jenis warna penggaris yang dipakai saat mengukur tinggi terakhir.
+- **D.** Jumlah halaman laporan saja, selama sama panjang dengan laporan pertama.
 
-**Kunci: D.** Menumpuk saja berbeda dari menyelipkan pita secara selang-seling.
+**Kunci: A.** Satu tinggi akhir belum menunjukkan kapan akar dan batang terlihat. Catatan pada beberapa waktu yang sebanding diperlukan untuk menilai urutan perubahan, bukan mengulang pengukuran akhir.
 
-## 96. Sulit
+## 95. Sulit — ID 69888
 
-Kertas anyaman dibuat dari dua kelompok pita. Pita pertama disusun berjajar, sedangkan pita kedua diselipkan bergantian di atas dan di bawahnya. Pergantian itu membentuk jalinan. Jika satu jalur selalu berada di atas tanpa diselipkan ke bawah, jalur itu belum mengikuti pola selang-seling yang sama.
+Anyaman pada karya sekolah tersusun dari pita-pita kertas. Pita dasar diletakkan sejajar, sedangkan pita selipan masuk bergantian melalui bagian atas dan bawah pita dasar. Pada baris selipan berikutnya, posisi awal dibuat berlawanan dari baris sebelumnya agar jalinan berselang-seling. Kelompok membandingkan dua contoh: pada contoh pertama terdapat pergantian atas-bawah, pada contoh kedua satu pita hanya menumpang di atas permukaan. Contoh kedua perlu diperbaiki karena belum membentuk pola jalinan yang sama.
 
-Teks akan diberi satu kalimat penutup yang masih sesuai. Pilihan terbaik ialah ...
 
-A. Jalur yang belum berpindah ke bawah tidak perlu diperhatikan jika hasilnya rapi.
-B. Selama pita berjajar, seluruh jalur di atas sudah dianggap selang-seling.
-C. Pemeriksaan jalur selipan membantu menemukan bagian yang belum mengikuti pergantian pola.
-D. Pemeriksaan warna cukup menggantikan pemeriksaan pergantian atas-bawah.
+![Kartu pengalaman](gambar/revisi-indonesia4-informasi-095-v1.png)
 
-**Kunci: C.** Kalimat pertama mengikuti penjelasan tentang jalur yang menyimpang dari pola.
 
-## 97. Sulit
 
-Mata air adalah tempat air tanah keluar ke permukaan. Dari tempat itu, air dapat mengalir ke saluran atau sungai. Kata mata pada istilah mata air tidak menyebut anggota tubuh. Dalam teks tentang lingkungan, pembaca perlu memahami istilah sebagai satu kesatuan agar tidak salah menafsirkan informasi.
+Pita dasar terdiri dari empat jalur sejajar. Baris selipan pertama memakai urutan atas–bawah–atas–bawah. Berdasarkan penjelasan baris berikutnya, urutan baris kedua seharusnya ... .
 
-Pembaca menyebut paragraf ini terutama tentang cara kerja mata manusia. Bukti terkuat yang membantahnya ialah ...
+- **A.** atas–bawah–atas–bawah
+- **B.** atas–atas–bawah–bawah
+- **C.** bawah–bawah–atas–atas
+- **D.** bawah–atas–bawah–atas
 
-A. penyebutan sungai membuat semua kalimat otomatis membahas mata manusia
-B. arti kata mata selalu tetap meskipun bergabung menjadi istilah berbeda
-C. kalimat awal mendefinisikan tempat keluarnya air tanah dan kalimat berikut menjelaskan alirannya
-D. kata mata pada judul lebih kuat daripada penjelasan khusus pada kalimat pertama
+**Kunci: D.** Teks menyatakan posisi awal baris berikutnya berlawanan, dengan pergantian posisi tetap berlangsung. Karena baris pertama mulai atas, baris kedua mulai bawah dan bergantian hingga jalur keempat.
 
-**Kunci: C.** Definisi dan penjelas awal menunjukkan topik sumber air, bukan organ penglihatan.
+## 96. Sulit — ID 69890
 
-## 98. Sulit
+Anyaman pada karya sekolah tersusun dari pita-pita kertas. Pita dasar diletakkan sejajar, sedangkan pita selipan masuk bergantian melalui bagian atas dan bawah pita dasar. Pada baris selipan berikutnya, posisi awal dibuat berlawanan dari baris sebelumnya agar jalinan berselang-seling. Kelompok membandingkan dua contoh: pada contoh pertama terdapat pergantian atas-bawah, pada contoh kedua satu pita hanya menumpang di atas permukaan. Contoh kedua perlu diperbaiki karena belum membentuk pola jalinan yang sama.
 
-Mata air adalah tempat air tanah keluar ke permukaan. Dari tempat itu, air dapat mengalir ke saluran atau sungai. Kata mata pada istilah mata air tidak menyebut anggota tubuh. Dalam teks tentang lingkungan, pembaca perlu memahami istilah sebagai satu kesatuan agar tidak salah menafsirkan informasi.
+Ringkasan “Setiap pita yang saling bersentuhan sudah membentuk anyaman sesuai petunjuk” menghilangkan kriteria penting apa?
 
-Judul yang paling tepat menghubungkan contoh dan pesan paragraf ialah ...
+- **A.** Pita yang bersentuhan harus memiliki warna sama karena warna menentukan pola selipan.
+- **B.** Pita dasar wajib digulung dahulu agar setiap baris selalu dimulai dari atas.
+- **C.** Pita selipan harus bergantian melalui atas dan bawah, dengan awal baris berikut berlawanan; bersentuhan saja belum cukup.
+- **D.** Pola jalinan dinilai semata dari banyaknya pita, bukan posisinya terhadap jalur dasar.
 
-A. Memahami Istilah Mata Air dalam Bacaan Lingkungan
-B. Hubungan Semua Sungai dengan Mata Manusia
-C. Mata sebagai Anggota Tubuh dalam Setiap Istilah
-D. Mengartikan Mata Air dengan Memisahkan Dua Katanya
+**Kunci: C.** Contoh kedua dalam bacaan menyentuh permukaan tetapi tidak mengikuti pergantian pola. Kunci menjaga dua aturan pola yang dijelaskan, bukan menambah persyaratan warna atau jumlah.
 
-**Kunci: A.** Judul pertama menyatukan istilah yang dijelaskan dan pentingnya konteks dalam membaca.
+## 97. Sulit — ID 69892
 
-## 99. Sulit
+Sumber air dapat dibahas dengan istilah yang mempunyai arti khusus. Mata air, misalnya, adalah tempat air tanah keluar ke permukaan. Air dari tempat tersebut dapat mengalir menuju saluran atau sungai. Istilah mata air dipahami sebagai satu kesatuan, bukan sebagai mata manusia yang mengandung air. Dalam kamus, pembaca dapat mencari istilah utuh dan membandingkan definisinya dengan konteks paragraf. Cara itu membantu memahami bacaan lingkungan tanpa menebak arti dari satu kata saja.
 
-Dalam teks tentang penyerbukan, serbuk sari dijelaskan berpindah ke kepala putik. Pada berbagai tumbuhan, perpindahan dapat dibantu angin atau hewan. Lebah dan kupu-kupu dapat membawa serbuk sari ketika mengunjungi bunga. Karena cara perpindahannya beragam, satu contoh bantuan lebah tidak berarti semua tumbuhan hanya bergantung pada lebah.
+Seorang pembaca mengambil makna kata “mata” dari bacaan lain tentang organ penglihatan, lalu mengartikan mata air sebagai bagian mata manusia. Bukti dari paragraf mana paling kuat mengoreksinya?
 
-Ringkasan mana menjaga hubungan gagasan umum dan contoh?
+- **A.** Paragraf menyebut kamus, sehingga semua kata harus memiliki satu arti yang sama dalam berbagai bacaan.
+- **B.** Kata air memiliki arti cairan, sehingga kata mata selalu berarti organ penglihatan saat keduanya digabung.
+- **C.** Definisi istilah utuh menyebut tempat keluarnya air tanah, dan kalimat berikut menjelaskan alirannya ke saluran atau sungai.
+- **D.** Judul menyebut istilah, tetapi isi paragraf tidak perlu dipakai menentukan arti.
 
-A. Penyerbukan memindahkan serbuk sari ke kepala putik dengan bantuan yang beragam; lebah dan kupu-kupu merupakan contoh bantuan hewan.
-B. Serbuk sari berpindah ke kepala putik hanya jika lebah dan kupu-kupu datang bersama.
-C. Penyerbukan adalah bantuan hewan, sehingga angin tidak termasuk penjelasan.
-D. Lebah dan kupu-kupu merupakan daftar lengkap semua bantuan pada setiap tumbuhan.
+**Kunci: C.** Dua kalimat tentang air tanah dan aliran memberi makna khusus istilah dalam lingkungan. Kata terpisah dapat berbeda arti ketika menjadi satu istilah, sehingga tafsiran harus memakai konteks.
 
-**Kunci: A.** Ringkasan pertama mempertahankan proses, keragaman bantuan, dan kedudukan contoh.
+## 98. Sulit — ID 69894
 
-## 100. Sulit
+Sumber air dapat dibahas dengan istilah yang mempunyai arti khusus. Mata air, misalnya, adalah tempat air tanah keluar ke permukaan. Air dari tempat tersebut dapat mengalir menuju saluran atau sungai. Istilah mata air dipahami sebagai satu kesatuan, bukan sebagai mata manusia yang mengandung air. Dalam kamus, pembaca dapat mencari istilah utuh dan membandingkan definisinya dengan konteks paragraf. Cara itu membantu memahami bacaan lingkungan tanpa menebak arti dari satu kata saja.
 
-Dalam teks tentang penyerbukan, serbuk sari dijelaskan berpindah ke kepala putik. Pada berbagai tumbuhan, perpindahan dapat dibantu angin atau hewan. Lebah dan kupu-kupu dapat membawa serbuk sari ketika mengunjungi bunga. Karena cara perpindahannya beragam, satu contoh bantuan lebah tidak berarti semua tumbuhan hanya bergantung pada lebah.
+Judul yang paling menangkap dua hal dalam paragraf, yaitu contoh istilah dan cara pembaca memahaminya, adalah ... .
 
-Kalimat “Lebah membantu penyerbukan, jadi tanpa lebah seluruh tumbuhan pasti tidak dapat diserbuki” perlu diperbaiki karena ...
+- **A.** Mata Air sebagai Contoh Memahami Istilah Lingkungan Berdasarkan Konteks
+- **B.** Cara Mencari Semua Sungai dalam Peta Lingkungan
+- **C.** Organ Penglihatan dan Artinya dalam Setiap Kata Majemuk
+- **D.** Arah Aliran Air dari Semua Saluran ke Satu Sungai
 
-A. contoh lebah lebih dahulu disebut sehingga otomatis menggantikan bantuan lainnya
-B. contoh satu jenis bantuan diubah menjadi satu-satunya cara bagi seluruh tumbuhan
-C. daftar contoh hewan sudah mencakup semua kemungkinan bantuan pada semua tumbuhan
-D. penyebutan angin hanya boleh dianggap penjelas cara lebah terbang, bukan bantuan penyerbukan
+**Kunci: A.** Paragraf memberi definisi mata air kemudian mengajarkan mencari istilah utuh dan mencocokkan dengan konteks. Judul kunci menghubungkan contoh dengan cara memahami istilah, bukan hanya mengambil satu rincian aliran.
 
-**Kunci: B.** Bacaan menyebut bantuan yang beragam sehingga satu contoh tidak membenarkan klaim menyeluruh.
+## 99. Sulit — ID 69896
+
+Penyerbukan adalah perpindahan serbuk sari ke kepala putik pada tumbuhan berbunga. Cara perpindahannya dapat berbeda antara jenis tumbuhan. Angin dapat membantu membawa serbuk sari, sementara hewan seperti lebah atau kupu-kupu juga dapat membawa serbuk sari saat mengunjungi bunga. Kedua contoh hewan itu tidak mencakup semua kemungkinan. Dalam bacaan ini, contoh angin dan hewan digunakan untuk menjelaskan bahwa penyerbukan dapat berlangsung melalui beragam cara, bukan untuk menyatakan keberhasilan satu cara pada seluruh tumbuhan.
+
+Ringkasan satu kalimat yang tepat dan tidak mengubah contoh menjadi aturan tunggal adalah ... .
+
+- **A.** Pada tumbuhan berbunga, penyerbukan memindahkan serbuk sari ke kepala putik melalui cara yang beragam, antara lain terbantu angin, lebah, atau kupu-kupu.
+- **B.** Pada tumbuhan berbunga, penyerbukan hanya terjadi ketika angin membawa lebah dan kupu-kupu bersama-sama.
+- **C.** Penyerbukan terjadi bila lebah dan kupu-kupu selalu mengunjungi seluruh bunga, sedangkan angin hanya membantu hewan terbang.
+- **D.** Penyerbukan merupakan proses yang tidak berhubungan dengan serbuk sari; angin dan hewan hanyalah contoh lingkungan tumbuhan.
+
+**Kunci: A.** Kunci menjaga definisi proses, keragaman bantuan, dan status lebah/kupu-kupu sebagai contoh. Teks tidak mewajibkan semua pembantu hadir bersama atau menyatakan proses hanya bergantung satu jenis.
+
+## 100. Sulit — ID 69898
+
+Penyerbukan adalah perpindahan serbuk sari ke kepala putik pada tumbuhan berbunga. Cara perpindahannya dapat berbeda antara jenis tumbuhan. Angin dapat membantu membawa serbuk sari, sementara hewan seperti lebah atau kupu-kupu juga dapat membawa serbuk sari saat mengunjungi bunga. Kedua contoh hewan itu tidak mencakup semua kemungkinan. Dalam bacaan ini, contoh angin dan hewan digunakan untuk menjelaskan bahwa penyerbukan dapat berlangsung melalui beragam cara, bukan untuk menyatakan keberhasilan satu cara pada seluruh tumbuhan.
+
+Dalam ulasan bacaan tercantum “Karena contoh hewan yang disebut ada dua, angin tidak termasuk cara yang membantu penyerbukan.” Bagaimana koreksi yang menggunakan hubungan kalimat umum dan contoh?
+
+- **A.** Dua hewan memang satu-satunya pembantu, tetapi istilah angin perlu dipakai sebagai nama kelompok hewan.
+- **B.** Angin juga disebut membantu perpindahan serbuk sari; dua hewan hanya contoh bantuan lain, sehingga jumlah contoh hewan tidak membatasi seluruh cara.
+- **C.** Angin harus dianggap satu-satunya pembantu karena disebut sebelum lebah dan kupu-kupu.
+- **D.** Teks hanya menjelaskan pengamatan dua hewan, jadi keterangan tentang berbagai cara tidak boleh dipakai.
+
+**Kunci: B.** Bacaan menyatakan variasi cara lalu menyebut angin serta hewan. Menghitung banyak contoh hewan tidak menghapus kategori angin, dan urutan penyebutan tidak membuat suatu cara menjadi satu-satunya.

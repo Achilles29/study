@@ -1,0 +1,181 @@
+{
+  "status": "semantic_review_passed",
+  "audio_manifest_sha256": "0b8faa4c24d03ac3a00fada7129483f722a93c4552dc24bf2337f3b7f42e2ba8",
+  "transcript_sha256": "a2355e51179c48da256fe1581459dd443aa94661a174da1069df134be233807e",
+  "clips": 20,
+  "reviewed_all_transcripts": true,
+  "human_listening_claim": false,
+  "refined_numbers": [
+    77
+  ],
+  "refined_again": [],
+  "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+  "voice_license": {
+    "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+    "trainer_url": "https://brycebeattie.com/files/tts/",
+    "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+    "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Same LJSpeech medium model as stage17; no Lessac clips used."
+  },
+  "checks": [
+    {
+      "number": 13,
+      "sha256": "4f4c9fdcc10e5e87df40f10997da7e67d2eecdd8ce6a201e4af656455aff9e27",
+      "transcript": "This is my father.",
+      "answer": "ayah",
+      "note": "This is my father: father.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 16,
+      "sha256": "34d8e0b555cdec4198e0ac5563c5f01b164bbd435262b6c9ee20cd921020f82d",
+      "transcript": "My friend is called Lily.",
+      "answer": "Lily",
+      "note": "Friend called Lily: name Lily.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 20,
+      "sha256": "27002170b35aa22de61503588d8f2cd10c569c43b7ecd51a88c3a89488a0c093",
+      "transcript": "She is my mother, not my sister.",
+      "answer": "ibu pembicara",
+      "note": "She is my mother, not my sister: correct role explicitly contrasted.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 24,
+      "sha256": "12c05fa051ace2ce46bcde8bbfdd7631f4e0afbb585ee73b87adf752e2927631",
+      "transcript": "Good morning Grandma!",
+      "answer": "nenek",
+      "note": "Good morning Grandma: grandmother addressed.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 28,
+      "sha256": "9ec71faccf978a0d3974648b86e5b0e450b393e70b802a87b5b561056e561d4b",
+      "transcript": "I have two brothers.",
+      "answer": "2",
+      "note": "Two brothers: two male siblings.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 32,
+      "sha256": "2d7fd516e02ae34d3f4a887cfed2bbbfdc4645ba86c000d67c94718b14b92502",
+      "transcript": "I am Ben, this is my brother Tom.",
+      "answer": "saudara laki-laki Ben",
+      "note": "Speaker Ben; brother Tom.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 38,
+      "sha256": "435c6d7ad85dc3fc4a2fe0878211446bf971acb740bf0555d51056faaa72e7b7",
+      "transcript": "Emma is my friend. She is also my classmate.",
+      "answer": "teman dan teman sekelas",
+      "note": "Emma is both friend and classmate.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 44,
+      "sha256": "e49d498081e5bfd44c4f1395e996c77334c8924197c8d37eb6d5a093d3ae91e6",
+      "transcript": "My grandma is called Rose.",
+      "answer": "nenek",
+      "note": "Grandma called Rose: Rose grandmother.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 50,
+      "sha256": "c4cd76032a8aa8c554ef1cd63def39d928b7ee9dc0a62b38061ba362f12a05e9",
+      "transcript": "My sister is Lucy. My friend is Anna.",
+      "answer": "Anna",
+      "note": "Lucy sister, Anna friend.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 56,
+      "sha256": "76fdbd89c00ca2570e7f13043cfc1270722cd71cf288f795b98f66893d854c25",
+      "transcript": "Lily is not my sister. She is my friend.",
+      "answer": "my friend",
+      "note": "Lily not sister, explicitly friend.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 61,
+      "sha256": "3a2a6d394b38a6f95957e58fd35ed26922771da98818832d6399b0f77816a3b7",
+      "transcript": "I am Lucy. My brother is Ben. My friend is Tom.",
+      "answer": "Ben",
+      "note": "Lucy speaker; Ben brother, Tom friend.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 65,
+      "sha256": "b039fff3ad57706909b171c49d5140bbdd57b603d9114c55bf04f904cbdabc88",
+      "transcript": "This is my friend Kate. Oh, sorry. Kate is my cousin. My friend is Emma.",
+      "answer": "Kate: sepupu; Emma: teman",
+      "note": "Kate initially called friend then corrected to cousin; Emma introduced as friend.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 69,
+      "sha256": "5db630834380b7ef78b6d929797b42c8f594366df4acb87ec302cf28a928dffd",
+      "transcript": "My name is Anna. My sister is Lily. Lily has a friend called Jane.",
+      "answer": "Jane teman Lily; Lily saudara Anna",
+      "note": "Anna speaker; Lily sister; Jane is Lily’s friend.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 73,
+      "sha256": "7a7237d53ee45f8429f0f16fc85db1bc9848a87c159701472b880d386975413d",
+      "transcript": "Hi, I am Max. This is my mother, Emma. This is my brother, Jack.",
+      "answer": "Emma",
+      "note": "Max speaker; Emma mother; Jack brother.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 77,
+      "sha256": "80f5f2adc44a88d05188cc80374f9d5c846ebde5065561e42d7ab4b6b59e2e56",
+      "transcript": "My dad is Tom. His father is Jack. Jack is my grandfather.",
+      "answer": "Tom ayah, Jack kakek",
+      "note": "Tom dad; Jack his father and speaker’s grandfather. Final transcript corrected from grandparent.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 81,
+      "sha256": "4b34edb9b5d35caa3589710dfb8d95340616b28beae30b75c030fd8a6f79a1e0",
+      "transcript": "I am Ben, my father is John, my grandfather is Bob, please write dad under John's photo.",
+      "answer": "foto John; Bob kakeknya",
+      "note": "Ben speaker; John father and photo label Dad; Bob grandfather.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 85,
+      "sha256": "51cc8cf02552e784d4d6692ea42df38e8b160bfd139d87403977c409305ee7d8",
+      "transcript": "My sister is Amy, she is six. My friend is Anna, she is seven.",
+      "answer": "Anna — seven years old",
+      "note": "Amy sister six; Anna friend seven.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 89,
+      "sha256": "9a7d16fe8874e13c54802dec81afdd7cd0173fcb35fc71abec986a9dd2f7a721",
+      "transcript": "My mother is called Kate. Kate has a sister called Rose. Rose is my aunt.",
+      "answer": "my mother, my aunt",
+      "note": "Kate mother; Rose is explicitly aunt.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 93,
+      "sha256": "0730319e23b93f0546a6304443b142af7326f0ef05855051da0fa502a4737168",
+      "transcript": "I will play with my friend, Emma. My sister, Lucy, will stay at home.",
+      "answer": "Emma bermain; Lucy di rumah",
+      "note": "Emma friend will play with speaker; Lucy sister stays home.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 97,
+      "sha256": "48761cb496b475c3f8de5ffb25bbd094407b0bb3c8928a9156986a20c648084e",
+      "transcript": "My name is Jane. I have a brother called Ben. Ben is 8. My friend Tom is 9.",
+      "answer": "Ben — eight years old",
+      "note": "Jane speaker; brother Ben eight; friend Tom nine. ASR numeral spellings equivalent.",
+      "semantic_key_supported": true
+    }
+  ]
+}

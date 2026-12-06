@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard items independently checked through reasoning, enumeration and BFS; not empirical difficulty",
+  "plan_sha256": "6916c9dccbcfe82af4a188fb4aec524ee5c43c57d4d4b78bad63ee23457e384e",
+  "checks": [
+    {
+      "number": 61,
+      "id": 53362,
+      "key": "D",
+      "answer": "Dua susunan",
+      "reason": "[(2, 1, 2, 1), (2, 2, 1, 1)]"
+    },
+    {
+      "number": 62,
+      "id": 53364,
+      "key": "A",
+      "answer": "0–1–2 saja",
+      "reason": "[(0, 1, 2)]"
+    },
+    {
+      "number": 63,
+      "id": 53366,
+      "key": "C",
+      "answer": "Hapus dua titik tengah dan tambahkan satu titik awal pada kotak diam.",
+      "reason": "Onsets initial beats1,3,4; middles1,3; missing beat2. Remove two, add one."
+    },
+    {
+      "number": 64,
+      "id": 53368,
+      "key": "D",
+      "answer": "Ketukan 1 dan 2.",
+      "reason": "[(1, 2)]"
+    },
+    {
+      "number": 65,
+      "id": 53370,
+      "key": "D",
+      "answer": "Tiga pilihan",
+      "reason": "[(1, 3), (1, 4), (2, 4)]"
+    },
+    {
+      "number": 66,
+      "id": 53372,
+      "key": "D",
+      "answer": "Empat langkah",
+      "reason": "BFS with additional <=2 per beat limit finds minimum 4."
+    },
+    {
+      "number": 67,
+      "id": 53374,
+      "key": "B",
+      "answer": "2–1–1–1",
+      "reason": "[2, 1, 1, 1]"
+    },
+    {
+      "number": 68,
+      "id": 53376,
+      "key": "B",
+      "answer": "Dua pola",
+      "reason": "[(1, 0, 2, 1), (1, 1, 0, 2)]"
+    },
+    {
+      "number": 69,
+      "id": 53378,
+      "key": "C",
+      "answer": "1–1–1–1 dan 1–2–0–1.",
+      "reason": "{(1, 0, 2, 1): 10, (1, 1, 1, 1): 4, (1, 2, 0, 1): 4}"
+    },
+    {
+      "number": 70,
+      "id": 53380,
+      "key": "D",
+      "answer": "Dua kali",
+      "reason": "Simultaneous onsets only at beats1 and3."
+    },
+    {
+      "number": 71,
+      "id": 53382,
+      "key": "B",
+      "answer": "Dua pilihan",
+      "reason": "[(1, 2), (2, 1)]"
+    },
+    {
+      "number": 72,
+      "id": 53384,
+      "key": "C",
+      "answer": "Ketukan dua bunyi dari awal dengan ketukan satu bunyi dari akhir.",
+      "reason": "Swap 2→1 early and 1→2 late; each such group always contains required count."
+    },
+    {
+      "number": 73,
+      "id": 53386,
+      "key": "D",
+      "answer": "Satu urutan",
+      "reason": "['ABC']"
+    },
+    {
+      "number": 74,
+      "id": 53388,
+      "key": "D",
+      "answer": "Empat ketukan dan enam bunyi",
+      "reason": "2211"
+    },
+    {
+      "number": 75,
+      "id": 53390,
+      "key": "D",
+      "answer": "Hanya P",
+      "reason": "Both sum4, only P contains rest."
+    },
+    {
+      "number": 76,
+      "id": 53392,
+      "key": "A",
+      "answer": "Ya, dengan B–A–C",
+      "reason": "['BAC']"
+    },
+    {
+      "number": 77,
+      "id": 53394,
+      "key": "D",
+      "answer": "Dua pola",
+      "reason": "[(1, 1, 2, 2), (2, 2, 1, 1)]"
+    },
+    {
+      "number": 78,
+      "id": 53396,
+      "key": "A",
+      "answer": "Belum; bagian bisa sama persis atau berbeda urutan",
+      "reason": "102 with 102 or 120 both satisfy counts and starts."
+    },
+    {
+      "number": 79,
+      "id": 53398,
+      "key": "B",
+      "answer": "0–2–1",
+      "reason": "[(0, 2, 1)]"
+    },
+    {
+      "number": 80,
+      "id": 53400,
+      "key": "D",
+      "answer": "Dua pasangan",
+      "reason": "[(0, 2), (2, 0)]"
+    },
+    {
+      "number": 81,
+      "id": 53402,
+      "key": "C",
+      "answer": "Empat pola",
+      "reason": "[(0, 2, 1), (1, 2, 0), (2, 0, 1), (2, 1, 0)]"
+    },
+    {
+      "number": 82,
+      "id": 53404,
+      "key": "C",
+      "answer": "1–2–0",
+      "reason": "(1, 2, 0)"
+    },
+    {
+      "number": 83,
+      "id": 53406,
+      "key": "A",
+      "answer": "Ketukan 2: bila dua bunyi, diam pada 3; bila diam, diam pada 2.",
+      "reason": "Whole first beat rules out R; beat2 distinguishes P/Q and identifies rest."
+    },
+    {
+      "number": 84,
+      "id": 53408,
+      "key": "A",
+      "answer": "Q",
+      "reason": "Reverse gives P first2 sum1; Q sum2."
+    },
+    {
+      "number": 85,
+      "id": 53410,
+      "key": "D",
+      "answer": "Melarang asal kotak 2 atau melarang asal kotak 4",
+      "reason": "Both require reduction 2→1; if either cannot be source impossible; other bans permit 2→1 and4→3."
+    },
+    {
+      "number": 86,
+      "id": 53412,
+      "key": "D",
+      "answer": "Tiga pola",
+      "reason": "[('T', 'H', '0'), ('T', '0', 'H'), ('0', 'T', 'H')]"
+    },
+    {
+      "number": 87,
+      "id": 53414,
+      "key": "D",
+      "answer": "P dan R",
+      "reason": "Decode separate legends, P/R tepuk-paha-tepuk."
+    },
+    {
+      "number": 88,
+      "id": 53416,
+      "key": "C",
+      "answer": "Satu pilihan",
+      "reason": "[(3, 5)]"
+    },
+    {
+      "number": 89,
+      "id": 53418,
+      "key": "B",
+      "answer": "Ada dua A dan satu B, tetapi urutannya belum diketahui",
+      "reason": "['AAB', 'ABA', 'BAA']"
+    },
+    {
+      "number": 90,
+      "id": 53420,
+      "key": "B",
+      "answer": "1–1–0–1–0; 1–1–0–0–1; 0–1–1–0–1",
+      "reason": "['11010', '11001', '01101']"
+    },
+    {
+      "number": 91,
+      "id": 53422,
+      "key": "B",
+      "answer": "Ketukan 1 saja.",
+      "reason": "[[1, 0, 0, 1], [1, 1, 0, 0]]"
+    },
+    {
+      "number": 92,
+      "id": 53424,
+      "key": "C",
+      "answer": "Ingatan ketukan ketiga tidak cocok dengan kartu, apa pun arti tandanya",
+      "reason": "Same symbol at third beat yields either 0 or2 sounds, never1."
+    },
+    {
+      "number": 93,
+      "id": 53426,
+      "key": "B",
+      "answer": "Keduanya sama, tetapi dapat sama-sama 1 atau sama-sama 2",
+      "reason": "[(1, 1, 2, 2, 2, 1), (1, 2, 2, 2, 1, 1), (2, 1, 1, 1, 2, 2), (2, 2, 1, 1, 1, 2)]"
+    },
+    {
+      "number": 94,
+      "id": 53428,
+      "key": "B",
+      "answer": "Tiga hasil dengan dua kotak berubah",
+      "reason": "[(1, 1, 2, 0), (1, 2, 0, 1), (2, 0, 1, 1)]"
+    },
+    {
+      "number": 95,
+      "id": 53430,
+      "key": "D",
+      "answer": "Dua lingkaran dan dua segitiga.",
+      "reason": "Both require own two sounding signs; reversed legend."
+    },
+    {
+      "number": 96,
+      "id": 53432,
+      "key": "A",
+      "answer": "2–0–2–0 dan 0–2–0–2",
+      "reason": "Only distinct reverse pair among valid rows."
+    },
+    {
+      "number": 97,
+      "id": 53434,
+      "key": "D",
+      "answer": "Ketukan keempat saja",
+      "reason": "[(1, 0, 1, 2)]"
+    },
+    {
+      "number": 98,
+      "id": 53436,
+      "key": "C",
+      "answer": "A–B–C",
+      "reason": "['ABC']"
+    },
+    {
+      "number": 99,
+      "id": 53438,
+      "key": "A",
+      "answer": "Q lalu P",
+      "reason": "{'PQ': [1, 1, 2, 1], 'QP': [0, 1, 3, 1]}"
+    },
+    {
+      "number": 100,
+      "id": 53440,
+      "key": "A",
+      "answer": "Tidak, karena dua ketukan awal paling banyak memuat dua bunyi",
+      "reason": "Each half needs3; starting rest restricts first half to <=2."
+    }
+  ]
+}

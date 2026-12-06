@@ -1,0 +1,40 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "981d2f9664362a2e810e9bf092c0d2af5228182eb8557b1a93bc6b714c9b414c",
+  "questions_read": 100,
+  "questions_reauthored": 36,
+  "questions_retained": 64,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "a86dba1f3b7916dee26a517169e6df6e1fd0d35fd1077d929269321789ff4a02",
+  "findings": "Read all100 original prompts, options, keys and explanations. 64 confirmed and retained,36 revised. Clarify target population, respondent privacy, time window, category overlap, treatment of nonresponse, unequal group sizes, response bias, neutral wording, correction of duplicates and transcription, bounds, pairing and stratified selection models. Original #86 typographical error and uncontrolled inference addressed. Shared first60 IDs SD5; subsets first15 and #31–45 SD6 and SMP7/8,150 aliases. Fictional surveys; no real personal data or guarantee of unbiased selection.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "cff74081160f145af76cace572835009856408bd5e71e9f1bb49f44c95031e17",
+    "visual_review": "No source media.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-04-sd/logika-dan-berpikir-kritis.md",
+    "source": "Local Fase B enrichment semester2 unit5 and RESEARCH; AAPOR best practices and ABS questionnaire design; concepts applied in original school scenarios. Not empirical calibration or a claim about nationally mandatory subject.",
+    "support_sources": [
+      "https://aapor.org/standards-and-ethics/best-practices/",
+      "https://www.abs.gov.au/websitedbs/d3310114.nsf/home/Basic%20Survey%20Design%20-%20Questionnaire%20Design",
+      "https://www.abs.gov.au/websitedbs/d3310114.nsf/home/Basic%20Survey%20Design%20-%20Errors%20in%20Statistical%20Data"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 survey basics,30 applied wording and evidence,40 bounds, paired data, proportions, quotas, selection and correction",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs with 150 aliases across four packets.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

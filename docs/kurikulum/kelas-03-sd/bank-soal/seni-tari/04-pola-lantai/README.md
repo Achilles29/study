@@ -10,3 +10,13 @@
 8. **Batas penggunaan:**model titik dan kartu tidak menggantikan penilaian praktik, keselamatan, maupun jangkauan tubuh penari.
 9. **Status:**siap untuk tinjauan silang dan impor terpusat; penulis tidak mengimpor database.
 10. **SHA-256 CSV:**`108c4c48d88f0d0ae59fdf784921134c32808683f62fe16b6e1233d3b0a71e44`.
+
+
+<!-- language-review-20261204-276 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 48 soal direvisi dan 52 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 6 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-276.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

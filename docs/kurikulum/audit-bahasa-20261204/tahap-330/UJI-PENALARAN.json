@@ -1,0 +1,737 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 27,
+  "plan_sha256": "b9e707b6d54f51713690e94d02e7e71ffa93deb54a3d8dbe37307e6d1ebe2880",
+  "scope": "100 vocabulary and context key reviews, exact bounded count/order models where applicable; graphic read visually. No empirical Olympiad calibration, personalized health or diet claim.",
+  "records": [
+    {
+      "number": 1,
+      "id": 71300,
+      "answer": "a banana",
+      "key": "D",
+      "reason": "Among the named foods a banana is the fruit; rice, fish and carrots are other food names."
+    },
+    {
+      "number": 2,
+      "id": 71302,
+      "answer": "water",
+      "key": "A",
+      "reason": "The offer names water, and Yes please accepts that offer."
+    },
+    {
+      "number": 3,
+      "id": 71304,
+      "answer": "spinach",
+      "key": "A",
+      "reason": "Spinach is the English word for the leafy vegetable bayam."
+    },
+    {
+      "number": 4,
+      "id": 71306,
+      "answer": "makan siang",
+      "key": "B",
+      "reason": "Lunch denotes the midday meal in this dialogue."
+    },
+    {
+      "number": 5,
+      "id": 71308,
+      "answer": "an apple",
+      "key": "B",
+      "reason": "Apple is the only offered food not named in the written menu."
+    },
+    {
+      "number": 6,
+      "id": 71310,
+      "answer": "Yes, please.",
+      "key": "A",
+      "reason": "A polite affirmative response to an offer is Yes, please."
+    },
+    {
+      "number": 7,
+      "id": 71312,
+      "answer": "No, thank you.",
+      "key": "B",
+      "reason": "No, thank you declines this offer without making a claim about all future preferences."
+    },
+    {
+      "number": 8,
+      "id": 71314,
+      "answer": "Could I have a spoon, please?",
+      "key": "D",
+      "reason": "Could I have plus please is an appropriate request for the spoon."
+    },
+    {
+      "number": 9,
+      "id": 71316,
+      "answer": "two",
+      "key": "B",
+      "reason": "The quantity word two directly specifies the number of glasses."
+    },
+    {
+      "number": 10,
+      "id": 71318,
+      "answer": "What fruit do you like?",
+      "key": "A",
+      "reason": "The answer names a preferred fruit, so What fruit do you like asks the corresponding question."
+    },
+    {
+      "number": 11,
+      "id": 71320,
+      "answer": "apples",
+      "key": "A",
+      "reason": "The first-person preference is apples; mangoes belong to the sister's statement."
+    },
+    {
+      "number": 12,
+      "id": 71322,
+      "answer": "orange",
+      "key": "B",
+      "reason": "Jeruk translates to orange as a fruit name."
+    },
+    {
+      "number": 13,
+      "id": 71324,
+      "answer": "likes",
+      "key": "A",
+      "reason": "Simple-present third-person singular subject my brother takes likes."
+    },
+    {
+      "number": 14,
+      "id": 71326,
+      "answer": "tomatoes",
+      "key": "D",
+      "reason": "Don't like negates the preference for the specifically named tomatoes."
+    },
+    {
+      "number": 15,
+      "id": 71328,
+      "answer": "pears",
+      "key": "B",
+      "reason": "So does Beni carries the same preference, which is pears."
+    },
+    {
+      "number": 16,
+      "id": 71330,
+      "answer": "PAPAYA",
+      "key": "A",
+      "reason": "The supplied PAPAYA word card explicitly carries the fruit category."
+    },
+    {
+      "number": 17,
+      "id": 71332,
+      "answer": "vegetable",
+      "key": "A",
+      "reason": "The spinach card is labelled vegetable; spinach means the leafy food bayam."
+    },
+    {
+      "number": 18,
+      "id": 71334,
+      "answer": "rice",
+      "key": "B",
+      "reason": "The graphic explicitly matches RICE with staple food."
+    },
+    {
+      "number": 19,
+      "id": 71336,
+      "answer": "TEMPEH",
+      "key": "B",
+      "reason": "The TEMPEH card is labelled side dish, as in the sentence."
+    },
+    {
+      "number": 20,
+      "id": 71338,
+      "answer": "spinach — vegetable",
+      "key": "C",
+      "reason": "SPINACH and vegetable are the two labels printed on one card."
+    },
+    {
+      "number": 21,
+      "id": 71340,
+      "answer": "three",
+      "key": "B",
+      "reason": "The list names three bananas separately from two apples."
+    },
+    {
+      "number": 22,
+      "id": 71342,
+      "answer": "a bottle of water",
+      "key": "C",
+      "reason": "Bottle is botol, so a bottle of water names sebotol air."
+    },
+    {
+      "number": 23,
+      "id": 71344,
+      "answer": "a bowl of soup",
+      "key": "B",
+      "reason": "A bowl is a mangkuk; the matching expression is a bowl of soup."
+    },
+    {
+      "number": 24,
+      "id": 71346,
+      "answer": "I wash my hands.",
+      "key": "D",
+      "reason": "Before lunch places handwashing earlier than lunch."
+    },
+    {
+      "number": 25,
+      "id": 71348,
+      "answer": "Our Picnic Food",
+      "key": "C",
+      "reason": "Fruit, sandwiches and water on a park outing correspond to a picnic food list."
+    },
+    {
+      "number": 26,
+      "id": 71350,
+      "answer": "breakfast",
+      "key": "C",
+      "reason": "Breakfast translates as sarapan."
+    },
+    {
+      "number": 27,
+      "id": 71352,
+      "answer": "lunch",
+      "key": "A",
+      "reason": "A midday meal is called lunch rather than breakfast or dinner."
+    },
+    {
+      "number": 28,
+      "id": 71354,
+      "answer": "the evening meal",
+      "key": "C",
+      "reason": "Dinner in the home evening context means the evening meal."
+    },
+    {
+      "number": 29,
+      "id": 71356,
+      "answer": "I drink water with my lunch.",
+      "key": "D",
+      "reason": "Drink water with my lunch preserves both the drink and its mealtime context."
+    },
+    {
+      "number": 30,
+      "id": 71358,
+      "answer": "dinner",
+      "key": "D",
+      "reason": "The last item in the explicitly ordered list is dinner."
+    },
+    {
+      "number": 31,
+      "id": 71360,
+      "answer": "a glass of water without ice",
+      "key": "B",
+      "reason": "Water is selected and ice declined, so the glass is water without ice."
+    },
+    {
+      "number": 32,
+      "id": 71362,
+      "answer": "the fruit name, but not the number",
+      "key": "A",
+      "reason": "Both utterances say two; only the noun oranges must change to apples."
+    },
+    {
+      "number": 33,
+      "id": 71364,
+      "answer": "an apple",
+      "key": "B",
+      "reason": "Today chooses apple even though the usual preference is mangoes."
+    },
+    {
+      "number": 34,
+      "id": 71366,
+      "answer": "Here is your soup, and here is your spoon.",
+      "key": "C",
+      "reason": "The request contains two items: soup and spoon. The response must supply both, not a fork."
+    },
+    {
+      "number": 35,
+      "id": 71368,
+      "answer": "Would you like one glass or two?",
+      "key": "B",
+      "reason": "Choice of water is known; quantity of glasses remains to be confirmed."
+    },
+    {
+      "number": 36,
+      "id": 71370,
+      "answer": "one",
+      "key": "A",
+      "reason": "Five required clean plates minus four available leaves one.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 37,
+      "id": 71372,
+      "answer": "four cups, one for each pupil",
+      "key": "D",
+      "reason": "Each distributes one cup to each of four pupils rather than sharing one cup.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 38,
+      "id": 71374,
+      "answer": "spoons and forks",
+      "key": "C",
+      "reason": "The utensils mentioned in context are spoons and forks rather than food."
+    },
+    {
+      "number": 39,
+      "id": 71376,
+      "answer": "Put only the clean cups on the tray.",
+      "key": "B",
+      "reason": "Only clean cups belong on the tray; used ones stay on the table for the teacher."
+    },
+    {
+      "number": 40,
+      "id": 71378,
+      "answer": "three clean and two used",
+      "key": "D",
+      "reason": "Removing two of four used spoons leaves two; three clean remain.",
+      "bounded_model": "(3, 2)"
+    },
+    {
+      "number": 41,
+      "id": 71380,
+      "answer": "grapes",
+      "key": "B",
+      "reason": "Grapes is absent from the fruit-salad word list."
+    },
+    {
+      "number": 42,
+      "id": 71382,
+      "answer": "bowl",
+      "key": "B",
+      "reason": "Bowl names serving container, distinct from the three foods or liquid on the ingredient list."
+    },
+    {
+      "number": 43,
+      "id": 71384,
+      "answer": "rice",
+      "key": "B",
+      "reason": "Rice is intersection of two lunch lists.",
+      "bounded_model": "{'rice'}"
+    },
+    {
+      "number": 44,
+      "id": 71386,
+      "answer": "There is an amount of soup, but we do not know exactly how much.",
+      "key": "D",
+      "reason": "Some soup indicates a positive but unspecified amount, not an exact bowl count."
+    },
+    {
+      "number": 45,
+      "id": 71388,
+      "answer": "Fruit Salad Words",
+      "key": "D",
+      "reason": "The title should name the food-word activity about fruit salad."
+    },
+    {
+      "number": 46,
+      "id": 71390,
+      "answer": "sitting at their places",
+      "key": "D",
+      "reason": "Then links handwashing to the next instructed action, sitting at each place."
+    },
+    {
+      "number": 47,
+      "id": 71392,
+      "answer": "the teacher",
+      "key": "C",
+      "reason": "The teacher is subject of both prepares and checks; pupils only wash and wait."
+    },
+    {
+      "number": 48,
+      "id": 71394,
+      "answer": "Put empty wrappers in the bin.",
+      "key": "C",
+      "reason": "The bin is the designated place for empty wrappers."
+    },
+    {
+      "number": 49,
+      "id": 71396,
+      "answer": "She has washed her hands, but the box is not open yet.",
+      "key": "B",
+      "reason": "Have washed is completed; haven't opened yet explicitly distinguishes an incomplete action."
+    },
+    {
+      "number": 50,
+      "id": 71398,
+      "answer": "Bring your water bottle and keep the room tidy.",
+      "key": "B",
+      "reason": "The correct message retains both the water-bottle instruction and room tidiness."
+    },
+    {
+      "number": 51,
+      "id": 71400,
+      "answer": "There is a jug of water and there are two cups on the table.",
+      "key": "D",
+      "reason": "Singular jug takes there is; plural two cups takes there are."
+    },
+    {
+      "number": 52,
+      "id": 71402,
+      "answer": "How much water is in the glass?",
+      "key": "A",
+      "reason": "How much asks quantity of uncountable water, while how many asks discrete units."
+    },
+    {
+      "number": 53,
+      "id": 71404,
+      "answer": "five",
+      "key": "B",
+      "reason": "Three in one container and two in another gives five total oranges.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 54,
+      "id": 71406,
+      "answer": "two pears in the bowl",
+      "key": "B",
+      "reason": "Two pears are stated in a bowl; the apple and jug water have other locations."
+    },
+    {
+      "number": 55,
+      "id": 71408,
+      "answer": "juice",
+      "key": "D",
+      "reason": "Some juice does not specify an exact amount; bread one loaf, bananas two."
+    },
+    {
+      "number": 56,
+      "id": 71410,
+      "answer": "once more",
+      "key": "C",
+      "reason": "Again means repeat once more after the prior wash."
+    },
+    {
+      "number": 57,
+      "id": 71412,
+      "answer": "The teacher serves the snack.",
+      "key": "C",
+      "reason": "The final event in first-next-then sequence is teacher serving the snack."
+    },
+    {
+      "number": 58,
+      "id": 71414,
+      "answer": "brought the water",
+      "key": "C",
+      "reason": "The future intention will bring differs from the completed have put out."
+    },
+    {
+      "number": 59,
+      "id": 71416,
+      "answer": "pass",
+      "key": "D",
+      "reason": "Pass is the requested action, while water is the thing being passed."
+    },
+    {
+      "number": 60,
+      "id": 71418,
+      "answer": "Certainly. Here is a clean spoon.",
+      "key": "B",
+      "reason": "A polite affirmative offer of the checked clean spoon answers the actual request."
+    },
+    {
+      "number": 61,
+      "id": 71420,
+      "answer": "Add one vegetable card.",
+      "key": "D",
+      "reason": "Four groups each need one vegetable; three available leaves a deficit of one, fruit already sufficient.",
+      "bounded_model": "(0, 1)"
+    },
+    {
+      "number": 62,
+      "id": 71422,
+      "answer": "We have enough drink cards, but we need one more food card.",
+      "key": "D",
+      "reason": "At least two food cards for each of three means minimum six, but only five; four drink cards suffice.",
+      "bounded_model": "(-1, 1)"
+    },
+    {
+      "number": 63,
+      "id": 71424,
+      "answer": "Give apple–banana to two groups and apple–papaya to the third.",
+      "key": "D",
+      "reason": "Use the three apple cards across each pair, the two banana cards in two pairs, one papaya in third.",
+      "bounded_model": "({'apple': 3, 'banana': 2, 'papaya': 1}, True)"
+    },
+    {
+      "number": 64,
+      "id": 71426,
+      "answer": "We have enough items in total, but two more clean spoons are still needed.",
+      "key": "A",
+      "reason": "Twelve total is insufficient by type: eight cups, four spoons versus six each.",
+      "bounded_model": "(12, 2)"
+    },
+    {
+      "number": 65,
+      "id": 71428,
+      "answer": "three",
+      "key": "D",
+      "reason": "Habit cards limit complete sets to three after addition; other types have at least four or five.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 66,
+      "id": 71430,
+      "answer": "one apple card, three banana cards and two drink cards",
+      "key": "A",
+      "reason": "Keep two drinks, three apple minus two is one, add three banana.",
+      "bounded_model": "(1, 3, 2)"
+    },
+    {
+      "number": 67,
+      "id": 71432,
+      "answer": "eight tokens",
+      "key": "A",
+      "reason": "Two apples at two each plus one pear at three and water at one totals eight tokens.",
+      "bounded_model": "8"
+    },
+    {
+      "number": 68,
+      "id": 71434,
+      "answer": "It increases by one token.",
+      "key": "A",
+      "reason": "Replacement removes a cost of two and adds three ones, raising total by one.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 69,
+      "id": 71436,
+      "answer": "two fruit cards and two drink cards",
+      "key": "C",
+      "reason": "Two fruit and two drink cost four plus six, meet both minima and spend all tokens.",
+      "bounded_model": "[(2, 2)]"
+    },
+    {
+      "number": 70,
+      "id": 71438,
+      "answer": "Change water to two; the rice and fish numbers are correct.",
+      "key": "D",
+      "reason": "No rice gives zero, one more fish gives two, both water remain two.",
+      "bounded_model": "(0, 2, 2)"
+    },
+    {
+      "number": 71,
+      "id": 71440,
+      "answer": "May we have two more items from P, please?",
+      "key": "A",
+      "reason": "P is permitted for this group and teacher states supply enough; two items from P meet the need."
+    },
+    {
+      "number": 72,
+      "id": 71442,
+      "answer": "Wait until Group B has its full set before borrowing.",
+      "key": "C",
+      "reason": "Borrowing from blue depends on B's full set, which is not yet fulfilled."
+    },
+    {
+      "number": 73,
+      "id": 71444,
+      "answer": "The bowls have been checked and the cards counted, but the display still needs labels.",
+      "key": "A",
+      "reason": "The three statuses remain checked bowls, counted cards, display not ready until labels."
+    },
+    {
+      "number": 74,
+      "id": 71446,
+      "answer": "The TOMORROW box can be used; pupils must still ask before using the third box.",
+      "key": "C",
+      "reason": "Tomorrow is explicitly allowed for the tomorrow box alone; ask-first still requires permission."
+    },
+    {
+      "number": 75,
+      "id": 71448,
+      "answer": "Take cards only from P, return unused cards there, and let the teacher collect the other trays.",
+      "key": "A",
+      "reason": "The rule includes only P, return unused cards there, and teacher collects other trays."
+    },
+    {
+      "number": 76,
+      "id": 71450,
+      "answer": "The picture shows one ingredient, but the list also names oats.",
+      "key": "D",
+      "reason": "The banana picture represents one listed ingredient; words also list oats."
+    },
+    {
+      "number": 77,
+      "id": 71452,
+      "answer": "They both list carrots and water, but their other ingredients differ.",
+      "key": "A",
+      "reason": "Both lists contain carrots and water; rice is only A, beans only B.",
+      "bounded_model": "{'carrots', 'water'}"
+    },
+    {
+      "number": 78,
+      "id": 71454,
+      "answer": "Both orange and apple are listed, but their amounts are not given.",
+      "key": "A",
+      "reason": "The listed orange and apple are ingredients, but no amounts are stated, so picture counts not quantities."
+    },
+    {
+      "number": 79,
+      "id": 71456,
+      "answer": "A bowl of vegetable soup with carrots, beans and water.",
+      "key": "D",
+      "reason": "A bowl of vegetable soup is explicitly captioned with carrots, beans and water as complete list."
+    },
+    {
+      "number": 80,
+      "id": 71458,
+      "answer": "The picture shows an apple. The list names apple, oats and water.",
+      "key": "B",
+      "reason": "Separately describe the drawn apple and the written list of apple, oats, water."
+    },
+    {
+      "number": 81,
+      "id": 71460,
+      "answer": "B–A–C–D",
+      "key": "C",
+      "reason": "Both A and B precede C; D follows C, hence B-A-C-D is permitted.",
+      "bounded_model": "['ABCD', 'BACD']"
+    },
+    {
+      "number": 82,
+      "id": 71462,
+      "answer": "Put down her name card, then wait in her place.",
+      "key": "A",
+      "reason": "Only washing has been completed; name card still required before waiting."
+    },
+    {
+      "number": 83,
+      "id": 71464,
+      "answer": "Put the empty wrapper in the bin before washing.",
+      "key": "C",
+      "reason": "The wrapper was placed on the table, contrary to the first instruction to put it in the bin."
+    },
+    {
+      "number": 84,
+      "id": 71466,
+      "answer": "Read the menu, choose the words, check the spelling, then put the words on the poster.",
+      "key": "C",
+      "reason": "Read first, choose actual words, check before placing them; correct order includes all four."
+    },
+    {
+      "number": 85,
+      "id": 71468,
+      "answer": "two",
+      "key": "C",
+      "reason": "Fruit and drink sorting can swap, but title must follow both and display must follow title.",
+      "bounded_model": "['FDTS', 'DFTS']"
+    },
+    {
+      "number": 86,
+      "id": 71470,
+      "answer": "seven cards of three fruit kinds",
+      "key": "A",
+      "reason": "A initially six cards of two kinds, receives one papaya, total seven and three kinds.",
+      "bounded_model": "(7, 3)"
+    },
+    {
+      "number": 87,
+      "id": 71472,
+      "answer": "banana and papaya",
+      "key": "B",
+      "reason": "Banana and papaya are exactly the common fruit names of the two lists.",
+      "bounded_model": "{'papaya', 'banana'}"
+    },
+    {
+      "number": 88,
+      "id": 71474,
+      "answer": "A has three banana and four apple cards; B has four banana and three apple cards.",
+      "key": "A",
+      "reason": "Two bananas leave A for B and one apple leaves B for A; separate type counts preserve total.",
+      "bounded_model": "(3, 4, 4, 3)"
+    },
+    {
+      "number": 89,
+      "id": 71476,
+      "answer": "Apple appears in every box; water appears in exactly two.",
+      "key": "B",
+      "reason": "Apple is in three boxes and water in precisely B and C.",
+      "bounded_model": "(3, 2)"
+    },
+    {
+      "number": 90,
+      "id": 71478,
+      "answer": "Poster A only.",
+      "key": "C",
+      "reason": "A has four cards of two kinds; B four of one, C five, so only A meets both requirements.",
+      "bounded_model": "[1]"
+    },
+    {
+      "number": 91,
+      "id": 71480,
+      "answer": "Kai has water, but no apple card.",
+      "key": "D",
+      "reason": "Every pupil includes Kai for water, only Lina and Jo have apple cards, hence Kai no apple card."
+    },
+    {
+      "number": 92,
+      "id": 71482,
+      "answer": "Exactly one of them chooses an apple card.",
+      "key": "B",
+      "reason": "Nina is one of two apple choosers, Sam is not; exactly one of the two remaining must choose apple.",
+      "bounded_model": "[(False, True), (True, False)]"
+    },
+    {
+      "number": 93,
+      "id": 71484,
+      "answer": "One pupil receives a juice card.",
+      "key": "B",
+      "reason": "Each of six receives exactly one; three water and two milk leave one juice.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 94,
+      "id": 71486,
+      "answer": "Ben brings a banana, water and bread.",
+      "key": "A",
+      "reason": "Only Ben constrains banana holder; everyone includes Ben for water; bread list includes Ben."
+    },
+    {
+      "number": 95,
+      "id": 71488,
+      "answer": "At least two pupils select mango and at least one selects apple.",
+      "key": "D",
+      "reason": "Two mango already known and at least one apple asserted; other three choices leave exact mango count undetermined.",
+      "bounded_model": "[(2, 3), (3, 2), (4, 1)]"
+    },
+    {
+      "number": 96,
+      "id": 71490,
+      "answer": "one cup of milk, no straw",
+      "key": "A",
+      "reason": "Choice of one cup milk, followed by refusal of a straw, determines the current order."
+    },
+    {
+      "number": 97,
+      "id": 71492,
+      "answer": "the number of pears, not a change to apples",
+      "key": "A",
+      "reason": "Final yes answers the immediately preceding Two pears? confirming the count, not a different fruit."
+    },
+    {
+      "number": 98,
+      "id": 71494,
+      "answer": "two bowls of soup and two spoons",
+      "key": "D",
+      "reason": "One spoon for each of two bowls, accepted in the final reply, implies two spoons.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 99,
+      "id": 71496,
+      "answer": "Tom usually likes both fruits; today he wants bananas and water.",
+      "key": "D",
+      "reason": "Usual likes apples and bananas; today's order specifically bananas and water, not apples."
+    },
+    {
+      "number": 100,
+      "id": 71498,
+      "answer": "apple, banana; ask which drink card Mia wants",
+      "key": "A",
+      "reason": "Instead of substitutes banana for pear, apple retained; unidentified drink choice must be asked."
+    }
+  ]
+}

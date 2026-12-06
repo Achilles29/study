@@ -1,1101 +1,1113 @@
-# Menulis prosedur dengan langkah jelas — kelas 4 SD
+# Menulis prosedur dengan langkah jelas — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
+
+## 1. Mudah — ID 28042
 
 Petunjuk “Cuci tangan dengan sabun, lalu bilas hingga bersih” menjelaskan cara ...
 
-A. membersihkan tangan
-B. mengeringkan pakaian
-C. menyimpan sabun
-D. membuat wastafel
+- **A.** membersihkan tangan
+- **B.** mengeringkan pakaian
+- **C.** menyimpan sabun
+- **D.** membuat wastafel
 
 **Kunci: A.** Kegiatan mencuci dan membilas tangan bertujuan membersihkan tangan.
 
-## 2. Mudah
+## 2. Mudah — ID 28044
 
-Pada petunjuk menanam, benih dimasukkan setelah lubang dibuat. Langkah yang harus lebih dahulu dilakukan ialah ...
+Pada petunjuk membuat kartu, tulisan dibubuhkan setelah kertas dilipat. Kegiatan apa yang mendahului penulisan?
 
-A. membuat lubang
-B. memanen tanaman
-C. menutup lubang
-D. mengikat daun
+- **A.** Melipat kertas.
+- **B.** Menghias tulisan.
+- **C.** Memajang kartu.
+- **D.** Membaca tulisan.
 
-**Kunci: A.** Kata setelah menunjukkan lubang harus sudah tersedia sebelum benih dimasukkan.
+**Kunci: A.** Setelah menunjukkan penulisan dilakukan sesudah melipat.
 
-## 3. Mudah
+## 3. Mudah — ID 28046
 
 “Aduk perlahan hingga warna tercampur.” Kata yang menunjukkan tindakan ialah ...
 
-A. hingga
-B. aduk
-C. perlahan
-D. warna
+- **A.** hingga
+- **B.** aduk
+- **C.** perlahan
+- **D.** warna
 
 **Kunci: B.** Aduk merupakan kata kerja yang memerintahkan tindakan; perlahan menjelaskan caranya.
 
-## 4. Mudah
+## 4. Mudah — ID 28048
 
-Daftar “kertas, pensil, penghapus” pada petunjuk menggambar berisi ...
+Di bawah judul “Menggambar Pemandangan” terdapat daftar kertas, pensil, dan penghapus. Bagian ini menunjukkan ...
 
-A. nama pembaca
-B. alat dan bahan
-C. hasil wawancara
-D. urutan kejadian
+- **A.** urutan kegiatan menggambar
+- **B.** alat dan bahan yang perlu disiapkan
+- **C.** hasil karya yang akan dipamerkan
+- **D.** penjelasan bentuk pemandangan
 
-**Kunci: B.** Ketiganya disiapkan untuk dipakai dalam kegiatan, bukan langkah yang dilakukan.
+**Kunci: B.** Daftar memuat benda yang dipersiapkan, bukan tindakan.
 
-## 5. Mudah
+## 5. Mudah — ID 28050
 
-Petunjuk membuat tempat pensil dimulai dengan menyiapkan botol yang telah dipotong oleh orang dewasa. Apa yang perlu tersedia sebelum menghiasnya?
+Kartu ucapan adalah kertas yang sudah dilipat menjadi dua. Sebelum menghias bagian depan kartu, langkah apa yang perlu selesai?
 
-A. pensil yang harus dipatahkan
-B. meja yang sudah dibuang
-C. botol yang sudah disiapkan
-D. hiasan yang sudah dijual
+- **A.** Menulis pesan pada kartu lain.
+- **B.** Memasang kartu di papan.
+- **C.** Melipat kertas.
+- **D.** Membaca kembali pesan.
 
-**Kunci: C.** Tahap menghias memerlukan benda dasar yang telah disiapkan lebih dahulu.
+**Kunci: C.** Kertas lipat diperlukan sebagai dasar kartu sebelum dihias.
 
-## 6. Mudah
+## 6. Mudah — ID 28052
 
-“Sesudah digunakan, tutup lem rapat-rapat.” Kapan lem ditutup?
+“Tutup wadah lem rapat-rapat sesudah digunakan.” Kapan petunjuk itu dijalankan?
 
-A. ketika lem sedang dikeluarkan
-B. sebelum lem pernah dibuka
-C. setelah digunakan
-D. sebelum kegiatan dimulai saja
+- **A.** Saat menyiapkan alas meja.
+- **B.** Sebelum membuka wadah pertama kali.
+- **C.** Setelah memakai lem.
+- **D.** Ketika lem sedang dioleskan.
 
-**Kunci: C.** Kata sesudah menunjukkan waktu setelah pemakaian lem.
+**Kunci: C.** Sesudah menunjukkan tindakan penutupan mengikuti penggunaan.
 
-## 7. Mudah
+## 7. Mudah — ID 28054
 
 Pilih kalimat yang berupa petunjuk tindakan.
 
-A. Letakkan buku pada rak berlabel cerita.
-B. Aku menyukai cerita petualangan.
-C. Buku itu mempunyai sampul biru.
-D. Rak perpustakaan cukup tinggi.
+- **A.** Letakkan buku pada rak berlabel cerita.
+- **B.** Aku menyukai cerita petualangan.
+- **C.** Buku itu mempunyai sampul biru.
+- **D.** Rak perpustakaan cukup tinggi.
 
 **Kunci: A.** Kalimat kunci meminta pembaca melakukan suatu tindakan yang jelas.
 
-## 8. Mudah
+## 8. Mudah — ID 28056
 
-Judul yang sesuai untuk petunjuk membasahi kuas, mengambil cat, dan mengoleskannya pada kertas ialah ...
+Petunjuk berisi menyiapkan kuas dan kertas, memilih cat air, lalu mengoleskan warna. Judul paling sesuai ialah ...
 
-A. Warna Langit Sore
-B. Pengalaman Melihat Pameran
-C. Kisah Kuas yang Hilang
-D. Cara Melukis dengan Cat Air
+- **A.** Cara Menyimpan Kuas Setelah Melukis
+- **B.** Daftar Warna pada Kotak Cat
+- **C.** Pengalaman Mengunjungi Pameran Lukisan
+- **D.** Cara Melukis dengan Cat Air
 
-**Kunci: D.** Langkah-langkah tersebut berkaitan dengan proses melukis memakai cat air.
+**Kunci: D.** Seluruh langkah membahas melukis menggunakan cat air, bukan hanya penyimpanan kuas.
 
-## 9. Mudah
+## 9. Mudah — ID 28058
 
 Dalam petunjuk, kata “terakhir” biasanya menandai ...
 
-A. judul kegiatan
-B. tokoh cerita
-C. daftar alat
-D. langkah penutup
+- **A.** judul kegiatan
+- **B.** tokoh cerita
+- **C.** daftar alat
+- **D.** langkah penutup
 
 **Kunci: D.** Terakhir menunjukkan bagian yang dilakukan sesudah langkah lain dalam rangkaian.
 
-## 10. Mudah
+## 10. Mudah — ID 28060
 
-Sebelum meminjam buku, murid perlu mencatat judul pada kartu pinjam. Tindakan setelah memilih buku tetapi sebelum membawanya ialah ...
+Petunjuk perpustakaan: pilih buku, catat judul pada kartu pinjam, lalu serahkan buku kepada petugas. Apa yang dilakukan di antara memilih buku dan menyerahkannya?
 
-A. mengembalikan buku yang belum dipinjam
-B. mencatat judul pada kartu pinjam
-C. menghapus nama semua peminjam
-D. mengganti judul buku
+- **A.** Membaca seluruh isi buku.
+- **B.** Mencatat judul buku pada kartu pinjam.
+- **C.** Mengembalikan buku ke rak.
+- **D.** Memilih satu buku lain.
 
-**Kunci: B.** Petunjuk menyatakan pencatatan harus dilakukan sebelum buku dibawa sebagai pinjaman.
+**Kunci: B.** Pencatatan judul disebut sebagai langkah kedua.
 
-## 11. Mudah
+## 11. Mudah — ID 28062
 
 “Lipat kertas menjadi dua bagian sama besar.” Hasil yang diharapkan ialah ...
 
-A. dua bagian yang ukurannya sama
-B. tiga bagian dengan ukuran acak
-C. dua bagian yang pasti berbeda warna
-D. kertas yang tidak berubah bentuk
+- **A.** dua bagian yang ukurannya sama
+- **B.** tiga bagian dengan ukuran acak
+- **C.** dua bagian yang pasti berbeda warna
+- **D.** kertas yang tidak berubah bentuk
 
 **Kunci: A.** Petunjuk menyebut jumlah dua dan syarat ukuran sama besar.
 
-## 12. Mudah
+## 12. Mudah — ID 28064
 
-Alat untuk mengukur panjang pada petunjuk membuat garis lurus ialah ...
+Untuk membuat garis lurus sepanjang 10 cm, alat mana membantu mengukur sekaligus menggambar garis?
 
-A. tempat sampah
-B. bantal
-C. gelas minum
-D. penggaris
+- **A.** Pensil warna saja.
+- **B.** Penghapus.
+- **C.** Kertas kotak tanpa ukuran.
+- **D.** Penggaris.
 
-**Kunci: D.** Penggaris memiliki tanda ukuran dan sisi lurus untuk membantu membuat garis.
+**Kunci: D.** Penggaris menunjukkan ukuran dan menyediakan sisi lurus sebagai acuan.
 
-## 13. Mudah
+## 13. Mudah — ID 28066
 
 “Buka tutup kotak, masukkan kartu, lalu tutup kembali.” Apa yang dimasukkan?
 
-A. tutup kotak
-B. penggaris
-C. meja
-D. kartu
+- **A.** tutup kotak
+- **B.** penggaris
+- **C.** meja
+- **D.** kartu
 
 **Kunci: D.** Objek sesudah kata masukkan ialah kartu.
 
-## 14. Mudah
+## 14. Mudah — ID 28068
 
-Mengapa langkah petunjuk diberi nomor?
+Pada petunjuk membuat kolase, angka 1, 2, 3, dan 4 mengawali empat kalimat. Mengapa angka itu diperlukan?
 
-A. agar bahan berubah menjadi alat
-B. agar urutan kegiatan mudah diikuti
-C. agar pembaca memilih nomor yang disukai saja
-D. agar judul tidak perlu ditulis
+- **A.** Agar pembaca mengetahui ukuran gambar.
+- **B.** Agar urutan tindakan mudah diikuti.
+- **C.** Agar pembaca dapat menghitung warna kertas.
+- **D.** Agar pembaca langsung mengetahui hasil akhir.
 
-**Kunci: B.** Nomor menunjukkan susunan langkah sehingga pembaca mengetahui mana yang dilakukan dahulu dan berikutnya.
+**Kunci: B.** Nomor menunjukkan susunan langkah dari awal ke akhir.
 
-## 15. Mudah
+## 15. Mudah — ID 28070
 
-“Taburkan sedikit biji pada tanah yang lembap.” Kata sedikit menjelaskan ...
+“Ambil sedikit potongan kertas untuk menghias sudut kartu.” Kata sedikit membatasi ...
 
-A. banyak biji yang dipakai
-B. panjang wadah
-C. nama tanaman
-D. warna tanah
+- **A.** banyak potongan kertas yang dipakai
+- **B.** warna potongan kertas
+- **C.** bentuk sudut kartu
+- **D.** letak kartu di meja
 
-**Kunci: A.** Sedikit membatasi jumlah biji, bukan warna atau ukuran benda lain.
+**Kunci: A.** Sedikit berkaitan dengan jumlah.
 
-## 16. Mudah
+## 16. Mudah — ID 28072
 
 Pada petunjuk merapikan meja, buku dikembalikan setelah sampulnya dibersihkan. Mana yang dilakukan dahulu?
 
-A. membersihkan sampul
-B. mengembalikan buku
-C. meninggalkan meja
-D. memindahkan rak
+- **A.** membersihkan sampul
+- **B.** mengembalikan buku
+- **C.** meninggalkan meja
+- **D.** memindahkan rak
 
 **Kunci: A.** Hubungan setelah menunjukkan pembersihan mendahului pengembalian buku.
 
-## 17. Mudah
+## 17. Mudah — ID 28074
 
 Kalimat “Gunakan kain yang bersih” meminta pembaca memperhatikan ...
 
-A. harga kain
-B. pemilik kain
-C. keadaan kain
-D. asal toko kain
+- **A.** harga kain
+- **B.** pemilik kain
+- **C.** keadaan kain
+- **D.** asal toko kain
 
 **Kunci: C.** Bersih merupakan syarat keadaan benda yang boleh digunakan.
 
-## 18. Mudah
+## 18. Mudah — ID 28076
 
-Petunjuk menempel poster menyebut “Oleskan lem di bagian belakang kertas.” Bagian yang diberi lem ialah ...
+Perhatikan petunjuk: “Oleskan lem tipis-tipis di bagian belakang hiasan kertas.” Pada bagian mana lem diletakkan?
 
-A. belakang kertas
-B. tangan pembaca
-C. permukaan buku lain
-D. depan tulisan
+- **A.** Belakang hiasan kertas.
+- **B.** Depan hiasan kertas.
+- **C.** Seluruh permukaan poster.
+- **D.** Bidang tengah poster.
 
-**Kunci: A.** Lokasi pengolesan dinyatakan langsung sebagai bagian belakang kertas.
+**Kunci: A.** Lokasi pengolesan disebut secara eksplisit pada belakang hiasan.
 
-## 19. Mudah
+## 19. Mudah — ID 28078
 
 Pilih kata yang menunjukkan urutan waktu.
 
-A. merah
-B. halus
-C. bundar
-D. kemudian
+- **A.** merah
+- **B.** halus
+- **C.** bundar
+- **D.** kemudian
 
 **Kunci: D.** Kemudian menyatakan tindakan berikutnya, sedangkan tiga kata lain menjelaskan ciri.
 
-## 20. Mudah
+## 20. Mudah — ID 28080
 
-“Simpan gunting di tempatnya setelah selesai dipakai.” Tujuan langkah itu ialah ...
+Setelah memakai pensil warna kelas, semua pensil dikembalikan ke kotaknya. Apa tujuan langkah terakhir ini?
 
-A. memperbanyak jumlah gunting
-B. mengembalikan alat agar tertata
-C. mengganti warna tempat alat
-D. mengubah bentuk gunting
+- **A.** Agar jumlah pensil bertambah.
+- **B.** Agar alat gambar kembali tertata.
+- **C.** Agar gambar memiliki warna baru.
+- **D.** Agar kotak menjadi lebih besar.
 
-**Kunci: B.** Penyimpanan kembali membuat alat berada di tempat yang sudah ditentukan.
+**Kunci: B.** Pengembalian membuat alat tertata di tempat semula.
 
-## 21. Mudah
+## 21. Mudah — ID 28082
 
-Petunjuk membuat hiasan memerlukan pita sepanjang 20 sentimeter. Apa yang sebaiknya dilakukan sebelum memakai pita?
+Daftar bahan menyebut pita sepanjang 20 cm. Sebelum mengambil pita untuk kartu hias, apa yang perlu dilakukan?
 
-A. menyimpan semua pita tanpa dipakai
-B. mengganti angka pada petunjuk
-C. menebak panjang tanpa memeriksa
-D. mengukur panjang pita
+- **A.** Pilih pita berdasarkan warna saja.
+- **B.** Bandingkan lebar pita dengan kartu.
+- **C.** Gulung pita tanpa mengukur.
+- **D.** Periksa panjang pita dengan penggaris.
 
-**Kunci: D.** Ukuran yang disebut perlu diperiksa dengan pengukuran agar bahan sesuai petunjuk.
+**Kunci: D.** Pengukuran panjang memastikan pita sesuai 20 cm.
 
-## 22. Mudah
+## 22. Mudah — ID 28084
 
 “Lap permukaan meja hingga kering.” Keadaan yang menandai langkah selesai ialah ...
 
-A. meja sudah kering
-B. meja masih tergenang
-C. semua kursi berubah warna
-D. kain belum ditemukan
+- **A.** meja sudah kering
+- **B.** meja masih tergenang
+- **C.** semua kursi berubah warna
+- **D.** kain belum ditemukan
 
 **Kunci: A.** Kata hingga menyatakan kondisi akhir yang harus dicapai, yaitu kering.
 
-## 23. Mudah
+## 23. Mudah — ID 28086
 
-Bagian “Bahan: satu lembar kertas dan sepotong pita” sebaiknya dibaca ...
+Kakak memperoleh petunjuk yang diawali “Bahan: satu lembar kertas dan sepotong pita.” Mengapa bagian itu dibaca sebelum langkah pertama?
 
-A. sebelum menjalankan langkah yang memakai bahan itu
-B. tanpa memperhatikan jumlahnya
-C. setelah semua bahan dibuang
-D. hanya setelah kegiatan selesai
+- **A.** Untuk menyiapkan kebutuhan kegiatan.
+- **B.** Untuk mengetahui hasil akhir gambar.
+- **C.** Untuk menentukan nama pembuat kartu.
+- **D.** Untuk mengetahui waktu pameran.
 
-**Kunci: A.** Daftar bahan membantu persiapan sebelum langkah dijalankan.
+**Kunci: A.** Daftar bahan menunjukkan kebutuhan yang harus tersedia sebelum digunakan.
 
-## 24. Mudah
+## 24. Mudah — ID 28088
 
-“Kembalikan tutup botol pada botol yang sama.” Apa yang harus cocok?
+“Kembalikan setiap penutup spidol ke spidol yang sesuai warnanya.” Apa yang perlu diperhatikan ketika mengikuti langkah ini?
 
-A. tutup dan botol asalnya
-B. nama pengguna dan rak
-C. warna meja dan lantai
-D. jumlah kursi dan pita
+- **A.** Kecocokan warna penutup dan spidol.
+- **B.** Panjang penutup dan jumlah kertas.
+- **C.** Warna meja dan warna kotak.
+- **D.** Letak spidol dan bentuk kertas.
 
-**Kunci: A.** Petunjuk menekankan hubungan tutup dengan botol yang sama, bukan pertukaran dengan wadah lain.
+**Kunci: A.** Petunjuk mensyaratkan penutup cocok dengan warna spidolnya.
 
-## 25. Mudah
+## 25. Mudah — ID 28090
 
 Pilih petunjuk yang menyebut tempat dengan jelas.
 
-A. Pindahkan barang itu ke sana.
-B. Taruh pensil di situ saja.
-C. Letakkan benda di tempat tadi.
-D. Taruh pensil di kotak hijau dekat jendela.
+- **A.** Pindahkan barang itu ke sana.
+- **B.** Taruh pensil di situ saja.
+- **C.** Letakkan benda di tempat tadi.
+- **D.** Taruh pensil di kotak hijau dekat jendela.
 
 **Kunci: D.** Kunci menyebut benda tujuan dan lokasinya, sehingga tidak bergantung pada rujukan yang kabur.
 
-## 26. Mudah
+## 26. Mudah — ID 28092
 
-Setelah menanam benih, lubang ditutup tanah lalu disiram. Apa yang dilakukan di antara memasukkan benih dan menyiram?
+Petunjuk membuat kartu: siapkan kertas, lipat menjadi dua, tulis judul, lalu hias tepinya. Langkah apa berada di antara melipat dan menghias?
 
-A. memetik buah
-B. mengemas hasil panen
-C. memindahkan pagar
-D. menutup lubang dengan tanah
+- **A.** Menyiapkan kertas.
+- **B.** Memajang kartu.
+- **C.** Membuka kemasan pensil.
+- **D.** Menulis judul.
 
-**Kunci: D.** Urutan yang diberikan menempatkan penutupan tanah setelah benih dan sebelum penyiraman.
+**Kunci: D.** Urutannya lipat kemudian judul kemudian hias.
 
-## 27. Mudah
+## 27. Mudah — ID 28094
 
-“Periksa nama pada label sebelum membawa tas.” Apa yang dicek?
+“Periksa judul pada label sebelum menaruh buku di rak.” Menurut petunjuk itu, informasi mana yang diperiksa?
 
-A. panjang jalan
-B. nama pada label
-C. jumlah daun
-D. warna langit
+- **A.** Warna rak.
+- **B.** Judul yang tertera pada label.
+- **C.** Banyaknya buku yang telah dipinjam.
+- **D.** Ukuran halaman buku.
 
-**Kunci: B.** Objek pemeriksaan dinyatakan sebagai nama yang tertera pada label tas.
+**Kunci: B.** Objek pemeriksaan disebut judul pada label.
 
-## 28. Mudah
+## 28. Mudah — ID 28096
 
-Petunjuk “Tekan tombol kirim setelah pesan diperiksa” menempatkan pemeriksaan ...
+“Pasang judul pada poster setelah tulisan diperiksa.” Pemeriksaan tulisan dilakukan ...
 
-A. sesudah pesan terkirim
-B. sebelum pengiriman
-C. hanya saat pesan sudah dihapus
-D. setelah tombol rusak
+- **A.** sesudah judul dipasang
+- **B.** sebelum judul dipasang
+- **C.** ketika poster sudah dipajang
+- **D.** sebelum tulisan dibuat
 
-**Kunci: B.** Kata setelah menjelaskan bahwa pengiriman menyusul pemeriksaan.
+**Kunci: B.** Setelah menempatkan pemasangan sesudah pemeriksaan.
 
-## 29. Mudah
+## 29. Mudah — ID 28098
 
 “Jangan menempel sampai posisi kertas sudah tepat.” Kapan kertas boleh direkatkan?
 
-A. sebelum alat disiapkan
-B. setelah posisinya tepat
-C. sebelum posisi diperiksa
-D. ketika kertas masih dicari
+- **A.** sebelum alat disiapkan
+- **B.** setelah posisinya tepat
+- **C.** sebelum posisi diperiksa
+- **D.** ketika kertas masih dicari
 
 **Kunci: B.** Kondisi posisi tepat harus dipenuhi lebih dahulu sebelum tindakan menempel.
 
-## 30. Mudah
+## 30. Mudah — ID 28100
 
-Sebuah petunjuk diakhiri dengan “Rapikan bahan sisa dan bersihkan meja.” Langkah tersebut termasuk ...
+Di akhir petunjuk membuat kolase tertulis “Rapikan bahan sisa dan bersihkan meja.” Kalimat itu berfungsi sebagai ...
 
-A. penentuan judul
-B. pembelian alat
-C. penutupan kegiatan
-D. pengenalan tokoh
+- **A.** daftar bahan
+- **B.** judul karya
+- **C.** langkah penutupan kegiatan
+- **D.** penjelasan tujuan membuat kolase
 
-**Kunci: C.** Membereskan sisa bahan dan tempat kerja dilakukan pada akhir kegiatan.
+**Kunci: C.** Membereskan meja dan bahan merupakan kegiatan akhir.
 
-## 31. Sedang
+## 31. Sedang — ID 28102
 
 Langkah membuat kipas kertas: (1) Ikat bagian bawah. (2) Lipat kertas maju-mundur. (3) Siapkan satu lembar kertas. Urutan yang benar ialah ...
 
-A. 3–2–1
-B. 3–1–2
-C. 2–1–3
-D. 1–2–3
+- **A.** 3–2–1
+- **B.** 3–1–2
+- **C.** 2–1–3
+- **D.** 1–2–3
 
 **Kunci: A.** Kertas disiapkan sebelum dilipat; bagian bawah diikat setelah lipatan terbentuk.
 
-## 32. Sedang
+## 32. Sedang — ID 28104
 
-Petunjuk “Masukkan itu ke sana” sulit diikuti tanpa melihat penulis. Perbaikan paling tepat ialah ...
+Dalam petunjuk tertulis “Masukkan itu ke sana.” Teman tidak tahu benda atau tempat tujuannya. Revisi mana paling jelas?
 
-A. Masukkan benda itu ke tempat tadi.
-B. Masukkan kartu nama ke kotak di atas meja.
-C. Pindahkan barang tersebut ke sebelahnya.
-D. Taruh itu di sana dengan baik.
+- **A.** Masukkan kartu gambar ke tempat itu.
+- **B.** Masukkan kartu gambar ke kotak biru di atas meja.
+- **C.** Masukkan benda tersebut ke kotak biru.
+- **D.** Pindahkan benda itu ke sebelahnya.
 
-**Kunci: B.** Benda dan tempat tujuan disebut secara jelas sehingga pembaca tidak perlu menebak kata itu atau sana.
+**Kunci: B.** Benda yang dipindah serta kotak tujuan disebut jelas.
 
-## 33. Sedang
+## 33. Sedang — ID 28106
 
-Sebelum menempel label, permukaan wadah harus kering agar lem melekat. Langkah yang hilang antara membersihkan wadah dan menempel label ialah ...
+Sebuah kartu berbunyi “Menempel label perlu permukaan yang kering.” Wadah selesai dilap dengan kain lembap. Langkah apa perlu disisipkan sebelum menempel label?
 
-A. membuang seluruh label
-B. memenuhi wadah dengan air lagi
-C. mengeringkan permukaan wadah
-D. menempel label kedua di atas label pertama
+- **A.** Tambah label cadangan ke wadah.
+- **B.** Ubah warna label.
+- **C.** Keringkan permukaan wadah.
+- **D.** Tempatkan wadah bersama label basah.
 
-**Kunci: C.** Kondisi kering belum tercapai hanya dengan membersihkan, sehingga tahap pengeringan diperlukan.
+**Kunci: C.** Pengeringan memenuhi prasyarat menempel.
 
-## 34. Sedang
+## 34. Sedang — ID 28108
 
-Petunjuk menyiapkan bekal: cuci tangan, cuci buah, keringkan buah, masukkan ke wadah bersih. Kesalahan urutan mana paling perlu diperbaiki?
+Draf petunjuk merapikan kuas: (1) Bilas kuas. (2) Simpan kuas ke kotak. (3) Keringkan kuas. Kotak hanya boleh diisi kuas kering. Bagaimana memperbaiki draf?
 
-A. mencuci tangan sebelum memegang buah
-B. memasukkan buah sebelum dicuci dan dikeringkan
-C. menyiapkan wadah bersih sebelum mengisinya
-D. mengeringkan buah sesudah dicuci
+- **A.** 2–3–1
+- **B.** 1–3–2
+- **C.** 3–2–1
+- **D.** 2–1–3
 
-**Kunci: B.** Memasukkan buah terlalu awal melewati dua tahap yang ditetapkan sebelum penyimpanan.
+**Kunci: B.** Kuas dibilas lalu dikeringkan sebelum dimasukkan ke kotak.
 
-## 35. Sedang
+## 35. Sedang — ID 28110
 
-“Pakai lem secukupnya” hendak diperjelas untuk menempel empat sudut kartu. Kalimat yang paling konkret ialah ...
+Draf “Pakai lem secukupnya” ditulis untuk menempel empat sudut kartu. Kalimat mana memberi letak dan banyak lem lebih jelas?
 
-A. Oleskan lem sebanyak yang terasa menyenangkan.
-B. Oleskan lem tipis pada keempat sudut kartu.
-C. Gunakan lem sampai warna kartunya hilang.
-D. Tambahkan lem tanpa memperhatikan letaknya.
+- **A.** Oleskan lem tipis di tengah kartu.
+- **B.** Oleskan lem tipis pada keempat sudut kartu.
+- **C.** Oleskan lem tebal pada seluruh permukaan kartu.
+- **D.** Oleskan lem secukupnya di mana saja.
 
-**Kunci: B.** Kunci menyebut banyaknya secara wajar dan lokasi yang sesuai tujuan empat sudut.
+**Kunci: B.** Tipis memberi batas jumlah wajar dan empat sudut menunjukkan posisi.
 
-## 36. Sedang
+## 36. Sedang — ID 28112
 
 Dua langkah berbunyi, “Buat garis tepi. Warnai bagian di dalam garis.” Mengapa urutannya tidak sebaiknya dibalik?
 
-A. kertas tidak boleh mempunyai lebih dari satu warna
-B. warna selalu membuat penggaris lebih panjang
-C. garis hanya boleh dibuat setelah semua alat disimpan
-D. garis diperlukan sebagai batas bagian yang diwarnai
+- **A.** kertas tidak boleh mempunyai lebih dari satu warna
+- **B.** warna selalu membuat penggaris lebih panjang
+- **C.** garis hanya boleh dibuat setelah semua alat disimpan
+- **D.** garis diperlukan sebagai batas bagian yang diwarnai
 
 **Kunci: D.** Batas perlu tersedia sebelum digunakan sebagai acuan mewarnai bagian dalam.
 
-## 37. Sedang
+## 37. Sedang — ID 28114
 
-Bahan petunjuk adalah dua gelas kertas, tetapi langkah pertama menyebut menyusun tiga gelas. Apa yang perlu diperiksa?
+Daftar bahan berisi dua gelas kertas. Langkah pertama memerintahkan menyusun tiga gelas kertas. Apa yang perlu ditinjau sebelum petunjuk dipakai?
 
-A. kesesuaian jumlah bahan dan langkah
-B. panjang judul cerita
-C. warna pakaian penulis
-D. urutan nama pembaca
+- **A.** Kesesuaian jumlah bahan dengan langkah.
+- **B.** Letak langkah ketiga di halaman.
+- **C.** Jenis huruf yang dipakai pada judul.
+- **D.** Urutan warna gelas.
 
-**Kunci: A.** Ada perbedaan jumlah dua dan tiga yang dapat membuat kegiatan tidak bisa diikuti sesuai bahan.
+**Kunci: A.** Perbedaan dua dan tiga membuat daftar persiapan tidak cocok dengan langkah.
 
-## 38. Sedang
+## 38. Sedang — ID 28116
 
-Petunjuk menyimpan kuas: bilas sampai bersih, tepuk perlahan dengan kain, lalu letakkan pada tempat pengeringan. Kalimat mana merangkum urutannya?
+Petunjuk merawat kuas: bilas sampai bersih, serap airnya dengan kain, lalu letakkan di tempat pengeringan. Ringkasan mana tetap runtut?
 
-A. kuas langsung disimpan bersama cat yang masih basah
-B. kuas dibersihkan, dikurangi airnya, lalu dikeringkan
-C. kuas diletakkan di kain tanpa dibilas
-D. kuas dikeringkan sebelum terkena air
+- **A.** Kuas dikeringkan, kemudian dibilas dan dilap.
+- **B.** Kuas dibilas, dikurangi airnya dengan kain, kemudian dikeringkan.
+- **C.** Kuas dibilas lalu langsung ditempatkan tanpa menyerap airnya.
+- **D.** Kuas dilap, disimpan, kemudian dibilas.
 
-**Kunci: B.** Kunci mempertahankan tiga tahap dan hubungan urutannya tanpa melewati pembilasan.
+**Kunci: B.** Tiga tahap harus dipertahankan dan tetap dalam urutan yang diberikan.
 
-## 39. Sedang
+## 39. Sedang — ID 28118
 
 Nia menulis “Lipat kedua sisi ke tengah” tanpa menyebut benda. Ia ingin pembaca baru dapat mengikuti petunjuk. Perbaikannya ialah ...
 
-A. Buat lipatan seperti biasanya.
-B. Lipat sisi kiri dan kanan kertas menuju garis tengah.
-C. Lakukan langkah yang tadi sudah diketahui.
-D. Lipat kedua sisi benda itu ke sana.
+- **A.** Buat lipatan seperti biasanya.
+- **B.** Lipat sisi kiri dan kanan kertas menuju garis tengah.
+- **C.** Lakukan langkah yang tadi sudah diketahui.
+- **D.** Lipat kedua sisi benda itu ke sana.
 
 **Kunci: B.** Kunci menyebut objek, kedua sisi, dan arah tujuan lipatan secara konkret.
 
-## 40. Sedang
+## 40. Sedang — ID 28120
 
-Petunjuk meminjam buku meminta pemeriksaan kondisi sebelum menulis kartu pinjam. Mengapa pemeriksaan perlu dilakukan pada tahap itu?
+Petunjuk peminjaman buku meminta kondisi buku diperiksa sebelum dicatat pada kartu. Mengapa pemeriksaan dilakukan di awal?
 
-A. agar semua buku rusak langsung dianggap milik peminjam
-B. agar kartu pinjam tidak perlu digunakan
-C. agar kondisi buku diketahui sebelum peminjaman dicatat
-D. agar judul buku dapat diganti saat dipinjam
+- **A.** Agar kondisi buku setelah dikembalikan sudah pasti diketahui.
+- **B.** Agar judul buku tidak perlu dicatat.
+- **C.** Agar kondisi buku saat mulai dipinjam tercatat tepat.
+- **D.** Agar semua buku diganti sampulnya.
 
-**Kunci: C.** Pemeriksaan awal mencatat keadaan buku sebelum proses peminjaman, bukan mengubah judul atau menyalahkan peminjam.
+**Kunci: C.** Kondisi awal perlu diketahui sebelum catatan peminjaman dibuat.
 
-## 41. Sedang
+## 41. Sedang — ID 28122
 
-Urutan menata tanaman: kelompokkan pot sesuai label, tempatkan di petak yang ditandai, periksa jaraknya. Kalimat penutup paling sesuai ialah ...
+Petunjuk pameran meja: kelompokkan kartu sesuai warna, taruh sesuai label kelompok, periksa apakah semua tulisan terbaca. Mana kalimat penutup yang paling sesuai?
 
-A. Pastikan tidak ada pot yang menghalangi jalan setapak.
-B. Ganti semua label dengan nama teman.
-C. Ceritakan pengalaman liburan setelah menata pot.
-D. Beli semua jenis pot yang terlihat di pasar.
+- **A.** Pastikan setiap kelompok kartu berada pada label yang sesuai dan tulisannya terbaca.
+- **B.** Tambahkan kartu baru dengan warna sembarang.
+- **C.** Ubah tulisan semua kartu walau sudah terbaca.
+- **D.** Kumpulkan semua kartu menjadi satu tumpukan.
 
-**Kunci: A.** Kunci memeriksa hasil penataan dalam kaitannya dengan jalur taman; pilihan lain menambah kegiatan di luar tujuan.
+**Kunci: A.** Cek akhir harus menguatkan aturan pengelompokan dan keterbacaan.
 
-## 42. Sedang
+## 42. Sedang — ID 28124
 
 “Tambahkan air sampai garis batas pada botol.” Bagaimana mengetahui jumlah air sudah cukup?
 
-A. air melewati tutup botol
-B. botol berubah warna ketika diangkat
-C. seluruh botol harus terasa sangat berat
-D. permukaan air tepat mencapai garis batas
+- **A.** air melewati tutup botol
+- **B.** botol berubah warna ketika diangkat
+- **C.** seluruh botol harus terasa sangat berat
+- **D.** permukaan air tepat mencapai garis batas
 
 **Kunci: D.** Petunjuk menggunakan tanda tinggi air sebagai ukuran kecukupan yang dapat diperiksa.
 
-## 43. Sedang
+## 43. Sedang — ID 28126
 
-Daftar alat menyebut pensil dan penggaris. Langkahnya meminta menggambar lingkaran dengan jangka. Apa kelemahan petunjuk itu?
+Daftar alat menyebut pensil dan penggaris. Pada langkah ketiga, pembaca diminta menggambar lingkaran dengan jangka. Kekurangan daftar itu adalah ...
 
-A. judul pasti terlalu pendek untuk dibaca
-B. alat yang dipakai pada langkah belum tercantum pada daftar
-C. langkah harus dihapus karena tidak boleh memakai jangka
-D. semua alat sudah tercantum lengkap
+- **A.** penggaris ditulis sebelum pensil
+- **B.** jangka belum tercantum sebagai alat yang perlu disiapkan
+- **C.** kata lingkaran tidak ditulis sebagai alat
+- **D.** pensil tidak diberi keterangan warna
 
-**Kunci: B.** Pembaca belum diminta menyiapkan jangka yang digunakan; daftar perlu disesuaikan dengan langkah.
+**Kunci: B.** Jangka digunakan tetapi belum ada pada daftar persiapan.
 
-## 44. Sedang
+## 44. Sedang — ID 28128
 
-Prosedur membuat penanda buku menyebut melubangi kertas dengan alat pelubang yang digunakan guru. Apa tugas murid sebelum memasang pita?
+Pada kartu hias telah ditandai tempat untuk pita. Menurut petunjuk, guru menyiapkan lubang pada tanda itu, lalu murid memasang pita. Apa yang dilakukan murid setelah menandai kartu?
 
-A. membuat lubang lain dengan alat yang tidak disebut
-B. menghapus tanda lubang tanpa memeriksa
-C. mengikat pita sebelum tersedia lubang
-D. menyerahkan bagian yang ditandai untuk dilubangi guru
+- **A.** Pasang pita sebelum kartu siap.
+- **B.** Hapus semua tanda sebelum menyerahkan kartu.
+- **C.** Tempel pita pada kartu lain agar tidak menunggu.
+- **D.** Serahkan kartu bertanda kepada guru dan tunggu lubang siap.
 
-**Kunci: D.** Tanda menentukan tempat lubang dan penggunaan alat dilakukan guru sesuai petunjuk; pita dipasang sesudah lubang tersedia.
+**Kunci: D.** Guru menyelesaikan bagian yang menjadi prasyarat; pemasangan pita dilakukan sesudahnya.
 
-## 45. Sedang
+## 45. Sedang — ID 28130
 
-Kalimat “Aduk bahan itu sampai rata lalu diamkan lima menit” memuat berapa tindakan utama?
+“Susun semua kartu, lalu hitung jumlahnya sebelum menulis hasil.” Ada berapa tindakan utama yang diminta?
 
-A. satu: hanya mengaduk
-B. empat: menimbang, membeli, menanam, dan menyiram
-C. tiga: mengaduk, memotong, dan membeli
-D. dua: mengaduk dan mendiamkan
+- **A.** Dua: menyusun dan menulis.
+- **B.** Dua: menghitung dan menulis.
+- **C.** Satu: menghitung.
+- **D.** Tiga: menyusun, menghitung, menulis.
 
-**Kunci: D.** Kata aduk dan diamkan merupakan dua tindakan yang berbeda; rata serta lima menit memberi kondisi dan waktu.
+**Kunci: D.** Tiga kata kerja susun, hitung dan tulis masing-masing menunjukkan tindakan.
 
-## 46. Sedang
+## 46. Sedang — ID 28132
 
 Petunjuk mengemas kartu harus menjaga sudut tidak terlipat. Langkah mana paling mendukung tujuan itu?
 
-A. tekan kartu ke wadah yang terlalu kecil
-B. susun kartu sejajar lalu pilih wadah yang cukup besar
-C. lipat setiap sudut agar lebih mudah masuk
-D. ikat hanya satu sudut hingga semua kartu melengkung
+- **A.** tekan kartu ke wadah yang terlalu kecil
+- **B.** susun kartu sejajar lalu pilih wadah yang cukup besar
+- **C.** lipat setiap sudut agar lebih mudah masuk
+- **D.** ikat hanya satu sudut hingga semua kartu melengkung
 
 **Kunci: B.** Penyusunan sejajar dan wadah cukup besar menjaga bentuk kartu tanpa memaksakan lipatan.
 
-## 47. Sedang
+## 47. Sedang — ID 28134
 
-Sebuah langkah berbunyi, “Bersihkan dan letakkan dengan benar.” Apa yang perlu ditambahkan agar dapat diikuti?
+Draf: “Bersihkan dan letakkan dengan benar.” Tanpa konteks lain, pembaca sulit mengikuti kalimat itu. Informasi apa yang paling perlu ditambahkan?
 
-A. warna sepatu penulis
-B. jumlah paragraf cerita lain
-C. nama benda dan tempat meletakkannya
-D. nama makanan kesukaan pembaca
+- **A.** Nama penulis dan tanggal draf dibuat.
+- **B.** Ukuran tulisan dan warna halaman.
+- **C.** Nama benda yang dibersihkan dan tempat tujuan.
+- **D.** Judul kegiatan tanpa rincian benda.
 
-**Kunci: C.** Benda dan tujuan letak belum disebut, sehingga pembaca tidak tahu apa yang dibersihkan atau ke mana diletakkan.
+**Kunci: C.** Objek tindakan dan tempat penyimpanan belum jelas.
 
-## 48. Sedang
+## 48. Sedang — ID 28136
 
 Petunjuk membuat pola memakai dua warna bergantian. Setelah merah, biru, merah, biru, warna berikutnya harus ...
 
-A. warna apa pun tanpa aturan
-B. merah
-C. biru
-D. merah dan biru sekaligus
+- **A.** warna apa pun tanpa aturan
+- **B.** merah
+- **C.** biru
+- **D.** merah dan biru sekaligus
 
 **Kunci: B.** Dua warna bergantian berarti sesudah biru kembali ke merah.
 
-## 49. Sedang
+## 49. Sedang — ID 28138
 
 Dua langkah petunjuk tampak bertukar: “Tutup amplop” ditulis sebelum “Masukkan surat”. Bagaimana membetulkannya?
 
-A. masukkan surat dahulu, kemudian tutup amplop
-B. tutup amplop dua kali lalu masukkan surat
-C. tulis kedua langkah sebagai kejadian serentak
-D. hapus langkah memasukkan surat
+- **A.** masukkan surat dahulu, kemudian tutup amplop
+- **B.** tutup amplop dua kali lalu masukkan surat
+- **C.** tulis kedua langkah sebagai kejadian serentak
+- **D.** hapus langkah memasukkan surat
 
 **Kunci: A.** Surat memerlukan amplop masih terbuka; penutupan dilakukan setelah isi masuk.
 
-## 50. Sedang
+## 50. Sedang — ID 28140
 
-Petunjuk menyebut “Ulangi langkah kedua sampai semua pot berlabel.” Apa yang menandai pengulangan selesai?
+Petunjuk kartu pameran berbunyi “Ulangi langkah kedua sampai semua kartu mempunyai judul.” Kapan pengulangan berhenti?
 
-A. tulisan pada satu label sudah paling panjang
-B. semua label masih berada di meja
-C. satu pot saja sudah diberi label
-D. setiap pot sudah mempunyai label
+- **A.** Ketika hanya kartu pertama diberi judul.
+- **B.** Ketika daftar judul sudah disiapkan.
+- **C.** Ketika jumlah kartu sudah dihitung.
+- **D.** Ketika setiap kartu sudah memiliki judul.
 
-**Kunci: D.** Kondisi semua pot berlabel menjadi batas pengulangan yang dinyatakan pada petunjuk.
+**Kunci: D.** Sampai semua kartu memiliki judul menjadi batas berhenti.
 
-## 51. Sedang
+## 51. Sedang — ID 28142
 
 Dina hendak menuliskan cara menggunakan penggaris. Kalimat mana paling tepat menjelaskan awal pengukuran?
 
-A. Pilih angka paling besar sebagai panjang benda.
-B. Mulai mengukur dari angka yang disukai.
-C. Tempatkan tanda nol penggaris sejajar dengan ujung benda.
-D. Tempelkan ujung kayu penggaris tanpa melihat tanda nol.
+- **A.** Pilih angka paling besar sebagai panjang benda.
+- **B.** Mulai mengukur dari angka yang disukai.
+- **C.** Tempatkan tanda nol penggaris sejajar dengan ujung benda.
+- **D.** Tempelkan ujung kayu penggaris tanpa melihat tanda nol.
 
 **Kunci: C.** Titik nol menjadi awal pembacaan ukuran; ujung fisik penggaris belum tentu tepat pada nol.
 
-## 52. Sedang
+## 52. Sedang — ID 28144
 
-“Jika tanah masih basah, tunda penyiraman.” Setelah diperiksa, tanah masih basah. Apa yang dilakukan sesuai petunjuk?
+“Jika catatan belum lengkap, tunda pemasangan label.” Setelah diperiksa, catatan memang belum lengkap. Apa tindakan sesuai aturan?
 
-A. langsung mengganti tanaman
-B. belum menyiram pada saat itu
-C. menghapus syarat tanah basah
-D. menambah air sebanyak mungkin
+- **A.** Pasang label, lalu periksa catatan.
+- **B.** Tunda pemasangan label dan lengkapi catatan.
+- **C.** Pasang label yang tidak berkaitan.
+- **D.** Biarkan catatan belum lengkap dan nyatakan selesai.
 
-**Kunci: B.** Kondisi yang diperiksa memenuhi syarat penundaan, sehingga tindakan menyiram belum dilakukan.
+**Kunci: B.** Kondisi belum lengkap mengharuskan penundaan; catatan dilengkapi dulu.
 
-## 53. Sedang
+## 53. Sedang — ID 28146
 
-Petunjuk membuat daftar tugas menyebut nama anggota harus diperiksa sebelum ditempel. Tujuan langkah pemeriksaan ialah ...
+Ada daftar tugas kelompok fiksi yang mencantumkan peran penulis, pembaca, dan penyunting. Petunjuk meminta mencocokkan peran dengan tugas sebelum dipajang. Apa tujuan langkah itu?
 
-A. membuat daftar tidak pernah selesai
-B. mengganti semua nama dengan nomor acak
-C. menghindari nama tertinggal atau tertukar
-D. menambah nama yang tidak ada dalam kelompok
+- **A.** Membuat semua anggota mempunyai tugas sama.
+- **B.** Menambah jumlah tugas tanpa alasan.
+- **C.** Mencegah peran atau tugas tertukar maupun terlewat.
+- **D.** Mengganti semua peran menjadi penyunting.
 
-**Kunci: C.** Memeriksa nama membantu memastikan pembagian tugas merujuk anggota yang benar.
+**Kunci: C.** Pemeriksaan memastikan tiap peran dicocokkan dengan tugas yang tepat.
 
-## 54. Sedang
+## 54. Sedang — ID 28148
 
-Sebuah petunjuk berisi langkah 1, 2, 4, dan 5. Langkah 3 belum ditemukan. Apa tindakan yang paling tepat sebelum menjalankan semuanya?
+Petunjuk memuat bagian 1, 2, 4, dan 5. Uraian dari langkah 2 langsung beralih ke hasil akhir. Apa yang sebaiknya dilakukan?
 
-A. jalankan langkah 5 sebelum membaca lainnya
-B. langsung anggap nomor tidak pernah berpengaruh
-C. periksa apakah ada tahap penting yang hilang
-D. ganti semua nomor menjadi angka satu
+- **A.** Ubah angka 4 menjadi 3 tanpa memeriksa isi.
+- **B.** Ikuti langkah terakhir terlebih dahulu.
+- **C.** Periksa apakah langkah ketiga hilang dan mintalah penjelasannya.
+- **D.** Hapus penomoran agar bagian hilang tidak terlihat.
 
-**Kunci: C.** Nomor yang hilang dapat menandai tahap terlewat, sehingga isi perlu diperiksa sebelum mengikuti rangkaian.
+**Kunci: C.** Nomor dan perpindahan ke hasil memberi alasan memeriksa tahap yang hilang.
 
-## 55. Sedang
+## 55. Sedang — ID 28150
 
 Petunjuk menyiapkan meja pameran meminta taplak dipasang sebelum karya diletakkan. Alasan urutan ini paling mungkin ialah ...
 
-A. jumlah meja bertambah setelah taplak dipasang
-B. taplak dapat dirapikan tanpa memindahkan karya yang sudah ditaruh
-C. taplak hanya boleh menyentuh meja kosong selamanya
-D. karya tidak pernah boleh diletakkan pada taplak
+- **A.** jumlah meja bertambah setelah taplak dipasang
+- **B.** taplak dapat dirapikan tanpa memindahkan karya yang sudah ditaruh
+- **C.** taplak hanya boleh menyentuh meja kosong selamanya
+- **D.** karya tidak pernah boleh diletakkan pada taplak
 
 **Kunci: B.** Memasang dan merapikan alas lebih dahulu memudahkan penataan karya tanpa menggesernya kembali.
 
-## 56. Sedang
+## 56. Sedang — ID 28152
 
-Kata “pelan-pelan” pada langkah menarik pita memberi keterangan tentang ...
+“Tarik pita secara perlahan.” Frasa secara perlahan menyatakan ...
 
-A. cara melakukan tindakan
-B. jumlah pita yang dibeli
-C. tempat menyimpan gunting
-D. waktu liburan penulis
+- **A.** cara melakukan tindakan
+- **B.** ukuran pita
+- **C.** jumlah pita
+- **D.** tempat pita diletakkan
 
-**Kunci: A.** Pelan-pelan menerangkan bagaimana pita ditarik, bukan jumlah atau tempat.
+**Kunci: A.** Frasa menerangkan kecepatan atau cara menarik.
 
-## 57. Sedang
+## 57. Sedang — ID 28154
 
 Kalimat “Coba posisi hiasan tanpa lem sebelum merekatkan” meminta pembaca ...
 
-A. menghilangkan tahap perencanaan
-B. menggunakan lem untuk menentukan warna
-C. memeriksa tata letak saat masih dapat diubah
-D. menempel semua hiasan secepat mungkin
+- **A.** menghilangkan tahap perencanaan
+- **B.** menggunakan lem untuk menentukan warna
+- **C.** memeriksa tata letak saat masih dapat diubah
+- **D.** menempel semua hiasan secepat mungkin
 
 **Kunci: C.** Uji tanpa lem memberi kesempatan mengubah posisi sebelum pemasangan menjadi tetap.
 
-## 58. Sedang
+## 58. Sedang — ID 28156
 
-Petunjuk membersihkan rak menyebut lap kering setelah lap lembap. Kalimat mana menuliskan hubungan itu dengan jelas?
+Rak dilap memakai kain lembap, kemudian kain kering. Kalimat petunjuk yang tidak mengubah hubungan kedua tahap itu adalah ...
 
-A. Simpan kedua lap sebelum rak disentuh.
-B. Sesudah dilap lembap, keringkan rak dengan lap kering.
-C. Gunakan dua lap tanpa membedakan urutannya.
-D. Keringkan rak, lalu biarkan kembali basah tanpa sebab.
+- **A.** Setelah dikeringkan, lap rak lagi dengan kain lembap.
+- **B.** Setelah dilap dengan kain lembap, keringkan rak dengan kain kering.
+- **C.** Gunakan kain lembap dan kain kering tanpa urutan.
+- **D.** Gunakan kain kering sebelum kain lembap.
 
-**Kunci: B.** Kunci menunjukkan tahap pengeringan menyusul pembersihan lembap sesuai urutan yang diminta.
+**Kunci: B.** Pengeringan menyusul pembersihan dengan kain lembap.
 
-## 59. Sedang
+## 59. Sedang — ID 28158
 
-Murid diminta menulis petunjuk untuk teman yang belum pernah membuat anyaman. Bagian mana paling perlu diperjelas?
+Petunjuk melipat kertas akan dibaca oleh teman yang belum pernah membuat kartu. Informasi mana terpenting agar ia dapat mengikuti langkah tanpa melihat contoh dari penulis?
 
-A. pujian bahwa anyaman penulis paling bagus
-B. seluruh riwayat hidup pembuat pertama
-C. alasan teman harus sudah mengetahui semua langkah
-D. tindakan dan arah setiap langkah dengan istilah yang dipahami
+- **A.** Nama seluruh pembuat kartu sebelumnya.
+- **B.** Alasan penulis menyukai warna kertas.
+- **C.** Ukuran huruf pada judul petunjuk.
+- **D.** Tindakan, bagian kertas, dan arah setiap lipatan.
 
-**Kunci: D.** Pembaca pemula memerlukan tindakan dan arah yang jelas agar dapat melakukan kegiatan tanpa menebak.
+**Kunci: D.** Pembaca memerlukan tindakan yang jelas, objek bagian kertas, dan arah.
 
-## 60. Sedang
+## 60. Sedang — ID 28160
 
-“Sebelum pulang, hitung alat dan cocokkan dengan daftar.” Kapan kekurangan alat paling mudah diketahui menurut petunjuk?
+“Sebelum kegiatan berakhir, hitung alat gambar dan cocokkan dengan daftar.” Apa yang menunjukkan bahwa satu alat belum kembali?
 
-A. hanya ketika daftar sudah dibuang
-B. saat jumlah alat dibandingkan dengan daftar sebelum pulang
-C. sebelum alat pernah disiapkan dan dihitung
-D. setelah semua orang pulang tanpa pemeriksaan
+- **A.** Salah satu kotak penyimpanan baru diganti.
+- **B.** Jumlah atau jenis alat hasil pemeriksaan belum sesuai daftar.
+- **C.** Judul daftar menggunakan huruf besar.
+- **D.** Meja telah dibersihkan.
 
-**Kunci: B.** Perbandingan dengan daftar pada waktu pemeriksaan menunjukkan apakah ada alat yang belum kembali.
+**Kunci: B.** Perbandingan isi alat dengan daftar menunjukkan kekurangan.
 
-## 61. Sulit
+## 61. Sulit — ID 28162
 
-Petunjuk pengiriman kartu mensyaratkan alamat diperiksa sebelum kartu dimasukkan, kartu dimasukkan sebelum amplop ditutup, dan perekat dibiarkan kering sebelum amplop ditumpuk. Urutan mana memenuhi semuanya?
+Kartu tata kerja: periksa judul sebelum melipat kartu; kartu dilipat sebelum dihias; hiasan yang sudah kering baru boleh ditumpuk. Selain itu, hiasan ditempel setelah kartu dilipat. Urutan mana dapat dipasang pada kartu petunjuk?
 
-A. periksa alamat–masukkan kartu–tutup amplop–tumpuk–keringkan perekat
-B. periksa alamat–tutup amplop–masukkan kartu–keringkan perekat–tumpuk
-C. periksa alamat–masukkan kartu–tutup amplop–keringkan perekat–tumpuk
-D. masukkan kartu–periksa alamat–tutup amplop–keringkan perekat–tumpuk
+- **A.** Lipat → periksa judul → hias → tunggu kering → tumpuk.
+- **B.** Periksa judul → hias → lipat → tunggu kering → tumpuk.
+- **C.** Periksa judul → lipat → hias → tunggu kering → tumpuk.
+- **D.** Periksa judul → lipat → hias → tumpuk → tunggu kering.
 
-**Kunci: C.** Kunci mempertahankan tiga hubungan: pemeriksaan mendahului memasukkan, memasukkan mendahului menutup, dan pengeringan mendahului penumpukan. Tiap pengecoh membalik satu hubungan tersebut.
+**Kunci: C.** Pemeriksaan mendahului lipatan, lipatan mendahului hiasan, dan menunggu kering mendahului tumpukan.
 
-## 62. Sulit
+## 62. Sulit — ID 28164
 
-Kartu hias harus memiliki judul yang tetap terlihat dan lem hanya di belakang hiasan. Petunjuk awal berbunyi “Oleskan lem, tentukan letak, lalu tempel.” Revisi mana mengatasi kedua kelemahannya?
+Kartu hias harus memiliki judul terbaca, dan lem hanya di belakang hiasan. Draf berbunyi “Beri lem, tentukan letak, lalu tempel.” Mana revisi yang memungkinkan letak diperiksa sebelum penempelan dan menjaga kedua batas?
 
-A. coba letak di atas judul, beri lem di belakang hiasan, lalu tempel
-B. coba letak, beri lem pada judul agar hiasan kuat, lalu tempel
-C. coba letak tanpa menutup judul, beri lem di belakang hiasan, lalu tempel
-D. beri lem di belakang hiasan, tempel, lalu periksa apakah judul tertutup
+- **A.** Coba letak pada judul, beri lem di belakang hiasan, lalu tempel.
+- **B.** Coba letak tanpa menutup judul, beri lem di atas judul, lalu tempel.
+- **C.** Coba letak tanpa menutup judul, beri lem di belakang hiasan, lalu tempel.
+- **D.** Beri lem di belakang hiasan, tempel langsung, lalu periksa judul.
 
-**Kunci: C.** Posisi harus diuji sebelum lem dan tidak menutup judul; lem juga perlu ditempatkan pada bagian yang ditentukan. Pengecoh masing-masing memeriksa terlambat atau melanggar tempat lem maupun judul.
+**Kunci: C.** Uji posisi dulu, lindungi judul, dan beri lem pada sisi yang ditentukan.
 
-## 63. Sulit
+## 63. Sulit — ID 28166
 
-Enam kartu terdiri atas dua kartu biru dan empat putih. Kartu biru perlu dua lubang, kartu putih satu; semua perlu satu pita. Lubang dibuat guru setelah tanda diperiksa. Rencana mana mempertahankan jenis, urutan, dan pembagian bahan?
+Enam kartu akan diberi tanda lingkaran dan satu pita hias masing-masing. Dua kartu biru perlu dua lingkaran, empat kartu putih satu lingkaran. Tanda diperiksa sebelum pita ditempel. Rencana mana tepat?
 
-A. tandai lubang sesuai warna, minta guru melubangi setelah diperiksa, lalu pasang satu pita tiap kartu
-B. tandai sesuai warna, periksa dan minta guru melubangi, lalu pasang dua pita pada setiap kartu biru
-C. tandai satu lubang pada semua kartu, periksa dan serahkan ke guru, lalu beri satu pita tiap kartu
-D. tandai sesuai warna dan pasang pita sebelum guru membuat lubang yang diperiksa
+- **A.** Beri dua lingkaran pada tiap kartu biru dan satu pada tiap kartu putih, periksa, lalu pasang satu pita per kartu.
+- **B.** Beri satu lingkaran pada semua kartu, periksa, lalu pasang pita.
+- **C.** Beri lingkaran sesuai warna, pasang pita, lalu periksa tanda.
+- **D.** Beri lingkaran sesuai warna dan periksa, lalu dua pita pada setiap kartu biru.
 
-**Kunci: A.** Kunci membedakan jumlah lubang menurut warna, menempatkan pemeriksaan sebelum pelubangan, dan membagi satu pita per kartu. Tiap pengecoh mempertahankan sebagian syarat tetapi mengubah lubang, urutan, atau pita.
+**Kunci: A.** Jumlah tanda bergantung warna, satu pita per kartu, pemeriksaan sebelum pemasangan.
 
-## 64. Sulit
+## 64. Sulit — ID 28168
 
-Wadah A dan B sama-sama berisi air. Petunjuk meminta air A dipindah ke wadah C, air B tetap di B, lalu A yang kosong diletakkan di rak bawah dan C di rak atas. Kalimat mana menjaga asal isi sekaligus tujuan kedua wadah?
+Kotak kertas A berisi lima kartu merah, B tiga kartu biru, C kosong. Petunjuk meminta isi A dipindah ke C tanpa mengubah isi B, lalu A kosong diberi label bawah dan C label atas. Hasil mana menandakan prosedur terlaksana?
 
-A. Pindahkan isi B ke C; letakkan A di bawah dan C di atas, sementara B menjadi kosong.
-B. Pindahkan isi A ke B; letakkan A kosong di bawah dan C yang kosong di atas.
-C. Pindahkan isi A ke C; letakkan A kosong di bawah dan C di atas, sementara B tetap berisi.
-D. Pindahkan isi A ke C; letakkan C di bawah dan A kosong di atas, sementara B tetap berisi.
+- **A.** A kosong berlabel atas, B tiga biru, C lima merah berlabel bawah.
+- **B.** A lima merah berlabel bawah, B kosong, C tiga biru berlabel atas.
+- **C.** A kosong berlabel bawah, B tiga biru, C lima merah berlabel atas.
+- **D.** A kosong berlabel bawah, B lima merah, C tiga biru berlabel atas.
 
-**Kunci: C.** Kunci memeriksa tiga hubungan: air berasal dari A menuju C, air B tidak dipindah, serta A dan C menempati rak yang berbeda sesuai aturan. Tiap pengecoh menukar satu hubungan.
+**Kunci: C.** A kehilangan lima merah ke C, B tetap tiga biru, dan label A bawah/C atas.
 
-## 65. Sulit
+## 65. Sulit — ID 28170
 
-Hanya pot yang tanahnya kering boleh disiram. Pot A kering berada di depan C yang juga kering; B lembap berada di samping. Jalur menuju C baru terbuka setelah A dipindah usai disiram. Air cukup untuk dua pot. Rencana mana sesuai?
+Permainan kartu: kartu A dan C belum memiliki judul; B sudah memiliki judul. C hanya boleh diubah setelah A diberi judul dan dipindah ke kolom “selesai”. Tersedia dua label judul. Petunjuk mana memenuhi semua aturan?
 
-A. siram A, pindahkan, lalu bagi air untuk B dan C tanpa memeriksa kelembapannya
-B. lewati A yang belum dipindah untuk menyiram C, kemudian siram A dan biarkan B
-C. siram A lalu pindahkan ke tanda aman, lewat jalurnya untuk menyiram C, dan biarkan B
-D. siram A dan B dahulu, lalu gunakan sisa yang belum tersedia untuk menyiram C
+- **A.** Beri judul C terlebih dahulu, lalu A, dan biarkan B.
+- **B.** Beri judul A dan B, pindahkan A, lalu beri judul C.
+- **C.** Beri judul A, pindahkan A ke kolom selesai, beri judul C, biarkan B.
+- **D.** Pindahkan A tanpa judul, beri judul C, lalu beri judul A.
 
-**Kunci: C.** Kunci menyatukan syarat tanah kering, jalur yang harus dibuka melalui A, dan persediaan dua pot. Pengecoh mengubah sasaran, melewati batas jalur, atau memakai air untuk pot yang tidak memenuhi syarat.
+**Kunci: C.** Dua label untuk A dan C; A harus selesai diberi judul dan dipindah sebelum mengubah C. B tidak perlu label.
 
-## 66. Sulit
+## 66. Sulit — ID 28172
 
-Dalam petunjuk pameran, label dipasang setelah nama pembuat diperiksa, tetapi sebelum karya diletakkan di meja. Seorang murid sudah menaruh karya tanpa memeriksa nama. Langkah pemulihan mana menjaga maksud petunjuk?
+Pada petunjuk pameran, label karya dipasang setelah judul diperiksa dan sebelum karya dimasukkan ke map. Satu karya sudah masuk map tanpa diperiksa. Apa tindakan pemulihan yang menjaga ketiga tahap?
 
-A. angkat karya seperlunya, periksa nama dan pasang label, lalu letakkan kembali
-B. angkat karya, periksa nama, letakkan kembali, lalu pasang label pada akhir
-C. angkat karya, periksa letak meja saja, pasang label, lalu letakkan kembali
-D. angkat karya, pasang label, periksa nama pembuat, lalu letakkan kembali
+- **A.** Keluarkan karya, periksa judul, pasang label, lalu masukkan kembali.
+- **B.** Keluarkan karya, periksa judul, masukkan kembali, baru pasang label.
+- **C.** Keluarkan karya, pasang label, periksa judul, baru masukkan kembali.
+- **D.** Periksa warna map tanpa mengeluarkan karya, kemudian nyatakan selesai.
 
-**Kunci: A.** Urutan akhir harus memuat pemeriksaan nama, pemasangan label, lalu penempatan karya. Kunci memulihkan ketiganya setelah kesalahan awal; pilihan lain memeriksa nama terlambat, memasang label terlambat, atau memeriksa hal yang berbeda.
+**Kunci: A.** Memulihkan urutan pemeriksaan judul, pemasangan label, penempatan.
 
-## 67. Sulit
+## 67. Sulit — ID 28174
 
-Prosedur menyusun paket meminta dua buku per paket dan label dipasang setelah isinya diperiksa. Tersedia delapan buku untuk empat paket. Mana langkah penutup yang tepat?
+Empat map akan diisi dua kartu masing-masing. Label “lengkap” hanya boleh dipasang setelah isi setiap map diperiksa. Delapan kartu sudah dibagi, tetapi guru belum melihat pembagiannya. Tindakan penutup paling tepat?
 
-A. pasang label, bagi dua buku per paket, lalu periksa isi masing-masing
-B. periksa dua buku pada tiap paket, lalu pasang label pada keempat paket
-C. periksa delapan buku secara total saja, bagi ke empat paket, lalu pasang label
-D. isi dua buku per paket, periksa sisi kemasannya saja, lalu pasang label
+- **A.** Hitung delapan kartu secara keseluruhan, lalu pasang label pada semua map.
+- **B.** Periksa apakah tiap map berisi dua kartu, lalu pasang label lengkap pada semua map yang benar.
+- **C.** Pasang label lengkap, lalu periksa jumlah tiap map.
+- **D.** Periksa warna luar tiap map, lalu pasang label lengkap.
 
-**Kunci: B.** Kunci memeriksa isi dua buku pada setiap paket sebelum label. Jumlah total, pemeriksaan kemasan, atau pemeriksaan sesudah label belum memenuhi sasaran dan urutan pemeriksaan isi.
+**Kunci: B.** Jumlah total delapan tidak menjamin pembagian dua per map; pemeriksaan isi sebelum label.
 
-## 68. Sulit
+## 68. Sulit — ID 28176
 
-Rancangan menetapkan pita 20 sentimeter dan kartu 10 sentimeter. Daftar bahan sudah benar, tetapi langkah pertama menulis pita 2 sentimeter dan langkah kedua kartu 20 sentimeter. Revisi mana menyelaraskan kedua ukuran tanpa mengubah rancangan?
+Rancangan kartu membutuhkan pita 20 cm dan kartu 10 cm. Daftar bahan sudah benar. Draf langkah menulis pita 2 cm dan kartu 20 cm. Perbaikan apa menjaga rancangan?
 
-A. ubah daftar bahan mengikuti pita 2 sentimeter dan kartu 20 sentimeter pada kedua langkah
-B. ubah pita menjadi 20 sentimeter tetapi pertahankan kartu 20 sentimeter pada langkah kedua
-C. ubah pita pada langkah pertama menjadi 20 sentimeter dan kartu pada langkah kedua menjadi 10 sentimeter
-D. pertahankan pita 2 sentimeter dan ubah kartu pada langkah kedua menjadi 10 sentimeter
+- **A.** Ganti hanya ukuran pita menjadi 20 cm.
+- **B.** Ganti hanya ukuran kartu menjadi 10 cm.
+- **C.** Ganti 2 cm pada pita menjadi 20 cm dan 20 cm pada kartu menjadi 10 cm.
+- **D.** Ubah daftar bahan menjadi pita 2 cm dan kartu 20 cm.
 
-**Kunci: C.** Ada dua ketidakcocokan terpisah terhadap rancangan. Kunci memperbaiki keduanya pada langkah, sedangkan dua opsi hanya satu perbaikan dan satu opsi justru mengubah acuan yang sudah benar.
+**Kunci: C.** Dua ukuran salah pada langkah; acuan daftar bahan tidak boleh berubah.
 
-## 69. Sulit
+## 69. Sulit — ID 28178
 
 Langkah melukis harus dimulai dengan menyiapkan alas. Kuas dibilas sebelum berganti warna, dan karya dikeringkan sebelum disimpan. Urutan mana tetap dapat diikuti tanpa melanggar tiga syarat?
 
-A. siapkan alas–pakai warna pertama–bilas kuas–pakai warna kedua–keringkan–simpan
-B. siapkan alas–pakai warna pertama–pakai warna kedua–bilas kuas–keringkan–simpan
-C. siapkan alas–pakai warna pertama–bilas kuas–pakai warna kedua–simpan–keringkan
-D. pakai warna pertama–siapkan alas–bilas kuas–pakai warna kedua–keringkan–simpan
+- **A.** siapkan alas–pakai warna pertama–bilas kuas–pakai warna kedua–keringkan–simpan
+- **B.** siapkan alas–pakai warna pertama–pakai warna kedua–bilas kuas–keringkan–simpan
+- **C.** siapkan alas–pakai warna pertama–bilas kuas–pakai warna kedua–simpan–keringkan
+- **D.** pakai warna pertama–siapkan alas–bilas kuas–pakai warna kedua–keringkan–simpan
 
 **Kunci: A.** Kunci menempatkan persiapan sebelum melukis, pembilasan sebelum pergantian warna, dan pengeringan sebelum penyimpanan. Masing-masing urutan lain membalik satu syarat.
 
-## 70. Sulit
+## 70. Sulit — ID 28180
 
-Kotak A dan B harus diberi label sesuai namanya; label yang basah menunggu kering. Label A kering, label B basah. Pemeriksaan nama harus sebelum penempelan, dan daftar akhir dicentang setelah keduanya terpasang. Urutan mana memenuhi semua syarat?
 
-A. periksa nama, tempel A lalu centang daftar akhir sambil menunggu B kering
-B. tempel A, tunggu dan tempel B, lalu baru periksa nama serta centang daftar
-C. periksa nama, tempel A, tunggu B kering lalu tempel B, kemudian centang daftar akhir
-D. periksa nama, tempel A dan B saat itu, lalu tunggu B kering sebelum mencentang daftar
 
-**Kunci: C.** Kunci menggabungkan pemeriksaan sebelum menempel, cabang menunggu label basah, dan pemeriksaan akhir sesudah dua label terpasang. Masing-masing pengecoh melanggar satu hubungan itu.
+![Ilustrasi soal](gambar/revisi-indo3-prosedur-070.png)
 
-## 71. Sulit
 
-Kegiatan menyiapkan buah meminta wadah dibersihkan dahulu, buah dicuci sebelum dikeringkan, dan buah masuk wadah setelah kering. Urutan sementara: bersihkan wadah–keringkan buah–cuci buah–masukkan. Perbaikan mana menjaga ketiga syarat?
+Kedua label harus diperiksa namanya sebelum ditempel; label basah harus menunggu kering. Daftar selesai baru dicentang setelah keduanya terpasang. Apa urutan yang paling tepat?
 
-A. cuci buah–keringkan buah–masukkan–bersihkan wadah
-B. bersihkan wadah–cuci buah–masukkan–keringkan buah
-C. bersihkan wadah–keringkan buah–cuci buah–masukkan
-D. bersihkan wadah–cuci buah–keringkan buah–masukkan
+- **A.** Periksa nama, tempel A, centang daftar sebelum menunggu B kering.
+- **B.** Tempel A, tunggu B kering dan tempel, baru periksa nama lalu centang.
+- **C.** Periksa nama, tempel A, tunggu B kering lalu tempel B, centang daftar.
+- **D.** Periksa nama, tempel kedua label sekarang, tunggu B kering lalu centang.
 
-**Kunci: D.** Kunci memperbaiki letak pengeringan sekaligus menjaga wadah dibersihkan dahulu dan buah masuk setelah kering. Tiap pengecoh menyisakan satu hubungan yang terbalik.
+**Kunci: C.** A boleh ditempel setelah diperiksa. B menunggu kering; centang setelah dua label terpasang.
 
-## 72. Sulit
+## 71. Sulit — ID 28182
 
-Kelompok akan membuat empat label yang ukurannya sama. Mereka harus menentukan ukuran lebih dahulu dan memeriksa tiap label sebelum dipotong oleh guru. Petunjuk mana paling lengkap?
+Kartu kegiatan menulis: siapkan templat kosong lebih dahulu, tulis isi sebelum memeriksa, dan isi harus diperiksa sebelum dipajang. Draf: siapkan templat–periksa–tulis–pajang. Dua langkah mana perlu ditukar?
 
-A. tentukan ukuran, tandai dua label sama besar, periksa, lalu serahkan ke guru untuk dipotong
-B. tentukan ukuran, tandai empat label sama besar, periksa, lalu serahkan kepada guru untuk dipotong
-C. tentukan ukuran, tandai empat label sama besar, minta guru memotong, lalu periksa
-D. tentukan ukuran, tandai empat label dengan ukuran berbeda, periksa, lalu serahkan ke guru
+- **A.** Siapkan templat dan periksa.
+- **B.** Tulis dan pajang.
+- **C.** Pajang dan siapkan templat.
+- **D.** Periksa dan tulis.
 
-**Kunci: B.** Kunci menjaga jumlah empat, ukuran sama, dan pemeriksaan sebelum pemotongan oleh guru. Pengecoh masing-masing membalik pemeriksaan, mengubah jumlah, atau mengubah kesamaan ukuran.
+**Kunci: D.** Menukar dua langkah tengah menghasilkan siapkan, tulis, periksa, pajang.
 
-## 73. Sulit
+## 72. Sulit — ID 28184
 
-Buku cerita harus di rak kiri dan pengetahuan di kanan. Buku A sudah dikenal sebagai cerita, B sebagai pengetahuan, C belum jelas. Daftar akhir baru ditandai setelah ketiganya ditempatkan dengan benar. Rencana mana lengkap?
+Templat pameran membutuhkan empat label sama besar. Ukuran dipilih sebelum tanda digambar; tanda harus diperiksa sebelum guru menyiapkan label. Pilih draf yang lengkap.
 
-A. periksa jenis C, lalu tempatkan semua buku di kanan agar mudah dihitung sebelum menandai daftar
-B. taruh A kiri dan B kanan, tempatkan C di kiri karena belum jelas, lalu tandai daftar
-C. taruh A kiri dan B kanan, periksa jenis C lalu tempatkan sesuai hasil, baru tandai daftar akhir
-D. taruh A kiri dan B kanan, tandai daftar akhir, lalu periksa serta tempatkan C
+- **A.** Tentukan ukuran, tandai dua label sama besar, periksa, lalu serahkan kepada guru.
+- **B.** Tentukan ukuran, tandai empat label sama besar, periksa, lalu serahkan kepada guru.
+- **C.** Tentukan ukuran, tandai empat label, serahkan kepada guru, lalu periksa.
+- **D.** Tentukan ukuran, tandai empat label berbeda besar, periksa, lalu serahkan kepada guru.
 
-**Kunci: C.** Kunci tidak menyamakan ketidakpastian satu buku dengan jenis tertentu dan menunggu semua penempatan benar sebelum menandai selesai. Pengecoh mengakhiri terlalu awal, menebak C, atau mengubah aturan rak.
+**Kunci: B.** Jumlah empat, ukuran sama, pemeriksaan sebelum penyiapan oleh guru.
 
-## 74. Sulit
+## 73. Sulit — ID 28186
 
-A berisi 100 mililiter air. Petunjuk meminta memindahkan 40 mililiter dari A ke B, kemudian menambah air ke A sampai tanda 150 mililiter. B tidak diberi tambahan lagi. Apa maksud langkah penambahan itu?
+Buku cerita di rak kiri, pengetahuan di kanan. A cerita, B pengetahuan, C belum diketahui jenisnya. Daftar selesai hanya dicentang apabila semua buku sudah benar tempatnya. Petunjuk mana sesuai?
 
-A. tambahkan 90 mililiter ke A dan biarkan 40 mililiter di B
-B. tambahkan 90 mililiter ke B dan biarkan sisa 60 mililiter di A
-C. tambahkan 150 mililiter ke A dan biarkan 40 mililiter di B
-D. tambahkan 50 mililiter ke A dan biarkan 40 mililiter di B
+- **A.** Taruh A di kiri dan B di kanan, centang, lalu periksa jenis C.
+- **B.** Taruh A serta C di kiri, B di kanan, lalu centang tanpa memeriksa C.
+- **C.** Taruh A di kiri dan B di kanan, periksa jenis C lalu tempatkan sesuai hasil, baru centang.
+- **D.** Periksa jenis C, lalu letakkan semua buku di kanan sebelum centang.
 
-**Kunci: A.** Sesudah pemindahan, A tinggal 60 dan B berisi 40 mililiter. Sampai 150 menyatakan jumlah akhir di A, sehingga tambahan 90 masuk A, bukan jumlah awal 100 atau tambahan ke B.
+**Kunci: C.** A dan B pasti, C perlu pemeriksaan, baru semua dapat dinyatakan selesai.
 
-## 75. Sulit
+## 74. Sulit — ID 28188
 
-Pengamatan dijadwalkan pukul 08.00, 10.00, dan 12.00; hasil dicatat segera setelah tiap pengamatan. Jika hujan, pengamatan luar ruangan berikutnya ditunda dan alasannya dicatat. Hujan mulai pukul 11.00 dan masih berlangsung pada pukul 12.00. Rencana mana sesuai?
+Kotak A berisi 10 kartu, B kosong. Petunjuk berbunyi “Pindahkan 4 kartu dari A ke B, kemudian tambah kartu dari persediaan ke A sampai jumlahnya 15.” Tidak ada penambahan untuk B. Berapa kartu baru yang masuk A?
 
-A. amati 08.00 dan 10.00, tunggu 12.00 untuk menulis seluruh catatan dari ingatan
-B. amati dan catat 08.00 serta 10.00, lalu hapus slot 12.00 tanpa keterangan
-C. amati dan catat pada ketiga jadwal, lalu tulis hujan hanya sesudah kegiatan luar ruangan
-D. amati dan catat pada 08.00 serta 10.00, lalu catat penundaan 12.00 karena hujan
+- **A.** 9 kartu
+- **B.** 5 kartu
+- **C.** 15 kartu
+- **D.** 4 kartu
 
-**Kunci: D.** Kunci menjaga pencatatan segera untuk dua pengamatan yang terlaksana dan menjalankan cabang penundaan beserta alasannya. Pilihan lain melewati waktu catatan, alasan penundaan, atau aturan pengamatan saat hujan.
+**Kunci: A.** A tersisa 10−4=6. Sampai 15 berarti tambah 15−6=9. B tetap berisi 4.
 
-## 76. Sulit
+## 75. Sulit — ID 28190
 
-Sebuah prosedur meminta hiasan ditempel hanya pada tepi, sementara bidang tengah untuk menulis nama. Uji letak sudah selesai, tetapi satu hiasan menutup tengah. Apa revisi tindakan sebelum lem dipakai?
+Jadwal membaca cerita dilakukan pukul 08.00, 10.00, dan 12.00, lalu dicatat segera tiap selesai. Jika ruang baca dipakai kelas lain, sesi harus ditunda dan alasan ditulis. Pada pukul 12.00 ruang baca sedang dipakai kelas lain; dua sesi pertama terlaksana. Catatan mana mengikuti prosedur?
 
-A. geser hiasan ke tepi setelah lem sudah dioles dan mengering
-B. geser hiasan ke tepi dan pastikan ruang nama terbuka sebelum merekatkan
-C. geser hiasan agar tengah terbuka, tetapi letakkan di luar tepi kertas
-D. pertahankan hiasan tengah dan pindahkan nama ke tepi walau bidang tengah sudah ditetapkan
+- **A.** Catat tiga sesi sebagai terlaksana, tambahkan bahwa ruang dipakai pukul 12.00.
+- **B.** Tunda seluruh pencatatan sampai tiga sesi bisa dilakukan bersamaan.
+- **C.** Catat dua sesi pertama segera, hapus jadwal 12.00 tanpa alasan.
+- **D.** Catat sesi 08.00 dan 10.00 segera; catat sesi 12.00 ditunda karena ruang dipakai.
 
-**Kunci: B.** Kunci menjaga tempat hiasan di tepi, ruang nama di tengah, dan perubahan sebelum lem. Opsi lain mengubah waktu perbaikan, posisi terhadap kertas, atau pembagian ruang yang ditetapkan.
+**Kunci: D.** Dua sesi selesai dicatat masing-masing; sesi terakhir tunduk aturan penundaan dan alasan.
 
-## 77. Sulit
+## 76. Sulit — ID 28192
 
-Resep untuk satu wadah memakai dua sendok kecil rata. Kelompok membuat dua wadah dengan takaran sama; tiap wadah diukur terpisah agar tidak tertukar. Petunjuk mana mempertahankan jumlah, ukuran, dan pembagiannya?
+Aturan kartu: hanya tepi yang boleh dihias, tengah untuk judul. Uji sebelum lem memperlihatkan satu hiasan berada pada tengah kartu. Perbaikan apa paling tepat?
 
-A. untuk tiap wadah, ukur dua sendok besar rata lalu masukkan terpisah
-B. ukur dua sendok kecil rata seluruhnya lalu bagi antara kedua wadah
-C. ukur empat sendok kecil rata lalu masukkan seluruhnya ke wadah pertama
-D. untuk tiap wadah, ukur dua sendok kecil rata dan masukkan sebelum menyiapkan wadah berikutnya
+- **A.** Pindahkan judul ke tepi agar hiasan tengah tetap ada.
+- **B.** Pindahkan hiasan ke tepi dan pastikan bidang judul tetap terbuka sebelum menempel.
+- **C.** Tempel hiasan, lalu geser setelah lem kering.
+- **D.** Geser hiasan ke luar kertas agar judul kosong.
 
-**Kunci: D.** Kebutuhan dua sendok berlaku pada masing-masing wadah, bukan total dua wadah. Kunci juga mempertahankan ukuran kecil, permukaan rata, dan pengukuran terpisah sebagaimana diminta.
+**Kunci: B.** Hiasan tetap pada tepi kertas, judul bebas, posisi diperbaiki sebelum lem.
 
-## 78. Sulit
+## 77. Sulit — ID 28194
 
-Alat dibawa setelah nama dicatat. Sesudah dipakai, alat dibersihkan, kondisinya diperiksa, lalu dikembalikan dan dicocokkan dengan daftar. Rina sudah memakai alat tetapi baru sadar namanya belum dicatat. Rencana pemulihan mana melengkapi semua tahap yang tersisa?
+Untuk satu bingkai kertas diperlukan dua bentuk bintang kecil dan satu lingkaran besar. Tiga bingkai dibuat dengan jumlah sama sehingga pembagian dilakukan per bingkai. Petunjuk mana benar?
 
-A. bersihkan dan periksa alat, kembalikan lalu cocokkan daftar tetapi biarkan catatan nama belum lengkap
-B. lengkapi catatan, periksa kondisi dan kembalikan tanpa tahap membersihkan alat
-C. lengkapi catatan sesuai kejadian, bersihkan dan periksa alat, kembalikan lalu cocokkan daftar
-D. lengkapi catatan dan bersihkan alat, lalu kembalikan tanpa pemeriksaan kondisi
+- **A.** Siapkan dua bintang kecil dan satu lingkaran besar untuk seluruh tiga bingkai.
+- **B.** Siapkan satu bintang kecil dan dua lingkaran besar untuk tiap bingkai.
+- **C.** Siapkan enam bintang kecil dan tiga lingkaran besar untuk bingkai pertama saja.
+- **D.** Untuk tiap bingkai, siapkan dua bintang kecil dan satu lingkaran besar, lalu ulangi pada dua bingkai berikutnya.
 
-**Kunci: C.** Tahap yang terlewat perlu dilengkapi dengan keadaan sebenarnya, lalu seluruh tahap akhir tetap dijalankan. Tiap pengecoh meninggalkan satu kebutuhan catatan, kebersihan, atau pemeriksaan.
+**Kunci: D.** Setiap bingkai mendapat 2 bintang dan 1 lingkaran; total 6 dan 3 dibagi rata.
 
-## 79. Sulit
+## 78. Sulit — ID 28196
+
+Buku pinjaman harus dicatat sebelum dibawa. Pada pengembalian, periksa kondisi, cocokkan judul dengan daftar, lalu catat pengembalian. Ternyata peminjaman satu buku belum tercatat. Apa pemulihan yang menjaga catatan dan tahapan akhir?
+
+- **A.** Lengkapi catatan pinjaman, cocokkan judul, lalu abaikan kondisi.
+- **B.** Periksa kondisi dan cocokkan judul, lalu catat pengembalian tanpa melengkapi peminjaman.
+- **C.** Lengkapi catatan pinjaman sesuai kejadian, periksa kondisi, cocokkan judul, lalu catat pengembalian.
+- **D.** Lengkapi catatan pinjaman, catat pengembalian, baru periksa kondisi dan judul.
+
+**Kunci: C.** Bukti kejadian yang terlewat dilengkapi secara jujur; tiga tahap akhir tetap urut.
+
+## 79. Sulit — ID 28198
 
 Enam kartu terdiri atas tiga merah dan tiga biru. Petunjuk mengharuskan warna bergantian mulai merah. Susunan sementara merah–biru–merah–biru–biru–merah. Dua kartu pertama tidak boleh dipindah. Perbaikan paling sedikit mana yang membuat seluruh susunan sesuai?
 
-A. tukar posisi kartu pertama dan keenam
-B. tukar posisi kartu ketiga dan kelima
-C. tukar posisi kartu kedua dan kelima
-D. tukar posisi kartu kelima dan keenam
+- **A.** tukar posisi kartu pertama dan keenam
+- **B.** tukar posisi kartu ketiga dan kelima
+- **C.** tukar posisi kartu kedua dan kelima
+- **D.** tukar posisi kartu kelima dan keenam
 
 **Kunci: D.** Empat posisi pertama sudah mengikuti merah–biru. Menukar kelima dan keenam memperbaiki dua posisi terakhir tanpa mengubah dua kartu awal. Pilihan lain melanggar posisi awal atau masih menyisakan warna sama berdekatan.
 
-## 80. Sulit
+## 80. Sulit — ID 28200
 
-Enam tahap ialah A menyiapkan kertas, B mengukur, C menandai, D dipotong guru, E memberi label, F mengemas. Urutan wajib A–B–C–D–E–F. Catatan tertulis A–C–B–D–F–E. Jika satu perbaikan menukar dua tahap bersebelahan, mana perbaikan paling sedikit?
+Enam kartu petunjuk harus berurutan A–B–C–D–E–F. Saat ini A–C–B–D–F–E. Dalam satu perbaikan hanya boleh menukar dua kartu bersebelahan. Mana cara paling sedikit?
 
-A. tukar C dengan B dan F dengan E: dua perbaikan
-B. tukar C dengan B saja: satu perbaikan
-C. tukar B dengan D lalu C dengan B: dua perbaikan
-D. tukar F dengan E saja: satu perbaikan
+- **A.** Tukar C dengan B, lalu F dengan E: dua perbaikan.
+- **B.** Tukar C dengan B saja: satu perbaikan.
+- **C.** Tukar F dengan E saja: satu perbaikan.
+- **D.** Tukar B dengan D, lalu C dengan B: dua perbaikan.
 
-**Kunci: A.** Dua pasangan bersebelahan terbalik secara terpisah. Menukar C–B dan F–E memperbaiki keduanya dalam dua tindakan. Satu tindakan hanya memperbaiki satu pasangan; pilihan terakhir mengubah bagian tengah tetapi membiarkan akhir terbalik.
+**Kunci: A.** Dua pasangan terbalik terpisah; dua pertukaran diperlukan. Satu hanya memperbaiki salah satunya.
 
-## 81. Sulit
+## 81. Sulit — ID 28202
 
-Kotak boleh direkatkan jika tepinya sejajar, judul tetap di depan, dan lipatan tidak menutup ruang nama. Uji A sejajar tetapi menutup ruang nama; uji B judul terbalik; uji C memenuhi ketiganya. Apa langkah berikut yang sesuai?
+Tiga rancangan kartu boleh direkatkan hanya jika tepi sejajar, judul di depan tidak terbalik, dan bidang nama bebas. A sejajar tetapi bidang nama tertutup; B judul terbalik; C memenuhi ketiga syarat. Mana keputusan penempelan?
 
-A. rekatkan A dan B untuk kemudian memilih yang lebih baik setelah lem kering
-B. rekatkan A karena syarat sejajar sudah terpenuhi
-C. gunakan susunan C untuk direkatkan setelah tiga hasil uji diperiksa
-D. rekatkan B karena ruang namanya tidak tertutup
+- **A.** Pakai A karena semua tepi sejajar.
+- **B.** Pakai B karena bidang nama tidak tertutup.
+- **C.** Pakai rancangan C setelah memeriksa tiga syarat.
+- **D.** Rekatkan A dan B dahulu, lalu pilih setelah lem mengering.
 
-**Kunci: C.** Kata jika menggabungkan tiga syarat sekaligus. Hanya C memenuhi ketiganya; satu syarat yang benar pada A atau B tidak cukup dan pemeriksaan sesudah perekat terlambat untuk tujuan uji.
+**Kunci: C.** Hanya C memenuhi semua kondisi yang bersamaan; satu kondisi benar tidak cukup.
 
-## 82. Sulit
+## 82. Sulit — ID 28204
 
 Petunjuk pojok baca: “Paling banyak dua buku dipinjam sekaligus. Setiap pengembalian harus dicatat sebelum peminjaman baru. Untuk tiap topik, paling banyak satu buku boleh dibawa.” Ina sedang meminjam buku Alam dan Seni. Ia ingin menggantinya dengan buku Alam lain dan buku Cerita. Rencana mana memenuhi seluruh petunjuk?
 
-A. kembalikan hanya Seni dan catat, lalu pinjam satu Alam lain serta satu Cerita
-B. kembalikan kedua buku, pinjam dua buku pengganti, lalu catat pengembalian
-C. kembalikan hanya Alam dan catat, lalu pinjam satu Alam lain serta satu Cerita
-D. kembalikan kedua buku dan catat, lalu pinjam satu Alam lain serta satu Cerita
+- **A.** kembalikan hanya Seni dan catat, lalu pinjam satu Alam lain serta satu Cerita
+- **B.** kembalikan kedua buku, pinjam dua buku pengganti, lalu catat pengembalian
+- **C.** kembalikan hanya Alam dan catat, lalu pinjam satu Alam lain serta satu Cerita
+- **D.** kembalikan kedua buku dan catat, lalu pinjam satu Alam lain serta satu Cerita
 
 **Kunci: D.** Dua buku pengganti memenuhi batas dua dan berbeda topik. Agar jumlah tidak menjadi tiga serta topik Alam tidak ganda, kedua buku lama dikembalikan; catatan pengembalian harus mendahului peminjaman baru. Tiga rencana lain melanggar batas jumlah, urutan pencatatan, atau sekaligus jumlah dan topik.
 
-## 83. Sulit
+## 83. Sulit — ID 28206
 
-Kelompok memakai satu alat pelubang secara bergiliran. Kartu ditandai sebelum mendapat giliran, dan pita dipasang setelah lubang selesai. Rencana mana menghindari menunggu tanpa persiapan?
+Dalam permainan penyusunan poster, tiap kelompok mendapat satu kesempatan memeriksa rancangan bersama guru. Kartu judul harus disiapkan sebelum giliran, dan pemasangan baru dilakukan setelah mendapat persetujuan. Rencana mana menghindari menunda giliran?
 
-A. tandai kartu saat menunggu, pakai alat sebelum giliran, lalu pasang pita
-B. tunggu sampai giliran tiba, lalu baru tandai kartu sebelum memakai alat dan memasang pita
-C. tandai kartu saat menunggu, pasang pita dahulu, lalu pakai alat ketika giliran
-D. tandai kartu sambil menunggu, gunakan alat saat giliran, lalu pasang pita
+- **A.** Tunggu sampai giliran tiba baru persiapkan semua kartu.
+- **B.** Siapkan kartu judul, pasang sebelum meminta pemeriksaan.
+- **C.** Siapkan kartu judul, minta pemeriksaan pada saat kelompok lain memperoleh giliran.
+- **D.** Siapkan kartu judul saat menunggu, minta pemeriksaan pada giliran, lalu pasang setelah disetujui.
 
-**Kunci: D.** Persiapan tanda dapat selesai saat menunggu, alat dipakai pada giliran, dan pita menyusul lubang. Kunci memenuhi ketiganya; pengecoh menunda persiapan, mendahului giliran, atau membalik pemasangan pita.
+**Kunci: D.** Persiapan saat menunggu, pemeriksaan saat giliran, pemasangan setelah persetujuan.
 
-## 84. Sulit
+## 84. Sulit — ID 28208
 
-Label hanya ditempel jika nama cocok dan kertasnya kering; yang belum cocok diperiksa pada daftar, yang basah menunggu kering. A cocok-kering, B cocok-basah, C tidak cocok-kering. Daftar akhir setelah semua benar. Rencana mana tepat?
 
-A. tempel A, tunggu B kering, cocokkan C ke daftar sebelum menempel, lalu cek akhir
-B. tempel A, tunggu B dan periksa C, tetapi cek akhir sebelum keduanya ditempel
-C. tempel A dan B dahulu, periksa C pada daftar, lalu cek akhir
-D. tempel A dan C dahulu, tunggu B kering, lalu cek akhir
 
-**Kunci: A.** Kunci menangani keadaan tiap label menurut dua syarat dan menempatkan cek akhir setelah semuanya terpasang. Tiga rencana lain mengabaikan kecocokan, pengeringan, atau waktu cek akhir.
+![Ilustrasi soal](gambar/revisi-indo3-prosedur-084.png)
 
-## 85. Sulit
 
-Sebelum laporan dikirim, angka harus diperiksa dan nama sumber dipastikan; jika dua catatan berbeda, tanyakan kepada sumber lalu periksa ulang. Catatan angka cocok, tetapi nama sumber berbeda. Rencana mana memenuhi tujuan?
+Aturan: sebuah label ditempel hanya jika tulisan cocok dan kertasnya kering. Keadaan ketiga label terlihat pada kartu. Jika tulisan belum cocok, periksa daftar dan betulkan. Daftar selesai dicentang setelah semua terpasang. Pilih urutan tindakan.
 
-A. kirim karena angka sudah cocok, lalu pastikan nama sesudah pengiriman
-B. konfirmasikan nama lalu kirim sebelum memperbaiki serta mengecek catatan
-C. pilih satu nama dari kedua catatan tanpa konfirmasi lalu kirim
-D. konfirmasikan nama kepada sumber, perbaiki catatan dan cek ulang, lalu kirim
+- **A.** Tempel A; tunggu B kering lalu tempel; betulkan C sesuai daftar, tempel; centang selesai.
+- **B.** Tempel A dan B; betulkan C, tempel; centang selesai.
+- **C.** Tempel A dan C; tunggu B kering, tempel; centang selesai.
+- **D.** Tempel A; tunggu B kering dan betulkan C, centang sebelum memasang B dan C.
 
-**Kunci: D.** Kecocokan angka tidak menggantikan kepastian nama. Cabang perbedaan memerlukan konfirmasi, perbaikan, dan pemeriksaan ulang sebelum pengiriman; tiap pengecoh melewati satu kebutuhan tersebut.
+**Kunci: A.** A siap, B menunggu kondisi kering, C diperbaiki; semua ditempel sebelum centang.
 
-## 86. Sulit
+## 85. Sulit — ID 28210
 
-Dua lembar kertas harus menghasilkan delapan bagian seluruhnya. Pada tiap lembar, garis lipat tidak di tepi dan setiap garis menambah satu bagian. Petunjuk menghendaki jumlah garis sama pada dua lembar. Rencana mana tepat?
+Sebelum laporan dipajang di kelas, angka dan peran narasumber diperiksa. Jika dua catatan berbeda, konfirmasikan kepada sumber, perbaiki, lalu periksa ulang. Angka kedua catatan cocok, tetapi peran narasumber berbeda. Bagaimana menyelesaikan petunjuk?
 
-A. buat dua garis pada tiap lembar lalu nyatakan delapan bagian sudah terbentuk
-B. buat empat garis pada tiap lembar sehingga masing-masing menjadi empat bagian
-C. buat tiga garis pada satu lembar saja lalu biarkan lembar lain utuh
-D. buat tiga garis pada tiap lembar sehingga masing-masing menjadi empat bagian
+- **A.** Pajang laporan karena angka cocok, lalu konfirmasikan peran.
+- **B.** Konfirmasikan peran, langsung pajang tanpa membetulkan catatan.
+- **C.** Pilih peran dari catatan pertama, lalu pajang tanpa konfirmasi.
+- **D.** Konfirmasikan peran, betulkan catatan, periksa ulang, baru pajang.
 
-**Kunci: D.** Tiga garis di bagian dalam membentuk empat bagian per lembar; dua lembar memberi delapan. Pilihan lain salah menghubungkan garis dan bagian atau tidak melaksanakan pada kedua lembar.
+**Kunci: D.** Perbedaan peran memerlukan konfirmasi dan koreksi, lalu pemeriksaan ulang sebelum dipajang.
 
-## 87. Sulit
+## 86. Sulit — ID 28212
 
-Daftar hadir diurutkan menurut nama lalu diberi nomor. Ada dua Sari dari kelas berbeda; kelas harus dicantumkan agar tidak tertukar. Nama baru ditambah di tengah. Apa yang diperiksa sebelum dicetak?
+Dua kartu sama lebar masing-masing harus dibagi menjadi bagian sama besar. Setiap garis melintang dari tepi kiri ke kanan di bagian dalam kartu, sejajar dengan garis lain, sehingga menambah satu bagian. Jumlah bagian seluruhnya delapan, dan jumlah garis di kedua kartu sama. Apa petunjuk yang tepat?
 
-A. nomor berurutan dan kelas Sari, tetapi nama baru diletakkan terakhir tanpa diurutkan
-B. urutan nama, nomor sesudah sisipan, serta kelas untuk membedakan dua Sari
-C. kelas kedua Sari dan urutan nama, tetapi nomor setelah sisipan tidak diubah
-D. urutan nama dan nomor sesudah sisipan, tetapi dua Sari tetap tanpa kelas
+- **A.** Buat dua garis sejajar pada tiap kartu sehingga masing-masing memiliki empat bagian.
+- **B.** Buat empat garis sejajar pada tiap kartu sehingga masing-masing memiliki empat bagian.
+- **C.** Buat tiga garis pada kartu pertama dan biarkan kartu kedua utuh.
+- **D.** Buat tiga garis berjarak sama pada bagian dalam tiap kartu sehingga masing-masing memiliki empat bagian.
 
-**Kunci: B.** Kunci memeriksa tiga hal yang berubah atau diperlukan: urutan, nomor mengikuti posisi, dan identitas dua nama sama. Masing-masing pengecoh mempertahankan dua tetapi menghilangkan satu.
+**Kunci: D.** Tiap kartu memerlukan 8÷2=4 bagian; tiga garis internal sejajar membentuk empat bagian.
 
-## 88. Sulit
+## 87. Sulit — ID 28214
+
+Daftar kartu cerita diurutkan menurut judul lalu diberi nomor. Ada dua judul “Bintang” pada kategori fabel dan dongeng; kategori harus dicantumkan untuk membedakannya. Judul baru masuk di tengah. Apa cek sebelum katalog selesai?
+
+- **A.** Urutan judul dan kategori Bintang, tanpa memperbarui nomor setelah sisipan.
+- **B.** Urutan judul, nomor setelah sisipan, dan kategori dua judul Bintang.
+- **C.** Nomor baru dan kategori Bintang, tetapi judul baru diletakkan terakhir.
+- **D.** Urutan judul dan nomor baru, tetapi kategori kedua Bintang dihapus.
+
+**Kunci: B.** Sisipan mengubah urutan/nomor; kategori membedakan dua judul sama.
+
+## 88. Sulit — ID 28216
 
 Kuas boleh disimpan jika bersih, kering, dan label pemilik cocok. A bersih-kering tetapi labelnya tertukar, B bersih-basah dengan label tepat, C memenuhi semuanya. Rencana mana menjaga tiga syarat?
 
-A. simpan A dan C, lalu keringkan B sebelum disimpan
-B. simpan B dan C, lalu betulkan label A sebelum disimpan
-C. simpan C, betulkan label A dan keringkan B sebelum menyimpan keduanya
-D. simpan C, betulkan label A dan keringkan B tetapi tukar kembali labelnya saat menaruh
+- **A.** simpan A dan C, lalu keringkan B sebelum disimpan
+- **B.** simpan B dan C, lalu betulkan label A sebelum disimpan
+- **C.** simpan C, betulkan label A dan keringkan B sebelum menyimpan keduanya
+- **D.** simpan C, betulkan label A dan keringkan B tetapi tukar kembali labelnya saat menaruh
 
 **Kunci: C.** Kunci hanya menyimpan yang memenuhi seluruh syarat dan memperbaiki satu kekurangan A serta B lebih dahulu. Pengecoh mengabaikan label, kelembapan, atau ketepatan label setelah perbaikan.
 
-## 89. Sulit
+## 89. Sulit — ID 28218
 
-Dua kotak A dan B mempunyai tutup yang membuka ke arah berbeda. Petunjuk meminta label pada sisi depan masing-masing menurut arah tutup, lalu A di rak atas dan B di bawah. Draf menulis “Tempel di sini, lalu letakkan di sana.” Revisi mana lengkap?
+Pada sketsa, kotak A mempunyai simbol bintang di depan; kotak B simbol bulan di depan. Label harus diletakkan di sisi bersimbol itu, dan A diberi keterangan rak atas, B rak bawah. Revisi draf “Tempel di sini, letakkan di sana” yang jelas ialah ...
 
-A. jelaskan sisi depan tiap kotak tetapi tetap sebut tujuan rak sebagai sana
-B. jelaskan sisi depan menurut posisi penulis lalu tempatkan A di bawah dan B di atas
-C. jelaskan sisi depan tiap kotak dengan arah tutupnya serta rak atas untuk A dan bawah untuk B
-D. sebut A di atas dan B di bawah tetapi letak label tetap hanya di sini
+- **A.** Tempel label A pada sisi bulan dan beri keterangan rak atas, label B pada sisi bintang dan beri keterangan rak bawah.
+- **B.** Tempel label A pada sisi bintang dengan keterangan rak bawah, label B pada sisi bulan dengan keterangan rak atas.
+- **C.** Tempel label A pada sisi bintang dan beri keterangan rak atas, label B pada sisi bulan dan beri keterangan rak bawah.
+- **D.** Tempel label pada setiap sisi bersimbol, lalu tulis rak yang sama untuk kedua kotak.
 
-**Kunci: C.** Petunjuk harus dapat diikuti tanpa posisi penulis sekaligus menjaga tujuan dua kotak. Kunci memberi acuan melekat pada benda dan pemetaan rak; pilihan lain masih kabur atau membalik rak.
+**Kunci: C.** A bintang/atas dan B bulan/bawah adalah pasangan yang ditetapkan; acuan simbol tidak bergantung posisi penulis.
 
-## 90. Sulit
+## 90. Sulit — ID 28220
 
-Paket A berisi satu buku biru dan dua pensil; B dua buku serta satu pensil. Label harus sesuai isi dan baru ditempel setelah pemeriksaan, lalu wadah ditutup. Rencana mana menjaga isi, label, serta urutan?
+Dua map memiliki daftar isi: A satu kartu biru dan dua kartu merah; B dua kartu kuning dan satu kartu hijau. Label harus cocok dengan isi dan diperiksa sebelum map ditutup. Bagaimana petunjuk pemeriksaan yang lengkap?
 
-A. periksa jenis dan jumlah isi A/B, cocokkan label lalu tempel, kemudian tutup kedua wadah
-B. periksa isi tiap paket, tutup wadah dahulu lalu cocokkan dan tempel label
-C. jumlahkan tiga buku dan tiga pensil saja, lalu tempel label dan tutup tanpa memeriksa tiap paket
-D. periksa jumlah isi A/B tanpa warna buku A, cocokkan label lalu tempel dan tutup
+- **A.** Periksa warna dan jumlah tiap map, cocokkan dan tempel label masing-masing, lalu tutup.
+- **B.** Hitung total enam kartu, tempel label, lalu tutup tanpa memeriksa tiap map.
+- **C.** Periksa tiap map, tutup dulu, baru cocokkan dan tempel label.
+- **D.** Periksa hanya jumlah kartu tiap map tanpa warna, lalu tempel label dan tutup.
 
-**Kunci: A.** Total bahan yang tepat belum menjamin pembagiannya benar. Kunci memeriksa rincian isi termasuk buku biru A, hubungan label, dan pemasangan sebelum penutupan; tiap pengecoh melewatkan satu syarat.
+**Kunci: A.** Jumlah tiga per map belum membuktikan warna cocok; label diperiksa terhadap isi sebelum penutupan.
 
-## 91. Sulit
+## 91. Sulit — ID 28222
 
-Langkah pertama menyebut “Pilih daun kering yang utuh”, tetapi langkah kedua menyebut “Rendam semua daun segar”. Penulis bermaksud membuat kolase daun kering tanpa merendam. Apa revisi paling tepat?
+Judul petunjuk “Membuat kolase dari kertas biru kering.” Langkah pertama memilih kertas biru, tetapi berikutnya memerintahkan memakai kertas merah basah. Penulis tidak ingin mengubah judul atau jenis kolase. Apa revisi yang sesuai?
 
-A. ubah langkah kedua menjadi membersihkan daun segar tanpa merendam
-B. pertahankan daun kering tetapi tetap rendam seluruh daun sebelum menempel
-C. ganti langkah kedua dengan membersihkan daun kering secara lembut tanpa merendam
-D. bersihkan daun kering tanpa merendam, lalu ubah tujuan menjadi kolase daun segar
+- **A.** Ganti judul menjadi kolase merah basah.
+- **B.** Tetap gunakan kertas merah tetapi tunggu kering.
+- **C.** Ganti langkah kedua agar menggunakan kertas biru yang tetap kering.
+- **D.** Gunakan kertas biru yang dibasahi dahulu.
 
-**Kunci: C.** Tujuan dan bahan yang disyaratkan ialah kolase daun kering tanpa perendaman. Kunci menjaga keduanya; pilihan lain mengganti bahan, mempertahankan perlakuan yang dilarang, atau mengubah tujuan.
+**Kunci: C.** Tujuan menetapkan biru dan kering; kedua sifat dipertahankan.
 
-## 92. Sulit
+## 92. Sulit — ID 28224
 
-Petunjuk pengamatan memakai dua wadah A dan B. Hanya A ditaruh dekat jendela; B tetap di meja tengah. Semua hal lain harus sama. Kalimat mana paling menjaga perbandingan itu?
+Dua kartu uji huruf akan dibandingkan berdasarkan ukuran tulisan saja. Kartu A huruf 20 poin, B 30 poin; kata, warna dan jenis huruf harus sama. Draf mana memenuhi petunjuk?
 
-A. Tempatkan A dekat jendela dan B di meja tengah, tetapi beri air A lebih banyak.
-B. Tempatkan A di meja tengah dan B dekat jendela, dengan perlakuan lain sama.
-C. Tempatkan A dekat jendela dan B di meja tengah, dengan perlakuan lain sama.
-D. Tempatkan A dekat jendela dan B di meja tengah, tetapi ganti jenis benih pada B.
+- **A.** Gunakan kata dan jenis huruf sama; A biru 20 poin, B merah 30 poin.
+- **B.** Gunakan kata, warna dan jenis huruf sama; A 30 poin, B 20 poin.
+- **C.** Gunakan kata, warna, jenis huruf sama; A 20 poin, B 30 poin.
+- **D.** Gunakan warna sama; A satu kata 20 poin, B dua kata 30 poin.
 
-**Kunci: C.** Kunci hanya membedakan lokasi sesuai pemetaan A dan B. Tiap pengecoh menambah perubahan air atau benih, atau menukar label lokasi sehingga perbandingan tidak mengikuti petunjuk.
+**Kunci: C.** Hanya ukuran berbeda dan pemetaan A/B benar; pilihan lain menambah atau menukar pembeda.
 
-## 93. Sulit
+## 93. Sulit — ID 28226
 
 Sebuah kegiatan mempunyai tahap menimbang, mengemas, memeriksa isi, dan menutup. Isi harus diperiksa setelah dikemas tetapi sebelum ditutup. Menimbang harus lebih dahulu daripada mengemas. Urutan mana tidak melanggar satu pun hubungan?
 
-A. menimbang–mengemas–menutup–memeriksa
-B. menimbang–memeriksa–mengemas–menutup
-C. mengemas–menimbang–memeriksa–menutup
-D. menimbang–mengemas–memeriksa–menutup
+- **A.** menimbang–mengemas–menutup–memeriksa
+- **B.** menimbang–memeriksa–mengemas–menutup
+- **C.** mengemas–menimbang–memeriksa–menutup
+- **D.** menimbang–mengemas–memeriksa–menutup
 
 **Kunci: D.** Gabungan syarat membentuk urutan yang lengkap. Tiap pengecoh menukar pemeriksaan dengan pengemasan, penimbangan dengan pengemasan, atau penutupan dengan pemeriksaan.
 
-## 94. Sulit
+## 94. Sulit — ID 28228
 
-Petunjuk menulis pesan menyebut penerima harus jelas dan waktu pertemuan perlu tanggal serta jam. Draf berbunyi “Untuk Rani, datang besok pagi.” Penulis tahu pertemuan 12 Mei pukul 08.00. Perbaikan yang sesuai ialah ...
+Pada sketsa pengumuman lomba membaca rekaan, petunjuk meminta nama kegiatan, tanggal, dan jam. Catatan panitia: “Lomba Membaca, 12 Mei, pukul 08.00.” Draf hanya menulis “Lomba Membaca besok pagi.” Revisi mana lengkap?
 
-A. Untuk Rani, datang pada 12 Mei pukul 08.00.
-B. Untuk Rani, datang pada 12 Mei.
-C. Untuk Rani, datang pada 13 Mei pukul 08.00.
-D. Datang pada 12 Mei pukul 08.00.
+- **A.** Lomba Membaca — 12 Mei, pukul 08.00.
+- **B.** Lomba Membaca — 12 Mei.
+- **C.** Lomba Membaca — 13 Mei, pukul 08.00.
+- **D.** 12 Mei, pukul 08.00.
 
-**Kunci: A.** Kunci mempertahankan penerima Rani, tanggal 12 Mei, dan jam 08.00. Pilihan lain menghilangkan jam, menghilangkan penerima, atau menggeser tanggal, sehingga tidak memenuhi seluruh informasi yang ditetapkan.
+**Kunci: A.** Kunci mempertahankan nama kegiatan, tanggal dan jam yang tepat.
 
-## 95. Sulit
+## 95. Sulit — ID 28230
 
 Dua rancangan lipatan diuji sebelum ditekan kuat: A tepinya sejajar tetapi garis lipat memotong judul tercetak; B judul aman tetapi kedua tepi belum sejajar. Judul tidak boleh diubah dan penekanan baru setelah dua syarat terpenuhi. Tindakan mana tepat?
 
-A. tekan A karena kedua tepinya telah sejajar, lalu periksa kembali letak judul
-B. tekan B karena judul aman, lalu ubah tepi sesudah lipatan ditekan kuat
-C. perbaiki kesejajaran B tanpa menggeser judul, periksa ulang, lalu tekan jika keduanya benar
-D. hapus judul tercetak pada A agar cukup memakai syarat kesejajaran
+- **A.** tekan A karena kedua tepinya telah sejajar, lalu periksa kembali letak judul
+- **B.** tekan B karena judul aman, lalu ubah tepi sesudah lipatan ditekan kuat
+- **C.** perbaiki kesejajaran B tanpa menggeser judul, periksa ulang, lalu tekan jika keduanya benar
+- **D.** hapus judul tercetak pada A agar cukup memakai syarat kesejajaran
 
 **Kunci: C.** A tidak dapat dipilih hanya karena sejajar sebab judul tidak boleh diubah. B masih dapat diperbaiki sebelum penekanan, tetapi perlu pemeriksaan ulang agar kesejajaran dan keamanan judul terpenuhi bersama.
 
-## 96. Sulit
+## 96. Sulit — ID 28232
 
-Isi kotak diperiksa sebelum label ditulis; label dicek terhadap daftar sebelum ditempel; kotak baru ditutup setelah label ditempel. Catatan “periksa isi–tulis label–tutup–tempel–cek daftar” melanggar dua hubungan. Perbaikan mana lengkap?
+Kartu isi diperiksa sebelum label ditulis. Label diperiksa dengan daftar sebelum ditempel pada map. Map ditutup setelah label ditempel. Draf salah: periksa isi–tulis label–tutup–tempel–cek daftar. Mana revisi dengan urutan benar?
 
-A. periksa isi–tulis label–tempel–cek daftar–tutup
-B. periksa isi–tulis label–cek daftar–tutup–tempel
-C. tulis label–periksa isi–cek daftar–tempel–tutup
-D. periksa isi–tulis label–cek daftar–tempel–tutup
+- **A.** Periksa isi–tulis label–tempel–cek daftar–tutup.
+- **B.** Periksa isi–tulis label–cek daftar–tutup–tempel.
+- **C.** Tulis label–periksa isi–cek daftar–tempel–tutup.
+- **D.** Periksa isi–tulis label–cek daftar–tempel–tutup.
 
-**Kunci: D.** Kunci memadukan pemeriksaan isi sebelum penulisan, cek daftar sebelum penempelan, dan penutupan sesudah label. Tiap pengecoh mempertahankan sebagian hubungan tetapi membalik satu hubungan wajib.
+**Kunci: D.** Isi sebelum penulisan, cek daftar sebelum penempelan, tutup setelah penempelan.
 
-## 97. Sulit
+## 97. Sulit — ID 28234
 
 Setiap kelompok warna merah, hijau, dan biru harus menyumbang satu kartu. Kartu yang dipilih harus bernomor genap dan tidak boleh sama nomornya. Tersedia merah 2/3, hijau 2/4, biru 4/6. Pilihan mana memenuhi semua petunjuk?
 
-A. merah 3, hijau 4, biru 6
-B. merah 2, hijau 4, biru 6
-C. merah 2, hijau 2, biru 6
-D. merah 2, hijau 4, hijau 2
+- **A.** merah 3, hijau 4, biru 6
+- **B.** merah 2, hijau 4, biru 6
+- **C.** merah 2, hijau 2, biru 6
+- **D.** merah 2, hijau 4, hijau 2
 
 **Kunci: B.** Kunci mengambil satu tiap warna, semua genap, dan nomor berbeda. Tiga pengecoh masing-masing mengulang nomor, memilih ganjil, atau mengambil dua kartu dari satu kelompok warna.
 
-## 98. Sulit
+## 98. Sulit — ID 28236
 
-Catatan percobaan harus memisahkan hasil terlihat dari dugaan sebab serta menyebut waktu pengamatan. Pada Senin daun menguning dan tanah tampak kering; kekurangan air baru dugaan. Revisi mana menjaga ketiga informasi itu?
+Petunjuk mengisi buku pengamatan poster mengharuskan waktu, apa yang tampak, serta dugaan sebab dipisahkan. Catatan: “Senin, satu huruf tampak pudar dan dua gambar terlepas. Lem kurang kuat mungkin penyebab.” Mana revisi tetap memenuhi tiga unsur?
 
-A. tulis Senin: daun menguning dan tanah tampak kering; sebab kurang air masih dugaan
-B. tulis Senin: daun menguning karena telah dipastikan kurang air, tanah tampak kering
-C. tulis daun menguning dan tanah kering sebagai hasil serta kurang air dugaan tanpa waktu
-D. tulis Senin: daun menguning sebagai hasil, tetapi hapus tanah kering yang juga terlihat
+- **A.** Senin: satu huruf pudar dan dua gambar terlepas; penyebab lem kurang kuat masih dugaan.
+- **B.** Senin: satu huruf pudar dan dua gambar terlepas karena lem pasti kurang kuat.
+- **C.** Satu huruf pudar dan dua gambar terlepas; lem kurang kuat masih dugaan.
+- **D.** Senin: satu huruf pudar; lem kurang kuat masih dugaan.
 
-**Kunci: A.** Kunci menjaga waktu, kedua pengamatan, dan batas kepastian penyebab. Pengecoh mengubah dugaan menjadi pasti, menghilangkan waktu, atau membuang hasil pengamatan yang seharusnya dicatat.
+**Kunci: A.** Hari, dua keadaan yang terlihat, dan dugaan yang belum pasti harus dipertahankan.
 
-## 99. Sulit
+## 99. Sulit — ID 28238
 
-Dalam petunjuk menata sudut baca, rak harus menempel dinding, jalan ke pintu tetap kosong, dan buku mudah dijangkau. Rencana mana memenuhi tiga syarat itu sekaligus?
+Dalam sketsa papan pajangan, tiga syarat berlaku: judul di baris paling atas, gambar tidak menutupi teks, kotak keterangan di baris bawah. Rancangan mana bisa diterima?
 
-A. letakkan rak rendah yang terjangkau di dinding samping tanpa menutup jalur pintu
-B. letakkan rak rendah di tengah jalur menuju pintu
-C. tempelkan rak tinggi di dinding dengan seluruh buku di bagian yang tak terjangkau
-D. letakkan buku terjangkau pada rak di tengah ruangan jauh dari dinding
+- **A.** Judul di atas, gambar di kiri teks tanpa menutupnya, kotak keterangan di bawah.
+- **B.** Judul di bawah, gambar di kiri teks, kotak keterangan di atas.
+- **C.** Judul di atas, gambar menutupi teks, kotak keterangan di bawah.
+- **D.** Judul di atas, gambar di kiri teks, kotak keterangan di atas judul.
 
-**Kunci: A.** Kunci memadukan letak rak, keterbukaan jalan, dan jangkauan buku. Masing-masing pengecoh memenuhi sebagian syarat tetapi melanggar jalur, jangkauan, atau letak di dinding.
+**Kunci: A.** Tiga syarat posisi serta keterbacaan dipenuhi hanya oleh rancangan pertama.
 
-## 100. Sulit
+## 100. Sulit — ID 28240
 
-Petunjuk akhir meminta meja bersih, semua alat milik kelompok kembali dan cocok dengan daftar, serta kertas sisa terpilah. Meja dan kertas sudah selesai, tetapi penggaris kelompok masih dipinjam kelompok lain. Rencana mana memenuhi seluruh syarat penutupan?
+Aturan akhir kegiatan: meja bersih, semua alat kelompok kembali dan cocok dengan daftar, serta kertas sisa sudah dipilah. Meja dan kertas sudah selesai, tetapi satu penggaris masih dipakai kelompok lain. Apa tindakan sebelum menyatakan selesai?
 
-A. hubungi peminjam dan terima penggaris, lalu tutup kegiatan tanpa mencocokkannya dengan daftar
-B. catat penggaris masih dipinjam lalu tutup kegiatan sebelum alat itu kembali
-C. pakai penggaris cadangan seukuran agar jumlah cocok tanpa memastikan alat yang dipinjam kembali
-D. tunggu atau hubungi kelompok pemakai untuk memastikan penggaris kembali, lalu periksa daftar
+- **A.** Centang selesai sekarang karena meja dan kertas sudah tepat.
+- **B.** Ganti penggaris dengan benda lain agar jumlah alat sama.
+- **C.** Tunggu penggaris kembali, lalu nyatakan selesai tanpa pemeriksaan daftar.
+- **D.** Tunggu penggaris dikembalikan dan periksa kecocokan seluruh alat dengan daftar.
 
-**Kunci: D.** Kunci melengkapi pengembalian alat milik kelompok dan pemeriksaan terhadap daftar sebelum penutupan. Pengecoh masing-masing menunda pengembalian, mengganti identitas alat dengan jumlah sama, atau melewatkan pencocokan akhir.
+**Kunci: D.** Alat yang sama harus kembali dan daftar dicocokkan; dua syarat lain sudah terpenuhi.

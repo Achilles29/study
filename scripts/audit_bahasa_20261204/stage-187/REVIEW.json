@@ -1,0 +1,69 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "ba430b2626038f33a3d659adda1994b81ef34d65d590d12e22e6e2aa6df69980",
+  "questions_read": 100,
+  "questions_reauthored": 84,
+  "questions_retained": 16,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "035203963b8117938cfd85043704878f0222bb9b2be0e6a8a91dd66194993e26",
+  "findings": "All original 100 prompts, choices, keys, explanations and original sieve sizing PNG reviewed. Preserve general properties, mixtures, dissolving versus melting, basic magnet concept, material and object distinction, surface wet versus absorption and safety. Replace measurement-specific filtering, multi-step extraction and separation, concentrations, actual thermal procedures, physical barrier/strength/absorption optimization, hazardous alternatives and material testing with descriptive textbook cards. #9/13/18/32/40/46/61/62/73/74/76/100 replaced twelve sizing diagram references; #61/75 label permutation, #63/84/92 safe object-and-container mass interpretation, #66 concept distinction, #67 three material/mixture descriptions, #69 material versus shape, #70 appearance not identity, #71/85/88 content coverage, #81 melting vs dissolving, #86 inconsistent count, #90 two counterexamples, #95 union, #98 incomparable type, #99 correction of paper grouping, #100 two missing fields. No separation sequence, physical dimensions, hazardous substances or engineering optimization.",
+  "images": {
+    "source_image_references": 12,
+    "kept_numbers": [],
+    "detached_numbers": [
+      9,
+      13,
+      18,
+      32,
+      40,
+      46,
+      61,
+      62,
+      73,
+      74,
+      76,
+      100
+    ],
+    "new_numbers": [
+      9,
+      13,
+      18,
+      32,
+      40,
+      46,
+      61,
+      62,
+      73,
+      74,
+      76,
+      100
+    ],
+    "new_source_count": 12,
+    "retained_media_sha256": "f99588904b0c78b6f94e9494c8db5cab6c6a53ea377a7c0dc8148815720a81bd",
+    "detached_media_sha256": "5c13bde24b533d707ce77ac06901a70856daba587cde7e8d9cf8a8e22cccf2fa",
+    "media_source_sha256": "aec8ab4477de20111d1734c2e8bb7225e1dd96ba746b2d91e2a510d0f3ac21cb",
+    "media_native_sha256": "24a8029402885dcc03356641e67ac48bd849eec2d1c4896348877c1b4dc792e5",
+    "media_design_sha256": "0df5f033f7398d67cfe642166a249d713f17e274a2f01eda767ff0ad5aee9ea9",
+    "visual_review": "Original sizing image and all twelve new paper tables/objects individually inspected. Counts, categories, properties and labels match questions. Old twelve uses detached, old source/native pixels preserved. No filter dimension or engineering diagram in new references.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "https://www.acs.org/content/dam/acsorg/education/k-8/inquiry-in-action/second-grade/g2-l1.3-designing-an-absorbency-test.pdf",
+    "guide_read": "Local Fase A semester1 unit3 and original RESEARCH.md read. Prior ACS grade2 general concept absorbent vs surface wet; prior Perkins material separation and Oak soluble solids high-level distinction soluble vs visible particles only, no procedural content. Local enrichment; no current legal or curricular assertion."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic properties, material and mixture;30 compare descriptions and evidence;40 multiple properties, categorical matching, sets, logical counterexamples and simple unit arithmetic",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,84 revised,16 retained. No new IDs.",
+    "Twelve original references detached and replaced with twelve new static images; original files preserved.",
+    "Non-hazardous concepts only, no purification/filtration parameters or physical material optimization.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "5c5ebdfc6d06ae318cb761325ef9afc361a71859caaa62f0299cb4ae9cf31e1a",
+  "questions_read": 100,
+  "questions_reauthored": 42,
+  "questions_retained": 58,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "657ce1d2a28933ac0ed4f9860d518a3c09d123c0cb30b5b11fca02a3bc64c9d2",
+  "findings": "100 original and final items read. 42 revised,58 retained. Possibilities, completeness, elimination, schedules, pairing, constraints and minimum checks. #7 paper card matching, #29/39/58/66/70/74/76/87/97 symbolic paper/board games, #88 card schedule, #86 name cards not actual tracking. Two original visual references retained, three new illustrations. Original independent review and finite model rechecked.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      61,
+      76
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      2,
+      41,
+      93
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "a7f244da9f9ddf7822700e4f9b8a444500b1976e61b0171d055498118f3b1fbb",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "18971ad80cd9ab155cf21cb40f76018309881a1dcc4a7e04135db93ef0e2ceea",
+    "media_native_sha256": "4a8ed0161a01d4575131a9108b3aca8108a9d13ca6f1ad72213625d7fd1e5a92",
+    "media_design_sha256": "e6c06fd2a055c504bbe8c43d4b75ca6e16623ccf660d5e8c40853c383dd80cfc",
+    "visual_review": "Two original diagrams and three new diagrams inspected; exact native pixels. No answer shown on images.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+    "support_sources": [
+      "https://nrich.maths.org/content/id/9776/Encouraging%20Primary%20Children%20to%20Work%20Systematically.pdf",
+      "https://www.ncetm.org.uk/features/the-five-big-ideas-at-primary-mathematical-thinking/"
+    ],
+    "guide_read": "Local enrichment semester1 unit4 and original RESEARCH CP2025 Fase B Matematika/BI, tables, systematic reasoning. Secondary references from original research. Not a compulsory separate national subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct elimination and pairing,30 applied multi-constraint choices,40 exhaustive enumeration, schedule, information, grid models and minimum decisions",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, no shared export rows.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

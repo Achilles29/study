@@ -1,0 +1,811 @@
+{
+  "status": "passed",
+  "count": 100,
+  "hard_count": 40,
+  "retained_verified": 61,
+  "revised_verified": 39,
+  "plan_sha256": "9b6d4c9200c156d4323b73b72bfc388fb719fc8bbf1ff499366db3b566429c5d",
+  "method": "Independent SI conversion, clock minute arithmetic, across-day duration, balance constraints, capacity and finite enumeration, overlap and remainder; all100 checked; six visual inputs and exact retained hashes.",
+  "checks": [
+    {
+      "number": 1,
+      "id": 29042,
+      "answer": "sentimeter",
+      "reference": "sentimeter",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 2,
+      "id": 29044,
+      "answer": "100",
+      "reference": 100,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 3,
+      "id": 29046,
+      "answer": "300 cm",
+      "reference": "300 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 4,
+      "id": 29048,
+      "answer": "2 m",
+      "reference": "2 m",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 5,
+      "id": 29050,
+      "answer": "timbangan",
+      "reference": "timbangan",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 6,
+      "id": 29052,
+      "answer": "1.000",
+      "reference": 1000,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 7,
+      "id": 29054,
+      "answer": "2 kg",
+      "reference": "2 kg",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 8,
+      "id": 29056,
+      "answer": "3.000 g",
+      "reference": "3.000 g",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 9,
+      "id": 29058,
+      "answer": "60",
+      "reference": 60,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 10,
+      "id": 29060,
+      "answer": "120",
+      "reference": 120,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 11,
+      "id": 29062,
+      "answer": "04.00",
+      "reference": "04.00",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 12,
+      "id": 29064,
+      "answer": "30 menit sesudah pukul tujuh",
+      "reference": "30 menit sesudah pukul tujuh",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 13,
+      "id": 29066,
+      "answer": "menit",
+      "reference": "menit",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 14,
+      "id": 29068,
+      "answer": "50 cm",
+      "reference": "50 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 15,
+      "id": 29070,
+      "answer": "2 kg",
+      "reference": "2 kg",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 16,
+      "id": 29072,
+      "answer": "08.15",
+      "reference": "08.15",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 17,
+      "id": 29074,
+      "answer": "20 menit",
+      "reference": "20 menit",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 18,
+      "id": 29076,
+      "answer": "8 cm",
+      "reference": "8 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 19,
+      "id": 29078,
+      "answer": "20 cm",
+      "reference": "20 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 20,
+      "id": 29080,
+      "answer": "700 g",
+      "reference": "700 g",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 21,
+      "id": 29082,
+      "answer": "1 kg",
+      "reference": "1 kg",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 22,
+      "id": 29084,
+      "answer": "1 jam 30 menit",
+      "reference": "1 jam 30 menit",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 23,
+      "id": 29086,
+      "answer": "meter",
+      "reference": "meter",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 24,
+      "id": 29088,
+      "answer": "800 g",
+      "reference": "800 g",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 25,
+      "id": 29090,
+      "answer": "09.45",
+      "reference": "09.45",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 26,
+      "id": 29092,
+      "answer": "210 cm",
+      "reference": "210 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 27,
+      "id": 29094,
+      "answer": "24",
+      "reference": 24,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 28,
+      "id": 29096,
+      "answer": "6 cm",
+      "reference": "6 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 29,
+      "id": 29098,
+      "answer": "240 detik",
+      "reference": "240 detik",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 30,
+      "id": 29100,
+      "answer": "massa buku 350 gram",
+      "reference": "massa buku 350 gram",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 31,
+      "id": 29102,
+      "answer": "125 cm",
+      "reference": "125 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 32,
+      "id": 29104,
+      "answer": "14 cm",
+      "reference": "14 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 33,
+      "id": 29106,
+      "answer": "2.750 g",
+      "reference": "2.750 g",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 34,
+      "id": 29108,
+      "answer": "750 g",
+      "reference": "750 g",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 35,
+      "id": 29110,
+      "answer": "08.20",
+      "reference": "08.20",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 36,
+      "id": 29112,
+      "answer": "45 menit",
+      "reference": "45 menit",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 37,
+      "id": 29114,
+      "answer": "40 cm",
+      "reference": "40 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 38,
+      "id": 29116,
+      "answer": "250 g",
+      "reference": "250 g",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 39,
+      "id": 29118,
+      "answer": "1 jam 5 menit",
+      "reference": "1 jam 5 menit",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 40,
+      "id": 29120,
+      "answer": "pukul 2.30 siang",
+      "reference": "pukul 2.30 siang",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 41,
+      "id": 29122,
+      "answer": "90 cm",
+      "reference": "90 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 42,
+      "id": 29124,
+      "answer": "75 g",
+      "reference": "75 g",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 43,
+      "id": 29126,
+      "answer": "10.40",
+      "reference": "10.40",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 44,
+      "id": 29128,
+      "answer": "20 m",
+      "reference": "20 m",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 45,
+      "id": 29130,
+      "answer": "950 g; 1 kg; 1 kg 50 g",
+      "reference": "950 g; 1 kg; 1 kg 50 g",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 46,
+      "id": 29132,
+      "answer": "7 menit",
+      "reference": "7 menit",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 47,
+      "id": 29134,
+      "answer": "3 m",
+      "reference": "3 m",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 48,
+      "id": 29136,
+      "answer": "20 menit",
+      "reference": "20 menit",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 49,
+      "id": 29138,
+      "answer": "800 g",
+      "reference": "800 g",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 50,
+      "id": 29140,
+      "answer": "55 menit",
+      "reference": "55 menit",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 51,
+      "id": 29142,
+      "answer": "3 m 20 cm",
+      "reference": "3 m 20 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 52,
+      "id": 29144,
+      "answer": "500 g",
+      "reference": "500 g",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 53,
+      "id": 29146,
+      "answer": "07.20",
+      "reference": "07.20",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 54,
+      "id": 29148,
+      "answer": "2 m",
+      "reference": "2 m",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 55,
+      "id": 29150,
+      "answer": "07.55",
+      "reference": "07.55",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 56,
+      "id": 29152,
+      "answer": "550 g",
+      "reference": "550 g",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 57,
+      "id": 29154,
+      "answer": "408 cm",
+      "reference": "408 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 58,
+      "id": 29156,
+      "answer": "1 jam 30 menit",
+      "reference": "1 jam 30 menit",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 59,
+      "id": 29158,
+      "answer": "650 g",
+      "reference": "650 g",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 60,
+      "id": 29160,
+      "answer": "1 m 55 cm",
+      "reference": "1 m 55 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 61,
+      "id": 29162,
+      "answer": "4 pita dan 40 cm",
+      "reference": "4 pita dan 40 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 62,
+      "id": 29164,
+      "answer": "70 cm",
+      "reference": "70 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 63,
+      "id": 29166,
+      "answer": "5",
+      "reference": 5,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 64,
+      "id": 29168,
+      "answer": "13",
+      "reference": 13,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 65,
+      "id": 29170,
+      "answer": "850 g",
+      "reference": "850 g",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 66,
+      "id": 29172,
+      "answer": "1.200 g",
+      "reference": "1.200 g",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 67,
+      "id": 29174,
+      "answer": "benda bersama 3 g di satu sisi; 9 g bersama 1 g di sisi lain",
+      "reference": "benda bersama 3 g di satu sisi; 9 g bersama 1 g di sisi lain",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 68,
+      "id": 29176,
+      "answer": "Tidak, karena tiap kotak hanya muat dua paket utuh, total empat.",
+      "reference": "Tidak, karena tiap kotak hanya muat dua paket utuh, total empat.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 69,
+      "id": 29178,
+      "answer": "650 g",
+      "reference": "650 g",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 70,
+      "id": 29180,
+      "answer": "600",
+      "reference": 600,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 71,
+      "id": 29182,
+      "answer": "09.30",
+      "reference": "09.30",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 72,
+      "id": 29184,
+      "answer": "10.52",
+      "reference": "10.52",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 73,
+      "id": 29186,
+      "answer": "13.50",
+      "reference": "13.50",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 74,
+      "id": 29188,
+      "answer": "09.44",
+      "reference": "09.44",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 75,
+      "id": 29190,
+      "answer": "07.36",
+      "reference": "07.36",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 76,
+      "id": 29192,
+      "answer": "2",
+      "reference": 2,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 77,
+      "id": 29194,
+      "answer": "10",
+      "reference": 10,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 78,
+      "id": 29196,
+      "answer": "08.10",
+      "reference": "08.10",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 79,
+      "id": 29198,
+      "answer": "00.25 hari berikutnya",
+      "reference": "00.25 hari berikutnya",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 80,
+      "id": 29200,
+      "answer": "tidak; walau jeda dihapus, masih selesai 5 menit terlambat",
+      "reference": "tidak; walau jeda dihapus, masih selesai 5 menit terlambat",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 81,
+      "id": 29202,
+      "answer": "40",
+      "reference": 40,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 82,
+      "id": 29204,
+      "answer": "6 potong dan 8 cm",
+      "reference": "6 potong dan 8 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 83,
+      "id": 29206,
+      "answer": "8 gelang dan 10 cm",
+      "reference": "8 gelang dan 10 cm",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 84,
+      "id": 29208,
+      "answer": "65 cm",
+      "reference": "65 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 85,
+      "id": 29210,
+      "answer": "80 cm",
+      "reference": "80 cm",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 86,
+      "id": 29212,
+      "answer": "60",
+      "reference": 60,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 87,
+      "id": 29214,
+      "answer": "5",
+      "reference": 5,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 88,
+      "id": 29216,
+      "answer": "B dan C, total 1.000 cm.",
+      "reference": "B dan C, total 1.000 cm.",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 89,
+      "id": 29218,
+      "answer": "1.000 g",
+      "reference": "1.000 g",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 90,
+      "id": 29220,
+      "answer": "1.250 g",
+      "reference": "1.250 g",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 91,
+      "id": 29222,
+      "answer": "150",
+      "reference": 150,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 92,
+      "id": 29224,
+      "answer": "4",
+      "reference": 4,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 93,
+      "id": 29226,
+      "answer": "300",
+      "reference": 300,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 94,
+      "id": 29228,
+      "answer": "750",
+      "reference": 750,
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 95,
+      "id": 29230,
+      "answer": "450",
+      "reference": 450,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 96,
+      "id": 29232,
+      "answer": "10.10",
+      "reference": "10.10",
+      "action": "retain",
+      "key_correct": true
+    },
+    {
+      "number": 97,
+      "id": 29234,
+      "answer": "14.00",
+      "reference": "14.00",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 98,
+      "id": 29236,
+      "answer": "15 jam 30 menit",
+      "reference": "15 jam 30 menit",
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 99,
+      "id": 29238,
+      "answer": "12",
+      "reference": 12,
+      "action": "revise",
+      "key_correct": true
+    },
+    {
+      "number": 100,
+      "id": 29240,
+      "answer": "09.45",
+      "reference": "09.45",
+      "action": "revise",
+      "key_correct": true
+    }
+  ]
+}

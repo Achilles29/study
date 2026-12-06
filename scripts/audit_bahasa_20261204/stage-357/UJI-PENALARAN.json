@@ -1,0 +1,248 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 28,
+  "plan_sha256": "4aa0eba83dffd18238fcb91ca542f5755ee2e93d0480e89432cae315a7d01539",
+  "scope": "Thirty rewritten scale and data items; independently computed arithmetic, distributions and set intersection; prior70 unchanged.",
+  "records": [
+    {
+      "number": 22,
+      "id": 73800,
+      "answer": "5 kelereng",
+      "key": "D",
+      "reason": "Total kelereng 1+3+6+10=20. Pembagian rata pada empat kantong menghasilkan lima per kantong.",
+      "bounded_model": "Fraction(5, 1)"
+    },
+    {
+      "number": 23,
+      "id": 73802,
+      "answer": "Rabu belum diamati; Kamis 0.",
+      "key": "B",
+      "reason": "Tidak ada catatan untuk Rabu tidak membuktikan jumlah pengunjung nol. Kamis benar-benar diamati dan hasilnya nol."
+    },
+    {
+      "number": 24,
+      "id": 73804,
+      "answer": "12 buku",
+      "key": "B",
+      "reason": "Empat ikon masing-masing mewakili tiga buku, jadi 4×3=12.",
+      "bounded_model": "12"
+    },
+    {
+      "number": 25,
+      "id": 73806,
+      "answer": "Jumlah seluruh buku yang dimiliki perpustakaan.",
+      "key": "B",
+      "reason": "Grafik hanya berisi pinjaman hari Senin. Jumlah koleksi perpustakaan tidak tercantum dan tidak dapat diperoleh dari 18+12.",
+      "bounded_model": "30"
+    },
+    {
+      "number": 26,
+      "id": 73808,
+      "answer": "B, mewakili 12 murid dibandingkan A 6 murid.",
+      "key": "B",
+      "reason": "Nilai batang adalah banyak petak dikali skala. A 3×2=6, B 3×4=12.",
+      "bounded_model": "(6, 12)"
+    },
+    {
+      "number": 27,
+      "id": 73810,
+      "answer": "13 cm",
+      "key": "A",
+      "reason": "Nilai terbesar di antara lima pengukuran adalah 13 cm. Angka 41 merupakan jumlah, bukan nilai satu pita.",
+      "bounded_model": "(41, 13)"
+    },
+    {
+      "number": 28,
+      "id": 73812,
+      "answer": "2, 4, 6",
+      "key": "C",
+      "reason": "Rata-rata empat untuk tiga anak memerlukan total 12. Hanya 2+4+6=12; tidak semua anak harus membaca empat buku.",
+      "bounded_model": "[(2, 4, 6)]"
+    },
+    {
+      "number": 29,
+      "id": 73814,
+      "answer": "Banyak gelas dalam setiap kotak pada grafik kedua.",
+      "key": "A",
+      "reason": "Grafik menggunakan satuan berbeda. Jumlah kotak baru dapat diubah menjadi jumlah gelas jika diketahui isi kotaknya."
+    },
+    {
+      "number": 30,
+      "id": 73816,
+      "answer": "7 cm",
+      "key": "A",
+      "reason": "Rata-rata diperoleh dengan membagi total 35 cm dengan banyak data lima, menghasilkan 7 cm.",
+      "bounded_model": "Fraction(7, 1)"
+    },
+    {
+      "number": 52,
+      "id": 73818,
+      "answer": "5",
+      "key": "C",
+      "reason": "Total 15 dibagi tiga menjadi lima. Rata-rata tidak harus sama dengan salah satu jumlah asli.",
+      "bounded_model": "Fraction(5, 1)"
+    },
+    {
+      "number": 53,
+      "id": 73820,
+      "answer": "Q lebih banyak 2 buku.",
+      "key": "B",
+      "reason": "P menunjukkan 5×2=10 buku. Q 4×3=12. Q lebih banyak dua.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 54,
+      "id": 73822,
+      "answer": "7 orang",
+      "key": "A",
+      "reason": "Total empat sesi 4×7=28 orang. Tiga sesi berjumlah 21, sehingga sesi keempat 28−21=7.",
+      "bounded_model": "7"
+    },
+    {
+      "number": 55,
+      "id": 73824,
+      "answer": "P; jaraknya 8, sedangkan Q 2.",
+      "key": "C",
+      "reason": "Selisih maksimum dan minimum P ialah 10−2=8, Q 7−5=2. Rata-rata sama tidak membuat sebaran sama.",
+      "bounded_model": "(8, 2)"
+    },
+    {
+      "number": 56,
+      "id": 73826,
+      "answer": "15 bibit",
+      "key": "B",
+      "reason": "Dua ikon penuh mewakili 12, setengah ikon mewakili 3. Total 15 bibit.",
+      "bounded_model": "Fraction(15, 1)"
+    },
+    {
+      "number": 57,
+      "id": 73828,
+      "answer": "Sebagai perkiraan yang masih perlu diperiksa pada Rabu.",
+      "key": "D",
+      "reason": "Dua pengamatan hanya menunjukkan satu kenaikan tiga. Angka Rabu masih prediksi, bukan data yang telah diamati.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 58,
+      "id": 73830,
+      "answer": "Bagian dari 0 sampai 15 tidak digambar pada B.",
+      "key": "A",
+      "reason": "Keduanya berakhir pada angka 20, tetapi B hanya menampilkan rentang 15–20. Potongan batang tidak sama dengan nilai totalnya.",
+      "bounded_model": "(20, 5)"
+    },
+    {
+      "number": 59,
+      "id": 73832,
+      "answer": "Pindahkan 3 dari kotak ketiga ke pertama.",
+      "key": "C",
+      "reason": "Total 21 sehingga target tujuh setiap kotak. Kotak pertama kurang tiga dan ketiga lebih tiga; kotak kedua sudah tujuh.",
+      "bounded_model": "[7, 7, 7]"
+    },
+    {
+      "number": 60,
+      "id": 73834,
+      "answer": "6 kartu",
+      "key": "C",
+      "reason": "Total baru 3+5+7+9=24, dibagi empat anak menjadi enam.",
+      "bounded_model": "Fraction(6, 1)"
+    },
+    {
+      "number": 89,
+      "id": 73836,
+      "answer": "9 dan 6,4",
+      "key": "B",
+      "reason": "Total lama 30, empat data benar berjumlah 23. Data lama 7, seharusnya 9. Total baru 32, rata-rata 32÷5=6,4.",
+      "bounded_model": "(9, Fraction(32, 5))"
+    },
+    {
+      "number": 90,
+      "id": 73838,
+      "answer": "A, C, B",
+      "key": "A",
+      "reason": "Selisih A 3×4=12 siswa, B 4×2=8, C 2×5=10. Urutannya A, C, B.",
+      "bounded_model": "['A', 'C', 'B']"
+    },
+    {
+      "number": 91,
+      "id": 73840,
+      "answer": "7⅓ cm",
+      "key": "C",
+      "reason": "Hasil kelima 35−27=8. Buang 3 dan 10, sisa 6,8,8 dengan total 22. Rata-rata 22÷3=7⅓.",
+      "bounded_model": "Fraction(22, 3)"
+    },
+    {
+      "number": 92,
+      "id": 73842,
+      "answer": "6 buku",
+      "key": "B",
+      "reason": "Total awal P 20 dan Q 16, gabungan 36. Perpindahan anggota tidak mengubah total buku maupun jumlah enam anak. Rata-rata gabungan tetap 36÷6=6.",
+      "bounded_model": "Fraction(6, 1)"
+    },
+    {
+      "number": 93,
+      "id": 73844,
+      "answer": "7",
+      "key": "B",
+      "reason": "Dua angka besar bisa (5,5), (5,6), (6,6), sehingga jumlah dua angka kecil 4,3,2. Pasangan kecil sah untuk jumlah 4: (0,4),(1,3),(2,2); jumlah 3: (0,3),(1,2); jumlah 2: (0,2),(1,1). Ada tujuh.",
+      "bounded_model": "(7, [(0, 2), (0, 3), (0, 4), (1, 1), (1, 2), (1, 3), (2, 2)])"
+    },
+    {
+      "number": 94,
+      "id": 73846,
+      "answer": "5",
+      "key": "C",
+      "reason": "Total awal 30. Hapus 9 dan tambah 4+10 sehingga total 35. Banyak data 6−1+2=7, rata-rata 35÷7=5.",
+      "bounded_model": "Fraction(5, 1)"
+    },
+    {
+      "number": 95,
+      "id": 73848,
+      "answer": "Q untuk jumlah akhir; R untuk kenaikan.",
+      "key": "D",
+      "reason": "Akhir P,Q,R adalah 15,17,14 sehingga Q terbesar. Kenaikannya 8,7,9 sehingga R terbesar.",
+      "bounded_model": "('Q', 'R')"
+    },
+    {
+      "number": 96,
+      "id": 73850,
+      "answer": "11",
+      "key": "B",
+      "reason": "Karena ketiga angka berbeda, rata-rata terletak di antara terkecil 3 dan terbesar x. Jika sama dengan salah satu data, harus 7. Total 3+7+x=21 memberi x=11.",
+      "bounded_model": "[11]"
+    },
+    {
+      "number": 97,
+      "id": 73852,
+      "answer": "Beri label bahwa 9 dan total 27 mengandung perkiraan, sedangkan total dua hari yang diamati 18.",
+      "key": "D",
+      "reason": "Pengamatan yang tersedia hanya 6 dan 12, total 18. Angka 9 adalah perkiraan, sehingga total 27 pun bukan total tiga hari hasil pengamatan lengkap.",
+      "bounded_model": "(18, 27)"
+    },
+    {
+      "number": 98,
+      "id": 73854,
+      "answer": "4",
+      "key": "A",
+      "reason": "Lima anak minimal empat memerlukan 20, melebihi total 19. Empat dapat dicapai dengan 4,4,4,4,3,0,0. Jadi maksimum empat.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 99,
+      "id": 73856,
+      "answer": "P 7,5; Q 5",
+      "key": "D",
+      "reason": "P tersisa dua anak dengan 18−3=15 buku, rata-rata 7,5. Q menjadi tujuh anak dengan 32+3=35 buku, rata-rata 5.",
+      "bounded_model": "(Fraction(15, 2), Fraction(5, 1))"
+    },
+    {
+      "number": 100,
+      "id": 73858,
+      "answer": "7",
+      "key": "C",
+      "reason": "Tepat 10 anak memilih setidaknya satu kegiatan. Jumlah pilihan 9+8=17 menghitung anak yang memilih dua kegiatan dua kali. Irisannya 17−10=7.",
+      "bounded_model": "7"
+    }
+  ]
+}

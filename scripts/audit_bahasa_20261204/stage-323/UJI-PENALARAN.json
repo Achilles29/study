@@ -1,0 +1,846 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 35,
+  "passages": 25,
+  "plan_sha256": "9390bc672ca523c10d83efd653f921f4dd7776b3faffdbd46706c92923a66e5a",
+  "scope": "100 manually reasoned text-grounded keys with additional arithmetic and structure checks. Original picture read separately. Not an empirical difficulty calibration.",
+  "records": [
+    {
+      "number": 1,
+      "id": 69940,
+      "passage": 1,
+      "answer": "B",
+      "key": "A",
+      "reason": "B has 5 cm compared with A at 4 cm on the first day."
+    },
+    {
+      "number": 31,
+      "id": 70000,
+      "passage": 1,
+      "answer": "A bertambah dari 4 cm menjadi 6 cm, sedangkan B dari 5 cm menjadi 6 cm.",
+      "key": "D",
+      "reason": "A goes 4 to 6 and B goes 5 to 6; both endpoints distinguish their changes.",
+      "bounded_arithmetic_or_structure": "(2, 1)"
+    },
+    {
+      "number": 32,
+      "id": 70002,
+      "passage": 1,
+      "answer": "tinggi kedua tanaman diukur dengan penggaris yang sama pada Senin dan Rabu",
+      "key": "C",
+      "reason": "The same ruler is used on two specified days, not a daily sequence."
+    },
+    {
+      "number": 61,
+      "id": 70060,
+      "passage": 1,
+      "answer": "A bertambah 2 cm dan B 1 cm dari Senin ke Rabu; tinggi pada Selasa dan perubahan per hari belum diketahui.",
+      "key": "A",
+      "reason": "Endpoint changes are two and one centimetres; the intermediate height is not constrained to five.",
+      "bounded_arithmetic_or_structure": "(2, 1, 3)"
+    },
+    {
+      "number": 2,
+      "id": 69942,
+      "passage": 2,
+      "answer": "12",
+      "key": "A",
+      "reason": "The lower shelf has twelve knowledge books, separate from its eight story books."
+    },
+    {
+      "number": 33,
+      "id": 70004,
+      "passage": 2,
+      "answer": "18; 12",
+      "key": "B",
+      "reason": "Ten plus eight story books and twelve knowledge books are in the shelves.",
+      "bounded_arithmetic_or_structure": "(18, 12)"
+    },
+    {
+      "number": 34,
+      "id": 70006,
+      "passage": 2,
+      "answer": "agar pembaca tahu keadaan rak yang dihitung berlaku pada waktu itu",
+      "key": "A",
+      "reason": "The inventory is a state at a particular time; the timing prevents an unrestricted claim."
+    },
+    {
+      "number": 62,
+      "id": 70062,
+      "passage": 2,
+      "answer": "19 cerita, 31 buku seluruhnya",
+      "key": "D",
+      "reason": "Eighteen stories plus three returned minus two borrowed gives nineteen, plus twelve equals thirty-one.",
+      "bounded_arithmetic_or_structure": "(19, 31)"
+    },
+    {
+      "number": 3,
+      "id": 69944,
+      "passage": 3,
+      "answer": "10 menit",
+      "key": "B",
+      "reason": "07.10 minus 07.00 gives the full ten-minute observation."
+    },
+    {
+      "number": 35,
+      "id": 70008,
+      "passage": 3,
+      "answer": "Jumlah Sepeda dan Sepeda Motor di Depan Sekolah Pukul 07.00–07.10",
+      "key": "D",
+      "reason": "A complete heading names the two types, school location, and exact observation interval."
+    },
+    {
+      "number": 36,
+      "id": 70010,
+      "passage": 3,
+      "answer": "Sepeda berkurang dari empat menjadi dua; motor bertambah dari tiga menjadi lima.",
+      "key": "D",
+      "reason": "Bicycles decrease by two and motorcycles increase by two between the two intervals.",
+      "bounded_arithmetic_or_structure": "(-2, 2)"
+    },
+    {
+      "number": 63,
+      "id": 70064,
+      "passage": 3,
+      "answer": "Tercatat enam sepeda dan delapan motor dalam sepuluh menit; sepeda sesudah 07.10 tidak termasuk.",
+      "key": "C",
+      "reason": "Within interval six bicycles and eight motorcycles; the additional bicycle is outside the interval.",
+      "bounded_arithmetic_or_structure": "(6, 8)"
+    },
+    {
+      "number": 4,
+      "id": 69946,
+      "passage": 4,
+      "answer": "A dan B",
+      "key": "D",
+      "reason": "Only A and B were recorded as dry in the morning."
+    },
+    {
+      "number": 37,
+      "id": 70012,
+      "passage": 4,
+      "answer": "tanah A dari tampak kering menjadi lembap, B tetap kering",
+      "key": "B",
+      "reason": "A alone has an observed dry-to-damp transition, while B is still dry."
+    },
+    {
+      "number": 38,
+      "id": 70014,
+      "passage": 4,
+      "answer": "keadaan C, D, E, dan F pada sore hari",
+      "key": "B",
+      "reason": "Four pots have no second observation, so their evening condition is required."
+    },
+    {
+      "number": 64,
+      "id": 70066,
+      "passage": 4,
+      "answer": "1 sampai 5 pot",
+      "key": "C",
+      "reason": "A contributes one damp, B contributes zero, and four unobserved can add zero through four.",
+      "bounded_arithmetic_or_structure": "[1, 2, 3, 4, 5]"
+    },
+    {
+      "number": 5,
+      "id": 69948,
+      "passage": 5,
+      "answer": "label wadah B",
+      "key": "D",
+      "reason": "250 mL belongs to B's printed label rather than a measurement."
+    },
+    {
+      "number": 39,
+      "id": 70016,
+      "passage": 5,
+      "answer": "label 200 mL, hasil ukur 190 mL",
+      "key": "C",
+      "reason": "The printed 200 and measured 190 for A belong in different fields."
+    },
+    {
+      "number": 40,
+      "id": 70018,
+      "passage": 5,
+      "answer": "Label B menunjukkan 250 mL; hasil pengukuran belum tersedia.",
+      "key": "B",
+      "reason": "250 is label evidence and B has no measured volume yet."
+    },
+    {
+      "number": 65,
+      "id": 70068,
+      "passage": 5,
+      "answer": "Tulis angka ukur A dan angka label B terpisah; ukur B dahulu untuk mengetahui jumlah isi berdasarkan pengukuran.",
+      "key": "D",
+      "reason": "Adding measured A to unverified label B cannot establish a measured total."
+    },
+    {
+      "number": 6,
+      "id": 69950,
+      "passage": 6,
+      "answer": "Bela",
+      "key": "D",
+      "reason": "The recorded arrival at 09.16 belongs to Bela, one minute after Ari."
+    },
+    {
+      "number": 41,
+      "id": 70020,
+      "passage": 6,
+      "answer": "Ari datang, Bela datang, Ari mulai mencuci, lalu Bela mulai mencuci.",
+      "key": "D",
+      "reason": "Ascending timestamps are Ari arrival, Bela arrival, Ari wash start, Bela wash start."
+    },
+    {
+      "number": 42,
+      "id": 70022,
+      "passage": 6,
+      "answer": "Ari menunggu dua menit, Bela tiga menit.",
+      "key": "C",
+      "reason": "Ari waits seventeen minus fifteen, Bela nineteen minus sixteen minutes.",
+      "bounded_arithmetic_or_structure": "(2, 3)"
+    },
+    {
+      "number": 66,
+      "id": 70070,
+      "passage": 6,
+      "answer": "waktu masing-masing meninggalkan tempat",
+      "key": "C",
+      "reason": "To compare full time on site, each departure is needed because starting times alone lack end bounds."
+    },
+    {
+      "number": 7,
+      "id": 69952,
+      "passage": 7,
+      "answer": "2",
+      "key": "A",
+      "reason": "Two of the three uncovered benches were wet in Friday's inspection."
+    },
+    {
+      "number": 43,
+      "id": 70024,
+      "passage": 7,
+      "answer": "Tiga bangku beratap dan satu bangku terbuka kering; dua bangku terbuka basah.",
+      "key": "D",
+      "reason": "Three covered plus one uncovered are dry, and two uncovered are wet.",
+      "bounded_arithmetic_or_structure": "(4, 2)"
+    },
+    {
+      "number": 44,
+      "id": 70026,
+      "passage": 7,
+      "answer": "keadaan tiga bangku beratap pada Senin",
+      "key": "C",
+      "reason": "Monday's covered-bench conditions were not observed and cannot be supplied from Friday."
+    },
+    {
+      "number": 67,
+      "id": 70072,
+      "passage": 7,
+      "answer": "Jumat empat bangku kering dan dua basah; Senin tiga bangku terbuka kering, sedangkan bangku beratap belum diperiksa ulang.",
+      "key": "D",
+      "reason": "Friday totals four dry and two wet; Monday only the three open-air benches are known dry."
+    },
+    {
+      "number": 8,
+      "id": 69954,
+      "passage": 8,
+      "answer": "berbagi ringkasan berpasangan",
+      "key": "C",
+      "reason": "The interval between 09.10 and 09.20 is paired sharing."
+    },
+    {
+      "number": 45,
+      "id": 70028,
+      "passage": 8,
+      "answer": "membaca 10 menit, berbagi 10 menit, merapikan 5 menit",
+      "key": "D",
+      "reason": "The three intervals yield ten, ten and five minutes with the observed order.",
+      "bounded_arithmetic_or_structure": "(10, 10, 5)"
+    },
+    {
+      "number": 46,
+      "id": 70030,
+      "passage": 8,
+      "answer": "dua murid belum sempat berbagi karena berbincang dengan guru",
+      "key": "B",
+      "reason": "Two exceptions defeat the claim that every pupil shared a summary."
+    },
+    {
+      "number": 68,
+      "id": 70074,
+      "passage": 8,
+      "answer": "Rencana berikut: membaca sampai 09.15, berbagi sampai 09.30, merapikan sampai 09.35.",
+      "key": "A",
+      "reason": "The new schedule has durations fifteen, fifteen, five and ends 09.35; it remains a plan.",
+      "bounded_arithmetic_or_structure": "(30, 35)"
+    },
+    {
+      "number": 9,
+      "id": 69956,
+      "passage": 9,
+      "answer": "Mira",
+      "key": "B",
+      "reason": "Mira is the map maker; Joko records the caretaker's list."
+    },
+    {
+      "number": 47,
+      "id": 70032,
+      "passage": 9,
+      "answer": "Menurut daftar kemarin, seluruh taman memiliki 12 pot; tiga terlihat saat pemeriksaan dekat pagar.",
+      "key": "D",
+      "reason": "12 comes from yesterday's list; three near the fence are today's direct count."
+    },
+    {
+      "number": 48,
+      "id": 70034,
+      "passage": 9,
+      "answer": "menghitung seluruh pot tanpa melewatkan bagian taman lain",
+      "key": "A",
+      "reason": "A current full count requires counting all parts, not revisiting a partial count."
+    },
+    {
+      "number": 69,
+      "id": 70076,
+      "passage": 9,
+      "answer": "empat pot dekat pagar; jumlah seluruh taman hari ini tetap belum diketahui",
+      "key": "A",
+      "reason": "Moving one pot to the fence adds one to the observed three without determining total garden size.",
+      "bounded_arithmetic_or_structure": "4"
+    },
+    {
+      "number": 10,
+      "id": 69958,
+      "passage": 10,
+      "answer": "C",
+      "key": "A",
+      "reason": "C was observed empty while B was closed and A had four pencils."
+    },
+    {
+      "number": 49,
+      "id": 70036,
+      "passage": 10,
+      "answer": "A dua, C dua",
+      "key": "C",
+      "reason": "A loses two of four and C gains two of zero, leaving two each.",
+      "bounded_arithmetic_or_structure": "(2, 2)"
+    },
+    {
+      "number": 50,
+      "id": 70038,
+      "passage": 10,
+      "answer": "B tetap tertutup, sehingga isi belum diketahui.",
+      "key": "A",
+      "reason": "Closure makes B's contents unknown, not empty or numerically established."
+    },
+    {
+      "number": 70,
+      "id": 70078,
+      "passage": 10,
+      "answer": "Jumlah di A dan C tetap empat; dua pensil hanya berpindah, sementara isi B tidak diperiksa.",
+      "key": "A",
+      "reason": "Four visible pencils are conserved in A and C; B is unexamined.",
+      "bounded_arithmetic_or_structure": "(4, 4)"
+    },
+    {
+      "number": 11,
+      "id": 69960,
+      "passage": 11,
+      "answer": "5",
+      "key": "D",
+      "reason": "Five of the seven illustrated pots display flowers."
+    },
+    {
+      "number": 12,
+      "id": 69962,
+      "passage": 11,
+      "answer": "Jumat",
+      "key": "B",
+      "reason": "The image caption explicitly dates this observation to Friday morning."
+    },
+    {
+      "number": 71,
+      "id": 70080,
+      "passage": 11,
+      "answer": "Jumat lima, Senin enam; jumlah bertambah satu tanpa pergantian pot.",
+      "key": "D",
+      "reason": "Friday's five persist Monday and one additional pot blossoms, giving six.",
+      "bounded_arithmetic_or_structure": "6"
+    },
+    {
+      "number": 72,
+      "id": 70082,
+      "passage": 11,
+      "answer": "Selasa enam berbunga; empat atau lima pot dapat berbunga pada ketiga hari.",
+      "key": "A",
+      "reason": "Six Monday flowering pots lose exactly one and gain the last; the common three-day set is four or five.",
+      "bounded_arithmetic_or_structure": "({6}, {4, 5})"
+    },
+    {
+      "number": 13,
+      "id": 69964,
+      "passage": 12,
+      "answer": "Q",
+      "key": "B",
+      "reason": "Q is the example described with a serrated edge."
+    },
+    {
+      "number": 14,
+      "id": 69966,
+      "passage": 12,
+      "answer": "4 cm",
+      "key": "C",
+      "reason": "P's 8 cm is length and 4 cm is its width."
+    },
+    {
+      "number": 73,
+      "id": 70084,
+      "passage": 12,
+      "answer": "Q lebih panjang 2 cm, P lebih lebar 1 cm; tepi P rata dan Q bergerigi.",
+      "key": "C",
+      "reason": "Q is 2 cm longer; P is 1 cm wider; original edges remain flat P and serrated Q.",
+      "bounded_arithmetic_or_structure": "(2, 1)"
+    },
+    {
+      "number": 74,
+      "id": 70086,
+      "passage": 12,
+      "answer": "Tukar hanya lebar pada tabel, pertahankan panjang dan tepi, lalu hapus kepastian tentang jenis tumbuhan.",
+      "key": "C",
+      "reason": "Only widths are transposed, while length and edge agree; no species identity supports certainty.",
+      "bounded_arithmetic_or_structure": "[(3, 4), (4, 3)]"
+    },
+    {
+      "number": 15,
+      "id": 69968,
+      "passage": 13,
+      "answer": "12",
+      "key": "A",
+      "reason": "Before redistribution S had 12 books, R had 8."
+    },
+    {
+      "number": 16,
+      "id": 69970,
+      "passage": 13,
+      "answer": "S ke R",
+      "key": "A",
+      "reason": "Five books travel from S toward R, not the reverse."
+    },
+    {
+      "number": 75,
+      "id": 70088,
+      "passage": 13,
+      "answer": "R 13, S 9, total 22",
+      "key": "A",
+      "reason": "R becomes 8+5=13 and S 12-5+2=9; total 22.",
+      "bounded_arithmetic_or_structure": "(13, 9, 22)"
+    },
+    {
+      "number": 76,
+      "id": 70090,
+      "passage": 13,
+      "answer": "Pemindahan hanya mengubah jumlah per rak; total bertambah dua karena dua buku baru.",
+      "key": "D",
+      "reason": "Internal transfer does not alter the room total; two new books alone increase it.",
+      "bounded_arithmetic_or_structure": "22"
+    },
+    {
+      "number": 17,
+      "id": 69972,
+      "passage": 14,
+      "answer": "dekat jendela",
+      "key": "C",
+      "reason": "The Monday record locates the basket near the window."
+    },
+    {
+      "number": 18,
+      "id": 69974,
+      "passage": 14,
+      "answer": "papan petunjuk",
+      "key": "B",
+      "reason": "The sign moved from door to window while the basket stayed."
+    },
+    {
+      "number": 77,
+      "id": 70092,
+      "passage": 14,
+      "answer": "Keranjang dekat sisi pintu; letak papan belum diperiksa pada Rabu.",
+      "key": "C",
+      "reason": "Wednesday records the basket at the door, but sign position lacks a Wednesday observation."
+    },
+    {
+      "number": 78,
+      "id": 70094,
+      "passage": 14,
+      "answer": "2 perpindahan: papan Senin–Selasa dan keranjang Selasa–Rabu",
+      "key": "A",
+      "reason": "At least one sign move and one basket move are necessary; no more transitions are forced.",
+      "bounded_arithmetic_or_structure": "2"
+    },
+    {
+      "number": 19,
+      "id": 69976,
+      "passage": 15,
+      "answer": "B",
+      "key": "D",
+      "reason": "B has four stains, more than A's three or C's zero."
+    },
+    {
+      "number": 20,
+      "id": 69978,
+      "passage": 15,
+      "answer": "C",
+      "key": "A",
+      "reason": "Only C lacks the teacher's stability inspection."
+    },
+    {
+      "number": 79,
+      "id": 70096,
+      "passage": 15,
+      "answer": "Setidaknya satu, paling banyak dua meja; jumlah pasti menunggu hasil C.",
+      "key": "B",
+      "reason": "A is a positive result, B negative, C unknown; the possible count is one or two.",
+      "bounded_arithmetic_or_structure": "[1, 2]"
+    },
+    {
+      "number": 80,
+      "id": 70098,
+      "passage": 15,
+      "answer": "Dua meja bernoda; dari dua meja yang diperiksa kestabilannya, satu bergoyang dan satu tidak.",
+      "key": "A",
+      "reason": "A and B are stained and also form the two tested for stability, one positive and one negative.",
+      "bounded_arithmetic_or_structure": "(2, 2, 1)"
+    },
+    {
+      "number": 21,
+      "id": 69980,
+      "passage": 16,
+      "answer": "2",
+      "key": "C",
+      "reason": "Lani sees two pots on the terrace before any further move."
+    },
+    {
+      "number": 22,
+      "id": 69982,
+      "passage": 16,
+      "answer": "petugas yang diwawancarai",
+      "key": "A",
+      "reason": "The caretaker reports Sunday's event; Lani did not witness it."
+    },
+    {
+      "number": 81,
+      "id": 70100,
+      "passage": 16,
+      "answer": "empat pot di pagar dan tiga pot di teras",
+      "key": "C",
+      "reason": "Fence five minus one gives four; terrace two plus one gives three.",
+      "bounded_arithmetic_or_structure": "(4, 3)"
+    },
+    {
+      "number": 82,
+      "id": 70102,
+      "passage": 16,
+      "answer": "Menurut petugas, dua pot dipindah Minggu; pada Senin Lani melihat satu dipindah, sehingga empat pot berada di pagar dan tiga di teras.",
+      "key": "D",
+      "reason": "Sunday information is attributed to caretaker, Monday direct observation changes counts to four and three."
+    },
+    {
+      "number": 23,
+      "id": 69984,
+      "passage": 17,
+      "answer": "tertutup",
+      "key": "B",
+      "reason": "The window remained closed during the 11.00 observation."
+    },
+    {
+      "number": 24,
+      "id": 69986,
+      "passage": 17,
+      "answer": "jendela",
+      "key": "C",
+      "reason": "Only the window has an observation at 13.00, and it is open."
+    },
+    {
+      "number": 83,
+      "id": 70104,
+      "passage": 17,
+      "answer": "Tiga: tirai, lampu, dan jendela masing-masing terbukti berubah setidaknya sekali.",
+      "key": "A",
+      "reason": "Two changes between first and second observations and one window change afterward give minimum three.",
+      "bounded_arithmetic_or_structure": "3"
+    },
+    {
+      "number": 84,
+      "id": 70106,
+      "passage": 17,
+      "answer": "Tirai dan lampu berubah antara 08.00 dan 11.00; jendela berubah antara 11.00 dan 13.00.",
+      "key": "B",
+      "reason": "Window unchanged at 11.00, while curtain and light differ by then; window later differs at 13.00."
+    },
+    {
+      "number": 25,
+      "id": 69988,
+      "passage": 18,
+      "answer": "biru",
+      "key": "D",
+      "reason": "Red and yellow bracket blue from the door-facing perspective."
+    },
+    {
+      "number": 26,
+      "id": 69990,
+      "passage": 18,
+      "answer": "kiri",
+      "key": "C",
+      "reason": "Red is described on the left of blue as seen from the door."
+    },
+    {
+      "number": 85,
+      "id": 70108,
+      "passage": 18,
+      "answer": "kuning, biru, merah",
+      "key": "B",
+      "reason": "Opposite viewpoints reverse red–blue–yellow to yellow–blue–red without moving books.",
+      "bounded_arithmetic_or_structure": "['kuning', 'biru', 'merah']"
+    },
+    {
+      "number": 86,
+      "id": 70110,
+      "passage": 18,
+      "answer": "Dari arah pintu urutannya merah–biru–kuning; dari arah jendela kuning–biru–merah, tanpa memindahkan buku.",
+      "key": "B",
+      "reason": "Correct combined report attributes reversed orders to viewpoints instead of inferring physical movement."
+    },
+    {
+      "number": 27,
+      "id": 69992,
+      "passage": 19,
+      "answer": "98 cm",
+      "key": "C",
+      "reason": "Ani records board Q as ninety-eight centimetres."
+    },
+    {
+      "number": 28,
+      "id": 69994,
+      "passage": 19,
+      "answer": "sentimeter",
+      "key": "D",
+      "reason": "Tono expresses the length 105 in centimetres."
+    },
+    {
+      "number": 87,
+      "id": 70112,
+      "passage": 19,
+      "answer": "Keduanya mencatat P 105 cm dan Q 98 cm.",
+      "key": "D",
+      "reason": "1 m 5 cm = 105 cm; 0.98 m = 98 cm, hence both reports match.",
+      "bounded_arithmetic_or_structure": "(105, 98)"
+    },
+    {
+      "number": 88,
+      "id": 70114,
+      "passage": 19,
+      "answer": "P lebih panjang 7 cm daripada Q, berdasarkan hasil kedua pengamat yang telah diseragamkan.",
+      "key": "A",
+      "reason": "Same-unit comparison yields 105 minus 98, seven centimetres in favour of P.",
+      "bounded_arithmetic_or_structure": "7"
+    },
+    {
+      "number": 29,
+      "id": 69996,
+      "passage": 20,
+      "answer": "jumlah kunjungan pagi",
+      "key": "A",
+      "reason": "12 refers to events of visiting rather than unique people."
+    },
+    {
+      "number": 30,
+      "id": 69998,
+      "passage": 20,
+      "answer": "5 kali",
+      "key": "C",
+      "reason": "R occurs five times, the highest of the initial frequencies."
+    },
+    {
+      "number": 89,
+      "id": 70116,
+      "passage": 20,
+      "answer": "Ada 12 kunjungan dari tiga tanda kelompok; R tercatat paling banyak, tetapi jumlah orang berbeda belum diketahui.",
+      "key": "B",
+      "reason": "Frequencies four, three and five add to twelve visits, not a count of persons.",
+      "bounded_arithmetic_or_structure": "12"
+    },
+    {
+      "number": 90,
+      "id": 70118,
+      "passage": 20,
+      "answer": "15 kunjungan, masing-masing tanda muncul lima kali; jumlah individu berbeda belum diketahui.",
+      "key": "C",
+      "reason": "New P=5 Q=5 R=5 yields fifteen visits; number of individuals remains unknown.",
+      "bounded_arithmetic_or_structure": "(5, 5, 5, 15)"
+    },
+    {
+      "number": 51,
+      "id": 70040,
+      "passage": 21,
+      "answer": "di atas meja cokelat",
+      "key": "D",
+      "reason": "The red box is above the brown table according to the initial note."
+    },
+    {
+      "number": 52,
+      "id": 70042,
+      "passage": 21,
+      "answer": "Kotak hijau di samping meja mempunyai dua pegangan.",
+      "key": "D",
+      "reason": "Green distinguishes the side-of-table box with two handles."
+    },
+    {
+      "number": 91,
+      "id": 70120,
+      "passage": 21,
+      "answer": "Di samping meja cokelat terdapat kotak hijau berpegangan dua. Di atas meja ada kotak merah berpegangan satu.",
+      "key": "C",
+      "reason": "Both colours, locations and handle counts are retained and the ambiguous pronouns removed."
+    },
+    {
+      "number": 92,
+      "id": 70122,
+      "passage": 21,
+      "answer": "Di samping meja cokelat terdapat kotak hijau berpegangan dua dan kotak merah berpegangan satu.",
+      "key": "C",
+      "reason": "With both beside the table, colour and handle count rather than upper-versus-side identify each box."
+    },
+    {
+      "number": 53,
+      "id": 70044,
+      "passage": 22,
+      "answer": "12",
+      "key": "D",
+      "reason": "Eight upper and four lower story books total twelve.",
+      "bounded_arithmetic_or_structure": "12"
+    },
+    {
+      "number": 54,
+      "id": 70046,
+      "passage": 22,
+      "answer": "Susunan Buku dan Kotak Kartu pada Rak",
+      "key": "C",
+      "reason": "The heading should cover the shelf books and card box, not knowledge books alone."
+    },
+    {
+      "number": 93,
+      "id": 70124,
+      "passage": 22,
+      "answer": "atas 10 cerita, tengah 5 pengetahuan, bawah 2 cerita",
+      "key": "A",
+      "reason": "Upper stories 8+2=10, lower 4-2=2, middle knowledge 6-1=5.",
+      "bounded_arithmetic_or_structure": "(10, 5, 2)"
+    },
+    {
+      "number": 94,
+      "id": 70126,
+      "passage": 22,
+      "answer": "Cerita tetap 12, pengetahuan turun dari 6 menjadi 5, total turun dari 18 menjadi 17.",
+      "key": "D",
+      "reason": "Story count conserved at twelve; knowledge drops to five; total therefore drops from eighteen to seventeen.",
+      "bounded_arithmetic_or_structure": "(12, 5, 17)"
+    },
+    {
+      "number": 55,
+      "id": 70048,
+      "passage": 23,
+      "answer": "12 menit",
+      "key": "C",
+      "reason": "Twelve minutes elapse before the counting portion is complete."
+    },
+    {
+      "number": 56,
+      "id": 70050,
+      "passage": 23,
+      "answer": "pembahasan",
+      "key": "A",
+      "reason": "Discussion begins 08.25 after writing finishes 08.20."
+    },
+    {
+      "number": 95,
+      "id": 70128,
+      "passage": 23,
+      "answer": "Hitung selesai 08.12; penulisan selesai delapan menit kemudian, lalu pembahasan dimulai lima menit sesudahnya.",
+      "key": "D",
+      "reason": "Counting ends 08.12, writing 08.20 (eight later), discussion starts 08.25 (five later).",
+      "bounded_arithmetic_or_structure": "(8, 5)"
+    },
+    {
+      "number": 96,
+      "id": 70130,
+      "passage": 23,
+      "answer": "pembahasan selesai paling lambat 08.40",
+      "key": "B",
+      "reason": "A forty-minute upper bound from 08.00 requires a verified ending time no later than 08.40.",
+      "bounded_arithmetic_or_structure": "520"
+    },
+    {
+      "number": 57,
+      "id": 70052,
+      "passage": 24,
+      "answer": "sudut kelas pada siang hari",
+      "key": "A",
+      "reason": "Q was observed in the corner on Monday afternoon."
+    },
+    {
+      "number": 58,
+      "id": 70054,
+      "passage": 24,
+      "answer": "P hijau muda dan Q hijau tua",
+      "key": "B",
+      "reason": "Tuesday retains P's light green and Q's dark green; both then observed in morning."
+    },
+    {
+      "number": 97,
+      "id": 70132,
+      "passage": 24,
+      "answer": "Menunjukkan perbedaan warna masih terlihat ketika kedua contoh diperiksa pada pagi hari.",
+      "key": "A",
+      "reason": "Tuesday controls observation time only; the observed colour distinction persists, not proof of cause."
+    },
+    {
+      "number": 98,
+      "id": 70134,
+      "passage": 24,
+      "answer": "P hijau muda dan Q hijau tua pada kedua hari; Selasa keduanya diamati pagi, namun sebab perbedaan warna belum diketahui.",
+      "key": "B",
+      "reason": "Both days preserve the two hues, with equal morning timing Tuesday and no established causal explanation."
+    },
+    {
+      "number": 59,
+      "id": 70056,
+      "passage": 25,
+      "answer": "B dan C",
+      "key": "D",
+      "reason": "Only B and C have tactile observations under teacher guidance."
+    },
+    {
+      "number": 60,
+      "id": 70058,
+      "passage": 25,
+      "answer": "membandingkan hasil melihat dan meraba permukaan batu",
+      "key": "B",
+      "reason": "The stated aim compares appearance and touch of the surfaces."
+    },
+    {
+      "number": 99,
+      "id": 70136,
+      "passage": 25,
+      "answer": "A dan B tampak halus, C dan D tampak kasar; rabaan pada B dan C sesuai pengamatan visual, A dan D belum diraba.",
+      "key": "C",
+      "reason": "Four visual outcomes, two consistent tactile outcomes on B/C, and two missing tactile checks."
+    },
+    {
+      "number": 100,
+      "id": 70138,
+      "passage": 25,
+      "answer": "Meraba A dan D dengan arahan guru, lalu membandingkan hasil dengan catatan tampilan masing-masing.",
+      "key": "A",
+      "reason": "To check agreement for all four stones, the missing tactile observations on A and D must be obtained."
+    }
+  ]
+}

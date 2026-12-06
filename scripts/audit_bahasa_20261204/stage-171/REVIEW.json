@@ -1,0 +1,55 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "0bcf9a23eca001c7f2fda7c25c7e7d66fb4756c0e613076b406b70b5c8cf2e54",
+  "questions_read": 100,
+  "questions_reauthored": 56,
+  "questions_retained": 44,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "98ba868738976b68bbfdd2c8d1a50f9b4c7dea538e8cdaae29889f36869915b6",
+  "findings": "All 100 originals, four choices, keys, explanations and original PNG individually examined. 56 revised,44 retained per-ID. Many simplistic next-symbol questions diversified into visual gaps, error correction, units, position, substitutions, pattern comparison and alternate rules. #28 explicitly shows two continuations; #51 replaces duplicate error model with two independent criteria. #67/#84 paper strips not actual site/window access; #72/#87 symbolic cards, #76 paper motifs not system probing; #96 replace physical light/synchronization with static paper marks. #61 adjacent swap, #62 maximal alternating subsequence, #63 minimum insertions, #68 first divergence, #70 joint period, #74 minimum printed blocks, #77 reversal followed by shift, #88 sequential edits, #94 alternative rule not unique, #98 counts. No real-world trajectory, signal schedule or access optimization.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      8,
+      36
+    ],
+    "new_numbers": [
+      1,
+      5,
+      13,
+      27,
+      34,
+      38,
+      40,
+      67,
+      88,
+      96
+    ],
+    "new_source_count": 10,
+    "retained_media_sha256": "efbc9864b9f590c1fd97451d95ec0b169171cfb963385aea2e8234f9e88c103c",
+    "media_source_sha256": "b54e92746f31d21fdb9739c18d054c625b524af1e35926b6a7a66b75d1473005",
+    "media_native_sha256": "5e7e5c462f9bfe6ee83b402b23ee827cb71dd08831349af8ad840a9f53d87136",
+    "media_design_sha256": "c241585ba35d15e182641646d857a55095ea903beb151833377ef87f25a03ae0",
+    "visual_review": "One original PNG and all ten original static illustrations reviewed. #34 intentionally wrong shape is the item to correct; #40/67 explicitly covered symbols; #88 initial unmodified strip and #96 static marks. Source/native pixels matched.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://nrich.maths.org/problems/repeating-patterns?tab=help",
+    "guide_read": "Local Fase A semester1 Unit3 and original RESEARCH.md read. Prior research NRICH Repeating Patterns ages5–7 and https://www.ncetm.org.uk/classroom-resources/ey-pattern/ early years pedagogical principles, not Indonesian regulation. Explicit starting point, unit, alternative rules, partial patterns and original symbolic examples."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 simple unit recognition, visual gap and initial sequence;30 combined rules, partial motifs, comparison and change;40 symbolic edit minima, multi-constraint patterns, alternate-rule counterexamples, counts and finite checks",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,56 revised,44 retained. No new IDs.",
+    "Two original media references and ten original static diagrams; original files preserved.",
+    "Paper pattern logic only; no operational timing or route prescriptions.",
+    "Local enrichment, not standalone compulsory subject. Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

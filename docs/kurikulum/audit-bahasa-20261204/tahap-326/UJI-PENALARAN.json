@@ -1,0 +1,810 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 100,
+  "plan_sha256": "d6ac26adb2360a506b64ee4eade6b2f62a2e640f43edf36c29850533fdac941c",
+  "scope": "100 answer and exact arithmetic / enumeration models plus individual editorial reading, three original grids inspected separately. Difficulty editorial not empirical.",
+  "records": [
+    {
+      "number": 1,
+      "id": 69262,
+      "answer": "0,4",
+      "key": "D",
+      "model_result": "Fraction(2, 5)",
+      "reason": "Four tenths of one unit."
+    },
+    {
+      "number": 2,
+      "id": 69264,
+      "answer": "0,07 kg",
+      "key": "C",
+      "model_result": "Fraction(7, 100)",
+      "reason": "Seven hundredths."
+    },
+    {
+      "number": 3,
+      "id": 69266,
+      "answer": "lima persepuluhan",
+      "key": "D",
+      "model_result": "Fraction(1, 2)",
+      "reason": "First place after comma is tenths."
+    },
+    {
+      "number": 4,
+      "id": 69268,
+      "answer": "0,87",
+      "key": "A",
+      "model_result": "87",
+      "reason": "White grid complement."
+    },
+    {
+      "number": 5,
+      "id": 69270,
+      "answer": "0,09 m",
+      "key": "A",
+      "model_result": "9",
+      "reason": "Compare equal-unit hundredths."
+    },
+    {
+      "number": 6,
+      "id": 69272,
+      "answer": "6/10",
+      "key": "B",
+      "model_result": "Fraction(3, 5)",
+      "reason": "Six tenths."
+    },
+    {
+      "number": 7,
+      "id": 69274,
+      "answer": "37 cm",
+      "key": "C",
+      "model_result": "37",
+      "reason": "37 hundredths metre = 37 cm."
+    },
+    {
+      "number": 8,
+      "id": 69276,
+      "answer": "1,1 L",
+      "key": "B",
+      "model_result": "Fraction(11, 10)",
+      "reason": "One plus one tenth."
+    },
+    {
+      "number": 9,
+      "id": 69278,
+      "answer": "keduanya sama panjang",
+      "key": "B",
+      "model_result": "True",
+      "reason": "Trailing zero preserves exact value."
+    },
+    {
+      "number": 10,
+      "id": 69280,
+      "answer": "8/10 + 4/100",
+      "key": "B",
+      "model_result": "Fraction(21, 25)",
+      "reason": "Place-value expansion."
+    },
+    {
+      "number": 11,
+      "id": 69282,
+      "answer": "3/10 m",
+      "key": "B",
+      "model_result": "True",
+      "reason": "30 > 29 hundredths."
+    },
+    {
+      "number": 12,
+      "id": 69284,
+      "answer": "0,05",
+      "key": "D",
+      "model_result": "5",
+      "reason": "Spoken zero then five signifies five hundredths."
+    },
+    {
+      "number": 13,
+      "id": 69286,
+      "answer": "0,06",
+      "key": "A",
+      "model_result": "6",
+      "reason": "Second digit after comma contributes six hundredths."
+    },
+    {
+      "number": 14,
+      "id": 69288,
+      "answer": "27/100",
+      "key": "B",
+      "model_result": "Fraction(27, 100)",
+      "reason": "Two full rows and seven cells."
+    },
+    {
+      "number": 15,
+      "id": 69290,
+      "answer": "0,01 m",
+      "key": "A",
+      "model_result": "1",
+      "reason": "Difference between 0.80 and 0.79."
+    },
+    {
+      "number": 16,
+      "id": 69292,
+      "answer": "0,5",
+      "key": "C",
+      "model_result": "Fraction(1, 2)",
+      "reason": "Half litre equals five tenths."
+    },
+    {
+      "number": 17,
+      "id": 69294,
+      "answer": "0,25 kg",
+      "key": "A",
+      "model_result": "25",
+      "reason": "Twenty-five hundredths kilogram."
+    },
+    {
+      "number": 18,
+      "id": 69296,
+      "answer": "3,08",
+      "key": "B",
+      "model_result": "308",
+      "reason": "Three units and eight hundredths."
+    },
+    {
+      "number": 19,
+      "id": 69298,
+      "answer": "4/10 dan 0,40",
+      "key": "A",
+      "model_result": "True",
+      "reason": "Equivalent fractions."
+    },
+    {
+      "number": 20,
+      "id": 69300,
+      "answer": "0,3",
+      "key": "D",
+      "model_result": "Fraction(3, 10)",
+      "reason": "Three uncovered tenths."
+    },
+    {
+      "number": 21,
+      "id": 69302,
+      "answer": "0,3",
+      "key": "B",
+      "model_result": "Fraction(3, 10)",
+      "reason": "Midpoint of 0.2 and 0.4."
+    },
+    {
+      "number": 22,
+      "id": 69304,
+      "answer": "0,25",
+      "key": "A",
+      "model_result": "25",
+      "reason": "One quarter equals twenty-five hundredths."
+    },
+    {
+      "number": 23,
+      "id": 69306,
+      "answer": "1,30 m",
+      "key": "D",
+      "model_result": "130",
+      "reason": "Compare 103 and 130 centimetres."
+    },
+    {
+      "number": 24,
+      "id": 69308,
+      "answer": "0,50",
+      "key": "A",
+      "model_result": "50",
+      "reason": "Two more cells than the displayed 48."
+    },
+    {
+      "number": 25,
+      "id": 69310,
+      "answer": "3/4",
+      "key": "D",
+      "model_result": "Fraction(3, 4)",
+      "reason": "Reduce by 25."
+    },
+    {
+      "number": 26,
+      "id": 69312,
+      "answer": "0,09 m",
+      "key": "D",
+      "model_result": "9",
+      "reason": "Nine centimetres equals nine hundredths metre."
+    },
+    {
+      "number": 27,
+      "id": 69314,
+      "answer": "1,32",
+      "key": "C",
+      "model_result": "132",
+      "reason": "Sum the three place values."
+    },
+    {
+      "number": 28,
+      "id": 69316,
+      "answer": "wadah B",
+      "key": "D",
+      "model_result": "True",
+      "reason": "54 hundredths exceeds 45."
+    },
+    {
+      "number": 29,
+      "id": 69318,
+      "answer": "1/5",
+      "key": "A",
+      "model_result": "Fraction(1, 5)",
+      "reason": "Denominator five required."
+    },
+    {
+      "number": 30,
+      "id": 69320,
+      "answer": "0,5",
+      "key": "B",
+      "model_result": "Fraction(1, 2)",
+      "reason": "Sum of tenths."
+    },
+    {
+      "number": 31,
+      "id": 69322,
+      "answer": "0,56; 0,59; 3/5; 0,61",
+      "key": "D",
+      "model_result": "[56, 59, 60, 61]",
+      "reason": "Convert three fifths to sixty hundredths."
+    },
+    {
+      "number": 32,
+      "id": 69324,
+      "answer": "13",
+      "key": "C",
+      "model_result": "13",
+      "reason": "Missing numerator."
+    },
+    {
+      "number": 33,
+      "id": 69326,
+      "answer": "0,45 m",
+      "key": "C",
+      "model_result": "45",
+      "reason": "Subtract both used strips."
+    },
+    {
+      "number": 34,
+      "id": 69328,
+      "answer": "0,51",
+      "key": "B",
+      "model_result": "51",
+      "reason": "Sum disjoint coloured portions, subtract from 100."
+    },
+    {
+      "number": 35,
+      "id": 69330,
+      "answer": "0,75 m",
+      "key": "A",
+      "model_result": "75",
+      "reason": "Difference between positions."
+    },
+    {
+      "number": 36,
+      "id": 69332,
+      "answer": "3",
+      "key": "D",
+      "model_result": "3",
+      "reason": "Strict interval contains exactly 41,42,43 hundredths."
+    },
+    {
+      "number": 37,
+      "id": 69334,
+      "answer": "0,42 L",
+      "key": "A",
+      "model_result": "42",
+      "reason": "Remaining liquid."
+    },
+    {
+      "number": 38,
+      "id": 69336,
+      "answer": "0,83",
+      "key": "A",
+      "model_result": "83",
+      "reason": "Place highest digit in tenths."
+    },
+    {
+      "number": 39,
+      "id": 69338,
+      "answer": "1 cm",
+      "key": "A",
+      "model_result": "1",
+      "reason": "Compare centimetres."
+    },
+    {
+      "number": 40,
+      "id": 69340,
+      "answer": "0,4",
+      "key": "B",
+      "model_result": "Fraction(2, 5)",
+      "reason": "Two fifths uncovered."
+    },
+    {
+      "number": 41,
+      "id": 69342,
+      "answer": "0,45",
+      "key": "D",
+      "model_result": "3",
+      "reason": "Only 0.45 differs from half."
+    },
+    {
+      "number": 42,
+      "id": 69344,
+      "answer": "0,4",
+      "key": "B",
+      "model_result": "Fraction(2, 5)",
+      "reason": "Four tenths added."
+    },
+    {
+      "number": 43,
+      "id": 69346,
+      "answer": "0,24 m",
+      "key": "C",
+      "model_result": "24",
+      "reason": "Equal fourths."
+    },
+    {
+      "number": 44,
+      "id": 69348,
+      "answer": "0,42 L",
+      "key": "C",
+      "model_result": "42",
+      "reason": "Convert all to hundredths."
+    },
+    {
+      "number": 45,
+      "id": 69350,
+      "answer": "0,55",
+      "key": "A",
+      "model_result": "55",
+      "reason": "Second of three equal intervals."
+    },
+    {
+      "number": 46,
+      "id": 69352,
+      "answer": "0,51 m",
+      "key": "B",
+      "model_result": "51",
+      "reason": "Unique closest to 50."
+    },
+    {
+      "number": 47,
+      "id": 69354,
+      "answer": "0,75 m",
+      "key": "D",
+      "model_result": "75",
+      "reason": "Tenths and hundredths added."
+    },
+    {
+      "number": 48,
+      "id": 69356,
+      "answer": "0,65 m",
+      "key": "C",
+      "model_result": "65",
+      "reason": "Sum 40 and 25 hundredths."
+    },
+    {
+      "number": 49,
+      "id": 69358,
+      "answer": "17 cm",
+      "key": "A",
+      "model_result": "17",
+      "reason": "Difference of remnants."
+    },
+    {
+      "number": 50,
+      "id": 69360,
+      "answer": "0,64",
+      "key": "D",
+      "model_result": "64",
+      "reason": "Second digit four."
+    },
+    {
+      "number": 51,
+      "id": 69362,
+      "answer": "R, P, Q",
+      "key": "B",
+      "model_result": "[('R', 75), ('P', 70), ('Q', 68)]",
+      "reason": "Sort equal units."
+    },
+    {
+      "number": 52,
+      "id": 69364,
+      "answer": "3",
+      "key": "D",
+      "model_result": "3",
+      "reason": "Difference in hundredths."
+    },
+    {
+      "number": 53,
+      "id": 69366,
+      "answer": "17 cm",
+      "key": "D",
+      "model_result": "17",
+      "reason": "Uncovered length."
+    },
+    {
+      "number": 54,
+      "id": 69368,
+      "answer": "0,65 m",
+      "key": "C",
+      "model_result": "65",
+      "reason": "Total unoverlapped length."
+    },
+    {
+      "number": 55,
+      "id": 69370,
+      "answer": "0,32",
+      "key": "C",
+      "model_result": "32",
+      "reason": "Net movement on number line."
+    },
+    {
+      "number": 56,
+      "id": 69372,
+      "answer": "0,38 dan 0,50",
+      "key": "A",
+      "model_result": "[12, 13, 2, 1]",
+      "reason": "Unique pair with difference 12."
+    },
+    {
+      "number": 57,
+      "id": 69374,
+      "answer": "0,45",
+      "key": "B",
+      "model_result": "45",
+      "reason": "Disjoint coloured cells."
+    },
+    {
+      "number": 58,
+      "id": 69376,
+      "answer": "0,22 m",
+      "key": "C",
+      "model_result": "22",
+      "reason": "Extra length required."
+    },
+    {
+      "number": 59,
+      "id": 69378,
+      "answer": "B menutup 0,01 bagian lebih banyak.",
+      "key": "B",
+      "model_result": "1",
+      "reason": "B exceeds A by one hundredth."
+    },
+    {
+      "number": 60,
+      "id": 69380,
+      "answer": "32/100",
+      "key": "A",
+      "model_result": "32",
+      "reason": "Remaining 32 cm out of metre."
+    },
+    {
+      "number": 61,
+      "id": 69382,
+      "answer": "5",
+      "key": "B",
+      "model_result": "5",
+      "reason": "27,36,45,54,63."
+    },
+    {
+      "number": 62,
+      "id": 69384,
+      "answer": "0,40 m",
+      "key": "D",
+      "model_result": "40",
+      "reason": "Unique length from three linear relations."
+    },
+    {
+      "number": 63,
+      "id": 69386,
+      "answer": "1,32",
+      "key": "B",
+      "model_result": "132",
+      "reason": "All digit placements with both above 0.10."
+    },
+    {
+      "number": 64,
+      "id": 69388,
+      "answer": "0,12",
+      "key": "B",
+      "model_result": "12",
+      "reason": "Exhaust all 24 placements."
+    },
+    {
+      "number": 65,
+      "id": 69390,
+      "answer": "0,37",
+      "key": "C",
+      "model_result": "37",
+      "reason": "Digit sum and reversal constraint."
+    },
+    {
+      "number": 66,
+      "id": 69392,
+      "answer": "5",
+      "key": "A",
+      "model_result": "5",
+      "reason": "Only tens 4; units 5..9."
+    },
+    {
+      "number": 67,
+      "id": 69394,
+      "answer": "8",
+      "key": "B",
+      "model_result": "8",
+      "reason": "Distinct unordered triples."
+    },
+    {
+      "number": 68,
+      "id": 69396,
+      "answer": "1",
+      "key": "D",
+      "model_result": "1",
+      "reason": "Only 3 red and 4 blue blocks."
+    },
+    {
+      "number": 69,
+      "id": 69398,
+      "answer": "0,55",
+      "key": "C",
+      "model_result": "55",
+      "reason": "Exactly one mark not union."
+    },
+    {
+      "number": 70,
+      "id": 69400,
+      "answer": "1",
+      "key": "C",
+      "model_result": "1",
+      "reason": "Enumerate stock-constrained choices."
+    },
+    {
+      "number": 71,
+      "id": 69402,
+      "answer": "9",
+      "key": "B",
+      "model_result": "9",
+      "reason": "Multiples of 5 excluding multiples 20."
+    },
+    {
+      "number": 72,
+      "id": 69404,
+      "answer": "0,52 m",
+      "key": "B",
+      "model_result": "52",
+      "reason": "All lengths exact hundredths."
+    },
+    {
+      "number": 73,
+      "id": 69406,
+      "answer": "4",
+      "key": "C",
+      "model_result": "4",
+      "reason": "Small member 11..14."
+    },
+    {
+      "number": 74,
+      "id": 69408,
+      "answer": "5,37",
+      "key": "B",
+      "model_result": "537",
+      "reason": "Enumerate all placements with upper bound."
+    },
+    {
+      "number": 75,
+      "id": 69410,
+      "answer": "0,45",
+      "key": "A",
+      "model_result": "45",
+      "reason": "Sum and difference quadrature."
+    },
+    {
+      "number": 76,
+      "id": 69412,
+      "answer": "A, C, B",
+      "key": "B",
+      "model_result": "[(33, 50, 42)]",
+      "reason": "Sort unique solution."
+    },
+    {
+      "number": 77,
+      "id": 69414,
+      "answer": "7",
+      "key": "A",
+      "model_result": "7",
+      "reason": "Integer full pours."
+    },
+    {
+      "number": 78,
+      "id": 69416,
+      "answer": "1",
+      "key": "D",
+      "model_result": "1",
+      "reason": "Five only."
+    },
+    {
+      "number": 79,
+      "id": 69418,
+      "answer": "28",
+      "key": "B",
+      "model_result": "28",
+      "reason": "Exclusive membership."
+    },
+    {
+      "number": 80,
+      "id": 69420,
+      "answer": "0,33 m",
+      "key": "C",
+      "model_result": "33",
+      "reason": "Only 18,21,33 meets bound."
+    },
+    {
+      "number": 81,
+      "id": 69422,
+      "answer": "12",
+      "key": "D",
+      "model_result": "12",
+      "reason": "Three tens choices times four units."
+    },
+    {
+      "number": 82,
+      "id": 69424,
+      "answer": "0,55 m",
+      "key": "A",
+      "model_result": "55",
+      "reason": "Solve equal adjusted lengths."
+    },
+    {
+      "number": 83,
+      "id": 69426,
+      "answer": "1,17",
+      "key": "D",
+      "model_result": "117",
+      "reason": "Bounded sum enumeration."
+    },
+    {
+      "number": 84,
+      "id": 69428,
+      "answer": "14",
+      "key": "C",
+      "model_result": "14",
+      "reason": "Transfer count reducing difference by two."
+    },
+    {
+      "number": 85,
+      "id": 69430,
+      "answer": "8",
+      "key": "D",
+      "model_result": "8",
+      "reason": "All three-digit assignments."
+    },
+    {
+      "number": 86,
+      "id": 69432,
+      "answer": "13",
+      "key": "C",
+      "model_result": "13",
+      "reason": "Solve final difference."
+    },
+    {
+      "number": 87,
+      "id": 69434,
+      "answer": "2",
+      "key": "A",
+      "model_result": "2",
+      "reason": "Exact unordered subset sum."
+    },
+    {
+      "number": 88,
+      "id": 69436,
+      "answer": "1",
+      "key": "B",
+      "model_result": "1",
+      "reason": "Only (3,1)."
+    },
+    {
+      "number": 89,
+      "id": 69438,
+      "answer": "0,17 m",
+      "key": "C",
+      "model_result": "17",
+      "reason": "Total conserved, each becomes 50 cm."
+    },
+    {
+      "number": 90,
+      "id": 69440,
+      "answer": "3",
+      "key": "D",
+      "model_result": "3",
+      "reason": "Five pieces, exact total."
+    },
+    {
+      "number": 91,
+      "id": 69442,
+      "answer": "0,37",
+      "key": "D",
+      "model_result": "37",
+      "reason": "Only two successive three-hundredth intervals."
+    },
+    {
+      "number": 92,
+      "id": 69444,
+      "answer": "0,34 m",
+      "key": "D",
+      "model_result": "34",
+      "reason": "Unique hundredth solution."
+    },
+    {
+      "number": 93,
+      "id": 69446,
+      "answer": "1",
+      "key": "D",
+      "model_result": "1",
+      "reason": "Only 12 and 30."
+    },
+    {
+      "number": 94,
+      "id": 69448,
+      "answer": "4,19",
+      "key": "D",
+      "model_result": "419",
+      "reason": "All permutations and absolute distances."
+    },
+    {
+      "number": 95,
+      "id": 69450,
+      "answer": "2",
+      "key": "B",
+      "model_result": "2",
+      "reason": "Values 13 and 24."
+    },
+    {
+      "number": 96,
+      "id": 69452,
+      "answer": "0,48 m",
+      "key": "A",
+      "model_result": "48",
+      "reason": "Cross pair difference yields A+D, not D−A."
+    },
+    {
+      "number": 97,
+      "id": 69454,
+      "answer": "6",
+      "key": "C",
+      "model_result": "6",
+      "reason": "Positive integer cover solutions."
+    },
+    {
+      "number": 98,
+      "id": 69456,
+      "answer": "0,23 m",
+      "key": "D",
+      "model_result": "23",
+      "reason": "Only 35+42 leaves less than 30."
+    },
+    {
+      "number": 99,
+      "id": 69458,
+      "answer": "4",
+      "key": "A",
+      "model_result": "4",
+      "reason": "18,36,54,72, exclude 90."
+    },
+    {
+      "number": 100,
+      "id": 69460,
+      "answer": "0,06 m",
+      "key": "B",
+      "model_result": "6",
+      "reason": "After adding 10 cm to B, gap is 6 cm."
+    }
+  ]
+}

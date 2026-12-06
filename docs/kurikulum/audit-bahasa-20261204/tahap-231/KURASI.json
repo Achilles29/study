@@ -1,0 +1,67 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "b91b06a9026e90fdaa09bdea3f6beb716ed298daa57c25cab5a74ab0d844d1dd",
+  "questions_read": 100,
+  "questions_reauthored": 61,
+  "questions_retained": 39,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "cdf68fe318076ca134d299eefeb709829909d9d18c7c7e81f0e885d6b2139d29",
+  "findings": "All100 read;61 revised39 retained. #1/2/4/10/12/19/27/31 functional visual readings, #40 explicit vase reference, #53 specific obstacle, #61 match second visual clue not absolute identity, #65 offer not completed event, #67 toy observation without causal inference, #73 two label/position swaps, #77 planned vs occurred, #82 time and place painting rule, #83 permitted game packets, #87 newest availability card, #91 accessible print and availability, #92 illustrated dolls not real photos, #94 material dry not rule removed, #95 sorting labels, #99 partial order. Eleven new diagrams and twelve original image references all viewed and exact source/native pixels. 50 shared SD4 English06 records synchronized, not double counted; hard40 verified separately.",
+  "images": {
+    "source_image_references": 12,
+    "kept_numbers": [
+      6,
+      13,
+      23,
+      34,
+      39,
+      46,
+      62,
+      69,
+      79,
+      85,
+      97,
+      98
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      1,
+      2,
+      4,
+      10,
+      12,
+      19,
+      27,
+      31,
+      61,
+      81,
+      95
+    ],
+    "new_source_count": 11,
+    "retained_media_sha256": "b6176abdb8c29fe2d386e331b3a9c14f1ea35df77096005b82216a635a59e210",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "bf13ef05305723f8399d8317ac912347e5e584d39473a108b6073492c10124eb",
+    "media_native_sha256": "4f0bffd8c25d936a646f872b84f47a6f7b25c1816a85b9022f19e80d08c2c67b",
+    "media_design_sha256": "72352744c5885ab8402d7ed378f66f7313b82309b24f889286ae3009f2d0956c",
+    "visual_review": "Original umbrella story and Reading Morning poster: twelve refs, panels and all event text visually checked. Eleven new original diagrams: blocks label, signed note, sea book cover, thank-you card, timetable, picnic checklist, Grandma greeting, two weekday notes, blue ball white star, initial red3 and two instructions, three sorting labels. All text/objects/values checked; pixels exact.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/",
+    "guide_read": "Original RESEARCH and prior English2025 Fase B CP046 local grade3 sem2 unit7, British Council A1 reading/elementary reading and illustrated texts as documented in RESEARCH. Familiar short texts, labels, notes, story sequence, explicit/implicit meaning and basic evidence without advanced grammar."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct text/image details,30 linked text facts, reference and sequence,40 multiple sources/conditions, updated messages, inference, evidence and counts",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique existing IDs reviewed,50 shared extra rows synchronized without double counting.",
+    "61 revised,39 retained; eleven new diagrams and twelve retained references.",
+    "Difficulty editorial, not empirical Olympiad calibration; higher difficulty combines evidence rather than advanced English."
+  ]
+}

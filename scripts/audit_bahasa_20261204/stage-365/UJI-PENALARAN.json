@@ -1,0 +1,235 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 15,
+  "plan_sha256": "cf6e31ab3c52e8daa1109c5e602378790ac2bff5573b5ab237d3d1f45a589dc4",
+  "scope": "Thirty rewritten force/friction/shape items, safe toy and abstract models, signed sums, movement, controlled comparisons and measurement arithmetic. Prior70 unchanged.",
+  "records": [
+    {
+      "number": 22,
+      "id": 75180,
+      "answer": "Bentuk plastisin berubah.",
+      "key": "B",
+      "reason": "Tekanan dapat mengubah bentuk benda. Menjadi pipih tidak membuktikan plastisin berubah bahan atau kehilangan seluruh massanya."
+    },
+    {
+      "number": 23,
+      "id": 75182,
+      "answer": "Gesekan antara sepatu dan lantai membantu mencegah kaki mudah tergelincir.",
+      "key": "A",
+      "reason": "Gesekan dapat membantu kaki memperoleh cengkeraman. Pengaruhnya pada gerak bergantung pada kondisi dan tujuan."
+    },
+    {
+      "number": 24,
+      "id": 75184,
+      "answer": "Mobil dan cara pelepasannya, serta kondisi lain yang relevan.",
+      "key": "C",
+      "reason": "Karena jenis alas sengaja dibedakan, faktor lain seperti mobil, kemiringan, dan cara pelepasan dijaga sebanding."
+    },
+    {
+      "number": 25,
+      "id": 75186,
+      "answer": "Karet dapat pulih bentuk pada kondisi tarikan yang diperagakan.",
+      "key": "C",
+      "reason": "Karet menunjukkan respons elastis pada kondisi uji. Kemampuan pulih memiliki batas dan berbeda antar bahan."
+    },
+    {
+      "number": 26,
+      "id": 75188,
+      "answer": "Tidak; gaya dorong dapat dilawan gaya lain sehingga posisi tidak berubah.",
+      "key": "B",
+      "reason": "Benda dapat diam ketika gaya-gaya yang bekerja seimbang. Gesekan dapat menahan dorongan pada kondisi tertentu."
+    },
+    {
+      "number": 27,
+      "id": 75190,
+      "answer": "Besarnya perubahan bentuk pada beban dan cara uji sebanding.",
+      "key": "A",
+      "reason": "Kelenturan berkaitan dengan respons bentuk terhadap gaya. Perbandingan perlu memakai kondisi dan ukuran yang sebanding."
+    },
+    {
+      "number": 28,
+      "id": 75192,
+      "answer": "Gesekan pada rem menentang gerakan relatif dan membantu mengurangi putaran.",
+      "key": "A",
+      "reason": "Gesekan pada rem membantu memperlambat gerak; sebagian energi gerak berubah menjadi bentuk lain, antara lain panas."
+    },
+    {
+      "number": 29,
+      "id": 75194,
+      "answer": "Sentimeter",
+      "key": "D",
+      "reason": "Sentimeter mengukur panjang. Detik mengukur waktu, gram massa, dan derajat Celsius suhu."
+    },
+    {
+      "number": 30,
+      "id": 75196,
+      "answer": "Kecepatan pemutaran dan waktu pada rekaman asli.",
+      "key": "B",
+      "reason": "Pemutaran yang dipercepat mengubah durasi tampak. Perbandingan gerak asli memerlukan waktu atau skala pemutaran yang benar."
+    },
+    {
+      "number": 52,
+      "id": 75198,
+      "answer": "Jenis alas dan dorongan awal sama-sama berbeda.",
+      "key": "A",
+      "reason": "Dua faktor berubah bersamaan. Untuk menilai pengaruh alas, dorongan atau keadaan awal perlu dibuat sebanding."
+    },
+    {
+      "number": 53,
+      "id": 75200,
+      "answer": "0 satuan",
+      "key": "A",
+      "reason": "Gaya berlawanan arah dengan besar sama saling meniadakan pada arah mendatar. Gabungan nol tidak berarti masing-masing gaya tidak ada.",
+      "bounded_model": "0"
+    },
+    {
+      "number": 54,
+      "id": 75202,
+      "answer": "P bertambah 4 cm, Q 3 cm.",
+      "key": "D",
+      "reason": "Pertambahan P ialah 9−5=4 cm, Q 10−7=3 cm. Panjang akhir lebih besar belum tentu pertambahan lebih besar.",
+      "bounded_model": "(4, 3)"
+    },
+    {
+      "number": 55,
+      "id": 75204,
+      "answer": "Pada uji tersebut, balok berhenti lebih dekat pada kain kasar.",
+      "key": "C",
+      "reason": "Hasil menunjukkan perbedaan jarak pada dua permukaan yang diuji. Tidak cukup untuk menyatakan semua bahan berperilaku identik."
+    },
+    {
+      "number": 56,
+      "id": 75206,
+      "answer": "Respons bentuk kedua bahan berbeda setelah gaya dilepas.",
+      "key": "A",
+      "reason": "A berubah lalu pulih, sedangkan B mempertahankan perubahan bentuk. Hasil hanya menjelaskan respons pada kondisi yang diberikan."
+    },
+    {
+      "number": 57,
+      "id": 75208,
+      "answer": "Balok berat pada alas halus dengan keadaan awal dan cara uji sebanding.",
+      "key": "D",
+      "reason": "Untuk membandingkan massa dengan balok ringan pada alas halus, massa diubah tetapi alas dan keadaan awal dipertahankan.",
+      "bounded_model": "['P']"
+    },
+    {
+      "number": 58,
+      "id": 75210,
+      "answer": "9 petak; 3 petak ke kanan.",
+      "key": "B",
+      "reason": "Gerak 1→7 menempuh enam petak, 7→4 tiga petak, total sembilan. Posisi akhir 4 dibanding awal 1 berarti tiga petak ke kanan.",
+      "bounded_model": "(9, 3)"
+    },
+    {
+      "number": 59,
+      "id": 75212,
+      "answer": "P lebih besar 5 mm.",
+      "key": "A",
+      "reason": "Tiga sentimeter sama dengan 30 mm. Selisih 30−25=5 mm, jadi P lebih besar.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 60,
+      "id": 75214,
+      "answer": "Hentikan pengukuran sementara, minta pendamping menata alat, lalu periksa acuan sebelum melanjutkan.",
+      "key": "A",
+      "reason": "Alat yang bergeser mengubah acuan pengukuran. Pendamping membantu menata alat secara stabil dan mengulangi pengukuran jika diperlukan."
+    },
+    {
+      "number": 89,
+      "id": 75216,
+      "answer": "Q, rentang 2 cm.",
+      "key": "A",
+      "reason": "Rentang P 10−6=4, Q 9−7=2, R 12−5=7. Rata-rata sama tidak menentukan variasi. Q terpilih hanya menurut data dan kriteria yang diberikan.",
+      "bounded_model": "([24, 24, 24], 'Q')"
+    },
+    {
+      "number": 90,
+      "id": 75218,
+      "answer": "P–R dan Q–S",
+      "key": "B",
+      "reason": "P-R menjaga alas kayu sementara massa berbeda. Q-S menjaga alas kain sementara massa berbeda. Pasangan lain mengubah alas atau kedua faktor sekaligus.",
+      "bounded_model": "[('P', 'R'), ('Q', 'S')]"
+    },
+    {
+      "number": 91,
+      "id": 75220,
+      "answer": "6 satuan",
+      "key": "B",
+      "reason": "Jumlah gaya kanan 11. Agar gabungan 2 ke kanan, jumlah kiri harus 9. Gaya kiri yang belum diketahui ialah 9−3=6 satuan.",
+      "bounded_model": "[6]"
+    },
+    {
+      "number": 92,
+      "id": 75222,
+      "answer": "A dan C, masing-masing bertambah 4 cm.",
+      "key": "B",
+      "reason": "A bertambah 4, B 5, C 4. Panjang akhir sama pada B dan C tidak berarti pertambahannya sama.",
+      "bounded_model": "[('A', 'C')]"
+    },
+    {
+      "number": 93,
+      "id": 75224,
+      "answer": "3",
+      "key": "C",
+      "reason": "Lima langkah satu petak memberi 5. Agar mencapai 7 diperlukan dua langkah bernilai 2. Keduanya harus berada pada tiga posisi tengah. Memilih dua dari tiga memberi tiga urutan.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 94,
+      "id": 75226,
+      "answer": "17",
+      "key": "C",
+      "reason": "Peristiwa pada A berlangsung 13−5=8 satuan waktu. Dengan durasi sama, waktu selesai B ialah 9+8=17.",
+      "bounded_model": "17"
+    },
+    {
+      "number": 95,
+      "id": 75228,
+      "answer": "Klaim terbantah pada beban 3, meski cocok pada beban 1 dan 2.",
+      "key": "B",
+      "reason": "Pada beban 1, 3=3×1; pada 2, 6=3×2; pada 3, 8 tidak sama dengan 3×3=9. Satu contoh yang berbeda membantah kata selalu dalam cakupan itu.",
+      "bounded_model": "[3]"
+    },
+    {
+      "number": 96,
+      "id": 75230,
+      "answer": "Perbaiki P dan R; bersama S tersedia tiga rancangan lengkap.",
+      "key": "D",
+      "reason": "P dan R masing-masing perlu satu perbaikan. Dengan keduanya dan S, tiga rancangan lengkap. Dua perbaikan pada Q hanya menuntaskan satu rancangan tambahan.",
+      "bounded_model": "[('P', 'R', 'S')]"
+    },
+    {
+      "number": 97,
+      "id": 75232,
+      "answer": "13 petak; 5 petak ke kanan.",
+      "key": "A",
+      "reason": "Jarak 6+4+3=13 petak. Posisi akhir 8 dikurangi awal 3 menghasilkan lima petak ke kanan. Jarak tidak sama dengan perubahan posisi.",
+      "bounded_model": "(13, 5)"
+    },
+    {
+      "number": 98,
+      "id": 75234,
+      "answer": "Periksa penggaris terhadap benda acuan, kemudian bandingkan perlakuan dengan metode ukur sebanding.",
+      "key": "A",
+      "reason": "Acuan dan perlakuan merupakan dua faktor yang berubah. Pemeriksaan alat terhadap acuan dan perbandingan terarah membantu membedakan pengaruhnya."
+    },
+    {
+      "number": 99,
+      "id": 75236,
+      "answer": "6 cm; bagian kedua dan keempat, masing-masing 2 cm.",
+      "key": "C",
+      "reason": "Panjang awal 14 dan akhir 20, bertambah enam cm. Tambahan per bagian 1,2,1,2; terbesar pada kedua dan keempat.",
+      "bounded_model": "(6, [1, 2, 1, 2])"
+    },
+    {
+      "number": 100,
+      "id": 75238,
+      "answer": "Gesekan dapat membantu atau menghambat tujuan tertentu; pengaruhnya dinilai sesuai konteks.",
+      "key": "D",
+      "reason": "Dalam contoh sepatu, gesekan membantu cengkeraman. Pada mainan meluncur, gesekan dapat memperpendek luncuran. Satu penilaian tidak berlaku untuk seluruh tujuan."
+    }
+  ]
+}

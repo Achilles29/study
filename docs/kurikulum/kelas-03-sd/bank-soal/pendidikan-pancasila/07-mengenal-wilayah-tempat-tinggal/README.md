@@ -9,3 +9,13 @@
 6. [Bagan PNG asli](gambar/07-bagan-wilayah.png) disertai [SVG sumber](gambar/07-bagan-wilayah.svg). Simpan folder gambar bersama CSV saat mengimpor. Penomoran pada bagan hanya model rekaan, bukan satu susunan wajib seluruh Indonesia.
 
 7. Diagram kedua [perbaikan peta publik](gambar/07-perbaikan-peta-publik.png), dipakai soal92, juga mempunyai [SVG sumber](gambar/07-perbaikan-peta-publik.svg). Bagan pertama tetap dipakai tujuh soal sebelumnya.
+
+
+<!-- language-review-20261204-239 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 86 soal direvisi dan 14 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 1 rujukan gambar yang tidak membantu dilepas; berkas gambar asli tetap disimpan. 23 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-239.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

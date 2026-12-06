@@ -1,0 +1,880 @@
+{
+  "status": "generated_and_decoded_verified",
+  "authored_sha256": "7db2171a8d85801f7dfbf1865cf99426d6a5b216cd863ae2c44a0035b9707e22",
+  "sample_rate": 24000,
+  "kind": "original digital tones for group-song cues, not human singing",
+  "records": [
+    {
+      "number": 4,
+      "sha256": "5ab7dcfd98dff25195397a2b8fcfe85c441d0d9e0e597025d7ec23808126d627",
+      "bytes": 21549,
+      "seconds": 2.6,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.12,
+          "rms": 0.09386,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 1.0,
+          "duration": 0.12,
+          "rms": 0.09385,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 1.7,
+          "duration": 0.55,
+          "rms": 0.09407,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          5,
+          5,
+          3
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.7,
+          0.7
+        ]
+      ],
+      "correct_answer": "Dua"
+    },
+    {
+      "number": 8,
+      "sha256": "6fff847bba4068b7eb453527fdccd1c79996770bef78705af33587a9968501d8",
+      "bytes": 46125,
+      "seconds": 5.67,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.22,
+          "rms": 0.09389,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.22,
+          "rms": 0.09406,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 3.8,
+          "duration": 0.22,
+          "rms": 0.09389,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 4.45,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 5.1,
+          "duration": 0.22,
+          "rms": 0.09406,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          3,
+          2
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.65,
+          0.65
+        ],
+        [
+          0.65,
+          0.65
+        ]
+      ],
+      "correct_answer": "Ya, kedua urutan sama."
+    },
+    {
+      "number": 12,
+      "sha256": "38a546fe039d69b6d905f0658639ea54f025018e7a644b3f40e8843183c40e9c",
+      "bytes": 29421,
+      "seconds": 3.6,
+      "peak": 0.13301,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.2,
+          "rms": 0.09386,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 2.6,
+          "duration": 0.65,
+          "rms": 0.09403,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "decoded_intervals": [
+        [],
+        []
+      ],
+      "correct_answer": "Bunyi kedua"
+    },
+    {
+      "number": 16,
+      "sha256": "2f6525459d92b097215874efbad9a8b72d39d4c7371967408a443d7b10f9e2a2",
+      "bytes": 14061,
+      "seconds": 1.67,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.22,
+          "rms": 0.09411,
+          "pitch_hz": 660.0,
+          "decoded_pitch_rank": 7
+        },
+        {
+          "onset": 1.1,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          7,
+          3
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.8
+        ]
+      ],
+      "correct_answer": "A lalu B"
+    },
+    {
+      "number": 20,
+      "sha256": "91f1ff8d822fb42af318ffdb6d0fd3c8067e8af9d298b757cc8d9d003af528cf",
+      "bytes": 28461,
+      "seconds": 3.47,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.32,
+          "rms": 0.09404,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 2.8,
+          "duration": 0.32,
+          "rms": 0.09404,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "decoded_intervals": [
+        [],
+        []
+      ],
+      "correct_answer": "Ya, sama tinggi."
+    },
+    {
+      "number": 25,
+      "sha256": "8a80051839428e71ffb25843c6fa75daef6030e4a3422bc205ac8b849b16a769",
+      "bytes": 42477,
+      "seconds": 5.23,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.22,
+          "rms": 0.09389,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 0.83,
+          "duration": 0.22,
+          "rms": 0.09406,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 1.36,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 3.6,
+          "duration": 0.22,
+          "rms": 0.09389,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 4.13,
+          "duration": 0.22,
+          "rms": 0.09406,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 4.66,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.53,
+          0.53
+        ],
+        [
+          0.53,
+          0.53
+        ]
+      ],
+      "correct_answer": "Ya, pola waktunya sama."
+    },
+    {
+      "number": 34,
+      "sha256": "16ca5b6ed83a56de1eff09ad8164c717a5ff5622e4918c5e2e54de231d41f4b2",
+      "bytes": 46893,
+      "seconds": 5.77,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.22,
+          "rms": 0.09389,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.22,
+          "rms": 0.09406,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 3.9,
+          "duration": 0.22,
+          "rms": 0.09389,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 4.55,
+          "duration": 0.22,
+          "rms": 0.09406,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 5.2,
+          "duration": 0.22,
+          "rms": 0.09401,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.65,
+          0.65
+        ],
+        [
+          0.65,
+          0.65
+        ]
+      ],
+      "correct_answer": "Posisi ketiga"
+    },
+    {
+      "number": 41,
+      "sha256": "a90cee86d69267d2f00d6641913c199b3471122a634d2ecb6b451d099618d8b2",
+      "bytes": 34797,
+      "seconds": 4.27,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.22,
+          "rms": 0.09411,
+          "pitch_hz": 660.0,
+          "decoded_pitch_rank": 7
+        },
+        {
+          "onset": 0.85,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 3.15,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 3.7,
+          "duration": 0.22,
+          "rms": 0.09411,
+          "pitch_hz": 660.0,
+          "decoded_pitch_rank": 7
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          7,
+          3
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.55
+        ],
+        [
+          0.55
+        ]
+      ],
+      "correct_answer": "Pasangan kedua"
+    },
+    {
+      "number": 48,
+      "sha256": "ff5815a3f85d4994c7d06d60e0ad109b6f5086720441ac11df3f8433c602e573",
+      "bytes": 44781,
+      "seconds": 5.51,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.22,
+          "rms": 0.09401,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 1.1,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 1.9,
+          "duration": 0.22,
+          "rms": 0.09389,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 4.1,
+          "duration": 0.22,
+          "rms": 0.09401,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 4.52,
+          "duration": 0.22,
+          "rms": 0.09425,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 4.94,
+          "duration": 0.22,
+          "rms": 0.09389,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.8,
+          0.8
+        ],
+        [
+          0.42,
+          0.42
+        ]
+      ],
+      "correct_answer": "Tidak, jawaban lebih cepat."
+    },
+    {
+      "number": 54,
+      "sha256": "6d1cf8dfb5918ebe41e37494d8e8dad6dc28eafc076ae7443e57b88ca4611fad",
+      "bytes": 46125,
+      "seconds": 5.67,
+      "peak": 0.20902,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.22,
+          "rms": 0.10097,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.22,
+          "rms": 0.10078,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.22,
+          "rms": 0.14753,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 3.8,
+          "duration": 0.22,
+          "rms": 0.10097,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 4.45,
+          "duration": 0.22,
+          "rms": 0.10078,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 5.1,
+          "duration": 0.21,
+          "rms": 0.05045,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.65,
+          0.65
+        ],
+        [
+          0.65,
+          0.65
+        ]
+      ],
+      "correct_answer": "Kelompok kedua"
+    },
+    {
+      "number": 64,
+      "sha256": "cb364147b9c46b2a8b379f2527ec96060ddbf967108b669719d47ec393e3890d",
+      "bytes": 54381,
+      "seconds": 6.71,
+      "peak": 0.13303,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.22,
+          "rms": 0.09389,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 0.73,
+          "duration": 0.22,
+          "rms": 0.09406,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 1.16,
+          "duration": 0.22,
+          "rms": 0.09408,
+          "pitch_hz": 349.0,
+          "decoded_pitch_rank": 4
+        },
+        {
+          "onset": 1.59,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 3.8,
+          "duration": 0.22,
+          "rms": 0.09389,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 4.58,
+          "duration": 0.22,
+          "rms": 0.09406,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 5.36,
+          "duration": 0.22,
+          "rms": 0.09408,
+          "pitch_hz": 349.0,
+          "decoded_pitch_rank": 4
+        },
+        {
+          "onset": 6.14,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          1,
+          2,
+          4,
+          3
+        ],
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.43,
+          0.43,
+          0.43
+        ],
+        [
+          0.78,
+          0.78,
+          0.78
+        ]
+      ],
+      "correct_answer": "Urutan nada sama, jarak antarawal nadanya lebih panjang."
+    },
+    {
+      "number": 76,
+      "sha256": "c75eec30b21d7d402a45f87c2f1516088982922c4ca53b0dececbfce6a47fd71",
+      "bytes": 46125,
+      "seconds": 5.67,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.22,
+          "rms": 0.09411,
+          "pitch_hz": 660.0,
+          "decoded_pitch_rank": 7
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.22,
+          "rms": 0.09411,
+          "pitch_hz": 660.0,
+          "decoded_pitch_rank": 7
+        },
+        {
+          "onset": 3.8,
+          "duration": 0.22,
+          "rms": 0.09411,
+          "pitch_hz": 660.0,
+          "decoded_pitch_rank": 7
+        },
+        {
+          "onset": 4.45,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 5.1,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          7,
+          3,
+          7
+        ],
+        [
+          7,
+          3,
+          3
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.65,
+          0.65
+        ],
+        [
+          0.65,
+          0.65
+        ]
+      ],
+      "correct_answer": "Giliran ketiga perlu diubah menjadi A."
+    },
+    {
+      "number": 84,
+      "sha256": "d68029e09611ed196fcfef8075d850a2e530032910a970b525039ab67a2e280d",
+      "bytes": 30381,
+      "seconds": 3.72,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.22,
+          "rms": 0.09411,
+          "pitch_hz": 660.0,
+          "decoded_pitch_rank": 7
+        },
+        {
+          "onset": 0.87,
+          "duration": 0.22,
+          "rms": 0.09411,
+          "pitch_hz": 660.0,
+          "decoded_pitch_rank": 7
+        },
+        {
+          "onset": 2.01,
+          "duration": 0.22,
+          "rms": 0.09424,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 3.15,
+          "duration": 0.22,
+          "rms": 0.09411,
+          "pitch_hz": 660.0,
+          "decoded_pitch_rank": 7
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          7,
+          7,
+          3,
+          7
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.57,
+          1.14,
+          1.14
+        ]
+      ],
+      "correct_answer": "A-A-jeda-B-jeda-A"
+    },
+    {
+      "number": 94,
+      "sha256": "54bd3abf630820c69375fa7969312b7ec5bdfdb1ad6db7fcfd5ced5584749d92",
+      "bytes": 50541,
+      "seconds": 6.23,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.21,
+          "rms": 0.09417,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 1.0,
+          "duration": 0.21,
+          "rms": 0.09398,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 1.7,
+          "duration": 0.22,
+          "rms": 0.09406,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 3.9,
+          "duration": 0.21,
+          "rms": 0.09417,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 4.6,
+          "duration": 0.21,
+          "rms": 0.09398,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 5.3,
+          "duration": 0.58,
+          "rms": 0.09406,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          3,
+          2
+        ]
+      ],
+      "decoded_intervals": [
+        [
+          0.7,
+          0.7
+        ],
+        [
+          0.7,
+          0.7
+        ]
+      ],
+      "correct_answer": "Ya, semua tinggi nada meniru contoh dan bunyi terakhir lebih panjang."
+    }
+  ],
+  "decoded_events": 67,
+  "human_listening_review": false
+}

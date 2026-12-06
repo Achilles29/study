@@ -1,0 +1,40 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "37f6cae31ba3beca63b4cdd6596382b80f77227216d77d3353eee8e967ceab3c",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "All 100 original stories, stems, options, keys, explanations and small recognition differences read, all 28 medium transcripts read, revised questions individually authored and checked against the same story. Preserved existing 100 distinct MP3s with source-story, native and local SHA256 evidence. #26 tests choice of person rather than exact syllable pelangi; #37 tests task rather than Tia pronunciation, #41 role-based instead of exact Tio sound, #61 changed position without requiring rack articulation. #36 time not overclaimed, #42 unnamed actor, #60 ownership not assumed, #74 pronouns, #87 strongest performance evidence, #98 roles and hat colors. No human listening claim. Source narratives not modified.",
+  "audio": {
+    "source_audio_retained": 100,
+    "manifest_sha256": "a509111db7bd25f0433469cf3c5b6a73f9e54ea529927d531f87dec8233f2ce9",
+    "source_and_native_files_verified": true,
+    "source_transcript_records_reviewed": 100,
+    "medium_transcript_records_reviewed": 28,
+    "human_listening_claim": false
+  },
+  "images": {
+    "source_image_references": 0,
+    "new_images": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/bahasa-indonesia.md",
+    "url": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/4.%20Panduan%20Mata%20Pelajaran%20Bahasa%20Indonesia_16_09_2025_Revisi%203.pdf",
+    "pdf_sha256": "61cfd4020251df77c98686ac6f5cdd02bab0569e642a23dbe89d36137a498532",
+    "actually_read": "Official Fase A lines683–729 aural narratives and conversation; local semester1 unit01. Original research/QA preserved as evidence."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct aural details and roles;30 paired roles, possession, sequence and direct evidence;40 multi-step relations, pronouns, changes, inference and limits",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions, 100 original stories and original audio retained. No new database questions.",
+    "IDs, option IDs, key positions, scopes, status and difficulty tags preserved.",
+    "Audio verification via digest/source/ASR; no human listening or subjective pronunciation certification.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

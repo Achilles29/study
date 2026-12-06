@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "0a1d35318bfaf2ad6dda60fb85455fab8cc437cb290784ad32fcc14370008e4d",
+  "questions_read": 100,
+  "questions_reauthored": 67,
+  "questions_retained": 33,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "dc5e826e1b22b63e97498b6faf2f46f355e85970a69dd3f7273d7d85636aa253",
+  "findings": "100 original and final items read. 67 revised,33 retained. Accessibility, individual voices, stated needs, sources, permission scope and constrained choices. Five cross-subject IDs #17/20/23/43/45 (43074/43080/43086/43126/43130) rewritten to require explicit numeric inequalities/bounds as well as perspective reasoning, compatible with SMP8 Math Olympiad inequalities easy/medium and SD3 logic, mappings preserved. #72 redesigned a different bounded preference distribution rather than repeated minimum guarantee; #92 asks change of status and final counts. #53/66/73/78/95 permission is explicit case rule, no legal interpretation. #64/88/90/100 abstract model. Two original images kept, three new tables. Original finite model only 32 aspects; independent manual all40 and updated #72 enumeration.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      61,
+      82
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      20,
+      43,
+      45
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "2782c490c142a02e0ebfad5bfe546187e5d6bf81950f27676acf8095c3914c35",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "94c1beb2854e9b2790d7b4ade355e32ac83df03e9246b74a5955179228ead603",
+    "media_native_sha256": "4ed158c5f89d2d076119a35dd58962b40551636db1431a5efb26647e35a8936d",
+    "media_design_sha256": "10db6b5539af4854bec41682973f9606a8ebf53798d7a8084ed0e068431ec6c5",
+    "visual_review": "Two original diagrams and three new tables inspected; exact native pixels. #20 fictional score, #45 abstract distance table no real map.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+    "support_sources": [
+      "https://www.unicef.org/child-rights-convention/convention-text-childrens-version",
+      "https://pz.harvard.edu/resources/circle-of-viewpoints"
+    ],
+    "guide_read": "Local enrichment semester2 unit3 annual7; original RESEARCH CP Pancasila/IPAS Fase B, participation and views; complementary UNICEF and Project Zero concepts from original research, no reproduction of routine. Not a compulsory separate subject or legal advice."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct needs/scope,30 applied evaluation and evidence,40 combined constraints, costs, counts, capacity, sequence and permission scope. Five cross-subject items use direct inequalities and bounds as appropriate to retained difficulty tags.",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 225 shared export rows in four packets, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

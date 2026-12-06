@@ -1,1106 +1,1108 @@
-# Soal dan pembahasan — 08-istirahat-dan-keselamatan-bermain
+# Istirahat dan keselamatan bermain — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Soal ini melatih pemahaman kebutuhan tidur dan istirahat, akses makanan serta air, pengawasan, tanda dan tempat bermain, perubahan keadaan, serta cara meminta bantuan aman. Materi berupa pendidikan kesehatan dan keselamatan umum, bukan penilaian klinis atau petunjuk tindakan medis.
 
-Anak perlu memberi tahu guru bahwa tubuhnya lelah. Bagaimana menanggapi kebutuhan jeda setelah bergerak?
+## 1. Mudah — ID 69002
 
-A. menyembunyikan rasa sakit
-B. memaksa teman terus bermain
-C. beristirahat setelah merasa lelah dan memberi tahu pendamping
-D. terus bergerak walau pusing
+Mengapa anak membutuhkan tidur yang cukup setiap hari?
 
-**Kunci: C.** Jeda memberi kesempatan untuk tenang; keluhan perlu disampaikan kepada orang dewasa.
+- **A.** untuk menggantikan kebutuhan makan dan minum
+- **B.** agar tidak perlu lagi bermain
+- **C.** untuk beristirahat, mendukung kesehatan dan kesiapan belajar
+- **D.** agar tidak pernah merasa lelah
 
-## 2. Mudah
+**Kunci: C.** Tidur yang cukup membantu tubuh dan pikiran beristirahat. Tubuh tetap membutuhkan makanan, minuman dan aktivitas yang sesuai.
 
-Teman mengajak terus berlari meski ia ingin berhenti. Apa tindakan yang menghargai kebutuhan istirahat?
+## 2. Mudah — ID 69004
 
-A. beristirahat setelah merasa lelah dan memberi tahu pendamping
-B. terus bergerak walau pusing
-C. menyembunyikan rasa sakit
-D. memaksa teman terus bermain
+Menurut anjuran kesehatan untuk anak berusia 6–12 tahun, berapa lama tidur yang umumnya dianjurkan dalam 24 jam?
 
-**Kunci: A.** Jeda memberi kesempatan untuk tenang; keluhan perlu disampaikan kepada orang dewasa.
+- **A.** 9–12 jam
+- **B.** 3–4 jam
+- **C.** 5–6 jam
+- **D.** 16–18 jam
 
-## 3. Mudah
+**Kunci: A.** Anjuran umum usia 6–12 tahun adalah 9–12 jam dalam sehari. Orang tua membantu menyesuaikan rutinitas dengan kebutuhan anak.
 
-Kaki terasa tidak nyaman saat bergerak. Bagaimana menanggapi kebutuhan jeda setelah bergerak?
+## 3. Mudah — ID 69006
 
-A. menyembunyikan rasa sakit
-B. memaksa teman terus bermain
-C. beristirahat setelah merasa lelah dan memberi tahu pendamping
-D. terus bergerak walau pusing
+Waktu tidur sudah dekat. Ibu mengajak Tia bersiap setelah kegiatan hari itu. Apa yang membantu suasana istirahat?
 
-**Kunci: C.** Jeda memberi kesempatan untuk tenang; keluhan perlu disampaikan kepada orang dewasa.
+- **A.** mulai pertandingan baru hingga larut
+- **B.** ubah waktu tidur setiap malam tanpa alasan
+- **C.** akhiri permainan, lakukan rutinitas malam, dan bersiap tidur di tempat nyaman
+- **D.** bermain layar sampai waktu bangun sekolah
 
-## 4. Mudah
+**Kunci: C.** Rutinitas malam yang teratur membantu anak bersiap untuk tidur yang cukup.
 
-Anak lelah dan ingin mengamati dahulu sebelum ikut kembali. Pendamping berada di dekatnya. Apa tindakan yang menghargai kebutuhan istirahat?
+## 4. Mudah — ID 69008
 
-A. menyembunyikan rasa sakit
-B. memaksa teman terus bermain
-C. beristirahat setelah merasa lelah dan memberi tahu pendamping
-D. terus bergerak walau pusing
+Setelah satu permainan, Bimo merasa lelah. Guru menyediakan tempat duduk yang aman. Apa manfaat jeda itu?
 
-**Kunci: C.** Jeda memberi kesempatan untuk tenang; keluhan perlu disampaikan kepada orang dewasa.
+- **A.** membuat Bimo wajib mengikuti gerak lebih cepat
+- **B.** menghapus kebutuhan tidur di malam hari
+- **C.** memberi waktu tubuh untuk beristirahat sebelum kegiatan berikut
+- **D.** mengubah catatan hasil permainan
 
-## 5. Mudah
+**Kunci: C.** Jeda memungkinkan anak beristirahat. Rasa lelah dan kesiapan dapat disampaikan kepada guru.
 
-Anak merasa haus dan lelah. Bagaimana menanggapi kebutuhan jeda setelah bergerak?
+## 5. Mudah — ID 69010
 
-A. menyembunyikan rasa sakit
-B. memaksa teman terus bermain
-C. beristirahat setelah merasa lelah dan memberi tahu pendamping
-D. terus bergerak walau pusing
+Saat bermain di halaman, Rina ingin minum. Di dekat guru tersedia air minum aman. Apa yang dilakukan?
 
-**Kunci: C.** Jeda memberi kesempatan untuk tenang; keluhan perlu disampaikan kepada orang dewasa.
+- **A.** sembunyikan rasa haus
+- **B.** tunggu hingga seluruh hari sekolah berakhir
+- **C.** beri tahu guru dan minum sesuai kebutuhan saat mengambil jeda
+- **D.** anggap istirahat tanpa minum selalu cukup
 
-## 6. Mudah
+**Kunci: C.** Anak perlu memperoleh air dan kesempatan beristirahat sesuai kebutuhan.
 
-Anak merasa lelah setelah bermain. Apa tindakan yang menghargai kebutuhan istirahat?
+## 6. Mudah — ID 69012
 
-A. beristirahat setelah merasa lelah dan memberi tahu pendamping
-B. terus bergerak walau pusing
-C. menyembunyikan rasa sakit
-D. memaksa teman terus bermain
+Murid akan bermain langkah ringan dalam bimbingan guru. Tempat yang paling sesuai ialah ...
 
-**Kunci: A.** Jeda memberi kesempatan untuk tenang; keluhan perlu disampaikan kepada orang dewasa.
+- **A.** ruang datar, lapang, dan dinyatakan siap oleh guru
+- **B.** ruang penyimpanan yang penuh alat
+- **C.** jalur yang masih digunakan kendaraan
+- **D.** tempat yang belum diperiksa
 
-## 7. Mudah
+**Kunci: A.** Tempat yang telah diperiksa dan sesuai jenis permainan membantu menjaga keselamatan.
 
-Ia mulai menguap dan ingin duduk. Bagaimana menanggapi kebutuhan jeda setelah bergerak?
+## 7. Mudah — ID 69014
 
-A. menyembunyikan rasa sakit
-B. memaksa teman terus bermain
-C. beristirahat setelah merasa lelah dan memberi tahu pendamping
-D. terus bergerak walau pusing
+Kelas akan bermain di taman dengan guru. Mengapa pendamping diperlukan?
 
-**Kunci: C.** Jeda memberi kesempatan untuk tenang; keluhan perlu disampaikan kepada orang dewasa.
+- **A.** agar setiap anak harus selalu menjadi pemenang
+- **B.** agar peralatan tidak perlu diperiksa
+- **C.** untuk membantu menjaga keselamatan dan memberi arahan bila ada masalah
+- **D.** agar semua anak memainkan gerak yang sama persis
 
-## 8. Mudah
+**Kunci: C.** Pendamping dapat membantu menilai keadaan, menjelaskan aturan dan memberikan bantuan.
 
-Guru mengumumkan waktu istirahat. Apa tindakan yang menghargai kebutuhan istirahat?
+## 8. Mudah — ID 69016
 
-A. beristirahat setelah merasa lelah dan memberi tahu pendamping
-B. terus bergerak walau pusing
-C. menyembunyikan rasa sakit
-D. memaksa teman terus bermain
+Sebelum menggunakan alat bermain, guru melihat ada bagian yang longgar. Apa yang dilakukan murid?
 
-**Kunci: A.** Jeda memberi kesempatan untuk tenang; keluhan perlu disampaikan kepada orang dewasa.
+- **A.** tunggu sampai alat diperiksa dan dinyatakan aman
+- **B.** coba alat sendiri agar mengetahui keadaan
+- **C.** pindahkan tanda rusak tanpa arahan
+- **D.** anggap alat siap karena tampak menarik
 
-## 9. Mudah
+**Kunci: A.** Alat yang mungkin rusak perlu diperiksa orang dewasa sebelum digunakan.
 
-Setelah bergerak, anak merasa lelah dan pendamping menyediakan tempat duduk untuk jeda. Bagaimana menanggapi kebutuhan jeda setelah bergerak?
+## 9. Mudah — ID 69018
 
-A. beristirahat setelah merasa lelah dan memberi tahu pendamping
-B. terus bergerak walau pusing
-C. menyembunyikan rasa sakit
-D. memaksa teman terus bermain
+Papan di taman bertuliskan “Sementara ditutup”. Dira ingin bermain di area itu. Apa tindakan yang tepat?
 
-**Kunci: A.** Jeda memberi kesempatan untuk tenang; keluhan perlu disampaikan kepada orang dewasa.
+- **A.** jangan masuk, ikuti arahan pendamping untuk tempat lain
+- **B.** masuk karena taman biasanya terbuka
+- **C.** ubah tulisan pada papan
+- **D.** mengajak teman mengabaikan tanda
 
-## 10. Mudah
+**Kunci: A.** Tanda penutupan menunjukkan area belum boleh digunakan.
 
-Satu ronde selesai dan anak merasa lelah. Ia perlu mengambil jeda sesuai arahan pendamping. Apa tindakan yang menghargai kebutuhan istirahat?
+## 10. Mudah — ID 69020
 
-A. beristirahat setelah merasa lelah dan memberi tahu pendamping
-B. terus bergerak walau pusing
-C. menyembunyikan rasa sakit
-D. memaksa teman terus bermain
+Bola dari permainan bergulir ke luar batas menuju jalan kendaraan. Apa yang dilakukan anak?
 
-**Kunci: A.** Jeda memberi kesempatan untuk tenang; keluhan perlu disampaikan kepada orang dewasa.
+- **A.** tetap di area aman dan beri tahu pendamping
+- **B.** mengejar bola sebelum kendaraan lewat
+- **C.** meminta teman mengejar lebih dahulu
+- **D.** menganggap bola harus diambil sendiri
 
-## 11. Mudah
+**Kunci: A.** Anak tidak perlu memasuki jalan untuk mengambil bola. Pendamping menangani keadaan.
 
-Besok anak perlu bangun untuk sekolah. Kebiasaan malam seperti apa yang membantu tubuh beristirahat?
+## 11. Mudah — ID 69022
 
-A. mengikuti waktu tidur yang cukup sesuai arahan keluarga
-B. bermain layar sampai larut setiap malam
-C. mengurangi tidur agar lebih lama bermain
-D. minum minuman manis agar tidak mengantuk
+Matahari terasa terik. Guru menyediakan tempat istirahat teduh dan air minum. Apa manfaat tempat teduh saat jeda?
 
-**Kunci: A.** Kebiasaan tidur teratur membantu tubuh beristirahat; waktu tidur anak diatur bersama keluarga.
+- **A.** membantu anak beristirahat jauh dari terik langsung
+- **B.** agar semua anak wajib terus bergerak
+- **C.** menggantikan kebutuhan air minum
+- **D.** menjadikan seluruh tempat bermain otomatis aman
 
-## 12. Mudah
+**Kunci: A.** Tempat teduh dapat membantu menjaga kenyamanan ketika beristirahat pada cuaca panas.
 
-Malam sudah larut dan permainan masih berlangsung. Bagaimana menata waktu tidur bersama keluarga?
+## 12. Mudah — ID 69024
 
-A. mengurangi tidur agar lebih lama bermain
-B. minum minuman manis agar tidak mengantuk
-C. mengikuti waktu tidur yang cukup sesuai arahan keluarga
-D. bermain layar sampai larut setiap malam
+Kartu merah berarti berhenti. Guru menunjukkannya ketika murid masih bermain. Apa yang dilakukan?
 
-**Kunci: C.** Kebiasaan tidur teratur membantu tubuh beristirahat; waktu tidur anak diatur bersama keluarga.
+- **A.** lanjutkan hingga menjadi pemenang
+- **B.** ubah kartu menjadi tanda mulai
+- **C.** berhenti sesuai arahan
+- **D.** memulai permainan lain tanpa izin
 
-## 13. Mudah
+**Kunci: C.** Tanda berhenti berlaku saat diberikan.
 
-Anak memilih antara istirahat dan bermain lebih lama. Kebiasaan malam seperti apa yang membantu tubuh beristirahat?
+## 13. Mudah — ID 69026
 
-A. mengurangi tidur agar lebih lama bermain
-B. minum minuman manis agar tidak mengantuk
-C. mengikuti waktu tidur yang cukup sesuai arahan keluarga
-D. bermain layar sampai larut setiap malam
+Kaki Dodi terasa sakit ketika mengikuti kegiatan. Guru berada di dekatnya. Apa tindakan yang tepat?
 
-**Kunci: C.** Kebiasaan tidur teratur membantu tubuh beristirahat; waktu tidur anak diatur bersama keluarga.
+- **A.** memaksa diri menyelesaikan ronde
+- **B.** menyimpan keluhan agar tidak diketahui
+- **C.** hentikan gerak dan segera sampaikan keluhan kepada guru
+- **D.** melanjutkan sampai teman lain selesai
 
-## 14. Mudah
+**Kunci: C.** Anak tidak perlu memaksakan gerak ketika sakit. Pendamping dapat membantu menentukan langkah selanjutnya.
 
-Orang tua mengajak bersiap tidur. Bagaimana menata waktu tidur bersama keluarga?
+## 14. Mudah — ID 69028
 
-A. mengikuti waktu tidur yang cukup sesuai arahan keluarga
-B. bermain layar sampai larut setiap malam
-C. mengurangi tidur agar lebih lama bermain
-D. minum minuman manis agar tidak mengantuk
+Seorang teman terjatuh dan mengeluh sakit di lapangan. Apa yang dilakukan anak lain?
 
-**Kunci: A.** Kebiasaan tidur teratur membantu tubuh beristirahat; waktu tidur anak diatur bersama keluarga.
+- **A.** segera panggil guru dari tempat aman dan beri ruang bagi bantuan
+- **B.** meminta teman itu berdiri tanpa pemeriksaan
+- **C.** mengelilinginya sampai guru sulit mendekat
+- **D.** menyembunyikan kejadian agar permainan tidak berhenti
 
-## 15. Mudah
+**Kunci: A.** Orang dewasa perlu menilai kondisi teman. Anak dapat memanggil bantuan tanpa tindakan yang memperburuk keadaan.
 
-Anak mengantuk saat belajar. Kebiasaan malam seperti apa yang membantu tubuh beristirahat?
+## 15. Mudah — ID 69030
 
-A. mengurangi tidur agar lebih lama bermain
-B. minum minuman manis agar tidak mengantuk
-C. mengikuti waktu tidur yang cukup sesuai arahan keluarga
-D. bermain layar sampai larut setiap malam
+Rani ingin menggunakan alat bermain yang sedang dipakai temannya. Guru telah menentukan tempat menunggu. Apa yang dilakukan?
 
-**Kunci: C.** Kebiasaan tidur teratur membantu tubuh beristirahat; waktu tidur anak diatur bersama keluarga.
+- **A.** masuk ke ruang gerak teman untuk mengambil giliran
+- **B.** mengubah aturan tanpa bertanya
+- **C.** menunggu giliran di tempat yang ditunjuk
+- **D.** menetapkan dirinya sebagai pemain berikutnya tanpa izin
 
-## 16. Mudah
+**Kunci: C.** Bergiliran memberi ruang bagi pemain aktif dan kesempatan yang teratur.
 
-Teman mengajak menonton sampai tengah malam. Bagaimana menata waktu tidur bersama keluarga?
+## 16. Mudah — ID 69032
 
-A. mengurangi tidur agar lebih lama bermain
-B. minum minuman manis agar tidak mengantuk
-C. mengikuti waktu tidur yang cukup sesuai arahan keluarga
-D. bermain layar sampai larut setiap malam
+Halaman sekolah menjadi basah setelah hujan. Sebelum digunakan lagi, siapa yang memeriksa kesiapannya?
 
-**Kunci: C.** Kebiasaan tidur teratur membantu tubuh beristirahat; waktu tidur anak diatur bersama keluarga.
+- **A.** murid yang ingin menjadi pemenang
+- **B.** penonton yang belum mengetahui keadaan
+- **C.** guru atau orang dewasa yang bertanggung jawab
+- **D.** teman yang hanya melihat dari jauh
 
-## 17. Mudah
+**Kunci: C.** Kondisi tempat dapat berubah setelah hujan. Orang dewasa perlu memeriksa sebelum mengizinkan kegiatan.
 
-Ia sulit berkonsentrasi karena kurang tidur. Kebiasaan malam seperti apa yang membantu tubuh beristirahat?
+## 17. Mudah — ID 69034
 
-A. mengurangi tidur agar lebih lama bermain
-B. minum minuman manis agar tidak mengantuk
-C. mengikuti waktu tidur yang cukup sesuai arahan keluarga
-D. bermain layar sampai larut setiap malam
+Lala ingin beristirahat sementara teman masih nyaman bermain. Apa yang dapat ia sampaikan?
 
-**Kunci: C.** Kebiasaan tidur teratur membantu tubuh beristirahat; waktu tidur anak diatur bersama keluarga.
+- **A.** bahwa semua teman harus berhenti selamanya
+- **B.** bahwa rasa lelah harus dirahasiakan
+- **C.** bahwa ia perlu jeda kepada guru
+- **D.** bahwa ia ingin mengabaikan tubuhnya
 
-## 18. Mudah
+**Kunci: C.** Kebutuhan jeda dapat berbeda-beda. Anak dapat menyampaikan keadaan tubuhnya.
 
-Waktu istirahat malam sudah disepakati keluarga. Bagaimana menata waktu tidur bersama keluarga?
+## 18. Mudah — ID 69036
 
-A. mengikuti waktu tidur yang cukup sesuai arahan keluarga
-B. bermain layar sampai larut setiap malam
-C. mengurangi tidur agar lebih lama bermain
-D. minum minuman manis agar tidak mengantuk
+Keluarga sedang berkunjung ke tempat yang memiliki kolam. Anak belum mendapat izin mendekati kolam. Apa pilihan bermain yang sesuai?
 
-**Kunci: A.** Kebiasaan tidur teratur membantu tubuh beristirahat; waktu tidur anak diatur bersama keluarga.
+- **A.** tetap di tempat yang diizinkan dan didampingi orang tua
+- **B.** mendekati air sendirian
+- **C.** mengikuti teman ke sisi kolam tanpa memberi tahu
+- **D.** anggap kolam aman karena tampak tenang
 
-## 19. Mudah
+**Kunci: A.** Anak berada di sekitar air dengan pengawasan dan izin orang dewasa.
 
-Keluarga membuat rutinitas sebelum tidur. Kebiasaan malam seperti apa yang membantu tubuh beristirahat?
+## 19. Mudah — ID 69038
 
-A. mengikuti waktu tidur yang cukup sesuai arahan keluarga
-B. bermain layar sampai larut setiap malam
-C. mengurangi tidur agar lebih lama bermain
-D. minum minuman manis agar tidak mengantuk
+Nina akan bersepeda bersama orang tuanya di tempat yang disetujui. Perlengkapan pelindung kepala yang digunakan sesuai arahan adalah ...
 
-**Kunci: A.** Kebiasaan tidur teratur membantu tubuh beristirahat; waktu tidur anak diatur bersama keluarga.
+- **A.** helm sepeda yang sesuai
+- **B.** topi kertas
+- **C.** buku pelajaran
+- **D.** tas bekal
 
-## 20. Mudah
+**Kunci: A.** Helm sepeda yang sesuai membantu melindungi kepala ketika bersepeda, bersama pengawasan dan aturan bermain.
 
-Anak bangun pagi setelah tidur cukup. Bagaimana menata waktu tidur bersama keluarga?
+## 20. Mudah — ID 69040
 
-A. mengikuti waktu tidur yang cukup sesuai arahan keluarga
-B. bermain layar sampai larut setiap malam
-C. mengurangi tidur agar lebih lama bermain
-D. minum minuman manis agar tidak mengantuk
+Sebelum berjalan mengikuti penanda, tali sepatu Rino terlihat lepas. Apa yang dilakukan?
 
-**Kunci: A.** Kebiasaan tidur teratur membantu tubuh beristirahat; waktu tidur anak diatur bersama keluarga.
+- **A.** berhenti bersiap dan meminta bantuan membetulkan tali
+- **B.** langsung bergerak karena sepatu masih terpasang
+- **C.** pindah ke jalur teman tanpa arahan
+- **D.** anggap tali lepas tidak perlu diperhatikan
 
-## 21. Mudah
+**Kunci: A.** Tali yang terlepas dapat menjadi penghalang. Perlengkapan perlu disiapkan sebelum bergerak.
 
-Teman mengajak memanjat pohon tinggi. Apa tindakan yang menghindarkan anak dari area berisiko?
+## 21. Mudah — ID 69042
 
-A. menjauhi area berbahaya dan memberi tahu orang dewasa
-B. memanjat pagar tinggi
-C. bermain di dekat kendaraan
-D. menyentuh benda tajam yang ditemukan
+Sari tidur cukup dan merasa lebih siap belajar pagi ini. Apa manfaat umum tidur yang cukup bagi anak?
 
-**Kunci: A.** Anak perlu menjauhi bahaya dan meminta orang dewasa menangani benda atau tempat berisiko.
+- **A.** mendukung perhatian dan kesiapan saat belajar
+- **B.** menjamin semua jawaban pelajaran benar
+- **C.** mengganti sarapan
+- **D.** menghilangkan seluruh kebutuhan istirahat di hari berikut
 
-## 22. Mudah
+**Kunci: A.** Tidur membantu kesiapan fisik dan perhatian. Hasil belajar tetap dipengaruhi banyak hal.
 
-Pendamping belum memeriksa area bermain. Bagaimana menanggapi tempat atau benda yang belum aman?
+## 22. Mudah — ID 69044
 
-A. bermain di dekat kendaraan
-B. menyentuh benda tajam yang ditemukan
-C. menjauhi area berbahaya dan memberi tahu orang dewasa
-D. memanjat pagar tinggi
+Hari Sabtu, keluarga Raka menyiapkan waktu tidur dan bangun yang teratur. Mengapa kebiasaan itu juga berguna pada hari libur?
 
-**Kunci: C.** Anak perlu menjauhi bahaya dan meminta orang dewasa menangani benda atau tempat berisiko.
+- **A.** karena semua anak wajib bermain sampai tengah malam
+- **B.** agar tidak perlu tidur pada hari sekolah
+- **C.** mendukung rutinitas istirahat yang cukup
+- **D.** agar setiap anggota keluarga harus tidur dalam jumlah persis sama
 
-## 23. Mudah
+**Kunci: C.** Rutinitas yang teratur membantu menjaga waktu istirahat, termasuk pada hari libur.
 
-Ada genangan dalam di dekat tempat lari. Apa tindakan yang menghindarkan anak dari area berisiko?
+## 23. Mudah — ID 69046
 
-A. bermain di dekat kendaraan
-B. menyentuh benda tajam yang ditemukan
-C. menjauhi area berbahaya dan memberi tahu orang dewasa
-D. memanjat pagar tinggi
+Setelah bermain, guru menunjuk tanda hijau sebagai tempat berkumpul. Apa yang dilakukan murid ketika dipanggil?
 
-**Kunci: C.** Anak perlu menjauhi bahaya dan meminta orang dewasa menangani benda atau tempat berisiko.
+- **A.** berpencar ke tempat lain
+- **B.** memulai ronde baru sendiri
+- **C.** menuju tanda hijau dengan arahan guru
+- **D.** mengubah tanda tanpa izin
 
-## 24. Mudah
+**Kunci: C.** Tempat berkumpul membantu pendamping mengetahui keberadaan peserta.
 
-Pagar pembatas sedang terbuka. Bagaimana menanggapi tempat atau benda yang belum aman?
+## 24. Mudah — ID 69048
 
-A. menjauhi area berbahaya dan memberi tahu orang dewasa
-B. memanjat pagar tinggi
-C. bermain di dekat kendaraan
-D. menyentuh benda tajam yang ditemukan
+Riko melihat pecahan benda di dekat tempat bermain. Apa yang dilakukan?
 
-**Kunci: A.** Anak perlu menjauhi bahaya dan meminta orang dewasa menangani benda atau tempat berisiko.
+- **A.** jaga jarak dan beri tahu orang dewasa
+- **B.** sentuh untuk memeriksa jenisnya sendiri
+- **C.** pindahkan dengan tangan tanpa bantuan
+- **D.** ajak teman mengambilnya
 
-## 25. Mudah
+**Kunci: A.** Benda yang mungkin berbahaya ditangani oleh orang dewasa.
 
-Anak melihat kabel tergeletak di area bermain. Apa tindakan yang menghindarkan anak dari area berisiko?
+## 25. Mudah — ID 69050
 
-A. menjauhi area berbahaya dan memberi tahu orang dewasa
-B. memanjat pagar tinggi
-C. bermain di dekat kendaraan
-D. menyentuh benda tajam yang ditemukan
+Seusai kegiatan, Dina merasa lapar dan ingin beristirahat. Orang tua menyediakan waktu makan dan tempat nyaman. Apa tindakan yang sesuai?
 
-**Kunci: A.** Anak perlu menjauhi bahaya dan meminta orang dewasa menangani benda atau tempat berisiko.
+- **A.** sampaikan kebutuhan dan manfaatkan kesempatan makan serta beristirahat
+- **B.** abaikan keduanya agar lekas bermain lagi
+- **C.** anggap duduk menggantikan kebutuhan makan
+- **D.** anggap makan menggantikan tidur malam
 
-## 26. Mudah
+**Kunci: A.** Anak membutuhkan makanan cukup dan istirahat. Keduanya saling melengkapi.
 
-Bola menggelinding ke jalan kendaraan. Bagaimana menanggapi tempat atau benda yang belum aman?
+## 26. Mudah — ID 69052
 
-A. bermain di dekat kendaraan
-B. menyentuh benda tajam yang ditemukan
-C. menjauhi area berbahaya dan memberi tahu orang dewasa
-D. memanjat pagar tinggi
+Satu garis menunjukkan ruang bermain yang telah disiapkan guru. Apa yang membantu murid mengikuti garis itu?
 
-**Kunci: C.** Anak perlu menjauhi bahaya dan meminta orang dewasa menangani benda atau tempat berisiko.
+- **A.** menganggap garis hanya hiasan
+- **B.** keluar dari batas tanpa pendamping
+- **C.** bermain di dalam area yang diizinkan
+- **D.** mengganti tanda sendiri
 
-## 27. Mudah
+**Kunci: C.** Batas membantu peserta mengetahui ruang yang boleh digunakan.
 
-Permainan berlangsung di dekat kolam tanpa pendamping. Apa tindakan yang menghindarkan anak dari area berisiko?
+## 27. Mudah — ID 69054
 
-A. bermain di dekat kendaraan
-B. menyentuh benda tajam yang ditemukan
-C. menjauhi area berbahaya dan memberi tahu orang dewasa
-D. memanjat pagar tinggi
+Nina memilih duduk sebentar karena lelah. Apa sikap teman yang membantu?
 
-**Kunci: C.** Anak perlu menjauhi bahaya dan meminta orang dewasa menangani benda atau tempat berisiko.
+- **A.** paksa Nina terus bermain
+- **B.** anggap Nina tidak boleh ikut lagi
+- **C.** hargai jedanya dan ikuti arahan guru
+- **D.** ambil kesempatan Nina tanpa kesepakatan
 
-## 28. Mudah
+**Kunci: C.** Kebutuhan istirahat berbeda bagi setiap peserta. Jeda tidak menghapus hak berpartisipasi.
 
-Lantai taman basah dan licin. Bagaimana menanggapi tempat atau benda yang belum aman?
+## 28. Mudah — ID 69056
 
-A. menjauhi area berbahaya dan memberi tahu orang dewasa
-B. memanjat pagar tinggi
-C. bermain di dekat kendaraan
-D. menyentuh benda tajam yang ditemukan
+Sebelum malam, orang tua menyiapkan tempat tidur yang tenang dan nyaman. Apa tujuan penyiapan itu?
 
-**Kunci: A.** Anak perlu menjauhi bahaya dan meminta orang dewasa menangani benda atau tempat berisiko.
+- **A.** mendukung anak memperoleh tidur yang cukup
+- **B.** membuat anak tetap terjaga sepanjang malam
+- **C.** menjadikan waktu makan tidak diperlukan
+- **D.** mengganti kegiatan bermain pada seluruh hari
 
-## 29. Mudah
+**Kunci: A.** Suasana nyaman dapat membantu rutinitas tidur yang baik.
 
-Ada pecahan benda di dekat ayunan. Apa tindakan yang menghindarkan anak dari area berisiko?
+## 29. Mudah — ID 69058
 
-A. menjauhi area berbahaya dan memberi tahu orang dewasa
-B. memanjat pagar tinggi
-C. bermain di dekat kendaraan
-D. menyentuh benda tajam yang ditemukan
+Guru bertanya bagaimana keadaan murid setelah jeda. Rani masih merasa tidak nyaman. Apa jawaban yang membantu guru?
 
-**Kunci: A.** Anak perlu menjauhi bahaya dan meminta orang dewasa menangani benda atau tempat berisiko.
+- **A.** katakan dengan jujur bahwa ia masih tidak nyaman
+- **B.** katakan siap agar cepat kembali bermain meski masih sakit
+- **C.** diam karena sudah pernah mengambil jeda
+- **D.** tirukan jawaban teman tanpa memperhatikan tubuh sendiri
 
-## 30. Mudah
+**Kunci: A.** Informasi keadaan terkini membantu guru memberikan dukungan sesuai kebutuhan.
 
-Alat bermain tampak rusak. Bagaimana menanggapi tempat atau benda yang belum aman?
+## 30. Mudah — ID 69060
 
-A. bermain di dekat kendaraan
-B. menyentuh benda tajam yang ditemukan
-C. menjauhi area berbahaya dan memberi tahu orang dewasa
-D. memanjat pagar tinggi
+Ketika permainan berakhir, guru meminta anak berhenti, mengembalikan alat sesuai arahan dan berkumpul. Apa manfaat urutan tersebut?
 
-**Kunci: C.** Anak perlu menjauhi bahaya dan meminta orang dewasa menangani benda atau tempat berisiko.
+- **A.** membuat setiap anak boleh pulang sendiri tanpa diketahui
+- **B.** menjamin tempat selalu aman pada hari berikut
+- **C.** membantu mengakhiri kegiatan secara teratur dan memastikan semua peserta bersama pendamping
+- **D.** menghapus kebutuhan istirahat
 
-## 31. Sedang
+**Kunci: C.** Penutupan yang teratur membantu perawatan alat dan pengawasan peserta.
 
-Seorang teman tetap duduk dan tampak kesakitan. Bagaimana meminta bantuan untuk teman tanpa memperparah keadaan?
+## 31. Sedang — ID 69062
 
-A. memanggil orang dewasa dan tidak memindahkan teman sembarangan
-B. menarik teman berdiri paksa
-C. memberi obat sendiri
-D. meninggalkan teman sendirian untuk mengambil bola
+Pada malam hari Rani tidur cukup. Saat kegiatan fisik di sekolah, ia tetap merasa perlu duduk sebentar. Apakah tidur malam menghapus kebutuhan jeda?
 
-**Kunci: A.** Orang dewasa perlu menilai keadaan; anak dapat memanggil bantuan dan menemani dengan aman.
+- **A.** tidak; tubuh dapat membutuhkan jeda saat beraktivitas meski tidur cukup
+- **B.** ya; anak yang tidur cukup tidak boleh beristirahat siang hari
+- **C.** ya; rasa lelah pasti bukan hal penting
+- **D.** tidak; berarti tidur malam tidak bermanfaat
 
-## 32. Sedang
+**Kunci: A.** Tidur malam dan istirahat selama aktivitas mempunyai peran yang saling melengkapi.
 
-Seseorang terpeleset di area bermain. Apa yang dilakukan sebelum mencoba memindahkan teman yang kesakitan?
+## 32. Sedang — ID 69064
 
-A. memberi obat sendiri
-B. meninggalkan teman sendirian untuk mengambil bola
-C. memanggil orang dewasa dan tidak memindahkan teman sembarangan
-D. menarik teman berdiri paksa
+Guru menyiapkan dua tempat: bangku kokoh yang berada di lokasi berizin dan satu bangku yang kakinya goyah. Mana tempat yang dipilih untuk duduk beristirahat?
 
-**Kunci: C.** Orang dewasa perlu menilai keadaan; anak dapat memanggil bantuan dan menemani dengan aman.
+- **A.** bangku goyah karena letaknya lebih dekat
+- **B.** keduanya pasti sama aman
+- **C.** bangku kokoh yang telah dinyatakan siap
+- **D.** tempat yang belum diperiksa di luar batas
 
-## 33. Sedang
+**Kunci: C.** Tempat istirahat juga harus layak digunakan. Bangku yang goyah perlu dilaporkan dan diperiksa orang dewasa.
 
-Teman jatuh dan tampak kesakitan. Guru berada di kelas sebelah dan dapat dipanggil. Bagaimana meminta bantuan untuk teman tanpa memperparah keadaan?
+## 33. Sedang — ID 69066
 
-A. memanggil orang dewasa dan tidak memindahkan teman sembarangan
-B. menarik teman berdiri paksa
-C. memberi obat sendiri
-D. meninggalkan teman sendirian untuk mengambil bola
+Sebelum bermain, halaman telah diperiksa. Di tengah permainan, tas dipindahkan ke jalur yang dilalui murid. Apa yang perlu dilakukan sebelum kegiatan diteruskan?
 
-**Kunci: A.** Orang dewasa perlu menilai keadaan; anak dapat memanggil bantuan dan menemani dengan aman.
+- **A.** beri tahu guru tentang perubahan dan tunggu arahan
+- **B.** anggap pemeriksaan awal masih mencakup tas yang baru dipindahkan
+- **C.** ubah jalur sendiri tanpa memberi tahu
+- **D.** teruskan semua gerak tanpa memperhatikan ruang
 
-## 34. Sedang
+**Kunci: A.** Pemeriksaan awal menggambarkan keadaan saat itu. Perubahan jalur memerlukan penilaian baru.
 
-Seorang teman terjatuh dan anak belum tahu tingkat cederanya. Apa yang dilakukan sebelum mencoba memindahkan teman yang kesakitan?
+## 34. Sedang — ID 69068
 
-A. memanggil orang dewasa dan tidak memindahkan teman sembarangan
-B. menarik teman berdiri paksa
-C. memberi obat sendiri
-D. meninggalkan teman sendirian untuk mengambil bola
+Dita mengetahui besok adalah hari sekolah. Permainan di gawai masih menarik, tetapi waktu bersiap tidur telah tiba. Apa kebiasaan yang mendukung istirahat?
 
-**Kunci: A.** Orang dewasa perlu menilai keadaan; anak dapat memanggil bantuan dan menemani dengan aman.
+- **A.** akhiri pemakaian gawai sesuai kesepakatan dan bersiap tidur
+- **B.** ubah jadwal tidur setiap kali permainan menarik
+- **C.** abaikan waktu tidur hingga harus berangkat
+- **D.** minta semua teman ikut begadang
 
-## 35. Sedang
+**Kunci: A.** Menjaga waktu istirahat yang cukup lebih penting daripada memperpanjang permainan layar.
 
-Teman tidak dapat berdiri dengan nyaman. Bagaimana meminta bantuan untuk teman tanpa memperparah keadaan?
+## 35. Sedang — ID 69070
 
-A. memanggil orang dewasa dan tidak memindahkan teman sembarangan
-B. menarik teman berdiri paksa
-C. memberi obat sendiri
-D. meninggalkan teman sendirian untuk mengambil bola
+Kelompok sedang mengambil jeda. Mira merasa pulih dan ingin bermain lagi, sementara Sari masih mengeluh lelah. Guru mengatur waktu kembali. Apa sikap yang sesuai?
 
-**Kunci: A.** Orang dewasa perlu menilai keadaan; anak dapat memanggil bantuan dan menemani dengan aman.
+- **A.** sampaikan keadaan masing-masing dan ikuti penyesuaian guru
+- **B.** paksa Sari mengikuti Mira
+- **C.** anggap kesiapan Mira berlaku untuk semua anak
+- **D.** hapus kesempatan Sari pada semua kegiatan
 
-## 36. Sedang
+**Kunci: A.** Kesiapan tubuh tidak sama bagi setiap peserta. Guru dapat memberikan penyesuaian berdasarkan keadaan.
 
-Anak melihat teman menangis setelah tersandung. Apa yang dilakukan sebelum mencoba memindahkan teman yang kesakitan?
+## 36. Sedang — ID 69072
 
-A. memanggil orang dewasa dan tidak memindahkan teman sembarangan
-B. menarik teman berdiri paksa
-C. memberi obat sendiri
-D. meninggalkan teman sendirian untuk mengambil bola
+Guru telah mengizinkan permainan di halaman. Hujan kemudian turun dan permukaan menjadi licin. Apa yang menjadi dasar keputusan selanjutnya?
 
-**Kunci: A.** Orang dewasa perlu menilai keadaan; anak dapat memanggil bantuan dan menemani dengan aman.
+- **A.** kondisi terbaru yang diperiksa guru, bukan izin sebelumnya saja
+- **B.** izin pertama membuat tempat selalu siap
+- **C.** semua tempat di sekolah menjadi tidak boleh digunakan selamanya
+- **D.** warna hujan menentukan siapa yang menang
 
-## 37. Sedang
+**Kunci: A.** Cuaca dapat mengubah kondisi tempat. Guru perlu menyesuaikan kegiatan dengan keadaan terbaru.
 
-Teman terjatuh dan tampak sakit. Pendamping dapat dipanggil dari tepi lapangan. Bagaimana meminta bantuan untuk teman tanpa memperparah keadaan?
+## 37. Sedang — ID 69074
 
-A. memberi obat sendiri
-B. meninggalkan teman sendirian untuk mengambil bola
-C. memanggil orang dewasa dan tidak memindahkan teman sembarangan
-D. menarik teman berdiri paksa
+Dodi duduk diam di tempat istirahat. Temannya mengira Dodi sudah pasti merasa nyaman karena tidak berbicara. Apa yang lebih tepat?
 
-**Kunci: C.** Orang dewasa perlu menilai keadaan; anak dapat memanggil bantuan dan menemani dengan aman.
+- **A.** anggap semua orang yang diam sehat
+- **B.** anggap semua anak yang diam pasti sakit
+- **C.** tanyakan keadaannya dan beri tahu guru jika ada keluhan
+- **D.** minta Dodi berdiri dahulu sebelum boleh menjelaskan
 
-## 38. Sedang
+**Kunci: C.** Perilaku diam saja tidak menunjukkan keadaan tubuh. Keterangan anak dan bantuan pendamping diperlukan.
 
-Anak menemukan teman terluka di dekat lapangan. Apa yang dilakukan sebelum mencoba memindahkan teman yang kesakitan?
+## 38. Sedang — ID 69076
 
-A. memberi obat sendiri
-B. meninggalkan teman sendirian untuk mengambil bola
-C. memanggil orang dewasa dan tidak memindahkan teman sembarangan
-D. menarik teman berdiri paksa
+Satu kerucut penanda rusak dan satu kerucut lain masih dinyatakan layak. Guru sedang menyiapkan lintasan. Apakah adanya kerucut yang layak membuat kerucut rusak boleh digunakan?
 
-**Kunci: C.** Orang dewasa perlu menilai keadaan; anak dapat memanggil bantuan dan menemani dengan aman.
+- **A.** ya, semua alat dianggap layak selama ada satu yang baik
+- **B.** ya, jika berwarna sama
+- **C.** tidak, alat rusak perlu dilaporkan dan ditangani oleh orang dewasa
+- **D.** tidak, sehingga semua alat di sekolah harus dianggap rusak
 
-## 39. Sedang
+**Kunci: C.** Keadaan setiap alat perlu dinilai sendiri. Satu alat yang baik tidak memperbaiki alat lain.
 
-Teman meminta bantuan setelah jatuh. Bagaimana meminta bantuan untuk teman tanpa memperparah keadaan?
+## 39. Sedang — ID 69078
 
-A. memberi obat sendiri
-B. meninggalkan teman sendirian untuk mengambil bola
-C. memanggil orang dewasa dan tidak memindahkan teman sembarangan
-D. menarik teman berdiri paksa
+Setelah bermain di halaman, Rani ingin berpindah ke tempat teduh. Guru belum mengetahui rencana perpindahannya. Apa tindakan yang sesuai?
 
-**Kunci: C.** Orang dewasa perlu menilai keadaan; anak dapat memanggil bantuan dan menemani dengan aman.
+- **A.** langsung pergi ke tempat lain karena teduh
+- **B.** ajak teman berpencar mencari bangku
+- **C.** beri tahu guru dan gunakan tempat istirahat yang diarahkan
+- **D.** anggap guru sudah mengetahui tanpa diberi tahu
 
-## 40. Sedang
+**Kunci: C.** Pendamping perlu mengetahui keberadaan anak dan memastikan tempat istirahat sesuai.
 
-Teman jatuh dan mengeluh sakit. Apa yang dilakukan sebelum mencoba memindahkan teman yang kesakitan?
+## 40. Sedang — ID 69080
 
-A. memberi obat sendiri
-B. meninggalkan teman sendirian untuk mengambil bola
-C. memanggil orang dewasa dan tidak memindahkan teman sembarangan
-D. menarik teman berdiri paksa
+Guru menetapkan jeda pada kegiatan luar ruangan. Beberapa anak ingin minum air dari botol sendiri. Mengapa kesempatan itu perlu disediakan?
 
-**Kunci: C.** Orang dewasa perlu menilai keadaan; anak dapat memanggil bantuan dan menemani dengan aman.
+- **A.** agar anak yang minum kehilangan kesempatan bermain
+- **B.** agar semua anak harus minum dengan jumlah persis sama
+- **C.** untuk membantu memenuhi kebutuhan cairan saat beraktivitas
+- **D.** agar kegiatan makan tidak diperlukan lagi
 
-## 41. Sedang
+**Kunci: C.** Air membantu memenuhi kebutuhan tubuh. Kesempatan minum tetap penting ketika bermain.
 
-Guru meminta semua menunggu sebelum mulai. Apa persiapan sebelum permainan boleh dimulai?
+## 41. Sedang — ID 69082
 
-A. bermain tanpa mengetahui batas area
-B. mulai berlari sebelum tempat diperiksa
-C. memastikan tempat dan alat aman, memahami aturan, lalu mulai dengan pendamping
-D. langsung mencoba alat yang belum dikenal
+Pada permainan, kartu kuning berarti bersiap di tanda, hijau berarti mulai. Kartu kuning sudah ditunjukkan. Mengapa peserta belum boleh memulai permainan?
 
-**Kunci: C.** Pemeriksaan perlu memastikan kondisi aman, bukan sekadar melihatnya. Aturan dan pendamping juga diperlukan sebelum mulai.
+- **A.** semua peserta pasti sudah menyelesaikan ronde
+- **B.** warna kartu kuning membuktikan bahwa tempat rusak
+- **C.** kartu mulai belum diberikan
+- **D.** aturan baru hanya berlaku setelah permainan berakhir
 
-## 42. Sedang
+**Kunci: C.** Tanda bersiap bukan tanda mulai. Peserta mengikuti arti tanda yang telah ditetapkan.
 
-Permainan memiliki garis batas yang belum diperiksa. Bagaimana memastikan kegiatan siap dilakukan dengan pendamping?
+## 42. Sedang — ID 69084
 
-A. bermain tanpa mengetahui batas area
-B. mulai berlari sebelum tempat diperiksa
-C. memastikan tempat dan alat aman, memahami aturan, lalu mulai dengan pendamping
-D. langsung mencoba alat yang belum dikenal
+Bola Sita bergulir menuju area yang ditutup karena pekerjaan perbaikan. Guru berada di dekatnya. Apa yang tepat dilakukan?
 
-**Kunci: C.** Pemeriksaan perlu memastikan kondisi aman, bukan sekadar melihatnya. Aturan dan pendamping juga diperlukan sebelum mulai.
+- **A.** masuk karena bola milik kelompok sendiri
+- **B.** meminta teman mengambil tanpa izin
+- **C.** tetap di tempat aman, laporkan posisi bola, dan tunggu arahan
+- **D.** anggap tanda tutup tidak berlaku bagi pemain
 
-## 43. Sedang
+**Kunci: C.** Kebutuhan mengambil benda tidak menghapus batas keselamatan.
 
-Tempat bermain baru saja dibersihkan. Apa persiapan sebelum permainan boleh dimulai?
+## 43. Sedang — ID 69086
 
-A. bermain tanpa mengetahui batas area
-B. mulai berlari sebelum tempat diperiksa
-C. memastikan tempat dan alat aman, memahami aturan, lalu mulai dengan pendamping
-D. langsung mencoba alat yang belum dikenal
+Seorang anak mengeluh sakit dan guru sedang mendekatinya. Teman-teman ingin melihat apa yang terjadi. Apa yang dapat mendukung bantuan guru?
 
-**Kunci: C.** Pemeriksaan perlu memastikan kondisi aman, bukan sekadar melihatnya. Aturan dan pendamping juga diperlukan sebelum mulai.
+- **A.** menghalangi jalur guru dengan berkumpul rapat
+- **B.** berpindah ke luar area tanpa memberi tahu
+- **C.** beri ruang dan ikuti petunjuk pendamping
+- **D.** menetapkan penyebab keluhan dari kejauhan
 
-## 44. Sedang
+**Kunci: C.** Memberi ruang memudahkan orang dewasa membantu dan menjaga peserta lain.
 
-Bola dan kerucut baru dibawa ke halaman. Bagaimana memastikan kegiatan siap dilakukan dengan pendamping?
+## 44. Sedang — ID 69088
 
-A. memastikan tempat dan alat aman, memahami aturan, lalu mulai dengan pendamping
-B. langsung mencoba alat yang belum dikenal
-C. bermain tanpa mengetahui batas area
-D. mulai berlari sebelum tempat diperiksa
+Keluarga Rino ingin membuat rutinitas tidur. Pilihan P menyediakan waktu tidur yang cukup dan jadwal yang teratur. Q mengubah waktu tidur menjadi jauh lebih larut setiap malam demi bermain layar. Mana yang mendukung istirahat?
 
-**Kunci: A.** Pemeriksaan perlu memastikan kondisi aman, bukan sekadar melihatnya. Aturan dan pendamping juga diperlukan sebelum mulai.
+- **A.** P
+- **B.** Q
+- **C.** keduanya sama karena setiap malam ada tidur
+- **D.** keduanya tidak berpengaruh pada kesiapan tubuh
 
-## 45. Sedang
+**Kunci: A.** Rutinitas teratur dan kesempatan tidur yang cukup mendukung kesehatan serta kesiapan belajar.
 
-Anak akan bermain bersama teman dari kelas lain. Apa persiapan sebelum permainan boleh dimulai?
+## 45. Sedang — ID 69090
 
-A. memastikan tempat dan alat aman, memahami aturan, lalu mulai dengan pendamping
-B. langsung mencoba alat yang belum dikenal
-C. bermain tanpa mengetahui batas area
-D. mulai berlari sebelum tempat diperiksa
+Guru menjelaskan bahwa perlengkapan bermain harus sesuai kegiatan. Raka memakai helm sepeda saat bersepeda dengan orang tua. Teman yang sedang berjalan di ruang kelas tidak memakai helm. Mengapa pilihan perlengkapannya berbeda?
 
-**Kunci: A.** Pemeriksaan perlu memastikan kondisi aman, bukan sekadar melihatnya. Aturan dan pendamping juga diperlukan sebelum mulai.
+- **A.** kegiatan dan kebutuhan perlindungannya berbeda
+- **B.** semua gerak wajib memakai alat identik
+- **C.** helm membuat aturan lalu lintas tidak berlaku
+- **D.** berjalan di kelas selalu memerlukan alat sepeda
 
-## 46. Sedang
+**Kunci: A.** Perlengkapan dipilih sesuai kegiatan. Alat pelindung membantu keselamatan, tetapi tidak menggantikan aturan dan pengawasan.
 
-Alat terlihat licin setelah hujan. Bagaimana memastikan kegiatan siap dilakukan dengan pendamping?
+## 46. Sedang — ID 69092
 
-A. memastikan tempat dan alat aman, memahami aturan, lalu mulai dengan pendamping
-B. langsung mencoba alat yang belum dikenal
-C. bermain tanpa mengetahui batas area
-D. mulai berlari sebelum tempat diperiksa
+Satu murid memakai alat bantu gerak dan ingin ikut bermain. Guru dapat menyiapkan cara bergerak yang sesuai serta ruang yang lapang. Apa tujuan penyesuaian tersebut?
 
-**Kunci: A.** Pemeriksaan perlu memastikan kondisi aman, bukan sekadar melihatnya. Aturan dan pendamping juga diperlukan sebelum mulai.
+- **A.** agar murid dapat berpartisipasi dengan aman sesuai kebutuhan
+- **B.** agar semua murid harus memakai alat bantu sama
+- **C.** agar murid itu dilarang ikut seluruh kegiatan
+- **D.** agar permainan tidak memiliki aturan
 
-## 47. Sedang
+**Kunci: A.** Keselamatan dan kesempatan berpartisipasi dapat didukung melalui penyesuaian yang sesuai.
 
-Kelompok baru tiba di taman bermain. Apa persiapan sebelum permainan boleh dimulai?
+## 47. Sedang — ID 69094
 
-A. bermain tanpa mengetahui batas area
-B. mulai berlari sebelum tempat diperiksa
-C. memastikan tempat dan alat aman, memahami aturan, lalu mulai dengan pendamping
-D. langsung mencoba alat yang belum dikenal
+Setelah duduk beberapa saat, Rani masih merasa pusing. Guru menanyakan kesiapan sebelum kegiatan dilanjutkan. Apa respons yang tepat?
 
-**Kunci: C.** Pemeriksaan perlu memastikan kondisi aman, bukan sekadar melihatnya. Aturan dan pendamping juga diperlukan sebelum mulai.
+- **A.** katakan nyaman agar segera bermain lagi
+- **B.** anggap pusing pasti hilang karena sudah duduk
+- **C.** sampaikan bahwa pusing masih terasa dan tunggu bantuan guru
+- **D.** memilih gerak lebih cepat tanpa memberi tahu
 
-## 48. Sedang
+**Kunci: C.** Waktu istirahat tidak menjamin keluhan hilang. Anak perlu menyampaikan keadaan yang sebenarnya.
 
-Anak belum tahu tanda berhenti. Bagaimana memastikan kegiatan siap dilakukan dengan pendamping?
+## 48. Sedang — ID 69096
 
-A. memastikan tempat dan alat aman, memahami aturan, lalu mulai dengan pendamping
-B. langsung mencoba alat yang belum dikenal
-C. bermain tanpa mengetahui batas area
-D. mulai berlari sebelum tempat diperiksa
+Setelah kegiatan gerak, guru memimpin penutup ringan sesuai kemampuan sebelum kelompok berkumpul. Apa tujuan bagian penutup itu?
 
-**Kunci: A.** Pemeriksaan perlu memastikan kondisi aman, bukan sekadar melihatnya. Aturan dan pendamping juga diperlukan sebelum mulai.
+- **A.** membantu mengakhiri aktivitas secara teratur dan terkendali
+- **B.** menjadi perlombaan baru yang wajib paling cepat
+- **C.** menggantikan semua kebutuhan tidur
+- **D.** membuktikan semua peserta tidak pernah lelah
 
-## 49. Sedang
+**Kunci: A.** Penutup sesuai arahan membantu transisi dari kegiatan gerak ke istirahat atau kegiatan berikut.
 
-Ada jalur keluar masuk orang di dekat area. Apa persiapan sebelum permainan boleh dimulai?
+## 49. Sedang — ID 69098
 
-A. memastikan tempat dan alat aman, memahami aturan, lalu mulai dengan pendamping
-B. langsung mencoba alat yang belum dikenal
-C. bermain tanpa mengetahui batas area
-D. mulai berlari sebelum tempat diperiksa
+Teman mengatakan sebuah ruang tampak kosong dari pintu. Guru belum memeriksa ruang itu dan belum memberi izin. Apakah pengamatan teman saja cukup untuk bermain di dalamnya?
 
-**Kunci: A.** Pemeriksaan perlu memastikan kondisi aman, bukan sekadar melihatnya. Aturan dan pendamping juga diperlukan sebelum mulai.
+- **A.** belum; guru perlu memastikan kesiapan dan memberi arahan
+- **B.** cukup; kosong berarti tidak mungkin ada masalah
+- **C.** cukup; jika pintu terbuka selalu berarti berizin
+- **D.** belum; semua ruang kosong pasti berbahaya
 
-## 50. Sedang
+**Kunci: A.** Tampak kosong adalah pengamatan terbatas. Keadaan dan izin tetap perlu dipastikan.
 
-Pendamping belum memberi aba-aba. Bagaimana memastikan kegiatan siap dilakukan dengan pendamping?
+## 50. Sedang — ID 69100
 
-A. bermain tanpa mengetahui batas area
-B. mulai berlari sebelum tempat diperiksa
-C. memastikan tempat dan alat aman, memahami aturan, lalu mulai dengan pendamping
-D. langsung mencoba alat yang belum dikenal
+Guru memberi waktu makan dan jeda sebelum permainan berikutnya. Rina ingin memulai ronde baru sebelum makan karena teman mengajaknya. Bagaimana menjaga kebutuhan tubuh?
 
-**Kunci: C.** Pemeriksaan perlu memastikan kondisi aman, bukan sekadar melihatnya. Aturan dan pendamping juga diperlukan sebelum mulai.
+- **A.** abaikan kesempatan makan dan istirahat untuk mengejar ronde
+- **B.** simpan kebutuhan tubuh agar tidak diketahui guru
+- **C.** manfaatkan waktu makan dan jeda sesuai kebutuhan, lalu ikuti jadwal berikutnya
+- **D.** memulai sendiri tanpa arahan
 
-## 51. Sedang
+**Kunci: C.** Asupan dan jeda mendukung kegiatan anak. Permainan dapat menunggu waktu yang telah disiapkan.
 
-Anak merasa pusing ketika permainan berjalan. Apa yang dilakukan bila tubuh tidak nyaman untuk melanjutkan?
+## 51. Sedang — ID 69102
 
-A. berlari mencari obat sendiri
-B. menyembunyikan keluhan dari guru
-C. menghentikan kegiatan dan segera memberi tahu pendamping
-D. menahan sakit supaya tidak kalah
+Rino melihat ada genangan baru di jalur berjalan. Ia ingin melapor kepada guru. Keterangan apa yang paling berguna?
 
-**Kunci: C.** Nyeri, pusing, atau rasa tidak nyaman adalah alasan untuk berhenti dan meminta bantuan.
+- **A.** warna sepatu siapa pun yang lewat
+- **B.** siapa yang dahulu pernah menggunakan halaman
+- **C.** lokasi genangan dan bahwa jalur belum diperiksa kembali
+- **D.** perkiraan pemenang permainan
 
-## 52. Sedang
+**Kunci: C.** Laporan yang jelas mengenai keadaan dan tempatnya membantu guru mengambil keputusan.
 
-Teman berkata tubuhnya terasa sangat panas. Bagaimana meminta bantuan saat timbul keluhan ketika bermain?
+## 52. Sedang — ID 69104
 
-A. menghentikan kegiatan dan segera memberi tahu pendamping
-B. menahan sakit supaya tidak kalah
-C. berlari mencari obat sendiri
-D. menyembunyikan keluhan dari guru
+Setelah guru memberi tanda selesai, semua pemain berhenti. Beberapa alat masih berada di jalur. Apa yang perlu dilakukan sesuai petunjuk penutup?
 
-**Kunci: A.** Nyeri, pusing, atau rasa tidak nyaman adalah alasan untuk berhenti dan meminta bantuan.
+- **A.** tunggu arahan guru untuk mengembalikan alat dengan aman
+- **B.** anggap tanda selesai berarti alat sudah rapi
+- **C.** mulai permainan lain menggunakan jalur yang sama
+- **D.** tinggalkan kelompok tanpa memberi tahu
 
-## 53. Sedang
+**Kunci: A.** Berhentinya gerak tidak berarti alat telah dikembalikan. Penutup tetap mengikuti arahan.
 
-Ia tidak nyaman melanjutkan gerakan. Apa yang dilakukan bila tubuh tidak nyaman untuk melanjutkan?
+## 53. Sedang — ID 69106
 
-A. menghentikan kegiatan dan segera memberi tahu pendamping
-B. menahan sakit supaya tidak kalah
-C. berlari mencari obat sendiri
-D. menyembunyikan keluhan dari guru
+Rara baru mengikuti permainan di taman yang dipimpin guru. Ia belum memahami batas tempat yang diperbolehkan. Apa langkah sebelum ikut?
 
-**Kunci: A.** Nyeri, pusing, atau rasa tidak nyaman adalah alasan untuk berhenti dan meminta bantuan.
+- **A.** minta guru menjelaskan batas dan aturan terlebih dahulu
+- **B.** mengikuti pemain yang berlari paling jauh tanpa tahu batas
+- **C.** menebak sendiri tempat yang boleh dipakai
+- **D.** menganggap semua area taman boleh dimasuki
 
-## 54. Sedang
+**Kunci: A.** Penjelasan batas membantu anak berpartisipasi dengan aman.
 
-Anak merasa sakit saat bermain. Guru berada dekat kelompok dan dapat diberi tahu. Bagaimana meminta bantuan saat timbul keluhan ketika bermain?
+## 54. Sedang — ID 69108
 
-A. berlari mencari obat sendiri
-B. menyembunyikan keluhan dari guru
-C. menghentikan kegiatan dan segera memberi tahu pendamping
-D. menahan sakit supaya tidak kalah
+Sari tidur cukup semalam dan pagi ini siap belajar. Dodi juga tidur cukup, tetapi masih perlu bantuan memahami tugas. Apa yang dapat disimpulkan?
 
-**Kunci: C.** Nyeri, pusing, atau rasa tidak nyaman adalah alasan untuk berhenti dan meminta bantuan.
+- **A.** tidur cukup menjamin semua anak langsung memahami tugas
+- **B.** Dodi pasti berbohong mengenai tidurnya
+- **C.** tidur cukup mendukung kesiapan, tetapi tidak menentukan semua hasil belajar
+- **D.** tidur tidak memiliki manfaat karena tugas masih sulit
 
-## 55. Sedang
+**Kunci: C.** Kesiapan belajar dipengaruhi banyak hal. Tidur cukup membantu, bukan jaminan setiap anak memperoleh hasil sama.
 
-Anak merasa tidak nyaman, tetapi teman mengajaknya tetap bertanding. Apa yang dilakukan bila tubuh tidak nyaman untuk melanjutkan?
+## 55. Sedang — ID 69110
 
-A. menghentikan kegiatan dan segera memberi tahu pendamping
-B. menahan sakit supaya tidak kalah
-C. berlari mencari obat sendiri
-D. menyembunyikan keluhan dari guru
+Pada permainan di luar ruangan, Bimo merasa sangat panas dan tidak nyaman. Tempat teduh yang diawasi guru tersedia. Apa yang dilakukan?
 
-**Kunci: A.** Nyeri, pusing, atau rasa tidak nyaman adalah alasan untuk berhenti dan meminta bantuan.
+- **A.** segera beri tahu guru, hentikan kegiatan dan ikuti arahan untuk mendapat bantuan di tempat yang sesuai
+- **B.** tetap bermain agar rasa panas tidak diketahui
+- **C.** menyendiri ke lokasi jauh tanpa memberi tahu
+- **D.** mengajak teman menebak penyebab keluhannya
 
-## 56. Sedang
+**Kunci: A.** Keluhan saat panas memerlukan perhatian orang dewasa. Anak tidak perlu memaksakan kegiatan.
 
-Anak mulai merasa sakit tetapi malu bercerita. Bagaimana meminta bantuan saat timbul keluhan ketika bermain?
+## 56. Sedang — ID 69112
 
-A. menghentikan kegiatan dan segera memberi tahu pendamping
-B. menahan sakit supaya tidak kalah
-C. berlari mencari obat sendiri
-D. menyembunyikan keluhan dari guru
+Teman-teman membuat barisan untuk permainan langkah. Salah satu peserta belum memperoleh ruang yang cukup. Guru meminta semua tetap menunggu. Apa yang perlu diselesaikan?
 
-**Kunci: A.** Nyeri, pusing, atau rasa tidak nyaman adalah alasan untuk berhenti dan meminta bantuan.
+- **A.** guru menata ruang dan memastikan peserta siap sebelum mulai
+- **B.** mulai dari bagian yang paling berdesakan
+- **C.** meminta peserta yang belum siap meninggalkan semua kegiatan
+- **D.** menambah jumlah gerak pada ruang yang sama
 
-## 57. Sedang
+**Kunci: A.** Ruang gerak yang cukup mendukung keselamatan dan kesempatan bagi setiap anak.
 
-Anak mengalami keluhan tubuh. Pendamping sudah meminta setiap keluhan dilaporkan. Apa yang dilakukan bila tubuh tidak nyaman untuk melanjutkan?
+## 57. Sedang — ID 69114
 
-A. berlari mencari obat sendiri
-B. menyembunyikan keluhan dari guru
-C. menghentikan kegiatan dan segera memberi tahu pendamping
-D. menahan sakit supaya tidak kalah
+Dina tidur malam di rumah, lalu beristirahat duduk ketika permainan selesai. Apa yang membedakan kedua kegiatan itu?
 
-**Kunci: C.** Nyeri, pusing, atau rasa tidak nyaman adalah alasan untuk berhenti dan meminta bantuan.
+- **A.** duduk sebentar selalu menggantikan seluruh tidur malam
+- **B.** tidur malam hanya diperlukan jika tidak pernah bermain
+- **C.** tidur merupakan kebutuhan istirahat harian; duduk sebentar memberi jeda saat aktivitas
+- **D.** keduanya tidak berkaitan dengan kesiapan tubuh
 
-## 58. Sedang
+**Kunci: C.** Tidur dan jeda merupakan bentuk istirahat yang berbeda serta sama-sama berguna.
 
-Kaki sakit setelah tersandung ringan. Bagaimana meminta bantuan saat timbul keluhan ketika bermain?
+## 58. Sedang — ID 69116
 
-A. berlari mencari obat sendiri
-B. menyembunyikan keluhan dari guru
-C. menghentikan kegiatan dan segera memberi tahu pendamping
-D. menahan sakit supaya tidak kalah
+Guru meminta anak menuju tempat kumpul melalui jalur samping yang telah disediakan. Rino melihat jalan pintas melalui ruang alat yang sedang digunakan. Mana pilihan yang sesuai?
 
-**Kunci: C.** Nyeri, pusing, atau rasa tidak nyaman adalah alasan untuk berhenti dan meminta bantuan.
+- **A.** lewati ruang alat karena jalurnya lebih pendek
+- **B.** pilih tempat lain di luar pengawasan
+- **C.** gunakan jalur samping yang diarahkan guru
+- **D.** anggap berhenti bermain berarti bebas memilih jalur
 
-## 59. Sedang
+**Kunci: C.** Jalur yang ditetapkan menghindari ruang yang masih aktif atau belum siap.
 
-Napas terasa tidak nyaman dan ia ingin berhenti. Apa yang dilakukan bila tubuh tidak nyaman untuk melanjutkan?
+## 59. Sedang — ID 69118
 
-A. menghentikan kegiatan dan segera memberi tahu pendamping
-B. menahan sakit supaya tidak kalah
-C. berlari mencari obat sendiri
-D. menyembunyikan keluhan dari guru
+Saat murid bersiap istirahat, botol dan tas berada di bagian jalur yang biasa dipakai menuju bangku. Guru ingin ruang tetap lapang. Apa yang dilakukan?
 
-**Kunci: A.** Nyeri, pusing, atau rasa tidak nyaman adalah alasan untuk berhenti dan meminta bantuan.
+- **A.** beri tahu guru dan letakkan barang sesuai tempat penyimpanan yang ditentukan
+- **B.** anggap benda kecil selalu tidak memengaruhi jalur
+- **C.** gunakan jalur yang sama tanpa penilaian
+- **D.** pindahkan semua barang ke area lain tanpa arahan
 
-## 60. Sedang
+**Kunci: A.** Penempatan barang perlu menjaga jalur tetap tersedia dan diketahui pendamping.
 
-Anak merasa lemas sebelum kegiatan selesai. Bagaimana meminta bantuan saat timbul keluhan ketika bermain?
+## 60. Sedang — ID 69120
 
-A. berlari mencari obat sendiri
-B. menyembunyikan keluhan dari guru
-C. menghentikan kegiatan dan segera memberi tahu pendamping
-D. menahan sakit supaya tidak kalah
+Sebelum permainan berikut, guru memastikan tempat siap. Rina mengatakan ia masih lelah dan membutuhkan waktu. Apa yang perlu diperhatikan?
 
-**Kunci: C.** Nyeri, pusing, atau rasa tidak nyaman adalah alasan untuk berhenti dan meminta bantuan.
+- **A.** semua peserta otomatis siap selama tempat diperiksa
+- **B.** Rina tidak boleh menyampaikan keadaan setelah pemeriksaan
+- **C.** tempat sudah siap, tetapi kesiapan Rina perlu ditanggapi oleh guru
+- **D.** tempat harus disebut rusak karena Rina lelah
 
-## 61. Sulit
+**Kunci: C.** Kesiapan tempat dan keadaan tubuh merupakan hal berbeda. Kedua informasi penting untuk menentukan kegiatan.
 
-Istirahat perlu dilakukan di tempat aman dan pendamping tahu tempat anak berada. Tempat teduh tersedia, tetapi guru belum tahu anak akan pindah. Apa yang perlu dilakukan?
+## 61. Sulit — ID 69122
 
-A. memberi tahu guru sebelum menuju tempat istirahat sesuai arahan
-B. memilih tempat lebih jauh tanpa memberi tahu
-C. pergi diam-diam karena sudah teduh
-D. melanjutkan gerak meskipun tubuh meminta jeda
+Rino ingin membaca cerita, menyiapkan tas untuk esok, dan tidur pada waktu yang disepakati keluarga. Waktu sebelum tidur cukup untuk menyiapkan tas dan membaca cerita pendek, tetapi tidak cukup untuk menyelesaikan cerita panjang. Mana rencana memenuhi ketiga kebutuhan?
 
-**Kunci: A.** Tempat teduh memenuhi satu kebutuhan. Pendamping tetap perlu mengetahui perpindahan agar anak tidak hilang dari pengawasan.
+- **A.** siapkan tas, pilih cerita pendek, lalu tidur sesuai waktu yang disepakati
+- **B.** baca cerita panjang sampai larut, baru siapkan tas dan tidur
+- **C.** tidur pada waktu yang disepakati tetapi tinggalkan persiapan dan jangan membaca
+- **D.** mulai bermain gawai dan tunda tidur sampai semua selesai
 
-## 62. Sulit
+**Kunci: A.** Cerita pendek dan persiapan dapat diselesaikan dalam waktu yang tersedia. Tidur tidak perlu ditunda demi kegiatan lain.
 
-Sebelum mulai lagi, anak harus merasa nyaman dan guru memberi izin. Anak sudah nyaman, tetapi guru masih memeriksa lapangan. Mana yang masih ditunggu?
+## 62. Sulit — ID 69124
 
-A. bola bergulir sendiri
-B. izin guru sesudah pemeriksaan
-C. teman bergerak paling cepat
-D. musik menjadi lebih keras
+Pedoman yang dibahas guru menyebut 9–12 jam tidur dalam 24 jam untuk usia 6–12 tahun. Dalam cerita, Dita berusia tujuh tahun dan tidur 9 jam pada malam hari serta 1 jam pada siang hari. Pernyataan mana sesuai catatan?
 
-**Kunci: B.** Kenyamanan anak dan izin setelah pemeriksaan merupakan dua syarat berbeda. Salah satunya belum selesai.
+- **A.** jumlah tidur 8 jam dan belum mencapai rentang
+- **B.** jumlah tidur 10 jam dan berada dalam rentang anjuran umum
+- **C.** jumlah tidur 9 jam karena tidur siang tidak dihitung
+- **D.** jumlah tidur 12 jam walaupun catatan hanya menyebut dua waktu
 
-## 63. Sulit
+**Kunci: B.** Jumlah tidur dalam sehari adalah tidur malam ditambah tidur siang, yaitu 9+1=10 jam. Ini termasuk rentang 9–12 jam, tanpa menyimpulkan kondisi kesehatan dari satu hari.
 
-Tiga tempat jeda ditandai: P teduh tetapi dekat kendaraan, Q aman dan teduh, R jauh dari pendamping. Guru sudah memeriksa ketiganya. Tempat paling memenuhi aman serta teduh ialah ...
+## 63. Sulit — ID 69126
 
-A. R
-B. Q
-C. P dan R masing-masing sudah memenuhi
-D. P
+Guru menyiapkan tempat jeda P yang teduh tetapi di luar batas pengawasan. Q teduh, dinyatakan aman dan dekat pendamping. R aman dan berpendamping tetapi masih terkena terik. Guru meminta tempat jeda yang teduh, aman dan berpendamping. Pilih yang memenuhi semuanya.
 
-**Kunci: B.** Q memenuhi dua kebutuhan sekaligus. P mempunyai bahaya lalu lintas dan R tidak memenuhi tempat istirahat berpendamping yang ditentukan.
+- **A.** P dan R
+- **B.** Q
+- **C.** P saja
+- **D.** R saja
 
-## 64. Sulit
+**Kunci: B.** P tidak memenuhi pengawasan, R tidak memenuhi keteduhan. Q memenuhi seluruh syarat yang disebut.
 
-Empat anak kembali ke tempat berkumpul. Daftar peserta berjumlah lima dan tidak ada peserta yang pulang lebih dahulu. Apa yang perlu segera diberitahukan?
+## 64. Sulit — ID 69128
 
-A. semua sudah kembali karena empat cukup banyak
-B. anak yang belum terlihat harus dicari sendirian jauh dari guru
-C. daftar pasti salah tanpa pemeriksaan
-D. masih ada satu peserta yang belum tercatat kembali
+Daftar kelompok berisi Rani, Bimo, Lala, dan Seno. Guru mencatat Rani, Lala dan Seno telah kembali ke titik kumpul. Bimo belum tercatat, dan tidak ada izin pulang lebih dahulu. Apa informasi yang perlu segera disampaikan?
 
-**Kunci: D.** Jumlah yang kembali belum sama dengan daftar. Pendamping perlu mengetahui selisih satu agar dapat memeriksa, bukan anak mencari sendiri tanpa arahan.
+- **A.** semua peserta pasti kembali karena tiga nama sudah tertulis
+- **B.** Bimo harus dicari anak lain sendirian di luar batas
+- **C.** nama Bimo dihapus agar jumlahnya cocok
+- **D.** Bimo belum tercatat kembali; guru perlu memeriksa keberadaannya
 
-## 65. Sulit
+**Kunci: D.** Daftar memungkinkan pendamping mengetahui siapa yang belum terkonfirmasi. Pencarian atau pemeriksaan ditangani orang dewasa, bukan anak yang berpencar sendiri.
 
-Guru menunjukkan tanda berhenti, lalu meminta semua berkumpul. Rani sudah berhenti tetapi masih di tempat bermain. Langkah berikut menurut arahan ialah ...
+## 65. Sulit — ID 69130
 
-A. mulai berlari lagi
-B. mengambil semua alat sendiri tanpa arahan
-C. menganggap berhenti sudah sama dengan berkumpul
-D. menuju tempat berkumpul dengan aman sesuai petunjuk
+Petunjuk penutup berisi berhenti saat tanda, menunggu arahan, lalu menuju tempat kumpul. Rina berhenti dengan benar, tetapi langsung menuju tempat kumpul sebelum arahan. Apa bagian yang perlu diperbaiki?
 
-**Kunci: D.** Berhenti dan berkumpul adalah dua bagian berbeda. Bagian pertama sudah selesai, bagian kedua masih harus diikuti dengan aman.
+- **A.** ulang tanda berhenti karena Rina pasti belum berhenti
+- **B.** hapus kebutuhan berkumpul
+- **C.** ganti tujuan menjadi tempat lain tanpa izin
+- **D.** menunggu arahan sebelum berpindah ke tempat kumpul
 
-## 66. Sulit
+**Kunci: D.** Berhenti telah dilakukan. Perpindahan tetap perlu mengikuti urutan arahan supaya kelompok terpantau.
 
-Jalur A pendek tetapi licin. Jalur B agak lebih panjang, kering dan dinyatakan aman oleh guru. Anak hendak ke tempat istirahat. Pilihan yang sesuai ialah ...
+## 66. Sulit — ID 69132
 
-A. A karena paling pendek selalu paling aman
-B. berpindah ke jalur lain tanpa memberi tahu
-C. A dengan memejamkan mata
-D. B dengan mengikuti arahan guru
+Jalur A biasanya dipakai untuk menuju ruang istirahat, tetapi sekarang ditutup karena lantainya licin. Jalur B lebih panjang dan telah dinyatakan aman oleh guru. Jalur C tampak kosong tetapi belum diperiksa. Rute mana memenuhi tujuan dan izin saat ini?
 
-**Kunci: D.** Panjang bukan satu-satunya pertimbangan. Kondisi kering, pemeriksaan dan arahan membuat B memenuhi kebutuhan perjalanan aman dalam cerita.
+- **A.** A karena jalur yang biasa dipakai selalu lebih aman
+- **B.** C karena tampak kosong
+- **C.** A dan C tanpa pemeriksaan
+- **D.** B sesuai arahan guru
 
-## 67. Sulit
+**Kunci: D.** Pilihan mengikuti keadaan saat ini. B telah diperiksa dan diizinkan; A ditutup dan C belum siap.
 
-Setiap pasangan kembali bersama. Ada tiga pasangan dan dua pasangan sudah lengkap di titik kumpul. Berapa anak dari pasangan yang belum kembali?
+## 67. Sulit — ID 69134
 
-A. dua
-B. satu
-C. enam
-D. tiga
+Ada tiga pasangan: A terdiri atas Rani dan Sita, B atas Edo dan Mira, C atas Rino dan Lala. Rani, Sita, Edo, Mira dan Rino sudah tercatat di tempat kumpul. Siapa yang perlu dipastikan keberadaannya oleh guru?
 
-**Kunci: A.** Satu dari tiga pasangan belum kembali. Satu pasangan terdiri atas dua anak; enam adalah jumlah seluruh peserta.
+- **A.** Lala
+- **B.** Rino dan Lala
+- **C.** Edo
+- **D.** seluruh pasangan B
 
-## 68. Sulit
+**Kunci: A.** Lima nama telah tercatat. Hanya Lala dari enam peserta belum muncul pada daftar tempat kumpul.
 
-Anak mengaku lelah tetapi masih ingin menyelesaikan satu ronde. Guru memperbolehkan jeda dan menawarkan bantuan. Rencana yang memperhatikan keluhan ialah ...
+## 68. Sulit — ID 69136
 
-A. beristirahat dan memberi tahu guru tentang keadaannya
-B. merahasiakan lelah agar tidak perlu jeda
-C. memaksa ronde selesai karena hampir berakhir
-D. menambah gerak supaya lelah tidak terlihat
+Sari akan mengikuti ronde kedua. Ia merasa haus dan lapar setelah ronde pertama. Guru menyediakan jeda, air minum aman dan kesempatan makan bekal. Rencana mana mendukung ketiga kebutuhan itu?
 
-**Kunci: A.** Rasa lelah perlu diperhatikan walaupun ronde hampir selesai. Jeda yang diizinkan tidak harus menunggu seluruh permainan tuntas.
+- **A.** sampaikan kebutuhan, gunakan jeda untuk minum dan makan sesuai kebutuhan, lalu ikuti arahan guru
+- **B.** gunakan waktu jeda hanya untuk mengejar poin dan sembunyikan rasa lapar
+- **C.** anggap duduk sebentar menggantikan air serta makanan
+- **D.** minum saja dan abaikan rasa lapar sepanjang hari
 
-## 69. Sulit
+**Kunci: A.** Istirahat, makanan dan cairan merupakan kebutuhan yang saling melengkapi. Guru membantu anak memperoleh kesempatan yang sesuai.
 
-Satu alat patah, alat lain utuh. Area permainan tetap sama. Apakah alat utuh membuat alat patah boleh dipakai?
+## 69. Sulit — ID 69138
 
-A. ya, karena ada satu alat lain yang utuh
-B. tidak, alat patah perlu dilaporkan dan disisihkan oleh pendamping
-C. ya, asal alat patah dipakai lebih cepat
-D. tidak, sehingga semua alat di sekolah pasti rusak
+Guru mencatat dua alat permainan A dan B masih utuh dan layak. Alat C rusak serta diberi tanda jangan digunakan. Anak ingin memilih alat dari daftar itu untuk kegiatan sesuai arahan. Pilihan mana tepat?
 
-**Kunci: B.** Keadaan tiap alat perlu diperiksa sendiri. Keutuhan alat lain tidak memperbaiki alat yang sudah patah.
+- **A.** gunakan semua karena dua dari tiga alat layak
+- **B.** gunakan A atau B bila guru mengizinkan; C tetap disisihkan sampai ditangani
+- **C.** gunakan C karena alat lain sudah diperiksa
+- **D.** anggap semua alat tidak dapat dipakai lagi
 
-## 70. Sulit
+**Kunci: B.** Pemeriksaan berlaku pada alat masing-masing. Keterangan aman pada dua alat tidak mengubah kondisi C.
 
-Urutan sebelum mulai ialah minta izin, periksa area bersama guru, dengar tanda mulai. Izin sudah ada, tetapi area belum diperiksa. Langkah selanjutnya ialah ...
+## 70. Sulit — ID 69140
 
-A. menghapus tanda batas
-B. langsung memulai karena izin sudah ada
-C. memeriksa area bersama guru
-D. menunggu pemenang ditentukan
+Permainan hanya boleh mulai jika tempat sudah diperiksa, semua memahami aturan, dan guru memberi tanda. Kelompok telah berada pada ruang yang diperiksa serta memahami aturan. Guru belum memberi tanda. Apa tahap yang belum terpenuhi?
 
-**Kunci: C.** Urutan menempatkan pemeriksaan setelah izin dan sebelum mulai. Izin saja tidak berarti seluruh langkah persiapan selesai.
+- **A.** pemeriksaan tempat yang telah selesai
+- **B.** penjelasan aturan yang telah dipahami
+- **C.** tanda mulai dari guru
+- **D.** seluruh kegiatan sudah selesai
 
-## 71. Sulit
+**Kunci: C.** Dua syarat awal sudah disebut terpenuhi. Tanda mulai masih diperlukan untuk memulai kegiatan.
 
+## 71. Sulit — ID 69142
 
 
-![Ilustrasi soal](gambar/08-ilustrasi-ditinjau.png)
 
+![Kartu pengalaman](gambar/08-ilustrasi-ditinjau.png)
 
- Guru meminta tempat datar yang aman dan diizinkan seperti keterangan gambar. Pilihan mana memenuhi syarat itu tanpa masuk jalur kendaraan atau tangga?
 
-A. C
-B. B
-C. A dan C
-D. A
+Guru memilih ruang untuk permainan langkah di lantai, bukan untuk lalu lintas atau berpindah lantai. Menurut tiga kartu pada gambar, tempat manakah dapat dipertimbangkan dan apa alasannya?
 
-**Kunci: B.** Gambar memberi keterangan B sebagai ruang datar aman yang berizin. A adalah jalur kendaraan dan C tangga, sehingga tidak memenuhi kebutuhan bermain tersebut.
+- **A.** A karena jalur kendaraan merupakan ruang bermain
+- **B.** B karena tertulis ruang datar aman dan berizin
+- **C.** C karena tangga selalu tempat terbaik untuk permainan lantai
+- **D.** A dan C karena bukan ruang berizin
 
-## 72. Sulit
+**Kunci: B.** Panel B secara eksplisit menyebut ruang datar aman dan berizin. A adalah jalur kendaraan dan C tangga; keduanya tidak sesuai tujuan permainan ini.
 
-Bola jatuh keluar batas menuju parkiran. Anak harus tetap di area aman dan melapor. Ia sudah melapor. Apa yang tetap harus dipatuhi sambil menunggu bantuan?
+## 72. Sulit — ID 69144
 
-A. tidak mengejar bola keluar area aman
-B. mengejar karena guru sudah diberi tahu
-C. berlari mengejar sambil terus memanggil
-D. mengirim teman yang lebih cepat
+Saat bermain, bola bergulir ke area yang tidak boleh dimasuki. Raka sudah melapor kepada guru. Guru belum memberi arahan berikut. Apa yang tetap berlaku?
 
-**Kunci: A.** Melapor bukan izin memasuki bahaya. Anak tetap perlu berada di area aman sampai ada arahan pendamping.
+- **A.** Raka menunggu di area aman; pendamping menangani bola
+- **B.** pelaporan berarti Raka mendapat izin masuk sendiri
+- **C.** Raka boleh mengajak teman memasuki area itu
+- **D.** aturan batas berhenti berlaku begitu bola berada di luar
 
-## 73. Sulit
+**Kunci: A.** Pelaporan memberikan informasi tetapi bukan izin memasuki area berisiko.
 
-Setiap tempat duduk istirahat disiapkan untuk dua anak. Ada tiga tempat demikian. Jika semua dipakai sesuai batas, jumlah anak yang dapat duduk ialah ...
+## 73. Sulit — ID 69146
 
-A. tiga
-B. dua
-C. lima
-D. enam
+Guru menyediakan dua tempat duduk berizin. Tiap tempat cukup untuk dua anak. Rani dan Sita sudah duduk di tempat pertama, Edo duduk di tempat kedua. Mira ingin beristirahat. Apa yang dapat diminta Mira?
 
-**Kunci: D.** Tiga tempat dengan dua anak tiap tempat memberi 2+2+2=6. Batas tiap tempat tidak boleh diganti hanya karena peserta lebih banyak.
+- **A.** masuk ke tempat pertama karena sudah ada dua anak
+- **B.** mengabaikan kebutuhan istirahat karena semua tempat pasti penuh
+- **C.** meninggalkan pengawasan untuk mencari tempat sendiri
+- **D.** izin menggunakan satu tempat yang masih tersedia di tempat kedua
 
-## 74. Sulit
+**Kunci: D.** Tempat kedua masih memiliki ruang untuk satu anak menurut catatan. Mira dapat meminta arahan guru untuk menggunakannya.
 
-Hujan membuat lapangan basah. Guru menyediakan ruang pengganti yang sudah aman. Syarat pindah ialah bersama pendamping. Apa yang memenuhi rencana itu?
+## 74. Sulit — ID 69148
 
-A. menunggu di jalur kendaraan
-B. berpencar mencari ruang sendiri
-C. masuk lapangan basah karena jadwal lama
-D. pindah bersama pendamping ke ruang pengganti
+Dua anak usia tujuh tahun mencatat tidur 10 jam dalam satu hari. Pagi berikutnya Rani merasa siap belajar, sedangkan Lala masih mengantuk dan tidak nyaman. Teman mengatakan keduanya pasti merasa sama karena jumlah tidur sama. Apa tanggapan yang tepat?
 
-**Kunci: D.** Rencana menyesuaikan tempat dan cara berpindah. Ruang baru yang aman tetap perlu dituju dengan pendamping sesuai petunjuk.
+- **A.** keduanya pasti siap pada seluruh kegiatan
+- **B.** Lala tidak mungkin mengantuk karena durasi sama
+- **C.** Rani harus merasa mengantuk agar sesuai catatan Lala
+- **D.** durasi sama tidak membuktikan keadaan tubuh sama; Lala perlu menyampaikan keluhan kepada orang dewasa
 
-## 75. Sulit
+**Kunci: D.** Durasi tidur membantu memahami kebiasaan tetapi tidak menentukan semua keadaan tubuh. Keluhan atau kebutuhan tetap perlu diperhatikan.
 
-Dua anak sama-sama diam. Satu sedang nyaman beristirahat, satu merasa pusing. Mengapa guru perlu mendengar keadaan keduanya?
+## 75. Sulit — ID 69150
 
-A. semua anak yang diam pasti pusing
-B. anak yang pusing tidak boleh memberi tahu
-C. diam saja tidak menjelaskan apakah tubuh nyaman atau ada keluhan
-D. anak yang nyaman harus ikut mengeluh
+Dua murid duduk di tempat istirahat. Satu mengatakan hanya ingin duduk setelah bermain, satu mengatakan merasa pusing. Apa yang perlu dicatat pendamping?
 
-**Kunci: C.** Perilaku yang terlihat sama dapat disertai keadaan tubuh berbeda. Keluhan perlu disampaikan agar pendamping dapat membantu.
+- **A.** keduanya pasti mempunyai keadaan sama karena duduk
+- **B.** semua murid yang duduk pasti pusing
+- **C.** keduanya beristirahat, tetapi keluhan pusing memerlukan perhatian yang berbeda
+- **D.** murid yang pusing tidak perlu melapor karena sedang duduk
 
-## 76. Sulit
+**Kunci: C.** Posisi tubuh yang sama dapat disertai kondisi berbeda. Keluhan perlu diketahui segera oleh orang dewasa.
 
-Rute ke tempat berkumpul ialah dari tanda merah ke biru lalu hijau. Guru melarang memotong jalur di antara alat. Anak sudah di biru. Langkah selanjutnya ialah ...
+## 76. Sulit — ID 69152
 
-A. menuju hijau lewat rute yang ditetapkan
-B. memilih jalan sendiri agar paling singkat
-C. kembali bermain di merah
-D. memotong di antara alat
+Rute biasa dari tempat bermain ke titik kumpul ialah melalui tanda merah lalu biru. Guru menutup bagian merah dan menyediakan rute melalui tanda kuning ke biru. Anak belum berpindah. Apa yang dilakukan?
 
-**Kunci: A.** Birulah tahap yang sudah dicapai. Tujuan berikut hijau, tetap melalui rute aman yang ditetapkan, bukan jalan pintas di antara alat.
+- **A.** ikuti rute baru yang telah diizinkan menuju titik kumpul bersama arahan guru
+- **B.** gunakan rute merah karena sudah hafal
+- **C.** berpencar mencari jalan masing-masing
+- **D.** anggap titik kumpul tidak diperlukan setelah rute berubah
 
-## 77. Sulit
+**Kunci: A.** Tujuan berkumpul tetap berlaku, tetapi jalur menyesuaikan batas dan izin terbaru.
 
-Lima alat perlu dikembalikan setelah kegiatan. Tiga sudah masuk wadah, satu sedang dibawa guru, satu masih di lantai. Berapa alat yang sudah berada dalam wadah?
+## 77. Sulit — ID 69154
 
-A. lima
-B. dua
-C. tiga
-D. empat
+Daftar penutup mencatat lima alat. Tiga sudah berada di wadah, satu sedang dibawa guru, satu masih menunggu penanganan. Teman mengusulkan menandai semua selesai karena lima nama alat ada di daftar. Mengapa belum tepat?
 
-**Kunci: C.** Alat yang sedang dibawa belum berada dalam wadah. Yang memenuhi keterangan sudah masuk hanya tiga, meskipun sebagian proses merapikan sedang berlangsung.
+- **A.** alat yang masih dibawa sudah pasti berada di wadah
+- **B.** nama alat menunjukkan bahwa tidak ada yang tertinggal
+- **C.** daftar jumlah alat tidak sama dengan catatan semua telah dikembalikan
+- **D.** semua alat harus dianggap hilang walau tiga sudah tersimpan
 
-## 78. Sulit
+**Kunci: C.** Pekerjaan merapikan baru selesai jika setiap alat ditangani sesuai arahan. Dua alat masih belum berada pada keadaan akhir.
 
-Ruang boleh dipakai jika kering, kosong dan diizinkan. P kering dan kosong tetapi belum diizinkan. Q memenuhi ketiganya. Pilihan yang sudah siap menurut aturan ialah ...
+## 78. Sulit — ID 69156
 
-A. P
-B. P dan Q
-C. Q
-D. yang paling dekat saja
+Setelah hujan, jalan menuju bangku istirahat licin. Rika juga mengatakan kakinya sakit. Guru berada dekat dirinya. Apa rencana yang memperhatikan kedua masalah?
 
-**Kunci: C.** P masih kekurangan izin. Q memenuhi tiga syarat sekaligus, sehingga tidak perlu menganggap dua ciri saja sudah cukup.
+- **A.** gunakan jalur licin karena bangkunya dekat
+- **B.** minta Rika berjalan lebih cepat agar keluhan tidak diketahui
+- **C.** hentikan gerak, sampaikan keluhan dan kondisi jalur kepada guru, ikuti bantuan serta rute yang aman
+- **D.** laporkan jalur saja dan abaikan kondisi Rika
 
-## 79. Sulit
+**Kunci: C.** Keadaan tubuh dan tempat merupakan dua informasi keselamatan yang perlu diketahui pendamping.
 
-Nia ingin beristirahat di dekat guru. Ada kursi kosong tetapi salah satu kakinya goyah. Apa yang perlu dilakukan sebelum duduk?
+## 79. Sulit — ID 69158
 
-A. memberi tahu guru dan memilih tempat yang dipastikan aman
-B. berdiri di atas kursi untuk mencoba
-C. duduk karena kursi kosong berarti aman
-D. menggoyangkan kursi lebih keras
+Satu kursi yang telah diperiksa tersedia di dekat guru. Dita masih merasa tidak nyaman walaupun ingin kembali bermain. Apa yang sudah siap dan yang belum diketahui?
 
-**Kunci: A.** Kursi kosong belum tentu layak dipakai. Kaki yang goyah perlu dilaporkan dan tempat aman dipastikan dahulu.
+- **A.** tempat istirahat siap; kesiapan Dita untuk kembali bergerak perlu ditanggapi guru
+- **B.** semuanya siap karena kursi telah diperiksa
+- **C.** Dita pasti sudah pulih karena kursi tersedia
+- **D.** tempat harus dianggap tidak layak karena Dita belum nyaman
 
-## 80. Sulit
+**Kunci: A.** Tempat yang siap mendukung jeda, tetapi kondisi anak tetap memerlukan perhatian tersendiri.
 
-Ronde berikut mulai sesudah alat tersimpan dan semua siap. Alat sudah rapi, tetapi satu anak sedang memberi tahu keluhan. Mengapa belum tepat langsung mulai?
+## 80. Sulit — ID 69160
 
-A. semua kesiapan otomatis mengikuti alat
-B. anak yang mengeluh harus dipaksa ikut
-C. alat rapi berarti keluhan tidak berlaku
-D. keadaan anak dan kesiapan bersama masih perlu diperhatikan
+Guru meminta semua berhenti, berkumpul, dan menyampaikan bila ada keluhan. Catatan menunjukkan semua berhenti dan berada di tempat kumpul. Seorang anak belum ditanya tentang keluhan yang sebelumnya disampaikan. Apa langkah yang masih diperlukan?
 
-**Kunci: D.** Persiapan alat dan kesiapan peserta tidak sama. Keluhan membutuhkan tanggapan pendamping sebelum keputusan melanjutkan.
+- **A.** anggap semua sudah nyaman karena berkumpul
+- **B.** hapus catatan keluhan karena kegiatan telah selesai
+- **C.** mulai ronde baru sebelum berbicara dengan anak
+- **D.** guru menanggapi keadaan anak tersebut sebelum menentukan kegiatan berikut
 
-## 81. Sulit
+**Kunci: D.** Berhenti dan berkumpul tidak memastikan keluhan telah tertangani. Pendamping masih perlu memperhatikan keadaan anak.
 
-Guru meminta satu anak berbicara saat melapor agar keterangan terdengar. Tiga anak melihat kejadian sama. Cara yang sesuai ialah ...
+## 81. Sulit — ID 69162
 
-A. mengubah cerita agar lebih menarik
-B. ketiganya berteriak bersamaan
-C. satu melapor jelas, yang lain menunggu dan menambahkan bila diminta
-D. semuanya pergi tanpa memberi tahu
+Rino melihat satu kerucut bergeser ke jalur dan seorang teman berhenti dekat batas. Ia tidak tahu mengapa teman berhenti. Laporan mana tepat kepada guru?
 
-**Kunci: C.** Satu laporan yang jelas membantu pendamping memahami kejadian. Saksi lain tetap dapat membantu tanpa menutupi suara satu sama lain.
+- **A.** teman pasti sengaja menggeser kerucut agar permainan gagal
+- **B.** kerucut bergerak berarti teman pasti jatuh
+- **C.** kerucut terlihat bergeser, teman berhenti di dekat batas, penyebab berhenti belum diketahui
+- **D.** semua murid harus dianggap sakit
 
-## 82. Sulit
+**Kunci: C.** Laporan sebaiknya memuat apa yang benar-benar terlihat, bukan tuduhan atau kesimpulan yang belum diketahui.
 
-Aturan kembali berurutan: berhenti, kumpulkan alat bersama arahan guru, berkumpul. Semua sudah berkumpul tetapi alat belum ditangani. Penilaian yang tepat ialah ...
+## 82. Sulit — ID 69164
 
-A. semua anak harus kembali berlari sendiri mengambil alat
-B. seluruh urutan pasti sudah lengkap
-C. berkumpul membuat alat otomatis tersimpan
-D. bagian alat masih perlu ditangani dengan arahan guru
+Aturan penutup: berhenti, tunggu arahan, kembalikan alat yang boleh dibawa, lalu berkumpul. Kelompok sudah berkumpul, tetapi guru masih menangani alat yang rusak. Apa catatan yang benar?
 
-**Kunci: D.** Keberadaan anak di titik kumpul tidak membuktikan pekerjaan alat telah dilakukan. Pendamping perlu mengatur bagian yang tertinggal.
+- **A.** alat rusak sudah tersimpan karena semua berkumpul
+- **B.** anak harus kembali mengambil alat rusak sendiri
+- **C.** kegiatan berkumpul tidak pernah terjadi jika alat belum selesai
+- **D.** peserta sudah berkumpul; penanganan alat rusak tetap tugas orang dewasa
 
-## 83. Sulit
+**Kunci: D.** Kehadiran peserta tidak membuktikan bahwa seluruh alat selesai ditangani. Alat rusak tetap ditangani pendamping.
 
-Ada dua alas istirahat bersih, masing-masing untuk dua anak. Tiga anak sudah duduk sesuai tempat. Berapa tempat anak yang masih kosong?
+## 83. Sulit — ID 69166
 
-A. empat
-B. tiga
-C. dua
-D. satu
+Ronde pertama selesai. Rencana P memberi waktu jeda, kesempatan minum dan menyampaikan keluhan sebelum ronde berikut. Rencana Q langsung memulai lagi tanpa menanyakan kebutuhan anak. Guru ingin menjaga keselamatan dan kesempatan ikut. Mana memenuhi tujuan?
 
-**Kunci: D.** Kapasitas total 2+2=4 anak. Tiga sudah menempati, sehingga tersisa satu tempat, bukan satu alas penuh.
+- **A.** Q karena keberhasilan hanya diukur dari banyaknya ronde
+- **B.** keduanya sama karena semua anak pasti mempunyai kebutuhan sama
+- **C.** Q karena jeda selalu menghapus kesempatan bermain
+- **D.** P karena memperhatikan kondisi peserta sebelum melanjutkan
 
-## 84. Sulit
+**Kunci: D.** Jeda dan kesempatan menyampaikan kebutuhan membantu guru menyesuaikan kegiatan agar aman dan tetap mendukung partisipasi.
 
-Anak melihat teman jatuh dan mengeluh sakit. Guru berada dekat. Tindakan yang sesuai bagi anak ialah ...
+## 84. Sulit — ID 69168
 
-A. langsung mengangkat teman beramai-ramai
-B. segera memanggil guru dan memberi ruang, tanpa memindahkan teman sembarangan
-C. mencoba obat teman lain
-D. menyuruh teman berdiri paksa
+Seorang murid terjatuh dan mengeluh sakit. Di sisi lain beberapa peserta masih bergerak. Guru berada dekat tanda mulai. Apa cara membantu tanpa mengganggu keselamatan teman dan peserta lain?
 
-**Kunci: B.** Kejadian perlu bantuan orang dewasa. Memberi ruang dan melapor lebih sesuai daripada tindakan memindah atau mengobati tanpa pengetahuan serta arahan.
+- **A.** masuk mendadak ke jalur aktif untuk menarik teman
+- **B.** segera beri tahu guru dari tempat aman dan ikuti arahan untuk memberi ruang
+- **C.** minta seluruh peserta berkumpul rapat di sekitar teman
+- **D.** menetapkan sendiri penyebab dan cara perawatan
 
-## 85. Sulit
+**Kunci: B.** Pendamping perlu menerima laporan dan mengatur kegiatan. Anak membantu dengan memberi informasi dan ruang, bukan menangani cedera sendiri.
 
-Waktu istirahat belum selesai, tetapi anak ingin mulai bergerak sendiri. Guru menetapkan tanda mulai bersama. Apa yang perlu diikuti?
+## 85. Sulit — ID 69170
 
-A. mulai diam-diam karena sudah merasa siap
-B. mengubah tanda berhenti menjadi mulai
-C. menunggu tanda dan menyampaikan keinginan kepada guru
-D. mengajak teman melanggar tanda
+Guru menetapkan jeda sampai tanda hijau. Rino merasa siap sebelum tanda hijau muncul, sedangkan teman lain masih beristirahat. Apa keputusan yang tepat?
 
-**Kunci: C.** Kesiapan pribadi tidak mengganti kesepakatan tanda bersama. Anak tetap dapat menyampaikan keinginan tanpa memulai sepihak.
+- **A.** mulai sendiri karena kesiapan Rino berlaku bagi seluruh kelompok
+- **B.** minta guru menghapus jeda teman lain tanpa alasan
+- **C.** sampaikan kesiapan dan tunggu tanda mulai sambil menghormati kebutuhan teman
+- **D.** anggap semua anak harus memulai ulang setiap kali Rino siap
 
-## 86. Sulit
+**Kunci: C.** Kesiapan pribadi berbeda dari izin bersama. Guru mengatur waktu dan penyesuaian bagi peserta.
 
-Satu pintu keluar terhalang tas. Pintu lain lapang, tetapi guru belum mengarahkan perpindahan. Apa bantuan yang tepat dari anak?
+## 86. Sulit — ID 69172
 
-A. menyembunyikan tas agar tidak diketahui
-B. memberi tahu guru tentang tas dan mengikuti arahan jalur aman
-C. menetapkan jalur sendiri lalu mengajak lari
-D. memindahkan semua orang dengan menarik baju
+Jalur menuju titik kumpul mempunyai dua pintu. Pintu A terhalang tas, B telah dinyatakan lapang dan berizin. Seorang murid memerlukan alat bantu gerak. Apa tindak lanjut yang mendukung akses dan keselamatan?
 
-**Kunci: B.** Melaporkan hambatan memberi informasi penting bagi pendamping. Penanganan jalur dan perpindahan perlu arahan agar tidak membuat keadaan baru yang berbahaya.
+- **A.** anggap peserta yang memerlukan alat bantu tidak boleh berkumpul
+- **B.** laporkan hambatan A dan ikuti arahan guru melalui B yang telah disiapkan untuk peserta
+- **C.** gunakan pintu A tanpa mengurus hambatan
+- **D.** pindah ke jalur lain yang belum diperiksa tanpa arahan
 
-## 87. Sulit
+**Kunci: B.** Jalur yang lapang membantu setiap peserta berpindah. Penanganan hambatan dan pilihan rute tetap mengikuti arahan pendamping.
 
-Rencana terdiri atas dua ronde gerak dengan satu jeda di antaranya. Urutan yang cocok ialah ...
+## 87. Sulit — ID 69174
 
-A. jeda–jeda–gerak
-B. gerak–jeda–gerak
-C. gerak–gerak–jeda
-D. jeda–gerak–gerak
+Pada awal permainan, halaman terik dan jeda belum diatur. Guru memindahkan kegiatan ke tempat yang teduh serta menyediakan jeda minum. Catatan baru menunjukkan anak-anak lebih nyaman. Apa yang belum diketahui dari catatan itu?
 
-**Kunci: B.** Jeda harus berada di antara dua ronde, bukan seluruhnya sebelum atau sesudah. Urutan pertama menempatkan satu jeda pada posisi tersebut.
+- **A.** bahwa kedua perubahan dilakukan
+- **B.** pengaruh tempat teduh dan jeda minum masing-masing secara terpisah
+- **C.** bahwa kenyamanan dilaporkan membaik
+- **D.** bahwa kondisi kegiatan berbeda dari awal
 
-## 88. Sulit
+**Kunci: B.** Dua hal berubah secara bersamaan. Hasil pengamatan tidak memisahkan pengaruh setiap perubahan, meskipun keduanya dapat mendukung kenyamanan.
 
-Guru menghitung empat peserta di tempat istirahat. Dua di antaranya juga sudah masuk daftar minum. Mengapa kedua daftar tidak boleh langsung dijumlahkan menjadi enam anak berbeda?
+## 88. Sulit — ID 69176
 
-A. angka empat tidak boleh digunakan
-B. dua anak terdapat pada kedua daftar sehingga terhitung dua kali
-C. daftar istirahat selalu salah
-D. semua anak pasti belum minum
+Guru mencatat Rani, Dodi dan Tia mengambil jeda. Pada daftar kesempatan minum ada Dodi, Tia dan Beni. Sari berkata ada enam anak berbeda karena tiap daftar berisi tiga. Apa yang benar?
 
-**Kunci: B.** Dua anak yang sama muncul di dua daftar. Menggabungkan kategori dengan tumpang tindih tidak berarti menambah orang baru sebanyak dua.
+- **A.** ada enam anak berbeda karena nama dalam dua daftar selalu berbeda
+- **B.** ada empat anak berbeda; Dodi dan Tia muncul pada kedua daftar
+- **C.** ada tiga anak saja karena kedua daftar identik
+- **D.** tidak ada anak yang dapat tercatat dua kali
 
-## 89. Sulit
+**Kunci: B.** Nama berbeda adalah Rani, Dodi, Tia dan Beni. Dua anak mempunyai dua jenis catatan, bukan menjadi anak tambahan.
 
-Tempat P aman dan berpendamping, tetapi terkena terik; Q aman, teduh dan berpendamping. Untuk jeda di tempat teduh yang ditetapkan guru, pilihan yang lengkap ialah ...
+## 89. Sulit — ID 69178
 
-A. yang paling ramai saja
-B. keduanya memenuhi teduh
-C. Q
-D. P
+Guru menandai tempat P untuk bermain dan Q untuk jeda. Q kemudian ditutup karena bangkunya rusak. Tempat R diperiksa dan ditetapkan sebagai lokasi jeda baru. Peserta yang sedang bermain mendapat tanda berhenti. Apa urutan yang sesuai?
 
-**Kunci: C.** P sudah mempunyai dua ciri baik tetapi belum teduh. Q memenuhi kebutuhan yang secara khusus diminta untuk jeda ini.
+- **A.** langsung menuju Q karena tanda awal belum diganti oleh anak
+- **B.** lanjutkan bermain di P sampai Q dibuka sendiri
+- **C.** hentikan gerak di P, tunggu arahan, lalu menuju R bersama pendamping
+- **D.** berpindah ke tempat lain tanpa memberi tahu guru
 
-## 90. Sulit
+**Kunci: C.** Tanda berhenti mengatur akhir gerak. Perubahan lokasi jeda juga harus diikuti, yaitu ke R sesuai arahan terbaru.
 
-Dodi melihat genangan baru setelah guru memeriksa lapangan. Apa kegunaan laporannya?
+## 90. Sulit — ID 69180
 
-A. membuat genangan hilang tanpa ditangani
-B. membuktikan guru tidak pernah memeriksa
-C. memberi tahu perubahan yang belum tercakup pemeriksaan sebelumnya
-D. mengganti semua aturan permainan
+Pagi, guru menyatakan lantai kering. Siang, Rara melihat tumpahan di dekat penanda. Teman mengatakan laporan baru berarti guru pasti salah ketika memeriksa pagi. Apa tanggapan yang benar?
 
-**Kunci: C.** Laporan membantu memperbarui keadaan lapangan. Pemeriksaan lama dapat benar saat dilakukan, lalu kondisi berubah sesudahnya.
+- **A.** pemeriksaan pagi pasti tidak pernah dilakukan
+- **B.** tumpahan tidak berpengaruh karena lantai pernah kering
+- **C.** kondisi dapat berubah; sampaikan laporan baru agar guru dapat menilai keadaan sekarang
+- **D.** semua ruang sekolah pasti basah
 
-## 91. Sulit
+**Kunci: C.** Pemeriksaan terdahulu dapat tepat pada waktu itu. Perubahan kondisi memerlukan informasi dan pemeriksaan terbaru.
 
-Tanda kaki harus berada di dalam batas. Satu tanda bergeser keluar, sedangkan tanda lain tetap di dalam. Sebelum memakai pasangan tanda itu, yang perlu dilakukan ialah ...
+## 91. Sulit — ID 69182
 
-A. memakai tanda luar karena yang lain benar
-B. menganggap satu tanda benar cukup untuk semua
-C. menutup mata agar batas tidak terlihat
-D. meminta guru memeriksa serta memperbaiki letaknya
+Dua anak usia tujuh tahun tidur dengan jadwal keluarga berbeda. Keduanya memiliki waktu tidur yang cukup menurut anjuran umum. Apa yang dapat dikatakan?
 
-**Kunci: D.** Kebutuhan berlaku pada kedua tanda. Letak satu yang benar tidak menghapus pergeseran tanda lainnya.
+- **A.** hanya satu jam tidur tertentu yang sesuai bagi semua anak
+- **B.** anak yang jadwalnya berbeda pasti kurang tidur
+- **C.** jumlah tidur tidak berhubungan dengan kebutuhan istirahat
+- **D.** waktu tidur yang cukup dapat dicapai melalui rutinitas yang berbeda; tidak semua keluarga harus memiliki jam persis sama
 
-## 92. Sulit
+**Kunci: D.** Jumlah dan keteraturan tidur perlu diperhatikan, sedangkan pengaturan jam dapat disesuaikan bersama keluarga.
 
-Lia sudah beristirahat tetapi masih merasa tidak nyaman. Guru menanyakan keadaannya sebelum latihan lanjut. Jawaban yang membantu ialah ...
+## 92. Sulit — ID 69184
 
-A. menyampaikan bahwa keluhan masih terasa
-B. mengatakan nyaman hanya agar cepat ikut
-C. diam karena sudah pernah beristirahat
-D. meniru jawaban teman yang tidak mengeluh
+Dina sudah mengambil jeda sesuai arahan. Sebelum ronde berikut, ia masih merasakan nyeri. Guru meminta semua menyampaikan kesiapannya. Apa catatan dan keputusan yang tepat?
 
-**Kunci: A.** Jeda yang sudah dilakukan tidak menjamin keluhan hilang. Informasi jujur membantu guru menyesuaikan keputusan berikutnya.
+- **A.** jeda telah dilakukan, tetapi nyeri masih ada; sampaikan kepada guru dan jangan memaksakan gerak
+- **B.** jeda membuktikan nyeri telah hilang
+- **C.** nyeri tidak perlu disampaikan karena ronde berikut sudah direncanakan
+- **D.** Dina harus mencoba lebih cepat untuk membuktikan siap
 
-## 93. Sulit
+**Kunci: A.** Waktu jeda tidak menjamin keluhan selesai. Kondisi saat ini lebih relevan untuk meminta bantuan dan menentukan kelanjutan.
 
-Empat anak pulang bersama pendamping. Di pintu guru baru mencatat tiga nama. Semua harus diperiksa sebelum berangkat. Langkah berikut ialah ...
+## 93. Sulit — ID 69186
 
-A. menyuruh satu anak pulang sendiri
-B. langsung berangkat karena kelompok terlihat ramai
-C. memberi tahu guru agar satu nama yang belum tercatat diperiksa
-D. menghapus nama keempat dari daftar
+Daftar peserta menunjukkan A, B, C dan D. Guru telah mencatat A dan B di ruang baru. C terlihat bersama pendamping tetapi belum ditandai, D belum terlihat. Apa yang perlu diberitahukan kepada guru?
 
-**Kunci: C.** Tiga catatan belum melengkapi empat peserta. Pemeriksaan diperlukan sebelum berangkat, bukan mengubah daftar agar tampak cocok.
+- **A.** anggap C dan D sama-sama sudah tercatat karena daftar berisi empat nama
+- **B.** hapus nama D tanpa pemeriksaan
+- **C.** periksa catatan C dan pastikan keberadaan D sebelum melanjutkan
+- **D.** minta A dan B meninggalkan pengawasan untuk mencari D
 
-## 94. Sulit
+**Kunci: C.** Kehadiran C perlu dicocokkan dengan daftar; D masih perlu dipastikan oleh orang dewasa. Daftar tidak boleh dianggap lengkap tanpa pemeriksaan.
 
-Aturan area menyebut boleh bermain hanya setelah guru menyatakan siap. Teman mengatakan area tampak kosong. Apa yang belum dapat digantikan oleh pendapat teman?
+## 94. Sulit — ID 69188
 
-A. pernyataan siap dari guru setelah pemeriksaan
-B. nama permainan sebelumnya
-C. fakta bahwa teman berbicara
-D. warna pakaian teman
+Guru ingin mengetahui apakah tempat bermain dan perlengkapan telah diperiksa sebelum kegiatan. Catatan P menyebut halaman tampak lapang dari kejauhan. Catatan Q menyebut pendamping memeriksa permukaan, batas dan alat, lalu menyatakan siap. Mana lebih lengkap?
 
-**Kunci: A.** Tampak kosong adalah pengamatan terbatas. Itu tidak sama dengan pemeriksaan serta izin yang ditetapkan sebagai syarat penggunaan area.
+- **A.** Q karena mencatat pemeriksaan unsur yang dibutuhkan dan izin
+- **B.** P karena tampilan lapang membuktikan seluruh alat aman
+- **C.** keduanya sama lengkap karena tidak ada nama pemain
+- **D.** P karena pemeriksaan pendamping tidak diperlukan
 
-## 95. Sulit
+**Kunci: A.** Tampilan halaman saja tidak mencakup semua unsur keselamatan. Catatan Q menunjukkan pemeriksaan serta keputusan pendamping.
 
-Guru menutup jalur A karena ada pecahan. Jalur B sudah diperiksa dan diizinkan. Anak biasanya memakai A. Hari ini ia sebaiknya ...
+## 95. Sulit — ID 69190
 
-A. mengikuti B bersama arahan guru
-B. menyingkirkan pecahan dengan tangan sendiri
-C. menganggap kebiasaan menghapus larangan baru
-D. memakai A karena sudah terbiasa
+Rani ingin memakai alat yang hari ini bertanda jangan digunakan walau kemarin aman. Dodi ingin menuju tempat istirahat melalui jalan yang kini ditutup. Apa masukan yang sesuai?
 
-**Kunci: A.** Informasi terbaru mengubah pilihan jalur. Kebiasaan memakai A tidak membuatnya aman setelah ada pecahan dan penutupan.
+- **A.** keduanya mengikuti tanda terbaru, melapor jika perlu dan memilih alternatif yang diizinkan guru
+- **B.** Rani memakai alat lama, Dodi mengikuti jalan lama karena sudah hafal
+- **C.** Rani memindah tanda, Dodi membuka batas sendiri
+- **D.** keduanya mengabaikan perubahan karena pernah bermain sebelumnya
 
-## 96. Sulit
+**Kunci: A.** Kebiasaan sebelumnya tidak membatalkan tanda atau pemeriksaan baru. Pendamping dapat membantu menentukan pilihan lain.
 
-Rangkaian penutup berisi tenang, dengar arahan, lalu kembali bersama pendamping. Anak sudah tenang tetapi belum mendengar arahan. Bagian yang perlu dilakukan berikutnya ialah ...
+## 96. Sulit — ID 69192
 
-A. langsung kembali sendiri
-B. mendengarkan arahan
-C. menyuruh semua anak berpencar
-D. memulai permainan lain
+Setelah tanda akhir, guru meminta peserta berkumpul, lalu menyampaikan keadaan tubuh sebelum pulang bersama pendamping. Bimo sudah berkumpul tetapi merasa sangat lelah dan belum berbicara. Apa yang perlu dilakukan?
 
-**Kunci: B.** Urutan menempatkan arahan sebelum kembali. Keadaan tenang baru memenuhi bagian awal, bukan izin meninggalkan kelompok.
+- **A.** langsung pergi sendiri karena sudah berada di titik kumpul
+- **B.** beri tahu guru tentang rasa lelah dan ikuti arahan sebelum berpindah atau pulang
+- **C.** anggap guru mengetahui semua keluhan tanpa diberi tahu
+- **D.** mulai permainan lain sebelum penutupan selesai
 
-## 97. Sulit
+**Kunci: B.** Titik kumpul mendukung pengawasan. Menyampaikan kebutuhan istirahat membantu guru menentukan bantuan yang sesuai.
 
-Satu botol aman tersedia untuk masing-masing anak. Ada lima anak tetapi baru empat botol milik mereka yang ditemukan. Apa yang perlu disampaikan kepada pendamping?
+## 97. Sulit — ID 69194
 
-A. jumlah anak otomatis berkurang satu
-B. satu anak harus memakai mulut botol temannya
-C. semua sudah lengkap karena empat mendekati lima
-D. satu botol pribadi masih perlu dicari atau disediakan bantuan yang sesuai
+Pada waktu jeda, guru memiliki air minum aman dan gelas bersih. Rina lupa membawa botol, Dito membawa botol pribadi yang masih bersih. Apa rencana agar keduanya dapat minum dengan kebersihan yang sesuai?
 
-**Kunci: D.** Kebutuhan satu per anak belum lengkap. Pendamping perlu membantu kekurangan tanpa mengubah jumlah peserta atau berbagi wadah mulut sembarangan.
+- **A.** keduanya bergantian menempelkan mulut pada botol Dito
+- **B.** Rina harus menahan haus karena botol tertinggal
+- **C.** Dito tidak boleh minum karena Rina tidak membawa botol
+- **D.** Rina memakai gelas bersih yang disediakan sendiri untuknya, Dito memakai botol pribadi sesuai arahan
 
-## 98. Sulit
+**Kunci: D.** Perlengkapan dapat berbeda selama bersih dan sesuai penggunaan. Keduanya tetap perlu kesempatan minum.
 
-Permainan selesai pada tanda penutup atau ketika muncul bahaya yang diperintahkan guru untuk dihentikan. Tanda penutup belum ada, tetapi guru melihat bahaya dan meminta berhenti. Apa keputusan yang benar?
+## 98. Sulit — ID 69196
 
-A. meminta guru menutup mata pada bahaya
-B. berhenti dengan aman sesuai arahan guru
-C. menunggu tanda penutup apa pun keadaannya
-D. menyelesaikan satu ronde lagi tanpa izin
+Peraturan menyatakan permainan berakhir ketika tanda selesai muncul atau guru meminta berhenti karena ada risiko. Guru baru melihat perubahan pada alat dan meminta semua berhenti; tanda selesai belum ditunjukkan. Apa tindakan yang sesuai?
 
-**Kunci: B.** Aturan memberi dua alasan penghentian. Bahaya yang disampaikan guru sudah cukup, tidak harus menunggu tanda penutup biasa.
+- **A.** lanjutkan karena tanda selesai biasa belum muncul
+- **B.** berhenti sekarang dan tunggu arahan guru
+- **C.** selesaikan satu ronde dahulu tanpa menanggapi guru
+- **D.** biarkan tiap peserta memilih sendiri arti perintah
 
-## 99. Sulit
+**Kunci: B.** Salah satu kondisi penghentian sudah terpenuhi. Permintaan berhenti karena keselamatan berlaku tanpa menunggu tanda akhir biasa.
 
-Sebelum kembali bergerak, guru ingin tahu area aman dan anak siap. Area sudah diperiksa, tetapi anak belum ditanya tentang keadaannya. Data yang masih diperlukan ialah ...
+## 99. Sulit — ID 69198
 
-A. jumlah permainan minggu lalu saja
-B. warna seluruh botol saja
-C. kesiapan dan keluhan anak saat itu
-D. siapa paling cepat saat datang
+Guru ingin memeriksa tiga hal setelah jeda: tempat siap, alat sesuai, dan keadaan anak. Dua hal pertama telah diperiksa. Seorang murid baru mengambil jeda karena keluhan, tetapi belum menyampaikan keadaan terkini. Apa yang masih diperlukan?
 
-**Kunci: C.** Pemeriksaan area tidak memberikan informasi seluruh keadaan tubuh anak. Kesiapan saat ini tetap perlu diperhatikan sebelum melanjutkan.
+- **A.** cukup catat tempat dan alat karena itu membuktikan semua siap
+- **B.** hapus catatan jeda agar kegiatan tidak tertunda
+- **C.** dengarkan keadaan murid dan tanggapi keluhan sebelum menentukan kegiatan lanjut
+- **D.** minta anak mengikuti kesiapan teman lain
 
-## 100. Sulit
+**Kunci: C.** Keadaan tubuh merupakan kriteria terpisah dari tempat dan alat. Guru membutuhkan informasi terkini untuk memberi bantuan.
 
-Hari kemarin anak bermain nyaman pada satu jalur. Hari ini jalurnya tertutup alat. Apa kesimpulan yang sesuai?
+## 100. Sulit — ID 69200
 
-A. kenyamanan kemarin tidak memastikan jalur hari ini siap
-B. alat pasti tidak mengubah ruang
-C. semua jalur tidak boleh dipakai selamanya
-D. jalur pasti aman karena pernah dipakai
+Pada ronde pertama, area diperiksa, alat sesuai dan semua peserta siap. Setelah hujan, guru memindahkan kegiatan. Catatan baru hanya memastikan ruang pengganti telah diperiksa. Apa laporan yang tepat?
 
-**Kunci: A.** Cerita menunjukkan perubahan nyata pada jalur. Penilaian perlu mengikuti kondisi hari ini tanpa menyimpulkan larangan semua jalur selamanya.
+- **A.** ruang baru siap; alat dan keadaan peserta pada lokasi baru tetap perlu dipastikan
+- **B.** seluruh persiapan pasti siap karena catatan ronde awal lengkap
+- **C.** semua kegiatan harus dibatalkan selamanya
+- **D.** ruang baru membuktikan keluhan tidak mungkin muncul
+
+**Kunci: A.** Kesiapan dapat berubah ketika lokasi atau waktu berubah. Pemeriksaan ruang baru belum otomatis menetapkan kesiapan alat dan tubuh peserta.

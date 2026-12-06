@@ -1,0 +1,2461 @@
+{
+  "stage": "328",
+  "folder": "docs/kurikulum/kelas-04-sd/bank-soal/matematika/07-keliling-luas-dan-satuan",
+  "headers": [
+    "mapel",
+    "kelas",
+    "tingkat",
+    "soal",
+    "a",
+    "b",
+    "c",
+    "d",
+    "kunci",
+    "bahasan",
+    "gambar",
+    "kesulitan"
+  ],
+  "source_csv_sha256": "ea00b4f66e26814193cf454e703ff465c4df92569554aa1761e6ed80618e6ef3",
+  "source_files": {
+    "ASAL-BUTIR.json": "28cb53dc57acb45f00b3d39009381bf127cdf2566d9f983459a0a20939eb2083",
+    "SHARED-LANGUAGE-20261204-223.json": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+    "review.json": "6b90158cf5884d31214230dc3947cff2daf02deed4230684f0bcf64798318ac4",
+    "impor.csv.sha256": "f426830660897737e306f8b7eeb3a6b9dd48d404b2b5c5673ac171aaa8648fe7",
+    "README.md": "140da3316b497932f43e6616143d350db0de1f8146822f5bd96ae96e5695121b",
+    "SOAL-DAN-PEMBAHASAN.md": "abe7542b58575f733292e77f81557439ca7b0b833d48f63d0e485738952de382",
+    "import-receipt.json": "0eaf0eacd3dd5ea36e356c29568cfc8bd6667461b2462f3fb731e187bf47c23c",
+    "impor.csv": "ea00b4f66e26814193cf454e703ff465c4df92569554aa1761e6ed80618e6ef3"
+  },
+  "baseline_sha256": "268685d1d6f70f4102da5359e71cc58158a5348d724043fd3128b74143f70e28",
+  "authored_sha256": "4146d2a0d08c8e0a511a51c00e3c86520fe05c5e682d96a0dd22c92a9fc723e4",
+  "questions": 20,
+  "source_row_count": 100,
+  "source_row_ids": [
+    29862,
+    29856,
+    29858,
+    29868,
+    29876,
+    29878,
+    29880,
+    29884,
+    29892,
+    29894,
+    29896,
+    29898,
+    29860,
+    29864,
+    29874,
+    29886,
+    29890,
+    29844,
+    29846,
+    29848,
+    29850,
+    29852,
+    29854,
+    29866,
+    69660,
+    69662,
+    69664,
+    69666,
+    69668,
+    69670,
+    29926,
+    29934,
+    29956,
+    29902,
+    29906,
+    29908,
+    29910,
+    29912,
+    29914,
+    29918,
+    29922,
+    29930,
+    29936,
+    29938,
+    29940,
+    29946,
+    29950,
+    29958,
+    29904,
+    29916,
+    29920,
+    29928,
+    29942,
+    29944,
+    69672,
+    69674,
+    69676,
+    69678,
+    69680,
+    69682,
+    29968,
+    29970,
+    29984,
+    30014,
+    30026,
+    30038,
+    29962,
+    29972,
+    29986,
+    29988,
+    29998,
+    30000,
+    30012,
+    30030,
+    29964,
+    29966,
+    29974,
+    29982,
+    30002,
+    30004,
+    30016,
+    30032,
+    30036,
+    29976,
+    29978,
+    29980,
+    29990,
+    29992,
+    29994,
+    29996,
+    30006,
+    30010,
+    69684,
+    69686,
+    69688,
+    69690,
+    69692,
+    69694,
+    69696,
+    69698
+  ],
+  "prior_reviewed": [
+    {
+      "number": 1,
+      "id": 29862,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "bb3a0b398e783cda2590a69e6eb41627cedef34a086f6912ff8cd4a26252d514"
+    },
+    {
+      "number": 2,
+      "id": 29856,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "8d4a382076b8c393f9f5e1e7fdb5dc1495f3ff178d99a63f1700143216212188"
+    },
+    {
+      "number": 3,
+      "id": 29858,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "07152b3a8f47c88d6b1384bbe6f674bf95513cf133f76614dcab07f2bab226ed"
+    },
+    {
+      "number": 4,
+      "id": 29868,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "91a60906a17ce287a1cb2d95307fa973730e13a740dd6b682a63915204cfc84e"
+    },
+    {
+      "number": 5,
+      "id": 29876,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "0d4cf450e24b179f1bef4036498ccb16b01a37bafa68d2aabce35501523821d3"
+    },
+    {
+      "number": 6,
+      "id": 29878,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "52e20dc9e38efdac2d2f903b772ef1499fb613287855979cfd2cf44dfd6f5c09"
+    },
+    {
+      "number": 7,
+      "id": 29880,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "dc929391a6fcfb65cf6b03e917589a425865a6aff3c35bb93e1e271d3b80cb45"
+    },
+    {
+      "number": 8,
+      "id": 29884,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "76a94da880fde72cdaf1398ea63687c5ef53dbf94201a4e488cc827a054a8f16"
+    },
+    {
+      "number": 9,
+      "id": 29892,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "59b1d7af478fec24da78fd8c05d484a1c48b309b68d583d78f33f4a984eb2535"
+    },
+    {
+      "number": 10,
+      "id": 29894,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "fcdd2e68fbce81da0bd5fc1cb613b90ee31c4f3d9ebf3dfba38d9d8e9f1cd34f"
+    },
+    {
+      "number": 11,
+      "id": 29896,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "8a96a756d92fe1db61c55644cd930d885afe3762d5ae50bdfe2e67fba9aafb41"
+    },
+    {
+      "number": 12,
+      "id": 29898,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "7b5c49dca7f79e3152ce7deea9e237d583aa4c9e2f702964bb808f9cc73ce9f7"
+    },
+    {
+      "number": 13,
+      "id": 29860,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "3e921ebad65441a0704f2e62baf682549a536af51f23b8e02718289b97dffca4"
+    },
+    {
+      "number": 14,
+      "id": 29864,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "d216518e217ecb37c95f50915f3f89296741eb3a9a715bbc77a66b9f372b94dc"
+    },
+    {
+      "number": 15,
+      "id": 29874,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "c074f874ae539d42e91511107def9e4f0fe68e228462380ccef2b98eeaf6cf15"
+    },
+    {
+      "number": 16,
+      "id": 29886,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "48936c5692802d0115db9e4c58bfaf2b0194c0aaccba1596a0e6d30d1c0ebb0d"
+    },
+    {
+      "number": 17,
+      "id": 29890,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "77ca7d35a000e1d5500baefef3791ad357df29ea1331c75bd5c709fd65e0fc76"
+    },
+    {
+      "number": 18,
+      "id": 29844,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "0f9e22af8cf5c15e90971a16932a52be5b2c0ef216aa65ce22a7e2d8af7d429e"
+    },
+    {
+      "number": 19,
+      "id": 29846,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "bee916acae0183ad411ff96fad3d307f47ac1933aef6b4452eb5eebf89c4d560"
+    },
+    {
+      "number": 20,
+      "id": 29848,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "8aacc57f27a5ea0b03b2172b75a277b675c307b4a1cf5d372c055891f485de52"
+    },
+    {
+      "number": 21,
+      "id": 29850,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "b3470c2f7c6bafedfd1c2e242848c48846eba90b58df65db71c5b77b338d17d3"
+    },
+    {
+      "number": 22,
+      "id": 29852,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "bc7c025259c5e34f6407c247534717f51a284789b69a683b930e8ca8770d13f1"
+    },
+    {
+      "number": 23,
+      "id": 29854,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "63899a824c831f84a000769f4af92f9e2a781acbec3ee42d87ccc31918002c35"
+    },
+    {
+      "number": 24,
+      "id": 29866,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "bdce084dc3e2692bf60d7dee7bebc4095d30d7886e9d1e003f0136c51089150d"
+    },
+    {
+      "number": 31,
+      "id": 29926,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "8ec8700785912adc596141697807a97370127af7aa42b0d5e7514f27e58fbe31"
+    },
+    {
+      "number": 32,
+      "id": 29934,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "cdfa1cb16fd0d8ae2db654c5f9d4033357c70be14f9c865cf43debccf3bc26d9"
+    },
+    {
+      "number": 33,
+      "id": 29956,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "6f04b129c8dc810b76ac6458c4486a0c4760f622f04e69604088b8686cbf9b6f"
+    },
+    {
+      "number": 34,
+      "id": 29902,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "2ea448b5deb3de4458104e881332b71321d5f8ac0063a71c13c4c31b2e6e5a6e"
+    },
+    {
+      "number": 35,
+      "id": 29906,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "304e29c4ce31e2998dd8f8b5eb7d0f47a72a67788df06c5fe3f2c2f1ffdbbac9"
+    },
+    {
+      "number": 36,
+      "id": 29908,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "3a2083dc03b1200428facef77ebc7593888a76b10333dfc593958fc6e788f199"
+    },
+    {
+      "number": 37,
+      "id": 29910,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "b3dd46f78d0b2c8002702a73bda4b0f2a8ce81d61631fa58f7fd3f710fdfbe9e"
+    },
+    {
+      "number": 38,
+      "id": 29912,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "e2c2d041bec29b822d2675559223889dd7c6b4df27f2a95f82140f671d1716a7"
+    },
+    {
+      "number": 39,
+      "id": 29914,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "5a51cf58619a7b5138e57894419437c476901e57acbd65c1c03cb292000ed48e"
+    },
+    {
+      "number": 40,
+      "id": 29918,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "cc23cca24524fcc526ab9be0547b03cba13947d74a3204e6ba64042095190ecd"
+    },
+    {
+      "number": 41,
+      "id": 29922,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "be1a70a29f8284d8c5d299494683c24223f07659ac6163ac722310d1b5c2e0d0"
+    },
+    {
+      "number": 42,
+      "id": 29930,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "84af30e42d55ce1e8a7905bc2cad1029bc32f35c28760e996f672d1234d3b565"
+    },
+    {
+      "number": 43,
+      "id": 29936,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "4d2789dbdc7fbf62d901067e1db0e3b04222f47b7135ab3fc6a6683e3d4aa288"
+    },
+    {
+      "number": 44,
+      "id": 29938,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "a739e841201092106b5b2cdd57e708d5fcc0fd7916ab6b5cf62b52d26601b40d"
+    },
+    {
+      "number": 45,
+      "id": 29940,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "ddaf31fb45e44ab4e26441973833118b316b5c02fc65f00df50c541e5c17c516"
+    },
+    {
+      "number": 46,
+      "id": 29946,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "831f08d0503a2cf8bdc8f04250ffc272089b2dedd8d3d9bd59be180fa3e0550b"
+    },
+    {
+      "number": 47,
+      "id": 29950,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "736c1cac8f3dbd7b024e82fe33b9430e6c13acf3c878345da74184187a505a6e"
+    },
+    {
+      "number": 48,
+      "id": 29958,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "cfeac8d65133138286c67142342805c0655b5c806963365701ef0ae2a3127061"
+    },
+    {
+      "number": 49,
+      "id": 29904,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "012110fa8d73ef4f10f007d480ff5c60ac231954a79f1fcf0e5127cc8cc7d8c4"
+    },
+    {
+      "number": 50,
+      "id": 29916,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "7958775d939bebce87152a01cd74fb54a14cfff2824f8609b51bd04b4b333259"
+    },
+    {
+      "number": 51,
+      "id": 29920,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "1590b72273ff0f4d363e357666135c0a94d13dd66f642e9038e71daeb1cc74bd"
+    },
+    {
+      "number": 52,
+      "id": 29928,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "62edf406c5342f34bf402bc1537b3aaa81e5d6b4290b3ade6533345358a74277"
+    },
+    {
+      "number": 53,
+      "id": 29942,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "375012b4bc14ef2f98c1aeb6a8829994c7c6845a121ce5774b24b5ad83cf3d13"
+    },
+    {
+      "number": 54,
+      "id": 29944,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "8e2eda31dd1d24cb322f2023fda371b5811517616ee569e3713a18f3b6dec6ac"
+    },
+    {
+      "number": 61,
+      "id": 29968,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "db38cc718868a49b631c28f387264f6d5eccce74b0725f3e031f31ab37d13728"
+    },
+    {
+      "number": 62,
+      "id": 29970,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "5c3857eae9a780e22af33aba383bcf83ebbe9d7d79e2451c47658ef914a1818b"
+    },
+    {
+      "number": 63,
+      "id": 29984,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "4f9767061bbccceac0d8ff6af0cd440917381ab83c81ea48eb60e4eda4139980"
+    },
+    {
+      "number": 64,
+      "id": 30014,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "832c47f42089c489c036462dd400c9b013c82532867695cf316fcde6db008250"
+    },
+    {
+      "number": 65,
+      "id": 30026,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "135e6d4fb4bf65c13be21d916d20a1a4eca71c3bb1acb4b94f2e65fb58920af9"
+    },
+    {
+      "number": 66,
+      "id": 30038,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "aef3a779aff652a3a213415713b89789f47bf5e1c63bf9092b394248e587de05"
+    },
+    {
+      "number": 67,
+      "id": 29962,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "caaa0bd0f3af4995956028606713b2f73f515f971f1e65686c0efc0b5949082f"
+    },
+    {
+      "number": 68,
+      "id": 29972,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "ba907f2dfbc90fed7a7909f1cce45a74c5ec2fcc0e24a51ee2cd4fe464c1fdb4"
+    },
+    {
+      "number": 69,
+      "id": 29986,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "03048483c8b0e7f1d7d15705445453c922dee46c2ad1d32c8c155e4a38298bcf"
+    },
+    {
+      "number": 70,
+      "id": 29988,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "7dcf15cf8756e3823d317fa9781c429a4a797d027c33a49555510cb7020af012"
+    },
+    {
+      "number": 71,
+      "id": 29998,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "0c504f73eb0ce61b685285f88769ef0d8642c406f9e469d33545fafb47ca67e2"
+    },
+    {
+      "number": 72,
+      "id": 30000,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "73250e67c3a8dcf10e11f4f469d513596507bce1b56bd857668721932011c98e"
+    },
+    {
+      "number": 73,
+      "id": 30012,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "08db4928fb419a1a72025d31a5287b547558ae3a3682f30370a322c6afe95463"
+    },
+    {
+      "number": 74,
+      "id": 30030,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "d60951f12081bd558aee2e3be84c7d6171f0373d998e82ed88e99a9f7e41d2e2"
+    },
+    {
+      "number": 75,
+      "id": 29964,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "b03a28546c1ceb73aa5cfd5e880b4d3af48fd6dc173d9280921e487ce6d4caae"
+    },
+    {
+      "number": 76,
+      "id": 29966,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "86db65cd3963488c6d332b4df3c4cd011e039180e4b57cf1b28babd2d49c247b"
+    },
+    {
+      "number": 77,
+      "id": 29974,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "f2a9f27003131f5d8f56c638d3fe44754afc77eab2c65f051408e98c17614a3f"
+    },
+    {
+      "number": 78,
+      "id": 29982,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "4090a0c526b2f1d89577425f653bc48e3b1461849468cc4fdaafb05b9a3273bd"
+    },
+    {
+      "number": 79,
+      "id": 30002,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "28147868b4b83ea4449d90409c67e9d0817c5b727f1998a19a8ab5c3d03661e8"
+    },
+    {
+      "number": 80,
+      "id": 30004,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "3f49e3331092b7cb272a764faee49104d1493579fa07d97ad3498089fa0b2a84"
+    },
+    {
+      "number": 81,
+      "id": 30016,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "32f10d6d2952992f4576c950bf3136d4a34a3e8d69f9b1b097c2ada4cf68954e"
+    },
+    {
+      "number": 82,
+      "id": 30032,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "71b78b385347ba90445056aeae2c0c44023c4058891afcc41826b57baf9ef571"
+    },
+    {
+      "number": 83,
+      "id": 30036,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "37d2047a6086aa3b09c04250b5e093ca67399572cde653b157068af670d7c6e6"
+    },
+    {
+      "number": 84,
+      "id": 29976,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "b08845bee6aec12830c78f2b1afedb60e122ca7747d0f6a7a4fd17451ae2f462"
+    },
+    {
+      "number": 85,
+      "id": 29978,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "b87ce231959dce5156001f33a38ef39a923847f43a6c13f933b93a7611b70ebd"
+    },
+    {
+      "number": 86,
+      "id": 29980,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "30aa271098401fa7e64053ca3b78c94a57fca2ab84c9b31660d1c178bd8db0cc"
+    },
+    {
+      "number": 87,
+      "id": 29990,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "636dc415ae524d1ff16fb135bca868620b0653c38171a75d0d412ccc026d0878"
+    },
+    {
+      "number": 88,
+      "id": 29992,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "2fbf08370aee2d14e05ed412e12725fb3b32ccedadecbe5b2f0781dd2cb5178d"
+    },
+    {
+      "number": 89,
+      "id": 29994,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "1",
+      "fingerprint": "6594965c495c7836fae75d1cdbf246e58c872eac0b03138ea1f7690f4b08484e"
+    },
+    {
+      "number": 90,
+      "id": 29996,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "882dde3080811c756f09d1c43d65113c653bb571a980e19990ae271170506850"
+    },
+    {
+      "number": 91,
+      "id": 30006,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "c501f9910a18fbb2aa884336aca2a3732109dcaa0142f194f7466d96246f213f"
+    },
+    {
+      "number": 92,
+      "id": 30010,
+      "stage": "223",
+      "plan_sha256": "cb1ee4060696ec0c0b21488ecb67c19d5ddd47ae2e0641616f5b87b2d58a4319",
+      "shared_receipt_sha256": "faa8fde814025810643a934cb015a9878afe596414b6021a004478b3ef057214",
+      "version": "2",
+      "fingerprint": "1d3cd97a53e7a85d5aa5cddea6c4c0cc37f7e087ee704392ffb9bcf83e295d93"
+    }
+  ],
+  "prior_proof_sha256": "d852d36342e5d09fd7dc075a194cf5d531654df3c7569ddd1a11b82221578d62",
+  "entries": [
+    {
+      "id": 69660,
+      "number": 25,
+      "action": "revise",
+      "competency": "Konversi satuan panjang",
+      "old": {
+        "id": "69660",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pita sepanjang 1 m sama dengan ...",
+        "explanation": "Satu meter terdiri atas seratus sentimeter.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "c6c7ec0c664bcf309146ac150448befe764e9e797e7511f5318a02586a56cc8f",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "278634",
+            "question_id": "69660",
+            "option_text": "1 cm",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278636",
+            "question_id": "69660",
+            "option_text": "1.000 cm",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278638",
+            "question_id": "69660",
+            "option_text": "10 cm",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278640",
+            "question_id": "69660",
+            "option_text": "100 cm",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69660",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pita sepanjang satu meter ditempelkan pada penggaris panjang. Tanda ujungnya menunjukkan ... .",
+      "new_options": [
+        "10 cm",
+        "1.000 cm",
+        "1 cm",
+        "100 cm"
+      ],
+      "new_explanation": "Satu meter sama dengan 100 sentimeter.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69662,
+      "number": 26,
+      "action": "revise",
+      "competency": "Memilih satuan keliling",
+      "old": {
+        "id": "69662",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Keliling taman diukur sepanjang tepinya. Satuan yang sesuai ialah ...",
+        "explanation": "Keliling adalah panjang batas, sehingga memakai satuan panjang.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "746f468f15c09843c39cd1b8683f340c155ac261b219129246f6fe8658a49a36",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "278642",
+            "question_id": "69662",
+            "option_text": "meter",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "278644",
+            "question_id": "69662",
+            "option_text": "meter persegi",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278646",
+            "question_id": "69662",
+            "option_text": "kilogram",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278648",
+            "question_id": "69662",
+            "option_text": "liter",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69662",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Rendi ingin menuliskan panjang seluruh tepi lapangan dalam laporan. Satuan mana yang tepat untuk menyatakan keliling?",
+      "new_options": [
+        "meter",
+        "meter persegi",
+        "liter",
+        "kilogram"
+      ],
+      "new_explanation": "Keliling menyatakan panjang batas, sehingga satuannya satuan panjang seperti meter.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69664,
+      "number": 27,
+      "action": "revise",
+      "competency": "Luas dengan petak setengah",
+      "old": {
+        "id": "69664",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat petak persegi satuan disusun tanpa tumpang tindih. Luas gabungannya ialah ...",
+        "explanation": "Luas gabungan merupakan jumlah empat petak yang tidak bertumpuk.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "57f0d7263955b7c93849450ad04800f036cbfaf7a32e09b2208550919d8d63e3",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "278650",
+            "question_id": "69664",
+            "option_text": "2 petak satuan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278652",
+            "question_id": "69664",
+            "option_text": "8 petak satuan",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278654",
+            "question_id": "69664",
+            "option_text": "4 petak satuan",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "278656",
+            "question_id": "69664",
+            "option_text": "16 petak satuan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69664",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Suatu hiasan tepat menutupi tiga petak satuan penuh dan dua potongan yang masing-masing seluas setengah petak satuan. Berapa luas hiasan itu?",
+      "new_options": [
+        "3 petak satuan",
+        "5 petak satuan",
+        "4 petak satuan",
+        "6 petak satuan"
+      ],
+      "new_explanation": "Dua potongan setengah petak membentuk satu petak penuh. Total 3+1=4 petak satuan.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69666,
+      "number": 28,
+      "action": "revise",
+      "competency": "Keliling persegi",
+      "old": {
+        "id": "69666",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sisi bingkai persegi 12 cm. Kelilingnya ialah ...",
+        "explanation": "Keliling persegi adalah empat sisi: 12 + 12 + 12 + 12 = 48 cm.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "a1d7cdb5bfda8f6602fe1c9abb73c1ff561ed660238abc5f5545d512b1452393",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "278658",
+            "question_id": "69666",
+            "option_text": "48 cm",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "278660",
+            "question_id": "69666",
+            "option_text": "24 cm",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278662",
+            "question_id": "69666",
+            "option_text": "144 cm",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278664",
+            "question_id": "69666",
+            "option_text": "36 cm",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69666",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Bingkai persegi mempunyai sisi 12 cm. Berapa panjang hiasan pita yang diperlukan untuk menutup satu kali seluruh tepi luarnya tanpa tumpang tindih?",
+      "new_options": [
+        "48 cm",
+        "24 cm",
+        "36 cm",
+        "144 cm"
+      ],
+      "new_explanation": "Ada empat sisi dengan panjang sama. Keliling 4×12=48 cm.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69668,
+      "number": 29,
+      "action": "revise",
+      "competency": "Luas persegi panjang",
+      "old": {
+        "id": "69668",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Persegi panjang memiliki panjang 9 cm dan lebar 4 cm. Luasnya ialah ...",
+        "explanation": "Sembilan baris berisi empat petak satuan menghasilkan 9 × 4 = 36 cm persegi.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "a9c64444336763439b8ec26a2c8ca0e29df0291ee95606403d9e204bb5c30761",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "278666",
+            "question_id": "69668",
+            "option_text": "18 cm persegi",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278668",
+            "question_id": "69668",
+            "option_text": "13 cm persegi",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278670",
+            "question_id": "69668",
+            "option_text": "36 cm persegi",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "278672",
+            "question_id": "69668",
+            "option_text": "26 cm persegi",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69668",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Lembaran kartu persegi panjang panjangnya 9 cm dan lebarnya 4 cm. Berapa luas kertas?",
+      "new_options": [
+        "13 cm²",
+        "18 cm²",
+        "36 cm²",
+        "26 cm²"
+      ],
+      "new_explanation": "Luas persegi panjang adalah panjang dikali lebar, 9×4=36 cm².",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69670,
+      "number": 30,
+      "action": "revise",
+      "competency": "Konversi satuan campur",
+      "old": {
+        "id": "69670",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Panjang 250 cm ditulis dalam meter dan sentimeter menjadi ...",
+        "explanation": "Dua meter sama dengan 200 cm, sehingga sisa 50 cm.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "98ddeaefab6a2aecded75cb356e6efaea4069e23d1c718110664cb2b002a79ca",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "278674",
+            "question_id": "69670",
+            "option_text": "2 m 5 cm",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278676",
+            "question_id": "69670",
+            "option_text": "2 m 50 cm",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "278678",
+            "question_id": "69670",
+            "option_text": "25 m",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278680",
+            "question_id": "69670",
+            "option_text": "250 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69670",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Panjang garis 275 cm hendak ditulis dalam meter dan sentimeter. Penulisan yang benar ... .",
+      "new_options": [
+        "2 m 7 cm",
+        "2 m 75 cm",
+        "27 m 5 cm",
+        "275 m"
+      ],
+      "new_explanation": "Dua meter sama dengan 200 cm; sisanya 75 cm.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69672,
+      "number": 55,
+      "action": "revise",
+      "competency": "Menentukan sisi dari keliling",
+      "old": {
+        "id": "69672",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Panjang meja 1 m 20 cm. Keliling permukaan persegi panjang itu 360 cm. Berapa lebarnya?",
+        "explanation": "Panjang 120 cm. Setengah keliling 180 cm, sehingga lebar 180 − 120 = 60 cm.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "6fceecabf7459c76b2f45295fc13f13798b08bf0fdd456f6595d7c2adcd86cf8",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "278682",
+            "question_id": "69672",
+            "option_text": "180 cm",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278684",
+            "question_id": "69672",
+            "option_text": "240 cm",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278686",
+            "question_id": "69672",
+            "option_text": "60 cm",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "278688",
+            "question_id": "69672",
+            "option_text": "120 cm",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69672",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Meja berbentuk persegi panjang panjangnya 1 m 20 cm. Pita sepanjang 3 m 60 cm tepat mengelilingi tepinya sekali tanpa sisa. Lebar meja ... .",
+      "new_options": [
+        "120 cm",
+        "180 cm",
+        "60 cm",
+        "240 cm"
+      ],
+      "new_explanation": "Panjang 120 cm, keliling 360 cm. Panjang dan lebar berjumlah 180 cm. Lebar 180−120=60 cm.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69674,
+      "number": 56,
+      "action": "revise",
+      "competency": "Menjumlahkan beberapa satuan",
+      "old": {
+        "id": "69674",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua pita panjangnya 2 m dan 170 cm. Selisihnya ialah ...",
+        "explanation": "Dua meter sama dengan 200 cm. Selisihnya 200 − 170 = 30 cm.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "b0f89545f093f60a89def232c0f2f3ce6c843be5b450fc9e71566f02710b9673",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "278690",
+            "question_id": "69674",
+            "option_text": "168 cm",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278692",
+            "question_id": "69674",
+            "option_text": "30 cm",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "278694",
+            "question_id": "69674",
+            "option_text": "370 cm",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278696",
+            "question_id": "69674",
+            "option_text": "15 cm",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69674",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga potongan untuk tepi poster panjangnya 1 m 5 cm, 45 cm, dan 70 cm. Berapa sentimeter jumlah panjang ketiganya?",
+      "new_options": [
+        "175 cm",
+        "220 cm",
+        "205 cm",
+        "250 cm"
+      ],
+      "new_explanation": "105+45+70=220 cm.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69676,
+      "number": 57,
+      "action": "revise",
+      "competency": "Membandingkan keliling dan luas",
+      "old": {
+        "id": "69676",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Satu persegi sisi 8 cm dan persegi panjang 10 cm × 6 cm memiliki ...",
+        "explanation": "Keduanya berkeliling 32 cm. Luasnya 64 cm persegi dan 60 cm persegi.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "21a96b8695081cf8d59e60c5081ac51298b35bea6d2b6f48c40bce1963f9db8b",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "278698",
+            "question_id": "69676",
+            "option_text": "keliling persegi lebih kecil",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278700",
+            "question_id": "69676",
+            "option_text": "keliling sama tetapi luas berbeda",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "278702",
+            "question_id": "69676",
+            "option_text": "keliling dan luas sama",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278704",
+            "question_id": "69676",
+            "option_text": "luas sama tetapi keliling berbeda",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69676",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Kertas P berbentuk persegi dengan sisi 8 cm. Kertas Q persegi panjang berukuran 10 cm × 6 cm. Berapa selisih luasnya jika keliling kedua kertas sama?",
+      "new_options": [
+        "0 cm²",
+        "4 cm²",
+        "8 cm²",
+        "32 cm²"
+      ],
+      "new_explanation": "Keliling masing-masing 32 cm. Luas P 8×8=64 cm² dan Q 10×6=60 cm², selisih 4 cm².",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69678,
+      "number": 58,
+      "action": "revise",
+      "competency": "Panjang batas dengan bagian terbuka",
+      "old": {
+        "id": "69678",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pagar persegi panjang 18 m × 12 m memiliki pintu selebar 2 m yang tidak dipagari. Panjang pagar yang dipasang ialah ...",
+        "explanation": "Kelilingnya 2 × (18 + 12) = 60 m. Kurangi bagian pintu 2 m menjadi 58 m.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "26b49f927238b17716da44051ed265ce4bcba3fbdf5fe2d3a58b715525580ba5",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "278706",
+            "question_id": "69678",
+            "option_text": "60 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278708",
+            "question_id": "69678",
+            "option_text": "58 m",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "278710",
+            "question_id": "69678",
+            "option_text": "56 m",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278712",
+            "question_id": "69678",
+            "option_text": "216 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69678",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Keliling taman persegi panjang berukuran 16 m × 11 m hendak diberi pagar. Ada dua pintu yang tidak dipagari, masing-masing 2 m dan 3 m. Berapa panjang pagar yang diperlukan?",
+      "new_options": [
+        "54 m",
+        "49 m",
+        "52 m",
+        "44 m"
+      ],
+      "new_explanation": "Keliling 2(16+11)=54 m. Kurangi dua bukaan berjumlah 5 m, tersisa 49 m.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69680,
+      "number": 59,
+      "action": "revise",
+      "competency": "Luas bagian halaman",
+      "old": {
+        "id": "69680",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Petak halaman tersusun 7 baris dengan 8 petak per baris. Sebanyak 6 petak dipakai untuk kolam. Luas sisanya ialah ...",
+        "explanation": "Seluruhnya 7 × 8 = 56 petak. Sisa setelah 6 petak untuk kolam adalah 50.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "05b9b030cca161b398bdb9a63cd905994f4500186cab89bf5c272b730fcb96b3",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "278714",
+            "question_id": "69680",
+            "option_text": "50 petak satuan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "278716",
+            "question_id": "69680",
+            "option_text": "56 petak satuan",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278718",
+            "question_id": "69680",
+            "option_text": "15 petak satuan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278720",
+            "question_id": "69680",
+            "option_text": "62 petak satuan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69680",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Halaman ilustrasi terdiri atas 8 baris, setiap baris 9 petak satuan. Kolam menutupi 2 baris masing-masing 3 petak di dalam halaman. Berapa petak yang tersisa untuk taman?",
+      "new_options": [
+        "66 petak satuan",
+        "63 petak satuan",
+        "70 petak satuan",
+        "72 petak satuan"
+      ],
+      "new_explanation": "Halaman 8×9=72 petak. Kolam 2×3=6 petak. Sisa 66.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69682,
+      "number": 60,
+      "action": "revise",
+      "competency": "Menggabungkan ukuran terpisah",
+      "old": {
+        "id": "69682",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga persegi terpisah masing-masing bersisi 5 cm. Jumlah keliling ketiganya ialah ...",
+        "explanation": "Keliling satu persegi 20 cm. Karena terpisah, jumlah ketiganya 20 + 20 + 20 = 60 cm.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "9ed7828b9781048542bc6681624ce2b4ca8dd9664ffb9316cb2409bb348e0e88",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "278722",
+            "question_id": "69682",
+            "option_text": "30 cm",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278724",
+            "question_id": "69682",
+            "option_text": "60 cm",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "278726",
+            "question_id": "69682",
+            "option_text": "15 cm",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278728",
+            "question_id": "69682",
+            "option_text": "75 cm",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69682",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga bingkai persegi terpisah memiliki panjang sisi 3 cm, 5 cm, dan 7 cm. Berapa jumlah panjang seluruh tepi ketiga bingkai?",
+      "new_options": [
+        "45 cm",
+        "60 cm",
+        "30 cm",
+        "15 cm"
+      ],
+      "new_explanation": "Keliling ketiganya 4×3,4×5,4×7. Jumlah 4(3+5+7)=60 cm.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69684,
+      "number": 93,
+      "action": "revise",
+      "competency": "Optimasi luas dengan batas sisi",
+      "old": {
+        "id": "69684",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Persegi panjang mempunyai sisi bilangan bulat positif dalam sentimeter dan keliling 24 cm. Persegi juga diperbolehkan. Luas terbesarnya ialah ...",
+        "explanation": "Panjang dan lebar berjumlah 12. Pasangan paling seimbang 6 dan 6 memberi luas 36; pasangan lain seperti 5 dan 7 memberi 35.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "770920be31cf88a53258ed2bc87465507655ae2d8efbec0d1cc85944961bdb64",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "278730",
+            "question_id": "69684",
+            "option_text": "48 cm persegi",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278732",
+            "question_id": "69684",
+            "option_text": "24 cm persegi",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278734",
+            "question_id": "69684",
+            "option_text": "35 cm persegi",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278736",
+            "question_id": "69684",
+            "option_text": "36 cm persegi",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69684",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Persegi panjang mempunyai keliling 40 cm dan kedua ukuran sisinya bilangan bulat positif. Salah satu sisi harus kelipatan 3 dan sisi lainnya lebih panjang. Berapa luas terbesar yang memenuhi semua syarat?",
+      "new_options": [
+        "96 cm²",
+        "100 cm²",
+        "91 cm²",
+        "99 cm²"
+      ],
+      "new_explanation": "Jumlah kedua sisi 20 cm. Sisi lebih pendek kelipatan 3 dan kurang dari 10, pilihan 3,6,9; pasangan 3×17=51,6×14=84,9×11=99. Maksimum 99.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69686,
+      "number": 94,
+      "action": "revise",
+      "competency": "Keliling gabungan tiga bentuk",
+      "old": {
+        "id": "69686",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua persegi sisi 6 cm disambung pada satu sisi penuh tanpa tumpang tindih. Keliling bentuk gabungan ialah ...",
+        "explanation": "Gabungannya persegi panjang 12 cm × 6 cm. Keliling 2 × (12 + 6) = 36 cm; sisi sambungan tidak menjadi batas luar.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "ca183148500ec49422713ff9a1f03e458565ca4d091f4f5f04ab4274e1bc608e",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "278738",
+            "question_id": "69686",
+            "option_text": "24 cm",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278740",
+            "question_id": "69686",
+            "option_text": "36 cm",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "278742",
+            "question_id": "69686",
+            "option_text": "48 cm",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278744",
+            "question_id": "69686",
+            "option_text": "72 cm",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69686",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga persegi bersisi 6 cm disusun sebagai huruf L. Persegi pertama berbagi satu sisi penuh dengan persegi kedua dan satu sisi penuh yang berdekatan dengan persegi ketiga. Persegi kedua dan ketiga hanya bertemu pada satu titik. Berapa keliling gabungan?",
+      "new_options": [
+        "60 cm",
+        "48 cm",
+        "72 cm",
+        "36 cm"
+      ],
+      "new_explanation": "Tiga persegi terpisah berkeliling 3×24=72 cm. Dua sisi sambungan panjang 6 cm masing-masing terhitung dua kali pada jumlah itu, jadi 72−2×2×6=48 cm.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69688,
+      "number": 95,
+      "action": "revise",
+      "competency": "Optimasi ukuran persegi dari sisa",
+      "old": {
+        "id": "69688",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pita 2 m dipakai membuat dua bingkai persegi dengan sisi 18 cm dan 22 cm. Berapa sisa pita?",
+        "explanation": "Pita awal 200 cm. Dua kelilingnya 72 cm dan 88 cm, total 160 cm. Sisa 40 cm.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "d9a7c4c2f929c3e71cc0c72f234d7302f306de6e8e2e5ecd630f276f51c10beb",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "278746",
+            "question_id": "69688",
+            "option_text": "160 cm",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278748",
+            "question_id": "69688",
+            "option_text": "20 cm",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278750",
+            "question_id": "69688",
+            "option_text": "40 cm",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "278752",
+            "question_id": "69688",
+            "option_text": "80 cm",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69688",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pita sepanjang 3 m digunakan untuk dua bingkai persegi terpisah dan tepat 12 cm disimpan untuk keperluan lain. Sisi bingkai pertama dua kali sisi bingkai kedua. Kedua bingkai harus memakai pita tersisa seluruhnya. Berapa panjang sisi bingkai yang lebih besar?",
+      "new_options": [
+        "36 cm",
+        "72 cm",
+        "48 cm",
+        "60 cm"
+      ],
+      "new_explanation": "Pita tersedia 288 cm. Misalkan sisi kecil x, besar 2x. Total 4x+8x=12x=288 cm, sehingga x=24 cm. Sisi besar 48 cm.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69690,
+      "number": 96,
+      "action": "revise",
+      "competency": "Optimasi keliling dengan batas",
+      "old": {
+        "id": "69690",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Persegi panjang luas 48 cm persegi memiliki sisi bilangan bulat positif. Jika keliling harus sekecil mungkin, ukurannya ialah ...",
+        "explanation": "Semua pasangan memberi luas 48. Kelilingnya 28,32,38,52 cm; terkecil pada 6 cm dan 8 cm.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "10793054e78606fac8883093bb590aea620793f750afaaa728cb539170470f20",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "278754",
+            "question_id": "69690",
+            "option_text": "6 cm dan 8 cm",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "278756",
+            "question_id": "69690",
+            "option_text": "4 cm dan 12 cm",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278758",
+            "question_id": "69690",
+            "option_text": "2 cm dan 24 cm",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278760",
+            "question_id": "69690",
+            "option_text": "3 cm dan 16 cm",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69690",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Persegi panjang memiliki luas 72 cm². Kedua ukuran sisinya bilangan bulat sentimeter. Lebarnya harus kurang dari 8 cm dan panjangnya lebih dari lebarnya. Berapa keliling terkecil yang mungkin?",
+      "new_options": [
+        "36 cm",
+        "34 cm",
+        "38 cm",
+        "44 cm"
+      ],
+      "new_explanation": "Pasangan faktor dengan sisi pendek kurang dari 8 adalah 1×72, 2×36, 3×24, 4×18, 6×12. Keliling terkecil 2(6+12)=36 cm.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69692,
+      "number": 97,
+      "action": "revise",
+      "competency": "Membandingkan bingkai dan papan",
+      "old": {
+        "id": "69692",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sebuah bingkai persegi dibuat dari pita 1 m. Sisa pita 12 cm. Jika tidak ada bagian bertumpuk, panjang sisi bingkai ialah ...",
+        "explanation": "Pita terpakai 100 − 12 = 88 cm. Empat sisi sama panjang, sehingga tiap sisi 88 ÷ 4 = 22 cm.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "ad31f211fecc68ce0ec77b04e243b881b64067ab43dc05050f68cc6b3a156612",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "278762",
+            "question_id": "69692",
+            "option_text": "28 cm",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278764",
+            "question_id": "69692",
+            "option_text": "25 cm",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278766",
+            "question_id": "69692",
+            "option_text": "44 cm",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278768",
+            "question_id": "69692",
+            "option_text": "22 cm",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69692",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Satu pita 2 m tepat cukup untuk membingkai persegi panjang 30 cm × 20 cm, lalu sebuah persegi yang belum diketahui sisinya. Tidak ada sisa atau tumpang tindih. Berapa selisih luas kedua bentuk?",
+      "new_options": [
+        "0 cm²",
+        "50 cm²",
+        "100 cm²",
+        "25 cm²"
+      ],
+      "new_explanation": "Persegi panjang berkeliling 100 cm, sehingga 100 cm tersisa untuk persegi; sisi 25 cm dan luas 625 cm². Luas persegi panjang 600 cm², selisih 25.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69694,
+      "number": 98,
+      "action": "revise",
+      "competency": "Membandingkan dua cara membagi bangun",
+      "old": {
+        "id": "69694",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Persegi panjang berukuran 12 cm × 8 cm dipotong menjadi dua persegi panjang sama besar sepanjang garis sejajar sisi pendek. Jumlah keliling kedua potongan ialah ...",
+        "explanation": "Potongan berukuran 6 cm × 8 cm. Keliling masing-masing 28 cm, jadi jumlahnya 56 cm. Batas potong dihitung pada kedua potongan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "3b6876887414018fdb0173dc336c3464e06d0d821267718df01f4034bf1872f5",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "278770",
+            "question_id": "69694",
+            "option_text": "80 cm",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278772",
+            "question_id": "69694",
+            "option_text": "48 cm",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278774",
+            "question_id": "69694",
+            "option_text": "56 cm",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "278776",
+            "question_id": "69694",
+            "option_text": "40 cm",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69694",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Kertas persegi panjang 18 cm × 12 cm dibelah menjadi tiga persegi panjang sama besar dengan dua garis potong sejajar. Setiap potongan akan dibingkai terpisah. Jika dua garis potong sejajar sisi pendek, berapa sentimeter lebih sedikit pita yang diperlukan dibanding jika garis potong sejajar sisi panjang?",
+      "new_options": [
+        "12 cm",
+        "36 cm",
+        "24 cm",
+        "48 cm"
+      ],
+      "new_explanation": "Cara pertama tiga 6×12, total keliling 3×36=108. Cara kedua tiga 18×4, total 3×44=132. Selisih 24 cm.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69696,
+      "number": 99,
+      "action": "revise",
+      "competency": "Menentukan susunan dari keliling dan luas",
+      "old": {
+        "id": "69696",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat persegi sisi 3 cm disusun menjadi persegi besar tanpa celah. Jika dipisah, jumlah keliling 48 cm. Keliling saat tersusun ialah ...",
+        "explanation": "Persegi besar bersisi 6 cm sehingga kelilingnya 24 cm. Sisi yang berada di bagian dalam bukan batas luar.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "b73433ad9abe3a70a25e5ba5a10fbb9875dbe386a3305498e2e19a1efa658528",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "278778",
+            "question_id": "69696",
+            "option_text": "24 cm",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "278780",
+            "question_id": "69696",
+            "option_text": "36 cm",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278782",
+            "question_id": "69696",
+            "option_text": "12 cm",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278784",
+            "question_id": "69696",
+            "option_text": "48 cm",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69696",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dua puluh empat ubin persegi bersisi 2 cm disusun menjadi sebuah persegi panjang penuh. Keliling susunan tepat 44 cm. Berapa ubin yang menyentuh batas luar susunan dengan sedikitnya satu sisi penuh?",
+      "new_options": [
+        "18",
+        "16",
+        "20",
+        "22"
+      ],
+      "new_explanation": "Misalkan banyak baris dan kolom a,b. ab=24 dan 4(a+b)=44, sehingga a+b=11. Pasangan faktor yang memenuhi ialah 3 dan 8. Ubin di bagian dalam berjumlah (3−2)(8−2)=6, jadi ubin tepi 24−6=18.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    },
+    {
+      "id": 69698,
+      "number": 100,
+      "action": "revise",
+      "competency": "Memilih pasangan ukuran dari dua kendala",
+      "old": {
+        "id": "69698",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kawat 60 cm akan membentuk persegi panjang bersisi bilangan bulat positif. Lebarnya harus kurang dari panjangnya. Luas terbesar yang mungkin ialah ...",
+        "explanation": "Panjang dan lebar berjumlah 30. Karena harus berbeda, pasangan terdekat 16 dan 14 memberi 224. Pasangan 15 dan 15 tidak memenuhi lebar kurang dari panjang.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/matematika/07-keliling-luas-dan-satuan; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 04:18:46",
+        "updated_at": "2026-11-17 04:18:46",
+        "answer_key": null,
+        "fingerprint": "ea69856c16303137e50fb9b317464cc5a94402d008b3a26c370ffc4a102f1a3e",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "278786",
+            "question_id": "69698",
+            "option_text": "200 cm persegi",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "278788",
+            "question_id": "69698",
+            "option_text": "216 cm persegi",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "278790",
+            "question_id": "69698",
+            "option_text": "225 cm persegi",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "278792",
+            "question_id": "69698",
+            "option_text": "224 cm persegi",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "69698",
+            "subject_id": "1",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "matematika",
+            "subject_name": "Matematika",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pagar sepanjang 48 m tepat mengelilingi taman persegi panjang bersisi bilangan bulat meter. Panjang lebih besar dari lebar, dan luas harus sekurangnya 128 m². Lebar taman juga harus genap. Berapa pilihan ukuran berbeda?",
+      "new_options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "new_explanation": "Panjang+lebar=24. Lebar genap kurang dari 12: 2,4,6,8,10. Luas berturut-turut 44,80,108,128,140. Hanya lebar 8 dan 10 memenuhi, jadi dua.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural area, perimeter, units, mixed sizes, constraints and optimization; original ID and tier preserved."
+    }
+  ],
+  "alias_sources": []
+}

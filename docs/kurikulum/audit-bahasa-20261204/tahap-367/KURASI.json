@@ -1,0 +1,47 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "52a95d197b1830bae619940c463697e001ff29d4eaace3aac35a6e25558423e7",
+  "questions_read": 100,
+  "questions_reauthored": 59,
+  "questions_retained": 41,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "7b101837d85ce891a306d638fdeea31601884f7763c38e7f751bc6e8e0b18b2c",
+  "findings": "Read all100 original prompts, options, keys and explanations. 41 confirmed/59 revised, including all40 difficult previously repeated blocks of four identical intros. Audit this SD5 packet out of class order because cumulative stage366 revealed baseline exact duplicate ID75244 vs78542; rewrite #16 and additional preflight duplicate #3 ID78516 vs101490. Astronomy model and seasons, phases not eclipses, water balances, rainfall scale, climate variability and regional context, evidence and conservation. #69 stored diagram read and used for a new target. No aliases, real dates of events, unsafe sun observation, actual forecast or water quality claims.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      69
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "53c4a421fe94982322e51016d59370775d0e92a90b207a9b6ae8ed6cf9c71bcb",
+    "visual_review": "Original reservoir 100/30/20/15/5 read and native/source pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-05-sd/ipas.md",
+    "source": "Local Fase C annual topic5 and RESEARCH; NASA Earth rotation and seasonal tilt, Moon phases/eclipse geometry, NASA greenhouse causes, BMKG regional seasons, NOAA weather vs climate and USGS water cycle. Approximate model quantities only; no current weather predictions or unsafe observation.",
+    "support_sources": [
+      "https://science.nasa.gov/earth/facts/",
+      "https://science.nasa.gov/moon/moon-phases/",
+      "https://science.nasa.gov/Moon/eclipses/",
+      "https://science.nasa.gov/climate-change/causes/",
+      "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/",
+      "https://www.bmkg.go.id/siaran-pers/hujan-di-musim-kemarau-bmkg-normal-terjadi-bukan-anomali-iklim",
+      "https://www.usgs.gov/water-science-school/water-cycle",
+      "https://www.noaa.gov/explainers/what-s-difference-between-climate-and-weather"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 Earth/weather basics,30 applied astronomy and environment interpretation,40 bounded models, water balance, scale, seasonal geometry and evidence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, no aliases. Earlier collision counterpart addressed without double counting.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

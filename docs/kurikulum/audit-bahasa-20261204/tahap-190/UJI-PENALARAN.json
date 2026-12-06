@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "e123811c0d6b5ed230aaa749b3155dc37b104c4cf2ce31ceac9b0dcf36c44c25",
+  "scope": "Independent reasoning for all forty difficult items; editorial not empirical calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 61562,
+      "key": "B",
+      "answer": "A-D dan B-C",
+      "reason": "Different both trace count and displacement only A-D and B-C."
+    },
+    {
+      "number": 62,
+      "id": 61564,
+      "key": "D",
+      "answer": "Nada tinggi sama banyak; P memiliki dua nada rendah lebih banyak.",
+      "reason": "Correction gives P 5/5 vs Q 5/3."
+    },
+    {
+      "number": 63,
+      "id": 61566,
+      "key": "B",
+      "answer": "Nada naik lalu turun; keras bunyi tetap pelan.",
+      "reason": "Labels low-high-low, all soft."
+    },
+    {
+      "number": 64,
+      "id": 61568,
+      "key": "C",
+      "answer": "P dan Q",
+      "reason": "Both soft, high vs low; other pairs share inappropriate property."
+    },
+    {
+      "number": 65,
+      "id": 61570,
+      "key": "C",
+      "answer": "6 dan 2",
+      "reason": "Printed sets union six intersection two."
+    },
+    {
+      "number": 66,
+      "id": 61572,
+      "key": "A",
+      "answer": "A ketiga, D terendah",
+      "reason": "Unique high-low order E C A B D."
+    },
+    {
+      "number": 67,
+      "id": 61574,
+      "key": "D",
+      "answer": "P dan R masuk kategori tinggi; keras R belum dapat dibandingkan dengan Q.",
+      "reason": "P/R high category; R loudness unknown."
+    },
+    {
+      "number": 68,
+      "id": 61576,
+      "key": "A",
+      "answer": "A rendah, B menengah, C tinggi.",
+      "reason": "Rank constraints and all prior labels wrong."
+    },
+    {
+      "number": 69,
+      "id": 61578,
+      "key": "D",
+      "answer": "3",
+      "reason": "Nine with either description; three neither."
+    },
+    {
+      "number": 70,
+      "id": 61580,
+      "key": "D",
+      "answer": "R tinggi keras, S rendah keras.",
+      "reason": "P/Q use both soft combinations; R/S must loud."
+    },
+    {
+      "number": 71,
+      "id": 61582,
+      "key": "A",
+      "answer": "P–R–Q atau Q–P–R",
+      "reason": "Enumerated all six orders, exactly two comparisons true."
+    },
+    {
+      "number": 72,
+      "id": 61584,
+      "key": "D",
+      "answer": "nada tinggi pelan dan nada rendah singkat",
+      "reason": "High soft disproves first universal; low short disproves second."
+    },
+    {
+      "number": 73,
+      "id": 61586,
+      "key": "B",
+      "answer": "3",
+      "reason": "Three extra stars beyond six base stars."
+    },
+    {
+      "number": 74,
+      "id": 61588,
+      "key": "C",
+      "answer": "5 dan 7",
+      "reason": "Triple pattern gives 6/6 then switch one filled to empty."
+    },
+    {
+      "number": 75,
+      "id": 61590,
+      "key": "A",
+      "answer": "3",
+      "reason": "Four high-low soft pairs minus P-Q."
+    },
+    {
+      "number": 76,
+      "id": 61592,
+      "key": "C",
+      "answer": "P dan Q sama-sama berlabel keras; tinggi nada Q belum diketahui.",
+      "reason": "Same loudness category; Q pitch not stated."
+    },
+    {
+      "number": 77,
+      "id": 61594,
+      "key": "A",
+      "answer": "Kotak 6.",
+      "reason": "Only sixth printed symbols both hollow."
+    },
+    {
+      "number": 78,
+      "id": 61596,
+      "key": "A",
+      "answer": "R-Q-S-P",
+      "reason": "Unique strict ascending sequence."
+    },
+    {
+      "number": 79,
+      "id": 61598,
+      "key": "B",
+      "answer": "Keduanya rendah atau keduanya menengah.",
+      "reason": "Q/R identical below high P; either low or middle."
+    },
+    {
+      "number": 80,
+      "id": 61600,
+      "key": "B",
+      "answer": "A dan B",
+      "reason": "Both high category; A soft B loud."
+    },
+    {
+      "number": 81,
+      "id": 61602,
+      "key": "C",
+      "answer": "6 dan 2",
+      "reason": "Intersection three; union six; neither two."
+    },
+    {
+      "number": 82,
+      "id": 61604,
+      "key": "C",
+      "answer": "2",
+      "reason": "Three-cycle label correction requires exactly two swaps."
+    },
+    {
+      "number": 83,
+      "id": 61606,
+      "key": "D",
+      "answer": "Menengah atau tinggi.",
+      "reason": "P middle, Q below middle low; R above Q."
+    },
+    {
+      "number": 84,
+      "id": 61608,
+      "key": "B",
+      "answer": "rendah dan pelan",
+      "reason": "A high, B middle, C low; C soft explicitly."
+    },
+    {
+      "number": 85,
+      "id": 61610,
+      "key": "B",
+      "answer": "20",
+      "reason": "Printed icon count 12+8."
+    },
+    {
+      "number": 86,
+      "id": 61612,
+      "key": "C",
+      "answer": "Kedua label benar.",
+      "reason": "B/D eight waves; A/C differ displacement."
+    },
+    {
+      "number": 87,
+      "id": 61614,
+      "key": "C",
+      "answer": "Total menjadi sepuluh; yang menengah seharusnya dua.",
+      "reason": "Nine total minus seven assigned gives two."
+    },
+    {
+      "number": 88,
+      "id": 61616,
+      "key": "D",
+      "answer": "Q dan R",
+      "reason": "Only pair covers pitch, loudness, duration."
+    },
+    {
+      "number": 89,
+      "id": 61618,
+      "key": "B",
+      "answer": "2, 3, atau 4",
+      "reason": "All four offsets of repeated printed symbol pattern."
+    },
+    {
+      "number": 90,
+      "id": 61620,
+      "key": "A",
+      "answer": "Jumlah nada sama tidak berarti semua tinggi nadanya sama.",
+      "reason": "Five symbols each; category composition differs."
+    },
+    {
+      "number": 91,
+      "id": 61622,
+      "key": "A",
+      "answer": "P-Q, lalu Q-R",
+      "reason": "P/Q both high differing volume category; Q/R both soft differing pitch category."
+    },
+    {
+      "number": 92,
+      "id": 61624,
+      "key": "C",
+      "answer": "2",
+      "reason": "RR at positions 2-3 or 3-4 only."
+    },
+    {
+      "number": 93,
+      "id": 61626,
+      "key": "C",
+      "answer": "ketiga catatan tidak dapat semuanya benar; satu urutan tidak bisa terus lebih tinggi lalu kembali ke awal",
+      "reason": "Strict cycle is impossible."
+    },
+    {
+      "number": 94,
+      "id": 61628,
+      "key": "D",
+      "answer": "6, 1, 5",
+      "reason": "Reassign two middle to high, one high to low."
+    },
+    {
+      "number": 95,
+      "id": 61630,
+      "key": "B",
+      "answer": "2 ● dan 2 ○",
+      "reason": "Unique offset after five symbols with four filled; next four 0110."
+    },
+    {
+      "number": 96,
+      "id": 61632,
+      "key": "D",
+      "answer": "5 pasangan",
+      "reason": "Six pairs minus equal high pair."
+    },
+    {
+      "number": 97,
+      "id": 61634,
+      "key": "A",
+      "answer": "2",
+      "reason": "If all three labeled groups overlap, union three; two neither."
+    },
+    {
+      "number": 98,
+      "id": 61636,
+      "key": "C",
+      "answer": "D, yaitu keras-lemah bunyi.",
+      "reason": "A/B/C match vibration/pitch/duration, only loudness heading missing."
+    },
+    {
+      "number": 99,
+      "id": 61638,
+      "key": "C",
+      "answer": "P rendah, Q menengah, R tinggi",
+      "reason": "Only assignment under Q not high and P lower."
+    },
+    {
+      "number": 100,
+      "id": 61640,
+      "key": "A",
+      "answer": "Keras-lemah pada D menjadi keras.",
+      "reason": "Three used combinations leave high-loud; D currently high-soft, one correction."
+    }
+  ]
+}

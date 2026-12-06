@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "4534498202d8da87d2bf06e6a78c88308b7a6d2299d50540d94a934a985f0e80",
+  "scope": "Independent reasoning and bounded exhaustive enumeration for all forty difficult items; educational coupon models, not empirical calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 63762,
+      "key": "A",
+      "answer": "Dua paket pensil, satu pensil satuan, dan dua penghapus.",
+      "reason": "Exhaustive feasible counts unique under five pencils, two erasers and cost≤14."
+    },
+    {
+      "number": 62,
+      "id": 63764,
+      "key": "B",
+      "answer": "Ayu 1 kupon; penitip 2 kupon.",
+      "reason": "Keep ownership distinct; personal1, entrusted remainder2."
+    },
+    {
+      "number": 63,
+      "id": 63766,
+      "key": "B",
+      "answer": "Dua paket B, biaya 10 kupon.",
+      "reason": "Six cards A3 packages + one fee11, B2 packages10."
+    },
+    {
+      "number": 64,
+      "id": 63768,
+      "key": "A",
+      "answer": "3 kupon.",
+      "reason": "Return full price and purchase replacement, net paid map+glue nine."
+    },
+    {
+      "number": 65,
+      "id": 63770,
+      "key": "B",
+      "answer": "Voucher X, membayar total 5 kupon.",
+      "reason": "Y threshold not met; X reduces two."
+    },
+    {
+      "number": 66,
+      "id": 63772,
+      "key": "C",
+      "answer": "Apakah harga satu paket B kurang dari 8 kupon?",
+      "reason": "Strict cheaper comparison versus two A priced eight."
+    },
+    {
+      "number": 67,
+      "id": 63774,
+      "key": "A",
+      "answer": "5 kupon.",
+      "reason": "Solve unit values pencil2/eraser3, sum5."
+    },
+    {
+      "number": 68,
+      "id": 63776,
+      "key": "D",
+      "answer": "3 merah dan 1 biru.",
+      "reason": "Four current payment with four future-eligible blue remaining only (3,1)."
+    },
+    {
+      "number": 69,
+      "id": 63778,
+      "key": "D",
+      "answer": "Butuh 1 pita: satuan 2 lebih murah; butuh 3 pita: paket 5 lebih murah daripada tiga satuan 6.",
+      "reason": "One-item counterexample and three-item beneficial package."
+    },
+    {
+      "number": 70,
+      "id": 63780,
+      "key": "A",
+      "answer": "Harga map menjadi 5; buku tetap 6.",
+      "reason": "Verified total and difference, one correction only."
+    },
+    {
+      "number": 71,
+      "id": 63782,
+      "key": "A",
+      "answer": "Kebutuhan bisa terpenuhi dengan dua A dan lem, tetapi tidak ada sisa 1 kupon.",
+      "reason": "Four sheets via 2 A and glue exactly spend7."
+    },
+    {
+      "number": 72,
+      "id": 63784,
+      "key": "D",
+      "answer": "Dua paket kecil dan satu satuan; satu paket besar dan dua satuan.",
+      "reason": "Full enumeration proves precisely two minima at twelve; original incomplete proof corrected."
+    },
+    {
+      "number": 73,
+      "id": 63786,
+      "key": "C",
+      "answer": "Sebelas kupon cukup, tetapi sisanya bisa 0 atau 1.",
+      "reason": "Unknown integer book price5 or6; both affordable."
+    },
+    {
+      "number": 74,
+      "id": 63788,
+      "key": "D",
+      "answer": "7 kupon",
+      "reason": "Initial exactly12, change2, refund5 gives7."
+    },
+    {
+      "number": 75,
+      "id": 63790,
+      "key": "D",
+      "answer": "Sore hari keempat.",
+      "reason": "After obligations first balance≥8 on fourth simulated day."
+    },
+    {
+      "number": 76,
+      "id": 63792,
+      "key": "D",
+      "answer": "Belum, semua empat kotak mungkin berisi satu warna saja.",
+      "reason": "Four unlabeled boxes could all M or all B; total not color guarantee."
+    },
+    {
+      "number": 77,
+      "id": 63794,
+      "key": "C",
+      "answer": "Jumlah kupon turun enam, tetapi harga map belum dapat ditentukan.",
+      "reason": "Balance change alone not distinct price if other events unrecorded."
+    },
+    {
+      "number": 78,
+      "id": 63796,
+      "key": "C",
+      "answer": "Meminta persetujuan Tono tentang pembagian biaya dan barang paket, lalu memastikan persetujuan itu diberikan.",
+      "reason": "Permission for single purchase does not cover joint package or forced repayment."
+    },
+    {
+      "number": 79,
+      "id": 63798,
+      "key": "C",
+      "answer": "Satu kartu 5 dan dua kartu 2, sebanyak 3 kartu.",
+      "reason": "Unique exact combination, three cards minimum."
+    },
+    {
+      "number": 80,
+      "id": 63800,
+      "key": "D",
+      "answer": "6 pensil.",
+      "reason": "Eleven remain; stock one package; max6 with one package and four singles."
+    },
+    {
+      "number": 81,
+      "id": 63802,
+      "key": "D",
+      "answer": "Total 9 kupon cukup untuk harga paket, tetapi pembelian belum dapat dilakukan dengan pembagian rata yang disepakati.",
+      "reason": "Total affordable, equal shares4 each not feasible for Bimo."
+    },
+    {
+      "number": 82,
+      "id": 63804,
+      "key": "B",
+      "answer": "Satu paket B, biaya 5 kupon.",
+      "reason": "Four cards with at least two white; cheapest B1."
+    },
+    {
+      "number": 83,
+      "id": 63806,
+      "key": "A",
+      "answer": "Empat pita satuan, biaya 8 kupon.",
+      "reason": "After unit discount, exhaustive best four units cost8."
+    },
+    {
+      "number": 84,
+      "id": 63808,
+      "key": "C",
+      "answer": "Total B dapat lebih rendah, sama, atau lebih tinggi daripada A.",
+      "reason": "Total B5/6/7 vs A6."
+    },
+    {
+      "number": 85,
+      "id": 63810,
+      "key": "B",
+      "answer": "Dua paket B, 6 kartu, biaya 10 kupon, tanpa sisa.",
+      "reason": "Min cost10, tie-break minimum excess0, unique two B."
+    },
+    {
+      "number": 86,
+      "id": 63812,
+      "key": "C",
+      "answer": "Pengeluaran terendah tercatat pada R, tetapi belum terbukti cara R paling hemat untuk kebutuhan yang sama.",
+      "reason": "R5 smallest absolute expense; unknown quantities/needs."
+    },
+    {
+      "number": 87,
+      "id": 63814,
+      "key": "C",
+      "answer": "Satuan 8 kupon lebih rendah daripada paket beserta syaratnya 10.",
+      "reason": "Mandatory extra map included."
+    },
+    {
+      "number": 88,
+      "id": 63816,
+      "key": "C",
+      "answer": "Pita saja atau stiker saja, tetapi tidak keduanya.",
+      "reason": "Worst paper price6 leaves4, both items5 violates budget."
+    },
+    {
+      "number": 89,
+      "id": 63818,
+      "key": "B",
+      "answer": "X maupun Y, karena masing-masing mengurangi total 14 menjadi 12.",
+      "reason": "Both eligible vouchers reduce total two."
+    },
+    {
+      "number": 90,
+      "id": 63820,
+      "key": "B",
+      "answer": "Sekarang satu kartu 5 dan satu kartu 2; nanti dua kartu sisanya.",
+      "reason": "Each group exactly seven, both paid."
+    },
+    {
+      "number": 91,
+      "id": 63822,
+      "key": "A",
+      "answer": "11 kupon.",
+      "reason": "Two red still needed5; two blue6; color counts not interchangeable."
+    },
+    {
+      "number": 92,
+      "id": 63824,
+      "key": "C",
+      "answer": "9 kupon.",
+      "reason": "Book before coupon6; subsequent glue3; minimum9."
+    },
+    {
+      "number": 93,
+      "id": 63826,
+      "key": "C",
+      "answer": "Satu A dan satu B, biaya 5 kupon.",
+      "reason": "Existing pencil leaves one pencil and one eraser, single A cheaper."
+    },
+    {
+      "number": 94,
+      "id": 63828,
+      "key": "A",
+      "answer": "Buku 5 kupon dan map 4 kupon.",
+      "reason": "Unique strict ordering with sum12, pencil3."
+    },
+    {
+      "number": 95,
+      "id": 63830,
+      "key": "A",
+      "answer": "Tiga B: 6 kartu dengan biaya 9 kupon.",
+      "reason": "At most one A available; cheapest three B."
+    },
+    {
+      "number": 96,
+      "id": 63832,
+      "key": "A",
+      "answer": "Pita dapat dibeli dengan sisa 1; map tidak memenuhi syarat.",
+      "reason": "Five personal remaining; four-cost ribbon leaves one."
+    },
+    {
+      "number": 97,
+      "id": 63834,
+      "key": "C",
+      "answer": "Satu paket tiga dan satu paket dua, biaya 10; dana kurang 1.",
+      "reason": "New minimum10 versus funds9."
+    },
+    {
+      "number": 98,
+      "id": 63836,
+      "key": "C",
+      "answer": "9 kupon.",
+      "reason": "Simulated all initial integer balances; deposit returned after each; nine required."
+    },
+    {
+      "number": 99,
+      "id": 63838,
+      "key": "C",
+      "answer": "Kartu dan map.",
+      "reason": "Unique two different types at net8."
+    },
+    {
+      "number": 100,
+      "id": 63840,
+      "key": "B",
+      "answer": "Satu Q dan satu R, biaya 10 kupon.",
+      "reason": "Among listed options, valid pair Q-R cost10 is least."
+    }
+  ]
+}

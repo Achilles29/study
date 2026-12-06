@@ -1,0 +1,856 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 46,
+  "plan_sha256": "79ea43f2570cfd9c2c9eb2fa3e5681090448a483117543f47fa759cc28b502cf",
+  "scope": "100 individually reasoned food-web and ecosystem questions,58 revised/42 retained; abstract graphs, coverage, measurement, observations, energy-accounting and evidence; no real organism manipulation.",
+  "records": [
+    {
+      "number": 1,
+      "id": 74980,
+      "answer": "produsen",
+      "key": "B",
+      "reason": "Tumbuhan hijau disebut produsen karena membentuk bahan makanan menggunakan cahaya, bukan menciptakan energi baru.",
+      "action": "retain"
+    },
+    {
+      "number": 2,
+      "id": 74982,
+      "answer": "Belalang memakan rumput.",
+      "key": "A",
+      "reason": "Panah rumput menuju belalang menunjukkan rumput sebagai bahan makanan bagi belalang.",
+      "action": "revise"
+    },
+    {
+      "number": 3,
+      "id": 74984,
+      "answer": "konsumen tumbuhan",
+      "key": "A",
+      "reason": "Hewan pemakan tumbuhan adalah konsumen tumbuhan dalam hubungan yang ditunjukkan.",
+      "action": "retain"
+    },
+    {
+      "number": 4,
+      "id": 74986,
+      "answer": "jejaring dengan beberapa panah menuju pemakan itu",
+      "key": "C",
+      "reason": "Jejaring dapat memperlihatkan beberapa jalur makanan menuju konsumen yang sama.",
+      "action": "retain"
+    },
+    {
+      "number": 5,
+      "id": 74988,
+      "answer": "unsur hara dapat kembali tersedia dalam lingkungan",
+      "key": "C",
+      "reason": "Penguraian sisa organisme membantu unsur hara kembali tersedia; energi tidak diciptakan.",
+      "action": "retain"
+    },
+    {
+      "number": 6,
+      "id": 74990,
+      "answer": "ulat",
+      "key": "C",
+      "reason": "Ulat memperoleh energi makanan yang tersimpan pada daun ketika daun dimakan.",
+      "action": "retain"
+    },
+    {
+      "number": 7,
+      "id": 74992,
+      "answer": "bagan memang model sederhana yang terbatas",
+      "key": "C",
+      "reason": "Model yang terbatas tidak menggambarkan semua hubungan makan; ketiadaan garis bukan bukti mutlak.",
+      "action": "retain"
+    },
+    {
+      "number": 8,
+      "id": 74994,
+      "answer": "Tikus",
+      "key": "C",
+      "reason": "Pada rantai tersebut ular memakan tikus. Padi merupakan sumber bagi tikus, bukan makanan langsung ular pada bagan.",
+      "action": "revise"
+    },
+    {
+      "number": 9,
+      "id": 74996,
+      "answer": "sumber energi cahaya bagi tumbuhan",
+      "key": "A",
+      "reason": "Matahari adalah sumber energi cahaya bagi produsen, bukan konsumen atau pengurai.",
+      "action": "retain"
+    },
+    {
+      "number": 10,
+      "id": 74998,
+      "answer": "bahan dapat mengalami perubahan melalui proses penguraian",
+      "key": "B",
+      "reason": "Penguraian mengubah bahan organik dan tidak membuat seluruh materi hilang tanpa jejak.",
+      "action": "retain"
+    },
+    {
+      "number": 11,
+      "id": 75000,
+      "answer": "Ulat",
+      "key": "C",
+      "reason": "Panah yang masuk ke burung berasal dari ulat. Daun menjadi sumber tidak langsung melalui ulat.",
+      "action": "revise"
+    },
+    {
+      "number": 12,
+      "id": 75002,
+      "answer": "dua panah keluar dari tumbuhan menuju pemakan berbeda",
+      "key": "D",
+      "reason": "Dua jalur berbagi produsen dapat digambar sebagai dua panah keluar menuju konsumen berbeda.",
+      "action": "retain"
+    },
+    {
+      "number": 13,
+      "id": 75004,
+      "answer": "pengamatan terverifikasi pada waktu dan tempat itu",
+      "key": "D",
+      "reason": "Keberadaan pada hari dan lokasi tertentu didukung oleh pengamatan terverifikasi yang relevan.",
+      "action": "retain"
+    },
+    {
+      "number": 14,
+      "id": 75006,
+      "answer": "memperoleh bahan makanan dari organisme lain",
+      "key": "C",
+      "reason": "Konsumen mendapat makanan dari organisme lain; peran tidak ditentukan ukuran atau kemampuan bergerak.",
+      "action": "retain"
+    },
+    {
+      "number": 15,
+      "id": 75008,
+      "answer": "hubungan yang digambar tidak salah dibaca",
+      "key": "A",
+      "reason": "Legenda menyatakan arti arah panah agar hubungan dapat dibaca sesuai model.",
+      "action": "retain"
+    },
+    {
+      "number": 16,
+      "id": 75010,
+      "answer": "sisa bahan organik tersebut",
+      "key": "B",
+      "reason": "Jamur pengurai pada kayu memperoleh bahan dari sisa organik; contoh bukan klaim seluruh jamur sama.",
+      "action": "retain"
+    },
+    {
+      "number": 17,
+      "id": 75012,
+      "answer": "Apakah tumbuhan makanan lainnya masih tersedia dan apa kebutuhan hewan itu.",
+      "key": "A",
+      "reason": "Dampak perubahan satu sumber bergantung pada kebutuhan dan alternatif sumber makanan, bukan langsung menentukan jumlah populasi.",
+      "action": "revise"
+    },
+    {
+      "number": 18,
+      "id": 75014,
+      "answer": "hubungan makanan serta aliran energi yang dimodelkan",
+      "key": "C",
+      "reason": "Rantai dan jejaring memodelkan hubungan makanan dan aliran energi, bukan data lain.",
+      "action": "retain"
+    },
+    {
+      "number": 19,
+      "id": 75016,
+      "answer": "Tidak, karena gambar tidak menunjukkan skala ukuran nyata.",
+      "key": "B",
+      "reason": "Ukuran simbol pada poster dapat disesuaikan untuk keterbacaan. Ukuran nyata memerlukan skala atau pengukuran yang jelas.",
+      "action": "revise"
+    },
+    {
+      "number": 20,
+      "id": 75018,
+      "answer": "omnivor dalam hubungan makan itu",
+      "key": "C",
+      "reason": "Omnivor memperoleh makanan dari tumbuhan dan hewan dalam hubungan yang dipelajari.",
+      "action": "retain"
+    },
+    {
+      "number": 21,
+      "id": 75020,
+      "answer": "tidak terlihat pada pengamatan itu",
+      "key": "C",
+      "reason": "Tidak terlihat selama pengamatan belum membuktikan organisme tidak ada atau punah.",
+      "action": "retain"
+    },
+    {
+      "number": 22,
+      "id": 75022,
+      "answer": "Satu sumber makanan yang sama, yaitu biji rumput.",
+      "key": "B",
+      "reason": "Kedua panah berawal dari biji rumput, sehingga itu sumber bersama pada model. Hubungan lain belum ditentukan.",
+      "action": "revise",
+      "bounded_model": "{'G'}"
+    },
+    {
+      "number": 23,
+      "id": 75024,
+      "answer": "Poster menggambarkan beberapa hubungan, bukan inventaris seluruh makhluk hidup.",
+      "key": "C",
+      "reason": "Jejaring sederhana memilih hubungan untuk tujuan belajar. Ketiadaan organisme pada poster belum membuktikan tidak ada di kebun.",
+      "action": "revise"
+    },
+    {
+      "number": 24,
+      "id": 75026,
+      "answer": "gunakan pengamatan tidak mengganggu atau data dari guru",
+      "key": "D",
+      "reason": "Data guru atau pengamatan tidak mengganggu dapat digunakan tanpa menangkap atau memaksa hewan.",
+      "action": "retain"
+    },
+    {
+      "number": 25,
+      "id": 75028,
+      "answer": "tidak tepat; daur bahan dan aliran energi perlu dibedakan",
+      "key": "D",
+      "reason": "Bahan dapat berdaur, energi mengalir dan sebagian berpindah sebagai panas, tidak kembali memberi tenaga matahari.",
+      "action": "retain"
+    },
+    {
+      "number": 26,
+      "id": 75030,
+      "answer": "Burung",
+      "key": "B",
+      "reason": "Ulat memakan daun secara langsung. Burung memakan ulat, sehingga energi dari daun dapat sampai kepadanya melalui ulat.",
+      "action": "revise",
+      "bounded_model": "['DUB']"
+    },
+    {
+      "number": 27,
+      "id": 75032,
+      "answer": "hubungannya digabung dengan rantai lain yang berbagi anggota",
+      "key": "C",
+      "reason": "Rantai dengan anggota bersama dapat digabungkan sebagai bagian jejaring makanan.",
+      "action": "retain"
+    },
+    {
+      "number": 28,
+      "id": 75034,
+      "answer": "Ada lima hubungan makan yang digambarkan.",
+      "key": "A",
+      "reason": "Dalam jejaring dengan legenda makanan menuju pemakan, satu panah menunjukkan satu hubungan yang dimodelkan, bukan jumlah individu.",
+      "action": "revise",
+      "bounded_model": "5"
+    },
+    {
+      "number": 29,
+      "id": 75036,
+      "answer": "Waktu setiap pengamatan",
+      "key": "D",
+      "reason": "Waktu memengaruhi penafsiran perbandingan pengamatan. Label waktu membantu membedakan pagi dan sore.",
+      "action": "revise"
+    },
+    {
+      "number": 30,
+      "id": 75038,
+      "answer": "habitat menyediakan sumber daya dan hubungan yang dibutuhkan organisme",
+      "key": "D",
+      "reason": "Habitat menyediakan makanan, perlindungan dan kondisi yang dibutuhkan organisme, tidak identik semua jenis.",
+      "action": "retain"
+    },
+    {
+      "number": 31,
+      "id": 75040,
+      "answer": "B saja",
+      "key": "A",
+      "reason": "B menerima dua panah langsung, dari P dan Q. A hanya menerima P, sedangkan C menerima A/B, bukan produsen langsung.",
+      "action": "revise",
+      "bounded_model": "['B']"
+    },
+    {
+      "number": 32,
+      "id": 75042,
+      "answer": "2 jalur",
+      "key": "C",
+      "reason": "Jalur yang tersedia ialah P-A-C dan Q-B-C. Banyak jalan yang dimodelkan berbeda dari banyak individu C.",
+      "action": "revise",
+      "bounded_model": "['PAC', 'QBC']"
+    },
+    {
+      "number": 33,
+      "id": 75044,
+      "answer": "C kini juga mempunyai sumber langsung A",
+      "key": "B",
+      "reason": "Penambahan panah A-C memperlihatkan sumber langsung baru untuk C, tanpa menghapus panah lama.",
+      "action": "retain"
+    },
+    {
+      "number": 34,
+      "id": 75046,
+      "answer": "tidak mengikuti; kebutuhan dan faktor lain dapat berbeda",
+      "key": "C",
+      "reason": "Kesamaan satu makanan tidak menetapkan kesamaan ukuran populasi karena kondisi lain dapat berbeda.",
+      "action": "retain"
+    },
+    {
+      "number": 35,
+      "id": 75048,
+      "answer": "Pada bagan, katak memakan belalang, bukan kebalikannya.",
+      "key": "B",
+      "reason": "Panah belalang menuju katak berarti belalang menjadi makanan katak. Arah harus mengikuti legenda.",
+      "action": "revise"
+    },
+    {
+      "number": 36,
+      "id": 75050,
+      "answer": "A masih punya Q pada bagan, tetapi jumlah atau kelangsungan nyata belum pasti",
+      "key": "B",
+      "reason": "Q masih menjadi sumber A dalam diagram ketika P tak tersedia; kehidupan nyata belum pasti.",
+      "action": "retain"
+    },
+    {
+      "number": 37,
+      "id": 75052,
+      "answer": "belum menetapkan satu penyebab karena kondisi pengamatan ikut berbeda",
+      "key": "B",
+      "reason": "Jumlah penampakan delapan dan empat tercatat, tetapi cuaca/waktu ikut berbeda, penyebab belum pasti.",
+      "action": "retain"
+    },
+    {
+      "number": 38,
+      "id": 75054,
+      "answer": "C memiliki satu sumber yang masih ditampilkan, yaitu B.",
+      "key": "C",
+      "reason": "Penghapusan satu relasi tidak sama dengan penghapusan organisme. Hubungan B→C masih ada dalam model.",
+      "action": "revise",
+      "bounded_model": "{'B'}"
+    },
+    {
+      "number": 39,
+      "id": 75056,
+      "answer": "belum tercatat dalam pengamatan itu",
+      "key": "A",
+      "reason": "Kolom kosong pada catatan apa yang terlihat menunjukkan belum tercatat, bukan pasti tak pernah dimakan.",
+      "action": "retain"
+    },
+    {
+      "number": 40,
+      "id": 75058,
+      "answer": "B",
+      "key": "C",
+      "reason": "A hanya menerima P, B menerima P dan Q, C hanya Q. Jadi B memiliki dua sumber langsung, paling banyak dalam model.",
+      "action": "revise",
+      "bounded_model": "['B']"
+    },
+    {
+      "number": 41,
+      "id": 75060,
+      "answer": "memanfaatkan energi cahaya untuk membuat bahan makanan",
+      "key": "D",
+      "reason": "Produsen memanfaatkan energi cahaya untuk membuat bahan makanan, bukan menciptakan energi dari ketiadaan.",
+      "action": "retain"
+    },
+    {
+      "number": 42,
+      "id": 75062,
+      "answer": "1",
+      "key": "D",
+      "reason": "Kedua rantai memakai rumput sebagai produsen yang sama. Pengulangan nama dalam jalur tidak menambah jenis produsen.",
+      "action": "revise",
+      "bounded_model": "1"
+    },
+    {
+      "number": 43,
+      "id": 75064,
+      "answer": "sisa dari beberapa tingkat dapat menjadi bahan bagi pengurai",
+      "key": "B",
+      "reason": "Pengurai dapat memperoleh bahan organik dari sisa berbagai tingkat, bukan hanya pemangsa puncak.",
+      "action": "retain"
+    },
+    {
+      "number": 44,
+      "id": 75066,
+      "answer": "Y melalui Q",
+      "key": "B",
+      "reason": "Jika P tidak tersedia, Y masih memiliki Q pada daftar; X tidak memiliki sumber lain yang ditampilkan.",
+      "action": "retain"
+    },
+    {
+      "number": 45,
+      "id": 75068,
+      "answer": "A: ulat→burung; B: burung→ulat",
+      "key": "C",
+      "reason": "Legenda A mengikuti makanan menuju pemakan, sedangkan B mengikuti pemakan menuju makanannya. Hubungan biologis sama, tetapi notasi berlawanan.",
+      "action": "revise"
+    },
+    {
+      "number": 46,
+      "id": 75070,
+      "answer": "2",
+      "key": "A",
+      "reason": "A dan C menerima P serta Q, B hanya P; dua konsumen mempunyai dua sumber.",
+      "action": "retain",
+      "bounded_model": "['A', 'C']"
+    },
+    {
+      "number": 47,
+      "id": 75072,
+      "answer": "bedakan hubungan dari sumber umum dan yang benar-benar diamati lokal",
+      "key": "C",
+      "reason": "Hubungan dari artikel umum perlu dibedakan dari pengamatan lokal dengan sumber/waktu yang jelas.",
+      "action": "retain"
+    },
+    {
+      "number": 48,
+      "id": 75074,
+      "answer": "4",
+      "key": "A",
+      "reason": "Ruasnya P-A, A-B, B-C, C-D, total empat. Lima anggota pada lintasan tidak berarti lima hubungan.",
+      "action": "revise",
+      "bounded_model": "4"
+    },
+    {
+      "number": 49,
+      "id": 75076,
+      "answer": "belum lengkap terhadap dua kebutuhan yang dinyatakan",
+      "key": "C",
+      "reason": "Makanan saja belum memenuhi dua syarat model jika perlindungan juga dibutuhkan.",
+      "action": "retain"
+    },
+    {
+      "number": 50,
+      "id": 75078,
+      "answer": "A, rata-rata 7 tumbuhan per satuan luas dibanding B 6.",
+      "key": "D",
+      "reason": "Kepadatan A 14÷2=7 dan B 18÷3=6. Jumlah total B lebih besar, tetapi kepadatan A lebih besar.",
+      "action": "revise",
+      "bounded_model": "(Fraction(7, 1), Fraction(6, 1))"
+    },
+    {
+      "number": 51,
+      "id": 75080,
+      "answer": "daftar anggota saja belum menentukan hubungan makan",
+      "key": "C",
+      "reason": "Daftar anggota sama tidak memastikan hubungan makan yang sama; jejaring juga memerlukan panah.",
+      "action": "retain"
+    },
+    {
+      "number": 52,
+      "id": 75082,
+      "answer": "B dan D",
+      "key": "A",
+      "reason": "Q terhubung langsung ke B dan melalui B ke D; tidak ke A atau C pada model.",
+      "action": "retain",
+      "bounded_model": "['B', 'D']"
+    },
+    {
+      "number": 53,
+      "id": 75084,
+      "answer": "membuat salah satu faktor pengamatan lebih sebanding",
+      "key": "A",
+      "reason": "Waktu pengamatan sama membuat satu faktor lebih sebanding, belum menjamin efek atau menghapus kebutuhan ulangan.",
+      "action": "retain"
+    },
+    {
+      "number": 54,
+      "id": 75086,
+      "answer": "Burung terlihat membawa serangga; foto belum menunjukkan apakah serangga dimakan.",
+      "key": "B",
+      "reason": "Foto mendukung satu kejadian yang tampak. Menelan atau keseluruhan jenis makanan memerlukan bukti tambahan.",
+      "action": "revise"
+    },
+    {
+      "number": 55,
+      "id": 75088,
+      "answer": "hubungan lain dan faktor lingkungan juga dapat berpengaruh",
+      "key": "C",
+      "reason": "Hubungan lain dan kondisi lingkungan membuat perubahan mangsa tidak dapat dipastikan dari satu konsumen.",
+      "action": "retain"
+    },
+    {
+      "number": 56,
+      "id": 75090,
+      "answer": "A dan B",
+      "key": "C",
+      "reason": "Hanya panah yang langsung keluar dari P yang menentukan pemakan langsung P. C menerima panah dari A.",
+      "action": "revise",
+      "bounded_model": "{'B', 'A'}"
+    },
+    {
+      "number": 57,
+      "id": 75092,
+      "answer": "jenis dan individu adalah unit berbeda",
+      "key": "A",
+      "reason": "Tiga jenis dapat memiliki dua belas individu; satuan berbeda sehingga angka bukan pertentangan otomatis.",
+      "action": "retain"
+    },
+    {
+      "number": 58,
+      "id": 75094,
+      "answer": "B",
+      "key": "D",
+      "reason": "B memperoleh makanan langsung dari Q (tumbuhan) dan A (konsumen tumbuhan). A hanya memakan P, sedangkan C hanya B pada model.",
+      "action": "revise",
+      "bounded_model": "['B']"
+    },
+    {
+      "number": 59,
+      "id": 75096,
+      "answer": "tinjau tujuan model dan tambahkan hubungan yang relevan dari sumber benar",
+      "key": "A",
+      "reason": "Tidak adanya pengurai pada rantai awal bukan bukti tidak ada; tinjau tujuan dan sumber untuk model yang diperluas.",
+      "action": "retain"
+    },
+    {
+      "number": 60,
+      "id": 75098,
+      "answer": "Jarak gambar dapat memengaruhi organisme yang terlihat sehingga hasil belum langsung sebanding.",
+      "key": "A",
+      "reason": "Keterlihatan dapat dipengaruhi cara pengamatan. Catatan metode membantu menafsirkan hasil tanpa menetapkan perubahan populasi nyata.",
+      "action": "revise"
+    },
+    {
+      "number": 61,
+      "id": 75100,
+      "answer": "3",
+      "key": "A",
+      "reason": "Jalur P-A-C, P-B-C, Q-B-C memberi tiga lintasan berbeda menuju C.",
+      "action": "retain",
+      "bounded_model": "['PAC', 'PBC', 'QBC']"
+    },
+    {
+      "number": 62,
+      "id": 75102,
+      "answer": "B dan C",
+      "key": "D",
+      "reason": "Q→B dan Q→B→C adalah jalur utuh. A hanya mempunyai hubungan dari P yang tidak tersedia. Ini hasil model hubungan, bukan prediksi kematian atau kelangsungan organisme nyata.",
+      "action": "revise",
+      "bounded_model": "['B', 'C']"
+    },
+    {
+      "number": 63,
+      "id": 75104,
+      "answer": "2",
+      "key": "A",
+      "reason": "Q berada pada dua hubungan langsung, yaitu Q-A dan Q-C. Hubungan lain tidak bersinggungan langsung dengan Q. Model hanya menilai struktur diagram.",
+      "action": "revise",
+      "bounded_model": "2"
+    },
+    {
+      "number": 64,
+      "id": 75106,
+      "answer": "tidak; dua jalur yang ada sudah memenuhi syarat jalur tersebut",
+      "key": "B",
+      "reason": "Jika A atau B tidak ada dalam skenario terpisah, selalu tersisa satu jalur utuh dalam model; bukan jaminan nyata.",
+      "action": "retain",
+      "bounded_model": "[True, True]"
+    },
+    {
+      "number": 65,
+      "id": 75108,
+      "answer": "C saja",
+      "key": "D",
+      "reason": "C terhubung langsung ke ketiga produsen. A gagal saat hanya R, B gagal saat hanya P, D tidak terhubung P atau Q. Aturan berlaku pada model kertas yang dibatasi.",
+      "action": "revise",
+      "bounded_model": "['C']"
+    },
+    {
+      "number": 66,
+      "id": 75110,
+      "answer": "2 jalur, masing-masing 3 hubungan",
+      "key": "B",
+      "reason": "Dua jalur melalui A atau B masing-masing memiliki tiga panah dari P ke E melalui D.",
+      "action": "retain",
+      "bounded_model": "[('PADE', 3), ('PBDE', 3)]"
+    },
+    {
+      "number": 67,
+      "id": 75112,
+      "answer": "P saja",
+      "key": "A",
+      "reason": "P masih mempunyai A dan C. Q tinggal A, R tinggal C. Hanya P memenuhi syarat dua sumber dalam diagram; ini bukan syarat pasti kelangsungan hidup nyata.",
+      "action": "revise",
+      "bounded_model": "['P']"
+    },
+    {
+      "number": 68,
+      "id": 75114,
+      "answer": "4",
+      "key": "D",
+      "reason": "AB, AC, BC, BD mencakup P/Q/R, AD kehilangan R, CD kehilangan Q; empat pasangan.",
+      "action": "retain",
+      "bounded_model": "[('A', 'B'), ('A', 'C'), ('B', 'C'), ('B', 'D')]"
+    },
+    {
+      "number": 69,
+      "id": 75116,
+      "answer": "A 2 dan B 3; B lebih tinggi pada laju catatan.",
+      "key": "C",
+      "reason": "A memiliki sembilan selang lima menit sehingga 18÷9=2. B memiliki empat selang sehingga 12÷4=3. Laju catatan tidak sama dengan kepastian ukuran populasi nyata.",
+      "action": "revise",
+      "bounded_model": "(Fraction(2, 1), Fraction(3, 1))"
+    },
+    {
+      "number": 70,
+      "id": 75118,
+      "answer": "6 tumbuhan per satuan luas",
+      "key": "C",
+      "reason": "Total tumbuhan 12+15+9=36 dan luas gabungan 2+3+1=6. Kepadatan 36÷6=6. Jangan merata-ratakan kepadatan masing-masing petak tanpa mempertimbangkan luas.",
+      "action": "revise",
+      "bounded_model": "Fraction(6, 1)"
+    },
+    {
+      "number": 71,
+      "id": 75120,
+      "answer": "Catatan jumlah bunga berbeda pada waktu dan metode pengamatan sebanding.",
+      "key": "B",
+      "reason": "Menjaga waktu serta metode membantu membedakan pengaruh kondisi bunga pada model pengamatan. Perubahan awal dua faktor belum menetapkan penyebab tunggal.",
+      "action": "revise"
+    },
+    {
+      "number": 72,
+      "id": 75122,
+      "answer": "2",
+      "key": "C",
+      "reason": "Jalur P-A-D dan Q-B-D tetap utuh. P-B-D dan Q-C-D tidak lagi utuh. Hanya dua jalur tersisa dalam model.",
+      "action": "revise",
+      "bounded_model": "['PAD', 'QBD']"
+    },
+    {
+      "number": 73,
+      "id": 75124,
+      "answer": "2",
+      "key": "D",
+      "reason": "H harus sesudah L dan S, sedangkan R terakhir. Dua kegiatan awal L dan S dapat bertukar urutan, sehingga L-S-H-R atau S-L-H-R.",
+      "action": "revise",
+      "bounded_model": "[('L', 'S', 'H', 'R'), ('S', 'L', 'H', 'R')]"
+    },
+    {
+      "number": 74,
+      "id": 75126,
+      "answer": "R paling seragam, Q lebih seragam daripada P berdasarkan rentang terbesar dan terkecil.",
+      "key": "A",
+      "reason": "Rentang P 10−2=8, Q 8−4=4, R 6−6=0. Total sama tidak membuat sebaran sama.",
+      "action": "revise",
+      "bounded_model": "([24, 24, 24], [8, 4, 0])"
+    },
+    {
+      "number": 75,
+      "id": 75128,
+      "answer": "1: D",
+      "key": "A",
+      "reason": "Petak D muncul pada ketiga daftar. A tidak memiliki H, B tidak memiliki W, C tidak memiliki M. Hanya D memenuhi ketiganya dalam model.",
+      "action": "revise",
+      "bounded_model": "['D']"
+    },
+    {
+      "number": 76,
+      "id": 75130,
+      "answer": "4: B, C, D, E",
+      "key": "D",
+      "reason": "B tercatat P/Q, C ketiga tim, D P/R, E Q/R. A hanya P dan F hanya R. Empat jenis muncul sedikitnya dua kali.",
+      "action": "revise",
+      "bounded_model": "['B', 'C', 'D', 'E']"
+    },
+    {
+      "number": 77,
+      "id": 75132,
+      "answer": "3",
+      "key": "C",
+      "reason": "A-D, B-C, C-D mencakup tiga sumber. A-B kehilangan R, A-C kehilangan Q, B-D kehilangan P. Tiga dari enam pasangan sah.",
+      "action": "revise",
+      "bounded_model": "[('A', 'D'), ('B', 'C'), ('C', 'D')]"
+    },
+    {
+      "number": 78,
+      "id": 75134,
+      "answer": "Burung tersebut mungkin memakan serangga dan biji; bukti tidak menunjukkan ia tidak makan biji.",
+      "key": "C",
+      "reason": "Klaim memakan biji tidak sama dengan klaim hanya biji. Makan serangga masih sejalan dengan kemungkinan biji juga menjadi makanan.",
+      "action": "revise"
+    },
+    {
+      "number": 79,
+      "id": 75136,
+      "answer": "klaim hanya biji terbantah",
+      "key": "C",
+      "reason": "Kata hanya biji mengecualikan serangga; bukti satu peristiwa makan serangga membantah klaim untuk X.",
+      "action": "retain"
+    },
+    {
+      "number": 80,
+      "id": 75138,
+      "answer": "D saja",
+      "key": "A",
+      "reason": "A gagal ketika salah satu sumber tidak ada, B gagal saat P tidak ada, C gagal saat Q tidak ada. D selalu mempunyai sedikitnya satu. Ini aturan diagram, bukan penetapan kebutuhan biologis nyata.",
+      "action": "revise",
+      "bounded_model": "['D']"
+    },
+    {
+      "number": 81,
+      "id": 75140,
+      "answer": "C→D",
+      "key": "A",
+      "reason": "Setiap jalur P-A-C-D atau P-B-C-D melewati C-D. Tiga pilihan lain hanya menghilangkan satu cabang, bukan semua jalur.",
+      "action": "revise",
+      "bounded_model": "[('C', 'D')]"
+    },
+    {
+      "number": 82,
+      "id": 75142,
+      "answer": "3: A, C, D",
+      "key": "B",
+      "reason": "P→A→C→D masih utuh, sehingga A, C, D dapat ditelusuri. B tidak lagi memiliki jalur awal dari produsen pada versi tersebut.",
+      "action": "revise",
+      "bounded_model": "['A', 'C', 'D']"
+    },
+    {
+      "number": 83,
+      "id": 75144,
+      "answer": "P 3 dan Q 4 tumbuhan per satuan luas.",
+      "key": "B",
+      "reason": "Luas masing-masing wilayah 6×2=12 dan 3×4=12. Kepadatan P 36÷12=3, Q 48÷12=4.",
+      "action": "revise",
+      "bounded_model": "(Fraction(3, 1), Fraction(4, 1))"
+    },
+    {
+      "number": 84,
+      "id": 75146,
+      "answer": "B dan D",
+      "key": "B",
+      "reason": "B memuat waktu/lokasi dan D metode/spesies. A-D belum punya lokasi, A-B belum punya metode. B-D menutup empat kebutuhan.",
+      "action": "revise",
+      "bounded_model": "[('B', 'D')]"
+    },
+    {
+      "number": 85,
+      "id": 75148,
+      "answer": "2: asal P dan asal S",
+      "key": "A",
+      "reason": "P, Q, dan R bergantung pada satu pengamatan awal. S berasal dari pengamatan lain. Dua asal informasi berbeda belum otomatis menjamin semua fakta benar, tetapi tidak dihitung empat.",
+      "action": "revise",
+      "bounded_model": "2"
+    },
+    {
+      "number": 86,
+      "id": 75150,
+      "answer": "3",
+      "key": "B",
+      "reason": "Jalur dari P ialah P-A-C-D, P-B-C-D, P-B-D. Hubungan dari Q tidak menambah jalur yang bermula P. Tiga jalur sesuai diagram.",
+      "action": "revise",
+      "bounded_model": "['PACD', 'PBCD', 'PBD']"
+    },
+    {
+      "number": 87,
+      "id": 75152,
+      "answer": "7 unit",
+      "key": "D",
+      "reason": "Tiga kategori akhir pada model tidak tumpang tindih. Energi yang belum terhitung 30−9−14=7 unit. Ini neraca ilustratif, bukan angka efisiensi organisme nyata.",
+      "action": "revise",
+      "bounded_model": "7"
+    },
+    {
+      "number": 88,
+      "id": 75154,
+      "answer": "P, Q, dan R sama-sama makhluk hidup dengan peran berbeda.",
+      "key": "C",
+      "reason": "Produsen, konsumen, dan pengurai adalah peran organisme. Perbedaan cara memperoleh bahan dan energi tidak menjadikan konsumen atau pengurai benda mati.",
+      "action": "revise"
+    },
+    {
+      "number": 89,
+      "id": 75156,
+      "answer": "Bandingkan kembali data dengan definisi pengamatan yang sama; selisih empat belum membuktikan perubahan jumlah populasi.",
+      "key": "B",
+      "reason": "Dua definisi pencatatan berbeda. Angka 24 dan 20 tetap hasil masing-masing metode, tetapi selisihnya tidak mengukur perubahan populasi secara langsung.",
+      "action": "revise"
+    },
+    {
+      "number": 90,
+      "id": 75158,
+      "answer": "1: X",
+      "key": "A",
+      "reason": "X mempunyai A pada salinan pertama dan B pada kedua. Y hanya muncul dengan sumber pada pertama, Z hanya kedua. Hanya X memenuhi pada kedua salinan.",
+      "action": "revise",
+      "bounded_model": "['X']"
+    },
+    {
+      "number": 91,
+      "id": 75160,
+      "answer": "3",
+      "key": "A",
+      "reason": "A-C berdurasi 5, A-D 6, B-C 6, dan ketiganya mencakup P/Q/R. A-B 7 serta B-D 7 melebihi batas, C-D tidak memuat Q.",
+      "action": "revise",
+      "bounded_model": "[('A', 'C'), ('A', 'D'), ('B', 'C')]"
+    },
+    {
+      "number": 92,
+      "id": 75162,
+      "answer": "Q, karena 8/8 lebih besar daripada 9/12 walau jumlah temuan P lebih banyak.",
+      "key": "C",
+      "reason": "P menemukan tiga perempat, Q seluruh kartu. Jumlah hasil dan bagian hasil berbeda; ini data permainan gambar.",
+      "action": "revise",
+      "bounded_model": "True"
+    },
+    {
+      "number": 93,
+      "id": 75164,
+      "answer": "0",
+      "key": "D",
+      "reason": "Kedua jalur melewati X dan tidak ada jalur lain pada diagram tertutup. Kesimpulan hanya tentang diagram, tidak memprediksi akibat pada ekosistem nyata.",
+      "action": "revise",
+      "bounded_model": "0"
+    },
+    {
+      "number": 94,
+      "id": 75166,
+      "answer": "Q, R, P",
+      "key": "C",
+      "reason": "Banyak jenis Q empat, R tiga, P dua. Banyak individu memberi urutan lain. Kesimpulan ini terbatas pada ukuran kekayaan jenis dalam kartu.",
+      "action": "revise",
+      "bounded_model": "['Q', 'R', 'P']"
+    },
+    {
+      "number": 95,
+      "id": 75168,
+      "answer": "Bandingkan penampakan dengan metode serta kondisi sebanding dan tinjau data makanan yang relevan.",
+      "key": "A",
+      "reason": "Angka yang terlihat dapat dipengaruhi metode dan keterlihatan. Data makanan juga belum ada. Penjelasan membutuhkan bukti yang membedakan kemungkinan tersebut.",
+      "action": "revise"
+    },
+    {
+      "number": 96,
+      "id": 75170,
+      "answer": "6",
+      "key": "B",
+      "reason": "Hubungan berbeda adalah P-A, P-B, Q-B, Q-C, A-D, C-D. Delapan catatan memiliki dua salinan tambahan, sehingga enam hubungan unik.",
+      "action": "revise",
+      "bounded_model": "6"
+    },
+    {
+      "number": 97,
+      "id": 75172,
+      "answer": "1",
+      "key": "C",
+      "reason": "Kartu C dan D membawa R sehingga tidak memenuhi syarat tanpa R. Hanya pasangan A-B mempunyai gabungan P dan Q.",
+      "action": "revise",
+      "bounded_model": "[('A', 'B')]"
+    },
+    {
+      "number": 98,
+      "id": 75174,
+      "answer": "Pengurai belum ditampilkan pada poster; keberadaannya di lingkungan tidak dapat ditentukan dari poster itu saja.",
+      "key": "A",
+      "reason": "Tidak adanya simbol pada suatu model terbatas bukan bukti bahwa peran tersebut tidak ada di ekosistem.",
+      "action": "revise"
+    },
+    {
+      "number": 99,
+      "id": 75176,
+      "answer": "A 2,5 dan B 3; laju catatan B lebih tinggi, belum pasti jumlah organisme nyata lebih tinggi.",
+      "key": "B",
+      "reason": "A mempunyai delapan selang lima menit: 20÷8=2,5. B mempunyai tiga selang: 9÷3=3. Perbandingan laju catatan tetap perlu mempertimbangkan metode dan keterlihatan.",
+      "action": "revise",
+      "bounded_model": "(Fraction(5, 2), Fraction(3, 1))"
+    },
+    {
+      "number": 100,
+      "id": 75178,
+      "answer": "Akui batas model; gunakan sumber dan pendampingan untuk menelaah kondisi sebenarnya, tanpa mengubah habitat sembarangan.",
+      "key": "A",
+      "reason": "Model menyederhanakan hubungan. Keberhasilan di diagram belum membuktikan hasil sama pada ekosistem nyata yang mempunyai lebih banyak faktor.",
+      "action": "revise"
+    }
+  ]
+}

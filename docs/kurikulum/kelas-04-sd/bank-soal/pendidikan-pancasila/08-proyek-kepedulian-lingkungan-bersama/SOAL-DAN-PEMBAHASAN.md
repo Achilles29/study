@@ -1,1326 +1,1125 @@
-# Proyek kepedulian lingkungan bersama — kelas 4 SD
+# Proyek kepedulian lingkungan bersama — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Pilihan ganda ini melatih pemahaman dan penalaran atas teks. Keterampilan menulis atau menceritakan kembali secara mandiri tetap memerlukan tugas praktik.
 
-Pada Sabtu pukul 08.00–09.00, kelas IV merawat kebun sekolah bersama guru. Tim Daun mengumpulkan daun kering yang sudah dinyatakan aman, Tim Label menulis nama tanaman, dan guru menangani benda tajam bila ditemukan. Tujuannya merawat ruang bersama sambil memberi kesempatan setiap anggota berperan.
+## 1. Mudah — ID 70900
 
-Kegiatan dalam rencana berlangsung pada ...
+Kelas IV merawat sudut baca yang digunakan semua murid saat istirahat. Mengapa kegiatan itu termasuk kepedulian terhadap lingkungan bersama?
 
-A. Jumat pukul 08.00–09.00
-B. Minggu sepanjang hari
-C. Sabtu pukul 08.00–09.00
-D. Sabtu pukul 09.00–10.00
+- **A.** Sudut baca dijadikan hadiah untuk ketua kelas.
+- **B.** Buku di sudut baca menjadi milik kelompok perawat.
+- **C.** Sudut baca dirawat agar nyaman bagi semua pengguna.
+- **D.** Murid lain tidak boleh memakai sudut baca lagi.
 
-**Kunci: C.** Hari dan waktu tercantum sebagai Sabtu pukul delapan sampai sembilan, bukan waktu lain pada pilihan.
+**Kunci: C.** Perawatan ruang yang dipakai bersama bertujuan menjaga manfaatnya bagi seluruh pengguna.
 
-## 2. Mudah
+## 2. Mudah — ID 70902
 
-Pada Sabtu pukul 08.00–09.00, kelas IV merawat kebun sekolah bersama guru. Tim Daun mengumpulkan daun kering yang sudah dinyatakan aman, Tim Label menulis nama tanaman, dan guru menangani benda tajam bila ditemukan. Tujuannya merawat ruang bersama sambil memberi kesempatan setiap anggota berperan.
+Ayu tidak pandai menggambar, tetapi ia bisa mencatat usul teman. Peran apa yang dapat diambilnya saat menyiapkan poster lingkungan?
 
-Bagian yang ditugaskan kepada Tim Label ialah ...
+- **A.** Mencatat usul yang akan dibahas.
+- **B.** Menggantikan semua penggambar tanpa berbicara.
+- **C.** Menghapus tugas mencatat dari proyek.
+- **D.** Menunggu hingga proyek selesai tanpa berunding.
 
-A. menulis nama tanaman
-B. mengubah seluruh jadwal sendiri
-C. menangani benda tajam
-D. membawa pulang semua tanaman
+**Kunci: A.** Mencatat usul merupakan kontribusi nyata yang sesuai keterampilan Ayu.
 
-**Kunci: A.** Pembagian tugas menyebut Tim Label menulis nama tanaman. Tugas penanganan benda tajam ada pada guru.
+## 3. Mudah — ID 70904
 
-## 3. Mudah
+Saat melihat pecahan gelas di dekat taman sekolah, Raka berhenti di tempat aman. Bantuan yang sebaiknya ia berikan adalah ...
 
-Pada Sabtu pukul 08.00–09.00, kelas IV merawat kebun sekolah bersama guru. Tim Daun mengumpulkan daun kering yang sudah dinyatakan aman, Tim Label menulis nama tanaman, dan guru menangani benda tajam bila ditemukan. Tujuannya merawat ruang bersama sambil memberi kesempatan setiap anggota berperan.
+- **A.** Mengajak teman berkumpul mengelilingi pecahan.
+- **B.** Memberi tahu guru atau petugas sekolah.
+- **C.** Menunda laporan sampai semua permainan selesai.
+- **D.** Menutupi pecahan dengan barang milik teman.
 
-Jika terlihat benda tajam, pihak yang menangani menurut rencana ialah ...
+**Kunci: B.** Guru atau petugas dapat mengatur penanganan aman. Murid membantu dengan melaporkan lokasi dari tempat aman.
 
-A. murid yang paling cepat menemukannya
-B. guru
-C. semua murid bergantian memegang
-D. Tim Label tanpa memberi tahu
+## 4. Mudah — ID 70906
 
-**Kunci: B.** Rencana secara tegas menyerahkan benda tajam kepada guru agar anak tidak menanganinya sendiri.
+Untuk membuat rancangan gambar, guru menyiapkan kertas bekas yang sisi kosongnya masih bersih. Tindakan mana yang mengurangi kebutuhan kertas baru?
 
-## 4. Mudah
+- **A.** Mengambil kertas baru untuk setiap coretan.
+- **B.** Membuang kertas yang masih layak sebelum dipakai.
+- **C.** Mengganti semua rancangan dengan kertas baru.
+- **D.** Menggambar pada sisi kosong kertas yang disediakan.
 
-Pada Sabtu pukul 08.00–09.00, kelas IV merawat kebun sekolah bersama guru. Tim Daun mengumpulkan daun kering yang sudah dinyatakan aman, Tim Label menulis nama tanaman, dan guru menangani benda tajam bila ditemukan. Tujuannya merawat ruang bersama sambil memberi kesempatan setiap anggota berperan.
+**Kunci: D.** Memanfaatkan sisi kosong yang sudah dinyatakan layak mengurangi kebutuhan lembar baru.
 
-Kebun sekolah dalam kegiatan ini diperlakukan sebagai ...
+## 5. Mudah — ID 70908
 
-A. milik pribadi satu ketua
-B. hadiah untuk tim yang paling cepat
-C. tempat yang boleh dirusak kelompok lain
-D. ruang bersama yang perlu dirawat
+Seusai membuat papan ajakan merawat taman, alat mewarnai milik kelas masih berada di meja Lani. Apa yang perlu dilakukan Lani?
 
-**Kunci: D.** Tujuan kegiatan menyebut perawatan ruang bersama, bukan kepemilikan pribadi atau hadiah perlombaan.
+- **A.** Membawanya pulang tanpa izin.
+- **B.** Menutup daftar peminjaman agar tidak diketahui.
+- **C.** Mengembalikan alat kelas ke tempat penyimpanan.
+- **D.** Menyimpan alat itu sebagai hadiah pribadi.
 
-## 5. Mudah
+**Kunci: C.** Peralatan bersama perlu dikembalikan agar dapat digunakan kelompok berikutnya.
 
-Pada Sabtu pukul 08.00–09.00, kelas IV merawat kebun sekolah bersama guru. Tim Daun mengumpulkan daun kering yang sudah dinyatakan aman, Tim Label menulis nama tanaman, dan guru menangani benda tajam bila ditemukan. Tujuannya merawat ruang bersama sambil memberi kesempatan setiap anggota berperan.
+## 6. Mudah — ID 70910
 
-Pembagian beberapa jenis tugas membantu murid ...
+Giliran merapikan rak tanaman disepakati: Rabu kelompok Merah, Kamis Hijau, Jumat Biru. Hari Kamis kelompok mana yang bertugas?
 
-A. menghapus kewajiban mendengar guru
-B. mengambil tugas teman tanpa berbicara
-C. berperan dalam kegiatan sesuai kesepakatan
-D. menilai teman hanya dari kecepatan
+- **A.** Merah.
+- **B.** Biru.
+- **C.** Semua kelompok, karena jadwal tidak ada.
+- **D.** Hijau.
 
-**Kunci: C.** Beragam tugas dapat membuka kesempatan sumbangan berbeda. Pembagiannya tetap mengikuti kesepakatan dan arahan guru.
+**Kunci: D.** Jadwal mencantumkan kelompok Hijau pada Kamis.
 
-## 6. Mudah
+## 7. Mudah — ID 70912
 
-Kelompok kebun mempunyai jadwal menyiram pot yang telah ditetapkan guru. Senin kelompok A, Selasa B, Rabu C. Alat bersama dikembalikan ke rak setelah dipakai. Jika air di tempat pengisian habis, murid memberi tahu guru; mereka tidak mencari sumber air sendiri di luar sekolah.
+Guru mengajak kelas menjaga pemakaian air saat mencuci kuas di tempat yang disediakan. Kebiasaan yang mendukung tujuan itu ialah ...
 
-Pemegang giliran Selasa ialah ...
+- **A.** Menggunakan air secukupnya sesuai arahan.
+- **B.** Membiarkan air mengalir setelah pekerjaan selesai.
+- **C.** Mengisi wadah terus-menerus walau tidak diperlukan.
+- **D.** Mengganti seluruh air sebelum mulai memakai kuas.
 
-A. kelompok C
-B. semua kelompok sekaligus
-C. kelompok A
-D. kelompok B
+**Kunci: A.** Pemakaian sesuai kebutuhan dan petunjuk menghindari pemborosan.
 
-**Kunci: D.** Jadwal secara langsung memasangkan Selasa dengan B, di antara A pada Senin dan C pada Rabu.
+## 8. Mudah — ID 70914
 
-## 7. Mudah
+Dua teman mengusulkan warna papan kebun yang berbeda. Bagaimana kelompok sebaiknya memilih sebelum mulai membuat papan?
 
-Kelompok kebun mempunyai jadwal menyiram pot yang telah ditetapkan guru. Senin kelompok A, Selasa B, Rabu C. Alat bersama dikembalikan ke rak setelah dipakai. Jika air di tempat pengisian habis, murid memberi tahu guru; mereka tidak mencari sumber air sendiri di luar sekolah.
+- **A.** Mencoret usul teman yang datang belakangan.
+- **B.** Mengambil semua bahan tanpa kesepakatan.
+- **C.** Meminta salah satu teman keluar dari kelompok.
+- **D.** Mendengar alasan kedua teman lalu membahas pilihan.
 
-Sesudah dipakai, alat bersama perlu ...
+**Kunci: D.** Mendengar usul dan membahasnya bersama mencerminkan musyawarah.
 
-A. dikembalikan ke rak
-B. ditinggalkan di jalan keluar
-C. dibawa pulang tanpa izin
-D. disimpan rahasia oleh pengguna terakhir
+## 9. Mudah — ID 70916
 
-**Kunci: A.** Pengembalian ke rak membuat alat tersedia sesuai tempat penyimpanan yang telah ditetapkan.
+Kotak kelas diberi tulisan “Kertas layak pakai”. Guru sudah menyiapkan tempat lain untuk kertas yang tidak layak. Manakah yang boleh dimasukkan ke kotak itu?
 
-## 8. Mudah
+- **A.** Semua sampah yang ditemukan di halaman.
+- **B.** Lembar yang dinyatakan rusak dan kotor.
+- **C.** Lembar yang sudah diperiksa dan dinyatakan layak.
+- **D.** Benda apa saja selama warnanya putih.
 
-Kelompok kebun mempunyai jadwal menyiram pot yang telah ditetapkan guru. Senin kelompok A, Selasa B, Rabu C. Alat bersama dikembalikan ke rak setelah dipakai. Jika air di tempat pengisian habis, murid memberi tahu guru; mereka tidak mencari sumber air sendiri di luar sekolah.
+**Kunci: C.** Isi kotak perlu mengikuti label dan hasil pemeriksaan guru.
 
-Apa tindakan saat air di tempat pengisian habis?
+## 10. Mudah — ID 70918
 
-A. menganggap tugas harus ditutup selamanya
-B. memaksa teman membawa air tanpa arahan
-C. keluar sekolah mencari air sendiri
-D. memberi tahu guru
+Teman hendak menaruh kardus proyek tepat di depan pintu kelas. Di mana kardus lebih baik diletakkan?
 
-**Kunci: D.** Rencana menyediakan langkah meminta bantuan guru, bukan mencari sumber di luar pengawasan.
+- **A.** Di depan pintu agar mudah ditemukan.
+- **B.** Di tengah jalan yang dipakai murid.
+- **C.** Di meja teman tanpa persetujuan.
+- **D.** Di tempat penyimpanan yang disepakati dan tidak menghalangi jalan.
 
-## 9. Mudah
+**Kunci: D.** Jalan tetap perlu lapang bagi pengguna; kardus disimpan di tempat yang sesuai.
 
-Kelompok kebun mempunyai jadwal menyiram pot yang telah ditetapkan guru. Senin kelompok A, Selasa B, Rabu C. Alat bersama dikembalikan ke rak setelah dipakai. Jika air di tempat pengisian habis, murid memberi tahu guru; mereka tidak mencari sumber air sendiri di luar sekolah.
+## 11. Mudah — ID 70920
 
-Kelompok A dan C mempunyai hari berbeda. Perbedaan jadwal itu menunjukkan ...
+Poster kebersihan dipasang terlalu tinggi sehingga sulit dibaca beberapa murid. Perbaikan yang tepat adalah ...
 
-A. alat berubah menjadi milik A saja
-B. semua kelompok memiliki negara berbeda
-C. pembagian giliran memakai alat dan merawat kebun
-D. salah satu kelompok tidak boleh ikut
+- **A.** Mengecilkan semua huruf di poster.
+- **B.** Menghapus informasi agar poster lebih ringan.
+- **C.** Menilai teman hanya dari kemampuannya melihat poster.
+- **D.** Membicarakan letak yang dapat dibaca pengguna dengan guru.
 
-**Kunci: C.** Hari yang berbeda membagi kesempatan, bukan meniadakan keikutsertaan atau mengubah kepemilikan alat.
+**Kunci: D.** Poster seharusnya dapat diakses oleh penggunanya. Letak dapat disesuaikan dengan bantuan guru.
 
-## 10. Mudah
+## 12. Mudah — ID 70922
 
-Kelompok kebun mempunyai jadwal menyiram pot yang telah ditetapkan guru. Senin kelompok A, Selasa B, Rabu C. Alat bersama dikembalikan ke rak setelah dipakai. Jika air di tempat pengisian habis, murid memberi tahu guru; mereka tidak mencari sumber air sendiri di luar sekolah.
+Satu kelompok hendak mengetahui apakah rak buku tetap rapi setiap hari. Bahan catatan yang paling berguna adalah ...
 
-Pada hari Rabu, kelompok yang perlu menyiapkan tugas sesuai jadwal ialah ...
+- **A.** Tanggal pengamatan dan keadaan rak pada tanggal itu.
+- **B.** Warna baju pencatat setiap pagi.
+- **C.** Nama murid yang tidak pernah melihat rak.
+- **D.** Banyaknya judul lagu kesukaan kelompok.
 
-A. tidak ada kelompok
-B. A
-C. B
-D. C
+**Kunci: A.** Tanggal dan keadaan rak langsung mendukung penilaian perubahan.
 
-**Kunci: D.** Rabu adalah giliran C dalam jadwal tiga hari yang diberikan; jadwal tidak menyebut pembatalan.
+## 13. Mudah — ID 70924
 
-## 11. Mudah
+Di antara kertas bekas terdapat lembar dengan nomor telepon pribadi. Apa yang tepat dilakukan sebelum memakainya sebagai pajangan?
 
-Pojok kertas kelas menerima lembar bekas yang masih layak dan mempunyai sisi kosong. Murid memilahnya dengan arahan guru untuk dipakai pada rancangan gambar. Kertas yang memuat informasi pribadi tidak dipajang. Catatan hanya menghitung lembar yang benar-benar dinyatakan layak pakai.
+- **A.** Salin nomor itu ke poster besar.
+- **B.** Tambahkan nama teman di bawah nomor tersebut.
+- **C.** Bacakan nomor itu dalam pengumuman kelas.
+- **D.** Serahkan kepada guru agar informasi pribadi tidak dipajang.
 
-Tujuan penggunaan sisi kosong kertas ialah ...
+**Kunci: D.** Informasi pribadi perlu dijaga; guru dapat menentukan bahan pengganti yang sesuai.
 
-A. mengganti semua kegiatan belajar dengan pemilahan
-B. memastikan setiap lembar harus dibuang
-C. membuat semua kertas menjadi milik pribadi
-D. memakai kembali bahan yang masih layak
+## 14. Mudah — ID 70926
 
-**Kunci: D.** Pemanfaatan kembali diarahkan pada bahan yang masih dapat digunakan, bukan pembuangan semua lembar.
+Kelompok baru menyiapkan empat dari enam papan nama tanaman. Angka mana yang tepat ditulis dalam catatan hasil hari ini?
 
-## 12. Mudah
+- **A.** Enam papan selesai, karena semua sudah direncanakan.
+- **B.** Dua papan selesai, empat hilang.
+- **C.** Empat papan selesai, dua belum selesai.
+- **D.** Belum ada pekerjaan sama sekali.
 
-Pojok kertas kelas menerima lembar bekas yang masih layak dan mempunyai sisi kosong. Murid memilahnya dengan arahan guru untuk dipakai pada rancangan gambar. Kertas yang memuat informasi pribadi tidak dipajang. Catatan hanya menghitung lembar yang benar-benar dinyatakan layak pakai.
+**Kunci: C.** Catatan harus membedakan target enam dengan hasil empat; dua masih tertunda.
 
-Lembar yang dihitung dalam catatan ialah ...
+## 15. Mudah — ID 70928
 
-A. yang sudah dinyatakan layak pakai
-B. lembar yang belum pernah dilihat guru
-C. semua yang tampak dari luar tanpa pemeriksaan
-D. hanya yang punya nama paling panjang
+Dina menulis judul poster, Edi menggambar isinya. Nama siapa yang perlu diakui sebagai pembuat?
 
-**Kunci: A.** Catatan membatasi hitungan pada keadaan layak yang sudah diperiksa, bukan seluruh bahan yang diterima.
+- **A.** Dina saja karena menulis judul.
+- **B.** Edi saja karena gambar lebih besar.
+- **C.** Keduanya sesuai peran masing-masing.
+- **D.** Ketua kelompok yang tidak ikut membuatnya.
 
-## 13. Mudah
+**Kunci: C.** Dua jenis pekerjaan berkontribusi pada satu poster, sehingga keduanya patut diakui.
 
-Pojok kertas kelas menerima lembar bekas yang masih layak dan mempunyai sisi kosong. Murid memilahnya dengan arahan guru untuk dipakai pada rancangan gambar. Kertas yang memuat informasi pribadi tidak dipajang. Catatan hanya menghitung lembar yang benar-benar dinyatakan layak pakai.
+## 16. Mudah — ID 70930
 
-Kertas yang memuat informasi pribadi ...
+Fara melihat genangan menutup jalan masuk kelas. Ia belum tahu penyebabnya. Apa langkah awal yang tepat?
 
-A. otomatis boleh dibagikan karena bekas
-B. harus dibaca keras-keras di depan kelas
-C. menjadi milik siapa yang menemukannya
-D. tidak dipajang sesuai ketentuan
+- **A.** Mengumumkan penyebabnya tanpa memeriksa.
+- **B.** Memberi tahu guru dan menggunakan jalan aman yang ditunjukkan.
+- **C.** Mengajak teman melintas di genangan untuk melihat lebih dekat.
+- **D.** Memutuskan sendiri bahwa kelas tidak lagi dipakai.
 
-**Kunci: D.** Ketentuan membatasi pemajangan data pribadi. Status bekas tidak menghapus kebutuhan menjaga informasi itu.
+**Kunci: B.** Melapor dari tempat aman memberikan informasi penting tanpa menebak penyebab atau menambah risiko.
 
-## 14. Mudah
+## 17. Mudah — ID 70932
 
-Pojok kertas kelas menerima lembar bekas yang masih layak dan mempunyai sisi kosong. Murid memilahnya dengan arahan guru untuk dipakai pada rancangan gambar. Kertas yang memuat informasi pribadi tidak dipajang. Catatan hanya menghitung lembar yang benar-benar dinyatakan layak pakai.
+Pada pertemuan taman, warga satu kelompok mengusulkan agar bangku dapat dipakai semua pengunjung. Usulan itu mencerminkan ...
 
-Kegiatan memilah dilakukan dengan ...
+- **A.** Kepedulian terhadap kepentingan bersama.
+- **B.** Keinginan menguasai taman sendiri.
+- **C.** Penolakan terhadap pengguna lain.
+- **D.** Pencabutan hak seluruh pengunjung.
 
-A. memaksa semua bahan dipakai
-B. tebakan tanpa membaca ketentuan
-C. arahan guru
-D. menganggap tidak ada kertas yang perlu diperiksa
+**Kunci: A.** Bangku bersama memberi manfaat kepada berbagai pengunjung tanpa membatasi satu kelompok saja.
 
-**Kunci: C.** Bantuan guru menjadi bagian rencana pemilahan, termasuk membedakan kelayakan dan informasi yang perlu dijaga.
+## 18. Mudah — ID 70934
 
-## 15. Mudah
+Roni perlu penggaris milik kelompok lain untuk menulis label. Bagaimana cara menggunakan alat itu dengan bertanggung jawab?
 
-Pojok kertas kelas menerima lembar bekas yang masih layak dan mempunyai sisi kosong. Murid memilahnya dengan arahan guru untuk dipakai pada rancangan gambar. Kertas yang memuat informasi pribadi tidak dipajang. Catatan hanya menghitung lembar yang benar-benar dinyatakan layak pakai.
+- **A.** Mengambilnya ketika pengguna tidak melihat.
+- **B.** Meminta izin, memakai sesuai kesepakatan, lalu mengembalikannya.
+- **C.** Menyimpan alat itu sampai akhir tahun tanpa kabar.
+- **D.** Mengganti nama pemilik pada alat.
 
-Pernyataan yang sesuai tujuan pojok kertas ialah ...
+**Kunci: B.** Meminta izin dan mengembalikan alat menghormati hak serta kebutuhan kelompok lain.
 
-A. setiap lembar yang diterima pasti sudah dihitung
-B. kertas berinformasi pribadi selalu harus dipajang
-C. bahan bekas yang sesuai dapat membantu kegiatan baru
-D. semua bahan bekas pasti aman dan layak
+## 19. Mudah — ID 70936
 
-**Kunci: C.** Kata yang sesuai mempertahankan kebutuhan pemeriksaan. Tujuan memakai kembali bukan jaminan semua bahan layak.
+Salah satu tulisan untuk ditempel di dekat rak bersama adalah ...
 
-## 16. Mudah
+- **A.** “Pakai seperlunya, kembalikan ke tempatnya.”
+- **B.** “Ambil alat sebelum kelompok lain datang.”
+- **C.** “Simpan alat kelas di tas pribadi.”
+- **D.** “Biarkan alat tertinggal setelah dipakai.”
 
-Warga sekolah merencanakan perawatan saluran. Murid bertugas membuat pengingat dan melaporkan sumbatan dari tempat aman. Pemeriksaan bagian dalam serta penanganan benda berbahaya dilakukan petugas dewasa. Pertemuan pembagian tugas terbuka bagi wakil kelas yang bersedia.
+**Kunci: A.** Pesan pertama mengajak penggunaan bertanggung jawab serta menjaga ketersediaan alat.
 
-Tugas murid yang disebut ialah ...
+## 20. Mudah — ID 70938
 
-A. menutup semua jalan tanpa arahan
-B. membuat pengingat dan melapor dari tempat aman
-C. mengambil benda berbahaya sendiri
-D. masuk ke dalam saluran
+Tim penggambar sudah siap bekerja, tetapi tim penulis belum menerima ukuran papan. Tindakan yang membantu kedua tim ialah ...
 
-**Kunci: B.** Rencana membatasi sumbangan murid pada pengingat serta laporan aman, sedangkan pekerjaan berisiko ada pada petugas dewasa.
+- **A.** Menyuruh tim penulis menebak ukuran.
+- **B.** Menghapus seluruh tulisan dari rencana.
+- **C.** Menyampaikan ukuran papan sebelum keduanya mulai menyusun isi.
+- **D.** Meminta tim penggambar membuat semua tugas tanpa berbicara.
 
-## 17. Mudah
+**Kunci: C.** Kedua tim memerlukan informasi ukuran yang sama agar hasilnya dapat digabungkan.
 
-Warga sekolah merencanakan perawatan saluran. Murid bertugas membuat pengingat dan melaporkan sumbatan dari tempat aman. Pemeriksaan bagian dalam serta penanganan benda berbahaya dilakukan petugas dewasa. Pertemuan pembagian tugas terbuka bagi wakil kelas yang bersedia.
+## 21. Mudah — ID 70940
 
-Pemeriksaan bagian dalam dilakukan ...
+Usai kegiatan, kelas akan ditinggalkan. Guru sedang memeriksa peralatan. Bagaimana murid membantu program hemat listrik secara aman?
 
-A. petugas dewasa
-B. murid yang mendapat nilai tertinggi
-C. setiap murid sebagai syarat ikut belajar
-D. wakil kelas tanpa pendamping
+- **A.** Membuka penutup sambungan listrik untuk melihat keadaan kabel.
+- **B.** Mengubah letak peralatan listrik tanpa arahan.
+- **C.** Mengabaikan pemeriksaan karena kegiatan sudah selesai.
+- **D.** Mengingatkan guru bahwa ruangan akan kosong.
 
-**Kunci: A.** Penugasan menyebut petugas dewasa untuk pemeriksaan bagian dalam, bukan penentuan menurut nilai atau giliran murid.
+**Kunci: D.** Mengingatkan guru adalah peran yang aman tanpa menangani sambungan listrik.
 
-## 18. Mudah
+## 22. Mudah — ID 70942
 
-Warga sekolah merencanakan perawatan saluran. Murid bertugas membuat pengingat dan melaporkan sumbatan dari tempat aman. Pemeriksaan bagian dalam serta penanganan benda berbahaya dilakukan petugas dewasa. Pertemuan pembagian tugas terbuka bagi wakil kelas yang bersedia.
+Kelompok menulis ajakan “Jaga meja tetap bersih untuk pengguna berikutnya”. Mengapa pesan itu penting?
 
-Siapa yang dapat mengikuti pertemuan menurut keterangan ini?
+- **A.** Meja digunakan bergantian sehingga kebersihannya menjadi tanggung jawab bersama.
+- **B.** Meja hanya boleh dipakai penulis poster.
+- **C.** Pesan membuat seluruh meja menjadi milik kelompok.
+- **D.** Pengguna berikutnya tidak mempunyai hak menggunakan meja.
 
-A. semua orang harus masuk saluran dahulu
-B. wakil kelas yang bersedia
-C. hanya pemilik suara paling keras
-D. hanya satu keluarga tertentu
+**Kunci: A.** Ruang bersama tetap nyaman jika setiap pengguna ikut menjaganya.
 
-**Kunci: B.** Pertemuan dinyatakan terbuka bagi wakil kelas yang bersedia, bukan dibatasi pada keluarga atau kekuatan suara.
+## 23. Mudah — ID 70944
 
-## 19. Mudah
+Sinta mempunyai usul tempat penyimpanan pot, tetapi belum berani menyampaikannya di rapat. Sikap pemimpin kelompok yang baik adalah ...
 
-Warga sekolah merencanakan perawatan saluran. Murid bertugas membuat pengingat dan melaporkan sumbatan dari tempat aman. Pemeriksaan bagian dalam serta penanganan benda berbahaya dilakukan petugas dewasa. Pertemuan pembagian tugas terbuka bagi wakil kelas yang bersedia.
+- **A.** Memutuskan bahwa Sinta tidak boleh ikut lagi.
+- **B.** Mengumumkan isi usul yang belum diketahui.
+- **C.** Mengabaikannya karena belum berbicara pertama.
+- **D.** Memberinya kesempatan menyampaikan usul tanpa memaksa.
 
-Melaporkan sumbatan dapat menjadi bentuk ...
+**Kunci: D.** Memberikan waktu dan pilihan untuk menyampaikan pendapat membantu keterlibatan yang adil.
 
-A. kepedulian melalui peran yang aman
-B. penolakan bekerja sama dalam semua keadaan
-C. pengambilalihan tugas semua petugas
-D. kewajiban menangani semua bahaya sendiri
+## 24. Mudah — ID 70946
 
-**Kunci: A.** Kepedulian tidak selalu berarti melakukan pekerjaan berisiko. Menyampaikan informasi dari tempat aman mendukung penanganan bersama.
+Poster memuat saran perawatan kebun dari buku perpustakaan. Apa yang perlu disertakan?
 
-## 20. Mudah
+- **A.** Nama semua orang yang pernah ke kebun.
+- **B.** Keterangan buku yang digunakan sebagai sumber.
+- **C.** Harga seluruh pot di sekolah.
+- **D.** Judul buku lain yang tidak digunakan.
 
-Warga sekolah merencanakan perawatan saluran. Murid bertugas membuat pengingat dan melaporkan sumbatan dari tempat aman. Pemeriksaan bagian dalam serta penanganan benda berbahaya dilakukan petugas dewasa. Pertemuan pembagian tugas terbuka bagi wakil kelas yang bersedia.
+**Kunci: B.** Sumber yang tepat memungkinkan pembaca menelusuri informasi dan menghargai asalnya.
 
-Petunjuk “dari tempat aman” perlu ...
+## 25. Mudah — ID 70948
 
-A. diganti dengan masuk bersama teman
-B. berlaku hanya sesudah saluran selesai dirawat
-C. diikuti meskipun murid ingin membantu cepat
-D. diabaikan bila sumbatan terlihat dekat
+Satu sudut halaman belum berhasil dirapikan pada jadwal hari ini. Apa yang tepat dicatat kelompok?
 
-**Kunci: C.** Batas keselamatan berlaku selama melapor. Keinginan membantu cepat tidak menjadi izin memasuki bagian yang berisiko.
+- **A.** Semua halaman selesai karena sebagian sudah rapi.
+- **B.** Seluruh hasil hari ini tidak berguna.
+- **C.** Bagian itu belum selesai dan perlu dibahas untuk tindak lanjut.
+- **D.** Bagian yang belum selesai tidak perlu disebut.
 
-## 21. Mudah
+**Kunci: C.** Laporan jujur mengakui capaian sekaligus menunjukkan pekerjaan yang masih diperlukan.
 
-Kelas membuat pengingat hemat listrik. Setelah ruangan tidak dipakai, guru memeriksa lampu dan alat. Murid boleh mengingatkan, tetapi tidak membongkar kabel atau memperbaiki sambungan sendiri. Kelompok gambar dan kelompok tulisan menyusun poster dengan menyebut sumber informasi yang dipakai.
+## 26. Mudah — ID 70950
 
-Yang memeriksa lampu serta alat setelah ruang tak dipakai ialah ...
+Taman kecil memiliki jalan masuk yang juga dilalui murid lain. Saat menghias sudut taman, kelompok perlu ...
 
-A. pemilik poster terbesar
-B. pengunjung tanpa arahan
-C. murid yang membongkar kabel
-D. guru
+- **A.** Memakai seluruh jalan sebagai tempat alat.
+- **B.** Menutup jalan sampai akhir minggu tanpa persetujuan.
+- **C.** Memindahkan barang pengguna lain tanpa izin.
+- **D.** Menyisakan jalan masuk agar tetap dapat digunakan.
 
-**Kunci: D.** Guru merupakan pihak pemeriksa menurut rencana; murid mempunyai peran mengingatkan dan menyusun bahan komunikasi.
+**Kunci: D.** Jalan masuk adalah fasilitas bersama yang aksesnya perlu dijaga.
 
-## 22. Mudah
+## 27. Mudah — ID 70952
 
-Kelas membuat pengingat hemat listrik. Setelah ruangan tidak dipakai, guru memeriksa lampu dan alat. Murid boleh mengingatkan, tetapi tidak membongkar kabel atau memperbaiki sambungan sendiri. Kelompok gambar dan kelompok tulisan menyusun poster dengan menyebut sumber informasi yang dipakai.
+Kelompok membagi pekerjaan antara penulis catatan, pembuat gambar dan pengumpul usul. Apa manfaat pembagian itu?
 
-Pekerjaan yang tidak ditugaskan kepada murid ialah ...
+- **A.** Hanya satu jenis sumbangan yang boleh dihargai.
+- **B.** Setiap anggota dapat memberi sumbangan yang sesuai dengan perannya.
+- **C.** Semua anggota harus mengerjakan hal yang sama setiap saat.
+- **D.** Pekerjaan dapat selesai tanpa saling memberi informasi.
 
-A. membongkar kabel
-B. menggambar poster
-C. menulis pengingat
-D. mengingatkan guru
+**Kunci: B.** Pembagian peran memberi kesempatan kontribusi yang beragam, disertai kerja sama.
 
-**Kunci: A.** Batas tugas secara tegas melarang membongkar atau memperbaiki sambungan sendiri, bukan melarang sumbangan aman lainnya.
+## 28. Mudah — ID 70954
 
-## 23. Mudah
+Seorang teman lupa mengembalikan lem. Kalimat pengingat yang baik adalah ...
 
-Kelas membuat pengingat hemat listrik. Setelah ruangan tidak dipakai, guru memeriksa lampu dan alat. Murid boleh mengingatkan, tetapi tidak membongkar kabel atau memperbaiki sambungan sendiri. Kelompok gambar dan kelompok tulisan menyusun poster dengan menyebut sumber informasi yang dipakai.
+- **A.** “Kamu tidak boleh ikut kelompok lagi!”
+- **B.** “Kalau sudah selesai, tolong kembalikan lem ke rak, ya.”
+- **C.** “Simpan saja lem itu agar teman lain tidak bisa memakai.”
+- **D.** “Semua alat hilang karena kamu!”
 
-Poster dikerjakan oleh ...
+**Kunci: B.** Pengingat sopan menjelaskan tindakan yang diperlukan tanpa menuduh atau mempermalukan.
 
-A. pemilik alat pribadi saja
-B. semua petugas kabel
-C. satu pembaca saja tanpa penyusun
-D. kelompok gambar dan kelompok tulisan
+## 29. Mudah — ID 70956
 
-**Kunci: D.** Rencana menyebut dua kelompok dengan peran penyusunan berbeda yang dapat saling melengkapi.
+Kelompok ingin memperbaiki kegiatan minggu depan. Apa yang paling bermanfaat dilakukan setelah kegiatan selesai?
 
-## 24. Mudah
+- **A.** Membahas apa yang berjalan baik dan bagian yang perlu diperbaiki.
+- **B.** Menghapus catatan semua kegiatan.
+- **C.** Menganggap rencana selalu tepat tanpa melihat hasil.
+- **D.** Mengulang seluruh jadwal tanpa mendengar masukan.
 
-Kelas membuat pengingat hemat listrik. Setelah ruangan tidak dipakai, guru memeriksa lampu dan alat. Murid boleh mengingatkan, tetapi tidak membongkar kabel atau memperbaiki sambungan sendiri. Kelompok gambar dan kelompok tulisan menyusun poster dengan menyebut sumber informasi yang dipakai.
+**Kunci: A.** Evaluasi bersama membantu menentukan perbaikan berdasarkan pengalaman.
 
-Mengapa sumber informasi dicantumkan?
+## 30. Mudah — ID 70958
 
-A. agar semua isi otomatis tak mungkin salah
-B. agar isi dapat ditelusuri dan sumbangan sumber dihargai
-C. agar gambar tidak perlu sesuai tulisan
-D. agar nama pembaca mengganti semua penulis
+Taman selesai dirapikan hari ini. Agar manfaatnya bertahan, langkah berikut yang tepat ialah ...
 
-**Kunci: B.** Pencantuman sumber mendukung penelusuran serta pengakuan, tanpa menjadi jaminan seluruh isi pasti bebas kekeliruan.
+- **A.** Menyepakati cara merawat taman secara berkala dengan guru.
+- **B.** Melepas semua jadwal karena proyek pertama selesai.
+- **C.** Mengunci taman dari semua warga sekolah selamanya.
+- **D.** Menyerahkan seluruh tanggung jawab kepada satu murid tanpa kesepakatan.
 
-## 25. Mudah
+**Kunci: A.** Merawat ruang bersama memerlukan tindak lanjut yang teratur, bukan hanya kegiatan sekali.
 
-Kelas membuat pengingat hemat listrik. Setelah ruangan tidak dipakai, guru memeriksa lampu dan alat. Murid boleh mengingatkan, tetapi tidak membongkar kabel atau memperbaiki sambungan sendiri. Kelompok gambar dan kelompok tulisan menyusun poster dengan menyebut sumber informasi yang dipakai.
+## 31. Sedang — ID 70960
 
-Kepedulian hemat listrik dalam cerita dapat dilakukan dengan ...
+Kegiatan semula akan dilakukan Jumat di halaman. Karena hujan, guru mengumumkan kegiatan tetap Jumat, tetapi di kelas dan berfokus pada pembuatan label. Bagian rencana manakah yang berubah?
 
-A. menyalakan semua lampu kosong
-B. menghapus petunjuk keselamatan
-C. mengingatkan pemeriksaan ruang sesuai peran
-D. membuka sambungan sendiri agar cepat
+- **A.** Hari dan tempat, bukan jenis kegiatan.
+- **B.** Tempat dan jenis kegiatan, bukan harinya.
+- **C.** Hari dan jenis kegiatan, bukan tempat.
+- **D.** Seluruh rencana dibatalkan.
 
-**Kunci: C.** Mengingatkan sesuai pembagian tugas membantu tujuan tanpa melampaui batas keselamatan pekerjaan listrik.
+**Kunci: B.** Jumat tetap menjadi hari kegiatan; halaman dan kegiatan luar diganti kelas serta pembuatan label.
 
-## 26. Mudah
+## 32. Sedang — ID 70962
 
-Pertemuan taman lingkungan mengundang dua wakil murid dan seorang guru. Mereka membawa catatan kebutuhan tempat duduk, tempat sampah, dan jalan masuk yang tidak terhalang. Catatan warga lain tetap didengar. Keputusan akan dibahas bersama, bukan ditetapkan dari umur penulis catatan.
+Murid yang bertugas merapikan bahan tidak dapat ikut saat kegiatan pagi, tetapi dapat membantu menyusun laporan pada sore hari. Kelompok belum mulai menyusun laporan. Keputusan yang mendukung keikutsertaannya ialah ...
 
-Dua wakil murid hadir bersama satu guru. Jumlah orang dalam rombongan itu ialah ...
+- **A.** Menghapus namanya sebelum berbicara dengannya.
+- **B.** Mencatatnya hadir pagi walaupun tidak hadir.
+- **C.** Menganggap tugas sore tidak berhubungan dengan proyek.
+- **D.** Menyepakati tugas laporan yang sesuai dan mencatat sumbangannya.
 
-A. satu
-B. empat
-C. dua
-D. tiga
+**Kunci: D.** Peran lain yang sesuai kebutuhan proyek memungkinkan kontribusi tanpa membuat catatan kehadiran palsu.
 
-**Kunci: D.** Rombongan terdiri atas 2+1=3 orang, tanpa menambahkan semua warga yang tidak disebut sebagai bagian rombongan itu.
+## 33. Sedang — ID 70964
 
-## 27. Mudah
+Rencana kelas menyebut tujuh papan akan dipasang. Foto setelah kegiatan memperlihatkan lima papan. Dua papan lainnya belum dilaporkan. Catatan yang paling tepat sekarang adalah ...
 
-Pertemuan taman lingkungan mengundang dua wakil murid dan seorang guru. Mereka membawa catatan kebutuhan tempat duduk, tempat sampah, dan jalan masuk yang tidak terhalang. Catatan warga lain tetap didengar. Keputusan akan dibahas bersama, bukan ditetapkan dari umur penulis catatan.
+- **A.** Ketujuh papan sudah terpasang karena tercantum dalam rencana.
+- **B.** Dua papan pasti rusak.
+- **C.** Lima papan terlihat terpasang; keadaan dua sisanya perlu dipastikan.
+- **D.** Tidak ada papan terpasang karena foto tidak lengkap.
 
-Salah satu kebutuhan yang dicatat ialah ...
+**Kunci: C.** Foto mendukung lima papan terpasang, sedangkan dua belum dapat dipastikan dari data itu.
 
-A. taman harus tanpa tempat sampah
-B. jalan masuk yang tidak terhalang
-C. pintu harus selalu ditutup barang
-D. semua bangku hanya untuk satu kelompok
+## 34. Sedang — ID 70966
 
-**Kunci: B.** Catatan memuat akses masuk yang lapang bersama kebutuhan tempat duduk serta tempat sampah.
+Jadwal tugas telah disampaikan secara lisan kepada tiga kelompok. Kelompok keempat sedang belajar di ruang lain. Cara memastikan informasi sampai kepada semua adalah ...
 
-## 28. Mudah
+- **A.** Mengganti jadwal kelompok keempat tanpa memberi tahu.
+- **B.** Menulis bahwa semua hadir saat pengumuman.
+- **C.** Menyampaikan jadwal yang sama kepada kelompok keempat dan memastikan mereka menerimanya.
+- **D.** Mengulang pengumuman hanya kepada tiga kelompok pertama.
 
-Pertemuan taman lingkungan mengundang dua wakil murid dan seorang guru. Mereka membawa catatan kebutuhan tempat duduk, tempat sampah, dan jalan masuk yang tidak terhalang. Catatan warga lain tetap didengar. Keputusan akan dibahas bersama, bukan ditetapkan dari umur penulis catatan.
+**Kunci: C.** Kelompok yang belum menerima perlu diberi informasi dan kesempatan memahaminya.
 
-Catatan warga lain menurut rencana ...
+## 35. Sedang — ID 70968
 
-A. hanya dibaca jika penulisnya tertua
-B. tetap didengar
-C. dihapus karena bukan tulisan murid
-D. selalu dianggap keputusan final
+Sesudah giliran kelompok K, kotak pensil kelas tidak berada di tempatnya. Tidak ada catatan siapa yang memindahkannya. Bagaimana laporan awal seharusnya ditulis?
 
-**Kunci: B.** Pertemuan membuka ruang bagi catatan pihak lain. Penulis catatan tidak ditentukan sebagai satu-satunya pemutus.
+- **A.** Kelompok K pasti mengambil kotak itu.
+- **B.** Ketua kelompok K telah merusak kotak.
+- **C.** Kotak sudah kembali karena dicatat pernah ada.
+- **D.** Kotak belum ditemukan di tempat biasa; perlu ditanyakan dan dicari bersama guru.
 
-## 29. Mudah
+**Kunci: D.** Waktu penemuan tidak membuktikan pelaku. Laporan menyebut fakta yang diketahui dan langkah pencarian.
 
-Pertemuan taman lingkungan mengundang dua wakil murid dan seorang guru. Mereka membawa catatan kebutuhan tempat duduk, tempat sampah, dan jalan masuk yang tidak terhalang. Catatan warga lain tetap didengar. Keputusan akan dibahas bersama, bukan ditetapkan dari umur penulis catatan.
+## 36. Sedang — ID 70970
 
-Dasar penetapan keputusan yang dijelaskan ialah ...
+Panitia memiliki 15 lembar kertas layak. Enam untuk poster dan lima untuk label. Empat lembar tersisa disimpan untuk kegiatan berikutnya. Catatan penggunaan yang tepat ialah ...
 
-A. pembahasan bersama
-B. siapa yang datang paling akhir
-C. ukuran tulisan saja
-D. umur penulis saja
+- **A.** Sebelas dipakai, empat disimpan.
+- **B.** Lima belas dipakai, empat disimpan.
+- **C.** Empat dipakai, sebelas disimpan.
+- **D.** Sepuluh dipakai, lima disimpan.
 
-**Kunci: A.** Rencana membedakan pembahasan kebutuhan dari pemilihan berdasarkan umur atau ciri tampilan catatan.
+**Kunci: A.** Enam ditambah lima adalah sebelas. Dari 15 lembar, empat masih tersedia.
 
-## 30. Mudah
+## 37. Sedang — ID 70972
 
-Pertemuan taman lingkungan mengundang dua wakil murid dan seorang guru. Mereka membawa catatan kebutuhan tempat duduk, tempat sampah, dan jalan masuk yang tidak terhalang. Catatan warga lain tetap didengar. Keputusan akan dibahas bersama, bukan ditetapkan dari umur penulis catatan.
+Ada dua usulan tempat poster: di dinding yang mudah dibaca dari jalan dan di belakang lemari yang hanya dapat dilihat anggota kelompok. Pesan ditujukan kepada semua pengguna kelas. Pilihan yang sesuai tujuan adalah ...
 
-Catatan kebutuhan dibawa supaya ...
+- **A.** Belakang lemari, meskipun pengguna lain tidak dapat melihatnya.
+- **B.** Kedua tempat wajib dipakai walaupun izin hanya untuk satu.
+- **C.** Tidak memasang poster agar tidak ada yang membacanya.
+- **D.** Dinding yang mudah dibaca, setelah mendapat izin pemasangan.
 
-A. pembahasan mempunyai informasi tentang keperluan taman
-B. semua perbedaan langsung dihapus
-C. hanya pembawa catatan mendapat tempat duduk
-D. setiap usul pasti diterima tanpa dibahas
+**Kunci: D.** Tujuan komunikasi untuk semua pengguna memerlukan letak yang mudah dilihat dan izin yang sesuai.
 
-**Kunci: A.** Informasi kebutuhan membantu pembahasan. Membawa catatan tidak menjadikan semua isi otomatis keputusan atau hak eksklusif.
+## 38. Sedang — ID 70974
 
-## 31. Sedang
+Kelompok Biru membuat enam label, kelompok Hijau membuat empat. Dua label Biru belum jelas tulisannya, sedangkan semua label Hijau sudah diperiksa dan layak. Label Biru yang lain juga telah diperiksa dan layak. Berapa label siap dipasang?
 
-Kerja bakti semula direncanakan di halaman pukul 08.00. Hujan membuat halaman belum aman. Guru memindahkan kegiatan murid ke ruang belajar untuk membuat label; perawatan luar ditunda sampai dinyatakan aman. Hari tetap sama dan tugas mencatat bahan tetap berlaku. Pengumuman terbaru telah dikirim, tetapi satu anggota belum menerimanya.
+- **A.** Delapan.
+- **B.** Sepuluh.
+- **C.** Enam.
+- **D.** Empat.
 
-Apa yang berubah dan apa yang tetap?
+**Kunci: A.** Empat label Biru dan empat Hijau telah dinyatakan layak, sehingga delapan siap.
 
-A. hanya warna label yang berubah
-B. tempat serta kegiatan luar menyesuaikan, hari dan tugas mencatat bahan tetap
-C. semua kewajiban dihapus
-D. hari pasti berganti
+## 39. Sedang — ID 70976
 
-**Kunci: B.** Pengumuman membatasi perubahan pada tempat/kegiatan luar. Dua bagian yang disebut tetap tidak boleh dianggap hilang.
+Pengelola ruang baca mengizinkan poster ditempel di papan informasi, bukan di rak buku. Kelompok menemukan bahwa rancangan posternya terlalu besar untuk papan itu. Langkah terbaik adalah ...
 
-## 32. Sedang
+- **A.** Memasang poster di rak karena ukurannya sudah telanjur besar.
+- **B.** Menyesuaikan ukuran poster agar dapat dipasang di tempat yang diizinkan.
+- **C.** Menutupi rak dengan poster tanpa berbicara kepada pengelola.
+- **D.** Mencoret aturan pada papan informasi.
 
-Kerja bakti semula direncanakan di halaman pukul 08.00. Hujan membuat halaman belum aman. Guru memindahkan kegiatan murid ke ruang belajar untuk membuat label; perawatan luar ditunda sampai dinyatakan aman. Hari tetap sama dan tugas mencatat bahan tetap berlaku. Pengumuman terbaru telah dikirim, tetapi satu anggota belum menerimanya.
+**Kunci: B.** Menyesuaikan rancangan menjaga tujuan pesan tanpa mengabaikan izin penggunaan ruang.
 
-Apakah pindah ke ruang belajar berarti seluruh proyek batal?
+## 40. Sedang — ID 70978
 
-A. tidak, sehingga semua boleh langsung ke halaman
-B. ya, jika satu anggota belum menerima kabar
-C. ya, karena proyek hanya mungkin di luar
-D. tidak, bagian label masih dilaksanakan
+Nia membuat gambar tanaman, Danu menulis pesan, lalu Ica menyusun keduanya menjadi satu poster. Pada laporan, Ica ingin memakai keterangan bahwa poster dibuat olehnya seorang diri. Perbaikan yang paling tepat ialah ...
 
-**Kunci: D.** Penundaan bagian luar berbeda dari pembatalan seluruh kegiatan. Pekerjaan label tetap berlangsung di tempat yang dinyatakan aman.
+- **A.** Menuliskan Nia sebagai penggambar, Danu sebagai penulis pesan, dan Ica sebagai penyusun poster.
+- **B.** Menuliskan Ica sebagai penggambar, penulis, sekaligus penyusun.
+- **C.** Menuliskan Nia saja karena karya pertama berupa gambar.
+- **D.** Menghilangkan semua keterangan pembuat.
 
-## 33. Sedang
+**Kunci: A.** Penyusunan merupakan peran penting, tetapi tidak menggantikan asal gambar dan tulisan.
 
-Kerja bakti semula direncanakan di halaman pukul 08.00. Hujan membuat halaman belum aman. Guru memindahkan kegiatan murid ke ruang belajar untuk membuat label; perawatan luar ditunda sampai dinyatakan aman. Hari tetap sama dan tugas mencatat bahan tetap berlaku. Pengumuman terbaru telah dikirim, tetapi satu anggota belum menerimanya.
+## 41. Sedang — ID 70980
 
-Sebelum menyebut semua memperoleh informasi terbaru, perlu ...
+Dalam dua kegiatan menggambar yang jumlah tugasnya sama, kelas memakai 18 lembar baru pada hari pertama dan 11 pada hari kedua. Apa perubahan yang tercatat?
 
-A. menghapus nama anggota itu
-B. cukup mencatat pengumuman pernah dikirim
-C. memastikan anggota yang belum menerima mendapat pengumuman
-D. menganggap kabar lama sama dengan kabar baru
+- **A.** Pemakaian kertas baru berkurang tujuh lembar.
+- **B.** Seluruh persediaan kertas bertambah tujuh lembar.
+- **C.** Sebelas lembar bekas dibuang.
+- **D.** Kelas mengurangi jumlah tugas sebanyak tujuh.
 
-**Kunci: C.** Pengiriman belum membuktikan penerimaan setiap anggota. Satu status yang belum lengkap perlu ditindaklanjuti.
+**Kunci: A.** Selisih pemakaian lembar baru adalah 18 − 11 = 7; persediaan total dan banyaknya kertas dibuang tidak diberikan.
 
-## 34. Sedang
+## 42. Sedang — ID 70982
 
-Kerja bakti semula direncanakan di halaman pukul 08.00. Hujan membuat halaman belum aman. Guru memindahkan kegiatan murid ke ruang belajar untuk membuat label; perawatan luar ditunda sampai dinyatakan aman. Hari tetap sama dan tugas mencatat bahan tetap berlaku. Pengumuman terbaru telah dikirim, tetapi satu anggota belum menerimanya.
+Sebelum penghematan, satu kelompok memakai 20 lembar untuk 20 rancangan. Sesudahnya, kelompok lain memakai 12 lembar untuk 6 rancangan. Apakah 12 yang lebih kecil saja cukup untuk membuktikan pemakaian per rancangan berkurang?
 
-Laporan “hari berubah karena tempat pindah” bertentangan dengan ...
+- **A.** Ya, karena 12 selalu menunjukkan penggunaan per rancangan lebih hemat.
+- **B.** Ya, karena jumlah rancangan tidak memengaruhi pemakaian.
+- **C.** Tidak; jumlah rancangan berbeda dan rata-rata perlu dibandingkan.
+- **D.** Tidak; angka pemakaian tidak boleh dibandingkan sama sekali.
 
-A. pengumuman sudah dikirim
-B. keterangan label dibuat di dalam
-C. keterangan bahwa hari tetap sama
-D. fakta bahwa halaman belum aman
+**Kunci: C.** Kegiatan pertama memakai rata-rata satu lembar per rancangan, yang kedua dua. Total lebih kecil belum berarti pemakaian per rancangan berkurang.
 
-**Kunci: C.** Perubahan tempat tidak otomatis mengubah hari. Sumber menyebut hari tetap sehingga klaim tersebut perlu dikoreksi.
+## 43. Sedang — ID 70984
 
-## 35. Sedang
+Catatan satu minggu menunjukkan kelas lebih jarang meminta kertas baru. Belum ada pengamatan terhadap kelas lain. Judul laporan yang akurat adalah ...
 
-Kerja bakti semula direncanakan di halaman pukul 08.00. Hujan membuat halaman belum aman. Guru memindahkan kegiatan murid ke ruang belajar untuk membuat label; perawatan luar ditunda sampai dinyatakan aman. Hari tetap sama dan tugas mencatat bahan tetap berlaku. Pengumuman terbaru telah dikirim, tetapi satu anggota belum menerimanya.
+- **A.** “Seluruh sekolah tidak lagi membutuhkan kertas baru.”
+- **B.** “Permintaan kertas baru di kelas kami berkurang pada minggu pengamatan.”
+- **C.** “Penggunaan kertas baru seluruh kota telah berhenti.”
+- **D.** “Semua kelas berhasil mencapai hasil yang sama.”
 
-Bagian yang masih perlu dicatat selama kegiatan dalam ruang ialah ...
+**Kunci: B.** Catatan terbatas pada satu kelas dan satu minggu, sehingga klaim juga perlu dibatasi.
 
-A. tanggal baru yang tidak diumumkan
-B. bahwa hujan pasti berhenti
-C. semua murid sudah bekerja di luar
-D. bahan yang dipakai
+## 44. Sedang — ID 70986
 
-**Kunci: D.** Tugas pencatatan bahan secara tegas tetap berlaku. Bagian lain pada pilihan menambah peristiwa yang tidak dinyatakan terjadi.
+Sumbangan kertas bekas terdiri atas lembar kosong, lembar rusak, dan lembar berisi pesan pribadi. Guru meminta murid membuat rancangan dari bahan yang layak. Cara memilih yang sesuai adalah ...
 
-## 36. Sedang
+- **A.** Memakai lembar kosong yang sudah dinyatakan layak; pisahkan bahan lain bersama guru.
+- **B.** Memakai semua lembar karena semuanya merupakan sumbangan.
+- **C.** Menggunakan lembar pribadi sebagai contoh yang dipajang.
+- **D.** Memilih lembar hanya berdasarkan ukuran, tanpa pemeriksaan.
 
-Delapan pot perlu diberi label. Ana membuat tiga, Beni tiga, Cici dua. Dua label Ana kemudian diperbaiki Dodi tanpa menambah label baru. Sebelum dipasang, guru memeriksa seluruh label. Nama pembuat dan pemeriksa dicatat terpisah dari nama orang yang memasang.
+**Kunci: A.** Pemanfaatan kembali memerlukan kelayakan dan perlindungan informasi pribadi, bukan sekadar ketersediaan.
 
-Jumlah label berbeda setelah perbaikan ialah ...
+## 45. Sedang — ID 70988
 
-A. delapan
-B. sepuluh
-C. tiga
-D. enam
+Pemeriksaan pagi mencatat 9 dari 12 alat berada di raknya. Sore hari semua alat diperiksa dan 11 berada di rak. Kesimpulan berdasarkan catatan adalah ...
 
-**Kunci: A.** Perbaikan mengubah dua benda yang ada. Jumlah 3+3+2 tetap delapan karena tidak ada label baru.
+- **A.** Tiga alat baru telah dibeli.
+- **B.** Seluruh alat telah berada di rak.
+- **C.** Jumlah alat yang berada di rak bertambah dua.
+- **D.** Tiga alat hilang pada sore hari.
 
-## 37. Sedang
+**Kunci: C.** Jumlah yang berada di rak berubah dari sembilan menjadi sebelas, naik dua. Satu dari 12 belum berada di rak.
 
-Delapan pot perlu diberi label. Ana membuat tiga, Beni tiga, Cici dua. Dua label Ana kemudian diperbaiki Dodi tanpa menambah label baru. Sebelum dipasang, guru memeriksa seluruh label. Nama pembuat dan pemeriksa dicatat terpisah dari nama orang yang memasang.
+## 46. Sedang — ID 70990
 
-Peran Dodi yang langsung didukung cerita ialah ...
+Dalam permainan persediaan proyek, Paket A berisi empat label dengan harga tiga kupon, Paket B berisi enam label dengan harga lima kupon. Anggaran enam kupon dan kebutuhan sedikitnya delapan label. Paket boleh dibeli berulang. Rencana yang memenuhi keduanya adalah ...
 
-A. memeriksa sebagai guru
-B. membuat semua delapan label sejak awal
-C. menambah dua pot baru
-D. memperbaiki dua label Ana
+- **A.** Satu A dan satu B.
+- **B.** Dua Paket B.
+- **C.** Satu Paket B saja.
+- **D.** Dua Paket A.
 
-**Kunci: D.** Sumbangan memperbaiki dicatat sesuai kegiatannya. Itu tidak mengubah Dodi menjadi pembuat semua label atau menambah pot.
+**Kunci: D.** Dua A menghasilkan delapan label dengan biaya enam kupon. Pilihan lainnya melampaui anggaran atau tidak memenuhi jumlah.
 
-## 38. Sedang
+## 47. Sedang — ID 70992
 
-Delapan pot perlu diberi label. Ana membuat tiga, Beni tiga, Cici dua. Dua label Ana kemudian diperbaiki Dodi tanpa menambah label baru. Sebelum dipasang, guru memeriksa seluruh label. Nama pembuat dan pemeriksa dicatat terpisah dari nama orang yang memasang.
+Kebutuhan papan nama adalah 10 lembar. Kotak pertama berisi empat yang sudah layak, kotak kedua tiga yang layak dan dua yang belum diperiksa. Berapa lembar lagi yang diperlukan berdasarkan stok layak saat ini?
 
-Mengapa pembuat dan pemasang dicatat berbeda?
+- **A.** Satu lembar.
+- **B.** Tiga lembar.
+- **C.** Dua lembar.
+- **D.** Lima lembar.
 
-A. kedua pekerjaan dapat dilakukan orang berbeda
-B. hanya pekerjaan memasang yang dihargai
-C. pembuat tidak boleh ikut memasang
-D. pemasang selalu pencipta seluruh tulisan
+**Kunci: B.** Tujuh lembar sudah layak; kekurangan terhadap sepuluh adalah tiga. Dua yang belum diperiksa belum masuk stok siap.
 
-**Kunci: A.** Perbedaan peran mempertahankan asal karya dan pelaksanaan, tanpa meniadakan nilai salah satunya.
+## 48. Sedang — ID 70994
 
-## 39. Sedang
+Kelompok menerima 12 kupon permainan. Lima dipakai untuk kertas dan tiga dipakai untuk alat. Dua kupon direncanakan untuk besok, tetapi belum digunakan. Berapa kupon yang masih tersedia hari ini?
 
-Delapan pot perlu diberi label. Ana membuat tiga, Beni tiga, Cici dua. Dua label Ana kemudian diperbaiki Dodi tanpa menambah label baru. Sebelum dipasang, guru memeriksa seluruh label. Nama pembuat dan pemeriksa dicatat terpisah dari nama orang yang memasang.
+- **A.** Dua.
+- **B.** Enam.
+- **C.** Delapan.
+- **D.** Empat.
 
-Jika satu label belum diperiksa, klaim semua label siap dipasang perlu ...
+**Kunci: D.** Biaya aktual lima ditambah tiga adalah delapan; sisa 12 − 8 = 4. Rencana besok belum menjadi pemakaian.
 
-A. menganggap pemeriksaan dua label sama dengan delapan
-B. menunggu pemeriksaan label yang tersisa
-C. menghapus semua label yang sudah diperiksa
-D. dipertahankan karena jumlah label cukup
+## 49. Sedang — ID 70996
 
-**Kunci: B.** Jumlah yang cukup tidak otomatis berarti seluruh tahap pemeriksaan selesai. Satu label masih perlu ditangani.
+Empat kelompok memerlukan masing-masing satu gunting kertas yang digunakan bergantian dengan pengawasan guru. Hanya dua tersedia. Cara memenuhi kebutuhan tanpa menambah alat adalah ...
 
-## 40. Sedang
+- **A.** Memberi dua alat pada satu kelompok untuk semua waktu.
+- **B.** Menghapus tugas dua kelompok lainnya.
+- **C.** Meminta empat kelompok memakai dua alat pada waktu yang sama tanpa jadwal.
+- **D.** Membuat dua giliran dengan dua kelompok per giliran dan mengembalikan alat setelah selesai.
 
-Delapan pot perlu diberi label. Ana membuat tiga, Beni tiga, Cici dua. Dua label Ana kemudian diperbaiki Dodi tanpa menambah label baru. Sebelum dipasang, guru memeriksa seluruh label. Nama pembuat dan pemeriksa dicatat terpisah dari nama orang yang memasang.
+**Kunci: D.** Dua kelompok dapat memakai dua alat pada giliran pertama, dua lainnya pada giliran berikutnya.
 
-Catatan yang menjaga jumlah dan kontribusi ialah ...
+## 50. Sedang — ID 70998
 
-A. delapan label; Ana/Beni/Cici membuat dan Dodi memperbaiki dua label Ana
-B. enam label karena dua diperbaiki
-C. sepuluh label seluruhnya buatan Dodi
-D. delapan label tanpa sumbangan Dodi sama sekali
+Catatan awal menyebut delapan kartu siap dan empat belum diperiksa. Setelah pemeriksaan, tiga dari empat kartu itu layak dan satu tidak. Tidak ada kartu yang dipakai. Catatan baru yang tepat ialah ...
 
-**Kunci: A.** Jumlah benda tetap delapan, sedangkan jenis sumbangan bertambah pada perbaikan. Catatan dapat memuat keduanya tanpa menggandakan benda.
+- **A.** Delapan siap, empat belum diperiksa.
+- **B.** Sebelas siap, satu tidak layak, tidak ada yang belum diperiksa.
+- **C.** Dua belas siap, tidak ada yang tidak layak.
+- **D.** Tiga siap, sembilan tidak layak.
 
-## 41. Sedang
+**Kunci: B.** Tiga kartu berpindah ke kategori siap sehingga jumlahnya sebelas; satu tidak layak, dan semua sudah diperiksa.
 
-Program kertas mencatat 20 lembar baru untuk 20 tugas sebelum program, dan 12 lembar baru untuk 20 tugas sebanding sesudah program. Sisa kebutuhan memakai kertas bekas layak yang sudah diperiksa. Angka yang dicatat adalah pemakaian lembar baru, bukan jumlah semua kertas di gudang atau jumlah pohon yang tumbuh.
+## 51. Sedang — ID 71000
 
-Pemakaian lembar baru turun sebanyak ...
+Poster hasil kegiatan hanya boleh menampilkan foto benda dan catatan pencapaian, tanpa nama pribadi. Rancangan L memuat foto pot serta angka hasil, tetapi juga nama lengkap seorang murid. Apa yang perlu diubah?
 
-A. delapan lembar
-B. dua belas lembar
-C. tiga puluh dua lembar
-D. dua puluh lembar
+- **A.** Hapus angka hasil saja.
+- **B.** Hapus nama pribadi; pertahankan foto pot dan catatan hasil.
+- **C.** Ganti foto pot dengan foto murid.
+- **D.** Hapus isi poster dan pertahankan nama pribadi.
 
-**Kunci: A.** Perubahan yang dicatat 20−12=8 lembar baru lebih sedikit untuk jumlah tugas yang sama.
+**Kunci: B.** Nama lengkap tidak diizinkan, sedangkan foto benda dan hasil justru merupakan bagian yang diperlukan.
 
-## 42. Sedang
+## 52. Sedang — ID 71002
 
-Program kertas mencatat 20 lembar baru untuk 20 tugas sebelum program, dan 12 lembar baru untuk 20 tugas sebanding sesudah program. Sisa kebutuhan memakai kertas bekas layak yang sudah diperiksa. Angka yang dicatat adalah pemakaian lembar baru, bukan jumlah semua kertas di gudang atau jumlah pohon yang tumbuh.
+Petunjuk tugas dibuat dalam tulisan dan rekaman lisan. Tulisan menetapkan pukul 09.00, rekaman menyebut 10.00. Guru belum memutuskan waktu yang benar. Apa langkah kelompok?
 
-Mengapa jumlah tugas disebut sama?
+- **A.** Mengikuti waktu yang disukai masing-masing kelompok.
+- **B.** Menggabungkan kedua waktu menjadi 19.00.
+- **C.** Membuang semua petunjuk tanpa menanyakan waktu.
+- **D.** Memastikan waktu kepada guru, lalu memperbaiki kedua bentuk informasi agar seragam.
 
-A. agar semua hasil gambar pasti sama
-B. agar jumlah pohon dapat dihitung langsung
-C. agar pembandingan kebutuhan tugas lebih sepadan
-D. agar kertas bekas tidak perlu diperiksa
+**Kunci: D.** Dua bentuk untuk akses berbeda harus menyampaikan isi yang sama; waktu yang benar perlu dipastikan.
 
-**Kunci: C.** Kesetaraan tugas membantu membandingkan pemakaian tanpa mencampurkan perubahan banyak tugas.
+## 53. Sedang — ID 71004
 
-## 43. Sedang
+Empat label telah ditulis. Dua label sudah diperiksa guru dan siap ditempel, dua lainnya belum. Apa yang dapat dikerjakan tanpa melanggar aturan bahwa setiap label harus diperiksa?
 
-Program kertas mencatat 20 lembar baru untuk 20 tugas sebelum program, dan 12 lembar baru untuk 20 tugas sebanding sesudah program. Sisa kebutuhan memakai kertas bekas layak yang sudah diperiksa. Angka yang dicatat adalah pemakaian lembar baru, bukan jumlah semua kertas di gudang atau jumlah pohon yang tumbuh.
+- **A.** Memasang keempat label karena sudah ditulis.
+- **B.** Memasang dua yang siap dan membawa sisanya untuk diperiksa.
+- **C.** Memasang dua yang belum diperiksa terlebih dahulu.
+- **D.** Mengganti nama pemeriksa tanpa pemeriksaan.
 
-Klaim mana melampaui data yang diukur?
+**Kunci: B.** Aturan dipenuhi untuk dua label pertama. Dua label lain perlu menunggu pemeriksaan.
 
-A. sesudah program dipakai 12 lembar baru
-B. program membuktikan seluruh pohon di lingkungan langsung bertambah
-C. jumlah tugas sebelum dan sesudah sama
-D. pemakaian lembar baru turun pada tugas yang dicatat
+## 54. Sedang — ID 71006
 
-**Kunci: B.** Data hanya mengukur lembar baru pada tugas, bukan pertumbuhan pohon atau seluruh dampak lingkungan.
+Tiga kelompok mendukung letak rak di dekat dinding. Satu kelompok mengingatkan bahwa posisi itu berpotensi menghalangi akses ke pintu. Sebelum memutuskan, apa tindakan tepat?
 
-## 44. Sedang
+- **A.** Mengabaikan akses pintu karena tiga kelompok sudah mendukung.
+- **B.** Mencoret usul seluruh kelompok pendukung.
+- **C.** Memeriksa akses pintu bersama guru dan mempertimbangkan masukan kelompok itu.
+- **D.** Memilih posisi berdasarkan urutan pembicara saja.
 
-Program kertas mencatat 20 lembar baru untuk 20 tugas sebelum program, dan 12 lembar baru untuk 20 tugas sebanding sesudah program. Sisa kebutuhan memakai kertas bekas layak yang sudah diperiksa. Angka yang dicatat adalah pemakaian lembar baru, bukan jumlah semua kertas di gudang atau jumlah pohon yang tumbuh.
+**Kunci: C.** Jumlah pendukung bukan alasan mengabaikan masalah keselamatan dan akses. Masukan perlu diperiksa sebelum keputusan.
 
-Mengapa kebutuhan memakai kertas bekas tetap perlu pemeriksaan?
+## 55. Sedang — ID 71008
 
-A. label bekas tidak otomatis menjamin layak untuk tujuan tugas
-B. jumlah tugas membuat kertas otomatis bersih
-C. pemakaian dua sisi selalu menghapus informasi pribadi
-D. semua bekas pasti tidak boleh dipakai
+Novi mengambil foto hasil kerja kelompok sesuai izin. Edo menulis laporan, lalu guru memeriksanya. Keterangan yang tidak mencampur peran adalah ...
 
-**Kunci: A.** Kelayakan perlu dinilai pada kondisi serta tujuan pemakaian. Status bekas saja tidak menjelaskan semua sifat bahan.
+- **A.** Seluruh laporan dibuat guru karena guru memeriksa.
+- **B.** Foto oleh Novi, laporan oleh Edo, pemeriksaan oleh guru.
+- **C.** Foto dan laporan oleh Edo karena ia menulis.
+- **D.** Seluruh proyek dikerjakan Novi karena ia memotret.
 
-## 45. Sedang
+**Kunci: B.** Foto, penulisan, dan pemeriksaan adalah kontribusi berbeda yang dapat diakui secara terpisah.
 
-Program kertas mencatat 20 lembar baru untuk 20 tugas sebelum program, dan 12 lembar baru untuk 20 tugas sebanding sesudah program. Sisa kebutuhan memakai kertas bekas layak yang sudah diperiksa. Angka yang dicatat adalah pemakaian lembar baru, bukan jumlah semua kertas di gudang atau jumlah pohon yang tumbuh.
+## 56. Sedang — ID 71010
 
-Laporan yang sesuai batas catatan ialah ...
+Satu anggota belum dapat membaca ukuran tulisan pada kartu tugas dari tempat duduknya. Kartu lebih besar sudah disediakan, tetapi belum dibagikan. Kapan kelompok dapat mencatat bahwa penyesuaian itu telah diterima?
 
-A. semua dampak lingkungan telah terukur
-B. tidak ada kertas lain yang digunakan
-C. pada tugas sebanding, pemakaian kertas baru berkurang delapan lembar
-D. gudang pasti hanya punya dua belas lembar
+- **A.** Saat kartu lebih besar baru direncanakan.
+- **B.** Saat anggota lain membaca kartu kecil.
+- **C.** Setelah kartu dibagikan kepada anggota tersebut dan dapat digunakannya.
+- **D.** Setelah kelompok menghapus nama anggota itu.
 
-**Kunci: C.** Laporan mempertahankan satuan, pembanding dan ruang pengamatan. Keterangan gudang atau seluruh dampak tidak tersedia.
+**Kunci: C.** Ketersediaan bahan belum sama dengan penerimaan. Catatan perlu mengikuti penggunaan yang benar-benar terjadi.
 
-## 46. Sedang
+## 57. Sedang — ID 71012
 
-Panitia mempunyai 10 kupon contoh untuk membeli bahan label. Paket P seharga 4 kupon memberi empat label siap; Q seharga 3 memberi dua. Kebutuhan delapan label. Paket utuh dapat dibeli berulang. Sisa kupon dicatat dan tidak boleh disebut terpakai sebelum dibelanjakan.
+Kesepakatan kelas adalah setiap kelompok merapikan tempatnya sebelum pulang. Dito berpendapat bahwa karena kelompok lain selesai lebih dulu, kelompoknya tidak perlu merapikan. Apa tanggapan yang tepat?
 
-Dua paket P menyediakan ...
+- **A.** Kelompok terakhir boleh meninggalkan semua bahan.
+- **B.** Setiap kelompok tetap bertanggung jawab atas tempatnya sesuai kesepakatan.
+- **C.** Kelompok pertama wajib mengerjakan semuanya.
+- **D.** Tugas hanya berlaku bagi kelompok yang merancang kesepakatan.
 
-A. delapan label dengan biaya empat kupon
-B. empat label dengan biaya delapan kupon
-C. enam label dengan biaya tujuh kupon
-D. delapan label dengan biaya delapan kupon
+**Kunci: B.** Kesepakatan mencakup setiap kelompok, dan penyelesaian satu kelompok tidak menghapus tanggung jawab kelompok lain.
 
-**Kunci: D.** Setiap P memberi empat label dan berbiaya empat. Dua P memberi 8 label dengan biaya 8 kupon.
+## 58. Sedang — ID 71014
 
-## 47. Sedang
+Kelas memiliki dua pekerjaan: menuliskan informasi dan membacakannya dalam pertemuan. Sari telah menulis dengan baik tetapi tidak ingin membacakan; Ardi bersedia membacakan. Pembagian mana yang menghargai keduanya?
 
-Panitia mempunyai 10 kupon contoh untuk membeli bahan label. Paket P seharga 4 kupon memberi empat label siap; Q seharga 3 memberi dua. Kebutuhan delapan label. Paket utuh dapat dibeli berulang. Sisa kupon dicatat dan tidak boleh disebut terpakai sebelum dibelanjakan.
+- **A.** Ardi dianggap penulis karena membacakan.
+- **B.** Sari dipaksa melakukan kedua pekerjaan.
+- **C.** Sari menulis, Ardi membacakan, dan keduanya diakui sesuai peran.
+- **D.** Sari tidak dihitung berkontribusi jika tidak membacakan.
 
-Rencana P ditambah Q memenuhi berapa label?
+**Kunci: C.** Kedua pekerjaan berbeda. Pembagian sesuai kesediaan membantu proyek sambil menghargai masing-masing.
 
-A. empat
-B. enam
-C. dua
-D. delapan
+## 59. Sedang — ID 71016
 
-**Kunci: B.** P memberi empat dan Q dua, sehingga total enam, belum delapan yang diperlukan.
+Program sudut bersih mempunyai dua tujuan: meja rapi dan semua kelompok memperoleh giliran. Catatan menunjukkan meja rapi, tetapi daftar giliran belum tersedia. Apa hasil evaluasi sementara?
 
-## 48. Sedang
+- **A.** Kedua tujuan telah tercapai.
+- **B.** Kedua tujuan telah gagal.
+- **C.** Kerapian tercatat baik; keterlibatan kelompok belum dapat dinilai.
+- **D.** Semua kelompok pasti sudah mendapat giliran karena meja rapi.
 
-Panitia mempunyai 10 kupon contoh untuk membeli bahan label. Paket P seharga 4 kupon memberi empat label siap; Q seharga 3 memberi dua. Kebutuhan delapan label. Paket utuh dapat dibeli berulang. Sisa kupon dicatat dan tidak boleh disebut terpakai sebelum dibelanjakan.
+**Kunci: C.** Bukti hanya mendukung satu ukuran. Ukuran giliran memerlukan data tambahan.
 
-Sesudah membeli dua P, sisa kupon ialah ...
+## 60. Sedang — ID 71018
 
-A. empat
-B. delapan
-C. sepuluh
-D. dua
+Jadwal penggunaan papan kelas disepakati untuk kelompok P pada Senin dan Q pada Selasa. Karena P berhalangan Senin, mereka ingin memakai papan Selasa. Cara mengubah jadwal dengan adil adalah ...
 
-**Kunci: D.** Anggaran 10 dikurangi biaya 8 menyisakan 2. Sisa tidak boleh dihitung sebagai biaya yang sudah terpakai.
+- **A.** Menghapus giliran Q tanpa memberi tahu.
+- **B.** Menganggap semua persetujuan lama tidak berlaku.
+- **C.** Menuliskan Q setuju walaupun belum ditanya.
+- **D.** Membicarakan pertukaran atau giliran baru dengan Q dan guru sebelum mengubahnya.
 
-## 49. Sedang
+**Kunci: D.** Perubahan berdampak pada kelompok Q yang sudah memiliki giliran, sehingga persetujuan perlu dibicarakan.
 
-Panitia mempunyai 10 kupon contoh untuk membeli bahan label. Paket P seharga 4 kupon memberi empat label siap; Q seharga 3 memberi dua. Kebutuhan delapan label. Paket utuh dapat dibeli berulang. Sisa kupon dicatat dan tidak boleh disebut terpakai sebelum dibelanjakan.
+## 61. Sulit — ID 71020
 
-Mengapa memilih paket termurah satuan belum cukup?
+Untuk papan kebun, panitia dalam permainan membutuhkan sedikitnya enam label dan lima kartu pesan. Paket P berisi tiga label dan satu kartu, biaya empat kupon. Paket Q berisi satu label dan tiga kartu, biaya tiga. Paket R berisi dua kartu tanpa label, biaya satu. Paket boleh diulang. Berapa biaya terkecil untuk memenuhi kebutuhan?
 
-A. semua paket murah pasti tidak layak
-B. kebutuhan delapan otomatis hilang jika Q lebih murah
-C. kupon tidak boleh dihitung
-D. jumlah label yang diperlukan juga harus dipenuhi
+- **A.** 9 kupon.
+- **B.** 11 kupon.
+- **C.** 12 kupon.
+- **D.** 10 kupon.
 
-**Kunci: D.** Q lebih murah per paket tetapi isinya berbeda. Pemilihan perlu memeriksa total kecukupan dan biaya, bukan harga satu paket saja.
+**Kunci: D.** Dua P memberi enam label dan dua kartu dengan biaya 8. Dua R menambah empat kartu dengan biaya 2. Dengan hanya satu P diperlukan tiga Q untuk memenuhi label, sehingga biaya sedikitnya 13; tanpa P perlu enam Q. Tiga P sendiri berbiaya 12. Untuk dua P, biaya tambahan sedikitnya 2. Minimum 10.
 
-## 50. Sedang
+## 62. Sulit — ID 71022
 
-Panitia mempunyai 10 kupon contoh untuk membeli bahan label. Paket P seharga 4 kupon memberi empat label siap; Q seharga 3 memberi dua. Kebutuhan delapan label. Paket utuh dapat dibeli berulang. Sisa kupon dicatat dan tidak boleh disebut terpakai sebelum dibelanjakan.
+Tiga kelompok memerlukan masing-masing dua kertas gambar dan satu kartu catatan. Tersedia tujuh kertas gambar dan dua kartu catatan. Satu kertas tidak boleh menggantikan satu kartu. Berapa kelompok paling banyak yang dapat menerima paket lengkap sekarang, dan bahan apa yang perlu ditambah agar semua lengkap?
 
-Catatan pembelian yang sesuai untuk dua P ialah ...
+- **A.** Tiga kelompok; tidak perlu tambahan.
+- **B.** Dua kelompok; tambahkan satu kertas gambar.
+- **C.** Dua kelompok; tambahkan satu kartu catatan.
+- **D.** Satu kelompok; tambahkan dua kartu catatan.
 
-A. biaya 10, sisa 0, tersedia 8 label
-B. biaya 8, sisa 2, tersedia 8 label
-C. biaya 4, sisa 6, tersedia 8 label
-D. biaya 8, sisa 8, tersedia 2 label
+**Kunci: C.** Tiga kelompok membutuhkan enam kertas dan tiga kartu. Kertas cukup, tetapi dua kartu hanya memenuhi paket dua kelompok. Tambahan satu kartu melengkapi kelompok ketiga.
 
-**Kunci: B.** Tiga bagian perlu konsisten: biaya dua P delapan, anggaran tersisa dua, dan label diperoleh delapan.
+## 63. Sulit — ID 71024
 
-## 51. Sedang
+Empat kelompok A, B, C, D harus mendapat satu giliran memakai papan besar, masing-masing pada hari yang berbeda dari Senin sampai Kamis. A hanya dapat Senin atau Selasa; B harus sebelum D; C tidak dapat Senin atau Kamis. Jika D mendapat Rabu, susunan mana yang memungkinkan?
 
-Laporan lingkungan membutuhkan foto benda, keterangan hasil, dan nama penyusun. Izin foto hanya untuk benda; wajah murid tidak boleh tampil. Tim A menawarkan foto benda dan keterangan hasil tanpa nama penyusun. Tim B menawarkan foto wajah dan nama lengkap tanpa keterangan hasil. Semua bahan masih dapat diperbaiki sebelum dipajang.
+- **A.** Tidak ada susunan yang memenuhi semua syarat.
+- **B.** A, B, D, C.
+- **C.** B, C, D, A.
+- **D.** C, A, D, B.
 
-Kekurangan Tim A terhadap kebutuhan laporan ialah ...
+**Kunci: A.** D di Rabu. C hanya Selasa atau Rabu sehingga harus Selasa. A tidak dapat Selasa lagi sehingga harus Senin. B tersisa Kamis, yang melanggar syarat B sebelum D. Tidak ada susunan sah.
 
-A. keterangan hasil
-B. nama penyusun
-C. izin foto benda
-D. jumlah wajah
+## 64. Sulit — ID 71026
 
-**Kunci: B.** A sudah menawarkan foto benda dan keterangan hasil. Nama penyusun belum ada dan perlu ditambahkan sesuai kebutuhan laporan.
+Panitia perlu membuat enam kartu petunjuk yang masing-masing menggunakan dua potong kertas layak. Tersedia delapan potong putih dan enam potong kuning. Syaratnya setiap kartu menggunakan satu potong putih dan satu kuning. Setelah satu potong kuning dinyatakan rusak, berapa kartu lengkap yang masih bisa dibuat dan berapa potong putih akan tersisa?
 
-## 52. Sedang
+- **A.** Enam kartu, dua potong putih.
+- **B.** Lima kartu, satu potong putih.
+- **C.** Lima kartu, tiga potong putih.
+- **D.** Tujuh kartu, satu potong putih.
 
-Laporan lingkungan membutuhkan foto benda, keterangan hasil, dan nama penyusun. Izin foto hanya untuk benda; wajah murid tidak boleh tampil. Tim A menawarkan foto benda dan keterangan hasil tanpa nama penyusun. Tim B menawarkan foto wajah dan nama lengkap tanpa keterangan hasil. Semua bahan masih dapat diperbaiki sebelum dipajang.
+**Kunci: C.** Kertas kuning layak tinggal lima sehingga hanya lima pasangan putih-kuning dapat dibuat. Delapan putih dikurangi lima menyisakan tiga.
 
-Bagian tawaran B yang melampaui izin ialah ...
+## 65. Sulit — ID 71028
 
-A. nama penyusun yang diminta
-B. judul laporan jika ditulis
-C. keterangan hasil yang belum dibuat
-D. foto wajah
+Lima usul dipertimbangkan untuk taman. A dan B mendapat izin; C, D, E belum. A, C, D dapat dijangkau semua kelompok; B dan E tidak. Hanya B, C, D memenuhi batas anggaran. Syarat proyek adalah izin, akses semua kelompok, dan anggaran. Kesimpulan mana yang tepat?
 
-**Kunci: D.** Izin hanya mencakup benda dan mengecualikan wajah. Nama penyusun merupakan kebutuhan berbeda dalam tugas ini.
+- **A.** A memenuhi semua syarat karena berizin dan dapat dijangkau.
+- **B.** C memenuhi semua syarat karena dapat dijangkau dan sesuai anggaran.
+- **C.** Belum ada usul yang memenuhi ketiga syarat; perlu memperbaiki atau meminta izin bagi usul yang sesuai.
+- **D.** B memenuhi semua syarat karena berizin dan sesuai anggaran.
 
-## 53. Sedang
+**Kunci: C.** Irisan izin dan akses hanya A, tetapi A tidak memenuhi anggaran. C dan D memenuhi akses serta anggaran, tetapi belum berizin. B tidak memiliki akses semua kelompok.
 
-Laporan lingkungan membutuhkan foto benda, keterangan hasil, dan nama penyusun. Izin foto hanya untuk benda; wajah murid tidak boleh tampil. Tim A menawarkan foto benda dan keterangan hasil tanpa nama penyusun. Tim B menawarkan foto wajah dan nama lengkap tanpa keterangan hasil. Semua bahan masih dapat diperbaiki sebelum dipajang.
+## 66. Sulit — ID 71030
 
-Apakah kedua bahan tidak dapat diperbaiki sama sekali?
+Dalam kelas ada 18 murid. Sepuluh menyusun label, sembilan membantu laporan, dan empat tercatat melakukan keduanya. Tidak ada tugas proyek lain dalam catatan. Berapa murid berbeda yang berkontribusi, dan berapa belum tercatat?
 
-A. dapat hanya dengan mengganti nama tim
-B. dapat, kekurangan atau pelanggaran dapat disesuaikan sebelum pajang
-C. tidak dapat karena satu kesalahan menghapus semua pekerjaan selamanya
-D. tidak dapat sebab semua foto dilarang
+- **A.** 19 berkontribusi, 0 belum tercatat.
+- **B.** 14 berkontribusi, 4 belum tercatat.
+- **C.** 15 berkontribusi, 3 belum tercatat.
+- **D.** 13 berkontribusi, 5 belum tercatat.
 
-**Kunci: B.** Cerita menyebut bahan masih dapat diperbaiki. Perubahan menyasar bagian kurang atau melampaui izin, bukan menghapus seluruh kesempatan memperbaiki.
+**Kunci: C.** Jumlah unik adalah 10 + 9 − 4 = 15. Dari 18 murid, tiga belum tercatat; status mereka perlu ditanyakan, bukan diasumsikan menolak.
 
-## 54. Sedang
+## 67. Sulit — ID 71032
 
-Laporan lingkungan membutuhkan foto benda, keterangan hasil, dan nama penyusun. Izin foto hanya untuk benda; wajah murid tidak boleh tampil. Tim A menawarkan foto benda dan keterangan hasil tanpa nama penyusun. Tim B menawarkan foto wajah dan nama lengkap tanpa keterangan hasil. Semua bahan masih dapat diperbaiki sebelum dipajang.
+Dari 16 murid, 11 tercatat memakai kembali kertas layak dan 10 tercatat membuat pesan hemat air. Tidak diketahui siapa yang melakukan keduanya. Sedikitnya berapa murid mengikuti kedua kegiatan?
 
-Rencana yang memenuhi kebutuhan serta izin ialah ...
+- **A.** 0 murid.
+- **B.** 6 murid.
+- **C.** 10 murid.
+- **D.** 5 murid.
 
-A. foto benda saja tanpa dua bagian lain
-B. foto wajah dan nama tanpa keterangan
-C. foto benda, keterangan hasil, nama penyusun, tanpa wajah
-D. nama penyusun saja karena semua gambar dilarang
+**Kunci: D.** Jika semua peserta berbeda, diperlukan 21 murid, padahal hanya 16. Sedikitnya 21 − 16 = 5 melakukan keduanya. Jumlah lima mungkin bila gabungan kedua kegiatan mencakup 16 murid.
 
-**Kunci: C.** Rencana lengkap harus memadukan ketiga kebutuhan isi dan batas foto benda, bukan hanya satu kebutuhan.
+## 68. Sulit — ID 71034
 
-## 55. Sedang
+Kelompok A memiliki enam anggota; empat tercatat mengerjakan tugas. Kelompok B memiliki delapan anggota; lima tercatat mengerjakan tugas. Panitia ingin mengetahui kelompok mana yang memiliki proporsi keterlibatan lebih besar, bukan sekadar jumlah orang. Kesimpulan yang tepat adalah ...
 
-Laporan lingkungan membutuhkan foto benda, keterangan hasil, dan nama penyusun. Izin foto hanya untuk benda; wajah murid tidak boleh tampil. Tim A menawarkan foto benda dan keterangan hasil tanpa nama penyusun. Tim B menawarkan foto wajah dan nama lengkap tanpa keterangan hasil. Semua bahan masih dapat diperbaiki sebelum dipajang.
+- **A.** B, karena 5 lebih besar daripada 4.
+- **B.** Sama, karena kedua kelompok memiliki murid yang belum tercatat.
+- **C.** B, karena delapan anggota lebih banyak daripada enam.
+- **D.** A, karena 4 dari 6 lebih besar daripada 5 dari 8.
 
-Mengapa nama penyusun bukan bukti semua pekerjaan dilakukan orang yang memotret?
+**Kunci: D.** Bandingkan bagian dengan keseluruhan: 4/6 = 16/24, sedangkan 5/8 = 15/24. Proporsi A lebih besar walaupun jumlah absolut B lebih besar.
 
-A. setiap nama pasti tidak terkait karya
-B. memotret dan menyusun laporan dapat merupakan peran berbeda
-C. keterangan hasil tidak membutuhkan sumber
-D. pemotret selalu satu-satunya penulis
+## 69. Sulit — ID 71036
 
-**Kunci: B.** Pencatatan perlu menyesuaikan peran sebenarnya. Menyumbang foto tidak otomatis berarti menyusun seluruh laporan.
+Selama dua hari, empat murid tercatat membantu tepat dua kali dan enam murid tepat satu kali. Tidak ada nama lain yang tercatat, dan tiap murid hanya bisa membantu satu kali per hari. Berapa total keikutsertaan dalam daftar harian, dan berapa orang berbeda?
 
-## 56. Sedang
+- **A.** 10 keikutsertaan, 14 orang.
+- **B.** 14 keikutsertaan, 10 orang.
+- **C.** 12 keikutsertaan, 10 orang.
+- **D.** 14 keikutsertaan, 14 orang.
 
-Petunjuk proyek tersedia dalam tulisan kecil di papan. Dua anggota belum dapat membaca tulisan itu dari tempatnya. Guru menyediakan salinan berhuruf lebih besar dan penjelasan lisan dengan isi yang sama. Setelah penjelasan, kelompok memberi kesempatan mengajukan pertanyaan sebelum pembagian peran.
+**Kunci: B.** Empat murid dua kali menghasilkan delapan keikutsertaan; enam murid sekali menambah enam. Total 14 keikutsertaan dari 10 orang berbeda.
 
-Masalah awal yang langsung diketahui ialah ...
+## 70. Sulit — ID 71038
 
-A. dua anggota pasti tidak memahami semua pelajaran
-B. seluruh isi pasti salah
-C. dua anggota belum dapat membaca tampilan dari tempatnya
-D. semua anggota menolak bekerja
+Laporan menyebut 12 orang berbeda sudah membantu. Setelah diperiksa, dua nama berbeda ternyata merujuk satu orang yang sama, dan satu peserta lain belum masuk daftar. Masing-masing koreksi menyasar orang berbeda; tidak ada koreksi lain. Berapa jumlah orang berbeda yang benar?
 
-**Kunci: C.** Data terbatas pada akses tampilan pada tempat tersebut, bukan penilaian seluruh kemampuan atau niat anggota.
+- **A.** 10 orang.
+- **B.** 12 orang.
+- **C.** 11 orang.
+- **D.** 13 orang.
 
-## 57. Sedang
+**Kunci: B.** Satu orang tercatat dengan dua nama, sehingga hitungan awal berlebih satu. Menambahkan peserta yang belum dicatat mengembalikan jumlah menjadi 12.
 
-Petunjuk proyek tersedia dalam tulisan kecil di papan. Dua anggota belum dapat membaca tulisan itu dari tempatnya. Guru menyediakan salinan berhuruf lebih besar dan penjelasan lisan dengan isi yang sama. Setelah penjelasan, kelompok memberi kesempatan mengajukan pertanyaan sebelum pembagian peran.
+## 71. Sulit — ID 71040
 
-Mengapa isi salinan dan penjelasan perlu sama?
+Kelompok akan membuat tiga papan. Pekerjaan gambar untuk setiap papan memerlukan dua giliran berturut-turut, tulisan memerlukan satu giliran, dan pemeriksaan memerlukan satu giliran setelah gambar serta tulisan selesai. Ada dua penggambar, satu penulis dan satu pemeriksa; setiap orang hanya mengerjakan satu papan per giliran. Semua mulai pada giliran 1. Paling cepat kapan ketiga papan selesai diperiksa?
 
-A. agar semua harus membaca dengan cara identik
-B. agar perbedaan bentuk tetap menyampaikan petunjuk yang sepadan
-C. agar tulisan besar mengganti seluruh tugas
-D. agar pertanyaan dilarang
+- **A.** Akhir giliran 4.
+- **B.** Akhir giliran 6.
+- **C.** Akhir giliran 5.
+- **D.** Akhir giliran 3.
 
-**Kunci: B.** Penyesuaian bentuk bertujuan akses, bukan mengubah petunjuk secara diam-diam atau menyeragamkan cara belajar.
+**Kunci: C.** Dua penggambar dapat menyelesaikan dua papan pada giliran 2, tetapi gambar papan ketiga baru selesai paling cepat pada giliran 4. Pemeriksa memeriksa dua papan pertama pada 3 dan 4, lalu papan ketiga pada 5. Penulis menyelesaikan satu papan per giliran 1–3, sehingga jadwal itu mungkin dan minimum.
 
-## 58. Sedang
+## 72. Sulit — ID 71042
 
-Petunjuk proyek tersedia dalam tulisan kecil di papan. Dua anggota belum dapat membaca tulisan itu dari tempatnya. Guru menyediakan salinan berhuruf lebih besar dan penjelasan lisan dengan isi yang sama. Setelah penjelasan, kelompok memberi kesempatan mengajukan pertanyaan sebelum pembagian peran.
+Papan ajakan dirancang melalui empat tahap: cari usul U, gambar G, tulis T, periksa K. U wajib sebelum G dan T; K wajib sesudah G dan T. Jika satu tahap dikerjakan tiap giliran, berapa urutan berbeda yang memenuhi aturan?
 
-Tahap sesudah penjelasan menurut rencana ialah ...
+- **A.** Satu.
+- **B.** Tiga.
+- **C.** Empat.
+- **D.** Dua.
 
-A. menilai seluruh murid dari ukuran huruf
-B. langsung membagi peran tanpa pertanyaan
-C. kesempatan bertanya sebelum pembagian peran
-D. menghapus petunjuk awal tanpa pengganti
+**Kunci: D.** U harus pertama dan K terakhir. Dua tahap tengah boleh G lalu T atau T lalu G, jadi ada dua urutan.
 
-**Kunci: C.** Rencana menempatkan tanya jawab sebagai bagian sebelum penetapan peran, agar kebutuhan penjelasan dapat ditangani.
+## 73. Sulit — ID 71044
 
-## 59. Sedang
+Tiga kelompok memakai rak kerja pada Senin, Selasa dan Rabu, satu kelompok per hari. A tidak dapat Rabu, B tidak dapat Senin, C harus sesudah A. Berapa jadwal berbeda yang memenuhi semua syarat?
 
-Petunjuk proyek tersedia dalam tulisan kecil di papan. Dua anggota belum dapat membaca tulisan itu dari tempatnya. Guru menyediakan salinan berhuruf lebih besar dan penjelasan lisan dengan isi yang sama. Setelah penjelasan, kelompok memberi kesempatan mengajukan pertanyaan sebelum pembagian peran.
+- **A.** Tiga.
+- **B.** Dua.
+- **C.** Satu.
+- **D.** Empat.
 
-Apa yang masih perlu diperiksa sebelum menyatakan semua mempunyai akses?
+**Kunci: B.** Jika A Senin, B dan C dapat menempati Selasa-Rabu dalam dua urutan. Jika A Selasa, C harus Rabu dan B tersisa Senin, tidak sah. Maka hanya dua jadwal.
 
-A. warna sampul salinan saja
-B. cukup ada dua berkas meski tidak diterima
-C. apakah bentuk pengganti benar-benar diterima dan dapat digunakan anggota yang memerlukannya
-D. jumlah tanda tangan tanpa melihat penerimaan
+## 74. Sulit — ID 71046
 
-**Kunci: C.** Penyediaan bahan belum membuktikan bahan sampai dan dapat digunakan. Pemenuhan akses perlu dilihat pada penerimanya.
+Poster P dan Q masing-masing memerlukan satu penulis selama dua giliran berturut-turut dan satu penggambar selama satu giliran. Ada satu penulis dan dua penggambar. Setelah tulisan serta gambar untuk sebuah poster selesai, satu guru memeriksanya dalam satu giliran. Semua pekerjaan paling cepat dimulai pada giliran 1. Kapan paling cepat kedua poster selesai diperiksa?
 
-## 60. Sedang
+- **A.** Akhir giliran 4.
+- **B.** Akhir giliran 3.
+- **C.** Akhir giliran 5.
+- **D.** Akhir giliran 6.
 
-Petunjuk proyek tersedia dalam tulisan kecil di papan. Dua anggota belum dapat membaca tulisan itu dari tempatnya. Guru menyediakan salinan berhuruf lebih besar dan penjelasan lisan dengan isi yang sama. Setelah penjelasan, kelompok memberi kesempatan mengajukan pertanyaan sebelum pembagian peran.
+**Kunci: C.** Penulisan dua poster oleh satu penulis memerlukan empat giliran. Gambar keduanya bisa selesai pada giliran 1. Pemeriksaan poster pertama pada 3 dan kedua pada 5 memungkinkan penyelesaian minimum pada 5.
 
-Sikap yang paling sesuai terhadap kebutuhan dua anggota ialah ...
+## 75. Sulit — ID 71048
 
-A. memberikan tugas tanpa petunjuk
-B. memaksa mereka mengaku sudah terbaca
-C. menghapus nama keduanya
-D. menyesuaikan informasi tanpa merendahkan atau menutup peran mereka
+Empat kelompok A, B, C, D perlu menyampaikan satu laporan. Ada dua sesi, masing-masing memuat tepat dua kelompok. A dan C tidak boleh berada dalam sesi sama karena menggunakan alat yang sama. B hanya bisa sesi kedua. Jika D berada sesi pertama, kelompok mana yang mungkin menjadi pasangan D?
 
-**Kunci: D.** Penyesuaian mendukung kesempatan berperan. Kebutuhan akses bukan alasan meniadakan partisipasi atau memaksa pengakuan palsu.
+- **A.** A saja.
+- **B.** A atau C.
+- **C.** C saja.
+- **D.** B saja.
 
-## 61. Sulit
+**Kunci: B.** Dengan B di sesi kedua dan D di pertama, A dan C harus berbeda sesi. A bisa bersama D dan C bersama B, atau C bersama D dan A bersama B.
 
-Proyek rekaan memerlukan dua penanda kertas dan dua penanda botol. Paket P berisi dua kertas/satu botol dengan biaya 4 kupon; Q satu kertas/dua botol dengan biaya 3; R satu botol tanpa kertas dengan biaya 1. Paket boleh diulang dan kelebihan boleh disimpan. Anggaran 7. Panitia memilih biaya paling sedikit yang memenuhi kedua jenis penanda.
+## 76. Sulit — ID 71050
 
-Pembelian termurah yang memenuhi kebutuhan ialah ...
+Untuk demonstrasi aman di kelas diperlukan satu penulis, satu penggambar dan satu pembaca, dipegang tiga murid berbeda. Lala bersedia menulis atau menggambar, Iwan menulis atau membaca, dan Nita hanya menggambar. Susunan siapa yang memenuhi semua?
 
-A. P dan Q, biaya 7
-B. dua P, biaya 8
-C. dua Q, biaya 6
-D. P dan R, biaya 5
+- **A.** Lala menggambar, Iwan menulis, Nita membaca.
+- **B.** Lala membaca, Iwan menulis, Nita menggambar.
+- **C.** Lala menulis, Iwan menggambar, Nita membaca.
+- **D.** Lala menulis, Iwan membaca, Nita menggambar.
 
-**Kunci: D.** P+R memberi dua kertas/dua botol dengan biaya 5. Di bawah 5, satu P masih kurang botol; satu Q ditambah R masih kurang kertas, dan R saja tanpa kertas. Jadi 5 diperlukan dan cukup; dua Q yang juga cukup berbiaya lebih besar.
+**Kunci: D.** Nita harus menggambar. Lala tidak bersedia membaca, maka Lala menulis. Iwan membaca.
 
-## 62. Sulit
+## 77. Sulit — ID 71052
 
-Proyek rekaan memerlukan dua penanda kertas dan dua penanda botol. Paket P berisi dua kertas/satu botol dengan biaya 4 kupon; Q satu kertas/dua botol dengan biaya 3; R satu botol tanpa kertas dengan biaya 1. Paket boleh diulang dan kelebihan boleh disimpan. Anggaran 7. Panitia memilih biaya paling sedikit yang memenuhi kedua jenis penanda.
+Empat poster dibuat oleh empat kelompok berbeda. P diperiksa guru, Q diperiksa guru setelah diperbaiki oleh anggota kelompok lain, R belum diperiksa, S selesai diperiksa tetapi perlu perbaikan dan belum diperiksa ulang. Aturan siap pajang: versi akhir harus lulus pemeriksaan. P dan versi baru Q dinyatakan lulus. Berapa poster siap dan apa catatan tepat untuk Q?
 
-Dari rencana P ditambah satu R, isi totalnya ialah ...
+- **A.** Tiga siap; pemberi perbaikan menjadi satu-satunya pembuat Q.
+- **B.** Empat siap; semua yang selesai dibuat sudah diperiksa.
+- **C.** Dua siap; guru menjadi satu-satunya pembuat Q.
+- **D.** Dua siap; pembuat awal Q dan pemberi perbaikan tetap diakui.
 
-A. satu kertas dan tiga botol
-B. dua kertas dan satu botol
-C. dua kertas dan dua botol
-D. tiga kertas dan tiga botol
+**Kunci: D.** P dan Q memenuhi syarat versi akhir. R dan S belum. Perbaikan tidak menghapus kontribusi pembuat awal.
 
-**Kunci: C.** P memberi dua kertas/satu botol, R menambah satu botol. Gabungan menjadi dua kertas/dua botol.
+## 78. Sulit — ID 71054
 
-## 63. Sulit
+Rapat lingkungan memilih tiga wakil berbeda dari kelas A, B, C, satu per kelas. Masing-masing kelas memiliki dua calon yang bersedia. Hanya satu calon kelas A dan satu calon kelas B dapat mencatat rapat; kelas C tidak memiliki calon pencatat. Sedikitnya satu wakil harus dapat mencatat. Berapa pilihan susunan wakil yang memenuhi?
 
-Proyek rekaan memerlukan dua penanda kertas dan dua penanda botol. Paket P berisi dua kertas/satu botol dengan biaya 4 kupon; Q satu kertas/dua botol dengan biaya 3; R satu botol tanpa kertas dengan biaya 1. Paket boleh diulang dan kelebihan boleh disimpan. Anggaran 7. Panitia memilih biaya paling sedikit yang memenuhi kedua jenis penanda.
+- **A.** Delapan.
+- **B.** Enam.
+- **C.** Empat.
+- **D.** Dua.
 
-Mengapa harga Q lebih rendah daripada P belum membuktikan satu Q cukup?
+**Kunci: B.** Tanpa syarat pencatat ada 2 × 2 × 2 = 8 susunan. Jika tidak ada pencatat, hanya satu pilihan A, satu B, dan dua C, yaitu 2 susunan. Jadi 8 − 2 = 6 sah.
 
-A. satu Q baru mempunyai satu penanda kertas, kebutuhan kertas dua
-B. semua paket berbiaya tiga pasti lebih buruk
-C. satu Q tidak mempunyai botol
-D. Q tidak boleh diulang
+## 79. Sulit — ID 71056
 
-**Kunci: A.** Kecukupan diperiksa per jenis. Dua botol Q sudah cukup, tetapi satu kertasnya masih kurang satu.
+Panitia memilih dua cara menyampaikan pengumuman. Papan tulisan dapat digunakan kelompok A dan B; penjelasan lisan B dan C; kartu bergambar C dan D; salinan besar A dan D. Di antara pilihan berikut, mana pasangan yang menjangkau semua kelompok dengan tepat satu jenis informasi bagi setiap kelompok?
 
-## 64. Sulit
+- **A.** Papan tulisan dan penjelasan lisan.
+- **B.** Penjelasan lisan dan kartu bergambar.
+- **C.** Papan tulisan dan kartu bergambar.
+- **D.** Papan tulisan dan salinan besar.
 
-Proyek rekaan memerlukan dua penanda kertas dan dua penanda botol. Paket P berisi dua kertas/satu botol dengan biaya 4 kupon; Q satu kertas/dua botol dengan biaya 3; R satu botol tanpa kertas dengan biaya 1. Paket boleh diulang dan kelebihan boleh disimpan. Anggaran 7. Panitia memilih biaya paling sedikit yang memenuhi kedua jenis penanda.
+**Kunci: C.** Papan tulisan mencakup A dan B, kartu bergambar mencakup C dan D. Gabungan tepat empat, tanpa tumpang tindih. Pasangan salah melewatkan satu kelompok dan menggandakan kelompok lain.
 
-Jika P dan R dibeli, sisa anggaran yang belum dibelanjakan ialah ...
+## 80. Sulit — ID 71058
 
-A. tiga kupon
-B. lima kupon
-C. dua kupon
-D. satu kupon
+Lima kelompok mengerjakan proyek. A dan B telah menyelesaikan tugas; C dan D masih mengerjakan; status E belum diketahui. Setelah itu C selesai, sementara status D tetap. Manakah yang tidak dapat dibenarkan dari catatan terbaru?
 
-**Kunci: C.** Biaya 4+1=5 dari anggaran 7 menyisakan 2. Sisa tersebut bukan pembelian atau penanda baru.
+- **A.** “Sedikitnya tiga kelompok menyelesaikan tugas.”
+- **B.** “Tepat tiga kelompok menyelesaikan tugas.”
+- **C.** “D masih mengerjakan tugas.”
+- **D.** “Status E belum diketahui.”
 
-## 65. Sulit
+**Kunci: B.** A, B, C pasti selesai. E mungkin sudah selesai atau belum; karena belum diketahui, jumlah tepat tiga tidak dapat diklaim. Sedikitnya tiga dapat dipastikan.
 
-Proyek rekaan memerlukan dua penanda kertas dan dua penanda botol. Paket P berisi dua kertas/satu botol dengan biaya 4 kupon; Q satu kertas/dua botol dengan biaya 3; R satu botol tanpa kertas dengan biaya 1. Paket boleh diulang dan kelebihan boleh disimpan. Anggaran 7. Panitia memilih biaya paling sedikit yang memenuhi kedua jenis penanda.
+## 81. Sulit — ID 71060
 
-Catatan menyebut 7 kupon semuanya terpakai padahal bukti menunjukkan P dan R saja. Bagian yang perlu dikoreksi ialah ...
+Baca catatan stok pada gambar. Panitia harus menyisihkan dua kartu siap pakai sebagai cadangan. Setiap papan kecil memerlukan tiga kartu yang sudah dinyatakan layak; satu kartu hanya untuk satu papan. Tanpa memeriksa kartu tambahan, berapa papan kecil paling banyak yang dapat dibuat? 
 
-A. isi diubah menjadi tujuh penanda
-B. semua kebutuhan dinyatakan tidak terpenuhi
-C. biaya menjadi 5 dan sisa 2, tanpa mengubah isi dua kertas/dua botol
-D. harga paket R diganti agar total 7
+![Kartu pengalaman](gambar/stok-kartu-proyek.png)
 
-**Kunci: C.** Bukti pembelian memberi biaya serta isi tertentu. Koreksi catatan biaya tidak perlu memalsukan harga atau mengubah barang yang benar-benar diperoleh.
 
-## 66. Sulit
 
-Kelas mempunyai 14 anggota. Hari Senin 8 anggota membantu, Selasa 7 anggota membantu. Tepat 3 orang yang hadir Senin juga hadir Selasa. Semua nama tercatat, tidak ada peserta dari luar kelas. Target proyek adalah semua anggota memperoleh kesempatan, bukan mengharuskan hadir pada kedua hari.
+- **A.** Lima papan.
+- **B.** Enam papan.
+- **C.** Tiga papan.
+- **D.** Empat papan.
 
-Berapa anggota berbeda yang telah membantu?
+**Kunci: D.** Menurut gambar, stok siap saat ini 12 + 4 − 1 = 15. Setelah cadangan dua, tersedia 13. Empat papan memakai 12, sedangkan lima papan memerlukan 15, melebihi sisa setelah cadangan.
 
-A. 15
-B. 11
-C. 12
-D. 14
+## 82. Sulit — ID 71062
 
-**Kunci: C.** Menjumlah 8+7 menghitung tiga yang hadir dua kali dua kali. Anggota berbeda 15−3=12.
 
-## 67. Sulit
 
-Kelas mempunyai 14 anggota. Hari Senin 8 anggota membantu, Selasa 7 anggota membantu. Tepat 3 orang yang hadir Senin juga hadir Selasa. Semua nama tercatat, tidak ada peserta dari luar kelas. Target proyek adalah semua anggota memperoleh kesempatan, bukan mengharuskan hadir pada kedua hari.
+![Kartu pengalaman](gambar/stok-kartu-proyek.png)
 
-Berapa anggota kelas yang belum tercatat membantu pada kedua daftar tersebut?
 
-A. tiga
-B. tujuh
-C. satu
-D. dua
+Untuk memenuhi target 16 kartu siap tersedia, panitia hendak memeriksa dua kartu yang statusnya belum diketahui. Berapa paling sedikit dari dua kartu itu harus dinyatakan layak agar target terpenuhi?
 
-**Kunci: D.** Dari 14 anggota, 12 berbeda sudah membantu. Sisanya 14−12=2 belum tercatat membantu pada salah satu hari.
+- **A.** Satu kartu.
+- **B.** Dua kartu.
+- **C.** Tidak ada.
+- **D.** Tiga kartu.
 
-## 68. Sulit
+**Kunci: A.** Stok siap 12 + 4 − 1 = 15. Untuk mencapai 16, sedikitnya satu dari dua kartu belum diperiksa harus layak. Tidak ada jaminan hasil pemeriksaannya.
 
-Kelas mempunyai 14 anggota. Hari Senin 8 anggota membantu, Selasa 7 anggota membantu. Tepat 3 orang yang hadir Senin juga hadir Selasa. Semua nama tercatat, tidak ada peserta dari luar kelas. Target proyek adalah semua anggota memperoleh kesempatan, bukan mengharuskan hadir pada kedua hari.
+## 83. Sulit — ID 71064
 
-Klaim “semua 14 anggota telah membantu karena total kehadiran 15” keliru karena ...
+Berdasarkan gambar, kedua kartu yang belum dinilai akan diperiksa. Tidak ada kartu lain yang keluar atau masuk. Hasil pemeriksaan boleh layak atau tidak layak. Manakah himpunan seluruh kemungkinan jumlah kartu siap setelah itu? 
 
-A. semua yang hadir Selasa harus dihapus
-B. angka 15 tidak boleh muncul pada catatan
-C. hadir dua kali tidak boleh dihargai
-D. jumlah kehadiran berbeda dari jumlah orang, dan ada tiga nama berulang
+![Kartu pengalaman](gambar/stok-kartu-proyek.png)
 
-**Kunci: D.** Kehadiran berulang tetap merupakan sumbangan, tetapi tidak menjadi orang baru untuk mengukur jangkauan kesempatan seluruh kelas.
 
-## 69. Sulit
 
-Kelas mempunyai 14 anggota. Hari Senin 8 anggota membantu, Selasa 7 anggota membantu. Tepat 3 orang yang hadir Senin juga hadir Selasa. Semua nama tercatat, tidak ada peserta dari luar kelas. Target proyek adalah semua anggota memperoleh kesempatan, bukan mengharuskan hadir pada kedua hari.
+- **A.** 14, 15, atau 16.
+- **B.** 15, 16, atau 17.
+- **C.** 16 atau 17 saja.
+- **D.** 15 atau 17 saja.
 
-Berapa anggota yang hanya membantu pada Senin?
+**Kunci: B.** Stok awal siap adalah 15. Pemeriksaan bisa menambah nol, satu atau dua kartu layak, sehingga kemungkinan tepat 15, 16, dan 17.
 
-A. empat
-B. lima
-C. delapan
-D. tiga
+## 84. Sulit — ID 71066
 
-**Kunci: B.** Delapan peserta Senin mencakup tiga yang juga Selasa. Yang hanya Senin 8−3=5.
 
-## 70. Sulit
 
-Kelas mempunyai 14 anggota. Hari Senin 8 anggota membantu, Selasa 7 anggota membantu. Tepat 3 orang yang hadir Senin juga hadir Selasa. Semua nama tercatat, tidak ada peserta dari luar kelas. Target proyek adalah semua anggota memperoleh kesempatan, bukan mengharuskan hadir pada kedua hari.
+![Kartu pengalaman](gambar/stok-kartu-proyek.png)
 
-Tindak lanjut yang paling sesuai dengan target ialah ...
 
-A. menganggap tiga nama berulang sebagai tiga anggota baru
-B. menanyakan kesempatan yang sesuai bagi dua anggota belum tercatat, tanpa menghapus kerja 12 anggota lain
-C. menghapus peserta yang membantu sekali
-D. memaksa semua mengulang dua hari agar daftar sama
+Pencatat menulis, “Kita pernah menerima 24 kartu. Setelah satu dipakai, masih ada 23 kartu; sedikitnya 15 dari yang tersisa sudah layak.” Anggap semua kartu yang tidak layak dan belum diperiksa masih berada di tempat penyimpanan. Bagaimana menilai dua angka dalam laporan?
 
-**Kunci: B.** Target memeriksa jangkauan setiap anggota. Dua belum tercatat perlu kesempatan, sementara sumbangan yang sudah ada tetap diakui.
+- **A.** Kedua angka sesuai: 23 tersisa secara fisik dan 15 sudah dipastikan layak.
+- **B.** 23 sudah pasti layak; angka 15 terlalu kecil.
+- **C.** Hanya 15 tersisa secara fisik; kartu lain tidak pernah ada.
+- **D.** 24 kartu masih tersedia karena satu yang dipakai tetap termasuk stok siap.
 
-## 71. Sulit
+**Kunci: A.** Total pernah diterima 18 + 6 = 24, satu terpakai sehingga 23 tersisa: 15 layak, 6 tidak layak, 2 belum diperiksa. Kedua kategori dibedakan secara benar.
 
-Dua papan pengingat perlu dibuat. Masing-masing mempunyai tahap gambar G selama dua putaran dan tulisan T satu putaran; G/T boleh dikerjakan bersamaan oleh orang berbeda. Sesudah G dan T satu papan selesai, pemeriksaan K satu putaran dilakukan guru. Guru hanya memeriksa satu papan tiap putaran. Dua penggambar dan dua penulis tersedia sejak awal; semua mulai paling cepat putaran 1.
+## 85. Sulit — ID 71068
 
-Paling cepat kedua papan selesai diperiksa pada akhir putaran ...
+Catatan pada gambar menjadi dasar pembagian: tiga kelompok masing-masing membutuhkan lima kartu siap dan panitia harus menyisihkan dua kartu siap untuk cadangan. Tidak ada pengadaan tambahan. Kapan kebutuhan beserta cadangan bisa terpenuhi? 
 
-A. lima
-B. tiga
-C. empat
-D. dua
+![Kartu pengalaman](gambar/stok-kartu-proyek.png)
 
-**Kunci: C.** G kedua papan selesai akhir 2; T dapat selesai 1. Guru dapat memeriksa papan pertama pada 3 dan kedua pada 4. Satu guru tidak dapat memeriksa dua papan pada putaran sama.
 
-## 72. Sulit
 
-Dua papan pengingat perlu dibuat. Masing-masing mempunyai tahap gambar G selama dua putaran dan tulisan T satu putaran; G/T boleh dikerjakan bersamaan oleh orang berbeda. Sesudah G dan T satu papan selesai, pemeriksaan K satu putaran dilakukan guru. Guru hanya memeriksa satu papan tiap putaran. Dua penggambar dan dua penulis tersedia sejak awal; semua mulai paling cepat putaran 1.
+- **A.** Jika sedikitnya satu kartu belum diperiksa dinyatakan layak.
+- **B.** Sudah terpenuhi sekarang tanpa pemeriksaan.
+- **C.** Tidak mungkin terpenuhi walaupun kedua kartu layak.
+- **D.** Jika kedua kartu yang belum diperiksa dinyatakan layak.
 
-Mengapa jadwal yang menaruh dua pemeriksaan pada putaran 3 belum memenuhi batas?
+**Kunci: D.** Kebutuhan 3 × 5 + 2 = 17. Stok siap kini 15; dua kartu belum dinilai dapat menambah paling banyak dua. Tepat ketika keduanya layak total menjadi 17.
 
-A. kedua papan harus dikerjakan satu per satu sejak awal
-B. tulisan selalu memerlukan dua putaran
-C. gambar belum mungkin selesai pada akhir 2
-D. guru hanya dapat memeriksa satu papan per putaran
+## 86. Sulit — ID 71070
 
-**Kunci: D.** Batas penghambat adalah kapasitas pemeriksa, bukan ketidakmungkinan pekerjaan gambar/tulisan bersamaan yang memang diizinkan.
+Kelas A membuat delapan rancangan dengan 12 lembar baru. Kelas B membuat 12 rancangan dengan 15 lembar baru. Kelas ingin membandingkan pemakaian rata-rata lembar baru per rancangan. Jika masing-masing pola diterapkan untuk 24 rancangan, manakah yang memakai lebih sedikit lembar baru dan selisihnya berapa?
 
-## 73. Sulit
+- **A.** A, tiga lembar lebih sedikit.
+- **B.** B, tiga lembar lebih sedikit.
+- **C.** A, enam lembar lebih sedikit.
+- **D.** B, enam lembar lebih sedikit.
 
-Dua papan pengingat perlu dibuat. Masing-masing mempunyai tahap gambar G selama dua putaran dan tulisan T satu putaran; G/T boleh dikerjakan bersamaan oleh orang berbeda. Sesudah G dan T satu papan selesai, pemeriksaan K satu putaran dilakukan guru. Guru hanya memeriksa satu papan tiap putaran. Dua penggambar dan dua penulis tersedia sejak awal; semua mulai paling cepat putaran 1.
+**Kunci: D.** Dengan pola tetap, tiga kali kegiatan A memakai 36 lembar untuk 24 rancangan; dua kali B memakai 30. B memakai enam lebih sedikit.
 
-Jika satu papan sudah selesai G/T sebelum putaran 1, sedangkan yang lain mulai dari awal, waktu akhir minimum pemeriksaan keduanya ialah ...
+## 87. Sulit — ID 71072
 
-A. akhir putaran 1
-B. akhir putaran 3
-C. akhir putaran 2
-D. akhir putaran 4 wajib
+Target proyek: sedikitnya 12 murid berbeda berperan, tidak lebih dari 10 lembar baru dipakai, dan seluruh poster telah diperiksa. Catatan A: 13 murid, 9 lembar, satu poster belum diperiksa. B: 12 murid, 10 lembar, semua diperiksa. C: 15 catatan tugas, tetapi hanya 11 orang berbeda, 8 lembar, semua diperiksa. Mana yang memenuhi semua target?
 
-**Kunci: B.** Guru memeriksa papan siap pada 1. Papan baru selesai G pada akhir 2 lalu dapat diperiksa pada 3. Pemeriksaan kedua tidak perlu menunggu 4 lagi.
+- **A.** A dan B.
+- **B.** B dan C.
+- **C.** B saja.
+- **D.** A dan C.
 
-## 74. Sulit
+**Kunci: C.** B memenuhi batas ketiga ukuran. A belum memenuhi pemeriksaan, C belum mencapai 12 orang berbeda walaupun jumlah entri tugasnya 15.
 
-Dua papan pengingat perlu dibuat. Masing-masing mempunyai tahap gambar G selama dua putaran dan tulisan T satu putaran; G/T boleh dikerjakan bersamaan oleh orang berbeda. Sesudah G dan T satu papan selesai, pemeriksaan K satu putaran dilakukan guru. Guru hanya memeriksa satu papan tiap putaran. Dua penggambar dan dua penulis tersedia sejak awal; semua mulai paling cepat putaran 1.
+## 88. Sulit — ID 71074
 
-Banyak pekerjaan tulisan yang sudah selesai tidak langsung membuktikan kedua papan siap dipajang karena ...
+Pada minggu pertama halaman diperiksa setelah kegiatan kelas. Minggu kedua halaman diperiksa segera setelah petugas dewasa merapikannya, dan terlihat lebih bersih. Kelas juga mulai memakai poster pengingat pada minggu kedua. Kesimpulan mana paling kuat?
 
-A. jumlah gambar selalu nol
-B. semua penulis harus memeriksa menggantikan guru
-C. gambar dan pemeriksaan juga wajib selesai pada masing-masing papan
-D. tulisan tidak dihitung sebagai sumbangan
+- **A.** Poster pasti menjadi satu-satunya penyebab halaman lebih bersih.
+- **B.** Poster pasti tidak bermanfaat karena petugas juga bekerja.
+- **C.** Halaman tampak lebih bersih saat pengamatan kedua; belum dapat dipastikan posterlah penyebabnya.
+- **D.** Semua pengguna halaman pasti telah mengubah kebiasaan.
 
-**Kunci: C.** Kesiapan hasil ditentukan beberapa tahap. Selesainya satu jenis pekerjaan tidak menggantikan kebutuhan tahap lain.
+**Kunci: C.** Waktu dan kondisi pemeriksaan berbeda, dan pekerjaan petugas juga terjadi. Pengamatan menunjukkan keadaan lebih bersih, bukan penyebab tunggal.
 
-## 75. Sulit
+## 89. Sulit — ID 71076
 
-Dua papan pengingat perlu dibuat. Masing-masing mempunyai tahap gambar G selama dua putaran dan tulisan T satu putaran; G/T boleh dikerjakan bersamaan oleh orang berbeda. Sesudah G dan T satu papan selesai, pemeriksaan K satu putaran dilakukan guru. Guru hanya memeriksa satu papan tiap putaran. Dua penggambar dan dua penulis tersedia sejak awal; semua mulai paling cepat putaran 1.
+Catatan proyek tiap pekan membandingkan jumlah kertas baru untuk pekerjaan sejenis. Minggu I: 16 lembar untuk delapan tugas. Minggu II: 18 lembar untuk 12 tugas. Panitia berkata penggunaan per tugas meningkat karena angka 18 lebih besar. Koreksi yang benar?
 
-Catatan yang membedakan peran secara tepat ialah ...
+- **A.** Rata-rata naik dari dua menjadi tiga lembar per tugas.
+- **B.** Rata-rata tetap dua karena jumlah tugas berbeda.
+- **C.** Rata-rata tidak mungkin dihitung jika total lembar berbeda.
+- **D.** Rata-rata turun dari dua menjadi satu setengah lembar per tugas.
 
-A. semua karya dianggap buatan pemajang
-B. penggambar/penulis menyusun isi, guru memeriksa; pemajang dicatat jika berbeda
-C. nama guru menghapus semua penyusun
-D. penulis otomatis mengerjakan semua gambar
+**Kunci: D.** 16/8 = 2, sedangkan 18/12 = 1,5 lembar per tugas. Total naik tetapi rata-rata per tugas turun.
 
-**Kunci: B.** Pemeriksaan, pembuatan isi dan pemajangan merupakan peran berbeda. Catatan dapat menghargai masing-masing tanpa memindahkan seluruh asal karya.
+## 90. Sulit — ID 71078
 
-## 76. Sulit
+Tiga catatan diperlukan dalam evaluasi: kondisi ruang, pemakaian bahan, partisipasi. Tim A hanya membawa data kondisi ruang dan pemakaian bahan; Tim B hanya membawa partisipasi pada hari pertama; Tim C membawa partisipasi semua hari tetapi tidak memuat kondisi ruang. Data A mencakup semua hari. Pasangan mana yang dapat melengkapi semua ukuran untuk seluruh hari?
 
-Enam murid mempunyai tugas proyek yang disepakati. Empat menyelesaikan tugas di sekolah dan dicatat. Sari tidak hadir di sekolah tetapi mengirim tulisan dari rumah yang diterima serta diperiksa sesuai. Tono tidak hadir dan belum memberi keterangan. Ukuran pertama adalah hadir di sekolah; ukuran kedua sumbangan tugas yang sudah diperiksa.
+- **A.** A dan C.
+- **B.** A dan B.
+- **C.** B dan C.
+- **D.** B saja.
 
-Jumlah kehadiran dan sumbangan terverifikasi yang didukung data ialah ...
+**Kunci: A.** A memberikan kondisi ruang dan pemakaian bahan seluruh hari; C memberikan partisipasi seluruh hari. B hanya mencakup hari pertama dan tidak cukup.
 
-A. hadir 4, sumbangan dari 4
-B. hadir 5, sumbangan dari 5
-C. hadir 6, sumbangan dari 6
-D. hadir 4, sumbangan dari 5 murid
+## 91. Sulit — ID 71080
 
-**Kunci: D.** Sari menyumbang tulisan terverifikasi tanpa hadir. Tono belum punya keterangan. Kehadiran dan kontribusi adalah dua ukuran berbeda.
+Dalam permainan pengadaan, tersedia paling banyak dua paket besar berisi lima label dengan biaya empat kupon tiap paket, dan paling banyak empat paket kecil berisi dua label dengan biaya dua. Kebutuhan sedikitnya 13 label. Berapa kupon paling sedikit yang harus dipakai?
 
-## 77. Sulit
+- **A.** 10 kupon.
+- **B.** 12 kupon.
+- **C.** 11 kupon.
+- **D.** 14 kupon.
 
-Enam murid mempunyai tugas proyek yang disepakati. Empat menyelesaikan tugas di sekolah dan dicatat. Sari tidak hadir di sekolah tetapi mengirim tulisan dari rumah yang diterima serta diperiksa sesuai. Tono tidak hadir dan belum memberi keterangan. Ukuran pertama adalah hadir di sekolah; ukuran kedua sumbangan tugas yang sudah diperiksa.
+**Kunci: B.** Dua paket besar memberi 10 label, sehingga perlu dua paket kecil untuk mencapai 14, biaya 8 + 4 = 12. Satu besar memerlukan empat kecil untuk tepat 13, juga biaya 12. Tanpa besar, maksimum delapan label. Minimum 12.
 
-Mengapa Sari tidak boleh langsung dianggap tidak menyumbang?
+## 92. Sulit — ID 71082
 
-A. nama Sari ada sehingga tugas pasti selesai tanpa bukti
-B. hadir di sekolah tidak pernah relevan
-C. semua yang tidak hadir pasti mengirim tulisan
-D. bukti tulisan yang diterima dan diperiksa menunjukkan sumbangannya
+Tiga kelompok harus diberi masing-masing sedikitnya empat kartu layak. Seluruh 15 kartu dibagikan, dan selisih antara kelompok penerima terbanyak dan tersedikit tidak boleh lebih dari satu. Bagaimana pembagiannya?
 
-**Kunci: D.** Ada bukti khusus tentang Sari. Bukti itu tidak digeneralisasi pada seluruh murid yang absen.
+- **A.** 4, 5, 6.
+- **B.** 5, 5, 5.
+- **C.** 4, 4, 7.
+- **D.** 3, 6, 6.
 
-## 78. Sulit
+**Kunci: B.** Jumlah 15 untuk tiga kelompok rata-rata lima. Jika ada yang mendapat empat, kelompok lain paling banyak lima sehingga total paling banyak 14. Jika ada yang mendapat enam, kelompok lain sedikitnya lima sehingga total sedikitnya 16. Pembagian tepat lima masing-masing.
 
-Enam murid mempunyai tugas proyek yang disepakati. Empat menyelesaikan tugas di sekolah dan dicatat. Sari tidak hadir di sekolah tetapi mengirim tulisan dari rumah yang diterima serta diperiksa sesuai. Tono tidak hadir dan belum memberi keterangan. Ukuran pertama adalah hadir di sekolah; ukuran kedua sumbangan tugas yang sudah diperiksa.
+## 93. Sulit — ID 71084
 
-Status yang paling tepat untuk Tono saat ini ialah ...
+Dalam permainan, kelas membutuhkan tepat 14 unit bahan. Tersedia tiga kartu persediaan 4 unit dan empat kartu 2 unit. Kartu utuh, tidak dibagi, masing-masing boleh dipilih sekali. Berapa kartu paling sedikit untuk mencapai tepat 14?
 
-A. pasti telah menyelesaikan semua tugas
-B. keterangan kontribusi belum diperoleh
-C. pasti menolak kerja sama
-D. pasti mengirim tulisan seperti Sari
+- **A.** Tiga kartu.
+- **B.** Lima kartu.
+- **C.** Enam kartu.
+- **D.** Empat kartu.
 
-**Kunci: B.** Ketiadaan keterangan membatasi kesimpulan. Data tidak memberi bukti penolakan maupun penyelesaian tugas Tono.
+**Kunci: D.** Tiga kartu paling banyak memberi 12 unit. Tiga kartu 4 unit dan satu kartu 2 unit memberi tepat 14 dengan empat kartu.
 
-## 79. Sulit
+## 94. Sulit — ID 71086
 
-Enam murid mempunyai tugas proyek yang disepakati. Empat menyelesaikan tugas di sekolah dan dicatat. Sari tidak hadir di sekolah tetapi mengirim tulisan dari rumah yang diterima serta diperiksa sesuai. Tono tidak hadir dan belum memberi keterangan. Ukuran pertama adalah hadir di sekolah; ukuran kedua sumbangan tugas yang sudah diperiksa.
+Panitia simulasi mempunyai lima kartu bahan ukuran 3 unit dan tiga kartu ukuran 2 unit. Target 12 unit dengan jumlah kartu sesedikit mungkin. Jika dua kartu 3 unit tidak tersedia, berapa kartu paling sedikit yang diperlukan untuk memperoleh tepat 12?
 
-Jika Tono kemudian menyerahkan bahan tetapi belum diperiksa, jumlah murid dengan sumbangan yang sudah diperiksa ...
+- **A.** Empat kartu.
+- **B.** Enam kartu.
+- **C.** Lima kartu.
+- **D.** Tiga kartu.
 
-A. turun empat karena data baru datang
-B. langsung enam karena penyerahan sama dengan pemeriksaan
-C. tetap lima sampai pemeriksaan selesai
-D. menjadi tujuh karena ada tambahan bahan
+**Kunci: C.** Tersisa tiga kartu 3 unit dan tiga kartu 2 unit. Empat kartu paling banyak menghasilkan 3+3+3+2=11. Dua kartu 3 unit dan tiga kartu 2 unit menghasilkan 12 dari lima kartu.
 
-**Kunci: C.** Ukuran yang dipakai adalah sumbangan terverifikasi, bukan penyerahan saja. Tahap pemeriksaan Tono masih belum selesai.
+## 95. Sulit — ID 71088
 
-## 80. Sulit
+Papan A memerlukan dua label, B tiga label, C empat label, dan D lima label. Persediaan 10 label layak. Kelompok hendak menyelesaikan sebanyak mungkin papan tanpa membuat papan setengah jadi. Manakah pilihan yang menyelesaikan jumlah papan maksimum dan memakai semua label?
 
-Enam murid mempunyai tugas proyek yang disepakati. Empat menyelesaikan tugas di sekolah dan dicatat. Sari tidak hadir di sekolah tetapi mengirim tulisan dari rumah yang diterima serta diperiksa sesuai. Tono tidak hadir dan belum memberi keterangan. Ukuran pertama adalah hadir di sekolah; ukuran kedua sumbangan tugas yang sudah diperiksa.
+- **A.** A, B, dan C.
+- **B.** B dan D.
+- **C.** A, B, dan D.
+- **D.** C dan D.
 
-Laporan yang menjaga kedua ukuran ialah ...
+**Kunci: C.** Empat papan memerlukan 14 label, sehingga paling banyak tiga papan. A+B+D membutuhkan tepat 2+3+5=10; A+B+C memakai sembilan, dan dua pilihan lainnya hanya menyelesaikan dua.
 
-A. semua enam hadir karena tugas kelompok
-B. empat hadir langsung; lima punya sumbangan terperiksa; status satu masih ditindaklanjuti
-C. semua absen tidak menyumbang
-D. lima hadir dan satu pasti menolak
+## 96. Sulit — ID 71090
 
-**Kunci: B.** Laporan memisahkan kehadiran, kontribusi dan status yang belum diketahui tanpa memberi tuduhan atau menyamakan kategori.
+Draf laporan memiliki empat bagian: hasil, jadwal, sumber, serta kontribusi. A benar untuk hasil dan jadwal, salah sumber serta kontribusi. B benar untuk hasil, sumber, dan kontribusi, salah jadwal. C benar untuk jadwal dan sumber saja. D benar untuk jadwal, sumber, dan kontribusi, salah hasil. Jika hanya satu bagian boleh diubah dan hasil harus diambil dari catatan awal tanpa perbaikan angka, draf mana yang dapat dilengkapi?
 
-## 81. Sulit
+- **A.** B.
+- **B.** A.
+- **C.** C.
+- **D.** D.
 
+**Kunci: A.** B sudah memiliki hasil yang benar dan hanya perlu memperbaiki jadwal. A dan C perlu dua perbaikan, sedangkan D harus mengubah hasil, yang tidak diizinkan.
 
+## 97. Sulit — ID 71092
 
-![Ilustrasi soal](gambar/stok-kartu-proyek.png)
+Ada tiga laporan kelompok. P mencatat karya A, B, C; Q mencatat C, D, E; R mencatat A, E, F. Huruf yang sama merujuk karya yang sama, dan huruf berbeda merujuk karya berbeda. Dalam laporan gabungan, berapa karya unik dicatat dan berapa catatan ganda harus dihapus?
 
+- **A.** Sembilan karya unik, nol catatan ganda.
+- **B.** Enam karya unik, enam catatan ganda.
+- **C.** Tiga karya unik, enam catatan ganda.
+- **D.** Enam karya unik, tiga catatan ganda.
 
-Gudang proyek mula-mula mempunyai 18 kartu bekas. Pemeriksaan menyatakan 12 layak pakai dan 6 tidak. Warga kemudian menyumbang 6 kartu lain; 4 dari sumbangan itu dinyatakan layak, 2 belum diperiksa. Satu kartu layak lalu dipakai membuat contoh dan tidak tersedia untuk pekerjaan berikut. Tidak ada perubahan lain.
+**Kunci: D.** Tiga daftar masing-masing tiga entri memberi sembilan catatan. Gabungan huruf adalah A sampai F, enam karya unik. Ada tiga entri berlebih (A, C, E masing-masing satu).
 
-Banyak kartu yang sudah dipastikan layak dan masih tersedia ialah ...
+## 98. Sulit — ID 71094
 
-A. 17
-B. 23
-C. 16
-D. 15
+Pameran mensyaratkan tiap hasil lulus pemeriksaan terakhir, tanpa data pribadi, dan mempunyai izin tempat. P gagal izin saja; Q gagal data pribadi saja; R gagal pemeriksaan saja; S gagal izin dan pemeriksaan. Panitia hanya dapat memperbaiki tepat dua kekurangan, masing-masing pada satu hasil berbeda. Berapa hasil paling banyak yang menjadi siap pajang?
 
-**Kunci: D.** Awalnya 12 layak ditambah 4 layak sumbangan menjadi 16. Satu dipakai dan tidak tersedia lagi, sehingga tersisa 15 layak siap.
+- **A.** Dua hasil.
+- **B.** Satu hasil.
+- **C.** Tiga hasil.
+- **D.** Empat hasil.
 
-## 82. Sulit
+**Kunci: A.** P, Q, R masing-masing hanya memiliki satu kekurangan, jadi dua perbaikan pada dua hasil berbeda dapat menyiapkan dua. S memerlukan dua perbaikan sendiri, dan tidak ada hasil siap sebelum perbaikan. Maksimal dua.
 
+## 99. Sulit — ID 71096
 
+Tiga kelompok ditargetkan menyerahkan semua label yang sudah diperiksa. Kelompok A memiliki lima label dan tepat empat diperiksa. B memiliki empat label dengan sedikitnya dua diperiksa. C memiliki tiga label dan semuanya diperiksa. Jumlah label yang belum diperiksa paling banyak berapa?
 
-![Ilustrasi soal](gambar/stok-kartu-proyek.png)
+- **A.** Tiga label.
+- **B.** Satu label.
+- **C.** Dua label.
+- **D.** Empat label.
 
+**Kunci: A.** A menyisakan satu; B paling banyak menyisakan dua karena sedikitnya dua dari empat sudah diperiksa; C nol. Maksimum tiga, terjadi saat tepat dua label B sudah diperiksa.
 
-Gudang proyek mula-mula mempunyai 18 kartu bekas. Pemeriksaan menyatakan 12 layak pakai dan 6 tidak. Warga kemudian menyumbang 6 kartu lain; 4 dari sumbangan itu dinyatakan layak, 2 belum diperiksa. Satu kartu layak lalu dipakai membuat contoh dan tidak tersedia untuk pekerjaan berikut. Tidak ada perubahan lain.
+## 100. Sulit — ID 71098
 
-Dua kartu yang belum diperiksa sebaiknya dicatat sebagai ...
+Syarat keberhasilan proyek adalah semua enam kelompok memperoleh satu kesempatan bekerja dan sekurangnya 10 papan siap dipajang. Catatan awal berisi tujuh entri giliran yang melibatkan lima kelompok berbeda dan 12 papan dibuat, dua belum diperiksa. Sepuluh lainnya lulus pemeriksaan. Setelah satu kelompok yang belum tercatat benar-benar memperoleh giliran, dua papan lainnya masih belum diperiksa. Apa laporan yang tepat?
 
-A. status belum diketahui, dipisahkan dari jumlah siap
-B. pasti layak karena merupakan sumbangan
-C. tambahan dua kartu baru yang boleh dihitung dua kali
-D. pasti tidak layak meski belum diperiksa
+- **A.** Kedua target gagal karena hanya 10 papan diperiksa dari 12.
+- **B.** Kedua target kini tercapai: enam kelompok memperoleh kesempatan dan 10 papan lulus pemeriksaan; dua papan masih belum diperiksa.
+- **C.** Hanya target papan tercapai karena jumlah entri giliran sebelumnya tujuh.
+- **D.** Seluruh 12 papan sudah lulus pemeriksaan karena semua kelompok memperoleh kesempatan.
 
-**Kunci: A.** Belum diperiksa bukan bukti layak maupun tidak layak. Pencatatan terpisah menjaga angka siap tidak melebihi yang dipastikan.
-
-## 83. Sulit
-
-
-
-![Ilustrasi soal](gambar/stok-kartu-proyek.png)
-
-
-Gudang proyek mula-mula mempunyai 18 kartu bekas. Pemeriksaan menyatakan 12 layak pakai dan 6 tidak. Warga kemudian menyumbang 6 kartu lain; 4 dari sumbangan itu dinyatakan layak, 2 belum diperiksa. Satu kartu layak lalu dipakai membuat contoh dan tidak tersedia untuk pekerjaan berikut. Tidak ada perubahan lain.
-
-Jika dua kartu itu akhirnya sama-sama layak dan belum dipakai, jumlah siap tersedia menjadi ...
-
-A. 24
-B. 17
-C. 15
-D. 16
-
-**Kunci: B.** Jumlah siap sebelumnya 15 bertambah dua yang baru dinyatakan layak menjadi 17. Enam yang tidak layak tidak masuk jumlah siap.
-
-## 84. Sulit
-
-
-
-![Ilustrasi soal](gambar/stok-kartu-proyek.png)
-
-
-Gudang proyek mula-mula mempunyai 18 kartu bekas. Pemeriksaan menyatakan 12 layak pakai dan 6 tidak. Warga kemudian menyumbang 6 kartu lain; 4 dari sumbangan itu dinyatakan layak, 2 belum diperiksa. Satu kartu layak lalu dipakai membuat contoh dan tidak tersedia untuk pekerjaan berikut. Tidak ada perubahan lain.
-
-Mengapa laporan “semua 24 kartu awal dan sumbangan sudah siap” tidak sesuai?
-
-A. mencampur kartu tidak layak, belum diperiksa, serta satu yang telah dipakai dengan stok siap
-B. karena sumbangan selalu tidak boleh dipakai
-C. karena angka 24 tidak dapat menjadi jumlah benda
-D. karena pemeriksaan tidak diperlukan pada kartu bekas
-
-**Kunci: A.** Total benda yang pernah diterima berbeda dari stok siap tersedia. Beberapa kategori pada data secara jelas tidak dapat dihitung sebagai siap saat ini.
-
-## 85. Sulit
-
-
-
-![Ilustrasi soal](gambar/stok-kartu-proyek.png)
-
-
-Gudang proyek mula-mula mempunyai 18 kartu bekas. Pemeriksaan menyatakan 12 layak pakai dan 6 tidak. Warga kemudian menyumbang 6 kartu lain; 4 dari sumbangan itu dinyatakan layak, 2 belum diperiksa. Satu kartu layak lalu dipakai membuat contoh dan tidak tersedia untuk pekerjaan berikut. Tidak ada perubahan lain.
-
-Tindak lanjut yang menambah kepastian stok tanpa menebak ialah ...
-
-A. mengubah semua status menjadi layak di atas kertas
-B. menghitung kartu contoh sekali lagi sebagai tersedia
-C. menambah nama penyumbang sebagai kartu baru
-D. memeriksa dua kartu yang masih belum dinilai dan memperbarui catatan
-
-**Kunci: D.** Pemeriksaan memberi informasi yang memang masih kurang. Mengubah label tanpa pemeriksaan atau menggandakan hitungan tidak menambah bahan siap.
-
-## 86. Sulit
-
-Evaluasi proyek memakai tiga ukuran: pemakaian air, kebersihan tempat, dan kesempatan anggota. Data minggu pertama hanya mencatat air 30 wadah, minggu kedua 24 wadah dengan ukuran sama. Jumlah serta jenis kegiatan sebanding, tetapi kebersihan dan pembagian kesempatan belum dicatat. Poster menyebut “seluruh tujuan pasti tercapai”.
-
-Kesimpulan yang langsung didukung ialah ...
-
-A. semua tujuan pasti gagal
-B. seluruh tempat pasti bersih
-C. setiap anggota pasti sudah berperan
-D. pemakaian air tercatat turun enam wadah pada kegiatan sebanding
-
-**Kunci: D.** Data memberi perbandingan air 30−24=6. Dua ukuran lain belum mempunyai catatan, sehingga tidak dapat dipastikan berhasil atau gagal.
-
-## 87. Sulit
-
-Evaluasi proyek memakai tiga ukuran: pemakaian air, kebersihan tempat, dan kesempatan anggota. Data minggu pertama hanya mencatat air 30 wadah, minggu kedua 24 wadah dengan ukuran sama. Jumlah serta jenis kegiatan sebanding, tetapi kebersihan dan pembagian kesempatan belum dicatat. Poster menyebut “seluruh tujuan pasti tercapai”.
-
-Perbaikan yang tepat untuk poster ialah ...
-
-A. ganti kata pasti dengan semua tanpa data tambahan
-B. hapus seluruh data air yang sudah jelas
-C. sebut hasil pemakaian air dan nyatakan dua ukuran lain masih perlu dinilai
-D. anggap volume selalu membuktikan kebersihan
-
-**Kunci: C.** Poster perlu membatasi klaim pada ukuran yang benar-benar diamati sambil mengakui kebutuhan data lain.
-
-## 88. Sulit
-
-Evaluasi proyek memakai tiga ukuran: pemakaian air, kebersihan tempat, dan kesempatan anggota. Data minggu pertama hanya mencatat air 30 wadah, minggu kedua 24 wadah dengan ukuran sama. Jumlah serta jenis kegiatan sebanding, tetapi kebersihan dan pembagian kesempatan belum dicatat. Poster menyebut “seluruh tujuan pasti tercapai”.
-
-Apa data tambahan paling langsung untuk menilai kesempatan anggota?
-
-A. warna wadah yang sama
-B. jumlah huruf judul poster
-C. catatan siapa memperoleh peran serta kesempatan sesuai tujuan
-D. total air saja diulang tiga kali
-
-**Kunci: C.** Tujuan kesempatan berkaitan dengan pengalaman tiap anggota. Pengulangan angka air tidak menggantikan data itu.
-
-## 89. Sulit
-
-Evaluasi proyek memakai tiga ukuran: pemakaian air, kebersihan tempat, dan kesempatan anggota. Data minggu pertama hanya mencatat air 30 wadah, minggu kedua 24 wadah dengan ukuran sama. Jumlah serta jenis kegiatan sebanding, tetapi kebersihan dan pembagian kesempatan belum dicatat. Poster menyebut “seluruh tujuan pasti tercapai”.
-
-Jika tempat ternyata bersih sesudah dinilai, apakah seluruh tiga tujuan otomatis terbukti?
-
-A. sudah jika poster dipajang lebih besar
-B. sudah karena dua ukuran selalu mewakili tiga
-C. belum karena data air harus dibuang
-D. belum, kesempatan anggota tetap belum mempunyai data
-
-**Kunci: D.** Satu data tambahan melengkapi kebersihan, tetapi ukuran kesempatan tetap berbeda. Dua keberhasilan tidak otomatis membuktikan ukuran ketiga.
-
-## 90. Sulit
-
-Evaluasi proyek memakai tiga ukuran: pemakaian air, kebersihan tempat, dan kesempatan anggota. Data minggu pertama hanya mencatat air 30 wadah, minggu kedua 24 wadah dengan ukuran sama. Jumlah serta jenis kegiatan sebanding, tetapi kebersihan dan pembagian kesempatan belum dicatat. Poster menyebut “seluruh tujuan pasti tercapai”.
-
-Mengapa membedakan tiga ukuran membantu tanggung jawab laporan?
-
-A. agar keberhasilan yang ada diakui dan kekurangan data tidak disembunyikan
-B. agar hanya ukuran termudah dipilih setelah hasil diketahui
-C. agar hasil yang belum diukur selalu dianggap gagal
-D. agar semua kelompok harus mempunyai angka sama
-
-**Kunci: A.** Laporan bertanggung jawab memisahkan hasil yang didukung, yang belum diketahui dan tindak lanjut, bukan membesar-besarkan atau menghapus bukti.
-
-## 91. Sulit
-
-Dalam permainan rencana kebun, kebutuhan air sedikitnya 11 unit dan batas pengambilan 12 unit. Tersedia paling banyak tiga kartu wadah 3 unit dan empat kartu wadah 2 unit. Kartu dipilih utuh dan sekali saja; angka merupakan model perencanaan, bukan perintah anak membawa seluruh air. Tujuan memilih jumlah kartu paling sedikit yang memenuhi batas.
-
-Rencana minimum yang memenuhi kebutuhan dan batas ialah ...
-
-A. dua kartu 3 unit dan dua kartu 2 unit, total 10
-B. tiga kartu 3 unit dan satu kartu 2 unit, total 11
-C. tiga kartu 3 unit dan dua kartu 2 unit, total 13
-D. tiga kartu 3 unit saja, total 9
-
-**Kunci: B.** Empat kartu dapat memberi 3+3+3+2=11. Tiga kartu paling banyak 9 karena tidak ada kartu lebih besar dari 3. Dua pilihan lain kurang atau melebihi batas.
-
-## 92. Sulit
-
-Dalam permainan rencana kebun, kebutuhan air sedikitnya 11 unit dan batas pengambilan 12 unit. Tersedia paling banyak tiga kartu wadah 3 unit dan empat kartu wadah 2 unit. Kartu dipilih utuh dan sekali saja; angka merupakan model perencanaan, bukan perintah anak membawa seluruh air. Tujuan memilih jumlah kartu paling sedikit yang memenuhi batas.
-
-Mengapa tiga kartu tidak mungkin memenuhi kebutuhan?
-
-A. batas dua belas berarti harus memilih enam kartu
-B. isi terbesar tiga kartu hanya sembilan unit
-C. semua kartu 3 unit dilarang
-D. tiga kartu selalu berarti tiga unit
-
-**Kunci: B.** Setiap kartu paling besar 3, sehingga tiga paling besar 9. Ini batas yang membuktikan kebutuhan 11 memerlukan sedikitnya empat kartu.
-
-## 93. Sulit
-
-Dalam permainan rencana kebun, kebutuhan air sedikitnya 11 unit dan batas pengambilan 12 unit. Tersedia paling banyak tiga kartu wadah 3 unit dan empat kartu wadah 2 unit. Kartu dipilih utuh dan sekali saja; angka merupakan model perencanaan, bukan perintah anak membawa seluruh air. Tujuan memilih jumlah kartu paling sedikit yang memenuhi batas.
-
-Jika satu kartu 3 unit tidak tersedia, rencana empat kartu terbaik paling banyak berisi ...
-
-A. delapan belas unit
-B. sebelas unit, pasti cukup
-C. dua belas unit, pasti cukup
-D. sepuluh unit, jadi belum memenuhi sebelas
-
-**Kunci: D.** Tersisa paling banyak dua kartu 3 unit, sisanya dua kartu 2 unit untuk empat kartu. Jumlah 6+4=10, belum 11.
-
-## 94. Sulit
-
-Dalam permainan rencana kebun, kebutuhan air sedikitnya 11 unit dan batas pengambilan 12 unit. Tersedia paling banyak tiga kartu wadah 3 unit dan empat kartu wadah 2 unit. Kartu dipilih utuh dan sekali saja; angka merupakan model perencanaan, bukan perintah anak membawa seluruh air. Tujuan memilih jumlah kartu paling sedikit yang memenuhi batas.
-
-Dalam keadaan satu kartu 3 unit tidak tersedia, pilihan lima kartu yang memenuhi batas ialah ...
-
-A. satu kartu 3 dan tiga kartu 2, total 9
-B. empat kartu 3 dan satu kartu 2, total 14
-C. dua kartu 3 dan tiga kartu 2, total 12
-D. dua kartu 3 dan empat kartu 2, total 14
-
-**Kunci: C.** Dua kartu 3 serta tiga kartu 2 masih dalam persediaan dan berjumlah 12. Pilihan lain kurang, melebihi batas atau memakai kartu yang tidak tersedia.
-
-## 95. Sulit
-
-Dalam permainan rencana kebun, kebutuhan air sedikitnya 11 unit dan batas pengambilan 12 unit. Tersedia paling banyak tiga kartu wadah 3 unit dan empat kartu wadah 2 unit. Kartu dipilih utuh dan sekali saja; angka merupakan model perencanaan, bukan perintah anak membawa seluruh air. Tujuan memilih jumlah kartu paling sedikit yang memenuhi batas.
-
-Mengapa rencana layak belum menjadi instruksi membawa air seorang diri?
-
-A. setiap kartu berarti satu murid wajib mengangkat berat yang sama
-B. jawaban model menghapus kebutuhan keselamatan
-C. model menghitung kebutuhan; pelaksanaan tetap mengikuti tugas dan arahan pendamping
-D. semua model angka tidak boleh dipelajari
-
-**Kunci: C.** Soal secara tegas membatasi angka sebagai perencanaan. Keputusan pelaksanaan tidak mengubahnya menjadi beban fisik atau meniadakan pendampingan.
-
-## 96. Sulit
-
-Laporan akhir proyek harus memenuhi tiga hal: hasil sesuai catatan, nama peran tepat, dan kekurangan diakui. Naskah A jumlah hasil benar tetapi semua karya disebut buatan pembaca. B peran benar tetapi menambah hasil yang belum ada. C hasil/peran benar dan menuliskan satu tugas yang masih tertunda. Semua boleh disunting sebelum dikirim.
-
-Naskah yang sudah memenuhi tiga kebutuhan ialah ...
-
-A. C
-B. A dan B masing-masing sudah lengkap
-C. A
-D. B
-
-**Kunci: A.** C mempertahankan hasil, peran dan status tertunda. A memindahkan asal karya ke pembaca, B menambah hasil yang belum ada.
-
-## 97. Sulit
-
-Laporan akhir proyek harus memenuhi tiga hal: hasil sesuai catatan, nama peran tepat, dan kekurangan diakui. Naskah A jumlah hasil benar tetapi semua karya disebut buatan pembaca. B peran benar tetapi menambah hasil yang belum ada. C hasil/peran benar dan menuliskan satu tugas yang masih tertunda. Semua boleh disunting sebelum dikirim.
-
-Perbaikan utama A yang tidak perlu mengubah hasil benar ialah ...
-
-A. menyatakan seluruh pekerjaan belum pernah dilakukan
-B. menambah jumlah hasil agar tampak banyak
-C. menghapus semua nama
-D. menyebut pembuat dan pembaca sesuai pekerjaan masing-masing
-
-**Kunci: D.** Kekurangan A ada pada atribusi peran. Bagian hasil yang benar dapat dipertahankan sambil membetulkan siapa mengerjakan apa.
-
-## 98. Sulit
-
-Laporan akhir proyek harus memenuhi tiga hal: hasil sesuai catatan, nama peran tepat, dan kekurangan diakui. Naskah A jumlah hasil benar tetapi semua karya disebut buatan pembaca. B peran benar tetapi menambah hasil yang belum ada. C hasil/peran benar dan menuliskan satu tugas yang masih tertunda. Semua boleh disunting sebelum dikirim.
-
-Satu tugas tertunda pada C berarti ...
-
-A. laporan dapat jujur menyebut capaian dan tugas yang masih perlu diselesaikan
-B. semua capaian lain otomatis tidak terjadi
-C. semua anggota pasti tidak bersedia bekerja
-D. tugas tertunda harus disembunyikan
-
-**Kunci: A.** Status satu tugas tidak membatalkan seluruh pekerjaan yang telah terjadi. Penyebutan jujur membantu menentukan tindak lanjut tanpa tuduhan menyeluruh.
-
-## 99. Sulit
-
-Laporan akhir proyek harus memenuhi tiga hal: hasil sesuai catatan, nama peran tepat, dan kekurangan diakui. Naskah A jumlah hasil benar tetapi semua karya disebut buatan pembaca. B peran benar tetapi menambah hasil yang belum ada. C hasil/peran benar dan menuliskan satu tugas yang masih tertunda. Semua boleh disunting sebelum dikirim.
-
-Jika pembaruan hanya menyelesaikan tugas tertunda pada C, perubahan laporan yang tepat ialah ...
-
-A. perbarui status tugas itu berdasarkan bukti dan pertahankan bagian lain yang tetap
-B. ganti semua nama pembuat
-C. hapus semua angka lama meskipun tetap benar
-D. menambah dua hasil tanpa bukti
-
-**Kunci: A.** Pembaruan menyasar keadaan yang berubah. Ketepatan bagian lain tetap dipertahankan dan tambahan hasil membutuhkan bukti sendiri.
-
-## 100. Sulit
-
-Laporan akhir proyek harus memenuhi tiga hal: hasil sesuai catatan, nama peran tepat, dan kekurangan diakui. Naskah A jumlah hasil benar tetapi semua karya disebut buatan pembaca. B peran benar tetapi menambah hasil yang belum ada. C hasil/peran benar dan menuliskan satu tugas yang masih tertunda. Semua boleh disunting sebelum dikirim.
-
-Apa alasan jumlah hasil saja belum cukup menilai mutu laporan?
-
-A. membaca keras dapat menggantikan semua bukti
-B. asal sumbangan dan keterbukaan status juga merupakan kebutuhan yang dinyatakan
-C. jumlah hasil tidak pernah mempunyai arti
-D. semua laporan yang panjang pasti benar
-
-**Kunci: B.** Tiga tujuan tugas berdiri sendiri. Angka yang benar tidak otomatis membuktikan penulisan peran tepat atau kekurangan telah diakui.
+**Kunci: B.** Target partisipasi mengukur enam kelompok berbeda. Setelah kelompok yang belum tercatat memperoleh giliran, jumlah kelompok menjadi enam. Target kedua sudah terpenuhi oleh 10 papan yang lulus, tetapi dua lainnya tetap belum diperiksa.

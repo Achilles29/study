@@ -1,0 +1,55 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "996acee3be818fee4b72a1da01dca6eb8a71ade6d8ef4dcf00d8bc3c04fc803a",
+  "questions_read": 100,
+  "questions_reauthored": 70,
+  "questions_retained": 30,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "eb97d80119c92302f3714afea643e798ffea9d1a5f99a56a13f91192761d033e",
+  "findings": "All100 source and final items read. 70 revised,30 retained. Ritmis role, sound sources (membrane, shake, body), instrument identification, tempo, dynamics, timbre, onset/hold/rest, equipment condition and teacher guidance. Removed unsafe and irrelevant distractors about tools and loudness; no directions to fabricate or optimize harmful devices. #22 separates dynamics and tempo; #25/#40 specify distinct onsets vs sustained duration; #33/#42/#44/#63/#72/#78/#90/#96 compare recorded metadata without actual force/volume tests; #35/#50/#64/#70/#74/#75/#81/#84/#95 model and teacher-led handling. #62/#73/#89/#93/#98 sample-specific duration, not universal property. #83 end accent evidence and #85 material explicit, #88 each motif once. Seven original diagrams read; #3 v2 adds mouthpiece to melodica icon, v1 source/native receipts retained. 66 extra shared rows SD4/5/6, not extra IDs.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      1,
+      3,
+      61,
+      63,
+      73,
+      91,
+      96
+    ],
+    "new_source_count": 7,
+    "retained_media_sha256": "5bf38718f2fe17e3b281ca7e80cdf9f8d83ab719257013a36c66be5593d9ff4c",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "f9e16facd84caaf1d21b38025be11374d4d3a5b1cbae57522bcd61ae7df018c5",
+    "media_native_sha256": "6945f8ec1217417452985fd055435d31ab28cc559f2610b2a90987e966e9803d",
+    "media_design_sha256": "4692a3ecee9732a3377a09cfe131d93dd751806a59185630c2012658ad6c6850",
+    "visual_review": "7 original symbolic instrument illustrations, beat and duration grids and data tables inspected; #3 mouthpiece v2 improves pianika recognition. Native pixels identical; v1 preserved. No audio imitation or copied artwork.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/seni-musik.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/35944/1/Seni_Musik_BG_KLS_IV_Rev.pdf#page=76",
+      "https://repositori.kemendikdasmen.go.id/27250/",
+      "https://repositori.kemendikdasmen.go.id/30403/",
+      "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+    ],
+    "guide_read": "Original RESEARCH and prior 2025 Fase B guide; fresh 6 Dec2026 official class IV sample book printed64, collection of traditional music and kendang source, and WHO safe listening excerpts, no numerical exposure targets. Local semester2 unit1. Ritmis is musical role, not universal absence of pitch. Practical listening/playing and safety require teacher guidance."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct instrument/function/safety concepts,30 interpretation and correction,40 rhythm intersection, sample duration, capacity, roles, evidence, sequencing and constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs,66 extra shared source rows, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration, acoustic testing or practical instrument assessment."
+  ]
+}

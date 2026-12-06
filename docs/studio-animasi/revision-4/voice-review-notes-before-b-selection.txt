@@ -1,0 +1,14 @@
+Staged v4 audio review
+
+Take A: 11.56 s, native rate 0%, a calmer timing choice.
+Take B: 10.12 s, native rates +2 to +3%, a more responsive timing choice.
+Both use the same three-line mathematical excerpt and unchanged Ardi/Gadis identities.
+The full nine-shot episode follows the slower A pacing; shot 4 explicitly mentions the first half-price discount.
+
+All synthesis uses Microsoft Edge TTS through the existing isolated environment and cache. Direction labels (intent, emotion, emphasis, tempo, pause) are production notes. They are not sent as unsupported emotional controls to the provider. The synthesizer receives only supported text, voice, native rate and word-boundary options. Pitch is unchanged. Interior pauses are never cut. Only redundant leading/trailing edges are trimmed, with margins retained.
+
+The samples and full dialogue review contain voices and planned gaps only, to compare delivery clearly. The separate procedural score retains the existing score identity, is attenuated to 45% of the source, and fades at the episode ends.
+
+ASR and signal checks pass for all numerals, timing, clipping and loudness. This agent did not listen to the audio: its audio review is limited to transcript, waveform-derived envelope, timing, loudness and peaks. Human listening is still needed to approve subjective naturalness. The provisional recommendation for A is based on slower native pace and available thinking time, not a listening claim.
+
+Use each shot's voiceOffset; words and the 30 Hz envelope are relative to that shot's WAV. The shot starts are on the global episode timeline. Keep the Project Pintar subtitle spelling; spokenText intentionally uses Projek Pintar.

@@ -1,0 +1,55 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "ec483204b6dbfb9c1aa58f45861b2f31a69d387d8d038d8402c17ce822a8dd70",
+  "questions_read": 100,
+  "questions_reauthored": 41,
+  "questions_retained": 59,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "9e6ee2a0384b7b78d94b7a5111678d71ec3ded7aae8d8a93f293642206d1585b",
+  "findings": "All original 100 prompts, choices, keys, explanations and two original educational images read. Preserve accurate noncomputer algorithms, toy grid and card sequences; improve unrelated distractors, awkward prompts, unclear or repetitive wording, initial state and constraints. #69 full enumeration of initial options, #70 inverse arithmetic, #73 three constraints, #74 count orders, #75 rotation of paper arrow, #84 reverse count, #86 valid sequences, #90 ordered pair, #98 adjacent duplicate colors. Educational abstract paper tasks only, no cyber exploit, credentials or autonomous offensive operations. All 40 hard items independently reasoned.",
+  "images": {
+    "source_image_references": 9,
+    "kept_numbers": [
+      9,
+      19,
+      33,
+      43,
+      61,
+      66,
+      72,
+      79,
+      96
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      73,
+      98
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "3c44ffc71e68d862e7e4894cd14cd5ff8419dd57326256f6f3aaf9e21713b25f",
+    "detached_media_sha256": "eb1fc4a6ae6cc72c3f2f87b782ec1ad41e8c7c4b789045c4732f957fd767fc2d",
+    "media_source_sha256": "35119a9a9b87f45829d87bbcef88b9ff3e3630cb117f9f1554d80c74ecbb4379",
+    "media_native_sha256": "5c3b142c948a3ed0103d1a4c1ad13fcc64b5e94851c3ec4b26f0938008bc3ade",
+    "media_design_sha256": "1f97f226df331f7641b8feb0186d4e51d6ff29eaa7563803238eca11fb5fc11e",
+    "visual_review": "Original numbered 3x3 toy grid with directions and red-blue-yellow cards with labels viewed. Two new static shape/color inventory illustrations viewed and labels matched. Source native pixels matched. Files preserved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "https://teachcomputing.org/curriculum/key-stage-1/programming-a-robot-algorithms",
+    "guide_read": "Fase A semester1 unit1. Original RESEARCH and prior CS Unplugged Kidbots and Teach Computing Robot algorithms introductory paper-based sequence and testing scope, not national compulsory separate subject for grade2."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic instructions and roles;30 sequencing, comparison and conditions;40 tracing, inverse reasoning, arrangements and multiple constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,41 revised,59 retained. No new IDs.",
+    "Nine original references kept and two new diagrams. Files preserved.",
+    "Difficulty editorial, not empirical Olympiad calibration. Paper puzzles and benign general computing literacy only."
+  ]
+}

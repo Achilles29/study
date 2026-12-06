@@ -1,0 +1,59 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "f6ed6d6ecab91dde8b3af6c8990915d411584cc73ddd3da311d7c87f83fd7c26",
+  "questions_read": 100,
+  "questions_reauthored": 97,
+  "questions_retained": 3,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "fec5efec5270112fc3d1739d86e4b94456fa06fd9a45fa703eeaf376377b37db",
+  "findings": "100 original and final items read. 97 revised,3 retained. Local network and data delivery concepts, least privilege, consent, privacy, unique records, timing and consistency. #61 strengthened as two permitted card messages with shared-edge model, min4 rounds. #96 replaced individual reconstruction entirely with aggregate group-scope selection, no individual data or value reconstruction. #12/14/17/18/21/23/30/35/38/41/45/46/47/50/52/57/60/76 remove unsafe disclosure and actions, teacher-supported checks. #66/67/69/75/76/82/87/91/93 model-only and authorized; no real network access, device changes, exploits or bypass. #68/85/94 defensive access limitation. Two original diagrams, seven refs, three new.",
+  "images": {
+    "source_image_references": 7,
+    "kept_numbers": [
+      4,
+      34,
+      61,
+      70,
+      80,
+      91,
+      93
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      82,
+      96,
+      98
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "8ac3dc2c1fa7c24e4d299ec921a6d887fd20fc3459957a893ce3cc94521c1feb",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "976701f187dd5976b9b35a1722588b9063564cb2190ab0925100abd6ad7f6bbe",
+    "media_native_sha256": "906a822f901b789d1873b9a6827b4d9485cab5a259af719f288a49f8cfc5634b",
+    "media_design_sha256": "530e8c0a3c5f880e8bba40f42544901320495df5c28adb375088df4bd2723611",
+    "visual_review": "Two original model network maps and three new model-only graphics visually checked; exact native pixels.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/informatika-dan-literasi-digital.md",
+    "source": "Original RESEARCH.md, local semester2 unit5",
+    "support_sources": [
+      "https://www.cloudflare.com/learning/network-layer/what-is-a-lan/",
+      "https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/",
+      "https://support.google.com/drive/answer/7166529?hl=en",
+      "https://www.esafety.gov.au/kids/I-want-help-with/personal-information-online"
+    ],
+    "guide_read": "Local enrichment semester2 unit5. Original research LAN/internet concepts, permissions and eSafety age-appropriate privacy/sharing; specific rules given as fictional model, not vendor configuration or compulsory national subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct network/safe sharing concepts,30 applied checks/permissions,40 model constraints, timing, privacy, consistency",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 340 shared export rows in five packets, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

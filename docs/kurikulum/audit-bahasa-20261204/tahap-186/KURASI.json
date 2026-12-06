@@ -1,0 +1,63 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "0367880dbbfc6c653f4abbcfcf84161f706ebc36ac75dd4f81566a8126f1be82",
+  "questions_read": 100,
+  "questions_reauthored": 76,
+  "questions_retained": 24,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "3b4a72605ab6cbd12184ab2f1198c8e94cb7541bd00a12d4916abde648146714",
+  "findings": "All original 100 questions, choices, keys, explanations and original food-web PNG reviewed. Retain non-dual-use habitat concepts, living/nonliving, food arrows, basic pollination/decomposition. Replace ecological deprivation and manipulation, feeding/resource optimization, breeding, tracking, physical routing/access and schedule, hiding/visibility inference and field experiments with static textbook illustrations, paper labels and conceptual comparisons. #38 direct vs indirect, #61 static claims instead of depriving animals, #66 compare named chain membership instead of cutting food links, #70 match habitat/anatomy, #71 scope not population intervention, #72/73 paper set union, #74 paper cost, #75 check incomplete printed information, #81 compare roles not physically protect parts, #85 life-stage roles in textbook, #86 retained correction of arrow labels, #87 paper label count max7, #88 book headings only, #93 eight named examples, #95 static sets5/2, #96 no causal inference, #98 single complete content card, #99 paper icons, #100 two content additions. No real-world ecological or animal manipulation, deprivation, movement/routing or optimization.",
+  "images": {
+    "source_image_references": 12,
+    "kept_numbers": [
+      2,
+      8,
+      18,
+      25,
+      29,
+      31,
+      38,
+      43,
+      50,
+      61,
+      66,
+      95
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      13,
+      26,
+      63,
+      89,
+      90,
+      94
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "2b2ca7c163b330b6c66f00ea54054d9bfb7176e883feb7f102e5e02fc5a7e024",
+    "detached_media_sha256": "348488ed6f16d140e50686bcb60a860f3cdf98ef60691ff7be1c7ef76bebf76e",
+    "media_source_sha256": "1841baa16b7fd83396c6135ffafa7cac1d68c46c5f564ab541a80b6bded206b7",
+    "media_native_sha256": "f85df6a26b7b31e5776a55e663a033246ec0982380082bee0c55554b02c246b6",
+    "media_design_sha256": "07f28db7c3e3e9e4982048c577a0aebcab161729a6bb5f07240d796359a77dee",
+    "visual_review": "Original static food diagram and six new drawings/tables individually viewed. Confirm legend food-to-eater, correct five names, visible icon counts, categories and labels. No modified/cut paths or ecological intervention. Source/native pixels match; original files preserved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "https://www.nps.gov/teachers/classrooms/basics-of-habitat.htm",
+    "guide_read": "Local Fase A semester1 unit2 and original RESEARCH.md read. Prior NPS habitat basic needs, NOAA https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs general arrow convention, USDA NRCS https://www.nrcs.usda.gov/conservation-basics/animals/insects-pollinators general plant and pollinator roles; no experiments, growth conditions, movement or manipulation. Local enrichment."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic habitat components and role;30 compare explanatory evidence and categories;40 static model relationships, content coverage, card counts, counterexamples and incomplete evidence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,76 revised,24 retained. No new IDs.",
+    "Twelve original refs retained, six new diagrams. Original files preserved.",
+    "Only general nondual-use ecology, no intervention, deprivation, propagation, routing or field measurements.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

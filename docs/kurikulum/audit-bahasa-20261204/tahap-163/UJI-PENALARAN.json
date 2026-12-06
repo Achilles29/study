@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard items checked separately using story constraints, symbolic movement, evidence and finite enumeration; not empirical difficulty",
+  "plan_sha256": "280e2b5595b6407b1772fea42e983b0b85c4fd0662f4cb10cf29b4640dbe58ab",
+  "checks": [
+    {
+      "number": 61,
+      "id": 65162,
+      "key": "C",
+      "answer": "Konteks baru memperkuat gagasan mengaduk/menuang, tetapi belum menjamin semua penonton menafsirkan sama",
+      "reason": "Additional cues support specific interpretation, not universal proof."
+    },
+    {
+      "number": 62,
+      "id": 65164,
+      "key": "B",
+      "answer": "P-Q atau R-S",
+      "reason": "[('P', 'Q'), ('R', 'S')]"
+    },
+    {
+      "number": 63,
+      "id": 65166,
+      "key": "D",
+      "answer": "3: A-D-B-C, A-B-D-C, A-B-C-D",
+      "reason": "[('A', 'B', 'C', 'D'), ('A', 'B', 'D', 'C'), ('A', 'D', 'B', 'C')]"
+    },
+    {
+      "number": 64,
+      "id": 65168,
+      "key": "B",
+      "answer": "Belum; dua urutan ambil-rentangkan-gantung dan rentangkan-ambil-gantung sama-sama memenuhi catatan",
+      "reason": "[('A', 'R', 'G'), ('R', 'A', 'G')]"
+    },
+    {
+      "number": 65,
+      "id": 65170,
+      "key": "C",
+      "answer": "P lalu R",
+      "reason": "[('P', 'R')]"
+    },
+    {
+      "number": 66,
+      "id": 65172,
+      "key": "C",
+      "answer": "Niat sumber mengaduk; pada uji ini empat penonton menafsirkan mendayung dan dua mengaduk",
+      "reason": "Separate creator intent from observed audience interpretations."
+    },
+    {
+      "number": 67,
+      "id": 65174,
+      "key": "B",
+      "answer": "R memenuhi rancangan; keterbacaan kedua gagasan pada penonton masih perlu diuji.",
+      "reason": "P lacks greeting; Q has change of place; R fits constraints, reaction not known."
+    },
+    {
+      "number": 68,
+      "id": 65176,
+      "key": "C",
+      "answer": "Sedikitnya 2; mungkin semua 8 mengenali sedikitnya satu",
+      "reason": "Minimum intersection2 allows union8."
+    },
+    {
+      "number": 69,
+      "id": 65178,
+      "key": "D",
+      "answer": "Dua susunan; B pasti kedua.",
+      "reason": "[('A', 'B', 'C', 'D'), ('A', 'B', 'D', 'C')]"
+    },
+    {
+      "number": 70,
+      "id": 65180,
+      "key": "D",
+      "answer": "2 menoleh; 8 hitungan",
+      "reason": "One interlude per unit, two four-slot units."
+    },
+    {
+      "number": 71,
+      "id": 65182,
+      "key": "C",
+      "answer": "M 2/T 2; urutan lengkap belum diketahui",
+      "reason": "{'MMTT', 'MTMT'}"
+    },
+    {
+      "number": 72,
+      "id": 65184,
+      "key": "D",
+      "answer": "Jangkauan kecil, tempo lambat; hasil belum membuktikan tempo sebagai sebab tunggal universal.",
+      "reason": "Compare to Q (small/fast), keep span fixed and vary tempo."
+    },
+    {
+      "number": 73,
+      "id": 65186,
+      "key": "B",
+      "answer": "H sudah dibantah oleh B; J belum dibantah, tetapi belum terbukti berlaku pada semua motif",
+      "reason": "H circle implies aduk false, J aduk implies circle not contradicted by observed pairs."
+    },
+    {
+      "number": 74,
+      "id": 65188,
+      "key": "A",
+      "answer": "1 taruh; gerak menyapa tidak menambah buah yang dipegang",
+      "reason": "Only one imaginary fruit taken; at most one transfer."
+    },
+    {
+      "number": 75,
+      "id": 65190,
+      "key": "A",
+      "answer": "Mungkin; potongan melintasi batas dua pengulangan",
+      "reason": "Positions2–4 of ABCABC."
+    },
+    {
+      "number": 76,
+      "id": 65192,
+      "key": "A",
+      "answer": "1: M-J-M-S",
+      "reason": "{'MJMS'}"
+    },
+    {
+      "number": 77,
+      "id": 65194,
+      "key": "C",
+      "answer": "Tidak ada pasangan yang memenuhi semuanya.",
+      "reason": "All six pairs fail at least one differing attribute."
+    },
+    {
+      "number": 78,
+      "id": 65196,
+      "key": "C",
+      "answer": "Q; petunjuk itu memperkuat menulis tetapi tidak berarti semua gerak pada bidang datar selalu menulis",
+      "reason": "Letters support writing in context; flat surface common to both; no literal performance claim."
+    },
+    {
+      "number": 79,
+      "id": 65198,
+      "key": "B",
+      "answer": "Ana B, Beni S, Citra R.",
+      "reason": "[('B', 'S', 'R')]"
+    },
+    {
+      "number": 80,
+      "id": 65200,
+      "key": "C",
+      "answer": "Tidak dapat memenuhi kedua syarat dengan memilih dari X/Y saja",
+      "reason": "Each alone lacks one required feature; both duplicate lift."
+    },
+    {
+      "number": 81,
+      "id": 65202,
+      "key": "A",
+      "answer": "Satu: A-B-D-C-D.",
+      "reason": "{('A', 'B', 'D', 'C', 'D')}"
+    },
+    {
+      "number": 82,
+      "id": 65204,
+      "key": "A",
+      "answer": "1 penonton; tidak dapat disimpulkan tidak suka",
+      "reason": "Union5, one outside, preference unknown."
+    },
+    {
+      "number": 83,
+      "id": 65206,
+      "key": "B",
+      "answer": "Empat: Ambil–Ratakan–Taruh–Sapa.",
+      "reason": "Two shared end/start tokens merged once."
+    },
+    {
+      "number": 84,
+      "id": 65208,
+      "key": "A",
+      "answer": "P memenuhi batas gambar dan tempat; apakah gagasan mudah dipahami masih perlu pengamatan.",
+      "reason": "P meets picture and stationary notation; observed recognition still unknown."
+    },
+    {
+      "number": 85,
+      "id": 65210,
+      "key": "D",
+      "answer": "Jumlah bagian tetap 4 dan penutup menyapa lama tidak dipertahankan; yang terjadi pemindahan, bukan penambahan",
+      "reason": "Four same tokens with S moved, not an added fifth."
+    },
+    {
+      "number": 86,
+      "id": 65212,
+      "key": "B",
+      "answer": "C-A-D-B",
+      "reason": "Only chosen order performs take before give in empty-start symbolic model."
+    },
+    {
+      "number": 87,
+      "id": 65214,
+      "key": "D",
+      "answer": "M 1/N 2; urutan belum ditentukan",
+      "reason": "[(1, 2)]"
+    },
+    {
+      "number": 88,
+      "id": 65216,
+      "key": "A",
+      "answer": "Tidak; P menyapu, Q mendayung",
+      "reason": "Creator source notes distinct despite same title."
+    },
+    {
+      "number": 89,
+      "id": 65218,
+      "key": "A",
+      "answer": "Menjemur, sempit, cepat",
+      "reason": "After revisions (sweeping, small, slow); restore only initial source and first revision tempo."
+    },
+    {
+      "number": 90,
+      "id": 65220,
+      "key": "A",
+      "answer": "P dan R atau Q dan R; keduanya lima hitungan.",
+      "reason": "[('P', 'R', 5), ('Q', 'R', 5)]"
+    },
+    {
+      "number": 91,
+      "id": 65222,
+      "key": "A",
+      "answer": "4 gerak, A-T-A-T; A-A-T-T tidak sesuai kapasitas",
+      "reason": "Two symbolic book transfers require 2 takes/2 puts; one held at a time."
+    },
+    {
+      "number": 92,
+      "id": 65224,
+      "key": "C",
+      "answer": "Dua; jika keduanya tidak, sumbernya pilihan ketiga.",
+      "reason": "One no leaves two candidates, second question distinguishes them."
+    },
+    {
+      "number": 93,
+      "id": 65226,
+      "key": "D",
+      "answer": "Data menunjukkan hasil berbeda pada dua kelompok/kondisi, tetapi belum memisahkan pengaruh pengantar dari perbedaan orang",
+      "reason": "Groups and context differ simultaneously."
+    },
+    {
+      "number": 94,
+      "id": 65228,
+      "key": "D",
+      "answer": "2 urutan; Q selalu mulai 3",
+      "reason": "First motif duration2 in both orders."
+    },
+    {
+      "number": 95,
+      "id": 65230,
+      "key": "B",
+      "answer": "Tepat satu bagian lama dihapus; jenisnya belum diketahui.",
+      "reason": "Final retains exactly one added part; unchanged total implies one removed old part."
+    },
+    {
+      "number": 96,
+      "id": 65232,
+      "key": "D",
+      "answer": "2 susunan; B pasti ketiga",
+      "reason": "[('A', 'C', 'B', 'D'), ('C', 'A', 'B', 'D')]"
+    },
+    {
+      "number": 97,
+      "id": 65234,
+      "key": "D",
+      "answer": "Dokumentasi belum membuktikan gerak menjemur; ada penjelasan pembuat tentang bagian yang belum terlihat.",
+      "reason": "Limited documentation and creator statement are separate evidence types."
+    },
+    {
+      "number": 98,
+      "id": 65236,
+      "key": "A",
+      "answer": "4 urutan",
+      "reason": "[('A', 'B', 'C'), ('A', 'B', 'D'), ('A', 'D', 'B'), ('D', 'A', 'B')]"
+    },
+    {
+      "number": 99,
+      "id": 65238,
+      "key": "D",
+      "answer": "Tiga kartu; P-Q-R atau Q-R-S.",
+      "reason": "[('P', 'Q', 'R'), ('Q', 'R', 'S'), ('P', 'Q', 'R', 'S')]"
+    },
+    {
+      "number": 100,
+      "id": 65240,
+      "key": "C",
+      "answer": "Tiga susunan",
+      "reason": "[('A', 'B', 'C', 'D', 'E'), ('D', 'A', 'B', 'C', 'E'), ('D', 'E', 'A', 'B', 'C')]"
+    }
+  ]
+}

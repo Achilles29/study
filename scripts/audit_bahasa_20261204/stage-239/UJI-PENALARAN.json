@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "de86fe70022e4a566542e419da9f57292fdaf4eb5bbdb78831f86337e83d6582",
+  "scope": "Separate semantic rereading of all40 difficult items; local area as NKRI, nested toy sets, counts, labels versus locations, scopes, abstract card choices, privacy and source limits. Manual reasoned checks, not empirical Olympiad calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 41162,
+      "key": "A",
+      "answer": "3, 4, dan 7",
+      "reason": "Mekar4 minus one merge=3; Damar3 plus one=4; relabel RW no effect; total7."
+    },
+    {
+      "number": 62,
+      "id": 41164,
+      "key": "D",
+      "answer": "P atau Q; R berbeda nama desa",
+      "reason": "P and Q match the stated RT/RW and desa; only unspecified kecamatan distinguishes them, R wrong desa."
+    },
+    {
+      "number": 63,
+      "id": 41166,
+      "key": "C",
+      "answer": "P dan Q dekat tetapi berbeda desa; P dan R sama desa meskipun lebih jauh",
+      "reason": "Model P/Q one tile yet different memberships; P/R five tiles same desa, disproving proximity implication."
+    },
+    {
+      "number": 64,
+      "id": 41168,
+      "key": "A",
+      "answer": "dua kartu di RW 06 Desa Angin, satu RT 01 dan satu RT 03",
+      "reason": "Same RW within same named desa and distinct RT codes directly contradict necessity of same RT."
+    },
+    {
+      "number": 65,
+      "id": 41170,
+      "key": "B",
+      "answer": "15 rumah berpenghuni; jumlah penduduk belum diketahui tepat",
+      "reason": "18 buildings minus 3 empty gives15 occupied, exact number of persons lacks occupancy counts."
+    },
+    {
+      "number": 66,
+      "id": 41172,
+      "key": "C",
+      "answer": "B dan E, 5 kupon",
+      "reason": "Group B provides stamp coverage A/D jointly, E separate; unique two-cap cover, costs 3+2=5."
+    },
+    {
+      "number": 67,
+      "id": 41174,
+      "key": "B",
+      "answer": "P lalu Q, 7 giliran",
+      "reason": "Abstract P then Q connects S to M and costs7 turns; R unavailable, P alone incomplete."
+    },
+    {
+      "number": 68,
+      "id": 41176,
+      "key": "D",
+      "answer": "6 seluruhnya; 4 di RT 01",
+      "reason": "Distinct union ABCDEF size6; RT01 ABCF size4 after removing duplicate C."
+    },
+    {
+      "number": 69,
+      "id": 41178,
+      "key": "B",
+      "answer": "A dan B",
+      "reason": "Only A and B satisfy desa Padi and RW02 with permitted RT01/03."
+    },
+    {
+      "number": 70,
+      "id": 41180,
+      "key": "C",
+      "answer": "keduanya berlabel RT 03; A pindah lokasi, B hanya berganti label",
+      "reason": "Both new code03 but different RWs; A moved, B only renamed, so not equivalent events."
+    },
+    {
+      "number": 71,
+      "id": 41182,
+      "key": "D",
+      "answer": "semua anggota daftar berada di Indonesia tidak berarti daftar itu mencakup seluruh wilayah Indonesia",
+      "reason": "All listed members in Indonesia does not mean list includes every member of Indonesia."
+    },
+    {
+      "number": 72,
+      "id": 41184,
+      "key": "C",
+      "answer": "3 tambahan; total 6 dikirim, termasuk 1 di luar sasaran",
+      "reason": "Four Mekar+one Damar target5, two reached leaves3; three actual initial plus three more=6."
+    },
+    {
+      "number": 73,
+      "id": 41186,
+      "key": "A",
+      "answer": "Q dan R",
+      "reason": "Same desa relation extends P through Q to R; S explicitly other despite shared road name."
+    },
+    {
+      "number": 74,
+      "id": 41188,
+      "key": "C",
+      "answer": "D",
+      "reason": "D meets Melur, RW01 and RT not02; other options fail at least one."
+    },
+    {
+      "number": 75,
+      "id": 41190,
+      "key": "C",
+      "answer": "Selasa pagi taman rapi, Senin sore tugas RT 02 selesai; penugasan Selasa belum seluruhnya diketahui terlaksana",
+      "reason": "Tuesday condition confirms tidy, not actor; Monday watering is separate confirmed event, Tuesday afternoon not yet."
+    },
+    {
+      "number": 76,
+      "id": 41192,
+      "key": "D",
+      "answer": "keduanya belum dapat dipastikan",
+      "reason": "Proximity of B/C cannot determine same RT or distance between A/C from same RT A/B."
+    },
+    {
+      "number": 77,
+      "id": 41194,
+      "key": "A",
+      "answer": "A satu RW dengan C, belum tentu satu RT",
+      "reason": "A/B same RT entails same RW; B/C same RW entails same RW A/C, but RT unknown."
+    },
+    {
+      "number": 78,
+      "id": 41196,
+      "key": "C",
+      "answer": "posisi ruang baca pindah ke Q; bangunan P tetap dicatat dengan fungsi barunya",
+      "reason": "Service moved from P to Q while P building explicitly remains, distinguish structure and function."
+    },
+    {
+      "number": 79,
+      "id": 41198,
+      "key": "A",
+      "answer": "zona Kenari, RT 03/RW 02",
+      "reason": "Updated label Q Kenari and RW02, still RT03; old name same but data change two fields."
+    },
+    {
+      "number": 80,
+      "id": 41200,
+      "key": "B",
+      "answer": "5 RW dan 13 RT",
+      "reason": "2+3=5 RW and 2*2+3*3=13 RT; limited to fictional full model."
+    },
+    {
+      "number": 81,
+      "id": 41202,
+      "key": "D",
+      "answer": "dua tokoh satu RT yang sama dengan pekerjaan berbeda",
+      "reason": "Two same-RT workers with different occupations counterexample, others do not show difference within same RT."
+    },
+    {
+      "number": 82,
+      "id": 41204,
+      "key": "B",
+      "answer": "RT 01 dua, RT 02 tiga, total tetap lima",
+      "reason": "Transfer A between labels leaves sets BC and ADE, total five distinct homes."
+    },
+    {
+      "number": 83,
+      "id": 41206,
+      "key": "B",
+      "answer": "minimum 17 rumah; Damar belum tentu memiliki lebih banyak rumah secara nyata",
+      "reason": "Minimum 4*2+3*3=17, each lower bound not actual count; relative actual total not fixed."
+    },
+    {
+      "number": 84,
+      "id": 41208,
+      "key": "B",
+      "answer": "P, Q, S",
+      "reason": "B fixed Q, one other same RW01 Angin different RT is P, only other desa is S."
+    },
+    {
+      "number": 85,
+      "id": 41210,
+      "key": "A",
+      "answer": "gunakan P untuk kondisi terbaru; Q dapat menjadi riwayat, R dan S belum cukup menggantikan P",
+      "reason": "Verified new source P supersedes old location Q while history preserved; date-less R and unspecified S insufficient."
+    },
+    {
+      "number": 86,
+      "id": 41212,
+      "key": "D",
+      "answer": "baca kedua legenda terpisah: panah Q menunjuk kartu fasilitas, bukan RT mencakup RW",
+      "reason": "One arrow means contains, other points to a card; legend meaning differs and cannot create mutual containment."
+    },
+    {
+      "number": 87,
+      "id": 41214,
+      "key": "B",
+      "answer": "RW 01 memiliki 7 rumah, RW 02 memiliki 6 rumah; keduanya 18 orang",
+      "reason": "RW01 seven homes with12+6=18 persons; RW02 six homes with18 persons."
+    },
+    {
+      "number": 88,
+      "id": 41216,
+      "key": "A",
+      "answer": "nama kecamatan sebagai pembeda; teks ringkas tidak membuktikan satu lokasi yang sama",
+      "reason": "Omitted distinct kecamatan labels make identical short text insufficient to establish same place."
+    },
+    {
+      "number": 89,
+      "id": 41218,
+      "key": "D",
+      "answer": "15 rumah, 15 kartu benar",
+      "reason": "18−2−1=15 occupied; correcting three misprints affects copies, not required valid recipient count."
+    },
+    {
+      "number": 90,
+      "id": 41220,
+      "key": "A",
+      "answer": "catat ruang di RT 01, dengar kebutuhan kedua RT, lalu sepakati perbaikan dengan izin pengelola",
+      "reason": "Preserve actual model location, both user groups' needs, and permission for agreed changes."
+    },
+    {
+      "number": 91,
+      "id": 41222,
+      "key": "A",
+      "answer": "S→X→Z, 4 kupon",
+      "reason": "Both RW groups require Z plus X or Y; S-X-Z costs4 and covers both unlike equally cheap S-Y-S-X."
+    },
+    {
+      "number": 92,
+      "id": 41224,
+      "key": "A",
+      "answer": "pulihkan hanya garis penghubung R–Q, biarkan catatan H tertutup",
+      "reason": "Known source connection R-Q can be redrawn on abstract model without revealing covered private H."
+    },
+    {
+      "number": 93,
+      "id": 41226,
+      "key": "B",
+      "answer": "belum; RW 01 Mekar mendapat dua pilihan dan RW 03 Damar belum terwakili",
+      "reason": "Four RWs; initial choices duplicate Mekar01 and omit Damar03; count four not adequate coverage."
+    },
+    {
+      "number": 94,
+      "id": 41228,
+      "key": "C",
+      "answer": "kartu kantor kedua desa telah diperiksa; bukan berarti semua bagian kedua desa sudah diamati",
+      "reason": "Only two office cards actually inspected; no basis for claiming all areas/facilities seen."
+    },
+    {
+      "number": 95,
+      "id": 41230,
+      "key": "A",
+      "answer": "A di RW 01, B di RW 02",
+      "reason": "Toy facing south has right west, left east; A west RW01, B east RW02."
+    },
+    {
+      "number": 96,
+      "id": 41232,
+      "key": "D",
+      "answer": "berbeda RW, sehingga tidak mungkin satu RT",
+      "reason": "A/B same RT implies same RW; B/C different RW then A/C different RW and RT."
+    },
+    {
+      "number": 97,
+      "id": 41234,
+      "key": "A",
+      "answer": "S→1→2, 7 kupon",
+      "reason": "Both cards required; 4+3=7 versus5+4=9, singleton choices incomplete."
+    },
+    {
+      "number": 98,
+      "id": 41236,
+      "key": "C",
+      "answer": "A/B kini berbeda RW; B/C satu RW tetapi berbeda RT",
+      "reason": "Initial A/B together; update RT02 changes B to RW02 with C while distinct RTs remain."
+    },
+    {
+      "number": 99,
+      "id": 41238,
+      "key": "A",
+      "answer": "P–Q dan Q–T",
+      "reason": "Within Angin pairs differing RW only P-Q and Q-T; Daun R/S share RW."
+    },
+    {
+      "number": 100,
+      "id": 41240,
+      "key": "B",
+      "answer": "kondisi pagi dan sore berbeda; catat genangan dan periksa hasil perbaikan sebelum menyebut selalu siap",
+      "reason": "Different observed conditions invalidate all-time inference; warning and planned action not proof actual correction."
+    }
+  ]
+}

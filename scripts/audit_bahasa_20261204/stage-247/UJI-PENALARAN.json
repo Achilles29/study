@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "d366336a75afcaf4922f2c6b767db94d751792bf7e58d92af6c9a445e7d4c033",
+  "scope": "Separate semantic rereading of all40 difficult map-concept items, independent coordinate and compass rotations including original #61 wrong orientation, arithmetic, set and permutation, data scope; paper model only, not empirical Olympiad calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 30562,
+      "key": "D",
+      "answer": "salah, Q terletak di barat P",
+      "reason": "Rotasi U dari atas ke kiri adalah 90° berlawanan jarum jam; T dari kanan ke atas, B dari kiri ke bawah. Q bawah berarti barat, mengoreksi kunci lama."
+    },
+    {
+      "number": 62,
+      "id": 30564,
+      "key": "B",
+      "answer": "7",
+      "reason": "Row2 mempunyai4 petak dan kolomB4 petak; satu irisan B2, gabungan4+4−1=7."
+    },
+    {
+      "number": 63,
+      "id": 30566,
+      "key": "C",
+      "answer": "P dan Q, 9 poin",
+      "reason": "P mempunyai judul/legenda, Q arah/skala; semua empat tercakup dengan4+5=9. R tidak mengganti unsur unik masing-masing."
+    },
+    {
+      "number": 64,
+      "id": 30568,
+      "key": "B",
+      "answer": "keduanya C2",
+      "reason": "Token biru B4 ke B2 ke C2, kuning E1 ke C1 ke C2; sama koordinat akhir."
+    },
+    {
+      "number": 65,
+      "id": 30570,
+      "key": "D",
+      "answer": "jenis objek menurut masing-masing legenda serta posisi objek, bukan bentuk saja",
+      "reason": "Perubahan kode simbol tidak memindahkan objek; cocokan makna tiap legenda dan lokasi yang sama."
+    },
+    {
+      "number": 66,
+      "id": 30572,
+      "key": "B",
+      "answer": "30 unit; posisi 10",
+      "reason": "Garis P0 ke Q20 jarak20, kembali Q20 ke R10 jarak10; total30, akhir10."
+    },
+    {
+      "number": 67,
+      "id": 30574,
+      "key": "C",
+      "answer": "2 petak timur; 8 langkah",
+      "reason": "Mendatar3−1=2 timur, vertikal2−2=0, total3+2+1+2=8."
+    },
+    {
+      "number": 68,
+      "id": 30576,
+      "key": "D",
+      "answer": "S–R barat, R–Q selatan, Q–P timur",
+      "reason": "Urutan S,R,Q,P membalik urutan awal dan arah terakhir ke awal: T→B, U→S, B→T."
+    },
+    {
+      "number": 69,
+      "id": 30578,
+      "key": "B",
+      "answer": "legenda ke jarak; seharusnya legenda ke arti tanda",
+      "reason": "Legenda menjelaskan tanda, skala panjang; judul ke cakupan sudah tepat, hanya satu garis salah."
+    },
+    {
+      "number": 70,
+      "id": 30580,
+      "key": "D",
+      "answer": "P saja; kelengkapan Q belum diketahui dan R kurang satu unsur",
+      "reason": "P memenuhi kedua kondisi, Q satu belum diketahui, R tanpa penunjuk arah; hanya P dipastikan lulus."
+    },
+    {
+      "number": 71,
+      "id": 30582,
+      "key": "D",
+      "answer": "Q",
+      "reason": "P4×2=8, Q3×3=9, R2×5=10; Q memiliki3 selang kurang4, sesuai dua syarat."
+    },
+    {
+      "number": 72,
+      "id": 30584,
+      "key": "A",
+      "answer": "E3 dan C4",
+      "reason": "Y satu utara C4=C3. X dua timur=C3→E3; Z satu selatan=C4."
+    },
+    {
+      "number": 73,
+      "id": 30586,
+      "key": "A",
+      "answer": "konsisten; arah awal utara, lalu timur, kembali utara",
+      "reason": "Putar jarum jam dari U ke T, putar balik berlawanan dari T ke U, cocok U,T,U."
+    },
+    {
+      "number": 74,
+      "id": 30588,
+      "key": "B",
+      "answer": "selatan, lalu timur",
+      "reason": "Barat di kiri; putar berlawanan jam menuju bawah S, lalu kanan T, bukan U."
+    },
+    {
+      "number": 75,
+      "id": 30590,
+      "key": "C",
+      "answer": "3 petak timur; 7 petak jejak",
+      "reason": "Dua utara dan dua selatan meniadakan vertikal, tersisa3 timur; total2+3+2=7."
+    },
+    {
+      "number": 76,
+      "id": 30592,
+      "key": "D",
+      "answer": "30 dan 10 satuan",
+      "reason": "Tiga dari empat sisi panjang10 masing-masing; terwarna30, belum10, keliling40."
+    },
+    {
+      "number": 77,
+      "id": 30594,
+      "key": "B",
+      "answer": "R",
+      "reason": "P kurang panah arah, Q8 lembar >7, R lengkap dan6≤7."
+    },
+    {
+      "number": 78,
+      "id": 30596,
+      "key": "D",
+      "answer": "2",
+      "reason": "Susunan berbeda UTT, TUT, TTU; aturan U setelah T menolak UTT dan menerima dua lainnya."
+    },
+    {
+      "number": 79,
+      "id": 30598,
+      "key": "C",
+      "answer": "Q paling panjang; R paling banyak selang",
+      "reason": "P4×5=20, Q3×10=30, R5×5=25. Maks panjang Q30, maks selang R5."
+    },
+    {
+      "number": 80,
+      "id": 30600,
+      "key": "D",
+      "answer": "6 dan 3",
+      "reason": "P30/5=6 selang; Q30/10=3 untuk garis dengan panjang sama."
+    },
+    {
+      "number": 81,
+      "id": 30602,
+      "key": "A",
+      "answer": "N lebih baru, tetapi bagian simbol danau belum sesuai catatan perubahan",
+      "reason": "Catatan10 Agustus mengganti simbol jadi persegi, N12 masih lingkaran; tanggal terbaru tidak menjamin isi diperbarui."
+    },
+    {
+      "number": 82,
+      "id": 30604,
+      "key": "D",
+      "answer": "C berada di timur A",
+      "reason": "B lebih timur A, C lebih timur B pada satu garis; C juga lebih timur A."
+    },
+    {
+      "number": 83,
+      "id": 30606,
+      "key": "C",
+      "answer": "2",
+      "reason": "Awal danau,kebun,bukit; tukar barat-tengah lalu barat-timur menghasilkan bukit,danau,kebun; satu tukar tidak cukup."
+    },
+    {
+      "number": 84,
+      "id": 30608,
+      "key": "C",
+      "answer": "danau tetap selatan bukit; U kini menunjuk ke bawah kertas",
+      "reason": "Rotasi setengah putaran membawa U dari atas ke bawah, tanda danau dari bawah ke atas, hubungan selatan tetap."
+    },
+    {
+      "number": 85,
+      "id": 30610,
+      "key": "C",
+      "answer": "55; 20 satuan",
+      "reason": "Jarak75−35=40, separuh20, tengah35+20=55, jarak dari A20."
+    },
+    {
+      "number": 86,
+      "id": 30612,
+      "key": "A",
+      "answer": "persegi dan lingkaran",
+      "reason": "Segitiga=hutan, tersisa persegi/lingkaran. Persegi bukan bukit jadi danau; lingkaran bukit."
+    },
+    {
+      "number": 87,
+      "id": 30614,
+      "key": "B",
+      "answer": "50 dan 45 satuan",
+      "reason": "Seluruh ruas10+15+5+20=50, salinan tidak menampilkan ruas5 sehingga terlihat45."
+    },
+    {
+      "number": 88,
+      "id": 30616,
+      "key": "A",
+      "answer": "C3 dan C1",
+      "reason": "C3 berada satu timur B3 dan satu barat D3. Y dua utara C3 ialah C1."
+    },
+    {
+      "number": 89,
+      "id": 30618,
+      "key": "C",
+      "answer": "40 adalah jumlah panjang dua ruas berbelok, bukan panjang garis lurus penghubung kedua ujung",
+      "reason": "Dua ruas20+20=40 dengan sudut siku-siku; menghubungkan kedua ujung langsung tidak sama lintasannya."
+    },
+    {
+      "number": 90,
+      "id": 30620,
+      "key": "A",
+      "answer": "tidak; 20 berjarak 40 dari 60, 40 berjarak 40 dari 0, 30 dikecualikan oleh aturan angka",
+      "reason": "Hanya30 memiliki dua selisih≤35, namun kelipatan30 dilarang oleh aturan angka; tidak ada pilihan."
+    },
+    {
+      "number": 91,
+      "id": 30622,
+      "key": "B",
+      "answer": "segitiga bukit, lingkaran kolam",
+      "reason": "Versi Rabu mengganti segitiga kembali bukit, lingkaran menjadi kolam; gunakan keduanya dari versi yang berlaku."
+    },
+    {
+      "number": 92,
+      "id": 30624,
+      "key": "C",
+      "answer": "satu petak utara",
+      "reason": "P mendatar3−1=2 timur, vertikal2−2+1=1 utara; Q2 timur0 vertikal, P satu utara Q."
+    },
+    {
+      "number": 93,
+      "id": 30626,
+      "key": "A",
+      "answer": "25; P lebih panjang 5 satuan",
+      "reason": "Ruas kedua P45−20=25; Q15+25=40; P total45 lebih5 dari Q."
+    },
+    {
+      "number": 94,
+      "id": 30628,
+      "key": "B",
+      "answer": "B",
+      "reason": "B lengkap dan selesai5 dari10; A belum punya judul, C baru selesai10+5=15."
+    },
+    {
+      "number": 95,
+      "id": 30630,
+      "key": "C",
+      "answer": "ya, kedua catatan menempatkan Z paling barat, X di tengah, Y paling timur",
+      "reason": "P menyatakan Z<X<Y dalam arah timur, Q memberi urutan persis Z,X,Y."
+    },
+    {
+      "number": 96,
+      "id": 30632,
+      "key": "A",
+      "answer": "poster A+B mewakili 25 satuan, lebih panjang 5 dari C",
+      "reason": "Paket A2×5=10, B3×5=15, C4×5=20; A+B25, lebih5 dari C."
+    },
+    {
+      "number": 97,
+      "id": 30634,
+      "key": "D",
+      "answer": "hubungan ketiga bertentangan karena dua hubungan pertama menempatkan A di utara C",
+      "reason": "A di utara B di utara C, berarti A di utara C; C tidak bisa sekaligus utara A jika berbeda."
+    },
+    {
+      "number": 98,
+      "id": 30636,
+      "key": "B",
+      "answer": "Q lebih panjang 8 satuan; P lebih banyak garis",
+      "reason": "P5+5+10=20 dan3 garis, Q18+10=28 dan2 garis; selisih8, P lebih banyak garis."
+    },
+    {
+      "number": 99,
+      "id": 30638,
+      "key": "A",
+      "answer": "P dan Q berakhir sama; R satu petak lebih utara",
+      "reason": "P dan Q net dua timur vertikal0, R dua timur satu utara; posisi akhir sesuai."
+    },
+    {
+      "number": 100,
+      "id": 30640,
+      "key": "A",
+      "answer": "40; 20 satuan",
+      "reason": "Persamaan x−(50−x)=30 memberi x40, B20, jarak X ke B20."
+    }
+  ]
+}

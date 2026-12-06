@@ -1,1101 +1,1118 @@
-# Mendeskripsikan objek berdasarkan pengamatan — kelas 4 SD
+# Mendeskripsikan objek berdasarkan pengamatan — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Tas kain milik Sari berwarna biru. Di bagian depan ada kantong kecil bertutup. Apa yang dijelaskan dalam dua kalimat itu?
+## 1. Mudah — ID 25242
 
-A. ciri tas milik Sari
-B. cara Sari membeli tas
-C. perjalanan Sari ke sekolah
-D. alasan Sari memakai kantong
+Di antara barang di meja pameran, Ika melihat tas kain biru dengan kantong kecil di bagian depan. Catatan mana menggambarkan tas itu?
 
-**Kunci: A.** Warna dan letak kantong merupakan ciri benda yang sedang dideskripsikan.
+- **A.** Tas biru berkantong kecil di depan.
+- **B.** Tas kecil dengan kantong biru di depan.
+- **C.** Tas biru berkantong di samping.
+- **D.** Tas biru bertutup kain tanpa kantong.
 
-## 2. Mudah
+**Kunci: A.** Warna biru melekat pada tas dan kantong terletak di bagian depan.
+
+## 2. Mudah — ID 25244
 
 “Permukaan batu itu kasar dan terasa berpasir.” Kalimat tersebut menjelaskan hasil pengamatan dengan ...
 
-A. indra pengecap
-B. indra peraba
-C. indra penciuman
-D. indra pendengaran
+- **A.** indra pengecap
+- **B.** indra peraba
+- **C.** indra penciuman
+- **D.** indra pendengaran
 
 **Kunci: B.** Kata kasar dan terasa berpasir menunjukkan kesan ketika permukaan diraba.
 
-## 3. Mudah
+## 3. Mudah — ID 25246
 
-Kucing di beranda memiliki bulu putih dan bercak hitam di ekor. Ciri yang disebutkan teks ialah ...
+Seekor kucing putih melintas di beranda. Ujung ekornya hitam. Bagian manakah yang memiliki warna berbeda dari sebagian besar tubuhnya?
 
-A. usia kucing dan makanannya
-B. nama kucing dan asalnya
-C. warna bulu dan bercak pada ekor
-D. berat kucing dan pemiliknya
+- **A.** Kedua telinga.
+- **B.** Punggung.
+- **C.** Ujung ekor.
+- **D.** Kaki depan.
 
-**Kunci: C.** Teks hanya memberi warna bulu serta letak bercak, bukan usia atau berat.
+**Kunci: C.** Tubuh kucing putih; warna hitam disebut pada ujung ekor.
 
-## 4. Mudah
+## 4. Mudah — ID 25248
 
-Manakah kalimat yang paling jelas menggambarkan payung?
+Rani mengganti tulisan “Payung itu bagus” dengan kalimat yang membuat pembaca membayangkan bentuknya. Apa yang sebaiknya ia tulis?
 
-A. Payung itu merah dengan gagang melengkung.
-B. Payung itu barang milik seseorang.
-C. Payung itu ada sejak kemarin.
-D. Payung itu pernah dibawa pergi.
+- **A.** Gagang payung itu melengkung seperti huruf J.
+- **B.** Payung itu sering kupakai.
+- **C.** Aku memilih payung kesukaanku.
+- **D.** Payung itu kubeli bersama Ibu.
 
-**Kunci: A.** Warna dan bentuk gagang membantu pembaca membayangkan rupa payung.
+**Kunci: A.** Gagang berbentuk seperti huruf J memberi gambaran konkret.
 
-## 5. Mudah
+## 5. Mudah — ID 25250
 
-Di tepi kolam tumbuh bunga berkelopak ungu. Daunnya lebar dan mengapung di air. Bagian tumbuhan yang digambarkan ialah ...
+Daun teratai lebar dan mengapung. Kelopak bunganya berwarna ungu. Judul catatan gambar yang paling sesuai adalah ...
 
-A. buah dan ranting
-B. akar dan batang
-C. biji dan akar
-D. kelopak dan daun
+- **A.** Warna batang teratai
+- **B.** Akar teratai di dasar kolam
+- **C.** Buah dan biji teratai
+- **D.** Daun dan bunga teratai
 
-**Kunci: D.** Keterangan ungu merujuk kelopak, sedangkan lebar dan mengapung merujuk daun.
+**Kunci: D.** Teks menggambarkan daun dan kelopak bunga, bukan bagian lainnya.
 
-## 6. Mudah
+## 6. Mudah — ID 25252
 
-Ruang baca itu memiliki dua jendela besar. Meja bundar berada di tengah, sedangkan rak buku di dinding kanan. Paragraf tersebut menggambarkan ...
+“Meja bundar di tengah, rak buku di kanan, dua jendela di dinding.” Tika mencatat hal-hal itu ketika melihat ruang baca. Ia ingin menggambarkan ...
 
-A. tata letak ruang baca
-B. harga buku di rak
-C. jadwal petugas ruang baca
-D. cara membangun jendela
+- **A.** susunan benda dalam ruangan
+- **B.** jumlah buku dalam ruangan
+- **C.** bentuk semua perabot
+- **D.** warna perabot di ruang baca
 
-**Kunci: A.** Letak jendela, meja, dan rak menjelaskan susunan bagian ruang baca.
+**Kunci: A.** Posisi benda terhadap ruangan merupakan tata letak.
 
-## 7. Mudah
+## 7. Mudah — ID 25254
 
 Kalimat “Aroma roti hangat memenuhi dapur” memberi kesan melalui indra ...
 
-A. penciuman
-B. pengecap
-C. penglihatan
-D. peraba
+- **A.** penciuman
+- **B.** pengecap
+- **C.** penglihatan
+- **D.** peraba
 
 **Kunci: A.** Aroma dikenali melalui penciuman, walaupun roti juga dapat dilihat atau dicicipi.
 
-## 8. Mudah
+## 8. Mudah — ID 25256
 
-“Bola itu ... dan mudah memantul.” Kata yang menerangkan bentuk paling tepat ialah ...
+Pada kartu benda tertulis: “Bentuknya ..., warnanya merah, permukaannya halus.” Kata apa yang dapat mengisi bagian bentuk?
 
-A. nyaring
-B. manis
-C. harum
-D. bulat
+- **A.** Mengilap
+- **B.** Keras
+- **C.** Lembut
+- **D.** Bulat
 
-**Kunci: D.** Bulat menyatakan bentuk; pilihan lainnya menyatakan bunyi, aroma, atau rasa.
+**Kunci: D.** Bulat menerangkan bentuk; kata lain berkaitan dengan tampilan atau tekstur.
 
-## 9. Mudah
+## 9. Mudah — ID 25258
 
-Pot di dekat pintu berbentuk silinder dan berwarna cokelat. Teks itu memberi tahu pembaca tentang ...
+Pot cokelat itu berbentuk seperti tabung. Jika catatan dikelompokkan berdasarkan jenis cirinya, “cokelat” dan “seperti tabung” termasuk ...
 
-A. jumlah bunga yang ditanam
-B. waktu pembelian pot
-C. bahan semua pot di rumah
-D. bentuk dan warna pot
+- **A.** bahan dan ukuran
+- **B.** tekstur dan warna
+- **C.** warna dan bahan
+- **D.** warna dan bentuk
 
-**Kunci: D.** Silinder menjelaskan bentuk, sedangkan cokelat menjelaskan warna.
+**Kunci: D.** Cokelat adalah warna. Tabung merupakan bentuk.
 
-## 10. Mudah
+## 10. Mudah — ID 25260
 
 Manakah kalimat deskripsi yang menunjukkan bunyi?
 
-A. Lonceng kecil itu terasa dingin.
-B. Lonceng kecil itu bergantung tinggi.
-C. Lonceng kecil itu berdenting nyaring.
-D. Lonceng kecil itu berwarna emas.
+- **A.** Lonceng kecil itu terasa dingin.
+- **B.** Lonceng kecil itu bergantung tinggi.
+- **C.** Lonceng kecil itu berdenting nyaring.
+- **D.** Lonceng kecil itu berwarna emas.
 
 **Kunci: C.** Berdenting nyaring merupakan ciri bunyi yang terdengar.
 
-## 11. Mudah
+## 11. Mudah — ID 25262
 
-Rak sepatu memiliki tiga tingkat. Sepasang sepatu hitam berada di tingkat paling bawah. Di mana sepatu hitam diletakkan?
+Rak sepatu terdiri atas tiga tingkat. Sepatu hitam di paling bawah, sepatu putih tepat di atasnya. Di tingkat mana sepatu hitam berada?
 
-A. tingkat paling bawah
-B. tingkat paling atas
-C. di samping jendela
-D. di belakang seluruh rak
+- **A.** Pertama dari bawah.
+- **B.** Kedua dari bawah.
+- **C.** Ketiga dari bawah.
+- **D.** Di luar rak.
 
-**Kunci: A.** Letak sepatu disebut secara langsung pada kalimat kedua.
+**Kunci: A.** Paling bawah adalah tingkat pertama jika dihitung dari bawah.
 
-## 12. Mudah
+## 12. Mudah — ID 25264
 
-“Daun pandan yang diremas mengeluarkan bau harum.” Kata yang menjelaskan kesan penciuman adalah ...
+Aroma pandan tercium dari dapur. Di meja, kue berwarna hijau terlihat lembut. Kata mana berkaitan langsung dengan penciuman?
 
-A. mengeluarkan
-B. diremas
-C. daun
-D. harum
+- **A.** Hijau
+- **B.** Lembut
+- **C.** Meja
+- **D.** Aroma
 
-**Kunci: D.** Harum menerangkan bau yang tercium, bukan nama benda atau tindakannya.
+**Kunci: D.** Aroma berarti bau yang tercium, sedangkan hijau dan lembut menggambarkan ciri lain.
 
-## 13. Mudah
+## 13. Mudah — ID 25266
 
-Pensil Riko berwarna hijau, berbentuk segi enam, dan ujungnya runcing. Apa objek deskripsi tersebut?
+Riko menulis: “Batangnya bersegi enam, berwarna hijau, dan ujungnya runcing. Kusematkan di tempat pensil.” Benda yang sedang ia ceritakan adalah ...
 
-A. kotak pensil
-B. ujung meja
-C. pensil Riko
-D. penggaris hijau
+- **A.** penggaris
+- **B.** kotak pensil
+- **C.** pensil
+- **D.** buku tulis
 
-**Kunci: C.** Semua ciri merujuk pensil yang disebut pada awal teks.
+**Kunci: C.** Batang bersegi enam dan ujung runcing cocok dengan pensil yang disimpan di tempat pensil.
 
-## 14. Mudah
+## 14. Mudah — ID 25268
 
-Pilih kalimat yang menerangkan tekstur kain.
+Di toko kain, papan contoh memuat empat catatan berikut. Manakah yang menerangkan tekstur?
 
-A. Kain itu disimpan setelah makan.
-B. Kain itu dilipat hari Senin.
-C. Kain itu halus ketika disentuh.
-D. Kain itu dipinjam oleh Kakak.
+- **A.** Kain bermotif garis.
+- **B.** Kain berwarna biru.
+- **C.** Kain terasa halus.
+- **D.** Kain terlipat rapi.
 
-**Kunci: C.** Halus ketika disentuh menjelaskan tekstur, sedangkan pilihan lain menjelaskan kegiatan atau waktu.
+**Kunci: C.** Halus menyatakan bagaimana permukaan terasa.
 
-## 15. Mudah
+## 15. Mudah — ID 25270
 
-Ayam itu berbulu cokelat. Jenggernya merah dan kakinya kuning. Warna bagian kepala yang disebut ialah ...
+Ayam jantan di gambar memiliki bulu cokelat, jengger merah, dan kaki kuning. Warnailah jengger sesuai catatan. Warna apa yang dipakai?
 
-A. cokelat pada kaki
-B. biru pada paruh
-C. merah pada jengger
-D. kuning pada bulu
+- **A.** Cokelat
+- **B.** Kuning
+- **C.** Merah
+- **D.** Putih
 
-**Kunci: C.** Jengger berada di kepala dan teks menyebut warnanya merah.
+**Kunci: C.** Jengger disebut merah; cokelat untuk bulu, kuning untuk kaki.
 
-## 16. Mudah
+## 16. Mudah — ID 25272
 
 “Lorong rumah itu sempit, hanya cukup dilewati satu orang.” Kalimat tersebut menjelaskan ...
 
-A. ukuran lorong
-B. aroma lorong
-C. bunyi lorong
-D. warna lorong
+- **A.** ukuran lorong
+- **B.** aroma lorong
+- **C.** bunyi lorong
+- **D.** warna lorong
 
 **Kunci: A.** Sempit dan cukup untuk satu orang memberi gambaran lebar lorong.
 
-## 17. Mudah
+## 17. Mudah — ID 25274
 
-Di halaman ada bangku kayu panjang. Sandarannya melengkung dan kakinya dicat putih. Apa ciri sandaran bangku itu?
+Bangku kayu itu panjang. Sandarannya melengkung, sedangkan kaki-kakinya tegak dan putih. Apa yang membantu pembaca membayangkan bentuk sandaran?
 
-A. melengkung
-B. berbentuk bulat penuh
-C. tidak ada
-D. berwarna hitam
+- **A.** Kata melengkung.
+- **B.** Kata panjang.
+- **C.** Kata tegak.
+- **D.** Kata putih.
 
-**Kunci: A.** Keterangan sandaran disebut melengkung; putih merujuk pada kaki bangku.
+**Kunci: A.** Melengkung khusus menerangkan bentuk sandaran.
 
-## 18. Mudah
+## 18. Mudah — ID 25276
 
 Sebuah mangga yang sudah dicicipi terasa manis dan sedikit asam. Teks itu memanfaatkan indra ...
 
-A. pendengaran
-B. pengecap
-C. penciuman
-D. penglihatan
+- **A.** pendengaran
+- **B.** pengecap
+- **C.** penciuman
+- **D.** penglihatan
 
 **Kunci: B.** Rasa manis dan asam dikenali dengan pengecap; teks menyebut buah sudah dicicipi.
 
-## 19. Mudah
+## 19. Mudah — ID 25278
 
-Bunga melati berwarna putih dan berukuran kecil. Kalimat tambahan yang masih menggambarkan melati ialah ...
+Bunga melati berukuran kecil dan berwarna putih. Tambahan mana paling memperkaya gambaran bunga itu?
 
-A. Aku berangkat ke sekolah pagi tadi.
-B. Aromanya lembut dan harum.
-C. Sepeda Ayah baru diperbaiki.
-D. Hujan turun pada hari libur.
+- **A.** Melati diletakkan kemarin.
+- **B.** Aromanya lembut dan harum.
+- **C.** Ibu membeli dua pot.
+- **D.** Aku menyukai halaman rumah.
 
-**Kunci: B.** Aroma bunga melanjutkan deskripsi objek yang sama.
+**Kunci: B.** Aroma menambah kesan penciuman tentang melati, bukan peristiwa atau penilaian.
 
-## 20. Mudah
+## 20. Mudah — ID 25280
 
 “Dua pegangan anyaman terpasang di kiri dan kanan keranjang.” Kalimat ini terutama menjelaskan ...
 
-A. cara membeli keranjang
-B. umur pembuat keranjang
-C. letak bagian keranjang
-D. jumlah isi keranjang
+- **A.** cara membeli keranjang
+- **B.** umur pembuat keranjang
+- **C.** letak bagian keranjang
+- **D.** jumlah isi keranjang
 
 **Kunci: C.** Keterangan kiri dan kanan memberi tahu letak pegangan pada keranjang.
 
-## 21. Mudah
+## 21. Mudah — ID 25282
 
-Manakah pilihan yang menggambarkan sifat permukaan kaca?
+Guru menyediakan gambar empat bahan dengan catatan permukaannya. Catatan yang paling cocok untuk kaca jendela yang utuh adalah ...
 
-A. keras dan nyaring ketika bernyanyi
-B. cepat dan gembira saat berlari
-C. harum dan manis saat dibaca
-D. licin dan rata
+- **A.** kasar dan berpasir
+- **B.** berbulu dan lembut
+- **C.** berpori dan berserat
+- **D.** licin dan rata
 
-**Kunci: D.** Licin dan rata merupakan kata yang sesuai untuk permukaan kaca.
+**Kunci: D.** Kaca jendela yang utuh lazimnya memiliki permukaan rata dan licin.
 
-## 22. Mudah
+## 22. Mudah — ID 25284
 
-Di langit sore terlihat awan tipis berwarna jingga. Apa ciri awan dalam kalimat itu?
 
-A. tebal dan kelabu
-B. rendah dan biru
-C. tipis dan jingga
-D. panjang dan hitam
 
-**Kunci: C.** Kedua kata itu dinyatakan langsung sebagai ciri awan.
+![Ilustrasi soal](gambar/revisi-indo3-deskripsi-022.png)
 
-## 23. Mudah
 
-Sapu di sudut kelas bergagang panjang dan berikat biru dekat ujungnya. Bagian yang panjang ialah ...
+Apa yang sebaiknya ditulis untuk menggambarkan benda pada kartu?
 
-A. ujung lantai
-B. sudut kelas
-C. gagang sapu
-D. ikat biru
+- **A.** Cangkir putih dengan garis biru di bagian bawah.
+- **B.** Cangkir biru bergagang putih.
+- **C.** Cangkir putih bergaris biru di bagian atas.
+- **D.** Cangkir putih dengan dua gagang.
 
-**Kunci: C.** Kata bergagang panjang menerangkan ukuran gagang sapu.
+**Kunci: C.** Garis biru terletak dekat bibir cangkir putih yang bergagang satu.
 
-## 24. Mudah
+## 23. Mudah — ID 25286
 
-Pilih kalimat yang dapat membantu pembaca membayangkan suara hujan.
+Sapu di sudut kelas mempunyai gagang panjang. Pita biru melingkari gagang dekat ujungnya. Bila panjang gagang ingin ditulis lebih jelas, bagian yang perlu diberi ukuran adalah ...
 
-A. Hujan terjadi pada bulan ini.
-B. Setelah hujan aku pulang.
-C. Hujan membuatku membawa tas.
-D. Tetes hujan mengetuk atap dengan bunyi rapat.
+- **A.** pita biru
+- **B.** ujung lantai
+- **C.** gagang sapu
+- **D.** lebarnya sudut kelas
 
-**Kunci: D.** Bunyi tetesan pada atap memberi kesan pendengaran yang konkret.
+**Kunci: C.** Keterangan panjang secara khusus berkaitan dengan gagang.
 
-## 25. Mudah
+## 24. Mudah — ID 25288
 
-Rumah itu memiliki atap merah dan pagar putih. Pagar berdiri tepat di depan teras. Apa yang diterangkan kalimat terakhir?
+Pembaca tidak dapat mendengar hujan dalam buku cerita. Kalimat mana membantunya membayangkan bunyi itu?
 
-A. ukuran rumah
-B. bahan atap
-C. pemilik teras
-D. letak pagar
+- **A.** Atap berwarna kelabu setelah hujan.
+- **B.** Air hujan tampak mengalir di halaman.
+- **C.** Hujan membuat udara terasa sejuk.
+- **D.** Tetes hujan mengetuk atap dengan bunyi rapat.
 
-**Kunci: D.** Frasa di depan teras menyatakan letak pagar.
+**Kunci: D.** Bunyi tetesan yang mengetuk atap menghadirkan kesan pendengaran.
 
-## 26. Mudah
+## 25. Mudah — ID 25290
+
+Atap rumah merah, pagar putih. Pagar berdiri tepat di depan teras. Frasa “di depan teras” menjelaskan ...
+
+- **A.** warna pagar
+- **B.** bentuk teras
+- **C.** ukuran rumah
+- **D.** letak pagar
+
+**Kunci: D.** Frasa tersebut menunjukkan posisi pagar terhadap teras.
+
+## 26. Mudah — ID 25292
 
 “Kulit jeruk itu berpori-pori kecil.” Bagian buah yang dideskripsikan ialah ...
 
-A. daging
-B. biji
-C. kulit
-D. tangkai
+- **A.** daging
+- **B.** biji
+- **C.** kulit
+- **D.** tangkai
 
 **Kunci: C.** Teks menyebut kulit sebagai bagian dengan pori-pori kecil.
 
-## 27. Mudah
+## 27. Mudah — ID 25294
 
-Catatan tentang daun yang menyebutkan bentuknya ialah ...
+Seorang ilustrator membaca empat catatan berikut. Catatan mana yang membantunya menggambar garis luar daun?
 
-A. Daunnya dibawa ke kelas.
-B. Daunnya diberikan kepada guru.
-C. Daunnya lonjong dengan ujung meruncing.
-D. Daunnya dipetik setelah pulang.
+- **A.** Daunnya hijau tua dan mengilap.
+- **B.** Daunnya terasa agak tebal.
+- **C.** Daunnya lonjong dengan ujung meruncing.
+- **D.** Daunnya memiliki tulang yang tampak jelas.
 
-**Kunci: C.** Lonjong dan ujung meruncing menunjukkan bentuk daun.
+**Kunci: C.** Lonjong dan ujung meruncing menggambarkan kontur atau garis luar.
 
-## 28. Mudah
+## 28. Mudah — ID 25296
 
 Kapal mainan itu berlayar merah dan berlambung putih. Warna layar kapal ialah ...
 
-A. putih
-B. biru
-C. merah
-D. cokelat
+- **A.** putih
+- **B.** biru
+- **C.** merah
+- **D.** cokelat
 
 **Kunci: C.** Merah merujuk layar; putih merujuk lambung kapal.
 
-## 29. Mudah
+## 29. Mudah — ID 25298
 
-Taman kecil itu memiliki jalan setapak berkelok dan kolam di tengah. Pembaca memperoleh gambaran tentang ...
+“Jalan setapak berkelok menuju kolam di tengah taman.” Jika kalimat itu dipakai sebagai petunjuk menggambar, apa yang paling jelas diperoleh?
 
-A. biaya merawat taman
-B. bagian dan letak di taman
-C. nama semua pengunjung
-D. waktu pembangunan taman
+- **A.** Warna jalan dan luas kolam.
+- **B.** Bentuk jalan dan letak kolam.
+- **C.** Jumlah jalan dan jumlah bangku.
+- **D.** Kedalaman kolam dan warna air.
 
-**Kunci: B.** Jalan dan kolam merupakan bagian taman, disertai bentuk jalan serta letak kolam.
+**Kunci: B.** Berkelok menjelaskan bentuk jalan; di tengah menyatakan letak kolam.
 
-## 30. Mudah
+## 30. Mudah — ID 25300
 
 “Rambut boneka itu hitam dan dikepang dua.” Ciri yang dapat dibayangkan pembaca ialah ...
 
-A. suara dan umur boneka
-B. berat dan harga boneka
-C. asal dan pemilik boneka
-D. warna dan penataan rambut boneka
+- **A.** suara dan umur boneka
+- **B.** berat dan harga boneka
+- **C.** asal dan pemilik boneka
+- **D.** warna dan penataan rambut boneka
 
 **Kunci: D.** Hitam menerangkan warna, sedangkan dikepang dua menerangkan penataan rambut.
 
-## 31. Sedang
+## 31. Sedang — ID 25302
 
-Aula sekolah luas. Di ujung kiri ada panggung rendah, dan kursi tersusun menghadapnya. Kalimat mana paling tepat melanjutkan deskripsi ruang itu?
+Aula sekolah luas. Di ujung kiri ada panggung rendah, dan kursi berjajar menghadapnya. Kalimat lanjutan mana paling padu jika penulis masih membahas susunan kursi?
 
-A. Jalan di antara barisan kursi dibiarkan kosong menuju panggung.
-B. Aku pernah terlambat datang ke sekolah.
-C. Kakakku menyukai pertandingan sepak bola.
-D. Besok semua orang akan membeli buku baru.
+- **A.** Di antara dua deret kursi terbentang lorong kosong.
+- **B.** Di langit-langit ada lampu bundar.
+- **C.** Dinding aula bercat krem.
+- **D.** Tirai panggung dari kain merah.
 
-**Kunci: A.** Kalimat kunci tetap menggambarkan tata ruang dan melengkapi hubungan antara kursi serta panggung.
+**Kunci: A.** Lorong di antara deret melanjutkan susunan kursi secara langsung; lainnya beralih ke bagian aula lain.
 
-## 32. Sedang
+## 32. Sedang — ID 25304
 
-Kiki mendeskripsikan kelincinya: “Bulunya abu-abu. Telinganya panjang. Ia selalu paling pintar di antara semua hewan.” Kalimat mana yang belum didukung ciri yang dapat diamati?
+“Kelinciku berbulu abu-abu, telinganya panjang, dan ia yang paling pintar di dunia.” Guru meminta Kiki membuang klaim yang tidak dapat dibuktikan dari catatannya. Klaim mana yang bermasalah?
 
-A. Kiki mempunyai kelinci yang dideskripsikan.
-B. Ia selalu paling pintar di antara semua hewan.
-C. Telinganya panjang.
-D. Bulunya abu-abu.
+- **A.** Bulunya abu-abu.
+- **B.** Ia yang paling pintar di dunia.
+- **C.** Telinganya panjang.
+- **D.** Hewan itu kelinci.
 
-**Kunci: B.** Pernyataan paling pintar membandingkan semua hewan tanpa bukti; dua ciri fisik dapat diamati langsung.
+**Kunci: B.** Perbandingan kecerdasan dengan semua hewan tidak didukung catatan ciri fisik.
 
-## 33. Sedang
+## 33. Sedang — ID 25306
 
 Di meja terdapat dua cangkir putih. Yang satu memiliki garis biru di bibirnya, yang lain bergagang merah. Kalimat mana membedakan cangkir pertama secara jelas?
 
-A. Cangkir itu salah satu dari dua benda putih.
-B. Ada cangkir yang diletakkan di meja.
-C. Cangkir putih bergaris biru di bibirnya berada di meja.
-D. Cangkir itu berwarna putih seperti cangkir lain.
+- **A.** Cangkir itu salah satu dari dua benda putih.
+- **B.** Ada cangkir yang diletakkan di meja.
+- **C.** Cangkir putih bergaris biru di bibirnya berada di meja.
+- **D.** Cangkir itu berwarna putih seperti cangkir lain.
 
 **Kunci: C.** Garis biru menjadi ciri pembeda, sedangkan warna putih dan keberadaan di meja dimiliki keduanya.
 
-## 34. Sedang
+## 34. Sedang — ID 25308
 
-“Pohon itu tinggi. Batangnya lebar. Ada pohon itu. Daunnya rimbun.” Kalimat mana sebaiknya dihapus agar deskripsi lebih padat?
+Draf: “Pohon itu tinggi. Batangnya lebar. Pohon itu memang tinggi. Daunnya rimbun.” Kalimat pembuka harus tetap. Agar setiap kalimat berikutnya memberi informasi baru, kalimat mana dihapus?
 
-A. Ada pohon itu.
-B. Batangnya lebar.
-C. Pohon itu tinggi.
-D. Daunnya rimbun.
+- **A.** Pohon itu memang tinggi.
+- **B.** Pohon itu tinggi.
+- **C.** Batangnya lebar.
+- **D.** Daunnya rimbun.
 
-**Kunci: A.** Ada pohon itu tidak menambah ciri; tiga kalimat lain masing-masing memberi ukuran atau keadaan bagian pohon.
+**Kunci: A.** Kalimat ketiga mengulang tinggi; pembuka memperkenalkan objek, lalu rincian batang dan daun tetap dipertahankan.
 
-## 35. Sedang
+## 35. Sedang — ID 25310
 
-Deskripsi “Kue itu sangat enak” hendak diperjelas berdasarkan rasa dan tekstur. Pilihan yang paling sesuai ialah ...
+Ulasan makanan untuk majalah kelas hendak mengganti “Kue itu enak” dengan deskripsi rasa dan tekstur. Pilih kalimat yang melakukan keduanya.
 
-A. Kue itu dibeli pada hari yang menyenangkan.
-B. Kue itu lebih bagus daripada semua makanan.
-C. Kue itu terasa manis dengan bagian dalam lembut.
-D. Kue itu disukai teman yang datang kemarin.
+- **A.** Kue itu berwarna cokelat dan berbau wangi.
+- **B.** Kue itu manis dengan taburan gula putih.
+- **C.** Kue itu manis dengan bagian dalam yang lembut.
+- **D.** Bagian dalamnya lembut dan warnanya kekuningan.
 
-**Kunci: C.** Manis dan lembut menguraikan rasa serta tekstur secara konkret tanpa penilaian mutlak.
+**Kunci: C.** Manis menyatakan rasa, lembut menyatakan tekstur. Opsi lain hanya satu atau tidak kedua indra yang diminta.
 
-## 36. Sedang
+## 36. Sedang — ID 25312
 
 Seekor ikan memiliki ekor bercabang, tubuh keperakan, dan sirip punggung gelap. Kalimat mana sesuai dengan ciri itu?
 
-A. Tubuhnya keperakan dengan sirip gelap di bagian punggung.
-B. Sirip gelap menutupi seluruh tubuh ikan.
-C. Ekornya bulat tanpa cabang dan tubuhnya keperakan.
-D. Tubuhnya gelap dan semua siripnya berwarna perak.
+- **A.** Tubuhnya keperakan dengan sirip gelap di bagian punggung.
+- **B.** Sirip gelap menutupi seluruh tubuh ikan.
+- **C.** Ekornya bulat tanpa cabang dan tubuhnya keperakan.
+- **D.** Tubuhnya gelap dan semua siripnya berwarna perak.
 
 **Kunci: A.** Kunci mempertahankan warna tubuh dan letak sirip gelap, sementara pilihan lain mengubah ciri atau melebihkannya.
 
-## 37. Sedang
+## 37. Sedang — ID 25314
 
-Lani hendak menulis tentang sepeda merah di antara beberapa sepeda. Pembuka mana membuat objeknya paling jelas?
+Di halaman pameran ada beberapa sepeda. Dina menunjuk satu sepeda merah berkeranjang di depan. Kalimat pembuka mana memperkenalkan objek yang tepat?
 
-A. Sepeda merah di dekat gerbang memiliki keranjang kecil di depan.
-B. Ada banyak kendaraan yang menyenangkan di halaman.
-C. Sepeda merupakan benda yang dapat dipakai pergi.
-D. Aku senang melihat barang yang berwarna merah.
+- **A.** Sepeda merah berkeranjang di depan menarik perhatianku.
+- **B.** Di halaman tampak deretan sepeda.
+- **C.** Keranjang sepeda biasanya memiliki banyak bentuk.
+- **D.** Sepeda merah tampak di beberapa tempat.
 
-**Kunci: A.** Warna, letak, dan keranjang memperkenalkan satu objek tertentu yang akan dideskripsikan.
+**Kunci: A.** Warna dan keranjang mengidentifikasi sepeda tertentu, bukan seluruh kumpulan.
 
-## 38. Sedang
+## 38. Sedang — ID 25316
 
 “Angin sejuk masuk melalui jendela. Tirainya bergoyang pelan. Dari halaman terdengar kicau burung.” Indra apa yang dipakai selain pendengaran?
 
-A. pengecap dan penciuman
-B. penciuman saja
-C. pengecap saja
-D. peraba dan penglihatan
+- **A.** pengecap dan penciuman
+- **B.** penciuman saja
+- **C.** pengecap saja
+- **D.** peraba dan penglihatan
 
 **Kunci: D.** Sejuk dapat dirasakan kulit, tirai bergoyang dapat dilihat, dan kicau didengar.
 
-## 39. Sedang
+## 39. Sedang — ID 25318
 
 Dua kalimat berbunyi, “Buku itu tebal. Sampul buku itu berwarna ungu.” Gabungan yang paling ringkas tanpa kehilangan ciri ialah ...
 
-A. Buku ungu itu sangat tipis.
-B. Buku tebal itu bersampul ungu.
-C. Semua buku tebal bersampul ungu.
-D. Buku itu tebal karena berwarna ungu.
+- **A.** Buku ungu itu sangat tipis.
+- **B.** Buku tebal itu bersampul ungu.
+- **C.** Semua buku tebal bersampul ungu.
+- **D.** Buku itu tebal karena berwarna ungu.
 
 **Kunci: B.** Gabungan kunci mempertahankan ketebalan dan warna sampul tanpa menambah hubungan sebab atau aturan umum.
 
-## 40. Sedang
+## 40. Sedang — ID 25320
 
-Deskripsi ruang menyebut jam di atas pintu dan lemari di bawah jam. Kesimpulan yang paling aman ialah ...
+Dalam gambar ruangan, jam di atas pintu, sedangkan lemari tampak di bawah jam. Informasi yang dapat dipastikan tentang lemari adalah ...
 
-A. pintu berada di atas jam
-B. lemari berada lebih rendah daripada jam
-C. lemari pasti menutup seluruh pintu
-D. jam disimpan di dalam lemari
+- **A.** lebarnya persis sama dengan pintu
+- **B.** letaknya lebih rendah daripada jam
+- **C.** letaknya tepat di belakang pintu
+- **D.** letaknya lebih tinggi daripada jam
 
-**Kunci: B.** Posisi di bawah jam mendukung perbandingan tinggi; tidak ada informasi bahwa lemari menutup pintu.
+**Kunci: B.** Di bawah jam menyatakan posisi lebih rendah, bukan lebar atau jarak dari pintu.
 
-## 41. Sedang
+## 41. Sedang — ID 25322
 
 Reno menulis, “Kulit semangka hijau bergaris gelap. Setelah dibelah oleh orang dewasa, dagingnya tampak merah.” Apa perbedaan fokus kedua kalimat?
 
-A. keduanya menjelaskan cara menanam semangka
-B. kalimat pertama menggambarkan luar, kalimat kedua bagian dalam
-C. keduanya menggambarkan warna biji
-D. kalimat pertama tentang rasa, kalimat kedua tentang bau
+- **A.** keduanya menjelaskan cara menanam semangka
+- **B.** kalimat pertama menggambarkan luar, kalimat kedua bagian dalam
+- **C.** keduanya menggambarkan warna biji
+- **D.** kalimat pertama tentang rasa, kalimat kedua tentang bau
 
 **Kunci: B.** Kulit merupakan bagian luar, sedangkan daging buah tampak setelah buah dibelah.
 
-## 42. Sedang
+## 42. Sedang — ID 25324
 
-Manakah kalimat pengganti “Rumah itu bagus” yang memberi gambaran bagian depan secara konkret?
+“Bagian depan rumah itu menarik.” Rara ingin mengganti penilaian umum ini dengan rincian yang bisa dibayangkan. Kalimat pengganti terbaik adalah ...
 
-A. Aku sangat menyukai rumah yang terlihat bagus.
-B. Rumah itu lebih baik daripada rumah mana pun.
-C. Terasnya lebar dengan dua tiang putih di sisi tangga.
-D. Semua orang tentu ingin tinggal di sana.
+- **A.** Rumah itu merupakan tempat yang nyaman.
+- **B.** Terasnya tampak menyenangkan untuk semua orang.
+- **C.** Terasnya lebar dengan dua tiang putih di sisi tangga.
+- **D.** Rumah itu membuatku ingin datang lagi.
 
-**Kunci: C.** Teras, tiang, dan tangga menjelaskan bagian depan yang dapat dibayangkan, bukan penilaian umum.
+**Kunci: C.** Teras, tiang, warna, dan tangga dapat dibayangkan tanpa harus menyetujui penilaian penulis.
 
-## 43. Sedang
+## 43. Sedang — ID 25326
 
-“Topi itu bundar dan berwarna krem. Pita hitam melingkari bagian bawahnya. Di belakang ada simpul kecil.” Apa urutan penggambaran yang digunakan?
+Topi krem itu bundar. Pita hitam melingkari bagian bawahnya. Di belakang pita ada simpul kecil. Bagaimana penulis mengatur rincian?
 
-A. kejadian pagi lalu kejadian malam
-B. bentuk umum lalu rincian bagian
-C. asal bahan lalu harga penjualan
-D. bagian dalam lalu langkah mencuci
+- **A.** Dari bagian kecil menuju rupa utuh.
+- **B.** Dari rupa keseluruhan menuju bagian kecil.
+- **C.** Dari bagian dalam menuju bagian luar.
+- **D.** Dari bawah topi menuju puncaknya.
 
-**Kunci: B.** Teks memulai bentuk dan warna umum, kemudian memperinci pita serta simpulnya.
+**Kunci: B.** Bentuk dan warna topi membuka uraian, disusul pita dan simpul.
 
-## 44. Sedang
+## 44. Sedang — ID 25328
 
-Mira hanya melihat patung dari jauh. Catatan mana paling sesuai dengan pengamatan yang dapat ia lakukan?
+Mira melihat patung pada foto. Dari foto itu ia mengenali tinggi patung dibandingkan bangku, warnanya putih, dan letaknya di dekat pohon. Catatan mana paling tepat?
 
-A. Permukaan belakang patung pasti terasa licin.
-B. Patung itu mengeluarkan aroma bunga yang lembut.
-C. Bagian dalam patung pasti terbuat dari kayu.
-D. Patung itu tinggi, berwarna putih, dan berdiri dekat gerbang.
+- **A.** Patung tersebut dari batu putih yang terasa dingin.
+- **B.** Patung putih itu ringan dan permukaannya lembut.
+- **C.** Patung dari kayu berwarna putih itu berat.
+- **D.** Patung putih itu lebih tinggi daripada bangku dan berada dekat pohon.
 
-**Kunci: D.** Tinggi, warna, dan posisi dapat diamati dari jauh; sentuhan, isi, atau aroma tidak diberikan.
+**Kunci: D.** Foto mendukung perbandingan tinggi, warna, dan letak; bahan, bobot, suhu, tekstur belum diketahui.
 
-## 45. Sedang
+## 45. Sedang — ID 25330
 
 Pada meja yang sama, piring A memiliki tepi bergerigi dan piring B bertepi rata. Keduanya biru. Ciri apa paling membantu membedakannya?
 
-A. bentuk tepi piring
-B. nama umum bendanya
-C. tempat kedua piring
-D. warna kedua piring
+- **A.** bentuk tepi piring
+- **B.** nama umum bendanya
+- **C.** tempat kedua piring
+- **D.** warna kedua piring
 
 **Kunci: A.** Warna dan tempatnya sama, sedangkan bentuk tepinya berbeda.
 
-## 46. Sedang
+## 46. Sedang — ID 25332
 
-“Kebun itu sunyi. Hanya terdengar gemerisik daun ketika angin lewat.” Kesan yang paling sesuai ialah ...
+“Di kebun itu hanya terdengar gemerisik daun. Angin lewat perlahan.” Kata mana paling mewakili suasana yang dibangun kedua rincian tersebut?
 
-A. angin tidak menimbulkan gerakan apa pun
-B. semua daun di kebun sudah gugur
-C. kebun tenang dengan bunyi alam yang lirih
-D. kebun ramai oleh teriakan penjual
+- **A.** Riuh.
+- **B.** Sibuk.
+- **C.** Tenang.
+- **D.** Tegang.
 
-**Kunci: C.** Sunyi dan gemerisik daun mendukung ketenangan, bukan keramaian atau gugurnya seluruh daun.
+**Kunci: C.** Bunyi lirih dan angin perlahan menyatakan suasana tenang.
 
-## 47. Sedang
+## 47. Sedang — ID 25334
 
-Fina ingin menggambarkan air kolam yang jernih. Kalimat mana menjadi rincian pendukung paling kuat?
+Fina menulis bahwa air kolam tampak jernih. Teman meminta bukti yang dapat dilihat. Rincian mana paling mendukung?
 
-A. Batu-batu di dasar kolam tampak jelas dari atas.
-B. Kolam itu berada dekat pohon tinggi.
-C. Kolam itu mempunyai nama yang pendek.
-D. Aku datang ke kolam pada sore hari.
+- **A.** Batu-batu di dasar kolam tampak jelas dari atas.
+- **B.** Permukaannya berkilau terkena matahari.
+- **C.** Di tepi kolam terdapat batu putih.
+- **D.** Ada bayangan pohon di permukaan air.
 
-**Kunci: A.** Terlihatnya batu dasar secara jelas memberi bukti kejernihan air, bukan hanya lokasi atau waktu kunjungan.
+**Kunci: A.** Dasar yang terlihat jelas mendukung kejernihan. Kilau dan bayangan permukaan saja belum cukup.
 
-## 48. Sedang
+## 48. Sedang — ID 25336
 
-Dafa menulis tentang kain, “Warnanya merah. Permukaannya lembut. Ketika digesek, terdengar gemerisik.” Jika ia belum mencicipi apa pun, bagian mana tidak perlu ditambahkan?
+Dafa hanya memeriksa foto kain. Ia melihat warna merah dan ujung berjumbai. Kalimat mana perlu ditunda sampai ada informasi lain?
 
-A. warna benangnya tampak rata
-B. ujung kain berjumbai
-C. rasanya manis
-D. lipatannya berbentuk persegi
+- **A.** Kain itu berwarna merah.
+- **B.** Ujung kain berjumbai.
+- **C.** Permukaan kain terasa sangat lembut.
+- **D.** Kain merah itu memiliki jumbai.
 
-**Kunci: C.** Rasa tidak diperoleh dari pengamatan kain tersebut, dan kain bukan bahan yang boleh dicicipi untuk tugas ini.
+**Kunci: C.** Foto tidak memastikan rasa permukaan ketika disentuh; warna dan jumbai terlihat.
 
-## 49. Sedang
+## 49. Sedang — ID 25338
 
-Sebuah kotak kecil berwarna kuning memiliki tutup biru dan lubang kunci di depan. Manakah ringkasan deskripsi yang tepat?
 
-A. kotak kuning yang seluruh sisinya berlubang
-B. kotak besar berwarna satu dengan kunci di belakang
-C. kotak biru bertutup kuning tanpa lubang kunci
-D. kotak kuning bertutup biru dengan lubang kunci di depan
 
-**Kunci: D.** Kunci mempertahankan ketiga ciri yang dinyatakan, sedangkan pilihan lain menukar atau menambah ciri.
+![Ilustrasi soal](gambar/revisi-indo3-deskripsi-049.png)
 
-## 50. Sedang
+
+Pilih keterangan yang cocok untuk kartu katalog mainan ini.
+
+- **A.** Kotak biru bertutup kuning dengan pita merah.
+- **B.** Kotak kuning bertutup merah dengan pita biru.
+- **C.** Kotak kuning bertutup biru dan berpita merah di bagian belakang.
+- **D.** Kotak kuning bertutup biru dan berpita merah di bagian depan.
+
+**Kunci: D.** Badan kuning, tutup biru, dan pita merah jelas tampak di depan.
+
+## 50. Sedang — ID 25340
 
 Pilih susunan kalimat yang membuat deskripsi meja paling mudah diikuti: (1) Di laci kanan tersimpan pensil. (2) Meja belajar itu berwarna cokelat. (3) Meja itu memiliki dua laci.
 
-A. 1–2–3
-B. 3–1–2
-C. 1–3–2
-D. 2–3–1
+- **A.** 1–2–3
+- **B.** 3–1–2
+- **C.** 1–3–2
+- **D.** 2–3–1
 
 **Kunci: D.** Objek diperkenalkan dahulu, dilanjutkan bagian laci, lalu isi salah satu laci sebagai rincian.
 
-## 51. Sedang
+## 51. Sedang — ID 25342
 
-“Di depan kelas ada pot. Daunnya hijau lebar.” Mengapa kalimat kedua perlu diperjelas?
+“Di depan kelas ada sebuah pot. Daunnya lebar dan hijau.” Guru melingkari kata “daunnya”. Apa sebabnya?
 
-A. kalimat pertama harus selalu menyebut waktu
-B. belum jelas tanaman apa yang daunnya dideskripsikan
-C. pot sudah pasti mempunyai daun sendiri
-D. warna hijau tidak dapat dipakai dalam deskripsi
+- **A.** Letak pot belum disebutkan.
+- **B.** Belum jelas tumbuhan apa yang berada dalam pot.
+- **C.** Lebar daun bertentangan dengan warnanya.
+- **D.** Kata daun tidak dapat digunakan dalam deskripsi.
 
-**Kunci: B.** Daun dimiliki tanaman, sedangkan kalimat sebelumnya baru menyebut pot; hubungan objek perlu dibuat jelas.
+**Kunci: B.** Kalimat pertama memperkenalkan pot, bukan tumbuhan; daun milik tumbuhan.
 
-## 52. Sedang
+## 52. Sedang — ID 25344
 
-Seorang teman mendeskripsikan sepatu dengan kata “besar”. Informasi tambahan mana membuat ukuran lebih mudah dibayangkan?
+Dibandingkan hanya berkata “Sepatunya besar”, keterangan apa yang paling membantu pembaca memperkirakan panjang sepatu pada foto?
 
-A. Sepatu itu sudah lama menjadi kesukaannya.
-B. Panjangnya kira-kira sepanjang penggaris 30 sentimeter.
-C. Sepatu itu sangat menyenangkan untuk dilihat.
-D. Pemiliknya datang dari tempat yang jauh.
+- **A.** Sepatu tampak lebih menarik daripada yang lain.
+- **B.** Sepatu tampak hampir sepanjang penggaris 30 sentimeter di sampingnya.
+- **C.** Sepatunya berwarna gelap dan memiliki tali.
+- **D.** Sepatu ditempatkan di sisi penggaris.
 
-**Kunci: B.** Perbandingan panjang dengan ukuran yang dikenal memperjelas besar, bukan sekadar penilaian.
+**Kunci: B.** Penggaris menjadi acuan panjang yang diketahui; sekadar letak tidak memberi perbandingan.
 
-## 53. Sedang
+## 53. Sedang — ID 25346
 
-Paragraf tentang taman memuat kalimat “Kakakku membeli roti pagi tadi” di antara uraian kolam dan bangku. Apa revisi paling tepat?
+“Taman itu memiliki kolam bundar. Kemarin aku membeli roti. Di sekeliling kolam terdapat bangku kayu.” Reni ingin menyusun deskripsi tempat tanpa cerita perjalanan. Apa revisi terbaik?
 
-A. hapus kalimat itu karena tidak menjelaskan taman
-B. ulang kalimat itu setelah setiap ciri taman
-C. pindahkan kalimat itu menjadi judul taman
-D. hapus semua kalimat tentang kolam dan bangku
+- **A.** Hapus kalimat tentang membeli roti.
+- **B.** Hapus rincian bentuk kolam.
+- **C.** Ganti warna bangku menjadi warna roti.
+- **D.** Pindahkan kalimat tentang roti ke penutup.
 
-**Kunci: A.** Kalimat tentang pembelian roti tidak berkaitan dengan objek taman, sedangkan kolam dan bangku relevan.
+**Kunci: A.** Kalimat pembelian roti tidak memberi ciri taman; memindahkannya tetap menyisakan penyimpangan.
 
-## 54. Sedang
+## 54. Sedang — ID 25348
 
-“Kupu-kupu itu berwarna kuning dengan bintik hitam pada kedua sayap.” Jika penulis hanya melihat satu sisi tubuhnya, apa yang sebaiknya dilakukan sebelum menegaskan kedua sayap sama?
+Pada foto kupu-kupu, hanya satu sayap tampak jelas dengan bintik hitam. Penulis hendak memakai kata “kedua”. Apa keputusan terbaik?
 
-A. menganggap semua kupu-kupu pasti identik
-B. mengamati sayap lain atau membatasi pernyataan pada bagian yang terlihat
-C. menghapus seluruh warna yang sudah terlihat
-D. menambah bintik pada catatan agar tampak lengkap
+- **A.** Sebut kedua sayap karena bentuknya biasanya sepasang.
+- **B.** Batasi pernyataan pada sayap yang terlihat, atau periksa foto lain.
+- **C.** Hilangkan bintik dari seluruh catatan.
+- **D.** Sebut kedua sayap memiliki warna sama karena tubuhnya terlihat.
 
-**Kunci: B.** Deskripsi perlu didukung pengamatan; bagian yang belum terlihat tidak boleh ditegaskan tanpa pemeriksaan.
+**Kunci: B.** Ciri sayap yang tidak terlihat belum diketahui; pengamatan tambahan atau batas klaim menjaga ketepatan.
 
-## 55. Sedang
+## 55. Sedang — ID 25350
 
 Kalimat mana menunjukkan ciri dan bukan kegiatan tokoh?
 
-A. Anak itu berkacamata bulat dan mengenakan topi biru.
-B. Anak itu membantu membawa buku.
-C. Anak itu berlari menuju pintu kelas.
-D. Anak itu meminta izin kepada guru.
+- **A.** Anak itu berkacamata bulat dan mengenakan topi biru.
+- **B.** Anak itu membantu membawa buku.
+- **C.** Anak itu berlari menuju pintu kelas.
+- **D.** Anak itu meminta izin kepada guru.
 
 **Kunci: A.** Kacamata dan topi memberi gambaran penampilan, sedangkan pilihan lain berupa tindakan.
 
-## 56. Sedang
+## 56. Sedang — ID 25352
 
-Sebuah lonceng terdengar nyaring saat digoyang, tetapi tidak berbunyi ketika diam. Deskripsi yang tepat ialah ...
+Lonceng kecil berdenting ketika digoyang, tetapi senyap saat diam. Kalimat pendek untuk katalog yang tetap menjaga kondisi bunyi itu adalah ...
 
-A. Lonceng itu selalu berbunyi meskipun tidak bergerak.
-B. Lonceng itu tidak pernah menghasilkan bunyi.
-C. Lonceng itu berdenting nyaring ketika digoyang.
-D. Semua benda diam mengeluarkan denting lonceng.
+- **A.** Lonceng kecil itu selalu berdenting.
+- **B.** Lonceng kecil itu senyap setiap kali digoyang.
+- **C.** Lonceng kecil itu berdenting saat digoyang.
+- **D.** Lonceng kecil itu berdenting walau diam.
 
-**Kunci: C.** Keterangan ketika digoyang mempertahankan keadaan yang menyertai bunyi sesuai pengamatan.
+**Kunci: C.** Bunyi hanya disebut pada saat digoyang; keadaan diam berbeda.
 
-## 57. Sedang
+## 57. Sedang — ID 25354
 
-Teks menyebut, “Bulu domba itu tebal dan keriting. Warnanya putih dengan sedikit debu di punggung.” Kalimat mana tidak sesuai bila ditambahkan?
+Catatan foto domba: bulu keriting, putih, sedikit debu di punggung. Editor menemukan satu kalimat yang mengubah ciri asli. Kalimat mana?
 
-A. Warna putih masih terlihat di sebagian besar tubuh.
-B. Bulu keriting menutupi tubuhnya.
-C. Sebagian bulu di punggung tampak berdebu.
-D. Seluruh bulunya hitam lurus.
+- **A.** Sebagian besar bulu tampak putih.
+- **B.** Di punggung tampak sedikit debu.
+- **C.** Bulu keriting tampak pada tubuhnya.
+- **D.** Bulunya lurus dan hitam.
 
-**Kunci: D.** Hitam lurus bertentangan dengan putih dan keriting, sedangkan rincian lain masih sejalan.
+**Kunci: D.** Hitam dan lurus berlawanan dengan warna dan bentuk bulu yang dicatat.
 
-## 58. Sedang
+## 58. Sedang — ID 25356
 
-Deskripsi pasar hendak menggunakan penglihatan dan pendengaran. Pasangan rincian mana paling tepat?
+Untuk menggambarkan suasana pasar dalam satu kalimat, Edo ingin menggabungkan sesuatu yang terlihat dan terdengar. Ia dapat menulis ...
 
-A. harga ditulis kemarin dan pasar dibuka sejak lama
-B. pembeli datang pagi dan penjual pulang sore
-C. jalan menuju pasar jauh dan waktu pulang sudah ditentukan
-D. sayur berjejer berwarna-warni dan suara tawar-menawar terdengar
+- **A.** Aroma buah matang bercampur bau rempah.
+- **B.** Warna tomat merah menonjol di samping bayam hijau.
+- **C.** Terdengar suara penjual dan derit roda gerobak.
+- **D.** Sayur berjejer berwarna-warni, sementara suara tawar-menawar terdengar.
 
-**Kunci: D.** Warna sayur terlihat, sedangkan suara tawar-menawar terdengar; kedua indra tercakup.
+**Kunci: D.** Warna dan susunan sayur terlihat; suara tawar-menawar terdengar.
 
-## 59. Sedang
+## 59. Sedang — ID 25358
 
 “Lemari itu berada dekat jendela. Di atasnya terdapat vas.” Agar kata di atasnya tidak meragukan, kalimat kedua sebaiknya menjadi ...
 
-A. Di dekatnya terdapat benda itu.
-B. Di atas lemari terdapat vas.
-C. Lemari itu ada di dekat benda tersebut.
-D. Vas itu berada di atasnya juga.
+- **A.** Di dekatnya terdapat benda itu.
+- **B.** Di atas lemari terdapat vas.
+- **C.** Lemari itu ada di dekat benda tersebut.
+- **D.** Vas itu berada di atasnya juga.
 
 **Kunci: B.** Menyebut lemari secara jelas menghilangkan kemungkinan rujukan ke jendela.
 
-## 60. Sedang
+## 60. Sedang — ID 25360
 
-Tio ingin menjelaskan bahwa peluitnya mudah dibawa. Rincian pendukung mana paling berguna?
+Nina hendak menjelaskan benda yang mudah dibawa dari satu kelas ke kelas lain. Rincian mana paling mendukung deskripsi peluitnya?
 
-A. Teman Tio suka mendengar bunyi peluit.
-B. Peluit itu kecil dan tergantung pada tali pendek.
-C. Peluit itu dibeli setelah pelajaran selesai.
-D. Pemilik toko menyimpan peluit dalam laci.
+- **A.** Bunyi peluit terdengar nyaring.
+- **B.** Peluit itu kecil dan tergantung pada tali pendek.
+- **C.** Peluit mempunyai warna kuning cerah.
+- **D.** Peluit terbuat dari bahan keras.
 
-**Kunci: B.** Ukuran kecil dan tali merupakan ciri yang berkaitan langsung dengan kemudahan membawa.
+**Kunci: B.** Ukuran kecil dan tali membantu benda dibawa, sedangkan bunyi/warna tidak menjelaskan kemudahan membawa.
 
-## 61. Sulit
+## 61. Sulit — ID 25362
 
-Tiga tas sama-sama merah. Tas A memiliki satu kantong depan tanpa ritsleting, tas B dua kantong samping, tas C satu kantong depan beritsleting. Pesan penitipan hanya boleh memakai satu kalimat dan harus menunjuk tas C. Pilihan mana paling tepat?
+Katalog memuat tiga tas merah: A berkantong depan tanpa ritsleting, B berkantong samping dengan ritsleting, C berkantong depan dengan ritsleting. Editor hanya punya ruang untuk satu frasa. Apa label yang menunjuk C saja?
 
-A. Ambil tas merah berkantong depan tanpa ritsleting.
-B. Ambil tas merah dengan dua kantong di samping.
-C. Ambil tas merah dengan satu kantong di bagian depan.
-D. Ambil tas merah dengan kantong depan beritsleting.
+- **A.** Kantong beritsleting
+- **B.** Kantong depan
+- **C.** Tas merah dengan kantong
+- **D.** Kantong depan beritsleting
 
-**Kunci: D.** Kantong depan dimiliki A dan C, tetapi ritsleting membedakan C. Dua kantong samping menunjuk B; tanpa ritsleting menunjuk A. Kunci menyertakan ciri pembeda yang tepat.
+**Kunci: D.** C dan A sama-sama berkantong depan; C dan B sama-sama memiliki ritsleting. Gabungan letak dan ritsleting membedakan C.
 
-## 62. Sulit
+## 62. Sulit — ID 25364
 
 Nara melihat bunga putih dari balik pagar. Ia mencatat lima kelopak dan tangkai pendek, tetapi tidak dapat mencium aromanya. Deskripsi mana paling setia pada bukti?
 
-A. Bunga putih itu berkelopak lima; panjang tangkainya belum diketahui.
-B. Bunga putih bertangkai pendek itu tidak beraroma.
-C. Bunga putih itu berkelopak lima dengan tangkai pendek; aromanya belum teramati.
-D. Bunga putih itu berkelopak lima dan bertangkai pendek; aromanya harum.
+- **A.** Bunga putih itu berkelopak lima; panjang tangkainya belum diketahui.
+- **B.** Bunga putih bertangkai pendek itu tidak beraroma.
+- **C.** Bunga putih itu berkelopak lima dengan tangkai pendek; aromanya belum teramati.
+- **D.** Bunga putih itu berkelopak lima dan bertangkai pendek; aromanya harum.
 
 **Kunci: C.** Warna, jumlah kelopak, dan tangkai sudah diamati; aroma belum. Kunci mempertahankan semua yang diketahui, sedangkan pilihan lain menebak aroma atau menghapus panjang tangkai yang sudah tercatat.
 
-## 63. Sulit
+## 63. Sulit — ID 25366
 
-Deskripsi papan permainan harus membuat pembaca membayangkan letak tiga benda. Boneka di tengah, kotak di kiri boneka, bola di kanan boneka. Semua arah memakai sudut pandang pembaca. Kalimat mana tepat dan lengkap?
 
-A. Kotak di kiri boneka, tetapi bola berada di antara keduanya.
-B. Kotak dan bola berada di sebelah kiri boneka.
-C. Boneka di tengah dengan bola di kiri dan kotak di kanan.
-D. Kotak di kiri boneka, bola di kanannya, dan boneka berada di tengah.
 
-**Kunci: D.** Urutan dari kiri ialah kotak, boneka, bola. Kunci menjaga posisi tengah dan kedua sisinya; pilihan lain mengubah benda di tengah atau menukar kiri-kanan.
+![Ilustrasi soal](gambar/revisi-indo3-deskripsi-063.png)
 
-## 64. Sulit
 
-Lani menulis, “Aku mengamati mangga hijau yang masih utuh dari luar. Dagingnya pasti manis dan bijinya kecil.” Ia belum membelah atau mencicipinya. Perbaikan paling tepat ialah ...
+Kartu ini akan dijelaskan dari kiri ke kanan dengan menyebutkan warna benda tengah. Kalimat mana cocok?
 
-A. pertahankan warna kulit yang terlihat dan hapus kepastian rasa serta ukuran biji
-B. pertahankan warna kulit serta ukuran biji, tetapi hapus rasa manis
-C. ganti rasa manis dengan rasa asam sambil mempertahankan ukuran biji
-D. pertahankan warna kulit dan perkiraan rasa, tetapi hapus ukuran biji
+- **A.** Bola, boneka berbaju hijau, lalu kotak.
+- **B.** Kotak, boneka berbaju merah, lalu bola.
+- **C.** Boneka berbaju hijau, kotak, lalu bola.
+- **D.** Kotak, boneka berbaju hijau, lalu bola.
 
-**Kunci: A.** Warna kulit terlihat, tetapi rasa dan ukuran biji belum diperiksa. Kunci menghapus kedua klaim yang belum didukung; pilihan lain masih mempertahankan setidaknya satu klaim itu atau menghapus bukti yang terlihat.
+**Kunci: D.** Urutan pada gambar adalah kotak di kiri, boneka hijau di tengah, bola di kanan.
 
-## 65. Sulit
+## 64. Sulit — ID 25368
 
-Dua paragraf tentang rumah akan digabung. Paragraf pertama menggambarkan depan rumah, paragraf kedua beralih ke kamar belakang tanpa penanda. Ruang tengah menghubungkan bagian depan dan kamar belakang. Pembaca perlu mengikuti perpindahan ruang, dan ciri tiap ruang harus dipertahankan. Penghubung mana paling membantu?
+Dua catatan tentang mangga utuh: “Kulitnya hijau berbintik.” dan “Dagingnya manis dengan biji kecil.” Penulis hanya melihat foto bagian luar. Apa yang dapat ia tulis sebagai hasil pengamatannya?
 
-A. Dari kamar belakang, kita kembali ke bagian depan melalui ruang tengah.
-B. Setelah melewati ruang tengah, di bagian belakang terdapat kamar kecil.
-C. Setelah melihat teras, perhatian tetap pada bagian depan rumah.
-D. Di bagian depan rumah, ruang tengah mengarah lagi ke teras.
+- **A.** Kulit mangga hijau berbintik; rasa dan ukuran biji belum diketahui.
+- **B.** Mangga hijau berbintik, dagingnya manis; bijinya belum diketahui.
+- **C.** Kulitnya hijau, ukuran bijinya kecil; rasa belum diketahui.
+- **D.** Mangga berbintik dengan biji kecil, tetapi warnanya belum diketahui.
 
-**Kunci: B.** Penulis bergerak dari bagian depan melalui ruang tengah menuju kamar belakang. Kunci menandai arah itu; pilihan lain kembali ke depan atau tetap membahas bagian depan, bukan memasuki kamar belakang.
+**Kunci: A.** Foto bagian luar menunjukkan warna dan bintik, bukan rasa atau ukuran biji.
 
-## 66. Sulit
+## 65. Sulit — ID 25370
 
-Teks menyatakan sebuah bangku kayu berwarna cokelat, berkaki empat, dan memiliki retakan pada ujung kiri dudukan. Untuk laporan kondisi, rincian kerusakan mana perlu dipertahankan dan apa yang dilakukan sebelum bangku dipakai?
+Paragraf pertama: “Teras rumah itu lebar dan berpilar putih.” Paragraf berikutnya harus mengantar pembaca melalui ruang tengah yang berkarpet biru ke kamar belakang yang berjendela bundar. Manakah penghubung paling padu?
 
-A. sebutkan retakan di ujung kiri dudukan tanpa meminta pemeriksaan sebelum dipakai
-B. jelaskan letak retakan secara pasti dan minta pemeriksaan orang dewasa
-C. sebutkan warna cokelat serta empat kaki sebagai pengganti catatan retakan
-D. minta pemeriksaan tetapi hilangkan bagian retak dari catatan kondisi
+- **A.** Dari kamar belakang, uraian beralih ke ruang tengah berkarpet biru, lalu teras.
+- **B.** Dari teras, uraian beralih ke ruang tengah berkarpet biru, kemudian kamar belakang berjendela bundar.
+- **C.** Di balik teras terdapat kamar berkarpet biru dan ruang tengah berjendela bundar.
+- **D.** Teras berpilar putih bersebelahan dengan kamar depan berjendela bundar.
 
-**Kunci: B.** Laporan harus mempertahankan letak retak di ujung kiri dudukan sekaligus meminta pemeriksaan sebelum dipakai. Tiga pilihan lain hanya memuat salah satu kebutuhan atau menggantinya dengan warna serta kaki bangku.
+**Kunci: B.** Urutan luar ke bagian tengah dan belakang serta letak karpet dan jendela sesuai catatan.
 
-## 67. Sulit
+## 66. Sulit — ID 25372
 
-Mira ingin menggambarkan boneka yang mudah dikenali temannya. Ada boneka berpita merah dan berbaju biru; yang lain berpita biru dan berbaju merah. Kalimat mana menunjuk boneka pertama tanpa tertukar?
+Dalam buku inventaris, tertulis “Bangku kayu cokelat berkaki empat; retak pada ujung kiri dudukan.” Kolom kondisi meminta lokasi kerusakan serta status pemeriksaan (belum diperiksa guru). Apa yang tepat dicatat?
 
-A. Boneka itu memakai baju merah dengan pita biru di kepala.
-B. Boneka itu memiliki pita merah dan baju yang warnanya belum disebut.
-C. Boneka itu memakai baju dan pita berwarna biru serta merah.
-D. Boneka itu memakai baju biru dengan pita merah di kepala.
+- **A.** Retak di ujung kiri dudukan; pemeriksaan selesai.
+- **B.** Retak di ujung kiri dudukan; menunggu pemeriksaan guru.
+- **C.** Retak pada kaki kiri; menunggu pemeriksaan guru.
+- **D.** Bangku cokelat berkaki empat; kondisi belum diketahui.
 
-**Kunci: D.** Boneka pertama berbaju biru dan berpita merah. Kunci memasangkan warna dengan bagian yang benar; menyebut dua warna tanpa bagian atau menghapus salah satu warna tidak cukup jelas membedakannya.
+**Kunci: B.** Lokasi retakan dan status belum diperiksa adalah dua informasi yang diminta; opsi lain menukar bagian atau status.
 
-## 68. Sulit
+## 67. Sulit — ID 25374
 
-Di awal paragraf, penulis memperkenalkan seekor kelinci putih. Kalimat berikutnya menyebut telinga panjang, mata merah muda, lalu “Roda sepedaku perlu dipompa.” Agar paragraf utuh dan tetap rinci, revisi mana paling tepat?
+Tiga boneka dipamerkan: nomor 1 berbaju biru berpita merah, nomor 2 berbaju biru berpita kuning, nomor 3 berbaju merah berpita merah. Jika label harus mengenalkan nomor 1 tanpa nomor, frasa apa yang cukup?
 
-A. ganti kalimat tentang sepeda dengan ciri tubuh kelinci yang benar-benar diamati
-B. ganti kelinci putih menjadi kelinci kecil tetapi pertahankan kalimat sepeda
-C. pindahkan kalimat sepeda sebelum rincian telinga tanpa mengubah isinya
-D. hapus rincian mata agar kalimat tentang roda mendapat tempat lebih banyak
+- **A.** Baju biru dengan pita.
+- **B.** Pita merah pada boneka berbaju.
+- **C.** Baju merah dengan pita merah.
+- **D.** Baju biru dengan pita merah.
 
-**Kunci: A.** Kalimat sepeda tidak menjelaskan kelinci. Menggantinya dengan ciri yang diamati menjaga kepaduan dan kerincian; memindahkan kalimat sepeda atau mengganti satu kata lain tidak mengatasi penyimpangan topik.
+**Kunci: D.** Baju biru saja dimiliki 1 dan 2, pita merah dimiliki 1 dan 3. Kedua ciri digabung untuk nomor 1.
 
-## 69. Sulit
+## 68. Sulit — ID 25376
+
+Nisa punya catatan foto kelinci: bulu putih, telinga panjang, mata merah muda, ekor pendek. Drafnya berisi tiga ciri pertama, lalu kalimat “Sepedaku ada di halaman.” Bagaimana agar paragraf tetap empat kalimat dan seluruhnya didukung catatan?
+
+- **A.** Ganti kalimat sepeda dengan “Ekornya pendek.”
+- **B.** Ganti kalimat sepeda dengan “Kelinci itu berlari cepat.”
+- **C.** Ganti kalimat mata dengan “Ekornya pendek” dan biarkan kalimat sepeda.
+- **D.** Ganti kalimat sepeda dengan “Kelinci itu sangat cerdas.”
+
+**Kunci: A.** Ciri ekor tercatat dan belum digunakan. Kecepatan dan kecerdasan tidak tercatat, sedangkan sepeda tidak relevan.
+
+## 69. Sulit — ID 25378
 
 Hana mengamati kain hitam di dalam ruangan redup. Di bawah cahaya cukup, ia melihat bahwa kain itu biru tua dan bercorak kecil. Apa penulisan akhir paling akurat?
 
-A. Kain itu tampak biru tua ketika redup dan hitam ketika terang.
-B. Kain itu biru tua dengan corak kecil, tampak hampir hitam saat cahaya redup.
-C. Kain itu hitam bercorak kecil ketika dilihat di bawah cahaya cukup.
-D. Kain itu biru tua tanpa corak dan tampak hitam ketika ruangan redup.
+- **A.** Kain itu tampak biru tua ketika redup dan hitam ketika terang.
+- **B.** Kain itu biru tua dengan corak kecil, tampak hampir hitam saat cahaya redup.
+- **C.** Kain itu hitam bercorak kecil ketika dilihat di bawah cahaya cukup.
+- **D.** Kain itu biru tua tanpa corak dan tampak hitam ketika ruangan redup.
 
 **Kunci: B.** Pengamatan dengan cahaya cukup memperlihatkan biru tua dan corak kecil. Kunci tetap menjelaskan kesan hampir hitam ketika redup, sedangkan pilihan lain menghapus corak atau membalik kondisi pencahayaan.
 
-## 70. Sulit
+## 70. Sulit — ID 25380
 
-Di kebun ada dua pohon berdaun lebar. Satu berbatang lurus dan berbuah bulat hijau; satu berbatang bercabang rendah dan tidak tampak buahnya. Catatan mana memuat ciri batang serta buah pohon pertama tanpa tertukar?
+Foto A memperlihatkan pohon berbatang lurus dengan buah bulat hijau. Foto B memperlihatkan pohon dengan cabang rendah, tanpa buah yang terlihat. Daun keduanya lebar. Kalimat perbandingan tanpa tambahan dugaan adalah ...
 
-A. batang lurus serta buah yang tidak tampak pada saat pengamatan
-B. batang lurus serta buah bulat hijau, bukan daun lebar saja
-C. daun lebar serta batang bercabang rendah, tanpa menyebut buahnya
-D. batang bercabang rendah serta buah bulat hijau yang terlihat
+- **A.** Kedua pohon berdaun lebar; A bercabang rendah dan B berbatang lurus.
+- **B.** Kedua pohon berdaun lebar; A berbatang lurus dan tampak berbuah, B bercabang rendah dan buahnya tidak tampak.
+- **C.** A berbatang lurus dan B bercabang rendah; keduanya pasti berbuah hijau.
+- **D.** Daun A lebih lebar daripada B; pohon B tidak pernah berbuah.
 
-**Kunci: B.** Pohon pertama berbatang lurus dengan buah bulat hijau yang terlihat. Kunci mempertahankan kedua ciri itu; pilihan lain mengambil batang atau keadaan buah dari pohon kedua.
+**Kunci: B.** Daun lebar adalah persamaan. Batang dan buah terlihat berbeda; keadaan buah yang belum tampak bukan bukti tidak pernah berbuah.
 
-## 71. Sulit
+## 71. Sulit — ID 25382
 
-Laporan menyebut, “Air sungai kecokelatan dan membawa daun. Karena itu semua ikan di dalamnya pasti mati.” Apa perbaikan yang mempertahankan seluruh ciri teramati tanpa menebak keadaan ikan?
+Draf laporan gambar sungai berbunyi “Airnya kecokelatan dan membawa daun; semua ikan di situ pasti mati.” Tidak ada ikan yang tampak pada gambar. Kalimat mana mempertahankan kedua ciri yang terlihat dan membatasi simpulannya?
 
-A. pertahankan warna air tetapi hapus daun bersama kepastian keadaan ikan
-B. ubah semua ikan pasti mati menjadi semua ikan tampaknya mati
-C. pertahankan daun dan kepastian keadaan ikan, tetapi hapus warna air
-D. pertahankan warna air dan daun, tetapi hapus kepastian keadaan semua ikan
+- **A.** Air kecokelatan; keadaan ikan belum diketahui.
+- **B.** Air membawa daun; semua ikan tampaknya mati.
+- **C.** Air sungai kecokelatan dan membawa daun karena semua ikan telah mati.
+- **D.** Air sungai kecokelatan dan membawa daun; keadaan ikan belum diketahui.
 
-**Kunci: D.** Warna air dan daun merupakan dua ciri yang teramati; keadaan semua ikan belum diketahui. Kunci mempertahankan keduanya tanpa simpulan tentang ikan, sedangkan pilihan lain menghapus bukti atau tetap menggeneralisasi.
+**Kunci: D.** Warna dan daun tampak; tidak ada bukti keadaan ikan. Opsi kedua menghilangkan daun, lainnya tetap mengarang simpulan.
 
-## 72. Sulit
+## 72. Sulit — ID 25384
 
-Sari hendak menulis paragraf tentang ruang UKS. Catatannya: tempat tidur di kiri pintu, lemari obat di kanan, jendela di atas tempat tidur. Tulisan harus diawali pengenalan ruang, lalu bergerak dari sisi kiri pintu ke kanan. Urutan mana sesuai?
+Catatan untuk gambar ruang baca: dari sudut pandang pembaca, karpet di kiri, rak rendah di kanan, poster tepat di atas karpet. Teks harus memperkenalkan ruang, lalu menguraikan sisi kiri sebelum kanan. Susunan mana memenuhi semua catatan?
 
-A. perkenalkan ruang, jelaskan tempat tidur di kanan lalu lemari di kiri
-B. perkenalkan ruang, jelaskan lemari di kanan dahulu, lalu tempat tidur beserta jendela
-C. perkenalkan ruang, jelaskan jendela di atas lemari lalu tempat tidur di kiri
-D. perkenalkan ruang, jelaskan tempat tidur di kiri pintu beserta jendelanya, lalu lemari di kanan
+- **A.** Ruang baca → rak rendah di kanan → karpet kiri dan poster di atasnya.
+- **B.** Ruang baca → karpet kiri → rak kanan dengan poster di atas rak.
+- **C.** Karpet kiri dan poster di atasnya → ruang baca → rak rendah di kanan.
+- **D.** Ruang baca → karpet kiri dan poster di atasnya → rak rendah di kanan.
 
-**Kunci: D.** Syarat urutan ialah pengenalan ruang, sisi kiri, lalu kanan. Tempat tidur dan jendela berada di sisi kiri, lemari di kanan; kunci menjaga arah pengamatan dan seluruh hubungan letak.
+**Kunci: D.** Pengenalan pertama, karpet dan posternya di sisi kiri kedua, rak kanan ketiga.
 
-## 73. Sulit
+## 73. Sulit — ID 25386
 
-Catatan tentang meja menunjukkan delapan kursi dibagi sama banyak pada kedua sisi panjangnya. Deskripsi ukuran tidak boleh sekadar mengulang kata besar. Kalimat mana mempertahankan jumlah dan pembagian itu?
+Editor ingin menjelaskan ukuran meja pamer tanpa menggunakan kata “besar”. Di setiap sisi panjang berjajar empat kursi, tidak ada kursi di ujung. Kalimat mana mengungkapkan ukuran dengan acuan kursi tanpa salah menghitung?
 
-A. Meja itu cukup untuk delapan kursi yang semuanya berada pada satu sisi.
-B. Meja itu cukup untuk empat kursi di tiap sisi panjangnya.
-C. Meja itu cukup untuk delapan kursi pada masing-masing sisi panjang.
-D. Meja itu cukup untuk empat kursi seluruhnya, dua pada tiap sisi panjang.
+- **A.** Meja itu cukup untuk empat kursi, dua di setiap sisi panjang.
+- **B.** Meja itu cukup untuk delapan kursi, empat di setiap sisi panjang.
+- **C.** Meja itu cukup untuk delapan kursi di setiap sisi panjang.
+- **D.** Meja itu cukup untuk delapan kursi, dua di setiap sisi dan empat di ujung.
 
-**Kunci: B.** Delapan kursi terbagi rata pada dua sisi panjang berarti empat di tiap sisi. Pilihan lain mengubah total menjadi empat atau enam belas, atau menempatkan semua kursi pada satu sisi.
+**Kunci: B.** Empat ditambah empat menghasilkan delapan kursi dan tidak ada kursi di ujung.
 
-## 74. Sulit
+## 74. Sulit — ID 25388
 
-Perpustakaan sekolah memiliki karpet hijau, rak rendah, dan papan larangan makan. Penulis hanya akan memakai ciri yang tercatat tanpa menukar letak, ukuran rak, atau isi papan. Kalimat mana paling tepat?
+Dalam sketsa perpustakaan, karpet hijau tampak di lantai, rak rendah berjajar, papan berbunyi “Dilarang makan”. Editor ingin frasa yang cocok dengan ketiganya tanpa mengarang susunan lain. Pilih frasa itu.
 
-A. Karpet hijau menutup dinding, sementara rak rendah berada di bawahnya.
-B. Karpet hijau menutup lantai dan rak tinggi berdiri dekat papan larangan makan.
-C. Karpet hijau menutup lantai; di ruangan terdapat rak rendah serta papan larangan makan.
-D. Karpet hijau dan rak rendah ada di ruangan dengan papan izin makan.
+- **A.** Karpet hijau di lantai di bawah rak yang tinggi, serta papan larangan makan.
+- **B.** Rak rendah dan papan izin makan di atas karpet hijau.
+- **C.** Karpet hijau di lantai, rak rendah, dan papan larangan makan.
+- **D.** Karpet hijau di dinding, rak rendah, dan papan larangan makan.
 
-**Kunci: C.** Catatan menyebut karpet hijau, rak rendah, dan papan larangan makan. Kunci mempertahankan ketiganya; pilihan lain menukar rak rendah menjadi tinggi, karpet lantai menjadi dinding, atau larangan menjadi izin.
+**Kunci: C.** Ciri warna dan tempat karpet, tinggi rak serta isi papan harus tetap sesuai.
 
-## 75. Sulit
+## 75. Sulit — ID 25390
 
-Seorang anak mendeskripsikan temannya dengan tinggi badan, warna rambut, dan cara membawa tas. Ia hendak menambahkan “paling malas di kelas” karena temannya pernah terlambat. Pilihan penyuntingan yang tepat ialah ...
+Draf profil tokoh fiksi: “Raka datang setelah bel pada hari Senin. Tasnya merah. Ia anak paling malas di kelas.” Penulis ingin mempertahankan dua fakta dan menghilangkan penilaian yang tidak berdasar. Mana hasil revisinya?
 
-A. tulis bahwa satu keterlambatan menunjukkan ia kurang rajin daripada semua teman
-B. ganti paling malas dengan sering terlambat meskipun baru melihat satu kejadian
-C. hapus penilaian paling malas dan gunakan perilaku yang benar-benar diamati jika relevan
-D. ganti paling malas dengan selalu terlambat tanpa memeriksa kejadian lain
+- **A.** Raka membawa tas merah dan sering terlambat setiap Senin.
+- **B.** Raka datang setelah bel pada hari Senin karena ia malas.
+- **C.** Raka membawa tas merah dan datang setelah bel pada hari Senin.
+- **D.** Raka membawa tas merah dan paling tidak rajin di kelas.
 
-**Kunci: C.** Satu keterlambatan tidak membuktikan kebiasaan sering atau selalu, terlebih perbandingan dengan semua teman. Kunci memakai perilaku yang benar-benar diamati dan menghindari penilaian sifat yang melampaui bukti.
+**Kunci: C.** Satu peristiwa tidak menunjukkan kebiasaan atau sifat. Waktu datang dan warna tas adalah fakta draf.
 
-## 76. Sulit
+## 76. Sulit — ID 25392
 
-Dua kotak biru sama besar berada di rak. Kotak A bertutup kuning dengan pegangan hitam; kotak B bertutup hitam dengan pegangan kuning. Apa pesan pengambilan paling jelas untuk kotak B?
+Di kartu benda terdapat tiga kotak biru. A bertutup kuning bergagang hitam, B bertutup hitam bergagang kuning, C bertutup hitam bergagang putih. Dimas menghapus huruf B dari labelnya. Frasa mana yang tetap menunjuk kotak B saja?
 
-A. Ambil kotak biru bertutup hitam dan berpegangan kuning.
-B. Ambil kotak biru bertutup hitam dengan pegangan yang belum diketahui warnanya.
-C. Ambil kotak biru yang mempunyai bagian hitam dan kuning.
-D. Ambil kotak biru bertutup kuning dengan pegangan hitam.
+- **A.** Kotak bertutup hitam dan bergagang kuning.
+- **B.** Kotak biru bertutup hitam.
+- **C.** Kotak dengan warna hitam dan kuning.
+- **D.** Kotak bertutup kuning dan bergagang hitam.
 
-**Kunci: A.** Kotak B bertutup hitam dan berpegangan kuning. Kunci mempertahankan kedua hubungan; menukar warna menunjuk A, sedangkan dua pilihan lainnya kurang menjelaskan bagian yang membedakan kotak.
+**Kunci: A.** Tutup hitam dimiliki B dan C, warna hitam-kuning dimiliki A dan B. Gabungan posisi kedua warna memastikan B.
 
-## 77. Sulit
+## 77. Sulit — ID 25394
 
-Deskripsi hutan kecil memakai tiga kalimat: “Cahaya menembus sela daun. Tanah lembap tercium setelah hujan. Suara serangga terdengar dari semak.” Apa tambahan paling sesuai untuk memperkaya indra yang belum disebut tanpa mengarang rasa?
+Kalimat pembuka: “Cahaya menyelinap di sela daun, aroma tanah basah tercium, dan serangga bersuara dari semak.” Penulis masih ingin menambah kesan peraba tanpa mengubah tempat. Kalimat mana memperkaya deskripsi?
 
-A. Daun lebar tampak berkilau saat mendapat cahaya.
-B. Aroma tanah basah semakin jelas setelah hujan.
-C. Kulit terasa sejuk ketika angin melewati jalan setapak.
-D. Dari semak terdengar gemerisik daun yang digerakkan angin.
+- **A.** Daun lebar tampak berkilau terkena cahaya.
+- **B.** Aroma tanah semakin kuat setelah hujan.
+- **C.** Angin sejuk menyentuh kulit di jalan setapak.
+- **D.** Daun bergemerisik ketika angin lewat.
 
-**Kunci: C.** Teks sudah memakai penglihatan, penciuman, dan pendengaran. Kesan sejuk pada kulit menambah peraba; tiga pilihan lain kembali memakai bunyi, tampilan, atau aroma yang sudah ada.
+**Kunci: C.** Kesejukan pada kulit memperkenalkan kesan peraba; lainnya mengulang indra yang sudah digunakan.
 
-## 78. Sulit
+## 78. Sulit — ID 25396
 
-Teks tentang taman menyebut kolam di tengah dan bangku di sisi barat kolam. Ringkasan seorang anak mengatakan bangku berada di tengah kolam. Perbaikan mana mempertahankan kedua hubungan lokasi?
+Gambar taman memperlihatkan kolam di tengah, bangku di barat kolam dan pohon di timur kolam. Ringkasan “Bangku di tengah kolam, pohon di barat” salah. Perbaikan mana memulihkan ketiga hubungan?
 
-A. Kolam berada di tengah taman, sedangkan bangku di sisi baratnya.
-B. Kolam di tengah taman, dengan bangku berada di sisi timurnya.
-C. Kolam berada di sisi barat bangku yang terletak di tengah taman.
-D. Bangku berada di tengah kolam, sedangkan taman di sisi barat.
+- **A.** Kolam di tengah taman, bangku di baratnya, pohon di timurnya.
+- **B.** Bangku di tengah taman, kolam di baratnya, pohon di timurnya.
+- **C.** Kolam di tengah taman, pohon di baratnya, bangku di timurnya.
+- **D.** Kolam di tengah taman, bangku dan pohon sama-sama di sebelah baratnya.
 
-**Kunci: A.** Kolam berada di tengah taman dan bangku di sebelah barat kolam. Kunci menjaga dua acuan tempat itu; pilihan lain membalik acuan, menempatkan bangku di air, atau mengganti barat menjadi timur.
+**Kunci: A.** Acuan utama adalah kolam di tengah; bangku barat, pohon timur.
 
-## 79. Sulit
+## 79. Sulit — ID 25398
 
-Rima hendak mendeskripsikan suara dua alat musik. Ia mencatat alat pertama berbunyi pendek nyaring, alat kedua berdengung lebih lama. Kesimpulan deskriptif paling tepat ialah ...
+Rima mencatat bunyi alat A: denting tinggi, cepat hilang. Bunyi alat B: dengung rendah, terdengar lebih lama. Deskripsi perbandingan mana menjaga kedua perbedaan?
 
-A. kedua bunyi sama-sama pendek, hanya jenis alatnya yang berbeda
-B. alat pertama berdengung lama dan alat kedua berbunyi pendek nyaring
-C. kedua bunyi berbeda pada kerasnya suara, tetapi lamanya sama
-D. kedua bunyi berbeda pada lama terdengar dan kesannya
+- **A.** Denting A lebih tinggi dan lebih lama daripada dengung B.
+- **B.** Denting A lebih rendah dan lebih singkat daripada dengung B.
+- **C.** Denting A lebih rendah dan lebih lama daripada dengung B.
+- **D.** Denting A lebih tinggi dan lebih singkat daripada dengung B.
 
-**Kunci: D.** Catatan membedakan bunyi pendek nyaring dari dengung yang lebih lama. Kunci merangkum lama dan kesan bunyi; pilihan lain menganggap lama sama atau menukar ciri alat pertama dan kedua.
+**Kunci: D.** Tinggi-rendah dan lama bunyi adalah dua perbandingan yang harus dipertahankan.
 
-## 80. Sulit
+## 80. Sulit — ID 25400
 
-Kiki hanya memiliki ruang untuk dua kalimat tentang sepatu temannya yang tertukar. Ada tiga pasang sepatu hitam, tetapi milik teman itu bertali putih dan bersol merah. Catatan harus mempertahankan kedua warna pembeda yang sudah diketahui. Informasi apa yang dipilih?
+Tiga gambar sepatu hitam memiliki tali dan sol berbeda. Gambar A bertali putih bersol merah; B bertali putih bersol biru; C bertali hitam bersol merah. Judul gambar A hanya boleh memakai dua ciri selain jenis benda. Judul mana cukup membedakan A?
 
-A. warna tali putih saja sambil menghapus ciri sol merah yang dicatat
-B. warna tali merah serta sol putih sebagai pembeda dari pasangan lain
-C. warna hitam dan jenis sepatu tanpa mencatat warna tali serta sol
-D. warna tali dan sol sebagai pembeda, disertai jenis bendanya
+- **A.** Sepatu hitam bertali putih
+- **B.** Sepatu hitam bersol merah
+- **C.** Sepatu bertali hitam bersol merah
+- **D.** Sepatu bertali putih bersol merah
 
-**Kunci: D.** Kedua warna pembeda yang dicatat ialah tali putih dan sol merah. Kunci menjaga keduanya beserta jenis bendanya; pilihan lain memakai warna bersama, menukar dua warna, atau menghapus salah satu ciri.
+**Kunci: D.** Putih saja juga ada pada B, merah saja juga ada pada C, semua hitam. Gabungan tali putih dan sol merah unik pada A.
 
-## 81. Sulit
+## 81. Sulit — ID 25402
 
-Penulis mencatat, “Bunga itu harum. Warnanya merah. Kue di meja berwarna merah juga. Kelopaknya melengkung.” Jika topiknya bentuk dan aroma bunga, langkah perbaikan terbaik ialah ...
+“Bunga itu harum. Warnanya merah. Kue di meja juga merah. Kelopaknya melengkung.” Editor harus menjaga aroma, warna dan bentuk bunga, serta menghilangkan rujukan kabur. Manakah hasil akhir yang memenuhi semuanya?
 
-A. hapus kalimat tentang kue lalu hubungkan rincian kelopak dengan bunga
-B. hapus uraian kelopak lalu sambungkan warna kue dengan warna bunga
-C. perjelas rujukan kelopaknya menjadi kelopak bunga tanpa menghapus uraian kue
-D. pindahkan kalimat kue ke awal tetapi pertahankan semua isinya dalam paragraf bunga
+- **A.** Bunganya merah dan harum, dengan kelopak yang melengkung.
+- **B.** Bunga itu merah; kue di meja juga merah dan kelopaknya melengkung.
+- **C.** Bunganya harum dengan kelopak melengkung.
+- **D.** Kue merah tampak di samping bunga yang harum.
 
-**Kunci: A.** Teks perlu tetap tentang bunga. Menghapus kalimat kue dan memperjelas rujukan kelopak menyelesaikan penyimpangan serta rujukan; memindahkan kue atau hanya memperbaiki satu kata masih menyisakan bagian tidak relevan.
+**Kunci: A.** Opsi benar menyatukan ketiga ciri bunga dan menghapus kalimat kue, sekaligus menjelaskan kelopak milik bunga.
 
-## 82. Sulit
+## 82. Sulit — ID 25404
 
-Raka memegang dua batu yang sudah dipastikan aman oleh guru. Batu A rata dan licin, batu B berbintik kasar. Keduanya sama-sama kelabu. Untuk menjelaskan perbedaan tanpa menukar cirinya, ia menulis ...
+Pada kartu bahan ada dua batu kelabu: A tampak rata dan licin menurut catatan guru, B berbintik kasar. Kalimat mana menuliskan persamaan warna sekaligus perbedaan teksturnya?
 
-A. Keduanya kelabu, sedangkan perbedaan teksturnya tidak diterangkan.
-B. Keduanya kelabu, tetapi A licin sedangkan B kasar berbintik.
-C. A licin dan B kasar berbintik, tetapi warna keduanya belum teramati.
-D. Keduanya kelabu, tetapi A kasar berbintik sedangkan B licin.
+- **A.** Keduanya kelabu; A berbintik kasar, B rata dan licin.
+- **B.** Keduanya kelabu; A rata dan licin, B berbintik kasar.
+- **C.** A rata dan licin, B berbintik kasar; warna batu tidak diketahui.
+- **D.** Keduanya kelabu dan rata, hanya B tampak sedikit lebih gelap.
 
-**Kunci: B.** A licin, B kasar berbintik, dan keduanya kelabu. Kunci mempertahankan ketiga hubungan; pilihan lain menukar tekstur, menghapus warna yang diketahui, atau tidak menyampaikan perbedaannya.
+**Kunci: B.** Catatan memberi warna bersama dan membedakan tekstur A dan B. Tidak ada bukti B lebih gelap.
 
-## 83. Sulit
+## 83. Sulit — ID 25406
 
-Sebuah paragraf menggambarkan air terjun dari kejauhan: aliran putih, kabut tipis, dan gemuruh terdengar. Penulis belum mendekatinya. Penutup perlu mempertahankan unsur visual dan bunyi yang diamati dari jauh. Kalimat mana memenuhi keduanya?
+Dari tempat pengamatan, penulis melihat aliran putih dan kabut tipis pada air terjun serta mendengar gemuruh. Ia ingin penutup yang memadukan tampilan dan bunyi tanpa menyatakan pernah mendekat. Pilihan terbaik adalah ...
 
-A. Dari tempat berdiri, aliran dan gemuruhnya tampak serta terdengar jelas.
-B. Aliran putih tampak dari jauh dan batu di bawahnya terasa licin.
-C. Gemuruh air terjun terdengar dari tempat berdirinya penulis.
-D. Dari kejauhan, alirannya putih dan kabut tipis tampak di dekatnya.
+- **A.** Dari kejauhan, aliran putih berkabut tipis tampak jelas dan gemuruhnya terdengar.
+- **B.** Dari kejauhan, aliran putih tampak dan batu di bawahnya terasa licin.
+- **C.** Gemuruh terdengar jelas, meskipun bentuk aliran tidak tampak.
+- **D.** Aliran putih dan kabut tipis menonjol dari kejauhan.
 
-**Kunci: A.** Penutup harus memuat unsur visual dan bunyi dari jauh. Kunci mencakup aliran yang tampak serta gemuruh yang terdengar; dua pilihan hanya satu indra, sedangkan pilihan lain menambah sentuhan yang tidak dilakukan.
+**Kunci: A.** Penutup pertama mencakup visual dan bunyi, konsisten dengan jarak; lainnya menambah sentuhan atau menghilangkan salah satu indra.
 
-## 84. Sulit
+## 84. Sulit — ID 25408
 
-Mira menulis tentang lemari: “Di atas meja dekat lemari ada vas. Di atasnya tersimpan kotak kecil.” Ia ingin menyatakan kotak berada di atas lemari, bukan vas atau meja. Revisi mana paling jelas?
+Draf katalog: “Di atas meja dekat lemari ada vas. Di atasnya ada kotak kecil.” Catatan asli menyatakan vas di meja dan kotak di atas lemari. Revisi mana membuat kedua tempat jelas?
 
-A. Kotak kecil tersimpan di atasnya di dekat vas.
-B. Kotak kecil tersimpan di atas vas yang ada di meja.
-C. Kotak kecil tersimpan di atas meja dekat lemari.
-D. Kotak kecil tersimpan di atas lemari.
+- **A.** Vas dan kotak kecil berada di atas meja dekat lemari.
+- **B.** Vas berada di atas lemari, sedangkan kotak kecil di atas meja.
+- **C.** Kotaknya ada di atasnya, dekat vas dan meja.
+- **D.** Vas berada di atas meja dekat lemari, sedangkan kotak kecil di atas lemari.
 
-**Kunci: D.** Maksud penulis ialah kotak berada di atas lemari. Nama lemari perlu disebut langsung; meja dan vas menjadi tempat yang salah, sementara kata di atasnya tetap menyisakan rujukan kabur.
+**Kunci: D.** Menyebut meja sebagai tempat vas dan lemari sebagai tempat kotak menghapus rujukan kabur tanpa menukar benda.
 
-## 85. Sulit
+## 85. Sulit — ID 25410
 
-Bentuk gerbang terdiri atas dua tiang tegak dan lengkung di atasnya. Hiasan daun dipasang pada lengkung, sedangkan nama sekolah berada di antara tiang. Kalimat mana merangkum susunan tanpa mengubah letak?
+Gambar hiasan kertas terdiri atas dua tiang, lengkung penghubung di atas, motif daun pada lengkung, dan tulisan di antara tiang. Mana catatan yang memungkinkan ilustrator menggambar susunan tepat?
 
-A. Lengkung menghubungkan dua tiang, dengan daun pada tiang dan nama di antaranya.
-B. Dua tiang tegak dihubungkan lengkung, dengan daun di bawah nama pada dasar tiang.
-C. Lengkung berhias daun menghubungkan dua tiang, dengan nama sekolah di antara tiang.
-D. Lengkung berhias daun menghubungkan dua tiang, dengan nama di atas lengkung.
+- **A.** Lengkung menghubungkan dua tiang; daun ada pada tiang dan tulisan di antaranya.
+- **B.** Dua tiang tegak dihubungkan lengkung; daun dan tulisan berada di dasar tiang.
+- **C.** Lengkung bermotif daun menghubungkan puncak dua tiang; tulisan berada di antara tiang.
+- **D.** Lengkung bermotif daun menghubungkan puncak dua tiang; tulisan di atas lengkung.
 
-**Kunci: C.** Dua tiang dihubungkan lengkung; daun berada pada lengkung dan nama di antara tiang. Kunci menjaga semua letak itu. Pilihan lain memindahkan hiasan atau nama ke bagian yang berbeda.
+**Kunci: C.** Lengkung di puncak, motif daun pada lengkung, dan tulisan di antara tiang adalah tiga hubungan posisi.
 
-## 86. Sulit
+## 86. Sulit — ID 25412
 
 Warna ikan terlihat lebih gelap ketika ia masuk bagian kolam yang teduh. Penulis tidak mempunyai bukti ikan berganti warna tubuh. Apa deskripsi paling hati-hati?
 
-A. Ikan tampak lebih gelap di bagian kolam yang mendapat cahaya terang.
-B. Ikan tampak gelap di tempat teduh sehingga warna aslinya pasti hitam.
-C. Ikan tampak lebih gelap di bagian kolam yang teduh.
-D. Warna tubuh ikan berubah menjadi lebih gelap setiap masuk tempat teduh.
+- **A.** Ikan tampak lebih gelap di bagian kolam yang mendapat cahaya terang.
+- **B.** Ikan tampak gelap di tempat teduh sehingga warna aslinya pasti hitam.
+- **C.** Ikan tampak lebih gelap di bagian kolam yang teduh.
+- **D.** Warna tubuh ikan berubah menjadi lebih gelap setiap masuk tempat teduh.
 
 **Kunci: C.** Yang diamati ialah tampilan lebih gelap ketika teduh. Kata tampak membatasi deskripsi pada pengamatan, sedangkan pilihan lain menegaskan perubahan warna tubuh, membalik cahaya, atau memastikan warna asli yang belum diketahui.
 
-## 87. Sulit
+## 87. Sulit — ID 25414
 
-Teks tentang taman berbunyi, “Jalan setapak berkelok menuju kolam. Dua bangku menghadap air. Lampu kecil terpasang di sepanjang jalan.” Penutup perlu menghubungkan jalan berlampu, kolam, dan arah bangku. Kalimat mana paling lengkap?
+Di taman mini pada gambar, jalan setapak berlampu menuju kolam, dua bangku menghadap air, pohon rindang di belakang bangku. Satu kalimat ringkasan harus menyebutkan semua hubungan itu. Mana hasilnya?
 
-A. Jalan setapak berlampu menuju kolam yang dihadapi dua bangku.
-B. Jalan setapak yang berkelok membawa pengunjung menuju kolam.
-C. Lampu kecil terpasang berderet sepanjang jalan setapak yang berkelok.
-D. Dua bangku di taman ditempatkan dengan arah menghadap air kolam.
+- **A.** Jalan berlampu menuju kolam; dua bangku menghadap air dan pohon rindang berada di belakang bangku.
+- **B.** Jalan berlampu menuju kolam; dua bangku membelakangi air dengan pohon di belakangnya.
+- **C.** Jalan berlampu menuju bangku; kolam dan pohon berada di belakang bangku.
+- **D.** Jalan menuju kolam; dua bangku menghadap air dan lampu berada di belakangnya.
 
-**Kunci: A.** Kunci menghubungkan jalan beserta lampunya, kolam sebagai tujuan, dan dua bangku yang menghadap air. Tiga pilihan lain benar sebagai rincian, tetapi masing-masing belum mencakup seluruh hubungan yang diminta.
+**Kunci: A.** Tujuan jalan, arah bangku dan posisi pohon dipertahankan, demikian pula lampu sepanjang jalan.
 
-## 88. Sulit
+## 88. Sulit — ID 25416
 
-Ayah menjelaskan lemari baru panjangnya dua meter. Adik belum dapat membayangkan ukuran itu. Penulis ingin memberi perbandingan tanpa mengubah ukuran yang sudah diukur. Mana yang paling tepat?
+Untuk menunjukkan panjang lemari gambar sebesar dua meter, editor ingin menuliskannya memakai acuan yang tepat. Ia mempunyai pita ukuran 1 meter dan penggaris 50 cm. Perbandingan mana setara dan memakai kedua acuan?
 
-A. Tulis dua meter, lalu bandingkan dengan satu penggaris satu meter.
-B. Tulis dua meter, lalu bandingkan dengan empat penggaris satu meter berujung.
-C. Tulis dua meter, lalu bandingkan dengan dua penggaris setengah meter berujung.
-D. Tulis dua meter, lalu bandingkan dengan dua penggaris satu meter yang disusun berujung.
+- **A.** Dua pita satu meter dan satu penggaris 50 cm yang disusun ujung ke ujung.
+- **B.** Satu pita satu meter dan satu penggaris 50 cm yang disusun ujung ke ujung.
+- **C.** Dua pita satu meter dan dua penggaris 50 cm yang disusun ujung ke ujung.
+- **D.** Satu pita satu meter dan dua penggaris 50 cm yang disusun ujung ke ujung.
 
-**Kunci: D.** Dua penggaris satu meter yang disusun berujung berjumlah dua meter. Pilihan lain masing-masing menggambarkan satu meter, satu meter, atau empat meter, sehingga mengubah ukuran yang harus dipertahankan.
+**Kunci: D.** 100 + 50 + 50 = 200 cm, setara dua meter; tiga pilihan lain 250, 150, dan 300 cm.
 
-## 89. Sulit
+## 89. Sulit — ID 25418
 
-Paragraf mendeskripsikan rumah dari gerbang ke teras lalu ruang tamu. Satu kalimat tentang atap terselip di antara rincian sofa dan lemari ruang tamu. Penulis harus mengikuti arah dari luar ke dalam tanpa kembali ke luar. Agar alur pengamatan runtut, apa yang paling tepat?
+Rangkaian uraian gambar rumah: (1) pagar putih di depan, (2) teras bertiang, (3) sofa di ruang tamu, (4) atap merah terlihat dari halaman, (5) lemari di samping sofa. Editor ingin urutan dari luar, atap bersama uraian pagar sebelum mencapai teras, lalu ruang tamu tanpa kembali ke luar. Susunan mana tepat?
 
-A. pindahkan kalimat atap ke akhir sesudah rincian lemari tanpa kembali ke luar
-B. pindahkan kalimat atap ke bagian gambaran luar sebelum masuk ruang tamu
-C. pindahkan gerbang ke antara rincian sofa dan lemari agar atap lebih dekat
-D. pertahankan kalimat atap di tengah uraian sofa tanpa menandai perpindahan
+- **A.** 1–2–3–4–5
+- **B.** 1–4–2–3–5
+- **C.** 1–2–4–3–5
+- **D.** 4–3–1–2–5
 
-**Kunci: B.** Arah yang disyaratkan bergerak dari luar ke dalam tanpa kembali. Atap perlu berada pada bagian luar sebelum ruang tamu; tiga pilihan lain masih menyisipkan unsur luar setelah masuk atau memutus urutannya.
+**Kunci: B.** Atap dan pagar mendahului teras; sofa serta lemari barulah di ruang tamu. Urutan 1–4–2–3–5 memenuhi semua syarat.
 
-## 90. Sulit
+## 90. Sulit — ID 25420
 
 Fani mencatat bangku A dan B sama-sama dari kayu. A memiliki sandaran, B tidak; B lebih panjang daripada A. Deskripsi perbandingan mana tepat tanpa menyimpulkan kenyamanan pemakai?
 
-A. Bangku A bersandaran dan lebih panjang daripada B; keduanya kayu.
-B. Bangku A dan B dari kayu serta sama panjang, tetapi A saja yang bersandaran.
-C. Bangku A bersandaran, sedangkan B lebih panjang dan tanpa sandaran; keduanya kayu.
-D. Bangku B bersandaran dan lebih panjang daripada A; keduanya kayu.
+- **A.** Bangku A bersandaran dan lebih panjang daripada B; keduanya kayu.
+- **B.** Bangku A dan B dari kayu serta sama panjang, tetapi A saja yang bersandaran.
+- **C.** Bangku A bersandaran, sedangkan B lebih panjang dan tanpa sandaran; keduanya kayu.
+- **D.** Bangku B bersandaran dan lebih panjang daripada A; keduanya kayu.
 
 **Kunci: C.** A mempunyai sandaran, B tidak dan lebih panjang; keduanya kayu. Kunci mempertahankan persamaan serta perbedaan itu, sedangkan pilihan lain menukar panjang, sandaran, atau menyamakan panjang yang berbeda.
 
-## 91. Sulit
+## 91. Sulit — ID 25422
 
-Suara lonceng terdengar lirih dari kelas yang pintunya tertutup. Setelah pintu dibuka, bunyinya lebih jelas. Kalimat mana mempertahankan perubahan kejelasan bunyi dan keadaan pintu tanpa menebak perubahan alat?
+Dalam cerita, bunyi lonceng disertai catatan: pintu kelas tertutup → terdengar lirih; pintu terbuka → terdengar lebih jelas. Anak tidak mengetahui alatnya diganti atau tidak. Ringkasan mana menjaga perubahan suara tanpa sebab yang belum terbukti?
 
-A. Lonceng terdengar lebih jelas, tetapi perubahan keadaan pintu tidak disebutkan.
-B. Bunyi lonceng terdengar lebih jelas setelah pintu kelas dibuka.
-C. Lonceng terdengar jelas saat pintu tertutup dan lirih setelah dibuka.
-D. Bunyi lonceng terdengar jelas setelah pintu dibuka karena alatnya pasti diganti.
+- **A.** Denting terdengar jelas saat pintu tertutup, lalu lirih setelah dibuka.
+- **B.** Denting terdengar lebih jelas setelah pintu dibuka.
+- **C.** Denting lebih jelas setelah lonceng diganti saat pintu terbuka.
+- **D.** Denting terdengar lebih jelas tanpa perubahan keadaan pintu.
 
-**Kunci: B.** Bunyi lebih jelas sesudah pintu dibuka. Kunci memuat perubahan bunyi dan kondisi pintu tanpa menebak alat diganti; pilihan lain membalik urutan, menambah dugaan alat, atau menghilangkan keadaan pintu.
+**Kunci: B.** Catatan menyatakan urutan tertutup lalu terbuka dan perubahan kejelasan, bukan penggantian alat.
 
-## 92. Sulit
+## 92. Sulit — ID 25424
 
-Ciri yang diperlukan untuk mencari buku hilang ialah sampul hijau, judul “Kebun Kecil”, dan sudut kanan atas yang terlipat. Dua buku lain juga bersampul hijau. Pesan mana paling dapat ditindaklanjuti?
+Ada empat kartu buku: hijau “Kebun Kecil” terlipat kanan atas; hijau “Kebun Kecil” terlipat kiri atas; merah “Kebun Kecil” terlipat kanan atas; hijau “Kebun Besar” terlipat kanan atas. Kalimat mana cukup untuk mengidentifikasi kartu pertama saja?
 
-A. Carilah buku hijau berjudul “Kebun Kecil” dengan lipatan di sudut kiri atas.
-B. Carilah buku hijau berjudul “Kebun Besar” dengan lipatan di sudut kanan atas.
-C. Carilah buku hijau berjudul “Kebun Kecil” dengan lipatan di sudut kanan atas.
-D. Carilah buku hijau dengan lipatan di sudut kanan atas tanpa memperhatikan judul.
+- **A.** Buku hijau berjudul “Kebun Kecil” dengan lipatan.
+- **B.** Buku berjudul “Kebun Kecil” terlipat kanan atas.
+- **C.** Buku hijau berjudul “Kebun Kecil” dengan lipatan kanan atas.
+- **D.** Buku hijau terlipat kanan atas.
 
-**Kunci: C.** Identitas buku memerlukan sampul hijau, judul tepat, dan lipatan kanan atas. Kunci menjaga ketiganya; pilihan lain mengubah sudut, mengganti judul, atau tidak memastikan judul yang dibutuhkan.
+**Kunci: C.** Masing-masing dari tiga ciri diperlukan: tanpa sudut lipatan masih ada kartu kedua, tanpa warna kartu ketiga, tanpa judul kartu keempat.
 
-## 93. Sulit
+## 93. Sulit — ID 25426
 
-Seorang murid mengamati bunga di pot dan menulis “Daunnya lebar. Warnanya kuning.” Belum jelas bagian yang kuning. Guru mengetahui kelopak kuning dan daun hijau. Revisi harus mempertahankan lebar daun serta warna daun dan kelopak. Kalimat mana paling lengkap?
+Draf “Daunnya lebar. Warnanya kuning.” Catatan ilustrator menyebut daun lebar hijau, kelopak kuning sempit. Rangkaian mana menggambarkan keduanya tanpa rujukan kabur?
 
-A. Daunnya lebar dan hijau, sedangkan kelopaknya kuning.
-B. Daun dan kelopaknya sama-sama kuning serta berukuran lebar.
-C. Daunnya lebar dan kuning, sedangkan kelopaknya hijau.
-D. Daunnya hijau dan kelopaknya kuning, tetapi lebar daun tidak disebutkan.
+- **A.** Daunnya lebar dan hijau, sedangkan kelopaknya sempit dan kuning.
+- **B.** Daunnya lebar dan kuning, sedangkan kelopaknya sempit dan hijau.
+- **C.** Daunnya hijau dan lebar, sedangkan kelopaknya lebar dan kuning.
+- **D.** Daunnya sempit dan hijau, sedangkan kelopaknya sempit dan kuning.
 
-**Kunci: A.** Daun harus tetap lebar dan hijau, sedangkan kelopak kuning. Kunci mempertahankan ketiga rincian; pilihan lain menukar warna, menghilangkan lebar daun, atau menerapkan kuning pada kedua bagian.
+**Kunci: A.** Ukuran dan warna kedua bagian harus ditempatkan tepat: daun lebar hijau, kelopak sempit kuning.
 
-## 94. Sulit
+## 94. Sulit — ID 25428
 
-Rina ingin menggambarkan meja yang siap dipakai belajar. Catatannya: lampu di sudut kiri, buku di rak kecil kanan, bagian tengah kosong. Kalimat mana mempertahankan fungsi dan semua posisi?
+Pada sketsa meja belajar, lampu berada di sudut kiri, buku pada rak kecil sebelah kanan, bidang tengah kosong untuk menulis. Kalimat yang menjelaskan hubungan tata letak dengan fungsi tengah adalah ...
 
-A. Lampu di kiri dan buku di rak kanan menyisakan bidang tengah untuk menulis.
-B. Lampu di kiri dan rak buku di tengah menyisakan sudut kanan untuk menulis.
-C. Lampu di kanan dan buku di rak kiri menyisakan bidang tengah untuk menulis.
-D. Lampu di kiri dan buku di rak kanan memenuhi bidang tengah untuk menulis.
+- **A.** Lampu di kiri dan buku pada rak kanan menyisakan bidang tengah untuk menulis.
+- **B.** Lampu di kanan dan buku pada rak kiri menyisakan bidang tengah untuk menulis.
+- **C.** Lampu dan buku berada di bidang tengah, sehingga sisi kanan kosong.
+- **D.** Bidang tengah kosong untuk menulis; lampu dan buku keduanya di kiri.
 
-**Kunci: A.** Lampu kiri, buku di rak kanan, dan bidang tengah untuk menulis adalah tiga syarat. Kunci menjaga ketiganya; pilihan lain memindahkan rak, menukar kiri-kanan, atau memenuhi bidang tengah dengan benda.
+**Kunci: A.** Kedua letak harus benar dan bagian tengah tetap kosong.
 
-## 95. Sulit
+## 95. Sulit — ID 25430
 
 Teks menyebut sebuah kendi bercerat kecil, berbadan bulat, dan bermulut sempit. Seorang murid merangkumnya menjadi “Kendi kecil.” Apa kekurangan ringkasan itu?
 
-A. ringkasan menghilangkan warna kendi yang sudah disebut pada teks
-B. ukuran kecil hanya disebut pada cerat, bukan ukuran seluruh kendi
-C. kata kecil sudah menjelaskan ukuran badan, cerat, dan mulut sekaligus
-D. kata kecil menerangkan mulut sempit, sehingga ukuran badan belum disebut
+- **A.** ringkasan menghilangkan warna kendi yang sudah disebut pada teks
+- **B.** ukuran kecil hanya disebut pada cerat, bukan ukuran seluruh kendi
+- **C.** kata kecil sudah menjelaskan ukuran badan, cerat, dan mulut sekaligus
+- **D.** kata kecil menerangkan mulut sempit, sehingga ukuran badan belum disebut
 
 **Kunci: B.** Kecil menerangkan cerat, bukan mulut atau seluruh badan kendi. Ringkasan Kendi kecil memperluas cakupan sifat dan menghapus bentuk lain; teks juga tidak pernah memberi warna kendi.
 
-## 96. Sulit
+## 96. Sulit — ID 25432
 
-Di lapangan ada tenda biru dengan pintu menghadap gerbang. Dua bendera berada di kiri dan kanan pintunya. Jika sudut pandang tetap dari gerbang, kalimat mana paling tepat?
+Sketsa tenda biru dilihat dari depan: pintu menghadap pembaca, bendera kuning di kiri pintu, bendera merah di kanan. Editor diminta deskripsi dari kiri ke kanan, bukan dari sudut pandang orang dalam tenda. Yang tepat ialah ...
 
-A. Dari gerbang terlihat pintu tenda di antara dua bendera, tetapi tendanya merah.
-B. Dari gerbang terlihat bagian belakang tenda biru yang menghadap menjauh.
-C. Dari gerbang terlihat pintu tenda biru dengan kedua bendera di sisi kanannya.
-D. Dari gerbang terlihat pintu tenda biru diapit dua bendera.
+- **A.** Bendera merah, pintu tenda biru, lalu bendera kuning.
+- **B.** Pintu tenda biru, bendera kuning, lalu bendera merah.
+- **C.** Bendera kuning, bendera merah, lalu pintu tenda biru.
+- **D.** Bendera kuning, pintu tenda biru, lalu bendera merah.
 
-**Kunci: D.** Dari gerbang, pintu tenda biru yang menghadapnya terlihat diapit bendera kiri-kanan. Pilihan lain memindahkan kedua bendera ke satu sisi, membalik arah tenda, atau mengganti warnanya.
+**Kunci: D.** Arah kiri-kanan pembaca mengikuti kuning, pintu, merah; bukan arah sebaliknya.
 
-## 97. Sulit
+## 97. Sulit — ID 25434
 
-Dodi mencium bau harum dari sebuah wadah tertutup tetapi belum mengetahui isinya. Ia melihat wadah itu bundar dan berwarna putih. Deskripsi yang tidak melewati bukti ialah ...
+Papan pamer menampilkan foto wadah bundar putih dengan tutup tertutup; label tidak mencantumkan isi. Editor ingin mendeskripsikan bentuk, warna dan keadaan tutup tanpa menebak isi. Mana pilihan terbaik?
 
-A. Wadah putih itu beraroma harum, tetapi bentuknya belum dapat diamati.
-B. Wadah putih bundar itu mempunyai isi yang sudah diketahui dari aromanya.
-C. Wadah putih bundar itu mengeluarkan aroma harum yang menandakan isinya kue.
-D. Wadah putih berbentuk bundar itu mengeluarkan aroma harum; isinya belum diketahui.
+- **A.** Wadah bundar putih itu masih tertutup dan berisi kue.
+- **B.** Wadah bundar itu tertutup; warna dan isinya belum diketahui.
+- **C.** Wadah putih itu tertutup dan isinya pasti kosong.
+- **D.** Wadah bundar putih itu masih tertutup; isinya belum diketahui.
 
-**Kunci: D.** Bentuk bundar, warna putih, dan aroma sudah teramati, tetapi isi belum diketahui. Kunci menjaga batas itu; pilihan lain menyimpulkan kue atau isi tertentu dari aroma, atau menghapus bentuk yang sudah terlihat.
+**Kunci: D.** Bentuk, warna dan tutup terlihat. Isi tidak terlihat atau tercantum.
 
-## 98. Sulit
+## 98. Sulit — ID 25436
 
-Penulis hendak menggambarkan tas sekolah untuk pembaca yang tidak melihat bendanya. Catatannya memuat warna, jumlah kantong, dan bentuk gagang. Ia memiliki batas tiga rincian. Mana pilihan paling informatif dan tidak mengulang satu ciri?
+Catatan tas: kain merah, dua kantong, gagang melengkung, merah terang, warna merah mencolok. Ruang pada label hanya cukup untuk tiga jenis ciri yang berbeda. Rangkaian mana tidak mengulang jenis ciri dan semuanya didukung catatan?
 
-A. warna tas, jumlah kantong, dan nama toko tempat tas dibeli
-B. warna tas, jumlah kantong, dan bentuk gagangnya
-C. jumlah kantong tas, letak kantong, dan banyaknya kantong yang sama
-D. warna merah tas, tingkat kecerahan merah, dan kesan kemerahan kain
+- **A.** Merah terang, merah mencolok, dua kantong.
+- **B.** Merah, dua kantong, gagang melengkung.
+- **C.** Biru, dua kantong, gagang melengkung.
+- **D.** Dua kantong, dua ruang kantong, gagang melengkung.
 
-**Kunci: B.** Warna, jumlah kantong, dan bentuk gagang merupakan tiga rincian berbeda yang tercatat. Pilihan lain mengulang warna atau jumlah, atau mengganti bentuk gagang dengan informasi toko yang tidak menjelaskan rupa tas.
+**Kunci: B.** Warna, jumlah kantong, dan bentuk gagang berbeda jenis. Pilihan lain mengulang warna/jumlah atau mengganti warna.
 
-## 99. Sulit
+## 99. Sulit — ID 25438
 
-Sebuah deskripsi menyebut “Daun muda hijau terang, sedangkan daun tua lebih gelap.” Ringkasan murid mengatakan “Semua daun hijau terang.” Mengapa ringkasan perlu diperbaiki?
+Pada gambar, daun muda hijau terang, daun tua hijau gelap. Editor menemukan judul “Semua daun hijau terang.” Apa perubahan yang tetap menyatakan persamaan warna dasar dan perbedaan tingkat gelapnya?
 
-A. ringkasan menghapus perbedaan daun muda dan tua sehingga cakupannya terlalu luas
-B. ringkasan menyamakan semua daun karena kata gelap tidak berarti warna
-C. ringkasan perlu menukar ciri daun tua dan muda agar sama panjang
-D. ringkasan menyebut daun muda saja meskipun memakai kata semua daun
+- **A.** Semua hijau; daun muda lebih terang daripada daun tua.
+- **B.** Semua hijau terang karena daun muda berwarna terang.
+- **C.** Daun tua lebih terang daripada daun muda.
+- **D.** Daun muda dan tua berbeda warna dasar.
 
-**Kunci: A.** Kata semua menerapkan warna daun muda pada daun tua, padahal teks membedakannya. Perbaikan perlu menjaga perbedaan dan cakupan, bukan menganggap semua hanya menunjuk daun muda atau menukar ciri kedua kelompok.
+**Kunci: A.** Keduanya hijau, tetapi tingkat terang berbeda. Kata semua pada judul lama memperluas sifat terang secara keliru.
 
-## 100. Sulit
+## 100. Sulit — ID 25440
 
-Laporan tentang benda temuan harus membantu pemilik mengenalinya tanpa membuka isi wadah. Ada kotak cokelat bergagang hitam dan pita biru, masih tertutup. Kalimat harus memuat warna kotak, pegangan, pita, dan keadaan tertutup. Mana yang memenuhi semuanya?
+Katalog mencatat empat ciri sebuah kotak: badan cokelat, gagang hitam, pita biru, masih tertutup. Editor hanya boleh mengubah susunan kata, bukan ciri. Label mana lolos pemeriksaan?
 
-A. Kotak cokelat bergagang hitam itu diikat pita biru dan tutupnya terbuka.
-B. Kotak cokelat bergagang hitam itu diikat pita biru dan masih tertutup.
-C. Kotak cokelat bergagang biru itu diikat pita hitam dan masih tertutup.
-D. Kotak cokelat bergagang hitam itu masih tertutup, tanpa keterangan pita biru.
+- **A.** Kotak cokelat yang terbuka, dengan gagang hitam dan pita biru.
+- **B.** Kotak cokelat yang masih tertutup, dengan gagang hitam dan pita biru.
+- **C.** Kotak cokelat yang masih tertutup, dengan gagang biru dan pita hitam.
+- **D.** Kotak hitam yang masih tertutup, dengan gagang cokelat dan pita biru.
 
-**Kunci: B.** Kunci mempertahankan cokelat pada kotak, hitam pada pegangan, biru pada pita, dan keadaan tertutup. Pilihan lain menukar warna bagian, menghilangkan pita, atau mengubah keadaan tutup.
+**Kunci: B.** Warna badan, gagang, pita, serta keadaan tertutup semuanya sesuai.

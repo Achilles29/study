@@ -1,0 +1,3173 @@
+{
+  "stage": "355",
+  "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan",
+  "headers": [
+    "mapel",
+    "kelas",
+    "tingkat",
+    "soal",
+    "a",
+    "b",
+    "c",
+    "d",
+    "kunci",
+    "bahasan",
+    "gambar",
+    "kesulitan"
+  ],
+  "source_csv_sha256": "f45c323fa1bb39e54dac1e76e9ede3d89183c7fe53517ebadac6271d1848fffc",
+  "source_files": {
+    "SHARED-LANGUAGE-20261204-282.json": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+    "ASAL-BUTIR.json": "cf0e16162b8f5ccb803061469605b8404773daf24eeab999e81a1db8eefcfd6b",
+    "VERIFIKASI.json": "5784d7094eb229377c31766a9ea60368028e0586041f405bd615bd97b15bc336",
+    "review.json": "f82bc2f7a4b21ad6cb6b77da317bdc641fffac206821e40db630a2b5bebf3bc7",
+    "impor.csv.sha256": "8d319e700fac25a5c3dc4d2f7662c7de22f674348c71f94d55de106e8200e3ec",
+    "README.md": "4b26fe6ad2e1b98f085e42139c633d27ed393a444538f10989b83fcc311611e3",
+    "SOAL-DAN-PEMBAHASAN.md": "96402b0f697ae8fcbcca83642506bb59a781fc9f07569fb508d919cceba96a4f",
+    "import-receipt.json": "a118997da4d51cd3e835d80365a655b6a20c3826c2141a65168a548f799ea7b1",
+    "impor.csv": "f45c323fa1bb39e54dac1e76e9ede3d89183c7fe53517ebadac6271d1848fffc"
+  },
+  "baseline_sha256": "268685d1d6f70f4102da5359e71cc58158a5348d724043fd3128b74143f70e28",
+  "authored_sha256": "964eff235bdd6a6987f35282fe490c117cb3b8750b9027ca8079b41889382bdb",
+  "questions": 30,
+  "source_row_count": 100,
+  "source_row_ids": [
+    47642,
+    47644,
+    47646,
+    47648,
+    47650,
+    47652,
+    47654,
+    47656,
+    47658,
+    47660,
+    47662,
+    47664,
+    47666,
+    47668,
+    47670,
+    47672,
+    47674,
+    47676,
+    47678,
+    47680,
+    47682,
+    73680,
+    73682,
+    73684,
+    73686,
+    73688,
+    73690,
+    73692,
+    73694,
+    73696,
+    47702,
+    47704,
+    47706,
+    47708,
+    47710,
+    47712,
+    47714,
+    47716,
+    47718,
+    47720,
+    47722,
+    47724,
+    47726,
+    47728,
+    47730,
+    47732,
+    47734,
+    47736,
+    47738,
+    47740,
+    47742,
+    73698,
+    73700,
+    73702,
+    73704,
+    73706,
+    73708,
+    73710,
+    73712,
+    73714,
+    47762,
+    47764,
+    47766,
+    47768,
+    47770,
+    47772,
+    47774,
+    47776,
+    47778,
+    47780,
+    47782,
+    47784,
+    47786,
+    47788,
+    47790,
+    47792,
+    47794,
+    47796,
+    47798,
+    47800,
+    47802,
+    47804,
+    47806,
+    47808,
+    47810,
+    47812,
+    47814,
+    47816,
+    73716,
+    73718,
+    73720,
+    73722,
+    73724,
+    73726,
+    73728,
+    73730,
+    73732,
+    73734,
+    73736,
+    73738
+  ],
+  "prior_reviewed": [
+    {
+      "number": 1,
+      "id": 47642,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "8754d40a8afcc7c89fbc758ce5c8277499a655257a7046adf260864e401e894e"
+    },
+    {
+      "number": 2,
+      "id": 47644,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "ee22a6aebc0ac7ca034a5cbb8d717aed874d95fc48a0febb10cea2a104906fca"
+    },
+    {
+      "number": 3,
+      "id": 47646,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "700d32bb024da97ddbe8e667a6965b167445e3e299e0afac9f82a9ecbe22c14f"
+    },
+    {
+      "number": 4,
+      "id": 47648,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "3cf2cd2da96cc6f207a4789becf3713a7aaf705431a16fe5e6240637a63d2a9b"
+    },
+    {
+      "number": 5,
+      "id": 47650,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "ad6254c60d71cd778922c26d19505d8620dc4485ed6620809b43b912fcd2f350"
+    },
+    {
+      "number": 6,
+      "id": 47652,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "aa66acd380b175ac2bc58fee8e28bef964357433bf24c973f742f229b8879bcc"
+    },
+    {
+      "number": 7,
+      "id": 47654,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "86ce1bfa76b93f11f652a892df3ffa48734a676e2fba65b9f8f85f428fce5b40"
+    },
+    {
+      "number": 8,
+      "id": 47656,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "3339ca46a175a293d0c2af61bd0606e86debe8cb31bdd37a323839722378918d"
+    },
+    {
+      "number": 9,
+      "id": 47658,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "5b9098fff04379833342d63a00ea80f537cba4a4c8f0dd92a3b183bcd069cd99"
+    },
+    {
+      "number": 10,
+      "id": 47660,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "dea2b9587b722799044a899a3869b5a6057b7fd55771a54c38a1eb224152e108"
+    },
+    {
+      "number": 11,
+      "id": 47662,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "f94564ce2d615d6529087c3c9184fc9ac930b5ae17f0f12f2bc6a352ba764ce5"
+    },
+    {
+      "number": 12,
+      "id": 47664,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "6e625405eebc5cb5891205c24bc0fcfa64c802ad59c071850caf16b59cf1a29b"
+    },
+    {
+      "number": 13,
+      "id": 47666,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "677f12121375f9ea77d6c852c019b1d888abb0ad17bdf18e5264b318d817175e"
+    },
+    {
+      "number": 14,
+      "id": 47668,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "04fb39ab53b7230f871ce5dc920a267755d8aeba31f25a006a4d4c8609aa199d"
+    },
+    {
+      "number": 15,
+      "id": 47670,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "5b7162bf95443bf7853d2fa07488f3b57b9acb656e7f239879b2e25d563744f9"
+    },
+    {
+      "number": 16,
+      "id": 47672,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "c99a25ab03abe029abbd083280472be056af51c2a39d31c23bb86ecadb5f6e01"
+    },
+    {
+      "number": 17,
+      "id": 47674,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "d31300c2cdf7319638e2577233a31725656fd9aedae5785f3771e3e884481faa"
+    },
+    {
+      "number": 18,
+      "id": 47676,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "018221bd397b8231f3e3c5c413ce766a6ff924ae6ef373c67523bb9578f078e0"
+    },
+    {
+      "number": 19,
+      "id": 47678,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "ac8ad1587233eef11e31f7dada02148baf8c086f15132b81a1afa678487c01cc"
+    },
+    {
+      "number": 20,
+      "id": 47680,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "5d891b330c5d694e2be2df1e792d56ba51b9f6661f0840b18f2275380c43f3fc"
+    },
+    {
+      "number": 21,
+      "id": 47682,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "55d0d9ac84c3b0129fb8337dd200ae5ebe55fd204b04a66bfda728135d7e1b49"
+    },
+    {
+      "number": 31,
+      "id": 47702,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "1e6a6afb5510eed7d270aea0536dc34dd42c3905ffc266bd363ffa468a1d5356"
+    },
+    {
+      "number": 32,
+      "id": 47704,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "c01b20099f96cee88d8650bf8739679524043a2f2c26353daf4cba45427438bb"
+    },
+    {
+      "number": 33,
+      "id": 47706,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "fb13870181d60a6ad9d614aaf4ce68441388ffbbb103f02ed3504c857572119a"
+    },
+    {
+      "number": 34,
+      "id": 47708,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "e128fa77513f5b9f069b9558b81f7468fbc801f64764b706775e822083cde315"
+    },
+    {
+      "number": 35,
+      "id": 47710,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "5316795979dd315f9fa004679af314b6da9968ddd107d091dfe28b78c2a02bbd"
+    },
+    {
+      "number": 36,
+      "id": 47712,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "cbd48171b0b5406fad316eb259294f541cf73b17bbb30927e0e9107a5c9668e5"
+    },
+    {
+      "number": 37,
+      "id": 47714,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "1a2ac08772c826d761be11e8537de819b474ddda5c9bd74bdd31e881b916c3c1"
+    },
+    {
+      "number": 38,
+      "id": 47716,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "daa5f37731c674ed9db64c9daad4e13f62bcbe02e8118dc80ec8579987a10d53"
+    },
+    {
+      "number": 39,
+      "id": 47718,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "a476856b1ef0a01472665a004729fb199f21a50749c0e52b8e35774c50f34562"
+    },
+    {
+      "number": 40,
+      "id": 47720,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "be883bc62c07b4cc2f2b3c65e781478cd41faa211cbe8edb84b1d7ea35ee58b8"
+    },
+    {
+      "number": 41,
+      "id": 47722,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "64dfb7f74cbbe58ef000a7e108422fc8c3d73e467aa70ca50b4de239dc25de72"
+    },
+    {
+      "number": 42,
+      "id": 47724,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "cc95540413ce86828846c0a68d345212f559d35b5f3e3ac3a41c896edefa1936"
+    },
+    {
+      "number": 43,
+      "id": 47726,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "398c59d4d2541b057ff4903c805c637b32bd613d4a3b616fc30a90165e1a2654"
+    },
+    {
+      "number": 44,
+      "id": 47728,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "29041997e6761d6eaa23d679db3c4818deb74455535a053f97678052163ba954"
+    },
+    {
+      "number": 45,
+      "id": 47730,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "8e4e59bcbffe8fdc8a6c0e0ce5545c0042373f34ca5de575506c90eb5242e29a"
+    },
+    {
+      "number": 46,
+      "id": 47732,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "f933fcfefb653d72b7a4b8b8499059e1f459746307d67975daf7392ce0ccbd8d"
+    },
+    {
+      "number": 47,
+      "id": 47734,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "5cbfeda902bc808341b74749a391a422cb11ff5715447f4c74ee66f040283c23"
+    },
+    {
+      "number": 48,
+      "id": 47736,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "93a7bd0149934a6c23e4c39bb00bb31c0637ef97dd7989256d289367fb4760e2"
+    },
+    {
+      "number": 49,
+      "id": 47738,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "4fa96e7b53afbfbcebd8cdc1440d2199da8c2f82da29475a69af8b83ab40fa38"
+    },
+    {
+      "number": 50,
+      "id": 47740,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "939df2a50c9e41106525f5be4bf41e49c9b49fef332e77ea82a6f205b924b461"
+    },
+    {
+      "number": 51,
+      "id": 47742,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "4ddf7763c41781f3b62b3427638353e35c4777958b4eb04a72c43948165e14d3"
+    },
+    {
+      "number": 61,
+      "id": 47762,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "cd7900f3cbaf6aa38a9fe92a93d0993d8eb6cce38a9b72d63e1d464dee21194e"
+    },
+    {
+      "number": 62,
+      "id": 47764,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "b8751f4c040cc96a5687c3f1d9c5302e9f5df68d2e8bf3f41e53099168c5271a"
+    },
+    {
+      "number": 63,
+      "id": 47766,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "4712fbb63042cf8d867d8b53429d994709cc62699ec22f205a714d12c32ab66f"
+    },
+    {
+      "number": 64,
+      "id": 47768,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "90236af317dfdd86ef7262ce6029ae1b90666de88b0d8f5949afba7c8667b7b1"
+    },
+    {
+      "number": 65,
+      "id": 47770,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "df2d4695a683c1a668adc54cd4091dcb78c23995509a1255b7917708432b9401"
+    },
+    {
+      "number": 66,
+      "id": 47772,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "4c4b303c41102763859344a29dfbe7df917591f7e51010dc2a3afe43db00af39"
+    },
+    {
+      "number": 67,
+      "id": 47774,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "c563595b01a636a7984c42acb74bdbaa847f64d7ee3d8b192a18e6fffba574fe"
+    },
+    {
+      "number": 68,
+      "id": 47776,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "9875a0a7a654d1eceb794de63e9df1053e9d51e93448de611bb165c202201afa"
+    },
+    {
+      "number": 69,
+      "id": 47778,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "2744deed02248543dd818e758231debf2c0f7dd1794ef75ba948dc6c91ff3510"
+    },
+    {
+      "number": 70,
+      "id": 47780,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "ec229304cbbf9a85f3220ca47c4eba4b00a4bc505ded3808fac51a80f1cf2092"
+    },
+    {
+      "number": 71,
+      "id": 47782,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "90c15fa78c0a6309c6bbc94fd4bf1cf7665ef67f3445ccd3f75741e6631e9bb8"
+    },
+    {
+      "number": 72,
+      "id": 47784,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "926c3c4f15b53db1b56ae283e4b7668d2f84a01d8d145dd25890b74afc52baab"
+    },
+    {
+      "number": 73,
+      "id": 47786,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "4cb23ccdcbca4143d51ed1179974d1012411c7470a55c20ac3ef27b4ef34a358"
+    },
+    {
+      "number": 74,
+      "id": 47788,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "1859b97010689b4997a5c85ddf63f314c94a6b1948199cfeb12ba39c5d1782be"
+    },
+    {
+      "number": 75,
+      "id": 47790,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "301093e1e8673b8cb5d0b251bffb353b78aff739fb33304d949c56bfe59f2f8c"
+    },
+    {
+      "number": 76,
+      "id": 47792,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "ccc2ae79310b4d6bc4fd655c86260b43f179a5a1293217afa6cc0162d4ed714a"
+    },
+    {
+      "number": 77,
+      "id": 47794,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "3bdca81fede81cdbf4ec8d3f4b3d0a830c2ace9df042bbbb737fe4d1e8a2f82f"
+    },
+    {
+      "number": 78,
+      "id": 47796,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "f3614274bc59610ebe2b666abc2230fa14b195f0e4c3f7551a7939f373e0ab0f"
+    },
+    {
+      "number": 79,
+      "id": 47798,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "f7bcfa94a7ec989b367d0dbd5078bf009cb08d39b30ce265baae3a4f1ac5b13a"
+    },
+    {
+      "number": 80,
+      "id": 47800,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "4b85ff1eecdaa6e695f72ea4143fc2af9bd5e83d59bf04b5311a7ef360b566e6"
+    },
+    {
+      "number": 81,
+      "id": 47802,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "80cd55b41a7f285d2fc6cc25d4d5c4f8dbc881ed798903c70a3033e5ad1e54aa"
+    },
+    {
+      "number": 82,
+      "id": 47804,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "734100486978002883b00c102c7ebb86862329220a566aa9557b35b97106cabc"
+    },
+    {
+      "number": 83,
+      "id": 47806,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "7ec68cda4a94c3c748d7c82c657a3c4dabf4a532350efcc1d1697999f9987e40"
+    },
+    {
+      "number": 84,
+      "id": 47808,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "a9c803c37822e4fcd6340f9a1be66feea96caef433054b924b3a936abf1abd39"
+    },
+    {
+      "number": 85,
+      "id": 47810,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "140d7d6ac33b292e5b037f6ed4a57ae81c7f86833a66611d5af19d60f01d8b27"
+    },
+    {
+      "number": 86,
+      "id": 47812,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "a3dc73d13d26b5f1660d8eea1ab28acd86e648ace0ec82922d3ca373e7096b24"
+    },
+    {
+      "number": 87,
+      "id": 47814,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "1",
+      "fingerprint": "2fc39a9dc084a7b5cfcc24b16310118844d2d08b1fec253e1751db830eaf428f"
+    },
+    {
+      "number": 88,
+      "id": 47816,
+      "stage": "282",
+      "plan_sha256": "6b9ea128640385102131af54d65d427d7d4b7e8b8d7fa326e2e59fcfd5a01ce2",
+      "shared_receipt_sha256": "73a8e97ae0895bf9255e7ff722ee02cbbd31babdd42b76a395eb1dc9110f6089",
+      "version": "2",
+      "fingerprint": "ea2588f55a371fd3e42fc86ee4bd42a7837c133059b5db85c7fd759f9f8b6b61"
+    }
+  ],
+  "prior_proof_sha256": "adcffdd8be966a0891189f7e4ff4d4b6232191100ac2eff980a7f797b2a4c997",
+  "retained_media_sha256": "1e90b05c47c214e1efe88d9d65dcf76575c443267d826aed51b3fc547b512dc0",
+  "entries": [
+    {
+      "id": 73680,
+      "number": 22,
+      "action": "revise",
+      "competency": "Penerapan syarat",
+      "old": {
+        "id": "73680",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Aturan permainan berbunyi “jika kartu bertitik, masukkan ke baki P”. Kartu bertitik harus ....",
+        "explanation": "Bagian jika menyatakan syarat bertitik dan bagian berikut menetapkan tindakan masuk P. Warna tidak menjadi syarat yang disebut.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "83de6d978a72e5392d88e3e39355c40ec7fe2b113eb1fd8c12b7a5ecdad0245d",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294714",
+            "question_id": "73680",
+            "option_text": "masuk P",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "294716",
+            "question_id": "73680",
+            "option_text": "masuk Q pasti",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294718",
+            "question_id": "73680",
+            "option_text": "dibuang",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294720",
+            "question_id": "73680",
+            "option_text": "ditukar warnanya",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73680",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Di meja lomba, kartu yang memiliki titik harus masuk baki P. Kartu R berwarna kuning dan memiliki satu titik. Apa tindakan sesuai aturan?",
+      "new_options": [
+        "Masukkan R ke baki P.",
+        "Masukkan R ke baki lain karena kuning.",
+        "Hapus titik R sebelum memilih baki.",
+        "Tunda R karena warnanya bukan biru."
+      ],
+      "new_explanation": "Syarat aturan adalah adanya titik, bukan warna. R memenuhi syarat dan wajib masuk baki P.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73682,
+      "number": 23,
+      "action": "revise",
+      "competency": "Syarat perlu",
+      "old": {
+        "id": "73682",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kotak terbuka hanya jika kunci tersedia. Kotak ternyata terbuka. Menurut aturan itu, yang dapat disimpulkan ialah ....",
+        "explanation": "Kunci adalah syarat perlu bagi kotak ini untuk terbuka. Aturan tidak menyebut warna atau keadaan kotak lain.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "f45c06a9e331d96e599d7537aff4ac38f94539b3844d6bbd6ffab8ec2d333200",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294722",
+            "question_id": "73682",
+            "option_text": "kunci tersedia",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "294724",
+            "question_id": "73682",
+            "option_text": "tidak ada kunci",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294726",
+            "question_id": "73682",
+            "option_text": "kunci pasti berwarna merah",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294728",
+            "question_id": "73682",
+            "option_text": "semua kotak lain terbuka",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73682",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Papan permainan berbunyi, “Pintu terbuka hanya jika token kunci sudah dimiliki.” Pintu di papan ternyata terbuka. Apa yang pasti menurut aturan itu?",
+      "new_options": [
+        "Token kunci sudah dimiliki.",
+        "Token kunci pasti terbuat dari logam.",
+        "Token kunci belum dimiliki.",
+        "Setiap token yang dimiliki membuka semua pintu."
+      ],
+      "new_explanation": "Kepemilikan token adalah syarat perlu bagi pintu terbuka. Keadaan pintu yang terbuka memastikan syarat itu dipenuhi, bukan sifat token atau pintu lain.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73684,
+      "number": 24,
+      "action": "revise",
+      "competency": "Arah aturan",
+      "old": {
+        "id": "73684",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Aturan menyebut setiap anggota regu A mendapat kartu. Nisa anggota A. Kesimpulan yang mengikuti ialah ....",
+        "explanation": "Keanggotaan A cukup untuk memperoleh kartu menurut aturan, tetapi penerima lain dan warna belum ditetapkan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "6dfe33ef0914fc0500c9c0c1ed5cf1416d822c0e9a7eedaf2bda87cc822d1645",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294730",
+            "question_id": "73684",
+            "option_text": "semua penerima anggota A",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294732",
+            "question_id": "73684",
+            "option_text": "kartu Nisa pasti biru",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294734",
+            "question_id": "73684",
+            "option_text": "Nisa mendapat kartu",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "294736",
+            "question_id": "73684",
+            "option_text": "Nisa satu-satunya penerima",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73684",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Semua peserta kelompok Anggrek memperoleh satu kupon. Beberapa peserta kelompok lain juga mendapat kupon. Sinta anggota Anggrek. Apa yang pasti?",
+      "new_options": [
+        "Hanya Sinta yang memperoleh kupon.",
+        "Sinta tidak memperoleh kupon karena kelompok lain mendapatnya.",
+        "Sinta memperoleh kupon.",
+        "Setiap pemegang kupon anggota Anggrek."
+      ],
+      "new_explanation": "Keanggotaan Anggrek cukup untuk memperoleh kupon. Aturan tidak mengatakan hanya Anggrek yang dapat menerimanya.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73686,
+      "number": 25,
+      "action": "revise",
+      "competency": "Contoh penyangkal",
+      "old": {
+        "id": "73686",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Klaim “semua bola di kotak berwarna biru” dapat dibantah dengan ....",
+        "explanation": "Penyangkal perlu masuk cakupan klaim, yaitu bola di kotak, tetapi gagal ciri biru.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "a22519103b03fb84881f17d9f70e02cd1fa584e2e034b60fce050444fd70196e",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294738",
+            "question_id": "73686",
+            "option_text": "satu bola di kotak yang tidak biru",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "294740",
+            "question_id": "73686",
+            "option_text": "bola biru di kotak",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294742",
+            "question_id": "73686",
+            "option_text": "benda merah di luar kotak",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294744",
+            "question_id": "73686",
+            "option_text": "kotak kosong di meja lain",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73686",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Ari menyatakan setiap burung dalam gambar memiliki sayap biru. Contoh mana yang membuktikan pernyataannya keliru?",
+      "new_options": [
+        "Seekor burung dalam gambar bersayap cokelat.",
+        "Seekor burung dalam gambar bersayap biru.",
+        "Seekor kupu-kupu bersayap cokelat dalam gambar.",
+        "Seekor burung bersayap cokelat pada gambar lain."
+      ],
+      "new_explanation": "Contoh penyangkal harus termasuk burung dalam gambar yang dimaksud dan tidak memiliki sayap biru.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73688,
+      "number": 26,
+      "action": "revise",
+      "competency": "Dua syarat sekaligus",
+      "old": {
+        "id": "73688",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua syarat harus terpenuhi: label ada DAN segel utuh. Benda berlabel tetapi segelnya terbuka ....",
+        "explanation": "DAN meminta keduanya. Label yang ada tidak menggantikan segel utuh yang gagal.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "2b55504679eab7801576e90b786a7d934a49729693fde5c657a3c027dc96eade",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294746",
+            "question_id": "73688",
+            "option_text": "pasti lolos karena label cukup",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294748",
+            "question_id": "73688",
+            "option_text": "belum memenuhi kedua syarat",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "294750",
+            "question_id": "73688",
+            "option_text": "tidak mempunyai informasi apa pun",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294752",
+            "question_id": "73688",
+            "option_text": "pasti tidak berlabel",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73688",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Syarat mengikuti permainan berikutnya adalah membawa kartu peserta dan menyelesaikan babak pertama. Lia membawa kartu, tetapi belum menyelesaikan babak pertama. Apa status Lia menurut aturan?",
+      "new_options": [
+        "Sudah memenuhi karena membawa kartu.",
+        "Belum memenuhi syarat mengikuti babak berikutnya.",
+        "Tidak memenuhi syarat membawa kartu.",
+        "Pasti tidak pernah dapat menyelesaikan babak pertama."
+      ],
+      "new_explanation": "Kedua syarat harus dipenuhi. Kartu saja belum mencukupi; Lia dapat melanjutkan setelah memenuhi syarat yang tersisa.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73690,
+      "number": 27,
+      "action": "revise",
+      "competency": "Atau inklusif",
+      "old": {
+        "id": "73690",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kartu diterima jika bergambar bulan ATAU bintang; mempunyai keduanya juga diterima. Kartu bulan-bintang ....",
+        "explanation": "ATAU pada aturan dinyatakan mencakup keduanya, sehingga kartu dengan dua gambar tetap memenuhi.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "00e35ba5ae983045224099d03aa6ecaf22f299d1ada334370162fa0f0dc96960",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294754",
+            "question_id": "73690",
+            "option_text": "ditolak karena dua gambar",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294756",
+            "question_id": "73690",
+            "option_text": "diterima",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "294758",
+            "question_id": "73690",
+            "option_text": "belum bisa dinilai karena aturan melarang keduanya",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294760",
+            "question_id": "73690",
+            "option_text": "diterima hanya jika dihapus bulannya",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73690",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Papan seleksi menerima gambar yang memiliki bintang, bulan, atau keduanya. Gambar Damar memiliki satu bintang dan satu bulan. Apakah diterima?",
+      "new_options": [
+        "Tidak, karena harus hanya satu gambar.",
+        "Ya, karena kedua gambar diperbolehkan muncul bersama.",
+        "Tidak, karena aturan mengutamakan bulan saja.",
+        "Belum dapat ditentukan meskipun dua gambar dicantumkan dalam aturan."
+      ],
+      "new_explanation": "Aturan dengan jelas menerima bintang saja, bulan saja, maupun keduanya. Gambar Damar termasuk kategori terakhir.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73692,
+      "number": 28,
+      "action": "revise",
+      "competency": "Negasi semua",
+      "old": {
+        "id": "73692",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "“Tidak semua buku di rak tebal” berarti ....",
+        "explanation": "Menyangkal semua tidak sama dengan menyatakan tidak satu pun. Cukup satu anggota yang tidak memiliki ciri tersebut.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "2c76be7d01377dc1a3b6613468a490deb6520584ad6afcc2d86394ecf87ab35d",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294762",
+            "question_id": "73692",
+            "option_text": "tidak ada buku di rak",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294764",
+            "question_id": "73692",
+            "option_text": "sedikitnya ada satu buku di rak yang tidak tebal",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "294766",
+            "question_id": "73692",
+            "option_text": "setiap buku tebal",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294768",
+            "question_id": "73692",
+            "option_text": "semua buku tipis",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73692",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pernyataan “semua pensil di kotak sudah diraut” ternyata salah. Apa yang pasti benar?",
+      "new_options": [
+        "Tidak satu pun pensil sudah diraut.",
+        "Ada sedikitnya satu pensil di kotak yang belum diraut.",
+        "Kotak tidak berisi pensil.",
+        "Semua pensil sudah diraut."
+      ],
+      "new_explanation": "Pernyataan semua salah apabila setidaknya satu pensil tidak memenuhi ciri tersebut. Pensil lain mungkin sudah diraut.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73694,
+      "number": 29,
+      "action": "revise",
+      "competency": "Aturan belum lengkap",
+      "old": {
+        "id": "73694",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sebuah aturan tidak menyebut kartu tanpa gambar. Sebelum menetapkan perlakuannya, petugas perlu ....",
+        "explanation": "Ketiadaan petunjuk untuk satu kasus bukan otomatis izin atau larangan. Perlu diketahui aturan yang melengkapinya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "efe3f6b5b5b601c08da4c2e5f3fd5c9d5a6f420c7e025eab5b0efd574e9ff990",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294770",
+            "question_id": "73694",
+            "option_text": "memeriksa apakah ada aturan tambahan yang relevan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "294772",
+            "question_id": "73694",
+            "option_text": "menganggap belum disebut berarti pasti diterima",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294774",
+            "question_id": "73694",
+            "option_text": "mengubah semua kartu",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294776",
+            "question_id": "73694",
+            "option_text": "mengaku semua kartu tanpa gambar dilarang oleh aturan itu",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73694",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Papan tugas menyebut kartu hijau masuk L dan kartu merah masuk M. Wati menemukan kartu putih. Apa yang dapat dipastikan dari papan itu saja?",
+      "new_options": [
+        "Belum ada petunjuk untuk kartu putih.",
+        "Kartu putih pasti masuk L.",
+        "Kartu putih pasti masuk M.",
+        "Semua kartu putih dilarang."
+      ],
+      "new_explanation": "Papan hanya mengatur hijau dan merah. Petugas perlu mengetahui aturan tambahan untuk menentukan tempat kartu putih.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73696,
+      "number": 30,
+      "action": "revise",
+      "competency": "Syarat dan ciri tambahan",
+      "old": {
+        "id": "73696",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dalam permainan, setiap segitiga diberi tanda A. Kartu X segitiga dan merah. Data tambahan merah ....",
+        "explanation": "Aturan berdasarkan bentuk tetap berlaku. Warna tambahan tidak membatalkan bentuk atau membuktikan kebalikan aturan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "a4ff45779dbe022b822e54c32d4a23766e49977b4abec3926f35dc1d105e4403",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294778",
+            "question_id": "73696",
+            "option_text": "mengubah X menjadi bukan segitiga",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294780",
+            "question_id": "73696",
+            "option_text": "memaksa tanda B",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294782",
+            "question_id": "73696",
+            "option_text": "membuktikan semua A merah",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294784",
+            "question_id": "73696",
+            "option_text": "tidak menghapus kewajiban tanda A",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73696",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Setiap gambar persegi harus diberi stiker A. Gambar persegi milik Niko juga mempunyai garis tebal. Apakah garis tebal mengubah kewajiban stiker A?",
+      "new_options": [
+        "Ya; garis tebal membatalkan bentuk persegi.",
+        "Ya; hanya persegi tanpa garis diberi A.",
+        "Belum diketahui bentuk gambar Niko.",
+        "Tidak; gambar Niko masih memenuhi syarat persegi."
+      ],
+      "new_explanation": "Aturan hanya menyebut bentuk persegi. Garis tebal tidak menghilangkan bentuk itu.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73698,
+      "number": 52,
+      "action": "revise",
+      "competency": "Tidak membalik aturan",
+      "old": {
+        "id": "73698",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Semua anggota P mendapat kupon. Raka mendapat kupon, tetapi aturan tidak melarang nonanggota menerima. Kesimpulan tepat ialah ....",
+        "explanation": "Arah anggota→kupon tidak sama dengan kupon→anggota. Penerima dari luar P masih dimungkinkan oleh data.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "09ff1d7b482ef39d45ea9644d909cfcb3d37c577032b4ef750c278c415fa6a6c",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "294786",
+            "question_id": "73698",
+            "option_text": "Raka pasti anggota P",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294788",
+            "question_id": "73698",
+            "option_text": "Raka pasti bukan anggota P",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294790",
+            "question_id": "73698",
+            "option_text": "keanggotaan Raka belum dapat dipastikan dari kupon saja",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "294792",
+            "question_id": "73698",
+            "option_text": "tidak ada anggota P",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73698",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Setiap anak yang bertugas di perpustakaan mendapat lencana. Lencana juga diberikan kepada peserta lomba baca. Dara memakai lencana. Apakah ia pasti bertugas di perpustakaan?",
+      "new_options": [
+        "Pasti bertugas, sebab semua pemakai lencana adalah petugas.",
+        "Pasti bukan petugas, sebab ia memakai lencana.",
+        "Belum pasti; ia dapat memperoleh lencana sebagai peserta lomba.",
+        "Pasti bertugas dan mengikuti lomba sekaligus."
+      ],
+      "new_explanation": "Petugas memperoleh lencana, tetapi lencana tidak membuktikan bahwa pemakai hanya petugas. Ada jalur lain memperoleh lencana.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73700,
+      "number": 53,
+      "action": "revise",
+      "competency": "Gabungan syarat",
+      "old": {
+        "id": "73700",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dalam model, pintu terbuka tepat bila lampu A DAN B menyala. A menyala dan pintu tertutup. Keadaan B ialah ....",
+        "explanation": "Aturan tepat bila memberi dua arah. Jika B juga menyala bersama A, pintu harus terbuka. Karena tertutup dan A menyala, B harus mati.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "fcda88cf79ebba51b5883fb49a44d208d8dffeed6a3525298d07ca7a9a9d57e2",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "294794",
+            "question_id": "73700",
+            "option_text": "pasti berwarna merah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294796",
+            "question_id": "73700",
+            "option_text": "menyala",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294798",
+            "question_id": "73700",
+            "option_text": "mati",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "294800",
+            "question_id": "73700",
+            "option_text": "tidak menentukan apa pun",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73700",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dalam permainan papan, sebuah peti dianggap terbuka tepat ketika gambar kunci dan gambar bintang sama-sama menghadap ke atas. Peti tertutup dan gambar kunci menghadap atas. Bagaimana posisi gambar bintang?",
+      "new_options": [
+        "Menghadap atas",
+        "Dapat menghadap atas atau bawah dengan hasil tetap tertutup.",
+        "Menghadap bawah",
+        "Tidak perlu ada gambar bintang dalam permainan."
+      ],
+      "new_explanation": "Jika bintang juga di atas, kedua syarat terpenuhi dan peti harus terbuka. Karena peti tertutup, bintang menghadap bawah.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73702,
+      "number": 54,
+      "action": "revise",
+      "competency": "Alternatif penyebab",
+      "old": {
+        "id": "73702",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Aturan “jika hujan, permainan pindah ke aula” berlaku. Permainan berlangsung di aula, dan alasan lain juga boleh memindahkannya. Apakah hujan sudah terbukti?",
+        "explanation": "Hujan cukup menyebabkan pindah menurut aturan, tetapi pindah belum membuktikan satu-satunya sebab ialah hujan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "7468b5b9096b2eaed42112289fabf3b79605b9f0390eebbe986527533c049b7b",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "294802",
+            "question_id": "73702",
+            "option_text": "tidak mungkin hujan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294804",
+            "question_id": "73702",
+            "option_text": "ya, aula selalu membuktikan hujan",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294806",
+            "question_id": "73702",
+            "option_text": "belum; alasan lain masih mungkin",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "294808",
+            "question_id": "73702",
+            "option_text": "ya, asalkan pemain banyak",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73702",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Aturan sekolah fiktif: kelas berpindah ke ruang baca jika ruang asal sedang diperbaiki. Kelas juga dapat pindah untuk kegiatan membaca bersama. Hari ini kelas telah berpindah ke ruang baca. Apa yang belum dapat dipastikan?",
+      "new_options": [
+        "Apakah kelas telah berpindah ke ruang baca.",
+        "Apakah ruang baca terdapat dalam aturan.",
+        "Apakah ruang kelas sedang diperbaiki.",
+        "Apakah kegiatan membaca bersama diperbolehkan."
+      ],
+      "new_explanation": "Dua alasan berbeda dapat membawa kelas ke ruang baca. Lokasinya saja belum mengungkap alasan perpindahan.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73704,
+      "number": 55,
+      "action": "revise",
+      "competency": "Irisan aturan",
+      "old": {
+        "id": "73704",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kartu lolos tepat bila bernomor genap DAN kurang dari 7. Dari 2, 5, 6, 8, kartu yang lolos ialah ....",
+        "explanation": "2 dan 6 memenuhi dua syarat; 5 tidak genap, 8 tidak kurang dari 7.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "04733b9236d3096a95b6598b4be08072fad3eda8b8b903437c0b5053ec266d09",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "294810",
+            "question_id": "73704",
+            "option_text": "6 saja",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294812",
+            "question_id": "73704",
+            "option_text": "2 dan 6",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "294814",
+            "question_id": "73704",
+            "option_text": "5 dan 6",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294816",
+            "question_id": "73704",
+            "option_text": "2, 6, 8",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73704",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Aneka kupon bernomor 3, 4, 6, 8, dan 9. Kupon hadiah harus genap dan lebih besar daripada 4. Nomor mana yang memenuhi?",
+      "new_options": [
+        "4, 6, dan 8",
+        "6 dan 8",
+        "6, 8, dan 9",
+        "8 dan 9"
+      ],
+      "new_explanation": "Nomor genap ialah 4, 6, 8. Syarat lebih besar dari 4 menyingkirkan 4, menyisakan 6 dan 8.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73706,
+      "number": 56,
+      "action": "revise",
+      "competency": "Uji pernyataan",
+      "old": {
+        "id": "73706",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Klaim “setiap karya merah mempunyai lingkaran” diuji dengan A merah-lingkaran, B biru-kotak, C merah-kotak. Bukti pembantahnya ialah ....",
+        "explanation": "C memenuhi syarat merah tetapi tidak mempunyai lingkaran. B tidak merah sehingga bukan pembantah hubungan yang disebut.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "790c6ced705ebda2798c77ea59e33892f676a943d22f6197f55ab3f979c71127",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "294818",
+            "question_id": "73706",
+            "option_text": "B",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294820",
+            "question_id": "73706",
+            "option_text": "A",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294822",
+            "question_id": "73706",
+            "option_text": "C",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "294824",
+            "question_id": "73706",
+            "option_text": "A dan B saja",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73706",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Di suatu papan, aturan menyatakan setiap kartu genap memiliki segitiga. P bernomor 2 bergambar segitiga, Q bernomor 3 bergambar persegi, R bernomor 4 bergambar lingkaran, S bernomor 5 bergambar segitiga. Kartu mana membantah aturan?",
+      "new_options": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "new_explanation": "R bernomor genap tetapi tidak bergambar segitiga. P memenuhi aturan, sementara Q dan S bukan kartu genap.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73708,
+      "number": 57,
+      "action": "revise",
+      "competency": "Kesimpulan dari penyangkalan",
+      "old": {
+        "id": "73708",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Aturan jika P maka Q benar, dan Q diketahui tidak terjadi. Kesimpulan yang mengikuti menurut aturan itu ialah ....",
+        "explanation": "Bila P terjadi, Q wajib terjadi. Ketiadaan Q berarti P tidak dapat terjadi jika aturan benar; hal lain tidak ikut ditentukan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "1240be44362625af6bf98253727b2eccd1ac054f4002e77f6df310934fb05b90",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "294826",
+            "question_id": "73708",
+            "option_text": "P pasti terjadi",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294828",
+            "question_id": "73708",
+            "option_text": "semua kejadian lain juga tidak terjadi",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294830",
+            "question_id": "73708",
+            "option_text": "Q pasti terjadi",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294832",
+            "question_id": "73708",
+            "option_text": "P tidak terjadi",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73708",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Jika sebuah paket berisi gelas, paket mendapat label “pecah belah”. Aturan selalu dipatuhi. Paket Z tidak memiliki label tersebut. Apa yang pasti tentang isi paket Z?",
+      "new_options": [
+        "Berisi gelas tetapi labelnya tidak diperlukan.",
+        "Berisi gelas dan piring.",
+        "Tidak berisi benda apa pun.",
+        "Tidak berisi gelas."
+      ],
+      "new_explanation": "Jika paket berisi gelas, label wajib ada. Tanpa label, paket tidak mengandung gelas; isi selain gelas tidak ditentukan.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73710,
+      "number": 58,
+      "action": "revise",
+      "competency": "Pilihan tepat satu",
+      "old": {
+        "id": "73710",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Peserta boleh memilih tepat satu dari jalan kiri atau kanan. Memilih keduanya ....",
+        "explanation": "Tepat satu berarti satu dan bukan dua. Ini berbeda dari ATAU inklusif yang dapat menerima keduanya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "8359bdae0ce844b71d98b8c0ed4f9dfd30018f48bf4e6d0f43181df254b81271",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "294834",
+            "question_id": "73710",
+            "option_text": "selalu diwajibkan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294836",
+            "question_id": "73710",
+            "option_text": "belum bisa dinilai karena tepat satu berarti sedikitnya satu",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294838",
+            "question_id": "73710",
+            "option_text": "sama dengan tidak memilih",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294840",
+            "question_id": "73710",
+            "option_text": "melanggar batas tepat satu",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73710",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Permainan memberi pemain pilihan satu kartu bonus saja: kartu tiga poin atau kartu lima poin. Fina mengambil keduanya. Apa yang terjadi?",
+      "new_options": [
+        "Fina memenuhi aturan karena memilih sedikitnya satu bonus.",
+        "Fina tidak memilih bonus apa pun.",
+        "Fina memenuhi aturan hanya karena total poinnya delapan.",
+        "Fina melanggar aturan karena mengambil dua bonus."
+      ],
+      "new_explanation": "Tepat satu berarti memilih salah satu dari dua kartu, tidak nol dan tidak dua.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73712,
+      "number": 59,
+      "action": "revise",
+      "competency": "Rantai aturan",
+      "old": {
+        "id": "73712",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Semua kartu A mempunyai titik; tidak satu pun kartu bertitik boleh masuk baki B. Maka ....",
+        "explanation": "Kartu A memiliki titik dan semua bertitik dilarang B, sehingga larangan itu berlaku untuk setiap A. Hubungan kebalikan tidak diberikan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "0abc1698eed02a6d58bfb277f4fda574fcea630e5d7ffbcc6d79fee23d3ca9b1",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "294842",
+            "question_id": "73712",
+            "option_text": "A wajib masuk B",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294844",
+            "question_id": "73712",
+            "option_text": "tidak ada kartu A yang boleh masuk B",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "294846",
+            "question_id": "73712",
+            "option_text": "semua B adalah A",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294848",
+            "question_id": "73712",
+            "option_text": "semua titik pasti A",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73712",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Semua buku cerita hewan masuk rak cerita. Buku di rak cerita tidak boleh masuk kotak pengembalian sebelum dicatat. Buku tentang kelinci termasuk cerita hewan. Apa yang berlaku?",
+      "new_options": [
+        "Buku kelinci boleh langsung masuk kotak tanpa catatan.",
+        "Buku kelinci tidak boleh masuk kotak pengembalian sebelum dicatat.",
+        "Semua buku di kotak pengembalian pasti cerita hewan.",
+        "Semua buku yang sudah dicatat pasti tentang hewan."
+      ],
+      "new_explanation": "Buku kelinci masuk rak cerita, sehingga larangan mengembalikan sebelum dicatat berlaku pula padanya.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73714,
+      "number": 60,
+      "action": "revise",
+      "competency": "Penerapan gabungan",
+      "old": {
+        "id": "73714",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga kartu P/Q/R harus diperiksa. Aturan membutuhkan label dan izin. P keduanya ada, Q label saja, R izin saja. Yang langsung memenuhi ialah ....",
+        "explanation": "Dua syarat harus ada bersama pada satu kartu. Kebenaran tersebar pada Q dan R tidak membuat masing-masing memenuhi.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "052193e09bd62f76ade5ad1ddd4f0f5c790318f591f520ea62724e08f1fa1997",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "294850",
+            "question_id": "73714",
+            "option_text": "P dan Q",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294852",
+            "question_id": "73714",
+            "option_text": "ketiganya",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294854",
+            "question_id": "73714",
+            "option_text": "P saja",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "294856",
+            "question_id": "73714",
+            "option_text": "P dan R",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73714",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Untuk menggunakan meja prakarya, kelompok memerlukan persetujuan guru dan alas kerja. Tim Matahari sudah punya keduanya, Tim Bulan hanya punya alas, Tim Bintang hanya punya persetujuan. Siapa yang siap menurut syarat tersebut?",
+      "new_options": [
+        "Tim Matahari dan Bulan",
+        "Tim Bulan dan Bintang",
+        "Tim Matahari saja",
+        "Ketiga tim"
+      ],
+      "new_explanation": "Setiap kelompok harus memiliki kedua syarat sendiri. Tim Bulan dan Bintang belum memenuhi salah satunya.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73716,
+      "number": 89,
+      "action": "revise",
+      "competency": "Kemungkinan aturan majemuk",
+      "old": {
+        "id": "73716",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga sakelar A/B/C hanya hidup atau mati. Lampu menyala tepat bila A hidup DAN sedikitnya satu dari B/C hidup. A diketahui hidup, lampu menyala. Berapa keadaan B/C masih mungkin?",
+        "explanation": "B/C dapat hidup-mati, mati-hidup, atau hidup-hidup. Mati-mati gagal sedikitnya satu. Ada tiga, bukan satu keadaan yang dipaksa.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "c13e9dc4962b5a3c73ecb546e4858f951dabff979a988c6a7df7210c1d56d601",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294858",
+            "question_id": "73716",
+            "option_text": "3",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "294860",
+            "question_id": "73716",
+            "option_text": "2",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294862",
+            "question_id": "73716",
+            "option_text": "4",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294864",
+            "question_id": "73716",
+            "option_text": "1",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73716",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga kartu A, B, C dapat dipilih atau tidak. Permainan menerima pilihan tepat bila A dipilih dan setidaknya satu dari B atau C ikut dipilih. Pilihan ternyata diterima. Berapa kelompok kartu berbeda yang mungkin?",
+      "new_options": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "new_explanation": "A wajib dipilih. B/C dapat B saja, C saja, atau keduanya. Kelompok yang sah adalah AB, AC, ABC.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73718,
+      "number": 90,
+      "action": "revise",
+      "competency": "Pemeriksaan minimum",
+      "old": {
+        "id": "73718",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat kartu mempunyai dua sisi: satu angka, satu warna. Yang terlihat 2, 3, merah, biru. Aturan yang diuji “jika sisi angka genap, sisi warna merah”. Kartu minimum yang harus dibalik untuk mencari pelanggaran ialah ....",
+        "explanation": "Kartu 2 dapat mempunyai warna bukan merah. Kartu biru dapat menyembunyikan angka genap. Kartu ganjil dan kartu merah tidak bisa sendiri melanggar arah genap→merah.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "d35d5a7f4241aca7ea5bb85e0e4597084fc7f5cffde9d55c8c88ef99b39fd92f",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294866",
+            "question_id": "73718",
+            "option_text": "3 dan merah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294868",
+            "question_id": "73718",
+            "option_text": "semua kecuali 2",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294870",
+            "question_id": "73718",
+            "option_text": "2 dan biru",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "294872",
+            "question_id": "73718",
+            "option_text": "2 dan merah",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73718",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Empat kartu memiliki sisi angka dan sisi gambar. Sisi yang terlihat berturut-turut adalah 4, 7, bintang, dan bulan. Aturannya: setiap kartu yang angkanya genap harus bergambar bintang. Kartu mana yang perlu dibalik untuk memastikan aturan pada empat kartu itu dengan pemeriksaan sesedikit mungkin?",
+      "new_options": [
+        "4 dan bintang",
+        "7 dan bulan",
+        "4 dan bulan",
+        "bintang dan bulan"
+      ],
+      "new_explanation": "Kartu 4 harus diperiksa apakah bergambar bintang; kartu bulan harus diperiksa apakah angkanya ganjil. Kartu 7 tidak terkena syarat genap, dan kartu bintang tidak dapat melanggar syarat gambar.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73720,
+      "number": 91,
+      "action": "revise",
+      "competency": "Kombinasi ciri",
+      "old": {
+        "id": "73720",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Keping hanya merah/biru dan bulat/kotak. Aturan menyatakan semua merah bulat dan semua kotak biru. Berapa jenis keping yang masih diizinkan dari empat kombinasi?",
+        "explanation": "Merah-kotak dilarang oleh kedua aturan. Merah-bulat, biru-bulat, biru-kotak diizinkan. Dua aturan itu tidak melarang biru-bulat.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "df829eeed5d0480af17dab2b9b3d000f1ccef9d0ce5b57e429ef7d61d24c3f57",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294874",
+            "question_id": "73720",
+            "option_text": "1",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294876",
+            "question_id": "73720",
+            "option_text": "2",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294878",
+            "question_id": "73720",
+            "option_text": "3",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "294880",
+            "question_id": "73720",
+            "option_text": "4",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73720",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Kartu memiliki satu warna merah/biru, satu bentuk segitiga/lingkaran, dan satu ukuran besar/kecil. Semua kartu merah berbentuk lingkaran. Semua kartu kecil berwarna biru. Kartu biru besar harus segitiga. Berapa macam kombinasi ciri yang diperbolehkan?",
+      "new_options": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "new_explanation": "Kartu merah hanya boleh lingkaran besar. Kartu biru kecil boleh dua bentuk, sedangkan biru besar hanya segitiga. Total 1+2+1=4.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73722,
+      "number": 92,
+      "action": "revise",
+      "competency": "Pernyataan dan kebenaran",
+      "old": {
+        "id": "73722",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga catatan tentang satu kartu: A “merah”, B “bertitik”, C “tepat satu dari merah/bertitik”. Tepat satu catatan salah dan dua benar. Kombinasi yang mustahil ialah ....",
+        "explanation": "Jika tidak merah/tidak bertitik, A/B/C semuanya salah. Tiga kombinasi lain masing-masing membuat tepat satu salah: C, B, atau A.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "e6373ce58f94e315ce9d2837df2c3ebba37c45d81c2d21485d60a4834d315fe3",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294882",
+            "question_id": "73722",
+            "option_text": "bertitik tanpa merah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294884",
+            "question_id": "73722",
+            "option_text": "merah dan bertitik",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294886",
+            "question_id": "73722",
+            "option_text": "merah tanpa titik",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294888",
+            "question_id": "73722",
+            "option_text": "tidak merah dan tidak bertitik",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73722",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Rani menulis tiga catatan tentang satu kartu: “merah”, “bulat”, dan “tidak merah atau tidak bulat, atau keduanya”. Tepat dua catatan benar dan satu salah. Berapa kombinasi warna merah/tidak merah dan bentuk bulat/tidak bulat yang mungkin?",
+      "new_options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "new_explanation": "Merah-bulat membuat dua catatan pertama benar. Merah-tidak bulat membuat catatan pertama dan ketiga benar. Tidak merah-bulat membuat kedua dan ketiga benar. Tidak merah-tidak bulat hanya membuat satu benar. Jadi tiga kombinasi.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73724,
+      "number": 93,
+      "action": "revise",
+      "competency": "Kontradiksi rantai",
+      "old": {
+        "id": "73724",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Aturan loker: jika A dipilih maka B tidak dipilih; jika B tidak dipilih maka C dipilih. A dipilih, tetapi petugas mencatat C tidak dipilih. Kesimpulan tepat ialah ....",
+        "explanation": "A memaksa B tidak, kemudian C ya. Catatan C tidak bertentangan dengan rantai itu. Data belum menentukan catatan mana yang salah tanpa pemeriksaan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "3ab474ae0b71c857ff63fe9937678d943943e10e040900e0ea12e15615e12172",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294890",
+            "question_id": "73724",
+            "option_text": "A dan C sama-sama dipilih pasti tidak masalah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294892",
+            "question_id": "73724",
+            "option_text": "B pasti dipilih dan tidak dipilih dianggap sama",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294894",
+            "question_id": "73724",
+            "option_text": "catatan tidak dapat semuanya benar bersama aturan; telusuri A/B/C, bukan mengaku sistem konsisten",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "294896",
+            "question_id": "73724",
+            "option_text": "tidak ada hubungan antar kalimat",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73724",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Jika Dita ikut permainan A, ia harus ikut permainan B. Jika ikut B, ia tidak boleh ikut C. Catatan menunjukkan Dita ikut A dan C sekaligus. Kedua aturan pasti berlaku. Manakah simpulan yang benar?",
+      "new_options": [
+        "Dita pasti ikut semua permainan.",
+        "Dita pasti tidak ikut B tetapi catatan A benar.",
+        "Setidaknya satu catatan keikutsertaan A atau C salah.",
+        "Catatan A dan C dapat keduanya benar."
+      ],
+      "new_explanation": "Ikut A memaksa ikut B, lalu tidak ikut C. Jadi A dan C tidak dapat sama-sama benar; perlu memeriksa catatan.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73726,
+      "number": 94,
+      "action": "revise",
+      "competency": "Aturan pilihan",
+      "old": {
+        "id": "73726",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat kartu A/B/C/D masing-masing dipilih atau tidak. A dipilih tepat bila B tidak; C dipilih tepat bila A; D dipilih tepat bila B. Jika tepat dua kartu dipilih, ada berapa kelompok pilihan?",
+        "explanation": "Jika A ya, B tidak, C ya, D tidak: A-C. Jika A tidak, B ya, C tidak, D ya: B-D. Keduanya dua kartu dan tak ada keadaan lain.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "908ee4018b802e2ebb3fc402727f9d4465058e490808f6209fe87d43034e2268",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294898",
+            "question_id": "73726",
+            "option_text": "3",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294900",
+            "question_id": "73726",
+            "option_text": "4",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294902",
+            "question_id": "73726",
+            "option_text": "1",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294904",
+            "question_id": "73726",
+            "option_text": "2",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73726",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Empat kartu A, B, C, D dipilih atau tidak. Tepat satu dari A dan B harus terpilih. C hanya terpilih jika A terpilih. D harus terpilih jika B terpilih. Pilih tepat dua kartu. Berapa kelompok sah?",
+      "new_options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "new_explanation": "Jika A terpilih, B tidak, maka satu kartu tambahan dapat C atau D. Jika B terpilih, D wajib terpilih dan C tidak boleh. Kelompok sah AC, AD, BD.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73728,
+      "number": 95,
+      "action": "revise",
+      "competency": "Cakupan kelompok",
+      "old": {
+        "id": "73728",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Setiap anggota regu P anggota klub Q. Ada anggota Q yang membawa buku. Apakah pasti ada anggota P yang membawa buku?",
+        "explanation": "Keberadaan pembawa buku di himpunan lebih luas tidak menentukan irisan dengan bagian P. Perlu bukti anggota pembawa buku itu termasuk P.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "71d04f2b4fbec6e2af968f8a996f9c1d323ca715860d3c09166af0577234ebe4",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294906",
+            "question_id": "73728",
+            "option_text": "pasti semua P membawa buku",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294908",
+            "question_id": "73728",
+            "option_text": "mustahil P membawa buku",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294910",
+            "question_id": "73728",
+            "option_text": "pasti, karena P bagian Q",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294912",
+            "question_id": "73728",
+            "option_text": "belum; pembawa buku di Q dapat semuanya berada di luar P",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73728",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Setiap anggota klub musik juga anggota klub seni. Di klub seni ada tiga anak yang memainkan alat musik tiup. Informasi tambahan mana yang cukup untuk memastikan setidaknya seorang anggota klub musik memainkan alat tiup?",
+      "new_options": [
+        "Klub seni memiliki lebih dari tiga anggota.",
+        "Semua anggota klub musik berada di klub seni.",
+        "Klub seni berlatih pada hari Rabu.",
+        "Satu dari tiga pemain alat tiup tercatat sebagai anggota klub musik."
+      ],
+      "new_explanation": "Pemain alat tiup berada dalam himpunan klub seni yang lebih luas. Untuk memastikan irisan, perlu bukti bahwa setidaknya satu pemain tersebut masuk klub musik.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73730,
+      "number": 96,
+      "action": "revise",
+      "competency": "Perbandingan dua aturan",
+      "old": {
+        "id": "73730",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Aturan “kartu diterima tepat bila memiliki label ATAU stempel, termasuk keduanya”. Empat jenis awal: label saja, stempel saja, keduanya, tidak keduanya. Satu jenis ditolak. Pernyataan yang dipaksa ialah ....",
+        "explanation": "ATAU inklusif menerima tiga kombinasi yang memiliki sedikitnya satu. Hanya kombinasi keduanya tidak ada yang ditolak.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "731432ea6250c2733b7d2b4d540de41eb67f28939efc629dff26d29ee63ca137",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294914",
+            "question_id": "73730",
+            "option_text": "label saja ditolak",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294916",
+            "question_id": "73730",
+            "option_text": "jenis keduanya ditolak",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294918",
+            "question_id": "73730",
+            "option_text": "stempel saja ditolak",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294920",
+            "question_id": "73730",
+            "option_text": "jenis tanpa label dan tanpa stempel ditolak",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73730",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Empat jenis kartu adalah bergaris saja, bertitik saja, keduanya, dan tanpa keduanya. Aturan pertama menerima kartu yang punya setidaknya satu ciri. Aturan kedua menerima kartu yang punya tepat satu ciri. Jenis mana berubah dari diterima menjadi ditolak?",
+      "new_options": [
+        "Kartu bergaris saja.",
+        "Kartu bertitik saja.",
+        "Kartu tanpa garis dan titik.",
+        "Kartu yang bergaris dan bertitik."
+      ],
+      "new_explanation": "Aturan pertama menerima tiga jenis, aturan kedua hanya dua yang punya satu ciri. Kartu dengan dua ciri berubah status; kartu tanpa keduanya tetap ditolak.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73732,
+      "number": 97,
+      "action": "revise",
+      "competency": "Susunan bersyarat",
+      "old": {
+        "id": "73732",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "A/B/C harus mengisi tiga tempat sekali masing-masing. Jika A di tempat 1 maka B di 2; C tidak boleh 3. Berapa susunan yang memenuhi?",
+        "explanation": "Dengan A di 1, aturan memaksa B 2/C 3 yang melanggar C. Jadi A bukan 1. Dari susunan dengan C bukan 3 dan A bukan 1, yang sah B-A-C justru C 3 dilarang; kandidat B-C-A, C-A-B, C-B-A adalah tiga.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "615916c0c351073897f2e26d81dcda62a9b19acbda2e90560da8427152b06738",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294922",
+            "question_id": "73732",
+            "option_text": "3",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "294924",
+            "question_id": "73732",
+            "option_text": "2",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294926",
+            "question_id": "73732",
+            "option_text": "4",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294928",
+            "question_id": "73732",
+            "option_text": "5",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73732",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Empat kartu A, B, C, D disusun sekali masing-masing. Jika A di posisi 1, B wajib di posisi 2. C harus di posisi 3 atau 4. D tidak boleh posisi 4. Berapa susunan yang memenuhi?",
+      "new_options": [
+        "8",
+        "5",
+        "6",
+        "7"
+      ],
+      "new_explanation": "Jika C ketiga, tiga susunan sah adalah BDCA, DACB, DBCA. Jika C keempat, D berada di tiga tempat awal. Dari enam susunan A/B/D, hanya ADB tidak sah karena A pertama tetapi B bukan kedua. Jadi lima susunan sah lainnya, total delapan.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73734,
+      "number": 98,
+      "action": "revise",
+      "competency": "Syarat perlu bertingkat",
+      "old": {
+        "id": "73734",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Aturan kartu X: jika merah maka bulat; jika bulat maka mempunyai label. X tidak mempunyai label. Kesimpulan paling kuat tentang merah/bulat ialah ....",
+        "explanation": "Tidak berlabel menolak bulat karena bulat wajib label. Tidak bulat lalu menolak merah karena merah wajib bulat. Warna selain merah belum ditentukan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "f5c563cc728fedef4286f08862201eb11421db8487998571a05d77b8ddd5c69e",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294930",
+            "question_id": "73734",
+            "option_text": "X merah tetapi tidak bulat",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294932",
+            "question_id": "73734",
+            "option_text": "X bulat tetapi bukan merah",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294934",
+            "question_id": "73734",
+            "option_text": "X tidak bulat dan tidak merah",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "294936",
+            "question_id": "73734",
+            "option_text": "warna belum pasti tetapi X pasti bulat",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73734",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Kartu emas wajib bertanda lingkaran. Setiap kartu bertanda lingkaran wajib mempunyai nomor. Kartu L tidak bernomor. Pernyataan mana pasti benar?",
+      "new_options": [
+        "L kartu emas tetapi tanpa lingkaran.",
+        "L memiliki lingkaran tetapi bukan emas.",
+        "L tidak bertanda lingkaran dan bukan kartu emas.",
+        "L bukan emas tetapi pasti memiliki lingkaran."
+      ],
+      "new_explanation": "Tidak bernomor berarti tidak dapat memiliki lingkaran. Tidak memiliki lingkaran berarti tidak dapat termasuk kartu emas.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73736,
+      "number": 99,
+      "action": "revise",
+      "competency": "Memastikan arah terbalik",
+      "old": {
+        "id": "73736",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua aturan P→Q dan Q→R benar. Kartu memenuhi R. Informasi tambahan mana cukup untuk memastikan P tanpa membalik aturan yang belum diberikan?",
+        "explanation": "Dari R saja P belum mengikuti dua aturan awal. Tambahan R→P memberi arah yang dibutuhkan untuk kartu tersebut. Mengulang arah lama tidak membantu.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "40612532e7c7ebd4158a32a1b975575413fec7d3fa708e57bdb0d982e83254b8",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294938",
+            "question_id": "73736",
+            "option_text": "mengetahui Q boleh berwarna lain",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294940",
+            "question_id": "73736",
+            "option_text": "mengetahui kartu lain tidak R",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294942",
+            "question_id": "73736",
+            "option_text": "hanya mengulang P→Q",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294944",
+            "question_id": "73736",
+            "option_text": "aturan R→P juga telah diperiksa benar",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73736",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Semua peserta kelompok P masuk Q dan semua anggota Q masuk R. Fara anggota R. Syarat tambahan mana cukup untuk memastikan Fara anggota P?",
+      "new_options": [
+        "Setiap anggota P juga masuk R.",
+        "Fara belum tentu anggota P.",
+        "Ada seorang anggota R yang tidak masuk Q.",
+        "Setiap anggota R juga masuk P."
+      ],
+      "new_explanation": "Dua aturan awal menjamin P masuk R, bukan kebalikannya. Jika setiap R masuk P, Fara yang masuk R pasti masuk P.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    },
+    {
+      "id": 73738,
+      "number": 100,
+      "action": "revise",
+      "competency": "Syarat yang wajib",
+      "old": {
+        "id": "73738",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga syarat izin A, B, C masing-masing ya/tidak. Proyek boleh jalan tepat bila A DAN B, atau A DAN C, termasuk bila semuanya ya. Jenis pemeriksaan pertama yang paling dapat langsung menggugurkan ketika hasilnya tidak ialah ....",
+        "explanation": "Dua jalur dapat ditulis A dan (B atau C). A tidak cukup sendiri untuk meloloskan, tetapi A tidak langsung menggugurkan kedua jalur. B atau C tidak hanya menutup salah satu jalur.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/02-pernyataan-bersyarat-dan-aturan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "90752d8dc987314e221966c0b666cef2c0c9fbb90dc6a9f50ad7ffe957371d48",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "294946",
+            "question_id": "73738",
+            "option_text": "periksa A, karena kedua jalur memerlukannya",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "294948",
+            "question_id": "73738",
+            "option_text": "periksa C, karena semua jalur memerlukan C",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294950",
+            "question_id": "73738",
+            "option_text": "periksa B, karena semua jalur memerlukan B",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294952",
+            "question_id": "73738",
+            "option_text": "periksa apa pun pasti sama",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73738",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Izin permainan diperoleh tepat ketika kartu peserta tersedia DAN (persetujuan guru ATAU persetujuan panitia tersedia). Persetujuan dari keduanya juga diterima. Pemeriksaan mana dapat langsung memastikan permainan belum diizinkan ketika syarat itu tidak tersedia, tanpa memeriksa syarat lain?",
+      "new_options": [
+        "Kartu peserta",
+        "Persetujuan guru",
+        "Persetujuan panitia",
+        "Salah satu persetujuan yang dipilih secara acak"
+      ],
+      "new_explanation": "Kartu peserta diperlukan pada kedua jalur izin. Tidak adanya kartu menolak keduanya. Ketiadaan satu persetujuan belum cukup karena persetujuan lain mungkin ada.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural statements, conditional inference, explicitly necessary and sufficient rules, counterexamples, nonmonotonic selection and combination models; ID and tier preserved."
+    }
+  ],
+  "alias_sources": []
+}

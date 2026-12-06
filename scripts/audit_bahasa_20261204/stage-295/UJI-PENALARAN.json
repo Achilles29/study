@@ -1,0 +1,368 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "7a34e20f9dfacb76b4047c0889e148576ee45761c899203dcb000a0546d1d623",
+  "scope": "All forty semantic checks; 28 original bounded aspects rerun prior to revision; #61/75/80/83 independently checked on updated conditions.",
+  "original_verifier_sha256": "ffbb75fe9b4d2155d656e969698fbfe33e395e386e803cb8d077976c7397d3e4",
+  "records": [
+    {
+      "number": 61,
+      "id": 43762,
+      "key": "C",
+      "answer": "Q dipotong dan R tetap utuh; kredit empat baris.",
+      "reason": "Online leaf only Q credit3. Root R credit1 but must remain intact; S credit2 exceeds budget with Q. One-layout adjustment Q cropped/R intact satisfies4 lines.",
+      "updated_model": {
+        "valid_layouts": [
+          [
+            "Q",
+            "R",
+            true,
+            false
+          ]
+        ]
+      },
+      "old_model_not_applied": "Problem strengthened or changed; current proof recorded."
+    },
+    {
+      "number": 62,
+      "id": 43764,
+      "key": "D",
+      "answer": "Slide 1 mencantumkan Wulan sebagai pembuat; slide 2 mencantumkan Wulan serta perubahan warna oleh tim.",
+      "reason": "Same source Wulan, slide1 no modification; slide2 color modified by team. Separate outputs require corresponding source/change notes."
+    },
+    {
+      "number": 63,
+      "id": 43766,
+      "key": "D",
+      "answer": "Arum 5, Bima 7, Caca 3",
+      "reason": "Bima=Arum+2 gives either3/5 with Caca7 failing Caca<Bima, or5/7 and Caca3 satisfying. Unique second.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 43768,
+      "key": "D",
+      "answer": "Cocokkan gambar dengan bukti izin B, lalu betulkan sumber dan catatan pemotongannya.",
+      "reason": "Actual item B allows print and crop; A credit is wrong reference. Verify B source and correct actual change, no need to discard under stated conditions."
+    },
+    {
+      "number": 65,
+      "id": 43770,
+      "key": "D",
+      "answer": "pindahkan K ke depan, lalu L ke depan; dua tindakan",
+      "reason": "L/G/K/H moving K front gives L/G/H/K then L front G/H/K/L. One move L only leaves K/H reversed, minimum two.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 43772,
+      "key": "B",
+      "answer": "Pertahankan kredit yang benar dan hilangkan klaim dukungan yang belum memiliki bukti.",
+      "reason": "Permission for use and credit doesn't establish endorsement. Keep valid attribution and remove unsupported endorsement."
+    },
+    {
+      "number": 67,
+      "id": 43774,
+      "key": "C",
+      "answer": "gambar 6×4, kredit 1 baris di bawah; tinggi seluruhnya 5",
+      "reason": "Original ratio12:8=3:2, available height4 after credit, width7, integer sizes3×2 and6×4, maximum6×4 with credit one.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 43776,
+      "key": "C",
+      "answer": "Laman memakai P, kartu jual memakai Q, pajangan kelas dapat memakai salah satu.",
+      "reason": "P allowed class/online but no sale, Q class/sale but no online. Online only P, sale only Q, class either.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 43778,
+      "key": "A",
+      "answer": "Lani tetap pembuat dan Citra penyusun; suntingan gambar Beni tidak lagi dicantumkan sebagai isi versi yang dipakai.",
+      "reason": "Use original Lani without Beni's image modification, Citra layout unchanged. Current work credit reflects actual contributions; separate historical log may remain."
+    },
+    {
+      "number": 70,
+      "id": 43780,
+      "key": "A",
+      "answer": "Versi kelas bisa memakai P yang dipotong; versi laman perlu tata letak agar Q utuh atau gunakan bahan lain yang sesuai.",
+      "reason": "P classroom and crop permitted, not online. Q online and intact only; online layout must accept intact Q or new authorized material.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 43782,
+      "key": "D",
+      "answer": "belum dapat dipastikan apakah A atau C salah karena kedua kemungkinan sama-sama memenuhi bukti",
+      "reason": "A/C must have same creator; A→Raka or C→Nina both change one relation while B remains Nina. Can't select one without more evidence.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 43784,
+      "key": "D",
+      "answer": "Q ditambah R: tiga baris",
+      "reason": "Q contains origin+permission two lines, R creator one, full coverage3. P+S costs4; other options omit a part.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 43786,
+      "key": "A",
+      "answer": "Keterangan pemotongan pada versi pertama yang masih terbawa.",
+      "reason": "V2 derives V1 cropped, then added arrow. Both actual changes still carried; all-source/change notes required."
+    },
+    {
+      "number": 74,
+      "id": 43788,
+      "key": "D",
+      "answer": "J tetap terlihat dalam foto poster, sehingga pemakaian dalam laman umum memerlukan izin yang sesuai.",
+      "reason": "Photo of poster still includes J, class-only permission not automatically covering public display; review separate usage."
+    },
+    {
+      "number": 75,
+      "id": 43790,
+      "key": "D",
+      "answer": "3 buku: dua biasa dan satu khusus.",
+      "reason": "At least one of each type, two ordinary and one special require P4 Q5 feasible. Four with special require at least5 P, impossible. One ordinary two special P5 also impossible.",
+      "updated_model": {
+        "valid_counts": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "maximum": 3
+      },
+      "old_model_not_applied": "Problem strengthened or changed; current proof recorded."
+    },
+    {
+      "number": 76,
+      "id": 43792,
+      "key": "A",
+      "answer": "X oleh Caca, Y oleh Bela, Z oleh Arka.",
+      "reason": "Only unframed Y is Bela. Caca not Z, remaining X for Caca and Z for Arka.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 43794,
+      "key": "D",
+      "answer": "A dan B berasal dari gambar tim; C dari luar, D dari C dengan tambahan panah oleh tim.",
+      "reason": "A original team, B copied A, C outside authorized, D derivative of C with team arrow. Editing does not confer original authorship."
+    },
+    {
+      "number": 78,
+      "id": 43796,
+      "key": "D",
+      "answer": "Pertahankan kredit bersama pada berkas lengkap dan sertakan kredit pada salinan halaman 2 yang dikirim sendiri.",
+      "reason": "Full two-page package can carry shared credit; standalone page2 must have own, while existing complete-package credit preserved."
+    },
+    {
+      "number": 79,
+      "id": 43798,
+      "key": "A",
+      "answer": "Catatan Q mungkin lengkap, tetapi salah rujukan untuk P. Cocokkan kembali tujuan sumber dengan gambar P.",
+      "reason": "Full Q source note is irrelevant to P; link must lead to actual P trace. Completeness and correct association distinct."
+    },
+    {
+      "number": 80,
+      "id": 43800,
+      "key": "C",
+      "answer": "Letakkan berdampingan; keduanya memakai seluruh ruang isi, kredit tetap terlihat.",
+      "reason": "6×3 plus 4×3 fills 10×3 width/height and area30 with no overlap; credit row independent. Vertical height6 cannot fit.",
+      "updated_model": {
+        "remaining_body_area": 0
+      },
+      "old_model_not_applied": "Problem strengthened or changed; current proof recorded."
+    },
+    {
+      "number": 81,
+      "id": 43802,
+      "key": "B",
+      "answer": "Gambar diganti, tetapi empat kolom kredit lama masih penuh dan merujuk gambar yang berbeda.",
+      "reason": "Four fields can be filled with old unrelated source after replacement. Automatic completeness check does not verify matching content.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 43804,
+      "key": "A",
+      "answer": "Gunakan gambar berizin hanya untuk poster Lestari; gunakan ilustrasi tim untuk Sungai.",
+      "reason": "Permission specifically Lestari poster; Sungai not included. Own original suitable illustration can support second event."
+    },
+    {
+      "number": 83,
+      "id": 43806,
+      "key": "D",
+      "answer": "2 lembar: A+C dan B+D, atau A+D dan B+C.",
+      "reason": "Credit lengths2,2,1,1 total6; capacity3/leaf → at least2. Valid pair partitions A+C/B+D or A+D/B+C, A+B overloaded.",
+      "updated_model": {
+        "minimum_sheets": 2,
+        "valid_partitions": [
+          [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "D"
+            ]
+          ],
+          [
+            [
+              "A",
+              "D"
+            ],
+            [
+              "B",
+              "C"
+            ]
+          ]
+        ]
+      },
+      "old_model_not_applied": "Problem strengthened or changed; current proof recorded."
+    },
+    {
+      "number": 84,
+      "id": 43808,
+      "key": "C",
+      "answer": "Tiga catatan P/Q/R, dengan penanda tiap pemakaian dan keterangan suntingan P/Q yang sesuai.",
+      "reason": "Seven objects originate P/Q/R; three source notes with links for each object plus both modifications fully covers, not seven creators.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 43810,
+      "key": "B",
+      "answer": "2 buku lengkap.",
+      "reason": "One book three prints and two covers two prints =5; remaining3 allows one cover completed using2 or one book3, cannot complete both covers4. Total2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 43812,
+      "key": "D",
+      "answer": "Nala pemotret, Tono penulis, Mira penyunting, Sinta penata letak.",
+      "reason": "Layout last Sinta because all other stages precede. Mira third cannot be photographer or writer, so editor. Tono not photographer so writer, Nala photograph.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 43814,
+      "key": "A",
+      "answer": "Pertahankan kotak tengah yang memperlihatkan akar dan sediakan catatan sumber lengkap di kotak luar.",
+      "reason": "Middle frame shows stem/root/soil; source note lies outside and authorized extra box supplies accurate source. Other plans omit source or violate fixed frame."
+    },
+    {
+      "number": 88,
+      "id": 43816,
+      "key": "B",
+      "answer": "Belum dapat memastikan P atau Q dari bentuk saja. Telusuri catatan asal yang sah atau gunakan bahan lain dengan sumber jelas.",
+      "reason": "Two visually identical fictional works by different authors; appearance cannot determine which. Verified provenance or replacement required.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 43818,
+      "key": "B",
+      "answer": "Gunakan H1 setelah mencocokkan berkas dan izin, atau peroleh izin sesuai untuk H2; pertahankan kode dan sumber yang tepat.",
+      "reason": "Actual H2 online intact only; print-and-crop needs H1 or newly confirmed permission for H2, actual code must match.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 43820,
+      "key": "C",
+      "answer": "Izin cetak Q menjadi ya; lima isian lainnya tetap.",
+      "reason": "Q online yes print no violates implication. Turning Q online off breaks same Q/R online rule; only changing Q print yes repairs both with one change.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 43822,
+      "key": "C",
+      "answer": "4–5.",
+      "reason": "Intersection visible rows2–5; rows2/3 occupied; only consecutive available pair4/5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 43824,
+      "key": "A",
+      "answer": "Balik dahulu, kemudian potong dua petak paling kiri.",
+      "reason": "Reverse ABCDE→EDCBA, then remove first two→CBA. Reverse after removing AB yields EDC instead. Correct order reverse then crop fictional cards.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 43826,
+      "key": "D",
+      "answer": "A untuk tiga pemakaian; C sebagai asal D dengan keterangan perubahan; B tidak dirujuk pada keluaran itu.",
+      "reason": "A repeated three times same source; D derives C; B absent. Credit A and C with D change, no B needed in output.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 43828,
+      "key": "C",
+      "answer": "C dan D, tiga langkah.",
+      "reason": "C covers K1/K2 cost2 and D K4 cost1 total3. A+B covers cost4; A+D lacks K2, B alone lacks K1.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 43830,
+      "key": "B",
+      "answer": "P boleh dicetak; izin daring Q belum dapat dipastikan hanya dari izin cetaknya",
+      "reason": "Forward implication online⇒print gives P print; print⇒online not stated, Q might or might not be allowed. Some print not online doesn't determine Q.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 43832,
+      "key": "C",
+      "answer": "Pisahkan kotak petunjuk dan kredit, pastikan keduanya terbaca tanpa menutup isi lain, lalu ekspor ulang.",
+      "reason": "Two visible states swap which overlap layer is front. Separating boxes in available space resolves cause; export then contains image, instruction and credit."
+    },
+    {
+      "number": 97,
+      "id": 43834,
+      "key": "A",
+      "answer": "P, karena jumlah tiga menyingkirkan Q dan log menyingkirkan R.",
+      "reason": "Three leaves matches P or R; verified not Caca rules out R. Q five contradicts observed three intact. Only P.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 43836,
+      "key": "B",
+      "answer": "Belum ada: Dira perlu I untuk versi baru, Eko perlu B, Fani perlu I.",
+      "reason": "Dira changed content invalidates I for current version but unchanged materials B remains. Eko lacks B, Fani lacks I. None ready.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 43838,
+      "key": "B",
+      "answer": "Tiga entri tetap cukup, tetapi gambar keenam belum dapat dipasangkan ke sumbernya.",
+      "reason": "Sixth belongs to known three creators, so still3 entries, but assignment unknown; known five mappings remain valid.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 43840,
+      "key": "B",
+      "answer": "X, Y, E; tiga langkah.",
+      "reason": "X essential current content but resets credit; Y must follow X, E after both. Exactly3 steps necessary and enough.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

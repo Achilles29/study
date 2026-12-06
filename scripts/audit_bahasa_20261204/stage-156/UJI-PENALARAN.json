@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard items checked independently using art-layer, pattern, visual evidence and finite constraints; not empirical difficulty",
+  "plan_sha256": "7ed05862acc9e6ff608b9318c013496aecfe5c984111464c0e68292ad03bd338",
+  "checks": [
+    {
+      "number": 61,
+      "id": 58762,
+      "key": "B",
+      "answer": "Petak 4",
+      "reason": "At positions2 and6 only cap pairs2/4 and4/6 available, so4 necessarily repeated."
+    },
+    {
+      "number": 62,
+      "id": 58764,
+      "key": "B",
+      "answer": "4 lembar",
+      "reason": "Need one circle sheet, at least three triangle sheets."
+    },
+    {
+      "number": 63,
+      "id": 58766,
+      "key": "B",
+      "answer": "Segitiga kiri bawah, bulat kanan atas.",
+      "reason": "{'triangle': (0, 1), 'dot': (1, 0)}"
+    },
+    {
+      "number": 64,
+      "id": 58768,
+      "key": "A",
+      "answer": "R, Q, P",
+      "reason": "[('R', 'Q', 'P')]"
+    },
+    {
+      "number": 65,
+      "id": 58770,
+      "key": "C",
+      "answer": "Alat merah setelah cap urutan ketiga yang berwarna merah selesai, sebelum cap hijau",
+      "reason": "Keep R/B, replace last-used R with G; B still needed final. Exhaustive minimum1."
+    },
+    {
+      "number": 66,
+      "id": 58772,
+      "key": "A",
+      "answer": "Pada uji ini, cap dengan cat tipis jelas pada kedua cara menekan.",
+      "reason": "Thin all clear, thick all blurred at both compared conditions; limited observations."
+    },
+    {
+      "number": 67,
+      "id": 58774,
+      "key": "C",
+      "answer": "9 titik",
+      "reason": "12 sightings minus 3 distinct overlaps, no triple."
+    },
+    {
+      "number": 68,
+      "id": 58776,
+      "key": "D",
+      "answer": "4 daun",
+      "reason": "A/B exchange2, D substitution requires old out and reserve in2; minimal four position changes."
+    },
+    {
+      "number": 69,
+      "id": 58778,
+      "key": "B",
+      "answer": "Cap A, cap B, lem A, lem B",
+      "reason": "Of provided options only both gap constraints and precedence hold."
+    },
+    {
+      "number": 70,
+      "id": 58780,
+      "key": "D",
+      "answer": "Empat tanda pola berbeda; dua dicetak dua kali.",
+      "reason": "Diagram P subset Q; union4 intersection2."
+    },
+    {
+      "number": 71,
+      "id": 58782,
+      "key": "B",
+      "answer": "Dua tekanan, P dan R boleh dalam urutan mana pun",
+      "reason": "P fixes2 and1; R fills4 and3, disjoint; both needed."
+    },
+    {
+      "number": 72,
+      "id": 58784,
+      "key": "C",
+      "answer": "P dan R",
+      "reason": "[('P', 'R')]"
+    },
+    {
+      "number": 73,
+      "id": 58786,
+      "key": "D",
+      "answer": "Dua jenis cukup, dan pasangan mana pun dari P/Q/R mencukupi",
+      "reason": "All pairs cover all three tested material types; no single does."
+    },
+    {
+      "number": 74,
+      "id": 58788,
+      "key": "A",
+      "answer": "P campuran, Q seluruhnya biru, R seluruhnya merah.",
+      "reason": "[('M', 'B', 'R')]"
+    },
+    {
+      "number": 75,
+      "id": 58790,
+      "key": "B",
+      "answer": "5, 4, 3, 2",
+      "reason": "Every shorter ribbon below longer one would be entirely hidden, so strictly descending length bottom to top."
+    },
+    {
+      "number": 76,
+      "id": 58792,
+      "key": "A",
+      "answer": "R saja",
+      "reason": "{'P': 1, 'Q': 1, 'R': 2}"
+    },
+    {
+      "number": 77,
+      "id": 58794,
+      "key": "C",
+      "answer": "Kertas kasar dengan cat tebal, dibandingkan dengan Q",
+      "reason": "Compare paper at same thick paint setting, change paper only."
+    },
+    {
+      "number": 78,
+      "id": 58796,
+      "key": "A",
+      "answer": "P di 2, R di 4, S di 1.",
+      "reason": "[(2, 3, 4, 1)]"
+    },
+    {
+      "number": 79,
+      "id": 58798,
+      "key": "A",
+      "answer": "1 dan 8, serta 3 dan 6.",
+      "reason": "Symmetry forces2/7 and4/5; exactly4 circles, complement1/8 and3/6."
+    },
+    {
+      "number": 80,
+      "id": 58800,
+      "key": "A",
+      "answer": "5 potongan",
+      "reason": "Middle3, upper2, lower5."
+    },
+    {
+      "number": 81,
+      "id": 58802,
+      "key": "C",
+      "answer": "C kuning; B dan D merah",
+      "reason": "[('B', 'R', 'Y', 'R')]"
+    },
+    {
+      "number": 82,
+      "id": 58804,
+      "key": "D",
+      "answer": "Kiri kuning, tengah biru, kanan biru",
+      "reason": "Opaque Q covers middle yellow, no mixing."
+    },
+    {
+      "number": 83,
+      "id": 58806,
+      "key": "C",
+      "answer": "Kedua cara dapat menghasilkan tampilan serupa; bagian tertutup perlu diperiksa untuk mengetahui konstruksinya.",
+      "reason": "One full ribbon or two separate visible ends can yield same front."
+    },
+    {
+      "number": 84,
+      "id": 58808,
+      "key": "D",
+      "answer": "Daun dan bintang; total 2 kali",
+      "reason": "{'d': 1, 'b': 0, 's': 1}"
+    },
+    {
+      "number": 85,
+      "id": 58810,
+      "key": "B",
+      "answer": "Tiga tindakan",
+      "reason": "Opening exactly3 corners needs split (1), remove connected pair (1), remove single (1). Without split only even openings."
+    },
+    {
+      "number": 86,
+      "id": 58812,
+      "key": "A",
+      "answer": "Membawa keduanya menjamin ada rancangan yang pernah berhasil pada setiap pilihan alas; satu rancangan saja belum menjamin",
+      "reason": "P and Q records union all three bases, no future guarantee."
+    },
+    {
+      "number": 87,
+      "id": 58814,
+      "key": "D",
+      "answer": "Dua daun baru terlihat; satu sebelumnya tertutup keduanya.",
+      "reason": "Six hidden union, intersect1, bird-exclusive2."
+    },
+    {
+      "number": 88,
+      "id": 58816,
+      "key": "D",
+      "answer": "2 kemungkinan",
+      "reason": "Consecutive 3 reds occupy one outer end only if start1 or4."
+    },
+    {
+      "number": 89,
+      "id": 58818,
+      "key": "D",
+      "answer": "P, selisih 2 hasil jelas",
+      "reason": "P both rough clear; Q both rough blurred."
+    },
+    {
+      "number": 90,
+      "id": 58820,
+      "key": "C",
+      "answer": "2 urutan",
+      "reason": "[('A', 'B', 'D', 'C'), ('A', 'D', 'B', 'C')]"
+    },
+    {
+      "number": 91,
+      "id": 58822,
+      "key": "B",
+      "answer": "B atau C, keduanya memungkinkan dua perbandingan itu",
+      "reason": "A/B and B/D or A/C and C/D each isolate one variable."
+    },
+    {
+      "number": 92,
+      "id": 58824,
+      "key": "B",
+      "answer": "4 garis tampak; 2 terkena dua tekanan",
+      "reason": "Union4 intersection2."
+    },
+    {
+      "number": 93,
+      "id": 58826,
+      "key": "A",
+      "answer": "Sudah; A kertas dan B daun asli",
+      "reason": "[('K', 'D', 'T')]"
+    },
+    {
+      "number": 94,
+      "id": 58828,
+      "key": "D",
+      "answer": "Empat langkah",
+      "reason": "Exhaustive subdivision model: minimum4 operations."
+    },
+    {
+      "number": 95,
+      "id": 58830,
+      "key": "D",
+      "answer": "P, Q, R",
+      "reason": "[('P', 'Q', 'R')]"
+    },
+    {
+      "number": 96,
+      "id": 58832,
+      "key": "A",
+      "answer": "4 pasangan",
+      "reason": "Swap2/5, equal neighbor pairs1/2,2/3,4/5,5/6."
+    },
+    {
+      "number": 97,
+      "id": 58834,
+      "key": "D",
+      "answer": "Dua P dan satu Q, atau satu P dan dua Q",
+      "reason": "Two mixed selections meet both counts."
+    },
+    {
+      "number": 98,
+      "id": 58836,
+      "key": "B",
+      "answer": "2 tempat",
+      "reason": "Six total presses, four nonempty positions limited2, exactly two second presses."
+    },
+    {
+      "number": 99,
+      "id": 58838,
+      "key": "B",
+      "answer": "P, karena II menunjukkan pita utuh di bawah lingkaran.",
+      "reason": "Two-view diagram confirms one complete ribbon, P preserves construction; Q only appearance."
+    },
+    {
+      "number": 100,
+      "id": 58840,
+      "key": "A",
+      "answer": "B",
+      "reason": "[(2, 1, 4, 3)]"
+    }
+  ]
+}

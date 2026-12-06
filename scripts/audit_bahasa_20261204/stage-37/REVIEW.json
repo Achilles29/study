@@ -1,0 +1,61 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "758bd804b23f5a8a97c0cef64fa14ebd619b5490b9c711aad87772c3ece11ee5",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 originals use 10-row identical option/explanation blocks. Old #18 confuses calm sound with tempo unless timing described, #51 described hand/foot pictograms though actual image contains text, #70 contradicts readiness with starting, #99 assumes first part finished. Revisions address rhythmic movement, beat and tempo versus volume, movement sequence and intentional rests, synchronization, observation, feedback, re-entry and stop cues, adapted participation and space. Audible cues are explicitly described in text; no missing audio required.",
+  "selected_post_reading_corrections": {
+    "4": "Temporal spacing explicit.",
+    "13": "Tempo vs volume.",
+    "17": "Different approved movement, same timing.",
+    "18": "Visual beat cue.",
+    "31": "No unrequested movement explicit.",
+    "35": "Intentional one-beat rest.",
+    "37": "Arm positions specified by beat.",
+    "46": "Assess common timing despite different movement.",
+    "51": "Read actual word panels, not nonexistent pictograms.",
+    "53": "Ready is not beat one.",
+    "54": "Clap only marked beats; rest intentional.",
+    "62": "Separate timing vs sequence.",
+    "64": "Track two arms independently.",
+    "67": "Need timing observations not only total counts.",
+    "68": "Same participant and movement, approved tempos.",
+    "69": "Rejoin at next cycle start.",
+    "70": "Same start, tempo, finish with different approved motions.",
+    "71": "Locate rests within two cycles.",
+    "73": "Only requested sequence change.",
+    "74": "Same four beats, different active movements.",
+    "76": "Body displacement on step, not on claps.",
+    "77": "Simultaneous complementary group tasks.",
+    "81": "Swap leader responsibilities after complete two-part sequence.",
+    "84": "Different approved form and same rhythmic timing.",
+    "85": "Beat counts vs active movements distinct.",
+    "87": "Two factors simultaneously changed.",
+    "88": "Constraint-based card arrangement.",
+    "90": "Infer from stated actual movement observations.",
+    "93": "Correct only erroneous card.",
+    "94": "Record between matching photos proves change.",
+    "100": "New evidence only for corrected criterion."
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      51
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original 1000x400 source opened: Kartu gerak dari kiri; panel 1 TEPUK, 2 TEPUK, 3 LANGKAH. Source/native pixels matched. New question asks third beat using actual card. No invented pictograms or missing audio."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/pjok.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33612/1/6.%20Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "PDF layout extraction previously read, lines774–797,1028–1056,1215–1290: Fase A fundamental movement skills, movement concepts of body/space/effort/relationship, strategies, authentic observation/reflection, cooperation and rules. Project Pintar local grade1 grouping includes rhythmic movement.",
+    "limits": "Written conceptual tasks assess movement timing, sequence and decisions; not an auditory recognition task or physical performance assessment. All movements in teacher-approved conditions; no hazardous practice or clinical advice. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. One original image retained, no files removed."
+  ]
+}

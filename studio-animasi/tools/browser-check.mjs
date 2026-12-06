@@ -10,7 +10,7 @@ const errors=[],checks=[];let page;browser.process().on('exit',(code,signal)=>co
 try{
  page=await browser.newPage();await page.emulateMediaFeatures([{name:'prefers-reduced-motion',value:'reduce'}]);await page.setViewport({width:1440,height:1080,deviceScaleFactor:1});page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base,{waitUntil:'networkidle0'});await page.waitForFunction(()=>window.pintarStudio?.ready,{timeout:60000});
- assert.equal(await page.$$eval('.cast-card',x=>x.length),7);assert.equal(await page.$$eval('.shot',x=>x.length),9);console.log('Check reached',new Date().toISOString());checks.push('All seven characters and nine shots load with WebGL.');
+ assert.equal(await page.$$eval('.cast-card',x=>x.length),7);assert.equal(await page.$$eval('.shot',x=>x.length),await page.evaluate(()=>pintarStudio.episode.shots.length));console.log('Check reached',new Date().toISOString());checks.push('All seven characters and the authored shots load with WebGL.');
  await page.screenshot({path:out+'desktop.png',fullPage:true});console.log('Desktop captured');
  for(const id of ['pijar','cipta','tegar','rukun','waskita','bima','nara']){
   console.log('Cast',id);await page.click(`.cast-card[data-id=${id}]`);assert.equal(await page.evaluate(()=>pintarStudio.state.focus),id);
@@ -22,7 +22,7 @@ try{
  await page.select('#camera','eye');
  const eye=await page.evaluate(()=>({lens:pintarStudio.world.camera.getFocalLength(),height:pintarStudio.world.camera.position.y,sky:!!pintarStudio.world.scene.environment}));
  assert.ok(Math.abs(eye.lens-22)<.001&&Math.abs(eye.height-1.95)<.001);assert.ok(eye.sky);checks.push('Eye-level camera respects the selected character: 22 mm, 1.6 m above the stage, HDR sky loaded.');
- await page.evaluate(()=>{const s=pintarStudio.episode.shots.find(s=>s.demo===40);pintarStudio.seek(s.start+1.2)});await page.screenshot({path:out+'math-desktop.png',fullPage:true});
+ await page.evaluate(()=>{const s=pintarStudio.episode.shots.find(s=>s.events?.some(e=>e.type==='remove'));const e=s.events.find(e=>e.type==='remove');pintarStudio.seek(s.start+e.time+e.duration+.1)});await page.screenshot({path:out+'math-desktop.png',fullPage:true});
  await page.click('#night');assert.equal(await page.evaluate(()=>pintarStudio.state.lighting),'night');await page.click('#sunset');
  await page.click('[data-format=portrait]');assert.deepEqual(await page.$eval('#stage',c=>[c.width,c.height]),[540,960]);
  await page.screenshot({path:out+'portrait-desktop.png',fullPage:true});
@@ -33,7 +33,7 @@ try{
  await page.setViewport({width:1440,height:1080});await page.click('[data-format=landscape]');
  await page.evaluate(()=>pintarStudio.seek(0));await page.click('#play');await page.waitForFunction(()=>pintarStudio.state.playing,{timeout:30000});
  await page.waitForFunction(()=>pintarStudio.state.time>2);await page.click('#play');assert.equal(await page.evaluate(()=>pintarStudio.state.playing),false);console.log('Check reached',new Date().toISOString());checks.push('Local dialogue decodes and playback advances; pause works.');
- await page.click('#script-tab');assert.equal(await page.$$eval('.script-row',x=>x.length),9);await page.click('.modal-close');
+ await page.click('#script-tab');assert.equal(await page.$$eval('.script-row',x=>x.length),await page.evaluate(()=>pintarStudio.episode.shots.length));await page.click('.modal-close');
  await page.select('#gesture','wave');await page.reload({waitUntil:'networkidle0'});await page.waitForFunction(()=>window.pintarStudio?.ready);assert.equal(await page.evaluate(()=>pintarStudio.episode.shots[0].gesture),'wave');console.log('Check reached',new Date().toISOString());checks.push('Scene settings survive reload.');
  await page.click('#recipe');await page.click('#reset-recipe');await page.click('.modal-close');
  await page.click('#export');await page.select('#export-quality','480');await page.click('#start-export');await page.waitForFunction(()=>document.querySelector('#export-status').textContent.includes('Merender'),{timeout:60000});await page.click('#cancel-export');await page.waitForFunction(()=>!pintarStudio.state.exporting,{timeout:30000});assert.match(await page.$eval('#export-status',n=>n.textContent),/dibatalkan/);await page.click('.modal-close');console.log('Check reached',new Date().toISOString());checks.push('Real export starts, can be cancelled, and restores preview.');

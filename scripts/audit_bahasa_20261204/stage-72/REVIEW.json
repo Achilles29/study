@@ -1,0 +1,322 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "4bb132d9f03b17744beca3a2a481e5534cb6ca6c43550da6cc786851eb70421d",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "Original often repeats generic listen/check/change responses, absurd alternatives and plant watering/door scenarios even in hard. #3 labels need content verification; #9/25/31/37/44/57/61/69/75/78/81/83/94/95/97/98 soil/watering confounded and not child experiments; #12 revised color not proof actual prior change; #15 blank record not proof no care; #18 wet path not necessarily rain; #28 physical counts and lists can differ; #32 loan status needs verification; #33/63/88 unequal units/origins; #35/54/74/82 unsafe paths excluded; #38/64/100 adult electrical handling; #40 limited sample; #45 differ by time; #46 context-specific evidence; #47/66/90 verify item IDs; #51 record not necessarily photo; #56/87 demonstrate comprehension; #71 proximity not proof of action; #79 faded date uncertain; #84 authorized book repair; #85 consider all constraints; #89 speaker count confound; #96 later timestamp relevant not infallible; #99 negation. Rewrote all100 with actual conversational reasoning, clarifying ambiguous terms, paraphrasing reasons, evidence-specific correction while preserving valid data, counterexamples, scope of claims, sample and date differences, relevant and insufficient evidence, identity verification, choosing not to revise when evidence irrelevant, and actual spoken stimuli. Ten original local TTS clips with machine semantic review and explicit limits; no risky experiments.",
+  "selected_post_reading_corrections_draft_numbers": {
+    "2": "Four stars, corrected report.",
+    "3": "Audio4 books from3, ASR evidence.",
+    "9": "Corrected final yellow, regenerated red context.",
+    "14": "Regenerated Nina/Rudi both bird but colors disagree.",
+    "15": "Circle 2→3, squares3 retained.",
+    "33": "Shift label to prevent overlap with star.",
+    "37": "Two completed, Melati working.",
+    "40": "Rabu fall4→3.",
+    "46": "Clarify whether covered items counted.",
+    "49": "Two visible each, hidden total unknown.",
+    "52": "Current10.00 four.",
+    "55": "Name/title done, image one missing.",
+    "57": "Big retained despite color revision.",
+    "62": "Corrected converse: no centang not proof unfinished.",
+    "64": "Visible right-angle evidence selects Q, actual diagram inspected.",
+    "69": "Q wins1&3, P wins2.",
+    "71": "ASR 3 of4 choose blocks.",
+    "74": "At least3, not total3.",
+    "77": "Regenerated Daun/Bunga names for distinguishable audio.",
+    "80": "Increase net1 between times, not blame earlier record.",
+    "82": "Q now6 vs P5.",
+    "86": "Book ID3 verified returned, ID2 unchanged.",
+    "87": "Different stick size undermines equality.",
+    "90": "One visible blue plus hidden, exact2.",
+    "93": "Postpone decoration only.",
+    "95": "Equal spans4 despite offset.",
+    "100": "Preserve count5, revise color and count of circles."
+  },
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "new_numbers": [
+      2,
+      6,
+      11,
+      15,
+      18,
+      21,
+      24,
+      28,
+      33,
+      36,
+      40,
+      43,
+      49,
+      52,
+      55,
+      58,
+      60,
+      64,
+      69,
+      74,
+      80,
+      82,
+      86,
+      90,
+      95
+    ],
+    "new_source_count": 25,
+    "media_design_sha256": "d7c7ba272e61ccee485f958b4f01823acaef6f4604d100fb0f471a7a6381987a",
+    "media_source_sha256": "a00e8e48ffb75b795dfb882a3e568075401d28f31ee1ba36ba49d956a10322ec",
+    "media_native_sha256": "87d43bdfc3c92ca6cd9db2b1426d9526be0fdae6b6346ba0c85f25704405abbf",
+    "visual_review": "No source refs. All 25 original diagrams individually viewed in contact sheets, matched visible shapes, counts, labels, hidden areas, distinct times, table readings, identity and revised claims. Native pixel equality and hashes checked.",
+    "cards": {
+      "2": {
+        "file": "revisi-logika-revisi-002.png",
+        "answer": "“Ada empat bintang.”",
+        "description": "Four stars and other forms.",
+        "authored_number": 2
+      },
+      "6": {
+        "file": "revisi-logika-revisi-006.png",
+        "answer": "Rara",
+        "description": "Five visible circles.",
+        "authored_number": 6
+      },
+      "11": {
+        "file": "revisi-logika-revisi-011.png",
+        "answer": "“Tiga kartu sudah dicentang, satu belum.”",
+        "description": "Three checked, last blank.",
+        "authored_number": 11
+      },
+      "15": {
+        "file": "revisi-logika-revisi-015.png",
+        "answer": "jumlah lingkaran menjadi tiga; persegi tetap tiga",
+        "description": "Cover third circle before; after3 circles3 squares.",
+        "authored_number": 15
+      },
+      "18": {
+        "file": "revisi-logika-revisi-018.png",
+        "answer": "ada, kartu Q berwarna biru",
+        "description": "Only Q blue.",
+        "authored_number": 18
+      },
+      "21": {
+        "file": "revisi-logika-revisi-021.png",
+        "answer": "Rani",
+        "description": "P blue circle, Q red square.",
+        "authored_number": 21
+      },
+      "24": {
+        "file": "revisi-logika-revisi-024.png",
+        "answer": "“Ada bentuk besar dan kecil.”",
+        "description": "Two visibly large and two small shapes.",
+        "authored_number": 24
+      },
+      "28": {
+        "file": "revisi-logika-revisi-028.png",
+        "answer": "satu tempat kosong",
+        "description": "Four slots three occupied, last empty except number.",
+        "authored_number": 28
+      },
+      "33": {
+        "file": "revisi-logika-revisi-033.png",
+        "answer": "catatan Bayu; jumlah lingkaran sebenarnya tetap",
+        "description": "Stars2→3, circles2→2.",
+        "authored_number": 33
+      },
+      "36": {
+        "file": "revisi-logika-revisi-036.png",
+        "answer": "ubah menjadi Q karena panjang Q empat petak, sedangkan P dua",
+        "description": "P2 Q4 red ribbons, same grid.",
+        "authored_number": 36
+      },
+      "40": {
+        "file": "revisi-logika-revisi-040.png",
+        "answer": "Rabu",
+        "description": "Wed drops4→3.",
+        "authored_number": 40
+      },
+      "43": {
+        "file": "revisi-logika-revisi-043.png",
+        "answer": "pilih R, karena R segitiga biru sedangkan P lingkaran biru",
+        "description": "R sole blue triangle, P blue circle.",
+        "authored_number": 43
+      },
+      "49": {
+        "file": "revisi-logika-revisi-049.png",
+        "answer": "dua titik terlihat pada masing-masing, tetapi jumlah keseluruhan belum tentu sama",
+        "description": "Each visible2, hidden lower portions unknown.",
+        "authored_number": 49
+      },
+      "52": {
+        "file": "revisi-logika-revisi-052.png",
+        "answer": "“Pada pukul sepuluh ada empat kartu di rak.”",
+        "description": "08 two cards, 10 four.",
+        "authored_number": 52
+      },
+      "55": {
+        "file": "revisi-logika-revisi-055.png",
+        "answer": "judul dan nama sudah ada, tetapi masih kurang satu gambar",
+        "description": "Name+title checked, image1 checked image2 empty.",
+        "authored_number": 55
+      },
+      "58": {
+        "file": "revisi-logika-revisi-058.png",
+        "answer": "tiga memilih menggambar, satu memilih membaca",
+        "description": "3 drawing1 reading.",
+        "authored_number": 58
+      },
+      "60": {
+        "file": "revisi-logika-revisi-060.png",
+        "answer": "“Sekarang ada tiga balok, berbeda dari catatan awal.”",
+        "description": "Before2 after3.",
+        "authored_number": 60
+      },
+      "64": {
+        "file": "revisi-logika-revisi-064.png",
+        "answer": "Q, karena Q bersudut sedangkan P tidak",
+        "description": "P circle Q square; covered sample visible upper-left blue right-angle corner.",
+        "authored_number": 64
+      },
+      "69": {
+        "file": "revisi-logika-revisi-069.png",
+        "answer": "Q lebih banyak pada putaran 1 dan 3, tetapi P lebih banyak pada putaran 2",
+        "description": "Q wins1,3; P wins2.",
+        "authored_number": 69
+      },
+      "74": {
+        "file": "revisi-logika-revisi-074.png",
+        "answer": "“Sekarang terlihat tiga persegi; jumlah semua persegi sekurang-kurangnya tiga.”",
+        "description": "Initial2, then3 visible; some still covered.",
+        "authored_number": 74
+      },
+      "80": {
+        "file": "revisi-logika-revisi-080.png",
+        "answer": "catatan dapat sama-sama benar: jumlah kartu bertambah satu antara kedua waktu",
+        "description": "08 ABC;09 ABCD.",
+        "authored_number": 80
+      },
+      "82": {
+        "file": "revisi-logika-revisi-082.png",
+        "answer": "Q kini paling banyak dengan enam kartu, sedangkan P tetap lima",
+        "description": "P5 Q4 R3→P5 Q6 R3.",
+        "authored_number": 82
+      },
+      "86": {
+        "file": "revisi-logika-revisi-086.png",
+        "answer": "nomor 3 kini sudah kembali; nomor 2 tetap sudah kembali",
+        "description": "Old2 returned3 borrowed; verified book3 returned.",
+        "authored_number": 86
+      },
+      "90": {
+        "file": "revisi-logika-revisi-090.png",
+        "answer": "kartu tertutup harus biru, sehingga dugaan Rani perlu diubah",
+        "description": "One visible blue, red and green, fourth opaque.",
+        "authored_number": 90
+      },
+      "95": {
+        "file": "revisi-logika-revisi-095.png",
+        "answer": "panjangnya sama, masing-masing empat petak; titik awal kedua garis berbeda",
+        "description": "P offset2 Q0, equal4 units.",
+        "authored_number": 95
+      }
+    },
+    "files_deleted": 0
+  },
+  "audio": {
+    "manifest_sha256": "c17f467507b7868a5e0955cdeb3514d40877c591e5a0882f050ba4322a0ad156",
+    "review_sha256": "c69bdd0fae7944a1a1c0f0cacd767545a051bb4f9bf0d87271ac6784a8567bff",
+    "mp3_files": 10,
+    "audio_type": "Original Indonesian Piper TTS dialogues and narrated turns, hash verified, ASR compared; no human listening claim",
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "recognizer_review": {
+      "status": "semantic_review_passed",
+      "audio_manifest_sha256": "c17f467507b7868a5e0955cdeb3514d40877c591e5a0882f050ba4322a0ad156",
+      "transcript_sha256": "7d7383bf29db3a337385006fb73879080c4008ae16902519d6d515ebadb28cf2",
+      "human_listening_claim": false,
+      "checks": [
+        {
+          "number": 3,
+          "sha256": "27d45ba0148c6a8b984fc42fad79da65ead3b0109ff762708027580733da2c67",
+          "correct_answer": "empat buku",
+          "review": "Both original and ASR four books after correcting previous three; Beni name recognized Bini, immaterial."
+        },
+        {
+          "number": 9,
+          "sha256": "b389b381a283834143cbf3225fd3d18abb42060e2b5b73aa6c9ac96c5c14e55d",
+          "correct_answer": "kuning",
+          "review": "ASR initial red imperfect (meras seperti tomat), final kertas kuning explicit and rule change preserved. Key kuning."
+        },
+        {
+          "number": 14,
+          "sha256": "3e0ff4fdca41ce72f70e0681370fa8c79befba387d84e8a19974b058db737bfa",
+          "correct_answer": "bentuk gambar adalah burung",
+          "review": "Regenerated Nina/Rudi both bird, disagree red/blue; ASR Rudy and menurut tu immaterial."
+        },
+        {
+          "number": 37,
+          "sha256": "f20a181f0e90496134d0c0099363a320dadd3915c39ddb8d867737ccad57beb8",
+          "correct_answer": "“Dua kelompok sudah selesai; kelompok Melati masih bekerja.”",
+          "review": "Mawar/Kenanga completed, Melati still working; ASR names Rani→Tani and Kenanga spelling minor, key unaffected."
+        },
+        {
+          "number": 46,
+          "sha256": "9a2050df6b4374eb8b8d9a09c2c84db6d7e8f07486e7615adfd182b029cf63d9",
+          "correct_answer": "“Apakah kartu yang kamu hitung termasuk yang masih tertutup?”",
+          "review": "3 open vs5 including covered, same counting rule needed; ASR name/phonetic minor."
+        },
+        {
+          "number": 57,
+          "sha256": "1ceb6c300dda7e43b6d130536f213a8dfff0ff1b3b4b42f7982d03638c698615",
+          "correct_answer": "judul ditulis besar",
+          "review": "Big red originally, revised blue, size remains big. ASR kukuran minor."
+        },
+        {
+          "number": 71,
+          "sha256": "5bad578b9583ed7c1f770a8db15e1ca7bf35da7166c3a2a6387a31c82b9804de",
+          "correct_answer": "“Tiga dari empat anak yang ditanya memilih bermain balok.”",
+          "review": "3 of 4 balok, 1 drawing, no class-wide claim; ASR Donnie minor."
+        },
+        {
+          "number": 77,
+          "sha256": "9a862309fcbc52740f6d4acc47584291e884036cec0969f629e36fd06f7cdf96",
+          "correct_answer": "pilih paket Bunga karena memenuhi jumlah gambar wajib, walau Rani lebih menyukai warna sampul Daun",
+          "review": "Regenerated package names Daun/Bunga replacing ambiguous letter Q. ASR Daun3, Bunga4, required4, color preference red. Key Bunga."
+        },
+        {
+          "number": 87,
+          "sha256": "d5d320aa33420ac19e5ddc158202e899e48794d49bf2fc1d9f8ba4eeeffb3e0a",
+          "correct_answer": "ia membandingkan jumlah stik tanpa menyadari ukuran stik berbeda",
+          "review": "Both use three sticks, first sticks longer; cannot conclude lengths equal; ASR Riko/Hiko and typo immaterial."
+        },
+        {
+          "number": 93,
+          "sha256": "55bfdbc2227c1bdee2a427e1df7a36a262244bef918d6104639382d70eee7b15",
+          "correct_answer": "hiasan ditunda; judul dan dua gambar tetap dibuat",
+          "review": "Title and two pictures required, all time, decoration postponed. ASR small name variants immaterial."
+        }
+      ]
+    }
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-01-sd/logika-dan-berpikir-kritis.md",
+    "official_ipas_guide_2025": "https://repositori.kemendikdasmen.go.id/33599/1/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Actual IPAS 2025 text lines509–527,560–608 process skills, observation, question, data representation and evaluation; specifically Fase B/C, used only as later developmental progression. Actual earlier downloaded official Bahasa Indonesia Fase A /tmp/study-bindo-panduan.txt lines683–713 on aural conversations, asking and responding politely; math guide Fase A lines704–720 representations and comparisons. Local enrichment unit targets listening, responding, clarifying and revising claims; not a required national separate subject.",
+    "limits": "Fictional classroom dialogue and records, not actual accusations or medical advice. TTS machine review only, no human auditory certification. Hard tag editorial reasoning, not national contest calibration. No claim of exhaustive proof of real-world causal effects."
+  },
+  "difficulty_alignment": {
+    "status": "verified",
+    "ordering_sha256": "bf7b9413cdfb6999306039424b2540a00728d08f8d58c192407a234699434f6e",
+    "draft_tiers": "30 concrete comprehension and clarification,30 source/time and revised claims,40 counterexamples, partial evidence, conflicting sources, conditional revision, retaining valid details and multiple constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; remaining bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. 25 original diagrams and 10 original TTS stimuli added.",
+    "No previous original or unrelated image files removed."
+  ]
+}

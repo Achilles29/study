@@ -1,0 +1,356 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+  "scope": "40 independent semantic checks; 33 baseline bounded checks and 14 explicit adaptation or qualitative reasoning proofs. No actual mechanical experiment or clinical observation.",
+  "original_verifier_sha256": "44667a72cb49c4a38370f586cb5c8ed906974c589721bdb73438f702dd6bec82",
+  "records": [
+    {
+      "number": 61,
+      "id": 44162,
+      "key": "C",
+      "answer": "Beban berat, dorongan lebih kuat, alas halus; dapat dibandingkan dengan R.",
+      "reason": "R berat/pelan/halus, kandidat berat/kuat/halus hanya beda dorongan; S juga beda alas.",
+      "updated_model": "one missing archive comparison",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 44164,
+      "key": "A",
+      "answer": "Dengan seluruh waktu, bagian kedua lebih cepat rata-rata; dengan waktu bergerak saja, bagian pertama lebih cepat rata-rata",
+      "reason": "Waktu penuh6/3=2 dan6/2=3, waktu gerak pertama1 detik berarti6 lawan3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 44166,
+      "key": "B",
+      "answer": "4 atau 8 petak; letak akhir saja belum menentukan tanda mana menuju tiap tujuan",
+      "reason": "Pencocokan 2→4 dan8→6 total4, atau2→6 dan8→4 total8; kedua sesuai tanpa balik.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 44168,
+      "key": "D",
+      "answer": "Selang kedua P lebih cepat daripada selang pertamanya, Q lebih lambat, R sama; rata-rata seluruh 2 detik ketiganya sama",
+      "reason": "Per selang P2/4, Q4/2, R3/3; semua total6 dalam dua detik.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 44170,
+      "key": "B",
+      "answer": "P dapat lebih besar atau lebih kecil daripada Q, tetapi tidak mungkin seri",
+      "reason": "Pasangan x,y 5/7,6/6,7/5 menghasilkan20/21,21/20,22/19; total41 ganjil.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 44172,
+      "key": "C",
+      "answer": "petak 9",
+      "reason": "Net maju5 dan total9 berarti kembali2, titik balik7+2=9.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 44174,
+      "key": "A",
+      "answer": "5 petak ke kanan",
+      "reason": "Jarak relatif L dari−6 menjadi−1, acuan L tetap sehingga gerak+5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 44176,
+      "key": "A",
+      "answer": "8 urutan",
+      "reason": "Empat searah atau empat berlawanan dua kemungkinan, dua dan dua enam, total8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 44178,
+      "key": "A",
+      "answer": "P maju 2 sentimeter dan Q maju 1; arah asli tidak mengikuti selisih petak gambar yang skalanya berubah",
+      "reason": "Awal asli P4 Q7, akhir6 dan8 karena skala kali2; perubahan+2 dan+1.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 44180,
+      "key": "B",
+      "answer": "awal 4, kontak 6, berhenti 8; lama 4 detik",
+      "reason": "Jam X dikurangi2 untuk6/10 menjadi4/8; Y5 ditambah1 menjadi6; lama4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 44182,
+      "key": "C",
+      "answer": "C lebih kuat daripada A dan B; gaya total ke kiri dapat membuat gerak kanan melambat.",
+      "reason": "Dua hasil memberi A>B dan C>A. C kiri mengungguli B kanan; arah gerak awal dapat tetap kanan sambil melambat.",
+      "updated_model": "symbolic ordering C>A>B, resultant opposes initial right motion"
+    },
+    {
+      "number": 72,
+      "id": 44184,
+      "key": "C",
+      "answer": "Panah bekerja pada dua benda berbeda; dukungan pada A juga perlu dipertimbangkan terpisah.",
+      "reason": "Gaya A pada B dan B pada A adalah pasangan dengan penerima berbeda; gaya dukungan A tidak bekerja pada B.",
+      "updated_model": "distinct force receivers, support separate"
+    },
+    {
+      "number": 73,
+      "id": 44186,
+      "key": "D",
+      "answer": "Selisih pelan 4, kategori lebih kuat 3; hasil kuat-singkat5 masih lebih kecil dari pelan-lama6.",
+      "reason": "Dalam kategori sama 6−2=4 dan8−5=3. Silang5<6 karena durasi ikut berubah.",
+      "updated_model": [
+        4,
+        3,
+        true
+      ],
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 44188,
+      "key": "A",
+      "answer": "Jarak 3,5,6; kecepatan rata-rata selangnya meningkat, tetapi besar gaya secara tepat belum ditentukan oleh catatan ini",
+      "reason": "Jika awal x, total x+x+2+2x=14, maka x3. Data waktu sama memberi rata-rata meningkat, bukan gaya.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 44190,
+      "key": "C",
+      "answer": "C menunjukkan sifat magnet; B mungkin magnet atau baja biasa.",
+      "reason": "Aturan kartu membuat tolakan bukti C magnet, tarikan B bisa berasal magnet atau baja biasa.",
+      "updated_model": "repulsion evidence vs nonexclusive attraction"
+    },
+    {
+      "number": 76,
+      "id": 44192,
+      "key": "C",
+      "answer": "hitungan 1",
+      "reason": "Fase tengah dapat menuju kiri atau kanan; hitungan ganjil1 menunjukkan sisi berbeda, genap tetap tengah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 44194,
+      "key": "B",
+      "answer": "Keduanya berjarak 2 petak; nomor titik balik belum harus satu pasangan tertentu",
+      "reason": "Net6, lintasan10 berarti gerak kiri2, titik balik terpisah2; contoh5/3 dan7/5 sah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 44196,
+      "key": "D",
+      "answer": "Hanya terlihat 3, hanya berbunyi 2, tanpa keduanya 1; bunyi saja melewatkan 3 gerak yang tercatat mata tanpa bunyi",
+      "reason": "Irisan6, hanya visual9−6=3, hanya bunyi8−6=2, gabungan11 dari12.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 44198,
+      "key": "D",
+      "answer": "Lunak/pelan 4 mm melebihi kaku/lebih kuat 3 mm, sehingga bahan ikut membedakan hasil.",
+      "reason": "Dua nilai lintas bahan4>3 walau kategori gaya pelan dibanding kuat; perubahan tidak menentukan gaya sendiri.",
+      "updated_model": "cross-material counterexample4>3"
+    },
+    {
+      "number": 80,
+      "id": 44200,
+      "key": "C",
+      "answer": "Seluruh 3 detik P/Q sama-sama menempuh 9 petak; pada detik 2–3 P menempuh 4 dan Q 3, sehingga P lebih cepat rata-rata pada selang terakhir meski akhir tetap di belakang",
+      "reason": "P10−1=9, Q11−2=9; selang akhir P10−6=4 Q11−8=3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 44202,
+      "key": "C",
+      "answer": "Ringan, alas kasar, dorongan singkat",
+      "reason": "Kandidat berbeda dari A hanya alas, dari B hanya massa, dari C hanya durasi.",
+      "updated_model": "single-factor candidate light/rough/short",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 44204,
+      "key": "D",
+      "answer": "Ke kiri; semula X diperlukan untuk menyeimbangkan pengaruh ke kanan yang lebih besar daripada gesekan.",
+      "reason": "Setelah X hilang tanda bertambah cepat ke kanan, resultan dua gaya kanan; sebelum itu seimbang, X ke kiri.",
+      "updated_model": "virtual removed leftward influence"
+    },
+    {
+      "number": 83,
+      "id": 44206,
+      "key": "A",
+      "answer": "Tanpa beban berkurang 5 cm, dengan beban 2 cm; pengurangannya tidak sama.",
+      "reason": "Dalam masing-masing beban selisih halus−kasar12−7=5 atau8−6=2.",
+      "updated_model": [
+        5,
+        2
+      ],
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 44208,
+      "key": "B",
+      "answer": "Kedua catatan sesuai satu kejadian pada bingkai 8; waktu bunyi diterima yang berbeda belum membuktikan bola menyentuh papan dua kali",
+      "reason": "Koreksi waktu dekat9−1=8 dan jauh12−4=8, sama dengan kamera.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 44210,
+      "key": "C",
+      "answer": "Ada 6 urutan; langkah pertama belum pasti karena dapat 0, 1, atau 2",
+      "reason": "Enumerasi 022,112,121,202,211,220 memberi total4; awal 0,1,2 semua mungkin.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 44212,
+      "key": "B",
+      "answer": "posisi hitungan 2 harus 6; ketiga langkah harus sama-sama 3 agar total mencapai 9",
+      "reason": "Tiga kenaikan masing-masing≤3 dengan total9 memaksa semuanya3, posisi3/6/9.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 44214,
+      "key": "B",
+      "answer": "Ambil foto pada detik 1 dan 2; satu foto selalu menyisakan dua dugaan, sedangkan pasangan hasil membedakan empatnya",
+      "reason": "Detik1 membagi A/B dan C/D, detik2 A/C dan B/D; dua pasangan unik, satu tidak cukup.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 44216,
+      "key": "B",
+      "answer": "2: bandingkan M dengan baja acuan; jika tidak aktif, periksa X dengan simbol aktif.",
+      "reason": "Awal tiga kemungkinan. Acuan menentukan aktif; cabang tidak aktif butuh satu pembeda bahan. Satu biner tidak cukup tiga keadaan.",
+      "updated_model": "three initial states, two binary checks sufficient",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 44218,
+      "key": "A",
+      "answer": "A dan B tetap; C bergerak 2 petak ke kiri terhadap ruangan meskipun pada layar bergeser 1 ke kanan",
+      "reason": "Perubahan layar A dan B +3 masing-masing, dua tetap berarti offset3; C berubah+1, dikurangi3 menjadi−2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 44220,
+      "key": "D",
+      "answer": "D–D–R; perjalanan 7 petak dan langkah akhir 2",
+      "reason": "DDR panjang2,3,2 total7; DRD2,1,2 total5; RDD0,1,2 total3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 44222,
+      "key": "C",
+      "answer": "2; ubah A dan D, atau B dan C.",
+      "reason": "Awal UUSS atau SSUU, tujuan USUS atau SUSU; jarak Hamming dua, pasangan perubahan AD atau BC.",
+      "updated_model": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 44224,
+      "key": "A",
+      "answer": "Tidak; pada detik 3 Q mencapai 10 dan hilang, sedangkan P baru 9 dan masih 1 petak di belakang",
+      "reason": "Selisih awal4 berkurang1 tiap detik; pada3 Q menghilang di10 dan P9, pertemuan hipotetis4 tidak sah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 44226,
+      "key": "D",
+      "answer": "P ke kiri; Q ke kanan.",
+      "reason": "P bergeser kanan relatif lantai, gesekan kiri. Q relatif permukaan bergerak kanan bergeser kiri, gesekan kanan.",
+      "updated_model": "friction opposite relative slip P left Q right"
+    },
+    {
+      "number": 94,
+      "id": 44228,
+      "key": "B",
+      "answer": "6 atau 8 saja",
+      "reason": "I/II bersamaan pada6, II/III pada8. Tidak ada irisan I/III; titik lain hanya satu laporan benar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 44230,
+      "key": "A",
+      "answer": "Tidak; dari tiga kartu dan dua label, sedikitnya dua kartu sama label.",
+      "reason": "Tiga kartu dua nilai memaksa pasangan sama; jika A berbeda B dan B berbeda C, A sama C.",
+      "updated_model": "three binary labels, max2 distinct pairs",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 44232,
+      "key": "C",
+      "answer": "Laporan 8 tidak cocok; A–C hanya mungkin 1 atau 7 sentimeter, bergantung A/C berada di sisi sama atau berlawanan terhadap B",
+      "reason": "Jarak B ke A3 dan ke C4 pada satu garis. Sisi sama selisih1, berlawanan jumlah7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 44234,
+      "key": "D",
+      "answer": "Keduanya pernah berada pada letak yang sama di antara dua foto; waktu tepat pertemuannya belum dapat ditentukan",
+      "reason": "Posisi relatif P−Q mula-mula−6 dan akhir+4; kontinu harus melalui0, saatnya belum diketahui."
+    },
+    {
+      "number": 98,
+      "id": 44236,
+      "key": "C",
+      "answer": "A, B, atau C",
+      "reason": "Jumlah beda dari merah/pelan/kasar untuk A/B/C masing-masing1; D berbeda3.",
+      "updated_model": [
+        "A",
+        "B",
+        "C"
+      ],
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 44238,
+      "key": "A",
+      "answer": "Tambah 1 hitungan; pertama bersamaan pada hitungan 8",
+      "reason": "Tanpa tunda P genap Q ganjil, tidak mungkin. Tambah1 memberi Q2,8,14 dan P0,4,8; pertama8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 44240,
+      "key": "A",
+      "answer": "Di layar keduanya tampak 4 petak per detik pemutaran; pada waktu nyata P 4 dan Q 2 petak per detik, sehingga P lebih cepat nyata",
+      "reason": "Video P12 selang/6=2 detik, Q18/6=3; layar8/2=12/3=4. Waktu nyata P8/2=4, Q12/6=2.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "b084eac9dfafb16d5fc95f476512dabb1ca3945296b6956135690cdcab975df7",
+  "questions_read": 99,
+  "questions_reauthored": 99,
+  "questions_retained": 0,
+  "original_questions_read": 99,
+  "editorial_passes": 2,
+  "content_and_editorial_readings": true,
+  "previously_reviewed_rows_preserved": 1,
+  "findings": "Read all 99 originals and revised items. Original first 60 repeated 10 designs thrice each, hard 20 designs twice each, many numeric substitutions. New 29 easy,30 moderate,40 difficult, varied angles, turns, parallel and perpendicular lines, shapes, combinations of rays, complete grids and constrained triangle problems. #10 already reviewed in stage223 exactly preserved. All 6 original visual references retained and read (clock twice, four grids).",
+  "images": {
+    "retained_numbers": [
+      64,
+      67,
+      72,
+      84,
+      87,
+      92
+    ],
+    "retained_media_sha256": "fe45bbf4d70636739f6247e86ba419bd04e4a5b9b0cd9bebecf91c223e067ff2",
+    "source_image_references": 6,
+    "new": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/matematika.md",
+    "source": "Local curriculum Fase B semester2 topic2 and original packet reference; original README cites 2025 Mathematics guide and treats degree/turn/counting as editorial enrichment with needed rules supplied."
+  },
+  "limits": [
+    "99 newly reviewed unique IDs; previously reviewed one preserved exactly.",
+    "Editorial difficulty, not empirically calibrated competition items.",
+    "No empirical contest calibration; arithmetic independently enumerated."
+  ]
+}

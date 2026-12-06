@@ -2,7 +2,7 @@
 // Read-only: bank questions, options and educational scopes, no user/report data.
 if (PHP_SAPI !== 'cli' || $argc > 2) throw new RuntimeException('CLI only');
 $label=$argv[1]??'bank';
-if (!preg_match('/\A(?:bank|after-[0-9]{2})\z/', $label)) throw new RuntimeException('Invalid checkpoint');
+if (!preg_match('/\A(?:bank|after-(?:0[1-9]|[1-9][0-9]{1,2}))\z/', $label)) throw new RuntimeException('Invalid checkpoint');
 $folder = '/root/backups/audit-bahasa-20261204';
 if (!is_dir($folder)) mkdir($folder, 0700, true);
 $out = $folder.'/'.$label.'.json';

@@ -1,1101 +1,1191 @@
-# Teknik gambar objek — kelas 4 SD
+# Teknik gambar objek — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Anak menggambar gelas yang diletakkan di hadapannya sambil melihat bentuknya. Kegiatan ini merupakan ...
+## 1. Mudah — ID 32442
 
-A. menyalin seluruh gambar teman tanpa melihat gelas
-B. menggambar hanya dari judul
-C. menggambar dari pengamatan
-D. menentukan bentuk gelas dari bunyinya saja
+Rina meletakkan gelas di meja, memperhatikan batas dan gagangnya, lalu membuat sketsa berdasarkan bagian yang terlihat. Jenis kegiatan ini disebut ...
 
-**Kunci: C.** Benda yang dilihat langsung menjadi acuan utama dalam gambar pengamatan.
+- **A.** menggambar dari ingatan saja
+- **B.** menyusun pola hias bebas
+- **C.** menggambar dari pengamatan
+- **D.** menyalin gambar tanpa melihat acuan
 
-## 2. Mudah
+**Kunci: C.** Gelas di depan Rina menjadi acuan langsung untuk memilih bentuk dan rincian sketsa.
 
-Sebelum menggambar daun di meja, langkah yang membantu ialah ...
+## 2. Mudah — ID 32444
 
-A. mengamati batas, arah, dan bagian yang terlihat
-B. menentukan ukuran dari nama daun saja
-C. langsung menambah detail tanpa melihat daun
-D. menganggap semua daun mempunyai bentuk sama
+Sebelum menggambar daun yang ada di meja, informasi visual mana perlu diperhatikan?
 
-**Kunci: A.** Pengamatan memberi informasi visual sebelum pembuat memilih garis dan susunan gambar.
+- **A.** Batas, arah, dan detail daun yang terlihat
+- **B.** Nama tanaman tanpa melihat daun
+- **C.** Daerah asal tanaman saja
+- **D.** Banyaknya huruf pada nama daun
 
-## 3. Mudah
+**Kunci: A.** Gambar pengamatan berangkat dari rupa benda yang terlihat, seperti kontur, kedudukan, warna dan detailnya.
 
-Sketsa awal biasanya dibuat cukup ringan agar ...
+## 3. Mudah — ID 32446
 
-A. kertas berubah menjadi benda yang diamati
-B. mudah diperbaiki ketika hubungan bentuk belum tepat
-C. semua garis harus hilang sesudah selesai
-D. pembuat tidak perlu melihat objek lagi
+Garis rancangan vas belum tepat. Mengapa pemula sering membuat garis sketsa awal yang ringan?
 
-**Kunci: B.** Jejak ringan membantu perbaikan susunan awal tanpa segera menumpuk garis yang sulit dibaca.
+- **A.** Agar semua detail selalu berwarna sama
+- **B.** Agar bentuk awal lebih mudah dikoreksi
+- **C.** Agar gambar tidak memerlukan acuan lagi
+- **D.** Agar bentuk vas berubah saat dilihat
 
-## 4. Mudah
+**Kunci: B.** Garis rancangan yang ringan membantu penyempurnaan sebelum garis dan rincian akhir ditetapkan.
+
+## 4. Mudah — ID 32448
 
 Pot acuan tampak lebih tinggi daripada lebarnya. Pasangan ukuran pada sketsa yang menjaga hubungan itu ialah ...
 
-A. tinggi 3, lebar 7
-B. tinggi 4, lebar 6
-C. tinggi 6, lebar 4
-D. tinggi 5, lebar 5
+- **A.** tinggi 3, lebar 7
+- **B.** tinggi 4, lebar 6
+- **C.** tinggi 6, lebar 4
+- **D.** tinggi 5, lebar 5
 
 **Kunci: C.** Enam lebih besar daripada empat, sehingga pasangan itu membuat tinggi melebihi lebar. Pasangan lain lebih lebar atau sama tinggi-lebar.
 
-## 5. Mudah
+## 5. Mudah — ID 32450
 
-Garis luar botol membantu menunjukkan ...
 
-A. bau isi botol
-B. siluet atau batas bentuk yang terlihat
-C. bunyi saat tutup dibuka
-D. berat botol sebenarnya
 
-**Kunci: B.** Batas luar memberi informasi rupa, tetapi tidak langsung mengungkap sifat yang perlu indera lain.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-005-v1.png)
 
-## 6. Mudah
+ Bagian gambar yang ditunjukkan panah mengikuti sisi luar botol. Apa fungsi garis tersebut?
 
-Dari tempat duduknya, anak melihat gagang cangkir di sebelah kanan. Jika ingin mempertahankan tampilan itu, gagang pada gambar ditempatkan ...
+- **A.** Menunjukkan motif pada permukaan botol
+- **B.** Menunjukkan kontur atau batas bentuk botol
+- **C.** Menunjukkan bayangan botol di meja
+- **D.** Menunjukkan berat botol
 
-A. di dalam dasar cangkir tanpa terlihat
-B. di sisi kanan cangkir
-C. selalu di kiri karena semua gagang begitu
-D. di atas mulut cangkir sebagai tutup
+**Kunci: B.** Kontur mengelilingi bentuk yang tampak dari sudut pandang yang dipilih. Berat tidak dapat diketahui hanya dari garis.
 
-**Kunci: B.** Letak gagang mengikuti bagian yang terlihat dari sudut pandang yang dipakai.
+## 6. Mudah — ID 32452
 
-## 7. Mudah
 
-Sesudah sketsa bentuk besar selesai, pembuat dapat ...
 
-A. mengarang semua bagian tertutup sebagai fakta
-B. memeriksa hubungan bagian lalu menambahkan detail yang terlihat
-C. mengubah arah kertas tanpa meninjau gambar
-D. mengabaikan bentuk besar karena detail pasti memperbaiki semuanya
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-006-v1.png)
 
-**Kunci: B.** Bentuk besar memberi dasar bagi letak detail. Pemeriksaan membantu detail tetap sesuai pengamatan.
+ Rani menggambar cangkir sesuai pandangan pada ilustrasi, tanpa mencerminkan gambar. Di sisi mana gagang harus tampak?
 
-## 8. Mudah
+- **A.** Kiri
+- **B.** Kanan
+- **C.** Tepat di atas mulut cangkir
+- **D.** Di tengah dasar cangkir
 
-Benda yang sama dilihat dari sisi berbeda dapat ...
+**Kunci: B.** Gagang terlihat di sebelah kanan badan cangkir. Sketsa yang mempertahankan pandangan mengikuti letak tersebut.
 
-A. selalu tampak persis sama dari semua sisi
-B. memperlihatkan bagian yang berbeda
-C. pasti bertambah jumlahnya
-D. berubah bahan hanya karena dilihat
+## 7. Mudah — ID 32454
 
-**Kunci: B.** Sudut pandang memengaruhi bagian dan hubungan bentuk yang tampak, bukan otomatis bahan atau jumlah bendanya.
+Bentuk besar kendi sudah digambar secara ringan. Sebelum mempertegas motif hias kecil, apa yang sebaiknya dilakukan?
 
-## 9. Mudah
+- **A.** Isi seluruh ruang dengan motif yang tidak ada pada acuan.
+- **B.** Bandingkan bentuk besar dengan acuan, lalu tambahkan detail yang terlihat.
+- **C.** Tetapkan semua ukuran hanya dari warna motif.
+- **D.** Ganti nama benda tanpa memeriksa bentuk.
 
-Sebagian botol tertutup kotak dari pandangan. Pada gambar pengamatan, bagian botol yang tertutup ...
+**Kunci: B.** Bentuk besar menjadi dasar letak detail. Pemeriksaan membantu motif dan rincian ditempatkan dengan hubungan ukuran yang sesuai.
 
-A. membuktikan botol terpotong nyata
-B. tidak perlu digambar seolah terlihat penuh
-C. harus digambar lebih gelap tanpa melihat
-D. harus selalu tampak di depan kotak
+## 8. Mudah — ID 32456
 
-**Kunci: B.** Penutupan pada pandangan dibedakan dari benda benar-benar terpotong. Gambar dapat menjaga hubungan yang terlihat.
+Satu kotak diamati dari depan, kemudian dari sisi lain. Mengapa dua sketsanya bisa berbeda?
 
-## 10. Mudah
+- **A.** Bahan kotak berubah setiap kali dilihat.
+- **B.** Bagian kotak yang tampak dapat berubah menurut arah pandangan.
+- **C.** Jumlah kotak berubah karena posisi pengamat.
+- **D.** Semua pengamat pasti memakai warna berbeda.
 
-Warna daun tampak lebih gelap di sisi yang kurang mendapat cahaya. Catatan yang sesuai ialah ...
+**Kunci: B.** Sudut pandang memengaruhi sisi dan batas yang terlihat, bukan mengubah benda fisik itu sendiri.
 
-A. satu daun dapat tampak berbeda terang-gelap pada bagiannya
-B. daun pasti terdiri atas dua bahan berbeda
-C. sisi gelap membuktikan daun berlubang
-D. semua daun selalu berwarna sama rata
+## 9. Mudah — ID 32458
 
-**Kunci: A.** Pengamatan terang-gelap mencatat tampilan pada kondisi cahaya tersebut, tanpa langsung mengubah dugaan bahan.
+Kotak menutupi sebagian botol pada gambar acuan. Jika tugasnya meniru tampilan acuan, bagaimana bagian botol yang tertutup ditangani?
 
-## 11. Mudah
+- **A.** Gambar seluruh batas botol di depan kotak.
+- **B.** Gambarkan bagian yang tampak tanpa membuat garis tersembunyi menembus kotak.
+- **C.** Hilangkan seluruh botol karena sebagian tertutup.
+- **D.** Tambahkan batas botol di tempat yang tidak terlihat.
 
-Objek di meja terlalu jauh dan sebagian tertutup tas. Agar acuan lebih jelas, anak dapat ...
+**Kunci: B.** Hubungan tumpang tindih dapat diperlihatkan dengan hanya menggambar batas yang terlihat. Botol tetap utuh secara fisik.
 
-A. memaksa mengambil benda tanpa izin
-B. meminta izin menata posisi objek atau berpindah ke tempat yang sesuai
-C. menghapus semua bentuk yang tidak dipahami
-D. menebak semua bagian lalu menyebutnya pengamatan langsung
+## 10. Mudah — ID 32460
 
-**Kunci: B.** Penataan dengan izin atau perubahan tempat membantu memperoleh pandangan yang lebih jelas.
+Pada satu foto daun, sisi kiri tampak terang dan sisi kanan lebih gelap. Apa yang dapat dicatat dari foto itu?
 
-## 12. Mudah
+- **A.** Satu daun dapat memiliki variasi terang-gelap pada tampilan tersebut.
+- **B.** Daun pasti terbuat dari dua bahan berbeda.
+- **C.** Sisi gelap membuktikan ada lubang pada daun.
+- **D.** Semua daun selalu mempunyai sisi kanan gelap.
 
-Saat menggambar pot, anak melihat bibir, badan, dan dasar. Tiga bagian itu perlu ...
+**Kunci: A.** Cahaya dapat membuat bagian objek terlihat berbeda nilai terang-gelap. Sifat itu dicatat menurut kondisi pada foto, bukan digeneralisasi.
 
-A. selalu dibuat sama ukuran
-B. diurutkan dari nama terpendek
-C. dipisah tanpa hubungan seolah benda berbeda
-D. diletakkan sesuai hubungan pada pot yang diamati
+## 11. Mudah — ID 32462
 
-**Kunci: D.** Pengamatan memperhatikan bagian sekaligus hubungan letaknya dalam keseluruhan benda.
+Guru menyiapkan benda untuk digambar. Dari tempatnya, Dita hanya dapat melihat sebagian karena ada tas di depan. Apa yang dapat membantu sebelum mulai sketsa?
 
-## 13. Mudah
+- **A.** Tebak bagian tertutup lalu sebut hasilnya pengamatan langsung.
+- **B.** Mintalah guru menyediakan pandangan atau foto acuan yang jelas.
+- **C.** Ganti semua benda dalam sketsa tanpa memberi keterangan.
+- **D.** Gunakan judul gambar saja sebagai acuan.
 
-Satu buah lebih besar daripada buah lain pada acuan. Hal yang perlu dibandingkan pada gambar ialah ...
+**Kunci: B.** Acuan yang jelas membantu pengamatan tanpa menebak bagian tersembunyi. Penataan benda di kelas mengikuti arahan guru.
 
-A. hanya harga buah
-B. ukuran relatif kedua buah
-C. hanya banyak huruf nama buah
-D. asal pemilik buah
+## 12. Mudah — ID 32464
 
-**Kunci: B.** Ukuran relatif menunjukkan hubungan besar-kecil yang tampak, terlepas dari nama, harga, atau pemilik.
+Saat mengamati vas, Lani melihat bibir, badan, dan dasar. Agar sketsanya mudah dikenali, ketiga bagian itu perlu ...
 
-## 14. Mudah
+- **A.** digambar dengan ukuran yang selalu sama
+- **B.** ditata dari kiri ke kanan sebagai tiga benda terpisah
+- **C.** dipilih berdasarkan nama bagian terpendek
+- **D.** disusun sesuai letak dan hubungan ukurannya pada acuan
 
-Agar tampilan acuan tidak berubah-ubah selama sketsa awal, pembuat sebaiknya ...
+**Kunci: D.** Ketepatan bentuk tergantung hubungan antarbagian di dalam satu benda, bukan hanya daftar bagian yang dimiliki.
 
-A. memutar benda setiap membuat satu garis tanpa catatan
-B. meminta teman menutup objek saat digambar
-C. berpindah sisi terus sambil menganggap bentuk selalu sama
-D. mempertahankan tempat pandang yang dipilih
+## 13. Mudah — ID 32466
 
-**Kunci: D.** Tempat pandang yang konsisten memudahkan membandingkan hubungan bagian yang sama.
+Dua apel pada acuan memiliki bentuk serupa, tetapi salah satunya lebih besar. Pada sketsa, hal apa perlu dipertahankan?
 
-## 15. Mudah
+- **A.** Harga masing-masing apel
+- **B.** Hubungan besar-kecil kedua apel
+- **C.** Nama pemilik apel
+- **D.** Banyaknya huruf pada kata apel
 
-Dua garis pada gambar tampak terlalu rapat dibanding acuan. Perbaikan yang berkaitan ialah ...
+**Kunci: B.** Ukuran relatif menunjukkan perbandingan besar-kecil benda yang terlihat, terlepas dari nilai atau pemiliknya.
 
-A. tambahkan garis rapat lain tanpa melihat
-B. pertebal keduanya agar jarak pasti membesar
-C. atur jaraknya setelah membandingkan lagi
-D. ganti nama objek
+## 14. Mudah — ID 32468
 
-**Kunci: C.** Letak garis dapat direvisi sesuai jarak yang diamati. Ketebalan atau nama saja tidak menjamin perbaikannya.
+Aji memilih foto cangkir dari depan sebagai acuan. Mengapa ia sebaiknya memakai foto yang sama hingga sketsa awal selesai?
 
-## 16. Mudah
+- **A.** Agar setiap bagian selalu berwarna sama
+- **B.** Agar sisi belakang pasti terlihat sekaligus
+- **C.** Agar sketsa tidak dapat diperbaiki
+- **D.** Agar hubungan bagian yang dibandingkan berasal dari pandangan yang sama
 
-Anak ingin menggambar tepat menurut benda yang dilihat. Acuan utamanya ialah ...
+**Kunci: D.** Sudut pandang tetap membuat perbandingan kontur dan letak bagian lebih konsisten.
 
-A. ciri yang benar-benar tampak pada benda itu
-B. cerita tentang bunyi benda saja
-C. anggapan semua benda sejenis sama
-D. gambar yang paling disukai tanpa dibandingkan
+## 15. Mudah — ID 32470
 
-**Kunci: A.** Tujuan gambar pengamatan mengaitkan keputusan visual dengan benda dan sudut pandang yang dipilih.
+Pada acuan, dua garis motif terpisah cukup lebar. Dalam sketsa keduanya hampir bersentuhan. Perubahan apa yang langsung menanggapi perbedaan itu?
 
-## 17. Mudah
+- **A.** Pertebal kedua garis tanpa menggeser jalurnya.
+- **B.** Ubah warna latar saja.
+- **C.** Sesuaikan jarak antargaris dengan acuan.
+- **D.** Tambahkan garis baru di antara keduanya.
 
-Foto sebuah kotak dan kotak nyata diletakkan berdampingan. Untuk mengamati benda nyata, anak perlu melihat ...
+**Kunci: C.** Masalahnya pada jarak. Mengatur letak garis membantu memulihkan hubungan yang diamati.
 
-A. hanya nama pembuat kotak
-B. kotak nyata dari tempatnya sendiri
-C. hanya judul foto
-D. bagian foto yang tidak berkaitan dengan kotak
+## 16. Mudah — ID 32472
 
-**Kunci: B.** Benda nyata memberi acuan langsung. Foto dapat menjadi acuan berbeda dengan sudut pandang dan batasnya sendiri.
+Maya ingin menggambar pot sesuai yang dilihatnya. Sumber informasi mana paling sesuai dengan tujuan itu?
 
-## 18. Mudah
+- **A.** Kontur dan bagian pot yang tampak dari pandangan yang dipilih
+- **B.** Cerita tentang bunyi pot ketika diletakkan
+- **C.** Pola hias pot lain yang tidak ada pada acuan
+- **D.** Anggapan semua pot memiliki bentuk sama
 
-Bayangan benda terlihat di meja. Sebelum memasukkannya ke gambar, pembuat perlu ...
+**Kunci: A.** Ciri yang benar-benar tampak menjadi dasar keputusan visual. Benda lain mungkin memiliki bentuk berbeda.
 
-A. mengganti bayangan dengan garis acak tanpa alasan
-B. selalu meletakkannya di atas benda tanpa melihat
-C. mengamati letak serta bentuk bayangan yang tampak
-D. menganggap semua bayangan berbentuk lingkaran
+## 17. Mudah — ID 32474
 
-**Kunci: C.** Bayangan juga mempunyai hubungan posisi dan bentuk yang bisa diamati pada acuan.
+Ada kotak nyata serta sebuah foto kotak dari sisi atas. Tugas Bayu adalah menggambar kotak secara langsung dari tempat duduknya. Acuan yang tepat ialah ...
 
-## 19. Mudah
+- **A.** foto sisi atas sebagai satu-satunya acuan
+- **B.** kotak nyata yang terlihat dari tempat duduk
+- **C.** judul di bawah foto
+- **D.** gambar kotak dari ingatan tanpa melihat
 
-Pada gambar daun, garis kecil yang tidak terlihat pada acuan ditambahkan sebagai hiasan. Bagian itu paling tepat disebut ...
+**Kunci: B.** Tugas pengamatan langsung memakai benda aktual dan sudut pandang yang ditetapkan. Foto sisi atas mungkin memperlihatkan bagian berbeda.
 
-A. tambahan dari pilihan pembuat
-B. bukti semua daun mempunyai garis sama
-C. hasil yang pasti diamati langsung
-D. bagian benda yang baru muncul secara nyata
+## 18. Mudah — ID 32476
 
-**Kunci: A.** Tambahan kreatif boleh menjadi pilihan pada karya, tetapi dibedakan dari rincian yang benar-benar dilihat.
 
-## 20. Mudah
 
-Untuk menggambar satu sepatu, anak memilih bagian depan yang tampak dan tali yang terlihat. Ia sedang memilih ...
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-018-v1.png)
 
-A. irama suara objek
-B. semua sisi tersembunyi sekaligus
-C. berat sepatu dari satu garis
-D. ciri visual objek
+ Gambar acuan memperlihatkan buah dan bayangannya. Sebelum menggambar bayangan, pasangan ciri yang perlu diperhatikan adalah ...
 
-**Kunci: D.** Gambar pengamatan memanfaatkan ciri visual yang tersedia, bukan otomatis semua sifat bendanya.
+- **A.** harga buah dan jenis kertas
+- **B.** nama warna buah dan panjang judul
+- **C.** letak bayangan terhadap buah dan bentuk bayangan yang tampak
+- **D.** berat buah dan nama pemiliknya
 
-## 21. Mudah
+**Kunci: C.** Bayangan mempunyai posisi dan batas yang dapat diamati dalam kondisi cahaya pada acuan.
 
-Tiga benda di meja saling menutup sebagian. Sebelum menggambar detail, hal yang berguna ialah ...
+## 19. Mudah — ID 32478
 
-A. menyamakan semua benda menjadi satu ukuran
-B. menghapus semua garis yang bersinggungan
-C. mengenali benda mana di depan dan mana di belakang
-D. memisahkan benda tanpa izin sambil mengaku tampilan tetap
+Nina menggambar daun sesuai acuan, kemudian menambahkan motif bintang yang tidak ada pada daun. Bagaimana menyebut motif bintang itu?
 
-**Kunci: C.** Hubungan depan-belakang membantu menentukan batas mana yang terlihat dan mana yang tertutup.
+- **A.** Tambahan kreatif pembuat gambar
+- **B.** Detail yang diamati langsung pada daun
+- **C.** Bukti daun sejenis selalu memiliki motif bintang
+- **D.** Bagian asli daun yang baru muncul
 
-## 22. Mudah
+**Kunci: A.** Tambahan kreatif boleh digunakan pada karya, tetapi perlu dibedakan dari detail yang memang tampak pada acuan.
 
-Setelah melihat ulang, anak menemukan tutup botol pada sketsa terlalu lebar. Sikap yang mendukung belajar ialah ...
+## 20. Mudah — ID 32480
 
-A. menganggap sketsa pertama tidak boleh direvisi
-B. menyatakan benda aslinya harus diubah mengikuti gambar
-C. menambah banyak hiasan agar tidak perlu membandingkan
-D. memperbaiki lebar tutup berdasarkan perbandingan
+Doni mengamati sepatu dari samping. Ia melihat batas sol, tali dan warna permukaannya. Ketiganya merupakan ...
 
-**Kunci: D.** Sketsa dapat diperbaiki ketika pengamatan menunjukkan hubungan yang belum sesuai.
+- **A.** pengukuran berat sepatu
+- **B.** bukti semua sisi sepatu terlihat
+- **C.** catatan bunyi sepatu
+- **D.** ciri visual dari sudut pandang tersebut
 
-## 23. Mudah
+**Kunci: D.** Kontur, tali yang tampak, dan warna adalah informasi visual. Pengamatan sisi samping tidak memberikan semua sisi atau sifat benda.
 
-Daun acuan miring ke kanan, tetapi sketsa tegak lurus. Unsur yang terutama perlu disesuaikan ialah ...
+## 21. Mudah — ID 32482
 
-A. bahan kertas
-B. warna meja saja
-C. arah letak daun
-D. jumlah daun pasti
 
-**Kunci: C.** Perbedaan yang dinyatakan ialah orientasi atau arah, tidak memerlukan mengubah semua ciri sekaligus.
 
-## 24. Mudah
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-021-v1.png)
 
-Menggambar bola dengan garis dan warna membuat ...
+ Dua benda bertumpuk pada gambar acuan. Kontur kotak terputus pada daerah yang ditempati buah. Benda mana terlihat berada di depan?
 
-A. bahan kertas menjadi karet
-B. gambaran bola pada bidang
-C. bola nyata baru yang bisa dilempar
-D. benda tiga dimensi yang pasti berongga
+- **A.** Kotak
+- **B.** Keduanya tidak bertumpuk
+- **C.** Buah
+- **D.** Tidak ada benda yang terlihat
 
-**Kunci: B.** Gambar dapat memberi kesan bentuk bola, tetapi tidak memiliki bahan dan fungsi bola nyata.
+**Kunci: C.** Batas kotak terputus di belakang buah, sedangkan batas buah terlihat utuh. Itu menjadi petunjuk tumpang tindih.
 
-## 25. Mudah
+## 22. Mudah — ID 32484
 
-Batas batu yang diamati tidak beraturan. Dalam gambar pengamatan, pembuat dapat ...
+Setelah memeriksa acuan, Iwan mengetahui tutup botol pada sketsa terlalu lebar. Apa perubahan yang tepat?
 
-A. selalu menggantinya persegi sempurna tanpa membandingkan
-B. mengikuti lengkung dan sudut khas yang terlihat
-C. menganggap benda tak beraturan tidak dapat digambar
-D. menghapus semua bagian yang tidak sama panjang
+- **A.** Perbesar semua bagian botol tanpa memeriksa.
+- **B.** Ganti warna tutup saja.
+- **C.** Gambar detail hias pada badan agar tutup tidak terlihat.
+- **D.** Sesuaikan lebar tutup dengan perbandingan pada acuan.
 
-**Kunci: B.** Benda tidak beraturan tetap mempunyai ciri batas yang dapat diamati dan dicatat.
+**Kunci: D.** Perbandingan langsung dengan acuan menjadi dasar revisi ukuran tutup. Perubahan warna atau motif tidak memperbaiki lebarnya.
 
-## 26. Mudah
+## 23. Mudah — ID 32486
+
+Daun pada foto acuan miring ke kanan. Sketsa menampilkan daun yang tegak, sedangkan ukuran dan warna sama. Ciri yang perlu disesuaikan adalah ...
+
+- **A.** jumlah daun
+- **B.** warna permukaan
+- **C.** arah atau orientasi daun
+- **D.** panjang garis luar
+
+**Kunci: C.** Perbedaan yang dilaporkan terletak pada kemiringan dari sudut pandang gambar. Ukuran dan warna telah sesuai.
+
+## 24. Mudah — ID 32488
+
+Gambar bola pada kertas tampak memiliki sisi terang dan sisi gelap. Apa fungsi perbedaan terang-gelap itu dalam gambar?
+
+- **A.** Membuat bahan kertas berubah menjadi bola nyata
+- **B.** Membantu membangun kesan bentuk bulat bervolume
+- **C.** Mengubah ukuran fisik bola pada acuan
+- **D.** Membuktikan bola nyata pasti berlubang
+
+**Kunci: B.** Gelap-terang dapat memberi kesan volume pada karya dua dimensi. Kertas dan benda fisik tidak berubah.
+
+## 25. Mudah — ID 32490
+
+
+
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-025-v2.png)
+
+ Benda acuan mempunyai batas berupa lengkungan dan beberapa sudut tidak beraturan. Jika tujuannya meniru tampilan tersebut, garis sketsa mana mengikuti acuan?
+
+- **A.** Persegi sempurna yang mengabaikan batas acuan
+- **B.** Garis yang mengikuti perubahan lengkung dan sudut pada batasnya
+- **C.** Lingkaran sempurna dengan ukuran acak
+- **D.** Garis lurus yang tidak mengelilingi bentuk
+
+**Kunci: B.** Benda tak beraturan memiliki kontur khas. Pengamatan perlu menjaga ciri batasnya, bukan memaksakan bentuk geometris lain.
+
+## 26. Mudah — ID 32492
 
 Satu gagang payung terlihat melengkung. Jejak yang sesuai untuk sketsa gagang itu ialah ...
 
-A. garis lurus yang selalu sama panjang dengan batang
-B. garis yang mengikuti lengkung acuan
-C. titik acak yang tidak dibandingkan
-D. persegi tanpa hubungan gagang
+- **A.** garis lurus yang selalu sama panjang dengan batang
+- **B.** garis yang mengikuti lengkung acuan
+- **C.** titik acak yang tidak dibandingkan
+- **D.** persegi tanpa hubungan gagang
 
 **Kunci: B.** Pilihan garis mengikuti ciri bagian yang diamati, bukan bentuk yang dipaksakan tanpa acuan.
 
-## 27. Mudah
+## 27. Mudah — ID 32494
 
-Dua benda berjauhan di meja. Jika gambar ingin menjaga jarak relatifnya, pembuat perlu ...
+Dua botol pada acuan tidak saling menyentuh. Untuk menjaga hubungan letaknya pada sketsa, apa yang perlu dibandingkan?
 
-A. menilai hanya warna masing-masing
-B. membandingkan sela di antara bentuk keduanya
-C. menghitung nama benda tanpa melihat tempat
-D. menyatukan semua batas menjadi satu
+- **A.** Panjang kedua nama botol
+- **B.** Lebar sela di antara botol terhadap ukuran kedua botol
+- **C.** Harga kedua benda
+- **D.** Warna tutup saja
 
-**Kunci: B.** Ruang antara benda merupakan bagian susunan yang dapat diamati, selain bentuk bendanya sendiri.
+**Kunci: B.** Ruang di antara objek ikut menentukan susunan visual. Perbandingan sela dengan ukuran benda membantu menjaga hubungan relatif.
 
-## 28. Mudah
+## 28. Mudah — ID 32496
 
-Sebelum memakai alat pemotong untuk menyiapkan acuan, guru meminta anak menunggu pendampingan. Tindakan yang tepat ialah ...
+Guru menyiapkan benda acuan serta alat gambar, tetapi belum memberi izin menggunakan perlengkapan tambahan. Apa yang dilakukan siswa?
 
-A. menyembunyikan alat lalu menggunakannya di bawah meja
-B. memberikan alat kepada teman tanpa penjelasan
-C. menunggu dan mengikuti cara aman yang diarahkan
-D. mencoba sendiri agar lebih cepat tanpa arahan
+- **A.** Mengubah seluruh acuan tanpa kesepakatan.
+- **B.** Mengambil gambar teman sebagai karya sendiri.
+- **C.** Menunggu arahan guru dan memakai bahan yang sudah disetujui.
+- **D.** Mengganti sketsa dengan motif yang tidak sesuai tugas.
 
-**Kunci: C.** Kegiatan berkarya tetap mengikuti keselamatan alat serta pendampingan yang diperlukan.
+**Kunci: C.** Penggunaan bahan dan alat di kelas mengikuti arahan guru agar kegiatan sesuai tujuan dan berlangsung aman.
 
-## 29. Mudah
+## 29. Mudah — ID 32498
 
-Gambar memperlihatkan garis luar benar, tetapi pola pada permukaan belum ditambahkan. Apa yang masih dapat diamati?
+Sketsa awal sudah mengikuti batas pot. Anak ingin menambah rincian yang terlihat pada permukaan pot. Apa yang perlu diamati berikutnya?
 
-A. suara yang pernah terjadi tanpa mendengar
-B. semua bagian dalam yang tidak terbuka
-C. pikiran pemilik benda
-D. detail permukaan yang terlihat pada acuan
+- **A.** Bagian dalam pot yang tertutup
+- **B.** Bau pot tanpa memeriksa rupa
+- **C.** Nama pemilik pot saja
+- **D.** Letak, ukuran, dan bentuk motif permukaan yang tampak
 
-**Kunci: D.** Setelah bentuk dasar, pembuat dapat memeriksa rincian permukaan yang memang terlihat.
+**Kunci: D.** Sesudah bentuk dasar tepat, bagian permukaan yang terlihat dapat diperinci sesuai posisi dan cirinya.
 
-## 30. Mudah
+## 30. Mudah — ID 32500
 
 Untuk mencoba menggambar dengan acuan yang tetap selama beberapa menit, pilihan yang paling mudah dipertahankan ialah ...
 
-A. botol yang diletakkan diam di meja
-B. kucing yang sedang berlari
-C. bola yang sedang menggelinding
-D. bendera yang terus berkibar
+- **A.** botol yang diletakkan diam di meja
+- **B.** kucing yang sedang berlari
+- **C.** bola yang sedang menggelinding
+- **D.** bendera yang terus berkibar
 
 **Kunci: A.** Benda diam memudahkan pengamatan bentuk dari tempat pandang yang sama. Benda bergerak dapat diamati juga, tetapi tampilannya berubah lebih cepat.
 
-## 31. Sedang
+## 31. Sedang — ID 32502
 
-Pada acuan, botol lebih tinggi daripada gelas dan keduanya berdiri pada permukaan meja sama. Sketsa menampilkan gelas dua kali lebih tinggi daripada botol. Apa yang perlu diperiksa lebih dahulu?
 
-A. ketebalan garis meja tanpa membandingkan tinggi benda
-B. perbandingan tinggi kedua benda
-C. kuat-lemah arsiran latar saja
-D. jumlah detail permukaan botol saja
 
-**Kunci: B.** Data menunjuk hubungan tinggi yang terbalik. Membandingkan ukuran relatif lebih langsung daripada mengubah unsur yang tidak disebut bermasalah.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-031-v1.png)
 
-## 32. Sedang
+ Acuan dan sketsa menampilkan botol serta gelas. Sketsa membuat gelas lebih tinggi daripada botol. Unsur mana pertama kali perlu diperiksa?
 
-Buah A diletakkan di depan B. Garis batas B tertutup oleh A, padahal sebagian sisi B masih tampak. Sketsa yang menjaga pengamatan ialah ...
+- **A.** Warna tutup botol
+- **B.** Perbandingan tinggi botol dan gelas
+- **C.** Banyak motif pada gelas
+- **D.** Ketebalan garis meja
 
-A. B dianggap terpotong nyata dan tidak mempunyai bagian belakang
-B. A digambar di belakang B karena hurufnya lebih awal
-C. semua batas B digambar menembus A seolah utuh di depan
-D. batas A tetap terlihat, bagian batas B yang tertutup tidak diteruskan di atas A
+**Kunci: B.** Pada acuan botol lebih tinggi. Sketsa membalik hubungan tinggi, sehingga ukuran relatif kedua benda perlu disesuaikan.
 
-**Kunci: D.** Tumpang tindih menunjukkan bagian mana yang terlihat. Garis belakang tidak perlu menembus objek depan, tanpa menganggap benda fisiknya terpotong.
+## 32. Sedang — ID 32504
 
-## 33. Sedang
+Buah A terlihat di depan buah B, sehingga sebagian kontur B tidak tampak. Rancangan mana menjaga pengamatan?
 
-Satu daun mempunyai ujung runcing, tetapi pangkalnya lebih membulat. Ringkasan pengamatan yang tepat ialah ...
+- **A.** Kontur B diteruskan melewati A seolah B ada di depan.
+- **B.** A dihapus agar B selalu terlihat utuh.
+- **C.** B dihapus semua walaupun sebagian terlihat.
+- **D.** Kontur A tetap terlihat dan kontur B berhenti pada batas yang tertutup.
 
-A. daun pasti mempunyai dua bahan berbeda
-B. semua bagian daun sama runcing
-C. pangkal tidak dapat digambar karena melengkung
-D. ujung dan pangkal berbeda bentuk pada daun itu
+**Kunci: D.** Gambar dapat menjaga hubungan depan-belakang melalui bagian kontur yang memang tampak. B tidak benar-benar kehilangan bentuk fisiknya.
 
-**Kunci: D.** Dua bagian satu objek dapat menunjukkan bentuk batas yang berbeda. Perbedaan rupa tidak otomatis berarti perbedaan bahan.
+## 33. Sedang — ID 32506
 
-## 34. Sedang
+Satu daun acuan memiliki ujung yang runcing, tetapi pangkalnya melengkung bulat. Ringkasan mana cocok?
 
-Benda acuan diubah posisinya oleh teman saat sketsa belum selesai. Pembuat ingin mempertahankan sudut pandang semula. Langkah yang paling terarah ialah ...
+- **A.** Ujung dan pangkal sama-sama runcing
+- **B.** Ujung bulat dan pangkal runcing
+- **C.** Ujung dan pangkal sama-sama membulat
+- **D.** Ujung runcing dan pangkal membulat
 
-A. anggap tidak ada perubahan meski tampakannya berbeda
-B. campurkan semua sisi tanpa menyadari perubahan
-C. memaksa gambar selesai tanpa melihat lagi
-D. bicarakan pengembalian posisi atau pilih acuan baru secara sadar
+**Kunci: D.** Dua bagian daun dapat mempunyai bentuk berbeda. Ringkasan mempertahankan letak kedua ciri yang diamati.
 
-**Kunci: D.** Perubahan posisi dapat mengubah bagian tampak. Keputusan perlu disadari agar acuan yang dipakai jelas.
+## 34. Sedang — ID 32508
 
-## 35. Sedang
+Foto pot semula tampak dari depan. Sebelum sketsa selesai, teman memberikan foto dari sisi lain. Pembuat ingin mempertahankan tampilan awal. Apa yang perlu dilakukan?
 
-Dalam acuan, tiga kancing berjajar vertikal. Sketsa menaruhnya mendatar, dengan jumlah dan warna sama. Apa perbedaan utama?
+- **A.** Gabungkan kedua pandangan tanpa penjelasan.
+- **B.** Anggap kedua foto selalu mempunyai kontur sama.
+- **C.** Ganti semua rincian tanpa melihat sumber.
+- **D.** Gunakan kembali foto awal atau tandai dengan jelas bila memilih acuan baru.
 
-A. jumlah kancing
-B. warna kancing
-C. arah susunan kancing
-D. jenis benda pasti berubah
+**Kunci: D.** Pergantian sudut pandang dapat mengubah bagian yang tampak. Pemilihan acuan yang jelas membuat sketsa dapat dibandingkan dengan tampilan yang dimaksud.
 
-**Kunci: C.** Jumlah dan warna dinyatakan tetap. Yang berubah ialah hubungan arah susunan dari atas-bawah menjadi kiri-kanan.
+## 35. Sedang — ID 32510
 
-## 36. Sedang
 
-Sebuah kotak kecil tampak lebih dekat, sedangkan kotak besar di belakangnya tertutup sebagian. Mengapa bagian yang lebih dekat tidak harus digambar lebih besar dari semua bagian lain?
 
-A. kedekatan menentukan bahan kotak
-B. semua benda belakang pasti tak terlihat sama sekali
-C. semua benda dekat pasti paling kecil
-D. ukuran tampak juga berkaitan dengan ukuran benda dan susunan yang diamati
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-035-v1.png)
 
-**Kunci: D.** Pengamatan perlu menelaah hubungan nyata pada tampilan, bukan menerapkan satu aturan besar-kecil tanpa melihat ukuran acuannya.
+ Tiga kancing pada acuan tersusun vertikal, tetapi pada sketsa tersusun horizontal. Jumlah dan warna tidak berubah. Perbedaan utama adalah ...
 
-## 37. Sedang
+- **A.** jumlah kancing
+- **B.** jenis warna kancing
+- **C.** arah susunan kancing
+- **D.** bentuk bidang kancing
 
-Anak menggambar vas lalu langsung mengisi motif kecil. Setelah itu, badan vas ternyata terlalu sempit. Urutan kerja berikut yang lebih membantu ialah ...
+**Kunci: C.** Vertikal berarti atas-bawah, horizontal berarti kiri-kanan. Jumlah dan warna tetap sama.
 
-A. tambah motif sampai batas tidak terlihat
-B. selalu meniru motif tanpa melihat badan vas
-C. hapus semua pengamatan ukuran
-D. periksa bentuk besar dan perbandingan sebelum memperinci motif
+## 36. Sedang — ID 32512
 
-**Kunci: D.** Detail tidak otomatis memperbaiki perbandingan dasar. Pemeriksaan bentuk besar lebih awal membantu menempatkan rincian.
+Dalam sebuah foto, kotak kecil di depan menutupi sebagian kotak besar di belakangnya. Kotak belakang masih tampak lebih lebar. Apa yang ditunjukkan pengamatan ini?
 
-## 38. Sedang
+- **A.** Setiap benda depan pasti paling lebar.
+- **B.** Benda belakang selalu tidak kelihatan.
+- **C.** Posisi depan menentukan bahan benda.
+- **D.** Ukuran tampak dipengaruhi ukuran benda dan susunannya, bukan hanya posisi depan-belakang.
 
-Pada foto acuan, sebagian kaki kursi tertutup meja. Pernyataan yang menjaga batas informasi foto ialah ...
+**Kunci: D.** Benda depan yang fisiknya lebih kecil belum tentu tampak lebih besar daripada semua benda belakang. Gambar mengikuti bukti acuan.
 
-A. meja membuktikan kursi patah
-B. bagian kaki yang tertutup belum terlihat pada foto
-C. semua kaki tersembunyi pasti lebih pendek
-D. kursi pasti tidak mempunyai kaki di balik meja
+## 37. Sedang — ID 32514
 
-**Kunci: B.** Foto membatasi apa yang tampak. Ketidaklihatan tidak dengan sendirinya menunjukkan ketiadaan atau kerusakan bagian.
+Sinta sudah menggambar motif kecil pada vas, tetapi kemudian menyadari badan vas terlalu sempit dibanding acuan. Urutan mana membantu menghindari masalah itu pada percobaan berikutnya?
 
-## 39. Sedang
+- **A.** Selesaikan semua motif sebelum melihat badan vas.
+- **B.** Pilih warna akhir tanpa mengukur hubungan bentuk.
+- **C.** Perbesar semua rincian agar badan tampak lebih lebar.
+- **D.** Periksa bentuk besar dan perbandingannya sebelum menambah motif kecil.
 
-Pada acuan, batas buku masih tampak melalui gelas bening di depannya. Jika tujuan gambar mengikuti yang benar-benar terlihat, batas buku itu ...
+**Kunci: D.** Detail bergantung pada bentuk dasar. Pemeriksaan ukuran sebelum memperinci motif membantu mengurangi revisi yang tidak perlu.
 
-A. dapat ditampilkan melalui gelas sesuai pengamatan
-B. harus dihapus seluruhnya karena benda depan selalu menutup semua yang di belakang
-C. harus dipindah ke luar gelas meskipun pada acuan terlihat di dalam batasnya
-D. membuktikan buku sebenarnya berada di depan gelas
+## 38. Sedang — ID 32516
 
-**Kunci: A.** Sifat bening memungkinkan bagian belakang masih terlihat. Gambar mengikuti bukti acuan, bukan aturan mutlak bahwa setiap benda depan selalu menutupi semua garis belakang.
+Sebuah foto kursi terhalang meja sehingga dua kaki belakang tidak tampak. Kesimpulan apa yang boleh dicatat?
 
-## 40. Sedang
+- **A.** Kursi pasti patah pada dua kaki belakang.
+- **B.** Foto tidak memperlihatkan dua kaki belakang.
+- **C.** Kursi tidak memiliki kaki belakang.
+- **D.** Kaki belakang pasti lebih pendek daripada kaki depan.
 
-Pada acuan, bagian kiri apel tampak lebih terang. Sketsa menaruh bagian terang di kanan tanpa sengaja. Sebelum menambah detail, pembuat perlu ...
+**Kunci: B.** Ketidaklihatan akibat halangan bukan bukti bagian itu tidak ada atau rusak.
 
-A. menghapus bentuk apel karena warna tidak rata
-B. menganggap dua sisi pasti sama terang
-C. mencocokkan letak terang-gelap dengan acuan yang dipilih
-D. menyatakan semua apel selalu terang kanan
+## 39. Sedang — ID 32518
 
-**Kunci: C.** Pengamatan terang-gelap mempunyai letak pada objek. Membandingkan kembali membantu memperbaiki tampilan pada kondisi yang diamati.
+Pada foto, garis tepi buku masih terlihat melalui gelas bening di depannya. Jika menggambar sesuai acuan, apa yang perlu dilakukan?
 
-## 41. Sedang
+- **A.** Tampilkan bagian garis buku yang memang terlihat melalui gelas.
+- **B.** Hapus semua garis buku di daerah gelas walaupun terlihat.
+- **C.** Pindahkan buku ke depan gelas dalam sketsa.
+- **D.** Tambahkan semua bagian buku tersembunyi tanpa melihat.
+
+**Kunci: A.** Benda bening memungkinkan beberapa kontur latar tetap terlihat. Sketsa mengikuti informasi foto, bukan aturan bahwa semua benda depan selalu menutup seluruh latar.
+
+## 40. Sedang — ID 32520
+
+
+
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-040-v1.png)
+
+ Pada acuan, sisi kiri apel tampak terang. Pada sketsa, sisi kanan dibuat terang. Jika hendak mengikuti acuan, bagian apa yang perlu diubah?
+
+- **A.** Jumlah apel dalam gambar
+- **B.** Jenis kertas
+- **C.** Letak daerah terang dan gelap pada sketsa
+- **D.** Warna dasar meja
+
+**Kunci: C.** Perbedaan terlihat pada sisi objek yang diberi pencahayaan. Mencocokkan kembali letak gelap-terang membantu membuat tampilan sesuai acuan.
+
+## 41. Sedang — ID 32522
 
 Dua sketsa dibuat dari cangkir sama: P dari sisi gagang, Q dari sisi berlawanan sehingga gagang tertutup badan. Ringkasan yang sesuai ialah ...
 
-A. cangkir Q pasti tidak mempunyai gagang
-B. gambar P pasti salah karena gagang tidak selalu tampak
-C. gagang bisa tampak pada P dan tersembunyi pada Q tanpa hilang dari benda nyata
-D. berpindah pandangan menghapus bahan gagang
+- **A.** cangkir Q pasti tidak mempunyai gagang
+- **B.** gambar P pasti salah karena gagang tidak selalu tampak
+- **C.** gagang bisa tampak pada P dan tersembunyi pada Q tanpa hilang dari benda nyata
+- **D.** berpindah pandangan menghapus bahan gagang
 
 **Kunci: C.** Sudut pandang dapat mengubah keterlihatan gagang. Benda yang sama tidak harus kehilangan bagiannya secara fisik.
 
-## 42. Sedang
+## 42. Sedang — ID 32524
 
 Lebar daun pada acuan kira-kira setengah panjangnya. Jika sketsa panjang 8 petak dan ingin menjaga perbandingan itu, lebarnya ...
 
-A. 8 petak
-B. 6 petak
-C. 4 petak
-D. 2 petak
+- **A.** 8 petak
+- **B.** 6 petak
+- **C.** 4 petak
+- **D.** 2 petak
 
 **Kunci: C.** Setengah dari 8 adalah 4. Hubungan ini memakai perkiraan bentuk yang diberikan, bukan menetapkan semua daun mempunyai perbandingan sama.
 
-## 43. Sedang
+## 43. Sedang — ID 32526
 
-Sketsa pertama punya lima garis tulang daun, acuan hanya memperlihatkan tiga dengan jelas. Tujuan tugas mencatat yang terlihat. Apa perbaikan paling sesuai?
+Pada acuan hanya tiga garis tulang daun terlihat jelas. Sketsa memuat lima. Tugasnya menggambar rincian yang terlihat, bukan menambah hiasan. Apa revisinya?
 
-A. ubah acuan agar mempunyai garis sesuai sketsa
-B. nyatakan lima garis semuanya dilihat langsung
-C. bedakan tiga garis teramati dari dua tambahan, atau hapus tambahan untuk tugas ini
-D. tambah semua garis hingga penuh tanpa melihat
+- **A.** Tambah dua garis lagi agar gambar lebih penuh.
+- **B.** Hapus ketiga garis yang benar-benar terlihat.
+- **C.** Pertahankan tiga garis yang terlihat dan hilangkan dua garis tambahan.
+- **D.** Anggap semua lima garis sudah pasti terlihat pada acuan.
 
-**Kunci: C.** Rincian teramati perlu dibedakan dari tambahan pembuat. Tujuan tugas menentukan apakah tambahan dipertahankan sebagai kreasi atau dihilangkan.
+**Kunci: C.** Tugas menghendaki detail yang dapat diamati. Dua garis tambahan bukan bukti pengamatan dan perlu dibedakan atau dikeluarkan sesuai tujuan.
 
-## 44. Sedang
+## 44. Sedang — ID 32528
 
-Satu pensil diletakkan miring di atas buku. Sketsa menaruh pensil sejajar sisi buku. Catatan perbaikan yang tepat ialah ...
 
-A. ubah semua warna agar pensil miring
-B. periksa warna sampul tanpa membandingkan arah
-C. anggap arah tidak dapat diamati
-D. bandingkan sudut arah pensil terhadap sisi buku
 
-**Kunci: D.** Hubungan arah dua benda dapat dibandingkan. Warna atau judul tidak menanggapi perbedaan orientasi yang disebut.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-044-v1.png)
 
-## 45. Sedang
+ Pensil pada acuan miring terhadap sisi buku, tetapi sketsa menyusunnya sejajar sisi buku. Apa yang perlu diperiksa?
 
-Gambar pertama mengikuti pisang berkulit kuning. Sebelum gambar kedua dibuat, pisang yang sama dikupas sehingga dagingnya tampak. Apa yang perlu dicatat ketika membandingkan warnanya?
+- **A.** Warna sampul buku saja
+- **B.** Jumlah halaman yang tidak tampak
+- **C.** Panjang judul pada foto
+- **D.** Arah pensil terhadap garis sisi buku
 
-A. pisang otomatis menjadi dua benda baru karena dibuat dua gambar
-B. dua gambar harus memakai warna kulit sama meskipun kulit sudah dilepas
-C. acuan mengalami perubahan nyata, selain kemungkinan pengaruh cahaya atau pandangan
-D. warna berbeda pasti menunjukkan penggambar tidak mengamati
+**Kunci: D.** Arah dua benda dapat dibandingkan dari kontur mereka. Masalahnya hubungan kemiringan, bukan warna atau isi buku.
 
-**Kunci: C.** Keadaan benda berubah karena dikupas. Pembandingan hasil perlu memperhitungkan bagian yang kini terbuka, bukan menilai perbedaan warna sebagai kesalahan tanpa konteks.
+## 45. Sedang — ID 32530
 
-## 46. Sedang
+Foto pertama menunjukkan pisang utuh dengan kulit kuning. Foto kedua memperlihatkan pisang yang sama setelah kulit dilepas. Apa yang penting ketika membandingkan warna kedua gambar?
 
-Anak ingin mengetahui apakah bentuk yang ia sebut “bulat” benar-benar tampak bulat dari tempat duduknya. Langkah yang tepat ialah ...
+- **A.** Dua gambar harus menunjukkan warna kulit sama walaupun kulit tidak tampak.
+- **B.** Perbedaan warna pasti merupakan kesalahan penggambar.
+- **C.** Keadaan benda berubah karena bagian dalam kini terlihat.
+- **D.** Dua foto membuktikan ada dua pisang berbeda.
 
-A. memutar acuan terus tanpa memilih pandangan
-B. menganggap semua bagian bundar selalu tampak lingkaran sempurna
-C. menghapus garis luar sebelum mengamati
-D. bandingkan lebar dan tinggi batas yang terlihat
+**Kunci: C.** Acuan berbeda keadaan fisiknya. Warna yang terlihat dapat berbeda karena bagian yang terbuka berubah, bukan otomatis karena kemampuan menggambar.
 
-**Kunci: D.** Benda bundar dapat tampak berbeda dari suatu arah. Membandingkan dua ukuran tampak membantu memeriksa istilah yang dipakai.
+## 46. Sedang — ID 32532
 
-## 47. Sedang
+Seorang anak menyebut tepi piring pada foto “bulat sempurna”. Dari satu arah tepinya terlihat melebar. Apa cara memeriksa pendapatnya?
 
-Dua daun sama jenis, tetapi satu sobek pada ujungnya. Saat menggambar daun yang sobek, anak sebaiknya ...
+- **A.** Anggap semua piring dari setiap arah selalu terlihat lingkaran sempurna.
+- **B.** Hitung jumlah warna tanpa memeriksa kontur.
+- **C.** Ubah gambar menjadi lingkaran tanpa membandingkan foto.
+- **D.** Amati kelengkungan kontur serta bandingkan lebar dan tinggi tampak.
 
-A. menghapus kedua daun karena tidak identik
-B. menyamakan ujung dengan daun lain tanpa menyebut perubahan
-C. mencatat sobekan yang terlihat jika tujuan mengikuti acuan itu
-D. menyatakan semua daun jenis itu pasti sobek
+**Kunci: D.** Benda bundar dapat terlihat oval dari sudut tertentu. Kontur dan perbandingan lebar-tinggi lebih relevan daripada hanya mengandalkan nama benda.
 
-**Kunci: C.** Pengamatan memperhatikan kekhasan benda yang dipilih, tanpa menggeneralisasi satu sobekan ke semua daun.
+## 47. Sedang — ID 32534
 
-## 48. Sedang
+Dua daun sejenis berbeda pada ujungnya: daun yang dipilih memiliki sobekan kecil. Jika tugas mengikuti acuan, ciri apa yang dipertahankan?
 
-Pada acuan apel, bintik tampak hanya pada sebagian sisi dekat tangkai. Sketsa menaruh bintik merata di seluruh badan. Jika tugas mengikuti ciri yang terlihat, revisi paling langsung ialah ...
+- **A.** Ujung utuh seperti daun lain
+- **B.** Sobekan yang sama pada semua daun sejenis
+- **C.** Sobekan kecil pada ujung daun yang dipilih
+- **D.** Motif lain yang tidak tampak
 
-A. tambah bintik lebih rapat di semua sisi tanpa melihat
-B. hapus batas apel meski masalahnya pola permukaan
-C. nyatakan semua apel pasti mempunyai bintik merata
-D. sesuaikan sebaran bintik dengan daerah yang diamati
+**Kunci: C.** Gambar pengamatan memperhatikan ciri benda tertentu. Sobekan satu daun tidak menjadi sifat semua daun sejenis.
 
-**Kunci: D.** Pengamatan mencakup letak dan sebaran detail, bukan hanya ada bintik atau tidak. Memperbaiki daerah bintik menanggapi perbedaan yang disebut.
+## 48. Sedang — ID 32536
 
-## 49. Sedang
+Pada foto apel, bintik-bintik hanya terlihat di sekitar tangkai. Sketsa menaruhnya merata di seluruh permukaan. Apa revisi yang paling langsung?
 
-Objek disusun dengan celah kecil di antara dua botol. Celah di sketsa jauh lebih lebar dibanding tinggi botol. Apa yang membantu pemeriksaan?
+- **A.** Tebalkan kontur apel tanpa memindah bintik.
+- **B.** Perbesar semua bintik hingga menutupi apel.
+- **C.** Ganti tangkai dengan motif lain.
+- **D.** Letakkan bintik sesuai daerah dekat tangkai yang tampak.
 
-A. bandingkan celah dengan ukuran bagian benda sebagai acuan
-B. tambahkan garis hias tanpa meninjau jarak
-C. hanya bandingkan warna tutup
-D. tambah warna latar tanpa meninjau jarak
+**Kunci: D.** Pengamatan mencakup posisi dan sebaran detail, sehingga bintik tidak cukup hanya dihitung.
 
-**Kunci: A.** Ukuran relatif ruang kosong dapat dibandingkan dengan bagian benda, agar tidak hanya dinilai dari kesan umum.
+## 49. Sedang — ID 32538
 
-## 50. Sedang
+Sela di antara dua botol pada acuan kecil jika dibandingkan dengan tinggi botol. Pada sketsa, sela justru hampir sama panjang dengan tinggi botol. Apa yang membantu koreksi?
 
-Pada acuan, batas gelas dan alasnya tampak menyatu di satu tempat. Anak tidak yakin garis mana milik gelas. Ia dapat ...
+- **A.** Bandingkan ukuran sela dengan tinggi botol pada acuan.
+- **B.** Bandingkan warna tutup tanpa melihat jarak.
+- **C.** Tambah garis hias di sela tanpa mengubah letak.
+- **D.** Perbesar judul gambar.
 
-A. menutup acuan agar tidak membingungkan
-B. mengamati lebih teliti atau bertanya tanpa mengarang sebagai fakta
-C. menambah batas acak lalu memastikan itu terlihat
-D. menyatakan gelas tidak punya alas
+**Kunci: A.** Perbandingan ruang kosong dan ukuran benda membantu mengoreksi hubungan posisi tanpa bergantung pada kesan umum saja.
 
-**Kunci: B.** Ketidakpastian dapat dicatat dan diperiksa. Mengarang batas lalu menyebutnya fakta tidak sesuai tujuan pengamatan.
+## 50. Sedang — ID 32540
 
-## 51. Sedang
+Pada gambar acuan, gelas dan tatakannya tampak menyatu pada satu bagian. Tika belum yakin garis mana milik gelas. Apa keputusan yang menjaga ketelitian?
 
-Sketsa A dibuat saat benda masih tegak, sketsa B sesudah benda diputar. Mengapa perbandingan dua sketsa belum tentu menunjukkan kemampuan menggambar berubah?
+- **A.** Tambahkan batas acak dan sebut semuanya hasil pengamatan.
+- **B.** Periksa lagi acuan atau minta penjelasan, lalu catat bagian yang belum pasti.
+- **C.** Hapus seluruh tatakan meskipun sebagian terlihat.
+- **D.** Anggap gelas tidak memiliki dasar sama sekali.
 
-A. hasil dua sketsa selalu harus identik
-B. semua perbedaan pasti kesalahan B
-C. semua perubahan acuan otomatis memperbaiki gambar
-D. acuan tampakannya juga berubah
+**Kunci: B.** Bagian yang belum jelas perlu diperiksa atau diberi catatan ketidakpastian. Detail tidak perlu dikarang sebagai pengamatan.
 
-**Kunci: D.** Perbedaan hasil dapat berkaitan dengan perubahan pandangan atau acuan. Penilaian kemampuan perlu mempertimbangkan kondisi tersebut.
+## 51. Sedang — ID 32542
 
-## 52. Sedang
+Sketsa A mengikuti foto benda dalam posisi tegak. Sketsa B mengikuti foto benda yang sama setelah diputar. Mengapa perbedaan keduanya belum membuktikan kemampuan menggambar berubah?
+
+- **A.** Dua sketsa dari benda sama wajib selalu identik.
+- **B.** Semua perbedaan pasti kesalahan sketsa B.
+- **C.** Gambar yang lebih baru pasti lebih tepat.
+- **D.** Tampilan acuannya juga berubah.
+
+**Kunci: D.** Perbedaan pandangan atau arah dapat mengubah bentuk tampak. Penilaian perlu memakai acuan masing-masing.
+
+## 52. Sedang — ID 32544
 
 Dalam gambar, pot lebar 6 petak dan tanaman tinggi 9 petak. Acuan menunjukkan tinggi tanaman lebih besar daripada lebar pot. Apakah hubungan dasar itu terjaga?
 
-A. tidak; angka 6 harus menjadi tinggi
-B. tidak; tinggi selalu harus sama dengan lebar
-C. ya; karena semua ukuran yang berbeda pasti sesuai acuan
-D. ya; 9 lebih besar daripada 6
+- **A.** tidak; angka 6 harus menjadi tinggi
+- **B.** tidak; tinggi selalu harus sama dengan lebar
+- **C.** ya; karena semua ukuran yang berbeda pasti sesuai acuan
+- **D.** ya; 9 lebih besar daripada 6
 
 **Kunci: D.** Hubungan yang ditanyakan hanya lebih besar. Data 9 dan 6 memenuhi itu, tetapi belum membuktikan semua perbandingan detail pasti tepat.
 
-## 53. Sedang
+## 53. Sedang — ID 32546
 
-Sketsa diwarnai sebelum letak dua benda diperiksa. Ternyata posisi depan-belakang tertukar. Revisi yang perlu dipertimbangkan ialah ...
+Sebuah sketsa sudah diwarnai rapi, tetapi ternyata buku yang semestinya di belakang pot digambar menutupi pot. Apa perbaikan yang berkaitan langsung dengan acuan?
 
-A. cukup ganti judul karena warna sudah rapi
-B. tambahkan bayangan tanpa memeriksa benda depan
-C. perbaiki hubungan letak dan batas, kemudian sesuaikan pewarnaan
-D. anggap pewarnaan rapi membuktikan letak pasti benar
+- **A.** Ganti judul karya tanpa meninjau batas.
+- **B.** Tambah arsiran di seluruh latar.
+- **C.** Perbaiki hubungan kontur depan-belakang dan sesuaikan pewarnaan bagian terkait.
+- **D.** Anggap pewarnaan rapi sudah membuktikan posisi benar.
 
-**Kunci: C.** Kerapian warna tidak menggantikan ketepatan hubungan bagian. Letak dan batas yang salah perlu ditelaah langsung.
+**Kunci: C.** Kerapian warna tidak membuktikan susunan ruang tepat. Kontur dan hubungan tumpang tindih perlu sesuai tampilan acuan.
 
-## 54. Sedang
+## 54. Sedang — ID 32548
 
-Satu pengamat melihat tiga rusuk kotak bertemu pada pojok; temannya hanya melihat permukaan depan. Apa penjelasan yang mungkin?
 
-A. kotak pasti bertambah satu setiap dilihat
-B. semua kotak tidak mempunyai rusuk
-C. tempat pandang mereka berbeda
-D. yang melihat permukaan depan pasti tidak mengamati
 
-**Kunci: C.** Bagian yang tampak dapat berubah menurut arah pandangan. Perbedaan itu tidak langsung membuktikan kecerobohan atau perubahan benda.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-054-v1.png)
 
-## 55. Sedang
+ Dua sketsa milik satu kotak. P menunjukkan tiga permukaan, sedangkan Q hanya memperlihatkan muka kotak. Apa penjelasan yang mungkin?
+
+- **A.** Jumlah kotak menjadi tiga pada P.
+- **B.** Q tidak lagi menggambarkan kotak.
+- **C.** Arah pandangan kedua gambar berbeda.
+- **D.** Bahan kotak berubah karena sudutnya terlihat.
+
+**Kunci: C.** Permukaan yang tampak dapat berbeda menurut posisi atau arah pandangan, sementara benda yang digambar tetap sama.
+
+## 55. Sedang — ID 32550
 
 Anak menulis, “Permukaan daun tampak mengilap pada bagian dekat lampu.” Kalimat itu paling tepat dianggap ...
 
-A. aturan bahwa lampu harus selalu digambar di atas daun
-B. bukti semua daun selalu mengilap di seluruh permukaan
-C. bukti daun terbuat dari logam
-D. catatan tampilan pada kondisi cahaya itu
+- **A.** aturan bahwa lampu harus selalu digambar di atas daun
+- **B.** bukti semua daun selalu mengilap di seluruh permukaan
+- **C.** bukti daun terbuat dari logam
+- **D.** catatan tampilan pada kondisi cahaya itu
 
 **Kunci: D.** Pengamatan dibatasi pada bagian serta kondisi yang disebut, tanpa menambah kepastian bahan atau semua keadaan.
 
-## 56. Sedang
+## 56. Sedang — ID 32552
 
-Gambar satu benda memuat garis luar, bagian tengah, dan bayangan. Agar pembahasan jelas, pembuat gambar sebaiknya ...
+Sebuah sketsa pot memuat batas luar, garis motif pada badan, serta bayangan di meja. Mengapa tiga unsur itu perlu diberi keterangan berbeda?
 
-A. menyebut semuanya garis luar tanpa perbedaan
-B. menyamakan semua detail menjadi satu ukuran
-C. menghapus bayangan karena bukan bagian rupa
-D. menjelaskan fungsi serta letak ketiga bagian itu sesuai acuan
+- **A.** Bayangan adalah bagian dari kontur pot.
+- **B.** Seluruh motif merupakan batas luar pot.
+- **C.** Ketiganya harus selalu berukuran sama.
+- **D.** Ketiganya memiliki fungsi dan letak visual yang berbeda.
 
-**Kunci: D.** Istilah dan letak yang jelas membantu membedakan batas benda, detail, dan bayangan yang diamati.
+**Kunci: D.** Kontur membatasi bentuk objek, motif memperinci permukaan, dan bayangan berada pada bagian lain sesuai kondisi pencahayaan.
 
-## 57. Sedang
+## 57. Sedang — ID 32554
 
-Setelah membandingkan sketsa dengan objek, anak menemukan satu detail benar dan satu belum. Catatan yang tepat ialah ...
+Sketsa sepatu sudah mengikuti bentuk sol, tetapi letak talinya berbeda dari foto. Apa yang sebaiknya dilakukan?
 
-A. nyatakan seluruh gambar sudah tepat karena ada satu benar
-B. hapus semua bagian termasuk yang sudah sesuai
-C. ubah objek agar semua bagian cocok dengan sketsa
-D. pertahankan detail sesuai acuan dan periksa detail yang berbeda
+- **A.** Ubah bentuk sol dan biarkan tali keliru.
+- **B.** Hapus kedua bagian tanpa membandingkan.
+- **C.** Ubah warna sepatu saja agar tali dianggap tepat.
+- **D.** Pertahankan bentuk sol dan sesuaikan letak tali dengan foto.
 
-**Kunci: D.** Pemeriksaan dapat mempertahankan keberhasilan sambil memperbaiki bagian tertentu, tanpa menghapus semua usaha.
+**Kunci: D.** Revisi menanggapi rincian yang berbeda sambil menjaga bagian yang sudah benar.
 
-## 58. Sedang
+## 58. Sedang — ID 32556
 
 Pada acuan, dua ujung pita mengarah ke bawah tetapi panjangnya berbeda. Sketsa yang menjaga kedua ciri ialah ...
 
-A. dua ujung sama panjang dan mendatar
-B. kedua ujung ke bawah dengan panjang tidak sama
-C. kedua ujung ke bawah dengan panjang selalu sama
-D. satu ujung ke atas agar panjang berbeda
+- **A.** dua ujung sama panjang dan mendatar
+- **B.** kedua ujung ke bawah dengan panjang tidak sama
+- **C.** kedua ujung ke bawah dengan panjang selalu sama
+- **D.** satu ujung ke atas agar panjang berbeda
 
 **Kunci: B.** Arah dan panjang merupakan dua ciri terpisah yang sama-sama perlu dipertahankan.
 
-## 59. Sedang
+## 59. Sedang — ID 32558
 
-Anak berpindah tempat untuk memeriksa bagian yang tersembunyi, lalu kembali ke posisi awal. Untuk gambar pandangan awal, ia perlu ...
+Dani mengamati gambar kotak dari depan, lalu melihat foto belakang untuk mengetahui detail lain. Jika tugasnya membuat satu gambar tampak depan, bagaimana memperlakukan detail belakang?
 
-A. tetap memilih batas tampak dari posisi awal meski kini tahu bagian lain
-B. menggambar semua bagian baru menembus objek depan
-C. menghapus semua bagian yang semula terlihat
-D. menganggap pengetahuan tambahan membuat sudut pandang awal berubah otomatis
+- **A.** Gambar hanya detail yang tampak dari depan; detail belakang dapat dicatat terpisah.
+- **B.** Tampilkan seluruh detail belakang menembus bagian depan.
+- **C.** Hilangkan bagian depan agar belakang terlihat.
+- **D.** Campurkan semua foto tanpa menjelaskan pandangannya.
 
-**Kunci: A.** Pengamatan dari sisi lain dapat memperluas pengetahuan, tetapi gambar satu pandangan tetap mempunyai batas tampilan yang dipilih.
+**Kunci: A.** Mengetahui sisi lain tidak berarti bagian tersebut terlihat dari depan. Sketsa mengikuti pandangan yang ditentukan.
 
-## 60. Sedang
+## 60. Sedang — ID 32560
 
-Catatan pengamatan pot menyebut bibir tampak oval dan motif garis tegak pada badan. Ringkasan yang menjaga letak serta jenis dua ciri ialah ...
+Catatan pot: bibir terlihat oval, badan memiliki motif garis tegak. Ringkasan mana mempertahankan dua ciri dan letaknya?
 
-A. bibir oval; garis tegak menjadi motif badan
-B. bibir bergaris tegak; badan seluruhnya oval tanpa motif
-C. bibir pasti lingkaran sempurna; motif tidak perlu dilihat
-D. semua garis tegak merupakan batas luar pot
+- **A.** Bibir oval, motif garis tegak pada badan.
+- **B.** Bibir bergaris tegak, badan tanpa motif.
+- **C.** Bibir lingkaran sempurna, pola tidak dicatat.
+- **D.** Semua garis tegak adalah batas luar pot.
 
-**Kunci: A.** Catatan membedakan batas bagian bibir dari pola pada permukaan badan. Dua jenis ciri tidak perlu ditukar fungsi atau tempatnya.
+**Kunci: A.** Ringkasan menyebut bentuk pada bibir serta motif pada bagian badan tanpa menukar fungsi atau letaknya.
 
-## 61. Sulit
+## 61. Sulit — ID 32562
 
-Di meja, tinggi botol dua kali tinggi gelas. Lebar badan keduanya sama. Empat sketsa memakai ukuran petak berikut: P botol 8×4, gelas 4×4; Q botol 8×4, gelas 4×2; R botol 6×4, gelas 4×4; S botol 8×2, gelas 4×4. Pasangan angka berarti tinggi×lebar. Sketsa mana menjaga kedua hubungan?
 
-A. P
-B. S
-C. R
-D. Q
 
-**Kunci: A.** P memiliki tinggi 8 dan 4 yang berbanding dua kali, serta lebar sama 4. Q dan S menjaga tinggi tetapi lebarnya berbeda. R menjaga lebar tetapi 6 bukan dua kali 4. Dua hubungan perlu diperiksa bersama.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-061-v1.png)
 
-## 62. Sulit
+ Pada acuan, botol dua kali lebih tinggi daripada gelas, tetapi lebar badan keduanya sama. Tabel memuat tinggi × lebar dalam petak untuk empat sketsa. Mana yang memenuhi kedua hubungan?
 
-Dari tempat duduk, Dewi melihat cangkir di depan botol. Dari sisi lain, ia melihat corak pada belakang botol yang tidak tampak dari tempat duduk. Tugasnya satu gambar dari tempat duduk semula. Pilihan yang menjaga tujuan dan pengetahuan baru ialah ...
+- **A.** P
+- **B.** Q
+- **C.** R
+- **D.** S
 
-A. gambar corak belakang menembus cangkir karena sekarang Dewi tahu coraknya ada
-B. balik semua batas depan-belakang tetapi tetap menyebutnya pandangan awal
-C. gambar cangkir menutup botol sesuai pandangan awal; corak belakang tidak dipaksakan tampak
-D. hapus cangkir agar semua pengetahuan tentang botol terlihat sekaligus
+**Kunci: A.** P memberi tinggi botol 8 dan gelas 4, sehingga 8=2×4. Kedua lebar sama-sama 4. Q dan S gagal pada lebar; R gagal pada hubungan tinggi.
 
-**Kunci: C.** Pengamatan tambahan dapat memberi pengetahuan tentang sisi lain. Namun satu gambar pandangan awal tetap menjaga bagian serta penutupan yang tampak dari posisi itu. Mengetahui tidak sama dengan melihat dari semua arah sekaligus.
+## 62. Sulit — ID 32564
 
-## 63. Sulit
+Dewi mempunyai dua foto botol dan cangkir. Pada foto depan, cangkir menutupi sebagian botol. Foto belakang memperlihatkan corak botol yang tidak terlihat pada foto depan. Tugasnya hanya membuat tampak depan. Pilihan mana mengikuti tugasnya?
 
-Sebuah sketsa memakai tinggi pot 6 petak dan tanaman 9 petak. Pembuat hendak memperkecil semua ukuran dengan cara membaginya menjadi tiga bagian sama. Ukuran tinggi baru yang menjaga hubungan pot-tanaman ialah ...
+- **A.** Gambarkan corak belakang menembus cangkir karena terlihat pada foto lain.
+- **B.** Balik semua susunan depan-belakang tanpa keterangan.
+- **C.** Gambarkan cangkir menutupi botol sesuai foto depan; corak belakang dicatat terpisah.
+- **D.** Hilangkan cangkir agar seluruh corak botol terlihat.
 
-A. pot 3, tanaman 6
-B. pot 2, tanaman 6
-C. pot 2, tanaman 3
-D. pot 3, tanaman 3
+**Kunci: C.** Pengetahuan dari foto belakang bukan bagian yang tampak pada foto depan. Sketsa tampak depan tetap mengikuti penutupan dan batas yang terlihat dari arah itu.
 
-**Kunci: C.** Pot 6 dibagi 3 menjadi 2, tanaman 9 dibagi 3 menjadi 3. Faktor perubahan harus sama pada kedua bagian. Membagi salah satu saja atau mengurangi angka yang sama tidak menjaga perbandingan ini.
+## 63. Sulit — ID 32566
 
-## 64. Sulit
+Pot pada sketsa memiliki tinggi 6 petak dan tanaman 9 petak. Semua ukuran akan dibuat sepertiga dari ukuran awal dengan bentuk tetap. Berapa tinggi baru pot dan tanaman?
+
+- **A.** pot 3 petak, tanaman 6 petak
+- **B.** pot 2 petak, tanaman 6 petak
+- **C.** pot 2 petak, tanaman 3 petak
+- **D.** pot 3 petak, tanaman 3 petak
+
+**Kunci: C.** Kedua ukuran dibagi faktor yang sama, yaitu 3: 6 ÷ 3 = 2 dan 9 ÷ 3 = 3. Mengubah hanya salah satu tidak mempertahankan perbandingan.
+
+## 64. Sulit — ID 32568
 
 Tiga benda saling menutup sebagian pada pandangan yang sama: A menutup batas B, B menutup batas C, tetapi A dan C tidak bertemu pada gambar. Pernyataan mana mengikuti bukti tanpa menambah pertemuan yang tidak tampak?
 
-A. C terbaca di depan B karena C tidak bertemu A
-B. A terbaca di depan B, B di depan C; tidak perlu menggambar batas A–C seolah saling memotong
-C. A dan B pasti sama jarak karena kedua batas terlihat
-D. A harus digambar memotong C meskipun tidak bertemu pada acuan
+- **A.** C terbaca di depan B karena C tidak bertemu A
+- **B.** A terbaca di depan B, B di depan C; tidak perlu menggambar batas A–C seolah saling memotong
+- **C.** A dan B pasti sama jarak karena kedua batas terlihat
+- **D.** A harus digambar memotong C meskipun tidak bertemu pada acuan
 
 **Kunci: B.** Dua hubungan penutupan mempunyai petunjuk masing-masing. Urutan kedalaman tidak mewajibkan dua objek yang berjauhan pada bidang gambar saling berpotongan. Gambar tetap mengikuti lokasi yang tampak.
 
-## 65. Sulit
+## 65. Sulit — ID 32570
 
-Pada satu pengamatan, gagang cangkir tampak di kanan dan sisi terang berada di kiri. Anak membalik foto acuan kiri-kanan tanpa menyadarinya lalu menyalin. Perbedaan yang perlu dicatat terhadap acuan awal ialah ...
 
-A. hanya gagang berubah, terang tetap kiri
-B. hanya terang berubah, gagang tetap kanan
-C. gagang dan terang tetap pada sisi semula karena benda yang difoto tidak diputar
-D. gagang berpindah ke kiri dan terang ke kanan pada salinan
 
-**Kunci: D.** Pembalikan kiri-kanan menukar seluruh hubungan sisi pada tampilan, bukan satu detail saja. Dua ciri yang semula berlawanan tetap berlawanan, tetapi letaknya bertukar terhadap acuan awal.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-065-v2.png)
 
-## 66. Sulit
+ Ilustrasi acuan menampilkan cangkir dengan gagang di kanan dan bagian terang di kiri. Ilustrasi dicerminkan kiri-kanan sebelum disalin. Dibanding gambar awal, bagaimana letak kedua ciri dalam salinan?
+
+- **A.** Gagang di kiri, bagian terang tetap kiri
+- **B.** Gagang tetap kanan, bagian terang di kanan
+- **C.** Gagang tetap kanan, bagian terang tetap kiri
+- **D.** Gagang di kiri, bagian terang di kanan
+
+**Kunci: D.** Pencerminan kiri-kanan menukar semua letak sisi. Gagang yang semula kanan menjadi kiri; daerah terang yang semula kiri menjadi kanan.
+
+## 66. Sulit — ID 32572
 
 Panjang badan mainan pada acuan adalah tiga kali lebar rodanya. Pada sketsa, roda 4 petak dan badan 10 petak. Guru mengizinkan mengubah hanya satu ukuran dengan selisih paling kecil. Revisi mana memenuhi perbandingan dengan ukuran petak bilangan bulat?
 
-A. badan menjadi 12, roda tetap 4
-B. badan menjadi 11, roda tetap 4
-C. badan tetap 10, roda menjadi 3
-D. badan tetap 10, roda menjadi 5
+- **A.** badan menjadi 12, roda tetap 4
+- **B.** badan menjadi 11, roda tetap 4
+- **C.** badan tetap 10, roda menjadi 3
+- **D.** badan tetap 10, roda menjadi 5
 
 **Kunci: A.** Jika roda tetap 4, badan harus 3×4=12, sehingga berubah 2 petak. Jika badan tetap 10, tidak ada lebar roda bilangan bulat yang tepat tiga kali menghasilkan 10. Tiga usul lain belum memenuhi hubungan yang diwajibkan.
 
-## 67. Sulit
+## 67. Sulit — ID 32574
 
-Empat kancing berada pada baju: dua atas terpisah sama jauh dengan dua bawah. Pada foto, mulai dari kiri atas, kancingnya merah, biru; baris bawah hijau, kuning. Sketsa diputar setengah putaran terhadap foto. Warna di kiri atas sketsa dan kanan bawahnya ialah ...
 
-A. hijau dan biru
-B. merah dan kuning
-C. biru dan hijau
-D. kuning dan merah
 
-**Kunci: D.** Setengah putaran menukar kiri atas dengan kanan bawah, serta kanan atas dengan kiri bawah. Jadi kuning berpindah kiri atas dan merah ke kanan bawah. Ini berbeda dari mencerminkan satu arah saja.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-067-v1.png)
 
-## 68. Sulit
+ Motif empat kancing pada ilustrasi diputar setengah putaran (180°), bukan dicerminkan. Apa warna kancing kiri atas dan kanan bawah setelah diputar?
 
-Dua sketsa benda sama dibandingkan. P dibuat dari depan dengan lampu di kiri; Q dibuat dari samping dengan lampu di kanan. Perbedaan batas serta terang-gelap muncul. Uji berikut yang paling memisahkan pengaruh pandangan pada batas ialah ...
+- **A.** Merah dan kuning
+- **B.** Hijau dan biru
+- **C.** Biru dan hijau
+- **D.** Kuning dan merah
 
-A. pakai cahaya tetap, lalu gambar dari depan dan samping
-B. ulangi Q dengan lampu lebih dekat tanpa memakai pandangan depan
-C. ubah bahan pewarna dan bentuk objek bersamaan
-D. pertahankan pandangan depan, lalu ubah semua cahaya serta benda
+**Kunci: D.** Pada rotasi setengah putaran, posisi kiri atas bertukar dengan kanan bawah. Jadi kuning menjadi kiri atas dan merah kanan bawah.
 
-**Kunci: A.** P dan Q mengubah pandangan dan cahaya. Untuk menelaah pengaruh pandangan, cahaya dijaga tetap saat arah lihat dibandingkan. Uji lain belum memberi pembanding pandangan dengan kondisi yang lebih terkendali.
+## 68. Sulit — ID 32576
 
-## 69. Sulit
+Dua foto menampilkan vas yang sama. P dari depan dengan cahaya dari kiri; Q dari samping dengan cahaya dari kanan. Untuk menilai pengaruh arah pandang terhadap kontur, pasangan foto tambahan mana yang tepat?
+
+- **A.** Tampilan depan dan samping dengan kondisi cahaya sama
+- **B.** Dua tampilan samping dengan cahaya berbeda
+- **C.** Dua tampilan depan dari vas berbeda
+- **D.** Dua foto yang berbeda arah pandang dan cahaya sekaligus
+
+**Kunci: A.** P dan Q mengubah dua kondisi. Memakai pencahayaan yang sama saat membandingkan arah pandang membantu menelaah pengaruh sudut pandang.
+
+## 69. Sulit — ID 32578
 
 Bibir pot tampak lebar 6 petak dan badan terlebarnya 8 petak. Sketsa pertama memakai bibir 8 dan badan 6. Rencana perbaikan harus menjaga tinggi yang sudah sesuai serta membetulkan dua lebar itu. Pilihan mana memenuhi?
 
-A. tukar tinggi dengan lebar badan tanpa melihat lagi
-B. ubah bibir menjadi 8, badan 8, tinggi diperbesar
-C. ubah bibir menjadi 6, badan 6, tinggi tetap
-D. ubah bibir menjadi 6, badan 8, tinggi tetap
+- **A.** tukar tinggi dengan lebar badan tanpa melihat lagi
+- **B.** ubah bibir menjadi 8, badan 8, tinggi diperbesar
+- **C.** ubah bibir menjadi 6, badan 6, tinggi tetap
+- **D.** ubah bibir menjadi 6, badan 8, tinggi tetap
 
 **Kunci: D.** Dua ukuran lebar terbalik pada sketsa awal. Memperbaiki keduanya menjadi 6 dan 8 memulihkan data, sementara tinggi yang tidak bermasalah tetap. Membetulkan hanya satu lebar belum cukup.
 
-## 70. Sulit
+## 70. Sulit — ID 32580
 
-Acuan tiga benda A–B–C memiliki celah A–B 3 petak dan B–C 3 petak. Pada sketsa, celahnya justru 5 dan 2 petak. Lebar benda tetap; A tidak boleh dipindah. Pasangan pergeseran B dan C mana yang memperbaiki kedua celah?
 
-A. B ke kiri 2 petak, C ke kanan 1 petak
-B. B ke kiri 1 petak, C ke kiri 2 petak
-C. B ke kiri 2 petak, C ke kiri 1 petak
-D. B ke kiri 2 petak, C tetap
 
-**Kunci: C.** Menggeser B ke kiri 2 mengurangi celah kiri 5 menjadi 3, tetapi menambah celah kanan 2 menjadi 4. C kemudian ke kiri 1 mengurangi celah kanan 4 menjadi 3. Mengubah satu celah dapat mengubah celah lain, sehingga kedua hasil perlu ditelusuri.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-070-v1.png)
 
-## 71. Sulit
+ Pada acuan, sela A–B dan B–C masing-masing 3 petak. Pada sketsa, selanya 5 dan 2 petak. Ukuran ketiga benda tetap; A tidak boleh bergeser. Bagaimana B dan C digeser agar kedua sela kembali sesuai acuan?
 
-Dua bagian lengkung tampak di atas lipatan kain pada tas. Pangkal serta sambungannya tertutup, sehingga belum jelas apakah keduanya bagian dari satu gagang atau dua gagang. Catatan dan pengamatan lanjutan mana paling membantu tugas menggambar sesuai acuan?
+- **A.** B ke kiri 2 petak, C ke kanan 1 petak
+- **B.** B ke kiri 1 petak, C ke kiri 2 petak
+- **C.** B ke kiri 2 petak, C ke kiri 1 petak
+- **D.** B ke kiri 2 petak, C tetap
 
-A. pasti satu gagang; samakan tinggi dua lengkung pada gambar agar dianggap tersambung
-B. jumlah gagang belum pasti; periksa pangkal serta sambungan di balik lipatan dengan izin agar hubungan dua lengkung diketahui
-C. pasti dua gagang; hitung dua lengkung yang terlihat tanpa memeriksa sambungannya
-D. pasti dua gagang bila tingginya berbeda, meskipun sambungan tetap tertutup
+**Kunci: C.** B digeser dua ke kiri agar sela A–B menjadi 5−2=3. Pergeseran itu membuat sela B–C menjadi 2+2=4. C lalu digeser satu ke kiri agar sela kedua menjadi 3.
 
-**Kunci: B.** Bagian yang tampak tidak selalu sama dengan jumlah benda utuh. Untuk membedakan dua kemungkinan, perlu menelusuri apakah dua lengkung terhubung pada satu gagang atau mempunyai pangkal berbeda. Menyamakan tinggi pada gambar tidak memberi bukti baru tentang acuan.
+## 71. Sulit — ID 32582
 
-## 72. Sulit
+Pada sebuah foto tas, dua lengkungan tampak di atas lipatan kain. Pangkal dan sambungannya tidak terlihat. Belum diketahui apakah kedua lengkungan berasal dari satu gagang atau dua gagang. Apa keterangan yang tepat beserta bukti tambahan yang diperlukan?
+
+- **A.** Pasti satu gagang; cukup samakan tinggi kedua lengkungan pada sketsa.
+- **B.** Jumlah gagang belum pasti; diperlukan gambar acuan lain yang memperlihatkan pangkal dan sambungannya.
+- **C.** Pasti dua gagang; setiap lengkungan yang terlihat selalu merupakan satu gagang utuh.
+- **D.** Pasti dua gagang bila tinggi dua lengkungan berbeda, walau sambungannya belum terlihat.
+
+**Kunci: B.** Dua bagian yang terlihat tidak selalu berarti dua benda terpisah. Foto tambahan yang memperlihatkan hubungan pangkal dapat membedakan satu gagang tersambung atau dua gagang terpisah.
+
+## 72. Sulit — ID 32584
 
 Tiga tahap kerja diacak: A: “Bandingkan lebar badan dan tutup”; B: “Gambar batas besar secara ringan”; C: “Tambahkan pola kecil yang terlihat”. Sebelum B, anak telah mengamati benda secara umum. Tujuannya menghindari detail rapi pada bentuk yang salah. Urutan yang paling mendukung ialah ...
 
-A. B–A–C
-B. B–C–A tanpa revisi
-C. C–B–A
-D. C–A–B
+- **A.** B–A–C
+- **B.** B–C–A tanpa revisi
+- **C.** C–B–A
+- **D.** C–A–B
 
 **Kunci: A.** Sketsa ringan B memberi rancangan bentuk. Perbandingan A mengecek hubungan utamanya sebelum rincian C ditambahkan. Mendetailkan lebih dulu dapat membuat kerja ulang lebih banyak jika perbandingan dasar belum sesuai.
 
-## 73. Sulit
+## 73. Sulit — ID 32586
 
-Pada foto acuan, pensil menutupi sisi buku. Di sketsa, garis sisi buku diteruskan di atas badan pensil. Anak ingin membetulkan hubungan depan-belakang tanpa mengubah bentuk besar keduanya. Apa revisi yang sesuai?
+Sebuah foto menunjukkan pensil di depan buku. Garis sisi buku terputus pada bagian yang tertutup pensil. Dalam sketsa, garis buku justru melewati badan pensil. Jika bentuk besar kedua benda dipertahankan, revisi mana yang tepat?
 
-A. hapus bagian garis buku yang seharusnya tertutup pensil, lalu perjelas batas pensil
-B. pindahkan semua garis pensil ke belakang buku
-C. perbesar buku hingga semua pensil tertutup
-D. tambahkan garis buku kedua yang juga menembus pensil
+- **A.** Hilangkan bagian garis buku yang seharusnya tertutup pensil.
+- **B.** Pindahkan seluruh garis pensil ke belakang buku.
+- **C.** Perbesar buku hingga seluruh pensil tertutup.
+- **D.** Tambahkan garis buku lain menembus pensil.
 
-**Kunci: A.** Masalahnya garis belakang melewati benda depan. Menghilangkan bagian tersembunyi dan memperjelas batas depan menjaga bentuk serta hubungan yang diamati, tanpa menata ulang objek.
+**Kunci: A.** Bagian tersembunyi dari kontur buku seharusnya tidak tampak pada badan pensil. Memperbaiki batas yang keliru menjaga kesan tumpang tindih sesuai foto.
 
-## 74. Sulit
+## 74. Sulit — ID 32588
 
-Tiga daun mempunyai ciri berbeda. A ujung runcing, pangkal bulat, sobek kanan; B ujung runcing, pangkal bulat, sobek kiri; C ujung bulat, pangkal runcing, sobek kanan. Pembuat mengatakan sketsanya mengikuti A; pangkalnya sudah bulat, tetapi ujungnya bulat dan sobeknya kiri. Dua revisi yang diperlukan ialah ...
 
-A. ujung tetap bulat dan sobek kanan
-B. pangkal dihapus dan seluruh sobekan dibuang
-C. ujung dibuat runcing dan sobek dipindah kanan
-D. pangkal dibuat runcing dan sobek tetap kiri
 
-**Kunci: C.** A ditandai ujung runcing serta sobek kanan, pangkal bulat. Sketsa salah pada dua ciri itu. Mengikuti ciri B atau C sebagian tidak memulihkan keseluruhan acuan A.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-074-v1.png)
 
-## 75. Sulit
+ Sketsa ingin mengikuti daun A. Pangkal sketsa sudah membulat, tetapi ujungnya membulat dan sobekan tampak di kiri. Berdasarkan catatan acuan, dua perubahan apa yang diperlukan?
+
+- **A.** Biarkan ujung membulat dan pindahkan sobekan ke kanan.
+- **B.** Buat pangkal runcing dan biarkan sobekan kiri.
+- **C.** Buat ujung runcing dan pindahkan sobekan ke kanan.
+- **D.** Hilangkan seluruh sobekan dan ubah pangkalnya.
+
+**Kunci: C.** Daun A memiliki ujung runcing dan sobekan kanan serta pangkal membulat. Pangkal telah sesuai; dua ciri lainnya perlu dikoreksi.
+
+## 75. Sulit — ID 32590
 
 Pada kertas, garis mendatar diberi angka 0 di bawah lalu bertambah ke atas. Semula alas botol, gelas, dan kotak ada di garis 0; puncak botol 10, gelas 6, tutup kotak 4. Sketsa menggeser seluruh susunan sehingga alas di garis 2, tanpa mengubah tinggi benda. Puncak ketiganya menjadi ...
 
-A. 12, 8, 6
-B. 10, 6, 4
-C. 8, 4, 2
-D. 12, 6, 4
+- **A.** 12, 8, 6
+- **B.** 10, 6, 4
+- **C.** 8, 4, 2
+- **D.** 12, 6, 4
 
 **Kunci: A.** Semua tinggi dihitung dari garis alas. Memindah alas naik 2 menambah letak puncak masing-masing 2: 10+2, 6+2, 4+2. Ukuran benda tidak berubah karena alas dan puncak bergeser bersama.
 
-## 76. Sulit
+## 76. Sulit — ID 32592
 
 Satu foto menampilkan tutup bundar sebagai oval, sedangkan foto dari tepat atas menampilkannya lebih mendekati lingkaran. Benda tidak diganti. Laporan mana paling sejalan dengan kedua pengamatan?
 
-A. tampilan tutup berubah menurut arah pandangan, tanpa bukti bahan atau bentuk benda fisik diganti
-B. foto atas membuktikan semua pandangan lain harus lingkaran sempurna
-C. foto oval membuktikan tutup dipotong sebelum foto kedua
-D. tutup pasti dibuat ulang di antara foto karena batas pada foto berbeda
+- **A.** tampilan tutup berubah menurut arah pandangan, tanpa bukti bahan atau bentuk benda fisik diganti
+- **B.** foto atas membuktikan semua pandangan lain harus lingkaran sempurna
+- **C.** foto oval membuktikan tutup dipotong sebelum foto kedua
+- **D.** tutup pasti dibuat ulang di antara foto karena batas pada foto berbeda
 
 **Kunci: A.** Dua pandangan dapat memperlihatkan batas tampak berbeda untuk benda yang sama. Data tidak menyebut pemotongan atau pembuatan ulang, dan tampilan satu arah tidak diwajibkan identik dengan semua arah.
 
-## 77. Sulit
+## 77. Sulit — ID 32594
 
 Dua anak ingin menilai kecocokan bentuk gambar dengan acuan. P mengamati benda sama dari depan, anak Q dari samping. Mereka saling menyebut sketsa salah karena batasnya berbeda. Kesepakatan yang paling membantu ialah ...
 
-A. anggap depan dan samping harus memberi batas identik pada semua benda
-B. pilih sketsa dengan garis paling tebal sebagai satu-satunya yang benar
-C. cocokkan tiap sketsa dengan pandangan acuannya atau samakan pandangan sebelum membandingkan batas
-D. gabungkan semua sisi dalam satu batas lalu anggap dua acuan sama
+- **A.** anggap depan dan samping harus memberi batas identik pada semua benda
+- **B.** pilih sketsa dengan garis paling tebal sebagai satu-satunya yang benar
+- **C.** cocokkan tiap sketsa dengan pandangan acuannya atau samakan pandangan sebelum membandingkan batas
+- **D.** gabungkan semua sisi dalam satu batas lalu anggap dua acuan sama
 
 **Kunci: C.** Batas dipengaruhi pandangan. Penilaian perlu memakai acuan yang sesuai atau kondisi pandangan sama. Ketebalan garis dan banyak sisi tidak sendiri menjawab kecocokan tampilan.
 
-## 78. Sulit
+## 78. Sulit — ID 32596
 
-Empat foto acuan diambil berurutan. 1 daun tegak dan belum sobek; 2 daun diputar miring; 3 sisi daun yang berada di kanan ketika tegak tersobek; 4 daun dikembalikan tegak. Sketsa dari foto 4 seharusnya menjaga ...
+Empat foto daun yang sama dibuat berturut-turut: foto 1 menunjukkan daun tegak dan utuh; foto 2 menunjukkan daun miring; foto 3 menunjukkan sobekan baru pada sisi yang berada di kanan ketika daun tegak; foto 4 menunjukkan daun dikembalikan tegak. Ciri mana harus tampak pada gambar berdasarkan foto 4?
 
-A. arah miring tanpa sobek
-B. arah tegak tanpa sobek karena kembali ke posisi awal
-C. arah tegak dengan sobek kanan
-D. arah miring dengan sobek kiri
+- **A.** Daun miring tanpa sobekan
+- **B.** Daun tegak tanpa sobekan
+- **C.** Daun tegak dengan sobekan kanan
+- **D.** Daun miring dengan sobekan kiri
 
-**Kunci: C.** Mengembalikan posisi pada 4 membetulkan arah, tetapi tidak meniadakan sobekan yang terjadi pada 3. Dua perubahan berbeda perlu dilacak; kembali letak awal bukan kembali seluruh kondisi bahan awal.
+**Kunci: C.** Kembali tegak mengembalikan arah, tetapi sobekan baru tetap ada. Sisi sobekan sudah ditentukan berdasarkan posisi tegak, sehingga tampak kanan.
 
-## 79. Sulit
+## 79. Sulit — ID 32598
 
-Pada acuan mainan, kepala setengah tinggi badan dan kaki seperempat tinggi badan. Ketiga bagian tersusun atas-bawah tanpa sela atau tumpang tindih. Tinggi seluruhnya 21 petak. Urutan tinggi kepala, badan, kaki yang menjaga dua hubungan serta total ialah ...
 
-A. 6, 12, 3
-B. 6, 8, 7
-C. 4, 12, 5
-D. 3, 12, 6
 
-**Kunci: A.** Bayangkan badan terdiri atas 4 bagian sama. Kepala 2 bagian dan kaki 1 bagian, sehingga total 7 bagian. Dua puluh satu petak dibagi 7 memberi 3 tiap bagian. Maka kepala 6, badan 12, kaki 3; jumlah 21 dan kedua perbandingan sesuai.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-079-v2.png)
 
-## 80. Sulit
+ Model mainan pada skema (bukan skala) memiliki tiga bagian yang tersusun vertikal tanpa sela: kepala setengah tinggi badan, kaki seperempat tinggi badan. Tinggi keseluruhan 21 petak. Berapa tinggi kepala, badan, dan kaki?
+
+- **A.** 6, 12, 3 petak
+- **B.** 6, 8, 7 petak
+- **C.** 4, 12, 5 petak
+- **D.** 3, 12, 6 petak
+
+**Kunci: A.** Jika badan empat bagian yang sama panjang, kepala dua bagian dan kaki satu. Total tujuh bagian bernilai 21 petak, sehingga tiap bagian 3. Tinggi kepala 6, badan 12, kaki 3.
+
+## 80. Sulit — ID 32600
 
 Satu objek berwarna biru diamati di bawah cahaya berbeda. Dalam kondisi P, sisinya tampak terang dan gelap; dalam Q, bayangan berpindah. Pembuat diminta menggambar kondisi P. Apa pilihan yang menjaga acuan?
 
-A. simpulkan bahan objek berubah hanya karena letak bayangan berubah
-B. pakai bayangan Q tanpa penjelasan sambil mengaku mengikuti P sepenuhnya
-C. hapus semua bayangan karena satu benda tidak dapat berubah tampilan
-D. gunakan letak terang-gelap P, dan catat bahwa Q adalah tampilan dari kondisi lain
+- **A.** simpulkan bahan objek berubah hanya karena letak bayangan berubah
+- **B.** pakai bayangan Q tanpa penjelasan sambil mengaku mengikuti P sepenuhnya
+- **C.** hapus semua bayangan karena satu benda tidak dapat berubah tampilan
+- **D.** gunakan letak terang-gelap P, dan catat bahwa Q adalah tampilan dari kondisi lain
 
 **Kunci: D.** Tugas menentukan kondisi acuan. Pengetahuan tentang kondisi Q tidak otomatis mengganti hubungan yang tampak pada P. Perubahan bayangan juga belum membuktikan perubahan bahan benda.
 
-## 81. Sulit
+## 81. Sulit — ID 32602
 
-Tiga catatan acuan menyebut: lebar tutup sama dengan lebar dasar, badan lebih lebar dari tutup, tinggi lebih besar dari lebar badan. Ukuran sketsa P: tutup 3, dasar 3, badan 5, tinggi 7; Q: tutup 3, dasar 4, badan 5, tinggi 7; R: tutup 4, dasar 4, badan 3, tinggi 7. Sketsa yang memenuhi semua ialah ...
 
-A. P
-B. R
-C. Q
-D. P dan R
 
-**Kunci: A.** P menjaga 3=3, 5 lebih besar 3, dan 7 lebih besar 5. Q melanggar kesamaan tutup-dasar; R melanggar badan lebih lebar daripada tutup. Satu hubungan benar tidak menggantikan hubungan lainnya.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-081-v1.png)
 
-## 82. Sulit
+ Acuan menetapkan tiga hubungan: tutup selebar dasar, badan lebih lebar dari tutup, dan tinggi melebihi lebar badan. Data mana memenuhi semua hubungan?
 
-Pada acuan, dua kotak terpisah satu celah. Lebar kotak A 3 petak, B 4 petak, celah 2 petak. Seluruh susunan akan digambar dengan ukuran dua kali pada kertas lebar 18 petak, tanpa ruang tepi. Tinggi kertas cukup untuk susunan ini. Apa keputusan yang tepat?
+- **A.** P
+- **B.** Q
+- **C.** R
+- **D.** P dan R
 
-A. muat tepat jika lebar A dibuat 6, B 8, celah 4
-B. muat tepat jika A 6, B 8, tetapi celah tetap 2
-C. muat jika hanya A yang diduakalikan dan lainnya dihapus
-D. tidak muat karena dua kali 9 selalu lebih besar 18
+**Kunci: A.** P: 3=3, 5>3, 7>5. Q gagal pada kesamaan tutup-dasar, sedangkan R gagal pada lebar badan yang seharusnya lebih besar dari tutup.
 
-**Kunci: A.** Lebar susunan awal 3+2+4=9. Semua komponen termasuk celah dikalikan 2 menjadi 6+4+8=18. Jika celah tetap 2, total 16 dan hubungan skalanya tidak sama, meski masih muat.
+## 82. Sulit — ID 32604
 
-## 83. Sulit
+Dua kotak berjajar tanpa tumpang tindih. Lebar A 3 petak, sela 2 petak, dan lebar B 4 petak. Susunan akan digambar dua kali ukuran awal dalam bidang selebar 18 petak; tinggi cukup. Semua ukuran termasuk sela harus dikalikan dua. Bagaimana ukurannya?
+
+- **A.** A 6, sela 4, B 8 petak; tepat muat
+- **B.** A 6, sela 2, B 8 petak; tepat muat dan skala sama
+- **C.** A 6, sela 4, B 4 petak; skala semua sama
+- **D.** Tidak muat walau ukuran totalnya 18 petak
+
+**Kunci: A.** Ukuran awal 3+2+4=9. Semua komponen dikali dua, menjadi 6+4+8=18. Menjaga sela lama tidak mengikuti skala yang sama.
+
+## 83. Sulit — ID 32606
 
 Saat menggambar, anak mengamati hanya bagian depan kotak. Ia ingin menambahkan pola pada sisi belakang berdasarkan ingatan. Tugas meminta memisahkan pengamatan dan tambahan. Laporan yang paling jelas ialah ...
 
-A. semua pola yang pernah diingat otomatis terlihat pada pandangan sekarang
-B. batas depan mengikuti pengamatan; pola belakang adalah tambahan dari ingatan dan bukan terlihat dari depan
-C. hanya gambar tanpa ingatan yang boleh disebut karya seni
-D. pola belakang membuktikan sisi depan juga salah
+- **A.** semua pola yang pernah diingat otomatis terlihat pada pandangan sekarang
+- **B.** batas depan mengikuti pengamatan; pola belakang adalah tambahan dari ingatan dan bukan terlihat dari depan
+- **C.** hanya gambar tanpa ingatan yang boleh disebut karya seni
+- **D.** pola belakang membuktikan sisi depan juga salah
 
 **Kunci: B.** Tujuan tugas bukan melarang ingatan, tetapi memberi label sumber ciri. Pengamatan sekarang dan ingatan memberi dasar berbeda. Penilaian ini tidak mewajibkan semua karya seni memakai satu cara.
 
-## 84. Sulit
+## 84. Sulit — ID 32608
 
 Objek tampak utuh pada sketsa awal. Setelah diperbesar, sebagian ujung keluar kertas. Pembuat ingin tetap memperbesar dibanding awal tetapi seluruh ujung terlihat. Kertas awal lebarnya 12, sketsa awal lebar 6, tepi kiri-kanan wajib masing-masing 1. Tinggi kertas cukup; hanya lebar yang membatasi. Lebar baru terbesar yang memenuhi ialah ...
 
-A. 12
-B. 11
-C. 6
-D. 10
+- **A.** 12
+- **B.** 11
+- **C.** 6
+- **D.** 10
 
 **Kunci: D.** Ruang gambar yang tersedia 12−1−1=10. Lebar 10 lebih besar daripada 6 dan masih menyisakan dua tepi. Lebar 11 atau 12 melanggar tepi, sedangkan 6 tidak memberi pembesaran.
 
-## 85. Sulit
+## 85. Sulit — ID 32610
 
-Pita acuan mempunyai dua ujung ke bawah; kiri lebih panjang daripada kanan. Sketsa pertama mencerminkan pita kiri-kanan lalu pembuat mengembalikannya ke posisi semula dengan menggeser, tidak mencerminkan lagi. Apa yang masih berbeda?
 
-A. kedua ujung berubah mengarah ke atas
-B. ujung panjang tetap berada di kanan pada sketsa
-C. ujung panjang otomatis kembali ke kiri karena digeser
-D. bahan pita berubah karena digeser
 
-**Kunci: B.** Pencerminan menukar sisi panjang-pendek. Pergeseran hanya memindah keseluruhan gambar, tidak membalik hubungan kiri-kanan kembali. Arah kedua ujung ke bawah tetap pada pencerminan kiri-kanan itu.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-085-v1.png)
 
-## 86. Sulit
+ Pita acuan memiliki dua ujung mengarah ke bawah, dengan ujung kiri lebih panjang. Salinan dicerminkan kiri-kanan, lalu digeser tanpa diputar atau dicerminkan lagi. Ciri apa yang berbeda dari acuan?
+
+- **A.** Kedua ujung mengarah ke atas.
+- **B.** Ujung panjang berada di kanan pada salinan.
+- **C.** Ujung panjang kembali ke kiri karena digeser.
+- **D.** Bahan pita berubah akibat pencerminan.
+
+**Kunci: B.** Pencerminan menukar sisi kiri-kanan. Pergeseran hanya memindahkan posisi seluruh gambar; hubungan panjang-pendek tetap tertukar.
+
+## 86. Sulit — ID 32612
 
 Acuan memiliki tiga benda: gelas di depan botol, botol di depan buku. Sketsa sudah menampilkan gelas di depan botol, tetapi buku digambar menutup botol. Revisi minimum terhadap hubungan yang salah ialah ...
 
-A. pulihkan batas botol di depan buku, sambil menjaga gelas tetap di depan botol
-B. pindahkan gelas ke belakang semua benda
-C. ubah warna gelas tanpa meninjau batas botol-buku
-D. tutup seluruh botol dengan buku lebih luas
+- **A.** pulihkan batas botol di depan buku, sambil menjaga gelas tetap di depan botol
+- **B.** pindahkan gelas ke belakang semua benda
+- **C.** ubah warna gelas tanpa meninjau batas botol-buku
+- **D.** tutup seluruh botol dengan buku lebih luas
 
 **Kunci: A.** Satu hubungan sudah sesuai dan perlu dipertahankan. Hubungan botol-buku terbalik, sehingga batas pada daerah pertemuannya yang perlu diperbaiki. Tidak perlu membalik seluruh susunan.
 
-## 87. Sulit
+## 87. Sulit — ID 32614
 
-Pada satu pandangan, lebar tampak piring 8 petak dan tinggi tampaknya 4 petak. Sketsa A dibuat 8×4, sketsa B 6×3, sketsa C 6×4. Tujuannya menjaga perbandingan lebar dua kali tinggi, bukan ukuran persis. Penilaian yang tepat ialah ...
 
-A. A dan B menjaga perbandingan, C belum
-B. A hanya karena harus persis 8×4 meski tugas tidak meminta itu
-C. B dan C karena lebarnya sama-sama 6
-D. ketiganya sama karena memakai dua ukuran
 
-**Kunci: A.** A 8=2×4 dan B 6=2×3. C 6 bukan 2×4. Kecocokan perbandingan berbeda dari tuntutan ukuran mutlak atau kesamaan salah satu angka.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-087-v1.png)
 
-## 88. Sulit
+ Lebar tampak piring pada foto adalah dua kali tinggi tampaknya. Tabel memberi lebar × tinggi tiga sketsa, dalam petak. Mana yang menjaga perbandingan, meski ukuran tidak harus sama dengan foto?
+
+- **A.** A dan B
+- **B.** Hanya A
+- **C.** B dan C
+- **D.** A, B, dan C
+
+**Kunci: A.** A memiliki 8=2×4 dan B 6=2×3. C berukuran 6×4, bukan perbandingan dua kali. Tugas menjaga proporsi, bukan angka asli tertentu.
+
+## 88. Sulit — ID 32616
 
 Anak melihat daun berlubang dan tepinya sobek. Gurunya meminta gambar yang mencatat kekhasan, tetapi tanpa menambah kerusakan baru. Rencana P mempertahankan lubang dan sobek; Q menutup lubang lalu menambah sobek lain; R menghilangkan semua kerusakan. Apa ulasan yang sesuai?
 
-A. R sesuai karena semua daun harus sempurna
-B. hanya P yang menjaga dua kekhasan yang diamati
-C. P dan Q setara karena sama-sama memiliki bentuk tidak teratur
-D. Q paling tepat karena jumlah kerusakan bisa tetap dua
+- **A.** R sesuai karena semua daun harus sempurna
+- **B.** hanya P yang menjaga dua kekhasan yang diamati
+- **C.** P dan Q setara karena sama-sama memiliki bentuk tidak teratur
+- **D.** Q paling tepat karena jumlah kerusakan bisa tetap dua
 
 **Kunci: B.** Yang dijaga ialah ciri tertentu pada tempat yang diamati, bukan sekadar banyak kerusakan. Q mengganti ciri, sedangkan R menghapus keduanya. P mempertahankan tanpa menambah bagian baru.
 
-## 89. Sulit
+## 89. Sulit — ID 32618
 
-Tiga pengamat duduk kiri, tengah, kanan. Yang kiri melihat sisi kiri kotak; tengah melihat muka; kanan melihat sisi kanan. Sebuah sketsa menggabungkan semua sisi seolah masing-masing tampak seluas muka dari satu posisi. Jika tugasnya tampilan posisi tengah, apa yang perlu diperiksa?
+Foto P menunjukkan sisi kiri kotak, Q menunjukkan muka dari depan, dan R menunjukkan sisi kanan. Sketsa menggabungkan semua permukaan seolah tampak penuh dari depan. Jika tugasnya membuat tampak Q, bagian mana yang harus dipertahankan?
 
-A. cocokkan bagian yang benar-benar tampak dari tengah, bukan menggabungkan seluruh informasi tiga pandangan tanpa penjelasan
-B. pilih sisi kiri saja karena urutan pengamat dimulai kiri
-C. hapus muka kotak agar sisi-sisi lain lebih banyak terlihat
-D. anggap semua sisi harus tampak penuh karena tiga pengamat mengenal kotak sama
+- **A.** Bagian yang benar-benar terlihat pada foto Q; pandangan lain dapat dicatat terpisah.
+- **B.** Seluruh sisi P, Q, R harus ditampilkan penuh dalam satu tampak depan.
+- **C.** Sisi kiri dari P saja karena urutan huruf pertama.
+- **D.** Hilangkan muka kotak untuk memberi tempat sisi lain.
 
-**Kunci: A.** Pengetahuan gabungan berguna untuk mengenal benda, tetapi gambar satu pandangan tetap mempunyai batas tampilan. Tugas tengah tidak sama dengan peta seluruh sisi.
+**Kunci: A.** Setiap foto mempunyai sudut pandang tersendiri. Gambar satu pandangan tidak otomatis menggabungkan semua informasi dari sisi lain.
 
-## 90. Sulit
+## 90. Sulit — ID 32620
 
 Gambar awal tinggi 12 dan lebar 9 petak. Anak membuat versi lebih kecil dengan hubungan bentuk tetap: setiap 3 petak diubah menjadi 2 petak. Ia lalu memutar gambar seperempat putaran, sehingga tinggi-lebar bertukar. Ukuran tinggi-lebar akhirnya ialah ...
 
-A. 6 dan 8
-B. 9 dan 12
-C. 6 dan 6
-D. 8 dan 6
+- **A.** 6 dan 8
+- **B.** 9 dan 12
+- **C.** 6 dan 6
+- **D.** 8 dan 6
 
 **Kunci: A.** Pengecilan memberi tinggi 12÷3×2=8 dan lebar 9÷3×2=6. Seperempat putaran kemudian menukar dua arah ukuran itu, sehingga tinggi 6 dan lebar 8. Hanya mengecilkan tanpa memperhitungkan putaran menghasilkan 8 dan 6.
 
-## 91. Sulit
+## 91. Sulit — ID 32622
 
 Pada acuan, leher botol setinggi 2 petak dan badan 6 petak. Sketsa pertama menambah 1 petak pada masing-masing, sehingga 3 dan 7. Teman berkata perbandingannya pasti tetap karena pertambahannya sama. Apa koreksi yang sesuai?
 
-A. perbandingan tetap karena 3 dan 7 masing-masing naik 1
-B. semula badan tiga kali leher, tetapi 7 bukan tiga kali 3; penambahan sama tidak menjamin perbandingan tetap
-C. semua sketsa yang lebih besar pasti menjaga bentuk
-D. perbandingan berubah hanya jika warna botol berubah
+- **A.** perbandingan tetap karena 3 dan 7 masing-masing naik 1
+- **B.** semula badan tiga kali leher, tetapi 7 bukan tiga kali 3; penambahan sama tidak menjamin perbandingan tetap
+- **C.** semua sketsa yang lebih besar pasti menjaga bentuk
+- **D.** perbandingan berubah hanya jika warna botol berubah
 
 **Kunci: B.** Hubungan awal 6=3×2. Setelah ditambah 1 pada tiap bagian, 7 tidak sama dengan 9. Menambah jumlah sama berbeda dari mengalikan semua ukuran dengan faktor sama.
 
-## 92. Sulit
+## 92. Sulit — ID 32624
 
-Tiga sketsa dibuat pada waktu berbeda. 1 dari meja depan, lampu kiri; 2 dari meja depan, lampu kanan; 3 dari sisi kanan, lampu kanan. Pasangan mana membandingkan pengaruh cahaya dengan pandangan tetap, dan pasangan mana membandingkan pandangan dengan cahaya tetap?
 
-A. ketiga pasangan hanya membandingkan ukuran benda
-B. 1–2 untuk cahaya, 2–3 untuk pandangan
-C. 1–3 untuk cahaya, 1–2 untuk pandangan
-D. 2–3 untuk cahaya, 1–3 untuk pandangan
 
-**Kunci: B.** 1 dan 2 mempertahankan tempat pandang depan, tetapi lampu berpindah. 2 dan 3 mempertahankan lampu kanan, tetapi pandangan berubah. 1–3 mengubah keduanya.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-092-v1.png)
 
-## 93. Sulit
+ Tiga foto vas dibuat dengan dua kondisi yang dicatat: arah pandang dan arah datang cahaya. Pasangan mana mempertahankan pandangan untuk membandingkan cahaya, dan mana mempertahankan cahaya untuk membandingkan pandangan?
+
+- **A.** 1–3 untuk cahaya; 1–2 untuk pandangan
+- **B.** 1–2 untuk cahaya; 2–3 untuk pandangan
+- **C.** 2–3 untuk cahaya; 1–3 untuk pandangan
+- **D.** 1–2 dan 2–3 sama-sama hanya membandingkan ukuran vas
+
+**Kunci: B.** Foto 1 dan 2 sama-sama dari depan dengan cahaya berbeda. Foto 2 dan 3 sama-sama bercahaya dari kanan, tetapi arah pandangnya berbeda. Foto 1 dan 3 mengubah dua kondisi.
+
+## 93. Sulit — ID 32626
 
 Satu foto menampilkan lima bulatan pada benda. Dua bulatan merupakan kancing, tiga lainnya pola cetak. Sketsa menambahkan benang pada kelima bulatan, seolah semuanya kancing. Tugas meminta membedakan bagian benda dan pola permukaan yang terlihat. Apa yang perlu diperbaiki?
 
-A. tiga pola harus dibuang dari gambar karena bukan bagian tampilan
-B. benang tambahan membuktikan semua bulatan sejak awal kancing
-C. bedakan dua kancing dari tiga pola; jangan menambah benang yang tidak teramati pada pola
-D. semua bulatan harus disebut kancing karena bentuknya sama
+- **A.** tiga pola harus dibuang dari gambar karena bukan bagian tampilan
+- **B.** benang tambahan membuktikan semua bulatan sejak awal kancing
+- **C.** bedakan dua kancing dari tiga pola; jangan menambah benang yang tidak teramati pada pola
+- **D.** semua bulatan harus disebut kancing karena bentuknya sama
 
 **Kunci: C.** Kesamaan bidang bulat tidak membuat fungsi atau detailnya sama. Tiga pola tetap dapat digambar sebagai tampilan permukaan, tetapi tidak diberi rincian kancing yang tidak teramati.
 
-## 94. Sulit
+## 94. Sulit — ID 32628
 
-Tiga botol menjadi calon acuan. A tinggi 6, lebar 3, dengan dua garis pada tutup; B tinggi 6, lebar 3, dengan empat garis pada tutup; C tinggi 8, lebar 3, dengan dua garis pada tutup. Catatan sketsa hanya memuat tinggi 6 dan lebar 3, tutup belum diamati. Apa simpulan serta langkah tambahan yang tepat?
 
-A. B dan C pasti sama acuan karena keduanya mempunyai tutup
-B. C masih mungkin karena lebarnya sama 3 meski tingginya 8
-C. A pasti karena dua garis selalu mengikuti tinggi 6
-D. A atau B masih mungkin; amati jumlah garis pada tutup untuk membedakannya
 
-**Kunci: D.** Ukuran yang dicatat cocok dengan A dan B, tetapi tidak dengan C karena tinggi 8 berbeda dari 6. A dan B baru dapat dibedakan lewat dua atau empat garis tutup. Detail yang belum diamati tidak boleh ditebak dari ukuran saja.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-094-v1.png)
 
-## 95. Sulit
+ Tiga botol memiliki ciri pada tabel. Catatan sketsa hanya mencatat tinggi 6 dan lebar 3; garis pada tutup belum diperiksa. Botol mana masih mungkin menjadi acuan dan informasi tambahan apa yang membantu membedakannya?
+
+- **A.** Hanya A, karena tinggi 6 selalu berarti dua garis.
+- **B.** C masih mungkin karena lebar sama, meskipun tinggi berbeda.
+- **C.** B dan C pasti sama karena sama-sama bertutup.
+- **D.** A atau B; amati jumlah garis pada tutup.
+
+**Kunci: D.** A dan B sama-sama sesuai tinggi dan lebar. C berbeda tinggi. Jumlah garis tutup A dua, B empat, sehingga ciri itu dapat membedakan keduanya.
+
+## 95. Sulit — ID 32630
 
 Acuan mengharuskan alas lebih lebar 2 petak daripada pot. Jumlah lebar keduanya pada sketsa tetap 10 petak. Sketsa awal justru pot 6 dan alas 4. Satu tindakan boleh mengurangi lebar pot 1 petak sekaligus menambah lebar alas 1 petak. Paling sedikit berapa tindakan diperlukan?
 
-A. 1
-B. 3
-C. 2
-D. 4
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
 **Kunci: C.** Setelah satu tindakan, pot 5 dan alas 5, sehingga selisih masih 0. Setelah dua, pot 4 dan alas 6, selisih 2 sesuai acuan dan jumlah tetap 10. Setiap tindakan mengubah selisih sebesar 2, karena satu ukuran turun dan yang lain naik.
 
-## 96. Sulit
+## 96. Sulit — ID 32632
 
-Dua foto botol dicetak dengan perbesaran berbeda; pada setiap foto seluruh panjang diperbesar dengan faktor sama. Penggaris 10 cm ikut difoto sejajar botol pada jarak sama dari kamera. Foto mempertahankan perbandingan tinggi sebenarnya. Foto P: penggaris tampak 4 petak, botol 8 petak. Foto Q: penggaris 3 petak, botol 6 petak. Tinggi botol menurut masing-masing acuan ialah ...
 
-A. 20 cm pada P dan 10 cm pada Q
-B. 8 cm pada P dan 6 cm pada Q
-C. tinggi pada Q pasti berkurang 2 cm karena fotonya lebih pendek
-D. 20 cm pada P dan 20 cm pada Q
 
-**Kunci: D.** Pada P, botol 8 petak dua kali penggaris 4; berarti 2×10=20 cm. Pada Q, botol 6 juga dua kali penggaris 3, sehingga 20 cm. Petak foto bukan otomatis sentimeter nyata. Acuan penggaris mengikuti perubahan perbesaran foto dan membantu membedakan ukuran cetak dari ukuran benda.
+![Ilustrasi soal](gambar/revisi-rupa3-pengamatan-096-v1.png)
 
-## 97. Sulit
+ Dua foto botol dicetak dengan perbesaran berbeda, tetapi masing-masing memakai skala seragam. Pada setiap foto, pembanding setinggi 10 cm tampak sejajar dan berada pada bidang kedalaman yang sama dengan botol. Tabel menunjukkan tinggi tampak dalam petak. Berapa tinggi botol menurut P dan Q?
+
+- **A.** 20 cm pada P dan 10 cm pada Q
+- **B.** 8 cm pada P dan 6 cm pada Q
+- **C.** 16 cm pada P dan 12 cm pada Q
+- **D.** 20 cm pada P dan 20 cm pada Q
+
+**Kunci: D.** Pada P, botol 8 petak dan pembanding 4 petak, jadi dua kali. Pada Q, 6 petak dibanding 3 petak juga dua kali. Tinggi sebenarnya pada kedua acuan adalah 2 × 10 cm = 20 cm.
+
+## 97. Sulit — ID 32634
 
 Anak ingin mengamati bentuk asli pensil, tetapi hanya melihat fotonya yang terpotong pada kedua ujung. Foto masih memperlihatkan bagian tengah. Pernyataan mana menjaga hal yang diketahui dan yang belum?
 
-A. arah serta sebagian badan dapat diamati, tetapi bentuk kedua ujung tidak tersedia dari foto itu
-B. bagian tengah tidak dapat memberi informasi apa pun
-C. pensil pasti tidak mempunyai ujung karena fotonya terpotong
-D. kedua ujung pasti datar karena tidak tampak
+- **A.** arah serta sebagian badan dapat diamati, tetapi bentuk kedua ujung tidak tersedia dari foto itu
+- **B.** bagian tengah tidak dapat memberi informasi apa pun
+- **C.** pensil pasti tidak mempunyai ujung karena fotonya terpotong
+- **D.** kedua ujung pasti datar karena tidak tampak
 
 **Kunci: A.** Pemotongan bingkai foto membatasi data tentang ujung, tanpa membuktikan ketiadaan ujung pada benda. Bagian yang terlihat tetap memberi sebagian informasi visual.
 
-## 98. Sulit
+## 98. Sulit — ID 32636
 
 Dalam acuan, dua jarak berurutan di antara tiga garis ialah 1 petak lalu 2 petak dari kiri ke kanan. Sketsa diperbesar dua kali, lalu dicerminkan kiri-kanan. Urutan jarak yang menjaga dua perubahan itu ialah ...
 
-A. 4 lalu 2 petak
-B. 6 lalu 3 petak
-C. 2 lalu 4 petak
-D. 1 lalu 2 petak
+- **A.** 4 lalu 2 petak
+- **B.** 6 lalu 3 petak
+- **C.** 2 lalu 4 petak
+- **D.** 1 lalu 2 petak
 
 **Kunci: A.** Pembesaran mengubah dua jarak menjadi 2 dan 4. Pencerminan kiri-kanan lalu membalik urutannya menjadi 4 dan 2. Hanya mengikuti pembesaran belum memenuhi langkah pencerminan.
 
-## 99. Sulit
+## 99. Sulit — ID 32638
 
 Dua catatan bertentangan: A mengatakan gagang di kanan dari posisi depan; B mengatakan gagang di kiri dari posisi depan. Ternyata B memakai foto yang dicerminkan, sedangkan A melihat benda langsung. Jika acuan tugas benda langsung dari depan, apa rencana pemeriksaan yang tepat?
 
-A. gabungkan dua gagang agar semua catatan dianggap benar
-B. bandingkan foto dengan benda, kenali pencerminan, lalu gunakan letak pada benda sebagai acuan tugas
-C. pilih kiri karena foto selalu mengalahkan pengamatan langsung
-D. hapus gagang karena perbedaan sumber membuktikan gagang tidak ada
+- **A.** gabungkan dua gagang agar semua catatan dianggap benar
+- **B.** bandingkan foto dengan benda, kenali pencerminan, lalu gunakan letak pada benda sebagai acuan tugas
+- **C.** pilih kiri karena foto selalu mengalahkan pengamatan langsung
+- **D.** hapus gagang karena perbedaan sumber membuktikan gagang tidak ada
 
 **Kunci: B.** Dua sumber berbeda cara tampilannya. Foto cermin dapat membalik kiri-kanan. Tugas menetapkan benda langsung, sehingga sumber serta perubahan foto perlu diketahui sebelum memutuskan letak.
 
-## 100. Sulit
+## 100. Sulit — ID 32640
 
 Sketsa berhasil menjaga bentuk besar, tetapi tiga rincian berbeda dari acuan: arah gagang terbalik, garis belakang menembus objek depan, dan jumlah kancing berlebih 1. Rencana yang paling sesuai tanpa merusak keberhasilan awal ialah ...
 
-A. tambah warna lalu anggap tiga rincian otomatis benar
-B. perbaiki hanya warna kancing meski arah dan jumlah tetap berbeda
-C. pertahankan bentuk besar, lalu koreksi arah gagang, batas tertutup, dan jumlah kancing sesuai acuan
-D. hapus semua bentuk besar karena satu detail salah selalu membatalkan semuanya
+- **A.** tambah warna lalu anggap tiga rincian otomatis benar
+- **B.** perbaiki hanya warna kancing meski arah dan jumlah tetap berbeda
+- **C.** pertahankan bentuk besar, lalu koreksi arah gagang, batas tertutup, dan jumlah kancing sesuai acuan
+- **D.** hapus semua bentuk besar karena satu detail salah selalu membatalkan semuanya
 
 **Kunci: C.** Keberhasilan bentuk besar dapat dipertahankan. Tiga masalah membutuhkan koreksi pada ciri masing-masing, bukan perubahan unsur lain atau penghapusan seluruh dasar gambar. Hasil kemudian dibandingkan lagi dengan acuan.

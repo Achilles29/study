@@ -1,1106 +1,1108 @@
-# Soal dan pembahasan — 03-lempar-tangkap-benda-ringan
+# Lempar tangkap benda ringan — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Soal ini melatih konsep pengendalian benda ringan melalui gulir, lempar dan tangkap, arah, sasaran, peran, kesiapan, ruang, pengamatan, serta kerja sama. Kemampuan gerak perlu dinilai melalui praktik yang dipandu guru.
 
-Bola lunak diarahkan ke area luas yang bebas orang. Bagaimana mengirim benda lunak ke sasaran dengan aman?
+## 1. Mudah — ID 68002
 
-A. melempar pelan ke arah ruang sasaran yang kosong
-B. melempar sekuatnya ke arah orang
-C. mengarahkan bola ke wajah
-D. membuang benda keras ke udara
+Dalam permainan bersama guru, Nia mengirim bola kain ke keranjang kosong. Bola meninggalkan tangannya dan melayang menuju keranjang. Gerak Nia disebut ...
 
-**Kunci: A.** Lemparan ringan ke sasaran kosong membantu mengendalikan benda dan menjaga keselamatan.
+- **A.** melempar
+- **B.** menangkap
+- **C.** menggulingkan
+- **D.** memegang
 
-## 2. Mudah
+**Kunci: A.** Pada lemparan, benda dilepaskan dari tangan dan bergerak melalui udara menuju sasaran.
 
-Sasaran berada di depan dan tidak ada orang di antaranya. Tindakan apa yang sesuai untuk lemparan ringan itu?
+## 2. Mudah — ID 68004
 
-A. melempar pelan ke arah ruang sasaran yang kosong
-B. melempar sekuatnya ke arah orang
-C. mengarahkan bola ke wajah
-D. membuang benda keras ke udara
+Bola lunak datang perlahan dari pasangan yang sudah mendapat aba-aba. Edo menerimanya dengan tangan hingga bola berada dalam pegangannya. Apa gerak Edo?
 
-**Kunci: A.** Lemparan ringan ke sasaran kosong membantu mengendalikan benda dan menjaga keselamatan.
+- **A.** menangkap
+- **B.** melempar
+- **C.** menggulirkan
+- **D.** menendang
 
-## 3. Mudah
+**Kunci: A.** Menangkap berarti menerima dan mengendalikan benda yang datang.
 
-Bola kain dilempar pelan ke keranjang yang kosong. Bagaimana mengirim benda lunak ke sasaran dengan aman?
+## 3. Mudah — ID 68006
 
-A. mengarahkan bola ke wajah
-B. membuang benda keras ke udara
-C. melempar pelan ke arah ruang sasaran yang kosong
-D. melempar sekuatnya ke arah orang
+Bola menggelinding di lantai dari tanda merah menuju tanda biru. Cara mengirim bola itu disebut ...
 
-**Kunci: C.** Lemparan ringan ke sasaran kosong membantu mengendalikan benda dan menjaga keselamatan.
+- **A.** melambungkan
+- **B.** menangkap
+- **C.** menggulirkan
+- **D.** memegang
 
-## 4. Mudah
+**Kunci: C.** Menggulirkan membuat bola bergerak berputar menyusuri permukaan lantai.
 
-Pasangan menunggu di samping, bukan di depan sasaran. Tindakan apa yang sesuai untuk lemparan ringan itu?
+## 4. Mudah — ID 68008
 
-A. mengarahkan bola ke wajah
-B. membuang benda keras ke udara
-C. melempar pelan ke arah ruang sasaran yang kosong
-D. melempar sekuatnya ke arah orang
+Sari mengirim bola kain, lalu Dito menerimanya dan memegang bola. Dalam kegiatan tersebut, siapa melakukan gerak menangkap?
 
-**Kunci: C.** Lemparan ringan ke sasaran kosong membantu mengendalikan benda dan menjaga keselamatan.
+- **A.** Sari
+- **B.** keduanya saat bola masih berada pada Sari
+- **C.** Dito
+- **D.** tidak seorang pun
 
-## 5. Mudah
+**Kunci: C.** Sari berperan sebagai pengirim, sedangkan Dito menerima bola yang datang.
 
-Anak berdiri dekat garis lempar yang disepakati. Bagaimana mengirim benda lunak ke sasaran dengan aman?
+## 5. Mudah — ID 68010
 
-A. melempar pelan ke arah ruang sasaran yang kosong
-B. melempar sekuatnya ke arah orang
-C. mengarahkan bola ke wajah
-D. membuang benda keras ke udara
+Bu Guru menyiapkan kegiatan menerima bola yang dikirim pelan. Alat mana paling sesuai dari pilihan yang tersedia?
 
-**Kunci: A.** Lemparan ringan ke sasaran kosong membantu mengendalikan benda dan menjaga keselamatan.
+- **A.** bola busa ringan yang telah diperiksa
+- **B.** bola latihan yang terlalu besar bagi tangan murid
+- **C.** bola yang sudah sobek dan tidak diperiksa
+- **D.** bola berat untuk peserta lebih dewasa
 
-## 6. Mudah
+**Kunci: A.** Bola busa ringan dan sesuai ukuran mudah digunakan untuk belajar dengan arahan guru.
 
-Anak memilih kekuatan yang tidak membuat bola melesat. Tindakan apa yang sesuai untuk lemparan ringan itu?
+## 6. Mudah — ID 68012
 
-A. melempar pelan ke arah ruang sasaran yang kosong
-B. melempar sekuatnya ke arah orang
-C. mengarahkan bola ke wajah
-D. membuang benda keras ke udara
+Pada lantai latihan terdapat panah dari A menuju B. Nani menggulirkan bola lunak mengikuti panah itu. Tujuan arah bola adalah ...
 
-**Kunci: A.** Lemparan ringan ke sasaran kosong membantu mengendalikan benda dan menjaga keselamatan.
+- **A.** B
+- **B.** tempat di belakang A
+- **C.** tanda yang tidak ditunjukkan
+- **D.** A saja tanpa bergerak
 
-## 7. Mudah
+**Kunci: A.** Panah dari A ke B menunjukkan arah tujuan guliran dalam kegiatan.
 
-Anak mengirim beanbag ke lingkaran besar di lantai. Bagaimana mengirim benda lunak ke sasaran dengan aman?
+## 7. Mudah — ID 68014
 
-A. melempar pelan ke arah ruang sasaran yang kosong
-B. melempar sekuatnya ke arah orang
-C. mengarahkan bola ke wajah
-D. membuang benda keras ke udara
+Benda lunak dikirim ke keranjang yang diberi tanda kuning. Apa yang berfungsi sebagai sasaran kegiatan?
 
-**Kunci: A.** Lemparan ringan ke sasaran kosong membantu mengendalikan benda dan menjaga keselamatan.
+- **A.** keranjang bertanda kuning
+- **B.** garis tunggu peserta lain
+- **C.** papan nama sekolah
+- **D.** tempat menyimpan bola cadangan
 
-## 8. Mudah
+**Kunci: A.** Keranjang merupakan tempat yang ingin dicapai oleh benda yang dikirim.
 
-Guru meminta gerak dari bawah dengan tenaga ringan. Tindakan apa yang sesuai untuk lemparan ringan itu?
+## 8. Mudah — ID 68016
 
-A. mengarahkan bola ke wajah
-B. membuang benda keras ke udara
-C. melempar pelan ke arah ruang sasaran yang kosong
-D. melempar sekuatnya ke arah orang
+Dalam latihan bertiga, Lala mengirim bola, Rino menerima, dan Dita mencatat apakah bola sampai sesuai arahan. Apa peran Dita?
 
-**Kunci: C.** Lemparan ringan ke sasaran kosong membantu mengendalikan benda dan menjaga keselamatan.
+- **A.** pengirim
+- **B.** penerima
+- **C.** pengamat
+- **D.** penentu giliran sendiri
 
-## 9. Mudah
+**Kunci: C.** Dita mengamati hasil kiriman dan mencatatnya, bukan mengirim atau menerima bola.
 
-Permainan menggunakan benda lunak dan sasaran dekat. Bagaimana mengirim benda lunak ke sasaran dengan aman?
+## 9. Mudah — ID 68018
 
-A. mengarahkan bola ke wajah
-B. membuang benda keras ke udara
-C. melempar pelan ke arah ruang sasaran yang kosong
-D. melempar sekuatnya ke arah orang
+Ayu siap menggulirkan bola. Pasangannya memberi tanda “belum siap”. Apa yang dilakukan Ayu?
 
-**Kunci: C.** Lemparan ringan ke sasaran kosong membantu mengendalikan benda dan menjaga keselamatan.
+- **A.** mengubah sendiri tanda belum siap menjadi mulai
+- **B.** mengirim sebelum pasangan selesai
+- **C.** menunggu tanda siap sesuai aturan guru
+- **D.** menganggap bola di tangan berarti semua siap
 
-## 10. Mudah
+**Kunci: C.** Kesiapan penerima harus dihormati. Pengirim menunggu tanda yang disepakati.
 
-Lemparan pendek dilakukan setelah aba-aba. Tindakan apa yang sesuai untuk lemparan ringan itu?
+## 10. Mudah — ID 68020
 
-A. mengarahkan bola ke wajah
-B. membuang benda keras ke udara
-C. melempar pelan ke arah ruang sasaran yang kosong
-D. melempar sekuatnya ke arah orang
+Sebelum giliran, bola berada di tangan Seno. Setelah ia mendapat aba-aba dan melakukan kiriman, bola bergerak menuju tempat yang ditentukan. Kapan bola mulai meninggalkan tangan?
 
-**Kunci: C.** Lemparan ringan ke sasaran kosong membantu mengendalikan benda dan menjaga keselamatan.
+- **A.** saat baru dipilih dari tempat alat
+- **B.** saat masih dipegang sebelum tanda
+- **C.** saat dikirim
+- **D.** saat pasangan baru menunggu giliran
 
-## 11. Mudah
+**Kunci: C.** Kiriman melepaskan bola dari pegangan sehingga bola bergerak menuju tujuan.
 
-Anak berdiri dengan ruang kosong di sekelilingnya sambil melihat bola yang dikirim pelan. Bagaimana menyiapkan diri sebagai penerima bola?
+## 11. Mudah — ID 68022
 
-A. menutup mata sebelum bola datang
-B. menangkap bola dengan kepala
-C. melihat bola dan menyiapkan tangan sesuai kemampuan
-D. membelakangi bola
+Gerak yang melibatkan pengendalian benda disebut gerak manipulatif. Contoh dalam pelajaran ini adalah ...
 
-**Kunci: C.** Memperhatikan arah benda dan menggunakan tangan membantu menerima bola dengan aman.
+- **A.** menekuk siku tanpa benda
+- **B.** menoleh ke kanan di tempat
+- **C.** menggulirkan bola lunak menuju pasangan
+- **D.** berjalan santai tanpa membawa alat
 
-## 12. Mudah
+**Kunci: C.** Menggulirkan menggunakan gerak tubuh untuk mengendalikan benda. Contoh lain tidak melibatkan benda yang dikendalikan.
 
-Anak memilih posisi tangan yang nyaman. Apa yang dilakukan saat bersiap menerima bola?
+## 12. Mudah — ID 68024
 
-A. menutup mata sebelum bola datang
-B. menangkap bola dengan kepala
-C. melihat bola dan menyiapkan tangan sesuai kemampuan
-D. membelakangi bola
+Dalam permainan dengan keranjang, bola kain Nia berhenti di dalam keranjang sesuai tujuan. Hasil kiriman itu ...
 
-**Kunci: C.** Memperhatikan arah benda dan menggunakan tangan membantu menerima bola dengan aman.
+- **A.** berhenti sebelum sasaran
+- **B.** menuju keranjang lain
+- **C.** mencapai sasaran
+- **D.** belum dilakukan
 
-## 13. Mudah
+**Kunci: C.** Bola berada dalam keranjang yang dituju, sehingga memenuhi sasaran tempat.
 
-Bola datang setelah teman memberi tanda siap. Bagaimana menyiapkan diri sebagai penerima bola?
+## 13. Mudah — ID 68026
 
-A. menutup mata sebelum bola datang
-B. menangkap bola dengan kepala
-C. melihat bola dan menyiapkan tangan sesuai kemampuan
-D. membelakangi bola
+Bola gulir Dika berhenti di lantai sebelum melewati garis tujuan. Apa yang diketahui dari kejadian itu?
 
-**Kunci: C.** Memperhatikan arah benda dan menggunakan tangan membantu menerima bola dengan aman.
+- **A.** bola pasti telah ditangkap pasangan
+- **B.** bola melewati semua garis
+- **C.** bola belum mencapai garis tujuan
+- **D.** bola tidak pernah bergerak
 
-## 14. Mudah
+**Kunci: C.** Tempat berhenti yang disebut masih sebelum garis tujuan. Benda sudah bergerak tetapi belum mencapai sasaran.
 
-Bola kain digulirkan pelan ke arahnya. Apa yang dilakukan saat bersiap menerima bola?
+## 14. Mudah — ID 68028
 
-A. melihat bola dan menyiapkan tangan sesuai kemampuan
-B. membelakangi bola
-C. menutup mata sebelum bola datang
-D. menangkap bola dengan kepala
+Guru menunjukkan bola yang bergulir ke depan. Apa yang perlu diperhatikan penerima agar mengetahui kedatangan bola?
 
-**Kunci: A.** Memperhatikan arah benda dan menggunakan tangan membantu menerima bola dengan aman.
+- **A.** arah dan gerak bola
+- **B.** warna sepatu pengirim saja
+- **C.** nomor halaman buku
+- **D.** jumlah kursi di ruang lain
 
-## 15. Mudah
+**Kunci: A.** Memperhatikan gerak bola membantu penerima mengetahui tempat kedatangannya.
 
-Guru memperagakan cara menerima bola dengan dua tangan. Bagaimana menyiapkan diri sebagai penerima bola?
+## 15. Mudah — ID 68030
 
-A. melihat bola dan menyiapkan tangan sesuai kemampuan
-B. membelakangi bola
-C. menutup mata sebelum bola datang
-D. menangkap bola dengan kepala
+Ada jalur bola dan tanda khusus untuk murid yang belum mendapat giliran. Rara menunggu panggilan guru di ...
 
-**Kunci: A.** Memperhatikan arah benda dan menggunakan tangan membantu menerima bola dengan aman.
+- **A.** tanda tunggu di luar jalur bola
+- **B.** garis tengah tempat bola bergerak
+- **C.** di depan keranjang sasaran
+- **D.** tepat di antara pengirim dan sasaran
 
-## 16. Mudah
+**Kunci: A.** Tanda tunggu menjaga peserta yang menunggu terpisah dari area aktif bola.
 
-Bola datang dalam permainan sederhana yang didampingi. Apa yang dilakukan saat bersiap menerima bola?
+## 16. Mudah — ID 68032
 
-A. melihat bola dan menyiapkan tangan sesuai kemampuan
-B. membelakangi bola
-C. menutup mata sebelum bola datang
-D. menangkap bola dengan kepala
+Dito akan mengirim bola dan Rini menangkapnya. Urutan kedua peran itu dalam satu kiriman adalah ...
 
-**Kunci: A.** Memperhatikan arah benda dan menggunakan tangan membantu menerima bola dengan aman.
+- **A.** pengirim bergerak, lalu penerima menerima bola
+- **B.** penerima menangkap sebelum bola dikirim
+- **C.** pengirim menangkap bola yang belum datang
+- **D.** keduanya menunggu tanpa pengiriman
 
-## 17. Mudah
+**Kunci: A.** Bola harus dikirim dahulu agar penerima dapat menerima benda yang datang.
 
-Benda lunak bergerak perlahan ke depan. Bagaimana menyiapkan diri sebagai penerima bola?
+## 17. Mudah — ID 68034
 
-A. melihat bola dan menyiapkan tangan sesuai kemampuan
-B. membelakangi bola
-C. menutup mata sebelum bola datang
-D. menangkap bola dengan kepala
+Guru menetapkan hanya satu bola boleh bergerak pada jalur tertentu. Saat satu bola masih bergulir di jalur itu, bola cadangan ...
 
-**Kunci: A.** Memperhatikan arah benda dan menggunakan tangan membantu menerima bola dengan aman.
+- **A.** tetap menunggu hingga jalur dinyatakan siap
+- **B.** langsung digulirkan bersama bola pertama
+- **C.** dipindahkan ke tengah jalur tanpa arahan
+- **D.** dianggap tidak mengikuti aturan karena masih diam
 
-## 18. Mudah
+**Kunci: A.** Aturan berlaku untuk bola yang bergerak. Bola cadangan belum digunakan ketika jalur masih aktif.
 
-Anak diminta mengikuti arah bola ringan. Apa yang dilakukan saat bersiap menerima bola?
+## 18. Mudah — ID 68036
 
-A. melihat bola dan menyiapkan tangan sesuai kemampuan
-B. membelakangi bola
-C. menutup mata sebelum bola datang
-D. menangkap bola dengan kepala
+Kelas menggunakan bola busa ringan, bukan bola berat, untuk belajar menerima bola. Apa alasannya?
 
-**Kunci: A.** Memperhatikan arah benda dan menggunakan tangan membantu menerima bola dengan aman.
+- **A.** bola lunak lebih sesuai untuk latihan awal sesuai kemampuan murid
+- **B.** bola busa pasti tidak perlu diperiksa
+- **C.** bola lunak selalu masuk sasaran tanpa diarahkan
+- **D.** bola busa tidak dapat bergerak di lantai
 
-## 19. Mudah
+**Kunci: A.** Alat ringan dan lunak dapat membantu latihan awal, tetapi tetap perlu diperiksa dan dipakai sesuai arahan.
 
-Pasangan menunggu sampai anak melihatnya. Bagaimana menyiapkan diri sebagai penerima bola?
+## 19. Mudah — ID 68038
 
-A. menutup mata sebelum bola datang
-B. menangkap bola dengan kepala
-C. melihat bola dan menyiapkan tangan sesuai kemampuan
-D. membelakangi bola
+Bola dari latihan berhenti di area yang belum dinyatakan boleh dimasuki. Guru sudah meminta murid menunggu. Apa yang tepat dilakukan?
 
-**Kunci: C.** Memperhatikan arah benda dan menggunakan tangan membantu menerima bola dengan aman.
+- **A.** langsung mengubah batas area
+- **B.** mulai giliran berikut tanpa memberi tahu guru
+- **C.** ikuti arahan guru sebelum mengambil bola
+- **D.** mengambil alat lain di area yang sama tanpa izin
 
-## 20. Mudah
+**Kunci: C.** Pengambilan alat juga mengikuti batas ruang dan izin, tidak hanya saat pengiriman.
 
-Pasangan mengirim bola dari jarak dekat. Apa yang dilakukan saat bersiap menerima bola?
+## 20. Mudah — ID 68040
 
-A. menutup mata sebelum bola datang
-B. menangkap bola dengan kepala
-C. melihat bola dan menyiapkan tangan sesuai kemampuan
-D. membelakangi bola
+Untuk permainan “bola menyusuri lantai”, guru meminta benda tidak melayang. Bentuk kiriman yang sesuai dari pilihan berikut adalah ...
 
-**Kunci: C.** Memperhatikan arah benda dan menggunakan tangan membantu menerima bola dengan aman.
+- **A.** lempar bola melayang
+- **B.** angkat bola dan tahan di tangan
+- **C.** gulir bola
+- **D.** tangkap bola yang masih di tangan sendiri
 
-## 21. Mudah
+**Kunci: C.** Guliran membuat bola bergerak pada lantai sebagaimana tujuan permainan.
 
-Permainan dilakukan sambil duduk dan bola bergerak di lantai. Bola diminta bergerak di lantai tanpa melayang. Gerak yang dipilih ialah ...
+## 21. Mudah — ID 68042
 
-A. menggulirkan bola
-B. menendang bola ke atas
-C. melempar benda keras
-D. memutar tubuh
+Bayu belum mendapat giliran. Ia memegang bola kain tanpa mengirimkannya. Manakah keterangan yang tepat?
 
-**Kunci: A.** Bola yang digulirkan bergerak menyusuri lantai dan mudah diikuti.
+- **A.** bola masih dipegang, belum dikirim
+- **B.** bola sudah masuk sasaran
+- **C.** pasangan sudah menangkap bola
+- **D.** bola sudah menggelinding di lantai
 
-## 22. Mudah
+**Kunci: A.** Memegang bola tidak sama dengan melepaskan atau mengirimkannya.
 
-Teman menunggu bola yang datang perlahan di lantai. Untuk mengirim bola tetap menyusuri lantai, pilih gerak ...
+## 22. Mudah — ID 68044
 
-A. melempar benda keras
-B. memutar tubuh
-C. menggulirkan bola
-D. menendang bola ke atas
+Dalam permainan, kartu merah berarti semua kiriman dihentikan. Guru mengangkat kartu itu sebelum giliran Nisa. Apa yang ia lakukan?
 
-**Kunci: C.** Bola yang digulirkan bergerak menyusuri lantai dan mudah diikuti.
+- **A.** anggap kartu merah berlaku setelah gilirannya
+- **B.** ganti sasaran tanpa petunjuk
+- **C.** pertahankan bola dalam pegangan dan ikuti arahan berhenti
+- **D.** lanjutkan pengiriman sebelum bertanya
 
-## 23. Mudah
+**Kunci: C.** Tanda berhenti berlaku sejak diberikan meskipun peserta telah bersiap.
 
-Guru meminta anak mengirim bola dari bawah. Bola diminta bergerak di lantai tanpa melayang. Gerak yang dipilih ialah ...
+## 23. Mudah — ID 68046
 
-A. menggulirkan bola
-B. menendang bola ke atas
-C. melempar benda keras
-D. memutar tubuh
+Manakah bola yang dapat dipilih setelah guru memeriksa perlengkapan?
 
-**Kunci: A.** Bola yang digulirkan bergerak menyusuri lantai dan mudah diikuti.
+- **A.** bola busa utuh yang dinyatakan siap
+- **B.** bola sobek yang sedang diperiksa
+- **C.** bola yang sedang berada pada giliran pasangan lain
+- **D.** bola yang belum diketahui kondisinya
 
-## 24. Mudah
+**Kunci: A.** Bola utuh dan telah diperiksa merupakan pilihan yang siap digunakan sesuai arahan.
 
-Bola dikirim tanpa diarahkan ke wajah siapa pun. Untuk mengirim bola tetap menyusuri lantai, pilih gerak ...
+## 24. Mudah — ID 68048
 
-A. melempar benda keras
-B. memutar tubuh
-C. menggulirkan bola
-D. menendang bola ke atas
+Dua pasang anak menggunakan satu keranjang secara bergiliran. Pasangan B mendapat giliran sesudah pasangan A. Kapan B bersiap mengirim?
 
-**Kunci: C.** Bola yang digulirkan bergerak menyusuri lantai dan mudah diikuti.
+- **A.** sebelum A mulai agar lebih cepat
+- **B.** ketika A masih mengambil bola di sasaran
+- **C.** setelah A selesai dan guru memberi giliran
+- **D.** ketika B ingin berganti tanpa memberi tahu
 
-## 25. Mudah
+**Kunci: C.** Giliran menjaga sasaran dan jalur tersedia untuk peserta yang sedang mendapat hak menggunakan.
 
-Anak belajar memberi arah pada bola lunak. Bola diminta bergerak di lantai tanpa melayang. Gerak yang dipilih ialah ...
+## 25. Mudah — ID 68050
 
-A. menggulirkan bola
-B. menendang bola ke atas
-C. melempar benda keras
-D. memutar tubuh
+Dalam permainan, bola kain masuk ke lingkaran sasaran yang ditandai di lantai. Manakah benda yang digerakkan peserta?
 
-**Kunci: A.** Bola yang digulirkan bergerak menyusuri lantai dan mudah diikuti.
+- **A.** bola kain
+- **B.** garis tanda sasaran
+- **C.** papan petunjuk
+- **D.** tanda tempat menunggu
 
-## 26. Mudah
+**Kunci: A.** Bola kain adalah alat yang dikirim, sedangkan lingkaran menunjukkan tujuan gerak.
 
-Bola bergerak dari satu garis ke garis lain tanpa melayang. Untuk mengirim bola tetap menyusuri lantai, pilih gerak ...
+## 26. Mudah — ID 68052
 
-A. menggulirkan bola
-B. menendang bola ke atas
-C. melempar benda keras
-D. memutar tubuh
+Pada latihan bola lantai, Luki menerima bola yang mendekat dan menghentikannya dalam pegangan tangan sesuai contoh. Apa yang berubah pada bola?
 
-**Kunci: A.** Bola yang digulirkan bergerak menyusuri lantai dan mudah diikuti.
+- **A.** dari bergulir menjadi dikuasai penerima
+- **B.** dari diam menjadi melayang sendiri
+- **C.** dari lunak menjadi keras
+- **D.** dari satu bola menjadi dua
 
-## 27. Mudah
+**Kunci: A.** Bola awalnya bergerak, kemudian dikendalikan penerima saat dihentikan dalam pegangan.
 
-Bola lunak didorong pelan di lantai menuju pasangan. Bola diminta bergerak di lantai tanpa melayang. Gerak yang dipilih ialah ...
+## 27. Mudah — ID 68054
 
-A. menggulirkan bola
-B. menendang bola ke atas
-C. melempar benda keras
-D. memutar tubuh
+Sebelum lemparan bola kain ke keranjang, guru memeriksa tempat di sekitar keranjang. Apa tujuannya?
 
-**Kunci: A.** Bola yang digulirkan bergerak menyusuri lantai dan mudah diikuti.
+- **A.** memastikan sasaran dan jalurnya siap digunakan
+- **B.** menjamin setiap lemparan pasti masuk
+- **C.** menentukan pemenang sebelum latihan
+- **D.** mengubah semua bola menjadi lebih ringan
 
-## 28. Mudah
+**Kunci: A.** Ruang yang siap membantu kegiatan berlangsung tanpa menghalangi peserta lain; tidak menjamin setiap kiriman berhasil.
 
-Bola melewati celah yang lebar pada lintasan datar. Untuk mengirim bola tetap menyusuri lantai, pilih gerak ...
+## 28. Mudah — ID 68056
 
-A. melempar benda keras
-B. memutar tubuh
-C. menggulirkan bola
-D. menendang bola ke atas
+Guru menawarkan Rina pilihan menggulirkan bola dari posisi duduk yang stabil. Apakah Rina masih dapat belajar mengirim dan menerima benda?
 
-**Kunci: C.** Bola yang digulirkan bergerak menyusuri lantai dan mudah diikuti.
+- **A.** tidak, semua gerak benda harus dilakukan sambil berdiri
+- **B.** tidak, bola tidak dapat digulirkan dari posisi duduk
+- **C.** ya, melalui cara yang disesuaikan dengan tujuan kegiatan
+- **D.** ya, tetapi hanya jika tidak menggunakan bola
 
-## 29. Mudah
+**Kunci: C.** Pengendalian benda dapat dipelajari dari posisi yang diizinkan sesuai kemampuan peserta.
 
-Bola bergerak pelan menuju keranjang rendah. Bola diminta bergerak di lantai tanpa melayang. Gerak yang dipilih ialah ...
+## 29. Mudah — ID 68058
 
-A. melempar benda keras
-B. memutar tubuh
-C. menggulirkan bola
-D. menendang bola ke atas
+A mengirim bola ke B sesuai giliran. B kemudian mengirimkan bola yang sama kembali ke A. Kiriman B disebut ...
 
-**Kunci: C.** Bola yang digulirkan bergerak menyusuri lantai dan mudah diikuti.
+- **A.** pengambilan alat cadangan
+- **B.** perpindahan keranjang
+- **C.** pengembalian kepada A
+- **D.** pengiriman pertama dari A
 
-## 30. Mudah
+**Kunci: C.** B mengembalikan bola ke pengirim semula yaitu A.
 
-Anak mengirim bola agar tetap dekat dengan tanah. Untuk mengirim bola tetap menyusuri lantai, pilih gerak ...
+## 30. Mudah — ID 68060
 
-A. melempar benda keras
-B. memutar tubuh
-C. menggulirkan bola
-D. menendang bola ke atas
+Setelah guru memberi tanda akhir dan semua bola berhenti, peserta mendapat petunjuk untuk mengembalikan alat. Apa yang dilakukan?
 
-**Kunci: C.** Bola yang digulirkan bergerak menyusuri lantai dan mudah diikuti.
+- **A.** mulai ronde baru sendiri
+- **B.** memakai bola tanpa giliran
+- **C.** ikuti arahan pengembalian bola ke tempat alat
+- **D.** mengganti sasaran untuk ronde berikut tanpa izin
 
-## 31. Sedang
+**Kunci: C.** Mengembalikan alat sesuai petunjuk merupakan bagian dari penutupan kegiatan.
 
-Guru meminta kelompok memilih jarak yang nyaman. Bagaimana memilih jarak latihan yang sesuai kemampuan?
+## 31. Sedang — ID 68062
 
-A. melempar sekuat mungkin
-B. berdiri terlalu dekat hingga saling berbenturan
-C. memulai dari jarak dekat dan menambah jarak hanya bila nyaman
-D. memaksa operan jauh sejak percobaan pertama
+Dalam dua contoh guru, bola A bergerak menyusuri lantai, sedangkan bola B meninggalkan tangan dan melayang menuju keranjang. Bagaimana perbedaan cara kirimnya?
 
-**Kunci: C.** Jarak dekat memudahkan kendali; tingkatkan hanya jika kedua anak siap.
+- **A.** A dilempar, B digulirkan
+- **B.** keduanya sedang ditangkap
+- **C.** A digulirkan, B dilempar
+- **D.** keduanya tetap di tangan
 
-## 32. Sedang
+**Kunci: C.** Guliran bergerak menyusuri lantai. Lemparan pada contoh B membuat bola bergerak melalui udara.
 
-Anak ingin mencoba dengan cara yang lebih mudah. Apa penyesuaian jarak yang membantu percobaan berikut?
+## 32. Sedang — ID 68064
 
-A. memulai dari jarak dekat dan menambah jarak hanya bila nyaman
-B. memaksa operan jauh sejak percobaan pertama
-C. melempar sekuat mungkin
-D. berdiri terlalu dekat hingga saling berbenturan
+Bola kain sampai dalam jangkauan Sari, tetapi ia belum berhasil memegangnya. Apa yang perlu dicatat untuk percobaan itu?
 
-**Kunci: A.** Jarak dekat memudahkan kendali; tingkatkan hanya jika kedua anak siap.
+- **A.** bola sampai pada penerima, tetapi belum berhasil ditangkap
+- **B.** bola tidak pernah dikirim
+- **C.** bola sudah ditangkap karena sampai dekat Sari
+- **D.** Sari sudah mengembalikan bola
 
-## 33. Sedang
+**Kunci: A.** Sampai dekat penerima tidak sama dengan berhasil menerima dalam pegangan.
 
-Pendamping melihat gerak anak mulai kehilangan kendali. Bagaimana memilih jarak latihan yang sesuai kemampuan?
+## 33. Sedang — ID 68066
 
-A. memulai dari jarak dekat dan menambah jarak hanya bila nyaman
-B. memaksa operan jauh sejak percobaan pertama
-C. melempar sekuat mungkin
-D. berdiri terlalu dekat hingga saling berbenturan
+Riko menangkap bola lunak dari pasangan, lalu setelah aba-aba mengembalikannya melalui guliran. Urutan gerak yang dilakukan Riko adalah ...
 
-**Kunci: A.** Jarak dekat memudahkan kendali; tingkatkan hanya jika kedua anak siap.
+- **A.** menangkap lalu menggulirkan
+- **B.** menggulirkan lalu menangkap
+- **C.** melempar lalu berlari
+- **D.** berjalan lalu menekuk siku
 
-## 34. Sedang
+**Kunci: A.** Riko menerima bola lebih dahulu, kemudian mengirim balik melalui lantai.
 
-Bola beberapa kali jatuh sebelum sampai ke pasangan. Apa penyesuaian jarak yang membantu percobaan berikut?
+## 34. Sedang — ID 68068
 
-A. melempar sekuat mungkin
-B. berdiri terlalu dekat hingga saling berbenturan
-C. memulai dari jarak dekat dan menambah jarak hanya bila nyaman
-D. memaksa operan jauh sejak percobaan pertama
+Tujuan latihan adalah menggulirkan bola lurus menuju tanda biru. Pada satu percobaan, bola menuju sisi kiri tanda. Apa masukan yang paling terkait dengan hasil tersebut?
 
-**Kunci: C.** Jarak dekat memudahkan kendali; tingkatkan hanya jika kedua anak siap.
+- **A.** mengubah ukuran sepatu
+- **B.** meminta pengamat berganti nama
+- **C.** berlatih kembali mengikuti arah sasaran sesuai contoh guru
+- **D.** membandingkan tinggi peserta
 
-## 35. Sedang
+**Kunci: C.** Catatan menunjukkan bahwa arah guliran belum sesuai. Guru dapat memberi umpan balik tentang sasaran arah.
 
-Penerima baru belajar melihat arah bola. Bagaimana memilih jarak latihan yang sesuai kemampuan?
+## 35. Sedang — ID 68070
 
-A. memulai dari jarak dekat dan menambah jarak hanya bila nyaman
-B. memaksa operan jauh sejak percobaan pertama
-C. melempar sekuat mungkin
-D. berdiri terlalu dekat hingga saling berbenturan
+Dira berdiri pada tempatnya saat mengirim bola kain ke keranjang. Bola berpindah ke keranjang, tetapi lokasi Dira tetap. Gerak apa yang terutama sedang dilatih?
 
-**Kunci: A.** Jarak dekat memudahkan kendali; tingkatkan hanya jika kedua anak siap.
+- **A.** mengendalikan benda atau gerak manipulatif
+- **B.** berjalan dari satu tempat ke tempat lain
+- **C.** berlari sampai sasaran
+- **D.** menahan posisi tanpa menggunakan benda
 
-## 36. Sedang
+**Kunci: A.** Dira menggerakkan bola dengan tubuhnya. Ia tidak perlu berpindah lokasi untuk melakukan gerak manipulatif.
 
-Anak bisa menggulirkan tetapi belum nyaman melempar. Apa penyesuaian jarak yang membantu percobaan berikut?
+## 36. Sedang — ID 68072
 
-A. melempar sekuat mungkin
-B. berdiri terlalu dekat hingga saling berbenturan
-C. memulai dari jarak dekat dan menambah jarak hanya bila nyaman
-D. memaksa operan jauh sejak percobaan pertama
+Pada percobaan guru, Juni lebih mudah menerima bola saat memakai bola busa yang ukurannya sesuai tangannya. Bola kedua jauh lebih besar dan belum nyaman digunakan. Pilihan untuk latihan berikut yang didukung hasil adalah ...
 
-**Kunci: C.** Jarak dekat memudahkan kendali; tingkatkan hanya jika kedua anak siap.
+- **A.** gunakan bola terbesar untuk semua peserta
+- **B.** ubah sasaran menjadi lari
+- **C.** gunakan dahulu bola busa yang dinyatakan sesuai
+- **D.** anggap semua ukuran bola selalu sama mudahnya
 
-## 37. Sedang
+**Kunci: C.** Catatan mendukung alat yang nyaman untuk Juni dalam latihan tersebut, dengan persetujuan guru.
 
-Bola melewati penerima saat jarak terlalu jauh. Bagaimana memilih jarak latihan yang sesuai kemampuan?
+## 37. Sedang — ID 68074
 
-A. melempar sekuat mungkin
-B. berdiri terlalu dekat hingga saling berbenturan
-C. memulai dari jarak dekat dan menambah jarak hanya bila nyaman
-D. memaksa operan jauh sejak percobaan pertama
+Nina dan Dodi saling mengirim bola kain. Pada giliran pertama Nina mengirim dan Dodi menerima. Pada giliran berikut Dodi mengirim balik. Peran Nina sekarang adalah ...
 
-**Kunci: C.** Jarak dekat memudahkan kendali; tingkatkan hanya jika kedua anak siap.
+- **A.** pengirim yang sama
+- **B.** pengamat di luar kegiatan
+- **C.** penerima
+- **D.** pemilik keranjang sasaran
 
-## 38. Sedang
+**Kunci: C.** Ketika arah kiriman berbalik, peran pengirim dan penerima bertukar.
 
-Teman berkata bahwa bola datang terlalu cepat. Apa penyesuaian jarak yang membantu percobaan berikut?
+## 38. Sedang — ID 68076
 
-A. melempar sekuat mungkin
-B. berdiri terlalu dekat hingga saling berbenturan
-C. memulai dari jarak dekat dan menambah jarak hanya bila nyaman
-D. memaksa operan jauh sejak percobaan pertama
+Bayu menghadap pasangannya dan berkata siap. Dalam kegiatan ini guru juga menetapkan kartu hijau untuk mulai. Kartu belum ditunjukkan. Mengapa pengiriman belum dilakukan?
 
-**Kunci: C.** Jarak dekat memudahkan kendali; tingkatkan hanya jika kedua anak siap.
+- **A.** kartu hijau menggantikan semua komunikasi pasangan
+- **B.** Bayu tidak boleh pernah menjadi penerima
+- **C.** tanda siap pasangan sudah ada, tetapi tanda mulai belum diberikan
+- **D.** pengirim hanya perlu melihat bola di tangannya
 
-## 39. Sedang
+**Kunci: C.** Kesiapan peserta dan izin mulai merupakan dua syarat yang berbeda.
 
-Pasangan berhasil menerima dari jarak pendek. Bagaimana memilih jarak latihan yang sesuai kemampuan?
+## 39. Sedang — ID 68078
 
-A. memulai dari jarak dekat dan menambah jarak hanya bila nyaman
-B. memaksa operan jauh sejak percobaan pertama
-C. melempar sekuat mungkin
-D. berdiri terlalu dekat hingga saling berbenturan
+Pada latihan gulir, tujuan adalah melewati garis biru, bukan memasukkan bola ke keranjang. Bola Lani melewati garis biru lalu berhenti di lantai. Apakah tujuan tercapai?
 
-**Kunci: A.** Jarak dekat memudahkan kendali; tingkatkan hanya jika kedua anak siap.
+- **A.** ya, karena bola melewati garis yang ditetapkan
+- **B.** tidak, karena semua bola harus berhenti di dalam keranjang
+- **C.** tidak, karena bola tidak melayang
+- **D.** ya, karena semua bola pasti berhasil
 
-## 40. Sedang
+**Kunci: A.** Keberhasilan mengikuti tujuan yang diberikan. Keranjang dan lintasan melayang tidak termasuk syarat kegiatan ini.
 
-Jarak antarpasangan terasa sulit dijangkau. Apa penyesuaian jarak yang membantu percobaan berikut?
+## 40. Sedang — ID 68080
 
-A. memulai dari jarak dekat dan menambah jarak hanya bila nyaman
-B. memaksa operan jauh sejak percobaan pertama
-C. melempar sekuat mungkin
-D. berdiri terlalu dekat hingga saling berbenturan
+Bola bergulir menuju Bimo dengan arahan guru. Sebelum bola sampai, Bimo bersiap; setelah bola diterima dalam pegangan, bola tidak lagi bergulir di lantai. Apa perbedaan keadaan awal dan akhir?
 
-**Kunci: A.** Jarak dekat memudahkan kendali; tingkatkan hanya jika kedua anak siap.
+- **A.** bola bergerak di lantai, kemudian bola dikuasai penerima
+- **B.** bola selalu berada di tangan pengirim
+- **C.** bola berubah warna setelah diterima
+- **D.** bola berpindah sendiri ke keranjang
 
-## 41. Sedang
+**Kunci: A.** Gerak bola berakhir ketika penerima menghentikan dan menguasainya.
 
-Anak ingin bermain lempar tangkap ringan. Alat seperti apa yang sesuai untuk latihan anak kelas 1?
+## 41. Sedang — ID 68082
 
-A. menggunakan bola lunak berukuran nyaman
-B. menggunakan batu
-C. menggunakan botol kaca
-D. menggunakan benda kecil yang tajam
+Pada papan kegiatan, tanda merah menjadi sasaran untuk benda kain dan tanda biru menjadi tujuan guliran bola busa. Guru mencatat bola busa mencapai merah. Bagian apa yang belum sesuai?
 
-**Kunci: A.** Benda lunak yang cukup besar lebih mudah dilihat dan lebih aman untuk kegiatan awal.
+- **A.** pemilihan sasaran untuk bola busa
+- **B.** jenis benda yang digunakan adalah kain
+- **C.** jumlah peserta yang menunggu
+- **D.** bola tidak pernah bergerak
 
-## 42. Sedang
+**Kunci: A.** Benda yang digunakan adalah bola busa, sehingga sasaran sesuai keterangan adalah biru.
 
-Benda akan dikirim pelan ke sasaran. Apa pilihan benda yang lebih sesuai untuk latihan ini?
+## 42. Sedang — ID 68084
 
-A. menggunakan botol kaca
-B. menggunakan benda kecil yang tajam
-C. menggunakan bola lunak berukuran nyaman
-D. menggunakan batu
+Kelompok A telah selesai mengirim bola kain, tetapi keranjang belum dikosongkan oleh guru. Kelompok B akan bermain pada sasaran yang sama. Apa yang perlu dipastikan?
 
-**Kunci: C.** Benda lunak yang cukup besar lebih mudah dilihat dan lebih aman untuk kegiatan awal.
+- **A.** bola A pasti menghilang setelah masuk keranjang
+- **B.** kelompok B memperoleh giliran hanya karena lebih cepat
+- **C.** keranjang dan jalurnya dinyatakan siap untuk giliran B
+- **D.** kelompok B mengubah tempat keranjang sendiri
 
-## 43. Sedang
+**Kunci: C.** Sasaran dan jalur perlu tersedia kembali. Selesainya pengiriman A belum otomatis membuat sasaran siap digunakan.
 
-Alat tersedia berupa batu kecil, bola kain, dan gelas kaca. Alat seperti apa yang sesuai untuk latihan anak kelas 1?
+## 43. Sedang — ID 68086
 
-A. menggunakan botol kaca
-B. menggunakan benda kecil yang tajam
-C. menggunakan bola lunak berukuran nyaman
-D. menggunakan batu
+Kegiatan memiliki tujuan menerima dan menghentikan bola gulir. Guru menyediakan posisi duduk yang stabil untuk Nela. Nela menerima bola dalam pegangan dari posisi tersebut. Apa yang tercapai?
 
-**Kunci: C.** Benda lunak yang cukup besar lebih mudah dilihat dan lebih aman untuk kegiatan awal.
+- **A.** tujuan berlari cepat menuju bola
+- **B.** tidak ada tujuan karena peserta tidak berdiri
+- **C.** tujuan mengendalikan benda sesuai cara yang diizinkan
+- **D.** tujuan melempar ke keranjang
 
-## 44. Sedang
+**Kunci: C.** Nela berhasil menerima dan menguasai bola, meskipun memakai posisi yang disesuaikan.
 
-Kelas akan mencoba mengoper benda berpasangan. Apa pilihan benda yang lebih sesuai untuk latihan ini?
+## 44. Sedang — ID 68088
 
-A. menggunakan botol kaca
-B. menggunakan benda kecil yang tajam
-C. menggunakan bola lunak berukuran nyaman
-D. menggunakan batu
+Saat mengirim bola gulir, Seno mencapai penanda, tetapi bolanya keluar dari jalur gambar yang menjadi bagian tugas. Apa yang sebaiknya diperhatikan pada percobaan berikut?
 
-**Kunci: C.** Benda lunak yang cukup besar lebih mudah dilihat dan lebih aman untuk kegiatan awal.
+- **A.** warna bola saja
+- **B.** jumlah anak yang menonton
+- **C.** kesesuaian jalur sambil mempertahankan tujuan penanda
+- **D.** kecepatan maksimum tanpa mempertimbangkan jalur
 
-## 45. Sedang
+**Kunci: C.** Penanda telah tercapai, tetapi syarat jalur masih perlu diperbaiki sesuai contoh.
 
-Bola perlu mudah terlihat saat digulirkan. Alat seperti apa yang sesuai untuk latihan anak kelas 1?
+## 45. Sedang — ID 68090
 
-A. menggunakan botol kaca
-B. menggunakan benda kecil yang tajam
-C. menggunakan bola lunak berukuran nyaman
-D. menggunakan batu
+Dua kiriman bola kain dicatat. Kiriman pertama berhenti sebelum keranjang; kiriman kedua masuk keranjang. Jika yang dinilai adalah masuk keranjang, hasil mana memenuhi tugas?
 
-**Kunci: C.** Benda lunak yang cukup besar lebih mudah dilihat dan lebih aman untuk kegiatan awal.
+- **A.** hanya kiriman pertama
+- **B.** kedua kiriman
+- **C.** hanya kiriman kedua
+- **D.** tidak satu pun
 
-## 46. Sedang
+**Kunci: C.** Kiriman kedua mencapai tujuan yang ditetapkan. Kiriman pertama belum mencapai keranjang.
 
-Teman belum terbiasa menangkap benda kecil. Apa pilihan benda yang lebih sesuai untuk latihan ini?
+## 46. Sedang — ID 68092
 
-A. menggunakan bola lunak berukuran nyaman
-B. menggunakan batu
-C. menggunakan botol kaca
-D. menggunakan benda kecil yang tajam
+Pasangan menggunakan tanda “siap” sebelum setiap kiriman. Setelah mengambil bola pertama sesuai arahan, penerima masih membetulkan posisi duduknya. Apa yang perlu dilakukan pengirim berikutnya?
 
-**Kunci: A.** Benda lunak yang cukup besar lebih mudah dilihat dan lebih aman untuk kegiatan awal.
+- **A.** tunggu penerima menyatakan siap kembali
+- **B.** anggap tanda siap ronde pertama berlaku terus
+- **C.** mulai ronde baru tanpa memberitahu pasangan
+- **D.** pindahkan penerima sendiri tanpa bertanya
 
-## 47. Sedang
+**Kunci: A.** Kesiapan dapat berubah antara giliran. Tanda baru memastikan bahwa penerima siap saat ini.
 
-Permainan berlangsung dekat kelompok lain. Alat seperti apa yang sesuai untuk latihan anak kelas 1?
+## 47. Sedang — ID 68094
 
-A. menggunakan bola lunak berukuran nyaman
-B. menggunakan batu
-C. menggunakan botol kaca
-D. menggunakan benda kecil yang tajam
+Guru memeriksa dua bola busa berukuran sama. Bola P utuh, bola Q robek dan disisihkan. Mengapa kelompok menggunakan P?
 
-**Kunci: A.** Benda lunak yang cukup besar lebih mudah dilihat dan lebih aman untuk kegiatan awal.
+- **A.** P telah dinyatakan layak; Q perlu diperiksa atau diperbaiki orang dewasa
+- **B.** bola Q lebih sesuai karena rusak
+- **C.** ukuran sama berarti kedua bola pasti boleh dipakai
+- **D.** semua bola busa tidak perlu diperiksa
 
-## 48. Sedang
+**Kunci: A.** Alat yang bentuk dan bahannya serupa belum tentu mempunyai kondisi yang sama. Gunakan alat yang dinyatakan siap.
 
-Pendamping menyiapkan beberapa benda untuk dipilih. Apa pilihan benda yang lebih sesuai untuk latihan ini?
+## 48. Sedang — ID 68096
 
-A. menggunakan botol kaca
-B. menggunakan benda kecil yang tajam
-C. menggunakan bola lunak berukuran nyaman
-D. menggunakan batu
+Pengamat melihat sebuah bola melintasi garis biru, tetapi pandangannya terhalang ketika bola mendekati penerima. Apa yang boleh dicatat dengan pasti?
 
-**Kunci: C.** Benda lunak yang cukup besar lebih mudah dilihat dan lebih aman untuk kegiatan awal.
+- **A.** bola pasti masuk pegangan penerima
+- **B.** bola pasti jatuh setelah melewati garis
+- **C.** bola melintasi garis biru; hasil penerimaan belum diketahui
+- **D.** pengirim pasti gagal melakukan seluruh tugas
 
-## 49. Sedang
+**Kunci: C.** Pengamatan mendukung peristiwa yang terlihat saja. Penerimaan tidak dapat dipastikan jika tidak diamati.
 
-Anak kelas satu baru belajar mengendalikan benda. Alat seperti apa yang sesuai untuk latihan anak kelas 1?
+## 49. Sedang — ID 68098
 
-A. menggunakan bola lunak berukuran nyaman
-B. menggunakan batu
-C. menggunakan botol kaca
-D. menggunakan benda kecil yang tajam
+Pada kegiatan bola gulir, panah pertama dari A ke B dan panah pengembalian dari B ke A. Setelah A mengirim dan B menerima, bola berikutnya bergerak ke arah ...
 
-**Kunci: A.** Benda lunak yang cukup besar lebih mudah dilihat dan lebih aman untuk kegiatan awal.
+- **A.** A, ketika B mengembalikannya sesuai aba-aba
+- **B.** B, karena arah tidak pernah berubah
+- **C.** tempat di luar latihan
+- **D.** sasaran yang tidak disepakati
 
-## 50. Sedang
+**Kunci: A.** Aturan pengembalian membuat bola kembali menuju tempat pengirim awal.
 
-Kegiatan dilakukan di ruang sekolah. Apa pilihan benda yang lebih sesuai untuk latihan ini?
+## 50. Sedang — ID 68100
 
-A. menggunakan bola lunak berukuran nyaman
-B. menggunakan batu
-C. menggunakan botol kaca
-D. menggunakan benda kecil yang tajam
+Dua kelompok memakai jalur terpisah. Bola kelompok A berhenti di dekat batas kelompok B. Guru meminta semua menunggu saat memeriksa jalur. Apa yang tepat dilakukan kelompok B?
 
-**Kunci: A.** Benda lunak yang cukup besar lebih mudah dilihat dan lebih aman untuk kegiatan awal.
+- **A.** ikuti tanda berhenti sampai guru menyatakan jalur siap
+- **B.** tetap mengirim karena bola yang menghalangi milik kelompok lain
+- **C.** masuk ke jalur A untuk mengambil bola tanpa arahan
+- **D.** menggeser batas latihan sendiri
 
-## 51. Sedang
+**Kunci: A.** Keadaan suatu jalur dapat memengaruhi ruang kelompok lain. Pengiriman dilanjutkan hanya setelah penilaian dan izin.
 
-Pasangan belum memahami arah permainan. Apa yang perlu dipastikan sebelum bola dikirim?
+## 51. Sedang — ID 68102
 
-A. menunggu pasangan siap dan memperhatikan
-B. mengirim bola saat pasangan membelakangi
-C. mengejutkan pasangan dengan lemparan keras
-D. melempar tanpa melihat arah
+Sari mendapat satu giliran mengirim bola kain. Bola berhenti di luar lingkaran yang dituju. Apakah gilirannya telah digunakan jika setiap percobaan dihitung?
 
-**Kunci: A.** Benda hanya dikirim setelah penerima siap dan melihat kegiatan.
+- **A.** ya, kiriman telah dilakukan walau tidak mencapai sasaran
+- **B.** tidak, hanya bola yang masuk sasaran merupakan percobaan
+- **C.** tidak, karena Sari masih dapat memakai giliran teman
+- **D.** ya, dan hasilnya juga otomatis berhasil
 
-## 52. Sedang
+**Kunci: A.** Percobaan dan keberhasilan dicatat terpisah. Giliran terpakai ketika kiriman dilakukan.
 
-Penerima sedang mengikat tali sepatu. Bagaimana menghargai kesiapan penerima sebelum mengoper?
+## 52. Sedang — ID 68104
 
-A. mengejutkan pasangan dengan lemparan keras
-B. melempar tanpa melihat arah
-C. menunggu pasangan siap dan memperhatikan
-D. mengirim bola saat pasangan membelakangi
+Guru menyiapkan guliran bola busa dan kiriman bola kain yang melayang rendah pada jalur terpisah. Tujuan keduanya adalah menerima benda sesuai arahan. Apa persamaan yang perlu diperhatikan penerima?
 
-**Kunci: C.** Benda hanya dikirim setelah penerima siap dan melihat kegiatan.
+- **A.** keduanya harus berarti bola melayang sepanjang jalur
+- **B.** kedua jenis benda pasti bergerak dengan lintasan sama
+- **C.** mengikuti kedatangan benda dan bersiap menerima sesuai contoh
+- **D.** penerima cukup memperhatikan keranjang tanpa melihat benda
 
-## 53. Sedang
+**Kunci: C.** Walaupun lintasannya berbeda, penerima tetap perlu mengetahui kedatangan benda dan mengikuti contoh guru.
 
-Guru meminta semua kelompok menunggu tanda mulai. Apa yang perlu dipastikan sebelum bola dikirim?
+## 53. Sedang — ID 68106
 
-A. menunggu pasangan siap dan memperhatikan
-B. mengirim bola saat pasangan membelakangi
-C. mengejutkan pasangan dengan lemparan keras
-D. melempar tanpa melihat arah
+Tio bertugas mencatat hasil kiriman bola menuju keranjang. Guru menunjukkan titik pengamatan di luar jalur yang memungkinkan keranjang terlihat. Dari mana Tio sebaiknya mengamati?
 
-**Kunci: A.** Benda hanya dikirim setelah penerima siap dan melihat kegiatan.
+- **A.** titik pengamatan yang ditentukan
+- **B.** tengah jalur bola
+- **C.** tepat di depan sasaran
+- **D.** tempat yang menghalangi pengirim
 
-## 54. Sedang
+**Kunci: A.** Pengamat perlu melihat hasil tanpa menggunakan ruang kiriman yang aktif.
 
-Teman memberi tanda belum siap. Bagaimana menghargai kesiapan penerima sebelum mengoper?
+## 54. Sedang — ID 68108
 
-A. menunggu pasangan siap dan memperhatikan
-B. mengirim bola saat pasangan membelakangi
-C. mengejutkan pasangan dengan lemparan keras
-D. melempar tanpa melihat arah
+Guru menetapkan keranjang tetap di posisi semula. Dika mengirim bola kain dan bola masuk. Apa yang berpindah dari posisi awal?
 
-**Kunci: A.** Benda hanya dikirim setelah penerima siap dan melihat kegiatan.
+- **A.** bola, bukan keranjang
+- **B.** keranjang saja
+- **C.** kedua benda harus berpindah
+- **D.** tidak ada benda yang bergerak
 
-## 55. Sedang
+**Kunci: A.** Bola yang dikirim berpindah menuju keranjang yang tetap menjadi sasaran.
 
-Pasangan sedang mengambil posisi dan belum menghadap bola. Apa yang perlu dipastikan sebelum bola dikirim?
+## 55. Sedang — ID 68110
 
-A. mengejutkan pasangan dengan lemparan keras
-B. melempar tanpa melihat arah
-C. menunggu pasangan siap dan memperhatikan
-D. mengirim bola saat pasangan membelakangi
+Sebelum latihan, Nia merasa nyaman. Setelah menerima bola pertama, tangannya terasa sakit. Apa keputusan yang sesuai?
 
-**Kunci: C.** Benda hanya dikirim setelah penerima siap dan melihat kegiatan.
+- **A.** tambah jumlah kiriman tanpa memeriksa keluhan
+- **B.** pakai bola lain tanpa membicarakan rasa sakit
+- **C.** berhenti dan beri tahu guru sebelum mencoba lagi
+- **D.** anggap keberhasilan awal menjamin tangannya nyaman
 
-## 56. Sedang
+**Kunci: C.** Kenyamanan dapat berubah. Keluhan perlu diketahui guru dan latihan tidak dipaksakan.
 
-Penerima baru saja menoleh menjauh. Bagaimana menghargai kesiapan penerima sebelum mengoper?
+## 56. Sedang — ID 68112
 
-A. menunggu pasangan siap dan memperhatikan
-B. mengirim bola saat pasangan membelakangi
-C. mengejutkan pasangan dengan lemparan keras
-D. melempar tanpa melihat arah
+Kartu tugas pertama meminta menggulirkan bola busa, kartu kedua meminta mengirim bola kain ke keranjang. Raka menyelesaikan kartu pertama. Alat untuk bagian berikutnya ialah ...
 
-**Kunci: A.** Benda hanya dikirim setelah penerima siap dan melihat kegiatan.
+- **A.** bola kain sesuai kartu kedua
+- **B.** bola busa untuk guliran pertama lagi
+- **C.** keranjang sebagai benda yang dikirim
+- **D.** alat lain yang belum ditentukan
 
-## 57. Sedang
+**Kunci: A.** Setiap bagian tugas memakai benda yang disebut. Bagian kedua menggunakan bola kain.
 
-Teman memberi isyarat siap dari jarak dekat. Apa yang perlu dipastikan sebelum bola dikirim?
+## 57. Sedang — ID 68114
 
-A. menunggu pasangan siap dan memperhatikan
-B. mengirim bola saat pasangan membelakangi
-C. mengejutkan pasangan dengan lemparan keras
-D. melempar tanpa melihat arah
+Awalnya guru menyiapkan lempar bola kain ke keranjang. Setelah melihat kesiapan kelompok, guru mengganti kegiatan menjadi gulir menuju garis. Apa bentuk gerak yang tetap dipelajari?
 
-**Kunci: A.** Benda hanya dikirim setelah penerima siap dan melihat kegiatan.
+- **A.** mengendalikan benda menuju tujuan melalui cara yang berbeda
+- **B.** berlari tanpa memakai benda
+- **C.** menjaga posisi kepala saja
+- **D.** menutup mata sambil mengikuti garis
 
-## 58. Sedang
+**Kunci: A.** Kedua kegiatan melatih pengendalian benda. Cara kirim dan bentuk sasaran berbeda.
 
-Anak ingin memulai giliran mengoper. Bagaimana menghargai kesiapan penerima sebelum mengoper?
+## 58. Sedang — ID 68116
 
-A. mengejutkan pasangan dengan lemparan keras
-B. melempar tanpa melihat arah
-C. menunggu pasangan siap dan memperhatikan
-D. mengirim bola saat pasangan membelakangi
+Guru memberi tanda mulai pengiriman bola, lalu menetapkan tanda lain untuk mengambil bola dari area sasaran. Sari sudah mengirim, tetapi tanda mengambil belum muncul. Apa tindakan yang sesuai?
 
-**Kunci: C.** Benda hanya dikirim setelah penerima siap dan melihat kegiatan.
+- **A.** menganggap tanda mulai juga izin mengambil kapan saja
+- **B.** memulai kiriman kedua ke area yang sama
+- **C.** menunggu tanda pengambilan
+- **D.** memanggil teman agar masuk ke sasaran tanpa arahan
 
-## 59. Sedang
+**Kunci: C.** Dua tanda tersebut memiliki fungsi berbeda. Izin mengirim tidak otomatis berlaku untuk mengambil.
 
-Anak melihat temannya belum mengangkat tangan. Apa yang perlu dipastikan sebelum bola dikirim?
+## 59. Sedang — ID 68118
 
-A. mengejutkan pasangan dengan lemparan keras
-B. melempar tanpa melihat arah
-C. menunggu pasangan siap dan memperhatikan
-D. mengirim bola saat pasangan membelakangi
+Pasangan Dodi berhasil menggulirkan bola ke penanda, tetapi penerima belum siap ketika bola dikirim. Guru ingin memperbaiki kerja sama. Masukan mana sesuai?
 
-**Kunci: C.** Benda hanya dikirim setelah penerima siap dan melihat kegiatan.
+- **A.** ganti arah sasaran yang telah tepat
+- **B.** kirim lebih dahulu baru tanyakan kesiapan
+- **C.** pertahankan arah sasaran dan gunakan tanda kesiapan sebelum setiap kiriman
+- **D.** hapus komunikasi karena bola sampai penanda
 
-## 60. Sedang
+**Kunci: C.** Keberhasilan arah berbeda dari kesiapan pasangan. Tanda siap membantu koordinasi tanpa mengubah tujuan yang telah dipenuhi.
 
-Bola berada di tangan tetapi pendamping belum memberi aba-aba. Bagaimana menghargai kesiapan penerima sebelum mengoper?
+## 60. Sedang — ID 68120
 
-A. mengejutkan pasangan dengan lemparan keras
-B. melempar tanpa melihat arah
-C. menunggu pasangan siap dan memperhatikan
-D. mengirim bola saat pasangan membelakangi
+Guru meminta bola bergulir di lantai sampai sasaran. Pada percobaan berikut, bola melayang dan akhirnya tiba di sasaran. Apakah seluruh petunjuk telah terpenuhi?
 
-**Kunci: C.** Benda hanya dikirim setelah penerima siap dan melihat kegiatan.
+- **A.** ya, karena tempat akhir selalu satu-satunya syarat
+- **B.** belum; bola tidak mungkin bergerak melalui udara
+- **C.** belum; tujuan tempat tercapai tetapi bentuk gerak tidak sesuai
+- **D.** ya, karena semua kiriman disebut guliran
 
-## 61. Sulit
+**Kunci: C.** Kegiatan menetapkan bentuk gerak dan tempat tujuan. Sampai sasaran tidak menggantikan syarat bola bergulir.
 
-Operan baru boleh dilakukan jika jalur kosong dan penerima sudah siap. Jalur kosong, tetapi penerima masih membelakangi pengirim. Apa yang masih perlu dipastikan?
+## 61. Sulit — ID 68122
 
-A. penerima menghadap dan menyatakan siap
-B. operan dilakukan lebih kuat agar penerima mendengar
-C. bola dilempar segera karena jalur sudah kosong
-D. jarak ditambah sebelum penerima menoleh
+Tugas pasangan terdiri atas bola bergulir melewati garis biru lalu diterima dalam pegangan. Bola Dodi melewati garis, tetapi pasangannya belum dapat menguasai bola. Bola Rina berhenti sebelum garis dan kemudian diambil setelah izin guru. Apa catatan yang tepat?
 
-**Kunci: A.** Dua syarat harus terpenuhi bersama. Jalur kosong belum cukup ketika penerima belum siap menerima kiriman.
+- **A.** Dodi memenuhi syarat melewati garis tetapi belum memenuhi penerimaan; Rina belum memenuhi syarat melewati garis
+- **B.** keduanya memenuhi semua sasaran karena bola telah diambil
+- **C.** Dodi tidak pernah mengirim; Rina telah memenuhi kedua syarat
+- **D.** keduanya pasti tidak melakukan gerak manipulatif
 
-## 62. Sulit
+**Kunci: A.** Catatan Dodi menunjukkan bola melewati garis, tetapi belum diterima dengan kendali. Pengambilan bola setelah berhenti sebelum garis tidak membuktikan tugas Rina selesai.
 
-Ada tiga bola lunak. Dua sudah dipakai pasangan lain dan belum dikembalikan. Nia memerlukan satu bola untuk pasangannya. Berapa bola yang belum dipakai?
+## 62. Sulit — ID 68124
 
-A. empat
-B. satu
-C. dua
-D. tiga
+Tiga murid mempunyai urutan peran: pengirim, penerima, pengamat. Rina menjadi pengirim pada ronde pertama, penerima pada kedua, dan pengamat pada ketiga. Dodi menjadi penerima pada pertama dan pengamat pada kedua. Setiap ronde satu anak mendapat satu peran berbeda. Apa peran Dodi pada ketiga jika masing-masing mendapat semua peran?
 
-**Kunci: B.** Dari tiga bola, dua sedang digunakan. Sisa yang belum dipakai 3−2=1; bola yang sedang dioper belum tersedia untuk pasangan baru.
+- **A.** penerima
+- **B.** pengirim
+- **C.** pengamat
+- **D.** menunggu tanpa peran
 
-## 63. Sulit
+**Kunci: B.** Dodi sudah menjalani penerima dan pengamat. Peran yang tersisa adalah pengirim, sementara Rina menjadi pengamat.
 
-Rute bola dari A ke B terhalang tas. Rute A ke C kosong, tetapi C belum siap. Guru belum memberi izin memindah tas. Apa rencana yang memenuhi aturan siap dan jalur kosong?
+## 63. Sulit — ID 68126
 
-A. menunggu C siap, lalu mengoper ke C sesuai arahan
-B. langsung mengoper ke B melewati tas
-C. langsung mengoper ke C saat belum siap
-D. mendorong tas dengan bola
+Jalur pertama dari A menuju B berakhir pada sebuah garis. Jalur kembali dari B menuju A berakhir di tempat pengirim awal. Guru mencatat bola melewati garis B, tetapi belum ada catatan kiriman balik. Apa yang diketahui?
 
-**Kunci: A.** Menunggu C siap melengkapi satu syarat yang kurang pada jalur kosong. Jalur B masih terhalang dan tidak boleh dipaksakan.
+- **A.** pengiriman pertama mencapai B; pengembalian ke A belum diketahui
+- **B.** bola pasti sudah sampai di tangan A
+- **C.** bola belum pernah sampai B
+- **D.** pengiriman kedua pasti gagal
 
-## 64. Sulit
+**Kunci: A.** Sampai di B tercatat. Tidak ada informasi tentang kiriman balik sehingga keberhasilannya belum diketahui.
 
-Giliran pengirim ialah Rani, Dodi, lalu Sita. Sesudah Sita, urutan kembali dari awal. Rani dan Dodi sudah mengirim satu kali. Pengirim berikutnya ialah ...
+## 64. Sulit — ID 68128
 
-A. ketiganya sekaligus
-B. Dodi
-C. Sita
-D. Rani
+Dua kelompok akan memakai satu keranjang. A perlu mencoba bola kain, B perlu mencoba setelahnya. Aturan: setelah satu kelompok selesai, guru memeriksa jalur sebelum kelompok berikut. Mana susunan kegiatan yang sesuai?
 
-**Kunci: C.** Dua giliran awal telah selesai. Giliran ketiga masih milik Sita; urutan baru kembali ke Rani setelah Sita selesai.
+- **A.** A dan B mengirim bersamaan, baru guru memeriksa
+- **B.** B mengirim saat A masih mengambil bola, kemudian A selesai
+- **C.** A mengirim, kegiatan A selesai, guru memeriksa, B mendapat giliran
+- **D.** guru memeriksa setelah B mengirim tanpa menunggu A
 
-## 65. Sulit
+**Kunci: C.** Sasaran hanya dipakai satu kelompok dalam satu giliran. Pemeriksaan dilakukan sebelum kelompok berikut menggunakannya.
 
-Kartu kegiatan berbunyi siap, kirim pelan, tunggu bola berhenti. Bima sudah siap dan mengirim. Langkah yang belum selesai ialah ...
+## 65. Sulit — ID 68130
 
-A. menunggu bola berhenti
-B. mengirim bola kedua segera
-C. mengganti giliran teman
-D. mendahului bola ke lintasan
+Catatan ronde pertama: A menggulirkan, B menerima. Ronde kedua: B diminta mengirim bola kain ke keranjang sesuai aba-aba, A mengamati. Bagaimana perubahan kegiatan B?
 
-**Kunci: A.** Kartu terakhir masih harus diikuti sesudah pengiriman. Bola kedua belum boleh dikirim hanya karena pengiriman pertama selesai.
+- **A.** dari menerima bola menjadi mengirim benda ke sasaran
+- **B.** dari menggulirkan menjadi mengamati
+- **C.** dari mengamati menjadi menerima
+- **D.** B tetap menerima dalam kedua ronde
 
-## 66. Sulit
+**Kunci: A.** B semula menjadi penerima. Pada ronde kedua ia melakukan gerak pengiriman menuju keranjang.
 
-Pasangan memakai satu bola. A mengirim ke B, B mengembalikan ke A. Jika satu pasangan kirim–kembali selesai dua kali, berapa kali bola dikirim?
+## 66. Sulit — ID 68132
 
-A. tiga
-B. dua
-C. empat
-D. enam
+Satu bagian tugas meminta bola busa mencapai garis merah. Bagian berikutnya meminta bola kain masuk keranjang biru. Lala menggulirkan bola busa melewati garis merah, lalu mengirim bola kain yang berhenti di luar keranjang. Apa hasilnya?
 
-**Kunci: C.** Satu pasangan kirim–kembali berisi dua pengiriman. Dua pasangan lengkap berarti 2+2=4, termasuk pengembalian dari B.
+- **A.** bagian pertama belum, bagian kedua berhasil
+- **B.** kedua bagian berhasil karena bola bergerak
+- **C.** bagian pertama berhasil, bagian kedua belum
+- **D.** kedua bagian gagal karena bentuk sasarannya berbeda
 
-## 67. Sulit
+**Kunci: C.** Tiap bagian memiliki kriterianya sendiri. Bola busa memenuhi sasaran garis, tetapi bola kain tidak masuk keranjang.
 
-Lina sudah mengirim tiga dari lima operan yang diminta guru. Semua operan dihitung sekali, termasuk yang tidak masuk sasaran. Berapa operan lagi untuk mencapai lima?
+## 67. Sulit — ID 68134
 
-A. tiga
-B. dua
-C. delapan
-D. lima
+Tugas gulir meminta bola tetap pada jalur bercat sampai melewati garis tujuan. Pengamat A melihat bola masuk jalur pada awal dan melewati garis tujuan pada akhir. Pengamat B melihat seluruh guliran dan mencatat bola sempat keluar jalur. Catatan mana lebih lengkap untuk tujuan itu?
 
-**Kunci: B.** Target lima dikurangi tiga pengiriman yang telah dilakukan menyisakan dua. Soal menghitung percobaan, bukan hanya keberhasilan mengenai sasaran.
+- **A.** catatan A karena lokasi awal dan akhir membuktikan seluruh lintasan
+- **B.** catatan B karena memeriksa jalur selama berlangsungnya gerak
+- **C.** keduanya cukup untuk menyatakan tidak pernah keluar jalur
+- **D.** catatan A karena pengamat B melihat terlalu banyak
 
-## 68. Sulit
+**Kunci: B.** Syarat jalur berlaku selama guliran. Pengamatan awal dan akhir tidak menunjukkan setiap bagian lintasan, sedangkan B melihat seluruhnya.
 
-Bola perlu diterima di depan tubuh dengan ruang cukup. Penerima berdiri terlalu dekat tembok. Apa perbaikan yang paling langsung mengenai masalah itu?
+## 68. Sulit — ID 68136
 
-A. mengirim lebih cepat ke posisi yang sama
-B. meminta guru menyesuaikan posisi agar ruang menerima cukup
-C. memilih bola berbeda tanpa memeriksa ruang
-D. menyuruh penerima menutup mata
+Guru ingin mengetahui apakah seorang murid lebih nyaman menerima bola busa melalui guliran atau kiriman ringan yang telah dicontohkan. Mana pengamatan yang paling sesuai?
 
-**Kunci: B.** Masalahnya ruang gerak penerima. Mengubah kecepatan atau warna bola tidak menyediakan ruang yang kurang di dekat tembok.
+- **A.** bandingkan lari dua murid berbeda tanpa bola
+- **B.** gunakan alat yang sesuai, peserta yang sama dan kedua bentuk kiriman yang disetujui; catat hasil penerimaan dan kenyamanan
+- **C.** ubah alat dan penerima tanpa mencatat kenyamanan
+- **D.** amati satu bentuk saja lalu simpulkan hasil keduanya pasti sama
 
-## 69. Sulit
+**Kunci: B.** Pengamatan perlu mencakup kedua bentuk kiriman serta hal yang ingin diketahui, yaitu penerimaan dan kenyamanan peserta.
 
-Dua aturan berlaku: hanya bola lunak dan satu bola bergerak di jalur. Ada satu bola lunak yang sedang melintas serta satu bola lunak di tangan. Kapan bola di tangan boleh dikirim?
+## 69. Sulit — ID 68138
 
-A. sebelum penerima mengetahui kiriman kedua
-B. setelah jalur selesai dipakai dan penerima siap
-C. sekarang karena kedua bola sama-sama lunak
-D. saat bola pertama tepat di tengah jalur
+Pada ronde pertama, bola gulir mencapai garis tetapi penerima mengatakan belum siap. Pada ronde kedua, pasangan memakai tanda siap dan bola kembali mencapai garis serta diterima dengan kendali. Apa yang didukung hasil itu?
 
-**Kunci: B.** Bola lunak memenuhi syarat bahan, tetapi batas satu bola bergerak tetap berlaku. Pengiriman kedua perlu menunggu kesiapan jalur dan penerima.
+- **A.** setiap penerima pasti selalu menangkap semua bola setelah satu ronde
+- **B.** tanda siap membantu koordinasi pada ronde kedua sambil mempertahankan arah tujuan
+- **C.** tanda siap tidak ada kaitannya dengan kegiatan
+- **D.** ronde pertama pasti tidak mengandung pengiriman
 
-## 70. Sulit
+**Kunci: B.** Pengamatan kedua menunjukkan arah tercapai dan penerimaan berhasil setelah koordinasi. Itu mendukung cara tersebut pada kegiatan ini, bukan jaminan untuk semua keadaan.
 
-Sebuah percobaan memakai sasaran dekat. Sesudah guru menambah jarak, bola yang sama tidak mencapai sasaran. Perubahan yang diketahui dari cerita ialah ...
+## 70. Sulit — ID 68140
 
-A. penerima pasti tidak ingin bermain
-B. bola pasti menjadi lebih berat
-C. semua operan jauh tidak mungkin berhasil
-D. jarak sasaran bertambah
+Empat anak membentuk dua pasangan untuk satu kegiatan bola gulir. Hanya satu bola busa yang telah dinyatakan siap. Kedua pasangan harus mendapat satu giliran memakai bola. Apa rancangan yang sesuai?
 
-**Kunci: D.** Cerita hanya memastikan perubahan jarak. Berat bola, keinginan penerima dan keberhasilan semua orang tidak diberikan.
+- **A.** kedua pasangan memakai bola bersamaan pada dua jalur tanpa alat tambahan
+- **B.** pasangan yang mulai dahulu mendapat semua giliran
+- **C.** pasangan kedua mengambil bola ketika masih bergerak
+- **D.** pasangan pertama memakai bola, kembalikan sesuai arahan, lalu pasangan kedua
 
-## 71. Sulit
+**Kunci: D.** Satu bola hanya dapat digunakan untuk satu giliran pada waktu tertentu. Penggunaan bergiliran memungkinkan kedua pasangan berpartisipasi.
 
-Empat anak akan berpasangan, setiap pasangan dua anak. Semua anak mendapat pasangan dan tidak ada yang masuk dua pasangan. Jumlah pasangan ialah ...
+## 71. Sulit — ID 68142
 
-A. satu
-B. dua
-C. tiga
-D. empat
+Rina berjalan ke tanda awal, lalu mengirim bola kain tanpa melangkah. Dodi menerima bola sesuai contoh sambil tetap di tempatnya. Bagian yang melatih gerak lokomotor dan bagian yang melatih manipulatif adalah ...
 
-**Kunci: B.** Empat anak dapat dibagi menjadi dua kelompok berisi dua. Menghitung setiap anak sebagai satu pasangan akan menggandakan jumlah.
+- **A.** lokomotor pada semua gerak; tidak ada manipulatif
+- **B.** lokomotor pada jalan Rina; manipulatif pada pengiriman Rina dan penerimaan Dodi
+- **C.** lokomotor hanya saat bola bergerak; manipulatif saat Rina berjalan
+- **D.** manipulatif pada jalan saja; lokomotor saat Dodi memegang bola
 
-## 72. Sulit
+**Kunci: B.** Berjalan memindahkan letak tubuh, sedangkan pengiriman dan penerimaan melibatkan pengendalian benda.
 
-Urutan latihan ialah menggelindingkan lalu mengoper pelan. Guru meminta urutan itu diulang dua kali. Gerak ketiga ialah ...
+## 72. Sulit — ID 68144
 
-A. menggelindingkan
-B. mengoper pelan
-C. berlari mengambil bola
-D. menukar sasaran
+Pasangan P: bola dikirim setelah tanda siap, melewati garis, tetapi terhenti sebelum sampai penerima. Pasangan Q: bola dikirim setelah tanda siap, melewati garis, dan diterima dalam pegangan. Tugas meminta ketiga hal tersebut. Apa perbedaan hasil?
 
-**Kunci: A.** Urutan lengkapnya gelinding–oper–gelinding–oper. Gerak ketiga merupakan awal pengulangan kedua, yaitu menggelindingkan.
+- **A.** Q memenuhi semua syarat; P belum mencapai penerima
+- **B.** P dan Q sama-sama memenuhi semua karena bola melewati garis
+- **C.** P lebih tepat karena tidak ada penerimaan
+- **D.** keduanya gagal karena tidak memasukkan bola ke keranjang
 
-## 73. Sulit
+**Kunci: A.** P telah mematuhi tanda dan mencapai garis, tetapi bola belum sampai penerima. Q memenuhi tanda, garis, dan penerimaan.
 
-Beni mendapat dua kesempatan, Rara juga dua. Beni sudah memakai dua dan Rara baru satu. Jika setiap anak memakai tepat jatahnya, kesempatan berikut milik ...
+## 73. Sulit — ID 68146
 
-A. Beni
-B. anak yang paling keras melempar
-C. Rara
-D. keduanya pasti bersamaan
+Dalam permainan tiga anak, A mengirim kepada B, B kepada C, dan C kembali kepada A setelah tanda tiap giliran. Mulai dari A memegang bola. Dua kiriman pertama telah diterima. Siapa pemegang bola dan siapa berikutnya menjadi penerima?
 
-**Kunci: C.** Jatah Beni sudah habis, sedangkan Rara masih punya satu. Kekuatan lemparan tidak mengubah pembagian yang disepakati.
+- **A.** B memegang bola, C menjadi penerima
+- **B.** A memegang bola, B menjadi penerima
+- **C.** C memegang bola, A menjadi penerima
+- **D.** C memegang bola, B menjadi penerima
 
-## 74. Sulit
+**Kunci: C.** Setelah A ke B dan B ke C, bola berada pada C. Sesuai urutan, C mengirim balik kepada A.
 
-Pengirim hendak mencoba lagi setelah bola meleset. Penerima masih mengambil bola pertama bersama guru. Apa yang perlu dilakukan pengirim?
+## 74. Sulit — ID 68148
 
-A. menunggu penerima kembali siap
-B. berlari menyusul lewat jalur bola lain
-C. menganggap bola meleset tidak perlu dihitung
-D. segera mengirim bola lain ke arah penerima
+Guru meminta dua murid menggulirkan bola melalui jalur lurus sampai melewati garis. Bola P dan Q sama-sama berada pada jalur dan melintasi garis, tetapi bola Q mencapai garis lebih dahulu. Apa kesimpulan yang tepat?
 
-**Kunci: A.** Percobaan berikut membutuhkan penerima siap. Mengambil bola pertama belum berarti siap menghadapi kiriman baru.
+- **A.** keduanya memenuhi tugas; kecepatan bukan syarat yang disebut
+- **B.** hanya Q memenuhi karena lebih cepat
+- **C.** hanya P memenuhi karena lebih lambat
+- **D.** tidak satu pun karena bola tidak melayang
 
-## 75. Sulit
+**Kunci: A.** Kriteria adalah jalur dan garis tujuan. Tidak ada syarat bahwa bola harus mencapai garis paling cepat.
 
-Dalam satu ronde, hanya boleh mengirim sesudah teman mengucap siap. Teman sudah siap tubuhnya tetapi belum mengucap tanda. Tindakan yang mengikuti aturan ialah ...
+## 75. Sulit — ID 68150
 
-A. menanyakan kesiapan dan menunggu tandanya
-B. mengoper saat teman sedang berbicara kepada guru
-C. mengganti tanda sepihak dengan tepuk
-D. mengirim karena tubuh tampak siap
+Satu putaran latihan terdiri dari kiriman gulir, penerimaan, lalu pengembalian oleh pasangan sesuai arahan. Catatan menunjukkan ronde pertama lengkap; ronde kedua baru berisi kiriman dan penerimaan. Bagian mana yang belum tercatat pada ronde kedua?
 
-**Kunci: A.** Aturan memakai tanda yang disepakati. Dugaan pengirim tentang kesiapan tidak menggantikan tanda tersebut.
+- **A.** pengembalian dari pasangan
+- **B.** kiriman pertama pada ronde pertama
+- **C.** penerimaan ronde pertama
+- **D.** seluruh ronde kedua perlu dianggap tidak pernah dilakukan
 
-## 76. Sulit
+**Kunci: A.** Ronde kedua telah sampai pada penerimaan. Pengembalian merupakan tahap terakhir yang belum tercatat.
 
-Tiga wadah diberi tulisan: P bola keras, Q bola lunak tetapi rusak, R bola lunak utuh. Guru meminta bola lunak yang utuh. Pilihan yang memenuhi keduanya ialah ...
+## 76. Sulit — ID 68152
 
-A. P dan Q
-B. R
-C. Q
-D. P
+Dalam kegiatan hari ini, Mira berhasil menerima bola gulir tetapi belum mencoba bola kain. Edo berhasil mengirim bola kain ke keranjang tetapi belum mencoba guliran. Kesimpulan mana didukung catatan?
 
-**Kunci: B.** R memenuhi dua ciri sekaligus. P tidak lunak dan Q tidak utuh, walaupun masing-masing mungkin memenuhi satu ciri.
+- **A.** Mira pasti tidak mampu menggunakan bola kain
+- **B.** masing-masing berhasil pada gerak yang diamati; kemampuan pada gerak lain belum diketahui
+- **C.** Edo pasti tidak mampu menggulirkan bola
+- **D.** Mira dan Edo harus mempunyai kemampuan sama pada semua gerak
 
-## 77. Sulit
+**Kunci: B.** Catatan terbatas pada percobaan yang sudah dilakukan, sehingga gerak yang belum dicoba tidak boleh diasumsikan gagal atau berhasil.
 
-Pasangan berhasil dengan operan ringan dari dekat. Mereka akan mencoba dari tempat lebih jauh. Siapa yang membantu menentukan penyesuaian agar tetap nyaman dan aman?
+## 77. Sulit — ID 68154
 
-A. penonton dengan meminta lemparan terkuat
-B. anak yang sedang memakai jalur sebelah
-C. pengirim sendiri tanpa memberi tahu penerima
-D. guru bersama pasangan
+Pada contoh A, bola bergerak menyusuri lantai lalu diterima. Pada contoh B, bola kain bergerak melalui udara lalu diterima. Apa persamaan dan perbedaannya?
 
-**Kunci: D.** Perubahan jarak memengaruhi dua pihak dan ruang latihan. Guru membantu menyesuaikannya, bukan meminta tenaga paling kuat tanpa pemeriksaan.
+- **A.** hanya A mengendalikan benda karena menyentuh lantai
+- **B.** hanya B membutuhkan penerima
+- **C.** keduanya merupakan gerak lokomotor tubuh
+- **D.** keduanya mengendalikan benda; lintasan kiriman berbeda
 
-## 78. Sulit
+**Kunci: D.** Pengiriman dan penerimaan sama-sama melibatkan kontrol benda, tetapi bola gulir dan bola yang melayang mempunyai lintasan berbeda.
 
-Bola A sedang bergulir di jalur kiri. Jalur kanan dinyatakan aman, kosong dan boleh dipakai guru. Penerima kanan sudah siap. Pilihan yang memenuhi petunjuk dua jalur terpisah ialah ...
+## 78. Sulit — ID 68156
 
-A. menambahkan bola ke jalur kiri
-B. memindahkan penerima kanan ke tengah jalur kiri
-C. menggunakan jalur kanan sesuai arahan
-D. mengejar bola A tanpa memberi tahu
+Guru menilai giliran gulir: Rani mencapai sasaran tetapi mengirim sebelum tanda siap; Bayu menunggu tanda siap tetapi bola keluar jalur. Apa masukan yang sesuai?
 
-**Kunci: C.** Jalur kanan telah memenuhi izin, ruang dan kesiapan. Kesibukan jalur kiri tidak membuat jalur kanan otomatis dilarang atau boleh dipakai tanpa syarat.
+- **A.** Rani memperbaiki jalur yang sudah tepat; Bayu mengabaikan tanda siap
+- **B.** keduanya hanya perlu mempercepat kegiatan
+- **C.** Rani memperbaiki waktu sesuai tanda; Bayu memperbaiki kesesuaian jalur bersama guru
+- **D.** keduanya sudah memenuhi kedua kriteria
 
-## 79. Sulit
+**Kunci: C.** Rani belum mengikuti waktu yang ditetapkan. Bayu sudah menghormati kesiapan, tetapi perlu arahan untuk mengikuti jalur.
 
-Tiga anak berurutan menjadi pengirim, penerima, dan pengamat. Setelah satu putaran mereka bergeser satu peran. Anak yang semula penerima kini menjadi pengamat. Berapa peran yang ia jalani setelah dua putaran itu?
+## 79. Sulit — ID 68158
 
-A. dua peran berbeda
-B. tiga peran berbeda
-C. empat peran berbeda
-D. satu peran saja
+Bola busa dan tempat latihan telah diperiksa. Penerima sudah memberi tanda siap. Sebelum mengirim, pengirim mengeluhkan rasa sakit pada tangan. Apa keputusan yang sesuai?
 
-**Kunci: A.** Ia telah menjadi penerima pada putaran pertama dan pengamat pada putaran kedua. Belum ada keterangan ia menjadi pengirim.
+- **A.** alat dan tempat siap, tetapi tunda giliran dan beri tahu guru tentang kondisi pengirim
+- **B.** semua siap karena penerima sudah memberi tanda
+- **C.** pengirim harus mencoba dahulu untuk melihat apakah rasa sakit bertambah
+- **D.** bola harus dianggap rusak hanya karena pengirim sakit
 
-## 80. Sulit
+**Kunci: A.** Alat, ruang dan penerima siap bukan bukti bahwa pengirim nyaman. Keluhan perlu ditanggapi sebelum latihan.
 
-Guru menaruh tiga penanda berurutan dekat, tengah, jauh. Pasangan harus berhasil dengan nyaman di dekat sebelum mencoba tengah; jauh sesudah tengah. Mereka baru berhasil di dekat. Tahap berikut menurut urutan ialah ...
+## 80. Sulit — ID 68160
 
-A. melewati tengah tanpa pemeriksaan
-B. mengulang jauh lalu dekat
-C. mencoba tengah dengan arahan guru
-D. langsung memilih jauh
+Catatan P menunjukkan bola sampai pada tanda penerima. Catatan Q menunjukkan bola sampai pada tanda dan benar-benar berada dalam pegangan penerima. Jika tujuan tugas adalah mengirim dan menerima dengan kendali, catatan mana lebih lengkap?
 
-**Kunci: C.** Rencana memberi tahapan dekat–tengah–jauh. Keberhasilan dekat membuka tahap tengah, bukan menghapus tahap itu.
+- **A.** P karena mencapai tanda selalu berarti bola dikuasai
+- **B.** keduanya pasti sama lengkap
+- **C.** Q karena mencakup sampai tujuan dan hasil penerimaan
+- **D.** P karena pegangan penerima bukan bagian tugas
 
-## 81. Sulit
+**Kunci: C.** Catatan Q membuktikan dua bagian tugas. Pada P belum diketahui apakah penerima berhasil mengendalikan bola.
 
+## 81. Sulit — ID 68162
 
 
-![Ilustrasi soal](gambar/03-ilustrasi-ditinjau.png)
 
+![Kartu pengalaman](gambar/03-ilustrasi-ditinjau.png)
 
- Pengirim dan sasaran sudah siap seperti pada gambar. Seorang anak ingin menunggu giliran. Agar jalur bola tetap kosong, ia perlu berada ...
 
-A. di antara pengirim dan sasaran
-B. tepat di depan sasaran
-C. di tengah lintasan untuk cepat mendapat giliran
-D. di tempat menunggu di luar jalur
+Pengirim sedang mendapat giliran, dan Tia belum dipanggil. Menurut gambar, ke mana bola harus bergerak dan di mana Tia berada selama giliran ini?
 
-**Kunci: D.** Tempat menunggu berada di luar jalur yang dipakai bola. Menunggu giliran tidak memberi izin menghalangi pengirim atau sasaran.
+- **A.** ke ruang menunggu hijau; Tia di lingkaran sasaran
+- **B.** menuju pengirim; Tia di tengah jalur biru
+- **C.** ke arah yang berlawanan dengan panah; Tia di sisi pengirim dalam jalur
+- **D.** ke sasaran mengikuti panah pada jalur biru; Tia di ruang menunggu hijau
 
-## 82. Sulit
+**Kunci: D.** Panah menghubungkan pengirim di kiri dengan sasaran di kanan dalam jalur bola. Ruang menunggu ditunjukkan dengan kotak hijau terpisah di atas jalur.
 
-Ada empat pengiriman: masuk sasaran, meleset, masuk sasaran, meleset. Guru mencatat jumlah percobaan dan jumlah yang masuk secara terpisah. Catatan yang tepat ialah ...
+## 82. Sulit — ID 68164
 
-A. 4 percobaan, 4 masuk
-B. 2 percobaan, 4 masuk
-C. 4 percobaan, 2 masuk
-D. 2 percobaan, 2 masuk
+Dalam catatan kegiatan, S berarti bola masih di tangan pengirim, G berarti bola bergulir, dan T berarti bola sudah diterima dalam pegangan. Setelah G dan T, pasangan akan bertukar peran. Urutan S–G–T selesai. Apa keadaan bola dan perubahan peran berikutnya?
 
-**Kunci: C.** Keempat pengiriman adalah percobaan. Hanya dua mencapai sasaran; meleset tetap dihitung sebagai percobaan.
+- **A.** bola masih bergulir, pengirim pertama tetap memiliki bola
+- **B.** bola di tangan pengirim pertama, tidak ada penerimaan
+- **C.** bola dipegang penerima, yang menjadi pengirim saat giliran berikut
+- **D.** bola pasti masuk sasaran keranjang, pengamat menjadi pemilik
 
-## 83. Sulit
+**Kunci: C.** T menyatakan bola telah diterima. Pertukaran peran membuat penerima sekarang menjadi pengirim pada giliran berikut yang diizinkan.
 
-Setiap anak perlu satu giliran sebelum ada yang mendapat giliran kedua. Ana dan Bayu sudah bermain, Cici belum. Giliran berikut seharusnya ...
+## 83. Sulit — ID 68166
 
-A. Bayu karena baru bermain
-B. Ana dan Bayu saja
-C. Ana karena paling dulu
-D. Cici
+Seorang murid mencoba dua bola busa yang telah diperiksa, pada bentuk kiriman dan sasaran sama. Dengan bola P ia beberapa kali belum dapat menerima benda dengan nyaman. Dengan bola Q, ia berhasil menerima dan menyatakan lebih nyaman. Apa simpulan yang sesuai?
 
-**Kunci: D.** Cici satu-satunya yang belum mendapat giliran pertama. Mengulang giliran Ana atau Bayu akan melanggar syarat tersebut.
+- **A.** Q pasti paling baik untuk semua peserta pada semua gerak
+- **B.** P pasti rusak karena murid belum nyaman
+- **C.** ukuran alat tidak mungkin berpengaruh pada kenyamanan
+- **D.** Q lebih sesuai untuk murid tersebut dalam percobaan yang diamati
 
-## 84. Sulit
+**Kunci: D.** Hasil menunjukkan pilihan yang lebih nyaman untuk murid tersebut pada latihan ini, bukan aturan yang berlaku bagi semua orang.
 
-Permainan dihentikan saat pendamping mengangkat kartu merah. Kartu itu muncul ketika pengirim baru bersiap. Apa yang sesuai?
+## 84. Sulit — ID 68168
 
-A. mengubah kartu merah menjadi tanda mulai
-B. tidak melanjutkan pengiriman dan mengikuti arahan berhenti
-C. tetap mengirim karena bola belum bergerak
-D. mengirim dua kali agar jatah selesai
+Tugasnya mengirim bola busa melalui jalur menuju pasangan yang siap. Guru mengizinkan P melakukan guliran sambil duduk stabil dan Q dari posisi lain yang sudah diperiksa. Keduanya mengirim setelah tanda siap dan bola mencapai pasangan melalui jalur. Apa hasilnya?
 
-**Kunci: B.** Tanda berhenti berlaku juga sebelum bola dikirim. Persiapan yang sudah dimulai tidak mewajibkan pengiriman dituntaskan.
+- **A.** hanya Q berhasil jika tidak duduk
+- **B.** keduanya memenuhi kriteria yang disepakati meskipun posisi tubuh berbeda
+- **C.** P tidak mengendalikan bola karena memakai posisi duduk
+- **D.** posisi tubuh harus sama agar arah bola dapat dinilai
 
-## 85. Sulit
+**Kunci: B.** Tujuan adalah pengiriman sesuai jalur dan kesiapan pasangan. Penyesuaian posisi yang disetujui tidak mengubah sasaran tersebut.
 
-Ruang sudah kosong, bola lunak utuh, tetapi anak merasa tangan sakit. Mengapa belum tepat memulai operan?
+## 85. Sulit — ID 68170
 
-A. kenyamanan tubuh belum terpenuhi meski alat dan ruang siap
-B. bola lunak selalu tidak boleh dipakai
-C. tangan sakit harus diabaikan jika guru hadir
-D. ruang kosong berarti semua anak pasti sakit
+A menjadi pengirim, B penerima, C pengamat di luar jalur. Giliran berikutnya C menjadi pengirim, A menjadi penerima, B mengamati. Berdasarkan tugas baru, siapa harus menempati titik pengamatan dan kapan kiriman dilakukan?
 
-**Kunci: A.** Kesiapan alat dan ruang tidak menghapus keluhan tubuh. Anak perlu memberi tahu guru dan tidak memaksakan operan.
+- **A.** B menempati titik pengamatan; C mengirim setelah jalur dan A dinyatakan siap
+- **B.** C mengamati; A mengirim sebelum B berada di luar jalur
+- **C.** B berada di tengah jalur; C mengirim saat A belum siap
+- **D.** A tetap mengirim; C berada di titik pengamatan
 
-## 86. Sulit
+**Kunci: A.** Peran berubah sesuai ronde. Pengamat tetap di luar jalur, dan pengirim baru menunggu kesiapan jalur serta penerima.
 
-Dua anak saling mengoper. A mengirim dua kali, B tiga kali. Berapa seluruh pengiriman bila setiap kiriman dihitung sekali?
+## 86. Sulit — ID 68172
 
-A. lima
-B. dua
-C. tiga
-D. enam
+Peta jalur menunjukkan A ke B untuk kiriman, B ke C untuk giliran berikutnya, dan C ke A untuk pengembalian terakhir. Kiriman A ke B berhasil; B mengirim kembali ke A alih-alih ke C. Apa bagian yang perlu diperbaiki?
 
-**Kunci: A.** Jumlah seluruh kiriman mencakup kedua pengirim: 2+3=5. Mengambil angka yang lebih besar saja akan melewatkan kiriman A.
+- **A.** tujuan kiriman kedua dari B seharusnya C
+- **B.** tujuan kiriman pertama seharusnya C
+- **C.** pengembalian terakhir harus dimulai B
+- **D.** semua sudah sesuai karena bola kembali ke A
 
-## 87. Sulit
+**Kunci: A.** Urutan yang ditetapkan mengharuskan bola dari B menuju C dahulu. Kembali ke A baru dilakukan dari C.
 
-Bola pertama berhenti di dalam area aman. Guru mengizinkan penerima mengambilnya setelah tanda. Penerima belum mendengar tanda itu. Apa yang masih ditunggu?
+## 87. Sulit — ID 68174
 
-A. pengirim meninggalkan area
-B. bola kedua dilempar dahulu
-C. tanda mengambil dari guru
-D. teman lain berlari ke sana
+Pada ronde awal, kelompok memakai bola P dan belum menyepakati tanda siap. Pada ronde berikut, guru mengganti bola dengan Q serta meminta tanda siap. Hasil penerimaan membaik. Apa yang belum dapat dipastikan?
 
-**Kunci: C.** Lokasi aman saja belum melengkapi izin saat mengambil. Guru telah menetapkan tanda yang perlu diikuti.
+- **A.** bahwa ada dua perubahan pada kegiatan
+- **B.** bahwa penerimaan membaik menurut catatan
+- **C.** apakah perubahan alat atau tanda siap sendiri memberi pengaruh lebih besar
+- **D.** bahwa kelompok telah mencoba dua ronde
 
-## 88. Sulit
+**Kunci: C.** Dua hal berbeda berubah sekaligus, sehingga hasil belum memisahkan pengaruh masing-masing.
 
-Sasaran merah dan biru berdampingan. Aturan meminta satu ke merah lalu satu ke biru. Anak sudah mengirim ke merah. Sasaran berikut ialah ...
+## 88. Sulit — ID 68176
 
-A. sasaran yang tidak ditetapkan
-B. merah lagi
-C. biru
-D. keduanya dalam satu kiriman
+Tiga kartu kegiatan bertuliskan: gulir bola busa ke garis, kirim bola kain ke keranjang, terima bola busa yang digulirkan dari pasangan. Dita mencatat benda yang disebut pada kartu pertama dan ketiga sama-sama bola busa. Apakah kedua kartu memiliki tugas gerak sama?
 
-**Kunci: C.** Satu kiriman ke merah sudah memenuhi bagian pertama. Bagian kedua yang belum dilakukan adalah kiriman ke biru.
+- **A.** ya; benda yang sama selalu berarti gerak sama
+- **B.** tidak; kartu pertama menerima dan ketiga mengirim
+- **C.** tidak; kartu pertama mengirim, kartu ketiga menerima
+- **D.** ya; keduanya mengirim bola kain ke keranjang
 
-## 89. Sulit
+**Kunci: C.** Jenis benda dapat sama meskipun peran dan bentuk gerak yang dilatih berbeda. Pertama mengirim, ketiga menerima.
 
-Kelompok ingin membandingkan operan dari jarak dekat dan agak jauh. Bola, sasaran dan cara operannya sebaiknya ...
+## 89. Sulit — ID 68178
 
-A. ditentukan sesudah hasil dipilih
-B. dibuat sama sejauh memungkinkan
-C. dibedakan tanpa dicatat
-D. diganti semuanya sekaligus
+Kartu pengamatan mencatat empat kiriman: sampai dan diterima, sampai tetapi belum dikuasai, berhenti sebelum tanda, sampai dan diterima. Tugas membedakan bola sampai tanda penerima dengan penerimaan berhasil. Berapa kiriman yang sampai dan yang berhasil diterima?
 
-**Kunci: B.** Jika yang ingin diperiksa adalah jarak, keadaan penting lain dipertahankan agar perbedaan tidak bercampur dengan pergantian bola atau sasaran.
+- **A.** empat sampai, tiga diterima berhasil
+- **B.** tiga sampai, dua diterima berhasil
+- **C.** dua sampai, tiga diterima berhasil
+- **D.** tiga sampai, tiga diterima berhasil
 
-## 90. Sulit
+**Kunci: B.** Kiriman pertama, kedua dan keempat sampai. Hanya pertama dan keempat diterima dengan kendali.
 
-Tanda A berarti tunggu, B berarti siap, C berarti kirim. Guru memperlihatkan A–B–A. Apakah sudah ada perintah kirim?
+## 90. Sulit — ID 68180
 
-A. sudah, karena A muncul dua kali
-B. sudah, karena ada tiga tanda
-C. sudah, karena B muncul
-D. belum, C tidak muncul
+Untuk sebuah giliran, guru meminta bola melaju menyusuri lantai, melewati tanda akhir, dan baru dikirim setelah aba-aba. Rini menggulirkan bola melewati tanda setelah aba-aba. Raka menggulirkan bola sebelum aba-aba dan melewati tanda. Dodi mengirim setelah aba-aba, tetapi bola melayang melewati tanda. Siapa memenuhi seluruh syarat?
 
-**Kunci: D.** Jumlah tanda bukan penentu izin kirim. Hanya C berarti kirim dan tanda itu belum ditunjukkan dalam rangkaian.
+- **A.** Raka dan Rini
+- **B.** Dodi dan Rini
+- **C.** Raka dan Dodi
+- **D.** Rini
 
-## 91. Sulit
+**Kunci: D.** Rini memenuhi bentuk gerak, sasaran dan waktu mulai. Raka kurang pada waktu, Dodi kurang pada bentuk guliran.
 
-Empat anak mempunyai satu bola per pasangan. Satu bola rusak dan disisihkan guru, satu bola lain utuh. Tanpa tambahan alat, berapa pasangan dapat memakai bola utuh pada saat yang sama?
+## 91. Sulit — ID 68182
 
-A. empat pasangan
-B. dua pasangan
-C. satu pasangan
-D. tiga pasangan
+Guru meminta pasangan menunjukkan kerja sama saat mengirim dan menerima bola. Catatan A hanya menyebut jumlah bola yang digunakan. Catatan B menyebut tanda siap, arah kiriman dan apakah bola dapat diterima dalam pegangan. Mana lebih sesuai tujuan?
 
-**Kunci: C.** Dua pasangan dapat dibentuk dari empat anak, tetapi bola utuh hanya satu. Jadi hanya satu pasangan dapat memakai bola utuh pada saat bersamaan.
+- **A.** A karena jumlah bola menunjukkan semua keberhasilan kerja sama
+- **B.** keduanya sama karena semua catatan pasti menilai peran
+- **C.** B karena mencatat koordinasi dan hasil kontrol benda
+- **D.** A karena tanda siap tidak berhubungan dengan kegiatan berpasangan
 
-## 92. Sulit
+**Kunci: C.** Kerja sama dapat diamati melalui koordinasi dan penerimaan. Jumlah alat tidak cukup menggambarkan proses tersebut.
 
-Rencana aman memerlukan jalur kosong, teman siap, dan izin mulai. Dua syarat pertama sudah terpenuhi. Apa yang masih kurang?
+## 92. Sulit — ID 68184
 
-A. bola kedua
-B. sasaran lebih jauh
-C. tambahan tenaga
-D. izin mulai
+Ruang A telah disiapkan untuk gulir ke garis. Ruang B disiapkan untuk kirim bola kain ke keranjang, tetapi kelompok sebelumnya masih menyelesaikan giliran. Nia ingin mengganti bentuk latihan dari gulir menjadi kirim bola kain. Apa rencana sesuai tujuan dan ruang?
 
-**Kunci: D.** Ruang dan penerima telah siap, tetapi syarat izin merupakan bagian lain yang belum terpenuhi. Jumlah bola atau tenaga tidak menggantikannya.
+- **A.** langsung kirim bola kain di ruang A tanpa petunjuk
+- **B.** masuk B sebelum kelompok lain selesai
+- **C.** tetap menggulirkan bola dan menganggap bentuk gerak sudah berganti
+- **D.** tunggu guru menyatakan B siap, lalu ikuti tugas bola kain pada B
 
-## 93. Sulit
+**Kunci: D.** Bentuk latihan berbeda memerlukan ruang yang ditetapkan dan izin saat menggunakannya.
 
-Sita ingin memperbaiki kiriman yang terlalu tinggi bagi temannya. Guru menyarankan arah yang lebih mudah dijangkau dan tenaga ringan. Rencana yang sesuai ialah ...
+## 93. Sulit — ID 68186
 
-A. mengirim ringan ke arah yang sudah disepakati dengan penerima
-B. menambah tinggi dan tenaga tanpa memberi tahu
-C. mengganti teman tanpa membicarakan arah
-D. menutup mata agar tidak melihat hasil
+Tiga kartu untuk satu ronde pasangan adalah siap, kirim, terima. Guru menetapkan bahwa B baru mengembalikan bola setelah menerima, dan ingin menambahkan kartu untuk pengembalian. Di mana kartu kembali ditempatkan?
 
-**Kunci: A.** Perbaikan menyasar masalah tinggi kiriman dan kesiapan penerima. Menambah tinggi justru tidak mengikuti arahan yang diberikan.
+- **A.** sesudah terima
+- **B.** sebelum siap
+- **C.** di antara siap dan kirim
+- **D.** menggantikan terima
 
-## 94. Sulit
+**Kunci: A.** Pengembalian baru dilakukan setelah bola diterima. Tanda kesiapan dan kiriman awal tetap merupakan tahap pertama.
 
-Giliran bergerak searah A–B–C–A. Setelah C mengirim ke A, pemegang bola ialah ...
+## 94. Sulit — ID 68188
 
-A. B
-B. C
-C. ketiganya
-D. A
+Pengirim pertama dan kedua menggunakan jalur gulir yang sama setelah giliran masing-masing. Bola pertama melewati garis, bola kedua berhenti sebelum garis. Catatan tidak menjelaskan penyebabnya. Apa simpulan yang tepat?
 
-**Kunci: D.** A adalah penerima pada pengiriman C ke A. Urutan putaran berikutnya belum berarti bola sudah berpindah lagi ke B.
+- **A.** bola kedua pasti lebih berat daripada bola pertama
+- **B.** pengirim kedua pasti tidak pernah berlatih
+- **C.** garis tujuan pasti dipindah saat giliran kedua
+- **D.** hasil berbeda; penyebab perbedaan belum diketahui
 
-## 95. Sulit
+**Kunci: D.** Catatan hanya menyatakan hasil masing-masing. Tidak ada bukti tentang alat, latihan sebelumnya, atau perubahan garis.
 
-Pengamat diminta mencatat bola mengenai sasaran, bukan menilai anak yang paling baik. Ia melihat dua bola masuk dari tiga kiriman. Catatan yang sesuai tugas ialah ...
+## 95. Sulit — ID 68190
 
-A. tiga bola masuk karena ada tiga percobaan
-B. semua kiriman selalu masuk
-C. pengirim pasti selalu terbaik di semua kegiatan
-D. dua dari tiga kiriman mengenai sasaran
+Tugas P ialah kirim bola busa pada jalur lantai ke tanda biru. Tugas Q ialah kirim bola kain ke keranjang kuning. P menggulirkan bola menuju merah; Q mengirim bola kain yang kemudian berhenti di luar keranjang kuning. Umpan balik mana sesuai?
 
-**Kunci: D.** Dua adalah jumlah berhasil dan tiga jumlah percobaan yang diamati. Pujian menyeluruh tentang semua kegiatan tidak didukung catatan itu.
+- **A.** P mengganti bentuk gerak menjadi lempar, Q mengganti benda menjadi bola busa
+- **B.** P dan Q tidak perlu memperbaiki hasil karena bola sudah bergerak
+- **C.** P memperbaiki keranjang, Q memperbaiki jalur biru
+- **D.** P memperbaiki sasaran warna, Q memperbaiki ketepatan mencapai keranjang bersama guru
 
-## 96. Sulit
+**Kunci: D.** P memakai bentuk gulir, tetapi tujuan warnanya keliru. Q memakai benda yang tepat namun belum mencapai keranjang sasaran.
 
-Pasangan A memakai jalur yang dekat pintu. Pintu perlu dibuka dan orang akan lewat. Apa yang berubah dari kondisi latihan?
+## 96. Sulit — ID 68192
 
-A. aturan menunggu pasti dihapus
-B. jalur yang semula kosong perlu diperiksa kembali
-C. bola otomatis berubah menjadi keras
-D. penerima pasti sudah selesai
+Dari tiga kiriman Nia, pengamat mencatat dua masuk keranjang. Dari tiga kiriman Dodi, pengamat mencatat satu masuk. Apa yang boleh dilaporkan?
 
-**Kunci: B.** Orang yang lewat dapat mengubah keadaan jalur. Alat dan kesiapan awal tidak menjamin ruang tetap sama setelah pintu dipakai.
+- **A.** Nia pasti selalu lebih baik dari Dodi dalam semua keterampilan gerak
+- **B.** pada percobaan itu Nia dua dari tiga masuk, Dodi satu dari tiga; hasil lain belum diketahui
+- **C.** Dodi pasti tidak dapat menerima bola
+- **D.** Nia tidak pernah meleset
 
-## 97. Sulit
+**Kunci: B.** Catatan membandingkan hasil pada percobaan yang disebut saja. Tidak cukup untuk menilai semua keterampilan peserta.
 
-Tiap ronde terdiri atas satu kiriman dan satu pengembalian. Ronde pertama lengkap; ronde kedua baru sampai kiriman ke teman. Langkah penutup yang belum dilakukan ialah ...
+## 97. Sulit — ID 68194
 
-A. kiriman pertama diulang
-B. menghitung ronde kedua sebagai dua ronde
-C. pengembalian dari teman
-D. membentuk pasangan baru
+Guru menempatkan tiga pasangan di area terpisah. A telah menerima izin mulai namun belum mengirim. B telah mengirim dan menerima berhasil. C masih menunggu pemeriksaan area. Apa laporan yang tepat?
 
-**Kunci: C.** Satu ronde baru lengkap setelah pengembalian. Ronde kedua belum menutup bagian itu meskipun bola sudah sampai pada teman.
+- **A.** A dan B berhasil karena keduanya mendapat izin
+- **B.** C juga berhasil karena tidak ada catatan meleset
+- **C.** hanya B tercatat berhasil; A siap menurut izin tetapi belum mencoba; C masih menunggu
+- **D.** A pasti gagal, B pasti berhasil pada semua latihan, C pasti sudah siap
 
-## 98. Sulit
+**Kunci: C.** Kesiapan dan penyelesaian adalah keadaan berbeda. Hanya B mempunyai catatan pengiriman dan penerimaan berhasil.
 
-Aturan baru disepakati sebelum ronde berikut: satu percobaan per anak. Lala sudah melakukan satu percobaan pada ronde lama. Apakah catatan itu otomatis menghabiskan giliran ronde baru?
+## 98. Sulit — ID 68196
 
-A. ya, jika percobaan lamanya meleset
-B. ya, semua giliran pada semua ronde dihitung satu saja
-C. tidak, sehingga ia boleh mengambil semua giliran teman
-D. tidak, pembagian baru berlaku pada ronde berikut yang disebut
+Guru meminta rangkaian yang memuat kirim gulir ke pasangan, penerimaan dalam pegangan, lalu pengembalian gulir setelah tanda. P hanya mengirim dan berhenti; Q mengirim, menerima, lalu mengembalikan sesuai tanda; R mengirim lalu pasangan meninggalkan benda di lantai. Mana memenuhi rangkaian?
 
-**Kunci: D.** Batas waktu aturan adalah ronde baru. Giliran lama tidak otomatis menjadi giliran ronde berikut, tetapi jatah anak lain tetap harus dihormati.
+- **A.** P
+- **B.** R
+- **C.** P dan R
+- **D.** Q
 
-## 99. Sulit
+**Kunci: D.** Q mencakup tiga bagian gerak yang diminta. P tidak memuat penerimaan dan pengembalian, sedangkan R tidak menunjukkan penerimaan dalam pegangan.
 
-Bola jatuh dekat kendaraan yang bergerak. Anak belum meminta bantuan. Pilihan yang menjaga anak serta teman yang masih di area ialah ...
+## 99. Sulit — ID 68198
 
-A. mengajak satu teman untuk mengejar
-B. mengirim bola lain agar kendaraan berhenti
-C. mengejar dulu lalu memberi tahu
-D. berhenti di area aman, memberi tahu pendamping, dan tidak mengejar bola
+Petunjuk awal berbunyi “Kirim bola ke teman”. Guru ingin menilai bentuk guliran, kesiapan penerima, serta penerimaan dengan kendali. Petunjuk lengkap mana sesuai?
 
-**Kunci: D.** Benda yang jatuh tidak perlu diambil dengan memasuki lalu lintas. Pendamping menangani keadaan sementara anak tetap di tempat aman.
+- **A.** kirim bola kapan saja, tidak perlu melihat penerima
+- **B.** tunggu teman siap, tetapi ubah tugas menjadi lari tanpa bola
+- **C.** gulirkan bola sampai tanda lalu abaikan apakah teman menerima
+- **D.** tunggu teman siap, gulirkan bola sesuai jalur, lalu teman menerima sesuai contoh
 
-## 100. Sulit
+**Kunci: D.** Petunjuk harus menyebut waktu berdasarkan kesiapan, bentuk kiriman dan hasil penerimaan yang akan dinilai.
 
-Guru memperbolehkan mengganti jarak setelah pengirim dan penerima siap. Pengirim sudah setuju, penerima belum ditanya. Mengapa jarak belum boleh langsung diganti?
+## 100. Sulit — ID 68200
 
-A. pengirim tidak boleh punya pendapat
-B. persetujuan serta kesiapan penerima masih perlu diperiksa
-C. jarak latihan tidak boleh berubah selamanya
-D. bola harus selalu dikirim dari titik paling jauh
+Ronde pertama menunjukkan bola selalu mencapai garis, tetapi beberapa kiriman dilakukan sebelum tanda siap dan beberapa bola belum dikuasai penerima. Setelah kelompok memperbaiki komunikasi, catatan baru hanya menyebut semua kiriman mengikuti tanda siap. Apa laporan yang dapat dibuat?
 
-**Kunci: B.** Perubahan melibatkan dua pihak. Kesepakatan pengirim saja belum memenuhi petunjuk kesiapan bersama sebelum jarak diganti.
+- **A.** seluruh tujuan pasti tercapai karena komunikasi membaik
+- **B.** waktu kiriman kini sesuai; arah dan hasil penerimaan pada ronde baru masih perlu dicatat
+- **C.** semua hasil lama harus dihapus
+- **D.** arah dan penerimaan tidak perlu dinilai lagi
+
+**Kunci: B.** Catatan baru membuktikan perbaikan waktu. Belum ada bukti baru tentang arah atau penerimaan, sehingga keberhasilan seluruh tugas belum dapat dipastikan.

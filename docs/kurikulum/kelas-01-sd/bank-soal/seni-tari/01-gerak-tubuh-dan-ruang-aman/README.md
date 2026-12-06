@@ -18,3 +18,19 @@ Bahasa dibuat sederhana dan konteksnya bervariasi. Audit memeriksa jumlah, tingk
 
 1. [Panduan Mata Pelajaran Seni Tari Fase A–F, BSKAP Kemendikdasmen, 2025](https://repositori.kemendikdasmen.go.id/33632/1/21.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Tari_12_09_2025_Revisi%203.pdf).
 2. [Capaian Pembelajaran, Keputusan Kepala BSKAP 046/H/KR/2025](https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf).
+
+
+<!-- language-review-20261204-57 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 2 rujukan gambar yang tidak membantu dilepas; berkas gambar asli tetap disimpan. 14 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-57.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+### Revisi editorial 5 Desember 2026
+
+1. Seratus soal lama dirancang kembali dan dicocokkan dengan hasil terbit per ID. Tiga diagram asal dipertahankan sesuai konteks, empat belas diagram baru diperiksa; dua rujukan lama yang tidak cocok diganti. [Desain gambar](../../../../audit-bahasa-20261204/tahap-57/MEDIA-DESIGN.json).
+2. Fokus pada gerak di tempat dan berpindah, ruang tubuh, arah, pengolahan gagasan, pengamatan, dan penyesuaian gerak. Denah ilustratif tidak membuktikan keamanan ruang nyata. Kegiatan praktik dibimbing guru; gerak dapat diadaptasi.
+3. [Panduan Seni Tari Fase A–F, 2025](https://repositori.kemendikdasmen.go.id/33632/) dan [Panduan Guru Seni Tari Kelas I](https://repositori.kemendikdasmen.go.id/35924/1/Seni_Tari_BG_KLS_I_Rev.pdf).

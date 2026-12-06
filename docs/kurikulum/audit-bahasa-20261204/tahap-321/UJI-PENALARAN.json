@@ -1,0 +1,829 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 18,
+  "passages": 25,
+  "plan_sha256": "ba8ca7b4e9d0f11c3a9c4c49431a8c52be57c07ca77cd1024676cbdb4f580d2e",
+  "scope": "All 100 text-grounded keys manually reasoned against 25 passages. 18 separate arithmetic/schedule/structure checks. No empirical Olympiad calibration.",
+  "records": [
+    {
+      "number": 1,
+      "id": 69700,
+      "passage": 1,
+      "key": "A",
+      "answer": "14.00",
+      "reason": "Kalimat pembuka memberi jadwal teras 14.00–16.00, mulai 14.00 bukan batas pinjam ruang utama17."
+    },
+    {
+      "number": 2,
+      "id": 69702,
+      "passage": 2,
+      "key": "C",
+      "answer": "di dekat taman",
+      "reason": "Loket tambahan disebut dekat taman; kantin tetap melayani sesi pertama."
+    },
+    {
+      "number": 3,
+      "id": 69704,
+      "passage": 3,
+      "key": "A",
+      "answer": "papan kuning",
+      "reason": "Kode papan bunga adalah kuning, sayur hijau; peta memakai nomor lain."
+    },
+    {
+      "number": 4,
+      "id": 69706,
+      "passage": 4,
+      "key": "B",
+      "answer": "satu kupon untuk memilih buku lain",
+      "reason": "Buku lengkap dicatat judulnya dahulu, kemudian menerima satu kupon."
+    },
+    {
+      "number": 5,
+      "id": 69708,
+      "passage": 5,
+      "key": "D",
+      "answer": "nama benda, bahan, dan kegunaan",
+      "reason": "Label memuat nama benda, bahan, kegunaan; tahun ditandai belum diketahui bila belum ada keterangan."
+    },
+    {
+      "number": 6,
+      "id": 69710,
+      "passage": 6,
+      "key": "D",
+      "answer": "pintu utara",
+      "reason": "Peta kelompok kios berada di pintu utara; lorong tengah tujuan perpindahan sebagian kios buah."
+    },
+    {
+      "number": 7,
+      "id": 69712,
+      "passage": 7,
+      "key": "C",
+      "answer": "pandan",
+      "reason": "Tikar disebut berbahan pandan, sedangkan keranjang bambu."
+    },
+    {
+      "number": 8,
+      "id": 69714,
+      "passage": 8,
+      "key": "C",
+      "answer": "memeriksa halaman, sampul, dan keterbacaan buku",
+      "reason": "Relawan siang memeriksa halaman, sampul, keterbacaan, bukan tahap penerimaan pagi atau pembukaan Minggu."
+    },
+    {
+      "number": 9,
+      "id": 69716,
+      "passage": 9,
+      "key": "D",
+      "answer": "11.30",
+      "reason": "Kegiatan motif ditetapkan 11.30 dalam jeda ruang keramik dan kain."
+    },
+    {
+      "number": 10,
+      "id": 69718,
+      "passage": 10,
+      "key": "A",
+      "answer": "10",
+      "reason": "Bungkus besar berisi sepuluh keping; lima ukuran kecil."
+    },
+    {
+      "number": 11,
+      "id": 69720,
+      "passage": 11,
+      "key": "C",
+      "answer": "09.00–11.00",
+      "reason": "Membaca tenang dari 09.00 sampai11.00, mendongeng sore."
+    },
+    {
+      "number": 12,
+      "id": 69722,
+      "passage": 11,
+      "key": "B",
+      "answer": "dekat jendela",
+      "reason": "Sudut baca dekat jendela masih dibuka untuk pembaca sore."
+    },
+    {
+      "number": 13,
+      "id": 69724,
+      "passage": 12,
+      "key": "A",
+      "answer": "rimbun",
+      "reason": "Catatan awal P daun rimbun, tanah lembap, tinggi tidak diukur."
+    },
+    {
+      "number": 14,
+      "id": 69726,
+      "passage": 12,
+      "key": "B",
+      "answer": "tinggi pohon",
+      "reason": "Tinggi secara eksplisit tidak diukur; nomor, daun, keadaan tanah dicatat."
+    },
+    {
+      "number": 15,
+      "id": 69728,
+      "passage": 13,
+      "key": "C",
+      "answer": "satu tiket kertas berkode",
+      "reason": "Masing-masing pengunjung menerima satu tiket kertas berkode, bukan identitas orang."
+    },
+    {
+      "number": 16,
+      "id": 69730,
+      "passage": 13,
+      "key": "A",
+      "answer": "pemegang tiket melihat demonstrasi",
+      "reason": "Meja demonstrasi memberi tanda ketika pemegang tiket melihat demonstrasi."
+    },
+    {
+      "number": 17,
+      "id": 69732,
+      "passage": 14,
+      "key": "C",
+      "answer": "papan tidak terlihat dari lorong samping",
+      "reason": "A dapat dibaca dari masuk namun tidak terlihat dari lorong samping."
+    },
+    {
+      "number": 18,
+      "id": 69734,
+      "passage": 14,
+      "key": "A",
+      "answer": "C",
+      "reason": "C terlihat di kedua arah dan tidak menghalangi jalur, keterbacaan tulisan masih kurang."
+    },
+    {
+      "number": 19,
+      "id": 69736,
+      "passage": 15,
+      "key": "A",
+      "answer": "Seno",
+      "reason": "Seno menyusun naskah, Rani mengumpulkan jadwal, Dini membacakan."
+    },
+    {
+      "number": 20,
+      "id": 69738,
+      "passage": 15,
+      "key": "B",
+      "answer": "guru memeriksa versi akhir",
+      "reason": "Terakhir guru memeriksa versi akhir sesudah penyambungan sebelum siaran diputar."
+    },
+    {
+      "number": 21,
+      "id": 69740,
+      "passage": 16,
+      "key": "D",
+      "answer": "alat telah diperiksa dan boleh dipakai sesuai ketentuan",
+      "reason": "Hijau berarti alat telah diperiksa dan boleh dipakai mengikuti ketentuan."
+    },
+    {
+      "number": 22,
+      "id": 69742,
+      "passage": 16,
+      "key": "D",
+      "answer": "1",
+      "reason": "Tiga diperiksa, dua memperoleh tanda baru, satu tersisa menunggu.",
+      "bounded_arithmetic_or_structure": "1"
+    },
+    {
+      "number": 23,
+      "id": 69744,
+      "passage": 17,
+      "key": "D",
+      "answer": "Kota R",
+      "reason": "Kota R tempat membeli, bukan Desa P yang menenun."
+    },
+    {
+      "number": 24,
+      "id": 69746,
+      "passage": 17,
+      "key": "A",
+      "answer": "Sanggar Q",
+      "reason": "Sanggar Q menyelesaikan motif, P menenun dan R menjual."
+    },
+    {
+      "number": 25,
+      "id": 69748,
+      "passage": 18,
+      "key": "C",
+      "answer": "kotak A",
+      "reason": "A untuk lembar yang satu sisinya kosong, B untuk potongan kolase."
+    },
+    {
+      "number": 26,
+      "id": 69750,
+      "passage": 18,
+      "key": "D",
+      "answer": "5",
+      "reason": "Jumlah terlalu basah disebut lima, bukan tujuh atau delapan belas."
+    },
+    {
+      "number": 27,
+      "id": 69752,
+      "passage": 19,
+      "key": "C",
+      "answer": "4",
+      "reason": "Empat karya Q dan enam P, total sepuluh."
+    },
+    {
+      "number": 28,
+      "id": 69754,
+      "passage": 19,
+      "key": "C",
+      "answer": "persetujuan untuk dipajang telah diterima",
+      "reason": "Judul lengkap dan persetujuan pemilik sama-sama perlu untuk daftar akhir."
+    },
+    {
+      "number": 29,
+      "id": 69756,
+      "passage": 20,
+      "key": "A",
+      "answer": "Petugas B",
+      "reason": "Petugas B memasang halaman, A menangani sampul, C memeriksa."
+    },
+    {
+      "number": 30,
+      "id": 69758,
+      "passage": 20,
+      "key": "B",
+      "answer": "Rabu",
+      "reason": "Pemeriksaan C dijadwalkan Rabu setelah laporan Selasa."
+    },
+    {
+      "number": 31,
+      "id": 69760,
+      "passage": 1,
+      "key": "D",
+      "answer": "aula",
+      "reason": "Kamis hujan dan pukul15 dalam14–16, rak kecil berada di aula.",
+      "bounded_arithmetic_or_structure": "True"
+    },
+    {
+      "number": 32,
+      "id": 69762,
+      "passage": 1,
+      "key": "A",
+      "answer": "Pojok Baca Teras dan Penyesuaian Layanan Saat Hujan",
+      "reason": "Isi mencakup pojok baca, hujan dan layanan ruang utama yang tetap; judul tidak mengubah jam/tujuan."
+    },
+    {
+      "number": 33,
+      "id": 69764,
+      "passage": 2,
+      "key": "C",
+      "answer": "karena kedua loket melayani waktu istirahat yang berbeda",
+      "reason": "Loket baru taman dibuka istirahat kedua, kantin tetap pada pertama, penambahan bukan penggantian."
+    },
+    {
+      "number": 34,
+      "id": 69766,
+      "passage": 2,
+      "key": "A",
+      "answer": "membantu murid membedakan tempat isi ulang dari keran yang tidak disediakan untuk minum",
+      "reason": "Dua jenis tanda membedakan isi ulang minum dari keran tanaman, bukan bukti cepat atau lambat."
+    },
+    {
+      "number": 35,
+      "id": 69768,
+      "passage": 3,
+      "key": "A",
+      "answer": "petak 6 berisi bunga",
+      "reason": "Peta menyatakan petak6 bunga walau papan belum selesai, jadi informasi dapat diperoleh."
+    },
+    {
+      "number": 36,
+      "id": 69770,
+      "passage": 3,
+      "key": "B",
+      "answer": "cara kelompok menyiapkan penanda dan jalur pengamatan kebun",
+      "reason": "Penanda, peta, pemeriksaan dan jalur untuk kunjungan adalah fokus paragraf."
+    },
+    {
+      "number": 37,
+      "id": 69772,
+      "passage": 4,
+      "key": "B",
+      "answer": "buku perlu dirawat dahulu agar memenuhi ketentuan buku lengkap",
+      "reason": "Buku pertukaran perlu lengkap; halaman lepas masuk perawatan dan belum menghasilkan kupon."
+    },
+    {
+      "number": 38,
+      "id": 69774,
+      "passage": 4,
+      "key": "A",
+      "answer": "Pengunjung menyerahkan buku lengkap untuk memperoleh kupon memilih buku lain agar bacaan dapat dinikmati kembali.",
+      "reason": "Buku lengkap dicatat lalu satu kupon memilih buku lain agar buku berlanjut digunakan."
+    },
+    {
+      "number": 39,
+      "id": 69776,
+      "passage": 5,
+      "key": "D",
+      "answer": "petugas belum memiliki keterangan tahun yang dapat dipastikan",
+      "reason": "Belum diketahui berlaku pada informasi tahun, bukan bahan/kegunaan yang telah dicatat."
+    },
+    {
+      "number": 40,
+      "id": 69778,
+      "passage": 5,
+      "key": "C",
+      "answer": "agar pengunjung memperoleh keterangan benda lama berdasarkan informasi yang tersedia",
+      "reason": "Label menyediakan jenis, bahan, fungsi sesuai keterangan yang ada, bukan menebak usia."
+    },
+    {
+      "number": 41,
+      "id": 69780,
+      "passage": 6,
+      "key": "D",
+      "answer": "papan dekat kantor",
+      "reason": "Papan dekat kantor memuat jam pelayanan; peta utara hanya letak kios."
+    },
+    {
+      "number": 42,
+      "id": 69782,
+      "passage": 6,
+      "key": "D",
+      "answer": "agar lokasi yang ditampilkan sesuai perubahan letak kios",
+      "reason": "Peta perlu mengikuti perubahan letak kios buah ke lorong tengah."
+    },
+    {
+      "number": 43,
+      "id": 69784,
+      "passage": 7,
+      "key": "C",
+      "answer": "tikar perlu mudah digulung",
+      "reason": "Tikar perlu mudah digulung, berbeda dari kebutuhan keranjang mempertahankan bentuk."
+    },
+    {
+      "number": 44,
+      "id": 69786,
+      "passage": 7,
+      "key": "C",
+      "answer": "hubungan bahan dan fungsi pada dua karya anyaman",
+      "reason": "Dua karya menjadi contoh hubungan bahan dan kegunaan, bukan harga atau warna semata."
+    },
+    {
+      "number": 45,
+      "id": 69788,
+      "passage": 8,
+      "key": "B",
+      "answer": "untuk memastikan buku siap masuk rak sesuai ketentuan kelengkapan",
+      "reason": "Sesudah perawatan, pemeriksaan ulang menjadi syarat masuk rak untuk buku yang dirawat."
+    },
+    {
+      "number": 46,
+      "id": 69790,
+      "passage": 8,
+      "key": "D",
+      "answer": "Buku diterima pagi, diperiksa siang, dan yang perlu dirawat ditangani sebelum pojok baca dibuka.",
+      "reason": "Penerimaan Sabtu pagi, pemeriksaan siang, perawatan sebelum pembukaan Minggu sore."
+    },
+    {
+      "number": 47,
+      "id": 69792,
+      "passage": 9,
+      "key": "C",
+      "answer": "menggambar motif di aula",
+      "reason": "11.30 adalah jadwal menggambar motif di aula, keramik telah tutup, kain belum buka.",
+      "bounded_arithmetic_or_structure": "(True, True)"
+    },
+    {
+      "number": 48,
+      "id": 69794,
+      "passage": 9,
+      "key": "C",
+      "answer": "membaca panel aula yang memuat foto koleksi",
+      "reason": "Foto koleksi kayu tersedia di panel aula selama ruangan dirawat."
+    },
+    {
+      "number": 49,
+      "id": 69796,
+      "passage": 10,
+      "key": "C",
+      "answer": "berapa bungkus kecil dan besar yang masih ada",
+      "reason": "Karena tiap ukuran berisi jumlah berbeda, perlu banyak kecil dan besar, bukan jumlah wadah saja."
+    },
+    {
+      "number": 50,
+      "id": 69798,
+      "passage": 10,
+      "key": "B",
+      "answer": "membedakan jumlah wadah dengan jumlah isi",
+      "reason": "Kalimat akhir menjelaskan tujuan membedakan wadah dengan isi."
+    },
+    {
+      "number": 51,
+      "id": 69800,
+      "passage": 21,
+      "key": "A",
+      "answer": "lampu, kartu penghalang, dan dinding berperan dalam muncul serta berubahnya bayangan",
+      "reason": "Cahaya, penghalang dan dinding berhubungan dengan terbentuk serta berubahnya bayangan."
+    },
+    {
+      "number": 52,
+      "id": 69802,
+      "passage": 21,
+      "key": "A",
+      "answer": "menahan jalannya cahaya menuju bagian dinding",
+      "reason": "Menghalangi berarti mencegah sebagian cahaya langsung sampai ke dinding."
+    },
+    {
+      "number": 53,
+      "id": 69804,
+      "passage": 22,
+      "key": "C",
+      "answer": "akar kecil, pada hari ketiga",
+      "reason": "Akar kecil dicatat hari3, batang mulai tampak hari5, urutan eksplisit."
+    },
+    {
+      "number": 54,
+      "id": 69806,
+      "passage": 22,
+      "key": "C",
+      "answer": "agar pembaca dapat mengetahui urutan ciri yang muncul",
+      "reason": "Catatan beberapa hari menunjukkan urutan ciri, tinggi akhir hanya satu keadaan."
+    },
+    {
+      "number": 55,
+      "id": 69808,
+      "passage": 23,
+      "key": "B",
+      "answer": "bergantian posisi atas dan bawah menurut pola",
+      "reason": "Berselang-seling adalah pergantian atas bawah dan awal berlawanan pada baris berikutnya."
+    },
+    {
+      "number": 56,
+      "id": 69810,
+      "passage": 23,
+      "key": "B",
+      "answer": "pita dasar dan pita selipan membentuk jalinan melalui pola pergantian posisi",
+      "reason": "Inti jalinan berasal dari susunan pita dasar dan selipan yang berganti posisi."
+    },
+    {
+      "number": 57,
+      "id": 69812,
+      "passage": 24,
+      "key": "B",
+      "answer": "tempat air tanah keluar ke permukaan",
+      "reason": "Mata air didefinisikan tempat air tanah keluar ke permukaan, bukan organ manusia."
+    },
+    {
+      "number": 58,
+      "id": 69814,
+      "passage": 24,
+      "key": "C",
+      "answer": "membantu memahami arti khusus yang dimaksud dalam paragraf",
+      "reason": "Menelusuri istilah utuh dan konteks membantu memilih makna khusus sesuai paragraf."
+    },
+    {
+      "number": 59,
+      "id": 69816,
+      "passage": 25,
+      "key": "C",
+      "answer": "perpindahan serbuk sari dapat dibantu melalui beragam cara",
+      "reason": "Angin dan hewan menjadi contoh variasi cara perpindahan serbuk sari."
+    },
+    {
+      "number": 60,
+      "id": 69818,
+      "passage": 25,
+      "key": "C",
+      "answer": "keduanya merupakan contoh bantuan hewan, bukan daftar seluruh kemungkinan",
+      "reason": "Lebah/kupu-kupu adalah contoh bantuan hewan, bukan daftar lengkap atau syarat bersama."
+    },
+    {
+      "number": 61,
+      "id": 69820,
+      "passage": 1,
+      "key": "B",
+      "answer": "Membaca di aula sampai 15.55, lalu menuju ruang utama sebelum 17.00.",
+      "reason": "Hujan memindah pojok baca ke aula, 15.35+20 menit=15.55 sebelum16; ruang utama sampai17.",
+      "bounded_arithmetic_or_structure": "(955, True)"
+    },
+    {
+      "number": 62,
+      "id": 69822,
+      "passage": 2,
+      "key": "B",
+      "answer": "Belum; gunakan “Sekolah Menambah Loket Isi Ulang, Antrean Akan Dicatat”.",
+      "reason": "Loket sudah ditambah, pencatatan antrean baru akan dilakukan, belum ada bukti penurunan."
+    },
+    {
+      "number": 63,
+      "id": 69824,
+      "passage": 3,
+      "key": "B",
+      "answer": "Petak 6 berisi bunga menurut peta; isi petak 8 masih perlu dicocokkan dengan peta.",
+      "reason": "Peta menetapkan bunga untuk nomor6, isi nomor8 tidak disebut, papan hilang bukan bukti jenis."
+    },
+    {
+      "number": 64,
+      "id": 69826,
+      "passage": 4,
+      "key": "C",
+      "answer": "Dua buku lengkap dapat menghasilkan dua kupon setelah judul dicatat; buku ketiga perlu dirawat terlebih dahulu.",
+      "reason": "Dua buku lengkap memperoleh masing-masing kupon sesudah catat; satu belum lengkap perlu dirawat dahulu.",
+      "bounded_arithmetic_or_structure": "(2, 1)"
+    },
+    {
+      "number": 65,
+      "id": 69828,
+      "passage": 5,
+      "key": "D",
+      "answer": "Kotak kayu; digunakan untuk menyimpan benda kecil; tahun pembuatan belum diketahui.",
+      "reason": "Bahan kayu dan fungsi dikonfirmasi, usia visual tidak menentukan tahun1920, tandai belum diketahui."
+    },
+    {
+      "number": 66,
+      "id": 69830,
+      "passage": 6,
+      "key": "D",
+      "answer": "Perbarui lokasi kios buah pada peta utara dan jam pelayanan pada papan dekat kantor.",
+      "reason": "Letak kios diperbarui pada peta utara, jam pelayanan di papan kantor; dua fungsi tidak tertukar."
+    },
+    {
+      "number": 67,
+      "id": 69832,
+      "passage": 7,
+      "key": "A",
+      "answer": "Teks memberi dua contoh hubungan bahan dan fungsi, tetapi tidak menetapkan satu bentuk atau bahan untuk seluruh kerajinan.",
+      "reason": "Keranjang bambu dan tikar pandan adalah contoh hubungan bahan/kegunaan, bukan semua kerajinan wajib sama."
+    },
+    {
+      "number": 68,
+      "id": 69834,
+      "passage": 8,
+      "key": "C",
+      "answer": "Sebanyak 17 dari 20 buku sudah dapat masuk rak; tiga masih dirawat sebelum pembukaan pojok baca.",
+      "reason": "12 langsung lengkap dan5 lolos ulang total17 siap rak; tiga dirawat, bukan sudah dipinjam.",
+      "bounded_arithmetic_or_structure": "(17, 3)"
+    },
+    {
+      "number": 69,
+      "id": 69836,
+      "passage": 9,
+      "key": "C",
+      "answer": "Waktu ruang keramik tinggal 15 menit; pengamatan 30 menit tidak dapat selesai sebelum tutup, tetapi motif pukul 11.30 masih dapat diikuti.",
+      "reason": "10.45 ke11.00 hanya15 menit tidak cukup30; motif11.30 masih tersedia.",
+      "bounded_arithmetic_or_structure": "15"
+    },
+    {
+      "number": 70,
+      "id": 69838,
+      "passage": 10,
+      "key": "B",
+      "answer": "Tiga bungkus tersisa berisi 20 keping; dari 50 keping awal, 30 telah dibagikan.",
+      "reason": "Awal 4×5+3×10=50, sisa2×5+10=20, distribusi30, berbeda dari hitungan bungkus.",
+      "bounded_arithmetic_or_structure": "(50, 20, 30)"
+    },
+    {
+      "number": 71,
+      "id": 69840,
+      "passage": 11,
+      "key": "C",
+      "answer": "Waktu pagi disediakan untuk membaca tenang, sore untuk latihan mendongeng; buku tetap dapat digunakan pada keduanya.",
+      "reason": "Pagi untuk tenang, sore mendongeng; buku pada keduanya, ringkasan tidak melarang buku sore."
+    },
+    {
+      "number": 72,
+      "id": 69842,
+      "passage": 11,
+      "key": "C",
+      "answer": "Pembaca sore dapat memilih meja jauh dari kelompok latihan; teman perlu memilih sesi sore untuk membaca nyaring.",
+      "reason": "Sore ada meja jauh untuk pembaca; membaca nyaring sesuai sesi sore bukan10 pagi.",
+      "bounded_arithmetic_or_structure": "(True, True)"
+    },
+    {
+      "number": 73,
+      "id": 69844,
+      "passage": 12,
+      "key": "D",
+      "answer": "Perbandingan Kondisi Daun dan Tanah Tiga Pohon dari Dua Waktu Pengamatan",
+      "reason": "Kolom daun/tanah pada tiga pohon dan dua waktu, judul tidak memasukkan tinggi atau sebab yang tidak diteliti."
+    },
+    {
+      "number": 74,
+      "id": 69846,
+      "passage": 12,
+      "key": "C",
+      "answer": "Tanah di sekitar P tercatat berubah dari lembap menjadi kering; perubahan jumlah daun dan tinggi belum dapat dinyatakan dari keterangan itu.",
+      "reason": "Tanah P berubah lembap ke kering; keadaan akhir daun tak disebut, tinggi tidak diukur, klaim lain tak didukung."
+    },
+    {
+      "number": 75,
+      "id": 69848,
+      "passage": 13,
+      "key": "C",
+      "answer": "18 pengunjung telah tercatat masuk; 12 di antaranya telah melihat demonstrasi hingga siang.",
+      "reason": "Tanda demonstrasi 12 berasal dari kelompok tiket 18 yang sudah masuk; jumlah pengunjung masih18 hingga siang.",
+      "bounded_arithmetic_or_structure": "(18, 12, 6)"
+    },
+    {
+      "number": 76,
+      "id": 69850,
+      "passage": 13,
+      "key": "A",
+      "answer": "Enam pemegang tiket masuk belum tercatat mengikuti demonstrasi hingga siang, tetapi belum diketahui keputusan mereka hingga pameran selesai.",
+      "reason": "Ada enam tiket masuk yang belum ditandai demonstrasi hingga siang, perilaku setelah siang belum ditetapkan.",
+      "bounded_arithmetic_or_structure": "6"
+    },
+    {
+      "number": 77,
+      "id": 69852,
+      "passage": 14,
+      "key": "D",
+      "answer": "Pilih C dan perbesar tulisan agar dapat dibaca dari meja masuk; jalur tetap tidak terhalang.",
+      "reason": "C terlihat dua arah dan tidak menghalangi jalur; perbesar tulisan untuk mengatasi kekurangan dan uji kembali.",
+      "bounded_arithmetic_or_structure": "['C']"
+    },
+    {
+      "number": 78,
+      "id": 69854,
+      "passage": 14,
+      "key": "B",
+      "answer": "C memenuhi syarat keterlihatan dan kelapangan jalur, tetapi ukuran tulisan perlu diperbaiki dan keterbacaan diperiksa lagi.",
+      "reason": "C memenuhi posisi dan jalur, masalah keterbacaan masih perlu perbaikan dan pemeriksaan."
+    },
+    {
+      "number": 79,
+      "id": 69856,
+      "passage": 15,
+      "key": "B",
+      "answer": "Seno membetulkan naskah berdasarkan temuan guru, Dini merekam ulang bagian itu, petugas audio menyambungnya.",
+      "reason": "Guru menemukan jam salah, Seno mengoreksi naskah, Dini merekam ulang, petugas audio menyambung; suara tidak membuktikan penulis."
+    },
+    {
+      "number": 80,
+      "id": 69858,
+      "passage": 15,
+      "key": "D",
+      "answer": "Jadwal panitia dikumpulkan Rani dan ditulis Seno; bagian salah diperbaiki serta direkam ulang sebelum versi akhir diperiksa dan diputar.",
+      "reason": "Asal jadwal panitia dikumpulkan Rani, naskah Seno, revisi dan rekaman ulang, cek akhir sebelum siaran."
+    },
+    {
+      "number": 81,
+      "id": 69860,
+      "passage": 16,
+      "key": "C",
+      "answer": "Ketiga penggaris kehilangan tanda; dua telah diperiksa baik dan diberi tanda baru, satu belum selesai diperiksa.",
+      "reason": "Tiga alat kehilangan tanda, hanya dua dinyatakan baik, satu masih menunggu, bukan semua pernah rusak.",
+      "bounded_arithmetic_or_structure": "1"
+    },
+    {
+      "number": 82,
+      "id": 69862,
+      "passage": 16,
+      "key": "D",
+      "answer": "Letaknya telah berubah untuk diperiksa, namun belum memperoleh tanda siap pakai sesuai ketentuan.",
+      "reason": "Memindahkan penggaris ke meja tidak menyelesaikan pemeriksaan maupun memperoleh tanda hijau."
+    },
+    {
+      "number": 83,
+      "id": 69864,
+      "passage": 17,
+      "key": "A",
+      "answer": "Kain ditenun di Desa P, diselesaikan motifnya di Sanggar Q, lalu dibeli di Kota R.",
+      "reason": "P penenunan, Q motif akhir, R tempat beli; ringkasan harus mempertahankan peran setiap lokasi."
+    },
+    {
+      "number": 84,
+      "id": 69866,
+      "passage": 17,
+      "key": "C",
+      "answer": "Perjalanan Kain: dari Penenunan dan Penyelesaian Motif hingga Pembelian",
+      "reason": "Judul perjalanan mencakup penenunan, motif, pembelian, bukan harga atau daftar nama."
+    },
+    {
+      "number": 85,
+      "id": 69868,
+      "passage": 18,
+      "key": "A",
+      "answer": "18 masuk A, 7 masuk B, 5 dipisahkan karena basah; ketiganya berjumlah 30, sehingga belum ada dasar menyebut lima hilang.",
+      "reason": "30=18+7+5, lima basah masih tercatat terpisah, belum siap bukan berarti hilang.",
+      "bounded_arithmetic_or_structure": "30"
+    },
+    {
+      "number": 86,
+      "id": 69870,
+      "passage": 18,
+      "key": "B",
+      "answer": "A 20, B 8, dan dua masih dipisahkan, total 30.",
+      "reason": "Setelah dua masuk A dan satu B, A20 B8, sisa2, total30.",
+      "bounded_arithmetic_or_structure": "(20, 8, 2, 30)"
+    },
+    {
+      "number": 87,
+      "id": 69872,
+      "passage": 19,
+      "key": "D",
+      "answer": "Delapan karya dapat dipajang: empat dari P dan empat dari Q; dua karya P tidak dipajang.",
+      "reason": "P empat tetap disetujui, Q menjadi empat, total8; dua ditolak tidak ikut.",
+      "bounded_arithmetic_or_structure": "(4, 4, 8)"
+    },
+    {
+      "number": 88,
+      "id": 69874,
+      "passage": 19,
+      "key": "C",
+      "answer": "Dari sepuluh karya berjudul, tujuh telah disetujui untuk dipajang; dua ditolak pemilik dan satu masih menunggu.",
+      "reason": "Sebelum tambahan izin, 10 terkumpul dan berjudul; 7 disetujui,2 ditolak,1 belum.",
+      "bounded_arithmetic_or_structure": "(10, 7, 2, 1)"
+    },
+    {
+      "number": 89,
+      "id": 69876,
+      "passage": 20,
+      "key": "C",
+      "answer": "Perbaikan fisik telah selesai, tetapi buku masih perlu pemeriksaan C yang dijadwalkan Rabu sebelum dinyatakan siap dipinjam.",
+      "reason": "Selasa sampul/halaman sudah diperbaiki, C belum memeriksa hingga jadwal Rabu, tidak siap pinjam."
+    },
+    {
+      "number": 90,
+      "id": 69878,
+      "passage": 20,
+      "key": "D",
+      "answer": "Pemeriksaan akhir diperlukan untuk memastikan hasil perbaikan benar sebelum buku dikembalikan ke rak.",
+      "reason": "Pemeriksaan memastikan seluruh hasil perbaikan sebelum masuk rak, tidak membatalkan pekerjaan Selasa."
+    },
+    {
+      "number": 91,
+      "id": 69880,
+      "passage": 21,
+      "key": "A",
+      "answer": "Bayangan kartu berubah ketika kartu digeser dan tidak tampak lagi ketika kartu diambil dari jalur cahaya.",
+      "reason": "Bayangan berubah dengan penggeseran dan hilang saat kartu diambil; gambar tetap pada dinding tidak menunjukkan perubahan itu."
+    },
+    {
+      "number": 92,
+      "id": 69882,
+      "passage": 21,
+      "key": "B",
+      "answer": "Kartu tebal menghalangi sebagian cahaya ke dinding sehingga terbentuk bagian lebih gelap. Menggeser atau mengambil kartu dapat mengubah atau menghilangkan bayangan kartu.",
+      "reason": "Ringkasan mempertahankan sebab penghalang dan perubahan/hilang saat posisinya diubah, tanpa klaim selalu ukuran sama."
+    },
+    {
+      "number": 93,
+      "id": 69884,
+      "passage": 22,
+      "key": "C",
+      "answer": "Mengikuti Urutan Perubahan Kecambah melalui Catatan Harian",
+      "reason": "Judul urutan perubahan dan catatan harian sesuai pengamatan hari1/3/5; bukan klaim semua benih sama."
+    },
+    {
+      "number": 94,
+      "id": 69886,
+      "passage": 22,
+      "key": "A",
+      "answer": "Catatan waktu kemunculan ciri, misalnya akar dan batang, pada beberapa hari pengamatan kelompok lain.",
+      "reason": "Perlu catatan kemunculan akar/batang pada waktu sebanding untuk membandingkan urutan, bukan tinggi akhir yang sama."
+    },
+    {
+      "number": 95,
+      "id": 69888,
+      "passage": 23,
+      "key": "D",
+      "answer": "bawah–atas–bawah–atas",
+      "reason": "Baris pertama atas-bawah-atas-bawah; baris kedua mulai kebalikan dan tetap selang-seling.",
+      "bounded_arithmetic_or_structure": "['Bawah', 'Atas', 'Bawah', 'Atas']"
+    },
+    {
+      "number": 96,
+      "id": 69890,
+      "passage": 23,
+      "key": "C",
+      "answer": "Pita selipan harus bergantian melalui atas dan bawah, dengan awal baris berikut berlawanan; bersentuhan saja belum cukup.",
+      "reason": "Bersentuhan belum cukup: perlu pergantian atas/bawah dan awal selang-seling antarbaris."
+    },
+    {
+      "number": 97,
+      "id": 69892,
+      "passage": 24,
+      "key": "C",
+      "answer": "Definisi istilah utuh menyebut tempat keluarnya air tanah, dan kalimat berikut menjelaskan alirannya ke saluran atau sungai.",
+      "reason": "Definisi air tanah keluar dan alirannya merupakan bukti bahwa mata air bukan organ penglihatan."
+    },
+    {
+      "number": 98,
+      "id": 69894,
+      "passage": 24,
+      "key": "A",
+      "answer": "Mata Air sebagai Contoh Memahami Istilah Lingkungan Berdasarkan Konteks",
+      "reason": "Judul perlu mencakup contoh istilah mata air serta strategi menafsirkan istilah utuh dalam konteks."
+    },
+    {
+      "number": 99,
+      "id": 69896,
+      "passage": 25,
+      "key": "A",
+      "answer": "Pada tumbuhan berbunga, penyerbukan memindahkan serbuk sari ke kepala putik melalui cara yang beragam, antara lain terbantu angin, lebah, atau kupu-kupu.",
+      "reason": "Definisi penyerbukan dan variasi bantuan dipertahankan; contoh tidak diwajibkan hadir bersama."
+    },
+    {
+      "number": 100,
+      "id": 69898,
+      "passage": 25,
+      "key": "B",
+      "answer": "Angin juga disebut membantu perpindahan serbuk sari; dua hewan hanya contoh bantuan lain, sehingga jumlah contoh hewan tidak membatasi seluruh cara.",
+      "reason": "Angin eksplisit disebut sebagai cara bantuan selain hewan; dua contoh tidak menghapus kelompok bantuan lain."
+    }
+  ]
+}

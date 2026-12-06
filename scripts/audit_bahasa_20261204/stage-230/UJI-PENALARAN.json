@@ -1,0 +1,294 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "691a200f10402beaddccb160eb4752e72b0225a92bb136fff239d73542b884be",
+  "scope": "Separate semantic rereading of all40 difficult items; cardinal and body-relative directions, toy-board positions, marker order, turn composition, abstract constraints, displacement, duration and exact visual labels. Manual reasoned checks, not empirical Olympiad calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 35162,
+      "key": "D",
+      "answer": "G–D–A–B–C",
+      "reason": "Toy board edges G-D,D-A,A-B,B-C each unit; B included, E not used. Other candidate sequences fail one of the printed game constraints."
+    },
+    {
+      "number": 62,
+      "id": 35164,
+      "key": "A",
+      "answer": "satu petak east dari awal; menghadap south",
+      "reason": "Start east, left=>north2, right=>east1, right=>south2; displacement (1,0), final south."
+    },
+    {
+      "number": 63,
+      "id": 35166,
+      "key": "D",
+      "answer": "B; STAR",
+      "reason": "Printed marker order start,A,star,B,circle makes B first left arrow after star, not first after start."
+    },
+    {
+      "number": 64,
+      "id": 35168,
+      "key": "D",
+      "answer": "east one, south one, west two",
+      "reason": "Invert last move west1 to east1, north1 to south1, east2 to west2, in reverse order on abstract board."
+    },
+    {
+      "number": 65,
+      "id": 35170,
+      "key": "C",
+      "answer": "4 ruas",
+      "reason": "Toy board D-A erased; G-D-A invalid, G-D-E-B-A valid4. Grid bipartite parity prevents3; no two-step alternative."
+    },
+    {
+      "number": 66,
+      "id": 35172,
+      "key": "A",
+      "answer": "arah hadap masing-masing pion saat di X",
+      "reason": "Position X fixed but left is relative, so require direction both arrow tokens face before turn; other data not sufficient."
+    },
+    {
+      "number": 67,
+      "id": 35174,
+      "key": "C",
+      "answer": "R north; B south",
+      "reason": "Each pair right+left and left+right sums zero quarter turns. R stays north, B stays south."
+    },
+    {
+      "number": 68,
+      "id": 35176,
+      "key": "D",
+      "answer": "The star is on your right.",
+      "reason": "Start east arrow turns around west; north vector lies to right of west-facing arrow, star position unchanged."
+    },
+    {
+      "number": 69,
+      "id": 35178,
+      "key": "B",
+      "answer": "dua petak south; menghadap west",
+      "reason": "New turns all right: north→east1→south2→west1. Horizontal cancels; south2 and final west."
+    },
+    {
+      "number": 70,
+      "id": 35180,
+      "key": "B",
+      "answer": "I–H–G–D–A",
+      "reason": "On abstract board four unit edges, visits H and avoids omitted E. Other sequences fail bonus or unavailable E."
+    },
+    {
+      "number": 71,
+      "id": 35182,
+      "key": "B",
+      "answer": "Go past the tree and stop at the bench.",
+      "reason": "Marker row: start, tree, bench, bridge, cafe. Only bench strictly between tree and bridge."
+    },
+    {
+      "number": 72,
+      "id": 35184,
+      "key": "A",
+      "answer": "tujuan sama; urutan ruas berbeda",
+      "reason": "Vector addition east2+north1 commutes with north1+east2 for target, first legs different on toy grid."
+    },
+    {
+      "number": 73,
+      "id": 35186,
+      "key": "D",
+      "answer": "B; north",
+      "reason": "G facing north moves D; right east to E; left north to B. Endpoint B facing north."
+    },
+    {
+      "number": 74,
+      "id": 35188,
+      "key": "D",
+      "answer": "The shop is between the school and the clinic.",
+      "reason": "On stated card row, school west of shop, clinic east of shop. Middle card shop."
+    },
+    {
+      "number": 75,
+      "id": 35190,
+      "key": "C",
+      "answer": "satu petak east dari A, menghadap west",
+      "reason": "Right turn north→east, two units; around west, one unit back gives net east1 final west."
+    },
+    {
+      "number": 76,
+      "id": 35192,
+      "key": "D",
+      "answer": "A kini di kanan, B kini di kiri; kedua tanda tetap pada tempatnya",
+      "reason": "North facing left=west, right=east. South facing left=east and right=west, so side names swap while fixed marks don't."
+    },
+    {
+      "number": 77,
+      "id": 35194,
+      "key": "A",
+      "answer": "sama-sama E dari titik awal berbeda",
+      "reason": "D to east adjacent E; H to north adjacent E. Distinct starts, same letter."
+    },
+    {
+      "number": 78,
+      "id": 35196,
+      "key": "B",
+      "answer": "aksi go past dan turn right tertukar; tujuan square sudah benar",
+      "reason": "Source circle passed, star turns, square stop; copy circle turn, star passed. First two action-to-marker links wrong; last preserved."
+    },
+    {
+      "number": 79,
+      "id": 35198,
+      "key": "B",
+      "answer": "satu ruas east dari B",
+      "reason": "Token R net (east3,north0), B net east2, difference east1."
+    },
+    {
+      "number": 80,
+      "id": 35200,
+      "key": "A",
+      "answer": "4 ruas; ya, lewat B–C–F",
+      "reason": "Toy A to I Manhattan distance4; sequence A-B-C-F-I has4 and uses no E, achieves lower bound."
+    },
+    {
+      "number": 81,
+      "id": 35202,
+      "key": "D",
+      "answer": "one left turn",
+      "reason": "Three right quarter turns =+3 mod4=−1 quarter. Equivalent orientation one left."
+    },
+    {
+      "number": 82,
+      "id": 35204,
+      "key": "C",
+      "answer": "A lalu B dan B lalu A sama-sama berakhir east",
+      "reason": "Left −1, around+2; sum+1 either order from north, final east."
+    },
+    {
+      "number": 83,
+      "id": 35206,
+      "key": "A",
+      "answer": "B; panah hijau pertama pada deret A–B–C",
+      "reason": "Filter green among A(gray),B,C(green); earliest B, not last or all arrows."
+    },
+    {
+      "number": 84,
+      "id": 35208,
+      "key": "B",
+      "answer": "kanan M dan kanan G",
+      "reason": "G faces south, right west; M initially north sees west left, after half-turn faces south, right west like G."
+    },
+    {
+      "number": 85,
+      "id": 35210,
+      "key": "C",
+      "answer": "H–E–D–G",
+      "reason": "Toy directed connector permits G→H only. H-E-D-G three legal edges; H-I-G lacks I-G; long alternative five. Three is minimum for this board."
+    },
+    {
+      "number": 86,
+      "id": 35212,
+      "key": "D",
+      "answer": "east lalu north",
+      "reason": "Circle west of star so first east; square north of star so second north. Relative card positions, not actual site."
+    },
+    {
+      "number": 87,
+      "id": 35214,
+      "key": "B",
+      "answer": "tujuan sama; R memakai dua ruas lebih banyak",
+      "reason": "R vector north2+east1−north1 = (1,1), path length4; L same vector length2. Difference2."
+    },
+    {
+      "number": 88,
+      "id": 35216,
+      "key": "B",
+      "answer": "SQUARE",
+      "reason": "Bottom row HEART,SQUARE,DIAMOND. Middle column opposite CIRCLE, directly adjacent HEART and west of DIAMOND uniquely square."
+    },
+    {
+      "number": 89,
+      "id": 35218,
+      "key": "B",
+      "answer": "I; east",
+      "reason": "E facing west turns left south to H; next left east to I. Endpoint I orientation east."
+    },
+    {
+      "number": 90,
+      "id": 35220,
+      "key": "B",
+      "answer": "dua: east–north dan north–east",
+      "reason": "Two unit moves to offset(1,1) require one east one north. Exactly two permutations."
+    },
+    {
+      "number": 91,
+      "id": 35222,
+      "key": "B",
+      "answer": "empat menit; B",
+      "reason": "START index0 to C index3 three lines, return B index2 one line. Four minutes at one per line."
+    },
+    {
+      "number": 92,
+      "id": 35224,
+      "key": "D",
+      "answer": "Wait here.",
+      "reason": "First north1 and third south1 cancel. Need middle zero displacement; Wait here supplies it, other positive moves do not."
+    },
+    {
+      "number": 93,
+      "id": 35226,
+      "key": "C",
+      "answer": "09.02; pion biru menunggu satu menit",
+      "reason": "Toy red A→B duration2 gives09:02; blue C→B duration1 gives09:01. Max arrival09:02, blue waits1."
+    },
+    {
+      "number": 94,
+      "id": 35228,
+      "key": "B",
+      "answer": "START→A→B; ruas terakhir ke C tidak dipakai",
+      "reason": "Instead B for C updates terminal point; prefix START,A,B retained as required."
+    },
+    {
+      "number": 95,
+      "id": 35230,
+      "key": "C",
+      "answer": "ya, empat ruas lewat D–A–B",
+      "reason": "On toy board with central E and incident connectors absent, G-D-A-B-C remains valid4. No diagonals."
+    },
+    {
+      "number": 96,
+      "id": 35232,
+      "key": "C",
+      "answer": "Q dan panah B; STAR dilewati lebih dahulu",
+      "reason": "Verified source move past star then next left arrow gives after relation and B, not A before star."
+    },
+    {
+      "number": 97,
+      "id": 35234,
+      "key": "B",
+      "answer": "masih satu petak east; gerak east dua hanya dibalas west satu",
+      "reason": "east2−west1=east1; north1−south1=0. Presence of opposing directions alone not cancellation."
+    },
+    {
+      "number": 98,
+      "id": 35236,
+      "key": "A",
+      "answer": "2 ruas tambahan",
+      "reason": "Toy D→F ordinarily two via E; omitted E requires4 along top or bottom row; delta4−2=2."
+    },
+    {
+      "number": 99,
+      "id": 35238,
+      "key": "A",
+      "answer": "north",
+      "reason": "Left−1 + around2 + right1 =2 quarter turns. If final south, initial opposite north."
+    },
+    {
+      "number": 100,
+      "id": 35240,
+      "key": "C",
+      "answer": "Turn right, move to I; turn left, move past F to C.",
+      "reason": "H north→right east to I; left north to F then C; exactly three edges, F bonus and E excluded."
+    }
+  ],
+  "supplemental_toy_board_assertions": {
+    "status": "passed",
+    "graph_checks": 8,
+    "orientation_checks": 6,
+    "scope": "Nine letter tiles only, no map or real place."
+  }
+}

@@ -1,1136 +1,1143 @@
-# Jaringan layanan dan jejak — kelas 4 SD
+# Jaringan layanan dan jejak — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Dua komputer di kelas terhubung agar dapat bertukar berkas. Hubungan itu merupakan contoh ....
+## 1. Mudah — ID 42042
 
-A. dua salinan yang pasti sama isinya
-B. jaringan komputer
-C. satu berkas dengan dua judul
-D. izin mengubah semua berkas
+Dua komputer sekolah dapat saling bertukar berkas melalui hubungan data. Hubungan beberapa perangkat itu disebut ...
 
-**Kunci: B.** Jaringan menghubungkan perangkat untuk pertukaran data. Hubungan perangkat berbeda dari kesamaan isi berkas atau hak mengubahnya.
+- **A.** Folder bersama.
+- **B.** Jaringan komputer.
+- **C.** Salinan berkas.
+- **D.** Aplikasi pembaca.
 
-## 2. Mudah
+**Kunci: B.** Jaringan menghubungkan perangkat untuk pertukaran data. Berbagi folder merupakan salah satu kegiatan yang dapat menggunakan jaringan.
 
-Pada pengiriman gambar dari perangkat Rani ke perangkat guru, perangkat guru menjadi ....
+## 2. Mudah — ID 42044
 
-A. perangkat asal gambar
-B. penerima gambar
-C. judul gambar
-D. pengirim gambar
+Dengan arahan guru, Rani mengirim gambar karyanya dari tablet ke komputer guru. Apa peran komputer guru dalam pengiriman tersebut?
 
-**Kunci: B.** Rani merupakan pengirim dan perangkat guru merupakan tujuan yang menerima gambar. Judul menerangkan nama berkas, sedangkan perangkat asal berada di sisi pengiriman; keduanya berbeda dari penerima.
+- **A.** Pengirim asal.
+- **B.** Penerima.
+- **C.** Judul pesan.
+- **D.** Pembuat gambar.
 
-## 3. Mudah
+**Kunci: B.** Gambar berangkat dari tablet Rani dan ditujukan ke komputer guru. Komputer tujuan menjadi penerima pada pengiriman itu.
 
-Jaringan setempat yang tidak terhubung ke internet ....
+## 3. Mudah — ID 42046
 
-A. otomatis mengizinkan setiap berkas dibaca semua orang
-B. masih dapat dipakai bertukar data di antara perangkatnya jika sarana dan izin mendukung
-C. pasti tidak mempunyai hubungan antarperangkat sama sekali
-D. membuktikan semua perangkat rusak
+Sekolah mempunyai jaringan setempat yang tidak terhubung ke internet. Dua komputer terhubung ke jaringan tersebut dengan izin berbagi yang sesuai. Apakah keduanya tetap dapat bertukar data lokal?
 
-**Kunci: B.** Jaringan setempat dan internet bukan hal yang sama. Pertukaran lokal dapat berjalan tanpa hubungan luar, tetapi tetap memerlukan sarana serta hak akses yang sesuai.
+- **A.** Tidak, semua jaringan harus selalu terhubung internet.
+- **B.** Bisa, jika layanan pertukaran lokal yang diperlukan tersedia.
+- **C.** Tidak, dua komputer baru bisa terhubung jika mempunyai nama sama.
+- **D.** Bisa, tetapi setiap berkas harus otomatis menjadi milik umum.
 
-## 4. Mudah
+**Kunci: B.** Jaringan lokal dapat menghubungkan perangkat tanpa jaringan luar. Pertukaran tetap bergantung sarana dan izin penggunaan.
 
-Pada peta jaringan ini, perangkat yang langsung terhubung ke H tanpa melalui J ialah ....
+## 4. Mudah — ID 42048
 
 
-![Ilustrasi soal](gambar/004-1.png)
 
+![Ilustrasi soal](gambar/05-jaringan-setempat.png)
 
+ Pada peta model jaringan kelas, titik H mempunyai beberapa garis. Perangkat murid mana yang langsung terhubung ke H tanpa melalui J?
 
-A. B dan C
-B. A dan B
-C. A dan S
-D. C dan S
+- **A.** A dan C.
+- **B.** A dan B.
+- **C.** A dan S.
+- **D.** C dan S.
 
-**Kunci: B.** Garis A–H serta B–H terlihat langsung. C/S terhubung ke J; untuk menuju H dari keduanya perlu melewati J pada peta ini.
+**Kunci: B.** Garis dari A serta B langsung berujung di H. C dan penyimpanan S terhubung langsung ke J.
 
-## 5. Mudah
+## 5. Mudah — ID 42050
 
-Sebelum mengirim berkas, hal yang perlu dicocokkan dengan tujuan kegiatan ialah ....
+Dina hendak mengirim laporan jumlah tanaman kepada guru. Sebelum mengirim, dua hal apa yang paling perlu dipastikan?
 
-A. apakah berkas pernah dibuka tanpa memeriksa penerima kini
-B. isi yang dikirim dan penerima yang dituju
-C. nama berkas saja tanpa melihat isinya
-D. tanda terkirim dari kegiatan sebelumnya saja
+- **A.** Ukuran ikon dan warna layar.
+- **B.** Isi laporan yang dipilih dan penerima yang dituju.
+- **C.** Jumlah gambar lama dan nama aplikasi.
+- **D.** Tanggal seluruh kiriman sebelumnya tanpa melihat kiriman baru.
 
-**Kunci: B.** Isi serta tujuan perlu dicocokkan agar data yang sesuai dikirim kepada pihak yang sesuai. Nama, keberhasilan kiriman sebelumnya, dan pernah dibuka tidak menggantikan pemeriksaan isi serta penerima sekarang.
+**Kunci: B.** Memeriksa isi mencegah salah lampiran, sedangkan memeriksa penerima mencegah salah tujuan. Kedua pemeriksaan diperlukan pada kiriman saat ini.
 
-## 6. Mudah
+## 6. Mudah — ID 42052
 
-Guru memberi izin melihat sebuah dokumen, tetapi tidak mengubahnya. Izin itu berarti ....
+Farel diberi hak melihat dokumen kelas yang dikelola guru. Apa yang diizinkan oleh hak tersebut?
 
-A. semua kalimat boleh diganti karena dokumen dapat dibuka
-B. pemilik dokumen telah berganti kepada pembaca
-C. dokumen dapat dibaca sesuai aksesnya, bukan otomatis boleh disunting
-D. semua orang lain otomatis mendapat izin yang sama
+- **A.** Menyunting isi dokumen sebagai penyusun baru.
+- **B.** Menetapkan pemilik baru dokumen.
+- **C.** Membaca dokumen sesuai batas akses yang diberikan.
+- **D.** Menetapkan hak semua anggota kelas.
 
-**Kunci: C.** Izin melihat dan mengubah merupakan hak berbeda. Dapat membuka dokumen tidak otomatis memindahkan kepemilikan atau memberi hak pada orang lain.
+**Kunci: C.** Hak melihat berbeda dari hak menyunting dan mengatur akses. Izin yang diberikan sesuai kebutuhan membaca.
 
-## 7. Mudah
+## 7. Mudah — ID 42054
 
-Berbagi foto teman perlu memperhatikan ....
+Lia ingin membagikan foto kegiatan yang memperlihatkan wajah temannya. Apa yang perlu diperhatikan terlebih dahulu?
 
-A. persetujuan pihak terkait serta tujuan dan tempat berbagi
-B. hanya apakah tombol kirim dapat ditekan
-C. anggapan foto yang diterima selalu bebas diteruskan
-D. hanya apakah fotonya berwarna terang
+- **A.** Persetujuan pihak yang terlihat, tujuan berbagi, dan siapa yang dapat melihat foto.
+- **B.** Warna latar foto saja.
+- **C.** Jumlah foto yang sudah dimiliki Lia.
+- **D.** Kecepatan jaringan tanpa melihat isi foto.
 
-**Kunci: A.** Kemampuan teknis mengirim berbeda dari izin serta kepantasan berbagi. Foto perlu diperiksa dan persetujuan diperhatikan, termasuk jika foto diterima dari orang lain.
+**Kunci: A.** Kemampuan mengirim tidak otomatis berarti izin berbagi. Persetujuan, isi, serta jangkauan penerima perlu diperhatikan bersama pendamping.
 
-## 8. Mudah
+## 8. Mudah — ID 42056
 
-Tautan berkas yang hanya diizinkan untuk kelompok tertentu ....
+Guru membagikan tautan terbatas kepada kelompok Melati. Apabila kelompok lain melihat tautan itu, apakah mereka otomatis boleh membuka berkas?
 
-A. menghapus seluruh batas izin setelah dikirim sekali
-B. otomatis memberikan hak mengubah kepada penerima baru
-C. belum tentu dapat dibuka orang di luar kelompok meskipun mereka memiliki tautannya
-D. selalu dapat dibuka semua orang yang menyalinnya
+- **A.** Ya, setiap tautan selalu memberi akses kepada semua orang.
+- **B.** Ya, membuka tautan selalu berarti boleh menyunting.
+- **C.** Belum tentu; akses mengikuti izin yang berlaku.
+- **D.** Tidak, bahkan anggota Melati tidak boleh membukanya.
 
-**Kunci: C.** Tautan menunjukkan tujuan berkas, sedangkan akses ditentukan pengaturan serta izin. Memiliki tautan tidak selalu berarti mempunyai hak membuka.
+**Kunci: C.** Tautan menunjukkan lokasi suatu berkas. Pengaturan akses menentukan siapa yang berhak membuka atau melakukan tindakan lain.
 
-## 9. Mudah
+## 9. Mudah — ID 42058
 
-Perangkat terhubung dengan Wi-Fi berarti hubungan datanya dapat memakai ....
+Tablet terhubung ke jaringan Wi-Fi sekolah. Sarana apa yang membawa hubungan data tanpa kabel langsung ke tablet?
 
-A. kabel jaringan yang wajib dipasang ke setiap perangkat meski memakai Wi-Fi
-B. akses internet yang pasti tersedia pada setiap hubungan Wi-Fi
-C. gelombang radio, bukan harus kabel ke setiap perangkat
-D. izin membuka semua berkas yang otomatis diberikan oleh Wi-Fi
+- **A.** Kertas catatan.
+- **B.** Cahaya layar tablet saja.
+- **C.** Gelombang radio.
+- **D.** Isi berkas yang disimpan.
 
-**Kunci: C.** Wi-Fi menghubungkan perangkat lewat radio; tidak harus ada kabel jaringan pada setiap perangkat. Hubungan Wi-Fi sendiri belum menjamin internet tersedia atau seluruh berkas boleh diakses.
+**Kunci: C.** Wi-Fi memakai komunikasi radio. Tersambung Wi-Fi tidak otomatis berarti internet tersedia atau semua berkas boleh dibaca.
 
-## 10. Mudah
+## 10. Mudah — ID 42060
 
-Pada simulasi pesan, label “tujuan B” berguna untuk ....
+Pada permainan kirim kartu, Seno menuliskan “tujuan B” pada amplop rekaan. Apa fungsi label tersebut?
 
-A. mengarahkan pesan ke penerima B
-B. membuat isi pesan pasti benar
-C. memberi izin menyebarkan pesan kepada siapa pun
-D. menentukan siapa pemilik semua perangkat
+- **A.** Menentukan penerima kartu.
+- **B.** Menentukan siapa penulis semua kartu.
+- **C.** Menjamin isi kartu benar.
+- **D.** Menentukan berapa kali pesan telah dibaca.
 
-**Kunci: A.** Label tujuan membantu pengantaran. Mengetahui alamat tujuan dalam model tidak membuktikan kebenaran isi atau izin meneruskannya.
+**Kunci: A.** Label tujuan membantu pengantaran kartu kepada B. Isi dan status pembacaan perlu informasi lain.
 
-## 11. Mudah
+## 11. Mudah — ID 42062
 
-Jika layar menampilkan “menunggu pengiriman”, keadaan yang sesuai ialah ....
+Layar aplikasi latihan menampilkan “menunggu pengiriman”. Apakah penerima sudah pasti mendapat pesan?
 
-A. penerima pasti sudah membaca pesan
-B. pengiriman belum dinyatakan selesai oleh sistem itu
-C. isi pesan pasti sudah dibalas
-D. seluruh salinan di perangkat lain sudah dihapus
+- **A.** Sudah, karena pesan terlihat di layar pengirim.
+- **B.** Belum; sistem belum menyatakan pengiriman selesai.
+- **C.** Sudah, karena menunggu berarti dibaca.
+- **D.** Belum, dan itu membuktikan pesan pasti rusak.
 
-**Kunci: B.** Status menunggu berbeda dari selesai dikirim, diterima, atau dibaca. Arti status mengikuti penjelasan sistem dan tidak diperluas ke tahap lain tanpa bukti.
+**Kunci: B.** Status menunggu hanya menunjukkan tahap pengiriman belum selesai menurut sistem. Belum ada bukti pesan sampai atau dibaca.
 
-## 12. Mudah
+## 12. Mudah — ID 42064
 
-Mengirim kata sandi akun kelas kepada teman agar ia membuka satu gambar ....
+Teman perlu melihat satu gambar tugas yang ada pada akun sekolah. Apa cara berbagi yang paling sesuai?
 
-A. selalu diperlukan setiap kali berbagi satu gambar
-B. sama saja dengan mengirim tautan gambar terbatas
-C. bukan pengganti pemberian akses yang sesuai lewat pendamping
-D. hanya memberi izin atas gambar itu tanpa membuka akses lain
+- **A.** Anggap teman sudah mendapat akses karena mengetahui nama gambar.
+- **B.** Beri tahu teman judul gambar saja dan anggap izin sudah diberikan.
+- **C.** Minta guru mengatur akses ke gambar yang dibutuhkan; rahasia akun tetap tidak dibagikan.
+- **D.** Buat daftar semua gambar tanpa meninjau kebutuhan akses.
 
-**Kunci: C.** Kata sandi dapat membuka akses lebih luas daripada satu gambar. Berbagi sebaiknya diatur sesuai tujuan dengan pendamping, bukan membagikan rahasia akun.
+**Kunci: C.** Akses seharusnya diberikan hanya pada bahan yang diperlukan. Rahasia akun tidak diperlukan untuk mengatur izin berbagi yang sesuai.
 
-## 13. Mudah
+## 13. Mudah — ID 42066
 
-Pada model jaringan, sebuah garis putus antara dua titik menandakan ....
+Pada papan jaringan rekaan, garis antara P dan Q dicoret untuk menunjukkan hubungan tidak tersedia. Apa yang berarti pada model itu?
 
-A. semua berkas di kedua titik otomatis berubah nama
-B. kedua titik pasti menjadi satu perangkat
-C. izin semua pengguna otomatis bertambah
-D. hubungan melalui garis itu sedang tidak dapat dipakai
+- **A.** Nama berkas P otomatis berubah menjadi Q.
+- **B.** Isi semua berkas di Q menjadi kosong.
+- **C.** P dan Q menjadi satu perangkat.
+- **D.** Data tidak dapat melewati garis P–Q saat ini.
 
-**Kunci: D.** Garis menunjukkan hubungan. Terputusnya satu hubungan tidak dengan sendirinya menerangkan keadaan nama berkas, jumlah perangkat, atau hak akses.
+**Kunci: D.** Garis mewakili hubungan antar titik. Ketersediaan hubungan tidak menentukan perubahan isi, nama berkas atau identitas perangkat.
 
-## 14. Mudah
+## 14. Mudah — ID 42068
 
-Saat menerima kiriman yang membuat tidak nyaman, murid sebaiknya ....
+Sebuah pesan membuat murid takut dan tidak nyaman. Apa langkah yang paling aman?
 
-A. meneruskannya ke seluruh grup agar semua menilai
-B. mengirim data pribadi sebagai balasan
-C. menganggap harus menjawab karena pesan sudah diterima
-D. berhenti berinteraksi dengan kiriman itu dan meminta bantuan orang dewasa tepercaya
+- **A.** Anggap harus menjawab karena pesan sudah diterima.
+- **B.** Simpan rasa tidak nyaman tanpa meminta bantuan.
+- **C.** Nilai keamanan pesan hanya berdasarkan gambar profil.
+- **D.** Hentikan interaksi dan cari bantuan orang dewasa tepercaya.
 
-**Kunci: D.** Mencari bantuan memberi dukungan tanpa memperluas penyebaran. Menerima pesan tidak membuat seseorang wajib membalas atau mengungkap data pribadi.
+**Kunci: D.** Murid tidak wajib membalas pesan yang membuatnya tidak nyaman. Pendamping dapat membantu menangani keadaan tanpa memperluas paparan.
 
-## 15. Mudah
+## 15. Mudah — ID 42070
 
-Dalam kegiatan sekolah, nama kode kelompok dipakai pada hasil pengamatan tanpa nama anak. Tujuan pilihan itu ialah ....
+Pada laporan pengamatan, guru meminta kelompok hanya menulis kode petak dan jumlah tanaman, tanpa nama murid. Apa manfaat aturan tersebut?
 
-A. mengurangi informasi identitas yang ikut dibagikan
-B. menghilangkan kebutuhan izin untuk semua jenis berbagi
-C. membuktikan semua data pasti benar
-D. membuat berkas tidak mungkin disalin siapa pun
+- **A.** Mengurangi informasi identitas yang ikut dibagikan.
+- **B.** Menjamin semua angka pengamatan benar.
+- **C.** Membuat berkas tidak memerlukan pemeriksaan lagi.
+- **D.** Menjadikan semua penonton pemilik laporan.
 
-**Kunci: A.** Pengurangan identitas membantu membatasi data yang terungkap. Nama kode tidak otomatis menjamin kebenaran, menghapus izin, atau mencegah semua salinan.
+**Kunci: A.** Kode petak dapat mencukupi kebutuhan pengamatan. Mengurangi informasi identitas membatasi paparan yang tidak perlu, tetapi isi dan izin tetap perlu diperiksa.
 
-## 16. Mudah
+## 16. Mudah — ID 42072
 
 Berkas yang telah diunduh menjadi salinan di perangkat lain ....
 
-A. otomatis selalu mengikuti setiap perubahan berkas asal
-B. pasti hilang dari semua perangkat saat tautan asal berubah
-C. dapat tetap ada meskipun akses ke berkas asal kemudian ditutup
-D. pasti tidak dapat dibuka tanpa melihat judul asal
+- **A.** otomatis selalu mengikuti setiap perubahan berkas asal
+- **B.** pasti hilang dari semua perangkat saat tautan asal berubah
+- **C.** dapat tetap ada meskipun akses ke berkas asal kemudian ditutup
+- **D.** pasti tidak dapat dibuka tanpa melihat judul asal
 
 **Kunci: C.** Salinan yang sudah tersimpan merupakan objek terpisah, kecuali model aplikasi menyatakan hubungan lain. Menutup akses asal tidak menjamin semua salinan lama ikut terhapus.
 
-## 17. Mudah
+## 17. Mudah — ID 42074
 
-Guru meminta murid melihat bahan melalui akun sekolah yang sudah didampingi. Cara sesuai ialah ....
+Guru sudah menyiapkan akun dan cara membaca bahan pembelajaran. Apa yang sebaiknya dilakukan siswa?
 
-A. mengganti umur agar dapat mendaftar layanan lain
-B. membuka seluruh folder pribadi agar satu bahan terlihat
-C. mengikuti cara akses yang disiapkan tanpa membuat akun pribadi tambahan sendiri
-D. mengirim kata sandi kepada semua penerima
+- **A.** Anggap harus membuat akun tambahan untuk setiap dokumen.
+- **B.** Anggap setiap bahan memerlukan proses pendaftaran berbeda.
+- **C.** Gunakan akses yang disiapkan dengan arahan guru, sesuai kebutuhan kegiatan.
+- **D.** Berikan akses lebih luas daripada yang diperlukan tugas.
 
-**Kunci: C.** Kegiatan yang disiapkan dapat dilakukan sesuai pendampingan dan batas akses. Tidak perlu memperluas akun atau data melebihi keperluan tugas.
+**Kunci: C.** Kegiatan dapat menggunakan akses yang telah disediakan sesuai usia dan pendampingan. Tidak perlu memperluas akses pribadi melebihi kebutuhan.
 
-## 18. Mudah
+## 18. Mudah — ID 42076
 
-Dalam simulasi, hak komentar mengizinkan catatan saran tetapi tidak mengubah teks utama. Tindakan yang sesuai ialah ....
+Pada aplikasi latihan, Mira boleh memberi komentar tetapi tidak mengubah teks utama. Tindakan mana termasuk hak tersebut?
 
-A. menghapus berkas utama setelah memberi saran
-B. mengubah nama pemilik menjadi nama pemberi saran
-C. menuliskan saran pada ruang komentar
-D. mengganti seluruh teks utama tanpa persetujuan
+- **A.** Menetapkan versi draf sebagai karya akhir.
+- **B.** Menentukan siapa yang menjadi penyunting lain.
+- **C.** Menulis usulan perbaikan pada ruang komentar.
+- **D.** Mengubah judul utama sebagai pemilik dokumen.
 
-**Kunci: C.** Hak komentar pada model ini terbatas pada saran. Mengubah isi utama, menghapus, dan mengganti kepemilikan merupakan kewenangan lain yang tidak diberikan.
+**Kunci: C.** Komentar memberi jalan menyampaikan saran tanpa mengubah isi utama. Menetapkan versi atau mengelola hak merupakan kewenangan terpisah.
 
-## 19. Mudah
+## 19. Mudah — ID 42078
 
-Jaringan yang dipakai bersama dapat membantu kelas ....
+Komputer kelas terhubung ke satu folder gambar pembelajaran yang disiapkan guru. Manfaat apa yang dapat diperoleh?
 
-A. menggunakan sumber tertentu secara bersama sesuai izin
-B. menyamakan semua perangkat menjadi satu benda fisik
-C. menganggap semua data setiap pengguna menjadi milik semua orang
-D. menghapus kebutuhan memeriksa penerima
+- **A.** Murid yang berizin dapat memakai bahan pembelajaran bersama.
+- **B.** Semua berkas pribadi otomatis menjadi bahan kelas.
+- **C.** Setiap komputer menjadi satu berkas yang sama.
+- **D.** Setiap siswa memperoleh hak mengubah seluruh sumber.
 
-**Kunci: A.** Sumber jaringan dapat digunakan bersama dengan pengaturan yang tepat. Berbagi sarana tidak menghapus kepemilikan data atau pemeriksaan tujuan.
+**Kunci: A.** Jaringan membantu penggunaan bahan yang diizinkan bersama. Berbagi sarana tidak menjadikan semua data bebas digunakan.
 
-## 20. Mudah
+## 20. Mudah — ID 42080
 
-Nama pengirim yang dikenal pada layar ....
+Pesan dari nama yang terlihat dikenal mengajukan permintaan tidak biasa. Apa yang sebaiknya dilakukan anak?
 
-A. menggantikan kebutuhan bertanya saat ada permintaan aneh
-B. masih perlu dicocokkan dengan konteks; nama saja belum menjamin setiap permintaan aman
-C. memberi izin otomatis membagikan data teman
-D. membuktikan semua permintaan pada pesan boleh dituruti
+- **A.** Anggap nama yang dikenal menjamin seluruh isi aman.
+- **B.** Periksa permintaan bersama pendamping melalui cara yang sudah dipercaya.
+- **C.** Nilai berdasarkan panjang nama pengirim saja.
+- **D.** Anggap semua permintaan pasti sesuai tugas bila gambar profil sama.
 
-**Kunci: B.** Nama yang tampil dapat disalahgunakan atau tidak cukup menjelaskan konteks. Permintaan tak biasa perlu diperiksa bersama pendamping, bukan langsung dipercaya hanya dari nama.
+**Kunci: B.** Nama yang tampak belum menjamin siapa pengirim atau apakah permintaan sesuai tujuan. Pendamping membantu memastikan konteks.
 
-## 21. Mudah
+## 21. Mudah — ID 42082
 
-Sebuah pesan berisi nama lengkap, nomor telepon, dan alamat rumah. Sebelum dibagikan untuk tugas menghitung jumlah pot, kelas perlu ....
+Kelas akan membagikan tabel jumlah pot, tetapi drafnya juga memuat rincian pribadi pengamat yang tidak diperlukan. Bagian mana yang sebaiknya disertakan?
 
-A. mengirim ke lebih banyak grup agar cepat diperiksa
-B. menganggap semua rincian diperlukan karena berada dalam satu pesan
-C. menilai kebutuhan lalu menghilangkan rincian pribadi yang tidak diperlukan dengan pendamping
-D. menambah tanggal lahir agar data lebih lengkap
+- **A.** Judul saja tanpa data yang diminta.
+- **B.** Semua kolom hanya karena sudah ada dalam draf.
+- **C.** Kode petak dan jumlah pot yang diizinkan, tanpa rincian pribadi yang tidak diperlukan.
+- **D.** Rincian pribadi sebagai pengganti jumlah pot.
 
-**Kunci: C.** Tujuan menghitung pot tidak otomatis membutuhkan identitas pribadi. Membatasi data sesuai tujuan mengurangi paparan yang tidak perlu.
+**Kunci: C.** Tujuan berbagi menentukan data mana yang diperlukan. Ringkasan kode petak dan jumlah pot dapat memenuhi tugas tanpa memaparkan data pribadi.
 
-## 22. Mudah
+## 22. Mudah — ID 42084
 
-Pada latihan kertas, satu kartu bertanda “sudah diterima B” berarti ....
+Pada permainan pengiriman, kartu mempunyai stempel “diterima B”. Apa yang diketahui dari stempel tersebut?
 
-A. pengirim telah memperoleh balasan B
-B. B pasti sudah memahami dan menyetujui seluruh isi
-C. B telah menerima menurut catatan model, belum tentu sudah membaca
-D. semua anggota kelas sudah menerima kartu yang sama
+- **A.** B pasti sudah setuju dengan isi kartu.
+- **B.** Pengirim sudah memperoleh jawaban dari B.
+- **C.** Kartu telah sampai pada B menurut aturan permainan, tetapi belum tentu dibaca.
+- **D.** Seluruh kelompok telah membuka kartu.
 
-**Kunci: C.** Menerima, membaca, memahami, menyetujui, dan membalas merupakan tahap berbeda. Tanda penerimaan hanya menyatakan tahap yang didefinisikan.
+**Kunci: C.** Tanda terima hanya menunjukkan tahap penerimaan. Membaca, memahami, menyetujui, dan membalas membutuhkan bukti terpisah.
 
-## 23. Mudah
+## 23. Mudah — ID 42086
 
-Jika ingin membagikan hasil kelompok ke penerima baru yang belum termasuk izin, langkah yang sesuai ialah ....
+Guru mengizinkan laporan dibagikan kepada kelompok A. Kelompok B juga meminta laporan itu. Apa langkah yang tepat sebelum menambah penerima?
 
-A. menganggap penerima baru pasti sudah menyetujui karena dikenal
-B. mengganti nama berkas agar batas izin hilang
-C. menganggap izin kepada satu orang selalu mencakup semua orang
-D. menanyakan perluasan izin dan menyiapkan versi yang boleh dibagi
+- **A.** Anggap kedua kelompok selalu memperoleh izin sama.
+- **B.** Jadikan kemiripan nama kelompok sebagai bukti izin.
+- **C.** Anggap permintaan sudah sama dengan izin diberikan.
+- **D.** Tanyakan kepada pihak yang berwenang apakah izin dapat diperluas.
 
-**Kunci: D.** Izin mempunyai cakupan penerima serta tujuan. Menambah penerima perlu diperiksa, bukan disahkan hanya dengan pergantian nama berkas atau kedekatan pribadi.
+**Kunci: D.** Izin berlaku pada penerima dan tujuan tertentu. Menambah penerima perlu persetujuan, bukan dianggap sah hanya dari permintaan.
 
-## 24. Mudah
+## 24. Mudah — ID 42088
 
-Gambar hasil karya kelas sudah dapat dibuka. Ini membuktikan ....
+Rani berhasil membuka gambar proyek melalui akses yang diberikan. Apa yang dapat dipastikan dari keberhasilan itu?
 
-A. akses membuka pada keadaan itu berhasil, tetapi belum membuktikan hak meneruskan atau mengubah
-B. gambar otomatis bebas dikirim ke grup mana pun
-C. semua informasi di dalamnya pasti akurat
-D. semua penerima boleh menyuntingnya
+- **A.** Gambar dapat dibuka saat itu, tetapi hak membagikan atau mengubah merupakan hal berbeda.
+- **B.** Semua isi gambar pasti akurat.
+- **C.** Seluruh anggota kelas mendapat hak yang sama.
+- **D.** Rani otomatis menjadi pembuat gambar.
 
-**Kunci: A.** Keberhasilan membuka merupakan bukti satu fungsi akses. Hak mengubah, meneruskan, serta kebenaran isi tetap perlu diperiksa terpisah.
+**Kunci: A.** Keberhasilan membuka memberi bukti akses baca yang berhasil. Hak tindakan lain dan kebenaran isi belum ditentukan.
 
-## 25. Mudah
+## 25. Mudah — ID 42090
 
-Pesan latihan ditujukan kepada kelompok A, tetapi kolom penerima tertulis kelompok B. Sebelum kirim, yang perlu diperbaiki ialah ....
+Kartu pesan untuk kelompok Kenanga masih berlabel Melati. Bagian mana harus dicocokkan sebelum kartu dikirim?
 
-A. penerimanya agar sesuai tujuan
-B. panjang judul tanpa melihat penerima
-C. warna latar gambar saja
-D. urutan ikon pada layar saja
+- **A.** Label penerima menjadi kelompok Kenanga yang dimaksud.
+- **B.** Warna kertas kartu.
+- **C.** Jumlah huruf pada isi pesan.
+- **D.** Urutan ikon pada aplikasi.
 
-**Kunci: A.** Masalahnya pihak tujuan tidak cocok. Perubahan tampilan atau judul saja tidak mengarahkan pesan kepada kelompok yang dimaksud.
+**Kunci: A.** Label penerima menentukan tujuan. Perubahan warna atau judul saja tidak mengatasi kekeliruan tujuan.
 
-## 26. Mudah
+## 26. Mudah — ID 42092
 
-Internet dapat dijelaskan secara sederhana sebagai ....
+Perangkat di banyak tempat dapat bertukar data karena jaringan-jaringannya saling terhubung. Hubungan jaringan dalam jangkauan luas itu disebut ...
 
-A. nama lain setiap layar komputer
-B. satu berkas yang tersimpan di semua buku
-C. jaringan-jaringan yang saling terhubung dalam jangkauan luas
-D. semua izin pengguna yang disatukan
+- **A.** Satu folder pribadi.
+- **B.** Satu berkas bersama.
+- **C.** Internet.
+- **D.** Satu program cetak.
 
-**Kunci: C.** Internet menghubungkan banyak jaringan. Ia bukan satu berkas, layar, atau kumpulan izin yang membuat semua data bebas dibuka.
+**Kunci: C.** Internet menghubungkan banyak jaringan. Hak akses terhadap data tetap ditentukan secara terpisah.
 
-## 27. Mudah
+## 27. Mudah — ID 42094
 
-Dalam kegiatan mengirim hasil pengamatan, pratinjau lampiran berguna untuk ....
+Ketika memilih lampiran, layar memperlihatkan pratinjau dokumen. Apa manfaatnya?
 
-A. memeriksa apakah berkas dan isinya sesuai sebelum dikirim
-B. memberi izin baru atas foto semua orang dalam lampiran
-C. menghapus seluruh salinan lama secara otomatis
-D. menjamin semua penerima sudah membaca
+- **A.** Memastikan berkas dan isi yang dipilih sesuai kiriman sebelum dikirim.
+- **B.** Memastikan semua penerima sudah membacanya.
+- **C.** Memberikan persetujuan baru atas setiap gambar.
+- **D.** Memperbarui isi laporan secara otomatis.
 
-**Kunci: A.** Pratinjau membantu memeriksa pilihan berkas dan isi. Ia tidak menunjukkan keadaan pembaca atau menggantikan izin berbagi.
+**Kunci: A.** Pratinjau menunjukkan bahan yang akan dikirim. Pemeriksaan penerima, izin dan status pengiriman tetap diperlukan.
 
-## 28. Mudah
+## 28. Mudah — ID 42096
 
-Jika tombol “bagikan” tersedia pada aplikasi, hal itu ....
+Tombol Bagikan terlihat aktif pada layar sebuah aplikasi. Apa makna ketersediaan tombol itu?
 
-A. menunjukkan fitur teknis tersedia, bukan izin otomatis atas setiap isi
-B. membuktikan seluruh isi sudah bebas dipakai siapa pun
-C. menjamin penerima tidak dapat membuat salinan
-D. membuat semua penerima menjadi pemilik karya
+- **A.** Fitur berbagi tersedia, tetapi izin atas isi dan penerima tetap perlu diperiksa.
+- **B.** Semua gambar pada perangkat bebas digunakan.
+- **C.** Setiap orang otomatis memiliki akses baca.
+- **D.** Semua penerima menjadi pemilik berkas.
 
-**Kunci: A.** Fitur teknis dan izin berbeda. Pengguna tetap perlu memperhatikan isi, tujuan, penerima, dan pendampingan.
+**Kunci: A.** Fitur teknis memungkinkan suatu tindakan. Kepantasan dan hak melakukan tindakan harus ditentukan dari isi dan tujuan berbagi.
 
-## 29. Mudah
+## 29. Mudah — ID 42098
 
 Pada simulasi pengiriman, informasi “dari A ke C” menyebut ....
 
-A. dua nama folder yang pasti sama
-B. penerima A dan pengirim C
-C. dua izin yang selalu dapat dipertukarkan
-D. pengirim A dan penerima C
+- **A.** dua nama folder yang pasti sama
+- **B.** penerima A dan pengirim C
+- **C.** dua izin yang selalu dapat dipertukarkan
+- **D.** pengirim A dan penerima C
 
 **Kunci: D.** Arah dari-ke membedakan asal dan tujuan. Bertukar peran akan menghasilkan pengiriman berbeda, bukan sekadar nama yang dapat ditukar tanpa dampak.
 
-## 30. Mudah
+## 30. Mudah — ID 42100
 
-Ketika memakai perangkat bersama, selesai kegiatan perlu ....
+Siswa selesai menggunakan komputer bersama di ruang belajar. Apa yang perlu dilakukan sebelum komputer dipakai teman berikutnya?
 
-A. menganggap semua akun berubah pemilik saat kursi berganti
-B. mengikuti langkah penutupan akses yang didampingi agar pengguna berikut tidak memakai akses pribadi orang sebelumnya
-C. meninggalkan semua akun terbuka agar pemakai berikut cepat masuk
-D. menempel kata sandi pada layar untuk membantu antrean
+- **A.** Anggap pemilik akses berganti otomatis saat kursi berganti.
+- **B.** Akhiri sesi sesuai petunjuk guru agar akses pribadi tidak digunakan pengguna berikut.
+- **C.** Abaikan status sesi karena tugas sudah selesai.
+- **D.** Gunakan nama perangkat sebagai pengganti identitas pengguna.
 
-**Kunci: B.** Perangkat bersama tidak berarti akses pribadi boleh dipakai orang berikutnya. Penutupan sesuai prosedur sekolah membantu menjaga batas penggunaan tanpa membagikan rahasia akun.
+**Kunci: B.** Perangkat bersama dapat berganti pengguna, tetapi sesi pribadi tidak selalu berganti otomatis. Penutupan yang didampingi menjaga batas akses.
 
-## 31. Sedang
+## 31. Sedang — ID 42102
 
-Di ruang belajar, dua perangkat masih dapat saling mengirim kartu digital, tetapi laman internet tidak terbuka. Guru sudah memastikan jaringan setempatnya bekerja. Penjelasan yang sesuai ialah ....
+Dua komputer masih dapat saling mengirim kartu melalui jaringan sekolah, tetapi halaman internet tidak terbuka. Guru memastikan hubungan setempat bekerja. Apa yang diketahui?
 
-A. berkas pada kedua perangkat pasti hilang
-B. kartu digital pasti dikirim lewat kertas tanpa perangkat
-C. semua hubungan lokal pasti putus karena satu laman tidak terbuka
-D. hubungan lokal masih bekerja meski akses ke luar perlu diperiksa
+- **A.** Seluruh hubungan lokal telah terputus.
+- **B.** Kedua komputer kehilangan semua berkas.
+- **C.** Kartu lokal pasti dikirim lewat kertas, bukan jaringan.
+- **D.** Tukar data lokal masih berjalan; akses luar belum dapat digunakan atau perlu diperiksa.
 
-**Kunci: D.** Keberhasilan bertukar data lokal menjadi bukti hubungan setempat. Gangguan akses luar tidak otomatis berarti seluruh jaringan lokal atau berkasnya hilang.
+**Kunci: D.** Keberhasilan pertukaran lokal merupakan bukti jaringan setempat bekerja pada kegiatan itu. Akses luar merupakan bagian lain yang perlu dinilai.
 
-## 32. Sedang
+## 32. Sedang — ID 42104
 
-Dalam aplikasi latihan, A boleh melihat, B boleh melihat dan mengomentari, C boleh melihat serta mengubah isi. Guru ingin menerima saran tanpa mengubah teks utama. Hak yang paling sesuai kebutuhan itu ialah ....
+Aplikasi rekaan memiliki tiga peran: A membaca, B membaca dan memberi komentar, C membaca dan mengubah isi. Guru ingin menerima usulan tanpa memberi hak menyunting isi utama. Peran yang paling sesuai ialah ...
 
-A. hak B
-B. tidak ada hak yang cocok karena komentar selalu mengganti isi
-C. hak C saja
-D. hak A saja
+- **A.** B.
+- **B.** A.
+- **C.** C.
+- **D.** Semua peran sekaligus.
 
-**Kunci: A.** Model membedakan melihat, memberi komentar, dan mengubah isi. Hak B menyediakan saran sekaligus membatasi perubahan teks utama; kebutuhan ini tidak memerlukan hak mengubah.
+**Kunci: A.** B memberi kesempatan membaca dan memberi saran tanpa hak mengubah teks utama. A kurang untuk memberi saran, C melebihi kebutuhan.
 
-## 33. Sedang
+## 33. Sedang — ID 42106
 
-Tari mengirim tautan terbatas kepada Bima. Bima meneruskan tautan ke Sita yang belum diberi akses; Sita mendapat pesan “belum diizinkan”. Apa yang perlu ditinjau bersama pendamping?
+Dalam permainan aplikasi, Tari memberi tautan terbatas untuk Bima. Sita menerima tautan yang sama tetapi belum mendapat izin. Pesan aplikasi untuk Sita berbunyi “belum diizinkan”. Apa makna keadaan ini?
 
-A. berkas pasti telah terhapus di perangkat Tari
-B. Sita sudah mengubah isi meskipun belum dapat membuka
-C. izin Sita, bukan menganggap tautannya otomatis rusak
-D. nama Bima harus dihapus dari semua catatan
+- **A.** Berkas Tari pasti sudah terhapus.
+- **B.** Sita telah menyunting berkas melalui tautan itu.
+- **C.** Tautan saja belum cukup; jika Sita memerlukan bahan itu, izin perlu diperiksa oleh pengelola.
+- **D.** Bima otomatis kehilangan izin karena Sita belum punya izin.
 
-**Kunci: C.** Pesan itu menunjukkan masalah izin pada keadaan yang diberikan. Memiliki tautan tidak menjamin akses, sedangkan belum dapat membuka bukan bukti berkas terhapus atau sudah diubah.
+**Kunci: C.** Kepemilikan tautan dan hak membuka berbeda. Pesan menunjukkan batas izin Sita, tidak menunjukkan berkas hilang atau pengguna lain kehilangan hak.
 
-## 34. Sedang
-
-Pada diagram, hubungan H–G sementara tidak bekerja. Semua garis lain tetap bekerja dan izin akses sesuai. Kegiatan yang masih dapat memakai jalur lokal ialah ....
-
-
-![Ilustrasi soal](gambar/034-1.png)
+## 34. Sedang — ID 42108
 
 
 
-A. C menuju internet melalui garis langsung C–G
-B. A menuju internet melalui G yang terputus
-C. B menuju G tanpa melewati H
-D. A mengirim ke S melalui H dan J
+![Ilustrasi soal](gambar/05-jaringan-setempat.png)
 
-**Kunci: D.** Jalur A–H–J–S tidak memakai H–G. Hubungan luar melalui G tidak tersedia pada keadaan itu, dan garis B–G/C–G langsung tidak ditampilkan.
+ Pada peta permainan, hubungan H–G tidak tersedia. Garis lain berfungsi dan semua tindakan lokal yang disebutkan sudah diizinkan. Kegiatan mana masih mempunyai jalur?
 
-## 35. Sedang
+- **A.** A menuju gerbang G melalui H.
+- **B.** C menuju internet melalui garis C–G.
+- **C.** B menuju G melalui garis langsung B–G.
+- **D.** A mengirim kartu latihan ke S melalui H dan J.
 
-Kelas akan membagikan jumlah tanaman tiap petak. Berkas P berisi kode petak dan jumlah; Q menambahkan alamat rumah setiap pengamat. Tujuan hanya membandingkan jumlah tanaman, dengan izin berbagi data petak. Pilihan yang paling sesuai ialah ....
+**Kunci: D.** A–H–J–S tetap lengkap tanpa H–G. Tidak ada garis langsung C–G atau B–G pada peta, dan jalan dari H ke G tidak tersedia.
 
-A. P dan Q sama saja karena keduanya mempunyai angka jumlah
-B. Q, karena tambahan identitas selalu diperlukan agar angka dapat dibandingkan
-C. Q, karena alamat rumah menjadi pengganti izin berbagi
-D. P, karena informasi yang diperlukan tersedia tanpa tambahan alamat rumah
+## 35. Sedang — ID 42110
 
-**Kunci: D.** Kode petak serta jumlah memenuhi tujuan. Tambahan alamat rumah tidak diperlukan untuk perbandingan itu dan tidak tercakup izin hanya atas data petak.
+Guru menyiapkan dua versi laporan tanaman. P berisi kode petak dan jumlah tanaman. Q memuat data sama serta rincian pribadi yang tidak dibutuhkan. Izin berbagi hanya mencakup data petak. Versi mana sesuai?
 
-## 36. Sedang
+- **A.** Q, karena lebih banyak kolom selalu lebih baik.
+- **B.** P dan Q otomatis sama karena keduanya memuat angka.
+- **C.** Q, karena rincian pribadi menggantikan izin berbagi.
+- **D.** P, karena memenuhi kebutuhan dan cakupan izin.
 
-Pada model aplikasi, terkirim berarti keluar dari pengirim; diterima berarti sampai ke tujuan. Laporan A baru bertanda terkirim, sedangkan B bertanda diterima. Keduanya belum mempunyai catatan dibuka. Ringkasan yang tepat ialah ....
+**Kunci: D.** Kode petak dan jumlah sudah menjawab kebutuhan. Tambahan informasi pribadi tidak tercakup izin yang disebutkan.
 
-A. hanya A sudah sampai karena terkirim merupakan tahap setelah semua penerimaan
-B. B belum sampai karena tidak mempunyai catatan dibuka
-C. A dan B sama-sama sudah dibuka karena status menunggu tidak tampak
-D. B sudah sampai menurut tandanya; A belum terbukti sampai, dan keduanya belum terbukti dibuka
+## 36. Sedang — ID 42112
 
-**Kunci: D.** Setiap tanda mempunyai batas informasi. B memiliki bukti sampai; A baru bukti keluar. Ketiadaan catatan buka belum menunjukkan pembacaan dan juga tidak menghapus bukti penerimaan B.
+Pada aplikasi rekaan, terkirim berarti keluar dari pengirim; diterima berarti sampai tujuan. Laporan A bertanda terkirim, B bertanda diterima, keduanya belum bertanda dibuka. Ringkasan yang tepat ialah ...
 
-## 37. Sedang
+- **A.** A dan B telah sampai serta dibuka.
+- **B.** A telah sampai, B belum sampai karena belum dibuka.
+- **C.** B tidak mungkin sampai tanpa tanda dibuka.
+- **D.** B telah sampai; A belum terbukti sampai; pembacaan keduanya belum diketahui.
 
-Guru memberi izin menampilkan poster di ruang kelas. Kelompok ingin mengunggah poster yang sama ke laman terbuka. Apa yang perlu diperiksa?
+**Kunci: D.** B memiliki bukti sampai, sedangkan A baru bukti pengiriman keluar. Status dibuka bukan syarat untuk mengetahui bahwa B sudah diterima.
 
-A. apakah ukuran layar lebih besar daripada kertas
-B. apakah poster sudah pernah dilihat satu orang
-C. apakah judul dapat dibuat sama panjang dengan nama kelompok
-D. apakah isi dan izin juga mencakup publikasi terbuka, bukan hanya ruang kelas
+## 37. Sedang — ID 42114
 
-**Kunci: D.** Penerima serta jangkauan publikasi berubah. Izin satu ruang tidak otomatis mencakup laman terbuka; ukuran dan panjang judul tidak menentukan cakupan izin.
+Guru mengizinkan poster ditampilkan di dalam kelas. Kelompok ingin menampilkannya juga pada laman yang dapat dilihat umum. Apa yang perlu diperiksa?
 
-## 38. Sedang
+- **A.** Apakah anggota kelas pernah melihat poster.
+- **B.** Apakah judul poster cukup panjang.
+- **C.** Apakah layar lebih besar daripada kertas poster.
+- **D.** Apakah isi dan persetujuan juga mencakup publikasi terbuka.
 
-Berkas yang akan dikirim bernama “hasil-baru”, tetapi pratinjau masih menunjukkan data pekan lalu. Sikap yang paling tepat ialah ....
+**Kunci: D.** Publikasi terbuka mengubah jangkauan penerima. Persetujuan menampilkan di kelas tidak otomatis mencakup jangkauan lebih luas.
 
-A. memeriksa isi dan versi sebelum memilih berkas kiriman
-B. menghapus semua berkas tanpa melihat sumber
-C. mengirim langsung karena kata baru menjamin isi paling mutakhir
-D. mengubah nama penerima agar datanya ikut berubah
+## 38. Sedang — ID 42116
 
-**Kunci: A.** Nama dapat tidak sesuai isi. Pratinjau memberi bukti untuk memeriksa versi; pergantian penerima tidak memperbarui data berkas.
+Nama lampiran tertulis Hasil-Baru, namun pratinjau memperlihatkan tabel pekan lalu. Guru meminta tabel pekan ini. Apa langkah terbaik?
 
-## 39. Sedang
+- **A.** Periksa versi serta isi berkas sebelum memilih lampiran yang benar.
+- **B.** Anggap kata baru pada nama menjamin seluruh data mutakhir.
+- **C.** Ganti nama tujuan tanpa memeriksa tabel.
+- **D.** Gunakan tabel lama hanya karena pratinjau berhasil muncul.
 
-Pesan model mempunyai empat potongan 1/2/3/4. Nomor 2 sengaja berisi ruang kosong sebagai bagian pesan. Penerima mendapat 1/2/4 yang utuh, sedangkan 3 belum tiba. Tindakan yang tepat agar pesan lengkap tanpa mengubah bagian aslinya ialah ....
+**Kunci: A.** Nama memberi petunjuk tetapi dapat keliru. Pratinjau membantu menemukan versi yang benar sebelum berbagi.
 
-A. minta potongan 2 saja karena bagian kosong selalu berarti belum diterima
-B. ganti 3 dengan salinan 2 agar jumlah kartu menjadi empat
-C. minta potongan 3; pertahankan potongan 2 yang memang kosong sesuai sumber
-D. hapus 2 dan 3 karena keduanya dianggap tidak mempunyai informasi yang perlu dipertahankan
+## 39. Sedang — ID 42118
 
-**Kunci: C.** Ruang kosong yang disengaja pada potongan 2 berbeda dari potongan 3 yang belum tiba. Nomor 3 tetap diperlukan, sementara 2 tidak dibuang atau dijadikan pengganti nomor lain. Kelengkapan mengikuti bagian sumber, bukan anggapan semua bagian kosong pasti rusak.
+Pesan kartu memiliki bagian bernomor 1/2/3/4. Bagian 2 sengaja berupa halaman kosong. Penerima sudah memegang 1, 2, dan 4 sesuai sumber. Apa yang masih diperlukan agar lengkap?
 
-## 40. Sedang
+- **A.** Bagian 2 lagi karena halaman kosong berarti hilang.
+- **B.** Bagian 2 sebagai pengganti nomor 3.
+- **C.** Bagian 3; bagian 2 tetap dipertahankan.
+- **D.** Bagian 4 lagi agar jumlah kartu menjadi empat.
+
+**Kunci: C.** Bagian kosong yang disengaja adalah bagian sah, berbeda dari bagian 3 yang belum diterima. Jumlah kartu saja tidak menjamin urutan dan isi lengkap.
+
+## 40. Sedang — ID 42120
 
 Aplikasi rekaan memberi penanda sudah dibuka hanya setelah pesan dibuka. Pesan P sudah dibuka, tetapi tidak ada tanda persetujuan yang dikirim. Apa yang dapat dikatakan?
 
-A. penerima pasti setuju karena sudah membuka
-B. pesan belum diterima walaupun telah dibuka
-C. pesan telah dibuka; persetujuan belum diketahui dari tanda buka saja
-D. penerima pasti menolak karena belum membalas
+- **A.** penerima pasti setuju karena sudah membuka
+- **B.** pesan belum diterima walaupun telah dibuka
+- **C.** pesan telah dibuka; persetujuan belum diketahui dari tanda buka saja
+- **D.** penerima pasti menolak karena belum membalas
 
 **Kunci: C.** Membuka memberi bukti akses pada model itu, bukan isi sikap. Tidak membalas belum membuktikan setuju atau menolak.
 
-## 41. Sedang
+## 41. Sedang — ID 42122
 
-Foto karya memuat hasil potongan kertas serta kartu nama lengkap anak di sudutnya. Kelompok hanya mempunyai izin berbagi gambar karya tanpa identitas. Perbaikan yang sesuai ialah ....
+Foto proyek kerajinan memperlihatkan hiasan kertas dan kartu identitas anak. Izin hanya untuk gambar karya tanpa identitas. Bagaimana menyiapkan bahan yang sesuai?
 
-A. mengganti nama berkas menjadi “tanpa nama” tanpa mengubah foto
-B. menambah tulisan “aman” pada judul
-C. menyiapkan versi yang benar-benar menghilangkan kartu identitas, lalu memeriksa ulang sebelum berbagi
-D. mengecilkan tampilan di layar pengirim saja
+- **A.** Ubah judul berkas menjadi Tanpa Identitas, tanpa melihat isi foto.
+- **B.** Anggap foto aman hanya karena dibuat di sekolah.
+- **C.** Gunakan versi karya saja yang telah diperiksa bersama guru, tanpa kartu identitas terlihat.
+- **D.** Periksa teks pada laporan saja tanpa memeriksa foto.
 
-**Kunci: C.** Isi foto, bukan hanya nama berkas atau tampilan pratinjau, perlu sesuai izin. Versi yang dibagikan diperiksa kembali untuk memastikan identitas tidak ikut.
+**Kunci: C.** Cakupan izin berkaitan dengan isi sebenarnya. Pratinjau seluruh versi bersama pendamping membantu memastikan hanya karya yang diizinkan dibagikan.
 
-## 42. Sedang
+## 42. Sedang — ID 42124
 
-Tautan dokumen ditutup oleh pemilik setelah B mengunduh salinannya. Dalam model ini unduhan tidak terhubung otomatis ke perubahan asal. Apa akibat yang tepat?
+B mengunduh salinan dokumen yang waktu itu diizinkan. Pemilik kemudian menutup akses ke dokumen asal. Model menyatakan unduhan tersebut tidak tersinkronisasi. Apakah penutupan tautan menjamin salinan B ikut hilang?
 
-A. B mungkin tetap memiliki salinan unduhan; penutupan tautan tidak otomatis menghapusnya
-B. B tidak pernah menerima apa pun karena tautan kini ditutup
-C. seluruh salinan B pasti hilang bersama akses asal
-D. salinan B otomatis berganti menjadi berkas kosong
+- **A.** Tidak; salinan terpisah mungkin masih berada pada perangkat B.
+- **B.** Ya, setiap salinan selalu terhapus bersama perubahan akses asal.
+- **C.** Ya, dokumen B berubah otomatis menjadi kosong.
+- **D.** Tidak, karena tautan tertutup selalu memberikan akses baru.
 
-**Kunci: A.** Akses ke objek asal berbeda dari keberadaan salinan terpisah yang sudah diterima. Model secara jelas meniadakan hubungan pembaruan otomatis.
+**Kunci: A.** Akses ke sumber dan keberadaan salinan terpisah adalah hal berbeda. Menutup tautan tidak otomatis menghapus berkas yang sudah tersimpan.
 
-## 43. Sedang
+## 43. Sedang — ID 42126
 
-Dua perangkat berada berdampingan dan sama-sama masuk jaringan kelas. Model aplikasi tetap memerlukan izin tiap penerima untuk membuka berkas. A boleh membuka P; B belum boleh. Penilaian yang tepat ialah ....
+Komputer A/B terhubung ke jaringan kelas yang sama. A mendapat izin membaca P, B belum mendapat izin tersebut. Bagaimana menilai hak B?
 
-A. A kehilangan izin karena perangkat B belum berizin
-B. keduanya pasti boleh membuka P karena jaringan dan jaraknya sama
-C. B otomatis mendapat hak mengubah karena A mendapat hak melihat
-D. keduanya terhubung, tetapi B masih memerlukan izin atas P; tempat berdekatan tidak menyamakan hak
+- **A.** B boleh membaca karena letak perangkat dekat A.
+- **B.** A kehilangan izin karena B belum berizin.
+- **C.** B menjadi penyunting karena A pembaca.
+- **D.** B masih memerlukan izin untuk P; jaringan sama tidak menyamakan hak.
 
-**Kunci: D.** Koneksi dan hak akses merupakan syarat berbeda. Dua perangkat dapat berada pada jaringan yang sama dengan izin berbeda. Izin A tidak ditularkan lewat kedekatan perangkat atau dihapus hanya karena B belum berizin.
+**Kunci: D.** Koneksi memungkinkan pertukaran data, sedangkan akses mengikuti kewenangan pengguna terhadap sumber. Kedekatan tidak memperluas hak.
 
-## 44. Sedang
+## 44. Sedang — ID 42128
 
-Pada model jaringan A–P–B, setiap garis dua arah. Garis P–B putus, dan tidak ada jalur lain. A masih dapat mengirim sampai P. Kesimpulan yang tepat ialah ....
+Pada papan kartu A–P–B, tiap garis dapat dilalui dua arah. Garis P–B tidak tersedia dan tidak ada garis lain. Kartu dari A masih dapat sampai P. Apakah B juga dapat dicapai?
 
-A. B pasti telah membaca pesan yang mencapai P
-B. A belum mempunyai jalur ke B melalui model itu meski hubungan A–P tetap bekerja
-C. A–P juga pasti putus karena B tidak terjangkau
-D. mengganti nama B membuat garis P–B kembali bekerja
+- **A.** Ya, sampai P berarti semua tujuan sudah tercapai.
+- **B.** Belum, karena jalur selanjutnya P–B tidak tersedia.
+- **C.** Ya, nama B dapat dikenali meskipun jalurnya putus.
+- **D.** Tidak, dan itu berarti A–P juga pasti putus.
 
-**Kunci: B.** Jalur ke B memerlukan kedua garis. Keberhasilan sampai P tidak membuktikan bagian berikutnya tersedia; satu gangguan tidak otomatis memutus bagian yang lain.
+**Kunci: B.** Jalur ke B memerlukan dua garis lengkap. Keberhasilan melalui A–P belum membuktikan P–B tersedia.
 
-## 45. Sedang
+## 45. Sedang — ID 42130
 
-Izin berbagi diberikan untuk laporan jumlah pot kepada guru. Kelompok ingin menambahkan rekaman percakapan teman yang tidak diperlukan. Langkah yang sesuai ialah ....
+Izin kelompok hanya mencakup laporan jumlah pot untuk guru. Ada rekaman percakapan teman dalam folder kerja, tetapi tidak diperlukan untuk laporan. Apa isi kiriman yang sesuai?
 
-A. menambahkan rekaman karena berada dalam folder yang sama
-B. tetap membatasi kiriman pada laporan yang diperlukan; jangan menganggap izin jumlah pot mencakup rekaman tambahan
-C. mengganti judul rekaman menjadi “jumlah pot” agar izinnya mengikuti
-D. mengirim rekaman lebih dahulu lalu baru menanyakan izin
+- **A.** Seluruh folder kerja karena nama folder sama.
+- **B.** Laporan jumlah pot yang diizinkan saja.
+- **C.** Rekaman percakapan sebagai pengganti jumlah pot.
+- **D.** Rekaman dan laporan karena keduanya pernah disimpan.
 
-**Kunci: B.** Tujuan serta jenis data membatasi izin. Letak folder dan judul tidak mengubah isi rekaman menjadi data jumlah pot atau memberi persetujuan baru.
+**Kunci: B.** Izin mencakup jenis isi dan penerima tertentu. Letak berkas dalam folder sama tidak memperluas cakupannya.
 
-## 46. Sedang
+## 46. Sedang — ID 42132
 
-Kiriman terbaru berkode L 2. Guru mendapat tanda terima berkode L 1 dari kegiatan kemarin. Pada model, setiap kode menandai kiriman berbeda dan tanda terima hanya berlaku bagi kode yang sama. Apa catatan yang tepat?
+Kiriman kelas hari ini berkode L2. Tanda terima yang ditemukan berkode L1, yaitu kiriman kemarin. Setiap kode menunjuk kiriman berbeda. Bagaimana mencatat penerimaan L2?
 
-A. L 2 pasti hilang karena tanda terima yang terlihat berkode lain
-B. tanda L 1 belum membuktikan L 2 diterima; perlu mencocokkan kode sebelum menyatakan kiriman terbaru sampai
-C. ganti tulisan L 1 menjadi L 2 pada catatan agar kiriman terbaru dianggap diterima
-D. L 2 pasti diterima karena pengirimnya sama dengan L 1
+- **A.** Pasti diterima karena pengirimnya sama dengan L1.
+- **B.** Belum terbukti diterima; perlu tanda yang memang cocok dengan L2.
+- **C.** Pasti hilang karena tanda terima L1 tersedia.
+- **D.** Sudah diterima karena L1 dan L2 mempunyai huruf awal sama.
 
-**Kunci: B.** Tanda terima harus cocok dengan kiriman yang dinilai. Bukti L 1 tidak otomatis menjadi bukti L 2, tetapi ketidakcocokan itu juga belum membuktikan L 2 hilang. Catatan tidak diubah untuk menciptakan penerimaan yang belum terbukti.
+**Kunci: B.** Bukti penerimaan harus merujuk kiriman yang benar. Tanda L1 tidak menetapkan status L2, baik berhasil maupun gagal.
 
-## 47. Sedang
+## 47. Sedang — ID 42134
 
-Penerima bernama “Kelompok Melati” dan “Kelompok Melati Lama” tersedia pada daftar. Tugas ditujukan ke anggota Melati saat ini. Sebelum mengirim, kelompok perlu ....
+Daftar tujuan memuat Kelompok Melati dan Kelompok Melati Lama. Laporan hanya ditujukan kepada anggota Melati saat ini. Apa yang perlu dipastikan?
 
-A. mengirim ke keduanya agar tidak perlu memeriksa
-B. memilih nama yang paling panjang
-C. mencocokkan daftar penerima yang berlaku, bukan memilih dari kemiripan nama saja
-D. mengganti isi berkas sehingga kedua kelompok menjadi sama
+- **A.** Penerima dengan nama paling panjang.
+- **B.** Penerima yang muncul paling atas tanpa melihat daftar anggota.
+- **C.** Daftar penerima yang masih berlaku bersama pendamping.
+- **D.** Kedua nama dianggap satu kelompok karena sama-sama memuat Melati.
 
-**Kunci: C.** Nama mirip dapat menimbulkan salah tujuan. Daftar yang berlaku perlu dicocokkan sesuai pendampingan; menambah penerima tanpa dasar justru memperluas kiriman.
+**Kunci: C.** Nama serupa belum menunjukkan anggota yang sama. Pemeriksaan penerima mencegah kesalahan tujuan.
 
-## 48. Sedang
+## 48. Sedang — ID 42136
 
-Dalam aplikasi latihan, hak mengubah satu gambar tidak mencakup pengaturan izin penerima. Seorang penyunting ingin memberi akses kepada orang lain. Tindakan yang sesuai ialah ....
+Pada aplikasi rekaan, hak mengubah gambar tidak memberi kewenangan mengatur siapa yang boleh melihatnya. Penyunting ingin menambah pembaca yang memerlukan gambar. Tindakan sesuai ialah ...
 
-A. menuliskan nama orang baru di dalam gambar sebagai pengganti izin
-B. mengubah warna gambar agar semua orang dapat membukanya
-C. menganggap hak mengubah isi sama dengan hak memberi akses
-D. meminta pengelola yang berwenang memeriksa perluasan akses
+- **A.** Anggap hak menyunting sekaligus hak mengelola pembaca.
+- **B.** Menuliskan nama pembaca pada isi gambar dan menganggap izin sudah ada.
+- **C.** Mengubah judul gambar sebagai pengganti persetujuan.
+- **D.** Meminta pengelola yang berwenang memeriksa izin pembaca tersebut.
 
-**Kunci: D.** Model memisahkan penyuntingan isi dari pengaturan penerima. Perluasan akses ditangani pihak yang berwenang; tulisan dalam isi bukan pengaturan izin.
+**Kunci: D.** Penyuntingan isi dan pengelolaan akses berbeda. Pihak yang berwenang perlu menilai perluasan izin.
 
-## 49. Sedang
+## 49. Sedang — ID 42138
 
-Pada latihan, A mengirim kartu ke B dan B meneruskannya ke C setelah izin diperiksa. Jika C ingin memberi balasan kepada pengirim asal, tujuan balasan asal ialah ....
+A mengirim kartu ilustrasi ke B. Dengan izin yang sesuai, B meneruskannya kepada C. C ingin memberi tanggapan langsung kepada pembuat kartu asal. Siapa pihak yang dimaksud?
 
-A. semua perangkat tanpa membedakan asal dan penerus
-B. A, sedangkan B merupakan penerus pada jalur tadi
-C. B karena siapa pun yang terakhir meneruskan otomatis menjadi pembuat asli
-D. C sendiri karena penerima selalu sama dengan pengirim asal
+- **A.** B.
+- **B.** A.
+- **C.** C.
+- **D.** Seluruh tiga pihak tanpa membedakan peran.
 
-**Kunci: B.** Asal pesan tetap A walaupun melewati B. Penerus dan pencipta asal tidak selalu pihak yang sama; tujuan balasan dapat diperiksa sesuai peran yang diminta.
+**Kunci: B.** A adalah sumber kartu, B penerus, dan C penerima terakhir. Tanggapan kepada sumber asal ditujukan kepada A.
 
-## 50. Sedang
+## 50. Sedang — ID 42140
 
-Kelompok membagikan tautan dengan hak melihat, tetapi penerima meminta izin mengubah. Tugasnya hanya membaca hasil sebelum diskusi. Langkah yang paling sesuai ialah ....
+Penerima laporan hanya perlu membacanya sebelum diskusi, tetapi meminta hak mengubah. Ia telah mempunyai hak melihat. Apa keputusan sesuai kebutuhan?
 
-A. mempertahankan hak melihat bila sudah memenuhi tugas, dan membahas kebutuhan nyata sebelum menambah hak
-B. menghapus berkas karena hak melihat tidak dapat dipakai membaca
-C. langsung memberi semua hak karena permintaan selalu berarti kebutuhan
-D. membagikan kata sandi pemilik agar tidak perlu mengatur akses
+- **A.** Pertahankan hak melihat bila cukup; bahas dengan pengelola sebelum memperluas hak.
+- **B.** Berikan hak terluas karena ada permintaan.
+- **C.** Anggap hak melihat tidak dapat digunakan membaca.
+- **D.** Jadikan seluruh kelompok sebagai penyunting agar tidak perlu meninjau kebutuhan.
 
-**Kunci: A.** Hak disesuaikan kebutuhan. Membaca tidak memerlukan hak mengubah; permintaan dapat dibahas tanpa langsung memperluas akses atau membuka rahasia akun.
+**Kunci: A.** Hak akses sebaiknya sesuai tugas. Membaca tidak memerlukan penyuntingan, dan permintaan tambahan masih perlu dinilai.
 
-## 51. Sedang
+## 51. Sedang — ID 42142
 
-Pada simulasi pesan empat potongan, kartu yang diterima 1/2/2/4. Semua utuh dan nomor sama adalah salinan bagian yang sama. Laporan menyatakan lengkap karena ada empat kartu. Perbaikan yang tepat ialah ....
+Kartu pesan terdiri dari empat bagian bernomor. Yang diterima adalah 1, 2, 2, 4 dalam keadaan utuh. Nomor sama merupakan bagian sama yang diulang. Apakah pesan sudah lengkap?
 
-A. catat tiga nomor berbeda dan minta 3; salinan 2 tetap satu bagian pesan
-B. catat empat nomor berbeda karena setiap kartu fisik pasti bagian berbeda
-C. hapus semua 2 sehingga nomor 2 ikut dianggap hilang meski satu salinan utuh tersedia
-D. minta 4 lagi agar jumlah kiriman bertambah tanpa memeriksa nomor 3
+- **A.** Belum, baru tiga bagian berbeda; nomor 3 belum diterima.
+- **B.** Sudah, karena ada empat kartu.
+- **C.** Belum, karena nomor 2 yang muncul dua kali berarti keduanya tidak sah.
+- **D.** Sudah, karena nomor paling besar adalah 4.
 
-**Kunci: A.** Nomor berbeda hanya 1/2/4, ada 3 bagian dari 4 yang diperlukan. Dua salinan 2 tidak menjadi dua bagian berbeda, tetapi tidak perlu membuang bagian 2 yang benar. Nomor 3 belum ada dan perlu diminta.
+**Kunci: A.** Nomor tersedia 1, 2, 4. Salinan tambahan nomor 2 tidak menggantikan bagian nomor 3 yang kurang.
 
-## 52. Sedang
+## 52. Sedang — ID 42144
 
-Seseorang meminta alamat rumah melalui pesan yang mengaku dari panitia tugas. Guru tidak pernah meminta data itu pada tugas jumlah buku. Respons yang sesuai ialah ....
+Pesan mengaku dari panitia tugas jumlah buku dan meminta informasi pribadi yang tidak berhubungan dengan tugas. Guru belum pernah menyatakan permintaan tersebut. Apa respons yang aman?
 
-A. minta alamat semua teman untuk dikirim sekaligus
-B. anggap setiap pesan yang memakai nama tugas pasti resmi
-C. jangan mengirim alamat; periksa permintaan bersama guru atau orang dewasa tepercaya melalui jalur yang dikenali
-D. kirim karena kata panitia menjamin keaslian pengirim
+- **A.** Anggap kata panitia menjamin permintaan resmi.
+- **B.** Nilai hanya dari nama tugas yang disebut.
+- **C.** Jangan memenuhi permintaan; periksa bersama guru atau orang dewasa tepercaya melalui jalur yang dikenal.
+- **D.** Anggap semua formulir adalah bukti bahwa data pribadi diperlukan.
 
-**Kunci: C.** Nama tugas dan pengakuan panitia belum memastikan kewenangan atau kebutuhan data. Pemeriksaan bersama pendamping membantu tanpa membuka alamat pribadi.
+**Kunci: C.** Nama panitia atau tugas tidak membuktikan kewenangan. Informasi pribadi tidak perlu diberikan untuk memeriksa apakah permintaan sah.
 
-## 53. Sedang
+## 53. Sedang — ID 42146
 
-Dalam aplikasi rekaan, izin untuk satu berkas tidak berlaku untuk berkas lain. A boleh membuka P tetapi tidak Q. Kedua berkas berada di folder sama. Apa yang tepat?
+Dua dokumen P dan Q berada dalam folder yang sama. Aturan aplikasi latihan memberi izin per berkas tanpa pewarisan. A diberi hak membaca P saja. Apa yang dapat dibaca A menurut aturan?
 
-A. A otomatis menjadi penyunting keduanya setelah masuk folder
-B. A tidak lagi boleh membuka P karena Q dibatasi
-C. A boleh membuka Q karena foldernya sama
-D. A boleh membuka P sesuai izin; letak folder pada model ini tidak memberi akses Q
+- **A.** P dan Q karena satu folder.
+- **B.** Q saja karena folder sama.
+- **C.** Tidak keduanya karena hak yang diberikan tidak mencakup Q.
+- **D.** P saja.
 
-**Kunci: D.** Stimulus secara eksplisit memberi izin per berkas tanpa pewarisan. Kedekatan tempat simpan tidak memperluas hak Q atau menghapus hak P.
+**Kunci: D.** Izin P hanya berlaku pada P. Aturan menyatakan tidak ada pewarisan untuk Q, sehingga letak folder tidak mengubah hak.
 
-## 54. Sedang
+## 54. Sedang — ID 42148
 
-Daftar akses awal memuat A/B. Pengelola lalu mencabut A dan menambahkan C, sedangkan hak B tetap. Tidak ada izin lain dan perubahan sudah berlaku. Catatan terbaru yang tepat ialah ....
+Kartu daftar pembaca awal memuat A/B. Pengelola mencabut izin A, menambah C, dan mempertahankan B. Tidak ada izin lain. Siapa yang sekarang berizin membaca?
 
-A. A/B/C boleh membuka karena semua pernah muncul pada daftar
-B. B/C boleh membuka; riwayat pernah diberi akses tidak membuat A tetap boleh membuka sekarang
-C. hanya A/B boleh membuka karena daftar awal tidak dapat berubah
-D. hanya C boleh membuka karena B tidak ditambahkan ulang pada perubahan terakhir
+- **A.** A dan B.
+- **B.** B dan C.
+- **C.** A, B, dan C.
+- **D.** C saja.
 
-**Kunci: B.** Perubahan mencabut A dan menambah C tanpa mengubah B. Karena tidak ada sumber izin lain pada model, daftar kini B/C. Tidak disebut ulang berbeda dari dicabut, sementara riwayat izin lama tidak sama dengan izin yang masih berlaku.
+**Kunci: B.** Perubahan mengeluarkan A, menambah C, dan tidak mengubah hak B. Daftar terbaru berisi B/C.
 
-## 55. Sedang
+## 55. Sedang — ID 42150
 
-Pengiriman laporan gagal karena alamat tujuan salah satu huruf pada simulasi. Pendamping membetulkan alamat tanpa mengubah isi. Akibat yang sedang diusahakan ialah ....
+Latihan pengiriman gagal karena label penerima P keliru. Guru membetulkan label menuju Q yang telah disetujui, tanpa mengubah isi laporan. Apa yang diselesaikan oleh pembetulan itu?
 
-A. mengubah semua angka menjadi benar secara otomatis
-B. menghapus semua salinan yang telah dikirim sebelumnya
-C. mengarahkannya ke tujuan yang benar, bukan memperbaiki kebenaran isi laporan
-D. menambah persetujuan semua orang pada lampiran
+- **A.** Memastikan semua angka laporan otomatis tepat.
+- **B.** Mengubah sumber semua salinan lama.
+- **C.** Menyesuaikan tujuan pengiriman, bukan membuktikan angka laporan benar.
+- **D.** Mengesahkan seluruh isi foto tanpa pemeriksaan.
 
-**Kunci: C.** Pembetulan tujuan memperbaiki pengantaran. Kebenaran angka, persetujuan isi, dan salinan lama merupakan hal lain yang tidak diselesaikan hanya dengan alamat.
+**Kunci: C.** Pembetulan label menyesuaikan sasaran pengiriman. Kebenaran isi dan ketentuan berbagi masih merupakan pemeriksaan berbeda.
 
-## 56. Sedang
+## 56. Sedang — ID 42152
 
-Dua kelompok berbagi hasil melalui penyimpanan kelas. Kelompok A menaruh berkas, tetapi B belum diberi hak melihat. Agar B dapat membacanya sesuai tugas, yang diperlukan ialah ....
+Kelompok A menyimpan laporan untuk kegiatan bersama, tetapi B belum mendapat hak baca. Apa syarat tambahan agar B dapat membaca sesuai tugas?
 
-A. mengganti tempat duduk B agar berkas otomatis terbuka
-B. pemeriksaan akses B oleh pengelola, bukan hanya memastikan berkas ada
-C. menambah judul tanpa mengubah akses
-D. menganggap B sudah membaca karena A selesai menyimpan
+- **A.** B cukup melihat nama laporan agar akses dianggap sudah diberikan.
+- **B.** Pengelola memeriksa dan memberi hak baca yang sesuai bila diizinkan.
+- **C.** A mengganti judul laporan saja.
+- **D.** B berpindah tempat duduk agar hak membaca berubah.
 
-**Kunci: B.** Keberadaan berkas dan izin penerima merupakan syarat berbeda. Selesai menaruh belum membuktikan penerima dapat mengakses atau sudah membaca.
+**Kunci: B.** Menyimpan berkas belum menyediakan hak bagi semua orang. Pengelola perlu meninjau dan mengatur akses yang sesuai.
 
-## 57. Sedang
+## 57. Sedang — ID 42154
 
-Dalam simulasi, suatu pesan harus melewati pemeriksaan isi sebelum dikirim. Catatan berbunyi: berkas dipilih, dikirim, lalu baru lampirannya diperiksa. Apa yang perlu diperbaiki?
+Aturan kegiatan: periksa lampiran dan penerima sebelum menekan Kirim. Catatan langkah menunjukkan lampiran dipilih, pesan dikirim, baru lampiran diperiksa. Apa perbaikannya untuk pengiriman selanjutnya?
 
-A. pengiriman dicatat belum pernah terjadi walaupun sudah dilakukan
-B. pemeriksaan dihapus karena sudah terkirim
-C. penerima diganti tanpa memeriksa lampiran
-D. pemeriksaan lampiran dipindah sebelum pengiriman
+- **A.** Anggap pemeriksaan tidak diperlukan bila pesan sudah terkirim.
+- **B.** Gunakan keberhasilan pengiriman sebagai bukti isi sudah benar.
+- **C.** Pindahkan pemeriksaan ke hari berikutnya tanpa meninjau tujuan.
+- **D.** Lakukan pemeriksaan sebelum pengiriman, tanpa mengubah catatan kejadian lama.
 
-**Kunci: D.** Pemeriksaan dimaksudkan mencegah isi keliru ikut terkirim, sehingga perlu dilakukan sebelum pengiriman. Sesudah kejadian, riwayat tetap dicatat jujur dan tindak lanjut didampingi bila diperlukan.
+**Kunci: D.** Pemeriksaan awal membantu mencegah salah isi dan tujuan. Kesalahan lama perlu ditangani dengan pendamping secara jujur, bukan dianggap tidak terjadi.
 
-## 58. Sedang
+## 58. Sedang — ID 42156
 
-Berkas asal memuat nama anak. Versi yang disiapkan untuk dibagi sudah menghapus nama dari teks, tetapi nama masih tampak pada foto lampiran. Penilaian yang tepat ialah ....
+Versi laporan untuk dipajang telah memakai kode kelompok pada teks, tetapi foto lampiran masih memuat identitas anak. Izin hanya untuk karya tanpa identitas. Bagaimana status versi ini?
 
-A. berkas pasti aman karena satu bagian sudah diperbaiki
-B. menghapus nama dari teks otomatis menghapus semua informasi foto
-C. pemeriksaan belum selesai karena identitas masih ada pada bagian lampiran
-D. nama pada lampiran tidak termasuk isi yang dibagikan
+- **A.** Sudah siap karena perbaikan teks mengubah seluruh lampiran otomatis.
+- **B.** Sudah siap karena foto bukan bagian kiriman.
+- **C.** Belum siap; lampiran masih perlu diperiksa dan diganti dengan versi yang sesuai izin.
+- **D.** Sudah siap karena judul memakai kode kelompok.
 
-**Kunci: C.** Isi kiriman mencakup teks dan lampiran. Perubahan pada satu bagian tidak otomatis mengubah bagian lain; perlu memeriksa seluruh versi yang akan dibagi.
+**Kunci: C.** Teks, gambar, dan lampiran merupakan bagian isi. Perbaikan teks tidak otomatis mengubah identitas pada foto.
 
-## 59. Sedang
+## 59. Sedang — ID 42158
 
-Peta model menunjukkan A→B dan B→C, masing-masing hanya searah. Tidak ada garis lain. Pengiriman yang mempunyai jalur ialah ....
+Papan permainan menunjukkan A→B, B→C, tanpa panah lain. Kartu hanya boleh dipindah mengikuti arah panah dan semua perpindahan tersebut telah diizinkan. Rute mana tersedia?
 
-A. A ke C melalui B
-B. B ke A langsung
-C. C ke B langsung
-D. C ke A melalui B
+- **A.** A menuju C melalui B.
+- **B.** B langsung menuju A.
+- **C.** C langsung menuju B.
+- **D.** C menuju A melalui B.
 
-**Kunci: A.** Arah panah perlu diikuti: A dapat menuju B lalu C. Panah satu arah tidak otomatis menyediakan jalan balik; soal ini memakai aturan model, bukan semua jaringan nyata.
+**Kunci: A.** Kartu dari A dapat menuju B lalu C. Panah searah tidak memberikan lintasan balik.
 
-## 60. Sedang
+## 60. Sedang — ID 42160
 
-Pada perangkat bersama, Ani selesai membaca lewat aksesnya tetapi belum menutup sesi. Bima duduk berikutnya dan melihat namanya sendiri belum masuk; layar masih menunjukkan akses Ani. Sebelum Bima mulai mengerjakan tugas yang dicatat atas namanya, langkah sesuai ialah ....
+Komputer bersama masih menampilkan sesi Ani ketika Bima hendak mengerjakan tugasnya sendiri. Apa langkah yang sesuai?
 
-A. minta pendamping menutup sesi Ani dan membuka akses Bima yang sesuai, tanpa memakai atau meminta kata sandi Ani
-B. langsung mengerjakan lewat sesi Ani karena pergantian kursi otomatis mengganti pemilik akses
-C. minta Ani menuliskan kata sandinya agar sesi lama tetap dapat dipakai
-D. ganti nama tampilan dokumen menjadi Bima tanpa mengganti sesi
+- **A.** Minta pendamping mengakhiri sesi Ani dan menyiapkan akses Bima yang sesuai.
+- **B.** Anggap nama pengguna berubah saat tempat duduk berpindah.
+- **C.** Ganti nama tampilan tugas saja tanpa meninjau sesi.
+- **D.** Gunakan sesi yang terlihat sebagai bukti izin Bima.
 
-**Kunci: A.** Perangkat yang sama dapat dipakai orang berbeda tetapi akses serta catatan identitas tidak otomatis berganti bersama tempat duduk. Penutupan dan pembukaan akses yang didampingi membantu menjaga hak serta pencatatan yang sesuai tanpa membagikan rahasia akun.
+**Kunci: A.** Perangkat yang dipakai bergantian tidak membuat sesi dan hak berubah otomatis. Pendamping membantu menjaga identitas serta batas akses setiap siswa.
 
-## 61. Sulit
+## 61. Sulit — ID 42162
 
-Pada peta ini, semua garis bekerja. A mendapat izin mengirim laporan ke S melalui jaringan setempat; laporan tidak boleh dikirim ke internet. Penghubung hanya meneruskan data sesuai jalur. Rencana yang memakai jalur lengkap paling sedikit garis dan tetap sesuai izin ialah ....
 
 
-![Ilustrasi soal](gambar/061-1.png)
+![Ilustrasi soal](gambar/05-jaringan-setempat.png)
 
+ Pada permainan kertas, A mengirim kartu X ke S, B mengirim kartu Y ke C. Kedua pesan diizinkan dan tetap pada jalur lokal, tidak melalui G. Tiap garis dapat membawa satu kartu per ronde. Kartu baru boleh menempuh garis berikut pada ronde sesudah tiba; garis berbeda dapat dipakai serentak. Kedua kartu siap sebelum ronde pertama. Paling cepat kapan keduanya tiba?
 
+- **A.** Akhir ronde 3.
+- **B.** Akhir ronde 4.
+- **C.** Akhir ronde 5.
+- **D.** Akhir ronde 6.
 
-A. A–H–J–C–S, empat garis
-B. A–H–J–S, tiga garis; tidak perlu melewati G
-C. A–H–G–J–S, empat garis
-D. A–H–G–H–J–S, lima garis
+**Kunci: B.** Ronde 1 membawa X dan Y ke H melalui garis berbeda. Ronde 2 hanya satu kartu dapat melewati H–J. Ronde 3 kartu itu menuju tujuan, sementara kartu kedua menuju J. Ronde 4 kartu kedua mencapai tujuan. Kedua kartu perlu H–J pada ronde berbeda dan belum bisa tiba sebelum ronde keempat.
 
-**Kunci: B.** Jalur A–H–J–S memakai tiga garis nyata dan tidak perlu menuju G. Usul lewat G–J atau C–S menggunakan hubungan yang tidak ada pada peta. Memutar A–H–G–H–J–S lebih panjang daripada tiga, sehingga bukan paling sedikit. Kedekatan titik tidak menambah garis baru.
+## 62. Sulit — ID 42164
 
-## 62. Sulit
+Enam bagian bernomor 1–6 membentuk satu poster digital rekaan. Penerima mempunyai kartu 1, 2, 2, 4, 5, 6, tetapi pemeriksaan menyatakan bagian 5 tidak dapat digunakan. Bagian lain utuh dan salinan nomor 2 sama. Nomor mana perlu diminta kembali dari pengirim yang sah agar semua bagian lengkap?
 
-Pesan latihan terdiri dari potongan bernomor 1 sampai 6. Penerima mempunyai 1, 2, 2, 4, 5, 6; pemeriksaan memastikan potongan 5 rusak dan tidak dapat dipakai, sedangkan lainnya utuh. Satu permintaan dapat menyebut beberapa nomor untuk dikirim ulang. Permintaan paling sedikit isi yang dapat melengkapi pesan ialah ....
+- **A.** 3 saja.
+- **B.** 5 saja.
+- **C.** 3 dan 5.
+- **D.** 2 dan 3.
 
-A. kirim ulang 5 saja karena nomor yang belum terlihat boleh diganti oleh potongan 2 kedua
-B. kirim ulang 2 dan 3 karena potongan 2 ganda berarti keduanya rusak
-C. kirim ulang 3 dan 5; potongan 2 ganda tidak perlu ditambah
-D. kirim ulang 3 saja karena jumlah kartu yang diterima sudah enam
+**Kunci: C.** Bagian utuh yang tersedia adalah 1, 2, 4, 6. Nomor 3 belum diterima, dan 5 tidak dapat digunakan. Duplikasi nomor 2 tidak menggantikan salah satunya.
 
-**Kunci: C.** Potongan utuh berbeda yang tersedia 1/2/4/6. Nomor 3 belum tiba dan 5 tidak dapat dipakai, sehingga keduanya perlu dikirim. Duplikasi 2 tidak menggantikan nomor lain dan tidak menjadi bukti kerusakan 2.
+## 63. Sulit — ID 42166
 
-## 63. Sulit
+Kartu laporan P boleh dibaca A/B/C, Q oleh B/C/D. Dalam simulasi, gabungan yang memuat seluruh isi P dan Q hanya boleh dibaca pihak yang berizin pada keduanya. Pengelola kemudian menarik izin C untuk Q, tanpa perubahan lain. Siapa yang tetap berizin melihat gabungan?
 
-Pada aplikasi rekaan, berkas P boleh dibaca A/B/C, Q boleh dibaca B/C/D. Laporan gabungan memuat seluruh isi P dan Q tanpa penghilangan. Izin untuk membaca gabungan hanya diberikan jika penerima sudah boleh membaca KEDUA sumber. Sesudah itu izin C atas Q dicabut, tetapi izin lain tetap. Penerima gabungan yang masih memenuhi syarat ialah ....
+- **A.** B dan C.
+- **B.** B saja.
+- **C.** A dan B.
+- **D.** C dan D.
 
-A. C dan D
-B. B saja
-C. A dan B
-D. B dan C
+**Kunci: B.** Awalnya B dan C memiliki kedua izin. Setelah C tidak lagi berizin pada Q, hanya B memenuhi keduanya. A hanya berhak atas P, D hanya Q. Menggabungkan isi tidak memperluas izin.
 
-**Kunci: B.** Semula irisan penerima P/Q ialah B/C. Setelah C tidak lagi boleh Q, hanya B masih mempunyai dua izin. A hanya P, D hanya Q; menggabungkan isi tidak memperluas izin sumber.
+## 64. Sulit — ID 42168
 
-## 64. Sulit
+B menerima dua hal dengan izin: tautan T ke laporan A, dan salinan mandiri U. Aturan aplikasi model menyatakan tautan mengarah ke sumber terkini, sedangkan salinan U tidak ikut berubah. A memperbaiki angka di laporan lalu menutup akses B ke sumber. B belum memperbarui U. Apa yang dapat dipastikan?
 
-B membuat dua benda dari laporan A: tautan T yang menunjuk laporan asal, serta unduhan U sebagai salinan terpisah. Pada model, tautan mengikuti keadaan asal, unduhan tidak berubah otomatis. A memperbaiki angka asal lalu menutup akses B. B belum pernah memperbarui U. Pernyataan yang tepat ialah ....
+- **A.** U masih versi lama menurut aturan; T tidak lagi memberi akses ke sumber, dan U tidak otomatis hilang.
+- **B.** U serta T sama-sama memberi akses terbaru karena dibuat sebelumnya.
+- **C.** U otomatis menjadi angka baru sementara T menjadi salinan versi lama.
+- **D.** T memberikan izin baru karena tautan pernah diterima, dan U terhapus.
 
-A. U masih dapat memuat angka lama; T tidak memberi B akses baru setelah ditutup, dan penutupan tidak otomatis menghapus U
-B. U pasti memuat angka baru karena A memperbaiki asal; T tetap memberi akses karena pernah dikirim
-C. U otomatis terhapus, sedangkan T berubah menjadi salinan bebas
-D. T dan U selalu mempunyai isi serta izin sama karena dibuat pada hari sama
+**Kunci: A.** Perubahan A di sumber tidak tersinkron ke U. B tidak lagi boleh membuka melalui T karena hak ditutup. Penutupan tidak menghapus otomatis salinan mandiri; pengelola perlu menangani penyimpanan sesuai izin yang berlaku.
 
-**Kunci: A.** Unduhan terpisah tidak mengikuti pembaruan otomatis, jadi U belum menjadi bukti angka terbaru. T masih menunjuk asal yang akses B-nya ditutup. Penutupan akses asal tidak menjamin salinan terpisah hilang; jenis benda perlu dibedakan meskipun waktu pembuatannya sama.
+## 65. Sulit — ID 42170
 
-## 65. Sulit
+Pada papan kartu, simbol laporan berjalan A–H–J–C. Masing-masing garis memerlukan satu menit, dan garis berikut baru dapat dilalui setelah selesai garis sebelumnya. Kartu mulai menit nol. Garis J–C baru tersedia pada menit 4. Paling cepat kapan kartu tiba?
 
-Dalam simulasi, A mengirim satu pesan melalui A–H–J–C. Setiap garis memerlukan 1 menit, pesan baru dapat melanjutkan setelah tiba di titik sebelumnya. J–C tidak boleh dipakai sebelum menit 4. A mulai menit 0 dan tidak ada jalur lain. Waktu paling cepat pesan tiba di C ialah ....
+- **A.** Menit 3.
+- **B.** Menit 4.
+- **C.** Menit 7.
+- **D.** Menit 5.
 
-A. menit 7: tunggu di A sampai menit 4 lalu lewati ketiga garis berturut-turut
-B. menit 3 karena tiga garis selalu berarti tiga menit tanpa meninjau jadwal
-C. menit 4 karena saat garis dibuka pesan dianggap sudah berada di C
-D. menit 5: tiba H 1, J 2, menunggu sampai 4 lalu melintasi J–C
+**Kunci: D.** Kartu mencapai H pada menit 1, J pada 2. Menunggu di J hingga menit 4, kemudian satu menit melalui J–C. Jadi tiba menit 5.
 
-**Kunci: D.** A–H selesai 1, H–J selesai 2. Pesan menunggu di J sampai garis berikut boleh dipakai menit 4, lalu butuh 1 menit untuk mencapai C. Menunggu tidak mengulang perjalanan sebelumnya, tetapi pembukaan jalur juga bukan akhir perjalanan satu menit itu.
+## 66. Sulit — ID 42172
 
-## 66. Sulit
+Papan rekaan A–H–J–S mempunyai satu masalah saja: garis H–J tidak berfungsi, atau kartu izin A untuk S belum disetujui. Dua garis lainnya tersedia. A gagal mengambil simbol dari S. B mempunyai garis sendiri yang tersedia ke H dan izin S yang telah disetujui. Dalam permainan, B melakukan pembacaan yang sah. Bagaimana membaca dua kemungkinan hasilnya?
 
-Dalam model A–H–J–S, hanya SATU hal yang bermasalah: garis H–J putus ATAU izin A membuka S belum diberikan. A–H dan J–S dipastikan bekerja. A gagal membuka S. Guru mempunyai perangkat B yang terhubung ke H melalui garis yang dipastikan bekerja dan sudah berizin membuka S. Hasil percobaan B yang membantu membedakan dua kemungkinan ialah ....
+- **A.** Jika B berhasil, garis H–J tersedia dan izin A perlu diperiksa; jika B gagal, garis H–J tidak tersedia menurut batas model.
+- **B.** Jika B berhasil, H–J pasti tidak tersedia.
+- **C.** Jika B gagal, izin A saja menjelaskan kegagalan keduanya.
+- **D.** Hasil B selalu tidak berguna walaupun dua dugaan sudah dibatasi.
 
-A. jika B berhasil, garis H–J masih dapat dipakai dan izin A perlu diperiksa; jika B juga gagal, kemungkinan putus H–J sesuai batas model satu masalah
-B. hasil B tidak berguna karena semua kegagalan pasti selalu berarti berkas hilang
-C. jika B juga gagal, cukup perbaiki izin A tanpa meninjau garis H–J
-D. jika B berhasil, H–J pasti putus karena B berasal dari sisi H
+**Kunci: A.** A dan B menggunakan H–J pada model, tetapi B sudah punya izin. Keberhasilan B membuktikan jalur bersama tersedia. Jika B gagal, izin A tidak menjelaskan kegagalan B yang berizin, sehingga dugaan garis menjadi cocok. Ini terbatas pada dua keadaan papan.
 
-**Kunci: A.** B memakai hubungan H–J yang sama tetapi izinnya sudah benar. Pada batas hanya dua kemungkinan dan satu masalah, keberhasilan B menolak putusnya garis; kegagalan B tidak dapat diterangkan izin A saja. Ini diagnosis model, bukan jaminan sebab semua kegagalan aplikasi nyata.
+## 67. Sulit — ID 42174
 
-## 67. Sulit
+Permainan menyalin simbol pada setiap panah aktif: A→H; H→B, H→J, H→K; J→C, J→D; K→C, K→D. Pengelola menyetujui simbol untuk B dan dua salinan untuk D, masing-masing melalui J dan K. C bukan penerima yang disetujui. Sebelum permainan dimulai, panah mana paling sedikit harus dicoret oleh pengelola untuk memenuhi aturan?
 
-Model menyalin pesan ke setiap cabang aktif. Jalurnya A→H; H→B, H→J, H→K; J→C, J→D; K→C, K→D. Izin hanya untuk B/D, bukan C. B harus menerima, dan untuk cadangan D harus tetap menerima satu salinan melalui J serta satu melalui K. Penonaktifan garis paling sedikit yang memenuhi semuanya ialah ....
+- **A.** J→C dan K→C, dua panah.
+- **B.** H→K dan J→C, dua panah.
+- **C.** H→J dan K→C, dua panah.
+- **D.** J→C saja, satu panah.
 
-A. J→C dan K→C, dua garis
-B. H→K dan J→C, dua garis
-C. H→J dan K→C, dua garis
-D. J→C saja, satu garis
+**Kunci: A.** D harus tetap mendapat jalur melalui J dan K, jadi kedua cabang itu tetap aktif. C mempunyai dua panah masuk; mencoret masing-masing panah ke C menghalangi kedua salinan yang tidak diizinkan sambil mempertahankan B serta dua salinan D.
 
-**Kunci: A.** C mempunyai dua jalan masuk, melalui J dan K; keduanya harus dihentikan. Menutup J→C/K→C menjaga H→B serta dua cabang menuju D. Menutup H→J atau H→K memang dapat menahan satu jalur C, tetapi juga menghilangkan salinan D pada cabang yang wajib dipertahankan. Satu penutupan cabang C saja masih membiarkan yang lain.
+## 68. Sulit — ID 42176
 
-## 68. Sulit
+Aplikasi latihan mewariskan hak ubah folder F kepada semua isi di dalamnya, dan hak itu tidak dapat dikurangi per berkas. B perlu mengubah latihan, tetapi laporan akhir hanya boleh dibaca. Saat ini latihan serta laporan akhir berada di F yang B boleh ubah. Rancangan pengelola mana memenuhi kedua kebutuhan?
 
-Aplikasi latihan memberi setiap orang hak yang diwarisi dari folder. Hak mengubah folder juga berlaku pada semua berkas di dalamnya dan tidak dapat dikurangi pada satu berkas. B boleh mengubah bahan latihan tetapi hanya boleh melihat laporan akhir. Keduanya kini berada dalam folder F yang B boleh ubah. Pengaturan yang sesuai model ialah ....
+- **A.** Biarkan keduanya di F dan beri label Hanya Baca pada judul laporan akhir.
+- **B.** Beri label baca pada laporan di F tanpa mengubah hak folder yang berlaku.
+- **C.** Jadikan seluruh isi F tidak dapat dibaca B.
+- **D.** Tempatkan latihan pada folder yang dapat diubah B dan laporan akhir pada folder terpisah dengan hak baca untuk B.
 
-A. biarkan keduanya di F dan tambahkan label khusus lihat pada judul laporan akhir
-B. beri hak melihat hanya pada laporan akhir di F, tanpa mengubah hak B atas folder F
-C. hapus hak B atas seluruh folder F dan pertahankan kedua bagian tetap di dalamnya
-D. pisahkan laporan akhir ke folder lain dengan hak melihat untuk B, sambil mempertahankan bahan latihan dalam folder yang boleh diubah
+**Kunci: D.** Selama laporan berada di F, aturan model memberi B hak ubah terhadapnya. Pemisahan isi yang berbeda kebutuhan memungkinkan pengelola memberi tingkat akses sesuai tugas masing-masing.
 
-**Kunci: D.** Hak folder F membuat B tetap dapat mengubah laporan selama berada di sana. Memisahkan ke folder dengan hak sesuai dapat menjaga dua kebutuhan yang berbeda. Tulisan pada judul bukan pengaturan akses, sedangkan menghapus semua akses menghilangkan kebutuhan mengubah latihan.
+## 69. Sulit — ID 42178
 
-## 69. Sulit
+Dalam permainan kertas, kartu A hanya boleh dikirim sepanjang A→P→R→B. Ada juga jalur model A→Q→R→B yang tidak termasuk persetujuan untuk kartu itu. Garis P→R tidak tersedia. Apa keputusan yang sesuai?
 
-Jalur simulasi hanya A→P, A→Q, P→R, Q→R, R→B. Semua panah searah. Pesan pribadi hanya boleh melalui P/R dan berakhir B; Q tidak termasuk titik yang disetujui. Kemudian P→R putus. Penilaian mana tepat?
+- **A.** Persetujuan sepanjang P tetap membuat garis yang tidak tersedia berfungsi.
+- **B.** Tunda pengiriman dan minta pengelola meninjau jalur yang boleh digunakan; tidak ada jalur yang disetujui dan lengkap saat ini.
+- **C.** Jalan yang tersedia selalu dianggap diizinkan tanpa pemeriksaan.
+- **D.** Penerima B otomatis menjadi pengirim asal ketika satu garis tidak tersedia.
 
-A. pesan dapat dikirim balik dari B ke A karena semua panah menyediakan dua arah
-B. jalur fisik A→Q→R→B masih ada tetapi tidak sesuai izin; pengiriman perlu dihentikan atau diatur ulang dengan pendamping
-C. pesan boleh lewat Q karena gangguan otomatis memperluas izin
-D. A→P→R→B masih dapat dipakai karena izin membuat garis putus bekerja
+**Kunci: B.** Jalur yang diizinkan tidak lengkap. Ketersediaan jalur lain tidak menjadi izin memakainya. Pengelola perlu memastikan persetujuan dan sarana sebelum melanjutkan kegiatan.
 
-**Kunci: B.** Ketersediaan jalan dan izin merupakan dua syarat. Setelah P→R putus, jalan yang disetujui tidak lengkap; jalan melalui Q memang tersambung tetapi belum diizinkan. Gangguan teknis tidak memperluas izin atau membalik panah.
+## 70. Sulit — ID 42180
 
-## 70. Sulit
 
-Pada peta, H–J putus tetapi semua garis lain serta akses yang diperlukan tetap bekerja. Tiga usul: P mengirim A ke B secara lokal; Q mengirim C ke S secara lokal; R mengirim C ke internet melalui G. Ringkasan yang tepat ialah ....
 
+![Ilustrasi soal](gambar/05-jaringan-setempat.png)
 
-![Ilustrasi soal](gambar/070-1.png)
+ Pada papan jaringan rekaan, H–J tidak tersedia. Semua garis lain berfungsi, dan kegiatan yang disebutkan berizin. P = A mengirim ke B, Q = C mengirim ke S, R = C mengirim ke gerbang internet G. Mana kegiatan yang masih mempunyai jalur?
 
+- **A.** Hanya P karena semua kegiatan pada sisi J memerlukan G.
+- **B.** P dan Q; R tidak mempunyai jalur ke G.
+- **C.** Hanya R karena G masih tergambar.
+- **D.** Ketiganya karena H–J tidak langsung menempel pada C.
 
+**Kunci: B.** P dapat melalui A–H–B, Q melalui C–J–S. R perlu J–H sebelum mencapai G, tetapi garis penghubung tidak tersedia. Hubungan dalam tiap sisi tetap berbeda dari hubungan antarsisi.
 
-A. ketiganya mempunyai jalur sebab H–J bukan garis yang langsung menempel pada C
-B. P dan Q masih mempunyai jalur; R terhalang karena sisi C tidak terhubung ke H/G
-C. hanya P mempunyai jalur karena semua kegiatan di sisi J selalu memerlukan internet
-D. hanya R mempunyai jalur karena G berada di sisi H
+## 71. Sulit — ID 42182
 
-**Kunci: B.** P melalui A–H–B dan Q melalui C–J–S, tidak memakai H–J. R perlu dari J ke H sebelum menuju G, sehingga terputus. Gangguan satu jembatan membagi jaringan tanpa menghapus hubungan di masing-masing sisi.
+Pesan permainan K ditujukan kepada A/B/C/D. Tepat tiga sudah menerima dan tepat dua sudah membuka. D belum menerima; A sudah menerima tetapi belum membuka. Dalam model, pembukaan hanya mungkin setelah penerimaan. Siapa dua pembuka dan siapa penerima selain A/B?
 
-## 71. Sulit
+- **A.** B dan D membuka; D adalah penerima ketiga.
+- **B.** B dan C membuka; C adalah penerima ketiga.
+- **C.** A dan B membuka; C penerima ketiga.
+- **D.** Hanya B pasti membuka; C belum pasti menerima.
 
-Pesan berkode K ditujukan kepada A/B/C/D. Model mencatat tepat tiga orang sudah menerima dan tepat dua di antaranya sudah membuka. D dipastikan belum menerima; A tercatat menerima tetapi belum membuka. Tidak ada pembukaan tanpa penerimaan. Siapa yang pasti sudah membuka dan siapa penerima ketiga selain A/B?
+**Kunci: B.** Karena D tidak menerima, ketiganya adalah A/B/C. A belum membuka. Dua pembuka dari tiga penerima dengan demikian B dan C.
 
-A. B dan D sudah membuka; penerima ketiga ialah D
-B. B dan C sudah membuka; penerima ketiga ialah C
-C. hanya B dapat dipastikan membuka; C boleh dianggap belum menerima
-D. A dan B sudah membuka; penerima ketiga ialah C
+## 72. Sulit — ID 42184
 
-**Kunci: B.** D tidak menerima, sehingga tiga penerima harus A/B/C. Dua pembuka berasal dari tiga itu, dan A belum membuka. Jadi dua pembuka wajib B/C. Data jumlah dan pengecualian dipakai bersama; menerima A tidak otomatis berarti membuka A, dan D tidak mungkin membuka pada model ini.
+Pada permainan kirim kartu, satu slot satu menit mengirim satu kartu yang tiba di akhir menit. P terdiri dari P1/P2, lengkap paling lambat akhir menit 3. Q terdiri dari Q1/Q2/Q3, lengkap akhir menit 5. Semua siap sebelum menit 1. Urutan dalam setiap pesan harus tetap. Jadwal lima slot mana memenuhi kedua batas?
 
-## 72. Sulit
+- **A.** Q1, P1, Q2, Q3, P2.
+- **B.** P1, Q1, P2, Q2, Q3.
+- **C.** Q1, Q2, Q3, P1, P2.
+- **D.** P1, Q1, Q2, Q3, P2.
 
-Satu jalur simulasi mengirim satu kartu tiap menit, tanpa jeda; kartu dianggap tiba pada akhir menit pengirimannya. P terdiri dari 2 kartu yang harus tiba paling lambat akhir menit 3, Q 3 kartu paling lambat akhir menit 5. Semua siap sebelum menit 1. Kiriman tiap pesan boleh diselingi tetapi urutannya tetap. Jadwal yang memenuhi dua batas ialah ....
+**Kunci: B.** Jadwal pertama menyelesaikan P pada menit 3 serta Q pada menit 5. Nomor tiap pesan tetap berurutan. Ketiga jadwal lain baru menyelesaikan P pada menit 5.
 
-A. Q 1, P 1, Q 2, Q 3, P 2 pada menit 1–5
-B. P 1, Q 1, P 2, Q 2, Q 3 pada menit 1–5
-C. Q 1, Q 2, Q 3, P 1, P 2 pada menit 1–5
-D. P 1, Q 1, Q 2, Q 3, P 2 pada menit 1–5
+## 73. Sulit — ID 42186
 
-**Kunci: B.** P selesai pada menit 3 dan Q pada 5 dalam jadwal yang tepat; urutan P 1 sebelum P 2 dan Q 1 sebelum Q 2 sebelum Q 3 juga terjaga. Tiga jadwal lain baru menyelesaikan P pada 5, melewati batas 3. Jumlah slot cukup, tetapi penempatannya perlu memenuhi tenggat masing-masing.
+Daftar X memuat A/B/C/D, daftar Y C/D/E. Pengelola akan mengirim satu bahan ke gabungan dua daftar dan setiap penerima dihitung satu kali. Sebelum pengiriman, D dikeluarkan dari X namun tetap terdaftar di Y. Siapa kini tercantum pada kedua daftar dan berapa penerima unik secara keseluruhan?
 
-## 73. Sulit
+- **A.** C dan D; empat penerima unik.
+- **B.** C dan D; lima penerima unik.
+- **C.** C saja; lima penerima unik.
+- **D.** D saja; enam penerima unik.
 
-Untuk satu pengiriman hasil, kelompok X berisi A/B/C/D dan Y berisi C/D/E. Alamat penerima gabungan dideduplikasi oleh aplikasi, sehingga yang masuk kedua kelompok mendapat satu kiriman. Sesudah daftar dibuat, D dikeluarkan dari X tetapi tetap di Y. Berapa orang berbeda yang menerima dari gabungan terbaru dan siapa yang menerima melalui dua daftar sebelum deduplikasi?
+**Kunci: C.** X kini A/B/C, Y C/D/E. Irisannya hanya C dan gabungannya A/B/C/D/E. D tetap berizin melalui Y, tidak lagi muncul pada X.
 
-A. enam orang berbeda; penghapusan D dari X menambah salinan untuk D di Y
-B. empat orang berbeda; C dan D keduanya masuk kedua daftar terbaru
-C. lima orang berbeda; hanya C masuk kedua daftar terbaru
-D. lima orang berbeda; C dan D masih masuk kedua daftar karena pernah menjadi anggota X
+## 74. Sulit — ID 42188
 
-**Kunci: C.** X terbaru A/B/C, Y C/D/E. Gabungan A/B/C/D/E berjumlah 5; irisan hanya C. D tetap menerima melalui Y, tetapi tidak lagi melalui dua daftar. Deduplikasi memisahkan banyak orang dari banyak kemunculan alamat.
+Pada kartu aturan, hak mengunduh memerlukan hak melihat. Hak meneruskan memerlukan hak mengunduh serta persetujuan tambahan. P tidak memiliki hak meneruskan, Q memiliki hak meneruskan, R memiliki hak mengunduh. Apa yang pasti tentang hak mereka?
 
-## 74. Sulit
+- **A.** Q boleh meneruskan tetapi tidak boleh mengunduh.
+- **B.** P pasti tidak boleh melihat dan R pasti boleh meneruskan.
+- **C.** Q dan R sama-sama pasti memiliki persetujuan tambahan meneruskan.
+- **D.** Q boleh melihat dan mengunduh; R boleh melihat; hak melihat P belum dapat diketahui.
 
-Dalam model hak aplikasi, mengunduh mensyaratkan boleh melihat. Meneruskan mensyaratkan boleh mengunduh DAN izin tambahan meneruskan; boleh mengunduh saja belum cukup. P tidak mempunyai hak meneruskan, Q mempunyai hak meneruskan, R mempunyai hak mengunduh. Kesimpulan yang pasti ialah ....
+**Kunci: D.** Hak Q memenuhi syarat unduh serta lihat. Hak unduh R menjamin hak lihat, tetapi tidak berarti persetujuan meneruskan ada. Untuk P, ketiadaan satu hak tertinggi tidak menentukan hak lihat.
 
-A. Q boleh melihat; R boleh meneruskan karena izin tambahan otomatis mengikuti unduhan
-B. P pasti tidak boleh melihat; Q/R pasti sama-sama mempunyai izin tambahan meneruskan
-C. Q boleh meneruskan tetapi pasti tidak boleh mengunduh; R belum tentu boleh melihat
-D. Q boleh melihat dan mengunduh; R boleh melihat; hak melihat P belum diketahui dari larangan meneruskan saja
+## 75. Sulit — ID 42190
 
-**Kunci: D.** Hak meneruskan Q memerlukan dua syarat, termasuk unduhan; unduhan selanjutnya memerlukan melihat. Hak unduh R juga menjamin melihat, tetapi belum memberi izin tambahan meneruskan. Larangan meneruskan P tidak menentukan syarat mana yang kurang, jadi tidak otomatis membuktikan P tidak boleh melihat.
+Lima kartu kegiatan: R menyiapkan sambungan model, M menerima bagian terakhir, C memeriksa kelengkapan, T menandai tanda terima, S menyelesaikan sesi. Petunjuk lama menetapkan R sesudah S, M sesudah R, C sesudah M, T sesudah C, S sesudah T. Tidak ada kartu yang sudah dijalankan. Perubahan mana memutus saling tunggu tanpa melanggar urutan penerimaan, pemeriksaan, tanda terima, dan penyelesaian?
 
-## 75. Sulit
+- **A.** Hilangkan syarat T menunggu C; jalankan T–S–R–M–C.
+- **B.** Hilangkan syarat C menunggu M; jalankan C–T–S–R–M.
+- **C.** Hilangkan syarat S menunggu T; jalankan S–R–M–C–T.
+- **D.** Hilangkan syarat R harus menunggu S; jalankan R–M–C–T–S.
 
-Permainan kartu memodelkan pengiriman. R memulihkan sambungan, M menerima potongan terakhir, C memeriksa kelengkapan, T mengirim tanda terima, S menutup sesi. Rancangan lama: R menunggu S; M menunggu R; C menunggu M; T menunggu C; S menunggu T. Tidak ada langkah yang sudah selesai. Perbaikan satu syarat agar dapat berjalan, sambil tetap menerima setelah sambungan pulih, memeriksa setelah semua potongan diterima, memberi tanda setelah pemeriksaan lengkap, dan menutup sesudah tanda, ialah ....
+**Kunci: D.** Pada aturan lama semua kartu saling menunggu dalam lingkaran. Menyiapkan sambungan model sebelum M memulai rangkaian yang tetap memeriksa data setelah diterima, menandai setelah pemeriksaan, dan menutup setelah tanda.
 
-A. izinkan T dimulai tanpa C; urutannya T–S–R–M–C
-B. izinkan C dimulai tanpa M; urutannya C–T–S–R–M
-C. izinkan S dimulai tanpa T; urutannya S–R–M–C–T
-D. izinkan R dimulai tanpa menunggu S; urutannya R–M–C–T–S
+## 76. Sulit — ID 42192
 
-**Kunci: D.** Rancangan awal membentuk saling tunggu: tidak ada langkah pertama karena semua menunggu langkah lain dalam lingkaran. Menghapus syarat R harus menunggu S memutusnya menjadi R–M–C–T–S. Urutan itu tetap memulihkan sebelum menerima, menerima sebelum memeriksa kelengkapan, memeriksa sebelum tanda, dan menutup setelah tanda. Tiga usul lain dapat memulai urutan tetapi menghilangkan salah satu perlindungan tersebut. Semua tindakan berupa simulasi yang didampingi.
+Pada papan simulasi kelas, pembacaan yang sah A terhadap P berhasil, B terhadap P berhasil, B terhadap Q berhasil. Ketika A meminta Q, kartu hasil menyatakan izin belum diberikan. Pesan tersebut khusus berarti izin A untuk Q belum ada. Apa simpulan yang didukung?
 
-## 76. Sulit
+- **A.** A mempunyai hubungan yang berfungsi ke P; Q tersedia bagi B; izin A untuk Q perlu ditinjau pengelola bila memang dibutuhkan.
+- **B.** Seluruh hubungan A tidak bekerja.
+- **C.** Q tidak tersedia bagi pengguna mana pun.
+- **D.** Izin B otomatis berlaku untuk A karena kedua kartu berada di kelas sama.
 
-Dua pemeriksaan aplikasi sekolah: dari A ke berkas P berhasil; dari B ke P berhasil; dari A ke Q ditolak “akses belum diberikan”; dari B ke Q berhasil. Pada model ini, penolakan tersebut khusus menunjukkan izin penerima atas berkas. Kesimpulan yang didukung ialah ....
+**Kunci: A.** Keberhasilan A membaca P dan B membaca Q harus tetap dihitung sebagai bukti. Pesan A menunjukkan hak Q belum diberikan, bukan hilangnya Q atau semua hubungan A.
 
-A. A setidaknya mempunyai hubungan yang bekerja ke P; Q tersedia untuk B, dan izin A atas Q perlu ditinjau, bukan langsung menyebut Q hilang
-B. seluruh jaringan A tidak dapat bertukar data dengan perangkat mana pun
-C. Q tidak tersedia bagi pengguna mana pun karena A tidak dapat membuka
-D. B boleh memberi kata sandinya kepada A agar batas izin dianggap selesai
+## 77. Sulit — ID 42194
 
-**Kunci: A.** Keberhasilan A ke P membuktikan sebagian hubungan A; keberhasilan B ke Q membuktikan Q tersedia pada uji itu. Pesan penolakan khusus model menunjuk izin A atas Q. Data tidak membenarkan menghapus bukti keberhasilan atau membagikan rahasia akun.
+Laporan rekaan hanya boleh dipajang dengan tiga bagian yang telah disetujui: teks, foto karya tanpa identitas, dan judul umum. P sudah memiliki teks sesuai, Q dibuat dari P serta mengganti foto menjadi foto karya yang diizinkan, tetapi judul belum sesuai. R berasal dari draf awal dan hanya mempunyai judul yang sudah disetujui; teks/fotonya belum siap. Bagaimana melengkapi Q dengan satu penggantian bagian?
 
-## 77. Sulit
+- **A.** Ganti seluruh Q dengan R hanya karena judulnya sesuai.
+- **B.** Ambil foto draf awal bersama judul R.
+- **C.** Gunakan R tanpa peninjauan karena semua bagian otomatis sesuai ketika judul telah diperiksa.
+- **D.** Pertahankan teks dan foto Q; gunakan judul R yang telah disetujui.
 
-Izin membagikan laporan mensyaratkan identitas hilang dari teks, foto, dan judul berkas. Versi P baru membersihkan teks. Q dibuat dari P dan membersihkan foto, tetapi judul masih beridentitas. R dibuat dari berkas ASAL sebelum P dan hanya membersihkan judul; teks/fotonya masih beridentitas. Cara melengkapi Q dengan satu penggantian bagian tanpa mengembalikan identitas lama ialah ....
+**Kunci: D.** Q sudah memiliki dua bagian sesuai, yaitu teks dan foto. R hanya menyediakan judul yang dibutuhkan. Mengganti judul saja menjaga dua bagian Q tanpa kembali ke isi draf awal yang belum diperiksa.
 
-A. ganti seluruh Q dengan R karena R memiliki judul yang sudah bersih
-B. pakai seluruh R kemudian ganti judulnya lagi dengan judul Q
-C. pakai teks P dan judul R tetapi ambil foto dari sumber asal
-D. pertahankan teks/foto Q dan ganti hanya judulnya dengan judul R
+## 78. Sulit — ID 42196
 
-**Kunci: D.** P membersihkan teks, Q melanjutkan dengan foto sehingga keduanya bersih pada Q. R hanya mempunyai judul bersih; versi R berasal dari sumber lama sehingga mengganti seluruh Q dengan R akan mengembalikan identitas pada teks/foto. Mengambil judul R saja melengkapi Q tanpa memulihkan bagian lama yang belum dibersihkan.
+Pada permainan, daftar izin asal disebut memuat tepat dua kode penerima. Tiga daftar turunan diklaim menambah satu kode masing-masing tanpa mengurangi kode asal: P A/B/C, Q B/C/D, R A/C/D. Apa hasil pemeriksaan klaim itu?
 
-## 78. Sulit
+- **A.** Pasangan asal pasti B/C karena muncul pada dua daftar.
+- **B.** Tidak ada pasangan asal yang terdapat pada semua daftar; hanya C sama, sehingga riwayat perlu diperiksa pengelola sebelum berbagi.
+- **C.** Pasangan asal pasti A/C karena muncul pada P dan R.
+- **D.** Pasangan asal pasti C/D karena muncul pada Q dan R.
 
-Izin asal sebuah kiriman disebut tepat untuk DUA penerima. Tiga salinan daftar masing-masing diklaim menambah tepat satu nama tanpa menghapus nama asal. Salinan P berisi A/B/C, Q berisi B/C/D, R berisi A/C/D. Jika semua klaim dianggap benar, apa hasil pemeriksaannya?
+**Kunci: B.** Jika dua kode asal selalu dipertahankan, keduanya harus ada pada P/Q/R sekaligus. Irisan tiga daftar hanya C. Tidak mungkin semua riwayat yang diklaim benar bersama; pengelola perlu memeriksa catatan asli dan tidak menebak izin.
 
-A. asal pasti B/C karena pasangan itu terdapat pada P dan Q
-B. tidak ada pasangan asal yang cocok dengan ketiganya; hanya C terdapat pada semua daftar, sehingga setidaknya satu klaim perlu diperiksa kembali sebelum berbagi
-C. asal pasti A/C karena pasangan itu terdapat pada P dan R
-D. asal pasti C/D karena pasangan itu terdapat pada Q dan R
+## 79. Sulit — ID 42198
 
-**Kunci: B.** Tanpa penghapusan, kedua penerima asal harus terdapat pada setiap salinan. Irisan P/Q/R hanya C, bukan dua nama. B/C tidak muat R, A/C tidak muat Q, C/D tidak muat P. Data klaim tidak dapat semuanya dipenuhi; ini alasan menelusuri sumber, bukan memilih pasangan atau memperluas izin dengan tebakan.
+Akses baru ke berkas kelas berakhir pukul 10.00 pada aplikasi latihan. P telah menerima salinan mandiri pada 09.55. Q mendapat tautan 09.58 tetapi belum membuka; R baru meminta membuka 10.02. Salinan P tidak dihapus otomatis. Bagaimana status ketiganya?
 
-## 79. Sulit
+- **A.** Q pasti sudah membaca karena menerima tautan sebelum 10.00.
+- **B.** Ketiganya pasti tidak memiliki salinan apa pun setelah 10.00.
+- **C.** R tetap boleh membuka karena pernah termasuk daftar lama.
+- **D.** P mungkin masih menyimpan salinan; Q belum terbukti membaca; R tidak berizin membuka baru sesudah batas waktu.
 
-Model aplikasi menutup hak membuka baru pada pukul 10.00. P sudah mengunduh pada 09.55; Q baru menerima tautan pada 09.58 tetapi belum membuka; R mencoba membuka pertama kali 10.02. Unduhan P terpisah dan tidak dihapus otomatis. Ringkasan yang tepat ialah ....
+**Kunci: D.** Akses baru ditutup pada 10.00. Tautan Q belum menjadi bukti pembacaan. Salinan mandiri P merupakan keadaan terpisah yang perlu dikelola sesuai ketentuan; penutupan tautan tidak otomatis menghapusnya.
 
-A. Q pasti telah membaca karena tautan datang sebelum 10.00, sedangkan P belum menerima apa pun
-B. P/Q/R semua kehilangan setiap salinan pada 10.00
-C. R tetap berhak membuka karena pernah termasuk daftar meski model menyebut hak ditutup
-D. P mungkin masih memiliki salinan; Q mempunyai tautan tetapi belum terbukti membuka sebelum batas; R tidak memperoleh pembukaan baru lewat izin yang sudah ditutup
+## 80. Sulit — ID 42200
 
-**Kunci: D.** P memiliki unduhan terpisah yang tidak otomatis dihapus. Q baru menerima tautan, bukan bukti pembukaan. R mencoba pembukaan baru sesudah penutupan, sehingga tidak tercakup hak yang sudah berakhir. Ketiga keadaan tidak disamakan hanya karena pernah dituju.
 
-## 80. Sulit
 
-Pada peta, A akan mengirim laporan ke C dan menyimpan satu salinan di S. Di model ini, satu kiriman dapat dibawa bersama dari A hingga titik percabangan J, lalu disalin menjadi dua kiriman di J. Setiap lintasan satu kiriman pada satu garis dihitung sekali; seluruh garis bekerja dan izin lengkap. Banyak lintasan garis paling sedikit ialah ....
+![Ilustrasi soal](gambar/05-jaringan-setempat.png)
 
+ Dalam simulasi papan, A mengirim karya yang telah diizinkan kepada C dan S. Satu kartu boleh dibawa sampai J dan diperbanyak menjadi dua kartu di J. Menggerakkan satu kartu melewati satu garis dihitung satu lintasan, bukan waktu. Seluruh garis tersedia. Berapa lintasan paling sedikit untuk mengantarkan kedua kartu tujuan?
 
-![Ilustrasi soal](gambar/080-1.png)
+- **A.** 4 lintasan: A–H, H–J, J–C dan J–S.
+- **B.** 2 lintasan karena tiba di J berarti kedua tujuan selesai.
+- **C.** 3 lintasan dengan memilih hanya satu tujuan dari J.
+- **D.** 6 lintasan karena dua kartu selalu wajib mulai terpisah dari A.
 
+**Kunci: A.** Kartu melewati dua garis sampai J. Dari sana dua kartu masing-masing perlu satu garis ke C dan S, total empat. Kedua tujuan perlu dicapai; pemanfaatan salinan di J mengurangi pengulangan dua garis awal.
 
+## 81. Sulit — ID 42202
 
-A. empat: A–H, H–J, J–C, J–S
-B. tiga karena satu cabang penerima dapat diabaikan setelah tiba di J
-C. enam karena dua salinan harus selalu berangkat terpisah dari A
-D. dua karena tibanya pesan di J berarti C dan S otomatis sudah menerima
+Laporan mempunyai lampiran P dan Q. Dalam aplikasi latihan, izin isi dan izin penerima merupakan dua bagian terpisah. Awalnya P boleh untuk A. Tim meminta P+Q untuk A+B. Pengelola hanya menyetujui tambahan B, belum tambahan Q. Kiriman mana kini termasuk izin?
 
-**Kunci: A.** Membawa satu kiriman bersama sampai J memakai dua lintasan A–H/H–J. Dua cabang J–C/J–S menambah masing-masing satu, total 4. Kedua tujuan harus terlayani. Aturan penyalinan di titik J diberikan untuk simulasi, bukan jaminan semua jaringan nyata selalu memakai pengiriman seperti ini.
+- **A.** P dan Q untuk A saja.
+- **B.** P untuk A dan B saja.
+- **C.** Q untuk B saja.
+- **D.** P dan Q untuk A dan B.
 
-## 81. Sulit
+**Kunci: B.** Persetujuan hanya memperluas daftar penerima dari A menjadi A/B. Isi masih P, sebab Q belum disetujui. Pengajuan dua perubahan tidak sama dengan persetujuan keduanya.
 
-Satu laporan mempunyai lampiran P/Q. Pengelola memberi kode izin terpisah untuk isi dan penerima: isi boleh P atau P+Q; penerima boleh A atau A+B. Izin saat ini hanya P untuk A. Tim mengajukan perubahan sekaligus menjadi P+Q untuk A+B. Pengelola baru menyetujui penambahan B, belum menyetujui Q. Pengiriman yang kini tercakup ialah ....
+## 82. Sulit — ID 42204
 
-A. P/Q ke A saja karena penerima lama boleh membaca semua lampiran baru
-B. P ke A/B; Q belum ikut walaupun penerima B telah ditambahkan
-C. hanya Q ke B karena kedua unsur baru dianggap harus selalu berpasangan
-D. P/Q ke A/B karena satu persetujuan perubahan mengesahkan seluruh pengajuan
+Satu papan permainan memiliki A–H dan H–B yang masing-masing memuat dua kartu per ronde, sedangkan H–C satu kartu per ronde. 
 
-**Kunci: B.** Persetujuan yang benar-benar masuk hanya memperluas penerima menjadi A/B, sementara isi tetap P. Pengajuan P+Q tidak sama dengan persetujuan atas Q. Dua dimensi izin harus dibaca menurut keputusan masing-masing, bukan disatukan karena diajukan bersama.
+![Ilustrasi soal](gambar/revisi-digital3-jaringan-082-v1.png)
 
-## 82. Sulit
+ Kartu yang tiba di H baru dapat diteruskan pada ronde berikutnya; H–B dan H–C dapat berjalan serentak. Dua kartu untuk B dan dua untuk C siap sebelum ronde 1, H awalnya kosong. Ronde terkecil ketika semua tiba ialah ...
 
-Dalam simulasi, jalur A–H dan H–B masing-masing dapat membawa paling banyak 2 kartu per menit. H–C berkapasitas 1 kartu per menit. Kartu yang masuk H baru dapat diteruskan pada menit berikutnya; H boleh mengirim ke B dan C bersamaan. A akan mengirim 2 kartu berbeda ke B dan 2 ke C. Semua mulai pada menit 1 dan tidak ada kartu di H sebelumnya. Jadwal tercepat selesai pada akhir ....
+- **A.** Ronde 2 karena kapasitas A–H dua per ronde.
+- **B.** Ronde 3: dua kartu C masuk H pada 1, keluar ke C pada 2/3; dua kartu B masuk H pada 2 lalu keluar ke B pada 3.
+- **C.** Ronde 3 dengan empat kartu masuk H bersamaan pada 1.
+- **D.** Ronde 4 wajib karena H–B dan H–C tidak boleh berjalan serentak.
 
-A. menit 3 dengan seluruh empat kartu langsung A–H pada menit 1
-B. menit 3; kirim dua kartu C ke H pada 1, teruskan satu ke C pada 2/satu pada 3, sementara kartu B masuk H 2 dan ke B 3
-C. menit 4 karena dua tujuan tidak boleh dilayani pada menit yang sama
-D. menit 2 karena empat kartu dibagi dua kapasitas A–H
+**Kunci: B.** C perlu dua ronde setelah kedua kartunya mulai masuk H. Dua kartu C dapat masuk pada ronde 1 lalu keluar satu pada ronde 2 dan satu pada 3. Kartu B masuk pada 2 dan keluar bersama pada 3. Tiga menjadi batas minimum.
 
-**Kunci: B.** Batas awal memberi dua kartu masuk H pada menit 1. Dua kartu C memerlukan dua menit berbeda untuk keluar H; jika dimasukkan dahulu, dapat keluar pada 2 dan 3. Dua kartu B masuk H menit 2 lalu bersama ke B pada 3. Sebelum akhir 3 tidak mungkin dua kartu C selesai, karena tidak ada kartu awal di H dan H–C hanya satu per menit.
+## 83. Sulit — ID 42206
 
-## 83. Sulit
+Aturan aplikasi latihan: tanda dibuka hanya muncul setelah tanda diterima, tetapi penerimaan tidak wajib diikuti pembukaan langsung. P diterima 09.00/dibuka 09.03; Q diterima 09.02/belum dibuka; R diterima 09.05/dibuka 09.04. Jam sama dan tidak ada penerimaan lain. Baris yang perlu diperiksa karena tidak cocok dengan aturan ialah ...
 
-Aplikasi mencatat dua tanda: diterima dan dibuka. Aturan model: dibuka hanya sesudah diterima; tanda diterima tidak mengharuskan segera dibuka. P diterima 09.00/dibuka 09.03; Q diterima 09.02/belum ada tanda buka; R diterima 09.05/dibuka 09.04. Jam seluruh catatan sama dan tidak ada penerimaan lain. Pemeriksaan yang tepat ialah ....
+- **A.** P, karena ada jeda tiga menit.
+- **B.** Q, karena tiap penerimaan wajib segera dibuka.
+- **C.** P dan Q, karena jeda waktu tidak diperbolehkan.
+- **D.** R, karena tercatat dibuka sebelum diterima; Q masih wajar menurut aturan.
 
-A. Q bertentangan karena setiap penerimaan harus langsung dibuka
-B. R dan Q pasti tidak pernah menerima karena salah satu tandanya belum sesuai
-C. P bertentangan karena ada selang tiga menit setelah penerimaan
-D. R bertentangan dengan urutan model dan perlu ditelusuri; Q belum membuktikan gagal menerima atau menolak isi
+**Kunci: D.** P memiliki waktu buka sesudah terima. Q belum dibuka, keadaan yang diizinkan. R menunjukkan pembukaan sebelum satu-satunya penerimaan yang tercatat, sehingga perlu penelusuran catatan, bukan tuduhan kepada orang tertentu.
 
-**Kunci: D.** P memenuhi urutan menerima sebelum buka. Q mempunyai penerimaan tanpa bukti buka, yang diizinkan model dan belum memberi sikap. R tercatat buka sebelum satu-satunya penerimaannya; dengan jam sama, gabungan itu perlu diperiksa, bukan diubah menjadi tuduhan niat tertentu.
+## 84. Sulit — ID 42208
 
-## 84. Sulit
+Dalam permainan izin karya, ilustrasi P boleh dipajang di kelas sampai Jumat dengan seluruh detail. Ilustrasi Q boleh ditampilkan pada galeri umum sampai Kamis hanya dalam versi yang sudah disetujui tanpa identitas. Pada Rabu pemilik P memperpendek izin P menjadi sampai Rabu, sedangkan izin Q tetap. Manakah kegiatan yang masih diizinkan pada Kamis?
 
-Dua izin foto rekaan masih dicatat: P boleh ditampilkan di kelas sampai Jumat dengan wajah terlihat, Q boleh ditampilkan pada laman umum sampai Kamis hanya bila wajah dihilangkan. Pada Rabu, pemilik foto mengganti izin P menjadi sampai Rabu; Q tidak berubah. Rencana yang tercakup pada Kamis ialah ....
+- **A.** Menampilkan P di kelas memakai batas Jumat lama.
+- **B.** Menampilkan Q pada galeri umum dalam versi yang belum memenuhi ketentuan isi.
+- **C.** Menampilkan kedua ilustrasi secara penuh karena satu izin masih berlaku.
+- **D.** Menampilkan versi Q yang telah disetujui tanpa identitas pada galeri umum.
 
-A. tampilkan di kelas dan laman umum tanpa menghilangkan wajah karena salah satu izin masih berlaku
-B. tampilkan di laman umum dengan wajah terlihat karena laman umum tercakup Q
-C. tampilkan di kelas dengan wajah terlihat karena batas Jumat pada catatan P awal tetap dipakai
-D. tampilkan di laman umum sesuai Q setelah wajah benar-benar dihilangkan; izin kelas P yang diperpendek sudah berakhir
+**Kunci: D.** Izin P yang baru berakhir Rabu, sehingga Kamis sudah tidak berlaku. Q masih berizin sampai Kamis, tetapi hanya dengan versi isi yang disetujui. Ketentuan setiap karya dinilai sendiri.
 
-**Kunci: D.** Pada Kamis, izin P yang terbaru hanya sampai Rabu sehingga sudah lewat. Q masih berlaku sampai Kamis tetapi mensyaratkan wajah dihilangkan. Perubahan P tidak mencabut Q dan keberadaan Q tidak menghapus syaratnya. Ini simulasi izin dengan pendamping, bukan penggunaan foto anak nyata.
+## 85. Sulit — ID 42210
 
-## 85. Sulit
+Pada aplikasi latihan, hak ubah dari satu sumber tetap berlaku meskipun sumber lain memberi hak lihat. Tim A/B mempunyai hak ubah draf D dan laporan akhir F. Kelompok X berisi B/C mempunyai hak lihat F, A juga mempunyai hak lihat pribadi F. Pengelola ingin F bisa dibaca A/B/C tanpa hak ubah, tetapi kemampuan tim mengubah D tetap. Perubahan satu pengaturan mana memenuhi semuanya?
 
-Aplikasi model menggabungkan semua sumber hak: satu hak ubah tetap mengizinkan penyuntingan walaupun sumber lain hanya memberi lihat. Tim beranggotakan A/B; kelompok X beranggotakan B/C. Draf D memberi tim hak ubah. Laporan akhir F memberi tim hak ubah, X hak lihat, dan A hak lihat pribadi. F kini harus dapat dibaca A/B/C tetapi tidak boleh disunting oleh satu pun dari mereka; hak tim menyunting D harus tetap ada. Satu perubahan yang memenuhi kebutuhan ialah ....
+- **A.** Ubah semua hak tim menjadi lihat termasuk D.
+- **B.** Hapus hak ubah tim khusus pada F.
+- **C.** Hapus hak lihat X pada F.
+- **D.** Pertahankan hak ubah tim F dan tambah hak lihat pribadi A.
 
-A. ubah hak tim menjadi lihat pada seluruh berkas termasuk D
-B. hapus pemberian hak ubah tim pada F saja
-C. hapus hak lihat X pada F saja
-D. pertahankan hak ubah tim pada F dan tambahkan satu lagi hak lihat pribadi A
+**Kunci: B.** Sesudah hak ubah tim F ditiadakan, A masih membaca melalui hak pribadi dan B/C melalui kelompok X. Hak ubah D tetap tersedia. Menambah hak baca atau menghilangkan hak baca X tidak menghilangkan hak ubah F yang masih aktif.
 
-**Kunci: B.** Sesudah hak ubah tim pada F dihapus, A masih melihat lewat hak pribadi; B/C melihat lewat kelompok X. Tidak ada lagi sumber hak ubah F bagi A/B/C, sedangkan tim tetap mengubah D. Mengubah hak tim pada semua berkas menghilangkan penyuntingan D; menghapus hak X tidak menghapus hak ubah tim; menambah hak lihat tidak membatasi hak ubah yang masih aktif.
+## 86. Sulit — ID 42212
 
-## 86. Sulit
+Pada permainan papan, jalan maju A→P→B dan jalan balik B→Q→A terpisah. Pesan K tiba kemarin di B. Hari ini garis P→B tidak tersedia, pesan baru L belum sampai, sedangkan tanda terima K dari B kembali lewat Q ke A. Apa makna tanda yang diterima A?
 
-Model mempunyai jalur satu arah A→P→B dan B→Q→A, tanpa jalur lain. Kemarin pesan K telah tiba di B. Hari ini P→B putus; pesan L baru dikirim dari A, sementara B mengirim tanda terima berkode K melalui Q. Tanda K berhasil tiba di A. Penilaian yang tepat ialah ....
+- **A.** L sudah tiba karena setiap tanda dianggap untuk pesan terbaru.
+- **B.** Jalan maju otomatis menjadi lengkap ketika tanda dari B tiba.
+- **C.** Tanda K tidak mungkin kembali bila satu garis jalan maju bermasalah.
+- **D.** Tanda K menguatkan penerimaan pesan lama; jalur balik bekerja, tetapi L belum terbukti tiba.
 
-A. tanda K tidak mungkin tiba karena putusnya jalur maju selalu memutus jalur balik yang berbeda
-B. L telah tiba sebab setiap tanda yang kembali pasti untuk pesan terbaru
-C. jalur A→Q→B menjadi pengganti karena ada panah B→Q→A
-D. tanda K menegaskan penerimaan pesan lama; jalur balik bekerja tetapi tidak membuktikan L melewati P→B yang putus
+**Kunci: D.** Jalan balik tetap tersedia pada model, meski satu garis maju tidak. Tanda K terkait pesan K, bukan L. Identitas dan arah perlu dicocokkan dengan status masing-masing kiriman.
 
-**Kunci: D.** Jalur balik B→Q→A masih lengkap, sehingga tanda atas K lama dapat kembali. Jalur maju A→P→B putus pada P→B dan tidak dapat diganti dengan membalik panah. Kode K juga bukan bukti untuk kiriman L. Arah, keadaan garis, serta identitas pesan perlu dicocokkan bersama.
+## 87. Sulit — ID 42214
 
-## 87. Sulit
+Pada papan latihan yang keadaannya tetap, kartu catatan mencatat A ke P berhasil dua kali, B ke T berhasil dua kali, dan A ke T tidak berhasil satu kali. Paling banyak satu dari lima catatan boleh keliru. Dua klaim: A tidak pernah dapat bertukar simbol sama sekali; T tidak tersedia bagi siapa pun. Apa yang dapat dipastikan?
 
-Lima catatan uji pada keadaan yang tidak berubah: A ke P lokal berhasil dua kali; B ke T luar berhasil dua kali; A ke T gagal satu kali. Paling banyak SATU dari lima catatan boleh keliru. Dua orang membuat klaim “A sama sekali tidak dapat bertukar data” dan “T tidak tersedia bagi perangkat mana pun”. Penilaian yang tetap aman ialah ....
+- **A.** Hanya klaim tentang T terbantah; dua keberhasilan A dapat sama-sama keliru.
+- **B.** Hanya klaim tentang A terbantah; dua keberhasilan B dapat sama-sama keliru.
+- **C.** Kedua klaim terbantah; masing-masing pasangan keberhasilan memiliki setidaknya satu catatan benar, tetapi sebab gagal A ke T belum diketahui.
+- **D.** Kedua klaim mungkin benar karena satu kegagalan menghapus semua keberhasilan.
 
-A. hanya klaim tentang T terbantah karena dua keberhasilan A ke P boleh sekaligus dianggap keliru
-B. keduanya masih mungkin benar karena adanya satu catatan gagal menghapus empat keberhasilan
-C. kedua klaim terbantah oleh sedikitnya satu keberhasilan yang tetap benar pada masing-masing pasangan; penyebab dugaan gagal A ke T belum ditetapkan
-D. hanya klaim tentang A terbantah karena dua keberhasilan B ke T boleh sekaligus dianggap keliru
+**Kunci: C.** Setiap pasangan berisi dua keberhasilan, sedangkan seluruh catatan maksimal satu keliru. Setidaknya satu pada tiap pasangan benar. Satu laporan gagal tidak cukup menghilangkan empat keberhasilan atau menentukan penyebab tertentu.
 
-**Kunci: C.** Dua catatan keberhasilan A ke P tidak dapat keduanya salah bila seluruh kesalahan paling banyak satu; demikian juga dua B ke T. Jadi ada bukti nyata melawan tiap klaim menyeluruh. Catatan gagal A ke T sendiri mungkin benar atau keliru dan belum menentukan penyebab tertentu. Model memisahkan kekuatan bukti dari dugaan sebab.
+## 88. Sulit — ID 42216
 
-## 88. Sulit
+Pada permainan, tiap menit tersedia satu tempat pengiriman. P memerlukan tiga kartu berurutan P1/P2/P3. Q memerlukan Q1/Q2, tetapi persetujuan pengiriman Q baru berlaku pada awal menit 3. Semua kartu siap sebelum menit 1 dan kedua pesan harus lengkap akhir menit 5. Jadwal mana sah?
 
-Simulasi mengirim paling banyak satu potongan tiap menit dan semua tiba pada akhir menit itu. Laporan P memerlukan 3 potongan; gambar Q 2 potongan. Izin Q baru berlaku awal menit 3. Kedua kiriman harus lengkap akhir menit 5. Semua potongan sudah siap. Jadwal yang sesuai urutan dalam tiap kiriman dan waktu izin ialah ....
+- **A.** Q1, P1, Q2, P2, P3.
+- **B.** P1, P2, P3, Q2, Q1.
+- **C.** P1, Q1, P2, Q2, P3.
+- **D.** P1, P2, Q1, Q2, P3.
 
-A. Q 1, P 1, Q 2, P 2, P 3 pada menit 1–5
-B. P 1, P 2, P 3, Q 2, Q 1 pada menit 1–5
-C. P 1, Q 1, P 2, Q 2, P 3 pada menit 1–5
-D. P 1, P 2, Q 1, Q 2, P 3 pada menit 1–5
+**Kunci: D.** Q baru boleh masuk pada menit 3 atau setelahnya. Jadwal pertama mengirim Q1/Q2 pada menit 3/4, lalu P3 pada menit 5. Urutan internal keduanya tepat. Dua jadwal memakai Q sebelum izin, dan satu membalik urutan Q.
 
-**Kunci: D.** Dalam jadwal tepat, Q baru mulai menit 3 dan urut Q 1/Q 2; P juga tetap P 1/P 2/P 3 walaupun diselingi. Dua jadwal lain mengirim Q sebelum izin berlaku, sedangkan satu membalik urutan Q 2/Q 1. Tenggat 5 saja belum mencukupi bila syarat lain dilanggar.
+## 89. Sulit — ID 42218
 
-## 89. Sulit
+Papan kelas menghubungkan A/B ke penyimpanan S dan printer T melalui H. Jalan internet tidak tersedia, tetapi semua hubungan lokal berfungsi. A berhak memakai S dan T; B hanya berhak memakai T, belum S. Kegiatan mana sesuai keadaan?
 
-Di model kelas, A/B terhubung ke penyimpanan S dan printer T melalui penghubung H. Guru menutup jalan internet, tetapi koneksi lokal tetap ada. Izin B atas S belum diberikan, sedangkan hak A atas S dan hak A/B menggunakan T tetap ada. Pernyataan yang sesuai ialah ....
+- **A.** A dapat membaca bahan S secara lokal; B tetap dapat memakai T sesuai izin, belum S.
+- **B.** A dan B tidak dapat memakai T karena internet tidak tersedia.
+- **C.** B memperoleh izin S karena sudah berizin T.
+- **D.** A kehilangan hak S karena B belum berizin.
 
-A. A masih dapat membuka S secara lokal; B belum boleh membuka S namun masih dapat memakai T sesuai haknya
-B. A/B tidak dapat memakai T sama sekali karena semua pencetakan lokal wajib melalui internet
-C. B boleh membuka S karena printer T masih dapat dipakai
-D. menutup internet otomatis membuat B memperoleh semua hak lokal yang belum ada
+**Kunci: A.** Jaringan lokal tersedia pada model. Hak memakai satu layanan tidak berpindah ke layanan lain, sehingga A tetap memiliki hak S/T, B hanya T.
 
-**Kunci: A.** Koneksi lokal tidak bergantung pada jalan luar dalam model ini, tetapi hak tiap sumber tetap berbeda. Keberhasilan memakai T tidak menjadi izin membuka S. Penutupan internet tidak menghapus hak A atau menambah hak B.
+## 90. Sulit — ID 42220
 
-## 90. Sulit
+Kartu model hanya dapat dibuka bila keanggotaan kelompok masih aktif DAN pemeriksaan oleh pendamping selesai. Awal: A aktif/selesai, B aktif/belum selesai, C belum anggota/selesai. Kemudian B menyelesaikan pemeriksaan, masa anggota A berakhir, dan C mengajukan keanggotaan tetapi belum disetujui. Siapa kini memenuhi kedua syarat?
 
-Pada model aplikasi, membuka folder memerlukan keanggotaan aktif dan pemeriksaan akses selesai. Awalnya A beranggota/selesai, B beranggota/belum, C bukan anggota/selesai. Kemudian B menyelesaikan pemeriksaan, keanggotaan A berakhir, C baru diajukan sebagai anggota tetapi belum disetujui. Siapa yang kini memenuhi dua syarat?
+- **A.** A dan B.
+- **B.** B dan C.
+- **C.** B saja.
+- **D.** A, B, C.
 
-A. A dan B karena selesai pemeriksaan mempertahankan keanggotaan selamanya
-B. B dan C karena pengajuan anggota sama dengan sudah diterima
-C. B hanya; A telah menyelesaikan pemeriksaan tetapi keanggotaannya berakhir, C baru usul bukan anggota aktif
-D. A/B/C karena masing-masing pernah mempunyai setidaknya satu syarat
+**Kunci: C.** B aktif serta telah selesai diperiksa. A tidak lagi aktif. C belum memiliki keanggotaan yang disetujui, sehingga baru B memenuhi kedua syarat.
 
-**Kunci: C.** B mempunyai keanggotaan aktif serta pemeriksaan selesai. A tidak lagi mempunyai keanggotaan aktif meski pemeriksaannya pernah selesai. C belum anggota karena baru diajukan. Keadaan terbaru pada dua syarat perlu dipadankan; riwayat atau usul tidak menggantikan status yang diminta.
+## 91. Sulit — ID 42222
 
-## 91. Sulit
 
-Peta model ini mempunyai DUA garis ke gerbang G, dari H dan J. Semua garis dua arah. Pengelola ingin menghentikan semua jalur A/B/C menuju G, tetapi tetap menjaga A/B/C terhubung ke S. Pilihan dengan penonaktifan garis paling sedikit yang memenuhi semuanya ialah ....
 
+![Ilustrasi soal](gambar/05-jaringan-dua-akses.png)
 
-![Ilustrasi soal](gambar/091-1.png)
+ Dalam model papan kelas, gerbang G memiliki dua garis dari H dan J. Guru akan mengadakan permainan khusus jaringan lokal: kartu dari A/B/C tidak boleh mencapai gerbang G, tetapi semuanya harus tetap dapat mencapai S. Semua garis dapat dilalui dua arah. Pilihan garis yang ditutup oleh pengelola pada papan dengan perubahan paling sedikit ialah ...
 
+- **A.** H–G dan J–G, dua garis.
+- **B.** H–G saja, satu garis.
+- **C.** J–S dan J–G, dua garis.
+- **D.** H–J dan H–G, dua garis.
 
+**Kunci: A.** Dua hubungan ke G perlu ditutup karena jika salah satu tetap terbuka, papan lokal masih mempunyai jalur ke G. Menutup keduanya meninggalkan hubungan A/B–H–J–C/S. Menutup H–J atau J–S akan mengganggu kebutuhan mencapai S.
 
-A. H–G dan J–G, dua garis
-B. H–G saja, satu garis
-C. J–S dan J–G, dua garis
-D. H–J dan H–G, dua garis
+## 92. Sulit — ID 42224
 
-**Kunci: A.** Jika hanya H–G ditutup, A/B masih dapat menuju G melalui H–J–G. Kedua garis ke G perlu ditutup; setelah H–G dan J–G ditutup, jaringan A/B–H–J–C/S masih tersambung. Menutup H–J memisahkan A/B dari S, sedangkan menutup J–S menghilangkan tujuan lokal. Tidak ada satu garis yang sekaligus memutus dua akses G dan menjaga semua kebutuhan lokal.
+Pada catatan kartu model, P diterima B pada 09.02. B membuat balasan Q setelah membaca P. Q diterima A pada 09.04. Jam sama, dan tiap pengiriman memerlukan waktu maju. Manakah satu catatan tambahan yang tidak mungkin benar bersama riwayat tersebut?
 
-## 92. Sulit
+- **A.** Q dibuat 09.03.
+- **B.** P dibuka 09.03.
+- **C.** Q dibuat 09.01.
+- **D.** A membuka Q 09.05.
 
-Riwayat kiriman model: pesan P diterima B pukul 09.02; balasan Q dibuat B sesudah membaca P; Q diterima A pukul 09.04. Semua jam sama, pengiriman memerlukan waktu dan tidak berjalan mundur. Catatan tambahan mana TIDAK mungkin benar bersama riwayat itu?
+**Kunci: C.** B baru menerima P pada 09.02, kemudian harus membaca sebelum membuat Q. Karena itu pembuatan Q pukul 09.01 tidak mungkin. Ketiga opsi lain masing-masing dapat terjadi sesuai urutan.
 
-A. Q dibuat 09.03
-B. P dibuka 09.03
-C. Q dibuat 09.01
-D. A membuka Q 09.05
+## 93. Sulit — ID 42226
 
-**Kunci: C.** Setiap opsi tambahan diperiksa terpisah. Q dibuat 09.01 tidak mungkin karena P baru diterima 09.02 dan harus dibaca sebelum balasan dibuat. P dibuka 09.03 masih mungkin disusul pembuatan/pengiriman balasan sebelum diterima 09.04; Q dibuat 09.03 juga mungkin sesudah P dibaca. Kedua opsi 09.03 tidak diwajibkan terjadi bersama. A membuka Q 09.05 sejalan dengan penerimaan 09.04.
 
-## 93. Sulit
 
-Pada peta dengan semua izin sesuai, C gagal membuka S, tetapi A berhasil membuka S. Semua perangkat dapat mengirim/terima; hanya SATU garis pada peta yang putus. Tidak ada sebab lain. Garis putus yang sesuai bukti ialah ....
+![Ilustrasi soal](gambar/05-jaringan-setempat.png)
 
+ Dalam permainan model, simbol dari C tidak berhasil mencapai S, sedangkan simbol dari A berhasil mencapai S. Semua izin telah disetujui dan tepat satu garis tidak tersedia. Tidak ada sebab lain. Garis mana sesuai kedua hasil?
 
-![Ilustrasi soal](gambar/093-1.png)
+- **A.** C–J.
+- **B.** A–H.
+- **C.** H–J.
+- **D.** J–S.
 
+**Kunci: A.** Keberhasilan A→H→J→S menunjukkan ketiga garis itu tersedia. C hanya bisa mencapai S melalui C–J dan J–S. Karena J–S sudah terbukti tersedia, satu garis yang tersisa pada jalur C adalah C–J.
 
+## 94. Sulit — ID 42228
 
-A. C–J
-B. A–H
-C. H–J
-D. J–S
+P boleh dibaca A/B, sedangkan Q boleh dibaca B/C. Semua penerima membutuhkan bagian yang diizinkan baginya. Aplikasi latihan selalu menampilkan seluruh isi berkas yang dibuka, tidak ada izin per halaman. Sumber mana perlu disiapkan pengelola dengan jumlah berkas paling sedikit?
 
-**Kunci: A.** A berhasil melalui A–H–J–S, sehingga ketiga garis itu tidak putus pada model satu gangguan ini. C ke S memerlukan C–J–S. Dengan J–S terbukti bekerja, putus C–J menjelaskan kegagalan C tanpa merusak bukti keberhasilan A. Ini kesimpulan bersyarat model, bukan diagnosis universal aplikasi nyata.
+- **A.** Satu berkas P+Q bagi B saja.
+- **B.** Dua berkas terpisah, P bagi A/B dan Q bagi B/C.
+- **C.** Satu berkas P+Q bagi A/B/C.
+- **D.** Dua berkas masing-masing P+Q, satu untuk A/B dan satu untuk B/C.
 
-## 94. Sulit
+**Kunci: B.** B berhak atas kedua isi. A hanya P, C hanya Q. Berkas terpisah memenuhi kebutuhan ketiganya tanpa memperlihatkan isi yang tidak disetujui. Satu berkas gabungan tidak memenuhi dua batas itu.
 
-Guru perlu membagi dua bagian laporan: P boleh dilihat A/B, Q boleh dilihat B/C. A/B/C semuanya memerlukan bagian yang memang diizinkan bagi mereka. Pada model, setiap berkas yang dibuka menampilkan SEMUA isinya; tidak ada pengaturan perhalaman. Rancangan paling sedikit berkas yang memenuhi seluruh kebutuhan tanpa memperluas izin ialah ....
+## 95. Sulit — ID 42230
 
-A. satu berkas P+Q hanya untuk B
-B. dua berkas terpisah P dan Q; B boleh membuka keduanya, A hanya P dan C hanya Q
-C. satu berkas P+Q diberi akses A/B/C
-D. dua berkas yang keduanya memuat P+Q; satu untuk A/B dan satu untuk B/C
+Tugas memerlukan pesan rekaan dari K versi 2, lengkap bagian 1/2/3. Kartu tersedia: K2-1, K1-2, K2-3, L2-2, serta K2-1 kedua. Semua kartu utuh. Permintaan minimum kepada pembuat yang sah agar pesan lengkap ialah ...
 
-**Kunci: B.** Satu berkas gabungan tidak dapat melayani A/C tanpa menampilkan bagian di luar izin. Dua berkas terpisah cukup: A/B membuka P, B/C membuka Q. Menyalin gabungan menjadi dua tetap mengungkap bagian yang tidak diizinkan; memberi gabungan kepada B saja mengabaikan kebutuhan A/C.
+- **A.** K2-2.
+- **B.** K1-2.
+- **C.** L2-2.
+- **D.** K2-1 lagi.
 
-## 95. Sulit
+**Kunci: A.** Bagian 1 serta 3 dari K versi 2 sudah tersedia. Bagian 2 belum ada dengan sumber dan versi yang tepat. K1-2 berbeda versi, L2-2 berbeda sumber. Satu kartu K2-2 cukup melengkapi.
 
-Pesan latihan datang dari sumber K dan L, masing-masing mempunyai versi 1 dan 2. Kiriman yang diperlukan ialah K versi 2 dengan tiga potongan bernomor 1/2/3. Tersedia K 2-1, K 1-2, K 2-3, L 2-2, K 2-1 lagi. Penggantian paling sedikit agar lengkap dan tidak mencampur sumber/versi ialah ....
+## 96. Sulit — ID 42232
 
-A. minta K 2-2; gunakan satu K 2-1 serta K 2-3 dan sisihkan bagian sumber/versi lain
-B. pakai dua K 2-1 sebagai pengganti nomor 2 yang tidak ada
-C. gunakan K 1-2 karena berasal dari K dan bernomor 2
-D. gunakan L 2-2 karena versi 2 lebih penting daripada asal sumber
+Tujuh kelompok rekaan A–G memiliki data untuk laporan kelas. Pengelola hanya mengizinkan ringkasan yang mencakup sedikitnya tiga kelompok, tanpa angka per orang. Setiap kelompok harus masuk tepat satu ringkasan; laporan memuat dua ringkasan. Pilihan cakupan tersedia: 
 
-**Kunci: A.** Kecocokan memerlukan tiga penanda: sumber K, versi 2, dan nomor potongan. Nomor 2 yang ada berasal dari K versi 1 atau L versi 2, jadi belum memenuhi ketiganya. Meminta K 2-2 saja cukup; potongan ganda dan beda versi tidak menjadi pelengkap yang sah.
+![Ilustrasi soal](gambar/revisi-digital3-jaringan-096-v1.png)
 
-## 96. Sulit
+ Rencana manakah memenuhi aturan tanpa menampilkan rincian tambahan?
 
-Tiga anak berkode A/B/C diketahui anggota kelompoknya oleh pembaca. Penyusun hendak memublikasikan hanya total benda berpasangan: A+B=7, B+C=8, A+C=9, tanpa angka masing-masing. Angka tiap anak bilangan bulat. Klaim “angka tiap anak pasti tidak dapat diketahui karena hanya total pasangan” perlu ditinjau sebab ....
+- **A.** P+R, Q+S, atau T+U; ketiganya memenuhi aturan.
+- **B.** Hanya P+Q, karena pasangan lain wajib memuat kelompok yang sama dua kali.
+- **C.** P+S saja, karena catatan setiap kelompok boleh muncul berulang.
+- **D.** P+Q, R+S, atau T+U; ketiga pasangan memenuhi aturan.
 
-A. setiap total pasangan pasti menyatakan angka masing-masing anak sama dengan total itu
-B. mengganti kode A/B/C dengan huruf baru selalu menghapus kemungkinan menghubungkan mereka meski keanggotaan sudah diketahui
-C. hanya total 7 boleh dipakai, dua total lain tidak memberi informasi tambahan
-D. nilai A 4/B 3/C 5 memenuhi ketiga total dan dapat dipulihkan dari gabungannya; menghilangkan nama pada baris belum otomatis mencegah penelusuran
+**Kunci: D.** P+Q adalah ABC dan DEFG; R+S adalah ADE dan BCFG; T+U adalah ABF dan CDEG. Setiap pasangan mencakup seluruh tujuh kelompok tepat satu kali, dalam bagian tiga dan empat. Pengelola tetap perlu memeriksa privasi isi sebenarnya sebelum publikasi.
 
-**Kunci: D.** Tiga total bukan informasi terpisah tanpa hubungan. Contohnya jumlah A+B dan B+C ialah 15; dikurangi A+C 9 menyisakan dua kali B 6, jadi B 3. Lalu A 4 dan C 5. Angka rekaan ini menunjukkan total yang saling melengkapi dapat mengungkap rincian; publikasi perlu diperiksa bersama pendamping, tanpa memakai identitas nyata.
+## 97. Sulit — ID 42234
 
-## 97. Sulit
+Pada permainan kartu yang telah mendapat persetujuan, A memberikan simbol sama kepada B dan C. B meneruskannya ke D, C meneruskannya ke D dan E. D menerima dua kartu berkode sama dan mencatat satu pesan unik. Berapa penerima berbeda selain A dan berapa pengantaran yang tiba di D?
 
-A hanya boleh mengirim kepada B dan C. B boleh meneruskan kepada D, C boleh meneruskan kepada D dan E. Dalam model ini izin penerusan tersebut memang sudah disetujui sumber. A mengirim satu kode pesan yang sama ke B/C, lalu keduanya meneruskan sesuai daftar. D mengenali kode sama dan menghitung satu pesan. Berapa penerima berbeda selain A, dan berapa salinan pengantaran yang tiba di D?
+- **A.** 3 penerima berbeda, karena B dan C merupakan penerus.
+- **B.** 5 penerima berbeda, karena D dihitung dua kali.
+- **C.** 4 penerima berbeda, 1 pengantaran D karena kodenya sama.
+- **D.** 4 penerima berbeda, 2 pengantaran di D untuk satu kode pesan.
 
-A. tiga penerima berbeda; B/C bukan penerima karena kemudian meneruskan
-B. lima penerima berbeda; D dihitung menjadi dua orang karena dua pengantaran
-C. empat penerima berbeda; satu pengantaran saja terjadi di D karena kode sama
-D. empat penerima berbeda; dua salinan pengantaran tiba di D namun merupakan satu kode pesan
+**Kunci: D.** B/C/D/E adalah empat tujuan berbeda. D mendapat satu kartu dari B dan satu dari C, tetapi keduanya mewakili kode pesan yang sama. Jumlah orang atau titik penerima berbeda dari jumlah pengantaran.
 
-**Kunci: D.** Penerima berbeda B/C/D/E berjumlah 4. D mendapat dua pengantaran, satu dari B dan satu dari C, tetapi keduanya berkode sama. Orang berbeda, pengantaran, dan pesan unik merupakan tiga hitungan yang tidak selalu sama; penerus juga pernah menerima.
+## 98. Sulit — ID 42236
 
-## 98. Sulit
+Papan pengiriman memiliki delapan tempat. Laporan wajib P memakai dua. Empat bahan tambahan yang semuanya sudah diizinkan: R memakai tiga dengan topik A/B; S dua dengan B/C; T satu dengan C; U dua dengan D. Topik berulang dihitung satu. 
 
-Jalur simulasi mempunyai 8 slot; satu potongan memakai satu slot. Laporan P wajib dikirim dan memerlukan 2 potongan. Empat bahan tambahan semuanya berizin: R 3 potongan memuat topik A/B; S 2 potongan topik B/C; T 1 potongan topik C; U 2 potongan topik D. Topik yang berulang dihitung sekali. Targetnya memuat sebanyak mungkin topik berbeda selain P tanpa melebihi 8 slot. Pilihan terbaik ialah ....
+![Ilustrasi soal](gambar/revisi-digital3-jaringan-098-v1.png)
 
-A. P/R/S/T, delapan potongan memuat tiga topik berbeda
-B. P/R/S/U, sembilan potongan memuat empat topik berbeda
-C. P/R/T/U, delapan potongan memuat empat topik berbeda
-D. P/S/T/U, tujuh potongan memuat tiga topik berbeda
+ Pilihan mana memuat topik berbeda terbanyak tanpa melebihi delapan tempat?
 
-**Kunci: C.** P/R/T/U memakai 2+3+1+2=8 slot dan mencakup A/B/C/D. Empat merupakan seluruh topik yang tersedia, sehingga tidak mungkin ada hasil lebih banyak. P/R/S/U juga mencakup empat tetapi memerlukan 9 slot; dua pilihan lain hanya B/C/D atau A/B/C karena C berulang pada S/T. Jumlah berkas atau potongan tidak sama dengan banyak topik berbeda.
+- **A.** P+R+S+T; delapan tempat, tiga topik.
+- **B.** P+R+S+U; sembilan tempat, empat topik.
+- **C.** P+R+T+U; delapan tempat, empat topik.
+- **D.** P+S+T+U; tujuh tempat, tiga topik.
 
-## 99. Sulit
+**Kunci: C.** P/R/T/U memakai 2+3+1+2=8 dan mencakup seluruh A/B/C/D. Empat adalah jumlah topik yang tersedia, jadi sudah maksimal. R/S/U bersama P melebihi kapasitas; kombinasi lain hanya tiga topik.
 
-Pada simulasi akses sekolah, A sudah memenuhi syarat. B/C/D terdaftar tetapi perlu pemeriksaan pendamping sebelum boleh membuka. Tersedia dua slot berurutan 1/2, satu pendamping, dan pemeriksaan hanya dapat selesai jika seluruh slotnya dipenuhi: B butuh dua slot berurutan serta siap sejak 1; C butuh satu slot tetapi baru siap 2; D butuh satu slot dan siap 1. Agar paling banyak orang boleh membuka sesudah slot 2, rencana yang tepat ialah ....
+## 99. Sulit — ID 42238
 
-A. periksa C pada 1 dan D pada 2; bersama A ada tiga orang memenuhi syarat
-B. periksa B selama 1/2; bersama A ada dua orang memenuhi syarat
-C. periksa D pada 1 dan C pada 2; bersama A ada tiga orang memenuhi syarat
-D. periksa D pada 1 dan B pada 2; bersama A baru dua orang selesai memenuhi syarat
+Pada permainan kartu, A sudah memenuhi semua syarat. B, C, D masih menunggu pemeriksaan pendamping. Ada dua slot berurutan dan satu pendamping. B perlu dua slot penuh, siap sejak slot 1; C perlu satu slot tetapi baru siap slot 2; D perlu satu slot dan siap sejak slot 1. Nama yang lolos baru dihitung setelah semua tahapnya selesai. Jadwal yang memberi orang berizin paling banyak pada akhir slot 2 ialah ...
 
-**Kunci: C.** D dan C masing-masing selesai satu pemeriksaan pada waktu yang memungkinkan, sehingga dua orang baru ditambah A sudah sah menjadi 3. B menghabiskan dua slot untuk satu orang baru, total 2. Dua slot tidak dapat menghasilkan lebih dari dua pemeriksaan satu-slot; C tidak dapat ditempatkan sebelum siap dan nama pada daftar bukan pemeriksaan.
+- **A.** C pada slot 1 lalu D pada slot 2; bersama A tiga orang.
+- **B.** B menggunakan dua slot; bersama A dua orang.
+- **C.** D pada slot 1, C pada slot 2; bersama A menjadi tiga orang.
+- **D.** D pada slot 1 lalu B pada slot 2; bersama A dan B tiga orang.
 
-## 100. Sulit
+**Kunci: C.** D/C masing-masing selesai satu slot pada waktu yang tersedia. Bersama A terdapat tiga orang. B memerlukan dua slot dan tidak dapat selesai hanya pada slot 2. Dua slot tidak dapat menyelesaikan lebih dari dua pemeriksaan baru.
 
-Empat kiriman diperiksa sebelum dibagi. P isi benar tetapi penerima di luar izin; Q penerima benar tetapi lampiran memuat identitas yang harus dihilangkan; R isi/penerima sesuai tetapi masih menunggu sambungan; S isi/penerima sesuai dan sudah diterima. Tim ingin membedakan revisi izin/isi dari hambatan teknis serta hasil yang benar-benar sudah sampai. Ringkasan yang tepat ialah ....
+## 100. Sulit — ID 42240
 
-A. P perlu pemeriksaan izin penerima, Q perlu perbaikan lampiran, R belum terbukti sampai walau isinya siap, S diterima tanpa otomatis menyatakan sudah dibaca
-B. R perlu mengubah identitas pada lampiran, sedangkan Q cukup menunggu jaringan
-C. P/Q/R semua siap dianggap diterima karena satu syaratnya sudah benar
-D. S selalu sudah disetujui penerima karena tanda terima sama dengan persetujuan
+Empat kiriman rekaan: P berisi laporan benar tetapi penerimanya belum berizin. Q penerimanya sesuai, tetapi lampirannya belum memenuhi ketentuan privasi. R isi serta penerimanya sesuai, masih menunggu hubungan. S isi dan penerima sesuai, tercatat diterima. Ringkasan pemeriksaan mana tepat?
 
-**Kunci: A.** Setiap kiriman mempunyai hambatan berbeda. Izin P tidak selesai hanya dengan isi benar; Q memerlukan penghilangan identitas; R masih tahap pengantaran walau isi/tujuan sesuai. S tercatat diterima tetapi tahap baca atau persetujuan memerlukan bukti lain.
+- **A.** P perlu peninjauan izin, Q perlu peninjauan lampiran; R belum terbukti sampai, S diterima tetapi pembacaan belum diketahui.
+- **B.** P dan Q sudah siap karena masing-masing memenuhi satu syarat.
+- **C.** R perlu memperbaiki identitas lampiran dan Q hanya menunggu hubungan.
+- **D.** S pasti sudah dibaca dan disetujui karena diterima.
+
+**Kunci: A.** Isi yang benar belum mengatasi izin P. Q perlu memeriksa dan menyiapkan lampiran yang diizinkan. R baru menunggu tahap pengiriman. S sudah sampai, tetapi pembacaan dan persetujuan memerlukan bukti terpisah.

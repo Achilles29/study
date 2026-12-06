@@ -1,1126 +1,1128 @@
-# Soal dan pembahasan — 02-bilangan-sampai-20
+# Bilangan sampai 20 — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Latihan membaca lambang, nilai tempat, menyusun dan mengurai bilangan sampai 20, serta menggunakan angka dalam pemecahan masalah.
 
-Angka 10 tersusun dari satu puluhan dan berapa satuan?
+## 1. Mudah — ID 5872
 
-A. 3
-B. 0
-C. 1
-D. 2
+Satu ikat berisi sepuluh lidi. Ada lima lidi lepas di sebelahnya. Berapa lidi semuanya?
 
-**Kunci: B.** 10=10+0; setelah satu puluhan, tersisa 0 satuan.
+- **A.** 5
+- **B.** 15
+- **C.** 10
+- **D.** 16
 
-## 2. Mudah
+**Kunci: B.** Satu ikat sepuluh ditambah lima lidi lepas menjadi 15 lidi.
 
+## 2. Mudah — ID 5874
 
 
-![Ilustrasi soal](gambar/ditinjau-002-1.png)
 
+![Garis bilangan](gambar/ditinjau-002-1.png)
 
-Angka yang diberi tanda pada garis bilangan adalah ...
 
-A. 13
-B. 12
-C. 14
-D. 15
+Bilangan apa yang ditunjuk titik merah?
 
-**Kunci: A.** Tanda tepat berada pada 13; setiap garis kecil maju satu bilangan.
+- **A.** 13
+- **B.** 12
+- **C.** 14
+- **D.** 15
 
-## 3. Mudah
+**Kunci: A.** Titik merah berada tepat di atas tanda 13.
 
-Bilangan sesudah 16 adalah ...
+## 3. Mudah — ID 5876
 
-A. 16
-B. 18
-C. 19
-D. 17
+Pada kartu antrean tertulis "delapan belas". Manakah lambang bilangannya?
 
-**Kunci: D.** Sesudah 16 bertambah satu: 16+1=17.
+- **A.** 16
+- **B.** 17
+- **C.** 19
+- **D.** 18
 
-## 4. Mudah
+**Kunci: D.** Delapan belas ditulis 18.
 
-Kartu bertuliskan ‘sembilan belas’. Lambang bilangan pada kartu itu ...
+## 4. Mudah — ID 5878
 
-A. 20
-B. 17
-C. 19
-D. 18
+Nia mengumpulkan 12 kerang. Nino mengumpulkan 16. Siapa yang mengumpulkan lebih banyak?
 
-**Kunci: C.** Kata sembilan belas dibaca sebagai bilangan 19.
+- **A.** Nia
+- **B.** sama banyak
+- **C.** Nino
+- **D.** belum diketahui
 
-## 5. Mudah
+**Kunci: C.** Enam belas lebih besar daripada dua belas.
 
-Satu ikat berisi 10 sedotan. Di sampingnya ada 2 sedotan lepas. Jumlah sedotan seluruhnya ...
+## 5. Mudah — ID 5880
 
-A. 14
-B. 12
-C. 11
-D. 13
+Bilangan 17 terdiri atas 10 dan berapa?
 
-**Kunci: B.** Satu ikat bernilai 10; tambah 2 satuan menghasilkan 12.
+- **A.** 6
+- **B.** 7
+- **C.** 8
+- **D.** 17
 
-## 6. Mudah
+**Kunci: B.** Sepuluh ditambah tujuh membentuk 17.
 
-Bandingkan 15 dan 13.
+## 6. Mudah — ID 5882
 
-A. 15 lebih besar 13
-B. 15 lebih kecil dari 13
-C. 13 lebih besar dari 15
-D. keduanya sama
+Nomor kursi berurutan. Sesudah kursi 19, nomor berapa?
 
-**Kunci: A.** Bandingkan puluhan lebih dahulu, lalu satuan. Pernyataan yang benar: 15 lebih besar 13.
+- **A.** 20
+- **B.** 18
+- **C.** 19
+- **D.** 17
 
-## 7. Mudah
+**Kunci: A.** Satu langkah setelah 19 dalam urutan menaik adalah 20.
 
-Angka 18 tersusun dari satu puluhan dan berapa satuan?
+## 7. Mudah — ID 5884
 
-A. 7
-B. 9
-C. 10
-D. 8
+Dua bungkus masing-masing berisi sepuluh permen. Berapa permen seluruhnya?
 
-**Kunci: D.** 18=10+8; setelah satu puluhan, tersisa 8 satuan.
+- **A.** 2
+- **B.** 10
+- **C.** 12
+- **D.** 20
 
-## 8. Mudah
+**Kunci: D.** Dua kelompok berisi sepuluh menghasilkan 20.
 
+## 8. Mudah — ID 5886
 
 
-![Ilustrasi soal](gambar/ditinjau-008-1.png)
 
+![Garis bilangan](gambar/ditinjau-008-1.png)
 
-Angka yang diberi tanda pada garis bilangan adalah ...
 
-A. 12
-B. 13
-C. 11
-D. 10
+Di sebelah kiri titik merah, bilangan manakah yang paling dekat?
 
-**Kunci: C.** Tanda tepat berada pada 11; setiap garis kecil maju satu bilangan.
+- **A.** 12
+- **B.** 11
+- **C.** 10
+- **D.** 13
 
-## 9. Mudah
+**Kunci: C.** Titik merah menunjukkan 11. Tanda di kirinya yang terdekat adalah 10.
 
-Bilangan sesudah 14 adalah ...
+## 9. Mudah — ID 5888
 
-A. 17
-B. 15
-C. 14
-D. 16
+Pada bilangan 14, angka 1 menempati posisi apa?
 
-**Kunci: B.** Sesudah 14 bertambah satu: 14+1=15.
+- **A.** satuan
+- **B.** puluhan
+- **C.** ratusan
+- **D.** ribuan
 
-## 10. Mudah
+**Kunci: B.** Angka 1 pada posisi kiri bernilai sepuluh atau satu puluhan.
 
-Kartu bertuliskan ‘tujuh belas’. Lambang bilangan pada kartu itu ...
+## 10. Mudah — ID 5890
 
-A. 17
-B. 16
-C. 18
-D. 19
+Manakah yang terkecil: 13, 9, 19, atau 15?
 
-**Kunci: A.** Kata tujuh belas dibaca sebagai bilangan 17.
+- **A.** 9
+- **B.** 13
+- **C.** 15
+- **D.** 19
 
-## 11. Mudah
+**Kunci: A.** Sembilan kurang dari semua bilangan belasan tersebut.
 
-Satu ikat berisi 10 sedotan. Di sampingnya ada 0 sedotan lepas. Jumlah sedotan seluruhnya ...
+## 11. Mudah — ID 5892
 
-A. 11
-B. 12
-C. 13
-D. 10
+Manakah bilangan yang mempunyai dua puluhan tanpa satuan lepas?
 
-**Kunci: D.** Satu ikat bernilai 10; tambah 0 satuan menghasilkan 10.
+- **A.** 12
+- **B.** 2
+- **C.** 10
+- **D.** 20
 
-## 12. Mudah
+**Kunci: D.** Dua puluhan adalah 20, dengan angka satuan nol.
 
-Bandingkan 13 dan 11.
+## 12. Mudah — ID 5894
 
-A. 11 lebih besar dari 13
-B. keduanya sama
-C. 13 lebih besar 11
-D. 13 lebih kecil dari 11
+Rina menyebut enam belas. Ia perlu menulis nomor apa?
 
-**Kunci: C.** Bandingkan puluhan lebih dahulu, lalu satuan. Pernyataan yang benar: 13 lebih besar 11.
+- **A.** 6
+- **B.** 15
+- **C.** 16
+- **D.** 17
 
-## 13. Mudah
+**Kunci: C.** Enam belas ditulis menggunakan angka 1 dan 6.
 
-Angka 16 tersusun dari satu puluhan dan berapa satuan?
+## 13. Mudah — ID 5896
 
-A. 8
-B. 6
-C. 5
-D. 7
+Dalam bilangan 19, berapa nilai angka yang berada di sebelah kanan?
 
-**Kunci: B.** 16=10+6; setelah satu puluhan, tersisa 6 satuan.
+- **A.** 1
+- **B.** 9
+- **C.** 10
+- **D.** 19
 
-## 14. Mudah
+**Kunci: B.** Angka kanan menempati tempat satuan, sehingga bernilai 9.
 
+## 14. Mudah — ID 5898
 
 
-![Ilustrasi soal](gambar/ditinjau-014-1.png)
 
+![Garis bilangan](gambar/ditinjau-014-1.png)
 
-Angka yang diberi tanda pada garis bilangan adalah ...
 
-A. 19
-B. 18
-C. 20
-D. 17
+Jika titik merah digeser satu langkah ke kanan, pada bilangan mana ia berada?
 
-**Kunci: A.** Tanda tepat berada pada 19; setiap garis kecil maju satu bilangan.
+- **A.** 20
+- **B.** 18
+- **C.** 17
+- **D.** 19
 
-## 15. Mudah
+**Kunci: A.** Titik mulai di 19. Satu langkah ke kanan membawanya ke 20.
 
-Bilangan sesudah 12 adalah ...
+## 15. Mudah — ID 5900
 
-A. 12
-B. 14
-C. 15
-D. 13
+Pada barisan 14, 15, 16, 17, angka yang tepat mendahului 16 adalah ...
 
-**Kunci: D.** Sesudah 12 bertambah satu: 12+1=13.
+- **A.** 14
+- **B.** 16
+- **C.** 17
+- **D.** 15
 
-## 16. Mudah
+**Kunci: D.** Lima belas berada tepat di depan 16 saat diurutkan menaik.
 
-Kartu bertuliskan ‘lima belas’. Lambang bilangan pada kartu itu ...
+## 16. Mudah — ID 5902
 
-A. 16
-B. 17
-C. 15
-D. 14
+Sebuah kantong berisi sepuluh biji dan kantong kecil berisi tiga biji. Label berapa menunjukkan jumlah keduanya?
 
-**Kunci: C.** Kata lima belas dibaca sebagai bilangan 15.
+- **A.** 3
+- **B.** 10
+- **C.** 13
+- **D.** 14
 
-## 17. Mudah
+**Kunci: C.** Jumlahnya 10 + 3 = 13.
 
-Satu ikat berisi 10 sedotan. Di sampingnya ada 8 sedotan lepas. Jumlah sedotan seluruhnya ...
+## 17. Mudah — ID 5904
 
-A. 20
-B. 18
-C. 17
-D. 19
+Urutkan kartu 18, 11, 14, dan 20. Kartu pertama dari terbesar adalah ...
 
-**Kunci: B.** Satu ikat bernilai 10; tambah 8 satuan menghasilkan 18.
+- **A.** 18
+- **B.** 20
+- **C.** 14
+- **D.** 11
 
-## 18. Mudah
+**Kunci: B.** Dua puluh lebih besar daripada ketiga nilai lainnya.
 
-Bandingkan 11 dan 20.
+## 18. Mudah — ID 5906
 
-A. 11 lebih kecil 20
-B. 11 lebih besar dari 20
-C. 20 lebih kecil dari 11
-D. keduanya sama
+Ada 12 pensil. Sepuluh diikat menjadi satu bundel. Berapa pensil lepas yang tersisa?
 
-**Kunci: A.** Bandingkan puluhan lebih dahulu, lalu satuan. Pernyataan yang benar: 11 lebih kecil 20.
+- **A.** 2
+- **B.** 1
+- **C.** 10
+- **D.** 12
 
-## 19. Mudah
+**Kunci: A.** Dari 12 pensil, 10 berada dalam bundel sehingga 2 tetap lepas.
 
-Angka 14 tersusun dari satu puluhan dan berapa satuan?
+## 19. Mudah — ID 5908
 
-A. 3
-B. 5
-C. 6
-D. 4
+Pilih bilangan yang lebih besar dari 16.
 
-**Kunci: D.** 14=10+4; setelah satu puluhan, tersisa 4 satuan.
+- **A.** 15
+- **B.** 16
+- **C.** 12
+- **D.** 18
 
-## 20. Mudah
+**Kunci: D.** Di antara pilihan, hanya 18 melebihi 16.
 
+## 20. Mudah — ID 5910
 
 
-![Ilustrasi soal](gambar/ditinjau-020-1.png)
 
+![Garis bilangan](gambar/ditinjau-020-1.png)
 
-Angka yang diberi tanda pada garis bilangan adalah ...
 
-A. 18
-B. 19
-C. 17
-D. 16
+Berapa langkah satu-satu dari titik merah menuju 20?
 
-**Kunci: C.** Tanda tepat berada pada 17; setiap garis kecil maju satu bilangan.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 7
 
-## 21. Mudah
+**Kunci: C.** Titik berada di 17. Perjalanan 17 ke 18, 19, lalu 20 memerlukan tiga langkah.
 
-Bilangan sesudah 10 adalah ...
+## 21. Mudah — ID 5912
 
-A. 13
-B. 11
-C. 10
-D. 12
+Bilangan yang mempunyai 1 puluhan dan 1 satuan adalah ...
 
-**Kunci: B.** Sesudah 10 bertambah satu: 10+1=11.
+- **A.** 10
+- **B.** 11
+- **C.** 1
+- **D.** 20
 
-## 22. Mudah
+**Kunci: B.** Satu puluhan bernilai 10 dan satu satuan bernilai 1. Jumlahnya 11.
 
-Kartu bertuliskan ‘tiga belas’. Lambang bilangan pada kartu itu ...
+## 22. Mudah — ID 5914
 
-A. 13
-B. 12
-C. 14
-D. 15
+Bagaimana menyatakan hubungan bilangan 19 dan 20?
 
-**Kunci: A.** Kata tiga belas dibaca sebagai bilangan 13.
+- **A.** 19 satu kurang dari 20
+- **B.** 19 satu lebih dari 20
+- **C.** 19 dua kurang dari 20
+- **D.** 19 sama dengan 20
 
-## 23. Mudah
+**Kunci: A.** Dua puluh dikurangi satu menjadi 19.
 
-Satu ikat berisi 10 sedotan. Di sampingnya ada 6 sedotan lepas. Jumlah sedotan seluruhnya ...
+## 23. Mudah — ID 5916
 
-A. 15
-B. 17
-C. 18
-D. 16
+Kartu angka 15 perlu dipasangkan dengan ejaan yang sesuai. Mana pasangannya?
 
-**Kunci: D.** Satu ikat bernilai 10; tambah 6 satuan menghasilkan 16.
+- **A.** lima
+- **B.** empat belas
+- **C.** enam belas
+- **D.** lima belas
 
-## 24. Mudah
+**Kunci: D.** Lambang 15 dibaca lima belas.
 
-Bandingkan 19 dan 18.
+## 24. Mudah — ID 5918
 
-A. 18 lebih besar dari 19
-B. keduanya sama
-C. 19 lebih besar 18
-D. 19 lebih kecil dari 18
+Urutan angka satu-satu adalah 17, ..., 19, 20. Isi yang hilang?
 
-**Kunci: C.** Bandingkan puluhan lebih dahulu, lalu satuan. Pernyataan yang benar: 19 lebih besar 18.
+- **A.** 16
+- **B.** 17
+- **C.** 18
+- **D.** 20
 
-## 25. Mudah
+**Kunci: C.** Antara 17 dan 19 terdapat 18.
 
-Angka 12 tersusun dari satu puluhan dan berapa satuan?
+## 25. Mudah — ID 5920
 
-A. 4
-B. 2
-C. 1
-D. 3
+Sepuluh kancing diletakkan di piring besar dan delapan di piring kecil. Berapa kancing jika digabungkan?
 
-**Kunci: B.** 12=10+2; setelah satu puluhan, tersisa 2 satuan.
+- **A.** 10
+- **B.** 18
+- **C.** 8
+- **D.** 19
 
-## 26. Mudah
+**Kunci: B.** Sepuluh ditambah delapan menjadi 18.
 
+## 26. Mudah — ID 5922
 
 
-![Ilustrasi soal](gambar/ditinjau-026-1.png)
 
+![Garis bilangan](gambar/ditinjau-026-1.png)
 
-Angka yang diberi tanda pada garis bilangan adalah ...
 
-A. 15
-B. 14
-C. 16
-D. 17
+Mana pasangan nilai yang mengapit titik merah tepat di kiri dan kanannya?
 
-**Kunci: A.** Tanda tepat berada pada 15; setiap garis kecil maju satu bilangan.
+- **A.** 14 dan 16
+- **B.** 13 dan 15
+- **C.** 15 dan 17
+- **D.** 14 dan 15
 
-## 27. Mudah
+**Kunci: A.** Titik menunjuk 15; tetangga terdekatnya 14 serta 16.
 
-Bilangan sesudah 18 adalah ...
+## 27. Mudah — ID 5924
 
-A. 18
-B. 20
-C. 17
-D. 19
+Berapa benda satuan yang dibutuhkan untuk membentuk satu puluhan?
 
-**Kunci: D.** Sesudah 18 bertambah satu: 18+1=19.
+- **A.** 1
+- **B.** 2
+- **C.** 20
+- **D.** 10
 
-## 28. Mudah
+**Kunci: D.** Satu puluhan terbentuk dari sepuluh satuan.
 
-Kartu bertuliskan ‘sebelas’. Lambang bilangan pada kartu itu ...
+## 28. Mudah — ID 5926
 
-A. 12
-B. 13
-C. 11
-D. 10
+Pada urutan 10, 12, 14 dan 16, manakah angka yang lebih besar daripada 12 tetapi tidak sama dengan 16?
 
-**Kunci: C.** Kata sebelas dibaca sebagai bilangan 11.
+- **A.** 10
+- **B.** 12
+- **C.** 14
+- **D.** 16
 
-## 29. Mudah
+**Kunci: C.** Empat belas melewati 12 dan bukan 16.
 
-Satu ikat berisi 10 sedotan. Di sampingnya ada 4 sedotan lepas. Jumlah sedotan seluruhnya ...
+## 29. Mudah — ID 5928
 
-A. 16
-B. 14
-C. 13
-D. 15
+Di toko tertulis nomor loker 20. Bagaimana membacanya?
 
-**Kunci: B.** Satu ikat bernilai 10; tambah 4 satuan menghasilkan 14.
+- **A.** dua belas
+- **B.** dua puluh
+- **C.** dua
+- **D.** sebelas
 
-## 30. Mudah
+**Kunci: B.** Angka 20 menyatakan dua puluhan.
 
-Bandingkan 17 dan 16.
+## 30. Mudah — ID 5930
 
-A. 17 lebih besar 16
-B. 17 lebih kecil dari 16
-C. 16 lebih besar dari 17
-D. keduanya sama
+Urutan yang benar dari kecil ke besar untuk 17, 11 dan 13 adalah ...
 
-**Kunci: A.** Bandingkan puluhan lebih dahulu, lalu satuan. Pernyataan yang benar: 17 lebih besar 16.
+- **A.** 11, 13, 17
+- **B.** 17, 13, 11
+- **C.** 13, 11, 17
+- **D.** 11, 17, 13
 
-## 31. Sedang
+**Kunci: A.** Sebelas paling kecil, lalu tiga belas dan tujuh belas.
 
-Susun 12, 10, dan 11 dari yang paling kecil. Angka pertama adalah ...
+## 31. Sedang — ID 5932
 
-A. 11
-B. 12
-C. 13
-D. 10
+Rudi memiliki 18 stik es krim. Ia mengikat sepuluh menjadi satu ikat. Jika empat stik lepas dipakai untuk kerajinan, berapa stik lepas yang masih ada?
 
-**Kunci: D.** Urut terkecil: 10, 11, 12. Jadi angka pertama 10.
+- **A.** 2
+- **B.** 8
+- **C.** 14
+- **D.** 4
 
-## 32. Sedang
+**Kunci: D.** Awalnya 8 stik lepas. Empat dipakai, sehingga 4 tetap lepas.
 
-Urutan ini melompat dengan jarak sama: 11, 12, __, 14. Isian yang tepat ...
+## 32. Sedang — ID 5934
 
-A. 14
-B. 15
-C. 13
-D. 12
+Tiket Dian bernomor 12, Sita 15, dan Beni 11. Jika urutan masuk berdasarkan nomor kecil dahulu, siapa yang kedua?
 
-**Kunci: C.** Setiap langkah bertambah 1. Setelah 12 datang 13.
+- **A.** Beni
+- **B.** Sita
+- **C.** Dian
+- **D.** ketiganya bersamaan
 
-## 33. Sedang
+**Kunci: C.** Urutan nomor ialah 11, 12, 15, yaitu Beni, Dian, Sita.
 
-Lengkapi uraian nilai tempat: 12 + 6 = □.
+## 33. Sedang — ID 5936
 
-A. 20
-B. 18
-C. 17
-D. 19
+Dua kartu bertuliskan 14 dan 19. Bilangan mana dari pilihan yang berada di antara keduanya?
 
-**Kunci: B.** Jumlahkan puluhan dan satuan: 12+6=18.
+- **A.** 13
+- **B.** 17
+- **C.** 14
+- **D.** 20
 
-## 34. Sedang
+**Kunci: B.** Tujuh belas lebih dari 14 dan kurang dari 19.
 
-Berapa jarak langkah dari 10 ke 11 pada garis bilangan?
+## 34. Sedang — ID 5938
 
-A. 1
-B. 0
-C. 2
-D. 3
+Ari mengumpulkan 13 tutup botol sedangkan Edo 17. Berapa tambahan untuk Ari agar sama banyak?
 
-**Kunci: A.** Hitung lompatan satu-satu: dari 10 ke 11 ada 1 langkah.
+- **A.** 4
+- **B.** 3
+- **C.** 5
+- **D.** 7
 
-## 35. Sedang
+**Kunci: A.** Selisih 17 dan 13 adalah 4 tutup botol.
 
-Berapa selisih antara 15 dan 14?
+## 35. Sedang — ID 5940
 
-A. 0
-B. 2
-C. 3
-D. 1
+Angka 2 pada bilangan 12 bernilai berapa? Pada bilangan 20, angka 2 bernilai berapa?
 
-**Kunci: D.** Selisih diperoleh dengan mengurangkan bilangan kecil dari yang besar: 15-14=1.
+- **A.** 20 dan 2
+- **B.** 2 dan 2
+- **C.** 20 dan 20
+- **D.** 2 dan 20
 
-## 36. Sedang
+**Kunci: D.** Pada 12, 2 adalah satuan. Pada 20, 2 merupakan dua puluhan, nilainya 20.
 
-Bilangan yang satu langkah setelah 11 dan satu langkah sebelum 13 ialah ...
+## 36. Sedang — ID 5942
 
-A. 13
-B. 14
-C. 12
-D. 11
+Seno mulai menghitung dari 11 lalu maju empat langkah satu-satu. Di mana ia berhenti?
 
-**Kunci: C.** Bilangan itu berada di tengah dua tetangga berurutan 11 dan 13: 12.
+- **A.** 14
+- **B.** 16
+- **C.** 15
+- **D.** 17
 
-## 37. Sedang
+**Kunci: C.** Empat langkah melewati 12, 13, 14, hingga 15.
 
-Susun 20, 17, dan 20 dari yang paling kecil. Angka pertama adalah ...
+## 37. Sedang — ID 5944
 
-A. 19
-B. 17
-C. 16
-D. 18
+Manakah susunan stik yang menghasilkan jumlah 19?
 
-**Kunci: B.** Urut terkecil: 17, 20, 20. Jadi angka pertama 17.
+- **A.** satu ikat sepuluh dan delapan lepas
+- **B.** satu ikat sepuluh dan sembilan lepas
+- **C.** dua ikat sepuluh
+- **D.** sembilan belas lepas dan satu ikat sepuluh
 
-## 38. Sedang
+**Kunci: B.** Sepuluh ditambah sembilan adalah 19.
 
-Urutan ini melompat dengan jarak sama: 12, 13, __, 15. Isian yang tepat ...
+## 38. Sedang — ID 5946
 
-A. 14
-B. 13
-C. 15
-D. 16
+Ada 20 sedotan yang sudah dibagi menjadi dua ikat, masing-masing sepuluh. Satu ikat dibuka. Berapa sedotan lepas sekarang?
 
-**Kunci: A.** Setiap langkah bertambah 1. Setelah 13 datang 14.
+- **A.** 10
+- **B.** 0
+- **C.** 1
+- **D.** 20
 
-## 39. Sedang
+**Kunci: A.** Satu ikat terbuka menjadi sepuluh sedotan lepas; ikat lainnya tetap utuh.
 
-Lengkapi uraian nilai tempat: 10 + 4 = □.
+## 39. Sedang — ID 5948
 
-A. 13
-B. 15
-C. 16
-D. 14
+Pada dua rak ada 12 dan 15 buku. Tiga buku ditambahkan ke rak yang berisi 12. Bagaimana perbandingannya?
 
-**Kunci: D.** Jumlahkan puluhan dan satuan: 10+4=14.
+- **A.** rak 12 tetap lebih sedikit
+- **B.** rak 12 menjadi lebih banyak
+- **C.** rak 15 kehilangan tiga
+- **D.** kedua rak sama banyak
 
-## 40. Sedang
+**Kunci: D.** Rak pertama bertambah menjadi 15, sama dengan rak kedua.
 
-Berapa jarak langkah dari 11 ke 13 pada garis bilangan?
+## 40. Sedang — ID 5950
 
-A. 3
-B. 4
-C. 2
-D. 1
+Katak melompat dari 18 ke 16 dengan jarak satu per langkah. Berapa langkah mundur yang dilakukan?
 
-**Kunci: C.** Hitung lompatan satu-satu: dari 11 ke 13 ada 2 langkah.
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-## 41. Sedang
+**Kunci: C.** Katak melewati 17 dan sampai 16, jadi dua langkah mundur.
 
-Berapa selisih antara 11 dan 10?
+## 41. Sedang — ID 5952
 
-A. 3
-B. 1
-C. 0
-D. 2
+Bilangan 12, 13, 14 dan 15 ditaruh berbaris. Jika 13 diambil, bilangan apa yang sekarang ada di urutan kedua?
 
-**Kunci: B.** Selisih diperoleh dengan mengurangkan bilangan kecil dari yang besar: 11-10=1.
+- **A.** 12
+- **B.** 14
+- **C.** 13
+- **D.** 15
 
-## 42. Sedang
+**Kunci: B.** Setelah 13 diambil, urutan tersisa 12, 14, 15.
 
-Bilangan yang satu langkah setelah 9 dan satu langkah sebelum 11 ialah ...
+## 42. Sedang — ID 5954
 
-A. 10
-B. 11
-C. 12
-D. 13
+Bilangan mempunyai satu puluhan. Angka satuannya sama dengan angka puluhannya. Bilangan berapa?
 
-**Kunci: A.** Bilangan itu berada di tengah dua tetangga berurutan 9 dan 11: 10.
+- **A.** 11
+- **B.** 10
+- **C.** 12
+- **D.** 20
 
-## 43. Sedang
+**Kunci: A.** Puluhannya 1. Karena satuannya juga 1, terbentuk 11.
 
-Susun 18, 13, dan 17 dari yang paling kecil. Angka pertama adalah ...
+## 43. Sedang — ID 5956
 
-A. 12
-B. 14
-C. 15
-D. 13
+Di wadah tersisa 16 biji setelah 3 biji diberikan kepada teman. Berapa biji sebelum diberikan?
 
-**Kunci: D.** Urut terkecil: 13, 17, 18. Jadi angka pertama 13.
+- **A.** 13
+- **B.** 16
+- **C.** 18
+- **D.** 19
 
-## 44. Sedang
+**Kunci: D.** Jumlah semula didapat dengan mengembalikan tiga biji: 16 + 3 = 19.
 
-Urutan ini melompat dengan jarak sama: 13, 14, __, 16. Isian yang tepat ...
+## 44. Sedang — ID 5958
 
-A. 16
-B. 17
-C. 15
-D. 14
+Kotak dapat menampung 20 kartu. Saat ini 14 kartu ada di dalamnya. Berapa kartu dapat ditambahkan tanpa melebihi kapasitas?
 
-**Kunci: C.** Setiap langkah bertambah 1. Setelah 14 datang 15.
+- **A.** 5
+- **B.** 7
+- **C.** 6
+- **D.** 14
 
-## 45. Sedang
+**Kunci: C.** Dua puluh dikurangi empat belas menyisakan enam tempat.
 
-Lengkapi uraian nilai tempat: 16 + 2 = □.
+## 45. Sedang — ID 5960
 
-A. 20
-B. 18
-C. 17
-D. 19
+Kartu A bertuliskan 10 + 6 dan kartu B bertuliskan 16. Apa hubungan kedua nilainya?
 
-**Kunci: B.** Jumlahkan puluhan dan satuan: 16+2=18.
+- **A.** A lebih kecil
+- **B.** sama
+- **C.** B lebih kecil
+- **D.** beda satu
 
-## 46. Sedang
+**Kunci: B.** Sepuluh ditambah enam sama dengan 16 sehingga nilainya setara.
 
-Berapa jarak langkah dari 12 ke 15 pada garis bilangan?
+## 46. Sedang — ID 5962
 
-A. 3
-B. 2
-C. 4
-D. 5
+Pada hitungan mundur 20, 19, 18, 17, bilangan mana yang disebut kedua?
 
-**Kunci: A.** Hitung lompatan satu-satu: dari 12 ke 15 ada 3 langkah.
+- **A.** 19
+- **B.** 20
+- **C.** 18
+- **D.** 17
 
-## 47. Sedang
+**Kunci: A.** Urutan mundur dimulai dengan 20, disusul 19.
 
-Berapa selisih antara 18 dan 16?
+## 47. Sedang — ID 5964
 
-A. 1
-B. 3
-C. 4
-D. 2
+Bimo memiliki satu ikat sepuluh dan enam lidi lepas. Ia ingin memperoleh 17 lidi tanpa membuka ikat. Apa yang perlu dilakukan?
 
-**Kunci: D.** Selisih diperoleh dengan mengurangkan bilangan kecil dari yang besar: 18-16=2.
+- **A.** tambah satu ikat sepuluh
+- **B.** ambil satu lidi lepas
+- **C.** tambah tujuh lidi lepas
+- **D.** tambah satu lidi lepas
 
-## 48. Sedang
+**Kunci: D.** Jumlah awal 16. Menambah satu lidi lepas menghasilkan 17.
 
-Bilangan yang satu langkah setelah 18 dan satu langkah sebelum 20 ialah ...
+## 48. Sedang — ID 5966
 
-A. 20
-B. 17
-C. 19
-D. 18
+Untuk membuat 14, Rina sudah memilih kartu 8. Kartu berapa yang perlu dipasangkan?
 
-**Kunci: C.** Bilangan itu berada di tengah dua tetangga berurutan 18 dan 20: 19.
+- **A.** 4
+- **B.** 5
+- **C.** 6
+- **D.** 7
 
-## 49. Sedang
+**Kunci: C.** Delapan ditambah enam menjadi 14.
 
-Susun 20, 14, dan 16 dari yang paling kecil. Angka pertama adalah ...
+## 49. Sedang — ID 5968
 
-A. 16
-B. 14
-C. 13
-D. 15
+Dari 19 ke 20, apa yang terjadi pada angka satuan?
 
-**Kunci: B.** Urut terkecil: 14, 16, 20. Jadi angka pertama 14.
+- **A.** bertambah dari 9 menjadi 10
+- **B.** berubah dari 9 menjadi 0
+- **C.** tetap 9
+- **D.** berubah dari 1 menjadi 2
 
-## 50. Sedang
+**Kunci: B.** Setelah 19, sepuluh satuan membentuk puluhan baru. Satuan lepas menjadi nol.
 
-Urutan ini melompat dengan jarak sama: 14, 15, __, 17. Isian yang tepat ...
+## 50. Sedang — ID 5970
 
-A. 16
-B. 15
-C. 17
-D. 18
+Satu kartu menunjukkan 2 puluhan, satu kartu menunjukkan 1 puluhan 7 satuan. Mana bernilai lebih besar?
 
-**Kunci: A.** Setiap langkah bertambah 1. Setelah 15 datang 16.
+- **A.** kartu 2 puluhan
+- **B.** kartu 1 puluhan 7 satuan
+- **C.** keduanya sama
+- **D.** nilainya 2 lebih sedikit dari 7
 
-## 51. Sedang
+**Kunci: A.** Dua puluhan adalah 20, lebih besar dari 17.
 
-Lengkapi uraian nilai tempat: 14 + 0 = □.
+## 51. Sedang — ID 5972
 
-A. 13
-B. 15
-C. 16
-D. 14
+Ibu memiliki 15 buah. Empat dibagikan. Manakah hitungan yang sesuai untuk mencari sisa?
 
-**Kunci: D.** Jumlahkan puluhan dan satuan: 14+0=14.
+- **A.** 15, 16, 17, 18, 19
+- **B.** 15, 14, 13, 12, 10
+- **C.** 15, 14, 13, 12
+- **D.** 15, 14, 13, 12, 11
 
-## 52. Sedang
+**Kunci: D.** Empat langkah mundur dari 15 membawa kita ke 11.
 
-Berapa jarak langkah dari 13 ke 17 pada garis bilangan?
+## 52. Sedang — ID 5974
 
-A. 5
-B. 6
-C. 4
-D. 3
+Ada tiga wadah berisi 12, 18, dan 15 bola. Jumlah pada wadah mana tepat di tengah antara dua yang lain?
 
-**Kunci: C.** Hitung lompatan satu-satu: dari 13 ke 17 ada 4 langkah.
+- **A.** 12
+- **B.** 18
+- **C.** 15
+- **D.** 14
 
-## 53. Sedang
+**Kunci: C.** Jarak dari 12 ke 15 dan dari 15 ke 18 sama-sama tiga.
 
-Berapa selisih antara 14 dan 12?
+## 53. Sedang — ID 5976
 
-A. 4
-B. 2
-C. 1
-D. 3
+Dari 17 pensil, guru mengambil satu kelompok berisi 10 dan satu kelompok berisi 5. Berapa pensil belum diambil?
 
-**Kunci: B.** Selisih diperoleh dengan mengurangkan bilangan kecil dari yang besar: 14-12=2.
+- **A.** 5
+- **B.** 2
+- **C.** 7
+- **D.** 15
 
-## 54. Sedang
+**Kunci: B.** Jumlah yang diambil 15; dari 17 tersisa 2.
 
-Bilangan yang satu langkah setelah 16 dan satu langkah sebelum 18 ialah ...
+## 54. Sedang — ID 5978
 
-A. 17
-B. 16
-C. 18
-D. 19
+Gunakan angka 1 dan 5 sekali masing-masing. Bentuk bilangan yang kurang dari 20.
 
-**Kunci: A.** Bilangan itu berada di tengah dua tetangga berurutan 16 dan 18: 17.
+- **A.** 15
+- **B.** 51
+- **C.** 5
+- **D.** 11
 
-## 55. Sedang
+**Kunci: A.** Meletakkan 1 pada puluhan dan 5 pada satuan membentuk 15.
 
-Susun 16, 11, dan 14 dari yang paling kecil. Angka pertama adalah ...
+## 55. Sedang — ID 5980
 
-A. 10
-B. 12
-C. 13
-D. 11
+Lima kartu berurutan dari 16 sampai 20. Dua kartu di ujung diambil. Kartu mana yang tersisa?
 
-**Kunci: D.** Urut terkecil: 11, 14, 16. Jadi angka pertama 11.
+- **A.** 16, 17, 18
+- **B.** 18, 19, 20
+- **C.** 16, 18, 20
+- **D.** 17, 18, 19
 
-## 56. Sedang
+**Kunci: D.** Kartu ujung adalah 16 serta 20. Tiga kartu tengah tetap 17, 18, 19.
 
-Urutan ini melompat dengan jarak sama: 10, 11, __, 13. Isian yang tepat ...
+## 56. Sedang — ID 5982
 
-A. 13
-B. 14
-C. 12
-D. 11
+Rina mulai dari 10. Ia bertambah dua setiap langkah. Setelah mencapai 12, bilangan berikutnya apa?
 
-**Kunci: C.** Setiap langkah bertambah 1. Setelah 11 datang 12.
+- **A.** 13
+- **B.** 15
+- **C.** 14
+- **D.** 16
 
-## 57. Sedang
+**Kunci: C.** Langkahnya tetap dua: 10, 12, 14.
 
-Lengkapi uraian nilai tempat: 12 + 8 = □.
+## 57. Sedang — ID 5984
 
-A. 17
-B. 20
-C. 19
-D. 18
+Dua kotak sama-sama punya satu ikat sepuluh. Kotak A punya 3 lidi lepas lebih banyak dari B yang punya 4 lepas. Berapa isi A?
 
-**Kunci: B.** Jumlahkan puluhan dan satuan: 12+8=20.
+- **A.** 14
+- **B.** 17
+- **C.** 13
+- **D.** 18
 
-## 58. Sedang
+**Kunci: B.** A mempunyai 7 lepas ditambah 10 terikat, yaitu 17.
 
-Berapa jarak langkah dari 14 ke 15 pada garis bilangan?
+## 58. Sedang — ID 5986
 
-A. 1
-B. 0
-C. 2
-D. 3
+Mana bilangan antara 10 dan 20 yang berakhiran 0 jika 20 ikut dihitung tetapi 10 tidak?
 
-**Kunci: A.** Hitung lompatan satu-satu: dari 14 ke 15 ada 1 langkah.
+- **A.** 20
+- **B.** 10
+- **C.** 11
+- **D.** 19
 
-## 59. Sedang
+**Kunci: A.** Bilangan 11 sampai 19 berakhiran 1 sampai 9. Hanya 20 berakhiran 0.
 
-Berapa selisih antara 18 dan 10?
+## 59. Sedang — ID 5988
 
-A. 7
-B. 9
-C. 10
-D. 8
+Kartu 18 akan diganti sepasang kartu: satu bernilai 10, satu lagi belum diketahui. Nilai kartu lain?
 
-**Kunci: D.** Selisih diperoleh dengan mengurangkan bilangan kecil dari yang besar: 18-10=8.
+- **A.** 7
+- **B.** 9
+- **C.** 10
+- **D.** 8
 
-## 60. Sedang
+**Kunci: D.** Sepuluh dan delapan jika dijumlahkan menjadi 18.
 
-Bilangan yang satu langkah setelah 14 dan satu langkah sebelum 16 ialah ...
+## 60. Sedang — ID 5990
 
-A. 16
-B. 17
-C. 15
-D. 14
+Dua bilangan berdekatan dalam hitungan satu-satu. Salah satunya 20, dan keduanya tidak melebihi 20. Bilangan lain apa?
 
-**Kunci: C.** Bilangan itu berada di tengah dua tetangga berurutan 14 dan 16: 15.
+- **A.** 18
+- **B.** 20
+- **C.** 19
+- **D.** 17
 
-## 61. Sulit
+**Kunci: C.** Bilangan tepat di bawah 20 adalah 19.
 
-Aku bilangan antara 10 dan 20. Angka satuanku 1 lebih banyak daripada angka puluhanku yang bernilai 1. Bilangan apakah aku?
+## 61. Sulit — ID 5992
 
-A. 14
-B. 12
-C. 11
-D. 13
+Bilangan yang dicari mempunyai satu puluhan. Satuannya lebih dari 4, kurang dari 8, dan dapat dibagi menjadi pasangan tanpa sisa. Bilangan apa itu?
 
-**Kunci: B.** Satuannya 1+1=2. Dengan satu puluhan, bilangannya 12.
+- **A.** 15
+- **B.** 16
+- **C.** 17
+- **D.** 18
 
-## 62. Sulit
+**Kunci: B.** Angka satuan dalam batas itu adalah 5, 6, 7. Hanya 6 dapat dibuat tiga pasangan tanpa sisa, menghasilkan 16.
 
-Tiga bilangan berurutan dimulai dari 11. Bilangan tengahnya 12. Berapa bilangan terakhir?
+## 62. Sulit — ID 5994
 
-A. 13
-B. 12
-C. 14
-D. 15
+Rina mempunyai bilangan antara 10 dan 20. Jika maju tiga langkah lalu mundur satu langkah, ia tiba di 18. Berapa angka awal?
 
-**Kunci: A.** Sesudah 11 datang 12, lalu 13. Bilangan terakhir adalah 13.
+- **A.** 16
+- **B.** 14
+- **C.** 17
+- **D.** 19
 
-## 63. Sulit
+**Kunci: A.** Perubahan total maju dua. Untuk kembali ke awal, mundur dua dari 18 menjadi 16.
 
-Tika melompat dari 12 ke 14, lalu melompat sejauh sama lagi. Ia tiba di ...
+## 63. Sulit — ID 5996
 
-A. 15
-B. 17
-C. 18
-D. 16
+Tiga kartu nomor disusun dari kecil ke besar, dengan nilai berurutan satu-satu dan nomor terbesar 19. Urutan ketiga kartu dibalik, lalu kartu kedua diambil. Dua nomor mana tersisa dari kiri ke kanan?
 
-**Kunci: D.** Lompatan pertama 14-12=2. Ulangi jarak itu: 14+2=16.
+- **A.** 17, 19
+- **B.** 19, 18
+- **C.** 18, 17
+- **D.** 19, 17
 
-## 64. Sulit
+**Kunci: D.** Tiga angka awal 17,18,19. Dibalik menjadi 19,18,17; kartu 18 yang kedua dihapus.
 
-Angka belasan memiliki angka satuan 3. Bilangan itu juga kurang dari 18. Angka yang dimaksud ...
+## 64. Sulit — ID 5998
 
-A. 14
-B. 15
-C. 13
-D. 12
+Ada 19 sedotan. Satu diambil untuk prakarya, sisanya dikemas dalam ikat berisi 10 dan sedotan lepas. Berapa sedotan lepas setelah mengikat satu ikat?
 
-**Kunci: C.** Satu puluhan dengan 3 satuan membentuk 13; nilainya kurang dari 18 sesuai petunjuk.
+- **A.** 7
+- **B.** 9
+- **C.** 8
+- **D.** 10
 
-## 65. Sulit
+**Kunci: C.** Sisa 18 sedotan. Sepuluh diikat, delapan masih lepas.
 
-Tiga kartu berisi 1, 2, dan 3. Nilai kartu tengah dinaikkan satu. Berapa jumlah nilai ketiga kartu sekarang?
+## 65. Sulit — ID 6000
 
-A. 9
-B. 7
-C. 6
-D. 8
+Pada papan angka 10–20, Dina mulai di 14. Ia mundur dua langkah, maju lima, kemudian mundur satu. Di mana ia berhenti?
 
-**Kunci: B.** Kartu tengah berubah dari 2 menjadi 3. Jumlah baru 1+3+3=7.
+- **A.** 14
+- **B.** 16
+- **C.** 15
+- **D.** 17
 
-## 66. Sulit
+**Kunci: B.** Dari 14 ke 12, lalu 17, terakhir 16.
 
-11 tepat di tengah antara 10 dan 12. Berapa jarak langkah dari tengah ke angka terbesar?
+## 66. Sulit — ID 6002
 
-A. 1
-B. 0
-C. 2
-D. 3
+Dua kartu menunjukkan bilangan belasan. Selisihnya 4. Kartu yang kecil mempunyai angka satuan 3. Berapa nilai yang besar?
 
-**Kunci: A.** Titik tengah membagi jarak menjadi dua bagian sama: 11-10=1. Jadi jarak ke 12 adalah 1 langkah.
+- **A.** 17
+- **B.** 15
+- **C.** 16
+- **D.** 18
 
-## 67. Sulit
+**Kunci: A.** Kartu kecil bernilai 13. Menambahkan selisih 4 memberi 17.
 
-Bilangan ini harus mencapai 20. Ia sudah memiliki 12. Berapa tambahan paling sedikit yang dibutuhkan?
+## 67. Sulit — ID 6004
 
-A. 7
-B. 9
-C. 10
-D. 8
+Dari bilangan 11 sampai 19, pilih yang angka satuannya lebih besar dari 6 tetapi hasil dikurangi 2 tidak lebih dari 15.
 
-**Kunci: D.** Lengkapi menuju 20: 12+□=20, sehingga □=20-12=8.
+- **A.** 16
+- **B.** 18
+- **C.** 19
+- **D.** 17
 
-## 68. Sulit
+**Kunci: D.** Angka satuan lebih dari 6 memberi 17,18,19. Setelah dikurangi 2, hasil masing-masing 15,16,17. Hanya 17 memenuhi batas.
 
-Bilangan A memiliki satu puluhan dan 2 satuan. Bilangan B adalah satu langkah sebelum A. Berapa nilai B?
+## 68. Sulit — ID 6006
 
-A. 12
-B. 13
-C. 11
-D. 10
+Dua wadah berisi total 20 pensil. Setelah dua dari wadah A diberikan ke wadah B, kedua wadah berisi sama banyak. Berapa isi awal wadah A?
 
-**Kunci: C.** A=10+2=12. Satu langkah sebelumnya ialah 12-1=11.
+- **A.** 8
+- **B.** 10
+- **C.** 12
+- **D.** 11
 
-## 69. Sulit
+**Kunci: C.** Sesudah pertukaran masing-masing 10. A semula berisi 10 + 2 = 12.
 
-Aku bilangan antara 10 dan 20. Angka satuanku 2 lebih banyak daripada angka puluhanku yang bernilai 1. Bilangan apakah aku?
+## 69. Sulit — ID 6008
 
-A. 15
-B. 13
-C. 12
-D. 14
+Empat kartu berurutan dimulai dari bilangan yang tidak disebutkan. Kartu terakhir 19. Jika kartu kedua diambil, kartu mana hilang?
 
-**Kunci: B.** Satuannya 1+2=3. Dengan satu puluhan, bilangannya 13.
+- **A.** 16
+- **B.** 17
+- **C.** 18
+- **D.** 19
 
-## 70. Sulit
+**Kunci: B.** Keempat kartu adalah 16,17,18,19. Kartu kedua bernilai 17.
 
-Tiga bilangan berurutan dimulai dari 12. Bilangan tengahnya 13. Berapa bilangan terakhir?
+## 70. Sulit — ID 6010
 
-A. 14
-B. 13
-C. 15
-D. 16
+Ada dua ikat sepuluh, tetapi salah satu ikat dibuka dan tiga batangnya diberikan kepada teman. Berapa isi yang masih terikat dan berapa lepas?
 
-**Kunci: A.** Sesudah 12 datang 13, lalu 14. Bilangan terakhir adalah 14.
+- **A.** 10 terikat, 7 lepas
+- **B.** 20 terikat, 7 lepas
+- **C.** 10 terikat, 3 lepas
+- **D.** 7 terikat, 10 lepas
 
-## 71. Sulit
+**Kunci: A.** Satu ikat tetap berisi 10. Ikat yang dibuka memiliki 10 − 3 = 7 batang lepas.
 
-Tika melompat dari 10 ke 12, lalu melompat sejauh sama lagi. Ia tiba di ...
+## 71. Sulit — ID 6012
 
-A. 13
-B. 15
-C. 16
-D. 14
+Pilih barisan tiga bilangan yang semuanya lebih dari 10 dan naik dengan langkah sama.
 
-**Kunci: D.** Lompatan pertama 12-10=2. Ulangi jarak itu: 12+2=14.
+- **A.** 12, 14, 17
+- **B.** 11, 15, 18
+- **C.** 13, 17, 20
+- **D.** 11, 14, 17
 
-## 72. Sulit
+**Kunci: D.** Pada 11,14,17 setiap langkah bertambah 3. Tiga pilihan lain memiliki jarak yang tidak sama.
 
-Angka belasan memiliki angka satuan 4. Bilangan itu juga kurang dari 18. Angka yang dimaksud ...
+## 72. Sulit — ID 6014
 
-A. 15
-B. 16
-C. 14
-D. 13
+Dari 18 kelereng, beberapa disimpan dalam kotak sehingga yang di luar tinggal 11. Kemudian dua kelereng dari kotak dikembalikan ke luar. Berapa isi kotak sekarang?
 
-**Kunci: C.** Satu puluhan dengan 4 satuan membentuk 14; nilainya kurang dari 18 sesuai petunjuk.
+- **A.** 3
+- **B.** 7
+- **C.** 5
+- **D.** 9
 
-## 73. Sulit
+**Kunci: C.** Yang disimpan awalnya 18 − 11 = 7. Setelah dua dikembalikan, isi kotak tinggal 5.
 
-Tiga kartu berisi 2, 3, dan 4. Nilai kartu tengah dinaikkan satu. Berapa jumlah nilai ketiga kartu sekarang?
+## 73. Sulit — ID 6016
 
-A. 12
-B. 10
-C. 9
-D. 11
+Untuk sebuah permainan, nomor harus lebih dari 12 dan jaraknya ke 20 tepat tiga langkah. Nomor yang dipilih adalah ...
 
-**Kunci: B.** Kartu tengah berubah dari 3 menjadi 4. Jumlah baru 2+4+4=10.
+- **A.** 13
+- **B.** 17
+- **C.** 16
+- **D.** 18
 
-## 74. Sulit
+**Kunci: B.** Tiga langkah sebelum 20 adalah 17, dan 17 melampaui 12.
 
-15 tepat di tengah antara 13 dan 17. Berapa jarak langkah dari tengah ke angka terbesar?
+## 74. Sulit — ID 6018
 
-A. 2
-B. 1
-C. 3
-D. 4
+Tiga kelompok berisi total 19 kancing. Kelompok pertama 10, kelompok kedua dua lebih banyak daripada kelompok ketiga. Berapa isi kelompok kedua jika semua petunjuk dapat dipenuhi?
 
-**Kunci: A.** Titik tengah membagi jarak menjadi dua bagian sama: 15-13=2. Jadi jarak ke 17 adalah 2 langkah.
+- **A.** Tidak mungkin
+- **B.** 4
+- **C.** 5
+- **D.** 6
 
-## 75. Sulit
+**Kunci: A.** Setelah 10 diambil, tersisa 9. Untuk dua bagian yang selisihnya 2, contoh terdekat adalah 3 dan 5 (jumlah 8) atau 4 dan 6 (jumlah 10). Tidak ada yang berjumlah 9.
 
-Bilangan ini harus mencapai 20. Ia sudah memiliki 15. Berapa tambahan paling sedikit yang dibutuhkan?
+## 75. Sulit — ID 6020
 
-A. 4
-B. 6
-C. 7
-D. 5
+Ada 20 kancing, 12 merah dan 8 biru. Berapa kancing merah paling sedikit yang harus dikeluarkan agar jumlah merah tidak lebih banyak daripada biru?
 
-**Kunci: D.** Lengkapi menuju 20: 15+□=20, sehingga □=20-15=5.
+- **A.** 2
+- **B.** 3
+- **C.** 5
+- **D.** 4
 
-## 76. Sulit
+**Kunci: D.** Biru tetap 8. Dari 12 merah perlu dikeluarkan 4 agar tersisa 8 dan tidak melebihi biru.
 
-Bilangan A memiliki satu puluhan dan 3 satuan. Bilangan B adalah satu langkah sebelum A. Berapa nilai B?
+## 76. Sulit — ID 6022
 
-A. 13
-B. 14
-C. 12
-D. 11
+Bilangan rahasia mempunyai satu puluhan dan satuannya ganjil. Nilainya lebih besar dari 14, tetapi kurang dari 19. Bilangan yang mungkin?
 
-**Kunci: C.** A=10+3=13. Satu langkah sebelumnya ialah 13-1=12.
+- **A.** 15 atau 18
+- **B.** 16 atau 17
+- **C.** 15 atau 17
+- **D.** 17 atau 19
 
-## 77. Sulit
+**Kunci: C.** Dalam rentang 15–18, angka satuan ganjil hanya 5 dan 7.
 
-Aku bilangan antara 10 dan 20. Angka satuanku 3 lebih banyak daripada angka puluhanku yang bernilai 1. Bilangan apakah aku?
+## 77. Sulit — ID 6024
 
-A. 16
-B. 14
-C. 13
-D. 15
+Kartu A lebih besar daripada B. B lebih besar daripada C. Nilai C = 11 dan selisih A dengan B dan B dengan C masing-masing 3. Berapa nilai A?
 
-**Kunci: B.** Satuannya 1+3=4. Dengan satu puluhan, bilangannya 14.
+- **A.** 14
+- **B.** 17
+- **C.** 16
+- **D.** 18
 
-## 78. Sulit
+**Kunci: B.** B adalah 11 + 3 = 14. A bernilai 14 + 3 = 17.
 
-Tiga bilangan berurutan dimulai dari 13. Bilangan tengahnya 14. Berapa bilangan terakhir?
+## 78. Sulit — ID 6026
 
-A. 15
-B. 14
-C. 16
-D. 17
+Dito menulis 18 sebagai 1 puluhan dan 8 satuan, lalu salah menganggap satu puluhan bernilai 1. Jika ia menjumlahkan nilai yang disangkanya, hasilnya apa dan berapa kurangnya dari nilai sebenarnya?
 
-**Kunci: A.** Sesudah 13 datang 14, lalu 15. Bilangan terakhir adalah 15.
+- **A.** 9, kurang 9
+- **B.** 18, kurang 0
+- **C.** 8, kurang 10
+- **D.** 10, kurang 8
 
-## 79. Sulit
+**Kunci: A.** Dito menghitung 1 + 8 = 9. Nilai benar 18, sehingga selisihnya 9.
 
-Tika melompat dari 13 ke 15, lalu melompat sejauh sama lagi. Ia tiba di ...
+## 79. Sulit — ID 6028
 
-A. 16
-B. 18
-C. 19
-D. 17
+Dua rak memiliki 18 buku seluruhnya. Rak kiri 11. Dua buku dari kiri dipindahkan ke kanan. Mana keadaan akhir yang benar?
 
-**Kunci: D.** Lompatan pertama 15-13=2. Ulangi jarak itu: 15+2=17.
+- **A.** kiri 11, kanan 7
+- **B.** kiri 13, kanan 5
+- **C.** kiri 9, kanan 7
+- **D.** kiri 9, kanan 9
 
-## 80. Sulit
+**Kunci: D.** Kanan mula-mula 7. Setelah perpindahan, kiri 9 dan kanan 9.
 
-Angka belasan memiliki angka satuan 5. Bilangan itu juga kurang dari 18. Angka yang dimaksud ...
+## 80. Sulit — ID 6030
 
-A. 16
-B. 17
-C. 15
-D. 14
+Nala mempunyai 16 lidi, satu ikat berisi 10 dan enam lepas. Ia membuka seluruh ikat, lalu mengikat 10 lidi lain dari kumpulan itu. Berapa lidi lepas pada akhirnya?
 
-**Kunci: C.** Satu puluhan dengan 5 satuan membentuk 15; nilainya kurang dari 18 sesuai petunjuk.
+- **A.** 10
+- **B.** 16
+- **C.** 6
+- **D.** 0
 
-## 81. Sulit
+**Kunci: C.** Tidak ada lidi yang diambil atau ditambah. Satu ikat sepuluh tetap menyisakan enam dari total 16.
 
-Tiga kartu berisi 3, 4, dan 5. Nilai kartu tengah dinaikkan satu. Berapa jumlah nilai ketiga kartu sekarang?
+## 81. Sulit — ID 6032
 
-A. 15
-B. 13
-C. 12
-D. 14
+Bilangan terletak antara 10 dan 20; jika satuannya ditambah 2 akan menjadi 9. Berapa bilangan itu?
 
-**Kunci: B.** Kartu tengah berubah dari 4 menjadi 5. Jumlah baru 3+5+5=13.
+- **A.** 16
+- **B.** 17
+- **C.** 18
+- **D.** 19
 
-## 82. Sulit
+**Kunci: B.** Satuan yang jika ditambah 2 menjadi 9 ialah 7. Puluhan harus 1.
 
-14 tepat di tengah antara 11 dan 17. Berapa jarak langkah dari tengah ke angka terbesar?
+## 82. Sulit — ID 6034
 
-A. 3
-B. 2
-C. 4
-D. 5
+Dua kartu bilangan berbeda diambil dari 11 sampai 15. Selisihnya 3 dan kartu yang lebih besar bukan 15. Mana pasangannya?
 
-**Kunci: A.** Titik tengah membagi jarak menjadi dua bagian sama: 14-11=3. Jadi jarak ke 17 adalah 3 langkah.
+- **A.** 11 dan 14
+- **B.** 12 dan 15
+- **C.** 11 dan 13
+- **D.** 13 dan 15
 
-## 83. Sulit
+**Kunci: A.** Pasangan berselisih tiga ialah 11 dan 14 atau 12 dan 15. Larangan 15 menyisakan 11 dan 14.
 
-Bilangan ini harus mencapai 20. Ia sudah memiliki 13. Berapa tambahan paling sedikit yang dibutuhkan?
+## 83. Sulit — ID 6036
 
-A. 6
-B. 8
-C. 9
-D. 7
+Suatu bilangan lebih besar daripada 15 tetapi tidak lebih dari 19. Setelah dikurangi 2, hasilnya masih lebih besar daripada 16. Berapa bilangan semula?
 
-**Kunci: D.** Lengkapi menuju 20: 13+□=20, sehingga □=20-13=7.
+- **A.** 16
+- **B.** 17
+- **C.** 18
+- **D.** 19
 
-## 84. Sulit
+**Kunci: D.** Semula mungkin 16,17,18,19. Setelah dikurangi 2, hanya 19 menghasilkan 17 yang lebih besar daripada 16.
 
-Bilangan A memiliki satu puluhan dan 4 satuan. Bilangan B adalah satu langkah sebelum A. Berapa nilai B?
+## 84. Sulit — ID 6038
 
-A. 14
-B. 15
-C. 13
-D. 12
+Ada 17 pensil untuk 8 pasangan murid; setiap pasangan membutuhkan tepat 2 pensil. Berapa pensil yang tidak terpakai?
 
-**Kunci: C.** A=10+4=14. Satu langkah sebelumnya ialah 14-1=13.
+- **A.** 0
+- **B.** 2
+- **C.** 1
+- **D.** 3
 
-## 85. Sulit
+**Kunci: C.** Delapan pasangan memakai 16 pensil. Dari 17 tersisa satu.
 
-Aku bilangan antara 10 dan 20. Angka satuanku 4 lebih banyak daripada angka puluhanku yang bernilai 1. Bilangan apakah aku?
+## 85. Sulit — ID 6040
 
-A. 17
-B. 15
-C. 14
-D. 16
+Dua wadah A dan B berisi total 18 manik. A punya 4 lebih banyak daripada B. Berapa manik di A?
 
-**Kunci: B.** Satuannya 1+4=5. Dengan satu puluhan, bilangannya 15.
+- **A.** 7
+- **B.** 11
+- **C.** 9
+- **D.** 12
 
-## 86. Sulit
+**Kunci: B.** Jika A = 11 dan B = 7, jumlahnya 18 dan selisihnya 4; pasangan setara 9 dan 9 diubah dengan 2 manik.
 
-Tiga bilangan berurutan dimulai dari 14. Bilangan tengahnya 15. Berapa bilangan terakhir?
+## 86. Sulit — ID 6042
 
-A. 16
-B. 15
-C. 17
-D. 18
+Dari angka 10, katak hanya boleh maju 2 atau 3 setiap lompat. Ia ingin tiba di 17 tepat dalam tiga lompatan. Manakah pilihan jarak tiga lompatan yang dapat membawa katak ke 17?
 
-**Kunci: A.** Sesudah 14 datang 15, lalu 16. Bilangan terakhir adalah 16.
+- **A.** dua lompatan 2 dan satu lompatan 3
+- **B.** tiga lompatan 2
+- **C.** tiga lompatan 3
+- **D.** dua lompatan 3 dan satu lompatan 2
 
-## 87. Sulit
+**Kunci: A.** Perlu maju 7. Dua kali 2 ditambah 3 menghasilkan 7.
 
-Tika melompat dari 11 ke 13, lalu melompat sejauh sama lagi. Ia tiba di ...
+## 87. Sulit — ID 6044
 
-A. 14
-B. 16
-C. 17
-D. 15
+Kartu 12 sampai 19 disusun menaik. Semua kartu dengan angka satuan ganjil diambil. Kartu mana yang kini berada kedua?
 
-**Kunci: D.** Lompatan pertama 13-11=2. Ulangi jarak itu: 13+2=15.
+- **A.** 12
+- **B.** 16
+- **C.** 18
+- **D.** 14
 
-## 88. Sulit
+**Kunci: D.** Kartu yang tersisa 12,14,16,18. Posisi kedua adalah 14.
 
-Angka belasan memiliki angka satuan 6. Bilangan itu juga kurang dari 18. Angka yang dimaksud ...
+## 88. Sulit — ID 6046
 
-A. 17
-B. 18
-C. 16
-D. 15
+Tiga kotak berisi 20 manik secara keseluruhan. Kotak A 10, kotak B sama banyak dengan C. Berapa isi B dan C?
 
-**Kunci: C.** Satu puluhan dengan 6 satuan membentuk 16; nilainya kurang dari 18 sesuai petunjuk.
+- **A.** 4 dan 6
+- **B.** 10 dan 10
+- **C.** 5 dan 5
+- **D.** 6 dan 6
 
-## 89. Sulit
+**Kunci: C.** Setelah A diisi 10, total untuk B dan C tinggal 10. Karena sama banyak, masing-masing 5.
 
-Tiga kartu berisi 4, 5, dan 6. Nilai kartu tengah dinaikkan satu. Berapa jumlah nilai ketiga kartu sekarang?
+## 89. Sulit — ID 6048
 
-A. 18
-B. 16
-C. 15
-D. 17
+Dari 16 kartu, satu kelompok berisi 10 diambil. Sisa kartu dibagi sama rata kepada dua murid. Berapa kartu setiap murid?
 
-**Kunci: B.** Kartu tengah berubah dari 5 menjadi 6. Jumlah baru 4+6+6=16.
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 6
 
-## 90. Sulit
+**Kunci: B.** Enam kartu tersisa. Dua kelompok sama banyak dari enam masing-masing berisi 3.
 
-15 tepat di tengah antara 14 dan 16. Berapa jarak langkah dari tengah ke angka terbesar?
+## 90. Sulit — ID 6050
 
-A. 1
-B. 0
-C. 2
-D. 3
+Nomor kartu genap, lebih dari 10 dan kurang dari 20. Jarak nomor itu ke 20 dua kali jaraknya ke 14. Berapa nomor itu?
 
-**Kunci: A.** Titik tengah membagi jarak menjadi dua bagian sama: 15-14=1. Jadi jarak ke 16 adalah 1 langkah.
+- **A.** 16
+- **B.** 12
+- **C.** 14
+- **D.** 18
 
-## 91. Sulit
+**Kunci: A.** Pada 16, jarak ke 20 adalah 4 dan ke 14 adalah 2. Pilihan lain tidak memenuhi perbandingan itu.
 
-Bilangan ini harus mencapai 20. Ia sudah memiliki 11. Berapa tambahan paling sedikit yang dibutuhkan?
+## 91. Sulit — ID 6052
 
-A. 8
-B. 10
-C. 7
-D. 9
+Ada dua keranjang dengan isi awal sama, masing-masing 9. Dua bola dari A pindah ke B, lalu satu dari B dikembalikan ke A. Mana isi akhirnya?
 
-**Kunci: D.** Lengkapi menuju 20: 11+□=20, sehingga □=20-11=9.
+- **A.** A 7, B 11
+- **B.** A 10, B 8
+- **C.** A 9, B 9
+- **D.** A 8, B 10
 
-## 92. Sulit
+**Kunci: D.** Sesudah pindah pertama, A 7 dan B 11. Pengembalian satu memberi 8 dan 10.
 
-Bilangan A memiliki satu puluhan dan 5 satuan. Bilangan B adalah satu langkah sebelum A. Berapa nilai B?
+## 92. Sulit — ID 6054
 
-A. 15
-B. 16
-C. 14
-D. 13
+Satu kartu berada tepat di tengah urutan 12, 13, 14, 15, 16. Kartu itu ditukar dengan kartu yang berada tepat sebelum 16. Kartu bernilai berapa sekarang di tengah?
 
-**Kunci: C.** A=10+5=15. Satu langkah sebelumnya ialah 15-1=14.
+- **A.** 13
+- **B.** 14
+- **C.** 15
+- **D.** 16
 
-## 93. Sulit
+**Kunci: C.** Posisi tengah awal ditempati 14. Tepat sebelum 16 adalah 15. Setelah bertukar, tengah bernilai 15.
 
-Aku bilangan antara 10 dan 20. Angka satuanku 5 lebih banyak daripada angka puluhanku yang bernilai 1. Bilangan apakah aku?
+## 93. Sulit — ID 6056
 
-A. 18
-B. 16
-C. 15
-D. 17
+Kartu 1 sampai 10 boleh dipilih masing-masing sekali. Pilih tiga nilai berbeda yang jumlahnya 18 dan nilai terbesar tepat 9.
 
-**Kunci: B.** Satuannya 1+5=6. Dengan satu puluhan, bilangannya 16.
+- **A.** 3, 5, 9
+- **B.** 4, 5, 9
+- **C.** 2, 7, 8
+- **D.** 4, 6, 9
 
-## 94. Sulit
+**Kunci: B.** Empat, lima, sembilan berjumlah 18 dan 9 terbesar; opsi lainnya tidak memenuhi kedua syarat.
 
-Tiga bilangan berurutan dimulai dari 15. Bilangan tengahnya 16. Berapa bilangan terakhir?
+## 94. Sulit — ID 6058
 
-A. 17
-B. 16
-C. 18
-D. 19
+Seorang anak mulai pada bilangan belasan. Ia mundur dua sampai mencapai 12, kemudian maju lima. Berapa bilangan awal dan akhir?
 
-**Kunci: A.** Sesudah 15 datang 16, lalu 17. Bilangan terakhir adalah 17.
+- **A.** 14 dan 17
+- **B.** 10 dan 17
+- **C.** 14 dan 15
+- **D.** 15 dan 17
 
-## 95. Sulit
+**Kunci: A.** Sebelum mundur dua ia berada di 14. Dari 12 maju lima mencapai 17.
 
-Tika melompat dari 14 ke 16, lalu melompat sejauh sama lagi. Ia tiba di ...
+## 95. Sulit — ID 6060
 
-A. 17
-B. 19
-C. 20
-D. 18
+Kotak A berisi 13 buah dan B berisi 7. Dua buah diambil dari A untuk dimakan. Berapa buah perlu dipindah dari A ke B agar sama banyak?
 
-**Kunci: D.** Lompatan pertama 16-14=2. Ulangi jarak itu: 16+2=18.
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-## 96. Sulit
+**Kunci: D.** A tersisa 11, B 7. Memindahkan dua menjadikan keduanya 9.
 
-Angka belasan memiliki angka satuan 7. Bilangan itu juga kurang dari 18. Angka yang dimaksud ...
+## 96. Sulit — ID 6062
 
-A. 18
-B. 19
-C. 17
-D. 16
+Bilangan yang dipilih tidak boleh melebihi 20. Jika ditambah satu, menjadi dua puluhan. Jika dikurangi satu, angka satuannya 8. Mana bilangan yang memenuhi?
 
-**Kunci: C.** Satu puluhan dengan 7 satuan membentuk 17; nilainya kurang dari 18 sesuai petunjuk.
+- **A.** 18
+- **B.** 17
+- **C.** 19
+- **D.** 20
 
-## 97. Sulit
+**Kunci: C.** Satu sebelum 20 adalah 19. Ketika dikurangi satu menjadi 18, satuannya 8.
 
-Tiga kartu berisi 5, 6, dan 7. Nilai kartu tengah dinaikkan satu. Berapa jumlah nilai ketiga kartu sekarang?
+## 97. Sulit — ID 6064
 
-A. 17
-B. 19
-C. 18
-D. 20
+Sebuah kotak memuat 17 manik. Setelah tiga manik ditambahkan, seluruhnya dibagi menjadi ikat berisi 10 tanpa ada sisa. Berapa ikat dapat dibentuk?
 
-**Kunci: B.** Kartu tengah berubah dari 6 menjadi 7. Jumlah baru 5+7+7=19.
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 0
 
-## 98. Sulit
+**Kunci: B.** Tujuh belas ditambah tiga menjadi 20. Dua ikat berisi 10 menghabiskan seluruh manik.
 
-14 tepat di tengah antara 12 dan 16. Berapa jarak langkah dari tengah ke angka terbesar?
+## 98. Sulit — ID 6066
 
-A. 2
-B. 1
-C. 3
-D. 4
+Dua bilangan belasan berbeda mempunyai selisih 2. Keduanya di bawah 16. Salah satunya 13. Bilangan lain yang mungkin?
 
-**Kunci: A.** Titik tengah membagi jarak menjadi dua bagian sama: 14-12=2. Jadi jarak ke 16 adalah 2 langkah.
+- **A.** 11 atau 15
+- **B.** 12 atau 14
+- **C.** 15 atau 17
+- **D.** 11 atau 16
 
-## 99. Sulit
+**Kunci: A.** Dua di bawah 13 adalah 11, dua di atas 13 adalah 15. Keduanya masih di bawah 16.
 
-Bilangan ini harus mencapai 20. Ia sudah memiliki 14. Berapa tambahan paling sedikit yang dibutuhkan?
+## 99. Sulit — ID 6068
 
-A. 5
-B. 7
-C. 8
-D. 6
+Kartu 11, 13, 15, 17, 19 disusun menaik. Kartu terkecil dibuang dan kartu terbesar diganti dengan 20. Berapa kartu yang lebih besar daripada 15 sekarang?
 
-**Kunci: D.** Lengkapi menuju 20: 14+□=20, sehingga □=20-14=6.
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-## 100. Sulit
+**Kunci: D.** Kartu tersisa 13,15,17,20. Yang melebihi 15 ialah 17 dan 20.
 
-Bilangan A memiliki satu puluhan dan 6 satuan. Bilangan B adalah satu langkah sebelum A. Berapa nilai B?
+## 100. Sulit — ID 6070
 
-A. 16
-B. 17
-C. 15
-D. 14
+Tiga nomor berurutan berada dalam rentang 10–20. Jika nomor terkecil dihapus, dua yang tersisa adalah 18 dan 19. Mana pernyataan yang benar tentang ketiga nomor awal?
 
-**Kunci: C.** A=10+6=16. Satu langkah sebelumnya ialah 16-1=15.
+- **A.** Nomor terkecil 16 dan terbesar 19.
+- **B.** Nomor terkecil 18 dan terbesar 20.
+- **C.** Nomor terkecil 17 dan terbesar 19.
+- **D.** Nomor terkecil 17 dan terbesar 20.
+
+**Kunci: C.** Tiga nomor berurutan yang berakhir 18 dan 19 harus dimulai dari 17.

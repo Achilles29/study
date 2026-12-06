@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "9f91e20670b545dd0c15125b3937addc0c29f457222b04b448d736c78f358169",
+  "scope": "Independent reasoning and bounded enumeration for all forty difficult items; simple shape and symbol examples, editorial calibration only.",
+  "records": [
+    {
+      "number": 61,
+      "id": 56362,
+      "key": "D",
+      "answer": "2",
+      "reason": "Shape/color/size toy hypotheses give distinct two-test outputs; one binary test insufficient."
+    },
+    {
+      "number": 62,
+      "id": 56364,
+      "key": "D",
+      "answer": "segitiga biru",
+      "reason": "Only absent shape/color combination."
+    },
+    {
+      "number": 63,
+      "id": 56366,
+      "key": "A",
+      "answer": "4",
+      "reason": "Count overlap once."
+    },
+    {
+      "number": 64,
+      "id": 56368,
+      "key": "A",
+      "answer": "2 sampai 5",
+      "reason": "Two confirmed red, three unknown."
+    },
+    {
+      "number": 65,
+      "id": 56370,
+      "key": "D",
+      "answer": "labelnya tidak konsisten; belum diketahui mana yang benar tanpa acuan kategori",
+      "reason": "Identical relevant features and unique category imply conflicting labels; reference absent."
+    },
+    {
+      "number": 66,
+      "id": 56372,
+      "key": "C",
+      "answer": "2",
+      "reason": "Both label mappings compared: two vs five edits."
+    },
+    {
+      "number": 67,
+      "id": 56374,
+      "key": "D",
+      "answer": "aturan bentuk memberi A dan aturan warna memberi B, keduanya cocok dengan contoh awal",
+      "reason": "Same observed training pairs compatible with two different toy rules."
+    },
+    {
+      "number": 68,
+      "id": 56376,
+      "key": "C",
+      "answer": "3",
+      "reason": "Toy constant-label model correct only three circles in five."
+    },
+    {
+      "number": 69,
+      "id": 56378,
+      "key": "D",
+      "answer": "S",
+      "reason": "Toy matching counts: S2 vs L1."
+    },
+    {
+      "number": 70,
+      "id": 56380,
+      "key": "C",
+      "answer": "belum putus",
+      "reason": "Toy tie at two follows explicit no-decision rule."
+    },
+    {
+      "number": 71,
+      "id": 56382,
+      "key": "D",
+      "answer": "sudah mencakup semua ciri yang diminta dengan dua kartu",
+      "reason": "Each dimension both values; not full cross combinations."
+    },
+    {
+      "number": 72,
+      "id": 56384,
+      "key": "B",
+      "answer": "3 contoh.",
+      "reason": "Eight combinations required, five represented."
+    },
+    {
+      "number": 73,
+      "id": 56386,
+      "key": "B",
+      "answer": "2 pertukaran.",
+      "reason": "Image all four labels mismatch, two swaps suffice and one impossible."
+    },
+    {
+      "number": 74,
+      "id": 56388,
+      "key": "D",
+      "answer": "Gambar depan sama; angka belakang yang menentukan label belum dibaca.",
+      "reason": "Identical visible toy inputs, different label-determining hidden backside."
+    },
+    {
+      "number": 75,
+      "id": 56390,
+      "key": "B",
+      "answer": "tetap sama karena nama dan keterangannya diganti konsisten",
+      "reason": "Renaming codes with consistent legend does not change categories."
+    },
+    {
+      "number": 76,
+      "id": 56392,
+      "key": "A",
+      "answer": "2",
+      "reason": "Only original C and D new; duplicate C not new."
+    },
+    {
+      "number": 77,
+      "id": 56394,
+      "key": "A",
+      "answer": "4 sampai 7",
+      "reason": "Four confirmed, one false, three unknown."
+    },
+    {
+      "number": 78,
+      "id": 56396,
+      "key": "D",
+      "answer": "informasi pembeda warna bisa sudah hilang pada tampilan yang diberikan",
+      "reason": "Two originals mapped to same gray image, original color no longer determined."
+    },
+    {
+      "number": 79,
+      "id": 56398,
+      "key": "B",
+      "answer": "ukuran 4",
+      "reason": "Only listed four distinguishes two size thresholds."
+    },
+    {
+      "number": 80,
+      "id": 56400,
+      "key": "B",
+      "answer": "6 atau 8, tetapi tidak 7",
+      "reason": "Identical pair label status same under fixed reference; two unknown files jointly correct or wrong."
+    },
+    {
+      "number": 81,
+      "id": 56402,
+      "key": "A",
+      "answer": "1 langkah, tukar Q dengan S",
+      "reason": "Only misplaced pair swap; Q triangle left, S circle right."
+    },
+    {
+      "number": 82,
+      "id": 56404,
+      "key": "B",
+      "answer": "mainan mengikuti aturan pilihannya tetapi hasilnya tidak cocok dengan acuan",
+      "reason": "L majority of L,L,S, but S reference."
+    },
+    {
+      "number": 83,
+      "id": 56406,
+      "key": "D",
+      "answer": "3",
+      "reason": "All subsets checked; no two complement, triples cover all values."
+    },
+    {
+      "number": 84,
+      "id": 56408,
+      "key": "B",
+      "answer": "P, Q, R atau S, Q, R",
+      "reason": "Two valid groups: either duplicate blue circle, both triangles required."
+    },
+    {
+      "number": 85,
+      "id": 56410,
+      "key": "C",
+      "answer": "uji lama belum mencakup bentuk dan warna baru itu",
+      "reason": "Finite four-combination scope excludes green square."
+    },
+    {
+      "number": 86,
+      "id": 56412,
+      "key": "C",
+      "answer": "10 benda dan 12 berkas",
+      "reason": "Two copies do not increase objects."
+    },
+    {
+      "number": 87,
+      "id": 56414,
+      "key": "D",
+      "answer": "2",
+      "reason": "Q must move to A and R to B, one record per action."
+    },
+    {
+      "number": 88,
+      "id": 56416,
+      "key": "D",
+      "answer": "biru segitiga",
+      "reason": "Decode each independent code character from three examples."
+    },
+    {
+      "number": 89,
+      "id": 56418,
+      "key": "D",
+      "answer": "Persegi hijau sedang.",
+      "reason": "Three new categorical values; other options reuse at least two."
+    },
+    {
+      "number": 90,
+      "id": 56420,
+      "key": "A",
+      "answer": "bentuk dan warna memberi dugaan label berbeda, sementara ukuran dibuat tetap untuk perbandingan yang dimaksud",
+      "reason": "Blue circle fixed large: shape A vs color B, rule hypotheses bounded."
+    },
+    {
+      "number": 91,
+      "id": 56422,
+      "key": "B",
+      "answer": "dua uji baru itu gagal; jumlah berkas latihan belum menunjukkan keragaman atau menjamin hasil baru",
+      "reason": "Evidence limited to two failures and known duplicates."
+    },
+    {
+      "number": 92,
+      "id": 56424,
+      "key": "B",
+      "answer": "3",
+      "reason": "Independent majority calculation by column; three match reference."
+    },
+    {
+      "number": 93,
+      "id": 56426,
+      "key": "A",
+      "answer": "4",
+      "reason": "Unique count with total eight and two squares."
+    },
+    {
+      "number": 94,
+      "id": 56428,
+      "key": "A",
+      "answer": "5",
+      "reason": "Union of two lists after duplicate overlap removal."
+    },
+    {
+      "number": 95,
+      "id": 56430,
+      "key": "A",
+      "answer": "L,S,L",
+      "reason": "Simultaneous label swap followed by first-only set."
+    },
+    {
+      "number": 96,
+      "id": 56432,
+      "key": "D",
+      "answer": "Tidak, pembeda berat belum termasuk informasi yang dibaca",
+      "reason": "Different stated weight with identical visible data cannot uniquely be inferred."
+    },
+    {
+      "number": 97,
+      "id": 56434,
+      "key": "A",
+      "answer": "memeriksa gabungan warna–bentuk yang belum terpisah pada contoh awal",
+      "reason": "Two crossed combinations distinguish correlation of the two toy features."
+    },
+    {
+      "number": 98,
+      "id": 56436,
+      "key": "B",
+      "answer": "segitiga",
+      "reason": "Unique derangement when R actual circle."
+    },
+    {
+      "number": 99,
+      "id": 56438,
+      "key": "A",
+      "answer": "3",
+      "reason": "One incorrect original represented by three separate files."
+    },
+    {
+      "number": 100,
+      "id": 56440,
+      "key": "A",
+      "answer": "jumlah cukup belum menuntaskan kualitas; periksa pasangan, cakupan, dan hasil uji menurut tujuan",
+      "reason": "Quantity alone not adequate for correctness or diversity."
+    }
+  ]
+}

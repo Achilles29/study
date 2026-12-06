@@ -1,0 +1,372 @@
+{
+  "status": "passed",
+  "count": 91,
+  "plan_sha256": "41b0936c5402822b8347ef88f7c6b7240dd8c9191094f36dad96a6529e0f1774",
+  "scope": "Selected repeated block expansion, positions, nested counts and exact toy puzzle choices",
+  "checks": {
+    "1": {
+      "answer": "bintang",
+      "proof": "first of B-M"
+    },
+    "2": {
+      "answer": "tiga titik",
+      "proof": "3"
+    },
+    "3": {
+      "answer": "lingkaran",
+      "proof": "B-S-C twice"
+    },
+    "4": {
+      "answer": "tik, tik, tik, tik",
+      "proof": "P x4"
+    },
+    "5": {
+      "answer": "Ulang 4 kali: gambar bintang",
+      "proof": "4 executions"
+    },
+    "6": {
+      "answer": "tiga bentuk",
+      "proof": "3"
+    },
+    "8": {
+      "answer": "satu blok",
+      "proof": "1,2 once"
+    },
+    "9": {
+      "answer": "satu bingkai",
+      "proof": "prefix once"
+    },
+    "10": {
+      "answer": "lingkaran, bintang, lingkaran, bintang",
+      "proof": "ABAB"
+    },
+    "11": {
+      "answer": "tiga blok",
+      "proof": "3 frames"
+    },
+    "12": {
+      "answer": "dua titik",
+      "proof": "2"
+    },
+    "14": {
+      "answer": "A dan B",
+      "proof": "ABABAB"
+    },
+    "15": {
+      "answer": "kotak besar",
+      "proof": "big small small"
+    },
+    "16": {
+      "answer": "satu bintang",
+      "proof": "1"
+    },
+    "18": {
+      "answer": "2, 2, 1",
+      "proof": "221221"
+    },
+    "19": {
+      "answer": "Q",
+      "proof": "3>2"
+    },
+    "20": {
+      "answer": "4",
+      "proof": "4"
+    },
+    "21": {
+      "answer": "bintang dan lingkaran",
+      "proof": "SC x2"
+    },
+    "22": {
+      "answer": "ketiga",
+      "proof": "ABBB->ABAB"
+    },
+    "23": {
+      "answer": "enam titik",
+      "proof": "6"
+    },
+    "26": {
+      "answer": "R",
+      "proof": "right3"
+    },
+    "28": {
+      "answer": "tiga",
+      "proof": "3"
+    },
+    "29": {
+      "answer": "P-Q-P-Q-P-Q",
+      "proof": "PQPQPQ"
+    },
+    "31": {
+      "answer": "A-A-B",
+      "proof": "AABAABAAB"
+    },
+    "32": {
+      "answer": "segitiga berbintik",
+      "proof": "('T', 'D')"
+    },
+    "33": {
+      "answer": "2, 5, 5, 2, 5, 5",
+      "proof": "255255"
+    },
+    "34": {
+      "answer": "tujuh bentuk",
+      "proof": "7"
+    },
+    "35": {
+      "answer": "R",
+      "proof": "SBBSBB"
+    },
+    "36": {
+      "answer": "A tiga garis, B satu garis",
+      "proof": "3 inside vs1 outside"
+    },
+    "37": {
+      "answer": "tiga angka 1",
+      "proof": "3"
+    },
+    "38": {
+      "answer": "tiga bintang",
+      "proof": "TBCBCBCS"
+    },
+    "39": {
+      "answer": "P, Q",
+      "proof": "BPQ"
+    },
+    "41": {
+      "answer": "S",
+      "proof": "(0,3)+2*(1,-1)=(2,1)"
+    },
+    "42": {
+      "answer": "4 segitiga, 8 titik",
+      "proof": "(4, 8)"
+    },
+    "43": {
+      "answer": "A-B-A-B-C",
+      "proof": "ABABC"
+    },
+    "44": {
+      "answer": "enam kartu",
+      "proof": "6"
+    },
+    "45": {
+      "answer": "satu langkah",
+      "proof": "1"
+    },
+    "46": {
+      "answer": "ulang 3 kali (titik, garis), lalu bintang",
+      "proof": "DGDGDGB"
+    },
+    "47": {
+      "answer": "bulan",
+      "proof": "M"
+    },
+    "48": {
+      "answer": "A enam, B enam",
+      "proof": "(6, 6)"
+    },
+    "49": {
+      "answer": "dua blok, sisa satu kartu",
+      "proof": "(2, 1)"
+    },
+    "51": {
+      "answer": "lima kartu",
+      "proof": "5"
+    },
+    "52": {
+      "answer": "keduanya merah",
+      "proof": "('M', 'M')"
+    },
+    "54": {
+      "answer": "ya, empat P lalu dua Q",
+      "proof": "PPPPQQ"
+    },
+    "55": {
+      "answer": "enam bintang",
+      "proof": "6"
+    },
+    "56": {
+      "answer": "P",
+      "proof": "(4, 2)"
+    },
+    "57": {
+      "answer": "A",
+      "proof": "A"
+    },
+    "58": {
+      "answer": "enam tindakan",
+      "proof": "6"
+    },
+    "60": {
+      "answer": "Q-P",
+      "proof": "QPQPQP"
+    },
+    "61": {
+      "answer": "satu B pada blok kedua; enam B total",
+      "proof": "6"
+    },
+    "62": {
+      "answer": "A-A-X-B-C-B-C",
+      "proof": "AAXBCBC"
+    },
+    "63": {
+      "answer": "keduanya segitiga biru",
+      "proof": "('blueT', 'blueT')"
+    },
+    "64": {
+      "answer": "empat blok, sisa satu bintang",
+      "proof": "(4, 1)"
+    },
+    "65": {
+      "answer": "kembali ke titik awal, menghadap atas",
+      "proof": "((0, 0), '↑')"
+    },
+    "66": {
+      "answer": "tiga blok",
+      "proof": "3"
+    },
+    "67": {
+      "answer": "2 bintang, 6 lingkaran",
+      "proof": "(2, 6)"
+    },
+    "68": {
+      "answer": "lima simbol",
+      "proof": "5"
+    },
+    "69": {
+      "answer": "posisi ketujuh",
+      "proof": "7"
+    },
+    "70": {
+      "answer": "segitiga berbintik",
+      "proof": "('T', 'D')"
+    },
+    "71": {
+      "answer": "A satu, B enam",
+      "proof": "(1, 6)"
+    },
+    "72": {
+      "answer": "tujuh tindakan",
+      "proof": "7"
+    },
+    "73": {
+      "answer": "R",
+      "proof": "((1, 2), '←')"
+    },
+    "74": {
+      "answer": "ulang 4 kali (A-A-B), lalu C",
+      "proof": "AABAABAABAABC"
+    },
+    "75": {
+      "answer": "empat blok",
+      "proof": "4"
+    },
+    "77": {
+      "answer": "4 titik, 3 garis, 4 bintang",
+      "proof": "(4, 3, 4)"
+    },
+    "78": {
+      "answer": "program 1 saja",
+      "proof": "('AABAABAAB', 'AAAABABAB')"
+    },
+    "79": {
+      "answer": "angka 2 dan bintang",
+      "proof": "('2', 'B')"
+    },
+    "80": {
+      "answer": "satu bintang dan satu kotak",
+      "proof": "(1, 1)"
+    },
+    "81": {
+      "answer": "3 garis, 6 titik, 3 bintang",
+      "proof": "(3, 6, 3)"
+    },
+    "82": {
+      "answer": "posisi 8; segitiga",
+      "proof": "CTBCTBCSB vs CTBCTBCTB"
+    },
+    "83": {
+      "answer": "lima Q",
+      "proof": "QQPQQPQ"
+    },
+    "84": {
+      "answer": "ulang 3 kali (P), lalu ulang 2 kali (Q-R)",
+      "proof": "PPPQRQR"
+    },
+    "85": {
+      "answer": "empat",
+      "proof": "4"
+    },
+    "88": {
+      "answer": "lima blok",
+      "proof": "5"
+    },
+    "89": {
+      "answer": "ketujuh",
+      "proof": "7"
+    },
+    "90": {
+      "answer": "A-B-A-B",
+      "proof": "ABAB"
+    },
+    "91": {
+      "answer": "blok pertama menjadi tiga, blok kedua menjadi tiga",
+      "proof": "ABABABCCC"
+    },
+    "92": {
+      "answer": "A-B-A-B-X-A-B-A-B-X",
+      "proof": "ABABXABABX"
+    },
+    "93": {
+      "answer": "enam bintang",
+      "proof": "6"
+    },
+    "94": {
+      "answer": "tidak; kotak hanya cukup untuk lima blok sementara enam blok perlu enam kotak",
+      "proof": "5"
+    },
+    "95": {
+      "answer": "tiga titik",
+      "proof": "3"
+    },
+    "96": {
+      "answer": "10 di dalam blok, 14 seluruhnya",
+      "proof": "(10, 14)"
+    },
+    "99": {
+      "answer": "blok P-P-P-P-Q, dua kali",
+      "proof": "PPPPQPPPPQ"
+    },
+    "100": {
+      "answer": "4 A, 8 B, 2 C; panjang 14",
+      "proof": "{'A': 4, 'B': 8, 'C': 2}"
+    },
+    "7": {
+      "answer": "Q",
+      "proof": "same sequence"
+    },
+    "50": {
+      "answer": "P",
+      "proof": "prefix U2 suffix"
+    },
+    "53": {
+      "answer": "Q",
+      "proof": "order not only counts"
+    },
+    "59": {
+      "answer": "S",
+      "proof": "P0 Q2 R3 S1"
+    },
+    "76": {
+      "answer": "Q",
+      "proof": "only Q exact"
+    },
+    "87": {
+      "answer": "S",
+      "proof": "2 blocks TTS"
+    },
+    "97": {
+      "answer": "R",
+      "proof": "only R exact"
+    }
+  }
+}

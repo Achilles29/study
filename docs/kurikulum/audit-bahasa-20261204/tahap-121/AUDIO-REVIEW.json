@@ -1,0 +1,107 @@
+{
+  "status": "semantic_review_passed",
+  "audio_manifest_sha256": "2dac74494dad54569d1d774029f33ce8df85623bb44e8da97c8ae3114dc9aa9f",
+  "transcript_sha256": "cd38e289c594ea01633a1948798e8d70731987225a0a337275d8188bfa653ca6",
+  "clips": 11,
+  "reviewed_all_transcripts": true,
+  "human_listening_claim": false,
+  "refined_numbers": [],
+  "refined_again": [],
+  "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+  "voice_license": {
+    "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+    "trainer_url": "https://brycebeattie.com/files/tts/",
+    "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+    "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Lessac model considered but rejected due to restrictive underlying dataset terms; none of its clips published."
+  },
+  "checks": [
+    {
+      "number": 8,
+      "sha256": "7fffa33e7537fa6b84506b92e8a020f63816cc763b2d83b465ef82360cbdbed3",
+      "transcript": "Hello everyone, my name is Lucy.",
+      "answer": "Menyapa",
+      "note": "Hello is first word, clear greeting; introduction follows.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 11,
+      "sha256": "ecd25a249ccee2c8a1c661f23c0e28c451ad16df1092f5f07e0fedd97d189de1",
+      "transcript": "Good morning, Sam. How are you today?",
+      "answer": "I'm fine, thank you.",
+      "note": "Sam addressed, how are you today; answer condition specified.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 20,
+      "sha256": "24089de7547cadb1e67dfd3df706c4493f597514e3c103783700989187be31be",
+      "transcript": "a pencil, please, not a pen.",
+      "answer": "Pensil",
+      "note": "Pencil explicitly requested; not a pen.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 27,
+      "sha256": "e6f205e5b5e172803eb1309ce1b65ad7a7767c388e84019a556b201ebb1a1a5c",
+      "transcript": "Good evening everyone. Nice to see you.",
+      "answer": "Saat baru bertemu pada petang atau malam",
+      "note": "Good evening everyone, greeting on meeting in evening.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 29,
+      "sha256": "03874837d9ffc99bc1e3de1391f1af3abed58f04cf24341b4dd317f07665e226",
+      "transcript": "No, thank you. I have some juice already.",
+      "answer": "Menolak karena sudah punya jus",
+      "note": "No, thank you with I have some juice already; refusal plus reason.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 33,
+      "sha256": "f1b619298b2487422ebeed385a63993dfc5602257d0231e674a54d781d0a855d",
+      "transcript": "Thank you for the crayons, Lily.",
+      "answer": "You're welcome.",
+      "note": "Thank you for the crayons, Lily; Lily is addressee who replies.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 40,
+      "sha256": "5b66b5fab9d4b163569dd1f9cf3b3993708ace8ac0de62868b72e503101581e2",
+      "transcript": "Please say it again slowly.",
+      "answer": "mengulangi ucapan lebih pelan",
+      "note": "Please say it again slowly; both repeat and slowly recognized.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 52,
+      "sha256": "afb02cb58bf7a72198a335b0413726a144ab689e9ddaffe0e9088297162b6058",
+      "transcript": "Good morning. Rose.",
+      "answer": "Good morning, Jack!",
+      "note": "Good morning, Rose; punctuation variation only; Jack identified in prompt.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 57,
+      "sha256": "836e71e3cbef718adc5b7a34d930c32544912a3cc5b8d90f3cc2b5c7431f1da4",
+      "transcript": "Good evening, Lily. I must go now. Goodbye, Lily.",
+      "answer": "Sapaan awal, lalu perpisahan",
+      "note": "Good evening then go now and goodbye; both functions.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 65,
+      "sha256": "b74d8bc1f3201dfc4a0512ada729c505d245510af6b1102b539f759fb216f02b",
+      "transcript": "Would you like a pencil? No? Alright. Would you like a ruler instead?",
+      "answer": "Pensil ditolak dan tawaran penggaris diterima.",
+      "note": "First pencil offer followed by No? All right, second ruler offer instead; response to last provided in prompt.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 96,
+      "sha256": "9dc6865826a09abfe265265dc3141567544e614a4a0b58b0f55108ad93c35008",
+      "transcript": "Please wait outside for a moment. I will tell you when you can come in.",
+      "answer": "Dara belum diberi izin masuk; guru masih memintanya menunggu.",
+      "note": "Please wait outside for a moment; future notice when can come in, not permission yet.",
+      "semantic_key_supported": true
+    }
+  ]
+}

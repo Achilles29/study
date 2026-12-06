@@ -1,1111 +1,1108 @@
-# Soal dan pembahasan — 01-bendera-merah-putih
+# Bendera Merah Putih — Pendidikan Pancasila kelas 1 SD
 
-## 1. Mudah
+Revisi bahasa 5 Desember 2026. Materi mengenalkan identitas bendera negara, ciri resminya, peringatan kemerdekaan, penghormatan, perawatan, dan kebersamaan. Kartu gambar pada soal 2 merupakan ilustrasi belajar berlabel, bukan contoh ukuran resmi yang persis.
 
-Bendera Merah Putih memiliki dua warna. Apa saja?
+## 1. Mudah — ID 8808
 
-A. Merah dan biru
-B. Kuning dan hijau
-C. Putih dan hitam
-D. Merah dan putih
+Apa nama bendera negara Republik Indonesia?
 
-**Kunci: D.** Warna bendera Indonesia adalah merah dan putih.
+- **A.** Bhinneka Tunggal Ika
+- **B.** Garuda Pancasila
+- **C.** Indonesia Raya
+- **D.** Sang Merah Putih
 
-## 2. Mudah
+**Kunci: D.** Sang Merah Putih adalah bendera negara. Bhinneka Tunggal Ika merupakan semboyan negara, Garuda Pancasila lambang negara, dan Indonesia Raya lagu kebangsaan.
 
+## 2. Mudah — ID 8810
 
 
-![Ilustrasi soal](gambar/ditinjau-002-1.png)
 
+![Kartu belajar berlabel warna Merah Putih](gambar/ditinjau-002-1.png)
 
-Pada bendera Indonesia, warna merah berada di bagian mana?
 
-A. Di atas warna putih
-B. Di bawah warna putih
-C. Di tengah warna biru
-D. Di samping warna putih
+Kartu belajar ini menuliskan nama warna di dalam gambar. Jika petugas menyiapkan bendera kain resmi untuk dikibarkan, bagian mana yang tidak perlu ditiru dari kartu itu?
 
-**Kunci: A.** Bendera Merah Putih tersusun dengan merah di atas dan putih di bawah.
+- **A.** tulisan nama warna di kain
+- **B.** bidang merah di atas
+- **C.** bidang putih di bawah
+- **D.** dua bidang sama besar
 
-## 3. Mudah
+**Kunci: A.** Bendera negara terdiri dari dua bidang warna tanpa tulisan. Nama warna pada kartu hanya keterangan untuk belajar. Ketentuan bendera negara ada dalam UU 24/2009 Pasal 4 dan 24.
 
-Bendera Merah Putih adalah bendera negara mana?
+## 3. Mudah — ID 8812
 
-A. Singapura
-B. Indonesia
-C. Jepang
-D. Thailand
+Rombongan pelajar dari Indonesia berkunjung ke sekolah di luar negeri. Bendera apa yang mewakili negara asal rombongan?
 
-**Kunci: B.** Merah Putih adalah bendera negara Indonesia.
+- **A.** bendera regu kelas
+- **B.** Sang Merah Putih
+- **C.** bendera klub olahraga
+- **D.** bendera sekolah yang dikunjungi
 
-## 4. Mudah
+**Kunci: B.** Merah Putih mewakili negara Indonesia, bukan hanya kelompok yang membawa bendera.
 
-Apa nama lain bendera Indonesia?
+## 4. Mudah — ID 8814
 
-A. Hijau Putih
-B. Merah Biru
-C. Merah Putih
-D. Biru Kuning
+Bayangkan Merah Putih terbentang dalam posisi pengibaran yang benar. Jika Ibu menunjuk bagian paling atas kain, warna apa yang ditunjuknya?
 
-**Kunci: C.** Nama Merah Putih mengingatkan kita pada dua warnanya.
+- **A.** putih
+- **B.** kuning
+- **C.** merah
+- **D.** biru
 
-## 5. Mudah
+**Kunci: C.** Pada bendera Indonesia, bidang merah menempati bagian atas.
 
-Kain mana yang cocok untuk membuat bendera Indonesia?
+## 5. Mudah — ID 8816
 
-A. Kain putih di atas kain merah
-B. Kain biru di atas kain kuning
-C. Kain hijau dengan lingkaran putih
-D. Kain merah di atas kain putih
+Jalan di depan rumah ramai oleh warga yang memasang Merah Putih untuk Hari Kemerdekaan Indonesia. Tanggal berapa yang sedang mereka sambut?
 
-**Kunci: D.** Susunan warna pada bendera adalah merah di bagian atas, lalu putih.
+- **A.** 1 Juni
+- **B.** 21 April
+- **C.** 10 November
+- **D.** 17 Agustus
 
-## 6. Mudah
+**Kunci: D.** Hari Kemerdekaan Indonesia diperingati tanggal 17 Agustus, sesuai tanggal Proklamasi Kemerdekaan pada 1945.
 
-Ketika bendera dipasang, bagian putih terletak di mana?
+## 6. Mudah — ID 8818
 
-A. Di bawah bagian merah
-B. Di atas bagian merah
-C. Di sebelah kiri bagian merah
-D. Di tengah bagian merah
+Bentuk bendera kain resmi Indonesia memiliki empat sudut; panjangnya lebih besar daripada tingginya. Apa nama bentuknya?
 
-**Kunci: A.** Bagian putih berada di bawah bagian merah.
+- **A.** persegi panjang
+- **B.** segitiga
+- **C.** lingkaran
+- **D.** persegi sama sisi
 
-## 7. Mudah
+**Kunci: A.** Bendera negara berbentuk persegi panjang. Ukuran panjangnya lebih besar daripada sisi tingginya.
 
+## 7. Mudah — ID 8820
 
+Petugas upacara sedang berjalan membawa bendera menuju tiang. Raka dan temannya berdiri di jalur petugas. Apa yang dapat mereka lakukan?
 
-![Ilustrasi soal](gambar/ditinjau-007-1.png)
+- **A.** berdiri lebih rapat di tengah jalur
+- **B.** menepi dengan tertib
+- **C.** berjalan mengikuti petugas tanpa diminta
+- **D.** meminta petugas berhenti untuk berfoto
 
+**Kunci: B.** Menepi memberi ruang bagi petugas membawa bendera dengan aman; kegiatan upacara dapat berlangsung tertib.
 
-Bendera negara Indonesia adalah ....
+## 8. Mudah — ID 8822
 
-A. Bendera kuning bergaris hitam
-B. Bendera Merah Putih
-C. Bendera dengan tiga garis biru
-D. Bendera bergambar bulan sabit hijau
+Guru memperlihatkan foto pengibaran bendera pada upacara, lalu gambar burung Garuda. Manakah yang disebut bendera negara?
 
-**Kunci: B.** Merah Putih merupakan bendera negara Indonesia.
+- **A.** Garuda Pancasila
+- **B.** gambar kedua simbol secara bersama
+- **C.** Sang Merah Putih
+- **D.** tiang bendera
 
-## 8. Mudah
+**Kunci: C.** Merah Putih ialah bendera negara, sedangkan Garuda Pancasila ialah lambang negara.
 
-Bendera apa yang dikibarkan saat upacara di sekolah?
+## 9. Mudah — ID 8824
 
-A. Kain bergambar bola
-B. Papan nama sekolah
-C. Bendera Merah Putih
-D. Bendera kelas berwarna ungu
+Setelah belajar, kartu bergambar bendera akan dipakai lagi besok. Di mana tempat menyimpannya yang baik?
 
-**Kunci: C.** Dalam upacara, bendera negara Indonesia dikibarkan.
+- **A.** dekat botol minum yang bocor
+- **B.** di bawah kaki kursi
+- **C.** di tepi jendela yang terkena hujan
+- **D.** map kering dan bersih
 
-## 9. Mudah
+**Kunci: D.** Map yang kering dan bersih melindungi kartu supaya bisa digunakan kembali dengan rapi.
 
-Jika ingin menggambar bendera Indonesia, dua warna apa yang perlu disiapkan?
+## 10. Mudah — ID 8826
 
-A. Merah dan hijau
-B. Biru dan putih
-C. Kuning dan merah
-D. Merah dan putih
+Berapa banyak bidang warna pada bendera Indonesia yang biasa dikibarkan saat upacara?
 
-**Kunci: D.** Gambar bendera Indonesia memakai warna merah dan putih.
+- **A.** dua
+- **B.** satu
+- **C.** tiga
+- **D.** empat
 
-## 10. Mudah
+**Kunci: A.** Ada dua bagian, merah dan putih. Tidak ada bidang warna ketiga.
 
-Bendera merah putih kecil di kelas mengingatkan kita pada ...
+## 11. Mudah — ID 66642
 
-A. Negara Indonesia
-B. Nama satu murid
-C. Nama sebuah permainan
-D. Mata pelajaran olahraga
+Tomi dan Sari adalah anak Indonesia. Tomi berasal dari Papua dan Sari berasal dari Jawa. Mereka melihat Merah Putih di sekolah. Bendera negara mana yang mereka lihat?
 
-**Kunci: A.** Merah Putih adalah salah satu identitas negara Indonesia.
+- **A.** negara Indonesia, yang mewakili keduanya
+- **B.** negara asal Tomi saja
+- **C.** negara asal Sari saja
+- **D.** dua negara yang berbeda
 
-## 11. Mudah
+**Kunci: A.** Papua dan Jawa berada di wilayah Indonesia. Merah Putih ialah bendera negara Indonesia, tidak hanya mewakili satu daerah.
 
-Kartu bendera Indonesia memuat merah dan satu warna lagi. Warna itu ialah ...
+## 12. Mudah — ID 66644
 
-A. putih
-B. biru
-C. hijau
-D. kuning
+Nina menggambar bendera di kertas. Ayah membawa bendera kain untuk upacara. Mana yang merupakan gambar atau benda peraga untuk belajar, bukan bendera kain yang akan dikibarkan?
 
-**Kunci: A.** Merah Putih terdiri atas merah dan putih.
+- **A.** bendera kain Ayah
+- **B.** tiang bendera
+- **C.** gambar di kertas
+- **D.** keduanya bendera kain
 
-## 12. Mudah
+**Kunci: C.** Gambar Nina merupakan representasi bendera. Bendera kain Ayah adalah benda yang berbeda walaupun warnanya dapat sama.
 
-Rara memilih cat untuk menggambar bendera Indonesia. Pasangan yang tepat adalah ...
+## 13. Mudah — ID 66646
 
-A. merah dan biru
-B. kuning dan hitam
-C. merah dan putih
-D. putih dan hijau
+Bagian atas sketsa bendera Indonesia telah diwarnai merah. Ruang yang sama besar di bawahnya belum diwarnai. Apa warna yang perlu ditambahkan?
 
-**Kunci: C.** Dua warna pada bendera Indonesia ialah merah dan putih.
+- **A.** merah
+- **B.** kuning
+- **C.** putih
+- **D.** hijau
 
-## 13. Mudah
+**Kunci: C.** Susunan Merah Putih menempatkan bidang putih tepat di bawah bidang merah.
 
-Gambar bendera memiliki merah di atas dan putih di bawah. Bendera negara mana yang digambar?
+## 14. Mudah — ID 66648
 
-A. Malaysia
-B. Jepang
-C. Indonesia
-D. Thailand
+Di halaman sekolah, semua murid sedang mengikuti pengibaran bendera. Guru meminta mereka berhenti berbicara. Dito masih ingin menceritakan permainan bola. Bagaimana sebaiknya Dito bersikap?
 
-**Kunci: C.** Susunan merah di atas putih merupakan bendera Indonesia.
+- **A.** menyimpan cerita sampai kegiatan selesai
+- **B.** berpindah barisan untuk terus mengobrol
+- **C.** berbicara kepada petugas bendera
+- **D.** bercerita keras agar semua mendengar
 
-## 14. Mudah
+**Kunci: A.** Menunda cerita sampai upacara selesai menjaga ketertiban dan memungkinkan semua murid mengikuti penghormatan.
 
-Dua potongan kertas disusun menjadi Merah Putih. Potongan putih diletakkan di ...
+## 15. Mudah — ID 66650
 
-A. bawah merah
-B. tengah lingkaran biru
-C. atas merah
-D. dalam bintang kuning
+Sebuah bola memiliki warna merah dan putih. Apakah warna itu membuat bola menjadi bendera negara?
 
-**Kunci: A.** Pada bendera Indonesia, putih berada di bawah merah.
+- **A.** tidak, bola tetap merupakan bola
+- **B.** ya, semua benda merah putih wajib dikibarkan
+- **C.** ya, karena bola memakai dua warna
+- **D.** tidak, sebab merah dan putih bukan warna bendera
 
-## 15. Mudah
+**Kunci: A.** Bendera negara bukan setiap benda yang kebetulan memiliki warna yang sama. Bola memiliki bentuk dan fungsi lain.
 
-Bendera negara dipasang di halaman sekolah. Benda itu membantu kita mengenali ...
+## 16. Mudah — ID 66652
 
-A. identitas negara
-B. jadwal makan
-C. harga seragam
-D. nama semua murid
+Sebelum upacara, ibu guru memperlihatkan empat pilihan kain bendera yang susunan warnanya benar. Kain mana yang layak digunakan?
 
-**Kunci: A.** Bendera adalah salah satu identitas negara.
+- **A.** kain robek di tengah
+- **B.** kain utuh, rapi, dan warnanya jelas
+- **C.** kain kusam dan luntur
+- **D.** kain yang sebagian bidang putih terpotong
 
-## 16. Mudah
+**Kunci: B.** Bendera yang dikibarkan perlu dalam keadaan layak. UU 24/2009 Pasal 24 melarang pengibaran bendera rusak atau luntur.
 
-Tia ingin memberi nama pada gambar bendera Indonesia. Nama yang sesuai ialah ...
+## 17. Mudah — ID 66654
 
-A. Biru Kuning
-B. Merah Putih
-C. Hijau Putih
-D. Merah Hitam
+Gambar Merah Putih buatan Mia keliru: warna atasnya putih. Mia baru belajar. Ucapan apa yang dapat membantunya?
 
-**Kunci: B.** Bendera Indonesia dikenal sebagai Merah Putih.
+- **A.** “Gambar saja bendera lain supaya cepat.”
+- **B.** “Biarkan begitu, semua susunan sama.”
+- **C.** “Aku ambil gambarmu tanpa izin.”
+- **D.** “Coba letakkan merah di atas, ya.”
 
-## 17. Mudah
+**Kunci: D.** Saran yang ramah dan jelas membantu Mia memperbaiki susunan warna tanpa merendahkannya.
 
-Kertas merah dan putih akan ditempel mendatar. Agar menyerupai bendera Indonesia, warna atasnya ...
+## 18. Mudah — ID 66656
 
-A. biru
-B. putih
-C. hijau
-D. merah
+Guru meminta Bimo memegang tepi bendera kecil saat pengambilan foto kelas. Setelah selesai, guru menerima kembali bendera. Tindakan Bimo yang menunjukkan ia menjaga titipan adalah ...
 
-**Kunci: D.** Bagian atas bendera Indonesia berwarna merah.
+- **A.** menyerahkan kembali dengan rapi
+- **B.** membawa pulang tanpa meminta izin
+- **C.** meninggalkannya di halaman
+- **D.** menyimpannya di antara sampah kertas
 
-## 18. Mudah
+**Kunci: A.** Mengembalikan perlengkapan kepada petugas yang bertanggung jawab menunjukkan tanggung jawab.
 
-Di buku ada gambar bendera Indonesia. Tindakan yang menunjukkan sikap menghargai adalah ...
+## 19. Mudah — ID 66658
 
-A. menjaga buku tetap rapi
-B. merobek gambar itu
-C. menginjak bukunya
-D. mencoret gambarnya
+Tiang bendera lebih tinggi daripada jangkauan Rini. Tali terlihat tersangkut. Siapa yang dapat diminta Rini membantu?
 
-**Kunci: A.** Menjaga gambar tetap rapi menunjukkan penghargaan.
+- **A.** teman yang juga tidak dapat menjangkau tali
+- **B.** adik kecil yang sedang bermain
+- **C.** guru atau petugas sekolah
+- **D.** Rini sendiri dengan memanjat tiang
 
-## 19. Mudah
+**Kunci: C.** Meminta bantuan orang dewasa yang bertanggung jawab menghindari bahaya. Murid tidak perlu memanjat tiang.
 
-Sinta memakai merah untuk bagian atas bendera. Warna apa untuk bagian bawahnya?
+## 20. Mudah — ID 66660
 
-A. jingga
-B. cokelat
-C. putih
-D. ungu
+Pada 17 Agustus, keluarga Deni memasang Merah Putih di depan rumah untuk menyambut kegiatan kampung. Apa tujuan pengibaran pada hari itu?
 
-**Kunci: C.** Bagian bawah Merah Putih berwarna putih.
+- **A.** untuk menunjukkan nama keluarga
+- **B.** untuk ikut memperingati kemerdekaan Indonesia
+- **C.** untuk menandai bahwa rumah dijual
+- **D.** untuk memilih ketua kelas
 
-## 20. Mudah
+**Kunci: B.** Pengibaran Merah Putih pada peringatan kemerdekaan merupakan bagian dari penghormatan kepada negara.
 
-Bendera Indonesia bukan milik satu kelas saja. Bendera itu menjadi identitas ...
+## 21. Mudah — ID 66662
 
-A. satu keluarga saja
-B. seluruh bangsa Indonesia
-C. anggota satu regu
-D. satu toko
+Di sudut belajar terdapat tiga kartu: “Bendera”, “Lagu kebangsaan”, dan “Lambang negara”. Di bawah kartu mana nama Sang Merah Putih tepat ditulis?
 
-**Kunci: B.** Bendera negara menjadi identitas seluruh bangsa.
+- **A.** Lagu kebangsaan
+- **B.** Lambang negara
+- **C.** Bendera
+- **D.** ketiganya
 
-## 21. Mudah
+**Kunci: C.** Sang Merah Putih adalah nama bendera negara Indonesia, bukan nama lagu atau lambang negara.
 
-Saat petugas membawa bendera, Danu ingin membantu. Ia sebaiknya ...
+## 22. Mudah — ID 66664
 
-A. menarik kainnya
-B. memakainya bermain tarik-tarikan
-C. mengikuti arahan guru
-D. berebut membawanya
+Apa fungsi tiang di halaman sekolah saat upacara bendera?
 
-**Kunci: C.** Bantuan diberikan dengan tertib sesuai arahan guru.
+- **A.** tempat menyimpan buku
+- **B.** tempat menggantung tas murid
+- **C.** tempat mengibarkan bendera
+- **D.** tempat menulis nama kelas
 
-## 22. Mudah
+**Kunci: C.** Tiang membantu bendera dikibarkan di tempat yang dapat dilihat peserta upacara.
 
-Gambar Merah Putih akan disimpan setelah belajar. Tempat yang sesuai ialah ...
+## 23. Mudah — ID 66666
 
-A. lantai berlumpur
-B. tempat sampah basah
-C. map yang bersih
-D. bawah sepatu
+Pada poster, latar di luar persegi panjang Merah Putih berwarna biru. Berapa warna yang menjadi bagian dari gambar bendera itu sendiri?
 
-**Kunci: C.** Map bersih menjaga gambar tidak rusak.
+- **A.** tiga
+- **B.** dua
+- **C.** satu
+- **D.** empat
 
-## 23. Mudah
+**Kunci: B.** Latar poster berbeda dari bidang bendera. Bidang bendera hanya merah dan putih.
 
-Ada tiga kotak cat: merah, putih, dan hijau. Cat yang tidak diperlukan untuk bidang bendera Indonesia ialah ...
+## 24. Mudah — ID 66668
 
-A. merah
-B. hijau
-C. semuanya
-D. putih
+Dalam bendera kain Indonesia, bagian merah dan putih memiliki ukuran yang bagaimana?
 
-**Kunci: B.** Bidang Merah Putih hanya memerlukan merah dan putih.
+- **A.** merah lebih besar dari putih
+- **B.** putih lebih besar dari merah
+- **C.** sama besar
+- **D.** putih hanya berupa titik kecil
 
-## 24. Mudah
+**Kunci: C.** Kedua bidang mempunyai panjang dan tinggi yang sama satu sama lain sehingga luasnya sama.
 
-Ari melihat bendera Indonesia berkibar. Pernyataan yang benar adalah ...
+## 25. Mudah — ID 66670
 
-A. berisi tiga bidang hijau
-B. seluruhnya biru
-C. ada dua bidang warna
-D. hanya berwarna kuning
+Salah satu kartu gambar bendera terjatuh ketika teman-teman masuk kelas. Tidak ada benda berbahaya di sekitarnya. Apa tindakan yang dapat dilakukan murid?
 
-**Kunci: C.** Merah Putih mempunyai dua bidang warna.
+- **A.** mengambilnya lalu meletakkannya di meja guru
+- **B.** menggesernya dengan kaki ke bawah rak
+- **C.** memindahkannya ke tumpukan sampah
+- **D.** menunggu sampai kartu itu terinjak
 
-## 25. Mudah
+**Kunci: A.** Mengambil kartu dan menaruhnya di tempat aman mencegah kerusakan.
 
-Kain merah-putih dipakai petugas untuk upacara. Saat petugas lewat, kita perlu ...
+## 26. Mudah — ID 66672
 
-A. memberi jalan
-B. menghalangi langkahnya
-C. menarik kain itu
-D. berlarian menabraknya
+Merah Putih dikibarkan saat bangsa Indonesia menyatakan kemerdekaannya. Peristiwa itu disebut ...
 
-**Kunci: A.** Memberi jalan membantu petugas membawa bendera dengan tertib.
+- **A.** Proklamasi Kemerdekaan
+- **B.** Sumpah Pemuda
+- **C.** upacara pembukaan kelas
+- **D.** Hari Pendidikan Nasional
 
-## 26. Mudah
+**Kunci: A.** Pernyataan kemerdekaan Indonesia pada 17 Agustus 1945 disebut Proklamasi Kemerdekaan.
 
-Bendera di kelas mulai berdebu. Bantuan yang tepat untuk anak adalah ...
+## 27. Mudah — ID 66674
 
-A. memberi tahu guru
-B. memanjat lemari sendiri
-C. menyembunyikan bendera
-D. menarik tiangnya
+Kelas ingin memasang gambar bendera dan nama kelas di papan. Di mana nama kelas sebaiknya ditulis agar bidang bendera tetap utuh?
 
-**Kunci: A.** Guru dapat mengatur pembersihan dengan aman.
+- **A.** di seluruh bagian merah
+- **B.** di tengah bidang putih
+- **C.** pada kartu terpisah di samping gambar
+- **D.** di batas antara kedua bidang
 
-## 27. Mudah
+**Kunci: C.** Nama kelas dapat dipasang di luar gambar. Bidang bendera dibiarkan tanpa tulisan.
 
-Rafi menunjukkan bendera negaranya kepada teman dari luar negeri. Bendera yang ia tunjukkan ialah ...
+## 28. Mudah — ID 66676
 
-A. merah dengan daun maple
-B. putih dengan lingkaran merah
-C. Merah Putih
-D. garis merah putih dan kotak biru berbintang
+Dua bidang kertas merah dan putih berukuran sama sudah tersedia. Sebelum ditempel menjadi gambar Merah Putih, bagaimana susunan kedua bidang yang tepat?
 
-**Kunci: C.** Merah Putih merupakan bendera negara Indonesia.
+- **A.** tegak, merah di kiri putih
+- **B.** miring, merah di sudut kanan
+- **C.** mendatar, merah di atas putih
+- **D.** mendatar, putih di atas merah
 
-## 28. Mudah
+**Kunci: C.** Garis pembatas kedua warna mendatar ketika bendera terbentang normal; merah berada di atas.
 
-Kegiatan menghias kelas memakai tema bendera Indonesia. Warna utama yang disiapkan adalah ...
+## 29. Mudah — ID 66678
 
-A. jingga dan cokelat
-B. ungu dan biru
-C. merah dan putih
-D. hijau dan hitam
+Teman ingin mengganti bidang putih dengan gambar pelangi agar benderanya lebih berwarna. Apa yang tepat disampaikan?
 
-**Kunci: C.** Tema Merah Putih menggunakan merah serta putih.
+- **A.** pelangi harus menutup bidang putih
+- **B.** bendera Indonesia harus memiliki tujuh warna
+- **C.** pelangi dapat menjadi hiasan lain; gambar bendera tetap Merah Putih
+- **D.** bagian merah juga harus diganti pelangi
 
-## 29. Mudah
+**Kunci: C.** Karya hiasan dapat dibuat terpisah. Identitas Merah Putih tidak perlu diubah agar tampak menarik.
 
-Putih berada di atas merah pada gambar buatan Edo. Agar menjadi susunan bendera Indonesia, Edo perlu ...
+## 30. Mudah — ID 66680
 
-A. menghapus warna merah
-B. menambah bidang hijau
-C. menukar letak kedua warna
-D. mengubah putih menjadi biru
+Kelas menerima tamu dari luar negeri yang membawa bendera negaranya sendiri. Bagaimana sikap yang baik terhadap bendera tamu dan Merah Putih?
 
-**Kunci: C.** Susunan yang benar adalah merah di atas putih.
+- **A.** hanya menjaga bendera tamu
+- **B.** menghargai keduanya
+- **C.** menertawakan bendera yang berbeda
+- **D.** menyembunyikan bendera tamu
 
-## 30. Mudah
+**Kunci: B.** Menghormati bendera Indonesia tidak berarti merendahkan identitas bangsa lain.
 
-Bima menerima tugas membawa gambar bendera. Ia menunjukkan tanggung jawab dengan ...
+## 31. Sedang — ID 8868
 
-A. meninggalkannya di genangan
-B. membawanya dengan hati-hati
-C. melipatnya menjadi bola lempar
-D. merusaknya sebelum tiba
+Nadia menggambar empat persegi panjang untuk tugas mengenal bendera. Ia hanya boleh memilih satu sketsa untuk diwarnai sebagai Merah Putih sesuai bentuk resmi. Sketsa mana yang tepat?
 
-**Kunci: B.** Membawa dengan hati-hati menjaga benda titipan.
+- **A.** terbagi tiga bidang mendatar yang sama besar
+- **B.** terbagi dua bidang sama besar, satu di atas yang lain
+- **C.** terbagi dua bidang tegak, satu di kiri yang lain
+- **D.** terbagi dua bidang mendatar yang tidak sama besar
 
-## 31. Sedang
+**Kunci: B.** Bendera kain negara memiliki dua bidang sama besar dengan garis pembatas mendatar. Sketsa pertama memberi tempat yang tepat bagi warna merah di atas dan putih di bawah.
 
-Di kelas, Rani membuat dua bidang warna untuk bendera. Susunan mana yang tepat?
+## 32. Sedang — ID 8870
 
-A. Biru di atas, putih di bawah
-B. Merah di atas, putih di bawah
-C. Putih di atas, merah di bawah
-D. Merah di kiri, biru di kanan
+Saat berlatih upacara, Nisa belum tahu harus menghadap ke mana. Temannya sudah memahami aba-aba. Apa yang sebaiknya ia jelaskan sebelum latihan dimulai kembali?
 
-**Kunci: B.** Susunan Merah Putih ialah merah pada bagian atas dan putih di bawahnya.
+- **A.** “Saat bendera naik, kita saling membelakangi.”
+- **B.** “Kita menghadap tembok, bukan halaman.”
+- **C.** “Saat bendera dinaikkan, kita menghadap bendera.”
+- **D.** “Kamu harus melihat tempat duduk guru.”
 
-## 32. Sedang
+**Kunci: C.** Menghadap bendera selama pengibaran merupakan salah satu sikap penghormatan. Penjelasan yang tenang sebelum kegiatan membantu Nisa memahami aba-aba.
 
-Sebuah bendera kecil terjatuh di lantai saat latihan upacara. Apa tindakan yang baik?
+## 33. Sedang — ID 8872
 
-A. Membiarkannya terinjak
-B. Melipatnya sembarangan untuk bercanda
-C. Mengambilnya dengan hati-hati lalu menyerahkannya kepada guru
-D. Menendangnya ke tepi ruangan
+Di rak terdapat tiga benda: A, bendera kain utuh, rata, merah di atas putih, kedua bidang sama besar; B, kain merah polos dengan label Merah Putih; C, kartu judul lagu Indonesia Raya. Mana yang sesuai untuk perlengkapan pengibaran bendera, jika ukuran A sudah tepat?
 
-**Kunci: C.** Bendera negara perlu diperlakukan dengan hormat; mintalah bantuan guru.
+- **A.** B
+- **B.** C
+- **C.** B dan C
+- **D.** A
 
-## 33. Sedang
+**Kunci: D.** Nama pada label tidak mengubah benda. A mempunyai bentuk, warna, dan keadaan yang sesuai; B tidak memiliki bidang putih, C adalah kartu nama lagu.
 
-Niko diminta memilih kain untuk membuat bendera Indonesia pada poster. Kain mana yang ia pilih?
+## 34. Sedang — ID 8874
 
-A. Kain merah dan putih dengan putih di atas
-B. Kain hijau dan putih
-C. Kain merah dan biru
-D. Kain merah dan putih dengan merah di atas
+Guru memberi tugas membuat hiasan kertas berbentuk bundar bertema merah-putih. Rudi berkata semua hiasan itu harus dipasang pada tiang seperti bendera upacara. Apa jawaban yang tepat?
 
-**Kunci: D.** Poster harus menampilkan warna dan urutan bendera Indonesia.
+- **A.** kertas bundar adalah hiasan; untuk upacara digunakan bendera kain yang layak
+- **B.** hiasan bundar menggantikan bendera kain dalam setiap upacara
+- **C.** bendera upacara harus berbentuk bundar seperti hiasan
+- **D.** semua benda merah putih harus dikibarkan
 
-## 34. Sedang
+**Kunci: A.** Warna merah-putih dapat dipakai sebagai tema hiasan. Bentuk dan penggunaan bendera resmi berbeda dari hiasan atau benda peraga.
 
-Saat menggambar, Dito memakai merah, putih, dan biru untuk bendera Indonesia. Apa yang perlu ia perbaiki?
+## 35. Sedang — ID 8876
 
-A. Menghapus biru dan memakai merah serta putih saja
-B. Menghapus warna putih
-C. Menambah warna hijau sebagai garis ketiga
-D. Membalik kertas saja
+Hujan membuat bendera yang tersimpan untuk upacara menjadi basah. Di lemari ada satu bendera cadangan yang benar bentuknya, bersih, kering dan utuh. Apa keputusan praktis yang dapat diusulkan kepada guru?
 
-**Kunci: A.** Bendera Indonesia terdiri atas merah dan putih.
+- **A.** pakai bendera basah saja tanpa melihat kondisinya
+- **B.** gunakan cadangan yang layak dan rawat bendera basah setelahnya
+- **C.** gunakan kain putih polos yang kering
+- **D.** tunda semua kegiatan tanpa memberi tahu guru
 
-## 35. Sedang
+**Kunci: B.** Bendera cadangan sudah memenuhi ciri yang diperlukan dan siap digunakan. Bendera basah dapat ditangani guru tanpa harus tergesa-gesa.
 
-Bendera dipasang dekat jendela yang terbuka dan terkena hujan. Apa yang sebaiknya dilakukan?
+## 36. Sedang — ID 8878
 
-A. Menutupinya dengan sampah
-B. Memindahkannya ke tempat yang aman dan kering
-C. Membiarkan kain basah berhari-hari
-D. Menariknya sampai robek
+Dalam pameran, panel A memperlihatkan Merah Putih, panel B Garuda Pancasila, panel C bertuliskan nama lagu Indonesia Raya. Label yang sesuai untuk A, B, C berturut-turut adalah ...
 
-**Kunci: B.** Menjaga bendera tetap bersih dan baik merupakan sikap hormat.
+- **A.** lambang negara, lagu kebangsaan, bendera negara
+- **B.** lagu kebangsaan, bendera negara, lambang negara
+- **C.** bendera negara, lambang negara, lagu kebangsaan
+- **D.** bendera kelas, lambang negara, lagu daerah
 
-## 36. Sedang
+**Kunci: C.** Ketiganya merupakan identitas Indonesia dengan jenis yang berbeda. Merah Putih ialah bendera, Garuda Pancasila lambang negara, dan Indonesia Raya lagu kebangsaan.
 
-Di pameran kelas ada bendera Indonesia dan bendera kelompok. Apa ciri bendera Indonesia?
+## 37. Sedang — ID 8880
 
-A. Bendera Indonesia berwarna hijau polos
-B. Bendera Indonesia harus bergambar hewan
-C. Bendera Indonesia berwarna merah di atas putih
-D. Bendera Indonesia selalu bergambar nama murid
+Kegiatan membuat poster kemerdekaan dibagi per kelompok. Rima dan Wawan berasal dari daerah berbeda dan ingin memakai bahasa daerah masing-masing pada kartu ucapan. Bagaimana mereka dapat menunjukkan identitas bersama tanpa menghapus perbedaan?
 
-**Kunci: C.** Ciri utamanya ialah dua bidang merah dan putih dengan merah di atas.
+- **A.** mengganti bidang warna sesuai bahasa setiap anak
+- **B.** menetapkan bahwa hanya satu daerah berhak memakai Merah Putih
+- **C.** melepas gambar bendera jika ada ucapan bahasa daerah
+- **D.** memakai Merah Putih pada poster dan menaruh ucapan daerah pada kartu terpisah
 
-## 37. Sedang
+**Kunci: D.** Merah Putih menunjukkan kebersamaan sebagai bangsa Indonesia. Kartu ucapan yang terpisah dapat memperlihatkan keberagaman tanpa mengubah bidang bendera.
 
-Bima melihat dua bendera. Satu hanya berwarna merah, yang lain merah dan putih. Apa ciri Merah Putih?
+## 38. Sedang — ID 8882
 
-A. Ada gambar bola pada kain
-B. Ada tiga garis biru
-C. Ada tulisan nama Raka
-D. Ada bidang putih tepat di bawah bidang merah
+Nina melihat Merah Putih juga dikibarkan pada peringatan hari besar nasional selain 17 Agustus. Adiknya heran karena hari kemerdekaan sudah lewat. Apa yang dapat Nina jelaskan?
 
-**Kunci: D.** Bendera Indonesia memiliki dua bidang warna: merah di atas dan putih di bawah.
+- **A.** bendera negara juga dapat dikibarkan pada hari besar nasional lain
+- **B.** bendera hanya boleh dikibarkan tanggal 17 Agustus
+- **C.** bendera yang dikibarkan hari lain harus berbeda warna
+- **D.** setiap pengibaran berarti ada hari kemerdekaan baru
 
-## 38. Sedang
+**Kunci: A.** Peringatan Hari Kemerdekaan memiliki kedudukan khusus, tetapi pengibaran juga dapat dilakukan pada hari besar nasional lain sesuai ketentuan. Lihat UU 24/2009 Pasal 7.
 
-Kain merah dan kain putih akan ditempel untuk membuat bendera. Bagaimana menatanya?
+## 39. Sedang — ID 8884
 
-A. Tempel kain merah di atas kain putih
-B. Tempel kain putih di atas kain merah
-C. Letakkan kedua kain berdampingan
-D. Ganti salah satunya dengan kain kuning
+Pak Guru memegang bendera kain yang benar warnanya di depan dinding. Kainnya masih berlipat sehingga sebagian putih tidak tampak. Saran mana membuat bendera terbentang sewajarnya?
 
-**Kunci: A.** Bendera Merah Putih disusun mendatar: merah di atas, putih di bawah.
+- **A.** pasang dalam keadaan terlipat agar putih tersembunyi
+- **B.** buka lipatannya dan pasang rata dengan merah tetap di atas
+- **C.** putar kain sampai bidang merah berada di kiri
+- **D.** tambahkan kain putih menutupi lipatan merah
 
-## 39. Sedang
+**Kunci: B.** Saat dipasang pada dinding, bendera negara dibentangkan rata (UU 24/2009 Pasal 13). Kedua bidangnya tetap tampak.
 
-Saat menyiapkan kelas, kelompok A hendak mengibarkan bendera; kelompok B ingin menaruhnya di lantai sebagai alas. Pilihan mana yang lebih tepat?
+## 40. Sedang — ID 8886
 
-A. Bendera dibiarkan di lantai
-B. Kelompok A mengibarkan bendera dengan bantuan guru
-C. Kelompok B memakai bendera sebagai alas
-D. Kedua kelompok menarik bendera
+Saat bendera diturunkan pada akhir kegiatan, beberapa anak ingin berlari mengambil tas. Mengapa guru meminta anak yang masih mengikuti kegiatan menunggu hingga penurunan selesai?
 
-**Kunci: B.** Bendera negara bukan alas bermain dan sebaiknya dipasang dengan hormat.
+- **A.** agar tas mereka berubah menjadi benda peraga
+- **B.** agar warna bendera tidak berubah karena anak bergerak
+- **C.** agar penghormatan kepada bendera dilakukan sampai akhir
+- **D.** agar upacara dianggap sebagai permainan lari
 
-## 40. Sedang
+**Kunci: C.** Penghormatan dilakukan selama penaikan maupun penurunan bendera sampai selesai. Mengambil tas dapat dilakukan sesudahnya.
 
-Susunan bendera pada buku terbalik: putih di atas. Apa yang harus dilakukan agar benar?
+## 41. Sedang — ID 66682
 
-A. Menghapus warna merah
-B. Menggambar matahari di tengah
-C. Membalik urutannya sehingga merah di atas
-D. Menambahkan garis biru
+Di kelas ada gambar Merah Putih pada buku serta bendera kain yang akan digunakan saat upacara. Tindakan apa yang menunjukkan perbedaan fungsi keduanya?
 
-**Kunci: C.** Urutan yang benar adalah merah lalu putih dari atas ke bawah.
+- **A.** buku digunakan untuk mengenal bendera, kain digunakan petugas untuk pengibaran
+- **B.** buku dinaikkan ke tiang sebagai pengganti kain
+- **C.** kain dipotong untuk membuat halaman buku
+- **D.** gambar buku dianggap salah hanya karena bukan kain
 
-## 41. Sedang
+**Kunci: A.** Gambar pada buku memberi pengetahuan tentang identitas negara. Kain yang sesuai digunakan sebagai bendera untuk kegiatan pengibaran.
 
-Nala hanya memiliki kertas merah, putih, dan hitam. Dua lembar yang dipakai membuat bendera Indonesia adalah ...
+## 42. Sedang — ID 66684
 
-A. merah dan putih
-B. dua lembar hitam
-C. merah dan hitam
-D. putih dan hitam
+Ari menyiapkan dua sketsa bendera. Sketsa A memiliki merah di atas tetapi bidang putihnya terlalu kecil. Sketsa B memiliki dua bidang sama besar tetapi putih di atas. Apakah keduanya telah tepat menggambarkan bentuk resmi Merah Putih?
 
-**Kunci: A.** Hanya merah dan putih sesuai warna bendera Indonesia.
+- **A.** sudah, karena kedua sketsa memakai dua warna
+- **B.** A tepat, karena hanya urutan warna yang penting
+- **C.** B tepat, karena hanya ukuran kedua bidang yang penting
+- **D.** belum, A perlu memperbaiki ukuran bidang dan B perlu memperbaiki urutan warna
 
-## 42. Sedang
+**Kunci: D.** Bendera resmi harus memenuhi kedua ciri sekaligus: bidang sama besar dan urutan merah di atas putih.
 
-Bagian atas gambar Seno sudah merah. Bagian bawahnya biru. Perbaikan yang diperlukan ialah ...
+## 43. Sedang — ID 66686
 
-A. menambah hijau di tengah
-B. mengganti merah dengan kuning
-C. menukar merah dan biru
-D. mengganti biru dengan putih
+Dito bertugas mengumpulkan kartu belajar. Satu kartu bendera tersangkut di balik lemari tinggi, sedangkan dua kartu lain ada di meja. Ia tidak dapat menjangkau bagian balik lemari dengan aman. Apa yang dapat dikerjakannya sekarang?
 
-**Kunci: D.** Bagian atas sudah benar, sedangkan bagian bawah harus putih.
+- **A.** tunggu hingga besok untuk melaporkan ketiga kartu
+- **B.** tinggalkan dua kartu di meja agar semuanya terkumpul nanti
+- **C.** pindahkan lemari sendiri supaya semua kartu dapat diambil
+- **D.** ambil kartu di meja dan beri tahu guru tentang kartu yang tersangkut
 
-## 43. Sedang
+**Kunci: D.** Dito dapat menyelesaikan bagian tugas yang aman dan meminta bantuan guru untuk bagian yang tidak aman.
 
-Maya menemukan kartu bendera di lantai kelas yang bersih. Ia ingin mengembalikannya. Apa langkah tepat?
+## 44. Sedang — ID 66688
 
-A. menyembunyikannya
-B. melemparkannya ke halaman
-C. membiarkannya diinjak
-D. mengambil lalu menyerahkannya kepada guru
+Bu Guru meminta kelas menyiapkan nama anggota pada tanda pengenal, bukan pada bendera. Riko memegang bendera kain untuk upacara dan kartu kosong untuk nama. Di mana ia menulis namanya?
 
-**Kunci: D.** Mengembalikan kartu kepada guru menjaganya tetap terawat.
+- **A.** pada bidang putih bendera karena mudah dibaca
+- **B.** pada kedua benda agar namanya terlihat
+- **C.** pada kartu kosong; bendera kain tetap tanpa tulisan
+- **D.** pada bidang merah bendera saja
 
-## 44. Sedang
+**Kunci: C.** Nama murid ditulis pada tanda pengenal. Tulisan dan tanda tambahan bukan bagian bendera kain negara (UU 24/2009 Pasal 24).
 
-Lukisan bendera terdiri atas putih di kiri dan merah di kanan. Apa yang perlu diubah?
+## 45. Sedang — ID 66690
 
-A. mengubah merah menjadi hitam
-B. menghapus warna putih
-C. menyusun merah di atas putih
-D. menambahkan gambar pohon
+Tempat pajangan bendera berada di dekat gantungan tas. Anak-anak menyadari beberapa tas sering menutupnya. Apa penyesuaian yang paling sederhana?
 
-**Kunci: C.** Bidang Merah Putih tersusun atas-bawah, bukan kiri-kanan.
+- **A.** tutupi pajangan dengan kain lain agar tidak terlihat
+- **B.** tempelkan pajangan pada satu tas yang paling besar
+- **C.** lepas semua pajangan negara dari kelas
+- **D.** rapikan letak tas supaya pajangan tidak tertutup
 
-## 45. Sedang
+**Kunci: D.** Mengatur barang yang menyebabkan masalah menjaga bendera tetap terlihat tanpa menghilangkan tempat penyimpanan tas.
 
-Teman berkata Merah Putih hanya boleh dihargai anak dari satu daerah. Tanggapan yang benar ialah ...
+## 46. Sedang — ID 66692
 
-A. hanya ketua kelas yang boleh menghargainya
-B. bendera tidak berkaitan dengan bangsa
-C. daerah lain harus memakai warna berbeda
-D. bendera itu milik bangsa Indonesia bersama
+Dari dua gambar tanpa nama negara, Sari melihat keduanya berwarna merah di atas putih. Ia belum tahu ukuran atau asal gambar tersebut. Pernyataan mana aman untuk dibuat?
 
-**Kunci: D.** Bendera negara mempersatukan warga dari berbagai daerah.
+- **A.** susunan warna keduanya menyerupai Merah Putih, tetapi identitas gambar perlu dipastikan
+- **B.** keduanya pasti bendera Indonesia
+- **C.** gambar yang pertama pasti bendera kelompok
+- **D.** gambar yang kedua pasti bukan bendera negara
 
-## 46. Sedang
+**Kunci: A.** Kemiripan warna saja tidak membuktikan negara yang dimaksud. Label, konteks, dan ciri lain membantu mengidentifikasi bendera.
 
-Kelompok Ica membuat gambar bendera. Satu anak menggunting, satu menempel. Sikap yang membantu pekerjaan ialah ...
+## 47. Sedang — ID 66694
 
-A. membagi tugas dan menjaga hasilnya
-B. berebut semua alat
-C. mengejek potongan teman
-D. menyembunyikan lem
+Petugas menemukan dua bendera sebelum upacara. Kain A bersih tetapi robek. Kain B utuh dan warnanya jelas, hanya perlu dirapikan sebelum dipasang. Setelah dirapikan, kain mana yang sebaiknya digunakan?
 
-**Kunci: A.** Pembagian tugas membantu pekerjaan selesai dengan baik.
+- **A.** A
+- **B.** B
+- **C.** A dan B
+- **D.** A dahulu lalu B agar bergantian
 
-## 47. Sedang
+**Kunci: B.** B dapat digunakan setelah rapi karena kainnya utuh. Bendera yang robek tidak layak dikibarkan.
 
-Merah pada gambar sudah di atas putih, tetapi kertasnya kotor oleh bekas makanan. Apa yang sebaiknya dilakukan?
+## 48. Sedang — ID 66696
 
-A. membiarkannya rusak
-B. membersihkan atau mengganti bagian yang kotor
-C. mengubah putih menjadi biru
-D. membalik gambar agar putih di atas
+Rani tiba di tepi lapangan ketika bendera mulai dinaikkan. Guru sebelumnya meminta anak yang terlambat menunggu di tempat aman sampai penghormatan selesai. Rani sebaiknya ...
 
-**Kunci: B.** Susunan warna sudah benar; yang perlu diperbaiki adalah kebersihannya.
+- **A.** memotong barisan agar langsung sampai depan
+- **B.** berhenti di tempat aman, mengikuti penghormatan, lalu masuk sesuai arahan
+- **C.** berjalan di antara petugas sampai menemukan sahabatnya
+- **D.** menunggu di kelas tanpa memberi tahu guru setelah kegiatan
 
-## 48. Sedang
+**Kunci: B.** Rani menghormati berlangsungnya pengibaran dan mengikuti arahan guru tanpa melintasi jalur petugas.
 
-Sasa melihat teman hendak memakai bendera upacara untuk alas duduk. Ia sebaiknya ...
+## 49. Sedang — ID 66698
 
-A. menertawakan temannya
-B. mengingatkan dan mencari alas lain
-C. menariknya hingga sobek
-D. ikut duduk di atasnya
+Sekolah menampilkan Merah Putih pada kegiatan 17 Agustus. Di stan lain, peserta membuat pita merah putih sebagai hiasan. Mengapa keduanya mempunyai fungsi yang berbeda?
 
-**Kunci: B.** Alas lain memenuhi kebutuhan duduk sambil menjaga bendera.
+- **A.** pita adalah bendera resmi jika dipakai banyak anak
+- **B.** bendera hanya berfungsi sebagai pita besar
+- **C.** bendera merupakan identitas negara; pita adalah hiasan bertema kemerdekaan
+- **D.** keduanya tidak berhubungan dengan kemerdekaan
 
-## 49. Sedang
+**Kunci: C.** Benda hias dapat memakai warna kemerdekaan tanpa menjadi bendera negara. Fungsi dan bentuk keduanya berbeda.
 
-Guru meminta dua contoh menghargai bendera. Pasangan tindakan yang tepat ialah ...
+## 50. Sedang — ID 66700
 
-A. mencoret dan merobek
-B. menarik dan menyembunyikan
-C. menjaga kebersihan dan mengikuti upacara dengan tertib
-D. menginjak dan membasahi
+Pada tugas menggambar, Bagas menaruh bidang warna merah di sebelah kiri bidang putih. Ia bertanya apakah gambarnya sudah sesuai dengan contoh resmi. Ucapan mana paling membantu?
 
-**Kunci: C.** Merawat bendera serta bersikap tertib menunjukkan penghargaan.
+- **A.** “Ganti saja kedua warnanya.”
+- **B.** “Sudah tepat, tidak perlu melihat susunannya.”
+- **C.** “Warnanya sudah tepat. Coba pindahkan merah ke atas putih.”
+- **D.** “Aku akan mengerjakannya untukmu supaya cepat.”
 
-## 50. Sedang
+**Kunci: C.** Saran menyebut hal yang sudah benar dan memperjelas bagian yang perlu diperbaiki. Bagas tetap dapat mengerjakan tugasnya.
 
-Fadil ingin memperbaiki gambar temannya yang putih-merah. Ucapan yang membantu ialah ...
+## 51. Sedang — ID 66702
 
-A. “Tidak usah belajar lagi.”
-B. “Ganti semua menjadi hijau.”
-C. “Merahnya kita letakkan di atas, ya.”
-D. “Gambarmu jelek sekali.”
+Untuk contoh kecil bendera Indonesia sesuai perbandingan resmi, guru memakai petak sama besar: tiga petak ke samping dan dua petak ke bawah. Bagaimana mengisi warna petak?
 
-**Kunci: C.** Saran yang jelas dan sopan membantu memperbaiki susunan warna.
+- **A.** dua petak kiri merah dan empat lainnya putih
+- **B.** tiga petak baris atas merah, tiga petak baris bawah putih
+- **C.** semua petak atas putih dan bawah merah
+- **D.** dua petak baris atas merah, sisanya putih
 
-## 51. Sedang
+**Kunci: B.** Model 3 petak mendatar dan 2 petak tinggi mempunyai perbandingan 3:2. Dua baris sama besar, merah pada baris atas dan putih di baris bawah.
 
-Ada pita merah-putih dan bendera negara. Teman mengira setiap benda merah-putih pasti bendera. Mengapa perlu diperjelas?
+## 52. Sedang — ID 66704
 
-A. semua pita adalah bendera
-B. warna sama belum tentu berarti benda itu bendera
-C. bendera tidak memiliki susunan warna
-D. warna merah tidak ada pada bendera
+Dalam permainan tebak simbol, seorang anak menjawab bahwa Merah Putih hanya melambangkan sekolah tempatnya belajar. Teman menambahkan bahwa bendera yang sama juga dipasang di kantor dan rumah. Apa yang dapat dipelajari dari contoh itu?
 
-**Kunci: B.** Bendera memiliki bentuk dan susunan bidang tertentu, bukan sekadar dua warna.
+- **A.** setiap tempat pasti memiliki negara berbeda
+- **B.** bendera negara mewakili Indonesia, melampaui satu sekolah
+- **C.** bendera rumah selalu berbeda warnanya dari bendera kantor
+- **D.** bendera menjadi milik pribadi tempat yang memasangnya
 
-## 52. Sedang
+**Kunci: B.** Merah Putih adalah identitas negara, sehingga dapat digunakan di berbagai tempat sesuai ketentuan.
 
-Dua gambar menunjukkan merah di atas putih. Satu gambar menunjukkan biru di atas putih. Gambar yang sesuai bendera Indonesia berjumlah ...
+## 53. Sedang — ID 66706
 
-A. satu
-B. dua
-C. tiga
-D. tidak ada
+Guru menunjukkan dua gambar: pengibaran saat Proklamasi tahun 1945 dan pengibaran pada perayaan di sekolah tahun ini. Peristiwa apa yang dikenang oleh perayaan sekolah?
 
-**Kunci: B.** Dua gambar memiliki susunan warna yang benar.
+- **A.** kemerdekaan Indonesia pada 17 Agustus 1945
+- **B.** pembukaan sekolah pada tahun ini
+- **C.** pembuatan bendera kelas pertama
+- **D.** pergantian ketua kelas
 
-## 53. Sedang
+**Kunci: A.** Peringatan 17 Agustus mengenang Proklamasi Kemerdekaan. Pengibaran di sekolah tahun ini bukan peristiwa Proklamasi yang asli.
 
-Papan kelas akan dihias dengan gambar Merah Putih. Tempat yang baik dipilih agar gambar ...
+## 54. Sedang — ID 66708
 
-A. terpasang rapi dan mudah dilihat
-B. terkena tumpahan minuman
-C. tersembunyi di tempat sampah
-D. terinjak di pintu
+Pada buku latihan yang akan dipakai teman-teman terdapat gambar berjudul Bendera Indonesia, tetapi hanya memperlihatkan bidang merah. Bimo menduga ada kesalahan cetak. Bagaimana ia membantu teman tanpa merusak buku?
 
-**Kunci: A.** Pemasangan rapi menjaga gambar dan membantu orang melihatnya.
+- **A.** sobek halaman tersebut dari semua buku
+- **B.** tunjukkan halaman kepada guru dan minta penjelasan atau catatan perbaikan
+- **C.** warna seluruh halaman dengan merah tanpa izin
+- **D.** beritahu teman bahwa contoh satu warna itu pasti benar
 
-## 54. Sedang
+**Kunci: B.** Melapor kepada guru memungkinkan kesalahan diperjelas atau diperbaiki. Buku tetap dapat dipakai dan anak-anak memperoleh informasi yang tepat.
 
-Rino tidak tahu cara merawat bendera yang kusut. Apa keputusan yang tepat?
+## 55. Sedang — ID 66710
 
-A. menyetrika sendiri tanpa pendamping
-B. meminta arahan guru
-C. membuangnya diam-diam
-D. memotong kainnya
+Dina tidak memegang bendera dalam upacara karena tugas itu diberikan kepada petugas lain. Bagaimana Dina tetap menunjukkan penghargaan?
 
-**Kunci: B.** Anak meminta bantuan orang dewasa untuk pekerjaan yang belum dipahami.
+- **A.** meninggalkan barisan karena tidak membawa kain
+- **B.** mengikuti aba-aba penghormatan di barisannya
+- **C.** mengambil giliran petugas tanpa aba-aba
+- **D.** hanya menghormati bendera ketika menjadi petugas
 
-## 55. Sedang
+**Kunci: B.** Peserta yang tidak bertugas membawa bendera tetap berperan dengan mengikuti penghormatan dengan tertib.
 
-Dua teman berbeda bahasa daerah membuat Merah Putih bersama. Kegiatan itu menunjukkan ...
+## 56. Sedang — ID 66712
 
-A. hanya satu bahasa daerah boleh dipakai
-B. kerja sama sebagai bagian dari bangsa yang sama
-C. bendera hanya milik salah satu teman
-D. perbedaan membuat kerja sama mustahil
+Di buku sejarah, bendera yang dikibarkan pada Proklamasi Kemerdekaan diberi nama khusus. Apa nama bendera bersejarah itu?
 
-**Kunci: B.** Identitas bersama tidak menghapus keberagaman daerah.
+- **A.** Bendera Pusaka Sang Saka Merah Putih
+- **B.** Garuda Pancasila
+- **C.** Bendera Regu Proklamasi
+- **D.** Panji Kelas Merdeka
 
-## 56. Sedang
+**Kunci: A.** UU 24/2009 Pasal 5 menyebut bendera yang dikibarkan pada Proklamasi 17 Agustus 1945 dengan nama Bendera Pusaka Sang Saka Merah Putih.
 
-Bagian putih belum ditempel. Raka hendak menaruhnya di atas merah. Teman dapat membantu dengan ...
+## 57. Sedang — ID 66714
 
-A. menunjukkan letak putih di bawah merah
-B. membiarkan susunan salah tanpa penjelasan
-C. mengganti putih dengan hijau
-D. merebut lalu merobek kertas
+Nia memiliki kertas merah, putih, biru, dan kuning untuk pajangan kemerdekaan. Ia ingin membuat satu gambar bendera negara dan bunga dari kertas sisa. Rencana mana yang menjaga keduanya?
 
-**Kunci: A.** Petunjuk yang tepat membantu memperbaiki pekerjaan tanpa merusaknya.
+- **A.** biru putih untuk bendera, merah kuning untuk bunga
+- **B.** keempat warna sebagai bidang dalam bendera
+- **C.** merah-putih untuk gambar bendera, biru-kuning untuk bunga terpisah
+- **D.** semua bahan dipakai membuat bunga, tanpa gambar bendera
 
-## 57. Sedang
+**Kunci: C.** Merah dan putih digunakan untuk kedua bidang bendera. Kertas warna lain dapat dipakai dalam karya hias yang terpisah.
 
-Guru menjelaskan bahwa bendera melambangkan kebersamaan. Perilaku yang sejalan saat membuatnya ialah ...
+## 58. Sedang — ID 66716
 
-A. mengejek hasil kelompok lain
-B. melarang teman dari daerah lain
-C. mengajak anggota kelompok ikut bekerja
-D. mengambil semua tugas tanpa izin
+Ketika pengibaran belum dimulai, angin berembus kuat dan tali bendera terlepas dari posisi semula. Anak yang melihat bukan petugas. Tindakan apa yang dapat dilakukannya?
 
-**Kunci: C.** Mengajak anggota berpartisipasi menunjukkan kebersamaan.
+- **A.** langsung mencoba mengikat tali di tempat tinggi
+- **B.** mengumumkan kepada kelas bahwa upacara dibatalkan
+- **C.** beri tahu guru atau petugas sebelum kegiatan dimulai
+- **D.** memulai kegiatan lain tanpa melaporkan tali
 
-## 58. Sedang
+**Kunci: C.** Guru atau petugas dapat memeriksa tali dengan aman. Murid membantu dengan menyampaikan masalah tepat waktu.
 
-Kain bendera tersangkut di tempat yang tinggi. Apa bantuan yang aman dari murid kelas 1?
+## 59. Sedang — ID 66718
 
-A. memanjat tiang sendiri
-B. menarik tali sekerasnya
-C. melapor kepada guru
-D. melempar batu ke kain
+Raka melihat hiasan segitiga merah putih pada pesta kampung. Di sampingnya terdapat bendera kain resmi berbentuk persegi panjang. Apa yang benar tentang kedua benda itu?
 
-**Kunci: C.** Guru dapat menangani kain yang tersangkut dengan aman.
+- **A.** keduanya dapat bertema Merah Putih, tetapi bentuk dan kegunaannya berbeda
+- **B.** hiasan segitiga berarti bentuk resmi bendera negara berubah
+- **C.** bendera kain harus diubah menjadi segitiga
+- **D.** setiap hiasan segitiga adalah bendera kain resmi
 
-## 59. Sedang
+**Kunci: A.** Hiasan dapat menggunakan tema warna bendera. Bendera kain resmi mempunyai bentuk dan proporsi tertentu.
 
-Sebuah kartu berisi merah di atas dan putih di bawah. Latar di luar gambar berwarna hijau. Warna benderanya tetap ...
+## 60. Sedang — ID 66720
 
-A. merah dan putih
-B. merah dan hijau
-C. putih dan hijau
-D. hijau saja
+Sekolah selesai mengadakan upacara sore. Mira berada di halaman ketika bendera mulai diturunkan. Ia sudah ingin menuju kelas, tetapi jalan aman masih tersedia setelah kegiatan selesai. Kapan ia sebaiknya melanjutkan berjalan?
 
-**Kunci: A.** Latar di luar gambar bukan bagian dari bidang bendera.
+- **A.** tepat ketika bendera mulai turun
+- **B.** saat petugas memegang tali, sebelum selesai
+- **C.** sebelum diberi kesempatan mengikuti penghormatan
+- **D.** setelah penurunan dan penghormatan selesai
 
-## 60. Sedang
+**Kunci: D.** Penghormatan kepada Merah Putih juga dilakukan ketika bendera diturunkan. Mira dapat berjalan setelahnya.
 
-Kelompok A selesai lebih dulu lalu mengejek kelompok B yang masih belajar menyusun bendera. Apa yang lebih baik?
+## 61. Sulit — ID 8928
 
-A. menyembunyikan hasil sendiri
-B. mengambil nilainya
-C. merusak gambar kelompok B
-D. memberi bantuan bila kelompok B bersedia
+Empat bendera kain diperiksa sebelum dipakai. Semua berukuran tepat. A: utuh, putih di atas. B: merah di atas, bidang seimbang, tetapi robek. C: utuh, merah di atas, kedua bidang sama besar. D: utuh, merah di atas, bidang putih lebih kecil. Mana yang memenuhi semua syarat?
 
-**Kunci: D.** Bantuan yang disepakati mendukung kebersamaan dan menghargai teman.
+- **A.** A
+- **B.** B
+- **C.** D
+- **D.** C
 
-## 61. Sulit
+**Kunci: D.** C benar urutan dan kesamaan ukuran kedua bidang serta dalam kondisi utuh. A terbalik, B rusak, dan D bidangnya tidak seimbang.
 
-Lala punya kain merah, putih, dan biru. Ia ingin membuat bendera Indonesia. Bagaimana memakai ketiga kain itu?
+## 62. Sulit — ID 8930
 
-A. Masukkan biru sebagai garis ketiga bendera
-B. Gunakan putih di atas merah lalu sebut Merah Putih
-C. Pakai biru dan putih saja
-D. Gunakan merah di atas putih untuk bendera; simpan biru sebagai hiasan lain
+Panitia mempunyai tiga tiang kosong di depan tiga ruang. Tiap tiang perlu satu bendera kain yang layak. Mereka memiliki empat bendera: dua benar dan utuh, satu benar tetapi robek, satu utuh tetapi warnanya luntur. Bendera yang rusak atau luntur tidak dapat diperbaiki untuk acara ini. Berapa bendera layak tambahan yang harus disiapkan sebelum ketiga tiang dapat digunakan?
 
-**Kunci: D.** Untuk bendera Indonesia, gunakan merah di atas putih. Kain biru bisa disimpan untuk hiasan lain.
+- **A.** satu bendera layak
+- **B.** dua bendera layak
+- **C.** tidak perlu tambahan
+- **D.** tiga bendera layak
 
-## 62. Sulit
+**Kunci: A.** Hanya dua dari empat bendera yang dapat digunakan. Masih kurang satu bendera yang benar warnanya dan layak untuk memenuhi kebutuhan tiga tiang.
 
-Sebelum upacara, dua bendera ditemukan: satu bersih tetapi urutannya putih-merah, satu lagi merah-putih tetapi jatuh di lantai. Apa yang sebaiknya dilakukan?
+## 63. Sulit — ID 8932
 
-A. Minta guru menyiapkan bendera merah-putih yang bersih dan dipasang baik
-B. Pakai yang urutannya salah karena bersih
-C. Pakai yang jatuh tanpa memeriksa kondisinya
-D. Pilih salah satu dengan undian
+Di meja pameran tertulis: A. Sang Merah Putih — lambang negara; B. Garuda Pancasila — bendera negara; C. Indonesia Raya — lagu kebangsaan. Bagaimana memperbaiki label tanpa mengubah nama ketiganya?
 
-**Kunci: A.** Bendera harus benar warna dan susunannya serta dalam keadaan layak; guru dapat membantu.
+- **A.** tukar jenis identitas B dan C; A tetap
+- **B.** tukar jenis identitas pada A dan B; C tetap
+- **C.** tukar jenis identitas A dan C; B tetap
+- **D.** ubah ketiganya menjadi bendera negara
 
-## 63. Sulit
+**Kunci: B.** Merah Putih adalah bendera, Garuda Pancasila adalah lambang, dan Indonesia Raya adalah lagu kebangsaan. Hanya keterangan A dan B yang tertukar.
 
-Pada poster kelas, bendera Indonesia terlihat merah di atas putih. Di sampingnya ada bendera kelompok berwarna biru. Apa yang membuat susunan pertama dapat dikenali sebagai Merah Putih?
+## 64. Sulit — ID 8934
 
-A. Dibuat oleh ketua kelas
-B. Susunan dua warna merah lalu putih
-C. Letaknya paling besar
-D. Ada warna biru di dekatnya
+Panitia mempunyai dua bendera yang sama warna dan bentuknya. A pernah dikibarkan di sekolah tahun lalu, B baru dibeli. Seorang anak menyebut A sebagai Bendera Pusaka Sang Saka Merah Putih. Informasi apa yang diperlukan untuk mendukung sebutan khusus tersebut?
 
-**Kunci: B.** Yang menentukan adalah warna dan urutan Merah Putih, bukan siapa yang menggambar.
+- **A.** bukti bahwa A lebih lama dipakai daripada B
+- **B.** informasi bahwa kedua bendera berwarna sama
+- **C.** bukti bahwa A adalah bendera bersejarah yang dikibarkan pada Proklamasi 17 Agustus 1945
+- **D.** keterangan bahwa A dapat disimpan dalam lemari
 
-## 64. Sulit
+**Kunci: C.** Nama Bendera Pusaka Sang Saka Merah Putih merujuk pada bendera bersejarah tertentu, bukan setiap bendera lama. Umur relatif dan warna tidak cukup sebagai bukti.
 
-Angin membuat bendera di halaman tersangkut pada pagar. Niko ingin menolong, tetapi ia tidak dapat menjangkaunya dengan aman. Apa keputusan terbaik?
+## 65. Sulit — ID 8936
 
-A. Menarik kain dengan benda tajam
-B. Membiarkannya sampai robek
-C. Memanggil guru atau orang dewasa untuk membantu melepasnya
-D. Memanjat pagar sendirian
+Papan pajangan mempunyai dua tempat kosong. Tempat atas sudah disiapkan untuk gambar bendera, dan tempat bawah untuk daftar peserta. Ani hanya bisa menjangkau tempat bawah. Guru sedang menata tempat atas dan siap membantu. Ani ingin ikut memasang bagian yang dapat ia jangkau. Apa cara menyelesaikan pekerjaan tanpa menukar tempat pajangan?
 
-**Kunci: C.** Niko tidak perlu memanjat pagar. Ia dapat meminta bantuan guru agar bendera dilepas dengan aman.
+- **A.** Ani menukar kedua pajangan agar dapat memasang gambar sendiri
+- **B.** Ani membiarkan daftar kosong dan menunggu semua pekerjaan dikerjakan guru
+- **C.** Ani menyatukan gambar bendera dan daftar pada tempat bawah
+- **D.** Ani memasang daftar di bawah dan menyerahkan gambar bendera kepada guru untuk dipasang di atas
 
-## 65. Sulit
+**Kunci: D.** Pembagian pekerjaan mengikuti tempat yang sudah disepakati, menghindari pemanjatan berbahaya, dan membuat Ani tetap berpartisipasi.
 
-Upacara akan segera dimulai. Panitia perlu memasang Merah Putih, membersihkan kelas, dan menghias meja. Apa yang sebaiknya dilakukan lebih dahulu?
+## 66. Sulit — ID 8938
 
-A. Menghias meja dahulu dan meletakkan bendera di lantai
-B. Membiarkan teman memasangnya sendirian di tempat tinggi
-C. Mengganti warna bendera agar cocok dengan hiasan
-D. Memasang bendera dengan benar dan aman bersama guru, lalu melanjutkan tugas lain
+Tiga teman memberikan alasan tentang Merah Putih. Jati berkata, “Merah di atas saja sudah cukup.” Nia berkata, “Bidang sama besar saja sudah cukup.” Rudi berkata, “Untuk bentuk resmi, urutan warna, bentuk, dan ukuran keduanya perlu tepat.” Siapa memberikan alasan paling lengkap?
 
-**Kunci: D.** Karena upacara segera dimulai, bendera dipasang dengan benar dan aman bersama guru. Tugas lain dapat dilanjutkan sesudahnya.
+- **A.** Rudi
+- **B.** Jati
+- **C.** Nia
+- **D.** Jati dan Nia, karena masing-masing hanya perlu satu ciri
 
-## 66. Sulit
+**Kunci: A.** Rudi mempertimbangkan beberapa ciri sekaligus. Urutan warna atau kesamaan bidang saja belum menentukan bentuk resmi secara lengkap.
 
-Dua contoh kain menunjukkan susunan warna berbeda. Kain A merah di atas putih; kain B putih di atas merah. Susunan mana yang cocok dengan bendera Indonesia?
+## 67. Sulit — ID 8940
 
-A. Kain A
-B. Kain B
-C. Keduanya sama tepat
-D. Tidak satu pun karena harus ada warna biru
+Dalam pementasan kemerdekaan, empat anak ingin membawa papan Merah Putih tetapi papan aman dibawa oleh dua anak. Dua anak lain juga ingin berperan. Apa kesepakatan yang memberi semua kesempatan tanpa membahayakan papan?
 
-**Kunci: A.** Merah berada di atas putih pada bendera Indonesia.
+- **A.** empat anak memegang papan sekaligus pada jalur sempit
+- **B.** dua anak membawa papan; dua yang lain menyiapkan tempat dan berganti pada giliran berikutnya
+- **C.** dua anak terpilih selalu membawa papan, sisanya tanpa peran
+- **D.** papan dibagi menjadi empat bagian agar masing-masing memegang satu
 
-## 67. Sulit
+**Kunci: B.** Kesepakatan mempertahankan jumlah pembawa yang aman, memberi peran bagi semua, dan memungkinkan giliran tanpa merusak papan.
 
-Qori ingin membuat miniatur bendera, tetapi hanya menemukan kertas putih dan merah. Ia juga ingin menambahkan nama kelompok. Bagaimana menjaga bendera tetap dikenali?
+## 68. Sulit — ID 8942
 
-A. Tambahkan warna lain sebagai bidang ketiga
-B. Buat bidang merah di atas putih; tulis nama kelompok di kartu terpisah
-C. Tulis nama besar di atas bidang merah dan putih sampai tertutup
-D. Balik urutan warna agar nama muat
+Buku kelas menunjukkan foto Merah Putih di rumah pada 17 Agustus dan di sekolah saat upacara. Teman berkata bendera rumah adalah milik negara yang berbeda karena tidak berada di tiang sekolah. Apa bukti dari foto yang perlu diperhatikan terlebih dahulu?
 
-**Kunci: B.** Bidang merah-putih perlu tetap jelas; identitas kelompok dapat ditaruh pada kartu lain.
+- **A.** jumlah murid di sekolah saja
+- **B.** ukuran halaman rumah saja
+- **C.** nama negara pada keterangan foto dan ciri benderanya, bukan hanya lokasi tiang
+- **D.** warna dinding rumah dan sekolah
 
-## 68. Sulit
+**Kunci: C.** Letak pengibaran tidak menentukan negara yang diwakili bendera. Nama dan ciri bendera menjadi dasar yang lebih tepat daripada lokasi tiang.
 
-Bendera di ruang kelas mulai berdebu. Raka ingin membersihkannya tanpa merusak kain. Apa langkah paling baik?
+## 69. Sulit — ID 8944
 
-A. Mencoret bagian yang kotor
-B. Memotong bagian berdebu
-C. Meminta izin dan bantuan guru untuk membersihkannya dengan lembut
-D. Menggosoknya keras di lantai
+Dua potongan kertas sama besar pada kartu Merah Putih belum direkatkan, tetapi putih di atas. Bagian bawah kartu terbaca judul yang benar. Jika kartu diputar terbalik, judul pun terbalik. Apa tindakan yang memperbaiki dua hal sekaligus?
 
-**Kunci: C.** Bersihkan bendera secara hati-hati dan minta arahan guru.
+- **A.** putar seluruh kartu dan biarkan judul terbalik
+- **B.** ubah judul menjadi nama negara lain lalu biarkan urutan warna
+- **C.** tutup judul dan biarkan bidang putih di atas
+- **D.** atur ulang letak bidang warna tanpa membalik judul
 
-## 69. Sulit
+**Kunci: D.** Yang perlu dibetulkan adalah susunan bidang; judul yang sudah benar tetap dipertahankan.
 
-Saat latihan, bendera sudah terpasang dengan benar tetapi talinya hampir lepas. Upacara akan dimulai sebentar lagi. Apa yang paling aman?
+## 70. Sulit — ID 8946
 
-A. Menaiki tiang sendiri
-B. Menarik tali sekuat mungkin dari bawah
-C. Mengabaikannya karena warnanya sudah benar
-D. Memberi tahu guru agar tali diperiksa sebelum kegiatan
+Guru meminta Nia memeriksa gambar bendera di meja sebelum pelajaran dan membantu menyiapkan papan tinggi setelah pelajaran. Ia melihat satu gambar terbalik; guru belum sempat memasang papan tinggi. Langkah yang sesuai urutan dan aman adalah ...
 
-**Kunci: D.** Kondisi pemasangan juga harus aman; guru dapat memeriksa tali.
+- **A.** betulkan gambar di meja sekarang, lalu laporkan kebutuhan pemasangan papan kepada guru sesudah pelajaran
+- **B.** tinggalkan gambar terbalik dan segera mencari cara memanjat papan
+- **C.** menunggu hingga pelajaran usai untuk memeriksa keduanya tanpa memberi tahu guru
+- **D.** memasang papan dahulu sendiri, lalu memperbaiki gambar jika ada waktu
 
-## 70. Sulit
+**Kunci: A.** Perbaikan gambar dapat dilakukan sesuai waktu tugas. Pemasangan di tempat tinggi dilakukan dengan bantuan guru setelah pelajaran.
 
-Tiga kelompok menggambar bendera Indonesia. Satu memakai urutan merah-putih, satu putih-merah, dan satu merah-biru. Bagaimana memberi umpan balik yang membantu?
+## 71. Sulit — ID 8948
 
-A. Jelaskan bahwa hanya susunan merah di atas putih yang sesuai, lalu ajak memperbaiki gambar lain
-B. Mengejek gambar yang keliru
-C. Membiarkan semua gambar disebut benar
-D. Mencoret gambar teman tanpa izin
+Beni menerima dua pesan dari teman: “Bendera pertama adalah Merah Putih, karena merah berada di atas putih.” Pesan kedua menunjukkan dua bendera dengan urutan warna serupa, tetapi hanya salah satunya diberi label Indonesia dan memiliki ukuran sesuai contoh resmi. Mengapa pesan kedua lebih membantu mengenali bendera Indonesia?
 
-**Kunci: A.** Koreksi yang santun membantu teman memahami ciri bendera dengan tepat.
+- **A.** pesan kedua memiliki dua gambar sehingga pasti benar dalam semua hal
+- **B.** pesan kedua memberikan ciri tambahan dan keterangan negara, bukan warna saja
+- **C.** pesan pertama salah karena bendera Indonesia tidak berwarna merah-putih
+- **D.** pesan pertama lebih tepat karena hanya menyebut satu bendera
 
-## 71. Sulit
+**Kunci: B.** Urutan warna merupakan ciri yang berguna, tetapi dapat ditemukan pada bendera lain. Keterangan dan kesesuaian ukuran menambah bukti untuk mengenali bendera Indonesia.
 
-Dewi membawa bendera kecil saat piknik. Setelah bermain, kainnya tertinggal dekat tempat sampah. Apa tindakan terbaik?
+## 72. Sulit — ID 8950
 
-A. Memakainya untuk mengelap meja
-B. Mengambilnya lalu menyimpannya dengan baik
-C. Menutupinya dengan sampah
-D. Membiarkannya diinjak orang
+Kelas membuat pajangan kemerdekaan. Satu anak menggambar bendera, satu menulis ucapan, dan satu lagi membuat motif daerah di sekeliling poster. Saran mana mempertahankan identitas negara dan menghargai semua karya?
 
-**Kunci: B.** Dewi mengambil bendera yang tertinggal, lalu menyimpannya dengan baik agar tidak kotor atau rusak.
+- **A.** hapus semua motif daerah agar setiap karya sama
+- **B.** ubah warna salah satu bidang menjadi motif daerah
+- **C.** letakkan gambar Merah Putih utuh di tengah, ucapan dan motif di luar bidangnya
+- **D.** letakkan ucapan dan motif tepat menutupi kedua warna bendera
 
-## 72. Sulit
+**Kunci: C.** Anak-anak dapat menampilkan karya yang beragam di sekitar bendera. Ciri Merah Putih tetap jelas sebagai identitas bersama.
 
-Dalam gambar tugas kelas, bendera Merah Putih dipakai sebagai alas meja permainan. Apa yang perlu diingatkan?
+## 73. Sulit — ID 8952
 
-A. Warna bendera hanya hiasan tanpa arti
-B. Semua benda merah-putih pasti bendera
-C. Bendera negara perlu digunakan dengan hormat
-D. Bendera boleh dijadikan benda apa saja
+Empat catatan diberikan kepada petugas: 1. bidang merah di atas; 2. dua bidang sama besar; 3. warna kain masih jelas dan kain utuh; 4. pilihan warna favorit ketua kelas adalah biru. Catatan mana dipakai untuk menentukan kelayakan bendera kain yang akan dikibarkan?
 
-**Kunci: C.** Merah Putih adalah bendera negara. Bendera perlu diperlakukan dengan hormat, bukan dijadikan alas permainan.
+- **A.** 1 dan 4
+- **B.** 2, 3, dan 4
+- **C.** 3 dan 4
+- **D.** 1, 2, dan 3
 
-## 73. Sulit
+**Kunci: D.** Catatan 1 dan 2 memeriksa bentuk dan susunan penting, catatan 3 memeriksa kondisi. Kesukaan pribadi ketua kelas tidak menentukan ciri bendera negara.
 
-Guru meminta anak memastikan bendera siap sebelum upacara. Manakah urutan kerja yang paling masuk akal?
+## 74. Sulit — ID 8954
 
-A. Berlari memanjat tiang, memasang terbalik, lalu bermain
-B. Meletakkan bendera di tanah, kemudian mencari tali
-C. Menghias bendera dahulu hingga warnanya berubah
-D. Periksa kain, minta bantuan memasang dengan urutan benar, lalu berdiri tertib
+Dua buku memberikan gambar mirip. Buku A berjudul “Bendera Indonesia” dengan merah di atas putih. Buku B berjudul “Hiasan kelompok” dengan warna yang sama dan gambar bintang tambahan. Untuk menjelaskan ciri bendera resmi kepada murid lain, bagaimana menggunakannya?
 
-**Kunci: D.** Urutan aman dimulai dari memeriksa, meminta bantuan, dan memasang dengan benar.
+- **A.** gunakan A sebagai contoh urutan warna, B sebagai pembanding hiasan kelompok
+- **B.** gunakan B sebagai dasar menambah gambar bintang pada kain resmi
+- **C.** katakan A dan B pasti sama jenis karena warnanya sama
+- **D.** abaikan judul keduanya dan pilih menurut warna yang disukai
 
-## 74. Sulit
+**Kunci: A.** Nama dan tujuan ilustrasi membantu membedakan contoh bendera dari hiasan. Gambar tambahan pada hiasan tidak dijadikan ciri bendera kain resmi.
 
-Damar dan Jati berbeda pendapat tentang apakah warna merah perlu di atas. Bagaimana mereka dapat memastikan jawabannya?
+## 75. Sulit — ID 8956
 
-A. Melihat contoh bendera Indonesia atau bertanya kepada guru
-B. Memilih pendapat yang paling keras
-C. Mengubah warna sesuka hati
-D. Menyobek kertas lalu berhenti
+Bendera cadangan tersedia di lemari guru. Bendera yang hendak dipakai memiliki warna benar, tetapi terlihat sobek kecil. Guru belum mengetahui sobekan tersebut dan upacara akan segera dimulai. Apa yang paling bermanfaat disampaikan?
 
-**Kunci: A.** Contoh resmi atau penjelasan guru membantu memastikan susunan yang benar.
+- **A.** hanya warna benderanya benar, tanpa menyebut sobekan
+- **B.** letak sobekan serta adanya cadangan, agar guru bisa memilih bendera layak sebelum dipakai
+- **C.** beri tahu setelah upacara selesai agar tidak mengubah rencana
+- **D.** minta kain sobek dipakai dahulu, lalu cadangan setelahnya
 
-## 75. Sulit
+**Kunci: B.** Laporan yang lengkap memberi guru kesempatan memeriksa kondisi dan menyiapkan cadangan sebelum pengibaran.
 
-Bendera kelas terkena cipratan cat saat kegiatan seni. Cat menutupi sedikit bidang putih. Apa yang sebaiknya dilakukan?
+## 76. Sulit — ID 8958
 
-A. Mengibarkannya tanpa memberi tahu siapa pun
-B. Beri tahu guru dan minta bendera dibersihkan atau diganti dengan layak
-C. Menambahkan banyak cat agar sama rata
-D. Menyembunyikan noda dengan coretan
+Kelas akan mengikuti pengibaran pagi dan penurunan bendera sore. Seorang anak hanya ingin mengikuti penghormatan pagi karena mengira penurunan bukan bagian dari kegiatan penghormatan. Apa penjelasan yang tepat?
 
-**Kunci: B.** Guru dapat menentukan cara aman merawat atau mengganti bendera yang kotor.
+- **A.** penghormatan hanya diperlukan saat bendera mulai naik
+- **B.** penghormatan sore hanya untuk anak yang membawa bendera
+- **C.** penghormatan dilakukan saat bendera dinaikkan maupun diturunkan, sampai kegiatan tiap tahap selesai
+- **D.** penurunan berarti bendera tidak lagi perlu dihargai
 
-## 76. Sulit
+**Kunci: C.** UU 24/2009 Pasal 15 mengatur sikap hormat selama penaikan dan penurunan bendera. Kedua tahap patut dihargai.
 
-Satu tim ingin memasang bendera di tempat tinggi; tim lain belum menemukan tangga yang aman. Apa yang patut mereka lakukan?
+## 77. Sulit — ID 8960
 
-A. Melempar bendera ke atas
-B. Menggantungnya pada kabel listrik
-C. Menunggu bantuan orang dewasa dan tidak memanjat sendiri
-D. Menyusun kursi bertumpuk untuk memanjat
+Guru ingin model kertas yang mengikuti perbandingan bendera resmi: panjang 6 satuan, tinggi 4 satuan, dengan dua bidang sama besar. Tiap pilihan memakai kertas selebar 6 satuan. Susunan tinggi bidang manakah tepat?
 
-**Kunci: C.** Keselamatan lebih penting; pemasangan di tempat tinggi perlu bantuan orang dewasa.
+- **A.** merah 1 satuan di atas, putih 3 satuan di bawah
+- **B.** putih 2 satuan di atas, merah 2 satuan di bawah
+- **C.** merah 3 satuan di atas, putih 1 satuan di bawah
+- **D.** merah 2 satuan di atas, putih 2 satuan di bawah
 
-## 77. Sulit
+**Kunci: D.** Dua bagian masing-masing setinggi 2 dari total 4 satuan, dengan panjang yang sama. Susunan warna resmi merah di atas putih.
 
-Reno membuat sampul tugas tentang Indonesia. Susunan warna bendera mana yang perlu ia gambar?
+## 78. Sulit — ID 8962
 
-A. Putih di atas merah dengan tiga garis biru
-B. Kuning penuh dengan nama kelas
-C. Biru penuh dengan gambar bola
-D. Merah di atas, putih di bawah
+Dalam sebuah foto dari kejauhan, bagian atas bendera tertutup daun. Bagian bawah terlihat putih. Raka berkata pasti bendera Indonesia. Temannya ingin memastikan identitasnya. Apa yang sebaiknya dicari?
 
-**Kunci: D.** Bendera Indonesia memiliki dua bidang warna: merah di atas dan putih di bawah.
+- **A.** bagian atas, bentuk lengkap, serta keterangan tempat atau negara pada foto
+- **B.** hanya warna putih yang sudah terlihat
+- **C.** warna pakaian orang yang melihat foto
+- **D.** jumlah daun yang menutup bendera
 
-## 78. Sulit
+**Kunci: A.** Satu warna yang tampak belum membuktikan identitas bendera. Pemeriksaan ciri lain dan konteks foto membuat kesimpulan lebih kuat.
 
-Seorang teman mengira bendera kelompok merah-putih dengan lambang bola adalah bendera negara. Apa cara menjelaskan yang paling baik?
+## 79. Sulit — ID 8964
 
-A. Tunjukkan ciri merah di atas putih dan jelaskan bahwa bola menandai bendera kelompok
-B. Katakan ia tidak boleh bertanya
-C. Robek bendera kelompok itu
-D. Sebut semua bendera merah-putih pasti bendera negara
+Sebelum upacara, Sinta memakai penyangga kaki sehingga tidak dapat berdiri lama. Ia ingin tetap mengikuti penghormatan dan sudah memberi tahu guru. Apa sikap teman yang paling mendukung?
 
-**Kunci: A.** Warna merah-putih penting, tetapi gambar dan konteks membantu membedakan karya kelompok.
+- **A.** minta Sinta meninggalkan halaman karena caranya berbeda
+- **B.** beri ruang aman sesuai arahan guru dan biarkan Sinta ikut menghormati dengan cara yang mampu ia lakukan
+- **C.** minta ia berdiri tanpa memperhatikan kondisi kaki
+- **D.** pindahkan alat bantunya supaya barisan terlihat sama
 
-## 79. Sulit
+**Kunci: B.** Penghormatan tidak menuntut anak mengabaikan kebutuhan kesehatannya. Dukungan dan arahan guru memungkinkan semua murid berpartisipasi secara aman.
 
-Bendera Merah Putih harus dipindahkan karena halaman sekolah akan dibersihkan. Siapa yang paling tepat membantu dan bagaimana?
+## 80. Sulit — ID 8966
 
-A. Murid melipatnya sambil bercanda
-B. Murid memberi tahu guru, lalu memindahkannya bersama dengan hati-hati
-C. Murid menariknya sendiri melewati tanah
-D. Murid menyimpannya di bawah tumpukan sepatu
+Pameran memuat tiga tugas: mengulas bendera negara, mengenali lambang negara, dan mengenali lagu kebangsaan. Ina memegang gambar Merah Putih, kartu Garuda Pancasila, dan kartu judul Indonesia Raya. Mana urutan penyerahan yang sesuai ketiga tugas?
 
-**Kunci: B.** Bekerja dengan guru menjaga bendera tetap baik dan kegiatan tetap aman.
+- **A.** kartu Indonesia Raya, gambar Merah Putih, kartu Garuda
+- **B.** kartu Garuda, kartu Indonesia Raya, gambar Merah Putih
+- **C.** gambar Merah Putih, kartu Garuda, kartu Indonesia Raya
+- **D.** gambar Merah Putih, kartu Indonesia Raya, kartu Garuda
 
-## 80. Sulit
+**Kunci: C.** Tugas pertama mengenal bendera, kedua lambang, dan ketiga lagu. Ketiga benda diserahkan mengikuti jenis identitasnya.
 
-Di kelas terdapat satu bendera dengan warna benar tetapi kainnya sobek, serta kain baru yang belum disusun. Apa pilihan terbaik untuk pajangan?
+## 81. Sulit — ID 66722
 
-A. Ganti putih dengan warna lain
-B. Jadikan kain baru sebagai alas meja
-C. Minta guru membantu memasang kain baru dengan susunan merah-putih yang tepat
-D. Pajang kain sobek tanpa memberi tahu guru
+Rafi menangani pajangan bendera dan buku karya teman. Hujan mulai membasahi tempat pajangan di dekat jendela, sedangkan buku masih aman di rak. Guru berada di kelas. Apa rencana yang menjaga keduanya tanpa meninggalkan tugas?
 
-**Kunci: C.** Pajangan harus benar dan layak; guru dapat membantu menyiapkannya.
+- **A.** pindahkan buku ke dekat jendela terlebih dahulu agar tempat rak kosong
+- **B.** beri tahu guru tentang pajangan yang perlu dipindah, amankan benda yang dapat dijangkau, lalu cek buku tetap kering
+- **C.** menunggu hujan berhenti meskipun pajangan terus terkena air
+- **D.** menutup pajangan dengan buku agar buku menjadi pelindung
 
-## 81. Sulit
+**Kunci: B.** Benda yang terancam air perlu ditangani segera dengan bantuan guru. Buku yang sudah aman tidak perlu dipindahkan ke tempat basah.
 
-Kelas hanya punya satu lem. Gambar Rina sudah tersusun merah di atas putih, gambar Dika masih terbalik. Mereka ingin keduanya benar tanpa berebut. Rencana terbaik ialah ...
+## 82. Sulit — ID 66724
 
-A. Dika merobek gambar Rina
-B. Dika memperbaiki susunan sambil menunggu lem, lalu bergiliran menempel
-C. menempel keduanya tanpa mengecek warna
-D. Rina menyembunyikan lem sampai pulang
+Di poster pelajaran tertulis bahwa bendera resmi mempunyai dua bidang mendatar, ukuran bidang sama, merah di atas. Tiga contoh tersedia: A merah di atas putih, bidang sama besar; B merah di atas putih, bidang merah lebih kecil; C bidang merah di kiri putih, keduanya sama besar. Mana contoh yang memenuhi ketiga catatan?
 
-**Kunci: B.** Urutan itu memperbaiki kesalahan sekaligus menjaga giliran memakai alat.
+- **A.** A dan B
+- **B.** A dan C
+- **C.** A saja
+- **D.** B dan C
 
-## 82. Sulit
+**Kunci: C.** Hanya A memenuhi susunan mendatar, kesamaan ukuran bidang, dan merah di atas. B dan C masing-masing melanggar salah satu ciri.
 
-Tiga kartu diberi nama A, B, C. A merah-putih, B putih-merah, C merah-biru, semuanya dibaca dari atas. Kartu mana tidak perlu diganti warna maupun urutannya?
+## 83. Sulit — ID 66726
 
-A. C
-B. B dan C
-C. A
-D. B
+Tim membuat gambar bendera. Tugasnya adalah memastikan warna tidak terbalik sekaligus menjaga setiap anak ikut mengerjakan. Dita mengusulkan sendiri untuk mengubah gambar yang salah; dua temannya ingin membantu. Bagaimana membagi tugas?
 
-**Kunci: C.** Hanya A sudah memiliki warna dan susunan Merah Putih yang benar.
+- **A.** Dita memperbaiki seluruh gambar sendiri karena sudah tahu, teman hanya menonton
+- **B.** semua menempel secara bersamaan tanpa memeriksa urutan
+- **C.** kelompok membiarkan gambar terbalik supaya tidak ada yang perlu memperbaiki
+- **D.** Dita menjelaskan susunan warna, teman ikut mengatur dan memeriksa sebelum ditempel
 
-## 83. Sulit
+**Kunci: D.** Rencana memungkinkan semua anak ikut bekerja sekaligus memastikan urutan warna tepat sebelum hasil diselesaikan.
 
-Kertas merah satu lembar dan putih dua lembar tersedia. Kelompok ingin membuat satu gambar bendera dua bidang tanpa menambah warna. Apa rencana yang masuk akal?
+## 84. Sulit — ID 66728
 
-A. membuang merah lalu memakai semua putih
-B. memakai dua putih tanpa merah
-C. memakai merah saja agar cepat
-D. memakai satu merah dan satu putih, menyimpan sisa putih
+Sebelum upacara, guru mempunyai lima menit untuk memeriksa bendera dan menata hiasan meja; pengibaran dijadwalkan saat waktu itu habis, sedangkan meja baru dipakai setelah upacara. Satu murid melihat bendera belum diperiksa. Apa usul yang sesuai jadwal?
 
-**Kunci: D.** Satu merah dan satu putih memenuhi kebutuhan; sisa bahan dapat disimpan.
+- **A.** hias meja dahulu karena lebih mudah, lalu periksa setelah upacara
+- **B.** minta pemeriksaan bendera diprioritaskan, hiasan meja dapat menyusul
+- **C.** gunakan bendera tanpa pemeriksaan agar keduanya selesai
+- **D.** unda melaporkan bendera sampai meja selesai
 
-## 84. Sulit
+**Kunci: B.** Bendera diperlukan lebih dahulu dan harus layak. Prioritas ini didasarkan pada jadwal yang jelas, bukan anggapan bahwa hiasan selalu tidak penting.
 
-Bendera pajangan jatuh dekat meja. Lantai kering, tetapi lemari tempat menyimpan terlalu tinggi untuk Rani. Apa urutan bantuan yang aman?
+## 85. Sulit — ID 66730
 
-A. menarik lemari agar lebih rendah
-B. mengambil kain dengan hati-hati lalu meminta guru menyimpannya
-C. memanjat kursi sambil membawa kain
-D. meninggalkan kain di jalan masuk
+Saat melihat kartu bendera jatuh, Lia segera mengambilnya. Rino berkata, “Pasti ada yang sengaja menjatuhkan.” Apa tanggapan yang bertanggung jawab terhadap kartu dan dugaan Rino?
 
-**Kunci: B.** Rani dapat mengambil kain di tempat aman, lalu meminta bantuan untuk tempat tinggi.
+- **A.** “Kita amankan kartunya. Kita belum tahu mengapa kartu jatuh.”
+- **B.** “Benar, siapa pun yang dekat kartu pasti pelakunya.”
+- **C.** “Kita tidak usah mengambilnya sebelum menemukan pelaku.”
+- **D.** “Karena kartunya jatuh, kartu itu tidak boleh digunakan lagi.”
 
-## 85. Sulit
+**Kunci: A.** Menjaga kartu dapat dilakukan tanpa menuduh orang. Jatuhnya kartu tidak membuktikan seseorang sengaja menjatuhkan atau merusaknya.
 
-Mita ingin mengoreksi dua kesalahan: putih berada di atas dan kertasnya terlipat menutupi merah. Tindakan yang memperbaiki keduanya ialah ...
+## 86. Sulit — ID 66732
 
-A. membuka lipatan lalu menyusun merah di atas putih
-B. membiarkan lipatan lalu mengganti nama gambar
-C. hanya menambah hiasan hijau
-D. menempel bagian putih di atas lipatan
+Sebuah kelompok punya gambar bendera untuk dipajang, pita merah-putih sebagai hiasan, bendera kain untuk upacara, serta kain lebar khusus alas meja. Mereka mencatat: gambar untuk papan, pita untuk hiasan, bendera kain acara untuk alas meja. Apa perbaikan yang tepat?
 
-**Kunci: A.** Kedua masalah adalah lipatan dan susunan; keduanya harus diperbaiki.
+- **A.** pakai kain alas meja yang sudah tersedia, simpan bendera acara untuk kegunaannya
+- **B.** pajang kain alas meja dan gunakan gambar sebagai alas
+- **C.** ganti pita dengan potongan bendera kain
+- **D.** hapus semua hiasan dan gunakan bendera kain untuk setiap keperluan
 
-## 86. Sulit
+**Kunci: A.** Ada kain khusus untuk alas meja. Bendera acara tidak perlu dikorbankan untuk fungsi itu; gambar dan pita tetap sesuai tugas masing-masing.
 
-Empat anak bergantian menempel bidang warna. Dua anak sudah menempel merah di bagian atas. Apa yang harus dicek sebelum dua bidang putih dipasang?
+## 87. Sulit — ID 66734
 
-A. putih ditempel di bawah merah pada masing-masing gambar
-B. dua gambar digabung menjadi satu warna
-C. putih ditempel di mana saja asal cepat
-D. semua merah ditutup putih
+Guru memberi contoh kartu dengan empat petunjuk: nama Sang Merah Putih; dua bidang sama besar; merah di atas; putih di bawah. Ica hanya menyalin tiga petunjuk pertama. Rino menyalin semuanya, tetapi mengganti nama menjadi Garuda Pancasila. Apa yang harus mereka perbaiki?
 
-**Kunci: A.** Pengecekan itu menjaga setiap gambar memiliki susunan yang benar.
+- **A.** Ica mengganti nama menjadi Garuda, Rino menambahkan letak putih
+- **B.** Ica menambahkan letak putih, Rino mengganti nama menjadi Sang Merah Putih
+- **C.** Ica menambah bidang ketiga, Rino mengganti susunan warna
+- **D.** keduanya cukup menukar kartu tanpa mengubah isinya
 
-## 87. Sulit
+**Kunci: B.** Catatan Ica belum lengkap, sedangkan Rino mempunyai satu informasi nama yang salah. Perbaikannya berbeda.
 
-Guru meminta gambar Merah Putih yang rapi dan semua anggota ikut bekerja. Kelompok mana memenuhi kedua syarat?
+## 88. Sulit — ID 66736
 
-A. gambar benar tetapi satu anak melarang teman membantu
-B. gambar benar, tugas menggambar dan menempel dibagi
-C. semua berebut lalu gambar sobek
-D. semua ikut tetapi merah diganti biru
+Arif berkata, “Karena semua anak menghargai Merah Putih, semua harus mempunyai hobi yang sama.” Dina suka membaca sementara Arif suka sepak bola. Bagaimana Dina dapat menanggapi?
 
-**Kunci: B.** Jawaban harus memenuhi hasil yang benar dan partisipasi anggota sekaligus.
+- **A.** “Aku harus berhenti membaca agar boleh ikut upacara.”
+- **B.** “Kita tetap bisa menghormati bendera bersama walaupun hobi berbeda.”
+- **C.** “Anak yang punya hobi berbeda tidak perlu menghargai bendera.”
+- **D.** “Merah Putih hanya mewakili anak yang suka sepak bola.”
 
-## 88. Sulit
+**Kunci: B.** Bendera negara adalah identitas bersama yang tidak menghapus perbedaan hobi. Persatuan tumbuh melalui saling menghargai.
 
-Rafi berkata, “Kita sama-sama menghargai bendera, jadi pendapatku harus selalu diikuti.” Apa tanggapan paling tepat?
+## 89. Sulit — ID 66738
 
-A. ketua bebas merobek hasil yang berbeda
-B. menghargai bendera tidak menghapus hak teman untuk memberi saran
-C. hanya pembawa bendera boleh bicara
-D. semua teman harus diam
+Pada kartu inspeksi bendera, petugas menandai warna benar, bidang sama besar, bentuk benar, dan kondisi kain belum diketahui. Dua bendera lain memiliki kondisi utuh tetapi salah susunan. Apa yang diperlukan sebelum bendera pertama dipilih?
 
-**Kunci: B.** Kebersamaan tetap memerlukan saling mendengarkan.
+- **A.** pilih bendera lain semata-mata karena kainnya utuh
+- **B.** anggap kondisi pertama pasti baik karena warnanya benar
+- **C.** periksa kondisi kain pertama agar semua syarat diketahui
+- **D.** tambahkan warna baru pada yang pertama
 
-## 89. Sulit
+**Kunci: C.** Ciri visual bukan bukti bahwa kondisi kain baik. Pemeriksaan kondisi melengkapi informasi yang belum diketahui.
 
-Gambar A bersih tetapi putih di atas. Gambar B benar urutannya tetapi terkena noda. Guru meminta keduanya diperbaiki. Apa tindakan yang sesuai?
+## 90. Sulit — ID 66740
 
-A. membalik B lalu membiarkan A
-B. menukar nama A dan B saja
-C. mengubah urutan A dan membersihkan bagian B yang kotor
-D. mengotori A agar sama
+Dalam latihan, petugas B mulai menurunkan bendera lebih cepat daripada arahan guru, dan kain hampir menyentuh tanah. Murid A adalah pengamat yang berdiri aman di luar jalur. Apa bantuan yang tepat untuk A?
 
-**Kunci: C.** Setiap gambar memerlukan perbaikan sesuai masalahnya.
+- **A.** beri isyarat atau beri tahu guru tanpa menarik kain atau mengganggu petugas
+- **B.** berlari merebut kain agar dia sendiri yang menurunkannya
+- **C.** menganggap penurunan sudah benar karena warna tepat
+- **D.** meminta petugas melepas tali sekaligus
 
-## 90. Sulit
+**Kunci: A.** Bendera diturunkan dengan tertib dan dijaga agar tidak menyentuh tanah. Pengamat dapat memberi tahu guru secara aman tanpa mengambil alih tugas.
 
-Nina ingin memasang gambar bendera di papan. Ia bisa menjangkau bagian bawah papan, tetapi tidak bagian atas. Pilihan yang merawat gambar dan aman adalah ...
+## 91. Sulit — ID 66742
 
-A. meminta guru memasangnya pada tempat yang disepakati
-B. berdiri di tumpukan buku
-C. menusuk gambar ke kabel lampu
-D. melempar gambar hingga menempel
+Lala dan Yusuf menjaga kartu bendera dalam pameran. Saat lagu pembuka belum dimulai, kartu jatuh di meja dan dapat diambil dengan aman. Ketika pengibaran bendera dimulai, mereka sudah berdiri dalam barisan, dan satu kartu lain jatuh di dekat guru yang bertugas. Mana rencana yang sesuai kedua keadaan?
 
-**Kunci: A.** Meminta bantuan menjaga keselamatan dan memungkinkan pemasangan rapi.
+- **A.** ambil kartu pertama sebelum acara; tunggu pengibaran selesai untuk mengambil kartu kedua atau beri tahu guru bila diperlukan
+- **B.** tinggalkan kedua kartu sampai pameran berakhir meski kartu pertama mudah diamankan
+- **C.** ambil kedua kartu dengan langsung meninggalkan barisan saat pengibaran berlangsung
+- **D.** hanya ambil kartu kedua karena kartu pertama jatuh sebelum kegiatan
 
-## 91. Sulit
+**Kunci: A.** Kartu pertama dapat diamankan sebelum penghormatan. Pada pengibaran, mereka tetap mengikuti kegiatan; pengambilan kartu yang tidak berbahaya dapat menunggu atau ditangani guru.
 
-Anak-anak perlu dua bidang warna yang sama besar. Merah sudah dipotong sesuai ukuran, putih masih terlalu besar. Apa langkah sebelum menempel?
+## 92. Sulit — ID 66744
 
-A. meminta bantuan menyesuaikan ukuran putih lalu menyusun dengan benar
-B. menempel putih terbalik agar mengecil
-C. menutup semua merah dengan putih
-D. mengganti merah menjadi hijau
+Tanggal 16 Agustus, keluarga Nia menyiapkan tiang dan bendera untuk kegiatan besok. Adik Nia berkata Proklamasi terjadi setiap kali bendera dipasang. Apa jawaban yang tepat?
 
-**Kunci: A.** Ukuran putih disesuaikan tanpa mengubah warna maupun susunannya.
+- **A.** “Proklamasi terjadi lagi setiap tanggal 16 Agustus.”
+- **B.** “Hari ini menjadi hari kemerdekaan baru karena tiangnya disiapkan.”
+- **C.** “Proklamasi adalah nama tiang bendera.”
+- **D.** “Kita sedang bersiap memperingati kemerdekaan 17 Agustus. Proklamasi aslinya terjadi tahun 1945.”
 
-## 92. Sulit
+**Kunci: D.** Pemasangan perlengkapan adalah kegiatan persiapan. Proklamasi merupakan peristiwa sejarah tertentu pada 17 Agustus 1945.
 
-Beni melihat sobekan kecil pada bendera yang akan dibawa petugas. Ia tidak memiliki alat perbaikan dan upacara belum dimulai. Apa yang paling membantu?
+## 93. Sulit — ID 66746
 
-A. menyembunyikan sobekan supaya cepat
-B. mengajak teman menarik kedua ujung
-C. memotong kain lebih banyak
-D. memberi tahu guru agar bendera diperiksa sebelum dipakai
+Dua teman ingin membawa gambar bendera ke papan belajar. Mereka sepakat tidak saling merebut, dan guru menyediakan dua giliran. Rima mendapat giliran pertama. Apa yang sebaiknya dilakukan temannya agar gambar aman dan kesepakatan tetap berlaku?
 
-**Kunci: D.** Pelaporan dini memungkinkan orang dewasa memeriksa dan menanganinya.
+- **A.** mengambil gambar dari Rima segera karena kesempatan pertama lebih menyenangkan
+- **B.** meminta guru menghapus giliran kedua supaya selesai cepat
+- **C.** membantu menyiapkan tempat gambar, lalu menerima giliran kedua sesuai kesepakatan
+- **D.** membawa gambar lain tanpa izin untuk mendapat giliran bersama
 
-## 93. Sulit
+**Kunci: C.** Temannya tetap dapat membantu sebelum menerima giliran yang telah disepakati. Gambar dapat dibawa tanpa perebutan.
 
-Di kegiatan kelompok, satu anak sudah benar memilih merah-putih tetapi ingin menyusunnya berdampingan. Apa saran yang menyebut bagian benar dan perbaikannya?
+## 94. Sulit — ID 66748
 
-A. “Tambahkan biru agar lengkap.”
-B. “Semua pilihan warnamu salah.”
-C. “Warnanya benar; susun merah di atas putih.”
-D. “Jangan gunakan putih.”
+Mengapa gambar Merah Putih tetap dapat dikenali pada poster bertema kampung yang mempunyai banyak hiasan warna lain?
 
-**Kunci: C.** Saran itu mengakui warna yang benar serta menjelaskan susunan yang perlu diubah.
+- **A.** bidang merah dan putih terlihat utuh dan konteks poster menamainya sebagai bendera Indonesia
+- **B.** semua warna di poster dihitung sebagai warna bendera
+- **C.** gambar paling besar selalu bendera Indonesia
+- **D.** motif di luar gambar merupakan bidang ketiga bendera
 
-## 94. Sulit
+**Kunci: A.** Batas gambar dan konteks membedakan bendera dari hiasan di sekelilingnya. Bidang bendera sendiri tetap merah dan putih.
 
-Tiga anak mendapat tugas menjaga alat, menggambar, dan menempel bendera. Anak penjaga alat ingin mencoba menggambar juga. Bagaimana agar kerja sama tetap adil?
+## 95. Sulit — ID 66750
 
-A. menyepakati pertukaran tugas tanpa meninggalkan alat berantakan
-B. melarangnya mencoba selamanya
-C. membiarkan semua meninggalkan alat
-D. mengganti warna bendera sebagai hukuman
+Sebelum upacara, Deni mencatat “Bendera A siap” karena A terlihat bersih. Setelah dibentangkan, ternyata bidang putih berada di atas karena salah memasang. Kain tidak rusak. Bagaimana memperbarui catatan?
 
-**Kunci: A.** Pertukaran yang disepakati memberi kesempatan sambil mempertahankan tanggung jawab.
+- **A.** A bersih dan utuh; pemasangan perlu dibetulkan sebelum siap
+- **B.** A harus dibuang karena kain pasti robek
+- **C.** A tetap siap tanpa perlu perubahan
+- **D.** A perlu dicuci karena warna putih terlihat
 
-## 95. Sulit
+**Kunci: A.** Informasi baru menunjukkan pemasangan terbalik, bukan kerusakan kain. Catatan harus menyebut perbaikan yang benar sebelum bendera dipakai.
 
-Ada gambar bendera kecil di buku dan bendera kain besar di halaman. Teman hanya mau menghargai yang besar. Penjelasan yang tepat ialah ...
+## 96. Sulit — ID 66752
 
-A. ukuran berbeda tidak mengubah perlunya menghargai lambang negara
-B. kain besar bukan lambang negara
-C. hanya yang berada di halaman harus dijaga
-D. gambar kecil bebas diinjak
+Pada lembar kerja bertema kemerdekaan, A digambarkan merah di atas putih, mempunyai dua bidang sama besar, dan bentuk persegi panjang. B adalah hiasan berbentuk hati dengan dua warna yang sama. Rina mengatakan keduanya memakai tema warna Merah Putih; Fadil mengatakan keduanya pasti merupakan bendera kain resmi. Mana penilaian yang tepat?
 
-**Kunci: A.** Ukuran dan bahan berbeda tidak menjadi alasan merusak lambang negara.
+- **A.** Fadil benar karena semua benda merah putih merupakan bendera kain resmi
+- **B.** Rina salah karena hiasan tidak boleh menggunakan warna merah putih
+- **C.** Rina benar mengenai tema warna, tetapi Fadil tidak tepat mengenai bentuk resmi B
+- **D.** keduanya salah karena bendera resmi berbentuk hati
 
-## 96. Sulit
+**Kunci: C.** Representasi atau hiasan boleh menggunakan tema Merah Putih. Bentuk hati bukan bentuk standar bendera kain resmi, sehingga klaim Fadil terlalu luas.
 
-Sisa kertas biru masih baik. Kelompok perlu bendera Indonesia dan hiasan lain. Bagaimana memakai bahan dengan tepat?
+## 97. Sulit — ID 66754
 
-A. biru menggantikan putih pada bendera
-B. biru ditaruh sebagai bidang ketiga bendera
-C. merah-putih untuk bendera, biru untuk hiasan terpisah
-D. semua kertas dibuang
+Kelas bersepakat memasang gambar Merah Putih di tempat yang mudah dilihat semua anak. Dodi meminta gambar dipindah ke rak pribadinya agar ia saja yang dapat melihat. Apa alternatif yang menghargai keinginan Dodi serta kesepakatan kelas?
 
-**Kunci: C.** Warna bendera tetap benar, sedangkan sisa bahan digunakan pada hiasan lain.
+- **A.** pindahkan gambar ke rak Dodi dan abaikan kesepakatan
+- **B.** biarkan gambar tetap di tempat bersama dan sediakan kartu belajar kecil untuk Dodi bila tersedia
+- **C.** menolak Dodi belajar tentang bendera karena ia mengusulkan hal berbeda
+- **D.** sembunyikan gambar agar semua anak sama-sama tidak dapat melihat
 
-## 97. Sulit
+**Kunci: B.** Gambar bersama tetap dapat dilihat semua murid. Kartu terpisah dapat membantu Dodi belajar tanpa mengambil hak teman.
 
-Dua anak ingin membawa satu gambar bendera untuk dipajang. Jalan menuju papan sempit. Apa kesepakatan yang paling aman?
+## 98. Sulit — ID 66756
 
-A. keduanya menarik dari arah berlawanan
-B. satu membawa gambar, satu memberi jalan dan membantu saat sampai
-C. berlari berdampingan sambil berebut
-D. melempar gambar melewati teman
+Dua kartu akan dipasang di pameran kemerdekaan. Kartu pertama berisi foto pengibaran Merah Putih saat Proklamasi. Kartu kedua berisi gambar anak-anak mengikuti upacara di sekolah. Guru ingin judul yang mencakup keduanya tanpa mengatakan kedua foto berasal dari satu peristiwa. Pilih judul yang tepat.
 
-**Kunci: B.** Pembagian peran menghindari berebut dan menjaga gambar tetap rapi.
+- **A.** Semua pengibaran ini terjadi pada 17 Agustus 1945
+- **B.** Bendera sekolah menggantikan bendera negara sejak Proklamasi
+- **C.** Merah Putih pada peristiwa kemerdekaan dan dalam kegiatan penghormatan di sekolah
+- **D.** Foto pertama memperlihatkan upacara sekolah tahun ini
 
-## 98. Sulit
+**Kunci: C.** Kedua kartu membahas bendera negara, tetapi berasal dari kegiatan berbeda. Judul pertama menghubungkan fungsi simbol dan penghormatan tanpa mencampur waktu peristiwa.
 
-Kiki melihat gambar putih-merah. Ia membalik kertas hingga merah di atas, tetapi tulisan judul menjadi terbalik. Apa perbaikan yang lebih rapi?
+## 99. Sulit — ID 66758
 
-A. mengubah judul menjadi nama negara lain
-B. menutup merah dengan putih
-C. menyusun ulang bidang warna agar judul dan bendera sama-sama benar
-D. membiarkan judul terbalik tanpa pemeriksaan
+Murid melihat bahwa gambar Merah Putih akan tertutup pita hias. Guru telah meminta pita tidak menutupi gambar, tetapi teman belum memahami arahan. Semua bahan masih lepas dan dapat diatur ulang. Apa langkah yang tepat?
 
-**Kunci: C.** Perbaikan perlu menjaga orientasi tulisan sekaligus susunan warna.
+- **A.** jelaskan arahan guru, lalu ajak teman memindahkan pita ke sekitar gambar
+- **B.** langsung buang pita karena semua pita tidak boleh dipakai
+- **C.** tempel pita dulu, kemudian ubah warna bendera agar lebih terlihat
+- **D.** ambil gambar teman tanpa berbicara lalu pindahkan ke luar papan
 
-## 99. Sulit
+**Kunci: A.** Masalah dapat diperbaiki dengan memindahkan hiasan, bukan membuangnya atau mengubah bendera. Penjelasan yang santun menjaga kerja sama.
 
-Kelompok diminta menilai gambar dari dua hal: warna dan letaknya. Gambar memakai merah-putih tetapi putih di atas. Penilaian yang tepat ialah ...
+## 100. Sulit — ID 66760
 
-A. warna sudah benar, letak perlu diperbaiki
-B. warna dan letak sudah benar
-C. semuanya harus diganti menjadi kuning
-D. warna salah, letak benar
+Kelas hendak membuat panduan kecil “Mengenal dan menghargai bendera Indonesia”. Empat usulan tersedia. Manakah yang mencakup susunan warna, kelayakan kain, dan kebersamaan sekaligus?
 
-**Kunci: A.** Pilihan warna tepat, tetapi urutan atas-bawah belum tepat.
+- **A.** merah di atas putih; gunakan kain mana saja yang tersedia; hanya pemegang bendera perlu menghormatinya
+- **B.** merah di atas putih, kedua bidang sama besar; pilih kain layak; hormati bersama walaupun berasal dari daerah berbeda
+- **C.** dua bidang sama besar; warna boleh ditukar; semua anak harus punya hobi yang sama
+- **D.** kain harus utuh; bidang putih boleh ditulis nama; bendera hanya untuk satu daerah
 
-## 100. Sulit
-
-Saat merapikan kelas, Merah Putih dan kertas bekas bercampur di meja. Apa keputusan yang bertanggung jawab?
-
-A. mengoyak semua agar mudah dibawa
-B. memisahkan dan menyimpan gambar bendera, lalu memilah kertas bekas
-C. menyimpan sampah basah bersama bendera
-D. membuang semua tanpa melihat
-
-**Kunci: B.** Memilah lebih dulu menjaga benda yang masih dipakai dan merapikan sisa kegiatan.
+**Kunci: B.** Usulan pertama mencakup kesamaan bidang dan urutan warna pokok, keadaan kain yang layak, serta penghormatan bersama yang tidak membeda-bedakan asal daerah.

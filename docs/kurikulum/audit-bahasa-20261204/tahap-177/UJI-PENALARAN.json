@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: independent finite examples, category counts, counterexamples and evidence limits",
+  "plan_sha256": "933aff5b2a57c5ab40bbad34047788bcb8f19d99139d21478b83dad53a739603",
+  "checks": [
+    {
+      "number": 61,
+      "id": 48962,
+      "key": "B",
+      "answer": "2: A–F,B–R,C–G atau A–G,B–F,C–R",
+      "reason": "[('F', 'R', 'G'), ('G', 'F', 'R')]"
+    },
+    {
+      "number": 62,
+      "id": 48964,
+      "key": "A",
+      "answer": "Ganti K atau L dengan kartu program.",
+      "reason": "Either duplicate device replaced with program."
+    },
+    {
+      "number": 63,
+      "id": 48966,
+      "key": "D",
+      "answer": "2; P+Q, P+R, atau Q+R semuanya cukup.",
+      "reason": "Each pair covers all three; no single covers all."
+    },
+    {
+      "number": 64,
+      "id": 48968,
+      "key": "A",
+      "answer": "B BOLA, C POLA",
+      "reason": "B independent copy before change, C after."
+    },
+    {
+      "number": 65,
+      "id": 48970,
+      "key": "C",
+      "answer": "Dua tulisan ditampilkan bergantian, bukan otomatis menggambar segitiga atau bunga.",
+      "reason": "Only display rule, no drawing rule."
+    },
+    {
+      "number": 66,
+      "id": 48972,
+      "key": "C",
+      "answer": "Perangkat",
+      "reason": "Counts require two devices, one already present."
+    },
+    {
+      "number": 67,
+      "id": 48974,
+      "key": "D",
+      "answer": "Tukar label B dan C.",
+      "reason": "A correct; B/C reversed."
+    },
+    {
+      "number": 68,
+      "id": 48976,
+      "key": "B",
+      "answer": "B",
+      "reason": "Lowercase changes for uppercase rule, exact copy unchanged."
+    },
+    {
+      "number": 69,
+      "id": 48978,
+      "key": "A",
+      "answer": "B dan C",
+      "reason": "Only program/data pairs."
+    },
+    {
+      "number": 70,
+      "id": 48980,
+      "key": "C",
+      "answer": "Tidak, keduanya membutuhkan kartu alat yang sama.",
+      "reason": "Two disjoint packages need two tokens, only one."
+    },
+    {
+      "number": 71,
+      "id": 48982,
+      "key": "A",
+      "answer": "Q dan R, biaya 3 keping",
+      "reason": "Both new audio-compatible program and recording required, 2+1=3."
+    },
+    {
+      "number": 72,
+      "id": 48984,
+      "key": "C",
+      "answer": "Panah hanya gambar yang ditampilkan; tidak menunjukkan tindakan memindahkan benda.",
+      "reason": "Display rule contains no motion instruction."
+    },
+    {
+      "number": 73,
+      "id": 48986,
+      "key": "B",
+      "answer": "dua perangkat dan dua jenis program",
+      "reason": "Two laptops, two distinct program types."
+    },
+    {
+      "number": 74,
+      "id": 48988,
+      "key": "A",
+      "answer": "BATA dan KAKU",
+      "reason": "Independent symbol substitutions."
+    },
+    {
+      "number": 75,
+      "id": 48990,
+      "key": "B",
+      "answer": "Catatan bahwa program yang sama digunakan dengan dua gambar pilihan berbeda.",
+      "reason": "Same program plus different data directly disproves necessary different programs."
+    },
+    {
+      "number": 76,
+      "id": 48992,
+      "key": "B",
+      "answer": "Tukar peran Cici dan Danu.",
+      "reason": "Only permitted new checker."
+    },
+    {
+      "number": 77,
+      "id": 48994,
+      "key": "B",
+      "answer": "Paket kedua data dan dua program terpisah, 5 keping",
+      "reason": "Independent minimum data3, rules2."
+    },
+    {
+      "number": 78,
+      "id": 48996,
+      "key": "A",
+      "answer": "perangkat, data, program",
+      "reason": "A device or A data exclusive; true B data and A device complete two true statements."
+    },
+    {
+      "number": 79,
+      "id": 48998,
+      "key": "D",
+      "answer": "3 atau 4",
+      "reason": "Only increment and constant match initial example."
+    },
+    {
+      "number": 80,
+      "id": 49000,
+      "key": "C",
+      "answer": "6 keping: P,Q,X,Y",
+      "reason": "P and Q necessary for photo/sound; cheapest matching instruction cards X,Y."
+    },
+    {
+      "number": 81,
+      "id": 49002,
+      "key": "B",
+      "answer": "4 foto dengan program gambar, tanpa program musik.",
+      "reason": "Six slots minus two mandatory slots."
+    },
+    {
+      "number": 82,
+      "id": 49004,
+      "key": "A",
+      "answer": "Kata nyanyi dibacakan, tidak berarti sebuah lagu dinyanyikan.",
+      "reason": "Word as data; reading only."
+    },
+    {
+      "number": 83,
+      "id": 49006,
+      "key": "A",
+      "answer": "B dan F",
+      "reason": "Removing one program and one data keeps required categories."
+    },
+    {
+      "number": 84,
+      "id": 49008,
+      "key": "A",
+      "answer": "setidaknya ada dua isi gambar berbeda yang sedang ditampilkan, tetapi belum memastikan A dan B membuka berkas yang sama",
+      "reason": "Visible difference is evidence of contents; file identity not observed."
+    },
+    {
+      "number": 85,
+      "id": 49010,
+      "key": "C",
+      "answer": "Pengaruh perubahan data dan aturan secara terpisah.",
+      "reason": "Both varied jointly, cannot assign separate effects."
+    },
+    {
+      "number": 86,
+      "id": 49012,
+      "key": "D",
+      "answer": "Ya, meski tahap tengah sempat tidak mempunyai program.",
+      "reason": "APD -> ADD -> ADP."
+    },
+    {
+      "number": 87,
+      "id": 49014,
+      "key": "D",
+      "answer": "Gambar B, P memberi bingkai dan Q tetap tanpa bingkai.",
+      "reason": "Unframed B distinguishes rules, framed A does not."
+    },
+    {
+      "number": 88,
+      "id": 49016,
+      "key": "A",
+      "answer": "Tidak ada.",
+      "reason": "No-copy rule explicitly gives zero additional copies."
+    },
+    {
+      "number": 89,
+      "id": 49018,
+      "key": "C",
+      "answer": "Tidak ada; keduanya tidak cocok.",
+      "reason": "Both swapped data types mismatch their sole accepted type."
+    },
+    {
+      "number": 90,
+      "id": 49020,
+      "key": "B",
+      "answer": "P dengan Q atau Q dengan R",
+      "reason": "Common data support."
+    },
+    {
+      "number": 91,
+      "id": 49022,
+      "key": "B",
+      "answer": "Jeruk jeruk; aturan Q tetap, data berubah.",
+      "reason": "Duplicate current word, not old data."
+    },
+    {
+      "number": 92,
+      "id": 49024,
+      "key": "C",
+      "answer": "nomor yang diperiksa cocok, bukan seluruh isi kedua kartu identik",
+      "reason": "Number compared only, image not examined."
+    },
+    {
+      "number": 93,
+      "id": 49026,
+      "key": "C",
+      "answer": "tidak mungkin melalui pertukaran saja, karena seluruh kartu hanya memuat satu program",
+      "reason": "Two complete sets require two program cards; exchanges preserve total."
+    },
+    {
+      "number": 94,
+      "id": 49028,
+      "key": "D",
+      "answer": "Kedua dugaan masih mungkin; catatan belum membedakannya.",
+      "reason": "Blank result alone consistent with both cases."
+    },
+    {
+      "number": 95,
+      "id": 49030,
+      "key": "D",
+      "answer": "Dua: X menjadi Y, F menjadi R.",
+      "reason": "Both card types differ."
+    },
+    {
+      "number": 96,
+      "id": 49032,
+      "key": "D",
+      "answer": "6",
+      "reason": "Initial 2 ->3 excludes copy, +1 remains."
+    },
+    {
+      "number": 97,
+      "id": 49034,
+      "key": "A",
+      "answer": "2 pertukaran",
+      "reason": "Three misplaced cards cannot be fixed by one transposition; two suffice."
+    },
+    {
+      "number": 98,
+      "id": 49036,
+      "key": "C",
+      "answer": "tidak didukung; membuka dua kali tidak berarti membuat dua salinan baru",
+      "reason": "Display operation gives no evidence of additional saved copies."
+    },
+    {
+      "number": 99,
+      "id": 49038,
+      "key": "B",
+      "answer": "Foto merupakan data yang ditampilkan, sedangkan langkah pada model lainnya dipakai sebagai instruksi.",
+      "reason": "Use determines role, not the text form."
+    },
+    {
+      "number": 100,
+      "id": 49040,
+      "key": "C",
+      "answer": "Tambahkan salinan F ke A dan salinan P ke B.",
+      "reason": "Each of two boards lacks one different card; two copies minimum."
+    }
+  ]
+}

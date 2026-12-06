@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "All 40 difficult items checked separately using finite duration slots, onset points, interval overlaps, sequence enumeration and evidence; not empirical difficulty",
+  "plan_sha256": "e7313d77d92f3a3c616e13e047199043db0578060fa56ce2d9fbcc247d21cf89",
+  "checks": [
+    {
+      "number": 61,
+      "id": 64362,
+      "key": "A",
+      "answer": "Awal 6, bersama",
+      "reason": "A duration4 plus rest1 from1, B duration4 from2."
+    },
+    {
+      "number": 62,
+      "id": 64364,
+      "key": "A",
+      "answer": "Tahan 2; tutup kedua awal 8",
+      "reason": "Motif4 each, second start5, final close8."
+    },
+    {
+      "number": 63,
+      "id": 64366,
+      "key": "C",
+      "answer": "Dua motif tiga hitungan; 3 susunan",
+      "reason": "[(2, 3, 3), (3, 2, 3), (3, 3, 2)]"
+    },
+    {
+      "number": 64,
+      "id": 64368,
+      "key": "C",
+      "answer": "Geser semua tanda dua hitungan lebih awal, menjadi 1, 3, 6.",
+      "reason": "Constant shift -2 preserves gaps."
+    },
+    {
+      "number": 65,
+      "id": 64370,
+      "key": "C",
+      "answer": "Tidak; selang Q 1, 3, 1 detik berbeda dari selang P 2, 2, 2 detik.",
+      "reason": "Translation invariant gaps differ."
+    },
+    {
+      "number": 66,
+      "id": 64372,
+      "key": "B",
+      "answer": "2 urutan; terakhir dapat mulai 4 atau 5",
+      "reason": "Place unique rest between two possible orders."
+    },
+    {
+      "number": 67,
+      "id": 64374,
+      "key": "A",
+      "answer": "6 hitungan; 2 bersama",
+      "reason": "Union6, intersection2 at 3/7."
+    },
+    {
+      "number": 68,
+      "id": 64376,
+      "key": "C",
+      "answer": "Belum; dua gerak terakhir dapat memerlukan waktu berbeda",
+      "reason": "Partial observed duration4 of first two does not constrain other two."
+    },
+    {
+      "number": 69,
+      "id": 64378,
+      "key": "D",
+      "answer": "3: 0/2,1/1,2/0",
+      "reason": "[(0, 2), (1, 1), (2, 0)]"
+    },
+    {
+      "number": 70,
+      "id": 64380,
+      "key": "B",
+      "answer": "Dua kotak,3 dan 5; tidak ada ketiganya",
+      "reason": "Intersect slot sets."
+    },
+    {
+      "number": 71,
+      "id": 64382,
+      "key": "D",
+      "answer": "3 dan 6",
+      "reason": "Three equal gaps of3 sum9."
+    },
+    {
+      "number": 72,
+      "id": 64384,
+      "key": "C",
+      "answer": "Empat susunan",
+      "reason": "[(1, 6, 2), (4, 1, 5), (4, 6, 1), (7, 1, 4)]"
+    },
+    {
+      "number": 73,
+      "id": 64386,
+      "key": "C",
+      "answer": "Rata-ratanya satu gerak per ketukan; belum tentu tiap ketukan tepat satu",
+      "reason": "6/6=1 average; e.g. 2 then0 possible."
+    },
+    {
+      "number": 74,
+      "id": 64388,
+      "key": "A",
+      "answer": "Satu detik bersama; rentang keseluruhan empat detik.",
+      "reason": "Intersection [2,3] length1; union [1,5] length4."
+    },
+    {
+      "number": 75,
+      "id": 64390,
+      "key": "B",
+      "answer": "8 hitungan; mulai 7",
+      "reason": "Two full units then third without final rest."
+    },
+    {
+      "number": 76,
+      "id": 64392,
+      "key": "C",
+      "answer": "4 dan 8",
+      "reason": "Reverse symbolic sequence then duplicate."
+    },
+    {
+      "number": 77,
+      "id": 64394,
+      "key": "B",
+      "answer": "Hanya A-B-A; B mulai awal 3",
+      "reason": "One two-slot A before B."
+    },
+    {
+      "number": 78,
+      "id": 64396,
+      "key": "A",
+      "answer": "A awal 1 dan B awal 4.",
+      "reason": "[(1, 4)]"
+    },
+    {
+      "number": 79,
+      "id": 64398,
+      "key": "C",
+      "answer": "Kotak 6; enam hitungan.",
+      "reason": "Remove rest boxes from original sequence; remaining six."
+    },
+    {
+      "number": 80,
+      "id": 64400,
+      "key": "D",
+      "answer": "Keduanya delapan gerak dengan waktu awal sama, walau ketukan B lebih renggang",
+      "reason": "Onset lists identical, beat intervals differ."
+    },
+    {
+      "number": 81,
+      "id": 64402,
+      "key": "C",
+      "answer": "2 urutan",
+      "reason": "[(2, 1, 3), (2, 3, 1)]"
+    },
+    {
+      "number": 82,
+      "id": 64404,
+      "key": "D",
+      "answer": "Tidak; P mengharuskan lima hitungan per motif, bertentangan dengan empat pada Q.",
+      "reason": "Identical nonoverlapping durations inconsistent."
+    },
+    {
+      "number": 83,
+      "id": 64406,
+      "key": "C",
+      "answer": "2 awal terlihat; tidak, seluruhnya 4",
+      "reason": "Count starts within observation window rather than whole."
+    },
+    {
+      "number": 84,
+      "id": 64408,
+      "key": "D",
+      "answer": "2: B-D-T-B-T atau B-T-B-D-T",
+      "reason": "['BDTBT', 'BTBDT']"
+    },
+    {
+      "number": 85,
+      "id": 64410,
+      "key": "B",
+      "answer": "R awal 2, Q awal 3.",
+      "reason": "[(2, 3)]"
+    },
+    {
+      "number": 86,
+      "id": 64412,
+      "key": "B",
+      "answer": "Diam pada hitungan 4",
+      "reason": "Only deletion of first rest produces observed sequence."
+    },
+    {
+      "number": 87,
+      "id": 64414,
+      "key": "C",
+      "answer": "Belum; jeda setelah A atau setelah B sama-sama membuat C mulai 8.",
+      "reason": "Both rests before C contribute identical2."
+    },
+    {
+      "number": 88,
+      "id": 64416,
+      "key": "B",
+      "answer": "X tiga, Y dua hitungan.",
+      "reason": "[(3, 2)]"
+    },
+    {
+      "number": 89,
+      "id": 64418,
+      "key": "B",
+      "answer": "Jarak awal pertama–terakhir 6 detik; waktu selesai gerak terakhir belum diketahui",
+      "reason": "Start times cannot determine end."
+    },
+    {
+      "number": 90,
+      "id": 64420,
+      "key": "C",
+      "answer": "1 awal; tidak, karena Ana sudah mengisi satu tempat pada setiap hitungan",
+      "reason": "Only one other start allowed per Ana slot."
+    },
+    {
+      "number": 91,
+      "id": 64422,
+      "key": "A",
+      "answer": "1 kemungkinan",
+      "reason": "['BDCA']"
+    },
+    {
+      "number": 92,
+      "id": 64424,
+      "key": "D",
+      "answer": "3 susunan",
+      "reason": "[(1, 3, 1, 3), (3, 1, 1, 3), (3, 1, 3, 1)]"
+    },
+    {
+      "number": 93,
+      "id": 64426,
+      "key": "D",
+      "answer": "2: C-B-A dan C-A-B",
+      "reason": "[('C', 'A', 'B'), ('C', 'B', 'A')]"
+    },
+    {
+      "number": 94,
+      "id": 64428,
+      "key": "A",
+      "answer": "Motif menjadi empat hitungan dari enam; tempo ketukan pengiring tidak berubah.",
+      "reason": "Only number of time boxes changes."
+    },
+    {
+      "number": 95,
+      "id": 64430,
+      "key": "C",
+      "answer": "Lima urutan",
+      "reason": "{'BBTBTT', 'BBTTBT', 'BTBTBT', 'BBBTTT', 'BTBBTT'}"
+    },
+    {
+      "number": 96,
+      "id": 64432,
+      "key": "B",
+      "answer": "P selesai dua detik lebih dahulu.",
+      "reason": "Relative starts and durations, finish P6 Q8."
+    },
+    {
+      "number": 97,
+      "id": 64434,
+      "key": "C",
+      "answer": "2 langkah; ya, hapus/sisipkan B atau hapus/sisipkan C",
+      "reason": "Length unchanged requires insertion and deletion; two possible."
+    },
+    {
+      "number": 98,
+      "id": 64436,
+      "key": "A",
+      "answer": "Durasi 6 detik sama; apakah terjadi bersamaan belum diketahui",
+      "reason": "Unknown clock origins, duration invariant."
+    },
+    {
+      "number": 99,
+      "id": 64438,
+      "key": "A",
+      "answer": "3 motif:2/3/4",
+      "reason": "[(2, 3, 4)]"
+    },
+    {
+      "number": 100,
+      "id": 64440,
+      "key": "C",
+      "answer": "Detik 9; A tiga motif, B dua motif.",
+      "reason": "First common completion9, counts3 and2."
+    }
+  ]
+}

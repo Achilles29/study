@@ -1,0 +1,229 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 9,
+  "plan_sha256": "8ca89a5f26cb6b899e74a3598365f6359b14ce595258625c785ef249d3e17da5",
+  "scope": "30 individual semantic reviews; nine bounded assignment, count, and timing checks; prior 70 not counted again.",
+  "records": [
+    {
+      "number": 22,
+      "id": 71500,
+      "answer": "the piano",
+      "key": "B",
+      "reason": "Can play applies to piano and cannot to guitar; other instruments not asserted."
+    },
+    {
+      "number": 23,
+      "id": 71502,
+      "answer": "Can you draw a tree, too?",
+      "key": "A",
+      "reason": "Can you draw asks ability directly, and too asks about an additional drawing."
+    },
+    {
+      "number": 24,
+      "id": 71504,
+      "answer": "Yes, I can.",
+      "key": "B",
+      "reason": "First-person respondent to Can you uses Yes, I can, not third person or do."
+    },
+    {
+      "number": 25,
+      "id": 71506,
+      "answer": "Nora can sing.",
+      "key": "A",
+      "reason": "The card explicitly says she can sing and cannot play chess."
+    },
+    {
+      "number": 26,
+      "id": 71508,
+      "answer": "We can make paper boats.",
+      "key": "C",
+      "reason": "Are able to and can have equivalent ability meaning in this sentence."
+    },
+    {
+      "number": 27,
+      "id": 71510,
+      "answer": "I make small models.",
+      "key": "B",
+      "reason": "Making small models is a concrete activity for fun, unlike unrelated possession and schedule facts."
+    },
+    {
+      "number": 28,
+      "id": 71512,
+      "answer": "Can Anna ride her bicycle there?",
+      "key": "D",
+      "reason": "The correct question preserves the named person, bicycle skill and particular supervised setting."
+    },
+    {
+      "number": 29,
+      "id": 71514,
+      "answer": "write",
+      "key": "C",
+      "reason": "Write names the action; can is the modal and the remaining words describe its object."
+    },
+    {
+      "number": 30,
+      "id": 71516,
+      "answer": "Can you play",
+      "key": "B",
+      "reason": "No, I can't naturally answers a can-you-play question; other offered verbs use do."
+    },
+    {
+      "number": 52,
+      "id": 71518,
+      "answer": "The pupil can read the words and wants to improve reading aloud.",
+      "key": "C",
+      "reason": "Existing ability to read and an intention to improve clear oral reading are distinct."
+    },
+    {
+      "number": 53,
+      "id": 71520,
+      "answer": "Rani sings while Jo plays the piano.",
+      "key": "C",
+      "reason": "Assign each explicitly stated skill: Rani sings and Jo plays piano."
+    },
+    {
+      "number": 54,
+      "id": 71522,
+      "answer": "The child can draw trees and is not yet able to draw faces.",
+      "key": "B",
+      "reason": "Yet means a present limitation, not forever; trees are already a demonstrated skill."
+    },
+    {
+      "number": 55,
+      "id": 71524,
+      "answer": "Could you help me get the book down, please?",
+      "key": "C",
+      "reason": "The obstacle is the high shelf, not the ability to read the story."
+    },
+    {
+      "number": 56,
+      "id": 71526,
+      "answer": "Nina enjoys watching; her cousin can play.",
+      "key": "B",
+      "reason": "Enjoys watching describes interest, while the cousin's ability to play is explicitly asserted."
+    },
+    {
+      "number": 57,
+      "id": 71528,
+      "answer": "I can play, but I must wait until the room is open.",
+      "key": "B",
+      "reason": "Ability persists but permission to practise depends on opening the room."
+    },
+    {
+      "number": 58,
+      "id": 71530,
+      "answer": "The list does not tell us who can paint a landscape.",
+      "key": "B",
+      "reason": "Neither hobby card establishes the specific landscape-painting skill requested."
+    },
+    {
+      "number": 59,
+      "id": 71532,
+      "answer": "Can anyone help me spell the title?",
+      "key": "B",
+      "reason": "Mia already supplies drawing; the missing skill is spelling the title."
+    },
+    {
+      "number": 60,
+      "id": 71534,
+      "answer": "Ben can play this song now; last month's note described an earlier stage.",
+      "key": "A",
+      "reason": "The specific song can now be played; earlier lack of skill was a time-bounded state."
+    },
+    {
+      "number": 89,
+      "id": 71536,
+      "answer": "Cara",
+      "key": "B",
+      "reason": "Cara is both a known reader and arrives 14:50 before 15:00; other candidates fail one requirement or lack evidence.",
+      "bounded_model": "['Cara']"
+    },
+    {
+      "number": 90,
+      "id": 71538,
+      "answer": "Bo can sing but cannot play the piano.",
+      "key": "D",
+      "reason": "Bo is a singer without piano ability, counterexample to every singer being a piano player.",
+      "bounded_model": "['Bo']"
+    },
+    {
+      "number": 91,
+      "id": 71540,
+      "answer": "C reads and B holds the picture.",
+      "key": "B",
+      "reason": "Role transitions: A read/B sing/C hold; then A sing/B read/C hold; finally A sing/B hold/C read.",
+      "bounded_model": "['sing', 'hold', 'read']"
+    },
+    {
+      "number": 92,
+      "id": 71542,
+      "answer": "Ria draws the map; I write the names; we show it together.",
+      "key": "D",
+      "reason": "From Jo's point of view, Ria is the map drawer, Jo is I writing names, and we refers to the pair."
+    },
+    {
+      "number": 93,
+      "id": 71544,
+      "answer": "Four say they can play, one says they cannot, and one answer is still unknown.",
+      "key": "C",
+      "reason": "Four affirmative, one negative and one missing report; unknown cannot be treated as negative.",
+      "bounded_model": "(6, 4, 1, 1)"
+    },
+    {
+      "number": 94,
+      "id": 71546,
+      "answer": "Can you play the tune twice in a row at the faster speed?",
+      "key": "D",
+      "reason": "The new requirement includes both faster speed and two consecutive repetitions, not just the old slow tune."
+    },
+    {
+      "number": 95,
+      "id": 71548,
+      "answer": "Ben reads, Ana sings, Cara draws.",
+      "key": "D",
+      "reason": "Ben only reads, Cara alone can draw, leaving Ana to sing with distinct people for all three roles.",
+      "bounded_model": "[('sing', 'read', 'draw')]"
+    },
+    {
+      "number": 96,
+      "id": 71550,
+      "answer": "Rin likes watching dance shows and is still learning; she cannot perform that dance alone yet.",
+      "key": "A",
+      "reason": "Watching is a preference and learning is a process, while the particular dance alone is explicitly not yet possible."
+    },
+    {
+      "number": 97,
+      "id": 71552,
+      "answer": "They can make ten cards in that time; two more are needed.",
+      "key": "B",
+      "reason": "Two ten-minute intervals yield six Kim and four Jo cards; the total ten is two below twelve.",
+      "bounded_model": "(10, 2)"
+    },
+    {
+      "number": 98,
+      "id": 71554,
+      "answer": "Beth must finish first; then the teacher checks the spelling before displaying the poster.",
+      "key": "B",
+      "reason": "Both title and picture must be complete before checking, and checking before display; picture remains unfinished.",
+      "bounded_model": "False"
+    },
+    {
+      "number": 99,
+      "id": 71556,
+      "answer": "Jo only",
+      "key": "B",
+      "reason": "Only Jo likes drawing and is free Thursday; beginners are explicitly welcome despite skill limitations.",
+      "bounded_model": "['Jo']"
+    },
+    {
+      "number": 100,
+      "id": 71558,
+      "answer": "I like drawing because it helps me tell stories. I can draw animals.",
+      "key": "D",
+      "reason": "The teacher requires one named hobby, reason and demonstrated action. First speech supplies drawing, reason stories and draw animals.",
+      "bounded_model": "[1]"
+    }
+  ]
+}

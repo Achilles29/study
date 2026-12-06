@@ -8,3 +8,13 @@
 6. **Status: aktif.** Sebanyak 100 soal sudah diimpor dan diaktifkan; isi, pilihan, kunci serta pembahasan cocok 100/100 saat pemeriksaan baca balik. Lihat [hasil pemeriksaan](review.json) dan [bukti impor](import-receipt.json).
 
 Revisi terarah nomor 61 memperjelas batas tempat membaca agar kunci jumlah tepat dua terjamin. Opsi, kunci dan gambar tetap; lihat [riwayat revisi](revisi-061.json) dan [catatan koreksi](CATATAN-KURASI.md). Berkas impor utama sudah memakai versi yang diperbaiki.
+
+
+<!-- language-review-20261204-200 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 45 soal direvisi dan 55 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 2 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-200.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

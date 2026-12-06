@@ -9,3 +9,13 @@
 7. Semua data yang dibutuhkan tersedia dalam teks, tanpa rujukan gambar yang belum disertakan. Bahasan diperiksa agar tidak merujuk posisi opsi sebelum pengacakan. Penulis belum mengimpor; [review.json](review.json) mencatat checksum untuk peninjauan pengelola utama.
 
 8. Sesudah audit silang, 70 menjadi penyesuaian dua celah yang saling memengaruhi, 71 menjadi penyelidikan sambungan gagang tertutup, 79 memakai total tinggi untuk menemukan tiga bagian berhubungan, dan 96 memakai penggaris untuk membedakan ukuran foto dari ukuran benda.
+
+
+<!-- language-review-20261204-266 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 72 soal direvisi dan 28 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 22 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-266.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

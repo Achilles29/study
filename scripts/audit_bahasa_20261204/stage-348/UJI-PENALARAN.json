@@ -1,0 +1,873 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 63,
+  "plan_sha256": "5b08d9eba10305082221bb07ed76a6824a7783516d44c939bfedc26f423a2cd4",
+  "scope": "All100 individually reasoned keys,25 revised and75 retained; bounded motif contour, attacks, pitch ordering, timing, symmetry and sequence models.",
+  "records": [
+    {
+      "number": 1,
+      "id": 72420,
+      "answer": "Motif melodi.",
+      "key": "B",
+      "reason": "Short recurring melodic idea is motif; tempo, dynamics and timbre are separate concepts.",
+      "action": "revise"
+    },
+    {
+      "number": 2,
+      "id": 72422,
+      "answer": "naik",
+      "key": "B",
+      "reason": "Do to re to mi rises twice within stated octave.",
+      "action": "retain"
+    },
+    {
+      "number": 3,
+      "id": 72424,
+      "answer": "turun",
+      "key": "B",
+      "reason": "Sol > mi > do in stated octave, so descends twice.",
+      "action": "retain"
+    },
+    {
+      "number": 4,
+      "id": 72426,
+      "answer": "tinggi nada yang berulang sama",
+      "key": "B",
+      "reason": "All three note attacks are mi, one repeated pitch rather than three heights.",
+      "action": "retain",
+      "bounded_model": "1"
+    },
+    {
+      "number": 5,
+      "id": 72428,
+      "answer": "pengulangan persis",
+      "key": "C",
+      "reason": "Same pitch sequence and durations are exact repetition in the specified aspects.",
+      "action": "retain"
+    },
+    {
+      "number": 6,
+      "id": 72430,
+      "answer": "Kembali pada tinggi nada pembuka.",
+      "key": "C",
+      "reason": "Both outer notes do at same octave, thus equal pitch.",
+      "action": "revise",
+      "bounded_model": "True"
+    },
+    {
+      "number": 7,
+      "id": 72432,
+      "answer": "naik lalu turun",
+      "key": "B",
+      "reason": "Do to mi rises, mi to re falls within usual stated order.",
+      "action": "retain",
+      "bounded_model": "(1, -1)"
+    },
+    {
+      "number": 8,
+      "id": 72434,
+      "answer": "do–mi–do",
+      "key": "A",
+      "reason": "Given numeral mapping 1=do,3=mi,1=do produces do-mi-do.",
+      "action": "retain"
+    },
+    {
+      "number": 9,
+      "id": 72436,
+      "answer": "mi–fa–re",
+      "key": "C",
+      "reason": "Reverse re-fa-mi gives mi-fa-re, preserving names.",
+      "action": "retain"
+    },
+    {
+      "number": 10,
+      "id": 72438,
+      "answer": "Tiga.",
+      "key": "D",
+      "reason": "Re occurs twice, do and mi once; three distinct pitch names.",
+      "action": "revise",
+      "bounded_model": "3"
+    },
+    {
+      "number": 11,
+      "id": 72440,
+      "answer": "Durasi.",
+      "key": "C",
+      "reason": "Mi longer while height stays; duration alone changed.",
+      "action": "revise"
+    },
+    {
+      "number": 12,
+      "id": 72442,
+      "answer": "tetap mengikuti hitungan tanpa membunyikan nada",
+      "key": "C",
+      "reason": "Count rest without sounding note so rhythmic timing stays.",
+      "action": "retain"
+    },
+    {
+      "number": 13,
+      "id": 72444,
+      "answer": "Enam kali.",
+      "key": "B",
+      "reason": "Each 1-2-3 has three attacks, two repetitions give six.",
+      "action": "revise",
+      "bounded_model": "6"
+    },
+    {
+      "number": 14,
+      "id": 72446,
+      "answer": "sol",
+      "key": "B",
+      "reason": "Sol is above mi and do in the given same octave.",
+      "action": "retain"
+    },
+    {
+      "number": 15,
+      "id": 72448,
+      "answer": "A",
+      "key": "B",
+      "reason": "The explicit ordered labels A-B-A end with repeated A.",
+      "action": "retain"
+    },
+    {
+      "number": 16,
+      "id": 72450,
+      "answer": "Kertas kedua.",
+      "key": "A",
+      "reason": "Pitch sequence and beat durations belong to second sheet; tempo further determines real time.",
+      "action": "revise"
+    },
+    {
+      "number": 17,
+      "id": 72452,
+      "answer": "tetap naik",
+      "key": "B",
+      "reason": "Loudness decreases without changing pitch contour; mi-fa-sol still rises.",
+      "action": "retain"
+    },
+    {
+      "number": 18,
+      "id": 72454,
+      "answer": "2",
+      "key": "B",
+      "reason": "Do and mi sound; rest is timed but not sounding pitch.",
+      "action": "retain"
+    },
+    {
+      "number": 19,
+      "id": 72456,
+      "answer": "nada ketiga",
+      "key": "B",
+      "reason": "Only third position changes mi to sol; first two untouched.",
+      "action": "retain"
+    },
+    {
+      "number": 20,
+      "id": 72458,
+      "answer": "mendatar",
+      "key": "B",
+      "reason": "Equal pitch in successive events is horizontal contour, not necessarily one sustained sound.",
+      "action": "retain"
+    },
+    {
+      "number": 21,
+      "id": 72460,
+      "answer": "melewati nada antara pada urutan do sampai sol",
+      "key": "A",
+      "reason": "Leap skips adjacent scale positions between do and sol; not a physical jump.",
+      "action": "retain"
+    },
+    {
+      "number": 22,
+      "id": 72462,
+      "answer": "bertahap naik",
+      "key": "A",
+      "reason": "Re-mi-fa each rises to adjacent position in given scale.",
+      "action": "retain"
+    },
+    {
+      "number": 23,
+      "id": 72464,
+      "answer": "Mencatat motif asli dan menentukan bagian pembuka yang akan dipertahankan.",
+      "key": "A",
+      "reason": "Record original and intended invariant opening, so changes can be checked.",
+      "action": "revise"
+    },
+    {
+      "number": 24,
+      "id": 72466,
+      "answer": "satu awal nada dengan durasi dua ketukan",
+      "key": "D",
+      "reason": "Single do held for two beats has one attack, not two reattacks.",
+      "action": "retain"
+    },
+    {
+      "number": 25,
+      "id": 72468,
+      "answer": "mi",
+      "key": "C",
+      "reason": "Exact repetition of mi-re-do starts mi again.",
+      "action": "retain"
+    },
+    {
+      "number": 26,
+      "id": 72470,
+      "answer": "nada awal dan akhir sama",
+      "key": "B",
+      "reason": "Both start do and end sol; centers differ, duration unspecified.",
+      "action": "retain"
+    },
+    {
+      "number": 27,
+      "id": 72472,
+      "answer": "Mengganti mi penutup sambil mempertahankan do dan re.",
+      "key": "D",
+      "reason": "Keep first two prescribed notes and replace closing mi only.",
+      "action": "revise"
+    },
+    {
+      "number": 28,
+      "id": 72474,
+      "answer": "dua kali",
+      "key": "B",
+      "reason": "Re appears in positions2 and4, two attacks.",
+      "action": "retain",
+      "bounded_model": "2"
+    },
+    {
+      "number": 29,
+      "id": 72476,
+      "answer": "Tetap, naik, turun.",
+      "key": "D",
+      "reason": "Mi-mi equal, mi-sol up, sol-fa down.",
+      "action": "revise",
+      "bounded_model": "(0, 1, -1)"
+    },
+    {
+      "number": 30,
+      "id": 72478,
+      "answer": "susunan tinggi nada dan durasi yang mereka mainkan",
+      "key": "A",
+      "reason": "Different instruments may preserve pitch order and durations while timbre differs.",
+      "action": "retain"
+    },
+    {
+      "number": 31,
+      "id": 72480,
+      "answer": "Naik, naik, turun.",
+      "key": "B",
+      "reason": "Image is do-mi-mi-re; second lowered to re gives do-re-mi-re, up/up/down.",
+      "action": "revise",
+      "bounded_model": "(1, 1, -1)"
+    },
+    {
+      "number": 32,
+      "id": 72482,
+      "answer": "do–re–mi–do–re–do",
+      "key": "A",
+      "reason": "First do-re-mi preserved and repeat do-re-do after last changed.",
+      "action": "retain",
+      "bounded_model": "'DRMDRD'"
+    },
+    {
+      "number": 33,
+      "id": 72484,
+      "answer": "4 ketukan dengan 3 awal nada",
+      "key": "B",
+      "reason": "Durations1+2+1=4; three distinct starts, held central note not another attack.",
+      "action": "retain",
+      "bounded_model": "(4, 3)"
+    },
+    {
+      "number": 34,
+      "id": 72486,
+      "answer": "1–3–2.",
+      "key": "B",
+      "reason": "Shift each stated scale position down1 gives1,3,2.",
+      "action": "revise",
+      "bounded_model": "[1, 3, 2]"
+    },
+    {
+      "number": 35,
+      "id": 72488,
+      "answer": "re–mi–fa–fa",
+      "key": "D",
+      "reason": "Reverse fa-mi-re = re-mi-fa, repeat final fa once gives re-mi-fa-fa.",
+      "action": "retain",
+      "bounded_model": "'RMFF'"
+    },
+    {
+      "number": 36,
+      "id": 72490,
+      "answer": "urutan nada dan total sama, pembagian durasi berbeda",
+      "key": "A",
+      "reason": "A and B same do,re and sum3 beats; length allocation 2,1 vs1,2.",
+      "action": "retain",
+      "bounded_model": "(3, 3)"
+    },
+    {
+      "number": 37,
+      "id": 72492,
+      "answer": "re–mi–sol–re.",
+      "key": "C",
+      "reason": "Swap only middle sol,mi yields re-mi-sol-re while endpoints remain.",
+      "action": "revise",
+      "bounded_model": "'RMSR'"
+    },
+    {
+      "number": 38,
+      "id": 72494,
+      "answer": "5",
+      "key": "C",
+      "reason": "Eight beats total minus rests1+2=3 leaves5 sounding beats.",
+      "action": "retain",
+      "bounded_model": "5"
+    },
+    {
+      "number": 39,
+      "id": 72496,
+      "answer": "re–fa–mi",
+      "key": "C",
+      "reason": "Re-fa rises then fa-mi falls, matching up/down contour.",
+      "action": "retain"
+    },
+    {
+      "number": 40,
+      "id": 72498,
+      "answer": "mi–sol–do–re–fa–mi.",
+      "key": "B",
+      "reason": "Concatenate Q mi-sol, P do-re, R fa-mi.",
+      "action": "revise",
+      "bounded_model": "'MSDRFM'"
+    },
+    {
+      "number": 41,
+      "id": 72500,
+      "answer": "re–do",
+      "key": "D",
+      "reason": "Palindrome forces fourth second note re and fifth first do, center stays sol.",
+      "action": "retain",
+      "bounded_model": "'DRSRD'"
+    },
+    {
+      "number": 42,
+      "id": 72502,
+      "answer": "Dua naik, satu turun, satu tetap.",
+      "key": "A",
+      "reason": "Five pitches produce four transitions: up/equal/down/up.",
+      "action": "revise",
+      "bounded_model": "(1, 0, -1, 1)"
+    },
+    {
+      "number": 43,
+      "id": 72504,
+      "answer": "waktu dalam detik, bukan jumlah ketukan atau urutan nada",
+      "key": "D",
+      "reason": "Same beat counts at slower tempo yield longer elapsed seconds, unchanged notes/counts.",
+      "action": "retain"
+    },
+    {
+      "number": 44,
+      "id": 72506,
+      "answer": "1, 3, 4",
+      "key": "C",
+      "reason": "Do starts1, re3, mi4; held beats2,5 are not new attacks.",
+      "action": "retain",
+      "bounded_model": "[1, 3, 4]"
+    },
+    {
+      "number": 45,
+      "id": 72508,
+      "answer": "urutan tinggi nada berubah, pola durasi tetap",
+      "key": "C",
+      "reason": "Pitch order reversed, durations1,1,2 unchanged.",
+      "action": "retain"
+    },
+    {
+      "number": 46,
+      "id": 72510,
+      "answer": "mi masuk satu ketukan lebih awal daripada rancangan",
+      "key": "A",
+      "reason": "Removing one-beat rest advances any subsequent note by one beat under same timing.",
+      "action": "retain"
+    },
+    {
+      "number": 47,
+      "id": 72512,
+      "answer": "mi–re–fa",
+      "key": "A",
+      "reason": "From mi down one to re then up two to fa.",
+      "action": "retain",
+      "bounded_model": "4"
+    },
+    {
+      "number": 48,
+      "id": 72514,
+      "answer": "belum; nada sebelumnya dan durasinya dapat berbeda",
+      "key": "B",
+      "reason": "Shared final pitch alone doesn't specify earlier notes or their durations.",
+      "action": "retain"
+    },
+    {
+      "number": 49,
+      "id": 72516,
+      "answer": "sama empat ketukan, jumlah awal nada berbeda",
+      "key": "D",
+      "reason": "A1+1+2=4 vs B2+2=4; A3 starts B2.",
+      "action": "retain",
+      "bounded_model": "(4, 4, 3, 2)"
+    },
+    {
+      "number": 50,
+      "id": 72518,
+      "answer": "do–fa–mi–sol.",
+      "key": "C",
+      "reason": "Only position2 re replaced by fa, all three remaining positions same, four notes.",
+      "action": "revise"
+    },
+    {
+      "number": 51,
+      "id": 72520,
+      "answer": "re",
+      "key": "D",
+      "reason": "Third position of explicitly given do-mi-re-do is re.",
+      "action": "retain"
+    },
+    {
+      "number": 52,
+      "id": 72522,
+      "answer": "do–re–mi–mi–re–do",
+      "key": "D",
+      "reason": "Replay only second reversed, giving do-re-mi-mi-re-do.",
+      "action": "retain",
+      "bounded_model": "'DRMMRD'"
+    },
+    {
+      "number": 53,
+      "id": 72524,
+      "answer": "Mulai bunyi mi dua kali, masing-masing satu ketukan.",
+      "key": "B",
+      "reason": "Two separately notated mi starts are distinct even same pitch adjacency.",
+      "action": "revise"
+    },
+    {
+      "number": 54,
+      "id": 72526,
+      "answer": "3",
+      "key": "A",
+      "reason": "Center mi replaced by sol; unique types do,re,sol =3.",
+      "action": "retain",
+      "bounded_model": "3"
+    },
+    {
+      "number": 55,
+      "id": 72528,
+      "answer": "do–re–sol–mi",
+      "key": "C",
+      "reason": "Do-re-sol rises twice and sol-mi falls once, matching.",
+      "action": "retain",
+      "bounded_model": "(1, 1, -1)"
+    },
+    {
+      "number": 56,
+      "id": 72530,
+      "answer": "sol–mi–diam–do",
+      "key": "C",
+      "reason": "Reverse includes rest as timed event; sol-mi-rest-do.",
+      "action": "retain",
+      "bounded_model": "'SM_D'"
+    },
+    {
+      "number": 57,
+      "id": 72532,
+      "answer": "do–re–mi dan do–re–sol pada durasi serta tempo sama",
+      "key": "C",
+      "reason": "Only ending changes in chosen pair, timing and earlier notes held.",
+      "action": "retain"
+    },
+    {
+      "number": 58,
+      "id": 72534,
+      "answer": "5 ketukan dan 2 awal nada",
+      "key": "B",
+      "reason": "Two held two-beat notes plus one-beat rest=5, two attacks.",
+      "action": "retain",
+      "bounded_model": "(5, 2)"
+    },
+    {
+      "number": 59,
+      "id": 72536,
+      "answer": "re–fa–re",
+      "key": "A",
+      "reason": "Ends re; fa is above mi in same octave and meets center criterion.",
+      "action": "retain"
+    },
+    {
+      "number": 60,
+      "id": 72538,
+      "answer": "Nada kedua mi menjadi fa; nada pertama, terakhir, dan durasi tetap.",
+      "key": "D",
+      "reason": "Mi changes to fa at second position; same endpoints and durations as specified.",
+      "action": "revise"
+    },
+    {
+      "number": 61,
+      "id": 72540,
+      "answer": "do–fa–sol–fa–do.",
+      "key": "B",
+      "reason": "Symmetry and invariant ends force both positions2 and4 changed alike, alongside required central sol.",
+      "action": "revise",
+      "bounded_model": "['DFSFD']"
+    },
+    {
+      "number": 62,
+      "id": 72542,
+      "answer": "2–4–1–3",
+      "key": "C",
+      "reason": "Ends2 and3 fix remaining1 and4; 2-4-1-3 includes exactly one descent.",
+      "action": "retain",
+      "bounded_model": "[(2, 4, 1, 3)]"
+    },
+    {
+      "number": 63,
+      "id": 72544,
+      "answer": "8 ketukan dan 6 awal nada",
+      "key": "C",
+      "reason": "Original and reversed each four beats and three attacks; total8/6.",
+      "action": "retain",
+      "bounded_model": "(8, 6)"
+    },
+    {
+      "number": 64,
+      "id": 72546,
+      "answer": "mi–re–do",
+      "key": "D",
+      "reason": "Shift re-mi-fa down one to do-re-mi, reverse gives mi-re-do.",
+      "action": "retain",
+      "bounded_model": "[3, 2, 1]"
+    },
+    {
+      "number": 65,
+      "id": 72548,
+      "answer": "Tidak. Setelah dua perubahan antara do dan mi, bunyi akhir harus kembali do.",
+      "key": "B",
+      "reason": "For binary pitch sequence, two changes returns original do, contradicting mi ending; distractor paths have three, two but wrong ending, or one change.",
+      "action": "revise",
+      "bounded_model": "[]"
+    },
+    {
+      "number": 66,
+      "id": 72550,
+      "answer": "A–B–C",
+      "key": "B",
+      "reason": "A ends re requires B, then B ends mi requires C, only A-B-C.",
+      "action": "retain",
+      "bounded_model": "[('A', 'B', 'C')]"
+    },
+    {
+      "number": 67,
+      "id": 72552,
+      "answer": "2",
+      "key": "D",
+      "reason": "Do first, second do nonfinal, re before mi; permitted DDRM and DRDM only.",
+      "action": "retain",
+      "bounded_model": "[('D', 'D', 'R', 'M'), ('D', 'R', 'D', 'M')]"
+    },
+    {
+      "number": 68,
+      "id": 72554,
+      "answer": "3",
+      "key": "A",
+      "reason": "Position2 can be2,3,4 as left rises to5; right forced descending remaining values.",
+      "action": "retain",
+      "bounded_model": "3"
+    },
+    {
+      "number": 69,
+      "id": 72556,
+      "answer": "sol 1, mi 1, re 2, do 2 ketukan",
+      "key": "A",
+      "reason": "Reverse pitches only, preserve position lengths1,1,2,2: sol1,mi1,re2,do2.",
+      "action": "retain",
+      "bounded_model": "[('S', 1), ('M', 1), ('R', 2), ('D', 2)]"
+    },
+    {
+      "number": 70,
+      "id": 72558,
+      "answer": "do–re–mi–diam–do",
+      "key": "D",
+      "reason": "Swap rest at3 and mi at4 preserves sounding relative order and moves rest one right.",
+      "action": "retain",
+      "bounded_model": "'DRM_D'"
+    },
+    {
+      "number": 71,
+      "id": 72560,
+      "answer": "nada pertama P=4 dan Q=2, jadi sudah berbeda",
+      "key": "D",
+      "reason": "Reverse P 4-2-3-1 vs shifted Q2-4-3-5; first differs, third coincides.",
+      "action": "retain",
+      "bounded_model": "([4, 2, 3, 1], [2, 4, 3, 5])"
+    },
+    {
+      "number": 72,
+      "id": 72562,
+      "answer": "Tiga.",
+      "key": "C",
+      "reason": "Mirrored interior pairs contain exactly one re pair; outer of those pairs free do/mi only when inner pair re, three in all.",
+      "action": "revise",
+      "bounded_model": "3"
+    },
+    {
+      "number": 73,
+      "id": 72564,
+      "answer": "tidak ada; setelah C, dua jenis berbeda paling banyak memberi 3+2 awal sehingga total 6",
+      "key": "C",
+      "reason": "C one plus maximum distinct remaining A3+B2 yields6, cannot7.",
+      "action": "retain",
+      "bounded_model": "6"
+    },
+    {
+      "number": 74,
+      "id": 72566,
+      "answer": "Enam awal nada, enam ketukan.",
+      "key": "C",
+      "reason": "Each split held note adds one attack without changing duration, adding two across both, total6/6.",
+      "action": "revise",
+      "bounded_model": "(6, 6)"
+    },
+    {
+      "number": 75,
+      "id": 72568,
+      "answer": "3 jenis; terakhir 2",
+      "key": "A",
+      "reason": "Position sequence2,4,1,2; unique pitches1,2,4, final2.",
+      "action": "retain",
+      "bounded_model": "(3, 2)"
+    },
+    {
+      "number": 76,
+      "id": 72570,
+      "answer": "1–2–1 saja",
+      "key": "B",
+      "reason": "Each at least1 totals3; remaining beat must re for strictly longest, giving1,2,1.",
+      "action": "retain",
+      "bounded_model": "[(1, 2, 1)]"
+    },
+    {
+      "number": 77,
+      "id": 72572,
+      "answer": "A–B–C–D",
+      "key": "A",
+      "reason": "D ends sol with no outgoing card; chain A do-mi, B mi-re, C re-do, D do-sol.",
+      "action": "retain",
+      "bounded_model": "[('A', 'B', 'C', 'D')]"
+    },
+    {
+      "number": 78,
+      "id": 72574,
+      "answer": "3",
+      "key": "A",
+      "reason": "Endpoints sounding do then mi; re can occupy any one of three interior slots, remaining rests.",
+      "action": "retain",
+      "bounded_model": "3"
+    },
+    {
+      "number": 79,
+      "id": 72576,
+      "answer": "1–3–2–3",
+      "key": "C",
+      "reason": "Reverse 3,1,2,1 and substitute1↔3 gives1,3,2,3.",
+      "action": "retain",
+      "bounded_model": "[1, 3, 2, 3]"
+    },
+    {
+      "number": 80,
+      "id": 72578,
+      "answer": "16 ketukan, 9 awal nada; A dan B sama lama tetapi A lebih banyak awal",
+      "key": "B",
+      "reason": "A2+3+1+1+1=8 beats/5 attacks; B4×2=8 beats/4 attacks; combined16/9.",
+      "action": "retain",
+      "bounded_model": "(8, 8, 9)"
+    },
+    {
+      "number": 81,
+      "id": 72580,
+      "answer": "P; R menunjukkan arah umum tetapi belum durasi dan nama nada pasti",
+      "key": "D",
+      "reason": "P supplies note names and durations; contour R without legend cannot specify exact pitch and rhythm.",
+      "action": "retain"
+    },
+    {
+      "number": 82,
+      "id": 72582,
+      "answer": "mi–sol–do",
+      "key": "C",
+      "reason": "Sol middle highest, mi first and do last to satisfy descending end vs start.",
+      "action": "retain",
+      "bounded_model": "[(3, 5, 1)]"
+    },
+    {
+      "number": 83,
+      "id": 72584,
+      "answer": "7",
+      "key": "C",
+      "reason": "A consumes4 beats, B do starts5 and holds through6, B re starts7.",
+      "action": "retain",
+      "bounded_model": "7"
+    },
+    {
+      "number": 84,
+      "id": 72586,
+      "answer": "Keduanya sama banyak jenis, tetapi hubungan antara nada kedua dan ketiga pada P naik, pada Q turun.",
+      "key": "B",
+      "reason": "P up/up/down vs Q up/down/down; middle transition differs, both same three pitch types.",
+      "action": "revise",
+      "bounded_model": "((1, 1, -1), (1, -1, -1))"
+    },
+    {
+      "number": 85,
+      "id": 72588,
+      "answer": "2",
+      "key": "A",
+      "reason": "Symmetric ends do, two inner mirrored pairs re and mi in either arrangement, two.",
+      "action": "retain",
+      "bounded_model": "2"
+    },
+    {
+      "number": 86,
+      "id": 72590,
+      "answer": "13 ketukan, 4 diam",
+      "key": "C",
+      "reason": "A+B+A totals11 beats plus two extra rests=13. Internal rests2 and inserted2=4.",
+      "action": "retain",
+      "bounded_model": "(13, 4)"
+    },
+    {
+      "number": 87,
+      "id": 72592,
+      "answer": "2",
+      "key": "C",
+      "reason": "Start pitch1 can shift +1 or+2 while max3 stays≤5; exactly two.",
+      "action": "retain",
+      "bounded_model": "[1, 2]"
+    },
+    {
+      "number": 88,
+      "id": 72594,
+      "answer": "do–sol–mi–re",
+      "key": "A",
+      "reason": "Second sol last re; remaining do and mi with do lower forces do-sol-mi-re.",
+      "action": "retain",
+      "bounded_model": "[(1, 5, 3, 2)]"
+    },
+    {
+      "number": 89,
+      "id": 72596,
+      "answer": "Dua pasangan: A–D dan B–C.",
+      "key": "D",
+      "reason": "Duration target9 selects A-D3+6 and B-C4+5, both attack count5, no other pairs.",
+      "action": "revise",
+      "bounded_model": "[('A', 'D'), ('B', 'C')]"
+    },
+    {
+      "number": 90,
+      "id": 72598,
+      "answer": "hanya perubahan pertama membalik urutan nada; kedua mengubah dinamika",
+      "key": "A",
+      "reason": "Reversing do-mi-sol yields sol-mi-do; softer same order changes dynamics only.",
+      "action": "retain"
+    },
+    {
+      "number": 91,
+      "id": 72600,
+      "answer": "2",
+      "key": "D",
+      "reason": "Outer durations1 and2 sum3; middle sum3 requires1,2 or2,1.",
+      "action": "retain",
+      "bounded_model": "[(1, 1, 2, 2), (1, 2, 1, 2)]"
+    },
+    {
+      "number": 92,
+      "id": 72602,
+      "answer": "hasil do–re–re–do, 4 ketukan dan 2 jenis nada",
+      "key": "C",
+      "reason": "Delete center mi one beat leaving do-re-re-do, four starts, four beats and two types.",
+      "action": "retain",
+      "bounded_model": "(4, 2)"
+    },
+    {
+      "number": 93,
+      "id": 72604,
+      "answer": "A–B–C–B–A saja",
+      "key": "D",
+      "reason": "Fixed endpoints A, middle B,B,C must put C between two B; single arrangement A-B-C-B-A.",
+      "action": "retain",
+      "bounded_model": "[('A', 'B', 'C', 'B', 'A')]"
+    },
+    {
+      "number": 94,
+      "id": 72606,
+      "answer": "Q menaikkan setiap tempat satu dan mempertahankan arah gerak P",
+      "key": "B",
+      "reason": "Each position shifted exactly +1; contour up/down/up preserved; no equal semitone claim.",
+      "action": "retain",
+      "bounded_model": "([1, 1, 1, 1], True)"
+    },
+    {
+      "number": 95,
+      "id": 72608,
+      "answer": "Dua.",
+      "key": "A",
+      "reason": "Mi middle pair can occupy2/3 or2/4, not3/4 as final5 then triple mi.",
+      "action": "revise",
+      "bounded_model": "2"
+    },
+    {
+      "number": 96,
+      "id": 72610,
+      "answer": "versi berakhir do pada tempo 80 dengan semua bagian lain sama P",
+      "key": "C",
+      "reason": "Compare closing do vs re at same tempo80 retaining all remaining conditions, isolates closing note.",
+      "action": "retain"
+    },
+    {
+      "number": 97,
+      "id": 72612,
+      "answer": "do dan mi",
+      "key": "D",
+      "reason": "Start positions P1,2,4 vs Q1,3,4, common do and mi attacks.",
+      "action": "retain",
+      "bounded_model": "([1, 2, 4], [1, 3, 4])"
+    },
+    {
+      "number": 98,
+      "id": 72614,
+      "answer": "8 awal nada, 4 pergantian",
+      "key": "C",
+      "reason": "ABAB pitches D-R-R-D-D-R-R-D, eight separate starts and four pitch changes within cards.",
+      "action": "retain",
+      "bounded_model": "(8, 4)"
+    },
+    {
+      "number": 99,
+      "id": 72616,
+      "answer": "Dua: re–mi atau mi–re.",
+      "key": "D",
+      "reason": "Blocks do and sol fixed endpoints; two interior equal-size blocks re and mi can swap, two sequences.",
+      "action": "revise",
+      "bounded_model": "[('D', 'R', 'M', 'S'), ('D', 'M', 'R', 'S')]"
+    },
+    {
+      "number": 100,
+      "id": 72618,
+      "answer": "2 motif; keduanya empat nada dan empat jenis",
+      "key": "B",
+      "reason": "Two middle positions must re and mi in either order, four attacks and four distinct pitch names.",
+      "action": "retain",
+      "bounded_model": "2"
+    }
+  ]
+}

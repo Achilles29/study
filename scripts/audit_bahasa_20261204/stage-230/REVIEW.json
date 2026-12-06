@@ -1,0 +1,78 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "691a200f10402beaddccb160eb4752e72b0225a92bb136fff239d73542b884be",
+  "questions_read": 100,
+  "questions_reauthored": 84,
+  "questions_retained": 16,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "feaf211a027e0ffbf8f25e028ddcda2a5b3626c55265bdf623769c73feeaee20",
+  "findings": "All100 read;84 revised16 retained. Reframe original schematic place names/route conditions as abstract toy letter boards A-I and ordinary English direction vocabulary. #14/32/41/54/61/65/70/73/77/80/85/89/93/95/98/100 original map refs replaced, exact source/native pixels recorded and old files preserved. #17/43/56/66/68/76/84 distinguish orientation relative to body from fixed cardinal axes, #63/71/78/96 marker order, #64 abstract reverse card composition, #69/75/79/87 displacement, #81/82/99 turn algebra, #83 first green arrow instead of route availability, #90/91/93 lengths and time. Six new figures used by18 questions, including variants no-E, no-D-A, G→H, with one-way footer corrected v2. Shared40 SD4 English03 complete remaining rows from stage227; no double count. Hard40 independently checked.",
+  "images": {
+    "source_image_references": 16,
+    "kept_numbers": [],
+    "detached_numbers": [
+      14,
+      32,
+      41,
+      54,
+      61,
+      65,
+      70,
+      73,
+      77,
+      80,
+      85,
+      89,
+      93,
+      95,
+      98,
+      100
+    ],
+    "new_numbers": [
+      9,
+      14,
+      18,
+      32,
+      41,
+      54,
+      61,
+      65,
+      70,
+      73,
+      77,
+      80,
+      85,
+      89,
+      93,
+      95,
+      98,
+      100
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "749c5a82fd6efe856d746eda9fe3e1cbf256351d7179f3e7b20ae4536e2c3c09",
+    "detached_media_sha256": "da311ca75af8b1dbaca8b860fc2b58d8feb80736cf8b7b17f10b155980629cf3",
+    "media_source_sha256": "3b544d61be0895097403187bb762a06678abf2fcfa9fe80d7a6399891107fc70",
+    "media_native_sha256": "416d47b498d4c9d11952758f4819d7c280c2d337351d4094a9d36cf8ac4cfc3b",
+    "media_design_sha256": "be4a23317c46f2e04fe482b8f49d89761b4291233a862cf5f9584a882e918490",
+    "visual_review": "Original Learning Park diagram visually checked and exact native/source pixels recorded before detaching16 refs. Six new diagrams checked: three word cards, compass, abstract normal 3×3 board A-I, E omitted, D-A omitted, G→H single direction. Footer of one-way v2 adjusted for readability; v1 preserved. Eighteen references; source/native pixels exact.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/",
+    "guide_read": "Original RESEARCH, prior English2025 Fase B CP046 local grade3 sem2 unit6, British Council Maps and directions and directions language as recorded in original research. Concrete vocabulary, left/right vs fixed compass, before/after, toy board movement and abstract finite constraints, not real place routing."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct direction vocabulary,30 two relations, statements and turns,40 toy-grid relative position, finite sequence, turn composition, minimal moves, bounded conditions and duration",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique existing IDs reviewed,40 shared additional rows synchronized without double counting.",
+    "84 revised,16 retained; six new diagrams used in18 references; sixteen old references detached with no old file deleted.",
+    "Difficulty editorial, not empirical Olympiad calibration; higher difficulty combines evidence rather than advanced English."
+  ]
+}

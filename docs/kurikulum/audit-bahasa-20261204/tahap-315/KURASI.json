@@ -1,0 +1,50 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "016b86cadcd4900148eea9e8d8f67c618732b13de5f5e3c5aed622f1594b46b0",
+  "questions_read": 100,
+  "questions_reauthored": 67,
+  "questions_retained": 33,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "9a63197f6547a27a73f9f2f0209b478a063c7b827c6a77ee991abee27c3b0537",
+  "findings": "All original/final 100 read. Revise unnatural repeated distractors and strengthen 23 difficult items: exact two of three attributes, weighted scores and intersection, conditional changes, priority, observing partial data, domain changes, test selection, count and minimal changes. Fictional paper cards and shape models only. No access control, intrusion, alarm manipulation or operational security exercise. Preserve all scopes; shared SD4, SD5/6 and SMP7/8 coding.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      62,
+      82,
+      94
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "ede1ee5b8ddc168622ad33d4d4f807c57c35895894c9923eb1666b8696893119",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "d871a14e33ce4cd97597d44732894dd7b97f067f1b1145270191a7d330682853",
+    "media_native_sha256": "794e867deefb3020ead63e7f275612ca4132075850ca5170996de89351e7c495",
+    "media_design_sha256": "881693f9cbe896598ab18d7eaa5ee08da73fb601a2b74e2e187741151013dccd",
+    "visual_review": "Three newly authored diagrams visually reviewed and native pixel matches; original packet had no pictures.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "Original RESEARCH.md semester1 unit3, local enrichment below official Fase C",
+    "support_sources": [
+      "https://studio.code.org/unplugged/unplug6.pdf",
+      "https://www.csunplugged.org/en/topics/kidbots/whats-it-all-about/",
+      "https://kurikulum.kemendikdasmen.go.id/koding-ka"
+    ],
+    "guide_read": "Original research on conditions, logical alternatives, first matching branch, small complete test cases; local Fase B enrichment, not claimed mandatory national programming curriculum."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic condition checks,30 joined conditions and branch choices,40 constraints, inverse inference, enumeration and test design",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 226 shared rows across five packets.",
+    "Editorial tier and reasoning checks; no empirical Olympiad calibration."
+  ]
+}

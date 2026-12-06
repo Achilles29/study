@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "2ce076325133a4315b31840f3b2066fc9124bfb91bf1e559e4eda4d5c34b0461",
+  "questions_read": 100,
+  "questions_reauthored": 68,
+  "questions_retained": 32,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "49d5041c237327781671cb03cd32b8442ce32301e09b3073855701ff83f646e2",
+  "findings": "All 100 originals, all options, keys, explanation and original PNG reviewed. 68 revised,32 retained per-ID. Natural language, limited candidate sets, combination, matching, certainty vs possibility, truth conditions and contradiction. Replace hidden physical objects, key/door matching, access permissions, testing access, location-search, and code-specific guessing with paper shape, color/number, and labels (#1/4/12/16/17/22/29/32/37/39/42/45/49/51/59/62/63/69/70/71/77/80/82/85/94/95/100). #80/#100 only distinguish small abstract printed motifs/shapes; no accounts, credentials, sites, machines, access or operational workflow. #63 explicitly all three labels wrong; #67 exact two true, #68 one true, #69 opposite statements, #73 constrained sum, #74 complete candidate list, #77 scope, #86 contradiction, #87 exact two true possibilities, #89 insufficient labels, #97 counterexample, #99 redundant transitive condition. No real-person accusations or profiling.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      8,
+      34,
+      68
+    ],
+    "new_numbers": [
+      1,
+      5,
+      30,
+      48,
+      56,
+      79,
+      83
+    ],
+    "new_source_count": 7,
+    "retained_media_sha256": "8ff409e7c4eec637d56d9831e8b41335b6a29ab5bbd395e72cfd5528ed96e1be",
+    "media_source_sha256": "81589cb93eff1b135f2aeba2e9de0738bd39613be6074a3ef6836639d4fcd205",
+    "media_native_sha256": "e12ccd06494911347201b43bbdd197f686f82b345d2297ded9688fb2c1a5b03a",
+    "media_design_sha256": "a1c27a6194223a2c2aad1d624bab6e78a750a614c8aeba1c2616b47953a5419e",
+    "visual_review": "Original four-card PNG and seven new original shape/number illustrations individually viewed; all labels, attributes, and native pixels matched. No actual keys, access diagrams, site layouts or technical instructions.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://nrich.maths.org/problems/name-children",
+    "guide_read": "Local Fase A semester2 Unit5 and original RESEARCH.md read. Earlier pedagogical research NRICH Name the Children ages5–7, https://nrich.maths.org/problems/coloured-squares; principles of candidate matching and checking multiple conditions, not real-person identification. Original fictional labels and drawn cards, not national standalone curriculum."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 simple elimination and attributes;30 two-to-three criteria, matching, implications and scope;40 multi-constraint matching, exact truth counts, counterexamples, contradictions and finite paper motif reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,68 revised,32 retained. No new IDs.",
+    "Three original references and seven new static diagrams. Original files preserved.",
+    "Pure educational card and shape logic, not access or search workflows, no actual personal data.",
+    "Local enrichment not standalone compulsory subject. Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

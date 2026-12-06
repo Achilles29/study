@@ -1,0 +1,59 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "9c4f83ef86063c54162e53c9a95f334db96970c2124352d5a67591c0eb57b92d",
+  "questions_read": 100,
+  "questions_reauthored": 64,
+  "questions_retained": 36,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "b8a44df73c6ad9e467b229b9ccf8fe25c215e4d046a7f5c174a6af12a47639e7",
+  "findings": "All 100 original prompts, options, keys and explanations read individually. 36 valid items retained;64 revised for natural phrasing, contributions, safe tasks, consent, shared goals, which tasks remain and actual versus planned outcomes. #99 original arithmetic anomaly: four pots + two labels + two papers = eight not seven; revised stem, alternatives and explanation with L1/L2 explicit. #74 uses adult support and table alternative; #92 abstract display fields instead of room sites. Twelve old refs kept and four new illustrations checked.",
+  "images": {
+    "source_image_references": 12,
+    "kept_numbers": [
+      3,
+      13,
+      25,
+      32,
+      39,
+      49,
+      56,
+      61,
+      68,
+      77,
+      88,
+      99
+    ],
+    "new_numbers": [
+      64,
+      76,
+      87,
+      92
+    ],
+    "new_source_count": 4,
+    "retained_media_sha256": "e96f46efbd421abfb397793e516e8b6c2bcbadc3a6273e33454ede59e7c6f08b",
+    "media_source_sha256": "018360741840e57c633cdf928e35e7b7b8784b02fe7b3548fc6a7515bb0c96ad",
+    "media_native_sha256": "50a3a8f20381a636c9e2151e0a06a619de819a4bb218480452f8389f694d1f6e",
+    "media_design_sha256": "1b7cce6b0d333d499ff5acb0ad1c9860dc92fce8d04229bc983a3f53c368251e",
+    "visual_review": "Original activity chart viewed; four new illustrations viewed on contact sheet: four pots, three alternative label repairs, two trials, four abstract display choices. Source and native pixels identical. All old refs kept.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/pendidikan-pancasila.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33626/1/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Earlier stage25 Panduan Pendidikan Pancasila2025 lines240–244,1666–1700,1769–1800: Fase A Fase A NKRI: nearby environment and cooperation in diversity. Local semester2 unit06. Original RESEARCH.md records official guide printed pages11,26–29 and 2023 textbook pages155–161. Older Pusat Penguatan Karakter resource used for concept only, not current curricular structure.. Earlier official June2026 clarification only religious CP changes. Local sequence not national chapter mandate."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct cooperation, purpose, safe participation;30 roles, progress, communication and evidence;40 schedules, task covers, permutations, conditions and evaluation",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 64 revised and 36 retained without version change. No new questions.",
+    "Twelve original activity-chart references kept; four new illustrations. No original files removed.",
+    "Light safe tasks suitable for children, adult support for risks and heavy work. Fictional numbers and constraints are not standards for real-world work or character.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

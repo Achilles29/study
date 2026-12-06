@@ -1,0 +1,61 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "7799171ebd762fc07aad04a553f7898195f7df6f2f2ffbe84ef23bbfafc9c956",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_review_extent": "All100 old prompts, options, keys and explanations examined. All100 refer to just five distinct picture hashes, every chart shows four fruit categories and ten selections. Easy/medium repeat six patterns, hard eight including direct count/least category, often claiming a number of children although legend only indicates one selection. All five visual variants opened and 100 source/native image pairs checked pixelwise. New items span collecting data, grouping, tally, pictogram, comparison, missing/corrected records, duplicate choices, legends, category constraints and limited inference; some use text symbols, some text lists and 20 retain the original charts with varied questions.",
+  "selected_post_reading_corrections": {
+    "25": "Use classification by explicit function instead of generic addition.",
+    "28": "Show pictogram and compare changed row lengths.",
+    "42": "Clarify one record per watered pot per day.",
+    "47": "Use book category consistently.",
+    "56": "Ask for a count record instead of a pictogram if options are counts.",
+    "67": "Specify exactly nine observed children.",
+    "70": "Require actual additional selections rather than unexplained symbols.",
+    "77": "Explicit one-choice assumption.",
+    "89": "Require additional selections rather than fabricating marks.",
+    "100": "Specify that three equal categories include bananas.",
+    "78": "Correct typo Krayon.",
+    "86": "Specify the two independent grouping schemes.",
+    "88": "Replace repeated conclusion with conditional maximum problem.",
+    "94": "Correct total to14 and ensure unique valid tuple.",
+    "99": "Infer equal additions from total, then read largest group."
+  },
+  "images": {
+    "kept_numbers": [
+      1,
+      7,
+      15,
+      21,
+      27,
+      31,
+      38,
+      46,
+      52,
+      60,
+      61,
+      65,
+      70,
+      74,
+      77,
+      81,
+      85,
+      89,
+      93,
+      100
+    ],
+    "visual_review": "Five picture variants in counts order apel/pisang/jeruk/anggur: A1/2/3/4, B2/3/4/1, C3/4/1/2, D4/3/2/1, E1/4/3/2. One colored circle means one choice, not necessarily one child unless prompt specifies. 20 references kept (four per variant). 80 repetitive references detached without deleting original assets. Some other questions use inline Unicode pictograms or tallies.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/matematika.md",
+    "pdf_sha256": "0b35d66142f98d3d3c3afa299cfb30085bc8e314e2b2086964ae216e2045f306",
+    "actually_read": "Panduan matematika2025 extracted lines716–723, Fase A analysis of data; local semester2 topic4.",
+    "limits": "Sort, group, compare, present data by tallies and pictograms with at most four categories. Simple two-to-one symbol scale used only with explicit legend and even counts; optional enrichment not claimed national class1 mandated. No empirical Olympiad calibration."
+  },
+  "limits": [
+    "One additional material reauthored; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved;20 retained media references and80 detached without deleting files."
+  ]
+}

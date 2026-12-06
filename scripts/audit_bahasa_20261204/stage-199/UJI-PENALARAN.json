@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "3a0332f63f763c44a32e7ed12dc11ca7f66e477117b9cfb2d997c0f014cade31",
+  "scope": "Independent reasoning and bounded enumeration for all forty difficult items; editorial calibration only.",
+  "records": [
+    {
+      "number": 61,
+      "id": 65562,
+      "key": "D",
+      "answer": "Mira dan Nala.",
+      "reason": "Mira teacher refutes A exclusively fishermen; Nala tailor refutes B exclusively gardeners."
+    },
+    {
+      "number": 62,
+      "id": 65564,
+      "key": "C",
+      "answer": "A dan C.",
+      "reason": "A landscape photo, C teacher narrative; B table of contents alone."
+    },
+    {
+      "number": 63,
+      "id": 65566,
+      "key": "A",
+      "answer": "3 halaman.",
+      "reason": "Only valid chain laut<bukit<cerita<sumber, three positions changed."
+    },
+    {
+      "number": 64,
+      "id": 65568,
+      "key": "C",
+      "answer": "A tidak mengganti sajian pada dua hari itu; pada B perubahan pilihan tercatat tetapi sebab tunggal cuaca belum terbukti.",
+      "reason": "A stable, B changes; no exclusive causal evidence for B."
+    },
+    {
+      "number": 65,
+      "id": 65570,
+      "key": "B",
+      "answer": "Lima gambar pesisir di A dan empat gambar pegunungan di B.",
+      "reason": "Series of five only fits A, B fits four, no split."
+    },
+    {
+      "number": 66,
+      "id": 65572,
+      "key": "D",
+      "answer": "Berapa jenis pekerjaan berbeda yang dicatat pada setiap album, dan apakah cakupannya dapat dibandingkan.",
+      "reason": "Examples count not distinct occupations or comparable population."
+    },
+    {
+      "number": 67,
+      "id": 65574,
+      "key": "D",
+      "answer": "Ciri visual tiap panel dapat dicatat, tetapi pekerjaan warga belum dapat dipastikan.",
+      "reason": "Images do not document actual occupations."
+    },
+    {
+      "number": 68,
+      "id": 65576,
+      "key": "C",
+      "answer": "1 gambar.",
+      "reason": "Disjoint worst-case requirement 9 of 10."
+    },
+    {
+      "number": 69,
+      "id": 65578,
+      "key": "A",
+      "answer": "Hujan tampak berkaitan dengan pemindahan pada tiga kunjungan, tetapi berada di bawah atap tidak selalu membuktikan sedang hujan.",
+      "reason": "One counterexample on clear day; cannot infer rain from goods indoors."
+    },
+    {
+      "number": 70,
+      "id": 65580,
+      "key": "A",
+      "answer": "Gabungan A dan B mencukupi; C baru dapat menjadi sumber tunggal jika izin diperoleh.",
+      "reason": "A and B allowed cover both categories; C lacks permission."
+    },
+    {
+      "number": 71,
+      "id": 65582,
+      "key": "D",
+      "answer": "Dua ilustrasi di dua bingkai dan tiga ilustrasi di album.",
+      "reason": "All five distinct illustrations fit two singles plus three."
+    },
+    {
+      "number": 72,
+      "id": 65584,
+      "key": "C",
+      "answer": "Catat buku baru milik D, tetapi kegiatan dan alasannya belum diketahui berubah; keterangan A, B, C tetap.",
+      "reason": "New possession not proof new choice or others affected."
+    },
+    {
+      "number": 73,
+      "id": 65586,
+      "key": "A",
+      "answer": "Ada empat hari cerah, tetapi tidak ada empat hari cerah berturut-turut.",
+      "reason": "Four clear days in two runs of length2."
+    },
+    {
+      "number": 74,
+      "id": 65588,
+      "key": "B",
+      "answer": "Hari 3 dan 4 Rani; hari 4 Sari tidak diperlukan untuk menentukan klaim ini.",
+      "reason": "Sari already two; Rani one, third no requires fourth."
+    },
+    {
+      "number": 75,
+      "id": 65590,
+      "key": "D",
+      "answer": "Pasangan A-B, A-C, maupun B-C.",
+      "reason": "Every pair covers all three required source types."
+    },
+    {
+      "number": 76,
+      "id": 65592,
+      "key": "D",
+      "answer": "Tiga jenis; belum terbukti hanya tiga pekerjaan ada di pesisir.",
+      "reason": "Union of example types three, not exhaustive population."
+    },
+    {
+      "number": 77,
+      "id": 65594,
+      "key": "C",
+      "answer": "Kedua foto dapat benar karena cakupan gambar berbeda.",
+      "reason": "Distinct views of one region can show different features."
+    },
+    {
+      "number": 78,
+      "id": 65596,
+      "key": "B",
+      "answer": "Sedikitnya dua keluarga memilihnya pada kedua keadaan; belum terbukti alasan mereka sama atau hanya karena cuaca.",
+      "reason": "Two observed choices shared, reasons unknown."
+    },
+    {
+      "number": 79,
+      "id": 65598,
+      "key": "D",
+      "answer": "6 memuat bangunan; 10 gambar seluruhnya.",
+      "reason": "Six nature include two buildings; four further built-only."
+    },
+    {
+      "number": 80,
+      "id": 65600,
+      "key": "A",
+      "answer": "0 halaman.",
+      "reason": "Story intersection one; four story pages plus four photos."
+    },
+    {
+      "number": 81,
+      "id": 65602,
+      "key": "C",
+      "answer": "Perubahan tempat tidak selalu mengubah sajian; sajian dapat berubah tanpa pindah tempat karena ketersediaan bahan.",
+      "reason": "A and B independently refute both universal claims."
+    },
+    {
+      "number": 82,
+      "id": 65604,
+      "key": "A",
+      "answer": "Gabungan buku memiliki lima gambar tiap jenis, cukup dengan menyisakan satu gambar tiap jenis.",
+      "reason": "Each category total five, one extra."
+    },
+    {
+      "number": 83,
+      "id": 65606,
+      "key": "C",
+      "answer": "3 catatan, misalnya P/Q untuk hal pertama dan P/R untuk hal kedua.",
+      "reason": "Minimum source combinations for two comparisons."
+    },
+    {
+      "number": 84,
+      "id": 65608,
+      "key": "D",
+      "answer": "Ya untuk Desa A; belum pasti untuk Desa B.",
+      "reason": "Image A2 rain; B1 or2."
+    },
+    {
+      "number": 85,
+      "id": 65610,
+      "key": "C",
+      "answer": "Pesisir, pesisir, perbukitan, perbukitan.",
+      "reason": "Unique order satisfying two adjacent B, first P and last B."
+    },
+    {
+      "number": 86,
+      "id": 65612,
+      "key": "B",
+      "answer": "Tidak ada, kedua album bersama mencukupi.",
+      "reason": "Three nature photos and two job narratives."
+    },
+    {
+      "number": 87,
+      "id": 65614,
+      "key": "C",
+      "answer": "Kedua lingkungan dapat terkait dengan sumber pangan berbeda, tetapi tidak menentukan seluruh makanan warga.",
+      "reason": "Local and externally acquired foods in both narratives."
+    },
+    {
+      "number": 88,
+      "id": 65616,
+      "key": "A",
+      "answer": "Sedikitnya 5 dan sebanyak-banyaknya 8.",
+      "reason": "Intersection size zero through three gives union range."
+    },
+    {
+      "number": 89,
+      "id": 65618,
+      "key": "B",
+      "answer": "C memenuhi kedua syarat; A dan B belum memenuhi syarat lengkap.",
+      "reason": "C has permission and caption, A lacks caption, B permission."
+    },
+    {
+      "number": 90,
+      "id": 65620,
+      "key": "B",
+      "answer": "Dua laut di A, tiga rumah di B.",
+      "reason": "Only listed choice meets both classification and page capacities."
+    },
+    {
+      "number": 91,
+      "id": 65622,
+      "key": "A",
+      "answer": "P dan Q berbeda tempat serta hari; P dan R menunjukkan perubahan pada desa yang sama tanpa menetapkan sebab.",
+      "reason": "Compare same village on different days; no causal assertion."
+    },
+    {
+      "number": 92,
+      "id": 65624,
+      "key": "C",
+      "answer": "Satu halaman P untuk empat foto lain.",
+      "reason": "P holds four remaining photos; Q only three."
+    },
+    {
+      "number": 93,
+      "id": 65626,
+      "key": "D",
+      "answer": "Penulis mengganti alasan yang dinyatakan dengan dugaan; tiga hari sejuk sebelumnya masih memakai singkong, sehingga cuaca sejuk saja belum cukup membuktikan perubahan pilihan.",
+      "reason": "Explicit reported reason availability; same cool weather previously had different outcome."
+    },
+    {
+      "number": 94,
+      "id": 65628,
+      "key": "A",
+      "answer": "Sari nelayan, Riko guru, Nala perajin.",
+      "reason": "Unique assignment across distinct roles."
+    },
+    {
+      "number": 95,
+      "id": 65630,
+      "key": "C",
+      "answer": "Dua contoh sama, satu berbeda; tidak membuktikan pedagang tidak lagi ada di daerah tersebut.",
+      "reason": "Changed examples not evidence of changed population."
+    },
+    {
+      "number": 96,
+      "id": 65632,
+      "key": "B",
+      "answer": "Udara dingin.",
+      "reason": "A habit, B not cold and habit taken, C cold."
+    },
+    {
+      "number": 97,
+      "id": 65634,
+      "key": "B",
+      "answer": "6 lembar baru, berkurang 2 dari rencana 8 baru.",
+      "reason": "Two eligible reused sheets replace exactly two new."
+    },
+    {
+      "number": 98,
+      "id": 65636,
+      "key": "B",
+      "answer": "C.",
+      "reason": "Image cloud umbrella becomes sun umbrella, only C."
+    },
+    {
+      "number": 99,
+      "id": 65638,
+      "key": "B",
+      "answer": "Dua keadaan: hangat dengan bahan tersedia, lalu dingin dengan bahan tidak tersedia.",
+      "reason": "Three choice rules produce distinct binary pairs on the stated conditions."
+    },
+    {
+      "number": 100,
+      "id": 65640,
+      "key": "A",
+      "answer": "Catat kenampakan dari gambar dan dua pekerjaan dari cerita, tanpa menganggap semua warga bekerja sama.",
+      "reason": "Landscape image for features, two fictional narratives only for job examples."
+    }
+  ]
+}

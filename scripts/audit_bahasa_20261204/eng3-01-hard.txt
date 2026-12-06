@@ -1,0 +1,40 @@
+61|Nala's card|Intersect age9 with Solo: only Nala remains; Na confirms it, whereas Nina begins Ni and lives Bogor.
+62|Rudi is Ina's uncle. Ina and Tono are cousins.|Ina's mother Mira has male sibling Rudi: uncle. Rudi's child Tono has parent who is sibling of Ina's parent: cousin.
+63|This is my sister, Wina. She is nine.|Speaker switches to Damar; Wina female, his sibling, age9. No change to age.
+64|My mother is Rina, and your mother is Dini.|Tia writes to Lala. Rina is explicitly named as Tia's mother in stimulus; Dini explicitly Lala's mother. My refers Tia, your Lala.
+65|Niko; eight; Jepara|Map what name to Niko, how old to8, where live to Jepara in exact order.
+66|How old are you? What is your mother's name?|Known fields name,Rani; town,Blitar; brother,Aji. Set difference from required five fields is age and mother's name.
+67|Lia, age 9; brother Beni, age 10.|Only Lia has birthday today. Increment8 to9; Beni still10 until next month. Brother unchanged.
+68|Riko lives with his aunt and cousin; his mother lives in another town.|Nuri aunt, Nuri's son Aldi cousin, both with Riko; Dita mother elsewhere. No inferred siblings or changed mother.
+69|uncle, karena Ari saudara laki-laki ibu Sita|Your mother = Sita's mother, my sister = Ari's sibling. Male sibling of parent = uncle.
+70|I am Ara. I am nine. Lino is my brother.|Match name Ara, age9 and sibling Lino labelled male brother, all three.
+71|Farhan mengatakan keluarganya memanggil dirinya Han.|Me in calls me refers same speaker introduced as Farhan. Phonetic resemblance alone insufficient.
+72|change eight to nine|Target A=(Dina,9,Semarang), copy=(Dina,8,Semarang), Hamming distance1 at age.
+73|Mira is Danu's sister, and Riko is Danu's uncle.|Mira explicitly sibling of Danu; Riko father's brother. Age9 vs7 vs25 doesn't replace relationship.
+74|the child's name and the other sister's name|Known: brother count1 and name Tio; sister count2 and one Lina. Missing speaker name and remaining sister name.
+75|Danu is my uncle, and Tia is my cousin.|Ari's parent Rika has brother Danu. Danu's child Tia is cousin from Ari's viewpoint.
+76|2–3–4–1–5–6|Three question-answer adjacent blocks (2,3),(4,1),(5,6); greeting/name precede addressing Tono.
+77|This is Lala. She is eight. Her brother is Roni.|Keep Lala subject and Roni brother; Lala explicitly female and age8; correct he and ten only.
+78|Nisa is older than Lani and younger than Dito.|Age ordering 7<9<11; Nisa is center. Comparisons strict.
+79|Who is Nala's mother? Who is Rafi's grandmother?|Read illustrated tree: mother of Nala is Sari; parent of Rafi Nala; mother of parent Sari. Other pairs point to two different individuals.
+80|Seno lives with his aunt in Kudus; Dita lives with their grandmother in Solo.|Two residence tuples preserved; Seno male and speaker, Dita sister. Aunt/Kudus and grandmother/Solo cannot swap.
+81|Do they live in the same house? How old is Raka?|Same town not same building; known Ina age9 and unknown Raka age. Need both missing facts.
+82|This is my mother, Mira, and my brother, Beni.|Mira mother Beni; same parents Beni and Sasa implies mother Sasa, Beni brother explicitly.
+83|A: Adi; B: Bimo; C: Rina|A claim my children only parent Adi; B refers Rina as sister, so Bimo; C refers Bimo as brother, so Rina.
+84|my grandfather Rudi and my uncle Aji|Her in her father refers mother Lani; mother's father is grandfather. Aji mother's male sibling, uncle.
+85|pertahankan Name: Tia, tukar nilai Age dan Town|Name Tia valid; type mismatch Age town Cirebon and Town number8. Swap only two values.
+86|tinggal bersama Lina belum membuktikan siapa ibu penutur|A family graph with grandmother Nuri and daughters does not select the child's parent. Co-residence is no evidence to disambiguate.
+87|apakah Nala dan Lala berbagi setidaknya satu orang tua|Countermodel: Nala and Beni share parent A, Beni and Lala share parent B, Nala and Lala share neither. Need direct shared-parent fact.
+88|Tono's cousin|Tono child of Rudi, Rudi sister Rina, her child Nita => cousin via given path. Does not claim other possible relations impossible.
+89|What is your brother’s name?|A and B return Rafi, C returns Rudi. Name same all; age differs A/B instead, so only brother's name meets both equality tests.
+90|usia dan rumah sama belum membuktikan mereka kembar atau bersaudara|Age8 and co-residence can hold for unrelated children or relatives; different mother labels no proof of twin status.
+91|Dina and her brother live with their aunt, Rika.|Teacher third-person reporting female Dina uses her brother; two people Dina,Danu share aunt => their aunt.
+92|Riki is speaking about Riko.|Alias graph Ko→Riki (message sender), Ki→Riko (object named); relation brother remains.
+93|Lala is my sister, and Nina and Nuri are her daughters.|Speaker Budi sibling of Lala; Nina and Nuri are children of Lala. My sister and her daughters correct.
+94|Arga is from Solo and now lives in Semarang.|Origin phrase from Solo vs current live in Semarang now. Names not swapped.
+95|What is Bima's aunt's name?|Known mother Dita, sibling Ruri, Ruri lives Solo. Only name of aunt in Bima's Kudus household unspecified.
+96|Bimo: “Rani is my sister.” Rani: “Bimo is my brother.”|Boy first speaker Bimo known explicitly; second speaker Rani. Reciprocal sister/brother terms not changed.
+97|Lia and Raka are siblings; Aldi is their cousin.|Shared parents Lia/Raka establishes siblings; aunt Sinta's son Aldi is cousin to them.
+98|Rini is my grandmother, and Danu is my uncle.|From Nala, Ari is parent; Ari's mother two generations up, Ari's brother uncle.
+99|I am Rudi, age 7. My sister is Nisa, age 9.|Switch I from Nisa to Rudi; male sibling becomes I, former girl now my sister; ages preserved7 and9.
+100|Wina and Dito|Arif is mother's brother and thus uncle; Wina his daughter, Dito sibling same parents hence both children of uncle and cousins of child speaker.

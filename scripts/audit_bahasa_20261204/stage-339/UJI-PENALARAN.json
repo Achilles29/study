@@ -1,0 +1,760 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 50,
+  "plan_sha256": "940447c0ef2378ec00c37d456242bf56727772de471394e1888bce960cd3211a",
+  "scope": "100 individually reasoned keys; bounded package, resource, scheduling, coverage, evidence, and stock models. Fictional cases and no risky practical tasks.",
+  "records": [
+    {
+      "number": 1,
+      "id": 70900,
+      "answer": "Sudut baca dirawat agar nyaman bagi semua pengguna.",
+      "key": "C",
+      "reason": "The room is used by all, so maintenance preserves shared benefit rather than transferring ownership."
+    },
+    {
+      "number": 2,
+      "id": 70902,
+      "answer": "Mencatat usul yang akan dibahas.",
+      "key": "A",
+      "reason": "Recording proposals is the specified skill and relevant contribution."
+    },
+    {
+      "number": 3,
+      "id": 70904,
+      "answer": "Memberi tahu guru atau petugas sekolah.",
+      "key": "B",
+      "reason": "Report from safety to a responsible adult; gathering nearby or delay does not address the hazard."
+    },
+    {
+      "number": 4,
+      "id": 70906,
+      "answer": "Menggambar pada sisi kosong kertas yang disediakan.",
+      "key": "D",
+      "reason": "An already usable blank side replaces demand for a new sheet."
+    },
+    {
+      "number": 5,
+      "id": 70908,
+      "answer": "Mengembalikan alat kelas ke tempat penyimpanan.",
+      "key": "C",
+      "reason": "Shared tools must remain available to subsequent users."
+    },
+    {
+      "number": 6,
+      "id": 70910,
+      "answer": "Hijau.",
+      "key": "D",
+      "reason": "Thursday explicitly corresponds to Hijau."
+    },
+    {
+      "number": 7,
+      "id": 70912,
+      "answer": "Menggunakan air secukupnya sesuai arahan.",
+      "key": "A",
+      "reason": "Use according to need and guidance; continuous flow after finishing wastes water."
+    },
+    {
+      "number": 8,
+      "id": 70914,
+      "answer": "Mendengar alasan kedua teman lalu membahas pilihan.",
+      "key": "D",
+      "reason": "Hearing both reasons supports deliberation instead of excluding a proposer."
+    },
+    {
+      "number": 9,
+      "id": 70916,
+      "answer": "Lembar yang sudah diperiksa dan dinyatakan layak.",
+      "key": "C",
+      "reason": "Label restricts contents to reviewed usable sheets."
+    },
+    {
+      "number": 10,
+      "id": 70918,
+      "answer": "Di tempat penyimpanan yang disepakati dan tidak menghalangi jalan.",
+      "key": "D",
+      "reason": "A storage location that leaves the entrance clear meets both storage and access needs."
+    },
+    {
+      "number": 11,
+      "id": 70920,
+      "answer": "Membicarakan letak yang dapat dibaca pengguna dengan guru.",
+      "key": "D",
+      "reason": "Repositioning with teacher addresses the observed reading barrier."
+    },
+    {
+      "number": 12,
+      "id": 70922,
+      "answer": "Tanggal pengamatan dan keadaan rak pada tanggal itu.",
+      "key": "A",
+      "reason": "Date plus observed condition captures the intended change over time."
+    },
+    {
+      "number": 13,
+      "id": 70924,
+      "answer": "Serahkan kepada guru agar informasi pribadi tidak dipajang.",
+      "key": "D",
+      "reason": "Teacher can separate private information from public display."
+    },
+    {
+      "number": 14,
+      "id": 70926,
+      "answer": "Empat papan selesai, dua belum selesai.",
+      "key": "C",
+      "reason": "Four completed of six planned means two outstanding.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 15,
+      "id": 70928,
+      "answer": "Keduanya sesuai peran masing-masing.",
+      "key": "C",
+      "reason": "Writing and drawing both contributed; neither replaces the other."
+    },
+    {
+      "number": 16,
+      "id": 70930,
+      "answer": "Memberi tahu guru dan menggunakan jalan aman yang ditunjukkan.",
+      "key": "B",
+      "reason": "Location and observed problem are reportable, cause unknown; follow safe route."
+    },
+    {
+      "number": 17,
+      "id": 70932,
+      "answer": "Kepedulian terhadap kepentingan bersama.",
+      "key": "A",
+      "reason": "Shared seating serves all users rather than one group."
+    },
+    {
+      "number": 18,
+      "id": 70934,
+      "answer": "Meminta izin, memakai sesuai kesepakatan, lalu mengembalikannya.",
+      "key": "B",
+      "reason": "Permission, agreed use and return respect the other group's rights."
+    },
+    {
+      "number": 19,
+      "id": 70936,
+      "answer": "“Pakai seperlunya, kembalikan ke tempatnya.”",
+      "key": "A",
+      "reason": "The first instruction both limits use and restores availability."
+    },
+    {
+      "number": 20,
+      "id": 70938,
+      "answer": "Menyampaikan ukuran papan sebelum keduanya mulai menyusun isi.",
+      "key": "C",
+      "reason": "Providing dimensions allows both teams to coordinate."
+    },
+    {
+      "number": 21,
+      "id": 70940,
+      "answer": "Mengingatkan guru bahwa ruangan akan kosong.",
+      "key": "D",
+      "reason": "Reminder is within student role without electrical repair."
+    },
+    {
+      "number": 22,
+      "id": 70942,
+      "answer": "Meja digunakan bergantian sehingga kebersihannya menjadi tanggung jawab bersama.",
+      "key": "A",
+      "reason": "Hygiene of shared furniture affects later users."
+    },
+    {
+      "number": 23,
+      "id": 70944,
+      "answer": "Memberinya kesempatan menyampaikan usul tanpa memaksa.",
+      "key": "D",
+      "reason": "Invite participation without forcing disclosure or speaking."
+    },
+    {
+      "number": 24,
+      "id": 70946,
+      "answer": "Keterangan buku yang digunakan sebagai sumber.",
+      "key": "B",
+      "reason": "Cite the actual book used, not unrelated names or titles."
+    },
+    {
+      "number": 25,
+      "id": 70948,
+      "answer": "Bagian itu belum selesai dan perlu dibahas untuk tindak lanjut.",
+      "key": "C",
+      "reason": "An unfinished area is a pending task, not proof all work failed or finished."
+    },
+    {
+      "number": 26,
+      "id": 70950,
+      "answer": "Menyisakan jalan masuk agar tetap dapat digunakan.",
+      "key": "D",
+      "reason": "Keep shared entrance usable while decorating."
+    },
+    {
+      "number": 27,
+      "id": 70952,
+      "answer": "Setiap anggota dapat memberi sumbangan yang sesuai dengan perannya.",
+      "key": "B",
+      "reason": "Distinct roles enable different skills to contribute."
+    },
+    {
+      "number": 28,
+      "id": 70954,
+      "answer": "“Kalau sudah selesai, tolong kembalikan lem ke rak, ya.”",
+      "key": "B",
+      "reason": "Polite actionable reminder addresses the specific issue without blame."
+    },
+    {
+      "number": 29,
+      "id": 70956,
+      "answer": "Membahas apa yang berjalan baik dan bagian yang perlu diperbaiki.",
+      "key": "A",
+      "reason": "A review of results and improvement points informs the next activity."
+    },
+    {
+      "number": 30,
+      "id": 70958,
+      "answer": "Menyepakati cara merawat taman secara berkala dengan guru.",
+      "key": "A",
+      "reason": "Agreed recurring care sustains a shared resource."
+    },
+    {
+      "number": 31,
+      "id": 70960,
+      "answer": "Tempat dan jenis kegiatan, bukan harinya.",
+      "key": "B",
+      "reason": "Friday unchanged; location and activity changed."
+    },
+    {
+      "number": 32,
+      "id": 70962,
+      "answer": "Menyepakati tugas laporan yang sesuai dan mencatat sumbangannya.",
+      "key": "D",
+      "reason": "Alternative afternoon task exists, can be agreed and credited truthfully."
+    },
+    {
+      "number": 33,
+      "id": 70964,
+      "answer": "Lima papan terlihat terpasang; keadaan dua sisanya perlu dipastikan.",
+      "key": "C",
+      "reason": "Photo shows five; remaining two unknown, not inferable."
+    },
+    {
+      "number": 34,
+      "id": 70966,
+      "answer": "Menyampaikan jadwal yang sama kepada kelompok keempat dan memastikan mereka menerimanya.",
+      "key": "C",
+      "reason": "Group absent must actually receive the same schedule."
+    },
+    {
+      "number": 35,
+      "id": 70968,
+      "answer": "Kotak belum ditemukan di tempat biasa; perlu ditanyakan dan dicari bersama guru.",
+      "key": "D",
+      "reason": "Missing location is evidence, not identity of actor."
+    },
+    {
+      "number": 36,
+      "id": 70970,
+      "answer": "Sebelas dipakai, empat disimpan.",
+      "key": "A",
+      "reason": "Six plus five used, 15 minus 11 left.",
+      "bounded_model": "(11, 4)"
+    },
+    {
+      "number": 37,
+      "id": 70972,
+      "answer": "Dinding yang mudah dibaca, setelah mendapat izin pemasangan.",
+      "key": "D",
+      "reason": "Publicly visible approved placement matches audience and permission."
+    },
+    {
+      "number": 38,
+      "id": 70974,
+      "answer": "Delapan.",
+      "key": "A",
+      "reason": "Six minus two plus four yields eight cleared labels.",
+      "bounded_model": "8"
+    },
+    {
+      "number": 39,
+      "id": 70976,
+      "answer": "Menyesuaikan ukuran poster agar dapat dipasang di tempat yang diizinkan.",
+      "key": "B",
+      "reason": "Adapt poster size to approved board rather than move to disallowed rack."
+    },
+    {
+      "number": 40,
+      "id": 70978,
+      "answer": "Menuliskan Nia sebagai penggambar, Danu sebagai penulis pesan, dan Ica sebagai penyusun poster.",
+      "key": "A",
+      "reason": "The stated contributors have separate drawing, writing and assembly roles."
+    },
+    {
+      "number": 41,
+      "id": 70980,
+      "answer": "Pemakaian kertas baru berkurang tujuh lembar.",
+      "key": "A",
+      "reason": "18 minus 11 = 7 new sheets less; no inventory claim.",
+      "bounded_model": "7"
+    },
+    {
+      "number": 42,
+      "id": 70982,
+      "answer": "Tidak; jumlah rancangan berbeda dan rata-rata perlu dibandingkan.",
+      "key": "C",
+      "reason": "20/20=1, 12/6=2; raw total doesn't show lower usage per task.",
+      "bounded_model": "(Fraction(1, 1), Fraction(2, 1))"
+    },
+    {
+      "number": 43,
+      "id": 70984,
+      "answer": "“Permintaan kertas baru di kelas kami berkurang pada minggu pengamatan.”",
+      "key": "B",
+      "reason": "Evidence pertains only to one class during observation."
+    },
+    {
+      "number": 44,
+      "id": 70986,
+      "answer": "Memakai lembar kosong yang sudah dinyatakan layak; pisahkan bahan lain bersama guru.",
+      "key": "A",
+      "reason": "Usability and privacy require selection, not treating donations as automatically eligible."
+    },
+    {
+      "number": 45,
+      "id": 70988,
+      "answer": "Jumlah alat yang berada di rak bertambah dua.",
+      "key": "C",
+      "reason": "11 minus 9 = 2 more properly stored, one still outside rack.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 46,
+      "id": 70990,
+      "answer": "Dua Paket A.",
+      "key": "D",
+      "reason": "Two A cost 6 and supply 8; single B insufficient, combos above budget.",
+      "bounded_model": "[(2, 0)]"
+    },
+    {
+      "number": 47,
+      "id": 70992,
+      "answer": "Tiga lembar.",
+      "key": "B",
+      "reason": "4+3=7 verified, 10−7=3 deficit; unchecked excluded.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 48,
+      "id": 70994,
+      "answer": "Empat.",
+      "key": "D",
+      "reason": "12−5−3=4 actual balance; planned spend not yet charged.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 49,
+      "id": 70996,
+      "answer": "Membuat dua giliran dengan dua kelompok per giliran dan mengembalikan alat setelah selesai.",
+      "key": "D",
+      "reason": "Capacity two groups at once; two waves cover four.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 50,
+      "id": 70998,
+      "answer": "Sebelas siap, satu tidak layak, tidak ada yang belum diperiksa.",
+      "key": "B",
+      "reason": "Eight ready plus three, one failed, all four resolved.",
+      "bounded_model": "(11, 1)"
+    },
+    {
+      "number": 51,
+      "id": 71000,
+      "answer": "Hapus nama pribadi; pertahankan foto pot dan catatan hasil.",
+      "key": "B",
+      "reason": "Permit requires object image and results but no personal name."
+    },
+    {
+      "number": 52,
+      "id": 71002,
+      "answer": "Memastikan waktu kepada guru, lalu memperbaiki kedua bentuk informasi agar seragam.",
+      "key": "D",
+      "reason": "Conflicting times need authoritative confirmation and consistent correction."
+    },
+    {
+      "number": 53,
+      "id": 71004,
+      "answer": "Memasang dua yang siap dan membawa sisanya untuk diperiksa.",
+      "key": "B",
+      "reason": "Only the inspected pair can be displayed, others await review."
+    },
+    {
+      "number": 54,
+      "id": 71006,
+      "answer": "Memeriksa akses pintu bersama guru dan mempertimbangkan masukan kelompok itu.",
+      "key": "C",
+      "reason": "Potential obstruction must be checked even with majority preference."
+    },
+    {
+      "number": 55,
+      "id": 71008,
+      "answer": "Foto oleh Novi, laporan oleh Edo, pemeriksaan oleh guru.",
+      "key": "B",
+      "reason": "Photographer, report writer and reviewer have distinct roles."
+    },
+    {
+      "number": 56,
+      "id": 71010,
+      "answer": "Setelah kartu dibagikan kepada anggota tersebut dan dapat digunakannya.",
+      "key": "C",
+      "reason": "Larger print provided is not evidence of receipt or usability."
+    },
+    {
+      "number": 57,
+      "id": 71012,
+      "answer": "Setiap kelompok tetap bertanggung jawab atas tempatnya sesuai kesepakatan.",
+      "key": "B",
+      "reason": "Every group's obligation survives other groups completing theirs."
+    },
+    {
+      "number": 58,
+      "id": 71014,
+      "answer": "Sari menulis, Ardi membacakan, dan keduanya diakui sesuai peran.",
+      "key": "C",
+      "reason": "Distribute writing and reading by stated willingness and credit both."
+    },
+    {
+      "number": 59,
+      "id": 71016,
+      "answer": "Kerapian tercatat baik; keterlibatan kelompok belum dapat dinilai.",
+      "key": "C",
+      "reason": "One measure documented, other remains unknown."
+    },
+    {
+      "number": 60,
+      "id": 71018,
+      "answer": "Membicarakan pertukaran atau giliran baru dengan Q dan guru sebelum mengubahnya.",
+      "key": "D",
+      "reason": "Changing existing slots affects Q; consultation before alteration."
+    },
+    {
+      "number": 61,
+      "id": 71020,
+      "answer": "10 kupon.",
+      "key": "D",
+      "reason": "Enumerate package counts; cost10 attained by 2P+2R and all cheaper plans fail.",
+      "bounded_model": "10"
+    },
+    {
+      "number": 62,
+      "id": 71022,
+      "answer": "Dua kelompok; tambahkan satu kartu catatan.",
+      "key": "C",
+      "reason": "Two note cards cap complete groups; six paper needed versus seven; one more card completes.",
+      "bounded_model": "(2, 1)"
+    },
+    {
+      "number": 63,
+      "id": 71024,
+      "answer": "Tidak ada susunan yang memenuhi semua syarat.",
+      "key": "A",
+      "reason": "D Wed forces C Tue, A Mon, B Thu, violates B before D.",
+      "bounded_model": "[]"
+    },
+    {
+      "number": 64,
+      "id": 71026,
+      "answer": "Lima kartu, tiga potong putih.",
+      "key": "C",
+      "reason": "Five yellow usable cap pairs; five white used, three remain.",
+      "bounded_model": "(5, 3)"
+    },
+    {
+      "number": 65,
+      "id": 71028,
+      "answer": "Belum ada usul yang memenuhi ketiga syarat; perlu memperbaiki atau meminta izin bagi usul yang sesuai.",
+      "key": "C",
+      "reason": "Permission/access/budget intersection empty.",
+      "bounded_model": "[]"
+    },
+    {
+      "number": 66,
+      "id": 71030,
+      "answer": "15 berkontribusi, 3 belum tercatat.",
+      "key": "C",
+      "reason": "10+9−4=15 distinct, 18−15=3 not recorded.",
+      "bounded_model": "(15, 3)"
+    },
+    {
+      "number": 67,
+      "id": 71032,
+      "answer": "5 murid.",
+      "key": "D",
+      "reason": "At least 11+10−16=5 intersection; feasible at whole class union.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 68,
+      "id": 71034,
+      "answer": "A, karena 4 dari 6 lebih besar daripada 5 dari 8.",
+      "key": "D",
+      "reason": "4/6 > 5/8 since cross-products 32>30.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 69,
+      "id": 71036,
+      "answer": "14 keikutsertaan, 10 orang.",
+      "key": "B",
+      "reason": "4×2+6=14 entries and 4+6=10 people.",
+      "bounded_model": "(14, 10)"
+    },
+    {
+      "number": 70,
+      "id": 71038,
+      "answer": "12 orang.",
+      "key": "B",
+      "reason": "One duplicate removed and one distinct omission added, net zero.",
+      "bounded_model": "12"
+    },
+    {
+      "number": 71,
+      "id": 71040,
+      "answer": "Akhir giliran 5.",
+      "key": "C",
+      "reason": "Third image needs at least through round4, review thereafter. Feasible review3/4/5 and writing1/2/3.",
+      "bounded_model": "[False, False, True]"
+    },
+    {
+      "number": 72,
+      "id": 71042,
+      "answer": "Dua.",
+      "key": "D",
+      "reason": "U first and K last; middle permutes two orders.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 73,
+      "id": 71044,
+      "answer": "Dua.",
+      "key": "B",
+      "reason": "A Mon yields ABC or ACB, other A placements fail constraints.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 74,
+      "id": 71046,
+      "answer": "Akhir giliran 5.",
+      "key": "C",
+      "reason": "Single writer needs four rounds, final inspection at5; earlier inspection can be at3.",
+      "bounded_model": "[False, False, True]"
+    },
+    {
+      "number": 75,
+      "id": 71048,
+      "answer": "A atau C.",
+      "key": "B",
+      "reason": "B session2, D session1, A and C split, both possible.",
+      "bounded_model": "['A', 'C']"
+    },
+    {
+      "number": 76,
+      "id": 71050,
+      "answer": "Lala menulis, Iwan membaca, Nita menggambar.",
+      "key": "D",
+      "reason": "Nita draws, Lala cannot read so writes, Iwan reads.",
+      "bounded_model": "[('write', 'read', 'draw')]"
+    },
+    {
+      "number": 77,
+      "id": 71052,
+      "answer": "Dua siap; pembuat awal Q dan pemberi perbaikan tetap diakui.",
+      "key": "D",
+      "reason": "Two final versions pass; attribution remains with both original and reviser.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 78,
+      "id": 71054,
+      "answer": "Enam.",
+      "key": "B",
+      "reason": "2×2×2 minus 1×1×2 with no writer gives six.",
+      "bounded_model": "6"
+    },
+    {
+      "number": 79,
+      "id": 71056,
+      "answer": "Papan tulisan dan kartu bergambar.",
+      "key": "C",
+      "reason": "Among listed pairs, A/B and C/D partition all four users once.",
+      "bounded_model": "[('P', 'G')]"
+    },
+    {
+      "number": 80,
+      "id": 71058,
+      "answer": "“Tepat tiga kelompok menyelesaikan tugas.”",
+      "key": "B",
+      "reason": "E unresolved allows either three or four completed, so exact-three statement unsupported.",
+      "bounded_model": "[3, 4]"
+    },
+    {
+      "number": 81,
+      "id": 71060,
+      "answer": "Empat papan.",
+      "key": "D",
+      "reason": "Ready 15 minus reserve2=13; floor(13/3)=4.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 82,
+      "id": 71062,
+      "answer": "Satu kartu.",
+      "key": "A",
+      "reason": "16−15=1 new verified card minimum.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 83,
+      "id": 71064,
+      "answer": "15, 16, atau 17.",
+      "key": "B",
+      "reason": "Zero through two extra ready yield 15,16,17.",
+      "bounded_model": "[15, 16, 17]"
+    },
+    {
+      "number": 84,
+      "id": 71066,
+      "answer": "Kedua angka sesuai: 23 tersisa secara fisik dan 15 sudah dipastikan layak.",
+      "key": "A",
+      "reason": "24 received minus one consumed =23 present; verified usable 15 as image shows.",
+      "bounded_model": "(23, 15, 23)"
+    },
+    {
+      "number": 85,
+      "id": 71068,
+      "answer": "Jika kedua kartu yang belum diperiksa dinyatakan layak.",
+      "key": "D",
+      "reason": "15 group cards plus two reserve =17; only both pending usable achieve it.",
+      "bounded_model": "[2]"
+    },
+    {
+      "number": 86,
+      "id": 71070,
+      "answer": "B, enam lembar lebih sedikit.",
+      "key": "D",
+      "reason": "Scale A by3, B by2 for 24 tasks: 36 versus30, difference6.",
+      "bounded_model": "(36, 30, 6)"
+    },
+    {
+      "number": 87,
+      "id": 71072,
+      "answer": "B saja.",
+      "key": "C",
+      "reason": "Only B satisfies all numerical and review constraints.",
+      "bounded_model": "['B']"
+    },
+    {
+      "number": 88,
+      "id": 71074,
+      "answer": "Halaman tampak lebih bersih saat pengamatan kedua; belum dapat dipastikan posterlah penyebabnya.",
+      "key": "C",
+      "reason": "Observation timing and adult cleanup confound causal inference."
+    },
+    {
+      "number": 89,
+      "id": 71076,
+      "answer": "Rata-rata turun dari dua menjadi satu setengah lembar per tugas.",
+      "key": "D",
+      "reason": "16/8=2 vs 18/12=1.5; mean falls despite total increase.",
+      "bounded_model": "(Fraction(2, 1), Fraction(3, 2))"
+    },
+    {
+      "number": 90,
+      "id": 71078,
+      "answer": "A dan C.",
+      "key": "A",
+      "reason": "A supplies full condition and materials, C full participation.",
+      "bounded_model": "['K', 'M', 'P']"
+    },
+    {
+      "number": 91,
+      "id": 71080,
+      "answer": "12 kupon.",
+      "key": "B",
+      "reason": "Enumerating available package counts gives min12, two feasible patterns at that cost.",
+      "bounded_model": "12"
+    },
+    {
+      "number": 92,
+      "id": 71082,
+      "answer": "5, 5, 5.",
+      "key": "B",
+      "reason": "Three integers summing15 with spread <=1 and minimum4 require 5 each.",
+      "bounded_model": "[(5, 5, 5)]"
+    },
+    {
+      "number": 93,
+      "id": 71084,
+      "answer": "Empat kartu.",
+      "key": "D",
+      "reason": "Three cards max12; 4+4+4+2=14 achieved in four.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 94,
+      "id": 71086,
+      "answer": "Lima kartu.",
+      "key": "C",
+      "reason": "Four cards max11 after removal; 3+3+2+2+2=12 with five.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 95,
+      "id": 71088,
+      "answer": "A, B, dan D.",
+      "key": "C",
+      "reason": "Four need14, three max; A+B+D costs exactly10 while A+B+C costs9.",
+      "bounded_model": "[('A', 'B', 'D')]"
+    },
+    {
+      "number": 96,
+      "id": 71090,
+      "answer": "B.",
+      "key": "A",
+      "reason": "Only B starts with correct result and one other wrong part.",
+      "bounded_model": "['B']"
+    },
+    {
+      "number": 97,
+      "id": 71092,
+      "answer": "Enam karya unik, tiga catatan ganda.",
+      "key": "D",
+      "reason": "Union of three 3-entry lists has six unique A-F; 9−6=3 repeats.",
+      "bounded_model": "(6, 3)"
+    },
+    {
+      "number": 98,
+      "id": 71094,
+      "answer": "Dua hasil.",
+      "key": "A",
+      "reason": "Two one-deficit items can be made ready; two corrections cannot make more than two distinct items ready.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 99,
+      "id": 71096,
+      "answer": "Tiga label.",
+      "key": "A",
+      "reason": "A 1 missing, B at most2, C 0; maximum3.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 100,
+      "id": 71098,
+      "answer": "Kedua target kini tercapai: enam kelompok memperoleh kesempatan dan 10 papan lulus pemeriksaan; dua papan masih belum diperiksa.",
+      "key": "B",
+      "reason": "Five distinct groups plus one new yields six; ten passed of twelve meet target, other two remain pending.",
+      "bounded_model": "(6, 10)"
+    }
+  ]
+}

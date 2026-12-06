@@ -1,0 +1,338 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "ae66de24a3bf144acc8799b578ed7b71fc89c5f326ee12d6cee1a9a15579b763",
+  "scope": "40 independent semantic checks, 37 unchanged finite model aspects from later verify.py; #91 independently recalculated new dataset; #70/94 evidence and neutral wording manual.",
+  "original_verifier_sha256": "07f72a64c82addc531b17daf43344d67eac69562dd5a5af55161687e59eb31b8",
+  "records": [
+    {
+      "number": 61,
+      "id": 47162,
+      "key": "C",
+      "answer": "0 kolom; kesempatan individu sama tidak menjamin setiap sampel mempunyai susunan persis seperti seluruh kelas",
+      "reason": "Kolom W0/1/3/4, total8/16 separuh; tak satu kolom berisi2 W dari4 walau peluang individu sama.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 47164,
+      "key": "D",
+      "answer": "2 atau 3 orang",
+      "reason": "Irisan pemilih A>B empat dan A>C tiga dalam5 minimal2 maksimal3. Contoh komposisi urutan kedua batas juga memenuhi B>C dua.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 47166,
+      "key": "C",
+      "answer": "0 sampai 5 tokoh",
+      "reason": "Nol jika dua A keluar dan dua B baru; lima jika dua B keluar dan dua A baru, sehingga lima A bersama beralih B. Model semua nilai antara juga mungkin.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 47168,
+      "key": "A",
+      "answer": "Tepat 5 orang menyukai hanya satu; jumlah penyuka K dan L tidak mungkin sama, tetapi belum diketahui mana lebih banyak",
+      "reason": "12 menyukai keduanya,17 union, jadi5 hanya satu. Lima ganjil tak bisa terbagi sama antara K/L.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 47170,
+      "key": "A",
+      "answer": "I pasti benar, II mustahil, III masih mungkin tetapi belum dipastikan",
+      "reason": "Irisan minimal14+14−20=8, union minimal14 sehingga tidak satu pun maksimal6; dua kelompok bisa identik14.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 47172,
+      "key": "C",
+      "answer": "9 orang dan 13 orang",
+      "reason": "Total22=2×awal+8×skala. Skala1 memberi awal7 tidak sah,3 melebihi22, skala2 awal3 sehingga A9 B13.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 47174,
+      "key": "C",
+      "answer": "Total tetap 20, hasil A 7/B 6/C 7; A/C seri terbesar, sehingga total yang cocok semula tidak membuktikan tiap kategori benar",
+      "reason": "A8−1=7, B7+1−2=6, C5+2=7, jumlah tetap20 tetapi A dan C seri.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 47176,
+      "key": "B",
+      "answer": "4 jawaban nyaman; 5 susunan.",
+      "reason": "P butuh2 dan Q1. Dengan4 nyaman dari5, paling banyak satu tidak nyaman, P≥2 Q≥1. Tiga bisa gagal P/Q; posisi satu tidak nyaman ada5 cara.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 47178,
+      "key": "D",
+      "answer": "A 10 dan B 15, sehingga B lebih banyak; tanpa asumsi kesamaan bagian, jawaban yang belum diamati tetap belum diketahui",
+      "reason": "Dengan asumsi P4/4 A→10, Q2/4 B→15, lainnya nol. Asumsi perlu dan tidak otomatis berlaku nyata.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 47180,
+      "key": "D",
+      "answer": "Dua tabel menilai kriteria berbeda dan belum memastikan orang yang sama; C memberi satu pengalaman perubahan, tetapi belum membuktikan 4 orang berpindah atau jalan penyebab seluruh selisih",
+      "reason": "Kriteria dekat/tenang berbeda, kelompok20 belum dipastikan sama, wawancara satu tidak membuktikan selisih4 perubahan individual."
+    },
+    {
+      "number": 71,
+      "id": 47182,
+      "key": "D",
+      "answer": "4 kartu; periksa empat kartu berlabel B sampai kesalahan ditemukan atau semuanya benar.",
+      "reason": "Salah B memberi A7, salah A memberi A5. Semua empat B diperiksa menentukan kategori kesalahan; dengan kurang4 masih kemungkinan salah A/B jika semua benar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 47184,
+      "key": "A",
+      "answer": "3 perbaikan; 8 daftar kartu",
+      "reason": "Tiga kartu YA/TIDAK wajib diperbaiki satu masing-masing. Dua cara tiap kartu, 2³=8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 47186,
+      "key": "B",
+      "answer": "5 tempat",
+      "reason": "Keliling12, langkah2 siklus6,3 siklus4,4 siklus3,5 siklus12 karena tidak muncul ulang sampai seluruh nomor terpilih.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 47188,
+      "key": "C",
+      "answer": "12, 13, atau 14 benda",
+      "reason": "10 pertama+2 baru pasti=12, dua deskripsi belum cocok dapat menambah 0,1,2 benda berbeda.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 47190,
+      "key": "A",
+      "answer": "C 6 orang; A 10/B 8/C 6",
+      "reason": "C7 memerlukan B9 A11 total27>24. C6, B8 A10 tepat24 dan memenuhi semua syarat.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 47192,
+      "key": "B",
+      "answer": "banyak orang yang menjawab TIDAK pada KEDUANYA",
+      "reason": "Jika jumlah tidak keduanya n, union YA=8−n, irisan=10−(8−n)=2+n, satu angka cukup.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 47194,
+      "key": "A",
+      "answer": "39 pasangan",
+      "reason": "Sisa4 P6 Q; Q butuh minimal satu tambahan, PQ24 atau QQ15 pasangan, jumlah39.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 47196,
+      "key": "A",
+      "answer": "paling kecil 2 dan paling besar 6",
+      "reason": "Ujung0/8, tiga tengah total12. Tengah≤1 memberi maksimal10, tengah≥7 memberi minimal14. Contoh 0,2,2,8,8 dan0,0,6,6,8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 47198,
+      "key": "B",
+      "answer": "3 daftar; belum dapat menentukan satu pengumuman salah",
+      "reason": "Jika salah AC beri5/8/7, jika BC beri4/9/7, jika AB beri5/9/6, semua total20 dan tepat satu salah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 47200,
+      "key": "B",
+      "answer": "66 daftar; A dapat seri10–10 tetapi tidak bisa kalah.",
+      "reason": "A minimal12−2=10 bila dua salah di A. Untuk tidak lebih dari10, empat tertutup semua B. Pilih2 dari12 A ada66, dan hanya satu isi tertutup.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 47202,
+      "key": "A",
+      "answer": "2, 3, atau 4 orang",
+      "reason": "Dibanding semua3 kunjungan total24, jumlah 5 harus satu lebih banyak daripada 1. Tiga susunan seluruh kelompok positif:1/5/2;2/3/3;3/1/4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 47204,
+      "key": "A",
+      "answer": "5 kelompok; 6 pasangan kelompok–waktu",
+      "reason": "ACE dua waktu, ACF/BCE/BCF hanya pagi, ADE sore. Lima kelompok dan enam susunan waktu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 47206,
+      "key": "C",
+      "answer": "1 orang dan 10 orang",
+      "reason": "Total33>16×2=32 memaksa satu lengkap tiga. Maksimal A10. Contoh minimal1 ABC plus6 BC,5 AC,4 AB; maksimum10 ABC plus1 B,2 C,3 kosong.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 47208,
+      "key": "D",
+      "answer": "6 sampai 8 kunjungan",
+      "reason": "Dua nol, tiga satu, tiga dua, dua ≥3. Enam kecil total9, dua besar total11 sehingga maksimum6–8 dengan pasangan5/6,4/7,3/8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 47210,
+      "key": "C",
+      "answer": "Jumlah A 21–24, selalu kelompok terbesar tunggal, tetapi tidak pernah lebih dari separuh 59",
+      "reason": "A20–24 awal, B/C15–19, total59 memaksa A≥21. A>B/C dan ≤24<30; dua batas tercapai.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 47212,
+      "key": "D",
+      "answer": "1 kupon; pilih B+C berbiaya 5",
+      "reason": "A/B biaya4 gagal kelompok CD, B/C mencakup AB AC BD CD, biaya5. Tiap satu jenis hanya membantu4, tambahan1 minimum.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 47214,
+      "key": "C",
+      "answer": "7 lembar; gabungan aturan 8 nomor dan satu salinan tidak menambah sumber.",
+      "reason": "Genap6, kelipatan3 empat, irisan6/12 dua, gabung8. Satu salinan sumber lain mengurangi satu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 47216,
+      "key": "D",
+      "answer": "4 pasangan; 48 cara",
+      "reason": "A min(2 gambar,1 catatan)=1 dua pilihan; B min(1,4)=1 empat; C min(3,2)=2 enam pilihan terurut catatan. Total4 dan2×4×6=48.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 47218,
+      "key": "C",
+      "answer": "Rata-rata berubah 2 menjadi 3 karena penyebut 12 menjadi 8, bukan bukti kunjungan 12 orang yang sama meningkat",
+      "reason": "Total sama24; 24/12=2, 24/8=3, hanya penyebut berubah, tak ada kunjungan tambahan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 47220,
+      "key": "B",
+      "answer": "6 atau 8",
+      "reason": "Untuk6, laporan6/7 dekat dan8 jauh; untuk8,7/8 dekat. Untuk7 semua tiga dekat, di luar6–8 maksimal1.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 47222,
+      "key": "D",
+      "answer": "A terbanyak pada pilihan pertama; poin A 13, B 13, C 10 sehingga A dan B seri.",
+      "reason": "Lima ABC menyumbang10/5/0, empat BCA0/8/4, tiga CAB3/0/6. Total13/13/10; pertama5/4/3.",
+      "updated_model": {
+        "first": {
+          "A": 5,
+          "B": 4,
+          "C": 3
+        },
+        "points": {
+          "A": 13,
+          "B": 13,
+          "C": 10
+        }
+      }
+    },
+    {
+      "number": 92,
+      "id": 47224,
+      "key": "A",
+      "answer": "Total P 9/Q 10, tetapi rata-rata P 3/Q 2; urutan total berubah karena jumlah responden berbeda",
+      "reason": "Awal P6 Q5, kode ditambah satu setiap nilai, P+3=9 Q+5=10. Bagi3 dan5 memberi rata3 dan2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 47226,
+      "key": "A",
+      "answer": "Awalnya total A/B sama 7; kode baru A 8/B 6, sehingga peringkat total dapat berubah walau urutan tingkat tidak berubah",
+      "reason": "Total1+3+3=7,2+2+3=7. Baru0+4+4=8,1+1+4=6. Urutan kode tetap naik.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 47228,
+      "key": "A",
+      "answer": "“Selama Senin–Jumat pada tanggal yang disebut, berapa hari kamu pergi sekolah dengan berjalan kaki sepanjang perjalanan? Jangan hitung hari absen atau perjalanan yang sebagian memakai kendaraan. Pilihan 0–5 hari.”",
+      "reason": "Menjaga periode tertentu, unit hari, perjalanan pergi sekolah penuh tanpa kendaraan, absen tidak dihitung, pilihan nol; tidak mengarahkan."
+    },
+    {
+      "number": 95,
+      "id": 47230,
+      "key": "D",
+      "answer": "P lebih tinggi pada kedua tingkat, tetapi gabungan Q 5 dari 8 melebihi P 4 dari 8. Komposisi tingkat awal berbeda, sehingga hasil gabungan tidak membuktikan metode Q lebih baik pada semua tingkat.",
+      "reason": "Pemula P2/6>Q0/2, berpengalaman P2/2>Q5/6. Gabungan P4/8<Q5/8 karena komposisi awal berbeda, bukan bukti sebab tunggal.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 47232,
+      "key": "C",
+      "answer": "1 daftar, 4 daftar, 1 daftar",
+      "reason": "AB intersection2, CD0, AC/AD/BC/BD masing-masing1, jadi hitungan1/4/1.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 47234,
+      "key": "D",
+      "answer": "7 lembar",
+      "reason": "Enam dapat4/1/1 dengan hanya satu kelompok mencapai2. Tujuh melebihi maksimum4+1+1 dan menjamin dua kelompok.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 47236,
+      "key": "A",
+      "answer": "10 orang",
+      "reason": "Pembulatan total22→20. Maksimal kehilangan tiga×4=12, jumlah per kelompok minimal10, contoh4/9/9 memberi0+5+5=10 selisih10.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 47238,
+      "key": "B",
+      "answer": "P1 muncul pada dua hasil, Q1 satu; kesempatan kelompok sama belum berarti setiap kartu sama.",
+      "reason": "Delapan hasil kelompok-token sama peluang; P1 dua pasangan P/1,P/2, Q1 hanya Q/1, rasio dua banding satu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 47240,
+      "key": "B",
+      "answer": "Dugaan audit tak mungkin berlaku pada keduanya; sedikitnya satu pencatat salah 3 atau lebih, tetapi belum pasti siapa",
+      "reason": "P9±2 memungkinkan7–11, Q4±2 memungkinkan2–6. Tidak beririsan, minimal satu salah≥3; nilai6 atau7 memberi dua kemungkinan pihak.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "889a3068b63163bfe4702c013e381fbb252a482ed8485d1457dbe7448df52992",
+  "scope": "Independent reasoning for all forty difficult items; editorial not empirical calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 63162,
+      "key": "C",
+      "answer": "3 label: P 0, Q 1, R 2.",
+      "reason": "Six slots each; empty counts 0,1,2."
+    },
+    {
+      "number": 62,
+      "id": 63164,
+      "key": "B",
+      "answer": "Jumlah halaman berbeda adalah 6; penjumlahan 13 menghitung ulang halaman sebelumnya.",
+      "reason": "Cumulative final count distinct, not sum of checkpoints."
+    },
+    {
+      "number": 63,
+      "id": 63166,
+      "key": "A",
+      "answer": "P mempunyai lebih banyak gambar berketerangan, tetapi hanya Q semua gambarnya lengkap.",
+      "reason": "Six > five; coverage P6/8 vs Q5/5."
+    },
+    {
+      "number": 64,
+      "id": 63168,
+      "key": "D",
+      "answer": "P 5, Q 4, R 4.",
+      "reason": "P invalid above limit; verified total determines five."
+    },
+    {
+      "number": 65,
+      "id": 63170,
+      "key": "D",
+      "answer": "6 kartu",
+      "reason": "Worst first five same category; sixth guarantees both."
+    },
+    {
+      "number": 66,
+      "id": 63172,
+      "key": "B",
+      "answer": "4 sampai 7 foto",
+      "reason": "At least one shared out of up to four."
+    },
+    {
+      "number": 67,
+      "id": 63174,
+      "key": "A",
+      "answer": "Q lebih panjang 2 petak.",
+      "reason": "Correct printed enlargement to six; Q eight."
+    },
+    {
+      "number": 68,
+      "id": 63176,
+      "key": "C",
+      "answer": "dua angka 4 belum menjadi dua pemeriksaan mandiri; foto asli perlu dihitung kembali untuk menyelesaikan perbedaan",
+      "reason": "Two copies derive same source; independent recount needed."
+    },
+    {
+      "number": 69,
+      "id": 63178,
+      "key": "B",
+      "answer": "2 sampai 5",
+      "reason": "Exhaustive cumulative bounds and total."
+    },
+    {
+      "number": 70,
+      "id": 63180,
+      "key": "D",
+      "answer": "3 kejadian",
+      "reason": "A/B one, C/D one, E one."
+    },
+    {
+      "number": 71,
+      "id": 63182,
+      "key": "B",
+      "answer": "3 uji: satu B dan dua C",
+      "reason": "A2 B1 C0 genuine records; deficiencies 0,1,2."
+    },
+    {
+      "number": 72,
+      "id": 63184,
+      "key": "D",
+      "answer": "Urutan jumlah P dan Q berbeda pada kedua sumber; tidak ada dasar menyatakan satu kelompok selalu lebih banyak.",
+      "reason": "Image source A Q>P; source B P>Q."
+    },
+    {
+      "number": 73,
+      "id": 63186,
+      "key": "C",
+      "answer": "3 keduanya; 3 hanya satu.",
+      "reason": "Union six, both three, exactly one three."
+    },
+    {
+      "number": 74,
+      "id": 63188,
+      "key": "A",
+      "answer": "I perlu diubah karena contoh cokelat membantah klaim semua.",
+      "reason": "Verified brown example contradicts all-gray."
+    },
+    {
+      "number": 75,
+      "id": 63190,
+      "key": "D",
+      "answer": "Warna benda.",
+      "reason": "All predictions round; colors mutually distinct."
+    },
+    {
+      "number": 76,
+      "id": 63192,
+      "key": "B",
+      "answer": "Tidak, nama label sama belum berarti objek yang sama.",
+      "reason": "Different objects may use same identifier; different colors not contradiction."
+    },
+    {
+      "number": 77,
+      "id": 63194,
+      "key": "B",
+      "answer": "B 2 dan C 3",
+      "reason": "Total after A leaves five; even B, C2/3 unique."
+    },
+    {
+      "number": 78,
+      "id": 63196,
+      "key": "D",
+      "answer": "4 susunan",
+      "reason": "Four remaining permutations with last5 first not2."
+    },
+    {
+      "number": 79,
+      "id": 63198,
+      "key": "D",
+      "answer": "2 isian: warna A dan nama C.",
+      "reason": "Two missing entries only."
+    },
+    {
+      "number": 80,
+      "id": 63200,
+      "key": "B",
+      "answer": "P dan R",
+      "reason": "Unique pair with lower bound at least nine."
+    },
+    {
+      "number": 81,
+      "id": 63202,
+      "key": "A",
+      "answer": "6,4,4 atau 5,5,4",
+      "reason": "Both integer tuples meet bounds and total."
+    },
+    {
+      "number": 82,
+      "id": 63204,
+      "key": "C",
+      "answer": "Sedikitnya enam ilustrasi berbeda diketahui; jumlah seluruh galeri belum pasti.",
+      "reason": "Six known IDs; full catalog not supplied."
+    },
+    {
+      "number": 83,
+      "id": 63206,
+      "key": "C",
+      "answer": "selisih nilai sebenarnya 2; panjang batang terpotong itu tidak membuktikan 8 dua kali 6",
+      "reason": "Actual labels differ two; offset baseline invalidates visual ratio."
+    },
+    {
+      "number": 84,
+      "id": 63208,
+      "key": "A",
+      "answer": "Selisih antarangka berurutan tetap tiga; nilai tertulis berubah.",
+      "reason": "Constant additive offset preserves adjacent differences."
+    },
+    {
+      "number": 85,
+      "id": 63210,
+      "key": "D",
+      "answer": "Belum pasti; dua angka hilang berjumlah 10, misalnya bisa 5 dan 5 atau 2 dan 8.",
+      "reason": "Both complying and noncomplying missing counts possible."
+    },
+    {
+      "number": 86,
+      "id": 63212,
+      "key": "D",
+      "answer": "4 sampai 6; bisa sama dengan P atau lebih banyak.",
+      "reason": "Two unchecked can contribute 0–2 correct."
+    },
+    {
+      "number": 87,
+      "id": 63214,
+      "key": "D",
+      "answer": "P 4 dan Q 6.",
+      "reason": "Exactly two of three reports true; unique counts."
+    },
+    {
+      "number": 88,
+      "id": 63216,
+      "key": "B",
+      "answer": "Tidak, aturan hitung berbeda; bisa ada satu gambar batu belum berlabel.",
+      "reason": "All images vs only labeled; one unlabeled is compatible."
+    },
+    {
+      "number": 89,
+      "id": 63218,
+      "key": "B",
+      "answer": "2 sampai 4",
+      "reason": "Cumulative midpoint bounded by verified endpoints."
+    },
+    {
+      "number": 90,
+      "id": 63220,
+      "key": "A",
+      "answer": "Aturan menghitung gambar juga berbeda, bukan hanya ukuran halaman.",
+      "reason": "All vs colored-only definitions differ; cannot attribute count solely to page size."
+    },
+    {
+      "number": 91,
+      "id": 63222,
+      "key": "A",
+      "answer": "Klaim Rina bertentangan dengan bukti foto kedua; foto akhir saja tidak merekam seluruh proses.",
+      "reason": "Second photo directly shows recording sheet."
+    },
+    {
+      "number": 92,
+      "id": 63224,
+      "key": "C",
+      "answer": "Tandai sebagai dugaan, bukan data teramati; jumlah berikutnya belum diketahui.",
+      "reason": "No rule or next-stage observation established."
+    },
+    {
+      "number": 93,
+      "id": 63226,
+      "key": "B",
+      "answer": "14 kotak total; belum memberi urutan waktu perubahan satu benda",
+      "reason": "Different samples; sum fourteen, not a time series."
+    },
+    {
+      "number": 94,
+      "id": 63228,
+      "key": "D",
+      "answer": "B dihitung ulang; total 12.",
+      "reason": "B shared by two group records, count once."
+    },
+    {
+      "number": 95,
+      "id": 63230,
+      "key": "D",
+      "answer": "4 tambahan; pembagiannya ke bab belum diketahui.",
+      "reason": "Seven retained plus four new; no category breakdown."
+    },
+    {
+      "number": 96,
+      "id": 63232,
+      "key": "A",
+      "answer": "5 sampai 7",
+      "reason": "Removed sheets may include 0,1,2 complete."
+    },
+    {
+      "number": 97,
+      "id": 63234,
+      "key": "D",
+      "answer": "Mencampur cara hitung; pada tiap cara yang sama kenaikannya dua.",
+      "reason": "Two consistent changes each 2, cross-definition difference 6 invalid."
+    },
+    {
+      "number": 98,
+      "id": 63236,
+      "key": "B",
+      "answer": "A 4→6, B 2→4, C 6→8.",
+      "reason": "A and C fixed, B remaining; add two each."
+    },
+    {
+      "number": 99,
+      "id": 63238,
+      "key": "B",
+      "answer": "8 objek",
+      "reason": "Convert legends then subtract overlap."
+    },
+    {
+      "number": 100,
+      "id": 63240,
+      "key": "A",
+      "answer": "3 kartu",
+      "reason": "All 3375 possible triples of four-card selections enumerated; minimum three shared cards."
+    }
+  ]
+}

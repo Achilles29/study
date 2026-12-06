@@ -1,0 +1,329 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "26bdbea2c7028be4f0c0ac15d78cec6240579bae04c795fb6e83c09345c52ad5",
+  "scope": "40 independent semantic checks, 40 finite model aspects with the same mathematical structures, including fictional game boards, symbolic coverage, and abstract map reading.",
+  "original_verifier_sha256": "8e0626eb2e4f193ba03bf74dc47700c5688d4c60a4d663a88b8679edaf6546ff",
+  "records": [
+    {
+      "number": 61,
+      "id": 48362,
+      "key": "D",
+      "answer": "2 rute, masing-masing 100 meter",
+      "reason": "Dari A3 ke B2 dua urutan U/T; lanjut hanya U ke B1 lalu T/T karena C2 tutup, total5×20.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 48364,
+      "key": "B",
+      "answer": "dua ruas ke atas kertas, satu ke kiri, satu ke bawah",
+      "reason": "M kanan = selatan, bawah timur, kiri utara; N selatan atas, timur kiri, utara bawah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 48366,
+      "key": "C",
+      "answer": "batang 100 meter; jalan lain 250 meter",
+      "reason": "Jalan acuan400/8=50 per cm; batang2 cm 100 dan jalan5 cm 250.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 48368,
+      "key": "D",
+      "answer": "2 penyeberangan, 4 urutan",
+      "reason": "Dua tempat Q berdampingan dalam urutan kunjungan memberi dua lintas; pasangan Q dua urutan, Ranu dua posisi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 48370,
+      "key": "B",
+      "answer": "11 unit",
+      "reason": "Langkah awal langsung T11; pilihan A dengan A–T ditutup memberi3+5+3=11; B jika B–T tutup4+5+2=11.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 48372,
+      "key": "A",
+      "answer": "6 menit",
+      "reason": "Dua A tiba menit4 dan6, satu B4. Pembagian A0/1/2/3 selesai10/7/6/8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 48374,
+      "key": "D",
+      "answer": "7 atau 8 km; total 19 km kunjungan",
+      "reason": "Pusat9 gagal batas dari0, pusat5 total23, pusat7 total19 dan pusat8 total19.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 48376,
+      "key": "D",
+      "answer": "Segitiga dan kotak",
+      "reason": "Terminal di kolom kanan; jika segitiga kedua tempat lain baris bawah, melanggar utara; kotak terminal, segitiga klinik.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 48378,
+      "key": "B",
+      "answer": "7 kali",
+      "reason": "HA dan AD masing-masing pulang pergi2, putaran ABC kembali A minimal3, total7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 48380,
+      "key": "B",
+      "answer": "10 unit",
+      "reason": "Rute berbeda ruas awal wajib GH dan GC; minimum4 serta6, kedua rute tidak bertumpang tindih.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 48382,
+      "key": "A",
+      "answer": "Dua penempatan: W di B dan Z di D; V/Y masing-masing di A/D atau B/C.",
+      "reason": "Lintas provinsi selalu2, sisanya satu per bagian berarti W B Z D. Log kedua perlu satu internal saja.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 48384,
+      "key": "B",
+      "answer": "5 km dari tanda 0",
+      "reason": "Posisi5 terjauh7 total13, posisi7 terjauh7 total15, posisi9 terjauh9; ketiganya dalam batas.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 48386,
+      "key": "A",
+      "answer": "25 lokasi; 1 lokasi tercetak empat kali",
+      "reason": "Empat persegi 3×3 menutupi5×5, hanya pusat kolom3 baris3 berada di semua.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 48388,
+      "key": "A",
+      "answer": "D4; 6 langkah",
+      "reason": "Jarak4 dari A5/E1 menempatkan diagonal A1 sampai E5; jarak2 ke E5 hanya D4, ke A1 enam.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 48390,
+      "key": "C",
+      "answer": "9 menit",
+      "reason": "Sebelum T harus dua tempat, minimal6 untuk GABT atau GBAT, pulang T-A-G tiga.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 48392,
+      "key": "D",
+      "answer": "P, 09.02",
+      "reason": "P bus09.05 berangkat G09.02, Q bus09.02 berangkat G09.01; jadwal sesudahnya terlambat.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 48394,
+      "key": "A",
+      "answer": "Desa A masuk P, tambah 2 perpustakaan di Q.",
+      "reason": "A menghasilkan 15k tiap wilayah, perlu6, P6 Q4; B membuat kedua kurang1 dan tambahan hanya satu wilayah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 48396,
+      "key": "C",
+      "answer": "14 km",
+      "reason": "Barat 3×3=9, timur4×2=8, irisan3; gabungan 14.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 48398,
+      "key": "B",
+      "answer": "P→B, Q→A, R→C atau P→C, Q→A, R→B; masing-masing total 30 menit",
+      "reason": "Enam penugasan total60,45,30,80,30,95; minimum dua penugasan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 48400,
+      "key": "D",
+      "answer": "G–B–T, 11 unit",
+      "reason": "x+7=12⇒x5, y+5=11⇒y6, A–T tutup, ke B langsung6 lebih murah dari G-A-B7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 48402,
+      "key": "B",
+      "answer": "8 unit",
+      "reason": "Keliling gabungan36 memuat luar20 sekali dan dalam dua kali; panjang dalam16/2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 48404,
+      "key": "C",
+      "answer": "kupon pada G→B; pergi lewat B, pulang lewat B, total 5 token",
+      "reason": "G–B gratis kemudian B–T1, pulang T–B1 dan B–G3, total5. Kupon T-A memberi6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 48406,
+      "key": "B",
+      "answer": "3 ruas: B→C, D→E, F→A",
+      "reason": "Tiga komponen biner masing-masing memerlukan panah keluar; putaran tiga menghubungkan semua.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 48408,
+      "key": "C",
+      "answer": "3 pembagian",
+      "reason": "Dengan A tetap P dan F Q, pilih dua dari B,C,D,E; hanya ABC, ABD, ADE memberi dua zona terhubung.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 48410,
+      "key": "B",
+      "answer": "N dan S, dua pos",
+      "reason": "Dua pos bertetangga hanya tiga sudut, E/W pasangan berhadapan kapasitas3; N/S mencakup empat kapasitas4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 48412,
+      "key": "B",
+      "answer": "5 selang",
+      "reason": "Dari utara untuk menuju timur hanya lewat tiga belok kiri, harus mengimbangi barat dan selatan; U,B,S,T,T lima.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 48414,
+      "key": "C",
+      "answer": "Sebelum tahu 3 langkah; sesudah tahu 2 langkah.",
+      "reason": "Empat posisi memberi jarak1/2/2/3 dan3/2/2/1; destinasi tetap maksimum3, adaptif1/2/2/1 maksimum2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 48416,
+      "key": "D",
+      "answer": "R; jarak terbesarnya 500 meter",
+      "reason": "P/Q saling tukar450 dan550 mengikuti faktor sumbu; R selalu(6+4)×50=500.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 48418,
+      "key": "A",
+      "answer": "10 menit: bersepeda G–L, berjalan L–M–L, bersepeda L–G",
+      "reason": "Sepeda harus kembali G; jika dipakai, hanya G–L2 tiap arah dan jalan L–M3 tiap arah memberi10, berjalan saja12.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 48420,
+      "key": "C",
+      "answer": "S menjadi E4; T di D4",
+      "reason": "Tiga titik memberi geser kolom+1 baris+1; D3 menjadi E4, E5 dibalik menjadi D4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 48422,
+      "key": "D",
+      "answer": "8 unit",
+      "reason": "Empat simpul derajat3, lintasan tertutup harus masuk keluar berpasangan; minimal dua ruas diulang, total8 dengan contoh lintasan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 48424,
+      "key": "C",
+      "answer": "tanda 4; keduanya pulang paling lambat menit 10",
+      "reason": "Tanda4 tiba P4 Q6 bertemu6 pulang masing-masing4; tanda6 akhir12 dan tanda8 akhir16.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 48426,
+      "key": "D",
+      "answer": "10 unit",
+      "reason": "Jarak dari A/C memberi posisi2 atau10; dekat B berarti2, maju searah sampai12 adalah10.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 48428,
+      "key": "B",
+      "answer": "G–C, A–B, C–D; 4 token",
+      "reason": "Kartu H nonaktif perlu penghubung keluar G dan A, kartu J nonaktif perlu hubung C/D. G–C2 dan A–B1/C–D1 minimal4 memenuhi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 48430,
+      "key": "C",
+      "answer": "B, naik menit 4, tiba menit 7, 2 token.",
+      "reason": "Titik A siap5 tiba8; B siap4 tiba7; C siap6 naik9 tiba10; D biaya3 tak sah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 48432,
+      "key": "B",
+      "answer": "P dan Q",
+      "reason": "Diagonal B2–C3 tidak mengubah warna kisi, sisi mengubah. P kembali7 ganjil dan Q berganti warna6 genap memerlukan diagonal.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 48434,
+      "key": "D",
+      "answer": "16 km",
+      "reason": "Kapasitas3 dari4 paket memaksa dua putaran; satu ke C6 pulang pergi12, satu ke A2 pulang pergi4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 48436,
+      "key": "B",
+      "answer": "AC salah; 1, 2, 3, atau 4 unit masih mungkin",
+      "reason": "Dua lintasan AC via B atau D masing-masing4, satu kesalahan tidak dapat mempertahankan5; tambahan ruas AC panjang1–4 tidak merusak jarak2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 48438,
+      "key": "A",
+      "answer": "24 pilihan",
+      "reason": "Pergi 3×2×2=12, lapis pulang 1×1×2=2 dari yang belum dipakai, pasangan24.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 48440,
+      "key": "A",
+      "answer": "A dan C; 8 buku dengan perjalanan 12 km",
+      "reason": "G-H pulang pergi4 ditambah A2 C6=12; nilai8. A/B nilai7 panjang10, B/C panjang14 tidak sah.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

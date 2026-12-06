@@ -1,0 +1,40 @@
+61|5 berkas.|Bunga contains FotoA, FotoB, and Catatan under Ukuran; Pameran already contains Poster and Daftar. Total five.
+62|A dan C berisi cerita awal; B memuat judul dan paragraf tambahan.|Simpan Sebagai writes B and switches target to B; subsequent save adds paragraph only to B. A is original and C copies A.
+63|Topik, kelompok, dan hari.|Rows I/II require day, I/III require group, I/IV require topic; all three features sufficient.
+64|2 langsung di Foto dan 5 di Pilihan.|Four photos minus two leaves two directly in Foto; Pilihan has two plus three nested in Catatan, total five.
+65|Tiga langkah: A menjadi T, B menjadi A, T menjadi B.|First move must use unused label, since both final labels initially occupied. A→T, B→A, T→B reaches goal in three.
+66|8 atau 12 ruang.|A/B same, C/D same and distinct from A. E either adds a third class or not; retained 3×4 or 2×4, free 8 or12.
+67|Pilih semua yang wajib dan catatan baru; B versi 1 tidak perlu dimasukkan, sisa 1 ruang.|Required A1,A2,B2,Petunjuk sum17; new card adds2 =19, spare1; B1 not required.
+68|03-12, 04-15, 12-03; pola bulan-tanggal.|15 impossible month, hence month-day. March12 before April15 before December3.
+69|P dan T; Q mengandung Lama, R di luar Foto, S tidak mengandung Kebun.|P and T match all. Q has Lama, R lies outside Foto, S name lacks Kebun.
+70|3 langkah: naik ke Foto, ikuti pintasan Pameran, lalu buka Judul; atau naik dua kali ke Kebun lalu ikuti pintasan Judul.|Initial position has only parent Foto; after second move can reach Kebun or Pameran but not Judul. Third via either shortcut route reaches destination.
+71|3 berkas, 2 isi berbeda.|A copied, B moved and copied back, A withdrawn from Kerja. Kerja B, Cadangan A/B, three files and two contents.
+72|Tidak; setiap media sendirian masih kekurangan satu jenis isi.|Any single surviving selected medium must itself contain all three types. Each candidate lacks one.
+73|3 media|Six files total28 space implies at least three media; pairs 6+4,6+4,4+4 fit within ten each.
+74|Proyek/Catatan/Pilihan/B.|After Foto→Gambar, Pilihan moves out of Gambar to Catatan. A renamed B; final Proyek/Catatan/Pilihan/B.
+75|P adalah awal dan Q akhir; jalur dapat melalui R atau S, tetapi bukan keduanya.|Two allowed operations yield P-R-Q or P-S-Q. Both middle states require undoing one change to pass between them; impossible.
+76|A dari Q, B dari P.|P retains original B and old A; Q contains updated A but lost B. Both readable; retrieve A from Q and B from P.
+77|Audio, teks, gambar.|B neither image nor audio, hence text; A not image and text occupied, hence audio; C image.
+78|Pada tanggal yang sama ada dua pengamatan, pagi dan siang. A serta C mewakili kejadian yang sama.|A and C are one morning observation, B a different midday observation; same date cannot distinguish both.
+79|Keadaan sebelum kedua perubahan dan keadaan setelah judul serta foto diperbarui.|Before both changes is stored in 08.00 backup; 10.30 has both. No file stores just intermediate title change.
+80|2 pintasan ke P dan R; 4 berkas isi asal.|Direct entries P and R require two distinct shortcuts; shortcuts do not copy file contents, four original files remain.
+81|Foto dan Pilihan sama-sama langsung di bawah Proyek.|First rejected move leaves tree unchanged; second valid move makes Pilihan and Foto siblings under Proyek.
+82|Dua isi foto utuh, tetapi pintasan tidak menyimpan isi Cerita.|Folder copy includes two actual photo contents and a shortcut; shortcut cannot supply unavailable target story content.
+83|2 kartu, satu menjadi CX dan satu menjadi CY.|AX,AY,BX,BY are four distinct suffixes, with two extra repeated cards; two changes needed. CX and CY unused complete six distinct.
+84|3 perubahan.|Case/spaces merge group Foto three cards, two change; Foto1 two cards one change; Foto01 independent; total three.
+85|5 entri tepat, 7 berkas sekarang.|Five old entries match, one does not; five old remaining plus two new yields seven.
+86|L memperlihatkan daun; jalur tertulis memperlihatkan bunga.|L follows object of leaf photo; written old path points to location now occupied by flower photo. They refer to different objects.
+87|Kerja berisi P, Cadangan berisi P, Selesai kosong.|Undo move returns Q to Kerja; undo rename Q→P; initial copy remains, both Kerja and Cadangan P, Selesai empty.
+88|Tidak; hanya keadaan isi yang sudah tersedia dapat diperbanyak, belum ada keadaan yang memuat keduanya.|All operations preserve or duplicate one whole content state. None of D/N/R contains both changes; no action introduces union of contents.
+89|Arsip/Kebun/Foto/A.|Moving Kebun includes Foto/A inside; after move path Arsip/Kebun/Foto/A, not existing Arsip/Foto.
+90|4 folder.|Four Poster with same name require four folders. Distribute three Cerita and two Foto among those four, distinct labels per folder.
+91|Ganti pintasan C dengan salinan utuh C; kapasitas 15 tepat terpakai.|Three full-size copies use 6+5+4=15. One shortcut instead of C leaves C content missing.
+92|2 paket, total 7 berkas.|Each package has three report slots, so five reports need two packages. Five reports plus two instructions yields seven files.
+93|R, karena masih memuat isi v3 dan kedua bagian telah diperiksa.|R inherits checked title of v3 Q and has numbers checked. P and S still v2; Q lacks number check. R meets both constraints.
+94|B berisi daun dan A berisi akar.|R/A leaf content retained after attempted move rejected. Rename to B leaf. Q/A root moves successfully; final R/B leaf and R/A root.
+95|3 tidak tersedia, awalnya 10 isi unik.|A-exclusive eight−five=3. Union 8+7−5=10. Loss of A doesn't eliminate contents also in B.
+96|P hanya B; Q memuat A dan salinan B.|After label exchange P has B and Q has A. Copy B from P to Q gives P B and Q A/B.
+97|3 berkas: B+D+E atau C+D+E.|Four fastest sum10, three fastest sum7. Only BDE or CDE with 3+2+2 meet seven, A plus two fastest needs8.
+98|4 urutan.|E last, ABC fixed relative order. D may precede A or appear in any of three gaps before E; four valid permutations.
+99|Catatan asal kiriman tidak sesuai dengan isi; riwayat penyerahan perlu diperiksa.|Whole Q copy without changes must contain table, observed complete delivery lacks table. Claim incompatible; cause/person not established.
+100|3 folder, misalnya A/B, C/D, E/F menurut topik atau A/E, B/C, D/F menurut hari.|Each topic or day occurs exactly twice, every valid folder holds at most two. Three folder partition by all topics or all days suffices.

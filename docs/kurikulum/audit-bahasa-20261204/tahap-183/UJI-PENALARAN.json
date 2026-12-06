@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: independent static paper coverage, condition logic, evidence and defensive safety advice",
+  "plan_sha256": "978d41676b73f271848a949bbf61d0d2dcf8cc06b620c863524f5e72a60ff062",
+  "checks": [
+    {
+      "number": 61,
+      "id": 52962,
+      "key": "A",
+      "answer": "Tidak; penyimpanan Q dan pemeriksaan privasi P memberi bukti berbeda tentang karya berbeda.",
+      "reason": "Distinct works and distinct checks; no transfer of evidence."
+    },
+    {
+      "number": 62,
+      "id": 52964,
+      "key": "C",
+      "answer": "P,I,C,T",
+      "reason": "Unique static paper ordering under constraints."
+    },
+    {
+      "number": 63,
+      "id": 52966,
+      "key": "D",
+      "answer": "Dua, P dan R.",
+      "reason": "No one covers all three, only P/R pair does."
+    },
+    {
+      "number": 64,
+      "id": 52968,
+      "key": "D",
+      "answer": "Karya Dina memiliki persetujuan untuk galeri itu, bukan otomatis untuk semua tujuan.",
+      "reason": "Approval implication restricted to stated activity."
+    },
+    {
+      "number": 65,
+      "id": 52970,
+      "key": "D",
+      "answer": "2 atau 3",
+      "reason": "Two confirmed, R unknown, S negative."
+    },
+    {
+      "number": 66,
+      "id": 52972,
+      "key": "A",
+      "answer": "4",
+      "reason": "Two privacy topics times two help topics."
+    },
+    {
+      "number": 67,
+      "id": 52974,
+      "key": "C",
+      "answer": "C dan D",
+      "reason": "Only D has two required themes, C adds permission."
+    },
+    {
+      "number": 68,
+      "id": 52976,
+      "key": "A",
+      "answer": "P saja",
+      "reason": "Both public-content and permission labels."
+    },
+    {
+      "number": 69,
+      "id": 52978,
+      "key": "C",
+      "answer": "Ada dua sumber asal, meskipun lima kartu tersedia.",
+      "reason": "Five quotation cards, two original sources."
+    },
+    {
+      "number": 70,
+      "id": 52980,
+      "key": "C",
+      "answer": "A didukung; B belum didukung.",
+      "reason": "Shared title confirmed, privacy of Q not confirmed."
+    },
+    {
+      "number": 71,
+      "id": 52982,
+      "key": "C",
+      "answer": "Minta guru yang dikenal atau orang tua memeriksa melalui cara resmi, tanpa memberikan rahasia akun.",
+      "reason": "Trusted adult and official help, confidentiality maintained."
+    },
+    {
+      "number": 72,
+      "id": 52984,
+      "key": "B",
+      "answer": "Gunakan alternatif yang disetujui dan minta pendamping serta pengelola resmi menangani kekhawatiran akun.",
+      "reason": "Safe material addresses presentation, adult help addresses separate account concern."
+    },
+    {
+      "number": 73,
+      "id": 52986,
+      "key": "D",
+      "answer": "5",
+      "reason": "Overlap counted once."
+    },
+    {
+      "number": 74,
+      "id": 52988,
+      "key": "A",
+      "answer": "Jaga rahasia dan minta orang tua serta pengelola resmi menangani masalah akun dan pesan.",
+      "reason": "Both account difficulty and suspicious request handled by trusted support, no sharing secrets."
+    },
+    {
+      "number": 75,
+      "id": 52990,
+      "key": "B",
+      "answer": "R saja",
+      "reason": "Only R satisfies both."
+    },
+    {
+      "number": 76,
+      "id": 52992,
+      "key": "C",
+      "answer": "P dan Q sudah diperiksa.",
+      "reason": "Exactly two true only when both checked."
+    },
+    {
+      "number": 77,
+      "id": 52994,
+      "key": "D",
+      "answer": "B untuk P, C untuk Q.",
+      "reason": "B refutes title⇒permission; C refutes permission⇒title."
+    },
+    {
+      "number": 78,
+      "id": 52996,
+      "key": "B",
+      "answer": "3",
+      "reason": "['PRSQ', 'PSRQ', 'SPRQ']"
+    },
+    {
+      "number": 79,
+      "id": 52998,
+      "key": "D",
+      "answer": "1, 2, atau 3",
+      "reason": "Only P confirmed positive, R/S unknown."
+    },
+    {
+      "number": 80,
+      "id": 53000,
+      "key": "B",
+      "answer": "Tidak; semua lembar tetap mengikuti satu persetujuan tujuan kelas.",
+      "reason": "Copies do not extend consent beyond purpose."
+    },
+    {
+      "number": 81,
+      "id": 53002,
+      "key": "C",
+      "answer": "R saja",
+      "reason": "Topic, privacy, approval all needed."
+    },
+    {
+      "number": 82,
+      "id": 53004,
+      "key": "C",
+      "answer": "A dan C",
+      "reason": "Lacks privacy check; other listed pairs cover all."
+    },
+    {
+      "number": 83,
+      "id": 53006,
+      "key": "C",
+      "answer": "P,Q,R",
+      "reason": "All except S missing at least one confirmation."
+    },
+    {
+      "number": 84,
+      "id": 53008,
+      "key": "A",
+      "answer": "P dan S atau Q dan S",
+      "reason": "S supplies privacy and help, P/Q secrecy."
+    },
+    {
+      "number": 85,
+      "id": 53010,
+      "key": "B",
+      "answer": "Informasi umum",
+      "reason": "Unique remaining category."
+    },
+    {
+      "number": 86,
+      "id": 53012,
+      "key": "B",
+      "answer": "B dan D",
+      "reason": "Only listed pair has independent origins."
+    },
+    {
+      "number": 87,
+      "id": 53014,
+      "key": "D",
+      "answer": "Kebiasaan itu membantu melindungi akses, tetapi tidak membuktikan seluruh risiko hilang.",
+      "reason": "One protective behavior does not guarantee all safety."
+    },
+    {
+      "number": 88,
+      "id": 53016,
+      "key": "B",
+      "answer": "2",
+      "reason": "Three reviewed, two passed."
+    },
+    {
+      "number": 89,
+      "id": 53018,
+      "key": "A",
+      "answer": "Sumber versi2 sudah diperiksa dengan hasil sesuai, tetapi izin karya belum diketahui.",
+      "reason": "Source verification observed, consent not stated."
+    },
+    {
+      "number": 90,
+      "id": 53020,
+      "key": "A",
+      "answer": "Tidak; informasi umum bukan bukti identitas. Minta bantuan pendamping dan jangan berikan rahasia.",
+      "reason": "Public title is not authentication; seek adult help."
+    },
+    {
+      "number": 91,
+      "id": 53022,
+      "key": "D",
+      "answer": "3, yaitu P,R,S.",
+      "reason": "P covers first two, R and S necessary."
+    },
+    {
+      "number": 92,
+      "id": 53024,
+      "key": "A",
+      "answer": "Keduanya sudah diperiksa.",
+      "reason": "Four truth statements with exact count3."
+    },
+    {
+      "number": 93,
+      "id": 53026,
+      "key": "A",
+      "answer": "Privasi dan izin merupakan dua syarat berbeda yang harus dipenuhi bersama.",
+      "reason": "Privacy verified does not provide creator permission."
+    },
+    {
+      "number": 94,
+      "id": 53028,
+      "key": "A",
+      "answer": "6",
+      "reason": "Two narratives times three illustrations."
+    },
+    {
+      "number": 95,
+      "id": 53030,
+      "key": "C",
+      "answer": "Minta guru memastikan hasil Q sebelum menyatakan keduanya sesuai.",
+      "reason": "A review started is not result established."
+    },
+    {
+      "number": 96,
+      "id": 53032,
+      "key": "A",
+      "answer": "2, Q dan R.",
+      "reason": "Only two cards have missing confirmation."
+    },
+    {
+      "number": 97,
+      "id": 53034,
+      "key": "D",
+      "answer": "Aturan tetap dapat benar; tidak dipajang bukan berarti belum lulus.",
+      "reason": "Displayed⇒reviewed, reviewed does not entail displayed."
+    },
+    {
+      "number": 98,
+      "id": 53036,
+      "key": "D",
+      "answer": "Q sesuai untuk tugas; P tetap belum sesuai menurut catatan terakhirnya.",
+      "reason": "Updated status applies independently to each card."
+    },
+    {
+      "number": 99,
+      "id": 53038,
+      "key": "B",
+      "answer": "Gunakan media alternatif dan minta pendamping serta pengelola resmi membantu kekhawatiran akun.",
+      "reason": "New media addresses one concern, official help for prior-account concern."
+    },
+    {
+      "number": 100,
+      "id": 53040,
+      "key": "B",
+      "answer": "Q,R,S",
+      "reason": "Only P has both approvals; others fail or unknown."
+    }
+  ]
+}

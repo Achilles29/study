@@ -1,1116 +1,1144 @@
-# Hobi serta kemampuan — kelas 4 SD
+# Hobi serta kemampuan — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 70 ID telah diperiksa melalui paket sumber sebelumnya dan 30 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
 
-“I like singing.” Kegiatan yang disukai ialah ...
+## 1. Mudah — ID 34442
 
-A. menyanyi
-B. menggambar
-C. berenang
-D. menari
+Look at the picture. What activity is shown?
 
-**Kunci: A.** Singing berarti menyanyi. Dancing, drawing, dan swimming menyatakan kegiatan lain, bukan padanan singing.
 
-## 2. Mudah
+![Ilustrasi soal](gambar/revisi-eng3-hobi-001-v1.png)
+
+
+
+- **A.** singing
+- **B.** drawing
+- **C.** swimming
+- **D.** reading
+
+**Kunci: A.** Ilustrasi menggambarkan tokoh bernyanyi dengan mikrofon dan not musik. Singing berarti menyanyi.
+
+## 2. Mudah — ID 34444
 
 “I don't like playing football.” Kalimat itu menyatakan ...
 
-A. penutur menyukai bermain sepak bola
-B. penutur pasti tidak mampu bermain sepak bola
-C. penutur pasti bermain sepak bola setiap hari
-D. penutur tidak menyukai bermain sepak bola
+- **A.** penutur menyukai bermain sepak bola
+- **B.** penutur pasti tidak mampu bermain sepak bola
+- **C.** penutur pasti bermain sepak bola setiap hari
+- **D.** penutur tidak menyukai bermain sepak bola
 
 **Kunci: D.** Don't like menyatakan tidak suka. Kalimat tidak menetapkan kemampuan atau frekuensi bermain, sehingga dua hal itu tidak boleh disimpulkan dari ketidaksukaan saja.
 
-## 3. Mudah
+## 3. Mudah — ID 34446
 
 “Reading is my favourite hobby.” Favourite hobby paling dekat artinya ...
 
-A. hobi yang paling disukai
-B. semua kegiatan yang tidak disukai
-C. hobi milik orang lain
-D. kegiatan yang pasti belum pernah dilakukan
+- **A.** hobi yang paling disukai
+- **B.** semua kegiatan yang tidak disukai
+- **C.** hobi milik orang lain
+- **D.** kegiatan yang pasti belum pernah dilakukan
 
 **Kunci: A.** Favourite menunjukkan pilihan kesukaan utama penutur. Itu bukan nama pemilik atau bukti bahwa kegiatan belum pernah dilakukan.
 
-## 4. Mudah
+## 4. Mudah — ID 34448
 
-Which question asks what activity you like doing?
+A: “...”
+B: “I like drawing animals.”
+Complete A's question.
 
-A. Where do you live?
-B. What do you like doing?
-C. What is your name?
-D. How old are you?
+- **A.** Where do you live?
+- **B.** What do you like doing?
+- **C.** What is your name?
+- **D.** How old are you?
 
-**Kunci: B.** Like doing menanyakan kegiatan yang disukai. Tiga pertanyaan lain masih konteks perkenalan, tetapi meminta usia, tempat tinggal, atau nama.
+**Kunci: B.** What do you like doing? menanyakan kegiatan yang disukai. Drawing animals memberi jenis kegiatan itu.
 
-## 5. Mudah
+## 5. Mudah — ID 34450
 
-Pilih ucapan yang menyatakan kesukaan membaca.
+Nala wants to say that reading is something she likes. What can she say?
 
-A. I like singing.
-B. I like reading.
-C. I like drawing.
-D. I like swimming.
+- **A.** I like singing.
+- **B.** I like reading.
+- **C.** I like drawing.
+- **D.** I like swimming.
 
-**Kunci: B.** Reading berarti membaca. Bentuk kalimat sama-sama menyatakan suka, tetapi hanya kunci mempertahankan jenis kegiatan yang diminta.
+**Kunci: B.** Like reading berarti menyukai membaca. Tiga pilihan lain mengungkapkan kesukaan pada kegiatan berbeda.
 
-## 6. Mudah
+## 6. Mudah — ID 34452
 
 “I enjoy listening to music.” Apa yang disukai penutur?
 
-A. memainkan alat musik
-B. menulis lagu
-C. menari bersama musik
-D. mendengarkan musik
+- **A.** memainkan alat musik
+- **B.** menulis lagu
+- **C.** menari bersama musik
+- **D.** mendengarkan musik
 
 **Kunci: D.** Listening to music ialah mendengarkan musik. Kegiatan itu tidak sama dengan memainkan, mencipta, atau menari, meskipun semuanya dapat melibatkan musik.
 
-## 7. Mudah
+## 7. Mudah — ID 34454
 
-“My hobby is playing chess.” Chess berarti ...
+A child sees this game in a picture book and says, “My hobby is playing ...”
 
-A. catur
-B. petak umpet
-C. sepak bola
-D. bulu tangkis
 
-**Kunci: A.** Chess ialah catur. Tiga permainan lain berbeda nama dan tidak dinyatakan dalam kalimat.
+![Ilustrasi soal](gambar/revisi-eng3-hobi-007-v1.png)
 
-## 8. Mudah
+
+
+- **A.** chess
+- **B.** hide-and-seek
+- **C.** football
+- **D.** badminton
+
+**Kunci: A.** Gambar menunjukkan papan dan buah catur. Dalam bahasa Inggris permainan itu disebut chess.
+
+## 8. Mudah — ID 34456
 
 “I can swim, but I don't like swimming.” Informasi tentang perasaan penutur ialah ...
 
-A. tidak suka berenang
-B. tidak mampu berenang
-C. selalu berenang sendirian
-D. suka berenang
+- **A.** tidak suka berenang
+- **B.** tidak mampu berenang
+- **C.** selalu berenang sendirian
+- **D.** suka berenang
 
 **Kunci: A.** Don't like menyatakan perasaan tidak suka. Can swim justru menyatakan kemampuan, bukan alasan mengubahnya menjadi tidak mampu.
 
-## 9. Mudah
+## 9. Mudah — ID 34458
 
-You like drawing. A friend asks, “Do you like drawing?” Pilih jawaban yang sesuai.
+In a classroom role-play, Rani's character likes drawing. A partner asks, “Do you like drawing?” Rani can answer ...
 
-A. Yes, I am.
-B. No, I can't.
-C. Yes, I do.
-D. No, I don't.
+- **A.** Yes, I am.
+- **B.** No, I can't.
+- **C.** Yes, I do.
+- **D.** No, I don't.
 
-**Kunci: C.** Yes, I do menjawab pertanyaan do tentang kesukaan yang sudah dinyatakan. No menolak informasi itu; can dan am bukan bentuk jawaban singkat yang diminta pertanyaan ini.
+**Kunci: C.** Pertanyaan dengan Do you like ... dijawab Yes, I do jika tokoh menyukai kegiatan itu. Can menyatakan kemampuan, bukan jawaban kesukaan pada pertanyaan ini.
 
-## 10. Mudah
+## 10. Mudah — ID 34460
 
 “Bima likes dancing.” Kegiatan yang disukai Bima ialah ...
 
-A. reading
-B. singing
-C. painting
-D. dancing
+- **A.** reading
+- **B.** singing
+- **C.** painting
+- **D.** dancing
 
 **Kunci: D.** Dancing disebut langsung. Tidak perlu menebak kesukaan dari nama atau gender anak.
 
-## 11. Mudah
+## 11. Mudah — ID 34462
 
-“Nina likes painting.” Painting berarti ...
+Nina says, “I like painting pictures.” Painting pictures means ...
 
-A. menyanyi
-B. membaca
-C. bersepeda
-D. melukis
+- **A.** menyanyikan lagu
+- **B.** membaca cerita
+- **C.** mengendarai sepeda
+- **D.** melukis gambar
 
-**Kunci: D.** Painting ialah kegiatan melukis. Nama pelaku tidak menentukan jenis hobi; yang menunjukkan kegiatan adalah kata painting.
+**Kunci: D.** Painting adalah kegiatan melukis, sedangkan sing, read, dan ride merujuk kegiatan berbeda.
 
-## 12. Mudah
+## 12. Mudah — ID 34464
 
-“We like board games.” Kata we mencakup ...
+Beni and Tia say together, “We like board games.” Who likes board games according to the sentence?
 
-A. seorang anak yang dibicarakan sebagai she
-B. pendengar saja tanpa penutur
-C. seorang anak yang dibicarakan sebagai he
-D. penutur bersama orang lain
+- **A.** only Beni
+- **B.** only Tia
+- **C.** the teacher listening
+- **D.** Beni and Tia
 
-**Kunci: D.** We menyatakan kelompok yang mencakup penutur. Jumlah tepat anggota kelompok tidak diberikan, sehingga tidak perlu menebaknya.
+**Kunci: D.** We mengacu pada kelompok penutur. Karena Beni dan Tia berbicara bersama, kedua tokoh itu termasuk we.
 
-## 13. Mudah
+## 13. Mudah — ID 34466
 
 “I like drawing. It is my favourite activity.” Yang menjadi kesukaan utama ialah ...
 
-A. cycling
-B. reading
-C. drawing
-D. singing
+- **A.** cycling
+- **B.** reading
+- **C.** drawing
+- **D.** singing
 
 **Kunci: C.** It merujuk drawing yang baru disebut. Favourite activity memberi penilaian utama pada kegiatan itu, bukan memperkenalkan kegiatan baru.
 
-## 14. Mudah
+## 14. Mudah — ID 34468
 
-A child answers, “I play chess on Sunday.” Which question asks for the named day?
+A: “When do you play chess?”
+B: “...”
+Which answer gives a day?
 
-A. Where do you play chess?
-B. Who plays chess with you?
-C. When do you play chess?
-D. What game do you play?
+- **A.** In the library.
+- **B.** With my cousin.
+- **C.** On Sunday.
+- **D.** Yes, I do.
 
-**Kunci: C.** On Sunday memberi waktu/hari yang menjawab when. Jenis permainan, pasangan, dan lokasi memerlukan jenis jawaban lain.
+**Kunci: C.** When meminta waktu. On Sunday artinya pada hari Minggu. Lokasi, teman, dan jawaban ya tidak memberi nama hari.
 
-## 15. Mudah
+## 15. Mudah — ID 34470
 
 Lihat poster klub sekolah. Klub mana menawarkan READ STORIES?
 
 
-![Ilustrasi soal](gambar/015-1.png)
+![Ilustrasi soal](gambar/04-klub-sekolah.png)
 
 
 
-A. ART CLUB
-B. MUSIC CLUB
-C. ART CLUB and MUSIC CLUB
-D. BOOK CLUB
+- **A.** ART CLUB
+- **B.** MUSIC CLUB
+- **C.** ART CLUB and MUSIC CLUB
+- **D.** BOOK CLUB
 
 **Kunci: D.** Baris BOOK CLUB mencantumkan READ STORIES. Dua klub lain menawarkan DRAW AND PAINT atau SING TOGETHER, bukan kegiatan membaca cerita pada poster.
 
-## 16. Mudah
+## 16. Mudah — ID 34472
 
-“I like riding a bike.” Hobi itu berarti ...
+Which activity uses the object shown in the picture?
 
-A. berenang
-B. berjalan kaki
-C. bersepeda
-D. bermain catur
 
-**Kunci: C.** Riding a bike berarti mengendarai sepeda. Ketiga kegiatan lain tidak memakai ungkapan tersebut.
+![Ilustrasi soal](gambar/revisi-eng3-hobi-016-v1.png)
 
-## 17. Mudah
+
+
+- **A.** swimming
+- **B.** walking
+- **C.** riding a bike
+- **D.** playing chess
+
+**Kunci: C.** Gambar memperlihatkan sepeda. Riding a bike berarti bersepeda, bukan berjalan kaki, berenang, atau bermain catur.
+
+## 17. Mudah — ID 34474
 
 “I like reading. I also like drawing.” Also memberi tahu bahwa ...
 
-A. menggambar ikut disukai, selain membaca
-B. penutur hanya dapat memilih satu karena ada kata also
-C. membaca dan menggambar sama-sama tidak disukai
-D. menggambar menggantikan membaca yang tidak disukai
+- **A.** menggambar ikut disukai, selain membaca
+- **B.** penutur hanya dapat memilih satu karena ada kata also
+- **C.** membaca dan menggambar sama-sama tidak disukai
+- **D.** menggambar menggantikan membaca yang tidak disukai
 
 **Kunci: A.** Also menambahkan kesukaan lain. Kalimat kedua tidak membatalkan kesukaan membaca pada kalimat pertama.
 
-## 18. Mudah
+## 18. Mudah — ID 34476
 
-“I don't like singing.” Pernyataan mana tidak boleh otomatis disimpulkan?
+“I don't like singing.” Which statement goes beyond this information?
 
-A. The sentence describes a dislike of singing.
-B. Singing is not something I like.
-C. I cannot sing.
-D. I don't enjoy singing.
+- **A.** I do not enjoy singing.
+- **B.** Singing is not something I like.
+- **C.** I cannot sing.
+- **D.** I dislike singing.
 
-**Kunci: C.** Tidak menyukai kegiatan tidak membuktikan ketidakmampuan. Tiga pilihan lain menyatakan ulang sikap tidak suka, sedangkan cannot mengubahnya menjadi klaim kemampuan.
+**Kunci: C.** Don't like menyatakan sikap tidak suka, bukan kemampuan. Cannot sing menambahkan klaim tidak mampu yang belum diberikan.
 
-## 19. Mudah
+## 19. Mudah — ID 34478
 
-“Rara likes singing. Adi likes drawing.” Who likes drawing?
+Two role cards say “Rara likes singing” and “Adi likes drawing.” Whose card mentions drawing?
 
-A. neither child
-B. Adi
-C. both children
-D. Rara
+- **A.** Rara
+- **B.** Adi
+- **C.** both cards
+- **D.** neither card
 
-**Kunci: B.** Drawing terhubung dengan Adi. Singing terhubung Rara, sehingga dua nama serta kegiatannya perlu dibedakan.
+**Kunci: B.** Kartu Adi menyebut drawing. Kartu Rara menyebut singing. Itu tidak berarti kesukaan lain yang tidak tertulis pasti tidak disukai.
 
-## 20. Mudah
+## 20. Mudah — ID 34480
 
 Pada kalimat “My favourite colour is green”, yang disampaikan ialah ...
 
-A. hobi yang paling dikuasai
-B. warna kesukaan
-C. jadwal latihan
-D. tempat bermain
+- **A.** hobi yang paling dikuasai
+- **B.** warna kesukaan
+- **C.** jadwal latihan
+- **D.** tempat bermain
 
 **Kunci: B.** Favourite colour menanyakan atau menyebut warna kesukaan. Kalimat tidak menyatakan hobi, keterampilan, jam, atau tempat.
 
-## 21. Mudah
+## 21. Mudah — ID 34482
 
 “I draw pictures for fun.” For fun menunjukkan kegiatan itu dilakukan ...
 
-A. karena penutur pasti tidak menyukainya
-B. karena ada lomba wajib yang disebut
-C. untuk membuktikan semua orang mempunyai hobi sama
-D. untuk kesenangan
+- **A.** karena penutur pasti tidak menyukainya
+- **B.** karena ada lomba wajib yang disebut
+- **C.** untuk membuktikan semua orang mempunyai hobi sama
+- **D.** untuk kesenangan
 
 **Kunci: D.** For fun menyatakan tujuan kesenangan. Tidak ada kewajiban lomba atau simpulan tentang kesukaan semua orang pada kalimat.
 
-## 22. Mudah
+## 22. Mudah — ID 71500
 
-I like the pool. I can swim, but I cannot dive. What can I do?
+Rina says, “I can play the piano, but I can't play the guitar.” Which instrument can she play?
 
-A. dive
-B. swim
-C. drive
-D. fly
+- **A.** the guitar
+- **B.** the piano
+- **C.** the drum
+- **D.** the flute
 
-**Kunci: B.** Pernyataan membedakan kemampuan swim dari dive yang belum dapat dilakukan. Menyukai tempat tidak menambah kemampuan lain.
+**Kunci: B.** Can play berlaku pada piano; can't play berlaku pada guitar. Dua pilihan lain tidak disebut.
 
-## 23. Mudah
+## 23. Mudah — ID 71502
 
-Maya says, “I can draw a bird.” A useful reply about the same ability is ...
+Leo tells you, “I can draw a picture of our school.” You want to know whether he can draw a tree as well. What should you ask?
 
-A. Can you draw a tree too?
-B. What day is the trip?
-C. Where is the lunch box?
-D. How many doors are there?
+- **A.** Can you draw a tree, too?
+- **B.** Do you have a tree in your bag?
+- **C.** What time do you leave school?
+- **D.** Is this your drawing of the school?
 
-**Kunci: A.** Pertanyaan menggambar pohon melanjutkan pembicaraan kemampuan menggambar, bukan memindahkan topik.
+**Kunci: A.** Can you ...? menanyakan kemampuan baru, dan too berarti juga.
 
-## 24. Mudah
+## 24. Mudah — ID 71504
 
-Ben plays the drum. His friend asks, “Can you play the drum?” Ben's answer is ...
+Eka can play the drum. Her friend asks, “Can you play the drum, Eka?” Which answer fits?
 
-A. They are blue.
-B. Yes, I can.
-C. Yes, she is.
-D. No, it isn't.
+- **A.** Yes, I do.
+- **B.** Yes, I can.
+- **C.** No, I'm not.
+- **D.** Yes, she can.
 
-**Kunci: B.** Bentuk jawaban singkat dengan can sesuai pertanyaan kemampuan dan fakta Ben memainkan drum.
+**Kunci: B.** Pertanyaan Can you ...? kepada Eka dijawab dari sudut pandangnya: Yes, I can.
 
-## 25. Mudah
+## 25. Mudah — ID 71506
 
-A class card says, “Nora: can sing, cannot skate.” Which activity is marked as possible for Nora?
+Talent card: Nora can sing; she cannot play chess. Which sentence matches the card?
 
-A. singing
-B. flying
-C. driving
-D. skating
+- **A.** Nora can sing.
+- **B.** Nora can play chess.
+- **C.** Nora cannot sing.
+- **D.** Nora can play the piano.
 
-**Kunci: A.** Keterangan can berlaku pada sing, sementara skate secara eksplisit diberi cannot.
+**Kunci: A.** Can sing disebut jelas, sementara kemampuan bermain catur ditolak dan piano tidak disebut.
 
-## 26. Mudah
+## 26. Mudah — ID 71508
 
-“We can make paper boats.” The people say they ...
+“We are able to make paper boats.” Which sentence has the same meaning?
 
-A. have no boats anywhere
-B. cannot use paper
-C. are able to make paper boats
-D. must buy every boat
+- **A.** We cannot make paper boats.
+- **B.** We would like to buy paper boats.
+- **C.** We can make paper boats.
+- **D.** We must make paper boats.
 
-**Kunci: C.** Can pada kalimat ini menyatakan kemampuan membuat perahu kertas, bukan kewajiban membeli atau penolakan kemampuan.
+**Kunci: C.** Are able to menyatakan mampu, sama dengan can. Would like dan must menyatakan hal berbeda.
 
-## 27. Mudah
+## 27. Mudah — ID 71510
 
-Tom wants to talk about his hobby. Which sentence fits?
+“What do you do for fun?” asks the teacher. Which answer names a hobby of the speaker?
 
-A. There are three buses.
-B. I like making models.
-C. The library closes at four.
-D. Please return the key.
+- **A.** I have a new ruler.
+- **B.** I make small models.
+- **C.** My class starts at nine.
+- **D.** The box is on the chair.
 
-**Kunci: B.** Kalimat pertama menyebut kegiatan yang disukai pembicara sehingga sesuai topik hobi.
+**Kunci: B.** Membuat model kecil adalah kegiatan yang dapat diceritakan sebagai hobi; tiga pilihan lain bukan jawaban kegiatan untuk kesenangan.
 
-## 28. Mudah
+## 28. Mudah — ID 71512
 
-Anna can ride a bicycle with an adult in the safe practice area. Which question matches this information?
+Anna can ride her bicycle in the school practice area with a teacher. Which question asks about that same ability?
 
-A. Is Anna a bicycle shop?
-B. Can every child ride on the road alone?
-C. Does Anna own every bicycle?
-D. Can Anna ride a bicycle there?
+- **A.** Does Anna have a new bicycle?
+- **B.** Can the teacher repair a bicycle?
+- **C.** Is the school practice area large?
+- **D.** Can Anna ride her bicycle there?
 
-**Kunci: D.** Pertanyaan sesuai kemampuan Anna pada konteks yang disebut. Tidak ada klaim semua anak atau perjalanan di jalan raya sendiri.
+**Kunci: D.** Keterangan can ride berlaku untuk Anna di area latihan. Pertanyaan kunci menanyakan kemampuan dan konteks itu.
 
-## 29. Mudah
+## 29. Mudah — ID 71514
 
-“I can read this short story.” Which word names the ability in this sentence?
+“I can write a short story.” Which word names the action the speaker can do?
 
-A. short
-B. story
-C. read
-D. this
+- **A.** short
+- **B.** story
+- **C.** write
+- **D.** can
 
-**Kunci: C.** Read adalah tindakan yang mampu dilakukan; kata lain menjelaskan benda atau rujukan dalam kalimat.
+**Kunci: C.** Write adalah verba kegiatan (menulis); can menyatakan kemampuan, bukan nama tindakannya.
 
-## 30. Mudah
+## 30. Mudah — ID 71516
 
-Leo says he likes dancing. What is his hobby?
+A: “... the piano?”
+B: “No, I can't, but I'm learning.”
+Which words complete A's question?
 
-A. painting
-B. dancing
-C. fishing
-D. reading
+- **A.** Do you like
+- **B.** Can you play
+- **C.** Do you own
+- **D.** Do you hear
 
-**Kunci: B.** Jawaban mengambil kegiatan yang benar-benar dinyatakan disukai Leo, tanpa menebak kemampuan lainnya.
+**Kunci: B.** Jawaban No, I can't sesuai pertanyaan Can you play the piano? Pertanyaan tentang kesukaan memakai do, bukan jawaban can't.
 
-## 31. Sedang
+## 31. Sedang — ID 34502
 
-“Nala likes painting. Rafi likes singing.” Which sentence keeps both children's interests correct?
+Kartu minat Nala mencatat painting, sedangkan kartu minat Rafi mencatat singing. Pilih laporan Inggris yang sesuai kedua kartu.
 
-A. Nala and Rafi both like painting.
-B. Nala likes painting, and Rafi likes singing.
-C. Nala and Rafi both like singing.
-D. Nala likes singing, and Rafi likes painting.
+- **A.** Nala and Rafi both like painting.
+- **B.** Nala likes painting, and Rafi likes singing.
+- **C.** Nala and Rafi both like singing.
+- **D.** Nala likes singing, and Rafi likes painting.
 
-**Kunci: B.** Painting terkait Nala dan singing terkait Rafi. Kunci menjaga dua orang serta dua jenis kesukaan, tanpa menukar atau menyamakannya.
+**Kunci: B.** Painting terkait Nala, singing terkait Rafi. Informasi kartu tidak boleh ditukar atau disamakan.
 
-## 32. Sedang
+## 32. Sedang — ID 34504
 
 “I like reading and singing. Reading is my favourite.” Pernyataan mana tepat?
 
-A. menyanyi tidak disukai karena bukan favourite
-B. kedua kegiatan pasti memiliki jadwal latihan sama
-C. dua kegiatan disukai, tetapi membaca dinyatakan paling disukai
-D. hanya membaca yang boleh dilakukan
+- **A.** menyanyi tidak disukai karena bukan favourite
+- **B.** kedua kegiatan pasti memiliki jadwal latihan sama
+- **C.** dua kegiatan disukai, tetapi membaca dinyatakan paling disukai
+- **D.** hanya membaca yang boleh dilakukan
 
 **Kunci: C.** Favourite memilih satu kesukaan utama dari kegiatan yang sama-sama disukai. Itu tidak membatalkan kesukaan menyanyi atau menetapkan jadwal.
 
-## 33. Sedang
+## 33. Sedang — ID 34506
 
-Mita is a girl. She says, “I don't like swimming.” Seorang teman melaporkannya. Pilih kalimat yang menjaga pelaku dan sikap.
+Mita says, “I don't like swimming.” A friend tells the class, “Mita ...”
 
-A. Mita likes swimming.
-B. The friend doesn't like swimming.
-C. Mita doesn't like swimming.
-D. Mita doesn't likes swimming.
+- **A.** doesn't likes swimming.
+- **B.** likes swimming.
+- **C.** doesn't like swimming.
+- **D.** doesn't like drawing.
 
-**Kunci: C.** Doesn't diikuti bentuk like, bukan likes. Subjek tetap Mita dan sikap tetap tidak suka, bukan dialihkan kepada teman pelapor.
+**Kunci: C.** Subjek Mita memakai doesn't diikuti bentuk dasar like. Kegiatan swimming dan sikap tidak suka tetap sama.
 
-## 34. Sedang
+## 34. Sedang — ID 34508
 
 “Lina likes reading and drawing. Beni likes singing and reading.” Kegiatan yang disebut disukai keduanya ialah ...
 
-A. drawing
-B. swimming
-C. reading
-D. singing
+- **A.** drawing
+- **B.** swimming
+- **C.** reading
+- **D.** singing
 
 **Kunci: C.** Reading ada pada dua daftar. Drawing hanya dinyatakan untuk Lina, singing untuk Beni, dan swimming belum disebut.
 
-## 35. Sedang
+## 35. Sedang — ID 34510
 
-“My favourite colour is blue. My favourite hobby is painting.” Kalimat mana menjaga dua jenis kesukaan itu?
+“My favourite colour is blue. My favourite hobby is painting.” Informasi mana cocok dengan masing-masing label?
 
-A. Blue is the favourite colour; painting is the favourite hobby.
-B. Both statements give the time for painting.
-C. Painting is the favourite colour; blue is the favourite hobby.
-D. Both blue and painting are names of sports.
+- **A.** Colour: blue; hobby: painting.
+- **B.** Colour: painting; hobby: blue.
+- **C.** Colour: blue; hobby: reading.
+- **D.** Colour: green; hobby: painting.
 
-**Kunci: A.** Colour dan hobby label berbeda. Kunci menautkan blue pada warna dan painting pada kegiatan; dua informasi tidak boleh ditukar hanya karena sama-sama memakai favourite.
+**Kunci: A.** Blue merupakan warna yang disukai, sementara painting adalah kegiatan hobi. Dua label tidak dapat dipertukarkan.
 
-## 36. Sedang
+## 36. Sedang — ID 34512
 
-Teman mengajak, “Let's join the book club.” Kamu memang ingin menerima ajakan itu. Ucapan mana menyatakan penerimaan yang jelas?
+In a dialogue, a friend says, “Let's join the book club.” The second character wants to accept. What is a clear reply?
 
-A. No, thanks. I prefer another club.
-B. Maybe, but I have not decided.
-C. What time does it start?
-D. Yes, I'd like to join.
+- **A.** No, thanks. I prefer another club.
+- **B.** Maybe, but I haven't decided.
+- **C.** What time does it start?
+- **D.** Yes, I'd like to join.
 
-**Kunci: D.** Yes dengan I'd like to join menerima ajakan. Penolakan sopan, keraguan, dan pertanyaan waktu dapat muncul dalam percakapan, tetapi belum menyatakan penerimaan yang jelas.
+**Kunci: D.** Yes, I'd like to join menyatakan penerimaan jelas. Pertanyaan waktu atau jawaban maybe belum memastikan persetujuan.
 
-## 37. Sedang
+## 37. Sedang — ID 34514
 
-“I like dancing. My brother likes reading.” Seorang teman menukar dancing dan reading pada ringkasannya. Apa yang harus dipertahankan?
+“I like dancing. My brother likes reading.” Apa yang akan berubah jika kedua hobi itu tertukar dalam laporan?
 
-A. penutur menyukai dancing, saudara laki-laki menyukai reading
-B. penutur menyukai reading, saudara laki-laki menyukai dancing
-C. keduanya pasti tidak menyukai reading
-D. keduanya pasti hanya menyukai dancing
+- **A.** pasangan hobi dengan orangnya menjadi salah
+- **B.** jumlah hobi penutur menjadi lebih banyak
+- **C.** kedua orang pasti menjadi tidak suka membaca
+- **D.** arti brother berubah menjadi sister
 
-**Kunci: A.** Jenis kesukaan harus tetap berpasangan dengan orang yang menyatakannya. Kata brother tidak mengubah hobi penutur dan tidak memberi bukti kedua orang memiliki daftar sama.
+**Kunci: A.** Penutur menyukai dancing, saudaranya reading. Pertukaran aktivitas membuat kepemilikan minat salah, walaupun nama kedua aktivitas masih sama.
 
-## 38. Sedang
+## 38. Sedang — ID 34516
 
 “I like drawing, but I draw only on Sunday.” Apa perbedaan dua informasi itu?
 
-A. penutur tidak suka menggambar karena tidak melakukannya tiap hari
-B. like menyatakan jumlah gambar; Sunday menyatakan warna
-C. like menyatakan kesukaan; only on Sunday membatasi jadwal menggambar
-D. penutur menggambar setiap hari karena suka kegiatan itu
+- **A.** penutur tidak suka menggambar karena tidak melakukannya tiap hari
+- **B.** like menyatakan jumlah gambar; Sunday menyatakan warna
+- **C.** like menyatakan kesukaan; only on Sunday membatasi jadwal menggambar
+- **D.** penutur menggambar setiap hari karena suka kegiatan itu
 
 **Kunci: C.** Kesukaan dan frekuensi merupakan informasi berbeda. Suka kegiatan tidak berarti dilakukan setiap hari; catatan secara khusus membatasi pada Minggu.
 
-## 39. Sedang
+## 39. Sedang — ID 34518
 
 Lihat poster klub. Nino suka menggambar dan menyanyi, tetapi hanya dapat hadir Kamis. Satu klub mana menawarkan setidaknya satu kegiatan yang dinyatakan disukai dan sesuai hari hadirnya?
 
 
-![Ilustrasi soal](gambar/039-1.png)
+![Ilustrasi soal](gambar/04-klub-sekolah.png)
 
 
 
-A. ART CLUB and MUSIC CLUB on the same Thursday
-B. BOOK CLUB
-C. ART CLUB
-D. MUSIC CLUB
+- **A.** ART CLUB and MUSIC CLUB on the same Thursday
+- **B.** BOOK CLUB
+- **C.** ART CLUB
+- **D.** MUSIC CLUB
 
 **Kunci: C.** ART CLUB memiliki kegiatan menggambar/melukis dan bertemu Kamis. MUSIC CLUB sesuai minat menyanyi tetapi Jumat; BOOK CLUB Kamis tetapi minat membaca tidak diberikan. Kunci memenuhi minat serta ketersediaan hari sekaligus.
 
-## 40. Sedang
+## 40. Sedang — ID 34520
 
-“I don't like reading long stories, but I read them for school.” Pernyataan mana tepat?
+“I don't like reading long stories, but I read them for school.” Which report matches?
 
-A. penutur tetap membaca cerita panjang untuk sekolah meskipun tidak menyukainya
-B. penutur tidak pernah membaca cerita panjang pada keadaan apa pun
-C. penutur tidak mampu membaca satu kata pun karena tidak suka cerita panjang
-D. penutur pasti sangat menyukai semua cerita panjang karena membacanya
+- **A.** The child reads long stories for school despite not liking them.
+- **B.** The child never reads any long stories.
+- **C.** The child cannot read any words.
+- **D.** The child's favourite books are long stories.
 
-**Kunci: A.** But mempertemukan ketidaksukaan dengan tindakan yang tetap dilakukan untuk sekolah. Melakukan kegiatan tidak selalu membuktikan kesukaan, dan tidak suka belum berarti tidak mampu.
+**Kunci: A.** But menunjukkan kontras: tidak suka, tetapi tetap membaca untuk sekolah. Tidak ada klaim ketidakmampuan atau favorit.
 
-## 41. Sedang
+## 41. Sedang — ID 34522
 
 “I enjoy singing and dancing. Dancing is my favourite.” Which question is answered by “Dancing”?
 
-A. Who sings with you?
-B. Which of the two activities is your favourite?
-C. Where do you dance?
-D. When do you dance?
+- **A.** Who sings with you?
+- **B.** Which of the two activities is your favourite?
+- **C.** Where do you dance?
+- **D.** When do you dance?
 
 **Kunci: B.** Dancing dinyatakan sebagai favorit dari dua kegiatan. Tempat, teman, dan waktu tidak diberikan oleh jawaban nama kegiatan itu.
 
-## 42. Sedang
+## 42. Sedang — ID 34524
 
-A child wants to say that playing football is enjoyable. Choose the sentence that keeps the activity and positive feeling.
+Pilih kalimat yang menyatakan kesukaan bermain sepak bola, bukan hanya kemampuan atau kesukaan menontonnya.
 
-A. I like watching football, but not playing it.
-B. I can play football, but I have not said whether I like it.
-C. I don't like playing football.
-D. I like playing football.
+- **A.** I like watching football.
+- **B.** I can play football.
+- **C.** I don't like playing football.
+- **D.** I like playing football.
 
-**Kunci: D.** Kunci menyatakan suka bermain. Don't like mengubah perasaan; watching mengubah jenis keterlibatan; can hanya kemampuan tanpa menyatakan suka.
+**Kunci: D.** Like playing menyatakan menyukai tindakan bermain. Can memberi kemampuan dan watching memberi kegiatan menonton; don't like menyatakan kebalikannya.
 
-## 43. Sedang
+## 43. Sedang — ID 34526
 
 “I like singing songs. I don't like dancing.” Which summary is correct?
 
-A. neither activity is liked
-B. dancing is liked; singing is not liked
-C. both activities are liked
-D. singing is liked; dancing is not liked
+- **A.** neither activity is liked
+- **B.** dancing is liked; singing is not liked
+- **C.** both activities are liked
+- **D.** singing is liked; dancing is not liked
 
 **Kunci: D.** Likes dan don't like berlaku pada kegiatan berbeda. Kunci menjaga dua sikap, bukan hanya mengingat kedua nama kegiatan.
 
-## 44. Sedang
+## 44. Sedang — ID 34528
 
-Dina is a girl. “Dina likes drawing. Her sister, Rini, likes singing.” Who likes singing, and what is Dina's interest?
+Dina says, “I like drawing.” Her sister Rini says, “I like singing.” Which report keeps the two speakers and activities correct?
 
-A. Dina likes singing; Rini likes drawing.
-B. Rini and Dina both like drawing.
-C. Rini and Dina both like singing.
-D. Rini likes singing; Dina likes drawing.
+- **A.** Dina likes singing; Rini likes drawing.
+- **B.** Rini and Dina both like drawing.
+- **C.** Rini and Dina both like singing.
+- **D.** Rini likes singing; Dina likes drawing.
 
-**Kunci: D.** Her sister mengenalkan Rini sebagai tokoh kedua. Singing milik daftar Rini, drawing milik Dina. Kunci tidak menganggap kata her mengganti siapa pelaku kalimat pertama.
+**Kunci: D.** Dina menyatakan drawing, Rini menyatakan singing. Laporan harus mempertahankan pasangan orang dan aktivitas dari masing-masing ucapan.
 
-## 45. Sedang
+## 45. Sedang — ID 34530
 
 “Ari doesn't like chess. Tia loves chess.” Pernyataan mana sesuai perbedaan itu?
 
-A. catur pasti tidak berguna karena Ari tidak suka
-B. Tia pasti memenangi setiap permainan catur
-C. kedua anak mempunyai sikap berbeda terhadap permainan yang sama
-D. Ari pasti tidak mengenal aturan catur
+- **A.** catur pasti tidak berguna karena Ari tidak suka
+- **B.** Tia pasti memenangi setiap permainan catur
+- **C.** kedua anak mempunyai sikap berbeda terhadap permainan yang sama
+- **D.** Ari pasti tidak mengenal aturan catur
 
 **Kunci: C.** Perbedaan like/love atau don't like berkaitan dengan perasaan. Kunci mengakui perbedaan selera; tidak ada bukti mutu permainan, pengetahuan Ari, atau hasil pertandingan Tia.
 
-## 46. Sedang
+## 46. Sedang — ID 34532
 
 “I read comics on Friday. I play chess on Saturday. Chess is my favourite.” Which fact is not given?
 
-A. who plays chess with the child
-B. the favourite activity
-C. the day for reading comics
-D. the day for playing chess
+- **A.** who plays chess with the child
+- **B.** the favourite activity
+- **C.** the day for reading comics
+- **D.** the day for playing chess
 
 **Kunci: A.** Hari dua kegiatan dan kesukaan utama telah disebut. Teman bermain belum diperkenalkan, sehingga tidak boleh ditebak dari konteks hobi.
 
-## 47. Sedang
+## 47. Sedang — ID 34534
 
 Jawaban anak, “Yes, I do. I like drawing.” Pertanyaan mana paling cocok?
 
-A. Do you like drawing?
-B. Can you draw a bird?
-C. How often do you draw?
-D. Where do you draw?
+- **A.** Do you like drawing?
+- **B.** Can you draw a bird?
+- **C.** How often do you draw?
+- **D.** Where do you draw?
 
 **Kunci: A.** Yes, I do menjawab pertanyaan do tentang suka, dan kalimat lanjutan menegaskannya. Pertanyaan can, where, atau how often memerlukan jenis jawaban lain.
 
-## 48. Sedang
+## 48. Sedang — ID 34536
 
-“My hobby is collecting stamps.” Collecting berarti mengumpulkan. Yang dikumpulkan menurut teks ialah ...
+“My hobby is collecting stamps.” What does the child collect?
 
-A. toy cars
-B. stamps
-C. shells
-D. books
+- **A.** toy cars
+- **B.** stamps
+- **C.** shells
+- **D.** books
 
-**Kunci: B.** Stamps ialah perangko dan objek collecting pada kalimat. Buku, kerang, atau mobil mainan juga bisa dikoleksi, tetapi bukan benda yang disebut.
+**Kunci: B.** Stamps berarti prangko. Collecting stamps menyatakan kegiatan mengumpulkan prangko, bukan benda lain.
 
-## 49. Sedang
+## 49. Sedang — ID 34538
 
 “I like building toy cars, not racing them.” Ringkasan mana menjaga kegiatan yang disukai dan yang ditolak?
 
-A. penutur pasti tidak pernah melihat mobil mainan karena ada not
-B. memperlombakan mobil mainan disukai, membuatnya tidak disukai
-C. membuat mobil mainan disukai, memperlombakannya tidak disukai
-D. kedua kegiatan pasti sama karena memakai mainan yang sama
+- **A.** penutur pasti tidak pernah melihat mobil mainan karena ada not
+- **B.** memperlombakan mobil mainan disukai, membuatnya tidak disukai
+- **C.** membuat mobil mainan disukai, memperlombakannya tidak disukai
+- **D.** kedua kegiatan pasti sama karena memakai mainan yang sama
 
 **Kunci: C.** Building dan racing dua tindakan berbeda atas objek sama. Kunci menjaga kontras like/not pada kegiatannya, tanpa menolak keberadaan mainan atau menyamakan semua tindakan.
 
-## 50. Sedang
+## 50. Sedang — ID 34540
 
-A child says, “I can swim. I don't like swimming.” A friend asks only about ability. Which reply answers that part?
+“I can swim. I don't like swimming.” Complete the report about ability only.
 
-A. Swimming is the child's favourite.
-B. No, the child cannot swim.
-C. The child swims every Sunday.
-D. Yes, the child can swim.
+- **A.** The child cannot swim.
+- **B.** The child swims every Sunday.
+- **C.** Swimming is the child's favourite.
+- **D.** The child can swim.
 
-**Kunci: D.** Can swim secara langsung menyatakan kemampuan. Ketidaksukaan tidak membaliknya menjadi cannot; favorit dan frekuensi belum diberikan.
+**Kunci: D.** Can swim menyatakan mampu berenang. Ketidaksukaan tidak membaliknya menjadi can't. Frekuensi dan favorit belum disebut.
 
-## 51. Sedang
+## 51. Sedang — ID 34542
 
 “I like reading with my cousin. We read stories together.” Who is included in we?
 
-A. the listener and the teacher
-B. the speaker and the cousin
-C. the cousin alone
-D. all children in the school
+- **A.** the listener and the teacher
+- **B.** the speaker and the cousin
+- **C.** the cousin alone
+- **D.** all children in the school
 
 **Kunci: B.** We merujuk penutur serta sepupu yang baru disebut. Kalimat tidak memperluas kegiatan bersama menjadi seluruh sekolah atau menambahkan guru.
 
-## 52. Sedang
+## 52. Sedang — ID 71518
 
-I like watching birds, but I cannot draw them yet. Which note keeps both facts?
+“I can read the words. I want to learn how to read them aloud clearly.” Which statement follows?
 
-A. can draw every animal
-B. does not like birds
-C. likes watching birds; not able to draw them yet
-D. can draw birds because likes them
+- **A.** The pupil cannot read a single word.
+- **B.** The pupil can already read every text aloud perfectly.
+- **C.** The pupil can read the words and wants to improve reading aloud.
+- **D.** The pupil wants to stop reading altogether.
 
-**Kunci: C.** Kesukaan dan kemampuan berbeda. Yet memberi makna belum, bukan pernyataan bahwa kemampuan tidak dapat dipelajari selamanya.
+**Kunci: C.** Can read menyatakan kemampuan saat ini; wants to learn menunjukkan tujuan yang masih hendak dikembangkan.
 
-## 53. Sedang
+## 53. Sedang — ID 71520
 
-Rose can sing. Mia can play the piano. They plan one song with both parts. Which plan matches?
+For a short show, Rani can sing but cannot play the piano. Jo can play the piano but cannot sing. Which plan gives them matching roles?
 
-A. Both have to sing and no one plays.
-B. Rose plays piano and Mia sings, with no other information.
-C. Rose sings and Mia plays the piano.
-D. Only one may join because the hobbies differ.
+- **A.** Jo sings while Rani plays the piano.
+- **B.** Both sing, and nobody plays the piano.
+- **C.** Rani sings while Jo plays the piano.
+- **D.** Both play the piano, and nobody sings.
 
-**Kunci: C.** Pembagian memakai kemampuan yang diketahui. Perbedaan kemampuan dapat saling melengkapi tanpa menyimpulkan kemampuan yang belum disebut.
+**Kunci: C.** Rani ditugaskan menyanyi dan Jo bermain piano, sesuai kemampuan eksplisit keduanya.
 
-## 54. Sedang
+## 54. Sedang — ID 71522
 
-“I cannot skate yet, but I am learning with my teacher.” Which reply understands yet?
+“I can't draw faces yet, but I can draw trees.” Which report is accurate?
 
-A. You already skate perfectly.
-B. You are still learning to skate.
-C. You do not have a teacher.
-D. You will never learn anything.
+- **A.** The child can draw faces, but not trees.
+- **B.** The child can draw trees and is not yet able to draw faces.
+- **C.** The child cannot draw anything at all.
+- **D.** The child will never be able to draw faces.
 
-**Kunci: B.** Yet dalam konteks belajar menunjukkan kemampuan belum tercapai, bukan larangan perubahan atau bukti sudah sempurna.
+**Kunci: B.** Yet berarti belum pada waktu ini; kemampuan menggambar pohon sudah disebut secara terpisah.
 
-## 55. Sedang
+## 55. Sedang — ID 71524
 
-A note says, “Sam can read the words, but he needs help to reach the high shelf.” What help is needed?
+Sam can read the story, but the book is on a shelf he cannot reach. What should he ask his teacher?
 
-A. help choosing Sam's name
-B. proof that Sam cannot read at all
-C. help getting the book from the shelf
-D. a new hobby for everyone
+- **A.** Could you write a whole new story for me?
+- **B.** Could you tell my friends that I cannot read?
+- **C.** Could you help me get the book down, please?
+- **D.** Could you put the book on a higher shelf?
 
-**Kunci: C.** Keterangan memisahkan kemampuan membaca dan akses fisik ke buku. Bantuan yang disebut adalah menjangkau rak.
+**Kunci: C.** Kebutuhan bantuan berkaitan dengan mengambil buku dari rak, bukan mengganti kemampuan membaca atau isi cerita.
 
-## 56. Sedang
+## 56. Sedang — ID 71526
 
-I can play chess. My sister likes chess, but she has not learned the rules. Which statement is supported?
+Nina enjoys watching chess games. She says she has not learned to play yet. Her cousin can play chess. Which note keeps both facts?
 
-A. Both can play because both like chess.
-B. I can play; my sister's interest does not prove she can play yet.
-C. I do not know how to play.
-D. My sister never likes games.
+- **A.** Both can play because both know chess exists.
+- **B.** Nina enjoys watching; her cousin can play.
+- **C.** Nina can play, but her cousin only watches.
+- **D.** Nina dislikes chess, and her cousin has not learned.
 
-**Kunci: B.** Kesukaan saudara belum cukup membuktikan penguasaan aturan, sedangkan pembicara secara jelas menyatakan mampu bermain.
+**Kunci: B.** Enjoy watching tidak membuktikan kemampuan bermain. Kemampuan bermain hanya dinyatakan pada cousin.
 
-## 57. Sedang
+## 57. Sedang — ID 71528
 
-The teacher says, “You may use the drum after I check the room.” Lina can play the drum. Can her ability replace the room check?
+Lina can play the drum. The music teacher says, “You may practise after I open the room.” The room is still closed. What can Lina say?
 
-A. No, so she can never play again.
-B. No, the teacher's condition still applies.
-C. Yes, if she plays louder.
-D. Yes, ability removes every condition.
+- **A.** I can play, so the teacher's instruction does not matter.
+- **B.** I can play, but I must wait until the room is open.
+- **C.** I cannot play because the door is closed.
+- **D.** I must tell everyone that drums are not allowed.
 
-**Kunci: B.** Kemampuan memainkan alat dan izin saat kondisi ruang siap adalah dua hal berbeda. Can tidak menghapus syarat pemeriksaan guru.
+**Kunci: B.** Can play adalah kemampuan. May ... after ... adalah izin dengan syarat; ruang belum dibuka.
 
-## 58. Sedang
+## 58. Sedang — ID 71530
 
-Two cards say, “Kim: painting” and “Pat: swimming.” They are hobby cards, not skill test results. What do they show directly?
+The hobby list says Kim likes painting and Pat likes cycling. The teacher asks, “Which pupil can paint a landscape?” No skills have been tested. Which reply is accurate?
 
-A. that Pat cannot paint
-B. the hobbies written for Kim and Pat
-C. that Kim cannot swim
-D. that both can win every contest
+- **A.** Kim must be able to paint every landscape.
+- **B.** The list does not tell us who can paint a landscape.
+- **C.** Pat cannot paint at all.
+- **D.** Neither pupil can paint anything.
 
-**Kunci: B.** Daftar hobi tidak memberi nilai keterampilan menyeluruh atau meniadakan kemampuan lain yang belum dinilai.
+**Kunci: B.** Daftar kesukaan tidak mengukur kemampuan spesifik membuat lukisan pemandangan.
 
-## 59. Sedang
+## 59. Sedang — ID 71532
 
-I can make the picture, but I need someone to read the words aloud. Which question asks for the help I need?
+The poster needs a picture and a title. Mia says, “I can draw the picture, but I need someone who can spell the title.” Which question should she ask?
 
-A. Can someone change the picture into a ball?
-B. Can someone read the words aloud?
-C. Where is every pupil's home?
-D. Is the poster always blue?
+- **A.** Does anyone like the colour blue?
+- **B.** Can anyone help me spell the title?
+- **C.** When does the swimming club meet?
+- **D.** Who can draw another picture instead?
 
-**Kunci: B.** Permintaan membaca nyaring sesuai bantuan yang dinyatakan, bukan perubahan objek atau informasi yang tidak terkait.
+**Kunci: B.** Kebutuhan tersisa adalah mengeja judul; pertanyaan kunci langsung menanyakan bantuan itu.
 
-## 60. Sedang
+## 60. Sedang — ID 71534
 
-Our old note says “Ben cannot ride yet.” Today the teacher sees Ben ride safely in the practice area. What should the new note reflect?
+Last month, the note said, “Ben cannot play this song yet.” Today he plays it correctly with his teacher. Which updated note respects both times?
 
-A. Ben can ride there now; the earlier note described an earlier time.
-B. Ben still cannot ride because notes never change.
-C. The first note proves today's observation did not happen.
-D. Ben can ride every road alone.
+- **A.** Ben can play this song now; last month's note described an earlier stage.
+- **B.** Ben has always played the song correctly.
+- **C.** Ben still cannot play because the old note says so.
+- **D.** Ben can now play every song without any practice.
 
-**Kunci: A.** Kemampuan dapat berubah melalui belajar. Pengamatan baru dibatasi konteks tempat latihan dan tidak digeneralisasi ke semua keadaan.
+**Kunci: A.** Keterangan lama menggambarkan kemampuan sebelumnya. Pengamatan baru membuktikan lagu khusus itu kini dapat dimainkan, bukan semua lagu.
 
-## 61. Sulit
+## 61. Sulit — ID 34562
 
 “Lina likes reading and drawing. Beni likes reading and singing. Nara likes reading, but not drawing or singing.” Mereka ingin satu kegiatan yang disebut disukai ketiganya. Pilihan mana sesuai tanpa menganggap minat yang tidak disebut sebagai persetujuan?
 
-A. reading
-B. drawing
-C. drawing and singing together
-D. singing
+- **A.** reading
+- **B.** drawing
+- **C.** drawing and singing together
+- **D.** singing
 
 **Kunci: A.** Reading dinyatakan pada tiga anak. Drawing tidak didukung untuk Beni dan ditolak Nara; singing tidak didukung untuk Lina dan ditolak Nara. Kunci memakai persetujuan yang benar-benar disebut, bukan menebak kesukaan yang tidak ada pada teks.
 
-## 62. Sulit
+## 62. Sulit — ID 34564
 
-“I can play chess. I like drawing. Drawing is my favourite, but I also enjoy reading.” Salinan berbunyi, “Chess is my favourite. I cannot draw.” Revisi mana menjaga kemampuan yang disebut serta kesukaan utama?
+“I can play chess. I like drawing. Drawing is my favourite, but I also enjoy reading.” Salinan keliru menulis catur sebagai favorit dan mengatakan tokoh tidak bisa menggambar. Ringkasan yang sesuai isi sumber ialah ...
 
-A. I cannot play chess. My favourite is drawing; I also enjoy reading.
-B. I can play chess. My favourite is reading; I do not like drawing.
-C. I can play chess. My favourite is drawing; I also enjoy reading.
-D. I like chess best because I can play it; reading is my only other interest.
+- **A.** I cannot play chess. My favourite is drawing; I also enjoy reading.
+- **B.** I can play chess. My favourite is reading; I do not like drawing.
+- **C.** I can play chess. My favourite is drawing; I also enjoy reading.
+- **D.** I like chess best because I can play it; reading is my only other interest.
 
-**Kunci: C.** Can play chess tidak otomatis membuat catur favorit. Drawing ialah kesukaan utama dan reading juga disukai. Kunci menjaga tiga informasi berbeda tanpa mengubah kemampuan menjadi selera atau menambahkan ketidakmampuan menggambar.
+**Kunci: C.** Can play chess menyatakan kemampuan, bukan favorit. Drawing favorit, reading juga disukai. Tidak ada pernyataan tokoh tidak mampu menggambar.
 
-## 63. Sulit
+## 63. Sulit — ID 34566
 
-Rani is a girl. She says, “I like singing, but I cannot play the piano.” Guru membuat dua pertanyaan: (1) “Does Rani like singing?” (2) “Can Rani play the piano?” Pasangan jawaban singkat mana tepat?
+Rani adalah anak perempuan. Ia berkata, “I like singing, but I cannot play the piano.” Jawab berurutan: “Does Rani like singing?” dan “Can Rani play the piano?”
 
-A. Yes, she does. Yes, she can.
-B. Yes, she does. No, she can't.
-C. Yes, she can. No, she doesn't.
-D. No, she doesn't. Yes, she can.
+- **A.** Yes, she does. Yes, she can.
+- **B.** Yes, she does. No, she can't.
+- **C.** Yes, she can. No, she doesn't.
+- **D.** No, she doesn't. Yes, she can.
 
-**Kunci: B.** Does menanyakan kesukaan dengan jawaban Yes, she does; Can menanyakan kemampuan dengan jawaban No, she can’t sesuai cannot play the piano. Rani dinyatakan perempuan sehingga she mempunyai dasar teks. Dua fungsi serta jawaban positif/negatif perlu dipertahankan.
+**Kunci: B.** Does menanyakan kesukaan, jawabannya positif. Can menanyakan kemampuan bermain piano, dan cannot membuat jawabannya negatif. Jawaban singkat perlu mengikuti kata kerja bantu pertanyaan.
 
-## 64. Sulit
+## 64. Sulit — ID 34568
 
 Perhatikan poster. Lina suka menggambar dan menyanyi; Beni suka membaca dan menyanyi. Mereka ingin satu klub bersama yang kegiatannya disukai keduanya. Beni hanya dapat hadir Jumat. Pilihan mana memenuhi minat bersama dan ketersediaannya?
 
 
-![Ilustrasi soal](gambar/064-1.png)
+![Ilustrasi soal](gambar/04-klub-sekolah.png)
 
 
 
-A. BOOK CLUB on Thursday
-B. ART CLUB and BOOK CLUB at the same time
-C. MUSIC CLUB on Friday
-D. ART CLUB on Thursday
+- **A.** BOOK CLUB on Thursday
+- **B.** ART CLUB and BOOK CLUB at the same time
+- **C.** MUSIC CLUB on Friday
+- **D.** ART CLUB on Thursday
 
 **Kunci: C.** Singing ialah minat yang disebut pada kedua anak dan MUSIC CLUB berlangsung Jumat, sesuai hari Beni. Dua klub Kamis hanya memenuhi salah satu daftar minat dan tidak sesuai ketersediaan Beni. Memilih dua klub sekaligus juga tidak memenuhi satu klub bersama.
 
-## 65. Sulit
+## 65. Sulit — ID 34570
 
 Tono mengurutkan empat hobi dari paling disukai. “Reading is above singing. Drawing is above reading. Painting is below drawing but above reading.” Above berarti lebih atas dan below lebih bawah. Daftar tidak memiliki posisi yang sama. Susunan mana memenuhi semua petunjuk?
 
-A. drawing–painting–reading–singing
-B. painting–drawing–reading–singing
-C. drawing–painting–singing–reading
-D. drawing–reading–painting–singing
+- **A.** drawing–painting–reading–singing
+- **B.** painting–drawing–reading–singing
+- **C.** drawing–painting–singing–reading
+- **D.** drawing–reading–painting–singing
 
 **Kunci: A.** Drawing berada di atas painting, painting di atas reading, dan reading di atas singing. Petunjuk drawing di atas reading tetap terpenuhi. Setiap susunan lain membalik sedikitnya satu hubungan; urutan penyebutan petunjuk bukan urutan hobinya.
 
-## 66. Sulit
+## 66. Sulit — ID 34572
 
-“I like drawing with friends, but I don't like drawing alone.” Alone berarti sendirian. Seorang pembaca merangkum, “The child does not like drawing at all.” Apa perbaikan yang menjaga batas kesukaan itu?
+“I like drawing with friends, but I don't like drawing alone.” Teman merangkum bahwa tokoh tidak menyukai kegiatan menggambar sama sekali. Apa koreksi yang diperlukan?
 
-A. penutur tidak dapat menggambar dalam keadaan apa pun
-B. suka menggambar bersama teman; penolakan khusus menggambar sendirian
-C. penutur hanya menyukai teman dan tidak pernah menggambar
-D. penutur suka menggambar sendirian, tetapi tidak bersama teman
+- **A.** tidak bisa menggambar dalam keadaan apa pun
+- **B.** suka menggambar bersama teman; tidak suka menggambar sendirian
+- **C.** hanya menyukai teman dan tidak pernah menggambar
+- **D.** suka menggambar sendirian, tidak suka bersama teman
 
-**Kunci: B.** Kegiatan yang sama dibedakan berdasarkan keadaan bersama atau sendiri. At all menghapus perbedaan itu dan terlalu luas. Kunci menjaga kedua situasi, tanpa menjadikan tidak suka sebagai tidak mampu.
+**Kunci: B.** With friends dan alone membedakan dua keadaan untuk kegiatan sama. Tidak suka menggambar sendirian tidak membatalkan kesukaan menggambar bersama teman.
 
-## 67. Sulit
+## 67. Sulit — ID 34574
 
-Catatan awal: “I like reading, drawing, and singing. Reading is my favourite.” Catatan baru: “Drawing is my favourite. I still like reading, but I don’t like singing now.” Still berarti tetap. Ringkasan perubahan mana menjaga favorit serta sikap terhadap dua kegiatan lain?
+Catatan lama: “I like reading, drawing and singing. Reading is my favourite.” Catatan baru: “Drawing is my favourite. I still like reading, but I don't like singing now.” Apa tiga informasi terbaru?
 
-A. favorit berubah ke singing; reading tetap disukai; drawing kini tidak disukai
-B. favorit berubah ke drawing; reading tetap disukai; singing kini tidak disukai
-C. favorit berubah ke drawing; reading kini tidak disukai; singing tetap disukai
-D. favorit tetap reading; drawing tidak disukai; singing kini tidak disukai
+- **A.** favorit singing; reading tetap disukai; drawing kini tidak disukai
+- **B.** favorit drawing; reading tetap disukai; singing kini tidak disukai
+- **C.** favorit drawing; reading kini tidak disukai; singing tetap disukai
+- **D.** favorit reading; drawing tidak disukai; singing tidak disukai
 
-**Kunci: B.** Kartu baru memperbarui tiga sisi informasi: favorite menjadi drawing, still mempertahankan likes reading, dan don’t like singing now mengubah sikap terhadap singing. Tiga ringkasan lain membalik sedikitnya satu sisi atau memakai data lama pada bagian yang sudah diperbarui.
+**Kunci: B.** Catatan baru mengganti favorit menjadi drawing. Still berarti kesukaan membaca tetap; don't like singing now menyatakan sikap menyanyi berubah menjadi negatif.
 
-## 68. Sulit
+## 68. Sulit — ID 34576
 
 “I like reading stories. I read with my cousin after school.” Pembaca ingin mengetahui kemampuan bermain catur dan jenis cerita favorit, tanpa mengulang informasi yang sudah diberikan. Pasangan pertanyaan mana tepat?
 
-A. Can you play chess? What kind of stories do you like most?
-B. Do you like reading? Who reads with you?
-C. Who reads with you? What kind of stories do you like most?
-D. Can you play chess? When do you read with your cousin?
+- **A.** Can you play chess? What kind of stories do you like most?
+- **B.** Do you like reading? Who reads with you?
+- **C.** Who reads with you? What kind of stories do you like most?
+- **D.** Can you play chess? When do you read with your cousin?
 
 **Kunci: A.** Teman membaca dan waktu selepas sekolah telah disebut. Kemampuan catur serta jenis cerita yang paling disukai belum diberikan. Hanya kunci menanyakan dua hal yang belum diketahui; pilihan lain mengulang sedikitnya satu data.
 
-## 69. Sulit
+## 69. Sulit — ID 34578
 
 “Of these three activities, I like reading and drawing. I don't like singing.” Of these three membatasi daftar yang dibahas. Pernyataan mana menjaga sikap dan batas daftar?
 
-A. hanya reading yang disukai karena drawing disebut sesudahnya
-B. singing tidak disukai, jadi penutur pasti tidak pernah menyanyi untuk tugas apa pun
-C. semua kegiatan lain di luar daftar pasti tidak disukai
-D. reading dan drawing disukai; singing ditolak; hobi lain belum dijelaskan
+- **A.** hanya reading yang disukai karena drawing disebut sesudahnya
+- **B.** singing tidak disukai, jadi penutur pasti tidak pernah menyanyi untuk tugas apa pun
+- **C.** semua kegiatan lain di luar daftar pasti tidak disukai
+- **D.** reading dan drawing disukai; singing ditolak; hobi lain belum dijelaskan
 
 **Kunci: D.** Teks menilai tiga kegiatan tertentu. Kunci tidak memperluas penolakan ke semua hobi lain atau mengubah sikap menjadi kepastian tidak pernah melakukan. Drawing tetap disukai karena dihubungkan and dengan reading.
 
-## 70. Sulit
+## 70. Sulit — ID 34580
 
-Nala berkata kepada Rafi, “My favourite is reading. Your favourite is drawing.” Rafi kemudian menjelaskannya kepada guru. Ucapan mana menjaga dua pemilik kesukaan ketika penutur berganti?
+Nala berkata kepada Rafi, “My favourite is reading. Your favourite is drawing.” Rafi diminta menyampaikan isi ucapan itu dari sudut pandangnya. Kalimat mana tepat?
 
-A. My favourite is drawing. Nala's favourite is reading.
-B. The teacher's favourite is drawing. Nala's favourite is reading.
-C. My favourite is drawing. Nala's favourite is drawing.
-D. My favourite is reading. Nala's favourite is drawing.
+- **A.** My favourite is drawing. Nala's favourite is reading.
+- **B.** The teacher's favourite is drawing. Nala's favourite is reading.
+- **C.** My favourite is drawing. Nala's favourite is drawing.
+- **D.** My favourite is reading. Nala's favourite is drawing.
 
-**Kunci: A.** Your pada ucapan Nala mengacu Rafi. Ketika Rafi berbicara, my favourite ialah drawing, sedangkan milik Nala tetap reading. Pergantian penutur tidak mengizinkan menukar atau menyamakan dua kesukaan.
+**Kunci: A.** My pada ucapan Nala merujuk Nala. Your mengacu Rafi; ketika Rafi bicara, drawing menjadi my favourite. Reading tetap milik Nala.
 
-## 71. Sulit
+## 71. Sulit — ID 34582
 
 “I like watching football, but not playing it. My friend also likes watching football. We are free on Sunday.” Mereka ingin kegiatan bersama yang dinyatakan sesuai minat keduanya. Pilihan mana paling didukung?
 
-A. watch football separately on different days
-B. join a chess game together on Sunday
-C. watch a football match together on Sunday
-D. play in a football match together on Sunday
+- **A.** watch football separately on different days
+- **B.** join a chess game together on Sunday
+- **C.** watch a football match together on Sunday
+- **D.** play in a football match together on Sunday
 
 **Kunci: C.** Keduanya menyukai watching, sedangkan penutur tidak menyukai playing. Minggu dan together menjaga ketersediaan serta tujuan bersama. Catur belum disebut disukai, dan menonton pada hari terpisah mengubah rencana bersama yang diminta.
 
-## 72. Sulit
+## 72. Sulit — ID 34584
 
-Usulan kelas: “Pilih kegiatan yang keduanya memang suka, bukan hanya mampu.” Catatan A: “Lina can draw. Beni can draw.” Catatan B: “Lina likes drawing. Beni likes drawing.” Penilaian mana tepat?
+Tujuan permainan kelompok adalah mencari aktivitas yang dua tokohnya benar-benar suka. Catatan A “Lina can draw. Beni can draw.” Catatan B “Lina likes drawing. Beni likes drawing.” Catatan mana membuktikan minat bersama?
 
-A. B hanya memberi kemampuan, sehingga harus diganti dengan A
-B. B menyebut minat; A hanya kemampuan; belum ada informasi favorit
-C. A dan B sama-sama membuktikan drawing favorit kedua anak
-D. A membuktikan minat lebih kuat karena mampu selalu berarti suka
+- **A.** A; bisa menggambar pasti berarti suka menggambar
+- **B.** B; likes menyatakan kesukaan, can hanya menyatakan kemampuan
+- **C.** keduanya membuktikan drawing favorit kedua tokoh
+- **D.** tidak satu pun karena kedua catatan membahas kemampuan
 
-**Kunci: B.** Can dan likes mengukur dua hal berbeda. Tujuan menuntut kesukaan sehingga B relevan, sedangkan A belum cukup. Kedua catatan juga tidak membuktikan favourite karena tidak ada peringkat kesukaan.
+**Kunci: B.** Tujuan menguji kesukaan. Likes memenuhi tujuan tersebut, sedangkan can belum tentu. Kedua catatan tidak menyatakan hobi yang paling disukai atau favourite.
 
-## 73. Sulit
+## 73. Sulit — ID 34586
 
 “I like drawing and reading. I can join only on Thursday.” Dua klub yang ditawarkan sama-sama Kamis: pada satu klub murid menggambar, pada klub lain membaca. Anak hanya boleh memilih satu. Pertanyaan mana paling membantu memilih di antara dua kegiatan yang sudah disukai dan sama-sama bisa dihadiri?
 
-A. Which do you prefer, reading or drawing?
-B. Can you come on Thursday?
-C. What is your name?
-D. Do you like reading and drawing?
+- **A.** Which do you prefer, reading or drawing?
+- **B.** Can you come on Thursday?
+- **C.** What is your name?
+- **D.** Do you like reading and drawing?
 
 **Kunci: A.** Ketersediaan Kamis serta dua kesukaan sudah diketahui. Pilihan perlu dibedakan menurut preferensi antara reading dan drawing. Mengulang data waktu, minat umum, atau nama belum membantu memilih salah satu dari dua opsi setara tersebut.
 
-## 74. Sulit
+## 74. Sulit — ID 34588
 
 “Singing is my favourite hobby. I also like drawing.” Hari ini anak memilih menggambar karena ingin membuat kartu untuk nenek. Penilaian mana tidak menganggap satu pilihan hari ini sebagai perubahan favorit yang belum dinyatakan?
 
-A. menggambar melayani tujuan hari ini; favorit singing belum dinyatakan berubah
-B. kegiatan hari ini pasti sama dengan pilihan setiap hari sesudahnya
-C. singing tetap favorit, jadi anak tidak mungkin memilih menggambar
-D. menggambar hari ini membuktikan singing tidak lagi disukai
+- **A.** menggambar melayani tujuan hari ini; favorit singing belum dinyatakan berubah
+- **B.** kegiatan hari ini pasti sama dengan pilihan setiap hari sesudahnya
+- **C.** singing tetap favorit, jadi anak tidak mungkin memilih menggambar
+- **D.** menggambar hari ini membuktikan singing tidak lagi disukai
 
 **Kunci: A.** Satu pilihan bisa melayani tujuan tertentu tanpa mengganti kesukaan utama. Kunci menjaga tujuan kartu serta informasi favorit yang ada. Pilihan lain menyamakan kegiatan sesaat dengan seluruh selera atau menolak kemungkinan memilih hobi lain yang juga disukai.
 
-## 75. Sulit
+## 75. Sulit — ID 34590
 
-“I prefer drawing to singing, but the art club is full. I also like singing, and there is a place in the music club.” Anak memilih klub musik hari ini. Ringkasan mana menjaga preferensi serta alasan praktis?
+“I prefer drawing to singing, but the art club is full. I also like singing, and there is a place in the music club.” Dalam cerita tokoh memilih music club. Simpulan mana tepat?
 
-A. singing pasti menjadi favorit baru karena anak memilih music club
-B. drawing pasti tidak lagi disukai karena art club penuh
-C. drawing masih lebih disukai; musik dipilih karena ada tempat dan singing juga disukai
-D. anak tidak boleh memilih music club karena bukan pilihan yang paling disukai
+- **A.** singing pasti menjadi favorit baru karena klub musik dipilih
+- **B.** drawing tidak lagi disukai karena klub seni penuh
+- **C.** drawing tetap lebih disukai; music club dipilih karena tersedia dan singing juga disukai
+- **D.** tokoh tidak boleh memilih musik karena bukan pilihan utama
 
-**Kunci: C.** Pilihan klub dibatasi ketersediaan tempat, sehingga tidak semata-mata mengikuti peringkat minat. Kunci mempertahankan prefer drawing serta also like singing tanpa mengarang perubahan selera. Full berarti tidak ada tempat tersedia pada konteks klub ini.
+**Kunci: C.** Prefer drawing to singing menyatakan urutan selera. Klub seni penuh, sedangkan klub musik tersedia dan kegiatannya juga disukai. Pilihan praktis tidak otomatis mengubah favorit.
 
-## 76. Sulit
+## 76. Sulit — ID 34592
 
-Dua catatan: “Dina likes listening to music. She cannot play the guitar.” dan “Bimo likes playing the guitar. He does not like singing.” Dina perempuan dan Bimo laki-laki. Ringkasan mana menjaga jenis kegiatan serta kemampuan yang diberikan?
+Dina berkata, “I like listening to music. I cannot play the guitar.” Bimo berkata, “I like playing the guitar. I don't like singing.” Laporan mana mempertahankan seluruh makna?
 
-A. Dina likes listening, but cannot play guitar; Bimo likes playing guitar, but not singing.
-B. Dina and Bimo both like playing guitar and can both play it.
-C. Bimo cannot play guitar because he does not like singing; Dina likes singing.
-D. Dina likes playing guitar, but not listening; Bimo likes singing, but not guitar.
+- **A.** Dina likes listening to music but cannot play the guitar; Bimo likes playing the guitar but not singing.
+- **B.** Dina and Bimo both like playing the guitar and can both play it.
+- **C.** Bimo cannot play the guitar because he doesn't like singing; Dina likes singing.
+- **D.** Dina likes playing the guitar but not listening; Bimo likes singing but not guitar.
 
-**Kunci: A.** Listening dan playing berbeda. Hanya ketidakmampuan Dina dinyatakan; Bimo suka memainkan gitar dan tidak suka menyanyi. Penolakan singing tidak membatalkan kesukaan bermain gitar atau menjadi bukti tidak mampu.
+**Kunci: A.** Dina suka mendengarkan musik dan menyatakan tidak bisa bergitar. Bimo suka bermain gitar, tidak suka menyanyi. Listening, playing, singing tidak dapat dipertukarkan.
 
-## 77. Sulit
+## 77. Sulit — ID 34594
 
-Nino likes drawing. The Art Club is Nino’s choice. The activity there is drawing pictures. Nino’s friend Ali is free on Thursday, the club day, but Ali’s interests are not given. Nino ingin mengundang Ali. Pertanyaan kepada Ali mana paling langsung memeriksa kecocokan minat dengan kegiatan yang akan diikuti?
+Dalam cerita, Nino memilih Art Club karena suka drawing pictures. Ali sudah menyatakan dapat hadir pada hari kegiatan, tetapi belum menyebut minatnya. Pertanyaan apa yang paling membantu memastikan kegiatan klub cocok untuk Ali?
 
-A. Can you sing?
-B. Do you like drawing?
-C. Are you free on Thursday?
-D. Do you like reading stories?
+- **A.** Can you sing?
+- **B.** Do you like drawing?
+- **C.** Are you free on the club day?
+- **D.** Do you like reading stories?
 
-**Kunci: B.** Hari luang Ali sudah diketahui. Drawing ialah kegiatan klub yang dipilih, sehingga minat terhadap drawing perlu diperiksa sebelum menganggap undangan sesuai. Reading dan singing kegiatan lain, sedangkan mengulang ketersediaan tidak menjawab minat yang belum ada.
+**Kunci: B.** Kegiatan yang akan dipilih adalah drawing dan ketersediaan Ali sudah diketahui. Pertanyaan kunci langsung memeriksa minat terhadap menggambar.
 
-## 78. Sulit
+## 78. Sulit — ID 34596
 
 Lina menulis, “My favourite is drawing.” Beni menyalin, “Drawing is Lina's only interest.” Apa masalah perubahan favourite menjadi only interest?
 
-A. favourite selalu berarti tidak mampu melakukan kegiatan lain
-B. kalimat baru hanya mengganti nama tanpa mengubah arti
-C. kalimat baru membuktikan Lina sama sekali tidak menyukai drawing
-D. favourite bukan berarti satu-satunya minat; penolakan minat lain belum diketahui
+- **A.** favourite selalu berarti tidak mampu melakukan kegiatan lain
+- **B.** kalimat baru hanya mengganti nama tanpa mengubah arti
+- **C.** kalimat baru membuktikan Lina sama sekali tidak menyukai drawing
+- **D.** favourite bukan berarti satu-satunya minat; penolakan minat lain belum diketahui
 
 **Kunci: D.** Favourite memberi tingkat kesukaan, bukan meniadakan kegiatan lain yang mungkin disukai. Only interest menambahkan pembatasan yang tidak diberikan. Tidak ada pula informasi kemampuan pada kedua frasa itu.
 
-## 79. Sulit
+## 79. Sulit — ID 34598
 
-Anak ingin membaca dan menggambar. Kertas sudah ada; ia boleh membawa tepat dua barang. Mula-mula tas berisi a storybook dan a ball. Instruksi pertama: “Replace the ball with a pencil.” Replace berarti ganti. Setelah itu ia menerima instruksi “Keep the storybook.” Paket akhir mana menaati kedua instruksi dan mendukung dua kegiatan?
+Untuk permainan kartu kegiatan membaca dan menggambar, kertas tersedia. Tas model hanya boleh berisi dua benda: awalnya storybook dan ball. Instruksi “Replace the ball with a pencil” dan “Keep the storybook.” Isi akhir tas adalah ...
 
-A. a ball and a pencil
-B. a storybook and a ball
-C. a storybook and a pencil
-D. a storybook, a ball, and a pencil
+- **A.** a ball and a pencil
+- **B.** a storybook and a ball
+- **C.** a storybook and a pencil
+- **D.** a storybook, a ball, and a pencil
 
-**Kunci: C.** Ball dikeluarkan dan diganti pencil, bukan ditambah sebagai barang ketiga. Storybook harus tetap. Paket akhir mendukung reading serta drawing dengan kertas yang sudah disediakan dan tetap berisi tepat dua barang.
+**Kunci: C.** Replace menukar ball dengan pencil; keep mempertahankan storybook. Hasilnya dua benda, mendukung membaca dan menggambar.
 
-## 80. Sulit
+## 80. Sulit — ID 34600
 
 “I love painting, but I cannot come on Thursday. I also like singing, but I am busy on Friday.” Art Club mengadakan painting pada Kamis; Music Club mengadakan singing pada Jumat. Guru menulis, “The child dislikes both club activities.” Perbaikan mana sesuai semua informasi?
 
-A. singing disukai dan dapat dihadiri Jumat; painting tidak disukai
-B. painting disukai dan dapat dihadiri Kamis; singing tidak disukai
-C. kedua kegiatan ditolak; hari kosong saja yang belum dijelaskan
-D. dua kegiatan disukai; kedua jadwal terhalang; klub lain belum dijelaskan
+- **A.** singing disukai dan dapat dihadiri Jumat; painting tidak disukai
+- **B.** painting disukai dan dapat dihadiri Kamis; singing tidak disukai
+- **C.** kedua kegiatan ditolak; hari kosong saja yang belum dijelaskan
+- **D.** dua kegiatan disukai; kedua jadwal terhalang; klub lain belum dijelaskan
 
 **Kunci: D.** Love painting dan also like singing memberi dua minat positif. Cannot come Thursday serta busy Friday memberi dua kendala waktu, bukan penolakan kegiatan. Tidak ada data klub lain yang memungkinkan menyimpulkan bahwa anak pasti tidak bisa mengikuti klub apa pun.
 
-## 81. Sulit
+## 81. Sulit — ID 34602
 
-Tiga anak harus memilih satu kegiatan bersama. “Nala likes drawing and reading. Rafi likes reading and singing. Tia likes drawing and singing, but she is willing to read with friends today.” Willing berarti bersedia. Jika keputusan didasarkan kesukaan dua anak serta kesediaan Tia hari ini, pilihan mana didukung tanpa mengubah daftar hobi favorit?
+Nala says, “I like drawing and reading.” Rafi likes reading and singing. Tia likes drawing and singing, but says, “I'm happy to read with you today.” Kesepakatan mana dapat dibuat hari ini tanpa mengubah minat mereka?
 
-A. drawing together today, because Rafi has already said it is his favourite
-B. reading together today, without claiming reading is Tia's favourite
-C. singing together today, because Nala has already said she likes singing
-D. reading every day, because one agreement makes everyone's favourite permanent
+- **A.** drawing together because Rafi has said he likes it
+- **B.** reading together today, without claiming reading is Tia's favourite
+- **C.** singing together because Nala has said she likes it
+- **D.** reading every day because it becomes everyone's favourite
 
-**Kunci: B.** Nala serta Rafi menyukai reading, dan Tia bersedia melakukannya bersama hari ini. Kesediaan satu kesempatan tidak mengubah favorit Tia atau menetapkan kebiasaan tiap hari. Drawing belum disetujui Rafi dan singing belum disetujui Nala.
+**Kunci: B.** Nala dan Rafi menyukai reading. Tia bersedia membaca hari ini. Kesediaan itu mendukung kegiatan bersama saat ini, bukan favorit baru atau keputusan untuk semua hari.
 
-## 82. Sulit
+## 82. Sulit — ID 34604
 
 “I like books about animals, but not books about space.” Empat pilihan menggambarkan isi secara jelas. Buku mana memenuhi minat dan pengecualian sekaligus?
 
-A. flowers in a garden, with no animals
-B. animals in a forest, with no space topic
-C. rockets in space, with no animals
-D. animals travelling in space
+- **A.** flowers in a garden, with no animals
+- **B.** animals in a forest, with no space topic
+- **C.** rockets in space, with no animals
+- **D.** animals travelling in space
 
 **Kunci: B.** Kunci memuat animals tanpa space. Buku hewan di luar angkasa memenuhi satu sisi tetapi melanggar penolakan space. Buku roket tidak memenuhi minat hewan, dan bunga tanpa hewan belum sesuai minat yang dinyatakan.
 
-## 83. Sulit
+## 83. Sulit — ID 34606
 
-Nino likes drawing with pencils, but not painting. Ali likes painting with brushes, but not drawing. Setiap anak harus mendapat satu paket berisi tepat satu lembar kertas dan satu alat sesuai minatnya, tanpa berbagi atau mengeluarkan isi paket. Paket A: paper+pencil; B: paper+brush; C: paper+pencil+brush. Pembagian mana memenuhi seluruh ketentuan?
+Nino likes drawing with pencils, but not painting. Ali likes painting with brushes, but not drawing. Masing-masing harus memilih satu paket yang memuat tepat satu lembar kertas dan satu alat sesuai minatnya. Paket tidak boleh diubah atau dibagi. Pembagian mana sesuai gambar?
 
-A. Nino gets C; Ali gets B
-B. Nino gets B; Ali gets A
-C. Nino gets A; Ali gets C
-D. Nino gets A; Ali gets B
 
-**Kunci: D.** Nino memerlukan pencil untuk drawing dan Ali brush untuk painting. A serta B masing-masing tepat satu lembar kertas dan satu alat. Paket C berisi dua alat, sehingga gagal syarat meskipun memuat alat yang disukai. Pertukaran A–B salah minat, sedangkan memilih C salah batas isi.
+![Ilustrasi soal](gambar/revisi-eng3-hobi-083-v1.png)
 
-## 84. Sulit
 
-Enam anak ditanya tentang reading dan drawing. Lima menyukai reading, empat menyukai drawing, dan tiga menyukai keduanya. Berapa anak yang hanya menyukai reading serta yang hanya menyukai drawing?
 
-A. five only reading; four only drawing
-B. three only reading; three only drawing
-C. one only reading; two only drawing
-D. two only reading; one only drawing
+- **A.** Nino gets C; Ali gets B
+- **B.** Nino gets B; Ali gets A
+- **C.** Nino gets A; Ali gets C
+- **D.** Nino gets A; Ali gets B
 
-**Kunci: D.** Tiga yang menyukai both masuk pada kedua jumlah. Reading saja 5−3=2, drawing saja 4−3=1. Anak yang menyukai kedua kegiatan tidak boleh dihitung lagi sebagai hanya salah satu.
+**Kunci: D.** Paket A berisi kertas dan pensil, cocok untuk Nino. B berisi kertas dan kuas, cocok untuk Ali. C berisi pensil dan kuas, dua alat, sehingga tidak memenuhi batas jumlah.
 
-## 85. Sulit
+## 84. Sulit — ID 34608
 
-Di kelas, Lina menggambar satu kartu. Laporannya berbunyi, “Lina likes drawing more than every other activity.” Belum ada keterangan selera dari Lina. Revisi mana mempertahankan pengamatan tanpa mengarang peringkat minat?
+Survei enam tokoh fiktif tentang reading dan drawing: 5 menyukai reading, 4 menyukai drawing, 3 menyukai keduanya. Berapa yang hanya menyukai reading dan yang hanya menyukai drawing?
 
-A. Lina cannot have another hobby after drawing a card.
-B. Drawing is Lina's favourite because she made one card.
-C. Lina draws a card in this activity; her favourite hobby is not given.
-D. Lina dislikes all activities she did not do in that lesson.
+- **A.** five only reading; four only drawing
+- **B.** three only reading; three only drawing
+- **C.** one only reading; two only drawing
+- **D.** two only reading; one only drawing
 
-**Kunci: C.** Pengamatan satu tindakan membuktikan kartu dibuat dalam kegiatan itu, bukan urutan kesukaan seluruh hobi. Kunci memisahkan perilaku yang terlihat dari favorit yang perlu keterangan tambahan. Tidak melakukan kegiatan lain pada satu kesempatan bukan bukti tidak suka atau tidak mampu.
+**Kunci: D.** Tiga tokoh pada irisan masuk kedua jumlah. Reading saja 5 − 3 = 2, drawing saja 4 − 3 = 1. Tiga tokoh irisan bukan hanya salah satu.
 
-## 86. Sulit
+## 85. Sulit — ID 34610
 
-Catatan awal: “I can't play chess. I don't like it.” Catatan baru: “I can play chess. I still don't like it.” Still berarti tetap. Perubahan dan hal yang tetap ialah ...
+Pengamat dalam cerita melihat Lina menggambar kartu. Tidak ada ucapan Lina mengenai hobinya. Kalimat laporan mana hanya menyatakan fakta yang terlihat?
 
-A. kemampuan tetap tidak bisa; kesukaan berubah menjadi sangat suka
-B. kemampuan berubah menjadi can; jadi chess pasti favorit baru
-C. kemampuan berubah menjadi can; ketidaksukaan tetap dinyatakan
-D. semua informasi berubah karena dua catatan dibuat pada waktu berbeda
+- **A.** Drawing is Lina's favourite because she made one card.
+- **B.** Lina cannot have another hobby after drawing a card.
+- **C.** Lina draws a card; her favourite hobby is not given.
+- **D.** Lina dislikes all activities she did not do.
 
-**Kunci: C.** Can menggantikan can't menunjukkan perubahan kemampuan. Still don't like mempertahankan sikap negatif. Kemampuan baru tidak otomatis mengubah minat, dan waktu catatan berbeda tidak berarti seluruh isinya berbeda.
+**Kunci: C.** Pengamatan menunjukkan Lina menggambar kartu, bukan peringkat semua hobinya. Untuk mengetahui favourite, perlu bukti tambahan.
 
-## 87. Sulit
+## 86. Sulit — ID 34612
 
-Kalimat awal: “I don't like reading.” Revisi hanya menambahkan alone menjadi “I don't like reading alone.” Alone berarti sendirian. Apa perubahan batas makna yang benar?
+Catatan lama: “I can't play chess. I don't like it.” Catatan baru: “I can play chess. I still don't like it.” Apa yang berubah, dan apa yang tetap?
 
-A. penutur tidak suka menyendiri dalam setiap kegiatan, bukan hanya membaca
-B. penutur kini pasti menyukai membaca bersama siapa pun
-C. ketidaksukaan tetap mencakup semua kegiatan membaca dalam semua keadaan
-D. penolakan kini khusus membaca sendiri; minat membaca bersama belum dinyatakan
+- **A.** kemampuan tetap tidak bisa; kesukaan berubah menjadi suka
+- **B.** kemampuan kini can, sehingga chess pasti favorit
+- **C.** kemampuan kini can; ketidaksukaan tetap
+- **D.** seluruh informasi berubah karena waktunya berbeda
 
-**Kunci: D.** Alone membatasi konteks ketidaksukaan pada kegiatan membaca sendiri. Kalimat baru tidak otomatis menyatakan suka membaca berkelompok atau tidak suka sendiri pada semua aktivitas. Satu pembatas tidak boleh diubah menjadi klaim tambahan tentang keadaan lain.
+**Kunci: C.** Can't menjadi can menyatakan perubahan kemampuan. Still don't like mempertahankan sikap tidak suka. Dua jenis informasi tidak otomatis berubah bersamaan.
 
-## 88. Sulit
+## 87. Sulit — ID 34614
 
-“I like painting, but on Friday I choose reading because the painting room is closed. Reading is also something I like.” Pilihan mana membedakan sebab keputusan Jumat dari selera yang tetap?
+Bandingkan “I don't like reading” dengan “I don't like reading alone.” Apa yang berubah saat kata alone ditambahkan?
 
-A. reading dipilih karena painting pasti tidak lagi disukai
-B. reading dipilih pada Jumat karena kendala ruang; painting dan reading sama-sama tetap disukai
-C. painting disukai, jadi tidak mungkin anak memilih kegiatan lain yang juga disukai
-D. ruang painting tutup membuktikan reading selalu lebih disukai pada setiap hari
+- **A.** penutur tidak suka sendirian pada semua kegiatan
+- **B.** penutur kini pasti suka membaca bersama siapa pun
+- **C.** ketidaksukaan masih mencakup semua keadaan membaca
+- **D.** ketidaksukaan kini khusus membaca sendirian; sikap terhadap membaca bersama belum disebut
 
-**Kunci: B.** Keputusan diberi alasan keadaan ruang pada Jumat. Both interests tetap dapat benar karena reading juga disukai. Kunci tidak menjadikan kendala sementara sebagai bukti perubahan semua selera atau keputusan setiap hari.
+**Kunci: D.** Alone berarti sendirian. Klaim baru lebih sempit, tentang membaca sendiri. Tidak ada pernyataan positif atau negatif mengenai membaca bersama orang lain.
 
-## 89. Sulit
+## 88. Sulit — ID 34616
 
-A drawing club needs someone who can draw and has time on Friday. A: can draw, free Monday only. B: can draw, free Friday. C: free Friday, drawing ability not known. Which person is already known to meet both needs?
+“I like painting, but today I choose reading because there are no paints left. Reading is also something I like.” Simpulan mana didukung?
 
-A. A
-B. B
-C. A and C
-D. C
+- **A.** membaca dipilih karena melukis tidak lagi disukai
+- **B.** membaca dipilih karena cat tidak tersedia hari ini; melukis dan membaca sama-sama disukai
+- **C.** melukis disukai sehingga tokoh tidak mungkin memilih membaca
+- **D.** cat habis membuktikan membaca selalu lebih disukai
 
-**Kunci: B.** B memenuhi kemampuan serta ketersediaan. A gagal hari; C belum mempunyai keterangan kemampuan sehingga tidak boleh diasumsikan lengkap.
+**Kunci: B.** Because menyatakan alasan praktis pilihan hari ini, yaitu cat tidak tersedia. Like painting dan also like reading tetap menunjukkan kedua kegiatan disukai.
 
-## 90. Sulit
+## 89. Sulit — ID 71536
 
-Mia can sing and draw. Leo can draw but cannot sing yet. One card says “Everyone who can draw can sing.” Which fact shows the card is too broad?
+The Friday club needs someone who can read aloud and can come before 3 p.m. Amy can read aloud but arrives at 3:15. Ben arrives at 2:45 but has not said whether he can read aloud. Cara can read aloud and arrives at 2:50. Who already meets both requirements?
 
-A. Mia's name has three letters.
-B. The club has a card.
-C. Mia can do both.
-D. Leo can draw but cannot sing yet.
+- **A.** Amy
+- **B.** Cara
+- **C.** Ben
+- **D.** Amy and Ben
 
-**Kunci: D.** Leo menjadi contoh yang memenuhi bagian can draw tetapi tidak can sing. Satu orang yang dapat keduanya tidak membuktikan aturan untuk semua.
+**Kunci: B.** Amy terlambat menurut batas before 3 p.m.; Ben belum diketahui mampu membaca nyaring. Cara memenuhi kemampuan dan waktu.
 
-## 91. Sulit
+## 90. Sulit — ID 71538
 
-In a school show, A reads first and B holds the poster. They swap jobs only after the first talk ends. Who reads during the first talk and who reads during the second?
+A report says, “All pupils who can sing can play the piano.” The cards say: Ana can sing and play piano; Bo can sing but cannot play piano; Chi can play piano but cannot sing. Which fact disproves the report?
 
-A. A both times
-B. A first, B second
-C. B both times
-D. B first, A second
+- **A.** Ana can sing and play the piano.
+- **B.** Chi can play the piano but cannot sing.
+- **C.** There are three pupils in the group.
+- **D.** Bo can sing but cannot play the piano.
 
-**Kunci: B.** Pertukaran berlaku setelah presentasi pertama selesai. Membaca giliran pertama dan kedua perlu dibedakan menurut waktu pertukaran.
+**Kunci: D.** Aturan mengklaim setiap yang can sing juga can play piano. Bo memenuhi syarat pertama tetapi tidak kedua, sehingga membantah klaim.
 
-## 92. Sulit
+## 91. Sulit — ID 71540
 
-“I can draw the map. Nina can add the words. We will show it together.” Who does we refer to here?
+During a show, A reads, B sings and C holds the picture. After the first part, A and B swap jobs. After the second part, B and C swap jobs. Who reads and who holds the picture in the third part?
 
-A. every pupil in the school
-B. Nina alone
-C. only the audience
-D. the speaker and Nina
+- **A.** B reads and C holds the picture.
+- **B.** C reads and B holds the picture.
+- **C.** A reads and B holds the picture.
+- **D.** C reads and A holds the picture.
 
-**Kunci: D.** We menggabungkan pembicara dengan orang yang baru disebut sebagai rekan dalam tugas, bukan otomatis semua pendengar.
+**Kunci: B.** Bagian pertama A read,B sing,C hold. Sesudah A/B bertukar: A sing,B read,C hold. Sesudah B/C bertukar: A sing,B hold,C read.
 
-## 93. Sulit
+## 92. Sulit — ID 71542
 
-A club has four pupils. Three say they can swim. The fourth has not answered. Which report keeps the missing information clear?
+Ria says to her brother Jo, “I can draw the map. You can write the names. We can show it together.” Jo tells his teacher what they plan. Which report keeps the roles clear?
 
-A. Only three pupils are in the club.
-B. All four can swim.
-C. Three report they can swim; the fourth person's answer is not known.
-D. The fourth cannot swim.
+- **A.** I draw the map; Ria writes the names; only I show it.
+- **B.** Ria writes all names and shows the map alone.
+- **C.** We both draw maps, but nobody writes names.
+- **D.** Ria draws the map; I write the names; we show it together.
 
-**Kunci: C.** Belum ada jawaban tidak sama dengan cannot. Jumlah anggota tetap empat dan hasil tiga jawaban tidak boleh diperluas menjadi semua.
+**Kunci: D.** Dari sudut Jo, you pada ucapan Ria menjadi I; Ria tetap menggambar, Jo menulis, we menunjuk keduanya.
 
-## 94. Sulit
+## 93. Sulit — ID 71544
 
-Tara can play a song slowly. The card asks for the same song at a faster speed. What is not yet shown by the information?
+Six club members are asked whether they can play chess. Four answer yes, one answers no and one has not answered. A note reads, “Five members cannot play.” Which correction is supported?
 
-A. whether a song is involved
-B. whether she can play it slowly
-C. whether the card asks for a change of speed
-D. whether she can play it at the requested faster speed
+- **A.** Five can play, and one cannot.
+- **B.** Four can play, and two cannot.
+- **C.** Four say they can play, one says they cannot, and one answer is still unknown.
+- **D.** Only five members are in the club.
 
-**Kunci: D.** Kemampuan pada satu tempo belum membuktikan hasil pada tempo lain. Data tidak boleh diubah menjadi jaminan semua kecepatan.
+**Kunci: C.** Jawaban yes empat, no satu, belum menjawab satu. Tidak boleh mengubah unknown menjadi no atau mengurangi jumlah anggota.
 
-## 95. Sulit
+## 94. Sulit — ID 71546
 
-The class needs two different pupils at once: a reader and a singer. Ana can do both; Ben can only read; Cara can only sing. Which plan uses known abilities and different pupils?
+Tara can play a four-note tune slowly. For the show, the group needs the tune twice in a row at a faster speed. Which question checks the new requirement most directly?
 
-A. Ana and Ben both read while no one sings.
-B. Ana reads and sings at the same time.
-C. Cara reads and Ben sings.
-D. Ben reads and Cara sings.
+- **A.** Can you play the tune slowly once?
+- **B.** Do you like listening to any music?
+- **C.** Can you name the four notes on the card?
+- **D.** Can you play the tune twice in a row at the faster speed?
 
-**Kunci: D.** Ben dan Cara mengisi dua tugas berbeda berdasarkan kemampuan yang dinyatakan. Pilihan lain gagal batas orang berbeda atau menukar kemampuan tanpa data.
+**Kunci: D.** Keterampilan baru menyaratkan dua pengulangan dan tempo lebih cepat. Pertanyaan kunci menguji kedua rincian, bukan kemampuan lama.
 
-## 96. Sulit
+## 95. Sulit — ID 71548
 
-Rin says, “I like skating.” A friend writes, “Rin can skate well and always wins.” What needs correcting?
+Three people must fill three jobs at the same time: read, sing and draw. Ana can read or sing; Ben can read only; Cara can sing or draw. Each person may do just one job. Which assignment meets every condition?
 
-A. interest does not prove skill level or winning
-B. winning is the meaning of like
-C. Rin never said she likes skating
-D. all hobbies are contests
+- **A.** Ana reads, Cara sings, Ben draws.
+- **B.** Cara reads, Ben sings, Ana draws.
+- **C.** Ana reads and sings, Cara draws.
+- **D.** Ben reads, Ana sings, Cara draws.
 
-**Kunci: A.** Pernyataan kesukaan tidak memuat ukuran keterampilan atau hasil lomba. Dua klaim tambahan perlu bukti terpisah.
+**Kunci: D.** Ben hanya bisa membaca. Cara satu-satunya yang dapat menggambar; Ana menyanyi. Ketiga tugas diisi orang berbeda.
 
-## 97. Sulit
+## 96. Sulit — ID 71550
 
-“We can make six cards in the time given.” The group has made four. No new cards have arrived. How many more cards are needed to reach six?
+Rin says, “I like watching dance shows. I am learning one short dance, but I cannot perform it alone yet.” Which sentence corrects a friend's note “Rin dances alone very well”?
 
-A. six
-B. two
-C. ten
-D. four
+- **A.** Rin likes watching dance shows and is still learning; she cannot perform that dance alone yet.
+- **B.** Rin dislikes all dance shows and never learns.
+- **C.** Rin already performs every dance alone.
+- **D.** Rin's watching means she can dance as well as every performer.
 
-**Kunci: B.** Target enam dikurangi empat kartu yang sudah ada menyisakan dua, tanpa menggandakan target sebagai tambahan.
+**Kunci: A.** Watching shows adalah minat, learning adalah proses, cannot ... alone yet adalah batas kemampuan sekarang. Klaim menari sendiri dengan baik belum benar.
 
-## 98. Sulit
+## 97. Sulit — ID 71552
 
-Ali can write the title; Beth can draw the picture. They work at the same time. The final check starts after both jobs finish. Ali finishes first. What still needs to happen before the check?
+Two pupils make picture cards. Kim can make three cards in ten minutes and Jo can make two in ten minutes. They work at the same time and have twenty minutes, each keeping the stated pace. The class needs twelve cards. Which report is correct?
 
-A. Ali must change his name.
-B. Beth must finish the picture too.
-C. Both jobs must be called finished because one is done.
-D. The check must start before Beth finishes.
+- **A.** They can make five cards in that time; seven more are needed.
+- **B.** They can make ten cards in that time; two more are needed.
+- **C.** They can make twelve cards with none missing.
+- **D.** They can make twenty cards, eight more than needed.
 
-**Kunci: B.** Syarat after both berarti dua pekerjaan selesai. Selesainya tulisan saja tidak memenuhi ketergantungan pemeriksaan akhir.
+**Kunci: B.** Dalam dua rentang sepuluh menit, Kim membuat enam, Jo empat: total sepuluh. Target dua belas kurang dua.
 
-## 99. Sulit
+## 98. Sulit — ID 71554
 
-A poster says “Join if you like drawing. Beginners are welcome.” A pupil likes drawing but is still learning. Which reply follows both parts?
+For a hobby poster, Ali can write the title and Beth can draw the picture. The teacher asks for both jobs to be finished before she checks the spelling and then displays the poster. Ali has finished the title, Beth is still drawing. Which statement is correct?
 
-A. You cannot join until you win.
-B. You can join; the poster welcomes beginners.
-C. You must already be the best artist.
-D. You must stop learning before joining.
+- **A.** The teacher can display the poster now because the title is ready.
+- **B.** Beth must finish first; then the teacher checks the spelling before displaying the poster.
+- **C.** The spelling check must happen before Beth draws anything.
+- **D.** Ali's finished title means both jobs are already done.
 
-**Kunci: B.** Kriteria minat dipenuhi dan poster secara tegas menerima pemula. Tidak ada syarat juara atau penguasaan tertinggi.
+**Kunci: B.** After both jobs menjadi prasyarat pemeriksaan. Gambar belum selesai, lalu check sebelum display.
 
-## 100. Sulit
+## 99. Sulit — ID 71556
 
-Before a hobby talk, pupils choose one activity and explain why they like it. A names two activities without a reason. B names one and gives a reason. C gives a reason but names no activity. Which talk already meets both instructions?
+A poster says, “Drawing Club: beginners welcome. You need to like drawing and be free on Thursday.” Three pupils ask to join. Lina likes drawing but is busy Thursday; Jo likes drawing, cannot draw faces yet, and is free Thursday; Kay is free Thursday but dislikes drawing. Who meets all the stated conditions?
 
-A. C
-B. A and C separately already meet both
-C. A
-D. B
+- **A.** Lina and Jo
+- **B.** Jo only
+- **C.** Jo and Kay
+- **D.** all three pupils
 
-**Kunci: D.** B memenuhi jumlah satu kegiatan dan alasan. A melampaui satu serta belum memberi alasan; C belum menyebut kegiatan yang menjadi topik.
+**Kunci: B.** Jo memenuhi minat dan waktu. Beginners welcome berarti belum bisa menggambar wajah tidak menggugurkan. Lina gagal waktu, Kay gagal minat.
+
+## 100. Sulit — ID 71558
+
+The teacher asks each pupil to name one hobby, say why they like it, and say one thing they can do in that hobby. Which talk meets all three requests?
+
+- **A.** I like drawing and singing. I go home at three.
+- **B.** I can play the piano. My brother is in the club.
+- **C.** Drawing is my hobby because it is fun.
+- **D.** I like drawing because it helps me tell stories. I can draw animals.
+
+**Kunci: D.** Kunci menyebut satu hobi drawing, alasan helps me tell stories, serta kemampuan draw animals. Pilihan terakhir tidak menyebut kemampuan, lainnya tidak memenuhi tiga syarat.

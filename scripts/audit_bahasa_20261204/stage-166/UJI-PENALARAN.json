@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "All 40 difficult items separately checked with static paper geometry, symmetry, combinatorics, label operations and evidence; no real route/access models; not empirical difficulty",
+  "plan_sha256": "1b7100e8fec77ec05c3911d754cff89a77738b94a8f4996a4c3ffe4606cda444",
+  "checks": [
+    {
+      "number": 61,
+      "id": 62762,
+      "key": "C",
+      "answer": "Dua kelompok",
+      "reason": "[(1, 3, 7, 9), (2, 4, 6, 8)]"
+    },
+    {
+      "number": 62,
+      "id": 62764,
+      "key": "D",
+      "answer": "Dua rancangan; bulatan tengah bawah belum pasti merah.",
+      "reason": "[('R', 'R', 'R', 'B', 'B', 'B'), ('R', 'B', 'R', 'B', 'R', 'B')]"
+    },
+    {
+      "number": 63,
+      "id": 62766,
+      "key": "B",
+      "answer": "Empat pola; setiap pola memakai sedikitnya satu pojok.",
+      "reason": "[(1, 6, 8), (2, 4, 9), (2, 6, 7), (3, 4, 8)]"
+    },
+    {
+      "number": 64,
+      "id": 62768,
+      "key": "A",
+      "answer": "Seperempat putaran searah jarum jam.",
+      "reason": "Paper rotation around center, quarter clockwise only."
+    },
+    {
+      "number": 65,
+      "id": 62770,
+      "key": "C",
+      "answer": "Bentuk tetap mendatar, ukuran sela dan jumlah titik tetap.",
+      "reason": "Translation of entire drawing preserves differences."
+    },
+    {
+      "number": 66,
+      "id": 62772,
+      "key": "B",
+      "answer": "Lima titik berbeda; satu titik sama.",
+      "reason": "Union5, intersection{1}."
+    },
+    {
+      "number": 67,
+      "id": 62774,
+      "key": "C",
+      "answer": "Dua nomor sama; dua nomor hanya pada Q.",
+      "reason": "Set comparison on printed symbols."
+    },
+    {
+      "number": 68,
+      "id": 62776,
+      "key": "D",
+      "answer": "A tetap kiri B pada kertas, tetapi tangan kanan tokoh tampak di kiri pembaca.",
+      "reason": "Front-facing anatomical right is reader left; static marker order unchanged."
+    },
+    {
+      "number": 69,
+      "id": 62778,
+      "key": "C",
+      "answer": "Di antara 2 dan 3; tidak tepat pada satu nomor utuh.",
+      "reason": "Half of five drawing units."
+    },
+    {
+      "number": 70,
+      "id": 62780,
+      "key": "A",
+      "answer": "P",
+      "reason": "Cyclic rotation of drawn mark, index U5 plus1 -> P0."
+    },
+    {
+      "number": 71,
+      "id": 62782,
+      "key": "D",
+      "answer": "C",
+      "reason": "Initial C index2 rotated 4 on six equally spaced symbols gives0."
+    },
+    {
+      "number": 72,
+      "id": 62784,
+      "key": "C",
+      "answer": "I: 1 dan 8; II: 9 dan 2.",
+      "reason": "((1, 8), (9, 2))"
+    },
+    {
+      "number": 73,
+      "id": 62786,
+      "key": "A",
+      "answer": "P dan Q sama-sama 9, 5, 1.",
+      "reason": "((9, 5, 1), (9, 5, 1))"
+    },
+    {
+      "number": 74,
+      "id": 62788,
+      "key": "A",
+      "answer": "P awal 5, Q awal 3.",
+      "reason": "Inclusive time-note boxes, not travel or route."
+    },
+    {
+      "number": 75,
+      "id": 62790,
+      "key": "B",
+      "answer": "Keterangan pada 6 atau bukti bahwa pola tetap sampai hitungan itu.",
+      "reason": "Known states at4 and8 do not determine intermediate6."
+    },
+    {
+      "number": 76,
+      "id": 62792,
+      "key": "B",
+      "answer": "Dua untuk keduanya; empat untuk sedikitnya satu.",
+      "reason": "Intersection2, union4."
+    },
+    {
+      "number": 77,
+      "id": 62794,
+      "key": "B",
+      "answer": "Satu koreksi; dua pilihan letak.",
+      "reason": "[2, 4]"
+    },
+    {
+      "number": 78,
+      "id": 62796,
+      "key": "B",
+      "answer": "Belum; bagian yang tidak terlihat mungkin memiliki simbol pada baris lain.",
+      "reason": "Partial image cannot determine full pattern."
+    },
+    {
+      "number": 79,
+      "id": 62798,
+      "key": "D",
+      "answer": "Empat tanda per gambar; enam tanda hanya ada pada satu gambar.",
+      "reason": "Union7 with exactly1 intersection gives total8 memberships; 4 per group, 6 exclusive."
+    },
+    {
+      "number": 80,
+      "id": 62800,
+      "key": "B",
+      "answer": "Tukar label E dan F pada baris bawah.",
+      "reason": "One exchange fixes two mislabeled columns."
+    },
+    {
+      "number": 81,
+      "id": 62802,
+      "key": "C",
+      "answer": "Dua: 1-5-9 atau 3-5-7.",
+      "reason": "[(1, 5, 9), (3, 5, 7)]"
+    },
+    {
+      "number": 82,
+      "id": 62804,
+      "key": "C",
+      "answer": "Kedua cara mungkin menghasilkan akhir itu; tidak diketahui cara yang dipakai.",
+      "reason": "Reverse three labels or swap endpoints produces same final."
+    },
+    {
+      "number": 83,
+      "id": 62806,
+      "key": "A",
+      "answer": "Tiga cara; satu yang bersilangan di tengah.",
+      "reason": "Square decoration: two opposite-side matchings, one diagonal matching."
+    },
+    {
+      "number": 84,
+      "id": 62808,
+      "key": "B",
+      "answer": "3, 5, 7",
+      "reason": "Paper coordinate labels increase2."
+    },
+    {
+      "number": 85,
+      "id": 62810,
+      "key": "B",
+      "answer": "Tiga satuan",
+      "reason": "Four marks have three intervals; 9−6=3 drawing units."
+    },
+    {
+      "number": 86,
+      "id": 62812,
+      "key": "B",
+      "answer": "P; empat titik membentuk tiga sela pada panjang yang sama.",
+      "reason": "Divide same total paper line into three vs two gaps."
+    },
+    {
+      "number": 87,
+      "id": 62814,
+      "key": "C",
+      "answer": "R",
+      "reason": "Direction arrows change without moving static position symbols, so no shape change."
+    },
+    {
+      "number": 88,
+      "id": 62816,
+      "key": "C",
+      "answer": "Pola pusat sama, tetapi keterbacaan label Q perlu diperbaiki.",
+      "reason": "Size of printed symbols changes overlap but not centers."
+    },
+    {
+      "number": 89,
+      "id": 62818,
+      "key": "C",
+      "answer": "Q",
+      "reason": "Only Q satisfies all three printed composition constraints."
+    },
+    {
+      "number": 90,
+      "id": 62820,
+      "key": "C",
+      "answer": "C",
+      "reason": "Half turn of 4-symbol paper circle."
+    },
+    {
+      "number": 91,
+      "id": 62822,
+      "key": "D",
+      "answer": "I dan II sama-sama mungkin; perlu melihat ujung untuk membedakan.",
+      "reason": "Two middle labels same, boundaries different."
+    },
+    {
+      "number": 92,
+      "id": 62824,
+      "key": "D",
+      "answer": "A tetap di atas B.",
+      "reason": "Same horizontal translation preserves vertical order."
+    },
+    {
+      "number": 93,
+      "id": 62826,
+      "key": "C",
+      "answer": "Tiga pasangan; tengah 4 atau 5.",
+      "reason": "[(0, 8, 4), (1, 7, 4), (2, 8, 5)]"
+    },
+    {
+      "number": 94,
+      "id": 62828,
+      "key": "C",
+      "answer": "Dua pasangan, P-R dan Q-S.",
+      "reason": "[('P', 'R'), ('Q', 'S')]"
+    },
+    {
+      "number": 95,
+      "id": 62830,
+      "key": "B",
+      "answer": "Q mulai awal 4; akhir hitungan 6.",
+      "reason": "Paper notation inserts one R between P and Q."
+    },
+    {
+      "number": 96,
+      "id": 62832,
+      "key": "D",
+      "answer": "A biru, B merah, C merah.",
+      "reason": "[('B', 'R', 'R')]"
+    },
+    {
+      "number": 97,
+      "id": 62834,
+      "key": "C",
+      "answer": "D-B-C-A; dua label kembali ke tempat awal.",
+      "reason": "Reverse then exchange middle labels, endpoints remain swapped."
+    },
+    {
+      "number": 98,
+      "id": 62836,
+      "key": "B",
+      "answer": "Belum; Q berbentuk garis, tetapi urutan B dan C tertukar.",
+      "reason": "Two required attributes, Q fails label order."
+    },
+    {
+      "number": 99,
+      "id": 62838,
+      "key": "B",
+      "answer": "S",
+      "reason": "Enumerate paper rotations/reflections of colored position sets."
+    },
+    {
+      "number": 100,
+      "id": 62840,
+      "key": "A",
+      "answer": "Catatan bentuk pada dua bagian tengah dari rangkaian yang sama, dengan urutannya.",
+      "reason": "Beginning and end snapshots do not determine undocumented middle."
+    }
+  ]
+}

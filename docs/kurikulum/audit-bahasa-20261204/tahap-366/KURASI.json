@@ -1,0 +1,43 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "e03e356dbc956f30038d8caf4912d07f0a5773d349fbf6096aa2d80585b01eee",
+  "questions_read": 100,
+  "questions_reauthored": 53,
+  "questions_retained": 47,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "c651b5b81ba0d0b4012b2bd9ca1e1760d9b8cf3398101c61ec31e5e5787b65d8",
+  "findings": "Read all100 original prompts, options, keys and explanations. 47 confirmed/53 revised. Correct fragmented P ada and spacing, #51 old month vs five days, #68 awkward bounds, #89 missing vs zero, #93 confounders; #65 graphic now determines both mean and range. Clear water phases and weather vs climate, observation, water quality vs amount, bounded budget, loss, timing, routes, coverage, and comparison. Fictional safe models, no actual disaster safety or drinking-water claims, no hazardous apparatus. 56 shared foundation IDs SD5/SMP7/8; subset21 SMP9 IPA,189 aliases. One diagram retained.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      65
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "11bd654389a107ab05374bcdf55d3b2a821ba1bfd6f0ece44c33fc7320f35efb",
+    "visual_review": "Original loss table P3,4,5 Q2,4,6 visually read and native/source pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-04-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "Local Fase B enrichment semester2 unit3 and RESEARCH; USGS water cycle and availability, NOAA weather/climate and cloud composition. No claim current weather, actual hydrology outcomes, quality of an actual water source or safety of a location.",
+    "support_sources": [
+      "https://www.usgs.gov/water-science-school/water-cycle",
+      "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle",
+      "https://www.noaa.gov/explainers/what-s-difference-between-climate-and-weather",
+      "https://www.noaa.gov/jetstream/clouds"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 water and weather basics,30 applied measurement and evidence,40 bounded budgets, intervals, scale, coverage and uncertainty",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs with 189 aliases across four packets.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

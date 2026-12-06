@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+  "questions_read": 100,
+  "questions_reauthored": 34,
+  "questions_retained": 66,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "090ba70c9ee5aab714bd9e69df31df15f84934d403456fb7980b3989b7f23887",
+  "findings": "Read all original and final content. Roles of maker, provider, vendor, user, input/output, supply, stock, delivery, records, and constraints. #12 paper/poster handling, #13 anonymous order number, #18 printing tool, #25 clear role of seller, #31/35/43 stages on diagram, #58 labels, #62/65/66/76/78/82/84/85/94/96 symbolic card and exhibit models, #64 old label rather than contamination, #81/83 diagrams. No child operating machinery, unsafe food handling, fabrication instructions, real weight limits or tactical transport. Shared SD3–6 and SMP7/8 IPS, production/dist/use and added value.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      61,
+      74,
+      86,
+      96
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      81,
+      83
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "35c194ec81999bbee8a40ae8fb2eb7e91ab1bce865f53c9d62b2dcbaa2a12644",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "c61d426c07c05d3203085adf9eea155908b8da48d9b1dfdf04b1f289186da267",
+    "media_native_sha256": "222e4df5efb4df2749b5ed3df096fb77cec43c591072e36ad5c07cf6bda3d298",
+    "media_design_sha256": "a9da09f26c46e67914b6658a9aab5a0ba61d6158b4808864c4b4e02b2cc671d4",
+    "visual_review": "Four original and two new diagrams visually reviewed, exact native pixels matched.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/pengayaan-sosial-olimpiade-ips.md",
+    "source": "Original RESEARCH.md semester2 unit6, official IPAS Fase B basics and Fase C production/distribution/consumption; local guided enrichment",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/22665/1/MODUL%20BELAJAR%20MANDIRI_IPS%20EKONOMI_2021.pdf",
+      "https://www.ifad.org/en/markets-and-value-chains"
+    ],
+    "guide_read": "Original research read: production, value chain and connection between actors; age-appropriate, no complex adult economic definitions or procedures."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic roles and stages;30 applied stock and records;40 constrained multistage and evidence reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 380 shared rows across six packets.",
+    "Editorial tier and reasoning checks; no empirical Olympiad calibration."
+  ]
+}

@@ -62,14 +62,16 @@ function eye(head,x,y,size,r,human=false){
     [INK,-.008,-.002,size*.56,size*.90,.028],
     ['#ffffff',-size*.26,size*.39,size*.20,size*.23,.036],
   ]){const m=add(...item);g.remove(m);pupil.add(m);}
-  faceCurve(head,human?'#624534':'#51605a',[[x-size*.8,y+size*1.7],[x-size*.05,y+size*1.90],[x+size*.7,y+size*1.72]],r,human?.014:.016);
-  return {group:g,pupil};
+  const brow=new T.Group(),curve=faceCurve(head,human?'#624534':'#51605a',[[x-size*.8,y+size*1.7],[x-size*.05,y+size*1.90],[x+size*.7,y+size*1.72]],r,human?.014:.016);
+  brow.position.set(x,y+size*1.8,depth(x,y+size*1.8,r));head.add(brow);brow.add(curve);curve.position.copy(brow.position).multiplyScalar(-1);brow.userData.home=brow.position.clone();
+  return {group:g,pupil,brow};
 }
 function face(head,{r=[.59,.55,.46],human=false,id='',eyeY=.04,eyeX=.235,eyeSize=.148}={}){
   const eyes=[eye(head,-eyeX,eyeY,eyeSize,r,human),eye(head,eyeX,eyeY,eyeSize,r,human)];
   const mouthY=human?-.225:-.235,half=human?.097:.125;
   const mouth=new T.Group();head.add(mouth);
-  const smile=faceCurve(mouth,human?'#a05b4b':'#7d523d',[[-half,mouthY+.025],[-half*.5,mouthY-.017],[0,mouthY-.03],[half*.55,mouthY-.012],[half,mouthY+.025]],r,.013);
+  const smile=new T.Group();smile.position.set(0,mouthY,depth(0,mouthY,r));mouth.add(smile);
+  const curve=faceCurve(smile,human?'#a05b4b':'#7d523d',[[-half,mouthY+.025],[-half*.5,mouthY-.017],[0,mouthY-.03],[half*.55,mouthY-.012],[half,mouthY+.025]],r,.013);curve.position.copy(smile.position).multiplyScalar(-1);
   const open=new T.Group();head.add(open);open.position.set(0,mouthY,depth(0,mouthY,r)+.02);
   const shape=new T.Shape();shape.moveTo(-half,.02);shape.quadraticCurveTo(0,-.006,half,.02);shape.bezierCurveTo(half*.9,-.08,-half*.9,-.08,-half,.02);
   const m=new T.Mesh(new T.ShapeGeometry(shape,20),mat('#854c46'));open.add(m);
@@ -206,44 +208,47 @@ export function makeCharacter(id){
   const a=['bima','nara'].includes(id)?human(id):mascot(id);a.id=id;a.phase=CAST.findIndex(c=>c.id===id)*1.73;a.headHome=a.head.position.clone();a.legHomes=a.legs.map(l=>l.position.clone());
   for(const p of [a.head,a.body,...a.arms,...a.legs,...a.arms.map(arm=>arm.userData.elbow).filter(Boolean)])mergeStatic(p,[a.tail]);a.root.name=id;return a;
 }
-export function animateCharacter(a,time,{speaking=false,gesture='idle',energy=0,actions=null,lookX=0,lookY=0,response=0,preparing=0,mouthWidth=1,localTime=time}={}){
+const EMOTIONS={neutral:[0,0,1,.7,0],curious:[.02,.16,1.06,.5,-.035],doubt:[.005,-.2,.88,.18,.04],surprised:[.045,.05,1.18,.15,-.045],thinking:[.008,-.12,.9,.2,.06],understood:[.012,0,1,.85,-.02],happy:[.026,.05,.94,1.25,-.025],disappointed:[.005,-.3,.88,-.55,.06]};
+export function animateCharacter(a,time,{speaking=false,gesture='idle',energy=0,actions=null,expressions=[{name:'neutral',weight:1}],lookX=0,lookY=0,response=0,accent=0,preparing=0,mouthWidth=1,localTime=time}={}){
   const t=time+a.phase,fly=a.id==='pijar',turtle=a.id==='tegar',owl=a.id==='waskita';
-  const breathe=Math.sin(t*1.42)*.006+Math.sin(t*.47)*.003;
-  const accent=speaking?energy*.018:0;
+  const breathe=Math.sin(t*1.42)*.0025;
+  const facePose=[0,0,0,0,0];let expressionWeight=0;for(const e of expressions){const v=EMOTIONS[e.name]||EMOTIONS.neutral;expressionWeight+=e.weight;v.forEach((n,i)=>facePose[i]+=n*e.weight)}if(expressionWeight>1)facePose.forEach((n,i)=>facePose[i]=n/expressionWeight);
   a.body.position.y=(fly?.12:0)+(fly?Math.sin(t*1.9)*.038:breathe);
-  a.body.rotation.set(-response*.025-preparing*.018,lookX*.11,Math.sin(t*.59)*.012+lookX*.017);
+  a.body.rotation.set(-response*.025-preparing*.018,lookX*.11,lookX*.01);
   a.body.scale.set(1,1,1);a.head.position.copy(a.headHome);
-  a.head.rotation.set(Math.sin(t*.81)*.012+accent+response*.075,lookX*.34,Math.sin(t*.43)*.015-lookX*.035);
+  a.head.rotation.set(facePose[4]+accent*.035+response*.075,lookX*.34,-lookX*.025);
   const motion=actions||[{gesture,weight:1,time:localTime}];
   const weights={think:0,wave:0,point:0,celebrate:0,walk:0};
   for(const action of motion)if(action.gesture in weights)weights[action.gesture]+=action.weight;
-  const beat=pulse(localTime,.8,.55)+.55*pulse(localTime,2.2,.55);
+  const beat=accent;
   a.head.rotation.z-=weights.think*.085;
   a.head.rotation.x-=weights.celebrate*.065*pulse(localTime,.75,.7);
   a.body.rotation.z+=weights.celebrate*Math.sin(localTime*2.7)*.025;
   // Asymmetric blink intervals and a brief listener nod, not one shared looping pose.
   const cycle=4.1+(a.phase%1)*2.2,b=((t+.4*Math.sin(t*.17))%cycle+cycle)%cycle;
   const blink=b<.09?1-ease(b/.09):b<.12?0:b<.23?ease((b-.12)/.11):1;
-  a.eyes.forEach(({group,pupil})=>{group.scale.y=Math.max(.065,blink);pupil.position.x=lookX*.018+Math.sin(t*.37)*.002;pupil.position.y=lookY*.008;});
+  a.eyes.forEach(({group,pupil,brow},i)=>{group.scale.y=Math.max(.065,blink*facePose[2]);pupil.position.x=lookX*.023;pupil.position.y=lookY*.012;if(brow){brow.position.copy(brow.userData.home);brow.position.y+=facePose[0];brow.rotation.z=(i?-1:1)*facePose[1];}});
+  a.smile.scale.y=facePose[3];
   const amount=speaking?T.MathUtils.clamp(energy,0,1):0;
   a.open.visible=amount>.08;a.smile.visible=!a.open.visible;
   a.open.scale.set(mouthWidth,.28+amount*.95,1);
   a.arms.forEach((arm,i)=>{
     const side=i===0?-1:1;arm.rotation.set(owl?-.42:Math.sin(t*.67+i)*.035,lookX*.03,side*(.10+Math.sin(t*.72+i*.7)*.025));
     const elbow=arm.userData.elbow;if(elbow)elbow.rotation.set(-.16,0,side*.03);
-    if(speaking){arm.rotation.z+=side*(energy*.035+beat*.08);arm.rotation.x-=beat*.07;}
+    if(speaking){arm.rotation.z+=side*beat*.08;arm.rotation.x-=beat*.07;}
     for(const action of motion){
       const w=action.weight,k=action.time,stroke=pulse(k,.85,.65)+.3*pulse(k,2.0,.5);
       if(action.gesture==='wave'&&i===1){arm.rotation.z+=w*(1.65+Math.sin(k*4.5)*.12);if(elbow){elbow.rotation.x-=w*.4;elbow.rotation.z+=w*.35*Math.sin(k*4.5-.4);}}
-      if(action.gesture==='point'&&i===0){arm.rotation.z-=w*(.45+.18*stroke);arm.rotation.x-=w*.5;if(elbow)elbow.rotation.x-=w*(.7+.18*stroke);}
+      if(action.gesture==='beat'){arm.rotation.x-=w*.22;arm.rotation.z+=side*w*.15;if(elbow)elbow.rotation.x-=w*.35;}
+      if(action.gesture==='point'&&!action.target&&i===0){arm.rotation.z-=w*(.45+.18*stroke);arm.rotation.x-=w*.5;if(elbow)elbow.rotation.x-=w*(.7+.18*stroke);}
       if(action.gesture==='think'&&i===1){arm.rotation.z-=w*1.8;arm.rotation.x-=w*.22;if(elbow){elbow.rotation.x-=w*.7;elbow.rotation.z-=w*.28;}}
       if(action.gesture==='celebrate'){arm.rotation.z+=w*side*(owl?.48:.72)*( .65+.35*stroke);if(elbow)elbow.rotation.x-=w*.8;}
     }
   });
   a.legs.forEach((leg,i)=>{
     leg.position.copy(a.legHomes[i]);if(!fly)leg.position.y-=breathe;
-    leg.rotation.x=weights.walk*Math.sin(t*(turtle?2:3.5)+i*Math.PI)*(turtle?.15:.28);
-    leg.position.y+=weights.walk*Math.max(0,Math.sin(t*3.5+i*Math.PI))*.06;
+    leg.rotation.x=0*Math.sin(t*(turtle?2:3.5)+i*Math.PI)*(turtle?.15:.28);
+    leg.position.y+=0*Math.max(0,Math.sin(t*3.5+i*Math.PI))*.06;
   });
   if(a.wings)a.wings.forEach((wing,i)=>{wing.rotation.y=Math.sin(t*14)*(i===0?1:-1)*(.16+.04*Math.sin(t*.8));});
   if(a.tail)a.tail.rotation.y=Math.sin(t*1.25-.55)*.075-lookX*.08;

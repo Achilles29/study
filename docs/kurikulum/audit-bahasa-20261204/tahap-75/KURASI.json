@@ -1,0 +1,290 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "bbc2b58f19bda423870f9fd68000cfc9910b24177c898f40835a9410f7184e5d",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "All100 originals read. Repeated abstract steps, save/privacy questions, hard tags with one simple chain or one card, #5 unspecified next block, #12 plant species depth, #19 library policy, #21 autosave, #26 prior knowledge, #28 hazardous distractors, #31/38 multiple reasonable orders, #37/44 vague error localization, #45/55 relative turn convention, #48 consent, #50 arbitrary work order, #61–70 identical chain templates, #69 missing actual capture and check, #79 peer work, #80/96 simple patterns, #81/83/87 vague instruction, #88 contradictory return, #89 measurement conditions, #90 stop criterion, #91 heading, #92–100 simple conditions. Revised using concrete toy board and absolute direction cards, explicit constraints, repeat and stop, order and missing steps, multiple prerequisites, waypoint, comparison, state tracing and counterexamples.",
+  "selected_post_reading_corrections_draft_numbers": {
+    "11": "S labeled Simpan without asserting picture is file folder.",
+    "17": "Remaining repetitions.",
+    "25": "One unmarked card.",
+    "32": "Obstacle forces right-up.",
+    "36": "Both yield two.",
+    "44": "Replace second card down, S.",
+    "47": "Apel/Pisang labels distinguish fruits from pure shapes.",
+    "49": "Both routes end T.",
+    "51": "Second clap followed by raising hand.",
+    "54": "Q two circles + square.",
+    "60": "Stop immediately at house after two cards.",
+    "61": "Swap2/3 avoids crossing.",
+    "64": "Old image shows all checked; revise after initial save, repeat work-check-save.",
+    "66": "Only down-right-right among options.",
+    "69": "2→3→2→3→4.",
+    "71": "Waypoint book distinguishes two routes with same destination.",
+    "74": "Up-right pair twice reaches T.",
+    "77": "Third arrow up.",
+    "80": "Only R fits availability and required steps.",
+    "82": "Lower and upper limits, Q starts4 ends5.",
+    "85": "All permutations same end T.",
+    "88": "Remove one square.",
+    "90": "Circle visits1,3.",
+    "95": "Bounds1–4, Q only, R reaches5 (fails).",
+    "100": "Stop after fourth leaves two."
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      64
+    ],
+    "new_numbers": [
+      2,
+      5,
+      8,
+      11,
+      14,
+      20,
+      23,
+      27,
+      30,
+      32,
+      35,
+      38,
+      41,
+      44,
+      47,
+      49,
+      54,
+      57,
+      60,
+      61,
+      66,
+      69,
+      71,
+      74,
+      77,
+      80,
+      82,
+      85,
+      88,
+      90,
+      95
+    ],
+    "new_source_count": 31,
+    "media_design_sha256": "b67f882417ec343ac1b489203a68ed993309bc4315e1db65a1c4ab830a1be7e5",
+    "media_source_sha256": "59c807e71bdbba6161b7aaab12e26cf0370857cce24fe25d994e5192a3c48f89",
+    "media_native_sha256": "230e7de2720b0f1e0312d2d9da8089034332e3c60dfa87cda1f583d03da79b98",
+    "visual_review": "Original64 and all31 new diagrams individually viewed; old checkmarks aligned, 47 labeled fruits, 82/90/95 terminology updated/re-viewed. Verified grid positions, obstacles, arrows, checkpoints, path, objects, labels, and data tables. Native hashes and source/native pixel equality checked.",
+    "cards": {
+      "2": {
+        "file": "revisi-digital-urutan-002.png",
+        "answer": "Q",
+        "description": "Q right of center star.",
+        "authored_number": 2
+      },
+      "5": {
+        "file": "revisi-digital-urutan-005.png",
+        "answer": "menulis nama bentuk",
+        "description": "P and Q checked, R not.",
+        "authored_number": 5
+      },
+      "8": {
+        "file": "revisi-digital-urutan-008.png",
+        "answer": "R",
+        "description": "Star row2col2, up-right R.",
+        "authored_number": 8
+      },
+      "11": {
+        "file": "revisi-digital-urutan-011.png",
+        "answer": "S",
+        "description": "P prepare Q draw R inspect S save.",
+        "authored_number": 11
+      },
+      "14": {
+        "file": "revisi-digital-urutan-014.png",
+        "answer": "P",
+        "description": "Star shape shown; two boxes P,Q.",
+        "authored_number": 14
+      },
+      "20": {
+        "file": "revisi-digital-urutan-020.png",
+        "answer": "S",
+        "description": "P up, Q left, R right, S down.",
+        "authored_number": 20
+      },
+      "23": {
+        "file": "revisi-digital-urutan-023.png",
+        "answer": "T",
+        "description": "T left of star.",
+        "authored_number": 23
+      },
+      "27": {
+        "file": "revisi-digital-urutan-027.png",
+        "answer": "↑",
+        "description": "House one up from star.",
+        "authored_number": 27
+      },
+      "30": {
+        "file": "revisi-digital-urutan-030.png",
+        "answer": "tiga",
+        "description": "Five clearly separated cards.",
+        "authored_number": 30
+      },
+      "32": {
+        "file": "revisi-digital-urutan-032.png",
+        "answer": "→ lalu ↑",
+        "description": "Up blocked, right then up reaches house.",
+        "authored_number": 32
+      },
+      "35": {
+        "file": "revisi-digital-urutan-035.png",
+        "answer": "R",
+        "description": "First two done, R check next.",
+        "authored_number": 35
+      },
+      "38": {
+        "file": "revisi-digital-urutan-038.png",
+        "answer": "Q",
+        "description": "Second right reaches Q.",
+        "authored_number": 38
+      },
+      "41": {
+        "file": "revisi-digital-urutan-041.png",
+        "answer": "dua",
+        "description": "Three commands, last visibly crossed.",
+        "authored_number": 41
+      },
+      "44": {
+        "file": "revisi-digital-urutan-044.png",
+        "answer": "S",
+        "description": "Original right-up; replacement right-down ends S.",
+        "authored_number": 44
+      },
+      "47": {
+        "file": "revisi-digital-urutan-047.png",
+        "answer": "tiga",
+        "description": "Apple, circle, banana, square, triangle.",
+        "authored_number": 47
+      },
+      "49": {
+        "file": "revisi-digital-urutan-049.png",
+        "answer": "ya, di petak T",
+        "description": "Right-down and down-right both T.",
+        "authored_number": 49
+      },
+      "54": {
+        "file": "revisi-digital-urutan-054.png",
+        "answer": "Q",
+        "description": "Initial3C; Q2C1S; P3C1S R2C S3C.",
+        "authored_number": 54
+      },
+      "57": {
+        "file": "revisi-digital-urutan-057.png",
+        "answer": "Q",
+        "description": "P,Q,R,S,T left to right.",
+        "authored_number": 57
+      },
+      "60": {
+        "file": "revisi-digital-urutan-060.png",
+        "answer": "dua",
+        "description": "Right right reaches house before third.",
+        "authored_number": 60
+      },
+      "61": {
+        "file": "revisi-digital-urutan-061.png",
+        "answer": "kartu kedua dan ketiga",
+        "description": "Right-up blocked; right-right-up valid.",
+        "authored_number": 61
+      },
+      "66": {
+        "file": "revisi-digital-urutan-066.png",
+        "answer": "↓, →, →",
+        "description": "Only down-right-right valid among options.",
+        "authored_number": 66
+      },
+      "69": {
+        "file": "revisi-digital-urutan-069.png",
+        "answer": "empat",
+        "description": "C,S,C,C, initial2; +1-1+1+1=4.",
+        "authored_number": 69
+      },
+      "71": {
+        "file": "revisi-digital-urutan-071.png",
+        "answer": "hanya P",
+        "description": "Only right-up-right visits book at row2col2.",
+        "authored_number": 71
+      },
+      "74": {
+        "file": "revisi-digital-urutan-074.png",
+        "answer": "T",
+        "description": "Up right up right ends T.",
+        "authored_number": 74
+      },
+      "77": {
+        "file": "revisi-digital-urutan-077.png",
+        "answer": "↑",
+        "description": "Path right right up right; third unknown.",
+        "authored_number": 77
+      },
+      "80": {
+        "file": "revisi-digital-urutan-080.png",
+        "answer": "R",
+        "description": "R title1/2 audio3/4 check5.",
+        "authored_number": 80
+      },
+      "82": {
+        "file": "revisi-digital-urutan-082.png",
+        "answer": "Q saja",
+        "description": "P invalid -2 from1; Q4→3→5.",
+        "authored_number": 82
+      },
+      "85": {
+        "file": "revisi-digital-urutan-085.png",
+        "answer": "T",
+        "description": "Any sequence of right,right,down ends T.",
+        "authored_number": 85
+      },
+      "88": {
+        "file": "revisi-digital-urutan-088.png",
+        "answer": "ambil satu persegi",
+        "description": "Initial2C2S, final3C1S (first +1C stated).",
+        "authored_number": 88
+      },
+      "90": {
+        "file": "revisi-digital-urutan-090.png",
+        "answer": "dua",
+        "description": "Right,up,right,down hits circle2 times.",
+        "authored_number": 90
+      },
+      "95": {
+        "file": "revisi-digital-urutan-095.png",
+        "answer": "Q",
+        "description": "Q1→3→2→4, P below min1, R above max4, S ends1.",
+        "authored_number": 95
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-01-sd/informatika-dan-literasi-digital.md",
+    "official_joint_guidance_2026": "https://www.kemendikdasmen.go.id/download/file/1697#page=32",
+    "official_school_device_guidance": "https://gurudikdas.kemendikdasmen.go.id/news/sekolah-bebas-distraksi-belajar-lebih-bermakna-mengembalikan-gawai-pada-fungsi-sejatinya",
+    "official_informatics_guide": "https://repositori.kemendikdasmen.go.id/33634/",
+    "guide_read": "Stage73 verified actual joint guidance lines681–705,738–754,315–342,838–860, age-adapted supervised technology and concrete steps. Local topic03 following, missing and clear directions, toy routes. National Informatics guide Fase D–F.",
+    "limits": "Paper toy puzzles, absolute direction, simple sequences and conditions, supervised classroom work, no technical exploit, access or offensive workflows. Difficult tag editorial, not empirical contest calibration."
+  },
+  "difficulty_alignment": {
+    "status": "verified",
+    "ordering_sha256": "670c8de5ae2bab12646663320f5c566d29dda055fd128876a8cc4061e6b14141",
+    "draft_tiers": "30 basic directions and action order,30 combine steps, state and compare,40 bounded constraints, alternative paths, evidence, repetition and stopping, missing instructions and order deduction",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; remaining bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. 31 new source diagrams, one old retained.",
+    "No previous original or unrelated image files removed."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "ea78f1f1079798e1d6416c304937f9df58ba02f2150dd8c643612eba40e601f4",
+  "questions_read": 100,
+  "questions_reauthored": 78,
+  "questions_retained": 22,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "4464c8afd1633c57864cfc97168e5ac84e5426c0c49fc2f969734b24e15b18e7",
+  "findings": "100 original and final items read. 78 revised,22 retained. Non-identifying data, questions, category boundaries, zero/unknown, legends, scales, display/export, and evidence. #61 upgraded to inverse constraints from total9 and difference1, retains four distinct image options and canonical marker order. #79 now tests equal increment and unchanged difference using original two-axis image. #95 replaced private small-group choice inference with defensively selecting aggregate scopes at least six without splitting. #3/41 omit sensitive data distractors. #64 paired anonymous class preference cards; #65 counts fictional objects, #71/90 only aggregate bounds no person-level identification. All seven original source images and both new graphics visually reviewed.",
+  "images": {
+    "source_image_references": 11,
+    "source_questions_with_images": 8,
+    "kept_numbers": [
+      4,
+      17,
+      27,
+      34,
+      61,
+      70,
+      79,
+      99
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      44,
+      89
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "1b6c824a1453c4e7bc6dce7332a736ca9e2d2cbf056f220f159d2316165b5d41",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "b0c5aeb77ce17a3596aa79a5b2664d4f900d31abc6cee72d8bb9753e674b2138",
+    "media_native_sha256": "fd3482c339b12d68338335c922dff76af8534d4114a07bf97648dd974cf9d967",
+    "media_design_sha256": "967ea757480345933916c0725d354ac608768e9e75d7dc62001794e63301b704",
+    "visual_review": "All seven original images including four answer-option charts #61 visually inspected and pixel-matched; two new diagrams #44 unequal-width draft and #89 different scales. Multi-image references individually checked in native/render/alias proof.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/informatika-dan-literasi-digital.md",
+    "source": "Original RESEARCH.md, local semester2 unit6 and Panduan Matematika2025 Fase B",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf",
+      "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
+      "https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines",
+      "https://www.abs.gov.au/statistics/standards/abs-forms-design-standards/2023/general-forms-design-principles-question-structure",
+      "https://www.statcan.gc.ca/en/customized-products-services/custom-surveys/questions-to-ask"
+    ],
+    "guide_read": "Local enrichment semester2 unit6. Original Indonesian Matematika2025 Fase B pages13–14,92–93; English Year3 for comparison, ONS simple bars, ABS neutral question structure and StatCan survey meaning. All data fictional, no claim that separate Informatika is compulsory."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct data/visual concepts,30 applied classification and display,40 constraints, bounded inference, reconciliation, scales and updates",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 274 shared export rows in six packets, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "1365f72d431cd8ed462e55cc334ff4a35ad5cd3c33f77aff24418dcfd30f83fa",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "100 originals read. Repetition in component recognition and volume; inflated hard tags, #7 inconsistent off screen, #9 shutdown ambiguity, #19 recording vs playback, #29/36/49/54/57/66/74 hazardous distractors, #31/32/33/40/52/58/61/72/85/100 insufficient evidence of specific broken part, #62 added undesired recording, #65 ordinary vs touch screen, #76 need explicitly available on-screen keys, #81 paper not sole possible cause, #92 order already off, #99 supervision. Rewrite differentiating physical hardware, content and storage, input/output, touch vs display roles, mockup observations, constraints, evidence limitations, teacher help and alternate formats. No electrical manipulation or access instructions.",
+  "selected_post_reading_corrections_draft_numbers": {
+    "1": "Desktop P monitor, Q keyboard, R mouse, S speaker.",
+    "7": "Camera lens Q distinct physical top-left.",
+    "9": "P text box, Q letters, R/S pictured icons.",
+    "18": "Four same-size battery marks 4,3,2,1.",
+    "21": "Physical microphone vs image, no duplicated lens recognition.",
+    "35": "Simplified pointer model and specified opposite directions.",
+    "40": "Ordered text insertion simulated.",
+    "43": "Differences read from table, not given in stem.",
+    "49": "Saved A shown in both states, changed visible content.",
+    "52": "Acquisition of photo not output.",
+    "58": "Four depicted relationships, P/Q correct.",
+    "63": "Only B no sound, no unsupported fault claim.",
+    "66": "Q generic audio label, does not leak spelling.",
+    "69": "P text, Q audio, R input sound.",
+    "74": "Explicit ordinary monitors; only S has all necessary equipment and no camera.",
+    "77": "BR then delete then A, BA.",
+    "80": "Only R missing mic.",
+    "82": "Unknown not failed.",
+    "86": "Volume not text contents.",
+    "90": "Q both outputs, no photo.",
+    "95": "S all three needs and no print.",
+    "97": "Second touch-result observation contradicts universal claim."
+  },
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "new_numbers": [
+      1,
+      7,
+      9,
+      12,
+      15,
+      18,
+      24,
+      27,
+      30,
+      32,
+      38,
+      43,
+      46,
+      49,
+      52,
+      55,
+      58,
+      63,
+      66,
+      69,
+      74,
+      77,
+      80,
+      82,
+      86,
+      90,
+      95
+    ],
+    "new_source_count": 27,
+    "media_design_sha256": "173a7d48dd43bf1b325b6f28db01b50777c03cadaf91b811769a3f98fa306010",
+    "media_source_sha256": "ff7ecb4c5241f54d791a9ccddf2a45e9fe5103ccaa10bdd4c74ce48582ad1d87",
+    "media_native_sha256": "11e39fcac5e0964b1342bc04bbfb66b0ee3faea0357bc15d9de91c72b9d3051d",
+    "visual_review": "All 27 new original diagrams individually viewed in contact sheets; labels, battery cells, icon direction, text boxes, data tables, component availability, status bars and answers verified. Native hashes and source/native pixel equality checked.",
+    "cards": {
+      "1": {
+        "file": "revisi-digital-bagian-001.png",
+        "answer": "P",
+        "description": "P monitor, Q keyboard, R mouse, S speaker.",
+        "authored_number": 1
+      },
+      "7": {
+        "file": "revisi-digital-bagian-007.png",
+        "answer": "Q",
+        "description": "Back tablet Q lens, P body, R side button, S speaker holes.",
+        "authored_number": 7
+      },
+      "9": {
+        "file": "revisi-digital-bagian-009.png",
+        "answer": "kotak teks P",
+        "description": "Text B in P, key row Q, speaker R, camera S.",
+        "authored_number": 9
+      },
+      "12": {
+        "file": "revisi-digital-bagian-012.png",
+        "answer": "R",
+        "description": "R Daya.",
+        "authored_number": 12
+      },
+      "15": {
+        "file": "revisi-digital-bagian-015.png",
+        "answer": "Q",
+        "description": "Q keyboard, P mouse, R camera, S speaker.",
+        "authored_number": 15
+      },
+      "18": {
+        "file": "revisi-digital-bagian-018.png",
+        "answer": "S",
+        "description": "Same four cells; P4 Q3 R2 S1.",
+        "authored_number": 18
+      },
+      "24": {
+        "file": "revisi-digital-bagian-024.png",
+        "answer": "merekam suara dengan mikrofon",
+        "description": "P reader→microphone, Q speaker→listener.",
+        "authored_number": 24
+      },
+      "27": {
+        "file": "revisi-digital-bagian-027.png",
+        "answer": "P",
+        "description": "P monitor, Q speaker.",
+        "authored_number": 27
+      },
+      "30": {
+        "file": "revisi-digital-bagian-030.png",
+        "answer": "M",
+        "description": "Empty initial, key M, result question mark.",
+        "authored_number": 30
+      },
+      "32": {
+        "file": "revisi-digital-bagian-032.png",
+        "answer": "R",
+        "description": "R mic→storage→speaker.",
+        "authored_number": 32
+      },
+      "38": {
+        "file": "revisi-digital-bagian-038.png",
+        "answer": "Q",
+        "description": "P live reader to mic; Q stored recording to speaker to listener.",
+        "authored_number": 38
+      },
+      "43": {
+        "file": "revisi-digital-bagian-043.png",
+        "answer": "keluaran bunyi",
+        "description": "P and Q both text; only P sound.",
+        "authored_number": 43
+      },
+      "46": {
+        "file": "revisi-digital-bagian-046.png",
+        "answer": "papan ketik, kamera, mikrofon",
+        "description": "P text, Q visual object, R voice audio representation.",
+        "authored_number": 46
+      },
+      "49": {
+        "file": "revisi-digital-bagian-049.png",
+        "answer": "gambar pertama masih tercatat tersimpan meski tidak sedang ditampilkan",
+        "description": "A displayed then B displayed; A saved both.",
+        "authored_number": 49
+      },
+      "52": {
+        "file": "revisi-digital-bagian-052.png",
+        "answer": "P dan S",
+        "description": "P text display, Q sound, R acquisition, S paper output.",
+        "authored_number": 52
+      },
+      "55": {
+        "file": "revisi-digital-bagian-055.png",
+        "answer": "menampilkan hasil ketikan pada layar",
+        "description": "P keyboard desktop, Q touch keys, D on both.",
+        "authored_number": 55
+      },
+      "58": {
+        "file": "revisi-digital-bagian-058.png",
+        "answer": "P dan Q",
+        "description": "P keyboard to text; Q mic to recording; R printer→audio; S speaker→image.",
+        "authored_number": 58
+      },
+      "63": {
+        "file": "revisi-digital-bagian-063.png",
+        "answer": "speaker pasti rusak",
+        "description": "A image+audio, B image only.",
+        "authored_number": 63
+      },
+      "66": {
+        "file": "revisi-digital-bagian-066.png",
+        "answer": "layar pada P",
+        "description": "P MATA; Q audio only with generic label.",
+        "authored_number": 66
+      },
+      "69": {
+        "file": "revisi-digital-bagian-069.png",
+        "answer": "P lalu Q",
+        "description": "P types/displays, Q audio playback/display, R mic only.",
+        "authored_number": 69
+      },
+      "74": {
+        "file": "revisi-digital-bagian-074.png",
+        "answer": "S",
+        "description": "S only all three and no camera.",
+        "authored_number": 74
+      },
+      "77": {
+        "file": "revisi-digital-bagian-077.png",
+        "answer": "Hapus, lalu A",
+        "description": "Initial BR and A,I,U,Hapus.",
+        "authored_number": 77
+      },
+      "80": {
+        "file": "revisi-digital-bagian-080.png",
+        "answer": "R",
+        "description": "Only R lacks mic, screen+speaker present.",
+        "authored_number": 80
+      },
+      "82": {
+        "file": "revisi-digital-bagian-082.png",
+        "answer": "P dan R telah berhasil; hasil Q belum diketahui",
+        "description": "P/R display exact, Q not examined.",
+        "authored_number": 82
+      },
+      "86": {
+        "file": "revisi-digital-bagian-086.png",
+        "answer": "kata IKAN kehilangan satu huruf",
+        "description": "Same text IKAN; 2 vs 4 bars.",
+        "authored_number": 86
+      },
+      "90": {
+        "file": "revisi-digital-bagian-090.png",
+        "answer": "Q",
+        "description": "Q fulfills two output needs, no photo.",
+        "authored_number": 90
+      },
+      "95": {
+        "file": "revisi-digital-bagian-095.png",
+        "answer": "S",
+        "description": "S text+record+play, no print.",
+        "authored_number": 95
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-01-sd/informatika-dan-literasi-digital.md",
+    "official_joint_guidance_2026": "https://www.kemendikdasmen.go.id/download/file/1697#page=32",
+    "official_school_device_guidance": "https://gurudikdas.kemendikdasmen.go.id/news/sekolah-bebas-distraksi-belajar-lebih-bermakna-mengembalikan-gawai-pada-fungsi-sejatinya",
+    "official_informatics_guide": "https://repositori.kemendikdasmen.go.id/33634/",
+    "guide_read": "Stage73 verified actual joint guidance lines681–705,738–754,315–342,838–860, age-adapted and supervised technology, proportional use. Local unit02 physical components and basic functions. National Informatics guide Fase D–F; not mandatory SD1.",
+    "limits": "Generic classroom mockups and ordinary functions only; no exploit, intrusion, access evasion or electrical handling. Difficulty editorial not calibrated in external contest."
+  },
+  "difficulty_alignment": {
+    "status": "verified",
+    "ordering_sha256": "6f3e0e8a9ac0299a8d1ebf94d31fadeff5dd2edb04ffef98d13b3b22c0ea5623",
+    "draft_tiers": "30 recognition of parts and outputs,30 input/output role and reading evidence,40 combining functions, limits and observations, multiple constraints and simulated sequences",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; remaining bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. 27 new source diagrams.",
+    "No previous original or unrelated image files removed."
+  ]
+}

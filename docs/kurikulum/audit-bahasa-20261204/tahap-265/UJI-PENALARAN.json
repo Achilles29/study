@@ -1,0 +1,306 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "d50e5f5eeb84c1665568a7b46b298ca36dad3e7ea451ad102a962185904216a3",
+  "scope": "Independent rereading of all 40 difficult visual composition items, constraints, permutation, count, geometry, evidence and pixel topology. Layout constraints are fictional.",
+  "silhouette_topologies": [
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "records": [
+    {
+      "number": 61,
+      "id": 31562,
+      "key": "D",
+      "answer": "4",
+      "reason": "Empat posisi sisa 1,2,4,5. Dari enam pasangan, dua bertetangga dilarang; pasangan 14,15,24,25 tersisa."
+    },
+    {
+      "number": 62,
+      "id": 31564,
+      "key": "C",
+      "answer": "ketiga syarat membentuk putaran yang tidak dapat dipenuhi oleh satu urutan tumpukan",
+      "reason": "A di atas B dan B di atas C memaksa A di atas C, bertentangan C di atas A pada daerah sama."
+    },
+    {
+      "number": 63,
+      "id": 31566,
+      "key": "D",
+      "answer": "8",
+      "reason": "Baris atas menyediakan tiga posisi, kolom kiri tiga. Satu pasangan menempati sudut yang sama sehingga 3×3−1=8."
+    },
+    {
+      "number": 64,
+      "id": 31568,
+      "key": "A",
+      "answer": "Hanya R",
+      "reason": "P tertutup, Q tidak lebih besar, S terpotong, R satu-satunya kombinasi utuh dan lebih besar."
+    },
+    {
+      "number": 65,
+      "id": 31570,
+      "key": "C",
+      "answer": "kurangi jumlah lebar bidang 1 petak",
+      "reason": "Total lebar 4+3+2+1+1+2+2=15, satu lebih banyak dari 14. Kurangi satu cukup dan perlu."
+    },
+    {
+      "number": 66,
+      "id": 31572,
+      "key": "B",
+      "answer": "12",
+      "reason": "Koordinat awal horizontal 1..4 dan vertikal 1..3 dengan margin sedikitnya satu; 4×3=12."
+    },
+    {
+      "number": 67,
+      "id": 31574,
+      "key": "B",
+      "answer": "dapat; bintang berbeda dari kedua tetangganya, dan lima hubungan lama lainnya tetap berbeda",
+      "reason": "Sisipan bintang dalam pasangan L,S menghasilkan L,B,S. Dua tetangga baru berbeda; hubungan lain tidak berubah."
+    },
+    {
+      "number": 68,
+      "id": 31576,
+      "key": "D",
+      "answer": "Lapisan atas biru memiliki ruang kosong berbentuk bintang; lapisan bawah putih utuh.",
+      "reason": "Q menunjukkan lapisan biru dengan cek pola kotak pada ruang kosong dan putih utuh bawah; P mempunyai bintang putih terpisah di atas biru."
+    },
+    {
+      "number": 69,
+      "id": 31578,
+      "key": "A",
+      "answer": "12",
+      "reason": "Ada enam ruas horizontal dan enam vertikal; empat sisi dalam masing-masing hanya dihitung satu kali."
+    },
+    {
+      "number": 70,
+      "id": 31580,
+      "key": "C",
+      "answer": "P–Q",
+      "reason": "Ukuran P besar Q kecil, latar putih sama dan pengamat A sama. R berbeda pengamat dan S latar."
+    },
+    {
+      "number": 71,
+      "id": 31582,
+      "key": "C",
+      "answer": "2",
+      "reason": "Dari enam permutasi, ACB dan CAB saja mempunyai A sebelum B dan C tidak terakhir."
+    },
+    {
+      "number": 72,
+      "id": 31584,
+      "key": "A",
+      "answer": "dua strategi berbeda membantu pada uji masing-masing; gabungannya perlu dicoba sebelum dipastikan",
+      "reason": "P dan Q masing-masing perubahan tunggal yang mendapat hasil; tidak ada data pengaruh gabungannya."
+    },
+    {
+      "number": 73,
+      "id": 31586,
+      "key": "A",
+      "answer": "2",
+      "reason": "Tengah tetap sehingga pilihan dua sel luar mengikuti dua diagonal yang memisahkan baris dan kolom."
+    },
+    {
+      "number": 74,
+      "id": 31588,
+      "key": "A",
+      "answer": "Sketsa 1 mendukung A di depan B; sketsa 2 menunjukkan sebaliknya.",
+      "reason": "Garis putus pada kontur B menunjukkan B tertutup A; garis putus A menunjukkan A di belakang B."
+    },
+    {
+      "number": 75,
+      "id": 31590,
+      "key": "A",
+      "answer": "2",
+      "reason": "Posisi 3 merah, 2 biru, 4 hijau, dan dua warna tersisa dapat bertukar antara 1 dan 5."
+    },
+    {
+      "number": 76,
+      "id": 31592,
+      "key": "B",
+      "answer": "2",
+      "reason": "Margin kiri+kanan = 4; kiri≥1 kanan≥2 memberikan pasangan 1+3 dan 2+2."
+    },
+    {
+      "number": 77,
+      "id": 31594,
+      "key": "D",
+      "answer": "bintang–persegi–lingkaran–segitiga",
+      "reason": "Balik L,S,P,B menjadi B,P,S,L; pertukaran L dengan S menghasilkan B,P,L,S."
+    },
+    {
+      "number": 78,
+      "id": 31596,
+      "key": "C",
+      "answer": "masing-masing perlu satu tindakan berbeda",
+      "reason": "Vektor syarat P=(1,0,1), Q=(0,1,1), R=(1,1,0). Masing-masing gagal tepat satu."
+    },
+    {
+      "number": 79,
+      "id": 31598,
+      "key": "C",
+      "answer": "C",
+      "reason": "C memiliki satu daerah terhubung dan dua ruang putih terkurung; A pecah dua, B pecah tiga, D memiliki ruang yang terbuka."
+    },
+    {
+      "number": 80,
+      "id": 31600,
+      "key": "A",
+      "answer": "1→2→3→4→5; empat ruas",
+      "reason": "Dari 1 menuju 3 harus lewat 2. Satu-satunya panah keluar 3 menuju 4 lalu 5; empat ruas."
+    },
+    {
+      "number": 81,
+      "id": 31602,
+      "key": "D",
+      "answer": "3, 2, 1",
+      "reason": "Mencerminkan seluruh baris menukar sela kiri pertama dengan kanan terakhir, sela tengah tetap."
+    },
+    {
+      "number": 82,
+      "id": 31604,
+      "key": "C",
+      "answer": "P menjaga syarat satu lingkaran merah; Q menjadikan keempat lingkaran merah",
+      "reason": "P hanya mengurangi garis; Q mengubah tiga biru menjadi merah sehingga jumlah merah 1+3=4."
+    },
+    {
+      "number": 83,
+      "id": 31606,
+      "key": "A",
+      "answer": "P–Q untuk latar, Q–R untuk ukuran huruf",
+      "reason": "P dan Q berbeda keramaian saja; Q dan R ukuran huruf saja; P dan R keduanya."
+    },
+    {
+      "number": 84,
+      "id": 31608,
+      "key": "C",
+      "answer": "ubah satu lingkaran menjadi segitiga",
+      "reason": "Tiga pasangan memerlukan tiga setiap jenis, dan dari 4,2 satu penggantian mencapai 3,3."
+    },
+    {
+      "number": 85,
+      "id": 31610,
+      "key": "B",
+      "answer": "4",
+      "reason": "Ujung kiri dua jenis, kanan jenis lain, tengah bebas dua; empat string LLS,LSS,SLL,SSL."
+    },
+    {
+      "number": 86,
+      "id": 31612,
+      "key": "D",
+      "answer": "paling sedikit tiga lingkaran ada; jumlah seluruhnya belum dapat dipastikan",
+      "reason": "Tiga batas yang terpisah menetapkan minimum tiga, tetapi wilayah tersembunyi tidak memberi batas maksimum."
+    },
+    {
+      "number": 87,
+      "id": 31614,
+      "key": "A",
+      "answer": "bintang–persegi",
+      "reason": "Baris bawah awal persegi,bintang; refleksi horizontal menukar urutan, translasi tidak."
+    },
+    {
+      "number": 88,
+      "id": 31616,
+      "key": "B",
+      "answer": "4 dan 1",
+      "reason": "Dua ruas masing-masing memotong batas di dua tempat, semuanya berbeda. Satu perpotongan kedua ruas di dalam lingkaran."
+    },
+    {
+      "number": 89,
+      "id": 31618,
+      "key": "D",
+      "answer": "2",
+      "reason": "Urutan dari U,K,J menuju J,U,K berjarak dua swap; satu tidak mengubah tiga posisi salah."
+    },
+    {
+      "number": 90,
+      "id": 31620,
+      "key": "B",
+      "answer": "tidak mungkin pada tujuh tempat; pola dua warna bergantian kembali dengan warna ujung sama",
+      "reason": "Dua warna berganti secara paksa pada siklus tujuh, posisi 7 dan 1 sama, sehingga aturan gagal."
+    },
+    {
+      "number": 91,
+      "id": 31622,
+      "key": "B",
+      "answer": "Jumlah naik dari 6 menjadi 7; total luas bahan tetap.",
+      "reason": "Satu dari enam bidang dibagi menjadi dua bagian yang menutup daerah asal; tujuh bagian dan luas bahan sama."
+    },
+    {
+      "number": 92,
+      "id": 31624,
+      "key": "A",
+      "answer": "Q",
+      "reason": "Q berbeda jenis dari pendukung dan utuh; P hanya berbeda ukuran, R tidak utuh."
+    },
+    {
+      "number": 93,
+      "id": 31626,
+      "key": "D",
+      "answer": "bahan yang dipakai bisa sama luas, meskipun luas gabungan yang terlihat berbeda",
+      "reason": "Total luas potongan tidak berubah; jika overlap, luas union mengurangi bagian yang dihitung ganda."
+    },
+    {
+      "number": 94,
+      "id": 31628,
+      "key": "B",
+      "answer": "4",
+      "reason": "Fokus 3: kiri1, kanan5/6. Fokus4: kiri1/2, kanan6. Empat susunan."
+    },
+    {
+      "number": 95,
+      "id": 31630,
+      "key": "D",
+      "answer": "P–Q mendukung pengurangan garis pada ukuran semula; P–R belum memisahkan pengaruh ukuran",
+      "reason": "P→Q adalah perubahan garis dengan ukuran tetap. P→R juga mengubah ukuran, sehingga klaim tunggal tak terpisah."
+    },
+    {
+      "number": 96,
+      "id": 31632,
+      "key": "C",
+      "answer": "B kecil, A sedang, C besar",
+      "reason": "A bukan besar namun di atas B, sehingga harus sedang; B kecil dan C besar."
+    },
+    {
+      "number": 97,
+      "id": 31634,
+      "key": "A",
+      "answer": "Langkah 1 menjaga kedua syarat; langkah 2 menjaga letak B tetapi menutup sebagian bentuknya.",
+      "reason": "B tetap tengah saat A dan C ditukar; penumpukan C menutup B meski posisi fisik B tetap."
+    },
+    {
+      "number": 98,
+      "id": 31636,
+      "key": "A",
+      "answer": "5",
+      "reason": "2×2 tidak memiliki petak dalam; 3×3 punya satu tengah, memerlukan sembilan total, tambah lima."
+    },
+    {
+      "number": 99,
+      "id": 31638,
+      "key": "B",
+      "answer": "2",
+      "reason": "J harus pertama, tiga sisa P U Q atau Q U P; U wajib tepat di tengah dua pendukung."
+    },
+    {
+      "number": 100,
+      "id": 31640,
+      "key": "C",
+      "answer": "P geser judul agar muat; Q buka penutup judul; R buka penutup fokus.",
+      "reason": "P gagal batas bingkai, Q gagal keterbacaan, R gagal keutuhan fokus. Masing-masing pilihan menangani satu kegagalan."
+    }
+  ]
+}

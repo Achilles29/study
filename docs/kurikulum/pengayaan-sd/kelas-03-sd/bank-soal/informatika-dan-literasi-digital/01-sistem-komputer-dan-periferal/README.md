@@ -9,3 +9,13 @@
 7. Soal sulit memakai pembatas fungsi, sumber daya, jadwal, pengujian pembeda, kegagalan komponen, urutan proses, dan perubahan salinan. Kondisi alat, kapasitas, port, harga keping, serta pola respons adalah aturan rekaan yang dijelaskan pada setiap soal, bukan spesifikasi semua produk.
 8. Semua pemasangan/pengujian alat ditangani guru mengikuti petunjuk; versi tanpa gawai dapat memakai kartu dan permainan peran. Anak tidak perlu membuka perangkat listrik atau membuat akun.
 9. Tiga pembacaan serta 32 pemeriksaan model terbatas mendukung kurasi, bukan bukti kesulitan psikometrik atau pengesahan lomba. Status pemeriksaan silang dan impor tercatat terpisah.
+
+
+<!-- language-review-20261204-289 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 72 soal direvisi dan 28 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 3 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-289.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

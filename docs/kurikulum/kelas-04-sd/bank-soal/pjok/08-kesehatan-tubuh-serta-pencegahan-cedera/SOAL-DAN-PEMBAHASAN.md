@@ -1,1101 +1,1143 @@
-# Kesehatan tubuh serta pencegahan cedera — kelas 4 SD
+# Kesehatan tubuh serta pencegahan cedera — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 80 ID telah diperiksa melalui paket sumber sebelumnya dan 20 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
+
+## 1. Mudah — ID 36242
 
 Bekal Rani berisi nasi, lauk, sayur, dan buah dengan porsi yang disesuaikan. Keragaman itu membantu ....
 
-A. memenuhi beragam kebutuhan zat gizi
-B. membuat semua makanan mempunyai rasa sama
-C. menghilangkan kebutuhan minum
-D. menentukan tinggi badan seketika
+- **A.** memenuhi beragam kebutuhan zat gizi
+- **B.** membuat semua makanan mempunyai rasa sama
+- **C.** menghilangkan kebutuhan minum
+- **D.** menentukan tinggi badan seketika
 
 **Kunci: A.** Bahan pangan berbeda dapat memberi sumbangan zat gizi berbeda. Makanan beragam membantu melengkapi kebutuhan, dengan jumlah yang disesuaikan.
 
-## 2. Mudah
+## 2. Mudah — ID 36244
 
 Nasi, jagung, dan singkong dikenal sebagai makanan pokok yang terutama menjadi sumber ....
 
-A. vitamin C
-B. kalsium
-C. karbohidrat
-D. protein hewani
+- **A.** vitamin C
+- **B.** kalsium
+- **C.** karbohidrat
+- **D.** protein hewani
 
 **Kunci: C.** Ketiga makanan pokok itu dikenal sebagai sumber karbohidrat untuk energi. Pengelompokan berdasarkan sumber utamanya tidak berarti makanan hanya mempunyai satu zat gizi.
 
-## 3. Mudah
+## 3. Mudah — ID 36246
 
 Tahu dan tempe dibuat dari kedelai. Keduanya dikenal sebagai sumber protein ....
 
-A. yang hanya berasal dari ikan
-B. hewani
-C. nabati
-D. yang tidak berasal dari bahan pangan
+- **A.** yang hanya berasal dari ikan
+- **B.** hewani
+- **C.** nabati
+- **D.** yang tidak berasal dari bahan pangan
 
 **Kunci: C.** Protein nabati berasal dari tumbuhan. Kedelai merupakan tumbuhan dan dapat diolah menjadi tahu serta tempe.
 
-## 4. Mudah
+## 4. Mudah — ID 36248
 
 Pasangan lauk yang keduanya berasal dari hewan ialah ....
 
-A. telur dan tahu
-B. telur dan ikan
-C. ikan dan tempe
-D. tahu dan tempe
+- **A.** telur dan tahu
+- **B.** telur dan ikan
+- **C.** ikan dan tempe
+- **D.** tahu dan tempe
 
 **Kunci: B.** Telur serta ikan merupakan pangan hewani. Tahu dan tempe dibuat dari kedelai, sehingga termasuk contoh lauk nabati.
 
-## 5. Mudah
+## 5. Mudah — ID 36250
 
 Sayur serta buah menyumbang vitamin, mineral, dan serat. Salah satu manfaat serat berkaitan dengan ....
 
-A. menggantikan semua kebutuhan air
-B. kesehatan pencernaan
-C. menentukan siapa paling cepat berlari
-D. mengubah sabun menjadi makanan
+- **A.** menggantikan semua kebutuhan air
+- **B.** kesehatan pencernaan
+- **C.** menentukan siapa paling cepat berlari
+- **D.** mengubah sabun menjadi makanan
 
 **Kunci: B.** Serat membantu fungsi pencernaan. Sayur dan buah beragam juga memberi vitamin serta mineral yang berbeda.
 
-## 6. Mudah
+## 6. Mudah — ID 36252
 
 Panduan Isi Piringku membantu mengenali ....
 
-A. merek lauk yang selalu paling baik
-B. warna piring yang wajib dibeli
-C. susunan kelompok makanan dalam sekali makan
-D. cara mengganti semua makanan dengan satu minuman
+- **A.** merek lauk yang selalu paling baik
+- **B.** warna piring yang wajib dibeli
+- **C.** susunan kelompok makanan dalam sekali makan
+- **D.** cara mengganti semua makanan dengan satu minuman
 
 **Kunci: C.** Isi Piringku memberi panduan susunan sajian. Pemilihan makanan serta jumlah tetap menyesuaikan kebutuhan dan keadaan pemakannya.
 
-## 7. Mudah
+## 7. Mudah — ID 36254
 
-Sebelum memegang bekal untuk dimakan, kebiasaan yang tepat ialah ....
+Saat istirahat, Rani hendak membuka bekalnya. Kebiasaan yang tepat sebelum makan ialah ....
 
-A. hanya melihat apakah tangan tampak berkilau
-B. memegang makanan dahulu lalu mencari air
-C. mengelap tangan pada sepatu
-D. mencuci tangan dengan sabun dan air bersih
+- **A.** mencuci tangan hanya setelah makan
+- **B.** mengandalkan tangan yang tampak bersih
+- **C.** menganggap kotak bekal bersih sudah cukup
+- **D.** mencuci tangan dengan sabun dan air bersih
 
-**Kunci: D.** Tangan yang tampak bersih belum tentu bebas dari kotoran yang tidak terlihat. Cuci tangan dengan sabun serta air bersih membantu mengurangi perpindahan kotoran ke makanan.
+**Kunci: D.** Tangan dapat tampak bersih walaupun masih perlu dicuci. Kebiasaan mencuci tangan pakai sabun dan air bersih membantu menjaga kebersihan sebelum makan.
 
-## 8. Mudah
+## 8. Mudah — ID 36256
 
-Sesudah menggunakan toilet, tangan perlu ....
+Pada poster kebersihan, waktu setelah menggunakan toilet ditandai gambar berikut. 
 
-A. dilap pada lantai
-B. diberi sisa makanan agar tidak kering
-C. langsung dipakai membagi makanan
-D. dicuci dengan sabun dan air bersih
+![Ilustrasi soal](gambar/revisi-pjok3-gizi-008-v1.png)
 
-**Kunci: D.** Cuci tangan setelah toilet merupakan kebiasaan kebersihan penting sebelum melanjutkan kegiatan, terutama menyentuh makanan.
+ Apa pesan yang sesuai?
 
-## 9. Mudah
+- **A.** Periksa tanggal pada kotak bekal.
+- **B.** Bersihkan meja makan saja.
+- **C.** Ganti tempat bekal setiap hari.
+- **D.** Cuci tangan pakai sabun dan air bersih.
+
+**Kunci: D.** Sesudah menggunakan toilet, kebersihan tangan perlu dijaga dengan mencuci tangan menggunakan sabun dan air bersih.
+
+## 9. Mudah — ID 36258
 
 Saat memilih minuman untuk keseharian, air putih yang aman diminum membantu memenuhi ....
 
-A. seluruh kebutuhan semua zat gizi tanpa makanan
-B. kebutuhan sabun di tangan
-C. kebutuhan cairan tubuh
-D. jumlah lauk secara otomatis
+- **A.** seluruh kebutuhan semua zat gizi tanpa makanan
+- **B.** kebutuhan sabun di tangan
+- **C.** kebutuhan cairan tubuh
+- **D.** jumlah lauk secara otomatis
 
 **Kunci: C.** Tubuh memerlukan cairan. Air putih yang aman diminum merupakan pilihan untuk membantu memenuhinya bersama kebiasaan makan yang sesuai.
 
-## 10. Mudah
+## 10. Mudah — ID 36260
 
-Buah yang akan dimakan perlu disiapkan dengan air serta alat yang bersih sesuai jenisnya. Tujuannya ialah ....
+Sebelum buah disajikan, guru mengingatkan agar buah disiapkan menggunakan air dan alat yang bersih sesuai jenisnya. Tujuannya adalah ....
 
-A. membuat semua buah berubah rasa
-B. mengganti kebutuhan memeriksa kondisinya
-C. mengurangi kotoran dan menjaga kebersihan pangan
-D. menjamin buah tidak pernah rusak setelah itu
+- **A.** menyamakan rasa semua buah
+- **B.** mengganti kebutuhan pemeriksaan kondisi buah
+- **C.** menjaga kebersihan pangan
+- **D.** mengubah kelompok gizi buah
 
-**Kunci: C.** Kebersihan bahan, tangan, dan alat saling mendukung. Kondisi buah tetap perlu diperhatikan meskipun sudah dicuci.
+**Kunci: C.** Bahan, tangan dan alat yang bersih mendukung penyiapan yang higienis. Kondisi bahan dan arahan orang dewasa tetap perlu diperhatikan.
 
-## 11. Mudah
+## 11. Mudah — ID 36262
 
 Cek KLIK pada pangan terkemas mencakup kemasan, label, izin edar, dan ....
 
-A. kedaluwarsa
-B. keras suara iklan
-C. warna pakaian pembeli
-D. jumlah teman penjual
+- **A.** kedaluwarsa
+- **B.** keras suara iklan
+- **C.** warna pakaian pembeli
+- **D.** jumlah teman penjual
 
 **Kunci: A.** KLIK mengingatkan pemeriksaan Kemasan, Label, Izin edar, dan Kedaluwarsa sesuai jenis pangan terkemas. Iklan tidak menggantikan informasi pada produk.
 
-## 12. Mudah
+## 12. Mudah — ID 36264
 
-Kemasan makanan terlihat robek dan isinya terbuka. Sebelum membeli, anak sebaiknya ....
+Nia melihat kemasan jajanan tidak utuh di kantin. Apa tindakan yang tepat?
 
-A. mencicipi dahulu untuk membuktikan semua isinya aman
-B. mengabaikan keadaan kemasan karena harganya murah
-C. meminta bantuan orang dewasa memeriksa dan memilih produk yang layak
-D. menutup robeknya dengan tangan lalu menganggap pasti aman
+- **A.** Pilih berdasarkan harganya saja.
+- **B.** Anggap tanggal yang belum lewat sudah cukup.
+- **C.** Sampaikan kepada pengelola atau orang dewasa dan pilih produk yang layak.
+- **D.** Pilih merek yang dikenal tanpa memeriksa kemasan.
 
-**Kunci: C.** Kemasan yang rusak dapat memengaruhi perlindungan pangan. Anak tidak perlu menguji keamanan dengan mencicipi produk yang meragukan.
+**Kunci: C.** Kemasan merupakan pelindung isi. Produk yang meragukan perlu diperiksa pihak bertanggung jawab, bukan dinilai hanya dari merek atau tanggal.
 
-## 13. Mudah
+## 13. Mudah — ID 36642
 
 Guru telah menjelaskan bahwa dua bunyi peluit berarti berhenti. Ketika tanda itu terdengar, pemain seharusnya ....
 
-A. menambah satu giliran sebelum berhenti
-B. menganggap tandanya hanya untuk pemain yang kalah
-C. terus bergerak sampai temannya berhenti lebih dahulu
-D. menghentikan gerak dengan terkendali dan memperhatikan arahan
+- **A.** menambah satu giliran sebelum berhenti
+- **B.** menganggap tandanya hanya untuk pemain yang kalah
+- **C.** terus bergerak sampai temannya berhenti lebih dahulu
+- **D.** menghentikan gerak dengan terkendali dan memperhatikan arahan
 
 **Kunci: D.** Tanda yang disepakati berlaku bagi seluruh pemain. Berhenti dilakukan dengan kendali, lalu pemain memperhatikan arahan berikutnya.
 
-## 14. Mudah
+## 14. Mudah — ID 36644
 
-Rani menemukan pegangan alat permainan yang retak. Apa yang perlu ia lakukan sebelum alat dipakai lagi?
+Sebelum permainan dimulai, Rani melihat gagang alat tidak utuh. Apa yang perlu dilakukan?
 
-A. menyampaikan temuan kepada guru agar alat diperiksa
-B. menukar alat dengan teman tanpa memberi tahu keadaannya
-C. menyembunyikan retak dengan pita lalu membagikannya
-D. memakai alat itu sebentar untuk menguji kekuatannya sendiri
+- **A.** Laporkan kepada guru dan tunggu hasil pemeriksaan.
+- **B.** Tentukan sendiri bahwa alat masih layak.
+- **C.** Pilih alat berdasarkan warnanya saja.
+- **D.** Masukkan alat kembali ke daftar siap pakai tanpa pemeriksaan.
 
-**Kunci: A.** Alat yang diduga rusak tidak diuji dengan memakainya sendiri. Guru memeriksa dan menentukan tindak lanjut atau penggantinya.
+**Kunci: A.** Guru atau pendamping perlu memeriksa alat yang diduga rusak dan menentukan tindak lanjut. Anak tidak perlu mencoba untuk membuktikan kekuatannya.
 
-## 15. Mudah
+## 15. Mudah — ID 36646
 
-Garis batas lapangan membantu pemain mengetahui ....
+Pada gambar papan permainan, garis biru menandai area yang berlaku. 
 
-A. urutan tinggi badan seluruh pemain
-B. siapa yang pasti menjadi pemenang
-C. ruang permainan yang telah disepakati
-D. berapa lama setiap orang tidur
+![Ilustrasi soal](gambar/revisi-pjok3-sportif-003-v1.png)
 
-**Kunci: C.** Batas memberi acuan ruang yang boleh digunakan menurut aturan permainan. Ia tidak menentukan pemenang sebelum permainan berlangsung.
+ Apa fungsi garis itu?
 
-## 16. Mudah
+- **A.** menunjukkan jumlah angka pemenang
+- **B.** menentukan urutan peserta
+- **C.** menunjukkan ruang permainan sesuai aturan
+- **D.** menentukan lama permainan
 
-Tim Bimo kalah satu angka. Sikap yang menjaga hubungan dengan lawan ialah ....
+**Kunci: C.** Garis batas menjadi acuan ruang dalam permainan. Pemenang, giliran, dan durasi memerlukan aturan atau catatan lain.
 
-A. mengakui hasil yang telah diperiksa dan memberi selamat
-B. mengejek lawan agar tidak merayakan hasilnya
-C. mengubah catatan angka tanpa pemeriksaan
-D. menolak mengembalikan alat sampai dinyatakan menang
+## 16. Mudah — ID 36648
 
-**Kunci: A.** Menerima hasil yang benar serta menghargai lawan merupakan sikap sportif. Hasil dapat dibahas melalui prosedur bila ada catatan yang perlu diperiksa.
+Regu Bimo kalah satu angka menurut catatan yang sudah diperiksa. Tanggapan yang sportif ialah ....
 
-## 17. Mudah
+- **A.** menerima hasil dan memberi selamat kepada lawan
+- **B.** meminta skor disamakan hanya karena berbeda satu
+- **C.** menyatakan aturan tidak berlaku lagi
+- **D.** menilai lawan hanya dari banyak pendukung
 
-Permainan baru mempunyai aturan yang belum dipahami Nala. Langkah yang membantunya ikut dengan tepat ialah ....
+**Kunci: A.** Menghargai hasil yang telah diperiksa dan peserta lain merupakan sikap sportif. Jika ada keberatan berdasarkan bukti, sampaikan melalui petugas.
 
-A. mengikuti tebakan sendiri meski bertentangan dengan penjelasan
-B. menganggap aturan hanya berlaku bagi anggota tim lain
-C. menunggu salah satu teman melanggar lalu menirunya
-D. bertanya atau meminta contoh sebelum mulai
+## 17. Mudah — ID 36650
 
-**Kunci: D.** Memahami aturan membantu semua peserta bergerak serta mengambil keputusan dengan acuan yang sama. Bertanya merupakan bagian dari belajar.
+Nala belum memahami arti tanda pada permainan baru. Apa yang sebaiknya ia lakukan?
 
-## 18. Mudah
+- **A.** Memilih sendiri arti tanda yang disukai.
+- **B.** Menganggap tanda hanya untuk tim lain.
+- **C.** Menentukan arti tanda dari skor akhir.
+- **D.** Bertanya kepada guru atau meminta contoh sebelum bermain.
 
-Dalam permainan tanpa kontak tubuh, cara merebut ruang yang sesuai ialah ....
+**Kunci: D.** Aturan dan tanda perlu dipahami sebelum kegiatan. Bertanya membantu setiap peserta mempunyai acuan yang sama.
 
-A. mendorong bahu teman supaya jalurnya terbuka
-B. bergerak ke ruang kosong tanpa mendorong teman
-C. menjegal pelari ketika guru melihat arah lain
-D. menarik baju penerima agar bola tidak sampai
+## 18. Mudah — ID 36652
 
-**Kunci: B.** Aturan tanpa kontak tubuh menjaga perebutan ruang melalui gerak, bukan dorongan, tarikan, atau jegalan. Pemain perlu mengendalikan gerak di dekat orang lain.
+Guru menetapkan permainan tanpa kontak tubuh. Jika ruang gerak tidak cukup, pilihan yang sesuai adalah ....
 
-## 19. Mudah
+- **A.** anggap aturan hanya berlaku bagi regu lain
+- **B.** hentikan atau sesuaikan gerak menurut arahan guru
+- **C.** teruskan tugas tanpa meninjau keadaan
+- **D.** tambahkan angka sendiri sebagai pengganti ruang
 
-Giliran mencoba alat diberikan bergantian. Ketika belum mendapat giliran, Tio sebaiknya ....
+**Kunci: B.** Aturan tanpa kontak menjaga keselamatan. Guru mengatur ruang atau giliran agar kegiatan dapat berlangsung sesuai keadaan tanpa memaksa.
 
-A. mengambil alat dari tangan peserta yang sedang mencoba
-B. memotong antrean karena sudah pernah berlatih
-C. masuk ke tempat percobaan agar cepat dipanggil
-D. menunggu di tempat yang ditentukan
+## 19. Mudah — ID 36654
 
-**Kunci: D.** Tempat menunggu membantu menjaga ruang gerak peserta yang sedang mencoba. Giliran berikutnya dimulai setelah arahan yang disepakati.
+Tio sudah siap mencoba tetapi gilirannya belum dipanggil. Apa yang ia lakukan?
 
-## 20. Mudah
+- **A.** Menganggap sudah mendapat giliran karena siap.
+- **B.** Meminta skor sebelum mencoba.
+- **C.** Mengubah daftar giliran tanpa kesepakatan.
+- **D.** Menunggu di tempat yang ditentukan hingga ada aba-aba.
+
+**Kunci: D.** Menunggu tanda yang disepakati mendukung kesempatan yang adil dan menjaga ruang pelaku lain.
+
+## 20. Mudah — ID 36656
 
 Papan skor menulis empat angka, tetapi catatan kejadian yang sudah diperiksa menunjukkan tiga. Apa yang perlu diperbaiki?
 
-A. papan skor agar sesuai catatan yang telah diperiksa
-B. catatan kejadian agar selalu mengikuti tulisan terbesar
-C. warna papan tanpa mengubah angka yang keliru
-D. nama tim supaya tidak perlu memeriksa jumlah
+- **A.** papan skor agar sesuai catatan yang telah diperiksa
+- **B.** catatan kejadian agar selalu mengikuti tulisan terbesar
+- **C.** warna papan tanpa mengubah angka yang keliru
+- **D.** nama tim supaya tidak perlu memeriksa jumlah
 
 **Kunci: A.** Catatan yang benar menjadi dasar perbaikan skor. Membetulkan tulisan tidak berarti memberi hadiah angka kepada salah satu pihak.
 
-## 21. Mudah
+## 21. Mudah — ID 36658
 
-Saat beraktivitas, Lina merasa nyeri yang tidak biasa. Tindakan yang sesuai ialah ....
+Lina merasakan nyeri yang tidak biasa saat bermain. Apa tindakan yang tepat?
 
-A. berhenti dan memberi tahu guru atau pendamping
-B. menutupi keluhan agar terus mendapat giliran
-C. meminta teman menebak obat yang harus diminum
-D. menambah kecepatan untuk membuktikan tidak sakit
+- **A.** Berhenti dan segera beri tahu guru atau pendamping.
+- **B.** Menunggu hasil penghitungan skor dahulu.
+- **C.** Menentukan sendiri penyebab nyeri dari catatan teman.
+- **D.** Menganggap nyeri tidak perlu disampaikan.
 
-**Kunci: A.** Anak menyampaikan keluhan kepada orang dewasa yang bertanggung jawab. Ia tidak perlu meneruskan kegiatan yang menimbulkan keluhan atau menentukan obat sendiri.
+**Kunci: A.** Keluhan perlu disampaikan agar orang dewasa dapat memberikan bantuan yang sesuai. Tidak perlu melanjutkan kegiatan atau mendiagnosis sendiri.
 
-## 22. Mudah
+## 22. Mudah — ID 36660
 
-Tali sepatu Beni terlepas sebelum giliran bergerak. Ia perlu ....
+Sebelum giliran bergerak, Beni melihat tali sepatunya lepas. Apa yang tepat dilakukan?
 
-A. menepi dengan aman dan mengikatnya sebelum melanjutkan
-B. berlari lebih cepat agar tali tidak terlihat
-C. meminta teman menginjak talinya saat ia berlari
-D. membiarkan talinya terseret di jalur gerak
+- **A.** Beritahu guru bila perlu, rapikan tali di tempat aman sebelum melanjutkan.
+- **B.** Tandai namanya sudah selesai bermain.
+- **C.** Mengganti aturan skor tanpa merapikan tali.
+- **D.** Menunggu semua nilai diumumkan baru merapikan tali.
 
-**Kunci: A.** Perlengkapan yang rapi mendukung keselamatan gerak. Perbaikan dilakukan di tempat aman, bukan sambil menghalangi jalur peserta lain.
+**Kunci: A.** Perlengkapan yang rapi membantu keselamatan saat bergerak. Perbaikan dilakukan sebelum kegiatan dilanjutkan.
 
-## 23. Mudah
+## 23. Mudah — ID 36662
 
 Sebelum permainan, guru memeriksa permukaan tempat bermain. Pemeriksaan itu terutama membantu ....
 
-A. memilih tim berdasarkan warna lantai
-B. menjamin tidak ada seorang pun perlu beristirahat
-C. mengenali keadaan yang dapat mengganggu keselamatan
-D. menghapus kebutuhan memahami aturan
+- **A.** memilih tim berdasarkan warna lantai
+- **B.** menjamin tidak ada seorang pun perlu beristirahat
+- **C.** mengenali keadaan yang dapat mengganggu keselamatan
+- **D.** menghapus kebutuhan memahami aturan
 
 **Kunci: C.** Keadaan seperti lantai licin atau benda penghalang perlu dikenali sebelum kegiatan. Pemeriksaan mendukung pencegahan, tanpa menjamin semua risiko menjadi nol.
 
-## 24. Mudah
+## 24. Mudah — ID 36664
 
-Bola berhenti di area yang masih dipakai kelompok melempar. Anak hendak mengambilnya. Apa yang lebih tepat?
+Bola permainan belum dikembalikan dan area masih digunakan kelompok lain. Apa yang perlu dilakukan anak?
 
-A. menyuruh teman berlari lebih dahulu sebagai pengalih perhatian
-B. menunggu kegiatan dihentikan dan memperoleh arahan untuk mengambil
-C. mengambil sambil menunduk tanpa memberi tahu siapa pun
-D. langsung melintas karena bolanya milik kelompok sendiri
+- **A.** Anggap bola sudah boleh diambil karena milik kelompoknya.
+- **B.** Tunggu arahan guru sebelum mengambil bola.
+- **C.** Mengubah giliran tanpa izin.
+- **D.** Menilai area dari warna garis saja.
 
-**Kunci: B.** Memasuki jalur lempar yang masih aktif dapat mengganggu keselamatan. Pengambilan dilakukan setelah area dinyatakan boleh dimasuki oleh pendamping.
+**Kunci: B.** Pengambilan alat berlangsung ketika pendamping menyatakan kegiatan dan keadaan memungkinkan. Menunggu arahan menjaga semua peserta.
 
-## 25. Mudah
+## 25. Mudah — ID 72180
 
-Mencegah risiko saat bermain dapat dibantu dengan ...
+Guru akan membagi alat untuk kegiatan PJOK. Satu alat terlihat longgar pada bagian pegangannya. Apa tindakan yang mendukung keselamatan?
 
-A. mengabaikan benda yang menghalangi jalur
-B. memeriksa area serta perlengkapan bersama guru
-C. memakai alat rusak agar tidak menunggu
-D. menganggap pernah aman berarti selalu aman
+- **A.** Memakainya sebentar untuk mengetahui apakah akan rusak.
+- **B.** Memberi tahu guru agar alat itu diperiksa sebelum digunakan.
+- **C.** Menyimpannya dalam kelompok alat yang siap digunakan tanpa keterangan.
+- **D.** Mengganti aturan permainan agar alat itu tidak perlu diperiksa.
 
-**Kunci: B.** Pemeriksaan kondisi sekarang mendukung pencegahan. Keadaan lama atau keinginan cepat tidak mengganti pemeriksaan.
+**Kunci: B.** Perlengkapan yang sesuai dan dalam keadaan baik mendukung pencegahan cedera. Alat yang belum dipastikan layak perlu ditangani orang dewasa sebelum dipakai.
 
-## 26. Mudah
+## 26. Mudah — ID 72182
 
-Teman mengeluh sakit setelah jatuh. Bantuan awal yang sesuai peran murid ialah ...
+Saat bermain, seorang teman jatuh dan mengeluh bahwa kakinya sakit. Murid yang menyaksikan kejadian itu paling tepat membantu dengan ...
 
-A. memindahkan dengan menarik lengan tanpa arahan
-B. memaksa teman berdiri
-C. segera memberi tahu guru dan mengikuti arahan dari tempat aman
-D. mencoba obat teman lain
+- **A.** Meminta teman berdiri untuk membuktikan bahwa ia baik-baik saja.
+- **B.** Memberinya obat milik murid lain.
+- **C.** Segera memanggil guru atau orang dewasa yang bertanggung jawab dan mengikuti petunjuknya.
+- **D.** Mengajak semua teman mengerumuni orang yang jatuh.
 
-**Kunci: C.** Murid perlu meminta bantuan orang dewasa dan tidak melakukan pemindahan atau pengobatan sendiri tanpa arahan.
+**Kunci: C.** Guru atau orang dewasa dapat menentukan bantuan sesuai keadaan. Murid tidak perlu memaksa orang yang sakit bergerak atau mencoba obat sendiri.
 
-## 27. Mudah
+## 27. Mudah — ID 72184
 
-Handuk pribadi yang bersih perlu ...
+Usai permainan, handuk pribadi Rima lembap karena dipakai. Ia akan menyimpannya untuk dibawa pulang. Kebiasaan yang sesuai dengan tujuan kebersihan adalah ...
 
-A. diletakkan bersama benda kotor lalu dianggap tetap bersih
-B. ditukar pakai tanpa memperhatikan kondisi
-C. dipakai serta disimpan sesuai kebersihannya
-D. dipilih hanya berdasarkan warna
+- **A.** Menaruh handuk lembap bercampur dengan pakaian bersih untuk dipakai teman.
+- **B.** Menganggap handuk tidak perlu dibersihkan karena hanya digunakan sekali hari itu.
+- **C.** Menyimpan handuk terpisah dari perlengkapan bersih, lalu membersihkan dan mengeringkannya sesuai kebutuhan.
+- **D.** Menukar handuk pribadi dengan milik teman tanpa memperhatikan kebersihannya.
 
-**Kunci: C.** Pemakaian dan penyimpanan ikut menjaga kebersihan, bukan warna atau anggapan bahwa keadaan tidak dapat berubah.
+**Kunci: C.** Peralatan pribadi yang telah digunakan perlu dirawat. Memisahkan dari barang bersih serta mencuci dan mengeringkan sesuai kebutuhan membantu menjaga kebersihan.
 
-## 28. Mudah
+## 28. Mudah — ID 72186
 
-Air minum perlu dipastikan aman dan wadahnya ...
+Kelas selesai bermain di lapangan. Guru menyediakan kesempatan minum. Pilihan yang sesuai untuk memenuhi kebutuhan minum adalah ...
 
-A. bersih sesuai penggunaan
-B. milik siapa saja yang terdekat
-C. tidak pernah diperiksa
-D. selalu terbesar
+- **A.** Air yang telah dipastikan aman dalam wadah pribadi yang bersih.
+- **B.** Cairan tanpa label yang ditemukan di sisi lapangan.
+- **C.** Air dari sembarang sumber karena tampak bening.
+- **D.** Minuman dalam wadah kotor tanpa pemeriksaan.
 
-**Kunci: A.** Keamanan isi serta kebersihan wadah merupakan dua kebutuhan. Ukuran atau kedekatan tidak menjelaskan keduanya.
+**Kunci: A.** Air minum perlu aman dan wadahnya bersih. Penampilan atau tempat ditemukannya cairan tidak membuktikan kelayakan.
 
-## 29. Mudah
+## 29. Mudah — ID 72188
 
-Lantai yang baru terkena tumpahan sebaiknya ...
+Sebelum permainan dilanjutkan, Ari melihat lantai pada jalur gerak basah. Apa tindakan yang sebaiknya dilakukan?
 
-A. ditutup dengan tas tanpa arahan
-B. langsung dipakai berlari agar cepat kering
-C. diabaikan karena jadwal lama
-D. dilaporkan agar guru menangani dan penggunaan area disesuaikan
+- **A.** Mengajak temannya menguji lantai dengan berlari di atasnya.
+- **B.** Membiarkan kelompok berikutnya mengetahuinya sendiri.
+- **C.** Menutupi bagian yang basah dengan barang yang menghalangi jalur.
+- **D.** Memberi tahu guru dan tidak menggunakan bagian jalur itu sampai dinyatakan aman.
 
-**Kunci: D.** Perubahan permukaan perlu diinformasikan. Anak tidak diminta menciptakan hambatan baru atau memaksakan kegiatan pada kondisi yang belum ditangani.
+**Kunci: D.** Lantai basah dapat menimbulkan risiko terpeleset. Pelaporan dan penyesuaian kegiatan oleh guru membantu mencegah peserta memasuki area yang belum siap.
 
-## 30. Mudah
+## 30. Mudah — ID 72190
 
-Perlengkapan pertolongan di sekolah digunakan ...
+Di sekolah terdapat kotak perlengkapan pertolongan pertama. Seorang murid melihat temannya mengeluh sakit dan belum didampingi guru. Bagaimana sebaiknya ia menggunakan informasi tentang kotak itu?
 
-A. dengan menebak bahan dari warna
-B. sebagai alasan memakai obat apa pun sendiri
-C. sesuai arahan orang dewasa yang menangani
-D. untuk dibawa pulang tanpa izin
+- **A.** Memilih sendiri obat dari kotak berdasarkan warnanya.
+- **B.** Menyuruh teman memakai semua bahan yang ada di dalam kotak.
+- **C.** Memberi tahu guru bahwa kotak tersedia, lalu mengikuti arahan orang dewasa.
+- **D.** Menunda memberi tahu guru sampai kotak dibuka oleh murid.
 
-**Kunci: C.** Adanya perlengkapan tidak sama dengan izin memilih obat atau bahan sendiri. Penanganan dibantu orang dewasa sesuai kebutuhan.
+**Kunci: C.** Mengetahui letak perlengkapan membantu meminta bantuan, tetapi bukan izin untuk memilih obat atau menangani cedera sendiri.
 
-## 31. Sedang
+## 31. Sedang — ID 36302
 
 Bekal sudah berisi nasi, telur, dan tumis sayur. Bagian kelompok yang belum disebut ialah buah. Tambahan yang paling sesuai untuk melengkapi contoh susunan itu ialah ....
 
-A. telur tambahan tanpa buah
-B. sendok baru tanpa menambah kelompok makanan
-C. nasi tambahan sebagai satu-satunya perubahan
-D. potongan pepaya yang disiapkan bersih
+- **A.** telur tambahan tanpa buah
+- **B.** sendok baru tanpa menambah kelompok makanan
+- **C.** nasi tambahan sebagai satu-satunya perubahan
+- **D.** potongan pepaya yang disiapkan bersih
 
 **Kunci: D.** Pepaya termasuk buah, melengkapi kelompok yang belum disebut. Menambah bahan yang sudah ada tidak otomatis menghadirkan kelompok yang masih kurang.
 
-## 32. Sedang
+## 32. Sedang — ID 36304
 
 Tahu dan ikan sama-sama dapat menjadi lauk, tetapi asal sumber proteinnya berbeda. Pasangan yang tepat ialah ....
 
-A. keduanya hanya berasal dari daun
-B. tahu nabati, ikan hewani
-C. tahu hewani, ikan nabati
-D. keduanya sama dengan air putih
+- **A.** keduanya hanya berasal dari daun
+- **B.** tahu nabati, ikan hewani
+- **C.** tahu hewani, ikan nabati
+- **D.** keduanya sama dengan air putih
 
 **Kunci: B.** Tahu berasal dari kedelai, ikan dari hewan. Keduanya dapat menyumbang protein melalui asal bahan yang berbeda.
 
-## 33. Sedang
+## 33. Sedang — ID 36306
 
 Anak menyebut bekalnya pasti seimbang karena wadahnya mempunyai empat warna. Kekurangan alasan itu ialah ....
 
-A. warna yang banyak selalu menentukan zat gizi lengkap
-B. warna wadah belum menunjukkan kelompok serta jumlah makanan di dalamnya
-C. semua makanan harus memakai wadah tanpa warna
-D. jumlah warna wadah sama dengan jumlah lauk
+- **A.** warna yang banyak selalu menentukan zat gizi lengkap
+- **B.** warna wadah belum menunjukkan kelompok serta jumlah makanan di dalamnya
+- **C.** semua makanan harus memakai wadah tanpa warna
+- **D.** jumlah warna wadah sama dengan jumlah lauk
 
 **Kunci: B.** Susunan isi yang perlu diperhatikan, bukan banyak warna pada benda pembungkus. Tampilan wadah tidak membuktikan keragaman pangan.
 
-## 34. Sedang
+## 34. Sedang — ID 36308
 
-Piring model dibagi dua bagian sama luas. Satu bagian untuk sayur dan buah, satu lagi makanan pokok serta lauk. Jika seluruh piring disebut satu, bagian gabungan sayur dan buah ialah ....
+Gambar piring model memiliki dua bagian sama luas. 
 
-A. setengah
-B. seluruh piring
-C. seperempat
-D. dua piring
+![Ilustrasi soal](gambar/revisi-pjok3-gizi-034-v1.png)
 
-**Kunci: A.** Dua bagian sama luas membuat masing-masing setengah. Model menjelaskan gabungan kelompok, bukan menyatakan sayur dan buah harus sama banyak satu sama lain.
+ Dalam panduan Isi Piringku, gabungan sayur dan buah menempati bagian ....
 
-## 35. Sedang
+- **A.** setengah piring
+- **B.** seperempat piring
+- **C.** seluruh piring
+- **D.** dua piring
 
-Makanan pokok tidak selalu nasi. Pilihan yang dapat digunakan sebagai contoh makanan pokok sumber karbohidrat ialah ....
+**Kunci: A.** Dua bagian sama luas menunjukkan masing-masing setengah piring. Ini pengenalan kelompok pangan pada model, bukan jumlah gram atau porsi wajib tiap anak.
 
-A. jagung atau singkong
-B. garam atau penghapus
-C. air atau sabun
-D. sendok atau piring
+## 35. Sedang — ID 36310
 
-**Kunci: A.** Jagung serta singkong merupakan contoh bahan pangan sumber karbohidrat yang dikenal sebagai makanan pokok di berbagai daerah.
+Lihat empat kartu bahan pangan. 
 
-## 36. Sedang
+![Ilustrasi soal](gambar/revisi-pjok3-gizi-035-v1.png)
+
+ Dua kartu mana yang menunjukkan pilihan makanan pokok sumber karbohidrat?
+
+- **A.** jagung dan singkong
+- **B.** singkong dan ikan
+- **C.** jagung dan telur
+- **D.** ikan dan telur
+
+**Kunci: A.** Jagung dan singkong merupakan contoh makanan pokok. Ikan dan telur termasuk contoh lauk sumber protein hewani.
+
+## 36. Sedang — ID 36312
 
 Kedua bungkus makanan belum melewati tanggal yang tercetak. Bungkus A utuh, B bocor. Mengapa pemeriksaan belum boleh berhenti pada tanggal saja?
 
-A. kondisi kemasan juga perlu diperhatikan
-B. kebocoran otomatis memperpanjang masa simpan
-C. warna huruf dapat memperbaiki bungkus yang bocor
-D. tanggal yang sama selalu menjamin keadaan isi sama
+- **A.** kondisi kemasan juga perlu diperhatikan
+- **B.** kebocoran otomatis memperpanjang masa simpan
+- **C.** warna huruf dapat memperbaiki bungkus yang bocor
+- **D.** tanggal yang sama selalu menjamin keadaan isi sama
 
 **Kunci: A.** Tanggal adalah satu unsur. Kemasan melindungi isi, sehingga keadaan fisik yang rusak tetap relevan sebelum memilih produk.
 
-## 37. Sedang
+## 37. Sedang — ID 36314
 
-Kantin menyediakan buah dalam wadah terlindung dan alat ambil bersih. Tindakan pembeli yang mendukung kebersihan ialah ....
+Buah di kantin disajikan dalam wadah terlindung dengan alat saji bersih. Apa yang dapat dilakukan pembeli?
 
-A. memilih dengan meremas semua potongan buah
-B. menganggap wadah terlindung membuat tangan tidak perlu bersih
-C. meletakkan alat ambil pada lantai
-D. mengikuti cara ambil yang disediakan tanpa menyentuh semua potongan
+- **A.** Memilih berdasarkan warna wadah saja.
+- **B.** Menganggap kebersihan tangan tidak diperlukan.
+- **C.** Membiarkan alat saji belum diperiksa setelah digunakan.
+- **D.** Menjaga kebersihan tangan dan mengikuti cara saji yang disediakan.
 
-**Kunci: D.** Perlindungan pangan serta kebersihan alat perlu dijaga selama pengambilan. Menyentuh semua potongan dapat memindahkan kotoran ke bagian orang lain.
+**Kunci: D.** Kebersihan pangan, alat dan tangan saling melengkapi. Penggunaan alat saji yang sesuai membantu menjaga penyajian.
 
-## 38. Sedang
+## 38. Sedang — ID 36316
 
 Label meminta produk disimpan di lemari pendingin. Anak hanya memeriksa tanggal lalu mengabaikan petunjuk simpan. Informasi yang belum dipakai ialah ....
 
-A. nama jalan menuju sekolah
-B. jumlah teman yang membeli
-C. warna seragam penjual
-D. kondisi penyimpanan yang diperlukan produk
+- **A.** nama jalan menuju sekolah
+- **B.** jumlah teman yang membeli
+- **C.** warna seragam penjual
+- **D.** kondisi penyimpanan yang diperlukan produk
 
 **Kunci: D.** Petunjuk penyimpanan berkaitan dengan pemeliharaan produk selama masa simpannya. Tanggal tidak berdiri sendiri terlepas dari kondisi yang diminta.
 
-## 39. Sedang
+## 39. Sedang — ID 36318
 
 Menu keluarga mengganti nasi dengan jagung yang diolah sesuai kebutuhan. Lauk, sayur, dan buah tetap tersedia. Apa yang dapat dinilai dari perubahan itu?
 
-A. semua kelompok hilang karena makanan pokok harus selalu nasi
-B. lauk tidak diperlukan lagi karena makanan pokok berubah
-C. kelompok makanan pokok tetap ada meskipun nama bahannya berubah
-D. kelompok buah bertambah karena jagung menggantikan nasi
+- **A.** semua kelompok hilang karena makanan pokok harus selalu nasi
+- **B.** lauk tidak diperlukan lagi karena makanan pokok berubah
+- **C.** kelompok makanan pokok tetap ada meskipun nama bahannya berubah
+- **D.** kelompok buah bertambah karena jagung menggantikan nasi
 
 **Kunci: C.** Nasi serta jagung dapat menjadi makanan pokok sumber karbohidrat. Mengganti nama bahan tidak menghilangkan kelompok itu, dan tetap tidak menghapus kebutuhan kelompok lain.
 
-## 40. Sedang
+## 40. Sedang — ID 36320
 
 Rani sudah mencuci tangan, tetapi sendok yang akan dipakai jatuh ke lantai. Tindakan yang menargetkan masalah baru ialah ....
 
-A. mengganti atau membersihkan sendok dengan cara yang sesuai sebelum dipakai
-B. mengubah menu tanpa memperhatikan sendok
-C. menganggap sendok bersih karena tangan Rani bersih
-D. mengelap sendok pada sepatu
+- **A.** mengganti atau membersihkan sendok dengan cara yang sesuai sebelum dipakai
+- **B.** mengubah menu tanpa memperhatikan sendok
+- **C.** menganggap sendok bersih karena tangan Rani bersih
+- **D.** mengelap sendok pada sepatu
 
 **Kunci: A.** Kebersihan tangan tidak otomatis membersihkan alat yang jatuh. Bagian yang terkotori perlu ditangani sesuai keadaan sebelum kembali menyentuh pangan.
 
-## 41. Sedang
+## 41. Sedang — ID 36322
 
 Satu poster mengajak memilih makanan beragam dan menjaga kebersihan. Jika menu beragam tetapi tangan kotor, pernyataan yang sesuai ialah ....
 
-A. semua tujuan pasti terpenuhi karena lauk beragam
-B. kebersihan tidak berhubungan dengan penanganan makanan
-C. menu harus dibuat satu jenis agar tangan menjadi bersih
-D. keragaman menu sudah ditinjau, kebersihan tangan masih perlu diperbaiki
+- **A.** semua tujuan pasti terpenuhi karena lauk beragam
+- **B.** kebersihan tidak berhubungan dengan penanganan makanan
+- **C.** menu harus dibuat satu jenis agar tangan menjadi bersih
+- **D.** keragaman menu sudah ditinjau, kebersihan tangan masih perlu diperbaiki
 
 **Kunci: D.** Gizi dan kebersihan merupakan dua hal yang saling mendukung. Memenuhi salah satu tidak otomatis memenuhi yang lain.
 
-## 42. Sedang
+## 42. Sedang — ID 36324
 
 Dua anak makan jenis bekal berbeda sesuai kebutuhan serta kebiasaan keluarganya. Untuk menilai susunannya, yang lebih berguna ialah ....
 
-A. kelompok pangan, jumlah yang sesuai, serta cara penyiapan
-B. siapa membawa wadah paling mahal
-C. siapa paling cepat menghabiskan
-D. keharusan nama semua makanan sama
+- **A.** kelompok pangan, jumlah yang sesuai, serta cara penyiapan
+- **B.** siapa membawa wadah paling mahal
+- **C.** siapa paling cepat menghabiskan
+- **D.** keharusan nama semua makanan sama
 
 **Kunci: A.** Kebutuhan dapat dipenuhi melalui pilihan beragam, bukan hanya satu nama menu. Susunan serta kebersihan diperhatikan tanpa menjadikan bekal perlombaan.
 
-## 43. Sedang
+## 43. Sedang — ID 36702
 
-Aturan latihan membolehkan lemparan dimulai setelah penerima siap dan ruang di antaranya kosong. Penerima sudah memberi tanda siap, tetapi ada teman melintas. Mengapa lemparan masih perlu ditunda?
+Dalam kartu permainan, gerak berikut hanya boleh dimulai jika ada tanda siap dan izin dari guru. Perhatikan catatan berikut. 
 
-A. teman yang melintas dianggap bagian sasaran karena penerima sudah siap
-B. tanda siap penerima selalu menghapus syarat ruang kosong
-C. ruang kosong hanya diperlukan setelah bola dilempar
-D. kesiapan penerima sudah terpenuhi, tetapi syarat ruang kosong belum
+![Ilustrasi soal](gambar/revisi-pjok3-sportif-031-v1.png)
 
-**Kunci: D.** Dua syarat perlu terpenuhi bersama sebelum mulai. Tanda siap belum membuat ruang yang masih dilintasi menjadi kosong. Pemain menunggu serta mengikuti pengaturan pendamping, bukan memaksa orang lain menghindari bola yang sudah dilempar.
+ Mana yang memenuhi syarat?
 
-## 44. Sedang
+- **A.** P
+- **B.** Q
+- **C.** P dan Q
+- **D.** R
 
-Aturan mengatakan sentuhan ringan pada tanda sasaran bernilai satu, sedangkan dorongan pada tubuh tidak dibolehkan. Nino berhasil menyentuh tanda tetapi juga mendorong lawan. Mengapa keberhasilan sasaran belum cukup untuk menyebut tindakannya sesuai aturan?
+**Kunci: D.** Kesiapan dan izin adalah dua ketentuan bersama. Hanya R mempunyai kedua bukti itu.
 
-A. cara mencapai sasaran juga harus mengikuti larangan kontak
-B. dorongan selalu menjadi cara sah jika dilakukan pemain cepat
-C. larangan tubuh hanya berlaku saat belum ada angka
-D. satu keberhasilan sasaran menghapus seluruh aturan lain
+## 44. Sedang — ID 36704
 
-**Kunci: A.** Hasil dan cara memperoleh hasil merupakan unsur berbeda. Pemain tetap harus menaati batas kontak; tindak lanjut ditentukan petugas menurut aturan latihan.
+Kartu permainan menetapkan dua syarat angka sah: tindakan sesuai dan pelaksana sudah mendapat giliran. Pada satu kejadian tindakan sesuai, tetapi giliran belum diberikan. Mengapa angka belum sah?
 
-## 45. Sedang
+- **A.** Hasil dan syarat giliran harus sama-sama terpenuhi.
+- **B.** Tindakan sesuai selalu menghapus syarat giliran.
+- **C.** Giliran hanya menentukan nama pemenang.
+- **D.** Semua angka otomatis sah setelah kartu ditulis.
+
+**Kunci: A.** Petugas menilai cara dan ketentuan waktu selain hasil. Memenuhi satu syarat belum cukup jika syarat lain tidak terpenuhi.
+
+## 45. Sedang — ID 36706
 
 Rani mendapat dua giliran dan Bimo belum mendapat giliran. Waktu masih cukup untuk satu giliran. Jika tujuan latihan semua mencoba sebelum ada pengulangan, keputusan berikut ialah ....
 
-A. memberi Rani lagi karena sudah terbiasa
-B. memberi Bimo giliran berikutnya
-C. mengundi hanya di antara anak yang sudah mencoba
-D. menghapus nama Bimo dari daftar agar hitungan sama
+- **A.** memberi Rani lagi karena sudah terbiasa
+- **B.** memberi Bimo giliran berikutnya
+- **C.** mengundi hanya di antara anak yang sudah mencoba
+- **D.** menghapus nama Bimo dari daftar agar hitungan sama
 
 **Kunci: B.** Tujuan yang dinyatakan mendahulukan peserta yang belum mencoba. Pengulangan sebelum semua mendapat kesempatan tidak memenuhi tujuan itu.
 
-## 46. Sedang
+## 46. Sedang — ID 36708
 
-Dalam latihan, garis baru dipasang lebih dekat karena ruang lama terhalang. Bagaimana memperkenalkan perubahan yang adil?
+Guru memperbarui kartu aturan permainan sebelum putaran berikut. Bagaimana perubahan diberlakukan dengan adil?
 
-A. jelaskan batas baru kepada semua peserta sebelum giliran berikutnya
-B. beri tahu hanya regu yang lebih dahulu bertanya
-C. umumkan batas sesudah melihat siapa yang mendapat angka
-D. biarkan sebagian memakai garis lama tanpa mencatat perbedaannya
+- **A.** Jelaskan perubahan kepada semua peserta sebelum putaran baru dan catat versinya.
+- **B.** Beritahu hanya tim yang bertanya dahulu.
+- **C.** Gunakan versi lama dan baru tanpa catatan.
+- **D.** Umumkan versi setelah tahu pemenang.
 
-**Kunci: A.** Semua peserta perlu mengetahui kondisi yang digunakan. Jika kondisi berubah, catatan hasil juga perlu menyebut perubahan agar tidak membandingkan percobaan seolah-olah sama.
+**Kunci: A.** Semua peserta perlu mengetahui aturan yang sama untuk putaran itu. Riwayat versi membantu menafsirkan hasil lama dan baru.
 
-## 47. Sedang
+## 47. Sedang — ID 36710
 
 Catatan P menyebut bola keluar pada giliran 2, Q menyebut keluar pada giliran 3. Keduanya memakai urutan hitung sendiri, belum menyamakan kejadian awal hitungan, serta belum mencatat waktu atau kode kegiatan. Mengapa perlu pemeriksaan tambahan?
 
-A. belum jelas apakah keduanya membicarakan kejadian yang sama
-B. catatan pertama selalu menghapus catatan yang dibuat sesudahnya
-C. dua tulisan berbeda pasti berarti salah satu sengaja berbohong
-D. angka yang lebih besar selalu merupakan catatan benar
+- **A.** belum jelas apakah keduanya membicarakan kejadian yang sama
+- **B.** catatan pertama selalu menghapus catatan yang dibuat sesudahnya
+- **C.** dua tulisan berbeda pasti berarti salah satu sengaja berbohong
+- **D.** angka yang lebih besar selalu merupakan catatan benar
 
 **Kunci: A.** Identitas kejadian membantu memasangkan dua sumber. Perbedaan angka belum menjelaskan apakah pengamat melihat kejadian sama, urutan berbeda, atau ada kekeliruan.
 
-## 48. Sedang
+## 48. Sedang — ID 36712
 
 Satu putaran menyediakan dua peran, pelambung dan penerima. Empat anak masing-masing harus mencoba kedua peran sekali. Tanpa peran tambahan dalam satu putaran, paling sedikit diperlukan ....
 
-A. dua putaran
-B. delapan putaran
-C. tiga putaran
-D. empat putaran
+- **A.** dua putaran
+- **B.** delapan putaran
+- **C.** tiga putaran
+- **D.** empat putaran
 
 **Kunci: D.** Ada empat anak dikali dua peran, total delapan kesempatan. Tiap putaran menyediakan dua, sehingga empat putaran cukup jika pembagiannya diatur agar setiap anak mendapat kedua peran.
 
-## 49. Sedang
+## 49. Sedang — ID 36714
 
 Pemain diminta berhenti pada tanda merah, lalu menunggu tanda hijau untuk mulai kembali. Sesudah merah, ia hanya berhenti sebentar dan mulai sebelum hijau. Bagian yang belum sesuai ialah ....
 
-A. menghentikan gerak sama sekali
-B. mengenali merah sebagai tanda berhenti
-C. mengetahui bahwa permainan mempunyai tanda
-D. menunggu izin mulai kembali
+- **A.** menghentikan gerak sama sekali
+- **B.** mengenali merah sebagai tanda berhenti
+- **C.** mengetahui bahwa permainan mempunyai tanda
+- **D.** menunggu izin mulai kembali
 
 **Kunci: D.** Berhenti sudah dilakukan, tetapi aturan juga memuat tahap menunggu. Menyelesaikan tahap pertama belum berarti tahap berikutnya boleh dilewati.
 
-## 50. Sedang
+## 50. Sedang — ID 36716
 
-Guru menyediakan bola lebih lunak untuk latihan menangkap pemula. Apa yang dapat disimpulkan tanpa menganggap semua aturan hilang?
+Pada permainan pemula, guru memakai bola lunak. Kesimpulan yang tepat ialah ....
 
-A. bola lunak membolehkan melempar dari jarak sangat dekat ke wajah
-B. alat disesuaikan dengan kegiatan; batas ruang serta arahan tetap perlu diikuti
-C. pengawasan tidak diperlukan lagi karena bahan alat berubah
-D. semua peserta otomatis mendapat jumlah tangkapan sama
+- **A.** semua hasil pasti memperoleh skor sama
+- **B.** alat disesuaikan dengan kebutuhan, tetapi aturan keselamatan tetap berlaku
+- **C.** pengawasan tidak lagi diperlukan
+- **D.** alat lunak menggantikan seluruh aturan giliran
 
-**Kunci: B.** Modifikasi alat mendukung kesiapan peserta. Ia tidak menjamin semua hasil sama atau menggantikan pengelolaan ruang dan cara penggunaan.
+**Kunci: B.** Modifikasi alat mendukung kegiatan sesuai kemampuan. Guru tetap mengatur pemakaian, ruang dan giliran.
 
-## 51. Sedang
+## 51. Sedang — ID 36718
 
-Dua tim sama-sama mendapat tiga kesempatan menembak, tetapi tim A dari garis dekat dan B dari garis jauh. Untuk membandingkan hasil pada kondisi yang sama, hal yang masih perlu disamakan ialah ....
+Dua rekaman permainan mempunyai jumlah kesempatan sama. Rekaman P memakai aturan angka lama, Q aturan baru. Untuk membandingkan hasil berdasarkan aturan yang sama, apa yang perlu diketahui?
 
-A. jumlah pendukung yang bersorak
-B. warna nama tim pada papan
-C. jarak percobaan serta kondisi relevan lain
-D. urutan huruf nama kapten
+- **A.** Warna tulisan pada papan skor.
+- **B.** Jumlah penonton saja.
+- **C.** Versi aturan yang digunakan dan cara skor dicatat.
+- **D.** Urutan nama peserta pada daftar.
 
-**Kunci: C.** Jumlah kesempatan sudah sama, tetapi jarak belum. Perbandingan pada kondisi setara memerlukan perhatian pada faktor yang memengaruhi tugas, bukan hanya jumlah giliran.
+**Kunci: C.** Jumlah kesempatan saja belum menyamakan ukuran keberhasilan. Versi aturan dapat mengubah arti skor sehingga perlu diketahui.
 
-## 52. Sedang
+## 52. Sedang — ID 36720
 
 Rafi melihat seorang teman tersandung tali. Laporan “Tali melintang di jalur, lalu ia tersandung” berbeda dari “Ia sengaja menjatuhkan diri”. Perbedaan utamanya ialah ....
 
-A. laporan kedua selalu lebih lengkap karena lebih singkat
-B. semua kejadian jatuh pasti dilakukan sengaja
-C. kedua laporan memberi bukti niat yang sama kuat
-D. laporan pertama menyebut pengamatan, kedua menambah dugaan niat
+- **A.** laporan kedua selalu lebih lengkap karena lebih singkat
+- **B.** semua kejadian jatuh pasti dilakukan sengaja
+- **C.** kedua laporan memberi bukti niat yang sama kuat
+- **D.** laporan pertama menyebut pengamatan, kedua menambah dugaan niat
 
 **Kunci: D.** Melihat kejadian belum berarti mengetahui niat. Guru membutuhkan keterangan nyata tentang tempat serta urutan kejadian untuk memeriksa penyebab.
 
-## 53. Sedang
+## 53. Sedang — ID 36722
 
-Lina meminta jeda karena lelah, sementara timnya hampir selesai. Respons kelompok yang sesuai ialah ....
+Lina meminta jeda karena lelah ketika regunya hampir selesai. Bagaimana tanggapan kelompok?
 
-A. menyampaikan kebutuhan itu kepada guru dan mengatur kelanjutan sesuai arahan
-B. memaksanya menyelesaikan agar hasil tidak berubah
-C. menghapus haknya ikut kegiatan lain selamanya
-D. menilai ia tidak jujur hanya dari skor tim
+- **A.** Dengarkan permintaannya dan sampaikan kepada guru untuk penyesuaian.
+- **B.** Putuskan ia tidak boleh ikut lagi berdasarkan skor.
+- **C.** Anggap jeda hanya boleh untuk regu yang kalah.
+- **D.** Catat bahwa semua pemain pasti memiliki kebutuhan sama.
 
-**Kunci: A.** Kebutuhan tubuh tetap diperhatikan meski permainan hampir selesai. Keputusan kelanjutan dikelola bersama pendamping, bukan melalui tekanan teman.
+**Kunci: A.** Istirahat dan kebutuhan tubuh tetap penting. Kelanjutan kegiatan dikelola bersama guru tanpa memaksa anak.
 
-## 54. Sedang
+## 54. Sedang — ID 36724
 
 Dalam permainan ini, bola yang jatuh di luar garis tidak mendapat angka. Bola regu P jatuh di luar tetapi papan menambah satu. Petugas sudah memeriksa letaknya. Perbaikan yang sesuai ialah ....
 
-A. membiarkan angka keliru karena sudah tertulis
-B. menambah satu angka pada lawan tanpa aturan yang menyebutnya
-C. mengulang seluruh kegiatan tanpa meninjau catatan yang tersedia
-D. mengurangi satu angka keliru pada P dan mencatat alasannya
+- **A.** membiarkan angka keliru karena sudah tertulis
+- **B.** menambah satu angka pada lawan tanpa aturan yang menyebutnya
+- **C.** mengulang seluruh kegiatan tanpa meninjau catatan yang tersedia
+- **D.** mengurangi satu angka keliru pada P dan mencatat alasannya
 
 **Kunci: D.** Angka tambahan berasal dari kejadian yang tidak memenuhi aturan. Pembetulan menghapus tambahan itu, bukan memberi angka baru kepada pihak lain tanpa dasar.
 
-## 55. Sedang
+## 55. Sedang — ID 72192
 
-Murid sudah melakukan pemanasan tetapi kemudian merasa perih pada kaki. Tanggapan yang sesuai ialah ...
+Seorang murid telah memakai sepatu sesuai arahan saat mulai bermain. Tali sepatu kemudian longgar ketika kegiatan berlangsung. Mengapa ia perlu memperhatikan kondisi baru itu?
 
-A. mengobati dengan bahan teman tanpa arahan
-B. melaporkan keluhan; pemanasan tidak menghapus perlunya bantuan
-C. memaksa selesai karena persiapan sudah dilakukan
-D. menganggap keluhan pasti tidak nyata
+- **A.** Pemeriksaan awal menjamin tali sepatu tidak mungkin longgar.
+- **B.** Perlengkapan yang semula siap dapat berubah selama kegiatan.
+- **C.** Tali yang longgar hanya memengaruhi warna sepatu.
+- **D.** Kondisi baru tidak perlu diperhatikan karena kegiatan telah dimulai.
 
-**Kunci: B.** Persiapan bukan jaminan semua keluhan tidak terjadi. Informasi keadaan baru tetap perlu diterima pendamping.
+**Kunci: B.** Pemeriksaan sebelum bermain tidak menjamin keadaan selalu sama. Murid perlu berhenti dengan aman dan segera memberi tahu guru jika perlu bantuan.
 
-## 56. Sedang
+## 56. Sedang — ID 72194
 
-Guru meminta laporan kejadian yang jelas. Keterangan yang paling membantu ialah ...
+Lina melihat temannya terpeleset dekat garis lapangan setelah menginjak bagian yang basah. Ia belum mengetahui penyebab rasa sakit temannya. Kalimat laporan yang paling berguna bagi guru adalah ...
 
-A. kesimpulan semua peserta pasti cedera
-B. bagian yang terasa sakit, kegiatan saat terjadi, dan keadaan yang terlihat tanpa menebak diagnosis
-C. ejekan terhadap anak yang jatuh
-D. nama penyakit yang ditebak dari satu tanda
+- **A.** “Saya yakin semua murid akan cedera di lapangan ini.”
+- **B.** “Teman saya terpeleset di dekat garis, bagian lantainya terlihat basah, dan ia mengeluh sakit.”
+- **C.** “Saya sudah tahu jenis cederanya meskipun belum diperiksa.”
+- **D.** “Tidak perlu datang karena ia pasti segera sembuh.”
 
-**Kunci: B.** Fakta tentang keluhan dan kejadian membantu orang dewasa menangani. Murid tidak perlu menetapkan diagnosis dari satu tanda.
+**Kunci: B.** Laporan menyebut lokasi, kejadian, keadaan yang diamati, dan keluhan tanpa menebak diagnosis atau menjanjikan pemulihan.
 
-## 57. Sedang
+## 57. Sedang — ID 72196
 
-Sepatu sudah sesuai, tetapi area latihan belum diperiksa. Apa yang masih perlu dipastikan?
+Guru memeriksa tiga hal sebelum permainan: batas ruang, kondisi alat, serta petunjuk peserta. Alat sudah diperiksa dan semua peserta memahami petunjuk, tetapi batas ruang belum jelas. Apa yang masih diperlukan?
 
-A. ukuran papan nilai
-B. kondisi area
-C. siapa yang paling cepat
-D. warna sepatu baru
+- **A.** Mengganti alat yang telah dinyatakan layak tanpa alasan.
+- **B.** Menentukan dan memeriksa batas ruang bersama guru.
+- **C.** Menganggap semua syarat terpenuhi karena alat sudah siap.
+- **D.** Menghapus petunjuk agar jumlah pemeriksaan berkurang.
 
-**Kunci: B.** Sarana pribadi dan lingkungan merupakan dua komponen berbeda. Terpenuhinya sepatu tidak otomatis memastikan area.
+**Kunci: B.** Kesiapan ruang, alat, dan pemahaman adalah kebutuhan berbeda. Dua terpenuhi belum berarti ketiga terpenuhi.
 
-## 58. Sedang
+## 58. Sedang — ID 72198
 
-Satu murid ingin menceritakan keluhan tubuh secara pribadi kepada guru. Teman yang membantu dapat ...
+Bimo ingin menyampaikan keluhan tubuh kepada guru secara pribadi. Temannya mengetahui bahwa Bimo membutuhkan bantuan, tetapi tidak mengetahui rincian keluhan. Bagaimana mendukung Bimo?
 
-A. menebak lalu memberi nama penyakit
-B. melarangnya meminta bantuan
-C. memberi kesempatan berbicara tanpa menyebarkan rincian ke semua orang
-D. mengumumkan semua rincian agar ramai
+- **A.** Mengumumkan dugaan tentang keluhannya di depan semua kelas.
+- **B.** Menyuruh Bimo menunggu sampai tidak ada guru yang bisa membantu.
+- **C.** Membantu Bimo mendapatkan kesempatan berbicara dengan guru tanpa menyebarkan dugaan atau rincian pribadi.
+- **D.** Meminta Bimo menjelaskan semua rincian kepada teman sebelum menemui guru.
 
-**Kunci: C.** Bantuan perlu menghargai kebutuhan serta privasi. Menyebarkan rincian atau menebak penyakit tidak diperlukan untuk memberi akses kepada guru.
+**Kunci: C.** Mendukung akses kepada orang dewasa dapat dilakukan sambil menghormati privasi. Informasi yang dibutuhkan untuk bantuan disampaikan kepada orang yang tepat.
 
-## 59. Sedang
+## 59. Sedang — ID 72200
 
-Catatan sesudah kegiatan menyebut alat dikembalikan, tetapi satu alat retak belum dilaporkan. Mengapa merapikan saja belum lengkap?
+Satu bola busa rusak ketika permainan selesai. Semua alat akan dikembalikan ke penyimpanan. Mengapa bola rusak perlu dicatat dan disampaikan kepada guru sebelum dicampur dengan alat siap pakai?
 
-A. alat retak harus disembunyikan agar rapi
-B. informasi kerusakan masih perlu disampaikan sebelum alat dipakai lagi
-C. semua alat otomatis utuh jika masuk wadah
-D. pelaporan membuat semua kegiatan tidak boleh dilanjutkan selamanya
+- **A.** Agar jumlah alat pada daftar otomatis bertambah.
+- **B.** Agar pengguna berikutnya tidak salah menganggap bola itu sudah layak dipakai.
+- **C.** Agar kerusakan bisa disembunyikan dengan menyimpannya.
+- **D.** Agar semua bola lain otomatis dianggap rusak.
 
-**Kunci: B.** Kerapian dan kondisi alat adalah dua hal. Laporan kerusakan membantu penggunaan berikutnya tidak bertumpu pada tampilan wadah yang rapi saja.
+**Kunci: B.** Kondisi satu alat harus dibedakan dari alat layak. Laporan membantu guru memutuskan perawatan atau pemisahan sebelum pemakaian berikutnya.
 
-## 60. Sedang
+## 60. Sedang — ID 72202
 
-Anak beristirahat tetapi rasa tidak nyaman belum hilang. Informasi yang perlu diberitahukan kepada guru ialah ...
+Rani sudah mengatakan kepada guru bahwa ia merasa tidak nyaman. Beberapa saat kemudian rasa tidak nyaman masih ada. Apa informasi yang tepat disampaikan sekarang?
 
-A. bahwa ia harus memakai obat teman
-B. semua pasti baik karena waktu jeda lewat
-C. bahwa keluhan tidak boleh disebut lagi
-D. keluhan masih terasa meskipun sudah jeda
+- **A.** Keluhan pasti sudah hilang karena waktu telah berlalu.
+- **B.** Rani tidak boleh melaporkan keadaan yang sama lagi.
+- **C.** Ia pasti mengalami jenis cedera tertentu tanpa pemeriksaan.
+- **D.** Keluhan masih terasa; guru perlu mengetahui perkembangannya.
 
-**Kunci: D.** Jeda tidak membuktikan keadaan telah membaik. Pendamping memerlukan informasi terbaru untuk menentukan bantuan yang tepat.
+**Kunci: D.** Keadaan terakhir perlu dilaporkan secara jujur. Berlalunya waktu tidak membuktikan keluhan sudah hilang dan laporan tidak menetapkan diagnosis.
 
-## 61. Sulit
+## 61. Sulit — ID 36362
 
-Pada kegiatan model menu, bekal sudah memuat makanan pokok serta sayur. Anak mencari tambahan lauk dan buah dengan anggaran paling banyak Rp 5.000. Pilihan A tempe serta pisang Rp 4.000; B telur serta air Rp 3.000; C nasi serta jeruk Rp 3.000; D tempe serta pisang Rp 7.000. Pilihan yang memenuhi kelompok yang kurang dan anggaran ialah ....
+Pada permainan memilih kartu bekal, sudah ada makanan pokok serta sayur. Tersedia 5.000 token untuk dua kartu tambahan agar lauk dan buah terwakili. Pasangan mana memenuhi kedua syarat?
 
-A. C
-B. B
-C. D
-D. A
+- **A.** telur dan air, 3.000 token
+- **B.** nasi dan jeruk, 3.000 token
+- **C.** tempe dan pisang, 7.000 token
+- **D.** tempe dan pisang, 4.000 token
 
-**Kunci: D.** Tempe menyumbang kelompok lauk dan pisang buah, sehingga A melengkapi dua kelompok dengan biaya di bawah batas. B belum memberi buah, C belum memberi lauk, D lengkap kelompok tetapi melebihi anggaran. Harga murah atau kelompok lengkap saja belum memenuhi semua tujuan.
+**Kunci: D.** Tempe mewakili lauk dan pisang buah. Biaya 4.000 tidak melebihi 5.000. Telur dan air belum memberi buah; nasi dan jeruk belum memberi lauk; pasangan 7.000 melampaui anggaran permainan.
 
-## 62. Sulit
+## 62. Sulit — ID 36364
 
 Sebuah model piring menggunakan 12 petak sama luas. Separuh untuk makanan pokok serta lauk, separuh lain sayur serta buah. Pada setiap separuh itu, kelompok pertama mendapat dua kali petak kelompok kedua. Urutan banyak petak makanan pokok, lauk, sayur, buah ialah ....
 
-A. 4, 2, 4, 2
-B. 5, 1, 5, 1
-C. 3, 3, 3, 3
-D. 4, 2, 3, 3
+- **A.** 4, 2, 4, 2
+- **B.** 5, 1, 5, 1
+- **C.** 3, 3, 3, 3
+- **D.** 4, 2, 3, 3
 
 **Kunci: A.** Setiap separuh berisi enam petak. Membagi enam dengan hubungan dua bagian berbanding satu memberi empat serta dua. Karena aturan sama pada kedua separuh, urutannya 4, 2, 4, 2. Seluruhnya 12 dan setiap gabungan enam; model petak bukan jumlah gram atau porsi wajib setiap anak.
 
-## 63. Sulit
+## 63. Sulit — ID 36366
 
 Enam kartu pangan terdiri atas empat nasi dan dua tempe. Target susunan permainan adalah dua kartu makanan pokok, satu lauk, satu sayur, dua buah. Satu perubahan mengganti satu kartu dengan satu kartu lain. Perubahan paling sedikit yang memenuhi target ialah ....
 
-A. tiga: ganti tiga nasi menjadi satu sayur dan dua buah
-B. dua: ganti dua nasi menjadi satu sayur dan satu buah
-C. empat: ganti semua nasi menjadi buah dan sayur tanpa mempertahankan makanan pokok
-D. tiga: ganti dua nasi dan satu tempe menjadi satu sayur serta dua buah
+- **A.** tiga: ganti tiga nasi menjadi satu sayur dan dua buah
+- **B.** dua: ganti dua nasi menjadi satu sayur dan satu buah
+- **C.** empat: ganti semua nasi menjadi buah dan sayur tanpa mempertahankan makanan pokok
+- **D.** tiga: ganti dua nasi dan satu tempe menjadi satu sayur serta dua buah
 
 **Kunci: D.** Susunan belum mempunyai satu sayur dan dua buah, sehingga sedikitnya tiga kartu baru dibutuhkan. Dua nasi serta satu tempe dapat diganti agar tersisa dua nasi dan satu tempe, tepat target. Mengganti hanya nasi tiga kali menyisakan satu makanan pokok dan dua lauk, tidak sesuai. Ini susunan kartu pembelajaran, bukan penentuan porsi makan.
 
-## 64. Sulit
+## 64. Sulit — ID 36368
 
-Dalam model perpindahan kotoran, tanda merah selalu berpindah saat benda bertanda menyentuh benda lain. Pencucian yang benar menghapus tanda pada benda yang dicuci. Tangan mula-mula bertanda. Urutan A tangan dicuci-lalu menyentuh pegangan bertanda-lalu memegang sendok bersih. Urutan B menyentuh pegangan bertanda-tangan dicuci-memegang sendok bersih. Apa keadaan akhir sendok?
+Kartu kebersihan meminta tiga label berbeda: H (tangan), A (alat), L (label produk), dengan L harus terakhir. Catatan P H-A-L, Q H-H-L, R A-L-H. Satu penyuntingan mengganti satu label atau menukar dua label berdampingan. Koreksi paling sedikit untuk Q dan R ialah ....
 
-A. kedua sendok bertanda karena pencucian tidak termasuk tindakan pada model
-B. kedua sendok tidak bertanda karena tangan pernah dicuci
-C. sendok A bertanda, sendok B tidak bertanda menurut aturan model
-D. sendok A tidak bertanda, sendok B bertanda
+- **A.** satu penyuntingan: ganti H kedua Q menjadi A saja
+- **B.** dua penyuntingan: Q ganti L menjadi A, R tidak diubah
+- **C.** dua penyuntingan: Q ganti H kedua menjadi A, R tukar L dan H
+- **D.** tiga penyuntingan: semua catatan harus disusun H-A-L
 
-**Kunci: C.** Pada A tangan kembali mendapat tanda dari pegangan sesudah dicuci, lalu memindahkannya ke sendok. Pada B sentuhan bertanda terjadi sebelum pencucian, dan tidak ada sumber tanda baru setelahnya. Model menelusuri urutan sentuhan, bukan mengukur jumlah kuman nyata.
+**Kunci: C.** Q kekurangan A sehingga satu penggantian diperlukan. R memiliki semua label tetapi L bukan terakhir, maka tukar L dan H yang berdampingan. P sudah sesuai. Setiap catatan yang salah memerlukan sekurang-kurangnya satu penyuntingan, dan dua cukup.
 
-## 65. Sulit
+## 65. Sulit — ID 36370
 
-Model antrean mempunyai dua tempat persiapan tangan, masing-masing melayani satu anak selama satu putaran. Ada enam anak. Sesudah persiapan, tiap anak mengambil satu perlengkapan makan di satu meja yang hanya melayani satu anak per putaran berikutnya. Dua tempat dan meja boleh bekerja bersamaan untuk anak berbeda. Semua mulai belum siap. Paling cepat semua selesai pada akhir putaran ....
+Enam kartu materi kebersihan harus melewati tahap koreksi isi, lalu pemberian label pada putaran berikutnya. Dua kartu dapat dikoreksi tiap putaran, tetapi pemberi label hanya menangani satu kartu per putaran. Petugas berbeda boleh bekerja bersamaan pada kartu berbeda. Semua mulai belum dikoreksi. Pada akhir putaran berapa paling cepat keenam kartu siap?
 
-A. 7
-B. 9
-C. 8
-D. 6
+- **A.** 7
+- **B.** 6
+- **C.** 8
+- **D.** 9
 
-**Kunci: A.** Dua anak pertama selesai persiapan pada akhir 1, sehingga meja baru mulai melayani pada putaran 2. Enam anak membutuhkan enam putaran meja, paling awal 2 sampai 7. Ini dapat dicapai dengan persiapan berpasangan pada 1, 2, 3 lalu meja melayani satu demi satu 2–7. Satuan putaran adalah model antrean, bukan durasi cuci tangan yang dianjurkan.
+**Kunci: A.** Dua kartu pertama selesai koreksi pada akhir 1. Enam label memerlukan putaran 2 hingga 7 jika tidak ada jeda. Koreksi bisa selesai pada akhir 3, sehingga jadwal itu dapat tercapai.
 
-## 66. Sulit
+## 66. Sulit — ID 36372
 
-Tiga label contoh dibaca bersama pendamping. A dibuka Senin 08.00, batas sesudah dibuka 24 jam, batas umum Selasa 18.00. B dibuka Senin 12.00, batas sesudah dibuka 18 jam, batas umum Selasa 10.00. C dibuka Senin 10.00, batas sesudah dibuka 24 jam, batas umum Selasa 07.00. Penyimpanan ketiganya telah sesuai petunjuk. Urutan batas penggunaan dari paling awal ialah ....
+Dalam permainan membaca label, hitung batas pertama dari waktu awal ditambah lama pada kartu, lalu pilih yang lebih awal antara batas pertama dan batas kedua. 
 
-A. C–B–A, memakai batas umum saja untuk semua produk
-B. B–C–A, masing-masing Selasa 06.00, 07.00, 08.00
-C. A–C–B, mengikuti urutan jam membuka Senin
-D. B–A–C, memakai batas sesudah dibuka saja untuk semua produk
+![Ilustrasi soal](gambar/revisi-pjok3-gizi-066-v1.png)
 
-**Kunci: B.** B mencapai batas sesudah dibuka pada Selasa 06.00, lebih awal dari batas umumnya 10.00. C mencapai 24 jam pada Selasa 10.00, tetapi batas umumnya sudah 07.00. A mencapai 24 jam pada Selasa 08.00, lebih awal dari 18.00. Jadi batas yang lebih awal pada tiap produk berurutan B 06.00, C 07.00, A 08.00. Angka merupakan label dalam cerita, bukan masa simpan semua pangan.
+ Urutan kartu berdasarkan batas terpilih dari paling awal hingga paling akhir ialah ....
 
-## 67. Sulit
+- **A.** C, B, A
+- **B.** B, C, A
+- **C.** A, C, B
+- **D.** B, A, C
 
-Tiga kotak sudah diperiksa orang dewasa. A berlabel perlu pendingin dan memakai dua petak ruang; B perlu pendingin satu petak; C boleh di rak kering bersih satu petak. Pendingin muat tiga petak. Rencana awal menaruh A serta C di pendingin dan B di rak. Perbaikan yang mempertahankan semua kotak serta mengikuti label ialah ....
+**Kunci: B.** A: Senin 08.00 + 24 jam = Selasa 08.00, lebih awal dari Selasa 18.00. B: Senin 12.00 + 18 jam = Selasa 06.00, lebih awal dari 10.00. C: Senin 10.00 + 24 jam = Selasa 10.00, tetapi batas kedua Selasa 07.00 lebih awal. Urutannya B, C, A. Angka hanya pada kartu rekaan, bukan batas aman pangan nyata.
 
-A. biarkan rencana awal karena isi tiga petak sudah muat
-B. pindahkan A ke rak dan biarkan B di rak agar pendingin longgar
-C. pindahkan C ke rak tetapi B tetap di rak karena hanya kotak A yang harus diperhatikan
-D. pindahkan C ke rak dan B ke pendingin, sehingga A+B memakai tiga petak
+## 67. Sulit — ID 36374
 
-**Kunci: D.** Rencana awal memenuhi kapasitas tetapi belum memenuhi kebutuhan B. C dapat dipindah ke rak sesuai labelnya, membuka satu petak untuk B. A dua ditambah B satu tepat tiga. Memeriksa luas ruang saja belum menjaga kondisi simpan yang dibutuhkan tiap kotak.
+Rak pameran memiliki tiga petak untuk kartu yang berlabel pendingin. Kartu A memerlukan dua petak di rak itu, B satu. Kartu C berlabel rak kering dan memakai satu petak di rak kering. Saat ini A dan C berada di rak pendingin, B di rak kering. Koreksi minimum yang sesuai label dan kapasitas ialah ....
 
-## 68. Sulit
+- **A.** biarkan, karena tiga petak sudah penuh
+- **B.** pindahkan A ke rak kering, B tetap di sana
+- **C.** pindahkan C ke rak kering tanpa memperbaiki letak B
+- **D.** tukar C dengan B; rak pendingin berisi A+B tiga petak
+
+**Kunci: D.** A+B perlu tepat tiga petak pada rak yang berlabel pendingin. Menukar B dan C menempatkan ketiganya sesuai label. Ini penataan kartu pameran, bukan petunjuk penyimpanan pangan nyata.
+
+## 68. Sulit — ID 36376
 
 Dua belas catatan pemeriksaan pangan memuat tujuh kemasan sudah diperiksa dan sembilan label sudah dibaca. Enam catatan mempunyai kedua pemeriksaan itu. Berapa catatan yang belum mempunyai satu pun dari keduanya, dan apakah lolos dua pemeriksaan ini sudah menggantikan seluruh pemeriksaan lain?
 
-A. empat belum mempunyai satu pun; tanggal serta petunjuk simpan tidak perlu lagi
-B. tidak ada yang belum karena 7+9 lebih dari 12
-C. dua belum mempunyai satu pun; pemeriksaan lain yang relevan tetap diperlukan
-D. enam belum mempunyai satu pun; seluruh angka harus dikurangi dua kali
+- **A.** empat belum mempunyai satu pun; tanggal serta petunjuk simpan tidak perlu lagi
+- **B.** tidak ada yang belum karena 7+9 lebih dari 12
+- **C.** dua belum mempunyai satu pun; pemeriksaan lain yang relevan tetap diperlukan
+- **D.** enam belum mempunyai satu pun; seluruh angka harus dikurangi dua kali
 
 **Kunci: C.** Catatan dengan sedikitnya satu pemeriksaan 7+9−6=10, sehingga dua dari 12 tidak memiliki satu pun dari dua pemeriksaan itu. Dua pemeriksaan yang dicatat tidak otomatis mencakup izin, masa simpan, atau keadaan lain yang masih relevan. Jumlah catatan lengkap pada satu pasangan unsur berbeda dari jaminan seluruh kondisi pangan.
 
-## 69. Sulit
+## 69. Sulit — ID 36378
 
-Empat kartu menu diberi kode. P nasi-tempe-wortel; Q jagung-ikan-pepaya; R singkong-tahu-bayam; S nasi-telur-pisang. Guru menanyakan menu yang sudah mempunyai sayur tetapi belum buah. Dua pilihan yang sesuai serta alasan Q tidak termasuk ialah ....
+Perhatikan empat kartu menu. 
 
-A. P, R, S; pisang pada S selalu menggantikan sayur
-B. P dan R; Q mempunyai buah tetapi belum menyebut sayur
-C. P dan S; Q mempunyai sayur dan buah sekaligus
-D. Q dan S; pepaya serta pisang termasuk sayur pada kartu ini
+![Ilustrasi soal](gambar/revisi-pjok3-gizi-069-v1.png)
 
-**Kunci: B.** Wortel pada P dan bayam pada R merupakan sayur; keduanya belum memuat buah. Q memuat pepaya sebagai buah dan tidak menyebut sayur. S memuat pisang, bukan sayur. Memilih perlu menjaga dua syarat sekaligus serta kelompok bahan yang benar.
+ Dua kartu mana yang sudah memuat sayur tetapi belum menyebut buah, dan mengapa Q tidak termasuk?
 
-## 70. Sulit
+- **A.** P dan S; Q mempunyai sayur serta buah.
+- **B.** P dan R; Q mempunyai buah tetapi belum sayur.
+- **C.** Q dan S; pepaya serta pisang termasuk sayur.
+- **D.** P, R dan S; pisang pada S menggantikan sayur.
 
-Tiga anak mendapat satu lauk berbeda dari pilihan tahu, ikan, telur. Sesuai kesepakatan keluarga, Nia hanya memilih lauk nabati; Tio tidak memilih ikan; Rani dapat memilih ketiganya. Semua pilihan dalam daftar sudah disiapkan dengan cara yang sesuai. Penugasan yang memenuhi ialah ....
+**Kunci: B.** P memuat wortel dan R bayam, keduanya belum menyebut buah. Q mempunyai pepaya dan S pisang, keduanya buah, bukan sayur.
 
-A. Nia telur, Tio tahu, Rani ikan
-B. Nia tahu, Tio ikan, Rani telur
-C. Nia tahu, Tio tahu, Rani telur
-D. Nia tahu, Tio telur, Rani ikan
+## 70. Sulit — ID 36380
 
-**Kunci: D.** Nia harus tahu karena itu satu-satunya lauk nabati pada daftar. Tio tidak boleh ikan dan tahu sudah dipakai, sehingga telur. Ikan tersisa untuk Rani. Ketentuan satu jenis berbeda bagi tiap anak serta pilihan keluarga dipakai bersama, bukan menyamaratakan seluruh bekal.
+Tiga anak membuat satu kartu lauk berbeda dari tahu, ikan, telur. Nia memegang kartu lauk nabati. Tio hanya memiliki pilihan tahu atau telur. Rani mempunyai semua pilihan. Susunan satu kartu setiap anak yang memenuhi ialah ....
 
-## 71. Sulit
+- **A.** Nia telur, Tio tahu, Rani ikan
+- **B.** Nia tahu, Tio ikan, Rani telur
+- **C.** Nia tahu, Tio tahu, Rani telur
+- **D.** Nia tahu, Tio telur, Rani ikan
+
+**Kunci: D.** Tahu adalah satu-satunya pilihan nabati dalam daftar. Karena kartu tahu sudah dipakai Nia, Tio memilih telur, dan Rani ikan. Susunan kartu tidak memaksa seorang anak mengonsumsi makanan tertentu.
+
+## 71. Sulit — ID 36382
 
 Empat kartu tugas ialah A memeriksa alat, B mencuci tangan, C mengambil pangan siap santap, D menutup wadah. A dan B harus selesai sebelum C, sedangkan D harus sesudah C; A dan B boleh dalam urutan mana pun. Kartu tersalin D–C–B–A. Hanya pertukaran kartu berdampingan diperbolehkan. Perbaikan paling sedikit memerlukan ....
 
-A. empat pertukaran, dengan hasil B–A–C–D
-B. tiga pertukaran karena cukup memindahkan D melewati tiga kartu
-C. lima pertukaran, dengan hasil B–A–C–D
-D. enam pertukaran karena hasil wajib A–B–C–D
+- **A.** empat pertukaran, dengan hasil B–A–C–D
+- **B.** tiga pertukaran karena cukup memindahkan D melewati tiga kartu
+- **C.** lima pertukaran, dengan hasil B–A–C–D
+- **D.** enam pertukaran karena hasil wajib A–B–C–D
 
 **Kunci: C.** D harus melewati C, B, serta A agar menjadi terakhir: tiga pertukaran. C juga harus melewati B serta A agar sesudah keduanya: dua pertukaran lagi. A dan B tidak wajib saling bertukar, sehingga lima cukup dan perlu. Salah satu jejaknya D-C-B-A, D-B-C-A, B-D-C-A, B-D-A-C, B-A-D-C, B-A-C-D.
 
-## 72. Sulit
+## 72. Sulit — ID 36384
 
-Kelas menguji cara mengurangi tanda kotor pada tangan tiruan. P: memakai sabun, dibilas, lalu dilap dengan kain bersih; Q: tanpa sabun, dibilas, lalu dilap dengan kain bertanda. Tangan P akhirnya mempunyai lebih sedikit tanda. Untuk memeriksa pengaruh sabun, perbandingan ulang mana lebih tepat, dan mengapa hasil lama belum cukup?
+Tiga lembar poster kebersihan dinilai pada dua aspek: pesan cuci tangan dan kejelasan gambar. P memenuhi keduanya, Q pesan belum lengkap tetapi gambar jelas, R pesan lengkap tetapi gambar kurang jelas. Guru ingin membandingkan P dengan satu poster yang sama pada aspek gambar agar hanya perbedaan pesan yang ditinjau. Pasangan mana dan apa batas simpulannya?
 
-A. pertahankan kain berbeda, tetapi samakan warna meja; hasil lama sudah memisahkan pengaruh sabun
-B. gunakan sabun pada kedua cara dan pertahankan kain berbeda; hasilnya khusus menguji sabun
-C. ubah sabun serta lama pembilasan sekaligus, gunakan kain bersih pada keduanya; hanya satu hal berubah
-D. mulai dengan tanda sama, gunakan kain bersih yang sama jenisnya dan pembilasan sama pada kedua cara; hasil lama juga dipengaruhi perbedaan kain
+- **A.** P-R; gambar berbeda sehingga hanya pesan yang berbeda.
+- **B.** Q-R; dua aspek berubah sehingga keduanya dapat dipisahkan langsung.
+- **C.** P-Q; hasilnya membuktikan semua gambar pasti jelas.
+- **D.** P-Q; perbandingan itu belum menjelaskan pengaruh kejelasan gambar.
 
-**Kunci: D.** Pada percobaan awal, sabun dan keadaan kain berbeda sekaligus. Kain bertanda dapat menambah tanda, sehingga selisih akhir belum dapat dikaitkan hanya dengan sabun. Percobaan ulang menyamakan keadaan awal, pembilasan, serta pengering, lalu hanya membedakan penggunaan sabun. Ini model perpindahan tanda, bukan percobaan memakai kuman nyata.
+**Kunci: D.** P dan Q sama-sama memiliki gambar jelas; pesan mereka berbeda. P-R berbeda pada gambar, Q-R berbeda pada kedua aspek. Penilaian satu pasangan tidak menjamin seluruh poster serupa.
 
-## 73. Sulit
+## 73. Sulit — ID 36386
 
 Jurnal empat hari mempunyai catatan sayur pada tiga hari dan buah pada dua hari. Tepat satu hari memuat keduanya. Berapa hari memuat salah satu saja, dan apakah ada hari yang tidak memuat satu pun dari dua kelompok itu?
 
-A. tiga hari salah satu saja, satu hari tanpa keduanya
-B. lima hari salah satu saja, tidak ada hari tanpa keduanya
-C. tiga hari salah satu saja, tidak ada hari tanpa keduanya
-D. satu hari salah satu saja, dua hari tanpa keduanya
+- **A.** tiga hari salah satu saja, satu hari tanpa keduanya
+- **B.** lima hari salah satu saja, tidak ada hari tanpa keduanya
+- **C.** tiga hari salah satu saja, tidak ada hari tanpa keduanya
+- **D.** satu hari salah satu saja, dua hari tanpa keduanya
 
 **Kunci: C.** Hanya sayur 3−1=2 hari dan hanya buah 2−1=1 hari, total tiga. Gabungan 3+2−1=4 mencakup seluruh empat hari, jadi tidak ada yang tanpa sayur maupun buah pada catatan. Catatan kelompok ini belum menyebut seluruh menu atau jumlah yang dimakan.
 
-## 74. Sulit
+## 74. Sulit — ID 36388
 
 Label contoh A memuat gula 3 gram tiap sajian dengan tiga sajian per bungkus. B memuat 4 gram tiap sajian dengan dua sajian per bungkus. Anak hanya membandingkan banyak gula jika seluruh satu bungkus diperhitungkan. Laporan yang tepat ialah ....
 
-A. A 6 gram, B 12 gram; A lebih sedikit enam
-B. A 9 gram, B 8 gram; B lebih sedikit satu pada ukuran satu bungkus
-C. A 3 gram, B 4 gram; A lebih sedikit satu per bungkus
-D. A 9 gram, B 8 gram; A lebih sedikit satu
+- **A.** A 6 gram, B 12 gram; A lebih sedikit enam
+- **B.** A 9 gram, B 8 gram; B lebih sedikit satu pada ukuran satu bungkus
+- **C.** A 3 gram, B 4 gram; A lebih sedikit satu per bungkus
+- **D.** A 9 gram, B 8 gram; A lebih sedikit satu
 
 **Kunci: B.** Jumlah pada A 3×3=9, pada B 4×2=8. Angka per sajian belum sama dengan per bungkus ketika banyak sajian berbeda. Laporan ini membandingkan satu informasi label, bukan menyebut suatu produk pasti paling sesuai untuk semua kebutuhan.
 
-## 75. Sulit
+## 75. Sulit — ID 36390
 
 Kegiatan model menyediakan air minum aman untuk empat wadah kelompok, masing-masing 600 mL. Pilihan sumber ialah botol 1.000 mL dan 600 mL; air boleh dibagi dengan alat bersih oleh pendamping. Tersedia paling banyak satu botol 1.000 mL dan banyak botol 600 mL. Agar cukup dengan botol paling sedikit, berapa botol yang dibuka?
 
-A. tiga: tiga 600
-B. dua: dua 1.000 meski hanya satu tersedia
-C. empat: satu 1.000 dan tiga 600, atau empat 600
-D. tiga: satu 1.000 dan dua 600
+- **A.** tiga: tiga 600
+- **B.** dua: dua 1.000 meski hanya satu tersedia
+- **C.** empat: satu 1.000 dan tiga 600, atau empat 600
+- **D.** tiga: satu 1.000 dan dua 600
 
 **Kunci: C.** Kebutuhan model 4×600=2.400 mL. Tiga botol dengan paling banyak satu 1.000 hanya dapat 1.000+600+600=2.200, masih kurang. Empat cukup, misalnya empat 600 tepat 2.400 atau 1.000+3×600=2.800. Ketentuan stok membuat pilihan dua 1.000 tidak tersedia; jumlah ini kebutuhan wadah kelompok pada cerita, bukan anjuran minum satu anak.
 
-## 76. Sulit
+## 76. Sulit — ID 36392
 
 Tiga bekal model sudah mempunyai makanan pokok. P mempunyai lauk dan sayur, Q lauk dan buah, R sayur dan buah. Tersedia satu telur, satu pisang, satu wortel; tiap bekal menerima tepat satu tambahan agar memuat empat kelompok. Tambahan telanjur dibagikan: P wortel, Q telur, R pisang. Satu pertukaran menukar tambahan dua bekal. Perbaikan paling sedikit ialah ....
 
-A. satu pertukaran: tukar tambahan P dengan R saja
-B. dua pertukaran: tukar tambahan P dengan R, lalu Q dengan R
-C. satu pertukaran: tukar tambahan Q dengan R saja
-D. tiga pertukaran wajib karena ketiga tambahan salah tempat
+- **A.** satu pertukaran: tukar tambahan P dengan R saja
+- **B.** dua pertukaran: tukar tambahan P dengan R, lalu Q dengan R
+- **C.** satu pertukaran: tukar tambahan Q dengan R saja
+- **D.** tiga pertukaran wajib karena ketiga tambahan salah tempat
 
 **Kunci: B.** P perlu pisang, Q wortel, R telur. Menukar P dan R memberi P pisang, Q telur, R wortel; lalu menukar Q dan R memberi hasil tepat. Satu pertukaran hanya melibatkan dua bekal sehingga satu bekal yang tidak disentuh tetap mempunyai tambahan salah. Jadi dua cukup dan paling sedikit.
 
-## 77. Sulit
+## 77. Sulit — ID 36762
 
 Lima anak A, B, C, D, E masing-masing harus mendapat dua giliran. Satu putaran menampung paling banyak dua anak. Seorang anak tidak boleh ikut pada dua putaran berturut-turut. Pasangan boleh berulang. Rencana dengan putaran paling sedikit yang memenuhi semua ketentuan ialah ....
 
-A. enam putaran adalah minimum karena lima anak tidak dapat dibagi rata dalam dua tempat
-B. empat putaran: AB, CD, AE, BC
-C. lima putaran: AB, CD, AE, BC, DE
-D. lima putaran: AB, AC, DE, BC, DE
+- **A.** enam putaran adalah minimum karena lima anak tidak dapat dibagi rata dalam dua tempat
+- **B.** empat putaran: AB, CD, AE, BC
+- **C.** lima putaran: AB, CD, AE, BC, DE
+- **D.** lima putaran: AB, AC, DE, BC, DE
 
 **Kunci: C.** Dibutuhkan sepuluh kesempatan dan tersedia dua per putaran, sehingga sedikitnya lima putaran. Rencana AB, CD, AE, BC, DE memberi setiap anak dua giliran tanpa putaran berurutan. Rencana lima putaran lain pada pilihan membuat A ikut berturut-turut pada awal. Empat putaran hanya menyediakan delapan kesempatan.
 
-## 78. Sulit
+## 78. Sulit — ID 36764
 
-Tiga tim P, Q, R masing-masing bertanding melawan kedua tim lain sekali. Menang mendapat tiga angka, seri satu, kalah nol. Tabel akhir yang telah diperiksa menunjukkan P empat angka, Q tiga, R satu. Hasil tiga pertandingan yang sesuai ialah ....
+Tiga regu P, Q, R bertemu setiap regu lain satu kali. Menang mendapat tiga angka, seri satu, kalah nol. Tabel akhir terverifikasi tampak pada gambar. 
 
-A. P menang atas Q, P seri dengan R, Q menang atas R
-B. P menang atas Q, P menang atas R, Q seri dengan R
-C. P seri dengan Q, P menang atas R, Q menang atas R
-D. P kalah dari Q, P seri dengan R, Q seri dengan R
+![Ilustrasi soal](gambar/revisi-pjok3-sportif-062-v1.png)
 
-**Kunci: A.** P empat dari dua laga harus terdiri atas satu menang dan satu seri. Q tiga dari dua laga harus satu menang dan satu kalah. R satu harus satu seri dan satu kalah. Maka lawan seri P adalah R; P menang atas Q dan Q menang atas R. Setiap hasil menyumbang angka pada dua tim yang sama, sehingga tabel dibaca bersama.
+ Hasil tiga pertandingan yang memenuhi tabel ialah ....
 
-## 79. Sulit
+- **A.** P menang atas Q, P seri dengan R, Q menang atas R
+- **B.** P menang atas Q dan R, Q seri dengan R
+- **C.** P seri dengan Q, P menang atas R, Q menang atas R
+- **D.** P kalah dari Q, P seri dengan R, Q seri dengan R
 
-Dua kelompok memakai satu jalur secara bergantian. A siap sejak putaran 1 dan perlu dua putaran berurutan. B baru siap pada putaran 2 dan perlu tiga putaran berurutan. Setelah satu kelompok selesai, ada satu putaran kosong untuk pemeriksaan pendamping sebelum kelompok lain masuk. Jika tidak ada kegiatan tumpang tindih, rencana yang paling cepat selesai ialah ....
+**Kunci: A.** P mendapat empat, artinya satu menang dan satu seri. Q tiga berarti satu menang dan satu kalah. R satu berarti satu seri dan satu kalah. P seri dengan R, P menang atas Q, lalu Q menang atas R.
 
-A. B pada 2–4, pemeriksaan 5, A pada 6–7; selesai 7
-B. A pada 1–2, B pada 3–5; selesai 5
-C. B pada 1–3, pemeriksaan 4, A pada 5–6; selesai 6
-D. A pada 1–2, pemeriksaan 3, B pada 4–6; selesai 6
+## 79. Sulit — ID 36766
 
-**Kunci: D.** A dapat mulai 1 dan selesai 2, pemeriksaan memakai 3, lalu B sudah siap untuk 4–6. Lima putaran belum cukup untuk dua pekerjaan dan pemeriksaan, yang totalnya enam. Jika B didahulukan, harus menunggu kesiapan pada 2 sehingga berakhir 7. B mulai 1 melanggar waktu siapnya.
+Dua klip pembelajaran sportivitas A dan B ditayangkan pada satu layar. A tersedia mulai putaran 1 dengan panjang dua putaran, B mulai putaran 2 dengan panjang tiga putaran. Satu putaran pemeriksaan diperlukan di antara klip. Jadwal paling awal selesai ialah ....
 
-## 80. Sulit
+- **A.** B pada 2–4, pemeriksaan 5, A pada 6–7
+- **B.** A pada 1–2, B pada 3–5 tanpa pemeriksaan
+- **C.** B pada 1–3, pemeriksaan 4, A pada 5–6
+- **D.** A pada 1–2, pemeriksaan 3, B pada 4–6
+
+**Kunci: D.** A bisa mulai segera sehingga enam putaran mencakup 2 + 1 + 3. Mendahulukan B menunggu satu putaran dan selesai tujuh; pilihan lain menghilangkan syarat waktu atau pemeriksaan.
+
+## 80. Sulit — ID 36768
 
 Dari lima percobaan P, tiga sudah dipastikan berhasil dan dua catatannya belum terbaca. Q sudah dipastikan berhasil empat dari lima percobaan. Aturan memberi satu angka setiap keberhasilan. Apa yang dapat dikatakan tanpa menebak dua catatan P?
 
-A. P pasti seri karena kedua tim mempunyai jumlah percobaan sama
-B. P pasti menang karena dua catatan belum terbaca harus berhasil
-C. P masih mungkin kalah, seri, atau menang; jumlah akhirnya dapat tiga, empat, atau lima
-D. P pasti kalah karena hanya tiga keberhasilan yang telah terbaca
+- **A.** P pasti seri karena kedua tim mempunyai jumlah percobaan sama
+- **B.** P pasti menang karena dua catatan belum terbaca harus berhasil
+- **C.** P masih mungkin kalah, seri, atau menang; jumlah akhirnya dapat tiga, empat, atau lima
+- **D.** P pasti kalah karena hanya tiga keberhasilan yang telah terbaca
 
 **Kunci: C.** Dua catatan P dapat memuat nol, satu, atau dua keberhasilan, sehingga totalnya 3, 4, atau 5. Dibanding Q empat, ketiga keadaan menghasilkan kalah, seri, atau menang. Kesamaan kesempatan bukan kepastian kesamaan hasil, dan belum terbaca berbeda dari gagal.
 
-## 81. Sulit
+## 81. Sulit — ID 36770
 
 Empat putaran mempunyai dua peran: pengirim dan penerima. Catatan berurutan ialah A→B, A→C, D→B, C→D. Setiap anak harus sekali menjadi pengirim dan sekali penerima. Satu perbaikan hanya menukar dua peran pada satu putaran tanpa mengganti pesertanya. Perbaikan paling sedikit yang memenuhi tujuan ialah ....
 
-A. tidak perlu, karena setiap anak sudah muncul dua kali
-B. satu, balik putaran kedua menjadi C→A
-C. dua, balik putaran ketiga dan keempat
-D. satu, balik putaran pertama menjadi B→A
+- **A.** tidak perlu, karena setiap anak sudah muncul dua kali
+- **B.** satu, balik putaran kedua menjadi C→A
+- **C.** dua, balik putaran ketiga dan keempat
+- **D.** satu, balik putaran pertama menjadi B→A
 
 **Kunci: D.** A dua kali pengirim dan belum penerima; B dua kali penerima dan belum pengirim. C serta D sudah mengalami kedua peran. Membalik A→B menjadi B→A memperbaiki dua kekurangan sekaligus tanpa mengganggu C atau D. Muncul dua kali belum memastikan mendapat dua jenis peran.
 
-## 82. Sulit
+## 82. Sulit — ID 36772
 
 A telah mendapat dua giliran yang masing-masing empat menit; B empat giliran yang masing-masing dua menit. Mereka ingin jumlah giliran DAN jumlah menit akhirnya sama. Semua giliran tambahan yang tersedia berdurasi dua menit, dan catatan lama tidak dihapus. Apakah tujuan itu dapat dicapai hanya dengan menambah giliran tersebut?
 
-A. ya; tambahkan dua giliran kepada masing-masing, maka semua jumlah pasti sama
-B. ya; tambahkan dua giliran kepada A saja karena jumlah gilirannya lalu sama
-C. tidak; untuk menjaga menit sama, tambahan giliran harus sama banyak, sehingga selisih dua giliran lama tetap ada
-D. ya; tambahkan dua giliran kepada B saja karena waktunya semula lebih sedikit
+- **A.** ya; tambahkan dua giliran kepada masing-masing, maka semua jumlah pasti sama
+- **B.** ya; tambahkan dua giliran kepada A saja karena jumlah gilirannya lalu sama
+- **C.** tidak; untuk menjaga menit sama, tambahan giliran harus sama banyak, sehingga selisih dua giliran lama tetap ada
+- **D.** ya; tambahkan dua giliran kepada B saja karena waktunya semula lebih sedikit
 
 **Kunci: C.** Waktu awal keduanya delapan menit. Tambahan dua menit per giliran membuat waktu tetap sama hanya jika jumlah tambahan mereka sama. Namun tambahan yang sama mempertahankan selisih jumlah giliran awal, dua berbanding empat. Menambah dua pada A menyamakan giliran tetapi membuat waktunya 12 berbanding 8. Format atau tujuan perlu dibahas kembali, bukan menghapus riwayat.
 
-## 83. Sulit
+## 83. Sulit — ID 36774
 
-Dalam model permainan, keberhasilan bernilai dua ketika permainan aktif dan kaki berada di dalam garis; keadaan lain bernilai nol. Peluit pada detik 5 menghentikan permainan sampai tanda mulai detik 8. Catatan: detik 3 berhasil dan kaki di dalam; detik 6 berhasil di dalam; detik 9 berhasil tetapi kaki di luar; detik 10 berhasil di dalam. Skor awal empat. Skor akhir yang sesuai ialah ....
+Aturan kartu permainan memberi dua angka hanya jika status aktif dan kotak kejadian bertanda sah. Permainan mula-mula aktif, berhenti sejak detik 5, lalu aktif kembali pada detik 8. 
 
-A. delapan; hanya kejadian detik 3 dan 10 yang menambah angka
-B. dua belas; semua empat keberhasilan menambah angka
-C. enam; semua keberhasilan setelah peluit dibatalkan meskipun sudah ada tanda mulai
-D. sepuluh; semua kejadian dengan kaki di dalam dihitung meskipun permainan sedang berhenti
+![Ilustrasi soal](gambar/revisi-pjok3-sportif-067-v1.png)
 
-**Kunci: A.** Detik 3 aktif dan di dalam, sah. Detik 6 masih berhenti sehingga tidak sah. Detik 9 sudah aktif lagi tetapi kaki di luar, juga tidak sah. Detik 10 memenuhi kedua syarat. Dua kejadian sah menambah empat pada skor awal empat, menjadi delapan. Tanda mulai memulihkan status aktif, bukan menghapus batas kaki.
+ Jika skor awal empat, berapa skor akhir?
 
-## 84. Sulit
+- **A.** delapan; kejadian pada detik 3 dan 10 yang dihitung
+- **B.** dua belas; empat kejadian dihitung
+- **C.** enam; hanya kejadian sebelum berhenti dihitung
+- **D.** sepuluh; semua kejadian bertanda sah dihitung
 
-Peta operan model memiliki jalur dua arah A–B, A–C, dan B–D saja. Bola mulai di A. Setiap anak harus sedikitnya sekali menerima bola, dan akhirnya bola kembali ke A. Satu lintasan satu jalur dihitung satu operan. Jumlah operan paling sedikit ialah ....
+**Kunci: A.** Detik 3 dan 10 aktif serta bertanda sah. Detik 6 tidak aktif, dan detik 9 tidak bertanda sah. Dua kejadian menambah 2 + 2 = 4 pada skor awal 4 sehingga total 8.
 
-A. empat, melalui A–C–A–B–A
-B. delapan, melalui A–B–A–C–A–B–D–B–A
-C. sepuluh, melalui A–C–A–B–A–C–A–B–D–B–A
-D. enam, misalnya A–C–A–B–D–B–A
+## 84. Sulit — ID 36776
 
-**Kunci: D.** C hanya terhubung ke A, sehingga mengunjungi lalu meninggalkannya memakai dua operan pada A–C. D juga memerlukan dua pada B–D. Untuk mencapai B dan akhirnya kembali ke A diperlukan dua pada A–B. Jadi paling sedikit enam, dan jejak pada kunci mencapainya. Jejak empat belum mengunjungi D, sedangkan jejak delapan serta sepuluh legal tetapi lebih panjang daripada yang diperlukan.
+Empat kartu contoh tugas sportif diberi kode A, B, C dan D. Satu lembar dapat memuat dua kartu dengan kombinasi hanya A-B, A-C, B-D. Guru ingin setiap kartu muncul tepat dua kali. Setiap lembar berisi satu kombinasi. Paling sedikit berapa lembar dan kombinasi apa?
 
-## 85. Sulit
+- **A.** tiga lembar: A-B, A-C, B-D
+- **B.** empat lembar: dua A-B, satu A-C, satu B-D
+- **C.** enam lembar: dua dari setiap kombinasi
+- **D.** empat lembar: dua A-C dan dua B-D
 
-Pendamping akan menangani tiga masalah sebelum lapangan dipakai: jalur masuk terhalang, daerah lempar terhalang, dan bagian lantai basah. Tindakan P mengatasi dua penghalang, perlu tiga putaran; Q mengatasi lantai basah, dua putaran; R mengatasi jalur masuk serta lantai basah, empat putaran; S mengatasi daerah lempar, satu putaran. Hanya satu tindakan dikerjakan pada satu waktu. Rencana lengkap dengan waktu paling sedikit ialah ....
+**Kunci: D.** Dua kemunculan masing-masing empat kartu membutuhkan delapan tempat, sehingga paling sedikit empat lembar. C hanya berpasangan A, D hanya B. Dua A-C dan dua B-D memberi setiap kartu tepat dua kali.
 
-A. R saja, empat putaran
-B. Q+S saja, tiga putaran
-C. P saja, tiga putaran
-D. P+Q atau R+S, masing-masing lima putaran
+## 85. Sulit — ID 36778
 
-**Kunci: D.** P+Q mencakup kedua penghalang dan lantai basah dalam 3+2=5. R+S juga mencakup ketiga masalah dalam 4+1=5. Tidak ada tindakan tunggal yang menyelesaikan semuanya; gabungan yang lebih singkat pada pilihan masih menyisakan satu masalah. Penanganan serta pemeriksaan akhir dilakukan pendamping, bukan anak menguji bahaya sendiri.
+Empat paket kartu keselamatan memuat materi: P alat dan ruang, biaya 3 token; Q aba-aba, 2; R alat dan aba-aba, 4; S ruang, 1. Guru perlu mencakup tiga materi dengan token paling sedikit. Pilihan mana memenuhi?
 
-## 86. Sulit
+- **A.** R saja, 4 token
+- **B.** Q+S saja, 3 token
+- **C.** P saja, 3 token
+- **D.** P+Q atau R+S, masing-masing 5 token
+
+**Kunci: D.** P+Q dan R+S masing-masing memuat alat, ruang, dan aba-aba dengan biaya lima. Paket tunggal belum mencakup semuanya; Q+S tidak memuat alat.
+
+## 86. Sulit — ID 36780
 
 Keberhasilan permainan bernilai dua, tetapi lemparan setelah tanda berhenti tidak bernilai. Tiga catatan menyebut nomor kejadian: P mencatat 1, 3, 4; Q mencatat 3, 4, 5; R mencatat 5. Pemeriksaan memastikan semua nomor itu keberhasilan, tetapi kejadian 4 dan 5 berlangsung setelah berhenti. Berapa kejadian berbeda yang sah dan tambahan angkanya?
 
-A. dua kejadian, empat angka
-B. lima kejadian, sepuluh angka
-C. tujuh kejadian, empat belas angka
-D. empat kejadian, delapan angka
+- **A.** dua kejadian, empat angka
+- **B.** lima kejadian, sepuluh angka
+- **C.** tujuh kejadian, empat belas angka
+- **D.** empat kejadian, delapan angka
 
 **Kunci: A.** Gabungan catatan mempunyai empat nomor berbeda, 1, 3, 4, 5. Nomor berulang bukan kejadian baru. Setelah 4 dan 5 disingkirkan menurut waktu berhenti, tinggal 1 serta 3, dua kejadian sah. Dua angka masing-masing memberi tambahan empat.
 
-## 87. Sulit
+## 87. Sulit — ID 36782
 
-Empat laporan tentang urutan masuk adalah “A sebelum B”, “B sebelum C”, “C sebelum A”, dan “B sebelum D sebelum C”. Waktu kamera memastikan A masuk pertama. Petugas mengetahui tepat satu dari empat laporan urutan keliru. Urutan yang sesuai serta laporan yang perlu diperbaiki ialah ....
+Empat laporan menyatakan urutan tampil empat kartu: A sebelum B; B sebelum C; C sebelum A; B sebelum D sebelum C. Bukti menunjukkan A tampil pertama, dan tepat satu laporan keliru. Urutan yang sesuai serta laporan yang salah ialah ....
 
-A. A–D–B–C; laporan B sebelum C
-B. A–B–D–C; laporan C sebelum A
-C. C–A–B–D; laporan B sebelum D sebelum C
-D. A–C–B–D; laporan A sebelum B
+- **A.** A-D-B-C; laporan B sebelum C
+- **B.** A-B-D-C; laporan C sebelum A
+- **C.** C-A-B-D; laporan B sebelum D sebelum C
+- **D.** A-C-B-D; laporan A sebelum B
 
-**Kunci: B.** Karena A pertama, C sebelum A tidak mungkin benar. Itulah satu laporan keliru, sehingga ketiga laporan lain harus dijaga. B sesudah A, D sesudah B dan sebelum C, memberi A-B-D-C. Pemeriksaan menandai isi laporan yang tidak cocok, tanpa menyimpulkan penulisnya sengaja berbohong.
+**Kunci: B.** A pertama membuat C sebelum A pasti keliru. Tiga laporan lain harus benar, sehingga B sesudah A, D sesudah B, C sesudah D. Urutannya A-B-D-C.
 
-## 88. Sulit
+## 88. Sulit — ID 36784
 
 Dua latihan memakai jarak, alat, dan peserta yang sama. Latihan pertama mencatat empat keberhasilan dari enam kesempatan. Latihan kedua enam dari sembilan. Teman menyebut hasil kedua menunjukkan bagian keberhasilan lebih besar hanya karena 6 lebih dari 4. Penilaian mana tepat?
 
-A. latihan pertama pasti lebih baik karena kesempatannya lebih sedikit
-B. bagian kedua lebih kecil karena sembilan selalu membuat hasil lebih buruk
-C. jumlah berhasil naik dua, tetapi bagiannya sama; jika enam kesempatan pertama diperluas dengan bagian sama ke sembilan, hasilnya enam
-D. jumlah dan bagiannya sama-sama naik karena angka berhasil lebih besar
+- **A.** latihan pertama pasti lebih baik karena kesempatannya lebih sedikit
+- **B.** bagian kedua lebih kecil karena sembilan selalu membuat hasil lebih buruk
+- **C.** jumlah berhasil naik dua, tetapi bagiannya sama; jika enam kesempatan pertama diperluas dengan bagian sama ke sembilan, hasilnya enam
+- **D.** jumlah dan bagiannya sama-sama naik karena angka berhasil lebih besar
 
 **Kunci: C.** Empat dari enam sama dengan dua dari tiga. Enam dari sembilan juga dua dari tiga. Perbandingan kedua jumlah dapat disederhanakan menjadi dua berhasil per tiga kesempatan. Jumlah keberhasilan berbeda karena jumlah kesempatan berbeda; perbandingan ini tidak membuktikan setiap tiga percobaan berurutan harus berisi dua berhasil.
 
-## 89. Sulit
+## 89. Sulit — ID 36786
 
 Empat anak ingin setiap pasangan anak pernah berlatih bersama tepat sekali. Dalam satu putaran, tiap anak hanya ikut satu pasangan sehingga ada dua pasangan. Putaran pertama AB dan CD, kedua AC dan BD. Pasangan pada putaran ketiga agar tujuan lengkap tanpa pengulangan ialah ....
 
-A. AB dan CD
-B. AD dan BD
-C. AD dan BC; tiga putaran cukup untuk seluruh enam pasangan
-D. AC dan BD
+- **A.** AB dan CD
+- **B.** AD dan BD
+- **C.** AD dan BC; tiga putaran cukup untuk seluruh enam pasangan
+- **D.** AC dan BD
 
 **Kunci: C.** Enam pasangan berbeda dari empat anak adalah AB, AC, AD, BC, BD, CD. Empat sudah muncul dalam dua putaran awal. Yang tersisa AD dan BC tidak berbagi anggota, sehingga dapat bersama pada putaran ketiga. Memilih dua pasangan yang berbagi satu anak melanggar batas satu pasangan per putaran.
 
-## 90. Sulit
+## 90. Sulit — ID 36788
 
-Empat pengamat mempunyai daerah pantauan tetap: A melihat daerah 1 dan 2, B melihat 2 dan 3, C melihat 3 dan 4, D melihat 4 dan 1. Guru ingin setiap daerah dipantau sedikitnya dua pengamat. Jika daerah pantauan tidak diubah, jumlah pengamat paling sedikit ialah ....
+Empat penyunting memeriksa kartu aturan dengan topik berbeda. Perhatikan daftar pemeriksaan mereka. 
 
-A. dua; A dan C sudah melihat seluruh daerah
-B. empat; menghapus satu membuat setidaknya satu daerah hanya punya satu pengamat
-C. satu; pengamat yang paling dulu mencatat dapat mewakili pengamat lain
-D. tiga; jumlah daerah yang terwakili tidak berubah meski satu pengamat dihapus
+![Ilustrasi soal](gambar/revisi-pjok3-sportif-074-v1.png)
 
-**Kunci: B.** Setiap daerah tepat mempunyai dua calon pengamat pada daftar: 1 oleh A/D, 2 A/B, 3 B/C, 4 C/D. Agar dua pengamat tetap ada pada setiap daerah, keempat orang diperlukan. A serta C memang mencakup semua daerah, tetapi hanya satu orang per daerah. Dua pengamat membantu pemeriksaan sumber, bukan menjamin semua laporan otomatis benar.
+ Setiap topik harus dibaca oleh sedikitnya dua penyunting. Jika pembagian topik tetap, berapa penyunting minimum?
 
-## 91. Sulit
+- **A.** dua; A dan C sudah mencakup semua topik
+- **B.** empat; masing-masing topik hanya memiliki dua calon pemeriksa
+- **C.** tiga; semua topik pasti terbaca dua kali
+- **D.** satu; satu pemeriksa dapat mewakili semua
+
+**Kunci: B.** Topik 1 hanya A/D, topik 2 A/B, topik 3 B/C, topik 4 C/D. Agar masing-masing mempunyai dua pemeriksa, tidak satu pun dapat dihapus.
+
+## 91. Sulit — ID 36790
 
 Empat anak A, B, C, D masing-masing harus mempunyai tiga giliran berbeda. Daftar berisi A1, A2, A3, B1, B2, B3, C1, C1, D1, D1, C2, D2. Angka setelah huruf adalah identitas giliran, sehingga pengulangan C1 atau D1 bukan giliran baru. Tambahan paling sedikit yang memenuhi tujuan ialah ....
 
-A. dua giliran baru, satu untuk C dan satu untuk D
-B. empat giliran baru, satu untuk setiap anak
-C. satu giliran untuk C, karena D tercatat tiga kali
-D. tidak perlu, karena daftar sudah berisi dua belas baris
+- **A.** dua giliran baru, satu untuk C dan satu untuk D
+- **B.** empat giliran baru, satu untuk setiap anak
+- **C.** satu giliran untuk C, karena D tercatat tiga kali
+- **D.** tidak perlu, karena daftar sudah berisi dua belas baris
 
 **Kunci: A.** A dan B masing-masing mempunyai tiga identitas berbeda. C baru C1/C2 dan D baru D1/D2, masing-masing dua. Dua baris ulangan tidak menambah kesempatan nyata. Karena itu perlu C3 serta D3, dua giliran baru, agar semua benar-benar tiga.
 
-## 92. Sulit
+## 92. Sulit — ID 36792
 
 Dalam permainan contoh, menang bernilai tiga, seri satu, kalah nol. Sebuah tim menjalani empat pertandingan dan memperoleh tujuh angka. Catatan urutan hilang, tetapi jumlah pertandingan serta angka sudah benar. Apa yang dapat dipastikan?
 
-A. tiga menang dan satu kalah; tujuh angka
-B. dua menang dan dua seri; tujuh angka
-C. dua menang, satu seri, satu kalah; urutannya belum diketahui
-D. satu menang, empat seri, tidak kalah
+- **A.** tiga menang dan satu kalah; tujuh angka
+- **B.** dua menang dan dua seri; tujuh angka
+- **C.** dua menang, satu seri, satu kalah; urutannya belum diketahui
+- **D.** satu menang, empat seri, tidak kalah
 
 **Kunci: C.** Dua menang memberi enam, masih perlu satu seri, dan satu pertandingan tersisa kalah: empat laga, tujuh angka. Satu menang memerlukan empat seri untuk mencapai tujuh, melebihi empat laga. Tiga menang sudah sembilan. Hasil jumlah tidak memulihkan urutan pertandingan yang hilang.
 
-## 93. Sulit
+## 93. Sulit — ID 72204
 
-Rencana aman memerlukan area siap, alat layak, dan pendamping. P memenuhi area/alat tetapi tanpa pendamping; Q alat/pendamping tetapi area belum diperiksa; R area/pendamping tetapi alat rusak. Tanpa perubahan, penilaian yang tepat ialah ...
+Dalam simulasi kartu keselamatan, empat bagian pos diberi kode A (matras), B (batas ruang), C (alat), D (tempat tunggu). Pemeriksaan P meliputi A dan B; Q B dan C; R C dan D; S A dan D. Petugas hanya sempat melakukan dua jenis pemeriksaan; S tidak tersedia hari itu. Agar keempat bagian tercakup, pasangan mana yang dapat dipilih?
 
-A. belum ada pilihan yang memenuhi ketiganya
-B. P lengkap karena dua syarat sudah ada
-C. Q lengkap karena pendamping hadir
-D. R lengkap karena area siap
+- **A.** P dan R.
+- **B.** P dan Q.
+- **C.** Q dan R.
+- **D.** Q dan S.
 
-**Kunci: A.** Masing-masing gagal satu kebutuhan berbeda. Menggabungkan kelebihan dalam daftar tidak mengubah kondisi tiap pilihan secara nyata.
+**Kunci: A.** P mencakup A/B dan R C/D, sehingga seluruh bagian diperiksa. P/Q melewatkan D, Q/R melewatkan A, dan S tidak tersedia. Cakupan pemeriksaan tidak otomatis berarti hasil pemeriksaan menyatakan semuanya layak.
 
-## 94. Sulit
+## 94. Sulit — ID 72206
 
-Guru menghitung enam alat. Empat diperiksa layak; dua belum diperiksa. Satu dari empat yang layak kemudian retak dan disisihkan. Berapa alat yang sekarang sudah dipastikan layak untuk dipakai?
+Daftar pos PJOK diawali 12 alat: tujuh sudah diperiksa layak, tiga belum diperiksa, dua tidak layak. Dari tiga yang belum diperiksa, kemudian dua dinyatakan layak dan satu masih menunggu. Setelah itu satu alat layak rusak dan dipisahkan. Berapa alat yang kini dipastikan layak dan berapa yang masih menunggu pemeriksaan?
 
-A. lima
-B. empat
-C. enam
-D. tiga
+- **A.** Sembilan layak, satu menunggu.
+- **B.** Delapan layak, tiga menunggu.
+- **C.** Sepuluh layak, nol menunggu.
+- **D.** Delapan layak, satu menunggu.
 
-**Kunci: D.** Empat yang semula layak berkurang satu karena kondisi baru. Dua belum diperiksa tidak otomatis menjadi layak, sehingga yang sudah dipastikan tinggal tiga.
+**Kunci: D.** Alat layak bertambah dari 7 ke 9 setelah dua dinyatakan layak, kemudian berkurang satu menjadi8. Satu dari tiga yang semula belum diperiksa masih menunggu.
 
-## 95. Sulit
+## 95. Sulit — ID 72208
 
-Laporan A menyebut area aman pagi hari, B menyebut tumpahan muncul siang hari. Klaim “area pasti aman sepanjang hari karena A” perlu dikoreksi karena ...
+Catatan pengelola ruang: pukul 07.50 lantai telah diperiksa dan siap; 08.20 terdapat tumpahan sehingga ditutup; 08.35 petugas selesai membersihkan tetapi guru belum memeriksa ulang; 08.45 guru memeriksa ulang dan menyatakan siap. Jika peserta datang 08.40, laporan mana yang benar sesuai aturan bahwa izin baru diperlukan setelah penutupan?
 
-A. setiap tumpahan membuat semua tempat tidak aman selamanya
-B. dua laporan pasti salah seluruhnya
-C. waktu tidak berkaitan dengan pemeriksaan
-D. pemeriksaan pagi tidak mencakup perubahan siang
+- **A.** Ruang pasti siap sejak 07.50 hingga 08.45 tanpa jeda.
+- **B.** Ruang sudah dinyatakan siap kembali 08.35.
+- **C.** Semua catatan menunjukkan ruang tidak pernah siap.
+- **D.** Pembersihan selesai, tetapi ruang belum dinyatakan siap kembali pada 08.40.
 
-**Kunci: D.** Kondisi dapat berubah. Dua sumber dapat sama-sama benar pada waktu berbeda, sehingga klaim sepanjang hari melampaui bukti pagi.
+**Kunci: D.** Pemeriksaan awal berlaku sebelum tumpahan. Pembersihan selesai08.35, tetapi izin kesiapan baru08.45. Pada08.40 pengumuman kesiapan belum terjadi.
 
-## 96. Sulit
+## 96. Sulit — ID 72210
 
-Seorang murid memberi tahu guru bahwa kaki sakit, tetapi belum ditangani. Pencatat menulis “bantuan selesai” karena laporan sudah diterima. Perbaikan yang tepat ialah ...
+Dalam latihan pencatatan rekaan, tiga laporan masuk: P sudah diterima guru dan bantuan selesai menurut guru; Q telah diterima tetapi tindak lanjut masih berjalan; R baru ditulis dan belum disampaikan. Berapa laporan yang sudah diterima, berapa yang bantuan selesai, dan berapa yang belum diterima?
 
-A. semua keluhan pasti hilang saat dicatat
-B. laporan diterima, penanganan belum dapat disebut selesai
-C. tidak ada laporan sama sekali
-D. pencatat harus menebak tindakan pengobatan
+- **A.** Tiga diterima, tiga selesai, nol belum diterima.
+- **B.** Dua diterima, satu selesai, satu belum diterima.
+- **C.** Satu diterima, dua selesai, dua belum diterima.
+- **D.** Dua diterima, dua selesai, satu belum diterima.
 
-**Kunci: B.** Menerima informasi dan menyelesaikan bantuan adalah dua tahap. Catatan perlu menjaga status tanpa menambah penyelesaian yang belum terjadi.
+**Kunci: B.** P dan Q sudah diterima. Hanya P tercatat selesai, R belum disampaikan. Status penerimaan tidak sama dengan penyelesaian.
 
-## 97. Sulit
+## 97. Sulit — ID 72212
 
-Dua aturan berlaku: jangan masuk area tertutup, dan segera panggil pendamping bila ada bahaya. Bola masuk area tertutup dan anak sudah memanggil guru. Tindakan selanjutnya yang memenuhi keduanya ialah ...
+Dalam permainan kartu keselamatan, tanda merah melarang masuk area hingga guru menyatakan dibuka. Tanda biru berarti murid harus melapor bila melihat alat yang tidak sesuai. Satu alat bermasalah terlihat dari luar area merah. Murid sudah melapor. Apa yang masih harus dipenuhi sebelum ia boleh masuk?
 
-A. tetap di luar area tertutup sambil mengikuti arahan guru
-B. mengajak teman masuk lebih dahulu
-C. masuk karena memanggil sudah dianggap izin
-D. mengubah tanda tertutup sendiri
+- **A.** Menunggu guru menyatakan area dibuka dan mengikuti arahannya.
+- **B.** Masuk karena kewajiban melapor sudah dipenuhi.
+- **C.** Mengganti tanda merah dengan biru agar aturan berubah.
+- **D.** Menganggap area terbuka jika ada teman lain melintas.
 
-**Kunci: A.** Pelaporan tidak menghapus larangan masuk. Kedua aturan tetap berlaku bersama sampai pendamping memberi arahan yang sesuai.
+**Kunci: A.** Melapor memenuhi satu kewajiban, tetapi larangan masuk tetap berlaku sampai guru menyatakan perubahan. Dua aturan tidak saling menggantikan.
 
-## 98. Sulit
+## 98. Sulit — ID 72214
 
-Catatan bantuan menghitung kejadian, bukan nama laporan. Dua teman melaporkan jatuh yang sama; laporan ketiga menyebut kejadian lain. Berapa kejadian berbeda yang diketahui?
+Lima kartu laporan menyebut kejadian berbeda atau sama. A dan C merujuk satu tumpahan yang sama; B dan E merujuk satu alat rusak yang sama; D merujuk tali lepas yang berbeda dari kedua kejadian tadi. Berapa kejadian unik dan berapa catatan tambahan yang bukan kejadian baru?
 
-A. tiga
-B. satu
-C. dua
-D. empat
+- **A.** Lima kejadian unik dan nol catatan tambahan.
+- **B.** Dua kejadian unik dan tiga catatan tambahan.
+- **C.** Tiga kejadian unik dan dua catatan tambahan.
+- **D.** Empat kejadian unik dan satu catatan tambahan.
 
-**Kunci: C.** Dua laporan pertama mempunyai rujukan sama sehingga tidak menjadi dua kejadian. Laporan lain menambah satu kejadian berbeda.
+**Kunci: C.** Kelompok laporan adalah A/C, B/E, dan D, sehingga tiga kejadian unik. Dari lima catatan, dua merupakan catatan tambahan untuk kejadian yang sudah dihitung sekali.
 
-## 99. Sulit
+## 99. Sulit — ID 72216
 
-Poster menyebut perlengkapan membantu mengurangi risiko. Satu kelompok menulis “memakai perlengkapan berarti semua aturan area boleh dilewati”. Apa kesalahannya?
+Pada model pemeriksaan, pos P mempunyai alat yang sesuai tetapi ruang belum diperiksa; Q ruang siap tetapi alat belum diperiksa; R kedua bagian sudah diperiksa dan dinyatakan siap. Guru masih harus menjelaskan aturan penggunaan kepada semua peserta sebelum kegiatan dimulai. Manakah laporan yang paling tepat?
 
-A. semua aturan area selalu saling bertentangan
-B. perlengkapan tidak pernah berguna
-C. pengurangan risiko sama dengan menambah risiko
-D. satu perlindungan tidak mengganti pemeriksaan serta aturan lain
+- **A.** R boleh dipakai segera karena dua pemeriksaan menghapus kebutuhan petunjuk.
+- **B.** P dan Q boleh digabung dalam daftar agar keduanya dianggap siap.
+- **C.** Semua pos pasti telah siap karena masing-masing mempunyai satu bagian yang benar.
+- **D.** R siap pada dua aspek sarana, tetapi penjelasan aturan masih diperlukan sebelum pos mana pun dipakai.
 
-**Kunci: D.** Manfaat satu komponen tidak menghapus kebutuhan komponen lain. Klaim kebal terhadap semua keadaan tidak mengikuti pesan pengurangan risiko.
+**Kunci: D.** R memenuhi ruang dan alat. Penjelasan aturan merupakan syarat tambahan untuk semua pos. P dan Q juga belum lengkap pada sarana.
 
-## 100. Sulit
+## 100. Sulit — ID 72218
 
-Dua murid sama-sama melapor lelah. A sudah berada di tempat istirahat aman, B masih di jalur kegiatan dan menunggu arahan pindah. Laporan yang membedakan keluhan serta posisi ialah ...
+Dalam simulasi daftar pemeriksaan, A berarti menandai ruang, B mencatat hasil pemeriksaan ruang, C memeriksa alat, D mencatat hasil pemeriksaan alat, dan E menyampaikan keputusan kesiapan. A harus sebelum B, C sebelum D, dan E setelah B serta D. Setiap tahap dilakukan sekali oleh petugas. Berapa urutan yang memenuhi semua syarat?
 
-A. A tidak perlu didengar lagi selamanya
-B. keduanya sudah pasti berada di tempat istirahat
-C. B pasti tidak lelah karena belum berpindah
-D. keluhan keduanya tercatat, tetapi kesiapan tempat istirahat B masih perlu ditangani
+- **A.** Empat.
+- **B.** Delapan.
+- **C.** Dua belas.
+- **D.** Enam.
 
-**Kunci: D.** Keluhan yang sama tidak menjamin keadaan tempat sama. B memerlukan tindak lanjut perpindahan aman, sementara informasi A tetap sesuai kondisinya.
+**Kunci: D.** E harus terakhir karena kedua pasangan prasyarat harus selesai. Dari empat posisi pertama, pilih dua posisi untuk A kemudian B; sisanya ditempati C kemudian D. Pasangan posisi A/B dapat 1–2, 1–3, 1–4, 2–3, 2–4, atau 3–4. Ada enam urutan.

@@ -1,0 +1,234 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 14,
+  "plan_sha256": "285c1b9b91fc1dfa371a66e8483f5d2dbc41d454262accf56b22df74db163c96",
+  "scope": "30 individually reasoned keys, 14 timing/conditional/participation models; prior70 unchanged; two shared aliases across SD4/SMP8. Fictional rules not legal advice.",
+  "records": [
+    {
+      "number": 22,
+      "id": 70660,
+      "answer": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+      "key": "D",
+      "reason": "Official DPR and MPR documents identify UUD NRI Tahun 1945 as the nation's written constitution."
+    },
+    {
+      "number": 23,
+      "id": 70662,
+      "answer": "alat mudah ditemukan dan dapat dipakai sesuai giliran",
+      "key": "C",
+      "reason": "Putting shared supplies in labelled location makes them available and findable for the next group."
+    },
+    {
+      "number": 24,
+      "id": 70664,
+      "answer": "cara menggunakan ruang baca sesuai ketentuan kelas",
+      "key": "B",
+      "reason": "A room-use agreement supplies the applicable usage procedure, not unrelated household or national rules."
+    },
+    {
+      "number": 25,
+      "id": 70666,
+      "answer": "menanyakan waktu berakhir kepada guru atau pemandu sesi",
+      "key": "C",
+      "reason": "Return deadline is undetermined without the session ending time, so ask the person responsible."
+    },
+    {
+      "number": 26,
+      "id": 70668,
+      "answer": "cara menjaga suasana saat kegiatan membaca bersama",
+      "key": "B",
+      "reason": "The notice controls sound during that specified reading activity, not all unrelated settings."
+    },
+    {
+      "number": 27,
+      "id": 70670,
+      "answer": "tunggu sampai semua kelompok lain memperoleh giliran pertama",
+      "key": "A",
+      "reason": "The first-round condition prevents a second turn before every other group has its initial one."
+    },
+    {
+      "number": 28,
+      "id": 70672,
+      "answer": "minta petugas memastikan kembali ketentuan waktunya",
+      "key": "D",
+      "reason": "An illegible deadline requires clarification, not treating it as removed or arbitrary."
+    },
+    {
+      "number": 29,
+      "id": 70674,
+      "answer": "UUD mengatur dasar penyelenggaraan negara; kesepakatan piket mengatur kegiatan bersama di kelas.",
+      "key": "C",
+      "reason": "The constitution establishes fundamental state framework; a duty schedule is scoped to classroom activity."
+    },
+    {
+      "number": 30,
+      "id": 70676,
+      "answer": "betulkan ejaan nama dan pertahankan giliran yang disepakati",
+      "key": "D",
+      "reason": "Correct spelling while preserving the actual participant and agreed turn."
+    },
+    {
+      "number": 52,
+      "id": 70678,
+      "answer": "bahas dengan anggota dan guru, sepakati perubahan, lalu jelaskan kapan mulai berlaku",
+      "key": "B",
+      "reason": "A proposal is not a new rule until discussed and agreed with suitable guidance and communicated effective time."
+    },
+    {
+      "number": 53,
+      "id": 70680,
+      "answer": "Saat menyimak, dengarkan pembicara; saat kerja kelompok, berbicara sesuai giliran diperbolehkan.",
+      "key": "A",
+      "reason": "Different contexts govern listening and group discussion; both rules can coexist without contradiction."
+    },
+    {
+      "number": 54,
+      "id": 70682,
+      "answer": "atur giliran sesuai kebutuhan dan kesempatan semua anggota, bukan baris duduk",
+      "key": "C",
+      "reason": "Shared drawing tools serve every participant's learning task, so allocate according to need and fair opportunity."
+    },
+    {
+      "number": 55,
+      "id": 70684,
+      "answer": "Senin sesuai, Selasa melewati waktu tutup yang baru.",
+      "key": "D",
+      "reason": "Monday old deadline 12:00, Tuesday new deadline 11:30, identical return time classified differently.",
+      "bounded_model": "(True, False)"
+    },
+    {
+      "number": 56,
+      "id": 70686,
+      "answer": "sediakan versi dengan huruf jelas dan penjelasan lisan, lalu beri kesempatan bertanya",
+      "key": "C",
+      "reason": "Legible and spoken versions provide access to same rules and chance to ask."
+    },
+    {
+      "number": 57,
+      "id": 70688,
+      "answer": "ajak Beni membahas dan menyelesaikan bagian yang terlewat bersama guru, lalu atur tugas berikutnya",
+      "key": "A",
+      "reason": "Repair the missed responsibility and its effect with support rather than unrelated exclusion from learning."
+    },
+    {
+      "number": 58,
+      "id": 70690,
+      "answer": "Kesepakatan kelompok harus dijalankan tetap sesuai aturan sekolah; pilih tempat meja yang tidak menghalangi pintu.",
+      "key": "B",
+      "reason": "Group permission for materials cannot override school requirement for a clear doorway."
+    },
+    {
+      "number": 59,
+      "id": 70692,
+      "answer": "apakah B mulai bermain sebelum giliran A selesai",
+      "key": "B",
+      "reason": "A still photo proves presence, not start or completion ordering of actions."
+    },
+    {
+      "number": 60,
+      "id": 70694,
+      "answer": "kesempatan membaik dari sesi ke sesi; telusuri pengalaman dua sesi awal dan lanjutkan evaluasi",
+      "key": "C",
+      "reason": "Missing-turn counts decrease 2,1,0, a useful trend; earlier incomplete sessions remain part of evaluation.",
+      "bounded_model": "[2, 1, 0]"
+    },
+    {
+      "number": 89,
+      "id": 70696,
+      "answer": "A, B, C, dan D",
+      "key": "A",
+      "reason": "A, D valid throughout; B gains record, C gains current consent, E loses consent, so final four valid.",
+      "bounded_model": "['A', 'B', 'C', 'D']"
+    },
+    {
+      "number": 90,
+      "id": 70698,
+      "answer": "Rina memenuhi batas pemakaian tetapi terlambat menyerahkan; Beni melewati batas pemakaian tetapi menyerahkan tepat waktu.",
+      "key": "D",
+      "reason": "Rina stop before 10:15 but return after 10:30; Beni stop after 10:15 but return before 10:30.",
+      "bounded_model": "[(True, False), (False, True)]"
+    },
+    {
+      "number": 91,
+      "id": 70700,
+      "answer": "tiga: contoh D, serta penjelasan dan contoh E",
+      "key": "D",
+      "reason": "D lacks one demonstration, E lacks explanation and demonstration, minimum three new activities.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 92,
+      "id": 70702,
+      "answer": "P dan Q",
+      "key": "C",
+      "reason": "P meets both ordinary requirements. Q has both exception prerequisites and clean desk. R lacks mat, S dirty desk.",
+      "bounded_model": "['P', 'Q']"
+    },
+    {
+      "number": 93,
+      "id": 70704,
+      "answer": "satu giliran untuk B dan satu untuk C, urutannya dapat ditukar",
+      "key": "D",
+      "reason": "A reaches target two; B and C each need one turn in two remaining rounds.",
+      "bounded_model": "(0, 1, 1)"
+    },
+    {
+      "number": 94,
+      "id": 70706,
+      "answer": "A sesuai; B salah tempat; C terlambat meskipun tepat tempat dan jumlah.",
+      "key": "C",
+      "reason": "A Wednesday red on time; B Thursday wrong box red; C Thursday blue but later than deadline; all one card.",
+      "bounded_model": "[(True, True), (False, True), (True, False)]"
+    },
+    {
+      "number": 95,
+      "id": 70708,
+      "answer": "R saja",
+      "key": "C",
+      "reason": "Only R has readable participant-code allocations without revealing private assistance information.",
+      "bounded_model": "['R']"
+    },
+    {
+      "number": 96,
+      "id": 70710,
+      "answer": "P dua dan Q dua",
+      "key": "D",
+      "reason": "Updated cards replace previous: 01 Q, 02 Q, 03 P, 04 P; two of each.",
+      "bounded_model": "(2, 2)"
+    },
+    {
+      "number": 97,
+      "id": 70712,
+      "answer": "bahas alasan dukungan terhadap A, namun gunakan atau kembangkan C yang memenuhi kedua batas tanpa menghalangi jalur",
+      "key": "A",
+      "reason": "C satisfies both all works and clear path; hear support reasons without discarding safety or participation.",
+      "bounded_model": "['C']"
+    },
+    {
+      "number": 98,
+      "id": 70714,
+      "answer": "Delapan giliran benar, tetapi hanya lima anggota mendapat; F masih perlu giliran.",
+      "key": "A",
+      "reason": "Total eight turns but five different recipients; F still lacks turn.",
+      "bounded_model": "(8, 5)"
+    },
+    {
+      "number": 99,
+      "id": 70716,
+      "answer": "pertahankan catatan kode dan kebersihan yang telah sesuai; jelaskan serta periksa pengembalian kartu biru dan hitungan jumlah",
+      "key": "C",
+      "reason": "Unchanged code and desk rules count, while blue instead of red and new count rule require explanation and assessment.",
+      "bounded_model": "({'desk', 'code'}, {'count', 'blue'})"
+    },
+    {
+      "number": 100,
+      "id": 70718,
+      "answer": "berikan sesi terakhir kepada peserta yang belum memperoleh giliran",
+      "key": "C",
+      "reason": "Exactly one participant remains unserved and one reserved session remains; allocate it to that participant.",
+      "bounded_model": "1"
+    }
+  ]
+}

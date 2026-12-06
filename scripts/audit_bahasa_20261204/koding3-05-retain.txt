@@ -1,0 +1,37 @@
+3|Uji ulang memakai posisi dan hadap yang sama agar masukan tidak berubah.
+15|Urutan A,B,D dibanding A,B,C,D menunjukkan hanya C belum ada.
+16|Kasus kosong seharusnya nol, berbeda dari satu benda dan beberapa benda.
+17|Jumlah tiap simbol sama, posisi ketiga keempat beda sehingga urutan perlu dicek.
+19|Uji lama yang berhasil membantu menemukan dampak revisi pada bagian lain.
+24|Versi lama dan baru dibedakan agar hasil ditautkan ke perubahan aktual.
+26|Putaran mengubah hadap tanpa petak berpindah, arah hadap perlu dicatat.
+35|Keadaan mulai tepat target harus nol langkah, membedakan pemeriksaan terlambat.
+37|Pembatas harus diterapkan setelah penambahan agar skor tetap ≤10.
+46|Dua pita sama panjang harus memilih A; cabang lebih panjang memilih B keliru.
+48|Posisi sementara 6 melanggar batas meski akhir 5; jejak diperiksa.
+50|Gambar A1 S, A2 tertutup, B3 T; rute bawah-kanan-kanan sah, lainnya gagal.
+51|Menyalin seluruh huruf termasuk huruf tunggal, bukan hasil tetap dari satu contoh.
+58|Masukan luar domain belum membuktikan kesalahan untuk masukan yang dijanjikan.
+61|Pada jumlah positif dua kesalahan saling menutupi; mulai nol dan hitung semua diperlukan.
+62|Nomor2 mencakup P/Q,4 mencakup R/S; opsi lain melewatkan sedikitnya satu.
+63|n0/1/2 menghasilkan tumbukan keluaran, n3 pertama empat nilai berbeda.
+66|4 utara dan 3 timur membedakan tiga kemungkinan dari jejak abstrak.
+68|Baris kedua bernilai 3/4/0, baris lain tidak membedakan semua.
+69|Biru-biru-merah menunjukkan reset keliru; merah harus tidak mengubah penghitung.
+71|Tiga pembacaan biner diperlukan untuk delapan posisi; pembagian empat/dua/satu mencapainya.
+74|V lama gagal 0, V baru gagal 2; jumlah uji lulus sama namun kasus berbeda.
+75|Campuran dua merah satu biru mengungkap bobot tertukar, nyata4 harapan5.
+76|Kasus tepat dua membedakan lama, tepat satu membedakan revisi dari target.
+79|Total 3x+1 tidak bisa sama lima; tidak ada susunan yang memenuhi target.
+80|Jumlah sama pada 3×2 dan2×3, periksa baris dan isi per baris secara terpisah.
+81|Empat sentuhan tidak selalu empat lampu, dua sentuhan 2 membalik kembali. Ganti satu 2 menjadi3.
+84|Daftar warna harus reset per kotak agar warna yang sama pada kotak berbeda tetap dihitung.
+85|Salin kanan ke kiri mempertahankan huruf asli yang masih perlu disalin.
+87|Minimum pertama harus dipertahankan pada seri, hanya ganti jika lebih kecil.
+88|Dua biru awal memberi nilai 2; memaksa 3 salah dan tetap tidak membaca semua kartu.
+90|Papan petak secara abstrak; jejak ke5 melanggar 1–4 meski akhir dipaksa3, perbaiki arti.
+91|ID nomor kartu rekaan membedakan duplikasi catatan dari dua benda sewarna.
+95|P dan Q setara dua kali n plus2; R dua kali n plus4, beda dua.
+96|Setelah maju pertama sama posisi utara; putaran kiri/kanan membedakan hadap pertama.
+97|Model tombol mainan menghitung peralihan lepas ke tekan bukan pembacaan tahan; dua peristiwa.
+100|U membagi P/Q dan R/S; V/W berikut sesuai cabang memastikan dua uji maksimum.

@@ -1,1101 +1,1113 @@
-# Menyunting tulisan serta mempresentasikannya — kelas 4 SD
+# Menyunting tulisan serta mempresentasikannya — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 80 ID telah diperiksa melalui paket sumber sebelumnya dan 20 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
 
-Kalimat “rani membawa buku.” perlu diperbaiki menjadi ...
+## 1. Mudah — ID 30842
 
-A. Rani membawa buku.
-B. rani Membawa buku.
-C. rani membawa Buku.
-D. Rani membawa buku
+Pada label diari tertulis “rani membawa buku.” Perbaikan yang membuat kalimat lengkap dan benar ejaan ialah ...
 
-**Kunci: A.** Awal kalimat dan nama orang memakai kapital: Rani. Kata membawa dan buku tetap kecil; titik menutup kalimat berita. Opsi lain salah kapital atau belum memberi tanda akhir.
+- **A.** Rani membawa buku.
+- **B.** rani Membawa buku.
+- **C.** Rani membawa buku
+- **D.** Rani membawa Buku.
 
-## 2. Mudah
+**Kunci: A.** Nama Rani dan awal kalimat kapital; kata umum tetap kecil dan kalimat berita diakhiri titik.
 
-Penulisan nama hari yang tepat terdapat pada kalimat ...
+## 2. Mudah — ID 30844
 
-A. Kami berlatih pada hari seLasa.
-B. Kami berlatih pada hari Selasa.
-C. Kami berlatih pada Hari selasa.
-D. Kami berlatih pada hari selasa.
+Jadwal pameran dicatat untuk Selasa. Mana kalimat dengan ejaan hari yang benar?
 
-**Kunci: B.** Nama hari Selasa diawali kapital; kata hari di tengah kalimat tidak perlu kapital.
+- **A.** Kami berlatih pada Hari Selasa.
+- **B.** Kami berlatih pada hari Selasa.
+- **C.** Kami berlatih pada hari selasa.
+- **D.** Kami Berlatih pada hari Selasa.
 
-## 3. Mudah
+**Kunci: B.** Nama hari Selasa kapital, sedangkan hari dan berlatih kecil di tengah kalimat.
 
-Adi berada di halaman rumah. Frasa tempat itu ditulis ...
+## 3. Mudah — ID 30846
 
-A. DiHalaman
-B. diHalaman
-C. di halaman
-D. dihalaman
+Editor menggarisbawahi “diatas meja” pada keterangan letak buku. Penulisan penggantinya adalah ...
 
-**Kunci: C.** Di sebagai kata depan penunjuk tempat ditulis terpisah dari halaman.
+- **A.** diatas meja
+- **B.** di Atas meja
+- **C.** di atas meja
+- **D.** di atas Meja
 
-## 4. Mudah
+**Kunci: C.** Di sebagai kata depan tempat dipisahkan dari atas; tidak ada nama diri.
+
+## 4. Mudah — ID 30848
 
 Tanda akhir yang tepat untuk kalimat “Siapa yang membawa penggaris” ialah ...
 
-A. tanda petik pembuka
-B. tanda titik
-C. tanda koma
-D. tanda tanya
+- **A.** tanda petik pembuka
+- **B.** tanda titik
+- **C.** tanda koma
+- **D.** tanda tanya
 
 **Kunci: D.** Kalimat menanyakan siapa, sehingga diakhiri tanda tanya.
 
-## 5. Mudah
+## 5. Mudah — ID 30850
 
-Nama orang dalam kalimat “Aku bermain dengan mila” seharusnya ditulis ...
+Daftar tokoh cerita memuat nama “Lila” dan “Bima”. Pada kalimat “Lila membantu bima”, kata mana perlu diperbaiki?
 
-A. milA
-B. Mila
-C. mila
-D. miLa
+- **A.** LILA
+- **B.** Bima
+- **C.** Membantu
+- **D.** bima
 
-**Kunci: B.** Nama orang memakai huruf awal kapital: Mila. Tiga bentuk lain memakai awal kecil atau kapital pada posisi yang keliru.
+**Kunci: B.** Bima merupakan nama orang, huruf awalnya kapital.
 
-## 6. Mudah
+## 6. Mudah — ID 30852
 
-“Kami pergi ... perpustakaan.” Penulisan penunjuk arah yang benar ialah ...
+Teks akan menjelaskan bahwa kelompok menuju perpustakaan. Isian yang tepat untuk “Kami berjalan ...” adalah ...
 
-A. ke perpustakaan
-B. keperpustakaan
-C. Keperpustakaan
-D. kePerpustakaan
+- **A.** ke perpustakaan.
+- **B.** keperpustakaan.
+- **C.** ke Perpustakaan.
+- **D.** Ke perpustakaan.
 
-**Kunci: A.** Ke sebagai kata depan ditulis terpisah dari kata yang mengikutinya.
+**Kunci: A.** Ke sebagai kata depan ditulis terpisah dan kecil pada posisi tengah kalimat. Perpustakaan tanpa nama khusus tetap kecil.
 
-## 7. Mudah
+## 7. Mudah — ID 30854
 
 Kalimat berita yang ejaannya tepat ialah ...
 
-A. Kucing itu tidur di kursi.
-B. Kucing itu tidur dikursi.
-C. kucing itu tidur di kursi.
-D. Kucing itu Tidur di Kursi.
+- **A.** Kucing itu tidur di kursi.
+- **B.** Kucing itu tidur dikursi.
+- **C.** kucing itu tidur di kursi.
+- **D.** Kucing itu Tidur di Kursi.
 
 **Kunci: A.** Awal kalimat kapital, di kursi terpisah, dan kata umum di tengah kalimat tidak perlu kapital.
 
-## 8. Mudah
+## 8. Mudah — ID 30856
 
 “Tolong tutup pintunya!” Tanda seru pada akhir kalimat itu sesuai untuk ...
 
-A. permintaan atau perintah
-B. nama bulan
-C. urutan paragraf
-D. keterangan tempat
+- **A.** permintaan atau perintah
+- **B.** nama bulan
+- **C.** urutan paragraf
+- **D.** keterangan tempat
 
 **Kunci: A.** Kalimat meminta seseorang menutup pintu. Tanda seru dapat mengakhiri perintah atau seruan.
 
-## 9. Mudah
+## 9. Mudah — ID 30858
 
-Nama bulan dalam “Kami menanam pada bulan april” diperbaiki menjadi ...
+Catatan hari karya: “Lomba menggambar diadakan pada bulan april.” Dalam tulisan yang benar, nama bulan itu adalah ...
 
-A. April
-B. april
-C. aPril
-D. APril
+- **A.** April
+- **B.** april
+- **C.** APRil
+- **D.** aPril
 
-**Kunci: A.** Huruf pertama nama bulan diawali kapital, yaitu April.
+**Kunci: A.** Huruf awal nama bulan April harus kapital.
 
-## 10. Mudah
+## 10. Mudah — ID 30860
 
-Manakah penulisan yang tepat untuk menyatakan buku sudah dibaca seseorang?
+Pada daftar pekerjaan tertulis “Buku harus di baca.” Kata kerja pasif itu seharusnya ditulis ...
 
-A. dibaca
-B. diBaca
-C. di-baca
-D. di baca
+- **A.** dibaca
+- **B.** di baca
+- **C.** di-baca
+- **D.** di Baca
 
-**Kunci: A.** Di- pada dibaca merupakan imbuhan pembentuk kata kerja sehingga ditulis serangkai, berbeda dari di penunjuk tempat.
+**Kunci: A.** Di- adalah imbuhan kata kerja sehingga serangkai.
 
-## 11. Mudah
+## 11. Mudah — ID 30862
 
 Kalimat mana menuliskan dua kalimat terpisah dengan benar?
 
-A. hujan berhenti. kami keluar.
-B. Hujan berhenti kami keluar.
-C. Hujan. berhenti Kami. keluar.
-D. Hujan berhenti. Kami keluar.
+- **A.** hujan berhenti. kami keluar.
+- **B.** Hujan berhenti kami keluar.
+- **C.** Hujan. berhenti Kami. keluar.
+- **D.** Hujan berhenti. Kami keluar.
 
 **Kunci: D.** Titik menutup kalimat pertama, lalu Kami diawali kapital sebagai awal kalimat kedua.
 
-## 12. Mudah
+## 12. Mudah — ID 30864
 
-“Aku membawa pensil penghapus dan buku.” Tanda koma perlu diletakkan ...
+“Aku membawa pensil penghapus dan buku.” Kalimat mana sudah memakai koma sesuai tiga unsur daftar?
 
-A. setelah Aku dan setelah dan
-B. setelah pensil dan setelah penghapus
-C. setelah membawa saja
-D. setelah buku menggantikan titik akhir
+- **A.** Aku, membawa pensil penghapus dan buku.
+- **B.** Aku membawa pensil, penghapus, dan buku.
+- **C.** Aku membawa pensil penghapus, dan buku.
+- **D.** Aku membawa pensil, penghapus dan, buku.
 
-**Kunci: B.** Tiga unsur perincian dipisahkan koma: pensil, penghapus, dan buku.
+**Kunci: B.** Tiga unsur dipisahkan koma, termasuk sebelum dan terakhir. Tidak memisahkan subjek dan predikat.
 
-## 13. Mudah
+## 13. Mudah — ID 30866
 
 Penulisan tempat pada “Bola ada di bawah meja” adalah ...
 
-A. di bawah
-B. DiBawah
-C. diBawah
-D. dibawah
+- **A.** di bawah
+- **B.** DiBawah
+- **C.** diBawah
+- **D.** dibawah
 
 **Kunci: A.** Di bawah menyatakan letak dan ditulis sebagai dua kata.
 
-## 14. Mudah
+## 14. Mudah — ID 30868
 
 Kalimat tanya yang penulisannya tepat ialah ...
 
-A. di mana tasmu?
-B. Di mana tasmu.
-C. Dimana tasmu.
-D. Di mana tasmu?
+- **A.** di mana tasmu?
+- **B.** Di mana tasmu.
+- **C.** Dimana tasmu.
+- **D.** Di mana tasmu?
 
 **Kunci: D.** Di mana dipisah, awal kalimat kapital, dan pertanyaan diakhiri tanda tanya.
 
-## 15. Mudah
+## 15. Mudah — ID 30870
 
-“Buku itu di simpan di lemari.” Kata yang perlu dirangkai ialah ...
+Draf berbunyi “Buku itu di simpan di lemari.” Bagian mana perlu ditulis serangkai?
 
-A. bukuitu
-B. disimpan
-C. itu di
-D. dilemari
+- **A.** dilemari
+- **B.** disimpan
+- **C.** bukuitu
+- **D.** itu di
 
-**Kunci: B.** Disimpan memakai imbuhan di-, sedangkan di lemari tetap terpisah karena menunjukkan tempat.
+**Kunci: B.** Disimpan ialah kata kerja berimbuhan di-, berbeda dari kata depan di lemari.
 
-## 16. Mudah
+## 16. Mudah — ID 30872
 
-Kalimat “Kami melihat danau.” tidak menyebut nama danau tertentu. Kata danau di tengah kalimat itu ditulis ...
+Pada kalimat “Kami melihat danau pada gambar”, danau bukan nama khusus. Bagaimana penulisannya?
 
-A. dengan semua huruf kapital
-B. dengan kapital karena semua tempat wajib kapital
-C. dengan huruf awal kecil
-D. dengan huruf kapital hanya pada huruf terakhir
+- **A.** Danau
+- **B.** DANAU
+- **C.** danau
+- **D.** daNau
 
-**Kunci: C.** Danau sebagai kata umum tanpa nama diri tidak memerlukan kapital di tengah kalimat.
+**Kunci: C.** Kata umum danau di tengah kalimat ditulis kecil.
 
-## 17. Mudah
+## 17. Mudah — ID 30874
 
-Agar urutan kalimat mudah diikuti, kata itu sebaiknya merujuk pada ...
+“Kartu itu kubawa ke kelas.” Mengapa kalimat sebelumnya perlu mengenalkan kartu?
 
-A. tokoh yang tidak pernah disebut
-B. tempat yang selalu diganti namanya
-C. benda atau hal yang sudah diperkenalkan dengan jelas
-D. waktu yang sengaja dirahasiakan
+- **A.** Agar kata itu dapat menjadi kata kerja.
+- **B.** Agar semua kata kartu ditulis kapital.
+- **C.** Agar pembaca tahu kartu mana yang dimaksud dengan itu.
+- **D.** Agar penulis tidak perlu menjelaskan kegiatan lain.
 
-**Kunci: C.** Rujukan yang sudah dikenalkan membantu pembaca memahami benda atau hal yang dimaksud dengan itu.
+**Kunci: C.** Kata itu merujuk pada benda yang harus telah dikenalkan.
 
-## 18. Mudah
+## 18. Mudah — ID 30876
 
-“Tina pulang dari bandung.” Nama kota tersebut ditulis ...
+Keterangan pada peta kelas berbunyi “kota bandung”. Penulisan nama kotanya yang benar adalah ...
 
-A. bandung
-B. BanDUNG
-C. Bandung
-D. banDung
+- **A.** bandung
+- **B.** BanDUNG
+- **C.** Bandung
+- **D.** BAndung
 
-**Kunci: C.** Bandung merupakan nama geografi sehingga huruf pertamanya kapital.
+**Kunci: C.** Bandung adalah nama geografi yang memakai huruf kapital awal.
 
-## 19. Mudah
+## 19. Mudah — ID 30878
 
 Kalimat yang menuliskan kata ulang dengan tepat ialah ...
 
-A. Anak, anak membaca di teras.
-B. Anak anak membaca di teras.
-C. Anak-anak membaca di teras.
-D. Anakanak membaca di teras.
+- **A.** Anak, anak membaca di teras.
+- **B.** Anak anak membaca di teras.
+- **C.** Anak-anak membaca di teras.
+- **D.** Anakanak membaca di teras.
 
 **Kunci: C.** Bentuk ulang anak-anak memakai tanda hubung, bukan spasi saja atau koma.
 
-## 20. Mudah
+## 20. Mudah — ID 30880
 
-Teks menyebut satu kegiatan sama dua kali berturut-turut tanpa tambahan informasi. Revisi yang paling tepat ialah ...
+Draf: “Aku menutup buku. Aku menutup buku itu. Setelah itu, aku menyimpannya.” Jika kedua kalimat awal menyatakan tindakan yang sama sekali saja, apa revisi tepat?
 
-A. hapus satu pengulangan yang tidak diperlukan
-B. hapus semua kalimat yang memuat kegiatan, termasuk kegiatan yang berbeda
-C. ganti nama kegiatan kedua agar tampak berbeda walau kejadiannya hanya sekali
-D. pertahankan dua kalimat sama dan hapus pengantar yang menjelaskan pelaku
+- **A.** Aku menutup buku, lalu menyimpannya.
+- **B.** Aku menyimpan buku tanpa menutupnya.
+- **C.** Aku menutup buku dua kali, lalu menyimpannya.
+- **D.** Aku menyimpan buku, lalu menutupnya.
 
-**Kunci: A.** Menghapus pengulangan tanpa informasi baru membuat teks lebih padat sambil mempertahankan isi penting.
+**Kunci: A.** Pengulangan dihapus tanpa menambah frekuensi atau membalik urutan.
 
-## 21. Mudah
+## 21. Mudah — ID 30882
 
-“Aku membeli buku baru” sebagai kalimat berita perlu diakhiri dengan ...
+Kalimat diari “Aku menerima buku baru” dimaksudkan sebagai pernyataan biasa, bukan pertanyaan atau seruan. Tanda terakhir yang sesuai ialah ...
 
-A. koma saja
-B. tanda tanya
-C. tanda petik pembuka saja
-D. titik
+- **A.** tanda tanya
+- **B.** tanda seru
+- **C.** koma
+- **D.** titik
 
-**Kunci: D.** Kalimat berita yang selesai lazim diakhiri titik.
+**Kunci: D.** Titik mengakhiri pernyataan biasa yang selesai.
 
-## 22. Mudah
+## 22. Mudah — ID 30884
 
 Pilih penulisan yang tepat untuk nama bahasa.
 
-A. Aku belajar bahasa Indonesia.
-B. Aku belajar bahasa INdonesia.
-C. Aku belajar Bahasa indonesia.
-D. Aku belajar bahasa indonesia.
+- **A.** Aku belajar bahasa Indonesia.
+- **B.** Aku belajar bahasa INdonesia.
+- **C.** Aku belajar Bahasa indonesia.
+- **D.** Aku belajar bahasa indonesia.
 
 **Kunci: A.** Indonesia sebagai nama bahasa diawali kapital, sedangkan bahasa sebagai kata umum di tengah kalimat ditulis kecil. Kapital acak pada INdonesia tidak sesuai penulisan namanya.
 
-## 23. Mudah
+## 23. Mudah — ID 30886
 
-“Tolong letakkan tas ... meja.” Penunjuk tempat yang tepat ditulis ...
+“Kartu gambar ada ... kotak.” Jika letaknya di bagian dalam kotak, penulisan yang benar adalah ...
 
-A. Diatas
-B. di atas
-C. diAtas
-D. diatas
+- **A.** didalam
+- **B.** di dalam
+- **C.** di Dalam
+- **D.** DiDalam
 
-**Kunci: B.** Di atas menunjukkan letak dan kata depannya ditulis terpisah.
+**Kunci: B.** Di dalam menyatakan letak dan harus terpisah.
 
-## 24. Mudah
+## 24. Mudah — ID 30888
 
 Penulisan judul karangan yang tepat ialah ...
 
-A. Bermain di taman
-B. bermain di taman
-C. Bermain Di Taman
-D. Bermain di Taman
+- **A.** Bermain di taman
+- **B.** bermain di taman
+- **C.** Bermain Di Taman
+- **D.** Bermain di Taman
 
 **Kunci: D.** Kata utama pada judul diawali kapital, sedangkan di sebagai kata tugas yang tidak di awal judul ditulis kecil.
 
-## 25. Mudah
+## 25. Mudah — ID 69900
 
-Saat menyampaikan laporan kepada kelas, suara sebaiknya ...
+Di ruang kelas, dua murid paling belakang tidak dapat mendengar bagian pembuka presentasi Wira. Suaranya tidak perlu berubah menjadi teriakan. Apa yang sebaiknya Wira lakukan?
 
-A. berubah menjadi ejekan
-B. cukup jelas agar pendengar mendengar
-C. sengaja tidak terdengar
-D. selalu berupa teriakan
+- **A.** berbicara lebih cepat agar pembuka segera selesai
+- **B.** berbicara dengan suara lebih jelas dan memastikan bagian belakang dapat mendengar
+- **C.** berbisik sambil membaca teks dari buku
+- **D.** mengulang judul dalam hati sebelum melanjutkan
 
-**Kunci: B.** Suara disesuaikan dengan ruang dan pendengar agar informasi terdengar jelas.
+**Kunci: B.** Suara perlu disesuaikan dengan jarak pendengar. Mengecek apakah bagian belakang mendengar membantu menentukan volume yang cukup.
 
-## 26. Mudah
+## 26. Mudah — ID 69902
 
-Sebelum mulai mempresentasikan pengamatan, pembicara perlu menyebut ...
+Kelompok Nara memeriksa jumlah buku pada dua rak. Kalimat pembuka presentasi yang sesuai adalah ... .
 
-A. daftar permainan yang tidak berkaitan
-B. semua rahasia teman
-C. cerita lain tanpa hubungan
-D. topik yang akan dibahas
+- **A.** Kami hendak menceritakan perjalanan wisata minggu lalu.
+- **B.** Semua rak pasti berisi buku yang sama banyaknya.
+- **C.** Kami akan menebak jumlah buku tanpa menggunakan catatan.
+- **D.** Hari ini kami akan menyampaikan hasil pengamatan jumlah buku pada dua rak kelas.
 
-**Kunci: D.** Penyebutan topik membantu pendengar memahami arah laporan.
+**Kunci: D.** Pembuka mengenalkan objek dan tujuan presentasi, tanpa menambah klaim sebelum hasil disampaikan.
 
-## 27. Mudah
+## 27. Mudah — ID 69904
 
-Saat teman bertanya setelah presentasi, sikap yang tepat ialah ...
+Setelah presentasi, Tio bertanya, “Apakah angka pada tabel itu jumlah buku atau ...?” Ia belum menyelesaikan kalimatnya. Apa sikap pembicara yang tepat?
 
-A. mendengar pertanyaan sampai selesai
-B. memotong setiap kata
-C. langsung mengejek
-D. menyembunyikan bahan laporan
+- **A.** memberi kesempatan Tio menyelesaikan pertanyaan sebelum menjawab
+- **B.** langsung menjawab tentang harga buku
+- **C.** mengalihkan pertanyaan kepada teman lain sebelum Tio selesai
+- **D.** mengulangi pembuka presentasi tanpa mendengarkan
 
-**Kunci: A.** Mendengar pertanyaan lengkap membantu memberi jawaban yang sesuai.
+**Kunci: A.** Mendengar pertanyaan utuh membantu pembicara mengetahui rincian yang perlu dijelaskan dan mencegah jawaban yang keliru.
 
-## 28. Mudah
+## 28. Mudah — ID 69906
 
-Gambar pendukung saat presentasi sebaiknya ...
+Presentasi membahas posisi kotak dalam lemari kelas. Gambar pendukung yang paling membantu penjelasan itu ialah ... .
 
-A. berkaitan dengan penjelasan dan mudah dilihat
-B. tidak berhubungan dengan isi
-C. berisi data hasil tebakan
-D. menutupi semua tulisan
+- **A.** denah lemari dengan letak kotak dan label yang terbaca
+- **B.** foto halaman sekolah tanpa memperlihatkan lemari
+- **C.** gambar kotak kosong tanpa keterangan posisi
+- **D.** hiasan bingkai yang menutupi label kotak
 
-**Kunci: A.** Gambar membantu pemahaman jika relevan dan terlihat.
+**Kunci: A.** Denah yang jelas memperlihatkan posisi kotak pada lemari sesuai topik.
 
-## 29. Mudah
+## 29. Mudah — ID 69908
 
-Kalimat penutup yang sesuai laporan pengamatan taman ialah ...
+Setelah menjelaskan susunan dan jumlah buku yang diamati, Nisa hendak menutup presentasi. Kalimat yang sesuai ialah ... .
 
-A. “Demikian hasil pengamatan taman yang dapat kami sampaikan.”
-B. “Pertanyaan tidak boleh diberikan.”
-C. “Sekarang semua orang harus mengganti nama.”
-D. “Data yang belum kami lihat pasti benar.”
+- **A.** Demikian hasil pengamatan rak kelas kami. Terima kasih; kami siap menerima pertanyaan.
+- **B.** Sebelum menyebut topik, kami akan membahas semua angka tadi.
+- **C.** Hasil ini pasti menggambarkan semua rak di seluruh sekolah.
+- **D.** Sekarang mari kita abaikan catatan yang baru kami sampaikan.
 
-**Kunci: A.** Penutup mengakhiri penyampaian laporan tanpa menambah klaim yang tidak diperiksa.
+**Kunci: A.** Penutup merangkum tujuan penyampaian dan membuka kesempatan tanggapan tanpa menambah klaim yang tidak didukung.
 
-## 30. Mudah
+## 30. Mudah — ID 69910
 
-Jika belum mengetahui jawaban pertanyaan pendengar, pembicara sebaiknya ...
+Dalam sesi tanya jawab tentang lukisan kelas, seseorang bertanya siapa pembuat lukisan lama. Kelompok belum menemukan keterangan pembuatnya. Jawaban yang paling jujur ialah ... .
 
-A. menyalahkan penanya
-B. mengakui belum tahu dan menawarkan pemeriksaan sumber
-C. mengarang jawaban agar cepat
-D. menyebut tebakan sebagai hasil pengamatan
+- **A.** Pasti pembuatnya murid kelas kami karena lukisan ada di kelas.
+- **B.** Kami belum memperoleh nama pembuatnya. Kami akan menanyakan kepada guru dan memeriksa catatan.
+- **C.** Nama tersebut pasti sama dengan orang yang memasang bingkainya.
+- **D.** Kami tidak mendengar pertanyaan itu, jadi tidak perlu menjawab.
 
-**Kunci: B.** Kejujuran menjaga perbedaan antara data yang diketahui dan informasi yang masih perlu dicari.
+**Kunci: B.** Belum diketahui berbeda dari tidak ada. Pembicara dapat menjelaskan keterbatasan informasi dan cara memeriksanya.
 
-## 31. Sedang
+## 31. Sedang — ID 30902
 
-Perbaikan lengkap untuk “pada hari rabu, lina berkunjung ke bogor.” ialah ...
+Naskah: “pada hari rabu, lina mengunjungi bogor.” Editor tidak boleh mengubah isi. Pilih perbaikan lengkap.
 
-A. Pada hari Rabu, lina berkunjung ke bogor.
-B. Pada hari Rabu, Lina berkunjung ke Bogor.
-C. Pada Hari rabu, Lina berkunjung ke Bogor.
-D. Pada hari rabu, Lina Berkunjung ke Bogor.
+- **A.** Pada hari Rabu, lina mengunjungi Bogor.
+- **B.** Pada hari Rabu, Lina mengunjungi Bogor.
+- **C.** Pada Hari Rabu, Lina mengunjungi bogor.
+- **D.** Pada hari Rabu, Lina Mengunjungi Bogor.
 
-**Kunci: B.** Awal kalimat, nama hari Rabu, nama orang Lina, dan nama kota Bogor memerlukan kapital. Hari dan berkunjung tetap kecil di tengah kalimat.
+**Kunci: B.** Awal kalimat, hari Rabu, nama Lina, dan kota Bogor kapital; hari dan mengunjungi tetap kecil.
 
-## 32. Sedang
+## 32. Sedang — ID 30904
 
-“Sepatu itu di letakkan didepan pintu.” Penulisan dua bagian yang tepat ialah ...
+“Sepatu itu di letakkan didepan pintu.” Manakah pasangan perbaikan sesuai fungsi kata?
 
-A. diletakkan; di depan
-B. diletakkan; didepan
-C. di letakkan; di depan
-D. di letakkan; didepan
+- **A.** diletakkan; di depan
+- **B.** diletakkan; didepan
+- **C.** di letakkan; di depan
+- **D.** di letakkan; didepan
 
-**Kunci: A.** Diletakkan ialah kata kerja berimbuhan di-, sedangkan di depan ialah keterangan tempat berkata depan di yang terpisah.
+**Kunci: A.** Diletakkan berimbuhan di-, sedangkan di depan menyatakan lokasi sehingga dipisahkan.
 
-## 33. Sedang
+## 33. Sedang — ID 30906
 
 Kalimat mana memakai koma perincian dengan tepat?
 
-A. Kami membawa tali kertas, dan, lem.
-B. Kami, membawa tali kertas dan lem.
-C. Kami membawa, tali kertas dan lem.
-D. Kami membawa tali, kertas, dan lem.
+- **A.** Kami membawa tali kertas, dan, lem.
+- **B.** Kami, membawa tali kertas dan lem.
+- **C.** Kami membawa, tali kertas dan lem.
+- **D.** Kami membawa tali, kertas, dan lem.
 
 **Kunci: D.** Tali, kertas, dan lem merupakan tiga unsur perincian yang dipisahkan koma; subjek dan predikat tidak dipisahkan koma tanpa alasan.
 
-## 34. Sedang
+## 34. Sedang — ID 30908
 
-Naskah berbunyi, “Apakah kamu melihat payungku.” Revisi mana mengubah tanda akhir tanpa mengubah isi pertanyaan?
+Naskah dialog: “Apakah kamu melihat payungku.” Editor akan memperbaiki hanya tanda akhir. Hasilnya ialah ...
 
-A. Apakah, kamu melihat payungku.
-B. Apakah kamu melihat payungku!
-C. Apakah kamu. melihat payungku?
-D. Apakah kamu melihat payungku?
+- **A.** Apakah kamu melihat payungku!
+- **B.** Apakah, kamu melihat payungku.
+- **C.** Apakah kamu. melihat payungku?
+- **D.** Apakah kamu melihat payungku?
 
-**Kunci: D.** Pertanyaan dengan apakah diakhiri tanda tanya; tidak diperlukan pemenggalan tambahan di tengah kalimat.
+**Kunci: D.** Tanya apakah diakhiri tanda tanya, tidak memerlukan koma/titik di tengah.
 
-## 35. Sedang
+## 35. Sedang — ID 30910
 
-Dua paragraf diacak. A: “Sesudah itu, kami menyiram tanah di sekelilingnya.” B: “Kami menanam satu bibit jambu di kebun.” Urutan yang memperjelas sesudah itu dan akhiran -nya ialah ...
+A: “Sesudah itu, kami menuliskan judul pada bagian depannya.” B: “Kami melipat selembar kertas menjadi kartu ucapan.” Mana susunan yang menjelaskan sesudah itu dan depannya?
 
-A. A saja tanpa B
-B. B dihapus agar A lebih ringkas
-C. A–B
-D. B–A
+- **A.** A–B
+- **B.** A saja
+- **C.** B saja
+- **D.** B–A
 
-**Kunci: D.** ParagrafB mengenalkan penanaman dan bibit, laluA menjelaskan kegiatan sesudahnya serta tanah di sekitar bibit tersebut.
+**Kunci: D.** B mengenalkan kartu dan lipatan, A menyatakan tahap berikut serta bagian depan kartu.
 
-## 36. Sedang
+## 36. Sedang — ID 30912
 
 Siska menulis nama tempat umum tanpa nama khusus: “Kami duduk di Taman dekat rumah.” Revisi yang sesuai ialah ...
 
-A. kami duduk di taman dekat rumah.
-B. Kami duduk ditaman dekat rumah.
-C. Kami duduk di taman dekat rumah.
-D. Kami Duduk di taman dekat Rumah.
+- **A.** kami duduk di taman dekat rumah.
+- **B.** Kami duduk ditaman dekat rumah.
+- **C.** Kami duduk di taman dekat rumah.
+- **D.** Kami Duduk di taman dekat Rumah.
 
 **Kunci: C.** Taman di sini kata umum, bukan unsur nama diri. Kata depan di tetap terpisah dan awal kalimat kapital.
 
-## 37. Sedang
+## 37. Sedang — ID 30914
 
 “Aku pergi ke luar kelas, lalu masuk lagi.” Apa alasan ke luar dipisah pada kalimat itu?
 
-A. semua kata yang terdiri atas dua suku kata harus dipisah
-B. ke menunjukkan arah menuju bagian luar
-C. ke merupakan imbuhan pada kata kerja luar
-D. luar adalah nama orang yang disembunyikan
+- **A.** semua kata yang terdiri atas dua suku kata harus dipisah
+- **B.** ke menunjukkan arah menuju bagian luar
+- **C.** ke merupakan imbuhan pada kata kerja luar
+- **D.** luar adalah nama orang yang disembunyikan
 
 **Kunci: B.** Ke luar menyatakan arah dan memakai kata depan; berbeda dari keluar sebagai kata kerja, misalnya ia keluar.
 
-## 38. Sedang
+## 38. Sedang — ID 30916
 
 “raka bertanya, ‘kapan kita pulang?’” Perbaikan kapital yang tepat ialah ...
 
-A. Raka Bertanya, “kapan kita pulang?”
-B. Raka bertanya, “Kapan kita pulang?”
-C. Raka bertanya, “kapan kita pulang?”
-D. raka bertanya, “Kapan Kita Pulang?”
+- **A.** Raka Bertanya, “kapan kita pulang?”
+- **B.** Raka bertanya, “Kapan kita pulang?”
+- **C.** Raka bertanya, “kapan kita pulang?”
+- **D.** raka bertanya, “Kapan Kita Pulang?”
 
 **Kunci: B.** Raka sebagai nama dan awal kalimat kapital; awal kalimat dalam petikan langsung Kapan juga kapital. Kata lain pada petikan tidak memerlukannya.
 
-## 39. Sedang
+## 39. Sedang — ID 30918
 
-Kalimat “ibu saya menanam cabai.” diperbaiki menjadi ...
+“ibu saya membaca cerita.” Perbaikan mana mengikuti aturan kapital tanpa mengubah kata umum menjadi kapital?
 
-A. ibu Saya menanam Cabai.
-B. Ibu Saya Menanam Cabai.
-C. Ibu saya menanam cabai.
-D. ibu saya Menanam cabai.
+- **A.** Ibu Saya Membaca Cerita.
+- **B.** ibu saya membaca Cerita.
+- **C.** Ibu saya membaca cerita.
+- **D.** ibu Saya membaca cerita.
 
-**Kunci: C.** Ibu kapital karena berada di awal kalimat. Saya, menanam, dan cabai merupakan kata umum di tengah kalimat sehingga tetap kecil.
+**Kunci: C.** Ibu berada di awal kalimat; saya, membaca, cerita tetap kecil.
 
-## 40. Sedang
+## 40. Sedang — ID 30920
 
 Judul “petualangan di kebun nenek” ditulis dengan tepat menjadi ...
 
-A. Petualangan di kebun nenek
-B. Petualangan Di Kebun Nenek
-C. petualangan di Kebun Nenek
-D. Petualangan di Kebun Nenek
+- **A.** Petualangan di kebun nenek
+- **B.** Petualangan Di Kebun Nenek
+- **C.** petualangan di Kebun Nenek
+- **D.** Petualangan di Kebun Nenek
 
 **Kunci: D.** Dalam judul, kata utama Petualangan, Kebun, dan Nenek diawali kapital; kata tugas di yang tidak berada di awal tetap kecil.
 
-## 41. Sedang
+## 41. Sedang — ID 30922
 
 “Di meja ada buku. Buku itu bersampul hijau. Buku itu adalah buku yang bersampul hijau.” Revisi paling ringkas tanpa kehilangan informasi ialah ...
 
-A. Di meja tidak ada buku yang disebut.
-B. Di meja ada buku tanpa sampul.
-C. Di meja ada buku bersampul hijau.
-D. Buku bersampul hijau tidak berada di meja.
+- **A.** Di meja tidak ada buku yang disebut.
+- **B.** Di meja ada buku tanpa sampul.
+- **C.** Di meja ada buku bersampul hijau.
+- **D.** Buku bersampul hijau tidak berada di meja.
 
 **Kunci: C.** Informasi pokoknya satu buku, letak di meja, dan sampul hijau. Kunci menggabungkan tanpa mengulang atau mengubah ketiga fakta.
 
-## 42. Sedang
+## 42. Sedang — ID 30924
 
-“Ayah membawa keranjang. Ia memasukkannya ke bagasi.” Rujukan -nya pada memasukkannya ialah ...
+“Ayah membawa map. Ia meletakkannya di meja.” Kata -nya pada meletakkannya merujuk pada ...
 
-A. waktu keberangkatan
-B. bagasi
-C. keranjang
-D. Ayah
+- **A.** Ayah
+- **B.** meja
+- **C.** map
+- **D.** waktu kegiatan
 
-**Kunci: C.** Benda yang dibawa kemudian dimasukkan ialah keranjang; ia merujuk Ayah sebagai pelaku.
+**Kunci: C.** Map adalah benda yang telah dibawa dan diletakkan; Ia merujuk Ayah.
 
-## 43. Sedang
+## 43. Sedang — ID 30926
 
 Kalimat “Kami berangkat dari kota malang pada bulan juni.” memerlukan kapital pada ...
 
-A. semua kata tanpa kecuali
-B. Malang dan Juni
-C. kota dan bulan saja
-D. berangkat dan dari
+- **A.** semua kata tanpa kecuali
+- **B.** Malang dan Juni
+- **C.** kota dan bulan saja
+- **D.** berangkat dan dari
 
 **Kunci: B.** Malang ialah nama kota dan Juni nama bulan. Kata kota serta bulan hanya nama jenis di tengah kalimat.
 
-## 44. Sedang
+## 44. Sedang — ID 30928
 
-“Dita membawa pensil. Setelah itu, kami merautnya.” Agar rujukan jelas, kata yang sebaiknya dipertahankan sebelum -nya ialah ...
+“Dita membawa pensil. Kemudian kami merautnya.” Editor ingin mengganti -nya dengan nama benda agar rujukan lebih jelas. Kalimat pengganti yang tepat ialah ...
 
-A. kami sebagai nama tempat
-B. Dita sebagai benda yang diraut
-C. setelah sebagai nama alat
-D. pensil sebagai benda yang diraut
+- **A.** Kemudian Dita meraut kami.
+- **B.** Kemudian kami meraut Dita.
+- **C.** Kemudian kami membawa pensil yang lain.
+- **D.** Kemudian kami meraut pensil itu.
 
-**Kunci: D.** Merautnya merujuk pensil yang sudah dikenalkan. Dita serta kami adalah pelaku, bukan benda yang diraut.
+**Kunci: D.** Pensil merupakan benda yang dirujuk; pelaku kami serta tindakan meraut tidak berubah.
 
-## 45. Sedang
+## 45. Sedang — ID 30930
 
 “Kami membaca cerita di perpustakaan. Sementara itu, kelompok lain menggambar di kelas.” Ungkapan sementara itu menunjukkan ...
 
-A. kelompok yang menggambar belum pernah hadir
-B. dua kegiatan berlangsung pada waktu yang sama
-C. cerita harus dibaca sebelum kelas dibangun
-D. kegiatan kedua pasti terjadi sehari kemudian
+- **A.** kelompok yang menggambar belum pernah hadir
+- **B.** dua kegiatan berlangsung pada waktu yang sama
+- **C.** cerita harus dibaca sebelum kelas dibangun
+- **D.** kegiatan kedua pasti terjadi sehari kemudian
 
 **Kunci: B.** Sementara itu menghubungkan kegiatan yang berlangsung bersamaan, bukan urutan hari berikutnya.
 
-## 46. Sedang
+## 46. Sedang — ID 30932
 
-Perbaikan kalimat “Biji itu di tanam didalam pot.” ialah ...
+Draf: “Kartu itu di simpan didalam kotak.” Perbaikan paling tepat adalah ...
 
-A. Biji itu di tanam di dalam pot.
-B. Biji itu ditanam didalam pot.
-C. Biji itu diTanam diDalam pot.
-D. Biji itu ditanam di dalam pot.
+- **A.** Kartu itu disimpan didalam kotak.
+- **B.** Kartu itu di simpan di dalam kotak.
+- **C.** Kartu itu diSimpan di Dalam kotak.
+- **D.** Kartu itu disimpan di dalam kotak.
 
-**Kunci: D.** Ditanam merupakan kata kerja berimbuhan, sedangkan di dalam menunjukkan tempat dan ditulis terpisah.
+**Kunci: D.** Disimpan ialah verba berimbuhan; di dalam kotak adalah keterangan tempat.
 
-## 47. Sedang
+## 47. Sedang — ID 30934
 
 Penulisan daftar benda “buku penggaris penghapus” yang dimasukkan ke satu kalimat paling tepat ialah ...
 
-A. Aku membawa buku, penggaris dan, penghapus.
-B. Aku membawa buku, penggaris, dan penghapus.
-C. Aku membawa, buku penggaris dan penghapus.
-D. Aku membawa buku penggaris, dan, penghapus.
+- **A.** Aku membawa buku, penggaris dan, penghapus.
+- **B.** Aku membawa buku, penggaris, dan penghapus.
+- **C.** Aku membawa, buku penggaris dan penghapus.
+- **D.** Aku membawa buku penggaris, dan, penghapus.
 
 **Kunci: B.** Koma ditempatkan di antara unsur perincian, termasuk sebelum dan pada unsur terakhir dalam perincian tiga benda.
 
-## 48. Sedang
+## 48. Sedang — ID 30936
 
-A: “Di tempat itu kami bertemu penjaga kebun.” B: “Kami berjalan dari gerbang menuju rumah kaca.” Jika tempat itu dimaksudkan rumah kaca, urutan mana paling jelas?
+A: “Di ruang itu kami melihat karya kelompok lain.” B: “Kami memasuki ruang seni setelah membaca petunjuk pameran.” Jika ruang itu merujuk ruang seni, urutan yang paling jelas adalah ...
 
-A. B–A
-B. B dihapus tanpa memperkenalkan tempat lain
-C. A diulang dua kali tanpa B
-D. A–B
+- **A.** B–A
+- **B.** A–B
+- **C.** A saja tanpa B
+- **D.** B saja tanpa A
 
-**Kunci: A.** Rumah kaca perlu dikenalkan sebelum dirujuk dengan di tempat itu. UrutanB–A menyediakan rujukan yang jelas.
+**Kunci: A.** Ruang seni perlu dikenalkan sebelum rujukan ruang itu.
 
-## 49. Sedang
+## 49. Sedang — ID 30938
 
 “Aku melihat Danau Toba dari kejauhan.” Mengapa Danau diawali kapital, berbeda dari danau dalam “Ada danau di sana”?
 
-A. Danau merupakan bagian nama geografi Danau Toba
-B. setiap tempat yang terlihat dari jauh selalu kapital
-C. semua kata setelah melihat harus kapital
-D. danau hanya boleh ditulis kecil pada pertanyaan
+- **A.** Danau merupakan bagian nama geografi Danau Toba
+- **B.** setiap tempat yang terlihat dari jauh selalu kapital
+- **C.** semua kata setelah melihat harus kapital
+- **D.** danau hanya boleh ditulis kecil pada pertanyaan
 
 **Kunci: A.** Pada Danau Toba, unsur Danau menjadi bagian nama diri; pada ada danau, kata itu hanya menyatakan jenis bentang alam.
 
-## 50. Sedang
+## 50. Sedang — ID 30940
 
 Naskah sudah berbunyi “Karya itu dipajang di dinding.” Dani ingin menyatukan semua di dengan kata berikutnya. Penilaian mana tepat?
 
-A. Dipajang tetap serangkai, tetapi di dinding tetap terpisah karena menunjukkan tempat.
-B. Dipajang harus dipisah, tetapi di dinding harus dirangkai karena menunjukkan tempat.
-C. Keduanya harus dirangkai sebab di selalu merupakan imbuhan kata kerja.
-D. Keduanya harus dipisah sebab semua bentuk di selalu menyatakan tempat.
+- **A.** Dipajang tetap serangkai, tetapi di dinding tetap terpisah karena menunjukkan tempat.
+- **B.** Dipajang harus dipisah, tetapi di dinding harus dirangkai karena menunjukkan tempat.
+- **C.** Keduanya harus dirangkai sebab di selalu merupakan imbuhan kata kerja.
+- **D.** Keduanya harus dipisah sebab semua bentuk di selalu menyatakan tempat.
 
 **Kunci: A.** Di pada dipajang merupakan imbuhan kata kerja, sedangkan di dinding ialah kata depan tempat. Usulan menyamakan semua penulisan di mengabaikan perbedaan fungsi itu.
 
-## 51. Sedang
+## 51. Sedang — ID 30942
 
 “Besok kami bertemu pada hari minggu.” Revisi yang tidak mengubah maksud ialah ...
 
-A. Besok Kami Bertemu Pada Hari Minggu.
-B. Besok kami bertemu pada Hari minggu.
-C. Besok kami bertemu pada hari Minggu.
-D. besok kami bertemu pada hari Minggu.
+- **A.** Besok Kami Bertemu Pada Hari Minggu.
+- **B.** Besok kami bertemu pada Hari minggu.
+- **C.** Besok kami bertemu pada hari Minggu.
+- **D.** besok kami bertemu pada hari Minggu.
 
 **Kunci: C.** Minggu nama hari dan memakai kapital; awal kalimat sudah benar. Kata umum yang lain di tengah kalimat tidak perlu diubah.
 
-## 52. Sedang
+## 52. Sedang — ID 30944
 
-“Aku membuka tas. Setelah itu, pensil kusimpan kembali setelah selesai dipakai.” Catatan penulis memastikan pensil digunakan setelah tas dibuka dan sebelum disimpan. Bagian kegiatan yang belum diceritakan secara jelas ialah ...
+“Aku membuka buku gambar. Setelah selesai, buku kusimpan kembali.” Penulis memastikan ia menggambar sebuah taman di antara kedua peristiwa. Kalimat sisipan mana melengkapi tahap yang hilang?
 
-A. kegiatan memakai pensil di antara membuka tas dan menyimpannya
-B. penjelasan harga pensil meskipun urutan pemakaiannya belum diceritakan
-C. penjelasan tempat menyimpan tas yang tidak menyebut pemakaian pensil
-D. penjelasan warna tas tanpa melengkapi kegiatan menggunakan pensil
+- **A.** Kugambar taman pada halaman kosong buku itu.
+- **B.** Buku itu memiliki sampul berwarna ungu.
+- **C.** Aku menyimpan buku sebelum membukanya.
+- **D.** Aku melihat taman pada foto orang lain.
 
-**Kunci: A.** Frasa setelah selesai dipakai memerlukan kegiatan pemakaian yang belum dijelaskan. Harga, warna tas, atau letak penyimpanan tas tidak mengisi tahap menggunakan pensil di antara membuka tas dan menyimpannya.
+**Kunci: A.** Menggambar taman mengisi kegiatan di antara membuka dan menyimpan.
 
-## 53. Sedang
+## 53. Sedang — ID 30946
 
-Kalimat “Kami ke taman. Di sana kami bermain. Di taman itu kami bermain.” mengulang informasi yang sama. Revisi mana menjaga tempat dan kegiatan?
+Draf mencatat “Kami ke ruang baca. Di sana kami membaca cerita. Di ruang baca itu kami membaca cerita.” Revisi ringkas mana menjaga tempat dan kegiatan?
 
-A. Kami ke taman dan bermain di sana.
-B. Kami ke taman tanpa melakukan kegiatan apa pun.
-C. Kami bermain di rumah setelah taman ditutup.
-D. Kami tidak pernah tiba di taman.
+- **A.** Kami ke ruang baca dan membaca cerita di sana.
+- **B.** Kami membaca cerita di ruang seni.
+- **C.** Kami ke ruang baca tanpa membaca cerita.
+- **D.** Kami ke ruang baca dua kali untuk membaca cerita.
 
-**Kunci: A.** Kunci mempertahankan tujuan taman dan kegiatan bermain sekali saja, sedangkan opsi lain mengubah tempat atau isi kegiatan.
+**Kunci: A.** Informasi ruang baca dan membaca cerita cukup satu kali, tanpa menambah kunjungan.
 
-## 54. Sedang
+## 54. Sedang — ID 30948
 
 “Aku membaca teks berbahasa indonesia, lalu menuliskan nama kota semarang.” Kapital yang sesuai pada dua nama itu ialah ...
 
-A. bahasa dan semarang
-B. indonesia dan Kota
-C. Bahasa dan Kota
-D. Indonesia dan Semarang
+- **A.** bahasa dan semarang
+- **B.** indonesia dan Kota
+- **C.** Bahasa dan Kota
+- **D.** Indonesia dan Semarang
 
 **Kunci: D.** Indonesia ialah nama bahasa dan Semarang nama kota,sehingga awal keduanya kapital. Berbahasa dan kota merupakan kata umum yang tidak perlu kapital di tengah kalimat.
 
-## 55. Sedang
+## 55. Sedang — ID 69912
 
-Tulisan pada poster terbaca dari dekat tetapi tidak dari barisan belakang. Perbaikan yang paling berkaitan dengan masalah itu ialah ...
+Poster laporan memakai judul berukuran besar, tetapi angka hasil pengamatan terlalu kecil untuk dibaca dari belakang. Perbaikan langsung yang diperlukan ialah ... .
 
-A. menutup poster dengan buku
-B. membaca lebih cepat
-C. menambah warna tanpa mengubah ukuran
-D. memperbesar tulisan utama dan memeriksa dari tempat pendengar
+- **A.** perbesar judul saja dan pertahankan ukuran angka
+- **B.** tambahkan hiasan di sekitar setiap angka tanpa memeriksa jarak
+- **C.** letakkan poster lebih jauh supaya terlihat seluruhnya
+- **D.** perbesar angka penting dan uji keterbacaan poster dari barisan belakang
 
-**Kunci: D.** Masalahnya keterbacaan dari jarak pendengar, sehingga ukuran dan pemeriksaan jarak perlu diperbaiki.
+**Kunci: D.** Masalah yang disebut adalah keterbacaan angka, bukan judul. Perbesaran angka dan pemeriksaan dari posisi pendengar menargetkan masalah tersebut.
 
-## 56. Sedang
+## 56. Sedang — ID 69914
 
-Laporan dimulai dengan rincian angka, tetapi topiknya belum disebut. Agar pendengar lebih mudah mengikuti, pembicara perlu ...
+Pembicara membuka presentasi dengan “Empat, enam, dan sebelas.” Pendengar belum mengetahui benda yang dihitung. Kalimat pengantar terbaik sebelum angka itu ialah ... .
 
-A. menyebut angka lebih cepat
-B. menambah cerita tidak berkaitan
-C. mengenalkan objek dan tujuan sebelum rincian
-D. menghapus seluruh rincian yang benar
+- **A.** Empat merupakan salah satu angka yang mudah diingat.
+- **B.** Angka berikutnya akan disampaikan secepat mungkin.
+- **C.** Kami menghitung jumlah buku pada tiga rak ruang baca, yaitu rak A, B, dan C.
+- **D.** Semua angka ini berlaku untuk seluruh ruang di sekolah.
 
-**Kunci: C.** Topik serta tujuan memberi konteks bagi rincian yang akan disampaikan.
+**Kunci: C.** Pengantar perlu menyebut objek hitungan dan kategori yang akan dijelaskan. Urutan angka kemudian dapat dikaitkan dengan masing-masing rak.
 
-## 57. Sedang
+## 57. Sedang — ID 69916
 
-Teks laporan tertulis “tiga pot belum disiram”. Saat presentasi, pembicara mengucapkan “semua pot sudah disiram”. Apa yang perlu diperbaiki?
+Naskah yang telah diperiksa mencatat empat pot tampak kering dan enam lembap. Saat berlatih, pembicara mengatakan enam kering dan empat lembap. Catatan dan poster telah sesuai. Apa perbaikan yang diperlukan?
 
-A. catatan dihapus tanpa pemeriksaan
-B. ucapan disesuaikan dengan catatan yang telah diperiksa
-C. jumlah pot ditambah berdasarkan perkiraan
-D. pendengar diminta mengabaikan perbedaan
+- **A.** ubah naskah serta poster agar cocok dengan ucapan yang keliru
+- **B.** betulkan ucapan menjadi empat kering dan enam lembap
+- **C.** sebut semua sepuluh pot lembap agar mudah diingat
+- **D.** hilangkan rincian kering dan lembap tanpa alasan
 
-**Kunci: B.** Penyampaian perlu setia pada informasi yang telah dicatat.
+**Kunci: B.** Pembicara menukar kelompok jumlah. Perbaiki ucapan berdasarkan naskah dan poster yang telah diperiksa.
 
-## 58. Sedang
+## 58. Sedang — ID 69918
 
-Pendengar meminta penjelasan istilah yang belum dipahami. Tanggapan yang tepat ialah ...
+Pendengar belum memahami kata “durasi” pada laporan kegiatan membaca. Pembicara hendak menggunakan bahasa yang lebih sederhana. Penjelasan tepat adalah ... .
 
-A. mengulang istilah lebih keras tanpa penjelasan
-B. mengejek karena belum tahu
-C. mengganti dengan arti yang berbeda
-D. menjelaskan dengan kata yang lebih dikenal sambil menjaga makna
+- **A.** waktu atau jam saat kegiatan mulai, tanpa memperhatikan akhir
+- **B.** jumlah peserta yang mengikuti kegiatan
+- **C.** banyaknya kegiatan berbeda pada satu hari
+- **D.** lamanya suatu kegiatan berlangsung, misalnya membaca selama sepuluh menit
 
-**Kunci: D.** Penjelasan disesuaikan kemampuan pendengar tanpa mengubah isi.
+**Kunci: D.** Durasi berarti lama berlangsungnya kegiatan, berbeda dengan waktu mulai dan jumlah peserta.
 
-## 59. Sedang
+## 59. Sedang — ID 69920
 
-Dua anggota kelompok akan menyampaikan laporan. Agar tidak saling memotong, mereka perlu ...
+Alya menjelaskan tujuan serta cara pengamatan; Bimo menjelaskan hasil dan kesimpulan. Kalimat peralihan yang membuat pembagian mereka runtut adalah ... .
 
-A. berbicara bersamaan sepanjang waktu
-B. membagi bagian dan menyepakati tanda pergantian
-C. menyembunyikan naskah satu sama lain
-D. membiarkan pendengar menebak giliran
+- **A.** Untuk memulai lagi, Bimo akan menjelaskan tujuan yang sama dari awal.
+- **B.** Itulah cara kami melakukan pengamatan. Selanjutnya, Bimo akan menyampaikan hasilnya.
+- **C.** Kami telah menarik kesimpulan sebelum menampilkan hasil.
+- **D.** Alya dan Bimo akan mengucapkan seluruh bagian berikutnya bersama-sama.
 
-**Kunci: B.** Pembagian serta tanda pergantian membantu laporan tersampaikan runtut.
+**Kunci: B.** Peralihan menandai akhir penjelasan cara dan mengantar pembicara kedua ke bagian hasil yang sesuai.
 
-## 60. Sedang
+## 60. Sedang — ID 69922
 
-Pembicara menunjuk gambar pot A, tetapi menjelaskan keadaan pot B. Apa perbaikan yang diperlukan?
+Di poster ada denah rak A dan B. Saat menjelaskan bahwa buku cerita berada di rak B, pembicara menunjuk rak A. Apa yang sebaiknya diperbaiki?
 
-A. mengubah semua data agar sama
-B. memperkeras suara saja
-C. menambah hiasan gambar
-D. menyamakan gambar yang ditunjuk dengan objek yang sedang dijelaskan
+- **A.** ubah nama rak di poster tanpa memeriksa catatan
+- **B.** tetap tunjuk A tetapi tambahkan angka yang lebih besar
+- **C.** pindahkan semua buku ke A supaya ucapan terdengar benar
+- **D.** tunjuk rak B saat menjelaskan buku cerita di rak B
 
-**Kunci: D.** Hubungan penunjukan gambar dan isi penjelasan perlu tepat.
+**Kunci: D.** Rujukan visual perlu sesuai objek yang disebut. Tidak ada alasan mengubah data yang sudah benar.
 
-## 61. Sulit
+## 61. Sulit — ID 30962
 
-Tiga paragraf diacak. A: “Sesudah kartunya selesai, kami memasukkannya ke kotak.” B: “Pada hari senin kami mengumpulkan daun untuk membuat kartu.” C: “Daun-daun itu kami tempelkan pada kertas, lalu menulis ucapan.” Pilihan mana sekaligus memperbaiki urutan dan ejaan nama hari?
 
-A. C–B–A; semua penulisan nama hari dibiarkan
-B. B–C–A; hari diubah menjadi Hari, senin tetap kecil
-C. B–C–A; senin diubah menjadi Senin
-D. B–A–C; senin diubah menjadi Senin
 
-**Kunci: C.** B mengenalkan daun, C merujuk daun itu dan menyelesaikan kartu, A menyatakan sesudah kartu selesai. Nama hari harus Senin. Hanya kunci memenuhi dua hubungan rujukan dan aturan kapital sekaligus.
+![Ilustrasi soal](gambar/revisi-indo3-ejaan-061.png)
 
-## 62. Sulit
+
+Tiga kartu teks A, B, dan C membentuk cerita membuat kartu ucapan. Mana catatan revisi yang membetulkan urutan sekaligus kapital nama hari?
+
+- **A.** Urutkan B–A–C; ubah senin menjadi Senin.
+- **B.** Urutkan C–B–A; biarkan senin kecil.
+- **C.** Urutkan B–C–A; ubah senin menjadi Senin.
+- **D.** Urutkan B–C–A; ubah hari menjadi Hari, biarkan senin kecil.
+
+**Kunci: C.** B menyiapkan kertas, C merujuk kertas itu dan menulis ucapan, A menyimpan kartu yang sudah selesai. Senin sebagai nama hari perlu kapital.
+
+## 62. Sulit — ID 30964
 
 Penyunting hanya boleh memperbaiki ejaan, tanpa mengubah pelaku, tempat, atau hari. Naskah: “pada hari jumat, riko meletakkan buku diatas meja.” Revisi mana memenuhi batas itu?
 
-A. Pada hari Kamis, Riko meletakkan buku di atas meja.
-B. Pada hari Jumat, Riko meletakkan buku di atas meja.
-C. Pada hari Jumat, Riko meletakkan buku di bawah meja.
-D. Pada hari Jumat, Rico meletakkan buku di atas meja.
+- **A.** Pada hari Kamis, Riko meletakkan buku di atas meja.
+- **B.** Pada hari Jumat, Riko meletakkan buku di atas meja.
+- **C.** Pada hari Jumat, Riko meletakkan buku di bawah meja.
+- **D.** Pada hari Jumat, Rico meletakkan buku di atas meja.
 
 **Kunci: B.** Kunci memperbaiki awal kalimat, nama hari, nama Riko, dan di atas tanpa mengganti isi. Rico bukan perbaikan kapital nama Riko; bawah dan Kamis mengubah tempat atau hari kejadian.
 
-## 63. Sulit
+## 63. Sulit — ID 30966
 
 Catatan fakta: Adit meminjam buku dari Nala pada Selasa dan mengembalikannya pada Kamis. Kalimat mana sudah benar ejaannya tetapi tetap perlu ditolak karena mengubah fakta?
 
-A. Nala meminjamkan buku kepada Adit, lalu menerimanya kembali pada Kamis.
-B. Pada Selasa, Adit meminjam buku dari Nala.
-C. Pada Kamis, Nala mengembalikan buku yang dipinjamnya dari Adit.
-D. Buku pinjaman itu dikembalikan Adit pada Kamis.
+- **A.** Nala meminjamkan buku kepada Adit, lalu menerimanya kembali pada Kamis.
+- **B.** Pada Selasa, Adit meminjam buku dari Nala.
+- **C.** Pada Kamis, Nala mengembalikan buku yang dipinjamnya dari Adit.
+- **D.** Buku pinjaman itu dikembalikan Adit pada Kamis.
 
 **Kunci: C.** Semua pilihan dapat ditulis dengan ejaan benar, tetapi kunci menukar peminjam serta pemberi pinjaman. Revisi perlu memeriksa isi selain kapital dan tanda baca; tiga kalimat lain menjaga pelaku serta waktu.
 
-## 64. Sulit
+## 64. Sulit — ID 30968
 
 Dua bagian cerita hendak memakai keluar dan ke luar dengan fungsi berbeda: (1) “Kami ... dari ruang kelas.” (2) “Kami membawa kursi ... ruangan.” Pengisian mana mempertahankan kata kerja pada 1 dan arah tempat pada 2?
 
-A. ke luar; keluar
-B. keluar; ke luar
-C. ke luar; ke luar
-D. keluar; keluar
+- **A.** ke luar; keluar
+- **B.** keluar; ke luar
+- **C.** ke luar; ke luar
+- **D.** keluar; keluar
 
 **Kunci: B.** Pada 1, keluar menjadi kata kerja yang diikuti dari. Pada 2 sudah ada kata kerja membawa dan bagian kosong menunjukkan arah ke luar ruangan. Pilihan lain menukar fungsi atau mengabaikan salah satu perbedaan penulisan.
 
-## 65. Sulit
+## 65. Sulit — ID 30970
 
-Paragraf pengalaman berisi: (1) Kami menyiapkan pot kosong. (2) Pot itu diisi tanah. (3) Setelah bibit ditanam, kami menyiramnya. (4) Kami memasukkan bibit ke tanah. Ejaan sudah benar. Satu perpindahan mana membuat seluruh urutan runtut?
+Paragraf: (1) Kami menyiapkan lembar poster. (2) Judul dituliskan di bagian atas. (3) Setelah judul dan gambar selesai, poster dipajang. (4) Kami menggambar pemandangan di bawah judul. Ejaan sudah benar. Perpindahan mana membuat semua peristiwa runtut?
 
-A. pindahkan kalimat 1 ke sesudah kalimat 4
-B. pindahkan kalimat 4 ke sebelum kalimat 3
-C. pindahkan kalimat 3 ke sebelum kalimat 2
-D. pindahkan kalimat 2 ke sesudah kalimat 3
+- **A.** Pindahkan kalimat 1 ke sesudah kalimat 4.
+- **B.** Pindahkan kalimat 4 ke sebelum kalimat 3.
+- **C.** Pindahkan kalimat 3 ke sebelum kalimat 2.
+- **D.** Pindahkan kalimat 2 ke sesudah kalimat 3.
 
-**Kunci: B.** Pot perlu siap dan berisi tanah sebelum bibit dimasukkan. Kegiatan setelah bibit ditanam pada 3 harus mengikuti 4. Memindahkan 4 sebelum 3 menghasilkan 1–2–4–3; tiga perpindahan lain tidak memenuhi hubungan itu.
+**Kunci: B.** 1–2–4–3 menyiapkan lembar, menulis judul, menggambar di bawah judul, lalu memajang setelah selesai.
 
-## 66. Sulit
+## 66. Sulit — ID 30972
 
 Kalimat tanya langsung diikuti penjelas penutur. Penulisan mana mengikuti aturan awal petikan, tanda tanya, dan pemisahnya?
 
-A. “di mana kita berkumpul?” tanya Nara.
-B. “Di mana kita berkumpul?,” tanya Nara.
-C. “Di mana kita berkumpul?”, tanya Nara.
-D. “Di mana kita berkumpul?” tanya Nara.
+- **A.** “di mana kita berkumpul?” tanya Nara.
+- **B.** “Di mana kita berkumpul?,” tanya Nara.
+- **C.** “Di mana kita berkumpul?”, tanya Nara.
+- **D.** “Di mana kita berkumpul?” tanya Nara.
 
 **Kunci: D.** Awal petikan Di kapital. Tanda tanya berada di dalam petikan. Petikan yang sudah berakhir dengan tanda tanya tidak diberi koma lagi sebelum tanya Nara.
 
-## 67. Sulit
+## 67. Sulit — ID 30974
 
-ParagrafA: “Alat itu kami masukkan kembali ke kotak setelah selesai dipakai.” B: “Kotak tersebut lalu disimpan di lemari.” C: “Di sana, kami memakai dua sekop kecil untuk menanam.” D: “Pagi itu kami menuju halaman bersama guru.” Urutan mana memperkenalkan tempat, alat, dan kotak sebelum rujukannya?
+A: “Alat itu kami masukkan kembali ke kotak setelah dipakai.” B: “Kotak tersebut disimpan di lemari.” C: “Di sana kami memakai pensil warna untuk menggambar.” D: “Pagi itu kami berada di ruang seni bersama guru.” Susunan mana mengenalkan tempat, alat, dan kotak sebelum rujukannya?
 
-A. D–A–C–B
-B. C–D–A–B
-C. D–C–A–B
-D. D–C–B–A
+- **A.** D–A–C–B
+- **B.** C–D–A–B
+- **C.** D–C–A–B
+- **D.** D–C–B–A
 
-**Kunci: C.** D memperkenalkan halaman yang dirujuk dengan Di sana padaC. C mengenalkan sekop,A mengembalikan alat dan memperkenalkan kotak,B merujuk kotak tersebut. UrutanD–C–A–B menjaga ketiga pengantar sebelum rujukannya; tiga alternatif melanggar sedikitnya satu hubungan.
+**Kunci: C.** D memperkenalkan ruang seni, C memakai Di sana dan mengenalkan pensil, A merujuk alat serta kotak, B merujuk kotak.
 
-## 68. Sulit
+## 68. Sulit — ID 30976
 
 Judul karangan ialah “bermain di taman kota”. Dalam isi, taman kota itu disebut sebagai tempat umum tanpa nama khusus. Pasangan revisi mana membedakan aturan judul dan kalimat biasa?
 
-A. judul Bermain di Taman Kota; isi Kami bermain di taman kota.
-B. judul Bermain Di Taman Kota; isi Kami bermain di taman kota.
-C. judul Bermain di Taman Kota; isi Kami bermain di Taman Kota.
-D. judul bermain di taman kota; isi Kami bermain di taman kota.
+- **A.** judul Bermain di Taman Kota; isi Kami bermain di taman kota.
+- **B.** judul Bermain Di Taman Kota; isi Kami bermain di taman kota.
+- **C.** judul Bermain di Taman Kota; isi Kami bermain di Taman Kota.
+- **D.** judul bermain di taman kota; isi Kami bermain di taman kota.
 
 **Kunci: A.** Kata utama judul memakai kapital dan di tetap kecil. Pada isi, taman kota yang bukan nama khusus ditulis kecil. Opsi lain menyamakan semua aturan atau menganggap tempat umum itu nama diri.
 
-## 69. Sulit
+## 69. Sulit — ID 30978
 
 “Lina memberikan kartu kepada Sari dihalaman. Ia membacanya di sana.” Penulis menjelaskan bahwa Sari yang membaca. Revisi mana sekaligus membetulkan penulisan tempat dan memperjelas pelaku, tanpa menukar pemberi kartu?
 
-A. Lina memberikan kartu kepada Sari di halaman. Sari membacanya di sana.
-B. Lina memberikan kartu kepada Sari dihalaman. Sari membacanya di sana.
-C. Lina memberikan kartu kepada Sari di halaman. Lina membacanya di sana.
-D. Sari memberikan kartu kepada Lina di halaman. Sari membacanya di sana.
+- **A.** Lina memberikan kartu kepada Sari di halaman. Sari membacanya di sana.
+- **B.** Lina memberikan kartu kepada Sari dihalaman. Sari membacanya di sana.
+- **C.** Lina memberikan kartu kepada Sari di halaman. Lina membacanya di sana.
+- **D.** Sari memberikan kartu kepada Lina di halaman. Sari membacanya di sana.
 
 **Kunci: A.** Di halaman harus terpisah. Menyebut Sari menghilangkan ambiguitas ia dengan tetap menjaga Lina sebagai pemberi. Setiap pengecoh mengubah pembaca, pemberi, atau membiarkan salah ejaan tempat.
 
-## 70. Sulit
+## 70. Sulit — ID 30980
 
-Empat paragraf: A: “Dari laporan itu, kami tahu pot paling dekat jendela lebih cepat kering.” B: “Kami meletakkan dua pot di tempat berbeda.” C: “Setelah membandingkan catatan, kami menuliskan laporan.” D: “Setiap sore kami mencatat keadaan tanah pada kedua pot.” Urutan mana mengikuti asal data sampai simpulan?
+A: “Dari laporan itu, kami tahu judul B dapat dibaca oleh tiga pembaca uji.” B: “Kami memperlihatkan dua rancangan judul kepada pembaca uji.” C: “Setelah membandingkan catatan, kami menulis laporan.” D: “Kami mencatat apakah setiap pembaca dapat membaca kedua judul.” Urutan mana menelusuri data hingga simpulan?
 
-A. B–D–A–C
-B. B–C–D–A
-C. B–D–C–A
-D. D–B–C–A
+- **A.** B–D–A–C
+- **B.** B–C–D–A
+- **C.** B–D–C–A
+- **D.** D–B–C–A
 
-**Kunci: C.** Pot dikenalkan dan ditempatkan padaB, keadaannya dicatat padaD, catatan dibandingkan menjadi laporanC, lalu laporan dirujuk padaA. Tiga pilihan lain mendahulukan catatan, objek, atau rujukan laporan sebelum tahap pendukungnya.
+**Kunci: C.** B mengenalkan pengujian; D mencatat hasil; C menyusun laporan dari data; A merujuk laporan setelah ditulis.
 
-## 71. Sulit
+## 71. Sulit — ID 30982
 
 Periksa tiga kalimat: (1) “Aku belajar bahasa Sunda.” (2) “Kami mengunjungi kota yogyakarta.” (3) “Pada hari selasa, kelas kami berlatih.” Pasangan kalimat yang memerlukan perbaikan nama diri ialah ...
 
-A. 1 dan 2
-B. 2 dan 3
-C. hanya 1
-D. 1 dan 3
+- **A.** 1 dan 2
+- **B.** 2 dan 3
+- **C.** hanya 1
+- **D.** 1 dan 3
 
 **Kunci: B.** Sunda sudah kapital sebagai nama bahasa; bahasa tetap kecil. Yogyakarta sebagai nama kota dan Selasa sebagai nama hari harus kapital. Kata kota, hari, dan kelas tidak perlu dijadikan kapital di tengah kalimat.
 
-## 72. Sulit
+## 72. Sulit — ID 30984
 
-“Kertas itu di potong diatas meja, lalu potongannya di masukkan kedalam kotak.” Kelompok perubahan mana membetulkan seluruh penulisan di-/di dan ke pada kalimat itu?
+Draf: “Kartu itu di susun diatas meja, lalu di masukkan kedalam kotak.” Pilih empat perbaikan yang sesuai urutan bagian yang salah.
 
-A. dipotong; diatas; dimasukkan; ke dalam
-B. di potong; di atas; dimasukkan; kedalam
-C. dipotong; di atas; dimasukkan; ke dalam
-D. dipotong; di atas; di masukkan; ke dalam
+- **A.** disusun; diatas; dimasukkan; ke dalam
+- **B.** di susun; di atas; dimasukkan; kedalam
+- **C.** disusun; di atas; dimasukkan; ke dalam
+- **D.** disusun; di atas; di masukkan; ke dalam
 
-**Kunci: C.** Dipotong dan dimasukkan ialah kata kerja berimbuhan. Di atas dan ke dalam menunjukkan tempat atau arah sehingga terpisah. Setiap alternatif lain membiarkan sedikitnya satu fungsi ditulis tidak sesuai.
+**Kunci: C.** Disusun dan dimasukkan berimbuhan, di atas dan ke dalam kata depan yang terpisah.
 
-## 73. Sulit
+## 73. Sulit — ID 30986
 
 Pesan harus tetap menyatakan latihan pada Rabu, bukan Kamis, dan tempatnya ruang baca. Draf: “latihan dilaksanakan pada hari rabu diruang baca.” Revisi mana mengoreksi ejaan tanpa mengubah dua informasi inti?
 
-A. Latihan di laksanakan pada hari Rabu di ruang baca.
-B. Latihan dilaksanakan pada hari Rabu di ruang kelas.
-C. Latihan dilaksanakan pada hari Kamis di ruang baca.
-D. Latihan dilaksanakan pada hari Rabu di ruang baca.
+- **A.** Latihan di laksanakan pada hari Rabu di ruang baca.
+- **B.** Latihan dilaksanakan pada hari Rabu di ruang kelas.
+- **C.** Latihan dilaksanakan pada hari Kamis di ruang baca.
+- **D.** Latihan dilaksanakan pada hari Rabu di ruang baca.
 
 **Kunci: D.** Kunci mempertahankan Rabu serta ruang baca, memperbaiki kapital dan kata depan tempat. Kamis atau ruang kelas mengubah isi; di laksanakan salah memisahkan imbuhan di- pada dilaksanakan.
 
-## 74. Sulit
+## 74. Sulit — ID 30988
 
-Paragraf pertama: “Saat hendak menempel label, kami melihat beberapa nama tanaman tertukar.” Paragraf terakhir: “Sesudah diperiksa, kami memasang label sesuai nama yang benar.” Kalimat penghubung mana menjelaskan pemeriksaan tanpa menganggap semua label salah?
+Pembuka: “Saat hendak memasang label, kami melihat beberapa judul gambar tertukar.” Penutup: “Setelah diperiksa, label dipasang sesuai gambar.” Kalimat mana mengisi pemeriksaan tanpa menganggap seluruh label keliru?
 
-A. Kami mengganti semua nama tanaman karena beberapa label tertukar.
-B. Kami menyalin warna label tanpa memeriksa nama yang tertukar.
-C. Kami mencocokkan nama pada label dengan catatan tiap tanaman, lalu membetulkan yang tertukar.
-D. Kami memasang semua label dahulu tanpa membandingkan nama dengan tanaman.
+- **A.** Kami mengganti semua judul karena beberapa label tertukar.
+- **B.** Kami memilih warna label tanpa memeriksa judulnya.
+- **C.** Kami mencocokkan judul dengan daftar gambar, lalu membetulkan label yang tertukar.
+- **D.** Kami memasang semua label dahulu tanpa membandingkan judul.
 
-**Kunci: C.** Kunci menjelaskan sumber pemeriksaan dan perbaikan terbatas pada label salah. Beberapa tidak berarti semua. Tiga opsi lain mengubah nama semua tanaman, melewati pemeriksaan, atau memeriksa ciri yang tidak menjawab masalah nama.
+**Kunci: C.** Beberapa label saja dinyatakan tertukar; mencocokkan daftar lalu memperbaiki yang salah menghubungkan masalah dengan hasil.
 
-## 75. Sulit
+## 75. Sulit — ID 30990
 
-Petikan satu kalimat disela keterangan penutur: “Besok pagi,” kata Rudi, “kami menanam bibit di kebun.” Revisi kapital mana tepat jika petikan setelah sela masih melanjutkan kalimat yang sama?
+Pada naskah dialog terdapat satu petikan yang disela keterangan penutur: “Besok pagi,” kata Rudi, “kami membaca puisi.” Bagaimana kapital pada dua bagian petikan itu?
 
-A. Besok tetap kapital dan kami tetap kecil.
-B. Besok kecil, tetapi kami harus kapital.
-C. Besok dan kami sama-sama harus kapital.
-D. Besok dan kami sama-sama harus kecil.
+- **A.** Besok tetap kapital, sedangkan kami tetap kecil.
+- **B.** Besok kecil, sedangkan kami kapital.
+- **C.** Besok dan kami harus sama-sama kapital.
+- **D.** Besok dan kami harus sama-sama kecil.
 
-**Kunci: A.** Besok mengawali kalimat petikan, sedangkan kami melanjutkan kalimat yang disela keterangan kata Rudi. Karena tidak memulai kalimat baru, kami tetap kecil; nama Rudi tetap kapital sebagai nama orang.
+**Kunci: A.** Besok mengawali kalimat petikan; bagian kami meneruskan kalimat setelah sela, bukan memulai kalimat baru.
 
-## 76. Sulit
+## 76. Sulit — ID 30992
 
 Tiga paragraf hendak disusun sebagai pengertian, contoh, lalu simpulan. A: “Karena itulah, berbagi tugas tidak selalu berarti setiap orang mengerjakan hal sama.” B: “Berbagi tugas berarti membagi bagian pekerjaan untuk mencapai tujuan bersama.” C: “Misalnya, seorang menata alas makan, sedangkan yang lain menaruh piring.” Urutan dan alasan mana tepat?
 
-A. B–C–A; pengertian mendahului contoh dan simpulan merujuk keduanya
-B. A–B–C; simpulan selalu paling jelas jika belum ada pengertian
-C. C–B–A; misalnya dapat dipakai sebelum hal yang dicontohkan dikenalkan
-D. B–A–C; kata karena itu harus selalu berada sebelum contoh
+- **A.** B–C–A; pengertian mendahului contoh dan simpulan merujuk keduanya
+- **B.** A–B–C; simpulan selalu paling jelas jika belum ada pengertian
+- **C.** C–B–A; misalnya dapat dipakai sebelum hal yang dicontohkan dikenalkan
+- **D.** B–A–C; kata karena itu harus selalu berada sebelum contoh
 
 **Kunci: A.** B menyatakan pengertian, C mencontohkannya, A menyimpulkan bahwa pembagian tidak menuntut jenis pekerjaan yang sama. Urutan kunci memenuhi bentuk yang diminta serta rujukan misalnya dan karena itulah.
 
-## 77. Sulit
+## 77. Sulit — ID 30994
 
-Paragraf menjelaskan mengapa tanaman dipindahkan: “Daunnya mulai layu di tempat terik. Pot itu berwarna biru muda. Kami memindahkannya ke tempat yang tidak terkena panas berlebihan. Sesudah dirawat, daunnya kembali segar.” Jika tujuan paragraf hanya menjelaskan masalah, tindakan, dan hasil, kalimat mana paling dapat dihapus?
+Draf: “Judul poster terlalu kecil. Bingkai poster berwarna biru. Kami memperbesar judulnya. Sesudah itu, pembaca dapat menemukan judul dengan mudah.” Paragraf diminta berfokus hanya pada masalah, tindakan, dan hasil. Kalimat mana dapat dihapus?
 
-A. Sesudah dirawat, daunnya kembali segar.
-B. Kami memindahkannya ke tempat yang tidak terkena panas berlebihan.
-C. Daunnya mulai layu di tempat terik.
-D. Pot itu berwarna biru muda.
+- **A.** Judul poster terlalu kecil.
+- **B.** Kami memperbesar judulnya.
+- **C.** Sesudah itu, pembaca dapat menemukan judul dengan mudah.
+- **D.** Bingkai poster berwarna biru.
 
-**Kunci: D.** Warna pot bukan bagian hubungan layu, pemindahan, dan pemulihan dalam paragraf ini. Tiga kalimat lain masing-masing menyatakan masalah, tindakan, dan hasil yang diminta. Penghapusan dibatasi tujuan paragraf, bukan menganggap warna selalu tidak penting.
+**Kunci: D.** Warna bingkai tidak berhubungan langsung dengan masalah, perbaikan dan hasil keterbacaan; tiga kalimat lain masing-masing memuat satu tahap.
 
-## 78. Sulit
+## 78. Sulit — ID 30996
 
 A: “Benda itu ternyata penggaris yang kucari.” B: “Setelah menerima benda tersebut, aku berterima kasih kepada Dini.” C: “Dini mendekat sambil membawa benda panjang berwarna bening.” Susunan mana paling jelas mengenalkan benda, mengenalinya, lalu menerima bantuan?
 
-A. A–C–B
-B. C–B–A
-C. B–C–A
-D. C–A–B
+- **A.** A–C–B
+- **B.** C–B–A
+- **C.** B–C–A
+- **D.** C–A–B
 
 **Kunci: D.** C mengenalkan pembawa serta benda, A mengidentifikasinya sebagai penggaris, B menutup dengan penerimaan dan terima kasih. Pertanyaan meminta pengenalan, pengenalan identitas, lalu penerimaan; C–B–A memindahkan penerimaan sebelum identifikasi yang diminta.
 
-## 79. Sulit
+## 79. Sulit — ID 30998
 
-Fakta naskah: aku menyiram pada pagi hari, kemudian Rani memindahkan pot ke teras pada sore hari. Revisi mana benar ejaan dan tetap menjaga dua pelaku beserta urutannya?
+Catatan fakta: aku menulis judul pada pagi hari, Rani membawa kartu ke kelas pada sore hari. Pilih revisi yang menjaga dua pelaku, urutan, dan kata depan.
 
-A. Pagi hari aku menyiram pot. Sore harinya, Rani memindahkannya keteras.
-B. Pagi hari aku menyiram pot. Sebelumnya, Rani memindahkannya ke teras pada sore yang sama.
-C. Pagi hari aku menyiram pot. Sore harinya, Rani memindahkannya ke teras.
-D. Pagi hari Rani menyiram pot. Sore harinya, aku memindahkannya ke teras.
+- **A.** Pagi hari aku menulis judul. Sore harinya, Rani membawa kartu itu kekelas.
+- **B.** Pagi hari Rani menulis judul. Sore harinya, aku membawa kartu itu ke kelas.
+- **C.** Pagi hari aku menulis judul. Sore harinya, Rani membawa kartu itu ke kelas.
+- **D.** Sore harinya, Rani membawa kartu ke kelas sebelum aku menulis judul pada pagi hari.
 
-**Kunci: C.** Kunci menjaga aku sebagai penyiram pagi, Rani sebagai pemindah sore, serta ke teras terpisah. Alternatif lain menukar pelaku, membalik acuan waktu, atau merangkai kata depan tempat.
+**Kunci: C.** Aku penulis pagi, Rani pembawa sore, ke kelas terpisah.
 
-## 80. Sulit
+## 80. Sulit — ID 31000
 
 Penyunting menilai empat revisi atas “pada selasa, aldi pergi ke surabaya.” Ketentuan: semua kesalahan kapital diperbaiki dan tidak menambah kesalahan baru. Pilihan mana memenuhi ketentuan?
 
-A. Pada selasa, Aldi pergi ke Surabaya.
-B. Pada Selasa, aldi pergi ke Surabaya.
-C. Pada Selasa, Aldi pergi ke Surabaya.
-D. Pada Selasa, Aldi Pergi ke Surabaya.
+- **A.** Pada selasa, Aldi pergi ke Surabaya.
+- **B.** Pada Selasa, aldi pergi ke Surabaya.
+- **C.** Pada Selasa, Aldi pergi ke Surabaya.
+- **D.** Pada Selasa, Aldi Pergi ke Surabaya.
 
 **Kunci: C.** Pada sebagai awal kalimat, Selasa sebagai hari, Aldi sebagai nama, dan Surabaya sebagai kota perlu kapital. Pergi di tengah kalimat tidak perlu kapital. Tiga opsi lain menyisakan salah kapital atau menambahnya.
 
-## 81. Sulit
+## 81. Sulit — ID 31002
 
-Empat potongan paragraf: A: “Akibatnya, jalur lewat kembali terbuka.” B: “Kami lalu memindahkan tumpukan itu ke rak kosong.” C: “Tumpukan buku menghalangi jalan menuju pintu; sebuah rak di sudut ruangan tampak kosong.” D: “Rak kosong itu sebelumnya sudah dibersihkan dan siap dipakai.” Jika naskah diminta mengenalkan masalah, menjelaskan kesiapan rak, melakukan tindakan, lalu menyebut hasil, urutan mana sesuai?
+Empat potongan: A: “Akibatnya, judul poster dapat dibaca.” B: “Kami lalu mengganti judul kecil itu dengan judul yang lebih besar.” C: “Judul poster sulit dibaca; tersedia satu contoh huruf berukuran besar.” D: “Contoh huruf tersebut sudah diperiksa dan terlihat jelas.” Jika urutan diminta masalah, kesiapan contoh, tindakan, dan hasil, pilih susunannya.
 
-A. D–C–A–B
-B. C–D–B–A
-C. C–D–A–B
-D. C–B–A–D
+- **A.** D–C–A–B
+- **B.** C–D–B–A
+- **C.** C–D–A–B
+- **D.** C–B–A–D
 
-**Kunci: B.** C memperkenalkan masalah dan rak kosong, D menjelaskan kesiapan rak, B memindahkan buku, A menyebut akibat pada jalur lewat. UrutanC–D–B–A menjaga empat tahap yang diminta dan pengantar bagi rak kosong itu serta tumpukan itu.
+**Kunci: B.** C mengenalkan masalah dan contoh; D merujuk contoh; B memperbaiki judul; A hasil revisi.
 
-## 82. Sulit
+## 82. Sulit — ID 31004
 
 Draf: “Setelah semua kartu dibagikan, kami baru memeriksa apakah jumlah kartu cukup untuk seluruh peserta.” Fakta sebenarnya pemeriksaan jumlah dilakukan sebelum pembagian. Revisi mana membetulkan hubungan waktu tanpa mengubah dua kegiatannya?
 
-A. Kami membagikan kartu karena semua peserta sudah memeriksa namanya masing-masing.
-B. Setelah memastikan jumlah kartu cukup untuk seluruh peserta, kami membagikannya.
-C. Sebelum memeriksa jumlah, kami sudah selesai membagikan seluruh kartu.
-D. Setelah semua kartu dibagikan, kami menghapus kegiatan pemeriksaan jumlah.
+- **A.** Kami membagikan kartu karena semua peserta sudah memeriksa namanya masing-masing.
+- **B.** Setelah memastikan jumlah kartu cukup untuk seluruh peserta, kami membagikannya.
+- **C.** Sebelum memeriksa jumlah, kami sudah selesai membagikan seluruh kartu.
+- **D.** Setelah semua kartu dibagikan, kami menghapus kegiatan pemeriksaan jumlah.
 
 **Kunci: B.** Kunci memindahkan pemeriksaan ke sebelum pembagian, sebagaimana fakta. Pilihan lain menghapus pemeriksaan, mengganti objek pemeriksaan, atau tetap membalik urutan.
 
-## 83. Sulit
+## 83. Sulit — ID 31006
 
 Judulnya “surat dari sahabat”. Isi dimulai “surat itu diterima nisa pada hari kamis.” Pasangan revisi mana memperbaiki judul serta isi tanpa memberi kapital pada kata tugas judul?
 
-A. Surat Dari Sahabat; Surat itu diterima Nisa pada hari Kamis.
-B. Surat dari Sahabat; Surat itu diterima nisa pada hari Kamis.
-C. Surat dari sahabat; Surat itu diterima Nisa pada Hari kamis.
-D. Surat dari Sahabat; Surat itu diterima Nisa pada hari Kamis.
+- **A.** Surat Dari Sahabat; Surat itu diterima Nisa pada hari Kamis.
+- **B.** Surat dari Sahabat; Surat itu diterima nisa pada hari Kamis.
+- **C.** Surat dari sahabat; Surat itu diterima Nisa pada Hari kamis.
+- **D.** Surat dari Sahabat; Surat itu diterima Nisa pada hari Kamis.
 
 **Kunci: D.** Dari sebagai kata tugas di tengah judul tetap kecil. Kata utama judul serta awal kalimat isi kapital; nama Nisa dan Kamis juga kapital. Setiap pengecoh menyisakan kesalahan pada salah satu bagian.
 
-## 84. Sulit
+## 84. Sulit — ID 31008
 
 Naskah: “Raka berkata ‘Aku sudah mengembalikan buku.’” Tanda koma perlu ditambahkan setelah berkata. Revisi mana mempertahankan letak akhir kalimat petikan sekaligus menempatkan koma itu benar?
 
-A. Raka berkata, “Aku sudah mengembalikan buku.”
-B. Raka, berkata “Aku sudah mengembalikan buku.”
-C. Raka berkata. “Aku sudah mengembalikan buku,”
-D. Raka berkata “Aku, sudah mengembalikan buku.”
+- **A.** Raka berkata, “Aku sudah mengembalikan buku.”
+- **B.** Raka, berkata “Aku sudah mengembalikan buku.”
+- **C.** Raka berkata. “Aku sudah mengembalikan buku,”
+- **D.** Raka berkata “Aku, sudah mengembalikan buku.”
 
 **Kunci: A.** Koma memisahkan pengantar Raka berkata dari petikan langsung. Titik akhir pernyataan berada di dalam petikan yang menutup kalimat; bukan koma setelah Aku atau pemisah subjek dan predikat.
 
-## 85. Sulit
+## 85. Sulit — ID 31010
 
-ParagrafA: “Saran itu kami coba pada latihan kedua.” B: “Pada latihan pertama, barisan kami belum rapi.” C: “Setelah mencobanya, kami lebih mudah menjaga jarak.” D: “Setelah melihat latihan pertama itu, guru menyarankan tanda kecil di lantai sebagai tempat berdiri.” Urutan mana membedakan percobaan awal, saran, penerapan, dan hasil?
+A: “Saran itu kami coba saat membaca ulang.” B: “Pada bacaan pertama, beberapa kata sulit terdengar.” C: “Sesudah mencoba, kata-kata terdengar lebih jelas.” D: “Setelah menyimak bacaan pertama, guru menyarankan agar tempo dibuat lebih pelan.” Urutan mana menjaga rujukan dan perubahan hasil?
 
-A. D–B–C–A
-B. B–A–D–C
-C. B–D–A–C
-D. B–D–C–A
+- **A.** D–B–C–A
+- **B.** B–A–D–C
+- **C.** B–D–A–C
+- **D.** B–D–C–A
 
-**Kunci: C.** Keadaan awal padaB dilihat guru sebelum saranD diberikan. Saran itu padaA merujukD; hasil setelah mencoba padaC mengikutiA. Tiga alternatif lain menempatkan rujukan atau hasil sebelum tahap yang dibutuhkan.
+**Kunci: C.** B peristiwa awal, D saran setelah menyimak, A mencoba saran itu, C hasil sesudah mencoba.
 
-## 86. Sulit
+## 86. Sulit — ID 31012
 
-Dua kalimat: “Naya mengembalikan buku ke rak. Setelah itu, buku yang sama diambil Dito.” Penyunting mengubahnya menjadi “Dito mengembalikan buku sebelum Naya mengambilnya.” Apa yang harus diperbaiki selain ejaan yang sudah benar?
+Naskah awal: “Naya mengembalikan buku ke rak. Setelah itu, buku yang sama diambil Dito.” Revisi: “Dito mengembalikan buku sebelum Naya mengambilnya.” Apa yang berubah walaupun kedua kalimat tidak salah ejaan?
 
-A. pelaku dua tindakan tertukar, tetapi hubungan pengembalian sebelum pengambilan tetap sama
-B. pelaku dua tindakan tertukar dan urutan jenis tindakannya juga berubah menjadi mengambil sebelum mengembalikan
-C. seluruh fakta tetap karena menyebut buku yang sama sudah menjaga pelaku serta urutan
-D. pelaku dua tindakan tetap sama, tetapi hubungan sebelum diubah menjadi sesudah
+- **A.** Pelaku kedua tindakan tertukar, tetapi pengembalian tetap mendahului pengambilan.
+- **B.** Pelaku kedua tindakan tetap, tetapi pengambilan kini terjadi sebelum pengembalian.
+- **C.** Pelaku tertukar dan pengambilan kini mendahului pengembalian.
+- **D.** Tidak ada perubahan fakta karena bukunya tetap sama.
 
-**Kunci: A.** Naya seharusnya mengembalikan dan Dito mengambil; revisi menukar dua peran itu. Namun lalu pada naskah awal dan sebelum pada revisi sama-sama menempatkan pengembalian mendahului pengambilan. Penyunting perlu membedakan kesalahan pelaku dari hubungan waktu yang tetap.
+**Kunci: A.** Naya seharusnya mengembalikan dan Dito mengambil. Setelah itu dan sebelum sama-sama menjaga urutan jenis tindakan, tetapi revisi menukar kedua pelaku.
 
-## 87. Sulit
+## 87. Sulit — ID 31014
 
 “Kami bertemu di taman melati pada hari minggu.” Penulis menjelaskan bahwa Taman Melati adalah nama resmi tempat itu. Perbaikan mana tepat tanpa menganggap semua kata harus kapital?
 
-A. Kami Bertemu Di Taman Melati Pada Hari Minggu.
-B. Kami bertemu ditaman Melati pada hari Minggu.
-C. Kami bertemu di taman Melati pada hari Minggu.
-D. Kami bertemu di Taman Melati pada hari Minggu.
+- **A.** Kami Bertemu Di Taman Melati Pada Hari Minggu.
+- **B.** Kami bertemu ditaman Melati pada hari Minggu.
+- **C.** Kami bertemu di taman Melati pada hari Minggu.
+- **D.** Kami bertemu di Taman Melati pada hari Minggu.
 
 **Kunci: D.** Taman Melati sebagai nama resmi memiliki dua unsur kapital; Minggu nama hari. Kata umum bertemu, di, pada, dan hari tetap kecil, sedangkan di sebagai kata depan tidak dirangkai.
 
-## 88. Sulit
+## 88. Sulit — ID 31016
 
 Catatan pembuat: pesan harus menanyakan lokasi payung kepada Rina. Tiga hal harus tepat: bentuk tanya, sapaan, dan nama orang. Revisi mana memenuhi semuanya?
 
-A. Di mana payungnya Rina?
-B. Di mana payungnya, Rina?
-C. Di mana payungnya, rina?
-D. Di mana payungnya, Rina.
+- **A.** Di mana payungnya Rina?
+- **B.** Di mana payungnya, Rina?
+- **C.** Di mana payungnya, rina?
+- **D.** Di mana payungnya, Rina.
 
 **Kunci: B.** Di mana ditulis terpisah. Rina sebagai sapaan dipisahkan koma dan namanya kapital. Pertanyaan diakhiri tanda tanya. Tiap opsi lain gagal pada pemisah sapaan, nama, atau tanda akhir.
 
-## 89. Sulit
+## 89. Sulit — ID 31018
 
-A: “Hasil pengamatan itu kami bandingkan dengan catatan kemarin.” B: “Pagi ini kami mengukur panjang tunas lagi.” C: “Kemarin kami mencatat ukuran pertama pada buku kecil.” D: “Perbandingan tersebut menunjukkan ada pertambahan panjang.” Urutan kronologis mana juga memberi pengantar bagi hasil pengamatan itu dan perbandingan tersebut?
+A: “Hasil pembacaan itu dibandingkan dengan catatan kemarin.” B: “Pagi ini kami membaca kembali puisi yang sama.” C: “Kemarin kami mencatat kata yang belum terbaca lancar.” D: “Perbandingan tersebut menunjukkan lebih banyak kata terbaca lancar.” Susunan mana menjaga waktu dan rujukan?
 
-A. B–C–A–D
-B. C–B–A–D
-C. C–B–D–A
-D. C–A–B–D
+- **A.** B–C–A–D
+- **B.** C–B–A–D
+- **C.** C–B–D–A
+- **D.** C–A–B–D
 
-**Kunci: B.** Catatan kemarinC mendahului pengukuran lagiB. Hasil pagi ini padaB dibandingkan padaA, lalu perbandingan itu dirujukD. Tiga alternatif lain membalik waktu atau mendahulukan rujukan sebelum kegiatan yang memberinya isi.
+**Kunci: B.** Catatan kemarin C, bacaan pagi ini B, bandingkan A, simpulan berdasarkan perbandingan D.
 
-## 90. Sulit
+## 90. Sulit — ID 31020
 
-“Pada hari senin, karya kami di pajang didepan kelas.” Penyunting boleh mengubah tiga bagian yang salah dan mempertahankan kata lain. Paket perubahan mana tepat?
 
-A. senin→Senin; di pajang→dipajang; didepan→di depan
-B. senin→Senin; di pajang tetap; didepan→di depan
-C. hari→Hari; di pajang→dipajang; didepan→di depan
-D. senin→Senin; di pajang→dipajang; kelas→Kelas
 
-**Kunci: A.** Tiga masalahnya nama hari, imbuhan kata kerja, dan kata depan tempat. Hari dan kelas ialah kata umum di tengah kalimat, sehingga mengapitalkan keduanya justru menambah kesalahan sementara masalah lain tertinggal.
+![Ilustrasi soal](gambar/revisi-indo3-ejaan-090.png)
 
-## 91. Sulit
+
+Tiga bagian pada draf pengumuman perlu diperbaiki. Kelompok perubahan mana membetulkan ketiganya tanpa mengubah kata lain?
+
+- **A.** senin → Senin; di pajang → dipajang; didepan → di depan
+- **B.** senin → Senin; di pajang tetap; didepan → di depan
+- **C.** hari → Hari; di pajang → dipajang; didepan → di depan
+- **D.** senin → Senin; di pajang → dipajang; kelas → Kelas
+
+**Kunci: A.** Pada kartu, senin adalah nama hari, dipajang berimbuhan, dan di depan kata depan. Hari serta kelas tetap kecil.
+
+## 91. Sulit — ID 31022
 
 Sebuah paragraf menceritakan pembuatan undangan. Kalimat 1 mengenalkan undangan, 2 mencantumkan waktu serta tempat, 3 membagikan undangan, 4 menyebut penerima baru tahu jadwal setelah membaca. Penulis hendak menyisipkan “Kami memeriksa kembali kedua informasi itu agar tidak keliru.” Letak mana paling jelas dan sesuai tujuan pemeriksaan sebelum dibagikan?
 
-A. di antara kalimat 3 dan 4
-B. sebelum kalimat 1
-C. sesudah kalimat 4
-D. di antara kalimat 2 dan 3
+- **A.** di antara kalimat 3 dan 4
+- **B.** sebelum kalimat 1
+- **C.** sesudah kalimat 4
+- **D.** di antara kalimat 2 dan 3
 
 **Kunci: D.** Kedua informasi itu merujuk waktu dan tempat pada 2; tujuan pemeriksaan membutuhkan tahap sebelum pembagian 3. Posisi 2–3 memenuhi rujukan serta urutan itu sekaligus. Posisi lain terlalu awal untuk rujukan atau terlambat untuk tujuan.
 
-## 92. Sulit
+## 92. Sulit — ID 31024
 
-Naskah: “Ada dua surat: satu untuk Tia, satu untuk Bimo. Surat untuk Tia kumasukkan ke amplop biru. Surat itu kubawa kepada Bimo.” Catatan penulis memastikan hanya surat untuk Bimo yang diantar; informasi amplop Tia sudah benar. Revisi kalimat terakhir mana memperjelas benda yang diantar tanpa mengubah dua informasi lain?
+Ada dua kartu cerita: satu berjudul “Awan”, satu berjudul “Hujan”. Kartu Awan dimasukkan ke map biru. Draf berikut: “Kartu itu kubacakan kepada teman.” Penulis memastikan hanya kartu Hujan yang dibacakan. Kalimat terakhir harus menjadi ...
 
-A. Surat untuk Tia kubawa kepada Bimo.
-B. Kedua surat itu kubawa sekaligus kepada Bimo.
-C. Surat untuk Bimo kubawa kepada Bimo.
-D. Surat untuk Bimo kumasukkan ke amplop biru.
+- **A.** Kartu Awan kubacakan kepada teman.
+- **B.** Kedua kartu kubacakan kepada teman.
+- **C.** Kartu Hujan kubacakan kepada teman.
+- **D.** Kartu Hujan kumasukkan ke map biru.
 
-**Kunci: C.** Kalimat terakhir perlu menamai surat Bimo agar tidak terbaca merujuk surat Tia yang terakhir disebut. Kunci menjaga pengantaran hanya satu surat dan informasi amplop Tia. Pilihan lain mempertahankan salah objek,mengganti pengantaran menjadi pengamplopan,atau menambah surat yang diantar.
+**Kunci: C.** Menyebut judul Hujan menggantikan rujukan kabur dan menjaga fakta kartu Awan di map biru.
 
-## 93. Sulit
+## 93. Sulit — ID 69924
 
-Laporan hanya memuat pengamatan pagi. Rani hendak menutup presentasi dengan “Keadaan taman selalu sama sepanjang hari.” Penutup yang lebih tepat ialah ...
+Dua slide laporan taman berisi catatan pagi: lima pot dekat pagar, dua di teras; catatan siang: empat dekat pagar, tiga di teras. Semua pot tetap berada di taman. Penutup draf berbunyi “Jumlah pot berkurang satu dan halaman selalu berubah setiap siang.” Revisi terbaik ialah ... .
 
-A. “Pengamatan sore tidak perlu karena pagi sudah lengkap.”
-B. “Catatan ini menunjukkan keadaan taman saat pengamatan pagi.”
-C. “Semua perubahan siang sudah terwakili meskipun belum diamati.”
-D. “Keadaan seluruh taman di semua tempat pasti sama.”
+- **A.** Jumlah seluruh pot turun dari tujuh menjadi enam, walaupun teras mendapat tambahan.
+- **B.** Jumlah pot tetap tujuh, tetapi satu pot lebih sedikit di pagar dan satu lebih banyak di teras pada catatan siang; pengamatan tidak menetapkan pola setiap hari.
+- **C.** Lima pot di pagar selalu tinggal di tempat semula karena jumlah seluruh hari sama.
+- **D.** Kedua catatan tidak dapat dibandingkan karena waktu pemeriksaannya berbeda.
 
-**Kunci: B.** Kesimpulan dibatasi waktu pengamatan agar tidak mengubah satu catatan menjadi klaim sepanjang hari.
+**Kunci: B.** Pagi dan siang masing-masing berjumlah tujuh. Perubahan distribusi ditunjukkan dua lokasi; satu kali perbandingan tidak membuktikan pola harian.
 
-## 94. Sulit
+## 94. Sulit — ID 69926
 
-Presentasi dibatasi dua menit dan harus memuat tujuan, hasil utama, serta kesimpulan. Draf menghabiskan seluruh waktu untuk cerita perjalanan menuju lokasi. Perbaikan terbaik ialah ...
+Presentasi dibatasi 120 detik. Waktu minimum tujuan 15 detik, cara 20 detik, hasil 45 detik, dan kesimpulan 25 detik. Pergantian pembicara memerlukan 5 detik. Berapa waktu paling banyak yang tersisa untuk satu pengantar cerita perjalanan yang tidak wajib?
 
-A. menghapus hasil utama agar cerita perjalanan tetap lengkap
-B. meringkas cerita perjalanan dan memberi waktu bagi tiga unsur yang diwajibkan
-C. menambah semua rincian hingga melewati batas
-D. menyebut kesimpulan tanpa tujuan atau hasil
+- **A.** 15 detik
+- **B.** 10 detik
+- **C.** 20 detik
+- **D.** 30 detik
 
-**Kunci: B.** Revisi mengatur waktu berdasarkan unsur yang diwajibkan, bukan mempertahankan bagian yang tidak utama.
+**Kunci: B.** Bagian wajib dan pergantian memerlukan 15+20+45+25+5=110 detik. Sisa paling banyak 120−110=10 detik.
 
-## 95. Sulit
+## 95. Sulit — ID 69928
 
-Kelompok memiliki dua foto bertanggal berbeda. Pembicara ingin menampilkan keduanya sebagai keadaan pada hari yang sama. Apa penyajian yang cermat?
+Tiga foto memuat kondisi papan kelas: Senin ada empat kartu, Selasa enam, Rabu lima. Pada slide, foto Senin dan Rabu tertukar, tetapi label tanggal tidak ikut berubah. Naskah menyatakan “kartu bertambah dua, kemudian berkurang satu.” Tindakan penyunting yang tepat?
 
-A. hilangkan tanggal agar kedua foto terlihat sama
-B. sebut tanggal masing-masing dan jelaskan perbandingan sesuai waktu
-C. pakai tanggal foto terbaru untuk keduanya
-D. pilih judul yang memastikan tidak pernah ada perubahan
+- **A.** pertahankan foto tertukar dan ubah naskah menjadi 5, 6, 4 tanpa memeriksa tanggal asli
+- **B.** kembalikan foto ke tanggal masing-masing; pertahankan naskah yang sesuai urutan 4, 6, 5
+- **C.** ganti semua label menjadi Rabu agar perubahan terlihat bersamaan
+- **D.** susun foto menurut jumlah dari paling sedikit agar naskah tidak perlu menyebut hari
 
-**Kunci: B.** Keterangan waktu perlu dipertahankan agar perbandingan tidak menyesatkan.
+**Kunci: B.** Perbaikan mengembalikan foto Senin dan Rabu kepada tanggal asal. Naskah sudah benar: 4 ke 6 naik dua, 6 ke 5 turun satu.
 
-## 96. Sulit
+## 96. Sulit — ID 69930
 
-Satu poster menyatakan jumlah pengunjung dua puluh, tetapi naskah menyebut dua puluh kunjungan dan satu orang dapat datang ulang. Apa yang perlu diperiksa sebelum tampil?
+Slide A bertuliskan “18 pengunjung berbeda”. Lembar catatan mencatat 18 kunjungan memakai kode kelompok kertas: P enam kali, Q lima, R tujuh. Kelompok bisa datang berulang dan anggotanya tidak dihitung. Kalimat slide pengganti yang tepat?
 
-A. urutan pembicara tanpa menelusuri penghitungan
-B. apakah angka menghitung orang berbeda atau seluruh kunjungan, lalu selaraskan poster dan naskah
-C. ukuran foto saja tanpa memeriksa arti angka
-D. warna poster agar angka yang berbeda tidak tampak
+- **A.** 18 orang berbeda dalam tiga kelompok, masing-masing tepat enam orang.
+- **B.** 18 kunjungan dari tiga kode kelompok; jumlah pengunjung individu yang berbeda belum diketahui.
+- **C.** Tiga kunjungan saja karena ada tiga kode kelompok yang berbeda.
+- **D.** Tujuh pengunjung berbeda, sebab kode R muncul paling sering.
 
-**Kunci: B.** Satuan penghitungan menentukan makna angka; keselarasan tampilan saja tidak cukup jika pengertiannya keliru.
+**Kunci: B.** 6+5+7=18 kejadian kunjungan, sementara tiga kode adalah kelompok, bukan individu. Hitungan tersebut tidak mendukung jumlah orang berbeda.
 
-## 97. Sulit
+## 97. Sulit — ID 69932
 
-Guru meminta presentasi menyebut temuan dan batas pengamatan. Kelompok hanya mengamati dua pot dekat jendela, keduanya tumbuh. Kalimat yang memenuhi dua tuntutan ialah ...
+Guru meminta presentasi memuat temuan, sumber, dan batas pengamatan dalam satu kalimat. Kedua pot di dekat jendela diukur: A 5 cm menjadi 7 cm, B 6 cm menjadi 7 cm. Pot lain tidak diukur. Kalimat paling lengkap ialah ... .
 
-A. “Letak pot tidak perlu disebut karena semua tempat sama.”
-B. “Semua pot pasti tumbuh karena dua contoh sudah cukup.”
-C. “Dua pot yang kami amati dekat jendela tumbuh; pot di tempat lain belum kami amati.”
-D. “Tidak ada temuan yang dapat dilaporkan sama sekali.”
+- **A.** Semua tanaman tumbuh hingga 7 cm karena kedua pot ini ditempatkan dekat jendela.
+- **B.** Menurut pengamatan kami, A dan B naik 2 cm; seluruh pot lain kemungkinan sama.
+- **C.** Dari dua kali pengukuran kami, A bertambah 2 cm dan B 1 cm hingga sama-sama 7 cm; pot lain belum diukur.
+- **D.** A dan B diukur menjadi 7 cm, sehingga tempat dekat jendela terbukti paling baik bagi semua tanaman.
 
-**Kunci: C.** Kalimat pertama menyampaikan temuan sekaligus ruang lingkup yang belum diperiksa.
+**Kunci: C.** Data ukur menunjukkan dua pertambahan berbeda dengan hasil akhir sama. Keterangan metode dan cakupan dua pot memenuhi tuntutan guru tanpa memastikan sebab.
 
-## 98. Sulit
+## 98. Sulit — ID 69934
 
-Pendengar menyampaikan pertanyaan yang memuat dua bagian: cara mengamati dan hasilnya. Pembicara hanya menjelaskan hasil. Agar jawaban lengkap, ia perlu ...
+Laporan menyebut waktu pengamatan 10 menit, kelompok menghitung buku berjenis cerita dan pengetahuan, hasilnya 12 dan 8. Pendengar bertanya bagaimana cara menghitung serta berapa selisih dua jenis itu. Pembicara baru menjawab “selisihnya empat”. Tambahan jawaban yang melengkapi keduanya ialah ... .
 
-A. mengarang cara baru yang tidak dilakukan
-B. mengulang hasil dengan suara lebih keras saja
-C. mengganti pertanyaan pendengar dengan topik lain
-D. menambahkan cara pengamatan yang benar-benar dilakukan
+- **A.** Kami menghitung semua buku menjadi 20, maka kedua jenis masing-masing 10.
+- **B.** Kami melakukan pengamatan selama 4 menit, dengan 12 peserta dan 8 buku.
+- **C.** Kami belum membedakan jenis, tetapi selisih 4 berasal dari jumlah yang sama.
+- **D.** Kami menghitung buku menurut dua jenis selama 10 menit, sehingga cerita 12 dan pengetahuan 8; selisihnya 4.
 
-**Kunci: D.** Dua bagian pertanyaan perlu ditanggapi dengan informasi yang sesuai, bukan pengulangan satu bagian.
+**Kunci: D.** Pertanyaan meminta cara dan perbandingan. Kunci menyebut pemisahan jenis pada kegiatan sepuluh menit dan mendukung selisih 12−8=4.
 
-## 99. Sulit
+## 99. Sulit — ID 69936
 
-Dua anggota bergantian menyampaikan tujuan, hasil, dan kesimpulan. Anggota kedua belum membaca hasil terbaru sehingga kesimpulannya memakai angka lama. Apa persiapan yang paling langsung diperlukan?
+Naskah awal mencatat rak A 12 buku dan B 8, total 20. Data baru yang telah diperiksa memindahkan 3 buku dari A ke B, lalu menambahkan 2 buku ke A. Slide hasil sudah diperbarui, tetapi pembicara kedua hendak membaca simpulan lama “total 20, A lebih banyak”. Simpulan pengganti tepat adalah ... .
 
-A. menghapus tujuan agar perbedaan tidak diketahui
-B. memeriksa satu versi data bersama dan menyelaraskan hasil serta kesimpulan sebelum tampil
-C. hanya menambah tanda pergantian tanpa membahas angka
-D. memilih anggota yang bersuara paling keras
+- **A.** A 9 dan B 11; total tetap 20 karena penambahan buku tidak berpengaruh.
+- **B.** A dan B masing-masing 11 buku; total menjadi 22 setelah penambahan dua buku.
+- **C.** A 14 dan B 8; total 22 karena perpindahan tidak perlu dicatat.
+- **D.** A 11 dan B 13; total 24 karena perpindahan menambah total.
 
-**Kunci: B.** Kesimpulan harus berlandaskan data terbaru yang dipahami kedua pembicara.
+**Kunci: B.** A 12−3+2=11, B 8+3=11. Total 22, bukan 20, sehingga ucapan harus mengikuti data terbaru.
 
-## 100. Sulit
+## 100. Sulit — ID 69938
 
-Laporan memuat tiga informasi: objek yang diamati, catatan perubahan, dan kesimpulan yang didukung catatan. Susunan presentasi paling mudah diikuti ialah ...
+Empat slide disiapkan: P berisi objek dan tujuan; Q berisi tabel hasil dengan kode A dan B; R menjelaskan arti kode serta cara pengamatan; S memuat kesimpulan yang merujuk tabel. Guru meminta tujuan dikenalkan lebih dulu, kode dijelaskan sebelum tabel, lalu kesimpulan setelah hasil. Susunan yang memenuhi semua syarat ialah ... .
 
-A. cerita kegiatan lain, lalu kesimpulan tanpa data
-B. catatan acak tanpa objek, kemudian kesimpulan umum
-C. objek dan tujuan, catatan perubahan, lalu kesimpulan yang terkait
-D. kesimpulan pasti, topik lain, lalu rincian yang tidak dibahas
+- **A.** P–Q–R–S
+- **B.** R–P–Q–S
+- **C.** P–R–Q–S
+- **D.** P–R–S–Q
 
-**Kunci: C.** Urutan pertama memberi konteks, bukti, kemudian simpulan yang dapat ditelusuri.
+**Kunci: C.** P harus pertama. R diperlukan sebelum Q agar kode dipahami, lalu S setelah Q karena kesimpulan bergantung pada tabel.

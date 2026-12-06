@@ -1,0 +1,51 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "70ca50c23b5b5ba3928e45b5116676619929cc65f1198ca2aab068e552c391a5",
+  "questions_read": 100,
+  "questions_reauthored": 23,
+  "questions_retained": 77,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "8a16a925f2316e8727d14814be018370f930edcb9ea8e1d2f8279ef0273bb3c5",
+  "findings": "All100 originals/options/keys/explanations and final set read. 23 revised,77 retained based on individual reasons, strong existing multi-step problems preserved. States of matter, shape vs state, melting/freezing/evaporation/condensation/sublimation, gas vs visible droplets, dissolving, mass and scope, elapsed time, matched comparisons and model rules. #17 safety, #40 physical changes, #67/72/74/77/82/91 conceptual diagrams and data rather than closed-container heating/freezing/pressurization. #95 evidence coverage. Nine illustrations inspected. No aliases.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      8,
+      14,
+      22,
+      29,
+      48,
+      52,
+      67,
+      73,
+      82
+    ],
+    "new_source_count": 9,
+    "retained_media_sha256": "5bf38718f2fe17e3b281ca7e80cdf9f8d83ab719257013a36c66be5593d9ff4c",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "018c08a01d49ef2d444b463b4b3d9a7a75791b4f0bd7a343aaf1b2272f15bddd",
+    "media_native_sha256": "db47e9514635553e672ccd9d6f5aeea57817929ca870509401007131659cfa1d",
+    "media_design_sha256": "70a7a122fc2b28a5cfdd3ff2fe9ddcc0ecd23a739009411b6f5366cf166247d0",
+    "visual_review": "9 original diagrams, object comparisons and sample tables inspected against data and keys; native pixels identical.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/ipas.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33599/1/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Original RESEARCH and official 2025 Fase B guide lines660–704 states, processes, temperature, observation and data; example sequence includes class IV, local class III semester1 unit4 is introductory, not mandated national grade/semester. NASA https://science.nasa.gov/kids/earth/how-do-clouds-form/ lines243–255 and259–263, visible liquid droplets and invisible water vapor, evaporation and condensation."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct state/process,30 contextual observations/mass,40 multistep arithmetic, state paths, label swaps, comparison, scope and evidence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs,0 extra source rows.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

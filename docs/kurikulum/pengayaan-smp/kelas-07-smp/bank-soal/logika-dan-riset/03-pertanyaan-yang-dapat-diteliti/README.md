@@ -22,3 +22,11 @@
 1. Prasyarat relevan dipilih dari sumber terkurasi; tetap memerlukan pendalaman Fase D. Pemilihan akhir diperiksa sebelum impor.
 
 [Kembali ke mata pelajaran](../README.md).
+
+
+<!-- shared-language-20261204-286 -->
+
+## Sinkronisasi ID bersama — tahap 286
+
+1. 60 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 40 baris lain tidak berubah pada tahap ini. Kumulatif 60 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-286.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

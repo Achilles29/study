@@ -1,0 +1,15 @@
+{
+  "status": "reconciled",
+  "stage": "105",
+  "questions": 100,
+  "unrelated_unique_questions_preserved": 73380,
+  "source_rows_exact": 100,
+  "source_csv_sha256": "8f9c892c18fb3bc7736db536d052ac682ac0b7ff9205223cafb0462b7fac7299",
+  "new_questions": 0,
+  "limits": [
+    "100 existing questions, 100 original stories and original audio retained. No new database questions.",
+    "IDs, option IDs, key positions, scopes, status and difficulty tags preserved.",
+    "Audio verification via digest/source/ASR; no human listening or subjective pronunciation certification.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

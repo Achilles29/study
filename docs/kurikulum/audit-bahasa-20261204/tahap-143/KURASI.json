@@ -1,0 +1,65 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "7d297a615e236d2736edbd4b0cdb7972f371a407d8eb0f64013eefb4e8d30e1a",
+  "questions_read": 100,
+  "questions_reauthored": 70,
+  "questions_retained": 30,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "ee44c03b8ba6dd1b6fd16c89c008a7ad125ad63803d7eb3d56dd25ebe0cb882d",
+  "findings": "All 100 original questions, choices, keys and explanations read. 30 retained;70 revised. Improve natural language, everyday personal and environmental hygiene, dental care, accessible facilities, safe adult help, labels and evidence. #61/#72/#94 replaced contact propagation models with routine observation/availability, no dissemination mechanisms; #70 uses printed cards rather than handling unknown contents. Removed unsafe distractors and irrelevant generic tasks. Eleven original refs kept; 11 new illustrations read.",
+  "images": {
+    "source_image_references": 11,
+    "kept_numbers": [
+      3,
+      14,
+      17,
+      24,
+      31,
+      37,
+      44,
+      52,
+      63,
+      65,
+      77
+    ],
+    "new_numbers": [
+      6,
+      18,
+      26,
+      34,
+      38,
+      46,
+      53,
+      61,
+      71,
+      82,
+      94
+    ],
+    "new_source_count": 11,
+    "retained_media_sha256": "4e46b8c6746bcd9c71481a0f8aa6517b08df5065bf355fbeea13fc2ac8fb225f",
+    "media_source_sha256": "b5c9ed6a9b30599edcae351d4ea0a11c1f6caaf01e1d2e8dfe7c3322562ebb56",
+    "media_native_sha256": "9e642ec34c53318d91a56eabd9522eb6eeecc5c30225121d06a18836be7d8920",
+    "media_design_sha256": "10d3ec2ad314ed09de1b3c132080cdc61d6bd9098ea7e6d3ca53c9d56f26e254",
+    "visual_review": "Two original everyday handwashing/local sorting diagrams and eleven new illustrations viewed on three contact sheets. Source/native pixels matched. No original files removed.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/pjok.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "Fase A printed15,26–27; local semester2 unit07. Rechecked CDC https://www.cdc.gov/Clean-Hands/About/ (general wash steps and scrub at least 20sec), https://www.cdc.gov/hygiene/about/coughing-and-sneezing.html (tissue/elbow and handwashing), Kemenkes https://keslan.kemkes.go.id/view_artikel/2526/pentingnya-mengajarkan-cuci-tangan-pada-anak and NHS https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/ (age-appropriate dental routine, fluoride toothpaste, adult guidance). No dosage or disease-specific diagnosis/transmission model. Local sorting examples not universal standard."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic hygiene routines and personal/environmental care;30 applied sequence, access, labeling, feedback and observation;40 combined evidence, constraints, classification, uncertainty and record correction",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited,70 revised and30 retained without version change. No new IDs.",
+    "Eleven original refs and eleven new illustrations; no originals removed.",
+    "General everyday hygiene education only. No pathogen-specific transmission/lab procedures, diagnosis, chemical mixing/testing, or clinical treatment. Unknown liquids/sharp waste handled by adults. Sorting uses illustrative local labels.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

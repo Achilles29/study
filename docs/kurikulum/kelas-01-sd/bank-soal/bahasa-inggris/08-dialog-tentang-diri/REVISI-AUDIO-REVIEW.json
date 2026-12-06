@@ -1,0 +1,232 @@
+{
+  "status": "semantic_review_passed",
+  "audio_manifest_sha256": "300e4de6bb301b5b26eb467acbd12b7f50bae9b994965c6561b43217168157d0",
+  "transcript_sha256": "3a2705131dd9f49b9c64d480ada5abaf6135d8579bfba85975e249da9084fe4e",
+  "clips": 26,
+  "reviewed_all_transcripts": true,
+  "human_listening_claim": false,
+  "refined_numbers": [
+    42,
+    92
+  ],
+  "refined_again": [
+    42
+  ],
+  "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+  "voice_license": {
+    "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+    "trainer_url": "https://brycebeattie.com/files/tts/",
+    "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+    "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Same LJSpeech medium model as stage17; no Lessac clips used."
+  },
+  "checks": [
+    {
+      "number": 1,
+      "sha256": "a666405b2a25f25befa1a0f69fbcc66fa437d4100611f24b5176bb2282ccd7d8",
+      "transcript": "Hello, my name is Tom.",
+      "answer": "Tom",
+      "note": "My name Tom.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 4,
+      "sha256": "28318b8a8ea364ae6b78bec1d710eae784f9c403b8e80490715028c8922544fd",
+      "transcript": "I like apples and bananas.",
+      "answer": "apel dan pisang",
+      "note": "Likes apples and bananas.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 7,
+      "sha256": "02e6cc8fb1083201315e0aa846a7e14211572eaa1dfabf9eae5021fc6d07e378",
+      "transcript": "I can ride a bike.",
+      "answer": "naik sepeda",
+      "note": "Can ride bike.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 10,
+      "sha256": "1592f44e67a8a19ffe5ca4e17b1e39fa09b02815fe8f84fba7a7cc883f554bab",
+      "transcript": "I'm a little tired today.",
+      "answer": "agak lelah",
+      "note": "A little tired today.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 13,
+      "sha256": "c6e8fac8735d906d367104e2361d549d64eb314a52fe95d1b5e4917b243f83de",
+      "transcript": "Hi, I'm Max. What's your name?",
+      "answer": "nama lawan bicara",
+      "note": "Max introduces himself, asks your name.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 16,
+      "sha256": "e61ac73f136e9ccb498a801f76f1ad3607ec7b28591b4b4edce3d73a0201e5fb",
+      "transcript": "My favorite color is yellow.",
+      "answer": "yellow",
+      "note": "Favourite colour yellow.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 19,
+      "sha256": "6fbe347b0515ab4b448bae66b2e91b46109beedc970b07ac5856d68a4123c911",
+      "transcript": "I'm seven years old.",
+      "answer": "7",
+      "note": "Seven years old.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 22,
+      "sha256": "1796ebf0fd1627415c091b29cf5985dfd638517117c6a449ffa2e98a72bc1d2e",
+      "transcript": "My rabbit is called Snow.",
+      "answer": "Snow",
+      "note": "Rabbit is called Snow.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 25,
+      "sha256": "a2a9baca811cdb84fe570ba4dc63a482cf5989bfb4e967ab83647c2df57cbb55",
+      "transcript": "My favorite food is rice.",
+      "answer": "nasi",
+      "note": "Favourite food rice.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 28,
+      "sha256": "d3dcc6d7f96cc507960f023a8129d0cbed9495ca35bf0d8205f49e52fa01a50b",
+      "transcript": "Sorry, can you say that again?",
+      "answer": "mengulangi ucapannya",
+      "note": "Say that again; repetition requested.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 32,
+      "sha256": "ea50dd286a7d94787f62b939c41c4f979d900d585f18c90a7fb81f6137acc161",
+      "transcript": "My name is Anna. My sister is called Lucy.",
+      "answer": "Anna; Lucy",
+      "note": "Speaker Anna; sister Lucy.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 36,
+      "sha256": "b7db31b4483624cc30ff04fda89f64142f583598b6efea6ca5fe50fbcc90877d",
+      "transcript": "Do you have a pet at home?",
+      "answer": "Yes, I have a rabbit.",
+      "note": "Pet at home asked; answer supplied hypothetical rabbit.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 42,
+      "sha256": "88cc0d2fedce933bbf026f8cbbeaea2d3a385305a6f966913fcde3c7d8f5ce61",
+      "transcript": "I have a white dog, his name is Max.",
+      "answer": "nama anjing",
+      "note": "White dog named Max; name and species corrected after initial doll and Spart recognition.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 48,
+      "sha256": "7a47ba1eefd9093e39af85ea4381e8077f1d0eb40bab45b21135a234c1e653c1",
+      "transcript": "I like mangoes. Oranges are my favorite fruit.",
+      "answer": "jeruk",
+      "note": "Likes mangoes; oranges are favourite fruit.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 54,
+      "sha256": "e460271837208902d41fe9278e0d174ad2c83f74f12aab1b8a4dcd8acb99d5f5",
+      "transcript": "I am thirsty. Can I have some water, please?",
+      "answer": "air minum karena haus",
+      "note": "Thirsty; requests water.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 61,
+      "sha256": "1a6b1229dfa43a5dbe7fed3d382025c70a003010b03c5d7d3bfac8ce7e8af1d7",
+      "transcript": "I am Ben. My friend Tom likes cats. I like dogs. We both like birds.",
+      "answer": "Ben suka anjing, Tom suka kucing; keduanya suka burung.",
+      "note": "Ben likes dogs, Tom likes cats, both like birds.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 65,
+      "sha256": "53b2955f4c505144fa98bc3fae1a3904a5c0a301731a3e208fa7307b80b27229",
+      "transcript": "My name is Lily. I am 6. Oh, today is my birthday. I am 7 now.",
+      "answer": "nama Lily, usia tujuh",
+      "note": "Lily six initially, birthday today, seven now.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 69,
+      "sha256": "d6c2f95f2bead8281785f17378d8e006e5c5f5cc2d76b03e802aaf81fa6e2713",
+      "transcript": "I like making pictures. I can draw a cat, but I cannot draw a horse yet.",
+      "answer": "menggambar kucing; menggambar kuda",
+      "note": "Can draw cat; cannot draw horse yet.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 73,
+      "sha256": "b0ad25ccef00049d2de6216c1bf4f4e8ff4a2d3ff52dede5b0038fbc69d86072",
+      "transcript": "I have a yellow pencil and Ben has a red pencil. Ben gives me his pencil to use for a minute.",
+      "answer": "pensil merah milik Ben",
+      "note": "Speaker has yellow pencil, Ben red; Ben gives his pencil to use temporarily.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 77,
+      "sha256": "6fa297cec655f0b6d9bedc5dd3808d4df7c378c3dcf34844b191ecba3d3e4380",
+      "transcript": "My friend is Lucy. She is 8. I am Anna and I am 7. We are in the same class.",
+      "answer": "Anna tujuh tahun, Lucy delapan tahun; satu kelas",
+      "note": "Lucy eight; speaker Anna seven; same class.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 81,
+      "sha256": "8fad3a954c5a0e1d5b2d949a49dc1fbb8538127bae2588af8992dff9eabc0738",
+      "transcript": "My brother is happy. He has a new book. I'm a little sad because I cannot find my pencil.",
+      "answer": "saudara senang dan punya buku baru; pembicara agak sedih",
+      "note": "Brother happy with new book; speaker sad cannot find pencil.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 85,
+      "sha256": "f4d38a66dacbe0cf332d92368d97fe2cd2e3a59d651810d03c23fcc908f1d275",
+      "transcript": "I thought my friend was nine. He told me he is eight. I am eight too.",
+      "answer": "pembicara dan temannya sama-sama berusia delapan tahun",
+      "note": "Initial guess nine corrected by friend to eight; speaker eight too.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 88,
+      "sha256": "1bf8696cb2b7515324d0a2b737fd5aec34575963d0b463a76028ab577e1055cf",
+      "transcript": "I know your name is Tom and I know you are seven. I want to know what you can do. Can you ride a bike?",
+      "answer": "apakah Tom bisa naik sepeda",
+      "note": "Tom name and age seven known; asks can ride bike.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 92,
+      "sha256": "19f67b26847ebae098e34857cfbf6579026d1ea47898810831c74e16874306b9",
+      "transcript": "I am hungry. I do not want the cake. I would like an apple, please.",
+      "answer": "apel",
+      "note": "Hungry, does not want cake, wants apple; re-recorded after banana unclear.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 96,
+      "sha256": "288daaa449ed918cc87696045f7899de88bb8edb77ca9e6e81e667f76307fdc2",
+      "transcript": "I can sing and my sister can dance. I like dancing, but I am still learning to dance.",
+      "answer": "saudara perempuan pembicara",
+      "note": "Speaker can sing; sister can dance; speaker likes and learning dance, ability not stated.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 97,
+      "sha256": "81c866229180ca9276ce83594d091498ac0e2e1b72a80d9ab3cec3564aa3e6fe",
+      "transcript": "My name is Tom. I have a red kite. My friend Ben has a blue ball. We both like playing outside.",
+      "answer": "Tom mempunyai layang-layang merah, Ben mempunyai bola biru.",
+      "note": "Tom red kite, Ben blue ball; both like playing outside.",
+      "semantic_key_supported": true
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+  "scope": "40 independent semantic checks; 39 original finite checks rerun; six updated explanations or task forms separately checked.",
+  "original_verifier_sha256": "28d10a23be3081a7a9e5dbc26fd9b60c55bf220ae121a5eb86c6f5583586cdbb",
+  "records": [
+    {
+      "number": 61,
+      "id": 37962,
+      "key": "D",
+      "answer": "Satu lembar B tambahan",
+      "reason": "A kekurangan tiga, B lima; stok jenis A 4 dapat mencukupi tetapi B 4 tidak.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 37964,
+      "key": "A",
+      "answer": "30 g",
+      "reason": "Jumlah ketiga pasangan 60, masing-masing massa muncul dua kali; total 30.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 37966,
+      "key": "D",
+      "answer": "B, 1 g",
+      "reason": "Galat masing-masing tetap, pertambahan asli tetap lima dan enam; B unggul satu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 37968,
+      "key": "D",
+      "answer": "6",
+      "reason": "BFS dari (0,0) pertama kali mencapai (3,4) pada enam gerakan; tidak ada 4 pada lapis sebelumnya.",
+      "updated_model": {
+        "reachable_layers": [
+          [
+            [
+              0,
+              5
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ]
+      },
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 37970,
+      "key": "D",
+      "answer": "2",
+      "reason": "Satu tiga-hasil tidak cukup untuk delapan; 3 lawan 3 membentuk kelompok dua atau tiga yang dapat diselesaikan dengan satu penimbangan lagi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 37972,
+      "key": "C",
+      "answer": "11 atau 12 cm",
+      "reason": "Interval P 11–15 dan Q 10–12 beririsan di dua bilangan utuh itu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 37974,
+      "key": "C",
+      "answer": "27 g",
+      "reason": "Kurangi 10 dari 42 untuk X32, kurangi 32 dari 50 untuk B18, lalu 45−18=27.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 37976,
+      "key": "D",
+      "answer": "16 menit",
+      "reason": "Acuan awal 14−3=11, akhir 25+2=27, selisih 16.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 37978,
+      "key": "C",
+      "answer": "P dengan Q, dan R dengan S",
+      "reason": "P/Q dan R/S masing-masing mempertahankan ukuran, hanya kondisi aliran yang berbeda.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 37980,
+      "key": "D",
+      "answer": "15 g",
+      "reason": "Bacaan acuan 12 untuk massa10 memberi tambahan tetap2; bacaan17 dikurangi2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 37982,
+      "key": "C",
+      "answer": "Pola lebar tanpa lipatan",
+      "reason": "Dugaan lebar memprediksi tinggi, dugaan lipatan rendah; tiga pilihan lain tidak memberi perbedaan prediksi.",
+      "updated_model": {
+        "choice": "wide_unfolded",
+        "predictions": [
+          "high",
+          "low"
+        ]
+      },
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 37984,
+      "key": "A",
+      "answer": "A, C, B",
+      "reason": "Laju A 8/20, B6/20, C5/15; dalam 30 detik hasil 12,9,10.",
+      "updated_model": {
+        "rate_results": {
+          "A": 12,
+          "B": 9,
+          "C": 10
+        }
+      },
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 37986,
+      "key": "A",
+      "answer": "14 cm",
+      "reason": "Maju total9, posisi bersih4 sehingga mundur5, panjang semua gerak 9+5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 37988,
+      "key": "D",
+      "answer": "5 cm dan 10 cm",
+      "reason": "P 5–13 dan Q8–15; irisan8–13, rentang gabungan5–15.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 37990,
+      "key": "D",
+      "answer": "ukur panjang P atau Q; satu hasil menentukan pasangan panjang yang tersisa",
+      "reason": "Dua nilai panjang berbeda, satu identitas cukup menentukan sisanya; massa telah diketahui.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 37992,
+      "key": "B",
+      "answer": "B lebih berat 5 g daripada A.",
+      "reason": "Tambahan2 memberi 15 dan20, tambahan3 memberi14 dan19; selisih5 pada keduanya.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 37994,
+      "key": "B",
+      "answer": "22 cm",
+      "reason": "Enam ubin menutup 24 cm setelah membuang lima celah; satu4, empat16 plus enam celah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 37996,
+      "key": "D",
+      "answer": "Sesudah detik 14 sampai dengan detik 17",
+      "reason": "Terakhir menyala14, pada17 padam; perubahan tunggal terletak di (14,17].",
+      "updated_model": {
+        "interval": "(14,17]"
+      }
+    },
+    {
+      "number": 79,
+      "id": 37998,
+      "key": "A",
+      "answer": "14 cm",
+      "reason": "Tanda0–2 mencakup4 cm jadi panjang tiap selang2, tujuh selang14.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 38000,
+      "key": "A",
+      "answer": "12 uji; 180 mL",
+      "reason": "3×2×2=12; tiap kain 2×10+2×20=60, total180.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 38002,
+      "key": "D",
+      "answer": "14 cm",
+      "reason": "Bacaan naik3 ketika panjang bertambah6, berarti naik dua angka berikut menambah4 dari10.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 38004,
+      "key": "A",
+      "answer": "3",
+      "reason": "Tujuh kartu seratus memberi700, tiga penggantian menjadi dua ratus memberi tambahan300.",
+      "updated_model": {
+        "large": 3,
+        "small": 4
+      },
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 38006,
+      "key": "C",
+      "answer": "B menahan volume lebih banyak, tetapi A menahan bagian yang lebih besar.",
+      "reason": "12 lebih dari8, tetapi 8/10=16/20 lebih dari12/20.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 38008,
+      "key": "D",
+      "answer": "kedua bacaan tepat, P 20 dan Q 40; kelebihan pada salah satu akan membuat jumlah bacaan melebihi 60",
+      "reason": "Jumlah galat tidak negatif sama dengan nol, sehingga setiap galat harus nol.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 38010,
+      "key": "D",
+      "answer": "B, 7 detik",
+      "reason": "Maksimum A9, B7, C8; terkecil di antara ketiga maksimum adalah7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 38012,
+      "key": "C",
+      "answer": "ABBA atau BAAB",
+      "reason": "Dua pasang indeks 0+3 dan1+2 sama3, semua pembagian yang lain tak seimbang.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 38014,
+      "key": "C",
+      "answer": "2 dan 6",
+      "reason": "Masing-masing blok tiga detik butuh perubahan ganjil, mungkin1 atau3; total2,4,6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 38016,
+      "key": "D",
+      "answer": "30 cm dan 10 cm; selisih 20 cm",
+      "reason": "Tinggi siang20 dibagi2, bayangan20 menjadi10; pagi tetap30, selisih20.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 38018,
+      "key": "B",
+      "answer": "tidak; 52 mm termasuk rentang bacaan 5 cm pada X",
+      "reason": "Rentang pembulatan yang dinyatakan 45–54, nilai tepat52 di dalam rentang.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 38020,
+      "key": "B",
+      "answer": "13 cm; tambahan 9 cm",
+      "reason": "30−4=26 untuk dua putaran, masing-masing13; tiga39 memerlukan sembilan tambahan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 38022,
+      "key": "A",
+      "answer": "Tidak; jumlah total berada pada 13–17 tetes.",
+      "reason": "Jumlah teramati10 dan selang terakhir3–7; 12 lebih kecil dari 13.",
+      "updated_model": {
+        "range": [
+          13,
+          17
+        ],
+        "claim_12": false
+      },
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 38024,
+      "key": "D",
+      "answer": "30 pembacaan; 5 wadah",
+      "reason": "5×2×3 catatan tetapi identitas wadah tetap hanya lima.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 38026,
+      "key": "A",
+      "answer": "10 g",
+      "reason": "Ketiga massa penuh13,10,7; pembanding10 memberi tiga relasi berbeda, lainnya tidak.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 38028,
+      "key": "B",
+      "answer": "3 g",
+      "reason": "Galat2 dan4, nilai asli14 dan17; perubahan3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 38030,
+      "key": "D",
+      "answer": "45–80 cm",
+      "reason": "Lima diketahui total40, lima lainnya masing-masing 1 sampai8; semua batas dapat tercapai.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 38032,
+      "key": "C",
+      "answer": "6 atau 7 mL",
+      "reason": "Dari 3 bertambah2–4 memberi5–7, dari 10 mundur2–4 memberi6–8; irisan6–7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 38034,
+      "key": "B",
+      "answer": "7 atau 8 cm",
+      "reason": "Jumlah kenaikan5, satu kenaikan sah2 dan lainnya3; tengah5+2 atau5+3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 38036,
+      "key": "A",
+      "answer": "9",
+      "reason": "B telah berjalan satu menit setelah pembalikan7; pembalikan8 menyisakan satu menit.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 38038,
+      "key": "A",
+      "answer": "B",
+      "reason": "Nilai B4,3,5 berbeda semua, A dan C masing-masing memiliki nilai bersama pada dua susunan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 38040,
+      "key": "C",
+      "answer": "Tiga: satu A dan dua B",
+      "reason": "Hasil standar A2 dan B1, masing-masing target3; penambahan1 dan2.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

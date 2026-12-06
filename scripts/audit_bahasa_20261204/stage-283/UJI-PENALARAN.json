@@ -1,0 +1,329 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+  "scope": "Independent semantic checks for all keys, original finite verifier rerun, general case invariants checked manually.",
+  "original_verifier_sha256": "969cdbb8b39def378a7689eed79bbf253e8adb666304dd51cd968bac2ef162e5",
+  "records": [
+    {
+      "number": 61,
+      "id": 44762,
+      "key": "D",
+      "answer": "P–Q–P–Q–P–Q, P–Q–P–Q–Q–P, P–Q–Q–P–Q–P",
+      "reason": "Six blocks require three each; additional P positions 3/5,3/6,4/6.",
+      "finite_case": "['PQPQPQ', 'PQPQQP', 'PQQPQP']"
+    },
+    {
+      "number": 62,
+      "id": 44764,
+      "key": "C",
+      "answer": "Tahap 4 seharusnya 15, dengan tambahan tetap 4.",
+      "reason": "One wrong digit affects at most two adjacent differences; repeated step4 fits only correction at 4.",
+      "finite_case": "[(3, 4, [3, 7, 11, 15, 19])]"
+    },
+    {
+      "number": 63,
+      "id": 44766,
+      "key": "D",
+      "answer": "Jumlah 78; tidak selalu membesar, misalnya posisi 2 ke 3 turun dari 16 menjadi 5.",
+      "reason": "Odd positions sum26, even52; adjacent 16 then5 disproves increase.",
+      "finite_case": "([2, 16, 5, 14, 8, 12, 11, 10], 78)"
+    },
+    {
+      "number": 64,
+      "id": 44768,
+      "key": "A",
+      "answer": "Posisi 4 dan 6.",
+      "reason": "Pair codes AB/AA/BA distinguish three candidates; one binary read cannot.",
+      "finite_case": "[['AB', 'AA', 'BA']]"
+    },
+    {
+      "number": 65,
+      "id": 44770,
+      "key": "C",
+      "answer": "Ganti tanda keenam menjadi A; unitnya ABA.",
+      "reason": "Congruent positions 3,6,9 show A/B/A; majority A and one error.",
+      "finite_case": "(1, [('ABA', 'ABAABAABA')])"
+    },
+    {
+      "number": 66,
+      "id": 44772,
+      "key": "C",
+      "answer": "Maju 1 tempat; hitungan 3 seharusnya D.",
+      "reason": "Cycle one step yields C,D,A; two yields A,C,A; three C,B,A; exactly one mismatch only one-step.",
+      "finite_case": "[(1, [2, 3, 0])]"
+    },
+    {
+      "number": 67,
+      "id": 44774,
+      "key": "D",
+      "answer": "hasil terakhir 7 B; seluruh catatan bersama 11 B",
+      "reason": "Counts 0→1→3→7; saved snapshots sum11.",
+      "finite_case": "('ABABABABABABABA', [(1, 0), (2, 1), (4, 3), (8, 7)], 11)"
+    },
+    {
+      "number": 68,
+      "id": 44776,
+      "key": "C",
+      "answer": "tidak dapat dicapai; semua keadaan yang mungkin hanya 3 A/0 B, 2 A/2 B, 1 A/4 B, 0 A/6 B",
+      "reason": "Invariant 2A+B=6; all four nonnegative integral solutions reachable.",
+      "finite_case": "([(0, 6), (1, 4), (2, 2), (3, 0)], False)"
+    },
+    {
+      "number": 69,
+      "id": 44778,
+      "key": "C",
+      "answer": "3 uji; misalnya 1, 3, 4, kemudian pilih aturan yang sesuai sedikitnya dua hasil.",
+      "reason": "Three distinct prediction codes each distance3; one error correctable, two observations ambiguous.",
+      "finite_case": "[(1, [(5,), (4,), (6,)], True), (2, [(5, 9), (4, 10), (6, 8)], True), (3, [(5, 9, 11), (4, 10, 13), (6, 8, 9)], False)]"
+    },
+    {
+      "number": 70,
+      "id": 44780,
+      "key": "C",
+      "answer": "Selisih 1, A=5 dan B=6; ada 6 urutan.",
+      "reason": "Four adds to one of two; A chosen exactly twice minimizes difference, six orderings.",
+      "finite_case": "(1, [(5, 6, 'AABB'), (5, 6, 'ABAB'), (5, 6, 'ABBA'), (5, 6, 'BAAB'), (5, 6, 'BABA'), (5, 6, 'BBAA')])"
+    },
+    {
+      "number": 71,
+      "id": 44782,
+      "key": "B",
+      "answer": "merah; 10 merah dan 12 biru",
+      "reason": "First six blocks sum21 (9/12), 22nd starts red block seven.",
+      "finite_case": "('RBBRRRBBBBRRRRRBBBBBBR', 'R', 10, 12)"
+    },
+    {
+      "number": 72,
+      "id": 44784,
+      "key": "B",
+      "answer": "3, 6, 9",
+      "reason": "3↔6 cycle, 9→12→6; remaining six starts reach1.",
+      "finite_case": "[3, 6, 9]"
+    },
+    {
+      "number": 73,
+      "id": 44786,
+      "key": "C",
+      "answer": "13 tanda: 9 A dan 4 C.",
+      "reason": "Four ABAC units plus AB yield 9A5B4C; remove 5B.",
+      "finite_case": "('ABACABACABACABACAB', 'AACAACAACAACA', 13, 9, 4)"
+    },
+    {
+      "number": 74,
+      "id": 44788,
+      "key": "A",
+      "answer": "AABA, ABAA, BABB, BBAB.",
+      "reason": "Each three-identical majority must have minority at position2/3 to avoid triple.",
+      "finite_case": "['AABA', 'ABAA', 'BABB', 'BBAB']"
+    },
+    {
+      "number": 75,
+      "id": 44790,
+      "key": "D",
+      "answer": "5 atau 6, bergantung awal unit",
+      "reason": "Overlapping windows force period3; AAB/ABA/BAA give counts6/5/5.",
+      "finite_case": "(['AABAABAA', 'ABAABAAB', 'BAABAABA'], [5, 6], [('AABAABAA', 6), ('ABAABAAB', 5), ('BAABAABA', 5)])"
+    },
+    {
+      "number": 76,
+      "id": 44792,
+      "key": "A",
+      "answer": "Tahap 5, kiri 15 dan kanan 10; tahap 6 total 36.",
+      "reason": "Pairs of opposite rows each n, n pairs =>n², 25 gives5; totals15/10 and36.",
+      "finite_case": "[(5, 15, 10)]"
+    },
+    {
+      "number": 77,
+      "id": 44794,
+      "key": "D",
+      "answer": "benar; baris 2/2/2 akan memaksa dua baris lain berisi hanya 1/3 yang jumlah tiganya ganjil, bukan 6",
+      "reason": "Row sum6 permits123 or222; 222 leaves all remaining row entries odd, sum odd.",
+      "finite_case": "(12, True)"
+    },
+    {
+      "number": 78,
+      "id": 44796,
+      "key": "C",
+      "answer": "6 baris, 14 hitam.",
+      "reason": "Three row cycle gives one per column; two cycles necessary/sufficient, fourteen marks.",
+      "finite_case": "(6, 14)"
+    },
+    {
+      "number": 79,
+      "id": 44798,
+      "key": "D",
+      "answer": "4 petak: bentuk 1×4 berkeliling 10 dan 2×2 berkeliling 8",
+      "reason": "Areas1–3 have no distinct unordered side pairs; area4 has two.",
+      "finite_case": "(4, (1, 4, 4, 10), (2, 2, 4, 8))"
+    },
+    {
+      "number": 80,
+      "id": 44800,
+      "key": "D",
+      "answer": "1 pasangan merah–merah, dengan 4 susunan",
+      "reason": "Five red split into at most four runs by three blue, one doubled run in four possible positions.",
+      "finite_case": "(1, ['RRBRBRBR', 'RBRRBRBR', 'RBRBRRBR', 'RBRBRBRR'])"
+    },
+    {
+      "number": 81,
+      "id": 44802,
+      "key": "D",
+      "answer": "P selalu 2 lebih besar daripada Q; tidak ada masukan dalam rentang itu yang membuat hasil sama.",
+      "reason": "P=2n+4, Q=2n+2, difference2 for every n.",
+      "finite_case": "[2]"
+    },
+    {
+      "number": 82,
+      "id": 44804,
+      "key": "A",
+      "answer": "2 manik biru.",
+      "reason": "First two red require two blue initially; each completed RRBBB increases balance1.",
+      "finite_case": "[(0, False, 10), (1, False, 11), (2, True, 12), (3, True, 13)]"
+    },
+    {
+      "number": 83,
+      "id": 44806,
+      "key": "A",
+      "answer": "13 tahap; pertama biru, terakhir merah.",
+      "reason": "Length14 from initial1 gives13 flips of first, last newly red; alternating colors.",
+      "finite_case": "('BRBRBRBRBRBRBR', 14, 7, 7)"
+    },
+    {
+      "number": 84,
+      "id": 44808,
+      "key": "C",
+      "answer": "14 tanda dan 7 A",
+      "reason": "B fourth at14, C fourth at16, final B forces length14 among14/15.",
+      "finite_case": "[(14, 7)]"
+    },
+    {
+      "number": 85,
+      "id": 44810,
+      "key": "B",
+      "answer": "berubah di tempat 5; tempat 4=7 dan tempat 7=22",
+      "reason": "Baseline at6=11; six extra needs two switched additions, places5/6.",
+      "finite_case": "(5, [1, 3, 5, 7, 12, 17, 22])"
+    },
+    {
+      "number": 86,
+      "id": 44812,
+      "key": "D",
+      "answer": "9 susunan",
+      "reason": "Four runs A B A B, positive compositions of4 into2 each three choices, nine.",
+      "finite_case": "(9, ['AAABABBB', 'AAABBABB', 'AAABBBAB', 'AABAABBB', 'AABBAABB', 'AABBBAAB', 'ABAAABBB', 'ABBAAABB', 'ABBBAAAB'])"
+    },
+    {
+      "number": 87,
+      "id": 44814,
+      "key": "D",
+      "answer": "2 perubahan: RRBBBBRR atau RBRBBRBR.",
+      "reason": "Mirror pairs2/7,3/6 differ, two fixes; one becomes RR and other BB to retain4 each.",
+      "finite_case": "(2, ['RRBBBBRR', 'RBRBBRBR'])"
+    },
+    {
+      "number": 88,
+      "id": 44816,
+      "key": "B",
+      "answer": "4 tanda",
+      "reason": "At most six alternating runs usable before final R; choose one from each of first six.",
+      "finite_case": "(6, 4)"
+    },
+    {
+      "number": 89,
+      "id": 44818,
+      "key": "B",
+      "answer": "Kali 2 lalu tambah 3; hasil 17.",
+      "reason": "Change input3 output6 gives multiplier2; input2→7 fixes offset3.",
+      "finite_case": "[(2, 3)]"
+    },
+    {
+      "number": 90,
+      "id": 44820,
+      "key": "A",
+      "answer": "hanya Q, angka awal 4",
+      "reason": "P result always odd; Q reverse from10 gives6 then4.",
+      "finite_case": "[('Q', 4)]"
+    },
+    {
+      "number": 91,
+      "id": 44822,
+      "key": "B",
+      "answer": "Sedikitnya lima anak; belum pasti semua pasangan bertukar, sebab lima anak mempunyai sepuluh pasangan.",
+      "reason": "Four children six distinct pairs; five ten pairs so nine possible without all.",
+      "finite_case": "(5, 10)"
+    },
+    {
+      "number": 92,
+      "id": 44824,
+      "key": "B",
+      "answer": "jumlah pasti 35; angka keempat mungkin 9 atau 10",
+      "reason": "Symmetric around third7, pair sums14; allowed starting/step combos 1/3 and3/2.",
+      "finite_case": "[(1, 3, 35, 10), (3, 2, 35, 9)]"
+    },
+    {
+      "number": 93,
+      "id": 44826,
+      "key": "D",
+      "answer": "Tidak; semuanya harus A. Pada lima posisi saja AABAA masih mungkin, tetapi posisi keenam membuat posisi ketiga harus A.",
+      "reason": "Edges1–5–2–6–3 and1–4 connect all six; with five 3 isolated.",
+      "finite_case": "[(5, ['AAAAA', 'AABAA']), (6, ['AAAAAA'])]"
+    },
+    {
+      "number": 94,
+      "id": 44828,
+      "key": "D",
+      "answer": "4–3–4–3–4–3–4, lalu 3",
+      "reason": "Three disjoint neighbor pairs total21, final4, alternating 4/3 forced.",
+      "finite_case": "[(4, 3, 4, 3, 4, 3, 4)]"
+    },
+    {
+      "number": 95,
+      "id": 44830,
+      "key": "C",
+      "answer": "4, 6, atau 8; belum pasti 6",
+      "reason": "Four steps total8 require two increments3 and two1; initial2, intermediate4/6/8.",
+      "finite_case": "(6, [4, 6, 8])"
+    },
+    {
+      "number": 96,
+      "id": 44832,
+      "key": "C",
+      "answer": "unit A–B–A; hasil 9 tanda berisi 6 A/3 B",
+      "reason": "Odd indices create ABA repeatedly; nine selected entries, 6A3B.",
+      "finite_case": "('ABAABAABA', 9, 6, 3)"
+    },
+    {
+      "number": 97,
+      "id": 44834,
+      "key": "D",
+      "answer": "6 nilai berbeda; tidak selalu lebih besar karena beberapa posisi berturut-turut sama nilainya.",
+      "reason": "Values 1,5,5,9,9,13,13,17,17,21; equal adjacent at even→odd positions.",
+      "finite_case": "([1, 5, 5, 9, 9, 13, 13, 17, 17, 21], 6)"
+    },
+    {
+      "number": 98,
+      "id": 44836,
+      "key": "D",
+      "answer": "sama tahap 4, P pertama lebih banyak pada tahap 5",
+      "reason": "P+3 Q+2 per stage; starting gap3 closes after three steps.",
+      "finite_case": "([4], 5)"
+    },
+    {
+      "number": 99,
+      "id": 44838,
+      "key": "B",
+      "answer": "Kurangi 2 menjadi 21; bilangan 5,7,9.",
+      "reason": "Consecutive odd triples sum9,15,21,27; nearest23 is21.",
+      "finite_case": "(2, 21, (5, 7, 9))"
+    },
+    {
+      "number": 100,
+      "id": 44840,
+      "key": "A",
+      "answer": "Tidak; empat petak kiri atas selalu memiliki banyak hitam genap, tetapi sasaran mengharuskan satu.",
+      "reason": "Row/column toggles hit zero or two upper-left square cells; parity invariant, target odd.",
+      "finite_case": "(32, False)"
+    }
+  ]
+}

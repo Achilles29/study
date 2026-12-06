@@ -1,0 +1,54 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "6c38558fd98d08e9d5d221e2a35219ab61bac2820f587c6129c25fed41f79a5e",
+  "questions_read": 100,
+  "questions_reauthored": 58,
+  "questions_retained": 42,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "6fd75d87f94060d572f4f640ed6e9030ca9ac89b9402006139e61e6e3ff7a4bd",
+  "findings": "Read all 100 original and final items. Strengthen 18 difficult items: three-set overlap, conditional model selection, balanced complementary combinations, corrected checked labels, grouping by object identity with constrained choices, balanced datasets with duplicates, evaluation per label, train/test separation, constrained combinations, minimum errors with limited features, boundaries of inference. All artificial paper examples and ordinary object images or recordings; no real personal information, no harmful classification, no real-system exploitation. #96 explicitly depicts limited features, not entire information. Preserve shared SD4–SMP8 scopes.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      45,
+      61,
+      68
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      70,
+      84,
+      96
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "6e607076ef195b848ad6af56386a7b9e845886d6a0d295c7edd406ab5b23d3f4",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "d3a37b28325cfa480501e859e5e034980f77d95abe38e32fa3fa091c4769a1f0",
+    "media_native_sha256": "1a28c50a5480f6088c064e3b43a7f59b7ddbeaf1831ba0d930d7da14e70bef87",
+    "media_design_sha256": "baeab59fab0c179cb299a5517c0abe81ed45479b8221692802f827850b17d979",
+    "visual_review": "Three new diagrams and two original graphics (three references) visually read, source and native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "Original RESEARCH.md semester2 unit6, local enrichment below official Fase C",
+    "support_sources": [
+      "https://lesson-plans.code.org/oceans/fallback/teacher-lesson-plans/AI-for-Oceans.pdf",
+      "https://code.org/en-US/curriculum",
+      "https://kurikulum.kemendikdasmen.go.id/koding-ka"
+    ],
+    "guide_read": "Original research on labelled examples, data quality, variation and independent tests; local paper models not claims about all AI behavior; local Fase B enrichment, not claimed mandatory national programming curriculum."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic data/label concepts,30 quality and test application,40 constrained selection, evaluation, counts and inference",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 340 shared rows across ten packets.",
+    "Editorial tier and reasoning checks; no empirical Olympiad calibration."
+  ]
+}

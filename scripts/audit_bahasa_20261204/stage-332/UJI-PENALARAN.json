@@ -1,0 +1,373 @@
+{
+  "status": "passed",
+  "checks": 50,
+  "difficult_semantic_checks": 20,
+  "bounded_models": 13,
+  "plan_sha256": "0c3d9ed566090e10eb383495d6aed96250da98bd47de9066bd73daf1373a10b1",
+  "scope": "50 individual English recount key reviews with bounded arithmetic and chronology; 50 previous IDs preserved.",
+  "records": [
+    {
+      "number": 16,
+      "id": 71560,
+      "answer": "yesterday",
+      "key": "B",
+      "reason": "Yesterday explicitly modifies visited; today modifies the later drawing activity."
+    },
+    {
+      "number": 17,
+      "id": 71562,
+      "answer": "a turtle",
+      "key": "B",
+      "reason": "Miss Lee reads a lost turtle story, not any of the other listed animals."
+    },
+    {
+      "number": 18,
+      "id": 71564,
+      "answer": "memilih",
+      "key": "D",
+      "reason": "Chose is the irregular past tense of choose, meaning memilih."
+    },
+    {
+      "number": 19,
+      "id": 71566,
+      "answer": "on the mat",
+      "key": "C",
+      "reason": "Sat on the mat identifies the seat rather than the shelf or desk."
+    },
+    {
+      "number": 20,
+      "id": 71568,
+      "answer": "We returned the books.",
+      "key": "D",
+      "reason": "Returned the books is explicitly before went home in the last sentence."
+    },
+    {
+      "number": 21,
+      "id": 71570,
+      "answer": "my grandfather",
+      "key": "D",
+      "reason": "The grandfather is the intended recipient and the pronoun him points back to him."
+    },
+    {
+      "number": 22,
+      "id": 71572,
+      "answer": "red",
+      "key": "D",
+      "reason": "The star is blue, but the border is explicitly red."
+    },
+    {
+      "number": 23,
+      "id": 71574,
+      "answer": "my sister",
+      "key": "C",
+      "reason": "Sister is the only person named after with, and she refers back to sister."
+    },
+    {
+      "number": 24,
+      "id": 71576,
+      "answer": "after lunch",
+      "key": "C",
+      "reason": "The cards were finished before lunch but given after lunch, a distinct action."
+    },
+    {
+      "number": 25,
+      "id": 71578,
+      "answer": "A Birthday Card for Aunt May",
+      "key": "C",
+      "reason": "Birthday greeting names Aunt May and the card is the central experience."
+    },
+    {
+      "number": 26,
+      "id": 71580,
+      "answer": "a drum",
+      "key": "B",
+      "reason": "Drum is the instrument Jo puts away after class."
+    },
+    {
+      "number": 27,
+      "id": 71582,
+      "answer": "in the blue box",
+      "key": "B",
+      "reason": "Them refers to crayons, which are placed in the blue box."
+    },
+    {
+      "number": 28,
+      "id": 71584,
+      "answer": "pieces of paper",
+      "key": "D",
+      "reason": "Collected refers to pieces of paper from Paul's desk."
+    },
+    {
+      "number": 29,
+      "id": 71586,
+      "answer": "a cloth",
+      "key": "D",
+      "reason": "The antecedent of it is the clean cloth supplied by the teacher."
+    },
+    {
+      "number": 30,
+      "id": 71588,
+      "answer": "We went back to our seats.",
+      "key": "D",
+      "reason": "Finally signals the last event, returning to seats after cleaning."
+    },
+    {
+      "number": 46,
+      "id": 71590,
+      "answer": "a spare pencil from the teacher",
+      "key": "C",
+      "reason": "The teacher supplies a spare pencil in response to a too-short one; this allows finishing."
+    },
+    {
+      "number": 47,
+      "id": 71592,
+      "answer": "I did.",
+      "key": "D",
+      "reason": "Jo lends her yellow pencil to the speaker while the ruler goes in the other direction."
+    },
+    {
+      "number": 48,
+      "id": 71594,
+      "answer": "the spare pencil",
+      "key": "B",
+      "reason": "It refers to the recently received spare pencil, not the broken original."
+    },
+    {
+      "number": 49,
+      "id": 71596,
+      "answer": "Tia got her pencil back.",
+      "key": "B",
+      "reason": "Ben explicitly returns Tia's property; his own missing pencil is not found in the account."
+    },
+    {
+      "number": 50,
+      "id": 71598,
+      "answer": "I used a sheet at school and copied the work into my notebook later.",
+      "key": "A",
+      "reason": "Spare sheet used in school, then work copied into the notebook in the evening at home."
+    },
+    {
+      "number": 51,
+      "id": 71600,
+      "answer": "three",
+      "key": "C",
+      "reason": "Two stars at window become three when one arrives from wall.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 52,
+      "id": 71602,
+      "answer": "five",
+      "key": "A",
+      "reason": "Four plus three made, then two given away leaves five in the class.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 53,
+      "id": 71604,
+      "answer": "Ben",
+      "key": "A",
+      "reason": "Ben writes the words, Ria draws and teacher displays; distinct roles."
+    },
+    {
+      "number": 54,
+      "id": 71606,
+      "answer": "in the reading corner",
+      "key": "D",
+      "reason": "The teacher moves the same picture from noticeboard Friday to reading corner Monday."
+    },
+    {
+      "number": 55,
+      "id": 71608,
+      "answer": "We made seven cards today.",
+      "key": "A",
+      "reason": "Five plus two cards completed equals seven. Remaining eighth is a future plan.",
+      "bounded_model": "7"
+    },
+    {
+      "number": 56,
+      "id": 71610,
+      "answer": "the way we showed the drawing",
+      "key": "A",
+      "reason": "Screen failure changes the method from electronic display to printed copy only."
+    },
+    {
+      "number": 57,
+      "id": 71612,
+      "answer": "because it was raining",
+      "key": "D",
+      "reason": "Rain causes change from outdoor reading to hall."
+    },
+    {
+      "number": 58,
+      "id": 71614,
+      "answer": "the two songs",
+      "key": "D",
+      "reason": "Same two songs remain, place changes from hall to classroom."
+    },
+    {
+      "number": 59,
+      "id": 71616,
+      "answer": "We used two smaller sheets for one picture.",
+      "key": "D",
+      "reason": "Two smaller sheets substitute for unavailable large sheet; only one scene is drawn."
+    },
+    {
+      "number": 60,
+      "id": 71618,
+      "answer": "The first was our plan; the second gave a new place for the meeting.",
+      "key": "D",
+      "reason": "Original meeting place by window precedes new instruction by noticeboard; both refer to meeting."
+    },
+    {
+      "number": 81,
+      "id": 71620,
+      "answer": "Both birds are on square 8, but Kim moved hers a total of seven squares.",
+      "key": "D",
+      "reason": "Signed displacement +3−2+2=+3, so square 8 from 5. Travel length seven, friend still eight.",
+      "bounded_model": "(8, 7)"
+    },
+    {
+      "number": 82,
+      "id": 71622,
+      "answer": "three blue and six red",
+      "key": "C",
+      "reason": "Blue counters six minus two then minus one equals three; red four plus one plus one equals six.",
+      "bounded_model": "(3, 6)"
+    },
+    {
+      "number": 83,
+      "id": 71624,
+      "answer": "Ben borrowed my book from Ana, who was holding it at the time.",
+      "key": "C",
+      "reason": "My storybook is owned by speaker, passed to Ana then Ben with permission, finally returned to speaker."
+    },
+    {
+      "number": 84,
+      "id": 71626,
+      "answer": "Rina finished the picture, Ben finished the words, the teacher checked, we took the photo.",
+      "key": "A",
+      "reason": "Picture before words, both before teacher check, check before photo.",
+      "bounded_model": "[('R', 'B', 'C', 'T')]"
+    },
+    {
+      "number": 85,
+      "id": 71628,
+      "answer": "The kite changed places; Beni was near the shelf, but I did not see who moved it.",
+      "key": "A",
+      "reason": "Kite changed from desk to shelf; Beni nearby does not identify who moved it."
+    },
+    {
+      "number": 86,
+      "id": 71630,
+      "answer": "We put three red and four yellow flowers on the table, instead of using red ones only.",
+      "key": "B",
+      "reason": "Red-only original plan changed to all three red and four yellow flowers with permission.",
+      "bounded_model": "7"
+    },
+    {
+      "number": 87,
+      "id": 71632,
+      "answer": "the colour of the card, but not its purpose",
+      "key": "B",
+      "reason": "Blue paper unavailable, green substituted; purpose card for aunt unchanged."
+    },
+    {
+      "number": 88,
+      "id": 71634,
+      "answer": "Six flowers were displayed, with one yellow flower left.",
+      "key": "B",
+      "reason": "Exactly three flowers of each colour chosen, so one yellow left and no red left.",
+      "bounded_model": "(6, 1, 0)"
+    },
+    {
+      "number": 89,
+      "id": 71636,
+      "answer": "At noon, the red flowers were on the table; they were moved later.",
+      "key": "C",
+      "reason": "Photo fixes noon condition; later move to shelf means it cannot prove evening table state."
+    },
+    {
+      "number": 90,
+      "id": 71638,
+      "answer": "Sam drew the picture, and Jo helped make the card.",
+      "key": "C",
+      "reason": "Both accounts give Sam picture role and Jo contribution; only Sam adds specific writing role."
+    },
+    {
+      "number": 91,
+      "id": 71640,
+      "answer": "C–B–D–A",
+      "key": "B",
+      "reason": "Door must open before entering; show after entry; chair restoration after show, C-B-D-A.",
+      "bounded_model": "[('C', 'B', 'D', 'A')]"
+    },
+    {
+      "number": 92,
+      "id": 71642,
+      "answer": "We missed the first reading but attended the second in full.",
+      "key": "C",
+      "reason": "Arrival 9:15 after first ended 9:10 but before second starts 9:20; stay through second end.",
+      "bounded_model": "(True, True)"
+    },
+    {
+      "number": 93,
+      "id": 71644,
+      "answer": "thanking the helper",
+      "key": "A",
+      "reason": "Returning chairs precedes thanking, and thanking precedes leaving based on two notes.",
+      "bounded_model": "[('R', 'T', 'L')]"
+    },
+    {
+      "number": 94,
+      "id": 71646,
+      "answer": "two visits, one on Monday and one on Tuesday",
+      "key": "B",
+      "reason": "Three Monday pages are same visit; Tuesday another visit adds one, total two.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 95,
+      "id": 71648,
+      "answer": "We visited one room instead of two, watched the show, thanked the helper and returned to class.",
+      "key": "C",
+      "reason": "One room substituted for two due to closure, then show, thanking and return to class."
+    },
+    {
+      "number": 96,
+      "id": 71650,
+      "answer": "The original plan was the garden gate; the actual meeting followed the updated hall-door location.",
+      "key": "C",
+      "reason": "Monday card is old plan, Thursday notice updates venue; Friday actual next to hall door."
+    },
+    {
+      "number": 97,
+      "id": 71652,
+      "answer": "The earlier card gave the plan, but the teacher changed the rule before the visit.",
+      "key": "C",
+      "reason": "Initial red-only rule changed to any colour before visit, allowing actual blue notebook."
+    },
+    {
+      "number": 98,
+      "id": 71654,
+      "answer": "Jo; on the shelf",
+      "key": "C",
+      "reason": "Jo informs teacher; teacher holds folder on shelf until returning it to narrator."
+    },
+    {
+      "number": 99,
+      "id": 71656,
+      "answer": "The display was ready at 8:00; the photo captured the missing label before we replaced it.",
+      "key": "D",
+      "reason": "At 8:00 ready, label falls 8:20, photo 8:22, replacement 8:25. State at photo not historical contradiction.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 100,
+      "id": 71658,
+      "answer": "I planned a Friday return, but actually returned the book on Thursday; Rafi thanked me Friday.",
+      "key": "C",
+      "reason": "Promise Tuesday for Friday is plan, return actually Thursday, gratitude Friday is not another return."
+    }
+  ]
+}

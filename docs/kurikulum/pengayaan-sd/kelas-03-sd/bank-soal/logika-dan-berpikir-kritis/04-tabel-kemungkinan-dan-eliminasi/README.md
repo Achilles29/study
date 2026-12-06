@@ -7,3 +7,13 @@
 5. Tingkat sulit memakai kombinasi petunjuk, pencacahan teratur, urutan, kapasitas, jadwal dengan durasi, perbaikan batas yang bertentangan, serta rancangan pemeriksaan yang perlu membedakan semua kemungkinan. Penjelasan memakai kasus konkret, tanpa mewajibkan rumus permutasi atau istilah teori graf.
 6. Penulis menelaah seluruh draf, membaca100 stimulus–kunci–bahasan dan seluruh40 set opsi sulit, kemudian membaca lagi100 set400opsi beserta bahasan. Perbaikan dibaca kembali. Empat puluh model memeriksa aspek terbatas tiap butir sulit; tidak menggantikan penilaian bahasa atau mengukur kesulitan empiris.
 7. Status: kurasi dan impor selesai; 100 soal aktif, dengan baca balik cocok 100/100. Bukti: [rekam impor](import-receipt.json). Label sulit merupakan target pengayaan bernalar, bukan klaim soal resmi kompetisi atau hasil uji kesulitan pada murid.
+
+
+<!-- language-review-20261204-284 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 42 soal direvisi dan 58 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 3 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-284.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

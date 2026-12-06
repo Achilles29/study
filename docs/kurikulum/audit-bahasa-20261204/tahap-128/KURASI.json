@@ -1,0 +1,237 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "330b7ebdb52a65eab69877b53f08870b0e2109d5cc7686bf61f9fb885cc0508a",
+  "questions_read": 100,
+  "questions_reauthored": 65,
+  "questions_retained": 35,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "0a09932100d8dfa690e0b2fccc898f6779b91c4b1e02f5d3aa8afdaae490a134",
+  "findings": "All100 original prompts, options, keys and explanations individually read. 35 valid prior items retained and 65 revised for natural conversational turns, oral question/response, clarifying referents, unknown versus negative, scope of agreement, multiple constraints and paired information model. #1,#2,#26,#87 use fictional character details; #67 fictional dialogue schedule. #82 and #95 use ordinary paper/card choices without unnecessary permission/access scenario. #65, #78, #93 respect separate information on the two cards. 20 final audio stimuli reviewed against transcripts.",
+  "audio": {
+    "manifest_sha256": "0cce4e3732ac706d5dc55f0c655fb2c1df1913d9c9ffb4b594b235be363c8ffe",
+    "review_sha256": "01c8638e21cedafc4fd1e40536cc92de8ea9d02694f3f6860f10b62789cf2a2a",
+    "mp3_files": 20,
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "recognizer_review": {
+      "status": "semantic_review_passed",
+      "audio_manifest_sha256": "0cce4e3732ac706d5dc55f0c655fb2c1df1913d9c9ffb4b594b235be363c8ffe",
+      "transcript_sha256": "c8eae2f9591f7cdf5ebd3917b9f318ec3a3ee91d654ee29ef1bc6d1e7cb568fc",
+      "clips": 20,
+      "reviewed_all_transcripts": true,
+      "human_listening_claim": false,
+      "refined_numbers": [
+        40,
+        44,
+        49
+      ],
+      "refined_again": [
+        44
+      ],
+      "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+      "voice_license": {
+        "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+        "trainer_url": "https://brycebeattie.com/files/tts/",
+        "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+        "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Lessac model considered but rejected due to restrictive underlying dataset terms; none of its clips published."
+      },
+      "checks": [
+        {
+          "number": 1,
+          "sha256": "8fed08d88202de52d2328a7106e5af8ee6b3dbc11ddc78bac92e278d90d400bc",
+          "transcript": "What's your name?",
+          "answer": "Nama tokoh yang diajak bicara",
+          "note": "What is your name, asks fictional role name.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 3,
+          "sha256": "b51e175fdeb1a2f98e79b6480b44995909bc26ca9237db60ba0d35babd02d5b7",
+          "transcript": "What color is it?",
+          "answer": "It's blue.",
+          "note": "What color is it; ASR US spelling equivalent to colour.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 4,
+          "sha256": "5fd8a2769658bff9e4ea33b85ad9603c742478031fc3b5bf0f756d90a71a80cb",
+          "transcript": "Where is your book?",
+          "answer": "On the chair.",
+          "note": "Where is your book, location question.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 6,
+          "sha256": "e7c6951a867af8384781007921842c0ecf764a2162ed836892b62106b6b93606",
+          "transcript": "Can I borrow your pencil, please?",
+          "answer": "Meminta meminjam pensil lawan bicara",
+          "note": "Can I borrow your pencil, please.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 9,
+          "sha256": "a31d6dfc11a370be92c0620988a0ce0534bbcde66673fefe100bc46e4a2f8274",
+          "transcript": "What's your favorite game?",
+          "answer": "Permainan yang paling disukai",
+          "note": "Favourite game question; spelling variation.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 12,
+          "sha256": "239cd153d98890c46a141a648f9174c36d4630a48b1a5efea1027b39974a782b",
+          "transcript": "Please wait. I haven't finished.",
+          "answer": "Memberi waktu karena ia belum selesai.",
+          "note": "Please wait; I have not finished.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 14,
+          "sha256": "22d8549d61ba394b3cc6545ec604ff1332118a24bce72fcfc2478e23470b4b03",
+          "transcript": "Are you ready?",
+          "answer": "Not yet. Please wait.",
+          "note": "Are you ready?",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 20,
+          "sha256": "5c34ba86c0406f3a2184813c1c0ba9f62af61719a47ad69a5c296b7aec93a0d3",
+          "transcript": "Thank you for helping me.",
+          "answer": "You're welcome.",
+          "note": "Thank you for helping me.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 22,
+          "sha256": "5638f570adc58d0b1b7df3459d626b0b8c18f3faa73dbdc7a18df52bf4e2364d",
+          "transcript": "Do you have a ruler?",
+          "answer": "Ia tidak mempunyai penggaris.",
+          "note": "Do you have a ruler? Response supplied in prompt.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 24,
+          "sha256": "6d90eee07539f07a18e9e82bbec3213af889f53f1d97065406ce143d8ac3693f",
+          "transcript": "You go first.",
+          "answer": "Mempersilakan lawan bicara bertanya lebih dahulu.",
+          "note": "You go first.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 27,
+          "sha256": "8c413582c258698b62e4d84002b435b175f4d9280ea29ab2c9feac8b2bd32588",
+          "transcript": "Would you like red or blue?",
+          "answer": "Blue, please.",
+          "note": "Red or blue choice.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 31,
+          "sha256": "b052febd2a5e844e07bfdd255193a976286904c9a92abc3d4e54e3f12141b33e",
+          "transcript": "No, thank you. I have some water already.",
+          "answer": "Ia menolak tambahan air karena sudah memilikinya; kesukaannya belum diketahui.",
+          "note": "No thank you, already have water.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 34,
+          "sha256": "f157ee2dbc09884baa7de54ee8cefab24512441092ec9d6433ca60da29343d15",
+          "transcript": "Yes, you can use my ruler, but please give it back after this task.",
+          "answer": "Boleh dipakai, tetapi dikembalikan setelah tugas ini.",
+          "note": "You can use ruler, but give back after this task.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 40,
+          "sha256": "247b456ea3501706bc652a073014c91ae9b1a864dfd78536262dd9827df13ca1",
+          "transcript": "Please put your book next to your school bag.",
+          "answer": "bag",
+          "note": "Final put book next to school bag; final word bag recognized.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 42,
+          "sha256": "b5cc3751d519a4c27d1d8db0b604509a9ee0f9ae3619ae0f5d62e948179b543d",
+          "transcript": "Can I borrow your book now?",
+          "answer": "Not now. You can borrow it after I finish.",
+          "note": "Can I borrow your book now?",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 44,
+          "sha256": "b255fbbd1c088561b8b5db6f6703fa020767c14d8677a70fbe4f23f40adf3704",
+          "transcript": "No, it is not under the table. It is on the chair.",
+          "answer": "Letak bawah meja ditolak; bola dinyatakan di atas kursi.",
+          "note": "Final second redo No, it is not under table, it is on chair; earlier variants not installed.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 49,
+          "sha256": "d4fdf668cfb003a4fe76161976695d4bc60e08bcaaf62c2ab0eacb5f65c5416b",
+          "transcript": "I mean the blue book, not the red one.",
+          "answer": "Buku biru",
+          "note": "Final blue book, not the red one.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 55,
+          "sha256": "211c7b1da0a813c76d0a4bd59b18a853a193c3754e4b438614a47540b4d9ff22",
+          "transcript": "Can you show me please?",
+          "answer": "Agar teman menunjukkan bagian yang dimaksud.",
+          "note": "Can you show me please.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 60,
+          "sha256": "72b1d45f56dc25f947765210d05895fa5476577c6cd96c4be3d9e1b412953b43",
+          "transcript": "Is this correct?",
+          "answer": "Let me check first.",
+          "note": "Is this correct?",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 96,
+          "sha256": "c77d296f110eeac7e913d0b8ad017b618d0daad7d2e855863bf8a2a0f53e50b3",
+          "transcript": "I have four books. This book is for Lucy.",
+          "answer": "How many of the four books are for Lucy?",
+          "note": "Four books, this book for Lucy; total and destination distinguished.",
+          "semantic_key_supported": true
+        }
+      ]
+    }
+  },
+  "images": {
+    "source_image_references": 6,
+    "kept_numbers": [
+      32,
+      41,
+      51,
+      65,
+      78,
+      93
+    ],
+    "new_numbers": [],
+    "new_source_count": 0,
+    "retained_media_sha256": "c3561a607ac89fdf8c9d64250e6bca2693f00528ceac2ec50ac9a68ed0e53825",
+    "visual_review": "Original paired cards A bag red, pencils count3; B bag on chair, pencils blue; question marks indicate unknown to player. Six references checked for what each player knows, not what reader sees. Source/native pixels identical.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/1/3.%20Final%20Panduan%20Mata%20Pelajaran%20Bahasa%20Inggris_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Earlier stage17 official English guide lines551–577,918–941: optional Fase A oral introduction to English; local semester2 unit08 paired conversation. Short oral recognition and exchange of fictional task information as optional enrichment, not compulsory separate Fase A CP."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 question/response and speech function;30 clarification, question focus and implicit reference;40 information gaps, multi-condition agreements, speaker perspective, finite logic and correction",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 65 revised and 35 retained without version change. No new questions.",
+    "Six original image references kept and 20 synthetic English clips added; recognition and semantic verification, not human auditory assessment.",
+    "Fase A optional enrichment; MCQ does not demonstrate productive conversation.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

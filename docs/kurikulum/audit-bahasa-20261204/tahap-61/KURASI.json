@@ -1,0 +1,217 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "b7b02c8178c3b0040ad57acb8e22d5122681300434565b808eb0a5e27fdd71d1",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "Original repeated generic face-per-feeling blocks. Old #2/#5/#8/#12/#15/#22/#25 ask visible features but return generic meaning; #16 rindu conflated with sad; #27 ambiguous which of two expressions; #52/#55/#58 cause of expression not given; #68 searching vs finding mismatch; #72/#74/#78 unrelated premise and key introduces absent details; #79 arbitrary exact two interpretations; #82/#84 missing concrete cards; #92 planned meeting not proof of emotion. Old two images viewed, ten references: #2 simple smile/frown/round mouths same eyes; #52 first two faces identical despite different labels, third smile. Retain #2 and #52 with comparison questions based on visible shapes, detach eight other references. Rewritten for observable shape, agreed fictional role/character and context, not determining real-person feelings. Include body gesture, tempo, stage transitions, clues, acting intention, inclusion and constructive feedback.",
+  "selected_post_reading_corrections_draft_numbers": {
+    "2": "Read actual three mouth shapes and identical eye dots; no absent eyebrows.",
+    "7": "Distinguish performer and role.",
+    "23": "Ask actual last mouth shape.",
+    "25": "Removed clue stating first/last same.",
+    "29": "Eyes open in both (distinct smaller dots vs ring eyes), brows change, mouth remains; explicit gaze cue.",
+    "38": "Changed redundant role/self item to targeted timing rehearsal.",
+    "42": "P and S have closed eyes plus different mouths.",
+    "47": "Removed inadvertent non-Indonesian token before staging.",
+    "52": "Actual original two identical frown faces with distinct labels.",
+    "56": "Removed duplicate label/key clues; image needed.",
+    "60": "S two smiles right-left.",
+    "64": "P all open N-O-S.",
+    "69": "Replaced duplicate context item with two planned change focus tasks.",
+    "71": "R changes mouth only.",
+    "74": "Q both hands near, O→S.",
+    "78": "S pattern N N O S S.",
+    "80": "Reframed repeated same smile contexts to addition of preceding scene.",
+    "82": "Count 3 both smile after A round at 2.",
+    "90": "R open eyes, S→N, right on both.",
+    "95": "Only second card change.",
+    "98": "Two differing role endings rather than repeated smile interpretation.",
+    "100": "All constraints checked."
+  },
+  "images": {
+    "source_image_references": 10,
+    "kept_numbers": [
+      2,
+      52
+    ],
+    "new_numbers": [
+      4,
+      8,
+      12,
+      15,
+      19,
+      23,
+      25,
+      29,
+      34,
+      37,
+      42,
+      46,
+      56,
+      60,
+      64,
+      71,
+      74,
+      78,
+      82,
+      90,
+      95
+    ],
+    "new_source_count": 21,
+    "media_design_sha256": "dfa358913727cf1ede79768131ef22bb96787188f158f6d521ede2a036f2ecb1",
+    "media_source_sha256": "13f2e52e869db9b5aac579219f50dbbaa652fba84591160b26790b91ab742acc",
+    "media_native_sha256": "42e3d0c8ba1f49ae7201e76f3745b88d96ba1f035802c13b26a82e18ebd749da",
+    "visual_review": "Both source cards viewed. Retain #2 and #52 only matching actual simple facial shapes. All 21 original schematic drawings viewed and checked against stem, options and key, #29 reworked and separately re-viewed. Native pixel equality and hashes checked.",
+    "cards": {
+      "4": {
+        "file": "revisi-tari-ekspresi-004.png",
+        "answer": "Q",
+        "description": "P lengkung sedih, Q lengkung senyum.",
+        "authored_number": 4
+      },
+      "8": {
+        "file": "revisi-tari-ekspresi-008.png",
+        "answer": "R",
+        "description": "Bentuk mulut sama, R alis paling jauh di atas mata.",
+        "authored_number": 8
+      },
+      "12": {
+        "file": "revisi-tari-ekspresi-012.png",
+        "answer": "P",
+        "description": "P mata garis tertutup; Q mata terbuka.",
+        "authored_number": 12
+      },
+      "15": {
+        "file": "revisi-tari-ekspresi-015.png",
+        "answer": "S",
+        "description": "S mulut bulat. P senyum, Q frown, R datar.",
+        "authored_number": 15
+      },
+      "19": {
+        "file": "revisi-tari-ekspresi-019.png",
+        "answer": "P",
+        "description": "P mulut datar; Q senyum; mata sama.",
+        "authored_number": 19
+      },
+      "23": {
+        "file": "revisi-tari-ekspresi-023.png",
+        "answer": "melengkung membentuk senyum",
+        "description": "Awal mulut lengkung turun, akhir senyum.",
+        "authored_number": 23
+      },
+      "25": {
+        "file": "revisi-tari-ekspresi-025.png",
+        "answer": "Q",
+        "description": "P/R alis horizontal; Q alis miring.",
+        "authored_number": 25
+      },
+      "29": {
+        "file": "revisi-tari-ekspresi-029.png",
+        "answer": "bentuk mulut",
+        "description": "Awal terbuka horizontal brows, akhir mata terbuka lebih lebar alis miring; senyum sama, label arah depan/kanan.",
+        "authored_number": 29
+      },
+      "34": {
+        "file": "revisi-tari-ekspresi-034.png",
+        "answer": "Q",
+        "description": "P alis berubah, Q alis tetap horizontal; kedua N→S.",
+        "authored_number": 34
+      },
+      "37": {
+        "file": "revisi-tari-ekspresi-037.png",
+        "answer": "R",
+        "description": "R datar bulat senyum.",
+        "authored_number": 37
+      },
+      "42": {
+        "file": "revisi-tari-ekspresi-042.png",
+        "answer": "P dan S",
+        "description": "P dan S mata tertutup, mulut berbeda; Q/R terbuka.",
+        "authored_number": 42
+      },
+      "46": {
+        "file": "revisi-tari-ekspresi-046.png",
+        "answer": "3",
+        "description": "Pertama bulat pada 3.",
+        "authored_number": 46
+      },
+      "56": {
+        "file": "revisi-tari-ekspresi-056.png",
+        "answer": "bentuk mulut yang sama dapat dipakai untuk dua adegan yang berbeda",
+        "description": "Keduanya identik; label berbeda.",
+        "authored_number": 56
+      },
+      "60": {
+        "file": "revisi-tari-ekspresi-060.png",
+        "answer": "S",
+        "description": "S senyum tetap, kanan lalu kiri.",
+        "authored_number": 60
+      },
+      "64": {
+        "file": "revisi-tari-ekspresi-064.png",
+        "answer": "P",
+        "description": "P mata terbuka semua, N O S. Q menutup mata; R/S urutan lain.",
+        "authored_number": 64
+      },
+      "71": {
+        "file": "revisi-tari-ekspresi-071.png",
+        "answer": "R",
+        "description": "R hanya bentuk mulut menjadi senyum; P alis; Q mata; S masih datar.",
+        "authored_number": 71
+      },
+      "74": {
+        "file": "revisi-tari-ekspresi-074.png",
+        "answer": "Q",
+        "description": "Q bulat→senyum, tangan dekat terus. P tangan berubah, R awal senyum, S akhir bulat.",
+        "authored_number": 74
+      },
+      "78": {
+        "file": "revisi-tari-ekspresi-078.png",
+        "answer": "S",
+        "description": "S N N O S S; P satu netral, Q urutan terbalik, R dua bulat.",
+        "authored_number": 78
+      },
+      "82": {
+        "file": "revisi-tari-ekspresi-082.png",
+        "answer": "3",
+        "description": "Pada 2 A bulat B senyum; 3 keduanya senyum.",
+        "authored_number": 82
+      },
+      "90": {
+        "file": "revisi-tari-ekspresi-090.png",
+        "answer": "R",
+        "description": "R mata terbuka, S→N, arah kanan tetap; P mata, Q arah, S mulut salah.",
+        "authored_number": 90
+      },
+      "95": {
+        "file": "revisi-tari-ekspresi-095.png",
+        "answer": "ganti kartu 2 menjadi mulut datar",
+        "description": "N S O S; hanya kartu 2 perlu N.",
+        "authored_number": 95
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-tari.md",
+    "official_guide_2025": "https://repositori.kemendikdasmen.go.id/33632/1/21.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Tari_12_09_2025_Revisi%203.pdf",
+    "teacher_guide": "https://repositori.kemendikdasmen.go.id/35924/1/Seni_Tari_BG_KLS_I_Rev.pdf",
+    "guide_read": "Actual text 2025 lines639–664 (Fase A communication, artistic expression of ideas and feelings, ethics),1110–1150 (constructive feedback, respect), 2023 teacher lines4990–5030 (story prompting and mimik),2350,2412,2517 (express ideas/feelings). Local semester2 topic rather than nationally prescribed emotion-classification taxonomy.",
+    "limits": "All facial cards schematic fiction, no inference of real identity, personality, or mental state. Different expressive styles acceptable. Written questions cannot assess actual dance performance, no empirical olympiad calibration."
+  },
+  "difficulty_alignment": {
+    "status": "verified",
+    "ordering_sha256": "1a8651034131a7d30c1a5f0d83cf60061390acfa5ba720a3e3fb5bc870319711",
+    "draft_tiers": "30 recognition,30 intermediate,40 reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; remaining bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. Two original image references retained, 21 original diagrams added.",
+    "No previous original or unrelated image files removed."
+  ]
+}

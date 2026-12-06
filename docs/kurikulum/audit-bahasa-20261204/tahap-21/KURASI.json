@@ -1,0 +1,310 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "9d535d30e24cb2291a753d5b07f69084f1ef7ba8e35b84f69eab4932622908aa",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_review_extent": "All100 old prompts, choices, keys, explanations and twelve position cards examined. All text instructions lacked audio and old six/eight patterns repeat direct commands or single place words. Under the table was also true for a card with object in the box underneath; objects depicted floating above table were called on the table. New items specify under/outside versus in, above versus physically supported on, and use visual matching, direct commands, questions, negation, order, reference, correction, and concrete spatial conditions. 28 oral stimuli added, including four image/audio combinations.",
+  "audio": {
+    "manifest_sha256": "7e35d735abc4d2ec408ee03daf51017443a7ddbf0b27875b3825edd81e95809f",
+    "review_sha256": "ab9ec7bf39cdcec6d1d786daddd1ff4d0642af48cd1208a2a0b7da3e894835b0",
+    "mp3_files": 28,
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "recognizer_review": {
+      "status": "semantic_review_passed",
+      "audio_manifest_sha256": "7e35d735abc4d2ec408ee03daf51017443a7ddbf0b27875b3825edd81e95809f",
+      "transcript_sha256": "f2611eb9e64315e4ceba59c51e98c027d3609e60fe194433a2ce03ac4e88dfcf",
+      "clips": 28,
+      "reviewed_all_transcripts": true,
+      "human_listening_claim": false,
+      "refined_numbers": [
+        38,
+        69,
+        77,
+        81
+      ],
+      "refined_again": [],
+      "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+      "voice_license": {
+        "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+        "trainer_url": "https://brycebeattie.com/files/tts/",
+        "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+        "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Same LJSpeech medium model as stage17; no Lessac clips used."
+      },
+      "checks": [
+        {
+          "number": 1,
+          "sha256": "8e5b89ca14add9fbb330876c647d94f21269f73ba928de74663de24dab0ccb8b",
+          "transcript": "The ball is next to the table.",
+          "answer": "Picture C",
+          "note": "The ball is next to the table. Visual card C.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 4,
+          "sha256": "01371fde2151e61aacfd4201652f84e870e26fd8e853fb409c8204e562c7d8dd",
+          "transcript": "The ball is above the table.",
+          "answer": "A",
+          "note": "The ball is above the table. Visual card A; no contact implied.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 7,
+          "sha256": "c68fbd2c3a046f5a04e3ba1e4b3acfbc810581f69412ec6bf74e5c64b0e810f7",
+          "transcript": "The book is under the table. There is no box.",
+          "answer": "Picture C",
+          "note": "Book under table; no box. Visual card C.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 10,
+          "sha256": "0064008ecc74cc1c4aa576b50efc2303d937fa6eca8286c8e8307066c326336b",
+          "transcript": "The bag is in the box.",
+          "answer": "Picture A",
+          "note": "Bag in box. Visual card A.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 13,
+          "sha256": "fabf102ba657c229ef1b9bacd04ca915452ab347eda75c213f154a7ec2fdc569",
+          "transcript": "Stand up please.",
+          "answer": "berdiri",
+          "note": "Stand up: stand.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 16,
+          "sha256": "455dc2e8720d3d342ed921504a1e09846d06610a2da1d41e8e5dc681a4b1c827",
+          "transcript": "Please sit down.",
+          "answer": "duduk",
+          "note": "Sit down: sit.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 20,
+          "sha256": "f5f3e60be4806574bb0a056202748c9aa9b0bf72193a8dc1e93621626e046100",
+          "transcript": "point to the door.",
+          "answer": "pintu",
+          "note": "Point to door: door is target.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 24,
+          "sha256": "7d07ef3dd51bea832dda244e1b1597a230fcbc880b58f241b29f10d148bd2d3d",
+          "transcript": "clap your hands twice.",
+          "answer": "bertepuk tangan dua kali",
+          "note": "Clap hands twice: two claps.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 28,
+          "sha256": "eefbd913b2058048fa41645176155319fa3692f37a03e767a22c1ee10eba0a3a",
+          "transcript": "Take your pencil, please.",
+          "answer": "pensil",
+          "note": "Take pencil: pencil.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 32,
+          "sha256": "c07203a4eed4f03b330a6813ae6a25b8947575b4d42a93a32e44e573888b0530",
+          "transcript": "put the pen on the desk, not in the bag.",
+          "answer": "di atas meja",
+          "note": "Pen on desk not in bag: destination desk.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 36,
+          "sha256": "4cf8deb3ef080e5a8ca08a5b29f19e9c290511f12624f8d9bec88f6240802449",
+          "transcript": "Open your book, then look at the picture.",
+          "answer": "melihat gambar",
+          "note": "Open book, then look at picture: second action look.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 38,
+          "sha256": "23cdcb0a36b5df1d6b743c845c1acbf726f1b970a03808bc7ba20c4129aca172",
+          "transcript": "Look at me. Keep your book closed.",
+          "answer": "melihat pembicara dan tidak membuka buku dulu",
+          "note": "Look at me, keep book closed. Final recording removed ambiguous yet/kit.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 40,
+          "sha256": "2bef2f991fe902c35cae52c3b956472c283c9d6cb5d5cbd10ed677cc6209b393",
+          "transcript": "touch the window, not the door.",
+          "answer": "jendela",
+          "note": "Touch window, not door.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 44,
+          "sha256": "8832392eff5717a73d40e1c6fd262e5815e580c1ca7965b68c1b2c65445db056",
+          "transcript": "Raise your hand, then answer the question.",
+          "answer": "mengangkat tangan",
+          "note": "Raise hand first, then answer.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 48,
+          "sha256": "92e82705457220f7ab205312bc1ae28701312892efc43ab6281c1a67ceffe76b",
+          "transcript": "Put your hands down, please.",
+          "answer": "menurunkan tangan",
+          "note": "Put hands down: lower hands.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 50,
+          "sha256": "cecc2919145fc5288a0bf4bad086c636d36c292642da11ef7e70a82d561de833",
+          "transcript": "Please close the book and open the bag.",
+          "answer": "buku ditutup, tas dibuka",
+          "note": "Close book and open bag.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 56,
+          "sha256": "b72a98f62a06843365286aaa47acf73a6247021d14ee11065ae5563a9aa76155",
+          "transcript": "The green ball is behind the box. The red ball is in the box.",
+          "answer": "behind the box",
+          "note": "Green ball behind box; red ball in box.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 60,
+          "sha256": "1308260405d2704345b9ff8e60bebdb2bb03545a13905fb76593c3bb91848b6b",
+          "transcript": "Stand up and turn around, then sit down.",
+          "answer": "duduk",
+          "note": "Stand, turn around, then sit: final sits.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 61,
+          "sha256": "81f2a5279e37c6b0d5ab28484ffbebb8e272d1dd882feeac2f4aef30232778d8",
+          "transcript": "Put the book in your bag. Wait. Put the book on the desk instead. Leave the bag here.",
+          "answer": "buku di atas meja, tas tetap di sini",
+          "note": "Book in bag superseded by on desk instead; bag stays.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 65,
+          "sha256": "43d654be226cf36a6ffb88477ccf85f77d8f328c2944d076f82d5e9d62c4fda6",
+          "transcript": "Take the red pencil, put it in your bag, leave the blue pencil on the desk.",
+          "answer": "pensil merah ke tas, pensil biru di meja",
+          "note": "Red pencil into bag, blue left on desk.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 69,
+          "sha256": "b311e85c2d5c66e228bb34b83ad0d6a416c830b5cdf6c8cf3c107fd39f7c1421",
+          "transcript": "draw a star, write your name under the star, please. Then close your book.",
+          "answer": "under the star",
+          "note": "Draw star, write name under star, close book. Final name recognized clearly.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 73,
+          "sha256": "1bf456bf420b51b53a7a181331a5b5dd4fd4a31e41788d1a1d7c44df2003017b",
+          "transcript": "The ball is under the table. The pencil is on the table. Take the ball, not the pencil.",
+          "answer": "under the table",
+          "note": "Ball under table; pencil on table; take ball only.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 77,
+          "sha256": "dba3c4c7252f054526814ad4a2eaf7ffc2117dc4d8f094e5715d03a1e0363623",
+          "transcript": "Wait. Stand up only when you hear the word start. Start.",
+          "answer": "berdiri",
+          "note": "Stand only when word start heard; start clearly uttered at end after re-recording.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 81,
+          "sha256": "93546080caab801fdbb2ce9685963cd8ef0dde50d352e49ac8af84061036378b",
+          "transcript": "Take the blue book. Put it on the chair. Sorry. Put it on the desk instead. Then sit down.",
+          "answer": "buku biru di meja; anak duduk",
+          "note": "Blue book on chair superseded by desk; then sit. Final correction clear.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 85,
+          "sha256": "4a7e12ec92f3de2dd3fb0e2a4212d77759c02810e4cee1609a5775b28a04377e",
+          "transcript": "Put the red crayon in the box. Put the blue crayon next to the box. Leave the yellow crayon on the table.",
+          "answer": "blue crayon",
+          "note": "Red crayon in box, blue next to box, yellow stays on table.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 89,
+          "sha256": "54773980b784b6c3d8625396dc5f026c7d871011cbbd33aefd737017c71974dc",
+          "transcript": "clap twice. Stop, then clap once more.",
+          "answer": "tiga kali, berhenti setelah dua tepuk",
+          "note": "Clap twice, stop, then once more.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 93,
+          "sha256": "6080be39914f78995765c522e3053665d4c97fe0ed046b9ebdb5f1d9b9271773",
+          "transcript": "open the box. Take the ruler out. Keep the pencil in the box. Close the box.",
+          "answer": "the pencil",
+          "note": "Take ruler out; keep pencil in box; close box.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 97,
+          "sha256": "fc6a9e33211ebd7e51016f60e3471abae32979aab111456c142c539ceccf0695",
+          "transcript": "Sit down, open your book. After you read, close your book and stand up.",
+          "answer": "anak berdiri, buku tertutup",
+          "note": "Sit, open book, read, close book and stand; book closed and child standing.",
+          "semantic_key_supported": true
+        }
+      ]
+    }
+  },
+  "images": {
+    "source_image_references": 12,
+    "kept_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "visual_review": "All12 viewed and matched pixelwise to native. For each group of four (ball/book/bag), cards represent respectively A under/B in box/C next/D above; A in box/B next/C above/D under; A next/B above/C under/D in box; A above/B under/C in box/D next. Revisions distinguish floating above from touching on, and under without box versus in a box under table. No new images."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/1/3.%20Final%20Panduan%20Mata%20Pelajaran%20Bahasa%20Inggris_12_09_2025_Revisi%203.pdf",
+    "actually_read": "Stage17 lines551–577 and918–924 Fase A optional oral introduction; stage18 lines1137–1168 Fase B contextual place prepositions; stage21 lines1261–1277,1280–1285 and1313–1316 Fase C instructions and sequenced steps. Local semester2 topic1 simple classroom commands/positions, not demanding full later-phase written procedural texts.",
+    "limits": "Early optional enrichment, one to three short familiar instructions with contextual action, orientation or picture. No claim multiple-choice measures actual performance or speaking; difficulty editorial."
+  },
+  "selected_post_reading_corrections": {
+    "3": "Explicitly exclude box to make under location unique.",
+    "4": "Use above not on because picture object floats.",
+    "5": "Use image instead of giving translated answer.",
+    "6": "Use image rather than redundant positional clue.",
+    "7": "Require no box to distinguish two underneath states.",
+    "9": "Image essential, avoid answer cue.",
+    "36": "Specify then to establish order.",
+    "38": "Re-record clear keep book closed.",
+    "45": "Match frame of reference with box.",
+    "60": "Remove mixed-language typo.",
+    "64": "Specify same table without ambiguous it.",
+    "67": "Ask inference rather than state derived right position.",
+    "69": "Re-record name clear.",
+    "77": "Re-record start cue.",
+    "81": "Re-record explicit correction.",
+    "94": "Explicit referent of it.",
+    "95": "Clarify desk belongs to addressed child."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; 28 oral stimuli added;12 original picture references retained.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty retained. Whole bank remains pending."
+  ]
+}

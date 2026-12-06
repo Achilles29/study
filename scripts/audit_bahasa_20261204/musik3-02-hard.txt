@@ -1,0 +1,40 @@
+61|1 2 0 1 2 0|Two each of 1,2,0; start1 end0, zero positions3 and6 nonadjacent, all conditions met.
+62|5|Three repetitions each one zero plus two additional inter-motif zeros gives five.
+63|1 2 4 3|1 precedes3,2 immediately after1,4 not starting. Other choices violate stated conditions.
+64|3 . 0 2|First note pitch swapped to3 held two, rest third unchanged, last note2 one beat.
+65|4 awal bunyi dan 2 ketukan diam|Onsets at1,3,5,8, silence4,7, holds2,6; counts4 and2.
+66|1 5 3|Center5 is maximum; endpoints 1 then3 as ending must exceed starting.
+67|1 2 . . 0 3|Do1 at first, re starts2 and held through3,4, rest5 directly before mi6. Three onsets.
+68|0 1 0 2|Two nonadjacent rests positions1,3, each 1 and2 once, end2.
+69|sembilan|Five forward attacks then four returning 4,3,2,1 without repeating turn note.
+70|1 . 2 2 1 . 2 2|Do starts1 and5 with holds2 and6, re onsets3,4,7,8.
+71|9 ketukan, 4 awal bunyi, 3 ketukan diam|Two instances B each4 beats,2 attacks,1 rest plus inter-motif rest, totals9,4,3.
+72|3 tinggi nada dan 6 awal bunyi|First round two sounding numbers, second all four with replaced zeros; note set1,2,3, count6.
+73|1 . 2 3 . 0 5 .|Encoded sequence of duration2 do,1 re,2 mi,1 rest,2 sol, total8.
+74|6 ketukan dan mi|Each card2 beats; B first begins silent then note3 mi, A and C follow, total6.
+75|1 2 3 .|By swapping initial and final note lengths, do1, re1, mi2, keeping pitch order and time4.
+76|ketukan 5; dua ketukan|Note2 starts3 and is extended at4, note3 starts5 as seen on strip.
+77|1 3 5 3 1|Palindrome with endpoint1 and center5 forces remaining pair3 to satisfy three distinct pitches.
+78|1, 3, 4|A sounding1,2,4 and B2,3; exclusive beats are1,3,4.
+79|4 0 3 2|Reverse to3 0 2 1 then increment only notes, never change rest zero.
+80|6 ketukan bersuara dan 4 awal fa|A sustained 4 occupies3 beats from1 onset; B three separate4 occupy3 beats and3 onsets.
+81|1 0 3 2|Zero interior at position2, neighbors1 and3, final2, each token once.
+82|A satu do ditahan, B empat awal nada menurun|A1 onset then three holds, B4,3,2,1 distinct decreasing pitches, both four beats.
+83|lima ketukan diam|Four original zeros in four full motifs, one added on third replacing note2, total5.
+84|2 1 3 4|Starts2 ends4, inner1 then3; drops once from2 to1 and third3 higher than2.
+85|Raka mengganti 1 kedua dengan titik; Sari menukar 0 dan 3|Raka duplicated first onset rather than hold; Sari swapped note3 and rest; specified fixes restore exact four cells.
+86|5 awal bunyi, 3 diam, 9 ketukan|A2 onset and1 zero, B1 onset and1 zero; A B A gives5 attacks,3 zeros and9 cells.
+87|0 1 0 2 3|Zeros first and middle, remaining note order1,2,3 ascending, last3.
+88|1 . 3 0|The deleted note2 position becomes hold dot extending note1; subsequent note3/rest positions preserved.
+89|2 4 5 3|Increment notes2,4,3,1 to3,5,4,2, then reverse to2,4,5,3.
+90|1 . 2 0 2 3 . 0|Note1 and3 held two each, two separate note2s each one, two zero rests; eight beats.
+91|1 3 . 2|Reverse re-mi-do=2 3 1 to1 3 2, append one hold to middle3.
+92|0 3 1 0|Reverse 0 2 4 0 to0 4 2 0 then decrement nonzero to0 3 1 0.
+93|1 3 2 .|Four cells, three starts1,3,2, final sustained note2, meets all conditions.
+94|1 0 5 3|Lowest sounding note1 starts, highest5 immediately follows rest0, ending3 as required.
+95|4 ketukan bersuara bersama dan 3 awal bersama|Sound sets {1,2,3,5,6},{1,3,4,5,6} intersect1,3,5,6. Onset sets both1,3,5.
+96|5|A attacks1,3,5 and B attacks2,5 in six beats, intersection only5.
+97|durasi total dan jumlah awal bunyi sama, tetapi nada yang ditahan berbeda|Both four cells two starts one rest; first holds1, second holds3.
+98|3 . 0 1|First3 extended through beat2, zero immediately before final1 at4; no new3 onset.
+99|[0 2 3 . 5]|Initial rest then2, middle3 followed by one hold, last5; five cells and3 onsets.
+100|4 . 2 3 1 .|Highest4 and lowest1 are each followed by hold, middle2,3 ascending each1 beat, duration6.

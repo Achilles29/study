@@ -1,0 +1,55 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "21e79c4a25850b1ece7126e4282f15adb814850fcf6919afc8d74f0991d437ed",
+  "questions_read": 100,
+  "questions_reauthored": 33,
+  "questions_retained": 67,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "19639987fda8bcf8db16301fdf89efa08ef5911fb87be29e30d60c1d7545a72b",
+  "findings": "100 original and final prompts, options, keys and explanations read. 33 revised,67 retained. Basic qualitative forces, relative position, motion and speed, friction, magnetism, senses and uncertainty. #12/13/24/30/31/39/42/43/55/71/72/82/93 conceptual animation or recorded data; no risky handling, force against people, real collision or harm optimization. #11/23/41/53/59/75/88/91/95 symbolic magnet or recorded data, no manipulation of magnet systems. #33/34/51/56/61/73/79/81/83 classify/compare prewritten observations; no operational ranges, materials targeting, force experiments or optimization. #61 exact graph, asks missing archive record not actual test; #80 exact graph, distances9 both and P4 vsQ3 finally. #79 explicit model shape not damage capability. #98 fictional descriptions not high volume audio.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      61,
+      80
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      13,
+      72,
+      93
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "cfd370a251f56ad65fad559dbac391d88e013e5face5573e8796492d87159fa1",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "8a79e8a135960497930d69a46b744209f2aaa41dcbc93911cb1d78e1fc4be1dc",
+    "media_native_sha256": "89272f2373e2f14eb5cbf9843fdd87b9057e26a49515ab4bc3b4dd95c3ede000",
+    "media_design_sha256": "e0677addc60961806df4babdd4e8b3ad6431e6e33a76b6b9e323f078c1b03c01",
+    "visual_review": "Two original figures checked and three author-created concept diagrams visually inspected; exact pixel matching native files. No third-party illustrations or operational actuator drawings.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "Original RESEARCH.md local semester2 unit7, previously read IPAS CP and previous current NIDCD sensory sources at stage298",
+    "support_sources": [
+      "https://www.jpl.nasa.gov/edu/resources/lesson-plan/collisions-in-space/",
+      "https://primaryconnections.org.au/teaching-sequences/year-1/forces-fun/lesson-3-pushes-pulls-cause-motion",
+      "https://my.nsta.org/ngss/DisplayStandard.aspx?id=11&view=topic",
+      "https://spark.iop.org/interactions-between-magnets",
+      "https://www.nidcd.nih.gov/health/taste-disorders"
+    ],
+    "guide_read": "Prior sources establish qualitative pushes/pulls, balanced force, continued motion, friction with relative surfaces, magnetic attraction/repulsion and ordinary sensory functions. No actual collision activity or equipment procedure copied. Distances, speeds, and force arrows are separate concepts; no force magnitude inference without data. Official OSN syllabus unavailable in original research."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct force/motion/sense concepts,30 recorded comparisons and measurement,40 multiconstraint reasoning from symbolic timelines, relative reference, data and conceptual forces",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 120 shared rows across two packets; the IPAS04 packet already includes previous 50 shared hits from stage302, no overlap of IDs.",
+    "Editorial difficulty, no empirical Olympiad calibration."
+  ]
+}

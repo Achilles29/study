@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "685d1334c0996ddb72ba7fe635cacc5820dbf3b30bf26d83a86092e89ceb7056",
+  "questions_read": 100,
+  "questions_reauthored": 74,
+  "questions_retained": 26,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "16321a204864efce0a4d3c21cd9ec0ae87a12608e6437b209c1623cdc86b8960",
+  "findings": "All 100 prompts, choices, keys, explanations and both old PNGs read. Preserve safe ordinary file concepts, version distinction and consent. Replace deletion/overwrite, filtering operations and uncertain permissions with static classroom paper catalogs, labels, separate copy models and retained worksheets. #35 correct original mismatch title/type convention; #62 two printed label swaps, #63 2,3,4 at distinct copy times, #64 separate proposals and approvals, #67 two copies of each static exhibit card, #68/85 distinct representative types, #69 1 and3, #74 A/C, #80 B via complementary statements, #84 two assignments, #90 permission required before any action, #91/98 inclusive OR vs AND, #95 no converse, #100 P with Q/R. No actual system operations or unauthorized action.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      33,
+      74
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      15,
+      36,
+      62,
+      67,
+      84,
+      98
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "bb0c25284049fb255ebabd54ef833300e1d92e3ada67d3b1ed324c6fb87abf8b",
+    "detached_media_sha256": "7dca94ce49f7eaa3e90de1427df77ae74dc4de1cf9479f0c9aa22d55073c9cbf",
+    "media_source_sha256": "c1edd430492618adf2b142de842a228bc62f845cad423cb0cb9a9cee666188bb",
+    "media_native_sha256": "19d45b367093fc640b68f558acff97dbe05b1137710714605d60501dd0263d34",
+    "media_design_sha256": "37001dab3aae30e45942335a8ca5a8f5b90e9802f43c41dfbdf97643d99cb0d2",
+    "visual_review": "Both original PNGs and six new paper catalog diagrams individually viewed. Check labels, row order, choices and copy history; native/source pixels matched. Old files not removed.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/informatika-dan-literasi-digital.md",
+    "source": "https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study",
+    "guide_read": "Local Fase A semester1 unit3 and original RESEARCH.md read. Prior KS1 organization and responsible use general principles; prior file explorer note only conceptual names, copies, folders and versions, no menu, command, account instructions or actual operations."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 names, groups, saving and consent;30 versions, types, evidence and separate copies;40 multi-condition assignments, count changes, representative sets, logical implications and permission bounds",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,74 revised,26 retained. No new IDs.",
+    "Two original diagrams retained; six new diagrams. Original files preserved.",
+    "Approved learning materials and static paper models, no destructive tasks or actual unauthorized file actions.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

@@ -1,1117 +1,1195 @@
-# Bentuk tiga dimensi — kelas 4 SD
+# Bentuk tiga dimensi — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Di meja ada patung burung dari plastisin dan foto patung itu pada selembar kertas. Benda yang merupakan model burung berwujud tiga dimensi ialah ...
+## 1. Mudah — ID 35842
 
-A. gambar burung pada foto
-B. patung plastisin
-C. bayangan gelap pada foto
-D. nama burung yang ditulis
 
-**Kunci: B.** Patung memiliki bentuk yang menempati ruang dan dapat diamati dari berbagai sisi. Foto menampilkan gambar patung pada bidang, bukan model plastisin itu sendiri.
 
-## 2. Mudah
+![Ilustrasi soal](gambar/revisi-rupa3-3d-001-v1.png)
 
-Saat membahas bentuk tiga dimensi, ukuran ruang yang diperhatikan ialah ...
+ Ada patung burung kecil dan gambar datar yang memperlihatkan patung tersebut. Manakah yang merupakan karya tiga dimensi berwujud burung?
 
-A. lebar dan judul saja
-B. panjang dan warna saja
-C. panjang, lebar, dan tinggi
-D. tinggi dan nama pembuat
+- **A.** Foto patung
+- **B.** Patung burung
+- **C.** Bayangan pada foto
+- **D.** Tulisan nama burung
 
-**Kunci: C.** Bentuk tiga dimensi mempunyai ukuran ruang panjang, lebar, dan tinggi. Warna serta judul dapat dibahas dalam karya, tetapi bukan tiga ukuran ruang tersebut.
+**Kunci: B.** Patung benar-benar menempati ruang dan memiliki bentuk yang dapat diamati dari beberapa sisi. Foto menyajikan tampilan pada bidang datar.
 
-## 3. Mudah
+## 2. Mudah — ID 35844
 
-Untuk mengetahui bentuk ekor di belakang patung, pengamat perlu ...
+Tiga ukuran utama yang digunakan ketika membahas bentuk ruang adalah ...
 
-A. hanya melihat judul dari depan
-B. menutup semua sisi selain depan
-C. menebak dari warna alas
-D. melihat sisi belakang dengan cara yang diizinkan
+- **A.** panjang, warna, dan tekstur
+- **B.** tinggi, judul, dan warna
+- **C.** panjang, lebar, dan tinggi
+- **D.** lebar, garis, dan motif
 
-**Kunci: D.** Bentuk yang tersembunyi dari satu arah perlu diamati dari arah yang sesuai. Pengamatan mengikuti cara aman dan izin, bukan memutar atau memegang koleksi sembarangan.
+**Kunci: C.** Panjang, lebar dan tinggi menggambarkan tiga arah ruang. Warna serta tekstur adalah unsur rupa lain, bukan ukuran arah ruang.
 
-## 4. Mudah
+## 3. Mudah — ID 35846
 
-Plastisin yang disediakan guru dapat ditekan dan dibentuk. Sifat itu memudahkan kegiatan ...
+Pada foto depan patung burung, bentuk ekornya tidak terlihat. Informasi apa yang dapat membantu mengenali ekor tanpa menebak?
 
-A. mencetak tulisan tanpa alat apa pun
-B. membuat model dengan tangan
-C. melukis suara
-D. menghapus semua warna kertas
+- **A.** Judul foto depan saja
+- **B.** Warna alas patung
+- **C.** Foto bagian depan yang lebih dekat tetapi tetap menutupi ekor
+- **D.** Foto sisi belakang atau samping yang memperlihatkan ekor
 
-**Kunci: B.** Bahan yang mudah dibentuk dapat diolah menjadi model. Cara menekan, menggulung, atau menyambung disesuaikan sifat bahan dan arahan guru.
+**Kunci: D.** Pandangan lain dapat memperlihatkan bagian yang tersembunyi dari depan. Pengamatan dan dokumentasi mengikuti izin serta arahan guru.
 
-## 5. Mudah
+## 4. Mudah — ID 35848
 
-Plastisin digulung di antara kedua telapak hingga membulat. Bentuk dasar yang sedang dicoba menyerupai ...
+Guru menyediakan plastisin yang sesuai untuk kegiatan kelas. Sifatnya mudah dibentuk. Kegiatan seni rupa apa yang didukung sifat tersebut?
 
-A. bola
-B. sudut bingkai
-C. lembar persegi datar
-D. garis tipis pada foto
+- **A.** Menentukan tempo lagu
+- **B.** Membuat model bentuk ruang
+- **C.** Mencetak keterangan tulisan secara otomatis
+- **D.** Mengubah warna tanpa bahan tambahan
 
-**Kunci: A.** Gulungan yang dibulatkan ke berbagai arah dapat mendekati bola. Hasilnya merupakan bentuk bervolume, bukan gambar lingkaran datar saja.
+**Kunci: B.** Plastisin merupakan bahan lunak yang dapat diolah menjadi bentuk tiga dimensi dengan arahan guru.
 
-## 6. Mudah
+## 5. Mudah — ID 35850
 
-Sebatang plastisin digulung memanjang di atas alas. Bentuk itu dapat dipakai sebagai bagian ...
 
-A. badan ular pada model
-B. lubang tanpa bahan
-C. judul pada belakang karya
-D. bidang langit yang wajib rata
 
-**Kunci: A.** Bentuk memanjang dapat diolah menjadi badan ular. Kegunaannya bergantung rancangan dan tidak harus menjadi satu benda tertentu pada semua karya.
+![Ilustrasi soal](gambar/revisi-rupa3-3d-005-v1.png)
 
-## 7. Mudah
+ Sebuah model plastisin menyerupai benda yang bulat ke segala arah. Bentuk dasar model tersebut adalah ...
 
-Dalam perakitan, dua bagian model dihubungkan agar menjadi satu susunan. Kegiatan itu disebut ...
+- **A.** bola
+- **B.** tabung
+- **C.** kerucut
+- **D.** balok
 
-A. menyambung bagian
-B. menghapus seluruh rancangan
-C. membaca bayangan
-D. menghitung warna saja
+**Kunci: A.** Bola mempunyai bentuk membulat dalam ruang. Gambar lingkaran pada bidang tidak memiliki volume bola.
 
-**Kunci: A.** Penyambungan menghubungkan bagian yang sebelumnya terpisah. Kekuatan serta tampilan sambungan perlu diperiksa sesuai bahan yang dipakai.
+## 6. Mudah — ID 35852
 
-## 8. Mudah
+Satu bagian plastisin pada rancangan berbentuk panjang dan melengkung. Untuk model hewan rekaan, bentuk itu paling sesuai mewakili ...
 
-Kerucut kertas mempunyai satu ujung yang meruncing. Model bagian yang dapat memanfaatkan bentuk itu ialah ...
+- **A.** badan ular
+- **B.** permukaan sayap kupu-kupu yang lebar
+- **C.** kepala ikan yang bulat
+- **D.** kulit kerang yang pipih
 
-A. atap menara runcing
-B. dinding datar tanpa lipatan
-C. alas kubus persegi utuh
-D. bola mata bulat utuh
+**Kunci: A.** Bentuk memanjang dan melengkung menyerupai badan ular. Pemanfaatan bentuk dasar bergantung pada gagasan model.
 
-**Kunci: A.** Kerucut menyediakan bentuk menyempit ke ujung. Ini dapat digunakan sebagai atap runcing tanpa harus berarti setiap atap di dunia berbentuk kerucut.
+## 7. Mudah — ID 35854
 
-## 9. Mudah
+Dua bagian model yang semula terpisah kini dihubungkan menjadi satu susunan. Tahap artistik ini disebut ...
 
-Gulungan kertas dibuat dengan dua ujung berbentuk lingkaran sama besar dan sisi melengkung. Bentuk dasarnya menyerupai ...
+- **A.** menyambung atau merakit bagian
+- **B.** menggambar kontur datar saja
+- **C.** memilih palet tanpa membentuk
+- **D.** mencetak jejak pada kertas
 
-A. lembar segitiga datar
-B. limas segitiga
-C. bola
-D. tabung
+**Kunci: A.** Merakit berarti menghubungkan beberapa bagian dalam satu karya. Kelayakan bahan dan sambungan nyata diperiksa guru.
 
-**Kunci: D.** Tabung mempunyai bagian melengkung yang menghubungkan dua ujung lingkaran sama besar. Gulungan terbuka dapat menampilkan dinding tabung walaupun belum diberi penutup ujung.
+## 8. Mudah — ID 35856
 
-## 10. Mudah
 
-Kaki penyangga pada model hewan berfungsi terutama untuk ...
 
-A. mengganti seluruh warna
-B. membuat semua permukaan licin
-C. membantu menopang susunan tubuh
-D. menentukan nama pembuat
+![Ilustrasi soal](gambar/revisi-rupa3-3d-008-v1.png)
 
-**Kunci: C.** Penyangga membantu model berdiri sesuai rancangan. Kesesuaian bentuk kaki, bahan, sambungan, dan alas tetap perlu diperiksa.
+ Model kerucut memiliki alas bulat dan ujung runcing. Bagian miniatur mana dapat memanfaatkan bentuk tersebut?
 
-## 11. Mudah
+- **A.** Atap menara runcing
+- **B.** Dinding persegi panjang datar
+- **C.** Badan berbentuk bola
+- **D.** Alas kotak persegi
 
-Sebelum membuat model rumah, Bima menggambar rancangan bagian dinding dan atap. Rancangan itu membantu ...
+**Kunci: A.** Kerucut menyempit menuju satu puncak. Bentuk ini dapat dipilih untuk menggambarkan atap runcing, tanpa menyatakan seluruh menara memiliki atap demikian.
 
-A. menghilangkan kebutuhan bahan
-B. membuktikan model sudah jadi
-C. merencanakan bentuk serta hubungan bagian
-D. menentukan harga semua karya
+## 9. Mudah — ID 35858
 
-**Kunci: C.** Sketsa membantu memperkirakan susunan sebelum diwujudkan. Rancangan masih dapat dikembangkan atau diperbaiki saat diuji dengan bahan nyata.
+Dua ujung berbentuk lingkaran sama besar terhubung oleh satu permukaan melengkung. Bentuk dasar ruang tersebut adalah ...
 
-## 12. Mudah
+- **A.** bola
+- **B.** kerucut
+- **C.** balok
+- **D.** tabung
 
-Botol bekas yang akan dijadikan badan model dipilih karena bersih dan sesuai arahan guru. Kegiatan tersebut memanfaatkan ...
+**Kunci: D.** Tabung memiliki dua bidang ujung lingkaran yang sejajar dan permukaan samping melengkung. Model dapat ditampilkan dengan ujung terbuka atau tertutup.
 
-A. benda yang wajib selalu baru
-B. seluruh makanan yang masih dibutuhkan
-C. bahan yang dapat dipakai kembali
-D. semua benda temuan tanpa pilihan
+## 10. Mudah — ID 35860
 
-**Kunci: C.** Bahan bekas yang sesuai dapat diolah menjadi karya. Pemakaian kembali tetap melalui pemilihan kondisi dan kecocokan, bukan memakai semua temuan.
+Pada sketsa model hewan, bagian kaki digambar di bawah badan. Apa fungsi yang direncanakan untuk kaki?
 
-## 13. Mudah
+- **A.** Menentukan warna seluruh model
+- **B.** Mengubah setiap permukaan menjadi licin
+- **C.** Menopang dan menunjukkan posisi tubuh model
+- **D.** Menggantikan judul karya
 
-Seorang anak perlu memotong kardus yang terlalu tebal untuk guntingnya. Langkah yang tepat ialah ...
+**Kunci: C.** Kaki dapat menjadi bagian bentuk dan penopang pada model. Kelayakan fisik tidak dapat dipastikan dari sketsa saja dan perlu dinilai guru.
 
-A. minta bantuan guru dan pilih cara atau bahan pengganti yang sesuai
-B. menyuruh teman menarik saat ia memotong
-C. memaksa memotong sambil memegangnya di udara
-D. meminjam alat tajam tanpa petunjuk
+## 11. Mudah — ID 35862
 
-**Kunci: A.** Bantuan serta pemilihan alat atau bahan membantu siswa melanjutkan karya dengan cara yang sesuai. Bagian lain seperti merancang dan menyusun tetap dapat dikerjakan siswa.
+Bima menggambar dinding, atap, dan pintu sebelum membuat miniatur rumah. Mengapa sketsa awal berguna?
 
-## 14. Mudah
+- **A.** Membuktikan seluruh sambungan nyata sudah siap
+- **B.** Membuktikan model fisik sudah selesai
+- **C.** Membantu merencanakan bentuk serta hubungan antarbagian
+- **D.** Menentukan semua model wajib mempunyai warna sama
 
-Permukaan model landak dibuat berbintil dari plastisin. Yang sedang diolah terutama ialah ...
+**Kunci: C.** Sketsa menjadi acuan susunan dan bentuk sebelum praktik. Rancangan dapat diperbaiki ketika ditinjau bersama guru.
 
-A. lama lagu
-B. tekstur permukaan
-C. judul pameran
-D. arah baca kalimat
+## 12. Mudah — ID 35864
 
-**Kunci: B.** Tekstur berhubungan dengan sifat dan tampilan permukaan. Bintil dapat memberi ciri rupa model tanpa menjadi duri tajam sungguhan.
+Guru memilih kotak kardus bekas yang bersih sebagai bahan model. Pilihan ini merupakan contoh ...
 
-## 15. Mudah
+- **A.** penggunaan hanya bahan baru
+- **B.** menggunakan semua benda temuan tanpa pemilihan
+- **C.** pemanfaatan kembali bahan yang layak
+- **D.** mengganti benda menjadi foto datar
 
-Model kucing tidak harus sama besar dengan kucing nyata karena ...
+**Kunci: C.** Bahan bekas yang kondisinya sesuai dapat digunakan kembali untuk karya. Pemilihan tetap mempertimbangkan kelayakan bahan.
 
-A. benda nyata selalu sama kecil dengan model
-B. warna model menentukan semua ukuran nyata
-C. setiap model pasti benda hidup
-D. model dapat dibuat dalam ukuran berbeda sesuai gagasan dan bahan
+## 13. Mudah — ID 35866
 
-**Kunci: D.** Ukuran karya dapat disesuaikan tujuan. Model dapat mempertahankan ciri tertentu tanpa menyalin ukuran benda atau hewan sebenarnya.
+Seorang siswa belum dapat menyiapkan bagian kardus yang dibutuhkan. Guru menyediakan bentuk siap pakai. Apa langkah yang sesuai?
 
-## 16. Mudah
+- **A.** Gunakan bagian yang disiapkan guru sambil tetap memilih dan menyusun rancangan sendiri.
+- **B.** Pilih alat lain tanpa arahan walau belum dikenal.
+- **C.** Abaikan tugas seluruhnya meski bantuan tersedia.
+- **D.** Biarkan guru menentukan semua ide karya tanpa masukan siswa.
 
-Telinga kertas akan dipasang pada kepala boneka. Bagian kecil yang dilipat untuk tempat lem membantu ...
+**Kunci: A.** Bantuan pada penyiapan bahan membantu kegiatan berlangsung aman tanpa mengambil alih seluruh pilihan artistik siswa.
 
-A. menyediakan bidang sambungan
-B. mengganti nama bahan
-C. menghapus bagian kepala
-D. mengubah telinga menjadi bunyi
+## 14. Mudah — ID 35868
 
-**Kunci: A.** Lidah atau lipatan perekat memberi bagian yang dapat dihubungkan dengan bagian lain. Ukuran serta cara pemasangannya perlu sesuai kebutuhan model.
+Permukaan model landak dibuat dengan bintil-bintil dari bahan lunak. Unsur rupa yang terutama ditunjukkan ialah ...
 
-## 17. Mudah
+- **A.** tempo
+- **B.** tekstur
+- **C.** proporsi kertas datar
+- **D.** nilai terang saja
 
-Model hewan dibuat dengan tubuh berbentuk bebas dan warna khayalan. Hal yang tetap dapat dinilai ialah ...
+**Kunci: B.** Bintil membentuk karakter permukaan yang dapat terlihat. Tekstur pada model dapat menyampaikan kesan tanpa harus memakai bahan tajam.
 
-A. nama daerah yang pasti ditentukan bentuk
-B. jumlah uang pembuat dari warna
-C. hubungan bentuk dengan gagasan pembuat
-D. kesamaan warna wajib dengan semua hewan nyata
+## 15. Mudah — ID 35870
 
-**Kunci: C.** Karya dapat bersifat imajinatif. Pembahasan menghubungkan pilihan rupa dengan tujuan, tanpa mewajibkan setiap model realistis atau menebak hal yang tidak diberikan.
+Sebuah miniatur kucing lebih kecil daripada kucing yang diamati. Mengapa ukuran model boleh berbeda?
 
-## 18. Mudah
+- **A.** Semua bentuk hanya dapat dibuat pada ukuran aslinya.
+- **B.** Warna model selalu menentukan tinggi benda asli.
+- **C.** Miniatur merupakan hewan hidup yang sebenarnya.
+- **D.** Model dapat disesuaikan dengan gagasan, ruang pamer dan bahan.
 
-Pada badan model terdapat bukaan yang sengaja tidak ditutup. Bagian itu dapat menjadi ...
+**Kunci: D.** Miniatur mewakili bentuk atau gagasan dalam ukuran yang berbeda. Ketepatan ciri tidak selalu menuntut ukuran nyata.
 
-A. warna baru yang tidak terlihat
-B. bukti semua karya pasti belum selesai
-C. alat perekat otomatis
-D. ruang kosong sebagai bagian rancangan
+## 16. Mudah — ID 35872
 
-**Kunci: D.** Ruang kosong atau bukaan dapat disengaja untuk bentuk maupun fungsi tertentu. Perlu melihat rancangan sebelum menyatakannya sebagai kekurangan.
+Pada model jaring kertas, ada bagian kecil tambahan berlabel lidah perekat di dekat bidang utama. Apa fungsi bagian tambahan itu?
 
-## 19. Mudah
+- **A.** Menjadi daerah penghubung antarbidang
+- **B.** Menjadi satu dinding utama baru yang selalu dihitung
+- **C.** Mengubah bidang persegi menjadi bulat
+- **D.** Menjadi judul karya yang harus terlihat
 
-Sebuah kotak dijadikan badan robot dan gulungan kertas sebagai lengannya. Model itu menggabungkan ...
+**Kunci: A.** Lidah perekat memiliki fungsi menghubungkan bagian. Ia merupakan bagian pola, tetapi bukan otomatis sebuah bidang utama baru.
 
-A. beberapa bentuk dasar dalam satu karya
-B. semua bentuk yang pasti sama
-C. satu gambar datar tanpa susunan ruang
-D. dua rekaman suara
+## 17. Mudah — ID 35874
 
-**Kunci: A.** Kotak dan gulungan memberi bentuk berbeda yang dirakit menjadi robot. Penggabungan bentuk dasar merupakan salah satu cara membangun model.
+Siswa merancang hewan khayalan dengan bentuk bebas dan warna yang tidak ditemukan pada hewan nyata. Cara menilainya yang sesuai ialah ...
 
-## 20. Mudah
+- **A.** anggap semua karya hewan wajib sama dengan foto tertentu
+- **B.** tentukan asal daerah hanya dari bentuk tubuh
+- **C.** hubungkan pilihan bentuk dan warna dengan gagasan cerita pembuat
+- **D.** nilai hanya jumlah warna tanpa melihat susunan
 
-Sebuah model perlu ditunggu hingga sambungannya siap sebelum diangkat, sesuai petunjuk bahan. Alasannya ialah ...
+**Kunci: C.** Karya tiga dimensi dapat bersifat imajinatif. Penilaian tetap dapat membahas hubungan unsur rupa dengan maksud pembuat.
 
-A. agar nama pembuat hilang
-B. agar sambungan tidak berubah atau terlepas karena dipindah terlalu dini
-C. agar semua warna otomatis menjadi sama
-D. agar model wajib menjadi lebih tinggi
+## 18. Mudah — ID 35876
 
-**Kunci: B.** Keadaan sambungan memengaruhi kesiapan pemindahan. Tidak ada satu lama tunggu yang berlaku bagi semua perekat dan bahan.
 
-## 21. Mudah
 
-Alat tumpul berujung bulat dipakai guru untuk memberi alur pada plastisin. Alur itu merupakan ...
+![Ilustrasi soal](gambar/revisi-rupa3-3d-018-v1.png)
 
-A. lubang yang pasti menembus seluruh badan
-B. tambahan nama pembuat
-C. garis yang hanya ada pada foto
-D. rincian pada permukaan model
+ Model patung rekaan memiliki bukaan pada bagian tengah yang sengaja dibiarkan kosong. Apa peran bukaan itu?
 
-**Kunci: D.** Alur mengubah bagian permukaan dan dapat menjadi rincian bentuk. Kedalaman serta hasilnya bergantung cara mengolah, bukan selalu menembus bahan.
+- **A.** Bukti seluruh karya pasti belum selesai
+- **B.** Warna tambahan yang tidak terlihat
+- **C.** Bidang utama yang telah penuh bahan
+- **D.** Ruang kosong yang merupakan bagian rancangan
 
-## 22. Mudah
+**Kunci: D.** Ruang kosong dapat dipilih secara sengaja untuk bentuk atau kesan tertentu. Perlu memahami rancangan sebelum menyatakannya sebagai kekurangan.
 
-Untuk melihat model dengan lebih utuh, foto dari depan saja dapat dilengkapi ...
+## 19. Mudah — ID 35878
 
-A. foto dari samping dan belakang
-B. perkiraan warna dari nama pembuat
-C. judul yang sama diulang tanpa gambar
-D. jumlah kursi pameran
 
-**Kunci: A.** Arah berbeda membuka informasi yang mungkin tertutup dari depan. Foto tetap mempunyai keterbatasan dibanding pengamatan langsung seluruh karya.
 
-## 23. Mudah
+![Ilustrasi soal](gambar/revisi-rupa3-3d-019-v2.png)
 
-Kertas diremas menjadi gumpalan lalu dibentuk sebagai badan burung. Perubahan itu memberi kertas ...
+ Miniatur robot memakai balok sebagai badan dan tabung pada bagian lengan. Apa yang ditunjukkan model tersebut?
 
-A. nama bahan baru yang pasti logam
-B. bukti bahwa gambar datar tidak pernah dipakai
-C. permukaan yang selalu rata kembali
-D. bentuk bervolume yang dapat diolah
+- **A.** Beberapa bentuk dasar ruang dapat dipadukan dalam satu karya.
+- **B.** Seluruh bagian harus memiliki bentuk dasar sama.
+- **C.** Karya ruang hanya terdiri dari satu gambar lingkaran.
+- **D.** Tabung pada model merupakan bidang tanpa volume.
 
-**Kunci: D.** Remasan mengubah bentuk lembaran menjadi gumpalan ruang. Kertas tetap bahan kertas dan dapat dipadukan dengan cara lain dalam karya.
+**Kunci: A.** Balok dan tabung memiliki ciri ruang berbeda, tetapi dapat menjadi bagian satu model imajinatif.
 
-## 24. Mudah
+## 20. Mudah — ID 35880
 
-Bola plastisin tanpa alas datar mudah menggelinding pada meja. Cara yang dapat dicoba untuk membantu model tetap di tempat ialah ...
+Guru memberi keterangan bahwa sambungan model belum siap, sehingga model tidak boleh dipindahkan. Mengapa petunjuk itu perlu diikuti?
 
-A. menghapus gambar rancangan tanpa menyentuh bentuk
-B. menambah warna saja pada bagian atas
-C. mengganti judul menjadi Tidak Bergerak
-D. membuat penopang atau bagian alas yang sesuai
+- **A.** Semua warna akan otomatis berubah jika ditunggu.
+- **B.** Keadaan sambungan dapat memengaruhi keutuhan susunan.
+- **C.** Model wajib bertambah tinggi ketika diam.
+- **D.** Nama pembuat berubah saat dipindahkan.
 
-**Kunci: D.** Bidang kontak dan penopang berkaitan dengan tempat berdiri benda. Percobaan disesuaikan bahan; perubahan judul atau warna saja tidak mengatur kontaknya.
+**Kunci: B.** Kesiapan bahan dan sambungan perlu diperiksa sesuai petunjuk serta arahan guru sebelum karya dipindahkan.
 
-## 25. Mudah
+## 21. Mudah — ID 35882
 
-Nama pembuat dan judul ditempatkan pada kartu di dekat model. Kartu itu membantu pengunjung ...
+Model buah dari plastisin memiliki alur kecil pada kulitnya. Alur itu berfungsi sebagai ...
 
-A. menentukan seluruh kekuatan sambungan
-B. mengenali karya dan pembuatnya
-C. memastikan semua sisi model sudah terlihat
-D. mengetahui rasa permukaan tanpa pengamatan
+- **A.** jaring bidang seluruh model
+- **B.** lubang yang dipastikan menembus bahan
+- **C.** nama pembuat yang tidak terlihat
+- **D.** rincian bentuk pada permukaan model
 
-**Kunci: B.** Label memberikan identitas serta keterangan. Ia tidak menggantikan pemeriksaan bentuk dari berbagai sisi atau sifat bahan.
+**Kunci: D.** Alur dapat menjadi detail visual atau tekstur pada permukaan. Keberadaannya tidak selalu berarti bahan berlubang tembus.
 
-## 26. Mudah
+## 22. Mudah — ID 35884
 
-Sebuah model dibuat untuk digantung, bukan berdiri di meja. Bagian yang perlu direncanakan khusus ialah ...
+Dua foto model burung akan ditambahkan untuk melengkapi dokumentasi depan. Pilihan sudut pandang yang paling berguna adalah ...
 
-A. nama semua pengunjung
-B. warna dinding rumah pembuat
-C. titik dan cara menggantung yang sesuai
-D. jumlah pensil di kelas lain
+- **A.** samping dan belakang
+- **B.** dua foto depan dari tempat sama
+- **C.** judul dan nama bahan tanpa foto
+- **D.** dua foto alas tanpa badan
 
-**Kunci: C.** Cara menampilkan karya memengaruhi kebutuhan penyangga dan sambungan. Rencana gantung diperiksa bersama guru sesuai bentuk serta bahan.
+**Kunci: A.** Pandangan samping dan belakang memberikan informasi bentuk ruang yang mungkin tidak terlihat dari depan.
 
-## 27. Mudah
+## 23. Mudah — ID 35886
 
-Jika satu lengan model terlepas, bagian yang pertama perlu diamati ialah ...
+Selembar kertas datar dan satu gumpalan kertas ditunjukkan sebagai dua bentuk bahan yang sama. Apa perbedaan utamanya?
 
-A. huruf judul pada kartu
-B. warna alas yang jauh dari lengan
-C. nama pemilik meja
-D. sambungan lengan dengan badan
+- **A.** Gumpalan berubah menjadi logam.
+- **B.** Lembar tidak dapat dipakai untuk seni rupa.
+- **C.** Kedua bentuk tidak mempunyai ukuran sama sekali.
+- **D.** Lembar berupa bidang datar, gumpalan membentuk volume ruang.
 
-**Kunci: D.** Temuan menunjuk hubungan bagian yang lepas. Mengamati sambungan membantu mencari penyebab dan perbaikan yang terkait, tanpa langsung menyimpulkan semua bahan salah.
+**Kunci: D.** Kertas dapat diolah menjadi bentuk bervolume. Bahannya masih kertas walaupun susunan dan bentuk ruang berubah.
 
-## 28. Mudah
+## 24. Mudah — ID 35888
 
-Dua mata model diletakkan pada sisi depan kepala. Dalam rancangan ini, letaknya membantu menunjukkan ...
+Sebuah model plastisin berbentuk bola mudah bergeser ketika ditempatkan pada meja. Guru belum menyatakan tempat pajangnya layak. Apa keputusan yang tepat?
 
-A. harga perekat
-B. umur pasti semua bahan
-C. waktu pameran
-D. arah wajah tokoh
+- **A.** Ubah judul agar bola tidak bergerak menurut tulisan.
+- **B.** Tambahkan warna saja tanpa meninjau penempatan.
+- **C.** Pajang di tempat yang belum diperiksa karena bentuknya menarik.
+- **D.** Tunggu guru menentukan tempat pajang yang sesuai agar karya tidak rusak.
 
-**Kunci: D.** Rincian wajah dapat membantu pembacaan arah tokoh. Penempatan itu tidak menetapkan informasi yang tidak digambarkan seperti harga atau waktu.
+**Kunci: D.** Penempatan bentuk bulat memerlukan pertimbangan agar karya tetap terjaga. Kelayakan nyata ditentukan guru.
 
-## 29. Mudah
+## 25. Mudah — ID 35890
 
-Badan robot dari balok kardus memiliki sisi-sisi datar. Benda yang paling dekat dengan bentuk dasar itu ialah ...
+Kartu kecil di dekat patung memuat judul dan nama pembuat yang disetujui untuk pameran kelas. Apa kegunaannya?
 
-A. lingkaran yang digambar pada kertas
-B. bola bulat
-C. kerucut runcing
-D. kotak kemasan berbentuk balok
+- **A.** Mengukur kekuatan seluruh sambungan
+- **B.** Membantu mengenali karya dan pembuatnya
+- **C.** Menunjukkan semua sisi patung sekaligus
+- **D.** Menentukan tekstur tanpa mengamati karya
 
-**Kunci: D.** Balok memiliki bidang-bidang datar dengan bentuk kotak memanjang. Ia berbeda dari bola, kerucut, serta gambar lingkaran datar.
+**Kunci: B.** Label memberi informasi identitas, bukan menggantikan pengamatan dan pemeriksaan bentuk ruang.
 
-## 30. Mudah
+## 26. Mudah — ID 35892
 
-Sesudah mencoba model, pembuat menambah penyangga yang sebelumnya belum ada. Perubahan tersebut termasuk ...
+Dua model dirancang untuk tampilan berbeda: P diletakkan di meja, Q direncanakan sebagai hiasan gantung. Hal apa perlu diperhatikan sebelum keduanya dipajang?
 
-A. pengembangan rancangan berdasarkan hasil percobaan
-B. cara mengubah nama bahan tanpa mengubah bentuk
-C. bukti bahwa sketsa tidak pernah berguna
-D. penghapusan semua gagasan awal
+- **A.** Kesamaan jumlah huruf pada judul P dan Q
+- **B.** Keduanya harus mempunyai warna identik
+- **C.** Kesesuaian cara penempatan masing-masing menurut pemeriksaan guru
+- **D.** Jumlah penonton menentukan semua sambungan siap
 
-**Kunci: A.** Rancangan dapat berkembang ketika diuji. Penyangga baru merupakan tanggapan pada kebutuhan model, bukan alasan menolak seluruh proses perencanaan.
+**Kunci: C.** Cara penyajian berbeda dapat memerlukan penataan berbeda. Guru menentukan kelayakan dan penempatan yang sesuai; tidak ada petunjuk beban nyata pada soal.
 
-## 31. Sedang
+## 27. Mudah — ID 35894
 
-Patung burung mempunyai sayap kiri yang terlihat dari depan, sedangkan sayap kanan tertutup badan pada foto itu. Pernyataan yang paling tepat ialah ...
+Pada catatan evaluasi model, satu lengan tidak lagi menyatu dengan badan. Bagian mana perlu diperiksa terlebih dahulu oleh guru dan siswa?
 
-A. patung pasti hanya memiliki satu sayap
-B. foto depan belum cukup untuk memastikan seluruh bentuk kedua sayap
-C. kedua sayap pasti sama bentuk karena burung bernama sama
-D. sayap yang tidak terlihat pasti lebih kecil
+- **A.** Judul pada label karya
+- **B.** Warna bagian alas yang tidak bermasalah
+- **C.** Nama bahan pada karya teman
+- **D.** Hubungan atau sambungan antara lengan dan badan
 
-**Kunci: B.** Bagian tertutup tidak dapat dipastikan dari satu pandangan. Arah lain atau catatan proses diperlukan untuk memeriksa sayap kanan.
+**Kunci: D.** Catatan menunjuk satu hubungan yang perlu diperiksa. Belum cukup untuk menyimpulkan seluruh model tidak sesuai.
 
-## 32. Sedang
+## 28. Mudah — ID 35896
 
-Dua gumpalan plastisin digabung menjadi satu tanpa ada bahan ditambah, dibuang, atau tertinggal di alat. Yang berubah terutama ialah ...
+Dua mata ditempatkan pada sisi depan kepala model tokoh. Apa fungsi visual letak kedua mata?
 
-A. bahan pasti berubah menjadi kertas
-B. seluruh warna pasti hilang
-C. jumlah bahan menjadi dua kali semula karena disatukan
-D. bentuk serta pembagian gumpalan, bukan jumlah seluruh bahan yang digunakan
+- **A.** Menentukan harga bahan
+- **B.** Menentukan tanggal pembuatan
+- **C.** Menunjukkan seluruh sisi belakang tokoh
+- **D.** Menunjukkan sisi depan dan arah wajah
 
-**Kunci: D.** Penyatuan mengubah susunan dan bentuk bahan. Tanpa penambahan atau kehilangan, banyak bahan keseluruhan tetap, meskipun tampilannya berbeda.
+**Kunci: D.** Letak rincian wajah membantu pembaca mengenali orientasi tokoh pada model.
 
-## 33. Sedang
+## 29. Mudah — ID 35898
 
-Seorang siswa menggambar bayangan agar kotak pada kertas tampak bervolume. Mengapa gambar itu berbeda dari model kotak yang dapat dipegang?
+Dari beberapa bentuk, benda mana paling menyerupai balok yang mempunyai bidang-bidang datar berbentuk persegi panjang?
 
-A. gambar pasti tidak memakai unsur rupa
-B. model tidak dapat diamati dari samping
-C. setiap bayangan pada kertas menjadi kotak sungguhan
-D. gambar memberi kesan ruang pada bidang, sedangkan model mempunyai bentuk ruang yang dibangun
+- **A.** Bola
+- **B.** Kerucut
+- **C.** Piring bundar
+- **D.** Kotak kemasan berbentuk balok
 
-**Kunci: D.** Kesan kedalaman pada gambar tidak sama dengan membangun bentuk ruang. Kedua jenis karya dapat memanfaatkan unsur rupa dan mempunyai tujuan berbeda.
+**Kunci: D.** Balok memiliki pasangan bidang datar persegi panjang. Benda dengan permukaan membulat mempunyai ciri ruang berbeda.
 
-## 34. Sedang
+## 30. Mudah — ID 35900
 
-Dua model tampak sama dari depan. Model P mempunyai badan berongga, Q berisi padat, memakai bahan sejenis. Tanpa melihat ukuran rongga atau bagian dalam, apa yang belum dapat dipastikan hanya dari foto depan?
+Setelah melihat model rekaan dan tanggapan guru, siswa memperbaiki letak salah satu bagian agar cerita tokohnya lebih jelas. Perubahan itu merupakan ...
 
-A. apakah keduanya disebut model pada catatan
-B. berapa banyak bahan yang ada di dalam masing-masing
-C. apakah warna depan keduanya terlihat serupa
-D. apakah foto memperlihatkan bagian depan
+- **A.** pengembangan rancangan berdasarkan evaluasi
+- **B.** bukti sketsa tidak pernah membantu
+- **C.** penggantian nama tanpa perubahan rupa
+- **D.** penghapusan semua gagasan awal
 
-**Kunci: B.** Foto depan tidak menunjukkan seluruh isi. Keterangan berongga dan padat membantu membahas perbedaan, tetapi banyak bahan secara tepat memerlukan informasi lain.
+**Kunci: A.** Rancangan dapat berkembang melalui pengamatan, umpan balik dan revisi. Bagian yang sudah sesuai dapat dipertahankan.
 
-## 35. Sedang
+## 31. Sedang — ID 35902
 
-Pada uji model yang sama, alas sempit mudah miring, sedangkan alas yang diperlebar tetap berdiri ketika disentuh ringan dengan cara sama. Apa simpulan yang sesuai?
+Pada foto depan patung burung, sayap kiri terlihat utuh, tetapi sayap kanan tertutup badan. Apa simpulan yang sesuai dengan bukti foto itu?
 
-A. pelebaran alas membantu pada uji itu; hasil tetap perlu diperiksa pada rancangan akhir
-B. warna alas menjadi satu-satunya penyebab
-C. setiap alas lebar selalu berhasil tanpa memperhatikan bagian lain
-D. semua model tinggi pasti tidak dapat berdiri
+- **A.** Patung pasti hanya mempunyai satu sayap.
+- **B.** Foto depan belum cukup menunjukkan seluruh bentuk kedua sayap.
+- **C.** Sayap kanan pasti lebih kecil daripada kiri.
+- **D.** Kedua sayap pasti sama karena nama burung sama.
 
-**Kunci: A.** Kesimpulan mengikuti perubahan dan hasil yang diamati. Bukti satu percobaan tidak menetapkan aturan mutlak untuk semua tinggi, bahan, atau sambungan.
+**Kunci: B.** Bagian yang tertutup pada satu pandangan belum diketahui. Foto tambahan dapat memperlihatkan informasi yang tidak tersedia dari depan.
 
-## 36. Sedang
+## 32. Sedang — ID 35904
+
+Dua gumpalan plastisin dalam model disatukan menjadi satu, tanpa penambahan atau kehilangan bahan. Apa yang berubah dan apa yang tetap?
+
+- **A.** Banyak bahan menjadi dua kali lipat.
+- **B.** Bahan berubah jenis menjadi kertas.
+- **C.** Bahan pasti berkurang separuh karena gumpalan menjadi satu.
+- **D.** Jumlah gumpalan dan bentuknya berubah; jumlah seluruh bahan tetap.
+
+**Kunci: D.** Penyatuan mengubah susunan dan bentuk gumpalan. Karena tidak ada tambahan atau kehilangan, banyak bahan keseluruhan tetap.
+
+## 33. Sedang — ID 35906
+
+Gambar kotak diberi bayangan sehingga tampak memiliki kedalaman. Apa perbedaannya dengan miniatur kotak yang sebenarnya memiliki ruang?
+
+- **A.** Bayangan membuat gambar fisik berubah menjadi balok.
+- **B.** Miniatur tidak bisa dilihat dari sisi lain.
+- **C.** Gambar kotak tidak memiliki unsur rupa sama sekali.
+- **D.** Gambar memberi kesan kedalaman pada bidang; miniatur memiliki volume bentuk ruang.
+
+**Kunci: D.** Kesan ruang dapat diciptakan melalui garis dan bayangan pada gambar datar. Miniatur menempati ruang secara fisik.
+
+## 34. Sedang — ID 35908
+
+Dua model tampak serupa dari satu foto depan. Catatan menyebut P berongga dan Q padat dengan bahan sejenis. Informasi apa belum dapat dipastikan dari foto itu saja?
+
+- **A.** Bahwa kedua objek tampak dari depan
+- **B.** Jumlah bahan di dalam masing-masing model
+- **C.** Bahwa keduanya ditampilkan sebagai model
+- **D.** Bahwa rupa depan keduanya serupa
+
+**Kunci: B.** Foto depan tidak menampilkan ukuran rongga atau isi keseluruhan. Bentuk luar yang serupa belum memberikan jumlah bahan di dalam.
+
+## 35. Sedang — ID 35910
+
+Catatan guru menyatakan rancangan P belum layak dipajang, sedangkan Q memenuhi pemeriksaan pada kondisi kelas. Apa kesimpulan yang didukung?
+
+- **A.** Q memenuhi pemeriksaan yang dicatat; hasil itu tidak memastikan setiap rancangan lain selalu layak.
+- **B.** Setiap rancangan yang mirip Q selalu layak tanpa pemeriksaan.
+- **C.** Warna P membuktikan satu-satunya penyebab ketidaksesuaian.
+- **D.** Semua model ruang kecil pasti tidak layak dipajang.
+
+**Kunci: A.** Kelayakan dinilai pada keadaan tertentu. Keberhasilan satu rancangan tidak membuktikan semua karya dengan ciri serupa memberi hasil sama.
+
+## 36. Sedang — ID 35912
 
 Enam model hewan masing-masing dirancang berkaki empat. Tiga kaki belum dipasang dan tidak ada kaki cadangan yang sudah dibuat. Berapa kaki yang telah terpasang jika seluruh model bersama memerlukan 24 kaki?
 
-A. 24 kaki
-B. 27 kaki
-C. 21 kaki
-D. 18 kaki
+- **A.** 24 kaki
+- **B.** 27 kaki
+- **C.** 21 kaki
+- **D.** 18 kaki
 
 **Kunci: C.** Kebutuhan seluruhnya 24. Tiga belum dipasang, jadi yang sudah terpasang 24 − 3 = 21. Yang belum dipasang tidak dianggap sudah menempel hanya karena ada dalam rancangan.
 
-## 37. Sedang
+## 37. Sedang — ID 35914
 
-Kepala model cukup berat dan leher dari kertas tipis menekuk pada percobaan. Perbaikan yang paling terkait sebelum dipajang ialah ...
+Guru menunjukkan catatan model: kepala terlihat sesuai rancangan, tetapi hubungan kepala dengan badan belum siap untuk pemajangan. Apa tindakan yang berhubungan dengan catatan tersebut?
 
-A. mengganti nama hewan pada label saja
-B. menutup bagian leher dengan warna tanpa memeriksa tekukannya
-C. coba penyangga leher atau kepala yang lebih ringan, lalu periksa hasilnya
-D. menambah hiasan lebih berat di atas kepala tanpa uji
+- **A.** Ganti nama tokoh tanpa meninjau catatan.
+- **B.** Tambah dekorasi di atas kepala tanpa pemeriksaan.
+- **C.** Tunda pemajangan dan minta guru memeriksa hubungan kedua bagian, sambil mempertahankan bentuk yang sudah sesuai.
+- **D.** Hapus keterangan masalah karena bentuk kepala sudah sesuai.
 
-**Kunci: C.** Masalah terkait hubungan berat dan penyangga pada rancangan itu. Perubahan yang relevan diuji kembali, bukan dianggap pasti berhasil hanya dari usulan.
+**Kunci: C.** Catatan membedakan keberhasilan bentuk dari kesiapan hubungan bagian. Kelayakan fisik diperiksa guru terlebih dahulu.
 
-## 38. Sedang
+## 38. Sedang — ID 35916
 
-Dua telinga hendak dibuat simetris kiri–kanan. Sketsa depan menunjukkan telinga kiri lebih tinggi, walaupun ukurannya sama. Bagian yang perlu diubah untuk tujuan itu ialah ...
 
-A. nama bahan saja
-B. judul yang ditulis di belakang
-C. jumlah warna pada alas
-D. letak telinga terhadap garis tengah kepala
 
-**Kunci: D.** Ukuran sama belum menjamin simetri jika posisi tidak saling mencerminkan. Acuan garis tengah membantu memeriksa letak pasangannya.
+![Ilustrasi soal](gambar/revisi-rupa3-3d-038-v1.png)
 
-## 39. Sedang
+ Dua telinga pada sketsa kepala sama ukuran, tetapi telinga kiri gambar lebih tinggi daripada yang kanan. Agar letaknya saling mencerminkan, apa yang diperiksa?
 
-Ekor plastisin yang sangat panjang dan tipis melengkung turun sesudah dipasang. Siswa ingin mempertahankan arah ekor. Rencana yang layak diuji ialah ...
+- **A.** Jumlah warna latar
+- **B.** Bahan perekat saja
+- **C.** Ukuran judul gambar
+- **D.** Posisi telinga terhadap sumbu tegak kepala
 
-A. menghapus catatan percobaan agar masalah tidak terlihat
-B. memperpanjang dan menipiskannya lagi tanpa penopang
-C. menganggap perubahan arah tidak mungkin terjadi
-D. menyesuaikan ketebalan atau penopang ekor dengan bantuan guru
+**Kunci: D.** Simetri memerlukan kesesuaian bentuk dan letak terhadap sumbu. Ukuran sama belum cukup jika tinggi posisi berbeda.
 
-**Kunci: D.** Sifat bahan serta bentuk penyangga berkaitan dengan kemampuan mempertahankan arah. Uji berikut memeriksa perubahan yang terkait dengan masalah.
+## 39. Sedang — ID 35918
 
-## 40. Sedang
+Pada model digital, ekor semula direncanakan mengarah ke atas, tetapi versi hasil menampilkan ekor melengkung ke bawah. Jika tujuan arah ekor tetap seperti sketsa, apa bagian yang perlu diperiksa?
 
-Kepala model menghadap pengamat. Telinga di sebelah kanan pengamat adalah telinga kiri tokoh pada model. Mengapa penyebutan sisi perlu diperjelas?
+- **A.** Warna judul karya
+- **B.** Ukuran mata yang tidak bermasalah
+- **C.** Nama bahan meja
+- **D.** Kurva dan orientasi ekor terhadap badan
 
-A. warna telinga menentukan sisi tubuh
-B. semua benda selalu hanya mempunyai sisi kanan
-C. kanan-kiri pengamat dan tokoh berhadapan memakai acuan berbeda
-D. kata kiri selalu berarti sisi atas
+**Kunci: D.** Perbedaan tercatat pada bentuk serta arah ekor. Pemeriksaan difokuskan pada bagian itu, bukan pada unsur lain.
 
-**Kunci: C.** Dua arah hadap berlawanan memberi acuan sisi berbeda. Menyatakan apakah sisi milik tokoh atau pengamat mencegah salah menempatkan bagian.
+## 40. Sedang — ID 35920
 
-## 41. Sedang
+Model tokoh sedang menghadap pengamat. Telinga kiri tokoh terlihat di sisi kanan pengamat. Mengapa penyebutan sisi perlu memperjelas acuan?
 
-Sebuah model dan alasnya lebarnya 8 cm. Kotak pengangkut mempunyai ruang dalam selebar 7 cm dan tidak boleh ditekan atau dibongkar. Apa keputusan yang sesuai?
+- **A.** Warna telinga menentukan kiri atau kanan secara mutlak.
+- **B.** Semua tokoh hanya mempunyai satu sisi.
+- **C.** Kiri-kanan tokoh dan kiri-kanan pengamat memakai arah hadap berbeda.
+- **D.** Kata kiri selalu sama dengan atas.
 
-A. lebar tidak perlu dibandingkan karena keduanya tiga dimensi
-B. cukup menutup kotak lebih keras hingga model masuk
-C. model pasti muat karena selisihnya hanya 1 cm
-D. kotak itu belum sesuai; perlu ruang yang cukup tanpa memaksa model
+**Kunci: C.** Pengamat dan tokoh berhadapan, sehingga kiri tokoh tampak pada sisi kanan pengamat. Acuan harus disebut agar tidak menukar bagian.
 
-**Kunci: D.** Lebar model bersama alas melebihi ruang yang tersedia. Besarnya selisih tidak menghapus kebutuhan melindungi bentuk dari tekanan yang dilarang.
+## 41. Sedang — ID 35922
 
-## 42. Sedang
+Model rekaan beserta alas lebarnya 8 cm. Ruang pada kotak model hanya 7 cm. Model harus tetap pada orientasinya dan tidak boleh ditekan atau dibongkar. Apa keputusan yang sesuai?
 
-Gulungan kertas tegak dipakai sebagai leher, tetapi lehernya menutup mata model dari depan. Mata harus tetap terlihat. Bagian rancangan yang perlu diuji ulang ialah ...
+- **A.** Kotak pasti muat karena keduanya berbentuk ruang.
+- **B.** Lebar tidak perlu dibandingkan jika tinggi cukup.
+- **C.** Kotak lebih lebar daripada model.
+- **D.** Kotak belum sesuai karena lebarnya kurang satu sentimeter.
 
-A. warna papan pameran di belakang kelas
-B. nama judul tanpa mengubah susunan
-C. letak dan ukuran leher terhadap kepala serta pandangan depan
-D. jumlah pengunjung yang akan melihat
+**Kunci: D.** Delapan lebih besar dari tujuh. Salah satu dimensi yang kurang sudah membuat kotak tidak memenuhi syarat dalam model ukuran ini.
 
-**Kunci: C.** Keterlihatan mata bergantung hubungan bagian dalam susunan dan arah pandang. Penyesuaian perlu mempertahankan fungsi penyangga sekaligus tampilan wajah.
+## 42. Sedang — ID 35924
 
-## 43. Sedang
+Pada rancangan digital tokoh, bentuk leher di depan menutup kedua mata. Tujuan tampak depan meminta mata terlihat utuh. Aspek apa perlu ditinjau?
 
-Dua persegi panjang kertas sama ukuran akan digulung menjadi tabung. Satu digulung sehingga sisi panjang menjadi tinggi; satu lagi sisi pendek menjadi tinggi. Tanpa tumpang perekat, yang dapat berbeda ialah ...
+- **A.** Warna meja pameran di luar rancangan
+- **B.** Jumlah penonton
+- **C.** Letak serta ukuran leher terhadap kepala dari tampak depan
+- **D.** Ejaan judul karya
 
-A. bahan kertas berubah menjadi logam
-B. tinggi tabung dan panjang keliling ujungnya
-C. kedua tabung pasti sama tinggi
-D. jumlah sisi berwarna pasti sama dengan jumlah gulungan
+**Kunci: C.** Hubungan posisi bentuk dalam ruang dapat memengaruhi keterlihatan dari satu arah. Rancangan perlu diperiksa berdasarkan sasaran wajah.
 
-**Kunci: B.** Pemilihan arah gulung menukar ukuran yang berperan sebagai tinggi dan yang mengelilingi tabung. Ukuran lembar sama belum membuat bentuk ruangnya identik.
+## 43. Sedang — ID 35926
 
-## 44. Sedang
+Dua lembar persegi panjang memiliki panjang berbeda dari lebarnya. Pada model tabung P, sisi panjang menjadi tinggi, sedangkan pada Q sisi pendek menjadi tinggi. Tanpa daerah tumpang tindih, ciri ukuran apa yang berbeda?
 
-Lidah perekat berada di luar dinding model dan menutupi gambar pintu. Rancangan pengganti boleh mengubah letak lidah tanpa mengubah pintu. Tujuan revisi yang sesuai ialah ...
+- **A.** Jumlah warna yang dipakai pada lembar
+- **B.** Tinggi tabung dan panjang keliling ujungnya
+- **C.** Bahan berubah jenis menjadi logam
+- **D.** Jumlah tabung dalam tiap model
 
-A. mencari letak sambungan yang tetap melekat tanpa menutupi pintu
-B. mengganti warna pintu saja walaupun tetap tertutup
-C. menghilangkan seluruh sambungan tanpa penopang pengganti
-D. menghapus pintu agar semua lidah dapat dibiarkan di depan
+**Kunci: B.** Satu arah lembar menjadi tinggi dan arah lain menjadi keliling. Menukar kedua arah menukar hubungan ukuran tabung.
 
-**Kunci: A.** Sambungan mempunyai fungsi konstruksi dan dapat memengaruhi tampilan. Revisi mempertimbangkan keduanya, bukan membuang fungsi atau mengabaikan bagian yang ingin terlihat.
+## 44. Sedang — ID 35928
 
-## 45. Sedang
+Pada diagram miniatur rumah, daerah tambahan sambungan berada di depan dan menutup gambar pintu. Pintu harus tetap terlihat, sedangkan sambungan tetap ada dalam rancangan. Apa sasaran revisi?
 
-Model jerapah mempertahankan leher panjang dan kaki, tetapi warna kulitnya dibuat biru untuk cerita khayalan. Penilaian yang tepat ialah ...
+- **A.** Atur letak bagian sambungan agar tidak menutupi gambar pintu.
+- **B.** Ganti warna pintu walaupun tetap tertutup.
+- **C.** Hapus seluruh pintu agar daerah sambungan luas.
+- **D.** Abaikan penutupan karena sambungan ada.
 
-A. pilihan warna dapat dikaitkan dengan cerita, sedangkan ciri bentuk masih dapat dibahas
-B. warna biru membuktikan model tidak memiliki leher
-C. semua karya model wajib berwarna sama dengan foto hewan
-D. cerita khayalan menghapus kebutuhan mengamati bentuk apa pun
+**Kunci: A.** Sambungan dan keterlihatan pintu merupakan dua kebutuhan berbeda. Rancangan yang baik perlu menjaga keduanya; pelaksanaan nyata mengikuti arahan guru.
 
-**Kunci: A.** Warna imajinatif dapat disengaja. Pembahasan tetap dapat menelusuri hubungan bentuk, gagasan, dan pilihan warna tanpa memaksakan realisme pada semua karya.
+## 45. Sedang — ID 35930
 
-## 46. Sedang
+Model jerapah memiliki leher panjang dan kaki, tetapi warnanya dibuat biru untuk cerita khayalan. Penilaian mana sesuai?
 
-Pada model P, kepala besar berada di atas kaki tipis. Pada Q, kepala diperkecil dan kaki diperkuat sekaligus; Q lebih stabil dalam uji. Apa yang belum dapat dipisahkan dari percobaan itu?
+- **A.** Pilihan warna dapat dikaitkan dengan cerita, dan ciri bentuk jerapah tetap dapat diamati.
+- **B.** Warna biru membuktikan model tidak memiliki leher.
+- **C.** Semua miniatur hewan wajib memakai warna foto asli.
+- **D.** Cerita khayalan berarti tidak boleh membahas bentuk.
 
-A. bahwa Q lebih stabil pada uji
-B. pengaruh mengecilkan kepala dan memperkuat kaki secara sendiri-sendiri
-C. bahwa dua bagian rancangan berubah
-D. bahwa P dan Q dicoba
+**Kunci: A.** Warna imajinatif dapat mendukung cerita. Bentuk yang mengacu pada hewan tetap dapat ditelaah tanpa memaksakan satu cara berkarya.
 
-**Kunci: B.** Dua perubahan dilakukan bersamaan. Hasil mendukung rancangan Q pada uji, tetapi belum menunjukkan sumbangan masing-masing perubahan secara terpisah.
+## 46. Sedang — ID 35932
 
-## 47. Sedang
+Pada rancangan digital P, warna kepala serupa dengan latar dan letaknya jauh dari pusat. Versi Q mengubah warna kepala dan letaknya sekaligus; pengamat lebih cepat menemukan wajah. Apa yang belum dapat dipisahkan dari bukti itu?
 
-Dua kelompok membuat model dalam beberapa bagian. Cara menjaga agar bagian dapat dirakit ialah ...
+- **A.** Bahwa Q lebih cepat ditemukan pada pengamatan
+- **B.** Pengaruh perubahan warna dan letak secara sendiri-sendiri
+- **C.** Bahwa dua unsur rancangan berubah
+- **D.** Bahwa kedua versi dibandingkan
 
-A. membuat setiap bagian tanpa ukuran acuan lalu memaksa sambungan
-B. memilih warna sama tetapi mengabaikan ukuran penghubung
-C. menyepakati ukuran sambungan dan memeriksanya sebelum semua bagian diselesaikan
-D. menempel label kelompok sebelum mencoba kecocokan
+**Kunci: B.** Dua unsur berubah sekaligus. Hasil mendukung Q pada pengamatan, tetapi belum menunjukkan pengaruh terpisah dari warna atau posisi.
 
-**Kunci: C.** Kesamaan warna atau identitas kelompok tidak menjamin bagian muat. Acuan sambungan membantu menghubungkan hasil kerja yang dibuat terpisah.
+## 47. Sedang — ID 35934
 
-## 48. Sedang
+Dua kelompok merancang bagian berbeda dari satu model digital. Bagaimana memastikan bentuk yang dibuat dapat bertemu sesuai rancangan?
 
-Permukaan model diberi garis alur lalu dicat tipis tanpa menutup alurnya. Yang tetap dapat diamati ialah ...
+- **A.** Pilih warna sama tanpa meninjau ukuran.
+- **B.** Ganti semua judul agar model terlihat serupa.
+- **C.** Sepakati ukuran serta titik pertemuan pada sketsa, kemudian periksa kecocokan model.
+- **D.** Anggap setiap ukuran pasti cocok karena dibuat dalam kelas sama.
 
-A. seluruh sisi yang tersembunyi otomatis terlihat
-B. rincian alur beserta warna yang baru
-C. bahan pasti berubah menjadi alat cetak
-D. alur pasti hilang karena semua cat menghapus bentuk
+**Kunci: C.** Acuan ukuran dan letak titik pertemuan membantu menyusun bagian yang dirancang terpisah. Pemeriksaan nyata dilakukan bersama guru.
 
-**Kunci: B.** Soal menyatakan lapisan warna tidak menutup alur. Warna dapat berubah sambil rincian permukaan tetap terbaca pada bagian yang diamati.
+## 48. Sedang — ID 35936
 
-## 49. Sedang
+Pada contoh model, lapisan warna baru tidak menutup garis alur yang sudah terbentuk pada permukaan. Ciri apa masih terlihat?
 
-Relief ditempel pada papan dinding, sedangkan patung kecil diletakkan bebas di tengah meja. Perbedaan cara penampilan yang dapat dicatat ialah ...
+- **A.** Semua sisi belakang yang tidak difoto
+- **B.** Rincian alur dan warna permukaan yang baru
+- **C.** Bahan berubah menjadi alat cetak
+- **D.** Alur hilang seluruhnya karena ada warna
 
-A. patung bebas pasti tidak memerlukan alas
-B. relief tidak pernah mempunyai bagian menonjol
-C. keduanya pasti hanya dapat dilihat dari satu arah yang sama
-D. satu terkait bidang penopang dinding, satu dapat dikelilingi pengamat sesuai penataannya
+**Kunci: B.** Lapisan warna dapat mengubah tampilan tanpa menghapus relief atau alur. Data menyatakan alur tetap terlihat.
 
-**Kunci: D.** Keterkaitan dengan papan dan penempatan bebas memengaruhi akses pengamatan. Pernyataan tidak menyatakan setiap relief tanpa volume atau setiap patung dapat berdiri tanpa penopang.
+## 49. Sedang — ID 35938
 
-## 50. Sedang
+Satu relief berupa bentuk yang menonjol dari bidang papan. Patung lain dalam pameran ditempatkan bebas sehingga dapat dilihat dari beberapa sisi sesuai penataan guru. Perbedaan utama yang dapat dicatat ialah ...
 
-Model tangga dibuat dari tiga kotak identik: dua di bawah berdampingan dan satu di atas kotak kiri. Jika tidak ada kotak tersembunyi tambahan, berapa kotak pembentuknya?
+- **A.** relief selalu berbentuk gambar tanpa volume
+- **B.** patung bebas pasti tidak membutuhkan alas apa pun
+- **C.** keduanya selalu hanya dapat dilihat dari depan
+- **D.** relief berkaitan dengan bidang dasar, sedangkan patung dapat diamati dari beberapa arah
 
-A. 2 kotak
-B. 6 kotak
-C. 3 kotak
-D. 4 kotak
+**Kunci: D.** Relief menonjol dari suatu bidang. Patung berwujud ruang dapat mempunyai tampilan dari beberapa arah, bergantung penempatannya.
 
-**Kunci: C.** Dua bagian bawah dan satu atas merupakan tiga kotak. Bagian bertumpuk tidak dihitung lagi sebagai kotak baru hanya karena tampak dari lebih dari satu sisi.
+## 50. Sedang — ID 35940
 
-## 51. Sedang
 
-Pola kotak memiliki enam bidang persegi dan beberapa lidah kecil untuk lem. Mengapa lidah tidak dihitung sebagai bidang utama ketujuh?
 
-A. lem selalu mengubah persegi menjadi lingkaran
-B. enam bidang berarti model tidak boleh mempunyai sambungan
-C. setiap bentuk kecil pasti tidak memiliki luas
-D. lidah berfungsi menyambung, bukan menjadi satu bidang utama baru pada kotak yang dirancang
+![Ilustrasi soal](gambar/revisi-rupa3-3d-050-v2.png)
 
-**Kunci: D.** Pola membedakan bidang yang membentuk dinding kotak dan bagian tambahan untuk penyambungan. Keduanya tetap bahan, tetapi berperan berbeda dalam konstruksi.
+ Dua kubus berada di bawah berdampingan, satu lagi di atas kubus kiri. Tidak ada kubus tersembunyi lainnya. Berapa kubus membentuk model tangga?
 
-## 52. Sedang
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 6
 
-Pada pola yang diberikan guru, garis utuh berarti potong dan garis putus-putus berarti lipat. Jika siswa memotong semua garis putus-putus, akibat yang mungkin terjadi ialah ...
+**Kunci: C.** Dua kubus pada alas ditambah satu kubus di atas menghasilkan tiga bagian. Banyak sisi yang tampak bukan jumlah kubus.
 
-A. nama alat berubah menjadi nama bahan
-B. bagian yang harus tetap terhubung dapat terpisah
-C. seluruh bidang otomatis menyatu lagi
-D. semua lipatan pasti menjadi lebih kuat
+## 51. Sedang — ID 35942
 
-**Kunci: B.** Arti garis mengikuti legenda pola ini. Memotong pada penghubung yang seharusnya dilipat dapat memisahkan bagian, sehingga pola perlu diperiksa sebelum pengerjaan.
+Satu jaring kubus memiliki enam persegi utama dan beberapa daerah kecil berlabel lidah perekat. Mengapa lidah tidak menjadi bidang utama ketujuh?
 
-## 53. Sedang
+- **A.** Semua bagian kecil pasti tidak memiliki luas.
+- **B.** Kubus dengan enam bidang tidak dapat mempunyai sambungan.
+- **C.** Lem mengubah bentuk persegi menjadi lingkaran.
+- **D.** Lidah membantu sambungan, bukan menjadi dinding utama tambahan pada model kubus.
 
-Sebuah model kertas akan berdiri memakai kaki lipat. Saat masih datar, seluruh bentuk berada pada satu lembar. Sesudah lipatan kaki dibuka, bagian badan terangkat. Informasi yang perlu dibedakan ialah ...
+**Kunci: D.** Jaring membedakan bidang utama pembentuk kubus dari daerah tambahan untuk sambungan.
 
-A. setiap garis datar pasti tidak dapat dilipat
-B. warna selalu sama dengan kekuatan
-C. jumlah nama pembuat sama dengan jumlah kaki
-D. keadaan lembar sebelum dilipat dan susunan ruang sesudah dirakit
+## 52. Sedang — ID 35944
 
-**Kunci: D.** Kertas dapat diolah dari lembar menjadi bentuk ruang melalui lipatan dan susunan. Tahap berbeda dapat mempunyai tampilan berbeda walau bahannya sama.
+Pada diagram jaring kertas, garis utuh berarti batas luar, garis putus-putus berarti bagian yang tetap terhubung sebagai lipatan. Jika semua garis putus-putus justru dihapus dari model digital, apa yang dapat terjadi?
 
-## 54. Sedang
+- **A.** Semua bidang otomatis menyatu menjadi kubus.
+- **B.** Bidang yang seharusnya tetap terhubung bisa menjadi terpisah.
+- **C.** Garis batas luar berubah menjadi lingkaran.
+- **D.** Setiap lipatan menjadi lebih jelas tanpa penghubung.
+
+**Kunci: B.** Legenda harus dipahami agar hubungan antarbidang pada jaring tetap sesuai. Menghapus garis penghubung dapat memisahkan bagian yang seharusnya berlipat.
+
+## 53. Sedang — ID 35946
+
+Pada diagram awal, seluruh pola berada dalam satu bidang datar. Pada hasil lipatan, badan model terangkat dari alas. Apa perbedaan yang dicatat?
+
+- **A.** Bahwa warna selalu menentukan volume
+- **B.** Bahwa setiap karya ruang harus memiliki jumlah warna sama
+- **C.** Bahwa lembar awal tidak bisa menjadi bahan karya ruang
+- **D.** Keadaan lembar datar sebelum lipatan dan susunan ruang sesudah dirakit
+
+**Kunci: D.** Lipatan dan susunan bagian dapat mengubah bentuk datar menjadi wujud ruang. Bahan awalnya tetap dapat sama.
+
+## 54. Sedang — ID 35948
 
 Badan model memakai dua bagian plastisin yang sama besar. Kepala memakai satu bagian berukuran sama dengan salah satunya. Bahan badan berapa kali banyak bahan kepala?
 
-A. empat kali
-B. tiga kali
-C. dua kali
-D. setengah kali
+- **A.** empat kali
+- **B.** tiga kali
+- **C.** dua kali
+- **D.** setengah kali
 
 **Kunci: C.** Badan memakai dua bagian satuan dan kepala satu, sehingga bahan badan dua kali bahan kepala. Perbandingan dilakukan pada bagian bahan yang dinyatakan, bukan ukuran yang ditebak dari foto.
 
-## 55. Sedang
+## 55. Sedang — ID 35950
 
-Penyangga sementara menjaga sayap selama sambungan mengering. Sayap turun ketika penyangga dilepas terlalu awal. Langkah yang sesuai sebelum mencoba lagi ialah ...
+Guru memberi catatan bahwa satu sayap model belum dinyatakan siap tanpa bantuan. Sebelum memajang, apa yang perlu dilakukan?
 
-A. menambah sayap lebih berat tanpa uji
-B. melepas semua penyangga lain secepat mungkin
-C. periksa kesiapan sambungan dan kebutuhan penopang sesuai petunjuk bahan
-D. mengganti judul agar kata turun tidak disebut
+- **A.** Anggap sayap pasti siap karena warnanya sudah rapi.
+- **B.** Pajang segera tanpa meninjau catatan.
+- **C.** Tunggu pemeriksaan guru terhadap kesiapan karya dan ikuti petunjuk bahan.
+- **D.** Ganti judul supaya masalah tidak disebut.
 
-**Kunci: C.** Percobaan menunjukkan kondisi belum siap menahan sayap tanpa penyangga. Pemeriksaan waktu, bahan, serta penopang lebih terkait daripada perubahan keterangan saja.
+**Kunci: C.** Tampilan satu bagian tidak membuktikan kesiapan fisik. Karya ditangani dan dipajang sesuai arahan guru.
 
-## 56. Sedang
+## 56. Sedang — ID 35952
 
-Foto samping model memperlihatkan moncong panjang yang tidak tampak jelas dari depan. Apa yang ditambahkan pandangan samping itu?
+Foto depan model hewan memperlihatkan wajah, sedangkan foto samping juga memperlihatkan moncong yang memanjang ke depan. Apa informasi tambahan yang diberikan foto samping?
 
-A. nama spesies yang pasti tanpa sumber lain
-B. informasi kedalaman atau panjang bagian yang tertutup arah depan
-C. kepastian bahwa foto depan bukan model yang sama
-D. bukti semua bagian belakang sudah terlihat
+- **A.** Nama spesies yang pasti hanya dari foto
+- **B.** Panjang atau kedalaman moncong yang tidak terlihat jelas dari depan
+- **C.** Bentuk semua bagian belakang yang tidak tampak
+- **D.** Bukti kedua foto menunjukkan benda berbeda
 
-**Kunci: B.** Pandangan berbeda dapat membuka bentuk ruang yang tidak terbaca dari satu arah. Informasi tambahan tetap dibatasi bagian yang benar-benar terlihat.
+**Kunci: B.** Pandangan samping memperlihatkan hubungan panjang atau kedalaman yang mungkin tersembunyi dari depan. Informasi tetap terbatas pada bagian terlihat.
 
-## 57. Sedang
+## 57. Sedang — ID 35954
 
-Bahan sisa dipilih untuk karya tiga dimensi, tetapi satu kotak basah dan rapuh sedangkan kotak lain kering serta sesuai kebutuhan. Pemakaian kembali yang cermat ialah ...
+Guru menyiapkan dua kotak bekas: satu rusak dan tidak sesuai kebutuhan, satu kering serta layak dipakai untuk kegiatan. Apa keputusan yang tepat?
 
-A. memilih kotak yang kondisinya sesuai, bukan sekadar memakai semua sisa
-B. membuang semua bahan kering karena bukan bahan baru
-C. memakai keduanya tanpa memeriksa pengaruhnya
-D. mengutamakan kotak rapuh karena semua bahan bekas pasti sama kuat
+- **A.** Pilih bahan yang layak menurut pemeriksaan guru.
+- **B.** Gunakan keduanya karena semua bahan bekas pasti sesuai.
+- **C.** Buang bahan layak hanya karena bukan barang baru.
+- **D.** Pilih yang rusak tanpa memeriksa kebutuhan.
 
-**Kunci: A.** Nilai pemakaian kembali berjalan bersama pemilihan bahan yang sesuai. Status bekas tidak menentukan semua sifat bahan sama.
+**Kunci: A.** Pemanfaatan kembali berjalan bersama pemilihan kondisi serta kesesuaian bahan. Tidak setiap benda bekas langsung layak digunakan.
 
-## 58. Sedang
+## 58. Sedang — ID 35956
 
-Plastisin pada badan ditekan agar lebih pipih, lalu bagian ekor ditambahkan dari bahan lain yang memang disediakan. Dua tindakan itu berbeda karena ...
+Pada model plastisin, bentuk badan diubah tanpa ada bahan hilang. Setelah itu satu bagian ekor baru ditambahkan. Apa perbedaan kedua tindakan?
 
-A. menekan selalu menambah bahan baru
-B. yang pertama mengubah bentuk bahan yang ada, yang kedua menambah bahan ke susunan
-C. keduanya pasti mengurangi jumlah bahan dengan cara sama
-D. menambahkan ekor tidak dapat mengubah tampilan model
+- **A.** Keduanya hanya mengubah warna tanpa mengubah bentuk.
+- **B.** Pertama mengubah bentuk bahan yang ada; kedua menambah bagian dan bahan.
+- **C.** Keduanya selalu mengurangi jumlah bahan.
+- **D.** Perubahan badan pasti menambah bahan meskipun tidak ada tambahan.
 
-**Kunci: B.** Perubahan bentuk dan penambahan bahan merupakan dua proses berbeda. Banyak bahan keseluruhan perlu mengikuti ada atau tidaknya tambahan serta kehilangan.
+**Kunci: B.** Mengubah bentuk tidak menambah bahan jika tidak ada tambahan. Ekor baru meningkatkan jumlah bagian dan bahan dalam rancangan.
 
-## 59. Sedang
+## 59. Sedang — ID 35958
 
-Satu model dipajang terlalu dekat latar bermotif ramai sehingga batas sayap sulit dikenali. Revisi penataan yang terkait ialah ...
+Pada foto pameran, latar yang bermotif ramai membuat batas sayap model sulit dibaca. Perubahan visual mana bisa diuji pada rancangan tampilan?
 
-A. menambah motif latar tepat menutupi batas sayap
-B. mencoba jarak atau latar yang membantu batas bentuk terbaca
-C. menganggap sayap pasti tidak ada karena sukar dilihat
-D. menghapus nama pembuat tanpa mengubah penataan
+- **A.** Tambah pola latar yang sama tepat di batas sayap.
+- **B.** Latar lebih sederhana atau pembeda yang jelas agar siluet sayap terbaca.
+- **C.** Hapus sayap karena batasnya belum terlihat jelas.
+- **D.** Ganti nama pembuat tanpa meninjau latar.
 
-**Kunci: B.** Keterlihatan bentuk dipengaruhi konteks penampilan. Penyesuaian penataan diuji tanpa langsung mengubah atau menyangkal keberadaan bagian model.
+**Kunci: B.** Hubungan antara objek dan latar dapat memengaruhi keterlihatan kontur. Penataan dapat diperbaiki tanpa menghilangkan bagian yang ingin ditampilkan.
 
-## 60. Sedang
+## 60. Sedang — ID 35960
 
-Teman berkata, “Bentuk ekor menarik, tetapi sambungan kepala terlihat renggang.” Catatan tindak lanjut yang menjaga dua informasi itu ialah ...
+Teman mengatakan ekor model menarik, tetapi hubungan kepala dan badan tampak belum rapi. Bagaimana mencatat tindak lanjut yang sesuai?
 
-A. anggap semua bagian pasti kuat karena ekor disukai
-B. ganti seluruh model karena satu sambungan perlu diperiksa
-C. pertahankan pilihan ekor yang dinilai menarik dan periksa sambungan kepala
-D. hapus seluruh komentar sebab ada pujian dan kritik bersama
+- **A.** Ganti seluruh model karena satu bagian perlu ditinjau.
+- **B.** Anggap semua bagian sudah sesuai karena ekor disukai.
+- **C.** Pertahankan gagasan bentuk ekor dan periksa bagian kepala-badan bersama guru.
+- **D.** Hapus komentar karena pujian dan saran tidak boleh muncul bersama.
 
-**Kunci: C.** Umpan balik dapat menyebut kekuatan dan bagian yang perlu ditinjau sekaligus. Tindak lanjut menargetkan hubungan bagian yang disebut, bukan membuat simpulan menyeluruh tanpa bukti.
+**Kunci: C.** Refleksi mencatat keberhasilan dan bagian yang belum sesuai. Perbaikan diarahkan pada hubungan yang disebut sambil menjaga pilihan yang sudah tepat.
 
-## 61. Sulit
+## 61. Sulit — ID 35962
 
 Sebuah model dibuat dari kubus satuan pada alas 2 × 2 tempat, semuanya terisi. Tiap tumpukan tingginya satu atau dua kubus. Dari depan, kedua kolom tampak setinggi dua; dari samping, kedua baris juga tampak setinggi dua. Jumlah kubus yang mungkin ialah ... 
 
-![Ilustrasi soal](gambar/061-1.png)
+![Ilustrasi soal](gambar/61-pandangan-kubus.png)
 
 
 
-A. 5, 6, atau 7 kubus
-B. 6, 7, atau 8 kubus
-C. hanya 8 kubus
-D. 4 atau 5 kubus
+- **A.** 5, 6, atau 7 kubus
+- **B.** 6, 7, atau 8 kubus
+- **C.** hanya 8 kubus
+- **D.** 4 atau 5 kubus
 
 **Kunci: B.** Agar tiap baris dan kolom memiliki tinggi dua, sedikitnya dua tumpukan harus setinggi dua pada posisi diagonal. Dua tumpukan lain paling sedikit satu, total enam. Menambah satu atau dua kubus pada tumpukan rendah menghasilkan tujuh atau delapan tanpa mengubah tinggi tampak. Lima belum cukup memenuhi kedua arah pandang.
 
-## 62. Sulit
+## 62. Sulit — ID 35964
 
 Jaring kotak pada gambar memiliki bidang A–F. Sesudah dilipat menjadi kubus, bidang A ditempatkan di depan dan E di atas. Pasangan bidang yang menjadi belakang dan bawah ialah ... 
 
-![Ilustrasi soal](gambar/062-1.png)
+![Ilustrasi soal](gambar/62-jaring-kotak.png)
 
 
 
-A. D di belakang, F di bawah
-B. C di belakang, F di bawah
-C. B di belakang, D di bawah
-D. C di belakang, B di bawah
+- **A.** D di belakang, F di bawah
+- **B.** C di belakang, F di bawah
+- **C.** B di belakang, D di bawah
+- **D.** C di belakang, B di bawah
 
 **Kunci: B.** Pada jaring itu A berhadapan dengan C, B dengan D, E dengan F. Jika A menjadi depan, belakangnya C; jika E menjadi atas, bawahnya F. Hubungan berhadapan tetap meskipun seluruh kotak diputar untuk dipajang.
 
-## 63. Sulit
+## 63. Sulit — ID 35966
 
 Jaring kubus terdiri atas enam persegi sama besar. Ada lima pasangan sisi persegi yang tetap menyatu sebagai garis lipat. Sisi lainnya bebas di tepi jaring. Saat kotak ditutup, dua sisi bebas dipasangkan pada setiap sambungan baru dan masing-masing sambungan memakai satu lidah perekat. Berapa lidah diperlukan? 
 
-![Ilustrasi soal](gambar/063-1.png)
+![Ilustrasi soal](gambar/62-jaring-kotak.png)
 
 
 
-A. 5 lidah
-B. 14 lidah
-C. 7 lidah
-D. 12 lidah
+- **A.** 5 lidah
+- **B.** 14 lidah
+- **C.** 7 lidah
+- **D.** 12 lidah
 
 **Kunci: C.** Enam persegi memiliki 24 sisi sebelum bagian yang menyatu diperhitungkan. Lima pasangan lipat memakai 10 sisi, menyisakan 14 sisi bebas. Setiap sambungan baru memasangkan dua sisi bebas, jadi 14 dibagi 2 menghasilkan tujuh lidah. Lidah dihitung per sambungan, bukan per sisi bebas.
 
-## 64. Sulit
+## 64. Sulit — ID 35968
 
 Satu model burung memakai badan sebanyak tiga bagian plastisin satuan, kepala satu bagian, dan ekor setengah bagian. Tersedia 18 bagian satuan. Semua model harus lengkap dan tidak ada bahan hilang. Berapa model paling banyak serta sisa bahan?
 
-A. 4 model, tanpa sisa
-B. 4 model, sisa 2 bagian
-C. 5 model, tanpa sisa
-D. 3 model, sisa setengah bagian
+- **A.** 4 model, tanpa sisa
+- **B.** 4 model, sisa 2 bagian
+- **C.** 5 model, tanpa sisa
+- **D.** 3 model, sisa setengah bagian
 
 **Kunci: A.** Satu model memerlukan 3 + 1 + setengah = empat setengah bagian. Dua model memerlukan sembilan; empat model 18, tepat persediaan. Lima memerlukan lebih dari 18. Setiap bagian, termasuk ekor yang setengah, ikut dihitung.
 
-## 65. Sulit
+## 65. Sulit — ID 35970
 
-Robot terdiri atas badan, leher, kepala, empat kaki, dan ekor, semuanya bagian berbeda. Badan–leher–kepala sudah tersambung menjadi satu. Dua kaki juga sudah tersambung ke badan yang sama, sedangkan dua kaki lain dan ekor masih terpisah. Satu sambungan baru hanya dapat menggabungkan dua kelompok yang sebelumnya terpisah. Berapa sambungan tambahan paling sedikit agar semua menyatu?
 
-A. 2 sambungan
-B. 3 sambungan
-C. 7 sambungan
-D. 4 sambungan
 
-**Kunci: B.** Badan, leher, kepala, dan dua kaki sudah menjadi satu kelompok berisi lima bagian; badan tidak dihitung dua kali. Dua kaki lain serta ekor memberi tiga kelompok tambahan, jadi ada empat kelompok. Tiga sambungan dapat menyatukan keempatnya, misalnya masing-masing bagian lepas ke badan. Dua sambungan belum cukup.
+![Ilustrasi soal](gambar/revisi-rupa3-3d-065-v1.png)
 
-## 66. Sulit
+ Model robot rekaan memiliki delapan bagian. Badan, leher, kepala dan dua kaki sudah menjadi satu kelompok terhubung; dua kaki lain serta ekor masih terpisah. Dalam diagram, satu hubungan baru hanya boleh menggabungkan dua kelompok yang sebelumnya terpisah. Berapa hubungan tambahan paling sedikit?
 
-Dua model plastisin mempunyai bagian bawah yang dapat dibuka tanpa mengubah permukaan luarnya. Model P memakai 12 bagian bahan satuan dan Q memakai 8. Pembuat ingin jumlah bahan keduanya sama tanpa menambah atau membuang bahan. Pada model ini bahan dalam P boleh dikurangi dua bagian tanpa mengubah bentuk luar, dan rongga Q cukup menampung dua bagian tambahan. Bagian bawah ditutup kembali setelah pengerjaan. Cara mana menjaga tampilan luar sekaligus tujuan jumlah bahan?
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 7
 
-A. tambahkan 2 bagian pada bagian luar Q tanpa mengambil dari P
-B. ambil 2 bagian dari P dan simpan di luar kedua model
-C. pindahkan 2 bagian bahan dari bagian dalam P ke rongga Q
-D. pindahkan 4 bagian dari P ke Q agar keduanya bertukar jumlah awal
+**Kunci: B.** Ada empat kelompok awal: kelompok besar dan tiga bagian terpisah. Setiap hubungan baru mengurangi jumlah kelompok satu. Tiga hubungan cukup dan perlu untuk membuat satu kelompok terhubung.
 
-**Kunci: C.** Total bahan 20, sehingga pembagian sama ialah 10 pada tiap model. Memindahkan dua dari P ke Q memberi 10 dan 10; pengerjaan di bagian dalam menjaga permukaan luar seperti diminta. Pindah empat membuat 8 dan 12, mengambil lalu menyimpan membuat jumlah keduanya belum sama, dan tambahan dari luar melanggar persediaan serta tampilan.
+## 66. Sulit — ID 35972
 
-## 67. Sulit
+Dua model digital berlabel P dan Q masing-masing memiliki 12 dan 8 unit bahan. Pada model, dua unit di dalam P boleh dipindah ke bagian dalam Q tanpa mengubah tampilan luar. Total bahan harus tetap dan jumlah P serta Q menjadi sama. Pilihan mana memenuhi?
 
-Dinding tabung model memerlukan panjang melingkar 18 cm dan tambahan 2 cm untuk tumpang perekat. Kertas panjang 21 cm memiliki ujung rusak selebar 1 cm yang harus dibuang. Tingginya sudah sesuai dan tidak boleh menyambung kertas lain. Apa keputusan yang tepat?
+- **A.** Tambahkan dua unit baru di luar Q tanpa mengambil dari P.
+- **B.** Pindahkan dua unit P ke tempat lain di luar kedua model.
+- **C.** Pindahkan dua unit dari bagian dalam P ke Q.
+- **D.** Pindahkan empat unit P ke Q.
 
-A. tersisa 2 cm sesudah dinding dan perekat dibuat
-B. cukup tepat setelah ujung rusak dibuang, karena 20 cm menyediakan 18 cm dinding dan 2 cm perekat
-C. cukup hanya jika tumpang perekat ditiadakan
-D. kurang 1 cm karena 21 cm harus ditambah lagi dengan ujung rusak
+**Kunci: C.** Total 20 unit dibagi sama menjadi 10 tiap model. Pindah dua membuat P 10 dan Q 10 tanpa mengubah total atau tampilan luar menurut aturan model.
 
-**Kunci: B.** Sesudah dibuang 1 cm, panjang yang dapat dipakai 20 cm. Dinding 18 ditambah tumpang 2 juga 20, sehingga cukup tepat. Bagian perekat perlu dihitung dalam bahan, tetapi tidak menambah panjang melingkar bersih dinding.
+## 67. Sulit — ID 35974
 
-## 68. Sulit
+Model pola dinding tabung pada kertas digital memerlukan panjang bersih 18 cm dan satu daerah tambahan sambungan sepanjang 2 cm. Bidang tersedia 21 cm, tetapi bagian 1 cm berlabel tidak bisa dipakai. Apakah bidang cukup?
 
-Pada model gantung berlengan sama panjang, keseimbangan dalam uji ini memerlukan jumlah beban sama pada kedua sisi. Sisi kiri berisi bagian seberat 3 dan 4 satuan; kanan sudah berisi 2. Tepat dua hiasan tambahan dipilih dari berat 1, 3, dan 4 satuan untuk sisi kanan. Pilihan mana menyeimbangkan model?
+- **A.** Ya, dan masih tersisa dua sentimeter setelah seluruh kebutuhan.
+- **B.** Ya, tepat 20 cm tersisa untuk 18 cm dinding dan 2 cm daerah tambahan.
+- **C.** Hanya cukup jika daerah tambahan ditiadakan.
+- **D.** Kurang satu sentimeter karena bidang awal 21 cm.
 
-A. hiasan 1 dan 3
-B. hiasan 4 saja
-C. hiasan 1 dan 4
-D. hiasan 3 dan 4
+**Kunci: B.** Panjang yang dapat dipakai 21−1=20. Kebutuhan 18+2=20, sehingga tepat; daerah tambahan bukan bagian panjang melingkar bersih.
 
-**Kunci: C.** Kiri berjumlah tujuh, kanan baru dua sehingga perlu tambahan lima. Dari pilihan, hanya 1 + 4 = 5, sekaligus memenuhi tepat dua hiasan. Hiasan 4 saja juga melanggar jumlah yang diminta dan membuat kanan baru enam. Aturan lengan sama dan hasil uji membatasi model, bukan semua jenis benda gantung.
+## 68. Sulit — ID 35976
 
-## 69. Sulit
 
-Empat kubus sama besar akan disusun di atas alas. Susunan P berbentuk 2 × 2 satu lapis; Q empat kubus berderet satu lapis. Semua bidang luar dicat, kecuali bidang bawah yang menempel alas. Bidang yang saling menempel tidak dicat. Susunan mana memerlukan lebih sedikit bidang satuan dicat dan selisihnya?
 
-A. P, selisih 4 bidang
-B. keduanya sama 12 bidang
-C. Q, selisih 2 bidang
-D. P, selisih 2 bidang
+![Ilustrasi soal](gambar/revisi-rupa3-3d-068-v1.png)
 
-**Kunci: D.** Masing-masing mula-mula memiliki 24 bidang kubus. P mempunyai empat pasangan bidang saling menempel, menghilangkan delapan bidang, lalu empat bidang bawah tidak dicat: tersisa 12. Q mempunyai tiga pasangan, menghilangkan enam, lalu bawah empat: tersisa 14. Jadi P lebih hemat dua bidang satuan.
+ Pada diagram komposisi rekaan, skor visual kiri berasal dari dua kartu bernilai 3 dan 4. Kanan memiliki skor 2. Aturannya, kiri dan kanan harus mempunyai jumlah skor sama. Tepat dua kartu tambahan dipilih dari nilai 1, 3, 4 untuk sisi kanan. Pasangan mana memenuhi?
 
-## 70. Sulit
+- **A.** 1 dan 3
+- **B.** 3 dan 4
+- **C.** 1 dan 4
+- **D.** 4 saja
 
-Tiga model percobaan berukuran sesuai sehingga tampak depan kubus dan tabung sama-sama persegi, sedangkan kerucut tampak segitiga. Dari atas, kubus tampak persegi, tetapi tabung dan kerucut sama-sama lingkaran. Pengamat tidak tahu model mana yang diberikan dan harus dapat membedakan ketiganya dalam semua kemungkinan. Pemeriksaan minimum yang menjamin itu ialah ...
+**Kunci: C.** Kiri bernilai 7. Kanan membutuhkan tambahan 7−2=5. Dua kartu 1 dan 4 berjumlah 5; pasangan lain tidak sesuai. Skor hanya angka permainan komposisi, bukan beban fisik.
 
-A. dua foto depan tanpa mengganti arah, karena mengulang foto selalu memisahkan kubus dan tabung
-B. pandangan atas saja karena setiap lingkaran selalu berarti tabung
-C. pandangan depan saja karena setiap bentuk tiga dimensi pasti mempunyai siluet depan berbeda
-D. pandangan depan dan atas; satu pandangan saja masih menyisakan dua calon pada sebagian hasil
+## 69. Sulit — ID 35978
 
-**Kunci: D.** Pada depan, persegi belum membedakan kubus dari tabung; pada atas, lingkaran belum membedakan tabung dari kerucut. Gabungan depan–atas memberi persegi–persegi untuk kubus, persegi–lingkaran untuk tabung, segitiga–lingkaran untuk kerucut. Dua arah melengkapi informasi yang berbeda, bukan sekadar mengulang satu tampilan.
 
-## 71. Sulit
+
+![Ilustrasi soal](gambar/revisi-rupa3-3d-069-v2.png)
+
+ Empat kubus identik berada pada alas. P berbentuk 2×2 satu lapis, Q empat kubus berderet satu lapis. Pada model digital, setiap bidang luar diberi warna, kecuali bidang bawah yang menempel alas dan bidang yang saling bertemu. Mana memakai lebih sedikit bidang satuan berwarna, dan berapa selisih?
+
+- **A.** P, selisih 4 bidang
+- **B.** Q, selisih 2 bidang
+- **C.** keduanya sama 12 bidang
+- **D.** P, selisih 2 bidang
+
+**Kunci: D.** Empat kubus memiliki 24 bidang satuan. P memiliki empat pasangan pertemuan, jadi dikurangi 8 dan 4 bidang bawah: 12. Q mempunyai tiga pasangan, dikurangi 6 dan 4 bawah: 14. P lebih sedikit dua bidang.
+
+## 70. Sulit — ID 35980
+
+
+
+![Ilustrasi soal](gambar/revisi-rupa3-3d-070-v1.png)
+
+ Tiga bentuk ruang rekaan mempunyai siluet depan/atas seperti tabel. Pengamat belum mengetahui bentuk mana yang dipilih. Pemeriksaan minimum mana menjamin identifikasi di semua kemungkinan?
+
+- **A.** Tampak depan saja karena kubus dan tabung berbeda pasti dari depan.
+- **B.** Tampak atas saja karena setiap lingkaran selalu berarti tabung.
+- **C.** Dua tampak depan yang identik tanpa informasi arah lain.
+- **D.** Tampak depan dan tampak atas, karena satu pandangan saja bisa menyisakan dua kemungkinan.
+
+**Kunci: D.** Depan membedakan kerucut tetapi belum kubus dan tabung. Atas membedakan kubus tetapi belum tabung dan kerucut. Pasangan data depan/atas membedakan ketiganya.
+
+## 71. Sulit — ID 35982
 
 Tiga model P, Q, R mula-mula memakai masing-masing 10 bagian plastisin yang sama. P dipipihkan tanpa kehilangan bahan. Q dibuat tinggi dengan menambah 2 bagian lalu membuang 3 bagian. R dibuat sempit tanpa menambah atau membuang. Foto menunjukkan Q paling tinggi. Ringkasan mana benar tentang bahan akhir dan batas kesimpulan dari tinggi foto?
 
-A. ketiganya tetap 10 karena perubahan bentuk selalu mempertahankan bahan meskipun ada penambahan dan pembuangan
-B. P dan R masing-masing 10, Q 9; yang paling tinggi tidak otomatis memakai bahan terbanyak
-C. Q paling banyak karena foto paling tinggi menggantikan semua catatan bahan
-D. P dan R masing-masing 10, Q 12; bahan yang dibuang tidak perlu dihitung
+- **A.** ketiganya tetap 10 karena perubahan bentuk selalu mempertahankan bahan meskipun ada penambahan dan pembuangan
+- **B.** P dan R masing-masing 10, Q 9; yang paling tinggi tidak otomatis memakai bahan terbanyak
+- **C.** Q paling banyak karena foto paling tinggi menggantikan semua catatan bahan
+- **D.** P dan R masing-masing 10, Q 12; bahan yang dibuang tidak perlu dihitung
 
 **Kunci: B.** P dan R hanya diubah bentuknya sehingga tetap sepuluh. Q menjadi 10 + 2 − 3 = 9, lebih sedikit meskipun paling tinggi pada foto. Penambahan dan pembuangan membedakan proses Q dari sekadar perubahan bentuk; satu ukuran tampak bukan ukuran seluruh bahan.
 
-## 72. Sulit
+## 72. Sulit — ID 35984
 
-Patung kecil mempunyai tiga lengan: merah mengarah utara, biru timur, dan hijau tegak ke atas. Patung hanya boleh diputar pada alas mendatar, tanpa dimiringkan atau mengubah lengan. Pembuat ingin merah ke timur DAN biru ke utara, sedangkan hijau tetap atas. Apakah satu putaran seluruh patung dapat memenuhi?
 
-A. ya; seperempat putaran searah jarum jam menukar utara dan timur sekaligus
-B. tidak; putaran yang membawa merah ke timur justru membawa biru ke selatan
-C. ya; setengah putaran mempertahankan semua arah kecuali hijau
-D. ya; seperempat putaran berlawanan jarum jam membawa kedua lengan ke sasaran
 
-**Kunci: B.** Untuk membawa utara ke timur perlu seperempat putaran searah jarum jam. Putaran yang sama membawa timur ke selatan, bukan utara. Putaran sebaliknya membawa biru ke utara tetapi merah ke barat. Memutar seluruh patung mengubah semua arah mendatar bersama; menukar dua lengan bukan hasil putaran tersebut.
+![Ilustrasi soal](gambar/revisi-rupa3-3d-072-v1.png)
 
-## 73. Sulit
+ Model digital mempunyai tiga lengan berarah: merah ke utara, biru ke timur, hijau ke atas. Seluruh model hanya bisa diputar pada bidang mendatar tanpa dimiringkan. Target merah ke timur, biru ke utara, dan hijau tetap atas. Apakah satu putaran bersama memenuhi?
 
-Dua model meja mempunyai empat kaki pada sudut persegi. Pada P, dua kaki pendek bersebelahan; pada Q, dua kaki pendek saling diagonal. Kaki normal 3 cm, kaki pendek 2 cm. Penambah tinggi 1 cm boleh menopang satu kaki atau dua kaki bersebelahan, tetapi tidak boleh mengenai kaki normal. Agar semua kaki mencapai tinggi yang sama tanpa dipotong, berapa penambah paling sedikit untuk P dan Q?
+- **A.** Ya; seperempat putaran searah jarum jam menukar utara dan timur.
+- **B.** Tidak; putaran yang membawa merah ke timur membawa biru ke selatan.
+- **C.** Ya; setengah putaran mempertahankan arah merah dan biru.
+- **D.** Ya; seperempat putaran berlawanan jarum jam membawa keduanya ke target.
 
-A. keduanya satu
-B. P dua, Q satu
-C. P satu, Q dua
-D. keduanya tiga
+**Kunci: B.** Memutar utara ke timur membutuhkan 90° searah jarum jam. Pada putaran itu timur menjadi selatan, bukan utara. Putaran sebaliknya membawa biru utara tetapi merah barat. Arah vertikal tetap, namun dua sasaran mendatar bertentangan.
 
-**Kunci: C.** Kedua kaki pendek memerlukan tambahan 1 cm. Pada P, satu penambah dapat ditempatkan di bawah dua kaki pendek yang bersebelahan. Pada Q, keduanya diagonal sehingga satu penambah untuk pasangan bersebelahan akan mengenai kaki normal; perlu dua penambah terpisah. Letak kaki memengaruhi rencana walaupun jumlah kaki pendek sama.
+## 73. Sulit — ID 35986
 
-## 74. Sulit
 
-Menempel satu sayap model memerlukan 1 menit dan dikerjakan satu per satu oleh pembuat yang sama. Sesudah penempelan selesai, sambungan kiri memerlukan 4 menit menunggu, kanan 2 menit. Pekerjaan sayap lain boleh dilakukan selama waktu tunggu. Model baru boleh dipindah jika kedua sambungan siap. Urutan dan waktu tercepat dari awal penempelan ialah ...
 
-A. kiri dahulu; kedua sambungan siap setelah 5 menit
-B. kanan dahulu; kedua sambungan siap setelah 5 menit
-C. kanan dahulu; 6 menit adalah waktu paling cepat dari semua urutan
-D. kiri dahulu; kedua sambungan baru siap setelah 8 menit
+![Ilustrasi soal](gambar/revisi-rupa3-3d-073-v1.png)
 
-**Kunci: A.** Jika kiri dikerjakan menit 0–1, ia siap menit 5. Kanan dapat dikerjakan menit 1–2 dan siap menit 4; keduanya siap menit 5. Jika kanan dahulu, kanan siap menit 3 tetapi kiri yang dikerjakan menit 1–2 baru siap menit 6. Jadi mulai dari bagian dengan masa tunggu lebih panjang menghasilkan waktu keseluruhan lima, karena sebagian masa tunggu berjalan bersama pekerjaan lain.
+ Pada skema P dan Q, empat sudut menunjukkan bagian bentuk dengan nilai awal 2 atau 3. Dua nilai 2 pada P bersebelahan, dua pada Q diagonal. Satu kartu koreksi dapat menambah 1 pada satu petak atau pada dua petak bersebelahan, tetapi dilarang mengenai nilai 3. Agar setiap petak bernilai 3, berapa kartu koreksi minimum pada P dan Q?
 
-## 75. Sulit
+- **A.** P dua, Q satu
+- **B.** keduanya satu
+- **C.** P satu, Q dua
+- **D.** keduanya tiga
+
+**Kunci: C.** Pada P, dua petak bernilai 2 bertetangga sehingga dapat ditangani oleh satu kartu. Pada Q, dua petak rendah diagonal, sehingga perlu dua kartu terpisah. Ini model petak, bukan petunjuk penyangga nyata.
+
+## 74. Sulit — ID 35988
+
+Dalam model jadwal digital, penyiapan bagian kiri memerlukan 1 menit dan kemudian menunggu pemeriksaan 4 menit. Bagian kanan memerlukan 1 menit dan menunggu 2 menit. Satu pembuat menyiapkan bagian satu per satu, tetapi pemeriksaan dapat berjalan ketika bagian lainnya disiapkan. Berapa waktu tercepat sampai keduanya selesai, dan bagaimana urutannya?
+
+- **A.** Kiri dahulu; keduanya selesai setelah 5 menit.
+- **B.** Kanan dahulu; keduanya selesai setelah 5 menit.
+- **C.** Kanan dahulu; waktu tercepat 6 menit.
+- **D.** Kiri dahulu; keduanya selesai setelah 8 menit.
+
+**Kunci: A.** Kiri dibuat 0–1 dan selesai diperiksa pada 5. Kanan disiapkan 1–2 dan selesai pada 4. Jika kanan dulu, kiri selesai pada 6. Jadi urutan kiri dahulu menghasilkan lima menit pada model jadwal rekaan.
+
+## 75. Sulit — ID 35990
 
 Dua rangka limas segitiga masing-masing mempunyai enam batang dan empat titik sambung. Keduanya disatukan dengan satu bidang segitiga yang sama: tiga batang dan tiga titik pada bidang itu dipakai bersama, bukan ditumpuk dua kali. Berapa batang dan titik sambung berbeda pada rangka gabungan? 
 
-![Ilustrasi soal](gambar/075-1.png)
+![Ilustrasi soal](gambar/75-rangka-gabungan.png)
 
 
 
-A. 9 batang dan 5 titik
-B. 6 batang dan 5 titik
-C. 12 batang dan 8 titik
-D. 9 batang dan 8 titik
+- **A.** 9 batang dan 5 titik
+- **B.** 6 batang dan 5 titik
+- **C.** 12 batang dan 8 titik
+- **D.** 9 batang dan 8 titik
 
 **Kunci: A.** Dua rangka mula-mula memberi 12 batang dan 8 titik dalam penjumlahan. Tiga batang serta tiga titik pada bidang bersama terhitung ganda, sehingga batang 12 − 3 = 9 dan titik 8 − 3 = 5. Yang disatukan ialah satu bidang, bukan seluruh kedua rangka.
 
-## 76. Sulit
+## 76. Sulit — ID 35992
 
-Sebuah kotak mempunyai enam bidang berbeda warna: merah, biru, kuning, hijau, ungu, jingga. Catatan tiga foto sudut menunjukkan bidang yang bertemu: merah–biru–kuning; merah–biru–hijau; merah–kuning–ungu. Setiap bidang kotak hanya mempunyai satu bidang berhadapan. Warna yang berhadapan dengan biru dan jingga berturut-turut ialah ...
 
-A. hijau dan merah
-B. ungu dan kuning
-C. ungu dan merah
-D. kuning dan hijau
 
-**Kunci: C.** Merah sudah bertetangga dengan biru, kuning, hijau, ungu, maka satu-satunya yang berhadapan dengannya ialah jingga. Biru bertetangga dengan merah, kuning, hijau; jingga sudah menjadi pasangan merah sehingga biru berhadapan dengan ungu. Hubungan berhadapan memasangkan kedua bidang, bukan satu bidang dengan banyak lawan.
+![Ilustrasi soal](gambar/revisi-rupa3-3d-076-v1.png)
 
-## 77. Sulit
+ Kotak model mempunyai enam bidang berbeda warna. Tiga catatan tampak sudut menunjukkan tiga warna yang saling bertemu pada masing-masing sudut. Setiap bidang mempunyai tepat satu bidang berhadapan. Warna yang berhadapan dengan biru dan jingga berturut-turut ialah ...
 
-Robot menghadap timur pada arah ruangan yang tetap. Kepalanya mula-mula menghadap arah yang sama dengan badan. Kepala harus diputar agar melihat barat, sedangkan lengan kiri tubuh harus tetap menunjuk utara. Badan tidak boleh diputar. Rencana mana memenuhi dua bagian itu?
+- **A.** hijau dan merah
+- **B.** ungu dan kuning
+- **C.** ungu dan merah
+- **D.** kuning dan hijau
 
-A. putar seluruh badan setengah putaran tanpa meninjau lengan
-B. biarkan kepala timur dan pindahkan lengan kiri ke selatan
-C. putar kepala setengah putaran terhadap badan; biarkan lengan kiri pada tempatnya
-D. putar kepala seperempat ke kanan sehingga menghadap selatan; lengan tetap
+**Kunci: C.** Merah diketahui bertetangga dengan biru, kuning, hijau, ungu. Lawannya pasti jingga. Biru bertetangga dengan merah, kuning, hijau dan tidak dapat berlawanan dengan jingga yang sudah berpasangan dengan merah. Satu-satunya lawan biru ialah ungu.
 
-**Kunci: C.** Kepala timur menjadi barat melalui setengah putaran. Badan yang tetap timur mempunyai kiri tubuh ke utara, jadi lengan kirinya tidak perlu dipindahkan. Memutar seluruh badan akan mengubah acuan lengan dan melanggar larangan; memperbaiki satu bagian tidak boleh mengubah bagian lain yang sudah sesuai.
+## 77. Sulit — ID 35994
 
-## 78. Sulit
+Model robot digital menghadap timur. Kepala juga menghadap timur, dan lengan kiri tubuh berarah utara. Tujuannya kepala menghadap barat tanpa memutar badan atau mengubah lengan kiri. Transformasi mana memenuhi?
+
+- **A.** Putar seluruh badan setengah putaran.
+- **B.** Putar kepala seperempat putaran searah jarum jam.
+- **C.** Putar kepala setengah putaran relatif terhadap badan; lengan tetap.
+- **D.** Ubah arah lengan kiri ke selatan tanpa memutar kepala.
+
+**Kunci: C.** Arah timur berlawanan dengan barat, sehingga kepala membutuhkan 180°. Badan tetap, sehingga lengan kiri tetap utara.
+
+## 78. Sulit — ID 35996
 
 Empat foto proses memperlihatkan: A badan belum dicat tanpa kepala; B badan sudah dicat dengan kepala; C badan belum dicat dengan kepala; D badan sudah dicat tanpa kepala. Badan dicat sekali dan tidak pernah dihapus. Kepala boleh dipasang serta dilepas berulang selama proses. Ada berapa urutan keempat foto yang sesuai, jika tiap foto dipakai sekali?
 
-A. 1 urutan
-B. 4 urutan
-C. 2 urutan
-D. 8 urutan
+- **A.** 1 urutan
+- **B.** 4 urutan
+- **C.** 2 urutan
+- **D.** 8 urutan
 
 **Kunci: B.** A dan C harus mendahului B dan D karena keadaan belum dicat tidak kembali setelah dicat. Di kelompok awal, A–C atau C–A sama-sama mungkin karena kepala dapat dilepas-pasang. Kelompok akhir juga B–D atau D–B. Dua pilihan awal dikombinasikan dua pilihan akhir menghasilkan empat urutan. Status kepala tidak boleh dianggap selalu berubah satu arah.
 
-## 79. Sulit
+## 79. Sulit — ID 35998
 
-Tiga gelang kertas A, B, C sudah tertutup dan belum saling terkait. Targetnya rantai: A terkait B, B terkait C, tetapi A tidak terkait langsung dengan C. Hanya satu sambungan lem gelang boleh dibuka lalu ditutup kembali; tidak boleh memotong di tempat lain. Ukurannya cukup untuk merangkai. Cara mana memenuhi seluruh hubungan?
+Tiga gelang dalam model gambar A, B, C semula tidak saling terkait. Targetnya ada tepat hubungan A–B dan B–C, tetapi tidak A–C. Satu operasi model hanya dapat memilih satu gelang sebagai pusat, lalu mengaitkannya dengan dua gelang lain tanpa membuat hubungan di antara keduanya. Gelang mana harus dipilih?
 
-A. biarkan semua tertutup lalu tumpuk ketiganya supaya tampak seperti rantai
-B. buka A, lewatkan ujung A melalui lubang B dan C, lalu tutup kembali A
-C. buka B, lewatkan ujung B melalui lubang A dan C, lalu tutup kembali B
-D. buka C, lewatkan ujung C melalui lubang A dan B, lalu tutup kembali C
+- **A.** A
+- **B.** C
+- **C.** B
+- **D.** Tidak ada gelang yang dapat dipilih
 
-**Kunci: C.** B harus menjadi penghubung tengah yang terkait dua gelang lain. Membuka B memungkinkan ujungnya melewati A serta C sebelum ditutup; A dan C tidak perlu saling masuk. Membuka A untuk merangkul B dan C justru menjadikan A pusat hubungan, dan membuka C menjadikan C pusat. Menumpuk bentuk tertutup tidak menghasilkan kaitan rantai yang diminta.
+**Kunci: C.** B adalah gelang yang bertetangga dengan A dan C pada hubungan target. Memilih A akan membentuk A–B dan A–C, memilih C membentuk C–A dan C–B. Hanya B menghasilkan dua hubungan yang diminta.
 
-## 80. Sulit
+## 80. Sulit — ID 36000
 
 Sebuah model kota mempunyai tiga bangunan. A tingginya dua kali B; C 3 cm lebih tinggi daripada B. Jumlah tinggi A dan C 21 cm, sedangkan alasnya sama tebal dan tidak ikut dihitung. Tinggi B yang sesuai ialah ...
 
-A. 6 cm
-B. 4 cm
-C. 8 cm
-D. 5 cm
+- **A.** 6 cm
+- **B.** 4 cm
+- **C.** 8 cm
+- **D.** 5 cm
 
 **Kunci: A.** Jika B 6 cm, A 12 cm dan C 9 cm, sehingga A ditambah C tepat 21 cm. Memilih B 4 memberi jumlah 15, B 5 memberi 18, B 8 memberi 27. Dua hubungan tinggi dan jumlah pasangan harus dipenuhi bersama; angka 3 ialah selisih C terhadap B, bukan tinggi C seluruhnya.
 
-## 81. Sulit
+## 81. Sulit — ID 36002
 
-Delapan kubus satuan membentuk balok 2 × 2 × 2 tanpa rongga. Semua bidang luar akan dicat, termasuk bawah sebelum model dipasang pada alas. Satu kubus sudut dilepas. Bagaimana banyak bidang satuan yang perlu dicat berubah?
 
-A. berkurang 3 karena tidak ada bidang baru terbuka
-B. tetap 24; tiga bidang luar hilang tetapi tiga bidang kubus tetangga terbuka
-C. bertambah 6 karena setiap pelepasan selalu membuka enam bidang
-D. berkurang 6 karena semua bidang kubus lepas dulu tampak
 
-**Kunci: B.** Balok awal mempunyai enam sisi besar, masing-masing empat bidang satuan: total 24. Kubus sudut menyumbang tiga bidang luar; tiga bidang lainnya menempel tetangga. Sesudah dilepas, tiga bidang luar hilang dan tiga bidang tetangga yang semula tertutup menjadi terbuka. Selisihnya nol, meskipun kubus pembentuk berkurang satu.
+![Ilustrasi soal](gambar/revisi-rupa3-3d-081-v2.png)
 
-## 82. Sulit
+ Delapan kubus satuan memenuhi susunan 2×2×2. Seluruh bidang luar termasuk bawah dihitung, sedangkan bidang yang saling menempel tidak dihitung. Satu kubus sudut dihilangkan dari model digital. Bagaimana jumlah bidang luar berubah?
 
-Dua calon model rumah memiliki tampak depan yang sama. P mempunyai atap ruang dengan bagian belakang memanjang; Q hanya papan depan berbentuk rumah. Foto depan tidak memperlihatkan kedalamannya. Pengamat boleh meminta satu foto tambahan tanpa membongkar karya. Pilihan dan alasan mana paling membedakan keduanya?
+- **A.** Berkurang 3 karena tidak ada bidang baru terbuka.
+- **B.** Tetap 24; tiga bidang luar hilang dan tiga bidang tetangga menjadi terbuka.
+- **C.** Bertambah 6 karena setiap penghilangan selalu membuka enam bidang.
+- **D.** Berkurang 6 karena keenam bidang kubus sudut semula tampak.
 
-A. foto detail pintu dari depan saja; bentuk pintu dianggap cukup menentukan seluruh bagian belakang
-B. foto samping yang menyertakan bagian depan hingga belakang; perbedaan kedalaman dapat diperiksa
-C. foto bagian depan dari tempat yang sama tanpa memperlihatkan sisi, lalu anggap tampak sama membuktikan kedalaman sama
-D. foto depan kedua yang lebih dekat tetapi memotong semua bagian samping; jumlah foto saja dianggap menentukan kedalaman
+**Kunci: B.** Awalnya enam sisi besar masing-masing empat bidang satuan, total 24. Kubus sudut mempunyai tiga bidang luar dan tiga bidang yang menempel. Penghilangan membuat tiga bidang luar hilang, tetapi membuka tiga bidang tetangga, sehingga jumlah tetap.
 
-**Kunci: B.** Perbedaan calon model terdapat pada kedalaman, bukan bentuk depan yang sudah sama. Foto samping yang memuat rentang depan–belakang menguji perbedaan itu. Foto tambahan harus menyediakan informasi pembeda, bukan sekadar menambah jumlah dokumentasi.
+## 82. Sulit — ID 36004
 
-## 83. Sulit
+Dua rancangan rumah memiliki tampak depan yang sama. P merupakan model ruang dengan atap memanjang ke belakang, Q hanya papan datar berbentuk rumah. Foto depan tidak membedakannya. Satu foto tambahan mana paling membantu mengidentifikasi dua rancangan?
+
+- **A.** Foto detail pintu dari depan saja.
+- **B.** Foto samping yang menyertakan rentang bagian depan hingga belakang.
+- **C.** Foto depan lain dari arah sama tanpa bagian samping.
+- **D.** Foto nama pembuat kedua rancangan.
+
+**Kunci: B.** Kedalaman merupakan perbedaan yang tidak tampak pada foto depan. Foto samping yang mencakup rentang depan-belakang memberi bukti pembeda.
+
+## 83. Sulit — ID 36006
 
 Mula-mula tersedia 20 bagian plastisin satuan. Pembuat mengambil 7 untuk model A, lalu memotong 2 bagian dari A dan menyimpannya sebagai sisa. Untuk model B ia mengambil 8 bagian baru dari persediaan yang belum dipakai, kemudian menambahkan 1 bagian sisa potongan A. Tidak ada bahan lain hilang. Berapa bahan pada B dan jumlah yang belum menjadi bagian kedua model?
 
-A. B 8 bagian; belum terpakai 7 bagian
-B. B 9 bagian; belum terpakai 6 bagian
-C. B 10 bagian; belum terpakai 5 bagian
-D. B 9 bagian; belum terpakai 5 bagian
+- **A.** B 8 bagian; belum terpakai 7 bagian
+- **B.** B 9 bagian; belum terpakai 6 bagian
+- **C.** B 10 bagian; belum terpakai 5 bagian
+- **D.** B 9 bagian; belum terpakai 5 bagian
 
 **Kunci: B.** B mendapat delapan bagian baru ditambah satu sisa, jadi sembilan. Persediaan yang belum pernah diambil 20 − 7 − 8 = 5. Dari dua sisa potongan A, satu masih tersisa, sehingga bahan belum terpakai 5 + 1 = 6. A sendiri tinggal lima; total 5 + 9 + 6 = 20. Pemakaian ulang tidak boleh dihitung sebagai bahan baru yang masuk.
 
-## 84. Sulit
+## 84. Sulit — ID 36008
 
-Model kotak akan menyimpan bola kaku berdiameter 4 cm. Dalam model uji ini bola dapat melewati lubang bulat berdiameter sedikitnya 4 cm. Mulut kotak terbuka 6 cm, setelah penutup dipasang bukaan tersisa 2 cm, dan setiap lubang dinding 3 cm. Rencana fungsi mana didukung ukuran itu?
+Dalam model geometri digital, bola kaku berdiameter 4 cm hanya cocok melalui bukaan berdiameter minimal 4 cm. Bukaan awal bentuk kotak 6 cm, bukaan setelah penutup dipasang 2 cm, dan lingkaran pada dinding 3 cm. Pernyataan mana sesuai perbandingan ukuran?
 
-A. bola pasti keluar lewat dinding 3 cm karena dinding mempunyai lubang
-B. masukkan bola setelah ditutup karena semua kotak tetap mempunyai ruang dalam
-C. tutup dahulu lalu paksa bola melewati bukaan 2 cm agar model tetap utuh
-D. masukkan bola saat mulut terbuka; setelah ditutup bola tidak keluar melalui bukaan 2 cm atau lubang dinding 3 cm
+- **A.** Semua bukaan memenuhi karena kotak memiliki ruang dalam.
+- **B.** Bukaan dinding 3 cm memenuhi, tetapi bukaan awal 6 cm tidak.
+- **C.** Bukaan setelah penutup 2 cm memenuhi selama volumenya besar.
+- **D.** Hanya bukaan awal 6 cm yang memenuhi diameter bola; bukaan 2 cm dan 3 cm tidak memenuhi.
 
-**Kunci: D.** Mulut 6 cukup untuk memasukkan bola 4 sebelum penutup dipasang. Sesudahnya dua jenis bukaan lebih kecil daripada bola, sehingga tidak dapat dilalui pada aturan uji ini. Urutan penggunaan serta ukuran bukaan perlu dibedakan dari besar ruang di dalam.
+**Kunci: D.** Aturan model ditentukan oleh ukuran bukaan dibanding diameter bola. Enam memenuhi batas empat, sedangkan dua dan tiga lebih kecil. Besar volume kotak tidak mengganti syarat ukuran bukaan.
 
-## 85. Sulit
+## 85. Sulit — ID 36010
 
-Model dan alas harus diangkut tetap tegak. Tinggi model 5 cm, alas menambah 1 cm; lebar keseluruhan 4 cm dan kedalaman 3 cm. Angka berikut ruang dalam kotak, urutannya tinggi–lebar–kedalaman. Kotak mana dapat menampung tanpa menekan bagian atau memiringkan model?
 
-A. 6–4–2 cm
-B. 5–5–4 cm
-C. 7–3–2 cm
-D. 6–4–3 cm
 
-**Kunci: D.** Tinggi keseluruhan 6 cm karena alas ikut diangkut. Kotak 6–4–3 memenuhi ketiga ukuran tepat. 5–5–4 terlalu pendek; 7–3–2 kurang lebar serta dalam; 6–4–2 kurang dalam. Ruang lebih pada satu arah tidak menggantikan kekurangan pada arah lain.
+![Ilustrasi soal](gambar/revisi-rupa3-3d-085-v1.png)
 
-## 86. Sulit
+ Model digital harus tetap tegak pada alas. Tingginya 5 cm, alas menambah 1 cm; lebar keseluruhan 4 cm, kedalaman 3 cm. Berdasarkan ruang dalam kotak pada tabel (tinggi × lebar × kedalaman), mana dapat memuat model tanpa perubahan orientasi?
 
-Boneka mempunyai telinga merah pada sisi kiri tokoh dan biru pada sisi kanannya; tanda bintang hanya di dada depan. Foto depan memperlihatkan merah di kanan pengamat, biru di kiri. Foto mana dapat menjadi foto belakang boneka yang sama tanpa ada bagian ditukar?
+- **A.** A
+- **B.** B
+- **C.** C
+- **D.** D
 
-A. merah di kiri pengamat, biru di kanan, dan bintang dada tidak tampak
-B. merah di kanan pengamat, biru di kiri, dan bintang dada jelas di tengah punggung
-C. merah di kiri pengamat, biru di kanan, dan bintang dada pindah ke punggung
-D. merah dan biru sama-sama di kanan pengamat, tanpa bintang
+**Kunci: D.** Tinggi total 6 cm, lebar 4 dan kedalaman 3. D memenuhi semuanya tepat. A kurang kedalaman, B kurang tinggi, C kurang lebar dan kedalaman.
 
-**Kunci: A.** Dari belakang, pengamat menghadap arah yang sama dengan tokoh sehingga kiri tokoh menjadi kiri pengamat. Sisi warna tidak berubah pada boneka, hanya acuannya. Bintang yang hanya berada di dada depan tidak berpindah menjadi hiasan punggung.
+## 86. Sulit — ID 36012
 
-## 87. Sulit
 
-Empat penyangga berkode A, B, C, D diuji pada badan model yang sama. A bertahan saat diam tetapi gagal saat alas dimiringkan ringan; B bertahan pada kedua uji; C gagal pada keduanya; D hanya diuji saat diam dan bertahan. Model akan dipajang pada alas yang kadang dimiringkan guru. Pernyataan mana menjaga perbedaan bukti B dan D?
 
-A. B sudah mempunyai dua hasil yang relevan; D belum terbukti pada kondisi miring, bukan langsung dinyatakan pasti gagal
-B. C lebih sesuai karena telah diuji dua kali meskipun kedua hasil gagal
-C. D pasti gagal miring karena belum diuji
-D. B dan D sama-sama dipastikan bertahan miring karena keduanya bertahan saat diam
+![Ilustrasi soal](gambar/revisi-rupa3-3d-086-v1.png)
 
-**Kunci: A.** B diuji pada keadaan yang dibutuhkan dan bertahan. D baru mempunyai bukti untuk diam, sehingga kesiapan pada keadaan miring masih perlu diperiksa. Tidak diuji bukan hasil gagal, tetapi juga bukan hasil berhasil. Banyak uji saja tidak cukup jika hasilnya tidak memenuhi kebutuhan.
+ Pada model tokoh, telinga kiri tokoh merah, telinga kanan biru, dan tanda bintang hanya ada di dada depan. Dari depan merah terlihat di kanan pengamat. Foto tampak belakang yang mungkin menunjukkan ...
 
-## 88. Sulit
+- **A.** merah di kiri pengamat, biru di kanan, bintang dada tidak tampak
+- **B.** merah tetap di kanan pengamat, biru kiri, bintang di punggung
+- **C.** merah kiri, biru kanan, bintang pindah ke punggung
+- **D.** kedua telinga terlihat di kanan, tanpa bintang
 
-Tiga kelompok merakit kepala dan badan dengan sambungan sama ukuran. P memberi penyangga sementara sampai sambungan siap; Q melepasnya segera; R memegang bagian dengan tangan terus sehingga tidak pernah diuji tanpa tangan. P bertahan, Q lepas, R terlihat tetap pada foto. Klaim mana belum dapat diterima dari foto R?
+**Kunci: A.** Dari belakang, pengamat menghadap arah yang sama dengan tokoh, sehingga kiri tokoh menjadi kiri gambar bagi pengamat. Bintang di dada tidak tampil di punggung.
 
-A. P mempunyai hasil saat bantuan sementara sudah dilepas
-B. Q belum bertahan setelah penyangga dilepas segera
-C. model R tampak ditahan tangan saat foto
-D. model R pasti mampu menopang kepala sendiri tanpa bantuan
+## 87. Sulit — ID 36014
 
-**Kunci: D.** Tangan adalah penopang tambahan pada R. Foto belum menunjukkan hasil ketika bantuan itu dilepas. P telah memberi jenis bukti yang berbeda, sedangkan kegagalan Q tidak otomatis menentukan R. Kondisi penilaian perlu mengikuti tujuan menopang sendiri.
+Empat rancangan tampilan model digital dinilai dari depan dan samping. A sesuai dari depan tetapi tidak dari samping; B sesuai keduanya; C gagal keduanya; D sesuai dari depan tetapi samping belum dinilai. Target karya perlu sesuai kedua arah. Bagaimana membandingkan B dan D?
 
-## 89. Sulit
+- **A.** B memiliki bukti dari dua arah; D belum dinilai dari samping, bukan langsung pasti gagal.
+- **B.** D pasti gagal dari samping karena belum dinilai.
+- **C.** B dan D pasti memenuhi dua arah karena depan sesuai.
+- **D.** C lebih sesuai karena sudah dinilai dua arah walau keduanya gagal.
 
-Satu rangka model memiliki dua batang tegak dengan satu batang melintang sebagai palang. Kelompok ingin mengetahui apakah palang miring yang ditambahkan membantu menjaga bentuk rangka. Uji pertama menambah palang miring sekaligus mengganti semua sambungan; hasil lebih tegak. Tindak lanjut mana dapat memisahkan pengaruh palang dari sambungan?
+**Kunci: A.** B memenuhi kedua sasaran yang telah diuji. D hanya memiliki satu bukti. Belum diketahui berbeda dari gagal ataupun berhasil.
 
-A. bandingkan rangka bersambungan sama, satu dengan palang miring dan satu tanpa, lalu gunakan cara uji sama
-B. bandingkan rangka baru dengan yang lama tanpa mencatat sambungan yang berbeda
-C. ganti palang dan sambungan lagi sekaligus agar hasil lebih banyak
-D. anggap palang pasti satu-satunya penyebab karena bentuknya paling terlihat
+## 88. Sulit — ID 36016
 
-**Kunci: A.** Dua perubahan awal bercampur sehingga peran masing-masing belum terpisah. Perbandingan berikut menjaga sambungan serta cara uji tetap dan hanya membedakan palang. Hasil lebih tegak pada rancangan gabungan tidak sendirian membuktikan penyebab tunggal.
+P dan Q adalah foto model dari depan dan samping yang memperlihatkan seluruh bidang wajah. R adalah foto model dari depan tetapi sebagian wajah tertutup kartu keterangan. Dalam R, satu mata tidak terlihat. Klaim apa belum dibuktikan oleh R?
 
-## 90. Sulit
+- **A.** Foto R memperlihatkan kartu menutup sebagian wajah.
+- **B.** Satu bagian mata pada R tidak tampak di foto.
+- **C.** R memperlihatkan sudut pandang depan.
+- **D.** Model R pasti tidak memiliki mata yang tertutup kartu.
 
-Wadah P untuk model gantung bermassa 4–6 satuan, Q untuk model gantung paling banyak 3, R untuk model berdiri paling banyak 6. Badan karya bermassa 3, seluruh hiasan tetap bermassa 2, dan alas proses bermassa 4 akan dilepas sebelum pameran. Karya akhir digantung bersama semua hiasan. Pilihan wadah dan massa yang harus dibandingkan ialah ...
+**Kunci: D.** Ketidaklihatan dapat disebabkan oleh halangan. Foto R tidak membuktikan apakah mata yang tertutup benar-benar ada atau tidak.
 
-A. P; massa karya akhir 9 satuan
-B. R; massa karya akhir 9 satuan
-C. Q; massa karya akhir 3 satuan
-D. P; massa karya akhir 5 satuan
+## 89. Sulit — ID 36018
 
-**Kunci: D.** Karya akhir mencakup badan 3 dan hiasan 2, berjumlah 5. Alas 4 hanya untuk proses dan dilepas, sehingga tidak ikut massa pameran. Cara pajang akhir adalah gantung, dan lima termasuk rentang 4–6 pada P. Mengabaikan hiasan memberi tiga, sedangkan memasukkan alas memberi sembilan; keduanya salah memilih bagian yang benar-benar dipajang.
+Rancangan rangka visual P memakai garis tipis pada latar berpola. Versi Q menggunakan garis lebih tebal dan latar lebih polos sekaligus, sehingga bentuk lebih mudah dibaca. Untuk menilai pengaruh tebal garis saja, pasangan pembanding mana tepat?
 
-## 91. Sulit
+- **A.** Dua rancangan berlatar sama, satu garis tipis dan satu lebih tebal.
+- **B.** Dua rancangan dengan tebal garis dan latar sama-sama berbeda.
+- **C.** Dua rancangan bergaris tebal sama dengan latar berbeda.
+- **D.** Pilih Q langsung sebagai bukti bahwa hanya garis menyebabkan perubahan.
 
-Enam bagian model masih terpisah. Tersedia dua penghubung Y dan dua penghubung lurus. Satu Y menyatukan tepat tiga kelompok yang saat itu terpisah; satu lurus menyatukan dua. Penghubung harus dipakai pada seluruh ujungnya dan dapat dipasang pada kelompok yang sudah dirakit. Paket minimum untuk menyatukan semuanya ialah ...
+**Kunci: A.** Perubahan awal mencakup dua unsur. Membandingkan hanya tebal garis sambil menjaga latar tetap dapat menelaah pengaruh satu unsur.
 
-A. 3 penghubung: dua Y dan satu lurus
-B. 3 penghubung: tiga Y
-C. 3 penghubung: satu Y dan dua lurus
-D. 2 penghubung: dua Y saja
+## 90. Sulit — ID 36020
 
-**Kunci: A.** Satu Y mengurangi jumlah kelompok dua: enam menjadi empat, lalu Y kedua menjadi dua. Penghubung lurus terakhir menyatukan keduanya menjadi satu, total tiga. Dua Y saja masih menyisakan dua kelompok; satu Y dan dua lurus juga masih menyisakan dua. Tiga Y melampaui persediaan dan Y terakhir tidak dapat memakai tiga ujung pada hanya dua kelompok tersisa.
+Tiga kategori pameran model digital: P bertema hewan dengan 4–6 unsur tampil, Q bertema hewan dengan paling banyak 3 unsur, R bertema bangunan dengan paling banyak 6 unsur. Karya akhir bertema hewan memuat 3 unsur badan dan 2 unsur hias tambahan yang seluruhnya akan tampil. Empat unsur percobaan awal tidak digunakan. Jika semua unsur tampil dihitung pada kategori, pilihan yang sesuai ialah ...
 
-## 92. Sulit
+- **A.** P, sembilan unsur tampil
+- **B.** R, sembilan unsur tampil
+- **C.** Q, tiga unsur tampil
+- **D.** P, lima unsur tampil
+
+**Kunci: D.** Karya akhir bertema hewan memakai 3+2=5 unsur. Empat unsur yang tidak digunakan tidak masuk hitungan. Lima berada dalam batas 4–6 pada kategori P.
+
+## 91. Sulit — ID 36022
+
+Enam bagian pada diagram rekaan masih terpisah. Satu simbol Y menyatukan tepat tiga kelompok yang saat itu belum terhubung, sedangkan simbol lurus menyatukan dua. Tersedia dua Y dan dua lurus. Semua simbol yang dipakai harus menghubungkan kelompok yang berbeda. Kombinasi minimum agar semua menjadi satu kelompok adalah ...
+
+- **A.** tiga simbol: dua Y dan satu lurus
+- **B.** tiga simbol: tiga Y
+- **C.** tiga simbol: satu Y dan dua lurus
+- **D.** dua simbol: dua Y saja
+
+**Kunci: A.** Satu Y mengurangi jumlah kelompok dua: enam menjadi empat, Y kedua menjadi dua. Satu lurus menghubungkan dua kelompok tersisa. Dua Y saja belum menyatukan semuanya, jadi tiga simbol diperlukan.
+
+## 92. Sulit — ID 36024
 
 Seorang siswa ingin semua sisi model burung mempunyai warna yang dapat dilihat saat pengamat mengelilingi meja. Foto depan menunjukkan dada sudah berwarna; foto belakang memperlihatkan punggung belum, dan satu sisi sayap tertutup penyangga saat difoto. Ringkasan mana tidak melampaui pemeriksaan?
 
-A. semua sisi pasti sudah selesai karena foto depan berwarna
-B. seluruh model pasti belum berwarna karena punggung belum
-C. dada sudah teramati berwarna, punggung perlu ditangani, dan sisi sayap tertutup masih perlu diperiksa
-D. bagian sayap yang tidak terlihat pasti mempunyai warna sama dengan dada
+- **A.** semua sisi pasti sudah selesai karena foto depan berwarna
+- **B.** seluruh model pasti belum berwarna karena punggung belum
+- **C.** dada sudah teramati berwarna, punggung perlu ditangani, dan sisi sayap tertutup masih perlu diperiksa
+- **D.** bagian sayap yang tidak terlihat pasti mempunyai warna sama dengan dada
 
 **Kunci: C.** Tiga status dibedakan: sudah terlihat, diketahui belum, serta belum teramati. Rencana warna seluruh sisi tidak dibuktikan oleh satu foto depan; bagian tertutup juga tidak otomatis sama dengan bagian lain.
 
-## 93. Sulit
+## 93. Sulit — ID 36026
 
-Bukaan penghubung kepala model lebarnya 3 cm dan tingginya 2 cm. Lidah sambungan harus pas pada kedua ukuran. Tanda arah pada lidah wajib tetap tegak sehingga lidah tidak boleh diputar. Tepi kosong boleh diperkecil tetapi bahan tidak boleh ditambah. Ukuran lidah P 4 × 2, Q 2 × 3, R 3 × 1, S 3 × 2 cm, urutan lebar–tinggi. Kandidat yang dapat dipakai ialah ...
 
-A. P langsung dan R setelah diperbesar
-B. Q setelah diperkecil dan R langsung
-C. P setelah diperkecil dan S langsung
-D. Q setelah diputar dan S langsung
 
-**Kunci: C.** P mempunyai tinggi tepat dua dan cukup lebar untuk diperkecil dari empat menjadi tiga. S sudah tepat 3 × 2. Q kurang lebar dan dilarang diputar; R kurang tinggi dan tidak boleh diperbesar dengan tambahan. Kedua ukuran serta batas tindakan harus diuji bersama.
+![Ilustrasi soal](gambar/revisi-rupa3-3d-093-v1.png)
 
-## 94. Sulit
+ Bentuk penghubung pada model digital harus tepat 3 cm lebar dan 2 cm tinggi. Arah tanda pada tiap kartu tidak boleh diputar. Tepi suatu kartu boleh diperkecil, tetapi tidak boleh diperbesar. Kandidat mana dapat memenuhi ukuran?
 
-Miniatur balok berukuran 2 cm × 3 cm × 4 cm. Ia boleh diputar, dengan rusuk model tetap sejajar rusuk ruang yang dimasuki. Kotak pengering P mempunyai ruang dalam tinggi 3, lebar 4, kedalaman 3 cm. Lemari pameran Q tingginya 4, lebarnya 3, kedalamannya 3 cm. Model harus masuk P lalu Q; pada usul awal arah model tidak boleh diubah di antara keduanya. Pernyataan mana tepat?
+- **A.** P langsung dan R setelah diperbesar
+- **B.** Q setelah diperkecil dan R langsung
+- **C.** P setelah diperkecil dan S langsung
+- **D.** Q setelah diputar dan S langsung
 
-A. satu orientasi tinggi 4, lebar 3, kedalaman 2 cocok untuk P dan Q
-B. keduanya tidak dapat memuat model dalam orientasi apa pun karena salah satu ukuran model 4 cm
-C. masing-masing dapat memuat model, tetapi tidak ada satu orientasi yang cocok pada keduanya tanpa perubahan arah
-D. satu orientasi tinggi 2, lebar 4, kedalaman 3 cocok untuk P dan Q
+**Kunci: C.** P berukuran 4×2 cm, sehingga cukup mengurangi lebar satu. S sudah 3×2. Q kurang lebar dan tidak boleh diputar; R kurang tinggi dan tidak boleh diperbesar.
 
-**Kunci: C.** Ukuran empat hanya muat sebagai lebar di P, karena tinggi serta kedalamannya paling banyak tiga. Di Q, ukuran empat hanya muat sebagai tinggi. Kedua kotak masing-masing dapat memuat ukuran dua dan tiga pada arah tersisa, tetapi syarat arah empat bertentangan jika model tidak boleh diputar di antaranya. Rencana perlu mengizinkan perubahan arah atau menyesuaikan ruang.
+## 94. Sulit — ID 36028
 
-## 95. Sulit
+Miniatur digital memiliki ukuran rusuk 2, 3, dan 4 cm. Ruang P memiliki batas tinggi 3, lebar 4, kedalaman 3 cm. Ruang Q memiliki tinggi 4, lebar 3, kedalaman 3 cm. Rusuk miniatur harus sejajar ketiga arah ruang. Jika ingin satu orientasi tetap untuk P dan Q, apa kesimpulannya?
+
+- **A.** Keduanya tidak dapat memuat miniatur dalam orientasi apa pun.
+- **B.** Orientasi tinggi 4, lebar 3, kedalaman 2 cocok untuk keduanya.
+- **C.** Masing-masing dapat memuat miniatur, tetapi tidak ada satu orientasi yang cocok untuk keduanya.
+- **D.** Orientasi tinggi 2, lebar 4, kedalaman 3 cocok untuk keduanya.
+
+**Kunci: C.** Rusuk 4 cm hanya muat sebagai lebar pada P, tetapi hanya sebagai tinggi pada Q. Masing-masing bisa memuat miniatur pada orientasi berbeda, tetapi syarat orientasi tetap tidak dapat terpenuhi.
+
+## 95. Sulit — ID 36030
 
 Model kepala mempunyai dua lubang mata yang harus sama tinggi. Pada pola kertas, tinggi keduanya sudah sama dari tepi bawah. Setelah pola ditempel miring pada badan, mata kanan tampak lebih tinggi terhadap alas meja. Agar menilai sumber kemiringan, pemeriksaan mana paling langsung?
 
-A. bandingkan posisi pola terhadap badan dan alas, karena kesamaan pada pola belum menjamin seluruh pola dipasang tegak
-B. anggap dua lubang pasti berbeda tinggi sejak digambar karena terlihat berbeda terhadap meja
-C. ubah lubang mata kanan pada pola tanpa memeriksa apakah seluruh pola terpasang miring
-D. geser seluruh model ke kiri tanpa mengubah kemiringannya lalu anggap tinggi mata sudah sama
+- **A.** bandingkan posisi pola terhadap badan dan alas, karena kesamaan pada pola belum menjamin seluruh pola dipasang tegak
+- **B.** anggap dua lubang pasti berbeda tinggi sejak digambar karena terlihat berbeda terhadap meja
+- **C.** ubah lubang mata kanan pada pola tanpa memeriksa apakah seluruh pola terpasang miring
+- **D.** geser seluruh model ke kiri tanpa mengubah kemiringannya lalu anggap tinggi mata sudah sama
 
 **Kunci: A.** Acuan tinggi pada pola dan acuan alas meja berbeda jika seluruh pola miring. Perlu memeriksa pemasangan sebelum mengubah rincian yang sudah sama pada pola. Perubahan bentuk lokal belum tentu memperbaiki kemiringan seluruh susunan.
 
-## 96. Sulit
+## 96. Sulit — ID 36032
 
-Miniatur rumah harus tetap beratap tertutup. Uji pandangan menunjukkan benda A di dalam hanya terlihat melalui sisi depan atau kiri; benda B hanya melalui belakang atau kiri. Dinding kiri wajib utuh sebagai penopang; kanan tidak memberi pandangan ke A atau B. Guru boleh membuat jendela sebelum pameran, dan pengunjung tidak boleh menyentuh model. Pilihan jumlah minimum serta letak jendela agar kedua benda terlihat ialah ...
+Pada model rumah digital, benda A hanya tampak dari jendela depan atau kiri; B hanya dari belakang atau kiri. Sisi kiri ditetapkan tanpa jendela sebagai bagian desain. Sisi kanan tidak memberi tampilan A maupun B, dan atap harus tetap tertutup. Berapa jumlah minimum simbol jendela dan di mana letaknya agar kedua benda dapat terlihat?
 
-A. dua jendela, di depan dan belakang
-B. dua jendela, di depan dan kanan
-C. dua jendela, di belakang dan kanan
-D. satu jendela di kiri karena dapat memperlihatkan kedua benda
+- **A.** Dua, di depan dan belakang.
+- **B.** Dua, di depan dan kanan.
+- **C.** Dua, di belakang dan kanan.
+- **D.** Satu, di kiri.
 
-**Kunci: A.** Kiri adalah satu-satunya sisi yang dapat memperlihatkan keduanya sekaligus, tetapi sisi itu tidak boleh dilubangi. Maka A memerlukan depan dan B memerlukan belakang: dua jendela cukup dan satu di sisi yang diizinkan belum cukup. Kanan tidak menggantikan salah satunya. Atap tetap tertutup dan akses dibuat guru sebelum pengunjung datang.
+**Kunci: A.** Kiri merupakan satu-satunya sisi yang menampilkan keduanya sekaligus, tetapi dilarang menurut desain. Depan diperlukan untuk A, belakang untuk B. Kanan tidak membantu. Maka dua jendela model adalah minimum.
 
-## 97. Sulit
+## 97. Sulit — ID 36034
 
 Model pohon mempunyai satu ujung batang yang masih bebas; pangkalnya sudah pada alas. Setiap tambahan cabang bercabang dua dipasang pada satu ujung bebas lama: ujung lama tertutup dan muncul dua ujung bebas baru. Enam tambahan cabang dibuat demikian. Sesudah itu dua ujung bebas disatukan menjadi satu lengkung tertutup, tanpa ujung bebas baru. Jika tiap ujung yang masih bebas diberi satu daun, berapa daun diperlukan?
 
-A. 12 daun
-B. 5 daun
-C. 13 daun
-D. 7 daun
+- **A.** 12 daun
+- **B.** 5 daun
+- **C.** 13 daun
+- **D.** 7 daun
 
 **Kunci: B.** Setiap tambahan menggunakan satu ujung lalu memberi dua, jadi banyak ujung bebas bertambah satu. Dari satu awal, enam tambahan membuat tujuh ujung. Menyatukan dua ujung pada lengkung menutup keduanya tanpa ujung baru, menyisakan lima. Menghitung dua ujung baru saja akan melupakan ujung lama yang digunakan.
 
-## 98. Sulit
+## 98. Sulit — ID 36036
 
-Model menara tersusun dari badan setinggi 8 cm dan atap 4 cm. Atap masuk ke badan sedalam 1 cm saat disambung. Alas setinggi 2 cm dipasang di bawah dan tidak masuk ke badan. Berapa tinggi keseluruhan dari bawah alas sampai ujung atap?
 
-A. 13 cm
-B. 11 cm
-C. 14 cm
-D. 15 cm
 
-**Kunci: A.** Jika hanya dijumlah, 2 + 8 + 4 = 14 cm. Bagian atap 1 cm berada di dalam badan, sehingga terhitung ganda pada tinggi luar. Tinggi keseluruhan 14 − 1 = 13 cm. Alas tetap dihitung penuh karena tidak saling masuk dengan badan.
+![Ilustrasi soal](gambar/revisi-rupa3-3d-098-v1.png)
 
-## 99. Sulit
+ Pada model ruang, badan menara setinggi 8 cm, atap setinggi 4 cm. Dalam diagram, 1 cm dari bagian bawah atap bertumpang tindih dengan badan. Alas 2 cm berada di bawah badan tanpa tumpang tindih. Berapa tinggi tampak keseluruhan?
+
+- **A.** 13 cm
+- **B.** 11 cm
+- **C.** 14 cm
+- **D.** 15 cm
+
+**Kunci: A.** Jumlah jika tanpa tumpang tindih ialah 2+8+4=14. Satu sentimeter yang dipakai bersama terhitung dua kali dalam penjumlahan, jadi tinggi total 14−1=13 cm.
+
+## 99. Sulit — ID 36038
 
 Sebuah model dipasang pada alas putar. Pada awal, kepala menghadap utara dan ekor selatan. Alas diputar seperempat searah jarum jam, lalu model diputar setengah putaran relatif terhadap alas yang sudah berhenti. Arah akhir kepala dan ekor ialah ...
 
-A. kepala timur, ekor barat
-B. kepala utara, ekor selatan
-C. kepala selatan, ekor utara
-D. kepala barat, ekor timur
+- **A.** kepala timur, ekor barat
+- **B.** kepala utara, ekor selatan
+- **C.** kepala selatan, ekor utara
+- **D.** kepala barat, ekor timur
 
 **Kunci: D.** Putaran pertama membawa kepala timur dan ekor barat. Setengah putaran berikutnya membalik keduanya menjadi kepala barat dan ekor timur. Acuan ruang tetap, dan putaran kedua diterapkan pada hasil pertama, bukan mengulang dari arah awal.
 
-## 100. Sulit
+## 100. Sulit — ID 36040
 
 Empat miniatur berbeda—rumah, burung, pohon, kolam—mengisi empat tempat berjajar, masing-masing sekali. Rumah harus di salah satu ujung, burung tepat di sebelah rumah dan menghadap rumah; burung boleh diputar menghadap kiri atau kanan. Dua tempat lain diisi pohon dan kolam. Pohon boleh memakai daun hijau atau cokelat. Jika susunan tempat, arah burung, atau warna pohon berbeda dihitung berbeda, berapa rancangan memenuhi semua syarat?
 
-A. 8 rancangan
-B. 24 rancangan
-C. 12 rancangan
-D. 16 rancangan
+- **A.** 8 rancangan
+- **B.** 24 rancangan
+- **C.** 12 rancangan
+- **D.** 16 rancangan
 
 **Kunci: A.** Rumah mempunyai dua pilihan ujung. Pada tiap pilihan, letak burung di tetangganya dan arah hadapnya sudah dipaksa menuju rumah. Pohon dan kolam dapat bertukar pada dua tempat tersisa, memberi dua susunan. Masing-masing mempunyai dua pilihan warna pohon. Total 2 × 2 × 2 = 8; arah burung tidak memberi faktor dua lagi karena hanya satu arah memenuhi pada tiap letak.

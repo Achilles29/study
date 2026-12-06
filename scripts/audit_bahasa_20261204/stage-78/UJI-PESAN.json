@@ -1,0 +1,156 @@
+{
+  "status": "passed",
+  "count": 37,
+  "plan_sha256": "e48883f9170f39d678f4c5e9aa49c8632b2e0d3d89d16e087e9662d47eeff474",
+  "scope": "Selected reference readings of explicit facts, visual selections, role counts and time constraints. Semantic courtesy and safety were reviewed editorially.",
+  "checks": {
+    "3": {
+      "answer": "Q",
+      "proof": "wait for current reader"
+    },
+    "5": {
+      "answer": "Maaf, maksudku buku nomor 3, bukan nomor 2.",
+      "proof": "correct old2/new3 explicitly"
+    },
+    "6": {
+      "answer": "R",
+      "proof": "object and tomorrow"
+    },
+    "12": {
+      "answer": "P",
+      "proof": "specified recipient"
+    },
+    "15": {
+      "answer": "Ya, aku membawa buku merah.",
+      "proof": "red book visible"
+    },
+    "18": {
+      "answer": "Bima",
+      "proof": "first pending turn"
+    },
+    "21": {
+      "answer": "Q",
+      "proof": "question about shape"
+    },
+    "27": {
+      "answer": "membaca ulang draf",
+      "proof": "draft exists, reread pending"
+    },
+    "30": {
+      "answer": "S",
+      "proof": "specific help"
+    },
+    "31": {
+      "answer": "Di pengumuman guru tertulis Jumat. Mari kita cek lagi.",
+      "proof": "teacher Friday vs group Thursday"
+    },
+    "34": {
+      "answer": "Q",
+      "proof": "reason relates to readability"
+    },
+    "37": {
+      "answer": "Dita, apakah kamu ingin membantu memeriksa judul?",
+      "proof": "one role available"
+    },
+    "40": {
+      "answer": "Aku tidak membawa buku cerita.",
+      "proof": "Rani has no book per stem"
+    },
+    "42": {
+      "answer": "Mari hitung kembali dua benda dan satu benda. Jumlahnya tiga.",
+      "proof": "2+1=3"
+    },
+    "45": {
+      "answer": "S",
+      "proof": "new number and explicit correction"
+    },
+    "47": {
+      "answer": "R",
+      "proof": "recipient and page"
+    },
+    "49": {
+      "answer": "Q",
+      "proof": "one title question"
+    },
+    "52": {
+      "answer": "Menurut jadwal guru, menggambar hari Rabu.",
+      "proof": "Wednesday per teacher schedule"
+    },
+    "55": {
+      "answer": "ganti salah satu giliran Tio menjadi Rani",
+      "proof": "duplicate and missing participant"
+    },
+    "57": {
+      "answer": "R",
+      "proof": "request and before departure"
+    },
+    "60": {
+      "answer": "S",
+      "proof": "greeting, exact book, permission"
+    },
+    "61": {
+      "answer": "R",
+      "proof": "greeting, page5, one question"
+    },
+    "62": {
+      "answer": "Tio",
+      "proof": "pending first turn"
+    },
+    "64": {
+      "answer": "Q",
+      "proof": "known and unknown date"
+    },
+    "66": {
+      "answer": "Maaf, bukunya nomor 4, bukan 2. Tetap dibawa hari Rabu.",
+      "proof": "change number only"
+    },
+    "67": {
+      "answer": "S",
+      "proof": "actual clipped word plus constructive correction; title and image intact"
+    },
+    "70": {
+      "answer": "P",
+      "proof": "recipient, time, purpose"
+    },
+    "73": {
+      "answer": "bawa buku gambar besok",
+      "proof": "combine initial date and clarified object"
+    },
+    "75": {
+      "answer": "Ayo Membaca",
+      "proof": "one-to-three-word invitation"
+    },
+    "76": {
+      "answer": "Dita",
+      "proof": "must speak after Dita"
+    },
+    "78": {
+      "answer": "Bima — membaca",
+      "proof": "only unfilled agreed role"
+    },
+    "79": {
+      "answer": "Q",
+      "proof": "two distinct time slots each"
+    },
+    "82": {
+      "answer": "R",
+      "proof": "correct due day, no unrelated private story"
+    },
+    "85": {
+      "answer": "S",
+      "proof": "two accurate statuses"
+    },
+    "88": {
+      "answer": "R, P, Q",
+      "proof": "read, verify, then inform"
+    },
+    "95": {
+      "answer": "R",
+      "proof": "four stated constraints"
+    },
+    "97": {
+      "answer": "tukar peran Tio dan Dita, tanpa mengubah dua peran lain",
+      "proof": "swap two consenting people"
+    }
+  }
+}

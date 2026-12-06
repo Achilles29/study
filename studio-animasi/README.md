@@ -3,18 +3,18 @@
 Studio animasi 3D mandiri untuk konten promosi. Pintu masuk pada instalasi ini:
 **https://www.projectpintar.com/studio/**.
 
-[Pilot edisi 03 yang sudah dirender](https://www.projectpintar.com/studio/assets/video/project-pintar-diskon-portrait.mp4?v=3)
+[Video arsip edisi 03](https://www.projectpintar.com/studio/assets/video/project-pintar-diskon-portrait.mp4?v=3)
 tersedia dalam 480×854, H.264/AAC, 30 fps. Hasil ini sudah didekode ulang dan
 diperiksa dengan FFprobe; rincian ada di `../docs/studio-animasi/revision-3/video-verification.json`.
 
-## Isi edisi 03
+## Isi edisi 05
 
 - Rumah Pintar berupa diorama 3D, panggung melingkar, rumah, rak buku, tanaman, lampu dan dua suasana.
 - Lima maskot resmi: Pijar, Cipta, Tegar, Rukun, Waskita. Referensi visual tetap berasal dari `../assets/branding/profil/`; sifat dan kutipannya mengikuti `branding_helper.php`.
 - Dua tokoh manusia baru: Bima dan Nara.
-- Episode “Diskon kok tidak sama?”, sembilan adegan, 31,21 detik. Perhitungan: Rp100.000 → Rp50.000 → Rp40.000; total potongan 60%.
+- Episode “Diskon kok tidak sama?”, sepuluh adegan termasuk hook, 41,95 detik. Perhitungan: Rp100.000 → Rp50.000 → Rp40.000; total potongan 60%.
 - Pratinjau bersuara, seek, pause, kamera adegan, gerakan, jelajah dengan drag/zoom, senja/malam, foto PNG, subtitle SRT, dan skenario JSON.
-- Video 16:9, 9:16, 1:1; pilihan resolusi 480, 720, 1080; 30 fps. MP4 H.264 + AAC jika didukung browser, WebM VP9 + Opus dengan ekstensi yang benar sebagai fallback.
+- Video 16:9, 9:16, 1:1; pilihan resolusi 360, 480, 720, 1080; 30 fps. MP4 H.264 + AAC jika didukung browser, WebM VP9 + Opus dengan ekstensi yang benar sebagai fallback.
 - Ekspor per frame; dialog, musik dan subtitle menjadi bagian file hasil. Audio di pratinjau dan ekspor berasal dari buffer campuran yang sama.
 
 ## Batas pemisahan dari aplikasi belajar
@@ -28,8 +28,8 @@ migrasi, tidak memiliki endpoint penulisan server, dan tidak mempublikasikan kon
 ke media sosial. Controller melepaskan kunci sesi sebelum menyajikan aset.
 
 Pengaturan hanya tersimpan pada `localStorage` dengan kunci
-`projectpintar.studio.v3`. Skenario yang diimpor hanya boleh mengubah kamera dan
-gerakan sembilan adegan yang dikenal, format dan cahaya; tidak dapat memasukkan
+`projectpintar.studio.v5`. Skenario yang diimpor hanya boleh mengubah kamera dan
+gerakan dan ekspresi adegan yang dikenal, format dan cahaya; tidak dapat memasukkan
 JavaScript, URL audio atau aset baru. Berkas sumber, node_modules dan alat produksi
 tidak disajikan oleh controller.
 
@@ -43,7 +43,7 @@ npm test
 ```
 
 Jangan memakai perintah build dari direktori aplikasi utama untuk studio ini.
-Build hanya menyusun `src/main.js` ke `assets/studio.js` beserta chunk lokal dan
+Build hanya menyusun `src/main.js` ke `assets/studio-v5.js` beserta chunk lokal dan
 lisensi dependensi. Aset audio dan episode tidak dihapus saat build. Bundle hasil
 build dan paket audio disertakan agar server PHP tidak perlu menjalankan Node.
 
@@ -62,7 +62,7 @@ Pemetaan sumber:
 | `src/performance.js` | Waktu ujaran, transisi gestur, respons pendengar. |
 | `src/surfaces.js` | Peta warna, roughness, dan normal prosedural. |
 | `src/photo.js` | Path tracing foto PNG dengan HDR dan pembatalan. |
-| `tools/generate_conversation_audio.py` | Sintesis, pemangkasan jeda, waktu kata, dan staging episode baru. |
+| `tools/generate_voice_v5.py` | Produksi/cache tujuh identitas suara, contoh per tokoh, hook dan dialog. |
 
 Pratinjau statis lokal bisa disajikan dari **root study** agar gambar profil tetap
 terbaca, misalnya `python3 -m http.server 8126 --bind 127.0.0.1 --directory
@@ -71,13 +71,19 @@ selesai. URL produksi `/studio/` memakai controller terpisah.
 
 ## Audio
 
-Dialog memakai suara neural Indonesia Ardi dan Gadis, tanpa manipulasi pitch. Edisi 03 menampilkan percakapan Bima, Nara, dan Pijar; empat maskot lain tetap tersedia di panggung dan menu karakter. Jeda sunyi panjang dipangkas dengan mempertahankan sampel ujaran. Musik diturunkan, dan waktu kata/energi mulut mengikuti WAV yang sama. Generasi menggunakan client komunitas `edge-tts` ke layanan online Microsoft Edge; bukan Azure API. WAV, durasi, dan envelope mulut disimpan lokal. Pemutaran dan ekspor **tidak memanggil** TTS atau layanan video. Musik merupakan komposisi pentatonik prosedural asli.
+Setiap tokoh sekarang mempunyai **voice ID berbeda**. Bima tetap Ardi, Nara tetap Gadis, Pijar Emma Multilingual, Cipta Ava Multilingual, Tegar Brian Multilingual, Rukun William Multilingual, dan Waskita Andrew Multilingual. Semua memakai layanan Edge yang sudah digunakan, bukan integrasi layanan berbayar baru. Bahasa rekaman tetap Indonesia; suara multilingual diperiksa lewat sampel, penanda kata dan ASR lokal. Kelayakan aksen dan pembawaan tetap memerlukan review dengar.
+
+Pilih kartu karakter lalu **Dengar** untuk memutar contoh suaranya, termasuk empat maskot yang tidak berbicara dalam episode ini. Mulut mengikuti envelope rekaman selama contoh diputar dan kembali diam saat dihentikan. Pemutaran episode/ekspor tetap memakai rekaman lokal tanpa memanggil TTS.
 
 ```sh
-/path/to/isolated-venv/bin/python tools/generate_conversation_audio.py --cache /path/to/private-audio-cache
+STUDIO_AUDIO_CACHE=/path/to/private-audio-cache /path/to/isolated-venv/bin/python tools/generate_voice_v5.py --profiles --episode
+python3 tools/direct-diskon-v5.py
+STUDIO_ASR_MODEL=/path/to/existing/local-model /path/to/asr-venv/bin/python tools/review_voice_v5.py
 ```
 
-Generator membutuhkan `edge-tts`, FFmpeg dan jaringan saat membuat rekaman baru. Hash input menghindari generasi ulang teks/voice/settings yang sama. Generator menulis episode ke `../docs/studio-animasi/revision-3/diskon-staged.json`; setelah diperiksa, salin ke `episodes/diskon.json`. `tools/generate_audio.py` adalah generator Piper lama untuk arsip; jangan menjalankannya untuk edisi 03.
+Jalankan alat produksi pada salinan kerja. `voices/cast.json` menjadi sumber identitas dan contoh teks; `tools/voice_pipeline.py` menangani cache, word boundary, envelope, dan normalisasi. Generator membutuhkan client `edge-tts` yang sudah tersedia, FFmpeg, serta jaringan hanya untuk rekaman yang belum tercache. Cache disimpan di luar web. `../docs/studio-animasi/revision-5/diskon-staged.json` adalah hasil suara sebelum arahan visual ditambahkan. Tidak ada perubahan pitch, time stretch, atau pemangkasan jeda internal.
+
+Naskah pelafalan ditulis sebagai frasa percakapan utuh, tanpa koma yang menyisipkan jeda pada “Oh jadi…” atau “Yuk coba…”. Titik/pertanyaan tetap digunakan saat memang ada pergantian gagasan. Hook Bima menghadap penonton selama 5,06 detik sebelum masuk percakapan. Subtitle, reaksi, serta demonstrasi mengikuti waktu kata yang baru.
 
 Dokumen [riset revisi 2](../docs/studio-animasi/revision-2/RISET-DAN-KEPUTUSAN.md) memuat sumber desain, perbandingan suara, keputusan dan batas penilaian. [Atribusi](ATTRIBUTION.md) mencatat asal aset. Menu **Dengar** memutar satu dialog. Karakter dibangun ulang dengan wajah yang mengikuti permukaan kepala, bentuk spesies berbeda, serta rambut manusia yang menyatu. Mulut mengikuti energi rekaman dan kembali diam saat jeda.
 
@@ -131,3 +137,36 @@ fisik atau penilaian artistik pemilik brand.
 - Hasil riset/aset/uji berada di `../docs/studio-animasi/revision-3/`.
 
 Referensi pengguna: [video Send Sendi Kurniawan](https://www.facebook.com/share/r/1HMQ5Xnv7E/?mibextid=wwXIfr). Tiga arahan pada keterangannya diterapkan sebagai variasi material, foto dengan pantulan cahaya, serta kamera setinggi mata. Identitas dan gaya mainan maskot dipertahankan.
+
+## Revisi 4: standar produksi dan arahan yang dapat dipakai ulang
+
+[Standar produksi animasi dan suara](../docs/studio-animasi/STANDAR-PRODUKSI.md)
+menjelaskan alur A/B → pemilihan pembawaan → timing → akting/kamera → ekspor.
+Kandidat final memakai pembawaan B yang dipilih pengguna, 44,06 detik, dengan
+potongan acuan 12,47 detik. Kandidat MP4 tetap berupa draf lokal; tautan video
+arsip edisi 03 tidak diganti otomatis.
+
+- `src/direction.js`: validasi/adaptasi data episode, cue kata, kamera per rasio,
+  dan keadaan counter. Tidak menggunakan nomor shot atau angka diskon di mesin.
+- Ekspresi, reaksi, gestur, penekanan dan arah pandang kini merupakan arahan data.
+  Kamera memakai cut/hold atau move eksplisit. Posisi tokoh tidak diinterpolasi
+  melintasi lantai; perubahan blocking memerlukan cut.
+- Detail counter memperlihatkan pengurangan/sorotan. Subtitle frasa diperbesar
+  pada 1:1 dan disinkronkan dengan penanda kata; SRT mengikuti cue yang sama.
+- Resep v1 masih diterima, resep v2 menambahkan ekspresi. Impor tidak dapat
+  memasukkan kode, asset URL, atau dialog baru.
+- Ekspor dapat memilih episode lengkap, adegan aktif, atau potongan acuan;
+  resolusi 360p ditambahkan untuk iterasi. Campuran audio diambil dari buffer
+  preview yang sama, dengan ducking musik saat dialog.
+
+Generator lama tetap disimpan untuk arsip. Untuk v4, gunakan
+`tools/generate_voice_v4.py` dan `tools/select_voice_v4_b.py`, lalu
+`tools/direct-diskon.py` untuk menambahkan arahan ke hasil audio staging.
+Periksa argumen `--help` pada generator sebelum menjalankannya; cache berada
+di luar public web. Laporan pengujian, provenance dan pilihan B ada di
+`../docs/studio-animasi/revision-4/`. Penilaian ASR/sinyal bukan penilaian dengar
+subjektif; kandidat final tetap perlu ditinjau dengan speaker HP sebelum rilis.
+
+## Revisi 5: suara tiap tokoh dan hook
+
+Rincian di [hasil revisi 5](../docs/studio-animasi/revision-5/HASIL.md). Episode penuh 41,95 detik; pembuka + percakapan 12,95 detik; potongan demonstrasi 11,39 detik. Pilihan ekspor menambahkan pembuka. Pengaturan v4 tidak dihapus; v5 memakai kunci baru. Impor resep sembilan shot lama mengisi hook opsional dengan arahan bawaannya, dan tetap menolak kehilangan shot utama. Validator menolak voice ID ganda, dialog dengan suara yang tidak cocok, dan aset contoh suara dari URL bebas.

@@ -1,0 +1,40 @@
+61|Nia ke 1, Oki ke 6, Rafi ke 7; total 5 petak|Tiga awal (2,3,8) dipasangkan ke permutasi (1,6,7). Minimum jumlah selisih mutlak adalah 5, pilihan ini unik.
+62|10 tanda|Tiga garis punya tiga titik nonpusat masing-masing yang tidak tumpang, ditambah satu pusat, total 10.
+63|2 tanda: A2 dan C3|Orbit sudut memerlukan C3, orbit tengah atas-bawah memerlukan A2. Tidak ada orbit lain terisi sebagian.
+64|2 petak|Lebar isi 11−1−2=8; 3 sela bulat maksimal dua. Kedalaman isi 9−2−1=6 cukup untuk dua sela.
+65|6|Empat nama memberi enam pasangan; membalik urutan semua memerlukan satu inversi tiap pasangan, enam pertukaran bertetangga.
+66|12|Posisi1 tetap Nia; dua tempat A tersisa dapat diisi dua cara, tiga B mempunyai enam permutasi, total12.
+67|Hitungan 2|Pada animasi T dilalui A hitungan1, C hitungan2, B perlu satu sebelum T. Mulai2 mencapai T3 dan akhir4.
+68|3|Dua kartu harus berpindah dan tujuan keduanya awalnya terisi. Gunakan tempat kosong sebagai selingan, memerlukan tiga gerakan.
+69|kiri 1 dan 4; kanan 2 dan 3|Pasangan berbeda berjumlah lima hanya 1/4,2/3; minimum kiri1 lebih kecil daripada kanan2.
+70|7|Pada kisi gambar, jarak minimum A1 ke C2 tiga; C2 ke A4 empat. Ada rangkaian tujuh langkah yang tidak masuk A2/A3.
+71|3 dan 5|Dua himpunan kolom masing-masing tiga dapat berimpit seluruhnya (3) atau mencakup lima kolom maksimal.
+72|C|Derajat ganjil terdapat A dan C saja; lintasan memakai lima sisi sekali yang dimulai A harus berakhir C.
+73|Tidak; perjalanan ke C3 selalu berjumlah genap, dari 4 langkah terpendek lalu tambahan berpasangan|Jumlah koordinat paritas sama bagi A1 dan C3, tiap langkah membalik paritas. Waktu ganjil lima mustahil.
+74|A–C–A–B–C–A; 5 hitungan|B paling awal pada3 membutuhkan dua langkah awal kembali A, lalu B; kembali A dari B membutuhkan dua tambahan.
+75|C4, D2, A1|Refleksi pada 4×4 memberi (r,5-c), rotasi searah menghasilkan (5-c,5-r); terapkan pada P,Q,R.
+76|3|Tiga kartu terpisah minimal satu kosong dalam lima tempat memaksa 1,3,5. Tiga dari enam permutasi menempatkan Nia lebih awal Oki.
+77|3|Enumerasi pasangan sisi tanpa tumpang: tiga tegak, dua mendatar kiri dan satu tegak kanan, atau tegak kiri dan dua mendatar kanan.
+78|6|Pemilihan kolom yang belum digunakan pada tiap baris menghasilkan 3×2×1=6 kumpulan.
+79|19 dan 17|24 sisi per enam petak terpisah dikurangi lima sisi bersama pada 1×6 atau tujuh pada 2×3 memberi 19/17.
+80|A–C–B|Pergerakan siklik tanpa menyalip hanya dapat menghasilkan rotasi ABC, BCA, CAB. ACB bukan rotasi.
+81|P dan Q; 8 petak|Jumlah perkomponen P+Q (3,3,1,1) memenuhi 1..3 dengan total8; pasangan sah lain R+S total11.
+82|2 belokan|Dua ruas dengan satu belokan hanya melewati tepi atas/kanan atau kiri/bawah dan tidak B3; tiga ruas yang lewat kolom3 memenuhi.
+83|2 pasangan|Setiap dari dua Biru menyumbang paling banyak dua pasangan berbeda warna, maksimum empat dari enam sehingga sisa minimal dua.
+84|4|Dua titik pada sumbu B3/D3 ditambah satu dari tiga pasangan samping, atau dua pasangan samping B/D, total empat.
+85|putar B; lebar B menjadi 2 dan dalamnya 3|Lebar semula 2+3+4+2=11; rotasi B menjadikannya10, kedalaman 3. Rotasi C berkedalaman4 melanggar.
+86|9 petak, berakhir C|Seluruh cabang harus dikunjungi. Biaya dua arah 12, hilangkan kepulangan cabang terakhir yang paling panjang 3, hasil9.
+87|3 petak; 3 pilihan|Sela total10, tiga sela bulat minimum terbaik3. Satu sela harus4 dan dua sela3, terdapat tiga permutasi.
+88|A1|Kolom tengah lengkap; dua tanda luar masing-masing pada baris A/C dan kolom1/3, sehingga hanya A1+C3 atau A3+C1.
+89|P=1, Q=2, R=1 kartu|Cadangan di tengah dapat mengisi sisi mana pun dalam satu langkah dan tetap menyisakan satu di tengah.
+90|3 garis|Graf kertas memiliki tiga jalur sisi-terpisah dari A ke C, masing-masing harus terputus. Tiga penghapusan pada A mencukupi.
+91|1 atau 5|Coba setiap k 1..5, susunan k,k+2,k+5; k2 mengenai4, k3 mengenai8, k4 mengenai4; k1/k5 sah.
+92|8 tanda|Dua refleksi pada kisi genap membentuk orbit empat titik berbeda; jumlah wajib kelipatan empat, hanya8 pada opsi.
+93|12 petak; 5 pilihan titik|Jumlah jarak ke1/9 minimal8 pada intervalnya, dan ke3/7 minimal4 pada interval 3..7; irisan lima titik, total12.
+94|8|Semua susunan enam perpindahan tiga kanan dan tiga bawah ada20; yang melalui B2 adalah 2 cara masuk dan6 cara meneruskan=12; sisa8.
+95|B1|Empat citra B1 adalah B1,B3,A2,C2. Titik sudut A1/A3 memiliki dua, titik pusat satu.
+96|2 langkah; 2 rencana|Semua perlu dua sisi untuk ke seberang dan tidak boleh diam dalam dua langkah; perpindahan yang sah seragam arah, dua kemungkinan.
+97|Tiba hitungan 5; 3 perpindahan dan 2 diam.|Rute langsung tiga perpindahan, B2 baru tersedia3, tiba5. Tanpa B2 memerlukan lima perpindahan, sehingga pada waktu sama 3 gerak lebih sedikit.
+98|36|Pulangan empat langkah dibagi dua pasang horizontal, dua pasang vertikal, atau satu dari masing-masing arah; 6+6+24=36.
+99|A3 dan C1|Truth table A1 111, A3 101, C1 011, C3 000; tepat dua benar pada A3 dan C1.
+100|Hitungan 1 dan 4|Kartu O harus meninggalkan A2 saat N tiba1; C2 ditempati R pada3 sehingga O harus menunda perpindahan kedua sampai4.

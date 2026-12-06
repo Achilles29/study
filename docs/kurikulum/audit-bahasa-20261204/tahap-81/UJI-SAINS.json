@@ -1,0 +1,188 @@
+{
+  "status": "passed",
+  "count": 45,
+  "plan_sha256": "6b55636b33a8b3be0abdd4eb135775b96aaaad2c6af5fa9fc09c4720bb880527",
+  "scope": "Selected visual classification, count, order and measurement constraints; macrobiology fact and editorial readings separate.",
+  "checks": {
+    "2": {
+      "answer": "R",
+      "proof": "R only animal"
+    },
+    "6": {
+      "answer": "C",
+      "proof": "source card C snail"
+    },
+    "11": {
+      "answer": "Q",
+      "proof": "Q two animals"
+    },
+    "14": {
+      "answer": "S",
+      "proof": "only bench"
+    },
+    "17": {
+      "answer": "R dan S",
+      "proof": "exact two nonliving as pair fixes prior double key"
+    },
+    "20": {
+      "answer": "P lalu Q",
+      "proof": "chick then big chicken"
+    },
+    "23": {
+      "answer": "daun",
+      "proof": "2 to 3 leaves"
+    },
+    "26": {
+      "answer": "P",
+      "proof": "pepper plant"
+    },
+    "29": {
+      "answer": "Pot A",
+      "proof": "old diagram A taller stem"
+    },
+    "31": {
+      "answer": "Q",
+      "proof": "stem only not floor height"
+    },
+    "34": {
+      "answer": "P dan R",
+      "proof": "checked P/R"
+    },
+    "37": {
+      "answer": "R",
+      "proof": "one animal, one plant, one nonliving"
+    },
+    "39": {
+      "answer": "tinggi batang bertambah dua sentimeter",
+      "proof": "2"
+    },
+    "40": {
+      "answer": "P",
+      "proof": "rooted plant, not paper"
+    },
+    "43": {
+      "answer": "P",
+      "proof": "2 to 3 leaves vs same plant different platform"
+    },
+    "46": {
+      "answer": "A dan C",
+      "proof": "same soil baseline"
+    },
+    "49": {
+      "answer": "Q dan R",
+      "proof": "paper book and rabbit"
+    },
+    "52": {
+      "answer": "batang dan daun",
+      "proof": "source card visible"
+    },
+    "53": {
+      "answer": "P saja",
+      "proof": "leaf2->4; pot count not growth"
+    },
+    "56": {
+      "answer": "Q",
+      "proof": "toy animal as nonliving"
+    },
+    "59": {
+      "answer": "posisi tercatat berubah sekali lalu sama pada dua gambar terakhir",
+      "proof": "P,Q,Q; no actual path inference"
+    },
+    "61": {
+      "answer": "P, R, dan T",
+      "proof": "P,R,T"
+    },
+    "62": {
+      "answer": "pohon dan bola",
+      "proof": "living stationary + nonliving movement, two-way rule counterexamples"
+    },
+    "63": {
+      "answer": "jumlah daun yang terlihat bertambah satu; jumlah seluruh daun minggu kedua belum diketahui",
+      "proof": "5-4=1 visible; occlusion"
+    },
+    "64": {
+      "answer": "Q",
+      "proof": "deltas2,4,1,3"
+    },
+    "66": {
+      "answer": "R, P, Q",
+      "proof": "time and leaves"
+    },
+    "68": {
+      "answer": "S",
+      "proof": "1+1+2, no imitation"
+    },
+    "69": {
+      "answer": "angka kedua lebih besar tiga, tetapi pertumbuhan batang belum dapat dihitung",
+      "proof": "9-6=3, unlike baselines"
+    },
+    "71": {
+      "answer": "R",
+      "proof": "both increase, final <=8"
+    },
+    "73": {
+      "answer": "Q",
+      "proof": "new leaf grown, no externally attached leaf"
+    },
+    "77": {
+      "answer": "dua",
+      "proof": "tree repeated and bird repeated"
+    },
+    "79": {
+      "answer": "Q",
+      "proof": "increase and monotonic"
+    },
+    "81": {
+      "answer": "tiga makhluk hidup dan tiga benda tak hidup",
+      "proof": "(3, 3)"
+    },
+    "82": {
+      "answer": "P",
+      "proof": "same measurement origin and +2"
+    },
+    "83": {
+      "answer": "batang bertambah dua sentimeter; daun tetap tidak meniadakan pertumbuhan",
+      "proof": "(2, 0)"
+    },
+    "86": {
+      "answer": "total bertambah satu; makhluk hidup bertambah dua",
+      "proof": "(1, 2)"
+    },
+    "88": {
+      "answer": "R dan P",
+      "proof": "living growth+nutrition then powered replica"
+    },
+    "90": {
+      "answer": "Q, R, S",
+      "proof": "ascending dates and required leaves"
+    },
+    "92": {
+      "answer": "S",
+      "proof": "growth + self movement"
+    },
+    "94": {
+      "answer": "C dan D",
+      "proof": "balloon and replica bird refute"
+    },
+    "95": {
+      "answer": "R",
+      "proof": "two same-plant growth observations, actual animal movement"
+    },
+    "96": {
+      "answer": "keduanya bertambah satu daun",
+      "proof": "(1, 1)"
+    },
+    "97": {
+      "answer": "angka perubahan sama, tetapi hanya Q mencatat pertumbuhan makhluk hidup",
+      "proof": "(2, 2)"
+    },
+    "98": {
+      "answer": "P satu, Q dua",
+      "proof": "(1, 2)"
+    },
+    "100": {
+      "answer": "R, Q, P",
+      "proof": "growth, powered toy, seed uncertain"
+    }
+  }
+}

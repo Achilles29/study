@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "d69e522fce5c27274d882335c7a81f9c854718668fa685fec39b69549a1df233",
+  "scope": "Independent reasoning and bounded enumeration for all forty difficult items; elementary AI literacy and fictional examples, editorial calibration only.",
+  "records": [
+    {
+      "number": 61,
+      "id": 56562,
+      "key": "B",
+      "answer": "masukan sama tidak membedakan dua isi yang menuntut jawaban berbeda",
+      "reason": "Two different underlying contents yield identical given image; deterministic output cannot guarantee both."
+    },
+    {
+      "number": 62,
+      "id": 56564,
+      "key": "D",
+      "answer": "hitungan akhir cocok, tetapi pengenalan katanya tetap keliru",
+      "reason": "Equal length masks recognition error."
+    },
+    {
+      "number": 63,
+      "id": 56566,
+      "key": "C",
+      "answer": "Q, karena P tidak memenuhi syarat pertama",
+      "reason": "Mandatory pair precedes overall count; only Q eligible."
+    },
+    {
+      "number": 64,
+      "id": 56568,
+      "key": "A",
+      "answer": "U",
+      "reason": "Only U requires both capabilities in same model; neither established both."
+    },
+    {
+      "number": 65,
+      "id": 56570,
+      "key": "B",
+      "answer": "Gambar lama mendukung jumlah saat edisi pertama, bukan memastikan jumlah edisi terbaru.",
+      "reason": "Prior edition count two does not determine later changes."
+    },
+    {
+      "number": 66,
+      "id": 56572,
+      "key": "D",
+      "answer": "X lalu Y, dua langkah",
+      "reason": "Assistive classroom conversion photo→text→audio, no single available direct conversion."
+    },
+    {
+      "number": 67,
+      "id": 56574,
+      "key": "C",
+      "answer": "jawaban pasti tidak tepat untuk sendok, walau sistem menjalankan aturan pilihannya",
+      "reason": "Allowed output classes exclude correct category."
+    },
+    {
+      "number": 68,
+      "id": 56576,
+      "key": "D",
+      "answer": "keduanya tidak dapat sama-sama tepat pada hasil keempat jika hanya satu bilangan benar",
+      "reason": "Distinct answers 6 and7 cannot both equal unique reference."
+    },
+    {
+      "number": 69,
+      "id": 56578,
+      "key": "C",
+      "answer": "Urutan tahun penerbitan yang bertentangan dengan syarat.",
+      "reason": "Specified second edition must follow first; reported years reversed."
+    },
+    {
+      "number": 70,
+      "id": 56580,
+      "key": "D",
+      "answer": "pemeriksaan hanya membandingkan dua tulisan, bukan tulisan dengan gambar asli",
+      "reason": "Diagram three stars vs erroneous four and copy four; copying agreement not source accuracy."
+    },
+    {
+      "number": 71,
+      "id": 56582,
+      "key": "A",
+      "answer": "bentuk badan dan kemampuan pengenalan perlu dibedakan; roda tidak menentukan ada tidaknya kemampuan itu",
+      "reason": "Physical form not proof of recognition capability."
+    },
+    {
+      "number": 72,
+      "id": 56584,
+      "key": "A",
+      "answer": "P saja.",
+      "reason": "P preserves aggregate and choice without contradiction; Q alters distribution R alters choice."
+    },
+    {
+      "number": 73,
+      "id": 56586,
+      "key": "C",
+      "answer": "informasi utuh atau sobek belum ikut dibaca, walau salinan bertambah",
+      "reason": "Same color alone lacks condition-defining feature; copies do not add it."
+    },
+    {
+      "number": 74,
+      "id": 56588,
+      "key": "C",
+      "answer": "2 atau 3",
+      "reason": "Both minimum counts bound exact correct count at2 or3."
+    },
+    {
+      "number": 75,
+      "id": 56590,
+      "key": "B",
+      "answer": "empat dari lima gambar itu benar, tetapi jaminan semua gambar baru benar belum terbukti",
+      "reason": "Four verified successes and one failure, sample-limited."
+    },
+    {
+      "number": 76,
+      "id": 56592,
+      "key": "C",
+      "answer": "kata pasti tidak menjamin ketepatan; dugaan yang terdengar lebih hati-hati dapat lebih sesuai",
+      "reason": "Confident incorrect vs cautious correct on this one example; no universal reverse inference."
+    },
+    {
+      "number": 77,
+      "id": 56594,
+      "key": "A",
+      "answer": "belum dapat dipastikan dari teks itu; perlu keterangan meja yang dimaksud",
+      "reason": "Text fails distinguish two fictional tables, no inferred specifics."
+    },
+    {
+      "number": 78,
+      "id": 56596,
+      "key": "A",
+      "answer": "2",
+      "reason": "Truth table three claims across counts0–3, only 2 makes no claims true."
+    },
+    {
+      "number": 79,
+      "id": 56598,
+      "key": "A",
+      "answer": "3",
+      "reason": "Three correct named responses; abstention separate."
+    },
+    {
+      "number": 80,
+      "id": 56600,
+      "key": "B",
+      "answer": "apakah 2 + 3 = 6?",
+      "reason": "Only false statement differentiates always-yes toy from truthful arithmetic."
+    },
+    {
+      "number": 81,
+      "id": 56602,
+      "key": "A",
+      "answer": "1",
+      "reason": "Only R both attributes correct."
+    },
+    {
+      "number": 82,
+      "id": 56604,
+      "key": "D",
+      "answer": "Belum; foto redup juga mungkin berhasil tanpa melanggar catatan itu",
+      "reason": "Success does not imply light given implication only from light to success."
+    },
+    {
+      "number": 83,
+      "id": 56606,
+      "key": "B",
+      "answer": "3",
+      "reason": "Three distinct answer/reference groups; each needs representative comparison."
+    },
+    {
+      "number": 84,
+      "id": 56608,
+      "key": "A",
+      "answer": "2 kartu.",
+      "reason": "Image shared checks R and S only."
+    },
+    {
+      "number": 85,
+      "id": 56610,
+      "key": "C",
+      "answer": "klaim bahwa saran yang sama pasti disukai semua penerimanya",
+      "reason": "One dislike defeats universal preference claim."
+    },
+    {
+      "number": 86,
+      "id": 56612,
+      "key": "C",
+      "answer": "tidak ada; kedua jawaban tertukar terhadap pertanyaannya",
+      "reason": "Title Taman Baru, filename Hutan Lama; both reversed."
+    },
+    {
+      "number": 87,
+      "id": 56614,
+      "key": "B",
+      "answer": "tampilan senyum tidak cukup menjadi tanda bahwa tugasnya berhasil",
+      "reason": "Smiling display appears on failed task too."
+    },
+    {
+      "number": 88,
+      "id": 56616,
+      "key": "B",
+      "answer": "dapat memberi saran dan pernah keliru",
+      "reason": "Two outputs and at least one recorded error support both claims, falsify always/never."
+    },
+    {
+      "number": 89,
+      "id": 56618,
+      "key": "A",
+      "answer": "Bentuk dan kelengkapan gambar berubah bersama, sehingga penyebab perubahan hasil belum terpisah.",
+      "reason": "Second/third printed shape and crop change simultaneously."
+    },
+    {
+      "number": 90,
+      "id": 56620,
+      "key": "A",
+      "answer": "S berubah menjadi benar, tetapi R berubah menjadi salah.",
+      "reason": "Matrix unchanged count hides one gain S and one loss R."
+    },
+    {
+      "number": 91,
+      "id": 56622,
+      "key": "D",
+      "answer": "dua hasil benar tidak membuktikan pembedaan, karena keluaran model sama untuk semua kartu",
+      "reason": "Constant classifier can match half by category distribution."
+    },
+    {
+      "number": 92,
+      "id": 56624,
+      "key": "D",
+      "answer": "X dan Y sama-sama salah pada kartu keempat, benar pada tiga lainnya",
+      "reason": "Shared fourth failure compatible with both three successes."
+    },
+    {
+      "number": 93,
+      "id": 56626,
+      "key": "D",
+      "answer": "Q",
+      "reason": "Only Q has three distinct available drawing items."
+    },
+    {
+      "number": 94,
+      "id": 56628,
+      "key": "D",
+      "answer": "pemeriksaan fakta terhadap acuan yang relevan",
+      "reason": "Spelling check does not establish truth of facts."
+    },
+    {
+      "number": 95,
+      "id": 56630,
+      "key": "B",
+      "answer": "keduanya dapat meneruskan kesalahan yang sama dari asal yang sama",
+      "reason": "Dependent outputs may repeat one source error; not independent corroboration."
+    },
+    {
+      "number": 96,
+      "id": 56632,
+      "key": "C",
+      "answer": "P dan R",
+      "reason": "All pairs checked; only PR covers four fictional image conditions."
+    },
+    {
+      "number": 97,
+      "id": 56634,
+      "key": "B",
+      "answer": "Belum memeriksa kembali perbedaan hasil pada segitiga.",
+      "reason": "Recheck square does not cover triangle discrepancy."
+    },
+    {
+      "number": 98,
+      "id": 56636,
+      "key": "B",
+      "answer": "kalimat pertama tidak sesuai, sebab P menjadi contoh bola yang bukan merah",
+      "reason": "Blue ball counterexample refutes all-red statement."
+    },
+    {
+      "number": 99,
+      "id": 56638,
+      "key": "B",
+      "answer": "R salah",
+      "reason": "Exactly one error and first two correct forces last wrong."
+    },
+    {
+      "number": 100,
+      "id": 56640,
+      "key": "D",
+      "answer": "bahwa seluruh sepuluh hasil dan kesesuaian masukannya sudah diperiksa",
+      "reason": "One result comparison does not establish ten checked or inputs reviewed."
+    }
+  ]
+}

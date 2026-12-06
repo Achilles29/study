@@ -1,0 +1,127 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "3d8d884963a63562ec157401bee3685dd45691c125bb63d86a9665ff70d9596e",
+  "questions_read": 100,
+  "questions_reauthored": 47,
+  "questions_retained": 53,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "1784eccd117c7c4849f6eceb3029f167fc9857856e26a3c3034d21f79b7f39b8",
+  "findings": "All 100 originals individually read. 53 retained with specific rationale; 47 revised. #42 ascending direction, #47 both consecutive pairs rather than falsely claiming only 28–29, #60 to the right rather than either side, #62 exact one group with seven units left, #76 strict difference to ensure uniqueness, #84 covers both closest tens pairs, #90 explicitly reuses cards across numbers. More varied place-value models, comparisons of representations, grouping, digit constraints and two-step puzzles. Arithmetic and all 40 difficult questions independently checked.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "new_numbers": [
+      5,
+      7,
+      14,
+      16,
+      18,
+      20,
+      25,
+      26,
+      34,
+      40,
+      46,
+      47,
+      56,
+      60
+    ],
+    "new_source_count": 14,
+    "media_design_sha256": "844d959b1849f2a50a3e3cea3d819f2f79beedf9f5d64d5531ad0705795d6afc",
+    "media_source_sha256": "f3b3e6418af8ead2259ec00022792dc6fc13022cbb2a232d6055c14e7ff356ee",
+    "media_native_sha256": "60ed505c1bae507cb52a7d8f6686a02b687d930dec9d9f1adb9c62b893fd5d22",
+    "visual_review": "All 14 illustrations viewed in four contact sheets; verified 9 rods, 3 counters and empty units, line labels/direction, card values, 8 rods plus1, 2 groups of10 plus9 units, 7 rods plus9, six tens packs plus20 loose, and all distances.",
+    "cards": {
+      "5": {
+        "file": "revisi-mat2-nilai-005.png",
+        "answer": "90",
+        "description": "nine rods value ten each"
+      },
+      "7": {
+        "file": "revisi-mat2-nilai-007.png",
+        "answer": "30",
+        "description": "3 tens counters, zero ones"
+      },
+      "14": {
+        "file": "revisi-mat2-nilai-014.png",
+        "answer": "37",
+        "description": "37 missing between36 38"
+      },
+      "16": {
+        "file": "revisi-mat2-nilai-016.png",
+        "answer": "41",
+        "description": "maximum41"
+      },
+      "18": {
+        "file": "revisi-mat2-nilai-018.png",
+        "answer": "20 dan 30",
+        "description": "27 between20 30"
+      },
+      "20": {
+        "file": "revisi-mat2-nilai-020.png",
+        "answer": "81",
+        "description": "8 rods one unit"
+      },
+      "25": {
+        "file": "revisi-mat2-nilai-025.png",
+        "answer": "9",
+        "description": "89 next90"
+      },
+      "26": {
+        "file": "revisi-mat2-nilai-026.png",
+        "answer": "29",
+        "description": "two groups ten, nine loose"
+      },
+      "34": {
+        "file": "revisi-mat2-nilai-034.png",
+        "answer": "P dan Q sama-sama 55.",
+        "description": "same middle location55"
+      },
+      "40": {
+        "file": "revisi-mat2-nilai-040.png",
+        "answer": "40",
+        "description": "smallest even above39 is40"
+      },
+      "46": {
+        "file": "revisi-mat2-nilai-046.png",
+        "answer": "8 puluhan dan 0 satuan",
+        "description": "7 tens and9 ones before adding"
+      },
+      "47": {
+        "file": "revisi-mat2-nilai-047.png",
+        "answer": "28–29 dan 31–32",
+        "description": "two pairs 28/29,31/32"
+      },
+      "56": {
+        "file": "revisi-mat2-nilai-056.png",
+        "answer": "8",
+        "description": "six packs10 and20 loose rectangles"
+      },
+      "60": {
+        "file": "revisi-mat2-nilai-060.png",
+        "answer": "51",
+        "description": "P right of50 at51"
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/matematika.md",
+    "guide_sha256": "0b35d66142f98d3d3c3afa299cfb30085bc8e314e2b2086964ae216e2045f306",
+    "guide_read": "Official Panduan Matematika Fase A lines668–698, number sense to100, reading, writing, place value, ordering, composition/decomposition; concrete formal operations to20. Local semester1 unit01; multi-constraint puzzles and arithmetic beyond20 are enrichment of place value, not a claim of compulsory Fase A arithmetic beyond20."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct representations/digit/order;30 grouping, compare and two conditions;40 enumeration, multiple constraints, competing representations, minimum/maximum and digit transformations",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 47 revised and 53 retained with exact original content and versions; no new questions.",
+    "14 new illustrations; none removed.",
+    "Place-value challenge up to100, arithmetic beyond formal Fase A as enrichment; no empirical Olympiad calibration.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

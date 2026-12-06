@@ -1,0 +1,451 @@
+{
+  "status": "passed",
+  "checks": 60,
+  "difficult_semantic_checks": 24,
+  "bounded_models": 17,
+  "plan_sha256": "53ade3739611042ca2ce113776b3a9409fd70b3751eb3a8302bb26e07827f8b0",
+  "historical_sources": [
+    "https://anri.go.id/publikasi/berita/telusuri-jejak-fakta-sejarah-73-tahun-pancasila",
+    "https://jdih.bpip.go.id/dokumen/download?id=2022_perbpip_2_materidasarpembinaanideologipancasila-bnth2022no487-salinanjdih.pdf#page=27"
+  ],
+  "scope": "60 individually reasoned keys with bounded timeline and fictional classroom logic checks. Prior 40 preserved; not empirical difficulty calibration.",
+  "records": [
+    {
+      "number": 13,
+      "id": 70540,
+      "answer": "Pidato Sukarno tentang dasar negara dalam sidang BPUPK.",
+      "key": "D",
+      "reason": "ANRI identifies Sukarno's 1 June 1945 BPUPK speech as the event commemorated on Hari Lahir Pancasila; the diagram agrees."
+    },
+    {
+      "number": 14,
+      "id": 70542,
+      "answer": "Panitia Sembilan",
+      "key": "A",
+      "reason": "BPIP's chronology identifies Panitia Sembilan with the 22 June Piagam Jakarta formulation."
+    },
+    {
+      "number": 15,
+      "id": 70544,
+      "answer": "alinea keempat",
+      "key": "A",
+      "reason": "The final five principles are recorded in the fourth paragraph of the Preamble of the 1945 Constitution."
+    },
+    {
+      "number": 16,
+      "id": 70546,
+      "answer": "PPKI",
+      "key": "D",
+      "reason": "The 18 August ratification of UUD was performed by PPKI, distinct from earlier formulation."
+    },
+    {
+      "number": 17,
+      "id": 70548,
+      "answer": "Pidato Sukarno 1 Juni.",
+      "key": "B",
+      "reason": "Among the four supplied dates, June 1 is the earliest.",
+      "bounded_model": "datetime.date(1945, 6, 1)"
+    },
+    {
+      "number": 18,
+      "id": 70550,
+      "answer": "dasar negara Indonesia merdeka",
+      "key": "C",
+      "reason": "ANRI and BPIP describe the 1 June speech as introducing foundational principles for independent Indonesia."
+    },
+    {
+      "number": 19,
+      "id": 70552,
+      "answer": "18 Agustus 1945",
+      "key": "C",
+      "reason": "The ratification date is 18 August; 22 June concerns Piagam Jakarta."
+    },
+    {
+      "number": 20,
+      "id": 70554,
+      "answer": "urutan kejadian sesuai tanggalnya",
+      "key": "C",
+      "reason": "A timeline organizes historical events chronologically, not by name length or decoration."
+    },
+    {
+      "number": 21,
+      "id": 70556,
+      "answer": "waktu peristiwa perumusan yang dicatat",
+      "key": "C",
+      "reason": "The date attached to formulation identifies event date, not printing or individual birth dates."
+    },
+    {
+      "number": 22,
+      "id": 70558,
+      "answer": "Pengesahan UUD terjadi sehari setelah Proklamasi.",
+      "key": "B",
+      "reason": "August 17 Proclamation precedes August 18 constitutional ratification by one day.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 23,
+      "id": 70560,
+      "answer": "Panitia Sembilan adalah nama kelompok perumus; Pancasila mempunyai lima sila.",
+      "key": "A",
+      "reason": "Panitia Sembilan is the committee name; Pancasila has five principles."
+    },
+    {
+      "number": 24,
+      "id": 70562,
+      "answer": "sumber arsip atau penjelasan sejarah dari lembaga yang mencantumkan rujukan",
+      "key": "D",
+      "reason": "Historical archives and traceable institutional explanations are relevant evidence for date and content."
+    },
+    {
+      "number": 25,
+      "id": 70564,
+      "answer": "mendengarkan alasan Rini sebelum membahas keputusan",
+      "key": "B",
+      "reason": "Listening to a differing position before deliberation respects participation and common decision-making."
+    },
+    {
+      "number": 26,
+      "id": 70566,
+      "answer": "sumbangan lebih dari satu tokoh",
+      "key": "D",
+      "reason": "The historical sequence names multiple contributors and bodies rather than one person doing all stages."
+    },
+    {
+      "number": 27,
+      "id": 70568,
+      "answer": "membagi tempat setelah mengetahui ukuran karya setiap kelompok",
+      "key": "C",
+      "reason": "Common display space should be allocated after checking each group's need, not power or speaking volume."
+    },
+    {
+      "number": 28,
+      "id": 70570,
+      "answer": "mencantumkan sumbangan masing-masing sesuai pekerjaannya",
+      "key": "C",
+      "reason": "Attribution follows the actual roles: image, typed text, oral presentation."
+    },
+    {
+      "number": 29,
+      "id": 70572,
+      "answer": "keterangan sejarah beserta tanggal dan rujukannya",
+      "key": "B",
+      "reason": "A cover illustration alone does not establish an event date; a traceable written explanation does."
+    },
+    {
+      "number": 30,
+      "id": 70574,
+      "answer": "menimbang usul semua anggota dan mencatat hasil kesepakatan",
+      "key": "C",
+      "reason": "Deliberation and shared agreement express the lesson's cooperative values."
+    },
+    {
+      "number": 43,
+      "id": 70576,
+      "answer": "1 Juni: pidato Sukarno di BPUPK; 18 Agustus: pengesahan UUD oleh PPKI.",
+      "key": "A",
+      "reason": "June 1 speech in BPUPK; August 18 UUD ratification by PPKI; do not conflate the stages."
+    },
+    {
+      "number": 44,
+      "id": 70578,
+      "answer": "L–N–M–K",
+      "key": "A",
+      "reason": "L June1, N June22, M August17, K August18, in ascending order.",
+      "bounded_model": "['L', 'N', 'M', 'K']"
+    },
+    {
+      "number": 45,
+      "id": 70580,
+      "answer": "1945 menerangkan waktu peristiwa; 2024 menerangkan penerbitan buku.",
+      "key": "A",
+      "reason": "1945 identifies event, 2024 publication; their distinct references allow both."
+    },
+    {
+      "number": 46,
+      "id": 70582,
+      "answer": "Kedua tanggal menunjukkan tahap lanjutan perumusan dan pengesahan yang melibatkan lembaga berbeda.",
+      "key": "C",
+      "reason": "June22 and Aug18 show subsequent formulation and final ratification involving other bodies."
+    },
+    {
+      "number": 47,
+      "id": 70584,
+      "answer": "Gunakan satu bentuk singkatan yang dijelaskan lengkap dan nyatakan bahwa sumber lain memakai penyebutan berbeda.",
+      "key": "B",
+      "reason": "Both texts identify the same institution; spelling/name differences should be explained rather than inventing events."
+    },
+    {
+      "number": 48,
+      "id": 70586,
+      "answer": "Bedakan foto pameran modern dengan salinan arsip peristiwa sejarah yang dipamerkan.",
+      "key": "B",
+      "reason": "Modern exhibition photograph documents exhibition, whereas archival copy must be identified by its own source."
+    },
+    {
+      "number": 49,
+      "id": 70588,
+      "answer": "mengutamakan ketepatan hasil bersama dan bersedia menerima koreksi",
+      "key": "D",
+      "reason": "Accepting an evidence-based correction protects the shared work and preserves the contributor's voice."
+    },
+    {
+      "number": 50,
+      "id": 70590,
+      "answer": "Pisahkan Proklamasi 17 Agustus dari pengesahan UUD 18 Agustus.",
+      "key": "C",
+      "reason": "Proclamation and constitutional ratification are distinct events on adjacent but separate dates."
+    },
+    {
+      "number": 51,
+      "id": 70592,
+      "answer": "Sumber sejarah: buku yang dirujuk; ringkasan: Lina; penyampaian: Rafi.",
+      "key": "C",
+      "reason": "Book is source, Lina summarizes, Rafi presents; source authorship is not assigned to presenter."
+    },
+    {
+      "number": 52,
+      "id": 70594,
+      "answer": "membahas kekuatan masing-masing usul dan merancang dua bagian yang saling melengkapi",
+      "key": "C",
+      "reason": "Both valid complementary proposals fit within available time; discuss reasons and divide the two short sections."
+    },
+    {
+      "number": 53,
+      "id": 70596,
+      "answer": "Ejaan nama diperbaiki, tanggal dan uraian peristiwa tetap.",
+      "key": "C",
+      "reason": "Only spelling changes; preserve the verified date, description and attribution."
+    },
+    {
+      "number": 54,
+      "id": 70598,
+      "answer": "Panitia Sembilan, lalu PPKI",
+      "key": "D",
+      "reason": "Piagam Jakarta belongs to Panitia Sembilan, UUD ratification to PPKI."
+    },
+    {
+      "number": 55,
+      "id": 70600,
+      "answer": "Mereka bekerja menuju tujuan bersama tanpa menuntut semua kebiasaan keluarga menjadi sama.",
+      "key": "C",
+      "reason": "Unity in a common project can coexist with different family traditions."
+    },
+    {
+      "number": 56,
+      "id": 70602,
+      "answer": "Pembaca dapat menelusuri asal tiap informasi, meskipun isi tetap perlu diperiksa.",
+      "key": "D",
+      "reason": "Traceability supports checking but does not independently prove all information error-free."
+    },
+    {
+      "number": 57,
+      "id": 70604,
+      "answer": "Tidak; ketiga lembar masih bertumpu pada satu asal informasi.",
+      "key": "C",
+      "reason": "Three derivative copies all depend on same book; one named source, not three independent origins."
+    },
+    {
+      "number": 58,
+      "id": 70606,
+      "answer": "kemudian",
+      "key": "D",
+      "reason": "Subsequent chronology from June22 to Aug18 calls for kemudian."
+    },
+    {
+      "number": 59,
+      "id": 70608,
+      "answer": "Foto simulasi kelas untuk belajar musyawarah.",
+      "key": "D",
+      "reason": "Current class simulation is learning documentation, not an original photograph of historical deliberation."
+    },
+    {
+      "number": 60,
+      "id": 70610,
+      "answer": "tahap ditetapkannya UUD oleh PPKI",
+      "key": "B",
+      "reason": "In context pengesahan means the UUD was formally adopted by PPKI on 18 August 1945."
+    },
+    {
+      "number": 77,
+      "id": 70612,
+      "answer": "Ganti judul B menjadi Piagam Jakarta dan D menjadi pengesahan UUD; A dan C tetap.",
+      "key": "D",
+      "reason": "A and C already align with historical dates; B and D swapped titles. With fixed dates exactly two title edits.",
+      "bounded_model": "['B', 'D']"
+    },
+    {
+      "number": 78,
+      "id": 70614,
+      "answer": "Lembaga pada 18 Agustus masih perlu diubah menjadi PPKI.",
+      "key": "B",
+      "reason": "After correcting June22, August18 still requires PPKI; June1 BPUPK unchanged.",
+      "bounded_model": "[18]"
+    },
+    {
+      "number": 79,
+      "id": 70616,
+      "answer": "P–S–R–Q",
+      "key": "C",
+      "reason": "Constraints P before S before R before Q agree with June1, June22, Aug17, Aug18.",
+      "bounded_model": "['PSRQ']"
+    },
+    {
+      "number": 80,
+      "id": 70618,
+      "answer": "kartu Proklamasi 17 Agustus di antara Piagam Jakarta dan pengesahan UUD, dengan keterangan sebagai peristiwa terkait",
+      "key": "B",
+      "reason": "Appended Proclamation belongs between Piagam Jakarta and UUD ratification; separate label preserves purpose and sequence."
+    },
+    {
+      "number": 81,
+      "id": 70620,
+      "answer": "dua: R dan X",
+      "key": "B",
+      "reason": "R gives both P and Q, then S/T derive from Q. X is separately consulted; two declared reference origins.",
+      "bounded_model": "{'R', 'X'}"
+    },
+    {
+      "number": 82,
+      "id": 70622,
+      "answer": "Peristiwa: 1 Juni 1945; buku: terbit 2024; pameran: 2026.",
+      "key": "C",
+      "reason": "The event, published book, and modern exhibition have distinct verified dates in the fictional label."
+    },
+    {
+      "number": 83,
+      "id": 70624,
+      "answer": "A membantu memeriksa isi sumber yang dirujuk, B membantu memahami penjelasan peneliti; keduanya perlu diberi label berbeda.",
+      "key": "A",
+      "reason": "Archive copy enables checking historical material; modern researcher recording explains it, not original event recording."
+    },
+    {
+      "number": 84,
+      "id": 70626,
+      "answer": "Periksa serta perbaiki tanggal pada A dan B; pertahankan C bila memang tidak memuat kesalahan itu.",
+      "key": "B",
+      "reason": "A and its derivative B carry the same erroneous date. C independent other topic should only change if itself wrong.",
+      "bounded_model": "['A', 'B']"
+    },
+    {
+      "number": 85,
+      "id": 70628,
+      "answer": "A, B, D",
+      "key": "C",
+      "reason": "A, B, D map uniquely to the three stages; Proclamation and modern exhibition are related but not substitutes.",
+      "bounded_model": "['ABD']"
+    },
+    {
+      "number": 86,
+      "id": 70630,
+      "answer": "membahas ringkasan masing-masing dengan ketiga pembuat agar seluruh tahap dan kontribusi tetap tercantum",
+      "key": "B",
+      "reason": "All three stages needed and feasible through shorter versions; consult their creators and maintain credit."
+    },
+    {
+      "number": 87,
+      "id": 70632,
+      "answer": "Proklamasi 17 Agustus dan pengesahan UUD 18 Agustus.",
+      "key": "C",
+      "reason": "Adjacent dates August17 and18 differ one day, much less than any other pair in the sequence.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 88,
+      "id": 70634,
+      "answer": "17 Agustus: Proklamasi Kemerdekaan; 18 Agustus: PPKI mengesahkan UUD 1945.",
+      "key": "A",
+      "reason": "Two August events should retain their distinct actions, times and responsible entity on the second."
+    },
+    {
+      "number": 89,
+      "id": 70636,
+      "answer": "lima giliran",
+      "key": "B",
+      "reason": "Nine serial-stage tasks split among two workers requires at least ceiling(9/2)=5 rounds; stated feasible schedule reaches five.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 90,
+      "id": 70638,
+      "answer": "Tinjau dan betulkan kartu yang keliru berdasarkan sumber, sementara kartu lain dapat diperiksa akhir jika siap.",
+      "key": "B",
+      "reason": "Chronological procedure alone does not validate a wrong title; correct the specific error and check other valid work."
+    },
+    {
+      "number": 91,
+      "id": 70640,
+      "answer": "Tia membaca, Rani menyusun linimasa, Beni menyaji.",
+      "key": "C",
+      "reason": "Tia can only read, Beni only present, leaving Rani to build timeline; one person per role.",
+      "bounded_model": "[('read', 'timeline', 'present')]"
+    },
+    {
+      "number": 92,
+      "id": 70642,
+      "answer": "Hanya A terbukti memenuhi dua pemeriksaan; B dan C memerlukan pemeriksaan yang belum selesai.",
+      "key": "A",
+      "reason": "Only A fulfills source and date requirements; B lacks date check, C lacks source check.",
+      "bounded_model": "['A']"
+    },
+    {
+      "number": 93,
+      "id": 70644,
+      "answer": "empat",
+      "key": "B",
+      "reason": "Two have responded to corrected version; six minus two equals four remaining opportunities.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 94,
+      "id": 70646,
+      "answer": "Lima murid telah menyampaikan usul melalui lisan atau tulisan; satu murid masih perlu kesempatan.",
+      "key": "A",
+      "reason": "Four oral contributors plus one written contributor = five people, even though there are six ideas.",
+      "bounded_model": "(5, 6, 1)"
+    },
+    {
+      "number": 95,
+      "id": 70648,
+      "answer": "memeriksa alasan dan sumber pada judul B, memberi murid keenam kesempatan menanggapi, lalu membahas keputusan",
+      "key": "D",
+      "reason": "Teacher requires all heard and checked; examine B's evidence and invite sixth pupil before deciding."
+    },
+    {
+      "number": 96,
+      "id": 70650,
+      "answer": "Berikan draf terbaru kepada anggota yang belum mendapatkannya dan beri kesempatan menanggapi sebelum keputusan.",
+      "key": "A",
+      "reason": "Decision on new draft requires giving the final member access to new draft and genuine opportunity to respond."
+    },
+    {
+      "number": 97,
+      "id": 70652,
+      "answer": "empat",
+      "key": "B",
+      "reason": "Missing requirements B two, C one, D one, A none: four distinct fixes necessary and sufficient.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 98,
+      "id": 70654,
+      "answer": "sumber B dan uraian D, sehingga A, B, D siap",
+      "key": "C",
+      "reason": "B and D each take one fix, C two; using both available fixes on B and D maximizes ready cards from one to three.",
+      "bounded_model": "(3, [(('B', 0), ('D', 1))])"
+    },
+    {
+      "number": 99,
+      "id": 70656,
+      "answer": "Kedua tim perlu satu jenis perbaikan berbeda: X pada pasangan peristiwa, Y pada rujukan yang belum dicatat.",
+      "key": "B",
+      "reason": "X has traceable sources but one incorrect event pair; Y correct event pairs but missing source. Both need respective fix."
+    },
+    {
+      "number": 100,
+      "id": 70658,
+      "answer": "Kartu 1 Juni dipertahankan; lembaga 22 Juni diperbaiki; sumber 18 Agustus ditambahkan; pembaca dicatat terpisah dari penyunting.",
+      "key": "A",
+      "reason": "Preserve correct June1, correct institution June22, add source August18, and credit reader separately from revisions."
+    }
+  ]
+}

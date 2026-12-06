@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "270896f7c89f546172fb069d81ec34111ef3172c389aa1d81ce4648ef0f1a22a",
+  "questions_read": 100,
+  "questions_reauthored": 89,
+  "questions_retained": 11,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "0e2d1fb2db3d66b46098925ba862d9a35b3fe117ecf2eaad9cbec9a96f62092e",
+  "findings": "100 original and final items read. 89 revised,11 retained. Source provenance, evidence, timestamps, scope, comparison, uncertainty, media and privacy. #61 adds correction and independent origin arithmetic; #72 tests exact three-characteristic overlap not prior two-set bound; #77 school reading scores rather than repeated growth counterexample; #83 now two independent origins required, optimization changes; #97 redesigned to contradictory numerical records with exactly one false but all three possible. #46/51 omit unsafe disclosure distractors, #87 benign shape-card conditions, #86 fictional catalog code. #69/68 preserve logical models with classroom cards. Two original diagrams and three graphics.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      61,
+      67
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      72,
+      88,
+      96
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "1ea82a3e807d27588af98676d0b3985545bde1b8c5da0a1a13626f027c4fe70a",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "63f61fc36ae9bf36022e5ffd59c9d877b3b81868d6ed3880fe56ecba6c795d29",
+    "media_native_sha256": "0325ca66cb395d84fd08a1b0b0adee9541512074d10373748b6ab12e8c418f6d",
+    "media_design_sha256": "c6af88e3aaf5bc875b11644ce5653f360aae3359e6faa1f19a4ddf5595b591b9",
+    "visual_review": "Original provenance and overlapping shelf images, new evidence-count table, scale graph and picture-scale illustration reviewed; exact native pixels.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/informatika-dan-literasi-digital.md",
+    "source": "Original RESEARCH.md, local semester1 unit4",
+    "support_sources": [
+      "https://www.library.gov.au/learn/digital-classroom/media-and-information-literacy/information-sources",
+      "https://www.commonsense.org/education/digital-citizenship/topic/information-and-media-literacy",
+      "https://nzhistory.govt.nz/sites/default/files/documents/classroom/te-akomanga-legit-resource.pdf"
+    ],
+    "guide_read": "Local enrichment semester1 unit4. Original NLA Information Sources (6 May2025), Common Sense ages grades3–5 and NZ History LEGIT one-page teaching reference, concepts adapted without copying activities. Not a compulsory separate national subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 source and claim concepts,30 applied context evaluation,40 evidence coverage, dates, data, logic, and provenance",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 136 shared export rows in five packets, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

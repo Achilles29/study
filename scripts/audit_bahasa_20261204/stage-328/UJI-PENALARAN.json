@@ -1,0 +1,170 @@
+{
+  "status": "passed",
+  "checks": 20,
+  "difficult_semantic_checks": 8,
+  "bounded_models": 20,
+  "plan_sha256": "e6855fb8d82957b8f60fdc3f27aa5b081117dda0212af5a4a86370e7b1a3e01d",
+  "scope": "20 independent arithmetic and geometry checks; prior 80 audited IDs preserved.",
+  "records": [
+    {
+      "number": 25,
+      "id": 69660,
+      "answer": "100 cm",
+      "key": "D",
+      "model_result": "100",
+      "reason": "Conversion 100 cm per m."
+    },
+    {
+      "number": 26,
+      "id": 69662,
+      "answer": "meter",
+      "key": "A",
+      "model_result": "'length'",
+      "reason": "Perimeter uses length rather than area, volume, or mass."
+    },
+    {
+      "number": 27,
+      "id": 69664,
+      "answer": "4 petak satuan",
+      "key": "C",
+      "model_result": "4.0",
+      "reason": "Two halves make one."
+    },
+    {
+      "number": 28,
+      "id": 69666,
+      "answer": "48 cm",
+      "key": "A",
+      "model_result": "48",
+      "reason": "Four equal edges."
+    },
+    {
+      "number": 29,
+      "id": 69668,
+      "answer": "36 cm²",
+      "key": "C",
+      "model_result": "36",
+      "reason": "Product of rectangular dimensions."
+    },
+    {
+      "number": 30,
+      "id": 69670,
+      "answer": "2 m 75 cm",
+      "key": "B",
+      "model_result": "(2, 75)",
+      "reason": "Two whole metres plus 75 cm."
+    },
+    {
+      "number": 55,
+      "id": 69672,
+      "answer": "60 cm",
+      "key": "C",
+      "model_result": "60",
+      "reason": "Half perimeter minus length."
+    },
+    {
+      "number": 56,
+      "id": 69674,
+      "answer": "220 cm",
+      "key": "B",
+      "model_result": "220",
+      "reason": "All lengths in centimetres."
+    },
+    {
+      "number": 57,
+      "id": 69676,
+      "answer": "4 cm²",
+      "key": "B",
+      "model_result": "(32, 32, 4)",
+      "reason": "Equal perimeters and four square centimetre difference."
+    },
+    {
+      "number": 58,
+      "id": 69678,
+      "answer": "49 m",
+      "key": "B",
+      "model_result": "49",
+      "reason": "Exclude both door widths."
+    },
+    {
+      "number": 59,
+      "id": 69680,
+      "answer": "66 petak satuan",
+      "key": "A",
+      "model_result": "66",
+      "reason": "Subtract pool cells."
+    },
+    {
+      "number": 60,
+      "id": 69682,
+      "answer": "60 cm",
+      "key": "B",
+      "model_result": "60",
+      "reason": "Sum of three independent boundaries."
+    },
+    {
+      "number": 93,
+      "id": 69684,
+      "answer": "99 cm²",
+      "key": "D",
+      "model_result": "99",
+      "reason": "Exhaust all integer sides; 9 by 11 maximal."
+    },
+    {
+      "number": 94,
+      "id": 69686,
+      "answer": "48 cm",
+      "key": "B",
+      "model_result": "48",
+      "reason": "Count exposed edges in L arrangement."
+    },
+    {
+      "number": 95,
+      "id": 69688,
+      "answer": "48 cm",
+      "key": "C",
+      "model_result": "[(24, 48)]",
+      "reason": "Unique integral lengths."
+    },
+    {
+      "number": 96,
+      "id": 69690,
+      "answer": "36 cm",
+      "key": "A",
+      "model_result": "36",
+      "reason": "Integer factor pairs within width limit."
+    },
+    {
+      "number": 97,
+      "id": 69692,
+      "answer": "25 cm²",
+      "key": "D",
+      "model_result": "25",
+      "reason": "Square area 625, rectangle 600."
+    },
+    {
+      "number": 98,
+      "id": 69694,
+      "answer": "24 cm",
+      "key": "C",
+      "model_result": "24",
+      "reason": "Compare total independent perimeters of two possible partitions."
+    },
+    {
+      "number": 99,
+      "id": 69696,
+      "answer": "18",
+      "key": "A",
+      "model_result": "18",
+      "reason": "Find dimensions then count exposed boundary cells."
+    },
+    {
+      "number": 100,
+      "id": 69698,
+      "answer": "2",
+      "key": "D",
+      "model_result": "[(8, 16), (10, 14)]",
+      "reason": "Only these even widths meet area and unequal-side bounds."
+    }
+  ]
+}

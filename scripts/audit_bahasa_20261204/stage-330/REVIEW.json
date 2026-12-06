@@ -1,0 +1,44 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "b9e707b6d54f51713690e94d02e7e71ffa93deb54a3d8dbe37307e6d1ebe2880",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "questions_retained": 0,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "80720635deff7576bfe1d2f7ea0de77bd1a94cbe0e64072fb3bc67901e954c34",
+  "findings": "Read all 100 original and revised stems/options/keys/explanations. Original 20 contexts repeated five times each and #89 referred to a move from another question; several explanations misreferenced first choice after shuffle. Rewrite with independent natural vocabulary, dialogues, food labels, request/offer forms, container words, meal/habit vocabulary, countable vs uncountable, sequence, quantifiers, changed orders, bounded card and toy-token game problems. All 5 references to original food word card image retained, use image labels without restating the answer. Food is language context only, no individual diet or medical claims, no calorie plans or unsafe preparation.",
+  "images": {
+    "source_image_references": 5,
+    "kept_numbers": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "321bacb47b57a16a307de5b0ebad7f014abfe14492d49d620dba5a5a1d70f663",
+    "visual_review": "One food word card graphic, five references, all labels visually checked and source/native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/bahasa-inggris.md",
+    "source": "Local curriculum Fase B semester1 topic4 and original guide citation; no claim of new source verification.",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/33628/1/3.%20Final%20Panduan%20Mata%20Pelajaran%20Bahasa%20Inggris_12_09_2025_Revisi%203.pdf"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 food and habit vocabulary,30 short language relations,40 multi-fact dialogue, label, quantifier, and card constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs; no shared source rows.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

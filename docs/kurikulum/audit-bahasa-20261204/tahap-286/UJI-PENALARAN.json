@@ -1,0 +1,549 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "eda2aebc4225e88fe2be7d924b409e7d0b03bb0e4531b78b4cc4b0124df59103",
+  "scope": "Independent semantic checks for all keys, original finite verifier rerun, general case invariants checked manually.",
+  "original_verifier_sha256": "c12b6b9cc47b068efe800dedb3998dfaf6b55224dbb0d29077b0d425bbbed9d2",
+  "records": [
+    {
+      "number": 61,
+      "id": 42362,
+      "key": "C",
+      "answer": "Dugaan meramalkan gabungan 5, bukan 8; gabungan pada data ini tidak sekadar dua tambahan 2.",
+      "reason": "Base1 plus two independent increases2 gives5, actual8 inconsistent with additivity.",
+      "finite_case": 5,
+      "calculation_aspect": "Additive prediction differs from observed combination"
+    },
+    {
+      "number": 62,
+      "id": 42364,
+      "key": "B",
+      "answer": "B terangkat dan L tetap padam; B serta L memiliki pemicu bersama pada aturan awal.",
+      "reason": "T alone leads to L, independent output B; changing B in model does not activate T/L.",
+      "finite_case": [
+        true,
+        false
+      ],
+      "calculation_aspect": "Separate paths: force flag on without button"
+    },
+    {
+      "number": 63,
+      "id": 42366,
+      "key": "A",
+      "answer": "kenaikan A 4, B 3; selisih kenaikan hanya 1, dan seluruh sebab 4 belum terisolasi dari tambahan waktu serta faktor lain",
+      "reason": "Observed changes 10−6=4 and7−4=3, descriptive difference1 not universal causal identification.",
+      "finite_case": 1,
+      "calculation_aspect": "Difference between the two gains"
+    },
+    {
+      "number": 64,
+      "id": 42368,
+      "key": "C",
+      "answer": "001.",
+      "reason": "Hamming distance1 from 000,011,101 on A,P,L respectively; other additions miss an axis.",
+      "finite_case": [
+        0,
+        3
+      ],
+      "calculation_aspect": "Old coverage empty; adding 001 covers all factors"
+    },
+    {
+      "number": 65,
+      "id": 42370,
+      "key": "D",
+      "answer": "Tujuh poin; satu lembar satu garis dan lembar lain dua garis.",
+      "reason": "Allowed score sums at total line count≤3 maximum3+4=7 with1/2.",
+      "finite_case": [
+        7,
+        [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "calculation_aspect": "Maximum under total fold budget"
+    },
+    {
+      "number": 66,
+      "id": 42372,
+      "key": "B",
+      "answer": "Kartu K tidak sesuai.",
+      "reason": "Second test success using reference card refutes fixed A and M faults; third replacing M still fails with K.",
+      "finite_case": [
+        "K"
+      ],
+      "calculation_aspect": "Single stable blocker consistent with three tests"
+    },
+    {
+      "number": 67,
+      "id": 42374,
+      "key": "A",
+      "answer": "S saja; prediksi T dan U pada uji kedua tidak sesuai hasil.",
+      "reason": "Second test keeps star high despite moving first/jendela to circle; only shape prediction survives.",
+      "finite_case": [
+        "S"
+      ],
+      "calculation_aspect": "Shape/order/location predictions on reversed trial"
+    },
+    {
+      "number": 68,
+      "id": 42376,
+      "key": "D",
+      "answer": "2 uji; misalnya kode 1 dulu, jika hasil 2 gunakan kode 2 untuk memisahkan A/C",
+      "reason": "No code has three distinct outputs; code1 isolates B3 or A/C2, code2 splits A/C.",
+      "finite_case": [
+        2,
+        3
+      ],
+      "calculation_aspect": "No single code identifies all; codes 1 and 2 do"
+    },
+    {
+      "number": 69,
+      "id": 42378,
+      "key": "A",
+      "answer": "A 6 cm, B 7 cm; catatan C tidak cocok dengan panjang bulat pada skala P",
+      "reason": "P y=2+2x, Q y=1+x; 14→6,8→7,13→5.5 violates integer.",
+      "finite_case": [
+        2,
+        1,
+        6,
+        7,
+        1
+      ],
+      "calculation_aspect": "Two scale steps, length correction and integer audit"
+    },
+    {
+      "number": 70,
+      "id": 42380,
+      "key": "B",
+      "answer": "Merah, tidak bulat, bercap.",
+      "reason": "Predictions red and cap true, round and red-and-round false, exact split2/2.",
+      "finite_case": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "calculation_aspect": "Largest remaining hypothesis group per offered feature card"
+    },
+    {
+      "number": 71,
+      "id": 42382,
+      "key": "D",
+      "answer": "C masih terang pada giliran 4, kemudian padam pada giliran 6.",
+      "reason": "C copies B prior, B copies A prior, so C delayed two turns from A.",
+      "finite_case": [
+        1,
+        6
+      ],
+      "calculation_aspect": "Delay model at turn 4 and first subsequent off turn"
+    },
+    {
+      "number": 72,
+      "id": 42384,
+      "key": "C",
+      "answer": "C saja: biaya 2, membuat keduanya besar/redup",
+      "reason": "Both confounders size and brightness differ; action C changes both for2, cost1 only A insufficient.",
+      "finite_case": [
+        2,
+        "C"
+      ],
+      "calculation_aspect": "Bundled adjustment beats separate fixes"
+    },
+    {
+      "number": 73,
+      "id": 42386,
+      "key": "A",
+      "answer": "A menyangkal P wajib; D menyangkal P selalu cukup.",
+      "reason": "A succeeds without P contradicts necessity; D fails with P contradicts sufficiency.",
+      "finite_case": [
+        [
+          "A"
+        ],
+        [
+          "D"
+        ]
+      ],
+      "calculation_aspect": "Counterexamples to necessity and sufficiency"
+    },
+    {
+      "number": 74,
+      "id": 42388,
+      "key": "B",
+      "answer": "P 3 dari 5, Q 4 dari 5; hanya yang tidak mulai dikeluarkan.",
+      "reason": "All starters included; both6−1=5, successes3/4, no selective exclusion.",
+      "finite_case": [
+        5,
+        5,
+        3,
+        4
+      ],
+      "calculation_aspect": "Same prespecified start criterion in both arms"
+    },
+    {
+      "number": 75,
+      "id": 42390,
+      "key": "B",
+      "answer": "P lebih tinggi 2 saat tenang, Q lebih tinggi 2 saat ramai; tidak ada satu versi yang menang pada kedua keadaan",
+      "reason": "Within each modeled condition differences +2 and −2, context affects ranking.",
+      "finite_case": [
+        2,
+        -2
+      ],
+      "calculation_aspect": "Opposite directions in the two contexts"
+    },
+    {
+      "number": 76,
+      "id": 42392,
+      "key": "B",
+      "answer": "Hanya B terang, hanya A terang, hanya B terang.",
+      "reason": "Simultaneous copying previous states swaps 10↔01 at each turn.",
+      "finite_case": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "calculation_aspect": "Feedback loop alternating after external pulse"
+    },
+    {
+      "number": 77,
+      "id": 42394,
+      "key": "C",
+      "answer": "Tingkat terang juga berubah sebelum pengingat; perlu pembanding yang memisahkan dua perubahan.",
+      "reason": "Light change precedes reminder, both can affect observed decline; data not isolate influences.",
+      "finite_case": [
+        [
+          4,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "calculation_aspect": "Observed drop does not determine sole reminder contribution"
+    },
+    {
+      "number": 78,
+      "id": 42396,
+      "key": "C",
+      "answer": "Q; tiap rancangan menjamin enam kartu, tetapi enam kartu Q menjamin skor total 30, P/R hanya 24.",
+      "reason": "All guarantee six, lower-bound sum six×4 or six×5 or six×4; Q highest.",
+      "finite_case": {
+        "P": [
+          6,
+          24
+        ],
+        "Q": [
+          6,
+          30
+        ],
+        "R": [
+          6,
+          24
+        ]
+      },
+      "calculation_aspect": "Lexicographic guaranteed count then total lower bound"
+    },
+    {
+      "number": 79,
+      "id": 42398,
+      "key": "A",
+      "answer": "Kedua catatan memberi dua pasangan benar per bagian, tetapi pembandingan pada banyak bagian sebanding masih perlu dilakukan.",
+      "reason": "Two units per portion (10/5,20/10), differing exposure remains a confound.",
+      "finite_case": [
+        2,
+        2
+      ],
+      "calculation_aspect": "Recorded loads proportional to tested contact area"
+    },
+    {
+      "number": 80,
+      "id": 42400,
+      "key": "D",
+      "answer": "Perubahan berkaitan dengan pemulihan P tetapi belum memulihkan Q; penerapan aturan Q perlu ditinjau.",
+      "reason": "P succeeds after revision; Q fails even known reference; neither implies cards all bad.",
+      "finite_case": [
+        1,
+        0
+      ],
+      "calculation_aspect": "Power replacement restores P but not Q"
+    },
+    {
+      "number": 81,
+      "id": 42402,
+      "key": "A",
+      "answer": "2 tugas untuk satu peserta baru, dengan urutan Q lalu P",
+      "reason": "Original PQ twice/QP once, one extra QP balances both positions, minimum2 tasks.",
+      "finite_case": [
+        false,
+        [
+          [
+            "Q",
+            "P"
+          ]
+        ]
+      ],
+      "calculation_aspect": "No-addition unbalanced; unique one-person completion"
+    },
+    {
+      "number": 82,
+      "id": 42404,
+      "key": "D",
+      "answer": "Selisih skor A bukan bukti karya berubah; penilaian dengan kode netral dapat membantu menelaah pengaruh label dan variasi penilai.",
+      "reason": "Same A image means no physical change; label and measurement variation need comparison.",
+      "finite_case": [
+        3,
+        0
+      ],
+      "calculation_aspect": "Score differs for unchanged photo A; stable B"
+    },
+    {
+      "number": 83,
+      "id": 42406,
+      "key": "A",
+      "answer": "menentang dugaan itu pada model: total sama tetapi hasil berbeda; pembagian langkah atau faktor lain masih perlu dibedakan",
+      "reason": "Both totals6, outcomes4/5; total alone cannot determine exact outputs.",
+      "finite_case": [
+        true,
+        false
+      ],
+      "calculation_aspect": "Same total practice, unequal observed output"
+    },
+    {
+      "number": 84,
+      "id": 42408,
+      "key": "B",
+      "answer": "Bintang muncul pada merah saja dan pada biru saja.",
+      "reason": "Predictions10,01,00; observed11 incompatible with all three.",
+      "finite_case": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ]
+      ],
+      "calculation_aspect": "Outputs represented by three hypotheses"
+    },
+    {
+      "number": 85,
+      "id": 42410,
+      "key": "D",
+      "answer": "Keberhasilan P tidak lebih sedikit daripada Q, tetapi P belum pasti unggul secara tegas.",
+      "reason": "P3–4, Q2–3; P≥Q always, tie3 possible.",
+      "finite_case": [
+        true,
+        true,
+        false
+      ],
+      "calculation_aspect": "Every completion noninferior, but tie possible"
+    },
+    {
+      "number": 86,
+      "id": 42412,
+      "key": "C",
+      "answer": "tampilkan ketiga hari: total P 8, Q 11; hari kedua saja tidak mendukung klaim seluruh uji",
+      "reason": "Complete sums8/11; favorable day2 alone cannot support whole trial.",
+      "finite_case": [
+        8,
+        11
+      ],
+      "calculation_aspect": "All prespecified days total"
+    },
+    {
+      "number": 87,
+      "id": 42414,
+      "key": "D",
+      "answer": "total P dan Q akan sama 4, tetapi belum pasti apakah Q unggul pada salah satu tingkat",
+      "reason": "Subtract one from P sum5; Q4. Either both ties or P beginner advantage and Q advanced advantage.",
+      "finite_case": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          2,
+          4
+        ]
+      ],
+      "calculation_aspect": "Two possible correction locations and total"
+    },
+    {
+      "number": 88,
+      "id": 42416,
+      "key": "A",
+      "answer": "A dan B, total skor 14 dan biaya 6.",
+      "reason": "Valid AB BB BC CC, score14 vs12, unique maximum constrained by cost6.",
+      "finite_case": [
+        14,
+        "AB"
+      ],
+      "calculation_aspect": "Unique two-rack maximum under cost"
+    },
+    {
+      "number": 89,
+      "id": 42418,
+      "key": "B",
+      "answer": "Dua papan P dan dua papan Q; 72 catatan tidak berarti 72 unit petunjuk terpisah.",
+      "reason": "Treatment assigned per board, two boards per group; repeated observations 4×3×2×3=72.",
+      "finite_case": [
+        4,
+        12,
+        72
+      ],
+      "calculation_aspect": "Counts of boxes, plants and repeated measures"
+    },
+    {
+      "number": 90,
+      "id": 42420,
+      "key": "A",
+      "answer": "2 putaran: putaran 2 Q/R/P, putaran 3 R/P/Q(dari kiri ke kanan)",
+      "reason": "Each of three positions once per label, given first PQR and Q at left second forces QRP then RPQ.",
+      "finite_case": [
+        [
+          "QRP",
+          "RPQ"
+        ]
+      ],
+      "calculation_aspect": "Unique balanced Latin completion given second-row first Q"
+    },
+    {
+      "number": 91,
+      "id": 42422,
+      "key": "D",
+      "answer": "B, durasi tiga menit; A empat, C dua tetapi tidak memenuhi syarat tanpa bantuan.",
+      "reason": "Elapsed times4,3,2; only A/B satisfy help restriction; B minimum valid.",
+      "finite_case": [
+        3,
+        "B"
+      ],
+      "calculation_aspect": "Duration correction then eligibility and fastest valid"
+    },
+    {
+      "number": 92,
+      "id": 42424,
+      "key": "D",
+      "answer": "Jalur biasa melalui B belum memberi tanda, tetapi C dapat bertanda melalui aturan khusus; keadaan C kosong tidak membuktikan C selalu gagal.",
+      "reason": "Given ordinary path A/B/C and special card rule, two cases show C can be marked under different rule.",
+      "finite_case": [
+        false,
+        true
+      ],
+      "calculation_aspect": "Blocked intermediate with direct rescue"
+    },
+    {
+      "number": 93,
+      "id": 42426,
+      "key": "D",
+      "answer": "Gunakan P saja; jika berhasil mendukung P, jika gagal mendukung A, dalam batas dua calon yang lengkap.",
+      "reason": "One exclusive fixed hypothesis; setting P only yields predicted success for P, failure for A.",
+      "finite_case": {
+        "P": true,
+        "A": false
+      },
+      "calculation_aspect": "P-only differentiates two single-cause hypotheses"
+    },
+    {
+      "number": 94,
+      "id": 42428,
+      "key": "B",
+      "answer": "Q 8 tertinggi; P 7 dan R 7 seri setelah acuan disamakan",
+      "reason": "Normalize P 8−1=7, Q 6+2=8, R7; Q above tie.",
+      "finite_case": [
+        7,
+        8,
+        7
+      ],
+      "calculation_aspect": "Three instruments normalized to K"
+    },
+    {
+      "number": 95,
+      "id": 42430,
+      "key": "B",
+      "answer": "3 keping; uji Y, jika 4 lanjut X, jika 5 langsung B",
+      "reason": "Y cost1 isolates B or A/C; X cost2 then separates; budget2 cannot separate all.",
+      "finite_case": 3,
+      "calculation_aspect": "Minimax adaptive distinguishing cost"
+    },
+    {
+      "number": 96,
+      "id": 42432,
+      "key": "B",
+      "answer": "C saja; biaya 4 dan tersisa 1.",
+      "reason": "Missing P/large and Q/small; C4 includes both, A+B5 violates reserve, no cheaper complete set.",
+      "finite_case": [
+        4,
+        "C"
+      ],
+      "calculation_aspect": "Complete missing combinations and retain one coin"
+    },
+    {
+      "number": 97,
+      "id": 42434,
+      "key": "B",
+      "answer": "label 6 berarti waktu sebenarnya 4; penurunan mulai tercatat sebelum pengingat, sehingga awal penurunan tidak dapat dipicu pemasangan menit 5",
+      "reason": "Clock +2 => time4 before reminder5, onset earlier than proposed cause.",
+      "finite_case": [
+        4,
+        true
+      ],
+      "calculation_aspect": "Corrected start is before reminder"
+    },
+    {
+      "number": 98,
+      "id": 42436,
+      "key": "D",
+      "answer": "Model 1; S mempunyai hubungan langsung dengan K dan tidak harus didahului C.",
+      "reason": "In animation C-only suppression, independent S branch still appears in model1; model2 requires C.",
+      "finite_case": [
+        true,
+        false
+      ],
+      "calculation_aspect": "Direct and mediated outcomes under flag intervention"
+    },
+    {
+      "number": 99,
+      "id": 42438,
+      "key": "B",
+      "answer": "jika C benar, klaim setiap terbantah; jika C salah, A/B saja belum membuktikan klaim setiap untuk semua uji",
+      "reason": "Confirmed A one positive; B outside antecedent; C if valid is counterexample only.",
+      "finite_case": [
+        true,
+        false
+      ],
+      "calculation_aspect": "Verified A/B contain no counterexample; possible C does"
+    },
+    {
+      "number": 100,
+      "id": 42440,
+      "key": "B",
+      "answer": "7 poin; lakukan D, lalu perbaiki I atau H sesuai hasil.",
+      "reason": "Worst D plus cost6 gives7; guessing fixes sequentially worst2+6=8; diagnostic alone fails restore.",
+      "finite_case": 7,
+      "calculation_aspect": "Diagnosis versus blind repair minimax cost"
+    }
+  ]
+}

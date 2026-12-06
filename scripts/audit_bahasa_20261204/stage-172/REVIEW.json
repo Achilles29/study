@@ -1,0 +1,59 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "50f237f10d404bf061969be0928566bdd3b533076b62ea00acad547d9c6397bc",
+  "questions_read": 100,
+  "questions_reauthored": 49,
+  "questions_retained": 51,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "54dd273c875f8471819562fa330b32aad0925b073a0b32dd8db090645c0f71ff",
+  "findings": "All 100 originals, choices, keys, explanations and original location PNG reviewed. 49 revised,51 retained per-ID. Replace actual people queue, physical route, access, spatial timing, scheduling, location distances and approach contexts #1/7/8/9/15/21/24/25/27/31/33/38/40/42/43/45/49/50/53/57/58/63/72/73/74/75/78/83/84/87/88/89/92/93/94/97 with static paper cards, relative order, visual length and geometry. #41 story panel order instead of physical procedure. #8/#33 original location map references detached and replaced; native/source files preserved historically. #64 two block arrangements vs #65 six unrestricted, #67 no integer midpoint, #68–70 distinct swap vs insertion definitions, #73 five between, #78 D position4, #83 sum of static length differences11, #84 number relation6, #85 E4, #98 B2 or4. No operational route/access or physical target optimization.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [],
+    "detached_numbers": [
+      8,
+      33
+    ],
+    "new_numbers": [
+      3,
+      8,
+      17,
+      24,
+      31,
+      33,
+      50,
+      58,
+      67,
+      78,
+      84,
+      92
+    ],
+    "new_source_count": 12,
+    "retained_media_sha256": "be581408c135a7566a2f5c45777f2aa42fb4da1b682b3da2457f37b511037eb3",
+    "detached_media_sha256": "045d811e248a50aae57a79e0cbc1eea122788cd3287f072ead996dc4815423a4",
+    "media_source_sha256": "c6c07dbed819261e10165d85126dbec2b9a4e8f5ea5e49125e174b00b7090e95",
+    "media_native_sha256": "166fa1d32c57ef076f5fa0775fb4015835e674e39ad3ee0c699ac30d2e157bd6",
+    "media_design_sha256": "4aa4e8e8195e2cf6d953e961beb0be072cd190a50955208fd0f32ef548235394",
+    "visual_review": "Original location diagram and all twelve new static diagrams individually viewed. Both original references replaced with icon strips. Number-line intervals equal, labels aligned. Source/native pixels matched; no actual route or site plans.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://nrich.maths.org/problems/teddy-bear-line",
+    "guide_read": "Local Fase A semester1 Unit4 and original RESEARCH.md read. Prior research NRICH Teddy Bear Line-Up age5–7, https://nrich.maths.org/problems/queueing age3–5 used abstract orientation and ordinal language principles only, not physical queue efficiency. Original paper arrangements and finite logical conditions. Not national standalone curriculum."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic card order and lengths;30 multiple card conditions, changes and uncertainty;40 symbolic permutations, finite constraints, minimal paper swaps and insertions, static number-line relationships",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,49 revised,51 retained. No new IDs.",
+    "Two original references detached; twelve new source diagrams. Original native and source files preserved.",
+    "Paper models only; no real-world route, collision, access or positioning optimization.",
+    "Local enrichment not standalone compulsory subject. Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

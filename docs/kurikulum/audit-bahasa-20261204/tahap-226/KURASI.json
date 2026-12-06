@@ -1,0 +1,51 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "ee72617d5aa0df31c0f5f371a2109f31670edf47bb16f948b754500193f24056",
+  "questions_read": 100,
+  "questions_reauthored": 54,
+  "questions_retained": 46,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "69c6ddf31e18276b7c2f8e61d454aa20286a8c9bf52a47d535cd1c0a3fe97483",
+  "findings": "All100 read;54 revised46 retained. #9 every night would also cover every day; disjoint frequency distractors now. #39 explicitly do to does plus possessives, #46 relative not exact time, #58 and #89 analog clocks, #63 acknowledge lunch/help both before reading but unspecified mutual order, #65 relative times not universal ordering, #69 agent and object reference, #76 succession not cause, #85 no unsupported completion claim, #91 cup instead of ambiguous fish bowl, #95 artistic scene condition, #100 exact durations. Fictional scene cards and ordinary vocabulary. Eight diagrams all visually checked. Entire100 shared SD4 English01 synchronized, no duplicate counts. Hard40 separate reasoning checks.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      2,
+      13,
+      38,
+      53,
+      58,
+      72,
+      89,
+      92
+    ],
+    "new_source_count": 8,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "86cf5576e1fdb3028b6379eef5b1d46b266e7a4b1e70e437ae245f78aec72d90",
+    "media_native_sha256": "a969ebbbbbb7ebdf6807295e1f70bd18aa208f7faa96f5431d35f726f4e670f5",
+    "media_design_sha256": "01c4eba2d1cbc1697e7a988c0d930cd3c6d7c75b223552858e5f2bc7c10375d5",
+    "visual_review": "Eight diagrams: toothbrushing, comb near hair, three sequence cards, 3:00 get home plus4:00 reading, 6:30 analog, old A/B/C meanings, 3/5/7 pm proposals, 6:00 awake in bed and 6:10 upright. Original schematic cartoons and labels, no actual personal or timetable details. Visual values and actions confirmed.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/",
+    "guide_read": "Original RESEARCH, prior English2025 Fase B CP046 local grade3 sem1 unit2, British Council daily-routines and present-simple resources documented in RESEARCH. Familiar daily activities, present simple, pronouns, times/days, frequency, before/after and conditions. Grade4 shared foundational scope preserved."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 vocabulary/time/direct meaning,30 two related facts, simple present and referents,40 partial orders/relative time, exceptions, editing, conditions, status and finite timeline calculations",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique existing IDs reviewed,100 shared extra rows synchronized without double counting.",
+    "54 revised,46 retained; eight new diagrams.",
+    "Difficulty editorial, not empirical Olympiad calibration; higher difficulty combines evidence rather than advanced English."
+  ]
+}

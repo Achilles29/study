@@ -1,666 +1,668 @@
-# Proyek aplikasi kecil — kelas 8 SMP
+# Proyek aplikasi kecil — naskah sinkron
 
-## 1. Mudah
+60 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Rina menyimpan puisi digital agar dapat dibuka lagi. Hasil simpan yang berisi puisinya disebut ...
+## 1. Mudah — ID 39042
 
-A. orang yang membaca puisi
-B. laci meja tempat duduk
-C. papan ketik fisik
-D. berkas atau file
+Rina membuka dokumen puisi yang disimpan kemarin. Dalam komputer, dokumen yang memiliki isi serta nama itu disebut ...
 
-**Kunci: D.** Berkas merupakan kumpulan data yang disimpan dengan identitas tertentu. Isi puisi dapat menjadi berkas, sedangkan alat dan pengguna mempunyai peran lain.
+- **A.** Folder.
+- **B.** Pintasan folder.
+- **C.** Program pengolah kata.
+- **D.** Berkas.
 
-## 2. Mudah
+**Kunci: D.** Berkas menyimpan data tertentu, misalnya dokumen puisi. Folder mengatur tempat berkas dan program membantu membuka atau menyuntingnya.
 
-Folder membantu mengatur pekerjaan digital dengan cara ...
+## 2. Mudah — ID 39044
 
-A. mengubah semua gambar menjadi bunyi
-B. mengganti seluruh isi berkas dengan nama folder
-C. mengelompokkan berkas pada tempat yang diberi nama
-D. memastikan setiap berkas selalu mempunyai isi sama
+Di layar terdapat folder Gambar. Di dalamnya ada tiga ilustrasi kelas dengan nama masing-masing. Apa gunanya folder Gambar?
 
-**Kunci: C.** Folder menjadi wadah pengelompokan dalam sistem berkas. Menaruh beberapa karya di satu folder tidak menyamakan isi atau mengubah jenis semua karya itu.
+- **A.** Menentukan ketiga ilustrasi memiliki isi yang sama.
+- **B.** Menentukan aplikasi yang menciptakan setiap gambar.
+- **C.** Mengelompokkan tiga berkas pada tempat yang sama.
+- **D.** Mengubah ukuran ketiga ilustrasi.
 
-## 3. Mudah
+**Kunci: C.** Folder mengatur lokasi berkas agar mudah ditemukan. Isi, aplikasi pembuat dan ukuran berkas tidak ditentukan hanya oleh foldernya.
+
+## 3. Mudah — ID 39046
 
 Empat nama berikut dipakai untuk laporan pengamatan kacang minggu pertama. Nama yang paling membantu mengenali isi ialah ...
 
-A. Kacang_Minggu01
-B. baru_banget
-C. coba_lagi
-D. yang_ini
+- **A.** Kacang_Minggu01
+- **B.** baru_banget
+- **C.** coba_lagi
+- **D.** yang_ini
 
 **Kunci: A.** Nama yang memuat topik serta waktu pengamatan memberi petunjuk isi. Kata baru atau ini dapat membingungkan ketika ada banyak pekerjaan; nama tidak menggantikan pemeriksaan isi bila ketepatannya penting.
 
-## 4. Mudah
+## 4. Mudah — ID 39048
 
-Dalam kegiatan ini, perintah SALIN membuat berkas kedua dan membiarkan asal tetap. Sesudah menyalin gambar dari folder Karya ke Cadangan, yang terjadi ialah ...
+Draf poster milik kelas ada di Karya. Guru menyalinnya ke folder Cadangan yang kosong. Tidak ada perubahan lain. Di mana poster kini tersedia?
 
-A. seluruh folder Karya berubah nama menjadi Cadangan
-B. gambar pasti hanya ada di Cadangan karena asal otomatis hilang
-C. gambar ada pada Karya dan salinannya pada Cadangan
-D. kedua folder menjadi satu folder yang sama
+- **A.** Hanya di Karya.
+- **B.** Hanya di Cadangan.
+- **C.** Di Karya dan Cadangan.
+- **D.** Pada folder induk Karya saja.
 
-**Kunci: C.** SALIN pada skenario membuat salinan terpisah. Berkas asal tetap di Karya; cara ini berbeda dari PINDAH yang mengubah lokasi asal tanpa meninggalkan salinan di tempat lama.
+**Kunci: C.** Menyalin membuat berkas tambahan tanpa mengeluarkan asal. Kedua folder kini memiliki poster.
 
-## 5. Mudah
+## 5. Mudah — ID 39050
 
-Perintah PINDAH pada aplikasi latihan mengubah lokasi tanpa membuat salinan tambahan. Sesudah P dipindah dari KotakA ke KotakB, letaknya ialah ...
+Karya digital P semula berada di folder Draf. Setelah diperiksa, pembuat memindahkannya ke folder Selesai. Tidak ada penyalinan. Di manakah P sekarang?
 
-A. di kedua kotak sebagai dua salinan baru
-B. tetap hanya di KotakA karena nama P sama
-C. di luar semua folder dan pasti tidak dapat ditemukan
-D. di KotakB, tanpa P pada KotakA
+- **A.** Draf saja.
+- **B.** Draf dan Selesai.
+- **C.** Folder induk Selesai.
+- **D.** Selesai saja.
 
-**Kunci: D.** Pindah memindahkan berkas dari sumber ke tujuan menurut aturan yang diberikan. Nama sama tidak berarti lokasinya tidak berubah; berkas juga tidak otomatis terhapus dari seluruh sistem.
+**Kunci: D.** Pemindahan mengubah lokasi berkas. Karena tidak disalin, berkas tidak tertinggal di Draf.
 
-## 6. Mudah
+## 6. Mudah — ID 39052
 
-Guru menamai folder kelas “Kebun”, lalu menaruh folder “Foto” di dalamnya. Foto merupakan ...
+Folder Kebun mempunyai subfolder Foto. Di dalam Foto ada dua gambar. Manakah wadah yang langsung berisi kedua gambar itu?
 
-A. nama baru untuk seluruh komputer
-B. berkas yang pasti hanya satu halaman
-C. subfolder dalam Kebun
-D. alat untuk memotret tanaman secara fisik
+- **A.** Kebun.
+- **B.** Folder induk Kebun.
+- **C.** Foto.
+- **D.** Salah satu gambar.
 
-**Kunci: C.** Subfolder adalah folder di dalam folder lain. Hubungan tempat ini tidak menentukan banyak berkas atau alat yang dipakai membuatnya.
+**Kunci: C.** Foto merupakan subfolder Kebun yang berisi kedua gambar secara langsung.
 
-## 7. Mudah
+## 7. Mudah — ID 39054
 
-Pada model, GANTI NAMA hanya mengubah nama, bukan isi. Lukisan burung diganti namanya dari A menjadi Kebun. Yang tetap ialah ...
+Draf lukisan burung bernama A. Rani mengubah nama berkas menjadi Burung_Pipit tanpa menyunting gambarnya. Pernyataan mana yang benar?
 
-A. gambar otomatis menjadi foto kebun nyata
-B. berkas berubah menjadi alat penyimpan baru
-C. isi lukisan burung pada berkas itu
-D. nama A masih menjadi satu-satunya nama yang tampil
+- **A.** Berkas lama otomatis mempunyai salinan dengan nama A.
+- **B.** Gambar berubah menjadi foto burung sungguhan.
+- **C.** Gambar di dalam berkas tetap lukisan burung yang sama.
+- **D.** Nama baru mengubah lukisan menjadi berkas suara.
 
-**Kunci: C.** Nama memberi petunjuk, tetapi perubahan nama saja tidak menggambar ulang isi. Karena aturan model menyatakan isi tetap, label baru Kebun tidak membuktikan gambar di dalamnya sudah berbeda.
+**Kunci: C.** Perubahan hanya terjadi pada nama. Isi gambar yang tersimpan tidak digambar ulang.
 
-## 8. Mudah
+## 8. Mudah — ID 39056
 
-Sebelum menutup program yang tidak menyimpan otomatis, Seno ingin hasil terakhir dapat dibuka lagi. Langkah yang sesuai ialah ...
+Program menggambar yang digunakan Seno tidak menyimpan secara otomatis. Ia hendak melanjutkan karyanya besok dari versi terakhir. Apa yang perlu dilakukan sebelum menutup program?
 
-A. simpan perubahan dan periksa tempat berkasnya
-B. menutup program lalu menganggap semua perubahan pasti tersimpan
-C. cukup menyebut nama berkas dengan suara keras
-D. mengganti warna meja tanpa menyimpan
+- **A.** Simpan perubahan dan pastikan lokasi berkas diketahui.
+- **B.** Periksa warna gambar tanpa menyimpannya.
+- **C.** Catat nama program yang dibuka.
+- **D.** Buka folder gambar tanpa menyimpan perubahan.
 
-**Kunci: A.** Penyimpanan perlu dijalankan pada program yang tidak otomatis menyimpan. Memeriksa nama serta lokasi membantu menemukan hasil, sedangkan tampilan atau ucapan saja tidak menulis berkas.
+**Kunci: A.** Perubahan harus disimpan agar tersedia pada sesi berikutnya. Mengetahui lokasi mempermudah menemukan berkas.
 
-## 9. Mudah
+## 9. Mudah — ID 39058
 
-Di folder ada catatan “v1 = versi pertama, v2 = versi kedua”. Dua berkas berjudul Kebun_v1 dan Kebun_v2 menunjukkan ...
+Kelompok menuliskan “v1 = versi pertama, v2 = versi kedua” pada petunjuk kerja. Bagian v2 dari nama Kebun_v2 memberi tahu apa?
 
-A. nomor versi menurut kesepakatan itu
-B. v1 pasti tidak boleh dibaca lagi
-C. dua berkas pasti mempunyai foto dengan warna berbeda
-D. v2 selalu dua kali lebih besar ruangnya daripada v1
+- **A.** Tahap versi kedua.
+- **B.** Banyak gambar di dalam laporan.
+- **C.** Banyak pembuat laporan.
+- **D.** Waktu tepat laporan dibuka.
 
-**Kunci: A.** Nomor versi membantu mengenali tahap penyusunan menurut aturan kelompok. Nomor itu tidak menentukan ukuran berkas, isi perubahan, atau izin membaca; hal tersebut perlu informasi lain.
+**Kunci: A.** Penanda versi mempunyai arti sesuai kesepakatan. Jumlah gambar, penulis dan waktu akses perlu informasi lain.
 
-## 10. Mudah
+## 10. Mudah — ID 39060
 
-Dua anak sama-sama menyimpan berkas bernama Cerita, masing-masing pada folder pribadi yang berbeda. Informasi tambahan untuk menunjuk salah satunya ialah ...
+Terdapat dua dokumen bernama Cerita. Satu berada dalam folder Nino, satu lagi pada folder Lia. Informasi apa yang paling membantu memilih dokumen Lia?
 
-A. nama semua printer yang tidak dipakai
-B. warna seragam pembaca tanpa melihat lokasi
-C. jumlah kursi di ruangan
-D. folder tempat Cerita yang dimaksud
+- **A.** Nama aplikasi pembaca.
+- **B.** Jenis huruf dalam nama Cerita.
+- **C.** Tanggal hari ini.
+- **D.** Nama folder tempat dokumen berada.
 
-**Kunci: D.** Nama pendek sama dapat muncul pada lokasi berbeda. Identitas tempat membantu menentukan berkas yang dicari; satu nama saja belum selalu menunjuk satu berkas di seluruh komputer.
+**Kunci: D.** Nama pendek sama belum membedakan dua berkas. Lokasi folder Lia menunjukkan berkas yang dimaksud.
 
-## 11. Mudah
+## 11. Mudah — ID 39062
 
-Berkas yang baru selesai diperbaiki perlu dibedakan dari draf sebelumnya. Tujuan penanda versi ialah ...
+Pada akhir kegiatan, guru ingin membedakan draf awal, draf setelah koreksi, dan naskah selesai. Mengapa label v1, v2, v3 dapat membantu?
 
-A. menghapus kebutuhan memeriksa isi akhir
-B. menjamin setiap perubahan pasti lebih benar tanpa dibaca
-C. membantu mengenali tahap perubahan
-D. mengubah nama menjadi kata rahasia yang harus dibagikan
+- **A.** Menunjukkan jumlah kata setiap naskah.
+- **B.** Menandakan ukuran berkas masing-masing.
+- **C.** Menunjukkan urutan tahap sesuai kesepakatan.
+- **D.** Menjelaskan semua isi tanpa perlu membuka naskah.
 
-**Kunci: C.** Penanda versi membantu urutan dan hubungan antarhasil. Mutu isi tetap diperiksa; versi lebih baru dapat memuat kesalahan baru maupun perbaikan.
+**Kunci: C.** Penanda versi membuat urutan perubahan lebih jelas, tetapi isi dan mutu tetap perlu diperiksa.
 
-## 12. Mudah
+## 12. Mudah — ID 39064
 
 Salinan cadangan dipakai terutama agar ...
 
-A. ada bahan yang dapat dipulihkan bila salinan kerja bermasalah
-B. komputer tidak memerlukan penyimpanan sama sekali
-C. nama berkas tidak perlu lagi dicatat
-D. semua kesalahan isi otomatis diperbaiki tanpa pemeriksaan
+- **A.** ada bahan yang dapat dipulihkan bila salinan kerja bermasalah
+- **B.** komputer tidak memerlukan penyimpanan sama sekali
+- **C.** nama berkas tidak perlu lagi dicatat
+- **D.** semua kesalahan isi otomatis diperbaiki tanpa pemeriksaan
 
 **Kunci: A.** Cadangan menyediakan salinan untuk pemulihan. Nilainya bergantung isi, waktu, keterbacaan, dan tempat penyimpanan; ia tidak otomatis memperbaiki ejaan atau menggantikan seluruh pengelolaan.
 
-## 13. Mudah
+## 13. Mudah — ID 39066
 
-Folder bersama berisi karya beberapa teman. Sebelum menghapus berkas yang belum dikenali, sikap yang tepat ialah ...
+Di folder kelas, Tia menemukan dokumen yang namanya tidak dikenal. Ia ingin merapikan folder bersama. Apa yang paling tepat dilakukan terhadap dokumen itu?
 
-A. anggap tidak dikenali berarti pasti tidak berguna
-B. periksa identitas dan bicarakan dengan guru atau penanggung jawab
-C. hapus dahulu agar daftar tampak pendek
-D. ganti semua nama menjadi milik sendiri
+- **A.** Tangani hanya karya miliknya dan anggap dokumen lain sudah diperiksa.
+- **B.** Cari tahu isi atau pemiliknya bersama guru sebelum mengubah apa pun.
+- **C.** Beri tanda Selesai meski isi belum diketahui.
+- **D.** Buat salinan baru tanpa mengetahui kegunaannya.
 
-**Kunci: B.** Berkas yang belum dikenali dapat masih dibutuhkan orang lain. Pemeriksaan serta persetujuan pengelola membantu mencegah kehilangan; kerapian bukan sekadar mengurangi jumlah tampilan.
+**Kunci: B.** Dokumen bersama mungkin masih diperlukan. Identifikasi serta kesepakatan dengan pengelola perlu dilakukan sebelum perubahan.
 
-## 14. Mudah
+## 14. Mudah — ID 39068
 
-Aplikasi latihan mempunyai tempat sampah. Berkas yang terhapus biasa masih dapat dipulihkan selama belum dihapus permanen. Setelah keliru menghapus, langkah awal ialah ...
+Sebuah gambar kelas keliru masuk tempat sampah aplikasi. Aplikasi masih menyediakan pemulihan dan berkas belum hilang permanen. Bagaimana mengusahakan gambar kembali?
 
-A. menghapus permanen semua isi tempat sampah agar rapi
-B. membuat nama berkas sama dan menganggap isi lama otomatis kembali
-C. langsung menyatakan semua berkas selamanya hilang
-D. minta pendamping memeriksa tempat sampah dan memulihkan berkas yang tepat
+- **A.** Cari ikon aplikasi lain yang mirip.
+- **B.** Buat judul baru untuk gambar kosong.
+- **C.** Catat nama gambar sebagai bukti isi telah kembali.
+- **D.** Minta guru memeriksa dan memulihkan gambar yang benar.
 
-**Kunci: D.** Kemungkinan pulih diberikan oleh aturan aplikasi ini. Memulihkan berkas berbeda dari membuat berkas baru bernama sama; nama baru tidak menciptakan kembali isi lama yang hilang.
+**Kunci: D.** Menurut kondisi aplikasi, berkas masih tersedia untuk dipulihkan. Nama baru atau ikon serupa tidak menggantikan isi yang tersimpan.
 
-## 15. Mudah
+## 15. Mudah — ID 39070
 
-Di ujung nama foto tertulis .png. Bagian tersebut umumnya membantu menunjukkan ...
+Nama berkas Bunga.png memiliki bagian .png. Informasi apa yang biasanya diberikan bagian itu?
 
-A. jumlah teman yang boleh melihat secara pasti
-B. umur pembuat foto
-C. jenis atau format berkas gambar
-D. nama folder yang wajib dipakai semua sekolah
+- **A.** Lokasi pasti tempat foto disimpan.
+- **B.** Jumlah piksel gambar.
+- **C.** Format berkas berupa gambar.
+- **D.** Kepastian siapa pembuat gambar.
 
-**Kunci: C.** Ekstensi dapat memberi petunjuk format dan aplikasi yang sesuai. Ia tidak menjamin isi, kepemilikan, izin, atau umur pembuat. Paket tidak meminta anak menghafal banyak ekstensi teknis.
+**Kunci: C.** Ekstensi lazim menjadi petunjuk format. Ukuran, isi, lokasi, dan pembuat perlu informasi lain.
 
-## 16. Mudah
+## 16. Mudah — ID 39072
 
-Mengubah nama foto.png menjadi foto.mp3 tanpa mengonversi isi tidak otomatis membuatnya ...
+Dalam kartu latihan, isi foto.png tetap berupa gambar walaupun label akhirnya diganti menjadi foto.mp3. Apakah foto itu sudah menjadi rekaman suara?
 
-A. rekaman suara yang benar
-B. berbeda tulisan pada bagian akhir nama
-C. memerlukan pemeriksaan bila sulit dibuka
-D. memiliki nama baru
+- **A.** Belum, karena perubahan nama tidak mengubah format isi.
+- **B.** Sudah, karena setiap nama berakhir .mp3 menentukan isi secara pasti.
+- **C.** Sudah, asalkan gambar pernah dibuka sebelumnya.
+- **D.** Belum, karena gambar perlu lebih banyak ruang daripada suara.
 
-**Kunci: A.** Mengganti ekstensi saja bukan proses mengubah isi format gambar menjadi audio. Nama akhir baru dapat membuat pemilihan aplikasi keliru; konversi yang sesuai berbeda dari sekadar penamaan.
+**Kunci: A.** Mengganti nama bukan mengubah data gambar menjadi audio. Ekstensi baru bahkan dapat tidak cocok dengan format asli.
 
-## 17. Mudah
+## 17. Mudah — ID 39074
 
-Petunjuk mencari berkas berbunyi “Kelas3, lalu Bunga, lalu Catatan”. Urutan itu menjelaskan ...
+Petunjuk pencarian dokumen menunjukkan Kelas3 → Bunga → Catatan. Apa arti susunan nama tersebut?
 
-A. jumlah halaman yang pasti tiga
-B. tiga versi yang selalu sama isi
-C. jalur lokasi melalui folder
-D. nama tiga pemilik yang harus berbeda
+- **A.** Urutan tiga penulis.
+- **B.** Tiga nomor versi.
+- **C.** Urutan lokasi yang ditelusuri.
+- **D.** Jumlah isi dokumen.
 
-**Kunci: C.** Jalur memberi petunjuk urutan tempat yang dibuka. Banyak nama dalam jalur bukan otomatis banyak halaman, versi, atau pemilik berkas.
+**Kunci: C.** Jalur menyatakan hubungan lokasi dari folder ke isi berikutnya, bukan jumlah pembuat atau versi.
 
-## 18. Mudah
+## 18. Mudah — ID 39076
 
-Setelah mengganti isi laporan, guru meminta judul berkas tetap mudah dipahami. Pilihan yang sesuai ialah ...
+Untuk proyek tumbuhan, setiap kelompok menyimpan laporan mingguan. Nama mana paling mudah dipahami saat semua laporan terkumpul?
 
-A. nama singkat yang menyebut topik dan penanda versi yang disepakati
-B. semua berkas diberi nama Ini supaya tidak ada perbedaan
-C. nama yang hanya berisi banyak tanda seru tanpa arti
-D. nama dipilih agar tidak seorang pun dapat mengenali topiknya
+- **A.** Kacang_K2_Minggu03.
+- **B.** Laporan_baru.
+- **C.** Dokumen_terakhir.
+- **D.** Karya_kelompok.
 
-**Kunci: A.** Tujuan penamaan ialah membantu menemukan serta membedakan berkas. Aturan kelas dapat berbeda, tetapi nama perlu dipahami bersama dan sesuai kebutuhan, bukan sengaja menyembunyikan topik.
+**Kunci: A.** Nama pertama menyatakan topik, kelompok dan waktu secara langsung. Tiga lainnya belum membedakan laporan secara cukup.
 
-## 19. Mudah
+## 19. Mudah — ID 39078
 
 Daftar berkas dapat disusun menurut nama atau tanggal perubahan. Mengapa petugas perlu tahu cara urut yang sedang dipakai?
 
-A. posisi paling atas belum selalu berarti versi isi paling baru
-B. setiap daftar otomatis selalu urut menurut nomor versi
-C. urutan tampilan selalu mengubah isi semua berkas
-D. berkas terbawah pasti rusak
+- **A.** posisi paling atas belum selalu berarti versi isi paling baru
+- **B.** setiap daftar otomatis selalu urut menurut nomor versi
+- **C.** urutan tampilan selalu mengubah isi semua berkas
+- **D.** berkas terbawah pasti rusak
 
 **Kunci: A.** Tampilan bergantung pilihan urut. Nama dan tanggal juga perlu ditafsirkan sesuai riwayat; posisi atas sendiri tidak membuktikan isi atau mutu berkas.
 
-## 20. Mudah
+## 20. Mudah — ID 39080
 
-Karya disalin ke media cadangan sebelum perbaikan. Setelah itu salinan kerja diedit, tanpa sinkronisasi otomatis. Salinan cadangan ...
+Pameran mempunyai satu draf poster dan satu salinan terpisah. Kelompok ingin mencoba dua susunan gambar berbeda tanpa perubahan pada salah satu memengaruhi yang lain. Pengaturan apa yang sesuai?
 
-A. tetap berisi keadaan saat disalin sampai diperbarui lagi
-B. berubah menjadi program pengedit tanpa perintah
-C. pasti langsung mengikuti semua perubahan di mana pun
-D. tidak lagi dapat disebut salinan karena kerja sudah diedit
+- **A.** Salinan terpisah tanpa pembaruan otomatis antarberkas.
+- **B.** Dua pintasan menuju draf yang sama.
+- **C.** Dua ikon untuk folder yang sama.
+- **D.** Dua anggota membuka satu berkas bersama dengan perubahan disinkronkan.
 
-**Kunci: A.** Salinan terpisah merekam keadaan saat dibuat. Perubahan berikut pada satu berkas tidak otomatis menyebar ke berkas lain kecuali ada mekanisme yang dinyatakan; soal tidak memakai sinkronisasi otomatis.
+**Kunci: A.** Kedua karya perlu dapat disunting secara mandiri. Pintasan atau satu berkas yang dibuka bersama tetap mengarah pada sumber yang sama, berbeda dari salinan terpisah.
 
-## 21. Mudah
+## 21. Mudah — ID 39082
 
-Dita ingin melihat isi berkas sebelum memutuskan apakah itu draf yang dicari. Perintah yang sesuai ialah ...
+Dita mendapat dua draf cerita dari guru. Ia belum tahu yang mana memuat bagian penutup. Bagaimana memastikan draf yang dimaksud?
 
-A. ganti nama semua folder tanpa melihat isi
-B. buka berkas dengan aplikasi yang cocok
-C. pindah ke tempat sampah agar isinya terlihat benar
-D. hapus permanen berkas
+- **A.** Bandingkan nama tanpa membaca isi.
+- **B.** Buka berkas yang diizinkan dengan aplikasi sesuai dan baca isinya.
+- **C.** Pilih berkas dengan ikon lebih besar.
+- **D.** Pilih berkas yang terletak paling atas tanpa melihat aturan urut.
 
-**Kunci: B.** Membuka berkas melalui aplikasi sesuai membantu memeriksa isi. Mengubah lokasi atau nama tidak sendirian memastikan isinya cocok dengan yang dicari.
+**Kunci: B.** Isi penutup hanya dapat dipastikan melalui isi berkas atau pemeriksaan yang sah, bukan bentuk ikon atau posisi daftar saja.
 
-## 22. Mudah
+## 22. Mudah — ID 39084
 
-Pada model folder, satu folder dapat berisi ...
+Mana contoh susunan folder yang dapat membantu organisasi laporan kelas?
 
-A. hanya satu huruf yang tidak boleh diubah
-B. hanya benda fisik seperti buku kertas
-C. selalu tepat satu berkas tanpa subfolder
-D. beberapa berkas dan subfolder
+- **A.** Satu laporan wajib menjadi satu folder kosong.
+- **B.** Semua laporan ditulis sebagai nama program yang sama.
+- **C.** Folder hanya berfungsi sebagai nama satu berkas.
+- **D.** Folder Kebun berisi beberapa laporan dan subfolder Foto.
 
-**Kunci: D.** Folder mengatur kumpulan berkas serta dapat mempunyai folder di dalamnya. Isi nyata dan batas kapasitas bergantung sistem, tetapi tidak ada aturan satu folder wajib tepat satu berkas pada model ini.
+**Kunci: D.** Dalam satu folder dapat dikelompokkan beberapa berkas dan subfolder. Pemisahan membantu menemukan jenis isi.
 
-## 23. Mudah
+## 23. Mudah — ID 39086
 
-Petugas menulis “Foto daun disimpan di folder Daun, bukan folder Akar”. Catatan itu terutama memperjelas ...
+Catatan guru menyebut gambar daun berada di Daun, sedangkan gambar akar di Akar. Bila mencari berkas daun, informasi utama dari catatan itu ialah ...
 
-A. semua foto lain harus dihapus
-B. ukuran setiap foto dalam sentimeter
-C. jenis kamera yang pasti dipakai
-D. lokasi penyimpanan yang dimaksud
+- **A.** Ukuran gambar.
+- **B.** Tanggal pemotretan.
+- **C.** Jenis kamera.
+- **D.** Folder tempat mencarinya.
 
-**Kunci: D.** Nama folder memberi letak yang bisa diikuti. Ia tidak sendirian menunjukkan ukuran objek, asal kamera, atau nasib berkas lain.
+**Kunci: D.** Nama Daun menunjukkan lokasi yang perlu dituju, bukan rincian teknis foto.
 
-## 24. Mudah
+## 24. Mudah — ID 39088
 
 Berkas asal rusak, tetapi salinan cadangan yang sesuai masih dapat dibuka. Kegunaan salinan itu ialah ...
 
-A. menyediakan isi yang dapat dipakai untuk pemulihan sesuai waktu cadangannya
-B. membuktikan tidak pernah terjadi kerusakan pada asal
-C. menjamin semua perubahan setelah pencadangan sudah ada
-D. menghapus perlunya memeriksa isi salinan
+- **A.** menyediakan isi yang dapat dipakai untuk pemulihan sesuai waktu cadangannya
+- **B.** membuktikan tidak pernah terjadi kerusakan pada asal
+- **C.** menjamin semua perubahan setelah pencadangan sudah ada
+- **D.** menghapus perlunya memeriksa isi salinan
 
 **Kunci: A.** Cadangan yang terbaca dapat memulihkan isi sampai keadaan yang dicadangkan. Perubahan yang belum pernah disalin tidak otomatis ikut; pemeriksaan kesesuaian tetap diperlukan.
 
-## 25. Mudah
+## 25. Mudah — ID 39090
 
-Satu judul berkas tertulis “Laporan_Anggrek”, tetapi isinya foto batu. Mana tindakan yang memperbaiki pengelompokan berdasarkan isi?
+Berkas latihan bernama Laporan_Anggrek ternyata berisi foto batu. Guru meminta penataan berdasarkan isi. Apa tindakan yang tepat?
 
-A. anggap mengganti nama pasti mengubah foto batu menjadi anggrek
-B. tetap nyatakan isinya anggrek karena namanya begitu
-C. periksa berkas lalu sesuaikan nama atau lokasi dengan isi yang benar
-D. hapus seluruh folder anggrek tanpa memeriksa berkas lain
+- **A.** Tandai sebagai laporan anggrek yang sudah benar.
+- **B.** Kelompokkan berdasarkan panjang nama saja.
+- **C.** Periksa dan sepakati nama serta lokasi yang sesuai dengan foto batu.
+- **D.** Anggap foto batu telah berubah karena labelnya anggrek.
 
-**Kunci: C.** Nama dapat salah atau tidak sesuai. Memeriksa isi lalu memperbaiki pengelompokan menjaga hubungan keduanya; nama tidak mengubah benda yang difoto.
+**Kunci: C.** Nama harus membantu mengenali isi. Kesalahan label perlu diperbaiki berdasarkan pemeriksaan, bukan dianggap mengubah data.
 
-## 26. Mudah
+## 26. Mudah — ID 39092
 
 Dalam latihan, pintasan adalah tautan menuju berkas asal, bukan salinan isinya. Jika guru memerlukan cadangan terpisah, yang perlu dibuat ialah ...
 
-A. pintasan kedua tanpa menyalin isi
-B. salinan berkas, bukan hanya pintasan
-C. ikon kosong yang menyerupai berkas asal
-D. nama berkas di kertas tanpa menyimpan data
+- **A.** pintasan kedua tanpa menyalin isi
+- **B.** salinan berkas, bukan hanya pintasan
+- **C.** ikon kosong yang menyerupai berkas asal
+- **D.** nama berkas di kertas tanpa menyimpan data
 
 **Kunci: B.** Tautan membantu akses tetapi masih bergantung pada tujuan asal. Cadangan terpisah memerlukan isi tersalin; memperbanyak jalan menuju satu sumber bukan memperbanyak salinan isi.
 
-## 27. Mudah
+## 27. Mudah — ID 39094
 
-Sebelum menyimpan berkas baru ke folder bersama, Arga memeriksa nama yang sudah ada. Tujuannya ialah ...
+Arga menyiapkan poster baru untuk folder kelas. Mengapa perlu mengecek nama berkas yang sudah ada sebelum menyimpan?
 
-A. mengganti nama pembuat semua karya
-B. membuktikan semua isi bernama sama pasti sama
-C. memastikan berkas baru harus menghapus folder lama
-D. menghindari menimpa atau tertukar dengan karya lain
+- **A.** Agar semua poster memiliki warna sama.
+- **B.** Agar folder selalu diurutkan menurut tanggal.
+- **C.** Agar semua poster dianggap satu versi yang sama.
+- **D.** Agar karya baru tidak tertukar atau menimpa karya lain dengan nama sama.
 
-**Kunci: D.** Pemeriksaan nama serta lokasi membantu membedakan berkas dan menanggapi peringatan penimpaan dengan tepat. Kesamaan nama belum membuktikan kesamaan isi atau kepemilikan.
+**Kunci: D.** Nama dan lokasi menentukan tujuan penyimpanan. Pemeriksaan mencegah salah memilih tujuan, terutama bila ada peringatan benturan nama.
 
-## 28. Mudah
+## 28. Mudah — ID 39096
 
 Aturan kelas memakai nomor dua digit: Sesi01, Sesi02, dan seterusnya. Nama yang sesuai untuk sesi ketiga ialah ...
 
-A. Sesi03
-B. Sesi3terakhir
-C. Sesi00
-D. Sesi30
+- **A.** Sesi03
+- **B.** Sesi3terakhir
+- **C.** Sesi00
+- **D.** Sesi30
 
 **Kunci: A.** Angka 03 berarti urutan tiga dan mengikuti pola dua digit. Nol di depan menjaga bentuk penamaan yang seragam; 30 menunjukkan urutan berbeda.
 
-## 29. Mudah
+## 29. Mudah — ID 39098
 
-Rencana penyimpanan kelas disepakati agar semua anggota dapat menemukan hasil. Mengapa aturan nama perlu dijelaskan kepada anggota baru?
+Teman baru membaca nama K2_S1_v3 tetapi tidak tahu arti K dan S. Apa yang paling membantu?
 
-A. kode yang belum dipahami belum membantu orang menafsirkan isi dan urutan
-B. anggota baru harus menebak tanpa boleh bertanya
-C. setiap orang otomatis mengetahui semua singkatan kelas
-D. nama yang sulit dipahami selalu membuat berkas lebih benar
+- **A.** Berikan petunjuk arti kode yang dipakai kelas.
+- **B.** Gunakan kode yang lebih panjang tanpa penjelasan.
+- **C.** Jelaskan hanya ukuran berkas.
+- **D.** Minta teman menebak apakah v3 nama mata pelajaran.
 
-**Kunci: A.** Kesepakatan nama bekerja jika maknanya dapat dipahami. Penjelasan kode membantu penggunaan bersama, sedangkan penamaan konsisten yang tidak dijelaskan dapat tetap membingungkan.
+**Kunci: A.** Penamaan bersama berguna jika anggota memahami makna tiap bagian. Petunjuk membantu menafsirkan kode dengan konsisten.
 
-## 30. Mudah
+## 30. Mudah — ID 39100
 
-Guru meminta anak menyerahkan versi yang sudah diperiksa. Sebelum mengirim, kegiatan yang paling membantu ialah ...
+Guru meminta naskah revisi yang sudah memuat penutup. Sebelum menyerahkan satu berkas, apa yang perlu dipastikan?
 
-A. mengirim seluruh folder meskipun hanya satu berkas diminta
-B. memilih nama paling panjang tanpa melihat isi
-C. menganggap semua berkas dalam satu folder pasti sudah diperiksa
-D. membuka berkas tujuan dan mencocokkan isi dengan versi yang diminta
+- **A.** Nama berkas paling panjang.
+- **B.** Berkas paling sering dibuka.
+- **C.** Semua draf dimasukkan ke dalam satu kiriman.
+- **D.** Berkas yang dipilih benar-benar memuat penutup yang diminta.
 
-**Kunci: D.** Pemeriksaan berkas tujuan menjaga hubungan nama, isi, serta status. Panjang nama atau letak dalam folder tidak cukup membuktikan bahwa versi itu sudah sesuai permintaan.
+**Kunci: D.** Dengan membuka berkas tujuan dan mencocokkan isi, siswa dapat memastikan revisi yang diminta benar-benar tersimpan.
 
-## 31. Sedang
+## 31. Sedang — ID 39102
 
-Folder Kebun berisi subfolder Foto dan Catatan. Berkas Tinggi berada di Catatan. Jalur yang tepat untuk membukanya dari Kebun ialah ...
+Dalam folder Kebun ada Foto dan Catatan. Catatan berisi dokumen Tinggi. Rute dari folder Kebun ke Tinggi ialah ...
 
-A. Tinggi → Foto → Kebun
-B. Kebun → Catatan → Tinggi
-C. Kebun → Foto → Tinggi
-D. Catatan → Kebun → Foto
+- **A.** Kebun → Foto → Tinggi.
+- **B.** Kebun → Catatan → Tinggi.
+- **C.** Kebun → Tinggi → Catatan.
+- **D.** Kebun → Foto → Catatan → Tinggi.
 
-**Kunci: B.** Tinggi berada pada Catatan yang ada di dalam Kebun. Jalur mengikuti hubungan wadah dari luar ke dalam, bukan hanya menyebut seluruh nama yang tersedia secara acak.
+**Kunci: B.** Tinggi berada langsung di Catatan, dan Catatan berada dalam Kebun. Jalur mengikuti hierarki folder tersebut.
 
-## 32. Sedang
+## 32. Sedang — ID 39104
 
-Nala mempunyai gambar versi 1, lalu ingin mencoba warna baru sambil mempertahankan versi 1. Aplikasi tidak punya riwayat otomatis. Rencana yang sesuai ialah ...
+Nala hendak mencoba latar baru pada gambar tanpa mengubah draf pertama. Aplikasi tidak punya riwayat otomatis. Rencana mana cocok?
 
-A. ganti nama versi 1 menjadi versi 2 tanpa membuat salinan, lalu anggap dua versi ada
-B. buat salinan terpisah bernama versi 2, lalu ubah salinan itu
-C. timpa satu-satunya versi 1 lalu harap warna lama tersimpan sendiri
-D. pindah versi 1 ke folder lain lalu anggap pemindahan membuat isi lama dan baru sekaligus
+- **A.** Ganti nama draf awal menjadi versi kedua dan ubah latarnya.
+- **B.** Buat salinan versi kedua dan ubah latar hanya pada salinan itu.
+- **C.** Pindahkan draf ke folder yang berbeda dan ubah latarnya.
+- **D.** Beri penanda versi kedua di daftar tanpa membuat berkas kerja terpisah.
 
-**Kunci: B.** Percobaan warna perlu berkas kerja lain jika keadaan lama hendak dijaga dan tidak ada riwayat. Salin membuat dua isi yang dapat berbeda setelah diedit; pindah atau ganti nama saja tidak menambah versi isi.
+**Kunci: B.** Salinan memungkinkan penyuntingan satu berkas sambil mempertahankan berkas pertama. Mengganti label atau lokasi saja tidak menambah salinan.
 
-## 33. Sedang
+## 33. Sedang — ID 39106
 
 Pada daftar yang diurutkan menurut huruf satu per satu, Sesi1, Sesi10, Sesi2 muncul dalam urutan itu. Guru hendak menjaga urutan nomor 1, 2, 10 pada nama. Pola yang membantu ialah ...
 
-A. Sesi01, Sesi02, Sesi10
-B. Sesi10, Sesi02, Sesi01 sambil menyatakan nomor terkecil di belakang
-C. SesiA, SesiA, SesiA tanpa penanda nomor
-D. Sesi1, Sesi2, Sesi10 tanpa mengubah aturan urut
+- **A.** Sesi01, Sesi02, Sesi10
+- **B.** Sesi10, Sesi02, Sesi01 sambil menyatakan nomor terkecil di belakang
+- **C.** SesiA, SesiA, SesiA tanpa penanda nomor
+- **D.** Sesi1, Sesi2, Sesi10 tanpa mengubah aturan urut
 
 **Kunci: A.** Pada pola dua digit, 01/02/10 dapat mengikuti urutan nomor dalam perbandingan karakter yang dinyatakan. Tanpa nol di depan, bagian awal Sesi1 juga dimiliki Sesi10 sehingga urutan nama berbeda dari urutan nilai angka.
 
-## 34. Sedang
+## 34. Sedang — ID 39108
 
-Terdapat Puisi pada folder Nala dan Puisi pada folder Rafi. Guru meminta milik Rafi. Nala mengganti nama foldernya menjadi RafiLama. Apakah itu memindahkan kepemilikan isi Puisinya?
+Ada dokumen Puisi karya Nala dalam folder Nala, serta Puisi karya Rafi dalam folder Rafi. Nala mengganti nama foldernya menjadi RafiLama. Apa yang dapat disimpulkan?
 
-A. ya; setiap nama folder otomatis menentukan siapa penulis sebenarnya
-B. tidak; folder tidak pernah boleh diganti nama pada sistem apa pun
-C. tidak; perubahan nama folder tidak membuktikan puisi di dalam dibuat Rafi
-D. ya; semua isi dua folder bernama mirip menjadi satu berkas
+- **A.** Puisi Nala otomatis menjadi karya Rafi.
+- **B.** Kedua puisi kini menjadi satu berkas.
+- **C.** Nama lokasi berubah, tetapi kepengarangan puisi Nala tidak berubah.
+- **D.** Nama kedua dokumen otomatis menjadi RafiLama.
 
-**Kunci: C.** Nama wadah adalah label lokasi, bukan bukti pengarang. Mengenali pemilik karya dapat memerlukan isi atau catatan proses; penggantian nama tidak memindahkan kepengarangan.
+**Kunci: C.** Label folder tidak menetapkan siapa penulis karya. Perubahan nama wadah tidak menyatukan isi folder atau memindahkan kepengarangan.
 
-## 35. Sedang
+## 35. Sedang — ID 39110
 
-Berkas A disalin dari Kerja ke Cadangan pada pukul 09.00. Pukul 09.10 A di Kerja diperbaiki tanpa sinkronisasi. Pukul 09.15 yang dibuka ialah salinan pada Cadangan. Isi yang terlihat berasal dari ...
+Pada pukul 09.00, salinan terpisah draf dibuat ketika judul belum diisi. Judul ditambahkan pada draf kerja pukul 09.10 dan disimpan. Seorang anggota membuka salinan pukul 09.15, tanpa ada sinkronisasi. Ia belum melihat judul. Apakah keadaan ini sesuai catatan?
 
-A. keadaan asal sebelum A pertama kali dibuat
-B. keadaan A pada saat 09.00, belum memuat perbaikan 09.10
-C. keadaan A pada 09.10 karena semua salinan otomatis mengikuti
-D. keadaan kosong karena salinan tidak dapat dibuka setelah asal diedit
+- **A.** Tidak, setiap berkas otomatis mengikuti draf kerja.
+- **B.** Ya, salinan dibuat sebelum judul ditambahkan.
+- **C.** Tidak, waktu buka menunjukkan isi pada pukul 09.15.
+- **D.** Ya, karena semua berkas yang dibuka pagi hari harus tanpa judul.
 
-**Kunci: B.** Salinan terpisah menangkap keadaan saat disalin. Membuka Cadangan setelah perbaikan tidak mengubah waktunya menjadi salinan terbaru bila tidak ada pembaruan atau sinkronisasi.
+**Kunci: B.** Salinan merekam keadaan saat dibuat. Waktu berkas dibuka bukan waktu isi salinan diperbarui.
 
-## 36. Sedang
+## 36. Sedang — ID 39112
 
-Simpan baru akan memakai nama yang sama dengan berkas teman pada folder bersama. Aplikasi memberi pilihan TIMPA atau BATAL. Anak belum mengetahui isi berkas teman. Tindakan yang menjaga pekerjaan keduanya ialah ...
+Poster baru Dini akan disimpan ke folder kelas, tetapi aplikasi memperingatkan bahwa nama yang sama sudah digunakan. Isi karya lama belum diketahui. Keputusan yang paling baik ialah ...
 
-A. ganti nama pembuat dalam isi berkas teman tanpa izin
-B. batalkan dahulu, periksa dengan pendamping, lalu pilih nama berbeda bila memang dua karya
-C. hapus folder agar tidak muncul peringatan lagi
-D. langsung timpa karena nama sama menjamin isi sama
+- **A.** Anggap kedua poster sama hanya berdasarkan nama.
+- **B.** Tunda penyimpanan ke nama itu, periksa bersama guru, lalu gunakan nama berbeda bila perlu.
+- **C.** Anggap peringatan membuktikan poster baru salah.
+- **D.** Simpan poster ke folder lain tanpa mencatat lokasinya.
 
-**Kunci: B.** Peringatan menunjukkan benturan tujuan simpan, bukan kesamaan isi. Memeriksa dan membedakan nama dapat menjaga kedua karya; keputusan timpa memerlukan kepastian tentang berkas yang hendak diganti.
+**Kunci: B.** Peringatan menunjukkan benturan nama di tujuan, bukan kesamaan karya. Pemeriksaan dan penamaan yang jelas melindungi hasil kedua pembuat.
 
-## 37. Sedang
+## 37. Sedang — ID 39114
 
 Sebuah pintasan bernama Puisi berada pada folder Pameran dan menunjuk berkas di folder Kerja. Berkas asal diperbaiki. Pintasan bukan salinan isi dan masih mengarah ke berkas yang sama. Saat dibuka, ia mengakses ...
 
-A. berkas asal yang kini diperbaiki
-B. isi lama yang pasti dibekukan saat pintasan dibuat
-C. berkas baru tanpa hubungan ke asal
-D. dua puisi sekaligus karena ada dua ikon
+- **A.** berkas asal yang kini diperbaiki
+- **B.** isi lama yang pasti dibekukan saat pintasan dibuat
+- **C.** berkas baru tanpa hubungan ke asal
+- **D.** dua puisi sekaligus karena ada dua ikon
 
 **Kunci: A.** Pintasan menjadi jalan akses ke sumber, bukan snapshot tersendiri. Jika masih menunjuk sumber yang sama, yang diakses adalah keadaan sumber saat dibuka, sesuai kemampuan model.
 
-## 38. Sedang
+## 38. Sedang — ID 39116
 
-Satu berkas 4 ruang disalin dua kali menjadi dua salinan terpisah pada media yang sama. Pada model tiap salinan memakai 4 ruang penuh, tanpa pemampatan. Ruang untuk asal beserta dua salinan ialah ...
+Satu berkas membutuhkan empat ruang penyimpanan. Dua salinan utuh ditambahkan pada media yang sama, masing-masing juga empat ruang. Berapa ruang yang diperlukan untuk seluruh berkas itu?
 
-A. 6 ruang
-B. 4 ruang
-C. 12 ruang
-D. 8 ruang
+- **A.** 4 ruang.
+- **B.** 8 ruang.
+- **C.** 12 ruang.
+- **D.** 16 ruang.
 
-**Kunci: C.** Terdapat tiga berkas: satu asal serta dua salinan. Masing-masing 4 ruang, jadi 3×4=12. Kata dua salinan tidak menghilangkan berkas asal; model tidak memakai deduplikasi atau pemampatan.
+**Kunci: C.** Ada tiga berkas dengan ukuran masing-masing empat, yaitu asal dan dua salinan. Total 3 × 4 = 12 ruang.
 
-## 39. Sedang
+## 39. Sedang — ID 39118
 
-Daftar menunjukkan Gambar_v3 terakhir dibuka hari Senin dan Gambar_v2 terakhir dibuka hari Selasa. Nomor versi sudah ditetapkan sesuai tahap isi, tidak diganti lagi. Mengapa yang terakhir dibuka belum tentu versi isi terbaru?
+Daftar menunjukkan Gambar_v3 dibuka Senin, sedangkan Gambar_v2 dibuka Selasa. Nomor versi sudah ditetapkan berdasarkan tahap isi. Mengapa v2 dapat memiliki waktu akses lebih baru?
 
-A. hariSelasa selalu berarti tahap isi kedua lebih baru daripada tahap ketiga
-B. semua versi otomatis berubah nomor saat dibuka
-C. membuka berkas lama dapat terjadi setelah versi lebih baru dibuat
-D. tanggal akses pasti sama dengan tanggal semua perubahan isi
+- **A.** Nomor versi selalu turun ketika berkas dibuka.
+- **B.** Waktu akses menggantikan nomor versi pada nama.
+- **C.** Seseorang dapat membaca draf lama setelah versi baru dibuat.
+- **D.** Versi ketiga otomatis berubah menjadi versi kedua pada hari Selasa.
 
-**Kunci: C.** Waktu akses menunjukkan kapan dibuka, bukan urutan isi bila berkas lama dapat dibuka kembali. Nomor versi yang ditetapkan memberi urutan tahap, sementara isi tetap perlu diperiksa jika ada keraguan.
+**Kunci: C.** Waktu akses menggambarkan kapan suatu berkas dibuka. Itu bukan bukti tahap penyuntingan lebih baru.
 
-## 40. Sedang
+## 40. Sedang — ID 39120
 
-Guru memindahkan folder Foto yang berisi A dan B dari Kebun ke Pameran. Pada model semua isi ikut berpindah dan tidak ada salinan tertinggal. Letak A kini ialah ...
+Foto berisi A dan B di dalam Kebun. Guru memindahkan folder Foto beserta semua isinya ke Pameran. Jalur A sekarang ialah ...
 
-A. Kebun → Foto → A
-B. Kebun → Pameran → A
-C. Pameran → A, karena folder Foto otomatis hilang
-D. Pameran → Foto → A
+- **A.** Kebun → Foto → A.
+- **B.** Pameran → A.
+- **C.** Pameran → A → Foto.
+- **D.** Pameran → Foto → A.
 
-**Kunci: D.** Memindahkan wadah beserta isinya mempertahankan hubungan A di dalam Foto, tetapi mengganti induk Foto menjadi Pameran. Berkas tidak langsung meloncat keluar dari subfoldernya.
+**Kunci: D.** Folder yang berpindah membawa isinya. Berkas A tetap di Foto, tetapi induk Foto telah menjadi Pameran.
 
-## 41. Sedang
+## 41. Sedang — ID 39122
 
 Lima berkas berada di folder Kerja. Cadangan dan Selesai mula-mula kosong. Dua disalin ke Cadangan, lalu satu dari lima asal dipindah ke Selesai. Tidak ada penghapusan lain. Banyak berkas di Kerja, Cadangan, Selesai berturut-turut ialah ...
 
-A. 2, 2, 1
-B. 4, 1, 2
-C. 5, 2, 1
-D. 4, 2, 1
+- **A.** 2, 2, 1
+- **B.** 4, 1, 2
+- **C.** 5, 2, 1
+- **D.** 4, 2, 1
 
 **Kunci: D.** Salin dua tidak mengurangi Kerja. Pindah satu kemudian menguranginya dari lima menjadi empat dan menambah Selesai satu. Cadangan tetap dua; jumlah salinan keseluruhan kini tujuh.
 
-## 42. Sedang
+## 42. Sedang — ID 39124
 
 Nama berkas memuat 2026-08-03. Kesepakatan kelompok adalah tahun-bulan-tanggal. Catatan waktu yang sesuai ialah ...
 
-A. 3 Agustus 2026
-B. 8 Maret 2026
-C. 26 Agustus 2003
-D. 3 Agustus 2028
+- **A.** 3 Agustus 2026
+- **B.** 8 Maret 2026
+- **C.** 26 Agustus 2003
+- **D.** 3 Agustus 2028
 
 **Kunci: A.** Urutan tahun-bulan-tanggal berarti 2026 sebagai tahun, 08 bulan Agustus, 03 tanggal. Arti diberikan oleh kesepakatan, sehingga tidak dibaca dengan pola tanggal-bulan yang berbeda.
 
-## 43. Sedang
+## 43. Sedang — ID 39126
 
-Ada tiga file bernama Akhir, AkhirBaru, dan AkhirBenar. Dua kali revisi berikutnya masih akan dibuat. Masalah penamaan yang paling perlu diperbaiki ialah ...
+Sebuah kelompok mempunyai Akhir, AkhirBaru, dan AkhirBenar. Masih ada dua putaran perbaikan. Mengapa penamaan itu kurang membantu?
 
-A. nama AkhirBenar membuktikan isi bebas salah
-B. label relatif itu belum menjelaskan urutan revisi secara konsisten
-C. kata Baru berarti berkas selalu diperbarui otomatis
-D. tiga nama berbeda selalu membuat satu aturan urut yang jelas
+- **A.** Nama ketiganya sudah menunjukkan tanggal perubahan.
+- **B.** Urutan versi tidak jelas ketika semakin banyak revisi.
+- **C.** Nama Akhir hanya bisa digunakan pada satu folder kosong.
+- **D.** Kata Benar menjelaskan semua pemeriksaan yang sudah selesai.
 
-**Kunci: B.** Kata baru atau benar bergantung konteks dan dapat terus bertambah tanpa urutan tegas. Penanda versi atau tanggal yang disepakati membantu; nama bagus tidak menjamin isi telah diperiksa.
+**Kunci: B.** Label relatif tidak menetapkan urutan yang konsisten. Penanda versi atau tanggal menurut kesepakatan membantu menelusuri tahap.
 
-## 44. Sedang
+## 44. Sedang — ID 39128
 
-Nino membuat salinan kerja dari draf, lalu menghapus satu paragraf hanya pada salinan kerja. Draf asal tidak terhubung sinkronisasi. Paragraf itu ...
+Nino mempunyai dua salinan draf terpisah yang berisi pembuka, isi dan penutup. Pada salinan kerja, ia memperpendek pembuka. Tidak ada sinkronisasi. Apa yang dapat dibaca pada draf asal?
 
-A. berpindah menjadi nama folder
-B. tetap ada pada draf asal yang tidak diubah
-C. otomatis muncul pada printer walau tidak dicetak
-D. pasti hilang dari semua salinan lain
+- **A.** Pembuka versi pendek.
+- **B.** Pembuka dalam keadaan sebelum diperpendek.
+- **C.** Hanya penutup.
+- **D.** Dua versi pembuka dalam satu draf.
 
-**Kunci: B.** Penghapusan pada satu salinan terpisah tidak menyebar sendiri ke sumber lain. Isi draf lama tetap sesuai keadaan yang disimpan, walau bukan berarti seluruh versi baru harus kembali ke draf tersebut.
+**Kunci: B.** Perubahan hanya dilakukan pada salinan kerja, sehingga draf asal tetap memuat pembuka lama.
 
-## 45. Sedang
+## 45. Sedang — ID 39130
 
 Sistem latihan hanya menerima satu berkas dengan nama persis sama dalam satu folder. Dua karya berbeda sama-sama bernama Poster. Cara menjaga keduanya sesuai aturan itu ialah ...
 
-A. beri nama yang membedakan atau simpan di folder berbeda sesuai kesepakatan
-B. hapus satu karya tanpa memeriksa karena jumlah nama hanya satu
-C. ganti semua berkas lain menjadi Poster juga
-D. paksa dua nama persis sama di folder yang sama tanpa menanggapi aturan
+- **A.** beri nama yang membedakan atau simpan di folder berbeda sesuai kesepakatan
+- **B.** hapus satu karya tanpa memeriksa karena jumlah nama hanya satu
+- **C.** ganti semua berkas lain menjadi Poster juga
+- **D.** paksa dua nama persis sama di folder yang sama tanpa menanggapi aturan
 
 **Kunci: A.** Batas diberikan untuk sistem latihan ini. Nama berbeda atau lokasi berbeda dapat membedakan karya; tidak diklaim semua layanan mempunyai aturan penamaan identik.
 
-## 46. Sedang
+## 46. Sedang — ID 39132
 
 Folder berwarna hijau menampung gambar. Guru mengganti warnanya menjadi kuning tanpa memindah isi. Kesimpulan yang tepat ialah ...
 
-A. warna penanda berubah; lokasi dan isi berkas tetap
-B. semua foto yang semula hijau otomatis dihapus
-C. semua gambar berubah menjadi kuning di dalam berkas
-D. folder pasti mempunyai salinan baru di tempat lain
+- **A.** warna penanda berubah; lokasi dan isi berkas tetap
+- **B.** semua foto yang semula hijau otomatis dihapus
+- **C.** semua gambar berubah menjadi kuning di dalam berkas
+- **D.** folder pasti mempunyai salinan baru di tempat lain
 
 **Kunci: A.** Warna folder adalah penanda tampilan pada sistem yang mendukungnya. Ia tidak sama dengan warna isi gambar dan tidak sendirian menunjukkan peristiwa salin atau pindah.
 
-## 47. Sedang
+## 47. Sedang — ID 39134
 
-Berkas terakhir tidak bisa dibuka. Salinan kemarin bisa dibuka tetapi belum memuat paragraf yang ditulis pagi ini. Rencana pemulihan yang sesuai fakta ialah ...
+Draf pagi tidak dapat dibuka lagi. Cadangan kemarin bisa dibuka, tetapi belum memuat paragraf penutup yang ditulis pagi ini. Bagian mana masih memerlukan pekerjaan?
 
-A. klaim tambahan pagiini pasti sudah ada karena salinan bisa dibuka
-B. hapus cadangan kemarin karena belum lengkap
-C. ganti nama salinan kemarin menjadi terbaru dan anggap isi bertambah
-D. gunakan salinan kemarin sebagai dasar dan telusuri atau buat ulang tambahan pagi ini dengan penjelasan
+- **A.** Seluruh isi, karena cadangan kemarin tidak memiliki manfaat.
+- **B.** Tidak ada, karena nama baru akan menambahkan paragraf penutup.
+- **C.** Draf kemarin otomatis memiliki paragraf dari pagi ini.
+- **D.** Paragraf penutup; gunakan draf kemarin sebagai dasar dan susun ulang bila tidak ada salinan lain yang sah.
 
-**Kunci: D.** Cadangan lama tetap berguna untuk bagian yang ada, namun tidak menciptakan perubahan yang belum disalin. Pemulihan perlu membedakan isi yang terselamatkan dari tambahan yang masih harus ditelusuri.
+**Kunci: D.** Cadangan yang terbaca menyelamatkan bagian yang tersedia ketika disalin. Perubahan setelahnya belum tentu tercakup; bagian yang kurang perlu dipulihkan dari sumber sah atau ditulis ulang.
 
-## 48. Sedang
+## 48. Sedang — ID 39136
 
 Dua salinan berada di dua folder tetapi keduanya pada satu flashdisk. Flashdisk itu tidak dapat diakses karena rusak. Mengapa ini menunjukkan perlunya memperhatikan tempat cadangan?
 
-A. dua nama folder menjamin media tidak pernah rusak
-B. dua lokasi folder belum tentu memberi perlindungan dari kerusakan media yang sama
-C. salinan pada satu media selalu mempunyai isi berbeda
-D. cadangan tidak boleh berada pada media apa pun
+- **A.** dua nama folder menjamin media tidak pernah rusak
+- **B.** dua lokasi folder belum tentu memberi perlindungan dari kerusakan media yang sama
+- **C.** salinan pada satu media selalu mempunyai isi berbeda
+- **D.** cadangan tidak boleh berada pada media apa pun
 
 **Kunci: B.** Folder berbeda membantu organisasi, tetapi keduanya masih bergantung pada media yang sama. Cadangan untuk gangguan media memerlukan pertimbangan media terpisah yang dikelola pendamping; soal tidak menghapus kegunaan salinan terhadap jenis kekeliruan lain.
 
-## 49. Sedang
+## 49. Sedang — ID 39138
 
-Daftar berkas asli memuat Puisi_A dan Puisi_B. Petugas hanya menyembunyikan tampilan Puisi_B dengan penyaring, tanpa menghapus atau memindah. Pernyataan yang sesuai ialah ...
+Daftar Folder Puisi semula menunjukkan Puisi_A dan Puisi_B. Setelah penyaring nama diterapkan, hanya Puisi_A terlihat. Tidak ada berkas yang dipindah atau dihapus. Di manakah Puisi_B?
 
-A. Puisi_A otomatis memuat seluruh isi Puisi_B
-B. Puisi_B pasti terhapus permanen
-C. Puisi_B tidak terlihat pada daftar tersaring tetapi tetap tersimpan
-D. penyaring pasti membuat salinan fisik ke media baru
+- **A.** Berpindah ke folder lain secara otomatis.
+- **B.** Tergabung sebagai isi Puisi_A.
+- **C.** Tetap tersimpan pada folder Puisi tetapi tidak terlihat di daftar tersaring.
+- **D.** Menjadi salinan pada media cadangan.
 
-**Kunci: C.** Penyaring mengatur yang ditampilkan. Ketidakhadiran dari satu daftar tidak langsung berarti berkas tidak ada; perlu memeriksa cakupan tampilan serta lokasi sumber.
+**Kunci: C.** Penyaring mengatur daftar yang terlihat, bukan mengubah keberadaan atau lokasi berkas pada skenario ini.
 
-## 50. Sedang
+## 50. Sedang — ID 39140
 
 Rencana folder memakai satu folder untuk tiap mata pelajaran, kemudian subfolder semester. Berkas Matematika semester 2 ditempatkan pada ...
 
-A. Bahasa → Semester2
-B. Matematika → Semester1
-C. Matematika → Semester2
-D. Semester2 → SemuaNama tanpa folder mata pelajaran
+- **A.** Bahasa → Semester2
+- **B.** Matematika → Semester1
+- **C.** Matematika → Semester2
+- **D.** Semester2 → SemuaNama tanpa folder mata pelajaran
 
 **Kunci: C.** Urutan yang disepakati adalah mata pelajaran dahulu, kemudian semester. Jalur harus mencocokkan dua unsur, bukan hanya angka semester atau topik secara terpisah.
 
-## 51. Sedang
+## 51. Sedang — ID 39142
 
-Pada model, HAPUS memindahkan ke tempat sampah, dan PULIHKAN mengembalikan berkas beserta isi terakhir sebelum terhapus. Cerita diedit dan disimpan, terhapus, lalu dipulihkan. Isi yang kembali ialah ...
+Sistem kartu latihan mengembalikan berkas terhapus dengan isi terakhir yang disimpan sebelum terhapus. Cerita mula-mula tanpa penutup, kemudian penutup ditambahkan dan disimpan. Berkas terhapus karena tidak sengaja. Apa isi cerita setelah dipulihkan?
 
-A. isi yang baru dikarang dari nama Cerita
-B. versi sebelum semua perubahan meskipun versi edit sudah disimpan
-C. isi kosong karena semua pemulihan selalu mulai dari nol
-D. hasil yang telah diedit dan disimpan sebelum terhapus
+- **A.** Cerita tanpa penutup seperti draf awal.
+- **B.** Isi kosong dengan nama Cerita.
+- **C.** Dua cerita, masing-masing dengan dan tanpa penutup.
+- **D.** Cerita beserta penutup yang telah disimpan.
 
-**Kunci: D.** Aturan pemulihan model mengembalikan berkas dengan keadaan terakhir sebelum terhapus. Pemulihan bukan pemilihan versi lama secara otomatis atau penciptaan isi dari nama.
+**Kunci: D.** Aturan menyatakan isi terakhir sebelum terhapus yang kembali. Penutup sudah tersimpan saat itu.
 
-## 52. Sedang
+## 52. Sedang — ID 39144
 
-Satu folder bernama Cadangan sudah dibuat, tetapi masih kosong. Laporan mengatakan karya telah dicadangkan hanya karena folder itu ada. Penilaian yang tepat ialah ...
+Folder Cadangan sudah dibuat, tetapi masih kosong. Seorang anggota melaporkan semua poster sudah dicadangkan. Apakah keberadaan folder itu membuktikan laporannya?
 
-A. folder bernama Cadangan otomatis membuat semua salinan
-B. nama folder belum membuktikan isi karya sudah disalin dan dapat dibuka
-C. folder kosong pasti memuat salinan tersembunyi tanpa informasi lain
-D. semua folder kosong dilarang pada setiap komputer
+- **A.** Ya, karena nama Cadangan selalu membuat salinan secara otomatis.
+- **B.** Tidak. Harus ada salinan isi yang dapat diperiksa.
+- **C.** Ya, folder kosong menandakan seluruh isi sudah tersimpan tersembunyi.
+- **D.** Tidak, karena folder cadangan hanya boleh berisi satu berkas.
 
-**Kunci: B.** Pencadangan perlu tindakan terhadap isi serta pemeriksaan hasil. Membuat wadah atau memberinya nama belum memindahkan data apa pun ke dalamnya.
+**Kunci: B.** Folder adalah wadah. Pencadangan baru dapat dipastikan melalui salinan berkas yang benar dan terbaca.
 
-## 53. Sedang
+## 53. Sedang — ID 39146
 
 Berkas diberi nama Bunga_v2, tetapi catatan pemeriksa menyebut isi masih sama dengan v1 karena perubahan belum disimpan. Sebelum dianggap versi 2 yang selesai, perlu ...
 
-A. cukup menambah kata Benar pada nama tanpa mengubah isi
-B. memasukkan dan menyimpan perubahan yang dimaksud, lalu memeriksa hasil
-C. menganggap nomor 2 sendiri bukti perubahan isi
-D. menghapus catatan pemeriksa agar nama tampak sesuai
+- **A.** cukup menambah kata Benar pada nama tanpa mengubah isi
+- **B.** memasukkan dan menyimpan perubahan yang dimaksud, lalu memeriksa hasil
+- **C.** menganggap nomor 2 sendiri bukti perubahan isi
+- **D.** menghapus catatan pemeriksa agar nama tampak sesuai
 
 **Kunci: B.** Label versi perlu cocok dengan keadaan isi. Jika perubahan belum tersimpan, penamaan saja tidak menyelesaikan revisi; hasil yang disimpan harus dibuka dan diperiksa.
 
-## 54. Sedang
+## 54. Sedang — ID 39148
 
 Dalam latihan, PINDAH berkas mempertahankan nama serta isi kecuali petugas memilih penggantian. Berkas Cuaca_v1 dipindah dari folder Hari1 ke Hari2 tanpa mengganti apa pun. Mana yang benar?
 
-A. nomor versi pasti menjadi v2
-B. waktu pengamatan asli otomatis berubah menjadi hari 2
-C. lokasi berubah ke Hari2, tetapi isi belum menjadi pengamatan hari 2 hanya karena tempatnya berubah
-D. isi pasti menjadi data hari 2 yang baru
+- **A.** nomor versi pasti menjadi v2
+- **B.** waktu pengamatan asli otomatis berubah menjadi hari 2
+- **C.** lokasi berubah ke Hari2, tetapi isi belum menjadi pengamatan hari 2 hanya karena tempatnya berubah
+- **D.** isi pasti menjadi data hari 2 yang baru
 
 **Kunci: C.** Lokasi dan isi adalah dua unsur berbeda. Menaruh catatan lama di folder baru dapat membuat pengelompokan keliru, tetapi tidak mengubah peristiwa pengamatan yang direkam.
 
-## 55. Sedang
+## 55. Sedang — ID 39150
 
-Dua teman membuka berkas yang mereka kira sama. Satu dari Kerja/Poster, satu dari Cadangan/Poster. Hasilnya berbeda. Pemeriksaan awal yang membantu ialah ...
+Ari melihat Poster dari Kerja, sedangkan Nala membuka Poster dari Cadangan. Gambar mereka berbeda meski nama sama. Catatan apa yang paling berguna untuk menjelaskan perbedaan?
 
-A. anggap nama sama menjamin keduanya satu objek yang sama
-B. hapus salah satu layar dari meja
-C. cocokkan jalur serta riwayat salin/perubahan sebelum menganggap satu layar salah
-D. ganti semua folder menjadi nama Poster tanpa membaca
+- **A.** Ukuran meja kedua teman.
+- **B.** Jumlah folder lain yang tidak terkait.
+- **C.** Jalur dan riwayat penyuntingan masing-masing berkas.
+- **D.** Urutan nama aplikasi di layar.
 
-**Kunci: C.** Nama identik dapat menunjuk salinan berbeda pada lokasi berbeda. Riwayat perubahan membantu menjelaskan isi berbeda; layar tidak otomatis menjadi penyebab hanya karena hasil yang ditampilkan tidak sama.
+**Kunci: C.** Nama yang sama dapat berlaku untuk dua salinan berbeda. Lokasi dan waktu perubahan membantu menjelaskan isi yang terlihat.
 
-## 56. Sedang
+## 56. Sedang — ID 39152
 
 Aturan kelas meminta nama berisi topik, kelompok, dan versi. Berkas Kacang_K2_v3 memenuhi aturan itu, tetapi guru belum memeriksa isinya. Kesimpulan yang tepat ialah ...
 
-A. versi 3 berarti diperiksa tiga guru
-B. seluruh isi pasti benar karena nama lengkap
-C. kelompok lain pasti tidak mempunyai topik kacang
-D. struktur nama sesuai, status isi sudah diperiksa belum dapat dipastikan
+- **A.** versi 3 berarti diperiksa tiga guru
+- **B.** seluruh isi pasti benar karena nama lengkap
+- **C.** kelompok lain pasti tidak mempunyai topik kacang
+- **D.** struktur nama sesuai, status isi sudah diperiksa belum dapat dipastikan
 
 **Kunci: D.** Nama dapat memuat petunjuk yang sesuai aturan tanpa membuktikan semua fakta di dalamnya. Pemeriksaan isi serta riwayat persetujuan merupakan informasi berbeda.
 
-## 57. Sedang
+## 57. Sedang — ID 39154
 
-Gambar tiga tanaman disimpan dalam satu berkas poster. Dua salinan terpisah poster dibuat tanpa perubahan. Banyak berkas poster dan banyak gambar tanaman di setiap berkas ialah ...
+Satu poster berisi tiga gambar tanaman. Poster itu disalin utuh dua kali, tanpa mengubah isinya. Berapa poster yang tersedia, dan berapa gambar tanaman dalam masing-masing?
 
-A. tiga berkas, masing-masing sembilan gambar
-B. dua berkas, masing-masing satu gambar
-C. sembilan berkas karena tiga gambar dikali tiga
-D. tiga berkas, masing-masing tiga gambar
+- **A.** 2 berkas poster, masing-masing 3 gambar.
+- **B.** 3 berkas poster, masing-masing 9 gambar.
+- **C.** 9 berkas poster, masing-masing 1 gambar.
+- **D.** 3 berkas poster, masing-masing 3 gambar.
 
-**Kunci: D.** Asal ditambah dua salinan menjadi tiga berkas. Menyalin isi utuh mempertahankan tiga gambar dalam tiap berkas, bukan memecah gambar menjadi berkas atau menggandakan gambar di dalam satu salinan.
+**Kunci: D.** Asal ditambah dua salinan menjadi tiga berkas. Menyalin poster utuh mempertahankan tiga gambar dalam tiap salinan.
 
-## 58. Sedang
+## 58. Sedang — ID 39156
 
 Pada pohon folder, A ada di dalam B, dan B di dalam C. Petugas mengganti nama C menjadi Kebun tanpa memindah isi. Hubungan yang tetap benar ialah ...
 
-A. A menjadi induk semua folder karena namanya paling pendek
-B. B hilang karena nama C tidak dipakai lagi
-C. B berpindah menjadi isi langsung A
-D. A masih di dalam B, dan B kini berada pada folder bernama Kebun
+- **A.** A menjadi induk semua folder karena namanya paling pendek
+- **B.** B hilang karena nama C tidak dipakai lagi
+- **C.** B berpindah menjadi isi langsung A
+- **D.** A masih di dalam B, dan B kini berada pada folder bernama Kebun
 
 **Kunci: D.** Penggantian nama wadah tidak membalik hubungan isi. B tetap dalam wadah yang sama yang kini bernama Kebun, dan A tetap berada di dalam B.
 
-## 59. Sedang
+## 59. Sedang — ID 39158
 
-Guru memberi catatan bahwa versi 4 membetulkan judul tetapi belum memeriksa angka pada laporan. Murid menyebut “semua bagian sudah diperiksa pada versi 4”. Perbaikan laporan status yang tepat ialah ...
+Catatan versi 4 menyebut judul sudah dibetulkan, tetapi angka pada laporan belum diperiksa. Rafi menulis status “semua bagian selesai diperiksa”. Bagaimana memperbaiki status itu?
 
-A. judul sudah dibetulkan; pemeriksaan angka belum dinyatakan selesai
-B. versi 4 tidak boleh dibuka karena tidak semua bagian selesai
-C. judul pasti belum dibetulkan karena angka belum diperiksa
-D. semua angka pasti salah karena belum diperiksa
+- **A.** Judul sudah dibetulkan; angka masih perlu diperiksa.
+- **B.** Judul dan angka dipastikan benar karena versi 4.
+- **C.** Angka pasti salah karena belum diperiksa.
+- **D.** Seluruh bagian belum dikerjakan.
 
-**Kunci: A.** Status pemeriksaan bersifat per bagian. Belum diperiksa bukan bukti salah, dan selesainya satu bagian tidak mengesahkan semua bagian; catatan membantu mengarahkan pemeriksaan berikutnya.
+**Kunci: A.** Status harus sesuai catatan per bagian. Belum diperiksa tidak berarti hasil sudah benar atau pasti salah.
 
-## 60. Sedang
+## 60. Sedang — ID 39160
 
-Di dua folder ada Puisi dengan ukuran ruang sama. Belum ada pemeriksaan isi. Apakah ukuran sama cukup untuk memastikan keduanya duplikat yang salah satunya boleh dihapus?
+Puisi dari dua folder mempunyai nama dan ukuran penyimpanan sama. Guru belum membandingkan isi. Apakah informasi itu cukup untuk menyebutnya salinan identik?
 
-A. belum; semua berkas selamanya wajib disimpan tanpa keputusan pengelola
-B. ya; ukuran sama selalu berarti setiap kata sama
-C. ya; satu nama Puisi selalu hanya boleh ada di seluruh perangkat
-D. belum; berkas berbeda isi dapat memakai ruang sama dan kebutuhan penyimpanannya perlu diperiksa
+- **A.** Cukup, ukuran yang sama menjamin setiap kata sama.
+- **B.** Cukup, nama berkas menunjukkan asal isi yang sama.
+- **C.** Belum, karena salinan identik tidak mungkin berada di folder berbeda.
+- **D.** Belum, isi perlu dibandingkan dan kebutuhan kedua berkas juga diperhatikan.
 
-**Kunci: D.** Ukuran serta nama merupakan petunjuk, bukan pembandingan isi lengkap atau keputusan kebutuhan. Pemeriksaan pengelola diperlukan sebelum menghapus; tidak berarti semua berkas harus dipertahankan tanpa batas.
+**Kunci: D.** Nama serta ukuran hanyalah petunjuk. Dua teks berbeda dapat menggunakan jumlah ruang sama, sehingga penilaian memerlukan perbandingan isi.
 
-## 61. Sulit
+## 61. Sulit — ID 107052
 
 Proyek kelas diminta menghasilkan peta fasilitas sekolah yang mudah dibaca. Hasil harus memuat legenda, tanggal pengamatan, dan keterangan fasilitas yang benar-benar diperiksa. Draf sudah menarik, tetapi legenda hilang dan satu ruangan diberi fungsi dari dugaan.
 
@@ -672,516 +674,516 @@ Prioritas revisi yang paling sesuai ialah …
 
 
 
-A. lengkapi legenda dan verifikasi fungsi ruangan.
-B. hapus tanggal agar tampak selalu baru.
-C. tambah hiasan tanpa meninjau isi.
-D. ubah semua dugaan menjadi fakta.
+- **A.** lengkapi legenda dan verifikasi fungsi ruangan.
+- **B.** hapus tanggal agar tampak selalu baru.
+- **C.** tambah hiasan tanpa meninjau isi.
+- **D.** ubah semua dugaan menjadi fakta.
 
 **Kunci: A.** Kelengkapan representasi dan ketepatan data merupakan syarat isi yang belum terpenuhi.
 
-## 62. Sulit
+## 62. Sulit — ID 107053
 
 Proyek kelas diminta menghasilkan peta fasilitas sekolah yang mudah dibaca. Hasil harus memuat legenda, tanggal pengamatan, dan keterangan fasilitas yang benar-benar diperiksa. Draf sudah menarik, tetapi legenda hilang dan satu ruangan diberi fungsi dari dugaan.
 
 Mengapa tampilan menarik belum menuntaskan proyek?
 
-A. Semua peta harus tanpa warna.
-B. Hiasan selalu membuat peta salah.
-C. Kriteria isi dan keterbacaan data juga perlu dipenuhi.
-D. Draf digital otomatis sudah final.
+- **A.** Semua peta harus tanpa warna.
+- **B.** Hiasan selalu membuat peta salah.
+- **C.** Kriteria isi dan keterbacaan data juga perlu dipenuhi.
+- **D.** Draf digital otomatis sudah final.
 
 **Kunci: C.** Mutu visual tidak menggantikan kejelasan simbol dan dasar informasi.
 
-## 63. Sulit
+## 63. Sulit — ID 107054
 
 Proyek kelas diminta menghasilkan peta fasilitas sekolah yang mudah dibaca. Hasil harus memuat legenda, tanggal pengamatan, dan keterangan fasilitas yang benar-benar diperiksa. Draf sudah menarik, tetapi legenda hilang dan satu ruangan diberi fungsi dari dugaan.
 
 Jika fungsi ruangan belum dapat diperiksa, label yang jujur ialah …
 
-A. hapus sumber tetapi pertahankan klaim.
-B. fasilitas aktif seluruh hari tanpa sumber.
-C. belum diverifikasi, dengan tindak lanjut yang jelas.
-D. pasti ruang kesehatan karena letaknya dekat gerbang.
+- **A.** hapus sumber tetapi pertahankan klaim.
+- **B.** fasilitas aktif seluruh hari tanpa sumber.
+- **C.** belum diverifikasi, dengan tindak lanjut yang jelas.
+- **D.** pasti ruang kesehatan karena letaknya dekat gerbang.
 
 **Kunci: C.** Status data perlu mencerminkan pengetahuan yang benar-benar tersedia.
 
-## 64. Sulit
+## 64. Sulit — ID 107055
 
 Proyek kelas diminta menghasilkan peta fasilitas sekolah yang mudah dibaca. Hasil harus memuat legenda, tanggal pengamatan, dan keterangan fasilitas yang benar-benar diperiksa. Draf sudah menarik, tetapi legenda hilang dan satu ruangan diberi fungsi dari dugaan.
 
 Uji pengguna yang relevan ialah …
 
-A. nilai dari selera pembuat saja.
-B. minta pembaca sasaran menemukan fasilitas memakai legenda.
-C. hitung hanya jumlah warna.
-D. pilih pembaca yang sudah hafal peta untuk semua uji.
+- **A.** nilai dari selera pembuat saja.
+- **B.** minta pembaca sasaran menemukan fasilitas memakai legenda.
+- **C.** hitung hanya jumlah warna.
+- **D.** pilih pembaca yang sudah hafal peta untuk semua uji.
 
 **Kunci: B.** Uji perlu menilai apakah produk membantu tugas pengguna, bukan hanya penilaian estetika pembuat.
 
-## 65. Sulit
+## 65. Sulit — ID 107056
 
 Proyek kelas diminta menghasilkan peta fasilitas sekolah yang mudah dibaca. Hasil harus memuat legenda, tanggal pengamatan, dan keterangan fasilitas yang benar-benar diperiksa. Draf sudah menarik, tetapi legenda hilang dan satu ruangan diberi fungsi dari dugaan.
 
 Bukti revisi yang berguna ialah …
 
-A. jumlah unggahan tanpa isi.
-B. versi, perubahan isi, dan hasil uji pembaca.
-C. klaim semua pasti paham.
-D. hanya nama berkas baru.
+- **A.** jumlah unggahan tanpa isi.
+- **B.** versi, perubahan isi, dan hasil uji pembaca.
+- **C.** klaim semua pasti paham.
+- **D.** hanya nama berkas baru.
 
 **Kunci: B.** Jejak perubahan dan pengujian membantu menunjukkan dampak revisi terhadap tujuan proyek.
 
-## 66. Sulit
+## 66. Sulit — ID 107057
 
 Empat anggota mengerjakan poster bersama. Rani memeriksa data, Dito menata tampilan, Mita menulis sumber, dan Jalu menguji keterbacaan. Data baru datang setelah penataan selesai dan mengubah satu angka penting. Berkas final belum dipublikasikan.
 
 Tindak lanjut paling tepat ialah …
 
-A. ubah angka tanpa memberi tahu anggota lain.
-B. perbarui data lalu tinjau tampilan dan uji yang terpengaruh.
-C. publikasikan karena desain sudah selesai.
-D. hapus sumber agar perubahan tidak terlihat.
+- **A.** ubah angka tanpa memberi tahu anggota lain.
+- **B.** perbarui data lalu tinjau tampilan dan uji yang terpengaruh.
+- **C.** publikasikan karena desain sudah selesai.
+- **D.** hapus sumber agar perubahan tidak terlihat.
 
 **Kunci: B.** Perubahan isi dapat memengaruhi tata letak dan pengujian sehingga perlu koordinasi lintas peran.
 
-## 67. Sulit
+## 67. Sulit — ID 107058
 
 Empat anggota mengerjakan poster bersama. Rani memeriksa data, Dito menata tampilan, Mita menulis sumber, dan Jalu menguji keterbacaan. Data baru datang setelah penataan selesai dan mengubah satu angka penting. Berkas final belum dipublikasikan.
 
 Mengapa pembagian tugas tidak berarti hasil boleh dipisah tanpa koordinasi?
 
-A. Keluaran satu peran menjadi masukan peran lain.
-B. Semua anggota harus mengerjakan hal identik.
-C. Peran hanya berguna sebelum proyek dimulai.
-D. Data tidak memengaruhi tampilan.
+- **A.** Keluaran satu peran menjadi masukan peran lain.
+- **B.** Semua anggota harus mengerjakan hal identik.
+- **C.** Peran hanya berguna sebelum proyek dimulai.
+- **D.** Data tidak memengaruhi tampilan.
 
 **Kunci: A.** Ketergantungan antartugas membuat perubahan perlu diketahui bagian yang menggunakan hasil tersebut.
 
-## 68. Sulit
+## 68. Sulit — ID 107059
 
 Empat anggota mengerjakan poster bersama. Rani memeriksa data, Dito menata tampilan, Mita menulis sumber, dan Jalu menguji keterbacaan. Data baru datang setelah penataan selesai dan mengubah satu angka penting. Berkas final belum dipublikasikan.
 
 Apa yang perlu dicatat pada versi baru?
 
-A. dugaan siapa paling lambat.
-B. hanya warna baru.
-C. angka berubah, sumber, dan bagian yang diuji ulang.
-D. semua nama akun pribadi.
+- **A.** dugaan siapa paling lambat.
+- **B.** hanya warna baru.
+- **C.** angka berubah, sumber, dan bagian yang diuji ulang.
+- **D.** semua nama akun pribadi.
 
 **Kunci: C.** Catatan perubahan membantu memeriksa alasan dan dampak revisi secara tepat.
 
-## 69. Sulit
+## 69. Sulit — ID 107060
 
 Empat anggota mengerjakan poster bersama. Rani memeriksa data, Dito menata tampilan, Mita menulis sumber, dan Jalu menguji keterbacaan. Data baru datang setelah penataan selesai dan mengubah satu angka penting. Berkas final belum dipublikasikan.
 
 Uji ulang paling langsung perlu menilai …
 
-A. ketepatan angka dan keterbacaannya pada poster baru.
-B. hanya keberadaan berkas lama.
-C. jumlah anggota hadir tanpa hasil.
-D. judul yang tidak terpengaruh saja.
+- **A.** ketepatan angka dan keterbacaannya pada poster baru.
+- **B.** hanya keberadaan berkas lama.
+- **C.** jumlah anggota hadir tanpa hasil.
+- **D.** judul yang tidak terpengaruh saja.
 
 **Kunci: A.** Pengujian perlu menargetkan isi dan penyajian yang berubah.
 
-## 70. Sulit
+## 70. Sulit — ID 107061
 
 Empat anggota mengerjakan poster bersama. Rani memeriksa data, Dito menata tampilan, Mita menulis sumber, dan Jalu menguji keterbacaan. Data baru datang setelah penataan selesai dan mengubah satu angka penting. Berkas final belum dipublikasikan.
 
 Kesimpulan yang tidak tepat ialah …
 
-A. publikasi belum dilakukan.
-B. tugas anggota saling berkaitan.
-C. satu angka penting berubah.
-D. desain selesai membuktikan semua data sudah final.
+- **A.** publikasi belum dilakukan.
+- **B.** tugas anggota saling berkaitan.
+- **C.** satu angka penting berubah.
+- **D.** desain selesai membuktikan semua data sudah final.
 
 **Kunci: D.** Status satu tahap tidak otomatis menjamin tahap lain tidak memerlukan revisi.
 
-## 71. Sulit
+## 71. Sulit — ID 107062
 
 Prototipe katalog kelas menampilkan tombol “cari” dan “kembali”. Tiga penguji yang sudah tahu rancangan berhasil menggunakannya. Dua pengguna baru bingung karena tombol kembali tersembunyi di bawah gambar. Kelompok semula ingin menyatakan semua pengguna pasti mudah memakai.
 
 Revisi simpulan yang paling sesuai ialah …
 
-A. hasil berbeda menurut pengalaman, tombol perlu ditinjau.
-B. pengguna baru pasti tidak mau membaca.
-C. semua pengguna sudah terbukti mudah memakai.
-D. tiga keberhasilan membatalkan dua hambatan.
+- **A.** hasil berbeda menurut pengalaman, tombol perlu ditinjau.
+- **B.** pengguna baru pasti tidak mau membaca.
+- **C.** semua pengguna sudah terbukti mudah memakai.
+- **D.** tiga keberhasilan membatalkan dua hambatan.
 
 **Kunci: A.** Data mencakup pengguna dengan pengalaman berbeda dan perlu dibaca seluruhnya.
 
-## 72. Sulit
+## 72. Sulit — ID 107063
 
 Prototipe katalog kelas menampilkan tombol “cari” dan “kembali”. Tiga penguji yang sudah tahu rancangan berhasil menggunakannya. Dua pengguna baru bingung karena tombol kembali tersembunyi di bawah gambar. Kelompok semula ingin menyatakan semua pengguna pasti mudah memakai.
 
 Perbaikan yang paling langsung menanggapi hambatan ialah …
 
-A. buat tombol kembali terlihat dan uji pengguna baru.
-B. hapus tombol cari yang sudah berfungsi.
-C. minta pengguna baru menghafal letak tanpa revisi.
-D. tambah gambar di atas tombol.
+- **A.** buat tombol kembali terlihat dan uji pengguna baru.
+- **B.** hapus tombol cari yang sudah berfungsi.
+- **C.** minta pengguna baru menghafal letak tanpa revisi.
+- **D.** tambah gambar di atas tombol.
 
 **Kunci: A.** Perbaikan perlu menargetkan lokasi kontrol yang menyebabkan kebingungan.
 
-## 73. Sulit
+## 73. Sulit — ID 107064
 
 Prototipe katalog kelas menampilkan tombol “cari” dan “kembali”. Tiga penguji yang sudah tahu rancangan berhasil menggunakannya. Dua pengguna baru bingung karena tombol kembali tersembunyi di bawah gambar. Kelompok semula ingin menyatakan semua pengguna pasti mudah memakai.
 
 Mengapa penguji yang tahu rancangan belum mewakili semua pengguna?
 
-A. Prototipe tidak bisa diuji.
-B. Semua penguji berpengalaman harus diabaikan.
-C. Pengguna baru tidak boleh ikut uji.
-D. Pengetahuan awal dapat membantu mereka menavigasi.
+- **A.** Prototipe tidak bisa diuji.
+- **B.** Semua penguji berpengalaman harus diabaikan.
+- **C.** Pengguna baru tidak boleh ikut uji.
+- **D.** Pengetahuan awal dapat membantu mereka menavigasi.
 
 **Kunci: D.** Perbedaan pengalaman relevan terhadap keterbacaan dan kemudahan menemukan fungsi.
 
-## 74. Sulit
+## 74. Sulit — ID 107065
 
 Prototipe katalog kelas menampilkan tombol “cari” dan “kembali”. Tiga penguji yang sudah tahu rancangan berhasil menggunakannya. Dua pengguna baru bingung karena tombol kembali tersembunyi di bawah gambar. Kelompok semula ingin menyatakan semua pengguna pasti mudah memakai.
 
 Bukti keberhasilan revisi yang relevan ialah …
 
-A. hasil pengguna yang menghafal versi lama saja.
-B. pembuat menyatakan sudah jelas.
-C. jumlah ikon bertambah.
-D. pengguna sasaran dapat menemukan jalan kembali.
+- **A.** hasil pengguna yang menghafal versi lama saja.
+- **B.** pembuat menyatakan sudah jelas.
+- **C.** jumlah ikon bertambah.
+- **D.** pengguna sasaran dapat menemukan jalan kembali.
 
 **Kunci: D.** Ukuran perbaikan perlu mengikuti tugas yang sebelumnya sulit bagi pembaca sasaran.
 
-## 75. Sulit
+## 75. Sulit — ID 107066
 
 Prototipe katalog kelas menampilkan tombol “cari” dan “kembali”. Tiga penguji yang sudah tahu rancangan berhasil menggunakannya. Dua pengguna baru bingung karena tombol kembali tersembunyi di bawah gambar. Kelompok semula ingin menyatakan semua pengguna pasti mudah memakai.
 
 Catatan uji perlu memisahkan …
 
-A. nama pribadi untuk dipublikasikan.
-B. satu hasil baik sebagai seluruh data.
-C. tindakan teramati dan tafsir tentang penyebab bingung.
-D. semua kesulitan menjadi kesalahan pengguna.
+- **A.** nama pribadi untuk dipublikasikan.
+- **B.** satu hasil baik sebagai seluruh data.
+- **C.** tindakan teramati dan tafsir tentang penyebab bingung.
+- **D.** semua kesulitan menjadi kesalahan pengguna.
 
 **Kunci: C.** Pemisahan bukti dan tafsir membantu menetapkan perbaikan tanpa tuduhan atau generalisasi.
 
-## 76. Sulit
+## 76. Sulit — ID 107067
 
 Kelompok memilih gambar untuk infografis. Gambar A buatan sendiri dengan izin orang yang tampak. Gambar B ditemukan daring tanpa informasi izin penggunaan. Gambar C mempunyai ketentuan yang membolehkan penggunaan sesuai syarat pencantuman sumber.
 
 Pilihan yang dapat dipertanggungjawabkan perlu …
 
-A. menganggap semua gambar daring bebas pakai.
-B. menghapus tanda sumber agar seragam.
-C. memeriksa hak penggunaan dan memenuhi syarat yang relevan.
-D. memakai B karena mudah diunduh.
+- **A.** menganggap semua gambar daring bebas pakai.
+- **B.** menghapus tanda sumber agar seragam.
+- **C.** memeriksa hak penggunaan dan memenuhi syarat yang relevan.
+- **D.** memakai B karena mudah diunduh.
 
 **Kunci: C.** Kemudahan akses bukan izin; penggunaan perlu sesuai hak dan ketentuan yang dapat diperiksa.
 
-## 77. Sulit
+## 77. Sulit — ID 107068
 
 Kelompok memilih gambar untuk infografis. Gambar A buatan sendiri dengan izin orang yang tampak. Gambar B ditemukan daring tanpa informasi izin penggunaan. Gambar C mempunyai ketentuan yang membolehkan penggunaan sesuai syarat pencantuman sumber.
 
 Jika memakai C, langkah yang dinyatakan perlu ialah …
 
-A. cantumkan sumber sesuai ketentuannya.
-B. hapus semua catatan asal.
-C. anggap syarat hilang setelah dipotong.
-D. ubah nama pembuat menjadi kelompok.
+- **A.** cantumkan sumber sesuai ketentuannya.
+- **B.** hapus semua catatan asal.
+- **C.** anggap syarat hilang setelah dipotong.
+- **D.** ubah nama pembuat menjadi kelompok.
 
 **Kunci: A.** Syarat yang diberikan pada kasus mencakup pencantuman sumber dan perlu dipenuhi.
 
-## 78. Sulit
+## 78. Sulit — ID 107069
 
 Kelompok memilih gambar untuk infografis. Gambar A buatan sendiri dengan izin orang yang tampak. Gambar B ditemukan daring tanpa informasi izin penggunaan. Gambar C mempunyai ketentuan yang membolehkan penggunaan sesuai syarat pencantuman sumber.
 
 Mengapa A tetap perlu memperhatikan orang yang tampak?
 
-A. Izin orang tidak berkaitan publikasi.
-B. Semua foto sendiri selalu milik semua orang.
-C. Pembuatan sendiri tidak menghapus pertimbangan privasi.
-D. Foto yang dibuat siswa tak punya dampak.
+- **A.** Izin orang tidak berkaitan publikasi.
+- **B.** Semua foto sendiri selalu milik semua orang.
+- **C.** Pembuatan sendiri tidak menghapus pertimbangan privasi.
+- **D.** Foto yang dibuat siswa tak punya dampak.
 
 **Kunci: C.** Kepengarangan dan izin publikasi identitas merupakan pertimbangan yang berbeda.
 
-## 79. Sulit
+## 79. Sulit — ID 107070
 
 Kelompok memilih gambar untuk infografis. Gambar A buatan sendiri dengan izin orang yang tampak. Gambar B ditemukan daring tanpa informasi izin penggunaan. Gambar C mempunyai ketentuan yang membolehkan penggunaan sesuai syarat pencantuman sumber.
 
 Jika izin B belum diketahui, tindakan yang paling sesuai ialah …
 
-A. telusuri ketentuan atau pilih alternatif yang jelas.
-B. unggah dahulu baru periksa bila ada protes.
-C. anggap tidak tertulis berarti bebas.
-D. ubah sedikit warna lalu klaim asli.
+- **A.** telusuri ketentuan atau pilih alternatif yang jelas.
+- **B.** unggah dahulu baru periksa bila ada protes.
+- **C.** anggap tidak tertulis berarti bebas.
+- **D.** ubah sedikit warna lalu klaim asli.
 
 **Kunci: A.** Ketidakjelasan izin perlu diselesaikan sebelum penggunaan yang memerlukan izin tersebut.
 
-## 80. Sulit
+## 80. Sulit — ID 107071
 
 Kelompok memilih gambar untuk infografis. Gambar A buatan sendiri dengan izin orang yang tampak. Gambar B ditemukan daring tanpa informasi izin penggunaan. Gambar C mempunyai ketentuan yang membolehkan penggunaan sesuai syarat pencantuman sumber.
 
 Catatan sumber yang berguna memuat …
 
-A. alamat akun teman yang tak terkait.
-B. judul menarik tanpa asal.
-C. nama kelompok sebagai pembuat semua gambar.
-D. asal, pembuat, dan ketentuan penggunaan yang diperiksa.
+- **A.** alamat akun teman yang tak terkait.
+- **B.** judul menarik tanpa asal.
+- **C.** nama kelompok sebagai pembuat semua gambar.
+- **D.** asal, pembuat, dan ketentuan penggunaan yang diperiksa.
 
 **Kunci: D.** Keterlacakan membantu menunjukkan dasar penggunaan serta memudahkan pemeriksaan ulang.
 
-## 81. Sulit
+## 81. Sulit — ID 107072
 
 Proyek membuat pengumuman digital untuk warga sekolah. Sebagian sasaran tidak memakai aplikasi pesan yang dipilih kelompok. Berkasnya hanya berupa gambar kecil dengan tulisan rapat; versi cetak belum tersedia.
 
 Masalah yang perlu ditangani bersama ialah …
 
-A. kepopuleran pembuat.
-B. jumlah unggahan saja.
-C. akses saluran dan keterbacaan isi.
-D. kesamaan merek ponsel.
+- **A.** kepopuleran pembuat.
+- **B.** jumlah unggahan saja.
+- **C.** akses saluran dan keterbacaan isi.
+- **D.** kesamaan merek ponsel.
 
 **Kunci: C.** Sasaran dapat terhalang baik karena tidak memakai saluran maupun karena tampilan tidak terbaca.
 
-## 82. Sulit
+## 82. Sulit — ID 107073
 
 Proyek membuat pengumuman digital untuk warga sekolah. Sebagian sasaran tidak memakai aplikasi pesan yang dipilih kelompok. Berkasnya hanya berupa gambar kecil dengan tulisan rapat; versi cetak belum tersedia.
 
 Revisi yang paling relevan ialah …
 
-A. perkecil tulisan agar semua muat.
-B. sediakan saluran alternatif dan teks yang jelas.
-C. unggah gambar sama lebih sering saja.
-D. hapus sasaran yang tidak punya aplikasi.
+- **A.** perkecil tulisan agar semua muat.
+- **B.** sediakan saluran alternatif dan teks yang jelas.
+- **C.** unggah gambar sama lebih sering saja.
+- **D.** hapus sasaran yang tidak punya aplikasi.
 
 **Kunci: B.** Pengulangan pesan tidak memperbaiki hambatan saluran atau keterbacaan.
 
-## 83. Sulit
+## 83. Sulit — ID 107074
 
 Proyek membuat pengumuman digital untuk warga sekolah. Sebagian sasaran tidak memakai aplikasi pesan yang dipilih kelompok. Berkasnya hanya berupa gambar kecil dengan tulisan rapat; versi cetak belum tersedia.
 
 Bagaimana menguji hasil revisi?
 
-A. anggap pesan terkirim berarti semua membaca.
-B. hitung jumlah tanda suka sebagai pemahaman.
-C. hanya tanyakan kepada pembuat.
-D. minta sasaran berbeda menemukan informasi penting.
+- **A.** anggap pesan terkirim berarti semua membaca.
+- **B.** hitung jumlah tanda suka sebagai pemahaman.
+- **C.** hanya tanyakan kepada pembuat.
+- **D.** minta sasaran berbeda menemukan informasi penting.
 
 **Kunci: D.** Uji perlu sesuai kebutuhan audiens dan isi yang harus dipahami.
 
-## 84. Sulit
+## 84. Sulit — ID 107075
 
 Proyek membuat pengumuman digital untuk warga sekolah. Sebagian sasaran tidak memakai aplikasi pesan yang dipilih kelompok. Berkasnya hanya berupa gambar kecil dengan tulisan rapat; versi cetak belum tersedia.
 
 Apa yang tidak dibuktikan oleh angka terkirim?
 
-A. pengiriman menjadi salah satu data proses.
-B. ada pesan yang dikirim pada saluran itu.
-C. semua sasaran telah mengakses dan memahami.
-D. perlu pemeriksaan penerimaan.
+- **A.** pengiriman menjadi salah satu data proses.
+- **B.** ada pesan yang dikirim pada saluran itu.
+- **C.** semua sasaran telah mengakses dan memahami.
+- **D.** perlu pemeriksaan penerimaan.
 
 **Kunci: C.** Status pengiriman tidak sama dengan keterjangkauan atau pemahaman seluruh audiens.
 
-## 85. Sulit
+## 85. Sulit — ID 107076
 
 Proyek membuat pengumuman digital untuk warga sekolah. Sebagian sasaran tidak memakai aplikasi pesan yang dipilih kelompok. Berkasnya hanya berupa gambar kecil dengan tulisan rapat; versi cetak belum tersedia.
 
 Laporan yang paling jujur mencakup …
 
-A. cakupan, hasil uji pemahaman, dan hambatan tersisa.
-B. klaim seluruh sekolah pasti tahu.
-C. penghilangan sasaran yang sulit dijangkau.
-D. hanya jumlah berkas dibuat.
+- **A.** cakupan, hasil uji pemahaman, dan hambatan tersisa.
+- **B.** klaim seluruh sekolah pasti tahu.
+- **C.** penghilangan sasaran yang sulit dijangkau.
+- **D.** hanya jumlah berkas dibuat.
 
 **Kunci: A.** Cakupan dan batas pelaksanaan perlu terlihat agar keputusan berikutnya tepat.
 
-## 86. Sulit
+## 86. Sulit — ID 107077
 
 Tiga rencana proyek dinilai dengan syarat anggaran paling banyak Rp150.000, dapat dipakai tanpa suara, dan selesai minggu ini. A Rp100.000 tetapi harus memakai suara. B Rp140.000, ada teks, dan selesai minggu ini. C Rp90.000, ada teks, tetapi baru selesai minggu depan.
 
 Rencana yang sudah memenuhi semua syarat ialah …
 
-A. B.
-B. C.
-C. A dan C.
-D. A.
+- **A.** B.
+- **B.** C.
+- **C.** A dan C.
+- **D.** A.
 
 **Kunci: A.** B memenuhi ketiga syarat sekaligus; A dan C masing-masing belum memenuhi satu syarat penting.
 
-## 87. Sulit
+## 87. Sulit — ID 107078
 
 Tiga rencana proyek dinilai dengan syarat anggaran paling banyak Rp150.000, dapat dipakai tanpa suara, dan selesai minggu ini. A Rp100.000 tetapi harus memakai suara. B Rp140.000, ada teks, dan selesai minggu ini. C Rp90.000, ada teks, tetapi baru selesai minggu depan.
 
 Mengapa C belum otomatis terbaik meski termurah?
 
-A. Waktu selesai tidak sesuai batas proyek.
-B. Harga murah selalu berarti mutu buruk.
-C. Teks C pasti tidak terbaca.
-D. Anggaran tidak termasuk syarat.
+- **A.** Waktu selesai tidak sesuai batas proyek.
+- **B.** Harga murah selalu berarti mutu buruk.
+- **C.** Teks C pasti tidak terbaca.
+- **D.** Anggaran tidak termasuk syarat.
 
 **Kunci: A.** Biaya hanya satu syarat bersama akses dan tenggat.
 
-## 88. Sulit
+## 88. Sulit — ID 107079
 
 Tiga rencana proyek dinilai dengan syarat anggaran paling banyak Rp150.000, dapat dipakai tanpa suara, dan selesai minggu ini. A Rp100.000 tetapi harus memakai suara. B Rp140.000, ada teks, dan selesai minggu ini. C Rp90.000, ada teks, tetapi baru selesai minggu depan.
 
 Jika A ditambah teks, apa yang masih perlu diperiksa?
 
-A. anggap semua syarat lama pasti tetap.
-B. biaya dan waktu pada rancangan revisi.
-C. jumlah warna pada versi awal.
-D. nama rencana saja.
+- **A.** anggap semua syarat lama pasti tetap.
+- **B.** biaya dan waktu pada rancangan revisi.
+- **C.** jumlah warna pada versi awal.
+- **D.** nama rencana saja.
 
 **Kunci: B.** Perubahan rancangan dapat memengaruhi biaya dan jadwal, sehingga kelayakan perlu ditinjau lagi.
 
-## 89. Sulit
+## 89. Sulit — ID 107080
 
 Tiga rencana proyek dinilai dengan syarat anggaran paling banyak Rp150.000, dapat dipakai tanpa suara, dan selesai minggu ini. A Rp100.000 tetapi harus memakai suara. B Rp140.000, ada teks, dan selesai minggu ini. C Rp90.000, ada teks, tetapi baru selesai minggu depan.
 
 Alasan keputusan yang dapat ditelusuri ialah …
 
-A. B berada di urutan kedua.
-B. B lebih mahal sehingga selalu terbaik.
-C. semua orang pasti menyukai B.
-D. B saat ini memenuhi tiga kriteria yang disepakati.
+- **A.** B berada di urutan kedua.
+- **B.** B lebih mahal sehingga selalu terbaik.
+- **C.** semua orang pasti menyukai B.
+- **D.** B saat ini memenuhi tiga kriteria yang disepakati.
 
 **Kunci: D.** Keputusan diikat pada kriteria dan data, bukan urutan atau harga sebagai jaminan umum.
 
-## 90. Sulit
+## 90. Sulit — ID 107081
 
 Tiga rencana proyek dinilai dengan syarat anggaran paling banyak Rp150.000, dapat dipakai tanpa suara, dan selesai minggu ini. A Rp100.000 tetapi harus memakai suara. B Rp140.000, ada teks, dan selesai minggu ini. C Rp90.000, ada teks, tetapi baru selesai minggu depan.
 
 Apa yang belum dapat disimpulkan?
 
-A. biaya B tidak melampaui batas.
-B. B pasti pilihan terbaik untuk semua proyek lain.
-C. A memerlukan suara pada data awal.
-D. C selesai lebih lambat dari target.
+- **A.** biaya B tidak melampaui batas.
+- **B.** B pasti pilihan terbaik untuk semua proyek lain.
+- **C.** A memerlukan suara pada data awal.
+- **D.** C selesai lebih lambat dari target.
 
 **Kunci: B.** Kelayakan bergantung syarat proyek yang diberikan dan tidak berlaku universal.
 
-## 91. Sulit
+## 91. Sulit — ID 107082
 
 Program pencatatan pinjam diuji dengan satu buku tersedia dan berhasil. Belum diuji saat stok kosong, judul tidak ditemukan, atau data masukan belum lengkap. Kelompok menulis “semua kondisi sudah lolos”.
 
 Revisi laporan yang paling tepat ialah …
 
-A. pengujian cukup jika tampilan rapi.
-B. seluruh program pasti tanpa masalah.
-C. semua kondisi gagal karena belum diuji.
-D. satu kondisi berhasil; kondisi lain masih perlu diuji.
+- **A.** pengujian cukup jika tampilan rapi.
+- **B.** seluruh program pasti tanpa masalah.
+- **C.** semua kondisi gagal karena belum diuji.
+- **D.** satu kondisi berhasil; kondisi lain masih perlu diuji.
 
 **Kunci: D.** Keberhasilan satu kasus tidak membuktikan kondisi yang belum dicoba, sementara belum diuji tidak sama dengan gagal.
 
-## 92. Sulit
+## 92. Sulit — ID 107083
 
 Program pencatatan pinjam diuji dengan satu buku tersedia dan berhasil. Belum diuji saat stok kosong, judul tidak ditemukan, atau data masukan belum lengkap. Kelompok menulis “semua kondisi sudah lolos”.
 
 Kasus uji yang langsung memperluas cakupan ialah …
 
-A. warna tombol berbeda tanpa fungsi.
-B. stok kosong, judul tak ditemukan, dan masukan kurang.
-C. nama pembuat di halaman awal.
-D. buku tersedia yang sama saja berulang tanpa variasi.
+- **A.** warna tombol berbeda tanpa fungsi.
+- **B.** stok kosong, judul tak ditemukan, dan masukan kurang.
+- **C.** nama pembuat di halaman awal.
+- **D.** buku tersedia yang sama saja berulang tanpa variasi.
 
 **Kunci: B.** Cakupan perlu menambahkan kondisi masukan dan keadaan yang relevan terhadap fungsi.
 
-## 93. Sulit
+## 93. Sulit — ID 107084
 
 Program pencatatan pinjam diuji dengan satu buku tersedia dan berhasil. Belum diuji saat stok kosong, judul tidak ditemukan, atau data masukan belum lengkap. Kelompok menulis “semua kondisi sudah lolos”.
 
 Apa yang perlu ditentukan sebelum uji?
 
-A. hasil yang seharusnya untuk tiap kondisi.
-B. anggapan semua keluaran pasti benar.
-C. jumlah penonton sebagai kunci.
-D. nilai yang paling menguntungkan sesudah uji.
+- **A.** hasil yang seharusnya untuk tiap kondisi.
+- **B.** anggapan semua keluaran pasti benar.
+- **C.** jumlah penonton sebagai kunci.
+- **D.** nilai yang paling menguntungkan sesudah uji.
 
 **Kunci: A.** Hasil yang diharapkan menjadi dasar membandingkan keluaran sebenarnya secara konsisten.
 
-## 94. Sulit
+## 94. Sulit — ID 107085
 
 Program pencatatan pinjam diuji dengan satu buku tersedia dan berhasil. Belum diuji saat stok kosong, judul tidak ditemukan, atau data masukan belum lengkap. Kelompok menulis “semua kondisi sudah lolos”.
 
 Jika kasus stok kosong memberi pesan “berhasil dipinjam”, kelompok perlu …
 
-A. ubah laporan menjadi stok tersedia.
-B. menelusuri aturan stok dan menguji ulang hasil perbaikan.
-C. hapus kasus kosong dari daftar.
-D. menganggap pesan benar karena program menulisnya.
+- **A.** ubah laporan menjadi stok tersedia.
+- **B.** menelusuri aturan stok dan menguji ulang hasil perbaikan.
+- **C.** hapus kasus kosong dari daftar.
+- **D.** menganggap pesan benar karena program menulisnya.
 
 **Kunci: B.** Keluaran perlu dibandingkan dengan aturan tugas, bukan diterima hanya karena dihasilkan program.
 
-## 95. Sulit
+## 95. Sulit — ID 107086
 
 Program pencatatan pinjam diuji dengan satu buku tersedia dan berhasil. Belum diuji saat stok kosong, judul tidak ditemukan, atau data masukan belum lengkap. Kelompok menulis “semua kondisi sudah lolos”.
 
 Bukti perbaikan yang memadai mencakup …
 
-A. penghapusan semua catatan gagal.
-B. janji pembuat bahwa sudah beres.
-C. foto tombol tanpa fungsi.
-D. perubahan dan hasil uji ulang termasuk fungsi terkait.
+- **A.** penghapusan semua catatan gagal.
+- **B.** janji pembuat bahwa sudah beres.
+- **C.** foto tombol tanpa fungsi.
+- **D.** perubahan dan hasil uji ulang termasuk fungsi terkait.
 
 **Kunci: D.** Jejak perubahan serta uji ulang membantu menilai apakah masalah diperbaiki tanpa merusak fungsi lain.
 
-## 96. Sulit
+## 96. Sulit — ID 107087
 
 Dua anggota mengedit salinan berbeda. Versi R memuat data terbaru, versi S mempunyai tata letak yang sudah diuji pembaca. Waktu perubahan S lebih baru, tetapi belum memuat data R. Kelompok hendak menetapkan berkas final.
 
 Langkah yang paling sesuai ialah …
 
-A. hapus semua versi agar tidak bertentangan.
-B. pilih R dan abaikan hasil uji tata letak.
-C. pilih S hanya karena waktunya terbaru.
-D. gabungkan perubahan yang perlu lalu verifikasi hasilnya.
+- **A.** hapus semua versi agar tidak bertentangan.
+- **B.** pilih R dan abaikan hasil uji tata letak.
+- **C.** pilih S hanya karena waktunya terbaru.
+- **D.** gabungkan perubahan yang perlu lalu verifikasi hasilnya.
 
 **Kunci: D.** Kebutuhan data dan tampilan tersebar pada dua versi sehingga perlu penggabungan serta pemeriksaan.
 
-## 97. Sulit
+## 97. Sulit — ID 107088
 
 Dua anggota mengedit salinan berbeda. Versi R memuat data terbaru, versi S mempunyai tata letak yang sudah diuji pembaca. Waktu perubahan S lebih baru, tetapi belum memuat data R. Kelompok hendak menetapkan berkas final.
 
 Mengapa waktu perubahan tidak cukup menentukan final?
 
-A. Versi terbaru dapat belum memuat semua perubahan penting.
-B. Waktu berkas selalu tidak berguna.
-C. Semua salinan pasti isinya sama.
-D. Final ditentukan nama penulis saja.
+- **A.** Versi terbaru dapat belum memuat semua perubahan penting.
+- **B.** Waktu berkas selalu tidak berguna.
+- **C.** Semua salinan pasti isinya sama.
+- **D.** Final ditentukan nama penulis saja.
 
 **Kunci: A.** Status final memerlukan isi serta persetujuan, bukan urutan waktu saja.
 
-## 98. Sulit
+## 98. Sulit — ID 107089
 
 Dua anggota mengedit salinan berbeda. Versi R memuat data terbaru, versi S mempunyai tata letak yang sudah diuji pembaca. Waktu perubahan S lebih baru, tetapi belum memuat data R. Kelompok hendak menetapkan berkas final.
 
 Pengujian setelah penggabungan perlu menilai …
 
-A. nama folder paling singkat.
-B. jumlah versi yang dihapus.
-C. ketepatan data dan keterbacaan tata letak.
-D. hanya ukuran berkas.
+- **A.** nama folder paling singkat.
+- **B.** jumlah versi yang dihapus.
+- **C.** ketepatan data dan keterbacaan tata letak.
+- **D.** hanya ukuran berkas.
 
 **Kunci: C.** Perubahan isi dapat memengaruhi tampilan; keduanya menjadi kebutuhan hasil akhir.
 
-## 99. Sulit
+## 99. Sulit — ID 107090
 
 Dua anggota mengedit salinan berbeda. Versi R memuat data terbaru, versi S mempunyai tata letak yang sudah diuji pembaca. Waktu perubahan S lebih baru, tetapi belum memuat data R. Kelompok hendak menetapkan berkas final.
 
 Serah terima yang baik menyebut …
 
-A. lokasi final, versi, sumber, dan hasil pemeriksaan.
-B. hanya kalimat sudah selesai.
-C. semua kata sandi anggota.
-D. tautan acak tanpa status.
+- **A.** lokasi final, versi, sumber, dan hasil pemeriksaan.
+- **B.** hanya kalimat sudah selesai.
+- **C.** semua kata sandi anggota.
+- **D.** tautan acak tanpa status.
 
 **Kunci: A.** Penerima perlu menemukan dan memahami hasil yang benar tanpa menerima rahasia yang tidak diperlukan.
 
-## 100. Sulit
+## 100. Sulit — ID 107091
 
 Dua anggota mengedit salinan berbeda. Versi R memuat data terbaru, versi S mempunyai tata letak yang sudah diuji pembaca. Waktu perubahan S lebih baru, tetapi belum memuat data R. Kelompok hendak menetapkan berkas final.
 
 Pelajaran pengelolaan proyek yang paling sesuai ialah …
 
-A. setiap anggota sebaiknya bekerja tanpa kabar.
-B. koordinasi versi bagian dari mutu artefak.
-C. semua versi harus diberi nama sama.
-D. uji pembaca hanya dilakukan sebelum data ada.
+- **A.** setiap anggota sebaiknya bekerja tanpa kabar.
+- **B.** koordinasi versi bagian dari mutu artefak.
+- **C.** semua versi harus diberi nama sama.
+- **D.** uji pembaca hanya dilakukan sebelum data ada.
 
 **Kunci: B.** Mutu produk bergantung pada penggabungan perubahan dan koordinasi, bukan penulisan isi saja.

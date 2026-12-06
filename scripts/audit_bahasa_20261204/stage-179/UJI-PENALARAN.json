@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: independent finite enumeration, static paper counts, consent and evidence limits",
+  "plan_sha256": "685d1334c0996ddb72ba7fe635cacc5820dbf3b30bf26d83a86092e89ceb7056",
+  "checks": [
+    {
+      "number": 61,
+      "id": 50362,
+      "key": "C",
+      "answer": "K kosong, L memuat karya berjudul, M memuat karya tanpa judul.",
+      "reason": "{'K': [], 'L': ['judul'], 'M': ['awal']}"
+    },
+    {
+      "number": 62,
+      "id": 50364,
+      "key": "A",
+      "answer": "2",
+      "reason": "Three incorrect labels, one swap can change only two; two suffice."
+    },
+    {
+      "number": 63,
+      "id": 50366,
+      "key": "A",
+      "answer": "2,3,4",
+      "reason": "Separate paper copies at successive stages, original 2."
+    },
+    {
+      "number": 64,
+      "id": 50368,
+      "key": "D",
+      "answer": "Karya bersama tetap PAGI, belum ada usulan yang memenuhi syarat.",
+      "reason": "Neither proposal meets two-approval condition."
+    },
+    {
+      "number": 65,
+      "id": 50370,
+      "key": "D",
+      "answer": "ikan-A-v1",
+      "reason": "Only name has title ikan, group A, version1, exactly three parts ordered."
+    },
+    {
+      "number": 66,
+      "id": 50372,
+      "key": "C",
+      "answer": "L tetap ada pada katalog lengkap, tetapi bukan bagian halaman pilihan Peta.",
+      "reason": "Observed complete list includes L, subset does not."
+    },
+    {
+      "number": 67,
+      "id": 50374,
+      "key": "B",
+      "answer": "Ketiga papan P,Q,R",
+      "reason": "For every single omitted paper board, union still all three only with three boards."
+    },
+    {
+      "number": 68,
+      "id": 50376,
+      "key": "A",
+      "answer": "A dan C atau B dan C",
+      "reason": "One representative per distinct content."
+    },
+    {
+      "number": 69,
+      "id": 50378,
+      "key": "C",
+      "answer": "A satu, B tiga",
+      "reason": "One copy adds B, move paper reduces A and increments B."
+    },
+    {
+      "number": 70,
+      "id": 50380,
+      "key": "D",
+      "answer": "R memenuhi; nama lengkap pada S belum membuktikan dua isi itu ada",
+      "reason": "R has both; S unknown."
+    },
+    {
+      "number": 71,
+      "id": 50382,
+      "key": "A",
+      "answer": "B saja",
+      "reason": "Paper placement occurs only after label B selected."
+    },
+    {
+      "number": 72,
+      "id": 50384,
+      "key": "D",
+      "answer": "foto di Lama setelah dicocokkan isinya, bukan otomatis foto di Baru",
+      "reason": "Explicit revision evidence beats title chronology."
+    },
+    {
+      "number": 73,
+      "id": 50386,
+      "key": "D",
+      "answer": "Cerita memenuhi kelompok B, tetapi tidak memenuhi syarat jenis foto.",
+      "reason": "Conjunction excludes story."
+    },
+    {
+      "number": 74,
+      "id": 50388,
+      "key": "B",
+      "answer": "A dan C",
+      "reason": "B changed after making C."
+    },
+    {
+      "number": 75,
+      "id": 50390,
+      "key": "A",
+      "answer": "Biarkan A, warnai B dan beri penanda versi percobaan.",
+      "reason": "One unmodified, one changed; labels alone cannot make new contents."
+    },
+    {
+      "number": 76,
+      "id": 50392,
+      "key": "C",
+      "answer": "L dan N",
+      "reason": "Each fulfils one necessary criterion."
+    },
+    {
+      "number": 77,
+      "id": 50394,
+      "key": "A",
+      "answer": "Membuat satu salinan dari kartu A untuk B.",
+      "reason": "Total increases by 1 with A unchanged only via additional copy."
+    },
+    {
+      "number": 78,
+      "id": 50396,
+      "key": "C",
+      "answer": "Karya tercatat di Q, tetapi judul mirip saja belum menentukan barisnya.",
+      "reason": "Exactly P or Q and not P implies Q; specific work unknown."
+    },
+    {
+      "number": 79,
+      "id": 50398,
+      "key": "A",
+      "answer": "Taman-foto dan Taman-cerita",
+      "reason": "Distinct names retain both theme and type."
+    },
+    {
+      "number": 80,
+      "id": 50400,
+      "key": "D",
+      "answer": "B",
+      "reason": "K and M opposite; B statement true for exactly two true."
+    },
+    {
+      "number": 81,
+      "id": 50402,
+      "key": "C",
+      "answer": "P saja",
+      "reason": "Actual paper placement at P, no later placement."
+    },
+    {
+      "number": 82,
+      "id": 50404,
+      "key": "B",
+      "answer": "Q atau R",
+      "reason": "Exactly one criterion true."
+    },
+    {
+      "number": 83,
+      "id": 50406,
+      "key": "A",
+      "answer": "Kedua versi kelompok A terpilih, belum terbatas pada v1.",
+      "reason": "['kebun-A-v1', 'kebun-A-v2']"
+    },
+    {
+      "number": 84,
+      "id": 50408,
+      "key": "D",
+      "answer": "X,Y atau Y,Z",
+      "reason": "[('X', 'Y'), ('Y', 'Z')]"
+    },
+    {
+      "number": 85,
+      "id": 50410,
+      "key": "A",
+      "answer": "A,C,D atau B,C,D",
+      "reason": "[('A', 'C', 'D'), ('B', 'C', 'D')]"
+    },
+    {
+      "number": 86,
+      "id": 50412,
+      "key": "B",
+      "answer": "bunga-lama, karena riwayat isinya belum diedit",
+      "reason": "Original contents unchanged; name asli assigned to edited copy."
+    },
+    {
+      "number": 87,
+      "id": 50414,
+      "key": "A",
+      "answer": "berkas yang dibuka berada di folder B dan bernama poster-v1; isinya belum dipastikan",
+      "reason": "Location/name directly observed; authorship/content not."
+    },
+    {
+      "number": 88,
+      "id": 50416,
+      "key": "B",
+      "answer": "Dua SALIN, satu GANTI LABEL",
+      "reason": "Two additions, one label change."
+    },
+    {
+      "number": 89,
+      "id": 50418,
+      "key": "C",
+      "answer": "Di A dan C",
+      "reason": "Original paper in A, separate copy moved to C."
+    },
+    {
+      "number": 90,
+      "id": 50420,
+      "key": "A",
+      "answer": "Minta izin lengkap untuk menyalin dan menyunting kepada guru serta pemilik karya.",
+      "reason": "None explicitly permits both actions; consent before work."
+    },
+    {
+      "number": 91,
+      "id": 50422,
+      "key": "B",
+      "answer": "4",
+      "reason": "[('foto', 1), ('foto', 2), ('foto', 3), ('cerita', 3)]"
+    },
+    {
+      "number": 92,
+      "id": 50424,
+      "key": "B",
+      "answer": "R saja",
+      "reason": "Single package with both contents."
+    },
+    {
+      "number": 93,
+      "id": 50426,
+      "key": "B",
+      "answer": "berkas asal bernama percobaan",
+      "reason": "Only original preserves order; name does not determine contents."
+    },
+    {
+      "number": 94,
+      "id": 50428,
+      "key": "D",
+      "answer": "Cerita-v1 untuk B dan Cerita-v2 untuk A, kedua isi tetap.",
+      "reason": "Distinct version names with both original and revised contents preserved."
+    },
+    {
+      "number": 95,
+      "id": 50430,
+      "key": "D",
+      "answer": "belum pasti berjudul atau belum, karena syarat penanda tidak dinyatakan sebagai satu-satunya cara mendapat judul",
+      "reason": "J -> title, absence of J does not imply absence of title."
+    },
+    {
+      "number": 96,
+      "id": 50432,
+      "key": "D",
+      "answer": "Catat label Karya pada daftar bersama guru.",
+      "reason": "Current label Karya, contents unaltered."
+    },
+    {
+      "number": 97,
+      "id": 50434,
+      "key": "B",
+      "answer": "1",
+      "reason": "Two label changes add zero, one copy adds one."
+    },
+    {
+      "number": 98,
+      "id": 50436,
+      "key": "C",
+      "answer": "A,B,C; belum terbatas pada A.",
+      "reason": "Inclusive union vs intersection."
+    },
+    {
+      "number": 99,
+      "id": 50438,
+      "key": "D",
+      "answer": "B, karena tepat satu diberi judul dan A sudah disingkirkan",
+      "reason": "Exactly one and A not titled implies B."
+    },
+    {
+      "number": 100,
+      "id": 50440,
+      "key": "C",
+      "answer": "P dan Q atau P dan R",
+      "reason": "P mandatory for A; remaining C from either Q or R."
+    }
+  ]
+}

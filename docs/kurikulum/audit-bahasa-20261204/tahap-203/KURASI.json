@@ -1,0 +1,49 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "778c34232cad1c6a5a5eabdfd69e8def22f861c7be55814dc30dfeaf5a375466",
+  "questions_read": 100,
+  "questions_reauthored": 42,
+  "questions_retained": 58,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "4a604e99d87a67a13f0e249423f5cccccb27fbebd6be4575db392a27d1de26ba",
+  "findings": "All 100 prompts, choices, keys and explanations and original four-card PNG reviewed. Revise unnatural and contradictory distractors and unnecessary personal details. Basic if/else, boundaries, single rule versus independent rules, precedence, state changes, and finite paper card tests. #64 three binary characteristics, #70 three ranges, #74 simultaneous symbolic marks, #75 count distinct accepted, #77 distinguish remaining hypotheses, #79 count separate actions, #81 boundary values, #94 inverse combined conditions. Abstract toy inputs only, no actual cyber exploit, credentials, attack workflows or operational safety decisions.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      9,
+      20,
+      40,
+      69
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      64
+    ],
+    "new_source_count": 1,
+    "retained_media_sha256": "c7a4b09c2acbcf437fd77db59a42e7d50f3ca2ee2358a1a929c97f97d48048de",
+    "detached_media_sha256": "f0e0e018e358b05b90600e1fa1bed2e7da75f5396b96d4bc203bc0ed6644d617",
+    "media_source_sha256": "19c16a80bce20b15a6e327a01e9d213c815f901c829ea1840a799c3f2bb994d3",
+    "media_native_sha256": "067787fb5d122ea363bb14e68b0bcf587706a7b50084f49011cb065fdc7ee63a",
+    "media_design_sha256": "a97e714545db3dc421c56b599f30edfc485ac50dc2187fc678b02d75436668ca",
+    "visual_review": "Original P red circle, Q red triangle, R blue circle, S blue triangle confirmed. New diagram four shape-color combos all zero dots; source/native pixels matched, original files preserved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "https://lesson-plans.code.org/coursed-2024/20250403010520/teacher-lesson-plans/Conditionals-with-Cards.pdf",
+    "guide_read": "Fase A semester1 unit3, original RESEARCH, prior Conditionals with Cards Course D principles adapted to concrete paper activities, not all course content for grade2. No actual system security or cyber exploitation."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 recognition;30 boundaries, conjunctions, choice and tests;40 inverse inference, multiple conditions, rule priority, counts and finite cases",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,42 revised,58 retained. No new IDs.",
+    "Four original refs kept and one new diagram. Files preserved.",
+    "Difficulty editorial, not empirical Olympiad calibration. Benign paper and symbol exercises only."
+  ]
+}

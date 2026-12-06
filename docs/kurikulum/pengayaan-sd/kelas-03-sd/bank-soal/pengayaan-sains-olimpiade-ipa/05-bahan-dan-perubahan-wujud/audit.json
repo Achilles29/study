@@ -17,17 +17,15 @@
     "B": 25,
     "D": 25
   },
-  "gambar": {
-    "jumlah_aset_png": 1,
-    "butir": [
-      18,
-      37,
-      80
-    ],
-    "sumber": "Satu diagram SVG baru dirender menjadi PNG dan diperiksa visual."
-  },
+  "gambar": [
+    "05-bacaan-penguapan.png",
+    "05-bacaan-penguapan.png",
+    "revisi-sains3-wujud-061-v1.png",
+    "revisi-sains3-wujud-064-v1.png",
+    "05-bacaan-penguapan.png"
+  ],
   "review_status": "Kurasi penulis selesai; menunggu tinjauan silang pengelola utama.",
-  "sha256_csv": "b8f101d5dd51535f6bafba4da42e1b6176a8ab7d3c28fa72b20345ab14d3ea1a",
+  "sha256_csv": "6dff42ea7aeb8f693862c85dda6eacd2e87c78e08ad7f072f77defd4fbcabcce",
   "manual_review": {
     "rounds": [
       {
@@ -79,5 +77,15 @@
     "scope": "full100/400opsi,PNG,37model; reread2/66/74/78/97",
     "result": "2/66/74/97 sudah disetujui; 78 awal campuran es-cair dan tutup diperjelas sesuai temuan, menunggu verifikasi frasa akhir",
     "root": "29 set lengkap, PNG, 37 model diperiksa root tanpa temuan hitung baru pada versi sebelumnya"
-  }
+  },
+  "original_image_references": {
+    "jumlah_aset_png": 1,
+    "butir": [
+      18,
+      37,
+      80
+    ],
+    "sumber": "Satu diagram SVG baru dirender menjadi PNG dan diperiksa visual."
+  },
+  "latest_revision": "REVISION-LANGUAGE-20261204-301.json"
 }

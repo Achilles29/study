@@ -1,0 +1,169 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "0a67f077612792540d206c9802d8b553cf1d6a8fafcbbc3f2fad412d701c1660",
+  "questions_read": 100,
+  "questions_reauthored": 31,
+  "questions_retained": 69,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "426b7e7a3acae855c1de5d7c3019e70d32a385b3666835b43d6a806093a6b929",
+  "findings": "All 100 originals individually read. 69 retained with specific rationale; 31 revised for visual groups, repeated-addition meaning, number vs size of groups, uniform vs single changes, grid/perimeter/diagonal, exact pair counting and grouping. #26 addresses equal numerical result but distinct group interpretation, #46 exact removed count, #64 fixed two remaining objects per labeled group, #68 orientation fixed, #74/#96 unordered pairs clarified, #76 rotation not reflection. All100 mathematical keys including40 hard independently checked.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "new_numbers": [
+      2,
+      5,
+      8,
+      10,
+      12,
+      14,
+      19,
+      25,
+      28,
+      37,
+      56,
+      62,
+      63,
+      68,
+      72,
+      74,
+      75,
+      80,
+      84,
+      94,
+      96
+    ],
+    "new_source_count": 21,
+    "media_design_sha256": "c48a6a05a54658b7feeeeb9eba32934e22f42809ea3ca4530062e982e9566dde",
+    "media_source_sha256": "f47f136734d63b31160f4c024446829d5da45cc1f12d74b799245a7ea5cf48ae",
+    "media_native_sha256": "a0e42951563dde3101aa2e6256096e3118d81912432b3a8636f2cb69ae685c5a",
+    "visual_review": "All 21 illustrations viewed in six sheets. Counted each group/array, bicycle wheels, selected pattern, five boxes and five loose, grid dimensions, perimeter, diagonal union, example rectangle orientation, center, white corner exclusion and all marked row/column cells.",
+    "cards": {
+      "2": {
+        "file": "revisi-mat2-kelompok-002.png",
+        "answer": "12",
+        "description": "4 groups3 pencils"
+      },
+      "5": {
+        "file": "revisi-mat2-kelompok-005.png",
+        "answer": "3 + 3 + 3",
+        "description": "3 groups3 stars"
+      },
+      "8": {
+        "file": "revisi-mat2-kelompok-008.png",
+        "answer": "2 + 2 + 2 + 2",
+        "description": "four bicycles two wheels each"
+      },
+      "10": {
+        "file": "revisi-mat2-kelompok-010.png",
+        "answer": "12",
+        "description": "6 groups2 cards"
+      },
+      "12": {
+        "file": "revisi-mat2-kelompok-012.png",
+        "answer": "P dan Q sama-sama mempunyai 16 titik.",
+        "description": "P 4x4 Q2x8"
+      },
+      "14": {
+        "file": "revisi-mat2-kelompok-014.png",
+        "answer": "kartu Q",
+        "description": "Q2x8 others2x6,4x4,2x5"
+      },
+      "19": {
+        "file": "revisi-mat2-kelompok-019.png",
+        "answer": "4",
+        "description": "3 groups4 stones"
+      },
+      "25": {
+        "file": "revisi-mat2-kelompok-025.png",
+        "answer": "12",
+        "description": "5 packs2 cards"
+      },
+      "28": {
+        "file": "revisi-mat2-kelompok-028.png",
+        "answer": "12",
+        "description": "4 cards2 stars"
+      },
+      "37": {
+        "file": "revisi-mat2-kelompok-037.png",
+        "answer": "1",
+        "description": "five boxes six each, five remaining"
+      },
+      "56": {
+        "file": "revisi-mat2-kelompok-056.png",
+        "answer": "24",
+        "description": "2x9 plus1x6"
+      },
+      "62": {
+        "file": "revisi-mat2-kelompok-062.png",
+        "answer": "16",
+        "description": "16 perimeter cells"
+      },
+      "63": {
+        "file": "revisi-mat2-kelompok-063.png",
+        "answer": "9",
+        "description": "5+5−1=9 cells"
+      },
+      "68": {
+        "file": "revisi-mat2-kelompok-068.png",
+        "answer": "16",
+        "description": "2x3 contiguous example"
+      },
+      "72": {
+        "file": "revisi-mat2-kelompok-072.png",
+        "answer": "2",
+        "description": "P edge18 and Q edge16"
+      },
+      "74": {
+        "file": "revisi-mat2-kelompok-074.png",
+        "answer": "17",
+        "description": "adjacent edge-sharing pairs"
+      },
+      "75": {
+        "file": "revisi-mat2-kelompok-075.png",
+        "answer": "8",
+        "description": "8 colored and8 uncolored"
+      },
+      "80": {
+        "file": "revisi-mat2-kelompok-080.png",
+        "answer": "8",
+        "description": "four other same row plus four same column"
+      },
+      "84": {
+        "file": "revisi-mat2-kelompok-084.png",
+        "answer": "6",
+        "description": "12 white cells six dominoes feasible"
+      },
+      "94": {
+        "file": "revisi-mat2-kelompok-094.png",
+        "answer": "10",
+        "description": "6+5−1 marked"
+      },
+      "96": {
+        "file": "revisi-mat2-kelompok-096.png",
+        "answer": "48",
+        "description": "unordered pair same row/col"
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/matematika.md",
+    "guide_sha256": "0b35d66142f98d3d3c3afa299cfb30085bc8e314e2b2086964ae216e2045f306",
+    "guide_read": "Official Panduan Matematika Fase A lines668–698, number sense to100, reading, writing, place value, ordering, composition/decomposition; concrete formal operations to20. Local semester1 unit03; multiplication as equal groups and counting is local enrichment, not compulsory formal Fase A multiplication, not a claim of compulsory Fase A arithmetic beyond20."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 grouping and repeated addition;30 changes, comparison and inverse grouping;40 grid counts, product principle, finite arrangements, pigeonhole and mixed group constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 31 revised and 69 retained with exact original content and versions; no new questions.",
+    "21 new illustrations; none removed.",
+    "Equal groups and advanced counting are local enrichment beyond formal Fase A; no empirical Olympiad calibration.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

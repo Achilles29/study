@@ -1,0 +1,200 @@
+{
+  "status": "passed",
+  "count": 48,
+  "plan_sha256": "22293cef91ce2c705452521a2db5fec89a9862707571052d622e647993167dce",
+  "scope": "Selected dates, counts, source scope, evidence and document comparison",
+  "checks": {
+    "3": {
+      "answer": "jumlah kotak buku",
+      "proof": "1->3, fixtures unchanged"
+    },
+    "7": {
+      "answer": "R",
+      "proof": "only exact date"
+    },
+    "12": {
+      "answer": "Q",
+      "proof": "reading room Tuesday"
+    },
+    "15": {
+      "answer": "P",
+      "proof": "2<5<8 Apr same year"
+    },
+    "18": {
+      "answer": "rak",
+      "proof": "rack only in second frame"
+    },
+    "21": {
+      "answer": "bertambah dua buku",
+      "proof": "2"
+    },
+    "26": {
+      "answer": "Tanggal wawancara",
+      "proof": "interview date"
+    },
+    "32": {
+      "answer": "jumlah gambar bintang bertambah satu",
+      "proof": "2→3; circles2 both"
+    },
+    "35": {
+      "answer": "S",
+      "proof": "opening done"
+    },
+    "38": {
+      "answer": "A dan C",
+      "proof": "rack P Mon Fri"
+    },
+    "41": {
+      "answer": "Q",
+      "proof": "3 May<5 May"
+    },
+    "44": {
+      "answer": "tanggal pameran",
+      "proof": "P unknown date"
+    },
+    "47": {
+      "answer": "R",
+      "proof": "subjective judgment"
+    },
+    "50": {
+      "answer": "R",
+      "proof": "opening done Wed"
+    },
+    "53": {
+      "answer": "Q",
+      "proof": "invitation 2025 and title"
+    },
+    "56": {
+      "answer": "Rabu tercatat paling banyak",
+      "proof": "5>3,2"
+    },
+    "59": {
+      "answer": "P",
+      "proof": "interview date but event unknown"
+    },
+    "62": {
+      "answer": "jumlah kartu tergambar bertambah dua antara kedua catatan",
+      "proof": "2"
+    },
+    "63": {
+      "answer": "permukaan tercatat tanah pada 2018 dan beraspal pada 2025; tahun tepat perubahan tidak diketahui",
+      "proof": "soil→asphalt, no exact date"
+    },
+    "64": {
+      "answer": "tidak; beberapa pembaca Senin mungkin juga datang Selasa",
+      "proof": "repeat individuals may overlap"
+    },
+    "65": {
+      "answer": "setelah acara berakhir",
+      "proof": "2<4<8 May"
+    },
+    "66": {
+      "answer": "15 menit",
+      "proof": "15"
+    },
+    "67": {
+      "answer": "apakah satu judul memiliki beberapa eksemplar dan apakah kiriman yang dicatat sama",
+      "proof": "different count units and identity"
+    },
+    "69": {
+      "answer": "berapa lama pameran berlangsung hari itu",
+      "proof": "time not recorded"
+    },
+    "70": {
+      "answer": "tiga hari",
+      "proof": "3"
+    },
+    "71": {
+      "answer": "penambahan rak tercatat sebelum kenaikan jumlah pembaca yang diamati, tetapi sebab kenaikan belum pasti",
+      "proof": "sequence not cause"
+    },
+    "72": {
+      "answer": "kode atau keterangan identitas benda pada P",
+      "proof": "no ID P"
+    },
+    "73": {
+      "answer": "buku terlihat paling lambat pada waktu foto 2021 diambil",
+      "proof": "photo date limit only"
+    },
+    "74": {
+      "answer": "S",
+      "proof": "completion date"
+    },
+    "75": {
+      "answer": "tidak, ukuran gambar dapat berbeda walaupun ukuran papan sama",
+      "proof": "no scale"
+    },
+    "76": {
+      "answer": "bertambah dua dari Senin; berkurang satu dari Rabu",
+      "proof": "(2, -1)"
+    },
+    "77": {
+      "answer": "kartu lama bertuliskan Bunga yang memiliki kode kelompok sama dan tanggal dari masa itu",
+      "proof": "same entity and date"
+    },
+    "78": {
+      "answer": "belum pasti; catatan Selasa tidak tersedia, bukan bukti pasti kegiatan tidak terjadi",
+      "proof": "missing record not negative evidence"
+    },
+    "79": {
+      "answer": "Q",
+      "proof": "firsthand and date remembered"
+    },
+    "81": {
+      "answer": "R",
+      "proof": "both permissions"
+    },
+    "82": {
+      "answer": "jumlah tercatat meningkat dari 2 ke 5 Juli dan dari 5 ke 8 Juli",
+      "proof": "0<2<3 recorded only"
+    },
+    "84": {
+      "answer": "belum diketahui; gambar B hanya mencakup bagian kiri",
+      "proof": "whole vs cropped"
+    },
+    "85": {
+      "answer": "tujuh karya",
+      "proof": "7"
+    },
+    "87": {
+      "answer": "tidak, jumlah Jumat lebih sedikit daripada Kamis",
+      "proof": "5→7→6"
+    },
+    "89": {
+      "answer": "P, R, Q",
+      "proof": "event sequence 1<3<7"
+    },
+    "91": {
+      "answer": "pada dua dari tiga pengamatan tercatat enam pengunjung",
+      "proof": "2/3 recorded"
+    },
+    "92": {
+      "answer": "papan judul pasti merupakan satu-satunya penyebab jumlah buku bertambah",
+      "proof": "not entailed causation"
+    },
+    "93": {
+      "answer": "tiga pertanyaan",
+      "proof": "3"
+    },
+    "95": {
+      "answer": "P dan R",
+      "proof": "rack P Monday and Friday, Friday missing count"
+    },
+    "97": {
+      "answer": "acara direncanakan pada Senin dan terlaksana pada Rabu",
+      "proof": "plan & actual"
+    },
+    "98": {
+      "answer": "P lebih banyak dipilih dalam jawaban yang sudah menentukan; pilihan akhir semua orang belum diketahui",
+      "proof": "3>2 with3 unknown"
+    },
+    "100": {
+      "answer": "catatan menunjukkan enam karya masih di kelas; foto hanya menunjukkan empat yang tampak",
+      "proof": "6"
+    },
+    "68": {
+      "answer": "Q",
+      "proof": "same place hour unit"
+    }
+  }
+}

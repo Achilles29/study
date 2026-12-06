@@ -1,0 +1,41 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "50f5a0a947a64f53a293be814568e8b9a8abf41107ca778a9e2a562d74d40ce2",
+  "questions_read": 100,
+  "questions_reauthored": 34,
+  "questions_retained": 66,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "e8dcc3f5d6ff64044f64abeeecdb8cf6a56c9ad22492a4b289f208751505c2fb",
+  "findings": "Read all100 original prompts, choices, keys and explanations. 66 retained with individual reasons,34 revised for natural wording, plausible choices, source attribution, cue and sound checks. Fixed #32 incomplete audibility of Q, #37 explicit interval bounds, #66 both feasible melody places and #68 controlled comparison, #46 alternate valid different-theme pair, #59 ambiguous repetition, #89 correction existing failure not new trial, #94 explicit full criteria. Strengthened #77/91/92/95. All conditions explicitly fictional; no electrical repairs or moving hazardous props. 50 introductory IDs SD5/6 performance topics,100 alias rows synchronized without additional unique count. No media in this packet.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "57509f66faff738e5892ea5fd8621d5920695ee5e886f6914489556cd0cc3ffa",
+    "visual_review": "No media present.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/seni-musik.md",
+    "source": "Local Fase B semester2 topic3, RESEARCH and Kemdikdasmen Fase B guide. Fictional programs, no current performance rules or live scheduling, no actual performance scores or copied songs.",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/35944/1/Seni_Musik_BG_KLS_IV_Rev.pdf#page=27",
+      "https://www.open.edu/openlearn/history-the-arts/music/an-introduction-music-theory/content-section-7/?printable=1",
+      "https://www.nzmeb.org/syllabuses/theory/term1",
+      "https://www.abrsm.org/sites/default/files/2023-09/Music%20Theory%20Qual%20Spec%20April%202023%20%5B2023%20rebrand%5D.pdf#page=18"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 performance basics,30 applied preparations and evaluation,40 bounded program timing, sequence, role and coverage",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, with 100 alias rows across two packets.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

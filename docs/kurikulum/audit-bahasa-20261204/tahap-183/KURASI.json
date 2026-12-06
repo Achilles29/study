@@ -1,0 +1,58 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "978d41676b73f271848a949bbf61d0d2dcf8cc06b620c863524f5e72a60ff062",
+  "questions_read": 100,
+  "questions_reauthored": 99,
+  "questions_retained": 1,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "ef55335b1d9993b173d9cef16d03a050f9e02d1c4fceb62d02b590bc7e324564",
+  "findings": "All original 100 prompts, choices, keys, explanations and two images reviewed. Retain conceptual password function only, rewrite unsafe or off-topic distractors, concrete credential and account/session workflows, sequence enumeration and timing. Teach non-disclosure, adult help, authorized use, source verification, confidentiality, privacy, and safe materials. #10/24/43/68 detach old device/status or symbolic sequence references; replace with static advice and review labels. #63/67/84/91 cover distinct safety topics, #65 unknown status of printed work, #69/86 source ancestry, #73 overlap five, #76/92 truth counts of paper checks, #77 directional counterexample, #78 three topic orders, #82 incomplete evidence pair, #85 three information types, #94 six paper pairings, #97 rule not converse, #99 seek separate adult help for concerns, #100 Q/R/S incomplete or not suitable. No password samples, guesses, secrets, attack or access workflow.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [],
+    "detached_numbers": [
+      10,
+      24,
+      43,
+      68
+    ],
+    "new_numbers": [
+      10,
+      24,
+      43,
+      65,
+      68,
+      73,
+      77,
+      83,
+      100
+    ],
+    "new_source_count": 9,
+    "retained_media_sha256": "13ed8957be138ce427c0e2439b8b4bd02cafb3c41b0a363d32f71c63f2912359",
+    "detached_media_sha256": "2ceaaffe3468ce6bf7e4d7a34d72ecc52ce32fe165c324d2d6fafff97dbdb193",
+    "media_source_sha256": "4e5011245fedd7fcf785422b4446faa0f81e916f5f079bd1c070f66d26039bdc",
+    "media_native_sha256": "e389f139cad2e0ca4bd97ecfcb27d421a4b080803e5706cfc43eb594c29e6f08",
+    "media_design_sha256": "a8863303a21932aae34e1bdf6e49be7c57f36d30ad2e2cec6a0e0f0c3de9c0bc",
+    "visual_review": "Both original PNGs and all nine new paper diagrams individually viewed. Verified choices, counts, labels, status of paper reviews and advice. Native/source pixels matched. Original files preserved historically.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/informatika-dan-literasi-digital.md",
+    "source": "https://www.esafety.gov.au/educators/classroom-resources/mighty-heroes/under-lock-and-key-a-mighty-heroes-resource",
+    "guide_read": "Local Fase A semester2 Unit7 and original RESEARCH.md read. Prior eSafety Under lock and key lower primary and DfE Strong passwords general confidentiality, independent credentials managed by trusted adult, no technical values, guessing or recovery methods. No current law or platform assertion."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 safe habits and confidentiality;30 compare evidence and support;40 combined paper checks, counterexamples, finite cover, condition and classification puzzles in safety contexts",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,99 revised,1 retained. No new IDs.",
+    "Four old refs detached, nine new paper diagrams. Original files preserved.",
+    "General defensive privacy and adult support only, no credential samples, operational security workflow or access manipulation.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

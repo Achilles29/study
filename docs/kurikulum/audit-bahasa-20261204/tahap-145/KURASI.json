@@ -1,0 +1,59 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "61ebf6ab41ec28371c4a48532cc5b09f3d75533237459f79a4483e4b819fd4c3",
+  "questions_read": 100,
+  "questions_reauthored": 28,
+  "questions_retained": 72,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "eb18f0ff72e974e839a8ad37965b6ed2d49630cb8f1500bca219180f69263fa6",
+  "findings": "All 100 original sets individually read, with 72 retained as clear and relevant, 28 revised. Fix #97 actual ambiguity: original says first SOUND must be ketuk, so R–P–Q also begins with audible ketuk after rest. Revise to hitungan pertama ketuk, no silence at start; unique Q–R–P. Clarify total rounds vs repeat counts #31/#60/#64/#74/#83/#94; distinguish onset vs duration, beat vs tap, silence vs sound, label not imaginary timbre; #50 and #58 reduce duplicates; #80 explicit minimum. Five existing image refs retained, eleven new diagrams viewed; no fake audio.",
+  "images": {
+    "source_image_references": 5,
+    "kept_numbers": [
+      12,
+      24,
+      39,
+      52,
+      69
+    ],
+    "new_numbers": [
+      22,
+      29,
+      30,
+      46,
+      50,
+      55,
+      64,
+      76,
+      83,
+      91,
+      100
+    ],
+    "new_source_count": 11,
+    "retained_media_sha256": "6e06741db40cc584a538cd82f3655c3c3cec5b7c8881be000f8ed1388af53524",
+    "media_source_sha256": "d2880651df74e16118d845710744744bd71660c2b0889bcbe3a6ea29488eba34",
+    "media_native_sha256": "a8171866388ea39dc04e80aeb3796e88af572fc679e0725c04d51073a089b338",
+    "media_design_sha256": "79acf977f7514cd84d2971a1bc8769f7515204cad963c7aa953f6777c1644578",
+    "visual_review": "All two existing rhythm images and 11 new diagrams inspected on three contact sheets. Source/native pixels matched; no original files removed.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/seni-musik.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+    "guide_read": "Official CP Fase A XVIII.1 and Panduan Mata Pelajaran Seni Musik 2025, printed19–24, recorded in original unit RESEARCH.md. https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf. Local semester1 unit01. Exploration, body/objects, imitation, creation, observation and feedback; written model not actual performance, no audio implied."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic recognition of sounds/rest, order, duration;30 application of sequence/repetition/comparison;40 finite rhythm constraints, phase, timing, repair, evidence reconstruction",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions:28 revised and72 retained without version change. No new IDs.",
+    "Five original refs, eleven new diagrams; no originals removed.",
+    "Written questions assess conceptual rhythm and reasoning, not actual listening or performance. No audio playback implied.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

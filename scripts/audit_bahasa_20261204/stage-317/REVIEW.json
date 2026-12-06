@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "d07928d19390b6ecb07e9ca71ff9b0b0da76773d8345d333ab0abebdf2264ef8",
+  "questions_read": 100,
+  "questions_reauthored": 63,
+  "questions_retained": 37,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "6f72513030a72befee5f11c8a8e4f64f2508c026ccd6993a8cbea29ca7eee718",
+  "findings": "Read all 100 original and final items. Rework monotonous distractors and 17 difficult items: minimum adjacent exchanges with fixed paper paths, diagnosing canceling errors, observation times, complete input cases, robust distinction with missing record, value copying, weighted test cover, changed turn, capacity models, parity deletion and inversion. All instructions use paper cards, shape symbols, toy counters, benign arithmetic only; no real system vulnerability reproduction, exploit development, intrusion or offensive testing. Preserve native scopes incl. SD4/5/6 and SMP7/8 enrichment.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      50
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      64,
+      72,
+      83
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "964d1a2761c565c275b44153fc1a22e56f2c707c234ef9e4935616c6c1cbb0ee",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "bc0e5a7f58c12de174d7f780c1d34df498a68218fd988d0fe36b0b9d216bea7d",
+    "media_native_sha256": "3e9374a18ada0c439adc7d4fdbaa7665662f30c224c08048f2bc44bd17604039",
+    "media_design_sha256": "fb9672d82b1f9985af5e9115f5f84a7cf8fe1a7da56da8acd25ce4e90d1d9226",
+    "visual_review": "Three newly authored diagrams and original #50 visually read, all native pixel matches.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "Original RESEARCH.md semester2 unit5, local enrichment below official Fase C",
+    "support_sources": [
+      "https://www.csunplugged.org/en/at-home/kidbots/",
+      "https://www.scratchfoundation.org/learn/learning-library/debugging",
+      "https://kurikulum.kemendikdasmen.go.id/koding-ka"
+    ],
+    "guide_read": "Original research on paper model test, small steps, versioning, expected/observed outcomes and checking original cases; no operational system debugging; local Fase B enrichment, not claimed mandatory national programming curriculum."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic test concepts,30 expected/actual comparisons,40 multistep paper-model reasoning and coverage",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 124 shared rows across six packets.",
+    "Editorial tier and reasoning checks; no empirical Olympiad calibration."
+  ]
+}

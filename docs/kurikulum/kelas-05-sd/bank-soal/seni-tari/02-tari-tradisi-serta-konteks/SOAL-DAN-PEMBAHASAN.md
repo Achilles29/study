@@ -1,666 +1,672 @@
-# Tari tradisi serta konteks — kelas 5 SD
+# Tari tradisi serta konteks — naskah sinkron
 
-## 1. Mudah
+60 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Tari tradisi lokal dipelajari bersama latar masyarakatnya agar kita ....
+## 1. Mudah — ID 41642
 
-A. menganggap semua tari mempunyai cerita yang sama
-B. memahami hubungan tari dengan kehidupan budaya yang mendukungnya
-C. mengganti nama masyarakat dengan nama penonton
-D. menentukan satu masyarakat lebih tinggi daripada yang lain
+Selain belajar motif tari setempat, guru mengajak murid mengenal sejarah dan kegiatan masyarakat yang berkaitan dengan tari. Apa manfaatnya?
 
-**Kunci: B.** Latar masyarakat membantu memahami konteks, pewarisan, serta pemakaian tari. Mempelajarinya tidak menuntut peringkat martabat budaya atau penyamaan seluruh cerita.
+- **A.** Menghafal pola gerak tanpa mengenal sumbernya
+- **B.** Memahami hubungan penyajian tari dengan kehidupan budaya masyarakat
+- **C.** Menentukan satu bentuk tari yang harus dipakai semua daerah
+- **D.** Mengurutkan budaya hanya menurut jumlah penontonnya
 
-## 2. Mudah
+**Kunci: B.** Gerak tari mempunyai latar dan konteks. Pengetahuan tersebut membantu murid memahami pewarisan dan penyajian, bukan menentukan peringkat budaya.
 
-Di sanggar, anak belajar gerak dari pelatih yang lebih dahulu mempelajarinya. Kegiatan itu dapat membantu ....
+## 2. Mudah — ID 41644
 
-A. menentukan semua tari hanya boleh ditonton
-B. membuktikan semua gerak baru diciptakan anak hari itu
-C. menghapus peran pelatih dalam pembelajaran
-D. pewarisan pengetahuan dan keterampilan tari
+Di sanggar, seorang pelatih membimbing murid mempelajari tari yang dahulu dipelajarinya dari pelatih lain. Apa yang terjadi dalam proses tersebut?
 
-**Kunci: D.** Belajar dari orang yang menguasai praktiknya merupakan salah satu cara meneruskan pengetahuan dan keterampilan. Cara pewarisan dapat beragam dan tidak berhenti pada menonton saja.
+- **A.** Penciptaan tari baru tanpa rujukan
+- **B.** Penggantian seluruh tradisi
+- **C.** Penataan busana sebelum pertunjukan
+- **D.** Pewarisan pengetahuan dan keterampilan
 
-## 3. Mudah
+**Kunci: D.** Pembimbing meneruskan pengetahuan kepada murid. Pembelajaran tersebut merupakan salah satu cara keberlanjutan tradisi.
 
-Saman merupakan warisan budaya masyarakat ....
+## 3. Mudah — ID 41646
 
-A. masyarakat Surakarta di Jawa Tengah
-B. Gayo di Aceh
-C. masyarakat Biak di Tanah Papua
-D. Minangkabau di Sumatera Barat
+Dalam kartu budaya yang merujuk UNESCO, masyarakat asal tradisi Saman dicantumkan. Masyarakat manakah yang dimaksud?
 
-**Kunci: B.** UNESCO mengaitkan Saman dengan masyarakat Gayo di Aceh. Nama provinsi dan nama masyarakat berkaitan tetapi bukan dua istilah yang selalu saling menggantikan.
+- **A.** Minangkabau di Sumatera Barat
+- **B.** Gayo di Aceh
+- **C.** Masyarakat Surakarta di Jawa Tengah
+- **D.** Masyarakat Biak di Tanah Papua
 
-## 4. Mudah
+**Kunci: B.** Saman merupakan warisan budaya Gayo di Aceh, sebagaimana dicatat dalam daftar warisan budaya takbenda UNESCO.
 
-Dalam dokumentasi Saman, penari membangun bunyi melalui tepukan dan syair. Bunyi itu dapat menjadi ....
+## 4. Mudah — ID 41648
 
-A. penentu bahwa semua tari Aceh mempunyai nama yang sama
-B. pengganti seluruh latar budaya tari
-C. bukti tidak ada iringan karena tidak tampak alat musik
-D. bagian iringan yang berhubungan dengan gerak
+Dokumentasi Saman menampilkan syair dan tepukan yang sejalan dengan ragam gerak. Apa peran bunyi tersebut dalam pertunjukan?
 
-**Kunci: D.** Iringan tidak harus selalu berasal dari alat musik. Uraian UNESCO tentang Saman menyebut syair dan bunyi tubuh; hal itu tidak menyamakan seluruh tari di Aceh.
+- **A.** Hiasan busana
+- **B.** Penanda tempat asal tanpa keterangan lain
+- **C.** Pengganti seluruh informasi budaya
+- **D.** Bagian iringan tari
 
-## 5. Mudah
+**Kunci: D.** Iringan dapat berasal dari suara manusia dan bunyi tubuh, selain alat musik. Ciri ini tidak otomatis menyamakan semua tari Aceh.
 
-Properti yang paling dikenal dalam Tari Piring ialah ....
+## 5. Mudah — ID 41650
 
-A. piring yang digunakan dalam gerak tari
-B. topeng yang menutup seluruh tubuh
-C. buku yang wajib dibaca penonton
-D. papan nama yang menggantikan penari
+Menurut keterangan budaya Minangkabau, properti yang menjadi ciri khas Tari Piring ialah ...
 
-**Kunci: A.** Piring menjadi properti yang menonjol pada Tari Piring atau Tari Piriang dari lingkungan budaya Minangkabau. Properti tidak berarti semua benda pada panggung otomatis menjadi tari itu.
+- **A.** piring
+- **B.** selendang
+- **C.** kipas
+- **D.** payung
 
-## 6. Mudah
+**Kunci: A.** Tari Piring atau Tari Piriang dikenal dengan piring sebagai properti. Pengamatan contoh dilakukan melalui dokumentasi atau arahan pelatih, bukan penggunaan benda rapuh tanpa bimbingan.
 
-Pasangan nama tari dan lingkungan budaya yang sesuai ialah ....
+## 6. Mudah — ID 41652
 
-A. Tari Piring—Minangkabau, Sumatera Barat
-B. Gambyong—Minangkabau, Sumatera Barat
-C. Tari Piring—Gayo, Aceh
-D. Saman—Surakarta, Jawa Tengah
+Empat kartu akan dipakai mengenalkan tari Nusantara. Pasangan nama tari dan budaya asal yang tepat adalah ...
 
-**Kunci: A.** Tari Piring berhubungan dengan budaya Minangkabau di Sumatera Barat. Saman terkait Gayo di Aceh; Gambyong dikenal berkembang dalam lingkungan Surakarta di Jawa Tengah.
+- **A.** Tari Piring — Minangkabau, Sumatera Barat
+- **B.** Saman — Surakarta, Jawa Tengah
+- **C.** Yospan — Gayo, Aceh
+- **D.** Gambyong — Minangkabau, Sumatera Barat
 
-## 7. Mudah
+**Kunci: A.** Tari Piring berkembang dalam budaya Minangkabau. Saman terkait Gayo, Gambyong terkait Surakarta, dan Yospan dikenal di Tanah Papua.
 
-Gambyong dikenal berkembang di lingkungan ....
+## 7. Mudah — ID 41654
 
-A. Surakarta, Jawa Tengah
-B. Solok, Sumatera Barat
-C. Biak, Tanah Papua
-D. Gayo, Aceh
+Pameran mencantumkan Gambyong pada salah satu kartu pengenalan tari. Kota dan provinsi yang tercatat dalam data Warisan Budaya Takbenda untuk tari ini adalah ...
 
-**Kunci: A.** Data Warisan Budaya Takbenda mencatat Tari Gambyong pada Jawa Tengah, Kota Surakarta. Pertunjukan di tempat lain tidak otomatis memindahkan asal perkembangan yang sedang dibahas.
+- **A.** Surakarta, Jawa Tengah
+- **B.** Solok, Sumatera Barat
+- **C.** Biak, Tanah Papua
+- **D.** Gayo Lues, Aceh
 
-## 8. Mudah
+**Kunci: A.** Data Warisan Budaya Takbenda menempatkan Gambyong di Kota Surakarta, Jawa Tengah. Tari ini juga dapat dipentaskan di daerah lain.
 
-Nama Yospan merupakan singkatan dari ....
+## 8. Mudah — ID 41656
 
-A. Yosim Piring
-B. Yogyakarta Sampan
-C. Yayasan Pancar
-D. Yosim Pancar
+Sebuah buku tentang tari di Tanah Papua menyebut Yospan sebagai nama yang berkaitan dengan dua jenis tari. Kepanjangannya adalah ...
 
-**Kunci: D.** Yospan adalah sebutan singkat Yosim Pancar, yang dikenal di Tanah Papua. Kepanjangan nama tidak ditentukan dari kemiripan beberapa huruf semata.
+- **A.** Yosim Piring
+- **B.** Yosim Pakarena
+- **C.** Yosim Pasambahan
+- **D.** Yosim Pancar
 
-## 9. Mudah
+**Kunci: D.** Nama Yospan berasal dari Yosim dan Pancar, dua jenis tari yang berkaitan dengan perkembangannya.
 
-Sebelum merekam penjelasan pelatih sanggar untuk tugas sekolah, langkah yang menghargainya ialah ....
+## 9. Mudah — ID 41658
 
-A. menulis nama sendiri sebagai orang yang memberi penjelasan
-B. merekam diam-diam lalu menganggap pasti diizinkan
-C. menanyakan izin serta menjelaskan penggunaan rekaman
-D. mengubah kata pelatih agar sesuai dugaan awal
+Untuk tugas sekolah, kelas ingin menyimpan rekaman penjelasan pelatih sanggar. Apa kesepakatan yang perlu dibicarakan sebelum merekam?
 
-**Kunci: C.** Izin dan penjelasan penggunaan menjaga hubungan yang baik dengan narasumber. Mendengar penjelasan bukan otomatis memperoleh izin untuk setiap bentuk perekaman atau penyebaran.
+- **A.** Judul tari saja tanpa membicarakan perekaman.
+- **B.** Lama rekaman tanpa membicarakan tujuan penggunaan.
+- **C.** Izin pelatih dan tujuan penggunaan rekaman bersama guru.
+- **D.** Warna poster yang kelak akan dibuat.
 
-## 10. Mudah
+**Kunci: C.** Izin dan tujuan penggunaan perlu jelas. Kesediaan menjelaskan belum otomatis berarti bersedia direkam atau dipublikasikan.
 
-Seorang penonton belum mengenal arti satu gerak. Cara belajar yang membantu ialah ....
+## 10. Mudah — ID 41660
 
-A. menyamakan artinya dengan seluruh gerak tari lain
-B. langsung mengarang arti lalu menyebutnya pasti benar
-C. menganggap gerak tanpa arti karena ia belum paham
-D. menanyakan konteksnya kepada sumber yang memahami tari tersebut
+Sebuah gerak dalam tari lokal menarik perhatian Edo, tetapi ia belum memahami maknanya. Langkah belajar yang tepat ialah ...
 
-**Kunci: D.** Ketidaktahuan penonton merupakan alasan mencari keterangan, bukan bukti bahwa gerak tidak bermakna atau semua makna dapat ditebak dari bentuk saja.
+- **A.** menyamakan artinya dengan gerak tari lain hanya karena mirip
+- **B.** memilih arti dari judul saja tanpa keterangan lain
+- **C.** menganggap setiap penonton memiliki arti yang pasti sama
+- **D.** mencari keterangan pelatih atau sumber budaya yang memahami konteksnya
 
-## 11. Mudah
+**Kunci: D.** Makna memerlukan konteks. Bentuk gerak yang tampak dapat menjadi petunjuk, tetapi bukan dasar tunggal untuk memastikan arti.
 
-Dua sanggar mengajarkan variasi tari yang namanya sama. Perbedaan itu pertama-tama perlu ....
+## 11. Mudah — ID 41662
 
-A. ditelusuri versinya dan cara pengajarannya
-B. dianggap bukti salah satu tidak mempunyai budaya
-C. dijadikan alasan menolak penjelasan kedua pelatih
-D. dihapus dari catatan agar tampak seragam
+Dua kelompok sanggar memperlihatkan tari dengan nama sama, tetapi gerak pembukanya tidak sama persis. Apa yang perlu ditelusuri?
 
-**Kunci: A.** Nama sama dapat menyertai versi atau pengajaran yang berbeda. Pemeriksaan sumber dan konteks membantu memahami perbedaan tanpa langsung menuduh atau merendahkan.
+- **A.** Versi yang ditampilkan dan penjelasan masing-masing sanggar
+- **B.** Jumlah penonton pada masing-masing rekaman saja
+- **C.** Tinggi kamera yang digunakan saja
+- **D.** Urutan huruf dalam nama kedua sanggar
 
-## 12. Mudah
+**Kunci: A.** Satu tradisi dapat memiliki variasi. Penelusuran versi dan konteks membantu menjelaskan perbedaan tanpa langsung menilai keliru.
 
-Pada kartu tugas tertulis nama tari, nama pelatih, serta tempat belajar. Catatan itu berguna untuk ....
+## 12. Mudah — ID 41664
 
-A. membuktikan anak sudah menguasai seluruh tari
-B. membantu menelusuri sumber pembelajaran
-C. menentukan jumlah penonton sebenarnya
-D. mengubah pelatih menjadi pencipta semua tradisi
+Buku proses mencatat nama tari, pelatih, serta tempat kelas belajar. Apa fungsi catatan tersebut?
 
-**Kunci: B.** Identitas sumber memberi jejak pembelajaran. Ia tidak sendiri membuktikan penguasaan gerak, sejarah penciptaan, atau keadaan penonton.
+- **A.** Membuktikan seluruh murid sudah menguasai tari
+- **B.** Menunjukkan sumber pembelajaran yang dapat ditelusuri
+- **C.** Menetapkan tanggal pertama kali tari diciptakan
+- **D.** Menunjukkan seluruh jumlah penonton pertunjukan
 
-## 13. Mudah
+**Kunci: B.** Keterangan sumber membantu pembaca mengetahui bahan dan orang yang memandu pembelajaran. Penguasaan murid membutuhkan pengamatan tersendiri.
 
-Belajar tari daerah lain dapat dilakukan dengan ....
+## 13. Mudah — ID 41666
 
-A. anggapan bahwa daerah sendiri selalu lebih berharga
-B. mengganti semua nama lokal agar tidak perlu mempelajarinya
-C. menolak bertanya karena nama baru terdengar asing
-D. rasa ingin tahu dan penghormatan pada pengetahuan masyarakatnya
+Murid mempelajari tari dari budaya lain dan menemukan beberapa istilah yang belum dikenal. Sikap mana mendukung pembelajaran?
 
-**Kunci: D.** Rasa ingin tahu serta penghormatan membuka pembelajaran lintas daerah. Hal itu tidak menuntut menghapus istilah lokal atau memberi peringkat nilai manusia berdasarkan asal.
+- **A.** Membandingkan budaya hanya dari kesamaan istilah dengan daerah sendiri
+- **B.** Mengganti nama semua gerak agar sama dengan istilah yang sudah dikenal
+- **C.** Menyimpulkan semua istilah memiliki arti identik
+- **D.** Bertanya dengan rasa ingin tahu dan menghargai penjelasan sumber
 
-## 14. Mudah
+**Kunci: D.** Belajar lintas budaya memerlukan penghormatan terhadap pengetahuan masyarakat dan penamaan yang mereka gunakan.
 
-Latar belakang tari dapat mencakup ....
+## 14. Mudah — ID 41668
 
-A. semata-mata panjang judul pertunjukan
-B. hanya jumlah huruf pada judul
-C. asal perkembangan serta keperluan penyajiannya
-D. hanya merek kamera penonton
+Kartu pengenalan tari memuat asal perkembangan dan acara tempat tari itu biasa disajikan menurut sumber. Jenis informasi apakah itu?
 
-**Kunci: C.** Asal perkembangan dan konteks penyajian membantu memahami tari. Ciri teknis dokumentasi atau judul saja belum menjelaskan latar budaya yang dimaksud.
+- **A.** Pola lantai lengkap
+- **B.** Ukuran jangkauan tiap gerak
+- **C.** Latar dan konteks tari
+- **D.** Daftar alat dokumentasi
 
-## 15. Mudah
+**Kunci: C.** Asal perkembangan serta konteks penyajian membantu memahami hubungan tari dengan kehidupan budaya.
 
-Saat pelatih menjelaskan nama gerak yang belum dikenal, murid dapat ....
+## 15. Mudah — ID 41670
 
-A. menganggap istilah lokal tidak boleh dipelajari
-B. meminta pengucapan serta penjelasannya dengan sopan
-C. menertawakan pengucapannya karena berbeda
-D. mengganti nama tanpa mencatat bahwa itu perubahan
+Pelatih mengucapkan nama ragam gerak dalam bahasa setempat. Murid belum yakin cara menuliskannya. Apa yang dapat dilakukan?
 
-**Kunci: B.** Bertanya membantu memahami istilah sesuai konteks sumbernya. Perbedaan pengucapan bukan alasan merendahkan penutur atau menghapus nama yang sedang dipelajari.
+- **A.** Mengganti istilah dengan nama yang terdengar mirip
+- **B.** Meminta pengucapan dan penjelasan kembali dengan sopan
+- **C.** Menyalin nama gerak dari tari lain
+- **D.** Menetapkan ejaan sendiri sebagai ejaan asli
 
-## 16. Mudah
+**Kunci: B.** Memastikan pengucapan dan penulisan bersama sumber membantu menjaga arti serta identitas istilah.
 
-Properti tari berbeda dari iringan karena properti terutama ....
+## 16. Mudah — ID 41672
 
-A. setiap orang yang menonton dari luar panggung
-B. seluruh riwayat pewarisan satu tari
-C. benda yang digunakan untuk mendukung penyajian gerak
-D. semua bunyi yang didengar selama pertunjukan
+Pada contoh tari, kain digunakan sebagai benda pendukung gerak, sementara bunyi musik mengatur suasana. Kain pada contoh itu termasuk ...
 
-**Kunci: C.** Properti adalah benda yang dipakai dalam penyajian, sedangkan iringan berkaitan dengan bunyi atau musik yang mengiringi. Satu benda dapat menghasilkan bunyi, jadi fungsi dalam konteks tetap perlu diperhatikan.
+- **A.** iringan tari
+- **B.** pola lantai
+- **C.** properti tari
+- **D.** judul tari
 
-## 17. Mudah
+**Kunci: C.** Properti adalah benda yang dipakai untuk mendukung penyajian gerak. Iringan berkaitan dengan bunyi atau musik yang menyertai gerak.
 
-Buku mencatat suatu tari ditampilkan untuk penyambutan tamu pada acara tertentu. Keterangan itu terutama menjelaskan ....
+## 17. Mudah — ID 41674
 
-A. bahwa semua tari di daerah tersebut mempunyai fungsi tunggal
-B. salah satu konteks atau fungsi penyajian yang dicatat
-C. bahwa tari itu tidak boleh dipelajari di sekolah mana pun
-D. bahwa nama semua penarinya pasti sama
+Keterangan buku menyebut sebuah tari disajikan untuk menyambut tamu dalam acara tertentu. Apa yang diketahui dari informasi itu?
 
-**Kunci: B.** Keterangan acara membantu memahami pemakaian pada konteks yang disebut. Satu contoh tidak otomatis menetapkan seluruh fungsi atau larangan di semua tempat.
+- **A.** Seluruh fungsi tari pada setiap masa
+- **B.** Salah satu fungsi penyajian tari pada acara tersebut
+- **C.** Jumlah penari yang wajib pada semua pertunjukan
+- **D.** Waktu pertama tari itu diciptakan
 
-## 18. Mudah
+**Kunci: B.** Keterangan acara memberi contoh fungsi pada konteks tertentu, bukan daftar lengkap semua pemakaian tari.
 
-Di kelas, murid membuat versi pendek berdasarkan tari yang dipelajari dari pelatih. Keterangan yang jujur ialah ....
+## 18. Mudah — ID 41676
 
-A. rekaman lengkap seluruh tradisi tanpa perubahan
-B. bukti semua versi masyarakat harus dipendekkan juga
-C. karya baru sepenuhnya tanpa hubungan dengan sumber
-D. versi pembelajaran yang dipendekkan dari sumber yang disebut
+Kelas menampilkan cuplikan dari tari yang diajarkan pelatih dengan izin untuk menyederhanakannya. Apa keterangan yang tepat bagi hasil kelas?
 
-**Kunci: D.** Menyebut versi pembelajaran serta sumber menjaga kejelasan perubahan. Pemendekan dalam tugas tidak otomatis mewakili keseluruhan tradisi atau menetapkan aturan untuk pelakunya.
+- **A.** Seluruh versi rujukan ditampilkan tanpa perubahan.
+- **B.** Versi ini merupakan asal mula tari tradisi tersebut.
+- **C.** Tidak ada hubungan dengan tari yang dipelajari.
+- **D.** Versi pembelajaran yang dipendekkan dari rujukan yang disebut.
 
-## 19. Mudah
+**Kunci: D.** Cuplikan mempunyai hubungan dengan rujukan, tetapi bagian yang disederhanakan perlu disebutkan dengan jujur.
 
-Satu tari disaksikan di Jakarta, sedangkan sumber pelatih menyebut asal perkembangannya di Sumatera Barat. Kedua keterangan itu ....
+## 19. Mudah — ID 41678
 
-A. membahas tempat pertunjukan dan asal perkembangan yang berbeda peran
-B. membuktikan asal tari berpindah ke Jakarta pada hari pertunjukan
-C. menjadikan semua tari Jakarta berasal dari Sumatera Barat
-D. pasti saling membatalkan karena tari hanya boleh tampil di daerah asal
+Tari dari Minangkabau dipentaskan pada acara sekolah di Jakarta. Mengapa dua nama tempat dapat dicantumkan dalam laporan?
 
-**Kunci: A.** Tempat suatu pertunjukan berbeda dari asal perkembangan sebuah tari. Keduanya dapat benar sekaligus ketika perannya dicatat dengan tepat.
+- **A.** Minangkabau menjelaskan lingkungan budaya, Jakarta lokasi pertunjukan.
+- **B.** Keduanya menunjukkan asal perkembangan tari yang sama.
+- **C.** Jakarta menggantikan asal budaya pada hari pertunjukan.
+- **D.** Minangkabau adalah nama penonton, Jakarta nama tari.
 
-## 20. Mudah
+**Kunci: A.** Tempat suatu penyajian berbeda dari asal perkembangan sebuah tradisi.
 
-Pertanyaan yang tepat tentang pewarisan tari ialah ....
+## 20. Mudah — ID 41680
 
-A. Berapa panjang kabel kamera penonton hari itu?
-B. Bisakah nama pelatih dihapus supaya sumber tak perlu disebut?
-C. Apakah semua judul tari harus memakai jumlah huruf sama?
-D. Bagaimana murid mempelajari dan meneruskan pengetahuan tari ini?
+Saat berbincang dengan pelatih, murid ingin mengetahui cara tradisi tari diteruskan kepada generasi berikutnya. Pertanyaan yang sesuai ialah ...
 
-**Kunci: D.** Pewarisan berhubungan dengan berlangsungnya pengetahuan serta keterampilan dari orang ke orang atau antargenerasi. Pertanyaan itu mencari proses pembelajaran, bukan rincian alat dokumentasi.
+- **A.** Berapa banyak kursi tersedia untuk menonton tari?
+- **B.** Apa warna bingkai foto pertunjukan?
+- **C.** Berapa panjang judul tari pada poster?
+- **D.** Bagaimana murid mempelajari tari dan meneruskannya kepada orang lain?
 
-## 21. Mudah
+**Kunci: D.** Pewarisan membahas penerusan pengetahuan dan keterampilan. Pertanyaan pertama langsung menelusuri proses belajar.
 
-Foto memperlihatkan penari membawa piring. Untuk memastikan nama serta konteks tarinya, kita perlu ....
+## 21. Mudah — ID 41682
 
-A. langsung menamai semua tari dengan piring sebagai Tari Piring yang sama
-B. menganggap benda tidak pernah terkait penyajian tari
-C. menebak daerah dari warna foto tanpa memeriksa asalnya
-D. keterangan sumber yang lebih lengkap daripada benda pada foto saja
+Dalam foto tampak penari membawa piring, tetapi judul dan keterangan acara tidak terlihat. Sebelum menuliskan nama tari, apa yang perlu dicari?
 
-**Kunci: D.** Properti dapat menjadi petunjuk, tetapi satu benda tidak selalu menentukan nama, versi, serta konteks seluruh pertunjukan. Informasi sumber membantu memastikan identitasnya.
+- **A.** Jumlah warna pada piring saja
+- **B.** Ukuran latar panggung saja
+- **C.** Nama tari lain yang menggunakan kipas
+- **D.** Identitas pertunjukan dari keterangan sumber foto
 
-## 22. Mudah
+**Kunci: D.** Properti adalah petunjuk visual, tetapi belum membuktikan identitas atau versi tari. Keterangan sumber perlu diperiksa.
 
-Apabila istilah gerak ditulis berbeda dari ucapan pelatih, hal yang sebaiknya dilakukan ialah ....
+## 22. Mudah — ID 41684
 
-A. menghapus semua istilah dari catatan tanpa bertanya
-B. menganggap catatan sendiri pasti lebih benar dari pelatih
-C. memeriksa kembali penulisan dan maksudnya bersama sumber
-D. menyebut semua penutur istilah itu keliru
+Nama gerak pada catatan terdengar berbeda dari nama yang diucapkan pelatih. Apa langkah yang tepat?
 
-**Kunci: C.** Pemeriksaan membantu membedakan salah tulis, perbedaan ejaan, atau variasi istilah. Kesimpulan dapat mengikuti data, bukan anggapan bahwa catatan pertama selalu benar.
+- **A.** Mengambil istilah yang paling pendek tanpa bertanya
+- **B.** Menyamakan kedua tulisan dengan istilah pada tari lain
+- **C.** Memeriksa kembali ejaan dan maksudnya bersama sumber
+- **D.** Menambahkan kata baru agar sesuai dugaan sendiri
 
-## 23. Mudah
+**Kunci: C.** Perbedaan dapat berasal dari salah catat, ejaan atau variasi istilah. Pemeriksaan membantu membedakannya.
 
-Mengenali gerak tanpa mengetahui latarnya berarti ....
+## 23. Mudah — ID 41686
 
-A. pengamatan bentuk sudah dimulai, tetapi pengetahuan konteks masih perlu ditambah
-B. penari tidak mempunyai sumber pembelajaran
-C. sejarah tari dapat diganti oleh dugaan penonton
-D. seluruh latar pasti sudah dikuasai hanya dengan satu pandangan
+Dina sudah mengenali bentuk gerak tari dari video, tetapi belum mengetahui latar penyajiannya. Apa yang masih perlu dipelajari?
 
-**Kunci: A.** Bentuk yang terlihat merupakan satu bagian informasi. Latar, sejarah, serta fungsi memerlukan sumber tambahan sesuai pertanyaan yang dipelajari.
+- **A.** Keterangan mengenai asal, konteks dan fungsi tari dari sumber yang sesuai
+- **B.** Jumlah bentuk gerak tanpa membaca sumbernya
+- **C.** Nama semua penonton dalam video
+- **D.** Ukuran layar untuk memutar video
 
-## 24. Mudah
+**Kunci: A.** Tampilan gerak hanya satu aspek. Latar budaya memerlukan keterangan tambahan.
 
-Saat berkunjung ke sanggar, murid diminta menyimak demonstrasi dahulu sebelum bertanya. Sikap yang mendukung belajar ialah ....
+## 24. Mudah — ID 41688
 
-A. mengubah aturan kunjungan sendiri tanpa memberi tahu
-B. berbicara menutupi penjelasan agar namanya lebih dahulu dicatat
-C. mengamati demonstrasi lalu mengajukan pertanyaan pada kesempatan yang disediakan
-D. menyimpulkan semua gerak sama sebelum melihat demonstrasi
+Pelatih sanggar mengajak murid menyaksikan satu demonstrasi dahulu dan menyediakan sesi tanya jawab setelahnya. Apa sikap yang mendukung belajar?
 
-**Kunci: C.** Mengikuti kesempatan pengamatan serta pertanyaan membantu menerima penjelasan dan menghargai proses sanggar. Menyimak tidak berarti murid dilarang bertanya sesudahnya.
+- **A.** Mengajukan semua pertanyaan sebelum melihat contoh.
+- **B.** Menyimpulkan gerak sebelum mendengarkan penjelasan.
+- **C.** Menyimak contoh, mencatat pertanyaan, lalu bertanya pada kesempatan yang diberikan.
+- **D.** Mengganti urutan kegiatan tanpa kesepakatan.
 
-## 25. Mudah
+**Kunci: C.** Mengikuti kesempatan yang disediakan menghargai narasumber dan tetap memberi ruang untuk rasa ingin tahu.
 
-Pelestarian tari memerlukan orang yang mengetahui dan mempraktikkannya. Kegiatan yang mendukung ialah ....
+## 25. Mudah — ID 41690
 
-A. belajar dengan bimbingan dan mendokumentasikan sumber secara tepat
-B. menganggap pengetahuan pelatih tidak diperlukan setelah ada poster
-C. mengganti semua gerak tanpa menyebut hubungan dengan tradisi
-D. hanya menyimpan judul lalu melarang orang mempelajarinya
+Apa kegiatan yang dapat membantu keberlanjutan pengetahuan tari lokal di kelas?
 
-**Kunci: A.** Keberlanjutan budaya melibatkan pengetahuan, keterampilan, serta pelakunya. Dokumentasi dapat membantu, tetapi tidak otomatis menggantikan seluruh pembelajaran dan praktik.
+- **A.** Belajar dengan bimbingan dan mencatat sumber secara tepat.
+- **B.** Menghafal judul tari tanpa mengetahui cara mempelajarinya.
+- **C.** Mengganti seluruh keterangan tanpa menelusuri rujukan.
+- **D.** Menetapkan semua tari memiliki gerak yang sama.
 
-## 26. Mudah
+**Kunci: A.** Pelestarian melibatkan proses belajar, praktik dan dokumentasi yang menghormati pelaku budaya.
+
+## 26. Mudah — ID 41692
 
 Satu rekaman tari tidak memperlihatkan alat musik karena kamera hanya menyorot penari. Kesimpulan yang berhati-hati ialah ....
 
-A. semua tari daerah itu selalu tanpa iringan
-B. pasti tidak ada bunyi karena alat tidak tampak
-C. alat musik tidak terlihat dalam bingkai, tetapi keberadaannya belum dapat dipastikan dari gambar itu saja
-D. suara penari pasti diciptakan kamera
+- **A.** semua tari daerah itu selalu tanpa iringan
+- **B.** pasti tidak ada bunyi karena alat tidak tampak
+- **C.** alat musik tidak terlihat dalam bingkai, tetapi keberadaannya belum dapat dipastikan dari gambar itu saja
+- **D.** suara penari pasti diciptakan kamera
 
 **Kunci: C.** Batas bingkai menentukan apa yang terlihat, bukan seluruh yang berlangsung di luar kamera. Bunyi dan sumbernya perlu diperiksa melalui rekaman suara atau keterangan lain.
 
-## 27. Mudah
+## 27. Mudah — ID 41694
 
-Tari tradisi dapat tetap dipelajari meskipun murid tidak berasal dari masyarakat asalnya, dengan ....
+Murid dari daerah lain ingin belajar salah satu tari setempat dengan bimbingan pelatih. Apa prinsip yang perlu dipegang?
 
-A. menganggap arti semua gerak bebas diubah dalam laporan sejarah
-B. mengaku sebagai pencipta tari setelah sekali mencoba
-C. mengganti nama komunitas agar sesuai asal murid
-D. menghargai sumber serta mengikuti batas pembelajaran yang dijelaskan
+- **A.** Menganggap semua istilah lokal dapat diganti tanpa catatan
+- **B.** Mengaku menciptakan tradisi setelah satu kali belajar
+- **C.** Menyamakan sejarah tari dengan daerah kelahirannya sendiri
+- **D.** Menghargai sumber dan mengikuti ketentuan pembelajaran yang dijelaskan
 
-**Kunci: D.** Belajar lintas budaya dapat berlangsung dengan penghormatan dan kejelasan sumber. Kesempatan belajar tidak memindahkan kepengarangan atau membenarkan laporan sejarah yang dibuat-buat.
+**Kunci: D.** Kesempatan belajar tidak memindahkan asal atau kepengarangan tradisi. Penghormatan terhadap batas sumber tetap diperlukan.
 
-## 28. Mudah
+## 28. Mudah — ID 41696
 
-Pelatih memperkenalkan variasi untuk tugas sekolah dan menyebut bagian yang disederhanakan. Penjelasan itu membantu murid ....
+Pelatih memberi versi pendek yang cocok untuk tugas sekolah dan menjelaskan bagian mana yang ditiadakan. Apa yang dibantu oleh penjelasan tersebut?
 
-A. menyimpulkan tidak ada hubungan dengan tradisi sama sekali
-B. menganggap semua bagian masyarakat sudah dihapus untuk selamanya
-C. membedakan bahan pembelajaran dari versi yang menjadi rujukannya
-D. menetapkan versi pendek sebagai satu-satunya versi di dunia
+- **A.** Menetapkan versi kelas sebagai versi tertua
+- **B.** Membuktikan semua sanggar menggunakan versi pendek yang sama
+- **C.** Membedakan versi kelas dari rujukan yang dipelajari
+- **D.** Menghilangkan hubungan hasil kelas dengan sumber
 
-**Kunci: C.** Penjelasan penyederhanaan menunjukkan hubungan serta batas perubahan. Murid dapat memahami perbedaan versi tanpa menghapus tradisi atau mengaku mengetahui semua bentuknya.
+**Kunci: C.** Menyebut bentuk penyesuaian menjaga hubungan serta batas antara rujukan dan versi sekolah.
 
-## 29. Mudah
+## 29. Mudah — ID 41698
 
-Informasi “tari ini dibawakan kelompok” terutama menunjukkan ....
+Pada kartu pameran tertulis “bentuk penyajian: kelompok”. Informasi apa yang langsung diberikan?
 
-A. setiap gerak pasti sama sepanjang pertunjukan
-B. tanggal penciptaan sudah diketahui
-C. asal penari pasti dari satu keluarga
-D. cara penyajian melibatkan lebih dari satu penari
+- **A.** Setiap penari selalu bergerak sama persis.
+- **B.** Tari hanya mempunyai satu ragam gerak.
+- **C.** Tari dimainkan tanpa iringan.
+- **D.** Tari disajikan oleh lebih dari satu penari.
 
-**Kunci: D.** Kelompok menjelaskan keterlibatan beberapa penari. Hubungan keluarga, sejarah, serta pola keserempakan setiap saat masih memerlukan keterangan lain.
+**Kunci: D.** Kelompok berarti melibatkan beberapa penari. Pola gerak, iringan dan keserempakan memerlukan keterangan lain.
 
-## 30. Mudah
+## 30. Mudah — ID 41700
 
 Setelah belajar tari lokal, catatan yang paling membantu pembelajaran berikutnya memuat ....
 
-A. sumber, hal yang diamati, dan bagian yang masih ingin ditanyakan
-B. dugaan sejarah yang belum diperiksa sebagai kepastian
-C. hanya pujian tanpa menyebut apa yang dipelajari
-D. nama sendiri sebagai pengganti seluruh sumber
+- **A.** sumber, hal yang diamati, dan bagian yang masih ingin ditanyakan
+- **B.** dugaan sejarah yang belum diperiksa sebagai kepastian
+- **C.** hanya pujian tanpa menyebut apa yang dipelajari
+- **D.** nama sendiri sebagai pengganti seluruh sumber
 
 **Kunci: A.** Catatan tersebut menjaga jejak pembelajaran sekaligus membuka pertanyaan berikutnya. Pujian dapat disertakan, tetapi tidak menggantikan rincian pengamatan dan sumber.
 
-## 31. Sedang
+## 31. Sedang — ID 41702
 
-Dua rekaman Gambyong memakai jumlah penari berbeda. Kartu sumber menyebut keduanya pertunjukan dari sanggar berbeda. Sebelum menyebut salah satunya keliru, hal yang perlu ditelusuri ialah ....
+Dua rekaman Gambyong dari sanggar berbeda memperlihatkan jumlah penari berbeda. Apa yang membantu menjelaskan perbedaan tersebut sebelum menyatakan salah satunya keliru?
 
-A. mana yang lebih banyak ditonton lalu dianggap paling tua
-B. warna layar pemutar sebagai penentu nama tari
-C. mana yang judul videonya lebih pendek
-D. versi, kebutuhan pertunjukan, dan penjelasan sumber masing-masing
+- **A.** Jumlah klik kedua video saja
+- **B.** Judul berkas yang paling singkat
+- **C.** Kecerahan warna foto panggung
+- **D.** Keterangan versi dan konteks penyajian masing-masing
 
-**Kunci: D.** Perbedaan jumlah penari belum sendiri menentukan ketepatan sebuah versi. Dalam perkembangan penyajian Gambyong terdapat bentuk tunggal maupun kelompok. Sumber versi serta konteks perlu diperiksa, bukan diputuskan hanya dari popularitas atau judul.
+**Kunci: D.** Riwayat serta bentuk penyajian tari dapat berkembang. Informasi versi dan konteks diperlukan, bukan memutuskan ketepatan dari jumlah penari saja.
 
-## 32. Sedang
+## 32. Sedang — ID 41704
 
-Nia menulis “Saman dari Aceh, berhubungan dengan masyarakat Gayo”. Tono memendekkannya menjadi “Semua tari dari Aceh bernama Saman”. Apa yang hilang dalam pemendekan itu?
+Rani menulis “Saman merupakan tradisi masyarakat Gayo di Aceh.” Dalam ringkasan, kalimat itu berubah menjadi “Semua tari Aceh adalah Saman.” Apa kesalahan ringkasan?
 
-A. kepastian bahwa nama masyarakat sama dengan seluruh nama tarinya
-B. nama provinsi Aceh karena Tono tidak menuliskannya
-C. batas bahwa keterangan Nia membahas satu tari tertentu, bukan semua tari Aceh
-D. bukti bahwa seluruh tari Aceh harus berjumlah penari sama
+- **A.** Nama Aceh tidak muncul dalam kedua kalimat.
+- **B.** Ringkasan hanya menukar posisi dua kata tanpa mengubah arti.
+- **C.** Keterangan tentang satu tari diperluas menjadi semua tari di Aceh.
+- **D.** Nama Gayo dan Saman menunjukkan semua pertunjukan identik.
 
-**Kunci: C.** Keterangan tentang satu tari tidak berlaku otomatis untuk semua tari dalam provinsi. Tono memperluas cakupan yang semula khusus. Asal provinsi tidak menjadi alasan menyamakan seluruh identitas tari.
+**Kunci: C.** Saman terkait Gayo di Aceh. Aceh memiliki keragaman tari, sehingga satu keterangan tidak boleh diperluas ke seluruh tradisi provinsi.
 
-## 33. Sedang
+## 33. Sedang — ID 41706
 
-Dalam kunjungan ke sanggar, rekaman suara syair jelas tetapi gambar terpotong sehingga barisan penari tidak terlihat. Catatan mana menjaga batas dokumentasi itu?
+Rekaman pelatih memuat penjelasan syair yang jelas, tetapi gambar hanya memperlihatkan sebagian barisan. Catatan mana tepat?
 
-A. syair dapat dipelajari dari suara; formasi lengkap belum tampak pada rekaman ini
-B. syair tidak dapat menjadi bagian pembelajaran karena gambarnya terpotong
-C. semua penari pasti bergerak sendiri-sendiri karena kamera sempit
-D. formasi pasti melingkar karena tidak terlihat
+- **A.** Penjelasan syair terdengar; formasi lengkap belum terlihat.
+- **B.** Syair dan formasi lengkap sudah diketahui dari rekaman.
+- **C.** Barisan pasti melingkar karena tidak seluruhnya tampak.
+- **D.** Syair tidak dapat dipelajari meskipun suara jelas.
 
-**Kunci: A.** Suara dan gambar memberi jenis bukti berbeda. Kejelasan syair tidak otomatis menunjukkan seluruh formasi, tetapi gambar terpotong juga tidak menghapus informasi suara yang tersedia.
+**Kunci: A.** Gambar dan suara memberi informasi berbeda. Formasi yang tidak terekam tidak dapat disimpulkan dari suara saja.
 
-## 34. Sedang
+## 34. Sedang — ID 41708
 
-Pelatih mengizinkan satu demonstrasi direkam untuk ditonton kembali oleh kelas. Kelompok ingin mengunggahnya agar dapat dilihat siapa pun. Langkah yang sesuai batas izin ialah ....
+Pelatih dan guru membolehkan video contoh ditonton kembali dalam kelas. Kelompok mengusulkan mengunggahnya untuk penonton umum. Apa yang harus dilakukan terlebih dahulu?
 
-A. menganggap izin kelas selalu sama dengan izin untuk semua orang
-B. meminta izin penggunaan yang lebih luas sebelum mengunggah
-C. mengunggah dahulu lalu menganggap diam pelatih sebagai persetujuan
-D. menghapus nama pelatih agar izin tidak perlu diperiksa
+- **A.** Menganggap izin kelas otomatis mencakup penonton umum
+- **B.** Membicarakan izin penggunaan yang lebih luas dengan guru dan pemilik rekaman
+- **C.** Mengganti judul video agar tidak perlu meninjau izin
+- **D.** Menambahkan bingkai dan menganggap lingkup penggunaan tetap sama
 
-**Kunci: B.** Menonton kembali dalam kelas dan menyebarkan kepada siapa pun mempunyai lingkup berbeda. Meminta penjelasan izin menghargai narasumber. Menyembunyikan sumber atau menganggap diam sebagai persetujuan tidak memperluas izin.
+**Kunci: B.** Izin dalam skenario berlaku untuk kelas. Penggunaan publik memerlukan pembahasan terpisah sebelum dilakukan.
 
-## 35. Sedang
+## 35. Sedang — ID 41710
 
-Kartu Tari Piring pada pameran tertulis “Minangkabau—Sumatera Barat”. Foto pertunjukannya diambil di Bandung. Seorang murid hendak mengganti asalnya menjadi Jawa Barat. Koreksi yang perlu dijelaskan ialah ....
+Kartu Tari Piring mencantumkan Minangkabau, Sumatera Barat. Foto yang digunakan menampilkan pertunjukan di Bandung. Apa keterangan yang tepat?
 
-A. semua tari yang dipotret di Bandung mempunyai nama sama
-B. asal sebuah tari selalu mengikuti tempat kamera disimpan
-C. foto di Bandung membuktikan Tari Piring tidak lagi terkait Minangkabau
-D. Bandung adalah lokasi foto pertunjukan, bukan pengganti lingkungan budaya pada kartu
+- **A.** Bandung adalah asal Tari Piring karena foto diambil di sana.
+- **B.** Minangkabau dan Bandung merupakan dua nama tari pada foto.
+- **C.** Asal budaya tidak dapat disebut selama tari tampil di kota lain.
+- **D.** Minangkabau adalah lingkungan budaya tari; Bandung lokasi pertunjukan dalam foto.
 
-**Kunci: D.** Tempat pelaksanaan dan lingkungan budaya dibedakan. Foto pertunjukan di Bandung dapat benar, sementara hubungan Tari Piring dengan Minangkabau di Sumatera Barat tetap dicatat sesuai sumber.
+**Kunci: D.** Tari Piring berkembang di Minangkabau. Tempat pementasan dapat berbeda dari asal perkembangan.
 
-## 36. Sedang
+## 36. Sedang — ID 41712
 
-Buku tentang Yosim Pancar menjelaskan penggabungan unsur Yosim dan Pancar. Ringkasan yang sesuai ialah ....
+Buku kebudayaan Papua menjelaskan bahwa nama Yospan berhubungan dengan Yosim dan Pancar. Kesimpulan mana sesuai?
 
-A. semua tari di Tanah Papua harus memakai nama Yospan
-B. nama serta perkembangannya berhubungan dengan dua unsur tari yang digabung
-C. kata Pancar berarti semua tarinya pasti berasal dari alat pemancar suara
-D. Yosim dan Pancar merupakan dua nama murid yang menonton buku
+- **A.** Semua tari Papua bernama Yospan.
+- **B.** Nama dan perkembangan Yospan terkait dua tari tersebut.
+- **C.** Pancar merupakan nama alat pemancar suara pengiring.
+- **D.** Yosim dan Pancar selalu menjadi dua nama penonton.
 
-**Kunci: B.** Nama dan perkembangan Yospan tidak terlepas dari penggabungan Yosim dan Pancar. Keterangan itu tidak menyamakan semua tari Papua atau menjelaskan nama melalui tebak-tebakan bunyi kata.
+**Kunci: B.** Yospan merupakan sebutan Yosim Pancar. Penjelasan ini tidak menyamakan seluruh ragam tari di Tanah Papua.
 
-## 37. Sedang
+## 37. Sedang — ID 41714
 
-Pada latihan sekolah, guru mengganti benda rapuh dengan properti latihan yang sesuai arahan. Kelompok sedang mempelajari hubungan gerak dengan properti, bukan mengaku melakukan pertunjukan lengkap masyarakat. Keterangan yang tepat ialah ....
+Guru memperlihatkan kartu simbol properti sebagai pengganti benda asli untuk menjelaskan hubungan benda dan gerak. Bagaimana hasil kelas sebaiknya dijelaskan?
 
-A. ada penyesuaian properti untuk pembelajaran; perbedaannya dari rujukan perlu disebut
-B. versi sekolah otomatis menjadi sumber sejarah yang paling awal
-C. karena bendanya berbeda, hubungan gerak dan properti tidak boleh dibahas
-D. seluruh properti tradisi kini pasti telah diganti oleh masyarakat asal
+- **A.** Sebagai model belajar dengan penyesuaian properti, berbeda dari pertunjukan rujukan.
+- **B.** Sebagai dokumentasi lengkap pertunjukan tradisi asli.
+- **C.** Sebagai bukti masyarakat telah mengganti semua properti.
+- **D.** Sebagai versi sejarah pertama tari tersebut.
 
-**Kunci: A.** Penyesuaian pembelajaran dapat dicatat secara jelas tanpa mengaku mewakili seluruh praktik masyarakat. Penyebutan perubahan membantu membedakan latihan sekolah dan rujukan yang dipelajari.
+**Kunci: A.** Model dengan kartu memberi kesempatan belajar tanpa memerlukan benda asli. Perbedaan dari rujukan tetap dijelaskan.
 
-## 38. Sedang
+## 38. Sedang — ID 41716
 
-Murid menonton tari tradisi dengan gerak lembut. Ia menulis “Semua masyarakat asal tari ini selalu berbicara pelan”. Mengapa catatan itu perlu dibetulkan?
+Satu rekaman tari memperlihatkan gerak lembut. Teman menyimpulkan semua orang dari daerah asal tari itu selalu berbicara pelan. Mengapa simpulan terlalu jauh?
 
-A. semua catatan tentang masyarakat harus dihapus dari pembelajaran
-B. gerak lembut membuktikan seluruh penonton juga harus berbicara pelan
-C. kualitas gerak satu tari tidak membuktikan kebiasaan semua orang dalam masyarakat
-D. nama masyarakat otomatis menentukan keras suara setiap orang
+- **A.** Gerak lembut selalu berarti semua orang berbicara keras.
+- **B.** Daerah asal tari tidak penting untuk dipelajari sama sekali.
+- **C.** Kualitas gerak dalam satu pertunjukan tidak menentukan kebiasaan semua anggota masyarakat.
+- **D.** Satu rekaman sudah menunjukkan seluruh kegiatan masyarakat.
 
-**Kunci: C.** Pengamatan gerak tari memberi informasi tentang penyajian yang diamati. Memindahkannya menjadi sifat seluruh anggota masyarakat merupakan generalisasi yang belum didukung. Latar budaya tetap dapat dipelajari melalui sumber yang sesuai.
+**Kunci: C.** Pengamatan menjelaskan kualitas gerak pada pertunjukan, bukan kebiasaan atau sifat seluruh masyarakat.
 
-## 39. Sedang
+## 39. Sedang — ID 41718
 
 Satu sanggar memakai istilah X untuk gerak pembuka; sanggar lain memakai istilah Y pada versi yang dipelajarinya. Guru belum memastikan apakah geraknya sama persis. Catatan yang membantu penelusuran ialah ....
 
-A. mencatat istilah beserta sumber dan contoh geraknya untuk dibandingkan
-B. menghapus nama sumber sehingga perbedaan tak terlihat
-C. menyatukan X/Y sebagai istilah yang pasti sama tanpa membandingkan
-D. menyebut pelatih pertama selalu benar karena ditemui lebih dahulu
+- **A.** mencatat istilah beserta sumber dan contoh geraknya untuk dibandingkan
+- **B.** menghapus nama sumber sehingga perbedaan tak terlihat
+- **C.** menyatukan X/Y sebagai istilah yang pasti sama tanpa membandingkan
+- **D.** menyebut pelatih pertama selalu benar karena ditemui lebih dahulu
 
 **Kunci: A.** Catatan sumber serta contoh memungkinkan pemeriksaan makna dan variasi. Perbedaan kata tidak sendiri memastikan gerak berbeda, maupun membuktikan keduanya persis sama.
 
-## 40. Sedang
+## 40. Sedang — ID 41720
 
 Dalam laporan kunjungan, Rani menulis “Saya menyukai gerak pembukanya”. Pada kolom pengamatan, Oki menulis “Pada bagian pembuka terlihat dua barisan”. Hubungan kedua kalimat ialah ....
 
-A. Rani menyatakan tanggapan pribadi; Oki menyebut keadaan yang diamati
-B. tanggapan Rani membatalkan dua barisan yang dilihat Oki
-C. dua barisan membuktikan semua penonton harus menyukai pembuka
-D. keduanya memastikan kapan tari tersebut pertama kali diciptakan
+- **A.** Rani menyatakan tanggapan pribadi; Oki menyebut keadaan yang diamati
+- **B.** tanggapan Rani membatalkan dua barisan yang dilihat Oki
+- **C.** dua barisan membuktikan semua penonton harus menyukai pembuka
+- **D.** keduanya memastikan kapan tari tersebut pertama kali diciptakan
 
 **Kunci: A.** Tanggapan suka berbeda dari uraian bentuk yang terlihat. Keduanya dapat ditulis dengan peran yang jelas, tanpa menjadikan selera sebagai fakta sejarah atau mewajibkan tanggapan penonton sama.
 
-## 41. Sedang
+## 41. Sedang — ID 41722
 
-Kelompok mempelajari syair Saman dalam bahasa Gayo bersama penjelasan maknanya. Mengapa penjelasan makna penting di samping meniru bunyi?
+Dalam pengenalan Saman, pelatih menjelaskan makna syair berbahasa Gayo. Apa manfaat penjelasan ini bagi murid?
 
-A. agar semua syair boleh diberi arti baru tanpa memeriksa sumber
-B. agar semua tari Indonesia dianggap memakai syair yang sama
-C. agar bahasa Gayo dihapus dari catatan setelah diterjemahkan
-D. agar murid mempelajari pesan yang disampaikan, bukan hanya urutan suara
+- **A.** Mengganti nama bahasa Gayo menjadi nama tari lain.
+- **B.** Menetapkan semua syair tari Indonesia mempunyai arti sama.
+- **C.** Menghafal suara tanpa mempelajari isi keterangan.
+- **D.** Memahami pesan dan konteks syair, bukan hanya meniru bunyinya.
 
-**Kunci: D.** Penelitian pelestarian syair Saman menekankan kaitan bahasa dan makna budayanya. Terjemahan atau penjelasan membantu pemahaman sambil tetap menyebut bahasa serta sumber, bukan menggantinya dengan dugaan.
+**Kunci: D.** Bahasa dan makna merupakan bagian dari pengetahuan budaya. Penjelasan dari sumber membantu murid memahami pesan yang disampaikan.
 
-## 42. Sedang
+## 42. Sedang — ID 41724
 
 Data kebudayaan menjelaskan Gambyong berkembang dari lingkungan pertunjukan rakyat lalu juga menjadi bagian penyajian di lingkungan keraton. Penjelasan itu membantu memahami bahwa ....
 
-A. tradisi berarti tidak pernah berkembang sehingga dua keterangan pasti salah
-B. masuk lingkungan keraton menghapus bahwa pernah ada hubungan dengan pertunjukan rakyat
-C. perjalanan satu tradisi dapat melibatkan perubahan lingkungan penyajian
-D. semua tari rakyat pasti langsung berubah menjadi satu jenis tari keraton yang sama
+- **A.** tradisi berarti tidak pernah berkembang sehingga dua keterangan pasti salah
+- **B.** masuk lingkungan keraton menghapus bahwa pernah ada hubungan dengan pertunjukan rakyat
+- **C.** perjalanan satu tradisi dapat melibatkan perubahan lingkungan penyajian
+- **D.** semua tari rakyat pasti langsung berubah menjadi satu jenis tari keraton yang sama
 
 **Kunci: C.** Riwayat Gambyong dalam data Warisan Budaya Takbenda menunjukkan hubungan lingkungan rakyat dan keraton. Perkembangan tidak berarti seluruh riwayat sebelumnya hilang, dan satu contoh tidak menjadi urutan wajib semua tari rakyat.
 
-## 43. Sedang
+## 43. Sedang — ID 41726
 
-Di akhir pertunjukan, kelas ingin bertanya tentang arti busana. Acara belum membuka sesi tanya jawab dan penari masih menyelesaikan bagian penutup. Sikap yang menghargai proses ialah ....
+Kelas ingin bertanya tentang busana. Pertunjukan masih berlangsung dan belum ada sesi tanya jawab. Apa yang dapat dilakukan?
 
-A. menganggap busana tidak bermakna karena belum sempat ditanyakan
-B. menuliskan arti menurut tebakan lalu mengaku penjelasan penari
-C. menyimpan pertanyaan sampai kesempatan yang sesuai atau bertanya melalui pendamping
-D. memotong penutup agar pertanyaan paling dahulu terdengar
+- **A.** Menebak makna busana lalu menulisnya sebagai keterangan pelatih.
+- **B.** Menyimpulkan busana tidak memiliki makna karena belum diterangkan.
+- **C.** Menyiapkan pertanyaan untuk kesempatan yang diatur pendamping setelah pertunjukan.
+- **D.** Mengganti topik tanpa mencatat pertanyaan yang ingin diketahui.
 
-**Kunci: C.** Pertanyaan dapat diajukan dengan memperhatikan alur acara serta kesempatan narasumber. Menunggu tidak berarti mengabaikan makna, begitu pula rasa ingin tahu tidak membenarkan mengarang jawaban.
+**Kunci: C.** Rasa ingin tahu dapat diwujudkan dengan mencatat pertanyaan dan menunggu kesempatan yang tepat.
 
-## 44. Sedang
+## 44. Sedang — ID 41728
 
 Dua buku mencatat dua bentuk penyajian tari pada tahun serta tempat berbeda. Isinya belum tentu saling membantah karena ....
 
-A. semua catatan lama otomatis tidak mempunyai informasi
-B. buku yang lebih tebal selalu menjelaskan semua pertunjukan di semua masa
-C. tempat berbeda membuktikan nama tari harus selalu diganti
-D. versi dan keadaan penyajian dapat berbeda, sementara sumber serta cakupannya perlu dibandingkan
+- **A.** semua catatan lama otomatis tidak mempunyai informasi
+- **B.** buku yang lebih tebal selalu menjelaskan semua pertunjukan di semua masa
+- **C.** tempat berbeda membuktikan nama tari harus selalu diganti
+- **D.** versi dan keadaan penyajian dapat berbeda, sementara sumber serta cakupannya perlu dibandingkan
 
 **Kunci: D.** Perbandingan perlu mengacu pada apa, kapan, di mana, dan versi yang dibahas. Perbedaan konteks dapat menjelaskan perbedaan uraian; ketepatan tetap diperiksa, bukan diputuskan semata-mata dari umur atau ketebalan buku.
 
-## 45. Sedang
+## 45. Sedang — ID 41730
 
-Laporan kunjungan menulis “Tari ini memakai iringan hidup”. Namun kelas hanya mendengar bunyi melalui pengeras suara dan tidak memeriksa sumbernya. Apa yang perlu dilakukan?
+Pada pertunjukan, suara terdengar melalui pengeras suara. Laporan belum mengetahui apakah musik dimainkan langsung atau berasal dari rekaman. Apa yang perlu diperiksa?
 
-A. memeriksa apakah bunyi berasal dari pemain saat itu atau rekaman, sebelum memakai istilah iringan hidup
-B. menganggap bunyi tidak terkait tari hanya karena memakai pengeras
-C. menyebut tanpa iringan karena pemain tidak terlihat
-D. tetap menyebut hidup karena semua pengeras suara berisi pemain langsung
+- **A.** Sumber bunyi saat pertunjukan sebelum memakai istilah iringan langsung.
+- **B.** Warna busana untuk menentukan jenis iringan.
+- **C.** Jumlah penonton untuk menentukan jenis iringan.
+- **D.** Judul tari untuk memastikan musik selalu direkam.
 
-**Kunci: A.** Pengeras suara dapat memperkuat permainan langsung maupun memutar rekaman. Jenis sumber bunyi perlu diketahui sebelum memberi keterangan; ketiadaan pemain dalam pandangan tidak memastikan tidak ada pemain.
+**Kunci: A.** Pengeras suara dapat menyalurkan permainan langsung atau rekaman. Sumber bunyi perlu diketahui.
 
-## 46. Sedang
+## 46. Sedang — ID 41732
 
 Pelatih mengajarkan lima bagian. Untuk tugas singkat, guru memilih bagian 1, 2, dan 5 dengan izin penyesuaian. Cara memperkenalkan hasil kelas ialah ....
 
-A. cuplikan pembelajaran yang memilih tiga dari lima bagian rujukan
-B. guru pasti pencipta seluruh lima bagian karena memilih cuplikannya
-C. keseluruhan lima bagian telah ditampilkan tanpa perubahan
-D. bagian 3 dan 4 tidak pernah ada dalam tari rujukan
+- **A.** cuplikan pembelajaran yang memilih tiga dari lima bagian rujukan
+- **B.** guru pasti pencipta seluruh lima bagian karena memilih cuplikannya
+- **C.** keseluruhan lima bagian telah ditampilkan tanpa perubahan
+- **D.** bagian 3 dan 4 tidak pernah ada dalam tari rujukan
 
 **Kunci: A.** Pemilihan bagian menghasilkan cuplikan, bukan penyajian semua bagian. Menjelaskan pemilihan menjaga hubungan dengan rujukan sekaligus tidak menghapus bagian yang tidak tampil.
 
-## 47. Sedang
+## 47. Sedang — ID 41734
 
 Sebuah buku lama mendokumentasikan Pakarena Salonreng pada masyarakat Ara di Bulukumba, Sulawesi Selatan. Murid belum mempunyai data keadaan sekarang. Pernyataan yang paling tepat ialah ....
 
-A. seluruh keadaan buku pasti tidak pernah berubah hingga sekarang
-B. buku memberi dokumentasi konteks yang dibahas; keadaan sekarang masih dapat ditanyakan kepada sumber setempat
-C. semua tari Sulawesi Selatan pasti bernama Pakarena Salonreng
-D. nama Ara pasti menunjukkan tempat pertunjukan semua tari di Indonesia
+- **A.** seluruh keadaan buku pasti tidak pernah berubah hingga sekarang
+- **B.** buku memberi dokumentasi konteks yang dibahas; keadaan sekarang masih dapat ditanyakan kepada sumber setempat
+- **C.** semua tari Sulawesi Selatan pasti bernama Pakarena Salonreng
+- **D.** nama Ara pasti menunjukkan tempat pertunjukan semua tari di Indonesia
 
 **Kunci: B.** Dokumentasi mempunyai tempat, waktu, dan cakupan tertentu. Ia tetap memberi pengetahuan, namun tidak otomatis membuktikan seluruh keadaan sekarang sama atau semua tradisi dalam provinsi identik.
 
-## 48. Sedang
+## 48. Sedang — ID 41736
 
-Beni menganggap belajar tari cukup menghafal daerah asal. Tugas meminta menghubungkan gerak, iringan, dan latar penyajiannya. Tambahan kegiatan yang sesuai ialah ....
+Beni sudah hafal beberapa nama tari dan daerah asal. Tugas kelas meminta hubungan iringan, gerak dan latar budaya. Kegiatan lanjutan mana sesuai?
 
-A. menghitung huruf nama daerah sebagai pengganti pengamatan gerak
-B. mengamati contoh dan mencari penjelasan hubungan unsur dengan konteksnya
-C. mengganti nama tari sebanyak mungkin tanpa melihat penyajiannya
-D. menyimpulkan latar seluruh tari sama agar tidak perlu dibandingkan
+- **A.** Menghafal satu daftar nama daerah lagi tanpa melihat contoh
+- **B.** Mengamati contoh tari dan menelusuri penjelasan hubungannya dengan latar
+- **C.** Membandingkan jumlah huruf nama tari
+- **D.** Mengelompokkan semua tari hanya menurut warna busana
 
-**Kunci: B.** Asal daerah merupakan satu informasi, sedangkan tugas menghubungkan penyajian dan latar membutuhkan pengamatan serta penjelasan lebih lanjut. Menghafal nama saja belum menjawab hubungan unsur tersebut.
+**Kunci: B.** Nama dan asal belum menjelaskan bagaimana unsur penyajian berkaitan dengan konteksnya.
 
-## 49. Sedang
+## 49. Sedang — ID 41738
 
 Kelompok memakai gambar milik sanggar yang sudah diizinkan untuk poster belajar. Pada poster, nama sanggar sumbernya terhapus. Perbaikan yang menjaga peran ialah ....
 
-A. menambahkan sumber gambar sesuai keterangan, sementara nama penyusun poster tetap sesuai pekerjaannya
-B. menganggap izin menghapus kewajiban kejelasan sumber
-C. mengganti seluruh nama penyusun poster dengan nama fotografer tanpa menelusuri peran
-D. menamai gambar sebagai karya sendiri karena dicetak sendiri
+- **A.** menambahkan sumber gambar sesuai keterangan, sementara nama penyusun poster tetap sesuai pekerjaannya
+- **B.** menganggap izin menghapus kewajiban kejelasan sumber
+- **C.** mengganti seluruh nama penyusun poster dengan nama fotografer tanpa menelusuri peran
+- **D.** menamai gambar sebagai karya sendiri karena dicetak sendiri
 
 **Kunci: A.** Mencetak serta menyusun poster berbeda dari membuat gambar sumber. Pengakuan dapat memuat kedua peran secara tepat, tanpa mengambil pekerjaan pihak lain atau menghapus kontribusi baru yang benar.
 
-## 50. Sedang
+## 50. Sedang — ID 41740
 
-Pada video, dua penari membawa kain yang bergerak bersama tubuhnya. Kelompok belum mengetahui nama kain atau fungsi khususnya dalam versi itu. Catatan pengamatan yang dapat ditulis dahulu ialah ....
+Pada klip terlihat kain mengikuti gerakan penari. Nama serta makna kain belum dijelaskan. Catatan awal mana sesuai?
 
-A. tari tersebut pasti berasal dari satu daerah tertentu tanpa sumber lain
-B. kain itu pasti alat musik karena bergerak
-C. kain terlihat digunakan dalam gerak; nama dan makna khususnya masih perlu diperiksa
-D. nama kain serta semua maknanya sudah pasti dari warnanya saja
+- **A.** Kain pasti bernama sama dengan judul tari.
+- **B.** Warna kain menentukan seluruh makna pertunjukan.
+- **C.** Kain tampak digunakan; nama dan maknanya belum dipastikan.
+- **D.** Kain bukan properti karena ikut bergerak.
 
-**Kunci: C.** Ciri yang terlihat dapat dicatat terpisah dari identitas serta makna yang belum diketahui. Mengakui informasi yang belum ada membantu pertanyaan berikutnya tanpa mengarang istilah.
+**Kunci: C.** Catatan dapat melaporkan tampilan kain tanpa menebak identitas atau makna khususnya.
 
-## 51. Sedang
+## 51. Sedang — ID 41742
 
 Dua kelas mempelajari tari dari pelatih yang sama. Kelas A menampilkan seluruh bahan, Kelas B memakai susunan pendek yang disetujui pelatih. Apa yang perlu disebut saat membandingkan durasi?
 
-A. perbedaan pilihan bagian yang ditampilkan, sehingga durasi tidak langsung membuktikan kemampuan satu kelas lebih baik
-B. kelas yang lebih lama pasti lebih menghargai budaya pada segala keadaan
-C. kelas yang lebih singkat pasti menolak semua pelajaran pelatih
-D. durasi kedua kelas pasti sama karena sumber pelatihnya sama
+- **A.** perbedaan pilihan bagian yang ditampilkan, sehingga durasi tidak langsung membuktikan kemampuan satu kelas lebih baik
+- **B.** kelas yang lebih lama pasti lebih menghargai budaya pada segala keadaan
+- **C.** kelas yang lebih singkat pasti menolak semua pelajaran pelatih
+- **D.** durasi kedua kelas pasti sama karena sumber pelatihnya sama
 
 **Kunci: A.** Jumlah bagian dapat memengaruhi durasi. Perbandingan kemampuan atau penghargaan memerlukan bukti lain; lama tampil tidak sendiri menentukan keduanya.
 
-## 52. Sedang
+## 52. Sedang — ID 41744
 
 Saat satu narasumber mengatakan “di sanggar kami”, kata kami membantu pembaca mengetahui ....
 
-A. bahwa murid wajib mengganti nama tari menjadi nama narasumber
-B. batas kelompok yang sedang diterangkan, bukan selalu seluruh masyarakat atau semua sanggar
-C. bahwa semua versi di luar sanggar pasti tidak ada
-D. bahwa keterangannya otomatis berlaku untuk seluruh dunia
+- **A.** bahwa murid wajib mengganti nama tari menjadi nama narasumber
+- **B.** batas kelompok yang sedang diterangkan, bukan selalu seluruh masyarakat atau semua sanggar
+- **C.** bahwa semua versi di luar sanggar pasti tidak ada
+- **D.** bahwa keterangannya otomatis berlaku untuk seluruh dunia
 
 **Kunci: B.** Kata yang membatasi cakupan penting dipertahankan. Penjelasan satu sanggar dapat bernilai tanpa harus dianggap mewakili semua versi dan seluruh pelaku tradisi.
 
-## 53. Sedang
+## 53. Sedang — ID 41746
 
-Dalam buku tentang Pakarena Salonreng di Ara, gerak appalak dijelaskan dengan telapak menghadap ke atas, sedangkan appatumpa menghadap ke bawah. Catatan kelas menamai gerak “appalak”, tetapi mendeskripsikan telapak ke bawah. Apa yang perlu diperiksa sebelum memakai catatan itu?
+Buku Seni Tari Tradisional di Sulawesi Selatan menjelaskan appalak dengan telapak menghadap atas dan appatumpa menghadap bawah pada Pakarena di Ara. Catatan kelas memasangkan appalak dengan telapak ke bawah. Apa yang harus diperiksa?
 
-A. warna kertas catatan sebagai pengganti penjelasan gerak
-B. kecocokan nama gerak dengan posisi telapak menurut sumber yang dipakai
-C. anggapan bahwa semua telapak menghadap ke bawah berarti tidak ada gerak tari
-D. kepastian bahwa dua nama itu selalu sama di semua tradisi Indonesia
+- **A.** Apakah semua gerak telapak bawah disebut appalak di semua daerah
+- **B.** Kecocokan istilah dengan deskripsi menurut buku yang dirujuk
+- **C.** Apakah catatan warna kertas sama dengan buku
+- **D.** Apakah semua tari Sulawesi Selatan memiliki nama gerak sama
 
-**Kunci: B.** Nama appalak pada sumber tidak cocok dengan deskripsi telapak ke bawah pada catatan. Pemeriksaan dapat menemukan apakah nama atau deskripsinya salah dicatat. Keterangan ini dibatasi dokumentasi Pakarena Salonreng Ara yang dirujuk, bukan pemberian nama universal semua gerak telapak.
+**Kunci: B.** Deskripsi dalam catatan bertentangan dengan istilah yang dinyatakan sumber. Periksa nama dan posisi sesuai konteks dokumentasi Ara, bukan menjadikannya istilah universal.
 
-## 54. Sedang
+## 54. Sedang — ID 41748
 
 Dalam penjelasan narasumber, gerak X memiliki arti tertentu pada bagian penutup. Murid menemukan bentuk tangan mirip X pada video tari lain. Apa yang masih perlu diperiksa?
 
-A. apakah semua penari pada video lain mempunyai nama sama
-B. apakah konteks serta penjelasan maknanya pada tari lain juga sama
-C. kepastian bahwa gerak mirip selalu mempunyai satu arti untuk semua tradisi
-D. bukti bahwa makna tari pertama otomatis berpindah ke semua video
+- **A.** apakah semua penari pada video lain mempunyai nama sama
+- **B.** apakah konteks serta penjelasan maknanya pada tari lain juga sama
+- **C.** kepastian bahwa gerak mirip selalu mempunyai satu arti untuk semua tradisi
+- **D.** bukti bahwa makna tari pertama otomatis berpindah ke semua video
 
 **Kunci: B.** Kemiripan bentuk tidak menjamin kesamaan makna lintas tari, bagian, atau masyarakat. Penjelasan pertama dibatasi konteksnya, sedangkan video lain memerlukan sumber yang sesuai.
 
-## 55. Sedang
+## 55. Sedang — ID 41750
 
-Tiga foto pertunjukan memperlihatkan busana berbeda. Foto tidak dilengkapi nama tari, tempat, atau waktu. Pertanyaan awal yang paling membantu meneliti perbedaan itu ialah ....
+Tiga foto memperlihatkan busana berbeda, tetapi belum memiliki keterangan tari, acara, atau waktu. Apa yang perlu ditelusuri sebelum membandingkan?
 
-A. apa identitas serta konteks tiap pertunjukan sebelum membandingkan busananya
-B. warna mana yang membuktikan semua fotonya satu pertunjukan
-C. busana mana paling terang agar langsung dianggap paling tua
-D. siapa paling dekat kamera agar pasti disebut pencipta tari
+- **A.** Identitas tari serta konteks setiap foto
+- **B.** Foto yang warnanya paling cerah sebagai foto tertua
+- **C.** Jumlah ornamen untuk menentukan siapa pencipta pertama
+- **D.** Ukuran foto sebagai penentu asal budaya
 
-**Kunci: A.** Perbandingan membutuhkan identitas dan konteks sumber. Warna atau letak dalam foto tidak sendiri menetapkan sejarah, kepengarangan, atau kesamaan acara.
+**Kunci: A.** Identitas serta konteks membantu membandingkan sumber. Warna, ukuran dan ornamen saja belum menetapkan sejarah atau asal.
 
-## 56. Sedang
+## 56. Sedang — ID 41752
 
 Satu penari berlatih ragam gerak dengan bantuan catatan buatan temannya. Catatan menuliskan nama pelatih serta bagian yang belum dipastikan. Sikap terhadap bagian yang belum pasti ialah ....
 
-A. menghilangkan tanda belum pasti lalu menganggap isi pasti benar
-B. menyimpulkan seluruh catatan salah hanya karena satu bagian belum pasti
-C. mengganti sumber dengan nama penyalin karena catatannya berpindah tangan
-D. memeriksanya kembali ke sumber sebelum menuliskannya sebagai kepastian
+- **A.** menghilangkan tanda belum pasti lalu menganggap isi pasti benar
+- **B.** menyimpulkan seluruh catatan salah hanya karena satu bagian belum pasti
+- **C.** mengganti sumber dengan nama penyalin karena catatannya berpindah tangan
+- **D.** memeriksanya kembali ke sumber sebelum menuliskannya sebagai kepastian
 
 **Kunci: D.** Status informasi perlu dipertahankan sampai ada dasar pemeriksaan. Satu bagian belum pasti tidak otomatis membatalkan seluruh catatan, dan perpindahan salinan tidak mengubah asal penjelasan.
 
-## 57. Sedang
+## 57. Sedang — ID 41754
 
-Sanggar meminta murid tidak menyentuh busana tertentu yang sedang dipersiapkan. Mereka tetap boleh mengamati dan bertanya. Cara melanjutkan belajar ialah ....
+Sanggar menyediakan foto busana dan sesi penjelasan karena busana aslinya tidak boleh disentuh murid. Bagaimana murid tetap dapat belajar?
 
-A. menyentuh diam-diam supaya pengamatan terasa lebih lengkap
-B. menganggap kesempatan bertanya berarti boleh memakai busananya
-C. menolak semua penjelasan karena tidak boleh menyentuh
-D. menggunakan kesempatan mengamati serta bertanya tanpa menyentuh benda yang dibatasi
+- **A.** Menganggap tidak ada informasi yang dapat dipelajari tanpa meraba busana.
+- **B.** Menentukan tekstur pasti dari foto tanpa penjelasan.
+- **C.** Mengganti busana pada catatan dengan kostum tari lain.
+- **D.** Mengamati foto dan bertanya pada kesempatan yang disediakan.
 
-**Kunci: D.** Batas penggunaan benda berbeda dari larangan seluruh pembelajaran. Menghargai ketentuan sanggar tetap memungkinkan pengamatan dan pertanyaan yang sudah diperbolehkan.
+**Kunci: D.** Pengamatan dan penjelasan dapat memberi informasi tanpa menyentuh benda yang dibatasi.
 
-## 58. Sedang
+## 58. Sedang — ID 41756
 
-Satu laporan menulis nama pelatih tetapi tidak mencatat versi yang diajarkan. Ternyata pelatih mengajarkan lebih dari satu versi. Mengapa laporan itu perlu dilengkapi?
+Buku proses menyebut nama pelatih, tetapi ia mengajarkan dua versi tari yang berbeda. Apa informasi tambahan yang paling membantu penelusuran?
 
-A. setiap pelatih hanya boleh mempelajari satu versi sepanjang hidup
-B. nama pelatih otomatis menjelaskan jumlah bagian setiap versi
-C. semua versi pasti sama karena diajarkan orang yang sama
-D. nama orang belum menentukan versi mana yang menjadi bahan belajar
+- **A.** Jumlah huruf nama pelatih
+- **B.** Warna pakaian pelatih saat memberi penjelasan
+- **C.** Judul map penyimpan catatan
+- **D.** Versi yang dipelajari dan contoh bahan yang dirujuk
 
-**Kunci: D.** Sumber orang dan identitas bahan merupakan dua informasi terkait tetapi berbeda. Menyebut versi atau contoh pembelajarannya memperjelas apa yang sedang dibandingkan dan ditelusuri.
+**Kunci: D.** Nama pelatih belum menentukan versi yang dimaksud. Penanda versi membantu mengikuti sumber pembelajaran.
 
-## 59. Sedang
+## 59. Sedang — ID 41758
 
-Narasumber menjelaskan bahwa satu bagian pertunjukan terkait kegiatan masyarakat tertentu. Kelas membuat gambar urutan hubungan: kegiatan masyarakat→gagasan tari→pilihan gerak. Apa yang sedang mereka lakukan?
+Kelas menyusun kartu hubungan: kegiatan masyarakat → gagasan tari → pilihan gerak berdasarkan penjelasan narasumber. 
 
-A. menentukan tahun penciptaan tanpa keterangan waktu
-B. menghubungkan latar budaya dengan penyajian berdasarkan penjelasan sumber
-C. membuktikan semua gerak di dunia hanya mempunyai satu sumber
-D. mengganti seluruh kegiatan masyarakat menjadi kegiatan sekolah
+![Ilustrasi soal](gambar/revisi-tari3-tradisi-059-v1.png)
 
-**Kunci: B.** Hubungan konteks, gagasan, dan penyajian sesuai tujuan pembelajaran Fase B. Urutan hubungan itu tidak sendiri memberi tanggal atau berlaku sebagai satu-satunya sumber semua tari.
+ Apa tujuan skema?
 
-## 60. Sedang
+- **A.** Menentukan tahun pertama tari diciptakan tanpa bukti lain
+- **B.** Menghubungkan latar budaya dengan cara penyajian tari
+- **C.** Membuktikan semua tari memiliki tiga bagian sama
+- **D.** Menetapkan semua kegiatan masyarakat harus menjadi motif
 
-Kelompok ingin mengajak teman mengenal tari lokal melalui poster. Mereka memiliki judul dan foto, tetapi belum tahu masyarakat pendukung serta konteksnya. Isi tambahan yang paling menjawab tujuan mengenalkan latar ialah ....
+**Kunci: B.** Skema menautkan konteks budaya, gagasan dan pilihan gerak. Tidak menentukan sejarah rinci atau aturan semua tari.
 
-A. keterangan masyarakat dan penyajian dari sumber yang dapat ditelusuri
-B. warna bingkai yang diklaim menentukan seluruh makna tari
-C. jumlah pengikut akun pembuat poster saja
-D. pernyataan semua penonton pasti mempunyai selera sama
+## 60. Sedang — ID 41760
 
-**Kunci: A.** Judul dan foto dapat membuka pengenalan, namun latar memerlukan keterangan masyarakat serta konteks. Sumber yang jelas membantu memeriksa informasi tanpa menggantinya dengan popularitas atau dugaan selera.
+Poster tari lokal sudah memiliki judul dan foto berizin. Untuk mengenalkan latar budaya, informasi mana paling perlu ditambahkan?
 
-## 61. Sulit
+- **A.** Masyarakat pendukung dan konteks penyajian dari sumber yang jelas
+- **B.** Ukuran bingkai dan jenis huruf saja
+- **C.** Jumlah orang yang menyukai poster
+- **D.** Daftar warna kesukaan setiap anggota kelas
+
+**Kunci: A.** Informasi tentang masyarakat serta konteks membantu mengenal tari sebagai bagian kehidupan budaya.
+
+## 61. Sulit — ID 85754
 
 Pelatih mengajarkan lima bagian tari. Untuk tugas sekolah, ia menyetujui cuplikan bagian 1, 2, dan 5 dengan sambungan baru. Kelompok mempelajari sumber serta menyebut penyesuaian itu pada pengantar. Mereka tidak mengaku menampilkan versi lengkap.
 
@@ -671,516 +677,516 @@ Pengantar yang paling tepat ialah ....
 
 
 
-A. semua versi tradisi pasti hanya tiga bagian
-B. cuplikan pembelajaran dari sumber yang disebut, dengan bagian terpilih dan sambungan baru
-C. tari ciptaan kelompok tanpa sumber
-D. versi lengkap tanpa perubahan
+- **A.** semua versi tradisi pasti hanya tiga bagian
+- **B.** cuplikan pembelajaran dari sumber yang disebut, dengan bagian terpilih dan sambungan baru
+- **C.** tari ciptaan kelompok tanpa sumber
+- **D.** versi lengkap tanpa perubahan
 
 **Kunci: B.** Keterangan perlu membedakan rujukan, pemilihan bagian, dan pengembangan kelas. Cakupan tiga bagian bukan versi lengkap lima bagian.
 
-## 62. Sulit
+## 62. Sulit — ID 85756
 
 Pelatih mengajarkan lima bagian tari. Untuk tugas sekolah, ia menyetujui cuplikan bagian 1, 2, dan 5 dengan sambungan baru. Kelompok mempelajari sumber serta menyebut penyesuaian itu pada pengantar. Mereka tidak mengaku menampilkan versi lengkap.
 
 Mengapa durasi lebih pendek belum membuktikan kelompok kurang mampu?
 
-A. jumlah bagian tidak mempunyai hubungan waktu
-B. semua versi singkat selalu lebih baik
-C. bagian yang dipilih memang lebih sedikit
-D. kemampuan hanya ditentukan busana
+- **A.** jumlah bagian tidak mempunyai hubungan waktu
+- **B.** semua versi singkat selalu lebih baik
+- **C.** bagian yang dipilih memang lebih sedikit
+- **D.** kemampuan hanya ditentukan busana
 
 **Kunci: C.** Perbedaan susunan memengaruhi durasi. Penilaian kemampuan memerlukan sasaran serta bukti lain yang sebanding.
 
-## 63. Sulit
+## 63. Sulit — ID 85758
 
 Pelatih mengajarkan lima bagian tari. Untuk tugas sekolah, ia menyetujui cuplikan bagian 1, 2, dan 5 dengan sambungan baru. Kelompok mempelajari sumber serta menyebut penyesuaian itu pada pengantar. Mereka tidak mengaku menampilkan versi lengkap.
 
 Apa yang perlu dicatat tentang sambungan baru?
 
-A. nama pencipta yang ditebak
-B. klaim sambungan pasti asli semua sanggar
-C. bagian yang dikembangkan dan dasar penyesuaiannya
-D. semua sumber dihapus karena ada perubahan
+- **A.** nama pencipta yang ditebak
+- **B.** klaim sambungan pasti asli semua sanggar
+- **C.** bagian yang dikembangkan dan dasar penyesuaiannya
+- **D.** semua sumber dihapus karena ada perubahan
 
 **Kunci: C.** Pengembangan tidak menghapus asal bahan. Catatan menjaga perbedaan antara yang dipelajari dan yang disusun untuk kelas.
 
-## 64. Sulit
+## 64. Sulit — ID 85760
 
 Pelatih mengajarkan lima bagian tari. Untuk tugas sekolah, ia menyetujui cuplikan bagian 1, 2, dan 5 dengan sambungan baru. Kelompok mempelajari sumber serta menyebut penyesuaian itu pada pengantar. Mereka tidak mengaku menampilkan versi lengkap.
 
 Jika kelompok ingin menambah perubahan lain, batas izin tadi berarti ....
 
-A. perubahan baru perlu dibahas sesuai cakupan persetujuan
-B. nama sumber menggantikan semua kesepakatan
-C. semua perubahan otomatis diizinkan
-D. setiap perubahan selalu dilarang
+- **A.** perubahan baru perlu dibahas sesuai cakupan persetujuan
+- **B.** nama sumber menggantikan semua kesepakatan
+- **C.** semua perubahan otomatis diizinkan
+- **D.** setiap perubahan selalu dilarang
 
 **Kunci: A.** Izin khusus cuplikan yang dibahas tidak otomatis menjelaskan seluruh penggunaan atau penyesuaian lain.
 
-## 65. Sulit
+## 65. Sulit — ID 85762
 
 Pelatih mengajarkan lima bagian tari. Untuk tugas sekolah, ia menyetujui cuplikan bagian 1, 2, dan 5 dengan sambungan baru. Kelompok mempelajari sumber serta menyebut penyesuaian itu pada pengantar. Mereka tidak mengaku menampilkan versi lengkap.
 
 Bukti belajar konteks selain meniru urutan ialah ....
 
-A. hanya menyalin judul
-B. dapat menerangkan sumber, versi, dan hubungan unsur yang dipelajari
-C. menganggap semua tari setempat sama
-D. hanya menyebut banyak gerak
+- **A.** hanya menyalin judul
+- **B.** dapat menerangkan sumber, versi, dan hubungan unsur yang dipelajari
+- **C.** menganggap semua tari setempat sama
+- **D.** hanya menyebut banyak gerak
 
 **Kunci: B.** Pemahaman konteks melengkapi keterampilan bentuk dengan pengetahuan sumber serta hubungan penyajiannya.
 
-## 66. Sulit
+## 66. Sulit — ID 85764
 
 Catatan kelas tentang Saman menyebut masyarakat Gayo di Aceh, hubungan gerak kelompok, bunyi tepukan, serta syair. Rekaman A memperlihatkan formasi tetapi suaranya tidak jelas. B merekam syair jelas tetapi gambarnya hanya satu bagian tubuh.
 
 Cara memakai kedua rekaman yang tepat ialah ....
 
-A. A untuk bentuk kelompok yang terlihat, B untuk bunyi yang terdengar jelas
-B. A memastikan setiap kata syair
-C. B membuktikan seluruh formasi
-D. keduanya pasti mencakup semua unsur sama
+- **A.** A untuk bentuk kelompok yang terlihat, B untuk bunyi yang terdengar jelas
+- **B.** A memastikan setiap kata syair
+- **C.** B membuktikan seluruh formasi
+- **D.** keduanya pasti mencakup semua unsur sama
 
 **Kunci: A.** Setiap bukti mempunyai cakupan berbeda. Penggunaan perlu disesuaikan dengan informasi yang benar-benar tersedia.
 
-## 67. Sulit
+## 67. Sulit — ID 85766
 
 Catatan kelas tentang Saman menyebut masyarakat Gayo di Aceh, hubungan gerak kelompok, bunyi tepukan, serta syair. Rekaman A memperlihatkan formasi tetapi suaranya tidak jelas. B merekam syair jelas tetapi gambarnya hanya satu bagian tubuh.
 
 Apa yang belum dapat dipastikan dari satu tepukan pada foto?
 
-A. ada pose tangan pada saat foto
-B. bukti foto hanya satu saat
-C. pengamatan visual dapat terbatas
-D. nama tari serta konteks lengkapnya
+- **A.** ada pose tangan pada saat foto
+- **B.** bukti foto hanya satu saat
+- **C.** pengamatan visual dapat terbatas
+- **D.** nama tari serta konteks lengkapnya
 
 **Kunci: D.** Satu ciri tidak cukup mengidentifikasi seluruh tari. Nama dan konteks perlu keterangan sumber yang lebih lengkap.
 
-## 68. Sulit
+## 68. Sulit — ID 85768
 
 Catatan kelas tentang Saman menyebut masyarakat Gayo di Aceh, hubungan gerak kelompok, bunyi tepukan, serta syair. Rekaman A memperlihatkan formasi tetapi suaranya tidak jelas. B merekam syair jelas tetapi gambarnya hanya satu bagian tubuh.
 
 Mengapa mempelajari makna syair berguna selain meniru bunyinya?
 
-A. agar semua tari Aceh dianggap Saman
-B. agar pesan dipahami bersama bentuk suara
-C. agar syair bebas diganti tanpa memahami
-D. agar gerak tidak perlu dipelajari
+- **A.** agar semua tari Aceh dianggap Saman
+- **B.** agar pesan dipahami bersama bentuk suara
+- **C.** agar syair bebas diganti tanpa memahami
+- **D.** agar gerak tidak perlu dipelajari
 
 **Kunci: B.** Bahasa dan makna merupakan bagian konteks. Pemahaman tidak berhenti pada kemiripan urutan suara.
 
-## 69. Sulit
+## 69. Sulit — ID 85770
 
 Catatan kelas tentang Saman menyebut masyarakat Gayo di Aceh, hubungan gerak kelompok, bunyi tepukan, serta syair. Rekaman A memperlihatkan formasi tetapi suaranya tidak jelas. B merekam syair jelas tetapi gambarnya hanya satu bagian tubuh.
 
 Ringkasan “semua tari Aceh adalah Saman” perlu diperbaiki karena ....
 
-A. Saman tidak terkait Aceh
-B. nama masyarakat tidak berguna
-C. keterangan satu tari diperluas ke semua tari wilayah itu
-D. semua daerah hanya mempunyai satu tari
+- **A.** Saman tidak terkait Aceh
+- **B.** nama masyarakat tidak berguna
+- **C.** keterangan satu tari diperluas ke semua tari wilayah itu
+- **D.** semua daerah hanya mempunyai satu tari
 
 **Kunci: C.** Data membahas tradisi tertentu. Batas objek tidak boleh hilang saat ringkasan dipendekkan.
 
-## 70. Sulit
+## 70. Sulit — ID 85772
 
 Catatan kelas tentang Saman menyebut masyarakat Gayo di Aceh, hubungan gerak kelompok, bunyi tepukan, serta syair. Rekaman A memperlihatkan formasi tetapi suaranya tidak jelas. B merekam syair jelas tetapi gambarnya hanya satu bagian tubuh.
 
 Catatan yang membedakan sumber informasi ialah ....
 
-A. “Formasi terlihat pada A; penjelasan syair dipelajari bersama sumber dan B.”
-B. “Foto membuktikan setiap makna.”
-C. “Tidak perlu mencatat siapa menjelaskan syair.”
-D. “Semua kata pasti jelas pada A.”
+- **A.** “Formasi terlihat pada A; penjelasan syair dipelajari bersama sumber dan B.”
+- **B.** “Foto membuktikan setiap makna.”
+- **C.** “Tidak perlu mencatat siapa menjelaskan syair.”
+- **D.** “Semua kata pasti jelas pada A.”
 
 **Kunci: A.** Catatan menghubungkan tiap informasi dengan bukti serta penjelasannya, tanpa menambah cakupan rekaman.
 
-## 71. Sulit
+## 71. Sulit — ID 85774
 
 Kartu belajar menyebut Tari Piring terkait Minangkabau, Sumatera Barat. Foto pertunjukannya diambil di Bandung. Untuk latihan kelas, guru memilih properti pengganti yang telah diperiksa; kelas mempelajari hubungan benda dan gerak, bukan meniru aksi berisiko.
 
 Keterangan yang menjaga ketiga informasi ialah ....
 
-A. sumber budaya Minangkabau; lokasi foto Bandung; properti kelas disesuaikan
-B. semua properti kelas identik versi pertunjukan
-C. semua gerak dengan benda bulat pasti Tari Piring
-D. asal tari berubah ke Bandung karena foto di sana
+- **A.** sumber budaya Minangkabau; lokasi foto Bandung; properti kelas disesuaikan
+- **B.** semua properti kelas identik versi pertunjukan
+- **C.** semua gerak dengan benda bulat pasti Tari Piring
+- **D.** asal tari berubah ke Bandung karena foto di sana
 
 **Kunci: A.** Asal perkembangan, lokasi pertunjukan, dan penyesuaian pembelajaran merupakan informasi berbeda yang tidak boleh saling menggantikan.
 
-## 72. Sulit
+## 72. Sulit — ID 85776
 
 Kartu belajar menyebut Tari Piring terkait Minangkabau, Sumatera Barat. Foto pertunjukannya diambil di Bandung. Untuk latihan kelas, guru memilih properti pengganti yang telah diperiksa; kelas mempelajari hubungan benda dan gerak, bukan meniru aksi berisiko.
 
 Mengapa properti pengganti perlu disebut?
 
-A. agar murid tidak perlu memahami fungsi benda
-B. agar pembaca mengetahui perbedaan versi latihan dari rujukan
-C. agar semua penyesuaian dianggap salah
-D. agar nama tradisi dihapus
+- **A.** agar murid tidak perlu memahami fungsi benda
+- **B.** agar pembaca mengetahui perbedaan versi latihan dari rujukan
+- **C.** agar semua penyesuaian dianggap salah
+- **D.** agar nama tradisi dihapus
 
 **Kunci: B.** Transparansi membantu memahami apa yang dipelajari dan apa yang diubah, tanpa mengaku sebagai penyajian identik.
 
-## 73. Sulit
+## 73. Sulit — ID 85778
 
 Kartu belajar menyebut Tari Piring terkait Minangkabau, Sumatera Barat. Foto pertunjukannya diambil di Bandung. Untuk latihan kelas, guru memilih properti pengganti yang telah diperiksa; kelas mempelajari hubungan benda dan gerak, bukan meniru aksi berisiko.
 
 Satu foto memperlihatkan piring tetapi tanpa identitas tari. Langkah awal yang teliti ialah ....
 
-A. tentukan nama dari properti saja
-B. ganti nama berdasarkan kota pemotretan
-C. anggap semua piring berasal dari satu tempat
-D. telusuri keterangan sumber sebelum menamai
+- **A.** tentukan nama dari properti saja
+- **B.** ganti nama berdasarkan kota pemotretan
+- **C.** anggap semua piring berasal dari satu tempat
+- **D.** telusuri keterangan sumber sebelum menamai
 
 **Kunci: D.** Properti merupakan petunjuk, bukan bukti tunggal identitas. Informasi sumber menguatkan penelusuran.
 
-## 74. Sulit
+## 74. Sulit — ID 85780
 
 Kartu belajar menyebut Tari Piring terkait Minangkabau, Sumatera Barat. Foto pertunjukannya diambil di Bandung. Untuk latihan kelas, guru memilih properti pengganti yang telah diperiksa; kelas mempelajari hubungan benda dan gerak, bukan meniru aksi berisiko.
 
 Apa sasaran artistik yang relevan pada latihan pengganti itu?
 
-A. jumlah penonton yang terkejut
-B. kemampuan memakai benda paling rapuh
-C. hubungan penggunaan benda dengan bentuk dan maksud gerak
-D. harga benda dibanding pertunjukan asli
+- **A.** jumlah penonton yang terkejut
+- **B.** kemampuan memakai benda paling rapuh
+- **C.** hubungan penggunaan benda dengan bentuk dan maksud gerak
+- **D.** harga benda dibanding pertunjukan asli
 
 **Kunci: C.** Latihan diarahkan pada relasi properti dan gerak, bukan kemiripan berisiko atau nilai harga.
 
-## 75. Sulit
+## 75. Sulit — ID 85782
 
 Kartu belajar menyebut Tari Piring terkait Minangkabau, Sumatera Barat. Foto pertunjukannya diambil di Bandung. Untuk latihan kelas, guru memilih properti pengganti yang telah diperiksa; kelas mempelajari hubungan benda dan gerak, bukan meniru aksi berisiko.
 
 Pernyataan yang tidak didukung kartu ialah ....
 
-A. foto dibuat di Bandung
-B. kartu menyebut Minangkabau
-C. kelas melakukan penyesuaian
-D. semua versi Tari Piring mempunyai properti latihan yang sama
+- **A.** foto dibuat di Bandung
+- **B.** kartu menyebut Minangkabau
+- **C.** kelas melakukan penyesuaian
+- **D.** semua versi Tari Piring mempunyai properti latihan yang sama
 
 **Kunci: D.** Satu penyesuaian kelas tidak menentukan semua versi tradisi. Informasi harus dibatasi sesuai kasus.
 
-## 76. Sulit
+## 76. Sulit — ID 85784
 
 Dua rekaman Gambyong berasal dari sanggar berbeda. Satu memakai jumlah penari serta busana berbeda dari yang lain. Kedua sumber menjelaskan versi penyajian masing-masing. Murid ingin membandingkan, bukan langsung menyatakan satu versi keliru.
 
 Pertanyaan pembanding paling tepat ialah ....
 
-A. mana penari paling tinggi
-B. versi, kebutuhan acara, dan alasan pilihan penyajian tiap sumber
-C. judul berkas mana paling panjang
-D. mana busana paling mahal
+- **A.** mana penari paling tinggi
+- **B.** versi, kebutuhan acara, dan alasan pilihan penyajian tiap sumber
+- **C.** judul berkas mana paling panjang
+- **D.** mana busana paling mahal
 
 **Kunci: B.** Perbedaan penyajian perlu ditelusuri melalui konteks, bukan atribut yang tidak menjelaskan keputusan artistik.
 
-## 77. Sulit
+## 77. Sulit — ID 85786
 
 Dua rekaman Gambyong berasal dari sanggar berbeda. Satu memakai jumlah penari serta busana berbeda dari yang lain. Kedua sumber menjelaskan versi penyajian masing-masing. Murid ingin membandingkan, bukan langsung menyatakan satu versi keliru.
 
 Apa yang dapat dipastikan dari jumlah penari berbeda?
 
-A. makna semua gerak pasti berlawanan
-B. salah satu pasti lebih tua
-C. cara penyajian berbeda pada dua rekaman itu
-D. salah satu pasti bukan Gambyong
+- **A.** makna semua gerak pasti berlawanan
+- **B.** salah satu pasti lebih tua
+- **C.** cara penyajian berbeda pada dua rekaman itu
+- **D.** salah satu pasti bukan Gambyong
 
 **Kunci: C.** Jumlah yang berbeda merupakan data, tetapi tidak sendirinya menetapkan identitas, umur, atau semua makna.
 
-## 78. Sulit
+## 78. Sulit — ID 85788
 
 Dua rekaman Gambyong berasal dari sanggar berbeda. Satu memakai jumlah penari serta busana berbeda dari yang lain. Kedua sumber menjelaskan versi penyajian masing-masing. Murid ingin membandingkan, bukan langsung menyatakan satu versi keliru.
 
 Mengapa tempat sanggar sekarang belum tentu sama dengan seluruh riwayat tari?
 
-A. nama sanggar menentukan semua sejarah
-B. tempat belajar dan perjalanan tradisi merupakan informasi berbeda
-C. tradisi tidak pernah berkembang
-D. semua tari hanya boleh di satu tempat
+- **A.** nama sanggar menentukan semua sejarah
+- **B.** tempat belajar dan perjalanan tradisi merupakan informasi berbeda
+- **C.** tradisi tidak pernah berkembang
+- **D.** semua tari hanya boleh di satu tempat
 
 **Kunci: B.** Konteks asal dan perkembangan perlu sumber yang membahasnya. Tempat penyajian masa kini tidak otomatis menjelaskan seluruh riwayat.
 
-## 79. Sulit
+## 79. Sulit — ID 85790
 
 Dua rekaman Gambyong berasal dari sanggar berbeda. Satu memakai jumlah penari serta busana berbeda dari yang lain. Kedua sumber menjelaskan versi penyajian masing-masing. Murid ingin membandingkan, bukan langsung menyatakan satu versi keliru.
 
 Perbandingan gerak yang lebih terarah menggunakan ....
 
-A. dua potongan acak tanpa urutan
-B. bagian sebanding dan keterangan versi yang jelas
-C. jumlah komentar sebagai ukuran teknik
-D. busana sebagai satu-satunya bukti gerak
+- **A.** dua potongan acak tanpa urutan
+- **B.** bagian sebanding dan keterangan versi yang jelas
+- **C.** jumlah komentar sebagai ukuran teknik
+- **D.** busana sebagai satu-satunya bukti gerak
 
 **Kunci: B.** Pemilihan bagian dan identitas versi membantu membaca perbedaan nyata tanpa mencampur konteks yang tidak sama.
 
-## 80. Sulit
+## 80. Sulit — ID 85792
 
 Dua rekaman Gambyong berasal dari sanggar berbeda. Satu memakai jumlah penari serta busana berbeda dari yang lain. Kedua sumber menjelaskan versi penyajian masing-masing. Murid ingin membandingkan, bukan langsung menyatakan satu versi keliru.
 
 Jika dua pengamat menyukai versi berbeda, diskusi sebaiknya ....
 
-A. menghapus penjelasan sumber
-B. memaksakan satu selera sebagai fakta sejarah
-C. meminta alasan terkait unsur serta tujuan masing-masing
-D. menilai dari siapa paling keras bicara
+- **A.** menghapus penjelasan sumber
+- **B.** memaksakan satu selera sebagai fakta sejarah
+- **C.** meminta alasan terkait unsur serta tujuan masing-masing
+- **D.** menilai dari siapa paling keras bicara
 
 **Kunci: C.** Selera dapat berbeda, sedangkan pembahasan artistik tetap berpijak pada unsur dan konteks yang dapat ditelusuri.
 
-## 81. Sulit
+## 81. Sulit — ID 85794
 
 Narasumber menerangkan satu bagian tari sebagai penyambutan pada acara komunitasnya. Versi sekolah diizinkan untuk belajar dengan pengantar yang menjelaskan konteks, tanpa mengaku menjalankan acara komunitas lengkap. Nama tari pada kasus ini tidak ditentukan.
 
 Pengantar yang paling sesuai ialah ....
 
-A. “Seluruh tradisi itu pasti diciptakan kelas kami.”
-B. “Semua tari penyambutan mempunyai bentuk sama.”
-C. “Semua upacara masyarakat ini sudah kami lakukan lengkap.”
-D. “Kami mempelajari bagian penyambutan dari sumber ini dalam versi kelas.”
+- **A.** “Seluruh tradisi itu pasti diciptakan kelas kami.”
+- **B.** “Semua tari penyambutan mempunyai bentuk sama.”
+- **C.** “Semua upacara masyarakat ini sudah kami lakukan lengkap.”
+- **D.** “Kami mempelajari bagian penyambutan dari sumber ini dalam versi kelas.”
 
 **Kunci: D.** Keterangan menyebut sumber, fungsi yang dipelajari, serta batas versi kelas. Tidak ada klaim menjalankan seluruh konteks masyarakat.
 
-## 82. Sulit
+## 82. Sulit — ID 85796
 
 Narasumber menerangkan satu bagian tari sebagai penyambutan pada acara komunitasnya. Versi sekolah diizinkan untuk belajar dengan pengantar yang menjelaskan konteks, tanpa mengaku menjalankan acara komunitas lengkap. Nama tari pada kasus ini tidak ditentukan.
 
 Apa yang belum dapat digeneralisasi dari penjelasan narasumber?
 
-A. semua komunitas memakai fungsi serta bentuk yang sama
-B. bagian itu mempunyai konteks yang dijelaskan
-C. sumber belajar dapat dicatat
-D. versi kelas perlu diperkenalkan jujur
+- **A.** semua komunitas memakai fungsi serta bentuk yang sama
+- **B.** bagian itu mempunyai konteks yang dijelaskan
+- **C.** sumber belajar dapat dicatat
+- **D.** versi kelas perlu diperkenalkan jujur
 
 **Kunci: A.** Cakupan satu komunitas dan bagian belum mencakup semua praktik. Keberagaman perlu ditelusuri, bukan diseragamkan.
 
-## 83. Sulit
+## 83. Sulit — ID 85798
 
 Narasumber menerangkan satu bagian tari sebagai penyambutan pada acara komunitasnya. Versi sekolah diizinkan untuk belajar dengan pengantar yang menjelaskan konteks, tanpa mengaku menjalankan acara komunitas lengkap. Nama tari pada kasus ini tidak ditentukan.
 
 Mengapa meniru bentuk saja belum mencakup seluruh sasaran belajar?
 
-A. hubungan bentuk dengan fungsi dan sumber juga diminta
-B. bentuk tidak pernah dapat dipelajari
-C. semua makna pasti terbaca tanpa konteks
-D. judul menggantikan seluruh gerak
+- **A.** hubungan bentuk dengan fungsi dan sumber juga diminta
+- **B.** bentuk tidak pernah dapat dipelajari
+- **C.** semua makna pasti terbaca tanpa konteks
+- **D.** judul menggantikan seluruh gerak
 
 **Kunci: A.** Pembelajaran memadukan pengamatan bentuk dan pemahaman konteks. Salah satunya tidak otomatis membuktikan yang lain.
 
-## 84. Sulit
+## 84. Sulit — ID 85800
 
 Narasumber menerangkan satu bagian tari sebagai penyambutan pada acara komunitasnya. Versi sekolah diizinkan untuk belajar dengan pengantar yang menjelaskan konteks, tanpa mengaku menjalankan acara komunitas lengkap. Nama tari pada kasus ini tidak ditentukan.
 
 Jika pengantar terlalu panjang, apa yang perlu dipertahankan saat diringkas?
 
-A. klaim seluruh sejarah tanpa bukti
-B. hanya jumlah pengunjung
-C. identitas sumber, fungsi yang dipelajari, dan status versi kelas
-D. hanya daftar harga kostum
+- **A.** klaim seluruh sejarah tanpa bukti
+- **B.** hanya jumlah pengunjung
+- **C.** identitas sumber, fungsi yang dipelajari, dan status versi kelas
+- **D.** hanya daftar harga kostum
 
 **Kunci: C.** Ringkasan tetap menjaga informasi yang membedakan sumber dan penyesuaian, bukan menghapus batas penting.
 
-## 85. Sulit
+## 85. Sulit — ID 85802
 
 Narasumber menerangkan satu bagian tari sebagai penyambutan pada acara komunitasnya. Versi sekolah diizinkan untuk belajar dengan pengantar yang menjelaskan konteks, tanpa mengaku menjalankan acara komunitas lengkap. Nama tari pada kasus ini tidak ditentukan.
 
 Pertanyaan lanjutan yang menghargai narasumber ialah ....
 
-A. “Bagian apa yang perlu kami jaga ketika belajar versi ini?”
-B. “Bisakah nama sumber dihapus agar ringkas?”
-C. “Bolehkah semua sumber lain dianggap sama?”
-D. “Apakah warna favorit kami menentukan makna?”
+- **A.** “Bagian apa yang perlu kami jaga ketika belajar versi ini?”
+- **B.** “Bisakah nama sumber dihapus agar ringkas?”
+- **C.** “Bolehkah semua sumber lain dianggap sama?”
+- **D.** “Apakah warna favorit kami menentukan makna?”
 
 **Kunci: A.** Pertanyaan membuka penjelasan tentang batas serta hal penting pada praktik yang dipelajari.
 
-## 86. Sulit
+## 86. Sulit — ID 85804
 
 Buku lama yang dipakai kelas mendokumentasikan Pakarena Salonreng pada masyarakat Ara di Bulukumba. Pada bagian yang dibaca, appalak dijelaskan dengan telapak menghadap atas dan appatumpa ke bawah. Catatan murid menulis appalak tetapi menggambar telapak ke bawah.
 
 Apa yang perlu dikoreksi menurut sumber yang diberikan?
 
-A. nama pembuat buku tanpa menelaah gerak
-B. seluruh nama tari di Sulawesi Selatan
-C. semua gerak tangan harus dipercepat
-D. kecocokan nama appalak dan posisi telapak pada catatan
+- **A.** nama pembuat buku tanpa menelaah gerak
+- **B.** seluruh nama tari di Sulawesi Selatan
+- **C.** semua gerak tangan harus dipercepat
+- **D.** kecocokan nama appalak dan posisi telapak pada catatan
 
 **Kunci: D.** Ketidakcocokan berada pada nama dan deskripsi gerak dalam sumber tertentu, bukan alasan mengganti informasi lain.
 
-## 87. Sulit
+## 87. Sulit — ID 85806
 
 Buku lama yang dipakai kelas mendokumentasikan Pakarena Salonreng pada masyarakat Ara di Bulukumba. Pada bagian yang dibaca, appalak dijelaskan dengan telapak menghadap atas dan appatumpa ke bawah. Catatan murid menulis appalak tetapi menggambar telapak ke bawah.
 
 Jika nama appalak dipertahankan, perbaikan deskripsinya ialah ....
 
-A. arah telapak tidak perlu disebut
-B. telapak tetap ke bawah
-C. semua jari hilang dari gambar
-D. telapak menghadap atas
+- **A.** arah telapak tidak perlu disebut
+- **B.** telapak tetap ke bawah
+- **C.** semua jari hilang dari gambar
+- **D.** telapak menghadap atas
 
 **Kunci: D.** Jawaban mengikuti keterangan buku yang dinyatakan pada kasus. Ia tidak ditetapkan sebagai kode universal semua tari.
 
-## 88. Sulit
+## 88. Sulit — ID 85808
 
 Buku lama yang dipakai kelas mendokumentasikan Pakarena Salonreng pada masyarakat Ara di Bulukumba. Pada bagian yang dibaca, appalak dijelaskan dengan telapak menghadap atas dan appatumpa ke bawah. Catatan murid menulis appalak tetapi menggambar telapak ke bawah.
 
 Mengapa keadaan tari sekarang belum dipastikan dari buku lama saja?
 
-A. dokumentasi membahas waktu serta konteks tertentu
-B. semua dokumentasi lama pasti salah
-C. tradisi tidak dapat berubah
-D. judul buku menjamin semua keadaan kini sama
+- **A.** dokumentasi membahas waktu serta konteks tertentu
+- **B.** semua dokumentasi lama pasti salah
+- **C.** tradisi tidak dapat berubah
+- **D.** judul buku menjamin semua keadaan kini sama
 
 **Kunci: A.** Sumber sejarah tetap berguna, tetapi klaim masa kini memerlukan informasi yang sesuai waktunya.
 
-## 89. Sulit
+## 89. Sulit — ID 85810
 
 Buku lama yang dipakai kelas mendokumentasikan Pakarena Salonreng pada masyarakat Ara di Bulukumba. Pada bagian yang dibaca, appalak dijelaskan dengan telapak menghadap atas dan appatumpa ke bawah. Catatan murid menulis appalak tetapi menggambar telapak ke bawah.
 
 Langkah yang membantu menelusuri praktik saat ini ialah ....
 
-A. menghapus semua buku tanpa membaca
-B. bertanya kepada sumber setempat sambil menyebut rujukan buku
-C. menganggap semua nama daerah identik
-D. menebak dari satu warna busana
+- **A.** menghapus semua buku tanpa membaca
+- **B.** bertanya kepada sumber setempat sambil menyebut rujukan buku
+- **C.** menganggap semua nama daerah identik
+- **D.** menebak dari satu warna busana
 
 **Kunci: B.** Perbandingan sumber lama dan penjelasan setempat dapat menjaga riwayat serta memperbarui cakupan informasi.
 
-## 90. Sulit
+## 90. Sulit — ID 85812
 
 Buku lama yang dipakai kelas mendokumentasikan Pakarena Salonreng pada masyarakat Ara di Bulukumba. Pada bagian yang dibaca, appalak dijelaskan dengan telapak menghadap atas dan appatumpa ke bawah. Catatan murid menulis appalak tetapi menggambar telapak ke bawah.
 
 Catatan laporan yang teliti ialah ....
 
-A. “Pada bagian buku ini, dua nama dibedakan menurut arah telapak.”
-B. “Semua tari selalu memakai nama sama untuk telapak.”
-C. “Tidak perlu menyebut sumber karena ada gambar.”
-D. “Semua keadaan sekarang pasti identik dengan buku.”
+- **A.** “Pada bagian buku ini, dua nama dibedakan menurut arah telapak.”
+- **B.** “Semua tari selalu memakai nama sama untuk telapak.”
+- **C.** “Tidak perlu menyebut sumber karena ada gambar.”
+- **D.** “Semua keadaan sekarang pasti identik dengan buku.”
 
 **Kunci: A.** Keterangan dibatasi pada sumber dan bagian yang benar-benar dibahas, bukan diperluas ke seluruh tradisi.
 
-## 91. Sulit
+## 91. Sulit — ID 85814
 
 Bentuk tangan yang mirip terlihat pada dua tari berbeda. Sumber A menjelaskan bentuk itu sebagai doa pada bagian tertentu; sumber B belum menjelaskan maknanya. Kelas hanya memiliki potongan video B tanpa pengantar.
 
 Kesimpulan yang tepat ialah ....
 
-A. B pasti meniru A
-B. kemiripan bentuk belum memastikan makna B sama dengan A
-C. semua gerak tangan berarti doa
-D. makna pasti identik karena tangannya mirip
+- **A.** B pasti meniru A
+- **B.** kemiripan bentuk belum memastikan makna B sama dengan A
+- **C.** semua gerak tangan berarti doa
+- **D.** makna pasti identik karena tangannya mirip
 
 **Kunci: B.** Makna bergantung konteks, hubungan bagian dan penjelasan praktik. Bentuk mirip tidak membuktikan kesetaraan atau asal peniruan.
 
-## 92. Sulit
+## 92. Sulit — ID 85816
 
 Bentuk tangan yang mirip terlihat pada dua tari berbeda. Sumber A menjelaskan bentuk itu sebagai doa pada bagian tertentu; sumber B belum menjelaskan maknanya. Kelas hanya memiliki potongan video B tanpa pengantar.
 
 Apa yang boleh dicatat dahulu dari B?
 
-A. ciri bentuk yang terlihat dan makna yang masih ditelusuri
-B. seluruh fungsi acara dari satu pose
-C. nama pencipta yang ditebak
-D. arti doa sebagai kepastian semua bagian
+- **A.** ciri bentuk yang terlihat dan makna yang masih ditelusuri
+- **B.** seluruh fungsi acara dari satu pose
+- **C.** nama pencipta yang ditebak
+- **D.** arti doa sebagai kepastian semua bagian
 
 **Kunci: A.** Pengamatan visual dapat dicatat terpisah dari interpretasi atau informasi konteks yang belum tersedia.
 
-## 93. Sulit
+## 93. Sulit — ID 85818
 
 Bentuk tangan yang mirip terlihat pada dua tari berbeda. Sumber A menjelaskan bentuk itu sebagai doa pada bagian tertentu; sumber B belum menjelaskan maknanya. Kelas hanya memiliki potongan video B tanpa pengantar.
 
 Bukti tambahan yang paling relevan ialah ....
 
-A. tinggi kamera tanpa isi lain
-B. warna sampul buku A
-C. penjelasan sumber B dan bagian sebelum–sesudah gerak
-D. jumlah suka pada video saja
+- **A.** tinggi kamera tanpa isi lain
+- **B.** warna sampul buku A
+- **C.** penjelasan sumber B dan bagian sebelum–sesudah gerak
+- **D.** jumlah suka pada video saja
 
 **Kunci: C.** Konteks B perlu diperoleh dari sumber dan hubungan rangkaian B sendiri, bukan dipindahkan otomatis dari A.
 
-## 94. Sulit
+## 94. Sulit — ID 85820
 
 Bentuk tangan yang mirip terlihat pada dua tari berbeda. Sumber A menjelaskan bentuk itu sebagai doa pada bagian tertentu; sumber B belum menjelaskan maknanya. Kelas hanya memiliki potongan video B tanpa pengantar.
 
 Mengapa potongan satu pose membatasi pembacaan?
 
-A. pose tidak mempunyai ciri visual
-B. semua makna hanya ditentukan musik
-C. tidak memperlihatkan seluruh urutan serta penggunaan bentuk itu
-D. video selalu menampilkan semua sejarah
+- **A.** pose tidak mempunyai ciri visual
+- **B.** semua makna hanya ditentukan musik
+- **C.** tidak memperlihatkan seluruh urutan serta penggunaan bentuk itu
+- **D.** video selalu menampilkan semua sejarah
 
 **Kunci: C.** Potongan tetap berguna untuk bentuk, tetapi belum mencakup hubungan waktu dan fungsi dalam rangkaian lengkap.
 
-## 95. Sulit
+## 95. Sulit — ID 85822
 
 Bentuk tangan yang mirip terlihat pada dua tari berbeda. Sumber A menjelaskan bentuk itu sebagai doa pada bagian tertentu; sumber B belum menjelaskan maknanya. Kelas hanya memiliki potongan video B tanpa pengantar.
 
 Pertanyaan yang paling membuka penelusuran ialah ....
 
-A. “Bukankah semua tangan mirip pasti sama arti?”
-B. “Apakah jumlah penonton menentukan makna?”
-C. “Dalam bagian B ini, bagaimana sumber menjelaskan maksud gerak?”
-D. “Siapa yang paling keras berpendapat?”
+- **A.** “Bukankah semua tangan mirip pasti sama arti?”
+- **B.** “Apakah jumlah penonton menentukan makna?”
+- **C.** “Dalam bagian B ini, bagaimana sumber menjelaskan maksud gerak?”
+- **D.** “Siapa yang paling keras berpendapat?”
 
 **Kunci: C.** Pertanyaan menempatkan makna pada konteksnya dan meminta penjelasan, bukan memaksakan dugaan.
 
-## 96. Sulit
+## 96. Sulit — ID 85824
 
 Dalam kunjungan sanggar, kelas membuat catatan sumber, istilah, dan penyesuaian. Foto diizinkan untuk laporan kelas. Dua murid menyusun rangkaian belajar dari materi pelatih; seorang teman membantu dokumentasi, bukan menciptakan seluruh gerak.
 
 Keterangan kontribusi yang sesuai ialah ....
 
-A. sebut pembuat foto sebagai pencipta semua gerak
-B. sebut seluruh rangkaian pasti karya anonim
-C. sebut sumber pelatih, penyusun rangkaian, dan pembuat dokumentasi menurut perannya
-D. hapus sumber karena laporan dibuat siswa
+- **A.** sebut pembuat foto sebagai pencipta semua gerak
+- **B.** sebut seluruh rangkaian pasti karya anonim
+- **C.** sebut sumber pelatih, penyusun rangkaian, dan pembuat dokumentasi menurut perannya
+- **D.** hapus sumber karena laporan dibuat siswa
 
 **Kunci: C.** Pengakuan perlu membedakan pembelajaran, penyusunan, dan dokumentasi, tanpa mengarang atau menghapus peran.
 
-## 97. Sulit
+## 97. Sulit — ID 85826
 
 Dalam kunjungan sanggar, kelas membuat catatan sumber, istilah, dan penyesuaian. Foto diizinkan untuk laporan kelas. Dua murid menyusun rangkaian belajar dari materi pelatih; seorang teman membantu dokumentasi, bukan menciptakan seluruh gerak.
 
 Jika foto akan dipakai dalam unggahan publik, apa langkah tepat?
 
-A. anggap izin laporan kelas mencakup semua tujuan
-B. bahas penggunaan baru sesuai izin sumber
-C. hapus nama sanggar agar tidak perlu izin
-D. ganti judul file saja
+- **A.** anggap izin laporan kelas mencakup semua tujuan
+- **B.** bahas penggunaan baru sesuai izin sumber
+- **C.** hapus nama sanggar agar tidak perlu izin
+- **D.** ganti judul file saja
 
 **Kunci: B.** Izin kasus mempunyai tujuan tertentu. Penggunaan lebih luas perlu dibahas, bukan dianggap otomatis termasuk.
 
-## 98. Sulit
+## 98. Sulit — ID 85828
 
 Dalam kunjungan sanggar, kelas membuat catatan sumber, istilah, dan penyesuaian. Foto diizinkan untuk laporan kelas. Dua murid menyusun rangkaian belajar dari materi pelatih; seorang teman membantu dokumentasi, bukan menciptakan seluruh gerak.
 
 Bagian catatan yang masih belum pasti sebaiknya ....
 
-A. diganti istilah paling terkenal tanpa sumber
-B. dihapus dari semua pertanyaan
-C. ditandai lalu diperiksa kembali sebelum menjadi kepastian
-D. ditulis sebagai fakta agar laporan lengkap
+- **A.** diganti istilah paling terkenal tanpa sumber
+- **B.** dihapus dari semua pertanyaan
+- **C.** ditandai lalu diperiksa kembali sebelum menjadi kepastian
+- **D.** ditulis sebagai fakta agar laporan lengkap
 
 **Kunci: C.** Penanda ketidakpastian membantu penelusuran. Mengisi dengan tebakan menyamarkan batas pengetahuan.
 
-## 99. Sulit
+## 99. Sulit — ID 85830
 
 Dalam kunjungan sanggar, kelas membuat catatan sumber, istilah, dan penyesuaian. Foto diizinkan untuk laporan kelas. Dua murid menyusun rangkaian belajar dari materi pelatih; seorang teman membantu dokumentasi, bukan menciptakan seluruh gerak.
 
 Mengapa nama pelatih saja belum selalu menentukan versi?
 
-A. semua pelatih hanya boleh satu versi
-B. nama orang otomatis menentukan seluruh gerak
-C. pelatih dapat mengajarkan lebih dari satu susunan atau variasi
-D. versi tidak mempunyai hubungan pembelajaran
+- **A.** semua pelatih hanya boleh satu versi
+- **B.** nama orang otomatis menentukan seluruh gerak
+- **C.** pelatih dapat mengajarkan lebih dari satu susunan atau variasi
+- **D.** versi tidak mempunyai hubungan pembelajaran
 
 **Kunci: C.** Catatan perlu mengidentifikasi bahan yang benar-benar dipelajari, bukan hanya orangnya.
 
-## 100. Sulit
+## 100. Sulit — ID 85832
 
 Dalam kunjungan sanggar, kelas membuat catatan sumber, istilah, dan penyesuaian. Foto diizinkan untuk laporan kelas. Dua murid menyusun rangkaian belajar dari materi pelatih; seorang teman membantu dokumentasi, bukan menciptakan seluruh gerak.
 
 Arsip yang paling berguna untuk belajar berikutnya ialah ....
 
-A. hanya foto tanpa identitas
-B. klaim semua versi pasti sama
-C. hanya daftar warna busana
-D. sumber, versi, bagian diamati, perubahan kelas, dan pertanyaan tersisa
+- **A.** hanya foto tanpa identitas
+- **B.** klaim semua versi pasti sama
+- **C.** hanya daftar warna busana
+- **D.** sumber, versi, bagian diamati, perubahan kelas, dan pertanyaan tersisa
 
 **Kunci: D.** Arsip menghubungkan bahan belajar dengan cakupan dan prosesnya sehingga dapat diperiksa serta dilanjutkan.

@@ -1,0 +1,373 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "23352ff658e459555ab95eb99b99ce698de3b72b5b9d7d1e2084f72a113ac8ee",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 original items monotonous repeated keys/options/explanations. Old77 two notes explicitly same pitch but asks which is higher; old30 highest endpoint does not establish ascending contour; old72 refers to absent arrow; old83 number of positions unclear; old100 key omits cue and held volume. Revised comparative pitch, melody and contour, distinction from other sound features, do-sol with explicit shared ascending order, evidence and correction, pattern combination and original synthetic listening tasks.",
+  "selected_post_reading_corrections": {
+    "4": "Actual second higher.",
+    "8": "Three actual descending tones.",
+    "12": "Same pitch.",
+    "13": "Same notes and rhythm, source difference.",
+    "16": "Actual middle highest.",
+    "20": "First longer second higher.",
+    "25": "Same pitch different amplitude.",
+    "34": "Actual unchanged 2-to-3.",
+    "41": "Ascending and descending clips.",
+    "48": "First group returns to start.",
+    "54": "Third higher although first strongest.",
+    "61": "Only listed P-Q-R meets conditions.",
+    "64": "Same contour, different starting pitch.",
+    "68": "Reverse fa-re-mi-do.",
+    "73": "Highest endpoint reported but earlier contour unknown.",
+    "76": "Only positions2 and3 exchanged.",
+    "78": "Equal boundary and falling next note.",
+    "80": "Actual visual, ascending then descending.",
+    "83": "Correct contour but third wrong actual pitch.",
+    "84": "Decoded same pitch on1,3; first longer.",
+    "87": "Shift one diatonic step, not claim equal chromatic interval.",
+    "90": "Same pitch and comparable loudness for source comparison.",
+    "93": "Unique sequence3-4-2-3.",
+    "94": "Second group up, same, down.",
+    "98": "Explicit do at start eliminates ambiguity.",
+    "100": "Six notes and boundary mi repeated."
+  },
+  "audio": {
+    "manifest_sha256": "fe53acc0101bd233d0aef2e5d1ab1adb602d82c806ee201140ca072aadab69f5",
+    "review_sha256": "3700f7aea109ecb7453b27b92ba12488b9c1a64367d96647a2330a1851860096",
+    "mp3_files": 14,
+    "decoded_events": 59,
+    "audio_type": "original digital tones; pitch ranking, contours, relative amplitude and duration variants, not real recordings",
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "decoded_answer_review": {
+      "status": "decoded_answer_reference_verified",
+      "audio_manifest_sha256": "fe53acc0101bd233d0aef2e5d1ab1adb602d82c806ee201140ca072aadab69f5",
+      "checks": [
+        {
+          "number": 4,
+          "derived_answer": "Nada kedua",
+          "group_pitch_ranks": [
+            [
+              1,
+              5
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "up"
+            ]
+          ],
+          "sha256": "ddc737fade3818a05c6ee9a7134898c7c2e486f8b0faf727c6ff62f6a947d11d"
+        },
+        {
+          "number": 8,
+          "derived_answer": "Makin rendah",
+          "group_pitch_ranks": [
+            [
+              5,
+              3,
+              1
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "down",
+              "down"
+            ]
+          ],
+          "sha256": "0fa9e8a690afb3acf23c635c8e3430137c6d51b53104c6f65b76a6a1cd426eb7"
+        },
+        {
+          "number": 12,
+          "derived_answer": "Keduanya sama tinggi",
+          "group_pitch_ranks": [
+            [
+              3,
+              3
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "same"
+            ]
+          ],
+          "sha256": "60e930f7699bd16bb19f66e19d9cc782f5cb1bdd9f50639e686a796fa3ca9a87"
+        },
+        {
+          "number": 16,
+          "derived_answer": "kedua",
+          "group_pitch_ranks": [
+            [
+              2,
+              5,
+              3
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "up",
+              "down"
+            ]
+          ],
+          "sha256": "c7a004c0790e12a6aedb6837f864fea40043288aa1ee3988420f1637da21443b"
+        },
+        {
+          "number": 20,
+          "derived_answer": "Nada kedua",
+          "group_pitch_ranks": [
+            [
+              2,
+              4
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "up"
+            ]
+          ],
+          "sha256": "7210c810584a3770016ae3ee88f5b7bd19563e0aaaf3638b37705bedcda1330b"
+        },
+        {
+          "number": 25,
+          "derived_answer": "Tinggi nada tetap sama",
+          "group_pitch_ranks": [
+            [
+              4,
+              4
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "same"
+            ]
+          ],
+          "sha256": "5d9ee251d6b7d1190d7dce1e9b17c586db2020f4c20837fc6e9bc2d43bf91781"
+        },
+        {
+          "number": 34,
+          "derived_answer": "Nada 2 ke nada 3",
+          "group_pitch_ranks": [
+            [
+              1,
+              5,
+              5,
+              3
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "up",
+              "same",
+              "down"
+            ]
+          ],
+          "sha256": "257007687256d22d7e5febb2151498703210d7a310cba1a9b830e95103aa4aad"
+        },
+        {
+          "number": 41,
+          "derived_answer": "Pertama naik, kedua turun",
+          "group_pitch_ranks": [
+            [
+              1,
+              3,
+              5
+            ],
+            [
+              5,
+              3,
+              1
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "up",
+              "up"
+            ],
+            [
+              "down",
+              "down"
+            ]
+          ],
+          "sha256": "d2e3d50106274e4ac69363d68bea83bac193906bea81cc9ac10bf71bf77e930a"
+        },
+        {
+          "number": 48,
+          "derived_answer": "Kelompok pertama",
+          "group_pitch_ranks": [
+            [
+              2,
+              5,
+              2
+            ],
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "up",
+              "down"
+            ],
+            [
+              "up",
+              "up"
+            ]
+          ],
+          "sha256": "a74c89dfbc171593e8cdc0086e0ed7e7ae08ee1e10d1952e6bd6b23d9b2df8b8"
+        },
+        {
+          "number": 54,
+          "derived_answer": "Nada ketiga",
+          "group_pitch_ranks": [
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "up",
+              "up"
+            ]
+          ],
+          "sha256": "6319ae6ac12881c31ebb641b206fe433085350da4bb0ea38536c03929b1e234a"
+        },
+        {
+          "number": 64,
+          "derived_answer": "Keduanya naik-turun, tetapi mulai pada nada berbeda.",
+          "group_pitch_ranks": [
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              3,
+              6,
+              3
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "up",
+              "down"
+            ],
+            [
+              "up",
+              "down"
+            ]
+          ],
+          "sha256": "3d555b347b75376a387ae69bef086d4cc6be8ae56b482eaefd57b2c18d2f49e5"
+        },
+        {
+          "number": 76,
+          "derived_answer": "2 dan 3",
+          "group_pitch_ranks": [
+            [
+              1,
+              2,
+              4,
+              5
+            ],
+            [
+              1,
+              4,
+              2,
+              5
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "up",
+              "up",
+              "up"
+            ],
+            [
+              "up",
+              "down",
+              "up"
+            ]
+          ],
+          "sha256": "75a9fa3140d06cec903f348808d15de73f70c8e89ac04cbdf060cf600f5723fb"
+        },
+        {
+          "number": 84,
+          "derived_answer": "1 dan 3",
+          "group_pitch_ranks": [
+            [
+              3,
+              2,
+              3,
+              5
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "down",
+              "up",
+              "up"
+            ]
+          ],
+          "sha256": "8b0f4cc7f5a8e5629930339383150b0831e3252c6b270a833a4da0fa136f8a25"
+        },
+        {
+          "number": 94,
+          "derived_answer": "Kelompok kedua",
+          "group_pitch_ranks": [
+            [
+              5,
+              2,
+              2,
+              4
+            ],
+            [
+              1,
+              5,
+              5,
+              3
+            ]
+          ],
+          "decoded_contours": [
+            [
+              "down",
+              "same",
+              "up"
+            ],
+            [
+              "up",
+              "same",
+              "down"
+            ]
+          ],
+          "sha256": "47b31f002abb336575c706dfdba30a66f5d30259c4ce51a4817997c7cd5ba1ae"
+        }
+      ],
+      "scope": "FFT pitch ranks, relative RMS, duration and onset from decoded media verified against each key. No claim of human listening or real instruments."
+    }
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      80
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original image Arah nada, NADA1 rendah, NADA2 lebih tinggi, NADA3 lebih tinggi lagi. Played forward and reversed; source/native pixels matched."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-musik.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+    "guide_read": "Fase A lines592–615,946–956 explicitly solmization do-sol ascending/descending, simple melody and listening; 990 onward reflection. Local class1 topic grouping.",
+    "limits": "Fourteen actual digital listening clips, independently decoded FFT pitch, contour, onset, RMS/duration and keys checked. No human listening or browser playback claim. Comfortable volume and voice, no absolute-pitch recall. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; fourteen original digital audio references added; one original image retained. Rest of bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. No original files removed."
+  ]
+}

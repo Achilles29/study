@@ -7,3 +7,13 @@
 5. Kegiatan tidak otomatis menentukan ruang: membaca dapat dilakukan di classroom, library, atau garden. Nama tempat, siapa penuturnya, waktu pengamatan, tujuan, asal benda, dan status layanan dibaca sesuai konteks. Foto/rekaman/kartu dalam skenario tertulis tidak membutuhkan berkas luar yang tidak dilampirkan.
 6. [Riset](RESEARCH.md), [audit struktur](audit.json), dan [rekam kurasi](review.json) tersedia. Satu pembacaan penuh 100 set/400 pilihan/kunci/bahasan telah selesai; delapan set yang diubah dibaca ulang lengkap. [Verifikasi terarah](verifikasi_terarah.py) memeriksa 24 aspek terbatas letak/rute/kemungkinan. Seluruh semantik dan gambar ditelaah manual, termasuk soal tanpa model terhitung.
 7. **Status: aktif.** Sebanyak 100 soal sudah diimpor dan diaktifkan; isi, pilihan, kunci serta pembahasan cocok 100/100 saat pemeriksaan baca balik. Lihat [hasil pemeriksaan](review.json) dan [bukti impor](import-receipt.json).
+
+
+<!-- language-review-20261204-124 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 63 soal direvisi dan 37 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 8 rujukan gambar yang tidak membantu dilepas; berkas gambar asli tetap disimpan. 8 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-124.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

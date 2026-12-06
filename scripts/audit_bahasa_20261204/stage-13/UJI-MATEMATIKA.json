@@ -1,0 +1,509 @@
+{
+  "status": "passed",
+  "count": 100,
+  "hard_count": 40,
+  "plan_sha256": "c0ae4e3d51376eee5c24fc7df3b0e9095fd67a0f37fb6ed2350e380b88078825",
+  "method": "Reference solutions from shape readings, explicit repetitions, bounded enumeration, position and count checks, and swap search.",
+  "checks": [
+    {
+      "number": 1,
+      "expected": "lingkaran",
+      "key_match": true
+    },
+    {
+      "number": 2,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 3,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 4,
+      "expected": "jeruk",
+      "key_match": true
+    },
+    {
+      "number": 5,
+      "expected": "merah",
+      "key_match": true
+    },
+    {
+      "number": 6,
+      "expected": "7",
+      "key_match": true
+    },
+    {
+      "number": 7,
+      "expected": "persegi",
+      "key_match": true
+    },
+    {
+      "number": 8,
+      "expected": "ketuk",
+      "key_match": true
+    },
+    {
+      "number": 9,
+      "expected": "segitiga, persegi, persegi",
+      "key_match": true
+    },
+    {
+      "number": 10,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 11,
+      "expected": "berjinjit",
+      "key_match": true
+    },
+    {
+      "number": 12,
+      "expected": "4, 5, 6, 7",
+      "key_match": true
+    },
+    {
+      "number": 13,
+      "expected": "persegi",
+      "key_match": true
+    },
+    {
+      "number": 14,
+      "expected": "besar, kecil",
+      "key_match": true
+    },
+    {
+      "number": 15,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 16,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 17,
+      "expected": "biru",
+      "key_match": true
+    },
+    {
+      "number": 18,
+      "expected": "○",
+      "key_match": true
+    },
+    {
+      "number": 19,
+      "expected": "awan, matahari, matahari, awan, matahari, matahari",
+      "key_match": true
+    },
+    {
+      "number": 20,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 21,
+      "expected": "mobil, kereta, kereta, mobil",
+      "key_match": true
+    },
+    {
+      "number": 22,
+      "expected": "posisi keempat",
+      "key_match": true
+    },
+    {
+      "number": 23,
+      "expected": "1",
+      "key_match": true
+    },
+    {
+      "number": 24,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 25,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 26,
+      "expected": "bola kecil, bola besar, bola kecil, bola besar",
+      "key_match": true
+    },
+    {
+      "number": 27,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 28,
+      "expected": "hijau",
+      "key_match": true
+    },
+    {
+      "number": 29,
+      "expected": "bintang, bulan",
+      "key_match": true
+    },
+    {
+      "number": 30,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 31,
+      "expected": "dua lingkaran, satu segitiga, berulang",
+      "key_match": true
+    },
+    {
+      "number": 32,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 33,
+      "expected": "7",
+      "key_match": true
+    },
+    {
+      "number": 34,
+      "expected": "kelima",
+      "key_match": true
+    },
+    {
+      "number": 35,
+      "expected": "jingga, putih",
+      "key_match": true
+    },
+    {
+      "number": 36,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 37,
+      "expected": "2, 4, 6, 8",
+      "key_match": true
+    },
+    {
+      "number": 38,
+      "expected": "Tidak, seharusnya segitiga.",
+      "key_match": true
+    },
+    {
+      "number": 39,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 40,
+      "expected": "9 dan 11",
+      "key_match": true
+    },
+    {
+      "number": 41,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 42,
+      "expected": "persegi",
+      "key_match": true
+    },
+    {
+      "number": 43,
+      "expected": "18",
+      "key_match": true
+    },
+    {
+      "number": 44,
+      "expected": "dua lingkaran",
+      "key_match": true
+    },
+    {
+      "number": 45,
+      "expected": "sedang di antara pendek kedua dan panjang kedua",
+      "key_match": true
+    },
+    {
+      "number": 46,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 47,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 48,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 49,
+      "expected": "1",
+      "key_match": true
+    },
+    {
+      "number": 50,
+      "expected": "merah bulat",
+      "key_match": true
+    },
+    {
+      "number": 51,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 52,
+      "expected": "12",
+      "key_match": true
+    },
+    {
+      "number": 53,
+      "expected": "4, 4",
+      "key_match": true
+    },
+    {
+      "number": 54,
+      "expected": "Nisa",
+      "key_match": true
+    },
+    {
+      "number": 55,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 56,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 57,
+      "expected": "pisang, apel, pir",
+      "key_match": true
+    },
+    {
+      "number": 58,
+      "expected": "1, 1, 2, 1, 1, 2",
+      "key_match": true
+    },
+    {
+      "number": 59,
+      "expected": "6, 7, 9, 10",
+      "key_match": true
+    },
+    {
+      "number": 60,
+      "expected": "desain A",
+      "key_match": true
+    },
+    {
+      "number": 61,
+      "expected": "kedua dan ketiga",
+      "key_match": true
+    },
+    {
+      "number": 62,
+      "expected": "12",
+      "key_match": true
+    },
+    {
+      "number": 63,
+      "expected": "3 dan 9",
+      "key_match": true
+    },
+    {
+      "number": 64,
+      "expected": "11, 12",
+      "key_match": true
+    },
+    {
+      "number": 65,
+      "expected": "10",
+      "key_match": true
+    },
+    {
+      "number": 66,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 67,
+      "expected": "7",
+      "key_match": true
+    },
+    {
+      "number": 68,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 69,
+      "expected": "biru",
+      "key_match": true
+    },
+    {
+      "number": 70,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 71,
+      "expected": "20",
+      "key_match": true
+    },
+    {
+      "number": 72,
+      "expected": "1",
+      "key_match": true
+    },
+    {
+      "number": 73,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 74,
+      "expected": "7",
+      "key_match": true
+    },
+    {
+      "number": 75,
+      "expected": "mangga",
+      "key_match": true
+    },
+    {
+      "number": 76,
+      "expected": "10",
+      "key_match": true
+    },
+    {
+      "number": 77,
+      "expected": "kuning, hijau, hijau",
+      "key_match": true
+    },
+    {
+      "number": 78,
+      "expected": "empat pasangan persegi-segitiga",
+      "key_match": true
+    },
+    {
+      "number": 79,
+      "expected": "0",
+      "key_match": true
+    },
+    {
+      "number": 80,
+      "expected": "posisi keenam",
+      "key_match": true
+    },
+    {
+      "number": 81,
+      "expected": "5",
+      "key_match": true
+    },
+    {
+      "number": 82,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 83,
+      "expected": "Tidak, perlu menghilangkan setidaknya dua persegi di antara lingkaran.",
+      "key_match": true
+    },
+    {
+      "number": 84,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 85,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 86,
+      "expected": "biru, biru, hijau",
+      "key_match": true
+    },
+    {
+      "number": 87,
+      "expected": "giliran kedua",
+      "key_match": true
+    },
+    {
+      "number": 88,
+      "expected": "16",
+      "key_match": true
+    },
+    {
+      "number": 89,
+      "expected": "Mira: dua ujung kartu berwarna putih.",
+      "key_match": true
+    },
+    {
+      "number": 90,
+      "expected": "7",
+      "key_match": true
+    },
+    {
+      "number": 91,
+      "expected": "5",
+      "key_match": true
+    },
+    {
+      "number": 92,
+      "expected": "bulan, bulan, bintang",
+      "key_match": true
+    },
+    {
+      "number": 93,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 94,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 95,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 96,
+      "expected": "5",
+      "key_match": true
+    },
+    {
+      "number": 97,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 98,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 99,
+      "expected": "14",
+      "key_match": true
+    },
+    {
+      "number": 100,
+      "expected": "8",
+      "key_match": true
+    }
+  ]
+}

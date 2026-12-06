@@ -1,0 +1,40 @@
+61|lima putaran: AB, CD, AE, BC, DE|Ten required slots at capacity2 yields five; listed pairs have all names twice and adjacent pairs disjoint.
+62|P menang atas Q, P seri dengan R, Q menang atas R|P's4 means W+D, Q3 W+L, R1 D+L. Draw must P/R, remaining P over Q and Q over R.
+63|A pada 1–2, pemeriksaan 3, B pada 4–6|Earliest A start1 takes2, required gap1, B length3, total6; B-first would start2 and end7.
+64|P masih mungkin kalah, seri, atau menang; jumlah akhirnya dapat tiga, empat, atau lima|Two unknown binary outcomes can add0,1,2 to3; Q fixed4 and all three comparisons possible.
+65|satu, balik putaran pertama menjadi B→A|A initially sends twice B receives twice. Reverse mutual edge changes both deficits together; C,D already each role.
+66|tidak; untuk menjaga menit sama, tambahan giliran harus sama banyak, sehingga selisih dua giliran lama tetap ada|Both initial minutes8, same two-minute increments need equal additions; initial turn count difference2 cannot disappear.
+67|delapan; kejadian pada detik 3 dan 10 yang dihitung|3 and10 meet active and valid,6 stopped,9 invalid; initial4 plus two valid events ×2=8.
+68|empat lembar: dua A-C dan dua B-D|Eight total appearances need4 two-card sheets; only AC has C and BD has D, twice each meets exact totals.
+69|P+Q atau R+S, masing-masing 5 token|P covers tools+space with Q signals, R tools+signals with S space, both cost5; no cheaper complete set.
+70|dua kejadian, empat angka|Union all records {1,3,4,5}, exclude4 and5 after stop leaving2 events with2 points each.
+71|A-B-D-C; laporan C sebelum A|A known first contradicts C before A; remaining relations imply A B D C, only one false.
+72|jumlah berhasil naik dua, tetapi bagiannya sama; jika enam kesempatan pertama diperluas dengan bagian sama ke sembilan, hasilnya enam|4/6 reduces2/3 and6/9 also2/3, raw count difference2 and no proportion change.
+73|AD dan BC; tiga putaran cukup untuk seluruh enam pasangan|Of six unordered pairs, four already used AB CD AC BD; AD BC remain and disjoint.
+74|empat; masing-masing topik hanya memiliki dua calon pemeriksa|Each topic appears exactly twice in its review assignment; removing any reviewer drops one or two below2.
+75|dua giliran baru, satu untuk C dan satu untuk D|C and D each have two distinct labels despite repeated rows, A/B three; add C3/D3.
+76|dua menang, satu seri, satu kalah; urutannya belum diketahui|Nonnegative counts w+d+l=4 and3w+d=7 give unique (2,1,1), order cannot be recovered.
+77|5–6 saja|A and B stopped simultaneously4–7, intersect sheet availability yields5,6; only consecutive two-span.
+78|P empat, Q tiga; P unggul satu|P hits before rule at1,3 each1 and newer5 worth2; Q2 worth1 and4 worth2.
+79|AB, AC, BC; pencatatnya C, B, A|C restricted to1; B cannot3 and1 taken so2, A remaining3. Other teams play.
+80|putaran 4; salah satu mulai putaran 2|Starts both1 conflict on special frame2; starts 1,2 use special labels at2,3 and finish3,4.
+81|P dan R mendukung urutan Senin; Q hari lain, posisi tangan akhir Senin belum pasti.|Same Monday record P/R supports sequence; Q Tuesday different. Missing hand depiction isn't evidence of correctness.
+82|paling banyak dua: uji 3; jika ditolak, uji 4|Three possible thresholds need at least two binary outcomes worst case; tests3 and4 conditionally distinguish.
+83|C lalu D|Round order from1 A,B,C,D,A,C then after C next present D even though B returned.
+84|Q lalu U, dua kartu|Starting unique4; Q adds Sari, U adds Dini each includes one existing. Need2 new and max one per card.
+85|empat dan tiga|At least one7 includes both3, exactly1=4; none10−7=3.
+86|pemegang masih mungkin A atau B; C tidak mungkin|A gives false false true; B true false false; C false true true; first two exactly one true.
+87|kartu pengurangan dipakai pertama; urutan dua penambahan belum dapat dipastikan|Subtraction first clips1 to0 then +3 reaches3. Any later subtraction yields2 because prior total at least2.
+88|enam|At most4 blue, six guarantees2 red; at most3 red guarantees3 blue. Five may include only1 red.
+89|A–E/B–F/C–D atau A–F/B–D/C–E; dua susunan|Bijections avoiding A-D,B-E,C-F are two derangements of three; listed assignments both valid.
+90|empat kartu pada putaran pertama, dua putaran total|D/E confined capacity1 R, so one must wait; ABC all fit P,Q plus one R yields4, another next round.
+91|P tidak lebih lambat daripada Q dan pasti lebih dahulu daripada R, tetapi mungkin seri dengan Q|P range11–13, Q13–15, R14–16; maxP<=minQ and maxP<minR, equality Q possible.
+92|dua, asalnya A dan D; E tidak menambah pengamatan langsung|B from A, C from B, E from D; direct sources only A and D.
+93|dua; hanya kejadian video 11|Subtract two from display11,12,13 yields9,10,11, only9 strictly before10, worth2.
+94|tiga: D–B sekali dan D–C dua kali|Deficits 0,1,2,3=6 appearances; three matches each2, DB once and DC twice satisfies all.
+95|6|Both explained round1, one reviewer needs two rounds each 2–3,4–5, final record round6.
+96|sebelumnya empat atau enam; sesudahnya pasti enam|Two 3-of-4 sets overlap2 or3. If record4 absent in both, both equal {1,2,3}, score6.
+97|enam dan sepuluh|Double before both +2 yields6, between yields8, last yields10; min/max6,10.
+98|Nia dan Tio, masing-masing sekali; urutannya belum diketahui|Two lists sum N4 T4 R2 minus actual N3 T3 R2 means N1 T1 counted twice, order unknown.
+99|A, karena angka A/B sama lalu pertemuan langsung dimenangi A|A and B tie on first criterion, A wins second; third irrelevant, C/D have fewer points.
+100|dua edit: gagal menjadi 2 dan skor menjadi 6; berhasil tetap 4|Total four successes of six means two failures. Two old×1+two new×2=6, two cells wrong.

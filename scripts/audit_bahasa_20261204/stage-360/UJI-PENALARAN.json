@@ -1,0 +1,238 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 18,
+  "plan_sha256": "4776a12ee3c6c9aa04853cd6820580e3885c0760a3181739ebcbf47539372537",
+  "scope": "Thirty rewritten accessibility questions, semantic checks and bounded reading order, review coverage, comparisons, version correction, and source identity models; prior70 unchanged.",
+  "records": [
+    {
+      "number": 22,
+      "id": 74260,
+      "answer": "Lihat jadwal peminjaman",
+      "key": "D",
+      "reason": "Label yang menyebut tujuan tautan membantu pembaca mengetahui apa yang akan dibuka tanpa menebak."
+    },
+    {
+      "number": 23,
+      "id": 74262,
+      "answer": "Teks yang menerangkan kategori, angka penting, dan kesimpulan yang sesuai grafik.",
+      "key": "D",
+      "reason": "Alternatif teks perlu menyampaikan informasi yang dimaksud oleh grafik, bukan hanya menyebut keberadaan gambar."
+    },
+    {
+      "number": 24,
+      "id": 74264,
+      "answer": "Tambahkan tulisan “selesai” dan “belum selesai” pada tanda masing-masing.",
+      "key": "C",
+      "reason": "Tulisan menyampaikan status tanpa mengandalkan kemampuan membedakan warna."
+    },
+    {
+      "number": 25,
+      "id": 74266,
+      "answer": "Takarir yang sesuai dengan ucapan dan muncul pada waktunya.",
+      "key": "B",
+      "reason": "Takarir menyampaikan ucapan dalam teks dan perlu diselaraskan dengan waktu penyampaian."
+    },
+    {
+      "number": 26,
+      "id": 74268,
+      "answer": "Gunakan ukuran huruf lebih terbaca lalu uji dari tempat pembaca.",
+      "key": "D",
+      "reason": "Masalahnya ukuran tulisan dalam kondisi penggunaan. Uji langsung memastikan perbaikan membantu pembaca."
+    },
+    {
+      "number": 27,
+      "id": 74270,
+      "answer": "Judul, daftar alat, langkah, kemudian catatan hasil.",
+      "key": "A",
+      "reason": "Judul dan daftar alat memberi konteks sebelum langkah dilakukan, lalu hasil dapat dipahami setelah proses dijelaskan.",
+      "bounded_model": "[('J', 'A', 'L', 'H')]"
+    },
+    {
+      "number": 28,
+      "id": 74272,
+      "answer": "Jangan membuat makna tambahan yang tidak ada; pastikan teks petunjuk tetap lengkap.",
+      "key": "D",
+      "reason": "Hiasan murni tidak menyampaikan informasi penting. Alternatif akses tidak perlu mengarang isi baru; petunjuk yang bermakna tetap tersedia."
+    },
+    {
+      "number": 29,
+      "id": 74274,
+      "answer": "Pilih tombol bernama “Simpan tugas”.",
+      "key": "C",
+      "reason": "Nama tindakan tetap dapat dikenali apabila posisi berubah saat tata letak menyesuaikan layar."
+    },
+    {
+      "number": 30,
+      "id": 74276,
+      "answer": "Sediakan daftar kegiatan beserta waktunya dalam teks yang setara.",
+      "key": "A",
+      "reason": "Informasi dalam teks yang setara membantu murid mengikuti tugas walaupun gambar tidak tersedia."
+    },
+    {
+      "number": 52,
+      "id": 74278,
+      "answer": "Buku cerita 8, buku pengetahuan 5; cerita lebih banyak tiga.",
+      "key": "C",
+      "reason": "Angka harus mengikuti grafik yang diperiksa. Selisihnya 8−5=3, dengan kategori cerita lebih banyak.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 53,
+      "id": 74280,
+      "answer": "Tambahkan teks “Tugas belum tersimpan” di samping ikon.",
+      "key": "A",
+      "reason": "Pesan status perlu menjelaskan keadaan secara langsung. Warna dapat mendukung, tetapi bukan satu-satunya saluran makna."
+    },
+    {
+      "number": 54,
+      "id": 74282,
+      "answer": "Betulkan label atau angka pada grafik agar Mawar 6 dan Melati 9.",
+      "key": "C",
+      "reason": "Grafik dan tabel bertujuan menyampaikan data yang sama. Kategori harus dipasangkan dengan angka sesuai sumber yang telah diperiksa.",
+      "bounded_model": "{'Mawar': 6, 'Melati': 9}"
+    },
+    {
+      "number": 55,
+      "id": 74284,
+      "answer": "Waktu muncul teks agar sejalan dengan ucapan langkah pertama.",
+      "key": "D",
+      "reason": "Takarir yang tepat perlu tersedia ketika informasi terkait disampaikan, sehingga pembaca dapat menghubungkan teks dengan adegan.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 56,
+      "id": 74286,
+      "answer": "Nama tombol yang dibacakan harus sesuai fungsi simpan draf.",
+      "key": "D",
+      "reason": "Nama yang diperoleh pengguna melalui cara berbeda harus mewakili tindakan sebenarnya. Label hapus menyesatkan untuk fungsi simpan."
+    },
+    {
+      "number": 57,
+      "id": 74288,
+      "answer": "Huruf kecil dengan latar putih polos dan isi yang sama.",
+      "key": "A",
+      "reason": "Bandingkan A dengan huruf kecil pada latar serta isi yang tetap. Dengan demikian ukuran adalah faktor yang berubah.",
+      "bounded_model": "['C']"
+    },
+    {
+      "number": 58,
+      "id": 74290,
+      "answer": "Perpustakaan berada di sebelah timur kelas.",
+      "key": "B",
+      "reason": "Teks harus menyampaikan hubungan posisi yang dinyatakan pada denah. Pernyataan terakhir membalik letak dua objek.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 59,
+      "id": 74292,
+      "answer": "Periksa data terbaru dan selaraskan teks dengan grafik yang benar.",
+      "key": "A",
+      "reason": "Versi visual dan teks harus membawa informasi yang setara. Angka lama perlu diganti setelah sumber terbaru diperiksa.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 60,
+      "id": 74294,
+      "answer": "R saja",
+      "key": "B",
+      "reason": "P tidak memenuhi pembeda simbol; Q tidak memiliki nama kategori. Hanya R memenuhi dua syarat yang secara eksplisit diminta.",
+      "bounded_model": "['R']"
+    },
+    {
+      "number": 89,
+      "id": 74296,
+      "answer": "1 pasangan",
+      "key": "B",
+      "reason": "Pasangan P-R mencakup J,A,L,U,S. P-T tidak mencakup U; R-T tidak mencakup A. Hanya satu pasangan sah.",
+      "bounded_model": "[('P', 'R')]"
+    },
+    {
+      "number": 90,
+      "id": 74298,
+      "answer": "Ganti lima menjadi empat; arah perbandingan tetap.",
+      "key": "C",
+      "reason": "Selisih sesuai data adalah 11−7=4. Kata lebih banyak pada putih sudah benar, sehingga satu angka di ringkasan saja yang perlu dibetulkan.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 91,
+      "id": 74300,
+      "answer": "4",
+      "key": "C",
+      "reason": "A perlu satu pembaruan teks, B satu diagram, C dua, D nol. Total empat karena semua salinan harus lengkap sendiri.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 92,
+      "id": 74302,
+      "answer": "2",
+      "key": "C",
+      "reason": "Tukar Cara dengan Judul, lalu Sumber dengan Tujuan. Semua empat posisi awal salah; satu pertukaran paling banyak membetulkan dua, sehingga dua minimum.",
+      "bounded_model": "(False, True)"
+    },
+    {
+      "number": 93,
+      "id": 74304,
+      "answer": "Beri nama tim pada garis atau pembeda bentuk/pola yang terhubung dengan label; gunakan nama tim dalam keterangan.",
+      "key": "A",
+      "reason": "Nama tim dan pembeda nonwarna memberikan cara mengenali kategori ketika warna tidak dapat dibedakan. Keterangan harus menunjuk kategori yang jelas."
+    },
+    {
+      "number": 94,
+      "id": 74306,
+      "answer": "P berada di kanan Q.",
+      "key": "D",
+      "reason": "Pencerminan kiri-kanan menukar posisi kiri dan kanan pada halaman. Dalam denah baru P berada di kanan Q.",
+      "bounded_model": "(1, -1)"
+    },
+    {
+      "number": 95,
+      "id": 74308,
+      "answer": "A dan C",
+      "key": "B",
+      "reason": "A serta C memerlukan masing-masing satu koreksi. Dengan dua perbaikan, dua versi lengkap. B memerlukan dua untuk satu versi; D memerlukan tiga.",
+      "bounded_model": "[('A', 'C')]"
+    },
+    {
+      "number": 96,
+      "id": 74310,
+      "answer": "2",
+      "key": "B",
+      "reason": "Tukar keterangan A dengan B agar A menjadi taman. Lalu tukar B dengan C agar B menjadi perpustakaan, C kelas. Ketiga posisi semula salah sehingga satu pertukaran tidak cukup.",
+      "bounded_model": "(False, True)"
+    },
+    {
+      "number": 97,
+      "id": 74312,
+      "answer": "2: tambah deskripsi visual pada P dan betulkan takarir Q.",
+      "key": "B",
+      "reason": "P perlu informasi visual penting yang tidak tercakup narasi. Q perlu takarir yang sesuai ucapan. Keduanya harus mengandung informasi setara yang dibutuhkan.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 98,
+      "id": 74314,
+      "answer": "P–Q, Q–R, R–S",
+      "key": "B",
+      "reason": "P-Q hanya beda ukuran; Q-R hanya beda latar; R-S hanya beda cahaya. Setiap pasangan mengubah satu faktor sesuai urutan.",
+      "bounded_model": "[[0], [1], [2]]"
+    },
+    {
+      "number": 99,
+      "id": 74316,
+      "answer": "Rabu belum diamati, bukan nol pengunjung.",
+      "key": "B",
+      "reason": "Nol pada Senin merupakan hasil pengamatan. Rabu tidak memiliki data, sehingga belum diketahui jumlah pengunjungnya."
+    },
+    {
+      "number": 100,
+      "id": 74318,
+      "answer": "Q saja",
+      "key": "A",
+      "reason": "Hanya Q menampilkan dua informasi yang diminta dalam teks. Ikon dan warna tidak memuat identitas tersebut, sedangkan R kurang nama pembuat.",
+      "bounded_model": "['Q']"
+    }
+  ]
+}

@@ -13,3 +13,15 @@
 2. ID soal, ID opsi, gambar dan cakupan dipertahankan; versi isi bertambah melalui penyuntingan native bank. [Bukti revisi](CURATION-HARD-20261117.json).
 3. [Naskah terkini](SOAL-DAN-PEMBAHASAN.md) dan [CSV terkini](impor.csv) memuat revisi tersebut. Catatan audit awal bersifat historis; hash terkini berada di `review.json` dan `import-receipt.json`.
 4. Soal penalaran yang belum dapat dibaca mandiri dapat dibacakan pendamping; jawaban pengetahuan tidak menggantikan pengamatan gerak praktik.
+
+
+<!-- language-review-20261204-40 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. Tidak ada perubahan media.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-40.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+5. Revisi mencakup tidur cukup dan teratur, jeda sesuai kebutuhan, air dan makanan, peralatan dan lingkungan, pengawasan, tanda berhenti, penyesuaian serta laporan kepada orang dewasa. Acuan [Panduan PJOK Fase A 2025](https://repositori.kemendikdasmen.go.id/33612/1/6.%20Panduan%20Mata%20Pelajaran%20PJOK.pdf), [CDC Sleep and Health](https://www.cdc.gov/healthy-schools/sleep/), [Kemenkes kebutuhan tidur anak](https://keslan.kemkes.go.id/view_artikel/3237/manfaat-tidur-siang-untuk-anak), [keselamatan anak CDC](https://www.cdc.gov/early-care/safety/index.html). Anjuran umum 9–12 jam per 24 jam khusus usia 6–12 tahun. Gambar asli nomor 71 digunakan untuk membaca keterangan pilihan tempat bermain. Anak melapor kepada pendamping, tidak mengobati cedera sendiri.

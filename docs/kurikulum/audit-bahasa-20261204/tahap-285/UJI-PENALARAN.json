@@ -1,0 +1,811 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+  "scope": "Independent semantic checks for all keys, original finite verifier rerun, general case invariants checked manually.",
+  "original_verifier_sha256": "f41b39826bca05bd7e114682d8dae738aa4368ad1fc2b3bef60b18a5a1aa37ee",
+  "records": [
+    {
+      "number": 61,
+      "id": 41962,
+      "key": "D",
+      "answer": "R 9 kupon, S 8 kupon; R lebih banyak satu",
+      "reason": "Subtract Q from P to identify circle3, triangle2; R3×3, S4×2.",
+      "finite_case": {
+        "result": [
+          [
+            [
+              3,
+              2
+            ]
+          ],
+          9,
+          8
+        ],
+        "expected": [
+          [
+            [
+              3,
+              2
+            ]
+          ],
+          9,
+          8
+        ]
+      }
+    },
+    {
+      "number": 62,
+      "id": 41964,
+      "key": "C",
+      "answer": "B: 7 dari 11, sedangkan A 5 dari 10.",
+      "reason": "A fraction1/2; B fraction7/11>1/2, even though both per-type comparisons favor A.",
+      "finite_case": {
+        "result": [
+          true,
+          true,
+          true
+        ],
+        "expected": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "number": 63,
+      "id": 41966,
+      "key": "C",
+      "answer": "2 kartu baru; total naik dari 14 menjadi 16.",
+      "reason": "Transfer3 gives A6/B8 total14; A must gain2, total16.",
+      "finite_case": {
+        "result": [
+          [
+            2
+          ],
+          [
+            14,
+            16
+          ]
+        ],
+        "expected": [
+          [
+            2
+          ],
+          [
+            14,
+            16
+          ]
+        ]
+      }
+    },
+    {
+      "number": 64,
+      "id": 41968,
+      "key": "A",
+      "answer": "1 sampai 2 catatan",
+      "reason": "Two middle values6 imply minimum25 beyond24; 1 or2 values >5 witnessed by examples.",
+      "finite_case": {
+        "result": [
+          1,
+          2
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "number": 65,
+      "id": 41970,
+      "key": "D",
+      "answer": "Q mempunyai sedikitnya satu kotak berisi 4; P belum tentu mempunyai kotak berisi tepat 5",
+      "reason": "Three Q at max3 sum9, so one4; P 4/6 satisfies without5.",
+      "finite_case": {
+        "result": [
+          true,
+          false
+        ],
+        "expected": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "number": 66,
+      "id": 41972,
+      "key": "A",
+      "answer": "8, 12, 10",
+      "reason": "One mismatch each with different K/L, shared M10; total30 selects8/12/10.",
+      "finite_case": {
+        "result": [
+          [
+            8,
+            12,
+            10
+          ]
+        ],
+        "expected": [
+          [
+            8,
+            12,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "number": 67,
+      "id": 41974,
+      "key": "D",
+      "answer": "7 kejadian.",
+      "reason": "First interval 5−2+new=8 gives5; second8−4+new=6 gives2.",
+      "finite_case": {
+        "result": [
+          [
+            5,
+            2
+          ],
+          7
+        ],
+        "expected": [
+          [
+            5,
+            2
+          ],
+          7
+        ]
+      }
+    },
+    {
+      "number": 68,
+      "id": 41976,
+      "key": "A",
+      "answer": "4 sampai 7 anak",
+      "reason": "Absence counts1/2/3 have union3–6; intersection present 10−union=4–7.",
+      "finite_case": {
+        "result": [
+          4,
+          7
+        ],
+        "expected": [
+          4,
+          7
+        ]
+      }
+    },
+    {
+      "number": 69,
+      "id": 41978,
+      "key": "D",
+      "answer": "5 tindakan.",
+      "reason": "A decrease2 requires exactly two A→C, B increase3 exactly three C→B; C ends1.",
+      "finite_case": {
+        "result": 5,
+        "expected": 5
+      }
+    },
+    {
+      "number": 70,
+      "id": 41980,
+      "key": "B",
+      "answer": "A terbaca 10 dan B 6; tukar kembali nama kedua batang.",
+      "reason": "Doubled height and doubled boxes per card cancel; only label swap remains.",
+      "finite_case": {
+        "result": {
+          "A": 10,
+          "B": 6
+        },
+        "expected": {
+          "A": 10,
+          "B": 6
+        }
+      }
+    },
+    {
+      "number": 71,
+      "id": 41982,
+      "key": "A",
+      "answer": "3 mengundurkan diri, 1 belum selesai II dan masih ikut, 3 sudah selesai II tetapi belum III.",
+      "reason": "Stage nested sets, 12−8=4 of whom3 withdrawn;8−5=3, total7.",
+      "finite_case": {
+        "result": [
+          3,
+          1,
+          3
+        ],
+        "expected": [
+          3,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "number": 72,
+      "id": 41984,
+      "key": "B",
+      "answer": "A menjadi empat gambar penuh, B tiga gambar penuh.",
+      "reason": "A2×6=12, B6+3=9; at scale3 need4 and3 full icons.",
+      "finite_case": {
+        "result": [
+          4,
+          3
+        ],
+        "expected": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "number": 73,
+      "id": 41986,
+      "key": "C",
+      "answer": "Q atau S dapat menjadi terbanyak sendirian; R tidak dapat sendirian, tetapi bisa ikut seri teratas",
+      "reason": "Q/S possibilities10/12,11/11,12/10. R11 ties only equal middle, never alone.",
+      "finite_case": {
+        "result": [
+          [
+            "Q",
+            "S"
+          ],
+          true,
+          false
+        ],
+        "expected": [
+          [
+            "Q",
+            "S"
+          ],
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "number": 74,
+      "id": 41988,
+      "key": "C",
+      "answer": "Q, R, P, S.",
+      "reason": "Correct R7; Q9 highest; R/P same7 and games2, R09.40 before P09.50.",
+      "finite_case": {
+        "result": [
+          "Q",
+          "R",
+          "P",
+          "S"
+        ],
+        "expected": [
+          "Q",
+          "R",
+          "P",
+          "S"
+        ]
+      }
+    },
+    {
+      "number": 75,
+      "id": 41990,
+      "key": "A",
+      "answer": "10",
+      "reason": "A12, D4, E8 fixed; B/C positions1/2, C right of B, B10.",
+      "finite_case": {
+        "result": [
+          10
+        ],
+        "expected": [
+          10
+        ]
+      }
+    },
+    {
+      "number": 76,
+      "id": 41992,
+      "key": "D",
+      "answer": "3, 2, 3.",
+      "reason": "Updates before cutoff only8 C,3 B,5 A; counts A1/5/7, B2/3,C4/6/8.",
+      "finite_case": {
+        "result": {
+          "A": 3,
+          "B": 2,
+          "C": 3
+        },
+        "expected": {
+          "A": 3,
+          "B": 2,
+          "C": 3
+        }
+      }
+    },
+    {
+      "number": 77,
+      "id": 41994,
+      "key": "A",
+      "answer": "3 sampai 7",
+      "reason": "8 pictured and7 on shelf among12; intersection at least3, at most7, attainable.",
+      "finite_case": {
+        "result": [
+          3,
+          7
+        ],
+        "expected": [
+          3,
+          7
+        ]
+      }
+    },
+    {
+      "number": 78,
+      "id": 41996,
+      "key": "D",
+      "answer": "Beni mungkin 17 atau 19 lembar; bisa satu di bawah atau satu di atas Adit, tetapi tidak sama",
+      "reason": "Two or three five-sheet packages give19 or21 before subtract2.",
+      "finite_case": {
+        "result": [
+          [
+            17,
+            19
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        "expected": [
+          [
+            17,
+            19
+          ],
+          [
+            -1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "number": 79,
+      "id": 41998,
+      "key": "D",
+      "answer": "Klaim cocok pada L, tetapi dibantah oleh K dan M; pembagian rata tidak membuktikan jumlah tiap anak.",
+      "reason": "K1/5 and M0 counterexamples; only L given all3; total/4 not individual evidence.",
+      "finite_case": {
+        "result": [
+          [
+            12,
+            false
+          ],
+          [
+            12,
+            true
+          ],
+          [
+            12,
+            false
+          ]
+        ],
+        "expected": [
+          [
+            12,
+            false
+          ],
+          [
+            12,
+            true
+          ],
+          [
+            12,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "number": 80,
+      "id": 42000,
+      "key": "A",
+      "answer": "3 catatan",
+      "reason": "Six 2-point baseline12; increase21−12=9 requires three 3-point differences.",
+      "finite_case": {
+        "result": [
+          3
+        ],
+        "expected": [
+          3
+        ]
+      }
+    },
+    {
+      "number": 81,
+      "id": 42002,
+      "key": "A",
+      "answer": "hari 4, sebanyak 6 buku",
+      "reason": "First two daily4,5; window totals recover remaining4,6,2; day4 max6.",
+      "finite_case": {
+        "result": [
+          [
+            4,
+            5,
+            4,
+            6,
+            2
+          ],
+          4
+        ],
+        "expected": [
+          [
+            4,
+            5,
+            4,
+            6,
+            2
+          ],
+          4
+        ]
+      }
+    },
+    {
+      "number": 82,
+      "id": 42004,
+      "key": "B",
+      "answer": "10 atau 16.",
+      "reason": "4,1,7,8 sums absolute differences3+6+1=10;4,7,1,8 gives3+6+7=16.",
+      "finite_case": {
+        "result": [
+          10,
+          16
+        ],
+        "expected": [
+          10,
+          16
+        ]
+      }
+    },
+    {
+      "number": 83,
+      "id": 42006,
+      "key": "A",
+      "answer": "5 orang",
+      "reason": "Pairwise counts sum7; triple participant counted three times, subtract two.",
+      "finite_case": {
+        "result": [
+          3,
+          2,
+          2,
+          1,
+          5
+        ],
+        "expected": [
+          3,
+          2,
+          2,
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "number": 84,
+      "id": 42008,
+      "key": "B",
+      "answer": "B2 juga boleh dipasangkan dengan G2.",
+      "reason": "Only G1 initially shared constraint; B2 G2 permits two disjoint triples.",
+      "finite_case": {
+        "result": [
+          1,
+          2
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "number": 85,
+      "id": 42010,
+      "key": "C",
+      "answer": "2 sampai 4 anak",
+      "reason": "One >=3 gives max4+4×2=12; five >=3 minimum15; witnesses2/4.",
+      "finite_case": {
+        "result": [
+          2,
+          4
+        ],
+        "expected": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "number": 86,
+      "id": 42012,
+      "key": "A",
+      "answer": "A tidak kalah jumlah dari tim lain, tetapi dapat seri dengan B",
+      "reason": "A minimum11, B maximum11, C maximum10. Correction A−1 B+1 gives tie.",
+      "finite_case": {
+        "result": [
+          true,
+          true
+        ],
+        "expected": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "number": 87,
+      "id": 42014,
+      "key": "A",
+      "answer": "4 dan 3; total 7",
+      "reason": "Subtract intersection3 from both lists, exclusive counts4 and3.",
+      "finite_case": {
+        "result": [
+          4,
+          3,
+          7
+        ],
+        "expected": [
+          4,
+          3,
+          7
+        ]
+      }
+    },
+    {
+      "number": 88,
+      "id": 42016,
+      "key": "D",
+      "answer": "5 lambang: satu kotak dan empat lingkaran",
+      "reason": "7+4×4=23; ≤3 maximum21, four icons total28−3k cannot23.",
+      "finite_case": {
+        "result": [
+          5,
+          4,
+          1
+        ],
+        "expected": [
+          5,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "number": 89,
+      "id": 42018,
+      "key": "B",
+      "answer": "2 dan 8.",
+      "reason": "P=11–14, Q=19–16 by total30; differences8,6,4,2.",
+      "finite_case": {
+        "result": [
+          2,
+          8
+        ],
+        "expected": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "number": 90,
+      "id": 42020,
+      "key": "D",
+      "answer": "2, 3, 1.",
+      "reason": "Subtract one minute; times0,9,10,10,19,20; half-open intervals give2/3/1.",
+      "finite_case": {
+        "result": [
+          2,
+          3,
+          1
+        ],
+        "expected": [
+          2,
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "number": 91,
+      "id": 42022,
+      "key": "C",
+      "answer": "2 gambar per panel; P 9 lembar/gambar, Q 10 lembar/gambar",
+      "reason": "Common icon count divides18 and20; greatest common divisor2.",
+      "finite_case": {
+        "result": 2,
+        "expected": 2
+      }
+    },
+    {
+      "number": 92,
+      "id": 42024,
+      "key": "A",
+      "answer": "B dan C",
+      "reason": "Observed weighted total49, swap B/C changes (5−3)(3−2)=+2; only swap hits51.",
+      "finite_case": {
+        "result": [
+          [
+            "B",
+            "C"
+          ]
+        ],
+        "expected": [
+          [
+            "B",
+            "C"
+          ]
+        ]
+      }
+    },
+    {
+      "number": 93,
+      "id": 42026,
+      "key": "D",
+      "answer": "ubah hari 3 menjadi 12",
+      "reason": "Decline between2/3 requires correcting either; day2 conflicting ranges; day3 intersects at12.",
+      "finite_case": {
+        "result": [
+          [
+            3,
+            12
+          ]
+        ],
+        "expected": [
+          [
+            3,
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "number": 94,
+      "id": 42028,
+      "key": "C",
+      "answer": "2, 4, 5.",
+      "reason": "Sum hidden=11, all distinct within1–5, only2+4+5.",
+      "finite_case": {
+        "result": [
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "expected": [
+          [
+            2,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "number": 95,
+      "id": 42030,
+      "key": "C",
+      "answer": "2 orang; akhir A 8/B 7/C 8",
+      "reason": "A−x and C+x equal atx2; B7 lower; other ties not top.",
+      "finite_case": {
+        "result": [
+          2
+        ],
+        "expected": [
+          2
+        ]
+      }
+    },
+    {
+      "number": 96,
+      "id": 42032,
+      "key": "C",
+      "answer": "belum pasti; susunan 2/2/3/3 memenuhi seluruh data tanpa ada 4",
+      "reason": "2+2+3+3=10 in1–4, no4; another valid distribution can have4.",
+      "finite_case": {
+        "result": [
+          true,
+          true
+        ],
+        "expected": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "number": 97,
+      "id": 42034,
+      "key": "D",
+      "answer": "2 paket U dan 2 paket V; 4 paket, tidak ada Q tersisa",
+      "reason": "14 cards cap4 packs; U2/V2 uses6 P6 Q, satisfies priority maximum and zero Q.",
+      "finite_case": {
+        "result": [
+          [
+            4,
+            0,
+            2,
+            2
+          ]
+        ],
+        "expected": [
+          [
+            4,
+            0,
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "number": 98,
+      "id": 42036,
+      "key": "C",
+      "answer": "2 kartu.",
+      "reason": "Two additional A gives6 vs B≤5,C≤3; one additional A can lose to B6.",
+      "finite_case": {
+        "result": 2,
+        "expected": 2
+      }
+    },
+    {
+      "number": 99,
+      "id": 42038,
+      "key": "C",
+      "answer": "ubah angka R menjadi 14 dan pertahankan judul",
+      "reason": "Included bonuses totals14/12/14; observed R10 alone discrepant.",
+      "finite_case": {
+        "result": [
+          [
+            3,
+            14
+          ]
+        ],
+        "expected": [
+          [
+            3,
+            14
+          ]
+        ]
+      }
+    },
+    {
+      "number": 100,
+      "id": 42040,
+      "key": "D",
+      "answer": "R+S: 21 kartu dengan 7 biru",
+      "reason": "R/S total21, blue7; only other total21 Q/T gives5, all larger infeasible.",
+      "finite_case": {
+        "result": [
+          [
+            21,
+            7,
+            [
+              "R",
+              "S"
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            21,
+            7,
+            [
+              "R",
+              "S"
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

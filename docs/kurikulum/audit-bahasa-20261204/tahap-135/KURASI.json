@@ -1,0 +1,62 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "bdf33eefabb2cf015577ed7d8addba3e43d581edc3c888cd083ac5e816681b6a",
+  "questions_read": 100,
+  "questions_reauthored": 78,
+  "questions_retained": 22,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "7640cca487283a3933c1183e91c7c4eeea7252f1c61f22ec8b41b1d52143a091",
+  "findings": "All 100 original prompts, options, keys and explanations read individually. 22 valid items retained;78 revised for natural dialogue, meaningful alternatives, distinguish proposal/choice/question/consent/implementation, fairness, changes in scope, evidence and conditional decisions. #72 makes alternative explicit via also, #80 separates preferences from adult safety checks, #87 AND/OR uses harmless display labels, #94 tool schedule and consent. Thirteen original cards retained and six new illustrations checked.",
+  "images": {
+    "source_image_references": 13,
+    "kept_numbers": [
+      3,
+      11,
+      17,
+      23,
+      32,
+      39,
+      45,
+      53,
+      61,
+      66,
+      72,
+      83,
+      94
+    ],
+    "new_numbers": [
+      62,
+      69,
+      74,
+      75,
+      79,
+      97
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "2642ba24ed51c22cb511933692cd9b98400c19aebd800dc658c9a5da4783d15f",
+    "media_source_sha256": "ae55b0db4ae2dfebf4caccade83dcd4b10855f02f8edc3467bd82c548e2600e1",
+    "media_native_sha256": "ce8bd8eaf63ccaee0dd1216ffb78ecb037169cf598c5f235a08d9518901c7994",
+    "media_design_sha256": "016de75c6f2b94a6b74adfdda115130301e04c23d80d73e53ec807179a4f2ed0",
+    "visual_review": "Original fictional dialogue cards viewed; six new illustrations viewed on two contact sheets: activity durations, sources for five needs, preference order, coupons/time changes, consent records, two versions. Source and native pixels identical. All old refs kept.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/pendidikan-pancasila.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33626/1/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Earlier stage25 Panduan Pendidikan Pancasila2025 lines240–244,1666–1700,1769–1800: Fase A Fase A values of Pancasila and family rules; musyawarah as explicit CP in Fase C. Local semester2 unit07 introductory context of sila4; original RESEARCH.md records official guide printed pp11–12 and46–47, grade2 textbook54–58 and UNICEF participation source. No abstract legal procedures.. Earlier official June2026 clarification only religious CP changes. Local sequence not national chapter mandate."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic dialogue and respectful participation;30 information, evidence, voting and decisions;40 finite constraints, conditions, versions, preference overlaps, fair process",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 78 revised and 22 retained without version change. No new questions.",
+    "Thirteen original dialogue-card references kept; six new illustrations. No original files removed.",
+    "Voting rules are fictional and not consensus by default. Silence is not consent; preferences do not override basic rights, permission or safety.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

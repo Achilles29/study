@@ -1,0 +1,46 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "1d4d0e9a119f2433576eef440695918b8369f76e0cc4b20a3cacc9337af8d50a",
+  "questions_read": 100,
+  "questions_reauthored": 77,
+  "questions_retained": 23,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "793823cad5fd5522559105672fd632bf80c895fcfb5f86f6c8a55f172654de80",
+  "findings": "Read all original stimulus, choices, keys, explanations. 77 revised for repetitive redaction, weak distractors, and ambiguity (#67/76) wherein a partial description could uniquely identify the object. 23 retained with specific reasons. Added plausible partial matches, visual description, precision of qualifiers, referent, and evidence limits, with concrete different task forms. Photos/sketches rather than unsafe sensory tests. Shared IDs grade4 and grade7 basic descriptive reading; wording stays within younger grade3 level and supports foundational comprehension in older scopes.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      22,
+      49,
+      63
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "40a20f09b0c5c9fad94daed75d5ff4c660c371acaff8bdcaf43739962f1f53d6",
+    "media_native_sha256": "8db3b03c0d8e353a68e88cf47c9d59c51e0cd897417e8cf0753a3713ecb8d2f6",
+    "media_design_sha256": "10de5c611de790edc9c41f60f13a33f8466ff3e54f92fb82c9913d964caaee8c",
+    "visual_review": "Three cards visually checked: white cup with top blue stripe, yellow box with blue lid and red bow on front, left box center green doll right ball. Native pixels compared.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/bahasa-indonesia.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33598/",
+    "guide_read": "Fase B grade3 semester1 unit2, original RESEARCH and prior official Bahasa Indonesia guide2025/CP046 context. Shared grade4 and grade7 entries preserved for descriptive-text foundational reading, no claim that grade3 tasks constitute full grade7 rigor."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct features and senses,30 distinguish and edit details;40 compare several constraints, referent scope, evaluate evidence and coherent descriptions",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing unique IDs reviewed; 160 additional shared source rows synchronized, not counted twice.",
+    "77 revisions, 23 retained; three new images.",
+    "Difficulty editorial, not empirical Olympiad calibration; independent writing requires practical assessment. Shared scopes preserved."
+  ]
+}

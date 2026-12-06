@@ -1,0 +1,48 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "56706fefd5222c58cfc0f7ec59dccda585ec45a291e8ce0778dc20519be62e30",
+  "questions_read": 100,
+  "questions_reauthored": 35,
+  "questions_retained": 65,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "6b83fa07809b0d64fbc091507d4e23a6e6aeae46e13e2dd23c5743917d591635",
+  "findings": "All100 source and final items individually read. 35 revised,65 retained. Pitch, rhythm, tempo, dynamics, timbre, accent, durations and rest, coordination and motif. Easy prompts use meaningful music alternatives rather than unrelated objects. #18 separates dynamics and pitch; #36 clarifies two short sounds in one beat; #62 clarifies stopping at onset9; #63/69/74/86/93 clarify full performances not ambiguous repeat count, #79 explicitly defines all durations; #80 checks exclusive beats; #94 exact duration per beat; #96 matches total and position of pause; #100 adjacent bell pairs. Six original diagrams, text legend for dot/dash. No original audio or imagery required, no copied melody/lyrics, no joint-source records.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      1,
+      2,
+      14,
+      39,
+      49,
+      74
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "5bf38718f2fe17e3b281ca7e80cdf9f8d83ab719257013a36c66be5593d9ff4c",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "52f1fc78bc8e5fea3daf304be164e46cd9d300b06b3152d40234e6a69ac38f3d",
+    "media_native_sha256": "b8271c2eac1d1cf45cd21af79bbc9f476449b9a031c13ba021cfbfcdc03e9fd4",
+    "media_design_sha256": "d518f00eda8a145d61cfee1ac0cd858ca6b415bc599f93b07f0eefe1c5c399a2",
+    "visual_review": "6 original beat timelines, pitch contour, duration and rhythm grids inspected; native pixels identical. Dot/dash legend explicit in prompts. No claim actual acoustic test.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/seni-musik.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+    "guide_read": "Original RESEARCH and 2025 BSKAP guide read 6 Dec2026 lines817–840,853–865 (Fase B printed25–26), pitch and rhythm through instrument/body, duration, foundational music vocabulary. Local semester1 unit1. MCQ assesses concepts/notation, actual listening and music performance need practice. No copyrighted lyrics or existing melody copied."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct musical concepts,30 pitch/time and applications,40 recurrence, motif variation, overlap, onset, constraint and finite sequence logic",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique SD3 IDs, no additional shared source rows.",
+    "Editorial difficulty; no empirical Olympiad calibration or practical music performance assessment."
+  ]
+}

@@ -18,3 +18,15 @@ Opsi dan pembahasan diperiksa konsistensinya dengan kunci; seluruh soal memakai 
 
 1. [Panduan Mata Pelajaran Seni Rupa Fase A–F, Pusat Kurikulum dan Pembelajaran, 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/18.%20Panduan%20Mata%20Pelajaran%20Seni%20Rupa.pdf).
 2. [Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran](https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf).
+
+
+<!-- language-review-20261204-51 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 13 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-51.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+5. Revisi membedakan tekstur visual dan ciri permukaan nyata, termasuk perbedaan halus, lembut, rata, dan kilap. Tiga belas diagram pola orisinal ditambahkan, satu kartu lama dipertahankan dengan pertanyaan baru yang merujuk isinya. Semua gambar diperiksa secara visual dan cocok piksel dengan penyimpanan native. Pemetaan soal mengikuti tag kesulitan ID asli. [Pemetaan](../../../../audit-bahasa-20261204/tahap-51/ORDERING.json), [desain gambar](../../../../audit-bahasa-20261204/tahap-51/MEDIA-DESIGN.json). Topik eksplorasi tekstur ini merupakan pengayaan dasar dalam kurikulum lokal, selaras dengan CP pengamatan dan eksplorasi alat/bahan Fase A, bukan klaim bab nasional yang berdiri sendiri. Rujukan [Panduan Seni Rupa 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/18.%20Panduan%20Mata%20Pelajaran%20Seni%20Rupa.pdf) dan [Panduan Guru Kelas I](https://repositori.kemendikdasmen.go.id/35940/1/Seni_Rupa_BG_KLS_I_Rev.pdf).

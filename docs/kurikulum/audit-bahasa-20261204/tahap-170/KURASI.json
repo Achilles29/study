@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "0a42d41565169ddc3801ee17330826f2720cfd10d836ce8b32ad38d903671329",
+  "questions_read": 100,
+  "questions_reauthored": 69,
+  "questions_retained": 31,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "8884f0a87832be82ba72e616c10adefcb0e78a51af5bbb6a383b21fdc0422426",
+  "findings": "All 100 originals and options, keys, explanations and original PNG individually examined. 69 revised,31 retained per ID. Avoid robotic absolutes and unrealistic distractors; classify by explicit consistent criteria, thresholds, overlapping and exclusive sets, complete coverage and unknown information. #21/#25/#45 read stated observation only, no experiment procedures or optimization. #40/#73/#78/#80/#89/#96/#98 use symbolic cards, no operational consequences. #31 distinguish neither from #10 both, #53 Venn overlap, #65 all possible intersections 0–3, #67 two negations, #73 priority yields3,2,1, #75 dual bounds and odd, #81 double-entry table, #86 four combinations vs six cards, #87 two equivalent valid pairs in one choice, #92 minimum three overlap, #94 union5/triple intersection C, #96 implication not converse, #100 partition checks. All subjects symbolic/recreational, no classification of real persons or sensitive characteristics.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      10,
+      31,
+      70
+    ],
+    "new_numbers": [
+      26,
+      35,
+      47,
+      53,
+      67,
+      73,
+      94
+    ],
+    "new_source_count": 7,
+    "retained_media_sha256": "2b7a0c7ffa32e92c10cc4cb97d8115537f01c76af998a5096d4a5714b923258f",
+    "media_source_sha256": "42a4f5132b03d3327ebc54caeb45f44ccaa38ead6af1ff7d959acf1a18dbef1a",
+    "media_native_sha256": "2c6533befab7e6131c956b353dc087443a8fe5a506a97d229130f80259881f23",
+    "media_design_sha256": "77e68cd93d20677fd12ddf8b7154bb7539b98a1f47060254c2a094f4bea2fc81",
+    "visual_review": "Original PNG and all seven new diagrams individually viewed. Venn regions #53/73 checked against condition; #26 closed triangle vs open three segments; source/native pixels match. No copied source art.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://nrich.maths.org/problems/carroll-diagrams",
+    "guide_read": "Local Fase A semester1 Unit2 and original RESEARCH.md read. Earlier source research NRICH Carroll Diagrams, https://nrich.maths.org/problems/venn-diagrams?tab=help, https://www.ncetm.org.uk/classroom-resources/cp-year-2-unit-7-shape/ for two criteria and simple shape reasoning; international pedagogy, not national standalone curriculum. Original small finite examples and drawings."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 criterion recognition;30 combined rules, unknowns, thresholds;40 finite constraints, exact/at-least membership, overlapping partitions, minimal paper data, condition and consistency",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,69 revised,31 retained. No new IDs.",
+    "Three original references and seven new static diagrams; source files preserved.",
+    "Examples fictional, paper categories or given observation labels only. No real-person profiling or material testing instructions.",
+    "Local enrichment, not standalone compulsory subject. Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

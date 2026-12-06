@@ -1,0 +1,49 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "d69e522fce5c27274d882335c7a81f9c854718668fa685fec39b69549a1df233",
+  "questions_read": 100,
+  "questions_reauthored": 26,
+  "questions_retained": 74,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "61b51129b4726108cd96e063ac70572dffb7217c658629df7472f3d9ef8e9947",
+  "findings": "All original 100 prompts, choices, keys, explanations and two original educational PNGs read. Revise unclear/unrelated distractors; preserve AI as fallible tool, limitations based on input and scope, evidence rather than confidence or apparent emotion, assistance and human oversight. #40/44 use public fictional book content; #51/65 stale catalog; #69 inconsistent fictional edition chronology; #72 correct summary scope; #84 intersection matrix; #89 distinguish changes in printed shape; #90 equal counts hide changed errors; #97 retest uncovered case. No private data, surveillance, voice impersonation instructions, cyber or offensive workflows.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      9,
+      39,
+      70
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      84,
+      90
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "1f45b3d54a53d771cc8041878bd58f54f7129b4e4eb3f76c9b65ab8f80f18889",
+    "detached_media_sha256": "b048de161e1a3339536859dc283d01e104bc08f0f6265fa5270c0a6f8e920d89",
+    "media_source_sha256": "a3afc4f042a400010f80d7925f39085c4b6eba8d820c1b208532f77170252071",
+    "media_native_sha256": "70cfc2e05fb2c0b5bb45bf4516a5be4cf6a592f77c45c7ff65895a5f6634a37d",
+    "media_design_sha256": "e9126fd6f5f0352b1e0b566bf9635fb8fc46b3012b1780b0576f01ebbb09192c",
+    "visual_review": "Original closed boxes with unknown contents and three stars read incorrectly as four then copied. New two-model intersection and two-version comparison matrices visually verified. Source/native pixels match, original files preserved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "https://dayofai.org/units/grade-1-learning-from-patterns",
+    "guide_read": "Fase A semester2 unit6, original RESEARCH, prior Day of AI Learning from Patterns and Digital Technologies Hub AI general Years1–2. General concept, no actual service use required, no claims all AI operates the same or feels like people."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 recognition and checking;30 compare outputs, source and scope;40 evidence constraints, set counts, contradiction, toy hypotheses and evaluation",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,26 revised,74 retained. No new IDs.",
+    "Three original refs kept and two new diagrams. Files preserved.",
+    "Difficulty editorial, not empirical Olympiad calibration. Benign AI literacy only."
+  ]
+}

@@ -33,31 +33,31 @@
         <div class="stage-shell" id="stage-shell">
           <div class="stage-bar"><span><i class="live-dot"></i><b id="location-label">RUMAH PINTAR</b><span class="stage-separator">/</span><span id="lighting-label">SENJA</span></span><div class="format-switch" role="group" aria-label="Rasio video"><button data-format="landscape" class="selected" aria-pressed="true">16:9</button><button data-format="portrait" aria-pressed="false">9:16</button><button data-format="square" aria-pressed="false">1:1</button></div></div>
           <div class="canvas-wrap" id="canvas-wrap"><canvas id="stage" width="1280" height="720" aria-label="Panggung 3D Rumah Pintar dengan kelima maskot, Bima dan Nara"></canvas><div id="loading" class="loading"><span class="loading-orbit">✦</span><h2>Membuka Rumah Pintar</h2><p>Menyiapkan panggung untuk tujuh sahabat…</p></div><div class="scene-pill" id="scene-pill">01 <span>/</span> 09</div><button class="stage-explore" id="explore"><svg><use href="#i-expand"/></svg><span>Jelajahi dunia</span></button></div>
-          <div class="transport"><button id="play" class="play-button" aria-label="Putar episode" disabled><svg><use href="#i-play"/></svg></button><button id="restart" class="icon-button" aria-label="Ulang dari awal"><svg><use href="#i-reset"/></svg></button><span class="time" id="time">00:00 <span>/ 01:06</span></span><input id="scrubber" type="range" min="0" max="66" step="0.01" value="0" aria-label="Posisi episode"><button id="sound" class="icon-button" aria-label="Matikan suara" aria-pressed="true"><svg><use href="#i-volume"/></svg></button><button id="fullscreen" class="icon-button" aria-label="Layar penuh"><svg><use href="#i-expand"/></svg></button></div>
+          <div class="transport"><button id="play" class="play-button" aria-label="Putar episode" disabled><svg><use href="#i-play"/></svg></button><button id="restart" class="icon-button" aria-label="Ulang dari awal"><svg><use href="#i-reset"/></svg></button><span class="time" id="time">00:00 <span>/ —</span></span><input id="scrubber" type="range" min="0" max="0" step="0.01" value="0" aria-label="Posisi episode"><button id="sound" class="icon-button" aria-label="Matikan suara" aria-pressed="true"><svg><use href="#i-volume"/></svg></button><button id="fullscreen" class="icon-button" aria-label="Layar penuh"><svg><use href="#i-expand"/></svg></button></div>
         </div>
-        <div class="timeline-heading"><h2>Alur cerita <span>09 adegan</span></h2><span id="timeline-hint">Pilih adegan untuk melompat</span></div>
+        <div class="timeline-heading"><h2>Alur cerita <span id="scene-count">09 adegan</span></h2><span id="timeline-hint">Pilih adegan untuk melompat</span></div>
         <div class="timeline" id="timeline" aria-label="Adegan episode"></div>
         <div class="cast-heading"><h2>Temui para sahabat</h2><span>Lima maskot resmi + dua teman baru</span></div><div class="cast-strip" id="cast-strip"></div>
       </section>
       <aside class="inspector" aria-label="Pengaturan studio">
-        <div class="episode-label"><span class="tiny-star">✦</span> CERITA PERDANA <span class="number">001</span></div>
-        <h2 class="episode-title">Diskon kok<br><em>tidak sama?</em></h2>
-        <p class="episode-description">Bima yakin 50% + 20% berarti diskon 70%. Para sahabat punya cara seru untuk membuktikannya.</p>
+        <div class="episode-label"><span class="tiny-star">✦</span> CERITA PILIHAN <span class="number">001</span></div>
+        <h2 id="episode-title" class="episode-title">Diskon kok<br><em>tidak sama?</em></h2>
+        <p id="episode-summary" class="episode-description">Bima yakin 50% + 20% berarti diskon 70%. Para sahabat punya cara seru untuk membuktikannya.</p>
         <div class="episode-tags"><span>Matematika sehari-hari</span><span id="duration-tag">31 detik</span></div>
         <div class="inspector-divider"></div>
         <div class="selected-label"><span id="selection-kind">ADEGAN TERPILIH</span><b id="shot-number">01 / 09</b></div>
         <div class="speaker-info"><div id="speaker-avatar" class="speaker-avatar"></div><div><strong id="speaker-name">Bima</strong><span id="speaker-trait">Si pencoba</span></div><span class="speaker-spark">✧</span></div>
         <p id="dialogue" class="dialogue">“Diskon lima puluh persen, tambah dua puluh persen. Jadi tujuh puluh persen?”</p>
-        <div class="voice-strip"><span>Suara Indonesia <small>Dialog baru · jeda &amp; reaksi</small></span><button id="voice-preview" type="button"><svg><use href="#i-volume"/></svg> Dengar</button></div>
-        <label class="control-label" for="camera">Sudut kamera</label><select id="camera"><option value="auto">Sinematik otomatis</option><option value="wide">Seluruh panggung</option><option value="close">Dekat dengan tokoh</option><option value="top">Dari atas</option><option value="eye">Setinggi mata · 22 mm</option></select>
-        <label class="control-label" for="gesture">Gerakan tokoh</label><select id="gesture"><option value="idle">Santai & bernapas</option><option value="wave">Menyapa</option><option value="point">Menunjuk & menjelaskan</option><option value="think">Berpikir</option><option value="celebrate">Aha! Aku paham</option><option value="walk">Langkah di tempat</option></select>
+        <div class="voice-strip"><span>Suara Indonesia <small>Dialog · akting &amp; reaksi</small></span><button id="voice-preview" type="button"><svg><use href="#i-volume"/></svg> Dengar</button></div>
+        <p id="scene-purpose" class="modal-copy"></p><label class="control-label" for="expression">Ekspresi</label><select id="expression"><option value="directed">Sesuai adegan</option><option value="neutral">Netral</option><option value="curious">Penasaran</option><option value="doubt">Ragu</option><option value="surprised">Terkejut</option><option value="thinking">Berpikir</option><option value="understood">Paham</option><option value="happy">Senang</option><option value="disappointed">Kecewa ringan</option></select><label class="control-label" for="camera">Sudut kamera</label><select id="camera"><option value="directed">Rencana adegan</option><option value="two">Percakapan berdua</option><option value="reaction">Reaksi tokoh</option><option value="detail">Detail demonstrasi</option><option value="auto">Sinematik otomatis</option><option value="wide">Seluruh panggung</option><option value="close">Dekat dengan tokoh</option><option value="top">Dari atas</option><option value="eye">Setinggi mata · 22 mm</option></select>
+        <label class="control-label" for="gesture">Gerakan tokoh</label><select id="gesture"><option value="directed">Akting sesuai dialog</option><option value="idle">Santai & bernapas</option><option value="wave">Menyapa</option><option value="point">Menunjuk & menjelaskan</option><option value="think">Berpikir</option><option value="celebrate">Aha! Aku paham</option></select>
         <div class="light-row"><span><svg><use href="#i-sun"/></svg> Suasana</span><div class="segmented"><button id="sunset" class="selected" aria-pressed="true">Senja</button><button id="night" aria-pressed="false">Malam</button></div></div>
         <div class="inspector-divider"></div>
         <button id="export" class="primary" disabled><svg><use href="#i-download"/></svg> Buat video MP4 <span>↗</span></button>
         <div class="secondary-actions"><button id="snapshot"><svg><use href="#i-camera"/></svg> Ambil foto</button><button id="recipe">Skenario <svg><use href="#i-chevron"/></svg></button></div>
         <button id="cinema-photo" class="cinema-photo">✦ Foto sinematik <small>Pantulan cahaya · PNG</small></button>
         <p class="export-note">Suara, musik & subtitle ikut dalam video.<br>Render di perangkatmu, tanpa kredit video AI.</p>
-        <a class="ready-pilot" href="assets/video/project-pintar-diskon-portrait.mp4?v=3" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg><span>Tonton pilot yang sudah jadi<small id="pilot-duration">31 detik · vertikal · 480p</small></span><span>↗</span></a>
+        <a class="ready-pilot" href="assets/video/project-pintar-diskon-portrait.mp4?v=3" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg><span>Video arsip edisi 03<small id="pilot-duration">31 detik · vertikal · 480p</small></span><span>↗</span></a>
       </aside>
     </div>
     <footer><a class="back-admin" href="../kelola">← Pengelola</a><span><i></i> Dibuat untuk rasa ingin tahu.</span><span>Belajar · Coba · Pahami <b>✦</b></span></footer>
@@ -65,7 +65,7 @@
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <dialog id="modal"><button class="modal-close" aria-label="Tutup">×</button><div id="modal-body"></div></dialog>
   <input type="file" id="recipe-file" accept="application/json,.json" hidden>
-  <script type="module" src="assets/studio.js"></script>
+  <script type="module" src="assets/studio-v5.js"></script>
   <noscript>Aktifkan JavaScript untuk membuka studio animasi. Fitur belajar tetap tersedia di <a href="../">Project Pintar</a>.</noscript>
 </body>
 </html>

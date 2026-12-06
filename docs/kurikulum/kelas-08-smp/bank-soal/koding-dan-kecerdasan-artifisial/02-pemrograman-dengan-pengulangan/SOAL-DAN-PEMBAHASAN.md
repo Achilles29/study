@@ -1,666 +1,668 @@
-# Pemrograman dengan pengulangan — kelas 8 SMP
+# Pemrograman dengan pengulangan — naskah sinkron
 
-## 1. Mudah
+42 dari 100 baris materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Aturan kartu: kartu merah mendapat cap bintang, warna lain tidak. Kartu yang dibuka berwarna merah. Tindakan yang mengikuti aturan ialah ...
+## 1. Mudah — ID 33442
 
-A. mengganti warna kartu dahulu
-B. memberi cap hanya jika bentuknya bulat meski tidak ada syarat bentuk
-C. memberi cap bintang
-D. menolak cap karena bukan biru
+Di meja percobaan ada kartu bintang merah dan biru. Hanya kartu merah yang diberi cap angka 1. Nia mengambil satu kartu merah. Apa yang harus ia lakukan?
 
-**Kunci: C.** Kondisi yang diperiksa hanya warna merah. Kartu memenuhi kondisi itu, sehingga tindakan yang ditetapkan dijalankan tanpa menambah syarat bentuk.
+- **A.** Beri cap angka 0.
+- **B.** Simpan kartu tanpa cap.
+- **C.** Beri cap angka 1.
+- **D.** Ganti kartu dengan kartu biru.
 
-## 2. Mudah
+**Kunci: C.** Warna kartu yang diambil memenuhi syarat merah. Karena itu tindakan memberi cap angka 1 berlaku.
 
-Dalam permainan, pintu bergambar boleh dilalui hanya jika kuncinya tersedia. Kunci belum ditemukan. Pintu itu ...
+## 2. Mudah — ID 33444
 
-A. harus dianggap memiliki kunci meski belum ditemukan
-B. belum boleh dilalui menurut aturan
-C. langsung boleh dilalui karena gambarnya menarik
-D. boleh dilalui asalkan jumlah pemain genap tanpa aturan itu
+Dalam permainan susun bentuk, dua keping boleh dicocokkan hanya jika tepinya sama panjang. Keping pertama bertajuk 4 cm dan kedua 5 cm. Keputusan yang tepat ialah ... .
 
-**Kunci: B.** Syarat kunci belum terpenuhi. Menambah alasan yang tidak ada pada petunjuk tidak menggantikan syarat yang ditentukan.
+- **A.** boleh dipasangkan karena keduanya lebih pendek dari 6 cm
+- **B.** belum boleh dipasangkan karena panjang berbeda
+- **C.** boleh dipasangkan karena selisihnya hanya 1 cm
+- **D.** belum boleh dipasangkan karena semua keping harus 5 cm
 
-## 3. Mudah
+**Kunci: B.** Syaratnya kesamaan panjang, bukan selisih kecil atau batas panjang tertentu. Empat dan lima berbeda.
 
-“Jika gambar berbentuk lingkaran, letakkan di baki A; selain itu di baki B.” Gambar segitiga masuk ...
+## 3. Mudah — ID 33446
 
-A. tidak ada baki meski aturan menyediakan pilihan lain
-B. baki B
-C. kedua baki sekaligus
-D. baki A
+Pada kartu alat tulis, simbol pensil berarti masuk baki kiri; semua gambar selain pensil masuk baki kanan. Kartu penghapus diletakkan di ... .
 
-**Kunci: B.** Segitiga bukan lingkaran, sehingga mengikuti cabang selain itu. Dua cabang itu memilih satu tempat berdasarkan bentuk.
+- **A.** baki kiri
+- **B.** baki kanan
+- **C.** kedua baki
+- **D.** tempat di luar kedua baki
 
-## 4. Mudah
+**Kunci: B.** Penghapus bukan pensil sehingga mengikuti cabang kedua, yang mencakup seluruh gambar lainnya.
 
-Untuk mengambil stiker, kartu harus merah DAN bergambar bintang. Kartu merah bergambar bulan. Apakah syarat lengkapnya terpenuhi?
+## 4. Mudah — ID 33448
 
-A. sudah, karena setiap gambar berarti bintang
-B. belum, karena kartu merah selalu dilarang
-C. sudah, karena merah saja cukup
-D. belum, karena gambar bukan bintang
+Sebuah label menerima stiker hanya jika memiliki huruf K dan angka 2. Label bertuliskan K–3. Mengapa belum mendapat stiker?
 
-**Kunci: D.** Kata dan meminta kedua syarat bersamaan. Warna sudah cocok, tetapi gambar belum, sehingga belum boleh mengambil stiker.
+- **A.** Hanya syarat angka yang terpenuhi.
+- **B.** Kedua syarat terpenuhi.
+- **C.** Kedua syarat gagal.
+- **D.** Hanya syarat huruf yang terpenuhi.
 
-## 5. Mudah
+**Kunci: D.** Label memiliki K tetapi angka yang tertulis 3, bukan 2. Satu syarat benar belum memenuhi gabungan dan.
 
-Di permainan ini, peserta boleh masuk jika membawa kartu A ATAU kartu B, termasuk jika membawa keduanya. Raka membawa B saja. Ia ...
+## 5. Mudah — ID 33450
 
-A. harus membuang B dahulu tanpa ketentuan itu
-B. tidak boleh karena B selalu dilarang
-C. tidak boleh karena harus membawa A juga
-D. boleh masuk
+Untuk mengambil satu keping permainan, anak boleh menyerahkan kupon bulat, kupon kotak, atau keduanya. Dani memiliki satu kupon kotak saja. Berdasarkan ketentuan itu ... .
 
-**Kunci: D.** Aturan menerima sedikitnya satu dari dua jenis kartu. B saja sudah memenuhi; kata atau pada soal secara jelas juga mengizinkan keduanya.
+- **A.** ia harus menambah satu kupon bulat
+- **B.** ia hanya boleh memperoleh keping jika tidak membawa kupon
+- **C.** ia mendapat dua keping karena membawa kupon kotak
+- **D.** ia dapat mengambil satu keping
 
-## 6. Mudah
+**Kunci: D.** Sedikitnya satu dari dua jenis kupon sudah cukup. Kupon kotak sendiri memenuhi kondisi; hadiah yang disebut satu keping.
 
-Sebuah mesin mainan menyalakan lampu jika tombol ditekan. Tombol sedang tidak ditekan. Aturan yang hanya menyebut kondisi itu belum memberi perintah tentang ...
+## 6. Mudah — ID 33452
 
-A. tindakan ketika tombol tidak ditekan
-B. apa yang dilakukan saat tombol ditekan
-C. bahwa tombol termasuk kondisi
-D. bahwa lampu adalah hasil tindakan saat kondisi terpenuhi
+Model lampu kertas memiliki instruksi “jika simbol X tampak, letakkan lingkaran kuning”. Saat simbol X tidak tampak, apa yang dapat disimpulkan dari instruksi itu?
 
-**Kunci: A.** Ada perintah untuk keadaan ditekan, tetapi belum ada cabang selain itu. Tidak boleh menambahkan sendiri perintah mematikan atau menyalakan ketika syarat tidak terpenuhi.
+- **A.** Tindakan untuk keadaan tanpa X belum ditentukan.
+- **B.** Lingkaran kuning tetap harus diletakkan.
+- **C.** Lingkaran kuning pasti harus disingkirkan.
+- **D.** Lingkaran hijau pasti harus diletakkan.
 
-## 7. Mudah
+**Kunci: A.** Instruksi hanya menetapkan tindakan ketika X tampak. Untuk keadaan lain diperlukan cabang tambahan jika tindakan tertentu diinginkan.
 
-Petunjuk berbunyi “ambil kartu yang BUKAN biru”. Kartu merah boleh diambil karena ...
+## 7. Mudah — ID 33454
 
-A. merah tidak termasuk biru
-B. aturan meminta hanya bentuk tanpa warna
-C. semua warna otomatis biru
-D. merah selalu sama dengan biru
+Kartu yang bertuliskan selain A akan diletakkan pada baki Q. Kartu B, A, C tersedia. Mana yang dapat masuk Q?
 
-**Kunci: A.** Bukan membalik pemeriksaan warna biru. Merah memenuhi syarat tidak biru, tanpa memerlukan dugaan tentang bentuk.
+- **A.** B dan C
+- **B.** A dan B
+- **C.** A dan C
+- **D.** A saja
 
-## 8. Mudah
+**Kunci: A.** Selain A mencakup B dan C, tetapi tidak mencakup A sendiri.
 
-Aturan batas: angka paling sedikit 5 mendapat tanda. Angka 5 sendiri ...
+## 8. Mudah — ID 33456
 
-A. mendapat dua tanda karena tepat batas
-B. mendapat tanda
-C. tidak diperiksa karena batas selalu dilewati
-D. tidak mendapat tanda karena harus lebih besar dari 5
+Permainan meminta menara yang terdiri dari sedikitnya lima balok. Tiga menara tingginya 4, 5, dan 6 balok. Menara yang memenuhi syarat ialah ... .
 
-**Kunci: B.** Paling sedikit 5 mencakup 5 dan semua angka yang lebih besar. Ini berbeda dari lebih dari 5 yang tidak mencakup 5.
+- **A.** 4 dan 5 balok
+- **B.** 5 dan 6 balok
+- **C.** 6 balok saja
+- **D.** 4 balok saja
 
-## 9. Mudah
+**Kunci: B.** Sedikitnya lima berarti lima atau lebih. Menara empat balok belum mencapai batas.
 
-Kartu bernomor kurang dari 4 masuk baki kecil. Nomor mana memenuhi?
+## 9. Mudah — ID 33458
 
-A. 4
-B. 3
-C. 6
-D. 5
+Benda dengan panjang kurang dari 8 cm masuk kotak A. Panjang empat benda 6 cm, 8 cm, 9 cm, 10 cm. Mana yang masuk A?
 
-**Kunci: B.** Kurang dari 4 berarti di bawah 4, sehingga 3 memenuhi. Angka 4 tepat batas tetapi bukan kurang dari dirinya sendiri.
+- **A.** 8 cm
+- **B.** 6 cm
+- **C.** 9 cm
+- **D.** 10 cm
 
-## 10. Mudah
+**Kunci: B.** Enam berada di bawah delapan. Panjang delapan tepat pada batas dan tidak memenuhi kata kurang dari.
 
-Syarat permainan ialah membawa pensil dan penghapus. Lani membawa keduanya. Kesimpulan sesuai aturan ialah ...
+## 10. Mudah — ID 33460
 
-A. syarat tidak dapat dipenuhi oleh siapa pun
-B. kedua syarat perlengkapan terpenuhi
-C. penghapus membuat pensil tidak dihitung
-D. hanya satu syarat terpenuhi karena satu anak membawa dua benda
+Kartu poster harus berbingkai dan memiliki judul. P sudah berbingkai dan berjudul; Q hanya berjudul; R hanya berbingkai. Kartu mana lengkap?
 
-**Kunci: B.** Pensil serta penghapus tersedia pada anak yang sama, sehingga gabungan dan terpenuhi. Banyak benda tidak berubah menjadi satu syarat saja karena pemiliknya satu orang.
+- **A.** Q
+- **B.** P
+- **C.** R
+- **D.** Q dan R bersama
 
-## 11. Mudah
+**Kunci: B.** P memenuhi kedua syarat pada satu kartu. Q dan R masing-masing masih kurang satu bagian.
 
-Pada papan, jalur kanan dipilih jika kartu berbintang; jalur kiri dipilih jika tidak. Kartu tanpa bintang mengarah ke ...
+## 11. Mudah — ID 33462
 
-A. jalur kiri
-B. jalur kanan
-C. jalan ke depan yang tidak disebut
-D. dua jalur serentak
+Bidak mendapat panah ↑ jika kartu memuat huruf A, dan panah → jika tidak memuat A. Kartu bertuliskan B. Panah yang dipilih ... .
 
-**Kunci: A.** Cabang kedua berlaku ketika kondisi berbintang tidak terpenuhi. Aturan sudah memberi pilihan untuk kedua keadaan.
+- **A.** →
+- **B.** ↑
+- **C.** ↑ dan →
+- **D.** ↓
 
-## 12. Mudah
+**Kunci: A.** Huruf B tidak memuat A. Kondisi pertama salah, sehingga panah ke kanan dipilih.
 
-Tanda centang hanya diberikan pada kartu yang bersih. Kartu P terkena noda. Pemeriksa perlu ...
+## 12. Mudah — ID 33464
 
-A. mengubah arti bersih menjadi bernoda tanpa kesepakatan
-B. tidak memberi centang pada P menurut syarat itu
-C. memberi centang agar semua kartu terlihat sama
-D. memberi dua centang karena ada noda
+Kartu angka akan diberi lingkaran jika belum pernah dicap. Pada kartu 4 sudah ada satu cap. Berdasarkan aturan itu, pemeriksa ... .
 
-**Kunci: B.** Kartu bernoda tidak memenuhi syarat bersih yang ditetapkan. Keinginan meratakan tanda tidak mengubah keadaan kartu atau aturan.
+- **A.** menambahkan satu lingkaran
+- **B.** tidak menambahkan lingkaran
+- **C.** menambahkan dua lingkaran
+- **D.** menghapus semua angka pada kartu
 
-## 13. Mudah
+**Kunci: B.** Kartu 4 sudah dicap, jadi syarat belum pernah dicap tidak terpenuhi. Aturan tidak meminta mengubah angka atau menghapus cap.
 
-Untuk memilih buku pada permainan, aturan menyebut “sampul hijau DAN lebih dari 10 halaman”. Buku hijau berisi 12 halaman. Buku itu ...
+## 13. Mudah — ID 33466
 
-A. gagal karena hijau bertentangan dengan syarat sampul
-B. gagal karena 12 bukan lebih dari 10
-C. memenuhi kedua syarat
-D. hanya memenuhi syarat halaman karena sampul tidak dihitung
+Sebuah buku permainan dipilih bila berwarna hijau dan memiliki lebih dari sepuluh halaman. Pilihannya ialah P hijau 10 halaman, Q hijau 12 halaman, R biru 12 halaman. Buku mana cocok?
 
-**Kunci: C.** Warna hijau cocok, dan 12 lebih besar daripada 10. Dua syarat diperiksa terpisah sebelum digabungkan dengan dan.
+- **A.** P dan Q
+- **B.** Q dan R
+- **C.** Q saja
+- **D.** R saja
 
-## 14. Mudah
+**Kunci: C.** P memiliki warna yang tepat tetapi hanya sepuluh halaman, R tidak hijau. Q memenuhi warna dan jumlah halaman.
 
-Kartu boleh masuk baki jika bernomor 2 atau 4; hanya salah satu nomor tertulis pada tiap kartu. Kartu nomor 3 ...
+## 14. Mudah — ID 33468
 
-A. memenuhi karena semua nomor kecil boleh
-B. tidak memenuhi aturan masuk
-C. harus dianggap 4 saat diperiksa
-D. memenuhi karena berada di antara 2 dan 4
+Empat kotak bernomor 2,3,4,5. Hanya nomor 2 atau 4 boleh diberi penanda. Kotak yang berlabel 3 ... .
 
-**Kunci: B.** Daftar angka yang diizinkan bukan rentang dari 2 sampai 4. Angka 3 tidak termasuk dua pilihan yang disebut.
+- **A.** diberi penanda karena berada antara 2 dan 4
+- **B.** tidak diberi penanda
+- **C.** diberi penanda karena kurang dari 4
+- **D.** diberi penanda karena bernomor ganjil
 
-## 15. Mudah
+**Kunci: B.** Daftar dua nomor berbeda dari rentang 2–4. Nomor 3 tidak termasuk 2 atau 4.
 
-Syarat “tidak memakai pita” berlaku pada kotak hadiah. Kotak tanpa pita tetapi memakai stiker ...
+## 15. Mudah — ID 33470
 
-A. gagal karena setiap stiker dianggap pita
-B. tetap memenuhi syarat yang disebut
-C. gagal karena syarat melarang semua hiasan
-D. memenuhi hanya jika kotaknya kosong, meski tidak disyaratkan
+Petunjuk memilih kartu yang tidak bergaris. Ada kartu bergambar bintang tanpa garis, kartu lingkaran bergaris, dan kartu bintang bergaris. Mana yang dipilih?
 
-**Kunci: B.** Larangan hanya mengenai pita, bukan semua hiasan atau isi. Membaca kondisi perlu menjaga batas yang benar-benar dinyatakan.
+- **A.** lingkaran bergaris
+- **B.** bintang tanpa garis
+- **C.** bintang bergaris
+- **D.** kedua kartu bergaris
 
-## 16. Mudah
+**Kunci: B.** Yang diperiksa adalah ada tidaknya garis. Gambar bintang atau lingkaran bukan syarat tambahan.
 
-Aturan cap: bila jumlah kancing genap, gunakan cap bulat; bila ganjil, cap kotak. Ada 6 kancing. Cap yang dipilih ...
+## 16. Mudah — ID 33472
 
-A. kotak
-B. keduanya karena 6 lebih dari satu
-C. bulat
-D. tidak ada karena 6 bukan jumlah kancing
+Jika nomor pada kartu genap, beri warna biru; jika ganjil, beri warna kuning. Warna untuk kartu 7 adalah ... .
 
-**Kunci: C.** Enam dapat dipasangkan dua-dua tanpa sisa, sehingga genap. Cabang genap memilih cap bulat, bukan menilai apakah jumlahnya besar atau kecil.
+- **A.** biru
+- **B.** biru dan kuning
+- **C.** kuning
+- **D.** tanpa warna
 
-## 17. Mudah
+**Kunci: C.** Tujuh tidak habis dibagi dua, sehingga ganjil. Cabang ganjil menentukan warna kuning.
 
-Sebuah syarat berbunyi “warna merah”. Yang perlu diamati untuk menentukan benar atau salahnya ialah ...
+## 17. Mudah — ID 33474
 
-A. warna benda yang diperiksa
-B. urutan hari tanpa melihat bendanya
-C. nama teman yang memegangnya saja
-D. jumlah kata pada petunjuk saja
+Kartu akan dimasukkan ke kelompok “tinggi lebih dari 10 cm”. Alat apa yang membantu memutuskan dengan tepat?
 
-**Kunci: A.** Bukti perlu berkaitan dengan ciri yang diuji. Siapa pemegang benda atau banyak kata petunjuk tidak dengan sendirinya menentukan warna.
+- **A.** penggaris untuk mengukur tingginya
+- **B.** timbangan untuk mengukur beratnya
+- **C.** jam untuk mencatat waktu
+- **D.** pensil untuk menghitung jumlah huruf
 
-## 18. Mudah
+**Kunci: A.** Kondisi ditentukan oleh tinggi. Penggaris memberi ukuran panjang yang diperlukan untuk membandingkan dengan 10 cm.
 
-Satu aturan memilih gambar kecil; aturan lain memilih gambar besar. Mengapa dua aturan itu perlu dijelaskan sebelum dipakai bersama?
+## 18. Mudah — ID 33476
 
-A. agar semua gambar dianggap memiliki ukuran sama
-B. agar tidak ada gambar yang pernah diperiksa
-C. agar nama pembuat menggantikan pemeriksaan ukuran
-D. agar jelas ukuran batas dan cara memilih jika aturan tidak cocok sekaligus
+Petunjuk memilah kartu “besar” ke baki A dan “kecil” ke baki B. Dua teman tidak sepakat apakah kartu 6 cm termasuk besar atau kecil. Hal apa yang masih perlu ditentukan?
 
-**Kunci: D.** Kondisi perlu arti yang dapat diuji. Batas ukuran dan hubungan dua pilihan menghindari pelaksana memakai tafsiran berbeda.
+- **A.** warna baki A dan B
+- **B.** jumlah teman yang memegang kartu
+- **C.** urutan nama pembuat kartu
+- **D.** batas ukuran yang membedakan dua kelompok
 
-## 19. Mudah
+**Kunci: D.** Besar dan kecil harus memiliki batas yang dapat diuji agar satu ukuran tidak ditafsirkan berbeda. Warna baki dan nama pembuat tidak menetapkan batas.
+
+## 19. Mudah — ID 33478
 
 Di kotak hanya ada kartu merah atau biru. Jika bukan merah, kartu itu pasti ...
 
-A. biru
-B. merah sekaligus biru
-C. tanpa warna apa pun
-D. hijau
+- **A.** biru
+- **B.** merah sekaligus biru
+- **C.** tanpa warna apa pun
+- **D.** hijau
 
 **Kunci: A.** Dua kemungkinan warna sudah dibatasi. Mengeluarkan merah menyisakan biru; kesimpulan ini bergantung pada batas hanya dua warna pada soal.
 
-## 20. Mudah
+## 20. Mudah — ID 33480
 
-Pemain mendapat tiket jika dua kotak pemeriksaan sama-sama tercentang. Baru kotak pertama tercentang. Yang masih perlu diketahui ialah ...
+Sebuah label dinyatakan lengkap apabila terdapat judul dan nomor. Dari jauh, judul terlihat; bagian nomor tertutup kertas. Apa yang masih perlu diperiksa?
 
-A. apakah kertas tiket berwarna tertentu tanpa syarat itu
-B. apakah kotak kedua juga tercentang
-C. apakah nama pemain memiliki dua huruf
-D. apakah kotak pertama bisa dihitung dua kali
+- **A.** apakah judul ditulis dengan warna merah
+- **B.** apakah nomor juga ada
+- **C.** apakah kertas penutup lebih besar dari label
+- **D.** apakah judul bisa dihitung dua kali
 
-**Kunci: B.** Satu tanda tidak menggantikan tanda pada syarat kedua. Yang relevan ialah status pemeriksaan yang belum diketahui.
+**Kunci: B.** Judul sudah dipastikan ada. Status nomor belum diketahui dan diperlukan untuk menentukan kelengkapan.
 
-## 21. Mudah
+## 21. Mudah — ID 33482
 
-“Jika kartu memiliki angka 7, tepuk satu kali; selain itu diam.” Kartu bernomor 8 menghasilkan ...
+Ketuk meja sekali ketika kartu angka 7 muncul; pada angka lain, diam. Kartu 8 muncul. Tindakan yang tepat ... .
 
-A. delapan tepuk
-B. satu tepuk
-C. dua tepuk
-D. diam
+- **A.** ketuk sekali
+- **B.** ketuk delapan kali
+- **C.** ketuk tujuh kali
+- **D.** diam
 
-**Kunci: D.** Kondisi memeriksa kesamaan dengan 7, bukan besar-kecil angka. Karena 8 tidak sama dengan 7, cabang selain itu meminta diam.
+**Kunci: D.** Syaratnya tepat angka 7, bukan besar angka atau jumlah ketukan. Delapan mengikuti cabang diam.
 
-## 22. Mudah
+## 22. Mudah — ID 74380
 
 Program simulasi mulai ketika tombol Mulai ditekan. Tekanan tombol itu disebut ....
 
-A. nilai akhir pasti
-B. pengulangan tanpa batas
-C. nama folder
-D. peristiwa pemicu
+- **A.** nilai akhir pasti
+- **B.** pengulangan tanpa batas
+- **C.** nama folder
+- **D.** peristiwa pemicu
 
 **Kunci: D.** Peristiwa memulai tindakan yang telah ditetapkan. Ia berbeda dari nilai data atau tempat penyimpanan.
 
-## 23. Mudah
+## 23. Mudah — ID 74384
 
 Aturan berbunyi “ketika bel berbunyi, periksa apakah pintu terbuka”. Bel adalah ....
 
-A. syarat bahwa pintu pasti terbuka
-B. variabel jumlah buku
-C. pemicu pemeriksaan, sedangkan keadaan pintu syarat yang diperiksa
-D. hasil akhir yang selalu menutup
+- **A.** syarat bahwa pintu pasti terbuka
+- **B.** variabel jumlah buku
+- **C.** pemicu pemeriksaan, sedangkan keadaan pintu syarat yang diperiksa
+- **D.** hasil akhir yang selalu menutup
 
 **Kunci: C.** Peristiwa dan kondisi berbeda: bunyi memulai pemeriksaan, hasil pemeriksaan pintu menentukan cabang berikutnya.
 
-## 24. Mudah
+## 24. Mudah — ID 74386
 
 Dalam permainan, tombol ditekan sekali tetapi aturan meminta tiga bunyi. Banyak peristiwa tekan dan bunyi ialah ....
 
-A. tiga peristiwa, tiga bunyi
-B. satu peristiwa, satu bunyi pasti
-C. tiga peristiwa, satu bunyi
-D. satu peristiwa, tiga bunyi
+- **A.** tiga peristiwa, tiga bunyi
+- **B.** satu peristiwa, satu bunyi pasti
+- **C.** tiga peristiwa, satu bunyi
+- **D.** satu peristiwa, tiga bunyi
 
 **Kunci: D.** Satu peristiwa dapat memicu rangkaian beberapa tindakan. Jumlah keluaran tidak otomatis sama jumlah pemicu.
 
-## 25. Mudah
+## 25. Mudah — ID 74388
 
 Program memeriksa label setiap kali kartu masuk. Peristiwa yang menjadi pemicu ialah ....
 
-A. nama petugas
-B. kartu masuk
-C. jumlah semua kartu selesai
-D. label berwarna merah pasti
+- **A.** nama petugas
+- **B.** kartu masuk
+- **C.** jumlah semua kartu selesai
+- **D.** label berwarna merah pasti
 
 **Kunci: B.** Kartu masuk memulai pemeriksaan. Nilai label merupakan data yang dibaca, bukan peristiwa yang disebut sebagai pemicu.
 
-## 26. Mudah
+## 26. Mudah — ID 74390
 
 Skor awal nol. Setiap jawaban benar menambah satu. Setelah satu jawaban benar, skor ialah ....
 
-A. 0
-B. 2
-C. 1
-D. 3
+- **A.** 0
+- **B.** 2
+- **C.** 1
+- **D.** 3
 
 **Kunci: C.** Satu peristiwa benar menjalankan penambahan satu pada nol. Tidak ada penambahan lain yang disebut.
 
-## 27. Mudah
+## 27. Mudah — ID 74392
 
 Tombol Ulang pada model mengembalikan skor ke nol. Fungsinya ialah ....
 
-A. menghapus semua program pasti
-B. mengubah jawaban lama menjadi benar
-C. selalu menambah satu
-D. mengatur ulang keadaan skor sesuai aturan
+- **A.** menghapus semua program pasti
+- **B.** mengubah jawaban lama menjadi benar
+- **C.** selalu menambah satu
+- **D.** mengatur ulang keadaan skor sesuai aturan
 
 **Kunci: D.** Aturan menetapkan pengaturan ulang satu nilai. Dampak lain tidak diasumsikan jika tidak dijelaskan.
 
-## 28. Mudah
+## 28. Mudah — ID 74394
 
 Perintah “jika merah DAN bulat” memerlukan ....
 
-A. satu ciri apa pun cukup
-B. kedua ciri dilarang
-C. tidak satu pun ciri
-D. dua ciri terpenuhi bersama
+- **A.** satu ciri apa pun cukup
+- **B.** kedua ciri dilarang
+- **C.** tidak satu pun ciri
+- **D.** dua ciri terpenuhi bersama
 
 **Kunci: D.** DAN menggabungkan syarat yang semuanya harus benar pada pemeriksaan itu.
 
-## 29. Mudah
+## 29. Mudah — ID 74396
 
 Setelah peristiwa berhenti, program model tidak lagi menerima tombol gerak. Anak menekan tombol gerak sesudahnya. Menurut aturan, gerak ....
 
-A. mengubah aturan sendiri
-B. pasti tetap dijalankan
-C. tidak dijalankan
-D. pasti dua kali
+- **A.** mengubah aturan sendiri
+- **B.** pasti tetap dijalankan
+- **C.** tidak dijalankan
+- **D.** pasti dua kali
 
 **Kunci: C.** Keadaan berhenti menghalangi respons gerak yang disebut. Tombol ditekan tidak selalu menghasilkan tindakan bila syarat penerimaan gagal.
 
-## 30. Mudah
+## 30. Mudah — ID 86714
 
 Tombol bergambar daun menjadi pemicu munculnya pohon pada layar. Tombol belum ditekan dan tidak ada pemicu lain. Apa yang dapat dipastikan?
 
-A. pohon sudah muncul tetapi tidak terlihat
-B. tindakan yang menunggu tombol itu belum dimulai
-C. pohon pasti muncul setelah satu detik
-D. program sudah memeriksa semua tombol
+- **A.** pohon sudah muncul tetapi tidak terlihat
+- **B.** tindakan yang menunggu tombol itu belum dimulai
+- **C.** pohon pasti muncul setelah satu detik
+- **D.** program sudah memeriksa semua tombol
 
 **Kunci: B.** Perintah tersebut baru berjalan ketika pemicunya terjadi. Tidak disebutkan pemicu waktu atau tindakan lain.
 
-## 31. Sedang
+## 31. Sedang — ID 33502
 
 Empat kartu diperiksa dengan syarat merah DAN bulat: P merah-bulat, Q merah-kotak, R biru-bulat, S biru-kotak. Kartu yang dipilih ialah ...
 
-A. P dan Q
-B. P dan R
-C. P saja
-D. P, Q, R
+- **A.** P dan Q
+- **B.** P dan R
+- **C.** P saja
+- **D.** P, Q, R
 
 **Kunci: C.** P memenuhi kedua ciri. Q hanya warna, R hanya bentuk, S tidak memenuhi keduanya. Gabungan dan tidak memilih kartu yang hanya cocok sebagian.
 
-## 32. Sedang
+## 32. Sedang — ID 33504
 
-Aturan memilih merah ATAU bulat, termasuk jika keduanya ada. P merah-bulat, Q merah-kotak, R biru-bulat, S biru-kotak. Hasilnya ...
+Empat kartu memiliki ciri berikut: P bergaris dengan bintang, Q bergaris tanpa bintang, R tanpa garis berbintang, S tanpa keduanya. Pemilah menaruh kartu pada rak A apabila memiliki garis atau bintang, termasuk memiliki keduanya. Kartu yang tetap di luar A ialah ... .
 
-A. P, Q, R
-B. P saja
-C. keempat kartu
-D. Q dan R tanpa P
+- **A.** S saja
+- **B.** P saja
+- **C.** Q dan R
+- **D.** P dan S
 
-**Kunci: A.** P memenuhi keduanya, Q serta R masing-masing satu. Semua itu diizinkan. S tidak memenuhi satu pun, sehingga ditolak.
+**Kunci: A.** P memenuhi kedua alternatif, Q dan R masing-masing satu. S adalah satu-satunya kartu tanpa garis maupun bintang.
 
-## 33. Sedang
+## 33. Sedang — ID 33506
 
 Mesin memilih angka paling sedikit 4 dan paling banyak 7. Dari kartu 3, 4, 7, 8, yang lolos ialah ...
 
-A. 7 dan 8
-B. 4 saja
-C. 4 dan 7
-D. 3 dan 8
+- **A.** 7 dan 8
+- **B.** 4 saja
+- **C.** 4 dan 7
+- **D.** 3 dan 8
 
 **Kunci: C.** Kedua batas ikut karena paling sedikit serta paling banyak. Tiga di bawah batas bawah, delapan di atas batas atas.
 
-## 34. Sedang
+## 34. Sedang — ID 33508
 
 Sebuah petunjuk mempunyai dua pemeriksaan terpisah: jika merah, tambahkan cap bintang; jika bulat, tambahkan cap titik. Kartu merah-bulat menerima ...
 
-A. titik saja
-B. tidak ada cap karena dua kondisi tidak boleh sama-sama benar
-C. bintang saja
-D. bintang dan titik
+- **A.** titik saja
+- **B.** tidak ada cap karena dua kondisi tidak boleh sama-sama benar
+- **C.** bintang saja
+- **D.** bintang dan titik
 
 **Kunci: D.** Dua jika berdiri sendiri dan keduanya diperiksa. Karena kedua syarat benar, kedua tindakan dijalankan. Ini berbeda dari pilihan jika–selain itu yang hanya memilih satu cabang.
 
-## 35. Sedang
+## 35. Sedang — ID 33510
 
-Petunjuk diubah menjadi “jika merah, beri bintang; selain itu, jika bulat beri titik; jika bukan keduanya, biarkan”. Kartu merah-bulat sekarang menerima ...
+Mesin memilih satu tanda saja: jika kartu bernomor lebih dari 5, beri X; jika tidak dan genap, beri Y; sisanya Z. Nomor 6 dan 4 berturut-turut menerima ... .
 
-A. tidak ada cap
-B. bintang saja
-C. bintang dan titik
-D. titik saja
+- **A.** Y dan Y
+- **B.** X dan Y
+- **C.** X dan X
+- **D.** Z dan Y
 
-**Kunci: B.** Cabang merah diperiksa dahulu dan sudah terpenuhi. Bagian selain itu tidak dijalankan untuk kartu yang sudah masuk cabang merah, sehingga bentuk bulat tidak menambah titik.
+**Kunci: B.** Enam memenuhi cabang pertama, sehingga tidak meneruskan pemeriksaan ke genap. Empat gagal pada batas pertama tetapi genap dan mendapat Y.
 
-## 36. Sedang
+## 36. Sedang — ID 33512
 
 Kartu boleh masuk jika TIDAK merah DAN TIDAK sobek. P biru-utuh, Q merah-utuh, R biru-sobek. Kartu yang memenuhi ialah ...
 
-A. Q
-B. P
-C. P dan R
-D. R
+- **A.** Q
+- **B.** P
+- **C.** P dan R
+- **D.** R
 
 **Kunci: B.** P memenuhi dua larangan sekaligus. Q gagal pada warna merah, R gagal pada kondisi sobek. Tidak merah saja belum cukup jika masih sobek.
 
-## 37. Sedang
+## 37. Sedang — ID 33514
 
-Satu kotak diperbolehkan memuat 2 sampai 5 kancing, termasuk kedua batas. Kotak P berisi 2, Q 5, R 6. Pasangan keputusan yang tepat ialah ...
+Empat kotak berisi 1, 2, 4, dan 6 balok. Kotak yang dipilih sedikitnya 2 balok dan kurang dari 6 balok. Kotak mana dipilih?
 
-A. hanya Q boleh
-B. P dan Q boleh, R tidak
-C. P tidak boleh, Q dan R boleh
-D. ketiganya boleh karena semuanya berisi kancing
+- **A.** 1 dan 2 balok
+- **B.** 2 dan 4 balok
+- **C.** 4 dan 6 balok
+- **D.** 2, 4, dan 6 balok
 
-**Kunci: B.** Dua serta lima berada dalam rentang yang dinyatakan. Enam melampaui batas atas. Memiliki kancing saja tidak memenuhi syarat jumlah.
+**Kunci: B.** Dua termasuk batas bawah. Enam tidak termasuk karena syaratnya kurang dari enam. Empat berada di antara kedua batas.
 
-## 38. Sedang
+## 38. Sedang — ID 33516
 
 Aturan papan: jika ada penghalang di depan, putar kanan di tempat; selain itu maju satu. Bidak menghadap utara dan ada penghalang tepat di utaranya. Hasil satu pemeriksaan ialah ...
 
-A. tetap di petak semula, menghadap timur
-B. pindah satu petak timur, menghadap timur
-C. maju utara menembus penghalang
-D. tetap di tempat, menghadap utara
+- **A.** tetap di petak semula, menghadap timur
+- **B.** pindah satu petak timur, menghadap timur
+- **C.** maju utara menembus penghalang
+- **D.** tetap di tempat, menghadap utara
 
 **Kunci: A.** Kondisi penghalang benar, sehingga perintah putar dijalankan. Putar di tempat mengubah hadap menjadi timur tanpa melakukan langkah maju pada pemeriksaan yang sama.
 
-## 39. Sedang
+## 39. Sedang — ID 33518
 
 Paket harus berlabel dan tertutup. Ada catatan “berlabel: ya; tertutup: belum diketahui”. Keputusan sebelum memeriksa tutup ialah ...
 
-A. pasti lengkap karena satu ya sudah cukup
-B. pasti tidak lengkap karena belum diketahui sama dengan tidak
-C. pasti tidak berlabel karena tutup belum diketahui
-D. belum dapat dipastikan memenuhi kedua syarat
+- **A.** pasti lengkap karena satu ya sudah cukup
+- **B.** pasti tidak lengkap karena belum diketahui sama dengan tidak
+- **C.** pasti tidak berlabel karena tutup belum diketahui
+- **D.** belum dapat dipastikan memenuhi kedua syarat
 
 **Kunci: D.** Satu kondisi sudah benar, kondisi lain belum diketahui. Data belum cukup menyatakan lengkap maupun pasti gagal; pemeriksaan tutup masih diperlukan.
 
-## 40. Sedang
+## 40. Sedang — ID 33520
 
-Di permainan ini, peserta memilih jalur B jika nomornya genap DAN lebih dari 4. Angka 2, 5, 6, 8 diperiksa. Yang menuju B ialah ...
+Kartu angka 3, 5, 6, 8, 9 tersedia. Pemilah mencari angka ganjil yang lebih dari 5. Mana hasilnya?
 
-A. 6 dan 8
-B. 5, 6, 8
-C. 2, 6, 8
-D. 2 dan 5
+- **A.** 9 saja
+- **B.** 5 dan 9
+- **C.** 6 dan 8
+- **D.** 3, 5, dan 9
 
-**Kunci: A.** Dua genap tetapi tidak lebih dari 4; lima cukup besar tetapi ganjil. Enam dan delapan memenuhi dua pemeriksaan sekaligus.
+**Kunci: A.** Sembilan ganjil dan lebih dari lima. Tiga dan lima ganjil tetapi terlalu kecil; enam dan delapan cukup besar tetapi genap.
 
-## 41. Sedang
+## 41. Sedang — ID 33522
 
-Tiga peti diuji. P punya kunci tetapi tidak punya label; Q punya label tetapi tidak punya kunci; R punya keduanya. Aturan lama meminta kunci DAN label, aturan baru kunci ATAU label, termasuk keduanya. Perubahan yang benar ialah ...
+Tiga poster memiliki ciri: P berjudul tanpa gambar, Q bergambar tanpa judul, R mempunyai keduanya. Semula harus berjudul dan bergambar. Syarat baru menerima yang memiliki sedikitnya satu ciri. Poster tambahan yang baru lolos adalah ... .
 
-A. lama hanya R, baru hanya P
-B. lama P dan Q, baru hanya R
-C. lama semua, baru P dan Q saja
-D. lama hanya R, baru P, Q, R
+- **A.** R saja
+- **B.** P dan R
+- **C.** Q dan R
+- **D.** P dan Q
 
-**Kunci: D.** Aturan baru menerima sedikitnya satu kelengkapan, sehingga P dan Q ditambahkan. R yang memenuhi keduanya tetap boleh; atau pada soal tidak menolak keadaan keduanya benar.
+**Kunci: D.** R telah lolos aturan lama. P dan Q gagal dulu tetapi memenuhi aturan baru. Jadi hanya dua poster itulah tambahan.
 
-## 42. Sedang
+## 42. Sedang — ID 33524
 
-Gerbang mainan memeriksa dua tanda. “Jika berbintang dan bernomor 1, masuk A; selain itu masuk B.” Kartu berbintang nomor 2 ...
+Kartu mendapat tanda M jika berangka genap dan bergambar bulan; kartu lain mendapat N. Tiga kartu: P nomor 2 bulan; Q nomor 3 bulan; R nomor 2 bintang. Siapa mendapat N?
 
-A. masuk A karena bintang saja cukup
-B. masuk B karena syarat gabungan tidak lengkap
-C. masuk A dan B sekaligus
-D. ditolak dari semua gerbang meski cabang lain ada
+- **A.** P saja
+- **B.** Q dan R
+- **C.** P dan Q
+- **D.** Q saja
 
-**Kunci: B.** Kondisi gabungan gagal karena nomornya bukan 1. Seluruh keadaan yang tidak memenuhi gabungan itu dialihkan ke B, termasuk yang memenuhi satu bagian saja.
+**Kunci: B.** P memenuhi kedua ciri. Q gagal karena ganjil dan R gagal karena bukan bulan. Keduanya masuk cabang N.
 
-## 43. Sedang
+## 43. Sedang — ID 33526
 
 Kartu yang dipilih harus merah ATAU biru, lalu juga harus utuh. Kartu merah-sobek, biru-utuh, dan kuning-utuh tersedia. Pilihan yang sesuai ialah ...
 
-A. biru-utuh dan kuning-utuh
-B. merah-sobek dan biru-utuh
-C. biru-utuh saja
-D. ketiganya
+- **A.** biru-utuh dan kuning-utuh
+- **B.** merah-sobek dan biru-utuh
+- **C.** biru-utuh saja
+- **D.** ketiganya
 
 **Kunci: C.** Syarat warna menerima merah atau biru, tetapi kondisi utuh tetap wajib. Merah-sobek gagal kondisi fisik dan kuning-utuh gagal warna.
 
-## 44. Sedang
+## 44. Sedang — ID 33528
 
-Sebuah alarm permainan berbunyi hanya ketika pintu terbuka DAN tombol aktif. Pintu tertutup, tombol aktif. Agar syarat bunyi menjadi benar dengan satu perubahan, yang dilakukan ialah ...
+Model lampu kertas diberi simbol cahaya hanya jika keping A dan B sama-sama terlihat. Saat ini A terlihat, B tertutup selembar kertas. Satu perubahan yang membuat model memenuhi kondisi ialah ... .
 
-A. membuka pintu
-B. mematikan tombol
-C. menutup pintu lagi tanpa mengubah keadaan
-D. mengganti nama tombol tanpa mengubah keaktifannya
+- **A.** angkat kertas penutup B
+- **B.** tutup A dengan kertas
+- **C.** sembunyikan kedua keping
+- **D.** biarkan B tetap tertutup
 
-**Kunci: A.** Tombol sudah aktif, sehingga syarat yang belum terpenuhi ialah pintu terbuka. Mengubah bagian yang sudah benar menjadi salah tidak melengkapi gabungan dan.
+**Kunci: A.** A sudah terlihat. Membuat B terlihat melengkapi kedua syarat model; tindakan lain tidak membuat kedua keping terlihat bersama.
 
-## 45. Sedang
+## 45. Sedang — ID 33530
 
 Lima kartu berangka 1, 2, 3, 4, 5. Aturan memilih angka kurang dari 3 ATAU lebih dari 4. Yang dipilih ialah ...
 
-A. 1, 2, 5
-B. 3 dan 4
-C. 1 dan 5 saja
-D. 1, 2, 3, 5
+- **A.** 1, 2, 5
+- **B.** 3 dan 4
+- **C.** 1 dan 5 saja
+- **D.** 1, 2, 3, 5
 
 **Kunci: A.** Kurang dari 3 memilih 1 serta 2, lebih dari 4 memilih 5. Tiga dan empat tidak memenuhi salah satu bagian. Batas disebut ketat, sehingga 3 tidak ikut bagian pertama.
 
-## 46. Sedang
+## 46. Sedang — ID 33532
 
-Aturan stempel: jika ada segitiga beri cap A; jika tidak ada segitiga beri cap B. Sebuah kartu hanya bergambar lingkaran. Hasil yang sesuai ...
+Kartu yang memuat segitiga mendapat tanda T, yang tidak memuat segitiga mendapat tanda L. P memuat kotak dan lingkaran, Q memuat lingkaran dan segitiga. Tanda P dan Q berturut-turut ... .
 
-A. A saja
-B. B saja
-C. tidak ada cap karena lingkaran tidak disebut sama sekali
-D. A dan B
+- **A.** T dan L
+- **B.** L dan T
+- **C.** T dan T
+- **D.** L dan L
 
-**Kunci: B.** Tidak ada segitiga adalah kondisi yang benar untuk kartu lingkaran. Aturan menyebut keadaan tanpa segitiga, sehingga tetap mencakup bentuk yang tidak disebut satu per satu.
+**Kunci: B.** P tidak memiliki segitiga, sehingga L. Q memiliki segitiga walaupun juga memiliki lingkaran, jadi T.
 
-## 47. Sedang
+## 47. Sedang — ID 33534
 
-Dalam satu permainan, jawaban diterima bila jumlahnya tepat 10 dan hasil ditulis dengan pensil. P jumlah 10 pakai pena, Q jumlah 9 pakai pensil, R jumlah 10 pakai pensil. Yang diterima ialah ...
+Papan pameran menerima model dengan tepat 10 balok dan alas berbentuk persegi. P memiliki 10 balok beralas lingkaran, Q memiliki 9 balok beralas persegi, R memiliki 10 balok beralas persegi. Yang diterima ialah ... .
 
-A. P dan R
-B. R saja
-C. Q dan R
-D. P, Q, R
+- **A.** P dan R
+- **B.** R saja
+- **C.** Q dan R
+- **D.** P, Q, R
 
-**Kunci: B.** Kondisi jumlah serta alat harus cocok bersamaan. P hanya cocok jumlah, Q hanya alat. Syarat alat ini aturan permainan, bukan klaim bahwa pena tidak boleh dipakai untuk semua pelajaran.
+**Kunci: B.** R memenuhi jumlah maupun bentuk alas. P salah alas dan Q salah jumlah.
 
-## 48. Sedang
+## 48. Sedang — ID 33536
 
-Mesin membaca aturan berurutan dan berhenti pada cabang pertama yang cocok: jika nomor lebih dari 5, cap A; jika tidak, tetapi genap, cap B; selebihnya cap C. Kartu 8 mendapat ...
+Mesin memilih satu cap: jika nomor kurang dari 4, beri A; jika tidak, periksa apakah nomor genap untuk cap B; bila bukan, cap C. Kartu 2, 4, dan 5 berturut-turut ditandai ... .
 
-A. A
-B. B
-C. A dan B
-D. C
+- **A.** A, B, C
+- **B.** B, B, C
+- **C.** A, A, C
+- **D.** A, C, B
 
-**Kunci: A.** Delapan memenuhi pemeriksaan pertama, sehingga mesin berhenti setelah A. Walau delapan juga genap, cabang genap hanya berlaku jika pemeriksaan pertama gagal.
+**Kunci: A.** Dua kurang dari empat, sehingga A walaupun genap. Empat tidak kurang dari empat tetapi genap, jadi B. Lima gagal dua syarat dan mendapat C.
 
-## 49. Sedang
+## 49. Sedang — ID 33538
 
-Lembar uji harus memeriksa semua keadaan dua tombol yang masing-masing bisa aktif atau mati. Catatan ada aktif-aktif, aktif-mati, mati-aktif. Keadaan yang belum dicoba ialah ...
+Dua keping model A dan B masing-masing dapat dibalik ke sisi hitam atau putih. Percobaan sudah dilakukan pada hitam-hitam, hitam-putih, dan putih-hitam. Pasangan yang belum dicoba ialah ... .
 
-A. aktif-aktif lagi
-B. mati-mati
-C. aktif-mati lagi
-D. aktif-mati dan mati-aktif sekaligus
+- **A.** hitam-putih
+- **B.** putih-putih
+- **C.** putih-hitam
+- **D.** hitam-hitam
 
-**Kunci: B.** Dua tombol mempunyai empat pasangan keadaan. Tiga sudah disebut, sehingga pasangan keduanya mati belum tercakup. Mengulang salah satu pasangan lama tidak melengkapi cakupan.
+**Kunci: B.** Empat pasangan mungkin dari dua pilihan untuk tiap keping. Hanya putih-putih belum tercatat.
 
-## 50. Sedang
+## 50. Sedang — ID 33540
 
 Permainan memilih kartu jika bukan (merah DAN bulat). Kartu merah-kotak ...
 
-A. ditolak karena semua kotak dilarang oleh aturan
-B. dipilih hanya jika bentuknya berubah menjadi bulat
-C. dipilih karena gabungan merah-bulat tidak terpenuhi
-D. ditolak karena merah saja sudah cukup membuat gabungan benar
+- **A.** ditolak karena semua kotak dilarang oleh aturan
+- **B.** dipilih hanya jika bentuknya berubah menjadi bulat
+- **C.** dipilih karena gabungan merah-bulat tidak terpenuhi
+- **D.** ditolak karena merah saja sudah cukup membuat gabungan benar
 
 **Kunci: C.** Gabungan di dalam kurung meminta merah serta bulat. Merah-kotak tidak memenuhi gabungan itu, sehingga kata bukan di luar membaliknya menjadi memenuhi pilihan.
 
-## 51. Sedang
+## 51. Sedang — ID 33542
 
-Kartu angka yang dipilih harus TIDAK kurang dari 6. Dari 5, 6, 7, yang dipilih ialah ...
+Dari panjang pita 5,6,7,8 cm, pemilah menolak yang kurang dari 6 cm atau lebih dari 7 cm. Pita yang tetap diterima berukuran ... .
 
-A. 6 dan 7
-B. 5 dan 6
-C. 5 saja
-D. 7 saja
+- **A.** 6 dan 7 cm
+- **B.** 5 dan 6 cm
+- **C.** 7 dan 8 cm
+- **D.** 6,7,8 cm
 
-**Kunci: A.** Tidak kurang dari 6 berarti sedikitnya 6, sehingga 6 ikut bersama 7. Lima masih kurang dari 6 dan tidak memenuhi.
+**Kunci: A.** Pita 5 terlalu pendek dan 8 terlalu panjang. Enam serta tujuh tepat pada batas yang tidak dilarang.
 
-## 52. Sedang
+## 52. Sedang — ID 74398
 
 Skor awal dua. Peristiwa P menambah tiga, lalu Q menggandakan skor terbaru. Urutan P–Q menghasilkan ....
 
-A. 8
-B. 7
-C. 12
-D. 10
+- **A.** 8
+- **B.** 7
+- **C.** 12
+- **D.** 10
 
 **Kunci: D.** P memberi lima, Q menggandakan lima menjadi sepuluh. Menggandakan skor awal lebih dahulu adalah urutan berbeda.
 
-## 53. Sedang
+## 53. Sedang — ID 74400
 
 Peristiwa P menambah satu, R mengatur skor nol. Mulai skor empat, urutan P–R–P berakhir ....
 
-A. 5
-B. 0
-C. 1
-D. 6
+- **A.** 5
+- **B.** 0
+- **C.** 1
+- **D.** 6
 
 **Kunci: C.** Empat menjadi lima, R menjadi nol, P terakhir satu. Pengaturan ulang tidak sama dengan mengurangi satu.
 
-## 54. Sedang
+## 54. Sedang — ID 74404
 
 Program hanya memeriksa kondisi saat bel berbunyi. Saat bel, lampu mati; sesudahnya lampu menyala tanpa bel baru. Tindakan yang hanya dipicu bel ....
 
-A. tidak otomatis dijalankan lagi dari perubahan lampu saja
-B. mengubah bel menjadi hidup
-C. pasti langsung diulang
-D. pasti dua kali
+- **A.** tidak otomatis dijalankan lagi dari perubahan lampu saja
+- **B.** mengubah bel menjadi hidup
+- **C.** pasti langsung diulang
+- **D.** pasti dua kali
 
 **Kunci: A.** Aturan membatasi kapan pemeriksaan terjadi. Perubahan kondisi di luar peristiwa tidak menjadi pemicu tambahan yang belum ditetapkan.
 
-## 55. Sedang
+## 55. Sedang — ID 74406
 
 Jika tombol A, cetak merah; jika tombol B, cetak biru. Dalam model dua peristiwa diproses sesuai urutan datang A lalu B. Hasilnya ....
 
-A. merah lalu biru
-B. merah saja
-C. biru lalu merah
-D. keduanya tidak tercetak
+- **A.** merah lalu biru
+- **B.** merah saja
+- **C.** biru lalu merah
+- **D.** keduanya tidak tercetak
 
 **Kunci: A.** Dua peristiwa terpisah menjalankan tindakan masing-masing dalam urutan yang dijelaskan.
 
-## 56. Sedang
+## 56. Sedang — ID 74408
 
 Skor enam, batas menang delapan. Jawaban benar menambah dua, lalu diperiksa menang jika skor sedikitnya delapan. Setelah benar, hasil ialah ....
 
-A. skor sepuluh
-B. skor enam dan menang
-C. skor delapan dan menang
-D. skor delapan tetapi belum menang karena harus lebih dari delapan
+- **A.** skor sepuluh
+- **B.** skor enam dan menang
+- **C.** skor delapan dan menang
+- **D.** skor delapan tetapi belum menang karena harus lebih dari delapan
 
 **Kunci: C.** Penambahan terjadi sebelum pemeriksaan, sehingga tepat delapan memenuhi sedikitnya delapan.
 
-## 57. Sedang
+## 57. Sedang — ID 74410
 
 Program memilih satu cabang: jika merah cetak A, jika tidak merah tetapi bulat cetak B. Kartu merah-bulat menghasilkan ....
 
-A. A dan B
-B. tidak ada
-C. B saja
-D. A saja
+- **A.** A dan B
+- **B.** tidak ada
+- **C.** B saja
+- **D.** A saja
 
 **Kunci: D.** Cabang kedua hanya diperiksa dalam keadaan tidak merah. Kartu merah sudah masuk cabang pertama sehingga tidak mencetak B.
 
-## 58. Sedang
+## 58. Sedang — ID 74412
 
 Peristiwa P menghapus satu kartu hanya bila kotak tidak kosong. Mulai kosong, P terjadi dua kali. Banyak kartu akhir ialah ....
 
-A. 1
-B. 2
-C. kurang satu
-D. 0
+- **A.** 1
+- **B.** 2
+- **C.** kurang satu
+- **D.** 0
 
 **Kunci: D.** Syarat tidak kosong gagal pada kedua peristiwa, sehingga tak ada penghapusan dan jumlah tidak menjadi negatif.
 
-## 59. Sedang
+## 59. Sedang — ID 74414
 
 Tombol A hanya aktif setelah tombol Mulai. Urutan A–Mulai–A, dengan satu tambahan skor per A yang aktif, memberi ....
 
-A. dua tambahan skor
-B. tidak ada tambahan
-C. satu tambahan skor
-D. tiga tambahan skor
+- **A.** dua tambahan skor
+- **B.** tidak ada tambahan
+- **C.** satu tambahan skor
+- **D.** tiga tambahan skor
 
 **Kunci: C.** A pertama belum aktif, kedua sesudah Mulai aktif. Peristiwa yang diabaikan tidak ditambahkan belakangan tanpa aturan demikian.
 
-## 60. Sedang
+## 60. Sedang — ID 86716
 
 Dalam simulasi, satu tekanan tombol K menambah skor 3 tepat satu kali. Skor awal 1. Dua tekanan K terpisah diproses, lalu tidak ada tindakan lain. Berapa skor akhirnya?
 
-A. 9
-B. 6
-C. 7
-D. 4
+- **A.** 9
+- **B.** 6
+- **C.** 7
+- **D.** 4
 
 **Kunci: C.** Dua peristiwa masing-masing menambah tiga: 1+3+3=7. Lama tombol ditekan tidak menambah pelaksanaan pada aturan ini.
 
-## 61. Sulit
+## 61. Sulit — ID 107132
 
 Sprite mulai x=0. Ulang 3 kali: di dalamnya ulang tiga kali geser kanan 2. Tidak ada gerak kiri. Berapa x akhir?
 
@@ -670,438 +672,438 @@ Sprite mulai x=0. Ulang 3 kali: di dalamnya ulang tiga kali geser kanan 2. Tidak
 
 
 
-A. 8
-B. 18
-C. 6
-D. 9
+- **A.** 8
+- **B.** 18
+- **C.** 6
+- **D.** 9
 
 **Kunci: B.** Tiap putaran luar memuat tiga gerak sepanjang dua, jadi 3×3×2=18.
 
-## 62. Sulit
+## 62. Sulit — ID 107133
 
 Untuk i dari 1 sampai 4, program menulis A lalu B jika i ganjil, dan hanya C jika i genap. Semua tulisan disambung; tiap huruf satu simbol. Berapa simbol tertulis?
 
-A. 4
-B. 12
-C. 8
-D. 6
+- **A.** 4
+- **B.** 12
+- **C.** 8
+- **D.** 6
 
 **Kunci: D.** Ada 2 indeks ganjil yang masing-masing menulis dua simbol dan 2 genap yang menulis satu. Total 6.
 
-## 63. Sulit
+## 63. Sulit — ID 107134
 
 Mulai x=1. Selama x kurang dari 11, kalikan x dengan 2. Pemeriksaan dilakukan sebelum putaran. Berapa kali perkalian dijalankan?
 
-A. 16
-B. 5
-C. 11
-D. 4
+- **A.** 16
+- **B.** 5
+- **C.** 11
+- **D.** 4
 
 **Kunci: D.** Urutan nilai setelah perkalian adalah [2, 4, 8, 16]. Sesudah 4 kali, x tidak lagi kurang dari 11.
 
-## 64. Sulit
+## 64. Sulit — ID 107135
 
 Program menerima nilai jika x sekurang-kurangnya 3. Tim ingin dua nilai uji yang mengapit batas tepat: nilai bulat terakhir yang ditolak dan nilai pertama yang diterima. Pasangan yang sesuai ialah …
 
-A. 6 dan 7
-B. 1 dan 2
-C. 2 dan 3
-D. 3 dan 4
+- **A.** 6 dan 7
+- **B.** 1 dan 2
+- **C.** 2 dan 3
+- **D.** 3 dan 4
 
 **Kunci: C.** Batas diterima dimulai tepat 3; bilangan sebelumnya 2 masih ditolak.
 
-## 65. Sulit
+## 65. Sulit — ID 107136
 
 Nilai mulai 3. Modul M mengalikan dua dan modul N menambah lima. Program memanggil M sampai selesai, baru N. Berapa nilai akhirnya?
 
-A. 10
-B. 16
-C. 11
-D. 30
+- **A.** 10
+- **B.** 16
+- **C.** 11
+- **D.** 30
 
 **Kunci: C.** Urutan M lalu N memberi 3×2+5=11; menukar urutannya menghasilkan angka berbeda.
 
-## 66. Sulit
+## 66. Sulit — ID 107137
 
 Antrean kejadian mula-mula [1, 2, 3, 4], kiri diproses lebih dahulu. Satu kejadian depan diproses dan dihapus, lalu kejadian 10 ditambahkan paling belakang. Kejadian berikut yang diproses bernomor …
 
-A. 1
-B. 4
-C. 10
-D. 2
+- **A.** 1
+- **B.** 4
+- **C.** 10
+- **D.** 2
 
 **Kunci: D.** Antrean baru [2, 3, 4, 10]; penambahan di belakang tidak mendahului kejadian yang sudah menunggu.
 
-## 67. Sulit
+## 67. Sulit — ID 107138
 
 Total mulai 0. Setiap putaran menambah total empat. Program berhenti segera setelah total sekurang-kurangnya 13. Berapa total pada saat berhenti?
 
-A. 4
-B. 13
-C. 12
-D. 16
+- **A.** 4
+- **B.** 13
+- **C.** 12
+- **D.** 16
 
 **Kunci: D.** Kelipatan empat pertama yang mencapai 13 adalah 16. Nilai sebelumnya 12 belum memenuhi batas.
 
-## 68. Sulit
+## 68. Sulit — ID 107139
 
 Program mengatur skor 2 sekali sebelum loop, kemudian menambah satu sebanyak 3 kali. Teman memindahkan blok atur ke dalam setiap putaran sebelum tambah. Berapa hasil program asli?
 
-A. 1
-B. 5
-C. 3
-D. 6
+- **A.** 1
+- **B.** 5
+- **C.** 3
+- **D.** 6
 
 **Kunci: B.** Pada program asli nilai awal hanya diatur sekali, sehingga 2+3=5. Pada perubahan teman, hasil akan kembali 3 tiap putaran.
 
-## 69. Sulit
+## 69. Sulit — ID 107140
 
 Sprite mulai x=0. Ulang 4 kali: di dalamnya ulang tiga kali geser kanan 2. Tidak ada gerak kiri. Berapa x akhir?
 
-A. 8
-B. 24
-C. 12
-D. 6
+- **A.** 8
+- **B.** 24
+- **C.** 12
+- **D.** 6
 
 **Kunci: B.** Tiap putaran luar memuat tiga gerak sepanjang dua, jadi 4×3×2=24.
 
-## 70. Sulit
+## 70. Sulit — ID 107141
 
 Untuk i dari 1 sampai 5, program menulis A lalu B jika i ganjil, dan hanya C jika i genap. Semua tulisan disambung; tiap huruf satu simbol. Berapa simbol tertulis?
 
-A. 5
-B. 8
-C. 15
-D. 10
+- **A.** 5
+- **B.** 8
+- **C.** 15
+- **D.** 10
 
 **Kunci: B.** Ada 3 indeks ganjil yang masing-masing menulis dua simbol dan 2 genap yang menulis satu. Total 8.
 
-## 71. Sulit
+## 71. Sulit — ID 107142
 
 Mulai x=1. Selama x kurang dari 12, kalikan x dengan 2. Pemeriksaan dilakukan sebelum putaran. Berapa kali perkalian dijalankan?
 
-A. 4
-B. 12
-C. 5
-D. 16
+- **A.** 4
+- **B.** 12
+- **C.** 5
+- **D.** 16
 
 **Kunci: A.** Urutan nilai setelah perkalian adalah [2, 4, 8, 16]. Sesudah 4 kali, x tidak lagi kurang dari 12.
 
-## 72. Sulit
+## 72. Sulit — ID 107143
 
 Program menerima nilai jika x sekurang-kurangnya 4. Tim ingin dua nilai uji yang mengapit batas tepat: nilai bulat terakhir yang ditolak dan nilai pertama yang diterima. Pasangan yang sesuai ialah …
 
-A. 3 dan 4
-B. 7 dan 8
-C. 2 dan 3
-D. 4 dan 5
+- **A.** 3 dan 4
+- **B.** 7 dan 8
+- **C.** 2 dan 3
+- **D.** 4 dan 5
 
 **Kunci: A.** Batas diterima dimulai tepat 4; bilangan sebelumnya 3 masih ditolak.
 
-## 73. Sulit
+## 73. Sulit — ID 107144
 
 Nilai mulai 4. Modul M mengalikan dua dan modul N menambah lima. Program memanggil M sampai selesai, baru N. Berapa nilai akhirnya?
 
-A. 40
-B. 18
-C. 11
-D. 13
+- **A.** 40
+- **B.** 18
+- **C.** 11
+- **D.** 13
 
 **Kunci: D.** Urutan M lalu N memberi 4×2+5=13; menukar urutannya menghasilkan angka berbeda.
 
-## 74. Sulit
+## 74. Sulit — ID 107145
 
 Antrean kejadian mula-mula [2, 3, 4, 5], kiri diproses lebih dahulu. Satu kejadian depan diproses dan dihapus, lalu kejadian 11 ditambahkan paling belakang. Kejadian berikut yang diproses bernomor …
 
-A. 2
-B. 11
-C. 5
-D. 3
+- **A.** 2
+- **B.** 11
+- **C.** 5
+- **D.** 3
 
 **Kunci: D.** Antrean baru [3, 4, 5, 11]; penambahan di belakang tidak mendahului kejadian yang sudah menunggu.
 
-## 75. Sulit
+## 75. Sulit — ID 107146
 
 Total mulai 0. Setiap putaran menambah total empat. Program berhenti segera setelah total sekurang-kurangnya 14. Berapa total pada saat berhenti?
 
-A. 14
-B. 16
-C. 4
-D. 12
+- **A.** 14
+- **B.** 16
+- **C.** 4
+- **D.** 12
 
 **Kunci: B.** Kelipatan empat pertama yang mencapai 14 adalah 16. Nilai sebelumnya 12 belum memenuhi batas.
 
-## 76. Sulit
+## 76. Sulit — ID 107147
 
 Program mengatur skor 3 sekali sebelum loop, kemudian menambah satu sebanyak 4 kali. Teman memindahkan blok atur ke dalam setiap putaran sebelum tambah. Berapa hasil program asli?
 
-A. 4
-B. 12
-C. 1
-D. 7
+- **A.** 4
+- **B.** 12
+- **C.** 1
+- **D.** 7
 
 **Kunci: D.** Pada program asli nilai awal hanya diatur sekali, sehingga 3+4=7. Pada perubahan teman, hasil akan kembali 4 tiap putaran.
 
-## 77. Sulit
+## 77. Sulit — ID 107148
 
 Sprite mulai x=0. Ulang 5 kali: di dalamnya ulang tiga kali geser kanan 2. Tidak ada gerak kiri. Berapa x akhir?
 
-A. 30
-B. 6
-C. 15
-D. 10
+- **A.** 30
+- **B.** 6
+- **C.** 15
+- **D.** 10
 
 **Kunci: A.** Tiap putaran luar memuat tiga gerak sepanjang dua, jadi 5×3×2=30.
 
-## 78. Sulit
+## 78. Sulit — ID 107149
 
 Untuk i dari 1 sampai 6, program menulis A lalu B jika i ganjil, dan hanya C jika i genap. Semua tulisan disambung; tiap huruf satu simbol. Berapa simbol tertulis?
 
-A. 12
-B. 9
-C. 18
-D. 6
+- **A.** 12
+- **B.** 9
+- **C.** 18
+- **D.** 6
 
 **Kunci: B.** Ada 3 indeks ganjil yang masing-masing menulis dua simbol dan 3 genap yang menulis satu. Total 9.
 
-## 79. Sulit
+## 79. Sulit — ID 107150
 
 Mulai x=1. Selama x kurang dari 13, kalikan x dengan 2. Pemeriksaan dilakukan sebelum putaran. Berapa kali perkalian dijalankan?
 
-A. 13
-B. 16
-C. 4
-D. 5
+- **A.** 13
+- **B.** 16
+- **C.** 4
+- **D.** 5
 
 **Kunci: C.** Urutan nilai setelah perkalian adalah [2, 4, 8, 16]. Sesudah 4 kali, x tidak lagi kurang dari 13.
 
-## 80. Sulit
+## 80. Sulit — ID 107151
 
 Program menerima nilai jika x sekurang-kurangnya 5. Tim ingin dua nilai uji yang mengapit batas tepat: nilai bulat terakhir yang ditolak dan nilai pertama yang diterima. Pasangan yang sesuai ialah …
 
-A. 4 dan 5
-B. 5 dan 6
-C. 8 dan 9
-D. 3 dan 4
+- **A.** 4 dan 5
+- **B.** 5 dan 6
+- **C.** 8 dan 9
+- **D.** 3 dan 4
 
 **Kunci: A.** Batas diterima dimulai tepat 5; bilangan sebelumnya 4 masih ditolak.
 
-## 81. Sulit
+## 81. Sulit — ID 107152
 
 Nilai mulai 5. Modul M mengalikan dua dan modul N menambah lima. Program memanggil M sampai selesai, baru N. Berapa nilai akhirnya?
 
-A. 12
-B. 50
-C. 15
-D. 20
+- **A.** 12
+- **B.** 50
+- **C.** 15
+- **D.** 20
 
 **Kunci: C.** Urutan M lalu N memberi 5×2+5=15; menukar urutannya menghasilkan angka berbeda.
 
-## 82. Sulit
+## 82. Sulit — ID 107153
 
 Antrean kejadian mula-mula [3, 4, 5, 6], kiri diproses lebih dahulu. Satu kejadian depan diproses dan dihapus, lalu kejadian 12 ditambahkan paling belakang. Kejadian berikut yang diproses bernomor …
 
-A. 12
-B. 3
-C. 4
-D. 6
+- **A.** 12
+- **B.** 3
+- **C.** 4
+- **D.** 6
 
 **Kunci: C.** Antrean baru [4, 5, 6, 12]; penambahan di belakang tidak mendahului kejadian yang sudah menunggu.
 
-## 83. Sulit
+## 83. Sulit — ID 107154
 
 Total mulai 0. Setiap putaran menambah total empat. Program berhenti segera setelah total sekurang-kurangnya 15. Berapa total pada saat berhenti?
 
-A. 16
-B. 15
-C. 12
-D. 4
+- **A.** 16
+- **B.** 15
+- **C.** 12
+- **D.** 4
 
 **Kunci: A.** Kelipatan empat pertama yang mencapai 15 adalah 16. Nilai sebelumnya 12 belum memenuhi batas.
 
-## 84. Sulit
+## 84. Sulit — ID 107155
 
 Program mengatur skor 4 sekali sebelum loop, kemudian menambah satu sebanyak 5 kali. Teman memindahkan blok atur ke dalam setiap putaran sebelum tambah. Berapa hasil program asli?
 
-A. 9
-B. 5
-C. 20
-D. 1
+- **A.** 9
+- **B.** 5
+- **C.** 20
+- **D.** 1
 
 **Kunci: A.** Pada program asli nilai awal hanya diatur sekali, sehingga 4+5=9. Pada perubahan teman, hasil akan kembali 5 tiap putaran.
 
-## 85. Sulit
+## 85. Sulit — ID 107156
 
 Sprite mulai x=0. Ulang 6 kali: di dalamnya ulang tiga kali geser kanan 2. Tidak ada gerak kiri. Berapa x akhir?
 
-A. 18
-B. 12
-C. 6
-D. 36
+- **A.** 18
+- **B.** 12
+- **C.** 6
+- **D.** 36
 
 **Kunci: D.** Tiap putaran luar memuat tiga gerak sepanjang dua, jadi 6×3×2=36.
 
-## 86. Sulit
+## 86. Sulit — ID 107157
 
 Untuk i dari 1 sampai 7, program menulis A lalu B jika i ganjil, dan hanya C jika i genap. Semua tulisan disambung; tiap huruf satu simbol. Berapa simbol tertulis?
 
-A. 11
-B. 7
-C. 14
-D. 21
+- **A.** 11
+- **B.** 7
+- **C.** 14
+- **D.** 21
 
 **Kunci: A.** Ada 4 indeks ganjil yang masing-masing menulis dua simbol dan 3 genap yang menulis satu. Total 11.
 
-## 87. Sulit
+## 87. Sulit — ID 107158
 
 Mulai x=1. Selama x kurang dari 14, kalikan x dengan 2. Pemeriksaan dilakukan sebelum putaran. Berapa kali perkalian dijalankan?
 
-A. 5
-B. 14
-C. 4
-D. 16
+- **A.** 5
+- **B.** 14
+- **C.** 4
+- **D.** 16
 
 **Kunci: C.** Urutan nilai setelah perkalian adalah [2, 4, 8, 16]. Sesudah 4 kali, x tidak lagi kurang dari 14.
 
-## 88. Sulit
+## 88. Sulit — ID 107159
 
 Program menerima nilai jika x sekurang-kurangnya 6. Tim ingin dua nilai uji yang mengapit batas tepat: nilai bulat terakhir yang ditolak dan nilai pertama yang diterima. Pasangan yang sesuai ialah …
 
-A. 4 dan 5
-B. 6 dan 7
-C. 5 dan 6
-D. 9 dan 10
+- **A.** 4 dan 5
+- **B.** 6 dan 7
+- **C.** 5 dan 6
+- **D.** 9 dan 10
 
 **Kunci: C.** Batas diterima dimulai tepat 6; bilangan sebelumnya 5 masih ditolak.
 
-## 89. Sulit
+## 89. Sulit — ID 107160
 
 Nilai mulai 6. Modul M mengalikan dua dan modul N menambah lima. Program memanggil M sampai selesai, baru N. Berapa nilai akhirnya?
 
-A. 60
-B. 13
-C. 22
-D. 17
+- **A.** 60
+- **B.** 13
+- **C.** 22
+- **D.** 17
 
 **Kunci: D.** Urutan M lalu N memberi 6×2+5=17; menukar urutannya menghasilkan angka berbeda.
 
-## 90. Sulit
+## 90. Sulit — ID 107161
 
 Antrean kejadian mula-mula [4, 5, 6, 7], kiri diproses lebih dahulu. Satu kejadian depan diproses dan dihapus, lalu kejadian 13 ditambahkan paling belakang. Kejadian berikut yang diproses bernomor …
 
-A. 7
-B. 13
-C. 4
-D. 5
+- **A.** 7
+- **B.** 13
+- **C.** 4
+- **D.** 5
 
 **Kunci: D.** Antrean baru [5, 6, 7, 13]; penambahan di belakang tidak mendahului kejadian yang sudah menunggu.
 
-## 91. Sulit
+## 91. Sulit — ID 107162
 
 Total mulai 0. Setiap putaran menambah total empat. Program berhenti segera setelah total sekurang-kurangnya 16. Berapa total pada saat berhenti?
 
-A. 12
-B. 20
-C. 4
-D. 16
+- **A.** 12
+- **B.** 20
+- **C.** 4
+- **D.** 16
 
 **Kunci: D.** Kelipatan empat pertama yang mencapai 16 adalah 16. Nilai sebelumnya 12 belum memenuhi batas.
 
-## 92. Sulit
+## 92. Sulit — ID 107163
 
 Program mengatur skor 5 sekali sebelum loop, kemudian menambah satu sebanyak 6 kali. Teman memindahkan blok atur ke dalam setiap putaran sebelum tambah. Berapa hasil program asli?
 
-A. 30
-B. 1
-C. 6
-D. 11
+- **A.** 30
+- **B.** 1
+- **C.** 6
+- **D.** 11
 
 **Kunci: D.** Pada program asli nilai awal hanya diatur sekali, sehingga 5+6=11. Pada perubahan teman, hasil akan kembali 6 tiap putaran.
 
-## 93. Sulit
+## 93. Sulit — ID 107164
 
 Sprite mulai x=0. Ulang 7 kali: di dalamnya ulang tiga kali geser kanan 2. Tidak ada gerak kiri. Berapa x akhir?
 
-A. 14
-B. 6
-C. 21
-D. 42
+- **A.** 14
+- **B.** 6
+- **C.** 21
+- **D.** 42
 
 **Kunci: D.** Tiap putaran luar memuat tiga gerak sepanjang dua, jadi 7×3×2=42.
 
-## 94. Sulit
+## 94. Sulit — ID 107165
 
 Untuk i dari 1 sampai 8, program menulis A lalu B jika i ganjil, dan hanya C jika i genap. Semua tulisan disambung; tiap huruf satu simbol. Berapa simbol tertulis?
 
-A. 16
-B. 24
-C. 12
-D. 8
+- **A.** 16
+- **B.** 24
+- **C.** 12
+- **D.** 8
 
 **Kunci: C.** Ada 4 indeks ganjil yang masing-masing menulis dua simbol dan 4 genap yang menulis satu. Total 12.
 
-## 95. Sulit
+## 95. Sulit — ID 107166
 
 Mulai x=1. Selama x kurang dari 15, kalikan x dengan 2. Pemeriksaan dilakukan sebelum putaran. Berapa kali perkalian dijalankan?
 
-A. 5
-B. 4
-C. 16
-D. 15
+- **A.** 5
+- **B.** 4
+- **C.** 16
+- **D.** 15
 
 **Kunci: B.** Urutan nilai setelah perkalian adalah [2, 4, 8, 16]. Sesudah 4 kali, x tidak lagi kurang dari 15.
 
-## 96. Sulit
+## 96. Sulit — ID 107167
 
 Program menerima nilai jika x sekurang-kurangnya 7. Tim ingin dua nilai uji yang mengapit batas tepat: nilai bulat terakhir yang ditolak dan nilai pertama yang diterima. Pasangan yang sesuai ialah …
 
-A. 5 dan 6
-B. 10 dan 11
-C. 6 dan 7
-D. 7 dan 8
+- **A.** 5 dan 6
+- **B.** 10 dan 11
+- **C.** 6 dan 7
+- **D.** 7 dan 8
 
 **Kunci: C.** Batas diterima dimulai tepat 7; bilangan sebelumnya 6 masih ditolak.
 
-## 97. Sulit
+## 97. Sulit — ID 107168
 
 Nilai mulai 7. Modul M mengalikan dua dan modul N menambah lima. Program memanggil M sampai selesai, baru N. Berapa nilai akhirnya?
 
-A. 19
-B. 70
-C. 24
-D. 14
+- **A.** 19
+- **B.** 70
+- **C.** 24
+- **D.** 14
 
 **Kunci: A.** Urutan M lalu N memberi 7×2+5=19; menukar urutannya menghasilkan angka berbeda.
 
-## 98. Sulit
+## 98. Sulit — ID 107169
 
 Antrean kejadian mula-mula [5, 6, 7, 8], kiri diproses lebih dahulu. Satu kejadian depan diproses dan dihapus, lalu kejadian 14 ditambahkan paling belakang. Kejadian berikut yang diproses bernomor …
 
-A. 6
-B. 14
-C. 8
-D. 5
+- **A.** 6
+- **B.** 14
+- **C.** 8
+- **D.** 5
 
 **Kunci: A.** Antrean baru [6, 7, 8, 14]; penambahan di belakang tidak mendahului kejadian yang sudah menunggu.
 
-## 99. Sulit
+## 99. Sulit — ID 107170
 
 Total mulai 0. Setiap putaran menambah total empat. Program berhenti segera setelah total sekurang-kurangnya 17. Berapa total pada saat berhenti?
 
-A. 20
-B. 17
-C. 5
-D. 16
+- **A.** 20
+- **B.** 17
+- **C.** 5
+- **D.** 16
 
 **Kunci: A.** Kelipatan empat pertama yang mencapai 17 adalah 20. Nilai sebelumnya 16 belum memenuhi batas.
 
-## 100. Sulit
+## 100. Sulit — ID 107171
 
 Program mengatur skor 6 sekali sebelum loop, kemudian menambah satu sebanyak 7 kali. Teman memindahkan blok atur ke dalam setiap putaran sebelum tambah. Berapa hasil program asli?
 
-A. 1
-B. 7
-C. 13
-D. 42
+- **A.** 1
+- **B.** 7
+- **C.** 13
+- **D.** 42
 
 **Kunci: C.** Pada program asli nilai awal hanya diatur sekali, sehingga 6+7=13. Pada perubahan teman, hasil akan kembali 7 tiap putaran.

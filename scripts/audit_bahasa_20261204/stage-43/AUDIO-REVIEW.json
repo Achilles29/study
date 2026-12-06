@@ -1,0 +1,71 @@
+{
+  "status": "transcript_answer_reference_verified",
+  "audio_manifest_sha256": "611817a0f1f9fc778d0c0ad0e4ba2df99509421829241089206ab8896d0ef38a",
+  "transcript_sha256": "0dfd32f3f4983ea66013c1c73714913c28c88ca070c84183139aa50460d8ae33",
+  "checks": [
+    {
+      "number": 4,
+      "transcript": "Bunga merah tumbuh ditaman",
+      "answer": "merah",
+      "source_and_key_match": true,
+      "sha256": "7e95b8fe56d70c6a3050932352ccfb11d0ac983ca651e00074cd8be0b82a2586"
+    },
+    {
+      "number": 12,
+      "transcript": "Aku bermain bola di halaman.",
+      "answer": "Bermain bola",
+      "source_and_key_match": true,
+      "sha256": "b7d20c162ef58b0e24803b1bb46247284be0bb189211b15a23d64953ccda276f"
+    },
+    {
+      "number": 19,
+      "transcript": "Langit Biru",
+      "answer": "biru",
+      "source_and_key_match": true,
+      "sha256": "f67de9106fdb1c93bdb8ed182e8f68d50e5960861cabe5975e693e0e7d38533c"
+    },
+    {
+      "number": 34,
+      "transcript": "Buka jendela sambut teman.",
+      "answer": "jendela menggantikan pintu",
+      "source_and_key_match": true,
+      "sha256": "1aad80e8d5301711e7773146511f96c83e31f837171bbb107f9f3142843d5705"
+    },
+    {
+      "number": 44,
+      "transcript": "Awan bergerak, angin menggoyang pohon.",
+      "answer": "Angin menggoyang pohon.",
+      "source_and_key_match": true,
+      "sha256": "9486d27d1a8dfd749d378a5c183c4c70824bf05706dc46161d59790f1810f54c"
+    },
+    {
+      "number": 54,
+      "transcript": "Taman hijau terlihat dari sini.",
+      "answer": "Kartu C",
+      "source_and_key_match": true,
+      "sha256": "4f038d68ec381a7010ea3ef51505f699f6617f96acc7468a69eb50a8a370099b"
+    },
+    {
+      "number": 65,
+      "transcript": "Daun Hijau, Langit Biru, Bunga Merah",
+      "answer": "B-A-C",
+      "source_and_key_match": true,
+      "sha256": "5ee57d9851bfdbe6b68ae113fcdf27f585cc3b0389193fd5bc5f5ab93c210d7d"
+    },
+    {
+      "number": 75,
+      "transcript": "Buka jendela, sambut pagi, senyum lebar.",
+      "answer": "Dengar burung",
+      "source_and_key_match": true,
+      "sha256": "481554a5ab09a9e03c97f9aa73a0a8a96ad4b534d280480603d4e19b050cb92f"
+    },
+    {
+      "number": 87,
+      "transcript": "Pagi datang, daun menari burung bernyanyi.",
+      "answer": "Bagian kedua dan ketiga",
+      "source_and_key_match": true,
+      "sha256": "82645dae9eb2ccfee42d805c2c4a8a2c97932694f275e0d010be8638af41976a"
+    }
+  ],
+  "scope": "Complete decoded ASR tokens match intended spoken examples ignoring punctuation, case, spacing; answer derived from recognized utterance and written question. No human listening claim."
+}

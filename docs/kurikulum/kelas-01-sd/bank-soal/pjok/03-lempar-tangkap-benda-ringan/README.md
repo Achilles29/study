@@ -13,3 +13,15 @@
 2. ID soal, ID opsi, gambar dan cakupan dipertahankan; versi isi bertambah melalui penyuntingan native bank. [Bukti revisi](CURATION-HARD-20261117.json).
 3. [Naskah terkini](SOAL-DAN-PEMBAHASAN.md) dan [CSV terkini](impor.csv) memuat revisi tersebut. Catatan audit awal bersifat historis; hash terkini berada di `review.json` dan `import-receipt.json`.
 4. Soal penalaran yang belum dapat dibaca mandiri dapat dibacakan pendamping; jawaban pengetahuan tidak menggantikan pengamatan gerak praktik.
+
+
+<!-- language-review-20261204-35 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. Tidak ada perubahan media.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-35.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+5. Revisi mencakup gerak manipulatif, perbedaan lintasan, kiriman versus penerimaan, pemilihan alat dan sasaran, giliran, komunikasi, penyesuaian, serta pengamatan hasil berdasarkan kriteria. Gambar asli nomor 81 digunakan untuk membaca arah jalur dan ruang menunggu. Acuan [Panduan PJOK Fase A 2025](https://repositori.kemendikdasmen.go.id/33612/1/6.%20Panduan%20Mata%20Pelajaran%20PJOK.pdf). Soal tertulis tidak menggantikan praktik dengan bimbingan guru.

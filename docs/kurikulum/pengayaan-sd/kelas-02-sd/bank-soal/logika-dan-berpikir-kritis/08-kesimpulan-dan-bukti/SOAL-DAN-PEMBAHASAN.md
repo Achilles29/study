@@ -1,1115 +1,1143 @@
-## 1. Mudah
+# Kesimpulan dan bukti — revisi bahasa 4 Desember 2026
 
-Tiga anak yang diwawancarai hari ini semuanya suka membaca. Kalimat yang paling sesuai catatan ialah ...
+Pilihan ganda ini melatih kesimpulan sesuai bukti, lingkup klaim, contoh tandingan, batas jumlah dan ketidakpastian. Data, pilihan dan kartu adalah rekaan; diskusikan alasan setiap simpulan.
 
-A. ketiga anak yang diwawancarai suka membaca
-B. setiap anak pasti memilih buku yang sama
-C. semua anak di dunia pasti suka membaca
-D. tak satu pun anak suka membaca
+## 1. Mudah — ID 62242
 
-**Kunci: A.** Catatan hanya mencakup tiga responden. Kesukaan seluruh anak di luar wawancara belum diketahui, begitu pula jenis buku yang disukai masing-masing.
+Pada cerita rekaan, tiga anak yang ditanya menyatakan suka membaca. Laporan mana sesuai dengan jawaban mereka?
 
-## 2. Mudah
+- **A.** Tiga anak yang ditanya suka membaca.
+- **B.** Seluruh siswa pasti membaca buku yang sama.
+- **C.** Semua anak di sekolah memilih membaca.
+- **D.** Tepat tiga anak di seluruh sekolah menyukai membaca.
 
-Satu kotak diperiksa dan berisi 4 pensil. Pernyataan yang sudah didukung pemeriksaan itu ialah ...
+**Kunci: A.** Data mencakup tiga jawaban tersebut, belum mencakup semua siswa atau buku favorit mereka.
 
-A. kotak yang diperiksa berisi 4 pensil saat dicek
-B. setiap pensil di sekolah ada di kotak itu
-C. tak ada kotak berisi pensil
-D. semua kotak selalu berisi 4 pensil
+## 2. Mudah — ID 62244
 
-**Kunci: A.** Jumlah empat berlaku untuk kotak dan waktu pemeriksaan yang disebut. Pemeriksaan satu kotak tidak menghitung semua pensil di sekolah.
 
-## 3. Mudah
 
-Rani menyatakan semua bunga di kebun merah. Ia menemukan satu bunga kuning di kebun yang sama. Temuan itu ...
+![Ilustrasi kartu atau daftar bukti](gambar/revisi-logika2-bukti-002.png)
 
-A. membantah kata semua pada pernyataan Rani
-B. membuktikan semua bunga justru kuning
-C. membuat bunga merah tak pernah ada
-D. tidak boleh dicatat karena berbeda
+ Rani menghitung gambar pensil pada satu kartu. Catatan mana sesuai dengan gambar?
 
-**Kunci: A.** Satu bunga bukan merah cukup menunjukkan tidak semua bunga di kebun itu merah. Masih mungkin ada bunga merah lain; temuan tidak membalik klaim menjadi semua kuning.
+- **A.** Kartu ini memuat empat pensil.
+- **B.** Semua kartu memiliki empat pensil.
+- **C.** Ada empat jenis pensil di sekolah.
+- **D.** Setiap pensil di sekolah ada pada kartu ini.
 
-## 4. Mudah
+**Kunci: A.** Empat adalah jumlah gambar pada satu kartu, bukan informasi tentang semua kartu atau pensil nyata.
 
-Dua tas belum dibuka. Jika belum ada informasi isinya, apakah isinya pasti kosong?
+## 3. Mudah — ID 62246
 
-A. Ya; isi hanya ada setelah dibuka
-B. Ya; semua yang tertutup pasti kosong
-C. Tidak; belum diperiksa berbeda dari kosong
-D. Tidak; berarti pasti penuh buku
+Rino menulis semua bunga pada poster berwarna merah. Ternyata poster juga mempunyai satu bunga kuning. Apa arti temuan itu?
 
-**Kunci: C.** Keadaan belum diketahui tidak menentukan jumlah isi. Bisa kosong atau berisi; pemeriksaan atau informasi lain diperlukan.
+- **A.** Klaim bahwa semua bunga merah terbantahkan.
+- **B.** Seluruh bunga pasti kuning.
+- **C.** Poster tidak mempunyai bunga merah.
+- **D.** Tepat satu bunga merah ada pada poster.
 
-## 5. Mudah
+**Kunci: A.** Satu bunga kuning sudah tidak sesuai dengan semua merah. Jumlah bunga merah yang lain belum diketahui.
 
-Pada daftar lengkap lima peserta, empat hadir dan satu tidak. Kesimpulan yang benar ialah ...
+## 4. Mudah — ID 62248
 
-A. peserta yang hadir pasti berjumlah lima
-B. semua hadir
-C. tak seorang pun hadir
-D. tidak semua peserta hadir
+Pada tabel, warna dua kartu belum diisi. Apakah kotak data itu berarti kedua kartu tidak berwarna?
 
-**Kunci: D.** Satu ketidakhadiran menolak semua hadir, tetapi empat yang hadir menolak tidak seorang pun hadir. Kata tidak semua berbeda dari tidak satu pun.
+- **A.** Ya, keduanya pasti tidak berwarna.
+- **B.** Ya, keduanya pasti putih.
+- **C.** Tidak; warna belum dicatat.
+- **D.** Tidak, keduanya pasti merah.
 
-## 6. Mudah
+**Kunci: C.** Kolom kosong menunjukkan informasi belum tersedia. Itu berbeda dari bukti bahwa kartu tidak mempunyai warna tertentu.
 
-Ari mencatat dua dari empat kartu berwarna biru. Bukti untuk kalimat “ada kartu biru” ialah ...
+## 5. Mudah — ID 62250
 
-A. jumlah huruf nama guru
-B. dua kartu biru yang tercatat
-C. warna tas Ari
-D. dugaan bahwa semua kartu mungkin sama
+Lima kartu pada daftar sudah diperiksa. Empat bergambar daun, satu bergambar bunga. Kesimpulan mana tepat?
 
-**Kunci: B.** Dua contoh yang benar-benar ada mendukung keberadaan kartu biru. Tidak perlu seluruh kartu biru untuk menyatakan ada.
+- **A.** Tidak ada kartu bergambar daun.
+- **B.** Kelima kartu bergambar daun.
+- **C.** Empat kartu bergambar bunga.
+- **D.** Tidak semua kartu bergambar daun.
 
-## 7. Mudah
+**Kunci: D.** Satu bunga membuktikan tidak semua daun; empat daun tetap ada, sehingga tidak semua berbeda dari tidak satu pun.
+
+## 6. Mudah — ID 62252
+
+Dari empat gambar, dua tampak memiliki lingkaran biru. Informasi mana cukup untuk menyatakan “ada lingkaran biru”?
+
+- **A.** Jumlah gambar yang belum ditinjau.
+- **B.** Dua lingkaran biru yang terlihat.
+- **C.** Warna bingkai favorit Rani.
+- **D.** Nama pembuat gambar.
+
+**Kunci: B.** Setidaknya satu contoh yang sesuai sudah membuktikan keberadaan ciri, apalagi terlihat dua.
+
+## 7. Mudah — ID 62254
 
 Catatan hari Senin menunjukkan hujan. Untuk laporan hari itu, kalimat yang tepat ialah ...
 
-A. hujan tercatat pada Senin yang diamati
-B. setiap Senin sepanjang tahun pasti hujan
-C. hari Selasa pasti kering
-D. semua kota hujan pada waktu sama
+- **A.** hujan tercatat pada Senin yang diamati
+- **B.** setiap Senin sepanjang tahun pasti hujan
+- **C.** hari Selasa pasti kering
+- **D.** semua kota hujan pada waktu sama
 
 **Kunci: A.** Satu hari yang diamati tidak menentukan semua Senin, hari lain, atau semua lokasi. Laporan menyebut batas waktu agar sesuai bukti.
 
-## 8. Mudah
+## 8. Mudah — ID 62256
 
 
 
-![Ilustrasi soal](gambar/08-enam-kartu.png)
+![Ilustrasi kartu atau daftar bukti](gambar/08-enam-kartu.png)
 
- Seorang anak berkata keenam kartu semuanya merah. Bukti pada gambar yang membantahnya ialah ...
+ Dini menyatakan keenam kartu berwarna merah. Bukti mana langsung membantahnya?
 
-A. kartu 5 berbentuk segitiga
-B. kartu 3 dan 4 berwarna biru
-C. kartu 1 dan 2 berwarna merah
-D. angka 6 ditulis paling kanan pada baris bawah
+- **A.** Kartu 5 berbentuk segitiga.
+- **B.** Kartu 3 dan 4 berwarna biru.
+- **C.** Kartu 1 dan 2 berwarna merah.
+- **D.** Kartu 6 berada di baris bawah.
 
-**Kunci: B.** Ada dua kartu biru pada kumpulan yang sama. Satu saja sudah cukup membantah semua merah; menyebut 3/4 menunjukkan bukti yang cocok, bukan sekadar bentuk berbeda.
+**Kunci: B.** Dua kartu biru bertentangan dengan semua merah. Bentuk atau posisi tidak membantah klaim warna.
 
-## 9. Mudah
+## 9. Mudah — ID 62258
 
-Pernyataan “mungkin ada buku di laci” paling tepat menunjukkan ...
+Rani membaca satu kartu gambar sebagian saja. Ia mengatakan “Mungkin ada lingkaran di bagian lain.” Apa status pernyataannya?
 
-A. semua laci sudah diperiksa
-B. laci pasti berisi buku
-C. kemungkinan yang belum dipastikan
-D. laci pasti kosong
+- **A.** Bukti seluruh gambar telah diperiksa.
+- **B.** Kepastian bahwa tidak ada lingkaran.
+- **C.** Dugaan yang belum dipastikan.
+- **D.** Kepastian bahwa ada tiga lingkaran.
 
-**Kunci: C.** Mungkin belum menyatakan kepastian ada atau tidak ada. Informasi tambahan dapat menguatkan atau menolak dugaan.
+**Kunci: C.** Kata mungkin tidak menetapkan benar atau salah. Bagian lain perlu bukti.
 
-## 10. Mudah
+## 10. Mudah — ID 62260
 
-Empat buku di rak ini semuanya bersampul biru. Apa yang dapat disimpulkan tentang empat buku itu?
+Empat sampul pada gambar katalog sudah diperiksa dan semuanya biru. Apa yang boleh disimpulkan?
 
-A. semua buku di kota biru
-B. semua buku pasti mempunyai isi sama
-C. semuanya biru pada rak yang diamati
-D. tak ada buku warna lain di dunia
+- **A.** Semua buku yang pernah ada bersampul biru.
+- **B.** Keempat buku mempunyai isi yang sama.
+- **C.** Keempat sampul pada gambar itu biru.
+- **D.** Semua sampul katalog lain pasti biru.
 
-**Kunci: C.** Kumpulan empat buku sudah diperiksa. Kesimpulan semua berlaku dalam kumpulan itu, bukan seluruh buku di luar rak atau kesamaan isinya.
+**Kunci: C.** Daftar lengkap memungkinkan klaim tentang keempat sampul itu, bukan semua buku atau isi bukunya.
 
-## 11. Mudah
+## 11. Mudah — ID 62262
 
-Bela berkata ia melihat 3 burung, Cici berkata melihat 2 burung pada tempat dan waktu berbeda. Apakah kedua catatan otomatis bertentangan?
+Katalog lama memuat tiga gambar burung, versi baru dua. Apakah dua catatan jumlah itu otomatis bertentangan?
 
-A. Ya; semua hitungan burung harus selalu sama
-B. Tidak; berarti pasti ada 5 burung berbeda
-C. Tidak; pengamatan berbeda waktu/tempat dapat memberi jumlah berbeda
-D. Ya; salah satunya pasti tidak jujur
+- **A.** Ya, setiap katalog harus memiliki jumlah sama.
+- **B.** Tidak, berarti terdapat lima gambar berbeda pada katalog baru.
+- **C.** Tidak, karena membahas versi berbeda.
+- **D.** Ya, kedua laporan harus diganti menjadi tiga.
 
-**Kunci: C.** Perbedaan lingkup dapat menjelaskan jumlah berbeda tanpa saling menolak. Menjumlahkan juga belum tentu menghitung burung berbeda; burung yang sama bisa berpindah tempat.
+**Kunci: C.** Jumlah dapat berubah antara versi. Data tidak menunjukkan jumlah gambar unik dari gabungan kedua versi tanpa keterangan lain.
 
-## 12. Mudah
+## 12. Mudah — ID 62264
 
 Satu contoh yang menunjukkan klaim “semua nomor pada kartu genap” salah ialah ...
 
-A. kartu bernomor 4
-B. sebuah kartu bernomor 3 pada kumpulan yang dibahas
-C. kartu bernomor 6
-D. kartu bernomor 2
+- **A.** kartu bernomor 4
+- **B.** sebuah kartu bernomor 3 pada kumpulan yang dibahas
+- **C.** kartu bernomor 6
+- **D.** kartu bernomor 2
 
 **Kunci: B.** Tiga ganjil sehingga bertentangan dengan semua genap. Tiga contoh genap lainnya cocok dengan klaim dan tidak membantahnya.
 
-## 13. Mudah
+## 13. Mudah — ID 62266
 
-Guru menulis “paling sedikit 2 anak membawa topi”. Catatan 3 anak membawa topi ...
+Guru menulis syarat “paling sedikit dua bintang pada poster”. Poster P memiliki tiga bintang. Apakah syaratnya tercapai?
 
-A. bertentangan karena harus tepat 2
-B. membuktikan semua anak membawa topi
-C. memenuhi pernyataan itu
-D. berarti tidak ada yang membawa
+- **A.** Tidak, harus tepat dua.
+- **B.** Tidak, jumlah harus kurang dari dua.
+- **C.** Ya, tiga lebih dari dua.
+- **D.** Ya, berarti semua poster harus memiliki tiga.
 
-**Kunci: C.** Paling sedikit dua memperbolehkan dua atau lebih. Jumlah tiga cocok, tetapi belum menghitung seluruh kelas yang mungkin lebih banyak.
+**Kunci: C.** Paling sedikit dua menerima dua dan jumlah lebih besar. Tidak membatasi seluruh poster lain.
 
-## 14. Mudah
+## 14. Mudah — ID 62268
 
-Tepat 2 kotak terbuka. Pernyataan yang searti ialah ...
+Pada satu gambar, tepat dua kartu diberi bingkai. Mana ungkapan yang searti?
 
-A. jumlahnya boleh tiga
-B. tidak ada kotak terbuka
-C. jumlah kotak terbuka dua, tidak lebih dan tidak kurang
-D. jumlahnya sedikitnya dua tanpa batas atas
+- **A.** Dua atau lebih.
+- **B.** Kurang dari dua.
+- **C.** Dua, tidak lebih dan tidak kurang.
+- **D.** Dua atau tiga.
 
-**Kunci: C.** Tepat mengikat jumlah pada dua saja. Paling sedikit dua memiliki batas berbeda karena juga memperbolehkan tiga dan seterusnya.
+**Kunci: C.** Kata tepat menyatakan satu jumlah tertentu, bukan batas bawah.
 
-## 15. Mudah
+## 15. Mudah — ID 62270
 
-Ari ingin memastikan semua 4 kursi di ruang ini kosong. Bukti yang paling langsung ialah ...
+Dito ingin menyatakan semua empat ikon pada satu lembar bergambar bunga. Bukti mana paling langsung memastikan klaim?
 
-A. mendengar satu orang suka duduk
-B. memeriksa masing-masing dari 4 kursi pada waktu yang sama
-C. menghitung jumlah huruf kata kursi
-D. hanya melihat satu kursi kosong
+- **A.** Satu ikon terlihat bunga.
+- **B.** Keempat ikon diperiksa dan masing-masing bunga.
+- **C.** Judul lembar mengatakan bunga.
+- **D.** Tiga ikon tidak diperiksa.
 
-**Kunci: B.** Klaim mencakup seluruh empat kursi. Memeriksa satu kursi saja belum memastikan tiga lainnya kosong. Batas waktu perlu sama bila keadaan dapat berubah.
+**Kunci: B.** Klaim membahas empat ikon. Pemeriksaan lengkap pada lembar itu mendukung bahwa semua sesuai.
 
-## 16. Mudah
+## 16. Mudah — ID 62272
 
-Tiga pensil yang dicoba semuanya bisa menulis. Pensil keempat belum dicoba. Tentang pensil keempat, kesimpulan yang tepat ialah ...
+Tiga dari empat simbol pada daftar sudah teridentifikasi sebagai bintang. Simbol keempat belum terlihat. Apa kesimpulan tentang simbol keempat?
 
-A. pasti bukan pensil
-B. pasti tidak bisa menulis
-C. pasti bisa menulis
-D. belum diketahui dari uji tiga pensil itu saja
+- **A.** Pasti bintang.
+- **B.** Pasti lingkaran.
+- **C.** Pasti bukan simbol.
+- **D.** Jenisnya belum diketahui.
 
-**Kunci: D.** Hasil pada tiga benda tidak menguji benda keempat. Mungkin serupa, tetapi kepastian fungsi memerlukan bukti yang mencakupnya.
+**Kunci: D.** Hasil untuk tiga simbol tidak menyediakan informasi bentuk simbol keempat.
 
-## 17. Mudah
+## 17. Mudah — ID 62274
 
 Catatan lengkap warna tiga bola ialah merah, biru, merah. Pernyataan yang sesuai ialah ...
 
-A. ada bola merah dan ada bola biru
-B. semua bola biru
-C. tidak ada bola merah
-D. semua bola merah
+- **A.** ada bola merah dan ada bola biru
+- **B.** semua bola biru
+- **C.** tidak ada bola merah
+- **D.** semua bola merah
 
 **Kunci: A.** Dua warna benar-benar muncul pada daftar. Kata ada memerlukan setidaknya satu contoh, sedangkan klaim semua gagal karena ada warna lain.
 
-## 18. Mudah
+## 18. Mudah — ID 62276
 
-Satu berita tentang kegiatan kelas tidak mencantumkan tanggal. Informasi yang berguna sebelum memakainya untuk jadwal hari ini ialah ...
+Rani memegang katalog bertuliskan edisi pertama, tetapi ingin mengetahui jumlah gambar pada edisi kedua. Informasi apa diperlukan?
 
-A. siapa mempunyai tas paling besar
-B. berapa warna kesukaan pembaca
-C. kapan kegiatan itu berlangsung
-D. panjang nama aplikasi saja
+- **A.** Warna kesukaan penulis.
+- **B.** Jumlah huruf judul edisi pertama.
+- **C.** Katalog atau catatan jumlah dari edisi kedua.
+- **D.** Nama toko penjual katalog.
 
-**Kunci: C.** Tanggal membantu menilai apakah informasi berlaku untuk hari ini. Informasi lama dapat benar untuk waktunya tetapi tidak menjadi jadwal sekarang.
+**Kunci: C.** Edisi lama bisa benar untuk versinya, tetapi belum menjelaskan jumlah gambar pada edisi baru.
 
-## 19. Mudah
+## 19. Mudah — ID 62278
 
 Rani menemukan satu jawaban hitungan pada poster salah. Kesimpulan yang paling tepat ialah ...
 
-A. tidak ada jawaban yang boleh diperiksa lagi
-B. semua jawaban di poster pasti salah
-C. poster itu memuat setidaknya satu kesalahan
-D. semua poster lain juga salah
+- **A.** tidak ada jawaban yang boleh diperiksa lagi
+- **B.** semua jawaban di poster pasti salah
+- **C.** poster itu memuat setidaknya satu kesalahan
+- **D.** semua poster lain juga salah
 
 **Kunci: C.** Satu contoh salah membuktikan adanya kesalahan di poster tersebut. Untuk menilai jawaban lain perlu memeriksanya, bukan memperluas penilaian tanpa bukti.
 
-## 20. Mudah
+## 20. Mudah — ID 62280
 
 Empat anak diminta memilih apel atau jeruk. Catatan lengkapnya apel, apel, jeruk, apel. Pilihan yang lebih banyak dalam kelompok ini ialah ...
 
-A. jeruk, 3 anak
-B. apel, 3 anak
-C. apel, 4 anak
-D. keduanya sama 2 anak
+- **A.** jeruk, 3 anak
+- **B.** apel, 3 anak
+- **C.** apel, 4 anak
+- **D.** keduanya sama 2 anak
 
 **Kunci: B.** Hitung setiap jawaban: apel tiga, jeruk satu. Ini pilihan kelompok empat anak pada catatan, bukan kesukaan semua anak di luar kelompok.
 
-## 21. Mudah
+## 21. Mudah — ID 62282
 
-Dua anak berbeda pendapat tentang jumlah balok di kotak. Cara memeriksa yang sesuai ialah ...
+Dua gambar rangkuman memberi jumlah bintang berbeda untuk poster yang sama. Apa yang membantu menentukan catatan yang tepat?
 
-A. pilih yang berbicara paling keras
-B. anggap teman dekat pasti benar
-C. hitung balok pada kotak yang sama dengan cara jelas
-D. pilih angka terbesar tanpa mengecek
+- **A.** Pilih laporan yang datang lebih dahulu.
+- **B.** Pilih angka terbesar.
+- **C.** Hitung ulang bintang pada poster dengan aturan hitung sama.
+- **D.** Bandingkan warna sampul laporan.
 
-**Kunci: C.** Bukti perlu berhubungan dengan jumlah balok yang dibahas. Cara menghitung dan kotak yang sama membantu meninjau perbedaan catatan.
+**Kunci: C.** Hitungan ulang atas objek dan kriteria yang sama dapat memberi bukti untuk meninjau perbedaan.
 
-## 22. Mudah
+## 22. Mudah — ID 62284
 
-Kalimat “belum ada catatan anak yang memilih hijau” berarti ...
+Lembar pilihan gambar belum memuat satu pun pilihan warna hijau. Apa kesimpulan yang paling tepat?
 
-A. tak ada anak di dunia menyukai hijau
-B. semua anak sudah ditanya dan menolak hijau
-C. hijau pasti bukan warna
-D. catatan yang tersedia belum memuat pilihan hijau
+- **A.** Tidak seorang pun di dunia menyukai hijau.
+- **B.** Semua peserta sudah menolak hijau.
+- **C.** Semua kartu pasti bukan hijau.
+- **D.** Belum ada pilihan hijau pada catatan yang tersedia.
 
-**Kunci: D.** Batasnya ada pada catatan tersedia. Bisa saja belum semua anak ditanya atau belum semua jawaban dicatat. Jangan menambah klaim lengkap yang tidak diberikan.
+**Kunci: D.** Data yang tersedia belum memuat hijau, tetapi belum diketahui apakah datanya lengkap untuk seluruh peserta.
 
-## 23. Mudah
+## 23. Mudah — ID 62286
 
-Dua dari enam kartu sudah dibuka dan keduanya bintang. Apa yang belum dapat dipastikan?
 
-A. dua kartu terbuka bintang
-B. keempat kartu tertutup juga bintang
-C. masih ada empat kartu yang belum dibuka
-D. ada paling sedikit dua bintang pada enam kartu
 
-**Kunci: B.** Empat kartu tertutup belum diberi informasi bentuk. Tiga pilihan lain mengikuti langsung dari jumlah dan hasil pembukaan yang disebut.
+![Ilustrasi kartu atau daftar bukti](gambar/revisi-logika2-bukti-023.png)
 
-## 24. Mudah
+ Enam kartu memiliki bentuk, tetapi baru dua bentuk terlihat dan keduanya bintang. Empat lainnya diberi tanda tanya. Informasi mana belum dapat dipastikan?
 
-Tiga botol diuji satu per satu dan semuanya tidak bocor pada uji itu. Pernyataan yang sesuai ialah ...
+- **A.** Dua kartu yang terlihat adalah bintang.
+- **B.** Apakah keempat kartu lain semuanya bintang.
+- **C.** Empat kartu belum terlihat bentuknya.
+- **D.** Sedikitnya ada dua bintang.
 
-A. ketiga botol tidak bocor pada uji yang dilakukan
-B. tidak ada cairan pada semua botol
-C. semua botol di toko pasti sama
-D. botol itu tak mungkin bocor pada semua waktu
+**Kunci: B.** Empat bentuk yang belum diketahui dapat berbeda dari dua bentuk yang terlihat.
 
-**Kunci: A.** Uji memberi hasil pada tiga botol dalam kondisi dan waktu tertentu. Keadaan nanti atau botol lain tidak otomatis dijamin oleh hasil tersebut.
+## 24. Mudah — ID 62288
 
-## 25. Mudah
+Tiga contoh judul diperiksa dan semuanya terbaca oleh pengamat. Pernyataan mana didukung?
+
+- **A.** Ketiga judul itu terbaca pada pengamatan tersebut.
+- **B.** Semua judul buku selalu terbaca.
+- **C.** Judul itu pasti disukai setiap orang.
+- **D.** Setiap versi cetakan akan selalu sama.
+
+**Kunci: A.** Bukti terbatas pada tiga contoh dan satu pengamatan, belum berlaku bagi semua judul atau waktu.
+
+## 25. Mudah — ID 62290
 
 Tio berkata “semua 4 kartu di kotak bernomor kurang dari 5”. Daftar lengkapnya 1, 2, 3, 4. Pernyataannya ...
 
-A. berarti semua angka kurang dari 5
-B. belum dapat diperiksa meski seluruh daftar tersedia
-C. benar untuk empat kartu itu
-D. salah karena 4 tidak kurang dari 5
+- **A.** berarti semua angka kurang dari 5
+- **B.** belum dapat diperiksa meski seluruh daftar tersedia
+- **C.** benar untuk empat kartu itu
+- **D.** salah karena 4 tidak kurang dari 5
 
 **Kunci: C.** Masing-masing angka 1/2/3/4 lebih kecil dari 5. Karena daftar lengkap untuk kotak itu, klaim tentang keempatnya dapat diperiksa. Itu tidak berlaku untuk semua bilangan.
 
-## 26. Mudah
+## 26. Mudah — ID 62292
 
-Seorang anak menyimpulkan tidak ada bola merah setelah melihat satu bola biru di keranjang. Apa yang masih kurang?
+Di bagian pertama poster hanya terlihat satu lingkaran biru. Rani berkata tidak ada lingkaran merah di seluruh poster. Apa bukti yang masih diperlukan?
 
-A. nama warna biru dalam bahasa lain
-B. jumlah huruf kata merah
-C. pernyataan bola biru bukan merah saja
-D. pemeriksaan bola lain atau data lengkap warna seluruh isi
+- **A.** Ukuran lingkaran biru itu saja.
+- **B.** Nama pembuat poster.
+- **C.** Jumlah huruf pada kata biru.
+- **D.** Informasi warna seluruh lingkaran pada poster.
 
-**Kunci: D.** Satu bola biru tidak menyingkirkan kemungkinan ada bola merah lain. Klaim tidak ada mencakup seluruh isi keranjang, sehingga bukti perlu mencakupnya.
+**Kunci: D.** Satu lingkaran biru belum menolak kemungkinan ada lingkaran merah pada bagian lain.
 
-## 27. Mudah
+## 27. Mudah — ID 62294
 
 Jika satu pengukuran belum jelas terbaca, tindakan yang membantu menjaga laporan ialah ...
 
-A. salin angka teman tanpa melihat benda sama
-B. tandai belum pasti lalu ukur ulang dengan cara yang jelas
-C. hapus satuan agar tampak sederhana
-D. isi angka favorit seolah sudah diukur
+- **A.** salin angka teman tanpa melihat benda sama
+- **B.** tandai belum pasti lalu ukur ulang dengan cara yang jelas
+- **C.** hapus satuan agar tampak sederhana
+- **D.** isi angka favorit seolah sudah diukur
 
 **Kunci: B.** Ketidakpastian perlu dinyatakan dan diperbaiki lewat pengamatan. Angka tebakan yang disajikan sebagai hasil membuat pembaca salah memahami bukti.
 
-## 28. Mudah
+## 28. Mudah — ID 62296
 
-Dari empat pernyataan, mana yang sudah membatasi lingkup dengan jelas?
+Pernyataan mana paling jelas membatasi objek dan versi yang dibahas?
 
-A. semua orang selalu menyukai hal sama
-B. setiap benda di mana pun pasti berubah
-C. semua tanaman pasti selalu tumbuh sama
-D. dua tanaman yang diamati di kelas ini bertambah tinggi selama seminggu
+- **A.** Semua pita selalu bertambah panjang.
+- **B.** Setiap gambar di mana pun berubah.
+- **C.** Semua warna selalu disukai.
+- **D.** Dua pita pada gambar edisi pertama bertambah panjang setelah direvisi.
 
-**Kunci: D.** Kalimat tentang dua tanaman yang diamati menyebut jumlah objek, lokasi dan periode pengamatan. Batas itu membantu pembaca mengetahui apa yang dicakup bukti, tanpa memperluasnya ke semua tanaman.
+**Kunci: D.** Pilihan pertama menyebut dua objek tertentu dan perubahan antara dua versi. Tidak menyamaratakan seluruh gambar.
 
-## 29. Mudah
+## 29. Mudah — ID 62298
 
-Lima anak semuanya telah diperiksa pada daftar hadir hari ini dan semuanya hadir. Untuk kelompok lima anak itu, klaim semua hadir ...
+Pada koleksi lima kartu, seluruh kartu diperiksa dan masing-masing memiliki bingkai. Klaim semua lima kartu berbingkai ...
 
-A. pasti salah karena jumlahnya kecil
-B. membuktikan semua anak di negara ini hadir
-C. berarti besok semuanya pasti hadir lagi
-D. didukung oleh pemeriksaan lengkap hari ini
+- **A.** Belum dapat diperiksa meski semuanya sudah dilihat.
+- **B.** Membuktikan semua kartu di dunia berbingkai.
+- **C.** Membuktikan semua gambar pada kartu sama.
+- **D.** Didukung oleh pemeriksaan lengkap koleksi itu.
 
-**Kunci: D.** Kumpulan kecil yang memang seluruhnya diperiksa cukup untuk klaim tentang kumpulan itu pada waktu tersebut. Masalah muncul bila kesimpulan diperluas ke kelompok atau waktu yang tidak diperiksa.
+**Kunci: D.** Kumpulan yang lengkap cukup untuk klaim tentang kumpulan tersebut saja.
 
-## 30. Mudah
+## 30. Mudah — ID 62300
 
 Satu kartu menunjukkan 2+3=5. Bukti itu cocok dengan pernyataan ...
 
-A. semua penjumlahan hasilnya 5
-B. ada contoh penjumlahan yang hasilnya 5
-C. tidak ada penjumlahan yang menghasilkan 5
-D. semua angka sama dengan 5
+- **A.** semua penjumlahan hasilnya 5
+- **B.** ada contoh penjumlahan yang hasilnya 5
+- **C.** tidak ada penjumlahan yang menghasilkan 5
+- **D.** semua angka sama dengan 5
 
 **Kunci: B.** Contoh tersebut membuktikan keberadaan satu penjumlahan berjumlah lima. Tidak membuktikan setiap penjumlahan akan memberi hasil sama.
 
-## 31. Sedang
+## 31. Sedang — ID 62302
 
-Enam anak dalam satu kelompok. Empat sudah menjawab suka membaca, dua belum menjawab. Jumlah yang suka membaca dalam kelompok itu masih mungkin ...
+Dalam daftar rekaan enam pilihan membaca atau tidak membaca, empat memilih membaca dan dua jawaban belum tercatat. Berapa jumlah yang masih mungkin memilih membaca?
 
-A. tepat 4 saja
-B. tepat 6 saja
-C. 0 sampai 2 anak
-D. 4 sampai 6 anak
+- **A.** Tepat 4 saja
+- **B.** Tepat 6 saja
+- **C.** 0, 1, atau 2
+- **D.** 4, 5, atau 6
 
-**Kunci: D.** Empat jawaban ya sudah pasti. Dua jawaban belum diketahui dapat menambah nol, satu, atau dua. Belum menjawab bukan berarti tidak suka, dan bukan pula pasti suka.
+**Kunci: D.** Empat sudah tercatat. Dua jawaban belum diketahui dapat menambah nol, satu, atau dua pilihan.
 
-## 32. Sedang
-
-Enam kartu terdiri dari 3 bintang, 2 lingkaran yang sudah terlihat, serta 1 kartu tertutup. Banyak bintang paling banyak ialah ...
-
-A. 3
-B. 4
-C. 5
-D. 6
-
-**Kunci: B.** Tiga bintang sudah diketahui dan hanya satu kartu belum diketahui. Jika kartu itu bintang, total empat. Dua lingkaran tidak ikut berubah menjadi bintang hanya karena belum ada informasi kartu terakhir.
-
-## 33. Sedang
-
-Empat anak A, B, C, D telah didata lengkap. Pembawa buku hanya A dan B; pembawa pensil hanya B dan C. D tidak membawa buku maupun pensil. Siapa membawa buku dan pensil?
-
-A. D
-B. A
-C. C
-D. B
-
-**Kunci: D.** B muncul pada kedua daftar. A hanya di buku, C hanya di pensil, D tidak di keduanya. Gabungan dan irisan daftar menjawab pertanyaan berbeda.
-
-## 34. Sedang
+## 32. Sedang — ID 62304
 
 
 
-![Ilustrasi soal](gambar/08-enam-kartu.png)
+![Ilustrasi kartu atau daftar bukti](gambar/revisi-logika2-bukti-032.png)
 
- Klaim “setiap lingkaran pada gambar berwarna biru” dibantah oleh ...
+ Enam kartu terdiri dari tiga bintang, dua lingkaran, dan satu bentuk belum dicatat. Paling banyak berapa kartu dapat berupa bintang?
 
-A. lingkaran merah pada kartu 2 dan 6
-B. segitiga merah pada kartu 1
-C. segitiga biru pada kartu 3
-D. lingkaran biru pada kartu 4
+- **A.** 3
+- **B.** 4
+- **C.** 5
+- **D.** 6
 
-**Kunci: A.** Klaim membahas lingkaran, jadi contoh tandingan harus lingkaran yang bukan biru. Kartu 2/6 memenuhi itu. Segitiga berada di luar jenis bentuk yang menjadi lingkup klaim.
+**Kunci: B.** Sudah diketahui tiga bintang. Hanya satu kartu yang belum diketahui dapat menambah satu, sehingga maksimum empat.
 
-## 35. Sedang
+## 33. Sedang — ID 62306
 
-Rani memakai daftar kegiatan yang berjudul “jadwal tahun lalu” untuk memastikan kegiatan besok. Kekurangan bukti utamanya ialah ...
+Empat kartu A,B,C,D telah diberi label. Daftar daun hanya A dan B. Daftar bingkai biru hanya B dan C. D tidak memenuhi keduanya. Kartu mana muncul di kedua daftar?
 
-A. jadwal lama tidak pernah benar pada waktunya
-B. semua kegiatan besok pasti batal
-C. judul panjang pasti berarti salah
-D. jadwal itu belum memastikan keadaan tahun ini
+- **A.** A
+- **B.** C
+- **C.** D
+- **D.** B
 
-**Kunci: D.** Daftar bisa benar pada tahun lalu tetapi belum menjadi bukti jadwal besok. Perlu informasi yang memang berlaku untuk periode sekarang, tanpa menganggap seluruh isi masa lalu salah.
+**Kunci: D.** B adalah satu-satunya label pada dua daftar sekaligus.
 
-## 36. Sedang
+## 34. Sedang — ID 62308
 
-Catatan P menyebut Ari dan Bela membawa bola. Catatan Q menyebut Bela dan Cici membawa bola. Jumlah anak berbeda yang sudah tercatat membawa bola ialah ...
 
-A. 3
-B. 2
-C. 1
-D. 4
 
-**Kunci: A.** Gabungkan nama Ari/Bela/Cici. Bela muncul dua kali pada catatan, tetapi tetap satu anak. Jumlah kemunculan nama tidak selalu sama dengan jumlah orang berbeda.
+![Ilustrasi kartu atau daftar bukti](gambar/08-enam-kartu.png)
 
-## 37. Sedang
+ Klaim “setiap lingkaran pada gambar berwarna biru” diperiksa. Bukti mana langsung bertentangan?
 
-Tinggi tiga tanaman yang seluruhnya diperiksa ialah 3, 3, 4 cm. Pernyataan “ketiganya sama tinggi” ...
+- **A.** Lingkaran merah pada kartu 2 dan 6.
+- **B.** Segitiga merah pada kartu 1.
+- **C.** Segitiga biru pada kartu 3.
+- **D.** Lingkaran biru pada kartu 4.
 
-A. membuktikan tak satu pun tanaman tinggi 3 cm
-B. salah, karena ada satu setinggi 4 cm dan dua setinggi 3 cm
-C. belum dapat diperiksa meski tiga ukurannya lengkap
-D. benar, karena dua angka pertama sama
+**Kunci: A.** Contoh lawan harus lingkaran tetapi bukan biru. Kartu 2 dan 6 merah serta berbentuk lingkaran.
 
-**Kunci: B.** Dua yang sama belum menjamin yang ketiga sama. Satu ukuran 4 berbeda dari 3 sudah membantah klaim kesamaan ketiganya, tetapi dua tanaman 3 tetap ada.
+## 35. Sedang — ID 62310
 
-## 38. Sedang
+Sari menggunakan daftar jumlah gambar dari buku versi lama untuk memastikan buku versi baru memuat jumlah yang sama. Apa kelemahan alasannya?
 
-Kelas berisi 12 anak. Lima anggota klub bacanya semuanya suka membaca. Kesimpulan bahwa semua anak kelas suka membaca belum kuat karena ...
+- **A.** Daftar lama pasti salah ketika dibuat.
+- **B.** Buku baru pasti kosong.
+- **C.** Nama buku menentukan jumlah gambar.
+- **D.** Versi lama belum membuktikan isi versi baru.
 
-A. anggota klub tidak termasuk anak kelas
-B. lima jawaban ya pasti salah
-C. semua anak di luar klub pasti tidak suka
-D. anak di luar lima anggota klub belum tercakup
+**Kunci: D.** Keterangan versi lama berlaku bagi versi lama. Perlu bukti tentang versi baru.
 
-**Kunci: D.** Kelompok yang ditanya hanya bagian kelas dan punya ciri khusus. Kesimpulan sebaiknya menyebut lima anggota yang ditanya; tidak mengarang jawaban anak lain.
+## 36. Sedang — ID 62312
 
-## 39. Sedang
+Daftar P memuat gambar A dan B, daftar Q B dan C. Huruf sama merujuk gambar yang sama. Berapa gambar berbeda yang disebut?
 
-Semua 4 kotak pada rak diperiksa berisi paling sedikit 1 pensil. Apa yang dapat dipastikan?
+- **A.** 3
+- **B.** 2
+- **C.** 1
+- **D.** 4
 
-A. setiap kotak berisi tepat 1 pensil
-B. jumlah semua pensil tepat 4
-C. semua kotak di sekolah berisi pensil
-D. tidak ada kotak kosong dari keempat kotak itu
+**Kunci: A.** Gabungan adalah A,B,C. B tercatat dua kali tetapi tetap satu gambar.
 
-**Kunci: D.** Paling sedikit satu menolak kosong pada setiap kotak yang diperiksa. Isinya bisa lebih dari satu sehingga jumlah total tidak harus empat. Lingkup rak juga tidak otomatis semua sekolah.
+## 37. Sedang — ID 62314
 
-## 40. Sedang
 
-Daftar jumlah buku mencatat Senin 3, Selasa belum dicatat, Rabu 5. Kesimpulan “Selasa 0” ...
 
-A. berarti Rabu juga 0
-B. membuktikan tak ada buku pada semua hari
-C. belum didukung; tidak tercatat bukan angka nol
-D. pasti benar karena kolomnya kosong
+![Ilustrasi kartu atau daftar bukti](gambar/revisi-logika2-bukti-037.png)
 
-**Kunci: C.** Kolom kosong dapat berarti data belum diisi. Perlu catatan Selasa untuk menentukan jumlah; jangan mengganti tidak diketahui dengan nol.
+ Tiga garis seluruhnya diukur: 3,3,4 petak. Rina berkata ketiganya sama panjang. Apa koreksinya?
 
-## 41. Sedang
+- **A.** Tiga garis sama karena dua angka pertama sama.
+- **B.** Garis ketiga lebih panjang daripada dua lainnya.
+- **C.** Garis ketiga lebih pendek satu.
+- **D.** Kedua garis pertama tidak memiliki panjang.
 
-Dari 8 pensil, lima sudah dicoba dan semuanya menulis. Untuk memastikan semua 8 menulis pada uji saat ini, masih perlu menguji ...
+**Kunci: B.** Dua garis pertama 3 petak, ketiga4. Satu perbedaan cukup membantah seluruhnya sama.
 
-A. tidak perlu apa pun karena lima cukup untuk semua
-B. 1 pensil yang sudah menulis lagi saja
-C. 3 pensil sisanya
-D. 8 pensil baru di luar kumpulan
+## 38. Sedang — ID 62316
 
-**Kunci: C.** Klaim mencakup delapan pensil tertentu. Lima sudah lulus, tiga belum diuji. Pemeriksaan lengkap pada kumpulan itu dapat mendukung klaim saat uji tanpa menjamin fungsi selamanya.
+Dalam cerita kelas dua belas anak, lima anggota kelompok membaca menyatakan suka membaca. Mengapa belum dapat menyatakan seluruh kelas menyukai membaca?
 
-## 42. Sedang
+- **A.** Lima jawaban yang sama pasti keliru.
+- **B.** Tujuh anak lain pasti tidak menyukai membaca.
+- **C.** Anggota kelompok membaca bukan bagian kelas.
+- **D.** Tujuh anak lain belum tercakup.
 
-Ari berkata semua 6 kartu merah. Bela sudah menemukan satu kartu biru di antara 6 itu. Untuk membantah klaim Ari, jumlah kartu tambahan yang wajib dibuka ialah ...
+**Kunci: D.** Data hanya memuat lima orang dengan kegiatan yang sama. Jawaban tujuh lainnya belum diketahui.
 
-A. 6
-B. 5
-C. 1
-D. 0
+## 39. Sedang — ID 62318
 
-**Kunci: D.** Satu contoh biru dalam kumpulan yang sama sudah menolak semua merah. Tidak perlu membuka sisa untuk tujuan membantah itu, meski mungkin diperlukan untuk pertanyaan lain seperti jumlah biru tepat.
+Empat panel gambar masing-masing memuat sedikitnya satu simbol. Yang dapat dipastikan ialah ...
 
-## 43. Sedang
+- **A.** Setiap panel memuat tepat satu simbol.
+- **B.** Jumlah semua simbol tepat empat.
+- **C.** Semua panel pada buku lain juga berisi simbol.
+- **D.** Tidak ada panel tanpa simbol pada keempatnya.
+
+**Kunci: D.** Sedikitnya satu menolak nol pada masing-masing panel, tetapi masih memungkinkan lebih dari satu.
+
+## 40. Sedang — ID 62320
+
+Pada tabel, jumlah gambar edisi A=3, edisi B belum diisi, edisi C=5. Seorang anak menulis B=0. Apa yang salah?
+
+- **A.** B pasti memiliki lima gambar.
+- **B.** A dan C harus menjadi nol.
+- **C.** Kolom B belum diketahui, bukan otomatis nol.
+- **D.** Perbedaan jumlah tidak boleh ditulis.
+
+**Kunci: C.** Nilai kosong pada catatan menunjukkan belum ada data, bukan nilai tertentu.
+
+## 41. Sedang — ID 62322
+
+Dari delapan contoh kartu soal, lima telah ditinjau dan semua memenuhi patokan. Berapa contoh yang masih perlu ditinjau untuk memastikan seluruh delapan memenuhi patokan?
+
+- **A.** 0
+- **B.** 1
+- **C.** 3
+- **D.** 8
+
+**Kunci: C.** Lima pemeriksaan belum mencakup seluruh delapan. Tiga sisanya perlu diperiksa untuk mendukung klaim lengkap.
+
+## 42. Sedang — ID 62324
+
+Klaim berkata enam bentuk pada poster semuanya merah. Satu bentuk sudah jelas biru. Berapa bentuk lain wajib diperiksa hanya untuk membantah klaim tersebut?
+
+- **A.** 1
+- **B.** 5
+- **C.** 6
+- **D.** 0
+
+**Kunci: D.** Satu bentuk biru pada kumpulan yang sama cukup membantah semua merah. Jumlah tepat tiap warna merupakan pertanyaan lain.
+
+## 43. Sedang — ID 62326
 
 Benda P 3 gram, Q 5 gram, R 5 gram pada hasil ukur yang diberikan. Pernyataan yang didukung ialah ...
 
-A. ada dua benda berbeda yang sama berat
-B. semua benda sama berat
-C. benda P pasti paling besar ukurannya
-D. tak satu pun sama berat
+- **A.** ada dua benda berbeda yang sama berat
+- **B.** semua benda sama berat
+- **C.** benda P pasti paling besar ukurannya
+- **D.** tak satu pun sama berat
 
 **Kunci: A.** Q/R dua benda berbeda dengan angka berat sama. Data berat tidak menentukan ukuran fisik terbesar dan tidak membuat P juga seberat lima.
 
-## 44. Sedang
+## 44. Sedang — ID 62328
 
 Dalam kelas 10 anak, enam menyukai apel dan empat menyukai jeruk. Anak boleh menyukai keduanya. Apakah data itu memastikan tiap anak menyukai tepat satu buah?
 
-A. Belum; beberapa dapat suka keduanya dan beberapa tidak menyukai apel maupun jeruk
-B. Tidak; berarti semua pasti suka keduanya
-C. Ya, karena dua buah selalu harus dipilih salah satu
-D. Ya, karena 6+4=10 sudah cukup
+- **A.** Belum; beberapa dapat suka keduanya dan beberapa tidak menyukai apel maupun jeruk
+- **B.** Tidak; berarti semua pasti suka keduanya
+- **C.** Ya, karena dua buah selalu harus dipilih salah satu
+- **D.** Ya, karena 6+4=10 sudah cukup
 
 **Kunci: A.** Jumlah tanda kesukaan sepuluh belum menghitung orang berbeda jika ada yang masuk dua daftar. Contoh tumpang tindih memungkinkan ada anak di luar kedua daftar, jadi pemadanan tepat satu belum dijamin.
 
-## 45. Sedang
+## 45. Sedang — ID 62330
 
-Tiga anak sudah memberi jawaban sama. Tanggapan berikut yang paling menjaga batas kesimpulan ialah ...
+Empat jawaban rekaan telah dikumpulkan; tiga menyatakan P dan satu belum dijawab. Ringkasan mana tidak menambah informasi yang belum ada?
 
-A. ganti pertanyaan setelah mencatat tanpa keterangan
-B. tulis semua orang pasti menjawab sama
-C. hapus siapa yang ditanya agar tampak semua setuju
-D. laporkan tiga jawaban itu dan jelaskan kelompok yang belum ditanya
+- **A.** Keempat peserta pasti memilih P.
+- **B.** Satu peserta pasti menolak P.
+- **C.** Seluruh kelas memilih P.
+- **D.** Tiga jawaban yang diterima memilih P; satu belum tercatat.
 
-**Kunci: D.** Keterangan kelompok responden dan yang belum tercakup membantu pembaca menilai kesimpulan. Keseragaman tiga jawaban bukan izin memperluas ke semua orang tanpa data.
+**Kunci: D.** Catatan hanya mendukung tiga jawaban P. Yang belum menjawab tidak boleh dianggap memilih P ataupun menolaknya.
 
-## 46. Sedang
+## 46. Sedang — ID 62332
 
-Dua daftar lengkap peserta: pembaca A, B, C; penggambar B, C, D. Anak yang tercatat pada minimal satu daftar ialah ...
+Daftar gambar bintang memuat A,B,C; daftar bingkai biru B,C,D. Kartu mana memenuhi sedikitnya salah satu kriteria?
 
-A. A, D saja
-B. A, B, C, D
-C. B, C saja
-D. A, B, C, B, C, D sebagai enam anak berbeda
+- **A.** A dan D saja
+- **B.** A,B,C,D
+- **C.** B dan C saja
+- **D.** A,B,C,B,C,D sebagai enam kartu berbeda
 
-**Kunci: B.** Gabungan daftar mencakup empat nama unik. B/C berada pada kedua daftar tetapi tidak dihitung menjadi dua orang masing-masing.
+**Kunci: B.** Gabungan berisi empat label berbeda. B dan C tidak dihitung dua kali.
 
-## 47. Sedang
+## 47. Sedang — ID 62334
 
 Klaim “tidak satu pun dari 5 kartu bernomor ganjil” dibantah oleh temuan ...
 
-A. satu kartu bernomor 2 di luar kumpulan
-B. satu kartu bernomor 7 dari lima kartu itu
-C. dua kartu bernomor 4 dari kumpulan
-D. warna sampul kotak yang merah
+- **A.** satu kartu bernomor 2 di luar kumpulan
+- **B.** satu kartu bernomor 7 dari lima kartu itu
+- **C.** dua kartu bernomor 4 dari kumpulan
+- **D.** warna sampul kotak yang merah
 
 **Kunci: B.** Tujuh ganjil dan termasuk kumpulan yang dibahas. Itu cukup membantah tidak satu pun ganjil; contoh di luar kumpulan tidak langsung membahas klaim tersebut.
 
-## 48. Sedang
+## 48. Sedang — ID 62336
 
-Guru mendata seluruh 4 anak: dua memilih P, dua memilih Q. Tiap anak tepat satu pilihan. Kesimpulan “P mendapat suara lebih banyak” ...
+Empat kartu suara rekaan memberi dua P dan dua Q. Setiap kartu tepat satu pilihan. Klaim “P mendapat suara lebih banyak” adalah ...
 
-A. benar, karena P disebut lebih dulu
-B. salah, karena jumlahnya sama 2 dan 2
-C. benar, karena seluruh anak sudah ditanya
-D. belum bisa dibandingkan walau data lengkap
+- **A.** Benar karena P ditulis lebih dahulu.
+- **B.** Keliru; P dan Q masing-masing dua.
+- **C.** Benar karena data lengkap.
+- **D.** Belum bisa diperiksa meski empat suara diketahui.
 
-**Kunci: B.** Kelengkapan data memungkinkan perbandingan, tetapi hasil hitungnya seri. Data lengkap tidak membuat usulan yang disebut pertama otomatis unggul.
+**Kunci: B.** Kedua jumlah sama, sehingga P tidak memiliki lebih banyak suara. Data lengkap memungkinkan perbandingan.
 
-## 49. Sedang
+## 49. Sedang — ID 62338
 
-Empat anak diwawancarai tentang suka menggambar. Tiga menjawab ya dan satu tidak. Pernyataan paling kuat yang didukung ialah ...
+Empat tanggapan rekaan tentang menggambar terdiri dari tiga ya dan satu tidak. Mana kesimpulan sesuai?
 
-A. tak seorang pun suka menggambar
-B. semua responden suka menggambar
-C. ada yang suka dan ada yang tidak suka di antara empat responden
-D. seluruh kelas pasti sama dengan empat responden
+- **A.** Semua empat tanggapan ya.
+- **B.** Tidak ada tanggapan ya.
+- **C.** Ada tanggapan ya dan tidak di antara empat tanggapan.
+- **D.** Semua siswa memiliki jawaban yang sama.
 
-**Kunci: C.** Kedua jenis jawaban ada pada kelompok yang diwawancarai. Kesimpulan tidak boleh menghapus satu jawaban tidak atau memperluas kelompok tanpa keterangan.
+**Kunci: C.** Tiga ya dan satu tidak menunjukkan kedua jenis tanggapan pada kelompok itu, bukan seluruh siswa.
 
-## 50. Sedang
+## 50. Sedang — ID 62340
 
 Satu angka N dipilih dari 1, 2, 3, 4. Diketahui N lebih besar dari 2. Kesimpulan yang pasti ialah ...
 
-A. N pasti 3
-B. N salah satu 3 atau 4
-C. N boleh 1 karena belum dilihat
-D. N pasti 4
+- **A.** N pasti 3
+- **B.** N salah satu 3 atau 4
+- **C.** N boleh 1 karena belum dilihat
+- **D.** N pasti 4
 
 **Kunci: B.** Dua calon 3/4 memenuhi. Kepastian berupa batas himpunan tidak selalu berarti satu nilai sudah diketahui. Angka 1/2 sudah gugur dari syarat.
 
-## 51. Sedang
+## 51. Sedang — ID 62342
 
-Klaim yang hendak dicek: semua kartu berbintang pada satu baki bernomor genap. Kartu Q pada baki berbintang dan bernomor 8. Temuan itu ...
+Klaim mengatakan semua kartu berbintang dalam kumpulan bernomor genap. Kartu Q berbintang dan bernomor 8. Apa arti temuan Q?
 
-A. membuktikan semua kartu pada semua baki berbintang
-B. sesuai aturan, tetapi satu contoh ini saja tidak memeriksa kartu bintang lain
-C. membuktikan tidak ada kartu bernomor ganjil di baki
-D. membantah aturan karena 8 genap
+- **A.** Semua kartu di kumpulan pasti genap.
+- **B.** Contoh Q sesuai klaim, tetapi belum memeriksa kartu bintang lain.
+- **C.** Klaim terbantahkan karena 8 genap.
+- **D.** Tidak ada kartu bintang lain.
 
-**Kunci: B.** Contoh Q cocok dengan aturan, namun pemeriksaan Q sendiri tidak mengecek seluruh kartu bintang lain. Kartu tanpa bintang juga tidak dibatasi oleh pernyataan awal ini.
+**Kunci: B.** Q memenuhi ciri yang diminta. Satu contoh yang cocok tidak cukup untuk membuktikan seluruh kumpulan.
 
-## 52. Sedang
+## 52. Sedang — ID 62344
 
-Rani memeriksa 4 dari 6 buku dan semuanya bersampul biru. Ia belum boleh menyimpulkan ...
+Rani melihat empat dari enam sampul gambar dan semuanya biru. Mana klaim yang belum didukung?
 
-A. dua buku belum diperiksa
-B. kedua buku sisanya pasti biru
-C. setidaknya 4 buku biru dalam kumpulan 6
-D. ada buku biru yang telah diperiksa
+- **A.** Setidaknya empat sampul biru.
+- **B.** Kedua sampul yang belum terlihat pasti biru.
+- **C.** Dua sampul belum terlihat.
+- **D.** Ada sampul biru pada kumpulan.
 
-**Kunci: B.** Dua yang belum diperiksa masih bisa biru atau warna lain. Pernyataan setidaknya empat dan keberadaan biru sudah didukung oleh empat pemeriksaan itu.
+**Kunci: B.** Empat sampul yang sudah terlihat mendukung batas bawah empat. Dua lainnya belum diketahui.
 
-## 53. Sedang
+## 53. Sedang — ID 62346
 
 Seorang anak berkata selalu mendapat angka lebih besar bila menambah nol. Pilihan bukti yang tepat ialah ...
 
-A. jumlah huruf nol menentukan hasil
-B. contoh 5+0=5 mendukung klaim lebih besar
-C. warna kartu 5 membuktikannya
-D. contoh 5+0=5 membantah klaim lebih besar
+- **A.** jumlah huruf nol menentukan hasil
+- **B.** contoh 5+0=5 mendukung klaim lebih besar
+- **C.** warna kartu 5 membuktikannya
+- **D.** contoh 5+0=5 membantah klaim lebih besar
 
 **Kunci: D.** Hasil lima sama dengan nilai awal lima, bukan lebih besar. Satu contoh yang sah cukup menolak klaim selalu lebih besar. Menambah nol memang menjaga nilai, tetapi fokus bukti ini membantah kalimat yang diberikan.
 
-## 54. Sedang
+## 54. Sedang — ID 62348
 
-Ada 3 kotak P, Q, R, semuanya diperiksa pada waktu sama. P kosong, Q berisi 1 batu, R berisi 2. Pernyataan “setiap kotak berisi batu” ...
+Tiga panel P,Q,R telah diperiksa. P tidak memiliki bintang, Q memiliki satu, R dua. Klaim “setiap panel memiliki bintang” ...
 
-A. salah karena P kosong
-B. benar karena Q dan R berisi
-C. membuktikan semua kotak kosong
-D. tidak bisa diperiksa meski seluruh isi diketahui
+- **A.** Keliru, karena P tidak memiliki bintang.
+- **B.** Benar karena Q dan R memiliki bintang.
+- **C.** Keliru, berarti semua panel tanpa bintang.
+- **D.** Belum dapat diperiksa.
 
-**Kunci: A.** Klaim setiap mencakup P juga. Satu anggota kosong membantahnya, meskipun dua anggota lain berisi. Tidak semua berisi berbeda dari semua kosong.
+**Kunci: A.** P merupakan contoh lawan yang sah dalam kumpulan. Q dan R tetap memiliki bintang.
 
-## 55. Sedang
+## 55. Sedang — ID 62350
 
 Tiga hasil pengukuran panjang pita yang sama berturut-turut 5, 5, 9 cm. Belum ada penjelasan selisihnya. Langkah yang tepat sebelum memilih satu nilai pasti ialah ...
 
-A. periksa cara ukur, titik awal dan pencatatan lalu ukur ulang
-B. rata-ratakan lalu nyatakan kesalahan mustahil
-C. pilih 5 hanya karena disebut pertama tanpa meninjau
-D. pilih 9 karena terbesar pasti benar
+- **A.** periksa cara ukur, titik awal dan pencatatan lalu ukur ulang
+- **B.** rata-ratakan lalu nyatakan kesalahan mustahil
+- **C.** pilih 5 hanya karena disebut pertama tanpa meninjau
+- **D.** pilih 9 karena terbesar pasti benar
 
 **Kunci: A.** Selisih dapat berasal dari cara atau pencatatan yang perlu diperiksa. Banyaknya dua angka sama membantu meninjau tetapi bukan jaminan mutlak nilai lain pasti salah tanpa konteks.
 
-## 56. Sedang
+## 56. Sedang — ID 62352
 
 Catatan lengkap empat kartu ialah bintang merah, bintang biru, lingkaran merah, lingkaran biru. Pernyataan yang didukung ialah ...
 
-A. tak ada lingkaran biru
-B. warna merah tidak hanya dimiliki bintang
-C. semua benda merah bintang
-D. semua bintang merah
+- **A.** tak ada lingkaran biru
+- **B.** warna merah tidak hanya dimiliki bintang
+- **C.** semua benda merah bintang
+- **D.** semua bintang merah
 
 **Kunci: B.** Ada lingkaran merah sehingga merah tidak terbatas pada bintang. Daftar juga memberi bintang biru dan lingkaran biru yang membantah dua klaim lain.
 
-## 57. Sedang
+## 57. Sedang — ID 62354
 
 Enam responden semuanya telah ditanya. Empat menjawab ya, satu tidak, satu memilih tidak menjawab. Jumlah jawaban ya yang sudah tercatat ialah ...
 
-A. 6
-B. 5
-C. 4
-D. belum ada angka apa pun
+- **A.** 6
+- **B.** 5
+- **C.** 4
+- **D.** belum ada angka apa pun
 
 **Kunci: C.** Tidak menjawab bukan jawaban ya dan bukan jawaban tidak. Yang telah menyatakan ya empat, walaupun pendapat pribadi peserta yang tidak menjawab masih belum diketahui.
 
-## 58. Sedang
+## 58. Sedang — ID 62356
 
-Untuk klaim “ada paling sedikit satu kartu merah dalam kotak”, guru sudah menunjukkan satu kartu merah dari kotak itu. Apakah seluruh kartu lain wajib diperiksa demi klaim ini saja?
+Guru memperlihatkan satu kartu merah dari kumpulan lima kartu. Ia hanya ingin memeriksa klaim “ada paling sedikit satu merah”. Apakah semua kartu lain juga harus diperiksa?
 
-A. Tidak; berarti pasti tepat satu merah
-B. Ya; harus diketahui setiap warna sebelum boleh berkata ada
-C. Ya; hanya boleh berkata ada jika semua merah
-D. Tidak; satu contoh yang sah sudah cukup
+- **A.** Ya, harus mengetahui jumlah merah tepat.
+- **B.** Ya, hanya jika semua kartu merah.
+- **C.** Tidak; berarti pasti hanya satu merah.
+- **D.** Tidak; satu contoh merah cukup.
 
-**Kunci: D.** Klaim keberadaan paling sedikit satu didukung satu contoh nyata dari kumpulan. Jumlah tepat dan warna kartu lain masih memerlukan pemeriksaan lain jika ingin diketahui.
+**Kunci: D.** Klaim keberadaan terpenuhi dengan satu contoh yang benar. Jumlah total merah belum diketahui.
 
-## 59. Sedang
+## 59. Sedang — ID 62358
 
-Dua catatan membahas kotak yang sama saat yang sama: jumlahnya tepat 4 dan jumlahnya paling sedikit 3. Keduanya ...
+Dua pernyataan tentang gambar yang sama berbunyi “tepat empat lingkaran” dan “sedikitnya tiga lingkaran”. Jika yang pertama benar, apakah yang kedua dapat benar juga?
 
-A. pasti bertentangan karena 4 bukan 3
-B. membuktikan kotak kosong
-C. dapat sama-sama benar karena 4 memenuhi paling sedikit 3
-D. berarti jumlahnya harus 7
+- **A.** Tidak, empat tidak sama dengan tiga.
+- **B.** Tidak, keduanya harus menyebut angka sama.
+- **C.** Ya, empat memenuhi sedikitnya tiga.
+- **D.** Ya, berarti ada tujuh lingkaran.
 
-**Kunci: C.** Paling sedikit tiga mengizinkan empat. Jumlah tepat empat memenuhi kedua pernyataan. Bedakan syarat batas bawah dari jumlah tepat.
+**Kunci: C.** Sedikitnya tiga mengizinkan empat, sehingga kedua klaim dapat sama-sama benar tanpa menjumlahkannya.
 
-## 60. Sedang
+## 60. Sedang — ID 62360
 
-Pada daftar lengkap lima anak, semua memakai topi tetapi warnanya berbeda-beda. Kesimpulan yang tidak didukung ialah ...
+Lima kartu memiliki bingkai, tetapi warna bingkainya berbeda-beda. Klaim mana bertentangan dengan data?
 
-A. ada pemakai topi dalam kelompok
-B. semua lima anak memakai topi
-C. kelompok yang didata berisi lima anak
-D. semua memakai topi warna sama
+- **A.** Ada kartu yang memiliki bingkai.
+- **B.** Kelima kartu memiliki bingkai.
+- **C.** Koleksi berisi lima kartu.
+- **D.** Semua kartu memiliki bingkai warna sama.
 
-**Kunci: D.** Kepastian memakai topi tidak berarti warnanya sama. Informasi tambahan justru menyebut warna berbeda. Menjaga ciri yang dibicarakan mencegah mengganti klaim tanpa bukti.
+**Kunci: D.** Bingkai pada kelima kartu diketahui ada. Warna berbeda membantah bahwa semua bingkai berwarna sama.
 
-## 61. Sulit
+## 61. Sulit — ID 62362
 
-Tujuh anak dalam kelompok. Lima suka membaca, empat suka menggambar, dan setiap anak boleh suka keduanya. Paling sedikit berapa anak pasti suka keduanya?
+Enam kartu mempunyai dua ciri yang boleh bersamaan. Lima bergambar daun, empat berbingkai. Paling sedikit berapa kartu harus memenuhi kedua ciri?
 
-A. 4 anak
-B. 1 anak
-C. 2 anak
-D. 3 anak
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-**Kunci: C.** Dua daftar memuat 9 tanda kesukaan untuk hanya 7 orang. Jika paling banyak tujuh tanda pertama milik orang berbeda, dua tanda sisanya harus mengenai orang yang sudah dihitung. Tumpang tindih minimal 2, dan contoh 2 bersama, 3 hanya membaca, 2 hanya menggambar menunjukkan batas itu dapat dicapai.
+**Kunci: C.** Lima dan empat menghasilkan sembilan pencatatan untuk paling banyak enam kartu berbeda. Minimal tiga bersama. Contoh tiga bersama, dua daun saja, satu bingkai saja memenuhi total enam.
 
-## 62. Sulit
+## 62. Sulit — ID 62364
 
-Delapan anak semuanya menyukai minimal satu dari membaca atau menggambar. Lima suka membaca, empat suka menggambar. Banyak anak yang suka keduanya ialah ...
+Delapan gambar semuanya memiliki sedikitnya satu dari ciri bintang atau bingkai. Enam berbintang dan empat berbingkai. Berapa memenuhi keduanya?
 
-A. 0 anak
-B. 4 anak
-C. 2 anak
-D. 1 anak
+- **A.** 0
+- **B.** 1
+- **C.** 4
+- **D.** 2
 
-**Kunci: D.** Jumlah daftar 5+4=9, tetapi orang berbeda 8 karena semua masuk minimal satu. Kelebihan satu hitungan berasal dari satu anak di kedua daftar. Tanpa syarat semua tercakup, tumpang tindih tidak harus tepat satu.
+**Kunci: D.** Jumlah pencatatan 6+4=10, tetapi gabungan mencakup delapan gambar. Dua gambar dihitung pada kedua daftar.
 
-## 63. Sulit
+## 63. Sulit — ID 62366
 
-Delapan anak didata. Lima suka P, empat suka Q, dan tiga suka keduanya. Berapa yang tidak suka P maupun Q?
+Ada delapan kartu. Lima diberi tanda lingkaran, empat diberi tanda segitiga, tiga memiliki kedua tanda. Berapa kartu tidak memiliki satu pun tanda itu?
 
-A. 2 anak
-B. 3 anak
-C. 1 anak
-D. 0 anak
+- **A.** 2
+- **B.** 0
+- **C.** 1
+- **D.** 3
 
-**Kunci: A.** Jumlah orang pada salah satu daftar 5+4−3=6 karena tiga yang sama semula dihitung dua kali. Dari 8 tersisa 2 di luar kedua daftar. Tidak suka keduanya di sini berarti tidak suka P dan juga tidak suka Q.
+**Kunci: A.** Gabungan memiliki 5+4−3=6 kartu berbeda. Dari delapan tersisa dua tanpa tanda lingkaran maupun segitiga.
 
-## 64. Sulit
+## 64. Sulit — ID 62368
 
 Enam kartu mempunyai dua ciri yang dapat bersamaan. Empat merah, tiga berbintang. Apa yang pasti tentang kartu merah sekaligus bintang?
 
-A. paling sedikit 1 kartu
-B. pasti tidak ada
-C. pasti tepat 3 kartu
-D. pasti tepat 4 kartu
+- **A.** paling sedikit 1 kartu
+- **B.** pasti tidak ada
+- **C.** pasti tepat 3 kartu
+- **D.** pasti tepat 4 kartu
 
 **Kunci: A.** Jika empat merah dan tiga bintang terpisah seluruhnya, diperlukan tujuh kartu, padahal hanya enam. Maka setidaknya satu harus masuk kedua kelompok. Jumlah tepatnya masih dapat 1, 2, atau 3, jadi tidak boleh memilih satu angka pasti.
 
-## 65. Sulit
+## 65. Sulit — ID 62370
 
 Angka N salah satu 1, 2, 3, 4, 5, 6. Tepat dua dari ucapan “minimal 2”, “maksimal 4”, dan “genap” benar. Daftar lengkap kemungkinan N ialah ...
 
-A. 1 dan 5
-B. 3 saja
-C. 2 dan 4
-D. 3 dan 6
+- **A.** 1 dan 5
+- **B.** 3 saja
+- **C.** 2 dan 4
+- **D.** 3 dan 6
 
 **Kunci: D.** N 3 memenuhi dua batas tetapi ganjil, jadi dua benar. N 6 memenuhi minimal 2 dan genap, tetapi bukan maksimal 4. N 2/4 membuat ketiganya benar; N 1/5 hanya satu. Maka dua calon tetap sah.
 
-## 66. Sulit
+## 66. Sulit — ID 62372
 
 Angka N dari 1 sampai 6, diketahui ganjil. Tepat satu dari dua ucapan “lebih besar dari 2” dan “lebih kecil dari 5” benar. N masih mungkin ...
 
-A. 1, 3, 5
-B. 2 atau 6
-C. 1 atau 5
-D. 3 saja
+- **A.** 1, 3, 5
+- **B.** 2 atau 6
+- **C.** 1 atau 5
+- **D.** 3 saja
 
 **Kunci: C.** Calon ganjil 1/3/5. N 1 hanya memenuhi kurang dari 5; N 5 hanya memenuhi lebih dari 2. N 3 memenuhi keduanya sehingga gagal tepat satu benar. Menyaring satu syarat saja belum cukup.
 
-## 67. Sulit
+## 67. Sulit — ID 62374
 
-Delapan kartu semula tertutup diketahui hanya merah atau biru. Lima sudah dibuka merah; tiga belum dilihat. Untuk selalu dapat memutuskan apakah semua delapan merah, berapa pembukaan tambahan paling banyak diperlukan jika hasil terburuk terjadi?
+Pada delapan gambar kartu yang hanya dapat merah atau biru, lima sudah tercatat merah, tiga belum dicatat. Jika ketiga kartu yang belum dicatat ternyata merah juga, berapa catatan tambahan diperlukan untuk memastikan semua delapan merah?
 
-A. 1
-B. 5
-C. 3
-D. 0
+- **A.** 0
+- **B.** 1
+- **C.** 3
+- **D.** 5
 
-**Kunci: C.** Jika satu biru ditemukan, klaim semua merah segera gugur. Namun keadaan terburuk ialah tiga sisa ternyata merah sehingga perlu membuka semuanya untuk memastikan. Lima contoh merah saja belum memberi kepastian kartu tertutup.
+**Kunci: C.** Jika ada biru, klaim semua merah segera gugur. Tetapi jika semua sisa merah, ketiganya perlu dicatat untuk membuktikan klaim lengkap.
 
-## 68. Sulit
+## 68. Sulit — ID 62376
 
-Delapan kartu hanya merah/biru. Sudah terlihat 3 merah dan 3 biru, tersisa 2 tertutup. Untuk memutuskan klaim tepat 4 merah, paling sedikit berapa pembukaan yang menjamin keputusan pada semua kemungkinan?
+Delapan kartu hanya merah atau biru. Tiga tercatat merah, tiga biru, dua belum tercatat warnanya. Berapa kartu lagi perlu diketahui agar kita pasti dapat memutuskan klaim tepat empat merah pada semua kemungkinan?
 
-A. 2
-B. 1
-C. 3
-D. 0
+- **A.** 2
+- **B.** 0
+- **C.** 1
+- **D.** 3
 
-**Kunci: A.** Jika yang pertama merah, total sementara 4 dan kartu terakhir bisa membuat 5 atau tetap 4. Jika pertama biru, total 3 dan kartu terakhir bisa membuat 4 atau tetap 3. Jadi satu pembukaan belum cukup pada kedua cabang; dua memastikan jumlah akhir.
+**Kunci: A.** Jika tambahan pertama merah, akhir bisa empat atau lima. Jika tambahan pertama biru, akhir bisa tiga atau empat. Kedua kasus masih bergantung kartu terakhir, sehingga perlu dua.
 
-## 69. Sulit
-
-Empat kartu memiliki tepat satu warna pada satu sisi dan satu bentuk pada sisi lain. Aturan yang diuji: jika sisi warna merah, sisi bentuk harus bintang. Yang tampak ialah P merah, Q biru, R bintang, S lingkaran. Untuk memeriksa aturan pada empat kartu, kartu yang harus dibalik ialah ...
-
-A. P saja
-B. P dan R
-C. P dan S
-D. Q dan R
-
-**Kunci: C.** P perlu dilihat apakah bentuknya bintang. S perlu dilihat apakah warnanya merah, yang akan melanggar aturan karena bentuknya lingkaran. Q biru tidak dibatasi aturan; R bintang boleh merah atau biru tanpa melanggar. Aturan satu arah tidak boleh dibalik.
-
-## 70. Sulit
-
-Semua anggota kelompok P termasuk kelompok Q. Diketahui ada satu anggota P bernama Ari dan satu anggota Q bernama Bela. Kesimpulan mana yang belum pasti?
-
-A. kelompok P tidak kosong
-B. ada anggota Q
-C. Bela anggota P
-D. Ari anggota Q
-
-**Kunci: C.** Ari pasti Q karena termasuk P. Bela Q belum berarti Bela juga P; Q dapat memiliki anggota tambahan di luar P. Keberadaan Ari memastikan kelompok P tidak kosong, jadi tidak bergantung pada asumsi kelompok kosong.
-
-## 71. Sulit
+## 69. Sulit — ID 62378
 
 
 
-![Ilustrasi soal](gambar/08-enam-kartu.png)
+![Ilustrasi kartu atau daftar bukti](gambar/revisi-logika2-bukti-069.png)
 
- Kartu 3 dan 4 kemudian ditutup; empat kartu lain tetap terlihat. Tentang klaim “semua yang sekarang terlihat merah” dan “semua enam kartu asal merah”, penilaian yang benar ialah ...
+ Empat kartu kertas memiliki warna di satu sisi dan bentuk di sisi lain. Aturan menyatakan jika merah maka bintang. Yang terlihat: P merah, Q biru, R bintang, S lingkaran. Kartu mana perlu ditinjau sisi lainnya untuk memastikan aturan?
 
-A. keduanya benar
-B. klaim pertama salah, kedua benar
-C. klaim pertama benar, klaim kedua salah
-D. keduanya salah
+- **A.** P saja
+- **B.** P dan R
+- **C.** P dan S
+- **D.** Q dan R
 
-**Kunci: C.** Yang terlihat 1/2/5/6 semuanya merah. Tetapi kartu asal 3/4 sudah diketahui biru meskipun kini tertutup. Mengubah bagian yang terlihat mengubah lingkup klaim pertama, bukan warna kartu asal.
+**Kunci: C.** P merah sehingga bentuknya harus bintang. S lingkaran tidak boleh merah. Q biru tidak dibatasi, R bintang bisa warna apa pun. Ini aturan simbol pada kartu.
 
-## 72. Sulit
+## 70. Sulit — ID 62380
+
+Semua kartu di daftar P termasuk daftar Q. Kartu A ada di P dan kartu B ada di Q. Kesimpulan mana belum pasti?
+
+- **A.** Daftar P memiliki anggota.
+- **B.** Kartu A berada di Q.
+- **C.** Kartu B juga berada di P.
+- **D.** Daftar Q memiliki anggota.
+
+**Kunci: C.** A di P menjamin A di Q. B di Q tidak memastikan B di P, sebab daftar Q bisa memuat anggota tambahan.
+
+## 71. Sulit — ID 62382
 
 
 
-![Ilustrasi soal](gambar/08-enam-kartu.png)
+![Ilustrasi kartu atau daftar bukti](gambar/08-enam-kartu.png)
 
- Kartu boleh diambil dari kumpulan. Agar setiap kartu merah yang tersisa berbentuk segitiga, pengambilan paling sedikit ialah ...
+ Kartu 3 dan 4 lalu ditutup kertas, empat lainnya tetap terlihat. Mana perbandingan dua klaim “semua yang terlihat merah” dan “semua enam kartu asal merah”?
 
-A. 2 kartu: 3 dan 4
-B. 2 kartu: 2 dan 6
-C. 1 kartu: 2 saja
-D. 1 kartu: 1 saja
+- **A.** Keduanya benar.
+- **B.** Keduanya keliru.
+- **C.** Klaim pertama benar; klaim kedua keliru.
+- **D.** Klaim pertama keliru; klaim kedua benar.
 
-**Kunci: B.** Contoh yang melanggar merah harus segitiga ialah lingkaran merah 2/6. Keduanya harus diambil, jadi sedikitnya dua. Mengambil biru 3/4 tidak menghilangkan pelanggaran; mengambil hanya 2 masih menyisakan 6.
+**Kunci: C.** Yang terlihat 1,2,5,6 semuanya merah. Kartu 3 dan 4 tetap biru meskipun tertutup. Lingkup klaim berbeda.
 
-## 73. Sulit
+## 72. Sulit — ID 62384
 
-Sepuluh anak akan ditanya satu-satu. Sudah ada 5 jawaban ya dan 2 tidak. Tujuan menentukan apakah lebih dari separuh sepuluh anak menjawab ya. Dalam keadaan terburuk, tambahan jawaban yang perlu diketahui ialah ...
 
-A. 5 jawaban
-B. 3 jawaban
-C. 1 jawaban
-D. 0 jawaban
 
-**Kunci: B.** Lebih dari separuh sepuluh memerlukan minimal 6 ya. Satu ya tambahan sudah membuat keputusan ya. Tetapi jika tiga sisa semuanya tidak, keputusan tidak lebih dari separuh baru pasti setelah ketiganya diketahui; semula lima belum lebih dari separuh. Karena meminta jaminan pada keadaan terburuk, perlu 3.
+![Ilustrasi kartu atau daftar bukti](gambar/08-enam-kartu.png)
 
-## 74. Sulit
+ Agar semua kartu merah yang tersisa berbentuk segitiga, kartu mana paling sedikit perlu dikeluarkan dari koleksi kertas?
 
-Daftar kegiatan A memuat Ari, Bela; daftar B Bela, Cici, Danu; daftar C Ari, Danu. Nama yang muncul lagi merujuk anak yang sama, bukan orang baru. Banyak peserta berbeda pada minimal satu kegiatan ialah ...
+- **A.** Kartu 3 dan 4
+- **B.** Kartu 2 dan 6
+- **C.** Kartu 2 saja
+- **D.** Kartu 1 saja
 
-A. 5
-B. 3
-C. 4
-D. 7
+**Kunci: B.** Kartu 2 dan 6 merah berbentuk lingkaran. Keduanya melanggar klaim sasaran, sehingga dua pengeluaran diperlukan dan cukup.
 
-**Kunci: C.** Gabungan nama hanya Ari/Bela/Cici/Danu. Dua nama di A, tiga di B, dua di C menghasilkan tujuh kemunculan, tetapi beberapa orang ikut lebih dari satu kegiatan. Jumlah nama unik empat.
+## 73. Sulit — ID 62386
 
-## 75. Sulit
+Sepuluh kartu suara rekaan memiliki lima ya, dua tidak, tiga belum tercatat. Untuk memutuskan apakah ya lebih dari separuh, berapa jawaban tambahan diperlukan pada keadaan terburuk?
 
-Pukul 9 kotak berisi 3 bola merah dan 1 biru. Sebelum pukul 10, satu merah diambil dan satu biru ditambahkan; tak ada perubahan lain. Dua laporan “merah 3 pukul 9” dan “merah 2 pukul 10” ...
+- **A.** 0
+- **B.** 3
+- **C.** 1
+- **D.** 5
 
-A. membuktikan bola biru hilang seluruhnya
-B. pasti bertentangan karena satu kotak harus selalu sama
-C. keduanya dapat benar; pada pukul 10 ada 2 merah dan 2 biru
-D. berarti pukul 10 ada 4 merah
+**Kunci: B.** Satu tambahan ya membuat jumlah enam, sudah lebih dari separuh. Bila tiga tambahan semuanya tidak, baru dapat dipastikan setelah ketiganya dicatat. Jadi keadaan terburuk membutuhkan tiga.
 
-**Kunci: C.** Jumlah merah berubah 3−1=2, biru 1+1=2. Laporan berbeda waktu dapat sama-sama benar bila sesuai perubahan yang tercatat. Perbedaan angka saja belum berarti salah satu laporan salah.
+## 74. Sulit — ID 62388
 
-## 76. Sulit
+
+
+![Ilustrasi kartu atau daftar bukti](gambar/revisi-logika2-bukti-074.png)
+
+ Daftar P memuat A,B; Q memuat B,C,D; R memuat A,D. Huruf sama merujuk gambar yang sama. Banyak gambar berbeda pada sedikitnya satu daftar adalah ...
+
+- **A.** 3
+- **B.** 5
+- **C.** 4
+- **D.** 7
+
+**Kunci: C.** Gabungan P,Q,R adalah A,B,C,D. Jumlah tujuh pencatatan mencakup pengulangan beberapa label.
+
+## 75. Sulit — ID 62390
+
+Gambar P memiliki tiga lingkaran merah dan satu biru. Pada versi Q, satu merah dihapus dan satu biru ditambahkan. Apa yang dapat dicatat dengan benar tentang keduanya?
+
+- **A.** P dan Q masing-masing tiga merah.
+- **B.** Q empat merah dan nol biru.
+- **C.** P tiga merah; Q dua merah dan dua biru.
+- **D.** Q satu merah dan tiga biru.
+
+**Kunci: C.** Merah berkurang satu menjadi dua, biru bertambah satu menjadi dua. Catatan P tetap benar untuk versi awal.
+
+## 76. Sulit — ID 62392
 
 Klaimnya: setiap pasangan dua angka berbeda dari 1 sampai 5 berjumlah minimal 5. Contoh tandingan yang sah ialah ...
 
-A. 1 dan 2, jumlah 3
-B. 0 dan 2, jumlah 2
-C. 1 dan 1, jumlah 2
-D. 2 dan 3, jumlah 5
+- **A.** 1 dan 2, jumlah 3
+- **B.** 0 dan 2, jumlah 2
+- **C.** 1 dan 1, jumlah 2
+- **D.** 2 dan 3, jumlah 5
 
 **Kunci: A.** Pasangan 1/2 memenuhi batas angka serta syarat berbeda, tetapi jumlahnya 3 kurang dari 5. 1/1 melanggar berbeda; 0/2 keluar lingkup; 2/3 memenuhi klaim sehingga bukan contoh tandingan. Contoh penolak harus sah terhadap semua syarat awal.
 
-## 77. Sulit
+## 77. Sulit — ID 62394
 
 Dua angka berbeda dipilih dari 1 sampai 5. Untuk membuktikan pernyataan “jumlahnya 6” kadang benar dan kadang salah, bukti yang cukup ialah ...
 
-A. 0+6=6 dan 1+2=3
-B. 1+5=6 dan 1+2=3
-C. 1+1=2 dan 3+3=6
-D. 1+5=6 saja
+- **A.** 0+6=6 dan 1+2=3
+- **B.** 1+5=6 dan 1+2=3
+- **C.** 1+1=2 dan 3+3=6
+- **D.** 1+5=6 saja
 
 **Kunci: B.** Perlu satu kasus sah yang memenuhi dan satu yang tidak. 1/5 serta 1/2 sama-sama angka berbeda dalam 1–5. Pasangan kembar atau angka di luar batas tidak boleh dipakai sebagai bukti pada lingkup ini.
 
-## 78. Sulit
+## 78. Sulit — ID 62396
 
 Semua bilangan cacah diberi tambahan 2. Rani mencoba tiga contoh dan hasilnya lebih besar. Alasan yang menjelaskan mengapa hasil selalu lebih besar tanpa hanya mengandalkan tiga contoh ialah ...
 
-A. dua benda baru ditambahkan pada kumpulan awal tanpa mengambil yang lama
-B. angka terbesar pada contoh pasti batas semua bilangan
-C. nama operasi tambah otomatis cukup tanpa menjelaskan apa yang terjadi
-D. tiga contoh selalu mewakili semua bilangan
+- **A.** dua benda baru ditambahkan pada kumpulan awal tanpa mengambil yang lama
+- **B.** angka terbesar pada contoh pasti batas semua bilangan
+- **C.** nama operasi tambah otomatis cukup tanpa menjelaskan apa yang terjadi
+- **D.** tiga contoh selalu mewakili semua bilangan
 
 **Kunci: A.** Menambahkan dua anggota baru mempertahankan seluruh anggota awal dan memberi dua lagi, sehingga jumlah lebih besar. Alasan berlaku untuk setiap jumlah awal dalam lingkup bilangan cacah, bukan sekadar menebak dari contoh terbatas.
 
-## 79. Sulit
+## 79. Sulit — ID 62398
 
-Di satu kotak ada 6 kartu. Catatan lengkap menyebut 4 merah dan 2 biru. Seorang anak berkata minimal 3 kartu merah, lalu anak lain berkata tepat 3 merah. Penilaian yang benar ialah ...
+Enam kartu terdiri dari empat merah dan dua biru. Klaim P “minimal tiga merah”, klaim Q “tepat tiga merah”. Mana yang benar?
 
-A. keduanya salah
-B. minimal 3 salah, tepat 3 benar
-C. minimal 3 benar, tepat 3 salah
-D. keduanya benar
+- **A.** P dan Q benar.
+- **B.** P keliru, Q benar.
+- **C.** P benar, Q keliru.
+- **D.** P dan Q keliru.
 
-**Kunci: C.** Empat memenuhi batas bawah minimal tiga, tetapi tidak sama dengan tepat tiga. Dua kalimat mirip itu memiliki tuntutan bukti berbeda, meskipun membahas kumpulan yang sama.
+**Kunci: C.** Empat memenuhi minimal tiga, tetapi tidak sama dengan tepat tiga.
 
-## 80. Sulit
+## 80. Sulit — ID 62400
 
-Seluruh 7 kotak diperiksa: dua kosong, tiga berisi 1 benda, dua berisi 2 benda. Pernyataan mana belum didukung daftar ini?
+Tujuh panel diperiksa: dua tanpa gambar, tiga dengan satu gambar, dua dengan dua gambar. Klaim mana bertentangan dengan data?
 
-A. setiap kotak berisi minimal 1 benda
-B. tepat 5 kotak tidak kosong
-C. ada kotak kosong
-D. ada kotak berisi 2 benda
+- **A.** Setiap panel memiliki sedikitnya satu gambar.
+- **B.** Tepat lima panel memiliki gambar.
+- **C.** Ada dua panel tanpa gambar.
+- **D.** Ada panel yang memiliki dua gambar.
 
-**Kunci: A.** Dua kotak kosong membantah setiap kotak minimal satu. Tiga plus dua sama dengan lima kotak berisi. Daftar lengkap membuat jumlah kelompok dapat dicek, bukan menganggap semua kotak serupa.
+**Kunci: A.** Dua panel tanpa gambar membantah setiap panel berisi gambar. Tiga plus dua memberi lima panel berisi.
 
-## 81. Sulit
+## 81. Sulit — ID 62402
 
-Ada 8 anak, 5 membawa pensil. Tanpa data tambahan tentang buku, apakah mungkin semua 5 pembawa pensil juga membawa buku?
+Delapan kartu diperiksa, lima berbingkai. Bentuknya belum dicatat. Apakah mungkin kelima kartu berbingkai itu semuanya bintang?
 
-A. Pasti tidak satu pun membawa buku
-B. Mustahil karena jumlah pensil hanya 5
-C. Pasti semua membawa buku
-D. Mungkin, tetapi belum pasti dari data
+- **A.** Pasti tidak ada yang berbintang.
+- **B.** Pasti semuanya bintang.
+- **C.** Mustahil karena hanya lima berbingkai.
+- **D.** Mungkin, tetapi belum dapat dipastikan.
 
-**Kunci: D.** Data buku belum tersedia sehingga susunan semua lima juga membawa buku tidak dilarang, tetapi susunan sebagian atau tidak ada juga belum dilarang. Mungkin berbeda dari terbukti dan berbeda dari pasti.
+**Kunci: D.** Tidak ada informasi bentuk yang melarang semua lima bintang, tetapi bentuk lain juga mungkin. Kemungkinan bukan bukti kepastian.
 
-## 82. Sulit
+## 82. Sulit — ID 62404
 
-Sepuluh anak didata lengkap untuk dua kegiatan. Enam ikut P, enam ikut Q. Laporan menyebut tidak ada yang ikut keduanya. Mengapa laporan gabungan ini tidak mungkin?
+Sepuluh kartu terdiri dari enam bergambar daun dan enam berbingkai. Catatan mengatakan tidak ada kartu yang memiliki kedua ciri. Mengapa klaim itu tidak mungkin?
 
-A. dua kelompok terpisah masing-masing 6 memerlukan 12 anak, lebih dari 10
-B. karena 6+6 pasti berarti semua 10 ikut keduanya
-C. karena setiap kelompok harus tepat 5
-D. karena anak tidak boleh ikut dua kegiatan dalam semua keadaan
+- **A.** Tanpa irisan, dua kelompok membutuhkan 12 kartu berbeda, lebih dari 10.
+- **B.** Kedua kelompok harus masing-masing lima.
+- **C.** Semua sepuluh kartu harus memenuhi kedua ciri.
+- **D.** Kartu tidak boleh mempunyai dua ciri pada keadaan apa pun.
 
-**Kunci: A.** Jika tidak ada tumpang tindih, jumlah orang berbeda 12, bertentangan dengan total 10. Setidaknya dua harus masuk kedua daftar. Bukan aturan umum bahwa kelompok wajib sama besar atau anak selalu dilarang ikut dua.
+**Kunci: A.** Jika dua kelompok terpisah, jumlah unik menjadi12. Total hanya10, jadi minimal dua memiliki kedua ciri.
 
-## 83. Sulit
+## 83. Sulit — ID 62406
 
 Dua klaim tentang jumlah kelereng N: “minimal 4” dan “maksimal 6”. Keduanya benar. Diketahui N ganjil. Nilai N ialah ...
 
-A. 7
-B. 5
-C. 6
-D. 4
+- **A.** 7
+- **B.** 5
+- **C.** 6
+- **D.** 4
 
 **Kunci: B.** Batas bersama hanya 4/5/6. Dari tiga calon itu hanya 5 ganjil. Setiap petunjuk mengurangi kemungkinan, dan jawaban 7 gagal batas atas meskipun ganjil.
 
-## 84. Sulit
+## 84. Sulit — ID 62408
 
 Sembilan kartu sudah dicatat lengkap: 4 merah, 3 biru, 2 hijau. Merah jenis yang paling banyak, tetapi kesimpulan “lebih dari separuh kartu merah” ...
 
-A. salah; 4 belum lebih dari setengah 9
-B. belum bisa dinilai meski jumlah lengkap
-C. benar; semua warna lain harus diabaikan
-D. benar; terbanyak selalu lebih dari separuh
+- **A.** salah; 4 belum lebih dari setengah 9
+- **B.** belum bisa dinilai meski jumlah lengkap
+- **C.** benar; semua warna lain harus diabaikan
+- **D.** benar; terbanyak selalu lebih dari separuh
 
 **Kunci: A.** Empat terbesar di antara 4/3/2, tetapi warna lain bersama berjumlah 5. Lebih dari separuh sembilan memerlukan setidaknya 5. Terbanyak di antara beberapa kategori berbeda dari mayoritas lebih dari separuh seluruhnya.
 
-## 85. Sulit
+## 85. Sulit — ID 62410
 
 Delapan anak semuanya telah memilih tepat satu dari P, Q, R. Hasilnya P 3, Q 3, R 2. Kesimpulan mana yang dapat dipastikan tanpa mengarang aturan pemecah seri?
 
-A. P dan Q sama-sama jumlah suara tertinggi
-B. Q pasti satu-satunya pemenang karena warna judulnya
-C. R pasti mendapat suara paling banyak
-D. P pasti satu-satunya pemenang karena hurufnya duluan
+- **A.** P dan Q sama-sama jumlah suara tertinggi
+- **B.** Q pasti satu-satunya pemenang karena warna judulnya
+- **C.** R pasti mendapat suara paling banyak
+- **D.** P pasti satu-satunya pemenang karena hurufnya duluan
 
 **Kunci: A.** P/Q seri tiga dan lebih dari R dua. Data suara menentukan peringkat jumlah, tetapi penetapan satu pemenang saat seri memerlukan aturan tambahan yang belum diberikan.
 
-## 86. Sulit
+## 86. Sulit — ID 62412
 
-Dari 5 kotak, tiga telah dibuka dan semuanya kosong. Dua belum diketahui. Jumlah kotak berisi benda yang masih mungkin ialah ...
+Dari lima kartu gambar, tiga sudah dicatat bukan bintang dan dua belum diketahui bentuknya. Berapa jumlah bintang yang masih mungkin?
 
-A. 0, 1, atau 2
-B. tepat 2 saja
-C. tepat 0 saja
-D. 3, 4, atau 5
+- **A.** 0, 1, atau 2
+- **B.** Tepat 0 saja
+- **C.** Tepat 2 saja
+- **D.** 3, 4, atau 5
 
-**Kunci: A.** Tiga kosong tidak dapat menambah kotak berisi. Dua yang tertutup dapat sama-sama kosong, hanya satu berisi, atau keduanya berisi. Ketidakpastian meliputi tiga jumlah, bukan harus memilih salah satunya tanpa bukti.
+**Kunci: A.** Tiga diketahui bukan bintang. Dua sisanya dapat menambah nol, satu, atau dua bintang.
 
-## 87. Sulit
+## 87. Sulit — ID 62414
 
-Empat kartu semula tersembunyi diketahui hanya bernomor 1 atau 2. Sudah dibuka 1, 2, 1; satu tersisa. Untuk klaim “ada kartu 2” dan “tepat satu kartu 2”, keputusan sekarang ialah ...
+Empat kartu hanya bernomor 1 atau 2. Tiga terlihat 1,2,1; satu belum dicatat. Apa status klaim “ada kartu bernomor 2” dan “tepat satu kartu bernomor 2”?
 
-A. keduanya pasti salah
-B. klaim ada belum pasti, tepat satu sudah pasti
-C. keduanya sudah pasti benar
-D. klaim ada sudah pasti; klaim tepat satu belum pasti
+- **A.** Keduanya sudah pasti benar.
+- **B.** Keduanya pasti keliru.
+- **C.** Ada kartu bernomor 2 belum pasti; tepat satu sudah pasti.
+- **D.** Ada kartu bernomor 2 sudah benar; tepat satu belum pasti.
 
-**Kunci: D.** Satu angka 2 sudah terlihat sehingga ada pasti benar. Kartu terakhir dapat 1 sehingga total 2 satu, atau 2 sehingga totalnya dua. Bukti yang cukup untuk ada belum cukup untuk jumlah tepat.
+**Kunci: D.** Satu angka 2 terlihat sehingga keberadaan pasti. Kartu terakhir bisa 1 atau 2, maka jumlah tepatnya satu atau dua.
 
-## 88. Sulit
+## 88. Sulit — ID 62416
 
-Dua laporan tentang satu wadah pada saat sama: “ada setidaknya 3 bola merah” dan “total bola dalam wadah 2”. Kedua laporan itu ...
+Satu laporan menyatakan ada sedikitnya tiga segitiga pada gambar. Laporan lain menyatakan hanya ada dua bentuk seluruhnya pada gambar yang sama. Dapatkah keduanya benar?
 
-A. tidak dapat sama-sama benar
-B. membuktikan semua bola biru
-C. berarti ada 5 bola seluruhnya
-D. pasti cocok karena warna berbeda
+- **A.** Tidak, bagian tiga tidak mungkin dalam total dua.
+- **B.** Ya, jumlahnya harus lima.
+- **C.** Ya, bentuk tidak termasuk gambar.
+- **D.** Tidak, semua bentuk pasti lingkaran.
 
-**Kunci: A.** Bola merah merupakan bagian seluruh bola. Bagian minimal tiga tidak mungkin berada dalam total dua. Jangan menjumlahkan dua keterangan yang bukan dua kumpulan terpisah.
+**Kunci: A.** Segitiga termasuk bentuk yang dihitung. Total dua tidak dapat memuat sedikitnya tiga segitiga.
 
-## 89. Sulit
+## 89. Sulit — ID 62418
 
-Delapan anak didata. Lima suka membaca dan lima suka musik. Jumlah yang suka keduanya paling banyak ialah ...
+Dari delapan kartu, lima berbintang dan lima berbingkai, dua ciri boleh bersamaan. Paling banyak berapa kartu dapat memenuhi keduanya?
 
-A. 2 anak
-B. 8 anak
-C. 3 anak
-D. 5 anak
+- **A.** 2
+- **B.** 3
+- **C.** 8
+- **D.** 5
 
-**Kunci: D.** Irisan tidak bisa lebih besar dari masing-masing kelompok berjumlah lima. Lima bisa dicapai jika dua kelompok terdiri dari lima anak yang sama, menyisakan tiga di luar keduanya. Total delapan tidak membuat irisan harus delapan.
+**Kunci: D.** Irisan tidak melebihi jumlah tiap daftar, yaitu lima. Lima mungkin bila kartu berbintang dan berbingkai adalah lima kartu yang sama; tiga lain tidak memenuhi keduanya.
 
-## 90. Sulit
+## 90. Sulit — ID 62420
 
 Terdapat 6 kartu; 4 merah dan 3 bernomor genap. Bila diketahui tepat 2 merah bernomor genap, jumlah kartu yang bukan merah dan juga bukan genap ialah ...
 
-A. 3
-B. 1
-C. 0
-D. 2
+- **A.** 3
+- **B.** 1
+- **C.** 0
+- **D.** 2
 
 **Kunci: B.** Gabungan merah atau genap 4+3−2=5 kartu. Satu dari 6 berada di luar kedua kelompok. Kata bukan merah dan bukan genap berarti tidak masuk satu pun, bukan sekadar tidak memenuhi keduanya bersama.
 
-## 91. Sulit
+## 91. Sulit — ID 62422
 
-Rani memeriksa semua kotak pada rak A dan menemukan semuanya kosong. Rak B belum dilihat. Klaim baru “semua kotak rak A dan B kosong” membutuhkan ...
+Rani memeriksa seluruh lima kartu pada halaman A dan semuanya bergambar lingkaran. Halaman B belum ditinjau. Klaim baru “semua kartu halaman A dan B bergambar lingkaran” membutuhkan ...
 
-A. satu kotak kosong di luar kedua rak saja
-B. tidak perlu karena huruf rak berurutan
-C. mengubah nama rak B menjadi A
-D. bukti tentang kotak-kotak rak B juga
+- **A.** Satu contoh dari halaman lain saja.
+- **B.** Penggantian nama halaman B menjadi A.
+- **C.** Tidak ada bukti tambahan karena halaman berurutan.
+- **D.** Bukti tentang semua kartu halaman B juga.
 
-**Kunci: D.** Klaim baru memperluas lingkup dari A ke A/B. Bukti yang mencakup A saja tidak otomatis mencakup B. Menamai ulang juga tidak mengubah kotak mana yang telah diperiksa.
+**Kunci: D.** Memperluas lingkup dari A ke A/B memerlukan bukti yang mencakup B. Nama atau urutan halaman tidak membuktikan isinya.
 
-## 92. Sulit
+## 92. Sulit — ID 62424
 
 Angka rahasia dari 1, 2, 3, 4, 5, 6. Tiga ucapan: genap, lebih besar dari 3, kurang dari 6. Tepat dua ucapan benar. Daftar calon yang lengkap ialah ...
 
-A. 2, 5, 6
-B. 2, 4, 6
-C. 4 saja
-D. 1, 3, 5
+- **A.** 2, 5, 6
+- **B.** 2, 4, 6
+- **C.** 4 saja
+- **D.** 1, 3, 5
 
 **Kunci: A.** N 2 genap dan kurang 6; N 5 lebih 3 dan kurang 6; N 6 genap dan lebih 3. N 4 membuat semua tiga benar, sedangkan 1/3 hanya kurang 6. Jadi tepat dua benar menyisakan 2/5/6, bukan semua genap.
 
-## 93. Sulit
+## 93. Sulit — ID 62426
 
-Empat daftar anggota sudah lengkap. Daftar P memuat A, B; Q memuat B, C; R memuat C, D; S memuat D, A. Huruf yang sama adalah anak yang sama. Banyak anak yang tepat muncul pada dua daftar ialah ...
+Empat daftar gambar: P memuat A,B; Q B,C; R C,D; S D,A. Berapa gambar berbeda muncul tepat dua kali?
 
-A. 2 anak
-B. 4 anak
-C. 0 anak
-D. 8 anak
+- **A.** 2
+- **B.** 4
+- **C.** 0
+- **D.** 8
 
-**Kunci: B.** A pada P/S, B pada P/Q, C pada Q/R, D pada R/S. Empat anak masing-masing dua daftar. Ada delapan kemunculan, tetapi bukan delapan orang berbeda.
+**Kunci: B.** A pada P/S, B pada P/Q, C pada Q/R, D pada R/S. Keempat gambar masing-masing muncul dua kali, delapan adalah total pencatatan.
 
-## 94. Sulit
+## 94. Sulit — ID 62428
 
-Dari 7 kartu, 6 sudah terlihat merah dan 1 masih tertutup. Satu kartu merah yang sudah terlihat diambil, lalu satu kartu biru ditambahkan. Kartu tertutup tetap belum dilihat. Jumlah merah pada tujuh kartu sekarang masih mungkin ...
+Tujuh kartu terdiri dari enam diketahui merah dan satu belum diketahui warnanya. Satu kartu merah dihapus dari daftar dan satu biru dimasukkan. Kartu belum diketahui tetap ada. Berapa jumlah merah mungkin pada daftar baru?
 
-A. 5 atau 6
-B. 4 atau 5
-C. 6 atau 7
-D. tepat 5 saja
+- **A.** 5 atau 6
+- **B.** 4 atau 5
+- **C.** 6 atau 7
+- **D.** Tepat 5 saja
 
-**Kunci: A.** Mengambil satu merah menurunkan yang diketahui merah dari 6 menjadi 5. Menambah biru mengembalikan total kartu menjadi 7, tetapi tidak menambah merah. Satu kartu tertutup boleh merah atau bukan, sehingga merah total 5 atau 6, bukan 6 atau 7 seperti sebelum perubahan.
+**Kunci: A.** Merah yang diketahui menjadi lima, biru baru satu, dan satu kartu belum diketahui. Jika yang terakhir merah, jumlah enam; jika bukan, lima.
 
-## 95. Sulit
+## 95. Sulit — ID 62430
 
 Satu kartu rahasia termasuk kelompok merah atau biru, tepat satu warna. Semua kartu merah pada kumpulan itu berbintang. Kartu rahasia bukan bintang. Kesimpulan yang sah ialah ...
 
-A. semua kartu biru pasti bukan bintang
-B. kartu itu biru
-C. kartu itu pasti merah
-D. tidak ada kemungkinan warna sama sekali
+- **A.** semua kartu biru pasti bukan bintang
+- **B.** kartu itu biru
+- **C.** kartu itu pasti merah
+- **D.** tidak ada kemungkinan warna sama sekali
 
 **Kunci: B.** Kalau merah, bentuk harus bintang, bertentangan dengan bukan bintang. Dari dua warna lengkap, biru tersisa. Itu belum menyatakan semua kartu biru harus bukan bintang; satu contoh tidak membalik seluruh aturan.
 
-## 96. Sulit
+## 96. Sulit — ID 62432
 
 Dua anak menyatakan panjang tali “minimal 5 cm” dan “kurang dari 5 cm” pada waktu serta tali yang sama. Kedua pernyataan ...
 
-A. sama-sama benar tepat pada 5 cm
-B. sama-sama benar pada 4 cm
-C. berarti panjang pasti 10 cm
-D. bertentangan; tidak ada panjang yang memenuhi keduanya
+- **A.** sama-sama benar tepat pada 5 cm
+- **B.** sama-sama benar pada 4 cm
+- **C.** berarti panjang pasti 10 cm
+- **D.** bertentangan; tidak ada panjang yang memenuhi keduanya
 
 **Kunci: D.** Minimal lima mencakup lima dan lebih, sedangkan kurang lima menolak lima dan lebih. Tidak ada irisan. Titik batas lima harus diperiksa, bukan dianggap selalu cocok pada kedua kalimat.
 
-## 97. Sulit
+## 97. Sulit — ID 62434
 
 Klaim tentang daftar lengkap angka 2, 4, 6, 8 ialah “semua genap dan semuanya kurang dari 8”. Penilaian yang benar ialah ...
 
-A. kedua bagian pasti salah
-B. seluruh klaim benar karena semua genap
-C. angka 2 saja cukup membantah genap
-D. bagian genap benar, tetapi klaim gabungan salah karena 8 tidak kurang dari 8
+- **A.** kedua bagian pasti salah
+- **B.** seluruh klaim benar karena semua genap
+- **C.** angka 2 saja cukup membantah genap
+- **D.** bagian genap benar, tetapi klaim gabungan salah karena 8 tidak kurang dari 8
 
 **Kunci: D.** Semua angka memang genap. Namun 8 gagal syarat kurang dari 8, sehingga kalimat yang menggabungkan dua syarat tidak benar seluruhnya. Sama dengan batas bukan termasuk kurang dari batas.
 
-## 98. Sulit
+## 98. Sulit — ID 62436
 
-Ada 6 anak. Empat membawa buku, tiga membawa pensil. Dua membawa keduanya. Jumlah anak yang membawa tepat satu dari dua benda itu ialah ...
+Enam kartu. Empat memiliki bunga, tiga memiliki bingkai, dua memiliki keduanya. Berapa kartu memiliki tepat satu dari dua ciri?
 
-A. 2 anak
-B. 3 anak
-C. 5 anak
-D. 1 anak
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 5
 
-**Kunci: B.** Hanya buku 4−2=2, hanya pensil 3−2=1, jadi tepat satu berjumlah 3. Gabungan 5 juga memuat dua pembawa keduanya, sehingga bukan jawaban tepat satu. Satu anak sisanya tidak membawa keduanya.
+**Kunci: B.** Bunga saja 4−2=2, bingkai saja 3−2=1. Total tepat satu adalah tiga; kedua kartu yang memenuhi dua ciri tidak dihitung.
 
-## 99. Sulit
+## 99. Sulit — ID 62438
 
 Klaimnya: semua kartu yang merah dan bernomor lebih dari 3 harus bernomor genap. Contoh tandingan yang sah ialah ...
 
-A. kartu biru bernomor 5
-B. kartu merah bernomor 6
-C. kartu merah bernomor 5 pada kumpulan yang dibahas
-D. kartu merah bernomor 3
+- **A.** kartu biru bernomor 5
+- **B.** kartu merah bernomor 6
+- **C.** kartu merah bernomor 5 pada kumpulan yang dibahas
+- **D.** kartu merah bernomor 3
 
 **Kunci: C.** Merah 5 memenuhi kedua syarat awal: merah dan lebih dari 3, tetapi gagal genap. Merah 3 tidak memenuhi batas awal; biru 5 bukan merah; merah 6 justru cocok dengan klaim. Contoh tandingan perlu masuk seluruh lingkup syarat, bukan sekadar memiliki angka ganjil.
 
-## 100. Sulit
+## 100. Sulit — ID 62440
 
 Enam kartu diketahui lengkap, dan setiap kartu mempunyai tepat satu dari dua warna merah atau biru. Catatan menyebut minimal 4 merah dan minimal 3 biru. Mengapa catatan itu tidak mungkin?
 
-A. karena semua kartu pasti merah
-B. karena kata minimal berarti tepat satu
-C. karena kedua warna harus selalu sama jumlah
-D. dua kelompok warna terpisah membutuhkan minimal 7 kartu
+- **A.** karena semua kartu pasti merah
+- **B.** karena kata minimal berarti tepat satu
+- **C.** karena kedua warna harus selalu sama jumlah
+- **D.** dua kelompok warna terpisah membutuhkan minimal 7 kartu
 
 **Kunci: D.** Satu kartu tidak masuk dua warna pada aturan ini. Batas 4+3 memerlukan sekurangnya 7, lebih dari total 6. Jika ciri boleh tumpang tindih, penilaian bisa berbeda; syarat satu warna itulah yang membuat penjumlahan ini sah.

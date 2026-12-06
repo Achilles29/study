@@ -1,0 +1,4338 @@
+{
+  "stage": "357",
+  "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal",
+  "headers": [
+    "mapel",
+    "kelas",
+    "tingkat",
+    "soal",
+    "a",
+    "b",
+    "c",
+    "d",
+    "kunci",
+    "bahasan",
+    "gambar",
+    "kesulitan"
+  ],
+  "source_csv_sha256": "300345bd140536f1e9e0a7191a57c73caae7a9f4315cb171547c52faea77a6f4",
+  "source_files": {
+    "ASAL-BUTIR.json": "209e2cf9d1cad74f676ed895ee03a980a5a11babaf25c3fcf97ccec4e8504c9d",
+    "VERIFIKASI.json": "5b501d450cdc976a9f3465c97796287dfafd580f9ebb4a6f10b0dcac97af364c",
+    "review.json": "6f26fc6450d6bc3b932e9f91174702fa13f9958e4743eac3b10d9bcd78155934",
+    "impor.csv.sha256": "f376709051a3a7e9cda106d78b618d14bdf79bc0075b30c5533fb744592bd413",
+    "README.md": "d2aa38f9adcc3ef0fbf43465ac24ee2ebd5e6da99881e58c4f9b4b70d02d7965",
+    "SOAL-DAN-PEMBAHASAN.md": "2a45c998fdab427befc06b39524f9fef14102c0c10033e6389031d134ce19a78",
+    "import-receipt.json": "527f348dce3961006d3fd518f928b214c6f54df933dddec5130d33168ddf503a",
+    "impor.csv": "300345bd140536f1e9e0a7191a57c73caae7a9f4315cb171547c52faea77a6f4",
+    "SHARED-LANGUAGE-20261204-285.json": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924"
+  },
+  "baseline_sha256": "268685d1d6f70f4102da5359e71cc58158a5348d724043fd3128b74143f70e28",
+  "authored_sha256": "3e54be3e39e92c78323f2a8c45e0967e79e3b48829aa71ab6c581082a195d81e",
+  "questions": 30,
+  "source_row_count": 100,
+  "source_row_ids": [
+    41842,
+    41844,
+    41846,
+    41848,
+    41850,
+    41852,
+    41854,
+    41856,
+    41858,
+    41860,
+    41862,
+    41864,
+    41866,
+    41868,
+    41870,
+    41872,
+    41874,
+    41876,
+    41878,
+    41880,
+    41882,
+    73800,
+    73802,
+    73804,
+    73806,
+    73808,
+    73810,
+    73812,
+    73814,
+    73816,
+    41902,
+    41904,
+    41906,
+    41908,
+    41910,
+    41912,
+    41914,
+    41916,
+    41918,
+    41920,
+    41922,
+    41924,
+    41926,
+    41928,
+    41930,
+    41932,
+    41934,
+    41936,
+    41938,
+    41940,
+    41942,
+    73818,
+    73820,
+    73822,
+    73824,
+    73826,
+    73828,
+    73830,
+    73832,
+    73834,
+    41962,
+    41964,
+    41966,
+    41968,
+    41970,
+    41972,
+    41974,
+    41976,
+    41978,
+    41980,
+    41982,
+    41984,
+    41986,
+    41988,
+    41990,
+    41992,
+    41994,
+    41996,
+    41998,
+    42000,
+    42002,
+    42004,
+    42006,
+    42008,
+    42010,
+    42012,
+    42014,
+    42016,
+    73836,
+    73838,
+    73840,
+    73842,
+    73844,
+    73846,
+    73848,
+    73850,
+    73852,
+    73854,
+    73856,
+    73858
+  ],
+  "prior_reviewed": [
+    {
+      "number": 1,
+      "id": 41842,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "e5b5851f18360b300e82ff7a2cb169c19eb1e17ebf5339e3f41bb54456ec5e6f"
+    },
+    {
+      "number": 2,
+      "id": 41844,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "2162800d72f06cb56fccb229a0c59bb69c5286a7c13f1b5f118886b352ca036c"
+    },
+    {
+      "number": 3,
+      "id": 41846,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "38684980d1e53f04f0e65a2e45142da9f5254e8963aca8bb26f1f8be49f70525"
+    },
+    {
+      "number": 4,
+      "id": 41848,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "03f96f7f815b7579a266be8ac9ba99b5a4279da32de66cf272adc612f627537b"
+    },
+    {
+      "number": 5,
+      "id": 41850,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "b83e42c33a53c92d073bb26cd32313faa54ff1181d88bbc65579dd47b705d2f3"
+    },
+    {
+      "number": 6,
+      "id": 41852,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "36d19a3f914964d0d00c452f1299d2d365ba2c07f32ee0bed37f76b911629684"
+    },
+    {
+      "number": 7,
+      "id": 41854,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "40bc4cda6e3a6f6c1189a98d20144b4b19a7eb5ad42f15330e89556f21253ee9"
+    },
+    {
+      "number": 8,
+      "id": 41856,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "26dca608c47b4ab39e4a089bb124f8888ee213c6b7d5625bf92944710c8265ed"
+    },
+    {
+      "number": 9,
+      "id": 41858,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "f79885b0930f583e25d2e4cd708ce4293403512ed2cfb1aeba10ce9cea5709a8"
+    },
+    {
+      "number": 10,
+      "id": 41860,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "30d5e7fdf7ecde1402ebdd38706b94e328cfa7a141a3527a4f751737a0a9b66a"
+    },
+    {
+      "number": 11,
+      "id": 41862,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "693cc319665fdf1023ac6f2a4f3b9a7e4ba6cdf9af23302869c3a23c63cacc1b"
+    },
+    {
+      "number": 12,
+      "id": 41864,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "a8f228e77d3a2af34118fe71ddcdc5b020e8988a70d182a08da22ed18c68ef9f"
+    },
+    {
+      "number": 13,
+      "id": 41866,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "0650a660b08b9c68783ff52f04c00dcfbb5398defb27e1a66c55439fa748759d"
+    },
+    {
+      "number": 14,
+      "id": 41868,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "00d25b989f3074ce3f052b30428417214e0b6c123d46ba2092175124455ad15e"
+    },
+    {
+      "number": 15,
+      "id": 41870,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "31ce57456bf3126cb0302303eb4f3d9183bf62acd4c3ed589fcd495826269d92"
+    },
+    {
+      "number": 16,
+      "id": 41872,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "54178f1b8b98a0ea2a8eac578c5399e4428b2176d3779651f32d579159852731"
+    },
+    {
+      "number": 17,
+      "id": 41874,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "7b60b05d09cb2bc748bec0888d615b9cba902c363fdfc89358bfb36b35ccc2df"
+    },
+    {
+      "number": 18,
+      "id": 41876,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "a7e7a7f63e04509dfbdf58f0fb9cce1319a8a5db5c45ad3c81cd560dfbe8bf0a"
+    },
+    {
+      "number": 19,
+      "id": 41878,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "860aaba010ba609f5108eb52abb2d155795893c8c4b9258d46ab14bfcb3d9a17"
+    },
+    {
+      "number": 20,
+      "id": 41880,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "28a9bec447d61bc5c2a1e5474cdcd38ac786a3ec4c06184011b2612849b51af3"
+    },
+    {
+      "number": 21,
+      "id": 41882,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "f46fbd5bfe0eb47142a9bd346a1abed957dd79790be04f5ee87570fe68db2b02"
+    },
+    {
+      "number": 31,
+      "id": 41902,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "8688ecedd9dc910e01c0953676f60191001b8e3960d4cbdca82605d4a7c644b7"
+    },
+    {
+      "number": 32,
+      "id": 41904,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "20f443e307805ccc898048055a68cc796d3df864e0af761feb57327b808942b3"
+    },
+    {
+      "number": 33,
+      "id": 41906,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "b012bb1439e358c71a1ef9357e313410c82d2b8e63a7c173c71ed7a1359cc3a7"
+    },
+    {
+      "number": 34,
+      "id": 41908,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "be4997b79ed37325bdf05d7b5493b54c6b0b74eddf7046c23e4a0db1faf4373f"
+    },
+    {
+      "number": 35,
+      "id": 41910,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "3f9117feccd6f81aa1ac7345fdef6ba29a5e31abb9be8aa790ed8bcc3fd5c6f4"
+    },
+    {
+      "number": 36,
+      "id": 41912,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "7ceb3812608db7396fec4bb92033724827d86e01640de3a6d40e370eeea6b6d6"
+    },
+    {
+      "number": 37,
+      "id": 41914,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "6b2a41b1f4228fb35bc1a4ed05fbf7e83dd67a6494b24bd4c3e18a94490dce0f"
+    },
+    {
+      "number": 38,
+      "id": 41916,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "5f14f1484988d525eac2f010618015e6660c4cff62217333aacfb226e18dcf08"
+    },
+    {
+      "number": 39,
+      "id": 41918,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "b6c6f027f5a1e890bd7354e8688ed69b6f1749112313b395e9536d487abf9c56"
+    },
+    {
+      "number": 40,
+      "id": 41920,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "223d5c849d8deced79aa7e86a638bdf3db19edb15fe1c010602ae17f69a5680b"
+    },
+    {
+      "number": 41,
+      "id": 41922,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "ad350de1e43f9edc7dd323374557e39b0ee01e18af6da62e7493ea7b8259d3b1"
+    },
+    {
+      "number": 42,
+      "id": 41924,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "6dfe0ee2ae586a64072a5b7a85e015e6f54184403d91a1dfc5e31976cabaddac"
+    },
+    {
+      "number": 43,
+      "id": 41926,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "882cad7d9581754e045af97912e92d6640c91ed9ab7bcc3f18b2601f6228eece"
+    },
+    {
+      "number": 44,
+      "id": 41928,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "47ba74011e2fe27c0fffc9b00c22146f64a07e1a4357f911e740ce647458dba4"
+    },
+    {
+      "number": 45,
+      "id": 41930,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "800f34e5bc33aeba9a9a98cca645e65a4f2f51adbd6e3117ce0fb8af9c196755"
+    },
+    {
+      "number": 46,
+      "id": 41932,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "d085da56fa5d6067be915cb449209a86e6d594c57e2451117a5d7543289ab091"
+    },
+    {
+      "number": 47,
+      "id": 41934,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "9378bdcc8ac35bf107e8de4072560728a251b77691273fffb5b2a86148691aed"
+    },
+    {
+      "number": 48,
+      "id": 41936,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "3a002c9d005184414b331ffb769dfc3d88be609c4b2d9a25579f7705ddea53f2"
+    },
+    {
+      "number": 49,
+      "id": 41938,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "9f61498c57e63e523e97e235745eda61b2e50b40d922a872edec70364a29b930"
+    },
+    {
+      "number": 50,
+      "id": 41940,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "a3d24df4fa6fbd5206e2532a670b9a8c6d922f04249807d8f61e58f3125cbc14"
+    },
+    {
+      "number": 51,
+      "id": 41942,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "f449993858e48fd2845704fc9bccdf7db73d48e29eec20064f456278ec09331a"
+    },
+    {
+      "number": 61,
+      "id": 41962,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "751fee697bd6afd3c6f45b652a1d0d151b7deaaa3ba02055e09e249beaad01c6"
+    },
+    {
+      "number": 62,
+      "id": 41964,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "908aadb4b13d3e38dfda96dadacadf4c32eb384d18e9e5cb47e4ae2803e595be"
+    },
+    {
+      "number": 63,
+      "id": 41966,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "4acbc44b16bb0f1582513d2616286ad52c59d617f07460aef4f1725ba55b2ecc"
+    },
+    {
+      "number": 64,
+      "id": 41968,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "06b86bb70bcedbff71b24f3613170bee5c262bb9c67a2bc2320d15dfc50098b7"
+    },
+    {
+      "number": 65,
+      "id": 41970,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "2a1b5af7afe21fe8d0f34e5a41624644c56a86c1e56e2b293d1af5b3a5740a45"
+    },
+    {
+      "number": 66,
+      "id": 41972,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "d6fef67267aad45040ba664a141f6e53794a31cc6268715d598bf54c07d955e3"
+    },
+    {
+      "number": 67,
+      "id": 41974,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "503538da443289703af9c7355587c1bd7b9239ec93cf549b7ffe7e19b28b1e4f"
+    },
+    {
+      "number": 68,
+      "id": 41976,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "4f0920f2ca0ba6fd0dcf4660f5c3d4c0c86efa9b09d11c86eb4578ba851388aa"
+    },
+    {
+      "number": 69,
+      "id": 41978,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "426cfc12443341d1ed95fbcb9f7622a1ce2af2aff109c5824904b263d9b9689d"
+    },
+    {
+      "number": 70,
+      "id": 41980,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "6d59249a2c63b3b3780d3fa5cb59763fb4b2187e840b8c15c999ed53b99d9edb"
+    },
+    {
+      "number": 71,
+      "id": 41982,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "3587d81702cfc7d1e3224a8784783a9da585a578caf25bc5d4f6868a67cfc3cc"
+    },
+    {
+      "number": 72,
+      "id": 41984,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "bf9ffedbf809874157edb03852aa676b966dfc7618cd5e851ecacf3cc4950c6b"
+    },
+    {
+      "number": 73,
+      "id": 41986,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "837022f0dc6894ef97165e021e6466c98116a43df43a2b9e6b5413dad316a9c0"
+    },
+    {
+      "number": 74,
+      "id": 41988,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "01f6cdd1bf4f5951871e1158fc8aa4b7793b17022130de6f4fba982565df2ed6"
+    },
+    {
+      "number": 75,
+      "id": 41990,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "4c69b5d283086a2a80f3fd06808c9034f63d405d3967fd14ac9e663cd08b65fa"
+    },
+    {
+      "number": 76,
+      "id": 41992,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "d8db49144591090ca851540bc69381f1c3db1961bc44a43f6cf6fd1e920d8c06"
+    },
+    {
+      "number": 77,
+      "id": 41994,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "1d8fbd67f754316948b46b990f8fa8a5d9dffabf13bd97958d1b1c12b70cbfdd"
+    },
+    {
+      "number": 78,
+      "id": 41996,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "f87a70ca6fe95ea02b76015314fd4f70567d0bd74870f5cd2481cc9256cab612"
+    },
+    {
+      "number": 79,
+      "id": 41998,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "ab6efb8be80a536313cdc2bf87bae5adc73c1048845f086b650a618e9543d2dd"
+    },
+    {
+      "number": 80,
+      "id": 42000,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "62720c88a970435c744031ec44915b0addbdde1bae781eff8e2a7a8ca9e7107b"
+    },
+    {
+      "number": 81,
+      "id": 42002,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "7a8b522398415d841f6c2c9bf0baa8740508b67cb46e109778ca797b80e98da2"
+    },
+    {
+      "number": 82,
+      "id": 42004,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "723fd008c031ae9e8e20a193540bc68187c07ea2e2fbd217b152b525fa63379e"
+    },
+    {
+      "number": 83,
+      "id": 42006,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "8c16a7922080ce0ac615317a77bbf3aa970e7343062a0c782436ca0101e512e2"
+    },
+    {
+      "number": 84,
+      "id": 42008,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "2",
+      "fingerprint": "6b23abb1c353ed0ad62bae6a5e25804f27a54f3d6915bbfd30e14e99953f390a"
+    },
+    {
+      "number": 85,
+      "id": 42010,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "00c1c43e5c9f81144552727d5ed8dd0e65d09b2ba625e90bac7cf794ae3ef10c"
+    },
+    {
+      "number": 86,
+      "id": 42012,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "879ad6e0ee9533a7b377ac08b9359734d366dec4afa682890cb93a9b0106d4b0"
+    },
+    {
+      "number": 87,
+      "id": 42014,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "06c207571617c2d80d10310d67c0d71e53c0abdb37fabedbeaa66f699338a98b"
+    },
+    {
+      "number": 88,
+      "id": 42016,
+      "stage": "285",
+      "plan_sha256": "2c9215f8231ca2d84ed55d2387e9968a123bd60a1b19bc751016c809cbb6170c",
+      "shared_receipt_sha256": "9c0e0bf2e0205cc866e0cd3182044ff45f4ba225ae738e5b46f2f4c729270924",
+      "version": "1",
+      "fingerprint": "68ee2733e31f4bed08003c05d1ab6f4776ef544a7de2c209ec8b541f50868a42"
+    }
+  ],
+  "prior_proof_sha256": "8d1e3cdb1493bf50d46725e495085c9e3e1b5fbb585ae98f73813401a906852b",
+  "retained_media_sha256": "1e90b05c47c214e1efe88d9d65dcf76575c443267d826aed51b3fc547b512dc0",
+  "entries": [
+    {
+      "id": 73800,
+      "number": 22,
+      "action": "revise",
+      "competency": "Rata-rata sebagai pembagian rata",
+      "old": {
+        "id": "73800",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat anak mempunyai 2,4,4,6 kelereng. Jika semuanya dibagi rata kepada empat anak, masing-masing mendapat ....",
+        "explanation": "Jumlah 16 dibagi empat menjadi empat. Ini model nilai rata-rata, bukan pernyataan bahwa awalnya semua memiliki empat.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "1f8cdf333b787d781a104b36ae84a9c0ef0f8e5c7ac9128b52acb14bac022036",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295194",
+            "question_id": "73800",
+            "option_text": "5",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295196",
+            "question_id": "73800",
+            "option_text": "3",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295198",
+            "question_id": "73800",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295200",
+            "question_id": "73800",
+            "option_text": "4",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73800",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73800",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          }
+        ]
+      },
+      "new_prompt": "Empat kantong berisi masing-masing 1, 3, 6, dan 10 kelereng. Semuanya dikumpulkan lalu dibagi kembali sama banyak ke empat kantong. Berapa isi tiap kantong?",
+      "new_options": [
+        "4 kelereng",
+        "6 kelereng",
+        "10 kelereng",
+        "5 kelereng"
+      ],
+      "new_explanation": "Total kelereng 1+3+6+10=20. Pembagian rata pada empat kantong menghasilkan lima per kantong.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73802,
+      "number": 23,
+      "action": "revise",
+      "competency": "Data hilang",
+      "old": {
+        "id": "73802",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tabel belum mempunyai data untuk Rabu. Sel kosong itu sebaiknya ....",
+        "explanation": "Tidak ada pengamatan berbeda dari pengamatan bernilai nol. Keterangan membantu pembaca membedakannya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "111f4956775c436e61e33143ab7d6730d79bae7ab1bde3fea3a0ea0abeb58923",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295202",
+            "question_id": "73802",
+            "option_text": "dihapus bersama nama Rabu",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295204",
+            "question_id": "73802",
+            "option_text": "ditandai belum diamati, bukan langsung nol",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295206",
+            "question_id": "73802",
+            "option_text": "dianggap nol pasti",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295208",
+            "question_id": "73802",
+            "option_text": "diisi angka paling besar",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73802",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73802",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          }
+        ]
+      },
+      "new_prompt": "Pencatat jumlah pengunjung tidak datang pada hari Rabu. Pada Kamis ia mencatat nol pengunjung. Bagaimana kedua hari itu sebaiknya dicatat?",
+      "new_options": [
+        "Rabu 0; Kamis 0.",
+        "Rabu belum diamati; Kamis 0.",
+        "Rabu 1; Kamis belum diamati.",
+        "Kedua hari diisi rata-rata dari hari lain."
+      ],
+      "new_explanation": "Tidak ada catatan untuk Rabu tidak membuktikan jumlah pengunjung nol. Kamis benar-benar diamati dan hasilnya nol.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73804,
+      "number": 24,
+      "action": "revise",
+      "competency": "Skala piktogram",
+      "old": {
+        "id": "73804",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Satu gambar daun mewakili 2 tanaman. Lima gambar daun mewakili ....",
+        "explanation": "Kalikan lima lambang dengan nilai dua setiap lambang. Banyak gambar dan banyak tanaman bukan selalu sama.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "7b1df8717d53499e8c69f53f9f314f0bf09040316b34c3d37d5abd2fb1cb55d6",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295210",
+            "question_id": "73804",
+            "option_text": "2 tanaman",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295212",
+            "question_id": "73804",
+            "option_text": "10 tanaman",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295214",
+            "question_id": "73804",
+            "option_text": "5 tanaman",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295216",
+            "question_id": "73804",
+            "option_text": "7 tanaman",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73804",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73804",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          }
+        ]
+      },
+      "new_prompt": "Dalam piktogram pengumpulan buku, satu ikon berarti tiga buku. Empat ikon ditampilkan untuk kelas 4A. Berapa buku yang dikumpulkan?",
+      "new_options": [
+        "4 buku",
+        "12 buku",
+        "7 buku",
+        "16 buku"
+      ],
+      "new_explanation": "Empat ikon masing-masing mewakili tiga buku, jadi 4×3=12.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73806,
+      "number": 25,
+      "action": "revise",
+      "competency": "Cakupan data",
+      "old": {
+        "id": "73806",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Grafik berjudul “pinjaman buku Senin” tidak otomatis menunjukkan ....",
+        "explanation": "Cakupan pinjaman satu hari berbeda dari persediaan seluruh perpustakaan. Informasi lain yang diberi tetap dapat dibaca.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "3b28d12bfd8ca39a0935bc2143c3d05179ac9d610f6b7ba07be95feaa2d2507e",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295218",
+            "question_id": "73806",
+            "option_text": "kategori yang tercantum",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295220",
+            "question_id": "73806",
+            "option_text": "semua buku yang dimiliki perpustakaan",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295222",
+            "question_id": "73806",
+            "option_text": "jumlah pinjaman Senin menurut grafik",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295224",
+            "question_id": "73806",
+            "option_text": "satuan jika sudah dilabeli",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73806",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73806",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          }
+        ]
+      },
+      "new_prompt": "Grafik mencatat 18 peminjaman buku cerita dan 12 peminjaman buku pengetahuan pada hari Senin. Informasi mana yang tidak dapat diketahui dari grafik itu saja?",
+      "new_options": [
+        "Jenis buku yang dicatat dalam grafik.",
+        "Jumlah seluruh buku yang dimiliki perpustakaan.",
+        "Jumlah peminjaman buku cerita pada Senin.",
+        "Jumlah dua jenis peminjaman pada Senin."
+      ],
+      "new_explanation": "Grafik hanya berisi pinjaman hari Senin. Jumlah koleksi perpustakaan tidak tercantum dan tidak dapat diperoleh dari 18+12.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73808,
+      "number": 26,
+      "action": "revise",
+      "competency": "Perbandingan skala",
+      "old": {
+        "id": "73808",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua batang sama tinggi, tetapi grafik P satu petak=2 dan Q satu petak=5. Apakah jumlahnya pasti sama?",
+        "explanation": "Skala mengubah nilai yang diwakili tinggi. Untuk membandingkan jumlah perlu mengalikan banyak petak dengan skala masing-masing.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "18f7fd7c001b6e81f015a742f53437efe56daefecc77a9fddaec5143a938d16c",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295226",
+            "question_id": "73808",
+            "option_text": "ya, karena warna sama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295228",
+            "question_id": "73808",
+            "option_text": "tidak; nilai per petak berbeda",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295230",
+            "question_id": "73808",
+            "option_text": "ya, tinggi selalu menentukan jumlah tanpa skala",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295232",
+            "question_id": "73808",
+            "option_text": "tidak ada nilai yang bisa dihitung meski petak diketahui",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73808",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73808",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "73808",
+            "subject_id": "48",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "73808",
+            "subject_id": "58",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "73808",
+            "subject_id": "58",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Batang pada grafik A dan B masing-masing setinggi tiga petak. Skala A dua murid per petak, skala B empat murid per petak. Batang mana mewakili lebih banyak murid?",
+      "new_options": [
+        "A, karena 2 lebih kecil daripada 4.",
+        "B, mewakili 12 murid dibandingkan A 6 murid.",
+        "Keduanya 3 murid.",
+        "Keduanya sama karena sama tinggi."
+      ],
+      "new_explanation": "Nilai batang adalah banyak petak dikali skala. A 3×2=6, B 3×4=12.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73810,
+      "number": 27,
+      "action": "revise",
+      "competency": "Nilai maksimum",
+      "old": {
+        "id": "73810",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga hasil ukur 4,4,10 memiliki nilai terbesar ....",
+        "explanation": "Terbesar membandingkan hasil satu per satu, bukan jumlah atau rata-rata. Nilai sepuluh paling tinggi dalam daftar.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "4421a83f4f255dc001278f1f24ca36fe4d4c879e573ca80e3d8ada9df7f5ca2e",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295234",
+            "question_id": "73810",
+            "option_text": "10",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295236",
+            "question_id": "73810",
+            "option_text": "18",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295238",
+            "question_id": "73810",
+            "option_text": "4",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295240",
+            "question_id": "73810",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73810",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73810",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "73810",
+            "subject_id": "48",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "73810",
+            "subject_id": "58",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "73810",
+            "subject_id": "58",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Lima kelompok mencatat panjang pita 8, 5, 13, 9, dan 6 cm. Berapa panjang yang terbesar?",
+      "new_options": [
+        "13 cm",
+        "9 cm",
+        "8 cm",
+        "41 cm"
+      ],
+      "new_explanation": "Nilai terbesar di antara lima pengukuran adalah 13 cm. Angka 41 merupakan jumlah, bukan nilai satu pita.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73812,
+      "number": 28,
+      "action": "revise",
+      "competency": "Makna rata-rata",
+      "old": {
+        "id": "73812",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Rata-rata tiga jumlah adalah 5. Itu tidak berarti ....",
+        "explanation": "Rata-rata menentukan total relatif terhadap banyak data, bukan nilai setiap anggota. Contoh 3,5,7 juga rata-rata lima.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "138ba5949a275beffa800c3929c6eaf502d4188953aae66c9c211d993fdeb8a8",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295242",
+            "question_id": "73812",
+            "option_text": "pembagian rata menghasilkan 5",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295244",
+            "question_id": "73812",
+            "option_text": "ketiganya dapat dijumlah lalu dibagi tiga",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295246",
+            "question_id": "73812",
+            "option_text": "setiap jumlah pasti 5",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "295248",
+            "question_id": "73812",
+            "option_text": "total ketiganya 15",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73812",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73812",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "73812",
+            "subject_id": "48",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "73812",
+            "subject_id": "58",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "73812",
+            "subject_id": "58",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Rata-rata buku yang dibaca tiga anak adalah empat. Manakah daftar jumlah buku yang mungkin?",
+      "new_options": [
+        "2, 4, 5",
+        "3, 4, 6",
+        "2, 4, 6",
+        "4, 4, 5"
+      ],
+      "new_explanation": "Rata-rata empat untuk tiga anak memerlukan total 12. Hanya 2+4+6=12; tidak semua anak harus membaca empat buku.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73814,
+      "number": 29,
+      "action": "revise",
+      "competency": "Satuan data",
+      "old": {
+        "id": "73814",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sebelum membandingkan dua grafik, pembaca perlu melihat ....",
+        "explanation": "Keterangan tersebut membantu menentukan apakah yang dibandingkan sejenis dan cara membaca angkanya benar.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "40d66470271fac1ff8ffc0dadd5a01e8e7fce0e80083b6fd4b3ac97fb7fae28c",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295250",
+            "question_id": "73814",
+            "option_text": "judul, satuan, skala, dan cakupan datanya",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295252",
+            "question_id": "73814",
+            "option_text": "warna favorit pembuat saja",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295254",
+            "question_id": "73814",
+            "option_text": "jumlah hiasan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295256",
+            "question_id": "73814",
+            "option_text": "nama berkas paling pendek",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73814",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73814",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "73814",
+            "subject_id": "48",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "73814",
+            "subject_id": "58",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "73814",
+            "subject_id": "58",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Grafik pertama menunjukkan jumlah gelas, grafik kedua jumlah kotak berisi gelas. Sebelum membandingkan jumlah gelas dari keduanya, informasi tambahan apa diperlukan?",
+      "new_options": [
+        "Banyak gelas dalam setiap kotak pada grafik kedua.",
+        "Warna batang grafik kedua.",
+        "Jumlah judul pada kedua grafik.",
+        "Ukuran kertas yang digunakan."
+      ],
+      "new_explanation": "Grafik menggunakan satuan berbeda. Jumlah kotak baru dapat diubah menjadi jumlah gelas jika diketahui isi kotaknya.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73816,
+      "number": 30,
+      "action": "revise",
+      "competency": "Rata-rata aritmetika",
+      "old": {
+        "id": "73816",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Lima angka ditambahkan lalu dibagi 5. Hasilnya merupakan ....",
+        "explanation": "Operasi jumlah dibagi banyak data mendefinisikan rata-rata aritmetika sederhana, bukan maksimum atau nilai paling sering.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "02736c9b7d5419035cac79ff7e1573c31fedb750e5dde3fbdc520d8c38359969",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295258",
+            "question_id": "73816",
+            "option_text": "rata-rata kelima angka",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295260",
+            "question_id": "73816",
+            "option_text": "angka paling sering pasti",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295262",
+            "question_id": "73816",
+            "option_text": "jumlah seluruhnya",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295264",
+            "question_id": "73816",
+            "option_text": "angka terbesar pasti",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73816",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73816",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "73816",
+            "subject_id": "48",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "73816",
+            "subject_id": "58",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "73816",
+            "subject_id": "58",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Jumlah lima hasil pengukuran adalah 35 cm. Berapa rata-rata hasil pengukuran?",
+      "new_options": [
+        "7 cm",
+        "5 cm",
+        "30 cm",
+        "40 cm"
+      ],
+      "new_explanation": "Rata-rata diperoleh dengan membagi total 35 cm dengan banyak data lima, menghasilkan 7 cm.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73818,
+      "number": 52,
+      "action": "revise",
+      "competency": "Rata-rata bukan anggota data",
+      "old": {
+        "id": "73818",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Data 2,2,8 memiliki rata-rata ....",
+        "explanation": "Jumlah 12 dibagi tiga menghasilkan empat, meskipun tak ada anggota bernilai empat.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "4ee9bceaaa0d1837fd66a51a2b70c58b3004a2a731e8b0b6637e172ac07ddbd2",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295266",
+            "question_id": "73818",
+            "option_text": "2",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295268",
+            "question_id": "73818",
+            "option_text": "8",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295270",
+            "question_id": "73818",
+            "option_text": "4",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "295272",
+            "question_id": "73818",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73818",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73818",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "73818",
+            "subject_id": "48",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "73818",
+            "subject_id": "58",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "73818",
+            "subject_id": "58",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Jumlah stiker pada tiga kartu adalah 3, 3, dan 9. Jika dirata-ratakan, berapa stiker per kartu?",
+      "new_options": [
+        "3",
+        "6",
+        "5",
+        "9"
+      ],
+      "new_explanation": "Total 15 dibagi tiga menjadi lima. Rata-rata tidak harus sama dengan salah satu jumlah asli.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73820,
+      "number": 53,
+      "action": "revise",
+      "competency": "Skala berbeda",
+      "old": {
+        "id": "73820",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Grafik A tinggi 4 petak dengan skala 3 buku; B tinggi 5 dengan skala 2. Perbandingannya ialah ....",
+        "explanation": "Nilai A 4×3=12 dan B 5×2=10. Tinggi petak langsung tidak sebanding saat skala berbeda.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "505e8ac46e1cdac1a78da9ed1e15a0676ec337968bcf4d1f83944af7167ac309",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295274",
+            "question_id": "73820",
+            "option_text": "keduanya 9",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295276",
+            "question_id": "73820",
+            "option_text": "A 12, B 10; A lebih banyak 2",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295278",
+            "question_id": "73820",
+            "option_text": "B lebih banyak 1 karena lebih tinggi",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295280",
+            "question_id": "73820",
+            "option_text": "A 7, B 7",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73820",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73820",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          }
+        ]
+      },
+      "new_prompt": "Grafik P memiliki batang lima petak dengan nilai dua buku per petak. Grafik Q memiliki batang empat petak dengan nilai tiga buku per petak. Berapa selisih jumlah buku?",
+      "new_options": [
+        "P lebih banyak 1 buku.",
+        "Q lebih banyak 2 buku.",
+        "P lebih banyak 2 buku.",
+        "Keduanya sama banyak."
+      ],
+      "new_explanation": "P menunjukkan 5×2=10 buku. Q 4×3=12. Q lebih banyak dua.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73822,
+      "number": 54,
+      "action": "revise",
+      "competency": "Mencari data yang hilang",
+      "old": {
+        "id": "73822",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat angka mempunyai rata-rata 6. Tiga angka yang diketahui 4,5,7. Angka keempat ialah ....",
+        "explanation": "Total harus 4×6=24. Tiga diketahui berjumlah 16, sehingga sisa delapan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "982bc46dda5b42d258de4b515d011c305b26d3076917526739a41abdd2d220a0",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295282",
+            "question_id": "73822",
+            "option_text": "8",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295284",
+            "question_id": "73822",
+            "option_text": "16",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295286",
+            "question_id": "73822",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295288",
+            "question_id": "73822",
+            "option_text": "10",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73822",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73822",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "73822",
+            "subject_id": "48",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "73822",
+            "subject_id": "58",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "73822",
+            "subject_id": "58",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Rata-rata jumlah pengunjung pada empat sesi adalah tujuh orang. Tiga sesi mencatat 5, 7, dan 9 orang. Berapa pengunjung sesi keempat?",
+      "new_options": [
+        "7 orang",
+        "5 orang",
+        "6 orang",
+        "9 orang"
+      ],
+      "new_explanation": "Total empat sesi 4×7=28 orang. Tiga sesi berjumlah 21, sehingga sesi keempat 28−21=7.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73824,
+      "number": 55,
+      "action": "revise",
+      "competency": "Sebaran data",
+      "old": {
+        "id": "73824",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua daftar 1,5,9 dan 4,5,6 sama-sama rata-rata 5. Yang tetap berbeda ialah ....",
+        "explanation": "Kedua total 15 dan tiga data, tetapi rentang pertama 8 dan kedua 2. Rata-rata sama tidak menyamakan semua nilai.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "5154b8fd7a3395018d706632d29ac8adcb24272dfd3eb513227a7db2e43c3d8a",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295290",
+            "question_id": "73824",
+            "option_text": "rata-ratanya",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295292",
+            "question_id": "73824",
+            "option_text": "banyak data",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295294",
+            "question_id": "73824",
+            "option_text": "sebaran dan jarak nilai terendah ke tertinggi",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "295296",
+            "question_id": "73824",
+            "option_text": "totalnya",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73824",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73824",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "73824",
+            "subject_id": "48",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "73824",
+            "subject_id": "58",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "73824",
+            "subject_id": "58",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Regu P memperoleh nilai 2, 6, 10; regu Q 5, 6, 7. Keduanya memiliki rata-rata enam. Regu mana memiliki jarak nilai terbesar dan terkecil lebih lebar?",
+      "new_options": [
+        "P; jaraknya 10, sedangkan Q 7.",
+        "P dan Q sama karena rata-ratanya sama.",
+        "P; jaraknya 8, sedangkan Q 2.",
+        "Q; jaraknya 8, sedangkan P 2."
+      ],
+      "new_explanation": "Selisih maksimum dan minimum P ialah 10−2=8, Q 7−5=2. Rata-rata sama tidak membuat sebaran sama.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73826,
+      "number": 56,
+      "action": "revise",
+      "competency": "Piktogram pecahan",
+      "old": {
+        "id": "73826",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Grafik menampilkan 3 gambar utuh dan setengah gambar; satu gambar=4 buku. Jumlahnya ialah ....",
+        "explanation": "Tiga gambar memberi 12, setengah memberi 2, total 14. Legenda membolehkan setengah lambang pada soal ini.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "4c806020070d58bd592dc46e61a1a12a58f06a36b4f69e5e65e8dc58ebc694c7",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295298",
+            "question_id": "73826",
+            "option_text": "16 buku",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295300",
+            "question_id": "73826",
+            "option_text": "14 buku",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295302",
+            "question_id": "73826",
+            "option_text": "7 buku",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295304",
+            "question_id": "73826",
+            "option_text": "12 buku",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73826",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73826",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          }
+        ]
+      },
+      "new_prompt": "Satu ikon pada piktogram mewakili enam bibit. Kelas A memiliki dua ikon penuh dan setengah ikon. Berapa bibitnya?",
+      "new_options": [
+        "12 bibit",
+        "15 bibit",
+        "18 bibit",
+        "9 bibit"
+      ],
+      "new_explanation": "Dua ikon penuh mewakili 12, setengah ikon mewakili 3. Total 15 bibit.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73828,
+      "number": 57,
+      "action": "revise",
+      "competency": "Batas prediksi",
+      "old": {
+        "id": "73828",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Hari pertama 8 pengunjung, kedua 12. Klaim “selalu naik empat setiap hari” ....",
+        "explanation": "Dua data menunjukkan kenaikan empat pada satu selang, belum menetapkan aturan semua hari atau membuktikan pasti gagal.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "3e379be3e3daea2462da3e9e4f9b76bc79644cec2ae63136de75dc915b876d87",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295306",
+            "question_id": "73828",
+            "option_text": "pasti salah pada kedua data yang ada",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295308",
+            "question_id": "73828",
+            "option_text": "berarti total hanya empat",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295310",
+            "question_id": "73828",
+            "option_text": "pasti benar selamanya",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295312",
+            "question_id": "73828",
+            "option_text": "belum didukung dua hari saja untuk semua hari berikut",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73828",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73828",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "73828",
+            "subject_id": "48",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "73828",
+            "subject_id": "58",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "73828",
+            "subject_id": "58",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Jumlah peminjam pada Senin 9 orang, Selasa 12 orang. Dina memperkirakan pada Rabu akan ada 15 orang karena selisihnya tiga. Bagaimana sebaiknya angka 15 dicatat?",
+      "new_options": [
+        "Sebagai pengamatan Rabu yang sudah pasti.",
+        "Sebagai total peminjam sampai Rabu.",
+        "Sebagai bukti semua hari selalu naik tiga.",
+        "Sebagai perkiraan yang masih perlu diperiksa pada Rabu."
+      ],
+      "new_explanation": "Dua pengamatan hanya menunjukkan satu kenaikan tiga. Angka Rabu masih prediksi, bukan data yang telah diamati.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73830,
+      "number": 58,
+      "action": "revise",
+      "competency": "Sumbu tidak mulai nol",
+      "old": {
+        "id": "73830",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Satu batang grafik dimulai dari angka 8, bukan 0. Selisih 8 ke 12 tampak sepanjang empat petak. Untuk membandingkan dengan grafik dari 0, perlu ....",
+        "explanation": "Titik awal sumbu memengaruhi kesan panjang. Angka/skala membantu membandingkan jumlah sebenarnya, bukan kesan visual semata.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "935dabf6c056276bb4fb8c167dc46330999b1915758f24d5055eb5c1306ac1c2",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295314",
+            "question_id": "73830",
+            "option_text": "gunakan angka dan skala yang sama, bukan panjang potongan batang saja",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295316",
+            "question_id": "73830",
+            "option_text": "hanya pilih warna sama",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295318",
+            "question_id": "73830",
+            "option_text": "anggap panjang potongan adalah nilai 12",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295320",
+            "question_id": "73830",
+            "option_text": "hapus keterangan sumbu",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73830",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73830",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          }
+        ]
+      },
+      "new_prompt": "Grafik A menggambar batang dari 0 sampai 20. Grafik B menggambar batang dari 15 sampai 20. Keduanya menunjukkan jumlah 20. Apa alasan batang B tampak lebih pendek jika jarak per satuan sama?",
+      "new_options": [
+        "Bagian dari 0 sampai 15 tidak digambar pada B.",
+        "Grafik B sebenarnya menunjukkan lima benda saja.",
+        "Grafik A sebenarnya menunjukkan 35 benda.",
+        "Jumlah pada kedua grafik berbeda karena keduanya memakai batang."
+      ],
+      "new_explanation": "Keduanya berakhir pada angka 20, tetapi B hanya menampilkan rentang 15–20. Potongan batang tidak sama dengan nilai totalnya.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73832,
+      "number": 59,
+      "action": "revise",
+      "competency": "Pemerataan jumlah",
+      "old": {
+        "id": "73832",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga petak ditanami 3,6,9 bibit. Jika ingin total sama dibagi rata ke tiga petak dalam model, perlu ....",
+        "explanation": "Total 18, target masing-masing 6. Pertama kurang 3, ketiga lebih 3, kedua sudah 6. Pemindahan yang disebut mencapai pembagian rata.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "ae39a58e73d6691433abe6606f93a2b06567ac82ed8e48e2c20bc6d923c06a54",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295322",
+            "question_id": "73832",
+            "option_text": "pindah 6 dari kedua ke pertama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295324",
+            "question_id": "73832",
+            "option_text": "pindah 3 dari pertama ke ketiga",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295326",
+            "question_id": "73832",
+            "option_text": "pindah 3 bibit dari petak ketiga ke pertama",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "295328",
+            "question_id": "73832",
+            "option_text": "tambah 6 tanpa mempertahankan total",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73832",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73832",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          }
+        ]
+      },
+      "new_prompt": "Tiga kotak berisi 4, 7, dan 10 keping. Hanya pemindahan keping diperbolehkan. Cara membuat ketiga kotak sama banyak ialah ...",
+      "new_options": [
+        "Pindahkan 3 dari kotak pertama ke ketiga.",
+        "Pindahkan 7 dari kotak kedua ke pertama.",
+        "Pindahkan 3 dari kotak ketiga ke pertama.",
+        "Pindahkan 3 dari kotak ketiga ke kedua."
+      ],
+      "new_explanation": "Total 21 sehingga target tujuh setiap kotak. Kotak pertama kurang tiga dan ketiga lebih tiga; kotak kedua sudah tujuh.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73834,
+      "number": 60,
+      "action": "revise",
+      "competency": "Data baru",
+      "old": {
+        "id": "73834",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Rata-rata hasil 4,6,8 adalah 6. Data baru 10 ditambahkan. Rata-rata terbaru ialah ....",
+        "explanation": "Jumlah baru 28 untuk empat data, 28÷4=7. Rata-rata lama tidak dipertahankan ketika data tambahan berbeda.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "fd0517058a7cfc0f12b903264c4144de94a9ac9698853df26d9d97c17394f7bf",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295330",
+            "question_id": "73834",
+            "option_text": "10",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295332",
+            "question_id": "73834",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295334",
+            "question_id": "73834",
+            "option_text": "7",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "295336",
+            "question_id": "73834",
+            "option_text": "8",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73834",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "73834",
+            "subject_id": "48",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "73834",
+            "subject_id": "48",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "73834",
+            "subject_id": "58",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "73834",
+            "subject_id": "58",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "logika-dan-riset",
+            "subject_name": "Pengayaan Logika dan Riset",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Tiga anak mengumpulkan 3, 5, dan 7 kartu. Anak keempat menambahkan 9 kartu. Berapa rata-rata baru?",
+      "new_options": [
+        "5 kartu",
+        "7 kartu",
+        "6 kartu",
+        "8 kartu"
+      ],
+      "new_explanation": "Total baru 3+5+7+9=24, dibagi empat anak menjadi enam.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73836,
+      "number": 89,
+      "action": "revise",
+      "competency": "Perbaikan catatan",
+      "old": {
+        "id": "73836",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Lima angka bulat 0–6 mempunyai rata-rata 4. Empat angka diketahui 2, 3, 5, 6. Angka kelima serta rata-rata baru bila angka itu diganti 6 ialah ....",
+        "explanation": "Total awal 20, empat angka berjumlah 16, sisa 4. Mengganti 4 dengan 6 menaikkan total dua menjadi 22; dibagi lima menghasilkan 4,4.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "429e06b412df6d4c8a4402c4cb45bb6e14254486d374de62eda4bcce5148bf9e",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295338",
+            "question_id": "73836",
+            "option_text": "4; menjadi 5",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295340",
+            "question_id": "73836",
+            "option_text": "4; rata-rata menjadi 4,4",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295342",
+            "question_id": "73836",
+            "option_text": "6; tetap 4",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295344",
+            "question_id": "73836",
+            "option_text": "5; menjadi 4,2",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73836",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Laporan awal menyebut rata-rata lima nilai adalah 6. Empat nilai benar 3, 5, 7, 8. Nilai kelima dicatat keliru, dan sebenarnya lebih besar dua dari angka yang dipakai untuk menghitung rata-rata awal. Berapa nilai kelima yang benar dan rata-rata setelah perbaikan?",
+      "new_options": [
+        "7 dan 6,4",
+        "9 dan 6,4",
+        "9 dan 6",
+        "8 dan 6,2"
+      ],
+      "new_explanation": "Total lama 30, empat data benar berjumlah 23. Data lama 7, seharusnya 9. Total baru 32, rata-rata 32÷5=6,4.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73838,
+      "number": 90,
+      "action": "revise",
+      "competency": "Skala dan selisih",
+      "old": {
+        "id": "73838",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Grafik P dua kategori tingginya 3 dan 5 petak, skala 2 jawaban; Q 4 dan 7 petak, skala 1; R 2 dan 3 petak, skala 5. Urutan selisih jumlah terbesar ke terkecil ialah ....",
+        "explanation": "Selisih P=(5−3)×2=4, Q=(7−4)×1=3, R=(3−2)×5=5. Perbandingan memakai nilai, bukan selisih tinggi petak saja.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "a6077ccbe6d06fc2550b453253de4733aac804021a2c82ed69b1bddec0d55038",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295346",
+            "question_id": "73838",
+            "option_text": "R 5, P 4, Q 3",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295348",
+            "question_id": "73838",
+            "option_text": "Q 3, P 4, R 5",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295350",
+            "question_id": "73838",
+            "option_text": "P 4, R 5, Q 3",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295352",
+            "question_id": "73838",
+            "option_text": "P 2, Q 3, R 1",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73838",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Grafik A: batang 2 dan 5 petak, satu petak 4 siswa. Grafik B: 3 dan 7 petak, satu petak 2 siswa. Grafik C: 1 dan 3 petak, satu petak 5 siswa. Urutan dari selisih terbesar ke terkecil ialah ...",
+      "new_options": [
+        "A, C, B",
+        "B, A, C",
+        "C, B, A",
+        "B, C, A"
+      ],
+      "new_explanation": "Selisih A 3×4=12 siswa, B 4×2=8, C 2×5=10. Urutannya A, C, B.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73840,
+      "number": 91,
+      "action": "revise",
+      "competency": "Mengeluarkan nilai",
+      "old": {
+        "id": "73840",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat hasil bulat 1–7 mempunyai total 16. Tiga hasil adalah 2, 4, 7. Setelah hasil terbesar dibuang, rata-rata tiga sisanya ialah ....",
+        "explanation": "Hasil keempat 16−13=3. Terbesar 7 dibuang, tersisa 2,3,4 dengan total sembilan, rata-rata tiga. Banyak data sesudah pembuangan menjadi tiga.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "bc68b8fe6b79ef2e159acbb3c3ff4ba06e3c541ace9387dce8956faf743df81a",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295354",
+            "question_id": "73840",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295356",
+            "question_id": "73840",
+            "option_text": "5",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295358",
+            "question_id": "73840",
+            "option_text": "3",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "295360",
+            "question_id": "73840",
+            "option_text": "4",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73840",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Lima hasil ukur berjumlah 35 cm. Empat hasil diketahui 3, 6, 8, 10 cm. Jika hasil terbesar dan terkecil dikeluarkan, berapa rata-rata tiga hasil sisanya?",
+      "new_options": [
+        "7 cm",
+        "7½ cm",
+        "7⅓ cm",
+        "8 cm"
+      ],
+      "new_explanation": "Hasil kelima 35−27=8. Buang 3 dan 10, sisa 6,8,8 dengan total 22. Rata-rata 22÷3=7⅓.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73842,
+      "number": 92,
+      "action": "revise",
+      "competency": "Gabungan kelompok",
+      "old": {
+        "id": "73842",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua regu P/Q masing-masing mempunyai 3 dan 2 anak. Rata-rata buku P 4 dan Q 7. Rata-rata kelima anak bersama ialah ....",
+        "explanation": "Total P 12 dan Q 14, jumlah 26 untuk lima anak, rata-rata 5,2. Merata-ratakan 4 dan 7 langsung mengabaikan ukuran regu yang berbeda.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "1dfcef66077292aca60082e5998891726285fc86ab2845de898a01f4229de793",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295362",
+            "question_id": "73842",
+            "option_text": "11",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295364",
+            "question_id": "73842",
+            "option_text": "5,2",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295366",
+            "question_id": "73842",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295368",
+            "question_id": "73842",
+            "option_text": "5,5",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73842",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Regu P terdiri atas empat anak dengan rata-rata lima buku. Regu Q terdiri atas dua anak dengan rata-rata delapan buku. Satu anggota P yang membaca dua buku bergabung ke Q. Berapa rata-rata seluruh enam anak sesudah perpindahan?",
+      "new_options": [
+        "6,5 buku",
+        "6 buku",
+        "5 buku",
+        "7 buku"
+      ],
+      "new_explanation": "Total awal P 20 dan Q 16, gabungan 36. Perpindahan anggota tidak mengubah total buku maupun jumlah enam anak. Rata-rata gabungan tetap 36÷6=6.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73844,
+      "number": 93,
+      "action": "revise",
+      "competency": "Kemungkinan data terbatas",
+      "old": {
+        "id": "73844",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat angka bulat 0–5 berjumlah 12. Tepat dua angka lebih dari 3. Berapa pasangan nilai dua angka lainnya yang mungkin, tanpa membedakan urutan pasangan?",
+        "explanation": "Dua angka besar dapat 4+4, 4+5, 5+5, sehingga sisa total 4, 3, 2. Dengan batas 0–3, pasangan sisanya berturut-turut (1,3)/(2,2), (0,3)/(1,2), (0,2)/(1,1). Enam pasangan berbeda.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "4ee531141c7c18867294cde465bd48ef55a89ed447f55f7e95ee3e210ee3a713",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295370",
+            "question_id": "73844",
+            "option_text": "3: 0–3, 1–2, 1–3",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295372",
+            "question_id": "73844",
+            "option_text": "6: 0–2, 1–1, 0–3, 1–2, 1–3, 2–2",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295374",
+            "question_id": "73844",
+            "option_text": "4: 0–2, 1–1, 0–3, 1–2",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295376",
+            "question_id": "73844",
+            "option_text": "2: 0–2, 1–1",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73844",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Empat angka bulat 0–6 berjumlah 14. Tepat dua angka minimal 5; dua lainnya kurang dari 5. Berapa pasangan berbeda yang dapat dibentuk oleh dua angka kecil? Urutan pasangan diabaikan dan angka boleh berulang.",
+      "new_options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "new_explanation": "Dua angka besar bisa (5,5), (5,6), (6,6), sehingga jumlah dua angka kecil 4,3,2. Pasangan kecil sah untuk jumlah 4: (0,4),(1,3),(2,2); jumlah 3: (0,3),(1,2); jumlah 2: (0,2),(1,1). Ada tujuh.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73846,
+      "number": 94,
+      "action": "revise",
+      "competency": "Mengganti data",
+      "old": {
+        "id": "73846",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Lima hasil mempunyai rata-rata 6. Satu hasil bernilai 10 dikeluarkan, lalu satu hasil baru 2 dimasukkan. Rata-rata akhirnya ialah ....",
+        "explanation": "Total awal 30, kurang 10 tambah 2 menjadi 22. Banyak hasil kembali lima, sehingga rata-rata 22÷5=4,4, bukan dibagi empat setelah hasil baru masuk.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "2b13e25efdb279c11a89161e48990e93293ee708ff0c66a1daa1cc5f0e1c4b46",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295378",
+            "question_id": "73846",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295380",
+            "question_id": "73846",
+            "option_text": "4",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295382",
+            "question_id": "73846",
+            "option_text": "4,4",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "295384",
+            "question_id": "73846",
+            "option_text": "5",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73846",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Enam nilai mempunyai rata-rata 5. Satu nilai 9 ternyata milik kelompok lain sehingga dihapus. Kemudian dua nilai baru 4 dan 10 ditambahkan. Berapa rata-rata tujuh nilai yang kini tercatat?",
+      "new_options": [
+        "4,5",
+        "5,5",
+        "5",
+        "6"
+      ],
+      "new_explanation": "Total awal 30. Hapus 9 dan tambah 4+10 sehingga total 35. Banyak data 6−1+2=7, rata-rata 35÷7=5.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73848,
+      "number": 95,
+      "action": "revise",
+      "competency": "Nilai akhir dan pertumbuhan",
+      "old": {
+        "id": "73848",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "P mencatat tinggi awal 4 akhir 10, Q awal 8 akhir 13. Grafik akhir Q lebih tinggi. Kesimpulan yang menjaga dua ukuran ialah ....",
+        "explanation": "Tinggi akhir dan perubahan berbeda. P 10−4=6, Q 13−8=5. Urutan salah satu ukuran tidak menentukan urutan yang lain.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "753daaabd279300b0efa65c735116494546e8240366c1ecff1d3d9dfae739687",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295386",
+            "question_id": "73848",
+            "option_text": "pertambahan keduanya sama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295388",
+            "question_id": "73848",
+            "option_text": "P lebih tinggi di akhir",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295390",
+            "question_id": "73848",
+            "option_text": "Q bertambah lebih banyak karena tertinggi",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295392",
+            "question_id": "73848",
+            "option_text": "Q lebih tinggi di akhir, tetapi pertambahan P 6 lebih besar daripada Q 5",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73848",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Jumlah bibit di petak P pada awal dan akhir pengamatan adalah 7 dan 15. Di Q jumlahnya 10 dan 17, sedangkan di R 5 dan 14. Siapa dengan jumlah akhir terbesar, dan siapa dengan kenaikan terbesar?",
+      "new_options": [
+        "R untuk jumlah akhir; Q untuk kenaikan.",
+        "Q untuk kedua ukuran.",
+        "P untuk kedua ukuran.",
+        "Q untuk jumlah akhir; R untuk kenaikan."
+      ],
+      "new_explanation": "Akhir P,Q,R adalah 15,17,14 sehingga Q terbesar. Kenaikannya 8,7,9 sehingga R terbesar.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73850,
+      "number": 96,
+      "action": "revise",
+      "competency": "Rata-rata sama dengan data",
+      "old": {
+        "id": "73850",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga data adalah 4, 6, x, dengan x bilangan bulat 0–10. Rata-rata harus sama dengan salah satu data, dan x lebih besar dari 6. Nilai x yang memenuhi ialah ....",
+        "explanation": "Rata-rata (10+x)/3 ada di antara 4 dan x. Karena x di atas 6 dan data tidak semua sama, rata-rata tidak sama dengan nilai terkecil atau terbesar. Jadi harus 6: 10+x=18, memberi x=8.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "658b12b2dee828c1c4a709339868c8e635891e295434017967990507a707ecce",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295394",
+            "question_id": "73850",
+            "option_text": "7",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295396",
+            "question_id": "73850",
+            "option_text": "8",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295398",
+            "question_id": "73850",
+            "option_text": "10",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295400",
+            "question_id": "73850",
+            "option_text": "9",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73850",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga angka berbeda adalah 3, 7, dan x. Angka x merupakan bilangan bulat lebih dari 7. Rata-ratanya harus sama dengan salah satu angka dalam daftar. Berapa x?",
+      "new_options": [
+        "9",
+        "11",
+        "12",
+        "14"
+      ],
+      "new_explanation": "Karena ketiga angka berbeda, rata-rata terletak di antara terkecil 3 dan terbesar x. Jika sama dengan salah satu data, harus 7. Total 3+7+x=21 memberi x=11.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73852,
+      "number": 97,
+      "action": "revise",
+      "competency": "Data perkiraan dan amatan",
+      "old": {
+        "id": "73852",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Grafik P menampilkan Senin/Rabu 4/8, Selasa belum diamati. Grafik Q mengisi Selasa 6 sebagai perkiraan tanpa label. Perbaikan yang tepat ialah ....",
+        "explanation": "Angka di antara dua hari dapat menjadi perkiraan dengan asumsi, tetapi bukan hasil pengamatan. Keterangan status dan metode mencegah pembaca mengira data benar-benar diukur.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "be29fdcc643ece06ed976a1a690a1f301c87b8bdf3be9b0a1c3c0d1cc971b197",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295402",
+            "question_id": "73852",
+            "option_text": "nyatakan 6 pasti amatan karena di tengah dua nilai",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295404",
+            "question_id": "73852",
+            "option_text": "ubah Senin menjadi 6 agar semua rata",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295406",
+            "question_id": "73852",
+            "option_text": "hapus Selasa beserta statusnya",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295408",
+            "question_id": "73852",
+            "option_text": "bedakan perkiraan 6 dari data amatan, jangan menyebutnya hasil pengamatan Selasa",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73852",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada Senin tercatat 6 pengunjung dan Rabu 12. Selasa kosong karena tidak ada petugas. Sebuah laporan menambahkan 9 sebagai perkiraan Selasa dan menulis total tiga hari 27 pengunjung. Apa perbaikan yang tepat?",
+      "new_options": [
+        "Sebut 9 pengunjung pasti diamati karena berada di tengah 6 dan 12.",
+        "Ganti seluruh data dengan 9 agar laporan konsisten.",
+        "Nyatakan Selasa nol dan total pasti 18 untuk tiga hari.",
+        "Beri label bahwa 9 dan total 27 mengandung perkiraan, sedangkan total dua hari yang diamati 18."
+      ],
+      "new_explanation": "Pengamatan yang tersedia hanya 6 dan 12, total 18. Angka 9 adalah perkiraan, sehingga total 27 pun bukan total tiga hari hasil pengamatan lengkap.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73854,
+      "number": 98,
+      "action": "revise",
+      "competency": "Batas jumlah peserta",
+      "old": {
+        "id": "73854",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Enam anak mencatat 0–4 buku masing-masing, total 14. Jumlah maksimal anak yang membaca sedikitnya 3 buku ialah ....",
+        "explanation": "Lima anak minimal tiga memerlukan 15, melebihi total. Empat dapat dicapai dengan 3,3,3,3,2,0. Batas empat mempunyai alasan dan contoh yang mencapainya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "4943a32a5c62337126394adaad36c423b83f72a66c8afa69bc7d5001ff48130c",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295410",
+            "question_id": "73854",
+            "option_text": "4",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295412",
+            "question_id": "73854",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295414",
+            "question_id": "73854",
+            "option_text": "5",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295416",
+            "question_id": "73854",
+            "option_text": "3",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73854",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tujuh anak masing-masing membaca 0–5 buku, total 19. Berapa jumlah maksimal anak yang membaca setidaknya empat buku?",
+      "new_options": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "new_explanation": "Lima anak minimal empat memerlukan 20, melebihi total 19. Empat dapat dicapai dengan 4,4,4,4,3,0,0. Jadi maksimum empat.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73856,
+      "number": 99,
+      "action": "revise",
+      "competency": "Rata-rata dan perubahan anggota",
+      "old": {
+        "id": "73856",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua kelompok mempunyai total sama, masing-masing 20 buku. P berisi 4 anak dan Q 5. Perbandingan rata-ratanya ialah ....",
+        "explanation": "Banyak anggota berbeda membuat pembagian rata berbeda. P 20÷4=5 dan Q 20÷5=4. Nilai total dan ukuran kelompok perlu diperhatikan bersama.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "e45f713e8c0199c83bfa9dcb1f9b50a3c397d23330f75a32471e5fd0b400e156",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295418",
+            "question_id": "73856",
+            "option_text": "P 4, Q 5",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295420",
+            "question_id": "73856",
+            "option_text": "keduanya 4,5",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295422",
+            "question_id": "73856",
+            "option_text": "keduanya 20",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295424",
+            "question_id": "73856",
+            "option_text": "P 5, Q 4; total sama belum berarti rata-rata sama",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73856",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Kelompok P berisi tiga anak dengan total 18 buku, Q enam anak dengan total 32 buku. Seorang anggota P dengan tiga buku pindah ke Q. Berapa rata-rata P dan Q setelah perpindahan?",
+      "new_options": [
+        "P 6; Q 5",
+        "P 5; Q 7,5",
+        "P 15; Q 35",
+        "P 7,5; Q 5"
+      ],
+      "new_explanation": "P tersisa dua anak dengan 18−3=15 buku, rata-rata 7,5. Q menjadi tujuh anak dengan 32+3=35 buku, rata-rata 5.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    },
+    {
+      "id": 73858,
+      "number": 100,
+      "action": "revise",
+      "competency": "Batas irisan dua data",
+      "old": {
+        "id": "73858",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sepuluh anak yang sama menjawab dua pertanyaan. Ada 8 memilih buku pada pertanyaan pertama dan 7 memilih kebun pada pertanyaan kedua. Anak boleh memilih keduanya pada dua pertanyaan tersebut. Jumlah yang memilih keduanya minimal dan maksimal ialah ....",
+        "explanation": "Gabungan paling banyak sepuluh, sehingga irisan minimal 8+7−10=5. Irisan tidak melebihi kelompok terkecil tujuh. Kedua batas dapat dibuat dengan susunan jawaban yang sesuai.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/04-data-skala-dan-rata-rata-awal; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:35",
+        "updated_at": "2026-11-18 10:22:35",
+        "answer_key": null,
+        "fingerprint": "d940a71aec72d0dbcde8f7492b8b8d4a940cc499355d114b3d6dbf2b0237356e",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295426",
+            "question_id": "73858",
+            "option_text": "5 dan 8",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295428",
+            "question_id": "73858",
+            "option_text": "0 dan 7",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295430",
+            "question_id": "73858",
+            "option_text": "5 dan 7",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "295432",
+            "question_id": "73858",
+            "option_text": "7 dan 8",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73858",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dari 12 anak, 9 memilih membaca dan 8 memilih menggambar. Setiap anak boleh memilih keduanya; tepat dua anak tidak memilih salah satu pun. Berapa anak yang memilih keduanya?",
+      "new_options": [
+        "5",
+        "8",
+        "7",
+        "9"
+      ],
+      "new_explanation": "Tepat 10 anak memilih setidaknya satu kegiatan. Jumlah pilihan 9+8=17 menghitung anak yang memilih dua kegiatan dua kali. Irisannya 17−10=7.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural data scope, graphical scales, missing values, fair-share mean and weighted totals, constrained distributions and intersection; ID and tier preserved."
+    }
+  ],
+  "alias_sources": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/logika-dan-berpikir-kritis/04-statistik-sampel-dan-ketidakpastian",
+      "source_csv_sha256": "258c2be4550c9f2d9a1994ac1a4519a576c135d5bb8633c6a3c8928dad00920d",
+      "source_files": {
+        "KURASI.json": "18611dff309771a8411ab8b9dbde6d3415b9f7537499d284145fa898adaa19d0",
+        "AUTHORING.json": "60c5b5158477951547eb188ad456d75610cc33883f8b06ed22ae065d19eac0f8",
+        "ASAL-BUTIR.json": "84d2c24be1d871b27f61784293483a99f919c4725373469513139eaa0c2dc236",
+        "review.json": "5a812de2e16aacfc5ea5c86fcc151c7b971d527df1302eaa09a04d895dd68856",
+        "impor.csv.sha256": "e5f8725ce13613d48eb2da59b1536fcc635e9cea53553c6f9e301accb2050f07",
+        "README.md": "466a2939ae8f6b79d3b68fd52cfa12e372223cec668a7fe1775be671af912b21",
+        "SOAL-DAN-PEMBAHASAN.md": "ee36f061b0fd6e1831bfea7d66fe915ce1fcccacdbd90ee5a1746add5658f275",
+        "import-receipt.json": "99a3587138fdb768e16d83dfc490f85e17d89b4b0a8999e8d1826f6570b4f4fe",
+        "impor.csv": "258c2be4550c9f2d9a1994ac1a4519a576c135d5bb8633c6a3c8928dad00920d",
+        "SHARED-LANGUAGE-20261204-285.json": "443333830dcd290f7bb219acba3fb9da2fa671e825d7a5f97e7e9f8c73d20955"
+      },
+      "staged_csv": "ALIASES/000/impor.csv",
+      "staged_csv_sha256": "086185d099a70fd4a05ef5140bf056fd676e5038da9dcc0f65df1f470967c65a",
+      "rows": 100,
+      "row_ids": [
+        41844,
+        41846,
+        41848,
+        41856,
+        41858,
+        41860,
+        41864,
+        41874,
+        41876,
+        41880,
+        73808,
+        73810,
+        73812,
+        73814,
+        73816,
+        73860,
+        73862,
+        73864,
+        73866,
+        73868,
+        73870,
+        73872,
+        73874,
+        73876,
+        73878,
+        73880,
+        73882,
+        73884,
+        73886,
+        73888,
+        41904,
+        41906,
+        41910,
+        41912,
+        41916,
+        41922,
+        41928,
+        41936,
+        41938,
+        41942,
+        73818,
+        73822,
+        73824,
+        73828,
+        73834,
+        73920,
+        73922,
+        73924,
+        73926,
+        73928,
+        73930,
+        73932,
+        73934,
+        73936,
+        73938,
+        73940,
+        73942,
+        73944,
+        73946,
+        73948,
+        100969,
+        100970,
+        100971,
+        100972,
+        100973,
+        100974,
+        100975,
+        100976,
+        100977,
+        100978,
+        100979,
+        100980,
+        100981,
+        100982,
+        100983,
+        100984,
+        100985,
+        100986,
+        100987,
+        100988,
+        100989,
+        100990,
+        100991,
+        100992,
+        100993,
+        100994,
+        100995,
+        100996,
+        100997,
+        100998,
+        100999,
+        101000,
+        101001,
+        101002,
+        101003,
+        101004,
+        101005,
+        101006,
+        101007,
+        101008
+      ],
+      "hits": [
+        {
+          "number": 11,
+          "id": 73808
+        },
+        {
+          "number": 12,
+          "id": 73810
+        },
+        {
+          "number": 13,
+          "id": 73812
+        },
+        {
+          "number": 14,
+          "id": 73814
+        },
+        {
+          "number": 15,
+          "id": 73816
+        },
+        {
+          "number": 41,
+          "id": 73818
+        },
+        {
+          "number": 42,
+          "id": 73822
+        },
+        {
+          "number": 43,
+          "id": 73824
+        },
+        {
+          "number": 44,
+          "id": 73828
+        },
+        {
+          "number": 45,
+          "id": 73834
+        }
+      ]
+    },
+    {
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-07-smp/bank-soal/logika-dan-riset/05-tabel-hasil-dan-pola",
+      "source_csv_sha256": "db0077e306a39e7ab71399bd28c0af63d0db60d3556b85821aedaee6ff340f06",
+      "source_files": {
+        "KURASI.json": "d8739f93131ac0913958b93e05668ef9a1d0bf69ef1ab44ada01e867bc3ba3dc",
+        "AUTHORING.json": "246c80da9aba3eb19cdc7d8e73116beea6a0f141986601ee20f28a65f49ffb0b",
+        "ASAL-BUTIR.json": "5c90552054a2a593ce5341abb1a3477d8d9e0189d50f1d0ce6e712ba4d0b3e77",
+        "review.json": "89d36d1e8a0b43f983c99c30a89bbf2ae7aa25b2154c9255e0493ee9bf8a9cb0",
+        "impor.csv.sha256": "7a4f71ff51d1af03dc94313185c82884542fa3012bef78fcc4b767fdef4e024f",
+        "README.md": "26aada2ce93ecabf07d5ee329efc4706a123feef7e7fa1b88ab7f0beb05d35a8",
+        "SOAL-DAN-PEMBAHASAN.md": "2bc39cf3d384e56e9ef0c2da689345934a273841052fa6fc262fb2c73b64b5c9",
+        "import-receipt.json": "51f44d0b5084147b48729be22fcf6f386f60cf8db1a471615b10a9756da2f8b4",
+        "impor.csv": "db0077e306a39e7ab71399bd28c0af63d0db60d3556b85821aedaee6ff340f06",
+        "SHARED-LANGUAGE-20261204-285.json": "831c559b3805ff3ef0d0eedb101afdcd961a3709c525afc8d70dcc5a06085b77"
+      },
+      "staged_csv": "ALIASES/001/impor.csv",
+      "staged_csv_sha256": "e967cd390989c37251e6cd0a2ef739112ca3fcfa7fae7a6b38acc4b26f423c99",
+      "rows": 100,
+      "row_ids": [
+        41844,
+        41846,
+        41848,
+        41856,
+        41858,
+        41860,
+        41864,
+        41874,
+        41876,
+        41880,
+        73808,
+        73810,
+        73812,
+        73814,
+        73816,
+        73860,
+        73862,
+        73864,
+        73866,
+        73868,
+        73870,
+        73872,
+        73874,
+        73876,
+        73878,
+        73880,
+        73882,
+        73884,
+        73886,
+        73888,
+        41904,
+        41906,
+        41910,
+        41912,
+        41916,
+        41922,
+        41928,
+        41936,
+        41938,
+        41942,
+        73818,
+        73822,
+        73824,
+        73828,
+        73834,
+        73920,
+        73922,
+        73924,
+        73926,
+        73928,
+        73930,
+        73932,
+        73934,
+        73936,
+        73938,
+        73940,
+        73942,
+        73944,
+        73946,
+        73948,
+        100969,
+        100970,
+        100971,
+        100972,
+        100973,
+        100974,
+        100975,
+        100976,
+        100977,
+        100978,
+        100979,
+        100980,
+        100981,
+        100982,
+        100983,
+        100984,
+        100985,
+        100986,
+        100987,
+        100988,
+        113366,
+        113367,
+        113368,
+        113369,
+        113370,
+        113371,
+        113372,
+        113373,
+        113374,
+        113375,
+        113376,
+        113377,
+        113378,
+        113379,
+        113380,
+        113381,
+        113382,
+        113383,
+        113384,
+        113385
+      ],
+      "hits": [
+        {
+          "number": 11,
+          "id": 73808
+        },
+        {
+          "number": 12,
+          "id": 73810
+        },
+        {
+          "number": 13,
+          "id": 73812
+        },
+        {
+          "number": 14,
+          "id": 73814
+        },
+        {
+          "number": 15,
+          "id": 73816
+        },
+        {
+          "number": 41,
+          "id": 73818
+        },
+        {
+          "number": 42,
+          "id": 73822
+        },
+        {
+          "number": 43,
+          "id": 73824
+        },
+        {
+          "number": 44,
+          "id": 73828
+        },
+        {
+          "number": 45,
+          "id": 73834
+        }
+      ]
+    },
+    {
+      "folder": "docs/kurikulum/pengayaan-smp/kelas-08-smp/bank-soal/logika-dan-riset/02-pengambilan-sampel",
+      "source_csv_sha256": "23db12dd1911da849ebec5766082733ff62699e0a23c1f55f370ee749e35953d",
+      "source_files": {
+        "KURASI.json": "69e068f326ae1a5cfc6c0aa660c82de859be2e275cfe185b03ba90a8d2d6f7d1",
+        "AUTHORING.json": "5945cf3371dd3fa0e111d1ef6fac4a713cc81e6917114a3334b6481407e365e0",
+        "ASAL-BUTIR.json": "a0f208382e1378faf3aba28ed71addbe2bf2f5cd7620ca953e880dc564a0ce1b",
+        "review.json": "e73e899f452f0174a2fc8a890c512c7a5e55c2412956af9153772b5ce1a04465",
+        "impor.csv.sha256": "0abe2f2fc1a5de410c13aedf6b861c85627ff6c0882111b9520dcadd49738431",
+        "README.md": "f74ee6ca3e73a874996dfa3e707e625ec83da71972edae34469d20a344f9cf37",
+        "SOAL-DAN-PEMBAHASAN.md": "9123b81920c7e4fef93dbbd54a9c7e12c5b5789e078aa5a42cf790f0e32ef611",
+        "import-receipt.json": "4f0c1775c484cb8dc52c8ee150fb989f01c91c78a0c0f18e2a8f59daeac3656a",
+        "impor.csv": "23db12dd1911da849ebec5766082733ff62699e0a23c1f55f370ee749e35953d",
+        "SHARED-LANGUAGE-20261204-285.json": "8868377a77c4abd769c2b257c89caf06848405a753c7ee80fd99124ebe889aef"
+      },
+      "staged_csv": "ALIASES/002/impor.csv",
+      "staged_csv_sha256": "be6afa80848d42c098fe69f149dfe8189b5fb0db491522a81629083b20872796",
+      "rows": 100,
+      "row_ids": [
+        41844,
+        41846,
+        41848,
+        41856,
+        41858,
+        41860,
+        41864,
+        41874,
+        41876,
+        41880,
+        73808,
+        73810,
+        73812,
+        73814,
+        73816,
+        73860,
+        73862,
+        73864,
+        73866,
+        73868,
+        73870,
+        73872,
+        73874,
+        73876,
+        73878,
+        73880,
+        73882,
+        73884,
+        73886,
+        73888,
+        41904,
+        41906,
+        41910,
+        41912,
+        41916,
+        41922,
+        41928,
+        41936,
+        41938,
+        41942,
+        73818,
+        73822,
+        73824,
+        73828,
+        73834,
+        73920,
+        73922,
+        73924,
+        73926,
+        73928,
+        73930,
+        73932,
+        73934,
+        73936,
+        73938,
+        73940,
+        73942,
+        73944,
+        73946,
+        73948,
+        100969,
+        100970,
+        100971,
+        100972,
+        100973,
+        100974,
+        100975,
+        100976,
+        100977,
+        100978,
+        100979,
+        100980,
+        100981,
+        100982,
+        100983,
+        100984,
+        100985,
+        100986,
+        100987,
+        100988,
+        113366,
+        113367,
+        113368,
+        113369,
+        113370,
+        113371,
+        113372,
+        113373,
+        113374,
+        113375,
+        113376,
+        113377,
+        113378,
+        113379,
+        113380,
+        113381,
+        113382,
+        113383,
+        113384,
+        113385
+      ],
+      "hits": [
+        {
+          "number": 11,
+          "id": 73808
+        },
+        {
+          "number": 12,
+          "id": 73810
+        },
+        {
+          "number": 13,
+          "id": 73812
+        },
+        {
+          "number": 14,
+          "id": 73814
+        },
+        {
+          "number": 15,
+          "id": 73816
+        },
+        {
+          "number": 41,
+          "id": 73818
+        },
+        {
+          "number": 42,
+          "id": 73822
+        },
+        {
+          "number": 43,
+          "id": 73824
+        },
+        {
+          "number": 44,
+          "id": 73828
+        },
+        {
+          "number": 45,
+          "id": 73834
+        }
+      ]
+    },
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/logika-dan-berpikir-kritis/04-data-grafik-dan-ukuran-ringkas",
+      "source_csv_sha256": "75ad429a1df230bcabd6533534e837d3a57b2e0df11d33516873a4f3d5ad0aab",
+      "source_files": {
+        "KURASI.json": "742ed6a0c730559c5be4e9f71c207ad7a8b16ada259ebaa20e511fbae113c471",
+        "AUTHORING.json": "867194dba5cf7b7798029f3baad1179b58f79f0fade3eea51e617a79007de000",
+        "ASAL-BUTIR.json": "0f0cbc30e3bd15a6e10f9334653f225d00ec3e44fb5fc4717b48f11c67f2e702",
+        "review.json": "d00f22b309fba5e93a715ea664273f58ebed3868f93ca18f6f437ebe3fceccfe",
+        "impor.csv.sha256": "667c3ef58c62fc9d1a7bb2e7300e3771807f68114bc227dec89dfc2b0cf20f09",
+        "README.md": "88871ba697dc6eb32e75803ef04750fe1ff78c103140a7fcf4770c93413d64fa",
+        "SOAL-DAN-PEMBAHASAN.md": "8966d386a6fec67049c70dba28488b852e5f265af1f013f2da8ac25fdd8611f1",
+        "import-receipt.json": "950d56ef28297cbc2a87dfbc9a95fb4b6a162be6f8662c3e2c63ba06de29509a",
+        "impor.csv": "75ad429a1df230bcabd6533534e837d3a57b2e0df11d33516873a4f3d5ad0aab",
+        "SHARED-LANGUAGE-20261204-285.json": "2b77753bc6aa8c23b6c19b9261fe262ec8b25ed01789a76d9f670f5e75656f26"
+      },
+      "staged_csv": "ALIASES/003/impor.csv",
+      "staged_csv_sha256": "2240b1b362a2a037bfb7775fe07d56518ea3a38a346803d19b5d50c75bcd4c04",
+      "rows": 100,
+      "row_ids": [
+        41842,
+        41844,
+        41846,
+        41848,
+        41850,
+        41852,
+        41854,
+        41856,
+        41858,
+        41860,
+        41862,
+        41864,
+        41866,
+        41868,
+        41870,
+        41872,
+        41874,
+        41876,
+        41878,
+        41880,
+        41882,
+        73800,
+        73802,
+        73804,
+        73806,
+        73808,
+        73810,
+        73812,
+        73814,
+        73816,
+        41902,
+        41904,
+        41906,
+        41908,
+        41910,
+        41912,
+        41914,
+        41916,
+        41918,
+        41920,
+        41922,
+        41924,
+        41926,
+        41928,
+        41930,
+        41932,
+        41934,
+        41936,
+        41938,
+        41940,
+        41942,
+        73818,
+        73820,
+        73822,
+        73824,
+        73826,
+        73828,
+        73830,
+        73832,
+        73834,
+        88684,
+        88686,
+        88688,
+        88690,
+        88692,
+        88694,
+        88696,
+        88698,
+        88700,
+        88702,
+        88704,
+        88706,
+        88708,
+        88710,
+        88712,
+        88714,
+        88716,
+        88718,
+        88720,
+        88722,
+        88724,
+        88726,
+        88728,
+        88730,
+        88732,
+        88734,
+        88736,
+        88738,
+        88740,
+        88742,
+        88744,
+        88746,
+        88748,
+        88750,
+        88752,
+        88754,
+        88756,
+        88758,
+        88760,
+        88762
+      ],
+      "hits": [
+        {
+          "number": 22,
+          "id": 73800
+        },
+        {
+          "number": 23,
+          "id": 73802
+        },
+        {
+          "number": 24,
+          "id": 73804
+        },
+        {
+          "number": 25,
+          "id": 73806
+        },
+        {
+          "number": 26,
+          "id": 73808
+        },
+        {
+          "number": 27,
+          "id": 73810
+        },
+        {
+          "number": 28,
+          "id": 73812
+        },
+        {
+          "number": 29,
+          "id": 73814
+        },
+        {
+          "number": 30,
+          "id": 73816
+        },
+        {
+          "number": 52,
+          "id": 73818
+        },
+        {
+          "number": 53,
+          "id": 73820
+        },
+        {
+          "number": 54,
+          "id": 73822
+        },
+        {
+          "number": 55,
+          "id": 73824
+        },
+        {
+          "number": 56,
+          "id": 73826
+        },
+        {
+          "number": 57,
+          "id": 73828
+        },
+        {
+          "number": 58,
+          "id": 73830
+        },
+        {
+          "number": 59,
+          "id": 73832
+        },
+        {
+          "number": 60,
+          "id": 73834
+        }
+      ]
+    }
+  ]
+}

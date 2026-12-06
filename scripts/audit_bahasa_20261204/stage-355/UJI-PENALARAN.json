@@ -1,0 +1,250 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 30,
+  "plan_sha256": "11bfcdbc06296125f73995136b119a1483c56c20000f3c7e7653900ab991913b",
+  "scope": "Thirty rewritten concrete conditional reasoning questions, independently enumerated truth and ordering models; prior70 unchanged.",
+  "records": [
+    {
+      "number": 22,
+      "id": 73680,
+      "answer": "Masukkan R ke baki P.",
+      "key": "A",
+      "reason": "Syarat aturan adalah adanya titik, bukan warna. R memenuhi syarat dan wajib masuk baki P.",
+      "bounded_model": "[True]"
+    },
+    {
+      "number": 23,
+      "id": 73682,
+      "answer": "Token kunci sudah dimiliki.",
+      "key": "A",
+      "reason": "Kepemilikan token adalah syarat perlu bagi pintu terbuka. Keadaan pintu yang terbuka memastikan syarat itu dipenuhi, bukan sifat token atau pintu lain.",
+      "bounded_model": "[True]"
+    },
+    {
+      "number": 24,
+      "id": 73684,
+      "answer": "Sinta memperoleh kupon.",
+      "key": "C",
+      "reason": "Keanggotaan Anggrek cukup untuk memperoleh kupon. Aturan tidak mengatakan hanya Anggrek yang dapat menerimanya.",
+      "bounded_model": "[True]"
+    },
+    {
+      "number": 25,
+      "id": 73686,
+      "answer": "Seekor burung dalam gambar bersayap cokelat.",
+      "key": "A",
+      "reason": "Contoh penyangkal harus termasuk burung dalam gambar yang dimaksud dan tidak memiliki sayap biru.",
+      "bounded_model": "[('bird', 'image', 'brown')]"
+    },
+    {
+      "number": 26,
+      "id": 73688,
+      "answer": "Belum memenuhi syarat mengikuti babak berikutnya.",
+      "key": "B",
+      "reason": "Kedua syarat harus dipenuhi. Kartu saja belum mencukupi; Lia dapat melanjutkan setelah memenuhi syarat yang tersisa.",
+      "bounded_model": "False"
+    },
+    {
+      "number": 27,
+      "id": 73690,
+      "answer": "Ya, karena kedua gambar diperbolehkan muncul bersama.",
+      "key": "B",
+      "reason": "Aturan dengan jelas menerima bintang saja, bulan saja, maupun keduanya. Gambar Damar termasuk kategori terakhir.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 28,
+      "id": 73692,
+      "answer": "Ada sedikitnya satu pensil di kotak yang belum diraut.",
+      "key": "B",
+      "reason": "Pernyataan semua salah apabila setidaknya satu pensil tidak memenuhi ciri tersebut. Pensil lain mungkin sudah diraut.",
+      "bounded_model": "[(False, False), (False, True), (True, False)]"
+    },
+    {
+      "number": 29,
+      "id": 73694,
+      "answer": "Belum ada petunjuk untuk kartu putih.",
+      "key": "A",
+      "reason": "Papan hanya mengatur hijau dan merah. Petugas perlu mengetahui aturan tambahan untuk menentukan tempat kartu putih.",
+      "bounded_model": "None"
+    },
+    {
+      "number": 30,
+      "id": 73696,
+      "answer": "Tidak; gambar Niko masih memenuhi syarat persegi.",
+      "key": "D",
+      "reason": "Aturan hanya menyebut bentuk persegi. Garis tebal tidak menghilangkan bentuk itu.",
+      "bounded_model": "[True]"
+    },
+    {
+      "number": 52,
+      "id": 73698,
+      "answer": "Belum pasti; ia dapat memperoleh lencana sebagai peserta lomba.",
+      "key": "C",
+      "reason": "Petugas memperoleh lencana, tetapi lencana tidak membuktikan bahwa pemakai hanya petugas. Ada jalur lain memperoleh lencana.",
+      "bounded_model": "[False, True]"
+    },
+    {
+      "number": 53,
+      "id": 73700,
+      "answer": "Menghadap bawah",
+      "key": "C",
+      "reason": "Jika bintang juga di atas, kedua syarat terpenuhi dan peti harus terbuka. Karena peti tertutup, bintang menghadap bawah.",
+      "bounded_model": "[False]"
+    },
+    {
+      "number": 54,
+      "id": 73702,
+      "answer": "Apakah ruang kelas sedang diperbaiki.",
+      "key": "C",
+      "reason": "Dua alasan berbeda dapat membawa kelas ke ruang baca. Lokasinya saja belum mengungkap alasan perpindahan.",
+      "bounded_model": "[False, True]"
+    },
+    {
+      "number": 55,
+      "id": 73704,
+      "answer": "6 dan 8",
+      "key": "B",
+      "reason": "Nomor genap ialah 4, 6, 8. Syarat lebih besar dari 4 menyingkirkan 4, menyisakan 6 dan 8.",
+      "bounded_model": "[6, 8]"
+    },
+    {
+      "number": 56,
+      "id": 73706,
+      "answer": "R",
+      "key": "C",
+      "reason": "R bernomor genap tetapi tidak bergambar segitiga. P memenuhi aturan, sementara Q dan S bukan kartu genap.",
+      "bounded_model": "['R']"
+    },
+    {
+      "number": 57,
+      "id": 73708,
+      "answer": "Tidak berisi gelas.",
+      "key": "D",
+      "reason": "Jika paket berisi gelas, label wajib ada. Tanpa label, paket tidak mengandung gelas; isi selain gelas tidak ditentukan.",
+      "bounded_model": "[False]"
+    },
+    {
+      "number": 58,
+      "id": 73710,
+      "answer": "Fina melanggar aturan karena mengambil dua bonus.",
+      "key": "D",
+      "reason": "Tepat satu berarti memilih salah satu dari dua kartu, tidak nol dan tidak dua.",
+      "bounded_model": "False"
+    },
+    {
+      "number": 59,
+      "id": 73712,
+      "answer": "Buku kelinci tidak boleh masuk kotak pengembalian sebelum dicatat.",
+      "key": "B",
+      "reason": "Buku kelinci masuk rak cerita, sehingga larangan mengembalikan sebelum dicatat berlaku pula padanya.",
+      "bounded_model": "[True]"
+    },
+    {
+      "number": 60,
+      "id": 73714,
+      "answer": "Tim Matahari saja",
+      "key": "C",
+      "reason": "Setiap kelompok harus memiliki kedua syarat sendiri. Tim Bulan dan Bintang belum memenuhi salah satunya.",
+      "bounded_model": "['Matahari']"
+    },
+    {
+      "number": 89,
+      "id": 73716,
+      "answer": "3",
+      "key": "A",
+      "reason": "A wajib dipilih. B/C dapat B saja, C saja, atau keduanya. Kelompok yang sah adalah AB, AC, ABC.",
+      "bounded_model": "['AB', 'ABC', 'AC']"
+    },
+    {
+      "number": 90,
+      "id": 73718,
+      "answer": "4 dan bulan",
+      "key": "C",
+      "reason": "Kartu 4 harus diperiksa apakah bergambar bintang; kartu bulan harus diperiksa apakah angkanya ganjil. Kartu 7 tidak terkena syarat genap, dan kartu bintang tidak dapat melanggar syarat gambar.",
+      "bounded_model": "['4', 'bulan']"
+    },
+    {
+      "number": 91,
+      "id": 73720,
+      "answer": "4",
+      "key": "C",
+      "reason": "Kartu merah hanya boleh lingkaran besar. Kartu biru kecil boleh dua bentuk, sedangkan biru besar hanya segitiga. Total 1+2+1=4.",
+      "bounded_model": "[('R', 'C', 'L'), ('B', 'T', 'L'), ('B', 'T', 'S'), ('B', 'C', 'S')]"
+    },
+    {
+      "number": 92,
+      "id": 73722,
+      "answer": "3",
+      "key": "D",
+      "reason": "Merah-bulat membuat dua catatan pertama benar. Merah-tidak bulat membuat catatan pertama dan ketiga benar. Tidak merah-bulat membuat kedua dan ketiga benar. Tidak merah-tidak bulat hanya membuat satu benar. Jadi tiga kombinasi.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 93,
+      "id": 73724,
+      "answer": "Setidaknya satu catatan keikutsertaan A atau C salah.",
+      "key": "C",
+      "reason": "Ikut A memaksa ikut B, lalu tidak ikut C. Jadi A dan C tidak dapat sama-sama benar; perlu memeriksa catatan.",
+      "bounded_model": "[]"
+    },
+    {
+      "number": 94,
+      "id": 73726,
+      "answer": "3",
+      "key": "D",
+      "reason": "Jika A terpilih, B tidak, maka satu kartu tambahan dapat C atau D. Jika B terpilih, D wajib terpilih dan C tidak boleh. Kelompok sah AC, AD, BD.",
+      "bounded_model": "['AC', 'AD', 'BD']"
+    },
+    {
+      "number": 95,
+      "id": 73728,
+      "answer": "Satu dari tiga pemain alat tiup tercatat sebagai anggota klub musik.",
+      "key": "D",
+      "reason": "Pemain alat tiup berada dalam himpunan klub seni yang lebih luas. Untuk memastikan irisan, perlu bukti bahwa setidaknya satu pemain tersebut masuk klub musik.",
+      "bounded_model": "[True, False]"
+    },
+    {
+      "number": 96,
+      "id": 73730,
+      "answer": "Kartu yang bergaris dan bertitik.",
+      "key": "D",
+      "reason": "Aturan pertama menerima tiga jenis, aturan kedua hanya dua yang punya satu ciri. Kartu dengan dua ciri berubah status; kartu tanpa keduanya tetap ditolak.",
+      "bounded_model": "[(True, True)]"
+    },
+    {
+      "number": 97,
+      "id": 73732,
+      "answer": "8",
+      "key": "A",
+      "reason": "Jika C ketiga, tiga susunan sah adalah BDCA, DACB, DBCA. Jika C keempat, D berada di tiga tempat awal. Dari enam susunan A/B/D, hanya ADB tidak sah karena A pertama tetapi B bukan kedua. Jadi lima susunan sah lainnya, total delapan.",
+      "bounded_model": "8"
+    },
+    {
+      "number": 98,
+      "id": 73734,
+      "answer": "L tidak bertanda lingkaran dan bukan kartu emas.",
+      "key": "C",
+      "reason": "Tidak bernomor berarti tidak dapat memiliki lingkaran. Tidak memiliki lingkaran berarti tidak dapat termasuk kartu emas.",
+      "bounded_model": "[(False, False)]"
+    },
+    {
+      "number": 99,
+      "id": 73736,
+      "answer": "Setiap anggota R juga masuk P.",
+      "key": "D",
+      "reason": "Dua aturan awal menjamin P masuk R, bukan kebalikannya. Jika setiap R masuk P, Fara yang masuk R pasti masuk P.",
+      "bounded_model": "[(True, True, True)]"
+    },
+    {
+      "number": 100,
+      "id": 73738,
+      "answer": "Kartu peserta",
+      "key": "A",
+      "reason": "Kartu peserta diperlukan pada kedua jalur izin. Tidak adanya kartu menolak keduanya. Ketiadaan satu persetujuan belum cukup karena persetujuan lain mungkin ada.",
+      "bounded_model": "['A']"
+    }
+  ]
+}

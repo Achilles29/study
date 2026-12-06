@@ -10,3 +10,11 @@
 
 1. [Rancangan Bahasa Indonesia kelas 4](../../../bahasa-indonesia.md).
 2. [Panduan Bahasa Indonesia 2025](https://repositori.kemendikdasmen.go.id/33598/1/4.%20Panduan%20Mata%20Pelajaran%20Bahasa%20Indonesia_16_09_2025_Revisi%203.pdf).
+
+
+<!-- shared-language-20261204-210 -->
+
+## Sinkronisasi ID bersama — tahap 210
+
+1. 100 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 0 baris lain tidak berubah pada tahap ini. Kumulatif 100 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-210.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

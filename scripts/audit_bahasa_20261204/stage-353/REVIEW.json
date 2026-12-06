@@ -1,0 +1,43 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "aee1e95315b77add6e1512dc391e78c5a82b7abc04f21772380001f44edef666",
+  "questions_read": 100,
+  "questions_reauthored": 30,
+  "questions_retained": 70,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "c12069633f74fa424d3b59220c89f347fec29376b48721b767dde752e017101e",
+  "findings": "Read all100 original prompts, options, keys and explanations. 70 individually confirmed and retained,30 revised. Clarify #38 total appearances rather than repetitions, #65 exact time, #93 ordered cue placement; improve hard constraints #61/66/70/71/73/81/82/84/85/87/94/100. Native image #33 retained with exclusive movement count. Shared foundational IDs SD5/6 and SMP7/8; 240 aliases. Not physical instruction or real performance assessment.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      33
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "0fc62c324c28ea1be41fc1fefb17fdbd04c42560e88ed4cdeb025f19be6cb30e",
+    "visual_review": "Timing chart visually read and native/source matched.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/seni-tari.md",
+    "source": "Local Fase B semester1 topic3 and RESEARCH; Kemdikdasmen Fase B dance guide and teacher books for accompaniment and independent relation of movement and music tempo. Fictional movement timing models.",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/33632/1/21.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Tari_12_09_2025_Revisi%203.pdf#page=32",
+      "https://repositori.kemendikdasmen.go.id/35931/",
+      "https://repositori.kemendikdasmen.go.id/35946/1/Seni_Tari_BG_KLS_VII_Rev.pdf#page=134",
+      "https://repositori.kemendikdasmen.go.id/35946/1/Seni_Tari_BG_KLS_VII_Rev.pdf#page=159"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 accompaniment basics,30 applied cues and movement timing,40 bounded timing, ordering, selection and evidence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs with 240 aliases across four packets.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

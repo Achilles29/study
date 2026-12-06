@@ -1,0 +1,204 @@
+{
+  "status": "passed",
+  "count": 49,
+  "plan_sha256": "996cacb1b82ff0ebc349118d5a01f41041c1b07bfa8d4f6c7c14026cf823b943",
+  "scope": "Selected chronological sequence, clocks, duration, date arithmetic and evidence checks.",
+  "checks": {
+    "3": {
+      "answer": "sore",
+      "proof": "pagi siang sore malam"
+    },
+    "7": {
+      "answer": "Selasa",
+      "proof": "star Tue"
+    },
+    "10": {
+      "answer": "membaca buku",
+      "proof": "step2"
+    },
+    "13": {
+      "answer": "membaca",
+      "proof": "08 earliest"
+    },
+    "17": {
+      "answer": "pameran karya",
+      "proof": "last"
+    },
+    "21": {
+      "answer": "Dita",
+      "proof": "3<8 in same month"
+    },
+    "24": {
+      "answer": "P",
+      "proof": "hour7 minute0"
+    },
+    "31": {
+      "answer": "jumlah rak bertambah; jendela tetap di tempat sama",
+      "proof": "1→2 shelves, window same"
+    },
+    "33": {
+      "answer": "pameran A pada 20 April",
+      "proof": "April<May"
+    },
+    "34": {
+      "answer": "Q, P, R",
+      "proof": "2 5 9"
+    },
+    "37": {
+      "answer": "Rabu",
+      "proof": "first3"
+    },
+    "41": {
+      "answer": "dari Rabu ke Jumat",
+      "proof": "Wed→Fri"
+    },
+    "43": {
+      "answer": "20 menit",
+      "proof": "20−0"
+    },
+    "45": {
+      "answer": "menulis pesan",
+      "proof": "step3"
+    },
+    "48": {
+      "answer": "menggambar",
+      "proof": "clock09 matches"
+    },
+    "49": {
+      "answer": "Kamis",
+      "proof": "Monday+3"
+    },
+    "51": {
+      "answer": "P",
+      "proof": "30 min vs20"
+    },
+    "53": {
+      "answer": "1 Mei",
+      "proof": "2025-05-01"
+    },
+    "55": {
+      "answer": "membaca",
+      "proof": "actual Selesai"
+    },
+    "58": {
+      "answer": "ada kegiatan tercatat di antara Senin dan Jumat, tetapi namanya belum diketahui",
+      "proof": "Wed missing label"
+    },
+    "62": {
+      "answer": "Selasa",
+      "proof": "Friday−2−1"
+    },
+    "63": {
+      "answer": "setelah catatan Senin dan paling lambat saat catatan Kamis",
+      "proof": "same door no sign then sign"
+    },
+    "64": {
+      "answer": "Reno; Raka",
+      "proof": "Reno before Lia and Dita, Raka after both"
+    },
+    "66": {
+      "answer": "5 menit",
+      "proof": "30−(10+15)"
+    },
+    "68": {
+      "answer": "Q, P, R",
+      "proof": "2024-12-20 < 2025-01-02 < 2025-01-10"
+    },
+    "69": {
+      "answer": "tanggal lengkap setiap catatan",
+      "proof": "different opening hours but date missing"
+    },
+    "70": {
+      "answer": "empat hari; jam tepat tidak diketahui",
+      "proof": "Mon to Fri4, retained timeline no time"
+    },
+    "71": {
+      "answer": "31 Mei",
+      "proof": "2025-05-31"
+    },
+    "73": {
+      "answer": "membaca",
+      "proof": "10→9 room same"
+    },
+    "76": {
+      "answer": "20 menit",
+      "proof": "10+10"
+    },
+    "78": {
+      "answer": "Senin, Kamis, Jumat",
+      "proof": "Wed replaced Thu"
+    },
+    "79": {
+      "answer": "R",
+      "proof": "Tue<Thu complete"
+    },
+    "82": {
+      "answer": "Rabu dan Sabtu",
+      "proof": "Thu card, Wed make, Fri display, Sat record"
+    },
+    "84": {
+      "answer": "09.55",
+      "proof": "09:40+15"
+    },
+    "85": {
+      "answer": "P terjadi sebelum R; waktu S belum dapat ditempatkan",
+      "proof": "2<6 and missing S"
+    },
+    "86": {
+      "answer": "keduanya selesai 08.30, tetapi waktu mulai dan durasinya berbeda",
+      "proof": "8:10+20=8:20+10"
+    },
+    "88": {
+      "answer": "A mendahului B dan C; C belum tentu terakhir",
+      "proof": "A<B<C; A<D"
+    },
+    "89": {
+      "answer": "P",
+      "proof": "Tue+2 Thu others fixed"
+    },
+    "90": {
+      "answer": "5 menit",
+      "proof": "09:00−08:55"
+    },
+    "92": {
+      "answer": "Jumat",
+      "proof": "Wed+2"
+    },
+    "96": {
+      "answer": "2 September",
+      "proof": "2025-09-02"
+    },
+    "97": {
+      "answer": "Q",
+      "proof": "08:00<08:10<08:20"
+    },
+    "98": {
+      "answer": "ya, keduanya merujuk Selasa",
+      "proof": "Mon tomorrow and Tue today"
+    },
+    "61": {
+      "answer": "R",
+      "proof": "B first A<C<D"
+    },
+    "65": {
+      "answer": "Q",
+      "proof": "date range actual"
+    },
+    "75": {
+      "answer": "S",
+      "proof": "A<B<C<D"
+    },
+    "81": {
+      "answer": "Q",
+      "proof": "prep before, 15 min, finished before 09:30"
+    },
+    "93": {
+      "answer": "R",
+      "proof": "finish reading before making, end by10"
+    },
+    "100": {
+      "answer": "S",
+      "proof": "choose<write<display<open distinct dates"
+    }
+  }
+}

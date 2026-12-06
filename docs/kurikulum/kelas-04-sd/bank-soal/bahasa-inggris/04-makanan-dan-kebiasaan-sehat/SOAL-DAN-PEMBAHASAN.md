@@ -1,1321 +1,1134 @@
-# Makanan dan kebiasaan sehat — kelas 4 SD
+# Makanan dan kebiasaan sehat — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Pilihan ganda ini melatih pemahaman dan penalaran atas teks. Keterampilan menulis atau menceritakan kembali secara mandiri tetap memerlukan tugas praktik.
 
-The lunch board says: rice, fish, carrots and a banana. A cup of water is beside the plate. This is one example lunch, not a menu that every child must eat.
+## 1. Mudah — ID 71300
 
-Which fruit is on the board?
+Mum puts rice, fish, carrots and a banana on the table. Which item is a fruit?
 
-A. rice
-B. a carrot
-C. fish
-D. a banana
+- **A.** rice
+- **B.** fish
+- **C.** carrots
+- **D.** a banana
 
-**Kunci: D.** Banana adalah buah pada daftar, sedangkan tiga pilihan lain bukan contoh buah yang ditulis di menu.
+**Kunci: D.** Banana berarti pisang, termasuk buah pada daftar.
 
-## 2. Mudah
+## 2. Mudah — ID 71302
 
-The lunch board says: rice, fish, carrots and a banana. A cup of water is beside the plate. This is one example lunch, not a menu that every child must eat.
+A: Would you like some water?
+B: Yes, please.
+What does B accept?
 
-What is beside the plate?
+- **A.** water
+- **B.** milk
+- **C.** bread
+- **D.** soup
 
-A. a cup of water
-B. a toy bus
-C. a school bag
-D. a plant pot
+**Kunci: A.** Water berarti air minum; B menerima tawaran tersebut.
 
-**Kunci: A.** Keterangan lokasi menyebut cup of water di samping piring.
+## 3. Mudah — ID 71304
 
-## 3. Mudah
+Which of these words names a vegetable?
 
-The lunch board says: rice, fish, carrots and a banana. A cup of water is beside the plate. This is one example lunch, not a menu that every child must eat.
+- **A.** spinach
+- **B.** papaya
+- **C.** bread
+- **D.** rice
 
-Which vegetable is listed?
+**Kunci: A.** Spinach berarti bayam, yaitu sayuran.
 
-A. carrots
-B. fish
-C. a banana
-D. rice
+## 4. Mudah — ID 71306
 
-**Kunci: A.** Carrots menjadi contoh sayur dalam menu; jawaban mengikuti nama yang benar-benar tercantum.
+“Lunch is ready!” says Dad at noon. What meal does he mean?
 
-## 4. Mudah
+- **A.** sarapan
+- **B.** makan siang
+- **C.** makan malam
+- **D.** camilan setelah sekolah
 
-The lunch board says: rice, fish, carrots and a banana. A cup of water is beside the plate. This is one example lunch, not a menu that every child must eat.
+**Kunci: B.** Lunch berarti makan siang.
 
-What kind of board is this?
+## 5. Mudah — ID 71308
 
-A. a sports score
-B. a lunch board
-C. a bus board
-D. a library map
+Today's menu: rice, chicken, soup and water. Which item is not on the menu?
 
-**Kunci: B.** Daftar berisi makanan serta minuman untuk satu contoh makan siang, sehingga lunch board sesuai.
+- **A.** rice
+- **B.** an apple
+- **C.** soup
+- **D.** water
 
-## 5. Mudah
+**Kunci: B.** Apel tidak tercantum dalam menu; tiga pilihan lain tercantum.
 
-The lunch board says: rice, fish, carrots and a banana. A cup of water is beside the plate. This is one example lunch, not a menu that every child must eat.
+## 6. Mudah — ID 71310
 
-Which statement keeps the board's limit?
+Nina offers Jo a glass of milk. Jo wants it. What can Jo say?
 
-A. Every child must eat exactly this meal.
-B. It is one example, not a required meal for everyone.
-C. It has no food names.
-D. It gives every child's medical needs.
+- **A.** Yes, please.
+- **B.** No, thank you.
+- **C.** Where is the glass?
+- **D.** I have a pencil.
 
-**Kunci: B.** Teks membatasi menu sebagai contoh. Itu tidak menetapkan makanan wajib atau kebutuhan medis setiap anak.
+**Kunci: A.** Yes, please menerima tawaran dengan sopan.
 
-## 6. Mudah
+## 7. Mudah — ID 71312
 
-“Would you like some water?” asks the host. “Yes, please,” says Mia. The host gives Mia one glass of water. Nothing in the conversation says that Mia dislikes juice.
+“Would you like orange juice?” asks Tom. You do not want juice right now. Which reply is polite?
 
-What is offered?
+- **A.** Yes, two glasses, please.
+- **B.** No, thank you.
+- **C.** Orange juice is my order.
+- **D.** Please give me the juice.
 
-A. water
-B. juice
-C. soup
-D. tea
+**Kunci: B.** No, thank you menolak tawaran saat ini secara sopan, tanpa menyatakan tidak menyukai jus selamanya.
 
-**Kunci: A.** Pertanyaan host menawarkan water, bukan minuman lain yang tidak disebut ditawarkan.
+## 8. Mudah — ID 71314
 
-## 7. Mudah
+At the table, Hana wants a spoon. Which sentence should she use?
 
-“Would you like some water?” asks the host. “Yes, please,” says Mia. The host gives Mia one glass of water. Nothing in the conversation says that Mia dislikes juice.
+- **A.** Where are my shoes?
+- **B.** I like playing football.
+- **C.** What time is it?
+- **D.** Could I have a spoon, please?
 
-Who accepts the drink?
+**Kunci: D.** Could I have ... please? merupakan permintaan sopan untuk memperoleh benda.
 
-A. the host
-B. Mia
-C. no one
-D. every visitor
+## 9. Mudah — ID 71316
 
-**Kunci: B.** Jawaban Yes, please disampaikan Mia dan diikuti pemberian minum kepadanya.
+Two glasses of water are on the tray. How many glasses are there?
 
-## 8. Mudah
+- **A.** one
+- **B.** two
+- **C.** three
+- **D.** four
 
-“Would you like some water?” asks the host. “Yes, please,” says Mia. The host gives Mia one glass of water. Nothing in the conversation says that Mia dislikes juice.
+**Kunci: B.** Two glasses berarti dua gelas.
 
-Which words accept politely?
+## 10. Mudah — ID 71318
 
-A. On the shelf.
-B. It is a train.
-C. Where is the door?
-D. Yes, please.
+Sam says, “I like grapes.” What question could have come before his answer?
 
-**Kunci: D.** Ungkapan pertama menerima tawaran dengan sopan dalam konteks dialog.
+- **A.** What fruit do you like?
+- **B.** What time do you get up?
+- **C.** Where is your bag?
+- **D.** How old are you?
 
-## 9. Mudah
+**Kunci: A.** What fruit do you like? meminta nama buah yang disukai. Grapes berarti anggur.
 
-“Would you like some water?” asks the host. “Yes, please,” says Mia. The host gives Mia one glass of water. Nothing in the conversation says that Mia dislikes juice.
+## 11. Mudah — ID 71320
 
-How many glasses does Mia receive?
+I like apples, but my sister likes mangoes. Which fruit does the speaker like?
 
-A. two
-B. one
-C. four
-D. three
+- **A.** apples
+- **B.** mangoes
+- **C.** bananas
+- **D.** oranges
 
-**Kunci: B.** Cerita menyebut one glass, bukan jumlah lain atau seluruh gelas di meja.
+**Kunci: A.** I like apples menyatakan kesukaan pembicara sendiri.
 
-## 10. Mudah
+## 12. Mudah — ID 71322
 
-“Would you like some water?” asks the host. “Yes, please,” says Mia. The host gives Mia one glass of water. Nothing in the conversation says that Mia dislikes juice.
+The teacher asks the class to find an English word for jeruk. Which card should they choose?
 
-Which question stays on the same topic?
+- **A.** apple
+- **B.** orange
+- **C.** papaya
+- **D.** pear
 
-A. Would you like some water?
-B. When does art class end?
-C. Where are all the buses?
-D. What colour is your bicycle?
+**Kunci: B.** Orange berarti jeruk.
 
-**Kunci: A.** Pertanyaan pertama berkaitan dengan tawaran minuman yang sedang dibicarakan.
+## 13. Mudah — ID 71324
 
-## 11. Mudah
+My brother ... bananas. Which word fits?
 
-I like apples. My brother likes oranges. We both like drinking water with our lunch. Our sister has not told us her favourite fruit yet.
+- **A.** likes
+- **B.** like
+- **C.** liking
+- **D.** is like
 
-Which fruit does the speaker like?
+**Kunci: A.** Subjek my brother adalah orang ketiga tunggal. Pada kalimat kebiasaan/kesukaan, bentuk likes sesuai.
 
-A. apples
-B. pears
-C. grapes
-D. oranges
+## 14. Mudah — ID 71326
 
-**Kunci: A.** I like apples menyatakan kesukaan pembicara sendiri, berbeda dari kesukaan saudaranya.
+“I don't like tomatoes,” says Ria. Which food does she say she does not like?
 
-## 12. Mudah
+- **A.** potatoes
+- **B.** carrots
+- **C.** apples
+- **D.** tomatoes
 
-I like apples. My brother likes oranges. We both like drinking water with our lunch. Our sister has not told us her favourite fruit yet.
+**Kunci: D.** Don't like menyatakan tidak menyukai, dan tomatoes berarti tomat.
 
-Which fruit does the brother like?
+## 15. Mudah — ID 71328
 
-A. mangoes
-B. oranges
-C. bananas
-D. apples
+Ari likes pears and so does Beni. Which fruit do both of them like?
 
-**Kunci: B.** Oranges dipasangkan dengan brother pada teks.
+- **A.** grapes
+- **B.** pears
+- **C.** apples
+- **D.** papayas
 
-## 13. Mudah
+**Kunci: B.** So does Beni menunjukkan Beni memiliki kesukaan yang disebut Ari, yaitu pir.
 
-I like apples. My brother likes oranges. We both like drinking water with our lunch. Our sister has not told us her favourite fruit yet.
+## 16. Mudah — ID 71330
 
-What do both the speaker and brother like to drink with lunch?
 
-A. water
-B. milk
-C. tea
-D. juice
 
-**Kunci: A.** We both dalam konteks menunjuk dua orang yang baru dibahas dan minuman water.
+![Kartu pengalaman](gambar/food-word-cards.png)
 
-## 14. Mudah
+ Which card has the label “fruit”?
 
-I like apples. My brother likes oranges. We both like drinking water with our lunch. Our sister has not told us her favourite fruit yet.
+- **A.** PAPAYA
+- **B.** RICE
+- **C.** TEMPEH
+- **D.** SPINACH
 
-What is not yet given?
+**Kunci: A.** Kartu PAPAYA dipasangkan dengan label fruit. Papaya berarti pepaya.
 
-A. the two people's drink
-B. the speaker's liked fruit
-C. the brother's liked fruit
-D. the sister's favourite fruit
+## 17. Mudah — ID 71332
 
-**Kunci: D.** Saudara perempuan belum memberi keterangan buah kesukaan, sehingga tidak boleh ditebak dari dua orang lain.
 
-## 15. Mudah
 
-I like apples. My brother likes oranges. We both like drinking water with our lunch. Our sister has not told us her favourite fruit yet.
+![Kartu pengalaman](gambar/food-word-cards.png)
 
-Who does my brother refer to?
+ The green leafy food belongs under which label in this set?
 
-A. orang yang menawarkan makanan di pasar
-B. saudara laki-laki pembicara
-C. teman seluruh kelas
-D. guru semua murid
+- **A.** vegetable
+- **B.** fruit
+- **C.** side dish
+- **D.** staple food
 
-**Kunci: B.** My menyatakan hubungan dengan pembicara dan brother berarti saudara laki-laki.
+**Kunci: A.** Kartu SPINACH (bayam) berlabel vegetable.
 
-## 16. Mudah
+## 18. Mudah — ID 71334
 
 
 
-![Ilustrasi soal](gambar/food-word-cards.png)
+![Kartu pengalaman](gambar/food-word-cards.png)
 
- Four learning cards show rice, tempeh, spinach and papaya. Their group labels are staple food, side dish, vegetable and fruit. The teacher pairs each food with its matching label.
+ Which food is labelled “staple food” on the cards?
 
-Which card matches fruit?
+- **A.** tempeh
+- **B.** rice
+- **C.** papaya
+- **D.** spinach
 
-A. papaya
-B. spinach
-C. rice
-D. tempeh
+**Kunci: B.** Kartu RICE mempunyai label staple food, makanan pokok pada contoh tersebut.
 
-**Kunci: A.** Papaya atau pepaya adalah contoh buah pada empat kartu.
+## 19. Mudah — ID 71336
 
-## 17. Mudah
 
 
+![Kartu pengalaman](gambar/food-word-cards.png)
 
-![Ilustrasi soal](gambar/food-word-cards.png)
+ A pupil reads, “Tempeh is our side dish today.” Which card matches the sentence?
 
- Four learning cards show rice, tempeh, spinach and papaya. Their group labels are staple food, side dish, vegetable and fruit. The teacher pairs each food with its matching label.
+- **A.** SPINACH
+- **B.** TEMPEH
+- **C.** PAPAYA
+- **D.** RICE
 
-Which card matches vegetable?
+**Kunci: B.** Kartu TEMPEH berlabel side dish, sesuai kalimat tentang lauk.
 
-A. spinach
-B. papaya
-C. rice
-D. tempeh
+## 20. Mudah — ID 71338
 
-**Kunci: A.** Spinach berarti bayam dan dipasangkan dengan label vegetable.
 
-## 18. Mudah
 
+![Kartu pengalaman](gambar/food-word-cards.png)
 
+ Which pair repeats the two words on the same card?
 
-![Ilustrasi soal](gambar/food-word-cards.png)
+- **A.** rice — fruit
+- **B.** papaya — staple food
+- **C.** spinach — vegetable
+- **D.** tempeh — vegetable
 
- Four learning cards show rice, tempeh, spinach and papaya. Their group labels are staple food, side dish, vegetable and fruit. The teacher pairs each food with its matching label.
+**Kunci: C.** Kata SPINACH dan vegetable berada pada satu kartu; pasangan lain menukar label.
 
-Which label matches rice here?
+## 21. Mudah — ID 71340
 
-A. drink
-B. staple food
-C. vegetable
-D. fruit
+Picnic list: two apples, three bananas and a bottle of water. How many bananas are listed?
 
-**Kunci: B.** Pada pengelompokan yang diberikan, rice merupakan staple food atau makanan pokok.
+- **A.** two
+- **B.** three
+- **C.** one
+- **D.** five
 
-## 19. Mudah
+**Kunci: B.** Daftar secara khusus menyebut three bananas.
 
+## 22. Mudah — ID 71342
 
+Which phrase means “sebotol air”?
 
-![Ilustrasi soal](gambar/food-word-cards.png)
+- **A.** a loaf of bread
+- **B.** a bowl of soup
+- **C.** a bottle of water
+- **D.** a plate of rice
 
- Four learning cards show rice, tempeh, spinach and papaya. Their group labels are staple food, side dish, vegetable and fruit. The teacher pairs each food with its matching label.
+**Kunci: C.** Bottle berarti botol; a bottle of water berarti sebotol air.
 
-Which label matches tempeh in this example?
+## 23. Mudah — ID 71344
 
-A. fruit
-B. side dish
-C. drink
-D. vegetable
+Which English phrase means “semangkuk sup”?
 
-**Kunci: B.** Tempe dipakai sebagai contoh lauk pada kartu ini, yaitu side dish dalam pengelompokan yang dinyatakan.
+- **A.** a cup of soup
+- **B.** a bowl of soup
+- **C.** a glass of soup
+- **D.** a plate of soup
 
-## 20. Mudah
+**Kunci: B.** Bowl berarti mangkuk. A bowl of soup berarti semangkuk sup.
 
+## 24. Mudah — ID 71346
 
+“I wash my hands before lunch.” Which action happens first?
 
-![Ilustrasi soal](gambar/food-word-cards.png)
+- **A.** I eat lunch.
+- **B.** I finish dinner.
+- **C.** I clear the table after lunch.
+- **D.** I wash my hands.
 
- Four learning cards show rice, tempeh, spinach and papaya. Their group labels are staple food, side dish, vegetable and fruit. The teacher pairs each food with its matching label.
+**Kunci: D.** Before lunch berarti sebelum makan siang, sehingga cuci tangan dilakukan terlebih dahulu.
 
-How many food cards are described?
+## 25. Mudah — ID 71348
 
-A. five
-B. three
-C. four
-D. two
+Budi writes a list of food to take to the park with his family: fruit, sandwiches and water. Which title fits?
 
-**Kunci: C.** Ada empat benda berbeda pada daftar kartu, masing-masing satu contoh kelompok.
+- **A.** Our School Timetable
+- **B.** Our Football Team
+- **C.** Our Picnic Food
+- **D.** Our Book List
 
-## 21. Mudah
+**Kunci: C.** Picnic food menunjukkan makanan untuk kegiatan piknik, sesuai daftar.
 
-Our picnic list says: two apples, one loaf of bread and a bottle of water. Dad will check the food and the place before the family leaves. These are items for the family's plan.
+## 26. Mudah — ID 71350
 
-How many apples are on the list?
+Which English word means “sarapan”?
 
-A. one
-B. two
-C. four
-D. three
+- **A.** lunch
+- **B.** dinner
+- **C.** breakfast
+- **D.** supper
 
-**Kunci: B.** Jumlah apples langsung ditulis two. Jumlah benda lain tidak dipakai menggantikan hitungan apel.
+**Kunci: C.** Breakfast berarti sarapan.
 
-## 22. Mudah
+## 27. Mudah — ID 71352
 
-Our picnic list says: two apples, one loaf of bread and a bottle of water. Dad will check the food and the place before the family leaves. These are items for the family's plan.
+We eat our midday meal together at school. What is the English name for this meal?
 
-Which drink is listed?
+- **A.** lunch
+- **B.** breakfast
+- **C.** dinner
+- **D.** a midnight snack
 
-A. milk
-B. orange juice
-C. water
-D. tea
+**Kunci: A.** Midday meal berarti makanan yang disantap pada tengah hari; istilah yang lazim ialah lunch (makan siang).
 
-**Kunci: C.** Bottle of water merupakan minuman pada daftar.
+## 28. Mudah — ID 71354
 
-## 23. Mudah
+At home, Lea says, “Dinner is on the table.” What is ready?
 
-Our picnic list says: two apples, one loaf of bread and a bottle of water. Dad will check the food and the place before the family leaves. These are items for the family's plan.
+- **A.** the morning lesson
+- **B.** the school lunch break
+- **C.** the evening meal
+- **D.** the breakfast tomorrow
 
-What is the bread item?
+**Kunci: C.** Dinner dalam konteks ini berarti makan malam.
 
-A. two apples
-B. one loaf of bread
-C. a cup of soup
-D. four lunch boxes
+## 29. Mudah — ID 71356
 
-**Kunci: B.** Satu loaf of bread adalah butir roti pada daftar, bukan seluruh jumlah barang piknik.
+Choose the sentence that means “Saya minum air saat makan siang.”
 
-## 24. Mudah
+- **A.** I eat lunch after school.
+- **B.** I bring water for my friend.
+- **C.** I drink water before breakfast.
+- **D.** I drink water with my lunch.
 
-Our picnic list says: two apples, one loaf of bread and a bottle of water. Dad will check the food and the place before the family leaves. These are items for the family's plan.
+**Kunci: D.** Drink water berarti minum air; with my lunch menunjukkan bersama/saat makan siang.
 
-Who will check before leaving?
+## 30. Mudah — ID 71358
 
-A. a bus driver
-B. every passer-by
-C. no one
-D. Dad
+Yesterday, we had breakfast, then lunch, then dinner. Which meal came last in the story?
 
-**Kunci: D.** Rencana menempatkan pemeriksaan makanan dan tempat pada Dad sebelum keluarga berangkat.
+- **A.** breakfast
+- **B.** lunch
+- **C.** all three together
+- **D.** dinner
 
-## 25. Mudah
+**Kunci: D.** Then menyusun urutan; dinner disebut terakhir.
 
-Our picnic list says: two apples, one loaf of bread and a bottle of water. Dad will check the food and the place before the family leaves. These are items for the family's plan.
+## 31. Sedang — ID 71360
 
-Which title matches the text?
+Joko asks for a glass of water, not juice. The helper asks, “With ice?” He replies, “No ice, please.” Which order matches?
 
-A. Every Shop Is Closed
-B. The School Has No Food
-C. Our Family Picnic List
-D. The Train Leaves at Nine
+- **A.** a glass of juice with ice
+- **B.** a glass of water without ice
+- **C.** a glass of water with ice
+- **D.** a glass of juice without ice
 
-**Kunci: C.** Judul pertama mempertahankan fungsi daftar untuk rencana piknik keluarga.
+**Kunci: B.** Pesanan berupa water, bukan juice, dan without ice berarti tanpa es sesuai permintaannya.
 
-## 26. Mudah
+## 32. Sedang — ID 71362
 
-A picture diary shows breakfast at seven in the morning, lunch at twelve noon and dinner at six in the evening. The writer uses the diary to tell a story about one day, not to set everybody's meal times.
+A: “Two apple cards, please.”
+B: “Two oranges?”
+A: “No, apples, please.”
+What needs to change on B's note?
 
-Which meal is at seven in the diary?
+- **A.** the fruit name, but not the number
+- **B.** the number, but not the fruit name
+- **C.** both the number and the fruit name
+- **D.** nothing on the note
 
-A. a midnight snack
-B. lunch
-C. breakfast
-D. dinner
+**Kunci: A.** Jumlah two sudah benar; nama buah harus apples, bukan oranges.
 
-**Kunci: C.** Breakfast adalah kegiatan makan yang dipasangkan dengan pukul tujuh pada catatan itu.
+## 33. Sedang — ID 71364
 
-## 27. Mudah
+“I usually like mangoes, but today I would like an apple.” What should the helper bring today?
 
-A picture diary shows breakfast at seven in the morning, lunch at twelve noon and dinner at six in the evening. The writer uses the diary to tell a story about one day, not to set everybody's meal times.
+- **A.** a mango
+- **B.** an apple
+- **C.** both fruits
+- **D.** a glass of milk
 
-When is lunch?
+**Kunci: B.** Today I would like an apple menyatakan pilihan saat ini; usually like mangoes menggambarkan kesukaan biasanya.
 
-A. twelve noon
-B. six in the evening
-C. midnight
-D. seven at night
+## 34. Sedang — ID 71366
 
-**Kunci: A.** Waktu lunch secara langsung dinyatakan twelve noon, yaitu tengah hari.
+Rafi asks for a bowl of soup and a spoon. Which reply confirms both items?
 
-## 28. Mudah
+- **A.** Here is your soup and a fork.
+- **B.** Here are two bowls of soup.
+- **C.** Here is your soup, and here is your spoon.
+- **D.** Here is a spoon and a glass of milk.
 
-A picture diary shows breakfast at seven in the morning, lunch at twelve noon and dinner at six in the evening. The writer uses the diary to tell a story about one day, not to set everybody's meal times.
+**Kunci: C.** Konfirmasi harus menyebut soup dan spoon, tanpa menambah atau mengganti barang.
 
-Which meal is in the evening?
+## 35. Sedang — ID 71368
 
-A. lunch
-B. breakfast
-C. dinner
-D. all three at once
+Mia tells the host she wants water. The host has not asked how much. Which question would check the missing detail?
 
-**Kunci: C.** Dinner dipasangkan dengan six in the evening, sedangkan dua kegiatan lain mempunyai waktu berbeda.
+- **A.** Do you want juice instead of water?
+- **B.** Would you like one glass or two?
+- **C.** Did you bring your school bag?
+- **D.** Do you eat rice at home?
 
-## 29. Mudah
+**Kunci: B.** Pertanyaan dalam kunci menanyakan jumlah gelas, detail yang belum disepakati.
 
-A picture diary shows breakfast at seven in the morning, lunch at twelve noon and dinner at six in the evening. The writer uses the diary to tell a story about one day, not to set everybody's meal times.
+## 36. Sedang — ID 71370
 
-What does diary mean in this context?
+There are five pupils. Each needs a clean plate. The teacher has four clean plates and two used plates. How many more clean plates are needed?
 
-A. peta rute bus
-B. aturan semua keluarga selamanya
-C. daftar harga semua toko
-D. catatan pengalaman satu hari
+- **A.** one
+- **B.** two
+- **C.** four
+- **D.** five
 
-**Kunci: D.** Konteks menjelaskan fungsi catatan sebagai cerita tentang satu hari, bukan ketentuan umum.
+**Kunci: A.** Lima anak memerlukan lima piring bersih, yang tersedia empat. Kekurangan satu.
 
-## 30. Mudah
+## 37. Sedang — ID 71372
 
-A picture diary shows breakfast at seven in the morning, lunch at twelve noon and dinner at six in the evening. The writer uses the diary to tell a story about one day, not to set everybody's meal times.
+The teacher says, “Each pupil needs a cup.” There are four pupils. Which list meets the instruction?
 
-Which line follows the diary?
+- **A.** one cup for all four pupils
+- **B.** four cups for only one pupil
+- **C.** two cups for the whole group
+- **D.** four cups, one for each pupil
 
-A. all meals at noon
-B. dinner, then breakfast, then lunch
-C. only dinner is mentioned
-D. breakfast, then lunch, then dinner
+**Kunci: D.** Each berarti setiap orang; empat murid perlu masing-masing satu gelas.
 
-**Kunci: D.** Urutan mengikuti tujuh pagi, tengah hari, lalu enam sore/malam, sehingga ketiganya tidak terjadi serentak.
+## 38. Sedang — ID 71374
 
-## 31. Sedang
+The teacher puts clean spoons and forks beside the bowls. She says the utensils are ready. What are utensils here?
 
-“I would like water, not orange juice,” says Rafi. “A small cup?” asks the helper. “Yes, thank you.” The helper gives him a small cup of water. Rafi does not say what every other person wants.
+- **A.** the soup ingredients
+- **B.** the names on the bowls
+- **C.** spoons and forks
+- **D.** the colours of the table
 
-Which order matches Rafi's request?
+**Kunci: C.** Utensils dalam konteks ini merujuk peralatan makan, contohnya sendok dan garpu.
 
-A. a small cup of orange juice
-B. a small cup of water
-C. a large cup of orange juice
-D. two large cups of water
+## 39. Sedang — ID 71376
 
-**Kunci: B.** Jawaban mempertahankan jenis minuman water dan ukuran small yang disetujui.
+“Please put the clean cups on the tray. Leave the used ones on the table for me,” says the teacher. Which action follows her request?
 
-## 32. Sedang
+- **A.** Put used cups on the clean tray.
+- **B.** Put only the clean cups on the tray.
+- **C.** Put all the cups on the tray.
+- **D.** Take the tray away before putting cups on it.
 
-“I would like water, not orange juice,” says Rafi. “A small cup?” asks the helper. “Yes, thank you.” The helper gives him a small cup of water. Rafi does not say what every other person wants.
+**Kunci: B.** Kata clean menentukan gelas yang dipindah. Used ones tetap di meja menurut arahan guru.
 
-Which words reject orange juice for this order?
+## 40. Sedang — ID 71378
 
-A. not orange juice
-B. would like water
-C. a small cup
-D. thank you
+The table has three clean spoons and four used spoons. Two used spoons have already been taken away. Which note describes the spoons still on the table?
 
-**Kunci: A.** Not menegasikan orange juice sebagai pesanan saat ini; kalimat lain tidak menyatakan penolakan jenis itu.
+- **A.** five clean and two used
+- **B.** three clean and four used
+- **C.** two clean and three used
+- **D.** three clean and two used
 
-## 33. Sedang
+**Kunci: D.** Sendok bersih tetap tiga; used spoons berkurang dari empat menjadi dua.
 
-“I would like water, not orange juice,” says Rafi. “A small cup?” asks the helper. “Yes, thank you.” The helper gives him a small cup of water. Rafi does not say what every other person wants.
+## 41. Sedang — ID 71380
 
-What is not known from Rafi's order?
+A word card for fruit salad lists apple, banana and papaya. Which fruit is not on this card?
 
-A. that the cup is small
-B. what all the other people want
-C. that the helper gives water
-D. that Rafi requests water
+- **A.** apple
+- **B.** grapes
+- **C.** banana
+- **D.** papaya
 
-**Kunci: B.** Pesanan satu orang tidak memberi pilihan seluruh orang lain.
+**Kunci: B.** Grapes atau anggur tidak tercantum dalam daftar.
 
-## 34. Sedang
+## 42. Sedang — ID 71382
 
-“I would like water, not orange juice,” says Rafi. “A small cup?” asks the helper. “Yes, thank you.” The helper gives him a small cup of water. Rafi does not say what every other person wants.
+The label says, “Soup: beans, carrots, water. Serve in a bowl.” Which word names the container rather than an ingredient?
 
-Which reply confirms both size and drink?
+- **A.** beans
+- **B.** bowl
+- **C.** carrots
+- **D.** water
 
-A. Here is a large orange.
-B. Here is your soup bowl.
-C. Here is your small cup of water.
-D. Here are two juices.
+**Kunci: B.** Bowl adalah mangkuk, bukan bahan pada daftar tersebut.
 
-**Kunci: C.** Konfirmasi perlu menjaga dua rincian yang telah disepakati dan tidak menambah jumlah atau mengganti benda.
+## 43. Sedang — ID 71384
 
-## 35. Sedang
+Lunch A lists rice, fish and spinach. Lunch B lists rice, beans and carrots. Which item appears on both lists?
 
-“I would like water, not orange juice,” says Rafi. “A small cup?” asks the helper. “Yes, thank you.” The helper gives him a small cup of water. Rafi does not say what every other person wants.
+- **A.** fish
+- **B.** rice
+- **C.** beans
+- **D.** spinach
 
-Can we say Rafi will never drink juice in his life?
+**Kunci: B.** Rice tercantum pada kedua daftar; pilihan lain hanya pada salah satunya.
 
-A. No, because he actually ordered juice.
-B. No, the dialogue gives this order only.
-C. Yes, because he says thank you.
-D. Yes, any one order proves every future choice.
+## 44. Sedang — ID 71386
 
-**Kunci: B.** Data tentang satu pesanan tidak membuktikan kebiasaan atau pilihan seumur hidup. Ini juga tidak mengubah pesanan menjadi jus.
+“There is some soup in the pot.” What does some tell us?
 
-## 36. Sedang
+- **A.** There are exactly two bowls of soup.
+- **B.** There is no soup at all.
+- **C.** There are five named ingredients.
+- **D.** There is an amount of soup, but we do not know exactly how much.
 
-Four friends each need one clean plate for the food activity. Three clean plates are on the table. A fourth plate is still used and has not been cleaned. The teacher will help prepare what is missing.
+**Kunci: D.** Some menyatakan ada sejumlah sup, tanpa menentukan jumlah tepat.
 
-How many clean plates are still needed?
+## 45. Sedang — ID 71388
 
-A. one
-B. four
-C. three
-D. two
+A card explains the English words for foods used in a fruit salad: apple, banana and papaya. Which title fits best?
 
-**Kunci: A.** Empat orang membutuhkan empat yang bersih. Tiga sudah tersedia sehingga kurang satu.
+- **A.** Our Family Bus Journey
+- **B.** A List of School Tools
+- **C.** Sports at the Park
+- **D.** Fruit Salad Words
 
-## 37. Sedang
+**Kunci: D.** Kartu berfokus pada nama buah dalam bahasa Inggris, maka Fruit Salad Words sesuai.
 
-Four friends each need one clean plate for the food activity. Three clean plates are on the table. A fourth plate is still used and has not been cleaned. The teacher will help prepare what is missing.
+## 46. Sedang — ID 71390
 
-Why is counting four plates in all not enough?
+Before the snack, the teacher asks the pupils to wash their hands and then sit at their places. What comes just after washing hands in the instruction?
 
-A. a used plate is always a new person
-B. each friend needs four plates
-C. there are no plates at all
-D. one plate is not yet clean
+- **A.** washing after the snack
+- **B.** taking someone else's lunch
+- **C.** setting out books
+- **D.** sitting at their places
 
-**Kunci: D.** Jumlah benda total tidak memastikan syarat kebersihan terpenuhi pada semuanya.
+**Kunci: D.** Then menunjukkan kegiatan berikutnya; setelah mencuci tangan, murid duduk di tempat masing-masing.
 
-## 38. Sedang
+## 47. Sedang — ID 71392
 
-Four friends each need one clean plate for the food activity. Three clean plates are on the table. A fourth plate is still used and has not been cleaned. The teacher will help prepare what is missing.
+The teacher prepares the snack and checks the cups. The pupils wash their hands and wait at the table. Who checks the cups?
 
-Which action fills the missing need?
+- **A.** the pupils
+- **B.** the school bus driver
+- **C.** the teacher
+- **D.** all the guests
 
-A. remove a friend's name from the group
-B. count one plate twice
-C. ask the teacher to prepare another clean plate
-D. use the used plate without cleaning
+**Kunci: C.** Subjek The teacher melakukan prepare dan check. Murid mencuci tangan dan menunggu.
 
-**Kunci: C.** Tindakan sesuai mengisi kekurangan satu alat bersih dengan bantuan, bukan mengubah daftar orang atau hitungan.
+## 48. Sedang — ID 71394
 
-## 39. Sedang
+At a picnic, an adult says, “Please use the bin for the empty wrappers.” Which action matches the instruction?
 
-Four friends each need one clean plate for the food activity. Three clean plates are on the table. A fourth plate is still used and has not been cleaned. The teacher will help prepare what is missing.
+- **A.** Put food on the ground.
+- **B.** Put cups in your friend's bag.
+- **C.** Put empty wrappers in the bin.
+- **D.** Keep the wrappers under the table.
 
-What does each need one mean?
+**Kunci: C.** Bin berarti tempat sampah. Instruksi meminta bungkus kosong diletakkan di sana.
 
-A. no plates for two friends
-B. one plate for every friend
-C. one plate for the whole group only
-D. four plates for every friend
+## 49. Sedang — ID 71396
 
-**Kunci: B.** Each membagikan kebutuhan satu kepada tiap anggota, bukan satu benda bagi seluruh kelompok.
+Lina says, “I have washed my hands. I haven't opened my lunch box yet.” Which statement is true?
 
-## 40. Sedang
+- **A.** She has opened the box, but has not washed her hands.
+- **B.** She has washed her hands, but the box is not open yet.
+- **C.** She has already finished eating her lunch.
+- **D.** She will never open the box.
 
-Four friends each need one clean plate for the food activity. Three clean plates are on the table. A fourth plate is still used and has not been cleaned. The teacher will help prepare what is missing.
+**Kunci: B.** Have washed menyatakan tindakan sudah dilakukan; haven't opened ... yet berarti belum membuka kotak.
 
-Which record keeps the two states clear?
+## 50. Sedang — ID 71398
 
-A. four clean
-B. one clean and three used
-C. three plates in all
-D. three clean, one not yet cleaned
+The notice says, “Bring a water bottle to school. Keep the classroom tidy.” Which sentence keeps both instructions?
 
-**Kunci: D.** Catatan perlu mempertahankan kategori kebersihan dan jumlah yang diberikan pada cerita.
+- **A.** Leave your bottle at home and clean only the garden.
+- **B.** Bring your water bottle and keep the room tidy.
+- **C.** Bring a new bag instead of a bottle.
+- **D.** Keep the room tidy but do not bring water.
 
-## 41. Sedang
+**Kunci: B.** Instruksi memuat dua tindakan: membawa botol air dan menjaga kerapian kelas.
 
-A pretend soup card lists all its ingredients: carrots, beans and water. Our class uses the card for a word game. It also says, “Serve the soup in a bowl.”
+## 51. Sedang — ID 71400
 
-Which ingredient is on the complete card?
+Choose the sentence that describes one jug of water and two cups on the table.
 
-A. fish
-B. beans
-C. milk
-D. rice
+- **A.** There are a jug of water and there is two cups on the table.
+- **B.** There is two jugs and there are one cup.
+- **C.** There are no cups and no water.
+- **D.** There is a jug of water and there are two cups on the table.
 
-**Kunci: B.** Beans disebut pada daftar lengkap. Pilihan lainnya tidak ada pada daftar model.
+**Kunci: D.** There is cocok dengan satu jug, there are cocok dengan two cups.
 
-## 42. Sedang
+## 52. Sedang — ID 71402
 
-A pretend soup card lists all its ingredients: carrots, beans and water. Our class uses the card for a word game. It also says, “Serve the soup in a bowl.”
+The glass contains water, but we do not know the exact amount. Which question asks for the amount of water?
 
-Which item is not listed as an ingredient?
+- **A.** How much water is in the glass?
+- **B.** How many glasses are there?
+- **C.** How many apples are in the glass?
+- **D.** Where is the glass from?
 
-A. water
-B. rice
-C. carrots
-D. beans
+**Kunci: A.** Water sebagai zat tidak dihitung sebagai benda satuan; How much menanyakan jumlah/volume.
 
-**Kunci: B.** Rice tidak ada pada daftar yang dinyatakan lengkap, sehingga jawaban mengikuti data model.
+## 53. Sedang — ID 71404
 
-## 43. Sedang
+A: “How many oranges do we have?”
+B: “Three in the bowl and two in the bag.”
+How many does B mention in all?
 
-A pretend soup card lists all its ingredients: carrots, beans and water. Our class uses the card for a word game. It also says, “Serve the soup in a bowl.”
+- **A.** three
+- **B.** five
+- **C.** two
+- **D.** six
 
-What is the task's main purpose?
+**Kunci: B.** Oranges dapat dihitung. Three + two = five.
 
-A. replacing all parents' decisions
-B. reading the ingredient words
-C. proving every soup is the same
-D. deciding a child's medical diet
+## 54. Sedang — ID 71406
 
-**Kunci: B.** Konteks membatasi tugas pada membaca bahasa daftar, bukan memberi penilaian medis atau klaim semua sup.
+There are two pears in the bowl, an apple on the plate and some water in the jug. Which note correctly combines the quantity and place for the pears?
 
-## 44. Sedang
+- **A.** two pears on the plate
+- **B.** two pears in the bowl
+- **C.** one pear in the jug
+- **D.** some pears in the cup
 
-A pretend soup card lists all its ingredients: carrots, beans and water. Our class uses the card for a word game. It also says, “Serve the soup in a bowl.”
+**Kunci: B.** Kata pears merujuk dua buah pir dalam bowl, bukan di piring atau kendi.
 
-According to the card, what holds the served soup?
+## 55. Sedang — ID 71408
 
-A. a book box
-B. a school bag
-C. a bicycle basket
-D. a bowl
+The list says: one loaf of bread, two bananas, some juice. Which item has no exact amount written?
 
-**Kunci: D.** Kartu menyebut bowl sebagai wadah penyajian pada permainan kata. Jawaban mengikuti keterangan itu, bukan menebak dari gambar.
+- **A.** bread
+- **B.** bananas
+- **C.** all three items
+- **D.** juice
 
-## 45. Sedang
+**Kunci: D.** Some juice tidak menyebut jumlah pasti. Roti satu loaf dan pisang dua.
 
-A pretend soup card lists all its ingredients: carrots, beans and water. Our class uses the card for a word game. It also says, “Serve the soup in a bowl.”
+## 56. Sedang — ID 71410
 
-Which sentence stays within the card?
+Nina washes her hands, then moves a muddy pot. The teacher says, “Wash your hands again before lunch.” What does again mean here?
 
-A. Anyone can eat any soup without checking.
-B. Every soup contains only these three things.
-C. The card lists rice and fish.
-D. This example lists carrots, beans and water.
+- **A.** for the first time
+- **B.** never
+- **C.** once more
+- **D.** only after lunch
 
-**Kunci: D.** Simpulan dibatasi contoh dan isi yang diberikan, bukan menyamakan semua sup atau kebutuhan orang.
+**Kunci: C.** Again berarti sekali lagi. Ia sudah mencuci tangan sebelum menyentuh pot, lalu diminta mengulang sebelum makan.
 
-## 46. Sedang
+## 57. Sedang — ID 71412
 
-Before the class snack, pupils wash their hands as shown by the teacher. The teacher prepares the food and checks the utensils. Pupils then sit at the ready table. They do not handle hot pans or sharp kitchen tools themselves.
+First the pupils wash their hands. Next they sit at the table. Then the teacher serves the snack. Which is the correct last event?
 
-Which action comes before sitting at the snack table in this story?
+- **A.** The pupils wash their hands.
+- **B.** The pupils sit at the table.
+- **C.** The teacher serves the snack.
+- **D.** The pupils leave the table.
 
-A. handling a hot pan alone
-B. running while eating
-C. taking a sharp tool
-D. washing hands
+**Kunci: C.** First, next, then menyusun tiga langkah; penyajian disebut terakhir.
 
-**Kunci: D.** Urutan cerita menempatkan cuci tangan sebelum duduk di meja siap. Pilihan lain bukan bagian tugas murid.
+## 58. Sedang — ID 71414
 
-## 47. Sedang
+Sam says, “I have put out the cups. I will bring the water in a moment.” What has he not done yet according to the sentence?
 
-Before the class snack, pupils wash their hands as shown by the teacher. The teacher prepares the food and checks the utensils. Pupils then sit at the ready table. They do not handle hot pans or sharp kitchen tools themselves.
+- **A.** put out the cups
+- **B.** spoken about the water
+- **C.** brought the water
+- **D.** mentioned the cups
 
-Who prepares the food and checks the utensils?
+**Kunci: C.** Will bring menunjuk rencana mendatang, sedangkan have put out berarti gelas sudah disiapkan.
 
-A. every visitor
-B. no one
-C. the teacher
-D. a pupil working alone with hot pans
+## 59. Sedang — ID 71416
 
-**Kunci: C.** Dua pekerjaan itu disebut sebagai tanggung jawab guru pada kegiatan ini.
+At the meal table, Tina says, “Pass the water, please.” Her friend moves the jug towards her. Which word tells what Tina wants the friend to do?
 
-## 48. Sedang
+- **A.** water
+- **B.** table
+- **C.** friend
+- **D.** pass
 
-Before the class snack, pupils wash their hands as shown by the teacher. The teacher prepares the food and checks the utensils. Pupils then sit at the ready table. They do not handle hot pans or sharp kitchen tools themselves.
+**Kunci: D.** Pass dalam konteks meja makan berarti memberikan/meneruskan benda kepada orang lain.
 
-What do utensils refer to here?
+## 60. Sedang — ID 71418
 
-A. nama semua murid
-B. warna meja
-C. peralatan untuk makanan
-D. jadwal perjalanan
+Ali asks, “Could I have a clean spoon, please?” The teacher has checked the clean spoons. Which reply directly answers Ali's request?
 
-**Kunci: C.** Utensils pada konteks makanan berarti peralatan makan atau penyajian yang perlu diperiksa.
+- **A.** No, here are your two apples.
+- **B.** Certainly. Here is a clean spoon.
+- **C.** The lunch starts at noon.
+- **D.** I have a clean plate for someone else.
 
-## 49. Sedang
+**Kunci: B.** Certainly dan here is a clean spoon memenuhi permintaan alat yang disebut.
 
-Before the class snack, pupils wash their hands as shown by the teacher. The teacher prepares the food and checks the utensils. Pupils then sit at the ready table. They do not handle hot pans or sharp kitchen tools themselves.
+## 61. Sulit — ID 71420
 
-Which summary preserves the pupils' safe role?
+A word-card game gives each of four groups one fruit card and one vegetable card. The box has six fruit cards and three vegetable cards. Each card can be used once. Which change is enough to give all groups a full pair?
 
-A. The teacher tells pupils to run with food.
-B. Pupils wash hands and sit ready; the teacher handles preparation.
-C. Pupils work with every sharp tool alone.
-D. No one checks any utensils.
+- **A.** Add one fruit card.
+- **B.** Remove one vegetable card.
+- **C.** Add two fruit cards.
+- **D.** Add one vegetable card.
 
-**Kunci: B.** Ringkasan menjaga peran murid serta pendamping seperti yang dinyatakan, tanpa memberi tugas berisiko.
+**Kunci: D.** Kebutuhan tiap jenis adalah empat. Buah sudah enam, sayur baru tiga. Tambahkan satu sayur.
 
-## 50. Sedang
+## 62. Sulit — ID 71422
 
-Before the class snack, pupils wash their hands as shown by the teacher. The teacher prepares the food and checks the utensils. Pupils then sit at the ready table. They do not handle hot pans or sharp kitchen tools themselves.
+Three pupils each need one drink-word card and at least two food-word cards. There are four drink cards and five food cards. Which teacher's note is correct?
 
-Does a ready table alone prove all pupils washed their hands?
+- **A.** We need one more drink card, but food cards are enough.
+- **B.** Both kinds are enough because there are nine cards in all.
+- **C.** We need two more drink cards and no food cards.
+- **D.** We have enough drink cards, but we need one more food card.
 
-A. Yes, a table cleans everyone's hands.
-B. No, table readiness and handwashing are different facts.
-C. No, so the table must be dirty.
-D. Yes, if the table is large.
+**Kunci: D.** Kebutuhan minimal tiga kartu minuman dan enam kartu makanan. Minuman empat cukup, makanan lima kurang satu.
 
-**Kunci: B.** Kesiapan tempat dan tindakan kebersihan peserta adalah dua bagian berbeda yang perlu diperhatikan masing-masing.
+## 63. Sulit — ID 71424
 
-## 51. Sedang
+The three groups need two different fruit-word cards each. The available cards are three APPLE, two BANANA and one PAPAYA. A card cannot be shared between groups. Which plan works?
 
-A breakfast note says, “There is some water in the jug. There are two apples on the tray.” The jug and tray are different objects. The note does not give the jug's size or the exact amount of water.
+- **A.** Give apple–apple to one group, banana–papaya to the next, and apple–banana to the third.
+- **B.** Give apple–papaya to two groups and apple–banana to the third.
+- **C.** Give banana–papaya to all three groups.
+- **D.** Give apple–banana to two groups and apple–papaya to the third.
 
-Where are the apples?
+**Kunci: D.** Dua pasangan apple–banana menggunakan dua apple dan dua banana; apple–papaya memakai satu apple dan satu papaya tersisa. Setiap kelompok mendapat dua jenis berbeda.
 
-A. at the bus gate
-B. under every chair
-C. inside the jug
-D. on the tray
+## 64. Sulit — ID 71426
 
-**Kunci: D.** Keterangan on the tray dipasangkan dengan apples, bukan water.
+A teacher needs six clean cups and six clean spoons for a class activity. She counts eight clean cups and four clean spoons. A pupil says, “There are twelve items, so everything is ready.” Which reply corrects the mistake?
 
-## 52. Sedang
+- **A.** We have enough items in total, but two more clean spoons are still needed.
+- **B.** We have too few cups and enough spoons.
+- **C.** We need no spoons because there are eight cups.
+- **D.** We have only eight items, not twelve.
 
-A breakfast note says, “There is some water in the jug. There are two apples on the tray.” The jug and tray are different objects. The note does not give the jug's size or the exact amount of water.
+**Kunci: A.** Jumlah 8+4=12 benar, tetapi syarat tiap jenis belum terpenuhi. Sendok kurang dua.
 
-Which phrase fits the water as written?
+## 65. Sulit — ID 71428
 
-A. some water
-B. three trays
-C. a school day
-D. two apples
+Four sets of word cards are planned. Each set needs one food card, one drink card and one habit card. There are five food cards, four drink cards and two habit cards. The teacher finds one more habit card. How many complete sets can be made now?
 
-**Kunci: A.** Some water menyatakan ada air tanpa jumlah pasti yang dapat dihitung dari catatan itu.
+- **A.** two
+- **B.** four
+- **C.** five
+- **D.** three
 
-## 53. Sedang
+**Kunci: D.** Kartu habit bertambah dari dua menjadi tiga dan masih menjadi batas. Maksimal tiga set lengkap, meskipun jenis lain cukup untuk empat.
 
-A breakfast note says, “There is some water in the jug. There are two apples on the tray.” The jug and tray are different objects. The note does not give the jug's size or the exact amount of water.
+## 66. Sulit — ID 71430
 
-How many apples are stated?
+In a classroom shop game, Lee's original order is three apple cards and two drink cards. He says, “Keep the drinks, take away two apples and add three banana cards.” Which order should the helper prepare?
 
-A. three
-B. two
-C. one
-D. the amount is not given
+- **A.** one apple card, three banana cards and two drink cards
+- **B.** three apple cards, three banana cards and two drink cards
+- **C.** one apple card, three banana cards and no drink cards
+- **D.** two apple cards, one banana card and three drink cards
 
-**Kunci: B.** Apel berbeda dari air pada catatan: jumlah apelnya secara jelas dua.
+**Kunci: A.** Tiga apple dikurangi dua menjadi satu, banana ditambah tiga, drink tetap dua sesuai keep.
 
-## 54. Sedang
+## 67. Sulit — ID 71432
 
-A breakfast note says, “There is some water in the jug. There are two apples on the tray.” The jug and tray are different objects. The note does not give the jug's size or the exact amount of water.
+In a pretend shop, one apple card costs 2 tokens, one pear card 3, and a water card 1. “I'd like two apples and a pear, please. Add a water card, too.” How many tokens should the customer hand over?
 
-Which detail cannot be calculated from this note?
+- **A.** eight tokens
+- **B.** six tokens
+- **C.** seven tokens
+- **D.** nine tokens
 
-A. that apples are on a tray
-B. the exact amount of water
-C. the number of apples
-D. that water is in a jug
+**Kunci: A.** Dua apel 4 token, pir 3, air 1. Kata too berarti ikut ditambahkan, total 8.
 
-**Kunci: B.** Some tidak memberikan volume pasti. Jumlah apel dan lokasi kedua benda sudah disebut.
+## 68. Sulit — ID 71434
 
-## 55. Sedang
+A banana card costs 1 token, an apple card 2, and a milk card 3. Ria first orders two apple cards and one milk card. She changes one apple card to three banana cards. What happens to the total cost?
 
-A breakfast note says, “There is some water in the jug. There are two apples on the tray.” The jug and tray are different objects. The note does not give the jug's size or the exact amount of water.
+- **A.** It increases by one token.
+- **B.** It stays the same.
+- **C.** It decreases by one token.
+- **D.** It increases by three tokens.
 
-Which retelling keeps the objects separate?
+**Kunci: A.** Awal 2×2+3=7. Apel yang diganti berharga 2, tiga pisang 3, jadi naik satu menjadi 8 token.
 
-A. Two apples are in the jug and water is on every chair.
-B. The jug is an apple.
-C. Only the tray contains water.
-D. Water is in the jug; two apples are on the tray.
+## 69. Sulit — ID 71436
 
-**Kunci: D.** Penceritaan ulang harus mempertahankan benda serta letaknya tanpa menukarnya.
+At the word-card shop, fruit cards cost 2 tokens and drink cards cost 3. Kim has 10 tokens and wants at least two fruit cards and at least one drink card. Which order uses all 10 tokens?
 
-## 56. Sedang
+- **A.** three fruit cards and one drink card
+- **B.** four fruit cards and one drink card
+- **C.** two fruit cards and two drink cards
+- **D.** one fruit card and two drink cards
 
-Nina washed her hands, then touched soil while moving a plant pot. After that, she wanted to open her lunch. The teacher reminded her to wash again before touching the food. Her earlier wash happened before the soil task.
+**Kunci: C.** Dua fruit dan dua drink: 4+6=10. Pilihan lain 9,11,8 token; yang terakhir juga kurang jumlah fruit.
 
-Why does the teacher remind Nina to wash again?
+## 70. Sulit — ID 71438
 
-A. the lunch box has no name
-B. she has never washed in her life
-C. she touched soil after the earlier wash
-D. every plant is food
+A card order lists 2 rice cards, 1 fish card and 2 water cards. The customer says, “One more fish card, no rice cards, please. Keep both water cards.” The helper writes 0 rice, 2 fish, 1 water. Which correction is needed?
 
-**Kunci: C.** Kejadian menyentuh tanah terjadi setelah cuci sebelumnya, sehingga keadaan tangan perlu diperhatikan kembali sebelum makan.
+- **A.** Change rice to two and leave water at one.
+- **B.** Change fish to one and water to zero.
+- **C.** Add one rice card and keep fish and water unchanged.
+- **D.** Change water to two; the rice and fish numbers are correct.
 
-## 57. Sedang
+**Kunci: D.** No rice berarti nol, one more fish berarti dari satu menjadi dua, keep both water berarti tetap dua. Kesalahan hanya pada water.
 
-Nina washed her hands, then touched soil while moving a plant pot. After that, she wanted to open her lunch. The teacher reminded her to wash again before touching the food. Her earlier wash happened before the soil task.
+## 71. Sulit — ID 71440
 
-Which order matches the actual story before the reminder?
+The teacher puts three labelled trays on a table: P, “Ready for this group”; Q, “For the afternoon group”; R, “Ask me first”. The morning group needs two more items. The teacher says P has enough. Which request respects both the labels and the group need?
 
-A. eat, wash, then see a plant
-B. touch soil, eat, then wash
-C. wash, touch soil, want to open lunch
-D. open lunch before any other event
+- **A.** May we have two more items from P, please?
+- **B.** May we take Q because it has more items?
+- **C.** We can take two from R without asking.
+- **D.** Please move every item from Q to P.
 
-**Kunci: C.** Tiga tindakan awal dinyatakan berurutan pada teks. Makan belum disebut sudah dilakukan.
+**Kunci: A.** P merupakan tray untuk kelompok ini dan jumlah cukup menurut guru. Pesan meminta dua tambahan dari P secara sopan.
 
-## 58. Sedang
+## 72. Sulit — ID 71442
 
-Nina washed her hands, then touched soil while moving a plant pot. After that, she wanted to open her lunch. The teacher reminded her to wash again before touching the food. Her earlier wash happened before the soil task.
+In the food-word game, the red tray is for Group A only, and the blue tray is for Group B. The teacher says, “A may borrow one card from blue after B has its full set.” Group B is still missing a card. What should Group A do?
 
-Does the earlier wash mean nothing changed afterwards?
+- **A.** Take a blue card now because borrowing is always allowed.
+- **B.** Move every blue card to the red tray.
+- **C.** Wait until Group B has its full set before borrowing.
+- **D.** Give Group B an empty tray and borrow immediately.
 
-A. Yes, washing once stops every later change.
-B. No, because she never washed at all.
-C. No, the soil task happened afterwards.
-D. Yes, all tasks keep hands unchanged.
+**Kunci: C.** After B has its full set menjadi prasyarat izin. Saat B masih kurang, A perlu menunggu.
 
-**Kunci: C.** Cerita mempertahankan bahwa cuci pernah dilakukan sekaligus ada kejadian baru yang dapat mengubah kebersihan sesudahnya.
+## 73. Sulit — ID 71444
 
-## 59. Sedang
+A notice says, “Clean bowls: checked. Food cards: counted. Display: not ready; the teacher will add the labels.” Which note keeps the three states separate?
 
-Nina washed her hands, then touched soil while moving a plant pot. After that, she wanted to open her lunch. The teacher reminded her to wash again before touching the food. Her earlier wash happened before the soil task.
+- **A.** The bowls have been checked and the cards counted, but the display still needs labels.
+- **B.** The display is ready because the card count is complete.
+- **C.** The bowls have not been checked, but all labels are ready.
+- **D.** None of the items has been counted or checked.
 
-What is planned before touching the food next?
+**Kunci: A.** Keterangan menyebut mangkuk sudah diperiksa dan kartu sudah dihitung; display masih memerlukan label.
 
-A. hiding the soil task
-B. moving another pot instead
-C. opening every friend's lunch
-D. washing again as the teacher reminds
+## 74. Sulit — ID 71446
 
-**Kunci: D.** Arahan lanjutan ialah cuci lagi sebelum memegang makanan, bukan menyembunyikan peristiwa atau mengambil bekal orang lain.
+Three boxes of picture cards are marked TODAY, TOMORROW and ASK FIRST. At the end of today, the teacher says, “Tomorrow's class may use the TOMORROW box; the ASK FIRST box still needs my permission.” Which note is correct for tomorrow?
 
-## 60. Sedang
+- **A.** All three boxes can be used without asking.
+- **B.** The TODAY box is the only box permitted tomorrow.
+- **C.** The TOMORROW box can be used; pupils must still ask before using the third box.
+- **D.** The ASK FIRST label no longer applies.
 
-Nina washed her hands, then touched soil while moving a plant pot. After that, she wanted to open her lunch. The teacher reminded her to wash again before touching the food. Her earlier wash happened before the soil task.
+**Kunci: C.** Informasi terakhir memberi izin kotak TOMORROW dan mempertahankan syarat izin pada ASK FIRST, tanpa membuka semua kotak lain.
 
-Which sentence describes a plan, not a completed meal?
+## 75. Sulit — ID 71448
 
-A. Nina touched soil.
-B. Nina wanted to open her lunch.
-C. Nina washed her hands.
-D. The earlier wash was before the soil task.
+The word-game rule says, “Use the cards on P only. Return unused cards to P. The teacher will collect the other trays.” Which reminder to a partner contains all three rules?
 
-**Kunci: B.** Wanted to menunjukkan keinginan/rencana, bukan bukti makanan sudah dibuka atau dimakan. Tiga kalimat lain adalah kejadian atau hubungan waktu yang disebut.
+- **A.** Take cards only from P, return unused cards there, and let the teacher collect the other trays.
+- **B.** Use cards from P and Q, then leave all unused cards on Q.
+- **C.** Take cards from P, but keep any unused ones in your bag.
+- **D.** Return all trays yourself before taking cards from P.
 
-## 61. Sulit
+**Kunci: A.** Kunci mempertahankan only P, tempat pengembalian kartu yang tidak terpakai, serta tugas guru mengambil tray lain.
 
-A food-card game needs one fruit card and one vegetable card for each of three groups. The box has four fruit cards and two vegetable cards, all usable. Cards may be passed out once and cannot be counted in two groups at the same time. No other cards are available yet.
+## 76. Sulit — ID 71450
 
-What prevents all three groups getting a complete pair now?
+A snack box has a picture of a banana on the front. The words on the side say, “Ingredients: oats and banana.” A pupil says, “The picture shows all the ingredients.” Which correction matches the information on the box?
 
-A. there are too many groups to count
-B. there are no usable cards
-C. one fruit card is missing
-D. one vegetable card is missing
+- **A.** The picture shows oats and banana together.
+- **B.** The list gives only oats and no banana.
+- **C.** The picture tells us the exact amount of every ingredient.
+- **D.** The picture shows one ingredient, but the list also names oats.
 
-**Kunci: D.** Tiga kelompok perlu tiga buah dan tiga sayur. Buah empat sudah cukup, sayur dua masih kurang satu.
+**Kunci: D.** Gambar menampilkan banana; daftar memuat oats dan banana. Gambar tidak menggambarkan semua bahan.
 
-## 62. Sulit
+## 77. Sulit — ID 71452
 
-A food-card game needs one fruit card and one vegetable card for each of three groups. The box has four fruit cards and two vegetable cards, all usable. Cards may be passed out once and cannot be counted in two groups at the same time. No other cards are available yet.
+Card A lists all its ingredients: rice, carrots and water. Card B lists all its ingredients: beans, carrots and water. Which sentence is true of both cards?
 
-Which addition alone would make all three pairs possible?
+- **A.** They both list carrots and water, but their other ingredients differ.
+- **B.** They list exactly the same three ingredients.
+- **C.** Only Card A lists carrots.
+- **D.** Card B lists rice as well as beans.
 
-A. one fruit card only
-B. one empty box
-C. one drink card instead of a vegetable
-D. one usable vegetable card
+**Kunci: A.** Kedua daftar sama pada carrots dan water. A mencantumkan rice, B mencantumkan beans.
 
-**Kunci: D.** Tambahan harus mengisi jenis yang kurang. Buah atau wadah baru tidak menggantikan kartu sayur yang disyaratkan.
+## 78. Sulit — ID 71454
 
-## 63. Sulit
+A fruit drink label in a word exercise lists water, orange and apple. It does not say how much of each. A picture shows two oranges and one apple. Which conclusion can the pupil make from the words alone?
 
-A food-card game needs one fruit card and one vegetable card for each of three groups. The box has four fruit cards and two vegetable cards, all usable. Cards may be passed out once and cannot be counted in two groups at the same time. No other cards are available yet.
+- **A.** Both orange and apple are listed, but their amounts are not given.
+- **B.** There are exactly two oranges for every apple in the drink.
+- **C.** The drink contains no apple because the label starts with water.
+- **D.** Water is the only ingredient, because its amount is not shown.
 
-How many fruit cards are left after giving one to each group?
+**Kunci: A.** Daftar menyebut dua jenis buah tetapi tidak menyatakan jumlah. Banyak gambar bukan data jumlah bahan.
 
-A. four
-B. two
-C. three
-D. one
+## 79. Sulit — ID 71456
 
-**Kunci: D.** Empat buah dikurangi tiga yang dibagikan menyisakan satu, tanpa menggandakan kartu yang sama.
+A food picture card shows soup in a bowl. The caption is “vegetable soup”, and the complete word list is “carrots, beans, water”. Which description includes both the food and the container without adding a new ingredient?
 
-## 64. Sulit
+- **A.** A plate of fish soup with carrots and water.
+- **B.** A bowl of soup with rice and beans only.
+- **C.** A glass of carrot juice with no water.
+- **D.** A bowl of vegetable soup with carrots, beans and water.
 
-A food-card game needs one fruit card and one vegetable card for each of three groups. The box has four fruit cards and two vegetable cards, all usable. Cards may be passed out once and cannot be counted in two groups at the same time. No other cards are available yet.
+**Kunci: D.** Bowl serta vegetable soup diberikan, dan daftar memuat carrots, beans, water; tidak perlu menambah fish atau rice.
 
-Why is “six usable cards means enough” not sufficient here?
+## 80. Sulit — ID 71458
 
-A. the required kinds matter as well as the total number
-B. every card is a vegetable
-C. groups need only empty boxes
-D. six can never be a total
+The teacher asks, “Name what the picture shows, then read the ingredient list.” A pupil sees an apple drawing and reads a list saying “apple, oats, water”. Which report clearly separates the picture and the written list?
 
-**Kunci: A.** Total enam sama dengan total kebutuhan, tetapi komposisinya empat buah/dua sayur berbeda dari tiga/tiga. Kecukupan perlu diperiksa per jenis.
+- **A.** The picture shows all three ingredients, so the list is not needed.
+- **B.** The picture shows an apple. The list names apple, oats and water.
+- **C.** The ingredient list shows only an apple, while the picture says oats and water.
+- **D.** The picture proves that the amounts of all three ingredients are equal.
 
-## 65. Sulit
+**Kunci: B.** Kunci menempatkan apple drawing sebagai informasi gambar dan tiga kata sebagai informasi daftar.
 
-A food-card game needs one fruit card and one vegetable card for each of three groups. The box has four fruit cards and two vegetable cards, all usable. Cards may be passed out once and cannot be counted in two groups at the same time. No other cards are available yet.
+## 81. Sulit — ID 71460
 
-What is the largest number of complete pairs possible with the original box?
+Four class task cards say: A, pupils wash their hands; B, the teacher checks the clean bowls; C, the teacher serves the snack after A and B; D, the pupils collect their bowls after C. A and B may happen in either order. Which order follows the rules?
 
-A. four
-B. three
-C. one
-D. two
+- **A.** A–C–B–D
+- **B.** D–A–B–C
+- **C.** B–A–C–D
+- **D.** B–C–D–A
 
-**Kunci: D.** Kartu sayur membatasi paling banyak dua pasangan, sementara buah cukup. Ketiga kelompok belum dapat memiliki pasangan penuh serentak.
+**Kunci: C.** A dan B wajib sebelum C; D setelah C. B–A–C–D memenuhi, urutan lainnya melanggar prasyarat.
 
-## 66. Sulit
+## 82. Sulit — ID 71462
 
-A pretend order starts with two apples and one bottle of water. The customer removes one apple and adds two bananas. The water order stays unchanged. Each apple costs 2 tokens, each banana 1 token, and the water bottle 3 tokens. The prices are only for this classroom game.
+The teacher says, “After you wash your hands and put your name card on the table, wait in your place.” Kim has washed her hands but has not put down her name card yet. What does the complete instruction tell her to do next?
 
-What is the final order?
+- **A.** Put down her name card, then wait in her place.
+- **B.** Wait in her place first and put down the card after the snack.
+- **C.** Take another pupil's name card and leave the table.
+- **D.** Wash again instead of putting down her name card.
 
-A. one apple, two bananas and one water bottle
-B. one banana and two water bottles
-C. three apples and no water
-D. two apples, two bananas and two bottles
+**Kunci: A.** Kim sudah menyelesaikan satu dari dua prasyarat. Kartu nama masih harus diletakkan sebelum menunggu sesuai instruksi.
 
-**Kunci: A.** Perubahan mengurangi apel menjadi satu, menambah dua pisang, serta mempertahankan botol air satu.
+## 83. Sulit — ID 71464
 
-## 67. Sulit
+The class habit chart says: “Put your empty wrapper in the bin, then wash your hands before returning to the desk.” A pupil puts the wrapper on the table, washes and returns to the desk. Which part of the chart has not been followed?
 
-A pretend order starts with two apples and one bottle of water. The customer removes one apple and adds two bananas. The water order stays unchanged. Each apple costs 2 tokens, each banana 1 token, and the water bottle 3 tokens. The prices are only for this classroom game.
+- **A.** Wash hands before returning to the desk.
+- **B.** Return to the desk after washing.
+- **C.** Put the empty wrapper in the bin before washing.
+- **D.** Finish the handwashing step.
 
-What is the final cost?
+**Kunci: C.** Pupil telah mencuci dan kembali setelahnya, tetapi wrapper ditaruh di meja, bukan bin seperti arahan.
 
-A. 7 tokens
-B. 11 tokens
-C. 5 tokens
-D. 9 tokens
+## 84. Sulit — ID 71466
 
-**Kunci: A.** Satu apel 2, dua pisang 2, air 3, sehingga total 2+2+3=7 token.
+The class plan says, “First read the menu card. Next choose the food words for the poster. Last, check the spelling with a partner.” The teacher asks the class to check spelling before putting the words on the poster but still read the menu first. Which order follows the new plan?
 
-## 68. Sulit
+- **A.** Choose the words, put them on the poster, then read the menu.
+- **B.** Check spelling before reading any words, then leave the poster blank.
+- **C.** Read the menu, choose the words, check the spelling, then put the words on the poster.
+- **D.** Read the menu, put words on the poster, then check spelling.
 
-A pretend order starts with two apples and one bottle of water. The customer removes one apple and adds two bananas. The water order stays unchanged. Each apple costs 2 tokens, each banana 1 token, and the water bottle 3 tokens. The prices are only for this classroom game.
+**Kunci: C.** Perintah baru menempatkan check sebelum penempelan, tetap setelah membaca dan memilih kata. Urutan kunci menjaga semua hubungan.
 
-How does the cost compare with the first order?
+## 85. Sulit — ID 71468
 
-A. it stays the same at 7 tokens
-B. it decreases by 3
-C. it increases by 2
-D. it becomes zero
+In a word activity, pupils may sort fruit cards (F) and drink cards (D) in either order. They must finish both before making a title (T). They show the poster (S) only after the title. How many complete orders of the four actions are allowed?
 
-**Kunci: A.** Pesanan awal dua apel 4 ditambah air 3 berjumlah 7. Apel yang dihapus bernilai 2, sama dengan dua pisang tambahan bernilai 2.
+- **A.** one
+- **B.** three
+- **C.** two
+- **D.** four
 
-## 69. Sulit
+**Kunci: C.** F dan D dapat bertukar; T selalu ketiga, S terakhir. Urutan FDTS dan DFTS memberikan dua pilihan.
 
-A pretend order starts with two apples and one bottle of water. The customer removes one apple and adds two bananas. The water order stays unchanged. Each apple costs 2 tokens, each banana 1 token, and the water bottle 3 tokens. The prices are only for this classroom game.
+## 86. Sulit — ID 71470
 
-Why is adding the two bananas without removing an apple wrong?
+Display A has four apple cards and two banana cards. Display B has two apple cards, two banana cards and two papaya cards. One papaya card is moved from B to A. Which note describes A afterwards?
 
-A. updates always mean additions only
-B. the first order had no apples
-C. the update has both a removal and an addition
-D. the water was removed
+- **A.** seven cards of three fruit kinds
+- **B.** seven cards of two fruit kinds
+- **C.** six cards of three fruit kinds
+- **D.** five cards of two fruit kinds
 
-**Kunci: C.** Pembaruan terdiri atas dua perubahan dan satu bagian tetap. Mencatat tambahan saja mengabaikan pengurangan apel.
+**Kunci: A.** A awal enam kartu dari dua jenis; menerima satu papaya menambah jumlah menjadi tujuh dan jenis menjadi tiga.
 
-## 70. Sulit
+## 87. Sulit — ID 71472
 
-A pretend order starts with two apples and one bottle of water. The customer removes one apple and adds two bananas. The water order stays unchanged. Each apple costs 2 tokens, each banana 1 token, and the water bottle 3 tokens. The prices are only for this classroom game.
+Two trays of word cards have fruit names. A contains apple, banana and papaya. B contains banana, papaya and mango. Which fruit names appear in both trays?
 
-Which receipt keeps the unchanged part?
+- **A.** apple and mango
+- **B.** banana and papaya
+- **C.** apple and banana
+- **D.** papaya and mango
 
-A. water: removed, 0 tokens
-B. water: one apple, 2 tokens
-C. water: two bottles, 6 tokens
-D. water: one bottle, 3 tokens
+**Kunci: B.** Irisan daftar A dan B adalah banana dan papaya. Apple hanya A, mango hanya B.
 
-**Kunci: D.** Air tidak berubah dari satu botol dan harga tiga token. Salinan harus mempertahankan benda, jumlah dan biayanya.
+## 88. Sulit — ID 71474
 
-## 71. Sulit
+A has five banana cards and three apple cards. B has two banana cards and four apple cards. Two banana cards move from A to B, then one apple card moves from B to A. Which final count is right?
 
-Three trays have labels. P says “for today's activity”, Q “saved for tomorrow”, R “ask the teacher first”. The teacher says, “For today's task, use only P. The food is already checked and I will serve it.” A pupil sees more pieces on Q than on P.
+- **A.** A has three banana and four apple cards; B has four banana and three apple cards.
+- **B.** A has seven banana and two apple cards; B has no banana cards.
+- **C.** A has three banana and three apple cards; B has four banana and four apple cards.
+- **D.** Both have five banana cards and three apple cards.
 
-Which tray is permitted for today's task?
+**Kunci: A.** A: banana 5−2=3, apple 3+1=4. B: banana 2+2=4, apple 4−1=3.
 
-A. P
-B. Q
-C. any tray with more pieces
-D. R without asking
+## 89. Sulit — ID 71476
 
-**Kunci: A.** Instruksi khusus membatasi pemakaian pada P. Jumlah lebih banyak pada Q tidak mengubah label dan izin tugas hari ini.
+Three boxes hold word cards: A, apple and rice; B, apple and water; C, apple, water and rice. How often do APPLE and WATER appear in the three boxes?
 
-## 72. Sulit
+- **A.** Water appears in every box; apple appears in exactly two.
+- **B.** Apple appears in every box; water appears in exactly two.
+- **C.** Apple appears in two boxes; water appears in just one.
+- **D.** Apple appears in just one box; water appears in exactly two.
 
-Three trays have labels. P says “for today's activity”, Q “saved for tomorrow”, R “ask the teacher first”. The teacher says, “For today's task, use only P. The food is already checked and I will serve it.” A pupil sees more pieces on Q than on P.
+**Kunci: B.** Apple terdapat pada A, B, dan C. Water hanya pada B dan C. Jadi apple muncul pada semua kotak, water tepat dua.
 
-Why is choosing Q just because it has more pieces not enough?
+## 90. Sulit — ID 71478
 
-A. all large trays are always unsafe
-B. tomorrow means today
-C. quantity does not replace the stated permission and day
-D. Q has no label
+Each poster needs at least two different fruit names and exactly four food-word cards in all. A has two apple and two banana cards; B has four apple cards; C has one apple, one papaya and three grape cards. Which poster already meets both rules?
 
-**Kunci: C.** Rencana menyatakan fungsi serta waktu pemakaian. Keunggulan jumlah tidak menghapus batas yang diberikan guru.
+- **A.** Posters A and B.
+- **B.** Posters A and C.
+- **C.** Poster A only.
+- **D.** All three posters.
 
-## 73. Sulit
+**Kunci: C.** A empat kartu dari dua jenis. B empat tetapi satu jenis, C lima kartu meskipun punya tiga jenis. Hanya A.
 
-Three trays have labels. P says “for today's activity”, Q “saved for tomorrow”, R “ask the teacher first”. The teacher says, “For today's task, use only P. The food is already checked and I will serve it.” A pupil sees more pieces on Q than on P.
+## 91. Sulit — ID 71480
 
-Which conclusion is not supported by R's label alone?
+There are five pupils. Every pupil has a cup of water. Only Lina and Jo have an apple card. Kai does not have an apple card. Which statement must be true?
 
-A. Everything on R is ready for pupils to take without asking.
-B. R is not simply the same label as P.
-C. R has a condition before use.
-D. R tells pupils to ask first.
+- **A.** Kai has neither water nor an apple card.
+- **B.** Only Lina and Jo have water.
+- **C.** Every pupil has an apple card.
+- **D.** Kai has water, but no apple card.
 
-**Kunci: A.** Ask first tidak menyatakan bebas mengambil. Label juga tidak memberi rincian lebih jauh tentang isi atau kesiapan semua benda.
+**Kunci: D.** Every mencakup Kai untuk air, sedangkan apple card hanya Lina dan Jo, juga eksplisit Kai tidak punya.
 
-## 74. Sulit
+## 92. Sulit — ID 71482
 
-Three trays have labels. P says “for today's activity”, Q “saved for tomorrow”, R “ask the teacher first”. The teacher says, “For today's task, use only P. The food is already checked and I will serve it.” A pupil sees more pieces on Q than on P.
+Four pupils take part in a word game. Exactly two choose an apple card. Nina is one of them, and Sam chooses a banana card instead. The others are Leo and Kim. What can we say about Leo and Kim?
 
-Who serves the food according to the teacher's instruction?
+- **A.** Both choose apple cards.
+- **B.** Exactly one of them chooses an apple card.
+- **C.** Neither chooses an apple card.
+- **D.** Both choose banana cards.
 
-A. pupils taking from every tray alone
-B. the person with the most pieces
-C. the teacher
-D. no one
+**Kunci: B.** Dari dua apple, satu sudah Nina. Sam bukan apple, sehingga tepat satu dari Leo dan Kim adalah pemilih apple yang tersisa.
 
-**Kunci: C.** Guru menyatakan I will serve it, sehingga tugas penyajian ada pada guru dalam cerita.
+## 93. Sulit — ID 71484
 
-## 75. Sulit
+Each of six pupils receives exactly one drink-word card. Three receive water cards and two receive milk cards. The remaining cards say JUICE. Which sentence follows?
 
-Three trays have labels. P says “for today's activity”, Q “saved for tomorrow”, R “ask the teacher first”. The teacher says, “For today's task, use only P. The food is already checked and I will serve it.” A pupil sees more pieces on Q than on P.
+- **A.** Some pupils receive both water and milk cards.
+- **B.** One pupil receives a juice card.
+- **C.** Every pupil receives a water card.
+- **D.** No pupil receives a juice card.
 
-Which message to a friend follows the instructions?
+**Kunci: B.** Kartu tunggal per murid, sehingga 6−3−2=1 menerima juice.
 
-A. Use P for this task; the teacher will serve it.
-B. Use Q because it has more.
-C. All labels mean use today.
-D. Take R without asking.
+## 94. Sulit — ID 71486
 
-**Kunci: A.** Pesan mempertahankan izin P serta cara penyajian. Tiga pilihan lain mengubah label atau meniadakan syarat.
+The note says, “Only Ben brings a banana. Everyone brings water. Three pupils, including Ben, bring bread.” Which sentence is certainly true about Ben?
 
-## 76. Sulit
+- **A.** Ben brings a banana, water and bread.
+- **B.** Ben brings only a banana and nothing else.
+- **C.** Ben brings bread but no water.
+- **D.** Ben does not bring bread because he brings a banana.
 
-A banana is drawn on a snack box. Lina can see the picture, but she has not read its label. Her parent has not checked the contents. Lina asks what the picture shows.
+**Kunci: A.** Only Ben membatasi siapa yang membawa pisang, bukan semua barang Ben. Everyone mencakup Ben untuk air; bread juga menyebut Ben.
 
-What can be said directly about the picture?
+## 95. Sulit — ID 71488
 
-A. It proves every child may eat the snack.
-B. It gives the complete ingredients.
-C. It proves the whole snack is only banana.
-D. It shows a banana.
+Five pupils each select one fruit card. Some select mango and some select apple. Only these two kinds are available. Two pupils are known to select mango, but the other three choices have not been read. Which statement must be true?
 
-**Kunci: D.** Objek gambar dapat dikenali, tetapi gambar tidak menjadi daftar isi atau penilaian kesesuaian makanan untuk individu.
+- **A.** Exactly two select mango and exactly three select apple.
+- **B.** All five select mango.
+- **C.** Nobody selects apple.
+- **D.** At least two pupils select mango and at least one selects apple.
 
-## 77. Sulit
+**Kunci: D.** Dua pilihan mango telah diketahui. Some select apple memastikan setidaknya satu apple, tetapi tiga sisanya belum semuanya diketahui, jadi jumlah tepat belum pasti.
 
-A banana is drawn on a snack box. Lina can see the picture, but she has not read its label. Her parent has not checked the contents. Lina asks what the picture shows.
+## 96. Sulit — ID 71490
 
-Which question needs information beyond the picture?
+Host: “Would you like one cup of water or one cup of milk?”
+Ria: “Milk, please.”
+Host: “With a straw?”
+Ria: “No straw, thanks.”
+Which order has been confirmed?
 
-A. What are all the ingredients?
-B. What fruit is drawn?
-C. Is there a picture on the box?
-D. Does the described picture show a banana?
+- **A.** one cup of milk, no straw
+- **B.** one cup of water with a straw
+- **C.** two cups of milk and a straw
+- **D.** one cup of water, no straw
 
-**Kunci: A.** Daftar bahan lengkap belum dibaca, sehingga seluruh bahan tidak dapat diketahui dari satu gambar.
+**Kunci: A.** Ria memilih milk, menyetujui tawaran satu cup, serta menolak straw secara khusus.
 
-## 78. Sulit
+## 97. Sulit — ID 71492
 
-A banana is drawn on a snack box. Lina can see the picture, but she has not read its label. Her parent has not checked the contents. Lina asks what the picture shows.
+“Would you like apples or pears?” asks the helper. Hana says, “Pears, please.” The helper asks, “Two pears?” Hana answers “Yes, please.” What exactly does the final yes confirm?
 
-What should happen before treating the box as checked for that child's food choice?
+- **A.** the number of pears, not a change to apples
+- **B.** that she wants both apples and pears
+- **C.** that she dislikes all apples forever
+- **D.** that she wants two apples instead
 
-A. a parent checks the relevant food information
-B. the pupil guesses from the colour
-C. the banana drawing is made larger
-D. the picture is counted twice
+**Kunci: A.** Yes merespons Two pears? dan mengonfirmasi jumlah dua pir. Tidak mengubah pilihan buah.
 
-**Kunci: A.** Konteks membedakan tugas bahasa dengan penentuan pilihan makanan individu. Pemeriksaan orang tua tidak digantikan tebakan gambar.
+## 98. Sulit — ID 71494
 
-## 79. Sulit
+A customer asks for two bowls of soup and one spoon. The server asks, “One spoon for each bowl?” The customer replies, “Yes, please.” Which correction resolves the original order?
 
-A banana is drawn on a snack box. Lina can see the picture, but she has not read its label. Her parent has not checked the contents. Lina asks what the picture shows.
+- **A.** one bowl of soup and two spoons
+- **B.** two bowls of soup and one spoon
+- **C.** one bowl of soup and one spoon
+- **D.** two bowls of soup and two spoons
 
-Which caption avoids adding an unsupported ingredient claim?
+**Kunci: D.** Masing-masing dari dua bowl mendapat satu spoon; persetujuan terakhir berarti perlu dua spoon, bukan satu.
 
-A. This snack contains only banana.
-B. All ingredients are shown in one drawing.
-C. Every snack with a banana picture is identical.
-D. Banana picture on the box; contents not yet checked.
+## 99. Sulit — ID 71496
 
-**Kunci: D.** Caption pertama menjaga hal yang terlihat serta hal yang belum diketahui tanpa memindahkan gambar menjadi kepastian isi.
+Tom says, “I usually like apples and bananas. Today I'd like bananas, not apples. A glass of water, please.” Which note keeps both his usual likes and today's order correct?
 
-## 80. Sulit
+- **A.** Tom usually dislikes apples, and today he wants only apples.
+- **B.** Tom asks for both fruits today because he usually likes both.
+- **C.** Tom wants water today, so he never likes fruit.
+- **D.** Tom usually likes both fruits; today he wants bananas and water.
 
-A banana is drawn on a snack box. Lina can see the picture, but she has not read its label. Her parent has not checked the contents. Lina asks what the picture shows.
+**Kunci: D.** Usually menyatakan kebiasaan/kesukaan umum, today menyatakan pesanan kini. Pilihan hari ini bananas dan water.
 
-Why is “not yet checked” different from “proved unsafe”?
+## 100. Sulit — ID 71498
 
-A. unchecked food must be tested by the pupil alone
-B. one is missing information, the other would need evidence of a problem
-C. both always mean the same thing
-D. a missing check proves the snack has no ingredients
+Mia asks for two fruit cards: an apple and a pear. She changes her mind: “A banana instead of the pear, please.” She also asks for a drink-word card but has not chosen which one. What should the helper write?
 
-**Kunci: B.** Belum diperiksa menyatakan status informasi. Itu tidak otomatis menjadi bukti bahaya tertentu atau izin mencoba sendiri.
+- **A.** apple, banana; ask which drink card Mia wants
+- **B.** apple, pear; choose water without asking
+- **C.** apple, pear, banana; no drink card
+- **D.** banana, banana; choose milk without asking
 
-## 81. Sulit
-
-Four story cards describe a supervised fruit activity. A: The teacher cuts the checked fruit. B: Pupils wash their hands, and the teacher checks that the clean bowls are ready. C: After both A and B are complete, the teacher puts the cut fruit into the ready bowls. D: Pupils receive the served bowls after C. A and B may happen in either order; no pupil uses a knife.
-
-Which sequence follows every stated condition?
-
-A. D–B–A–C
-B. A–C–B–D
-C. A–B–C–D
-D. B–C–D–A
-
-**Kunci: C.** C menunggu buah dipotong serta persiapan B, D sesudah C. Urutan pertama memenuhi kedua prasyarat tanpa tugas pisau bagi murid.
-
-## 82. Sulit
-
-Four story cards describe a supervised fruit activity. A: The teacher cuts the checked fruit. B: Pupils wash their hands, and the teacher checks that the clean bowls are ready. C: After both A and B are complete, the teacher puts the cut fruit into the ready bowls. D: Pupils receive the served bowls after C. A and B may happen in either order; no pupil uses a knife.
-
-Which other sequence also follows the conditions?
-
-A. B–A–C–D
-B. A–D–B–C
-C. C–A–B–D
-D. B–C–A–D
-
-**Kunci: A.** A dan B boleh bertukar, sedangkan keduanya harus mendahului C dan C mendahului D. Jadi B–A–C–D juga sah.
-
-## 83. Sulit
-
-Four story cards describe a supervised fruit activity. A: The teacher cuts the checked fruit. B: Pupils wash their hands, and the teacher checks that the clean bowls are ready. C: After both A and B are complete, the teacher puts the cut fruit into the ready bowls. D: Pupils receive the served bowls after C. A and B may happen in either order; no pupil uses a knife.
-
-Why is A–C–B–D not allowed?
-
-A. pupils must cut the fruit instead
-B. A must always be last
-C. C is placed before the handwashing and bowl preparation in B
-D. D must be first
-
-**Kunci: C.** Masalah urutan tersebut adalah C terjadi sebelum salah satu persiapan yang diwajibkan, bukan ketentuan urutan A/B yang sebenarnya fleksibel.
-
-## 84. Sulit
-
-Four story cards describe a supervised fruit activity. A: The teacher cuts the checked fruit. B: Pupils wash their hands, and the teacher checks that the clean bowls are ready. C: After both A and B are complete, the teacher puts the cut fruit into the ready bowls. D: Pupils receive the served bowls after C. A and B may happen in either order; no pupil uses a knife.
-
-Who uses the cutting role in the story?
-
-A. the person who dislikes fruit
-B. the pupil who finishes first
-C. the teacher
-D. every pupil alone
-
-**Kunci: C.** Peran pemotongan diberikan pada guru dan konteks secara tegas tidak menugaskan murid memakai pisau.
-
-## 85. Sulit
-
-Four story cards describe a supervised fruit activity. A: The teacher cuts the checked fruit. B: Pupils wash their hands, and the teacher checks that the clean bowls are ready. C: After both A and B are complete, the teacher puts the cut fruit into the ready bowls. D: Pupils receive the served bowls after C. A and B may happen in either order; no pupil uses a knife.
-
-How many full orders use A/B once each before C, then D?
-
-A. four
-B. three
-C. two
-D. one
-
-**Kunci: C.** Dua tempat awal diisi A/B dalam dua susunan. C serta D tetap pada dua tempat akhir sehingga hanya dua urutan lengkap.
-
-## 86. Sulit
-
-Two snack displays are used for a language comparison. A has six apple pieces, all from the same kind of fruit. B has two apple pieces, two banana pieces and two papaya pieces. Both have six pieces. The class compares the number of pieces with the number of fruit kinds.
-
-Which note separates the two measures?
-
-A. both have six pieces; A has one kind, B three kinds
-B. A has six kinds and B three pieces
-C. both have six kinds
-D. A has fewer pieces because it has one kind
-
-**Kunci: A.** Jumlah potongan berbeda dari jumlah jenis. Kedua total potongan sama, tetapi ragam jenis berbeda.
-
-## 87. Sulit
-
-Two snack displays are used for a language comparison. A has six apple pieces, all from the same kind of fruit. B has two apple pieces, two banana pieces and two papaya pieces. Both have six pieces. The class compares the number of pieces with the number of fruit kinds.
-
-How many fruit kinds are named in B?
-
-A. six
-B. three
-C. two
-D. four
-
-**Kunci: B.** Jenis B ialah apple, banana, papaya; pengulangan dua potong tiap jenis tidak menambah jenis baru.
-
-## 88. Sulit
-
-Two snack displays are used for a language comparison. A has six apple pieces, all from the same kind of fruit. B has two apple pieces, two banana pieces and two papaya pieces. Both have six pieces. The class compares the number of pieces with the number of fruit kinds.
-
-If one banana piece is moved from B to A, what happens to the total pieces across both displays?
-
-A. it stays twelve
-B. it becomes thirteen
-C. it becomes eleven
-D. it becomes six
-
-**Kunci: A.** Pemindahan tidak menambah atau menghapus potongan. Enam ditambah enam tetap dua belas untuk keseluruhan.
-
-## 89. Sulit
-
-Two snack displays are used for a language comparison. A has six apple pieces, all from the same kind of fruit. B has two apple pieces, two banana pieces and two papaya pieces. Both have six pieces. The class compares the number of pieces with the number of fruit kinds.
-
-After that move, how many kinds are in A?
-
-A. one
-B. two
-C. six
-D. three
-
-**Kunci: B.** A semula hanya apel. Satu pisang memperkenalkan jenis kedua, meskipun jumlah potongan tidak sama dengan jumlah jenis.
-
-## 90. Sulit
-
-Two snack displays are used for a language comparison. A has six apple pieces, all from the same kind of fruit. B has two apple pieces, two banana pieces and two papaya pieces. Both have six pieces. The class compares the number of pieces with the number of fruit kinds.
-
-What claim goes beyond this task's evidence?
-
-A. A starts with one fruit kind.
-B. A and B start with six pieces each.
-C. B is the correct personal diet for every child.
-D. B starts with three fruit kinds.
-
-**Kunci: C.** Pengelompokan bahasa tidak menentukan diet individu seluruh anak. Tiga klaim lain adalah data kategori yang disebut.
-
-## 91. Sulit
-
-Four pupils bring their lunch. Every pupil brings water. Some pupils bring apples. Only Ben brings a banana. Kim does not bring an apple. The note does not list every item in each lunch box.
-
-Does Kim bring water according to the note?
-
-A. Water is not mentioned.
-B. The note says only Ben has water.
-C. No, Kim brings no apple.
-D. Yes, every pupil brings water.
-
-**Kunci: D.** Every mencakup semua empat murid termasuk Kim. Keterangan Kim tidak membawa apel tidak meniadakan keterangan tentang air.
-
-## 92. Sulit
-
-Four pupils bring their lunch. Every pupil brings water. Some pupils bring apples. Only Ben brings a banana. Kim does not bring an apple. The note does not list every item in each lunch box.
-
-Who is stated to bring a banana?
-
-A. every pupil
-B. Ben only
-C. Kim only
-D. no one
-
-**Kunci: B.** Only Ben membatasi pembawa pisang pada Ben. Itu berbeda dari kalimat every tentang air.
-
-## 93. Sulit
-
-Four pupils bring their lunch. Every pupil brings water. Some pupils bring apples. Only Ben brings a banana. Kim does not bring an apple. The note does not list every item in each lunch box.
-
-Which claim is contradicted by the note?
-
-A. Ben brings a banana.
-B. Every pupil brings an apple.
-C. Every pupil brings water.
-D. Kim does not bring an apple.
-
-**Kunci: B.** Keterangan Kim tidak membawa apel menjadi bukti yang menolak klaim semua membawa apel.
-
-## 94. Sulit
-
-Four pupils bring their lunch. Every pupil brings water. Some pupils bring apples. Only Ben brings a banana. Kim does not bring an apple. The note does not list every item in each lunch box.
-
-Which detail is not exactly stated?
-
-A. the number of pupils who bring apples
-B. that Ben brings a banana
-C. the number of pupils in the group
-D. that Kim brings water
-
-**Kunci: A.** Some tidak memberi jumlah tepat pembawa apel. Anggota empat dan cakupan water sudah diketahui, sementara hanya satu pengecualian apel disebut.
-
-## 95. Sulit
-
-Four pupils bring their lunch. Every pupil brings water. Some pupils bring apples. Only Ben brings a banana. Kim does not bring an apple. The note does not list every item in each lunch box.
-
-Does Only Ben brings a banana mean Ben brings no other food?
-
-A. Yes, only always removes every other food.
-B. Yes, Ben does not bring water.
-C. No, because Ben never brings a banana.
-D. No, it limits who brings a banana, not all of Ben's food.
-
-**Kunci: D.** Letak only membatasi orang yang membawa pisang. Ben tetap termasuk every pupil yang membawa air; daftar makanan lain tidak lengkap.
-
-## 96. Sulit
-
-The host asks, “Would you like water or orange juice?” Hana says, “Water, please.” The host asks, “One glass?” Hana replies, “Yes, thank you.” She receives one glass of water. The conversation gives her choice now, not a list of every drink she likes.
-
-Which order is confirmed by the whole conversation?
-
-A. one glass of water
-B. water and juice for every visitor
-C. one bottle of orange juice
-D. two glasses of juice
-
-**Kunci: A.** Jenis minuman dipilih water dan jumlah dikonfirmasi one glass. Kedua rincian perlu dibaca bersama.
-
-## 97. Sulit
-
-The host asks, “Would you like water or orange juice?” Hana says, “Water, please.” The host asks, “One glass?” Hana replies, “Yes, thank you.” She receives one glass of water. The conversation gives her choice now, not a list of every drink she likes.
-
-What does Hana's Yes confirm in its immediate context?
-
-A. one glass
-B. that she never likes any juice
-C. a change to orange juice
-D. two drinks for everyone
-
-**Kunci: A.** Yes menjawab pertanyaan terakhir One glass, bukan membenarkan klaim lain yang tidak ditanyakan.
-
-## 98. Sulit
-
-The host asks, “Would you like water or orange juice?” Hana says, “Water, please.” The host asks, “One glass?” Hana replies, “Yes, thank you.” She receives one glass of water. The conversation gives her choice now, not a list of every drink she likes.
-
-Why does choosing water not prove that Hana dislikes orange juice?
-
-A. she actually ordered orange juice
-B. all people like the same drinks
-C. the host offered no choice
-D. one present choice does not list all likes and dislikes
-
-**Kunci: D.** Konteks membatasi percakapan pada pilihan saat itu, sehingga penolakan semua waktu atau kesukaan lengkap belum diketahui.
-
-## 99. Sulit
-
-The host asks, “Would you like water or orange juice?” Hana says, “Water, please.” The host asks, “One glass?” Hana replies, “Yes, thank you.” She receives one glass of water. The conversation gives her choice now, not a list of every drink she likes.
-
-Which spoken response would accurately deliver the confirmed order?
-
-A. Here is water for every guest.
-B. You asked for no drink.
-C. Here are your two orange juices.
-D. Here is your glass of water.
-
-**Kunci: D.** Respons pertama mempertahankan benda serta jumlah yang disepakati dan tidak memperluas penerima menjadi semua tamu.
-
-## 100. Sulit
-
-The host asks, “Would you like water or orange juice?” Hana says, “Water, please.” The host asks, “One glass?” Hana replies, “Yes, thank you.” She receives one glass of water. The conversation gives her choice now, not a list of every drink she likes.
-
-Which new question would ask for information not already settled?
-
-A. Would you like anything to eat?
-B. Did the host ask about one glass?
-C. Did you choose water?
-D. Did you receive water?
-
-**Kunci: A.** Percakapan belum membahas makanan. Tiga pertanyaan lain merujuk pilihan, pertanyaan atau pemberian minuman yang sudah tercatat.
+**Kunci: A.** Instead of berarti banana menggantikan pear, apple tetap. Jenis drink belum dipilih, sehingga perlu ditanyakan.

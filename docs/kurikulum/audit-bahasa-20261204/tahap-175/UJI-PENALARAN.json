@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: finite paper allocation, priorities, equality, evidence and arithmetic",
+  "plan_sha256": "4777f4f88fb5d3f4d77ab30dfc2d5c1c0c1a5a4f31e81f68061ea06a338b8765",
+  "checks": [
+    {
+      "number": 61,
+      "id": 61762,
+      "key": "C",
+      "answer": "A, A, B",
+      "reason": "Minimum card count, alphabetical ties recomputed each card."
+    },
+    {
+      "number": 62,
+      "id": 61764,
+      "key": "C",
+      "answer": "4 label: C,A,B,C",
+      "reason": "Exactly three of each needs nine total; four more from five."
+    },
+    {
+      "number": 63,
+      "id": 61766,
+      "key": "C",
+      "answer": "D,B,D,C",
+      "reason": "Add D2, B1, C1 while no adjacent identical labels."
+    },
+    {
+      "number": 64,
+      "id": 61768,
+      "key": "A",
+      "answer": "15",
+      "reason": "Four story sections3 pages each; three separator pages."
+    },
+    {
+      "number": 65,
+      "id": 61770,
+      "key": "D",
+      "answer": "2 paket, biaya 4 koin, sisa 1 lembar",
+      "reason": "Need8; stock3; packs of3, min2; cost4, remaining1."
+    },
+    {
+      "number": 66,
+      "id": 61772,
+      "key": "D",
+      "answer": "R, total 9 koin",
+      "reason": "{'P': 10, 'Q': 12, 'R': 9}"
+    },
+    {
+      "number": 67,
+      "id": 61774,
+      "key": "A",
+      "answer": "2",
+      "reason": "Two surplus cards from A to B/C, one each."
+    },
+    {
+      "number": 68,
+      "id": 61776,
+      "key": "A",
+      "answer": "A kekurangan satu, meski jumlah dibagi rata.",
+      "reason": "Equal three fails A need4, despite total matching."
+    },
+    {
+      "number": 69,
+      "id": 61778,
+      "key": "D",
+      "answer": "R, sisa 2 kartu",
+      "reason": "Must at least2 each, then maximize remaining."
+    },
+    {
+      "number": 70,
+      "id": 61780,
+      "key": "B",
+      "answer": "1 B dan 2 C, total 3",
+      "reason": "Equal entry counts with additions only; target3,3,3."
+    },
+    {
+      "number": 71,
+      "id": 61782,
+      "key": "C",
+      "answer": "P",
+      "reason": "Filter understood by all; then smallest new sheet count takes precedence."
+    },
+    {
+      "number": 72,
+      "id": 61784,
+      "key": "D",
+      "answer": "Tidak, kurang satu kartu.",
+      "reason": "Three distinct whole-card needs, two available."
+    },
+    {
+      "number": 73,
+      "id": 61786,
+      "key": "A",
+      "answer": "A 3, B 3",
+      "reason": "Remove one duplicate A, add one valid A."
+    },
+    {
+      "number": 74,
+      "id": 61788,
+      "key": "D",
+      "answer": "Huruf besar untuk A/B, biasa untuk C/D.",
+      "reason": "Two large-size print copies reserved for A/B stated needs; regular copies for C/D."
+    },
+    {
+      "number": 75,
+      "id": 61790,
+      "key": "C",
+      "answer": "Belum tentu; kebutuhan format harus dipenuhi lebih dahulu.",
+      "reason": "Equal random allocation need not meet already known format requirement."
+    },
+    {
+      "number": 76,
+      "id": 61792,
+      "key": "B",
+      "answer": "dua paket P, 4 alat, 8 koin",
+      "reason": "[(2, 0, 4, 8)]"
+    },
+    {
+      "number": 77,
+      "id": 61794,
+      "key": "C",
+      "answer": "C menggambar, A menulis, B menata",
+      "reason": "[('T', 'N', 'G')]"
+    },
+    {
+      "number": 78,
+      "id": 61796,
+      "key": "D",
+      "answer": "2",
+      "reason": "Three sections4 pages, two separators2 pages, remaining2."
+    },
+    {
+      "number": 79,
+      "id": 61798,
+      "key": "C",
+      "answer": "Satu, ubah salah satu A menjadi C.",
+      "reason": "One beginning label change corrects frequencies A2 B1 C0."
+    },
+    {
+      "number": 80,
+      "id": 61800,
+      "key": "D",
+      "answer": "Q, karena formatnya dapat dipahami semua.",
+      "reason": "Given Q meets readability needs; P fails mandatory criterion, fewer pages not sufficient."
+    },
+    {
+      "number": 81,
+      "id": 61802,
+      "key": "C",
+      "answer": "3, 5, 4",
+      "reason": "Needs9; one extra each in C,A,B order."
+    },
+    {
+      "number": 82,
+      "id": 61804,
+      "key": "A",
+      "answer": "C,A,C,B",
+      "reason": "First C, one A, one B, two C, no adjacent repeats."
+    },
+    {
+      "number": 83,
+      "id": 61806,
+      "key": "D",
+      "answer": "4, 3, 3",
+      "reason": "Remaining four labels ABCA, counts as stated."
+    },
+    {
+      "number": 84,
+      "id": 61808,
+      "key": "B",
+      "answer": "B dan C pernah menerima kartu.",
+      "reason": "A always highest, rule has no guarantee for others."
+    },
+    {
+      "number": 85,
+      "id": 61810,
+      "key": "B",
+      "answer": "A,C,D,B",
+      "reason": "A third before C/D second violates immediately; other listed orders start with C or D."
+    },
+    {
+      "number": 86,
+      "id": 61812,
+      "key": "B",
+      "answer": "1 rencana, P",
+      "reason": "['P']"
+    },
+    {
+      "number": 87,
+      "id": 61814,
+      "key": "A",
+      "answer": "2",
+      "reason": "11 content pages +6 separators=17, available15."
+    },
+    {
+      "number": 88,
+      "id": 61816,
+      "key": "B",
+      "answer": "1 lembar utuh",
+      "reason": "Six whole sheets needed, five whole sheets; half pieces not accepted."
+    },
+    {
+      "number": 89,
+      "id": 61818,
+      "key": "C",
+      "answer": "A lalu B",
+      "reason": "Remove duplicated4,5 then add to minimum, ties A before B."
+    },
+    {
+      "number": 90,
+      "id": 61820,
+      "key": "B",
+      "answer": "C",
+      "reason": "Initially unserved B/C, C lower request number."
+    },
+    {
+      "number": 91,
+      "id": 61822,
+      "key": "D",
+      "answer": "Q tidak memenuhi syarat pertama, P satu-satunya calon yang lolos.",
+      "reason": "P gives all min1; Q leaves C0; secondary data cannot make Q eligible."
+    },
+    {
+      "number": 92,
+      "id": 61824,
+      "key": "C",
+      "answer": "A menjadi Q",
+      "reason": "[['Q', 'R', 'P']]"
+    },
+    {
+      "number": 93,
+      "id": 61826,
+      "key": "B",
+      "answer": "keduanya 7 koin dan menyisakan 2",
+      "reason": "Include required extra cost, both7."
+    },
+    {
+      "number": 94,
+      "id": 61828,
+      "key": "D",
+      "answer": "satu P dan satu Q: 6 pensil, 8 koin",
+      "reason": "Min cost among satisfying combinations, 8."
+    },
+    {
+      "number": 95,
+      "id": 61830,
+      "key": "A",
+      "answer": "Q",
+      "reason": "Mandatory readability, then max useful topics, then lowest cost."
+    },
+    {
+      "number": 96,
+      "id": 61832,
+      "key": "A",
+      "answer": "2,2,2",
+      "reason": "All sum6, only first meets both conditions."
+    },
+    {
+      "number": 97,
+      "id": 61834,
+      "key": "A",
+      "answer": "5 petak",
+      "reason": "Static equal total strips each sum5, possible3+2 on both."
+    },
+    {
+      "number": 98,
+      "id": 61836,
+      "key": "D",
+      "answer": "Q",
+      "reason": "Filter by mandatory safety, then score7 vs6."
+    },
+    {
+      "number": 99,
+      "id": 61838,
+      "key": "D",
+      "answer": "A lalu B",
+      "reason": "Each label receives one extra before repeats, lexical tie-break."
+    },
+    {
+      "number": 100,
+      "id": 61840,
+      "key": "A",
+      "answer": "Rencana sudah memenuhi seluruh syarat wajib.",
+      "reason": "Readability for all unknown; approval and material savings do not establish missing condition."
+    }
+  ]
+}

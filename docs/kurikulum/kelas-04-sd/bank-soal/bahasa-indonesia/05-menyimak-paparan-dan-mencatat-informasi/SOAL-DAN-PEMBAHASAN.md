@@ -1,1203 +1,1203 @@
-# Menyimak paparan dan mencatat informasi — kelas 4 SD
+# Menyimak paparan dan mencatat informasi — revisi bahasa 4 Desember 2026
 
-[Transkrip untuk pemeriksa](TRANSKRIP-PAPARAN.md).
+Putar rekaman asli sebelum menjawab. Dua puluh rekaman dipertahankan sesuai sumber; transkrip sumber tersedia terpisah untuk penelaah.
 
-## 1. Mudah
+## 1. Mudah — ID 70140
 
-Karya apa yang dipamerkan?
+Kelompok seni membuka pameran karya berbahan apa?
 [Putar paparan](rekaman/ea3fe2009c9dbb9aa181fb183122244aa84e9ae297e37b24dee4f777e1c6a95a.mp3)
 
-A. lukisan pada kaca
-B. patung batu
-C. karya tanah liat
-D. karya kertas
+- **A.** tanah liat
+- **B.** kayu
+- **C.** kain
+- **D.** kertas
 
-**Kunci: D.** Paparan menyebut pameran karya kertas.
+**Kunci: D.** Pembicara mengumumkan pameran karya kertas oleh kelompok seni.
 
-## 2. Mudah
+## 2. Mudah — ID 70142
 
-Pameran berlangsung di mana?
+Di ruangan manakah pengunjung akan melihat karya seni itu?
 [Putar paparan](rekaman/ea3fe2009c9dbb9aa181fb183122244aa84e9ae297e37b24dee4f777e1c6a95a.mp3)
 
-A. ruang perpustakaan
-B. halaman kantor
-C. aula sekolah
-D. teras rumah
+- **A.** perpustakaan sekolah
+- **B.** halaman sekolah
+- **C.** aula sekolah
+- **D.** ruang kelas
 
-**Kunci: C.** Lokasi pameran ialah aula sekolah.
+**Kunci: C.** Aula sekolah disebut sebagai tempat pameran.
 
-## 3. Mudah
+## 3. Mudah — ID 70144
 
-Pada hari apa pameran dibuka?
+Hari yang perlu dicatat pada kalender kunjungan pameran ialah ... .
 [Putar paparan](rekaman/ea3fe2009c9dbb9aa181fb183122244aa84e9ae297e37b24dee4f777e1c6a95a.mp3)
 
-A. Minggu
-B. Jumat
-C. Senin
-D. Rabu
+- **A.** Selasa
+- **B.** Kamis
+- **C.** Jumat
+- **D.** Rabu
 
-**Kunci: D.** Hari Rabu disebut pada awal paparan.
+**Kunci: D.** Pameran karya kertas dijadwalkan pada hari Rabu.
 
-## 4. Mudah
+## 4. Mudah — ID 70146
 
-Kapan pameran dimulai?
+Acara dimulai setelah kegiatan apa?
 [Putar paparan](rekaman/ea3fe2009c9dbb9aa181fb183122244aa84e9ae297e37b24dee4f777e1c6a95a.mp3)
 
-A. sesudah sekolah tutup
-B. sebelum pelajaran pagi
-C. sebelum hari Rabu
-D. setelah istirahat pertama
+- **A.** pelajaran terakhir
+- **B.** istirahat kedua
+- **C.** upacara pagi
+- **D.** istirahat pertama
 
-**Kunci: D.** Waktu mulai dinyatakan sesudah istirahat pertama.
+**Kunci: D.** Paparan menyatakan pembukaan sesudah istirahat pertama, bukan setelah sekolah selesai.
 
-## 5. Mudah
+## 5. Mudah — ID 70148
 
-Bagaimana pengunjung masuk ke pameran?
+Pintu mana yang digunakan pengunjung saat masuk?
 [Putar paparan](rekaman/ea3fe2009c9dbb9aa181fb183122244aa84e9ae297e37b24dee4f777e1c6a95a.mp3)
 
-A. melalui jendela
-B. melalui pintu samping
-C. melalui pintu yang tidak disebut
-D. melalui pintu rumah guru
+- **A.** pintu keluar
+- **B.** pintu samping
+- **C.** pintu utama
+- **D.** pintu ruang kelas
 
-**Kunci: B.** Arah masuk pameran melalui pintu samping.
+**Kunci: B.** Pembicara mengarahkan pengunjung masuk dari pintu samping dan mengikuti panah.
 
-## 6. Mudah
+## 6. Mudah — ID 70150
 
-Apa kegunaan buku pesan?
+Meja dekat pintu keluar menyediakan buku pesan. Untuk apa buku itu?
 [Putar paparan](rekaman/ea3fe2009c9dbb9aa181fb183122244aa84e9ae297e37b24dee4f777e1c6a95a.mp3)
 
-A. menulis tanggapan pengunjung
-B. memesan semua karya untuk dibawa pulang
-C. mengubah jadwal sekolah
-D. mencatat nilai ujian
+- **A.** menulis tanggapan tentang pameran
+- **B.** mencatat pembelian karya
+- **C.** menukar nomor antrean
+- **D.** menuliskan jadwal pelajaran
 
-**Kunci: A.** Buku pesan disediakan untuk menulis tanggapan.
+**Kunci: A.** Buku pesan disediakan agar pengunjung dapat menulis tanggapan setelah melihat karya.
 
-## 7. Mudah
+## 7. Mudah — ID 70152
 
-Layanan apa yang diadakan petugas perpustakaan?
+Layanan yang diumumkan petugas perpustakaan berhubungan dengan ... .
 [Putar paparan](rekaman/887c4a9030963f6fe13f809f379dfe79b1875705175a07d60d845c80157b4b8f.mp3)
 
-A. perbaikan buku
-B. peminjaman sepeda
-C. penimbangan hasil panen
-D. penjualan tanaman
+- **A.** perbaikan buku
+- **B.** penerbitan buku baru
+- **C.** penjualan rak buku
+- **D.** pertukaran kartu baca
 
-**Kunci: A.** Paparan membahas layanan memperbaiki buku.
+**Kunci: A.** Layanan membantu memperbaiki halaman lepas atau sampul rusak.
 
-## 8. Mudah
+## 8. Mudah — ID 70154
 
-Di mana kegiatan berlangsung?
+Warga yang ingin menyerahkan buku untuk diperbaiki perlu datang ke ... .
 [Putar paparan](rekaman/887c4a9030963f6fe13f809f379dfe79b1875705175a07d60d845c80157b4b8f.mp3)
 
-A. balai warga
-B. rumah semua peminjam
-C. lapangan sepak bola
-D. halte bus
+- **A.** balai warga
+- **B.** ruang kelas
+- **C.** ruang perpustakaan sekolah
+- **D.** kantor kelurahan
 
-**Kunci: A.** Tempat layanan disebut di balai warga.
+**Kunci: A.** Petugas perpustakaan menyelenggarakan layanan di balai warga.
 
-## 9. Mudah
+## 9. Mudah — ID 70156
 
-Kapan layanan diselenggarakan?
+Kapan warga dapat mengikuti layanan perbaikan yang diumumkan?
 [Putar paparan](rekaman/887c4a9030963f6fe13f809f379dfe79b1875705175a07d60d845c80157b4b8f.mp3)
 
-A. Sabtu malam
-B. Sabtu pagi
-C. Selasa siang
-D. Minggu sore
+- **A.** Sabtu sore
+- **B.** Sabtu pagi
+- **C.** Minggu pagi
+- **D.** Jumat pagi
 
 **Kunci: B.** Waktu yang disebut adalah Sabtu pagi.
 
-## 10. Mudah
+## 10. Mudah — ID 70158
 
-Apa yang diberikan saat buku diterima?
+Setelah menerima buku, petugas memberikan ... .
 [Putar paparan](rekaman/887c4a9030963f6fe13f809f379dfe79b1875705175a07d60d845c80157b4b8f.mp3)
 
-A. semua alat perbaikan
-B. kunci rumah petugas
-C. daftar makanan
-D. nomor tanda terima
+- **A.** kupon membeli buku baru
+- **B.** daftar buku yang sudah selesai
+- **C.** jadwal penjualan buku
+- **D.** nomor tanda terima
 
-**Kunci: D.** Petugas memberikan nomor tanda terima untuk buku.
+**Kunci: D.** Nomor tanda terima membantu pemilik mengenali buku yang diserahkan.
 
-## 11. Mudah
+## 11. Mudah — ID 70160
 
-Di meja mana buku diserahkan?
+Buku yang akan dirawat pertama-tama diserahkan kepada petugas di ... .
 [Putar paparan](rekaman/887c4a9030963f6fe13f809f379dfe79b1875705175a07d60d845c80157b4b8f.mp3)
 
-A. meja penjual sayur
-B. meja makan
-C. meja pendaftaran
-D. meja dekat kolam
+- **A.** meja pembagian buku selesai
+- **B.** rak peminjaman
+- **C.** meja pendaftaran
+- **D.** meja alat
 
-**Kunci: C.** Penerimaan berlangsung di meja pendaftaran.
+**Kunci: C.** Paparan menyebut meja pendaftaran sebagai tempat menerima buku.
 
-## 12. Mudah
+## 12. Mudah — ID 70162
 
-Kapan buku dapat diambil kembali?
+Pemilik boleh mengambil kembali bukunya ketika ... .
 [Putar paparan](rekaman/887c4a9030963f6fe13f809f379dfe79b1875705175a07d60d845c80157b4b8f.mp3)
 
-A. pasti sesudah satu menit
-B. kapan saja tanpa tanda terima
-C. setelah ada kabar pemeriksaan dan perbaikan selesai
-D. segera sebelum petugas memeriksa
+- **A.** baru mendapatkan tanda terima
+- **B.** selesai menyerahkan buku sebelum diperiksa
+- **C.** telah diberi kabar bahwa pemeriksaan dan perbaikan selesai
+- **D.** acara baru dimulai pada pagi hari
 
-**Kunci: C.** Pemilik menunggu kabar selesai sebelum mengambil.
+**Kunci: C.** Pengambilan dilakukan setelah petugas mengabarkan selesainya pemeriksaan dan perbaikan.
 
-## 13. Mudah
+## 13. Mudah — ID 70164
 
-Apa yang dikenalkan tim kebun?
+Apa yang diperkenalkan tim kebun kepada pengunjung?
 [Putar paparan](rekaman/916d79c1741ceaa544b8b7d32d50cd576fd4af636485bfebffcf24dbb56f1ade.mp3)
 
-A. jenis kendaraan
-B. buku cerita
-C. peralatan musik
-D. tanaman bumbu
+- **A.** tanaman buah dalam pot
+- **B.** tanaman hias untuk dijual
+- **C.** alat pemotong rumput
+- **D.** tanaman bumbu
 
-**Kunci: D.** Topik kegiatan ialah tanaman bumbu.
+**Kunci: D.** Tim kebun memperkenalkan tanaman bumbu, dengan contoh yang disebut dalam rekaman.
 
-## 14. Mudah
+## 14. Mudah — ID 70166
 
-Kegiatan berlangsung di mana?
+Tempat tim kebun bertemu pengunjung ialah ... .
 [Putar paparan](rekaman/916d79c1741ceaa544b8b7d32d50cd576fd4af636485bfebffcf24dbb56f1ade.mp3)
 
-A. halaman sekolah
-B. ruang pemadam
-C. pasar ikan
-D. stasiun kereta
+- **A.** halaman sekolah
+- **B.** aula sekolah
+- **C.** balai kota
+- **D.** ruang perpustakaan
 
-**Kunci: A.** Lokasi yang disebut adalah halaman sekolah.
+**Kunci: A.** Kegiatan pengenalan dilakukan di halaman sekolah.
 
-## 15. Mudah
+## 15. Mudah — ID 70168
 
-Kapan kegiatan berlangsung?
+Pada jadwal kelas, kegiatan tim kebun perlu dicatat pada ... .
 [Putar paparan](rekaman/916d79c1741ceaa544b8b7d32d50cd576fd4af636485bfebffcf24dbb56f1ade.mp3)
 
-A. Kamis sore
-B. Senin malam
-C. Sabtu siang
-D. Kamis pagi
+- **A.** Kamis sore
+- **B.** Kamis pagi
+- **C.** Rabu sore
+- **D.** Sabtu sore
 
-**Kunci: A.** Paparan menyebut Kamis sore.
+**Kunci: A.** Paparan menyebut hari Kamis dan waktu sore.
 
-## 16. Mudah
+## 16. Mudah — ID 70170
 
-Apa yang membantu mengenali tanaman di pot?
+Apa yang terdapat pada setiap pot agar pengunjung dapat mengetahui jenis tanamannya?
 [Putar paparan](rekaman/916d79c1741ceaa544b8b7d32d50cd576fd4af636485bfebffcf24dbb56f1ade.mp3)
 
-A. kartu nama tanaman
-B. nomor rumah pemilik
-C. ukuran meja makan
-D. warna sepatu pengunjung
+- **A.** kartu nama tanaman
+- **B.** kupon mengambil daun
+- **C.** tanda harga pot
+- **D.** daftar waktu berkunjung
 
-**Kunci: A.** Kartu nama dipasang pada setiap pot untuk mengenali tanaman.
+**Kunci: A.** Kartu nama pada setiap pot membantu pengunjung mengenali tanaman.
 
-## 17. Mudah
+## 17. Mudah — ID 70172
 
-Tanaman mana yang disebut sebagai contoh?
+Salah satu tanaman bumbu yang disebut pembicara ialah ... .
 [Putar paparan](rekaman/916d79c1741ceaa544b8b7d32d50cd576fd4af636485bfebffcf24dbb56f1ade.mp3)
 
-A. jahe
-B. jagung
-C. mangga
-D. kelapa
+- **A.** jahe
+- **B.** bayam
+- **C.** pepaya
+- **D.** jagung
 
-**Kunci: A.** Contoh dalam paparan ialah serai, kunyit, dan jahe.
+**Kunci: A.** Rekaman menyebut serai, kunyit, dan jahe sebagai contoh.
 
-## 18. Mudah
+## 18. Mudah — ID 70174
 
-Ke mana murid menyampaikan pertanyaan setelah penjelasan?
+Setelah penjelasan berakhir, murid yang ingin bertanya perlu menuju ... .
 [Putar paparan](rekaman/916d79c1741ceaa544b8b7d32d50cd576fd4af636485bfebffcf24dbb56f1ade.mp3)
 
-A. atap aula
-B. rumah penjual
-C. pintu kendaraan
-D. meja pendamping
+- **A.** meja pengambilan tanaman
+- **B.** pintu keluar
+- **C.** rak penyimpanan pot
+- **D.** meja pendamping
 
-**Kunci: D.** Murid yang ingin bertanya diminta mendatangi meja pendamping.
+**Kunci: D.** Paparan menyediakan meja pendamping untuk pertanyaan setelah penjelasan.
 
-## 19. Mudah
+## 19. Mudah — ID 70176
 
-Ruang apa yang dibuka di balai kota?
+Balai kota membuka ruang yang memperkenalkan ... .
 [Putar paparan](rekaman/78a4c11d55d9e313bbf07d85dc7caf76a0c4a45ea9f4a24aedb361850d38785b.mp3)
 
-A. ruang penyimpanan kendaraan
-B. ruang permainan tradisional
-C. ruang pemeriksaan kesehatan
-D. ruang latihan renang
+- **A.** pertunjukan musik modern
+- **B.** permainan tradisional
+- **C.** pengenalan buku cerita
+- **D.** pameran alat tulis
 
-**Kunci: B.** Paparan menyebut ruang permainan tradisional.
+**Kunci: B.** Ruang tersebut memuat alat permainan tradisional serta papan penjelasan.
 
-## 20. Mudah
+## 20. Mudah — ID 70178
 
-Apa salah satu permainan yang disebut?
+Di antara nama permainan berikut, yang disebut dalam rekaman ialah ... .
 [Putar paparan](rekaman/78a4c11d55d9e313bbf07d85dc7caf76a0c4a45ea9f4a24aedb361850d38785b.mp3)
 
-A. tenis meja
-B. gasing
-C. sepak bola
-D. bola basket
+- **A.** layang-layang
+- **B.** gasing
+- **C.** engklek
+- **D.** ular tangga
 
-**Kunci: B.** Congklak dan gasing disebut dalam paparan.
+**Kunci: B.** Gasing dan congklak disebut sebagai contoh alat permainan.
 
-## 21. Mudah
+## 21. Mudah — ID 70180
 
-Apa warna pita pada alat yang boleh dicoba dengan petugas?
+Alat yang bisa dicoba dengan pendamping diberi pita warna ... .
 [Putar paparan](rekaman/78a4c11d55d9e313bbf07d85dc7caf76a0c4a45ea9f4a24aedb361850d38785b.mp3)
 
-A. hitam
-B. kuning
-C. biru
-D. merah
+- **A.** merah
+- **B.** kuning
+- **C.** biru
+- **D.** hijau
 
-**Kunci: C.** Pita biru menandai alat yang boleh dicoba dengan pendamping.
+**Kunci: C.** Pita biru membedakan alat yang boleh dicoba setelah ada pendampingan.
 
-## 22. Mudah
+## 22. Mudah — ID 70182
 
-Bagaimana menggunakan alat tanpa pita menurut paparan?
+Pengunjung menemukan alat tanpa pita. Menurut pengumuman, alat itu boleh ... .
 [Putar paparan](rekaman/78a4c11d55d9e313bbf07d85dc7caf76a0c4a45ea9f4a24aedb361850d38785b.mp3)
 
-A. ditukar dengan mainan rumah
-B. dilihat sebagai pajangan
-C. dibawa pulang
-D. dicoba sendiri
+- **A.** dicoba ketika petugas belum hadir
+- **B.** dilihat sebagai pajangan
+- **C.** dibawa pulang setelah dilihat
+- **D.** diletakkan pada meja permainan untuk dicoba
 
-**Kunci: B.** Alat tanpa pita hanya dipajang untuk dilihat.
+**Kunci: B.** Benda tanpa pita hanya dipajang. Izin mencoba hanya pada alat bertanda biru dengan pendamping.
 
-## 23. Mudah
+## 23. Mudah — ID 70184
 
-Kapan ruang tersebut dibuka?
+Ruang permainan tradisional diumumkan buka pada ... .
 [Putar paparan](rekaman/78a4c11d55d9e313bbf07d85dc7caf76a0c4a45ea9f4a24aedb361850d38785b.mp3)
 
-A. Minggu siang
-B. Rabu sore
-C. Jumat malam
-D. Minggu pagi
+- **A.** Minggu siang
+- **B.** Minggu pagi
+- **C.** Sabtu siang
+- **D.** Jumat siang
 
-**Kunci: A.** Waktu pembukaannya Minggu siang.
+**Kunci: A.** Pembukaan berlangsung Minggu siang.
 
-## 24. Mudah
+## 24. Mudah — ID 70186
 
-Ke mana alat percobaan dikembalikan?
+Sebelum meninggalkan ruang permainan, alat yang telah dicoba dikembalikan ke ... .
 [Putar paparan](rekaman/78a4c11d55d9e313bbf07d85dc7caf76a0c4a45ea9f4a24aedb361850d38785b.mp3)
 
-A. meja petugas
-B. tas pengunjung
-C. ruang yang tidak disebut
-D. halaman belakang
+- **A.** meja petugas
+- **B.** rak pajangan tanpa memberi tahu
+- **C.** meja pengunjung
+- **D.** pintu samping
 
-**Kunci: A.** Sebelum keluar, alat dikembalikan ke meja petugas.
+**Kunci: A.** Pernyataan terakhir mengarahkan alat percobaan kembali ke meja petugas.
 
-## 25. Mudah
+## 25. Mudah — ID 70188
 
-Siapa yang berkunjung ke kelas?
+Siapakah tamu yang akan memberi penjelasan kepada kelas?
 [Putar paparan](rekaman/7dc662b6a70bbed0a7311278d5559349ec10481e73c3fc44559e3090a6522b33.mp3)
 
-A. pengelola museum
-B. penjual benih
-C. petugas perpustakaan
-D. petugas pemadam
+- **A.** petugas kebun
+- **B.** petugas perpustakaan
+- **C.** petugas museum
+- **D.** petugas pemadam
 
-**Kunci: D.** Paparan menyebut kunjungan petugas pemadam.
+**Kunci: D.** Paparan mengumumkan kunjungan petugas pemadam pada Jumat pagi.
 
-## 26. Mudah
+## 26. Mudah — ID 70190
 
-Penjelasan awal berlangsung di mana?
+Ruang untuk kegiatan penjelasan pertama adalah ... .
 [Putar paparan](rekaman/7dc662b6a70bbed0a7311278d5559349ec10481e73c3fc44559e3090a6522b33.mp3)
 
-A. kantin
-B. halte
-C. taman kota
-D. aula
+- **A.** halaman
+- **B.** perpustakaan
+- **C.** ruang seni
+- **D.** aula
 
-**Kunci: D.** Aula dipakai untuk kegiatan penjelasan.
+**Kunci: D.** Penjelasan pertama berlangsung di aula; contoh perlengkapan baru dilihat di halaman.
 
-## 27. Mudah
+## 27. Mudah — ID 70192
 
-Contoh perlengkapan dilihat di mana?
+Setelah penjelasan di aula, murid melihat contoh perlengkapan di ... .
 [Putar paparan](rekaman/7dc662b6a70bbed0a7311278d5559349ec10481e73c3fc44559e3090a6522b33.mp3)
 
-A. tempat yang tidak disebut
-B. ruang makan
-C. halaman
-D. rumah murid
+- **A.** aula yang sama
+- **B.** kantor sekolah
+- **C.** halaman
+- **D.** perpustakaan
 
-**Kunci: C.** Setelah penjelasan, peserta melihat perlengkapan di halaman.
+**Kunci: C.** Pembicara menyebut perpindahan peserta ke halaman untuk melihat contoh perlengkapan.
 
-## 28. Mudah
+## 28. Mudah — ID 70194
 
-Kapan murid menyampaikan pertanyaan?
+Murid menyampaikan pertanyaan pada saat ... .
 [Putar paparan](rekaman/7dc662b6a70bbed0a7311278d5559349ec10481e73c3fc44559e3090a6522b33.mp3)
 
-A. sebelum petugas datang
-B. saat semua orang berbicara bersamaan
-C. ketika alat sedang dibawa tanpa arahan
-D. sesudah petugas selesai menjelaskan
+- **A.** penjelasan belum dimulai
+- **B.** guru membagikan lembar sebelum kunjungan
+- **C.** rombongan baru tiba di halaman
+- **D.** petugas telah menyelesaikan penjelasan
 
-**Kunci: D.** Pertanyaan disampaikan sesudah penjelasan selesai.
+**Kunci: D.** Aturan mengatur pertanyaan sesudah penjelasan selesai.
 
-## 29. Mudah
+## 29. Mudah — ID 70196
 
-Apa yang dibagikan guru?
+Benda yang dibagikan guru untuk membantu murid mencatat informasi ialah ... .
 [Putar paparan](rekaman/7dc662b6a70bbed0a7311278d5559349ec10481e73c3fc44559e3090a6522b33.mp3)
 
-A. alat untuk dinyalakan sendiri
-B. lembar catatan
-C. pita biru untuk semua barang
-D. tiket perjalanan
+- **A.** papan penunjuk pintu
+- **B.** lembar catatan
+- **C.** tanda terima perlengkapan
+- **D.** tiket kunjungan
 
-**Kunci: B.** Guru membagikan lembar catatan.
+**Kunci: B.** Guru menyediakan lembar catatan sebagai bahan mencatat selama kegiatan.
 
-## 30. Mudah
+## 30. Mudah — ID 70198
 
-Apa yang dicatat murid?
+Dua informasi yang perlu ditulis pada lembar guru adalah ... .
 [Putar paparan](rekaman/7dc662b6a70bbed0a7311278d5559349ec10481e73c3fc44559e3090a6522b33.mp3)
 
-A. semua nomor kendaraan
-B. nama perlengkapan dan kegunaannya
-C. harga semua bangunan
-D. alamat rumah semua petugas
+- **A.** harga perlengkapan dan toko penjualnya
+- **B.** nama perlengkapan dan kegunaannya
+- **C.** warna kendaraan dan lama perjalanan
+- **D.** nama seluruh peserta dan tempat duduknya
 
-**Kunci: B.** Tujuan lembar catatan ialah mencatat nama perlengkapan dan kegunaannya.
+**Kunci: B.** Paparan memberi tugas menulis nama dan fungsi perlengkapan, bukan rincian di luar tujuan pembelajaran.
 
-## 31. Sedang
+## 31. Sedang — ID 70200
 
-Apa langkah pertama bagi peserta yang belum mendaftar?
+Seseorang baru pertama kali datang ke pelatihan kartu dan belum tercatat. Apa urutan yang sesuai sebelum ia mulai membuat karya?
 [Putar paparan](rekaman/7f862644bfc19983678169ce2b1aa39a29da180dd02fb25349deecd8add49ff0.mp3)
 
-A. mengumpulkan karya tanpa nama
-B. menentukan peserta paling cepat
-C. langsung mengambil semua bahan
-D. datang ke meja pendaftaran
+- **A.** ambil bahan di meja depan, lalu daftar ketika karya selesai
+- **B.** tulis nama pada karya kosong, lalu langsung kumpulkan
+- **C.** menunggu semua peserta selesai baru mengambil bahan
+- **D.** ke meja pendaftaran, dicatat, lalu mengambil bahan di meja depan
 
-**Kunci: D.** Peserta baru perlu dicatat namanya sebelum mengambil bahan.
+**Kunci: D.** Peserta baru harus mendatangi pendaftaran terlebih dahulu. Setelah namanya dicatat, ia boleh mengambil bahan.
 
-## 32. Sedang
+## 32. Sedang — ID 70202
 
-Peserta sudah terdaftar. Ia boleh melanjutkan dengan ...
+Apa perbedaan tahap awal peserta yang sudah mendaftar dan peserta yang baru datang?
 [Putar paparan](rekaman/7f862644bfc19983678169ce2b1aa39a29da180dd02fb25349deecd8add49ff0.mp3)
 
-A. mengambil bahan di meja depan
-B. menunggu sampai seluruh acara selesai tanpa alasan
-C. melewati semua aturan pengumpulan
-D. mengubah nomor teman
+- **A.** peserta terdaftar langsung mengambil bahan; peserta baru perlu dicatat dahulu
+- **B.** keduanya harus menyerahkan karya sebelum memperoleh bahan
+- **C.** peserta baru langsung mengambil bahan; peserta terdaftar mendaftar ulang
+- **D.** peserta terdaftar tidak perlu memberi nama pada karya
 
-**Kunci: A.** Peserta terdaftar mengambil bahan sesuai alur yang disebut.
+**Kunci: A.** Perbedaan hanya di awal: peserta terdaftar mengambil bahan, peserta baru mendaftar lebih dahulu. Aturan memberi nama berlaku bagi semua.
 
-## 33. Sedang
+## 33. Sedang — ID 70204
 
-Mengapa karya perlu diberi nama?
+Panitia menggunakan nama pada karya dan nomor pendaftaran. Mengapa kedua petunjuk itu berguna saat karya dikumpulkan?
 [Putar paparan](rekaman/7f862644bfc19983678169ce2b1aa39a29da180dd02fb25349deecd8add49ff0.mp3)
 
-A. agar warna setiap karya sama
-B. agar dapat dicocokkan dengan peserta saat dikumpulkan
-C. agar petugas tidak memeriksa karya
-D. agar peserta baru tidak perlu mendaftar
+- **A.** untuk menentukan semua karya harus sama bentuknya
+- **B.** agar karya dapat dihubungkan dengan peserta yang benar
+- **C.** untuk menilai siapa paling cepat mengerjakan
+- **D.** agar peserta tidak perlu mengikuti urutan pengambilan bahan
 
-**Kunci: B.** Nama dan nomor membantu pencocokan pemilik karya.
+**Kunci: B.** Nama dan nomor memudahkan pencocokan karya dengan peserta, bukan menetapkan kecepatan atau bentuk karya.
 
-## 34. Sedang
+## 34. Sedang — ID 70206
 
-Arti dicocokkan dalam paparan paling dekat dengan ...
+Dalam kalimat “nomor pendaftaran dipakai untuk mencocokkan karya”, mencocokkan berarti ... .
 [Putar paparan](rekaman/7f862644bfc19983678169ce2b1aa39a29da180dd02fb25349deecd8add49ff0.mp3)
 
-A. dihapus seluruhnya
-B. diperiksa kesesuaiannya
-C. dipercepat penyelesaiannya
-D. ditukar tanpa melihat
+- **A.** memberi nomor baru pada semua karya secara acak
+- **B.** memeriksa karya dan catatan peserta yang sesuai
+- **C.** membuat semua karya memiliki gambar sama
+- **D.** menentukan urutan karya yang paling cepat selesai
 
-**Kunci: B.** Pencocokan menghubungkan karya dengan catatan peserta yang sesuai.
+**Kunci: B.** Konteks menunjukkan nomor dipakai untuk menghubungkan karya dengan catatan peserta yang tepat.
 
-## 35. Sedang
+## 35. Sedang — ID 70208
 
-Ringkasan yang tepat ialah ...
+Catatan pelatihan yang paling lengkap tanpa mengubah ketentuan adalah ... .
 [Putar paparan](rekaman/7f862644bfc19983678169ce2b1aa39a29da180dd02fb25349deecd8add49ff0.mp3)
 
-A. semua karya dikumpulkan sebelum bahan diambil
-B. peserta terdaftar harus mendaftar berulang kali
-C. nomor menentukan siapa paling cepat selesai
-D. peserta mengikuti alur pendaftaran dan pengambilan bahan, lalu memberi nama pada karya
+- **A.** Peserta mengambil bahan setelah semua karya dikumpulkan; nomor menandai juara tercepat.
+- **B.** Semua peserta harus mendaftar kembali walaupun sudah tercatat, kemudian karya boleh tanpa nama.
+- **C.** Karya yang memiliki nomor pendaftaran dikumpulkan sebelum selesai dibuat.
+- **D.** Peserta baru mendaftar dahulu, peserta terdaftar mengambil bahan; semua memberi nama pada karya sebelum dikumpulkan.
 
-**Kunci: D.** Ringkasan pertama mempertahankan alur dan aturan penamaan.
+**Kunci: D.** Kunci mencakup dua alur awal dan aturan semua peserta pada akhir pekerjaan. Nomor bukan peringkat cepat selesai.
 
-## 36. Sedang
+## 36. Sedang — ID 70210
 
-Kesimpulan mana tidak sesuai paparan?
+Seorang peserta berkata bahwa nomor pendaftaran mengharuskannya selesai lebih dahulu daripada nomor setelahnya. Apakah itu sesuai paparan?
 [Putar paparan](rekaman/7f862644bfc19983678169ce2b1aa39a29da180dd02fb25349deecd8add49ff0.mp3)
 
-A. karya diberi nama sebelum dikumpulkan
-B. peserta baru perlu dicatat
-C. bahan berada di meja depan
-D. nomor pendaftaran menentukan kecepatan selesai yang diwajibkan
+- **A.** Ya; semua nomor merupakan peringkat kecepatan yang diumumkan.
+- **B.** Tidak; nomor hanya menentukan meja penjualan karya.
+- **C.** Ya; peserta baru tidak boleh mulai sebelum seluruh peserta terdaftar selesai.
+- **D.** Tidak; nomor digunakan untuk mencocokkan karya, bukan menetapkan siapa yang harus cepat selesai.
 
-**Kunci: D.** Paparan menegaskan nomor bukan untuk menentukan siapa paling cepat selesai.
+**Kunci: D.** Pembicara secara eksplisit membedakan fungsi nomor pendaftaran dari urutan atau kecepatan pengerjaan.
 
-## 37. Sedang
+## 37. Sedang — ID 70212
 
-Apa yang menentukan tempat kegiatan saat tiba?
+Rombongan telah tiba di kebun kota. Siapa yang menentukan apakah pengamatan dapat dilakukan di luar?
 [Putar paparan](rekaman/64a0b6cbba81d37a67ee7d6ae12266f85a0202834f884f783e789075d7210160.mp3)
 
-A. urutan nama pada daftar
-B. jumlah foto di tas saja
-C. warna baju peserta
-D. pemeriksaan kondisi halaman oleh pendamping
+- **A.** peserta pertama yang memilih lokasi
+- **B.** petugas foto tanpa melihat halaman
+- **C.** kelompok yang membawa paling banyak buku
+- **D.** pendamping melalui pemeriksaan kondisi tempat
 
-**Kunci: D.** Tempat dipilih berdasarkan kondisi halaman yang diperiksa pendamping.
+**Kunci: D.** Paparan menyatakan pilihan tempat diperiksa pendamping saat rombongan tiba.
 
-## 38. Sedang
+## 38. Sedang — ID 70214
 
-Jika halaman tidak aman karena hujan, rombongan ...
+Hujan membuat halaman kebun dinilai tidak aman. Apa bentuk kegiatan penggantinya?
 [Putar paparan](rekaman/64a0b6cbba81d37a67ee7d6ae12266f85a0202834f884f783e789075d7210160.mp3)
 
-A. memilih lokasi lain sendiri
-B. menggunakan ruang belajar dan koleksi foto
-C. tetap masuk halaman tanpa arahan
-D. pasti pulang tanpa kegiatan
+- **A.** mengamati di halaman seperti rencana awal
+- **B.** penjelasan di ruang belajar menggunakan koleksi foto
+- **C.** langsung membatalkan seluruh kunjungan
+- **D.** berpindah ke kebun lain tanpa arahan
 
-**Kunci: B.** Pilihan pengganti telah disebut dalam paparan.
+**Kunci: B.** Jika kondisi luar tidak aman, kegiatan dipindah ke ruang belajar dan memakai foto.
 
-## 39. Sedang
+## 39. Sedang — ID 70216
 
-Pernyataan “pindah tempat berarti kunjungan batal” ...
+Mengapa pindah ke ruang belajar tidak sama dengan membatalkan kunjungan?
 [Putar paparan](rekaman/64a0b6cbba81d37a67ee7d6ae12266f85a0202834f884f783e789075d7210160.mp3)
 
-A. tidak sesuai karena kegiatan aman tetap dilaksanakan
-B. tidak dapat dinilai karena hujan tidak disebut
-C. sesuai jika ada foto
-D. sesuai karena semua kegiatan hanya boleh di halaman
+- **A.** bagian belajar yang dapat dilakukan dengan aman tetap dilaksanakan
+- **B.** seluruh rencana selalu harus dilakukan di luar
+- **C.** hari kunjungan pasti berubah setiap kali hujan
+- **D.** koleksi foto hanya digunakan ketika kunjungan sudah dibatalkan
 
-**Kunci: A.** Paparan membedakan penyesuaian tempat dari pembatalan belajar.
+**Kunci: A.** Rencana pengganti memungkinkan tujuan belajar tetap berjalan meski tempat pengamatan berubah.
 
-## 40. Sedang
+## 40. Sedang — ID 70218
 
-Apa tujuan koleksi foto dalam rencana pengganti?
+Ketika pengamatan luar belum dapat dilakukan, koleksi foto berfungsi untuk ... .
 [Putar paparan](rekaman/64a0b6cbba81d37a67ee7d6ae12266f85a0202834f884f783e789075d7210160.mp3)
 
-A. mendukung penjelasan saat pengamatan luar tidak aman
-B. menentukan nama seluruh peserta
-C. menggantikan semua pemeriksaan pendamping
-D. membuktikan halaman sedang kering
+- **A.** mendukung penjelasan di ruang belajar
+- **B.** menentukan halaman kebun pasti kering
+- **C.** menggantikan pemeriksaan kondisi halaman oleh pendamping
+- **D.** menyusun jadwal kunjungan yang baru sama sekali
 
-**Kunci: A.** Foto dipakai sebagai bahan penjelasan di ruang belajar.
+**Kunci: A.** Foto menyajikan bahan penjelasan alternatif, tanpa menggantikan penilaian keamanan tempat.
 
-## 41. Sedang
+## 41. Sedang — ID 70220
 
-Catatan yang tepat tentang jadwal dan tempat ialah ...
+Catatan mana mempertahankan hari kunjungan sekaligus pilihan tempat?
 [Putar paparan](rekaman/64a0b6cbba81d37a67ee7d6ae12266f85a0202834f884f783e789075d7210160.mp3)
 
-A. hari pasti berubah setiap kali tempat berubah
-B. kegiatan hanya boleh berlangsung di halaman
-C. ruang belajar selalu dipakai meski halaman aman
-D. hari tetap Selasa, tempat menyesuaikan kondisi yang diperiksa
+- **A.** Selasa tetap; semua keadaan wajib menggunakan halaman.
+- **B.** Hari berubah saat hujan; tempat selalu ruang belajar.
+- **C.** Hari dan tempat pasti dibatalkan jika bukan di halaman.
+- **D.** Selasa tetap; lokasi luar atau ruang belajar ditentukan dari kondisi saat tiba.
 
-**Kunci: D.** Paparan mempertahankan hari dan memberi pilihan tempat menurut kondisi.
+**Kunci: D.** Hari direncanakan Selasa. Lokasi boleh berubah mengikuti pemeriksaan kondisi tanpa otomatis membatalkan kegiatan.
 
-## 42. Sedang
+## 42. Sedang — ID 70222
 
-Makna aman dalam paparan berkaitan dengan ...
+Kata aman pada pengumuman kebun berkaitan dengan ... .
 [Putar paparan](rekaman/64a0b6cbba81d37a67ee7d6ae12266f85a0202834f884f783e789075d7210160.mp3)
 
-A. kondisi tempat yang memungkinkan kegiatan tanpa risiko yang belum ditangani
-B. tempat dengan foto terbanyak
-C. nama hari kunjungan
-D. tempat yang paling dekat saja
+- **A.** keadaan tempat yang dinilai layak untuk kegiatan oleh pendamping
+- **B.** jumlah foto yang dibawa rombongan
+- **C.** jarak kebun dari ruang belajar
+- **D.** panjang daftar nama peserta
 
-**Kunci: A.** Keamanan berkaitan dengan penilaian kondisi tempat oleh pendamping.
+**Kunci: A.** Pilihan tempat didasarkan pada kondisi yang diperiksa oleh pendamping, khususnya bila hujan mengganggu keamanan pengamatan luar.
 
-## 43. Sedang
+## 43. Sedang — ID 70224
 
-Mengapa massa keranjang kosong dikurangkan?
+Mengapa massa keranjang kosong tidak boleh ikut menjadi hasil akhir penimbangan?
 [Putar paparan](rekaman/0049b5bbfa538a16de8060887792556cf6f44bc8d7e487656ee8ec2c8df19f3b.mp3)
 
-A. agar semua kelompok mendapat angka sama
-B. agar satuan tidak diperlukan
-C. agar kertas tampak selalu lebih berat
-D. agar hasil menunjukkan kertas saja
+- **A.** semua keranjang harus mempunyai massa sama
+- **B.** massa kertas harus selalu lebih besar daripada keranjang
+- **C.** jumlah lembar sudah pasti diketahui dari massa keranjang
+- **D.** laporan meminta massa kertas saja, bukan kertas beserta wadah
 
-**Kunci: D.** Penimbangan awal mencakup wadah sehingga perlu mengurangi massa wadah.
+**Kunci: D.** Catatan awal mencakup kertas dan wadah. Mengurangi massa keranjang mendapatkan besaran yang dikehendaki.
 
-## 44. Sedang
+## 44. Sedang — ID 70226
 
-Apa isi catatan pertama?
+Dua judul kolom adalah “catatan pertama” dan “laporan akhir”. Isi catatan pertama menurut rekaman ialah ... .
 [Putar paparan](rekaman/0049b5bbfa538a16de8060887792556cf6f44bc8d7e487656ee8ec2c8df19f3b.mp3)
 
-A. massa kertas bersama keranjang
-B. jumlah lembar tiap kelompok saja
-C. harga seluruh kertas
-D. massa kertas tanpa keranjang pasti
+- **A.** massa kertas beserta keranjang
+- **B.** massa keranjang kosong saja
+- **C.** massa kertas tanpa wadah
+- **D.** jumlah kertas yang sudah dipisahkan
 
-**Kunci: A.** Paparan membedakan catatan awal dengan laporan akhir.
+**Kunci: A.** Rekaman membedakan besaran awal kertas dengan wadah dan hasil akhir kertas saja.
 
-## 45. Sedang
+## 45. Sedang — ID 70228
 
-Mengapa kelompok memakai satuan yang sama?
+Mengapa semua kelompok diminta memakai satuan massa yang sama?
 [Putar paparan](rekaman/0049b5bbfa538a16de8060887792556cf6f44bc8d7e487656ee8ec2c8df19f3b.mp3)
 
-A. agar jumlah lembar otomatis diketahui
-B. agar massa setiap kelompok pasti sama
-C. agar wadah tidak perlu diperiksa
-D. agar hasil dapat dibandingkan dengan pengertian yang serupa
+- **A.** agar seluruh hasil pasti mempunyai angka sama
+- **B.** agar keranjang tidak lagi perlu ditimbang
+- **C.** agar banyak lembar selalu diketahui tanpa dihitung
+- **D.** agar angka laporan antarregu dapat dibandingkan dengan makna yang sama
 
-**Kunci: D.** Kesamaan satuan mendukung perbandingan massa.
+**Kunci: D.** Keseragaman satuan menjadikan perbandingan angka bermakna. Nilai hasil tetap boleh berbeda, tergantung massa kertas.
 
-## 46. Sedang
+## 46. Sedang — ID 70230
 
-Judul yang paling sesuai ialah ...
+Judul yang paling tepat mewakili penjelasan penimbangan adalah ... .
 [Putar paparan](rekaman/0049b5bbfa538a16de8060887792556cf6f44bc8d7e487656ee8ec2c8df19f3b.mp3)
 
-A. Menghitung Jumlah Lembar dari Warna Keranjang
-B. Menentukan Harga Kertas dari Ukuran Meja
-C. Mencatat Massa Kertas Tanpa Wadah
-D. Menyamakan Massa Semua Kelompok
+- **A.** Menentukan Jumlah Lembar dari Massa Keranjang
+- **B.** Memilih Keranjang dengan Warna Sama
+- **C.** Mencatat Massa Kertas Tanpa Wadah
+- **D.** Mengumpulkan Kertas Tanpa Satuan Penimbangan
 
-**Kunci: C.** Paparan berpusat pada cara memperoleh dan melaporkan massa kertas saja.
+**Kunci: C.** Paparan menjelaskan cara mendapatkan massa kertas dengan mengurangi massa wadah dan menyeragamkan satuan.
 
-## 47. Sedang
+## 47. Sedang — ID 70232
 
-Apa yang masih termasuk dalam catatan sebelum dikurangi?
+Catatan kertas bersama keranjang adalah 7 kilogram. Massa keranjang kosong 2 kilogram. Dengan mengikuti penjelasan, massa kertas yang dilaporkan ... .
 [Putar paparan](rekaman/0049b5bbfa538a16de8060887792556cf6f44bc8d7e487656ee8ec2c8df19f3b.mp3)
 
-A. nama hari berikutnya
-B. jumlah seluruh petugas
-C. massa buku di rumah
-D. massa keranjang
+- **A.** 7 kilogram
+- **B.** 9 kilogram
+- **C.** 2 kilogram
+- **D.** 5 kilogram
 
-**Kunci: D.** Catatan awal memuat kertas beserta keranjang.
+**Kunci: D.** Kurangi massa wadah dua dari catatan awal tujuh; hasil bersih lima kilogram.
 
-## 48. Sedang
+## 48. Sedang — ID 70234
 
-Satu kelompok melaporkan kertas beserta wadah, lainnya kertas saja. Sebelum membandingkan, perlu ...
+Kelompok P melaporkan kertas bersama keranjang, tetapi Q sudah melaporkan kertas saja. Apa yang perlu dilakukan agar laporan sebanding?
 [Putar paparan](rekaman/0049b5bbfa538a16de8060887792556cf6f44bc8d7e487656ee8ec2c8df19f3b.mp3)
 
-A. mengabaikan semua satuan
-B. menyamakan pengertian hasil dengan memperhitungkan wadah
-C. mengganti warna keranjang
-D. langsung memilih angka terbesar
+- **A.** tambahkan massa keranjang pada Q tanpa mengetahui besarannya
+- **B.** kurangi massa keranjang dari catatan P dan pastikan satuan sama
+- **C.** bandingkan kedua angka mentah karena memakai keranjang
+- **D.** ubah catatan P menjadi jumlah lembar, lalu bandingkan dengan massa Q
 
-**Kunci: B.** Perbandingan harus memakai cakupan massa yang sama.
+**Kunci: B.** Perbandingan harus memakai cakupan besaran yang sama, yaitu kertas saja, dan satuan yang seragam. Catatan P belum memenuhi cakupan itu.
 
-## 49. Sedang
+## 49. Sedang — ID 70236
 
-Di mana buku cerita kini ditempatkan?
+Pembaca mencari buku cerita di lokasi yang baru. Lemari mana disebut dalam paparan?
 [Putar paparan](rekaman/1cab99dabe0712d1c16fa94ac651826a77b6326ecf204025af067bcde80cfea3.mp3)
 
-A. tempat yang tidak disebut
-B. lantai di bawah meja
-C. lemari dekat pintu
-D. lemari dekat papan tulis
+- **A.** lemari dekat pintu
+- **B.** lemari di tengah ruang
+- **C.** rak pengembalian dekat meja
+- **D.** lemari dekat papan tulis
 
-**Kunci: D.** Letak baru buku cerita berada dekat papan tulis.
+**Kunci: D.** Buku cerita sekarang dekat papan tulis; buku pengetahuan dekat pintu.
 
-## 50. Sedang
+## 50. Sedang — ID 70238
 
-Mengapa dua petunjuk dapat berbeda?
+Mengapa petunjuk lama bisa mengarahkan pembaca ke tempat yang berbeda dari label lemari?
 [Putar paparan](rekaman/1cab99dabe0712d1c16fa94ac651826a77b6326ecf204025af067bcde80cfea3.mp3)
 
-A. tidak ada penataan baru
-B. semua buku sudah hilang
-C. petugas melarang bertanya
-D. sebagian kartu lama belum diganti
+- **A.** semua label baru sengaja ditempatkan pada buku lain
+- **B.** buku cerita dan pengetahuan selalu disatukan di dekat pintu
+- **C.** pemindahan membuat aturan menjaga buku tidak berlaku
+- **D.** sebagian kartu petunjuk belum diperbarui setelah buku dipindah
 
-**Kunci: D.** Perbedaan dapat terjadi selama pembaruan kartu belum selesai.
+**Kunci: D.** Perbedaan dapat terjadi karena penataan sudah berubah, tetapi kartu petunjuk lama belum semuanya diganti.
 
-## 51. Sedang
+## 51. Sedang — ID 70240
 
-Apa yang dilakukan jika kartu lama dan tanda lemari berbeda?
+Selembar petunjuk lama mengarahkan buku cerita ke dekat pintu, bertentangan dengan label lemari terbaru. Apa yang paling membantu?
 [Putar paparan](rekaman/1cab99dabe0712d1c16fa94ac651826a77b6326ecf204025af067bcde80cfea3.mp3)
 
-A. mengganti letak buku sendiri
-B. menghapus semua kartu
-C. membawa buku tanpa izin
-D. melihat label terbaru atau bertanya kepada petugas
+- **A.** pindahkan buku sendiri kembali ke lokasi lama
+- **B.** anggap kartu lama selalu lebih benar
+- **C.** buang tanda baru agar sama dengan kartu lama
+- **D.** ikuti label lemari terbaru atau konfirmasikan kepada petugas
 
-**Kunci: D.** Paparan memberi dua cara memeriksa petunjuk terbaru.
+**Kunci: D.** Arahan dalam paparan adalah melihat label terbaru atau menanyakan perbedaan kepada petugas, bukan mengubah penataan sendiri.
 
-## 52. Sedang
+## 52. Sedang — ID 70242
 
-Aturan apa yang tetap berlaku setelah pemindahan?
+Perubahan lokasi buku tidak mengubah kewajiban pembaca untuk ... .
 [Putar paparan](rekaman/1cab99dabe0712d1c16fa94ac651826a77b6326ecf204025af067bcde80cfea3.mp3)
 
-A. menaruh buku di sembarang lemari
-B. menjaga dan mengembalikan buku
-C. membawa semua buku pulang
-D. mengabaikan petugas
+- **A.** mengembalikan setiap buku ke lemari dekat pintu
+- **B.** menjaga buku dan mengembalikannya setelah dipakai
+- **C.** membawa semua buku keluar setelah melihat label
+- **D.** menyimpan buku yang telah dibaca di lemari pribadi
 
-**Kunci: B.** Perubahan letak tidak mengubah tanggung jawab pengguna.
+**Kunci: B.** Pembicara menegaskan aturan merawat dan mengembalikan buku tetap berlaku.
 
-## 53. Sedang
+## 53. Sedang — ID 70244
 
-Ringkasan yang mencakup perubahan dan hal yang tetap ialah ...
+Kalimat yang mencakup penataan baru, cara mencari buku, dan tanggung jawab pembaca adalah ... .
 [Putar paparan](rekaman/1cab99dabe0712d1c16fa94ac651826a77b6326ecf204025af067bcde80cfea3.mp3)
 
-A. lemari dekat pintu kini berisi semua jenis buku
-B. semua aturan berubah karena lemari dipindah
-C. kartu lama selalu lebih benar daripada label terbaru
-D. letak buku berubah, petunjuk perlu diperiksa, kewajiban merawat dan mengembalikan tetap berlaku
+- **A.** Buku cerita dan pengetahuan dipindah ke dekat pintu, sehingga kartu lama harus selalu diikuti.
+- **B.** Letak berubah, maka kewajiban mengembalikan tidak lagi berlaku.
+- **C.** Buku pengetahuan dekat papan tulis, cerita dekat pintu, dan semua petunjuk sudah diperbarui.
+- **D.** Buku cerita dekat papan tulis, buku pengetahuan dekat pintu; gunakan label terbaru atau tanya petugas, dan tetap rawat serta kembalikan buku.
 
-**Kunci: D.** Ringkasan pertama mempertahankan tiga informasi utama.
+**Kunci: D.** Kunci mencakup kedua lokasi, cara memeriksa informasi yang berbeda, dan aturan tetap tanpa menukar letak.
 
-## 54. Sedang
+## 54. Sedang — ID 70246
 
-Seorang pembaca hanya memakai kartu lama meski berbeda dengan label terbaru. Ia perlu ...
+Pembaca ingin mengambil buku pengetahuan, lalu mengembalikannya setelah selesai membaca. Rencana sesuai pengumuman ialah ... .
 [Putar paparan](rekaman/1cab99dabe0712d1c16fa94ac651826a77b6326ecf204025af067bcde80cfea3.mp3)
 
-A. menetapkan kartu lama pasti benar
-B. menghapus tanda lemari tanpa bertanya
-C. memeriksa informasi terbaru sesuai arahan
-D. menganggap semua buku dipindah pulang
+- **A.** cari di lemari dekat papan tulis, simpan di meja karena aturan berubah
+- **B.** ambil buku cerita dekat pintu agar lebih cepat lalu tinggalkan di sana
+- **C.** cari di lemari dekat pintu, gunakan dengan hati-hati, lalu kembalikan sesuai petunjuk terbaru
+- **D.** ikuti kartu lama walau berbeda dan letakkan buku di lemari pertama yang terlihat
 
-**Kunci: C.** Arahan mengutamakan pemeriksaan label terbaru atau konfirmasi petugas.
+**Kunci: C.** Buku pengetahuan kini dekat pintu. Pemindahan tidak mengubah kewajiban menjaga serta mengembalikan buku.
 
-## 55. Sedang
+## 55. Sedang — ID 70248
 
-Siapa yang menyiapkan karton?
+Tim yang menyiapkan karton berbeda dari tim yang membuat ilustrasi. Siapa menyiapkan karton?
 [Putar paparan](rekaman/9bf0e06075f3b1b8b960fcae4c9ee5f425687d3d83e012238a1d958449c428b9.mp3)
 
-A. pencatat nama saja
-B. tim gambar
-C. pengunjung pertama
-D. tim bahan
+- **A.** tim tulisan
+- **B.** tim gambar
+- **C.** pencatat nama
+- **D.** tim bahan
 
-**Kunci: D.** Karton disiapkan tim bahan.
+**Kunci: D.** Paparan membagi peran: bahan menyiapkan karton, gambar membuat ilustrasi, tulisan meringkas penjelasan.
 
-## 56. Sedang
+## 56. Sedang — ID 70250
 
-Apa tugas tim tulisan?
+Apa pekerjaan tim tulisan dalam pembuatan papan pameran?
 [Putar paparan](rekaman/9bf0e06075f3b1b8b960fcae4c9ee5f425687d3d83e012238a1d958449c428b9.mp3)
 
-A. menentukan pemilik semua gambar
-B. meringkas penjelasan
-C. menghapus nama pembantu
-D. membawa semua karya pulang
+- **A.** membuat ilustrasi
+- **B.** meringkas penjelasan
+- **C.** menyiapkan karton
+- **D.** mencatat semua nama sebagai satu-satunya tugas
 
-**Kunci: B.** Tugas tim tulisan disebut meringkas penjelasan.
+**Kunci: B.** Tim tulisan menyiapkan ringkasan; pencatat mempunyai tugas mencatat kontribusi.
 
-## 57. Sedang
+## 57. Sedang — ID 70252
 
-Mengapa peran dicatat bersama nama?
+Mengapa nama para pembantu dicatat bersama tugasnya, bukan hanya satu nama penyalin?
 [Putar paparan](rekaman/9bf0e06075f3b1b8b960fcae4c9ee5f425687d3d83e012238a1d958449c428b9.mp3)
 
-A. agar sumbangan tiap orang diakui sesuai tugasnya
-B. agar pemeriksaan isi tidak diperlukan
-C. agar semua orang dianggap melakukan tugas sama
-D. agar penyalin selalu dianggap satu-satunya sumber
+- **A.** agar kontribusi tiap orang dapat dikenali sesuai pekerjaan masing-masing
+- **B.** agar semua orang dianggap menyiapkan ilustrasi
+- **C.** agar isi papan tidak perlu diperiksa kembali
+- **D.** agar penyalin otomatis mendapat seluruh pengakuan
 
-**Kunci: A.** Catatan nama dan tugas mempertahankan perbedaan kontribusi.
+**Kunci: A.** Pembagian peran berbeda-beda. Pencatatan yang lengkap menjaga kontribusi bahan, gambar, tulisan dan pembantu lain tidak tertukar.
 
-## 58. Sedang
+## 58. Sedang — ID 70254
 
-Penyamaan penyalin dan sumber seluruh penjelasan ...
+Seorang penyalin menuliskan ringkasan ke papan. Apakah itu membuktikan seluruh penjelasan berasal darinya?
 [Putar paparan](rekaman/9bf0e06075f3b1b8b960fcae4c9ee5f425687d3d83e012238a1d958449c428b9.mp3)
 
-A. membuat nama tim gambar tidak perlu dicatat
-B. selalu benar tanpa memeriksa peran lain
-C. membuktikan tim bahan menulis semua penjelasan
-D. belum tentu tepat karena peran menyalin berbeda dari sumber informasi
+- **A.** Ya; setiap penyalin otomatis sumber seluruh informasi.
+- **B.** Ya; tim tulisan tidak berperan setelah ringkasan disalin.
+- **C.** Belum; semua informasi pasti berasal dari pembuat karton.
+- **D.** Belum; pekerjaan menyalin berbeda dari sumber penjelasan.
 
-**Kunci: D.** Paparan secara khusus membedakan kedua peran itu.
+**Kunci: D.** Paparan menyebut penyalin tidak otomatis menjadi sumber. Ringkasan serta sumber informasi perlu dikenali terpisah.
 
-## 59. Sedang
+## 59. Sedang — ID 70256
 
-Apa yang diperiksa sebelum papan dipajang?
+Sebelum papan dipajang, tim menemukan ilustrasi dan teks membahas objek berbeda. Bagaimana kaitannya dengan arahan pembicara?
 [Putar paparan](rekaman/9bf0e06075f3b1b8b960fcae4c9ee5f425687d3d83e012238a1d958449c428b9.mp3)
 
-A. jumlah kursi di rumah
-B. urutan orang yang pulang
-C. kesesuaian gambar dan tulisan dengan objek yang sama
-D. warna sepatu semua pembuat
+- **A.** ganti nama semua pembantu tanpa meninjau isi
+- **B.** pajang segera karena keduanya dibuat tim berbeda
+- **C.** padankan keduanya dengan objek yang sama sebelum memajang
+- **D.** hapus peran tim tulisan agar gambar menjadi sumber tunggal
 
-**Kunci: C.** Pemeriksaan akhir menjaga gambar dan tulisan tetap sesuai objek.
+**Kunci: C.** Pemeriksaan bersama bertujuan memastikan kedua bagian merujuk pada objek yang sama. Perbedaan objek perlu ditangani sebelum dipajang.
 
-## 60. Sedang
+## 60. Sedang — ID 70258
 
-Gagasan utama paparan ialah ...
+Inti paparan tentang papan pameran adalah ... .
 [Putar paparan](rekaman/9bf0e06075f3b1b8b960fcae4c9ee5f425687d3d83e012238a1d958449c428b9.mp3)
 
-A. karton selalu lebih penting daripada isi
-B. tim gambar tidak boleh bekerja sama
-C. pembagian peran dan pemeriksaan isi dalam membuat papan pameran
-D. hanya penyalin yang membuat semua informasi
+- **A.** pemilihan satu pembuat tercepat sebagai sumber seluruh papan
+- **B.** penggunaan karton tanpa penjelasan atau ilustrasi
+- **C.** pembuatan papan melalui pembagian kontribusi, pencatatan, dan pemeriksaan isi
+- **D.** pemeriksaan warna tanpa menghubungkan isi dengan gambar
 
-**Kunci: C.** Paparan menguraikan kontribusi serta pemeriksaan bersama.
+**Kunci: C.** Pembicara menjelaskan tugas beberapa tim, pengakuan kontribusi, serta pemeriksaan bersama sebelum pemajangan.
 
-## 61. Sulit
+## 61. Sulit — ID 70260
 
-Berapa buku yang menurut laporan terakhir sudah siap dipinjam?
+Sesudah laporan yang kamu dengar, dua buku yang masih menunggu pemeriksaan halaman selesai diperiksa. Hanya satu dinyatakan lengkap; satu perlu dirawat lagi. Tiga buku lain belum berubah status. Berapa buku kini boleh dipinjam?
 [Putar paparan](rekaman/4a04a7952624d71b4fe68d6c8ec34593b48484e5ef8abd08bad92d073d3e8b3c.mp3)
 
-A. lima
-B. dua
-C. tiga
-D. delapan
+- **A.** 3 buku
+- **B.** 5 buku
+- **C.** 4 buku
+- **D.** 6 buku
 
-**Kunci: C.** Hanya tiga buku dinyatakan sudah diperiksa lengkap dan boleh dipinjam.
+**Kunci: C.** Pada laporan, tiga buku sudah boleh dipinjam. Tambahan satu buku yang dinyatakan lengkap membuat empat siap dipinjam. Buku yang perlu dirawat lagi dan tiga belum selesai tetap belum siap.
 
-## 62. Sulit
+## 62. Sulit — ID 70262
 
-Ringkasan mana mempertahankan perbedaan tahap pekerjaan?
+Catatan pengurus berbunyi “Delapan buku sedang diperbaiki, lima telah selesai, semua lima siap dipinjam.” Bagian terakhir perlu diperbaiki menjadi ... .
 [Putar paparan](rekaman/4a04a7952624d71b4fe68d6c8ec34593b48484e5ef8abd08bad92d073d3e8b3c.mp3)
 
-A. delapan buku siap karena sudah masuk daftar perbaikan
-B. semua buku di luar kelompok lima sudah diperiksa
-C. lima sampul selesai, tetapi baru tiga buku siap dipinjam
-D. lima buku siap dipinjam karena sampul sudah selesai
+- **A.** lima buku lengkap telah dipinjam, sedangkan tiga lainnya selesai sampul
+- **B.** dari lima yang diperbaiki, hanya dua buku telah diperiksa lengkap
+- **C.** lima sampul telah direkatkan, tetapi hanya tiga buku sudah diperiksa lengkap dan boleh dipinjam
+- **D.** delapan buku telah diperiksa, tetapi hanya lima sampul direkatkan
 
-**Kunci: C.** Status sampul dan kesiapan seluruh buku dipisahkan secara jelas.
+**Kunci: C.** Pembicara menjelaskan delapan buku awal, lima selesai pada sampul, dan tiga dari lima sudah diperiksa lengkap. Status perbaikan satu bagian tidak berarti siap pinjam.
 
-## 63. Sulit
+## 63. Sulit — ID 70264
 
-Dua buku dalam kelompok lima yang belum dinyatakan siap masih memerlukan ...
+Pencatat ingin membagi delapan buku menjadi tiga kelompok yang tidak tumpang tindih berdasarkan laporan siang: siap pinjam, selesai sampul namun menunggu pemeriksaan halaman, dan belum selesai perbaikan. Susunan jumlah yang tepat?
 [Putar paparan](rekaman/4a04a7952624d71b4fe68d6c8ec34593b48484e5ef8abd08bad92d073d3e8b3c.mp3)
 
-A. pemindahan ke rak tanpa pemeriksaan
-B. pendaftaran ulang sebagai buku baru
-C. pemeriksaan halaman
-D. penggantian nama pemilik
+- **A.** 5, 2, dan 1 buku
+- **B.** 3, 5, dan 0 buku
+- **C.** 3, 2, dan 3 buku
+- **D.** 3, 3, dan 2 buku
 
-**Kunci: C.** Paparan menyebut dua buku itu menunggu pemeriksaan halaman.
+**Kunci: C.** Dari lima buku dengan sampul selesai, tiga siap dan dua masih menunggu pemeriksaan halaman. Tiga buku lain di luar lima belum selesai diperbaiki. Ketiga kelompok berjumlah delapan.
 
-## 64. Sulit
+## 64. Sulit — ID 70266
 
-Judul laporan yang paling cermat ialah ...
+Pengumuman berjudul “Lima Buku Sudah Siap Dipinjam” hendak ditempel di rak. Judul pengganti yang mencakup informasi utama tanpa membuat pembaca keliru tentang status ialah ... .
 [Putar paparan](rekaman/4a04a7952624d71b4fe68d6c8ec34593b48484e5ef8abd08bad92d073d3e8b3c.mp3)
 
-A. Kemajuan Perbaikan dan Kesiapan Peminjaman Buku
-B. Semua Buku Telah Siap pada Siang Hari
-C. Delapan Buku Tidak Pernah Diperbaiki
-D. Lima Buku Otomatis Lolos Seluruh Pemeriksaan
+- **A.** Sampul Lima Buku Selesai Diperbaiki, Tiga Buku Siap Dipinjam
+- **B.** Delapan Buku Siap Kembali ke Rak Peminjaman
+- **C.** Lima Buku Sudah Lolos Seluruh Pemeriksaan, Tiga Buku Baru Diterima
+- **D.** Dua Buku Belum Diperbaiki, Enam Buku Siap Dipinjam
 
-**Kunci: A.** Judul pertama mencakup kemajuan dan perbedaan kesiapan tanpa menyamakan tahap.
+**Kunci: A.** Jumlah tiga berlaku bagi buku yang boleh dipinjam, sedangkan lima menyatakan sampul telah direkatkan. Judul perlu membedakan dua tahap itu.
 
-## 65. Sulit
+## 65. Sulit — ID 70268
 
-Mengapa dua hasil tidak harus dianggap saling bertentangan?
+Kelompok halaman dan taman memberikan catatan pada siang yang sama. Seseorang mengira satu catatan pasti salah karena satu tempat kering dan tempat lain tergenang. Penjelasan yang paling tepat ialah ... .
 [Putar paparan](rekaman/8a3bd5418fa071145a498e45f7f5bb47abafe10a3340ef8d71bacb566650303a.mp3)
 
-A. waktu sama selalu menjamin seluruh tempat sama
-B. salah satu kelompok pasti tidak datang
-C. hasil taman otomatis membatalkan catatan halaman
-D. keduanya mengamati tempat berbeda pada waktu yang sama
+- **A.** kedua kelompok harus memiliki catatan identik karena jam pengamatan sama
+- **B.** hasil taman lebih benar karena genangan masih terlihat
+- **C.** catatan halaman otomatis tidak berlaku setelah kelompok taman menulis laporan
+- **D.** mereka mengamati lokasi berbeda, jadi hasil yang berbeda pada waktu sama dapat sama-sama benar
 
-**Kunci: D.** Perbedaan lokasi dapat menghasilkan keadaan berbeda tanpa membuat satu catatan palsu.
+**Kunci: D.** Waktu yang sama memungkinkan membandingkan keadaan saat itu, tetapi lokasi berbeda tidak wajib menghasilkan kondisi sama. Tidak ada bukti salah satu pengamatan keliru.
 
-## 66. Sulit
+## 66. Sulit — ID 70270
 
-Informasi apa yang belum tersedia untuk membandingkan perubahan secara lebih lengkap?
+Murid ingin membandingkan perubahan genangan dari awal hingga siang pada kedua tempat, bukan hanya keadaan akhirnya. Informasi mana paling diperlukan sebagai tambahan?
 [Putar paparan](rekaman/8a3bd5418fa071145a498e45f7f5bb47abafe10a3340ef8d71bacb566650303a.mp3)
 
-A. fakta bahwa waktunya sama
-B. nama dua kelompok saja
-C. kedalaman awal genangan pada kedua tempat
-D. keterangan tempat taman berbeda
+- **A.** nama kelompok dan banyak anggota tanpa data awal genangan
+- **B.** catatan siang itu yang sama ditulis ulang dua kali
+- **C.** ukuran kedalaman awal pada kedua tempat, dengan waktu mulai dan jeda pengamatan sebanding
+- **D.** lamanya waktu istirahat murid tanpa keterangan genangan
 
-**Kunci: C.** Paparan menegaskan kedalaman awal belum diukur, sementara waktu dan perbedaan letak sudah diketahui.
+**Kunci: C.** Paparan menyebut kedalaman awal belum diukur. Data awal yang sebanding diperlukan untuk menilai besarnya perubahan, bukan menebaknya dari kondisi siang saja.
 
-## 67. Sulit
+## 67. Sulit — ID 70272
 
-Simpulan mana masih sesuai batas laporan?
+Pada hari berikutnya, teras dekat pintu dan taman sama-sama tergenang siang. Apakah catatan hari baru pasti membatalkan catatan awal yang kamu dengar?
 [Putar paparan](rekaman/8a3bd5418fa071145a498e45f7f5bb47abafe10a3340ef8d71bacb566650303a.mp3)
 
-A. pengamatan waktu sama tidak boleh dibandingkan sama sekali
-B. semua genangan taman pasti lebih dalam sejak awal
-C. pada siang itu keadaan dua tempat berbeda; pola setiap hujan belum ditetapkan
-D. tempat dekat pintu pasti selalu lebih cepat kering
+- **A.** Ya; seluruh catatan awal salah karena hari berikutnya tidak sama.
+- **B.** Tidak; pengamatan awal membuktikan dekat pintu selalu kering, sehingga catatan baru harus diabaikan.
+- **C.** Tidak; catatan awal berlaku untuk pengamatan sebelumnya, sedangkan keadaan pada hari lain bisa berbeda.
+- **D.** Ya; dua hasil berbeda berarti kelompok tidak boleh mencatat tempat lain.
 
-**Kunci: C.** Simpulan dibatasi hasil yang diamati dan tidak menggeneralisasi semua hujan.
+**Kunci: C.** Paparan awal hanya membandingkan dua tempat pada siang itu dan belum menetapkan pola setiap hujan. Pengamatan hari lain dapat berbeda tanpa menjadikan catatan awal salah.
 
-## 68. Sulit
+## 68. Sulit — ID 70274
 
-Perbaikan paling tepat untuk laporan “Halaman selalu kering lebih cepat” ialah ...
+Kalimat laporan yang membandingkan kedua lokasi sekaligus menyatakan batas informasi adalah ... .
 [Putar paparan](rekaman/8a3bd5418fa071145a498e45f7f5bb47abafe10a3340ef8d71bacb566650303a.mp3)
 
-A. hapus catatan taman agar hasil pasti benar
-B. anggap kedalaman awal sama tanpa mengukurnya
-C. sebut kondisi serta waktu pengamatan dan tambahkan bahwa ukuran awal belum diketahui
-D. pertahankan kata selalu karena ada satu pengamatan
+- **A.** Taman selalu lebih lama kering, karena kedalaman awal pasti sama dengan halaman.
+- **B.** Halaman dan taman memiliki genangan awal sama, sehingga perbedaan hasil membuktikan sifat tanah yang berbeda.
+- **C.** Siang itu genangan dekat pintu telah habis, genangan taman masih ada; kedalaman awal belum diukur, sehingga laju pengeringan setiap hujan belum dapat disimpulkan.
+- **D.** Kedua tempat tidak dapat dibandingkan sama sekali karena waktu pengamatannya berbeda.
 
-**Kunci: C.** Perbaikan menjaga ketepatan cakupan dan mengakui data yang masih kurang.
+**Kunci: C.** Dua lokasi diamati pada siang yang sama; keadaan terlihat berbeda. Kedalaman awal tidak tersedia dan teks menolak kesimpulan bahwa satu tempat selalu mengering lebih cepat.
 
-## 69. Sulit
+## 69. Sulit — ID 70276
 
-Rencana mana sesuai pengumuman terakhir?
+Panitia menyusun jadwal ruang kecil setelah pengumuman terbaru. Dua waktu tersedia, pagi dan siang. Susunan yang memenuhi pembaruan ialah ... .
 [Putar paparan](rekaman/d38f240c92f30d4240c9a696b810c88e7e3ae31e00230207d4ade856f223b85f.mp3)
 
-A. kelompok bercerita pindah ke teras yang masih diperbaiki
-B. kelompok membaca pagi di ruang kecil dan kelompok bercerita siang di sana
-C. kelompok membaca tetap di teras karena daftar lama
-D. kedua kelompok memakai ruang kecil bersamaan pagi
+- **A.** membaca dan bercerita sama-sama pada pagi di ruang kecil
+- **B.** membaca pada pagi, bercerita pada siang, keduanya memakai ruang kecil bergantian
+- **C.** membaca di teras pada pagi, bercerita di ruang kecil pada siang
+- **D.** bercerita pada pagi dan membaca pada siang di teras
 
-**Kunci: B.** Pembagian waktu dan penutupan teras sama-sama perlu diperhatikan.
+**Kunci: B.** Teras masih dipakai perbaikan hingga sore. Pengumuman menetapkan membaca pagi dan bercerita siang di ruang kecil, yang hanya boleh satu kelompok pada satu waktu.
 
-## 70. Sulit
+## 70. Sulit — ID 70278
 
-Apa yang menyebabkan daftar lama tidak cukup dipakai sebagai petunjuk akhir?
+Seorang peserta membaca daftar lama di dinding, lalu mendengar pengumuman baru yang berbeda. Informasi mana yang seharusnya dijadikan catatan akhir kegiatan, dan mengapa?
 [Putar paparan](rekaman/d38f240c92f30d4240c9a696b810c88e7e3ae31e00230207d4ade856f223b85f.mp3)
 
-A. daftar tertulis selalu salah
-B. ada perubahan tempat dan waktu yang telah diumumkan terakhir
-C. semua kelompok membatalkan kegiatan
-D. ruang kecil tidak pernah boleh digunakan
+- **A.** daftar lama, karena informasi tertulis selalu lebih sah daripada pengumuman terbaru
+- **B.** pengumuman terakhir, karena menetapkan perubahan akibat perbaikan teras dan pembagian waktu ruang kecil
+- **C.** gabungan keduanya: ruang kecil pagi dan teras siang, walau teras belum selesai diperbaiki
+- **D.** tidak satu pun, karena perubahan berarti pertemuan dibatalkan
 
-**Kunci: B.** Pengumuman terakhir memperbarui pengaturan yang sebelumnya tercantum.
+**Kunci: B.** Petugas meminta mengikuti pengumuman terakhir. Daftar lama belum diperbarui, sehingga tidak boleh mengalahkan informasi tentang penutupan sementara dan jadwal pengganti.
 
-## 71. Sulit
+## 71. Sulit — ID 70280
 
-Jika kelompok membaca belum selesai saat waktu kelompok bercerita tiba, apa yang paling sesuai dengan batas yang disebut?
+Kelompok membaca masih berada di ruang kecil ketika jadwal siang bercerita dimulai. Petugas belum menyetujui perubahan waktu apa pun. Tindakan yang menjaga seluruh ketentuan ialah ... .
 [Putar paparan](rekaman/d38f240c92f30d4240c9a696b810c88e7e3ae31e00230207d4ade856f223b85f.mp3)
 
-A. membicarakan penyesuaian dengan petugas tanpa memakai ruang bersamaan
-B. memindahkan satu kelompok ke teras tanpa memeriksa
-C. menghapus waktu kelompok bercerita secara sepihak
-D. menganggap kedua kelompok boleh bersamaan karena sama-sama membaca
+- **A.** bicarakan penyesuaian dengan petugas dan jangan memakai ruang itu bersamaan
+- **B.** masukkan kelompok bercerita tanpa memeriksa karena ruang sama-sama untuk belajar
+- **C.** pindahkan kelompok bercerita ke teras sebelum perbaikan diperiksa
+- **D.** tetapkan kelompok membaca boleh menghapus jadwal siang tanpa persetujuan
 
-**Kunci: A.** Kapasitas satu kelompok per waktu tetap berlaku; penyesuaian perlu dibicarakan.
+**Kunci: A.** Syarat satu kelompok per waktu masih berlaku dan teras belum tersedia. Penyesuaian perlu disetujui petugas, bukan mengabaikan salah satu batas.
 
-## 72. Sulit
+## 72. Sulit — ID 70282
 
-Ringkasan singkat yang mempertahankan pokok perubahan ialah ...
+Ringkasan satu kalimat yang menyatakan alasan perpindahan serta pembagian ruang sesuai rekaman ialah ... .
 [Putar paparan](rekaman/d38f240c92f30d4240c9a696b810c88e7e3ae31e00230207d4ade856f223b85f.mp3)
 
-A. seluruh kegiatan ditiadakan sampai perbaikan selesai
-B. daftar lama menjadi satu-satunya petunjuk karena masih tertempel
-C. ruang kecil hanya untuk bercerita dan tidak menerima kelompok membaca
-D. perbaikan teras memindahkan kegiatan ke ruang kecil dengan waktu terpisah menurut pengumuman terbaru
+- **A.** Karena teras diperbaiki, seluruh kegiatan pagi maupun siang dibatalkan sampai sore.
+- **B.** Kelompok membaca dan bercerita dipindah bersamaan ke ruang kecil; daftar lama masih berlaku.
+- **C.** Ruang kecil hanya dipakai bercerita pada siang dan kelompok membaca dipindah ke teras pagi.
+- **D.** Perbaikan teras membuat kelompok membaca dan bercerita menggunakan ruang kecil secara bergantian pada pagi dan siang menurut pengumuman terakhir.
 
-**Kunci: D.** Ringkasan pertama mencakup penyebab pindah, pembagian waktu, dan sumber petunjuk terbaru.
+**Kunci: D.** Teks menghubungkan perbaikan teras dengan perpindahan, penggunaan bergantian, dan pembaruan jadwal. Ketiga unsur dipertahankan dalam ringkasan.
 
-## 73. Sulit
+## 73. Sulit — ID 70284
 
-Urutan mana memenuhi ketergantungan yang dijelaskan?
+Empat potongan catatan yakni P “periksa nama dan ejaan hasil cetak”; Q “potong lalu masukkan kartu”; R “tutup sampul”; S “cocokkan jumlah lalu serahkan”. Urutan catatan sesuai paparan adalah ... .
 [Putar paparan](rekaman/c5998cf1cd0e3f8faa73755012da205f7d7fc5b8121101d92b83179f21047df6.mp3)
 
-A. cetak, tutup sampul, potong, periksa nama, serahkan
-B. periksa nama, cetak dan cek ejaan, potong, masukkan ke sampul, tutup, cocokkan jumlah, serahkan
-C. cetak, masukkan kartu, serahkan, kemudian periksa ejaan
-D. potong sebelum memeriksa hasil cetak, lalu serahkan sebelum menghitung
+- **A.** Q–P–R–S
+- **B.** P–Q–R–S
+- **C.** P–R–Q–S
+- **D.** P–Q–S–R
 
-**Kunci: B.** Urutan pertama menjaga pemeriksaan, penempatan kartu, dan kecocokan jumlah sebelum penyerahan.
+**Kunci: B.** Nama perlu diperiksa sebelum cetak dan ejaan benar sebelum potong. Kartu masuk sampul sebelum sampul ditutup. Jumlah cocok menjadi syarat sebelum menyerahkan.
 
-## 74. Sulit
+## 74. Sulit — ID 70286
 
-Ejaan hasil cetak ternyata salah, tetapi sampul masih terbuka. Apa tindakan yang sesuai?
+Satu kartu ternyata salah eja, sementara kartu lainnya telah benar dan sampul kartu salah belum ditutup. Bagian mana perlu dibetulkan sebelum melanjutkan, dan mengapa?
 [Putar paparan](rekaman/c5998cf1cd0e3f8faa73755012da205f7d7fc5b8121101d92b83179f21047df6.mp3)
 
-A. kembali memeriksa nama dan memperbaiki hasil sebelum melanjutkan
-B. menghitung sampul saja tanpa memperbaiki kartu
-C. menyerahkan kartu karena belum disampul
-D. menutup sampul agar kesalahan tidak terlihat
+- **A.** kembali memeriksa nama kartu yang salah, perbaiki hasil cetak, lalu lanjutkan jika ejaan benar
+- **B.** langsung tutup sampul karena kartu lain telah diperiksa dengan benar
+- **C.** cocokkan jumlah semua kartu saja; jumlah tepat akan menjamin ejaan kartu salah benar
+- **D.** ulangi seluruh pekerjaan semua kartu dari awal tanpa meninjau jenis kesalahannya
 
-**Kunci: A.** Kesalahan ejaan perlu diperbaiki melalui pemeriksaan nama sebelum tahap berikut.
+**Kunci: A.** Paparan mengarahkan kembali ke pemeriksaan nama jika ejaan belum benar. Jumlah tumpukan tidak membuktikan ketepatan ejaan. Perbaikan menargetkan kartu yang bermasalah.
 
-## 75. Sulit
+## 75. Sulit — ID 70288
 
-Semua kartu telah disampul, tetapi jumlahnya belum dibandingkan dengan daftar. Apakah boleh langsung diserahkan?
+Daftar peserta memuat 12 nama. Petugas menghitung 11 kartu yang telah benar ejaan dan tertutup sampul. Menurut syarat pada paparan, tindakan yang harus dilakukan sebelum menyerahkan adalah ... .
 [Putar paparan](rekaman/c5998cf1cd0e3f8faa73755012da205f7d7fc5b8121101d92b83179f21047df6.mp3)
 
-A. belum, kecocokan jumlah masih harus dipastikan
-B. boleh, karena sampul tertutup membuktikan jumlah tepat
-C. boleh jika tumpukan terlihat rapi
-D. tidak pernah boleh meskipun semua pemeriksaan selesai
+- **A.** cari penyebab selisih satu, lengkapi atau cocokkan kartu dengan daftar sebelum penyerahan
+- **B.** serahkan 11 kartu karena semua sudah bersampul
+- **C.** hapus satu nama dari daftar agar angka sama tanpa memeriksa
+- **D.** hitung semua sampul tertutup dua kali agar hasil menjadi 22
 
-**Kunci: A.** Syarat terakhir penyerahan adalah jumlah yang cocok dengan daftar.
+**Kunci: A.** Tumpukan hanya diserahkan ketika jumlah cocok dengan daftar. Sebelas berbeda dari dua belas; penelusuran diperlukan sebelum menyatakan lengkap.
 
-## 76. Sulit
+## 76. Sulit — ID 70290
 
-Gagasan utama paparan ialah ...
+Judul yang paling tepat untuk menjelaskan isi paparan kartu pengenal adalah ... .
 [Putar paparan](rekaman/c5998cf1cd0e3f8faa73755012da205f7d7fc5b8121101d92b83179f21047df6.mp3)
 
-A. urutan pembuatan kartu beserta pemeriksaan sebelum berpindah tahap
-B. penggantian nama peserta agar semua sama
-C. cara menutup sampul tanpa melihat isi
-D. pentingnya mencetak sebanyak mungkin tanpa daftar
+- **A.** Pembuatan Kartu Pengenal: Urutan Kerja dan Pemeriksaan pada Setiap Tahap
+- **B.** Menentukan Kecepatan Peserta dari Nomor dan Warna Sampul
+- **C.** Menyelesaikan Kartu Hanya dengan Menutup Sampul
+- **D.** Menghitung Tumpukan Kartu Tanpa Memeriksa Nama
 
-**Kunci: A.** Paparan menekankan urutan dan syarat pemeriksaan, bukan hanya satu tindakan.
+**Kunci: A.** Paparan mengatur pemeriksaan nama dan ejaan, pemotongan, pemasukan sampul, penutupan, serta kecocokan jumlah sebelum penyerahan. Judul kunci mewakili keseluruhan, bukan satu tahap saja.
 
-## 77. Sulit
+## 77. Sulit — ID 70292
 
-Apa dasar pemberian jenis paket menurut paparan?
+Dua pembaca sebaya memilih jenis paket berbeda: satu ingin banyak ilustrasi, satu ingin teks panjang. Apa yang dapat disimpulkan dari cara pemilihan yang diterangkan?
 [Putar paparan](rekaman/e14351f27b8d72ef519f1ec1910dc663ddd85ddfbea593f023d134da85f0c4c8.mp3)
 
-A. pilihan petugas yang tidak dibicarakan
-B. umur sebagai satu-satunya penentu
-C. pilihan pembaca yang ditanyakan
-D. paket yang tersisa tanpa bertanya
+- **A.** keduanya harus memperoleh paket gambar karena umur sama
+- **B.** keduanya harus memperoleh paket cerita karena teks lebih panjang
+- **C.** paket berbeda dapat diberikan sesuai pilihan yang ditanyakan, meskipun usia mereka sama
+- **D.** pilihan pembaca tidak boleh dicatat karena jenis paket ditetapkan satu untuk semua usia
 
-**Kunci: C.** Jenis paket mengikuti pilihan yang dinyatakan pembaca.
+**Kunci: C.** Pembicara mengatakan jenis ditentukan dari pilihan pembaca, bukan umur saja. Pembaca sebaya dapat mempunyai pilihan berbeda.
 
-## 78. Sulit
+## 78. Sulit — ID 70294
 
-Satu anak memilih paket gambar hari ini dan cerita minggu depan. Penilaian yang tepat ialah ...
+Kartu peserta mencatat paket gambar pada pertemuan pertama. Pada pertemuan berikutnya ia menginginkan paket cerita. Bagaimana mencatat keduanya tanpa menyatakan catatan lama salah?
 [Putar paparan](rekaman/e14351f27b8d72ef519f1ec1910dc663ddd85ddfbea593f023d134da85f0c4c8.mp3)
 
-A. pilihan minggu depan pasti dilarang
-B. catatan hari ini pasti bohong
-C. anak harus mengembalikan semua bacaan selamanya
-D. dua pilihan dapat sama-sama benar pada kesempatan berbeda
+- **A.** hapus pilihan pertama karena pertemuan berikut mengubah seluruh riwayat
+- **B.** tetapkan gambar untuk semua pertemuan karena pernah dipilih dahulu
+- **C.** catat cerita sejak awal meskipun pilihan pertama gambar
+- **D.** tulis pilihan gambar pada pertemuan pertama dan cerita pada pertemuan berikutnya
 
-**Kunci: D.** Paparan membolehkan perubahan pilihan pada pertemuan berikut.
+**Kunci: D.** Pilihan berlaku pada waktu saat ditanyakan dan boleh berubah. Catatan lama tetap menggambarkan pilihan pada pertemuan pertama.
 
-## 79. Sulit
+## 79. Sulit — ID 70296
 
-Catatan mana paling menjaga makna informasi?
+Daftar hari ini menyebut seorang pembaca memilih paket ilustrasi. Seorang petugas menambahkan bahwa pembaca itu tidak akan pernah memilih cerita. Kalimat pengganti yang lebih tepat adalah ... .
 [Putar paparan](rekaman/e14351f27b8d72ef519f1ec1910dc663ddd85ddfbea593f023d134da85f0c4c8.mp3)
 
-A. “Semua anak seusianya pasti memilih paket gambar.”
-B. “Ia selalu harus memakai paket gambar di semua pertemuan.”
-C. “Hari ini ia memilih paket gambar; pilihan pertemuan berikut belum ditetapkan.”
-D. “Paket cerita tidak tersedia untuk siapa pun.”
+- **A.** Ia hanya boleh memakai paket ilustrasi sampai akhir semua pertemuan.
+- **B.** Karena hari ini memilih gambar, pembaca lain seusianya pasti memilih gambar juga.
+- **C.** Hari ini ia memilih paket ilustrasi; pilihan pertemuan berikutnya perlu ditanyakan lagi.
+- **D.** Ia tidak menyukai teks panjang sepanjang hidupnya, sesuai catatan pilihan hari ini.
 
-**Kunci: C.** Catatan pertama membatasi keterangan pada waktu dan pilihan yang memang diketahui.
+**Kunci: C.** Paparan membatasi catatan pada pilihan saat ini dan mengizinkan pilihan berbeda pada pertemuan berikutnya. Tidak ada bukti untuk klaim selamanya.
 
-## 80. Sulit
+## 80. Sulit — ID 70298
 
-Mengapa menyebut umur saja belum cukup menentukan paket?
+Pada pertemuan berikut terdapat 10 pembaca: empat memilih gambar, lima memilih cerita, satu belum menjawab. Petugas memakai pilihan saat ini, bukan umur atau riwayat lama. Catatan persiapan yang paling cermat ... .
 [Putar paparan](rekaman/e14351f27b8d72ef519f1ec1910dc663ddd85ddfbea593f023d134da85f0c4c8.mp3)
 
-A. paparan meminta menanyakan pilihan dan membolehkan kebutuhan atau pilihan berubah
-B. umur tidak pernah boleh dicatat dalam kegiatan apa pun
-C. paket gambar selalu memiliki teks lebih panjang
-D. setiap pembaca pasti memilih kedua paket sekaligus
+- **A.** siapkan empat paket gambar dan lima cerita untuk pilihan yang sudah diketahui; tanyakan satu pilihan yang belum ada
+- **B.** siapkan lima gambar dan lima cerita dengan menebak satu pilihan yang belum diketahui
+- **C.** siapkan seluruhnya gambar karena ada pembaca yang pernah memilih gambar
+- **D.** siapkan empat gambar dan enam cerita, lalu anggap pembaca terakhir telah memilih cerita
 
-**Kunci: A.** Umur bukan satu-satunya penentu yang diizinkan dalam pengaturan ini.
+**Kunci: A.** Empat dan lima merupakan pilihan yang sudah dinyatakan. Satu pembaca belum memilih; berdasarkan paparan, tanyakan pilihannya alih-alih menetapkan jenis dari jumlah atau riwayat.
 
-## 81. Sulit
+## 81. Sulit — ID 70300
 
-Bagian apa yang sengaja diubah pada percobaan kedua?
+Dalam percobaan bayangan, catatan kedua hendak diisi pada dua kolom: “diubah” dan “tetap”. Pasangan isi yang sesuai rekaman ialah ... .
 [Putar paparan](rekaman/859cfc0dc0d81a66448191c87204a7812d4798cab60542e5f65682105815d519.mp3)
 
-A. letak kartu
-B. semua benda sekaligus
-C. jenis lampu
-D. letak dinding
+- **A.** diubah: letak kartu; tetap: lampu dan dinding
+- **B.** diubah: jenis lampu; tetap: kartu dan dinding
+- **C.** diubah: letak dinding; tetap: lampu dan kartu
+- **D.** diubah: seluruh penataan; tetap: hanya warna kartu
 
-**Kunci: A.** Paparan menyebut hanya letak kartu yang diubah.
+**Kunci: A.** Pembicara menyebut hanya posisi kartu diubah, sedangkan satu lampu dan dinding dipertahankan. Kedua kolom memisahkan perubahan dari kondisi yang sama.
 
-## 82. Sulit
+## 82. Sulit — ID 70302
 
-Mengapa laporan menyebut lampu dan dinding tetap?
+Mengapa catatan menyebut letak kartu berubah tetapi lampu dan dinding tetap?
 [Putar paparan](rekaman/859cfc0dc0d81a66448191c87204a7812d4798cab60542e5f65682105815d519.mp3)
 
-A. agar semua lampu dianggap memiliki hasil sama
-B. agar bayangan tidak boleh diamati
-C. agar letak kartu tidak perlu dicatat
-D. agar perubahan yang dicoba dibedakan dari keadaan yang dipertahankan
+- **A.** Rincian itu membuktikan semua jenis lampu menghasilkan bayangan identik.
+- **B.** Karena lampu tetap, hasil bayangan tidak perlu dibandingkan dengan percobaan sebelumnya.
+- **C.** Karena dinding tetap, tidak mungkin ukuran bayangan berubah.
+- **D.** Rincian itu memperjelas perubahan yang dicoba, sehingga hasil bayangan dapat dikaitkan dengan percobaan letak kartu.
 
-**Kunci: D.** Pencatatan membedakan perlakuan dengan kondisi yang dipertahankan.
+**Kunci: D.** Menguraikan hal yang berubah dan yang dipertahankan membantu pembaca memahami apa yang sebenarnya diuji. Paparan tidak menyatakan semua jenis lampu telah diteliti.
 
-## 83. Sulit
+## 83. Sulit — ID 70304
 
-Kesimpulan yang paling sesuai ialah ...
+Seorang murid menulis simpulan “Jenis lampu berbeda membuat bayangan selalu lebih besar.” Rumusan yang didukung rekaman ialah ... .
 [Putar paparan](rekaman/859cfc0dc0d81a66448191c87204a7812d4798cab60542e5f65682105815d519.mp3)
 
-A. semua jenis lampu pasti menghasilkan bayangan sama
-B. perubahan letak kartu pada percobaan itu disertai perbedaan ukuran bayangan
-C. dinding berubah ukuran karena lampu dipindah
-D. jenis lampu sudah dibandingkan pada kedua percobaan
+- **A.** Jenis lampu diuji dalam kedua percobaan, sehingga pengaruh lampu telah dipastikan.
+- **B.** Pada percobaan dengan lampu dan dinding tetap, perubahan letak kartu disertai perubahan ukuran bayangan.
+- **C.** Ukuran bayangan berubah karena dinding dipindah meskipun rekaman menyatakan tetap.
+- **D.** Setiap perubahan letak kartu selalu menghasilkan bayangan yang lebih besar pada semua penataan.
 
-**Kunci: B.** Hasil dibatasi pada perubahan yang benar-benar dicoba dan diamati.
+**Kunci: B.** Ukuran bayangan tampak berbeda dalam percobaan yang mengubah letak kartu. Arah perubahan besar/kecil belum disebut dan jenis lampu belum diubah.
 
-## 84. Sulit
+## 84. Sulit — ID 70306
 
-Jika ingin meneliti pengaruh jenis lampu, langkah apa yang masih diperlukan?
+Untuk menjawab pertanyaan baru tentang pengaruh jenis lampu terhadap bayangan, apa perbandingan yang diperlukan sesuai cara mencatat dalam paparan?
 [Putar paparan](rekaman/859cfc0dc0d81a66448191c87204a7812d4798cab60542e5f65682105815d519.mp3)
 
-A. menganggap perubahan kartu sudah menguji semua lampu
-B. mengganti judul laporan tanpa percobaan baru
-C. menghapus keterangan lampu tetap
-D. membuat percobaan pembandingan jenis lampu dengan penataan lain yang sesuai
+- **A.** ubah jenis lampu, letak kartu, dan dinding sekaligus, lalu anggap semua perubahan hanya berasal dari lampu
+- **B.** ulangi percobaan letak kartu dengan lampu sama dan sebut sudah membandingkan jenis lampu
+- **C.** hapus catatan kondisi yang tetap agar hasil dapat ditafsirkan lebih bebas
+- **D.** bandingkan jenis lampu pada penataan kartu dan dinding yang sama, lalu catat hasil bayangan
 
-**Kunci: D.** Jenis lampu belum diubah sehingga memerlukan pembandingan baru untuk menjawab pertanyaan itu.
+**Kunci: D.** Jenis lampu belum dicoba dalam percobaan asli. Perbandingan dengan penataan lain tetap membantu memusatkan pengamatan pada jenis lampu dan mencegah beberapa perubahan bercampur.
 
-## 85. Sulit
+## 85. Sulit — ID 70308
 
-Berapa kartu berada di lemari saat pemeriksaan sore?
+Berdasarkan seluruh peristiwa yang dibacakan, berapa kartu berada di lemari saat pemeriksaan sore?
 [Putar paparan](rekaman/8e12ad830d0f18e37a53afe862995c3be53bb9ffec10783c49198cc133c2b822.mp3)
 
-A. sepuluh
-B. empat belas
-C. delapan
-D. dua belas
+- **A.** 8 kartu
+- **B.** 10 kartu
+- **C.** 14 kartu
+- **D.** 12 kartu
 
-**Kunci: D.** Mulai 12, keluar 4 menjadi 8, kembali 2 menjadi 10, ditambah 2 baru menjadi 12.
+**Kunci: D.** Awalnya dua belas, empat dipinjam sehingga delapan. Dua kembali dan dua baru menambah masing-masing dua, hasil akhir dua belas.
 
-## 86. Sulit
+## 86. Sulit — ID 70310
 
-Jumlah pagi dan sore sama. Apa penjelasan yang tepat?
+Seseorang menyatakan “Pagi dan sore sama banyak, jadi semua kartu awal sekarang sudah kembali.” Bagaimana menilai simpulannya?
 [Putar paparan](rekaman/8e12ad830d0f18e37a53afe862995c3be53bb9ffec10783c49198cc133c2b822.mp3)
 
-A. semua kartu yang dipinjam sudah kembali
-B. jumlah akhirnya sama, tetapi susunan kartu dapat berbeda karena ada pinjaman dan kartu baru
-C. tidak ada satu pun kartu yang berpindah
-D. dua kartu baru pasti sama dengan kartu yang belum kembali
+- **A.** Kesamaan jumlah membuktikan tidak ada kartu yang dipinjam atau ditambahkan.
+- **B.** Jumlah memang sama, tetapi dua kartu lama masih dipinjam dan ada dua kartu baru menggantikannya dalam jumlah akhir.
+- **C.** Seluruh empat kartu pinjaman sudah kembali, lalu dua tambahan tidak tercatat dalam jumlah.
+- **D.** Dua kartu baru pasti merupakan kartu pinjaman yang dikembalikan kembali.
 
-**Kunci: B.** Kesamaan jumlah tidak berarti tidak ada perubahan isi koleksi.
+**Kunci: B.** Dari empat kartu lama yang keluar hanya dua kembali, sehingga dua masih di luar lemari. Dua kartu baru membuat jumlah lemari kembali ke dua belas, bukan mengembalikan seluruh isi yang semula.
 
-## 87. Sulit
+## 87. Sulit — ID 70312
 
-Apa perbedaan dua kartu kembali dan dua kartu baru?
+Pada pemeriksaan sore, berapa kartu dari persediaan pagi yang berada kembali atau tetap di lemari, dan berapa yang merupakan tambahan baru?
 [Putar paparan](rekaman/8e12ad830d0f18e37a53afe862995c3be53bb9ffec10783c49198cc133c2b822.mp3)
 
-A. keduanya pasti merupakan empat kartu yang sama
-B. kartu baru selalu berasal dari empat pinjaman
-C. yang kembali berasal dari pinjaman tadi, sedangkan kartu baru menambah koleksi
-D. kartu kembali tidak memengaruhi jumlah di lemari
+- **A.** 12 kartu lama tanpa kartu baru
+- **B.** 8 kartu lama dan 4 kartu baru
+- **C.** 10 kartu lama dan 2 kartu baru
+- **D.** 10 kartu lama dan 4 kartu baru
 
-**Kunci: C.** Paparan membedakan asal dua kelompok kartu tersebut.
+**Kunci: C.** Delapan kartu lama tidak dipinjam, ditambah dua lama yang kembali menjadi sepuluh. Dua kartu baru merupakan tambahan tersendiri. Total dua belas.
 
-## 88. Sulit
+## 88. Sulit — ID 70314
 
-Ringkasan yang paling teliti ialah ...
+Ringkasan mana menunjukkan peristiwa masuk-keluar dan menjelaskan kesamaan jumlah semula dengan akhir?
 [Putar paparan](rekaman/8e12ad830d0f18e37a53afe862995c3be53bb9ffec10783c49198cc133c2b822.mp3)
 
-A. jumlah akhir bertambah empat karena dua kembali dan dua baru
-B. semua pinjaman kembali dan tidak ada kartu baru
-C. catatan pagi dibatalkan karena sore harus selalu lebih banyak
-D. empat kartu dipinjam, dua kembali, dua baru ditambah, sehingga jumlah akhir sama dengan awal meski ada perubahan
+- **A.** Empat kartu dipinjam, keempatnya kembali, lalu dua baru masuk; jumlah sore menjadi dua belas.
+- **B.** Dua kartu baru ditambahkan dahulu, lalu empat kartu dipinjam tanpa ada yang kembali.
+- **C.** Dua kartu dikembalikan dan dua baru masuk tanpa kartu dipinjam, sehingga jumlah akhir sama dengan awal.
+- **D.** Empat kartu dipinjam dari dua belas, dua kembali dan dua kartu baru masuk; jumlah sore tetap dua belas meski dua kartu lama masih di luar.
 
-**Kunci: D.** Ringkasan pertama mempertahankan seluruh urutan dan makna jumlah akhir.
+**Kunci: D.** Rangkaian keluar empat, kembali dua, baru dua memberikan perubahan bersih nol. Kunci juga membedakan dua kartu yang masih dipinjam dari tambahan baru.
 
-## 89. Sulit
+## 89. Sulit — ID 70316
 
-Sesudah bunyi panjang, peserta belum mendengar aba-aba mulai. Tindakan yang sesuai ialah ...
+Pada latihan kelompok yang diterangkan, bunyi panjang terdengar dan pendamping belum mengucapkan aba-aba mulai. Apa yang boleh dilakukan peserta menurut aturan paparan?
 [Putar paparan](rekaman/e708e3065469ef71ca7e20e3136a40d1847533dc324888a0c1b1a7ee7214d2ab.mp3)
 
-A. meninggalkan tempat latihan
-B. bersiap tanpa langsung memulai gerak latihan utama
-C. berkumpul karena semua bunyi sama
-D. langsung berlari karena bunyi panjang
+- **A.** mulai gerak utama karena satu bunyi panjang sudah cukup
+- **B.** bersiap, tetapi belum memulai gerak latihan utama
+- **C.** berkumpul tanpa memperhatikan apakah sudah berhenti
+- **D.** menganggap bunyi panjang membatalkan seluruh latihan
 
-**Kunci: B.** Bunyi panjang berarti bersiap; izin mulai tetap memerlukan aba-aba tersendiri.
+**Kunci: B.** Bunyi panjang berarti bersiap, bukan langsung mulai. Gerak latihan utama menunggu aba-aba mulai dari pendamping.
 
-## 90. Sulit
+## 90. Sulit — ID 70318
 
-Dua bunyi pendek terdengar. Urutan tindakan yang paling sesuai ialah ...
+Peserta masih melakukan gerak latihan rekaan. Setelah mendengar dua bunyi pendek, apa urutan yang diterangkan pembicara?
 [Putar paparan](rekaman/e708e3065469ef71ca7e20e3136a40d1847533dc324888a0c1b1a7ee7214d2ab.mp3)
 
-A. langsung bergerak makin cepat
-B. berhenti di tempat aman, lalu berkumpul sesuai arahan
-C. bersiap lalu mulai tanpa aba-aba
-D. menganggap hanya bunyi pertama berlaku dan mengabaikan sisanya
+- **A.** langsung berkumpul tanpa berhenti terlebih dahulu
+- **B.** berhenti di tempat aman, lalu berkumpul sesuai arahan
+- **C.** bersiap dan mulai kembali karena bunyi kedua berarti mulai
+- **D.** terus melakukan gerak utama hingga terdengar bunyi panjang
 
-**Kunci: B.** Tanda dua bunyi pendek berarti berkumpul setelah berhenti.
+**Kunci: B.** Dua bunyi pendek berarti berkumpul setelah berhenti. Kunci mempertahankan urutan tindakan yang disebut, bukan mengartikan tanda baru.
 
-## 91. Sulit
+## 91. Sulit — ID 70320
 
-Gagasan utama paparan ialah ...
+Ringkasan petunjuk yang mempertahankan arti ketiga jenis bunyi serta syarat memulai gerak utama adalah ... .
 [Putar paparan](rekaman/e708e3065469ef71ca7e20e3136a40d1847533dc324888a0c1b1a7ee7214d2ab.mp3)
 
-A. peserta bebas memilih arti tanda sendiri
-B. bunyi panjang selalu diikuti pembatalan
-C. perbedaan arti tanda dan perlunya mengikuti aba-aba yang sesuai
-D. semua bunyi mempunyai arti mulai yang sama
+- **A.** Satu pendek untuk mulai, dua untuk bersiap, dan panjang untuk berhenti; semua bunyi memberi izin bergerak.
+- **B.** Satu dan dua pendek sama-sama untuk langsung mulai; bunyi panjang berarti seluruh latihan selesai.
+- **C.** Satu pendek untuk berhenti, dua pendek untuk berkumpul setelah berhenti, panjang untuk bersiap; gerak utama menunggu aba-aba mulai.
+- **D.** Satu pendek untuk berhenti, dua pendek untuk bersiap, panjang untuk mulai tanpa arahan pendamping.
 
-**Kunci: C.** Paparan menguraikan arti tanda yang berbeda agar tidak salah menafsirkan izin gerak.
+**Kunci: C.** Pembicara memberi tiga makna berbeda dan satu syarat memulai. Kunci tidak menyamakan bersiap dengan mulai atau mengabaikan urutan berhenti sebelum berkumpul.
 
-## 92. Sulit
+## 92. Sulit — ID 70322
 
-Pernyataan yang paling perlu diperbaiki ialah ...
+Peserta mendengar seseorang berkata “Bunyi panjang pasti menjadi tanda mulai, sedangkan dua pendek berarti boleh bergerak menuju kelompok tanpa berhenti dahulu.” Bagaimana membetulkan kedua bagian itu?
 [Putar paparan](rekaman/e708e3065469ef71ca7e20e3136a40d1847533dc324888a0c1b1a7ee7214d2ab.mp3)
 
-A. “Bunyi panjang berarti bersiap.”
-B. “Gerak latihan utama dimulai setelah aba-aba mulai.”
-C. “Dua bunyi pendek memuat petunjuk berkumpul setelah berhenti.”
-D. “Setiap tanda bunyi berarti boleh mulai bergerak.”
+- **A.** Bunyi panjang langsung mulai; dua pendek juga langsung berkumpul.
+- **B.** Bunyi panjang berarti berhenti dan dua pendek berarti mulai gerak utama.
+- **C.** Bunyi panjang serta dua pendek hanya untuk latihan suara tanpa tindakan apa pun.
+- **D.** Bunyi panjang hanya tanda bersiap; dua pendek berarti berhenti dahulu lalu berkumpul sesuai petunjuk.
 
-**Kunci: D.** Tiga pernyataan lain sesuai paparan, sedangkan penyamaan semua tanda sebagai izin mulai justru dibantah.
+**Kunci: D.** Paparan menyatakan bersiap bukan mulai, dan berkumpul dilakukan setelah berhenti. Kedua tafsiran dalam klaim keliru perlu dipisahkan dan dibetulkan.
 
-## 93. Sulit
+## 93. Sulit — ID 70324
 
-Dari mana titik air luar dijelaskan berasal dalam contoh?
+Bagaimana paparan menghubungkan permukaan gelas dingin dengan munculnya titik air di luarnya?
 [Putar paparan](rekaman/07231527592e58a3cfbe257ec76464a77b71c9965057a3c06be62132ac465dec.mp3)
 
-A. uap air di udara sekitar yang mengembun
-B. gelas yang berubah seluruhnya menjadi air
-C. air isi gelas yang pasti bocor
-D. embun yang sudah ada sebelum pengamatan
+- **A.** uap air di udara sekitar mengembun pada permukaan dingin
+- **B.** air dari dalam gelas pasti keluar melalui kebocoran
+- **C.** gelas mengubah bahan dindingnya menjadi air
+- **D.** titik air sudah ada sejak awal sebelum pengamatan
 
-**Kunci: A.** Paparan secara khusus menyebut sumbernya uap air dari udara sekitar.
+**Kunci: A.** Penjelasan menyebut uap air sekitar yang mengembun pada permukaan dingin. Gelas dinyatakan tidak bocor dan luarnya mula-mula kering.
 
-## 94. Sulit
+## 94. Sulit — ID 70326
 
-Apa fungsi informasi bahwa gelas tidak bocor?
+Jika informasi “gelas tidak bocor” dihilangkan dari laporan, bagian penalaran apa menjadi lebih sulit dipastikan hanya dari laporan itu?
 [Putar paparan](rekaman/07231527592e58a3cfbe257ec76464a77b71c9965057a3c06be62132ac465dec.mp3)
 
-A. membuktikan gelas tidak berisi air
-B. menghapus perlunya mengamati permukaan luar
-C. membantu membedakan penjelasan pengembunan dari dugaan air merembes
-D. menentukan bahwa semua permukaan dingin harus selalu basah
+- **A.** menentukan bahwa gelas berisi air dingin, karena suhu hanya diketahui dari kebocoran
+- **B.** mengingat bahwa titik air diamati pada permukaan luar
+- **C.** membedakan penjelasan pengembunan di luar dari dugaan air keluar melalui kebocoran
+- **D.** menentukan apakah mula-mula bagian luar kering atau basah
 
-**Kunci: C.** Keterangan itu berkaitan dengan sumber air, bukan ketiadaan isi atau kepastian semua keadaan.
+**Kunci: C.** Keterangan tidak bocor membatasi kemungkinan sumber air. Tanpa keterangan itu, pembaca masih perlu memeriksa dugaan kebocoran, meskipun penjelasan pengembunan tetap disebut.
 
-## 95. Sulit
+## 95. Sulit — ID 70328
 
-Urutan informasi yang sesuai ialah ...
+Kalimat mana menyajikan keadaan sebelum pengamatan, perubahan yang terlihat, serta penjelasan penyebabnya secara tepat?
 [Putar paparan](rekaman/07231527592e58a3cfbe257ec76464a77b71c9965057a3c06be62132ac465dec.mp3)
 
-A. luar gelas kering, titik air muncul, kemudian sumbernya dijelaskan sebagai uap udara yang mengembun
-B. gelas bocor, isi keluar, udara menjadi gelas
-C. gelas tidak diamati dari luar karena isinya dingin
-D. titik air telah ada sejak awal lalu pengamat mengeringkannya
+- **A.** Luar gelas semula kering dan tidak bocor; kemudian muncul titik air karena uap air sekitar mengembun pada permukaan dingin.
+- **B.** Luar gelas semula basah; setelah gelas bocor, seluruh air pada permukaan berasal dari dalam.
+- **C.** Gelas tidak pernah diamati dari luar, sehingga perubahan pada permukaan tidak diketahui dalam paparan.
+- **D.** Titik air muncul sebelum gelas berisi air dingin, lalu pengamat mengeringkan seluruhnya.
 
-**Kunci: A.** Urutan pertama mengikuti keadaan awal, perubahan, dan penjelasan dalam paparan.
+**Kunci: A.** Kunci menjaga urutan awal kering, muncul titik air, dan penjelasan sumber dari udara. Keterangan tidak bocor juga tetap dipertahankan.
 
-## 96. Sulit
+## 96. Sulit — ID 70330
 
-Judul paling tepat untuk paparan ialah ...
+Judul “Semua Gelas Dingin Selalu Basah Seketika” kurang cermat terhadap paparan. Judul pengganti yang lebih sesuai ialah ... .
 [Putar paparan](rekaman/07231527592e58a3cfbe257ec76464a77b71c9965057a3c06be62132ac465dec.mp3)
 
-A. Menghilangkan Udara dari Sekitar Gelas
-B. Membuktikan Semua Gelas Pasti Bocor
-C. Air Dingin Selalu Menembus Dinding Gelas
-D. Menjelaskan Titik Air di Luar Gelas Dingin
+- **A.** Bukti Air Selalu Keluar dari Setiap Gelas Dingin
+- **B.** Percobaan Membuat Semua Gelas Bocor Setelah Diisi
+- **C.** Keadaan Semua Permukaan Dingin Tanpa Perlu Pengamatan
+- **D.** Mengapa Titik Air Muncul di Luar Gelas Dingin pada Pengamatan Ini
 
-**Kunci: D.** Judul pertama sesuai objek dan penjelasannya tanpa mengubah sumber titik air.
+**Kunci: D.** Paparan menjelaskan satu pengamatan dan menyebut titik air tampak setelah beberapa saat. Tidak ada klaim bahwa semua gelas selalu basah seketika.
 
-## 97. Sulit
+## 97. Sulit — ID 70332
 
-Pernyataan mana merupakan penilaian pengunjung?
+Manakah pasangan yang tepat antara penilaian pengunjung dan hasil pemeriksaan petugas?
 [Putar paparan](rekaman/52e3011d6c7e299a435da9a09129a3e65b63e74b751bc09c4581deb7260797cc.mp3)
 
-A. ruang terasa nyaman
-B. jalur keluar tidak terhalang pada pagi itu
-C. reporter menuliskan dua sumber
-D. tempat duduk ditata berjarak saat diperiksa
+- **A.** pengunjung menilai ruang nyaman; petugas mencatat tempat duduk berjarak dan jalur keluar tidak terhalang saat pagi
+- **B.** pengunjung memastikan jalur keluar aman sepanjang hari; petugas menilai ruang terasa nyaman
+- **C.** pengunjung mengukur letak tempat duduk; reporter menilai semua orang seragam
+- **D.** petugas mencatat semua pengunjung pasti nyaman; pengunjung mencatat waktu pemeriksaan
 
-**Kunci: A.** Kenyamanan merupakan penilaian yang disampaikan pengunjung dalam paparan.
+**Kunci: A.** Rekaman membedakan pendapat nyaman dari hasil pemeriksaan fisik pada pagi itu. Sumber keterangan dan batas waktu tidak boleh tertukar.
 
-## 98. Sulit
+## 98. Sulit — ID 70334
 
-Mengapa sumber dan waktu perlu dipertahankan dalam laporan?
+Editor ingin membuang keterangan “menurut pengunjung” dan “saat diperiksa pagi itu”. Mengapa kedua keterangan perlu dipertahankan?
 [Putar paparan](rekaman/52e3011d6c7e299a435da9a09129a3e65b63e74b751bc09c4581deb7260797cc.mp3)
 
-A. agar pendapat pengunjung dan hasil pemeriksaan pagi tidak diubah menjadi jaminan bagi semua orang serta semua waktu
-B. agar hasil pemeriksaan petugas menggantikan semua pengalaman pengunjung
-C. agar laporan selalu menyebut keadaan yang sama selamanya
-D. agar seluruh keterangan dianggap ucapan reporter sendiri
+- **A.** agar pembaca tahu kenyamanan merupakan penilaian yang dilaporkan, sedangkan keadaan jalur diperiksa pada waktu tertentu
+- **B.** agar pembaca menganggap semua pengunjung mempunyai penilaian identik sepanjang hari
+- **C.** agar hasil pemeriksaan pagi membuktikan jalur tidak mungkin berubah
+- **D.** agar pendapat pengunjung menggantikan pemeriksaan keadaan jalur
 
-**Kunci: A.** Sumber dan waktu membatasi makna informasi yang benar-benar diperoleh.
+**Kunci: A.** Sumber menjelaskan jenis keterangan, dan waktu membatasi kondisi yang telah diperiksa. Menghapus keduanya dapat memperluas klaim tanpa bukti.
 
-## 99. Sulit
+## 99. Sulit — ID 70336
 
-Ringkasan mana paling setia pada dua jenis keterangan itu?
+Ringkasan yang dapat dimuat dalam berita pameran tanpa mencampur pendapat dan hasil pengamatan ialah ... .
 [Putar paparan](rekaman/52e3011d6c7e299a435da9a09129a3e65b63e74b751bc09c4581deb7260797cc.mp3)
 
-A. semua pengunjung pasti nyaman dan jalur pasti tak berubah
-B. petugas menyatakan pendapat semua pengunjung tanpa bertanya
-C. pengunjung menilai nyaman; petugas menemukan tempat duduk berjarak dan jalur keluar tidak terhalang saat pemeriksaan pagi
-D. reporter membuktikan tidak diperlukan pemeriksaan berikut
+- **A.** Semua pengunjung merasa nyaman dan jalur keluar dijamin lapang sepanjang hari.
+- **B.** Petugas menyukai ruang pamer sehingga pemeriksaan fisik tidak diperlukan.
+- **C.** Pengunjung mengatakan ruang terasa nyaman; petugas mencatat tempat duduk berjarak dan jalur keluar tidak terhalang pada pemeriksaan pagi.
+- **D.** Reporter membuktikan kenyamanan setiap pengunjung hanya dari tempat duduk yang berjarak.
 
-**Kunci: C.** Ringkasan pertama memisahkan penilaian dan pengamatan beserta batas waktunya.
+**Kunci: C.** Kunci memelihara penilaian dari pengunjung, hasil konkret dari petugas, serta waktu pemeriksaan. Tidak mengubah satu kondisi pagi menjadi jaminan sepanjang hari.
 
-## 100. Sulit
+## 100. Sulit — ID 70338
 
-Seseorang mengubah laporan menjadi “Jalur pasti aman sepanjang hari karena pengunjung nyaman.” Apa yang perlu diperbaiki?
+Pada siang hari, petugas menemukan satu meja baru menghalangi sebagian jalur keluar. Apa akibatnya bagi penulisan laporan?
 [Putar paparan](rekaman/52e3011d6c7e299a435da9a09129a3e65b63e74b751bc09c4581deb7260797cc.mp3)
 
-A. cukup ganti nama pengunjung tanpa mengubah klaim
-B. jangan mengganti hasil pemeriksaan pada waktu tertentu dengan jaminan sepanjang hari berdasarkan pendapat nyaman
-C. hapus waktu agar kesimpulan selalu berlaku
-D. cukup menambah kata pasti agar laporan lebih kuat
+- **A.** hapus catatan pagi dan nyatakan petugas pasti berbohong pada saat itu
+- **B.** pertahankan catatan bahwa jalur tidak terhalang saat pemeriksaan pagi, lalu tambahkan temuan siang sebagai keadaan yang berubah
+- **C.** pertahankan klaim jalur selalu lapang karena pengunjung sebelumnya merasa nyaman
+- **D.** ubah pendapat pengunjung menjadi bukti bahwa meja tidak ada
 
-**Kunci: B.** Kenyamanan seseorang bukan bukti keadaan jalur pada semua waktu, dan pemeriksaan hanya disebut pada pagi itu.
+**Kunci: B.** Catatan pagi dan temuan siang berlaku pada waktu berbeda. Pembaruan kondisi tidak otomatis membuat hasil pagi keliru; laporan harus menunjukkan perubahan dan tidak mempertahankan jaminan yang belum didukung.

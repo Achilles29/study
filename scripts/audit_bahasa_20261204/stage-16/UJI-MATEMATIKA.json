@@ -1,0 +1,509 @@
+{
+  "status": "passed",
+  "count": 100,
+  "hard_count": 40,
+  "plan_sha256": "7799171ebd762fc07aad04a553f7898195f7df6f2f2ffbe84ef23bbfafc9c956",
+  "method": "Separate reference solutions from visual counts, frequency grouping, explicit legends, sort, record corrections, arithmetic and finite constraint enumeration.",
+  "checks": [
+    {
+      "number": 1,
+      "expected": "anggur",
+      "key_match": true
+    },
+    {
+      "number": 2,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 3,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 4,
+      "expected": "meminta setiap murid memilih satu warna lalu mencatatnya",
+      "key_match": true
+    },
+    {
+      "number": 5,
+      "expected": "buku lagu",
+      "key_match": true
+    },
+    {
+      "number": 6,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 7,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 8,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 9,
+      "expected": "hijau",
+      "key_match": true
+    },
+    {
+      "number": 10,
+      "expected": "★★",
+      "key_match": true
+    },
+    {
+      "number": 11,
+      "expected": "A dan B",
+      "key_match": true
+    },
+    {
+      "number": 12,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 13,
+      "expected": "bus",
+      "key_match": true
+    },
+    {
+      "number": 14,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 15,
+      "expected": "jeruk",
+      "key_match": true
+    },
+    {
+      "number": 16,
+      "expected": "3 siswa",
+      "key_match": true
+    },
+    {
+      "number": 17,
+      "expected": "merah",
+      "key_match": true
+    },
+    {
+      "number": 18,
+      "expected": "cara datang ke sekolah",
+      "key_match": true
+    },
+    {
+      "number": 19,
+      "expected": "1",
+      "key_match": true
+    },
+    {
+      "number": 20,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 21,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 22,
+      "expected": "Selasa",
+      "key_match": true
+    },
+    {
+      "number": 23,
+      "expected": "││││",
+      "key_match": true
+    },
+    {
+      "number": 24,
+      "expected": "panjang setiap pensil",
+      "key_match": true
+    },
+    {
+      "number": 25,
+      "expected": "penghapus",
+      "key_match": true
+    },
+    {
+      "number": 26,
+      "expected": "truk",
+      "key_match": true
+    },
+    {
+      "number": 27,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 28,
+      "expected": "kedua baris sama panjang",
+      "key_match": true
+    },
+    {
+      "number": 29,
+      "expected": "jenis bunga yang tercatat",
+      "key_match": true
+    },
+    {
+      "number": 30,
+      "expected": "7",
+      "key_match": true
+    },
+    {
+      "number": 31,
+      "expected": "││││",
+      "key_match": true
+    },
+    {
+      "number": 32,
+      "expected": "5",
+      "key_match": true
+    },
+    {
+      "number": 33,
+      "expected": "pemilih bola lebih banyak satu dari lompat tali",
+      "key_match": true
+    },
+    {
+      "number": 34,
+      "expected": "bus",
+      "key_match": true
+    },
+    {
+      "number": 35,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 36,
+      "expected": "kotak pertama",
+      "key_match": true
+    },
+    {
+      "number": 37,
+      "expected": "5",
+      "key_match": true
+    },
+    {
+      "number": 38,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 39,
+      "expected": "satu gambar daun = satu daun",
+      "key_match": true
+    },
+    {
+      "number": 40,
+      "expected": "menggambar dan menyanyi sama-sama terbanyak",
+      "key_match": true
+    },
+    {
+      "number": 41,
+      "expected": "kucing 3, kelinci 4",
+      "key_match": true
+    },
+    {
+      "number": 42,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 43,
+      "expected": "mangga, apel, pisang",
+      "key_match": true
+    },
+    {
+      "number": 44,
+      "expected": "tulis nama lagu tanpa simbol",
+      "key_match": true
+    },
+    {
+      "number": 45,
+      "expected": "jumlah anak yang berjalan kaki",
+      "key_match": true
+    },
+    {
+      "number": 46,
+      "expected": "tidak, pisang masih paling banyak",
+      "key_match": true
+    },
+    {
+      "number": 47,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 48,
+      "expected": "merah 2, biru 2, kuning 1",
+      "key_match": true
+    },
+    {
+      "number": 49,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 50,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 51,
+      "expected": "sama banyak",
+      "key_match": true
+    },
+    {
+      "number": 52,
+      "expected": "benar, keduanya menjadi dua",
+      "key_match": true
+    },
+    {
+      "number": 53,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 54,
+      "expected": "terdapat tiga tanda pada baris apel",
+      "key_match": true
+    },
+    {
+      "number": 55,
+      "expected": "cerita 4, gambar 4",
+      "key_match": true
+    },
+    {
+      "number": 56,
+      "expected": "daun 2, batu 3, ranting 1",
+      "key_match": true
+    },
+    {
+      "number": 57,
+      "expected": "gambar B",
+      "key_match": true
+    },
+    {
+      "number": 58,
+      "expected": "kuning",
+      "key_match": true
+    },
+    {
+      "number": 59,
+      "expected": "di antara sembilan anak, apel lebih banyak dipilih",
+      "key_match": true
+    },
+    {
+      "number": 60,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 61,
+      "expected": "pisang dan anggur",
+      "key_match": true
+    },
+    {
+      "number": 62,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 63,
+      "expected": "A lebih banyak satu buku",
+      "key_match": true
+    },
+    {
+      "number": 64,
+      "expected": "merah 5, biru 4, hijau 3",
+      "key_match": true
+    },
+    {
+      "number": 65,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 66,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 67,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 68,
+      "expected": "apel dan jeruk sama-sama terbanyak",
+      "key_match": true
+    },
+    {
+      "number": 69,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 70,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 71,
+      "expected": "2, paling sedikit",
+      "key_match": true
+    },
+    {
+      "number": 72,
+      "expected": "tidak, A memiliki empat dan B dua",
+      "key_match": true
+    },
+    {
+      "number": 73,
+      "expected": "kucing dan kelinci",
+      "key_match": true
+    },
+    {
+      "number": 74,
+      "expected": "apel",
+      "key_match": true
+    },
+    {
+      "number": 75,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 76,
+      "expected": "cukup, perlu 2, 3, dan 1 gambar",
+      "key_match": true
+    },
+    {
+      "number": 77,
+      "expected": "anggur",
+      "key_match": true
+    },
+    {
+      "number": 78,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 79,
+      "expected": "jeruk",
+      "key_match": true
+    },
+    {
+      "number": 80,
+      "expected": "merah 1, biru 0, hijau 3",
+      "key_match": true
+    },
+    {
+      "number": 81,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 82,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 83,
+      "expected": "jumlah catatan dua lebih banyak daripada jumlah anak",
+      "key_match": true
+    },
+    {
+      "number": 84,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 85,
+      "expected": "pisang",
+      "key_match": true
+    },
+    {
+      "number": 86,
+      "expected": "merah",
+      "key_match": true
+    },
+    {
+      "number": 87,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 88,
+      "expected": "tidak, paling banyak dapat menyamai cerita",
+      "key_match": true
+    },
+    {
+      "number": 89,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 90,
+      "expected": "16",
+      "key_match": true
+    },
+    {
+      "number": 91,
+      "expected": "total buku adalah 12",
+      "key_match": true
+    },
+    {
+      "number": 92,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 93,
+      "expected": "anggur",
+      "key_match": true
+    },
+    {
+      "number": 94,
+      "expected": "A 6, B 4, C 4",
+      "key_match": true
+    },
+    {
+      "number": 95,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 96,
+      "expected": "ayam 2, ikan 4",
+      "key_match": true
+    },
+    {
+      "number": 97,
+      "expected": "satu simbol berarti dua buku",
+      "key_match": true
+    },
+    {
+      "number": 98,
+      "expected": "A dengan B, C dengan D",
+      "key_match": true
+    },
+    {
+      "number": 99,
+      "expected": "7",
+      "key_match": true
+    },
+    {
+      "number": 100,
+      "expected": "satu jeruk dan dua anggur",
+      "key_match": true
+    }
+  ]
+}

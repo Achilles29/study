@@ -1,0 +1,59 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "26bdbea2c7028be4f0c0ac15d78cec6240579bae04c795fb6e83c09345c52ad5",
+  "questions_read": 100,
+  "questions_reauthored": 31,
+  "questions_retained": 69,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "8b9b9a2fd5a27b1f4d5892081ca4d9b76bd44a4dce72022e2a792d3495e7b02b",
+  "findings": "Read all original and final items. Legend, directions, scale, map coverage, regional boundaries, accessible routes and abstract graph reasoning. #47 hypothetical game pieces, #65/87/94/95/99 board-game symbols and tokens, #77 library counts rather than medical services standard. All fictional locations/no real routes or boundaries. Shared scopes include SD3–6 enrichment and SMP7/8 IPS, map interpretation and spatial reasoning.",
+  "images": {
+    "source_image_references": 9,
+    "kept_numbers": [
+      1,
+      4,
+      8,
+      17,
+      32,
+      61,
+      73,
+      84,
+      96
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      68,
+      95
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "6cff1669be4706d839a2af75b2151fa366433f44cc8ea72ff39ac0a6d28bcb70",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "d9ae9b312da8210882e5785fd485402bf5316be113c5668a05fa81507bcf8b76",
+    "media_native_sha256": "8aea8e1676b345947067c831b108aabeccd80ee35c1a423c51944d532c6ed367",
+    "media_design_sha256": "5f3eaeec4e909860cc9950e82b7c37ba50b02f29cc9b3df274ce02491f689a91",
+    "visual_review": "Five original graphics and two new ones visually reviewed. Nine original references and two new. Exact native pixel matching.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/pengayaan-sosial-olimpiade-ips.md",
+    "source": "Original RESEARCH.md semester1 unit3 and previous official IPAS phase B curriculum",
+    "support_sources": [
+      "https://education.nationalgeographic.org/resource/cardinal-directions-and-maps/",
+      "https://education.nationalgeographic.org/resource/measuring-distances-on-a-map/",
+      "https://www.usgs.gov/ngp-standards-and-specifications/us-topo-map-symbol-guide"
+    ],
+    "guide_read": "Original research read; concepts of cardinal directions, scale and legend. No real geographic boundaries or navigation instructions."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 recognition,30 applied interpretation and calculations,40 multi-constraint maps and graphs",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 238 shared rows across five packets.",
+    "Editorial tier and reasoning checks; no empirical Olympiad calibration."
+  ]
+}

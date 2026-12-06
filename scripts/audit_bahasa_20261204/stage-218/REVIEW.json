@@ -1,0 +1,46 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "fcabb874edc3ba06f11d81621926b7c046775b66efd7cc506c5862261fe2b541",
+  "questions_read": 100,
+  "questions_reauthored": 29,
+  "questions_retained": 71,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "26ed0afb02ef68910cb872389412654db94ab8c51066534d5ddacbb4d7c0291c",
+  "findings": "Read all 100 originals; 29 revised,71 reasons for retention. Most original arithmetic and reasoning natural. Improve wording and explicit total/operation meaning #61/63/64/66, score assumptions #75, #84 final value not amount of change, #88 specify exactly the two activities, #100 two boxes of any type allowed. Three illustrations; independent numeric references all100 including enumeration, range, minimization and reverse operations. Safe paper/reading group contexts. 50 rows finish shared SD4 math01 alongside prior stage217.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      21,
+      25,
+      91
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "2d0b5c855a04b9845e888225b3556cad9bc5867e0bbf426947c979ef1da6dc2a",
+    "media_native_sha256": "ea2ec2b58aabe0e3e3b6600ffa517fd547dd657ffea539585e23c72ed90debe0",
+    "media_design_sha256": "f94b3509941441e436749972e6bbb8aed7cd27e2d0b59e1a48ecf143af7a384d",
+    "visual_review": "Eight rows four cards each; four shelves nine books each; 2x2 sum grid top73 bottom81 left69 top-left28 bottom-right unknown. Visual and native pixel checks.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/matematika.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33608/",
+    "guide_read": "Fase B grade3 semester1 unit2, original RESEARCH and prior Panduan Matematika BSKAP2025, class3 book 2022, local sequence. Add/subtract to1000, multiplication division equal groups, remainders, comparison, reverse and multiple constraints. Shared Fase B SD4 operations foundation."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic four operations, inverse and grouping;30 multi-operation and remainder;40 transfers, reverse operations, cases, max/min, table and constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs reviewed; 50 extra shared source rows reconciled, not counted twice.",
+    "29 revised,71 retained; three new images.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

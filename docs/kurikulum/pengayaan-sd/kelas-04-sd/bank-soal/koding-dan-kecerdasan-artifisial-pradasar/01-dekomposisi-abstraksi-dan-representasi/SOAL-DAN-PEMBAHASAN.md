@@ -1,1101 +1,1118 @@
-# Dekomposisi abstraksi dan representasi — kelas 4 SD
+# Dekomposisi abstraksi dan representasi — naskah sinkron
 
-## 1. Mudah
+70 dari 100 baris materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Mira hendak menata sudut baca. Ia memisahkan pekerjaan menjadi mengelompokkan buku, membersihkan rak, dan meletakkan buku. Manfaat pembagian itu ialah ...
+## 1. Mudah — ID 31842
 
-A. setiap bagian boleh mengabaikan tujuan sudut baca
-B. semua pekerjaan harus dikerjakan pada saat yang sama
-C. setiap bagian pekerjaan lebih mudah direncanakan
-D. jumlah buku pasti menjadi lebih banyak
+Mira ingin menata sudut baca. Ia membuat tiga bagian kerja: mengelompokkan buku, menyiapkan rak, lalu menata buku. Mengapa cara ini membantu?
 
-**Kunci: C.** Memecah pekerjaan membantu mengenali bagian yang perlu dikerjakan dan hubungannya dengan tujuan. Pembagian tidak otomatis mengubah jumlah buku atau membuat semua tahap dapat bersamaan.
+- **A.** Seluruh pekerjaan harus dilakukan pada waktu yang sama.
+- **B.** Satu bagian dapat dianggap mewakili semua pekerjaan.
+- **C.** Setiap bagian bisa direncanakan dan diperiksa dengan lebih mudah.
+- **D.** Banyak buku otomatis bertambah.
 
-## 2. Mudah
+**Kunci: C.** Memecah masalah besar menjadi bagian yang jelas disebut dekomposisi. Setiap bagian dapat direncanakan menurut kebutuhan dan tetap dihubungkan dengan hasil akhir.
 
-Kotak hadiah perlu berisi kartu, pita, dan satu stiker. Daftar periksa yang paling membantu ialah ...
+## 2. Mudah — ID 31844
 
-A. hanya mencatat banyak kotak tanpa isinya
-B. mencatat pita dua kali dan tidak memeriksa kartu
-C. hanya mencatat warna kotak
-D. satu baris pemeriksaan untuk tiap isi yang diwajibkan
+Setiap kotak hadiah harus memuat kartu, pita, dan satu stiker. Daftar periksa mana membantu menemukan jika salah satu isi terlewat?
 
-**Kunci: D.** Daftar perlu mencakup semua jenis isi. Memeriksa satu bagian berulang tidak menggantikan bagian yang belum diperiksa.
+- **A.** Periksa jumlah kotak saja.
+- **B.** Periksa kartu dua kali tanpa melihat isi lain.
+- **C.** Periksa penampilan warna kotak saja.
+- **D.** Periksa kartu, pita, dan jumlah stiker pada setiap kotak.
 
-## 3. Mudah
+**Kunci: D.** Daftar periksa perlu mencantumkan setiap kebutuhan. Memeriksa satu isi berulang kali tidak menggantikan isi yang belum diperiksa.
+
+## 3. Mudah — ID 31846
 
 Tiga hiasan memiliki bagian merah–biru–merah yang sama. Apa yang dapat digunakan kembali ketika merencanakan hiasan keempat?
 
-A. rancangan bagian merah–biru–merah
-B. jumlah hiasan yang sudah dibuat sebagai pengganti pola
-C. urutan nama pembuat hiasan
-D. warna meja sebagai pengganti urutan manik
+- **A.** rancangan bagian merah–biru–merah
+- **B.** jumlah hiasan yang sudah dibuat sebagai pengganti pola
+- **C.** urutan nama pembuat hiasan
+- **D.** warna meja sebagai pengganti urutan manik
 
 **Kunci: A.** Bagian yang sama dapat dikenali sebagai pola dan dipakai kembali, sementara kebutuhan hiasan baru tetap diperiksa.
 
-## 4. Mudah
+## 4. Mudah — ID 31848
 
-Kelompok membagi kegiatan menanam menjadi menyiapkan pot dan menyiapkan bibit. Sebelum pot diisi tanah, apa yang perlu dipastikan?
+Kelompok hendak menyusun berkas ke dalam map. Mereka membagi tugas menyiapkan map kosong dan mengelompokkan berkas. Sebelum berkas dimasukkan ke map, apa yang perlu dipastikan?
 
-A. pot sudah disimpan setelah kegiatan
-B. semua bibit sudah diberi nama meski pot belum ada
-C. tanah sudah dimasukkan tanpa memilih wadah
-D. pot yang akan dipakai sudah tersedia
+- **A.** Semua map sudah dikembalikan ke lemari.
+- **B.** Berkas sudah dibagikan tanpa menentukan kelompoknya.
+- **C.** Daftar tugas sudah diberi warna.
+- **D.** Map yang akan dipakai sudah tersedia.
 
-**Kunci: D.** Pekerjaan mengisi pot memerlukan pot sebagai tempat. Ini hubungan kebutuhan antartahap, bukan sekadar urutan nama tugas.
+**Kunci: D.** Tahap memasukkan berkas memerlukan map. Ketersediaan map menjadi masukan bagi tahap selanjutnya.
 
-## 5. Mudah
+## 5. Mudah — ID 31850
 
 Dua anak mendapat tugas menata meja. Satu memasang alas, satu menaruh buku. Jika buku harus berada di atas alas, bagian mana dilakukan lebih dahulu?
 
-A. kedua bagian wajib dimulai bersamaan
-B. menaruh buku
-C. menyimpan alas setelah buku ditata
-D. memasang alas
+- **A.** kedua bagian wajib dimulai bersamaan
+- **B.** menaruh buku
+- **C.** menyimpan alas setelah buku ditata
+- **D.** memasang alas
 
 **Kunci: D.** Alas perlu tersedia sebelum buku ditempatkan di atasnya. Membagi pelaku tidak menghilangkan hubungan urutan hasil.
 
-## 6. Mudah
+## 6. Mudah — ID 31852
 
-Agar teman dapat menyiapkan paket yang sama, keterangan “isi secukupnya” sebaiknya diperjelas menjadi ...
+Sebuah kartu petunjuk berbunyi “Isi paket secukupnya”. Teman yang membaca tidak tahu banyak benda yang harus dimasukkan. Perbaikan mana paling jelas?
 
-A. isi dua kartu dan satu pensil pada setiap paket
-B. isi sebagian paket tanpa menyebut jumlah
-C. isi dengan cara yang hanya dipahami pembuat
-D. isi benda yang kebetulan ada tanpa menghitung
+- **A.** Isi setiap paket dengan dua kartu dan satu pensil.
+- **B.** Isi paket dengan beberapa alat tulis.
+- **C.** Isi paket sampai terlihat cukup.
+- **D.** Ikuti saja contoh yang belum diperlihatkan.
 
-**Kunci: A.** Jenis dan jumlah isi membuat hasil yang dimaksud dapat diperiksa dan diulang oleh orang lain.
+**Kunci: A.** Petunjuk yang menyebut jenis dan jumlah benda membantu orang lain menghasilkan paket yang sama serta memeriksa apakah hasil sesuai.
 
-## 7. Mudah
+## 7. Mudah — ID 31854
 
-Pekerjaan mencuci kuas dan merapikan pensil memakai alat berbeda serta tidak bergantung satu sama lain. Dua anak tersedia. Keduanya dapat ...
+A menata kartu warna dan B merapikan pensil. Kedua tugas tidak membutuhkan hasil satu sama lain dan memakai alat yang berbeda. Bagaimana keduanya dapat menghemat waktu?
 
-A. mengerjakan dua bagian itu bersamaan
-B. mencuci kuas tanpa air yang diperlukan
-C. menganggap kedua tugas selesai setelah satu dikerjakan
-D. selalu menunggu salah satu selesai meski tidak ada ketergantungan
+- **A.** Kerjakan tugas masing-masing pada waktu yang sama, lalu periksa kedua hasil.
+- **B.** Kerjakan kartu saja dan tandai kedua tugas selesai.
+- **C.** Tunggu kedua tugas selesai sebelum memilih alat.
+- **D.** Gabungkan semua benda tanpa melakukan pemilahan.
 
-**Kunci: A.** Bagian yang mandiri dan memiliki sumber daya masing-masing dapat dikerjakan bersamaan, selama kedua hasil tetap diperiksa.
+**Kunci: A.** Tugas yang mandiri dapat berjalan bersamaan ketika sumber dayanya tidak berbenturan. Masing-masing hasil tetap harus diselesaikan.
 
-## 8. Mudah
+## 8. Mudah — ID 31856
 
-Tugas besar menyusun pameran dipecah menjadi beberapa bagian. Bagian yang paling langsung berkaitan dengan pameran ialah ...
+Kelas akan membuat pameran hasil gambar. Bagian kerja manakah yang langsung menyiapkan pameran?
 
-A. menghitung semua kegiatan sepanjang tahun sebagai satu langkah
-B. mengganti judul menjadi kegiatan lain tanpa menyiapkan karya
-C. menentukan karya dan menyiapkan tempat pajangnya
-D. mengubah warna daftar tanpa menentukan pekerjaan
+- **A.** Hitung kegiatan olahraga pada bulan sebelumnya.
+- **B.** Ubah warna judul daftar tanpa menentukan karya.
+- **C.** Pilih gambar yang akan ditampilkan dan siapkan tempat pajangnya.
+- **D.** Buat daftar menu makan minggu depan.
 
-**Kunci: C.** Bagian pekerjaan perlu membawa kelompok menuju hasil pameran, bukan hanya mengubah nama atau tampilan daftar.
+**Kunci: C.** Bagian pekerjaan harus membawa kelompok menuju tujuan pameran. Pemilihan karya dan tempat pajang adalah bagian yang berhubungan langsung.
 
-## 9. Mudah
+## 9. Mudah — ID 31858
 
-Rani membuat satu kartu contoh dengan kolom nama dan kelas. Empat kartu berikut harus memuat informasi sejenis. Yang tetap dapat dipakai ialah ...
+Rani membuat kartu contoh untuk koleksi pameran dengan dua kolom: kode karya dan jenis karya. Empat kartu berikut menggunakan informasi sejenis. Bagian mana yang dapat dipakai ulang?
 
-A. susunan kolom nama dan kelas
-B. nama Rani pada semua kartu tanpa bertanya
-C. empat kartu kosong tanpa kolom
-D. kelas Rani untuk semua penerima
+- **A.** Susunan kolom kode dan jenis karya
+- **B.** Kode karya pertama pada semua kartu
+- **C.** Jenis karya pertama pada semua kartu
+- **D.** Seluruh isi kartu pertama tanpa perubahan
 
-**Kunci: A.** Struktur dapat sama sementara isi nama serta kelas diganti sesuai pemilik tiap kartu. Menggunakan pola tidak berarti menyalin semua isinya.
+**Kunci: A.** Struktur data dapat digunakan berulang. Isi kode dan jenis harus disesuaikan dengan setiap karya agar informasi tidak tertukar.
 
-## 10. Mudah
+## 10. Mudah — ID 31860
 
 Pada rancangan gelang, pola tiga manik ialah kuning–hijau–hijau dan diulang utuh. Bagian yang berulang paling pendek ialah ...
 
-A. hijau saja
-B. kuning–hijau–hijau
-C. kuning–hijau
-D. kuning saja
+- **A.** hijau saja
+- **B.** kuning–hijau–hijau
+- **C.** kuning–hijau
+- **D.** kuning saja
 
 **Kunci: B.** Pengulangan harus menghasilkan seluruh urutan yang dinyatakan. Dua atau satu manik tidak cukup membentuk kelompok kuning–hijau–hijau itu.
 
-## 11. Mudah
+## 11. Mudah — ID 31862
 
-Sebelum membagi tugas, kelompok perlu menyepakati ...
+Tim hendak membagi pekerjaan membuat papan informasi. Sebelum membagi tugas, hal apa yang paling perlu ditentukan?
 
-A. bahwa setiap orang harus mengerjakan seluruh pekerjaan sendiri
-B. bahwa bagian tersulit pasti tidak perlu dikerjakan
-C. hasil akhir yang ingin dicapai
-D. siapa yang selesai paling awal tanpa mengetahui tugas
+- **A.** Warna tulisan nama petugas saja
+- **B.** Siapa yang datang paling awal
+- **C.** Hasil akhir yang hendak dicapai
+- **D.** Jumlah centang pada daftar lama
 
-**Kunci: C.** Tujuan akhir membantu menentukan bagian yang dibutuhkan dan cara memeriksa apakah pembagian sudah lengkap.
+**Kunci: C.** Tujuan membantu mengenali bagian yang diperlukan dan menilai apakah hasil tiap bagian dapat digabung menjadi papan informasi yang dimaksud.
 
-## 12. Mudah
+## 12. Mudah — ID 31864
 
-Petugas A mencatat nama, petugas B membuat label dari catatan itu. Informasi apa harus diterima B?
+Petugas A mencatat kode koleksi, sedangkan B membuat label berdasarkan catatan tersebut. Apa yang B perlukan dari A?
 
-A. daftar warna pita tanpa nama
-B. catatan nama yang akan ditulis pada label
-C. label kosong sebagai bukti semua nama sudah benar
-D. hanya jumlah kursi di ruang kerja
+- **A.** Daftar warna meja tanpa kode
+- **B.** Daftar kode koleksi yang akan ditulis pada label
+- **C.** Jumlah tempat duduk di ruang kerja
+- **D.** Label jadi sebelum daftar dibuat
 
-**Kunci: B.** Hasil tugas A menjadi bahan tugas B. Informasi yang berpindah perlu sesuai dengan kebutuhan pekerjaan penerimanya.
+**Kunci: B.** Keluaran A adalah daftar kode yang menjadi masukan bagi pekerjaan B. Informasi yang diserahkan harus sesuai dengan kebutuhan tahap selanjutnya.
 
-## 13. Mudah
+## 13. Mudah — ID 31866
 
-Setiap tanaman diperiksa lewat dua hal: kondisi tanah dan keadaan daun. Untuk tanaman berikutnya, cara yang dapat dipakai ulang ialah ...
+Pada lembar pengamatan gambar tumbuhan, setiap gambar diperiksa berdasarkan dua ciri: warna daun dan bentuk daun. Bagaimana memeriksa gambar berikutnya?
 
-A. dua jenis pemeriksaan yang sama dengan hasil dicatat masing-masing
-B. hanya nama tanaman diganti dan semua hasil dianggap sama
-C. bagian daun selalu dilewati setelah tanah diperiksa
-D. hasil tanaman pertama disalin meski belum diperiksa
+- **A.** Gunakan dua ciri yang sama, tetapi catat hasil sesuai gambar yang diperiksa.
+- **B.** Salin hasil gambar pertama karena langkahnya sama.
+- **C.** Periksa warna saja sebab bentuk telah diperiksa pada gambar pertama.
+- **D.** Catat hasil sebelum melihat gambar.
 
-**Kunci: A.** Prosedur pemeriksaan dapat sama, tetapi hasil setiap tanaman perlu diperoleh dari pengamatan tanaman itu sendiri.
+**Kunci: A.** Langkah pemeriksaan dapat diulang untuk berbagai gambar. Hasil tetap berasal dari ciri masing-masing gambar, bukan salinan hasil sebelumnya.
 
-## 14. Mudah
+## 14. Mudah — ID 31868
 
-Ada tiga kelompok tugas, tetapi dua anak mendapat bagian yang sama dan satu bagian belum ada penanggung jawab. Kekurangan pembagian ialah ...
+Sebuah papan kerja memuat tiga bagian: menyiapkan kartu, memasang label, dan memeriksa hasil. Dua anak sama-sama mendapat tugas label, sedangkan bagian pemeriksaan belum mempunyai petugas. Apa kekurangan rencana itu?
 
-A. bagian yang tidak dipilih pasti sudah selesai
-B. ada pekerjaan yang belum terjamin dikerjakan
-C. semua pekerjaan otomatis terbagi merata
-D. dua anak pada satu bagian selalu membuktikan pembagian lengkap
+- **A.** Seluruh bagian sudah terjamin karena ada dua petugas label.
+- **B.** Satu bagian belum memiliki penanggung jawab.
+- **C.** Pemeriksaan hasil pasti sudah dilakukan ketika label selesai.
+- **D.** Tugas memasang label otomatis tidak diperlukan.
 
-**Kunci: B.** Jumlah nama petugas saja belum menunjukkan cakupan. Perlu mencocokkan bagian pekerjaan dengan orang yang bertanggung jawab.
+**Kunci: B.** Pembagian nama petugas harus cocok dengan bagian pekerjaan. Banyak petugas pada satu bagian belum menjamin bagian lain telah ditangani.
 
-## 15. Mudah
+## 15. Mudah — ID 31870
 
 Pada rencana membuat sampul, ukuran buku diperlukan sebelum kertas dipilih. Yang merupakan masukan untuk memilih kertas ialah ...
 
-A. panjang dan lebar buku
-B. nama buku lain yang tidak akan disampul
-C. warna rak sesudah kegiatan
-D. jumlah teman yang tidak ikut tanpa ukuran buku
+- **A.** panjang dan lebar buku
+- **B.** nama buku lain yang tidak akan disampul
+- **C.** warna rak sesudah kegiatan
+- **D.** jumlah teman yang tidak ikut tanpa ukuran buku
 
 **Kunci: A.** Pilihan kertas perlu sesuai ukuran buku. Informasi yang menjadi bahan keputusan disebut masukan pada model kerja sederhana ini.
 
-## 16. Mudah
+## 16. Mudah — ID 31872
 
 Sesudah bagian melipat selesai, anak menyerahkan kertas yang sudah terlipat kepada bagian menghias. Yang diserahkan merupakan ...
 
-A. hasil satu bagian untuk dipakai bagian berikutnya
-B. tugas yang tidak berhubungan dengan hiasan
-C. bukti bahwa semua hiasan sudah selesai
-D. pengganti seluruh bahan hiasan
+- **A.** hasil satu bagian untuk dipakai bagian berikutnya
+- **B.** tugas yang tidak berhubungan dengan hiasan
+- **C.** bukti bahwa semua hiasan sudah selesai
+- **D.** pengganti seluruh bahan hiasan
 
 **Kunci: A.** Hasil lipatan menjadi benda yang akan dihias. Pekerjaan berikut masih perlu dilakukan; menyerahkan hasil antara belum berarti proyek akhir selesai.
 
-## 17. Mudah
+## 17. Mudah — ID 31874
 
-Paket A dan B sama-sama memerlukan pemeriksaan nama, tetapi isi alatnya berbeda. Bagian yang sama dapat direncanakan bersama, yaitu ...
+Paket P memuat buku, Q memuat pensil. Keduanya perlu label kode yang cocok. Bagian mana yang dapat direncanakan dengan cara umum yang sama?
 
-A. isi alat kedua paket dianggap sama
-B. satu paket tidak perlu diperiksa
-C. nama pemilik kedua paket selalu disamakan
-D. cara memeriksa kecocokan nama pada paket
+- **A.** Mengisi kedua paket dengan buku saja
+- **B.** Menganggap isi P dan Q sudah sama
+- **C.** Menggunakan kode yang sama untuk setiap paket
+- **D.** Memeriksa kecocokan kode pada label
 
-**Kunci: D.** Kesamaan proses pemeriksaan tidak menghapus perbedaan isi dan pemilik paket. Mencari pola membantu memakai cara yang sesuai berulang.
+**Kunci: D.** Pemeriksaan kode berlaku pada kedua jenis paket. Isi tetap mengikuti kebutuhan P atau Q masing-masing.
 
-## 18. Mudah
+## 18. Mudah — ID 31876
 
-Kelompok akan memeriksa apakah semua rak sudah berlabel. Penanda selesai yang paling jelas ialah ...
+Kelas hendak memeriksa semua rak pada denah latihan sudah diberi label. Kapan tugas itu layak ditandai selesai?
 
-A. jumlah label tidak dihitung tetapi kegiatan sudah lama
-B. semua kertas dipindah meski label belum dipasang
-C. setiap rak yang diwajibkan telah mempunyai label yang cocok
-D. satu label pertama sudah ditulis
+- **A.** Waktu mengerjakan sudah cukup lama.
+- **B.** Satu label pertama telah ditulis.
+- **C.** Setiap rak yang termasuk tugas memiliki label yang sesuai.
+- **D.** Semua kertas label telah dikeluarkan dari map.
 
-**Kunci: C.** Tujuan akhir meliputi semua rak dan kecocokan label. Lama bekerja atau keberhasilan satu rak belum membuktikan cakupan itu.
+**Kunci: C.** Tanda selesai harus berdasarkan hasil yang disyaratkan, yaitu cakupan seluruh rak dan kecocokan label. Lama bekerja atau satu label jadi belum membuktikan hal tersebut.
 
-## 19. Mudah
+## 19. Mudah — ID 31878
 
-Kegiatan merapikan kelas dipecah menurut area: rak, meja, dan lantai. Apa yang perlu dijaga saat hasil digabung?
+Kegiatan menata kelas dibagi menurut tiga area: rak, meja, dan lantai. Setelah masing-masing selesai, apa yang harus diperiksa bersama?
 
-A. tidak ada area yang terlewat dan hasil tiap area diperiksa
-B. hasil lantai boleh diabaikan karena meja selesai
-C. semua petugas hanya memeriksa area rak
-D. nama area diganti untuk menghindari pemeriksaan
+- **A.** Semua area dalam rencana telah ditangani dan hasil masing-masing sesuai.
+- **B.** Hanya area yang selesai paling awal.
+- **C.** Jumlah nama petugas tanpa melihat hasilnya.
+- **D.** Nama area yang paling panjang.
 
-**Kunci: A.** Pembagian menurut area membantu cakupan, tetapi hasil gabungan tetap perlu diperiksa terhadap seluruh area yang disepakati.
+**Kunci: A.** Pemecahan menurut area membantu pembagian. Pemeriksaan gabungan memastikan tidak ada bagian tujuan akhir yang tertinggal.
 
-## 20. Mudah
+## 20. Mudah — ID 31880
 
 Tiga gambar dibuat dengan dasar lingkaran yang sama, lalu ditambah hiasan berbeda. Bagian yang digunakan ulang ialah ...
 
-A. bentuk dasar lingkaran
-B. jumlah gambar menggantikan bentuk dasarnya
-C. semua hiasan harus sama persis
-D. seluruh gambar dianggap mempunyai isi sama
+- **A.** bentuk dasar lingkaran
+- **B.** jumlah gambar menggantikan bentuk dasarnya
+- **C.** semua hiasan harus sama persis
+- **D.** seluruh gambar dianggap mempunyai isi sama
 
 **Kunci: A.** Pola bersama dapat berupa struktur dasar, sementara variasi pada bagian lain tetap diperbolehkan sesuai tujuan.
 
-## 21. Mudah
+## 21. Mudah — ID 31882
 
-Sebelum menulis petunjuk “tempelkan di sana”, penulis hendak membantu pembaca yang tidak melihat gerak tangannya. Yang perlu ditambahkan ialah ...
+Ari menulis petunjuk “Tempelkan di sana”, tetapi pembaca berada di ruang lain dan tidak bisa melihat gerak tangan Ari. Apa yang perlu diperjelas?
 
-A. hanya nama penulis petunjuk
-B. jumlah kalimat tanpa menjelaskan sasaran
-C. nama benda dan tempat menempelkannya
-D. hanya kata segera tanpa lokasi
+- **A.** Nama penulis saja
+- **B.** Jumlah kata pada kalimat
+- **C.** Benda yang ditempel dan lokasi yang dimaksud
+- **D.** Tambahkan tulisan “segera” tanpa menunjukkan sasaran
 
-**Kunci: C.** Petunjuk perlu menyebut objek dan tujuan yang dapat dikenali. Pembaca tidak dapat memakai gerak tangan yang tidak terlihat.
+**Kunci: C.** Pembaca memerlukan objek tindakan dan tempat tujuan yang jelas. Instruksi harus dapat dipahami tanpa bergantung pada isyarat yang tidak tersedia.
 
-## 22. Mudah
+## 22. Mudah — ID 74320
 
 Model antrean ingin mengetahui urutan orang dilayani. Informasi paling penting ialah ....
 
-A. warna kaus kaki semua orang
-B. lagu favorit petugas
-C. urutan datang dan aturan giliran
-D. harga dinding
+- **A.** warna kaus kaki semua orang
+- **B.** lagu favorit petugas
+- **C.** urutan datang dan aturan giliran
+- **D.** harga dinding
 
 **Kunci: C.** Model memilih informasi sesuai pertanyaan. Detail lain dapat diabaikan bila tidak memengaruhi aturan urutan yang diteliti.
 
-## 23. Mudah
+## 23. Mudah — ID 74322
 
 Peta permainan mengganti meja dan kursi menjadi kotak penghalang. Ini merupakan ....
 
-A. bukti semua perabot berbentuk kotak nyata
-B. penghapusan semua aturan
-C. penyederhanaan yang mempertahankan batas rute
-D. perubahan tujuan menjadi memilih warna
+- **A.** bukti semua perabot berbentuk kotak nyata
+- **B.** penghapusan semua aturan
+- **C.** penyederhanaan yang mempertahankan batas rute
+- **D.** perubahan tujuan menjadi memilih warna
 
 **Kunci: C.** Representasi dapat berbeda dari bentuk nyata tetapi tetap berguna bila menjaga informasi yang diperlukan untuk masalah rute.
 
-## 24. Mudah
+## 24. Mudah — ID 74324
 
 Satu tugas “buat kartu nama” dipecah menjadi baca daftar, isi kartu, periksa, lalu cetak. Tujuan pembagian itu ialah ....
 
-A. membuat bagian dan hubungan pekerjaan lebih jelas
-B. menghapus kebutuhan hasil akhir
-C. mengganti nama orang
-D. menjamin tidak ada kesalahan lagi
+- **A.** membuat bagian dan hubungan pekerjaan lebih jelas
+- **B.** menghapus kebutuhan hasil akhir
+- **C.** mengganti nama orang
+- **D.** menjamin tidak ada kesalahan lagi
 
 **Kunci: A.** Dekomposisi membantu menata pekerjaan, tetapi hasil bagian tetap perlu diperiksa serta digabung.
 
-## 25. Mudah
+## 25. Mudah — ID 74326
 
 Model menghitung jumlah buku, bukan isi ceritanya. Data yang dapat dikesampingkan untuk hitungan sederhana ialah ....
 
-A. batas buku yang dihitung
-B. alur cerita tiap buku
-C. cara menghindari hitungan ganda
-D. banyak buku pada tiap rak
+- **A.** batas buku yang dihitung
+- **B.** alur cerita tiap buku
+- **C.** cara menghindari hitungan ganda
+- **D.** banyak buku pada tiap rak
 
 **Kunci: B.** Abstraksi menyesuaikan tujuan. Isi cerita tidak diperlukan untuk jumlah, sedangkan batas dan cara menghitung tetap penting.
 
-## 26. Mudah
+## 26. Mudah — ID 74328
 
 Simbol bintang dipakai untuk benda yang harus dikunjungi pada grid. Agar orang lain paham, perlu ....
 
-A. harga pensil
-B. warna tas pembuat
-C. legenda arti bintang
-D. nama semua penonton
+- **A.** harga pensil
+- **B.** warna tas pembuat
+- **C.** legenda arti bintang
+- **D.** nama semua penonton
 
 **Kunci: C.** Representasi perlu makna yang dapat dibaca bersama. Bentuk simbol tidak otomatis memberi arti yang sama pada semua model.
 
-## 27. Mudah
+## 27. Mudah — ID 74330
 
 Model jadwal tidak mencatat warna ruangan karena tidak memengaruhi ketersediaan waktunya. Keputusan itu ....
 
-A. menghapus semua ruangan
-B. membuat semua jadwal salah
-C. berarti warna tak pernah berguna pada masalah apa pun
-D. dapat tepat untuk tujuan jadwal tersebut
+- **A.** menghapus semua ruangan
+- **B.** membuat semua jadwal salah
+- **C.** berarti warna tak pernah berguna pada masalah apa pun
+- **D.** dapat tepat untuk tujuan jadwal tersebut
 
 **Kunci: D.** Informasi relevan bergantung tujuan. Mengabaikan warna pada satu model tidak menyatakan warna tidak penting dalam konteks lain.
 
-## 28. Mudah
+## 28. Mudah — ID 74332
 
 Dua benda berbeda boleh memakai simbol sama bila ....
 
-A. pembuat ingin menyembunyikan larangan
-B. perbedaan yang diabaikan tidak dibutuhkan tujuan model
-C. namanya sama panjang
-D. semua cirinya harus sama di dunia nyata
+- **A.** pembuat ingin menyembunyikan larangan
+- **B.** perbedaan yang diabaikan tidak dibutuhkan tujuan model
+- **C.** namanya sama panjang
+- **D.** semua cirinya harus sama di dunia nyata
 
 **Kunci: B.** Satu simbol dapat mewakili kategori untuk tujuan tertentu, asalkan tidak menghapus perbedaan yang memengaruhi jawaban.
 
-## 29. Mudah
+## 29. Mudah — ID 74334
 
 Daftar kerja menyebut hasil tiap tahap agar ....
 
-A. nama tahap berubah otomatis
-B. tahap berikut tahu apa yang diterimanya
-C. tidak perlu pengujian
-D. semua orang wajib mengerjakan hal identik
+- **A.** nama tahap berubah otomatis
+- **B.** tahap berikut tahu apa yang diterimanya
+- **C.** tidak perlu pengujian
+- **D.** semua orang wajib mengerjakan hal identik
 
 **Kunci: B.** Hubungan masukan/hasil antartahap membantu menyambungkan pekerjaan. Pembagian saja belum menjamin hasil dapat dipakai bersama.
 
-## 30. Mudah
+## 30. Mudah — ID 74336
 
 Model rute menghapus pintu yang ternyata satu-satunya jalan keluar. Masalahnya ialah ....
 
-A. warna model kurang banyak
-B. pintu tidak pernah relevan
-C. model selalu terlalu rinci
-D. informasi penting bagi tujuan ikut dihilangkan
+- **A.** warna model kurang banyak
+- **B.** pintu tidak pernah relevan
+- **C.** model selalu terlalu rinci
+- **D.** informasi penting bagi tujuan ikut dihilangkan
 
 **Kunci: D.** Penyederhanaan harus mempertahankan batas penting. Menghilangkan satu-satunya jalan dapat membuat solusi model tidak berlaku pada keadaan yang dituju.
 
-## 31. Sedang
+## 31. Sedang — ID 31902
 
-Dua anak membuat kartu undangan. A menulis nama, B memasukkan kartu ke amplop. Nama harus diperiksa sebelum kartu dimasukkan. Pembagian mana menjaga hubungan hasil antartugas?
+A membuat kartu kode pameran dan B memasukkannya ke amplop. Setiap kode harus diperiksa sebelum masuk amplop. Urutan pembagian mana memenuhi syarat?
 
-A. A menyerahkan kartu kosong, B memasukkan sebelum nama ditulis
-B. A memeriksa amplop saja tanpa memeriksa nama pada kartu
-C. A menulis dan memeriksa nama, lalu menyerahkan kartu kepada B untuk dimasukkan
-D. B memasukkan kartu lebih dahulu agar A tidak perlu menyerahkan hasil
+- **A.** A menyerahkan kartu kosong, B memasukkannya terlebih dahulu.
+- **B.** B menerima amplop sebelum kartu ditulis dan menandai tugas selesai.
+- **C.** A menulis dan memeriksa kode, kemudian B menerima kartu untuk dimasukkan.
+- **D.** A hanya memeriksa jumlah amplop tanpa memeriksa kode.
 
-**Kunci: C.** Kartu yang diterima B perlu sudah mempunyai nama yang diperiksa. Tanggung jawab dan keadaan hasil saat diserahkan harus jelas.
+**Kunci: C.** B memerlukan kartu yang sudah melalui tahap penulisan dan pemeriksaan. Keadaan hasil saat diserahkan harus memenuhi kebutuhan tahap berikutnya.
 
-## 32. Sedang
+## 32. Sedang — ID 31904
 
 Rencana poster dipecah menjadi memilih pesan, menulis, menggambar, dan memeriksa. Gambar harus sesuai pesan, tetapi warna boleh dipilih kemudian. Bagian apa paling perlu selesai sebelum gambar dibuat?
 
-A. pemasangan poster di dinding
-B. seluruh catatan refleksi sesudah pameran
-C. pengemasan sisa cat setelah kegiatan
-D. pesan yang akan disampaikan
+- **A.** pemasangan poster di dinding
+- **B.** seluruh catatan refleksi sesudah pameran
+- **C.** pengemasan sisa cat setelah kegiatan
+- **D.** pesan yang akan disampaikan
 
 **Kunci: D.** Gambar memakai pesan sebagai acuan isi. Warna dapat menyusul, tetapi tanpa pesan kelompok belum dapat menilai kesesuaian gambar.
 
-## 33. Sedang
+## 33. Sedang — ID 31906
 
 Enam kotak dibagi untuk diperiksa oleh A dan B. A memeriksa kotak 1–3, B 3–5. Apa kekurangan cakupannya?
 
-A. kotak 1 belum dijadwalkan dan 6 diperiksa dua kali
-B. semua kotak sudah diperiksa tepat sekali
-C. jumlah petugas dua pasti menjamin enam kotak tercakup
-D. kotak 3 diperiksa dua orang, sedangkan 6 belum dijadwalkan
+- **A.** kotak 1 belum dijadwalkan dan 6 diperiksa dua kali
+- **B.** semua kotak sudah diperiksa tepat sekali
+- **C.** jumlah petugas dua pasti menjamin enam kotak tercakup
+- **D.** kotak 3 diperiksa dua orang, sedangkan 6 belum dijadwalkan
 
 **Kunci: D.** Dua daftar berbagi kotak 3 dan sama-sama tidak mencantumkan 6. Perlu memeriksa kecocokan seluruh daftar, bukan hanya banyak nomor yang ditulis.
 
-## 34. Sedang
+## 34. Sedang — ID 31908
 
-Bagian mengukur menyerahkan catatan “panjang 20”. Bagian memotong harus menyiapkan pita 20 cm. Informasi apa masih perlu dikonfirmasi sebelum memakai catatan itu?
+Petugas model ukuran mencatat “panjang 20”. Bagian berikutnya membutuhkan garis pita sepanjang 20 cm pada denah. Informasi apa yang belum jelas pada catatan pertama?
 
-A. urutan pekerjaan melipat tanpa ukuran pita
-B. satuan 20 dan benda yang diukur
-C. jenis perekat yang dipakai setelah pita dipotong
-D. jumlah potongan yang diminta tanpa satuan panjang
+- **A.** Warna garis pada denah saja
+- **B.** Benda yang diukur dan satuan panjang yang dipakai
+- **C.** Nama petugas yang menggambar garis
+- **D.** Nomor halaman catatan tanpa keterangan ukuran
 
-**Kunci: B.** Angka tanpa satuan dan objek dapat ditafsirkan berbeda. Penerima perlu memastikan catatan memang panjang pita dalam sentimeter.
+**Kunci: B.** Angka20 saja tidak menentukan apakah itu panjang pita atau ukuran lain, dan belum memberi satuan. Masukan perlu menyebut objek dan satuan.
 
-## 35. Sedang
+## 35. Sedang — ID 31910
 
 Tiga sampul dibuat untuk buku 20 × 15 cm. Buku berikut berukuran 24 × 15 cm. Apa yang boleh dipakai ulang dan apa yang perlu diperiksa ulang?
 
-A. semua ukuran lama disalin tanpa mengukur
-B. seluruh tahap lama harus dibuang meski hanya satu ukuran berubah
-C. warna buku memastikan ukuran potong tetap sama
-D. tahap membuat sampul dapat dipakai, ukuran potong disesuaikan buku baru
+- **A.** semua ukuran lama disalin tanpa mengukur
+- **B.** seluruh tahap lama harus dibuang meski hanya satu ukuran berubah
+- **C.** warna buku memastikan ukuran potong tetap sama
+- **D.** tahap membuat sampul dapat dipakai, ukuran potong disesuaikan buku baru
 
 **Kunci: D.** Struktur pekerjaan dapat sama, tetapi parameter ukuran berubah. Menggunakan pola menuntut membedakan bagian tetap dan bagian yang perlu disesuaikan.
 
-## 36. Sedang
+## 36. Sedang — ID 31912
 
 Dua anak memakai satu penggaris untuk dua kartu. Masing-masing dapat menulis nama tanpa penggaris. Rencana mana mengurangi benturan alat sambil menyelesaikan kedua kartu?
 
-A. keduanya mengukur dengan penggaris yang sama pada saat bersamaan
-B. A mengukur dua kartu tetapi kartu B tidak pernah diberi nama
-C. A mengukur saat B menulis nama, lalu penggaris dipakai B saat A menulis
-D. B menulis kedua nama, lalu anggap semua ukuran sudah diperiksa
+- **A.** keduanya mengukur dengan penggaris yang sama pada saat bersamaan
+- **B.** A mengukur dua kartu tetapi kartu B tidak pernah diberi nama
+- **C.** A mengukur saat B menulis nama, lalu penggaris dipakai B saat A menulis
+- **D.** B menulis kedua nama, lalu anggap semua ukuran sudah diperiksa
 
 **Kunci: C.** Tugas dipecah menurut kebutuhan alat. Bagian tanpa alat dapat berjalan ketika alat dipakai orang lain, lalu peran berganti tanpa menghilangkan tugas.
 
-## 37. Sedang
+## 37. Sedang — ID 31914
 
 Satu paket memerlukan pemeriksaan nama lalu pemeriksaan isi. Tiga paket berbeda dibuat. Berapa pemeriksaan bagian yang diperlukan jika dua pemeriksaan itu dilakukan pada setiap paket?
 
-A. 5
-B. 2
-C. 6
-D. 3
+- **A.** 5
+- **B.** 2
+- **C.** 6
+- **D.** 3
 
 **Kunci: C.** Ada dua jenis pemeriksaan pada tiga paket: 2 + 2 + 2 = 6. Memeriksa satu paket lengkap tidak menggantikan pemeriksaan paket lain.
 
-## 38. Sedang
+## 38. Sedang — ID 31916
 
 Untuk setiap tanaman, kelompok memakai langkah melihat tanah, mengamati daun, lalu mencatat. Tanaman A daunnya berlubang, B tidak. Apa arti menemukan pola langkah yang sama?
 
-A. hasil B harus dibuat sama dengan A
-B. cara pemeriksaan dapat sama, tetapi hasil A dan B tetap berbeda sesuai pengamatan
-C. langkah mencatat hanya diperlukan untuk tanaman pertama
-D. lubang daun A membuktikan semua tanaman mempunyai lubang
+- **A.** hasil B harus dibuat sama dengan A
+- **B.** cara pemeriksaan dapat sama, tetapi hasil A dan B tetap berbeda sesuai pengamatan
+- **C.** langkah mencatat hanya diperlukan untuk tanaman pertama
+- **D.** lubang daun A membuktikan semua tanaman mempunyai lubang
 
 **Kunci: B.** Pola terletak pada cara kerja, bukan keharusan hasil identik. Data tiap benda diperoleh dari pemeriksaannya sendiri.
 
-## 39. Sedang
+## 39. Sedang — ID 31918
 
 Dua jenis paket sama-sama memerlukan label nama. Paket merah berisi buku, paket biru berisi pensil. Pemecahan yang menjaga bagian umum dan khusus ialah ...
 
-A. nama penerima disamakan karena warna paket sudah membedakan isi
-B. paket biru tidak perlu pemeriksaan nama karena isinya berbeda
-C. pemeriksaan nama untuk semua paket, kemudian pemeriksaan isi sesuai jenis
-D. pemeriksaan isi buku untuk semua paket
+- **A.** nama penerima disamakan karena warna paket sudah membedakan isi
+- **B.** paket biru tidak perlu pemeriksaan nama karena isinya berbeda
+- **C.** pemeriksaan nama untuk semua paket, kemudian pemeriksaan isi sesuai jenis
+- **D.** pemeriksaan isi buku untuk semua paket
 
 **Kunci: C.** Pemeriksaan nama merupakan kebutuhan umum. Isi buku atau pensil mengikuti jenis paket, sehingga tidak semua bagian dapat disamakan.
 
-## 40. Sedang
+## 40. Sedang — ID 31920
 
-Setelah daftar pengunjung selesai, dua nama baru ditambahkan. Bagian pencetakan memakai daftar itu untuk membuat kartu nama. Tindakan mana menghindari hasil cetak memakai data lama?
+Daftar kode karya sudah dikirim ke bagian pencetakan label. Dua kode baru kemudian ditambahkan. Apa yang mencegah bagian cetak memakai data lama?
 
-A. ganti warna judul daftar tanpa mengirim nama baru
-B. kirim daftar terbaru dan tandai dua nama tambahan sebelum dicetak
-C. cetak dari versi lama karena jumlah halaman tetap
-D. tunggu semua kartu dibagikan baru periksa dua nama
+- **A.** Ubah warna judul daftar lama.
+- **B.** Kirim daftar terbaru dan jelaskan perubahan sebelum mencetak.
+- **C.** Cetak menggunakan salinan lama karena jumlah lembar sama.
+- **D.** Gunakan nomor halaman lama sebagai pengganti dua kode baru.
 
-**Kunci: B.** Perubahan masukan memengaruhi hasil tahap berikut. Penerima perlu tahu versi yang berlaku serta tambahan yang harus ikut diproses.
+**Kunci: B.** Perubahan masukan dapat mengubah hasil berikutnya. Bagian yang memakai data perlu mengetahui versi yang berlaku dan tambahan yang harus disertakan.
 
-## 41. Sedang
+## 41. Sedang — ID 31922
 
 Kegiatan memeriksa buku dibagi menjadi memeriksa sampul dan memeriksa halaman. Jika petugas hanya melaporkan “sampul baik”, status seluruh buku sebaiknya ...
 
-A. tidak perlu catatan lagi karena satu bagian sudah baik
-B. langsung lengkap karena sampul ada di luar
-C. belum dinyatakan lengkap sampai halaman juga diperiksa
-D. pasti rusak karena halaman belum diperiksa
+- **A.** tidak perlu catatan lagi karena satu bagian sudah baik
+- **B.** langsung lengkap karena sampul ada di luar
+- **C.** belum dinyatakan lengkap sampai halaman juga diperiksa
+- **D.** pasti rusak karena halaman belum diperiksa
 
 **Kunci: C.** Hasil satu bagian tidak menyatakan keadaan bagian lain. Belum diperiksa dibedakan dari sudah baik maupun sudah rusak.
 
-## 42. Sedang
+## 42. Sedang — ID 31924
 
-Dua kelompok boleh membagi kebun menurut area atau menurut jenis tugas. Apa dasar menilai apakah cara pembagiannya cukup?
+Saat menata pameran, kelompok P membagi pekerjaan menurut sudut ruang, sedangkan kelompok Q menurut jenis tugas. Bagaimana menilai apakah pembagian masing-masing dapat digunakan?
 
-A. harus memilih area karena semua pembagian lain selalu salah
-B. cara dengan nama bagian paling banyak selalu terbaik
-C. semua kebutuhan tercakup, tanggung jawab jelas, dan hasil dapat digabung
-D. harus memilih jenis tugas karena area tidak boleh dipakai
+- **A.** Pasti pilih pembagian menurut sudut tanpa menilai hasil.
+- **B.** Pasti pilih pembagian menurut tugas meski ada bagian terlewat.
+- **C.** Periksa cakupan seluruh kebutuhan, kejelasan tanggung jawab, dan cara menggabungkan hasil.
+- **D.** Pilih daftar dengan jumlah nama bagian paling banyak.
 
-**Kunci: C.** Ada lebih dari satu pembagian yang mungkin. Ukurannya adalah kelengkapan, kejelasan hubungan, dan kemampuan menghasilkan tujuan bersama.
+**Kunci: C.** Satu masalah dapat dipecah dengan lebih dari satu cara. Keduanya dapat layak bila kebutuhan terpenuhi, tanggung jawab jelas, dan keluaran setiap bagian dapat digabung.
 
-## 43. Sedang
+## 43. Sedang — ID 31926
 
 Pola hiasan ialah satu lingkaran lalu dua kotak, diulang utuh. Anak membagi urutan menjadi tiga bagian: lingkaran–kotak; kotak–lingkaran; kotak–kotak. Apa masalah jika tiap bagian itu dianggap pola dasar yang sama?
 
-A. potongan tidak menunjukkan unit berulang yang sama meski seluruh urutannya benar
-B. setiap pola dasar harus satu bentuk saja
-C. seluruh enam bentuk pasti salah urutan
-D. dua kotak tidak boleh muncul pada pola apa pun
+- **A.** potongan tidak menunjukkan unit berulang yang sama meski seluruh urutannya benar
+- **B.** setiap pola dasar harus satu bentuk saja
+- **C.** seluruh enam bentuk pasti salah urutan
+- **D.** dua kotak tidak boleh muncul pada pola apa pun
 
 **Kunci: A.** Urutan enam bentuk dapat benar, tetapi pengelompokan yang diberikan berbeda-beda. Unit bersama yang sesuai ialah lingkaran–kotak–kotak.
 
-## 44. Sedang
+## 44. Sedang — ID 31928
 
 Tiga kartu dibuat dengan pola judul, gambar, pesan. Kartu keempat diminta tanpa gambar tetapi tetap berjudul dan berpesan. Apa penyesuaian yang tepat?
 
-A. pakai struktur yang masih diperlukan dan tandai bagian gambar memang tidak diminta
-B. hilangkan judul dan pesan karena satu bagian berbeda
-C. anggap kartu tanpa gambar selalu belum selesai meski itu permintaannya
-D. tambahkan gambar agar semua kartu harus persis sama
+- **A.** pakai struktur yang masih diperlukan dan tandai bagian gambar memang tidak diminta
+- **B.** hilangkan judul dan pesan karena satu bagian berbeda
+- **C.** anggap kartu tanpa gambar selalu belum selesai meski itu permintaannya
+- **D.** tambahkan gambar agar semua kartu harus persis sama
 
 **Kunci: A.** Pola membantu merencanakan, tetapi hasil dinilai terhadap kebutuhan kartu yang sedang dibuat. Perbedaan yang diminta perlu dibedakan dari bagian terlewat.
 
-## 45. Sedang
+## 45. Sedang — ID 31930
 
-Untuk menyusun laporan, tim perlu daftar nama dan catatan hasil. Daftar selesai lebih dahulu, catatan hasil belum. Kapan laporan lengkap dapat disusun menurut kebutuhan itu?
+Tim laporan memerlukan daftar kode koleksi dan catatan hasil pengamatan. Daftar kode telah selesai, tetapi catatan hasil masih dikerjakan. Kapan laporan lengkap dapat disusun?
 
-A. sebelum ada bahan apa pun lalu dianggap selesai
-B. hanya saat semua petugas mengerjakan satu tugas yang sama
-C. sesaat daftar selesai meskipun hasil belum ada
-D. setelah kedua bahan yang diperlukan tersedia
+- **A.** Ketika daftar kode selesai walaupun hasil belum tersedia.
+- **B.** Ketika bagian laporan belum menerima keduanya.
+- **C.** Setelah semua petugas mengganti nama tugas.
+- **D.** Setelah daftar kode dan catatan hasil sama-sama tersedia.
 
-**Kunci: D.** Laporan memerlukan dua masukan. Selesainya satu cabang pekerjaan belum memenuhi kebutuhan untuk menggabungkan hasil akhir.
+**Kunci: D.** Laporan membutuhkan dua masukan. Kesiapan salah satu belum cukup untuk menyusun hasil lengkap.
 
-## 46. Sedang
+## 46. Sedang — ID 31932
 
-Bagian mencuci menyatakan “kuas siap” sesudah dibilas. Bagian menyimpan mengira siap berarti sudah kering. Akibatnya kuas basah masuk tempat tertutup. Bagian rencana apa perlu diperbaiki?
+Bagian penataan melaporkan kartu “siap” ketika sudah dikelompokkan. Bagian pengemasan memahami siap sebagai kartu dengan kode yang sudah diperiksa. Akibatnya kartu belum diperiksa ikut dikemas. Bagian rencana mana harus diperbaiki?
 
-A. nama warna cat tanpa mengubah arti siap
-B. jumlah petugas ditambah tanpa menyepakati keadaan kuas
-C. kondisi hasil saat diserahkan: dibilas atau sudah kering
-D. semua pencucian dibatalkan meski kuas perlu dibersihkan
+- **A.** Tambahkan jumlah kelompok tanpa menyepakati arti siap.
+- **B.** Ubah warna kartu tanpa memeriksa kode.
+- **C.** Tentukan keadaan kartu ketika diserahkan: sudah dikelompokkan dan sudah melalui pemeriksaan kode atau belum.
+- **D.** Gunakan kata siap dengan dua arti berbeda tanpa penjelasan.
 
-**Kunci: C.** Masalah terjadi pada batas antartugas. Menyebut keadaan hasil yang diterima menghindari dua arti siap yang berbeda.
+**Kunci: C.** Masalah muncul pada batas antartahap. Keluaran tahap pertama harus mempunyai definisi yang cocok dengan kebutuhan pengemasan.
 
-## 47. Sedang
+## 47. Sedang — ID 31934
 
-Bima menerima tugas mengirim undangan. Temannya hanya memberi kalimat “antar semua”. Informasi apa paling diperlukan untuk memecah pekerjaan pengiriman?
+Bima diminta membawa beberapa kartu koleksi ke meja pameran yang berbeda. Ia hanya mendapat petunjuk “antar semua”. Informasi mana diperlukan untuk memecah pekerjaan dengan jelas?
 
-A. daftar undangan, penerima, dan tempat tujuan
-B. hanya warna pita yang dipakai kemarin
-C. hanya jumlah meja tempat menulis
-D. hanya nama kegiatan tanpa penerima atau tujuan
+- **A.** Daftar kartu beserta kode meja tujuan yang sesuai
+- **B.** Warna pita yang dipakai pada acara sebelumnya
+- **C.** Nama kegiatan tanpa keterangan meja
+- **D.** Jumlah kursi ruang kelas saja
 
-**Kunci: A.** Pengiriman dipecah menurut benda dan tujuan yang harus dicapai. Tanpa penerima serta tempatnya, bagian-bagian pengantaran belum dapat direncanakan.
+**Kunci: A.** Penyaluran perlu mengetahui objek dan tujuan setiap objek. Daftar yang jelas membantu membagi pekerjaan tanpa menebak atau mencari data pribadi.
 
-## 48. Sedang
+## 48. Sedang — ID 31936
 
 Dua daftar memeriksa koleksi yang sama, yang seluruhnya hanya terdiri atas buku cerita dan buku pengetahuan. Daftar A: semua buku cerita dan semua buku pengetahuan. Daftar B: hanya buku di rak atas dan tengah, padahal ada buku di rak bawah. Apa penilaian cakupannya?
 
-A. B lengkap karena dua rak selalu cukup
-B. A dapat lengkap menurut jenis yang disebut, B masih melewatkan rak bawah
-C. A pasti menghitung setiap buku dua kali meski tiap buku hanya satu jenis
-D. keduanya lengkap hanya karena jumlah daftar sama
+- **A.** B lengkap karena dua rak selalu cukup
+- **B.** A dapat lengkap menurut jenis yang disebut, B masih melewatkan rak bawah
+- **C.** A pasti menghitung setiap buku dua kali meski tiap buku hanya satu jenis
+- **D.** keduanya lengkap hanya karena jumlah daftar sama
 
 **Kunci: B.** Jika seluruh koleksi memang terdiri atas dua jenis itu, A dapat mencakupnya. B secara jelas belum menjadwalkan buku di rak bawah, sehingga cakupannya belum lengkap.
 
-## 49. Sedang
+## 49. Sedang — ID 31938
 
-Setiap meja perlu alas, kotak pensil, dan kartu nama. Tim A menyiapkan alas semua meja, B menyiapkan kotak pensil semua meja. Apa yang masih perlu ditetapkan?
+Setiap meja pameran harus memiliki alas, kotak pensil, dan kartu kode kelompok. Tim A menyiapkan alas dan B menyiapkan kotak pensil. Apa yang masih perlu ditetapkan?
 
-A. hanya petugas alas tambahan agar semua tugas tercakup
-B. tidak ada karena dua tim sudah bekerja
-C. menghapus kebutuhan kartu nama tanpa mengubah tujuan
-D. penanggung jawab kartu nama dan pemeriksaan hasil gabungan
+- **A.** Satu petugas tambahan yang hanya memeriksa alas.
+- **B.** Ubah tujuan agar kartu kode tidak tercatat.
+- **C.** Tandai seluruh meja selesai karena dua tim sudah bekerja.
+- **D.** Penanggung jawab kartu kode dan pemeriksaan hasil gabungan.
 
-**Kunci: D.** Dua cabang yang tersedia belum mencakup cabang ketiga. Setelah bagian-bagian disiapkan, kecocokan satu meja utuh juga perlu diperiksa.
+**Kunci: D.** Dua bagian belum mencakup kebutuhan ketiga. Sesudah semuanya tersedia, hasil harus diperiksa sebagai satu meja lengkap.
 
-## 50. Sedang
+## 50. Sedang — ID 31940
 
 Kelompok ingin menghitung bahan untuk lima bingkai yang semuanya sama. Satu bingkai memakai empat stik dan satu kartu alas. Catatan pola kebutuhan yang benar ialah ...
 
-A. lima bingkai hanya perlu 4 stik dan 1 alas
-B. setiap bingkai 4 stik + 1 alas, sehingga total 20 stik dan 5 alas
-C. setiap bingkai 5 stik dan 4 alas
-D. total 20 stik tetapi hanya 1 alas untuk semua bingkai terpisah
+- **A.** lima bingkai hanya perlu 4 stik dan 1 alas
+- **B.** setiap bingkai 4 stik + 1 alas, sehingga total 20 stik dan 5 alas
+- **C.** setiap bingkai 5 stik dan 4 alas
+- **D.** total 20 stik tetapi hanya 1 alas untuk semua bingkai terpisah
 
 **Kunci: B.** Kebutuhan per benda dipakai ulang lima kali. Jenis bahan tetap berbeda, sehingga stik dan alas tidak dijumlahkan sebagai satu jenis bahan.
 
-## 51. Sedang
+## 51. Sedang — ID 31942
 
 Pekerjaan menyalin angka selesai, tetapi pemeriksa menemukan satu angka salah. Bagian berikutnya akan menggambar diagram dari angka itu. Tindakan yang sesuai hubungan tugas ialah ...
 
-A. biarkan diagram selesai dahulu dan anggap angka berubah sendiri
-B. betulkan catatan angka lalu teruskan versi benar untuk diagram
-C. ganti judul diagram tanpa memperbaiki data
-D. hapus semua angka yang sudah benar karena satu salah
+- **A.** biarkan diagram selesai dahulu dan anggap angka berubah sendiri
+- **B.** betulkan catatan angka lalu teruskan versi benar untuk diagram
+- **C.** ganti judul diagram tanpa memperbaiki data
+- **D.** hapus semua angka yang sudah benar karena satu salah
 
 **Kunci: B.** Kesalahan masukan dapat terbawa ke hasil berikut. Perbaikan dilakukan pada sumber terkait dan diteruskan dengan versi yang jelas, bukan mengubah bagian yang tidak bermasalah.
 
-## 52. Sedang
+## 52. Sedang — ID 74338
 
 Tugas membandingkan biaya cetak memerlukan jumlah halaman dan tarif, tetapi bukan warna tas pemesan. Model yang sesuai ialah ....
 
-A. anggap semua pesanan sama mahal
-B. hapus tarif lalu menebak
-C. simpan halaman/tarif dan abaikan warna tas
-D. simpan tas saja
+- **A.** anggap semua pesanan sama mahal
+- **B.** hapus tarif lalu menebak
+- **C.** simpan halaman/tarif dan abaikan warna tas
+- **D.** simpan tas saja
 
 **Kunci: C.** Dua data pertama menentukan biaya menurut model. Mengabaikan data tidak relevan membantu tanpa membuang kebutuhan perhitungan.
 
-## 53. Sedang
+## 53. Sedang — ID 74340
 
 Dua formulir punya kolom nama dan jenis kegiatan sama, tetapi urutan berbeda. Sebelum digabung, perlu ....
 
-A. hapus semua nama
-B. cocokkan arti kolom, bukan menyalin berdasarkan posisi saja
-C. anggap kolom pertama selalu nama
-D. tukar jawaban secara acak
+- **A.** hapus semua nama
+- **B.** cocokkan arti kolom, bukan menyalin berdasarkan posisi saja
+- **C.** anggap kolom pertama selalu nama
+- **D.** tukar jawaban secara acak
 
 **Kunci: B.** Posisi visual tidak menjamin arti. Pemetaan berdasarkan nama/definisi kolom menjaga informasi tetap pada jenis yang benar.
 
-## 54. Sedang
+## 54. Sedang — ID 74342
 
 Model kartu mencatat warna/bentuk. Tugas baru meminta jumlah lubang. Apa yang perlu dilakukan?
 
-A. tebak dari warna
-B. hapus bentuk untuk mengarang lubang
-C. tambahkan ciri lubang yang relevan atau periksa benda kembali
-D. anggap model lama menjawab semua tujuan
+- **A.** tebak dari warna
+- **B.** hapus bentuk untuk mengarang lubang
+- **C.** tambahkan ciri lubang yang relevan atau periksa benda kembali
+- **D.** anggap model lama menjawab semua tujuan
 
 **Kunci: C.** Abstraksi yang cukup untuk tujuan lama bisa kurang untuk pertanyaan baru. Data yang tidak dicatat tidak otomatis dapat diturunkan dari ciri lain.
 
-## 55. Sedang
+## 55. Sedang — ID 74344
 
 Regu A membuat enam label dan B lima kotak, satu label tiap kotak. Model pemeriksaan perlu menunjukkan ....
 
-A. selisih satu label lebih dibanding kotak yang tersedia
-B. label lebih berarti semua salah
-C. semua bagian pasti cocok karena masing-masing selesai
-D. kotak otomatis menjadi enam
+- **A.** selisih satu label lebih dibanding kotak yang tersedia
+- **B.** label lebih berarti semua salah
+- **C.** semua bagian pasti cocok karena masing-masing selesai
+- **D.** kotak otomatis menjadi enam
 
 **Kunci: A.** Keberhasilan bagian tidak sama dengan kecocokan gabungan. Selisih perlu diketahui sebelum digunakan sesuai tujuan.
 
-## 56. Sedang
+## 56. Sedang — ID 74346
 
 Model kota hanya mempunyai jalur berpanah satu arah. Petugas menggambarnya sebagai garis dua arah agar singkat. Penilaian tepat ialah ....
 
-A. selalu sah karena gambar lebih singkat
-B. arah hanya hiasan
-C. penyederhanaan mengubah batas yang memengaruhi rute
-D. tidak ada informasi yang berubah
+- **A.** selalu sah karena gambar lebih singkat
+- **B.** arah hanya hiasan
+- **C.** penyederhanaan mengubah batas yang memengaruhi rute
+- **D.** tidak ada informasi yang berubah
 
 **Kunci: C.** Arah merupakan bagian aturan perjalanan. Mengubahnya menghasilkan rute tambahan yang tidak tersedia pada model asal.
 
-## 57. Sedang
+## 57. Sedang — ID 74348
 
 Satu pekerjaan memerlukan data A terbaru. Bagian pencetak masih memakai salinan lama meski pengumpulan selesai. Kebutuhan yang belum terpenuhi ialah ....
 
-A. nama petugas harus diganti
-B. penghapusan semua data
-C. warna tombol cetak
-D. penyerahan versi hasil yang benar antarbagian
+- **A.** nama petugas harus diganti
+- **B.** penghapusan semua data
+- **C.** warna tombol cetak
+- **D.** penyerahan versi hasil yang benar antarbagian
 
 **Kunci: D.** Tahap selesai perlu dihubungkan dengan penerimaan hasil terbaru. Memecah tugas tanpa menjaga versi dapat memberi hasil gabungan lama.
 
-## 58. Sedang
+## 58. Sedang — ID 74350
 
 Model antrean hanya memakai tiga keadaan: menunggu, dilayani, selesai. Yang tidak boleh digabung bila tujuan menghitung lama tunggu ialah ....
 
-A. menunggu dan dilayani tanpa jejak peralihan
-B. dua warna baju yang tidak memengaruhi aturan
-C. nama jalan yang tak dipakai model
-D. dua jenis tas yang tak terkait
+- **A.** menunggu dan dilayani tanpa jejak peralihan
+- **B.** dua warna baju yang tidak memengaruhi aturan
+- **C.** nama jalan yang tak dipakai model
+- **D.** dua jenis tas yang tak terkait
 
 **Kunci: A.** Batas mulai dilayani menentukan akhir waktu tunggu. Menghapusnya membuat ukuran yang dituju tidak dapat ditelusuri.
 
-## 59. Sedang
+## 59. Sedang — ID 74352
 
 Untuk mencari rak dengan jumlah buku terbanyak, model cukup mencatat ....
 
-A. identitas rak dan jumlah buku sesuai batas hitung
-B. harga semua kursi
-C. nama penulis semua kalimat
-D. warna sampul setiap halaman
+- **A.** identitas rak dan jumlah buku sesuai batas hitung
+- **B.** harga semua kursi
+- **C.** nama penulis semua kalimat
+- **D.** warna sampul setiap halaman
 
 **Kunci: A.** Identitas serta jumlah memberi dasar membandingkan rak. Detail isi buku tidak diperlukan untuk pertanyaan jumlah tersebut.
 
-## 60. Sedang
+## 60. Sedang — ID 74354
 
 Dua model sama-sama memberi hasil 12, tetapi satu menghilangkan larangan yang berlaku. Kesimpulan tepat ialah ....
 
-A. hasil sama belum membuktikan kedua model sah
-B. larangan tak perlu diperiksa
-C. angka sama selalu berarti semua asumsi sama
-D. model lebih pendek pasti lebih benar
+- **A.** hasil sama belum membuktikan kedua model sah
+- **B.** larangan tak perlu diperiksa
+- **C.** angka sama selalu berarti semua asumsi sama
+- **D.** model lebih pendek pasti lebih benar
 
 **Kunci: A.** Validitas model mencakup hubungan dengan syarat masalah. Persamaan satu hasil tidak membuktikan asumsi serta langkah sesuai.
 
-## 61. Sulit
+## 61. Sulit — ID 31962
 
-Pameran memerlukan empat hasil: daftar karya, label, alas meja, dan petunjuk masuk. Paket tugas P menyiapkan daftar serta label; Q menyiapkan label serta alas; R menyiapkan alas serta petunjuk; S menyiapkan daftar saja. Jika satu paket dikerjakan utuh, dua paket mana sudah mencakup semua kebutuhan?
+Pameran memerlukan enam hasil: daftar karya, label, alas, petunjuk masuk, jadwal, dan daftar perawatan. Paket tugas P memberi daftar karya, label, dan alas dengan 4 kupon; Q memberi daftar karya dan petunjuk masuk dengan 2 kupon; R memberi petunjuk masuk, jadwal, dan perawatan dengan 3 kupon; S memberi label dan alas dengan 3 kupon. Paket harus dikerjakan utuh, boleh digabung. Gabungan termurah yang memenuhi seluruh kebutuhan adalah ... .
 
-A. P dan R
-B. R dan S
-C. P dan Q
-D. Q dan S
+- **A.** P dan R, 7 kupon.
+- **B.** Q, R, dan S, 8 kupon.
+- **C.** P dan Q, 6 kupon.
+- **D.** R dan S, 6 kupon.
 
-**Kunci: A.** Petunjuk hanya tercakup pada R, sehingga R harus dipilih. R belum memberi daftar dan label; P keduanya. Q dan R kehilangan daftar, sedangkan R dan S kehilangan label. Kelengkapan lebih penting daripada menghitung empat nama hasil yang mungkin berulang.
+**Kunci: A.** Jadwal dan perawatan hanya ada di R, sehingga R wajib. Tiga kebutuhan lain, daftar karya, label, dan alas, dapat dipenuhi P dengan 4 kupon, atau Q dan S bersama dengan 5. Maka P+R lengkap dengan biaya 7, lebih murah daripada R+Q+S sebesar 8.
 
-## 62. Sulit
+## 62. Sulit — ID 31964
 
-Alya menulis dua judul selama 3 menit, Bayu menyiapkan dua alas selama 2 menit. Kedua pekerjaan boleh bersamaan. Sesudah keduanya selesai, setiap judul dipasang pada alasnya; dua pemasangan masing-masing 2 menit dapat dikerjakan bersamaan oleh dua anak. Semua bahan sudah ada. Paling cepat berapa menit seluruhnya selesai?
+Dua anak menyiapkan dua judul dalam waktu 3 menit dan dua alas dalam waktu 2 menit secara bersamaan. Setelah seluruh judul dan alas tersedia, mereka dapat memasang dua judul pada alas, masing-masing 2 menit dan boleh bersamaan. Seorang pemeriksa hanya dapat memeriksa satu kartu jadi tiap menit; pemeriksaan boleh dimulai ketika sebuah kartu selesai dipasang. Berapa menit paling cepat kedua kartu selesai diperiksa?
 
-A. 4
-B. 7
-C. 9
-D. 5
+- **A.** 5 menit
+- **B.** 6 menit
+- **C.** 9 menit
+- **D.** 7 menit
 
-**Kunci: D.** Dua pekerjaan awal selesai setelah yang lebih lama, 3 menit. Dua pemasangan kemudian dapat berjalan bersama selama 2 menit. Total 5 menit; memasang belum boleh sebelum judul dan alas sama-sama tersedia.
+**Kunci: D.** Dua masukan baru lengkap paling cepat menit 3. Kedua pemasangan dapat dikerjakan 3–5. Dua pemeriksaan membutuhkan 2 menit oleh satu pemeriksa, dimulai paling cepat 5 sehingga berakhir 7. Jadwal itu mencapai batas.
 
-## 63. Sulit
+## 63. Sulit — ID 31966
 
 Tiga kotak besar dan dua kotak kecil sama-sama memerlukan label nama. Kotak besar perlu dua pita, kotak kecil satu. Rencana umum berbunyi “pasang satu label dan satu pita untuk tiap kotak”. Bagaimana membetulkan pola tanpa mengulang seluruh penjelasan untuk setiap kotak?
 
-A. pertahankan pola dan anggap ukuran tidak memengaruhi pita
-B. ubah semua kotak menjadi dua label dan satu pita
-C. pasang dua pita untuk semua kotak tanpa membedakan kebutuhan kecil
-D. pertahankan satu label untuk semua, tambahkan satu pita lagi khusus tiap kotak besar
+- **A.** pertahankan pola dan anggap ukuran tidak memengaruhi pita
+- **B.** ubah semua kotak menjadi dua label dan satu pita
+- **C.** pasang dua pita untuk semua kotak tanpa membedakan kebutuhan kecil
+- **D.** pertahankan satu label untuk semua, tambahkan satu pita lagi khusus tiap kotak besar
 
 **Kunci: D.** Satu label berlaku pada kelima kotak. Pita mempunyai bagian umum satu per kotak dan tambahan satu untuk tiga kotak besar. Struktur umum tetap dapat dipakai dengan penyesuaian sesuai jenis, tidak perlu menyamakan bagian yang berbeda.
 
-## 64. Sulit
+## 64. Sulit — ID 31968
 
-Satu stasiun menyediakan dua jenis kit: K memerlukan dua kartu dan satu pensil; L memerlukan satu kartu dan dua pensil. Anak akan membuat tiga K dan dua L. Ia telah menyiapkan 6 kartu dan 6 pensil. Apa yang masih kurang agar semua kit utuh?
+Tiga kit K masing-masing memerlukan dua kartu dan satu pensil, dua kit L masing-masing satu kartu dan dua pensil. Stok tersedia enam kartu dan enam pensil. Paket tambahan P memuat dua kartu dan satu pensil dengan 3 kupon, Q satu kartu dan dua pensil dengan 2 kupon, R satu kartu tanpa pensil dengan 1 kupon. Paket utuh dapat dipilih berulang. Manakah semua rencana termurah yang mencukupi kedua jenis benda?
 
-A. 1 kartu dan 2 pensil
-B. 2 kartu tanpa pensil
-C. 2 kartu dan 1 pensil
-D. tidak kurang karena total benda sudah 12
+- **A.** Satu Q saja, 2 kupon.
+- **B.** Dua R saja, 2 kupon.
+- **C.** Satu P atau satu Q dan satu R, masing-masing 3 kupon.
+- **D.** P dan Q dengan biaya 5 kupon.
 
-**Kunci: C.** Tiga K memerlukan 6 kartu dan 3 pensil, dua L memerlukan 2 kartu dan 4 pensil. Total 8 kartu, 7 pensil. Dibanding persediaan 6 dan 6, kurang 2 kartu dan 1 pensil. Jumlah semua benda saja tidak menjaga jenis bahan yang dibutuhkan tiap bagian.
+**Kunci: C.** Total kebutuhan delapan kartu dan tujuh pensil, sehingga kurang dua kartu dan satu pensil. P mengisi keduanya dengan biaya 3. Q+R memberi dua kartu dan dua pensil dengan biaya 3 juga. Biaya kurang dari 3 hanya memungkinkan satu Q atau beberapa R, keduanya tidak memenuhi seluruh kekurangan. Kedua rencana biaya 3 adalah semua minimum.
 
-## 65. Sulit
+## 65. Sulit — ID 31970
 
 Kelompok menyusun tiga tugas. A baru mulai setelah menerima hasil B; B menunggu hasil C; C menunggu hasil A. Tidak ada hasil awal yang sudah tersedia. Mengapa rencana belum dapat berjalan?
 
-A. tiga orang pasti dapat mulai serentak tanpa bahan yang ditunggu
-B. semua menunggu dalam putaran sehingga belum ada tugas yang dapat mulai
-C. cukup mengganti nama tugas tanpa mengubah hubungan hasil
-D. A harus mulai dulu meskipun hasil B yang disyaratkan belum ada
+- **A.** tiga orang pasti dapat mulai serentak tanpa bahan yang ditunggu
+- **B.** semua menunggu dalam putaran sehingga belum ada tugas yang dapat mulai
+- **C.** cukup mengganti nama tugas tanpa mengubah hubungan hasil
+- **D.** A harus mulai dulu meskipun hasil B yang disyaratkan belum ada
 
 **Kunci: B.** A, B, C saling menunggu secara melingkar. Menambah orang atau mengganti nama tidak menyediakan hasil awal. Hubungan perlu diubah atau masukan awal yang sah disediakan agar ada bagian yang dapat dimulai.
 
-## 66. Sulit
+## 66. Sulit — ID 31972
 
 Empat kemungkinan ukuran dan warna sampul ialah 20 × 15 biru, 20 × 18 merah, 24 × 15 merah, 24 × 18 biru. Petugas boleh meminta informasi panjang, lebar, atau warna, tetapi belum tahu sampul mana yang dimaksud. Pilihan informasi paling sedikit yang sudah cukup membedakan keempat kemungkinan ialah ...
 
-A. panjang saja
-B. panjang, lebar, dan warna harus selalu semuanya
-C. warna saja
-D. panjang dan lebar
+- **A.** panjang saja
+- **B.** panjang, lebar, dan warna harus selalu semuanya
+- **C.** warna saja
+- **D.** panjang dan lebar
 
 **Kunci: D.** Panjang saja masih menyisakan dua ukuran; warna saja juga menyisakan dua kemungkinan. Panjang bersama lebar memberi empat pasangan berbeda, sehingga cukup tanpa warna. Tiga informasi memang cukup, tetapi bukan paling sedikit dari pilihan. Satu informasi yang tersedia belum cukup membedakan keempatnya.
 
-## 67. Sulit
+## 67. Sulit — ID 31974
 
 Naskah dan gambar sebuah kartu dibuat terpisah. Menulis harus mendahului memeriksa tulisan; menggambar harus mendahului mengeringkan gambar. Keempat tugas dikerjakan bergiliran, satu per satu, tanpa aturan urutan lain. Ada berapa urutan yang memenuhi kedua hubungan?
 
-A. 4
-B. 8
-C. 12
-D. 6
+- **A.** 4
+- **B.** 8
+- **C.** 12
+- **D.** 6
 
 **Kunci: D.** Pakai T = menulis, P = memeriksa, G = menggambar, K = mengeringkan. Urutan sah TPGK, TGPK, TGKP, GKTP, GTKP, GTPK. Setiap urutan menempatkan T sebelum P dan G sebelum K; dua jalur persiapan tidak harus selesai bergantian secara utuh.
 
-## 68. Sulit
+## 68. Sulit — ID 31976
 
 Tiga anak menyiapkan poster dengan satu penggaris. Masing-masing perlu mengukur 2 menit lalu menulis 2 menit. Menulis tidak memakai penggaris, dan mereka boleh bekerja bersamaan jika alat tidak berbenturan. Semua mulai dari kertas kosong. Paling cepat semua poster selesai dalam ... menit.
 
-A. 6
-B. 10
-C. 8
-D. 12
+- **A.** 6
+- **B.** 10
+- **C.** 8
+- **D.** 12
 
 **Kunci: C.** Penggaris dipakai bergiliran selama total 6 menit. Anak pertama dapat menulis menit 2–4, kedua 4–6, ketiga 6–8. Hasil terakhir paling cepat 8 menit; menulis anak terakhir masih perlu dua menit setelah gilirannya mengukur.
 
-## 69. Sulit
+## 69. Sulit — ID 31978
 
-Empat pekerjaan kecil A, B, C, D masing-masing butuh satu menit. B memerlukan A, C juga memerlukan A, dan D memerlukan B serta C. Dua anak tersedia dan tiap tugas hanya dikerjakan satu anak. Paling cepat selesai ... menit.
+Lima tahap pada bagan memerlukan waktu A 2 menit, B 3, C 2, D 2, E 1. B dan C membutuhkan hasil A, D membutuhkan hasil B, E membutuhkan hasil C dan D. Dua anak boleh bekerja bersamaan dengan alat masing-masing; satu tahap tidak boleh dibagi. Berapa lama paling singkat proyek selesai?
 
-A. 2
-B. 3
-C. 4
-D. 5
 
-**Kunci: B.** Menit pertama A. Menit kedua B dan C dapat dikerjakan bersamaan. Menit ketiga D setelah keduanya selesai. Tidak dapat dua menit karena ada rantai A–B–D yang memerlukan tiga tahap berurutan.
+![Ilustrasi soal](gambar/revisi-koding3-dekomposisi-069-v1.png)
 
-## 70. Sulit
 
-Enam rak harus diperiksa. Rina mendapat 1, 2, 4; Dito mendapat 2, 3, 5; Lala mendapat 4, 5, 6. Semua rak tercakup, tetapi satu pemeriksaan per rak sudah cukup. Jika satu nomor pada satu daftar boleh dihapus per tindakan, berapa penghapusan paling sedikit agar setiap rak tepat sekali?
 
-A. 4
-B. 3
-C. 6
-D. 2
+- **A.** 6 menit
+- **B.** 8 menit
+- **C.** 7 menit
+- **D.** 10 menit
 
-**Kunci: B.** Nomor 2, 4, 5 masing-masing muncul dua kali, sedangkan 1, 3, 6 sekali. Jumlah entri 9 untuk enam rak. Hapus satu kemunculan tiap nomor yang berulang, total 3; semua rak tetap punya satu penanggung jawab.
+**Kunci: B.** A berjalan 0–2. B dan C dapat berjalan sejajar pada 2–5 dan 2–4. D baru mulai 5–7, E dapat dikerjakan 7–8. Rantai A–B–D–E memerlukan 2+3+2+1=8 menit; tak dapat lebih singkat, walaupun pekerjaan C selesai lebih awal.
 
-## 71. Sulit
+## 70. Sulit — ID 31980
 
-Pola hiasan tertulis A–B–A–B–C–A–B–A–B–C dan harus diulang dengan kelompok yang sama. Huruf berarti bentuk hiasan, tidak boleh diubah. Unit berulang terpendek yang menjelaskan seluruh urutan ialah ...
+Enam rak perlu diperiksa tepat sekali. Daftar awal: Rina 1, 2, 4; Dito 2, 3, 5; Lala 4, 5, 6. Satu tindakan boleh menghapus satu nomor dari satu daftar. Setelah perbaikan, setiap anak harus memeriksa tepat dua rak. Berapa penghapusan paling sedikit dan jumlah pembagian yang dapat mencapai hasil itu?
 
-A. A–B–C
-B. A–B–A
-C. A–B
-D. A–B–A–B–C
+- **A.** 3 penghapusan; 3 pembagian.
+- **B.** 3 penghapusan; 2 pembagian.
+- **C.** 2 penghapusan; 2 pembagian.
+- **D.** 3 penghapusan; 6 pembagian.
 
-**Kunci: D.** Dua kelompok A–B–A–B–C sama persis membentuk seluruh 10 posisi. Unit A–B akan membuat posisi 5 A, padahal C; unit 3 posisi tidak cocok pada posisi berikutnya. Jadi kebutuhan C perlu ikut dalam unit, tidak dianggap hiasan yang boleh hilang.
+**Kunci: B.** Awalnya ada sembilan entri, sehingga tiga harus dihapus. Rina pasti memeriksa 1, Dito 3, Lala 6. Setiap anak memerlukan satu dari 2, 4, 5 yang belum ditetapkan. Jika 2 milik Rina, 4 milik Lala dan 5 milik Dito. Jika 2 milik Dito, 5 milik Lala dan 4 milik Rina. Dua pembagian tersebut sah dan tidak ada lainnya.
 
-## 72. Sulit
+## 71. Sulit — ID 31982
 
-Dua rangkaian bingkai memakai pola “dua kartu nama, lalu satu kartu kosong” sebanyak tiga kali. Rangkaian P memakai sembilan kartu. Rangkaian Q memakai enam kartu nama dahulu, diikuti tiga kartu kosong. Apa yang sama dan apa yang belum sesuai pada Q?
+Satu rangkaian simbol mempunyai 15 tempat: A–B–A–B–C–A–B–?–B–C–A–B–A–?–C. Dua simbol hilang, tetapi simbol lain benar. Pembuat memastikan unit pola berulang utuh dengan panjang salah satu dari 2, 3, 4, atau 5. Unit terpendek dan simbol yang hilang berturut-turut ialah ... .
 
-A. Q benar karena semua pola berulang harus mengumpulkan kartu sejenis
-B. jumlah tiap jenis sama, tetapi letak kartu kosong tidak mengikuti kelompok yang berulang
-C. jumlah jenis pada Q berbeda meskipun urutannya benar
-D. jumlah dan urutan keduanya sama karena totalnya sembilan
+- **A.** Unit A–B; simbol hilang B lalu A.
+- **B.** Unit A–B–A; simbol hilang A lalu C.
+- **C.** Unit A–B–A–B; simbol hilang B lalu B.
+- **D.** Unit A–B–A–B–C; simbol hilang A lalu B.
 
-**Kunci: B.** Keduanya mempunyai 6 kartu nama dan 3 kosong. P mempertahankan unit nama–nama–kosong, sedangkan Q mengubah susunannya. Mengelompokkan berdasarkan jenis bukan pengganti pola urutan yang diminta.
+**Kunci: D.** Lima simbol awal A–B–A–B–C berulang pada tempat 6–10 dan 11–15 dengan bagian hilang posisi 8 dan 14. Isinya sesuai posisi ketiga A dan keempat B. Unit 2 memaksa posisi 5 A, unit 3 memaksa posisi 4 A, unit 4 memaksa posisi 5 A; ketiganya bertentangan dengan catatan.
 
-## 73. Sulit
+## 72. Sulit — ID 31984
 
-Kelompok membuat empat paket dengan langkah sama: setiap paket diperiksa nama dan isinya, lalu baru ditutup. Demi cepat, petugas memeriksa semua nama, menutup semua paket, baru memeriksa isi. Apa yang salah pada penggabungan tahap itu?
+Rangkaian sembilan kartu sekarang berupa N–N–N–N–N–N–K–K–K, dengan N kartu nama dan K kartu kosong. Tujuan ialah mengulang N–N–K sebanyak tiga kali. Satu langkah hanya boleh menukar dua kartu yang bersebelahan. Berapa langkah paling sedikit diperlukan?
 
-A. mengumpulkan pemeriksaan nama beberapa paket selalu dilarang meski urutannya tetap benar
-B. pemeriksaan isi yang dibutuhkan sebelum menutup justru dipindah ke sesudah penutupan
-C. semua nama otomatis salah karena diperiksa bersamaan
-D. jumlah paket tidak boleh empat jika tiap paket mempunyai langkah sama
+- **A.** 3 langkah
+- **B.** 6 langkah
+- **C.** 5 langkah
+- **D.** 9 langkah
 
-**Kunci: B.** Pekerjaan sejenis boleh dikelompokkan bila hubungan kebutuhan tetap terjaga. Masalahnya bukan mengumpulkan pemeriksaan nama, tetapi menutup sebelum salah satu pemeriksaan yang diwajibkan selesai.
+**Kunci: B.** Tiga K awalnya pada posisi 7, 8, 9 dan akhirnya harus di posisi 3, 6, 9. K pertama perlu bergerak empat posisi ke kiri dan K kedua dua posisi, K terakhir tetap. Setiap pertukaran hanya dapat memindahkan satu K satu posisi ketika bertemu N. Jadi minimal 4+2=6, dan dapat dicapai dengan memindahkan K pertama lalu K kedua.
 
-## 74. Sulit
+## 73. Sulit — ID 31986
 
-Tiga bagian karya berukuran lebar 6, 7, dan 5 cm hendak dipasang sejajar tanpa bertumpuk pada papan 18 cm. Setiap batas antardua bagian perlu celah 1 cm; di luar kiri-kanan tidak perlu celah. Para pembuat mengaku semua bagian pasti muat karena jumlah lebarnya 18. Apa yang terlewat?
+Empat paket harus melalui pemeriksaan kode selama 1 menit dan pemeriksaan isi 2 menit oleh satu petugas yang sama. Kedua pemeriksaan dapat dilakukan dalam urutan mana pun, tetapi masing-masing harus lengkap sebelum paket ditutup. Petugas lain menutup paket selama 1 menit per paket. Keduanya dapat bekerja bersamaan. Semua paket siap pada menit 0. Jadwal tercepat yang tetap menjaga pemeriksaan adalah ... .
 
-A. tiga celah harus selalu dibuat sehingga perlu 21 cm
-B. satu celah sudah mencakup kedua batas sehingga perlu 19 cm
-C. tidak ada yang terlewat karena celah tidak memerlukan ruang
-D. dua celah antarbagiannya menambah 2 cm, sehingga perlu 20 cm
+- **A.** 12 menit; petugas menutup paket begitu kode selesai diperiksa.
+- **B.** 13 menit; periksa kedua bagian paket pertama sebelum ditutup, lalu lanjutkan paket berikutnya.
+- **C.** 16 menit; kedua petugas harus menunggu semua pemeriksaan selesai sebelum penutupan pertama.
+- **D.** 11 menit; tutup seluruh paket sebelum pemeriksaan isi.
 
-**Kunci: D.** Tiga bagian mempunyai dua pertemuan yang perlu celah. Total ukuran 6 + 7 + 5 + 1 + 1 = 20 cm, melebihi 18. Ketika hasil terpisah digabung, kebutuhan ruang penghubung ikut dihitung.
+**Kunci: B.** Empat paket memerlukan total pemeriksaan 4×3=12 menit oleh satu petugas. Paket terakhir masih perlu 1 menit untuk ditutup, sehingga selesai paling cepat 13. Periksa paket 1 pada 0–3 dan tutup 3–4 sambil memeriksa paket 2, lalu ulangi. Penutupan terakhir 12–13. Pengelompokan tugas boleh dilakukan, tetapi pemeriksaan harus tetap mendahului penutupan.
 
-## 75. Sulit
+## 74. Sulit — ID 31988
 
-Enam paket masing-masing perlu dua pemeriksaan: nama dan isi. Catatan menunjukkan empat paket sudah diperiksa namanya, lima sudah diperiksa isinya, tetapi daftar paket yang masuk kedua catatan belum dicocokkan. Berapa paket yang mungkin sudah lengkap kedua pemeriksaannya, paling sedikit dan paling banyak?
+Tiga kartu persegi panjang A, B, C akan dipasang berjajar pada papan 18 cm lebar dan 6 cm tinggi. Ukuran awal A 6×4 cm, B 7×6 cm, C 5×5 cm (lebar × tinggi). Di antara dua kartu harus ada celah 1 cm, tanpa celah luar. Boleh memutar tepat satu kartu seperempat putaran, tidak boleh menumpuk atau mengubah ukuran. Mana rencana yang membuat semuanya muat?
 
-A. paling sedikit 4, paling banyak 5
-B. pasti 9 paket lengkap
-C. paling sedikit 3, paling banyak 4
-D. paling sedikit 0, paling banyak 4
 
-**Kunci: C.** Empat pemeriksaan nama dan lima isi memberi 9 tanda pada enam paket. Sedikitnya 3 paket harus memuat kedua tanda agar sembilan tanda tertampung. Paling banyak 4 paket lengkap, karena hanya 4 nama sudah diperiksa. Kedua batas mungkin: irisan 3 menutupi seluruh 6 paket, irisan 4 berarti semua empat paket bernama juga sudah diperiksa isinya.
+![Ilustrasi soal](gambar/revisi-koding3-dekomposisi-074-v2.png)
 
-## 76. Sulit
+
+
+- **A.** Putar B menjadi 6×7 cm; total lebar 19 cm.
+- **B.** Putar C menjadi 5×5 cm; total lebar 20 cm.
+- **C.** Tidak ada putaran yang dapat memenuhi ukuran.
+- **D.** Putar A menjadi 4×6 cm; total lebar dengan celah 18 cm.
+
+**Kunci: D.** Susunan awal perlu 6+7+5+2=20 cm. Putar A mengurangi lebar 2 menjadi 18 dan tingginya 6, sesuai papan. Putar B hanya mengurangi lebar satu dan membuat tinggi 7, tidak muat. C persegi tidak berubah ukuran. Jadi hanya putaran A memenuhi dua batas.
+
+## 75. Sulit — ID 31990
+
+Delapan paket perlu tiga pemeriksaan: kode, isi, dan kemasan. Catatan menunjukkan 5 lulus kode, 6 lulus isi, 4 lulus kemasan, serta tepat 2 paket lulus ketiganya. Belum ada pasangan daftar lainnya yang diketahui. Banyak paket yang mungkin lulus tepat dua pemeriksaan berada pada rentang ... .
+
+- **A.** 1 sampai 3 paket
+- **B.** Tepat 5 paket
+- **C.** 3 sampai 4 paket
+- **D.** 0 sampai 6 paket
+
+**Kunci: C.** Jumlah tanda lulus 5+6+4=15. Dua paket yang lulus tiga menyumbang 6, tersisa 9 tanda pada 6 paket. Jika p paket lulus dua, dan s lulus satu, maka 2p+s=9 dan p+s≤6. Ini memaksa p≥3 dan p≤4. Batas 3 tercapai dengan dua pasangan kode-isi, satu isi-kemasan, serta masing-masing satu paket lulus kode, isi, kemasan saja. Batas 4 tercapai dengan dua kode-isi, satu kode-kemasan, satu isi-kemasan, satu isi saja, satu tanpa lulus.
+
+## 76. Sulit — ID 31992
 
 Dua regu akan memakai satu kartu instruksi yang sama untuk menata buku. Regu P menata menurut jenis, bukan tinggi. Regu Q menata menurut jenis juga, tetapi buku tinggi harus di rak yang cukup besar. Bagian umum dan tambahan yang tepat ialah ...
 
-A. salin rak P untuk Q tanpa memeriksa buku yang berbeda ukuran
-B. pilih kelompok menurut jenis sebagai bagian umum, periksa kecukupan ruang untuk buku tinggi pada Q
-C. gunakan tinggi sebagai satu-satunya aturan umum kedua regu
-D. hapus aturan jenis pada Q agar tidak ada dua kebutuhan
+- **A.** salin rak P untuk Q tanpa memeriksa buku yang berbeda ukuran
+- **B.** pilih kelompok menurut jenis sebagai bagian umum, periksa kecukupan ruang untuk buku tinggi pada Q
+- **C.** gunakan tinggi sebagai satu-satunya aturan umum kedua regu
+- **D.** hapus aturan jenis pada Q agar tidak ada dua kebutuhan
 
 **Kunci: B.** Kedua regu berbagi aturan jenis. Q mempunyai syarat tambahan ukuran ruang, yang tidak dihapus oleh kesamaan jenis. Rancangan bersama perlu menyisakan penyesuaian yang benar-benar diperlukan.
 
-## 77. Sulit
+## 77. Sulit — ID 31994
 
-Tujuh meja akan ditata: lima meja biasa dan dua meja lebar. Contoh penataan dasar disiapkan sekali selama 2 menit untuk semua meja. Dua meja lebar juga membutuhkan contoh tambahan yang disiapkan sekali selama 3 menit. Sesudah contoh yang diperlukan tersedia, menata satu meja biasa perlu 1 menit dan satu meja lebar 2 menit. Semua pekerjaan dilakukan satu orang, bergiliran. Berapa menit seluruh pekerjaan?
+Lima meja biasa dan dua meja lebar akan ditata dengan dua petugas. Contoh dasar dibuat sekali oleh petugas A selama 2 menit; contoh tambahan meja lebar juga dibuat sekali oleh A selama 3 menit setelah dasar siap. B baru dapat menata meja ketika contoh yang dibutuhkan tersedia. Menata setiap meja biasa perlu 1 menit, setiap meja lebar 2 menit; keduanya dapat menata bersamaan pada meja berbeda. Berapa waktu minimum seluruh penataan, termasuk membuat dua contoh?
 
-A. 14
-B. 17
-C. 29
-D. 11
+- **A.** 8 menit
+- **B.** 7 menit
+- **C.** 9 menit
+- **D.** 14 menit
 
-**Kunci: A.** Dua contoh bersama perlu 2 + 3 = 5 menit, bukan diulang pada tiap meja. Lima meja biasa perlu 5 menit dan dua meja lebar 4 menit. Total 5 + 5 + 4 = 14. Contoh dasar dipakai semua meja; contoh tambahan hanya perlu dibuat sekali untuk kedua meja lebar.
+**Kunci: A.** Total pekerjaan 2+3+5+4=14 menit. Dalam dua menit pertama B belum dapat menata karena contoh dasar belum tersedia. Jadi setelah menit 2 masih ada 12 menit pekerjaan yang dibagi dua petugas, perlu sedikitnya 6 menit lagi. Jadwal: A membuat tambahan 2–5 sementara B menata tiga meja biasa; pada 5–8 masing-masing menata satu meja lebar dan satu meja biasa. Semua selesai menit 8.
 
-## 78. Sulit
+## 78. Sulit — ID 31996
 
-Sebuah karya dipecah menjadi bagian dasar X dan dua hiasan Y serta Z. Y dan Z masing-masing menempel pada X, tetapi tidak saling bergantung. X baru selesai setelah 3 menit, Y perlu 2, Z perlu 4. Dua pembuat hiasan tersedia sesudah X selesai. Kapan seluruh karya paling cepat selesai?
+Satu dasar karya tersedia setelah dibuat selama 3 menit. Hiasan Y dan Z baru dapat dimulai setelah dasar selesai. Y perlu 2 menit dan Z 4 menit; masing-masing membutuhkan satu alat bersama hanya pada menit pertama, lalu memakai alat sendiri. Dua anak tersedia. Urutan pemakaian alat yang memberi waktu paling cepat seluruh karya selesai adalah ... .
 
-A. 6
-B. 5
-C. 7
-D. 9
+- **A.** Y lebih dahulu; selesai menit 7.
+- **B.** Y dan Z bersamaan memakai alat; selesai menit 6.
+- **C.** Z lebih dahulu; selesai menit 7.
+- **D.** Z lebih dahulu; selesai menit 9.
 
-**Kunci: C.** X harus lebih dahulu 3 menit. Sesudahnya Y dan Z berjalan bersamaan, dengan waktu terlama 4 menit. Total 7. Menjumlah 2 dan 4 menganggap dua pembuat tidak dapat bekerja bersamaan, padahal boleh.
+**Kunci: C.** Dasar selesai menit 3. Jika Z memakai alat menit 3–4, ia lanjut tanpa alat sampai menit 7. Y memakai alat menit 4–5 lalu selesai menit 6. Y lebih dahulu membuat Z baru mulai menit 4 dan selesai 8. Karena Z sendiri memerlukan 4 menit setelah dasar siap, batas minimal 7 dan tercapai.
 
-## 79. Sulit
+## 79. Sulit — ID 31998
 
-Satu pola label dipakai untuk empat kotak. Pemeriksa menemukan nama pada keempat label sama-sama kurang satu huruf di tempat yang sama, karena semuanya disalin dari satu contoh. Langkah perbaikan yang menjaga sumber dan hasil ialah ...
+Satu contoh label kode digunakan untuk mencetak tiga label P dan dua label Q. Setelah dicetak, ditemukan satu simbol yang salah pada contoh, sehingga kelima hasil juga salah di tempat yang sama. Empat label R dicetak dari contoh lain yang sudah benar. Cara memperbaiki dengan cakupan tepat adalah ... .
 
-A. betulkan contoh sumber, lalu perbarui empat label yang memakai contoh itu dan periksa lagi
-B. betulkan satu label lama lalu anggap label lain pasti benar karena polanya sama
-C. ganti keempat kotak tetapi biarkan contoh salah
-D. betulkan sumber saja dan anggap empat label lama sudah ikut berubah tanpa diperbarui
+- **A.** Betulkan contoh yang salah, perbarui kelima label P/Q, dan periksa lagi; R tidak perlu diubah.
+- **B.** Betulkan satu label P saja dan anggap sisanya ikut berubah.
+- **C.** Cetak ulang semua sembilan label tanpa membetulkan contoh.
+- **D.** Betulkan contoh baru saja tanpa memperbarui hasil yang telah dicetak.
 
-**Kunci: A.** Kesalahan bersama dapat berasal dari bagian yang dipakai ulang. Sumber perlu dibetulkan agar tidak menambah kesalahan baru, tetapi hasil lama juga harus diperbarui; perbaikan sumber tidak otomatis mengubah kertas yang sudah disalin.
+**Kunci: A.** Kesalahan sumber yang digunakan bersama dapat muncul pada semua turunannya. Perbaiki contoh agar cetakan berikut benar dan perbarui lima hasil lama yang terpengaruh. Label R berasal dari contoh lain sehingga tidak otomatis berubah.
 
-## 80. Sulit
+## 80. Sulit — ID 32000
 
 Rencana membuat kartu memakai dua cabang: daftar nama→label dan ukuran kartu→pola potong→kartu kosong. Kedua cabang digabung saat label ditempel. Ukuran kartu diubah, tetapi daftar nama tetap. Hasil mana yang langsung perlu ditinjau ulang menurut hubungan itu?
 
-A. pola potong dan kartu kosong; label nama tidak otomatis perlu diganti
-B. semua nama pasti berubah karena ukuran berubah
-C. hanya daftar nama, karena semua perubahan selalu dimulai dari nama
-D. tidak ada hasil yang perlu diperiksa meski pola potong memakai ukuran lama
+- **A.** pola potong dan kartu kosong; label nama tidak otomatis perlu diganti
+- **B.** semua nama pasti berubah karena ukuran berubah
+- **C.** hanya daftar nama, karena semua perubahan selalu dimulai dari nama
+- **D.** tidak ada hasil yang perlu diperiksa meski pola potong memakai ukuran lama
 
 **Kunci: A.** Perubahan ukuran masuk ke cabang pola potong lalu kartu kosong. Data nama berada pada cabang berbeda dan tidak disebut berubah. Penggabungan akhir tetap perlu mengecek kecocokan fisik, namun tidak boleh mengarang perubahan isi nama.
 
-## 81. Sulit
+## 81. Sulit — ID 32002
 
-Pengukur menulis hasil dalam urutan “panjang, lebar”. Pemotong membaca dua angka sebagai “lebar, panjang”. Kartu A 20 × 15 dan B 20 × 18 sama-sama diproses. Rencana mana memperbaiki penghubung dua bagian tanpa mengubah ukuran buku?
+Bagian ukur menulis dua nilai sebagai panjang lalu lebar. Bagian model P membacanya sebagai panjang lalu lebar, tetapi bagian Q membacanya sebagai lebar lalu panjang. Catatan buku A 20,15 dan B 20,18; ukuran bukunya tidak berubah. Apa rancangan penghubung yang mencegah kesalahan membaca pada kedua bagian?
 
-A. tuliskan nama ukuran pada tiap angka dan sepakati urutan yang sama sebelum memotong
-B. tukar ukuran buku agar cocok dengan kebiasaan pemotong meskipun buku sebenarnya tidak berubah
-C. biarkan dua urutan berbeda dan anggap hasil selalu cocok karena ada dua angka
-D. hapus lebar dari catatan karena panjang kedua buku sama
+- **A.** Beri nama panjang dan lebar pada setiap nilai, dan sepakati format yang dipakai saat menerima catatan.
+- **B.** Tukar ukuran semua buku agar cocok dengan bagian Q.
+- **C.** Buang angka lebar karena panjang kedua buku sama.
+- **D.** Kirim kedua angka tanpa keterangan dan anggap setiap bagian menafsirkannya sama.
 
-**Kunci: A.** Dua bagian memakai arti posisi angka yang berbeda. Nama ukuran serta urutan yang disepakati menjaga makna ketika hasil diserahkan. Mengubah buku atau menghapus satu ukuran tidak memperbaiki kebutuhan pemotongan sesuai benda sebenarnya.
+**Kunci: A.** Dua angka yang sama dapat dibaca berbeda jika makna posisi tidak disepakati. Dengan label panjang dan lebar serta format yang konsisten, setiap tahap dapat memakai nilai yang sesuai tanpa mengubah buku.
 
-## 82. Sulit
+## 82. Sulit — ID 32004
 
-Empat manik pertama pada foto ialah merah–biru–merah–biru. Pembuat menawarkan dua rancangan: P mengulang merah–biru terus, Q mengulang kelompok merah–biru–merah–biru–kuning. Apa yang dapat dipastikan dari empat manik itu saja?
+Tiga rancangan pola dapat dipilih. P mengulang M–B terus; Q mengulang M–B–M–B–K; R mengulang M–B–M–B–H. Empat posisi awal terlihat sama. Rangkaian memiliki sedikitnya sepuluh simbol. Dua posisi dari rangkaian itu boleh diperiksa, dipilih sebelum hasil diketahui, tetapi salah satu dari dua hasil pemeriksaan mungkin hilang. Pasangan posisi mana menjamin rancangan tetap dapat dibedakan meski satu hasil hilang?
 
-A. P pasti benar karena foto belum menunjukkan kuning
-B. keduanya masih cocok dengan foto, dan manik kelima akan membedakan dua rancangan itu
-C. kedua rancangan pasti menghasilkan seluruh rangkaian sama
-D. Q pasti benar karena kelompoknya lebih panjang
 
-**Kunci: B.** Kedua rancangan mempunyai empat awal yang sama. Pada posisi 5, P merah sedangkan Q kuning. Foto awal belum cukup memilih salah satunya; kesamaan satu bagian belum memastikan seluruh pola sama.
+![Ilustrasi soal](gambar/revisi-koding3-dekomposisi-082-v1.png)
 
-## 83. Sulit
+
+
+- **A.** Posisi 5 dan 6
+- **B.** Posisi 5 dan 10
+- **C.** Posisi 4 dan 10
+- **D.** Posisi 6 dan 9
+
+**Kunci: B.** Posisi 5 berisi M untuk P, K untuk Q, H untuk R. Posisi 10 berisi B untuk P, K untuk Q, H untuk R. Keduanya masing-masing membedakan ketiga rancangan. Posisi 4 sama pada semua rancangan; posisi 6 sama M bagi Q/R sehingga tidak cukup jika hasil satunya hilang. Posisi 9 juga tidak cukup. Jadi hanya 5 dan 10 menjamin.
+
+## 83. Sulit — ID 32006
 
 Pada bagan tugas, judul “siapkan meja” mencakup memasang alas, menaruh alat, dan menaruh kartu nama. Lani mendapat judul besar itu, sedangkan tiga teman masing-masing mendapat satu bagian kecil. Agar pekerjaan tidak dihitung dua kali, peran Lani paling tepat ditetapkan sebagai ...
 
-A. mengawasi kecocokan hasil tiga bagian dan melengkapi yang belum ada, tanpa mengulang bagian yang sudah selesai
-B. menghapus tugas tiga teman tetapi membiarkan mereka mengerjakan menurut daftar lama
-C. hanya memeriksa alas dan menganggap alat serta nama otomatis benar
-D. mengerjakan ulang ketiga bagian meski tiap teman sudah selesai lalu tetap menyebutnya empat pekerjaan berbeda
+- **A.** mengawasi kecocokan hasil tiga bagian dan melengkapi yang belum ada, tanpa mengulang bagian yang sudah selesai
+- **B.** menghapus tugas tiga teman tetapi membiarkan mereka mengerjakan menurut daftar lama
+- **C.** hanya memeriksa alas dan menganggap alat serta nama otomatis benar
+- **D.** mengerjakan ulang ketiga bagian meski tiap teman sudah selesai lalu tetap menyebutnya empat pekerjaan berbeda
 
 **Kunci: A.** Judul besar dapat menjadi tanggung jawab menggabungkan dan memeriksa hasil, bukan salinan pekerjaan semua anak. Peran perlu eksplisit agar satu pekerjaan tidak dikerjakan atau dihitung ganda sementara bagian lain tidak diperiksa.
 
-## 84. Sulit
+## 84. Sulit — ID 32008
 
-Paket latihan tersedia dalam tiga ukuran: kecil, sedang, besar. Tiap ukuran mempunyai versi merah dan biru. Kelompok baru menyiapkan kecil-merah, sedang-biru, besar-merah. Jenis yang masih perlu disiapkan agar setiap pasangan ukuran-warna ada tepat sekali ialah ...
+Tersedia tiga ukuran kartu kecil, sedang, besar dan tiga warna merah, biru, hijau. Kartu kecil hijau serta besar merah tidak dibuat karena tidak termasuk pesanan. Empat jenis sudah siap: kecil merah, sedang merah, sedang hijau, dan besar biru. Jenis apa saja yang masih kurang agar setiap kombinasi yang diminta tersedia sekali?
 
-A. kecil-biru dan besar-biru saja
-B. kecil-merah, sedang-merah, besar-merah
-C. kecil-biru, sedang-merah, besar-biru
-D. kecil-biru, sedang-biru, besar-biru
+- **A.** Kecil biru, sedang hijau, dan besar merah.
+- **B.** Kecil hijau, sedang biru, dan besar hijau.
+- **C.** Kecil biru, sedang biru, dan besar hijau.
+- **D.** Kecil biru dan besar hijau saja.
 
-**Kunci: C.** Ada enam pasangan yang mungkin, dua warna pada setiap ukuran. Tiga yang sudah ada dipertahankan; setiap ukuran masih kekurangan warna pasangannya. Memeriksa hanya banyak ukuran atau warna tidak menjamin setiap pasangan tercakup.
+**Kunci: C.** Ada sembilan kemungkinan awal. Dua tidak termasuk pesanan, sehingga tujuh jenis diperlukan. Kecil harus merah/biru, sedang merah/biru/hijau, besar biru/hijau. Berdasarkan empat yang sudah siap, masing-masing masih kurang kecil biru, sedang biru, dan besar hijau.
 
-## 85. Sulit
+## 85. Sulit — ID 32010
 
-Dua regu membuat kartu dengan langkah dasar yang sama. Regu P memerlukan nama serta kelas, regu Q nama serta jenis kegiatan. Mereka ingin memakai lembar kerja bersama dengan tepat tiga kolom dan tanpa data yang tidak diperlukan setiap regu. Rancangan yang memenuhi ialah ...
+Regu P menyiapkan kartu katalog yang membutuhkan kode karya dan kelompok karya. Regu Q menyiapkan kartu jadwal yang membutuhkan kode karya dan waktu tampil. Mereka ingin satu format dengan tepat tiga kolom, dan tidak mewajibkan data yang tidak dibutuhkan. Format mana yang paling tepat?
 
-A. kolom nama, kelas, kegiatan yang semuanya selalu wajib diisi kedua regu
-B. kolom warna meja, nama, kelas yang tidak dapat memuat kegiatan
-C. kolom jenis regu, nama, dan rincian yang diisi kelas atau kegiatan sesuai regunya
-D. kolom nama saja diulang tiga kali agar jumlah kolom tetap tiga
+- **A.** Kode, kelompok, waktu yang semuanya wajib untuk semua kartu.
+- **B.** Warna meja, kode, kelompok tanpa tempat untuk waktu.
+- **C.** Jenis kartu, kode karya, dan rincian yang diisi kelompok atau waktu sesuai jenis.
+- **D.** Kode di tiga kolom tanpa penjelasan rincian.
 
-**Kunci: C.** Dua regu berbagi informasi nama tetapi kebutuhan rincian berbeda. Jenis regu menandai cara membaca kolom ketiga, sehingga kelas dan kegiatan tidak tertukar atau keduanya diwajibkan pada orang yang tidak memerlukannya. Pola bersama harus tetap menampung perbedaan yang penting.
+**Kunci: C.** Kode dipakai pada kedua jenis kartu, sedangkan rincian berbeda. Kolom jenis menentukan arti kolom rincian sehingga informasi tidak perlu dipaksakan dan kelompok tidak dibaca sebagai waktu.
 
-## 86. Sulit
+## 86. Sulit — ID 32012
 
-Tim menerima dua hasil: daftar 8 nama dan 8 label. Pemeriksaan hanya menghitung jumlahnya, lalu menyatakan pasti cocok. Mengapa jumlah yang sama belum cukup membuktikan hasil dua bagian sudah dapat digabung?
+Bagian A menyediakan daftar delapan kode karya berbeda. Bagian B mencetak delapan label, masing-masing harus memuat satu kode. Jumlah label benar, tetapi pemeriksa menemukan satu kode A muncul dua kali. Apa pemeriksaan paling langsung untuk menentukan label yang perlu diganti?
 
-A. label mungkin mengulang satu nama dan melewatkan nama lain, meskipun jumlahnya 8
-B. jumlah label harus selalu lebih banyak daripada nama
-C. mencocokkan nama tidak diperlukan setelah label dicetak
-D. jumlah 8 pasti salah karena dua bagian tidak boleh mempunyai jumlah sama
+- **A.** Bandingkan setiap kode label dengan daftar, cari kode yang terulang dan kode daftar yang belum muncul.
+- **B.** Hitung jumlah label sekali lagi, lalu anggap semua sesuai.
+- **C.** Ganti seluruh kode menjadi kode yang paling sering muncul.
+- **D.** Urutkan label berdasarkan warna tanpa mencocokkan kode.
 
-**Kunci: A.** Kesamaan jumlah adalah satu syarat, tetapi bukan bukti kesamaan isi. Contoh satu nama terulang dan satu hilang menunjukkan dua hasil bisa sama banyak namun belum cocok. Cek hubungan setiap label dengan daftar yang dimaksud.
+**Kunci: A.** Delapan label belum tentu mewakili delapan kode berbeda. Jika satu kode berulang, setidaknya satu kode daftar belum terwakili. Cocokkan isi, bukan hanya jumlah, untuk mengetahui label yang perlu diganti.
 
-## 87. Sulit
+## 87. Sulit — ID 32014
 
-Tiga jenis kartu memakai petunjuk berurutan: P = A–B–C–D–E–F, Q = A–B–C–G–E–F, R = A–B–C–H–E–F. Satu huruf berarti satu tindakan. Untuk catatan ringkas, bagian awal dan akhir yang benar-benar sama ditulis sekali lalu dirujuk oleh ketiga jenis. Berapa tindakan berbeda yang masih perlu ditulis seluruhnya?
+Empat tipe kartu menggunakan blok langkah: P A–B–C–D–E–F; Q A–B–C–G–E–F; R A–B–H–D–E–F; S A–B–H–G–E–F. Semua tindakan mempunyai arti tetap. Format ringkas menuliskan bagian awal bersama sekali, bagian akhir bersama sekali, kemudian dua pilihan untuk langkah ketiga dan dua pilihan untuk langkah keempat. Berapa banyak simbol tindakan yang perlu ditulis dalam format ringkas itu, tidak termasuk penjelasan pemilihan?
 
-A. 6
-B. 9
-C. 18
-D. 8
+- **A.** 6 simbol
+- **B.** 10 simbol
+- **C.** 24 simbol
+- **D.** 8 simbol
 
-**Kunci: D.** Bagian awal A–B–C memuat 3 tindakan, bagian akhir E–F 2 tindakan. Bagian tengah berbeda D, G, H masing-masing satu. Total yang ditulis 3 + 2 + 3 = 8, meskipun tiga urutan lengkap masing-masing mempunyai 6 langkah. Menyingkat tidak menghilangkan tindakan tengah yang berbeda.
+**Kunci: D.** Awal bersama A–B dua simbol, akhir E–F dua simbol. Langkah ketiga mempunyai pilihan C/H, langkah keempat D/G, masing-masing dua simbol. Total 2+2+2+2=8. Empat jenis memakai kombinasi dua pilihan di tengah; tidak perlu menulis seluruh 24 simbol dari awal.
 
-## 88. Sulit
+## 88. Sulit — ID 32016
 
-Pita petunjuk terdiri atas tiga potongan pola; setiap huruf mewakili satu bentuk: P = A–B–C–D, Q = C–D–E–F, R = E–F–G–H. Potongan harus disambung berurutan P, Q, R, dengan bagian akhir dan awal yang sama ditumpuk tepat agar tidak ditulis dua kali. Berapa bentuk pada rangkaian akhir?
+Tiga pita simbol adalah P = A–B–C–D, Q = C–D–E–F, R = E–F–G–A. Ketiganya harus disusun dalam suatu urutan, boleh memilih urutan pita. Pada tiap sambungan, ujung pita sebelumnya yang sama dengan awal pita berikutnya ditumpuk sepanjang mungkin, tanpa membalik pita. Berapa panjang rangkaian paling pendek dan urutan yang mencapainya?
 
-A. 6
-B. 10
-C. 12
-D. 8
+- **A.** 7 simbol, urutan R–P–Q.
+- **B.** 9 simbol, urutan Q–R–P sebagai minimum.
+- **C.** 10 simbol, urutan P–R–Q sebagai minimum.
+- **D.** 8 simbol, urutan P–Q–R.
 
-**Kunci: D.** P dan Q berbagi C–D, sehingga menjadi A–B–C–D–E–F. R berbagi E–F dengan ujung hasil itu, maka menambah G–H. Total 8 bentuk. Ada 12 bentuk di potongan terpisah, namun dua pertemuan masing-masing mengulang dua bentuk yang sama.
+**Kunci: D.** P→Q berbagi C–D dua simbol, Q→R berbagi E–F dua simbol. R→P hanya berbagi A satu simbol. Sambungan lain tidak berbagi bagian akhir-awal. Total semula 12 simbol; penghematan terbesar pada dua sambungan adalah 4, hanya jika P–Q–R. Maka minimum 8 simbol.
 
-## 89. Sulit
+## 89. Sulit — ID 74356
 
 Model perjalanan perlu warna jalur hanya untuk membedakan jalur tertutup. P menghapus semua warna tetapi menambah label tutup/buka; Q menghapus warna dan statusnya. Penilaian tepat ialah ....
 
-A. P dapat mempertahankan informasi penting lewat cara lain, Q menghilangkannya
-B. keduanya pasti sama karena tanpa warna
-C. Q lebih lengkap
-D. semua model harus mempertahankan warna asli
+- **A.** P dapat mempertahankan informasi penting lewat cara lain, Q menghilangkannya
+- **B.** keduanya pasti sama karena tanpa warna
+- **C.** Q lebih lengkap
+- **D.** semua model harus mempertahankan warna asli
 
 **Kunci: A.** Yang dibutuhkan ialah status, bukan satu cara menggambarkannya. P menjaga makna melalui label, sedangkan Q kehilangan batas rute.
 
-## 90. Sulit
+## 90. Sulit — ID 74358
 
 Tiga tugas: A mengumpulkan data 3 menit, B menyiapkan bingkai 2, C mengisi hasil 2 setelah A/B selesai. A/B boleh serentak. Waktu minimum serta sebabnya ialah ....
 
-A. 7 menit; semua wajib berurutan
-B. 4 menit; hanya B perlu selesai
-C. 5 menit; C menunggu yang terlama dari A/B
-D. 3 menit; C tak punya durasi
+- **A.** 7 menit; semua wajib berurutan
+- **B.** 4 menit; hanya B perlu selesai
+- **C.** 5 menit; C menunggu yang terlama dari A/B
+- **D.** 3 menit; C tak punya durasi
 
 **Kunci: C.** A/B mulai bersama dan siap paling lambat menit tiga. C memakai dua lagi, total lima. Model perlu menjaga ketergantungan, bukan sekadar menjumlah atau menghapus tahap.
 
-## 91. Sulit
+## 91. Sulit — ID 74360
 
 Tiga jenis informasi wajib: urutan, durasi, kebutuhan alat. Kartu A urutan/durasi, B durasi/alat, C urutan saja, D alat saja. Pasangan dua kartu lengkap ada berapa?
 
-A. 2
-B. 6
-C. 3
-D. 4
+- **A.** 2
+- **B.** 6
+- **C.** 3
+- **D.** 4
 
 **Kunci: C.** A-B, A-D, B-C mencakup ketiganya. A-C kurang alat, B-D kurang urutan, C-D kurang durasi. Satu kartu belum cukup.
 
-## 92. Sulit
+## 92. Sulit — ID 74362
 
 Grid 3×3 mempunyai penghalang hanya pusat. Model P menggabungkan semua petak kosong sebagai satu simbol kategori tetapi tetap menyimpan lokasi tiap petak. Q menyimpan jumlah petak kosong saja. Untuk mencari rute, yang memadai menurut data ialah ....
 
-A. P berpotensi cukup, Q kehilangan hubungan lokasi
-B. Q pasti lebih tepat karena ringkas
-C. keduanya pasti sama untuk semua rute
-D. P salah karena satu kategori
+- **A.** P berpotensi cukup, Q kehilangan hubungan lokasi
+- **B.** Q pasti lebih tepat karena ringkas
+- **C.** keduanya pasti sama untuk semua rute
+- **D.** P salah karena satu kategori
 
 **Kunci: A.** Kategori simbol yang sama tidak menghapus lokasi bila masih dicatat. Jumlah kosong saja belum menentukan sambungan dan rute.
 
-## 93. Sulit
+## 93. Sulit — ID 74364
 
 Model tarif menetapkan tiap lembar hitam-putih satu kupon, warna dua. Dua pesanan sama-sama tiga lembar, P semuanya hitam-putih, Q satu warna. Jika model hanya menyimpan total lembar, apa yang hilang?
 
-A. identitas semua warna nyata wajib
-B. jumlah lembar P
-C. tidak ada karena total lembar sama
-D. informasi jenis cetak yang membuat P 3 dan Q 4 kupon
+- **A.** identitas semua warna nyata wajib
+- **B.** jumlah lembar P
+- **C.** tidak ada karena total lembar sama
+- **D.** informasi jenis cetak yang membuat P 3 dan Q 4 kupon
 
 **Kunci: D.** Jumlah lembar saja tidak cukup untuk tarif berbeda. Q dua lembar biasa satu warna memberi dua tambah dua atau empat, berbeda dari P tiga.
 
-## 94. Sulit
+## 94. Sulit — ID 74366
 
 Dua bidang data, waktu masuk dan waktu selesai, disederhanakan menjadi durasi saja. Untuk menentukan siapa selesai lebih dahulu, batas model ialah ....
 
-A. model tidak memberi informasi apa pun
-B. durasi saja belum cukup tanpa waktu mulai atau waktu selesai
-C. durasi terkecil pasti paling awal selesai
-D. semua durasi pasti sama
+- **A.** model tidak memberi informasi apa pun
+- **B.** durasi saja belum cukup tanpa waktu mulai atau waktu selesai
+- **C.** durasi terkecil pasti paling awal selesai
+- **D.** semua durasi pasti sama
 
 **Kunci: B.** Mulai berbeda dapat mengubah urutan selesai. Durasi tetap berguna tetapi belum menjawab waktu akhir absolut tanpa data tambahan.
 
-## 95. Sulit
+## 95. Sulit — ID 74368
 
 Empat kartu kerja A/B/C/D punya hubungan A sebelum B, C sebelum D, B sebelum D. D terakhir. Ada berapa urutan yang mungkin?
 
-A. 4
-B. 6
-C. 2
-D. 3
+- **A.** 4
+- **B.** 6
+- **C.** 2
+- **D.** 3
 
 **Kunci: D.** Sisa A/B/C harus menjaga A sebelum B. Urutan A-B-C, A-C-B, C-A-B memberi tiga, semuanya diikuti D. Hubungan C sebelum D juga terpenuhi.
 
-## 96. Sulit
+## 96. Sulit — ID 74370
 
 Model pengiriman mencatat tujuan dan isi, tetapi tidak izin penerima. Pengirim menyebut “tujuan benar berarti boleh dikirim”. Penilaian tepat ialah ....
 
-A. semua tujuan benar pasti berizin
-B. isi tidak pernah perlu diperiksa
-C. tambahkan warna ikon sebagai pengganti izin
-D. model belum menyimpan satu syarat penting; tujuan benar tidak otomatis izin
+- **A.** semua tujuan benar pasti berizin
+- **B.** isi tidak pernah perlu diperiksa
+- **C.** tambahkan warna ikon sebagai pengganti izin
+- **D.** model belum menyimpan satu syarat penting; tujuan benar tidak otomatis izin
 
 **Kunci: D.** Model memadai bila menjaga syarat yang menentukan keputusan. Informasi izin tidak dapat diganti data tampilan yang tidak terkait.
 
-## 97. Sulit
+## 97. Sulit — ID 74372
 
 Tiga regu memakai nama kolom “jumlah”. P menghitung orang, Q kunjungan, R buku. Agar gabungan tidak menyesatkan, perlu ....
 
-A. jumlahkan semua angka sebagai orang
-B. simpan jenis satuan beserta jumlah dan cakupannya
-C. hapus judul kolom
-D. pilih angka terbesar sebagai jawaban semua
+- **A.** jumlahkan semua angka sebagai orang
+- **B.** simpan jenis satuan beserta jumlah dan cakupannya
+- **C.** hapus judul kolom
+- **D.** pilih angka terbesar sebagai jawaban semua
 
 **Kunci: B.** Nama kolom sama tidak menjamin unit sama. Model gabungan perlu menjaga definisi agar operasi dilakukan pada ukuran yang sesuai.
 
-## 98. Sulit
+## 98. Sulit — ID 74374
 
 Dua model jadwal sama-sama total enam menit. P pekerjaan A/B masing-masing tiga berurutan; Q A/B serentak tiga lalu C tiga. Jika pertanyaan waktu alat dipakai bersama A/B, apakah total cukup?
 
-A. ya, enam selalu menentukan semua jadwal
-B. tidak; model perlu rentang serta hubungan serentak, bukan total saja
-C. ya, karena jumlah huruf sama
-D. tidak mungkin total sama
+- **A.** ya, enam selalu menentukan semua jadwal
+- **B.** tidak; model perlu rentang serta hubungan serentak, bukan total saja
+- **C.** ya, karena jumlah huruf sama
+- **D.** tidak mungkin total sama
 
 **Kunci: B.** Total sama dapat menyembunyikan susunan waktu berbeda. Untuk sumber daya yang bertumpuk perlu detail rentang atau ketergantungan yang relevan.
 
-## 99. Sulit
+## 99. Sulit — ID 74376
 
 Satu model mengelompokkan tugas menurut ruang, satu menurut waktu. Tujuan mencari benturan satu alat yang berpindah antarruang. Pendekatan yang lebih memadai ialah ....
 
-A. gabungkan ruang, waktu dan pemakai alat agar benturan dapat ditelusuri
-B. hitung jumlah nama tanpa hubungan
-C. pakai warna ruang saja
-D. abaikan waktu karena alat satu
+- **A.** gabungkan ruang, waktu dan pemakai alat agar benturan dapat ditelusuri
+- **B.** hitung jumlah nama tanpa hubungan
+- **C.** pakai warna ruang saja
+- **D.** abaikan waktu karena alat satu
 
 **Kunci: A.** Benturan bergantung penggunaan serentak serta lokasi/perpindahan. Satu kategori tanpa hubungan itu belum cukup meski semua nama ada.
 
-## 100. Sulit
+## 100. Sulit — ID 74378
 
 Model A memuat empat ciri, tetapi hanya dua menentukan keluaran menurut aturan yang sudah diperiksa. Model B mempertahankan dua ciri itu dan menghapus dua lainnya. Kesimpulan yang teliti ialah ....
 
-A. B dapat lebih ringkas untuk tugas ini, tetapi kecukupannya ditinjau lagi bila tujuan berubah
-B. A pasti salah karena lebih rinci
-C. B pasti cocok untuk semua tugas masa depan
-D. dua ciri yang dihapus tidak pernah berguna
+- **A.** B dapat lebih ringkas untuk tugas ini, tetapi kecukupannya ditinjau lagi bila tujuan berubah
+- **B.** A pasti salah karena lebih rinci
+- **C.** B pasti cocok untuk semua tugas masa depan
+- **D.** dua ciri yang dihapus tidak pernah berguna
 
 **Kunci: A.** Abstraksi dinilai terhadap tujuan. Penghapusan ciri tak relevan dapat tepat sekarang tanpa menyatakan ciri itu tidak penting pada semua pertanyaan.

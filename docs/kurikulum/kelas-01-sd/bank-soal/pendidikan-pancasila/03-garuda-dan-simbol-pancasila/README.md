@@ -24,3 +24,18 @@ Materi diambil dari capaian Fase A dengan bahasa, situasi, dan penalaran yang di
 1. [Baca soal dan pembahasan terkini](SOAL-DAN-PEMBAHASAN.md).
 2. `review.json` dan `import-receipt.json` mencatat checksum serta ID soal aktif yang sudah dicocokkan dengan database.
 3. Berkas `audit.json` lama merupakan catatan penyusunan awal; hasil rekonsiliasi terkini tersedia pada [laporan kelas 1](../../AUDIT-REKONSILIASI-20261117.json).
+
+
+<!-- language-review-20261204-27 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 14 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-27.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+
+### Catatan ketepatan materi dan gambar (revisi tahap 27)
+
+Empat belas kartu belajar orisinal ditambahkan pada soal 2, 4, 6, 8, 10, 31, 35, 40, 48, 54, 65, 74, 90, dan 97. Bentuk gambar dibuat sederhana untuk mengenali konsep; ilustrasi tersebut bukan penggandaan lengkap lambang resmi dan bukan acuan menghitung jumlah mata rantai atau bulu resmi. Semua gambar diperiksa secara visual, dipadankan piksel dengan berkas native, dan dicocokkan dengan pilihan serta kunci. Lihat [rancangan gambar](../../../../audit-bahasa-20261204/tahap-27/MEDIA-DESIGN.json), [daftar hash sumber](../../../../audit-bahasa-20261204/tahap-27/MEDIA-SOURCE.json), dan [uji fungsi render](../../../../audit-bahasa-20261204/tahap-27/UJI-MEDIA.json). Acuan fakta: [UU Nomor 24 Tahun 2009, Pasal 46–52 dan penjelasannya](https://www.peraturan.go.id/files/UU%2024%20Tahun%202009.pdf). Nilai sila dapat saling berkaitan; soal kontekstual menyebutkan tema yang paling langsung, bukan menganggap suatu perilaku hanya mungkin mencerminkan satu sila.

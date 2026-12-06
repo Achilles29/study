@@ -7,3 +7,19 @@
 5. [Catatan kurasi](KURASI.json), [hasil impor](import-receipt.json), [status pemeriksaan](review.json), [checksum CSV](impor.csv.sha256).
 6. [Kurikulum](../../../pjok.md), [riset](../../RESEARCH-TAHAP-2.md), [ringkasan tahap](../../TAHAP-2.md), [katalog mapel](../README.md).
 7. Sulit adalah penilaian editorial yang belum dikalibrasi peserta/seleksi tertentu. Pilihan ganda melengkapi praktik dan penilaian guru.
+
+
+<!-- shared-language-20261204-252 -->
+
+## Sinkronisasi ID bersama — tahap 252
+
+1. 30 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 70 baris lain tidak berubah pada tahap ini. Kumulatif 30 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-252.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).
+
+
+<!-- shared-language-20261204-253 -->
+
+## Sinkronisasi ID bersama — tahap 253
+
+1. 30 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 70 baris lain tidak berubah pada tahap ini. Kumulatif 60 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-253.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

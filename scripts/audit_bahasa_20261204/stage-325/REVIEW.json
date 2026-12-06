@@ -1,0 +1,21 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "05538e139b6a9393dc02cc4b94393ae5fa8935330addc391c7a2eb72632e4356",
+  "questions_read": 30,
+  "questions_reauthored": 30,
+  "questions_retained": 0,
+  "original_questions_read": 30,
+  "editorial_passes": 2,
+  "content_and_editorial_readings": true,
+  "previously_reviewed_rows_preserved": 70,
+  "findings": "All 30 new originals and revised items read. Original #59 offered a second valid example of prime factors; #91 repeated earlier #68, hard #96–100 often one-step. Refine prime definitions, proof by counterexample, exact factor counts, enumeration, digit constraints, and two-stage bounds. New nine easy, nine medium, twelve difficult. Remaining 70 IDs audited in stage219, exact source and native preserved. No images among 30.",
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/matematika.md",
+    "source": "Local curriculum Fase B semester1 topic2 and original packet reference; original README cites 2025 Mathematics guide and explicitly treats prime numbers as an editorial addition."
+  },
+  "limits": [
+    "30 newly reviewed unique IDs; previously reviewed 70 preserved exactly.",
+    "Editorial difficulty, not empirically calibrated competition items.",
+    "No empirical contest calibration; arithmetic independently enumerated."
+  ]
+}

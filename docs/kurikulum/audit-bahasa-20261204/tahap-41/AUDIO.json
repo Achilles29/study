@@ -1,0 +1,371 @@
+{
+  "status": "generated_and_decoded_verified",
+  "authored_sha256": "39306a084da094f138bcf660891347050fb0144b56b33d676fc1f00920483423",
+  "generator_sha256": "2a37efdffbf06fadaf5fa4fc51cf9ec9f8da22759392db687b9ebe3778029e43",
+  "kind": "original synthesized digital timbres; no claim of real instrument/animal audio",
+  "sample_rate": 24000,
+  "slot_seconds": 1.45,
+  "sound_seconds": 0.75,
+  "records": [
+    {
+      "number": 43,
+      "sequence": "ABCB",
+      "sha256": "644af83ca4cbc719c33107a879ebf6894e16ce0f09001fc42b0bfd1c7511e9ff",
+      "seconds": 6.25,
+      "bytes": 50733,
+      "peak": 0.21572,
+      "checks": [
+        {
+          "position": 1,
+          "expected": "A",
+          "decoded_best": "A",
+          "correlations": {
+            "A": 1.0,
+            "B": -0.00408,
+            "C": 8e-05,
+            "M": 0.88265
+          },
+          "gap_rms": 7e-07
+        },
+        {
+          "position": 2,
+          "expected": "B",
+          "decoded_best": "B",
+          "correlations": {
+            "A": -0.00302,
+            "B": 0.98609,
+            "C": 0.00234,
+            "M": 0.46082
+          },
+          "gap_rms": 3.3e-06
+        },
+        {
+          "position": 3,
+          "expected": "C",
+          "decoded_best": "C",
+          "correlations": {
+            "A": 9e-05,
+            "B": -0.00156,
+            "C": 1.0,
+            "M": -0.00065
+          },
+          "gap_rms": 5e-07
+        },
+        {
+          "position": 4,
+          "expected": "B",
+          "decoded_best": "B",
+          "correlations": {
+            "A": -0.00443,
+            "B": 0.98389,
+            "C": -0.00293,
+            "M": 0.45854
+          },
+          "gap_rms": 2.9e-06
+        }
+      ],
+      "correct_answer": "bunyi kedua"
+    },
+    {
+      "number": 49,
+      "sequence": "ABAC",
+      "sha256": "5652bc67fed5562a692ed037502a37d1faa9b960e180e6221ab7b89fe4af7a45",
+      "seconds": 6.25,
+      "bytes": 50733,
+      "peak": 0.20369,
+      "checks": [
+        {
+          "position": 1,
+          "expected": "A",
+          "decoded_best": "A",
+          "correlations": {
+            "A": 1.0,
+            "B": 0.00447,
+            "C": 5e-05,
+            "M": 0.86424
+          },
+          "gap_rms": 7e-07
+        },
+        {
+          "position": 2,
+          "expected": "B",
+          "decoded_best": "B",
+          "correlations": {
+            "A": 0.00342,
+            "B": 0.98706,
+            "C": 0.01941,
+            "M": 0.49951
+          },
+          "gap_rms": 6.7e-06
+        },
+        {
+          "position": 3,
+          "expected": "A",
+          "decoded_best": "A",
+          "correlations": {
+            "A": 1.0,
+            "B": 0.00448,
+            "C": 5e-05,
+            "M": 0.86425
+          },
+          "gap_rms": 4e-07
+        },
+        {
+          "position": 4,
+          "expected": "C",
+          "decoded_best": "C",
+          "correlations": {
+            "A": 5e-05,
+            "B": 0.01891,
+            "C": 1.0,
+            "M": 0.00955
+          },
+          "gap_rms": 1.4e-06
+        }
+      ],
+      "correct_answer": "tiga macam"
+    },
+    {
+      "number": 57,
+      "sequence": "ABBA",
+      "sha256": "03b001db26ffea9adbd2904254ca13e71933e3b289ba611eee8f9f6205d07870",
+      "seconds": 6.25,
+      "bytes": 50733,
+      "peak": 0.21674,
+      "checks": [
+        {
+          "position": 1,
+          "expected": "A",
+          "decoded_best": "A",
+          "correlations": {
+            "A": 1.0,
+            "B": -0.01848,
+            "C": 6e-05,
+            "M": 0.87898
+          },
+          "gap_rms": 5e-07
+        },
+        {
+          "position": 2,
+          "expected": "B",
+          "decoded_best": "B",
+          "correlations": {
+            "A": -0.02085,
+            "B": 0.98725,
+            "C": -0.00919,
+            "M": 0.45236
+          },
+          "gap_rms": 6e-06
+        },
+        {
+          "position": 3,
+          "expected": "B",
+          "decoded_best": "B",
+          "correlations": {
+            "A": -0.02067,
+            "B": 0.98772,
+            "C": -0.01015,
+            "M": 0.45274
+          },
+          "gap_rms": 1.45e-05
+        },
+        {
+          "position": 4,
+          "expected": "A",
+          "decoded_best": "A",
+          "correlations": {
+            "A": 1.0,
+            "B": -0.01848,
+            "C": 5e-05,
+            "M": 0.87897
+          },
+          "gap_rms": 5e-07
+        }
+      ],
+      "correct_answer": "posisi 1 dan 4, serta 2 dan 3"
+    },
+    {
+      "number": 76,
+      "sequence": "ABBAB",
+      "sha256": "8ed45033278385bcf205d8e5a08e81752284cb1b66b9736c1feb60b6ac246f56",
+      "seconds": 7.7,
+      "bytes": 62253,
+      "peak": 0.21133,
+      "checks": [
+        {
+          "position": 1,
+          "expected": "A",
+          "decoded_best": "A",
+          "correlations": {
+            "A": 1.0,
+            "B": 0.03008,
+            "C": -5e-05,
+            "M": 0.87366
+          },
+          "gap_rms": 8e-07
+        },
+        {
+          "position": 2,
+          "expected": "B",
+          "decoded_best": "B",
+          "correlations": {
+            "A": 0.02622,
+            "B": 0.98614,
+            "C": -0.01873,
+            "M": 0.50253
+          },
+          "gap_rms": 5e-06
+        },
+        {
+          "position": 3,
+          "expected": "B",
+          "decoded_best": "B",
+          "correlations": {
+            "A": 0.03304,
+            "B": 0.98806,
+            "C": -0.01915,
+            "M": 0.50932
+          },
+          "gap_rms": 1.18e-05
+        },
+        {
+          "position": 4,
+          "expected": "A",
+          "decoded_best": "A",
+          "correlations": {
+            "A": 1.0,
+            "B": 0.03008,
+            "C": -5e-05,
+            "M": 0.87366
+          },
+          "gap_rms": 7e-07
+        },
+        {
+          "position": 5,
+          "expected": "B",
+          "decoded_best": "B",
+          "correlations": {
+            "A": 0.02923,
+            "B": 0.98816,
+            "C": -0.01771,
+            "M": 0.50609
+          },
+          "gap_rms": 1.04e-05
+        }
+      ],
+      "correct_answer": "B–A–B"
+    },
+    {
+      "number": 84,
+      "sequence": "ABM",
+      "sha256": "87ea2f1505e25b4a7c0174cef61fc2f8de48f8c062cca63ed59bcfedb1dd81d7",
+      "seconds": 4.8,
+      "bytes": 39021,
+      "peak": 0.24879,
+      "checks": [
+        {
+          "position": 1,
+          "expected": "A",
+          "decoded_best": "A",
+          "correlations": {
+            "A": 1.0,
+            "B": -0.00811,
+            "C": -4e-05,
+            "M": 0.88344
+          },
+          "gap_rms": 6e-07
+        },
+        {
+          "position": 2,
+          "expected": "B",
+          "decoded_best": "B",
+          "correlations": {
+            "A": -0.00965,
+            "B": 0.98785,
+            "C": 0.02606,
+            "M": 0.4543
+          },
+          "gap_rms": 5.2e-06
+        },
+        {
+          "position": 3,
+          "expected": "M",
+          "decoded_best": "M",
+          "correlations": {
+            "A": 0.88332,
+            "B": 0.45574,
+            "C": 0.01323,
+            "M": 0.99726
+          },
+          "gap_rms": 1.49e-05
+        }
+      ],
+      "correct_answer": "dua contoh sebelumnya berbunyi bersama"
+    },
+    {
+      "number": 94,
+      "sequence": "ABAB",
+      "sha256": "09c5c0624e4da9c4eb153f754aa0a9cccde62f6626eb74828893993a84788c59",
+      "seconds": 6.25,
+      "bytes": 50733,
+      "peak": 0.2092,
+      "checks": [
+        {
+          "position": 1,
+          "expected": "A",
+          "decoded_best": "A",
+          "correlations": {
+            "A": 1.0,
+            "B": -0.02877,
+            "C": -4e-05,
+            "M": 0.86807
+          },
+          "gap_rms": 7e-07
+        },
+        {
+          "position": 2,
+          "expected": "B",
+          "decoded_best": "B",
+          "correlations": {
+            "A": -0.03017,
+            "B": 0.98815,
+            "C": 0.00361,
+            "M": 0.46415
+          },
+          "gap_rms": 4.5e-06
+        },
+        {
+          "position": 3,
+          "expected": "A",
+          "decoded_best": "A",
+          "correlations": {
+            "A": 1.0,
+            "B": -0.02878,
+            "C": -5e-05,
+            "M": 0.86807
+          },
+          "gap_rms": 4e-07
+        },
+        {
+          "position": 4,
+          "expected": "B",
+          "decoded_best": "B",
+          "correlations": {
+            "A": -0.02463,
+            "B": 0.98647,
+            "C": 0.00098,
+            "M": 0.4682
+          },
+          "gap_rms": 3e-06
+        }
+      ],
+      "correct_answer": "A–B–A–B"
+    }
+  ],
+  "decoded_segments": 24,
+  "human_listening_review": false,
+  "limits": [
+    "Waveform match and separated time slots verified; no human audition or psychometric listening calibration.",
+    "Digital amplitude below full scale does not guarantee safe physical playback level; use comfortable volume."
+  ]
+}

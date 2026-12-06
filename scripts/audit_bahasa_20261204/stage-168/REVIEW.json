@@ -1,0 +1,56 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "e3deccec81a49f89b42c27cbc6cfb031fe11fb438c19dbd7a9bc6b4b707a89cc",
+  "questions_read": 100,
+  "questions_reauthored": 68,
+  "questions_retained": 32,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "d7f8171fd085cd23a9aaaa08f896a232b0d28348ba23fb6802f16138b37cf2db",
+  "findings": "All 100 originals, choices, keys, explanations and both source PNGs examined. 68 revised,32 retained with per-ID rationale. Focus respect, observation vs interpretation vs preference, incomplete evidence, separate criteria and experimental comparison. #1/#3/#10/#15/#22/#24/#26/#58 remove rude or unsafe alternatives. #5/#54/#82/#94 static drawing evidence and general teacher guidance; no routing or collision optimization. #63 third criterion unknown, #72 missing evidence distinct from unmet, #76 isolate tempo, #77 union of coverage, #90 counterexample to universal rule, #95 separate motif improvement from unknown tempo. No empirical audience claims or inference of inner emotion from poses.",
+  "images": {
+    "source_image_references": 10,
+    "kept_numbers": [
+      8,
+      20,
+      33,
+      43,
+      53,
+      63,
+      71,
+      80,
+      90,
+      99
+    ],
+    "new_numbers": [
+      61,
+      72,
+      95
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "ad7ec431682c7212ac7c3dd01f6adb972767573be1ca224890b12d7508bc813a",
+    "media_source_sha256": "0174b6a68b75bf14ef0536e334efb56ffe14f14e9fef8e74374d634458ddd238",
+    "media_native_sha256": "9d01f54631e60909e2b8086675197d9cb453427b353ca989faa3098481aced37",
+    "media_design_sha256": "8354cd82ca9442d65507b9aad16252ea790598d3c9ae21f7407c02e9ddeba9ee",
+    "visual_review": "Both originals and all three new static tables visually reviewed individually, source/native pixels matched. No route or body-movement instructions.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/seni-tari.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+    "guide_read": "Official Fase A pp12–13 and21–25 from /tmp/audit-seni-tari2025.txt and RESEARCH.md, gerak, ruang, waktu, tenaga, reflection and appreciation; https://repositori.kemendikdasmen.go.id/33632/1/21.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Tari_12_09_2025_Revisi%203.pdf. Grade2 revised2024 pp125–131,133,135–149; https://static.sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Seni_Tari_BG_KLS_II_Rev.pdf. Local research notes previously verified, educational cases and tabular illustrations original."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 ethical appreciation, observation and self-reflection;30 compare reports, feedback and criteria;40 multi-criterion evidence, incomplete observations, counterexamples, experimental comparison and interpretation boundaries",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,68 revised,32 retained. No new IDs.",
+    "Ten original media references and three new static tables; original files preserved.",
+    "Cases fictional and observations limited to described evidence; no claim about actual pupil performance. Practical reflection and teacher-led dance remain necessary.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

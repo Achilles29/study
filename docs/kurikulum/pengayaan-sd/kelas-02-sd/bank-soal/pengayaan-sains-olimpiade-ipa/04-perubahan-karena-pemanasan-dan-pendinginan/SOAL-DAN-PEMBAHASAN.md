@@ -1,1135 +1,1151 @@
-## 1. Mudah
+# Perubahan karena pemanasan dan pendinginan — revisi bahasa 4 Desember 2026
+
+Materi ini melatih pengenalan wujud air, nama perubahan wujud, perbedaan uap dan tetesan, serta penalaran dari ilustrasi dan keterangan.
+
+## 1. Mudah — ID 60042
 
 Es batu menerima panas dan berubah menjadi air cair. Perubahan itu disebut ....
 
-A. mengembun
-B. membeku
-C. larut dalam air tambahan
-D. mencair
+- **A.** mengembun
+- **B.** membeku
+- **C.** larut dalam air tambahan
+- **D.** mencair
 
 **Kunci: D.** Mencair adalah perubahan dari padat menjadi cair. Air tetap zat yang sama, tetapi keadaan wujudnya berubah.
 
-## 2. Mudah
+## 2. Mudah — ID 60044
 
 Air cair didinginkan sampai menjadi es. Nama perubahannya ialah ....
 
-A. menguap
-B. mengembun
-C. membeku
-D. mencair
+- **A.** menguap
+- **B.** mengembun
+- **C.** membeku
+- **D.** mencair
 
 **Kunci: C.** Membeku mengubah cair menjadi padat. Pendinginan harus cukup sesuai, bukan sekadar terasa agak sejuk.
 
-## 3. Mudah
+## 3. Mudah — ID 60046
 
 Baju basah yang dijemur dapat mengering karena sebagian air ....
 
-A. mengembun menjadi tetesan baru di kain
-B. membeku di dalam serat kain
-C. menguap ke udara
-D. tetap seluruhnya cair di kain meskipun kain mengering
+- **A.** mengembun menjadi tetesan baru di kain
+- **B.** membeku di dalam serat kain
+- **C.** menguap ke udara
+- **D.** tetap seluruhnya cair di kain meskipun kain mengering
 
 **Kunci: C.** Air dapat berpindah ke udara sebagai uap air. Tidak terlihat pada kain bukan berarti air musnah.
 
-## 4. Mudah
+## 4. Mudah — ID 60048
 
-Permukaan luar gelas utuh mula-mula kering. Gelas berisi es berada di udara lembap, tanpa air tercecer. Tetesan baru di luarnya dapat berasal dari ....
+Mengapa daun bisa berembun pada pagi hari walaupun tidak turun hujan?
 
-A. uap air di udara yang mengembun
-B. air isi melewati dinding utuh tanpa jalur kebocoran
-C. bahan kaca melepaskan air dari dirinya sendiri
-D. uap air tetap gas tetapi terlihat sebagai tetesan cair
+- **A.** Sebagian uap air di udara berubah menjadi tetesan.
+- **B.** Daun selalu menghasilkan air hujan.
+- **C.** Embun merupakan uap air yang tetap berwujud gas.
+- **D.** Air pada daun pasti berasal dari tanah yang basah.
 
-**Kunci: A.** Permukaan dingin dapat membuat uap air di udara berubah menjadi cairan. Dinding utuh dan tidak adanya tumpahan membantu membedakan dari air yang sengaja mengenai sisi luar.
+**Kunci: A.** Pengembunan mengubah uap air menjadi cair. Tetesan pada daun tidak harus berasal dari hujan.
 
-## 5. Mudah
+## 5. Mudah — ID 60050
 
 Mentega pada demonstrasi guru berubah dari padat lunak menjadi cair ketika cukup dihangatkan. Peristiwa yang diamati ialah ....
 
-A. garam larut
-B. membeku
-C. mengembun
-D. mencair
+- **A.** garam larut
+- **B.** membeku
+- **C.** mengembun
+- **D.** mencair
 
 **Kunci: D.** Perubahan yang terlihat adalah padat menjadi cair. Contoh bahan selain es juga dapat mengalami pencairan sesuai sifat dan keadaannya.
 
-## 6. Mudah
+## 6. Mudah — ID 60052
 
-Pengamatan air yang dipanaskan ditangani guru. Anak memperoleh data dengan ....
+Raka melihat foto peristiwa mencair di buku. Untuk mengetahui apa yang berubah, bagian mana yang sebaiknya ia perhatikan?
 
-A. memegang wadah panas
-B. mendekatkan wajah ke uap
-C. menyalakan pemanas sendiri
-D. melihat dari tempat yang sesuai dan mencatat
+- **A.** Warna sampul buku.
+- **B.** Nama fotografer saja.
+- **C.** Nomor halaman saja.
+- **D.** Wujud benda sebelum dan sesudah peristiwa.
 
-**Kunci: D.** Belajar perubahan wujud tidak mengharuskan anak memegang alat panas atau mendekat ke uap. Data dapat diperoleh melalui demonstrasi yang didampingi.
+**Kunci: D.** Perubahan wujud dapat dikenali dengan membandingkan wujud awal dan akhir, misalnya es dan air cair.
 
-## 7. Mudah
+## 7. Mudah — ID 60054
 
 Uap air sebagai gas umumnya ....
 
-A. berbentuk tetesan cair yang dapat ditampung langsung
-B. padat seperti potongan es
-C. selalu tampak seperti kabut putih tebal
-D. tidak terlihat langsung oleh mata
+- **A.** berbentuk tetesan cair yang dapat ditampung langsung
+- **B.** padat seperti potongan es
+- **C.** selalu tampak seperti kabut putih tebal
+- **D.** tidak terlihat langsung oleh mata
 
 **Kunci: D.** Uap air berbeda dari kumpulan tetesan cair yang terlihat sebagai kabut. Gasnya sendiri tidak tampak seperti air cair di gelas.
 
-## 8. Mudah
+## 8. Mudah — ID 60056
 
 Pada gambar, panah A dari es ke air cair menyatakan .... 
 
-![Ilustrasi soal](gambar/perubahan-air.png)
+![Ilustrasi wujud air](gambar/perubahan-air.png)
 
 
 
-A. membeku
-B. mengembun
-C. mencair
-D. menguap
+- **A.** membeku
+- **B.** mengembun
+- **C.** mencair
+- **D.** menguap
 
 **Kunci: C.** Panah A menghubungkan keadaan padat es menuju cair. Nama perubahan ditentukan oleh keadaan awal dan akhir, bukan huruf panahnya.
 
-## 9. Mudah
+## 9. Mudah — ID 60058
 
-Es di ruangan yang lebih hangat daripada es dapat mencair walaupun tidak diletakkan di atas api karena ....
+Es dan air cair sama-sama terbuat dari air. Mengapa es dalam gambar buku sains tampak berubah menjadi cair?
 
-A. menerima panas dari lingkungan yang lebih hangat
-B. selalu menghasilkan bahan baru
-C. tidak lagi termasuk air
-D. berubah menjadi udara tanpa tahap apa pun
+- **A.** Es menerima panas.
+- **B.** Es berganti menjadi zat lain.
+- **C.** Air cair selalu lebih berat daripada es.
+- **D.** Warna es membuatnya menjadi cair.
 
-**Kunci: A.** Pemanasan tidak harus memakai nyala api. Lingkungan yang lebih hangat dapat memberikan panas kepada es.
+**Kunci: A.** Mencair adalah perubahan wujud dari padat menjadi cair ketika bahan menerima panas yang cukup.
 
-## 10. Mudah
+## 10. Mudah — ID 60060
 
 Kebalikan perubahan air cair menjadi es ialah ....
 
-A. es mencair menjadi air cair
-B. air menguap ke udara
-C. garam larut dalam air
-D. uap berubah menjadi tetesan
+- **A.** es mencair menjadi air cair
+- **B.** air menguap ke udara
+- **C.** garam larut dalam air
+- **D.** uap berubah menjadi tetesan
 
 **Kunci: A.** Perubahan balik harus menghubungkan dua wujud yang sama dengan arah terbalik. Cair ke padat dibalik menjadi padat ke cair.
 
-## 11. Mudah
+## 11. Mudah — ID 60062
 
-Pada dua wadah sama dengan kondisi lain sebanding, air yang lebih hangat biasanya dapat menguap ....
+Apa yang terjadi pada wujud air ketika air menguap?
 
-A. hanya jika sudah diberi garam
-B. lebih lambat pada seluruh uji yang sebanding
-C. lebih cepat
-D. langsung membeku di wadah yang lebih hangat
+- **A.** Gas menjadi cair.
+- **B.** Padat menjadi cair.
+- **C.** Cair menjadi gas.
+- **D.** Cair menjadi padat.
 
-**Kunci: C.** Pemanasan dapat mempercepat penguapan. Penguapan tetap dapat terjadi tanpa air mendidih; bukan perubahan air menjadi bahan lain.
+**Kunci: C.** Penguapan berarti air cair berubah menjadi uap air yang berwujud gas.
 
-## 12. Mudah
+## 12. Mudah — ID 60064
 
 Bila uap air berubah menjadi tetesan cair pada permukaan dingin, prosesnya ....
 
-A. mencair
-B. mengayak
-C. mengembun
-D. membeku
+- **A.** mencair
+- **B.** mengayak
+- **C.** mengembun
+- **D.** membeku
 
 **Kunci: C.** Mengembun mengubah wujud gas menjadi cair. Tetesan yang muncul merupakan air, bukan bahan permukaan yang berubah menjadi air.
 
-## 13. Mudah
+## 13. Mudah — ID 60066
 
 Embun pada rumput dapat terlihat pada pagi yang sejuk meskipun tidak hujan malam sebelumnya. Salah satu penjelasannya ialah ....
 
-A. rumput mencair menjadi air ketika cukup dingin
-B. embun hanya dapat ada jika hujan baru saja turun di tempat itu
-C. uap air di udara mengembun pada permukaan yang cukup dingin
-D. air di udara harus selalu terlihat jatuh dari awan sebelum menjadi tetesan
+- **A.** rumput mencair menjadi air ketika cukup dingin
+- **B.** embun hanya dapat ada jika hujan baru saja turun di tempat itu
+- **C.** uap air di udara mengembun pada permukaan yang cukup dingin
+- **D.** air di udara harus selalu terlihat jatuh dari awan sebelum menjadi tetesan
 
 **Kunci: C.** Air di udara dapat menjadi tetesan tanpa didahului hujan di tempat itu. Keadaan permukaan serta udara ikut memengaruhi terbentuknya embun.
 
-## 14. Mudah
+## 14. Mudah — ID 60068
 
 Panah B pada gambar menghubungkan air cair menuju es. Nama prosesnya ialah .... 
 
-![Ilustrasi soal](gambar/perubahan-air.png)
+![Ilustrasi wujud air](gambar/perubahan-air.png)
 
 
 
-A. mencair
-B. menguap
-C. membeku
-D. mengembun
+- **A.** mencair
+- **B.** menguap
+- **C.** membeku
+- **D.** mengembun
 
 **Kunci: C.** B berawal dari cair dan berakhir padat. Ini arah kebalikan A yang mencairkan es.
 
-## 15. Mudah
+## 15. Mudah — ID 60070
 
 Sesudah es mencair, bahan cairnya tetap ....
 
-A. kaca
-B. garam
-C. minyak
-D. air
+- **A.** kaca
+- **B.** garam
+- **C.** minyak
+- **D.** air
 
 **Kunci: D.** Perubahan wujud es menjadi cair tidak mengganti jenis zat air. Bentuk dan kemampuan mengalirnya berubah.
 
-## 16. Mudah
+## 16. Mudah — ID 60072
 
 Mentega cair didinginkan sesuai demonstrasi lalu kembali padat. Ini contoh perubahan yang ....
 
-A. tidak dipengaruhi pemanasan atau pendinginan
-B. selalu harus menghasilkan zat baru
-C. dapat dibalik dengan perubahan kondisi yang sesuai
-D. membuat semua bahan menjadi mentega
+- **A.** tidak dipengaruhi pemanasan atau pendinginan
+- **B.** selalu harus menghasilkan zat baru
+- **C.** dapat dibalik dengan perubahan kondisi yang sesuai
+- **D.** membuat semua bahan menjadi mentega
 
 **Kunci: C.** Pencairan dan pemadatan pada contoh dapat berlangsung bolak-balik. Hal itu tidak berarti semua perubahan karena panas selalu dapat dibalik.
 
-## 17. Mudah
+## 17. Mudah — ID 60074
 
 Pada gambar, panah C dari air cair ke uap air berarti .... 
 
-![Ilustrasi soal](gambar/perubahan-air.png)
+![Ilustrasi wujud air](gambar/perubahan-air.png)
 
 
 
-A. menguap
-B. membeku
-C. mengembun
-D. mencair
+- **A.** menguap
+- **B.** membeku
+- **C.** mengembun
+- **D.** mencair
 
 **Kunci: A.** C menghubungkan cair menuju gas. Air berpindah wujud menjadi uap air, bukan berhenti ada.
 
-## 18. Mudah
+## 18. Mudah — ID 60076
 
-Air tersisa pada piring terbuka berkurang tanpa tumpah. Catatan yang masih mungkin menjelaskannya ialah ....
+Air tidak terlihat lagi sebagai tetesan setelah menguap. Apakah artinya air sudah musnah?
 
-A. air tetap seluruhnya cair pada piring meskipun jumlahnya berkurang
-B. seluruh air membeku menjadi lapisan padat yang tidak terlihat
-C. air yang tidak terlihat sudah tidak ada lagi sebagai bahan
-D. sebagian berpindah ke udara melalui penguapan
+- **A.** Ya, karena tidak terlihat.
+- **B.** Ya, karena berubah menjadi udara biasa.
+- **C.** Tidak, karena semua air langsung menjadi es.
+- **D.** Tidak, air berubah menjadi gas.
 
-**Kunci: D.** Penguapan dapat mengurangi air cair pada wadah terbuka. Untuk kesimpulan peristiwa tertentu, keadaan tumpahan atau perpindahan lain tetap perlu diperiksa.
+**Kunci: D.** Uap air tetap merupakan air walaupun berwujud gas dan tidak terlihat langsung.
 
-## 19. Mudah
+## 19. Mudah — ID 60078
 
 Es mempunyai bentuk lebih tetap, sedangkan air cair dapat ....
 
-A. mengalir dan mengikuti bentuk bagian wadah yang ditempatinya
-B. menghilangkan kebutuhan wadah
-C. berubah menjadi semua jenis bahan
-D. menjadi padat tanpa pendinginan apa pun pada semua keadaan
+- **A.** mengalir dan mengikuti bentuk bagian wadah yang ditempatinya
+- **B.** menghilangkan kebutuhan wadah
+- **C.** berubah menjadi semua jenis bahan
+- **D.** menjadi padat tanpa pendinginan apa pun pada semua keadaan
 
 **Kunci: A.** Cairan dapat mengalir dan bentuknya mengikuti ruang wadah yang ditempatinya. Ini membantu mengenali keadaan cair dibandingkan es padat.
 
-## 20. Mudah
+## 20. Mudah — ID 60080
 
 Tetesan cair yang terlihat pada cermin berbeda dari uap air karena ....
 
-A. uap selalu terlihat sebagai butiran cair yang besar
-B. tetesan cair bukan lagi bahan air
-C. keduanya berwujud padat seperti es
-D. tetesan berwujud cair, uap berwujud gas
+- **A.** uap selalu terlihat sebagai butiran cair yang besar
+- **B.** tetesan cair bukan lagi bahan air
+- **C.** keduanya berwujud padat seperti es
+- **D.** tetesan berwujud cair, uap berwujud gas
 
 **Kunci: D.** Mengembun menghasilkan tetesan cair dari uap. Penampilan tetesan tidak boleh disamakan dengan gas air yang tidak terlihat.
 
-## 21. Mudah
+## 21. Mudah — ID 60082
 
 Panah D pada gambar berawal dari uap air dan berakhir air cair. Prosesnya ialah .... 
 
-![Ilustrasi soal](gambar/perubahan-air.png)
+![Ilustrasi wujud air](gambar/perubahan-air.png)
 
 
 
-A. mengembun
-B. menguap
-C. membeku
-D. mencair
+- **A.** mengembun
+- **B.** menguap
+- **C.** membeku
+- **D.** mencair
 
 **Kunci: A.** D menggambarkan gas menjadi cair, kebalikan panah C yang cair menjadi gas.
 
-## 22. Mudah
+## 22. Mudah — ID 60084
 
 Kue yang sudah matang tidak kembali menjadi adonan mentah hanya dengan didinginkan. Ini menunjukkan ....
 
-A. semua bahan selalu sama dengan es
-B. sebagian perubahan karena pemanasan tidak dapat dibalik hanya dengan pendinginan
-C. pemanasan tidak pernah mengubah bahan
-D. kue matang selalu mencair saat dingin
+- **A.** semua bahan selalu sama dengan es
+- **B.** sebagian perubahan karena pemanasan tidak dapat dibalik hanya dengan pendinginan
+- **C.** pemanasan tidak pernah mengubah bahan
+- **D.** kue matang selalu mencair saat dingin
 
 **Kunci: B.** Pemanasan dapat menyebabkan perubahan berbeda dari mencairnya es. Pendinginan saja tidak selalu mengembalikan keadaan awal, seperti pada contoh adonan yang telah dipanggang.
 
-## 23. Mudah
+## 23. Mudah — ID 60086
 
-Es diletakkan pada piring yang lebih hangat daripada es, lalu mencair. Arah perpindahan panas yang sesuai pada hubungan keduanya ialah ....
+Dalam bacaan tentang es mencair, terdapat kalimat bahwa es menerima panas. Wujud awal dan akhirnya adalah ...
 
-A. dari es yang lebih dingin ke piring sebagai penyebab es mencair
-B. dari piring yang lebih hangat ke es
-C. tidak ada perpindahan panas karena tidak memakai api
-D. dari es ke udara saja tanpa menerima panas dari piring yang lebih hangat
+- **A.** cair dan padat
+- **B.** padat dan cair
+- **C.** gas dan cair
+- **D.** cair dan gas
 
-**Kunci: B.** Benda yang lebih hangat dapat memberikan panas kepada es yang lebih dingin. Es menerima panas dan dapat mencair; nyala api bukan satu-satunya cara memasok panas.
+**Kunci: B.** Es berwujud padat. Ketika mencair, es menjadi air cair.
 
-## 24. Mudah
+## 24. Mudah — ID 60088
 
 Perubahan yang bergerak dari gas menuju cair ialah ....
 
-A. air cair menjadi es
-B. uap air menjadi tetesan pada permukaan dingin
-C. air cair menjadi uap
-D. es menjadi air cair
+- **A.** air cair menjadi es
+- **B.** uap air menjadi tetesan pada permukaan dingin
+- **C.** air cair menjadi uap
+- **D.** es menjadi air cair
 
 **Kunci: B.** Keadaan awal gas dan akhir cair merupakan pengembunan. Tiga contoh lain mempunyai arah perubahan berbeda.
 
-## 25. Mudah
+## 25. Mudah — ID 60090
 
-Dua foto es diambil pada waktu berbeda. Untuk mengetahui mana lebih dahulu, keterangan paling langsung ialah ....
+Ada dua keterangan di bawah gambar es: “sebelum mencair” dan “setelah seluruhnya mencair”. Manakah yang menggambarkan keadaan kedua?
 
-A. panjang nama pengamat
-B. warna pensil catatan
-C. waktu pengambilan foto
-D. warna bingkai buku
+- **A.** Es seluruhnya padat.
+- **B.** Uap air saja.
+- **C.** Air cair tanpa es.
+- **D.** Es dan salju tanpa cairan.
 
-**Kunci: C.** Urutan waktu perlu berasal dari catatan pengambilan, bukan sekadar mengurutkan penampilan yang mungkin dipengaruhi keadaan berbeda.
+**Kunci: C.** Keterangan seluruhnya mencair berarti semua es telah berubah menjadi cair.
 
-## 26. Mudah
+## 26. Mudah — ID 60092
 
-Wadah bekas percobaan terasa panas. Cara mendapat informasi suhu tanpa menyentuh langsung dengan tangan ialah ....
+Di museum, Ari ingin mengetahui nama perubahan wujud pada ilustrasi es. Di dekat gambar ada papan keterangan. Apa yang paling tepat dilakukan?
 
-A. mencicipi cairan untuk menilai panasnya
-B. mengikuti pembacaan alat yang digunakan guru
-C. meraba cepat dengan jari
-D. menempelkan pipi ke wadah
+- **A.** Menebak hanya dari warna bingkai.
+- **B.** Membaca keterangan dan meminta bantuan pemandu jika belum paham.
+- **C.** Mengganti tulisan yang sulit dibaca.
+- **D.** Menganggap semua gambar punya keterangan sama.
 
-**Kunci: B.** Pengukuran dapat dipelajari dari data alat yang ditangani sesuai. Tubuh tidak digunakan untuk mencoba-coba menyentuh atau mencicipi benda panas.
+**Kunci: B.** Papan memberi penjelasan tentang ilustrasi. Pemandu dapat membantu jika informasi belum dipahami.
 
-## 27. Mudah
+## 27. Mudah — ID 60094
 
 Pada kondisi contoh, air didinginkan hingga menjadi es. Kain dan gelas yang ikut didinginkan tetap berupa kain serta gelas, bukan es. Pernyataan yang sesuai ialah ....
 
-A. bahan yang tetap bernama sama pasti tidak mengalami penurunan suhu
-B. pendinginan tidak membuat semua bahan menjadi es
-C. semua benda yang cukup dingin berubah menjadi air es
-D. kain dan gelas pasti tidak pernah didinginkan karena bukan es
+- **A.** bahan yang tetap bernama sama pasti tidak mengalami penurunan suhu
+- **B.** pendinginan tidak membuat semua bahan menjadi es
+- **C.** semua benda yang cukup dingin berubah menjadi air es
+- **D.** kain dan gelas pasti tidak pernah didinginkan karena bukan es
 
 **Kunci: B.** Es adalah air padat, bukan nama untuk semua benda dingin. Bahan lain dapat menjadi lebih dingin tanpa berubah menjadi es. Perubahan suhu dan pergantian jenis bahan tidak disamakan.
 
-## 28. Mudah
+## 28. Mudah — ID 60096
 
 Air pada kain dapat menguap meskipun tidak tampak mendidih. Pernyataan itu berarti ....
 
-A. penguapan tidak harus menunggu air mendidih
-B. semua kain harus dipanaskan di atas api
-C. air cair tidak dapat menjadi gas
-D. air yang mengering berubah menjadi kain baru
+- **A.** penguapan tidak harus menunggu air mendidih
+- **B.** semua kain harus dipanaskan di atas api
+- **C.** air cair tidak dapat menjadi gas
+- **D.** air yang mengering berubah menjadi kain baru
 
 **Kunci: A.** Penguapan dapat berlangsung pada keadaan sehari-hari. Mendidih bukan syarat yang harus terlihat setiap kali air berpindah ke udara.
 
-## 29. Mudah
+## 29. Mudah — ID 60098
 
 Jika es yang sama dicairkan lalu airnya dibekukan kembali, yang dapat berubah ialah ....
 
-A. semua bagian wadah menjadi es
-B. jumlah huruf label menentukan massanya
-C. wujud dan bentuknya, sementara zatnya tetap air
-D. air menjadi garam karena dua kali berubah
+- **A.** semua bagian wadah menjadi es
+- **B.** jumlah huruf label menentukan massanya
+- **C.** wujud dan bentuknya, sementara zatnya tetap air
+- **D.** air menjadi garam karena dua kali berubah
 
 **Kunci: C.** Dua arah perubahan dapat mengembalikan keadaan padat air, walau bentuk es mengikuti wadah baru. Jenis zat tidak berubah menjadi garam.
 
-## 30. Mudah
+## 30. Mudah — ID 60100
 
-Dalam model catatan tertutup, seluruh air 8 gram tetap di dalam batas yang diamati, sebagian menjadi es. Jumlah seluruh air dan es ialah ....
+Buku sains menyatakan bahwa air tidak berubah menjadi zat lain saat membeku. Apakah membeku saja menambah jumlah bahan air?
 
-A. 0 gram
-B. 4 gram
-C. 16 gram
-D. 8 gram
+- **A.** Ya, es selalu merupakan air tambahan.
+- **B.** Ya, karena bentuknya menjadi kaku.
+- **C.** Tidak, karena air hilang seluruhnya.
+- **D.** Tidak, hanya wujudnya yang berubah.
 
-**Kunci: D.** Membeku mengubah wujud, bukan menggandakan atau memusnahkan massa air. Batas model memastikan tidak ada air yang keluar atau ditambahkan.
+**Kunci: D.** Perubahan wujud tidak menciptakan atau memusnahkan air.
 
-## 31. Sedang
+## 31. Sedang — ID 60102
 
 Es pada gambar berubah menjadi air cair, lalu menjadi uap air. Dua panah yang diikuti sesuai urutan ialah .... 
 
-![Ilustrasi soal](gambar/perubahan-air.png)
+![Ilustrasi wujud air](gambar/perubahan-air.png)
 
 
 
-A. A lalu C
-B. D lalu B
-C. C lalu A
-D. B lalu D
+- **A.** A lalu C
+- **B.** D lalu B
+- **C.** C lalu A
+- **D.** B lalu D
 
 **Kunci: A.** A mencairkan es menjadi cair; dari cair ke uap mengikuti C. Panah yang berlawanan arah tidak menggambarkan urutan tersebut.
 
-## 32. Sedang
+## 32. Sedang — ID 60104
 
 Satu es berubah menjadi cair di wadah tanpa air tambahan. Pada wadah lain, gula diaduk dalam air sampai larut. Dua kejadian itu ....
 
-A. selalu menghilangkan jenis zat awal
-B. selalu sama-sama membeku
-C. berbeda: yang pertama mencair, yang kedua larut
-D. membuktikan semua padatan berubah menjadi air
+- **A.** selalu menghilangkan jenis zat awal
+- **B.** selalu sama-sama membeku
+- **C.** berbeda: yang pertama mencair, yang kedua larut
+- **D.** membuktikan semua padatan berubah menjadi air
 
 **Kunci: C.** Es berubah wujud dari padat ke cair, sedangkan gula bercampur dalam air sebagai zat terlarut. Tidak tampak lagi padatan bukan alasan menyamakan kedua proses.
 
-## 33. Sedang
+## 33. Sedang — ID 60106
 
-Gelas dingin utuh berada di udara lembap. Bagian luar yang sudah dilap kering kembali bertetes, padahal tidak ada isi yang keluar atau tumpah. Catatan ini mendukung ....
+Dua gambar dalam ensiklopedia memperlihatkan embun di daun dan tetesan kecil di awan. Keduanya diberi keterangan “terbentuk dari uap air”. Apa persamaan keduanya?
 
-A. tetesan sebelumnya tidak mungkin dilap
-B. air hanya dapat berada di dalam gelas
-C. kaca pasti terus berubah menjadi air
-D. air dari udara dapat mengembun lagi di permukaan luar
+- **A.** Air cair berubah menjadi es.
+- **B.** Es larut dalam daun.
+- **C.** Air berubah menjadi zat selain air.
+- **D.** Air berwujud gas berubah menjadi cair.
 
-**Kunci: D.** Mengelap menghilangkan tetesan yang sudah ada, tetapi permukaan tetap dingin dan udara masih mengandung uap air. Pengembunan baru dapat membentuk tetesan lagi.
+**Kunci: D.** Keterangan pada kedua contoh menyatakan perubahan gas menjadi cair, yaitu pengembunan.
 
-## 34. Sedang
+## 34. Sedang — ID 60108
 
-Pada suatu catatan, ada 6 gram es dan 2 gram air cair. Sebanyak 3 gram dari es itu kemudian mencair tanpa ada bahan keluar atau masuk. Banyak es dan cairan sesudahnya ialah ....
+Empat gambar diberi nama es batu, salju, air hujan, dan embun. Pasangan manakah yang sama-sama memperlihatkan air padat?
 
-A. 3 gram es dan 2 gram cairan
-B. 6 gram es dan 5 gram cairan
-C. 9 gram es dan 2 gram cairan
-D. 3 gram es dan 5 gram cairan
+- **A.** Air hujan dan embun.
+- **B.** Salju dan embun.
+- **C.** Es batu dan air hujan.
+- **D.** Es batu dan salju.
 
-**Kunci: D.** Tiga gram pindah dari kelompok padat ke cair. Es 6−3=3 dan cair 2+3=5; total tetap delapan. Mencair tidak menambah massa seluruh air.
+**Kunci: D.** Es dan salju termasuk air padat; hujan berupa air cair dan embun berupa tetesan cair.
 
-## 35. Sedang
+## 35. Sedang — ID 60110
 
-Dua wadah sama mempunyai air awal sama banyak. Setelah waktu sama, P yang lebih hangat tinggal 4 takar dan Q tinggal 6; tidak ada tumpahan atau tambahan. Yang lebih banyak kehilangan air cair melalui penguapan pada uji itu ialah ....
+Sinta membaca dua kalimat: “Air di kain berubah menjadi uap” dan “Uap di udara berubah menjadi tetesan embun”. Bagaimana hubungan kedua perubahan itu?
 
-A. P
-B. keduanya sama karena sama wadah
-C. Q
-D. belum ada perbedaan karena air masih ada
+- **A.** Arah perubahan wujudnya berlawanan.
+- **B.** Keduanya membeku.
+- **C.** Keduanya dimulai dari air padat.
+- **D.** Keduanya menghasilkan zat selain air.
 
-**Kunci: A.** Dengan jumlah awal sama dan tidak ada perpindahan lain, sisa yang lebih sedikit menunjukkan lebih banyak air telah berpindah ke udara. Kesimpulan ini berlaku pada kondisi uji yang diberikan.
+**Kunci: A.** Yang pertama cair menjadi gas, yang kedua gas menjadi cair.
 
-## 36. Sedang
+## 36. Sedang — ID 60112
 
-Cermin yang mula-mula kering didinginkan di ruangan berudara lembap. Bintik cair muncul meskipun cermin tidak disiram. Penjelasan yang sesuai ialah ....
+Pada halaman tentang awan, ada ilustrasi tetesan air kecil yang berasal dari uap air. Nama perubahan apa yang cocok sebagai judul?
 
-A. cermin mencair menjadi bintik air
-B. uap air dari udara mengembun pada permukaan dingin
-C. air di udara membeku menjadi permukaan kaca
-D. udara seluruhnya berubah menjadi bahan cermin
+- **A.** Pelarutan.
+- **B.** Pengembunan.
+- **C.** Pembekuan.
+- **D.** Pencairan.
 
-**Kunci: B.** Cermin menyediakan permukaan yang lebih dingin. Air yang semula berwujud uap dapat menjadi tetesan; bahan cermin sendiri tidak berubah menjadi air.
+**Kunci: B.** Perubahan gas menjadi cair disebut mengembun, berbeda dari padat menjadi cair atau cair menjadi padat.
 
-## 37. Sedang
+## 37. Sedang — ID 60114
 
-Pengamat membandingkan penguapan pada piring lebar hangat dengan gelas sempit yang lebih sejuk. Dua perbedaan itu membuatnya belum dapat menetapkan ....
+Sebuah foto hanya menampilkan genangan air. Tiga keterangan yang diusulkan ialah es mencair, air hujan, dan embun yang berkumpul. Apa yang belum diketahui dari foto saja?
 
-A. apakah perbedaan hasil hanya disebabkan suhu
-B. bahwa bentuk wadah berbeda
-C. bahwa dua wadah sedang dibandingkan
-D. bahwa keadaan panasnya berbeda
+- **A.** Asal air tersebut.
+- **B.** Wujud air dalam genangan.
+- **C.** Bahwa foto menampilkan air cair.
+- **D.** Bahwa cairan tampak pada foto.
 
-**Kunci: A.** Suhu dan bentuk permukaan sama-sama berbeda. Untuk menyasar pengaruh suhu saja, perbandingan perlu mengurangi perbedaan lain seperti bentuk serta luas permukaan.
+**Kunci: A.** Wujud akhir tampak cair, tetapi satu foto tidak menjelaskan asal cairan atau proses sebelumnya.
 
-## 38. Sedang
+## 38. Sedang — ID 60116
 
-Dalam model tertutup, seluruh air 10 gram terdiri dari 4 gram es, 5 gram cair, dan sisanya uap. Banyak uap yang masih berada di dalam batas model ialah ....
+Di majalah ada sembilan gambar air. Empat memperlihatkan es dan tiga memperlihatkan air cair; sisanya berupa lambang uap air. Berapa gambar yang melambangkan gas?
 
-A. 5 gram
-B. 4 gram
-C. 9 gram
-D. 1 gram
+- **A.** 3
+- **B.** 4
+- **C.** 7
+- **D.** 2
 
-**Kunci: D.** Jumlah seluruh wujud sepuluh. Es dan cair berjumlah sembilan, jadi sisa satu gram berada sebagai uap. Tidak terlihat langsung bukan berarti tidak ikut dalam jumlah.
+**Kunci: D.** Sembilan dikurangi empat dan tiga menyisakan dua lambang gas.
 
-## 39. Sedang
+## 39. Sedang — ID 60118
 
 Air di dua tempat sama-sama didinginkan. Pada P hanya menjadi sejuk, pada Q sudah menjadi es. Kesimpulan yang tepat ialah ....
 
-A. es di Q membuktikan P tidak pernah didinginkan
-B. setiap air sejuk pasti sudah es
-C. pendinginan pada P belum cukup untuk membekukan air yang diamati
-D. P dan Q tidak mungkin sama-sama air
+- **A.** es di Q membuktikan P tidak pernah didinginkan
+- **B.** setiap air sejuk pasti sudah es
+- **C.** pendinginan pada P belum cukup untuk membekukan air yang diamati
+- **D.** P dan Q tidak mungkin sama-sama air
 
 **Kunci: C.** Menjadi lebih sejuk dan menjadi padat adalah hal berbeda. Membeku memerlukan kondisi yang cukup sesuai, bukan sekadar ada penurunan suhu.
 
-## 40. Sedang
+## 40. Sedang — ID 60120
 
-Ruang P tampak berkabut lebih tebal daripada Q. Kabut adalah tetesan cair kecil, sedangkan sebagian air di udara dapat berupa uap yang tidak terlihat. Untuk membandingkan jumlah SELURUH air di udara kedua ruang, foto ketebalan kabut saja ....
+Sebuah ilustrasi kabut diberi label “tetesan air kecil”. Temanmu menyebutnya “uap air yang terlihat”. Mengapa judul usulan itu kurang tepat?
 
-A. pasti membuktikan seluruh air P lebih banyak
-B. pasti membuktikan Q tidak mengandung air
-C. belum cukup karena tidak mengukur air berwujud uap yang tidak terlihat
-D. menunjukkan jumlah air sama karena keduanya ruangan
+- **A.** Kabut merupakan zat padat seperti es.
+- **B.** Uap air selalu berupa tetesan cair.
+- **C.** Kabut terdiri dari tetesan cair, sedangkan uap air berwujud gas.
+- **D.** Kabut tidak mengandung air.
 
-**Kunci: C.** Foto menampilkan tetesan yang terlihat, bukan seluruh air dalam semua wujud di udara. Ketebalan kabut saja belum mengukur jumlah uap. Pernyataan lebih banyak atau tidak ada perlu data yang sesuai dengan seluruh bahan yang dibandingkan.
+**Kunci: C.** Tampaknya kabut berkaitan dengan tetesan cair kecil; gas berupa uap air tidak terlihat langsung.
 
-## 41. Sedang
+## 41. Sedang — ID 60122
 
-Dua botol utuh tertutup diamati dari luar. K kosong tanpa cairan dan dingin, L kosong tanpa cairan pada suhu ruang. Di udara lembap yang sama, bagian luar K bertetes sedangkan L tidak. Ini membantu menunjukkan ....
+Gambar daun berembun dan daun terkena rintik hujan sama-sama menunjukkan tetesan. Apakah bentuk tetesan saja membuktikan keduanya berasal dari hujan?
 
-A. tetesan luar tidak harus berasal dari cairan di dalam botol
-B. K pasti membocorkan cairan yang tidak ada
-C. L pasti terbuat dari zat air
-D. botol kosong tidak mungkin mempunyai tetesan
+- **A.** Tidak, embun juga dapat membentuk tetesan.
+- **B.** Ya, semua tetesan berasal dari hujan.
+- **C.** Ya, jika tetesannya kecil.
+- **D.** Tidak, karena embun bukan air.
 
-**Kunci: A.** K tidak berisi cairan yang dapat bocor, tetapi permukaan dinginnya tetap dapat menerima pengembunan dari udara. Keadaan permukaan dan udara perlu dibedakan dari isi botol.
+**Kunci: A.** Tetesan merupakan air cair. Asalnya dapat berbeda; embun terbentuk melalui pengembunan.
 
-## 42. Sedang
+## 42. Sedang — ID 60124
 
-Dua es sama besar diletakkan dalam kondisi contoh. Dalam waktu sama P tinggal 2 gram es, Q 4 gram, dan seluruh yang mencair ditampung. Jika awal keduanya sama, yang lebih banyak mencair ialah ....
+Dalam komik, gambar pertama memperlihatkan es dan gambar kedua air cair. Gambar ketiga kembali menunjukkan es. Dua peristiwa yang menghubungkan ketiga gambar itu adalah ...
 
-A. tidak satu pun karena masih ada es
-B. Q
-C. P
-D. keduanya sama karena belum habis
+- **A.** membeku lalu mengembun
+- **B.** menguap lalu mencair
+- **C.** mencair lalu membeku
+- **D.** mengembun lalu menguap
 
-**Kunci: C.** Sisa es P lebih sedikit dari jumlah awal yang sama, sehingga bagian yang telah mencair lebih banyak. Berapa tepatnya memerlukan jumlah awal, tetapi urutan perbandingannya sudah dapat ditentukan.
+**Kunci: C.** Urutan padat, cair, padat berarti pencairan diikuti pembekuan.
 
-## 43. Sedang
+## 43. Sedang — ID 60126
 
-Es P kecil berada di tempat sejuk, es Q jauh lebih besar di tempat lebih hangat. Foto akhir Q masih lebih banyak. Foto itu belum cukup membuktikan ....
+Mira mempunyai foto air yang masih cair. Ia tidak menemukan gambar sebelumnya maupun keterangan suhu. Manakah yang tidak dapat ia pastikan?
 
-A. masih ada es Q pada foto
-B. jumlah awal es berbeda
-C. kedua kondisi suhunya berbeda
-D. tempat hangat selalu memperlambat pencairan dibanding tempat sejuk
+- **A.** Bahwa cairan tampak di foto.
+- **B.** Bahwa foto itu merupakan rekaman gambar.
+- **C.** Bahwa air pada foto berwujud cair.
+- **D.** Apakah air tersebut sebelumnya berupa es.
 
-**Kunci: D.** Sisa dipengaruhi jumlah awal selain keadaan pemanasan. Membandingkan dua ukuran awal yang berbeda belum memisahkan pengaruh suhu dari jumlah bahan.
+**Kunci: D.** Foto akhir tidak cukup untuk memastikan riwayat perubahan wujudnya.
 
-## 44. Sedang
+## 44. Sedang — ID 60128
 
-Rekaman pembekuan berlangsung 6 jam, lalu diputar cepat menjadi video 1 menit. Waktu pembekuan aslinya ialah ....
+Halaman animasi berisi tiga adegan: es, air cair, dan es lagi. Ketiganya ditampilkan dengan gambar yang berbeda. Berapa kali wujud berubah sepanjang urutan itu?
 
-A. 6 menit
-B. 1 menit
-C. 1 jam
-D. 6 jam
+- **A.** 1 kali
+- **B.** 3 kali
+- **C.** Tidak pernah
+- **D.** 2 kali
 
-**Kunci: D.** Kecepatan pemutaran mengubah lama menonton, bukan lama kejadian yang direkam. Catatan waktu asli tetap enam jam.
+**Kunci: D.** Ada dua pergantian: padat ke cair, kemudian cair ke padat.
 
-## 45. Sedang
+## 45. Sedang — ID 60130
 
-Es dibentuk kotak, dicairkan, lalu air yang sama dibekukan dalam cetakan bulat tanpa kehilangan bahan. Yang berubah pada hasil akhir dapat berupa ....
+Buku menampilkan bongkahan es berbentuk kubus dan kepingan es berbentuk bulat. Apakah perbedaan bentuk tersebut membuktikan jenis zatnya berbeda?
 
-A. bentuk es, meskipun zatnya tetap air
-B. jumlah bahan harus menjadi dua kali lipat
-C. nama zat selalu menjadi kaca
-D. air menjadi garam karena bentuk berubah
+- **A.** Tidak, keduanya merupakan air padat.
+- **B.** Ya, hanya kubus yang terbuat dari air.
+- **C.** Ya, setiap bentuk merupakan zat baru.
+- **D.** Tidak, karena keduanya air cair.
 
-**Kunci: A.** Wujud dapat kembali padat dengan bentuk mengikuti cetakan baru. Kesamaan zat tidak mengharuskan bentuk awal selalu sama.
+**Kunci: A.** Bentuk suatu benda tidak menentukan bahwa zatnya berbeda. Kedua gambar memperlihatkan es.
 
-## 46. Sedang
+## 46. Sedang — ID 60132
 
-Air dari sebagian es yang mencair dikumpulkan. Jika air itu didinginkan cukup hingga kembali padat, perubahan keduanya berturut-turut ialah ....
+Naskah buku mempunyai dua kalimat tanpa judul: “Es berubah menjadi cair” dan “Uap air berubah menjadi cair”. Judul yang tepat secara berurutan apa?
 
-A. membeku lalu mengembun
-B. mencair lalu membeku
-C. mengembun lalu menguap
-D. menguap lalu mencair
+- **A.** Membeku dan menguap.
+- **B.** Mencair dan mengembun.
+- **C.** Mengembun dan mencair.
+- **D.** Mencair dan membeku.
 
-**Kunci: B.** Es ke cair merupakan mencair; cair kembali padat merupakan membeku. Nama diikuti sesuai arah, bukan hanya karena sama-sama melibatkan suhu.
+**Kunci: B.** Padat menjadi cair disebut mencair; gas menjadi cair disebut mengembun.
 
-## 47. Sedang
+## 47. Sedang — ID 60134
 
 Pada gambar, air cair menjadi uap lalu kembali cair. Dua perubahan yang sesuai ialah .... 
 
-![Ilustrasi soal](gambar/perubahan-air.png)
+![Ilustrasi wujud air](gambar/perubahan-air.png)
 
 
 
-A. D lalu C
-B. C lalu D
-C. B lalu A
-D. A lalu B
+- **A.** D lalu C
+- **B.** C lalu D
+- **C.** B lalu A
+- **D.** A lalu B
 
 **Kunci: B.** C menguapkan cairan dan D mengembunkan uap. A/B menghubungkan padat dengan cair, bukan dua tahap yang ditanyakan.
 
-## 48. Sedang
+## 48. Sedang — ID 60136
 
-Dua kain sama basah mula-mula dijemur. Pada waktu pengamatan, P masih basah dan Q kering. Pernyataan yang didukung ialah ....
+Dalam cerita, tokoh berkata bahwa air pada kain "hilang" setelah kain mengering. Istilah sains yang lebih tepat ialah ...
 
-A. semua air Q pasti menjadi es
-B. P tidak mungkin mengalami penguapan sedikit pun
-C. lebih sedikit air cair tersisa pada Q, tetapi penyebab selisih perlu diperiksa dari kondisi penjemuran
-D. Q pasti semula tidak diberi air
+- **A.** seluruh kain berubah menjadi gas
+- **B.** air berubah menjadi zat kain
+- **C.** sebagian air berubah menjadi uap air
+- **D.** air seluruhnya membeku
 
-**Kunci: C.** Keadaan akhir menunjukkan perbedaan air yang masih pada kain. Tanpa keadaan suhu, aliran udara, dan perlakuan lain, belum ditentukan satu penyebab selisihnya; P yang masih basah pun dapat sudah kehilangan sebagian air.
+**Kunci: C.** Dalam penguapan, air berubah menjadi gas. Kata hilang tidak berarti zatnya musnah.
 
-## 49. Sedang
+## 49. Sedang — ID 60138
 
-Pada model wadah dengan tutup, cairan di dasar berkurang dan sebagian air menjadi tetesan pada sisi dalam tutup. Jika ingin menilai apakah air keluar dari SELURUH wadah, yang perlu dihitung ialah ....
+Sebuah halaman memperlihatkan salju, hujan, dan lambang uap air. Judul “Air selalu cair” tidak cocok dengan halaman itu karena ...
 
-A. hanya tetesan paling besar
-B. semua air di dasar, tutup, serta bagian dalam lain, bukan dasar saja
-C. jumlah huruf pada tutup
-D. air di dasar saja
+- **A.** hujan bukan air
+- **B.** salju berwujud padat dan uap berwujud gas
+- **C.** salju dan uap merupakan zat selain air
+- **D.** ketiganya sama-sama gas
 
-**Kunci: B.** Berkurangnya air pada satu tempat dapat berarti berpindah ke bagian lain dalam batas yang sama. Jumlah keseluruhan perlu mengikuti batas wadah, bukan satu lokasi cairan saja.
+**Kunci: B.** Air dapat berada dalam wujud padat, cair, dan gas.
 
-## 50. Sedang
+## 50. Sedang — ID 60140
 
-Dua permukaan berada di udara lembap yang sama. P lebih dingin dan terlihat 5 tetesan, Q lebih hangat tanpa tetesan pada waktu itu. Data tersebut ....
+Naya melihat tulisan “Embun: air cair yang berasal dari uap air”. Manakah gambar lain yang paling sejalan dengan penjelasan tersebut?
 
-A. membuktikan udara di Q tidak mempunyai air sama sekali
-B. berarti semua permukaan hangat selalu basah
-C. sesuai dengan pengembunan pada P, bukan bukti Q tidak dikelilingi uap air
-D. membuktikan P berubah menjadi air
+- **A.** Ilustrasi es yang berubah menjadi air cair.
+- **B.** Ilustrasi gula yang larut dalam air.
+- **C.** Ilustrasi tetesan kecil yang terbentuk melalui pengembunan di awan.
+- **D.** Ilustrasi salju yang tetap padat.
 
-**Kunci: C.** Uap air dapat ada di sekitar keduanya walaupun tidak selalu membentuk tetesan terlihat. Keadaan permukaan memengaruhi pengembunan pada pengamatan itu.
+**Kunci: C.** Pembentukan tetesan awan melalui pengembunan sama-sama menunjukkan gas menjadi cair.
 
-## 51. Sedang
+## 51. Sedang — ID 60142
 
-Wadah bersama tutupnya bermassa 2 gram. Data model menunjukkan massa seluruh wadah dan air/es di dalamnya 10 gram, tanpa bahan lain. Massa seluruh air beserta es ialah ....
+Tujuh keterangan di galeri sains terbagi menjadi tiga tentang mencair, dua tentang membeku, dan sisanya tentang mengembun. Berapa keterangan tentang mengembun?
 
-A. 12 gram
-B. 2 gram
-C. 8 gram
-D. 10 gram
+- **A.** 3
+- **B.** 4
+- **C.** 2
+- **D.** 5
 
-**Kunci: C.** Dua gram merupakan bagian wadah. Sepuluh dikurangi dua menghasilkan delapan untuk semua air dan es. Bentuk padat/cair tidak membuat massa wadah masuk sebagai massa air.
+**Kunci: C.** Tujuh dikurangi tiga dan dua menyisakan dua keterangan pengembunan.
 
-## 52. Sedang
+## 52. Sedang — ID 60144
 
 Kartu tertulis “menguap: gas menjadi cair” dan “mengembun: cair menjadi gas”. Perbaikan yang tepat ialah ....
 
-A. menukar nama proses pada kedua kartu
-B. membiarkan karena sama-sama ada air
-C. menambah kata es pada keduanya
-D. menghapus semua arah awal dan akhir
+- **A.** menukar nama proses pada kedua kartu
+- **B.** membiarkan karena sama-sama ada air
+- **C.** menambah kata es pada keduanya
+- **D.** menghapus semua arah awal dan akhir
 
 **Kunci: A.** Gas menjadi cair adalah mengembun; cair menjadi gas adalah menguap. Nama tertukar, sehingga dapat dibetulkan tanpa mengubah dua arah yang dicatat.
 
-## 53. Sedang
+## 53. Sedang — ID 60146
 
-Air contoh mula-mula seluruhnya cair. Setelah pendinginan, 3 gram menjadi es dan 5 gram masih cair, tanpa perpindahan lain. Pernyataan yang sesuai ialah ....
+Ilustrasi segelas air memperlihatkan sebagian berupa es dan sebagian masih cair. Manakah pernyataan yang tepat?
 
-A. tidak ada pembekuan karena masih ada cairan
-B. semua air sudah membeku karena es terlihat
-C. jumlah air menjadi 3 gram saja
-D. pembekuan baru sebagian dan jumlah seluruhnya 8 gram
+- **A.** Seluruh air sudah membeku.
+- **B.** Es bukan lagi air.
+- **C.** Seluruh air telah menguap.
+- **D.** Ada dua wujud air pada ilustrasi.
 
-**Kunci: D.** Kehadiran es menunjukkan sebagian membeku; cairan tersisa menunjukkan belum semuanya padat. Total tiga ditambah lima tetap delapan gram.
+**Kunci: D.** Es dan air cair adalah dua wujud air; tidak semuanya telah membeku.
 
-## 54. Sedang
+## 54. Sedang — ID 60148
 
-Seorang anak berkata “air yang menguap tidak ada lagi”. Tetesan dapat muncul kembali ketika uap itu didinginkan pada demonstrasi guru. Bukti tersebut menunjukkan ....
+Mengapa kalimat “uap air bukan air” perlu dikoreksi?
 
-A. semua cairan selalu tidak terlihat
-B. penguapan sama dengan membakar air menjadi abu
-C. udara berubah menjadi bahan baru tanpa air
-D. air dapat berubah wujud dan kembali menjadi cair, bukan musnah
+- **A.** Uap air adalah semua jenis gas di udara.
+- **B.** Uap air termasuk air padat.
+- **C.** Uap air selalu tampak sebagai kabut.
+- **D.** Uap air adalah air dalam wujud gas.
 
-**Kunci: D.** Perubahan balik menjadi cair mendukung bahwa air tetap ada sebagai uap. Kata hilang dari pandangan berbeda dari tidak ada lagi sebagai bahan.
+**Kunci: D.** Nama uap air menyatakan air dalam wujud gas, bukan seluruh gas di udara.
 
-## 55. Sedang
+## 55. Sedang — ID 60150
 
 Dua bahan dipanaskan guru. Mentega mencair dan dapat dipadatkan lagi; adonan menjadi kue dan tidak kembali menjadi adonan hanya dengan pendinginan. Kesimpulan yang tepat ialah ....
 
-A. pemanasan dapat memberi jenis perubahan yang berbeda pada bahan berbeda
-B. semua pemanasan selalu sama dengan es mencair
-C. semua bahan pasti kembali seperti awal ketika dingin
-D. kue pasti masih adonan karena keduanya bahan makanan
+- **A.** pemanasan dapat memberi jenis perubahan yang berbeda pada bahan berbeda
+- **B.** semua pemanasan selalu sama dengan es mencair
+- **C.** semua bahan pasti kembali seperti awal ketika dingin
+- **D.** kue pasti masih adonan karena keduanya bahan makanan
 
 **Kunci: A.** Kedua contoh tidak mengikuti pola perubahan balik yang sama. Satu bahan yang dapat kembali padat tidak membuktikan semua perubahan panas dapat dibalik begitu saja.
 
-## 56. Sedang
+## 56. Sedang — ID 60152
 
-Foto pukul 08.00 menunjukkan es masih ada, pukul 08.10 tidak ada es dan seluruh air tampak cair. Tanpa rekaman di antaranya, waktu tepat habisnya es ....
+Di buku cerita ada tiga halaman berturut-turut: es sebelum mencair, es bercampur air cair, dan air cair tanpa es. Bagaimana keadaan pada halaman tengah?
 
-A. belum diketahui; terjadi sesudah foto pertama dan paling lambat foto kedua
-B. pasti tepat 08.10
-C. pasti sesudah 08.10
-D. pasti sebelum 08.00
+- **A.** Pencairan baru berlangsung sebagian.
+- **B.** Seluruhnya sudah menjadi uap.
+- **C.** Seluruhnya masih es.
+- **D.** Airnya sudah berubah menjadi zat lain.
 
-**Kunci: A.** Waktu pemeriksaan kedua adalah batas saat seluruhnya sudah cair, bukan selalu saat perubahan tepat selesai. Dua foto hanya membatasi selangnya.
+**Kunci: A.** Gambar tengah masih memiliki es sekaligus air cair, berarti pencairan belum selesai.
 
-## 57. Sedang
+## 57. Sedang — ID 60154
 
-Pada dua wadah, air awal sama dan seluruh isi dihitung. Wadah terbuka kehilangan 2 gram ke udara; wadah model tertutup tidak melewatkan air keluar. Jika awal masing-masing 9 gram, jumlah air semua wujud pada akhir ialah ....
+Dua judul “mencair” dan “mengembun” akan ditempel pada halaman yang tepat. Apa yang sama pada kedua perubahan itu?
 
-A. terbuka 7 gram dalam wadah, tertutup 9 gram
-B. keduanya 11 gram karena udara ditambahkan
-C. keduanya 7 gram karena sama-sama ada penguapan
-D. terbuka 9 gram, tertutup 7 gram
+- **A.** Wujud akhirnya cair.
+- **B.** Wujud awalnya sama-sama gas.
+- **C.** Wujud akhirnya padat.
+- **D.** Keduanya selalu menghasilkan es.
 
-**Kunci: A.** Air dua gram keluar dari batas wadah terbuka sehingga tersisa tujuh di dalamnya. Pada model tertutup, air boleh berubah wujud atau letak tetapi total di dalam tetap sembilan. Pengamatan ini bukan petunjuk memanaskan wadah tertutup.
+**Kunci: A.** Mencair bermula dari padat, sedangkan mengembun bermula dari gas. Keduanya berakhir cair.
 
-## 58. Sedang
+## 58. Sedang — ID 60156
 
 Dalam contoh, air membeku menjadi es yang menempati ruang lebih besar. Semua bahan tetap di dalam batas model dan tidak ada penambahan. Penilaian massa yang sesuai ialah ....
 
-A. massa tetap walaupun ruang yang ditempati membesar
-B. massa harus bertambah mengikuti besar ruang
-C. massa pasti berkurang karena es tidak mengalir
-D. massa harus menjadi dua kali karena wujudnya padat
+- **A.** massa tetap walaupun ruang yang ditempati membesar
+- **B.** massa harus bertambah mengikuti besar ruang
+- **C.** massa pasti berkurang karena es tidak mengalir
+- **D.** massa harus menjadi dua kali karena wujudnya padat
 
 **Kunci: A.** Massa bahan dan ruang yang ditempati adalah ukuran berbeda. Membesar saat membeku tidak berarti menambah massa jika tidak ada bahan keluar atau masuk. Besarnya ruang tetap penting untuk rancangan wadah, tetapi tidak menggantikan pengukuran massa.
 
-## 59. Sedang
+## 59. Sedang — ID 60158
 
-Air P mula-mula 10 takar lalu tersisa 7; Q mula-mula 8 lalu tersisa 6. Waktu pengamatan sama dan kehilangan hanya melalui penguapan. Perbandingan jumlah yang menguap ialah ....
+Lala menyusun daftar: mencair, membeku, menguap, mengembun. Pasangan perubahan yang sama-sama berawal dari air cair adalah ...
 
-A. P 7 takar dan Q 6 takar karena sisa adalah jumlah yang menguap
-B. P 3 takar dan Q 2 takar, sehingga P lebih banyak
-C. P dan Q sama karena sama-sama masih menyisakan air
-D. Q lebih banyak karena sisa akhirnya 6 lebih sedikit daripada 7
+- **A.** mencair dan mengembun
+- **B.** membeku dan menguap
+- **C.** membeku dan mencair
+- **D.** mengembun dan menguap
 
-**Kunci: B.** Penguapan pada P sebesar 10−7=3 takar, Q sebesar 8−6=2. Sisa akhir tidak langsung dibandingkan sebagai kehilangan jika jumlah awal berbeda. Perlu menghitung perubahan pada setiap wadah terlebih dahulu.
+**Kunci: B.** Membeku ialah cair ke padat; menguap ialah cair ke gas.
 
-## 60. Sedang
+## 60. Sedang — ID 60160
 
 Kartu A–C pada gambar menunjukkan es menjadi cair lalu uap. Jika ingin berakhir menjadi es lagi lewat air cair, dua panah berikutnya ialah .... 
 
-![Ilustrasi soal](gambar/perubahan-air.png)
+![Ilustrasi wujud air](gambar/perubahan-air.png)
 
 
 
-A. A lalu B
-B. C lalu A
-C. B lalu D
-D. D lalu B
+- **A.** A lalu B
+- **B.** C lalu A
+- **C.** B lalu D
+- **D.** D lalu B
 
 **Kunci: D.** D mengubah uap menjadi cair, lalu B membekukan cair menjadi es. Proses dari gas tidak langsung mengikuti B karena B berawal dari cair.
 
-## 61. Sulit
+## 61. Sulit — ID 60162
 
-Pada model tertutup ada 10 gram es dan 4 gram cairan. Sebanyak 3 gram es mencair, lalu 2 gram cairan menjadi uap yang tetap di dalam batas model. Daftar akhir yang sesuai ialah ....
+Tiga ilustrasi disusun berurutan: es, air hujan, lambang uap air. Di bawahnya tercetak label cair, gas, padat. Bagaimana urutan label yang benar?
 
-A. 10 gram es, 5 gram cairan, 2 gram uap
-B. 7 gram es, 5 gram cairan, 2 gram uap
-C. 7 gram es, 7 gram cairan, 2 gram uap
-D. 7 gram es, 4 gram cairan, 3 gram uap
+- **A.** gas, cair, padat
+- **B.** padat, cair, gas
+- **C.** padat, gas, cair
+- **D.** cair, padat, gas
 
-**Kunci: B.** Setelah mencair, es tujuh dan cairan tujuh. Dua dari cairan kemudian menjadi uap, menyisakan cairan lima. Total 7+5+2=14 tetap sama dengan awal; perubahan tahap tidak menambah air.
+**Kunci: B.** Es padat, hujan cair, uap air gas. Ketiga label lama memang salah.
 
-## 62. Sulit
+## 62. Sulit — ID 60164
 
-Wadah kering bermassa 10 gram berisi 8 gram air. Selama catatan, 1 gram air isi keluar sebagai uap; di sisi luar terbentuk 3 gram embun dari udara luar yang masih menempel saat ditimbang. Wadahnya tidak berubah. Angka timbangan seluruhnya pada akhir ialah ....
+Pilih satu gambar air padat dan satu gambar air bukan padat dari pameran berikut. Berapa pasangan pilihan berbeda yang dapat dibuat? 
 
-A. 18 gram
-B. 17 gram
-C. 20 gram
-D. 21 gram
+![Ilustrasi wujud air](gambar/revisi-sains2-wujud-062.png)
 
-**Kunci: C.** Awal wadah dan air delapan belas gram. Satu keluar dari isi dan tiga masuk dari udara sebagai embun di luar: 18−1+3=20. Batas timbangan mencakup sisi luar, sehingga perubahan bukan ditentukan isi saja. Ini data pengamatan model, bukan instruksi memanaskan wadah tertutup.
 
-## 63. Sulit
 
-Sampel mula-mula seluruhnya es 8 gram. Empat foto berurutan mencatat sisa es 8, 6, 7, lalu 0 gram. Tidak ada air keluar atau masuk. Di antara tiap dua foto hanya terjadi satu arah perubahan, mencair ATAU membeku, tanpa perubahan balik lain. Total massa pada kejadian mencair dan kejadian membeku yang tercatat ialah ....
+- **A.** 2 pasangan
+- **B.** 3 pasangan
+- **C.** 4 pasangan
+- **D.** 6 pasangan
 
-A. 8 gram mencair dan 1 gram membeku
-B. 7 gram mencair dan 1 gram membeku
-C. 9 gram mencair dan 1 gram membeku
-D. 8 gram mencair dan tidak ada yang membeku
+**Kunci: C.** Pilihan padat P atau R; bukan padat Q atau S. Pasangannya P-Q, P-S, R-Q, R-S.
 
-**Kunci: C.** Dari delapan ke enam ada dua gram mencair. Dari enam ke tujuh ada satu gram membeku kembali. Dari tujuh ke nol ada tujuh gram mencair. Total kejadian pencairan 2+7=9, pembekuan satu; sebagian air melewati pencairan lebih dari sekali. Ini berbeda dari pengurangan bersih delapan gram es.
+## 63. Sulit — ID 60166
 
-## 64. Sulit
+Buku lipat memperlihatkan urutan es, cair, cair, es, cair. Gambar ketiga berbeda bentuk dari kedua, tetapi tetap cair. Berapa pencairan dan pembekuan yang ditunjukkan sepanjang urutan?
 
-Sampel mula-mula terdiri dari es dan 5 gram cairan, total 12 gram. Sebagian es mencair; sesudahnya cairan 7 gram tanpa penguapan atau perpindahan lain. Banyak es awal dan es akhir ialah ....
+- **A.** Satu pencairan dan dua pembekuan.
+- **B.** Tiga pencairan tanpa pembekuan.
+- **C.** Dua pencairan dan satu pembekuan.
+- **D.** Dua pencairan dan dua pembekuan.
 
-A. 7 gram awal dan 7 gram akhir
-B. 7 gram awal dan 5 gram akhir
-C. 5 gram awal dan 7 gram akhir
-D. 12 gram awal dan 5 gram akhir
+**Kunci: C.** Es ke cair terjadi dua kali, sedangkan cair ke es sekali. Perubahan bentuk saat tetap cair bukan perubahan wujud.
 
-**Kunci: B.** Es awal 12−5=7 gram. Cairan bertambah dua, sehingga dua gram es mencair dan es tersisa lima. Jumlah akhir lima ditambah tujuh tetap dua belas.
+## 64. Sulit — ID 60168
 
-## 65. Sulit
+Daftar isi buku menjanjikan empat jenis perubahan wujud air. Bab pertama membahas mencair dan membeku. Bab kedua membahas pengembunan dan mengulangi pembekuan. Apa yang masih belum dibahas?
 
-P mula-mula berisi 12 takar dan kehilangan 6 selama 3 bagian waktu. Q mula-mula 8 dan kehilangan 4 selama 1 bagian waktu. Dalam masing-masing model, kehilangan berlangsung tetap per bagian waktu. Penilaian total dan kecepatan yang benar ialah ....
+- **A.** Pencairan.
+- **B.** Penguapan.
+- **C.** Pembekuan.
+- **D.** Pengembunan.
 
-A. P kehilangan lebih banyak total, tetapi Q kehilangan lebih banyak tiap satu bagian waktu
-B. keduanya sama cepat karena akhirnya sama-sama menyisakan setengah
-C. Q kehilangan lebih sedikit tiap bagian karena jumlah awalnya lebih sedikit
-D. P lebih cepat karena kehilangan totalnya 6
+**Kunci: B.** Tiga jenis perubahan sudah tercantum: mencair, membeku dan mengembun. Jenis keempat yang belum muncul ialah menguap.
 
-**Kunci: A.** P kehilangan enam dalam tiga bagian, yaitu dua setiap bagian. Q kehilangan empat dalam satu bagian. Enam lebih besar daripada empat untuk total, tetapi empat lebih besar daripada dua untuk perbandingan waktu yang sama. Jumlah awal bukan ukuran kecepatan.
+## 65. Sulit — ID 60170
 
-## 66. Sulit
+P mempunyai 12 ilustrasi, 6 di antaranya menunjukkan perubahan wujud. Q mempunyai 8 ilustrasi, 5 di antaranya menunjukkan perubahan wujud. R mempunyai 6 ilustrasi, semuanya perubahan wujud. Buku mana paling banyak gambar perubahan wujud, dan buku mana tidak punya gambar topik lain?
 
-Kantong model berisi air dan es ditimbang bersama isinya. Pengamat ingin menilai perubahan massa isi ketika es mencair tanpa kehilangan air. Cara yang menjaga batas penimbangan tetap sama ialah ....
+- **A.** P dan R sama banyak; hanya R seluruhnya perubahan wujud.
+- **B.** Q paling banyak; hanya P seluruhnya perubahan wujud.
+- **C.** R paling banyak; Q seluruhnya perubahan wujud.
+- **D.** P paling banyak; P dan Q seluruhnya perubahan wujud.
 
-A. menimbang kantong beserta seluruh isi, dengan sisi luar kering pada awal dan akhir
-B. menimbang es saja sebelum lalu seluruh kantong sesudah
-C. menimbang kantong awal lalu membuang cairannya sebelum akhir
-D. menambahkan kantong luar basah hanya pada pengukuran akhir
+**Kunci: A.** P dan R masing-masing memiliki enam gambar perubahan wujud. R satu-satunya yang seluruh gambarnya bertopik itu.
 
-**Kunci: A.** Benda yang dibandingkan harus mencakup bagian yang sama. Cairan hasil pencairan tetap termasuk isi, sedangkan air di sisi luar dapat menambah massa yang bukan berasal dari isi. Menyamakan batas membantu menafsirkan perubahan.
+## 66. Sulit — ID 60172
 
-## 67. Sulit
+Judul gambar A “sebelum mencair”, B “setelah mencair seluruhnya”, C “sebelum membeku”. Diketahui semuanya tentang air. Pasangan mana yang pasti memperlihatkan wujud yang sama?
 
-Dua dugaan tentang tetesan luar ialah P “berasal dari cairan yang bocor” dan Q “bahan kaca berubah menjadi air”. Pada uji guru, balok logam dingin yang semula kering, tanpa cairan di dalamnya, juga bertetes di udara lembap. Bukti ini ....
+- **A.** B dan C
+- **B.** A dan B
+- **C.** A dan C
+- **D.** Semua sama.
 
-A. hanya dugaan P yang tidak cocok; Q masih menjelaskan semua contoh
-B. P dan Q sudah cukup untuk menjelaskan semua contoh tanpa mempertimbangkan air di udara
-C. hanya dugaan Q yang tidak cocok; P masih menjelaskan semua contoh
-D. tidak cocok dengan P atau Q sebagai penjelasan umum semua tetesan tersebut, dan sesuai kemungkinan pengembunan dari udara
+**Kunci: A.** B ialah air cair hasil pencairan. C ialah air cair sebelum pembekuan. A berupa es.
 
-**Kunci: D.** Balok tidak mempunyai cairan isi yang dapat bocor dan bukan kaca, tetapi tetesan tetap muncul. Dua dugaan itu tidak menjelaskan seluruh contoh. Pengembunan uap air pada permukaan dingin memberi penjelasan yang tidak memerlukan dua syarat tersebut.
+## 67. Sulit — ID 60174
 
-## 68. Sulit
+Roni mengira “setiap tetesan berasal dari es yang mencair” dan “setiap bahan yang dingin adalah es”. Contoh yang paling tepat membantah kedua gagasan itu ialah ...
+
+- **A.** es mencair, dan es berbentuk kubus
+- **B.** salju padat, dan es berwarna putih
+- **C.** air membeku, dan es tetap air
+- **D.** embun berasal dari uap air, dan susu sejuk masih cair
+
+**Kunci: D.** Embun membantah dugaan tentang asal tetesan. Susu sejuk yang masih cair membantah anggapan semua yang dingin adalah es.
+
+## 68. Sulit — ID 60176
 
 Dalam permainan panah pada gambar, satu langkah harus mengikuti satu panah yang tersedia pada gambar sampai selesai. Mulai dari air CAIR, lakukan tepat empat langkah dan kembali CAIR. Selama perjalanan harus pernah menjadi es DAN uap. Banyak urutan panah yang memenuhi ialah .... 
 
-![Ilustrasi soal](gambar/perubahan-air.png)
+![Ilustrasi wujud air](gambar/perubahan-air.png)
 
 
 
-A. 1 urutan
-B. 4 urutan
-C. 2 urutan
-D. 3 urutan
+- **A.** 1 urutan
+- **B.** 4 urutan
+- **C.** 2 urutan
+- **D.** 3 urutan
 
 **Kunci: C.** Dari cair, kunjungan es lalu kembali cair memakai B–A; kunjungan uap lalu kembali cair memakai C–D. Empat langkah yang mencakup keduanya dapat B–A–C–D atau C–D–B–A. Dua kunjungan es saja atau dua kunjungan uap saja tidak memenuhi kedua tujuan.
 
-## 69. Sulit
+## 69. Sulit — ID 60178
 
-Empat permukaan diuji: P dingin di udara lembap menghasilkan tetesan, Q hangat di udara lembap tidak, R dingin di udara sangat kering tidak, S hangat di udara sangat kering tidak. Penilaian yang sesuai ialah ....
+Keterangan tiga gambar berbunyi P: air cair setelah es mencair; Q: air cair setelah uap mengembun; R: air cair tanpa keterangan awal. Kesimpulan mana yang dijamin oleh keterangan?
 
-A. P membuktikan semua udara lembap pasti menghasilkan tetesan pada permukaan apa pun
-B. Q dan R membuktikan tidak ada pengembunan pada P
-C. data tidak menjamin dingin saja atau udara lembap saja selalu cukup menghasilkan tetesan
-D. P membuktikan semua permukaan dingin pasti bertetes
+- **A.** Ketiganya pasti berasal dari es.
+- **B.** R tidak mungkin berasal dari uap.
+- **C.** P dan Q berakhir pada wujud sama, tetapi perubahan awal R belum diketahui.
+- **D.** P dan Q melalui perubahan yang sama.
 
-**Kunci: C.** Q menunjukkan udara lembap saja tidak menjamin tetesan pada permukaan hangat yang diuji. R menunjukkan dingin saja tidak menjamin pada udara sangat kering. P memperlihatkan gabungan keadaan yang menghasilkan tetesan pada uji, bukan aturan tanpa batas kondisi.
+**Kunci: C.** P berawal dari es, Q dari gas. Keduanya berakhir cair. Riwayat R tidak tercantum.
 
-## 70. Sulit
+## 70. Sulit — ID 60180
 
 Pada demonstrasi, es dapat mencair lalu membeku lagi, mentega dapat mencair lalu memadat lagi, sedangkan adonan matang tidak kembali menjadi adonan hanya dengan pendinginan. Dua klaim dibuat: I semua perubahan panas dapat dibalik dengan dingin; II semua pemanasan pasti menghasilkan zat yang berbeda. Penilaian yang didukung ialah ....
 
-A. I dan II benar karena semua bahan dipanaskan
-B. I benar dan II salah
-C. I salah dan II benar
-D. I dan II sama-sama tidak didukung seluruh contoh
+- **A.** I dan II benar karena semua bahan dipanaskan
+- **B.** I benar dan II salah
+- **C.** I salah dan II benar
+- **D.** I dan II sama-sama tidak didukung seluruh contoh
 
 **Kunci: D.** Adonan menjadi kue membantah klaim I yang berlaku untuk semua perubahan. Perubahan wujud air dan mentega tidak otomatis mengganti jenis zat, sehingga klaim II juga terlalu luas. Satu contoh yang dapat dibalik tidak mewakili semua perubahan akibat panas.
 
-## 71. Sulit
+## 71. Sulit — ID 60182
 
-Pada jadwal demonstrasi guru, P perlu pemanasan 3 bagian waktu lalu pendinginan 2; Q perlu pemanasan 2 lalu pendinginan 3. Ada satu alat pemanasan dan satu pendinginan, masing-masing hanya menangani satu sampel sekali waktu. Setiap tahap tidak boleh dipotong. Dua alat boleh bekerja bersamaan pada sampel berbeda, semua siap waktu 0 dan pendinginan boleh langsung sesudah pemanasan. Urutan pemanasan dan waktu selesai seluruhnya paling awal ialah ....
+Satu jilid ensiklopedia memuat topik berikut: “Es” membahas mencair dan membeku, “Awan” membahas mengembun, “Air di alam” membahas menguap dan mengembun, “Salju” membahas membeku. Dua judul mana yang bersama-sama mencakup keempat proses?
 
-A. Q dahulu; selesai waktu 6
-B. Q dahulu; selesai waktu 7
-C. P dahulu; selesai waktu 7
-D. P dahulu; selesai waktu 8 sebagai waktu minimum
+- **A.** Es dan Awan
+- **B.** Es dan Air di alam
+- **C.** Awan dan Salju
+- **D.** Air di alam dan Salju
 
-**Kunci: B.** Jika Q dipanaskan dahulu pada waktu 0–2, Q dapat didinginkan pada 2–5 sementara P dipanaskan pada 2–5. P kemudian didinginkan pada 5–7, sehingga semua selesai pada waktu tujuh. Jika P lebih dahulu: pemanasan P pada 0–3, pendinginan P dan pemanasan Q pada 3–5, lalu pendinginan Q pada 5–8. Jadi Q lebih dahulu menghemat satu satuan waktu; bagian proses tiap sampel tidak boleh dipotong-potong.
+**Kunci: B.** Es meliputi dua proses padat-cair; Air di alam meliputi cair-gas dan gas-cair. Pasangan lain kehilangan setidaknya satu proses.
 
-## 72. Sulit
+## 72. Sulit — ID 60184
 
-Dua sampel air sama-sama mulai cair. P setelah pendinginan mempunyai 3 gram es dan 5 gram cair. Q mempunyai 5 gram es dan 1 gram cair. Pernyataan yang cocok untuk JUMLAH es dan kelengkapan pembekuan ialah ....
+Dua ilustrasi air berisi simbol tiga wujud. P menunjukkan es dan cair, Q menunjukkan cair dan gas. Rini ingin menyebut wujud yang tampak pada kedua ilustrasi dan wujud yang hanya tampak pada P. Jawaban yang tepat ialah ...
 
-A. keduanya seluruhnya beku karena sama-sama tampak es
-B. P mempunyai es lebih banyak karena total airnya lebih besar
-C. Q mempunyai es lebih banyak, tetapi keduanya belum seluruhnya beku
-D. Q seluruhnya beku karena esnya lebih banyak daripada cairan
+- **A.** padat pada keduanya; gas hanya P
+- **B.** gas pada keduanya; cair hanya P
+- **C.** cair pada keduanya; padat hanya pada P
+- **D.** cair pada keduanya; gas hanya P
 
-**Kunci: C.** Lima gram es Q melebihi tiga gram P. Namun keduanya masih mempunyai cairan, sehingga belum membeku seluruhnya. Banyak bagian yang sudah membeku dan apakah seluruh sampel beku merupakan dua penilaian berbeda.
+**Kunci: C.** Irisannya adalah cair. Padat ada pada P saja, sedangkan gas ada pada Q saja.
 
-## 73. Sulit
+## 73. Sulit — ID 60186
 
-Massa gelas kering 10 gram, air isinya mula-mula 8 gram. Pada akhir, air isi tinggal 7 gram dan timbangan seluruh gelas/isi/tetesan luar menunjukkan 19 gram. Selain berkurangnya air isi dan embun dari udara di luar, tidak ada perubahan lain. Massa embun yang menempel ialah ....
+Di dinding kelas terdapat delapan keterangan tentang perubahan air. Tiga berakhir dengan cair dan dua berakhir dengan padat. Lainnya berakhir dengan gas. Berapa keterangan berakhir dengan gas?
 
-A. 2 gram
-B. 1 gram
-C. 0 gram
-D. 3 gram
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 5
 
-**Kunci: A.** Gelas dan isi akhirnya 10+7=17 gram. Angka keseluruhan sembilan belas berarti embun luar dua gram. Kenaikan timbangan dari awal delapan belas hanya satu, sebab embun dua masuk sementara air isi satu keluar. Kenaikan bersih bukan langsung massa embun.
+**Kunci: A.** Delapan dikurangi tiga dan dua menghasilkan tiga keterangan yang tersisa.
 
-## 74. Sulit
+## 74. Sulit — ID 60188
 
-Enam tetesan kecil pada permukaan diperhatikan. Rekaman menunjukkan tiap dua tetesan bergabung menjadi satu yang lebih besar, tanpa air menguap atau jatuh. Sesudahnya tampak tiga tetesan. Kesimpulan yang sesuai ialah ....
+Dua gambar memperlihatkan satu bongkahan es dan empat kepingan es kecil. Keterangan menyebut semuanya air padat; massa tidak dicantumkan. Manakah perbandingan yang sah?
 
-A. jumlah air berkurang setengah karena tetesannya tinggal tiga
-B. belum dapat menilai apakah jumlah air berubah walaupun tidak ada penguapan atau tetesan jatuh
-C. jumlah air bertambah karena tiap tetesan akhir lebih besar
-D. jumlah tetesan berkurang setengah, tetapi jumlah air tetap
+- **A.** Empat kepingan pasti empat kali lebih berat.
+- **B.** Bongkahan pasti memiliki zat berbeda.
+- **C.** Massa kedua gambar pasti sama.
+- **D.** Wujud sama dan jumlah kepingan berbeda; massa belum dapat dibandingkan.
 
-**Kunci: D.** Penggabungan mengubah banyak dan ukuran kelompok tetesan, bukan jumlah seluruh air. Menghitung jumlah tetesan saja tidak sama dengan mengukur massa atau volumenya; bukti proses menjelaskan mengapa jumlahnya berubah.
+**Kunci: D.** Jumlah bagian terlihat, tetapi tidak cukup untuk memastikan massa.
 
-## 75. Sulit
+## 75. Sulit — ID 60190
 
-Air hasil pengembunan dalam model ditampung pada 5 tabung penuh. Tabung jenis P berisi 3 gram air dan Q berisi 2 gram air, massa tabung kosong tidak ikut dihitung. Total air 12 gram. Susunan tabung yang sesuai ialah ....
+Papan pameran berisi lima judul. Setiap judul tentang wujud air mendapat satu simbol, sedangkan setiap judul tentang perubahan wujud mendapat dua simbol. Ada delapan simbol seluruhnya. Berapa judul perubahan wujud?
 
-A. 4 tabung P dan 1 tabung Q
-B. 3 tabung P dan 2 tabung Q
-C. 2 tabung P dan 3 tabung Q
-D. 1 tabung P dan 4 tabung Q
+- **A.** 1 judul
+- **B.** 2 judul
+- **C.** 3 judul
+- **D.** 4 judul
 
-**Kunci: C.** Lima tabung Q seluruhnya memberi sepuluh gram. Setiap Q yang diganti P menambah satu gram. Untuk dua belas perlu dua penggantian, jadi dua P dan tiga Q: 2×3+3×2=12. Semua pilihan memakai lima tabung, tetapi jumlah airnya tidak otomatis sama.
+**Kunci: C.** Jika semua mendapat satu simbol, ada lima. Tiga simbol tambahan berarti tiga judul perubahan wujud; dua lainnya tentang wujud.
 
-## 76. Sulit
+## 76. Sulit — ID 60192
 
-Dua sampel model berakhir masing-masing 8 gram air cair tanpa bahan masuk atau keluar. P mula-mula campuran es dan 3 gram cair; Q campuran uap dan 4 gram cair. Seluruh bagian es/uap beralih menjadi cair. Massa bagian yang berubah dan prosesnya ialah ....
+Perpustakaan memberi kode A untuk perubahan yang berawal dari padat, B untuk perubahan berawal dari cair, C untuk perubahan berawal dari gas. Kode bagi mencair, mengembun, membeku, menguap berturut-turut adalah ...
 
-A. P 3 gram mencair, Q 4 gram mengembun
-B. P 5 gram mencair, Q 4 gram mengembun
-C. P 5 gram mengembun, Q 4 gram mencair
-D. P 8 gram mencair, Q 8 gram mengembun
+- **A.** A, B, C, B
+- **B.** A, C, B, B
+- **C.** B, C, A, C
+- **D.** C, A, B, B
 
-**Kunci: B.** Pada P, bagian bukan cair awal 8−3=5 gram berupa es, sehingga mencair. Pada Q, bagian bukan cair awal 8−4=4 gram berupa uap, sehingga mengembun. Cairan yang sudah ada sejak awal tidak dihitung seolah semuanya baru berubah wujud.
+**Kunci: B.** Mencair awal padat; mengembun awal gas; membeku dan menguap awal cair.
 
-## 77. Sulit
+## 77. Sulit — ID 60194
 
-Dalam model pengumpulan air, mula-mula 12 gram cair. Lima gram menguap, lalu 3 gram dari uap itu mengembun dan ditampung terpisah. Dua gram sisanya pergi ke udara luar; tidak ada perubahan lain. Cairan pada wadah awal, cairan terkumpul, dan air keluar ialah ....
+Empat halaman buku membahas mencair; lima membahas mengembun. Ada dua halaman yang membahas keduanya. Berapa halaman berbeda yang membahas sedikitnya satu dari dua perubahan itu?
 
-A. 7 gram, 3 gram, dan 5 gram
-B. 7 gram, 3 gram, dan 2 gram
-C. 7 gram, 5 gram, dan 2 gram
-D. 12 gram, 3 gram, dan 2 gram
+- **A.** 5
+- **B.** 7
+- **C.** 9
+- **D.** 11
 
-**Kunci: B.** Lima meninggalkan wadah awal sehingga cairan di sana tinggal tujuh. Dari lima, tiga dikumpulkan kembali sebagai cair dan dua keluar dari batas pengumpulan. Jumlah 7+3+2=12 menelusuri seluruh air tanpa menghitung uap yang sama dua kali.
+**Kunci: B.** Jumlah 4 + 5 = 9 menghitung dua halaman dua kali. Kurangi dua, hasilnya tujuh.
 
-## 78. Sulit
+## 78. Sulit — ID 60196
 
-Pada alat demonstrasi, tetesan mengalir ke ujung tutup yang lebih rendah. Mula-mula P lebih rendah, tetapi guru mengganti kemiringan sehingga Q kini lebih rendah. Pada uji ini tutup dingin mengembunkan uap, sedangkan tutup yang dipertahankan lebih hangat daripada uap tidak. Rencana membentuk tetesan dan menampungnya setelah perubahan posisi ialah ....
+Dua pernyataan pada kuis ialah “semua perubahan wujud dimulai dari cair” dan “semua perubahan wujud berakhir pada cair”. Contoh berpasangan yang membantah keduanya adalah ...
 
-A. mempertahankan tutup lebih hangat daripada uap dan menaruh penampung di bawah P
-B. mempertahankan tutup lebih hangat daripada uap dan menaruh penampung di bawah Q
-C. mendinginkan tutup dan menaruh penampung di bawah Q
-D. mendinginkan tutup dan menaruh penampung di bawah P
+- **A.** air menguap dan air membeku
+- **B.** uap mengembun dan es mencair
+- **C.** es mencair dan air membeku
+- **D.** air membeku dan mentega cair memadat
 
-**Kunci: C.** Kondisi tutup dingin membantu pengembunan pada uji. Arah aliran mengikuti kemiringan yang baru: Q lebih rendah sehingga tetesan menuju Q, bukan P yang dahulu lebih rendah. Dua hal perlu dipertimbangkan, yaitu terbentuknya cairan dan tempat cairan itu ditampung.
+**Kunci: C.** Es mencair berawal padat; air membeku berakhir padat. Pasangan pertama membantah kedua klaim, sedangkan pilihan lain hanya membantah paling banyak satu klaim.
 
-## 79. Sulit
+## 79. Sulit — ID 60198
 
-Dua kamera memotret es yang sama. Kamera I menunjukkan es masih ada pada waktu 2 dan sudah habis pada 5. Kamera II memperlihatkan masih ada pada 4 dan habis pada 6. Kedua jam telah disamakan. Selang PALING SEMPIT yang sudah dipastikan untuk habisnya es ialah ....
+Sebuah catatan memiliki tiga keterangan: P dan Q berakhir cair, P berawal padat, R berawal cair dan berakhir padat. Nama proses Q tidak tertulis. Manakah pasangan nama yang pasti benar?
 
-A. sesudah 2 dan paling lambat 6
-B. sesudah 4 dan paling lambat 5
-C. sesudah 2 dan paling lambat 5
-D. sesudah 4 dan paling lambat 6
+- **A.** P mencair dan Q mengembun.
+- **B.** P mencair dan R membeku.
+- **C.** Q mencair dan R menguap.
+- **D.** P mengembun dan R membeku.
 
-**Kunci: B.** Kamera II memberi batas belum selesai pada empat, sedangkan kamera I memberi batas sudah selesai pada lima. Gabungan keduanya mempersempit kejadian menjadi sesudah empat dan paling lambat lima. Masing-masing kamera sendiri hanya memberi selang yang lebih luas; jam tepat tetap belum diketahui.
+**Kunci: B.** P padat ke cair, R cair ke padat. Q berakhir cair, tetapi wujud awalnya tidak diketahui, sehingga namanya belum pasti.
 
-## 80. Sulit
+## 80. Sulit — ID 60200
 
-Pada video model, setiap 1 detik tayangan mewakili 2 menit kejadian sebenarnya. Es masih tampak pada detik tayangan 3 dan sudah habis pada detik 6. Selang antara dua pemeriksaan itu mewakili ....
+Katalog pertama memiliki gambar padat, cair, gas. Katalog kedua memiliki gambar gas, cair, padat, cair. Anggap perubahan dihitung hanya antar gambar berturutan yang wujudnya berbeda. Bagaimana perbandingannya?
 
-A. 2 detik kejadian sebenarnya
-B. 3 menit kejadian sebenarnya
-C. 12 menit kejadian sebenarnya
-D. 6 menit kejadian sebenarnya
+- **A.** Keduanya memiliki tiga perubahan.
+- **B.** Katalog pertama memiliki satu perubahan lebih banyak.
+- **C.** Keduanya memiliki dua perubahan.
+- **D.** Katalog kedua memiliki satu perubahan lebih banyak.
 
-**Kunci: D.** Selisih tayangan enam dikurangi tiga ialah tiga detik. Masing-masing mewakili dua menit, jadi tiga kelompok dua menit berjumlah enam. Kecepatan menonton tidak menjadi lama perubahan wujud yang sebenarnya.
+**Kunci: D.** Katalog pertama memiliki dua pergantian; katalog kedua tiga. Selisih satu.
 
-## 81. Sulit
+## 81. Sulit — ID 60202
 
-Wadah berisi es ditimbang kering di luar, lalu es mencair tanpa tumpahan yang terlihat. Angka seluruh wadah/isi awal 10 gram dan akhir 9 gram, sudah diperiksa benar; massa wadah tidak berubah. Pernyataan yang dapat dipastikan ialah ....
+Ayu membaca bahwa es dapat mencair menjadi air, sedangkan kue matang tidak bisa menjadi adonan lagi hanya dengan menjadi dingin. Manakah kesimpulan yang paling hati-hati?
 
-A. mencair selalu membuat massa air berkurang tepat 1 gram
-B. ada pengurangan bersih 1 gram pada bahan yang masuk batas timbangan; wujud pencairan saja tidak menjelaskan pengurangan itu
-C. air yang mencair menjadi lebih ringan walau tidak ada bahan keluar
-D. angka akhir harus ditulis 10 agar sesuai dugaan awal tanpa mencari sebab
+- **A.** Setiap perubahan karena panas dapat dibalik.
+- **B.** Sebagian perubahan karena panas dapat dibalik, tetapi tidak semuanya.
+- **C.** Tidak satu pun perubahan karena panas dapat dibalik.
+- **D.** Es dan kue pasti mengalami perubahan wujud yang sama.
 
-**Kunci: B.** Data memberi penurunan satu gram untuk batas yang sama. Pencairan tidak memusnahkan massa air, sehingga perlu memeriksa penguapan, perpindahan yang luput, atau kondisi lain yang belum dicatat. Data ini belum memilih satu penyebab pasti, tetapi tidak dibetulkan dengan mengganti angka yang sudah diverifikasi.
+**Kunci: B.** Es dapat berganti antara padat dan cair. Kue adalah contoh proses yang tidak kembali menjadi adonan hanya melalui pendinginan.
 
-## 82. Sulit
+## 82. Sulit — ID 60204
 
-Tersedia kotak model P biaya 3 keping menyisakan 4 gram es setelah uji, Q biaya 4 menyisakan 5, R biaya 2 menyisakan 2. Semua mulai dari jumlah es yang sama. Dua kotak harus dipilih, boleh sama jenis; biaya paling banyak 6 dan sisa es gabungan sedikitnya 8. Rencana yang memenuhi ialah ....
+Empat kartu P, Q, R, S masing-masing mewakili satu proses berbeda: mencair, membeku, menguap, mengembun. P berakhir padat. Q berakhir cair dan berawal gas. R berawal cair. Proses pada S adalah ...
 
-A. satu Q dan satu R
-B. satu P dan satu R
-C. dua Q
-D. dua P
+- **A.** membeku
+- **B.** menguap
+- **C.** mengembun
+- **D.** mencair
 
-**Kunci: D.** Dua P berbiaya enam dan menyisakan delapan. Q/R juga berbiaya enam tetapi hanya tujuh gram es. Dua Q memenuhi sisa es namun biayanya delapan. P/R murah tetapi sisanya enam. Kedua batas harus dipenuhi bersama.
+**Kunci: D.** P harus membeku, Q mengembun. R berawal cair, sehingga hanya menguap yang belum dipakai. S tersisa mencair.
 
-## 83. Sulit
+## 83. Sulit — ID 60206
 
-Sampel awal 6 gram es dan 4 gram cairan, total 10 gram yang sudah diverifikasi. Hanya pencairan terjadi, tanpa bahan keluar atau masuk. Laporan akhir menulis “es 8 gram, cairan 5 gram”; tepat satu dari DUA angka akhir salah. Koreksi yang memenuhi jumlah dan arah perubahan ialah ....
+Ketiga panel berikut menggambarkan air. Tepat satu label wujud salah. Apa koreksinya? 
 
-A. ubah es 8 menjadi 5; cairan 5 tetap
-B. ubah kedua angka akhir menjadi es 6 dan cairan 4
-C. ubah total awal 10 menjadi 13
-D. ubah cairan 5 menjadi 2; es 8 tetap
+![Ilustrasi wujud air](gambar/revisi-sains2-wujud-083.png)
 
-**Kunci: A.** Es tidak dapat bertambah dari enam menjadi delapan jika hanya mencair, sehingga angka es yang salah. Cair lima tetap benar karena hanya satu angka akhir salah. Total sepuluh memberi es lima, yang berarti satu gram es awal telah mencair. Mengubah angka cair menjadi dua melanggar arah perubahan; mengubah dua angka melanggar tepat satu salah.
 
-## 84. Sulit
 
-Es P mulai 8 gram, es Q mulai 6 gram. Keduanya telah mencair 4 gram. Yang masih perlu mencair agar seluruhnya menjadi cair dan penilaian kehilangan yang sudah terjadi ialah ....
+- **A.** Ganti label tengah menjadi cair.
+- **B.** Ganti label pertama menjadi cair.
+- **C.** Ganti label ketiga menjadi gas.
+- **D.** Tidak ada yang perlu diganti.
 
-A. P masih 4 gram, Q 2 gram; yang sudah mencair sama banyak
-B. P dan Q masih 4 gram karena kehilangan keduanya sama
-C. P masih 8 gram, Q 6 gram karena zatnya tetap air
-D. P telah kehilangan seluruh massa airnya karena empat gram tidak tampak sebagai es
+**Kunci: A.** Urutan yang cocok ialah padat, cair, padat. Hanya label tengah yang semula salah.
 
-**Kunci: A.** Sisa es P 8−4=4, Q 6−4=2. Jumlah yang sudah mencair sama, tetapi sisa berbeda karena awalnya berbeda. Kata kehilangan es tidak berarti airnya musnah; bagian itu sudah menjadi cair.
+## 84. Sulit — ID 60208
 
-## 85. Sulit
+Di meja baca, P berisi 8 gambar air, dengan 4 gambar air padat; Q berisi 6 gambar air, juga dengan 4 gambar air padat. Pernyataan mana benar?
+
+- **A.** Jumlah gambar padat sama; P punya dua gambar bukan padat lebih banyak.
+- **B.** P memiliki lebih banyak gambar padat.
+- **C.** Q memiliki empat gambar bukan padat.
+- **D.** Jumlah gambar bukan padat sama.
+
+**Kunci: A.** P punya empat gambar bukan padat; Q punya dua. Selisih dua, sementara gambar padat sama-sama empat.
+
+## 85. Sulit — ID 60210
 
 Tiga kandidat bahan pada daftar ialah es, mentega padat, dan adonan kue. Data demonstrasi: es menjadi cair saat cukup hangat lalu padat lagi saat cukup dingin; mentega menunjukkan pola sama; adonan yang dipanggang menjadi kue tidak kembali menjadi adonan dengan pendinginan. Sampel S diamati padat–cair–padat lewat pemanasan lalu pendinginan. Dari pola itu SAJA, kandidat yang masih mungkin ialah ....
 
-A. es atau mentega; pola perubahan itu belum membedakan keduanya
-B. mentega saja karena es tidak dapat kembali padat
-C. adonan saja karena semua pemanasan diikuti pendinginan
-D. es saja karena semua yang dapat dibekukan kembali pasti air
+- **A.** es atau mentega; pola perubahan itu belum membedakan keduanya
+- **B.** mentega saja karena es tidak dapat kembali padat
+- **C.** adonan saja karena semua pemanasan diikuti pendinginan
+- **D.** es saja karena semua yang dapat dibekukan kembali pasti air
 
 **Kunci: A.** S cocok dengan dua pola yang sama-sama ada pada es dan mentega. Adonan menjadi kue pada daftar tidak memberi pola balik tersebut. Satu pola perubahan dapat menyingkirkan kandidat yang tidak cocok, tetapi belum mengidentifikasi satu bahan jika dua kandidat masih memenuhi bukti.
 
-## 86. Sulit
+## 86. Sulit — ID 60212
 
-Awal sampel 12 gram air cair. Sebanyak 4 gram dari air itu membeku, lalu guru menambahkan 3 gram es lain dan semuanya tetap di dalam model. Jumlah es akhir dan bagian es yang berasal dari air AWAL ialah ....
+Poster memiliki 12 ilustrasi. Lima berupa es, empat berupa air cair, tiga berupa lambang uap air. Sebuah ilustrasi es ternyata salah kelompok; gambarnya adalah air cair. Setelah kategorinya diperbaiki, berapa jumlah masing-masing padat, cair, gas?
 
-A. 7 gram es seluruhnya, semuanya berasal dari air awal
-B. 7 gram es seluruhnya, 4 gram berasal dari air awal
-C. 15 gram es seluruhnya karena total bahan 15
-D. 4 gram es seluruhnya, 3 gram berasal dari air awal
+- **A.** 5, 5, 2
+- **B.** 4, 5, 3
+- **C.** 4, 4, 4
+- **D.** 6, 3, 3
 
-**Kunci: B.** Empat gram air awal berubah menjadi es, kemudian ada tiga gram es dari luar. Es akhir tujuh, tetapi asalnya terbagi empat dan tiga. Total seluruh bahan lima belas juga masih mencakup delapan gram cair, bukan semuanya es.
+**Kunci: B.** Satu gambar pindah dari padat ke cair. Jumlah gas tetap tiga. Total masih dua belas.
 
-## 87. Sulit
+## 87. Sulit — ID 60214
 
-Pada model pengembunan tertutup, awal ada 10 gram cairan. Selama proses 4 gram menguap; pada akhir 1 gram masih berupa uap dan sisanya dari uap itu sudah menetes pada tutup. Tidak ada air keluar. Banyak tetesan di tutup dan total air semua wujud ialah ....
+Sebuah buku kecil mempunyai tiga bab: wujud padat, wujud cair, dan wujud gas. Bab padat punya gambar es; bab cair punya gambar embun; bab gas hanya bertuliskan “tidak terlihat langsung”. Pembaca mengatakan semua bab telah memiliki ilustrasi. Apa yang salah?
 
-A. 1 gram tetesan dan 7 gram total
-B. 3 gram tetesan dan 6 gram total
-C. 4 gram tetesan dan 10 gram total
-D. 3 gram tetesan dan 10 gram total
+- **A.** Bab padat belum memiliki gambar.
+- **B.** Embun seharusnya berada di bab gas.
+- **C.** Semua bab salah karena air hanya cair.
+- **D.** Bab gas belum memiliki ilustrasi, walau keterangannya benar.
 
-**Kunci: D.** Dari empat yang menguap, satu masih gas dan tiga telah mengembun pada tutup. Cair di dasar enam, tetesan tiga, uap satu, total sepuluh. Mengurangi air dasar saja tidak menghitung perpindahan ke bagian lain di dalam batas yang sama.
+**Kunci: D.** Keterangan gas benar, tetapi belum berupa ilustrasi. Wujud gas dapat diwakili lambang dengan label.
 
-## 88. Sulit
+## 88. Sulit — ID 60216
 
-Aturan model: satu pemanasan mencairkan 2 gram es, atau seluruh es yang tersedia jika kurang dari 2 gram. Mula-mula ada 2 gram es dan 1 gram cair. Lakukan pemanasan pertama, lalu bekukan 1 gram cair, lalu lakukan pemanasan kedua menurut aturan sama. Tidak ada air keluar atau masuk. Keadaan akhir ialah ....
+Tiga panel kosong diberi syarat: panel pertama dan ketiga mempunyai wujud sama, panel tengah berbeda, dan seluruh urutan hanya membahas membeku serta mencair. Berapa susunan wujud yang mungkin?
 
-A. tidak ada es dan ada 3 gram cair
-B. es 1 gram dan cair 2 gram
-C. tidak ada es dan ada 4 gram cair
-D. es 2 gram dan cair 1 gram
+- **A.** 2 susunan
+- **B.** 1 susunan
+- **C.** 3 susunan
+- **D.** 4 susunan
 
-**Kunci: A.** Pertama dua gram es mencair sehingga cair tiga dan es nol. Pembekuan satu memberi es satu/cair dua. Terakhir hanya ada satu gram es untuk dicairkan, walau kemampuan perlakuan paling banyak dua. Hasilnya cair tiga dan es nol; tidak boleh mencairkan lebih banyak es daripada yang tersedia.
+**Kunci: A.** Kedua proses hanya antara padat dan cair. Urutan mungkin padat-cair-padat atau cair-padat-cair.
 
-## 89. Sulit
+## 89. Sulit — ID 60218
 
 Dalam permainan pada gambar, setiap langkah harus mengikuti satu panah yang tersedia, tidak boleh diam. P mulai dari es, Q mulai dari uap air. Keduanya melakukan tepat DUA langkah dan harus berakhir pada wujud yang sama. Wujud akhir bersama yang mungkin ialah .... 
 
-![Ilustrasi soal](gambar/perubahan-air.png)
+![Ilustrasi wujud air](gambar/perubahan-air.png)
 
 
 
-A. uap air saja
-B. es atau uap air, tetapi bukan cair
-C. cair saja
-D. es saja
+- **A.** uap air saja
+- **B.** es atau uap air, tetapi bukan cair
+- **C.** cair saja
+- **D.** es saja
 
 **Kunci: B.** Langkah pertama P mengikuti A dan Q mengikuti D, sehingga keduanya cair. Langkah kedua dari cair dapat mengikuti B menjadi es atau C menjadi uap. Jadi keduanya bisa memilih es, atau keduanya uap. Berakhir cair baru terjadi setelah satu langkah, bukan dua yang diwajibkan.
 
-## 90. Sulit
+## 90. Sulit — ID 60220
 
-Awal seluruh air masing-masing wadah berada di dasar, 10 gram, tanpa penambahan air lain. Pada akhir kedua dasar tinggal 8 gram. Pada P, seluruh 2 gram lainnya mengembun di tutup dan tetap di dalam; pada Q penimbangan seluruh isi memastikan 2 gram keluar ke udara luar. Penilaian tentang air keluar ialah ....
+Dua gambar akhir sama-sama menunjukkan air cair. Gambar awal P adalah es, gambar awal Q lambang uap air. Nino menulis bahwa P dan Q melalui proses yang sama sebab akhir keduanya sama. Perbaikannya?
 
-A. P dan Q harus dianggap mempunyai 12 gram cairan dasar
-B. P belum kehilangan air dari seluruh batas yang dicatat, Q kehilangan 2 gram
-C. P dan Q pasti sama-sama kehilangan 2 gram karena dasarnya sama
-D. P kehilangan 2 gram, Q tidak kehilangan karena tidak ada tutup bertetes
+- **A.** P dan Q keduanya mencair.
+- **B.** P mencair, Q mengembun; hanya wujud akhirnya sama.
+- **C.** P mengembun, Q mencair.
+- **D.** Keduanya membeku.
 
-**Kunci: B.** Sisa di dasar yang sama dapat mempunyai penjelasan berbeda. P masih menyimpan dua gram pada bagian lain di dalam batasnya; Q diketahui melewatkan dua gram ke luar. Pengamatan harus mengikuti keseluruhan batas dan lokasi air, bukan satu angka dasar saja.
+**Kunci: B.** P berawal padat dan Q berawal gas. Nama proses ditentukan oleh wujud awal serta akhir, bukan hanya wujud akhir.
 
-## 91. Sulit
+## 91. Sulit — ID 60222
 
-Pada dua waktu berurutan, cairan dasar suatu model tetap 10 gram. Rekaman di antaranya menunjukkan 2 gram menguap, lalu 2 gram itu mengembun dan kembali ke dasar. Kesimpulan yang sesuai ialah ....
+Pada halaman pertama dan terakhir, air digambarkan sebagai es. Halaman tengah memperlihatkan air cair. Temanmu menyatakan tidak pernah ada perubahan wujud karena awal dan akhir sama. Bagaimana menilainya?
 
-A. pengembunan membuat seluruh 10 gram awal musnah
-B. angka sama membuktikan tidak ada proses apa pun
-C. jumlah awal dan akhir sama walau perubahan wujud benar-benar terjadi
-D. penguapan pasti membentuk 2 gram air baru
+- **A.** Benar; es hanya dapat tetap padat.
+- **B.** Benar; perubahan hanya ada jika bahan menjadi zat baru.
+- **C.** Salah; urutannya menunjukkan dua perubahan wujud.
+- **D.** Salah; ada tiga perubahan karena tiga gambar.
 
-**Kunci: C.** Perpindahan dua gram keluar dari kelompok cair di dasar diimbangi dua gram kembali. Hasil bersih nol tidak berarti semua kejadian di antaranya nol. Riwayat rekaman menunjukkan proses meskipun dua pengukuran akhirnya sama.
+**Kunci: C.** Padat ke cair lalu cair ke padat merupakan dua perubahan. Hasil akhir yang sama tidak menghapus riwayat perubahan.
 
-## 92. Sulit
+## 92. Sulit — ID 60224
 
-Pada rancangan model dengan kebutuhan ruang dibulatkan ke petak utuh, 8 gram air cair menempati 10 petak ruang. Sesudah membeku, es dari air yang sama menempati 11 petak, tanpa bahan keluar/masuk. Data massa dan ruang minimum yang harus dibedakan ialah ....
+Buku menyebutkan es dan air cair berasal dari air yang sama. Gambar es tampak lebih besar, tetapi buku tidak mencantumkan skala atau massa. Apa yang dapat disimpulkan tanpa menebak?
 
-A. massa menjadi 16 gram karena membeku menggandakan air
-B. massanya tetap 8 gram, ruang untuk es sedikitnya 11 petak
-C. ruang cukup 8 petak karena massa 8 gram
-D. massa menjadi 11 gram karena ruang es 11
+- **A.** Es pasti bermassa dua kali air cair.
+- **B.** Wujud berbeda, tetapi gambar saja tidak menentukan selisih massanya.
+- **C.** Cairan pasti tidak memiliki massa.
+- **D.** Ukuran gambar membuktikan zatnya berbeda.
 
-**Kunci: B.** Massa dan ruang memakai ukuran berbeda. Pembekuan dalam data menambah ruang yang ditempati, tetapi tidak menambah bahan. Rancangan ruang mengikuti sebelas petak yang diperlukan es, bukan angka delapan yang satuannya gram.
+**Kunci: B.** Skala dan massa tak tercantum. Identitas zat dan wujud diketahui, sedangkan perbandingan massa tidak.
 
-## 93. Sulit
+## 93. Sulit — ID 60226
 
 Dua sampel mentega sama-sama mulai padat. P dipanaskan sampai cair lalu didinginkan sampai padat. Q didinginkan lebih dahulu sehingga tetap padat, lalu dipanaskan sampai cair. Banyak kejadian perubahan WUJUD yang tercatat pada P dan Q ialah ....
 
-A. keduanya tidak berubah karena sama-sama mentega
-B. P dan Q masing-masing 2 karena perlakuannya sama banyak
-C. P 1 kejadian, Q 2 kejadian
-D. P 2 kejadian, Q 1 kejadian
+- **A.** keduanya tidak berubah karena sama-sama mentega
+- **B.** P dan Q masing-masing 2 karena perlakuannya sama banyak
+- **C.** P 1 kejadian, Q 2 kejadian
+- **D.** P 2 kejadian, Q 1 kejadian
 
 **Kunci: D.** P benar-benar melewati padat–cair–padat, dua perubahan. Pendinginan awal Q belum mengganti wujud padat, sehingga baru pemanasan berikut yang memberi padat–cair. Menghitung tindakan tidak otomatis sama dengan menghitung perubahan yang terjadi.
 
-## 94. Sulit
+## 94. Sulit — ID 60228
 
-Empat catatan model menyebut massa AIR di dasar dan pada tutup. P 6 dan 2, Q 5 dan 3, R 8 dan 0, S 4 dan 4 gram. Tidak ada es atau uap tersisa, setiap model awalnya 8 gram dan tak ada penambahan. Catatan yang konsisten dengan tidak ada air keluar dari batas ialah ....
+Setiap halaman dalam tabel diklaim memuat delapan gambar. Setiap gambar masuk tepat satu kelompok: air padat atau air cair. Halaman mana yang perlu dicek ulang? 
 
-A. hanya S karena tutup harus berisi sebanyak dasar
-B. keempatnya, meskipun letak cairannya berbeda
-C. hanya R karena seluruh air harus tetap di dasar
-D. hanya P dan Q karena keduanya bertetes di tutup
+![Ilustrasi wujud air](gambar/revisi-sains2-wujud-094.png)
 
-**Kunci: B.** Jumlah setiap pasangan tetap delapan. Tanpa air pada wujud/lokasi lain, data semuanya cocok dengan tidak ada kehilangan bersih. Perbedaan pembagian lokasi tidak menentukan perubahan jumlah seluruh air atau mewajibkan tetesan sama besar dengan cairan dasar.
 
-## 95. Sulit
 
-Awal es dibagi menjadi 4 potong dengan massa seluruhnya 8 gram. Pada catatan akhir tersisa 2 gumpalan es masing-masing 3 gram dan 2 gram air cair, tanpa air keluar/masuk. Pernyataan yang sesuai ialah ....
+- **A.** P dan Q
+- **B.** R saja
+- **C.** Q dan S
+- **D.** Semua halaman
 
-A. 4 gram air pasti musnah karena potongan berkurang dua
-B. jumlah gumpalan berkurang, tetapi massa es dan cairan seluruhnya tetap 8 gram
-C. massa seluruh air tinggal 2 gram karena esnya dua gumpalan
-D. massa akhir menjadi 10 gram karena cairan harus ditambah lagi ke delapan awal
+**Kunci: B.** P, Q, S masing-masing berjumlah delapan. R hanya tujuh, tidak cocok dengan klaim.
 
-**Kunci: B.** Dua gumpalan masing-masing tiga memberi enam gram es, ditambah dua gram cair menjadi delapan. Banyak potongan dan massa tidak sama. Data ini tidak menyebut tiap potong selalu tetap berukuran dua gram selama proses.
+## 95. Sulit — ID 60230
 
-## 96. Sulit
+Galeri berisi enam gambar air padat, empat air cair, dan dua simbol gas. Separuh gambar padat merupakan salju; selain itu es batu. Berapa gambar air padat yang bukan salju, dan berapa gambar air bukan padat?
 
-Pada model penguapan, massa cair berkurang tetap setiap satu bagian waktu tanpa tumpahan. Catatan waktu 0 ada 12 gram, waktu 1 hilang catatannya, waktu 2 ada 6, waktu 3 ada 3. Isi catatan waktu 1 yang sesuai pola ialah ....
+- **A.** 6 dan 3
+- **B.** 3 dan 6
+- **C.** 3 dan 4
+- **D.** 2 dan 6
 
-A. 10 gram
-B. 9 gram
-C. 12 gram
-D. 6 gram
+**Kunci: B.** Separuh enam ialah tiga gambar salju dan tiga es batu. Cair dan gas bersama-sama enam.
 
-**Kunci: B.** Dari waktu dua ke tiga berkurang tiga gram. Dengan pola tetap, pada waktu satu ada tiga gram lebih banyak daripada enam, yaitu sembilan. Urutan 12,9,6,3 cocok untuk seluruh selang. Pola tetap ini aturan model, bukan laju semua penguapan nyata.
+## 96. Sulit — ID 60232
 
-## 97. Sulit
+Di buku ada tiga bagian: P memuat es dan salju; Q memuat air hujan dan embun; R memuat lambang uap. Penata ingin menuliskan “contoh wujud berbeda” di atas dua bagian yang tidak sama wujudnya. Berapa pasangan bagian yang memenuhi?
 
-Guru ingin menguji pengaruh suhu dan lebar permukaan terhadap penguapan secara TERPISAH. Pilihannya P hangat–lebar, Q sejuk–sempit, R hangat–sempit, S sejuk–lebar; jumlah awal dan lama uji sama. Satu perbandingan harus mengubah satu faktor saja. Banyak percobaan paling sedikit yang memberi pembanding untuk KEDUA faktor ialah ....
+- **A.** 1 pasangan
+- **B.** 3 pasangan
+- **C.** 2 pasangan
+- **D.** 6 pasangan
 
-A. 4 percobaan sebagai satu-satunya jumlah yang mungkin
-B. 3 percobaan, misalnya Q, R, S
-C. 2 percobaan, P dan Q
-D. 1 percobaan, P saja
+**Kunci: B.** P padat, Q cair, R gas. Semua pasangan P-Q, P-R, Q-R berbeda wujud.
 
-**Kunci: B.** Q/R berbeda suhu tetapi sama-sama sempit; Q/S berbeda lebar permukaan tetapi sama-sama sejuk. Tiga percobaan cukup memberi dua perbandingan terarah. Satu pasangan hanya dapat menguji satu faktor jika faktor lain tetap; P/Q justru berbeda pada keduanya. Empat juga dapat dipakai, tetapi bukan minimum.
+## 97. Sulit — ID 60234
 
-## 98. Sulit
+Empat keterangan singkat ialah P padat ke cair, Q cair ke gas, R gas ke cair, S cair ke padat. Buku perlu menampilkan tepat dua keterangan yang merupakan kebalikan satu sama lain. Ada berapa pasangan yang memenuhi?
 
-Pada model pengumpulan terdapat 10 gram uap air. Penampung mula-mula kosong dan hanya muat 8 gram cairan; lebihnya tertumpah ke wadah lain yang juga dicatat. Mula-mula 6 gram mengembun ke penampung, lalu 3 gram lagi mengembun. Tidak ada perubahan atau perpindahan air lain selain yang dicatat. Air di penampung, yang tertumpah, dan yang masih uap ialah ....
+- **A.** 1 pasangan
+- **B.** 2 pasangan
+- **C.** 3 pasangan
+- **D.** 4 pasangan
 
-A. 8 gram, 1 gram, 1 gram
-B. 8 gram, 2 gram, 0 gram
-C. 6 gram, 3 gram, 1 gram
-D. 9 gram, 0 gram, 1 gram
+**Kunci: B.** P dan S berlawanan arah; Q dan R berlawanan arah. Pasangan lain bukan kebalikan kedua ujung wujud.
 
-**Kunci: A.** Sembilan gram seluruhnya sudah mengembun dari sepuluh, sehingga uap tersisa satu. Penampung hanya memuat delapan dari sembilan; satu lagi masuk wadah tumpahan. Tiga bagian akhir berjumlah sepuluh, tidak menghilangkan kelebihan kapasitas dari catatan.
+## 98. Sulit — ID 60236
 
-## 99. Sulit
+Sebuah majalah memiliki 10 gambar. Enam menunjukkan air cair, empat menunjukkan air padat, dan dua dari enam gambar cair juga menunjukkan es. Apakah sepuluh gambar berbeda pasti sudah terhitung dari kedua kategori?
 
-Massa tetesan pada permukaan mula-mula tidak tercatat. Pengembunan menambah 4 gram; kemudian 3 gram air dilap. Pada akhir tersisa 5 gram tetesan. Tidak ada penambahan, penguapan, atau perpindahan lain selain yang dicatat. Air yang dilap dapat berasal dari tetesan awal atau yang baru; asalnya tidak dikenali. Massa awal dan kemungkinan massa air ASAL AWAL yang masih tertinggal ialah ....
+- **A.** Tidak; kedua kategori bertumpang tindih sehingga baru delapan gambar berbeda terhitung.
+- **B.** Ya; enam ditambah empat selalu sepuluh gambar berbeda.
+- **C.** Tidak; hanya dua gambar yang terhitung.
+- **D.** Ya; gambar dengan dua wujud dihitung sebagai dua gambar berbeda.
 
-A. awal 4 gram; seluruh 4 gram asal awal pasti masih ada
-B. awal 8 gram; asal awal yang tersisa pasti 5 gram
-C. awal 5 gram; asal awal yang tersisa pasti 2 gram
-D. awal 4 gram; asal awal yang tersisa dapat 1 sampai 4 gram
+**Kunci: A.** Dua gambar termasuk kedua kategori. Enam tambah empat kurang dua menghasilkan delapan gambar berbeda, sehingga dua gambar belum dijelaskan oleh kategori tersebut.
 
-**Kunci: D.** Untuk berakhir lima setelah ditambah empat dan dikurangi tiga, massa awal empat gram. Jika tiga yang dilap seluruhnya dari air awal, sisanya satu; jika seluruhnya dari tambahan baru, empat awal masih ada. Tanpa informasi asal air yang dilap, tidak dipastikan satu angka sisa asal awal saja.
+## 99. Sulit — ID 60238
 
-## 100. Sulit
+Delapan ilustrasi semuanya memuat air padat atau air cair atau keduanya. Lima memuat air padat; tiga hanya memuat air cair. Berapa gambar yang hanya memuat air padat jika dua dari lima gambar padat juga memuat cair?
 
-Tiga sampel hanya mengalami pencairan. P masih memiliki es pada waktu 2 dan seluruhnya cair pada 4. Q masih es pada 5 dan seluruhnya cair pada 7. R masih es pada 3 dan seluruhnya cair pada 6. Tidak ada dua sampel yang selesai bersamaan pada model ini. Urutan selesai yang sudah dapat dipastikan ialah ....
+- **A.** 2
+- **B.** 5
+- **C.** 6
+- **D.** 3
 
-A. R–P–Q sebagai satu-satunya urutan
-B. P–Q–R sebagai satu-satunya urutan
-C. P–R–Q sebagai satu-satunya urutan
-D. P sebelum Q; R masih mungkin paling awal, di antara P/Q, atau paling akhir
+**Kunci: D.** Lima gambar memuat padat, dua di antaranya juga cair. Tiga hanya padat. Hitungan tiga hanya padat, dua campuran wujud, tiga hanya cair konsisten berjumlah delapan.
 
-**Kunci: D.** P sudah selesai paling lambat empat, Q belum selesai pada lima, jadi P pasti sebelum Q. R selesai sesudah tiga hingga enam; dapat mendahului P menjelang empat, berada di tengah, atau sesudah Q yang selesai setelah lima. Selang R bertemu kedua selang lain sehingga posisinya belum tunggal.
+## 100. Sulit — ID 60240
+
+Sita menulis dua aturan: I setiap air cair sebelumnya adalah es; II setiap perubahan wujud menghasilkan zat baru. Ilustrasi pertama menunjukkan embun dari uap air, kedua menunjukkan es menjadi cair. Apa yang dapat dibuktikan oleh dua contoh ini?
+
+- **A.** Hanya aturan I benar.
+- **B.** Hanya aturan II benar.
+- **C.** Kedua aturan selalu benar.
+- **D.** Kedua aturan terlalu luas; embun bukan dari es dan pencairan tetap menghasilkan air.
+
+**Kunci: D.** Embun berasal dari uap air, bukan es pada contoh. Pencairan es tetap menghasilkan air, sehingga kedua aturan tidak berlaku umum.

@@ -1,0 +1,62 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "2a69f563ec816ae145036fe837448720d02ba7e365abb4be4010644a104fa062",
+  "questions_read": 100,
+  "questions_reauthored": 82,
+  "questions_retained": 18,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "4b2222f32f95e3ef812047841d59074210932942304b44cffbd3d4d6d0ce5509",
+  "findings": "All 100 original prompts, options, keys and explanations read individually. 18 valid items retained;82 revised for natural phrasing, actual locomotor concepts instead of generic arithmetic, gait patterns, directions, task criteria, controlled landing, teacher guidance and evidence. #63,#70,#75,#78,#91,#97,#99,#100 shift abstract path/number games to movement assessment or demonstration; #84 uses accuracy and stability rather than speed ranking; #98 retains meaningful sequence enumeration; #2 specifies alternating feet; #20 and #72 prioritize adult guidance and safe conditions. Five original pattern references retained and fourteen new diagrams checked.",
+  "images": {
+    "source_image_references": 5,
+    "kept_numbers": [
+      7,
+      19,
+      22,
+      38,
+      80
+    ],
+    "new_numbers": [
+      18,
+      31,
+      36,
+      46,
+      63,
+      64,
+      74,
+      75,
+      79,
+      84,
+      86,
+      93,
+      97,
+      100
+    ],
+    "new_source_count": 14,
+    "retained_media_sha256": "2b49500cde4b95d924da975f94bf283adc3b339e9fb3c70f6d7c0860a7ca2c64",
+    "media_source_sha256": "25b1bb0cb6a3966aa058ec04d0cf850bf48397165416980ad254de2df46f41d5",
+    "media_native_sha256": "d94d416d0c2de728c385d161c72444cba6c89f2c6261a49766559726bc51ec83",
+    "media_design_sha256": "47b40dd4365a1781c20449940611196585e9dfe5286bb28c8845ad2fda7e124d",
+    "visual_review": "Original A straight B zigzag C curve viewed; fourteen new illustrations viewed on four contact sheets: footprints, contact sequences, cue cards, phases, model distances, observation counts, label swap, evidence summaries and demonstration plans. Source and native pixels identical. All old refs kept.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/pjok.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "Earlier SD1 stage33 official guide PDF layout 774–797,1028–1056,1215–1290; original unit RESEARCH.md documents PJOK CP2025 lines11260–11285, guide printed15,26–27, NSW movement skills classification and NSW Munch & Move run/jump transcripts, SportNZ landing pp117–118. Fase A fundamental movement/body/space/effort/relationship, conceptual observation and teacher guidance. Local semester1 unit01; no clinical claims."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic locomotor forms and safe cues;30 movement observation, directions, phases, feedback;40 combined movement criteria, recordings, sequencing, evidence comparisons and selected finite models",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 82 revised and 18 retained without version change. No new questions.",
+    "Five original pattern references kept; fourteen new diagrams. No original files removed.",
+    "Written questions assess conceptual knowledge, observation and reflection, not actual motor performance or clinical health. No physical performance targets or high-risk tasks. Teacher guidance and individual readiness; diagram durations and distances are teaching models.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

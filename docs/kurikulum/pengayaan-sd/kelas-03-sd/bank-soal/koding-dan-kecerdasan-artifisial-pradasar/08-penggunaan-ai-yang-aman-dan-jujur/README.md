@@ -8,3 +8,13 @@
 6. Aturan tugas, syarat persetujuan, dan masa penggunaan dalam soal dinyatakan sebagai skenario rekaan; tidak menjadi pernyataan hukum universal atau kebijakan semua layanan AI.
 7. Tantangan memakai beberapa syarat sekaligus, versi bahan, perubahan makna, penerima berbeda, riwayat dan hasil akhir, serta minimum penutup/versi. Dua puluh empat model terpisah memeriksa kasus numerik atau terbatas; enam belas sulit lainnya memerlukan kurasi semantik.
 8. Label sulit merupakan rancangan penalaran lanjut kelas 3, belum kalibrasi psikometrik atau pengesahan penyelenggara olimpiade. Murid tidak diminta membuka akun, mengunggah informasi pribadi, atau menggunakan layanan publik sendiri.
+
+
+<!-- language-review-20261204-320 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 64 soal direvisi dan 36 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 3 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-320.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

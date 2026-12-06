@@ -1,0 +1,4422 @@
+{
+  "stage": "361",
+  "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil",
+  "headers": [
+    "mapel",
+    "kelas",
+    "tingkat",
+    "soal",
+    "a",
+    "b",
+    "c",
+    "d",
+    "kunci",
+    "bahasan",
+    "gambar",
+    "kesulitan"
+  ],
+  "source_csv_sha256": "0e92b6a20f075bed8217245ce0ee646ea80d6c43b22afdb7cf61a653f03073da",
+  "source_files": {
+    "ASAL-BUTIR.json": "4c6f240bb0f7b22d3240855f66c3830905f7b107a32d01ec8ff54a57b1d77002",
+    "VERIFIKASI.json": "7f3f032f19dd43b4102c7afd3c089ce55391599ef92181ce7fcb38018ab91a1f",
+    "review.json": "7a687ee24bd7995e73a1210a5bb6f9fad4ca367dabcbfb098a35dbc231596571",
+    "impor.csv.sha256": "1edb6ea36d6b88bb8ebd5d322ad4d1124a81a20ff6a5d394e7a3d10f390376f8",
+    "README.md": "1d709edd62d2e1ac29fdb1a9d08df16df5a33f3237acd17dd79519fcd1b56535",
+    "SOAL-DAN-PEMBAHASAN.md": "f7ab8abf0520ab986f4dc24d0152e79c5fdb55eb060bddea130d29857788f9c7",
+    "import-receipt.json": "a4d77ec9a3d5409d7064a3231cd514b74a88258b2cd022c1b1b5277b6b44c0c4",
+    "impor.csv": "0e92b6a20f075bed8217245ce0ee646ea80d6c43b22afdb7cf61a653f03073da",
+    "SHARED-LANGUAGE-20261204-297.json": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2"
+  },
+  "baseline_sha256": "268685d1d6f70f4102da5359e71cc58158a5348d724043fd3128b74143f70e28",
+  "authored_sha256": "bfc86de851d6fe78c2cc0345307dfb1a57784c761131ce75f89e8d1aa3b3852d",
+  "questions": 30,
+  "source_row_count": 100,
+  "source_row_ids": [
+    37842,
+    37844,
+    37846,
+    37848,
+    37850,
+    37852,
+    37854,
+    37856,
+    37858,
+    37860,
+    37862,
+    37864,
+    37866,
+    37868,
+    37870,
+    37872,
+    37874,
+    37876,
+    37878,
+    37880,
+    37882,
+    74780,
+    74782,
+    74784,
+    74786,
+    74788,
+    74790,
+    74792,
+    74794,
+    74796,
+    37902,
+    37904,
+    37906,
+    37908,
+    37910,
+    37912,
+    37914,
+    37916,
+    37918,
+    37920,
+    37922,
+    37924,
+    37926,
+    37928,
+    37930,
+    37932,
+    37934,
+    37936,
+    37938,
+    37940,
+    37942,
+    74798,
+    74800,
+    74802,
+    74804,
+    74806,
+    74808,
+    74810,
+    74812,
+    74814,
+    37962,
+    37964,
+    37966,
+    37968,
+    37970,
+    37972,
+    37974,
+    37976,
+    37978,
+    37980,
+    37982,
+    37984,
+    37986,
+    37988,
+    37990,
+    37992,
+    37994,
+    37996,
+    37998,
+    38000,
+    38002,
+    38004,
+    38006,
+    38008,
+    38010,
+    38012,
+    38014,
+    38016,
+    74816,
+    74818,
+    74820,
+    74822,
+    74824,
+    74826,
+    74828,
+    74830,
+    74832,
+    74834,
+    74836,
+    74838
+  ],
+  "prior_reviewed": [
+    {
+      "number": 1,
+      "id": 37842,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "80f622cfbd7d77f59853a890952997c618be80f66082caca4327a42fc5537bb4"
+    },
+    {
+      "number": 2,
+      "id": 37844,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "b929002fe547b8f626bd93ea97a91b7b712c2a5910c4f89ec05669639139f22c"
+    },
+    {
+      "number": 3,
+      "id": 37846,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "7cc35fec2a05605df247f6276c0f1b7750a053edf9e1ae67b83243ffbb41274e"
+    },
+    {
+      "number": 4,
+      "id": 37848,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "33eaf4ae6b37ea500f1b31b19a148854c48e1d119d993d30288a7f173d43b2e1"
+    },
+    {
+      "number": 5,
+      "id": 37850,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "6514a866772a48657d72efc61391bdd2a2758e7b86bb01c75c247e1cb2768a61"
+    },
+    {
+      "number": 6,
+      "id": 37852,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "9809a77e093f32e7c822cf03e09d0f0568ca9ddd9950ab91477654d1cf19aadf"
+    },
+    {
+      "number": 7,
+      "id": 37854,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "f9799f031889cb20a85440cbc1c5986a87529a915cd4c80dffe8f6d8d12552e3"
+    },
+    {
+      "number": 8,
+      "id": 37856,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "915da5fa5bcb1ce32b42484e0cdc20786d4c31094652b7f39e18a6841b5c5205"
+    },
+    {
+      "number": 9,
+      "id": 37858,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "e1a694f97571464c8495268f6654a561c48d88e7a56eb9bec166047512216041"
+    },
+    {
+      "number": 10,
+      "id": 37860,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "4982d98703e09e2d596321a80caa6822c3e80751d65e6b518e9f8e9a68de9b2b"
+    },
+    {
+      "number": 11,
+      "id": 37862,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "8df14a7375eb3da151acb2a2cbcdb9b5fb4d2fb4a232ca0d67514b9addf8313b"
+    },
+    {
+      "number": 12,
+      "id": 37864,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "9e7e99d0eecec16ee37f7e2115b7a65d5ec0792892fc7cd6682e6669cb3c819b"
+    },
+    {
+      "number": 13,
+      "id": 37866,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "9381eaff88151c541b9901362d03a7e445a2cc1b0fbe8c07b6929db5e1e84fbc"
+    },
+    {
+      "number": 14,
+      "id": 37868,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "3ee40a24a11de75dfaeeded5770284944eaaa16e7a1d4a9886bafb340a0f4fe5"
+    },
+    {
+      "number": 15,
+      "id": 37870,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "6e2ca2b6d843bb540e38720af3afec5e589efa68c7c7300e786408bfd12783ef"
+    },
+    {
+      "number": 16,
+      "id": 37872,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "10065fe832bd734a4f802770129ac2680a2975d57f16b04c44aad8d26833048f"
+    },
+    {
+      "number": 17,
+      "id": 37874,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "aec4432c6c69b7637916d56d6bb41eb5ddf6000a645255e212997a5a00058b61"
+    },
+    {
+      "number": 18,
+      "id": 37876,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "003ce3d8928ab530b986543ece0c34ad2df9e8772efc1992d41b2befdcf2b8cc"
+    },
+    {
+      "number": 19,
+      "id": 37878,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "2e6b332fed6a4e23002414dd73945d7823d6d85025d6258e66dca1abbdd8efd1"
+    },
+    {
+      "number": 20,
+      "id": 37880,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "463e8304d0f4d8fedefeb1cd402e9bee41af5ae770c58637d7d17d1d3cfe71cb"
+    },
+    {
+      "number": 21,
+      "id": 37882,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "d3331e1bd64911b8cf8f396e252457094506794a7cb8814ccd46a91233bf5f3a"
+    },
+    {
+      "number": 31,
+      "id": 37902,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "ecbd7ff1febdc71f29526ca37c3adb707966f6bd04d16d2eb629f52ab6c45c70"
+    },
+    {
+      "number": 32,
+      "id": 37904,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "455d9b3f644bd54f3b87376b6959d3def7d67c12af56f722378215e5409090c4"
+    },
+    {
+      "number": 33,
+      "id": 37906,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "247e7586a81738c58a72dcb3c73f15d96a271a5766256fdeb5a2d001c500d7b4"
+    },
+    {
+      "number": 34,
+      "id": 37908,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "b0127e3f0a922b2b4a87c660036ce0a7f3e638dc00437e22dc239a8d7a21707a"
+    },
+    {
+      "number": 35,
+      "id": 37910,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "2cbb694c41814859fb6756fb90ad1e1f191145a75e34a6db5e27ccf10b2a092c"
+    },
+    {
+      "number": 36,
+      "id": 37912,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "08b3fe1ca900f7ac3d4a0b400d099efff1e5df43f3b8261013ecdaff5f2ed8a6"
+    },
+    {
+      "number": 37,
+      "id": 37914,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "1712f99db4ba9c2461e7a68942c7f39557b38bd0c874e41ceccb7146c5addd23"
+    },
+    {
+      "number": 38,
+      "id": 37916,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "c9b19f8779c1cfa248a05ab4eab05bd9188b193e2138c23fc8f927fd2da8627e"
+    },
+    {
+      "number": 39,
+      "id": 37918,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "d5852595d68f8ba1f323caf5f55e3ba5c5f8e9d3e77bc9d8796c132a81f3ab3c"
+    },
+    {
+      "number": 40,
+      "id": 37920,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "421355b71d0488f3f967a21a7cfb5b8d1443dccb2e4eddeee35f3150c98307f5"
+    },
+    {
+      "number": 41,
+      "id": 37922,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "5f90c68e898f5a605dca59a986a86b3193ca90142e58c3206c6e2b0c65498467"
+    },
+    {
+      "number": 42,
+      "id": 37924,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "965f93024336efff429c1d9511af6f018804714d857f98c82fbc9d667dec77c8"
+    },
+    {
+      "number": 43,
+      "id": 37926,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "9ea799198d04088f87cec8ea80409d7e0487f3cca3a87472edf6bce0645b47f0"
+    },
+    {
+      "number": 44,
+      "id": 37928,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "1acf8360e84ca5bfab0950ae90e64417b84618f923317fd6892610f38bfaabde"
+    },
+    {
+      "number": 45,
+      "id": 37930,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "b79f7b19b3e39566071a8d3d23454ed4cd9285760d428eb7d25557b2163736cd"
+    },
+    {
+      "number": 46,
+      "id": 37932,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "b79e14d3ed77f7649dbf99a0457094aa3782a6fb4697f91885f5f40698a11cad"
+    },
+    {
+      "number": 47,
+      "id": 37934,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "801ac15f656c2e26581fc6eb49926d78310f88220cda157730788ce7a9ce351e"
+    },
+    {
+      "number": 48,
+      "id": 37936,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "f659197d388d7cc58c6d7052ed59699d5af88965b7455b59cdab06fa639972b6"
+    },
+    {
+      "number": 49,
+      "id": 37938,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "f00dbc14522e9e1519a50b92e1194b88752a48aeb558967a8ea2e58d64d146ae"
+    },
+    {
+      "number": 50,
+      "id": 37940,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "c0b52457dfd1f60f4302c2953d7c013c769c064bb817dd81b9dd6e41db2496cc"
+    },
+    {
+      "number": 51,
+      "id": 37942,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "ba06ffe3e4692e68e598927a244a21320c74f161e12896228c4e2035d5fb8d41"
+    },
+    {
+      "number": 61,
+      "id": 37962,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "2a0c4c520026d3897eda49a55845ef0f0765d236cf91856b365c691000b7cf61"
+    },
+    {
+      "number": 62,
+      "id": 37964,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "bb75fb7166ec398c4ff4e82b3bd58e401804f91cfdfdc24c38af64dc380e3e3b"
+    },
+    {
+      "number": 63,
+      "id": 37966,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "1119aa4e53e3a9a44300ab955d9c98552ae486a74e1f7093d167edb9fc377b80"
+    },
+    {
+      "number": 64,
+      "id": 37968,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "8e7a626d7ad598593fc1f55fbc9c84077e8618e8a778167c02fbca7c23852d74"
+    },
+    {
+      "number": 65,
+      "id": 37970,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "974123fc77e41e7308e59eac6fe598bab5a21ddb3b208285f1bea47018ecaad0"
+    },
+    {
+      "number": 66,
+      "id": 37972,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "642da64bdb1ac984be1ab8bb609fd596eede34f7384c9a879bb95886e5345115"
+    },
+    {
+      "number": 67,
+      "id": 37974,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "af22b9bc457e1c3ab98127c854e9111a49878d60f69f7d254fe9deca369d70f9"
+    },
+    {
+      "number": 68,
+      "id": 37976,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "acc29604a43ba0fd8a281de537486cf5013f9081f42bc9094e5fc50ecaecec97"
+    },
+    {
+      "number": 69,
+      "id": 37978,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "7f479f5d68274090e4502e6c1695b948caa740e469f25a326e71ebf4c3a75a86"
+    },
+    {
+      "number": 70,
+      "id": 37980,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "4b97932722ae0187447c77e2f0f6f9a383da9b0c501332782c4ebc2eed38f45b"
+    },
+    {
+      "number": 71,
+      "id": 37982,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "97e96252bf9a926375ad79c9c1180fd34ee2a91a0ae11103b3c46f2ad5b8f17f"
+    },
+    {
+      "number": 72,
+      "id": 37984,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "6a83d42edfb9e16157f8210db04c34f62df275339441ad004ae8e5c575588681"
+    },
+    {
+      "number": 73,
+      "id": 37986,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "4ecf3d5a90638d5752c16d8792146399536140e6d858e8e908e8b295c6ffd5f5"
+    },
+    {
+      "number": 74,
+      "id": 37988,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "d98cd70a35062cba6b162eb229657b27de073fadf23ee5a3355078277c2f5b74"
+    },
+    {
+      "number": 75,
+      "id": 37990,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "2effbc21ebfe3fc43594d9e6dbf3f5691a389172fc034efeef790a997d731afd"
+    },
+    {
+      "number": 76,
+      "id": 37992,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "72bb8d70c53c52d05290b2bc10377c950544e659fa5b26bc9d7bf0b3b1507cab"
+    },
+    {
+      "number": 77,
+      "id": 37994,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "e78e8a16a68ee9b36348b980ad4ee4c1f86c6f634a50f5101b79d61e5c877377"
+    },
+    {
+      "number": 78,
+      "id": 37996,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "062150894dd60495070a2a01d35cc4ff9f03824c37033a1339e8b6d57eeae579"
+    },
+    {
+      "number": 79,
+      "id": 37998,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "ddd440e068fc303ea41079ebe4caae43e1e306716db6cb7d8a8e4c4fed29d690"
+    },
+    {
+      "number": 80,
+      "id": 38000,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "737af2474a29e8813c3410905bf0445f8875a1616359177a1b45a733410be555"
+    },
+    {
+      "number": 81,
+      "id": 38002,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "81c5fc704d8c3bc7dd0109b6187b1acebb79bd21b99e9e81db1e19ebbb9fa00d"
+    },
+    {
+      "number": 82,
+      "id": 38004,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "9b6579e7631782cb25821ad5130bac7a04effe2e1285b06cdf2764341169af98"
+    },
+    {
+      "number": 83,
+      "id": 38006,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "a4ddd72504f683b105594805b2f58fc069f4ab7449302b690971d69e360eb2d4"
+    },
+    {
+      "number": 84,
+      "id": 38008,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "1",
+      "fingerprint": "1237e3b4be1e2e69e03120b2fd8cc7833473e528fc32dfcc7e54153731b06ab9"
+    },
+    {
+      "number": 85,
+      "id": 38010,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "4a08f6e8bca8bc974f97cb77b3e73c1621404a9c671ab469e96f485034006990"
+    },
+    {
+      "number": 86,
+      "id": 38012,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "99681911a31d130bfe5573f7d90ee49894e8dce999e23fd37ce2df1b3562767c"
+    },
+    {
+      "number": 87,
+      "id": 38014,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "c7f7786a0fc2470e3d88ad95434991e7ad76c25d6c544b013cd4891032533f6b"
+    },
+    {
+      "number": 88,
+      "id": 38016,
+      "stage": "297",
+      "plan_sha256": "b1f8e410cac04593a44d80b8487fffff4b0472351be3144e6568cccdbe8224f1",
+      "shared_receipt_sha256": "99c314db190c2f2cf8fc6f0f6e931b929ce82ab84c8867ffa90fc551b24d24f2",
+      "version": "2",
+      "fingerprint": "52fec46fe05d99d895a38466bd9acf04be5cc253942fdad41abb25fd88b46106"
+    }
+  ],
+  "prior_proof_sha256": "3a2ed03a0f9881ff04f42e3e3ee11b429c28909cc59d7e5358cbf8bbb7566036",
+  "retained_media_sha256": "1e90b05c47c214e1efe88d9d65dcf76575c443267d826aed51b3fc547b512dc0",
+  "entries": [
+    {
+      "id": 74780,
+      "number": 22,
+      "action": "revise",
+      "competency": "Faktor yang diuji",
+      "old": {
+        "id": "74780",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kelompok ingin membandingkan pertumbuhan kecambah pada dua jumlah air. Hal yang sengaja dibedakan ialah ....",
+        "explanation": "Pertanyaan menempatkan jumlah air sebagai faktor yang diuji. Faktor lain ditata sebanding agar hubungan hasil lebih mudah ditelaah.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "d1c7156603de4d936debf48cc0b098be9c53cac901c162411e4093b1071e21ca",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "299114",
+            "question_id": "74780",
+            "option_text": "jumlah air yang diberikan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "299116",
+            "question_id": "74780",
+            "option_text": "warna tabel",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299118",
+            "question_id": "74780",
+            "option_text": "semua jenis tanaman sekaligus",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299120",
+            "question_id": "74780",
+            "option_text": "nama kelompok",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74780",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74780",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74780",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74780",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Dalam model percobaan, dua lembar kertas sama ukuran diberi dua jumlah air berbeda. Peneliti hendak melihat perubahan luas bagian basah. Faktor apa yang sengaja diubah?",
+      "new_options": [
+        "Jumlah air",
+        "Jenis kertas",
+        "Ukuran lembar kertas",
+        "Luas bagian yang basah sebelum perlakuan"
+      ],
+      "new_explanation": "Jumlah air adalah faktor yang dibedakan dalam rancangan. Luas basah merupakan hasil yang akan diamati; jenis dan ukuran kertas dibuat sebanding.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74782,
+      "number": 23,
+      "action": "revise",
+      "competency": "Menentukan hasil ukur",
+      "old": {
+        "id": "74782",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dalam uji kertas menyerap air, hasil yang diamati perlu dijelaskan agar ....",
+        "explanation": "Definisi hasil membantu pengamatan sejenis. Kesepakatan cara ukur tidak menjamin semua bahan atau ulangan menghasilkan angka sama.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "cea492d90d0b406dfc2b6ab90e25a4e73221f6f42673e33aa41b79c8ab3bb0aa",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "299122",
+            "question_id": "74782",
+            "option_text": "semua kelompok mengetahui apa yang diukur atau dibandingkan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "299124",
+            "question_id": "74782",
+            "option_text": "nama bahan tak perlu dicatat",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299126",
+            "question_id": "74782",
+            "option_text": "semua hasil wajib sama",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299128",
+            "question_id": "74782",
+            "option_text": "data yang berbeda dapat dihapus",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74782",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74782",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74782",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74782",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Kelompok membandingkan dua bahan penyerap air. Catatan pertama hanya berbunyi “bahan A bagus”. Informasi hasil apa yang lebih mudah diperiksa?",
+      "new_options": [
+        "Jumlah air yang terserap dalam satuan yang sama pada waktu pengamatan yang sama.",
+        "Warna kesukaan pengamat bahan A.",
+        "Nama bahan yang paling panjang.",
+        "Pujian bahwa semua bahan sangat bagus."
+      ],
+      "new_explanation": "Ukuran yang jelas dan konsisten membantu membandingkan hasil. Kata bagus sendiri belum menjelaskan apa yang diukur.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74784,
+      "number": 24,
+      "action": "revise",
+      "competency": "Faktor pengganggu",
+      "old": {
+        "id": "74784",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua tanaman diuji, satu kacang sedikit air dan satu jagung banyak air. Untuk memisahkan pengaruh air, masalahnya ialah ....",
+        "explanation": "Air dan jenis berubah bersama. Perbandingan belum mengisolasi pengaruh jumlah air saja.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "fa75cfabd4fc5b8ad51ddf135c57414c37087ee47ab610d22e37fb66f22d1184",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "299130",
+            "question_id": "74784",
+            "option_text": "jumlah tanaman pasti terlalu banyak",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299132",
+            "question_id": "74784",
+            "option_text": "air tidak dapat memengaruhi tanaman",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299134",
+            "question_id": "74784",
+            "option_text": "jenis tanaman ikut berubah",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "299136",
+            "question_id": "74784",
+            "option_text": "warna pot selalu satu-satunya sebab",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74784",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74784",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74784",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74784",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Mobil mainan A melewati lintasan halus dengan kemiringan kecil. Mobil yang sama pada percobaan B melewati lintasan kasar dengan kemiringan besar. Apa yang menghalangi kesimpulan khusus tentang pengaruh permukaan?",
+      "new_options": [
+        "Mobil mainan yang digunakan sama.",
+        "Kedua percobaan mencatat hasil.",
+        "Kemiringan lintasan ikut berubah.",
+        "Permukaan yang diuji berbeda."
+      ],
+      "new_explanation": "Dua faktor berubah sekaligus, yaitu permukaan dan kemiringan. Perbandingan belum dapat memisahkan pengaruh permukaan saja.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74786,
+      "number": 25,
+      "action": "revise",
+      "competency": "Makna ulangan",
+      "old": {
+        "id": "74786",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Ulangan percobaan berguna untuk ....",
+        "explanation": "Ulangan memberi informasi variasi dan keterulangan. Tetap perlu cara ukur serta pencatatan yang tepat.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "a7f9e788f9f3eff8b0369452cb72c6efff03b05d131243bf79e22b41b74b639f",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "299138",
+            "question_id": "74786",
+            "option_text": "menjamin tidak pernah salah ukur",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299140",
+            "question_id": "74786",
+            "option_text": "mengubah dugaan menjadi fakta tanpa data",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299142",
+            "question_id": "74786",
+            "option_text": "memilih hanya hasil yang disukai",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299144",
+            "question_id": "74786",
+            "option_text": "melihat apakah hasil serupa atau bervariasi pada kondisi yang diperiksa",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74786",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74786",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74786",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74786",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Tiga pengukuran panjang bayangan pada kondisi yang dibuat sebanding menghasilkan 8, 9, dan 8 cm. Mengapa mencatat ketiganya berguna?",
+      "new_options": [
+        "Membuktikan nilai 9 pasti salah.",
+        "Membuktikan hasil berikutnya pasti 8.",
+        "Menjamin alat ukur tidak pernah keliru.",
+        "Menunjukkan bahwa hasil ulangan dapat sedikit berbeda."
+      ],
+      "new_explanation": "Ulangan membantu melihat variasi yang muncul. Perbedaan tetap dicatat dan dapat diperiksa lebih lanjut.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74788,
+      "number": 26,
+      "action": "revise",
+      "competency": "Merevisi dugaan",
+      "old": {
+        "id": "74788",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dugaan awal tidak cocok dengan data yang sudah diperiksa. Sikap ilmiah ialah ....",
+        "explanation": "Dugaan diuji oleh bukti. Revisi berdasarkan data merupakan bagian belajar, bukan alasan memalsukan hasil.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "119757c7c7a8cc39a71d661d793ea56cb8601be1a678e97ffe13a6c6d0ca8f5e",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "299146",
+            "question_id": "74788",
+            "option_text": "ubah angka agar cocok dugaan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299148",
+            "question_id": "74788",
+            "option_text": "mengaku semua orang lain salah",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299150",
+            "question_id": "74788",
+            "option_text": "buang catatan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299152",
+            "question_id": "74788",
+            "option_text": "tinjau dugaan dan jelaskan bukti yang membuatnya perlu diubah",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74788",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74788",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74788",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74788",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Dugaan Rina mengatakan benda P akan bergerak lebih jauh daripada Q. Pada data yang sudah diperiksa, Q justru bergerak lebih jauh. Bagaimana sikap ilmiahnya?",
+      "new_options": [
+        "Tukar nama P dan Q agar dugaan tampak benar.",
+        "Hapus hasil Q dari catatan.",
+        "Tulis dugaan saja sebagai hasil akhir.",
+        "Laporkan hasil sebenarnya dan tinjau dugaan awal."
+      ],
+      "new_explanation": "Dugaan merupakan perkiraan yang diuji. Ketika bukti berbeda, dugaan dapat diperbaiki tanpa mengubah data.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74790,
+      "number": 27,
+      "action": "revise",
+      "competency": "Kondisi pembanding",
+      "old": {
+        "id": "74790",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua wadah pada uji penguapan mempunyai mulut sama lebar. Ini membantu menjaga ....",
+        "explanation": "Lebar permukaan dapat berkaitan dengan penguapan. Menyamakan satu faktor membantu, tetapi kondisi lain juga perlu diperhatikan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "7aca710075ac47d6c6872633ccdcf7c5f27e354c3eaac2cede0de18a4a10e803",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "299154",
+            "question_id": "74790",
+            "option_text": "jumlah ulangan menjadi nol",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299156",
+            "question_id": "74790",
+            "option_text": "semua cuaca menjadi identik",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299158",
+            "question_id": "74790",
+            "option_text": "hasil pasti sama",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299160",
+            "question_id": "74790",
+            "option_text": "salah satu kondisi pembanding tetap sebanding",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74790",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74790",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74790",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74790",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Kelompok membandingkan jumlah air yang berkurang dari dua wadah pada waktu yang sama. Wadah berbeda bentuk tetapi luas permukaan air dibuat sama. Mengapa kesamaan luas itu berguna?",
+      "new_options": [
+        "Agar jumlah air yang berkurang pasti identik.",
+        "Agar waktu pengamatan tidak perlu dicatat.",
+        "Agar suhu kedua wadah tidak mungkin berbeda.",
+        "Agar kondisi permukaan yang bersentuhan dengan udara sebanding."
+      ],
+      "new_explanation": "Luas permukaan merupakan salah satu faktor yang dapat memengaruhi penguapan. Menyamakan luas membantu perbandingan, tetapi tidak menjamin seluruh kondisi atau hasil sama.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74792,
+      "number": 28,
+      "action": "revise",
+      "competency": "Tinggi awal dan perubahan",
+      "old": {
+        "id": "74792",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Catatan “tanaman A lebih tinggi” masih perlu informasi waktu karena ....",
+        "explanation": "Tinggi pada satu saat berbeda dari perubahan selama selang tertentu. Waktu dan acuan awal membantu menafsirkan ukuran.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "9ba8d4937c687292f2286276fcbfb7ae2c667cd002a174caa2dc54c5eae75466",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "299162",
+            "question_id": "74792",
+            "option_text": "tinggi awal dan lama pengamatan dapat memengaruhi perbandingan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "299164",
+            "question_id": "74792",
+            "option_text": "waktu tidak pernah penting",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299166",
+            "question_id": "74792",
+            "option_text": "semua tanaman tumbuh sama cepat",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299168",
+            "question_id": "74792",
+            "option_text": "tinggi pasti sama dengan pertambahan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74792",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74792",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74792",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74792",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Satu tanaman dalam catatan guru lebih tinggi daripada tanaman lainnya pada akhir pengamatan. Apakah pasti tanaman itu bertambah tinggi lebih banyak?",
+      "new_options": [
+        "Belum tentu; perlu tinggi awal dan lama pengamatan.",
+        "Ya, nilai akhir selalu sama dengan pertambahan.",
+        "Ya, karena semua tanaman pasti bermula sama tinggi.",
+        "Tidak, karena tinggi tanaman tidak dapat berubah."
+      ],
+      "new_explanation": "Pertambahan merupakan tinggi akhir dikurangi tinggi awal. Untuk membandingkan pertumbuhan pada selang yang sama, lama pengamatan juga dibaca.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74794,
+      "number": 29,
+      "action": "revise",
+      "competency": "Pengamatan aman",
+      "old": {
+        "id": "74794",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Percobaan tidak dilakukan dengan memanaskan benda tanpa pendamping. Jika alat aman tidak tersedia, pilihan yang sesuai ialah ....",
+        "explanation": "Belajar membaca bukti dapat memakai data/simulasi. Tidak perlu mengambil risiko untuk memenuhi kegiatan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "15f91efd86c75214834a4b3de4350ed23eac0d7e18e8a5cf860ccbce158f54db",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "299170",
+            "question_id": "74794",
+            "option_text": "mencoba api sendiri",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299172",
+            "question_id": "74794",
+            "option_text": "gunakan data atau simulasi yang disediakan guru",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "299174",
+            "question_id": "74794",
+            "option_text": "menyentuh benda panas agar tahu",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299176",
+            "question_id": "74794",
+            "option_text": "membuang semua pertanyaan ilmiah",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74794",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74794",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74794",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74794",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Guru hendak membahas perubahan benda akibat panas. Alat demonstrasi yang aman belum tersedia. Bagaimana murid tetap bisa mempelajari hasil penyelidikan?",
+      "new_options": [
+        "Abaikan seluruh data dan tulis dugaan sebagai hasil.",
+        "Gunakan data, gambar, atau simulasi yang disiapkan guru.",
+        "Anggap percobaan sudah dilakukan meski belum.",
+        "Gunakan hasil dari teman tanpa memeriksa apakah pertanyaannya sama."
+      ],
+      "new_explanation": "Bukti sekunder seperti data atau simulasi dapat digunakan untuk belajar dengan aman, tanpa melakukan sendiri kegiatan yang tidak tersedia perlengkapannya.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74796,
+      "number": 30,
+      "action": "revise",
+      "competency": "Metode dan catatan",
+      "old": {
+        "id": "74796",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Rencana percobaan perlu mencatat bahan dan langkah agar ....",
+        "explanation": "Metode memberi jejak hubungan proses dan hasil. Ia tidak menentukan selera atau mengubah data dengan sendirinya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "e62a630f137b445a5dbe51f97cb53894c2a0b60c3044fa2c6f9c424ea1212d8a",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "299178",
+            "question_id": "74796",
+            "option_text": "angka hasil menjadi lebih besar",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299180",
+            "question_id": "74796",
+            "option_text": "orang lain dapat memahami serta meninjau cara memperoleh hasil",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "299182",
+            "question_id": "74796",
+            "option_text": "semua orang wajib menyukai dugaan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299184",
+            "question_id": "74796",
+            "option_text": "judul otomatis benar",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74796",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74796",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74796",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74796",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Dua kelompok mendapat hasil berbeda saat menguji daya serap tisu. Kelompok pertama mencatat bahan, ukuran, waktu, dan cara ukur; kelompok kedua hanya mencatat hasil akhir. Catatan mana membantu meninjau sebab perbedaan?",
+      "new_options": [
+        "Catatan kedua karena angka akhir sudah cukup menjelaskan metode.",
+        "Catatan kelompok pertama karena langkah dan kondisi dapat diperiksa.",
+        "Keduanya sama lengkap karena berasal dari dua kelompok.",
+        "Catatan kedua karena metode tidak berpengaruh pada hasil."
+      ],
+      "new_explanation": "Rincian kondisi dan cara ukur memungkinkan pemeriksa melihat apakah percobaan dibandingkan secara sebanding.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74798,
+      "number": 52,
+      "action": "revise",
+      "competency": "Perlakuan konsisten",
+      "old": {
+        "id": "74798",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua kelompok menguji kain A/B dengan jumlah air sama, tetapi A diperas dan B tidak sebelum ditimbang. Kesimpulan kemampuan menyerap belum adil karena ....",
+        "explanation": "Air yang tersisa dipengaruhi proses memeras. Metode sesudah penyerapan perlu sebanding bila hendak membandingkan hasil dengan tujuan itu.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "87c1b98248e66a5313f51c5862ccac94ee3a08ff469112ec0c4cfd2e0657348a",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "299186",
+            "question_id": "74798",
+            "option_text": "jumlah air sama selalu salah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299188",
+            "question_id": "74798",
+            "option_text": "nama kain berbeda",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299190",
+            "question_id": "74798",
+            "option_text": "penimbangan tidak memberi informasi apa pun",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299192",
+            "question_id": "74798",
+            "option_text": "perlakuan setelah menyerap berbeda",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74798",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74798",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74798",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74798",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Dalam contoh data uji kain, kedua kain direndam dengan jumlah air sama. Setelah diangkat, kain A ditimbang langsung, kain B ditimbang setelah diperas. Mengapa hasil tersebut belum dapat langsung dipakai membandingkan daya serap?",
+      "new_options": [
+        "Jenis kain merupakan faktor yang diuji.",
+        "Kedua kain menerima air dalam jumlah sama.",
+        "Kedua kain ditimbang.",
+        "Cara penanganan sebelum pengukuran berbeda."
+      ],
+      "new_explanation": "Pemerasan memengaruhi jumlah air yang tersisa pada kain. Penanganan sebelum pengukuran harus mengikuti metode yang sama untuk perbandingan yang dituju.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74800,
+      "number": 53,
+      "action": "revise",
+      "competency": "Variabel terkontrol",
+      "old": {
+        "id": "74800",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "P dan Q memakai jenis kecambah, umur awal, cahaya dan pot sama. Air P 10/Q 20 satuan tiap hari selama waktu sama. Yang terutama diuji menurut rancangan ialah ....",
+        "explanation": "Rancangan mempertahankan beberapa kondisi sambil membedakan air. Hasil tetap perlu dicatat; rancangan saja belum memberi jawabannya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "f2475b05d52d5456419d7053c049074b6212eb2afaf9132c290204fca984dd8b",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "299194",
+            "question_id": "74800",
+            "option_text": "perbedaan jumlah air",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "299196",
+            "question_id": "74800",
+            "option_text": "nama penyiram",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299198",
+            "question_id": "74800",
+            "option_text": "warna pot",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299200",
+            "question_id": "74800",
+            "option_text": "perbedaan semua jenis tanaman",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74800",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74800",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74800",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74800",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Rancangan menguji waktu perjalanan mobil mainan pada dua jenis permukaan. Mobil, panjang lintasan, cara pelepasan, dan kemiringan dibuat sama. Faktor apa yang diuji?",
+      "new_options": [
+        "Jenis permukaan lintasan",
+        "Panjang lintasan",
+        "Jenis mobil mainan",
+        "Cara melepas mobil"
+      ],
+      "new_explanation": "Hanya permukaan sengaja dibedakan. Variabel lain dijaga sebanding, sedangkan waktu perjalanan menjadi hasil yang diukur.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74802,
+      "number": 54,
+      "action": "revise",
+      "competency": "Variasi bukti",
+      "old": {
+        "id": "74802",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Percobaan sekali menghasilkan A 8/B 6. Ulangan berikut A 5/B 7 pada kondisi yang dicatat sama. Laporan yang tepat ialah ....",
+        "explanation": "Urutan berganti pada dua ulangan. Melaporkan keduanya menjaga bukti, lalu metode serta variasi dapat ditinjau tanpa memilih hasil favorit.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "5452158604ceb401e625c58b350da20c2bee77018260b72b60f6f5c3f9b465cc",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "299202",
+            "question_id": "74802",
+            "option_text": "B selalu lebih besar",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299204",
+            "question_id": "74802",
+            "option_text": "hapus ulangan yang tidak cocok",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299206",
+            "question_id": "74802",
+            "option_text": "A selalu lebih besar",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299208",
+            "question_id": "74802",
+            "option_text": "hasil belum konsisten urutannya, tampilkan kedua ulangan dan periksa variasi/metode",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74802",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74802",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74802",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74802",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Uji pertama menunjukkan kertas A menyerap 6 satuan dan B 4. Uji kedua pada kondisi yang dicatat sama menunjukkan A 5 dan B 7. Laporan apa yang tepat?",
+      "new_options": [
+        "A selalu lebih banyak karena uji pertama bernilai enam.",
+        "B selalu lebih banyak karena uji kedua bernilai tujuh.",
+        "Hapus kedua hasil karena tidak sama.",
+        "A lebih banyak pada uji pertama, B pada uji kedua; perlu meninjau variasi dan metode."
+      ],
+      "new_explanation": "Urutan hasil berubah antarpengamatan. Bukti yang ada belum mendukung pernyataan bahwa bahan tertentu selalu menyerap lebih banyak.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74804,
+      "number": 55,
+      "action": "revise",
+      "competency": "Perubahan, bukan nilai akhir",
+      "old": {
+        "id": "74804",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sebelum membandingkan pertambahan, P awal 3 akhir 9 dan Q awal 6 akhir 10. Yang bertambah lebih banyak ialah ....",
+        "explanation": "Perubahan dihitung akhir kurang awal, bukan angka akhir saja. P 9−3=6 dan Q 10−6=4.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "92b01976b6750fa803940cd72ade680bdda2d8ddf14a13fd9d0b124c174a2b2a",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "299210",
+            "question_id": "74804",
+            "option_text": "Q karena akhir 10 lebih tinggi",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299212",
+            "question_id": "74804",
+            "option_text": "keduanya sama",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299214",
+            "question_id": "74804",
+            "option_text": "P bertambah 9, Q 10",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299216",
+            "question_id": "74804",
+            "option_text": "P bertambah 6, Q 4",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74804",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74804",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74804",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74804",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Pada contoh catatan tinggi tanaman, P awal 4 cm dan akhir 11 cm. Q awal 7 cm dan akhir 13 cm pada selang waktu sama. Mana yang bertambah lebih besar?",
+      "new_options": [
+        "Q bertambah 13 cm, P 11 cm.",
+        "P bertambah 4 cm, Q 7 cm.",
+        "Keduanya bertambah 2 cm.",
+        "P bertambah 7 cm, Q 6 cm."
+      ],
+      "new_explanation": "Perubahan P 11−4=7, Q 13−7=6. Tinggi akhir Q lebih besar, tetapi pertambahan P lebih besar.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74806,
+      "number": 56,
+      "action": "revise",
+      "competency": "Mencatat rentang",
+      "old": {
+        "id": "74806",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Satu alat ukur memberi angka 20,20,21 pada tiga ulangan. Catatan yang paling tepat ialah ....",
+        "explanation": "Variasi yang benar-benar tercatat perlu dipertahankan. Tidak ada bukti untuk menghapus 21 atau mengklaim hasil selalu tunggal.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "784a2e5e8bc69e6ffef0015b155a0d97cb0604c178980456d86bddd2b560856e",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "299218",
+            "question_id": "74806",
+            "option_text": "angka 21 pasti salah tanpa cek",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299220",
+            "question_id": "74806",
+            "option_text": "hasil teramati 20–21 pada ulangan ini, bukan selalu tepat 20",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "299222",
+            "question_id": "74806",
+            "option_text": "alat tidak memberikan data apa pun",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299224",
+            "question_id": "74806",
+            "option_text": "semua tepat 20",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74806",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74806",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74806",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74806",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Empat pengukuran menghasilkan 12, 13, 12, dan 14 cm. Bagaimana merangkum hasil tanpa menghapus variasi?",
+      "new_options": [
+        "Hasil selalu tepat 12 cm.",
+        "Hasil yang diamati berada pada 12–14 cm, dengan seluruh empat nilai tetap dicatat.",
+        "Nilai 13 dan 14 pasti salah.",
+        "Hanya 14 cm perlu dicatat."
+      ],
+      "new_explanation": "Empat nilai memiliki minimum 12 dan maksimum 14. Rentang merangkum variasi, sedangkan data asli tetap penting untuk pemeriksaan.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74808,
+      "number": 57,
+      "action": "revise",
+      "competency": "Memisahkan faktor",
+      "old": {
+        "id": "74808",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua gelas air diletakkan di ruang berbeda: satu hangat berangin, satu sejuk tenang. Untuk memisahkan pengaruh angin, perlu ....",
+        "explanation": "Dua faktor berubah. Rancangan lebih terarah menjaga suhu sambil membedakan angin, tanpa menyatakan pengaruh sudah terbukti sebelum uji.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "757f538a502c8dc4a19d94e0d511b67edc83ae33135770fbc4fd7cb91d7d7926",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "299226",
+            "question_id": "74808",
+            "option_text": "ganti gelas dan suhu sekaligus",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299228",
+            "question_id": "74808",
+            "option_text": "bandingkan keadaan angin berbeda pada suhu serta kondisi lain sebanding",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "299230",
+            "question_id": "74808",
+            "option_text": "pertahankan semua perbedaan lalu klaim angin saja",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299232",
+            "question_id": "74808",
+            "option_text": "mengukur judul tabel",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74808",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74808",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74808",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74808",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Dalam data penguapan, wadah A berada di tempat hangat tenang, B di tempat sejuk berangin. Kelompok hendak menelaah pengaruh angin pada kondisi sejuk. Pembanding mana yang membantu?",
+      "new_options": [
+        "Wadah hangat tanpa angin dengan bentuk berbeda dari B.",
+        "Wadah sejuk tanpa angin dengan kondisi lain sebanding B.",
+        "Wadah berangin pada suhu lain dan waktu berbeda.",
+        "Wadah kosong tanpa pengamatan air."
+      ],
+      "new_explanation": "Bandingkan kondisi sejuk berangin dengan sejuk tenang sambil menjaga kondisi lain. Perbedaan yang disengaja ialah angin.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74810,
+      "number": 58,
+      "action": "revise",
+      "competency": "Ringkasan tidak selektif",
+      "old": {
+        "id": "74810",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Guru menyediakan tiga ulangan tiap bahan. Petugas hanya menulis hasil tertinggi. Kekurangannya ialah ....",
+        "explanation": "Nilai tertinggi dapat dicatat sebagai salah satu ringkasan, tetapi bukan pengganti seluruh hasil bila tujuan melihat variasi dan kecenderungan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "21f3a031a52735a3555736d0a81d3d5b784cc431c5568a3cdf3186e9bb03e43d",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "299234",
+            "question_id": "74810",
+            "option_text": "semua angka harus dibuang",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299236",
+            "question_id": "74810",
+            "option_text": "variasi serta hasil lain disembunyikan sehingga ringkasan terbatas",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "299238",
+            "question_id": "74810",
+            "option_text": "tiga ulangan otomatis identik",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299240",
+            "question_id": "74810",
+            "option_text": "hasil tertinggi selalu salah",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74810",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74810",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74810",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74810",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Tiga pengukuran jarak mobil A adalah 4, 6, 8 cm. Petugas hanya menampilkan 8 cm dan menyebut hasil itu mewakili semua uji. Apa kelemahannya?",
+      "new_options": [
+        "Nilai 8 pasti tidak pernah terjadi.",
+        "Nilai tertinggi tidak menggambarkan dua hasil lain dan variasi jarak.",
+        "Semua pengukuran harus langsung dianggap salah.",
+        "Jumlah pengukuran menjadi empat."
+      ],
+      "new_explanation": "Nilai 8 benar sebagai maksimum jika catatan benar, tetapi hasil lain 4 dan 6 serta rentang keseluruhan juga diperlukan untuk memahami ulangan.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74812,
+      "number": 59,
+      "action": "revise",
+      "competency": "Menguji alat",
+      "old": {
+        "id": "74812",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Hasil ukur menurun setelah alat diganti, tetapi bahan dan waktu juga berubah. Langkah berikut yang membantu ialah ....",
+        "explanation": "Pembanding yang sesuai membantu membedakan pengaruh alat dari perubahan bahan serta waktu yang terjadi bersama.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "4f7319b7ea265578468a796f72d2223ab6efe735a099ab389bea1c5a62e19129",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "299242",
+            "question_id": "74812",
+            "option_text": "anggap waktu tidak berpengaruh tanpa bukti",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299244",
+            "question_id": "74812",
+            "option_text": "ubah data lama agar sama",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299246",
+            "question_id": "74812",
+            "option_text": "nyatakan alat baru pasti lebih baik",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299248",
+            "question_id": "74812",
+            "option_text": "uji alat lama/baru pada acuan yang sama dengan kondisi sebanding",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74812",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74812",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74812",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74812",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Dua alat ukur menghasilkan angka berbeda pada hari berbeda dan benda yang berbeda. Apa cara yang lebih tepat untuk membandingkan hasil kedua alat?",
+      "new_options": [
+        "Bandingkan alat satu pada benda kecil dan alat dua pada benda besar.",
+        "Ubah satu angka agar alat terlihat sama.",
+        "Pilih alat dengan warna yang lebih disukai.",
+        "Gunakan benda acuan yang sama dengan kondisi pengukuran sebanding."
+      ],
+      "new_explanation": "Benda serta kondisi yang sama membantu mengurangi faktor pengganggu. Perbedaan hasil alat dapat ditinjau tanpa perubahan objek sekaligus.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74814,
+      "number": 60,
+      "action": "revise",
+      "competency": "Definisi perlakuan",
+      "old": {
+        "id": "74814",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Rencana menyebut “air secukupnya” tanpa ukuran, sementara yang diteliti jumlah air. Yang perlu diperjelas ialah ....",
+        "explanation": "Faktor yang diuji harus dapat dilacak. Istilah umum tanpa ukuran/waktu dapat menghasilkan perlakuan berbeda yang tidak tercatat.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "cc7b14caac89597a63fc0555918bb5ec1e5233c4745532b5491c2fe90df140fd",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "299250",
+            "question_id": "74814",
+            "option_text": "nama semua pot saja",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299252",
+            "question_id": "74814",
+            "option_text": "warna catatan saja",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299254",
+            "question_id": "74814",
+            "option_text": "berapa jumlah dan kapan diberikan pada setiap kelompok",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "299256",
+            "question_id": "74814",
+            "option_text": "kesimpulan ditulis lebih dulu",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74814",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "74814",
+            "subject_id": "40",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "74814",
+            "subject_id": "40",
+            "grade_id": "8",
+            "difficulty": "basic",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_6"
+          },
+          {
+            "question_id": "74814",
+            "subject_id": "5",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "ipa",
+            "subject_name": "IPA / Sains",
+            "subject_status": "active",
+            "grade": "smp_7"
+          }
+        ]
+      },
+      "new_prompt": "Rencana percobaan kertas menulis “beri air sedikit” dan “beri air banyak” tanpa ukuran. Apa yang perlu ditambahkan?",
+      "new_options": [
+        "Hiasan yang berbeda pada dua lembar kertas.",
+        "Kesimpulan yang ditentukan sebelum hasil ada.",
+        "Jumlah air dalam satuan yang sama untuk setiap perlakuan dan waktu pengamatan.",
+        "Nama setiap anggota keluarga pengamat."
+      ],
+      "new_explanation": "Ukuran dan waktu yang jelas membuat perlakuan dapat diperiksa serta dibandingkan. Kata sedikit dan banyak saja belum menentukan besaran.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74816,
+      "number": 89,
+      "action": "revise",
+      "competency": "Perbandingan faktorial",
+      "old": {
+        "id": "74816",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat uji rekaan: P air 10/cahaya terang, Q air 20/terang, R air 20/redup, S air 10/redup. Dua pasangan untuk menelaah air pada dua keadaan cahaya ialah ....",
+        "explanation": "P-Q menjaga terang, S-R menjaga redup; masing-masing membedakan air. P-S/Q-R menguji cahaya, bukan air.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "4eba416c8a0c20000d9c7c555e5c304d2109e68bbeabd033b64dff6a7bdbf5c8",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299258",
+            "question_id": "74816",
+            "option_text": "P–Q dan Q–R",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299260",
+            "question_id": "74816",
+            "option_text": "P–S dan Q–R",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299262",
+            "question_id": "74816",
+            "option_text": "P–Q dan S–R",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "299264",
+            "question_id": "74816",
+            "option_text": "P–R dan Q–S",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74816",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Empat kondisi model uji kertas: P jenis A/ruang kering, Q jenis B/kering, R jenis B/lembap, S jenis A/lembap. Dua pasangan mana menelaah pengaruh jenis kertas pada masing-masing kondisi ruang tanpa mengubah kelembapan?",
+      "new_options": [
+        "P–S dan Q–R",
+        "P–Q dan Q–R",
+        "P–Q dan S–R",
+        "P–R dan Q–S"
+      ],
+      "new_explanation": "P-Q berbeda jenis tetapi sama kering. S-R berbeda jenis tetapi sama lembap. Pasangan lain membandingkan kelembapan atau mengubah kedua faktor.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74818,
+      "number": 90,
+      "action": "revise",
+      "competency": "Ulangan sebanding",
+      "old": {
+        "id": "74818",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Enam kecambah sejenis tersedia. Rancangan meminta dua jumlah air dengan tiga ulangan tiap jumlah, umur awal dan tempat sebanding. Pembagian yang memenuhi ialah ....",
+        "explanation": "Kunci memenuhi dua perlakuan dan ulangan setara pada jenis yang sama. Mengulang catatan individu yang sama tidak menciptakan individu mandiri baru.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "51731cca52252bc78918f01d686e9798fcda990646a2ffefa8d738402fa70354",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299266",
+            "question_id": "74818",
+            "option_text": "tiga kecambah tiap jumlah air dengan perlakuan lain dicatat sama",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "299268",
+            "question_id": "74818",
+            "option_text": "satu tanaman dipakai seolah enam individu mandiri",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299270",
+            "question_id": "74818",
+            "option_text": "lima pada air 10 dan satu pada air 20 lalu menyebut ulangan setara",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299272",
+            "question_id": "74818",
+            "option_text": "tiga kacang dan tiga jagung sekaligus mengganti air",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74818",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Ada delapan benda uji identik. Rancangan meminta dua perlakuan berbeda dan empat ulangan mandiri untuk tiap perlakuan. Dua benda sudah terlanjur digunakan pada masing-masing perlakuan. Berapa benda baru perlu diberikan pada masing-masing perlakuan?",
+      "new_options": [
+        "2 untuk perlakuan pertama dan 2 untuk kedua.",
+        "4 untuk perlakuan pertama dan 0 untuk kedua.",
+        "3 untuk pertama dan 1 untuk kedua.",
+        "0 untuk keduanya karena sudah ada empat hasil total."
+      ],
+      "new_explanation": "Tiap perlakuan baru memiliki dua ulangan, sehingga kurang dua dari target empat. Empat benda tersisa dibagi dua untuk masing-masing.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74820,
+      "number": 91,
+      "action": "revise",
+      "competency": "Pertambahan pada uji",
+      "old": {
+        "id": "74820",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "P awal 2 akhir 8, Q 5 akhir 10, R 4 akhir 9. Rancangan menilai pertambahan, bukan tinggi akhir. Urutan yang didukung ialah ....",
+        "explanation": "Pertambahan P 6,Q 5,R 5. Tinggi akhir Q terbesar tidak membuat pertambahannya terbesar. Kesamaan dua perubahan juga tidak berarti semua ukuran awal/akhir sama.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "f8ff0c0470bf9be3a24598c10ad7a4ed5bf017c15bf2e60e693c1dc5503fd680",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299274",
+            "question_id": "74820",
+            "option_text": "P 6, Q/R 5 sama",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "299276",
+            "question_id": "74820",
+            "option_text": "R 5, Q 6, P 8",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299278",
+            "question_id": "74820",
+            "option_text": "Q 10, R 9, P 8",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299280",
+            "question_id": "74820",
+            "option_text": "P/Q/R sama",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74820",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Empat hasil perkembangan panjang benda dalam simulasi: P awal 2 akhir 7, Q awal 4 akhir 8, R awal 3 akhir 9, S awal 6 akhir 10. Selang waktu sama. Urutan dari pertambahan terbesar sampai terkecil ialah ...",
+      "new_options": [
+        "R, P, lalu Q dan S sama",
+        "S, R, Q, P",
+        "P, R, S, Q",
+        "Q dan S, P, R"
+      ],
+      "new_explanation": "Pertambahan P 5, Q 4, R 6, S 4. Urutannya R, P, kemudian Q dan S yang sama.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74822,
+      "number": 92,
+      "action": "revise",
+      "competency": "Dugaan yang dapat dibedakan",
+      "old": {
+        "id": "74822",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua dugaan: X bahan A selalu menyerap lebih banyak dari B; Y hasil bergantung kondisi tempat. Satu uji A>B di ruang kering cocok keduanya. Uji lanjutan yang lebih membedakan ialah ....",
+        "explanation": "Satu hasil belum memisahkan dua dugaan. Kondisi lain yang terarah dapat mencari apakah urutan bertahan atau berubah, sambil tetap memeriksa metode.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "e3ca2aeffc4a5652f40ca39c23389b81eed8bf00cc9b21ac139062465e2ec0dc",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299282",
+            "question_id": "74822",
+            "option_text": "ukur warna meja",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299284",
+            "question_id": "74822",
+            "option_text": "pilih nama bahan lebih panjang",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299286",
+            "question_id": "74822",
+            "option_text": "bandingkan A/B pada kondisi lain yang ditetapkan dengan metode sebanding",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "299288",
+            "question_id": "74822",
+            "option_text": "ulang salin angka yang sama sebagai data baru",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74822",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dugaan X mengatakan kertas A selalu menyerap lebih banyak dari B pada semua kondisi yang sedang dipertimbangkan. Y mengatakan urutan daya serap dapat berubah antara ruang kering dan lembap. Uji kering menunjukkan A lebih banyak. Hasil uji lembap mana membantah X sekaligus sesuai Y?",
+      "new_options": [
+        "A lebih banyak daripada B pada uji lembap.",
+        "Nama kertas berubah, tetapi tidak ada hasil ukur.",
+        "B menyerap lebih banyak daripada A pada uji lembap dengan metode sebanding.",
+        "Hasil uji kering disalin kembali tanpa uji lembap."
+      ],
+      "new_explanation": "B lebih banyak pada kondisi lembap berlawanan dengan klaim selalu A lebih banyak. Hasil tersebut sesuai dugaan perubahan urutan, dengan batas pada kondisi uji yang diperiksa.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74824,
+      "number": 93,
+      "action": "revise",
+      "competency": "Total dan ukuran sampel",
+      "old": {
+        "id": "74824",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Percobaan P memakai 1 tanaman dan Q 4. Total tinggi P 8,Q 20. Mengatakan Q lebih baik hanya karena totalnya lebih besar ....",
+        "explanation": "Total dipengaruhi jumlah individu. Rata-rata Q 5 dan P 8 berbeda dari urutan total; untuk pertumbuhan masih perlu tinggi awal serta informasi tiap individu.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "298de4bc662a2bc4f71d5f1fdea05e4109c0f3f9e989f1d6dc8ea0a57d80f3b3",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299290",
+            "question_id": "74824",
+            "option_text": "pasti benar karena 20>8",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299292",
+            "question_id": "74824",
+            "option_text": "mengabaikan banyak individu; bandingkan ukuran sesuai tujuan dan tampilkan variasinya",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "299294",
+            "question_id": "74824",
+            "option_text": "berarti P tidak tumbuh",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299296",
+            "question_id": "74824",
+            "option_text": "berarti semua Q setinggi 20",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74824",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada model uji jarak, kelompok P melakukan dua ulangan dengan total 18 cm, Q empat ulangan dengan total 28 cm. Mana laporan yang benar tentang total dan rata-rata?",
+      "new_options": [
+        "P mempunyai total lebih besar dan rata-rata lebih besar.",
+        "Q mempunyai total lebih besar, tetapi rata-rata P 9 cm lebih besar daripada Q 7 cm.",
+        "Q lebih besar pada kedua ukuran karena 28 lebih dari 18.",
+        "Kedua rata-rata sama karena jumlah ulangan berbeda."
+      ],
+      "new_explanation": "P rata-rata 18÷2=9, Q 28÷4=7. Membandingkan total tanpa banyak ulangan dapat memberikan urutan berbeda dari rata-rata.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74826,
+      "number": 94,
+      "action": "revise",
+      "competency": "Jadwal pemeriksaan",
+      "old": {
+        "id": "74826",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Rencana uji memerlukan A menyiapkan bahan 2 menit, B memeriksa alat 3 serentak, lalu C pengukuran 4 sesudah keduanya. Total minimum ialah ....",
+        "explanation": "A/B selesai paling lambat menit 3, C empat menit menjadi 7. Menjumlah semua durasi menjadi 9 mengabaikan dua pekerjaan yang boleh serentak.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "2f9e58ecf473b6c7fa19e1825cbc62730b46c1c4e91fdecf92f0f1aa68e426e7",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299298",
+            "question_id": "74826",
+            "option_text": "6 menit",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299300",
+            "question_id": "74826",
+            "option_text": "5 menit",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299302",
+            "question_id": "74826",
+            "option_text": "9 menit",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299304",
+            "question_id": "74826",
+            "option_text": "7 menit",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74826",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Kelompok menyiapkan bahan selama 3 menit dan mengecek alat selama 4 menit secara bersamaan oleh dua petugas. Pengukuran baru dimulai setelah keduanya selesai, berlangsung 5 menit. Pencatatan akhir satu menit sesudah pengukuran. Berapa waktu minimum seluruh rangkaian?",
+      "new_options": [
+        "9 menit",
+        "12 menit",
+        "13 menit",
+        "10 menit"
+      ],
+      "new_explanation": "Persiapan dan pengecekan selesai bersama paling lambat menit 4. Pengukuran sampai menit 9, pencatatan sampai menit 10.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74828,
+      "number": 95,
+      "action": "revise",
+      "competency": "Rentang ulangan",
+      "old": {
+        "id": "74828",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga catatan hasil P 4,6,8; Q 5,6,7; R 6,6,6. Ketiganya total 18. Jika kriteria hasil paling konsisten pada tiga ulangan ini ialah rentang terkecil, yang dipilih ialah ....",
+        "explanation": "Rentang P 4,Q 2,R 0. Jumlah sama tidak menyamakan variasi. Kesimpulan dibatasi tiga ulangan yang diberikan, bukan jaminan semua uji mendatang.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "ee94a5adc0e833b49cdab250e2f1b94df8de8a13e60c32519508b14a5a90e2ce",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299306",
+            "question_id": "74828",
+            "option_text": "semua sama karena total sama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299308",
+            "question_id": "74828",
+            "option_text": "R, rentang 0",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "299310",
+            "question_id": "74828",
+            "option_text": "P, rentang 4",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299312",
+            "question_id": "74828",
+            "option_text": "Q, rentang 2",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74828",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga bahan menunjukkan hasil P 5, 7, 9; Q 6, 7, 8; R 4, 8, 9. Ketiganya memiliki jumlah yang sama. Jika kriteria konsistensi adalah selisih nilai tertinggi dan terendah paling kecil, mana terpilih?",
+      "new_options": [
+        "P, dengan rentang 4",
+        "Q, dengan rentang 2",
+        "R, dengan rentang 5",
+        "Ketiganya memiliki rentang sama"
+      ],
+      "new_explanation": "Rentang P 9−5=4, Q 8−6=2, R 9−4=5. Q memiliki variasi rentang paling kecil pada tiga catatan ini.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74830,
+      "number": 96,
+      "action": "revise",
+      "competency": "Catatan metode lengkap",
+      "old": {
+        "id": "74830",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat kebutuhan metode: jumlah air, waktu, jenis, hasil. Kartu A air/waktu, B waktu/jenis, C jenis/hasil, D hasil/air. Minimum kartu dan pasangan cukup ialah ....",
+        "explanation": "Satu kartu hanya dua kebutuhan. A-C dan B-D menutup keempatnya, sedangkan pasangan lain kehilangan satu meski mempunyai tiga informasi.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "a90c87dd4a2a5ef2f243b2bf9e905b74b10b5cd52f9c29b65b61dc5670b2fbb9",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299314",
+            "question_id": "74830",
+            "option_text": "tiga; tidak ada dua cukup",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299316",
+            "question_id": "74830",
+            "option_text": "satu; A saja",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299318",
+            "question_id": "74830",
+            "option_text": "dua; A–C atau B–D",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "299320",
+            "question_id": "74830",
+            "option_text": "dua; A–B saja",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74830",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Laporan harus mencatat bahan, jumlah, lama, dan hasil. Kartu A memuat bahan/jumlah; B jumlah/lama; C lama/hasil; D bahan/hasil. Kartu C terkena air dan tidak dapat dibaca. Dua kartu mana masih mencakup seluruh informasi?",
+      "new_options": [
+        "A dan B",
+        "A dan D",
+        "B dan D",
+        "Tidak ada pasangan"
+      ],
+      "new_explanation": "B memuat jumlah dan lama, D bahan dan hasil. A-B tidak memiliki hasil; A-D tidak memiliki lama. B-D mencakup empat unsur.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74832,
+      "number": 97,
+      "action": "revise",
+      "competency": "Satuan tidak seragam",
+      "old": {
+        "id": "74832",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua kelompok menggunakan label “satu sendok”, tetapi ukuran sendok berbeda. Mereka menyatakan jumlah air sama. Koreksi yang tepat ialah ....",
+        "explanation": "Kesamaan kata belum memastikan besaran setara. Faktor air yang dikatakan tetap perlu bukti ukuran yang sebanding.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "a36a7921f3743969a4f2748e73b891f7201b809a06186f4109415704454bca78",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299322",
+            "question_id": "74832",
+            "option_text": "samakan ukuran atau ukur volume yang benar-benar diberikan; nama satuan alat belum cukup",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "299324",
+            "question_id": "74832",
+            "option_text": "semua sendok selalu sama",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299326",
+            "question_id": "74832",
+            "option_text": "hapus angka hasil",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299328",
+            "question_id": "74832",
+            "option_text": "ganti nama tanaman",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74832",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada dua uji, catatan menyatakan “dua cangkir air”. Cangkir P berisi 100 mL saat penuh dan Q 150 mL. Keduanya diisi penuh dua kali. Apakah jumlah air sama?",
+      "new_options": [
+        "Tidak; P 200 mL, Q 300 mL, sehingga perlu ukuran volume sebanding.",
+        "Ya; keduanya dituang dua kali.",
+        "Ya; P dan Q sama-sama 250 mL.",
+        "Tidak; P 100 mL, Q 150 mL karena dua cangkir dihitung satu."
+      ],
+      "new_explanation": "Dua cangkir P setara 2×100=200 mL, sedangkan Q 2×150=300 mL. Nama satuan alat tidak menjamin volume sama.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74834,
+      "number": 98,
+      "action": "revise",
+      "competency": "Kejujuran pengulangan",
+      "old": {
+        "id": "74834",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga dari lima hasil cocok dugaan, dua tidak. Petugas ingin melaporkan lima cocok dengan mengulang tiga catatan pertama. Penilaian tepat ialah ....",
+        "explanation": "Pengulangan salinan bukan uji tambahan dan tidak boleh menggantikan hasil berbeda. Bukti dipertahankan walau dugaan perlu direvisi.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "14ca2b7e7e4749af9a3215f6655f29b1799c9ac1d7db40b4cc8f1edfedc128b2",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299330",
+            "question_id": "74834",
+            "option_text": "itu mengubah bukti; tampilkan semua ulangan dan telusuri penyebab perbedaan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "299332",
+            "question_id": "74834",
+            "option_text": "data yang tak cocok pasti bukan hasil",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299334",
+            "question_id": "74834",
+            "option_text": "boleh jika dugaan masuk akal",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299336",
+            "question_id": "74834",
+            "option_text": "boleh karena sebagian besar cocok",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74834",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Laporan uji mencatat lima hasil: empat sesuai dugaan dan satu tidak. Seorang anggota ingin mengganti hasil kelima dengan salinan hasil pertama. Apa yang seharusnya dilakukan?",
+      "new_options": [
+        "Pertahankan kelima hasil asli dan periksa alasan perbedaan jika diperlukan.",
+        "Ganti hasil kelima agar semua dugaan terlihat benar.",
+        "Laporkan hanya empat hasil tanpa menjelaskan yang dikeluarkan.",
+        "Anggap salinan hasil pertama merupakan ulangan baru."
+      ],
+      "new_explanation": "Salinan bukan percobaan mandiri. Hasil yang tidak sesuai dugaan tetap merupakan bukti selama belum ditetapkan keliru berdasarkan pemeriksaan.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74836,
+      "number": 99,
+      "action": "revise",
+      "competency": "Faktor pengganggu",
+      "old": {
+        "id": "74836",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Uji baru mengubah cahaya, air, dan jenis pot sekaligus. Hasil membaik. Kesimpulan serta tindak lanjut paling teliti ialah ....",
+        "explanation": "Hasil memang berbeda, tetapi tiga faktor berubah bersama. Perbandingan yang menjaga faktor lain membantu menelaah masing-masing, tanpa menghapus data perbaikan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "5d3ed728cf6103574c0ab50d1721def9fe622539f8312c7c990de0a66e91a531",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299338",
+            "question_id": "74836",
+            "option_text": "air pasti tidak berpengaruh",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299340",
+            "question_id": "74836",
+            "option_text": "cahaya pasti satu-satunya sebab",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "299342",
+            "question_id": "74836",
+            "option_text": "pot pasti satu-satunya sebab",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299344",
+            "question_id": "74836",
+            "option_text": "gabungan kondisi berkaitan dengan perbaikan; uji terarah diperlukan untuk memisahkan pengaruh tiap perubahan",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74836",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dalam dua model lintasan, hasil jarak berubah setelah kelompok sekaligus mengubah jenis permukaan, kemiringan, dan jenis mobil mainan. Bagaimana menilai klaim “permukaan pasti satu-satunya penyebab”?",
+      "new_options": [
+        "Terbukti karena jarak memang berubah.",
+        "Mustahil permukaan berpengaruh karena mobil juga berbeda.",
+        "Terbukti jika kelompok mengganti judul laporan.",
+        "Belum terbukti; tiga faktor berubah, sehingga perlu perbandingan yang hanya membedakan permukaan."
+      ],
+      "new_explanation": "Perubahan hasil berkaitan dengan gabungan kondisi yang diuji. Untuk memeriksa satu faktor, kondisi pembanding lain perlu sebanding.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    },
+    {
+      "id": 74838,
+      "number": 100,
+      "action": "revise",
+      "competency": "Laju pertambahan",
+      "old": {
+        "id": "74838",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Rancangan tertulis sama, tetapi uji pertama hari 1 selama 2 hari, kedua hari 3 selama 4 hari. Hasil akhir berbeda. Sebelum membandingkan laju pertumbuhan, perlu ....",
+        "explanation": "Pertumbuhan selama selang berbeda tidak langsung menunjukkan laju yang sama atau berbeda. Acuan awal serta waktu diperlukan untuk ukuran perubahan yang sesuai.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/pengayaan-sains-olimpiade-ipa/01-rancangan-percobaan-yang-adil; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:38",
+        "updated_at": "2026-11-18 10:22:38",
+        "answer_key": null,
+        "fingerprint": "b8e63d29a434bb1f5e43e3dab34cdf20e5757f299bb4928bfd516872ba47d7fe",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "299346",
+            "question_id": "74838",
+            "option_text": "anggap lama pengamatan selalu tidak relevan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "299348",
+            "question_id": "74838",
+            "option_text": "perhatikan tinggi awal dan selang waktu, bukan akhir saja",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "299350",
+            "question_id": "74838",
+            "option_text": "pilih hasil akhir terbesar sebagai laju pasti",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "299352",
+            "question_id": "74838",
+            "option_text": "ubah jumlah hari agar tampak sama",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "74838",
+            "subject_id": "40",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "pengayaan-sains-olimpiade-ipa",
+            "subject_name": "Pengayaan Sains Olimpiade IPA",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Catatan model pertumbuhan P menunjukkan 4 cm menjadi 10 cm dalam 3 hari. Q 5 cm menjadi 13 cm dalam 4 hari. Jika dibandingkan rata-rata pertambahan per hari, mana yang benar?",
+      "new_options": [
+        "Q lebih cepat karena tinggi akhirnya 13 cm.",
+        "Sama, masing-masing 2 cm per hari.",
+        "P lebih cepat karena pengamatannya 3 hari.",
+        "Q bertambah 8 cm per hari dan P 6 cm per hari."
+      ],
+      "new_explanation": "Pertambahan P 6 cm dalam 3 hari, yaitu 2 cm per hari. Q 8 cm dalam 4 hari, juga 2 cm per hari. Tinggi akhir dan total pertambahan berbeda dari laju rata-rata.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural scientific reasoning, controlled comparisons, measurements, variation, evidence, safe supervised alternatives, and bounded data models; ID and tier preserved."
+    }
+  ],
+  "alias_sources": [
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-06-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-metode-penyelidikan-dan-evaluasi-bukti",
+      "source_csv_sha256": "756e4c16a171de6dfa793e0a352ebe75dc36e4d065e92dfb9d24115e73801882",
+      "source_files": {
+        "KURASI.json": "f987dd5a24983565262aa57f038e654628600d5b723ebce53cc9e10491b49ad4",
+        "AUTHORING.json": "7a1ec276b11587894154c6412544a16a42f5d81d0cc4e5d3733b564f66e2e6e3",
+        "ASAL-BUTIR.json": "bf636d60867ac15d7e243307cbb89893a0717ea2ee154648695fdbe5b542076d",
+        "review.json": "fe879568476506a4aacea241e72914ab2e6fe890c669471fdc1044e6bcb6d792",
+        "impor.csv.sha256": "fb2a1cfa7af24d78907a2643966899afb9072c3767f4efb96a4bc6e456b4b287",
+        "README.md": "286b7a55e1b35ec6009c3735ef04a859ad4015ede633c53fddf77f2eb93dbb61",
+        "SOAL-DAN-PEMBAHASAN.md": "3c2c13aa4d8ed1376066517103396802fd0b16cc95dbd0421ccd776151926ea1",
+        "import-receipt.json": "102be33a0b7f19a313718608df9684646bd316ed69699c85ce7431d2bb8f99ae",
+        "impor.csv": "756e4c16a171de6dfa793e0a352ebe75dc36e4d065e92dfb9d24115e73801882",
+        "SHARED-LANGUAGE-20261204-297.json": "ffa7045a2d238c7a536a7eeabd9c2a95c631e34d36852ec7e4d8db20a1b6ac59"
+      },
+      "staged_csv": "ALIASES/000/impor.csv",
+      "staged_csv_sha256": "d52ca61f5103697a7ca9b84cd952f1c6316f9a68e27aa8eed2f4650edf66ffcb",
+      "rows": 100,
+      "row_ids": [
+        37842,
+        37844,
+        37846,
+        37848,
+        37850,
+        37852,
+        37854,
+        37856,
+        37858,
+        37860,
+        37862,
+        37864,
+        37866,
+        37868,
+        37870,
+        37872,
+        37874,
+        37876,
+        37878,
+        37880,
+        37882,
+        74780,
+        74782,
+        74784,
+        74786,
+        74788,
+        74790,
+        74792,
+        74794,
+        74796,
+        37902,
+        37904,
+        37906,
+        37908,
+        37910,
+        37912,
+        37914,
+        37916,
+        37918,
+        37920,
+        37922,
+        37924,
+        37926,
+        37928,
+        37930,
+        37932,
+        37934,
+        37936,
+        37938,
+        37940,
+        37942,
+        74798,
+        74800,
+        74802,
+        74804,
+        74806,
+        74808,
+        74810,
+        74812,
+        74814,
+        101229,
+        101230,
+        101231,
+        101232,
+        101233,
+        101234,
+        101235,
+        101236,
+        101237,
+        101238,
+        101239,
+        101240,
+        101241,
+        101242,
+        101243,
+        101244,
+        101245,
+        101246,
+        101247,
+        101248,
+        101249,
+        101250,
+        101251,
+        101252,
+        101253,
+        101254,
+        101255,
+        101256,
+        101257,
+        101258,
+        101259,
+        101260,
+        101261,
+        101262,
+        101263,
+        101264,
+        101265,
+        101266,
+        101267,
+        101268
+      ],
+      "hits": [
+        {
+          "number": 22,
+          "id": 74780
+        },
+        {
+          "number": 23,
+          "id": 74782
+        },
+        {
+          "number": 24,
+          "id": 74784
+        },
+        {
+          "number": 25,
+          "id": 74786
+        },
+        {
+          "number": 26,
+          "id": 74788
+        },
+        {
+          "number": 27,
+          "id": 74790
+        },
+        {
+          "number": 28,
+          "id": 74792
+        },
+        {
+          "number": 29,
+          "id": 74794
+        },
+        {
+          "number": 30,
+          "id": 74796
+        },
+        {
+          "number": 52,
+          "id": 74798
+        },
+        {
+          "number": 53,
+          "id": 74800
+        },
+        {
+          "number": 54,
+          "id": 74802
+        },
+        {
+          "number": 55,
+          "id": 74804
+        },
+        {
+          "number": 56,
+          "id": 74806
+        },
+        {
+          "number": 57,
+          "id": 74808
+        },
+        {
+          "number": 58,
+          "id": 74810
+        },
+        {
+          "number": 59,
+          "id": 74812
+        },
+        {
+          "number": 60,
+          "id": 74814
+        }
+      ]
+    },
+    {
+      "folder": "docs/kurikulum/pengayaan-sd/kelas-05-sd/bank-soal/pengayaan-sains-olimpiade-ipa/01-mengukur-mengendalikan-variabel-dan-ketidakpastian",
+      "source_csv_sha256": "48a0c4692a61520e1733c6ec90c2bbf4ceedfeff809344c781f557df938999e2",
+      "source_files": {
+        "KURASI.json": "0f5582c2c07610e642ae0c949e19ce561d07f34ca81448ff3e6b95a086a23d16",
+        "AUTHORING.json": "4aef179e577fb149066e63a526294de6aae13abe3c0592b5dcb067b3104b1a70",
+        "ASAL-BUTIR.json": "8774aeb978729fe2d6bd2b437b1d3b320a68ad0a79e5022b955d7453ba14a5d2",
+        "review.json": "4eb945d1ee4257d7cdcabb78b830209c95be2e13e9c506e9664c1c7d783ca7b2",
+        "impor.csv.sha256": "8098dc868e1bdea67841f7384be66fd18d18620eb79a783f78b3ba6607ce6739",
+        "README.md": "54745496f06f14a4f5c92422e78581f633ce24f9df6e2db93b3d5289a49fd32f",
+        "SOAL-DAN-PEMBAHASAN.md": "975c5af7e59118b3c69b3427cbafc350cc895df348c3892fe690de3c79ed6fc3",
+        "import-receipt.json": "dfcf0d645a1ceb3008cbe15d72b341ecd7c651af3aa7e6cedf772465bae054cf",
+        "impor.csv": "48a0c4692a61520e1733c6ec90c2bbf4ceedfeff809344c781f557df938999e2",
+        "SHARED-LANGUAGE-20261204-297.json": "df043d6fed8253e3f92b4b8d80ea0c776366cd8e5a1de86f682f5b0aaea0042d"
+      },
+      "staged_csv": "ALIASES/001/impor.csv",
+      "staged_csv_sha256": "c39bc3cae0337aa093a318734c6e2f14e974ab15ccff05aafe6deb873fa14e1b",
+      "rows": 100,
+      "row_ids": [
+        37842,
+        37844,
+        37846,
+        37848,
+        37850,
+        37852,
+        37854,
+        37856,
+        37858,
+        37860,
+        37862,
+        37864,
+        37866,
+        37868,
+        37870,
+        37872,
+        37874,
+        37876,
+        37878,
+        37880,
+        37882,
+        74780,
+        74782,
+        74784,
+        74786,
+        74788,
+        74790,
+        74792,
+        74794,
+        74796,
+        37902,
+        37904,
+        37906,
+        37908,
+        37910,
+        37912,
+        37914,
+        37916,
+        37918,
+        37920,
+        37922,
+        37924,
+        37926,
+        37928,
+        37930,
+        37932,
+        37934,
+        37936,
+        37938,
+        37940,
+        37942,
+        74798,
+        74800,
+        74802,
+        74804,
+        74806,
+        74808,
+        74810,
+        74812,
+        74814,
+        89164,
+        89166,
+        89168,
+        89170,
+        89172,
+        89174,
+        89176,
+        89178,
+        89180,
+        89182,
+        89184,
+        89186,
+        89188,
+        89190,
+        89192,
+        89194,
+        89196,
+        89198,
+        89200,
+        89202,
+        89204,
+        89206,
+        89208,
+        89210,
+        89212,
+        89214,
+        89216,
+        89218,
+        89220,
+        89222,
+        89224,
+        89226,
+        89228,
+        89230,
+        89232,
+        89234,
+        89236,
+        89238,
+        89240,
+        89242
+      ],
+      "hits": [
+        {
+          "number": 22,
+          "id": 74780
+        },
+        {
+          "number": 23,
+          "id": 74782
+        },
+        {
+          "number": 24,
+          "id": 74784
+        },
+        {
+          "number": 25,
+          "id": 74786
+        },
+        {
+          "number": 26,
+          "id": 74788
+        },
+        {
+          "number": 27,
+          "id": 74790
+        },
+        {
+          "number": 28,
+          "id": 74792
+        },
+        {
+          "number": 29,
+          "id": 74794
+        },
+        {
+          "number": 30,
+          "id": 74796
+        },
+        {
+          "number": 52,
+          "id": 74798
+        },
+        {
+          "number": 53,
+          "id": 74800
+        },
+        {
+          "number": 54,
+          "id": 74802
+        },
+        {
+          "number": 55,
+          "id": 74804
+        },
+        {
+          "number": 56,
+          "id": 74806
+        },
+        {
+          "number": 57,
+          "id": 74808
+        },
+        {
+          "number": 58,
+          "id": 74810
+        },
+        {
+          "number": 59,
+          "id": 74812
+        },
+        {
+          "number": 60,
+          "id": 74814
+        }
+      ]
+    },
+    {
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/ipa/01-hakikat-sains-dan-keselamatan-laboratorium",
+      "source_csv_sha256": "ab9db7c5964376b10164610579faea583aaa5e42caa4cc21caa20a5f6c668f37",
+      "source_files": {
+        "KURASI.json": "1c9589bd4b4fc0e1978b1eb3f4ac6b8bd6cbdb8d460a48ffd7b0a28509db049d",
+        "AUTHORING.json": "2e374101897ca00106a46efae8917b62358a8c717bf3eadc3dd35cd597a6d4b7",
+        "ASAL-BUTIR.json": "42982c3201edbe33a132f191af765e455c9cad7eb8f2e62e8c0eb6c079edc3ee",
+        "review.json": "6615eb6cebf46c9b2ca938713eb023d4a19699acf6709eae981704d6bc3e9312",
+        "impor.csv.sha256": "057657bebdfa398aee55b70f00663a52030eaf4c4574c73f6d1ca3f40dbb767b",
+        "README.md": "65812fe01e48172844204cd50787a807aa255be81b1afec9ed8c901d9f6cb4f1",
+        "SOAL-DAN-PEMBAHASAN.md": "170f230be230b1813ad417261c8c075d866e933300993e6a1d1ebbf531bdeed2",
+        "import-receipt.json": "caa49fb784dc045ea33babfc7ca48794158b425249b13aaf01e73d487d3dff70",
+        "impor.csv": "ab9db7c5964376b10164610579faea583aaa5e42caa4cc21caa20a5f6c668f37",
+        "SHARED-LANGUAGE-20261204-297.json": "e1433d4a981f1b5bda0afdf381bdc73f15fd7050affdc0572a99d3bb0017fc82"
+      },
+      "staged_csv": "ALIASES/002/impor.csv",
+      "staged_csv_sha256": "7ea3c7f4bda5a1f39353c0a17ad4f0b867eb95a73f54560751eb96bd13891f20",
+      "rows": 100,
+      "row_ids": [
+        37862,
+        37864,
+        37866,
+        37868,
+        37870,
+        37882,
+        74780,
+        74782,
+        74784,
+        74786,
+        74788,
+        74790,
+        74792,
+        74794,
+        74796,
+        104270,
+        104271,
+        104272,
+        104273,
+        104274,
+        104275,
+        104276,
+        104277,
+        104278,
+        104279,
+        104280,
+        104281,
+        104282,
+        104283,
+        104284,
+        37912,
+        37914,
+        37916,
+        37918,
+        37920,
+        37942,
+        74798,
+        74800,
+        74802,
+        74804,
+        104285,
+        104286,
+        104287,
+        104288,
+        104289,
+        104290,
+        104291,
+        104292,
+        104293,
+        104294,
+        104295,
+        104296,
+        104297,
+        104298,
+        104299,
+        104300,
+        104301,
+        104302,
+        104303,
+        104304,
+        104305,
+        104306,
+        104307,
+        104308,
+        104309,
+        104310,
+        104311,
+        104312,
+        104313,
+        104314,
+        104315,
+        104316,
+        104317,
+        104318,
+        104319,
+        104320,
+        104321,
+        104322,
+        104323,
+        104324,
+        104325,
+        104326,
+        104327,
+        104328,
+        104329,
+        104330,
+        104331,
+        104332,
+        104333,
+        104334,
+        104335,
+        104336,
+        104337,
+        104338,
+        104339,
+        104340,
+        104341,
+        104342,
+        104343,
+        104344
+      ],
+      "hits": [
+        {
+          "number": 7,
+          "id": 74780
+        },
+        {
+          "number": 8,
+          "id": 74782
+        },
+        {
+          "number": 9,
+          "id": 74784
+        },
+        {
+          "number": 10,
+          "id": 74786
+        },
+        {
+          "number": 11,
+          "id": 74788
+        },
+        {
+          "number": 12,
+          "id": 74790
+        },
+        {
+          "number": 13,
+          "id": 74792
+        },
+        {
+          "number": 14,
+          "id": 74794
+        },
+        {
+          "number": 15,
+          "id": 74796
+        },
+        {
+          "number": 37,
+          "id": 74798
+        },
+        {
+          "number": 38,
+          "id": 74800
+        },
+        {
+          "number": 39,
+          "id": 74802
+        },
+        {
+          "number": 40,
+          "id": 74804
+        }
+      ]
+    },
+    {
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/ipa/02-pengukuran-serta-ketidakpastian",
+      "source_csv_sha256": "29933616fa1d629ec4937873241e274b4c72fb0489697537ac1d607bb2199075",
+      "source_files": {
+        "KURASI.json": "111ebe230132c10c1b05f3cdbca51145562713b581b413bdbd7e0b44733fc712",
+        "AUTHORING.json": "4246ed91a25fb2ef64137f9fc53954aafe1009f59636220444fb90c456ad8349",
+        "ASAL-BUTIR.json": "045a223f7904fff8c18d2d6a53268da00dcdfe6a68dc7ab559e9d17d49a46c82",
+        "review.json": "bc4314ebd028e5b55d32e6c200c068362d8a92addbb1a49b7c08ae9818f446fa",
+        "impor.csv.sha256": "0cef0b52cf94631cb10d6f27ef30d8c2ce29c7844861b229e54d70555a8edc07",
+        "README.md": "a4ce40c8ac16e209f1bdb9772e60c17eea5fbb0cb416184670cc8a91bca159b6",
+        "SOAL-DAN-PEMBAHASAN.md": "59bf1b14ebd547d82868984e0c39ced27cf488504507fd1b7f06969c3c0858b8",
+        "import-receipt.json": "5fc67768ad7faeb7c6101c7a93d540ae55b8366d15b22d63e29ee7a7c79ca02d",
+        "impor.csv": "29933616fa1d629ec4937873241e274b4c72fb0489697537ac1d607bb2199075",
+        "SHARED-LANGUAGE-20261204-297.json": "9454eec587a8b1d2981becf1276c44fe3a79e2f0d03e33f0a0a46d4b56c6b1aa"
+      },
+      "staged_csv": "ALIASES/003/impor.csv",
+      "staged_csv_sha256": "800e285094419090add33e6f7bf24cd3797da1cd080e530201ff4b6a47552690",
+      "rows": 100,
+      "row_ids": [
+        37842,
+        37844,
+        37846,
+        37848,
+        37850,
+        37852,
+        37854,
+        37856,
+        37858,
+        37860,
+        37872,
+        37874,
+        37876,
+        37878,
+        37880,
+        104345,
+        104346,
+        104347,
+        104348,
+        104349,
+        104350,
+        104351,
+        104352,
+        104353,
+        104354,
+        104355,
+        104356,
+        104357,
+        104358,
+        104359,
+        37902,
+        37904,
+        37906,
+        37908,
+        37910,
+        37922,
+        37924,
+        37926,
+        37928,
+        37930,
+        37932,
+        37934,
+        37936,
+        37938,
+        37940,
+        74806,
+        74808,
+        74810,
+        74812,
+        74814,
+        104360,
+        104361,
+        104362,
+        104363,
+        104364,
+        104365,
+        104366,
+        104367,
+        104368,
+        104369,
+        104370,
+        104371,
+        104372,
+        104373,
+        104374,
+        104375,
+        104376,
+        104377,
+        104378,
+        104379,
+        104380,
+        104381,
+        104382,
+        104383,
+        104384,
+        104385,
+        104386,
+        104387,
+        104388,
+        104389,
+        104390,
+        104391,
+        104392,
+        104393,
+        104394,
+        104395,
+        104396,
+        104397,
+        104398,
+        104399,
+        104400,
+        104401,
+        104402,
+        104403,
+        104404,
+        104405,
+        104406,
+        104407,
+        104408,
+        104409
+      ],
+      "hits": [
+        {
+          "number": 46,
+          "id": 74806
+        },
+        {
+          "number": 47,
+          "id": 74808
+        },
+        {
+          "number": 48,
+          "id": 74810
+        },
+        {
+          "number": 49,
+          "id": 74812
+        },
+        {
+          "number": 50,
+          "id": 74814
+        }
+      ]
+    }
+  ]
+}

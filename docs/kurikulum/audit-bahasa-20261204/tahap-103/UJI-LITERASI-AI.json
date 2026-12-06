@@ -1,0 +1,232 @@
+{
+  "status": "passed",
+  "count": 56,
+  "plan_sha256": "d63ca190919eaaed542ffcf608be66a9f05d4c38727338582321b3cac8fb8e2d",
+  "scope": "Selected fictional label, evidence, count, comparison, coverage and story checks",
+  "checks": {
+    "1": {
+      "answer": "Q",
+      "proof": "Q described learning patterns"
+    },
+    "3": {
+      "answer": "tidak, gambar baru segitiga tetapi perkiraan lingkaran",
+      "proof": "('t', 'c')"
+    },
+    "7": {
+      "answer": "dua",
+      "proof": "2"
+    },
+    "11": {
+      "answer": "Q",
+      "proof": "Q"
+    },
+    "15": {
+      "answer": "kelompok Q",
+      "proof": "(1, 3)"
+    },
+    "20": {
+      "answer": "tiga",
+      "proof": "3"
+    },
+    "25": {
+      "answer": "R",
+      "proof": "R"
+    },
+    "28": {
+      "answer": "tidak, semuanya menampilkan ukuran yang sama",
+      "proof": "1"
+    },
+    "30": {
+      "answer": "lima, jadi jawaban otomatis perlu dikoreksi",
+      "proof": "5"
+    },
+    "32": {
+      "answer": "gambar besar",
+      "proof": "gambar besar"
+    },
+    "35": {
+      "answer": "segitiga",
+      "proof": "segitiga"
+    },
+    "36": {
+      "answer": "bacaan menyebut dua kartu",
+      "proof": "literal source two"
+    },
+    "38": {
+      "answer": "dua",
+      "proof": "[2, 4]"
+    },
+    "41": {
+      "answer": "bagian bentuk yang terlihat",
+      "proof": "same square; cover only difference"
+    },
+    "44": {
+      "answer": "gambar merah cocok, gambar biru tidak cocok pada dua uji ini",
+      "proof": "(True, False)"
+    },
+    "47": {
+      "answer": "kartu R",
+      "proof": "R"
+    },
+    "48": {
+      "answer": "Hari Hujan",
+      "proof": "['Hari Hujan']"
+    },
+    "50": {
+      "answer": "dua",
+      "proof": "2"
+    },
+    "53": {
+      "answer": "S",
+      "proof": "S"
+    },
+    "54": {
+      "answer": "ada satu catatan perkiraan tidak cocok",
+      "proof": "1"
+    },
+    "55": {
+      "answer": "jumlah menjadi tiga",
+      "proof": "3"
+    },
+    "56": {
+      "answer": "tidak, satu dari tiga bintang diberi label kotak",
+      "proof": "[2]"
+    },
+    "59": {
+      "answer": "Bulan dan Bintang",
+      "proof": "three explicitly sea titles, one space title"
+    },
+    "60": {
+      "answer": "ketiga segitiga pada catatan uji dikenali tepat",
+      "proof": "3"
+    },
+    "61": {
+      "answer": "lingkaran kecil",
+      "proof": "lingkaran kecil"
+    },
+    "62": {
+      "answer": "catatan pertama memiliki satu perkiraan cocok lebih banyak",
+      "proof": "1"
+    },
+    "63": {
+      "answer": "segitiga biru",
+      "proof": "{('t', 'blue')}"
+    },
+    "64": {
+      "answer": "satu perkiraan sesuai, satu tidak sesuai",
+      "proof": "[2]"
+    },
+    "66": {
+      "answer": "P dan Q",
+      "proof": "['P dan Q']"
+    },
+    "67": {
+      "answer": "bertambah satu dan masih ada satu yang tidak cocok",
+      "proof": "(1, 1)"
+    },
+    "69": {
+      "answer": "R dan S",
+      "proof": "['R dan S']"
+    },
+    "70": {
+      "answer": "jumlah judul bertema laut lebih banyak, tetapi lama membaca belum diketahui",
+      "proof": "{'sea': 2, 'mountain': 1, 'space': 1}"
+    },
+    "72": {
+      "answer": "kartu 3",
+      "proof": "kartu 3"
+    },
+    "74": {
+      "answer": "Kotak dan Bintang",
+      "proof": "Kotak dan Bintang"
+    },
+    "75": {
+      "answer": "kelas B, tiga dan tiga",
+      "proof": "(True, True)"
+    },
+    "76": {
+      "answer": "lima cocok, satu bintang salah",
+      "proof": "(5, 1)"
+    },
+    "77": {
+      "answer": "segitiga merupakan jenis bentuk baru; kotak biru adalah kombinasi warna-bentuk baru dari jenis yang telah ada",
+      "proof": "({'t'}, True)"
+    },
+    "78": {
+      "answer": "kotak besar",
+      "proof": "only untested cell"
+    },
+    "79": {
+      "answer": "papan berisi dua kotak Lilo dan satu bintang Nia",
+      "proof": "(2, 1)"
+    },
+    "80": {
+      "answer": "bentuk dan latar berubah sekaligus, sehingga penyebab belum dapat dipisahkan",
+      "proof": "[1, 2]"
+    },
+    "81": {
+      "answer": "Q dan S",
+      "proof": "[2, 4]"
+    },
+    "82": {
+      "answer": "B",
+      "proof": "B"
+    },
+    "83": {
+      "answer": "Q, tiga jenis bentuk",
+      "proof": "(2, 3)"
+    },
+    "84": {
+      "answer": "model 1 lebih banyak cocok pada uji gambar kecil, hasil gambar besar belum diketahui",
+      "proof": "(4, 3, 'unknown big')"
+    },
+    "85": {
+      "answer": "dua",
+      "proof": "[2, 6]"
+    },
+    "87": {
+      "answer": "Q dan S",
+      "proof": "['Q dan S']"
+    },
+    "88": {
+      "answer": "dua bintang dan satu lingkaran",
+      "proof": "{'s': 2, 'c': 1}"
+    },
+    "89": {
+      "answer": "tiga",
+      "proof": "3"
+    },
+    "90": {
+      "answer": "P tiga, Q empat",
+      "proof": "(3, 4)"
+    },
+    "92": {
+      "answer": "pertahankan bagian Bina, ubah jumlah kotak Lino menjadi dua",
+      "proof": "[2]"
+    },
+    "93": {
+      "answer": "R",
+      "proof": "only missing reference"
+    },
+    "95": {
+      "answer": "bandingkan R dan S dengan rujukan masing-masing",
+      "proof": "{'R', 'S'}"
+    },
+    "96": {
+      "answer": "P lebih banyak cocok pada gambar kecil, Q lebih banyak cocok pada gambar besar",
+      "proof": "((3, 1), (1, 3))"
+    },
+    "97": {
+      "answer": "empat cocok dan dua tidak cocok",
+      "proof": "(4, 2)"
+    },
+    "99": {
+      "answer": "tukar posisi bintang dan lingkaran",
+      "proof": "[1, 2]"
+    },
+    "100": {
+      "answer": "empat dari lima cocok; satu gambar B diperkirakan C, jadi klaim selalu benar tidak didukung",
+      "proof": "[4]"
+    }
+  }
+}

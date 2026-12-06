@@ -1,0 +1,549 @@
+{
+  "status": "passed",
+  "count": 100,
+  "revised_reference_checks": 61,
+  "retained_editorial_records_verified": 39,
+  "plan_sha256": "022eefddcc5c7804d03d5b2437624d71e8501518ee58bc2a654aee256f3def2a",
+  "scope": "Individually checked capitalization, punctuation, word boundaries, dialogue, edits and preserved meaning and keys; retained items verified exact content and original evidence.",
+  "checks": {
+    "1": {
+      "id": 40642,
+      "answer": "R",
+      "editorial_rationale": "Rani starts with uppercase R"
+    },
+    "2": {
+      "id": 40644,
+      "answer": "huruf d pada dito menjadi D",
+      "editorial_rationale": "proper name Dito"
+    },
+    "4": {
+      "id": 40648,
+      "answer": "titik (.)",
+      "editorial_rationale": "visual declarative caption no final mark"
+    },
+    "6": {
+      "id": 40652,
+      "answer": "?",
+      "editorial_rationale": "direct question Kapan"
+    },
+    "8": {
+      "id": 40656,
+      "answer": "Sari dan Danu",
+      "editorial_rationale": "both names in image require initial capitals"
+    },
+    "9": {
+      "id": 40658,
+      "answer": "Ayah membaca koran.",
+      "editorial_rationale": "declarative, spaces and period"
+    },
+    "11": {
+      "id": 40662,
+      "answer": "H pada Hujan",
+      "editorial_rationale": "common noun medial"
+    },
+    "12": {
+      "id": 40664,
+      "answer": "Baca cerita itu.",
+      "editorial_rationale": "ceritaitu split at word boundary"
+    },
+    "13": {
+      "id": 40666,
+      "answer": "?",
+      "editorial_rationale": "direct interrogative same words"
+    },
+    "14": {
+      "id": 40668,
+      "answer": "riko",
+      "editorial_rationale": "draft name differs from Riko in source"
+    },
+    "15": {
+      "id": 40670,
+      "answer": "Aku membuat bintang.",
+      "editorial_rationale": "period after final word"
+    },
+    "17": {
+      "id": 40674,
+      "answer": "L",
+      "editorial_rationale": "name Lita upper initial"
+    },
+    "18": {
+      "id": 40676,
+      "answer": "Apa judulnya?",
+      "editorial_rationale": "question initial capital and final question mark"
+    },
+    "19": {
+      "id": 40678,
+      "answer": "cerita.",
+      "editorial_rationale": "last token after Aku membaca buku ends period"
+    },
+    "21": {
+      "id": 40682,
+      "answer": "R dan r",
+      "editorial_rationale": "same letter upper/lower"
+    },
+    "22": {
+      "id": 40684,
+      "answer": "Ibu membaca puisi.",
+      "editorial_rationale": "Ibu and membaca separate"
+    },
+    "23": {
+      "id": 40686,
+      "answer": "tanda tanya",
+      "editorial_rationale": "caption direct question siapa"
+    },
+    "26": {
+      "id": 40692,
+      "answer": "Ikan itu berenang.",
+      "editorial_rationale": "declarative fish caption"
+    },
+    "28": {
+      "id": 40696,
+      "answer": "Aku membantu Bima.",
+      "editorial_rationale": "only change b to B"
+    },
+    "29": {
+      "id": 40698,
+      "answer": "Kapan",
+      "editorial_rationale": "asks time"
+    },
+    "30": {
+      "id": 40700,
+      "answer": "Awan membaca puisi.",
+      "editorial_rationale": "Awan proper noun as subject, reads poem"
+    },
+    "31": {
+      "id": 40702,
+      "answer": "Rani melihat pelangi.",
+      "editorial_rationale": "underlined rani and ? -> Rani and ."
+    },
+    "33": {
+      "id": 40706,
+      "answer": "titik, lalu tanda tanya",
+      "editorial_rationale": "Bima statement, Nina asks"
+    },
+    "36": {
+      "id": 40712,
+      "answer": "dari adalah kata depan dan kota kata tempat",
+      "editorial_rationale": "separate preposition"
+    },
+    "37": {
+      "id": 40714,
+      "answer": "a awal apakah dan a pada adit menjadi kapital, titik menjadi ?",
+      "editorial_rationale": "Apakah Adit plus question mark"
+    },
+    "38": {
+      "id": 40716,
+      "answer": "nomor 2",
+      "editorial_rationale": "sinta only wrong name case"
+    },
+    "40": {
+      "id": 40720,
+      "answer": "Dan menjadi dan",
+      "editorial_rationale": "conjunction not proper noun"
+    },
+    "43": {
+      "id": 40726,
+      "answer": "Kami berkunjung ke Bandung.",
+      "editorial_rationale": "ke medial lowercase; city proper name"
+    },
+    "46": {
+      "id": 40732,
+      "answer": "Apakah buku itu baru?",
+      "editorial_rationale": "question retained, initial Apakah"
+    },
+    "47": {
+      "id": 40734,
+      "answer": "Siti dan Danu",
+      "editorial_rationale": "two people, dan lowercase"
+    },
+    "48": {
+      "id": 40736,
+      "answer": "Kami belajar di kelas.",
+      "editorial_rationale": "belajar and di separate; di kelas also separate"
+    },
+    "49": {
+      "id": 40738,
+      "answer": "di bawah menunjukkan tempat, jadi ditulis terpisah",
+      "editorial_rationale": "preposition"
+    },
+    "51": {
+      "id": 40742,
+      "answer": "titik sesudah tokohnya menjadi tanda tanya",
+      "editorial_rationale": "first question and second statement"
+    },
+    "52": {
+      "id": 40744,
+      "answer": "sesudah buku",
+      "editorial_rationale": "first sentence Adik reads book; Rani draws"
+    },
+    "53": {
+      "id": 40746,
+      "answer": "Damar menggambar bunga.",
+      "editorial_rationale": "name proper, common action and flowers lower"
+    },
+    "56": {
+      "id": 40752,
+      "answer": "menulis",
+      "editorial_rationale": "prefix and root one word"
+    },
+    "57": {
+      "id": 40754,
+      "answer": "Kami berjalan ke pasar.",
+      "editorial_rationale": "keep narrator and separate ke"
+    },
+    "58": {
+      "id": 40756,
+      "answer": "Beni",
+      "editorial_rationale": "name uppercase inside sentence"
+    },
+    "60": {
+      "id": 40760,
+      "answer": "satu minggu, lalu tampil pada hari Minggu",
+      "editorial_rationale": "time unit vs day name"
+    },
+    "61": {
+      "id": 40762,
+      "answer": "kedua hasil masih memiliki satu kesalahan kapital yang berbeda",
+      "editorial_rationale": "P senin Q bogor"
+    },
+    "66": {
+      "id": 40772,
+      "answer": "Kucing dan Kelinci; Kucing menyapa kelinci.",
+      "editorial_rationale": "title major words upper, dan lower; body only initial Kucing"
+    },
+    "71": {
+      "id": 40782,
+      "answer": "Kiki datang. Bima menyapa Kiki.",
+      "editorial_rationale": "first capitals both + second Kiki"
+    },
+    "72": {
+      "id": 40784,
+      "answer": "P salah pada kata hari; Q salah pada nama Selasa",
+      "editorial_rationale": "P Hari unnecessary, Q selasa must uppercase"
+    },
+    "73": {
+      "id": 40786,
+      "answer": "Kapan Sita datang? Sita datang pagi ini.",
+      "editorial_rationale": "direct question then statement"
+    },
+    "75": {
+      "id": 40790,
+      "answer": "tanda akhir kedua benar, tetapi nama pelaku pertama harus Rani dengan kapital",
+      "editorial_rationale": "editing must preserve person Rani"
+    },
+    "76": {
+      "id": 40792,
+      "answer": "koma setelah Hore dan tanda seru di akhir",
+      "editorial_rationale": "interjection separator then strong exclamation"
+    },
+    "77": {
+      "id": 40794,
+      "answer": "Lina membaca cerita. Cerita itu lucu.",
+      "editorial_rationale": "new sentence capital after period"
+    },
+    "79": {
+      "id": 40798,
+      "answer": "kapital di awal Di dan Tono pada jawaban, serta menukar kedua tanda akhir",
+      "editorial_rationale": "spaces repaired; D and T second; ? then ."
+    },
+    "81": {
+      "id": 40802,
+      "answer": "Kartu dibawa ke halaman.",
+      "editorial_rationale": "passive prefix joined; direction separated"
+    },
+    "82": {
+      "id": 40804,
+      "answer": "ejaan sudah benar, tetapi nama hari seharusnya tetap Jumat",
+      "editorial_rationale": "changed weekday without authorization"
+    },
+    "83": {
+      "id": 40806,
+      "answer": "Surabaya",
+      "editorial_rationale": "only source capitalization mismatch"
+    },
+    "85": {
+      "id": 40810,
+      "answer": "kapital awal baris 1; tanda tanya baris 2; titik baris 3",
+      "editorial_rationale": "first statement lower name; second question; third statement"
+    },
+    "86": {
+      "id": 40812,
+      "answer": "satu spasi dihapus pada di baca dan satu spasi ditambah pada dirumah",
+      "editorial_rationale": "join passive, separate place"
+    },
+    "87": {
+      "id": 40814,
+      "answer": "kapital sudah benar, tetapi tanda akhir perlu tetap tanda tanya",
+      "editorial_rationale": "Apakah question loses correct mark"
+    },
+    "88": {
+      "id": 40816,
+      "answer": "Nina membaca buku di taman.",
+      "editorial_rationale": "name action object and location with spaces"
+    },
+    "90": {
+      "id": 40820,
+      "answer": "“Aku sudah selesai,” kata Rani.",
+      "editorial_rationale": "comma before closing quote, tag lower, period"
+    },
+    "93": {
+      "id": 40826,
+      "answer": "P: Rini membaca di kelas. Q: Rini membaca di kelas.",
+      "editorial_rationale": "P lower initial and space, Q M lower and period"
+    },
+    "94": {
+      "id": 40828,
+      "answer": "Melati memerlukan kapital sebagai nama anak, tetapi bunga melati ditulis kecil.",
+      "editorial_rationale": "proper name vs flower common noun"
+    },
+    "97": {
+      "id": 40834,
+      "answer": "dibaca merupakan kata kerja pasif, di rak menunjukkan tempat",
+      "editorial_rationale": "prefix vs preposition"
+    },
+    "98": {
+      "id": 40836,
+      "answer": "Aku membantu ibuku. Terima kasih, Ibu.",
+      "editorial_rationale": "kin term with suffix lower, direct address upper with comma"
+    },
+    "99": {
+      "id": 40838,
+      "answer": "Hari Rabu, Rani membaca cerita.",
+      "editorial_rationale": "P initial Hari and Q Rabu and final period"
+    },
+    "3": {
+      "id": 40646,
+      "answer": "Siapa namamu?",
+      "editorial_rationale": "Pertanyaan langsung siapa namamu memerlukan kapital awal dan tanda tanya; satu pilihan benar, fokus tanda akhir berbeda dari pernyataan.",
+      "action": "retain"
+    },
+    "5": {
+      "id": 40650,
+      "answer": "“Dewi Lestari”",
+      "editorial_rationale": "Nama Dewi Lestari dua unsur, masing-masing harus kapital; pilihan lengkap dan kunci C.",
+      "action": "retain"
+    },
+    "7": {
+      "id": 40654,
+      "answer": "Aku pergi ke taman.",
+      "editorial_rationale": "Uji batas kata termasuk kata depan ke; A mempunyai semua spasi pada tempat yang tepat.",
+      "action": "retain"
+    },
+    "10": {
+      "id": 40660,
+      "answer": "Di mana sepatuku?",
+      "editorial_rationale": "Pertanyaan tempat sepatu memakai Di mana dan tanda tanya; D sesuai, konteks benda bukan data pribadi.",
+      "action": "retain"
+    },
+    "16": {
+      "id": 40672,
+      "answer": "Pagi ini hujan. Tanah menjadi basah.",
+      "editorial_rationale": "Dua pernyataan independen dan dua kapital awal; A saja benar, relevan latihan batas kalimat.",
+      "action": "retain"
+    },
+    "20": {
+      "id": 40680,
+      "answer": "“di meja”",
+      "editorial_rationale": "Uji langsung kata depan tempat di meja; D terpisah dan huruf kecil, spesifik bukan nama diri.",
+      "action": "retain"
+    },
+    "24": {
+      "id": 40688,
+      "answer": "“Rara”",
+      "editorial_rationale": "Nama Rara di tengah kalimat hanya huruf awal kapital; D benar dan pilihan variasi bentuk kapital wajar.",
+      "action": "retain"
+    },
+    "25": {
+      "id": 40690,
+      "answer": "Dua.",
+      "editorial_rationale": "Tiga kata mempunyai dua pemisah; B, penjelasan menunjuk kedua posisi spasi.",
+      "action": "retain"
+    },
+    "27": {
+      "id": 40694,
+      "answer": "“ke pasar”",
+      "editorial_rationale": "Frasa tujuan ke pasar memakai kata depan terpisah dan tidak membutuhkan kapital dalam frasa ini; D.",
+      "action": "retain"
+    },
+    "32": {
+      "id": 40704,
+      "answer": "Bima bermain di halaman.",
+      "editorial_rationale": "Bima kapital dan di halaman harus terpisah; C memadukan dua aturan.",
+      "action": "retain"
+    },
+    "34": {
+      "id": 40708,
+      "answer": "Buku dibaca oleh Sari.",
+      "editorial_rationale": "Di- pada dibaca merupakan awalan pasif bukan kata depan; C benar dengan nama Sari kapital.",
+      "action": "retain"
+    },
+    "35": {
+      "id": 40710,
+      "answer": "Besok hari Senin.",
+      "editorial_rationale": "Hari Senin merupakan nama hari; B mempertahankan hari sebagai kata umum dan titik akhir.",
+      "action": "retain"
+    },
+    "39": {
+      "id": 40718,
+      "answer": "Sepatuku basah.",
+      "editorial_rationale": "Sepatuku memakai bentuk -ku serangkai dan kapital awal; C saja benar.",
+      "action": "retain"
+    },
+    "41": {
+      "id": 40722,
+      "answer": "Dua.",
+      "editorial_rationale": "Dua pertanyaan langsung Kapan dan Di mana dalam tiga kalimat; A tepat dengan bukti.",
+      "action": "retain"
+    },
+    "42": {
+      "id": 40724,
+      "answer": "“di dalam”",
+      "editorial_rationale": "Di dalam merupakan kata depan di plus kata dalam; konteks posisi buku, A.",
+      "action": "retain"
+    },
+    "44": {
+      "id": 40728,
+      "answer": "Di mana bola itu?",
+      "editorial_rationale": "Koreksi dimana menjadi Di mana dengan kapital awal serta tanda tanya tetap; D.",
+      "action": "retain"
+    },
+    "45": {
+      "id": 40730,
+      "answer": "“dipanggil”",
+      "editorial_rationale": "Dipanggil bentuk pasif utuh di tengah kalimat; C, bukan kata depan.",
+      "action": "retain"
+    },
+    "50": {
+      "id": 40740,
+      "answer": "Kami berlatih hari Rabu.",
+      "editorial_rationale": "Rabu kapital sebagai nama hari dan Kami kapital awal; D.",
+      "action": "retain"
+    },
+    "54": {
+      "id": 40748,
+      "answer": "Bukunya ada di rak.",
+      "editorial_rationale": "Bukunya di awal dan di rak dipisah; A menyesuaikan dua bentuk ejaan.",
+      "action": "retain"
+    },
+    "55": {
+      "id": 40750,
+      "answer": "Apakah hari ini Selasa?",
+      "editorial_rationale": "Apakah hari ini Selasa? memakai nama hari kapital, awal kapital, tanda tanya; D.",
+      "action": "retain"
+    },
+    "59": {
+      "id": 40758,
+      "answer": "Di mana Dini duduk?",
+      "editorial_rationale": "Di mana Dini duduk? dua kapital tepat dan pemisahan kata depan; B.",
+      "action": "retain"
+    },
+    "62": {
+      "id": 40764,
+      "answer": "Rani berlatih dua minggu sebelum hari Minggu.",
+      "editorial_rationale": "Minggu bermakna hari, minggu bermakna lama waktu; C membedakan konteks kata yang sama.",
+      "action": "retain"
+    },
+    "63": {
+      "id": 40766,
+      "answer": "Buku dibaca oleh Rina di kamar.",
+      "editorial_rationale": "Dibaca serangkai, di kamar terpisah, Rina kapital; C memenuhi seluruh syarat.",
+      "action": "retain"
+    },
+    "64": {
+      "id": 40768,
+      "answer": "Terima kasih, Bu. Di mana bukuku?",
+      "editorial_rationale": "Ucapan terima kasih dengan sapaan Bu berkoma serta pertanyaan Di mana; D tepat.",
+      "action": "retain"
+    },
+    "65": {
+      "id": 40770,
+      "answer": "Di mana Dito? Ia bermain di taman.",
+      "editorial_rationale": "Awal kedua kalimat dan nama Dito kapital; di mana serta di taman dipisah; D.",
+      "action": "retain"
+    },
+    "67": {
+      "id": 40774,
+      "answer": "Empat.",
+      "editorial_rationale": "Empat operasi berbeda: s->S, spasi sesudah di, T->t, tanda tanya menjadi titik; C.",
+      "action": "retain"
+    },
+    "68": {
+      "id": 40776,
+      "answer": "Dua awalan dan dua kata depan.",
+      "editorial_rationale": "Dibaca dan disimpan adalah dua awalan; di kelas dan di rak dua kata depan; C.",
+      "action": "retain"
+    },
+    "69": {
+      "id": 40778,
+      "answer": "Kapan Beni pulang? Aku bertanya kapan Beni pulang.",
+      "editorial_rationale": "Pertanyaan langsung dibedakan dari laporan tindakan bertanya; D tanda akhir sesuai.",
+      "action": "retain"
+    },
+    "70": {
+      "id": 40780,
+      "answer": "Lani melihat Gunung Merapi. Ia menggambar gunung itu.",
+      "editorial_rationale": "Gunung Merapi nama geografis, gunung itu kata umum; A.",
+      "action": "retain"
+    },
+    "74": {
+      "id": 40788,
+      "answer": "Nomor 1 dan 3.",
+      "editorial_rationale": "Penanda 1 dan 3 untuk awalan di-; 2 dan 4 kata depan tempat; B, angka dinyatakan bukan bagian tulisan.",
+      "action": "retain"
+    },
+    "78": {
+      "id": 40796,
+      "answer": "Tiga.",
+      "editorial_rationale": "Pada, Minggu, Riko perlu kapital, Bogor sudah benar; C tiga perubahan.",
+      "action": "retain"
+    },
+    "80": {
+      "id": 40800,
+      "answer": "Memisahkan “di” dari “taman”.",
+      "editorial_rationale": "Dua koreksi sudah dilakukan; tersisa pemisahan di taman, A. Menilai keadaan hasil penyuntingan.",
+      "action": "retain"
+    },
+    "84": {
+      "id": 40808,
+      "answer": "Beni bertanya, “Di mana tasmu?”",
+      "editorial_rationale": "Bagian pengiring sebelum petikan dipisah koma, awal petikan kapital, tanda tanya di dalam; A.",
+      "action": "retain"
+    },
+    "89": {
+      "id": 40818,
+      "answer": "Aku membawa buku, pensil, dan penghapus.",
+      "editorial_rationale": "Koma di antara tiga unsur perincian termasuk sebelum dan; A.",
+      "action": "retain"
+    },
+    "91": {
+      "id": 40822,
+      "answer": "Nomor 1 dan 3.",
+      "editorial_rationale": "Nomor 1 dan 3 sudah benar; 2 nama Minggu salah, 4 tanda akhir keliru; C.",
+      "action": "retain"
+    },
+    "92": {
+      "id": 40824,
+      "answer": "Dina sudah datang. Dina sudah datang?",
+      "editorial_rationale": "Dua kalimat dengan kata sama tetapi maksud berbeda; C titik kemudian tanda tanya.",
+      "action": "retain"
+    },
+    "95": {
+      "id": 40830,
+      "answer": "Bukuku ada di meja. Bukumu ada di rak.",
+      "editorial_rationale": "Bukuku dan Bukumu serangkai, di meja dan di rak terpisah; B.",
+      "action": "retain"
+    },
+    "96": {
+      "id": 40832,
+      "answer": "Kucing keluar dari rumah. Ibu pergi ke luar rumah.",
+      "editorial_rationale": "Keluar kata kerja dan ke luar arah yang dinyatakan eksplisit; C; contoh kalimat bukan instruksi.",
+      "action": "retain"
+    },
+    "100": {
+      "id": 40840,
+      "answer": "Tidak, diperlukan sedikitnya tiga perbaikan.",
+      "editorial_rationale": "Tiga operasi minimum: kapital Rani, spasi ke sekolah, dan titik; D, alasan jelas.",
+      "action": "retain"
+    }
+  }
+}

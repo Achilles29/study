@@ -1,0 +1,4593 @@
+{
+  "stage": "341",
+  "folder": "docs/kurikulum/kelas-04-sd/bank-soal/ipas/06-peta-dan-bentang-alam-indonesia",
+  "headers": [
+    "mapel",
+    "kelas",
+    "tingkat",
+    "soal",
+    "a",
+    "b",
+    "c",
+    "d",
+    "kunci",
+    "bahasan",
+    "gambar",
+    "kesulitan"
+  ],
+  "source_csv_sha256": "77c1bf9d3744d9309317fa0732f4084509b638e6e6814f30e354d10780913ec8",
+  "source_files": {
+    "SHARED-LANGUAGE-20261204-308.json": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+    "ASAL-BUTIR.json": "6041e89705756b2a8da16fd150129d1c969e8eeafa47ed86fe41423c68490055",
+    "review.json": "d0d065e8d14905fada76a35dd5e567d22ed56536b9cf2d4c83bc4982bf3bf04d",
+    "impor.csv.sha256": "16b732436348dcae377d0a19edaec6f28b0f2c8119c4f004c804e967b82b8489",
+    "README.md": "61cba0879f6d8cb71add8b367b53f4bdbc2319131a38550bec960c66cc461f91",
+    "SOAL-DAN-PEMBAHASAN.md": "efa16ebc4a280afe07d238d8114276c44493b9dffbd1cb8932ff4f52ddde51f9",
+    "VERIFIKASI-PETA.json": "14641bb2ee69321f18602a4efce3b8118c502b128f433dc8a225b7272ba17f3e",
+    "import-receipt.json": "23193abef87990586783e9a89edbd27da6ddd04c0905751e6493da3abf8f6ffc",
+    "impor.csv": "77c1bf9d3744d9309317fa0732f4084509b638e6e6814f30e354d10780913ec8"
+  },
+  "baseline_sha256": "268685d1d6f70f4102da5359e71cc58158a5348d724043fd3128b74143f70e28",
+  "authored_sha256": "49e2dc3dee4bcdb5821257e2fb7092a01c541997ffc51ef17f8bbf68809d1493",
+  "questions": 50,
+  "source_row_count": 100,
+  "source_row_ids": [
+    45642,
+    45644,
+    45646,
+    45648,
+    45650,
+    45652,
+    45654,
+    45656,
+    45658,
+    45660,
+    45662,
+    45664,
+    45666,
+    45668,
+    45670,
+    70400,
+    70402,
+    70404,
+    70406,
+    70408,
+    70410,
+    70412,
+    70414,
+    70416,
+    70418,
+    70420,
+    70422,
+    70424,
+    70426,
+    70428,
+    45702,
+    45704,
+    45706,
+    45708,
+    45710,
+    45712,
+    45714,
+    45716,
+    45718,
+    45720,
+    45722,
+    45724,
+    45726,
+    45728,
+    45730,
+    70430,
+    70432,
+    70434,
+    70436,
+    70438,
+    70440,
+    70442,
+    70444,
+    70446,
+    70448,
+    70450,
+    70452,
+    70454,
+    70456,
+    70458,
+    45762,
+    45764,
+    45766,
+    45768,
+    45770,
+    45772,
+    45774,
+    45776,
+    45778,
+    45780,
+    45782,
+    45784,
+    45786,
+    45788,
+    45790,
+    45792,
+    45794,
+    45796,
+    45798,
+    45800,
+    70460,
+    70462,
+    70464,
+    70466,
+    70468,
+    70470,
+    70472,
+    70474,
+    70476,
+    70478,
+    70480,
+    70482,
+    70484,
+    70486,
+    70488,
+    70490,
+    70492,
+    70494,
+    70496,
+    70498
+  ],
+  "prior_reviewed": [
+    {
+      "number": 1,
+      "id": 45642,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "45043832d5ea39990562438f5e84be714bf7516f05b599df49fd34c75e0e1680"
+    },
+    {
+      "number": 2,
+      "id": 45644,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "43c2318e16ba7adda613a42a36243c1273d575690b08090924080460112892b7"
+    },
+    {
+      "number": 3,
+      "id": 45646,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "a16b3452e18509090eb3560335e65b6c9e344e9416a7e8ced2c40572ba98452c"
+    },
+    {
+      "number": 4,
+      "id": 45648,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "345fc2a6c21191747a1f61211fb9958b5854517abed4ae332ceeee3cb803b304"
+    },
+    {
+      "number": 5,
+      "id": 45650,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "ebe688a3c2143f2191a4d6e963e4c44a1239d76155003fd82a70fe92400b55b6"
+    },
+    {
+      "number": 6,
+      "id": 45652,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "b757baa1d4962d6b7813378331fd448b17347ba3d2bc57f27035796daafab2b0"
+    },
+    {
+      "number": 7,
+      "id": 45654,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "5a9d55145dcbd6d0d064371c3820693a2c477b94a96f17d53a37973c8ee0ee3f"
+    },
+    {
+      "number": 8,
+      "id": 45656,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "d321f43df297afe2e4e424df7ae25301cff073c8370fe068f527f61a3c198a0c"
+    },
+    {
+      "number": 9,
+      "id": 45658,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "16f3ca8ad1e49c688e2bfabf627784dd493a9cda087a4eceabf89974e44743f7"
+    },
+    {
+      "number": 10,
+      "id": 45660,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "8d3aa17b03b0f4cd05b02dfb67edf7709b152d50e35f09e3c9c6c4541689f6f0"
+    },
+    {
+      "number": 11,
+      "id": 45662,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "8e9efc8b9540bc03a4abe6aae43d86ad82f47ee1a17582d8617340d19dd76d6f"
+    },
+    {
+      "number": 12,
+      "id": 45664,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "2ec3a2f45cb7bc773af178a2f4c4f0074b3bedbc3331642a57f883e413a3234e"
+    },
+    {
+      "number": 13,
+      "id": 45666,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "fa1daa9c2dc01cf3a708e10072dfaa24bc2ae2dedfbbe65e6dcb70e03c5affaa"
+    },
+    {
+      "number": 14,
+      "id": 45668,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "9801450b204fe3e30696f92212b9c5a4eed8f53fc95ebc840786eff169ec26cc"
+    },
+    {
+      "number": 15,
+      "id": 45670,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "91d3c28365b1cda5864b73cb174e7ea13de5fa58a113d32d2bad7d282eaea336"
+    },
+    {
+      "number": 31,
+      "id": 45702,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "d8ae6c9aa084e42be69f22d08a7c3157f7d2717b1c5f6652a0af5eafd95337e2"
+    },
+    {
+      "number": 32,
+      "id": 45704,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "b5c6e7b4e08e66360d045f6bb649528ca1c51617e288d701aad2db56b04abe36"
+    },
+    {
+      "number": 33,
+      "id": 45706,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "1f69dc6851d2dc0cf15d8782570dd0e30dd20698a2e73e804f7f2a5e470a7478"
+    },
+    {
+      "number": 34,
+      "id": 45708,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "001189d96af2c8ce6ee0825a361574a00975fcf6d474d51fdd1ad1d31dfd7d52"
+    },
+    {
+      "number": 35,
+      "id": 45710,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "9896e540aa6eec7312f3d518626c17075ae6750349544fdf921667dd49b10129"
+    },
+    {
+      "number": 36,
+      "id": 45712,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "0bee7a43334eaba2f61d86128cf29364db26e60ae0ccb420e0a42573ea0d95c4"
+    },
+    {
+      "number": 37,
+      "id": 45714,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "bf1b6b3fa98e285f5809119a573eec0b73ee649baff41b1d9d0d90f5bb037ae4"
+    },
+    {
+      "number": 38,
+      "id": 45716,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "96b426dd1c72ab542ae764c82599f83982c5365bc05bb8426a725016ed489de4"
+    },
+    {
+      "number": 39,
+      "id": 45718,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "3c53c5f4b747ceda3ec195af39bd084b584873d7f43c7beabe6546a5a93eb1a4"
+    },
+    {
+      "number": 40,
+      "id": 45720,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "9eaf5d5b638b0f03640b01fbc3c2044ef9c762a3a5b4f39be847a0996b89e80f"
+    },
+    {
+      "number": 41,
+      "id": 45722,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "6c182904fcd271a9ac8e71ad983f62329892bd412ea5b1348f3cc57c69880b38"
+    },
+    {
+      "number": 42,
+      "id": 45724,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "b92800ec1164a941be12f40999452e28669f2b505554bd55a8938fd880fb3e36"
+    },
+    {
+      "number": 43,
+      "id": 45726,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "c957fada017f101f087033c8605aac3502e26bbb38c2522d63ed50d554d902e4"
+    },
+    {
+      "number": 44,
+      "id": 45728,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "9d149d6dba55a88331d13a2d035740ddfeaea796e5591b3465990c63b93301dc"
+    },
+    {
+      "number": 45,
+      "id": 45730,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "a32cdca6746a1fdd7023e8b5799e2590be7d2052243527b762ae3dea442b566d"
+    },
+    {
+      "number": 61,
+      "id": 45762,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "33a03e0db3609bced503699e565f822771e06e774017a716086741059f773a85"
+    },
+    {
+      "number": 62,
+      "id": 45764,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "1bd4f79c77281799e458f453f40f7530ce0937ed9d9489f9873a33ee7f42a82a"
+    },
+    {
+      "number": 63,
+      "id": 45766,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "769ae38237bae9fe557015259f7baa459c33c34fc45e5877c92b5d9507fc5cc0"
+    },
+    {
+      "number": 64,
+      "id": 45768,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "6ebdf6f2336881e71cb7644c2a6140024fb21405cac305a2197c36757ab2a23c"
+    },
+    {
+      "number": 65,
+      "id": 45770,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "427526512d0075236d04943fe6868a33becc06dab6d83b1658139f3e246d7131"
+    },
+    {
+      "number": 66,
+      "id": 45772,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "0ff781a394f53cdc201cfd0feab34b917719715dcc05c80dc6ed8e97b4f79818"
+    },
+    {
+      "number": 67,
+      "id": 45774,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "9a377765ccb806103b6a0b23875de3a46fabf95277e110c0912f6dbcce5076a2"
+    },
+    {
+      "number": 68,
+      "id": 45776,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "c38545bc97a5b47be44a77602e0ae067c14ccce9469b31e68be24b66233f0cb8"
+    },
+    {
+      "number": 69,
+      "id": 45778,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "f248b5c69ee48272e27bfbb56ed350906433a991eba5da874b6f517b5c23aba7"
+    },
+    {
+      "number": 70,
+      "id": 45780,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "dfe429bc9d491d34089dfe90a4a2616902bd496fb693ba220f0bd3fc81e19f5d"
+    },
+    {
+      "number": 71,
+      "id": 45782,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "e1b18ceae2e5ac7fde848d9c97d79c536255e95442fcf64dec343322dde2d5ae"
+    },
+    {
+      "number": 72,
+      "id": 45784,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "2db63d17a548fb2f0adcfa68906e07d789b5997da188f10a17e27f03d820a4d8"
+    },
+    {
+      "number": 73,
+      "id": 45786,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "8dc2fd38be8222a4f2469abf0b858348363a0b30d43f3726b2e3906b8a506ddb"
+    },
+    {
+      "number": 74,
+      "id": 45788,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "01e58fb151d3aaf526b49b189adb6dc70ded8c7ba401ad28cffeff081f42a293"
+    },
+    {
+      "number": 75,
+      "id": 45790,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "04325115267356e3b88a20f23cbd6bc4b80e34cd16c6c05af2c6ccc0f7ec2554"
+    },
+    {
+      "number": 76,
+      "id": 45792,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "2",
+      "fingerprint": "61b594332b285cc2a41d3460b8dac2a64675f1a02b7e3d27d0dc98759e0af6aa"
+    },
+    {
+      "number": 77,
+      "id": 45794,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "6c3c0d8632ec3dfb95cc47f94cce16c881a10f1e669d8f8f24551afb8e5bf995"
+    },
+    {
+      "number": 78,
+      "id": 45796,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "88e0de8b57400e40ec5242fb22a9c490834c5647921bfca875d928ad04bfa452"
+    },
+    {
+      "number": 79,
+      "id": 45798,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "634fbbdf428e5192af641e8c4c32366f0ff7caaac140b6f7f7019514b2dacec5"
+    },
+    {
+      "number": 80,
+      "id": 45800,
+      "stage": "308",
+      "plan_sha256": "c0da8acf7e9ef594a371a8be3c0ece193807de324f8cabe99721de97615727d5",
+      "shared_receipt_sha256": "0b96cf2fbc36a9381a6ef80cf97a0fb6d010aab67f7d3fb241125e4f09a1738d",
+      "version": "1",
+      "fingerprint": "6951562ddaaff8ca8bdbc70d6caafc722e024691ff0a636e9b976ea747554932"
+    }
+  ],
+  "prior_proof_sha256": "4cc82d37f48a2b16670370e336b09b0cdc5f98af57e68a80537c43f5b92c3816",
+  "retained_media_sha256": "2528fdd56f0631da7cb0f5e67b6b50d5305a5dc30cd32e750c9a0fafe687b18d",
+  "entries": [
+    {
+      "id": 70400,
+      "number": 16,
+      "action": "revise",
+      "competency": "membaca peta pulau",
+      "old": {
+        "id": "70400",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1] Di antara pulau bernama pada peta, pulau yang letaknya paling barat ialah ...",
+        "explanation": "Pada peta dengan utara di atas, barat berada di kiri. Sumatra paling kiri di antara nama yang ditampilkan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "2d51adde18ce5d4827ab94d051b2031189730b5bac42a9c733463c13f8443a4d",
+        "image_json": "{\"storage_key\":\"38d7b19ee32fdcbbfd471066b025a673d0884dc7aab24a3018ca62ac18bba769.png\",\"mime_type\":\"image\\/png\",\"byte_size\":55396,\"width\":1400,\"height\":650,\"sha256\":\"189408c14061c8d331e35f7ddd188774881b262d269c7d7b8514c7d19312bfa5\",\"original_name\":\"peta-pulau-indonesia.png\",\"text_markers_version\":1}",
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281594",
+            "question_id": "70400",
+            "option_text": "Jawa",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281596",
+            "question_id": "70400",
+            "option_text": "Sulawesi",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281598",
+            "question_id": "70400",
+            "option_text": "Sumatra",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281600",
+            "question_id": "70400",
+            "option_text": "Papua",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70400",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Manakah urutan tiga nama pulau pada peta dari sisi barat ke timur?",
+      "new_options": [
+        "Kalimantan, Sumatra, Papua.",
+        "Papua, Kalimantan, Sumatra.",
+        "Sumatra, Kalimantan, Papua.",
+        "Sumatra, Papua, Kalimantan."
+      ],
+      "new_explanation": "Utara ditunjukkan ke atas sehingga barat di kiri. Urutan ketiga label dari kiri ke kanan ialah Sumatra, Kalimantan, Papua.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70402,
+      "number": 17,
+      "action": "revise",
+      "competency": "letak pulau",
+      "old": {
+        "id": "70402",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1] Pulau bernama yang letaknya paling timur pada peta ialah ...",
+        "explanation": "Timur berada di kanan pada orientasi peta ini. Papua paling kanan dari lima pulau yang diberi nama.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "8429e560b96fb04ca14d4d85a893ba40b6a8e9cb5f6c174404b7759585bcbfd7",
+        "image_json": "{\"storage_key\":\"38d7b19ee32fdcbbfd471066b025a673d0884dc7aab24a3018ca62ac18bba769.png\",\"mime_type\":\"image\\/png\",\"byte_size\":55396,\"width\":1400,\"height\":650,\"sha256\":\"189408c14061c8d331e35f7ddd188774881b262d269c7d7b8514c7d19312bfa5\",\"original_name\":\"peta-pulau-indonesia.png\",\"text_markers_version\":1}",
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281602",
+            "question_id": "70402",
+            "option_text": "Sumatra",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281604",
+            "question_id": "70402",
+            "option_text": "Kalimantan",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281606",
+            "question_id": "70402",
+            "option_text": "Papua",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281608",
+            "question_id": "70402",
+            "option_text": "Jawa",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70402",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pulau yang memiliki label di antara Kalimantan dan Papua pada urutan nama dari kiri ke kanan ialah ... [GAMBAR:1]",
+      "new_options": [
+        "Sumatra.",
+        "Jawa.",
+        "Sulawesi.",
+        "Papua."
+      ],
+      "new_explanation": "Label Sulawesi berada di kanan label Kalimantan dan di kiri label Papua. Nama pulau lain pada pilihan tidak terletak di antaranya.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70404,
+      "number": 18,
+      "action": "revise",
+      "competency": "arah relatif",
+      "old": {
+        "id": "70404",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1] Pulau Jawa secara umum berada di sebelah ... Kalimantan.",
+        "explanation": "Jawa tergambar di bawah Kalimantan, yaitu sisi selatan pada orientasi ini.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "bde8f269af37304eb373b09065fe6599c01e92015cd89b99cf2525ffe0619c2e",
+        "image_json": "{\"storage_key\":\"38d7b19ee32fdcbbfd471066b025a673d0884dc7aab24a3018ca62ac18bba769.png\",\"mime_type\":\"image\\/png\",\"byte_size\":55396,\"width\":1400,\"height\":650,\"sha256\":\"189408c14061c8d331e35f7ddd188774881b262d269c7d7b8514c7d19312bfa5\",\"original_name\":\"peta-pulau-indonesia.png\",\"text_markers_version\":1}",
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281610",
+            "question_id": "70404",
+            "option_text": "barat laut",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281612",
+            "question_id": "70404",
+            "option_text": "utara",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281614",
+            "question_id": "70404",
+            "option_text": "selatan",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281616",
+            "question_id": "70404",
+            "option_text": "timur laut",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70404",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Perhatikan Jawa dan Kalimantan. Jika menggunakan arah utara pada peta, Kalimantan secara umum berada di arah mana dari Jawa?",
+      "new_options": [
+        "Selatan.",
+        "Tepat timur.",
+        "Utara.",
+        "Tepat barat."
+      ],
+      "new_explanation": "Pulau Kalimantan digambarkan di atas Jawa, sesuai arah utara. Hubungan ini dibaca secara umum, bukan garis lurus tepat dari setiap titik pulau.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70406,
+      "number": 19,
+      "action": "revise",
+      "competency": "simbol legenda",
+      "old": {
+        "id": "70406",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1] Sulawesi terletak di sebelah ... Kalimantan pada peta.",
+        "explanation": "Sulawesi berada di kanan Kalimantan pada peta berorientasi utara ke atas.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "c873d1962636eb0e1ae8c9a06e30a3c20ea606699fafedd8f3ac74353d7c8ad0",
+        "image_json": "{\"storage_key\":\"38d7b19ee32fdcbbfd471066b025a673d0884dc7aab24a3018ca62ac18bba769.png\",\"mime_type\":\"image\\/png\",\"byte_size\":55396,\"width\":1400,\"height\":650,\"sha256\":\"189408c14061c8d331e35f7ddd188774881b262d269c7d7b8514c7d19312bfa5\",\"original_name\":\"peta-pulau-indonesia.png\",\"text_markers_version\":1}",
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281618",
+            "question_id": "70406",
+            "option_text": "utara jauh",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281620",
+            "question_id": "70406",
+            "option_text": "timur",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281622",
+            "question_id": "70406",
+            "option_text": "barat",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281624",
+            "question_id": "70406",
+            "option_text": "selatan Jawa",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70406",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada peta ini, warna abu-abu tidak menunjukkan ketinggian gunung. Apa artinya menurut legenda? [GAMBAR:1]",
+      "new_options": [
+        "Laut yang dangkal.",
+        "Daratan negara lain.",
+        "Daerah pegunungan tinggi.",
+        "Daratan Indonesia."
+      ],
+      "new_explanation": "Legenda memuat kotak abu-abu untuk daratan negara lain.",
+      "correct": 1,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70408,
+      "number": 20,
+      "action": "revise",
+      "competency": "orientasi peta",
+      "old": {
+        "id": "70408",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1] Huruf U dan anak panah pada peta menunjukkan arah ...",
+        "explanation": "Penunjuk U merupakan arah utara.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "08c8da29c065ab659e44ea22f69c97e085ca938cb4c09adffcaf99cb5783ff0b",
+        "image_json": "{\"storage_key\":\"38d7b19ee32fdcbbfd471066b025a673d0884dc7aab24a3018ca62ac18bba769.png\",\"mime_type\":\"image\\/png\",\"byte_size\":55396,\"width\":1400,\"height\":650,\"sha256\":\"189408c14061c8d331e35f7ddd188774881b262d269c7d7b8514c7d19312bfa5\",\"original_name\":\"peta-pulau-indonesia.png\",\"text_markers_version\":1}",
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281626",
+            "question_id": "70408",
+            "option_text": "selatan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281628",
+            "question_id": "70408",
+            "option_text": "barat",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281630",
+            "question_id": "70408",
+            "option_text": "timur",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281632",
+            "question_id": "70408",
+            "option_text": "utara",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70408",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Panah U mengarah ke atas kertas. Jika arah yang ditunjuk adalah utara, ke mana panah selatan harus mengarah pada peta yang sama?",
+      "new_options": [
+        "Ke kanan kertas.",
+        "Ke kiri kertas.",
+        "Ke atas kertas juga.",
+        "Ke bawah kertas."
+      ],
+      "new_explanation": "Selatan berlawanan dengan utara. Dengan utara di atas, selatan berada di bawah.",
+      "correct": 3,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70410,
+      "number": 21,
+      "action": "revise",
+      "competency": "cakupan label",
+      "old": {
+        "id": "70410",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1] Daratan biru tua pada legenda menunjukkan ...",
+        "explanation": "Arti warna biru tua dinyatakan sebagai daratan wilayah Indonesia.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "2808ab8f39dc10da577b22686c0c3cbe19b2299e7fee7a3152dbb5e06d4ce1cd",
+        "image_json": "{\"storage_key\":\"38d7b19ee32fdcbbfd471066b025a673d0884dc7aab24a3018ca62ac18bba769.png\",\"mime_type\":\"image\\/png\",\"byte_size\":55396,\"width\":1400,\"height\":650,\"sha256\":\"189408c14061c8d331e35f7ddd188774881b262d269c7d7b8514c7d19312bfa5\",\"original_name\":\"peta-pulau-indonesia.png\",\"text_markers_version\":1}",
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281634",
+            "question_id": "70410",
+            "option_text": "ketinggian setiap gunung",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281636",
+            "question_id": "70410",
+            "option_text": "seluruh perairan laut",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281638",
+            "question_id": "70410",
+            "option_text": "semua negara tetangga",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281640",
+            "question_id": "70410",
+            "option_text": "wilayah Indonesia",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70410",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Berapa nama pulau yang tertulis pada peta ini jika nama Laut Jawa tidak ikut dihitung?",
+      "new_options": [
+        "Empat.",
+        "Enam.",
+        "Tujuh.",
+        "Lima."
+      ],
+      "new_explanation": "Nama pulau yang tertulis adalah Sumatra, Kalimantan, Sulawesi, Jawa, dan Papua. Laut Jawa adalah nama perairan.",
+      "correct": 3,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70412,
+      "number": 22,
+      "action": "revise",
+      "competency": "negara kepulauan",
+      "old": {
+        "id": "70412",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Indonesia disebut negara kepulauan karena ...",
+        "explanation": "Ciri negara kepulauan adalah banyak pulau beserta perairan penghubung atau pemisahnya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "240c9c00bcd3a063a835bea15f56d5f591535b03adaec624c55f376e00b111ca",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281642",
+            "question_id": "70412",
+            "option_text": "wilayahnya mencakup banyak pulau yang dipisahkan perairan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "281644",
+            "question_id": "70412",
+            "option_text": "semua pulaunya berada pada satu kabupaten",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281646",
+            "question_id": "70412",
+            "option_text": "seluruh daratannya satu pulau tanpa laut",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281648",
+            "question_id": "70412",
+            "option_text": "tidak memiliki daratan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70412",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Nina mengamati peta Indonesia. Ia melihat banyak daratan terpisah oleh perairan. Bentuk wilayah seperti itu dikenal sebagai ...",
+      "new_options": [
+        "Kepulauan.",
+        "Dataran tinggi tunggal.",
+        "Lembah sungai.",
+        "Satu semenanjung tanpa pulau."
+      ],
+      "new_explanation": "Kepulauan terdiri atas gugusan banyak pulau beserta wilayah perairan di antaranya.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70414,
+      "number": 23,
+      "action": "revise",
+      "competency": "arah pada denah",
+      "old": {
+        "id": "70414",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pada peta dengan utara di atas, arah kanan menunjukkan ...",
+        "explanation": "Arah timur berada di kanan jika utara di atas.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "794cf4a568b691bbd7b77e98957ad7eb791b544ff54ca641a5f1d4d92464ad5c",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281650",
+            "question_id": "70414",
+            "option_text": "utara",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281652",
+            "question_id": "70414",
+            "option_text": "barat",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281654",
+            "question_id": "70414",
+            "option_text": "timur",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281656",
+            "question_id": "70414",
+            "option_text": "selatan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70414",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Sebuah denah sederhana menggunakan panah utara yang mengarah ke atas. Di arah mana letak taman yang digambar di kanan perpustakaan?",
+      "new_options": [
+        "Utara.",
+        "Selatan.",
+        "Timur.",
+        "Barat."
+      ],
+      "new_explanation": "Saat utara di atas, sisi kanan denah menunjukkan timur.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70416,
+      "number": 24,
+      "action": "revise",
+      "competency": "arah berlawanan",
+      "old": {
+        "id": "70416",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pada peta dengan utara di atas, arah kiri menunjukkan ...",
+        "explanation": "Arah barat berada di kiri pada orientasi ini.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "17ba0902bbedd560c7f787ad0f805ae45701fe3f91c527699f63f3282d425813",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281658",
+            "question_id": "70416",
+            "option_text": "timur",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281660",
+            "question_id": "70416",
+            "option_text": "utara",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281662",
+            "question_id": "70416",
+            "option_text": "selatan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281664",
+            "question_id": "70416",
+            "option_text": "barat",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70416",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada diagram arah mata angin, timur tepat berlawanan dengan ...",
+      "new_options": [
+        "Utara.",
+        "Selatan.",
+        "Timur laut.",
+        "Barat."
+      ],
+      "new_explanation": "Timur dan barat adalah pasangan arah yang berlawanan.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70418,
+      "number": 25,
+      "action": "revise",
+      "competency": "fungsi legenda",
+      "old": {
+        "id": "70418",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Legenda peta berguna untuk ...",
+        "explanation": "Legenda memberi makna simbol atau warna dalam peta tertentu.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "5d070be13d55f281e3784136b0c8543b6bf7457c6f43e467469af053725a68e2",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281666",
+            "question_id": "70418",
+            "option_text": "memastikan semua jalan selalu terbuka",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281668",
+            "question_id": "70418",
+            "option_text": "menggantikan nama semua tempat",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281670",
+            "question_id": "70418",
+            "option_text": "menentukan cuaca tanpa data",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281672",
+            "question_id": "70418",
+            "option_text": "menjelaskan arti simbol dan warna",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70418",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Di peta wisata terdapat simbol tenda, perahu, dan jalan. Bagian peta yang menjelaskan arti ketiga simbol itu disebut ...",
+      "new_options": [
+        "Judul.",
+        "Tanggal terbit.",
+        "Penunjuk arah utara.",
+        "Legenda."
+      ],
+      "new_explanation": "Legenda menghubungkan simbol atau warna dengan objek yang diwakilinya.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70420,
+      "number": 26,
+      "action": "revise",
+      "competency": "simbol pada peta",
+      "old": {
+        "id": "70420",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dalam legenda, lambang segitiga diberi arti gunung. Segitiga pada peta itu menunjukkan ...",
+        "explanation": "Simbol dibaca menurut arti pada legenda peta tersebut.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "2302d75fca54f583b4c5f373461febbc17ed81cb2ced0d0b9b751a1f2b7e8e7e",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281674",
+            "question_id": "70420",
+            "option_text": "pasar",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281676",
+            "question_id": "70420",
+            "option_text": "gunung",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281678",
+            "question_id": "70420",
+            "option_text": "pelabuhan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281680",
+            "question_id": "70420",
+            "option_text": "sekolah",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70420",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Denah kelas memberi tanda persegi untuk rak dan bulatan untuk meja. Simbol yang harus dicari saat ingin menemukan meja adalah ...",
+      "new_options": [
+        "Persegi.",
+        "Bulatan.",
+        "Segitiga.",
+        "Panah utara."
+      ],
+      "new_explanation": "Sesuai keterangan denah, bulatan mewakili meja.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70422,
+      "number": 27,
+      "action": "revise",
+      "competency": "judul peta",
+      "old": {
+        "id": "70422",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Judul “Kabupaten Rekaan Sembada” membantu pembaca mengetahui ...",
+        "explanation": "Judul menjelaskan cakupan wilayah, bukan semua data yang belum dicantumkan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "91be9064e968a6b5dd564a3a6d0cb1e6318a8b97015b58cd5a659ab28a97141e",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281682",
+            "question_id": "70422",
+            "option_text": "harga semua tanah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281684",
+            "question_id": "70422",
+            "option_text": "wilayah yang digambarkan pada peta latihan",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281686",
+            "question_id": "70422",
+            "option_text": "cuaca sepanjang tahun",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281688",
+            "question_id": "70422",
+            "option_text": "jumlah seluruh penduduk Indonesia",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70422",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Judul peta berbunyi “Fasilitas Umum Kecamatan Bening”. Judul tersebut paling langsung membantu mengetahui ...",
+      "new_options": [
+        "Harga tiket setiap fasilitas.",
+        "Wilayah dan jenis informasi yang digambarkan.",
+        "Waktu semua fasilitas dibuka.",
+        "Jumlah pengunjung setiap hari."
+      ],
+      "new_explanation": "Judul menyatakan cakupan Kecamatan Bening dan tema fasilitas umum, bukan rincian yang tidak tertulis.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70424,
+      "number": 28,
+      "action": "revise",
+      "competency": "jarak pada model",
+      "old": {
+        "id": "70424",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Peta latihan memberi simbol lingkaran untuk pusat kabupaten. Untuk menemukan pusat kabupaten, cari ...",
+        "explanation": "Lokasi dicari menggunakan simbol yang telah didefinisikan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "97f544bb6e684de1048c4a2d69b243a79918c903ad762266194ff157860f3306",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281690",
+            "question_id": "70424",
+            "option_text": "semua segitiga gunung",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281692",
+            "question_id": "70424",
+            "option_text": "warna kertas paling cerah saja",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281694",
+            "question_id": "70424",
+            "option_text": "lingkaran sesuai legenda",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281696",
+            "question_id": "70424",
+            "option_text": "bagian dengan huruf paling panjang",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70424",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada denah permainan, satu ruas yang ditarik di kertas mewakili 50 meter. Apa yang diwakili dua ruas berurutan?",
+      "new_options": [
+        "25 meter.",
+        "50 meter.",
+        "100 meter.",
+        "150 meter."
+      ],
+      "new_explanation": "Dua ruas masing-masing mewakili 50 meter, jadi panjang total 100 meter.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70426,
+      "number": 29,
+      "action": "revise",
+      "competency": "informasi waktu",
+      "old": {
+        "id": "70426",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tanggal pembaruan pada peta membantu mengetahui ...",
+        "explanation": "Tanggal menunjukkan waktu informasi diperbarui, bukan jaminan keadaan selamanya tetap.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "3024e4068a15e8416081839667c89be7eac1b1440f7152ef75824fdd6ac5b103",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281698",
+            "question_id": "70426",
+            "option_text": "kapan informasi peta diperbarui",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "281700",
+            "question_id": "70426",
+            "option_text": "siapa yang paling cepat membaca",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281702",
+            "question_id": "70426",
+            "option_text": "bahwa semua keadaan pasti tidak pernah berubah",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281704",
+            "question_id": "70426",
+            "option_text": "warna yang harus disukai murid",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70426",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Peta berlabel “diperbarui 1 Juli”. Keterangan itu memberi tahu pembaca tentang ...",
+      "new_options": [
+        "Tanggal pembaruan informasi peta.",
+        "Banyaknya sungai di peta.",
+        "Arah mata angin utama.",
+        "Jarak menuju semua kota."
+      ],
+      "new_explanation": "Tanggal pembaruan menunjukkan saat informasi terakhir diperbarui, bukan ukuran jarak atau arah.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70428,
+      "number": 30,
+      "action": "revise",
+      "competency": "makna peta",
+      "old": {
+        "id": "70428",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pada denah, satu ruas dinyatakan sama dengan seratus meter. Keterangan itu menjelaskan ...",
+        "explanation": "Keterangan jarak menghubungkan ukuran pada denah dengan ukuran yang diwakilinya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "0eaa22f842ebd8e7da6efeb4a7c3352e1b2c553e7c41f605d9c37ae748d3d7b9",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "281706",
+            "question_id": "70428",
+            "option_text": "hubungan jarak gambar dan jarak yang diwakili",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "281708",
+            "question_id": "70428",
+            "option_text": "jumlah semua rumah",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281710",
+            "question_id": "70428",
+            "option_text": "warna seluruh jalan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281712",
+            "question_id": "70428",
+            "option_text": "jenis tanaman di tiap lokasi",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70428",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dua gambar berisi wilayah sama. Satu dinamai peta sungai, satu peta jalan. Agar tahu lokasi aliran sungai, gambar mana yang lebih langsung sesuai tujuan?",
+      "new_options": [
+        "Peta sungai.",
+        "Peta jalan saja tanpa informasi sungai.",
+        "Gambar sampul tanpa peta.",
+        "Daftar harga barang."
+      ],
+      "new_explanation": "Peta sungai dirancang menunjukkan informasi tentang aliran sungai, sesuai tema yang dicari.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70430,
+      "number": 46,
+      "action": "revise",
+      "competency": "perairan",
+      "old": {
+        "id": "70430",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1] Nama perairan di antara Jawa dan Kalimantan pada gambar ialah ...",
+        "explanation": "Label Laut Jawa terletak di antara Jawa dan Kalimantan pada gambar.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "c85cd15a4dbf71bb7acb975fcd8485152ee03367d33d6d70826b631463df7c14",
+        "image_json": "{\"storage_key\":\"38d7b19ee32fdcbbfd471066b025a673d0884dc7aab24a3018ca62ac18bba769.png\",\"mime_type\":\"image\\/png\",\"byte_size\":55396,\"width\":1400,\"height\":650,\"sha256\":\"189408c14061c8d331e35f7ddd188774881b262d269c7d7b8514c7d19312bfa5\",\"original_name\":\"peta-pulau-indonesia.png\",\"text_markers_version\":1}",
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281714",
+            "question_id": "70430",
+            "option_text": "Laut Jawa",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "281716",
+            "question_id": "70430",
+            "option_text": "Danau Toba",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281718",
+            "question_id": "70430",
+            "option_text": "Samudra Atlantik",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281720",
+            "question_id": "70430",
+            "option_text": "Laut Merah",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70430",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Sebuah garis khayal digambar dari bagian tengah Jawa ke bagian tengah Kalimantan pada peta. Nama perairan apa yang tertulis di antara kedua pulau itu?",
+      "new_options": [
+        "Laut Jawa.",
+        "Danau Toba.",
+        "Laut Merah.",
+        "Samudra Atlantik."
+      ],
+      "new_explanation": "Label Laut Jawa tercantum pada perairan antara kedua pulau tersebut.",
+      "correct": 0,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70432,
+      "number": 47,
+      "action": "revise",
+      "competency": "batas daratan",
+      "old": {
+        "id": "70432",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1] Sebagian Pulau Papua berwarna biru tua dan sebagian abu-abu. Menurut legenda, artinya ...",
+        "explanation": "Warna dibaca sebagai wilayah negara, sehingga satu pulau tidak harus sama dengan satu negara.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "4049c678fcbf50f323c91eb537ecef7044818e1f58d54d570411ffd1ef108a10",
+        "image_json": "{\"storage_key\":\"38d7b19ee32fdcbbfd471066b025a673d0884dc7aab24a3018ca62ac18bba769.png\",\"mime_type\":\"image\\/png\",\"byte_size\":55396,\"width\":1400,\"height\":650,\"sha256\":\"189408c14061c8d331e35f7ddd188774881b262d269c7d7b8514c7d19312bfa5\",\"original_name\":\"peta-pulau-indonesia.png\",\"text_markers_version\":1}",
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281722",
+            "question_id": "70432",
+            "option_text": "abu-abu pasti menunjukkan semua gunung tertinggi",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281724",
+            "question_id": "70432",
+            "option_text": "seluruh pulau pasti hanya wilayah Indonesia",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281726",
+            "question_id": "70432",
+            "option_text": "pulau itu memuat wilayah Indonesia dan wilayah negara lain",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281728",
+            "question_id": "70432",
+            "option_text": "biru tua selalu berarti laut dalam",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70432",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Perhatikan warna daratan di Kalimantan dan Papua. Kesamaan yang ditunjukkan kedua pulau pada peta adalah ... [GAMBAR:1]",
+      "new_options": [
+        "Kedua pulau seluruhnya digambar abu-abu.",
+        "Kedua pulau terletak di sebelah barat Sumatra.",
+        "Terdapat daratan berwarna biru tua serta abu-abu pada masing-masing pulau.",
+        "Seluruh daratan kedua pulau digambar dengan satu warna."
+      ],
+      "new_explanation": "Legenda membedakan daratan Indonesia dan negara lain. Kedua pulau pada peta memperlihatkan bagian dari kedua kategori warna tersebut.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70434,
+      "number": 48,
+      "action": "revise",
+      "competency": "arah balik",
+      "old": {
+        "id": "70434",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pada denah berutara di atas, sekolah di sebelah timur pasar. Jika bergerak dari sekolah ke pasar, arahnya ...",
+        "explanation": "Dari tempat di timur menuju tempat di barat berarti bergerak ke barat.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "c13d76541dc6557a7074a19bbada70be078ebeee221d8e566a86af74d538ed2d",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281730",
+            "question_id": "70434",
+            "option_text": "utara",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281732",
+            "question_id": "70434",
+            "option_text": "barat",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281734",
+            "question_id": "70434",
+            "option_text": "selatan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281736",
+            "question_id": "70434",
+            "option_text": "timur",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70434",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada denah dengan utara di atas, Nur bergerak dua petak ke barat dari pasar menuju sekolah. Agar kembali melalui ruas yang sama, ia perlu bergerak ...",
+      "new_options": [
+        "Dua petak ke barat.",
+        "Dua petak ke timur.",
+        "Satu petak ke utara.",
+        "Dua petak ke selatan."
+      ],
+      "new_explanation": "Perjalanan balik melalui ruas yang sama membalik arah barat menjadi timur dan mempertahankan jumlah petak.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70436,
+      "number": 49,
+      "action": "revise",
+      "competency": "orientasi denah",
+      "old": {
+        "id": "70436",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Peta latihan menempatkan klinik dua ruas di utara balai. Tiap ruas dua ratus meter. Jarak sepanjang dua ruas itu ialah ...",
+        "explanation": "Dua ruas masing-masing 200 meter berjumlah 400 meter.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "7fab3c1f6b6d302d57c7e486554fba968a92b5d75ae68678c3b8dd3e80629595",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281738",
+            "question_id": "70436",
+            "option_text": "seratus meter",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281740",
+            "question_id": "70436",
+            "option_text": "empat ratus meter",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281742",
+            "question_id": "70436",
+            "option_text": "dua ratus meter",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281744",
+            "question_id": "70436",
+            "option_text": "enam ratus meter",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70436",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Utara mengarah ke atas pada maket. Pos A dua ruas di selatan perpustakaan, lalu satu ruas ke timur dari pos A ada kios model. Jika setiap ruas mewakili 75 meter, berapa panjang rute perpustakaan–A–kios?",
+      "new_options": [
+        "150 meter.",
+        "225 meter.",
+        "75 meter.",
+        "300 meter."
+      ],
+      "new_explanation": "Rute yang diberikan terdiri atas dua ditambah satu ruas. Tiga kali 75 meter sama dengan 225 meter.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70438,
+      "number": 50,
+      "action": "revise",
+      "competency": "membedakan garis",
+      "old": {
+        "id": "70438",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sungai pada sebuah peta diberi garis biru, sedangkan jalan garis hitam. Mengapa pembaca tidak cukup mengikuti semua garis tanpa legenda?",
+        "explanation": "Legenda membedakan jenis objek yang digambarkan oleh garis.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "b56afcfa760937f773ff909b01c2fe5182d7cb26f5c7fc1737d1b672b121c3f3",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281746",
+            "question_id": "70438",
+            "option_text": "semua garis pasti jalan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281748",
+            "question_id": "70438",
+            "option_text": "warna tidak pernah memiliki arti",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281750",
+            "question_id": "70438",
+            "option_text": "garis berbeda dapat mewakili objek berbeda",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281752",
+            "question_id": "70438",
+            "option_text": "garis hitam selalu sungai pada semua peta",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70438",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada peta sungai, garis biru adalah aliran sungai dan garis putus-putus hitam adalah batas wilayah. Salah satu garis sungai berpotongan dengan garis batas. Apa yang ditunjukkan perpotongan itu menurut legenda?",
+      "new_options": [
+        "Sungai berubah menjadi jalan pada titik itu.",
+        "Batas wilayah otomatis menjadi sungai seluruhnya.",
+        "Sungai dan batas wilayah saling bersinggungan atau berpotongan pada peta.",
+        "Sungai pasti berhenti mengalir di titik itu."
+      ],
+      "new_explanation": "Dua jenis garis mewakili dua objek berbeda. Perpotongan pada peta menunjukkan hubungan letaknya, tidak membuktikan perubahan fungsi atau aliran.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70440,
+      "number": 51,
+      "action": "revise",
+      "competency": "lingkup informasi",
+      "old": {
+        "id": "70440",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Peta kabupaten rekaan menunjukkan Desa P dan Desa Q berada di dalam batas Kabupaten R. Kesimpulan yang sesuai gambar ialah ...",
+        "explanation": "Batas pada peta menunjukkan keanggotaan wilayah yang digambarkan, tanpa memastikan tidak ada desa lain.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "738dcb01d2eb45e649a7fd645af8279b4822da3df6b7e20c8501bffe79e596f0",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281754",
+            "question_id": "70440",
+            "option_text": "nama desa menggantikan batas wilayah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281756",
+            "question_id": "70440",
+            "option_text": "keduanya termasuk Kabupaten R pada peta tersebut",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281758",
+            "question_id": "70440",
+            "option_text": "Kabupaten R hanya memiliki dua desa di dunia",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281760",
+            "question_id": "70440",
+            "option_text": "P dan Q pasti seluruhnya wilayah berbeda negara",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70440",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Sebuah peta kabupaten memuat tiga desa yang punya ruang baca umum. Peta diberi judul “Desa dengan Ruang Baca”. Mengapa jumlah tiga desa pada peta belum tentu sama dengan jumlah semua desa di kabupaten?",
+      "new_options": [
+        "Tiga desa pada peta pasti berada di luar kabupaten.",
+        "Peta hanya menampilkan desa yang sesuai tema ruang baca.",
+        "Semua peta harus memuat tepat tiga desa.",
+        "Jumlah desa tidak pernah dapat ditampilkan pada peta."
+      ],
+      "new_explanation": "Tema membatasi desa yang ditampilkan; desa tanpa ruang baca mungkin tidak dicantumkan.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70442,
+      "number": 52,
+      "action": "revise",
+      "competency": "arah terputar",
+      "old": {
+        "id": "70442",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Arah utara pada denah justru menunjuk ke kanan halaman. Arah selatan pada halaman itu menunjuk ...",
+        "explanation": "Selatan berlawanan arah dengan utara, sehingga berada di kiri halaman ini.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "c964ca97a180c6f92febad174ce20915d31e21d6f2fd17bf9a5d7da614125990",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281762",
+            "question_id": "70442",
+            "option_text": "bawah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281764",
+            "question_id": "70442",
+            "option_text": "kiri",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281766",
+            "question_id": "70442",
+            "option_text": "kanan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281768",
+            "question_id": "70442",
+            "option_text": "atas",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70442",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Denah permainan diputar sehingga panah utaranya mengarah ke kanan kertas. Sebuah kotak berada tepat di bawah titik awal pada kertas itu. Menurut orientasi denah, di arah mana posisi kotak dari titik awal?",
+      "new_options": [
+        "Barat.",
+        "Timur.",
+        "Utara.",
+        "Selatan."
+      ],
+      "new_explanation": "Jika arah utara diputar dari atas ke kanan, arah timur ikut berputar dari kanan ke bawah. Selatan menjadi kiri dan barat menjadi atas.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70444,
+      "number": 53,
+      "action": "revise",
+      "competency": "legenda peta ganda",
+      "old": {
+        "id": "70444",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua peta sama-sama memakai warna hijau. Legenda pertama menyebut kebun, legenda kedua menyebut wilayah desa. Apa cara membacanya?",
+        "explanation": "Warna sama tidak selalu mempunyai arti sama pada peta berbeda.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "736223abda38a0e982b654958a66fb70b60379841131d9e50d79bd81cae9b644",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281770",
+            "question_id": "70444",
+            "option_text": "gunakan arti warna menurut legenda masing-masing",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "281772",
+            "question_id": "70444",
+            "option_text": "anggap semua hijau pasti hutan",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281774",
+            "question_id": "70444",
+            "option_text": "abaikan kedua legenda karena warnanya sama",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281776",
+            "question_id": "70444",
+            "option_text": "pakai arti dari peta pertama untuk keduanya",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70444",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Di peta A, garis hijau berarti jalur taman. Di peta B, garis hijau berarti batas kebun dan garis hitam berarti jalur taman. Saat hendak mencari jalur taman pada kedua peta, warna garis yang dicari secara berurutan adalah ...",
+      "new_options": [
+        "Hijau, lalu hitam.",
+        "Hijau, lalu hijau.",
+        "Hitam, lalu hijau.",
+        "Hitam, lalu hitam."
+      ],
+      "new_explanation": "Peta A dan B memiliki legenda berbeda. Jalur taman pada A berwarna hijau, pada B hitam.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70446,
+      "number": 54,
+      "action": "revise",
+      "competency": "bukti lokasi",
+      "old": {
+        "id": "70446",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Peta menunjukkan letak pasar dan jalan, tetapi tidak memuat jam buka. Informasi apa yang belum dapat ditentukan dari peta itu saja?",
+        "explanation": "Peta tidak menyediakan keterangan jam buka.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "ac86c1f88cd1515eef8a7a84618341d67139546f8f9e1a5387cc99a8a00342e6",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281778",
+            "question_id": "70446",
+            "option_text": "arah utara jika sudah diberi penunjuk",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281780",
+            "question_id": "70446",
+            "option_text": "jalan yang digambar",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281782",
+            "question_id": "70446",
+            "option_text": "letak pasar yang ditandai",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281784",
+            "question_id": "70446",
+            "option_text": "jam buka pasar",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70446",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Rina mempunyai peta pasar yang mencantumkan lokasi kios dan arah jalan. Ia ingin mengetahui apakah kios buah masih buka pukul 15.00, tetapi peta tidak memuat jadwal. Informasi tambahan yang paling relevan adalah ...",
+      "new_options": [
+        "Warna penanda utara pada peta.",
+        "Panjang judul peta.",
+        "Jumlah simbol sungai pada peta lain.",
+        "Jadwal buka kios dari pengelola atau penjual."
+      ],
+      "new_explanation": "Letak kios tidak menentukan jam buka. Informasi dari pihak yang mengetahui jadwal diperlukan.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70448,
+      "number": 55,
+      "action": "revise",
+      "competency": "bentang alam dan mata pencaharian",
+      "old": {
+        "id": "70448",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sebuah daerah pada peta mempunyai simbol pantai dan pelabuhan. Kegiatan yang paling berkaitan langsung dengan dua ciri itu ialah ...",
+        "explanation": "Ciri wilayah berkaitan dengan kegiatan tertentu, tetapi tidak menentukan seluruh pekerjaan penduduk.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "d749b77276658cd69cea4b8083cc7ff1e5a7c2cba02ff62e85c9c20c82ddb10e",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281786",
+            "question_id": "70448",
+            "option_text": "semua penduduk pasti hanya bertani di pegunungan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281788",
+            "question_id": "70448",
+            "option_text": "setiap keluarga pasti memiliki kapal",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281790",
+            "question_id": "70448",
+            "option_text": "tidak ada orang bekerja di darat",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281792",
+            "question_id": "70448",
+            "option_text": "angkutan atau kegiatan perairan di pelabuhan",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70448",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Foto dua lokasi memperlihatkan pelabuhan di pesisir P dan kebun di perbukitan Q. Satu murid mengatakan penduduk P hanya bekerja di pelabuhan dan penduduk Q hanya bekerja sebagai petani. Bagaimana menilai pernyataan itu?",
+      "new_options": [
+        "Pernyataan benar karena satu tempat selalu hanya memiliki satu pekerjaan.",
+        "Seluruh warga Q pasti bekerja di pelabuhan P.",
+        "Foto membuktikan bentang alam tidak berhubungan dengan kegiatan manusia.",
+        "Foto menunjukkan kegiatan yang dapat berkaitan dengan bentang alam, tetapi tidak membuktikan seluruh jenis pekerjaan penduduk."
+      ],
+      "new_explanation": "Foto memperlihatkan contoh kegiatan, bukan daftar pekerjaan setiap penduduk; bentang alam dapat berkaitan dengan usaha yang berkembang tanpa menentukan seluruh pekerjaan.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70450,
+      "number": 56,
+      "action": "revise",
+      "competency": "batas administratif",
+      "old": {
+        "id": "70450",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dalam peta rekaan, Kabupaten A dan Kabupaten B sama-sama berada dalam batas Provinsi C. Pernyataan yang sesuai ialah ...",
+        "explanation": "Gambar batas mendukung keanggotaan keduanya, bukan jumlah seluruh kabupaten yang mungkin ada.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "881c5ad0998eecb20609ad3ecf9c730a11492023729e33c911566c982bd19c75",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281794",
+            "question_id": "70450",
+            "option_text": "A merupakan negara yang terpisah dari semua wilayah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281796",
+            "question_id": "70450",
+            "option_text": "Provinsi C pasti tidak mempunyai kabupaten lain",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281798",
+            "question_id": "70450",
+            "option_text": "batas provinsi tidak berkaitan dengan lokasi",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281800",
+            "question_id": "70450",
+            "option_text": "dua kabupaten itu bagian dari Provinsi C pada peta",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70450",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada peta rekaan, daerah D mempunyai dua bagian yang diberi garis batas berbeda, P dan Q. Kedua bagian berada di dalam garis batas D. Jalan J melintas dari P ke Q tanpa melewati batas D. Kesimpulan yang sesuai adalah ...",
+      "new_options": [
+        "Jalan keluar dari D ketika memasuki Q.",
+        "P dan Q harus berada di negara berbeda.",
+        "Garis batas D tidak dapat ditunjukkan peta.",
+        "Jalan berpindah dari P ke Q, tetapi masih di dalam daerah D."
+      ],
+      "new_explanation": "Jalan hanya melintasi batas antara P dan Q; keduanya berada dalam D dan jalan tidak melewati batas luar D.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70452,
+      "number": 57,
+      "action": "revise",
+      "competency": "perubahan informasi",
+      "old": {
+        "id": "70452",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Jalan pada peta lama tersambung, tetapi pengumuman terbaru menyebut satu jembatan ditutup. Sebelum perjalanan berpendamping, rencana perlu ...",
+        "explanation": "Keadaan terbaru perlu diperhatikan, bukan hanya hubungan jalan pada peta lama.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "0fe4bb6775317d57d4aebc580ce7576c94a99953811de37bcb9f1b8fd578dc53",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281802",
+            "question_id": "70452",
+            "option_text": "menganggap peta lama menjamin jalan selalu terbuka",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281804",
+            "question_id": "70452",
+            "option_text": "melewati jembatan tertutup tanpa arahan",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281806",
+            "question_id": "70452",
+            "option_text": "memeriksa perubahan dan menyesuaikan rute bersama pendamping",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281808",
+            "question_id": "70452",
+            "option_text": "menghapus penunjuk arah utara",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70452",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Denah kunjungan lama menunjukkan sebuah jembatan dapat digunakan. Pengelola mengumumkan jembatan itu mulai ditutup untuk pemeriksaan hari ini. Peta terbaru belum dibuat. Apa tindakan tepat untuk rencana kunjungan kelas?",
+      "new_options": [
+        "Menggunakan jembatan karena tercetak pada denah lama.",
+        "Mengubah semua arah mata angin di denah.",
+        "Mengikuti informasi penutupan dan menyesuaikan rencana bersama pendamping.",
+        "Menganggap semua jalan lain pasti ditutup."
+      ],
+      "new_explanation": "Informasi terbaru mengenai akses perlu diperhatikan, meski gambar peta belum diperbarui. Kondisi jalan lain tidak dapat diasumsikan.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70454,
+      "number": 58,
+      "action": "revise",
+      "competency": "rincian peta",
+      "old": {
+        "id": "70454",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sebuah peta ikhtisar memuat pulau besar tetapi tidak menggambar gang kecil. Hal itu terutama menunjukkan ...",
+        "explanation": "Peta ikhtisar tidak menampilkan semua rincian kecil; ketiadaan gambar bukan bukti ketiadaan objek.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "0fe9d9e93a45f5c841b8ebc4a34f9719e4e3a525aa2d5fe0d11fa065ace4e531",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281810",
+            "question_id": "70454",
+            "option_text": "peta tidak dapat memuat informasi apa pun",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281812",
+            "question_id": "70454",
+            "option_text": "semua gang harus berada di laut",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281814",
+            "question_id": "70454",
+            "option_text": "tingkat rincian peta disesuaikan dengan cakupan dan tujuan",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281816",
+            "question_id": "70454",
+            "option_text": "gang kecil pasti tidak ada di wilayah nyata",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70454",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Peta Indonesia memperlihatkan banyak pulau. Denah satu kelurahan menggambarkan gang dan letak sekolah. Untuk mencari gang di kelurahan tersebut, apa alasan memilih denah kelurahan?",
+      "new_options": [
+        "Denah kelurahan membuktikan pulau-pulau tidak ada.",
+        "Peta Indonesia selalu salah jika tidak menampilkan setiap gang.",
+        "Cakupannya lebih kecil sehingga dapat menampilkan rincian setempat.",
+        "Semua peta mempunyai tingkat rincian yang sama."
+      ],
+      "new_explanation": "Peta dengan cakupan luas biasanya menyederhanakan rincian. Denah lokal lebih sesuai untuk mencari gang dan lokasi setempat.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70456,
+      "number": 59,
+      "action": "revise",
+      "competency": "waktu data",
+      "old": {
+        "id": "70456",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kelompok ingin mencari posisi kabupaten asal pada peta provinsi. Langkah paling berkaitan ialah ...",
+        "explanation": "Nama dan batas membantu mengenali lokasi administratif sesuai peta.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "6c6a89a89a7bd33c94b30d9e70fc7e74607a9be536197c4c502de870280d130e",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281818",
+            "question_id": "70456",
+            "option_text": "memilih warna favorit tanpa membaca nama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281820",
+            "question_id": "70456",
+            "option_text": "menganggap semua kabupaten berada di pusat gambar",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281822",
+            "question_id": "70456",
+            "option_text": "mencocokkan nama, batas wilayah, dan legenda peta",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281824",
+            "question_id": "70456",
+            "option_text": "menggunakan panjang nama sebagai jarak",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70456",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Peta X terbit tahun lalu dan memuat pasar lama. Peta Y berisi keadaan terbaru yang telah dikonfirmasi pengelola pasar, dengan lokasi pasar berbeda. Untuk tugas menunjukkan lokasi pasar sekarang, rujukan yang lebih sesuai adalah ...",
+      "new_options": [
+        "Peta X karena peta lebih tua selalu lebih tepat.",
+        "Keduanya harus dianggap menggambarkan lokasi sekarang di dua tempat sekaligus.",
+        "Peta Y karena memuat keadaan terbaru yang telah dikonfirmasi.",
+        "Tidak satu pun karena lokasi pada peta tidak bisa diperbarui."
+      ],
+      "new_explanation": "Peta Y memenuhi tujuan keadaan sekarang; X berguna untuk mengetahui kondisi lama jika tanggalnya jelas.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70458,
+      "number": 60,
+      "action": "revise",
+      "competency": "arah beberapa ruas",
+      "old": {
+        "id": "70458",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pada denah, pasar tiga ruas di timur sekolah, lalu taman satu ruas di utara pasar. Dari sekolah ke taman melalui pasar, geraknya ...",
+        "explanation": "Rangkaian mengikuti letak pasar terhadap sekolah dan taman terhadap pasar.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "d346ba013efaaad82b06259c93d07b0daf8d98fc3ecee52cf533320c92e112ee",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "281826",
+            "question_id": "70458",
+            "option_text": "satu ruas timur lalu tiga utara",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281828",
+            "question_id": "70458",
+            "option_text": "tiga ruas timur lalu satu utara",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281830",
+            "question_id": "70458",
+            "option_text": "tiga ruas barat lalu satu selatan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281832",
+            "question_id": "70458",
+            "option_text": "langsung empat ruas selatan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70458",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada denah, toko berada dua petak ke timur dari rumah model. Taman berada tiga petak ke utara dari toko, dan balai satu petak ke barat dari taman. Jika jalan model lurus tersedia, posisi balai dibanding rumah adalah ...",
+      "new_options": [
+        "Tiga petak ke timur dan satu ke utara.",
+        "Satu petak ke timur dan tiga petak ke utara.",
+        "Satu petak ke barat dan tiga ke selatan.",
+        "Dua petak ke timur dan empat ke utara."
+      ],
+      "new_explanation": "Perpindahan timur dua dikurangi barat satu menghasilkan satu petak ke timur. Perpindahan utara tetap tiga.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70460,
+      "number": 81,
+      "action": "revise",
+      "competency": "arah dan pilihan rute",
+      "old": {
+        "id": "70460",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di D4, dan pos P di A4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 100 meter.\n\nBerapa panjang perjalanan terpendek dari M ke T tanpa harus singgah di P?",
+        "explanation": "Jalur sah terpendek melalui 6 ruas, misalnya A1 → A2 → A3 → A4 → B4 → C4 → D4. Panjang 6×100=600 m.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "9ebb1a066bc6498dd93ca3e63ccf48d2be4132ae64fc49411ec1d9f5708b25d3",
+        "image_json": "{\"storage_key\":\"f0d2d164d902d092038c14d72fc2c58e98218bddd8204a050042f4da427a7ee5.png\",\"mime_type\":\"image\\/png\",\"byte_size\":22970,\"width\":680,\"height\":545,\"sha256\":\"b7d74c938f0b1f7ec8ba2d5e3d9d4e604fdd091421fb03cce093f79f1bb7478e\",\"original_name\":\"peta-jalan-a.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281834",
+            "question_id": "70460",
+            "option_text": "700 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281836",
+            "question_id": "70460",
+            "option_text": "1000 m",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281838",
+            "question_id": "70460",
+            "option_text": "600 m",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281840",
+            "question_id": "70460",
+            "option_text": "800 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70460",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Pada peta A, sebuah tim permainan harus melalui P sebelum mencapai T dari M. Tim ingin memakai rute dengan jumlah belokan sesedikit mungkin, tanpa mengulang titik. Berapa belokan minimum, dan pada titik mana belokan itu terjadi?",
+      "new_options": [
+        "Dua belokan, di A2 dan B2.",
+        "Satu belokan, di C3.",
+        "Satu belokan, di A4.",
+        "Tidak perlu belok."
+      ],
+      "new_explanation": "M dan T tidak sebaris, sehingga sedikitnya satu belokan diperlukan. Jalur M–A2–A3–P–B4–C4–T bergerak turun lalu kanan, dengan satu belokan di P=A4. Semua titiknya terbuka.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70462,
+      "number": 82,
+      "action": "revise",
+      "competency": "menghitung jalur bersyarat",
+      "old": {
+        "id": "70462",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di D4, dan pos P di A4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 100 meter.\n\nAda berapa urutan perjalanan berbeda dari M ke T yang sama-sama terpendek? Dua urutan berbeda jika ada ruas atau titik yang dilewati berbeda.",
+        "explanation": "Empat jalur terpendek ialah A1–B1–C1–D1–D2–D3–D4; A1–B1–C1–C2–D2–D3–D4; A1–A2–A3–A4–B4–C4–D4; serta A1–A2–A3–B3–B4–C4–D4. Masing-masing enam ruas.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "5267952435aad18bff6e6c02627b6daf7a7e988651e53f905e9bdb699a8612d4",
+        "image_json": "{\"storage_key\":\"f0d2d164d902d092038c14d72fc2c58e98218bddd8204a050042f4da427a7ee5.png\",\"mime_type\":\"image\\/png\",\"byte_size\":22970,\"width\":680,\"height\":545,\"sha256\":\"b7d74c938f0b1f7ec8ba2d5e3d9d4e604fdd091421fb03cce093f79f1bb7478e\",\"original_name\":\"peta-jalan-a.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281842",
+            "question_id": "70462",
+            "option_text": "8",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281844",
+            "question_id": "70462",
+            "option_text": "2",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281846",
+            "question_id": "70462",
+            "option_text": "4",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281848",
+            "question_id": "70462",
+            "option_text": "20",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70462",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada peta A, dari M menuju T harus ditempuh hanya enam ruas yang sah. P justru tidak boleh disinggahi meskipun titik itu terbuka pada gambar. Ada berapa urutan jalur yang memenuhi? [GAMBAR:1]",
+      "new_options": [
+        "Satu.",
+        "Dua.",
+        "Tiga.",
+        "Empat."
+      ],
+      "new_explanation": "Empat rute enam ruas yang sah terdiri atas dua melalui bagian atas (A1–B1–C1, lalu C2 atau D1 hingga D2–D3–D4), satu melalui A2–A3–B3–B4–C4–D4, dan satu melalui P. Karena P dikecualikan, tinggal tiga.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70464,
+      "number": 83,
+      "action": "revise",
+      "competency": "perubahan titik jalan",
+      "old": {
+        "id": "70464",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di D4, dan pos P di A4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 100 meter.\n\nJika wajib singgah di P sebelum mencapai T, berapa panjang perjalanan minimum?",
+        "explanation": "Jarak minimum M ke P 3 ruas dan P ke T 3 ruas. Jumlah 6 ruas atau 600 m.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "43e131688214f595387a7306a50fbb08d3321dac6ef8e43b1f5a30b17572d251",
+        "image_json": "{\"storage_key\":\"f0d2d164d902d092038c14d72fc2c58e98218bddd8204a050042f4da427a7ee5.png\",\"mime_type\":\"image\\/png\",\"byte_size\":22970,\"width\":680,\"height\":545,\"sha256\":\"b7d74c938f0b1f7ec8ba2d5e3d9d4e604fdd091421fb03cce093f79f1bb7478e\",\"original_name\":\"peta-jalan-a.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281850",
+            "question_id": "70464",
+            "option_text": "800 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281852",
+            "question_id": "70464",
+            "option_text": "700 m",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281854",
+            "question_id": "70464",
+            "option_text": "600 m",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281856",
+            "question_id": "70464",
+            "option_text": "1000 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70464",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Pada peta A, selain dua titik X, titik D2 juga dinyatakan tertutup. Berapa panjang minimum perjalanan M ke T sekarang, dan berapa pilihan jalur dengan panjang minimum itu?",
+      "new_options": [
+        "600 m, empat pilihan.",
+        "800 m, satu pilihan.",
+        "600 m, dua pilihan.",
+        "Tidak ada jalur."
+      ],
+      "new_explanation": "Semua jalur atas sepanjang enam ruas melewati D2. Dua rute bawah masih terbuka: lewat A4 lalu B4–C4–T, atau lewat B3 lalu B4–C4–T. Enam ruas merupakan batas minimum dari selisih tiga kolom dan tiga baris, jadi 600 m.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70466,
+      "number": 84,
+      "action": "revise",
+      "competency": "belokan minimum",
+      "old": {
+        "id": "70466",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di D4, dan pos P di A4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 100 meter.\n\nRencana mana merupakan perjalanan sah yang terpendek dari M ke T, tanpa kewajiban singgah di P?",
+        "explanation": "Rencana benar memakai 6 ruas dan menghindari X. Pilihan lain mengulang ruas sehingga lebih panjang, melalui titik tertutup, atau meloncat antartitik yang tidak bersebelahan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "b00686a25589d033313be99aba05769d72ace7b540f439ffa79c70c90ad2159f",
+        "image_json": "{\"storage_key\":\"f0d2d164d902d092038c14d72fc2c58e98218bddd8204a050042f4da427a7ee5.png\",\"mime_type\":\"image\\/png\",\"byte_size\":22970,\"width\":680,\"height\":545,\"sha256\":\"b7d74c938f0b1f7ec8ba2d5e3d9d4e604fdd091421fb03cce093f79f1bb7478e\",\"original_name\":\"peta-jalan-a.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281858",
+            "question_id": "70466",
+            "option_text": "A1 → A3 → A4 → B4 → C4 → D4",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281860",
+            "question_id": "70466",
+            "option_text": "A1 → A2 → A3 → A4 → B4 → C4 → D4",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281862",
+            "question_id": "70466",
+            "option_text": "A1 → B1 → B2 → C2 → D2 → D3 → D4",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281864",
+            "question_id": "70466",
+            "option_text": "A1 → A2 → A1 → A2 → A3 → A4 → B4 → C4 → D4",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70466",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada peta A, M ke T dapat ditempuh melalui enam ruas. Tim diwajibkan memulai dengan satu ruas ke timur, bukan ke selatan. Di antara jalur enam ruas, urutan arah mana yang mempunyai belokan paling sedikit? Simbol Tmr berarti timur dan S berarti selatan. [GAMBAR:1]",
+      "new_options": [
+        "Tmr–Tmr–S–Tmr–S–S.",
+        "Tmr–Tmr–Tmr–S–S–S.",
+        "Tmr–S–Tmr–S–Tmr–S.",
+        "Tmr–Tmr–S–S–Tmr–S."
+      ],
+      "new_explanation": "Rute tiga timur lalu tiga selatan lewat B1, C1, D1, D2, D3, D4, semuanya terbuka. Hanya satu belokan, dan kurang dari satu tidak mungkin karena perlu dua arah. Pilihan lain lebih banyak berbelok atau melewati X.",
+      "correct": 1,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70468,
+      "number": 85,
+      "action": "revise",
+      "competency": "pertukaran akses",
+      "old": {
+        "id": "70468",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di D4, dan pos P di A4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 100 meter.\n\nJika hanya X di B2 dibuka, sementara X lain tetap tertutup dan panjang ruas tidak berubah, berapa perjalanan terpendek M ke T sekarang?",
+        "explanation": "Peta diperiksa ulang setelah satu perubahan. Rute minimum kini 6 ruas, misalnya A1 → A2 → A3 → A4 → B4 → C4 → D4, sehingga 600 m. Membuka satu titik tidak berarti semua X terbuka.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "b6f1aeb1ee115d77d84dec93b0dd069669f40b54fefe378f3abb5edf86d0fb49",
+        "image_json": "{\"storage_key\":\"f0d2d164d902d092038c14d72fc2c58e98218bddd8204a050042f4da427a7ee5.png\",\"mime_type\":\"image\\/png\",\"byte_size\":22970,\"width\":680,\"height\":545,\"sha256\":\"b7d74c938f0b1f7ec8ba2d5e3d9d4e604fdd091421fb03cce093f79f1bb7478e\",\"original_name\":\"peta-jalan-a.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281866",
+            "question_id": "70468",
+            "option_text": "800 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281868",
+            "question_id": "70468",
+            "option_text": "1000 m",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281870",
+            "question_id": "70468",
+            "option_text": "600 m",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281872",
+            "question_id": "70468",
+            "option_text": "700 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70468",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Dalam permainan peta A, B2 dibuka, tetapi B1 ditutup. Titik C3 tetap tertutup. Dari M, pemain ingin tiba di T paling cepat dengan melalui B2. Berapa ruas minimum yang diperlukan?",
+      "new_options": [
+        "Lima ruas.",
+        "Tujuh ruas.",
+        "Enam ruas.",
+        "Delapan ruas."
+      ],
+      "new_explanation": "Rute A1–A2–B2–C2–D2–D3–D4 sah dan memiliki enam ruas. Tidak mungkin lebih pendek karena T berbeda tiga kolom dan tiga baris dari M.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70470,
+      "number": 86,
+      "action": "revise",
+      "competency": "biaya perjalanan model",
+      "old": {
+        "id": "70470",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di E4, dan pos P di E1. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 50 meter.\n\nBerapa panjang perjalanan terpendek dari M ke T tanpa harus singgah di P?",
+        "explanation": "Jalur sah terpendek melalui 7 ruas, misalnya A1 → A2 → A3 → A4 → B4 → C4 → D4 → E4. Panjang 7×50=350 m.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "3b473fa324e03a4b63ba7538e48b1caa51e0c88cf10cb31c6ea4d5a96f92891b",
+        "image_json": "{\"storage_key\":\"f879705923bf22cf7d5d49f261590635a77018fff9b0d6243730808642d226d1.png\",\"mime_type\":\"image\\/png\",\"byte_size\":23211,\"width\":680,\"height\":545,\"sha256\":\"9ed754e9d222e2b324a632062d30dd6fc8ea91abd1cf4316f705bd7ee665874c\",\"original_name\":\"peta-jalan-b.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281874",
+            "question_id": "70470",
+            "option_text": "450 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281876",
+            "question_id": "70470",
+            "option_text": "550 m",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281878",
+            "question_id": "70470",
+            "option_text": "350 m",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281880",
+            "question_id": "70470",
+            "option_text": "400 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70470",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Satu token permainan dipakai untuk setiap 50 meter pada peta B. Pemain berangkat dari M ke T, lalu kembali ke M melalui jalur terpendek yang sama. Berapa token dibutuhkan untuk seluruh perjalanan?",
+      "new_options": [
+        "7 token.",
+        "12 token.",
+        "14 token.",
+        "16 token."
+      ],
+      "new_explanation": "T memerlukan sedikitnya empat perpindahan mendatar dan tiga tegak dari M. Jalur sepanjang tujuh ruas tersedia, misalnya melalui baris 4. Pergi dan kembali memerlukan 7+7=14 ruas masing-masing 50 meter, yaitu 14 token.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70472,
+      "number": 87,
+      "action": "revise",
+      "competency": "batas rute wajib",
+      "old": {
+        "id": "70472",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di E4, dan pos P di E1. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 50 meter.\n\nAda berapa urutan perjalanan berbeda dari M ke T yang sama-sama terpendek? Dua urutan berbeda jika ada ruas atau titik yang dilewati berbeda.",
+        "explanation": "Jalur terpendek harus melintasi kolom C lewat C1 atau C4. Ada empat cara minimum lewat C1 dan empat lewat C4. Total 4+4=8.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "ed84f20061f5c1b168390acf975f012a60a6727c0108b20aae9f4d483b4ab12d",
+        "image_json": "{\"storage_key\":\"f879705923bf22cf7d5d49f261590635a77018fff9b0d6243730808642d226d1.png\",\"mime_type\":\"image\\/png\",\"byte_size\":23211,\"width\":680,\"height\":545,\"sha256\":\"9ed754e9d222e2b324a632062d30dd6fc8ea91abd1cf4316f705bd7ee665874c\",\"original_name\":\"peta-jalan-b.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281882",
+            "question_id": "70472",
+            "option_text": "8",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "281884",
+            "question_id": "70472",
+            "option_text": "4",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281886",
+            "question_id": "70472",
+            "option_text": "35",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281888",
+            "question_id": "70472",
+            "option_text": "16",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70472",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada peta B, pemain harus sampai T dari M melalui salah satu jalur terpendek. Ia mendapat tambahan poin jika melewati P di E1. Dari seluruh delapan jalur terpendek, berapa yang memperoleh tambahan poin tersebut? [GAMBAR:1]",
+      "new_options": [
+        "Satu jalur.",
+        "Dua jalur.",
+        "Empat jalur.",
+        "Delapan jalur."
+      ],
+      "new_explanation": "M ke P membutuhkan empat ruas mendatar lurus dan P ke T tiga ruas tegak lurus. Agar keseluruhan tetap tujuh ruas, kedua bagian harus minimum. Hanya satu jalur: A1–B1–C1–D1–E1–E2–E3–E4.",
+      "correct": 0,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70474,
+      "number": 88,
+      "action": "revise",
+      "competency": "urutan titik singgah",
+      "old": {
+        "id": "70474",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di E4, dan pos P di E1. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 50 meter.\n\nJika wajib singgah di P sebelum mencapai T, berapa panjang perjalanan minimum?",
+        "explanation": "Jarak minimum M ke P 4 ruas dan P ke T 3 ruas. Jumlah 7 ruas atau 350 m.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "11143a316575dd1a5934ab9314db6af50026cfc570be3d3ac05993092c66108e",
+        "image_json": "{\"storage_key\":\"f879705923bf22cf7d5d49f261590635a77018fff9b0d6243730808642d226d1.png\",\"mime_type\":\"image\\/png\",\"byte_size\":23211,\"width\":680,\"height\":545,\"sha256\":\"9ed754e9d222e2b324a632062d30dd6fc8ea91abd1cf4316f705bd7ee665874c\",\"original_name\":\"peta-jalan-b.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281890",
+            "question_id": "70474",
+            "option_text": "450 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281892",
+            "question_id": "70474",
+            "option_text": "350 m",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281894",
+            "question_id": "70474",
+            "option_text": "400 m",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281896",
+            "question_id": "70474",
+            "option_text": "550 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70474",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Panitia model menetapkan dua singgah wajib: pos P dan titik B4, dalam urutan bebas. Berangkat dari M, pemain harus berakhir di T setelah keduanya dikunjungi. Boleh mengulang ruas atau titik, tetapi tidak boleh mencapai T sebelum menuntaskan kedua singgah. Bagaimana perbandingan panjang minimum kedua urutan singgah?",
+      "new_options": [
+        "P lalu B4 lebih pendek 50 m.",
+        "Sama, masing-masing 650 m.",
+        "B4 lalu P lebih pendek 100 m.",
+        "Kedua urutan sama panjang, 350 m."
+      ],
+      "new_explanation": "Urutan M–P–B4–T memerlukan sedikitnya 4+6+3=13 ruas. Urutan M–B4–P–T juga 4+6+3=13. Jalur P–B4 sepanjang enam ruas dapat melalui D1–D2–D3–D4–C4–B4 tanpa T, dan sebaliknya. Kedua urutan dapat mencapai batas minimum tersebut, yaitu 13×50=650 m.",
+      "correct": 1,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70476,
+      "number": 89,
+      "action": "revise",
+      "competency": "jumlah rute pembanding",
+      "old": {
+        "id": "70476",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di E4, dan pos P di E1. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 50 meter.\n\nRencana mana merupakan perjalanan sah yang terpendek dari M ke T, tanpa kewajiban singgah di P?",
+        "explanation": "Rencana benar memakai 7 ruas dan menghindari X. Pilihan lain mengulang ruas sehingga lebih panjang, melalui titik tertutup, atau meloncat antartitik yang tidak bersebelahan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "da5e9bb8343f871a79c8e99ac9ea0172e123c6531307ac9e896258faa05f281b",
+        "image_json": "{\"storage_key\":\"f879705923bf22cf7d5d49f261590635a77018fff9b0d6243730808642d226d1.png\",\"mime_type\":\"image\\/png\",\"byte_size\":23211,\"width\":680,\"height\":545,\"sha256\":\"9ed754e9d222e2b324a632062d30dd6fc8ea91abd1cf4316f705bd7ee665874c\",\"original_name\":\"peta-jalan-b.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281898",
+            "question_id": "70476",
+            "option_text": "A1 → B1 → C1 → C2 → D2 → E2 → E3 → E4",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281900",
+            "question_id": "70476",
+            "option_text": "A1 → A2 → A3 → A4 → B4 → C4 → D4 → E4",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281902",
+            "question_id": "70476",
+            "option_text": "A1 → A3 → A4 → B4 → C4 → D4 → E4",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281904",
+            "question_id": "70476",
+            "option_text": "A1 → A2 → A1 → A2 → A3 → A4 → B4 → C4 → D4 → E4",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70476",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada peta B, seorang pemain berpendapat semua jalur terpendek dari M ke T harus melalui C1. Bukti yang paling tepat membantahnya adalah ... [GAMBAR:1]",
+      "new_options": [
+        "Jalur A1–B1–C1–D1–E1–E2–E3–E4, tujuh ruas.",
+        "Jalur A1–A2–A3–A4–B4–C4–D4–E4, tujuh ruas tanpa C1.",
+        "Jalur A1–B1–C1–C2–D2–E2–E3–E4, tujuh ruas.",
+        "Jalur A1–A3–A4–B4–C4–D4–E4, enam ruas."
+      ],
+      "new_explanation": "Rute yang melalui C4 pada pilihan benar memiliki tujuh ruas sah, menghindari semua X dan tidak melalui C1. Selisih kolom empat serta baris tiga membuktikan tujuh merupakan minimum.",
+      "correct": 1,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70478,
+      "number": 90,
+      "action": "revise",
+      "competency": "kombinasi jalur",
+      "old": {
+        "id": "70478",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di E4, dan pos P di E1. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 50 meter.\n\nJika hanya X di C2 dibuka, sementara X lain tetap tertutup dan panjang ruas tidak berubah, berapa perjalanan terpendek M ke T sekarang?",
+        "explanation": "Peta diperiksa ulang setelah satu perubahan. Rute minimum kini 7 ruas, misalnya A1 → A2 → A3 → A4 → B4 → C4 → D4 → E4, sehingga 350 m. Membuka satu titik tidak berarti semua X terbuka.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "6f3042e1da85adfb401b0c72302bfd3fdfe329254953ff75bafa88fa2f4d19d1",
+        "image_json": "{\"storage_key\":\"f879705923bf22cf7d5d49f261590635a77018fff9b0d6243730808642d226d1.png\",\"mime_type\":\"image\\/png\",\"byte_size\":23211,\"width\":680,\"height\":545,\"sha256\":\"9ed754e9d222e2b324a632062d30dd6fc8ea91abd1cf4316f705bd7ee665874c\",\"original_name\":\"peta-jalan-b.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281906",
+            "question_id": "70478",
+            "option_text": "550 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281908",
+            "question_id": "70478",
+            "option_text": "450 m",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281910",
+            "question_id": "70478",
+            "option_text": "350 m",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281912",
+            "question_id": "70478",
+            "option_text": "400 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70478",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Peta B semula memiliki delapan jalur terpendek M ke T. Titik C2 dibuka, C3 tetap tertutup. Berapa jalur terpendek tambahan yang muncul setelah pembukaan itu?",
+      "new_options": [
+        "Empat.",
+        "Enam.",
+        "Sembilan.",
+        "Tujuh belas."
+      ],
+      "new_explanation": "Semua jalur baru sepanjang tujuh ruas melalui C2. Dari M ke C2, dua langkah ke kanan dan satu ke bawah dapat diurutkan dengan tiga cara, melalui B2 atau C1. Dari C2 harus ke D2 karena C3 tertutup, lalu D2 ke T satu kanan dan dua bawah dalam tiga urutan. Jadi tambahan 3×3=9 jalur.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70480,
+      "number": 91,
+      "action": "revise",
+      "competency": "titik penghubung",
+      "old": {
+        "id": "70480",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A3, T di E3, dan pos P di A4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 100 meter.\n\nBerapa panjang perjalanan terpendek dari M ke T tanpa harus singgah di P?",
+        "explanation": "Jalur sah terpendek melalui 8 ruas, misalnya A3 → A2 → A1 → B1 → C1 → D1 → D2 → D3 → E3. Panjang 8×100=800 m.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "d7680ea66e6add0bd7834e8d454e06edce7e3f51ce407683652e78ae07eaa91e",
+        "image_json": "{\"storage_key\":\"d0c260c1094daed8a2d59d0af71c00c29ebd0d560eec07cca53bffa86f52ca7d.png\",\"mime_type\":\"image\\/png\",\"byte_size\":23439,\"width\":680,\"height\":545,\"sha256\":\"00c28c7e995a0b48b1f4d3141917416859919f91c9a0763efaf12969c8524ced\",\"original_name\":\"peta-jalan-c.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281914",
+            "question_id": "70480",
+            "option_text": "1000 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281916",
+            "question_id": "70480",
+            "option_text": "1200 m",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281918",
+            "question_id": "70480",
+            "option_text": "800 m",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281920",
+            "question_id": "70480",
+            "option_text": "900 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70480",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Peta C memuat tiga X pada kolom C. Dengan keadaan awal pada gambar, berapa titik terbuka di kolom C yang menghubungkan sisi kiri dan kanan, dan apa akibat jika titik itu juga ditutup? [GAMBAR:1]",
+      "new_options": [
+        "Dua, yaitu C1 dan C4; M tetap dapat mencapai T.",
+        "Tiga, yaitu C2, C3, C4; semua jalur lebih pendek.",
+        "Satu, yaitu C1; M tidak dapat lagi mencapai T.",
+        "Satu, yaitu C3; M masih bisa melalui C1."
+      ],
+      "new_explanation": "Kolom C harus dilewati untuk berpindah dari kolom A ke E. C2, C3 dan C4 tertutup, hanya C1 terbuka. Jika C1 juga ditutup, tidak ada lintasan mendatar yang menghubungkan kedua sisi.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70482,
+      "number": 92,
+      "action": "revise",
+      "competency": "jalur dengan titik tambahan",
+      "old": {
+        "id": "70482",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A3, T di E3, dan pos P di A4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 100 meter.\n\nAda berapa urutan perjalanan berbeda dari M ke T yang sama-sama terpendek? Dua urutan berbeda jika ada ruas atau titik yang dilewati berbeda.",
+        "explanation": "Semua jalur minimum melewati C1. Di sisi kiri ada tiga cara minimum mencapai B1 sebelum C1; di kanan ada tiga cara dari D1 menuju E3. Gabungannya 3×3=9.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "9819bdca7066c478f6c4d1f12baf8e36dbd9b31b824ce148a7d74ecda8b2adcc",
+        "image_json": "{\"storage_key\":\"d0c260c1094daed8a2d59d0af71c00c29ebd0d560eec07cca53bffa86f52ca7d.png\",\"mime_type\":\"image\\/png\",\"byte_size\":23439,\"width\":680,\"height\":545,\"sha256\":\"00c28c7e995a0b48b1f4d3141917416859919f91c9a0763efaf12969c8524ced\",\"original_name\":\"peta-jalan-c.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281922",
+            "question_id": "70482",
+            "option_text": "3",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281924",
+            "question_id": "70482",
+            "option_text": "18",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281926",
+            "question_id": "70482",
+            "option_text": "1",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281928",
+            "question_id": "70482",
+            "option_text": "9",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70482",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Dalam peta C, pilih jalur M ke T yang panjangnya minimum. Jika wajib melewati B2 dan D2 sekaligus, berapa urutan jalur minimum yang tersedia?",
+      "new_options": [
+        "Dua.",
+        "Enam.",
+        "Sembilan.",
+        "Empat."
+      ],
+      "new_explanation": "Jalur minimum harus melewati C1, panjang delapan ruas. M ke B2 dengan dua langkah dapat melalui A2 atau B3 (dua cara), lalu B2–B1–C1–D1–D2. D2 ke T dua langkah melalui D3 atau E2 (dua cara). Total 2×2=4 jalur.",
+      "correct": 3,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70484,
+      "number": 93,
+      "action": "revise",
+      "competency": "pembukaan titik optimal",
+      "old": {
+        "id": "70484",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A3, T di E3, dan pos P di A4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 100 meter.\n\nJika wajib singgah di P sebelum mencapai T, berapa panjang perjalanan minimum?",
+        "explanation": "Jarak minimum M ke P 1 ruas dan P ke T 9 ruas. Jumlah 10 ruas atau 1000 m.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "da6ce3296942d1c43565ed1b83a73d96ad159bf2fd98bdec3847ac17adb03fbf",
+        "image_json": "{\"storage_key\":\"d0c260c1094daed8a2d59d0af71c00c29ebd0d560eec07cca53bffa86f52ca7d.png\",\"mime_type\":\"image\\/png\",\"byte_size\":23439,\"width\":680,\"height\":545,\"sha256\":\"00c28c7e995a0b48b1f4d3141917416859919f91c9a0763efaf12969c8524ced\",\"original_name\":\"peta-jalan-c.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281930",
+            "question_id": "70484",
+            "option_text": "1200 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281932",
+            "question_id": "70484",
+            "option_text": "1100 m",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281934",
+            "question_id": "70484",
+            "option_text": "1000 m",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281936",
+            "question_id": "70484",
+            "option_text": "1400 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70484",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada peta C, panitia permainan boleh membuka tepat satu X tanpa mengubah ruas lainnya. Pilih titik agar jarak M ke T menjadi sekecil mungkin, dan hitung panjangnya. [GAMBAR:1]",
+      "new_options": [
+        "C2, 400 m.",
+        "C4, 400 m.",
+        "C3, 400 m.",
+        "C3, 600 m."
+      ],
+      "new_explanation": "C3 berada satu baris dengan M dan T. Membukanya memungkinkan jalur A3–B3–C3–D3–E3, empat ruas atau 400 m. Selisih kolom empat membuktikan tidak bisa lebih pendek. Membuka C2 atau C4 tetap memerlukan perpindahan baris.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70486,
+      "number": 94,
+      "action": "revise",
+      "competency": "perbandingan perubahan",
+      "old": {
+        "id": "70486",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A3, T di E3, dan pos P di A4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 100 meter.\n\nRencana mana merupakan perjalanan sah yang terpendek dari M ke T, tanpa kewajiban singgah di P?",
+        "explanation": "Rencana benar memakai 8 ruas dan menghindari X. Pilihan lain mengulang ruas sehingga lebih panjang, melalui titik tertutup, atau meloncat antartitik yang tidak bersebelahan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "b5d6ba3c6934a3cb718a98d06664d284f4dfd76071b97c3413adba5fcdfe790e",
+        "image_json": "{\"storage_key\":\"d0c260c1094daed8a2d59d0af71c00c29ebd0d560eec07cca53bffa86f52ca7d.png\",\"mime_type\":\"image\\/png\",\"byte_size\":23439,\"width\":680,\"height\":545,\"sha256\":\"00c28c7e995a0b48b1f4d3141917416859919f91c9a0763efaf12969c8524ced\",\"original_name\":\"peta-jalan-c.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281938",
+            "question_id": "70486",
+            "option_text": "A3 → B3 → C3 → C2 → D2 → E2 → E3",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281940",
+            "question_id": "70486",
+            "option_text": "A3 → A1 → B1 → C1 → D1 → D2 → D3 → E3",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281942",
+            "question_id": "70486",
+            "option_text": "A3 → A2 → A1 → B1 → C1 → D1 → D2 → D3 → E3",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281944",
+            "question_id": "70486",
+            "option_text": "A3 → A2 → A3 → A2 → A1 → B1 → C1 → D1 → D2 → D3 → E3",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70486",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Peta C semula memerlukan rute minimum delapan ruas. Ada dua usul perubahan terpisah: membuka C2 saja, atau membuka C4 saja. Bagaimana jarak minimum hasil masing-masing usul?",
+      "new_options": [
+        "C2 400 m dan C4 600 m.",
+        "C2 600 m dan C4 800 m.",
+        "Keduanya 600 m.",
+        "Keduanya 400 m."
+      ],
+      "new_explanation": "Dengan C2 terbuka, rute dapat berjalan dari A3 ke A2, B2, C2, D2, D3, E3. Dengan C4 terbuka, rute dapat melalui A4, B4, C4, D4, D3, E3. Keduanya enam ruas. Selain empat langkah mendatar diperlukan naik-turun satu baris (atau turun-naik), sehingga minimum 600 m.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70488,
+      "number": 95,
+      "action": "revise",
+      "competency": "biaya singgah terpisah",
+      "old": {
+        "id": "70488",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A3, T di E3, dan pos P di A4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 100 meter.\n\nJika hanya X di C2 dibuka, sementara X lain tetap tertutup dan panjang ruas tidak berubah, berapa perjalanan terpendek M ke T sekarang?",
+        "explanation": "Peta diperiksa ulang setelah satu perubahan. Rute minimum kini 6 ruas, misalnya A3 → A2 → B2 → C2 → D2 → D3 → E3, sehingga 600 m. Membuka satu titik tidak berarti semua X terbuka.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "091c6cd52b335178eea6ba781d2944f3b49772ed5bc7a4f7f5fd3df940f7464c",
+        "image_json": "{\"storage_key\":\"d0c260c1094daed8a2d59d0af71c00c29ebd0d560eec07cca53bffa86f52ca7d.png\",\"mime_type\":\"image\\/png\",\"byte_size\":23439,\"width\":680,\"height\":545,\"sha256\":\"00c28c7e995a0b48b1f4d3141917416859919f91c9a0763efaf12969c8524ced\",\"original_name\":\"peta-jalan-c.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281946",
+            "question_id": "70488",
+            "option_text": "600 m",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "281948",
+            "question_id": "70488",
+            "option_text": "800 m",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281950",
+            "question_id": "70488",
+            "option_text": "700 m",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281952",
+            "question_id": "70488",
+            "option_text": "1000 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70488",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada peta C, seorang pemain boleh langsung menuju T atau singgah dahulu di P. Ia harus memakai rute sah terpendek untuk pilihan yang diambil. Berapa meter lebih panjang pilihan singgah di P dibanding langsung menuju T? [GAMBAR:1]",
+      "new_options": [
+        "200 m.",
+        "100 m.",
+        "300 m.",
+        "Tidak lebih panjang."
+      ],
+      "new_explanation": "Jalur langsung minimal delapan ruas melalui C1. Singgah P=A4 memerlukan satu ruas M ke P, lalu sedikitnya sembilan ruas dari P ke T karena harus naik tiga baris ke C1 dan turun dua baris lagi. Total sepuluh ruas, selisih dua ruas atau 200 m.",
+      "correct": 0,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70490,
+      "number": 96,
+      "action": "revise",
+      "competency": "perpanjangan rute",
+      "old": {
+        "id": "70490",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di E1, dan pos P di B4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 25 meter.\n\nBerapa panjang perjalanan terpendek dari M ke T tanpa harus singgah di P?",
+        "explanation": "Jalur sah terpendek melalui 12 ruas, misalnya A1 → A2 → A3 → A4 → A5 → B5 → C5 → D5 → D4 → D3 → D2 → D1 → E1. Panjang 12×25=300 m.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "eb20e7b15128d2a626a50406df902279df62aad24e03a2061d72b1388020073c",
+        "image_json": "{\"storage_key\":\"c4c80658ab46d627ff2528d51314663a043cadd3be91d605387147cecba592e5.png\",\"mime_type\":\"image\\/png\",\"byte_size\":24736,\"width\":680,\"height\":635,\"sha256\":\"69a58cfa460bf343511e894e4f291ba47b2d5e3abf57d76caf27458626200c72\",\"original_name\":\"peta-jalan-d.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281954",
+            "question_id": "70490",
+            "option_text": "325 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281956",
+            "question_id": "70490",
+            "option_text": "400 m",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281958",
+            "question_id": "70490",
+            "option_text": "300 m",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281960",
+            "question_id": "70490",
+            "option_text": "350 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70490",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Pada peta D, M dan T berada pada baris yang sama. Tanpa X, jarak lurus mendatar keduanya empat ruas. Berapa meter tambahan yang diperlukan oleh rute terpendek dengan X seperti pada peta?",
+      "new_options": [
+        "100 m.",
+        "300 m.",
+        "200 m.",
+        "400 m."
+      ],
+      "new_explanation": "Saat kolom C hanya terbuka di C5, rute harus turun empat baris dan naik kembali empat baris, di samping empat ruas mendatar. Total 12 ruas dibanding empat, tambahan delapan ruas. Delapan kali 25 m = 200 m.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70492,
+      "number": 97,
+      "action": "revise",
+      "competency": "kombinasi perjalanan",
+      "old": {
+        "id": "70492",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di E1, dan pos P di B4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 25 meter.\n\nAda berapa urutan perjalanan berbeda dari M ke T yang sama-sama terpendek? Dua urutan berbeda jika ada ruas atau titik yang dilewati berbeda.",
+        "explanation": "Semua jalur minimum melewati C5. Ada lima cara minimum dari A1 ke B5 dan lima cara dari D5 ke E1. Gabungannya 5×5=25.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "58d6b4726b5373b111ed2c515ec52dff963442e3b6f2d2bab5caa8c78ced8879",
+        "image_json": "{\"storage_key\":\"c4c80658ab46d627ff2528d51314663a043cadd3be91d605387147cecba592e5.png\",\"mime_type\":\"image\\/png\",\"byte_size\":24736,\"width\":680,\"height\":635,\"sha256\":\"69a58cfa460bf343511e894e4f291ba47b2d5e3abf57d76caf27458626200c72\",\"original_name\":\"peta-jalan-d.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281962",
+            "question_id": "70492",
+            "option_text": "5",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281964",
+            "question_id": "70492",
+            "option_text": "25",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "281966",
+            "question_id": "70492",
+            "option_text": "50",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "281968",
+            "question_id": "70492",
+            "option_text": "10",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70492",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Peta D menyediakan 25 jalur terpendek dari M ke T. Jika pemain harus singgah P di B4 tanpa menambah panjang rute, berapa dari 25 jalur itu yang memenuhi? [GAMBAR:1]",
+      "new_options": [
+        "5 jalur.",
+        "20 jalur.",
+        "10 jalur.",
+        "25 jalur."
+      ],
+      "new_explanation": "Dari M ke P, jalur minimum memiliki satu langkah ke kanan dan tiga ke bawah, sehingga ada empat letak langkah kanan. Dari P ke C5 harus lewat B5, satu cara. Dari C5 menuju T, ada satu cara ke D5 lalu lima cara menempatkan satu langkah kanan di antara empat langkah ke atas. Total 4×1×5=20.",
+      "correct": 1,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70494,
+      "number": 98,
+      "action": "revise",
+      "competency": "membandingkan dua pembukaan",
+      "old": {
+        "id": "70494",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di E1, dan pos P di B4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 25 meter.\n\nJika wajib singgah di P sebelum mencapai T, berapa panjang perjalanan minimum?",
+        "explanation": "Jarak minimum M ke P 4 ruas dan P ke T 8 ruas. Jumlah 12 ruas atau 300 m.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "c2b8c7ad344a37a3a5170d6d6cccce3dd6f4b8fe608b82cbe78236f3ca07fa85",
+        "image_json": "{\"storage_key\":\"c4c80658ab46d627ff2528d51314663a043cadd3be91d605387147cecba592e5.png\",\"mime_type\":\"image\\/png\",\"byte_size\":24736,\"width\":680,\"height\":635,\"sha256\":\"69a58cfa460bf343511e894e4f291ba47b2d5e3abf57d76caf27458626200c72\",\"original_name\":\"peta-jalan-d.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281970",
+            "question_id": "70494",
+            "option_text": "325 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281972",
+            "question_id": "70494",
+            "option_text": "350 m",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281974",
+            "question_id": "70494",
+            "option_text": "300 m",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281976",
+            "question_id": "70494",
+            "option_text": "400 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70494",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Pada peta D, usul A membuka C2 saja dan usul B membuka C4 saja. Setiap ruas tetap 25 m; X lainnya tetap tertutup. Selisih panjang rute minimum M ke T antara kedua usul adalah ...",
+      "new_options": [
+        "50 m; usul A lebih pendek.",
+        "100 m; usul B lebih pendek.",
+        "100 m; usul A lebih pendek.",
+        "Keduanya sama."
+      ],
+      "new_explanation": "Melalui C2, dibutuhkan empat langkah mendatar dan dua tegak, total enam ruas. Melalui C4, empat mendatar dan enam tegak, total sepuluh. Selisih empat ruas ×25 m=100 m. Jalur A lebih pendek.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70496,
+      "number": 99,
+      "action": "revise",
+      "competency": "simpul semua jalur",
+      "old": {
+        "id": "70496",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di E1, dan pos P di B4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 25 meter.\n\nRencana mana merupakan perjalanan sah yang terpendek dari M ke T, tanpa kewajiban singgah di P?",
+        "explanation": "Rencana benar memakai 12 ruas dan menghindari X. Pilihan lain mengulang ruas sehingga lebih panjang, melalui titik tertutup, atau meloncat antartitik yang tidak bersebelahan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "89513b904f7be99658a156693e8576d27ea96535a4a4ffb72745b373a6e8fc78",
+        "image_json": "{\"storage_key\":\"c4c80658ab46d627ff2528d51314663a043cadd3be91d605387147cecba592e5.png\",\"mime_type\":\"image\\/png\",\"byte_size\":24736,\"width\":680,\"height\":635,\"sha256\":\"69a58cfa460bf343511e894e4f291ba47b2d5e3abf57d76caf27458626200c72\",\"original_name\":\"peta-jalan-d.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281978",
+            "question_id": "70496",
+            "option_text": "A1 → A2 → A1 → A2 → A3 → A4 → A5 → B5 → C5 → D5 → D4 → D3 → D2 → D1 → E1",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281980",
+            "question_id": "70496",
+            "option_text": "A1 → B1 → C1 → D1 → E1",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281982",
+            "question_id": "70496",
+            "option_text": "A1 → A2 → A3 → A4 → A5 → B5 → C5 → D5 → D4 → D3 → D2 → D1 → E1",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281984",
+            "question_id": "70496",
+            "option_text": "A1 → A3 → A4 → A5 → B5 → C5 → D5 → D4 → D3 → D2 → D1 → E1",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70496",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada peta D, titik P=B4 tidak wajib disinggahi. Pilih pasangan titik yang pasti dilewati setiap rute M ke T yang sah, bukan hanya rute terpendek. [GAMBAR:1]",
+      "new_options": [
+        "A5 dan E5.",
+        "B4 dan D3.",
+        "B5 dan D5.",
+        "A2 dan E2."
+      ],
+      "new_explanation": "Satu-satunya titik terbuka yang dapat melintasi kolom C ialah C5. Untuk masuk ke C5 dari kiri dan keluar ke kanan, rute harus melewati B5 dan D5. Titik lain dapat dihindari dengan jalur yang sesuai.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    },
+    {
+      "id": 70498,
+      "number": 100,
+      "action": "revise",
+      "competency": "penghematan bertahap",
+      "old": {
+        "id": "70498",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nPeta rekaan jaringan jalan menunjukkan M di A1, T di E1, dan pos P di B4. Titik bertanda X tidak boleh dilewati. Perjalanan hanya melalui ruas mendatar atau tegak antartitik bersebelahan, tanpa memotong diagonal. Setiap ruas panjangnya 25 meter.\n\nJika hanya X di C1 dibuka, sementara X lain tetap tertutup dan panjang ruas tidak berubah, berapa perjalanan terpendek M ke T sekarang?",
+        "explanation": "Peta diperiksa ulang setelah satu perubahan. Rute minimum kini 4 ruas, misalnya A1 → B1 → C1 → D1 → E1, sehingga 100 m. Membuka satu titik tidak berarti semua X terbuka.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/ipas/06-peta-dan-bentang-alam-indonesia; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 05:23:47",
+        "updated_at": "2026-11-17 05:23:47",
+        "answer_key": null,
+        "fingerprint": "e3f7751b4ed125dec26e941cba6e55a476cad2492c8734d454a7d49d498c0c13",
+        "image_json": "{\"storage_key\":\"c4c80658ab46d627ff2528d51314663a043cadd3be91d605387147cecba592e5.png\",\"mime_type\":\"image\\/png\",\"byte_size\":24736,\"width\":680,\"height\":635,\"sha256\":\"69a58cfa460bf343511e894e4f291ba47b2d5e3abf57d76caf27458626200c72\",\"original_name\":\"peta-jalan-d.png\",\"text_markers_version\":1}",
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "281986",
+            "question_id": "70498",
+            "option_text": "150 m",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "281988",
+            "question_id": "70498",
+            "option_text": "200 m",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "281990",
+            "question_id": "70498",
+            "option_text": "100 m",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "281992",
+            "question_id": "70498",
+            "option_text": "125 m",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "70498",
+            "subject_id": "7",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "ipas",
+            "subject_name": "IPAS",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "[GAMBAR:1] Dalam peta D, perubahan pertama membuka C3 saja. Perubahan kedua kemudian juga membuka C1, tanpa menutup C3 lagi. Jarak awal M ke T terpendek 300 m. Berapa penghematan pada perubahan pertama dan penghematan tambahan pada perubahan kedua, dibanding keadaan tepat sebelum tiap perubahan?",
+      "new_options": [
+        "100 m lalu 200 m.",
+        "200 m lalu 100 m.",
+        "100 m lalu 100 m.",
+        "50 m lalu 150 m."
+      ],
+      "new_explanation": "C3 memungkinkan empat ruas mendatar dan empat ruas tegak, total delapan ruas atau 200 m, hemat 100 m dari 300 m. C1 memungkinkan empat ruas mendatar lurus, 100 m, hemat 100 m lagi dari 200 m.",
+      "correct": 2,
+      "keep_image": true,
+      "reason": "Natural map orientation, scope, legends, scale and constrained fictional routes; original images, ID and tier preserved."
+    }
+  ],
+  "alias_sources": []
+}

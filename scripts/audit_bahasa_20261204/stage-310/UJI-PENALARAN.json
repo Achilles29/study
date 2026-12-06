@@ -1,0 +1,326 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "2267b51e5a17788ea1e809569b69c42a6dbf1668c84d0e9dcee210cd82a0dce5",
+  "scope": "40 independent semantic checks, 37 finite model aspects with the same mathematical structures, including symbolic exhibit components, schedules and capacities; #69/75/93 evidence interpretation manually checked.",
+  "original_verifier_sha256": "48274214820935d9ae5576d7808194a7bde852bb5feb448654fa29b7cf2b8644",
+  "records": [
+    {
+      "number": 61,
+      "id": 47962,
+      "key": "C",
+      "answer": "1 P/1 Q/2 R atau 1 P/2 Q/1 R; keduanya menghasilkan 4 barang",
+      "reason": "P wajib satu memakai2M; jika Q2 R2 perlu6N. Dua alternatif empat memakai3M5N atau4M4N.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 47964,
+      "key": "A",
+      "answer": "8 menit",
+      "reason": "Tata dua kartu sampai4, kartu terakhir perlu3 menunggu+1 kemas, batas8. Jadwal tata0–2/2–4 dan kemas5–6/7–8 mencapai.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 47966,
+      "key": "B",
+      "answer": "memeriksa ulang ketepatan waktu Y atau Z; salah satunya cukup",
+      "reason": "A macet membuat X/Z lambat, hanya Z salah; B membuat X/Y lambat hanya Y salah. C melanggar tepat satu. Y atau Z membedakan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 47968,
+      "key": "A",
+      "answer": "P dan R; Q dan S dapat tetap dipajang.",
+      "reason": "Label A hanya di X, X ada di P dan R, Y/Z tanpa A sehingga Q/S tidak perlu disisihkan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 47970,
+      "key": "D",
+      "answer": "5 lembar",
+      "reason": "Tiga potongan4 masing-masing memerlukan lembar6 sendiri, sisa2 tak bisa untuk3. Tiga potongan3 butuh dua lembar lagi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 47972,
+      "key": "A",
+      "answer": "4 perjalanan",
+      "reason": "Satu peti khusus sendiri; sisa11 nilai dibagi kapasitas5 memerlukan minimal3, pembagian5/4/2 cukup, total4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 47974,
+      "key": "D",
+      "answer": "pesan P/Q/R, seluruh 7 kotak baru; jika tawaran terbesar gagal, masih ada 1 kotak lama dan 4 baru",
+      "reason": "Empat barang baru diperlukan. Jika tiga dipesan, kehilangan terbesar3 menyisakan4; jika hanya dua, kehilangan satu menyisakan paling banyak3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 47976,
+      "key": "B",
+      "answer": "kedua urutan sama cepat, selesai menit 9",
+      "reason": "Total pemeriksaan6 dan kemas terakhir3, batas9. XY atau YX memakai meja kemas terpisah dan selesai9.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 47978,
+      "key": "A",
+      "answer": "klaim itu ditolak oleh Selasa/Rabu; penjualan Senin juga menunjukkan berhentinya produksi baru tidak otomatis menghentikan semua penjualan",
+      "reason": "Selasa mesin bekerja tapi toko tutup; Rabu barang belum tiba, dua kontra contoh. Senin produksi berhenti tapi stok lama tersedia."
+    },
+    {
+      "number": 70,
+      "id": 47980,
+      "key": "B",
+      "answer": "keluarkan 2 dan 5; Timur 2 pesanan/3 kotak, Barat 2 pesanan/2 kotak",
+      "reason": "Penggantian2→5→6 membatalkan 2/5. Timur1 dan6 jumlah1+2=3, barat3/4 dua.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 47982,
+      "key": "C",
+      "answer": "1 dan 6",
+      "reason": "Kiriman6 dari8 dengan maksimum2 lama membuat baru4–6. Jual3 baru memberi minimum1; jual3 lama setelah kirim6 baru memberi maksimum6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 47984,
+      "key": "A",
+      "answer": "pada tahap mewarnai saja",
+      "reason": "Warna awal2, bahan siap warna1+2=3, kapasitas warna2 hanya empat total. Menambah warna1 mencapai lima, kemasan5 cukup.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 47986,
+      "key": "A",
+      "answer": "jika kendaraan tersedia 08.30, ia dapat menunggu Q hingga 08.40 lalu keduanya tiba 09.00; keterlambatan 10 menit terjadi sesudah batas kesiapan bersama itu",
+      "reason": "Q baru siap08.40, kendaraan jadwal08.30 memberi keberangkatan08.40, tiba09.00. Aktual08.50 tiba09.10.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 47988,
+      "key": "A",
+      "answer": "08.02",
+      "reason": "Perahu terakhir yang tiba≤08.12 ialah08.08. Kendaraan terakhir tiba dermaga≤08.08 berangkat08.04. Kurangi kemas2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 47990,
+      "key": "C",
+      "answer": "kancing rusak yang ditemukan berasal dari B; Q masih mungkin mempunyai atau tidak mempunyai kancing rusak",
+      "reason": "A semua baik tanpa perubahan kondisi, barang rusak pasti B. Satu rusak di P tidak menentukan jumlah rusak lain atau lokasi Q."
+    },
+    {
+      "number": 76,
+      "id": 47992,
+      "key": "B",
+      "answer": "1 slot tambahan; total tiga slot memungkinkan kartu kelima selesai tepat menit7.",
+      "reason": "Dua slot awal0/1/3/4/6 menghasilkan akhir9. Tiga slot awal0/1/2/3/4, selesai3–7, minimum satu tambahan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 47994,
+      "key": "B",
+      "answer": "1 P/1 Q/2 R, dan tidak ada rencana lain yang mencapai 2 R",
+      "reason": "Min P/Q memakai3 pita3 kartu, sisa2/2 untuk dua R. P ekstra menghabiskan pita, Q ekstra menghabiskan kartu, tak bisa dua R.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 47996,
+      "key": "B",
+      "answer": "12 menit",
+      "reason": "Tahap P mulai minimal2, tiga jobs ×3=9 sampai11; K terakhir1 sampai12, jadwal pipeline mencapai.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 47998,
+      "key": "D",
+      "answer": "3 pesanan; tunda 3 P atau 2 P dan 1 Q.",
+      "reason": "Satu P stok membuat permintaan baru13 bagian, stok8 selisih5. Dua P hemat4 tidak cukup, tiga P hemat6 atau2P1Q hemat5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 48000,
+      "key": "C",
+      "answer": "buat 4 di pabrik, pindah 1 ke gudang; kendaraan pabrik membawa 3 dan gudang membawa 4",
+      "reason": "Total7 memerlukan semua4 produksi dan3 stok. Kapasitas pabrik3 memaksa pindah minimal1, gudang bisa4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 48002,
+      "key": "A",
+      "answer": "3 peti tambahan",
+      "reason": "Rabu pagi A/B/C masih berjalan dan D/E baru mulai, puncak5; dua tersedia kekurangan3. Kamis puncak4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 48004,
+      "key": "D",
+      "answer": "I dan II; III meminta kendaraan berangkat sebelum kembali.",
+      "reason": "X3 dan Z1 harus tiba4, kapasitas3 kendaraan tunggal gagal. Tambah mobil1 atau kapasitas4 cukup, jadwal2 sebelum kembali4 mustahil.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 48006,
+      "key": "A",
+      "answer": "R, P, Q; total P6, Q6, R9.",
+      "reason": "P peti satu lebih banyak dari Q karena kantong1 vs2. 6/5 memberi total7 sama R7 gagal; 5/4 memberi6/6 dan R9.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 48008,
+      "key": "D",
+      "answer": "8 menit; R1–B1–B2–R2 atau R1–B2–B1–R2.",
+      "reason": "Urutan wajib merah-biru-merah memerlukan2 pergantian, masing-masing2 dan empat penandaan1. B2 di tengah bersama B1 memberikan dua urutan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 48010,
+      "key": "D",
+      "answer": "8 lembar",
+      "reason": "Tujuh lembar memberi14 kartu dan7 token, tiap putaran mengurangi2 token dan menambah1 kartu, maksimal3 putaran=17. Delapan awal16 tambah2=18.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 48012,
+      "key": "C",
+      "answer": "P saja; jika A atau B terganggu ada rute C, jika C terganggu ada rute A→B",
+      "reason": "P memilih AB atau C, tidak ada tahap bersama. Q selalu A dan R selalu C sehingga kegagalan tahap itu menggugurkan jaminan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 48014,
+      "key": "C",
+      "answer": "Q pertama; semua dijamin siap paling lambat menit 5",
+      "reason": "Q perbaikan4, identifikasi paling cepat1 berarti batas5. Jika Q baik, P/R ditentukan pada2, perbaikan maksimal3. Cek lain dulu dapat membuat Q selesai6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 48016,
+      "key": "C",
+      "answer": "2 pemeriksaan: cek mutu Q, lalu cek kemasan pesanan yang lulus di antara Q/R.",
+      "reason": "P pasti siap dan S gagal mutu. Tepat satu Q/R lulus; periksa Q untuk mengetahui dan cek kemasan yang lulus; satu tidak membedakan seluruh keadaan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 48018,
+      "key": "C",
+      "answer": "I, II, dan III, masing-masing memberi satu rencana yang memenuhi batas",
+      "reason": "I berangkat4 tiba6; II Q sudah siap3, tiba5; III P tenggat8, bersama berangkat6 tiba8. Ketiganya sah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 48020,
+      "key": "D",
+      "answer": "3 dan 5 barang",
+      "reason": "Dalam himpunan delapan, dua kondisi berjumlah5+6=11 sehingga irisan≥3, maksimal=min(5,6)=5; keduanya mungkin.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 48022,
+      "key": "D",
+      "answer": "selisih 9 sudah dijelaskan oleh 3 rusak, 3 baik belum dikemas dan 3 baik dalam kotak di gudang; belum ada selisih yang tidak terlacak",
+      "reason": "Dari18, sembilan tiba; tiga di kotak gudang, tiga belum dikemas, tiga rusak, jumlah9 lainnya jelas.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 48024,
+      "key": "C",
+      "answer": "B kemudian A; setelah B muatan 2, sesudah A bertukar muatan menjadi 3 kotak kosong",
+      "reason": "Turunkan B1 dulu sisa2, di A turunkan2 lalu isi3, kapasitas terpenuhi. A dulu sisa1 tambah3=4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 48026,
+      "key": "C",
+      "answer": "batasi hasil 08.00 pada K; periksa L atau seluruh campuran yang identitasnya tidak dapat dipisahkan sebelum menyebut seluruh isi terperiksa",
+      "reason": "Pemeriksaan 08 hanya K; L baru masuk08.30. Segel bukan bukti pemeriksaan sebelumnya, hasil K tetap sah untuk cakupan awal."
+    },
+    {
+      "number": 94,
+      "id": 48028,
+      "key": "B",
+      "answer": "2 P, 1 Q, 1 R",
+      "reason": "Q minimal1 dan tidak boleh2 karena B4 habis padahal P minimal1. Q1 menggunakan2B, P2 menggunakan2B, R1; A total8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 48030,
+      "key": "B",
+      "answer": "P menunggu 10 menit dan menempuh perjalanan 30 menit; kedua dugaan tidak cocok dengan seluruh catatan.",
+      "reason": "08.00–08.10 tunggu10,08.10–08.40 jalan30; A menuntut jalan20 dan B menuntut tunggu0, keduanya salah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 48032,
+      "key": "A",
+      "answer": "Tambah S→C atau B→T.",
+      "reason": "Cabang B min(3,2)=2 dan C min(3,4)=3, total5. Menaikkan ruas pembatas BT atau SC memberi6, SB/CT tetap5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 48034,
+      "key": "A",
+      "answer": "5 A dan 5 B",
+      "reason": "X/Z butuh5A3B, Y/Z3A5B, X/Y4A4B. Maksimum masing-masing5, cadangan memenuhi semua kemungkinan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 48036,
+      "key": "A",
+      "answer": "7 buku",
+      "reason": "Lima lepas pasti keluar; A/B masing-masing perlu satu buku pengganti untuk tetap jumlah5, keduanya berbeda dari lepas. Dua buku D mengisi A/B mencapai7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 48038,
+      "key": "D",
+      "answer": "Senin A 3 dan C 1; Selasa B 2 dan C 1",
+      "reason": "A wajib3 Senin, sisa1 hanya bisa C karena B utuh2. Selasa B2+C1 tepat3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 48040,
+      "key": "D",
+      "answer": "B–C–A atau C–A–B; C selalu selesai sebelum A.",
+      "reason": "C selesai7−4=3. A bisa3/4, tidak bersama C jadi4. B selesai5 atau2, menghasilkan urutan BCA atau CAB.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

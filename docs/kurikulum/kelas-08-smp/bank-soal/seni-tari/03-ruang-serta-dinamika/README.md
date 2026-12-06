@@ -8,3 +8,19 @@
 6. Gambar: 3 lampiran. [Buka folder gambar](gambar).
 7. Kesulitan bersifat editorial; belum dikalibrasi peserta olimpiade. Kasus/testlet dan varian tidak dihitung sebagai ide independen. Prasyarat dapat berasal dari kelas lebih rendah.
 8. Pilihan ganda melengkapi praktik dan penjelasan strategi. Gunakan laporan soal untuk koreksi berbasis ID bila ditemukan masalah.
+
+
+<!-- shared-language-20261204-273 -->
+
+## Sinkronisasi ID bersama — tahap 273
+
+1. 30 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 70 baris lain tidak berubah pada tahap ini. Kumulatif 30 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-273.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).
+
+
+<!-- shared-language-20261204-276 -->
+
+## Sinkronisasi ID bersama — tahap 276
+
+1. 30 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 70 baris lain tidak berubah pada tahap ini. Kumulatif 60 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-276.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

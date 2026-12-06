@@ -1,0 +1,40 @@
+61|9|A can match B/C/E; each gives exactly three remaining perfect matchings, nine.
+62|16 poin.|Eight color tests each cost one; four blue cards need shape tests cost two each.
+63|A, B, D, F|Priority order red-big-round vs round-big-red changes A B D F only.
+64|2 koreksi, 4 hasil.|Each of X/Y violates exactly one hierarchy constraint, each has two one-bit fixes.
+65|L menjadi 3 atau M menjadi 2.|Parent totals already sum10. L+M must equal6; decrease either L or M by one.
+66|4|A=1 B=3 partitions 1/4/4; maximum3 cannot fit repeated length2 together with others.
+67|2 kartu: C dan E|Remove the conflicting bridge C and E; both partitions then AB/D/FG, unique minimum.
+68|X bukan Q, jadi wajib P; anggota P di luar Q pasti masuk R.|Exhaustive P or Q forces P; definition of R includes every member P outside Q.
+69|3|Complement all three attributes maps old match count k to 3−k; fewer fail.
+70|5 kombinasi.|Only red-round-small allowed for red; four blue combinations unconstrained.
+71|16|For each of four reds, four of six pairs of blue cover both shapes and sizes.
+72|Tidak; A wajib bersama B, B bersama D, tetapi A dan D hanya sama warna.|A/B share red round, B/D share red big, A/D only red; transitivity conflicts.
+73|R 4, S 1.|Intersection partition AB/C/D/EF; union of grouping equivalences links all six.
+74|R pasti panjang; jumlah seluruh yang panjang dapat 1 atau 2, tidak 3|R≥7; three long require total≥19; examples 4/5/9 or5/6/7.
+75|4.|Red and round marginal totals each need two changes; one each and one double achieves four.
+76|3/2/2/1 atau 4/1/1/2|L=x, M=N=5−x, O=x−2; positive counts force x3 or4.
+77|4|Q ACDF or ACEF; P contains A and one of the two non-C additional books.
+78|Q; merah berlubang seharusnya tidak, biru tanpa lubang ya.|Blue only rule has one disagreement, hole or blue-or-hole have zero.
+79|D, karena besar dan bulat tetapi tidak merah.|P={A,B,D}; Q={A,B}; difference D has round and big, not red.
+80|7 dan 14|Unlabeled nonempty two-way partition (2^4−2)/2=7, two label orders double.
+81|8 anak tepat satu; 2 anak tepat dua|18 memberships minus12=6 extras; triple memberships contribute4, double2, singles8.
+82|ukuran|After removing A/B, grouping color and shape yields CD EF GH, each two.
+83|B, C, E, H; Q tidak seluruhnya berada di P|Red xor round gives CDEF; xor big BDFH gives BCEH.
+84|Tiga: PRR, QPR, dan QQP.|Concatenations 0+10+10, 01+0+10, 01+01+0 are the only length5 strips.
+85|3 kartu, 7 kelompok.|Every attribute must occur twice; ABC or D with AB/AC/BC/AG/BF/CE.
+86|Setiap buku yang bukan cerita sudah dibaca.|R=P∩notQ subset S=notQ; equality iff no nonstory unread remains.
+87|4|Two merges plus two splits suffice; one merge and one split leaves an original pair intact.
+88|1, 2, atau 3 murid.|Story counts3/2/0,3/1/1,2/2/1 give one/two/three mixed; zero impossible at total5.
+89|3 dan 6.|All four middle6 would force total≥47; extrema attained by given 45-sum lists.
+90|L, M, atau N; O tidak mungkin|Red and hole labels plus xor; L/M/N each exactly one false, O three false.
+91|5 benda.|Five pairwise disjoint nonempty blocks: animal story, other story, recipe, science, nonbook.
+92|3 kartu.|Two triples overlap at least one pair, at most five of six pairs; ABC ABD CD cover all.
+93|P/Q/R mempunyai anggota sama; S berbagi tepat 4 dengan ketiganya tetapi tidak sama dengan mereka|Equal subset cardinalities force P=Q=R; S has two outside hence four inside.
+94|Satu; memeriksa salah satu dari tiga ciri sudah cukup.|Only star/red/no-stripe and no-star/blue/stripe are consistent, differ on each attribute.
+95|5|Binary ordered tree split after one/two/three leaves: 2+1+2 arrangements.
+96|Hapus satu label: P atau Q.|P and Q overlap without containment; removing either restores laminar family.
+97|2/4/3, 1/5/3, atau 2/5/2; Q selalu lebih banyak daripada P dan R|Enumerate positive sums9 satisfying exactly two reports, three cases with Q largest.
+98|I tidak mungkin; II mungkin dengan pola P/R ya dan Q/S tidak, atau sebaliknya.|Odd complement cycle inconsistent, even cycle alternates and closes.
+99|4 kartu, 2 kelompok.|At least four before loss; ABCE and ABDE allow distinct assignment after every possible removal.
+100|11 dan 12.|Root one, first-level two, second-level 3–4, third-level five; both extrema attainable.

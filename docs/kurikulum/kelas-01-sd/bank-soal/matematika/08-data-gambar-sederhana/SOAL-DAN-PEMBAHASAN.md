@@ -1,1601 +1,1237 @@
-# Soal dan pembahasan — 08-data-gambar-sederhana
+# Data gambar sederhana — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Latihan ini melatih pengelompokan, pencatatan data, turus, piktogram, perbandingan dan penafsiran. Setiap tanda berarti sesuai keterangan yang diberikan. Gunakan benda konkret dan latihan survei nyata untuk melatih pengumpulan data secara mandiri.
 
+## 1. Mudah — ID 7008
 
 
-![Ilustrasi soal](gambar/ditinjau-001-1.png)
 
+![Piktogram pilihan buah](gambar/ditinjau-001-1.png)
 
-Buah apa yang paling banyak dipilih menurut diagram?
 
-A. apel
-B. pisang
-C. jeruk
-D. anggur
+Setiap anak memilih satu buah. Buah mana paling banyak dipilih menurut catatan kelas?
 
-**Kunci: D.** Baris anggur memiliki 4 gambar, paling banyak.
+- **A.** apel
+- **B.** jeruk
+- **C.** pisang
+- **D.** anggur
 
-## 2. Mudah
+**Kunci: D.** Anggur memiliki empat tanda, lebih banyak daripada jeruk tiga, pisang dua, atau apel satu.
 
+## 2. Mudah — ID 7010
 
+Tia menemukan kancing berikut: merah, biru, merah, kuning, biru, merah. Jika dikelompokkan menurut warna, berapa kancing merah?
 
-![Ilustrasi soal](gambar/ditinjau-002-1.png)
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 6
 
+**Kunci: C.** Ada tiga kancing merah pada urutan pertama, ketiga dan keenam.
 
-Berapa anak yang mengisi survei buah ini?
+## 3. Mudah — ID 7012
 
-A. 11
-B. 12
-C. 10
-D. 9
+Catatan jumlah buku memakai satu ● untuk satu buku.
+Cerita: ●●●
+Gambar: ●●
+Berapa buku gambar?
 
-**Kunci: C.** Jumlah semua baris: 1+2+3+4=10.
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 5
 
-## 3. Mudah
+**Kunci: B.** Baris buku gambar memiliki dua tanda, masing-masing untuk satu buku.
 
+## 4. Mudah — ID 7014
 
+Guru ingin mengetahui warna kesukaan setiap murid. Cara mana menghasilkan data dari murid sendiri?
 
-![Ilustrasi soal](gambar/ditinjau-003-1.png)
+- **A.** meminta setiap murid memilih satu warna lalu mencatatnya
+- **B.** menebak semua warna kesukaan dari warna tas
+- **C.** memilih satu warna untuk seluruh murid
+- **D.** hanya mencatat warna kesukaan guru
 
+**Kunci: A.** Data kesukaan diperoleh dari jawaban setiap murid, bukan dari tebakan orang lain.
 
-Hitung gambar pada baris apel.
+## 5. Mudah — ID 7016
 
-A. 3
-B. 1
-C. 0
-D. 2
+Di rak ada 4 buku cerita, 6 buku gambar, dan 2 buku lagu. Jenis buku mana yang paling sedikit?
 
-**Kunci: B.** Pada baris apel terdapat 1 gambar.
+- **A.** buku cerita
+- **B.** buku gambar
+- **C.** semua sama banyak
+- **D.** buku lagu
 
-## 4. Mudah
+**Kunci: D.** Dua buku lagu paling sedikit di antara jumlah 4, 6, dan 2.
 
+## 6. Mudah — ID 7018
 
+Di kotak mainan tercatat 5 mobil dan 3 kereta. Berapa mainan yang tercatat seluruhnya?
 
-![Ilustrasi soal](gambar/ditinjau-004-1.png)
+- **A.** 3
+- **B.** 5
+- **C.** 8
+- **D.** 9
 
+**Kunci: C.** Kedua kelompok digabung: lima mobil ditambah tiga kereta menjadi delapan.
 
-Satu anak baru memilih pisang. Berapa gambar yang akan ada pada baris itu?
+## 7. Mudah — ID 7020
 
-A. 3
-B. 2
-C. 4
-D. 5
 
-**Kunci: A.** Baris itu memiliki 2 gambar; tambah satu menjadi 3.
 
-## 5. Mudah
+![Piktogram pilihan buah](gambar/ditinjau-007-1.png)
 
 
+Baris pisang menunjukkan berapa pilihan?
 
-![Ilustrasi soal](gambar/ditinjau-005-1.png)
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 1
 
+**Kunci: B.** Tiga bulatan tampak di samping tulisan pisang.
 
-Bandingkan baris apel dan pisang. Mana yang mempunyai lebih banyak gambar?
+## 8. Mudah — ID 7022
 
-A. jeruk
-B. anggur
-C. jumlahnya berubah
-D. pisang
+Setiap garis │ mewakili satu anak.
+Topi: ││
+Payung: ││││
+Berapa anak yang memilih payung?
 
-**Kunci: D.** apel memiliki 1 gambar dan pisang memiliki 2; hasil perbandingannya pisang.
+- **A.** 4
+- **B.** 2
+- **C.** 3
+- **D.** 6
 
-## 6. Mudah
+**Kunci: A.** Hitung empat garis pada baris payung.
 
+## 9. Mudah — ID 7024
 
+Rani hendak mencatat warna 8 bola. Mana yang termasuk nama kelompok warna, bukan jumlah bola?
 
-![Ilustrasi soal](gambar/ditinjau-006-1.png)
+- **A.** 8
+- **B.** 5
+- **C.** 2
+- **D.** hijau
 
+**Kunci: D.** Hijau adalah nama warna. Angka-angka menyatakan banyak benda.
 
-Apel dan pisang digabung. Berapa banyak anak yang memilih salah satunya?
+## 10. Mudah — ID 7026
 
-A. 4
-B. 5
-C. 3
-D. 2
+Ada dua pot bunga melati. Dalam gambar, satu ★ berarti satu pot. Baris melati seharusnya berisi ...
 
-**Kunci: C.** Gabungkan kedua baris: 1+2=3.
+- **A.** ★
+- **B.** ★★★
+- **C.** ★★
+- **D.** ★★★★
 
-## 7. Mudah
+**Kunci: C.** Dua pot diwakili dua bintang.
 
+## 11. Mudah — ID 7028
 
+Piring A berisi 4 apel, B 4 jeruk, dan C 2 pisang. Piring mana yang mempunyai jumlah buah sama?
 
-![Ilustrasi soal](gambar/ditinjau-007-1.png)
+- **A.** A dan C
+- **B.** A dan B
+- **C.** B dan C
+- **D.** ketiganya sama
 
+**Kunci: B.** A dan B sama-sama memuat empat, sementara C hanya dua.
 
-Buah apa yang paling banyak dipilih menurut diagram?
+## 12. Mudah — ID 7030
 
-A. anggur
-B. jeruk
-C. apel
-D. pisang
+Doni mencatat hewan mainan: kucing, kelinci, kucing, ayam, kelinci. Ada berapa jenis hewan berbeda dalam catatan?
 
-**Kunci: B.** Baris jeruk memiliki 4 gambar, paling banyak.
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 5
 
-## 8. Mudah
+**Kunci: A.** Jenisnya kucing, kelinci dan ayam. Pengulangan nama tidak menambah jenis.
 
+## 13. Mudah — ID 7032
 
+Satu tanda ● berarti satu siswa.
+Jalan kaki: ●●●
+Sepeda: ●●
+Bus: tidak ada tanda
+Jenis perjalanan mana tidak dipilih?
 
-![Ilustrasi soal](gambar/ditinjau-008-1.png)
+- **A.** jalan kaki
+- **B.** sepeda
+- **C.** semuanya dipilih
+- **D.** bus
 
+**Kunci: D.** Baris bus tidak memiliki tanda, sehingga jumlahnya nol.
 
-Berapa anak yang mengisi survei buah ini?
+## 14. Mudah — ID 7034
 
-A. 10
-B. 9
-C. 11
-D. 12
+Awalnya lima anak memilih komik. Satu anak baru juga memilih komik. Jumlah catatan komik kini ...
 
-**Kunci: A.** Jumlah semua baris: 2+3+4+1=10.
+- **A.** 4
+- **B.** 5
+- **C.** 6
+- **D.** 7
 
-## 9. Mudah
+**Kunci: C.** Tambahkan satu pilihan pada lima yang sudah tercatat.
 
+## 15. Mudah — ID 7036
 
 
-![Ilustrasi soal](gambar/ditinjau-009-1.png)
 
+![Piktogram pilihan buah](gambar/ditinjau-015-1.png)
 
-Hitung gambar pada baris pisang.
 
-A. 2
-B. 4
-C. 5
-D. 3
+Manakah buah dengan jumlah tanda hanya satu?
 
-**Kunci: D.** Pada baris pisang terdapat 3 gambar.
+- **A.** apel
+- **B.** jeruk
+- **C.** pisang
+- **D.** anggur
 
-## 10. Mudah
+**Kunci: B.** Baris jeruk memiliki satu tanda, sedangkan baris lain dua, tiga, atau empat.
 
+## 16. Mudah — ID 7038
 
+Pada gambar, keterangannya berbunyi “satu gambar bintang menunjukkan satu siswa”. Arti tiga bintang adalah ...
 
-![Ilustrasi soal](gambar/ditinjau-010-1.png)
+- **A.** 3 siswa
+- **B.** 1 siswa
+- **C.** 2 siswa
+- **D.** 4 siswa
 
+**Kunci: A.** Setiap bintang mewakili satu siswa, sehingga tiga bintang mewakili tiga.
 
-Satu anak baru memilih jeruk. Berapa gambar yang akan ada pada baris itu?
+## 17. Mudah — ID 7040
 
-A. 6
-B. 7
-C. 5
-D. 4
+Bunga merah ada 3, kuning 2, putih 5. Warna mana yang berada di tengah jika diurutkan dari paling sedikit sampai paling banyak?
 
-**Kunci: C.** Baris itu memiliki 4 gambar; tambah satu menjadi 5.
+- **A.** kuning
+- **B.** putih
+- **C.** ketiganya sama
+- **D.** merah
 
-## 11. Mudah
+**Kunci: D.** Urutan jumlahnya 2, 3, 5. Merah mempunyai tiga.
 
+## 18. Mudah — ID 7042
 
+Di papan terdapat catatan siswa yang datang dengan berjalan kaki, sepeda, dan bus. Data tersebut berkaitan dengan ...
 
-![Ilustrasi soal](gambar/ditinjau-011-1.png)
+- **A.** warna seragam siswa
+- **B.** jumlah buku setiap siswa
+- **C.** cara datang ke sekolah
+- **D.** waktu makan setiap siswa
 
+**Kunci: C.** Ketiga nama kelompok merupakan cara siswa bepergian.
 
-Bandingkan baris pisang dan jeruk. Mana yang mempunyai lebih banyak gambar?
+## 19. Mudah — ID 7044
 
-A. jumlahnya berubah
-B. jeruk
-C. apel
-D. anggur
+Santi menggambar data mainan. Satu ■ berarti satu mainan.
+Boneka: ■■
+Bola: ■■■
+Berapa bola lebih banyak daripada boneka?
 
-**Kunci: B.** pisang memiliki 3 gambar dan jeruk memiliki 4; hasil perbandingannya jeruk.
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 5
 
-## 12. Mudah
+**Kunci: B.** Baris bola mempunyai tiga tanda, boneka dua. Selisihnya satu.
 
+## 20. Mudah — ID 7046
 
+Di kotak campuran ada 2 segitiga dan 4 lingkaran. Jika semua segitiga dipindahkan ke piring khusus, berapa benda masih di kotak?
 
-![Ilustrasi soal](gambar/ditinjau-012-1.png)
+- **A.** 4
+- **B.** 2
+- **C.** 5
+- **D.** 6
 
+**Kunci: A.** Setelah segitiga dikelompokkan di piring, empat lingkaran tersisa.
 
-Apel dan pisang digabung. Berapa banyak anak yang memilih salah satunya?
+## 21. Mudah — ID 7048
 
-A. 5
-B. 4
-C. 6
-D. 7
 
-**Kunci: A.** Gabungkan kedua baris: 2+3=5.
 
-## 13. Mudah
+![Piktogram pilihan buah](gambar/ditinjau-021-1.png)
 
 
+Berapa pilihan buah yang tercatat pada baris apel?
 
-![Ilustrasi soal](gambar/ditinjau-013-1.png)
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
+**Kunci: D.** Empat bulatan merah terlihat di samping kata apel.
 
-Buah apa yang paling banyak dipilih menurut diagram?
+## 22. Mudah — ID 7050
 
-A. apel
-B. jeruk
-C. anggur
-D. pisang
+Hasil catatan kelas: Senin 3 buku dipinjam, Selasa 5, Rabu 4. Hari apa paling banyak peminjaman?
 
-**Kunci: D.** Baris pisang memiliki 4 gambar, paling banyak.
+- **A.** Senin
+- **B.** Rabu
+- **C.** Selasa
+- **D.** ketiganya sama
 
-## 14. Mudah
+**Kunci: C.** Lima peminjaman pada Selasa lebih banyak daripada tiga atau empat.
 
+## 23. Mudah — ID 7052
 
+Guru mencatat murid berkacamata dengan │││. Satu murid lagi belum tercatat. Catatan yang lengkap adalah ...
 
-![Ilustrasi soal](gambar/ditinjau-014-1.png)
+- **A.** ││
+- **B.** ││││
+- **C.** │││
+- **D.** │││││
 
+**Kunci: B.** Tambahkan satu garis pada tiga garis yang ada.
 
-Berapa anak yang mengisi survei buah ini?
+## 24. Mudah — ID 7054
 
-A. 11
-B. 12
-C. 10
-D. 9
+Riko ingin mengelompokkan pensil menurut panjang. Yang perlu dibandingkan adalah ...
 
-**Kunci: C.** Jumlah semua baris: 3+4+1+2=10.
+- **A.** panjang setiap pensil
+- **B.** warna setiap pensil
+- **C.** nama pemilik pensil
+- **D.** harga penghapus
 
-## 15. Mudah
+**Kunci: A.** Pengelompokan menurut panjang memerlukan informasi ukuran panjang.
 
+## 25. Mudah — ID 7056
 
+Adi mencatat benda di meja. Ia hendak membuat dua kelompok: alat untuk menulis atau menggambar, dan alat untuk menghapus. Mana yang masuk kelompok untuk menghapus?
 
-![Ilustrasi soal](gambar/ditinjau-015-1.png)
+- **A.** pensil
+- **B.** pena
+- **C.** krayon
+- **D.** penghapus
 
+**Kunci: D.** Penghapus digunakan untuk menghapus. Pensil, pena, dan krayon termasuk alat untuk menulis atau menggambar.
 
-Hitung gambar pada baris jeruk.
+## 26. Mudah — ID 7058
 
-A. 3
-B. 1
-C. 0
-D. 2
+Satu ● untuk satu kendaraan mainan.
+Mobil: ●●●●
+Bus: ●●
+Truk: ●●●
+Kendaraan dengan tiga tanda adalah ...
 
-**Kunci: B.** Pada baris jeruk terdapat 1 gambar.
+- **A.** mobil
+- **B.** bus
+- **C.** truk
+- **D.** semuanya
 
-## 16. Mudah
+**Kunci: C.** Truk ditunjukkan dengan tiga bulatan.
 
+## 27. Mudah — ID 7060
 
 
-![Ilustrasi soal](gambar/ditinjau-016-1.png)
 
+![Piktogram pilihan buah](gambar/ditinjau-027-1.png)
 
-Satu anak baru memilih anggur. Berapa gambar yang akan ada pada baris itu?
 
-A. 3
-B. 2
-C. 4
-D. 5
+Satu bulatan adalah satu pilihan. Jika setiap anak hanya memilih sekali, berapa anak yang memilih anggur?
 
-**Kunci: A.** Baris itu memiliki 2 gambar; tambah satu menjadi 3.
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-## 17. Mudah
+**Kunci: B.** Di samping anggur terlihat dua tanda pilihan.
 
+## 28. Mudah — ID 7062
 
+Satu tanda ● untuk satu anak.
+Lompat tali: ●●●●
+Congklak: ●●●
+Jika satu anak baru ikut memilih congklak, apa yang terjadi pada panjang kedua baris tanda?
 
-![Ilustrasi soal](gambar/ditinjau-017-1.png)
+- **A.** kedua baris sama panjang
+- **B.** congklak lebih panjang
+- **C.** lompat tali lebih panjang dua tanda
+- **D.** kedua baris berkurang
 
+**Kunci: A.** Tambahkan satu tanda pada congklak, sehingga kedua baris memiliki empat tanda.
 
-Bandingkan baris jeruk dan anggur. Mana yang mempunyai lebih banyak gambar?
+## 29. Mudah — ID 7064
 
-A. apel
-B. pisang
-C. jumlahnya berubah
-D. anggur
+Catatan tanaman berisi melati, mawar dan anggrek. Judul yang paling sesuai adalah ...
 
-**Kunci: D.** jeruk memiliki 1 gambar dan anggur memiliki 2; hasil perbandingannya anggur.
+- **A.** warna kendaraan di jalan
+- **B.** jenis makanan di kantin
+- **C.** jumlah hari sekolah
+- **D.** jenis bunga yang tercatat
 
-## 18. Mudah
+**Kunci: D.** Ketiga kategori adalah nama jenis bunga.
 
+## 30. Mudah — ID 7066
 
+Ada empat kancing bulat dan tiga kancing persegi. Setiap kancing masuk tepat ke satu kelompok menurut bentuk. Berapa seluruh kancing?
 
-![Ilustrasi soal](gambar/ditinjau-018-1.png)
+- **A.** 4
+- **B.** 6
+- **C.** 7
+- **D.** 8
 
+**Kunci: C.** Kelompok bulat dan persegi tidak bertumpang tindih. Jumlahnya empat ditambah tiga.
 
-Apel dan pisang digabung. Berapa banyak anak yang memilih salah satunya?
+## 31. Sedang — ID 7068
 
-A. 8
-B. 9
-C. 7
-D. 6
 
-**Kunci: C.** Gabungkan kedua baris: 3+4=7.
 
-## 19. Mudah
+![Piktogram pilihan buah](gambar/ditinjau-031-1.png)
 
 
+Guru ingin mencatat pilihan anggur sebagai turus, satu garis untuk satu pilihan. Catatan mana yang benar?
 
-![Ilustrasi soal](gambar/ditinjau-019-1.png)
+- **A.** │││
+- **B.** ││││
+- **C.** ││
+- **D.** │
 
+**Kunci: B.** Anggur memiliki empat bulatan, sehingga membutuhkan empat garis turus.
 
-Buah apa yang paling banyak dipilih menurut diagram?
+## 32. Sedang — ID 7070
 
-A. anggur
-B. apel
-C. pisang
-D. jeruk
+Isi keranjang: 2 apel merah, 3 apel hijau, 4 jeruk. Jika data dicatat menurut jenis buah, bukan warna, berapa apel yang dicatat?
 
-**Kunci: B.** Baris apel memiliki 4 gambar, paling banyak.
+- **A.** 5
+- **B.** 2
+- **C.** 3
+- **D.** 9
 
-## 20. Mudah
+**Kunci: A.** Apel merah dan hijau tetap satu jenis kelompok, yaitu apel. Jumlahnya lima.
 
+## 33. Sedang — ID 7072
 
+Hasil pilihan permainan: bola 4, congklak 7, lompat tali 3. Pernyataan mana benar?
 
-![Ilustrasi soal](gambar/ditinjau-020-1.png)
+- **A.** pemilih congklak lebih sedikit dari bola
+- **B.** bola dan congklak sama banyak
+- **C.** pemilih lompat tali paling banyak
+- **D.** pemilih bola lebih banyak satu dari lompat tali
 
+**Kunci: D.** Empat lebih banyak satu dari tiga, sedangkan congklak memiliki tujuh pemilih.
 
-Berapa anak yang mengisi survei buah ini?
+## 34. Sedang — ID 7074
 
-A. 10
-B. 9
-C. 11
-D. 12
+Ada 4 mobil, 2 bus, dan 3 truk. Satu ◆ berarti satu kendaraan. Baris mana salah jika disalin seperti berikut?
+Mobil: ◆◆◆◆
+Bus: ◆◆◆
+Truk: ◆◆◆
 
-**Kunci: A.** Jumlah semua baris: 4+3+2+1=10.
+- **A.** mobil
+- **B.** truk
+- **C.** bus
+- **D.** semua sudah tepat
 
-## 21. Mudah
+**Kunci: C.** Bus seharusnya memiliki dua tanda, tetapi tercatat tiga.
 
+## 35. Sedang — ID 7076
 
+Dalam daftar 12 buku tercatat 5 cerita dan 4 gambar. Sisanya semua buku lagu. Berapa buku lagu?
 
-![Ilustrasi soal](gambar/ditinjau-021-1.png)
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 7
 
+**Kunci: B.** Cerita dan gambar berjumlah sembilan. Sisa dari 12 adalah tiga buku.
 
-Hitung gambar pada baris anggur.
+## 36. Sedang — ID 7078
 
-A. 0
-B. 2
-C. 3
-D. 1
+Satu kotak berisi 3 merah dan 7 biru. Kotak lain berisi 5 merah dan 4 biru. Pada kotak mana jumlah biru lebih banyak daripada merah?
 
-**Kunci: D.** Pada baris anggur terdapat 1 gambar.
+- **A.** kotak pertama
+- **B.** kotak kedua
+- **C.** keduanya
+- **D.** tidak satu pun
 
-## 22. Mudah
+**Kunci: A.** Kotak pertama: tujuh lebih dari tiga. Kotak kedua: empat lebih sedikit dari lima.
 
+## 37. Sedang — ID 7080
 
+Lani mencatat hasil pemilihan: Roti 6, Susu 4, Buah 5. Ternyata satu pemilih roti sudah dihitung dua kali. Berapa pilihan roti yang benar?
 
-![Ilustrasi soal](gambar/ditinjau-022-1.png)
+- **A.** 4
+- **B.** 6
+- **C.** 7
+- **D.** 5
 
+**Kunci: D.** Hapus satu catatan ganda dari enam, sehingga tinggal lima.
 
-Satu anak baru memilih apel. Berapa gambar yang akan ada pada baris itu?
+## 38. Sedang — ID 7082
 
-A. 6
-B. 7
-C. 5
-D. 4
 
-**Kunci: C.** Baris itu memiliki 4 gambar; tambah satu menjadi 5.
 
-## 23. Mudah
+![Piktogram pilihan buah](gambar/ditinjau-038-1.png)
 
 
+Guru ingin membawa satu potong buah untuk setiap pilihan apel dan anggur. Berapa potong perlu disiapkan untuk kedua jenis itu jika satu tanda berarti satu pilihan?
 
-![Ilustrasi soal](gambar/ditinjau-023-1.png)
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
+**Kunci: C.** Apel memiliki dua tanda dan anggur satu tanda. Keduanya membutuhkan tiga potong.
 
-Bandingkan baris anggur dan apel. Mana yang mempunyai lebih banyak gambar?
+## 39. Sedang — ID 7084
 
-A. jumlahnya berubah
-B. apel
-C. pisang
-D. jeruk
+Ada empat gambar daun pada piktogram. Guru mengatakan data itu berasal dari empat daun yang benar-benar ditemukan. Keterangan yang cocok adalah ...
 
-**Kunci: B.** anggur memiliki 1 gambar dan apel memiliki 4; hasil perbandingannya apel.
+- **A.** satu gambar daun = dua daun
+- **B.** satu gambar daun = satu daun
+- **C.** dua gambar daun = satu daun
+- **D.** satu gambar daun = empat daun
 
-## 24. Mudah
+**Kunci: B.** Empat gambar untuk empat daun berarti tiap gambar mewakili satu daun.
 
+## 40. Sedang — ID 7086
 
+Kelas memilih kegiatan: menggambar 5, menyanyi 5, membaca 3. Guru hanya ingin memilih kegiatan dengan pemilih terbanyak. Apa kesimpulannya?
 
-![Ilustrasi soal](gambar/ditinjau-024-1.png)
+- **A.** menggambar dan menyanyi sama-sama terbanyak
+- **B.** hanya menggambar terbanyak
+- **C.** hanya menyanyi terbanyak
+- **D.** membaca terbanyak
 
+**Kunci: A.** Dua kegiatan masing-masing dipilih lima anak, melebihi membaca tiga.
 
-Apel dan pisang digabung. Berapa banyak anak yang memilih salah satunya?
+## 41. Sedang — ID 7088
 
-A. 7
-B. 6
-C. 8
-D. 9
+Pada piktogram, baris kucing memiliki 4 tanda dan kelinci 3. Satu anak memperbaiki pilihannya dari kucing menjadi kelinci. Bagaimana jumlah tanda sekarang?
 
-**Kunci: A.** Gabungkan kedua baris: 4+3=7.
+- **A.** kucing 4, kelinci 4
+- **B.** kucing 5, kelinci 2
+- **C.** kucing 3, kelinci 3
+- **D.** kucing 3, kelinci 4
 
-## 25. Mudah
+**Kunci: D.** Kurangi satu pada kucing dan tambahkan satu pada kelinci. Jumlah pemilih tetap tujuh.
 
+## 42. Sedang — ID 7090
 
+Setiap pot yang disiram diberi satu tanda pada hari itu. Senin tercatat 4 tanda, Selasa 3, dan Rabu 5. Berapa tanda untuk Senin dan Rabu jika digabung?
 
-![Ilustrasi soal](gambar/ditinjau-025-1.png)
+- **A.** 7
+- **B.** 8
+- **C.** 9
+- **D.** 12
 
+**Kunci: C.** Senin mencatat empat dan Rabu lima, jumlah kedua hari sembilan tanda.
 
-Buah apa yang paling banyak dipilih menurut diagram?
+## 43. Sedang — ID 7092
 
-A. apel
-B. jeruk
-C. anggur
-D. pisang
+Di kelas, tiga pilihan buah mendapat 6, 4 dan 8 suara. Mangga 8, apel 6, pisang 4. Urutan dari paling banyak adalah ...
 
-**Kunci: D.** Baris pisang memiliki 4 gambar, paling banyak.
+- **A.** apel, pisang, mangga
+- **B.** mangga, apel, pisang
+- **C.** pisang, apel, mangga
+- **D.** mangga, pisang, apel
 
-## 26. Mudah
+**Kunci: B.** Urutkan 8, 6, dan 4 dari yang terbesar.
 
+## 44. Sedang — ID 7094
 
+Pencatat buku mendapat data: cerita 4, lagu 0, gambar 3. Bagaimana menyajikan buku lagu dalam piktogram satu simbol per buku?
 
-![Ilustrasi soal](gambar/ditinjau-026-1.png)
+- **A.** tulis nama lagu tanpa simbol
+- **B.** hapus nama lagu dari daftar karena dianggap bukan kategori
+- **C.** beri satu simbol untuk nol
+- **D.** salin tiga simbol dari baris gambar
 
+**Kunci: A.** Kategori lagu tetap ditampilkan, tetapi nol buku artinya tidak ada simbol.
 
-Berapa anak yang mengisi survei buah ini?
+## 45. Sedang — ID 7096
 
-A. 11
-B. 12
-C. 10
-D. 9
+Di kelas A, 5 anak berjalan kaki dan 4 bersepeda. Di kelas B, 5 anak berjalan kaki dan 6 bersepeda. Apa yang sama pada kedua kelas?
 
-**Kunci: C.** Jumlah semua baris: 1+4+3+2=10.
+- **A.** seluruh jumlah anak dalam data
+- **B.** jumlah anak bersepeda
+- **C.** selisih jumlah kedua cara datang
+- **D.** jumlah anak yang berjalan kaki
 
-## 27. Mudah
+**Kunci: D.** Kedua kelas memiliki lima anak yang berjalan kaki.
 
+## 46. Sedang — ID 7098
 
 
-![Ilustrasi soal](gambar/ditinjau-027-1.png)
 
+![Piktogram pilihan buah](gambar/ditinjau-046-1.png)
 
-Hitung gambar pada baris apel.
 
-A. 3
-B. 1
-C. 0
-D. 2
+Jika dua anak tambahan memilih jeruk, apakah jeruk menjadi pilihan terbanyak?
 
-**Kunci: B.** Pada baris apel terdapat 1 gambar.
+- **A.** ya, sekarang jeruk paling banyak
+- **B.** tidak, anggur paling banyak
+- **C.** tidak, pisang masih paling banyak
+- **D.** ya, jeruk mendapat lima
 
-## 28. Mudah
+**Kunci: C.** Jeruk mula-mula satu, ditambah dua menjadi tiga. Pisang masih empat; apel tiga, anggur dua.
 
+## 47. Sedang — ID 7100
 
+Satu garis untuk satu buku.
+Komik: ││││
+Dongeng: │││
+Buku gambar: ││
+Berapa garis lebih banyak jika komik dan buku gambar digabung dibandingkan dongeng?
 
-![Ilustrasi soal](gambar/ditinjau-028-1.png)
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 6
 
+**Kunci: B.** Komik empat dan buku gambar dua, total enam. Dongeng tiga, selisihnya tiga.
 
-Satu anak baru memilih pisang. Berapa gambar yang akan ada pada baris itu?
+## 48. Sedang — ID 7102
 
-A. 5
-B. 4
-C. 6
-D. 7
+Empat anak memilih warna: biru, merah, biru, kuning. Teman kelima menjawab merah. Bagaimana catatan akhir?
 
-**Kunci: A.** Baris itu memiliki 4 gambar; tambah satu menjadi 5.
+- **A.** merah 2, biru 2, kuning 1
+- **B.** merah 1, biru 3, kuning 1
+- **C.** merah 2, biru 1, kuning 2
+- **D.** merah 3, biru 1, kuning 1
 
-## 29. Mudah
+**Kunci: A.** Setelah jawaban terakhir, merah muncul dua kali, biru dua, kuning satu.
 
+## 49. Sedang — ID 7104
 
+Satu ★ mewakili dua buku.
+Cerita: ★★★
+Gambar: ★★
+Berapa buku cerita yang ditunjukkan?
 
-![Ilustrasi soal](gambar/ditinjau-029-1.png)
+- **A.** 3
+- **B.** 4
+- **C.** 5
+- **D.** 6
 
+**Kunci: D.** Tiga bintang masing-masing berarti dua buku, sehingga enam.
 
-Bandingkan baris apel dan pisang. Mana yang mempunyai lebih banyak gambar?
+## 50. Sedang — ID 7106
 
-A. jeruk
-B. anggur
-C. jumlahnya berubah
-D. pisang
+Satu kelas berisi 10 anak. Daftar permainan hanya memuat 3 pemilih bola dan 4 congklak. Jika setiap anak yang tercatat memilih satu permainan, berapa anak belum tercatat?
 
-**Kunci: D.** apel memiliki 1 gambar dan pisang memiliki 4; hasil perbandingannya pisang.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 7
 
-## 30. Mudah
+**Kunci: C.** Tujuh anak sudah dicatat. Sepuluh dikurangi tujuh adalah tiga.
 
+## 51. Sedang — ID 7108
 
+Ada 2 pensil merah, 3 biru, 5 hijau. Jika merah dan biru digabung, bagaimana jumlahnya dibandingkan dengan hijau?
 
-![Ilustrasi soal](gambar/ditinjau-030-1.png)
+- **A.** lebih sedikit satu
+- **B.** sama banyak
+- **C.** lebih banyak satu
+- **D.** lebih banyak dua
 
+**Kunci: B.** Merah dan biru berjumlah lima, sama dengan hijau.
 
-Apel dan pisang digabung. Berapa banyak anak yang memilih salah satunya?
+## 52. Sedang — ID 7110
 
-A. 6
-B. 7
-C. 5
-D. 4
 
-**Kunci: C.** Gabungkan kedua baris: 1+4=5.
 
-## 31. Sedang
+![Piktogram pilihan buah](gambar/ditinjau-052-1.png)
 
 
+Tio berkata bahwa pilihan jeruk sama banyak dengan pilihan anggur jika satu pilihan baru ditambahkan ke anggur. Apakah Tio benar?
 
-![Ilustrasi soal](gambar/ditinjau-031-1.png)
+- **A.** benar, keduanya menjadi dua
+- **B.** salah, anggur menjadi tiga
+- **C.** salah, jeruk berjumlah tiga
+- **D.** benar, keduanya menjadi empat
 
+**Kunci: A.** Jeruk dua, anggur semula satu. Tambahan satu membuat anggur menjadi dua.
 
-Pada diagram pilihan buah, berapa siswa memilih apel?
+## 53. Sedang — ID 7112
 
-A. 3
-B. 1
-C. 0
-D. 2
+Ada 2 kancing merah besar, 3 merah kecil, dan 4 biru besar. Jika sekarang dikelompokkan menurut ukuran, berapa kancing besar?
 
-**Kunci: B.** Setiap gambar mewakili satu siswa. Baris apel berisi 1 gambar.
+- **A.** 4
+- **B.** 5
+- **C.** 9
+- **D.** 6
 
-## 32. Sedang
+**Kunci: D.** Kancing merah besar dua dan biru besar empat. Kelompok besar terdiri dari enam kancing.
 
+## 54. Sedang — ID 7114
 
+Sebuah gambar mempunyai tiga tanda pada baris apel, tetapi tidak memberikan keterangan arti satu tanda. Apa yang dapat diketahui pasti?
 
-![Ilustrasi soal](gambar/ditinjau-032-1.png)
+- **A.** terdapat tepat tiga apel
+- **B.** terdapat tepat enam apel
+- **C.** terdapat tiga tanda pada baris apel
+- **D.** setiap tanda mewakili dua apel
 
+**Kunci: C.** Jumlah gambar dapat dihitung, tetapi tanpa arti tanda jumlah apel yang diwakili belum diketahui.
 
-Berapa siswa memilih apel atau jeruk jika kedua kelompok dihitung bersama?
+## 55. Sedang — ID 7116
 
-A. 4
-B. 3
-C. 5
-D. 6
+Pagi hari rak berisi 6 buku cerita dan 5 buku gambar. Dua buku cerita dan satu buku gambar dipinjam. Bagaimana jumlah setelah peminjaman?
 
-**Kunci: A.** Apel 1 dan jeruk 3; jumlahnya 1+3=4.
+- **A.** cerita 5, gambar 3
+- **B.** cerita 4, gambar 4
+- **C.** cerita 4, gambar 5
+- **D.** cerita 6, gambar 4
 
-## 33. Sedang
+**Kunci: B.** Cerita berkurang dua menjadi empat, gambar berkurang satu menjadi empat.
 
+## 56. Sedang — ID 7118
 
+Satu kelompok menemukan benda dengan catatan daun, batu, batu, ranting, daun, batu. Catatan jumlah menurut jenis yang sesuai adalah ...
 
-![Ilustrasi soal](gambar/ditinjau-033-1.png)
+- **A.** daun 2, batu 3, ranting 1
+- **B.** daun 3, batu 2, ranting 1
+- **C.** daun 2, batu 2, ranting 2
+- **D.** daun 1, batu 3, ranting 2
 
+**Kunci: A.** Daun muncul dua kali, batu tiga kali dan ranting sekali.
 
-Berapa selisih anak yang memilih pisang dan anggur?
+## 57. Sedang — ID 7120
 
-A. 1
-B. 3
-C. 4
-D. 2
+Gambar A memakai 4 ●, setiap ● mewakili satu anak. Gambar B memakai 3 ★, setiap ★ mewakili dua anak. Data mana mewakili lebih banyak anak?
 
-**Kunci: D.** Selisih kedua baris adalah |2-4|=2.
+- **A.** gambar A
+- **B.** keduanya sama
+- **C.** tidak dapat dibandingkan
+- **D.** gambar B
 
-## 34. Sedang
+**Kunci: D.** A mewakili empat anak. B mewakili enam anak, meskipun tandanya lebih sedikit.
 
+## 58. Sedang — ID 7122
 
+Hasil pencatatan tas: kuning 3, merah 1, biru 5, hijau 2. Warna mana yang berada pada urutan kedua jika dimulai dari yang paling banyak?
 
-![Ilustrasi soal](gambar/ditinjau-034-1.png)
+- **A.** biru
+- **B.** hijau
+- **C.** kuning
+- **D.** merah
 
+**Kunci: C.** Urutannya biru lima, kuning tiga, hijau dua, merah satu.
 
-Buah yang paling sedikit dipilih adalah ...
+## 59. Sedang — ID 7124
 
-A. jeruk
-B. anggur
-C. apel
-D. pisang
+Dari 9 anak yang memilih satu buah, 6 memilih apel dan 3 jeruk. Apa yang boleh disimpulkan dari data itu?
 
-**Kunci: C.** Baris terpendek berisi 1 gambar, yaitu apel.
+- **A.** semua anak di sekolah menyukai apel
+- **B.** di antara sembilan anak, apel lebih banyak dipilih
+- **C.** jeruk tidak disukai siapa pun
+- **D.** apel pasti merupakan buah yang paling besar
 
-## 35. Sedang
+**Kunci: B.** Data ini hanya menunjukkan pilihan sembilan anak, bukan seluruh siswa atau ciri buah.
 
+## 60. Sedang — ID 7126
 
 
-![Ilustrasi soal](gambar/ditinjau-035-1.png)
 
+![Piktogram pilihan buah](gambar/ditinjau-060-1.png)
 
-Jika anak yang memilih apel tidak dihitung, berapa jumlah pilihan pada tiga baris lainnya?
 
-A. 11
-B. 9
-C. 8
-D. 10
+Jika tiap anak hanya boleh memilih satu buah, berapa anak yang memilih bukan pisang dan bukan anggur?
 
-**Kunci: B.** Semua pilihan 10; kurangi apel 1: 10-1=9.
+- **A.** 4
+- **B.** 3
+- **C.** 5
+- **D.** 6
 
-## 36. Sedang
+**Kunci: A.** Yang memenuhi adalah apel satu dan jeruk tiga. Jumlah keduanya empat.
 
+## 61. Sulit — ID 7128
 
 
-![Ilustrasi soal](gambar/ditinjau-036-1.png)
 
+![Piktogram pilihan buah](gambar/ditinjau-061-1.png)
 
-Berapa jumlah gambar pada baris apel dan pisang?
 
-A. 3
-B. 2
-C. 4
-D. 5
+Satu anak dari kelompok anggur mengubah pilihan menjadi apel. Satu anak lain dari kelompok jeruk mengubah pilihan menjadi pisang. Buah mana mempunyai pilihan terbanyak setelah kedua perubahan?
 
-**Kunci: A.** Apel memiliki 1 gambar dan pisang 2; jumlah kedua baris 1+2=3.
+- **A.** apel dan pisang
+- **B.** jeruk dan anggur
+- **C.** semuanya sama
+- **D.** pisang dan anggur
 
-## 37. Sedang
+**Kunci: D.** Awalnya apel 1, pisang 2, jeruk 3, anggur 4. Setelah perubahan menjadi 2, 3, 2, 3. Pisang dan anggur sama-sama terbanyak.
 
+## 62. Sulit — ID 7130
 
+Ada 14 anak yang masing-masing memilih satu permainan. Empat memilih bola dan lima memilih congklak. Sisanya memilih lompat tali atau petak umpet. Petak umpet dipilih satu anak lebih banyak daripada lompat tali. Berapa pemilih petak umpet?
 
-![Ilustrasi soal](gambar/ditinjau-037-1.png)
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
+**Kunci: C.** Sisa lima anak harus terbagi menjadi dua kelompok dengan selisih satu. Lompat tali dua, petak umpet tiga.
 
-Pada diagram pilihan buah, berapa siswa memilih pisang?
+## 63. Sulit — ID 7132
 
-A. 2
-B. 4
-C. 5
-D. 3
+Piktogram A memakai 5 ●, satu bulatan untuk satu buku. Piktogram B memakai 3 ◆, satu wajik untuk dua buku. Jika dua buku diambil dari kelompok B, bagaimana jumlah kedua kelompok?
 
-**Kunci: D.** Setiap gambar mewakili satu siswa. Baris pisang berisi 3 gambar.
+- **A.** B lebih banyak satu buku
+- **B.** A lebih banyak satu buku
+- **C.** sama banyak
+- **D.** A lebih banyak dua buku
 
-## 38. Sedang
+**Kunci: B.** A memuat lima buku. B semula enam, kemudian tinggal empat. A lebih banyak satu.
 
+## 64. Sulit — ID 7134
 
+Tiga pilihan warna dipilih oleh tepat 12 anak, masing-masing satu pilihan. Merah paling banyak dan hijau paling sedikit. Data mana yang memenuhi?
 
-![Ilustrasi soal](gambar/ditinjau-038-1.png)
+- **A.** merah 5, biru 4, hijau 3
+- **B.** merah 4, biru 5, hijau 3
+- **C.** merah 6, biru 4, hijau 3
+- **D.** merah 5, biru 2, hijau 5
 
+**Kunci: A.** Susunan pertama totalnya 12 dan urutannya 5, 4, 3. Susunan lain melanggar total atau urutan.
 
-Berapa siswa memilih apel atau jeruk jika kedua kelompok dihitung bersama?
+## 65. Sulit — ID 7136
 
-A. 7
-B. 8
-C. 6
-D. 5
 
-**Kunci: C.** Apel 2 dan jeruk 4; jumlahnya 2+4=6.
 
-## 39. Sedang
+![Piktogram pilihan buah](gambar/ditinjau-065-1.png)
 
 
+Beberapa anak baru hanya boleh memilih apel. Berapa anak baru paling sedikit diperlukan supaya apel menjadi satu-satunya pilihan terbanyak?
 
-![Ilustrasi soal](gambar/ditinjau-039-1.png)
+- **A.** 2
+- **B.** 3
+- **C.** 5
+- **D.** 4
 
+**Kunci: D.** Apel mempunyai satu pilihan, anggur empat. Apel perlu menjadi lima agar melampaui empat. Tambahkan empat.
 
-Berapa selisih anak yang memilih pisang dan anggur?
+## 66. Sulit — ID 7138
 
-A. 4
-B. 2
-C. 1
-D. 3
+Pada papan tulis, satu tanda berarti satu siswa.
+Bola: ││││
+Boneka: tanda tertutup
+Kereta: │││
+Guru mengatakan ada 12 siswa, masing-masing memilih sekali. Berapa lebih banyak pilihan boneka daripada kereta?
 
-**Kunci: B.** Selisih kedua baris adalah |3-1|=2.
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 5
 
-## 40. Sedang
+**Kunci: C.** Bola dan kereta berjumlah tujuh. Boneka berarti lima, sehingga dua lebih banyak daripada kereta.
 
+## 67. Sulit — ID 7140
 
+Kesembilan anak yang dicatat membawa tas merah atau biru. Empat anak membawa tas merah; dua di antaranya berjalan kaki. Lima anak membawa tas biru; tiga di antaranya berjalan kaki. Yang tidak berjalan kaki datang dengan sepeda. Berapa anak bersepeda?
 
-![Ilustrasi soal](gambar/ditinjau-040-1.png)
+- **A.** 3
+- **B.** 4
+- **C.** 5
+- **D.** 6
 
+**Kunci: B.** Tas merah yang bersepeda dua, tas biru yang bersepeda dua. Total empat.
 
-Buah yang paling sedikit dipilih adalah ...
+## 68. Sulit — ID 7142
 
-A. anggur
-B. apel
-C. pisang
-D. jeruk
+Satu survei mencatat 6 pilihan apel, 4 jeruk, dan 3 pisang. Setiap anak seharusnya memilih satu. Ternyata dua anak pemilih apel tercatat masing-masing dua kali. Setelah dibetulkan, apa hasilnya?
 
-**Kunci: A.** Baris terpendek berisi 1 gambar, yaitu anggur.
+- **A.** apel dan jeruk sama-sama terbanyak
+- **B.** apel tetap terbanyak sendiri
+- **C.** jeruk terbanyak sendiri
+- **D.** pisang terbanyak sendiri
 
-## 41. Sedang
+**Kunci: A.** Dua catatan apel yang berlebih dihapus. Apel menjadi empat, jeruk empat dan pisang tiga.
 
+## 69. Sulit — ID 7144
 
+Ada 8 buku cerita, 6 buku gambar, dan 4 buku lagu. Semua jumlah hendak digambar dengan simbol yang sama, tetapi satu simbol mewakili dua buku. Berapa simbol diperlukan untuk seluruh buku?
 
-![Ilustrasi soal](gambar/ditinjau-041-1.png)
+- **A.** 8
+- **B.** 10
+- **C.** 18
+- **D.** 9
 
+**Kunci: D.** Cerita empat simbol, gambar tiga, lagu dua. Jumlahnya sembilan.
 
-Jika anak yang memilih apel tidak dihitung, berapa jumlah pilihan pada tiga baris lainnya?
+## 70. Sulit — ID 7146
 
-A. 7
-B. 9
-C. 10
-D. 8
 
-**Kunci: D.** Semua pilihan 10; kurangi apel 2: 10-2=8.
 
-## 42. Sedang
+![Piktogram pilihan buah](gambar/ditinjau-070-1.png)
 
 
+Anak baru hanya boleh memilih buah pada dua baris terpendek. Berapa pilihan baru diperlukan agar kedua baris itu sama panjang dengan baris pisang?
 
-![Ilustrasi soal](gambar/ditinjau-042-1.png)
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
+**Kunci: C.** Dua baris terpendek apel dua dan anggur satu. Pisang tiga. Apel perlu satu dan anggur dua, total tiga.
 
-Berapa jumlah gambar pada baris apel dan pisang?
+## 71. Sulit — ID 7148
 
-A. 6
-B. 7
-C. 5
-D. 4
+Empat kotak warna berisi balok dengan banyak berbeda. Total 14 balok. Merah 5; biru kurang satu dari merah, hijau kurang satu dari biru. Berapa isi kotak terakhir dan bagaimana urutannya?
 
-**Kunci: C.** Apel memiliki 2 gambar dan pisang 3; jumlah kedua baris 2+3=5.
+- **A.** 3, sama dengan hijau
+- **B.** 2, paling sedikit
+- **C.** 4, sama dengan biru
+- **D.** 5, sama dengan merah
 
-## 43. Sedang
+**Kunci: B.** Merah lima, biru empat dan hijau tiga, total dua belas. Kotak terakhir berisi dua, paling sedikit.
 
+## 72. Sulit — ID 7150
 
+Di kelas A ada 10 pemilih permainan, dan 6 memilih bola. Di kelas B ada 8 pemilih, dan 6 juga memilih bola. Setiap anak memilih satu permainan. Apakah jumlah anak yang memilih permainan selain bola sama di kedua kelas?
 
-![Ilustrasi soal](gambar/ditinjau-043-1.png)
+- **A.** tidak, A memiliki empat dan B dua
+- **B.** ya, masing-masing enam
+- **C.** tidak, A memiliki dua dan B empat
+- **D.** ya, masing-masing empat
 
+**Kunci: A.** Jumlah selain bola diperoleh dari total tiap kelas dikurangi enam. A empat, B dua.
 
-Pada diagram pilihan buah, berapa siswa memilih jeruk?
+## 73. Sulit — ID 7152
 
-A. 3
-B. 1
-C. 0
-D. 2
+Catatan jumlah boneka: kucing 3, kelinci 4, ayam 2, gajah 5. Pilih dua jenis boneka yang totalnya 7 dan tidak boleh memilih jenis dengan jumlah tertinggi. Jenis mana yang dipilih?
 
-**Kunci: B.** Setiap gambar mewakili satu siswa. Baris jeruk berisi 1 gambar.
+- **A.** ayam dan gajah
+- **B.** kelinci dan ayam
+- **C.** kucing dan ayam
+- **D.** kucing dan kelinci
 
-## 44. Sedang
+**Kunci: D.** Pasangan berjumlah tujuh ialah 3 dan 4 atau 2 dan 5. Gajah paling banyak, jadi pasangan yang sesuai kucing dan kelinci.
 
+## 74. Sulit — ID 7154
 
 
-![Ilustrasi soal](gambar/ditinjau-044-1.png)
 
+![Piktogram pilihan buah](gambar/ditinjau-074-1.png)
 
-Berapa siswa memilih apel atau jeruk jika kedua kelompok dihitung bersama?
 
-A. 4
-B. 3
-C. 5
-D. 6
+Empat anak baru memilih buah, dua memilih anggur dan dua memilih apel. Buah apa yang kini sama banyak pemilihnya dengan jeruk?
 
-**Kunci: A.** Apel 3 dan jeruk 1; jumlahnya 3+1=4.
+- **A.** pisang
+- **B.** anggur
+- **C.** apel
+- **D.** tidak ada yang sama
 
-## 45. Sedang
+**Kunci: C.** Apel naik dari dua menjadi empat, anggur dari satu menjadi tiga. Jeruk tetap empat; apel kini sama dengan jeruk.
 
+## 75. Sulit — ID 7156
 
+Tiga jenis mainan dicatat dengan total 15 mainan. Mobil dan kereta sama banyak. Bus tiga lebih sedikit daripada mobil. Berapa banyak bus?
 
-![Ilustrasi soal](gambar/ditinjau-045-1.png)
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 5
 
+**Kunci: B.** Jika mobil dan kereta masing-masing enam, bus tiga, total lima belas. Syarat selisih juga terpenuhi.
 
-Berapa selisih anak yang memilih pisang dan anggur?
+## 76. Sulit — ID 7158
 
-A. 1
-B. 3
-C. 4
-D. 2
+Di dalam kotak terdapat 4 bola merah, 6 biru dan 2 hijau. Mira ingin membuat piktogram dengan satu gambar yang berarti dua bola. Ia hanya mempunyai enam gambar. Apakah cukup untuk menyajikan semua kelompok tanpa membagi gambar?
 
-**Kunci: D.** Selisih kedua baris adalah |4-2|=2.
+- **A.** cukup, perlu 2, 3, dan 1 gambar
+- **B.** tidak, perlu 4, 6, dan 2 gambar
+- **C.** cukup, perlu 2, 2, dan 2 gambar
+- **D.** tidak, karena hijau memerlukan setengah gambar
 
-## 46. Sedang
+**Kunci: A.** Setiap dua bola diwakili satu gambar. Merah perlu dua, biru tiga, hijau satu. Total enam.
 
+## 77. Sulit — ID 7160
 
 
-![Ilustrasi soal](gambar/ditinjau-046-1.png)
 
+![Piktogram pilihan buah](gambar/ditinjau-077-1.png)
 
-Buah yang paling sedikit dipilih adalah ...
 
-A. pisang
-B. anggur
-C. jeruk
-D. apel
+Setiap anak hanya memilih satu buah. Satu anak yang memilih pisang tidak jadi ikut survei. Dua anak yang memilih apel juga tidak jadi ikut. Setelah catatan mereka dihapus, buah apa yang menempati urutan kedua dari terbanyak?
 
-**Kunci: C.** Baris terpendek berisi 1 gambar, yaitu jeruk.
+- **A.** pisang
+- **B.** apel
+- **C.** jeruk
+- **D.** anggur
 
-## 47. Sedang
+**Kunci: D.** Jumlah baru apel satu, pisang tiga, jeruk satu, anggur dua. Pisang terbanyak, anggur urutan kedua.
 
+## 78. Sulit — ID 7162
 
+Ada 16 siswa dalam data pilihan alat menggambar: pensil 7, spidol 4, krayon dan kapur belum ditulis. Jika krayon dipilih satu anak lebih banyak daripada kapur dan masing-masing siswa hanya memilih satu, berapa total pemilih pensil dan kapur?
 
-![Ilustrasi soal](gambar/ditinjau-047-1.png)
+- **A.** 8
+- **B.** 10
+- **C.** 9
+- **D.** 11
 
+**Kunci: C.** Krayon dan kapur bersama berjumlah lima. Kapur dua, krayon tiga. Pensil tujuh ditambah kapur dua menjadi sembilan.
 
-Jika anak yang memilih apel tidak dihitung, berapa jumlah pilihan pada tiga baris lainnya?
+## 79. Sulit — ID 7164
 
-A. 9
-B. 7
-C. 6
-D. 8
+Dua kelas mencatat pilihan: kelas A memilih apel 4, jeruk 3, pisang 2. Kelas B memilih apel 2, jeruk 4, pisang 3. Setelah kedua data digabung, buah mana paling banyak dipilih?
 
-**Kunci: B.** Semua pilihan 10; kurangi apel 3: 10-3=7.
+- **A.** apel
+- **B.** jeruk
+- **C.** pisang
+- **D.** ketiga buah sama
 
-## 48. Sedang
+**Kunci: B.** Gabungan apel enam, jeruk tujuh dan pisang lima. Jeruk terbanyak.
 
+## 80. Sulit — ID 7166
 
+Ada 5 bola merah, 4 bola biru dan 3 bola hijau. Rani memasangkan satu merah dengan satu biru sebanyak mungkin. Setelah semua pasangan dipisah, ia hanya mencatat bola yang belum berpasangan menurut warna. Catatan mana yang benar?
 
-![Ilustrasi soal](gambar/ditinjau-048-1.png)
+- **A.** merah 1, biru 0, hijau 3
+- **B.** merah 0, biru 1, hijau 3
+- **C.** merah 2, biru 1, hijau 0
+- **D.** merah 1, biru 1, hijau 2
 
+**Kunci: A.** Empat pasangan memakai empat merah dan empat biru. Sisa merah satu, biru nol, hijau tetap tiga.
 
-Berapa jumlah gambar pada baris apel dan pisang?
+## 81. Sulit — ID 7168
 
-A. 7
-B. 6
-C. 8
-D. 9
 
-**Kunci: A.** Apel memiliki 3 gambar dan pisang 4; jumlah kedua baris 3+4=7.
 
-## 49. Sedang
+![Piktogram pilihan buah](gambar/ditinjau-081-1.png)
 
 
+Sebanyak dua pilihan pisang dipindahkan: satu menjadi pilihan jeruk, satu menjadi anggur. Jika apel tidak berubah, berapa kategori sekarang mempunyai tanda tepat tiga?
 
-![Ilustrasi soal](gambar/ditinjau-049-1.png)
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
+**Kunci: D.** Pisang turun dari empat menjadi dua; jeruk naik satu menjadi dua; anggur dua menjadi tiga; apel tetap tiga. Apel dan anggur mempunyai tiga tanda.
 
-Pada diagram pilihan buah, berapa siswa memilih anggur?
+## 82. Sulit — ID 7170
 
-A. 0
-B. 2
-C. 3
-D. 1
+Dalam pilihan warna ada 12 anak, masing-masing memilih satu warna dari merah, biru, hijau. Merah dipilih enam anak. Dua warna lainnya harus berbeda jumlah dan masing-masing mendapat paling sedikit dua pilihan. Jika biru lebih banyak daripada hijau, berapa pemilih biru?
 
-**Kunci: D.** Setiap gambar mewakili satu siswa. Baris anggur berisi 1 gambar.
+- **A.** 3
+- **B.** 5
+- **C.** 4
+- **D.** 6
 
-## 50. Sedang
+**Kunci: C.** Sisa enam terbagi menjadi dua dan empat atau tiga dan tiga. Agar berbeda dan biru lebih banyak, biru empat dan hijau dua.
 
+## 83. Sulit — ID 7172
 
+Guru mendapat tiga catatan: 5 memilih bola, 4 congklak, 3 petak umpet. Ia juga tahu ada 10 anak yang ikut dan setiap anak memberi tepat satu pilihan. Apa masalahnya?
 
-![Ilustrasi soal](gambar/ditinjau-050-1.png)
+- **A.** jumlah catatan dua lebih sedikit daripada jumlah anak
+- **B.** jumlah catatan dua lebih banyak daripada jumlah anak
+- **C.** semua catatan tepat sama dengan jumlah anak
+- **D.** tidak dapat memeriksa tanpa gambar
 
+**Kunci: B.** Catatan berjumlah 5 + 4 + 3 = 12. Itu melebihi 10 anak sebanyak dua pilihan, sehingga data perlu diperiksa.
 
-Berapa siswa memilih apel atau jeruk jika kedua kelompok dihitung bersama?
+## 84. Sulit — ID 7174
 
-A. 7
-B. 8
-C. 6
-D. 5
+Piktogram menunjukkan merah 2, biru 5, hijau 3. Lima anak baru akan memilih satu warna masing-masing. Guru ingin ketiga warna memiliki jumlah sama setelah ditambahkan. Berapa anak baru harus memilih merah?
 
-**Kunci: C.** Apel 4 dan jeruk 2; jumlahnya 4+2=6.
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 5
 
-## 51. Sedang
+**Kunci: A.** Total awal sepuluh, ditambah lima menjadi 15. Agar tiga warna sama banyak, tiap warna harus lima. Merah membutuhkan tiga, hijau dua, biru tidak perlu.
 
+## 85. Sulit — ID 7176
 
 
-![Ilustrasi soal](gambar/ditinjau-051-1.png)
 
+![Piktogram pilihan buah](gambar/ditinjau-085-1.png)
 
-Berapa selisih anak yang memilih pisang dan anggur?
 
-A. 4
-B. 2
-C. 1
-D. 3
+Guru mengetahui satu anak pemilih apel telah tercatat dua kali, sedangkan satu anak pemilih anggur belum dicatat. Setelah dibetulkan, kelompok mana mempunyai jumlah pemilih sama dengan apel?
 
-**Kunci: B.** Selisih kedua baris adalah |3-1|=2.
+- **A.** jeruk
+- **B.** anggur
+- **C.** tidak ada
+- **D.** pisang
 
-## 52. Sedang
+**Kunci: D.** Apel turun dari empat menjadi tiga, anggur naik dari satu menjadi dua. Pisang tetap tiga, sama dengan apel.
 
+## 86. Sulit — ID 7178
 
+Pada meja ada 3 segitiga merah, 2 segitiga biru, 4 persegi merah dan 1 persegi biru. Data dibuat dua kali: menurut bentuk saja, lalu menurut warna saja. Dari empat jumlah kelompok yang diperoleh, kelompok mana paling besar?
 
-![Ilustrasi soal](gambar/ditinjau-052-1.png)
+- **A.** biru
+- **B.** segitiga
+- **C.** merah
+- **D.** persegi
 
+**Kunci: C.** Menurut bentuk terdapat lima segitiga dan lima persegi. Menurut warna ada tujuh merah dan tiga biru. Merah paling banyak dari empat jumlah tersebut.
 
-Buah yang paling sedikit dipilih adalah ...
+## 87. Sulit — ID 7180
 
-A. anggur
-B. apel
-C. pisang
-D. jeruk
+Jumlah kelereng dalam tiga wadah adalah 18. P dan Q jika digabung memuat 13. Q dan R jika digabung memuat 11. Berapa kelereng dalam Q?
 
-**Kunci: A.** Baris terpendek berisi 1 gambar, yaitu anggur.
+- **A.** 5
+- **B.** 6
+- **C.** 7
+- **D.** 8
 
-## 53. Sedang
+**Kunci: B.** R memuat 18 − 13 = 5. Karena Q bersama R berjumlah sebelas, Q enam.
 
+## 88. Sulit — ID 7182
 
+Delapan dari sepuluh murid telah memilih satu jenis buku: lima memilih cerita dan tiga gambar. Dua murid terakhir belum memilih. Apabila semua hanya dapat memilih cerita atau gambar, apakah gambar masih bisa menjadi pilihan terbanyak?
 
-![Ilustrasi soal](gambar/ditinjau-053-1.png)
+- **A.** tidak, paling banyak dapat menyamai cerita
+- **B.** ya, pasti lebih banyak daripada cerita
+- **C.** ya, jika satu murid memilih gambar
+- **D.** tidak, karena gambar tidak bisa mencapai lima pemilih
 
+**Kunci: A.** Jika dua murid terakhir sama-sama memilih gambar, gambar menjadi lima, sama dengan cerita. Tidak ada cara membuat gambar melebihi cerita.
 
-Jika anak yang memilih apel tidak dihitung, berapa jumlah pilihan pada tiga baris lainnya?
+## 89. Sulit — ID 7184
 
-A. 5
-B. 7
-C. 8
-D. 6
 
-**Kunci: D.** Semua pilihan 10; kurangi apel 4: 10-4=6.
 
-## 54. Sedang
+![Piktogram pilihan buah](gambar/ditinjau-089-1.png)
 
 
+Beberapa anak baru akan memilih buah, masing-masing satu pilihan. Berapa pilihan baru paling sedikit agar keempat baris sama panjang, tanpa menghapus pilihan lama?
 
-![Ilustrasi soal](gambar/ditinjau-054-1.png)
+- **A.** 4
+- **B.** 5
+- **C.** 7
+- **D.** 6
 
+**Kunci: D.** Apel sudah empat; pisang kurang satu, jeruk kurang dua, anggur kurang tiga. Total tambahan enam.
 
-Berapa jumlah gambar pada baris apel dan pisang?
+## 90. Sulit — ID 7186
 
-A. 8
-B. 9
-C. 7
-D. 6
+Piktogram satu menunjukkan 4 ikon, tiap ikon mewakili dua barang. Piktogram dua menunjukkan 8 ikon, tiap ikon untuk satu barang. Jika keduanya mencatat barang berbeda, berapa total barang dari kedua piktogram?
 
-**Kunci: C.** Apel memiliki 4 gambar dan pisang 3; jumlah kedua baris 4+3=7.
+- **A.** 12
+- **B.** 8
+- **C.** 16
+- **D.** 18
 
-## 55. Sedang
+**Kunci: C.** Masing-masing mewakili delapan barang. Karena kelompoknya berbeda, totalnya enam belas.
 
+## 91. Sulit — ID 7188
 
+Papan awal mencatat 3 buku komik, 5 dongeng, dan 4 buku lagu. Ketika menyalin, petugas menukar angka komik dan dongeng, sementara buku lagu benar. Pernyataan mana tetap benar pada kedua papan?
 
-![Ilustrasi soal](gambar/ditinjau-055-1.png)
+- **A.** komik lebih sedikit daripada dongeng
+- **B.** total buku adalah 12
+- **C.** dongeng adalah kelompok terbanyak
+- **D.** buku lagu adalah kelompok paling sedikit
 
+**Kunci: B.** Menukar dua jumlah tidak mengubah total 3 + 5 + 4 = 12. Urutan kategori dapat berubah.
 
-Pada diagram pilihan buah, berapa siswa memilih apel?
+## 92. Sulit — ID 7190
 
-A. 3
-B. 1
-C. 0
-D. 2
+Senin tercatat 4 apel dan 3 pir yang dimasukkan ke rak. Selasa masuk lagi 2 apel dan 4 pir. Pada akhir Selasa tiga pir dikeluarkan tanpa diganti. Berapa selisih jumlah apel dan pir saat itu jika rak semula kosong?
 
-**Kunci: B.** Setiap gambar mewakili satu siswa. Baris apel berisi 1 gambar.
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 4
 
-## 56. Sedang
+**Kunci: A.** Apel seluruhnya enam. Pir 3 + 4 − 3 = 4. Selisih enam dan empat adalah dua.
 
+## 93. Sulit — ID 7192
 
 
-![Ilustrasi soal](gambar/ditinjau-056-1.png)
 
+![Piktogram pilihan buah](gambar/ditinjau-093-1.png)
 
-Berapa siswa memilih apel atau jeruk jika kedua kelompok dihitung bersama?
 
-A. 4
-B. 3
-C. 5
-D. 6
+Satu anak pemilih pisang mengubah pilihannya ke anggur. Setelah itu dua siswa baru memilih buah yang sama. Jika anggur harus menjadi satu-satunya terbanyak, dua siswa baru itu harus memilih apa?
 
-**Kunci: A.** Apel 1 dan jeruk 3; jumlahnya 1+3=4.
+- **A.** pisang
+- **B.** jeruk
+- **C.** apel
+- **D.** anggur
 
-## 57. Sedang
+**Kunci: D.** Awalnya 1, 4, 3, 2. Setelah perpindahan menjadi 1, 3, 3, 3. Dua tambahan ke anggur membuatnya lima, mengungguli semua.
 
+## 94. Sulit — ID 7194
 
+Tiga kategori memiliki total 14 barang. Jumlah kategori A dua lebih banyak daripada B; kategori C sama dengan B. Manakah jumlah yang mungkin untuk ketiga kategori tersebut?
 
-![Ilustrasi soal](gambar/ditinjau-057-1.png)
+- **A.** A 6, B 3, C 5
+- **B.** A 5, B 4, C 5
+- **C.** A 6, B 4, C 4
+- **D.** A 4, B 5, C 5
 
+**Kunci: C.** Jika B dan C masing-masing empat, A enam. Jumlah 6 + 4 + 4 = 14 dan A dua lebih banyak daripada B.
 
-Berapa selisih anak yang memilih pisang dan anggur?
+## 95. Sulit — ID 7196
 
-A. 1
-B. 3
-C. 4
-D. 2
+Awalnya merah dipilih 7 anak dan biru 3 anak. Tidak ada anak baru. Beberapa pemilih merah mengganti pilihan ke biru. Berapa anak minimal harus mengganti pilihan agar biru lebih banyak daripada merah?
 
-**Kunci: D.** Selisih kedua baris adalah |4-2|=2.
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 5
 
-## 58. Sedang
+**Kunci: B.** Pindah dua membuat merah dan biru masing-masing lima. Pindah tiga membuat merah empat, biru enam. Jadi tiga adalah jumlah paling sedikit.
 
+## 96. Sulit — ID 7198
 
+Dari 15 anak yang masing-masing memilih satu hewan, 5 memilih kucing dan 4 memilih kelinci. Anak lain memilih ayam atau ikan. Jika ayam tidak kurang dari dua dan jumlah pemilih ikan lebih dari ayam, pilihan jumlah ayam dan ikan yang mungkin adalah ...
 
-![Ilustrasi soal](gambar/ditinjau-058-1.png)
+- **A.** ayam 2, ikan 4
+- **B.** ayam 1, ikan 5
+- **C.** ayam 3, ikan 3
+- **D.** ayam 4, ikan 2
 
+**Kunci: A.** Sisa enam anak. Ayam minimal dua dan ikan lebih banyak. Pasangan yang memenuhi hanya dua dan empat.
 
-Buah yang paling sedikit dipilih adalah ...
+## 97. Sulit — ID 7200
 
-A. jeruk
-B. anggur
-C. apel
-D. pisang
+Mia memiliki 8 simbol stiker untuk menyajikan 16 buku dalam tiga kategori: 6 cerita, 8 gambar, 2 lagu. Setiap simbol harus memiliki arti yang sama. Keterangan mana memungkinkan semua data ditampilkan dengan tepat menggunakan kedelapan stiker?
 
-**Kunci: C.** Baris terpendek berisi 1 gambar, yaitu apel.
+- **A.** satu simbol berarti satu buku
+- **B.** satu simbol berarti tiga buku
+- **C.** satu simbol berarti empat buku
+- **D.** satu simbol berarti dua buku
 
-## 59. Sedang
+**Kunci: D.** Dengan satu simbol untuk dua buku, kategori mendapat 3, 4, dan 1 simbol. Total delapan.
 
+## 98. Sulit — ID 7202
 
+Catatan empat kotak: A 4 balok, B 5, C 3, D 6. Nia harus memilih dua kotak yang bersama-sama berisi sama banyak dengan dua kotak lainnya. Pilih satu pengelompokan yang benar.
 
-![Ilustrasi soal](gambar/ditinjau-059-1.png)
+- **A.** A dengan C, B dengan D
+- **B.** A dengan D, B dengan C
+- **C.** A dengan B, C dengan D
+- **D.** A sendiri, B C D bersama
 
+**Kunci: C.** A dan B berjumlah sembilan. C dan D juga sembilan. Kedua kelompok sama banyak.
 
-Jika anak yang memilih apel tidak dihitung, berapa jumlah pilihan pada tiga baris lainnya?
+## 99. Sulit — ID 7204
 
-A. 11
-B. 9
-C. 8
-D. 10
+Tiga kelompok warna memiliki jumlah 2, 4, dan 5. Guru menambah gambar yang jumlahnya sama pada setiap baris. Setelah selesai, jumlah seluruh gambar 17. Berapa tanda di baris yang paling panjang sekarang?
 
-**Kunci: B.** Semua pilihan 10; kurangi apel 1: 10-1=9.
+- **A.** 6
+- **B.** 7
+- **C.** 8
+- **D.** 9
 
-## 60. Sedang
+**Kunci: B.** Total awal sebelas, tambahan seluruhnya enam. Dibagi rata pada tiga baris, masing-masing bertambah dua. Baris terpanjang menjadi 5 + 2 = 7.
 
+## 100. Sulit — ID 7206
 
 
-![Ilustrasi soal](gambar/ditinjau-060-1.png)
 
+![Piktogram pilihan buah](gambar/ditinjau-100-1.png)
 
-Berapa jumlah gambar pada baris apel dan pisang?
 
-A. 5
-B. 4
-C. 6
-D. 7
+Tiga anak baru memilih buah; setiap anak memilih satu. Pisang tidak mendapat tambahan. Guru ingin tepat tiga jenis buah, termasuk pisang, memiliki jumlah pemilih yang sama. Ke kelompok mana pilihan baru harus dicatat?
 
-**Kunci: A.** Apel memiliki 1 gambar dan pisang 4; jumlah kedua baris 1+4=5.
+- **A.** satu jeruk dan dua anggur
+- **B.** dua apel dan satu jeruk
+- **C.** tiga apel
+- **D.** dua jeruk dan satu anggur
 
-## 61. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-061-1.png)
-
-
-Berapa jumlah semua anak yang menjawab survei?
-
-A. 9
-B. 11
-C. 12
-D. 10
-
-**Kunci: D.** Jumlahkan setiap kategori satu kali: 1+2+3+4=10.
-
-## 62. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-062-1.png)
-
-
-Jeruk dipilih 3 anak. Berapa anak memilih apel atau pisang?
-
-A. 4
-B. 5
-C. 3
-D. 2
-
-**Kunci: C.** Apel dan pisang berjumlah 1+2=3; data jeruk tidak diperlukan.
-
-## 63. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-063-1.png)
-
-
-Berapa lebih banyak anak memilih tiga buah pertama daripada anggur?
-
-A. 4
-B. 2
-C. 1
-D. 3
-
-**Kunci: B.** Tiga buah pertama berjumlah 1+2+3=6; selisih dengan anggur 4 adalah 6-4=2.
-
-## 64. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-064-1.png)
-
-
-Kategori yang paling sedikit dipilih adalah ...
-
-A. apel
-B. pisang
-C. jeruk
-D. anggur
-
-**Kunci: A.** Nilai terkecil pada diagram adalah 1, di baris apel.
-
-## 65. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-065-1.png)
-
-
-Satu anak tambahan memilih apel dan satu lagi memilih jeruk. Berapa pilihan kedua buah itu sekarang?
-
-A. 5
-B. 7
-C. 8
-D. 6
-
-**Kunci: D.** Awalnya 1+3=4; dua anak baru menambah 2, menjadi 6.
-
-## 66. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-066-1.png)
-
-
-Berapa selisih baris terpanjang dan baris terpendek?
-
-A. 4
-B. 5
-C. 3
-D. 2
-
-**Kunci: C.** Terbanyak 4, tersedikit 1; selisih 4-1=3.
-
-## 67. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-067-1.png)
-
-
-Anggur dipilih 4 anak. Berapa anak memilih tiga buah lainnya?
-
-A. 8
-B. 6
-C. 5
-D. 7
-
-**Kunci: B.** Jumlah tiga baris selain anggur: 1+2+3=6.
-
-## 68. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-068-1.png)
-
-
-Seluruhnya ada 10 jawaban. Apel dan pisang mendapat 1 dan 2 suara. Berapa suara untuk jeruk dan anggur?
-
-A. 7
-B. 6
-C. 8
-D. 9
-
-**Kunci: A.** Apel dan pisang berjumlah 3; sisa untuk dua buah lain adalah 10-3=7.
-
-## 69. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-069-1.png)
-
-
-Berapa jumlah semua anak yang menjawab survei?
-
-A. 9
-B. 11
-C. 12
-D. 10
-
-**Kunci: D.** Jumlahkan setiap kategori satu kali: 2+3+4+1=10.
-
-## 70. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-070-1.png)
-
-
-Jeruk dipilih 4 anak. Berapa anak memilih apel atau pisang?
-
-A. 6
-B. 7
-C. 5
-D. 4
-
-**Kunci: C.** Apel dan pisang berjumlah 2+3=5; data jeruk tidak diperlukan.
-
-## 71. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-071-1.png)
-
-
-Berapa lebih banyak anak memilih tiga buah pertama daripada anggur?
-
-A. 10
-B. 8
-C. 7
-D. 9
-
-**Kunci: B.** Tiga buah pertama berjumlah 2+3+4=9; selisih dengan anggur 1 adalah 9-1=8.
-
-## 72. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-072-1.png)
-
-
-Kategori yang paling sedikit dipilih adalah ...
-
-A. anggur
-B. apel
-C. pisang
-D. jeruk
-
-**Kunci: A.** Nilai terkecil pada diagram adalah 1, di baris anggur.
-
-## 73. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-073-1.png)
-
-
-Satu anak tambahan memilih apel dan satu lagi memilih jeruk. Berapa pilihan kedua buah itu sekarang?
-
-A. 7
-B. 9
-C. 10
-D. 8
-
-**Kunci: D.** Awalnya 2+4=6; dua anak baru menambah 2, menjadi 8.
-
-## 74. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-074-1.png)
-
-
-Berapa selisih baris terpanjang dan baris terpendek?
-
-A. 4
-B. 5
-C. 3
-D. 2
-
-**Kunci: C.** Terbanyak 4, tersedikit 1; selisih 4-1=3.
-
-## 75. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-075-1.png)
-
-
-Anggur dipilih 1 anak. Berapa anak memilih tiga buah lainnya?
-
-A. 11
-B. 9
-C. 8
-D. 10
-
-**Kunci: B.** Jumlah tiga baris selain anggur: 2+3+4=9.
-
-## 76. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-076-1.png)
-
-
-Seluruhnya ada 10 jawaban. Apel dan pisang mendapat 2 dan 3 suara. Berapa suara untuk jeruk dan anggur?
-
-A. 5
-B. 4
-C. 6
-D. 7
-
-**Kunci: A.** Apel dan pisang berjumlah 5; sisa untuk dua buah lain adalah 10-5=5.
-
-## 77. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-077-1.png)
-
-
-Berapa jumlah semua anak yang menjawab survei?
-
-A. 9
-B. 11
-C. 12
-D. 10
-
-**Kunci: D.** Jumlahkan setiap kategori satu kali: 3+4+1+2=10.
-
-## 78. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-078-1.png)
-
-
-Jeruk dipilih 1 anak. Berapa anak memilih apel atau pisang?
-
-A. 8
-B. 9
-C. 7
-D. 6
-
-**Kunci: C.** Apel dan pisang berjumlah 3+4=7; data jeruk tidak diperlukan.
-
-## 79. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-079-1.png)
-
-
-Berapa lebih banyak anak memilih tiga buah pertama daripada anggur?
-
-A. 8
-B. 6
-C. 5
-D. 7
-
-**Kunci: B.** Tiga buah pertama berjumlah 3+4+1=8; selisih dengan anggur 2 adalah 8-2=6.
-
-## 80. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-080-1.png)
-
-
-Kategori yang paling sedikit dipilih adalah ...
-
-A. jeruk
-B. apel
-C. pisang
-D. anggur
-
-**Kunci: A.** Nilai terkecil pada diagram adalah 1, di baris jeruk.
-
-## 81. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-081-1.png)
-
-
-Satu anak tambahan memilih apel dan satu lagi memilih jeruk. Berapa pilihan kedua buah itu sekarang?
-
-A. 5
-B. 7
-C. 8
-D. 6
-
-**Kunci: D.** Awalnya 3+1=4; dua anak baru menambah 2, menjadi 6.
-
-## 82. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-082-1.png)
-
-
-Berapa selisih baris terpanjang dan baris terpendek?
-
-A. 4
-B. 5
-C. 3
-D. 2
-
-**Kunci: C.** Terbanyak 4, tersedikit 1; selisih 4-1=3.
-
-## 83. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-083-1.png)
-
-
-Anggur dipilih 2 anak. Berapa anak memilih tiga buah lainnya?
-
-A. 10
-B. 8
-C. 7
-D. 9
-
-**Kunci: B.** Jumlah tiga baris selain anggur: 3+4+1=8.
-
-## 84. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-084-1.png)
-
-
-Seluruhnya ada 10 jawaban. Apel dan pisang mendapat 3 dan 4 suara. Berapa suara untuk jeruk dan anggur?
-
-A. 3
-B. 2
-C. 4
-D. 5
-
-**Kunci: A.** Apel dan pisang berjumlah 7; sisa untuk dua buah lain adalah 10-7=3.
-
-## 85. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-085-1.png)
-
-
-Berapa jumlah semua anak yang menjawab survei?
-
-A. 9
-B. 11
-C. 12
-D. 10
-
-**Kunci: D.** Jumlahkan setiap kategori satu kali: 4+3+2+1=10.
-
-## 86. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-086-1.png)
-
-
-Jeruk dipilih 2 anak. Berapa anak memilih apel atau pisang?
-
-A. 8
-B. 9
-C. 7
-D. 6
-
-**Kunci: C.** Apel dan pisang berjumlah 4+3=7; data jeruk tidak diperlukan.
-
-## 87. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-087-1.png)
-
-
-Berapa lebih banyak anak memilih tiga buah pertama daripada anggur?
-
-A. 10
-B. 8
-C. 7
-D. 9
-
-**Kunci: B.** Tiga buah pertama berjumlah 4+3+2=9; selisih dengan anggur 1 adalah 9-1=8.
-
-## 88. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-088-1.png)
-
-
-Kategori yang paling sedikit dipilih adalah ...
-
-A. anggur
-B. apel
-C. pisang
-D. jeruk
-
-**Kunci: A.** Nilai terkecil pada diagram adalah 1, di baris anggur.
-
-## 89. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-089-1.png)
-
-
-Satu anak tambahan memilih apel dan satu lagi memilih jeruk. Berapa pilihan kedua buah itu sekarang?
-
-A. 7
-B. 9
-C. 10
-D. 8
-
-**Kunci: D.** Awalnya 4+2=6; dua anak baru menambah 2, menjadi 8.
-
-## 90. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-090-1.png)
-
-
-Berapa selisih baris terpanjang dan baris terpendek?
-
-A. 4
-B. 5
-C. 3
-D. 2
-
-**Kunci: C.** Terbanyak 4, tersedikit 1; selisih 4-1=3.
-
-## 91. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-091-1.png)
-
-
-Anggur dipilih 1 anak. Berapa anak memilih tiga buah lainnya?
-
-A. 11
-B. 9
-C. 8
-D. 10
-
-**Kunci: B.** Jumlah tiga baris selain anggur: 4+3+2=9.
-
-## 92. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-092-1.png)
-
-
-Seluruhnya ada 10 jawaban. Apel dan pisang mendapat 4 dan 3 suara. Berapa suara untuk jeruk dan anggur?
-
-A. 3
-B. 2
-C. 4
-D. 5
-
-**Kunci: A.** Apel dan pisang berjumlah 7; sisa untuk dua buah lain adalah 10-7=3.
-
-## 93. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-093-1.png)
-
-
-Berapa jumlah semua anak yang menjawab survei?
-
-A. 9
-B. 11
-C. 12
-D. 10
-
-**Kunci: D.** Jumlahkan setiap kategori satu kali: 1+4+3+2=10.
-
-## 94. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-094-1.png)
-
-
-Jeruk dipilih 3 anak. Berapa anak memilih apel atau pisang?
-
-A. 6
-B. 7
-C. 5
-D. 4
-
-**Kunci: C.** Apel dan pisang berjumlah 1+4=5; data jeruk tidak diperlukan.
-
-## 95. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-095-1.png)
-
-
-Berapa lebih banyak anak memilih tiga buah pertama daripada anggur?
-
-A. 8
-B. 6
-C. 5
-D. 7
-
-**Kunci: B.** Tiga buah pertama berjumlah 1+4+3=8; selisih dengan anggur 2 adalah 8-2=6.
-
-## 96. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-096-1.png)
-
-
-Kategori yang paling sedikit dipilih adalah ...
-
-A. apel
-B. pisang
-C. jeruk
-D. anggur
-
-**Kunci: A.** Nilai terkecil pada diagram adalah 1, di baris apel.
-
-## 97. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-097-1.png)
-
-
-Satu anak tambahan memilih apel dan satu lagi memilih jeruk. Berapa pilihan kedua buah itu sekarang?
-
-A. 5
-B. 7
-C. 8
-D. 6
-
-**Kunci: D.** Awalnya 1+3=4; dua anak baru menambah 2, menjadi 6.
-
-## 98. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-098-1.png)
-
-
-Berapa selisih baris terpanjang dan baris terpendek?
-
-A. 4
-B. 5
-C. 3
-D. 2
-
-**Kunci: C.** Terbanyak 4, tersedikit 1; selisih 4-1=3.
-
-## 99. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-099-1.png)
-
-
-Anggur dipilih 2 anak. Berapa anak memilih tiga buah lainnya?
-
-A. 10
-B. 8
-C. 7
-D. 9
-
-**Kunci: B.** Jumlah tiga baris selain anggur: 1+4+3=8.
-
-## 100. Sulit
-
-
-
-![Ilustrasi soal](gambar/ditinjau-100-1.png)
-
-
-Seluruhnya ada 10 jawaban. Apel dan pisang mendapat 1 dan 4 suara. Berapa suara untuk jeruk dan anggur?
-
-A. 5
-B. 4
-C. 6
-D. 7
-
-**Kunci: A.** Apel dan pisang berjumlah 5; sisa untuk dua buah lain adalah 10-5=5.
+**Kunci: A.** Pisang sekarang empat. Jeruk tiga perlu satu dan anggur dua perlu dua untuk sama-sama empat. Ketiga tambahan habis, apel tetap satu.

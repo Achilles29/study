@@ -1,0 +1,404 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "e6f3602fd83bf610e8af46c1b86ba985a8a4b95fb5b554dee41fd32a5f442e84",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 original questions recycled near-identical option and explanation blocks. Old9 unclear alternate vs same melody; old11 assumes gesture without rule; old26 lowering volume not necessarily stopping; old41–50 individual comfort conflated with group pitch; old64 implies synchronized breathing requirement; old70 does not establish sufficient leading roles; old83 and100 encourage rigid breath or indefinite held note. Rewritten shared preparation, melody, lyrics, timing, turns, cue meaning, comfortable inclusive participation and evidence-based feedback.",
+  "selected_post_reading_corrections": {
+    "4": "Two short prep tones, then long cue.",
+    "8": "Identical three-note groups.",
+    "12": "Second actually longer.",
+    "13": "B enters after A.",
+    "16": "High then low, A-B.",
+    "20": "Same pitch.",
+    "22": "Words spoken clearly while singing.",
+    "25": "Two groups, equal intervals.",
+    "34": "Only final pitch differs.",
+    "41": "Second B-A.",
+    "44": "Swap2,3 B.",
+    "48": "Same melody, second faster.",
+    "52": "Four syllables A-yo ma-in.",
+    "54": "Final tone2 softer, same pitch.",
+    "64": "Same sequence but second slower.",
+    "68": "Original short lyric fragments, exchange roles not garble words.",
+    "70": "Group slots2,4,6.",
+    "74": "Restore first and second.",
+    "76": "Third response should high/A.",
+    "79": "Different pitch only position3.",
+    "80": "Actual original image end hand lowered, next raised.",
+    "83": "First cue correction only.",
+    "84": "Actual slots1,2,4,6 and high-high-low-high.",
+    "89": "Alternative leader role.",
+    "94": "Same notes, last response longer.",
+    "96": "Common lyric and count.",
+    "100": "Complementary groups and shared slots."
+  },
+  "audio": {
+    "manifest_sha256": "1fd8982fa4bc9addce8e8b26e1a942fd6e84c30836eb5dd0e08017cf589f1393",
+    "review_sha256": "97307080a4e6f35ce22dfe6b7260ee4e4effab712baf85df6259f5d9473aefb2",
+    "mp3_files": 14,
+    "decoded_events": 67,
+    "audio_type": "original digital cue and melodic examples, not human singing",
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "decoded_answer_review": {
+      "status": "decoded_answer_reference_verified",
+      "audio_manifest_sha256": "1fd8982fa4bc9addce8e8b26e1a942fd6e84c30836eb5dd0e08017cf589f1393",
+      "checks": [
+        {
+          "number": 4,
+          "derived_answer": "Dua",
+          "group_pitch_ranks": [
+            [
+              5,
+              5,
+              3
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.7,
+              0.7
+            ]
+          ],
+          "sha256": "5ab7dcfd98dff25195397a2b8fcfe85c441d0d9e0e597025d7ec23808126d627"
+        },
+        {
+          "number": 8,
+          "derived_answer": "Ya, kedua urutan sama.",
+          "group_pitch_ranks": [
+            [
+              1,
+              3,
+              2
+            ],
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.65,
+              0.65
+            ],
+            [
+              0.65,
+              0.65
+            ]
+          ],
+          "sha256": "6fff847bba4068b7eb453527fdccd1c79996770bef78705af33587a9968501d8"
+        },
+        {
+          "number": 12,
+          "derived_answer": "Bunyi kedua",
+          "group_pitch_ranks": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "decoded_intervals": [
+            [],
+            []
+          ],
+          "sha256": "38a546fe039d69b6d905f0658639ea54f025018e7a644b3f40e8843183c40e9c"
+        },
+        {
+          "number": 16,
+          "derived_answer": "A lalu B",
+          "group_pitch_ranks": [
+            [
+              7,
+              3
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.8
+            ]
+          ],
+          "sha256": "2f6525459d92b097215874efbad9a8b72d39d4c7371967408a443d7b10f9e2a2"
+        },
+        {
+          "number": 20,
+          "derived_answer": "Ya, sama tinggi.",
+          "group_pitch_ranks": [
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ],
+          "decoded_intervals": [
+            [],
+            []
+          ],
+          "sha256": "91f1ff8d822fb42af318ffdb6d0fd3c8067e8af9d298b757cc8d9d003af528cf"
+        },
+        {
+          "number": 25,
+          "derived_answer": "Ya, pola waktunya sama.",
+          "group_pitch_ranks": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              3
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.53,
+              0.53
+            ],
+            [
+              0.53,
+              0.53
+            ]
+          ],
+          "sha256": "8a80051839428e71ffb25843c6fa75daef6030e4a3422bc205ac8b849b16a769"
+        },
+        {
+          "number": 34,
+          "derived_answer": "Posisi ketiga",
+          "group_pitch_ranks": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              1,
+              2,
+              5
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.65,
+              0.65
+            ],
+            [
+              0.65,
+              0.65
+            ]
+          ],
+          "sha256": "16ca5b6ed83a56de1eff09ad8164c717a5ff5622e4918c5e2e54de231d41f4b2"
+        },
+        {
+          "number": 41,
+          "derived_answer": "Pasangan kedua",
+          "group_pitch_ranks": [
+            [
+              7,
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.55
+            ],
+            [
+              0.55
+            ]
+          ],
+          "sha256": "a90cee86d69267d2f00d6641913c199b3471122a634d2ecb6b451d099618d8b2"
+        },
+        {
+          "number": 48,
+          "derived_answer": "Tidak, jawaban lebih cepat.",
+          "group_pitch_ranks": [
+            [
+              5,
+              3,
+              1
+            ],
+            [
+              5,
+              3,
+              1
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.8,
+              0.8
+            ],
+            [
+              0.42,
+              0.42
+            ]
+          ],
+          "sha256": "ff5815a3f85d4994c7d06d60e0ad109b6f5086720441ac11df3f8433c602e573"
+        },
+        {
+          "number": 54,
+          "derived_answer": "Kelompok kedua",
+          "group_pitch_ranks": [
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              3,
+              2,
+              1
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.65,
+              0.65
+            ],
+            [
+              0.65,
+              0.65
+            ]
+          ],
+          "sha256": "6d1cf8dfb5918ebe41e37494d8e8dad6dc28eafc076ae7443e57b88ca4611fad"
+        },
+        {
+          "number": 64,
+          "derived_answer": "Urutan nada sama, jarak antarawal nadanya lebih panjang.",
+          "group_pitch_ranks": [
+            [
+              1,
+              2,
+              4,
+              3
+            ],
+            [
+              1,
+              2,
+              4,
+              3
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.43,
+              0.43,
+              0.43
+            ],
+            [
+              0.78,
+              0.78,
+              0.78
+            ]
+          ],
+          "sha256": "cb364147b9c46b2a8b379f2527ec96060ddbf967108b669719d47ec393e3890d"
+        },
+        {
+          "number": 76,
+          "derived_answer": "Giliran ketiga perlu diubah menjadi A.",
+          "group_pitch_ranks": [
+            [
+              7,
+              3,
+              7
+            ],
+            [
+              7,
+              3,
+              3
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.65,
+              0.65
+            ],
+            [
+              0.65,
+              0.65
+            ]
+          ],
+          "sha256": "c75eec30b21d7d402a45f87c2f1516088982922c4ca53b0dececbfce6a47fd71"
+        },
+        {
+          "number": 84,
+          "derived_answer": "A-A-jeda-B-jeda-A",
+          "group_pitch_ranks": [
+            [
+              7,
+              7,
+              3,
+              7
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.57,
+              1.14,
+              1.14
+            ]
+          ],
+          "sha256": "d68029e09611ed196fcfef8075d850a2e530032910a970b525039ab67a2e280d"
+        },
+        {
+          "number": 94,
+          "derived_answer": "Ya, semua tinggi nada meniru contoh dan bunyi terakhir lebih panjang.",
+          "group_pitch_ranks": [
+            [
+              1,
+              3,
+              2
+            ],
+            [
+              1,
+              3,
+              2
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.7,
+              0.7
+            ],
+            [
+              0.7,
+              0.7
+            ]
+          ],
+          "sha256": "54bd3abf630820c69375fa7969312b7ec5bdfdb1ad6db7fcfd5ced5584749d92"
+        }
+      ],
+      "scope": "Decoded pitch, onset timing, duration, relative amplitude, sequence and keys checked. No human singing/listening claim."
+    }
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      80
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original image Tanda dalam nyanyian: MULAI tangan terangkat, BERNYANYI ikuti pemimpin, AKHIR tangan turun. Question applies these signs across two rounds rather than universal gesture assumption. Source/native pixels matched."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-musik.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+    "guide_read": "Fase A lines592–615,946–1007,1023–1050 previously read: listening, simple melody/vocal practice, participation and musical reflection; local class1 grouping.",
+    "limits": "Fourteen actual digital models checked via decoded FFT, onset, durations, RMS, count, order and answer. No synthetic human singing, human listening or browser playback claim. No forced voice or medical breathing instruction. Original tiny lyric fragments. Selected-response assessment cannot replace practical group singing. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; fourteen original digital audio references added; one original image retained. Rest of bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. No original files removed."
+  ]
+}

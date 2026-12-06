@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "All 40 hard items separately checked with finite visual pattern models, counting, rotations and evidence; not empirical difficulty",
+  "plan_sha256": "4d5d7fff48f10c0d4258fcb7c1182f72e291916d6631871b31f9b2dd48b723aa",
+  "checks": [
+    {
+      "number": 61,
+      "id": 60362,
+      "key": "D",
+      "answer": "6 pilihan; tengah merah",
+      "reason": "[('R', 'R', 'B', 'B', 'R', 'B', 'B', 'R', 'R'), ('R', 'B', 'R', 'B', 'R', 'B', 'R', 'B', 'R'), ('R', 'B', 'B', 'R', 'R', 'R', 'B', 'B', 'R'), ('B', 'R', 'R', 'B', 'R', 'B', 'R', 'R', 'B'), ('B', 'R', 'B', 'R', 'R', 'R', 'B', 'R', 'B'), ('B', 'B', 'R', 'R', 'R', 'R', 'R', 'B', 'B')]"
+    },
+    {
+      "number": 62,
+      "id": 60364,
+      "key": "B",
+      "answer": "Dua kelopak; dua pilihan pasangan.",
+      "reason": "[{2, 3}, {0, 1}]"
+    },
+    {
+      "number": 63,
+      "id": 60366,
+      "key": "D",
+      "answer": "Sesudah 6 gambar",
+      "reason": "LCM(2,3)=6."
+    },
+    {
+      "number": 64,
+      "id": 60368,
+      "key": "C",
+      "answer": "5 gambar",
+      "reason": "[5]"
+    },
+    {
+      "number": 65,
+      "id": 60370,
+      "key": "D",
+      "answer": "Kuning–biru–merah.",
+      "reason": "['RYB', 'YBR', 'BRY']"
+    },
+    {
+      "number": 66,
+      "id": 60372,
+      "key": "A",
+      "answer": "5 pilihan",
+      "reason": "Enumerate nonadjacent pairs on five positions."
+    },
+    {
+      "number": 67,
+      "id": 60374,
+      "key": "C",
+      "answer": "12 bunga dan 4 daun",
+      "reason": "Three noncorner positions per side, 4 corners."
+    },
+    {
+      "number": 68,
+      "id": 60376,
+      "key": "C",
+      "answer": "2 tempat",
+      "reason": "Compare fixed alternating layout to draft."
+    },
+    {
+      "number": 69,
+      "id": 60378,
+      "key": "B",
+      "answer": "Tidak ada satu sumber yang pasti; pasangan sumber dapat X/Y, X/Z, atau Y/Z",
+      "reason": "{('X', 'Z'), ('Y', 'X'), ('Y', 'Z')}"
+    },
+    {
+      "number": 70,
+      "id": 60380,
+      "key": "D",
+      "answer": "I daun kiri, bintik bawah; II daun kanan, bintik atas.",
+      "reason": "Coordinate transformations."
+    },
+    {
+      "number": 71,
+      "id": 60382,
+      "key": "D",
+      "answer": "Dua gambar",
+      "reason": "Complete DFT DFT D to DFT DFT DFT."
+    },
+    {
+      "number": 72,
+      "id": 60384,
+      "key": "C",
+      "answer": "P, memindah satu merah dari kiri ke kanan",
+      "reason": "P red3/1 moves to2/2; blue1/1; Q odd totals both colors, R cannot balance both in one move."
+    },
+    {
+      "number": 73,
+      "id": 60386,
+      "key": "B",
+      "answer": "Dua tindakan; tiga pilihan pasangan.",
+      "reason": "[(1, 6), (1, 7), (2, 7)]"
+    },
+    {
+      "number": 74,
+      "id": 60388,
+      "key": "D",
+      "answer": "Empat susunan",
+      "reason": "Enumerate colored L subsets and complements."
+    },
+    {
+      "number": 75,
+      "id": 60390,
+      "key": "D",
+      "answer": "4 susunan",
+      "reason": "{('D', 'T', 'F', 'F', 'T', 'D'), ('D', 'F', 'T', 'T', 'F', 'D'), ('T', 'D', 'F', 'F', 'D', 'T'), ('T', 'F', 'D', 'D', 'F', 'T')}"
+    },
+    {
+      "number": 76,
+      "id": 60392,
+      "key": "C",
+      "answer": "Petak 2",
+      "reason": "[2]"
+    },
+    {
+      "number": 77,
+      "id": 60394,
+      "key": "A",
+      "answer": "A mendukung garis tepi; B/C mencatat tahap lama yang telah diganti",
+      "reason": "Only edge A retained; spots B removed and C color replaced."
+    },
+    {
+      "number": 78,
+      "id": 60396,
+      "key": "A",
+      "answer": "Paling sedikit 3, paling banyak 4",
+      "reason": "Enumerate possible E/F distinct and not A."
+    },
+    {
+      "number": 79,
+      "id": 60398,
+      "key": "C",
+      "answer": "Q; kelima daun, keenam bunga",
+      "reason": "Q=DFFDDFFD."
+    },
+    {
+      "number": 80,
+      "id": 60400,
+      "key": "B",
+      "answer": "3 motif",
+      "reason": "Three fit 9+2+4=15."
+    },
+    {
+      "number": 81,
+      "id": 60402,
+      "key": "D",
+      "answer": "P",
+      "reason": "3 red + 1 blue yields required 4."
+    },
+    {
+      "number": 82,
+      "id": 60404,
+      "key": "C",
+      "answer": "3 besar dan 3 kecil",
+      "reason": "[3]"
+    },
+    {
+      "number": 83,
+      "id": 60406,
+      "key": "D",
+      "answer": "15 kelopak",
+      "reason": "Five shared pairs counted twice, no triples."
+    },
+    {
+      "number": 84,
+      "id": 60408,
+      "key": "B",
+      "answer": "3 daun dalam dua warna, 3 bunga merah",
+      "reason": "Green2 blue1 red flowers3."
+    },
+    {
+      "number": 85,
+      "id": 60410,
+      "key": "B",
+      "answer": "12 bunga dan 9 daun",
+      "reason": "Grouped motifs."
+    },
+    {
+      "number": 86,
+      "id": 60412,
+      "key": "A",
+      "answer": "2 kupu-kupu",
+      "reason": "Two each color after flower/wave."
+    },
+    {
+      "number": 87,
+      "id": 60414,
+      "key": "A",
+      "answer": "P dan Q",
+      "reason": "Cyclic rotation of four colors."
+    },
+    {
+      "number": 88,
+      "id": 60416,
+      "key": "D",
+      "answer": "Tujuh gambar",
+      "reason": "5+5-3=7."
+    },
+    {
+      "number": 89,
+      "id": 60418,
+      "key": "A",
+      "answer": "2 dan 6 merah, 4 biru",
+      "reason": "[('R', 'R', 'B', 'B', 'B', 'R', 'R')]"
+    },
+    {
+      "number": 90,
+      "id": 60420,
+      "key": "D",
+      "answer": "4 urutan",
+      "reason": "[('D', 'B', 'C', 'A'), ('B', 'D', 'C', 'A'), ('A', 'C', 'D', 'B'), ('A', 'C', 'B', 'D')]"
+    },
+    {
+      "number": 91,
+      "id": 60422,
+      "key": "D",
+      "answer": "9 titik",
+      "reason": "One shared center plus eight distinct outer points."
+    },
+    {
+      "number": 92,
+      "id": 60424,
+      "key": "D",
+      "answer": "Setiap panel dua merah, dua biru, satu kuning; satu merah disimpan.",
+      "reason": "[(2, 2, 1)]"
+    },
+    {
+      "number": 93,
+      "id": 60426,
+      "key": "B",
+      "answer": "Paling sedikit 3, paling banyak 5",
+      "reason": "[3, 4, 5]"
+    },
+    {
+      "number": 94,
+      "id": 60428,
+      "key": "A",
+      "answer": "Dua jenis: jingga berdampingan atau berhadapan.",
+      "reason": "{('B', 'O', 'B', 'O'), ('B', 'B', 'O', 'O')}"
+    },
+    {
+      "number": 95,
+      "id": 60430,
+      "key": "C",
+      "answer": "Tidak ada rencana yang memenuhi",
+      "reason": "Enumerate all totals of 3 blooms."
+    },
+    {
+      "number": 96,
+      "id": 60432,
+      "key": "D",
+      "answer": "2 gambar; 4 pilihan pasangan",
+      "reason": "[(0, 2), (0, 3), (1, 2), (1, 3)]"
+    },
+    {
+      "number": 97,
+      "id": 60434,
+      "key": "A",
+      "answer": "P dan Q sama-sama biru-biru-merah-merah-biru-merah",
+      "reason": "Reversal commutes with global color swap."
+    },
+    {
+      "number": 98,
+      "id": 60436,
+      "key": "D",
+      "answer": "3 susunan; tempat 3 belum pasti merah",
+      "reason": "{('B', 'B', 'R'), ('R', 'B', 'B'), ('B', 'R', 'B')}"
+    },
+    {
+      "number": 99,
+      "id": 60438,
+      "key": "A",
+      "answer": "17 bunga kecil",
+      "reason": "Union of 12 and 8 with intersection3."
+    },
+    {
+      "number": 100,
+      "id": 60440,
+      "key": "B",
+      "answer": "3 tindakan",
+      "reason": "Five misplaced needs >=3 swaps; explicit three swaps."
+    }
+  ]
+}

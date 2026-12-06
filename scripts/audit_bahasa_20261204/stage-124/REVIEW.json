@@ -1,0 +1,174 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "127e1168295b5cafb80f780fb492f802388718b28fa790d28b7ed0b838f46a8f",
+  "questions_read": 100,
+  "questions_reauthored": 63,
+  "questions_retained": 37,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "c11db290095300aad38e2b7856dab83d77f6174a1be5ddf48d83a18736aaa125",
+  "findings": "All100 originals individually read. 37 prior valid items retained and 63 revised to use natural speech, real oral stimuli, distinguish location vs activity vs identity, multiple card order constraints and literal language relations. Removed needless actual traversals, route closures and entry/access scenarios in favor of abstract paper word-card relationships. #31 and #36 no longer give away visible evidence. #85 now uses an abstract sticker rule. #95 now considers an empty card position, not a closed door. No original image files deleted.",
+  "audio": {
+    "manifest_sha256": "2c85c2e6e2eb84c859c07f02c18b70211cd62bba127a089e6aa6a6e0b99d0bb7",
+    "review_sha256": "15b693dd0eeb64b82c4208a77d3b6c82c9c2cc474e114f532116bcc1a3deebf2",
+    "mp3_files": 12,
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "recognizer_review": {
+      "status": "semantic_review_passed",
+      "audio_manifest_sha256": "2c85c2e6e2eb84c859c07f02c18b70211cd62bba127a089e6aa6a6e0b99d0bb7",
+      "transcript_sha256": "cf0c60d5d5f8a378b25876ddb357ccfa244a0fcf6eb145bf68d201a0f777d455",
+      "clips": 12,
+      "reviewed_all_transcripts": true,
+      "human_listening_claim": false,
+      "refined_numbers": [
+        27
+      ],
+      "refined_again": [],
+      "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+      "voice_license": {
+        "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+        "trainer_url": "https://brycebeattie.com/files/tts/",
+        "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+        "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Lessac model considered but rejected due to restrictive underlying dataset terms; none of its clips published."
+      },
+      "checks": [
+        {
+          "number": 3,
+          "sha256": "106c314cb566e2216602e008c1cafcf007213b3d5600e8e0a2f2b1520874cd85",
+          "transcript": "I am in the canteen.",
+          "answer": "Kantin",
+          "note": "In the canteen, location recognized.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 6,
+          "sha256": "c14c1c5acda7bd443cc67598fc8b819f3671854d2ddb54f0df4955f5af5d527a",
+          "transcript": "This is our school office.",
+          "answer": "Kantor sekolah",
+          "note": "School office, exact room.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 11,
+          "sha256": "df18cd46722ad3b9a4ab9d32ace453a0610af69f7bed4471681046efbeab9236",
+          "transcript": "We are in the hall.",
+          "answer": "Di aula",
+          "note": "In the hall, group location.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 14,
+          "sha256": "28aad31afa107b95f7ee7aab0590f49b0c6b12ea813c7541b380c94a2375283c",
+          "transcript": "I go to the library.",
+          "answer": "Perpustakaan",
+          "note": "Go to the library, destination.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 17,
+          "sha256": "a3e57ad52ed0b5c24b61ede66f3fe5fdde6a302cdc5cea54a14a73d9e3407e7d",
+          "transcript": "This is the Music Room.",
+          "answer": "Ruang musik",
+          "note": "Music room recognized.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 24,
+          "sha256": "383db0b299c4c513ecee05aae22b3fdca81d594aeb4afcb1722dbc34dcfcbcfc",
+          "transcript": "The canteen is open today.",
+          "answer": "Kantin buka hari ini.",
+          "note": "Canteen is open today.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 27,
+          "sha256": "e0eba48539867f22deedfe2021311c1e9b6aa8ed413e03ade8140d598544be12",
+          "transcript": "I am in the garden. I am not in the classroom.",
+          "answer": "Taman",
+          "note": "Redo explicitly garden and not classroom; first ASR misrecognized classroom and is not installed.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 35,
+          "sha256": "a20b8aa96d60cf7c0d12caa3e6beb881d7b39ab1d154067845b919e571e67239",
+          "transcript": "We read in the classroom today.",
+          "answer": "Kelompok penutur membaca di ruang kelas hari ini.",
+          "note": "Read in classroom today.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 37,
+          "sha256": "be79513c928b4770c3920aca1d7888b5293128ee27cccb98a29ed9037e916dd8",
+          "transcript": "The library is closed. The canteen is open.",
+          "answer": "Perpustakaan tutup; kantin buka.",
+          "note": "Library closed, canteen open.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 41,
+          "sha256": "5371841a93d9e5f615cb36ce3777e20e10db23a54d267c2bb67db553eccd8639",
+          "transcript": "The bag is under the desk in the classroom.",
+          "answer": "Di bawah meja di ruang kelas",
+          "note": "Bag under desk in classroom; position and room.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 44,
+          "sha256": "3f873e93c1d78eb2707bc0139b6cb922f2d13b18e8947926921220f30135e767",
+          "transcript": "I am in the music room, not in the classroom.",
+          "answer": "Ruang musik, bukan ruang kelas",
+          "note": "Music room, not classroom; both relations.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 56,
+          "sha256": "a6db8aa9f176220f31448f7edba4fa9d64c8fa03b68527113247abb3fccb781f",
+          "transcript": "Storytime is in classroom B today, not in the library.",
+          "answer": "Classroom B",
+          "note": "Storytime in Classroom B today, not library.",
+          "semantic_key_supported": true
+        }
+      ]
+    }
+  },
+  "images": {
+    "source_image_references": 8,
+    "kept_numbers": [],
+    "new_numbers": [
+      31,
+      36,
+      61,
+      66,
+      78,
+      89,
+      92,
+      95
+    ],
+    "new_source_count": 1,
+    "original_media_sha256": "94f3dcaeb106fa309683d64bf24179bddbe8af967edcd3a13639f37a77b75deb",
+    "media_source_sha256": "2125ca252d035d5796a7516db31aad5ad24737997b9d9e9a75d2a629c18499ff",
+    "media_native_sha256": "3f12970f0bdf849a8496840441ebc8565898bf25f063388431727405d55b994a",
+    "media_design_sha256": "34e61055a1c69049cf22c46388fd236fdc96d9875f285a6fa64e16c75853ffdd",
+    "visual_review": "Original fictional building diagram viewed; new original model is a 2x3 paper word-card grid, no doors, paths or building details. All eight old references verified then replaced; one new file verified visually and pixel-identical to native.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/1/3.%20Final%20Panduan%20Mata%20Pelajaran%20Bahasa%20Inggris_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Earlier stage17 official English guide lines551–577,918–941: optional Fase A oral introduction to English; local semester1 unit04 places at school. Abstract spatial constraints are extension, not required separate national English CP."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 vocabulary and oral recognition;30 place, action and linguistic relation;40 multi-constraint paper card arrangement, referents, consistency, implications and insufficient data",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 63 revised and 37 retained without version change. No new questions.",
+    "Eight image references replaced with an abstract vocabulary card grid; original PNG and SVG kept. 12 synthetic clips added; ASR and semantic review, not human auditory assessment.",
+    "Fase A optional enrichment; MCQ does not measure productive speaking.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

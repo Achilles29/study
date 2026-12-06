@@ -1,0 +1,427 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "6957b8aa77ba2af0871f46a7419241ea76403f124aeb6fe9b88ab73c70fcfdea",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 original items use six nearly identical blocks. Old14 does not establish entry cue; old56 asks about ongoing activity after ending but key concerns starting; old70/90/100 near-duplicate overcomplicated handoff; old91 infers unreported sign from observation; old95 vague unsafe extremes; old96 stable tempo alone does not establish target tempo absent planned value. Revised small performance stages, readiness, musical roles, sequence, accessible sign and participation, care, tempo/dynamics/pitch/duration and concrete evidence-based appraisal. Actual digital examples for observable comparisons.",
+  "selected_post_reading_corrections": {
+    "4": "Four equal digital sounds.",
+    "8": "Last softer.",
+    "12": "Same three pitch ranks.",
+    "16": "Actual missing hitungan2.",
+    "20": "Actual ascending three notes.",
+    "25": "Two versus four.",
+    "34": "Same four notes, repeat slower.",
+    "38": "Subjective impression tied to sound.",
+    "41": "Only group2 returns to starting pitch.",
+    "44": "Distinguish still-needed from finished equipment.",
+    "48": "First middle accent and second final accent.",
+    "54": "Second last longer.",
+    "55": "More than one reasonable impression.",
+    "64": "Both descend but only second ends softer.",
+    "68": "No unsupported observation of beginning.",
+    "71": "Four beats then one rest, B begins6.",
+    "76": "Actual missing middle note.",
+    "77": "Separate program, rhythm, articulation evidence.",
+    "78": "Swap3,4.",
+    "80": "Use actual original three-stage card, storage after final relevant turn.",
+    "84": "Only group1 has equal intervals.",
+    "89": "Authorized substitute and readiness.",
+    "92": "Explicit B sequence with rest before final beat.",
+    "94": "Actual rise-fall motif repeated and softer final.",
+    "96": "Four accessible and coordinated roles.",
+    "98": "Separate storage and turn readiness.",
+    "100": "Swap feedback and storage only."
+  },
+  "audio": {
+    "manifest_sha256": "9a430ac2b598254e43a037322caa322c20eb9b75108522fe4d437d9352c18d97",
+    "review_sha256": "9576e63e77859f16bc00f45f4ade6a4a1fb906a46f9a82d82a4ff374421a43df",
+    "mp3_files": 14,
+    "decoded_events": 78,
+    "audio_type": "original digital examples for musical observation, not actual performance",
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "decoded_answer_review": {
+      "status": "decoded_answer_reference_verified",
+      "audio_manifest_sha256": "9a430ac2b598254e43a037322caa322c20eb9b75108522fe4d437d9352c18d97",
+      "checks": [
+        {
+          "number": 4,
+          "derived_answer": "Empat bunyi berulang dengan jarak waktu yang rata.",
+          "group_pitch_ranks": [
+            [
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.63,
+              0.63,
+              0.63
+            ]
+          ],
+          "sha256": "97567fd7d0875a2bf4afdf9710810cd492c5b73380757381cba2044d7fd53ead"
+        },
+        {
+          "number": 8,
+          "derived_answer": "Bunyi terakhir lebih lembut.",
+          "group_pitch_ranks": [
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.65,
+              0.65
+            ]
+          ],
+          "sha256": "d218703d4266bbd458f8b0cf07da91f4cc875c9ed23d9cef43cae30bc942efb5"
+        },
+        {
+          "number": 12,
+          "derived_answer": "Ya, urutannya sama.",
+          "group_pitch_ranks": [
+            [
+              2,
+              4,
+              5
+            ],
+            [
+              2,
+              4,
+              5
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.65,
+              0.65
+            ],
+            [
+              0.65,
+              0.65
+            ]
+          ],
+          "sha256": "cf25125438aa06fb101e21f49042a384ad7a6edd4cd07d6d8354030b147b696d"
+        },
+        {
+          "number": 16,
+          "derived_answer": "Hitungan 2",
+          "group_pitch_ranks": [
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              1.14,
+              0.57
+            ]
+          ],
+          "sha256": "0d82c7fa5955c6b09e6e8d70b01ecdb07ac66b3a425221a5ee84d8ec11651b36"
+        },
+        {
+          "number": 20,
+          "derived_answer": "Nada makin tinggi dari awal ke akhir.",
+          "group_pitch_ranks": [
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.62,
+              0.62
+            ]
+          ],
+          "sha256": "69d5e70e188aa733c26130ec015e6be37c0a4b3da57e1841db2efa11ae5f4689"
+        },
+        {
+          "number": 25,
+          "derived_answer": "Contoh pertama",
+          "group_pitch_ranks": [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.57
+            ],
+            [
+              0.57,
+              0.57,
+              0.57
+            ]
+          ],
+          "sha256": "1e1c470387c55e313784ce04ce88138bfde91174fa88fdfbbaa6d693249da369"
+        },
+        {
+          "number": 34,
+          "derived_answer": "Pengulangan lebih lambat meski urutan nada tetap.",
+          "group_pitch_ranks": [
+            [
+              2,
+              3,
+              4,
+              2
+            ],
+            [
+              2,
+              3,
+              4,
+              2
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.42,
+              0.42,
+              0.42
+            ],
+            [
+              0.8,
+              0.8,
+              0.8
+            ]
+          ],
+          "sha256": "98aad3b2cdd0c6691fbbadd1003d54c9aeeee566ea4acd1cad53fecc81669d3e"
+        },
+        {
+          "number": 41,
+          "derived_answer": "Contoh kedua",
+          "group_pitch_ranks": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              2,
+              5,
+              2
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.65,
+              0.65
+            ],
+            [
+              0.65,
+              0.65
+            ]
+          ],
+          "sha256": "a58d6ea63ab7cadab13daa8de4c08febefa0889aa26550e8008bb14976cdf430"
+        },
+        {
+          "number": 48,
+          "derived_answer": "Kelompok pertama",
+          "group_pitch_ranks": [
+            [
+              3,
+              5,
+              2
+            ],
+            [
+              3,
+              5,
+              2
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.65,
+              0.65
+            ],
+            [
+              0.65,
+              0.65
+            ]
+          ],
+          "sha256": "ddce40dc9d896c59912a48a41ff64df25f1b2a76852cf6fb82599ca8c4e1954e"
+        },
+        {
+          "number": 54,
+          "derived_answer": "Kelompok kedua",
+          "group_pitch_ranks": [
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.75,
+              0.75
+            ],
+            [
+              0.75,
+              0.75
+            ]
+          ],
+          "sha256": "36e7699f9ee03841e1a2f63ed0f93a91c3a68fb400ba219376aca59fb2cbcebf"
+        },
+        {
+          "number": 64,
+          "derived_answer": "Kelompok kedua",
+          "group_pitch_ranks": [
+            [
+              6,
+              4,
+              3,
+              1
+            ],
+            [
+              6,
+              4,
+              3,
+              1
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.58,
+              0.58,
+              0.58
+            ],
+            [
+              0.58,
+              0.58,
+              0.58
+            ]
+          ],
+          "sha256": "f1894e086b436bb604ba84406c392ffa48141137d36003dce13a6bdfd14d29b3"
+        },
+        {
+          "number": 76,
+          "derived_answer": "Pola kedua kehilangan bunyi tengah.",
+          "group_pitch_ranks": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.52,
+              0.52
+            ],
+            [
+              1.04
+            ]
+          ],
+          "sha256": "2a194775f4f1ab3f67231a44423f5267f45bbf678b49bbf75eff9d65bd716a38"
+        },
+        {
+          "number": 84,
+          "derived_answer": "Kelompok pertama memenuhi target; kelompok kedua memiliki satu selang yang lebih panjang.",
+          "group_pitch_ranks": [
+            [
+              3,
+              3,
+              3,
+              3
+            ],
+            [
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.54,
+              0.54,
+              0.54
+            ],
+            [
+              0.54,
+              1.08,
+              0.54
+            ]
+          ],
+          "sha256": "2e49751a975295539c549aad9f5e42678877f7e64888c7135bb6e5f2f0bd09aa"
+        },
+        {
+          "number": 94,
+          "derived_answer": "Sesuai; motif kedua mengulang urutan tinggi nada dan melembutkan nada terakhir.",
+          "group_pitch_ranks": [
+            [
+              2,
+              5,
+              3
+            ],
+            [
+              2,
+              5,
+              3
+            ]
+          ],
+          "decoded_intervals": [
+            [
+              0.65,
+              0.65
+            ],
+            [
+              0.65,
+              0.65
+            ]
+          ],
+          "sha256": "a2980872676bf9c476d01af72d1df107024c75e846545c95f394449358429285"
+        }
+      ],
+      "scope": "Decoded pitch, onset timing, duration, relative amplitude, sequence and keys checked. No live performance or human listening claim."
+    }
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      80
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original image Urutan pertunjukan; SEBELUM siapkan alat; SAATNYA tampil bergiliran; SELESAI simpan alat. Actual content used to identify stage and end of relevant turns. Source/native pixels matched."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-musik.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+    "guide_read": "Fase A lines592–615,946–1007,1023–1050 previously read: simple music and group presentation, playing, listening and reflecting. Local grade1 grouping.",
+    "limits": "Fourteen original digital examples independently decoded: FFT pitch, onset, duration, relative RMS, sequence/count and related keys. No human listening or browser playback claim. No medical or hazardous instruction, no borrowed lyrics. Written assessment does not replace practical performance. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; fourteen original digital audio references added; one original image retained. Rest of bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. No original files removed."
+  ]
+}

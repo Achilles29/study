@@ -1,1116 +1,1127 @@
-# Desain konten digital — kelas 4 SD
+# Desain konten digital — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Kelompok membuat poster tentang tanaman. Sebelum memilih hiasan, hal yang perlu jelas ialah ....
+## 1. Mudah — ID 43642
 
-A. jumlah efek gerak yang paling banyak tersedia
-B. memilih gambar terbesar lebih dahulu lalu memaksa pesan mengikuti gambar itu
-C. pesan yang ingin disampaikan dan siapa pembacanya
-D. warna kesukaan penyusun sebagai satu-satunya isi
+Kelompok akan membuat poster tentang cara menjaga tanaman di kelas. Sebelum memilih gambar dan hiasan, apa yang perlu disepakati?
 
-**Kunci: C.** Tujuan serta pembaca membantu menentukan isi dan tampilan. Hiasan dipilih untuk mendukung pesan, bukan menggantikan informasi yang ingin disampaikan.
+- **A.** Jumlah efek animasi yang akan digunakan tanpa melihat isi.
+- **B.** Warna favorit satu anggota sebagai seluruh pesan.
+- **C.** Pesan yang hendak disampaikan serta siapa pembacanya.
+- **D.** Ukuran gambar terbesar yang tersedia.
 
-## 2. Mudah
+**Kunci: C.** Mengetahui tujuan serta pembaca membantu menentukan isi, gaya visual dan susunan poster. Hiasan mendukung pesan, bukan menggantikannya.
 
-Di bawah gambar tertulis “Gambar: Lani, dipakai dengan izin”. Keterangan itu membantu pembaca mengenali ....
+## 2. Mudah — ID 43644
 
-A. bahwa gambar tidak pernah dapat diubah dalam keadaan apa pun
-B. bahwa semua gambar internet dibuat Lani
-C. pembuat gambar dan dasar pemakaiannya
-D. bahwa Lani menulis seluruh isi poster
+Di bawah ilustrasi tertulis “Gambar: Lani, dipakai dengan izin”. Informasi apa yang diberikan keterangan itu?
 
-**Kunci: C.** Keterangan menyebut gambar tertentu beserta pembuat serta izin pemakaiannya. Itu tidak otomatis menyatakan siapa penulis seluruh poster atau aturan untuk karya lain.
+- **A.** Lani adalah pembuat seluruh poster dan semua teksnya.
+- **B.** Gambar tersebut tidak boleh diubah pada setiap keadaan.
+- **C.** Pembuat ilustrasi serta informasi bahwa pemakaiannya mendapat izin.
+- **D.** Seluruh gambar lain pada dokumen dibuat Lani.
 
-## 3. Mudah
+**Kunci: C.** Keterangan berkaitan dengan satu gambar. Itu membantu mengenali pembuat dan status izin bahan tersebut, tanpa menetapkan peran pada bagian lain.
 
-Adi menemukan foto menarik pada hasil pencarian. Tombol unduh tersedia, tetapi aturan pemakaian belum terlihat. Tindakan yang tepat sebelum memasukkannya ke poster ialah ....
+## 3. Mudah — ID 43646
 
-A. menganggap tombol unduh sebagai izin semua penggunaan
-B. mencari sumber dan keterangan izinnya bersama pendamping
-C. memasang foto dahulu dan menyelidiki hanya bila ada keluhan
-D. mengganti nama berkas lalu mengaku memotret sendiri
+Adi menemukan foto tumbuhan yang menarik pada hasil pencarian, tetapi belum menemukan pembuat maupun ketentuan pemakaiannya. Apa yang sebaiknya dilakukan sebelum memasukkannya ke poster?
 
-**Kunci: B.** Kemudahan mengunduh tidak sama dengan izin memakai untuk tujuan tertentu. Sumber dan ketentuan perlu diperiksa, atau pilih bahan lain yang izinnya jelas.
+- **A.** Anggap tersedia untuk diunduh berarti semua pemakaian pasti diizinkan.
+- **B.** Periksa sumber dan izin bersama pendamping; pilih bahan lain jika belum jelas.
+- **C.** Nilai izin dari ukuran foto saja.
+- **D.** Gunakan banyaknya hasil pencarian sebagai bukti izin.
 
-## 4. Mudah
+**Kunci: B.** Foto dapat ditemukan dan dibuka tanpa otomatis boleh dipakai untuk setiap tujuan. Sumber serta aturan pemakaian perlu diperiksa.
 
-Poster digital ingin mengajak pembaca membawa botol minum. Judul yang langsung memperjelas ajakan ialah ....
+## 4. Mudah — ID 43648
 
-A. Bawa Botol Minummu
-B. Gambar yang Tersedia
-C. Dokumen Baru 17
-D. Catatan Semua Hal
+Poster sekolah bertujuan mengajak teman membawa botol minum sendiri. Judul mana yang paling langsung menyampaikan pesannya?
 
-**Kunci: A.** Judul yang sesuai membantu pembaca segera memahami tujuan poster. Nama kerja atau judul sangat umum tidak menjelaskan ajakan yang dimaksud.
+- **A.** Bawa Botol Minummu!
+- **B.** Kegiatan Sekolah.
+- **C.** Catatan Baru.
+- **D.** Beragam Gambar dan Warna.
 
-## 5. Mudah
+**Kunci: A.** Judul yang tepat membantu pembaca mengenali tindakan yang diajak. Alternatif lain terlalu umum untuk menjelaskan pesan tersebut.
 
-Kartu izin rekaan berbunyi “boleh dicetak untuk pajangan kelas”. Pemakaian yang disebut jelas oleh kartu ialah ....
+## 5. Mudah — ID 43650
 
-A. mengaku sebagai pencipta gambar
-B. mengunggahnya ke semua laman umum
-C. mencetaknya untuk dipajang di kelas
-D. menjual gambar sebagai stiker
+Kartu izin rekaan berbunyi “boleh dicetak untuk pajangan kelas”. Kegiatan mana tercakup secara jelas?
 
-**Kunci: C.** Kartu menyebut tujuan serta media tertentu. Izin cetak kelas tidak otomatis menetapkan izin unggah, penjualan, atau penggantian nama pencipta.
+- **A.** Menampilkan gambar pada laman umum.
+- **B.** Menjual gambar sebagai stiker.
+- **C.** Mencetak gambar untuk dipasang di kelas.
+- **D.** Mengganti pembuat pada catatan sumber.
 
-## 6. Mudah
+**Kunci: C.** Kartu menyebut cetak untuk pajangan kelas. Penggunaan lain belum dinyatakan; ketentuannya perlu diperiksa dengan pendamping.
 
-Tulisan petunjuk pada slide terlalu kecil untuk dibaca dari bangku belakang. Perbaikan yang langsung menanggapi masalah ialah ....
+## 6. Mudah — ID 43652
 
-A. mempercepat pergantian slide supaya tulisan tidak lama terlihat
-B. menambah gambar di atas tulisan hingga tertutup
-C. memperbesar tulisan dan memeriksa keterbacaannya dari tempat pembaca
-D. mengganti nama berkas tanpa mengubah tampilan
+Tulisan petunjuk pada slide sulit dibaca dari bangku belakang. Perubahan apa yang langsung mengatasi masalah itu?
 
-**Kunci: C.** Masalah berada pada kemampuan pembaca melihat isi. Perubahan perlu diuji pada tampilan yang digunakan, bukan hanya pada nama berkas atau kecepatan presentasi.
+- **A.** Tambah lebih banyak efek bergerak.
+- **B.** Perkecil jarak antarhuruf hingga semakin rapat.
+- **C.** Perbesar tulisan dan uji kembali keterbacaan dari tempat pembaca.
+- **D.** Ubah nama berkas tanpa mengubah slide.
 
-## 7. Mudah
+**Kunci: C.** Ukuran tulisan dan tampilan nyata memengaruhi keterbacaan. Perubahan perlu dinilai dari posisi pembaca, bukan hanya dari layar penyunting.
 
-Sinta menggambar daun sendiri untuk dokumennya. Catatan kepengarangan yang sesuai ialah ....
+## 7. Mudah — ID 43654
 
-A. Ilustrasi daun diambil dari pencipta yang belum diketahui
-B. Ilustrasi ini pasti milik aplikasi yang dipakai
-C. Sinta hanya mengunduh gambar orang lain
-D. Ilustrasi daun dibuat Sinta
+Sinta menggambar ilustrasi daun sendiri menggunakan aplikasi menggambar. Catatan pembuat yang sesuai dengan pekerjaan itu ialah ...
 
-**Kunci: D.** Alat membantu membuat karya, tetapi tidak otomatis menjadi pencipta gambar anak. Catatan harus mengikuti pekerjaan yang benar-benar dilakukan.
+- **A.** Ilustrasi dibuat sepenuhnya oleh aplikasi.
+- **B.** Ilustrasi diunduh dari pencipta yang belum diketahui.
+- **C.** Ilustrasi dibuat oleh pemilik perangkat yang dipakai.
+- **D.** Ilustrasi daun dibuat oleh Sinta.
 
-## 8. Mudah
+**Kunci: D.** Aplikasi adalah alat yang digunakan Sinta. Pekerjaan menggambar dilakukan oleh Sinta, sehingga catatan pembuat mengikuti kontribusi nyata.
 
-Pada dokumen sederhana, teks dan gambar sebaiknya ....
+## 8. Mudah — ID 43656
 
-A. diberi urutan acak tanpa melihat isi
-B. saling mendukung pesan yang sedang dijelaskan
-C. selalu menyampaikan dua topik yang tidak berkaitan
-D. saling menutupi agar pembaca menebak isinya
+Pada poster pertumbuhan tanaman, teks menjelaskan bagian akar. Gambar seperti apa yang paling membantu pembaca?
 
-**Kunci: B.** Gambar yang relevan dapat memperjelas teks. Tata letak juga perlu menjaga bagian penting tetap terlihat dan mudah diikuti.
+- **A.** Gambar benda lain tanpa hubungan yang dijelaskan.
+- **B.** Gambar akar yang sesuai dengan penjelasan teks.
+- **C.** Gambar yang menutup seluruh label bagian akar.
+- **D.** Gambar dengan warna menarik tetapi bertopik berbeda.
 
-## 9. Mudah
+**Kunci: B.** Gambar relevan membantu memperjelas informasi yang sedang dibahas. Letak dan keterangan juga perlu memastikan gambar serta teks terbaca.
 
-Kelas memakai daftar sumber untuk mencatat bahan dari luar. Yang layak dimasukkan ialah ....
+## 9. Mudah — ID 43658
 
-A. nama pengunduh sebagai pengganti pencipta pada semua bahan
-B. nama aplikasi saja sebagai pengganti semua pencipta
-C. semua hasil pencarian meskipun tidak pernah dipakai
-D. pencipta dan asal gambar yang benar-benar digunakan
+Kelompok memakai dua gambar dari koleksi luar dengan izin. Apa yang perlu dicatat dalam daftar sumbernya?
 
-**Kunci: D.** Daftar sumber menerangkan bahan yang digunakan. Nama aplikasi atau nama pengunduh sebagai pengganti pencipta tidak menunjukkan siapa pembuat bahan awal; hasil pencarian yang tidak dipakai juga bukan sumber isi dokumen itu.
+- **A.** Hanya nama aplikasi yang dipakai untuk memasukkan gambar.
+- **B.** Semua hasil pencarian yang tidak pernah digunakan.
+- **C.** Nama anggota yang menekan tombol unduh sebagai pencipta kedua gambar.
+- **D.** Asal dan pencipta masing-masing gambar yang benar-benar digunakan.
 
-## 10. Mudah
+**Kunci: D.** Daftar sumber mengikuti karya yang dipakai. Nama pengunduh atau aplikasi tidak dengan sendirinya menunjukkan pembuat awal.
 
-Draf menyebut “gambar oleh Raka”, padahal Raka hanya mengunduh gambar buatan Wulan. Catatan yang perlu diperbaiki ialah ....
+## 10. Mudah — ID 43660
 
-A. Raka otomatis menjadi pencipta karena memiliki salinan
-B. nama pencipta gambar harus mengikuti sumber, sedangkan peran Raka dapat disebut terpisah
-C. Wulan diganti menjadi nama perangkat pengunduh
-D. nama siapa pun boleh dipilih asal barisnya pendek
+Raka memasukkan foto buatan Wulan ke poster sesuai izin. Catatan draf menyebut foto dibuat Raka. Bagaimana membetulkannya?
 
-**Kunci: B.** Mengunduh atau mengatur bahan merupakan peran berbeda dari menciptakannya. Pengakuan peran perlu jujur tanpa menghapus pencipta asli.
+- **A.** Sebut Raka saja karena fotonya berada di perangkatnya.
+- **B.** Sebut Wulan sebagai pembuat foto; catat Raka sebagai penyusun bila sesuai perannya.
+- **C.** Sebut nama aplikasi sebagai pencipta foto.
+- **D.** Gunakan nama poster sebagai pengganti kedua peran.
 
-## 11. Mudah
+**Kunci: B.** Menggunakan atau memasukkan foto berbeda dari memotret. Catatan pembuat mengikuti asal foto dan kontribusi penyusun dapat disebut terpisah.
+
+## 11. Mudah — ID 43662
 
 Kartu contoh membolehkan gambar dipakai utuh dan mewajibkan menyebut pembuat. Kelompok memakainya utuh. Langkah yang masih perlu dilakukan ialah ....
 
-A. menambahkan nama kelompok sebagai satu-satunya pencipta
-B. menyertakan nama pembuat sesuai keterangan sumber
-C. menganggap pemakaian utuh menghapus semua syarat
-D. menghapus nama pembuat agar desain bersih
+- **A.** menambahkan nama kelompok sebagai satu-satunya pencipta
+- **B.** menyertakan nama pembuat sesuai keterangan sumber
+- **C.** menganggap pemakaian utuh menghapus semua syarat
+- **D.** menghapus nama pembuat agar desain bersih
 
 **Kunci: B.** Izin serta syaratnya perlu dibaca bersama. Tidak mengubah gambar belum berarti kewajiban menyebut pembuat selesai.
 
-## 12. Mudah
+## 12. Mudah — ID 43664
 
-Pada slide tentang bunga, gambar sepeda tanpa penjelasan membuat pembaca bingung. Pilihan yang paling membantu ialah ....
+Pada slide tentang bagian bunga, terdapat gambar sepeda tanpa keterangan. Pembaca menjadi bingung. Apa perbaikan yang langsung membantu?
 
-A. menyimpan slide dengan nama bunga tanpa meninjau isinya
-B. menambah gambar acak lain untuk menutupi kebingungan
-C. memperbesar gambar sepeda lalu menghapus judul bunga
-D. mengganti atau menjelaskan gambar agar hubungannya dengan isi jelas
+- **A.** Perbesar gambar sepeda agar lebih menonjol daripada judul.
+- **B.** Tambahkan hiasan lain tanpa memperjelas isi.
+- **C.** Ubah nama berkas tanpa memperbaiki tampilan.
+- **D.** Pilih gambar yang relevan atau jelaskan hubungannya bila memang diperlukan.
 
-**Kunci: D.** Relevansi gambar ditentukan hubungan dengan pesan. Nama berkas tidak membuat gambar yang tidak dijelaskan menjadi sesuai dengan topik.
+**Kunci: D.** Gambar perlu mendukung tujuan slide. Jika tidak ada hubungan jelas, mengganti bahan atau memberikan penjelasan dapat memperbaiki pemahaman.
 
-## 13. Mudah
+## 13. Mudah — ID 43666
 
-Arti kata “sumber” pada catatan bahan poster paling dekat dengan ....
+Pada catatan penggunaan ilustrasi, kata sumber berarti ...
 
-A. jumlah warna yang dipakai pada halaman
-B. orang yang terakhir mengunduh salinan, tanpa memeriksa pembuat awal
-C. ukuran kertas sebelum dipotong
-D. asal bahan yang dapat ditelusuri
+- **A.** Ukuran gambar sebelum dimasukkan ke poster.
+- **B.** Nama orang yang terakhir membuka berkas.
+- **C.** Jumlah hiasan pada lembar.
+- **D.** Asal bahan yang dapat ditelusuri.
 
-**Kunci: D.** Asal bahan memungkinkan pembaca menelusuri karya serta keterangannya. Ini berbeda dari sifat tampilan atau urutan penggunaan perangkat.
+**Kunci: D.** Sumber membantu pembaca menemukan asal ilustrasi dan keterangannya. Itu bukan ukuran atau bentuk tampilannya.
 
-## 14. Mudah
+## 14. Mudah — ID 43668
 
-Sebelum membagikan karya kelompok, pembaca uji diminta menjelaskan pesan utamanya. Kegiatan itu membantu memeriksa ....
+Sebelum membagikan poster, tim meminta teman membacanya lalu menyebut satu pesan utama. Apa yang sedang diperiksa?
 
-A. apakah pesan dapat dipahami pembaca
-B. apakah sumber boleh dihapus setelah dibaca
-C. apakah semua gambar otomatis sudah berizin
-D. apakah seluruh keterangan sumber otomatis sudah cocok dengan gambar
+- **A.** Apakah pembaca memahami pesan poster.
+- **B.** Apakah semua bahan luar otomatis mendapat izin.
+- **C.** Apakah semua kredit sudah benar tanpa memeriksa satu per satu.
+- **D.** Apakah jumlah penyunting berubah.
 
-**Kunci: A.** Uji pemahaman memberi informasi tentang isi dan penyajian. Izin bahan dan ketentuan kegiatan tetap memerlukan pemeriksaan tersendiri.
+**Kunci: A.** Respons pembaca membantu menilai kejelasan isi dan penyajian. Izin serta catatan sumber tetap perlu diperiksa dengan cara berbeda.
 
-## 15. Mudah
+## 15. Mudah — ID 43670
 
-Kartu izin rekaan menyebut “jangan mengubah warna”. Kelompok ingin warna lain. Cara yang sesuai kartu ialah ....
+Kartu izin gambar rekaan menyatakan “warna asli harus dipertahankan”. Tim ingin menyesuaikannya dengan warna poster. Apa pilihan sesuai aturan?
 
-A. mengganti nama berkas supaya perubahan warna tidak dihitung
-B. mengubah warna lalu tetap menyebut gambarnya utuh
-C. menghapus kartu izin dan menganggap syarat hilang
-D. memakai warna asli atau mencari izin/bahan lain yang membolehkan perubahan
+- **A.** Anggap aturan warna tidak berlaku karena ukuran gambar kecil.
+- **B.** Gunakan latar poster sebagai alasan bahwa warna gambar sudah bebas diubah.
+- **C.** Pilih nama berkas baru dan anggap ketentuan warna berbeda.
+- **D.** Gunakan warna asli atau cari bahan/izin lain yang membolehkan perubahan.
 
-**Kunci: D.** Syarat melekat pada pemakaian yang diizinkan dalam model. Mengganti nama atau menghilangkan catatan tidak mengubah isi izin.
+**Kunci: D.** Izin berhubungan dengan tindakan terhadap isi karya, bukan nama berkas atau ukuran. Perubahan yang tidak tercakup perlu izin sesuai.
 
-## 16. Mudah
+## 16. Mudah — ID 43672
 
-Dokumen mempunyai dua gambar dari dua pencipta berbeda. Catatan sumber sebaiknya ....
+Dokumen memuat gambar pohon oleh Rini dan gambar kupu-kupu oleh Nala. Bagaimana menuliskan keterangan sumber dengan jelas?
 
-A. menggabungkan kedua nama menjadi satu pencipta baru tanpa penjelasan
-B. menunjukkan keterangan mana untuk masing-masing gambar
-C. hanya menyebut gambar terbesar dan menganggap sisanya ikut
-D. menyebut salah satu pencipta untuk semua gambar
+- **A.** Tuliskan dua nama tanpa menunjukkan gambar masing-masing.
+- **B.** Pasangkan keterangan Rini pada gambar pohon dan Nala pada kupu-kupu.
+- **C.** Sebut satu pencipta untuk dua gambar karena berada pada halaman sama.
+- **D.** Sebut nama penyunting sebagai pembuat seluruh gambar.
 
-**Kunci: B.** Hubungan gambar dengan sumber perlu jelas. Daftar nama yang tidak dipasangkan dapat membuat pembaca salah mengira asal tiap gambar.
+**Kunci: B.** Pembaca perlu mengetahui keterangan mana berlaku untuk masing-masing bahan. Dua gambar berbeda dapat mempunyai sumber berbeda walaupun disusun pada satu halaman.
 
-## 17. Mudah
+## 17. Mudah — ID 43674
 
-Karya teman belum selesai dan tidak diberi izin untuk dibagikan. Kelompok ingin menaruhnya di laman kelas terbuka. Langkah awal ialah ....
+Teman menunjukkan karya yang masih berupa draf, tetapi belum mengizinkannya dipajang pada laman sekolah. Apa yang dilakukan kelompok bila ingin memakainya?
 
-A. membicarakan penggunaan yang dimaksud bersama teman dan pendamping
-B. menganggap belum selesai berarti bebas dipakai siapa pun
-C. mengunggah dahulu agar teman terpaksa menyetujui
-D. mengganti tanda tangan dengan nama kelompok
+- **A.** Tanyakan penggunaan yang dimaksud kepada teman dan guru, lalu hormati persetujuan atau penolakannya.
+- **B.** Anggap draf belum selesai berarti boleh dipublikasikan.
+- **C.** Anggap berada dalam folder kelas sudah sama dengan persetujuan.
+- **D.** Tandai karya sebagai bahan publik hanya karena sudah pernah dilihat.
 
-**Kunci: A.** Ketersediaan salinan bukan persetujuan publikasi. Mintalah kejelasan untuk penggunaan yang dimaksud atau pilih bahan lain yang sah.
+**Kunci: A.** Melihat draf berbeda dari memperoleh izin membagikannya. Penggunaan yang lebih luas harus disepakati dengan pihak yang berhak.
 
-## 18. Mudah
+## 18. Mudah — ID 43676
 
-Pada poster, keterangan gambar tertutup bingkai hiasan. Perbaikan yang menjaga informasi ialah ....
+Bingkai hiasan menutup baris sumber di bagian bawah poster. Bagaimana memperbaiki tata letaknya?
 
-A. mengubah nama pencipta menjadi kata yang lebih pendek tanpa dasar
-B. menghapus sumber dan menambah hiasan pengganti
-C. memindahkan bingkai atau keterangan agar sumber tetap terbaca
-D. membiarkan tertutup karena sebelumnya pernah terlihat
+- **A.** Tambah hiasan di atas baris sumber yang sudah tertutup.
+- **B.** Biarkan sumber hanya terlihat dalam berkas kerja.
+- **C.** Geser bingkai atau baris sumber agar keterangan dapat dibaca.
+- **D.** Gunakan ukuran tulisan yang lebih kecil sampai tidak terlihat.
 
-**Kunci: C.** Keterangan yang diperlukan harus tetap dapat diakses pada hasil akhir. Pernah terlihat saat penyuntingan tidak cukup bagi pembaca dokumen yang dibagikan.
+**Kunci: C.** Keterangan sumber harus dapat dibaca pada hasil yang akan dibagikan, bukan hanya pernah terlihat pada tahap pembuatan.
 
-## 19. Mudah
+## 19. Mudah — ID 43678
 
-Kartu rekaan menyebut satu gambar “boleh digunakan tanpa biaya dengan menyebut pembuat”. Kata tanpa biaya berarti ....
+Pada kartu izin rekaan tertulis “boleh digunakan tanpa biaya, dengan menyebut pembuat”. Apa artinya?
 
-A. gambar boleh diklaim sebagai buatan pengunduh
-B. tidak ada syarat apa pun pada setiap pemakaian
-C. tidak ada pembayaran pada izin itu; syarat menyebut pembuat tetap berlaku
-D. pembuat tidak lagi mempunyai nama
+- **A.** Semua ketentuan selain pembayaran tidak berlaku.
+- **B.** Pengguna menjadi pembuat karya setelah mengunduhnya.
+- **C.** Tidak perlu membayar menurut kartu, tetapi nama pembuat tetap harus dicantumkan.
+- **D.** Nama pembuat hanya diperlukan jika gambar diperjualbelikan.
 
-**Kunci: C.** Biaya serta kewajiban keterangan merupakan hal berbeda. Izin tanpa pembayaran masih dapat memiliki syarat yang perlu diikuti.
+**Kunci: C.** Izin tanpa biaya belum tentu bebas syarat. Penyebutan pembuat tetap merupakan bagian ketentuan yang disebut pada kartu.
 
-## 20. Mudah
+## 20. Mudah — ID 43680
 
-Untuk menjelaskan tiga tahap menanam, susunan yang membantu pembaca ialah ....
+Poster menjelaskan tiga langkah menanam biji dalam pot. Bagaimana sebaiknya menata ilustrasi dan keterangan?
 
-A. menampilkan tahap sesuai urutan tindakan dan memberi penanda yang jelas
-B. menghapus semua penanda meskipun urutannya penting
-C. menaruh tahap akhir di depan tanpa petunjuk
-D. mengurutkan gambar hanya menurut besar berkas
+- **A.** Urutkan gambar menurut langkah tindakan dan beri penanda tiap tahap.
+- **B.** Urutkan semua gambar berdasarkan ukuran berkas.
+- **C.** Kelompokkan gambar menurut warna tanpa petunjuk langkah.
+- **D.** Letakkan tahap terakhir pertama tanpa penjelasan.
 
-**Kunci: A.** Urutan tampilan perlu mengikuti tujuan penjelasan. Ukuran berkas tidak menetapkan urutan kejadian atau tindakan.
+**Kunci: A.** Tujuan penjelasan adalah membantu pembaca mengikuti proses. Urutan dan penanda yang benar memperjelas hubungan antar tahap.
 
-## 21. Mudah
+## 21. Mudah — ID 43682
 
-Berkas contoh boleh dipakai untuk latihan tetapi tidak untuk dibagikan. Setelah latihan selesai, anak sebaiknya ....
+Gambar contoh mendapat izin untuk dipakai pada latihan di kelas, tetapi ketentuannya menyatakan tidak untuk dibagikan. Setelah latihan selesai, bagaimana memperlakukan gambar itu?
 
-A. menganggap selesai belajar otomatis memberi izin publikasi
-B. mengirimkannya ke grup umum sebagai bukti sudah belajar
-C. tidak menerbitkannya berdasarkan izin latihan itu
-D. menyebut pembuat lalu menganggap larangan berbagi hilang
+- **A.** Anggap menyelesaikan tugas mengubah izin menjadi publikasi.
+- **B.** Gunakan catatan pembuat sebagai pengganti persetujuan publikasi.
+- **C.** Jangan menerbitkannya berdasarkan izin latihan tersebut.
+- **D.** Anggap seluruh bahan latihan selalu boleh digunakan di kegiatan lain.
 
-**Kunci: C.** Latihan pribadi dan penerbitan merupakan penggunaan berbeda pada model. Menyebut sumber tidak menggantikan izin untuk tindakan yang belum diberikan.
+**Kunci: C.** Ketentuan latihan tidak mencakup berbagi. Penyebutan sumber maupun selesainya tugas tidak menambah cakupan izin.
 
-## 22. Mudah
+## 22. Mudah — ID 43684
 
-Foto tanpa keterangan pembuat muncul di sebuah pesan teruskan. Yang sudah dapat diketahui ialah ....
+Foto sampai kepada Dini melalui pesan yang diteruskan beberapa kali. Tidak ada catatan pembuat. Apa yang diketahui dengan pasti dari pesan itu?
 
-A. foto itu diterima lewat pesan; pencipta dan izinnya belum jelas
-B. foto pasti tidak mempunyai pencipta karena nama tidak tertulis
-C. pengirim pesan pasti orang yang memotret
-D. semua penerima otomatis mempunyai izin menerbitkan
+- **A.** Dini menerima foto melalui pesan, tetapi pembuat dan ketentuan pemakaiannya belum diketahui.
+- **B.** Pengirim terakhir pasti orang yang memotret foto.
+- **C.** Foto tanpa nama tidak mempunyai pencipta.
+- **D.** Semua orang yang memperoleh salinan otomatis berhak menerbitkannya.
 
-**Kunci: A.** Jalur penerimaan salinan tidak dengan sendirinya menunjukkan siapa pencipta atau syarat penggunaan. Ketidakjelasan perlu ditelusuri, bukan diisi dugaan.
+**Kunci: A.** Jalur penerimaan hanya menunjukkan bagaimana salinan diterima. Pembuat serta izin perlu ditelusuri dari sumber, bukan ditebak dari pengirim.
 
-## 23. Mudah
+## 23. Mudah — ID 43686
 
-Jika tulisan hitam sukar terlihat di atas foto yang gelap, penyunting dapat ....
+Teks hitam pada slide sulit dibaca karena diletakkan di atas latar sangat gelap. Perbaikan yang menjaga isi ialah ...
 
-A. menambah foto gelap lain di atas seluruh tulisan
-B. mengecilkan teks sampai tidak terlihat
-C. mengatur latar atau warna teks agar kontras dan tetap terbaca
-D. menghapus kata penting tanpa memeriksa pesan
+- **A.** Tambah gambar gelap pada bagian belakang teks saja tanpa menguji kontras.
+- **B.** Perkecil teks agar tidak mengambil banyak ruang.
+- **C.** Atur warna teks atau latarnya agar kontras cukup dan tulisan terbaca.
+- **D.** Hapus penjelasan utama agar tidak perlu membaca teks.
 
-**Kunci: C.** Kontras membantu pembacaan. Perubahan visual harus tetap mempertahankan informasi serta mengikuti izin bahan yang digunakan.
+**Kunci: C.** Kontras membantu membedakan tulisan dari latar. Penyesuaian dapat mempertahankan isi penting, sambil mengikuti ketentuan bahan visual.
 
-## 24. Mudah
+## 24. Mudah — ID 43688
 
 Kartu sumber mencantumkan “pencipta: Dewi; penyunting: Bayu”. Ini menunjukkan ....
 
-A. dua nama itu berarti dua salinan selalu identik
-B. Dewi tidak mempunyai peran karena ada penyunting
-C. Bayu pasti menciptakan semua bahan asli Dewi
-D. Dewi dan Bayu mempunyai peran berbeda yang disebut jelas
+- **A.** dua nama itu berarti dua salinan selalu identik
+- **B.** Dewi tidak mempunyai peran karena ada penyunting
+- **C.** Bayu pasti menciptakan semua bahan asli Dewi
+- **D.** Dewi dan Bayu mempunyai peran berbeda yang disebut jelas
 
 **Kunci: D.** Pencipta dan penyunting dapat sama-sama diakui sesuai pekerjaannya. Menyunting tidak otomatis menghapus jejak pencipta bahan awal.
 
-## 25. Mudah
+## 25. Mudah — ID 43690
 
-Sebuah poster mengandung alamat rumah teman yang tidak diperlukan untuk pesan. Sebelum dipajang umum, kelompok perlu ....
+Draf poster memuat rincian pribadi teman yang tidak diperlukan bagi pesan poster. Tim ingin memajangnya untuk umum. Bagaimana menyiapkan versi yang layak?
 
-A. membesarkan alamat agar mudah dibaca semua orang
-B. mengganti jenis huruf lalu menyatakan privasi sudah terjaga
-C. menganggap izin gambar otomatis izin membuka alamat
-D. meninjau dan menghapus rincian pribadi yang tidak diperlukan bersama pendamping
+- **A.** Anggap informasi layak ditampilkan hanya karena sudah ada di draf.
+- **B.** Ubah jenis huruf tanpa meninjau isi pribadi.
+- **C.** Anggap izin ilustrasi mencakup seluruh rincian lain di halaman.
+- **D.** Bersama guru, gunakan versi yang hanya memuat isi yang diperlukan dan disetujui.
 
-**Kunci: D.** Izin memakai karya dan pemeriksaan informasi pribadi merupakan dua hal yang berbeda. Tata huruf tidak menghapus isi sensitif yang tetap ditampilkan.
+**Kunci: D.** Izin menggunakan karya berbeda dari persetujuan menampilkan informasi pribadi. Isi akhir harus diperiksa sebelum dibagikan.
 
-## 26. Mudah
+## 26. Mudah — ID 43692
 
-Di akhir presentasi, daftar sumber masih berupa tulisan “internet”. Kekurangannya ialah ....
+Di halaman terakhir presentasi, daftar sumber hanya berisi kata “internet”. Apa yang masih kurang?
 
-A. internet pasti nama pencipta semua gambar
-B. daftar itu pasti sudah menyebut seluruh izin
-C. kata internet selalu merupakan judul gambar yang tepat
-D. asal setiap bahan belum dapat dikenali dengan jelas
+- **A.** Jumlah perangkat yang mengakses internet.
+- **B.** Warna halaman yang dipakai mencari gambar.
+- **C.** Jumlah kata pada judul poster.
+- **D.** Identitas bahan dan asal yang cukup jelas untuk menelusuri masing-masing sumber.
 
-**Kunci: D.** Keterangan yang terlalu umum tidak menunjukkan karya, pembuat, atau halaman sumber tertentu. Catatan perlu cukup jelas agar bahan dapat ditelusuri.
+**Kunci: D.** Internet adalah tempat penemuan umum, bukan identitas pencipta atau bahan tertentu. Pembaca memerlukan keterangan sumber yang benar.
 
-## 27. Mudah
+## 27. Mudah — ID 43694
 
-Teks “disunting: bagian tepi dipotong” pada contoh karya membantu pembaca mengetahui ....
+Di samping ilustrasi rekaan tertulis “bagian tepi dipotong oleh tim sesuai izin”. Apa kegunaan keterangan itu?
 
-A. ada perubahan yang dilakukan terhadap bahan awal
-B. semua syarat izin dapat diabaikan setelah memotong
-C. penyunting pasti membuat seluruh gambar awal
-D. gambar awal pasti tidak pernah mempunyai tepi
+- **A.** Membedakan ilustrasi awal dari perubahan yang benar-benar dibuat tim.
+- **B.** Bukti bahwa tim adalah pencipta awal seluruh ilustrasi.
+- **C.** Bukti semua tindakan lain juga diizinkan.
+- **D.** Tanda bahwa gambar awal tidak pernah mempunyai bagian tepi.
 
-**Kunci: A.** Catatan perubahan membedakan bahan asli dari penyuntingan yang dilakukan. Catatan itu perlu benar dan tidak menggantikan pemeriksaan boleh tidaknya tindakan tersebut.
+**Kunci: A.** Catatan perubahan membantu menelusuri kontribusi penyunting. Perubahan yang diizinkan tidak menghapus sumber awal.
 
-## 28. Mudah
+## 28. Mudah — ID 43696
 
-Kelompok memilih gambar dengan izin yang cocok tetapi belum memeriksa isi tulisannya. Agar dokumen siap dibaca, mereka masih perlu ....
+Kelompok telah memilih ilustrasi dengan izin yang sesuai. Teks petunjuk belum diperiksa. Apa pekerjaan yang masih diperlukan sebelum poster siap?
 
-A. memeriksa ketepatan isi dan keterbacaan hasil akhir
-B. menambah nama sumber sebagai pengganti membaca isi
-C. membagikan semua draf tanpa memilih versi akhir
-D. menganggap izin gambar menjamin semua tulisan benar
+- **A.** Periksa kebenaran teks, hubungan dengan ilustrasi dan keterbacaan hasil akhir.
+- **B.** Anggap teks pasti benar karena gambar sudah berizin.
+- **C.** Tambah daftar sumber saja tanpa membaca teks.
+- **D.** Bagikan draf untuk umum karena satu pemeriksaan telah selesai.
 
-**Kunci: A.** Izin bahan, kebenaran isi, serta keterbacaan memerlukan pemeriksaan yang berbeda. Satu tahap yang sudah baik belum membuktikan semuanya selesai.
+**Kunci: A.** Izin bahan, ketepatan isi, dan kualitas penyajian adalah pemeriksaan berbeda. Semua yang diperlukan perlu diselesaikan pada keluaran akhir.
 
-## 29. Mudah
+## 29. Mudah — ID 43698
 
 Kartu izin rekaan hanya berlaku pada ilustrasi daun yang ditunjuk, bukan seluruh halaman. Izin itu dapat dipakai sebagai bukti untuk ....
 
-A. seluruh karya pembuat pada masa mendatang
-B. gambar kedua yang judulnya mirip tetapi tidak ditunjuk kartu
-C. ilustrasi daun yang dimaksud pada kartu
-D. setiap foto lain yang kebetulan berada di halaman sama
+- **A.** seluruh karya pembuat pada masa mendatang
+- **B.** gambar kedua yang judulnya mirip tetapi tidak ditunjuk kartu
+- **C.** ilustrasi daun yang dimaksud pada kartu
+- **D.** setiap foto lain yang kebetulan berada di halaman sama
 
 **Kunci: C.** Cakupan izin mengikuti bahan yang ditunjuk. Kedekatan letak atau kesamaan pembuat tidak otomatis memperluas izin ke karya lain.
 
-## 30. Mudah
+## 30. Mudah — ID 43700
 
-Lembar kerja meminta anak membuat pesan singkat dengan gambarnya sendiri. Jika tidak ada gawai, tujuan itu masih dapat dilatih melalui ....
+Guru meminta siswa merancang satu pesan singkat dengan gambar pendukung, tetapi perangkat digital belum tersedia. Cara latihan alternatif yang tetap melatih tujuan ialah ...
 
-A. menghapus seluruh pesan karena hanya layar yang dapat memuat karya
-B. menyalin poster jadi tanpa mencoba menyusun hubungan teks dan gambar
-C. menganggap karya kertas tidak pernah mempunyai pembuat
-D. kartu kertas berisi tulisan, gambar, dan susunan yang direncanakan
+- **A.** Hanya memilih judul berkas tanpa menyusun pesan.
+- **B.** Salin susunan poster jadi tanpa memikirkan hubungan gambar dan teks.
+- **C.** Tunda seluruh latihan sampai ada akun pribadi.
+- **D.** Susun tulisan, gambar dan tata letak pada kertas.
 
-**Kunci: D.** Perencanaan isi, gambar, dan tata letak dapat dipelajari tanpa perangkat. Kegiatan alternatif tidak memerlukan akun pribadi atau data rahasia orang lain.
+**Kunci: D.** Merancang isi dan hubungan visual dapat dilakukan di kertas. Perangkat digital membantu pembuatan, tetapi tujuan penyusunan dapat dilatih tanpa perangkat.
 
-## 31. Sedang
+## 31. Sedang — ID 43702
 
-Poster cetak memakai gambar “Kebun Pagi” buatan Nara. Aturan latihan meminta judul, pencipta, dan asal gambar. Catatan “Kebun Pagi — dari koleksi kelas” belum lengkap karena ....
+Pada latihan, catatan gambar harus memuat judul, pembuat, dan asal. Gambar Kebun Pagi dibuat Nara dari koleksi kelas. Kredit tertulis “Kebun Pagi — koleksi kelas”. Bagian apa belum tercantum?
 
-A. judul tidak perlu disebut jika asal tersedia
-B. koleksi kelas otomatis menjadi pencipta gambar
-C. nama Nara sebagai pencipta belum disebut
-D. nama poster harus diganti menjadi Nara
+- **A.** Judul Kebun Pagi.
+- **B.** Asal koleksi kelas.
+- **C.** Nara sebagai pembuat gambar.
+- **D.** Nama seluruh penyusun poster.
 
-**Kunci: C.** Judul serta asal sudah ada, tetapi pembuat belum dikenali. Menyimpan gambar di koleksi tidak mengubah siapa yang membuatnya.
+**Kunci: C.** Judul dan asal sudah dicatat. Pembuat Nara belum disebut, padahal ketentuan latihan meminta ketiganya.
 
-## 32. Sedang
+## 32. Sedang — ID 43704
 
-Kartu rekaan memberi izin mencetak gambar utuh di kelas dengan nama pencipta. Tim mengecilkan seluruh gambar secara sebanding tanpa memotong; kartu secara tegas membolehkan perubahan ukuran seperti itu. Rencana yang sesuai ialah ....
+Kartu izin rekaan membolehkan gambar utuh dicetak untuk kelas, dengan nama pembuat serta perubahan ukuran sebanding. Tim mengecilkan seluruh gambar tanpa memotong. Rencana mana sesuai?
 
-A. hapus nama pencipta karena gambar tidak sebesar semula
-B. gunakan gambar lengkap dengan ukuran baru dan keterangan pencipta
-C. potong bagian tanda tangan lalu sebut gambar tetap lengkap
-D. unggah gambar ke laman umum karena ukurannya sudah kecil
+- **A.** Anggap perubahan ukuran menghapus kebutuhan kredit.
+- **B.** Gunakan gambar utuh berukuran sebanding dan pertahankan kredit pembuat saat dicetak.
+- **C.** Gunakan ukuran baru sebagai dasar untuk memperluas izin ke laman umum.
+- **D.** Potong bagian gambar yang tidak diperlukan meskipun izin hanya menyebut ukuran.
 
-**Kunci: B.** Perubahan ukuran diperbolehkan secara eksplisit pada model. Batas media serta keterangan pembuat tetap perlu diikuti; ukuran kecil tidak memperluas izin.
+**Kunci: B.** Pengecilan sebanding dinyatakan boleh. Ketentuan gambar utuh, penggunaan cetak kelas, dan nama pembuat masih berlaku.
 
-## 33. Sedang
+## 33. Sedang — ID 43706
 
-Rani memotret pot, Dimas menulis petunjuk, Seli menyusun slide. Tidak ada bahan luar. Baris peran yang tepat ialah ....
+Rani memotret pot, Dimas menulis petunjuk, Seli merancang tata letak. Semua bahan dibuat sendiri. Catatan peran yang jelas ialah ...
 
-A. foto Rani; teks Dimas; tata letak Seli
-B. Dimas pembuat semua foto karena tulisannya menjelaskan foto
-C. Rani penulis seluruh petunjuk karena fotonya muncul dahulu
-D. semua foto dan teks dibuat Seli karena ia menyimpan berkas terakhir
+- **A.** Foto oleh Rani; teks oleh Dimas; tata letak oleh Seli.
+- **B.** Seluruh karya dibuat Seli karena ia menyimpan dokumen terakhir.
+- **C.** Foto dan teks dibuat Rani karena foto muncul lebih dulu.
+- **D.** Seluruh gambar dibuat Dimas karena petunjuk menjelaskan gambar.
 
-**Kunci: A.** Mencatat peran menjaga pengakuan pekerjaan yang berbeda. Menyusun atau menyimpan berkas tidak otomatis membuat seseorang menjadi pencipta seluruh bagiannya.
+**Kunci: A.** Karya kelompok mencakup kontribusi berbeda. Penyusun akhir tidak otomatis menjadi pembuat foto dan teks semua anggota.
 
-## 34. Sedang
+## 34. Sedang — ID 43708
 
-Dua gambar bernama sama “burung.png” berasal dari pencipta berbeda. Untuk mencegah sumber tertukar, langkah yang paling membantu ialah ....
+Dua gambar bernama burung.png ternyata dibuat oleh orang berbeda. Bagaimana mencegah catatan sumber tertukar?
 
-A. pasangkan sumber berdasarkan ukuran berkas saja tanpa memeriksa isi
-B. beri penanda masing-masing gambar dan cocokkan ke catatan pencipta serta sumbernya
-C. anggap nama berkas sama membuktikan dua gambar mempunyai pencipta sama
-D. hapus salah satu nama pencipta secara acak
+- **A.** Pasangkan catatan menurut ukuran berkas saja.
+- **B.** Berikan penanda tiap bahan lalu cocokkan isi, pembuat, serta sumbernya.
+- **C.** Anggap nama sama berarti pembuat sama.
+- **D.** Catat satu sumber untuk keduanya tanpa memeriksa isi.
 
-**Kunci: B.** Nama berkas dapat berulang. Penanda serta pemeriksaan isi membantu menjaga hubungan tiap gambar dengan sumber yang sebenarnya.
+**Kunci: B.** Nama berkas dapat berulang. Penanda berbeda dan pemeriksaan bahan membantu mencocokkan catatan yang benar.
 
-## 35. Sedang
+## 35. Sedang — ID 43710
 
-Presentasi memiliki judul, tiga langkah, dan satu kesimpulan. Pembaca tidak tahu gambar mana untuk langkah kedua. Perbaikan yang menjaga isi ialah ....
+Presentasi berisi tiga tahap dengan tiga ilustrasi, tetapi pembaca tidak tahu mana gambar langkah kedua. Apa perbaikan terbaik?
 
-A. beri penanda atau letakkan gambar dekat langkah yang dijelaskannya
-B. hapus langkah kedua agar tidak perlu dicocokkan
-C. tambah gambar serupa tanpa keterangan
-D. pindahkan semua gambar ke atas judul tanpa penanda
+- **A.** Letakkan atau tandai ilustrasi yang menjelaskan langkah kedua agar kaitannya jelas.
+- **B.** Pindahkan semua gambar ke judul tanpa penanda.
+- **C.** Tambahkan gambar baru yang tidak berhubungan.
+- **D.** Tampilkan tahap kedua hanya dalam nama berkas tanpa teks.
 
-**Kunci: A.** Hubungan visual dengan teks perlu terlihat. Pengelompokan atau penanda dapat memperjelas tanpa membuang langkah yang diperlukan.
+**Kunci: A.** Penanda atau kedekatan dengan teks membantu menunjukkan gambar yang berkaitan tanpa membuang bagian penjelasan.
 
-## 36. Sedang
+## 36. Sedang — ID 43712
 
-Izin gambar berlaku untuk papan kelas. Penerbit ingin memakainya pada laman terbuka dan tidak menemukan izin untuk itu. Rencana yang paling tepat ialah ....
+Gambar mendapat izin untuk papan pajangan kelas. Tim hendak memasang poster yang sama pada laman yang terbuka bagi umum. Belum terdapat izin untuk tujuan itu. Apa keputusan yang sesuai?
 
-A. mencari kejelasan izin penggunaan baru atau mengganti dengan bahan yang sesuai
-B. mengunggah dengan ukuran kecil lalu menganggap tidak termasuk publikasi
-C. meminta pembaca tidak memperhatikan gambar tersebut
-D. menyebut papan kelas di judul laman agar izin lama otomatis cukup
+- **A.** Periksa izin penggunaan baru atau ganti dengan bahan yang sudah jelas boleh dipakai.
+- **B.** Anggap setiap pemakaian di sekolah mempunyai cakupan sama.
+- **C.** Gunakan ukuran kecil sebagai bukti publikasi diizinkan.
+- **D.** Anggap nama papan kelas pada judul laman cukup menggantikan izin.
 
-**Kunci: A.** Perubahan tempat berbagi mengubah penggunaan yang sedang dinilai. Judul atau ukuran tidak menambahkan izin yang belum diberikan pada model.
+**Kunci: A.** Penerbitan terbuka berbeda dari tampilan di ruang kelas. Perubahan ukuran atau judul tidak menentukan cakupan izin.
 
-## 37. Sedang
+## 37. Sedang — ID 43714
 
-Aturan kegiatan meminta sumber tetap terlihat pada berkas cetak. Pada layar, sumber hanya muncul saat penunjuk diarahkan ke gambar. Agar pembaca kertas menerima keterangan sumber, pemeriksaan yang langsung menjawab kebutuhan itu ialah ....
+Sumber gambar terlihat pada layar hanya saat penunjuk diarahkan ke gambar. Poster akan dicetak dan ketentuan kelas meminta sumber dapat dibaca. Pemeriksaan apa diperlukan?
 
-A. apakah pembaca cetak boleh diminta menebak sumber dari bentuk gambar
-B. apakah menyimpan keterangan yang tidak tercetak sudah cukup bagi pembaca kertas
-C. apakah ukuran gambar dapat menggantikan baris sumber yang hilang
-D. apakah keterangan juga muncul pada hasil cetak; bila tidak, tambahkan catatan yang tercetak
+- **A.** Anggap sumber yang terlihat saat diarahkan juga pasti tercetak.
+- **B.** Gunakan besar gambar sebagai pengganti kredit.
+- **C.** Simpan keterangan hanya pada layar tanpa melihat cetakan.
+- **D.** Periksa cetakan dan pastikan sumber muncul sebagai keterangan yang dapat dibaca.
 
-**Kunci: D.** Informasi yang hanya tampil saat interaksi layar dapat hilang saat dicetak. Pemeriksaan perlu mengikuti media yang benar-benar diterima pembaca.
+**Kunci: D.** Interaksi penunjuk tidak tersedia pada kertas. Keterangan wajib perlu tampil pada media yang benar-benar diterima pembaca.
 
-## 38. Sedang
+## 38. Sedang — ID 43716
 
-Teks poster berbunyi “Tanaman perlu cahaya”, tetapi gambar diberi keterangan “semua tanaman harus terkena terik sepanjang hari”. Izin gambar sudah cocok. Pemeriksaan berikutnya perlu menyoroti ....
+Pada poster tumbuhan, teks utama menyebut tanaman memerlukan cahaya. Keterangan gambar menambahkan klaim “semua tanaman harus terkena terik sepanjang hari”. Izin gambar sudah diperiksa. Apa yang masih perlu dinilai?
 
-A. jenis huruf keterangan sebagai pengganti pemeriksaan maknanya
-B. nama pembuat gambar sebagai bukti bahwa ia menulis keterangan tambahan tim
-C. kecocokan izin sebagai satu-satunya bukti bahwa klaim tentang tanaman benar
-D. ketepatan pesan dan keterangan; izin gambar tidak membuktikan klaim tentang tanaman
+- **A.** Nama pembuat gambar sebagai bukti semua teks benar.
+- **B.** Jenis huruf saja karena izin telah diperiksa.
+- **C.** Apakah gambar cukup besar untuk menggantikan pemeriksaan klaim.
+- **D.** Ketepatan klaim pada teks dan keterangan melalui sumber pembelajaran yang relevan.
 
-**Kunci: D.** Hak pemakaian bahan tidak menjamin ketepatan tulisan yang ditambahkan. Klaim isi perlu diperiksa melalui sumber pembelajaran yang sesuai.
+**Kunci: D.** Izin gambar menentukan pemakaian bahan, bukan ketepatan fakta yang ditambahkan penyusun. Klaim perlu diperiksa sesuai materi.
 
-## 39. Sedang
+## 39. Sedang — ID 43718
 
-Kartu izin rekaan: gambar A boleh dicetak, tidak boleh dipotong; B boleh dicetak dan dipotong; keduanya wajib diberi sumber. Bingkai poster hanya muat jika gambar dipotong. Pilihan yang langsung cocok ialah ....
+Kartu rekaan: A boleh dicetak tetapi tidak dipotong; B boleh dicetak dan disesuaikan melalui potongan. Keduanya wajib diberi keterangan sumber. Poster kelas memerlukan bentuk gambar yang sudah dipotong. Rencana mana memenuhi ketentuan?
 
-A. B dipotong lalu sumber dihapus karena sudah diubah
-B. A utuh tetapi dinyatakan sudah dipotong agar laporan seragam
-C. B dengan potongan sesuai kebutuhan dan sumber tetap dicantumkan
-D. A dipotong, karena syarat nama sudah dipenuhi
+- **A.** Gunakan A yang dipotong hanya karena telah diberi sumber.
+- **B.** Gunakan B dengan potongan tetapi anggap sumber tidak diperlukan karena bentuk berubah.
+- **C.** Gunakan B sesuai izin pemotongan dan tetap cantumkan sumbernya.
+- **D.** Pilih A utuh dan anggap syarat bentuk bingkai sudah terpenuhi.
 
-**Kunci: C.** B membolehkan tindakan yang diperlukan. Syarat penyebutan sumber tetap berlaku setelah potongan dibuat; mengikuti satu syarat tidak menghapus syarat lain.
+**Kunci: C.** B membolehkan cetak serta potongan. Kewajiban mencantumkan sumber tetap ada setelah penyesuaian dilakukan.
 
-## 40. Sedang
+## 40. Sedang — ID 43720
 
-Lina mengganti latar gambar sesuai izin dan menulis “gambar asli oleh Lina”, padahal bahan awal buatan Tika. Perbaikan yang sesuai ialah ....
+Lina mengubah latar ilustrasi awal Tika sesuai izin. Draf kredit menyebut “gambar asli oleh Lina”. Apa perbaikan sesuai pekerjaan nyata?
 
-A. sebut aplikasi sebagai pencipta awal lalu hapus Tika
-B. hapus semua keterangan agar pembaca tidak melihat perubahan
-C. sebut Tika untuk bahan awal dan Lina untuk perubahan latar
-D. sebut Lina saja karena warna akhirnya berbeda
+- **A.** Seluruh gambar awal oleh Lina karena latarnya berbeda.
+- **B.** Pembuat tidak perlu disebut karena ada suntingan.
+- **C.** Ilustrasi awal oleh Tika; perubahan latar oleh Lina.
+- **D.** Nama aplikasi pembuat latar sebagai pengganti Tika.
 
-**Kunci: C.** Perubahan dapat diakui tanpa menghapus asal karya. Pembaca perlu dapat membedakan bahan awal dengan kontribusi penyunting.
+**Kunci: C.** Penyunting mendapat pengakuan atas perubahan, sedangkan Tika tetap pembuat bahan awal. Keduanya tidak saling menggantikan.
 
-## 41. Sedang
+## 41. Sedang — ID 43722
 
-Pada satu halaman, tiga gambar mempunyai sumber G1/G2/G3. Saat gambar kedua dihapus, yang perlu ditinjau pada daftar sumber ialah ....
+Tiga gambar dalam dokumen memakai rujukan G1, G2, G3. Gambar kedua tidak lagi muncul. Apa yang perlu diperiksa pada daftar sumber akhir?
 
-A. anggap semua sumber harus tetap ada meskipun tidak merujuk bahan mana pun
-B. apakah G2 masih dipakai di bagian lain; jika tidak, hapus rujukannya tanpa mengubah hubungan G1/G3
-C. hapus seluruh daftar karena satu gambar tidak dipakai
-D. pindahkan nama G2 ke gambar ketiga secara otomatis
+- **A.** Pindahkan rujukan G2 ke gambar ketiga tanpa mencocokkan isi.
+- **B.** Apakah G2 masih dirujuk bahan lain; jika tidak, keluarkan rujukan yang tak digunakan dari daftar keluaran.
+- **C.** Anggap seluruh sumber tidak diperlukan bila satu gambar keluar.
+- **D.** Ganti semua rujukan menjadi G1 karena gambar pertama masih ada.
 
-**Kunci: B.** Pemeriksaan mengikuti pemakaian nyata. Menghapus satu objek tidak membenarkan mengacak sumber untuk gambar yang masih ada atau menghilangkan keterangan yang masih diperlukan.
+**Kunci: B.** Daftar sumber keluaran mengikuti bahan yang benar-benar digunakan. G1/G3 tetap dipasangkan ke gambar semula; G2 ditinjau berdasarkan pemakaian nyata.
 
-## 42. Sedang
+## 42. Sedang — ID 43724
 
-Kegiatan memperbolehkan gambar dari koleksi berizin atau gambar sendiri. Tono belum menemukan gambar berizin yang cocok dan waktu masih cukup. Pilihan yang memenuhi ketentuan ialah ....
+Tugas membolehkan bahan dari koleksi berizin atau ilustrasi buatan siswa. Tono belum menemukan gambar berizin yang sesuai, tetapi punya waktu menggambar. Rencana mana memenuhi tugas?
 
-A. memakai gambar tanpa sumber lalu mengganti nama berkas
-B. membuat ilustrasi sendiri yang sesuai pesan lalu menyebut perannya dengan jujur
-C. menganggap semua gambar yang tidak berbayar pasti dari koleksi berizin
-D. menyalin gambar teman lalu menyebutnya hasil sendiri
+- **A.** Gunakan gambar tanpa asal hanya karena ditemukan gratis.
+- **B.** Buat ilustrasi sendiri yang sesuai isi dan catat perannya dengan jujur.
+- **C.** Anggap hasil pencarian otomatis berasal dari koleksi berizin.
+- **D.** Ubah warna bahan orang lain dan anggap sebagai gambar awal sendiri.
 
-**Kunci: B.** Karya sendiri merupakan jalur yang disediakan aturan. Salinan karya orang lain tidak berubah menjadi hasil sendiri hanya karena nama berkas diganti.
+**Kunci: B.** Membuat ilustrasi sendiri adalah alternatif yang telah diizinkan dalam ketentuan. Jika memakai karya pihak lain, jejak dan izinnya perlu dipertahankan.
 
-## 43. Sedang
+## 43. Sedang — ID 43726
 
-Gambar dibalik kanan-kiri dalam slide. Izin rekaan membolehkan pembalikan, tetapi gambar menjelaskan tombol kanan pada alat. Perbaikan yang menjaga pembelajaran ialah ....
+Ilustrasi petunjuk menunjukkan sebuah tanda panah di sisi kanan. Pada latihan, gambar boleh dibalik kiri-kanan, tetapi keterangan masih menyebut sisi kanan. Apa yang perlu diperiksa?
 
-A. anggap semua petunjuk arah pasti tetap benar karena pembalikan berizin
-B. ganti kata kanan menjadi kiri pada semua halaman tanpa melihat konteks
-C. hapus sumber untuk menunjukkan bahwa arah sudah berubah
-D. periksa arah petunjuk setelah dibalik dan gunakan tampilan yang tidak menyesatkan
+- **A.** Anggap izin membalik otomatis membuat keterangan arah benar.
+- **B.** Ganti semua kata kanan pada seluruh dokumen tanpa melihat konteks.
+- **C.** Nilai hanya nama pembuat dan abaikan makna petunjuk.
+- **D.** Apakah keterangan arah tetap cocok dengan gambar; gunakan tampilan yang akurat.
 
-**Kunci: D.** Boleh menyunting tidak berarti setiap suntingan cocok dengan isi. Hubungan arah pada gambar dan petunjuk perlu tetap akurat.
+**Kunci: D.** Menyunting gambar yang diizinkan tetap dapat mengubah makna visualnya. Keterangan harus dicocokkan dengan ilustrasi yang benar-benar digunakan.
 
-## 44. Sedang
+## 44. Sedang — ID 43728
 
-Foto pot dibuat Wina, sedangkan laman penyimpan dikelola sekolah. Catatan yang tepat perlu membedakan ....
+Foto pot dipotret Wina dan disimpan pada situs koleksi sekolah. Bagaimana mencatat dua informasi itu dengan tepat?
 
-A. Wina sebagai pembuat foto dan laman sekolah sebagai tempat memperoleh bahan
-B. nama pengunduh sebagai pengganti pemotret
-C. sekolah otomatis sebagai pemotret karena menyimpan berkas
-D. pemotretan oleh sekolah; penyusunan laman oleh Wina
+- **A.** Wina pembuat foto; koleksi sekolah tempat memperoleh bahan.
+- **B.** Sekolah otomatis pemotret karena menyimpan berkas.
+- **C.** Wina pembuat seluruh situs sekolah.
+- **D.** Pengunduh menjadi pencipta foto saat memakainya.
 
-**Kunci: A.** Pencipta dan tempat penyimpanan merupakan informasi berbeda. Keduanya dapat dicatat tanpa mengubah peran masing-masing.
+**Kunci: A.** Pembuat menghasilkan foto, sedangkan situs menyimpan atau menyediakan foto. Peran kedua pihak dapat ditulis terpisah sesuai fakta.
 
-## 45. Sedang
+## 45. Sedang — ID 43730
 
 Kartu izin mewajibkan nama samaran “Garis Kecil” sebagai kredit pembuat. Kelompok kebetulan mengetahui nama pribadi pembuat. Yang sesuai kartu ialah ....
 
-A. gunakan nama pengunduh sebagai kredit karena ia yang memasukkan gambar ke dokumen
-B. ganti dengan nama pribadi karena nama samaran tidak pernah boleh dipakai
-C. gunakan nama kredit Garis Kecil, tanpa membuka nama pribadi yang tidak diminta
-D. hapus kredit karena pembuat memakai nama samaran
+- **A.** gunakan nama pengunduh sebagai kredit karena ia yang memasukkan gambar ke dokumen
+- **B.** ganti dengan nama pribadi karena nama samaran tidak pernah boleh dipakai
+- **C.** gunakan nama kredit Garis Kecil, tanpa membuka nama pribadi yang tidak diminta
+- **D.** hapus kredit karena pembuat memakai nama samaran
 
 **Kunci: C.** Nama yang diminta pembuat dapat berupa nama samaran. Menyebut sumber tidak mengharuskan membuka identitas pribadi yang tidak diminta untuk publikasi.
 
-## 46. Sedang
+## 46. Sedang — ID 43732
 
-Sebuah dokumen hanya menyebut gambar bersumber dari “halaman 2”, padahal berkas cetaknya tidak menyertakan halaman itu. Langkah yang membantu pembaca ialah ....
+Poster dicetak sebagai satu lembar. Di bawah gambar tertulis “sumber: halaman 2”, tetapi halaman tersebut tidak ikut diberikan. Apa yang perlu diperbaiki?
 
-A. menghapus nama pembuat karena rujukannya terputus
-B. sertakan catatan sumber yang dapat diikuti dalam berkas yang benar-benar dibagikan
-C. mengubah nomor 2 menjadi 1 tanpa mencocokkan sumber
-D. menganggap halaman yang tidak dikirim tetap dapat dibaca semua penerima
+- **A.** Ganti nomor 2 menjadi nomor lain tanpa mencocokkan rujukan.
+- **B.** Sertakan keterangan sumber yang dapat ditelusuri pada lembar yang dibagikan.
+- **C.** Anggap halaman yang tidak dibagikan tetap dapat dibuka dari kertas.
+- **D.** Hilangkan sumber karena halaman lain tidak tersedia.
 
-**Kunci: B.** Rujukan perlu dapat digunakan pembaca pada keluaran akhir. Nomor halaman tanpa bagian yang dirujuk tidak cukup membantu menelusuri asal bahan.
+**Kunci: B.** Rujukan membantu hanya bila pembaca dapat menelusurinya. Jika dokumen terpisah, keterangan yang diperlukan harus ikut pada keluaran.
 
-## 47. Sedang
+## 47. Sedang — ID 43734
 
-Untuk presentasi tiga menit, satu slide berisi paragraf panjang yang menutup gambar langkah kerja. Revisi yang menjaga tujuan ialah ....
+Untuk presentasi tiga menit, satu slide penuh paragraf panjang sampai menutup gambar langkah kerja. Revisi apa yang paling membantu?
 
-A. tambahkan efek bergerak pada setiap kata tanpa meninjau isi
-B. ringkas pokok penting dan atur gambar/langkah agar terbaca, tanpa menghilangkan informasi yang wajib
-C. perkecil semua tulisan sampai muat meskipun tidak terbaca
-D. hapus judul dan sumber saja agar paragraf tetap penuh
+- **A.** Perkecil semua tulisan hingga nyaris tidak terlihat.
+- **B.** Ringkas inti petunjuk dan tata ulang gambar serta teks agar informasi penting dan sumber tetap terbaca.
+- **C.** Tambah efek bergerak pada paragraf tanpa menata isi.
+- **D.** Hilangkan seluruh petunjuk agar gambar besar menjadi satu-satunya isi.
 
-**Kunci: B.** Penyederhanaan bertujuan membantu pembaca mengikuti isi. Ukuran teks, pembagian informasi, dan unsur yang wajib tetap perlu dijaga bersama.
+**Kunci: B.** Ringkasan membantu pembaca mengikuti bagian penting. Tata letak perlu menjaga gambar, langkah wajib, dan keterangan yang diperlukan.
 
-## 48. Sedang
+## 48. Sedang — ID 43736
 
-Pengguna boleh mencetak gambar dalam buku kelas, tetapi tidak boleh menjualnya menurut kartu izin contoh. Acara hendak menjual buku yang memuat gambar itu. Tim perlu ....
+Dalam kartu izin rekaan, gambar boleh dicetak dalam buku kelas tetapi tidak untuk buku yang dijual. Sekolah merencanakan buku yang akan dijual. Apa pilihan yang memenuhi ketentuan?
 
-A. mencetak lebih sedikit agar otomatis boleh dijual
-B. menganggap penjualan di sekolah pasti sama dengan izin cetak buku kelas
-C. mengubah bahan atau memperoleh izin yang sesuai sebelum membuat buku untuk dijual
-D. menuliskan kata latihan pada sampul agar syarat penjualan hilang
+- **A.** Anggap buku dijual di sekolah sama dengan buku latihan tanpa memeriksa ketentuan.
+- **B.** Gunakan jumlah cetakan sedikit sebagai pengganti persetujuan.
+- **C.** Peroleh persetujuan sesuai penggunaan itu atau pilih bahan lain yang boleh digunakan.
+- **D.** Gunakan judul Buku Kelas sebagai bukti izin penjualan.
 
-**Kunci: C.** Dalam model, izin mencetak buku kelas tidak mencakup penjualan. Penilaian berdasarkan kegiatan yang dimaksud, bukan sekadar nama tempat atau jumlah cetakan.
+**Kunci: C.** Pada kartu model, pencetakan untuk kelas dan penjualan dipisahkan. Nama buku dan tempat kegiatan tidak memperluas izin dengan sendirinya.
 
-## 49. Sedang
+## 49. Sedang — ID 43738
 
-Dua slide mengambil gambar yang sama, tetapi hanya slide pertama memiliki kredit. Aturan kegiatan meminta setiap halaman yang dicetak terpisah tetap membawa keterangan sumber. Jika kedua slide dicetak terpisah, kelompok perlu ....
+Dua slide menggunakan ilustrasi sama, tetapi kredit hanya muncul pada slide pertama. Ketentuan kelas menyatakan setiap slide yang dicetak terpisah harus memiliki sumbernya. Apa yang diperlukan?
 
-A. menghapus sumber pertama agar keduanya sama-sama kosong
-B. menyertakan keterangan pada kedua keluaran sesuai aturan
-C. menganggap halaman pertama selalu ikut diterima setiap pembaca kedua
-D. memakai nomor halaman saja sebagai pengganti keterangan pembuat
+- **A.** Anggap slide pertama selalu ikut diterima semua pembaca slide kedua.
+- **B.** Pastikan catatan sumber muncul pada kedua lembar cetak.
+- **C.** Cantumkan nomor slide saja sebagai pengganti keterangan pencipta.
+- **D.** Gunakan satu catatan di berkas kerja tanpa memeriksa keluaran.
 
-**Kunci: B.** Ketentuan kegiatan memandang halaman dapat terpisah. Rujukan yang bergantung pada halaman lain belum menjawab kebutuhan itu bila pembaca tidak menerimanya.
+**Kunci: B.** Karena halaman diterima secara terpisah, pembaca masing-masing perlu keterangan yang berlaku pada gambar tersebut.
 
-## 50. Sedang
+## 50. Sedang — ID 43740
 
-Kartu bahan awal mencatat gambar berwarna hijau. Draf terakhir menampilkannya biru, tetapi log perubahan hanya menyebut ukuran. Audit yang tepat ialah ....
+Ilustrasi awal berwarna hijau, sedangkan versi akhirnya biru. Log hanya menyebut perubahan ukuran. Apa yang perlu diperiksa?
 
-A. ubah catatan bahan awal menjadi biru tanpa bukti
-B. anggap perubahan warna tidak perlu dicatat karena ukuran juga berubah
-C. periksa izin perubahan warna dan perbarui catatan sesuai perubahan yang benar-benar dilakukan
-D. hapus gambar dari log tetapi biarkan tetap dipakai
+- **A.** Ukuran kertas saja karena log sudah menyebut ukuran.
+- **B.** Anggap warna akhir membuktikan bahan awal juga biru.
+- **C.** Izin perubahan warna dan catatan lengkap mengenai suntingan yang benar-benar terjadi.
+- **D.** Gunakan log sebagai bukti semua perubahan telah dicatat tanpa melihat versi.
 
-**Kunci: C.** Jejak kerja perlu mengikuti bahan awal serta suntingan yang nyata. Keterangan yang tidak lengkap tidak diperbaiki dengan mengubah sejarah sumber.
+**Kunci: C.** Keterangan sumber serta suntingan harus sesuai isi nyata. Pemeriksaan warna dan izin diperlukan bila perubahan belum tercatat.
 
-## 51. Sedang
+## 51. Sedang — ID 43742
 
-Poster mencantumkan nama pembuat dengan jelas, tetapi kartu izin hanya membolehkan pemakaian di kelas dan poster akan dibagikan umum. Yang belum terpenuhi ialah ....
+Poster telah mencantumkan pembuat gambar yang benar. Kartu izin rekaan hanya menyebut pemakaian di kelas, tetapi tim hendak membagikan poster pada laman umum. Apa yang masih kurang?
 
-A. cakupan izin penggunaan umum, meskipun penyebutan pembuat sudah benar
-B. kemampuan membuka berkas sebagai pengganti izin penggunaan umum
-C. nama pembuat harus selalu diganti pada setiap media
-D. pengunduh harus menjadi satu-satunya nama yang ditulis
+- **A.** Persetujuan untuk penggunaan umum sesuai cakupan yang baru.
+- **B.** Nama pembuat yang berbeda bagi setiap media.
+- **C.** Ukuran poster baru sebagai pengganti izin.
+- **D.** Bukti poster dapat dibuka pada perangkat lain.
 
-**Kunci: A.** Atribusi dan izin saling melengkapi. Sumber yang benar tidak memperluas tindakan yang dibolehkan oleh kartu.
+**Kunci: A.** Mencantumkan pembuat memenuhi satu ketentuan, tetapi tujuan penggunaan yang lebih luas belum tercakup. Keduanya perlu diperiksa.
 
-## 52. Sedang
+## 52. Sedang — ID 43744
 
-Gambar di dalam bingkai tampak melebar, sehingga lingkaran menjadi sangat lonjong. Izin rekaan membolehkan ubah ukuran secara sebanding saja. Revisi yang sesuai ialah ....
+Ilustrasi lingkaran tampak lonjong setelah dimasukkan ke bingkai. Izin rekaan hanya membolehkan perubahan ukuran sebanding. Bagaimana memperbaiki tampilannya?
 
-A. ubah hanya tinggi secara acak sampai bingkai penuh
-B. atur lebar dan tinggi dengan perbandingan semula sehingga bentuk tidak meregang
-C. perlebar lagi hingga tulisan pembuat hilang
-D. ganti nama gambar menjadi lonjong agar syarat ukuran dianggap berubah
+- **A.** Sesuaikan tinggi saja agar bingkai penuh.
+- **B.** Sesuaikan lebar dan tinggi menurut perbandingan awal agar bentuk tetap.
+- **C.** Lebarkan gambar lagi supaya tampak lebih besar.
+- **D.** Ubah judul ilustrasi sehingga bentuk baru dianggap sama.
 
-**Kunci: B.** Perubahan sebanding menjaga hubungan lebar-tinggi. Memenuhi bingkai tidak menjadi alasan melanggar batas tindakan yang diberikan dalam kartu.
+**Kunci: B.** Penskalaan sebanding mengubah lebar dan tinggi dengan faktor sama serta mempertahankan bentuk. Bingkai tidak harus terisi penuh.
 
-## 53. Sedang
+## 53. Sedang — ID 43746
 
-Kelompok ingin memakai gambar yang sudah mereka ubah, tetapi hanya menyimpan kartu izin untuk versi gambar lain. Langkah yang tepat ialah ....
+Tim memiliki dua versi gambar yang namanya mirip. Bukti izin yang tersedia hanya menyebut salah satu versi, bukan versi yang ingin dipasang. Apa yang perlu dilakukan?
 
-A. cocokkan bahan yang benar-benar dipakai dengan bukti izinnya; kemiripan nama belum cukup
-B. memindahkan kartu izin versi lain ke berkas baru agar terlihat lengkap
-C. menuliskan nama pencipta saja sebagai pengganti pemeriksaan versi
-D. menganggap semua versi mempunyai izin sama tanpa memeriksa
+- **A.** Cocokkan bahan yang tepat dengan bukti izin atau pilih versi yang jelas boleh digunakan.
+- **B.** Anggap seluruh izin sama karena nama berkas mirip.
+- **C.** Pindahkan catatan versi lama tanpa meninjau gambar baru.
+- **D.** Sebut pembuat saja dan anggap versi tidak perlu diperiksa.
 
-**Kunci: A.** Bukti perlu terkait bahan yang dinilai. Versi serta cakupan izin tidak dapat dipastikan hanya dari kemiripan nama atau tampilan.
+**Kunci: A.** Izin perlu terkait materi yang sebenarnya digunakan. Nama mirip atau sumber pencipta sama belum menjamin setiap versi memiliki ketentuan sama.
 
-## 54. Sedang
+## 54. Sedang — ID 43748
 
-Judul daftar sumber menyebut “seluruh gambar buatan kelompok”, tetapi satu foto diperoleh dari koleksi luar dengan izin. Revisi yang jujur ialah ....
+Judul daftar bahan berbunyi “seluruh gambar dibuat kelompok”. Satu foto ternyata berasal dari koleksi luar yang telah mendapat izin. Bagaimana memperbaiki catatan itu?
 
-A. pisahkan pengakuan karya kelompok dari foto luar dan cantumkan sumber foto itu
-B. hapus sumber luar supaya judul tidak terlihat keliru
-C. ganti nama foto agar seolah dibuat saat pertemuan kelompok
-D. pertahankan judul karena kelompok yang memasukkan fotonya
+- **A.** Akui gambar karya kelompok dan cantumkan foto luar beserta sumbernya secara terpisah.
+- **B.** Anggap seluruh foto menjadi karya kelompok karena dimasukkan ke poster.
+- **C.** Ganti nama berkas sumber supaya semua label terlihat sejenis.
+- **D.** Sebut koleksi luar sebagai pembuat semua gambar lain.
 
-**Kunci: A.** Menyusun karya gabungan tidak menjadikan semua bagiannya hasil sendiri. Penyebutan peran serta sumber menjaga jejak bahan dengan benar.
+**Kunci: A.** Karya gabungan dapat berisi kontribusi sendiri dan bahan luar berizin. Catatan harus menggambarkan asal tiap bagian dengan benar.
 
-## 55. Sedang
+## 55. Sedang — ID 43750
 
-Gambar baru dipilih untuk mengganti gambar lama. Teks keterangan masih menyebut nama objek pada gambar lama. Sebelum berbagi, tim perlu ....
+Gambar lama diganti dengan ilustrasi bunga lain. Teks di bawahnya masih menyebut nama bunga lama. Apa yang perlu dicocokkan sebelum berbagi?
 
-A. mengubah sumber saja lalu menganggap keterangan objek selalu ikut benar
-B. mempertahankan keterangan lama karena letaknya tidak berpindah
-C. mencocokkan lagi gambar, keterangan isi, dan sumbernya
-D. mengecilkan gambar baru agar perbedaannya tidak tampak
+- **A.** Sumber baru saja meskipun nama bunganya keliru.
+- **B.** Letak bingkai saja karena gambar baru sudah tampak.
+- **C.** Gambar baru, keterangan isi, serta sumbernya.
+- **D.** Ukuran gambar agar perbedaannya kurang terlihat.
 
-**Kunci: C.** Penggantian bahan dapat memengaruhi hubungan isi serta sumber. Pemeriksaan akhir perlu membaca hasil nyata, bukan hanya memastikan kotak gambar terisi.
+**Kunci: C.** Penggantian gambar dapat mengubah objek dan sumber. Pemeriksaan akhir perlu menyesuaikan ketiga informasi itu, bukan hanya tampilan.
 
-## 56. Sedang
+## 56. Sedang — ID 43752
 
-Sumber sudah dicatat lengkap pada draf, tetapi proses ekspor membuang halaman kredit. Berkas yang akan dikirim ialah hasil ekspor. Yang perlu diperbaiki ialah ....
+Draf presentasi mempunyai halaman kredit lengkap, tetapi hasil ekspor tidak menyertakannya. Berkas ekspor akan diberikan kepada pembaca. Apa yang harus dilakukan?
 
-A. keluaran yang dikirim harus kembali memuat keterangan yang diperlukan
-B. hapus catatan sumber pada draf agar seragam dengan ekspor
-C. cukup menyimpan draf sendiri tanpa meninjau berkas penerima
-D. menganggap nama berkas PDF membuktikan halaman kredit ikut
+- **A.** Perbaiki hasil ekspor agar memuat keterangan yang diperlukan, lalu periksa ulang.
+- **B.** Anggap berkas akhir lengkap karena draf sebelumnya lengkap.
+- **C.** Gunakan nama berkas PDF sebagai bukti semua halaman tersedia.
+- **D.** Simpan kredit pada berkas kerja saja tanpa mengecek kiriman.
 
-**Kunci: A.** Kelengkapan pada berkas kerja tidak menjamin keluaran akhir lengkap. Periksa berkas yang benar-benar akan diterima pembaca.
+**Kunci: A.** Keluaran yang diterima pembaca berbeda dari berkas kerja. Pemeriksaan hasil akhir memastikan keterangan tidak hilang pada proses ekspor.
 
-## 57. Sedang
+## 57. Sedang — ID 43754
 
-Kartu contoh mengizinkan menambah judul di luar gambar, tetapi tidak menutup bagian gambar. Rencana yang sesuai ialah ....
+Kartu izin rekaan memperbolehkan judul di luar gambar, tetapi melarang menutup bagian gambar. Tim perlu menambahkan judul poster. Tata letak mana sesuai?
 
-A. hapus bagian yang tertutup supaya tidak tampak ada penutupan
-B. sediakan ruang judul terpisah dan pertahankan gambar terlihat utuh
-C. letakkan judul di atas bagian gambar lalu anggap tetap utuh
-D. mengubah warna judul sebagai satu-satunya syarat izin
+- **A.** Tempatkan judul pada tengah gambar.
+- **B.** Sediakan ruang judul terpisah dengan gambar utuh tetap terlihat.
+- **C.** Tumpuk huruf judul pada bagian gambar yang penting.
+- **D.** Gunakan ukuran judul sebagai pengganti pemeriksaan letaknya.
 
-**Kunci: B.** Aturan membedakan tulisan di luar gambar dari tulisan yang menutupnya. Tata letak dapat diatur tanpa mengubah batas izin yang disebut.
+**Kunci: B.** Ketentuan membedakan bagian luar dan bagian yang menutupi gambar. Ruang terpisah memenuhi kebutuhan judul tanpa mengganggu tampilan utuh.
 
-## 58. Sedang
+## 58. Sedang — ID 43756
 
-Presentasi menyebut “semua foto oleh Nisa”, sementara Nisa hanya membuat dua dari tiga foto. Cara memeriksa catatan ialah ....
+Presentasi menyebut semua foto dibuat Nisa, tetapi Nisa hanya memotret dua dari tiga foto. Apa yang perlu diperbaiki?
 
-A. cocokkan tiap foto dengan penciptanya lalu perbaiki cakupan kata semua
-B. menambah kata pasti agar catatan lebih kuat
-C. cukup ganti semua menjadi banyak tanpa mencari pencipta foto ketiga
-D. menghapus foto ketiga dari daftar tetapi membiarkannya di slide tanpa sumber
+- **A.** Cocokkan ketiga foto dengan pembuat masing-masing, lalu ubah catatan seluruhnya agar tepat.
+- **B.** Anggap dua foto cukup membuktikan semua dibuat Nisa.
+- **C.** Ganti kata semua menjadi pasti tanpa mencari sumber foto ketiga.
+- **D.** Cantumkan hanya dua foto dalam daftar sementara foto ketiga tetap tidak diketahui asalnya.
 
-**Kunci: A.** Kata semua harus sesuai setiap bahan yang dipakai. Memperbaiki jejak memerlukan pencocokan foto per foto, bukan penguatan kata atau penghilangan catatan.
+**Kunci: A.** Klaim semua mencakup ketiga bahan. Dua yang diketahui belum menetapkan asal foto ketiga; catatan perlu disesuaikan setelah penelusuran.
 
-## 59. Sedang
+## 59. Sedang — ID 43758
 
-Pada tugas rekaan, gambar boleh diubah dengan catatan perubahan. Tim hanya menambah teks di luar bingkai; isi gambar tidak berubah. Catatan yang paling sesuai ialah ....
+Kartu latihan mengizinkan penyuntingan dengan catatan perubahan. Tim menaruh judul pada ruang di luar gambar, tanpa mengubah isi gambarnya. Catatan yang sesuai ialah ...
 
-A. seluruh warna gambar diubah meskipun tidak dilakukan
-B. gambar tetap; tim menambahkan judul di luar bingkai
-C. gambar dilukis ulang seluruhnya oleh tim
-D. tidak ada karya luar lagi karena ada teks tambahan
+- **A.** Gambar digambar ulang seluruhnya oleh tim.
+- **B.** Gambar tetap; tim menambahkan judul di luar bingkai.
+- **C.** Seluruh warna gambar diubah.
+- **D.** Bahan awal tidak lagi digunakan karena judul ditambahkan.
 
-**Kunci: B.** Catatan perlu menggambarkan tindakan nyata. Menambahkan unsur di luar gambar tidak membuktikan bahwa bahan awal digambar ulang atau kehilangan sumbernya.
+**Kunci: B.** Catatan mengikuti tindakan sebenarnya. Penambahan judul di ruang terpisah bukan perubahan isi gambar atau penggantian pembuat.
 
-## 60. Sedang
+## 60. Sedang — ID 43760
 
-Karya kelompok akan dicetak tanpa akses internet. Tautan sumber hanya berupa tombol tanpa tulisan tujuan. Aturan latihan meminta asal tetap dapat dicatat pembaca cetak. Perbaikan yang membantu ialah ....
+Buku kelas akan dicetak. Pada layar, sumber hanya ditunjukkan tombol yang bisa ditekan tanpa tulisan alamat atau identitas. Bagaimana membuat sumber tetap dapat ditelusuri pembaca cetak?
 
-A. menghapus tombol lalu menyebut semua bahan tanpa sumber
-B. tambahkan identitas sumber atau alamat yang terbaca pada cetakan, sesuai catatan bahan
-C. menganggap pembaca kertas dapat menekan tombol yang tidak tercetak tujuannya
-D. mengganti tombol menjadi gambar rantai tanpa keterangan
+- **A.** Anggap tombol cetak dapat ditekan seperti pada layar.
+- **B.** Tambahkan keterangan identitas sumber atau alamat yang terbaca pada cetakan.
+- **C.** Gunakan gambar rantai tanpa menjelaskan rujukannya.
+- **D.** Sebut nama aplikasi sebagai pengganti semua sumber.
 
-**Kunci: B.** Media cetak tidak memberi interaksi yang sama dengan layar. Catatan perlu tetap dapat dikenali dalam bentuk keluaran yang digunakan.
+**Kunci: B.** Cetakan tidak menyediakan interaksi tombol. Keterangan yang bisa dibaca dan ditelusuri perlu ikut tercetak berdasarkan sumber nyata.
 
-## 61. Sulit
+## 61. Sulit — ID 43762
 
-Empat kartu izin rekaan tersedia untuk poster daring bertema daun DAN akar. Dua gambar dipilih, satu tiap tema, dan keduanya harus dipotong agar muat bingkai. P: daun, cetak saja, tidak boleh dipotong, kredit 2 baris. Q: daun, cetak/daring, boleh dipotong, kredit 3 baris. R: akar, cetak/daring, tidak boleh dipotong, kredit 1 baris. S: akar, cetak/daring, boleh dipotong, kredit 2 baris. Ruang kredit paling banyak 5 baris, tidak boleh diringkas. Pasangan yang memenuhi ialah ....
 
 
-![Ilustrasi soal](gambar/061-1.png)
+![Ilustrasi soal](gambar/07-kartu-izin.png)
 
+ Poster daring membutuhkan satu gambar daun dan satu gambar akar. Rancangan awal mengharuskan keduanya dipotong, tetapi ruang kredit hanya empat baris. Tim boleh mengubah tata letak agar salah satu gambar tetap utuh. Pasangan dan penyesuaian mana memenuhi seluruh izin dan ruang kredit?
 
+- **A.** P tetap utuh dan R dipotong; kredit tiga baris.
+- **B.** Q dan S dipotong; kredit lima baris.
+- **C.** Q dipotong dan R tetap utuh; kredit empat baris.
+- **D.** P tetap utuh dan S dipotong; kredit empat baris.
 
-A. P dan R, kredit 3 baris
-B. Q dan R, kredit 4 baris
-C. Q dan S, kredit 5 baris
-D. P dan S, kredit 4 baris
+**Kunci: C.** Daun untuk daring harus Q, dengan tiga baris kredit. Untuk menampung akar, S membutuhkan dua baris tambahan sehingga melebihi empat. R berizin daring dan kredit satu baris, tetapi tidak boleh dipotong. R diletakkan utuh dan Q dipotong sesuai izin.
 
-**Kunci: C.** Tema daun memerlukan P atau Q, tetapi daring dan potongan hanya dipenuhi Q. Tema akar R atau S, tetapi potongan hanya S. Q+S memerlukan 3+2=5 baris, tepat muat. Pasangan yang lebih pendek belum tentu sah bila jenis penggunaan atau suntingannya tidak diizinkan.
+## 62. Sulit — ID 43764
 
-## 62. Sulit
+Foto Wulan dipakai pada dua slide yang akan dibagikan terpisah. Slide 1 tetap utuh; slide 2 mempunyai perubahan warna yang telah diizinkan. Aturan meminta kredit yang sesuai pada setiap slide. Ekspor justru menempatkan catatan “Foto Wulan, warna diubah tim” pada slide 1 dan tidak memberi catatan pada slide 2. Cara membetulkan kredit ialah ...
 
-Tim memakai foto Wulan pada dua slide. Slide 1 menampilkan foto utuh; slide 2 memakai salinan yang warnanya diubah sesuai izin. Aturan latihan meminta pembuat awal dan catatan perubahan pada setiap halaman yang dibagikan terpisah. Hasil ekspor hanya menyimpan “Foto Wulan, warna diubah tim” pada slide 1 dan tanpa sumber pada slide 2. Perbaikan yang menjaga dua jejak dengan tepat ialah ....
+- **A.** Kedua slide cukup diberi catatan warna diubah karena sumbernya sama.
+- **B.** Kredit hanya pada slide 2 karena gambar 1 tidak berubah.
+- **C.** Cantumkan tim sebagai pembuat awal pada kedua slide.
+- **D.** Slide 1 mencantumkan Wulan sebagai pembuat; slide 2 mencantumkan Wulan serta perubahan warna oleh tim.
 
-A. salin catatan warna diubah ke kedua slide karena dua foto mempunyai sumber sama
-B. ganti semua nama Wulan dengan nama tim agar kedua catatan seragam
-C. pindahkan seluruh catatan ke slide 2 lalu biarkan slide 1 tanpa keterangan
-D. slide 1 menyebut foto Wulan tanpa mengaku diubah; slide 2 menyebut Wulan serta perubahan warna oleh tim
+**Kunci: D.** Sumbernya sama, tetapi tindakan perubahan berbeda. Slide 1 tidak boleh dicatat berubah warna. Slide 2 perlu mengakui sumber awal dan tindakan yang benar terjadi. Setiap keluaran terpisah membawa keterangan yang sesuai.
 
-**Kunci: D.** Sumber awal sama, tetapi tindakan pada dua salinan berbeda. Slide 1 tidak boleh diklaim berubah warna bila tetap utuh. Slide 2 perlu sumber awal serta suntingan yang memang dilakukan. Karena halaman dapat terpisah, masing-masing perlu catatan yang sesuai, bukan satu catatan keliru untuk semuanya.
-
-## 63. Sulit
+## 63. Sulit — ID 43766
 
 Tiga gambar bernama sama kehilangan kartu penciptanya. Isi gambarnya masing-masing 3, 5, dan 7 daun. Satu karya tiap pencipta Arum/Bima/Caca, tanpa daun berubah. Log terpercaya: karya Bima mempunyai dua daun lebih banyak daripada Arum; karya Caca mempunyai daun lebih sedikit daripada Bima. Pasangan yang dapat dipulihkan ialah ....
 
-A. Arum 7, Bima 5, Caca 3
-B. Arum 3, Bima 5, Caca 7
-C. Arum 5, Bima 3, Caca 7
-D. Arum 5, Bima 7, Caca 3
+- **A.** Arum 7, Bima 5, Caca 3
+- **B.** Arum 3, Bima 5, Caca 7
+- **C.** Arum 5, Bima 3, Caca 7
+- **D.** Arum 5, Bima 7, Caca 3
 
 **Kunci: D.** Hubungan Bima dua lebih banyak daripada Arum mula-mula cocok dengan Arum 3/Bima 5 atau Arum 5/Bima 7. Pada kemungkinan pertama Caca memperoleh 7, yang justru lebih banyak daripada Bima 5, melanggar catatan kedua. Jadi Arum 5/Bima 7/Caca 3 memenuhi keduanya. Nama berkas yang sama tidak menjadi patokan; dua hubungan isi dipakai bersama.
 
-## 64. Sulit
+## 64. Sulit — ID 43768
 
-Katalog rekaan menyatakan gambar A boleh dicetak utuh, B boleh dicetak serta dipotong. Gambar yang dipakai pada poster ternyata B, tetapi catatan sumber tersalin dari A. Poster sudah dipotong dan akan dicetak. Pembuat berkata “izin A melarang potongan, maka hasil ini pasti harus dibuang”. Tindak lanjut yang paling tepat ialah ....
+Katalog rekaan menyatakan A boleh dicetak utuh dan B boleh dicetak serta dipotong. Poster sebenarnya memakai B yang dipotong, tetapi catatan sumber keliru menyebut A. Tim menyimpulkan poster pasti tidak boleh dicetak. Tindak lanjut mana tepat?
 
-A. ubah kartu A menjadi boleh dipotong supaya cocok dengan sumber yang terlanjur ditulis
-B. B yang dipotong harus dibuang karena seluruh gambar koleksi dianggap mengikuti batas pemakaian A
-C. hapus catatan potongan dan tetap sebut A agar tampak utuh
-D. cocokkan hasil ke B dan buktinya, lalu perbaiki sumber serta catatan potongan; larangan A tidak menentukan pemakaian B
+- **A.** Anggap izin A berlaku atas semua koleksi hingga poster tidak boleh dipakai.
+- **B.** Ganti label izin A tanpa mencocokkan bahan.
+- **C.** Anggap kredit yang sudah ada cukup walau menunjuk gambar lain.
+- **D.** Cocokkan gambar dengan bukti izin B, lalu betulkan sumber dan catatan pemotongannya.
 
-**Kunci: D.** Aturan perlu diterapkan pada bahan yang dipakai. B membolehkan cetak serta potongan, tetapi catatan A menyesatkan jejak. Memperbaiki identitas sumber dan perubahan dapat menyelesaikan masalah tanpa memalsukan kartu atau menganggap aturan gambar lain berlaku otomatis.
+**Kunci: D.** B memang berizin cetak serta potong pada model. Catatan yang merujuk A tidak sesuai bahan. Perbaiki hubungan sumber dan suntingan secara jujur berdasarkan bukti B.
 
-## 65. Sulit
+## 65. Sulit — ID 43770
 
 Model editor mempunyai empat lapisan. Petunjuk rancangan menetapkan urutan dari PALING BELAKANG ke PALING DEPAN harus G/H/K/L. Urutan sekarang L/G/K/H. Satu tindakan hanya boleh memilih satu objek lalu memindahkannya ke paling depan; urutan objek lain tetap. Tim mencari tindakan paling sedikit untuk mengikuti rancangan. Pilihan yang tepat ialah ....
 
-A. pindahkan H ke depan, lalu K, lalu L; tiga tindakan sebagai jumlah paling sedikit
-B. pindahkan L ke depan saja; satu tindakan
-C. pindahkan L ke depan, lalu K ke depan; dua tindakan
-D. pindahkan K ke depan, lalu L ke depan; dua tindakan
+- **A.** pindahkan H ke depan, lalu K, lalu L; tiga tindakan sebagai jumlah paling sedikit
+- **B.** pindahkan L ke depan saja; satu tindakan
+- **C.** pindahkan L ke depan, lalu K ke depan; dua tindakan
+- **D.** pindahkan K ke depan, lalu L ke depan; dua tindakan
 
 **Kunci: D.** Dari L/G/K/H, memajukan K memberi L/G/H/K; memajukan L sesudahnya memberi G/H/K/L. L wajib dipindah dari belakang ke paling depan. Jika hanya L dipindah, hasil G/K/H/L masih salah pada H/K, sehingga satu tindakan tidak cukup. Dua tindakan K lalu L cukup dan minimum. L lalu K berakhir G/H/L/K; tiga tindakan H/K/L dapat benar tetapi bukan paling sedikit. Aturan ini model rekaan, bukan petunjuk tombol semua editor.
 
-## 66. Sulit
+## 66. Sulit — ID 43772
 
-Izin rekaan membolehkan karya dipakai pada buku kelas serta laman sekolah, dengan kredit “Rupa Rani”. Dokumen awal sudah memenuhi itu. Seorang penyunting menambahkan klaim “Rupa Rani mendukung semua pendapat tim” tanpa pernah meminta dukungan tersebut. Penilaian yang paling tepat ialah ....
+Kartu izin rekaan membolehkan gambar dipakai di buku kelas dan laman sekolah dengan kredit Rupa Rani. Dokumen telah memenuhi ketentuan itu. Tim lalu menambahkan klaim “Rupa Rani mendukung semua pendapat kami”, padahal tidak ada persetujuan mengenai dukungan itu. Perbaikan apa sesuai?
 
-A. izin laman sekolah otomatis mencakup setiap pernyataan yang ditambahkan orang lain
-B. izin pemakaian dan kredit belum membuktikan dukungan terhadap pendapat tim; hapus klaim yang tidak bersumber sambil mempertahankan kredit yang benar
-C. semua klaim dukungan menjadi benar selama nama pemberi izin ditulis tepat
-D. kredit harus dihapus karena nama pencipta tidak boleh muncul tanpa dukungan
+- **A.** Pertahankan klaim sebab izin penggunaan selalu sama dengan persetujuan terhadap isi poster.
+- **B.** Pertahankan kredit yang benar dan hilangkan klaim dukungan yang belum memiliki bukti.
+- **C.** Hilangkan kredit karena pembuat belum menyatakan dukungan.
+- **D.** Anggap semua pendapat tim menjadi pendapat pembuat setelah gambar dipakai.
 
-**Kunci: B.** Membolehkan pemakaian karya berbeda dari menyetujui isi pengguna. Nama kredit tetap perlu benar, tetapi tidak boleh dipakai sebagai bukti persetujuan yang tidak diberikan. Perbaikan menjaga bagian sah tanpa mempertahankan klaim tambahan.
+**Kunci: B.** Izin menggunakan gambar dan pernyataan dukungan adalah dua hal berbeda. Pengakuan pencipta tetap diperlukan, tetapi tidak dapat dijadikan bukti ia menyetujui pendapat tim.
 
-## 67. Sulit
+## 67. Sulit — ID 43774
 
 Gambar awal berukuran lebar 12 dan tinggi 8 petak. Izin rekaan hanya membolehkan ukuran sebanding, tanpa rotasi atau potongan. Kotak poster lebar 7/tinggi 5; kredit wajib menempati satu baris penuh di bawah gambar. Lebar dan tinggi gambar akhir harus bilangan petak utuh. Dari rancangan berikut, gambar TERBESAR yang tetap muat beserta kredit ialah ....
 
-A. gambar 3×2, kredit 1 baris di bawah, sebagai ukuran paling besar yang dapat dipakai
-B. gambar 6×5, kredit 1 baris di bawah; tinggi seluruhnya 6
-C. gambar 6×4, kredit 1 baris di bawah; tinggi seluruhnya 5
-D. gambar 7×4, kredit 1 baris di bawah; tinggi seluruhnya 5
+- **A.** gambar 3×2, kredit 1 baris di bawah, sebagai ukuran paling besar yang dapat dipakai
+- **B.** gambar 6×5, kredit 1 baris di bawah; tinggi seluruhnya 6
+- **C.** gambar 6×4, kredit 1 baris di bawah; tinggi seluruhnya 5
+- **D.** gambar 7×4, kredit 1 baris di bawah; tinggi seluruhnya 5
 
 **Kunci: C.** Kredit menyisakan tinggi gambar paling banyak 4 dari total 5. Gambar 12×8 mempunyai perbandingan 3:2, jadi ukuran petak utuh yang sebanding dalam batas ialah 3×2 atau 6×4. Ukuran 6×4 lebih besar dan masih muat dalam lebar 7 serta tinggi 4; ditambah kredit menjadi 5. Ukuran 7×4 tidak sebanding, 6×5 juga tidak sebanding dan melampaui tinggi bersama kredit. Ruang kosong satu petak lebar tidak perlu diisi dengan peregangan.
 
-## 68. Sulit
+## 68. Sulit — ID 43776
 
-Tim menyiapkan tiga keluaran: pajangan kelas, laman umum, dan kartu yang dijual. Kartu izin gambar P membolehkan pajangan serta laman, tetapi tidak penjualan; Q membolehkan pajangan serta penjualan, tetapi tidak laman. Kedua gambar mempunyai isi yang cocok, dan semua kredit sudah lengkap. Jika setiap keluaran memakai satu gambar, rencana yang sah ialah ....
+Kartu izin P membolehkan pajangan kelas dan laman umum, tidak penjualan. Q membolehkan pajangan kelas dan penjualan, tidak laman umum. Kedua gambar dan kreditnya cocok dengan isi. Tim perlu memilih satu gambar untuk tiap keluaran: pajangan kelas, laman umum, kartu yang dijual. Apa rancangan yang sesuai?
 
-A. semua memakai P karena laman menjangkau pembaca paling banyak
-B. laman memakai Q dan kartu jual P agar kedua gambar sama-sama terpakai
-C. laman memakai P, kartu jual memakai Q, pajangan boleh P atau Q
-D. semua memakai Q karena boleh dijual berarti pasti boleh diunggah
+- **A.** Laman memakai Q, kartu jual memakai P, pajangan kelas P.
+- **B.** Semua keluaran memakai P karena laman mencapai pembaca luas.
+- **C.** Laman memakai P, kartu jual memakai Q, pajangan kelas dapat memakai salah satu.
+- **D.** Semua memakai Q karena izin jual selalu mencakup izin daring.
 
-**Kunci: C.** P satu-satunya yang mengizinkan laman, Q satu-satunya yang mengizinkan penjualan. Pajangan termasuk kedua izin. Keluasan pada satu jenis penggunaan tidak menyimpulkan izin pada jenis lain; rencana perlu mencocokkan tiap keluaran.
+**Kunci: C.** P mempunyai izin laman, Q mempunyai izin penjualan. Keduanya boleh dipakai untuk pajangan kelas. Satu penggunaan yang diperbolehkan tidak otomatis mencakup penggunaan berbeda.
 
-## 69. Sulit
+## 69. Sulit — ID 43778
 
-Gambar awal Lani disunting Beni menjadi versi V, lalu Citra menyusun V di dalam dokumen tanpa mengubah gambarnya lagi. Aturan latihan: catat pembuat awal, penyunting gambar, serta penyusun dokumen, jangan menukar peran. Baris “gambar Lani; suntingan Beni; dokumen Citra” benar. Jika berkas V diganti kembali dengan gambar asli Lani, perubahan catatan yang tepat ialah ....
+Lani membuat ilustrasi asli, Beni menyuntingnya menjadi V, dan Citra menyusun V pada dokumen tanpa perubahan gambar lagi. Kredit awal mencatat ketiga peran. Dokumen terbaru menggunakan ilustrasi asli Lani, bukan V; tata letak Citra tetap sama. Apa yang dibetulkan pada kredit keluaran terbaru?
 
-A. hapus klaim suntingan Beni untuk gambar yang kini dipakai; Lani dan Citra tetap sesuai perannya
-B. ganti pembuat gambar menjadi Citra karena ia memilih ulang berkas
-C. pertahankan suntingan Beni karena namanya pernah tercatat dalam proyek ini
-D. hapus Lani dan Citra karena semua jejak hanya berlaku pada versi V
+- **A.** Lani tetap pembuat dan Citra penyusun; suntingan gambar Beni tidak lagi dicantumkan sebagai isi versi yang dipakai.
+- **B.** Citra menjadi pembuat ilustrasi karena memilih ulang berkas.
+- **C.** Ketiga peran termasuk suntingan gambar Beni tetap berlaku terhadap ilustrasi asli tanpa penjelasan.
+- **D.** Semua kredit dihilangkan karena V tidak dipakai lagi.
 
-**Kunci: A.** Catatan mengikuti bahan yang benar-benar ada di keluaran. Setelah memakai asli, suntingan Beni tidak lagi menjadi bagian gambar itu. Lani masih pembuat gambar dan Citra tetap penyusun dokumen; mengganti bahan tidak menghapus pekerjaan lain yang tetap dipakai.
+**Kunci: A.** Dokumen memakai ilustrasi asli, sehingga perubahan Beni pada V tidak terbawa dalam versi terbaru. Lani dan Citra tetap menjalankan peran yang ada pada keluaran. Riwayat kerja terpisah masih dapat menyebut kontribusi sebelumnya.
 
-## 70. Sulit
+## 70. Sulit — ID 43780
 
-Pameran meminta dua salinan terpisah dari poster yang sama. Satu untuk kelas, satu untuk laman terbuka. Gambar P hanya berizin kelas; Q berizin kelas dan laman. Tata letak memerlukan pemotongan, tetapi hanya P boleh dipotong; Q harus utuh. Tidak ada izin tambahan pada saat ini. Kesimpulan yang didukung ialah ....
+Satu poster akan dibuat dalam versi cetak kelas dan versi laman umum. P berizin kelas saja dan boleh dipotong. Q berizin kelas dan laman tetapi harus ditampilkan utuh. Rancangan awal bingkai memerlukan potongan. Bagaimana memenuhi dua penggunaan?
 
-A. salinan kelas dapat memakai P yang dipotong; salinan laman perlu tata letak yang menampung Q utuh atau bahan lain yang izinnya cocok
-B. kedua salinan wajib memakai P agar tampilan selalu sama meskipun izinnya berbeda
-C. Q boleh dipotong untuk laman karena izin laman sudah menyelesaikan semua syarat
-D. P boleh dipasang daring jika salinan kelasnya sudah pernah dipajang
+- **A.** Versi kelas bisa memakai P yang dipotong; versi laman perlu tata letak agar Q utuh atau gunakan bahan lain yang sesuai.
+- **B.** Gunakan P pada keduanya karena versi kelas sudah berizin.
+- **C.** Potong Q untuk laman sebab izin laman sudah mencakup setiap perubahan.
+- **D.** Gunakan P untuk laman dan Q yang dipotong untuk kelas.
 
-**Kunci: A.** Media dan jenis perubahan harus diperiksa bersama. P cocok dengan cetak kelas yang dipotong, bukan laman. Q cocok dengan laman tetapi tidak dengan pemotongan; mengubah tata letak atau mencari bahan lain dapat menjaga kedua syarat. Keseragaman tampilan tidak memperluas izin.
+**Kunci: A.** P sesuai penggunaan kelas dengan pemotongan, tetapi tidak untuk laman. Q berizin laman dengan syarat utuh. Menyesuaikan tata letak atau bahan membantu memenuhi dua batas tanpa mengasumsikan izin tambahan.
 
-## 71. Sulit
+## 71. Sulit — ID 43782
 
 Tiga gambar A/B/C wajib mempunyai catatan sumber. Daftar kredit hasil salin berisi A→Nina, B→Nina, C→Raka. Bukti sumber memastikan A dan C dibuat orang yang sama, B dibuat Nina, dan tepat SATU hubungan pada daftar kredit salah. Pembetulan yang dapat dipastikan ialah ....
 
-A. C seharusnya Nina; A Nina dan B Nina tetap
-B. A seharusnya Raka; B Nina dan C Raka tetap
-C. B seharusnya Raka; A Nina dan C Raka tetap
-D. belum dapat dipastikan apakah A atau C salah karena kedua kemungkinan sama-sama memenuhi bukti
+- **A.** C seharusnya Nina; A Nina dan B Nina tetap
+- **B.** A seharusnya Raka; B Nina dan C Raka tetap
+- **C.** B seharusnya Raka; A Nina dan C Raka tetap
+- **D.** belum dapat dipastikan apakah A atau C salah karena kedua kemungkinan sama-sama memenuhi bukti
 
 **Kunci: D.** Jika A seharusnya Raka, A dan C menjadi sama dan hanya satu hubungan berubah. Jika C seharusnya Nina, A/C juga sama dan hanya satu berubah. Karena kedua kemungkinan memenuhi semua bukti, koreksi A atau C belum dapat dipilih tanpa petunjuk tambahan. Jadi kesimpulan yang sah justru belum dapat memastikan yang salah di antara A/C.
 
-## 72. Sulit
+## 72. Sulit — ID 43784
 
 Kredit pada poster harus memuat tiga bagian yang tetap terbaca: pembuat, asal, dan izin. Tata letak lama belum memuat ketiganya. Pilihan kotak kredit rekaan: P memuat pembuat+asal, 2 baris; Q asal+izin, 2 baris; R pembuat saja, 1 baris; S izin saja, 2 baris. Setiap kotak utuh, boleh dipadukan, dan hanya ada ruang 3 baris. Rancangan yang memenuhi ialah ....
 
-A. P ditambah S: empat baris
-B. P saja: dua baris
-C. Q saja: dua baris
-D. Q ditambah R: tiga baris
+- **A.** P ditambah S: empat baris
+- **B.** P saja: dua baris
+- **C.** Q saja: dua baris
+- **D.** Q ditambah R: tiga baris
 
 **Kunci: D.** Q membawa asal serta izin, R membawa pembuat, seluruhnya terpenuhi dalam 2+1=3 baris. P+S lengkap tetapi 4 baris melampaui ruang; P sendiri belum izin, Q sendiri belum pembuat. Pencarian mempertimbangkan cakupan isi dan panjang catatan sekaligus, bukan memilih kotak terpendek tanpa melihat bagian yang hilang.
 
-## 73. Sulit
+## 73. Sulit — ID 43786
 
-Foto asli mencantumkan sumber S. Versi pertama dipotong; versi kedua berasal dari versi pertama lalu diberi panah. Kedua tindakan diizinkan dengan catatan perubahan. Dokumen memakai versi kedua. Catatan “foto S; ditambah panah” belum lengkap menurut aturan latihan yang meminta seluruh perubahan pada jalur bahan yang dipakai. Tambahan yang tepat ialah ....
+Ilustrasi awal berasal dari sumber S. Pada versi pertama bentuknya dipotong sesuai izin. Versi kedua berasal dari versi pertama dan ditambah panah sesuai izin. Dokumen memakai versi kedua. Ketentuan latihan meminta sumber serta semua perubahan yang masih terdapat pada bahan akhir. Kredit “S; ditambah panah” perlu ditambah apa?
 
-A. sebut juga pemotongan yang masih terbawa dari versi pertama
-B. sebut foto dilukis ulang meskipun hanya panah yang dibuat
-C. hapus panah dari catatan karena pemotongan terjadi lebih dahulu
-D. hapus sumber S karena versi kedua dua tahap dari asli
+- **A.** Keterangan pemotongan pada versi pertama yang masih terbawa.
+- **B.** Keterangan bahwa ilustrasi dilukis ulang seluruhnya.
+- **C.** Keterangan bahwa sumber awal tidak lagi dipakai.
+- **D.** Keterangan panah dibuat sebelum gambar awal tersedia.
 
-**Kunci: A.** Versi kedua membawa hasil pemotongan dari versi pertama sekaligus panah baru. Jejak bahan yang dipakai mencakup kedua tindakan, bukan hanya tindakan terakhir. Sumber awal tetap relevan dan tidak berubah menjadi karya tanpa asal.
+**Kunci: A.** Versi kedua masih memuat hasil pemotongan versi pertama serta panah tambahan. Catatan harus menjelaskan kedua perubahan yang benar-benar terdapat pada bahan akhir.
 
-## 74. Sulit
+## 74. Sulit — ID 43788
 
-Pada contoh rekaan, gambar I boleh dipakai utuh pada laman umum; gambar J boleh dipakai pada cetakan kelas saja dan boleh dipotong. Tim mencetak poster dengan potongan J, lalu memotret seluruh poster untuk diunggah umum. Tidak ada izin lain. Pernyataan yang tepat ialah ....
+Gambar I boleh ditampilkan utuh di laman umum. Gambar J pada kartu rekaan hanya boleh dipakai untuk cetakan kelas dan boleh dipotong. Poster kelas memuat J. Guru mempertimbangkan menayangkan foto poster pada laman umum. Apa yang harus diperhatikan?
 
-A. izin I berlaku juga untuk J karena keduanya dapat muncul pada poster
-B. karena J berada di dalam foto poster, batas penggunaan J otomatis hilang
-C. nama fotografer poster dapat menggantikan seluruh sumber J
-D. foto poster masih memuat J untuk dibagikan umum; izin cetaknya saja belum menyelesaikan penggunaan itu
+- **A.** Izin gambar I juga otomatis berlaku untuk J dalam poster yang sama.
+- **B.** Nama pemotret poster menggantikan seluruh sumber bahan J.
+- **C.** Pemakaian J menjadi daring-berizin karena poster telah dicetak.
+- **D.** J tetap terlihat dalam foto poster, sehingga pemakaian dalam laman umum memerlukan izin yang sesuai.
 
-**Kunci: D.** Memotret hasil gabungan tidak otomatis menghapus bahan yang tetap terlihat di dalamnya. Tindakan daring atas poster yang memuat J masih perlu ditinjau. Izin gambar I tidak menjadi izin bagi gambar J; sumber serta lingkup penggunaan tetap terpisah.
+**Kunci: D.** Foto poster masih membawa gambar J. Mengubah cara menyajikan bahan tidak otomatis mengubah lingkup ketentuan asal. Periksa penggunaan laman atau gunakan versi poster dengan materi yang sah untuk tujuan itu.
 
-## 75. Sulit
+## 75. Sulit — ID 43790
 
-Kelompok menyimpan kartu izin untuk dua gambar. P boleh dicetak 4 kali, Q 6 kali pada kegiatan rekaan ini. Satu buku memakai satu salinan P dan dua salinan Q. Semua pemakaian menghitung cetakan gambar, bukan jumlah buku. Berapa buku lengkap paling banyak yang dapat dibuat tanpa melampaui kedua batas?
+Kartu izin rekaan menetapkan maksimal empat cetakan gambar P dan enam cetakan Q untuk kegiatan kelas. Buku biasa memuat satu P dan dua Q; buku khusus memuat dua P dan satu Q. Tim harus membuat sekurang-kurangnya satu buku setiap jenis. Rancangan terbanyak yang memenuhi kedua batas ialah ...
 
-A. 5 buku
-B. 6 buku
-C. 4 buku
-D. 3 buku
+- **A.** 4 buku: tiga biasa dan satu khusus.
+- **B.** 3 buku: satu biasa dan dua khusus.
+- **C.** 2 buku: satu biasa dan satu khusus.
+- **D.** 3 buku: dua biasa dan satu khusus.
 
-**Kunci: D.** Tiga buku memerlukan P 3 dan Q 6, masih dalam batas. Empat buku memerlukan Q 8, melampaui 6 walaupun P 4 masih cukup. Batas dihitung menurut banyak salinan tiap bahan pada seluruh buku, bukan hanya banyak judul bahan.
+**Kunci: D.** Dua buku biasa dan satu khusus memakai P 2+2=4, Q 4+1=5. Empat buku dengan setidaknya satu khusus memerlukan minimal lima P, melebihi empat. Satu biasa bersama dua khusus juga memerlukan lima P. Maka tiga buku pada susunan pertama maksimal.
 
-## 76. Sulit
+## 76. Sulit — ID 43792
 
-Tiga kartu sumber hilang judulnya, tetapi pembuat serta cirinya diketahui. Arka membuat gambar berbingkai, Bela membuat gambar tanpa bingkai, Caca membuat satu dari dua jenis itu. Berkas X berbingkai, Y tanpa bingkai, Z berbingkai; satu berkas per pembuat. Catatan tambahan: karya Caca bukan Z. Pasangan yang sesuai ialah ....
+Tiga ilustrasi X, Y, Z berasal dari Arka, Bela, Caca, satu karya tiap pembuat. Arka membuat gambar berbingkai, Bela tanpa bingkai, Caca boleh salah satu jenis. X dan Z berbingkai, Y tanpa bingkai. Catatan memastikan Caca bukan pembuat Z. Siapa pembuat masing-masing?
 
-A. X Caca, Y Bela, Z Arka
-B. X Caca, Y Arka, Z Bela
-C. X Arka, Y Bela, Z Caca
-D. X Bela, Y Caca, Z Arka
+- **A.** X oleh Caca, Y oleh Bela, Z oleh Arka.
+- **B.** X oleh Arka, Y oleh Bela, Z oleh Caca.
+- **C.** X oleh Caca, Y oleh Arka, Z oleh Bela.
+- **D.** X oleh Bela, Y oleh Caca, Z oleh Arka.
 
-**Kunci: A.** Hanya Y tanpa bingkai, jadi Y Bela. Caca bukan Z sehingga Caca harus X yang tersisa; Z kemudian Arka. Ciri saja awalnya belum membedakan dua gambar berbingkai, tetapi batas tambahan memulihkan kedua sumber.
+**Kunci: A.** Bela harus menempati satu-satunya gambar tanpa bingkai, Y. Caca bukan Z dan Y sudah Bela, maka Caca adalah X. Z tersisa untuk Arka.
 
-## 77. Sulit
+## 77. Sulit — ID 43794
 
-Penyunting menulis “seluruh ilustrasi dibuat tim”. Ada empat ilustrasi: A digambar tim, B salinan A tanpa perubahan, C diambil dari koleksi luar berizin, D hasil tim menambah panah pada C sesuai izin. Pemeriksaan yang menjaga peran secara tepat ialah ....
+Empat ilustrasi dokumen: A digambar tim, B salinan utuh A, C bahan luar berizin, D berasal dari C dengan panah tambahan yang diizinkan. Draf mengaku semua ilustrasi dibuat sepenuhnya oleh tim. Apa catatan yang lebih akurat?
 
-A. B pasti karya luar karena disebut salinan, sedangkan C milik tim karena sudah berizin
-B. D sepenuhnya buatan tim sehingga hanya C perlu sumber luar
-C. semua empat dapat disebut karya tim karena berada pada dokumen yang disusun tim
-D. A/B bersumber dari gambar tim; C tetap karya luar dan D membawa bahan luar beserta tambahan panah tim
+- **A.** C dan D sepenuhnya ciptaan tim karena sudah diizinkan.
+- **B.** B adalah bahan luar hanya karena berbentuk salinan.
+- **C.** A saja karya sendiri, semua bahan lain pasti berasal dari pembuat berbeda.
+- **D.** A dan B berasal dari gambar tim; C dari luar, D dari C dengan tambahan panah oleh tim.
 
-**Kunci: D.** B bersumber dari A yang dibuat tim. C tetap bahan luar; tambahan pada D tidak menghapus asal C. Catatan perlu menyebut kontribusi tim tanpa mengklaim seluruh bahan awal sebagai ciptaan mereka.
+**Kunci: D.** Salinan B tetap berasal dari karya A. C tetap bahan luar, dan D masih membawa C meskipun ada kontribusi baru tim. Memiliki izin tidak menjadikan pengguna pencipta awal.
 
-## 78. Sulit
+## 78. Sulit — ID 43796
 
-Dua halaman memakai gambar dari sumber yang sama. Aturan contoh membolehkan satu catatan sumber bersama jika kedua halaman selalu dibagikan sebagai satu berkas, tetapi halaman yang dibagikan sendiri harus membawa catatannya. Rencana kirim: satu berkas halaman 1–2 kepada kelas, lalu halaman 2 saja kepada kelompok lain. Perbaikan paling sedikit pada keluaran ialah ....
+Dua halaman menggunakan gambar dari sumber sama. Ketentuan latihan membolehkan satu kredit bersama jika halaman 1–2 dikirim bersamaan, tetapi halaman yang dikirim sendiri wajib membawa kreditnya. Kelas menerima halaman lengkap, kelompok lain hanya halaman 2. Apa persiapan minimum?
 
-A. hapus catatan dari berkas lengkap karena halaman 2 akan diberi catatan
-B. kirim halaman 2 tanpa sumber karena isinya sama dengan berkas yang pernah dibuat
-C. anggap satu catatan di berkas lengkap otomatis diterima kelompok yang hanya mendapat halaman 2
-D. pertahankan catatan bersama pada berkas lengkap dan sertakan catatan untuk salinan halaman 2 yang dikirim sendiri
+- **A.** Cukup taruh kredit pada halaman 1 berkas lengkap dan anggap semua penerima mendapatkannya.
+- **B.** Hapus kredit berkas lengkap karena salinan halaman 2 nantinya memuat kredit.
+- **C.** Gunakan satu keterangan tersimpan pada draf tanpa memeriksa berkas tujuan.
+- **D.** Pertahankan kredit bersama pada berkas lengkap dan sertakan kredit pada salinan halaman 2 yang dikirim sendiri.
 
-**Kunci: D.** Syarat dinilai pada paket yang diterima pembaca. Berkas lengkap boleh memakai catatan bersama sesuai aturan; salinan lepas perlu catatannya sendiri. Tidak perlu menghapus sumber yang sah atau mengubah isi gambar.
+**Kunci: D.** Setiap paket yang diterima perlu menyediakan catatan bahan sesuai ketentuan. Berkas lengkap sudah boleh memakai satu kredit, tetapi halaman 2 yang berdiri sendiri perlu catatan sendiri.
 
-## 79. Sulit
+## 79. Sulit — ID 43798
 
-Dokumen awal memuat gambar P berizin cetak serta daring. Tim menyimpan halaman kredit sebagai berkas terpisah. Saat menerbitkan, gambar P tampil tetapi tautan “sumber” justru membuka daftar untuk gambar Q yang tidak digunakan. Isi daftar Q lengkap. Penilaian yang tepat ialah ....
+Poster memakai gambar P yang telah mendapat izin. Tombol sumber pada hasil ekspor justru membuka catatan lengkap gambar Q yang tidak muncul pada poster. Apa evaluasinya?
 
-A. kelengkapan daftar Q tidak membuatnya menjadi sumber P; perbaiki tujuan rujukan agar pembaca mencapai catatan P
-B. rujukan sudah tepat karena sama-sama membuka satu daftar lengkap
-C. gambar P perlu diganti namanya menjadi Q supaya tautan tidak perlu diperbaiki
-D. hapus seluruh daftar karena catatan di berkas lain tidak pernah dapat digunakan
+- **A.** Catatan Q mungkin lengkap, tetapi salah rujukan untuk P. Cocokkan kembali tujuan sumber dengan gambar P.
+- **B.** Catatan sudah benar karena ada empat bagian yang terisi.
+- **C.** P otomatis dianggap Q karena tombol sumber membuka catatan Q.
+- **D.** Sumber gambar tidak perlu dicantumkan bila disimpan pada berkas lain.
 
-**Kunci: A.** Keterangan perlu terhubung ke bahan yang benar. Daftar dapat lengkap secara internal tetapi salah rujukan. Mengganti identitas gambar untuk mengikuti tautan keliru merusak jejak; lebih tepat memperbaiki hubungan yang salah.
+**Kunci: A.** Keterangan sumber harus mengarah pada bahan yang digunakan. Kelengkapan catatan Q tidak memperbaiki kesalahan hubungan dengan P.
 
-## 80. Sulit
+## 80. Sulit — ID 43800
 
-Poster mempunyai dua ruang: ruang isi lebar 10 dan tinggi 3 petak, ruang kredit di bawahnya setinggi 1. Teks isi berukuran 6×3 dan gambar 4×3; keduanya wajib utuh, tak boleh ditumpuk atau diperkecil. Kredit muat di ruang bawah dan tidak boleh ditutup. Rancangan yang memenuhi ialah ....
 
 
-![Ilustrasi soal](gambar/080-1.png)
+![Ilustrasi soal](gambar/07-ruang-poster.png)
 
+ Ruang isi poster berukuran lebar 10 dan tinggi 3 petak; kredit memiliki baris terpisah di bawah. Teks 6×3 dan ilustrasi 4×3 harus dipasang utuh, tanpa tumpang tindih atau perubahan ukuran. Manakah rancangan dan sisa ruang isi yang benar?
 
+- **A.** Letakkan bertumpuk vertikal; tinggi ruang terpakai hanya tiga.
+- **B.** Tempatkan ilustrasi di belakang teks; ruang isi tersisa empat petak dan keduanya tetap utuh terlihat.
+- **C.** Letakkan berdampingan; keduanya memakai seluruh ruang isi, kredit tetap terlihat.
+- **D.** Lebarkan ilustrasi menjadi 10×3, kemudian letakkan teks pada baris kredit.
 
-A. gambar melebar menjadi 10×3 lalu teks ditaruh di atas kredit
-B. teks di atas gambar sehingga memerlukan tinggi 6 di ruang isi
-C. teks dan gambar berdampingan di ruang isi, kredit tetap pada ruang bawah
-D. teks 6×3 di tengah lalu gambar di belakangnya agar luas tampak cukup
+**Kunci: C.** Lebar 6+4=10, tinggi keduanya tiga, jadi berdampingan tepat memakai seluruh 30 petak isi. Penempatan vertikal perlu tinggi enam, sedangkan tumpang tindih atau penggunaan ruang kredit melanggar syarat.
 
-**Kunci: C.** Lebar gabungan 6+4=10, tinggi masing-masing 3, sehingga berdampingan tepat mengisi ruang isi. Susunan vertikal memerlukan tinggi 6, melampaui 3. Tumpang tindih atau menutup kredit melanggar kebutuhan utuh serta keterbacaan yang diberikan.
+## 81. Sulit — ID 43802
 
-## 81. Sulit
+Pemeriksa otomatis latihan hanya memastikan setiap kredit memiliki judul, pembuat, asal, dan izin. Dokumen mendapat tanda lengkap. Contoh mana membuktikan tanda itu belum menjamin sumber benar?
 
-Pemeriksa otomatis rekaan hanya mengecek apakah setiap catatan mempunyai empat bagian: judul, pencipta, asal, izin. Ia tidak melihat isi gambar atau membuka sumber. Karya mendapat tanda lengkap. Contoh mana menunjukkan bahwa tanda lengkap BELUM membuktikan jejak sumbernya benar?
+- **A.** Empat bagian kredit telah dicocokkan dengan sumber dan gambar terkini.
+- **B.** Gambar diganti, tetapi empat kolom kredit lama masih penuh dan merujuk gambar yang berbeda.
+- **C.** Gambar tidak berubah dan catatan asli telah diperiksa lengkap.
+- **D.** Pemeriksa juga telah membuka sumber serta mencocokkan izin terhadap gambar.
 
-A. judul dan pencipta sesuai, asal serta izin juga cocok dengan gambar yang dipakai
-B. gambar sudah diganti, tetapi empat bagian catatan lama masih terisi dan merujuk gambar lain
-C. gambar tidak diganti, empat bagian cocok dengan sumber yang telah diperiksa pendamping
-D. semua catatan telah dicocokkan satu per satu dengan bahan asli dan keluaran
+**Kunci: B.** Kolom yang terisi hanya memenuhi bentuk catatan. Kredit lama bisa lengkap namun tidak berhubungan dengan gambar pengganti. Kecocokan isi perlu pemeriksaan terpisah.
 
-**Kunci: B.** Kolom terisi menguji kelengkapan bentuk, bukan kesesuaian isi. Catatan lama yang lengkap tetap dapat salah untuk gambar pengganti. Contoh lain tidak menunjukkan kegagalan tersebut karena hubungan bahan dan catatannya telah sesuai pada informasi yang diberikan.
+## 82. Sulit — ID 43804
 
-## 82. Sulit
+Satu kartu izin rekaan membolehkan gambar untuk poster kegiatan Lestari. Tim juga membuat kartu kegiatan Sungai, tetapi tidak mempunyai izin tambahan dan tidak dapat menghubungi pemegang izin saat ini. Tim memiliki ilustrasi sendiri yang cocok. Rencana mana memenuhi ketentuan?
 
-Sebuah kartu izin rekaan hanya menyebut “boleh dipakai pada poster kegiatan Lestari”. Dokumen akan dijadikan poster untuk Lestari dan juga kartu kegiatan Sungai. Pembuat kartu belum dapat dihubungi. Tim mempunyai gambar sendiri yang cocok untuk kedua kegiatan. Rencana yang memenuhi bukti saat ini tanpa memperluas arti kartu ialah ....
+- **A.** Gunakan gambar berizin hanya untuk poster Lestari; gunakan ilustrasi tim untuk Sungai.
+- **B.** Gunakan gambar sama untuk kedua acara karena sama-sama kegiatan sekolah.
+- **C.** Anggap kredit mengubah izin Lestari menjadi izin Sungai.
+- **D.** Gunakan nama kegiatan umum agar tujuan berbeda tidak perlu diperiksa.
 
-A. gunakan bahan berizin itu hanya sesuai poster Lestari, dan gunakan gambar sendiri untuk kartu Sungai
-B. hapus kata Lestari dari salinan kartu agar mencakup Sungai
-C. gunakan bahan yang sama pada Sungai karena kedua kegiatan sama-sama diadakan sekolah
-D. sebut pembuat pada Sungai lalu anggap tujuan penggunaan tidak perlu cocok lagi
+**Kunci: A.** Izin hanya menyebut poster Lestari. Ilustrasi tim menyediakan pilihan yang memenuhi kebutuhan Sungai tanpa menduga izin yang belum diberikan.
 
-**Kunci: A.** Bukti yang ada terbatas pada poster Lestari. Gambar sendiri menyediakan jalur lain bagi Sungai tanpa menebak izin tambahan. Nama sekolah atau penyebutan pembuat tidak mengganti cakupan yang disebut kartu.
+## 83. Sulit — ID 43806
 
-## 83. Sulit
+Empat gambar A, B, C, D dibutuhkan untuk pameran. Kredit A/B masing-masing dua baris, C/D masing-masing satu. Setiap lembar punya ruang kredit tiga baris. 
 
-Aturan pameran: setiap lembar yang dipajang sendiri harus memuat gambar DAN kreditnya. Gambar A perlu 2 baris kredit, B 2, C 1; ruang kredit tiap lembar 3 baris. Semua gambar dapat diletakkan pada lembar mana pun dan isi gambar tidak membatasi ruang lain. Berapa lembar paling sedikit untuk memajang ketiganya secara sah?
+![Ilustrasi soal](gambar/revisi-digital3-karya-083-v1.png)
 
-A. 3 lembar karena gambar berbeda selalu wajib terpisah
-B. 2 lembar dengan A+B di lembar pertama dan C di kedua
-C. 1 lembar karena ada tiga gambar dan ruang tiap lembar tiga baris
-D. 2 lembar, misalnya A+C pada satu lembar dan B pada lembar lain
+ Semua gambar muat pada ruang isi, tetapi setiap lembar yang berdiri sendiri harus membawa kredit gambar di lembar itu. Manakah jumlah minimum lembar dan susunan yang sah?
 
-**Kunci: D.** Total kredit 2+2+1=5 baris, lebih dari kapasitas satu lembar 3, jadi satu tidak cukup. Dua dapat dilakukan dengan 2+1 pada satu dan 2 pada yang lain. Contoh A+B memerlukan 4 pada satu lembar sehingga tidak memenuhi meskipun jumlah lembar dua. Yang dicari susunan sah dengan jumlah minimum.
+- **A.** 1 lembar untuk semua karena jumlah gambar dapat dihitung tanpa melihat kredit.
+- **B.** 2 lembar: A+B dan C+D.
+- **C.** 3 lembar wajib karena gambar berbeda perlu dipisah.
+- **D.** 2 lembar: A+C dan B+D, atau A+D dan B+C.
 
-## 84. Sulit
+**Kunci: D.** Total kredit enam baris, sehingga satu lembar yang muat tiga tidak cukup. Dua lembar masing-masing dapat memuat satu gambar berkredit dua baris dan satu berkredit satu baris. A+B membutuhkan empat pada satu lembar, tidak muat.
 
-Dokumen memakai tujuh objek gambar: dua salinan asli P, satu versi P diberi panah, dua salinan Q, satu versi Q dipotong, dan satu gambar baru R. Aturan latihan membolehkan satu catatan per bahan awal bila semua objek turunannya ditunjuk jelas dan setiap perubahan dijelaskan. Tidak ada bahan lain. Daftar sumber paling ringkas yang tetap lengkap perlu ....
+## 84. Sulit — ID 43808
 
-A. satu catatan R karena tambahan gambar baru menghapus asal semua gambar lama
-B. tujuh pencipta berbeda karena setiap objek pada dokumen pasti karya awal baru
-C. tiga catatan bahan awal P/Q/R, disertai penanda turunan panah dan potongan pada objek yang sesuai
-D. dua catatan P/Q saja karena gambar baru R tidak pernah perlu disebut perannya
+Dokumen memuat tujuh objek: dua salinan asli P, satu versi P dengan panah, dua salinan Q, satu versi Q yang disesuaikan menurut izin, serta gambar tim R. Ketentuan latihan mengizinkan satu catatan per bahan awal apabila setiap turunan ditunjuk jelas dan perubahan dicatat. Berapa catatan sumber awal minimum dan apa tambahan yang diperlukan?
 
-**Kunci: C.** Ada tiga asal berbeda, bukan tujuh asal. Pengulangan dapat dirujuk ke sumber sama menurut aturan, tetapi panah serta potongan tetap dijelaskan pada turunannya. R juga mempunyai peran pembuat yang perlu dicatat sesuai tugas; keringkasan tidak boleh menghapus bahan yang masih digunakan.
+- **A.** Tujuh catatan pencipta berbeda, sebab setiap objek baru pasti karya awal baru.
+- **B.** Dua catatan P/Q saja karena karya tim R tidak pernah perlu diakui.
+- **C.** Tiga catatan P/Q/R, dengan penanda tiap pemakaian dan keterangan suntingan P/Q yang sesuai.
+- **D.** Satu catatan R karena tambahan gambar baru menggantikan asal semua lainnya.
 
-## 85. Sulit
+**Kunci: C.** Tujuh objek berasal dari tiga bahan awal. Pengulangan dan turunan dapat ditautkan ke catatan yang sama menurut aturan, tetapi perubahan pada versi P atau Q tetap harus dijelaskan. R juga memiliki pembuat yang perlu dicatat.
 
-Kartu izin rekaan membatasi gambar P paling banyak 8 cetakan gambar untuk kegiatan ini. Sampul buku memakai satu P, halaman isi memakai dua P. Tim sudah mencetak satu buku lengkap dan dua sampul tambahan yang tetap akan dipakai. Mereka boleh melengkapi sampul tambahan menjadi buku atau mencetak buku baru, tetapi tidak membuang hasil yang sudah dicetak. Banyak buku lengkap yang paling banyak dapat diperoleh dalam batas ialah ....
+## 85. Sulit — ID 43810
 
-A. empat buku lengkap karena setiap buku hanya dihitung dari satu gambar sampulnya
-B. dua buku lengkap; setelah lima P terpakai, tiga sisa hanya cukup melengkapi satu sampul tambahan dengan dua P
-C. satu buku lengkap saja karena sampul tambahan tidak pernah dapat dilengkapi
-D. tiga buku lengkap karena delapan dibagi tiga selalu dibulatkan ke atas
+Izin gambar P paling banyak delapan cetakan pada kegiatan rekaan. Satu buku lengkap memakai satu P di sampul dan dua P pada isi. Tim telah mencetak satu buku lengkap serta dua sampul tambahan yang semuanya dihitung dalam pemakaian. Sampul boleh belum menjadi buku lengkap; tim boleh melengkapi sampul atau membuat buku baru. 
 
-**Kunci: B.** Buku pertama memakai 3 P, dua sampul memakai 2, jadi telah terpakai 5 dan sisa 3. Melengkapi satu sampul memerlukan 2, sehingga total dua buku lengkap dan satu sampul masih belum lengkap. Melengkapi kedua sampul memerlukan 4, melebihi sisa 3; buku baru memerlukan 3 dan tetap hanya menambah satu buku. Jadi maksimum dua, dengan pemakaian yang sudah terjadi tetap dihitung.
+![Ilustrasi soal](gambar/revisi-digital3-karya-085-v1.png)
 
-## 86. Sulit
+ Berapa buku lengkap maksimum tanpa melampaui batas?
 
-Empat orang menjalankan masing-masing SATU peran pada karya: pemotret, penulis teks, penyunting foto, penata letak. Empat sesi berurutan dilakukan Nala, Tono, Mira, Sinta, satu orang tiap sesi. Foto harus dibuat sebelum disunting, lalu hasil suntingan sebelum tata letak. Teks juga harus selesai sebelum tata letak. Mira bukan penulis teks, dan Tono bukan pemotret. Pembagian peran yang sesuai ialah ....
+- **A.** 1 buku lengkap.
+- **B.** 2 buku lengkap.
+- **C.** 3 buku lengkap.
+- **D.** 4 buku lengkap.
 
-A. Nala menulis teks, Tono memotret, Mira menyunting foto, Sinta menata letak
-B. Nala memotret, Tono menyunting foto, Mira menulis teks, Sinta menata letak
-C. Nala memotret, Tono menulis teks, Mira menata letak, Sinta menyunting foto
-D. Nala memotret, Tono menulis teks, Mira menyunting foto, Sinta menata letak
+**Kunci: B.** Buku lengkap pertama memakai tiga P dan dua sampul memakai dua, total lima. Sisa tiga P cukup melengkapi satu sampul (dua P) atau membuat satu buku baru (tiga P). Melengkapi kedua sampul perlu empat, melebihi sisa. Maksimum dua buku lengkap.
 
-**Kunci: D.** Tata letak menunggu foto, suntingan, dan teks, sehingga harus sesi terakhir: Sinta. Mira pada sesi ketiga bukan penulis teks; ia juga tidak dapat memotret karena suntingan harus sesudahnya sebelum tata letak. Maka Mira penyunting foto. Dua sesi awal tersisa pemotret/penulis; Tono bukan pemotret sehingga Tono penulis dan Nala pemotret. Kredit diperoleh dari batas kerja, bukan sekadar siapa menyimpan berkas terakhir.
+## 86. Sulit — ID 43812
 
-## 87. Sulit
+Empat sesi dilakukan oleh Nala, Tono, Mira, Sinta dalam urutan itu. Tiap orang mempunyai satu peran berbeda: pemotret, penulis, penyunting foto, penata letak. Foto perlu selesai sebelum disunting; suntingan dan teks keduanya sebelum tata letak. Mira bukan penulis dan Tono bukan pemotret. Pembagian peran mana memenuhi urutan?
 
-Dalam model, bingkai menampilkan hanya tiga kotak tengah dari lima kotak gambar berurutan: daun, batang, akar, tanah, sumber. Tim membutuhkan akar terlihat, keterangan sumber tetap terbaca, dan hanya boleh menambah SATU kotak teks di luar bingkai. Gambar boleh dipotong dengan kredit di luar. Rancangan yang memenuhi ialah ....
+- **A.** Nala penulis, Tono pemotret, Mira penyunting, Sinta penata letak.
+- **B.** Nala pemotret, Tono penyunting, Mira penulis, Sinta penata letak.
+- **C.** Nala pemotret, Tono penulis, Mira penata letak, Sinta penyunting.
+- **D.** Nala pemotret, Tono penulis, Mira penyunting, Sinta penata letak.
 
-A. biarkan tiga tengah batang/akar/tanah terlihat, lalu tulis sumber yang benar pada kotak luar
-B. biarkan tiga tengah terlihat dan tulis kata akar pada kotak luar sebagai pengganti sumber
-C. biarkan bingkai tetap lalu anggap sumber yang tidak terlihat otomatis terbaca pembaca
-D. perlebar bingkai untuk menampilkan kelima kotak, termasuk sumber
+**Kunci: D.** Penata letak harus terakhir, yakni Sinta. Mira tidak boleh menjadi penulis; menjadi pemotret juga tidak memungkinkan karena suntingan perlu sesudahnya sebelum Sinta. Mira penyunting. Tono bukan pemotret, sehingga Tono penulis dan Nala pemotret.
 
-**Kunci: A.** Bingkai yang ditetapkan sudah menampilkan akar, tetapi sumber di kotak kelima terpotong. Satu kotak luar dapat memulihkan keterangan sumber sesuai izin. Menambahkan nama akar tidak mengatasi sumber, dan memperlebar bingkai tidak mengikuti ketentuan tiga kotak tengah yang sudah ditetapkan.
+## 87. Sulit — ID 43814
 
-## 88. Sulit
+Papan rekaan mempunyai lima kotak berurutan: daun, batang, akar, tanah, catatan sumber. Bingkai yang tersedia hanya memperlihatkan tiga kotak tengah. Tujuan menampilkan bagian akar serta catatan sumber yang sah. Guru menyediakan satu kotak teks di luar bingkai dan izin tampilan dengan catatan luar. Apa rancangan yang memenuhi?
 
-Dua bahan awal berbeda mempunyai gambar sama persis kecuali baris kredit: P oleh Arum, Q oleh Bela. Keduanya diizinkan dipotong bila pembuat tetap disebut. Pada hasil ekspor, baris kredit dipotong sehingga tampilan P dan Q menjadi identik. Catatan unduhan serta versi kerja ikut hilang. Seorang editor ingin menebak pembuat dari gambar akhir saja. Penilaian yang tepat ialah ....
+- **A.** Pertahankan kotak tengah yang memperlihatkan akar dan sediakan catatan sumber lengkap di kotak luar.
+- **B.** Gunakan kotak luar hanya untuk menamai akar, tanpa catatan sumber.
+- **C.** Anggap sumber di luar tampilan sudah terbaca walaupun tidak terlihat.
+- **D.** Ubah aturan bingkai menjadi lima kotak tanpa persetujuan.
 
-A. dua hasil identik membuktikan Arum dan Bela selalu orang yang sama
-B. belum dapat membedakan asal P atau Q dari hasil yang identik; perlu bukti sumber lain atau mengganti dengan bahan yang jejaknya jelas
-C. cukup beri nama baru pada ekspor agar tidak perlu menghubungkan pembuat awal
-D. pilih Arum karena huruf awal namanya lebih dahulu, lalu anggap itu hasil pemeriksaan
+**Kunci: A.** Tiga kotak tengah memuat batang, akar, tanah. Catatan sumber perlu dipertahankan pada keluaran yang terlihat. Satu kotak luar dapat menampung catatan yang benar sesuai ketentuan.
 
-**Kunci: B.** Pemotongan membuang satu-satunya pembeda yang tersedia pada model. Dua asal berbeda memberi hasil sama, jadi gambar akhir tidak dapat menentukan salah satunya. Izin memotong bukan izin mengarang kredit; mencari jejak lain atau menggunakan bahan lain yang jelas menjaga kebenaran catatan.
+## 88. Sulit — ID 43816
 
-## 89. Sulit
+Koleksi latihan mempunyai dua ilustrasi bentuk rekaan yang tampak persis sama, P buatan Arum dan Q buatan Bela. Ekspor tanpa kredit yang terlanjur dibuat tidak mempunyai catatan asal, versi kerja belum ditemukan, dan kedua ilustrasi cocok dengan bentuk yang terlihat. Apa keputusan paling tepat sebelum menerbitkan?
 
-Pada katalog rekaan, izin berlaku untuk berkas berkode, bukan sekadar judul. Judul dua gambar sama “Hujan”. Kartu H1 membolehkan cetak dan potongan; H2 membolehkan daring utuh saja. Berkas yang diunduh berkode H2, lalu dipotong untuk cetakan kelas. Sumber ditulis judul “Hujan” tanpa kode. Perbaikan yang benar ialah ....
+- **A.** Pasti Arum karena namanya lebih dahulu menurut abjad.
+- **B.** Belum dapat memastikan P atau Q dari bentuk saja. Telusuri catatan asal yang sah atau gunakan bahan lain dengan sumber jelas.
+- **C.** P dan Q pasti pembuat yang sama karena bentuk sama.
+- **D.** Gunakan salah satu nama berdasarkan ukuran tampilan tanpa bukti.
 
-A. tambahkan tulisan H1 pada kredit H2 tanpa mengganti bahan agar kartu pertama berlaku
-B. gunakan H1 yang telah dicocokkan dengan izinnya untuk kebutuhan cetak-potong, atau peroleh izin sesuai untuk H2; lengkapi jejak kode bahan yang benar-benar dipakai
-C. unggah cetakannya ke laman agar pemotongan H2 otomatis diizinkan
-D. pertahankan H2 karena judul sama membuat kedua izin selalu dapat saling ditukar
+**Kunci: B.** Dua asal berbeda memiliki hasil visual identik pada model. Tanpa keterangan tambahan, bentuk tidak mampu membedakan pembuat. Kredit perlu berdasarkan sumber yang dapat dipastikan.
 
-**Kunci: B.** Judul tidak membedakan dua objek yang izinnya berbeda. H2 saat ini tidak cocok dengan cetak serta potongan. Mengganti kredit saja memalsukan hubungan; bahan dan izin harus benar-benar cocok. H1 menyediakan pilihan yang sesuai jika digunakan dari sumber yang terverifikasi.
+## 89. Sulit — ID 43818
 
-## 90. Sulit
+Katalog rekaan memiliki dua gambar berjudul Hujan. H1 boleh dicetak dan disesuaikan dengan potongan; H2 hanya berizin daring utuh. Tim membutuhkan cetakan kelas dengan bentuk yang disesuaikan, tetapi bahan yang terpilih ternyata H2. Catatan hanya menyebut Hujan. Bagaimana memperbaikinya?
 
-Katalog izin rekaan mempunyai enam isian ya/tidak: P cetak ya/daring tidak; Q cetak tidak/daring ya; R cetak ya/daring ya. Audit memastikan tepat SATU isian salah salin. Dua aturan telah diperiksa terpisah: semua gambar yang boleh daring di koleksi ini juga boleh cetak; status izin daring Q dan R sama. Koreksi yang memenuhi seluruh bukti ialah ....
+- **A.** Anggap judul sama membuat izin H1 berlaku otomatis pada H2.
+- **B.** Gunakan H1 setelah mencocokkan berkas dan izin, atau peroleh izin sesuai untuk H2; pertahankan kode dan sumber yang tepat.
+- **C.** Gunakan H2 tanpa penyesuaian karena semua pemakaian kelas dianggap sama.
+- **D.** Cantumkan H1 pada catatan meskipun bahan yang dipakai tetap H2.
 
-A. Q pada kolom daring menjadi tidak; lima isian lain tetap
-B. P pada kolom cetak menjadi tidak; lima isian lain tetap
-C. Q pada kolom cetak menjadi ya; lima isian lain tetap
-D. R pada kolom daring menjadi tidak; lima isian lain tetap
+**Kunci: B.** Kode membedakan dua bahan yang memiliki judul sama. H2 belum memenuhi kebutuhan cetak dan penyesuaian. Bukti izin harus sesuai dengan bahan yang benar-benar digunakan.
 
-**Kunci: C.** Q yang tercatat daring ya tetapi cetak tidak menentang aturan daring juga cetak. Mengubah salah satunya mungkin mengatasi aturan pertama, tetapi mengubah daring Q menjadi tidak akan berbeda dari R yang tetap ya, melanggar aturan kedua. Karena hanya satu isian salah, koreksi cetak Q menjadi ya memenuhi kedua aturan tanpa perubahan lain. Mengubah R atau P tidak memperbaiki pertentangan pada Q.
+## 90. Sulit — ID 43820
 
-## 91. Sulit
+Tabel rekaan mencatat P cetak ya/daring tidak; Q cetak tidak/daring ya; R cetak ya/daring ya. Ada tepat satu isian keliru. Audit terpisah memastikan setiap gambar berizin daring juga berizin cetak, dan izin daring Q serta R sama. Apa pembetulannya?
 
-Satu poster harus terbaca pada dua keluaran. Model layar hanya menampilkan baris 1–5, sedangkan model cetak menampilkan 2–6. Baris 2–3 terisi petunjuk dan tidak boleh ditutup. Kredit perlu DUA baris berurutan; bagian lain tidak dapat dipindahkan. Kredit boleh ditempatkan pada baris kosong yang dipilih. Posisi yang membuat kredit utuh terlihat pada KEDUANYA ialah ....
+- **A.** Izin daring Q menjadi tidak; lima isian lain tetap.
+- **B.** Izin cetak P menjadi tidak; lima isian lain tetap.
+- **C.** Izin cetak Q menjadi ya; lima isian lainnya tetap.
+- **D.** Izin daring R menjadi tidak; lima isian lain tetap.
 
-A. baris 5–6
-B. baris 1–2
-C. baris 4–5
-D. baris 3–4
+**Kunci: C.** Q menentang aturan daring juga cetak. Mengubah daring Q ke tidak akan membedakannya dari R yang tetap ya. Mengubah cetak Q ke ya menyelesaikan pertentangan serta mempertahankan kesamaan daring, cukup satu perubahan.
 
-**Kunci: C.** Baris yang tampil di kedua keluaran ialah 2/3/4/5. Baris 2–3 sudah dipakai petunjuk, sehingga dua baris kosong berurutan yang tersedia adalah 4–5. Posisi 1–2 terpotong pada cetak dan menutup baris 2; 5–6 terpotong layar; 3–4 menutup petunjuk. Keterbacaan perlu dinilai terhadap dua keluaran sekaligus.
+## 91. Sulit — ID 43822
 
-## 92. Sulit
+Model layar menampilkan baris 1–5, sedangkan hasil cetak menampilkan 2–6. Baris 2 dan 3 sudah berisi petunjuk yang tidak boleh ditutupi. Kredit memerlukan dua baris berurutan pada tempat kosong. 
 
-Model gambar terdiri dari lima petak berurutan A/B/C/D/E. Dua tindakan rekaan tersedia: BALIK membalik urutan kiri–kanan; POTONG membuang dua petak paling kiri pada keadaan saat itu. Tim menjalankan masing-masing satu kali. Hasil akhir C/B/A, dan catatan perubahan harus menyebut urutan yang benar. Catatan yang cocok ialah ....
+![Ilustrasi soal](gambar/revisi-digital3-karya-091-v1.png)
 
+ Di baris mana perlu ditempatkan agar terbaca utuh pada kedua keluaran?
 
-![Ilustrasi soal](gambar/092-1.png)
+- **A.** 5–6.
+- **B.** 1–2.
+- **C.** 4–5.
+- **D.** 3–4.
 
+**Kunci: C.** Baris yang tersedia di kedua tampilan adalah 2 sampai 5. Baris 2 dan 3 sudah terisi, sehingga kredit harus memakai 4 dan 5. Pilihan lain terpotong atau bertumpuk dengan petunjuk.
 
+## 92. Sulit — ID 43824
 
-A. dibalik dahulu, lalu dua petak kiri dipotong; petak A tetap terbawa pada hasil
-B. dua petak kiri dipotong dahulu, baru dibalik; petak A tetap terbawa
-C. urutan kedua tindakan tidak berpengaruh karena keduanya selalu menghasilkan tiga petak yang sama
-D. dibalik dahulu lalu dipotong; hasilnya pasti E/D/C
 
-**Kunci: A.** BALIK mengubah A/B/C/D/E menjadi E/D/C/B/A. POTONG sesudahnya membuang E/D dan menyisakan C/B/A. Jika POTONG lebih dahulu, yang tersisa C/D/E lalu BALIK menjadi E/D/C, hasil berbeda. Jadi catatan urutan tidak boleh ditukar walau nama kedua tindakannya sama. Tindakan serta izin dalam soal merupakan model rekaan.
 
-## 93. Sulit
+![Ilustrasi soal](gambar/07-urutan-sunting.png)
 
-Papan sumber menyebut tiga karya awal A/B/C. Draf akhir memuat A, dua salinan A, dan gambar D yang berasal dari C setelah perubahan berizin. B sudah tidak ada. Aturan meminta hanya sumber yang masih dipakai beserta jejak turunan. Catatan yang tepat ialah ....
+ Lima kartu bentuk A/B/C/D/E mengalami dua tindakan yang telah diizinkan pada permainan: balik urutan dan potong dua petak paling kiri pada keadaan saat itu. Kedua tindakan dilakukan sekali. Hasil akhir C/B/A. Urutan mana harus ditulis pada catatan perubahan?
 
-A. A saja karena D bukan lagi memakai bahan C setelah diubah
-B. A/B/C tetap disebut dengan jumlah sama karena daftar tidak boleh mengikuti perubahan isi
-C. empat sumber baru karena tiga salinan A dan satu D selalu empat pencipta awal
-D. A untuk tiga pemakaian; C sebagai asal D dengan catatan perubahan; B tidak lagi dirujuk pada keluaran itu
+- **A.** Balik dahulu, kemudian potong dua petak paling kiri.
+- **B.** Potong dahulu, kemudian balik.
+- **C.** Urutan tidak memengaruhi hasil sehingga keduanya sama.
+- **D.** Balik dahulu, potong kemudian, tetapi hasilnya E/D/C.
 
-**Kunci: D.** B tidak lagi dipakai, tetapi C masih terbawa melalui D. Tiga pemakaian A tetap berasal dari satu karya awal. Pencatatan mengikuti hubungan bahan, bukan sekadar nama berkas yang terlihat atau daftar lama yang belum diperbarui.
+**Kunci: A.** Membalik memberi E/D/C/B/A, lalu mengeluarkan dua petak kiri menghasilkan C/B/A. Jika mengeluarkan dua petak lebih dulu, tersisa C/D/E dan pembalikan menghasilkan E/D/C. Urutan perubahan perlu dicatat tepat.
 
-## 94. Sulit
+## 93. Sulit — ID 43826
 
-Poster yang akan dibagikan memakai kode sumber K1/K2/K4; semua kunci lengkap harus ikut paket. Pilihan lembar kunci: A memuat K1/K3, biaya 2; B memuat K2/K4, biaya 2; C memuat K1/K2, biaya 2; D memuat K4, biaya 1. Setiap lembar utuh dan boleh dipadukan; biaya adalah langkah persiapan pada model. Paket pelengkap paling murah yang cukup ialah ....
+Koleksi awal berisi karya A, B, C. Dokumen akhir memuat A serta dua salinan A, dan D yang berasal dari C dengan penyuntingan berizin. B tidak lagi dipakai. Aturan meminta catatan sumber yang masih terdapat pada dokumen beserta jejak turunannya. Apa isi catatan akhir?
 
-A. A dan B, biaya 4 sebagai biaya paling murah
-B. A dan D, biaya 3
-C. C dan D, biaya 3
-D. B saja, biaya 2
+- **A.** A saja karena D sudah mengalami penyuntingan.
+- **B.** A/B/C selalu dicantumkan dengan jumlah sama tanpa melihat isi terakhir.
+- **C.** Empat sumber baru karena setiap objek merupakan pencipta awal berbeda.
+- **D.** A untuk tiga pemakaian; C sebagai asal D dengan keterangan perubahan; B tidak dirujuk pada keluaran itu.
 
-**Kunci: C.** C memberi K1/K2, D memberi K4, seluruh kode yang dipakai tercakup dengan biaya 3. A+B juga cukup tetapi 4. B kehilangan K1, A+D kehilangan K2. Tidak ada satu lembar mencakup ketiganya; pasangan biaya di bawah 3 tidak tersedia. K3 pada lembar A tidak menggantikan kode K2 yang diperlukan.
+**Kunci: D.** Pengulangan A tidak menambah asal baru. D masih membawa bahan C, maka sumber C serta perubahan perlu dicatat. B tidak terdapat dalam keluaran, sehingga daftar sumber keluaran tidak perlu merujuknya.
 
-## 95. Sulit
+## 94. Sulit — ID 43828
+
+Poster memuat tiga bahan dengan kode K1/K2/K4. Lembar A memuat catatan K1/K3 (dua langkah persiapan), B K2/K4 (dua), C K1/K2 (dua), D K4 (satu). Tim perlu melampirkan catatan lengkap ketiga kode yang dipakai. Lembar dipakai utuh. Paket termurah yang sah mana?
+
+- **A.** A dan B, empat langkah sebagai minimum.
+- **B.** A dan D, tiga langkah.
+- **C.** C dan D, tiga langkah.
+- **D.** B saja, dua langkah.
+
+**Kunci: C.** C menampung K1/K2, D menampung K4, total tiga. A+B juga mencakup ketiganya tetapi membutuhkan empat. A+D belum K2, B belum K1. Tidak ada lembar tunggal yang menyediakan seluruh catatan.
+
+## 95. Sulit — ID 43830
 
 Pembuat memberi dua pernyataan izin untuk koleksinya: “Semua gambar yang saya izinkan untuk daring juga saya izinkan dicetak” dan “Sebagian gambar cetak tidak saya izinkan daring.” Kartu rekaan dari pembuat yang sama memberi P daring, Q cetak tetapi daring belum disebut. Kesimpulan yang sah ialah ....
 
-A. P tidak boleh dicetak karena tidak ditulis dua kali pada kartu P
-B. P boleh dicetak; izin daring Q belum dapat dipastikan hanya dari izin cetaknya
-C. semua gambar cetak pasti dilarang daring karena ada sebagian yang tidak diizinkan
-D. Q pasti daring karena semua izin cetak berbalik menjadi daring
+- **A.** P tidak boleh dicetak karena tidak ditulis dua kali pada kartu P
+- **B.** P boleh dicetak; izin daring Q belum dapat dipastikan hanya dari izin cetaknya
+- **C.** semua gambar cetak pasti dilarang daring karena ada sebagian yang tidak diizinkan
+- **D.** Q pasti daring karena semua izin cetak berbalik menjadi daring
 
 **Kunci: B.** P masuk kelompok daring sehingga menurut pernyataan pertama juga boleh dicetak. Untuk Q, arah sebaliknya tidak diberikan; sebagian cetak di luar daring tidak membuktikan Q termasuk atau tidak termasuk bagian itu. Kata semua serta sebagian dan arah hubungan harus dijaga.
 
-## 96. Sulit
+## 96. Sulit — ID 43832
 
-Pemeriksa menemukan dua hasil ekspor poster. E1 lengkap gambar+petunjuk, tetapi kredit hilang; E2 lengkap gambar+kredit, tetapi petunjuk hilang. Sumber kerja menunjukkan kotak petunjuk dan kredit bertumpuk, sehingga setiap percobaan hanya salah satunya terlihat. Keduanya wajib utuh, ada ruang kosong yang cukup, dan urutan lapisan saja tidak memisahkan kotak. Tindakan yang menyelesaikan SEBAB masalah sekaligus menghasilkan satu keluaran lengkap ialah ....
+E1 dari poster menampilkan gambar serta petunjuk, tetapi tidak terlihat kredit. E2 menampilkan gambar serta kredit, tetapi petunjuk tertutup. Pada berkas kerja, kotak petunjuk dan kredit saling menutupi. Ruang kosong masih cukup, dan kedua bagian wajib terlihat. Apa tindakan yang menyelesaikan penyebab masalah?
 
-A. ubah nama E1 menjadi lengkap tanpa memindahkan kotak yang masih bertumpuk
-B. bergantian menaikkan lapisan petunjuk lalu kredit, dan anggap salah satu hasil otomatis memuat keduanya
-C. pisahkan kotak ke ruang yang cukup tanpa menutup bagian lain, periksa keduanya terlihat, lalu ekspor ulang
-D. kirim E1 sebagai pengganti E2 karena adanya petunjuk pasti membuat kredit ikut tersedia
+- **A.** Naikkan lapisan kredit saja sehingga menggantikan petunjuk pada tampilan.
+- **B.** Ubah nama E1 menjadi lengkap tanpa mengubah tata letak.
+- **C.** Pisahkan kotak petunjuk dan kredit, pastikan keduanya terbaca tanpa menutup isi lain, lalu ekspor ulang.
+- **D.** Gunakan E2 karena kredit yang terlihat memastikan petunjuk juga tersedia.
 
-**Kunci: C.** Dua ekspor menunjukkan kekurangan yang berbeda, sedangkan sumber menjelaskan penyebabnya: kotak saling menutup. Membalik lapisan hanya menukar bagian yang terlihat. Memisahkan kotak menggunakan ruang cukup memungkinkan gambar, petunjuk, dan kredit tampak pada satu ekspor. Perubahan nama tidak memperbaiki isi, dan dua berkas tidak otomatis menjadi satu keluaran lengkap.
+**Kunci: C.** Urutan lapisan hanya menentukan bagian mana terlihat ketika kotak bertumpuk. Pemisahan menggunakan ruang kosong memungkinkan gambar, petunjuk dan kredit tampak bersama pada satu keluaran.
 
-## 97. Sulit
+## 97. Sulit — ID 43834
 
-Tiga calon catatan asal tersimpan sesudah sudut sumber pada gambar dipotong: kartu P menyebut Arum dan objek tiga daun; Q menyebut Bela dan objek lima daun; R menyebut Caca dan objek tiga daun. Gambar akhir menampilkan tiga daun. Tidak ada daun terpotong, tetapi ada catatan terpercaya “pembuatnya bukan Caca”. Semua kartu menggambarkan bahan berbeda. Pemulihan sumber yang didukung ialah ....
+Tiga kartu catatan bahan rekaan: P oleh Arum mempunyai tiga bentuk daun; Q oleh Bela lima; R oleh Caca tiga. Sebuah ilustrasi yang belum tertaut ke catatan asal mempunyai tiga daun utuh. Log guru yang telah diperiksa memastikan pembuatnya bukan Caca. Bahan mana cocok?
 
-A. P, Arum; jumlah daun menyingkirkan Q dan catatan pembuat menyingkirkan R
-B. salah satu dari tiga kartu bebas dipilih karena semuanya mempunyai nama pembuat
-C. P atau R tetap tidak dapat dibedakan meskipun catatan bukan Caca telah dipastikan
-D. Q, Bela karena hilangnya sudut sumber berarti pasti dua daun ikut terpotong
+- **A.** P, karena jumlah tiga menyingkirkan Q dan log menyingkirkan R.
+- **B.** Q, karena setiap bentuk daun mungkin mewakili jumlah lima.
+- **C.** P atau R keduanya tetap mungkin meski log menyatakan bukan Caca.
+- **D.** R, karena memiliki jumlah sama tanpa perlu membaca log.
 
-**Kunci: A.** Tiga daun cocok dengan P atau R, belum Q yang lima. Bukti bukan Caca menyingkirkan R, sehingga tinggal P oleh Arum. Dua petunjuk diperlukan bersama; rupa saja belum cukup dan hilangnya sudut sumber tidak boleh diasumsikan mengubah jumlah daun yang telah dipastikan tetap.
+**Kunci: A.** Ciri visual tiga daun cocok dengan P/R. Log tambahan menolak Caca, pembuat R, sehingga hanya P oleh Arum memenuhi kedua bukti.
 
-## 98. Sulit
+## 98. Sulit — ID 43836
 
-Dalam model penerbitan, hanya karya dengan pemeriksaan isi I DAN pemeriksaan bahan B yang boleh dibagikan. Log Dira sudah I/B, Eko I saja, Fani B saja. Setelah itu berkas Dira diganti dengan versi baru yang isinya berubah tetapi bahan gambarnya persis sama. Aturan menyatakan I berlaku pada isi versi yang diperiksa; B tetap berlaku jika bahan sama. Karya yang siap dibagikan tanpa pemeriksaan tambahan ialah ....
+Model penerbitan meminta pemeriksaan isi I serta bahan gambar B sebelum berbagi. Dira mendapat I/B untuk draf lama, lalu mengganti isinya tanpa mengubah bahan gambar; I berlaku hanya untuk versi isi yang diperiksa. Eko hanya memiliki I, Fani hanya B. Mana yang sudah siap tanpa pemeriksaan tambahan?
 
-A. Dira karena pernah memperoleh dua tanda pada versi apa pun
-B. belum ada; Dira perlu I untuk isi baru, Eko perlu B, Fani perlu I
-C. Dira dan Eko karena pemeriksaan isi selalu menggantikan pemeriksaan bahan
-D. Fani karena bahan berizin menjamin seluruh kalimat sudah benar
+- **A.** Dira saja karena tanda I/B pada draf lama selalu berlaku.
+- **B.** Belum ada: Dira perlu I untuk versi baru, Eko perlu B, Fani perlu I.
+- **C.** Dira dan Eko karena I mencakup semua bahan gambar.
+- **D.** Fani karena gambar berizin membuktikan seluruh isi benar.
 
-**Kunci: B.** Dua pemeriksaan mempunyai cakupan berbeda. Pergantian isi Dira membuat I lama tidak cukup bagi versi baru, sementara B tetap sesuai pada model. Eko serta Fani masing-masing masih kurang satu pemeriksaan. Tidak ada yang kini memenuhi kedua syarat untuk berkas yang akan dibagikan.
+**Kunci: B.** Perubahan isi Dira memerlukan pemeriksaan isi baru, tetapi B tetap sesuai karena bahannya sama. Eko dan Fani masing-masing masih kekurangan satu pemeriksaan. Semua memerlukan kedua tanda yang berlaku.
 
-## 99. Sulit
+## 99. Sulit — ID 43838
 
-Buku kelas memuat enam gambar awal. Aturan kredit latihan meminta satu entri untuk tiap pencipta berbeda, tetapi setiap gambar tetap harus menunjuk entri yang tepat. Lima gambar diketahui: dua buatan Arum, dua Bela, satu Caca. Gambar keenam pasti buatan salah satu dari ketiga orang itu, tetapi belum diketahui yang mana. Pernyataan yang tepat ialah ....
+Buku kelas memakai enam gambar awal. Ketentuan meminta satu entri setiap pembuat berbeda serta penunjuk dari tiap gambar ke entri yang benar. Lima gambar dikenal: dua Arum, dua Bela, satu Caca. Gambar keenam dipastikan berasal dari salah satu dari ketiganya, tetapi belum diketahui siapa. Apa yang dapat ditetapkan?
 
-A. perlu empat entri karena gambar yang belum terpasang pasti mempunyai pencipta baru
-B. jumlah entri tetap tiga, tetapi penunjuk sumber gambar keenam belum dapat ditentukan; tiga nama lengkap saja belum membuat pasangan itu benar
-C. cukup pilih salah satu dari tiga nama secara acak karena jumlah entri sudah benar
-D. tidak satu pun gambar boleh mempunyai sumber karena satu pasangan belum diketahui
+- **A.** Empat entri wajib karena pembuat keenam selalu orang baru.
+- **B.** Tiga entri tetap cukup, tetapi gambar keenam belum dapat dipasangkan ke sumbernya.
+- **C.** Tiga entri berarti gambar keenam boleh dipasangkan secara acak.
+- **D.** Kelima gambar lain kehilangan sumber karena gambar keenam belum jelas.
 
-**Kunci: B.** Syarat menyebut pencipta keenam termasuk Arum/Bela/Caca, jadi tidak menambah pencipta berbeda. Namun itu tidak memberi siapa tepatnya. Kelengkapan jumlah entri dan ketepatan penghubung tiap gambar merupakan dua masalah; jejak lima gambar yang sudah jelas dapat dipertahankan sambil menelusuri yang keenam.
+**Kunci: B.** Pembuat keenam termasuk salah satu dari tiga nama sehingga tidak menambah jumlah pembuat. Namun jumlah yang benar tidak menggantikan identifikasi pembuat gambar tertentu. Lima pasangan yang sudah jelas tetap dapat dipertahankan.
 
-## 100. Sulit
+## 100. Sulit — ID 43840
 
-Pada model editor, X memuat isi terbaru dari sumber tetapi sekaligus mengganti kredit dengan catatan lama yang masih salah. Y memperbaiki seluruh kredit pada tampilan saat itu, tanpa memperbarui isi. E mengekspor tampilan menjadi gambar tetap. Awalnya isi masih lama dan kredit salah. Setiap tindakan satu langkah, boleh diulang. Target kiriman harus berisi isi terbaru DAN kredit benar. Rencana paling sedikit yang memenuhi ialah ....
+Pada model editor, X mengambil isi terbaru dari sumber sekaligus mengembalikan kredit ke catatan lama yang salah. Y membetulkan kredit pada tampilan saat ini tanpa mengubah isi. E menghasilkan satu salinan tetap dari tampilan. Awal isi lama dan kredit salah. Tiap tindakan satu langkah. Urutan minimum agar salinan yang dibagikan memuat isi terbaru dan kredit benar ialah ...
 
-A. Y, lalu X, lalu E: tiga langkah
-B. X, lalu Y, lalu E: tiga langkah
-C. X, lalu E, lalu Y: tiga langkah
-D. Y, lalu E: dua langkah
+- **A.** Y, X, E; tiga langkah.
+- **B.** X, Y, E; tiga langkah.
+- **C.** X, E, Y; tiga langkah.
+- **D.** Y, E; dua langkah.
 
-**Kunci: B.** Isi terbaru memerlukan X, kredit yang benar memerlukan Y setelah X karena X menimpa kredit dengan catatan salah lagi. Ekspor harus sesudah keduanya agar gambar kiriman memuat dua perbaikan. Jadi X/Y/E cukup dengan 3 langkah dan masing-masing diperlukan. Y/X/E membawa kredit salah; X/E/Y memperbaiki tampilan setelah gambar telanjur dibuat; Y/E belum memperbarui isi. Model ini membedakan isi, kredit, dan keluaran tetap.
+**Kunci: B.** X diperlukan untuk isi terbaru. Karena X menimpa kredit, Y harus sesudahnya. E harus dilakukan terakhir agar salinan memuat kedua perbaikan. Tiga tindakan itu diperlukan dan cukup.

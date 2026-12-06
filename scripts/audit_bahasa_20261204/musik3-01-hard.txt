@@ -1,0 +1,40 @@
+61|2|Drum beats {1,4,7,10} intersect even beats at 4 and10, exactly two simultaneous.
+62|13|Each B-D-B cycle gives two sounds; four cycles give8 through beat12, ninth at beat13.
+63|14 ketukan|Three four-beat motifs use12, exactly two between-motif pauses give14.
+64|0|A fills odd beats1,3,5,7; shifted B fills2,4,6,8; union all eight.
+65|rendah–sedang–tinggi–rendah, total lima ketukan|Reverse L H M L to L M H L, duration four notes with last two beats=5.
+66|A–B–C–D|B immediately follows A, C follows A, D last; enumeration yields ABCD.
+67|diam–bunyi–diam–bunyi; bunyi–bunyi–bunyi–bunyi|Rest1,3 are separated, pattern has six sound positions, first rest, block ends4,8 sound.
+68|A bersama D, lalu B, lalu C; empat ketukan|A=D as lowest, then B then C; pair held two and next each one, total4.
+69|enam kali|Three first cycles one ketuk each and fourth three ketuk after replacing rests, sum6.
+70|6|Onsets at1,2,3,5,6,7; beats4 and8 continue earlier notes, not new onset.
+71|3, 4, 7, dan 8|A already occupies1,2,5,6, complement four beats at3,4,7,8.
+72|12 ketukan dan 7 awal bunyi|Three durations4 each yield12; onsets P1 Q2 R4 yield7.
+73|1, 2, 3, dan 5|Circular shift sends1→2,2→3,4→5,6→1, sorted1,2,3,5.
+74|enam|Union one round {1,4} and {2,4} size3; two rounds yield6 distinct occupied beats.
+75|B naik dua kali lalu turun; C turun dua kali lalu tetap|B L M H L gives +,+,−; C H M L L gives −,−,0.
+76|3|Interior pairs from2–5 nonadjacent: (2,4),(2,5),(3,5), three.
+77|rendah–rendah–tinggi–tinggi|L L H H has equal pairs first and last, unequal middle; correct endpoints.
+78|9|Four-cycle attacks1,5,9; three-cycle attacks1,3,4,6,7,9; second shared9.
+79|3 dan 10; delapan awal bunyi|Long begins third beat of first motif, second begins8 hence long10; four onsets each gives8.
+80|hapus A pada 3 dan B pada 6; D mengisi 3 dan 6|At least two deletions from initial all filled; 3 &6 have no C, delete their single existing sound.
+81|sedang–tinggi–sedang–rendah|Start M, increase H, return M, lower L; all required relative relations hold.
+82|3 dan 4|A sounds1,2,4 and B1,2,3; symmetric difference {3,4}.
+83|2 dan 5|Rest1, held onset2 through3, rest4, held onset5 through6; starts2 and5.
+84|B–C–A|Among choices BCA places B before A, C not last and A not first.
+85|7|After two initial rests, ten beats contain three full BBD cycles and one B, 6+1=7.
+86|keduanya 11 ketukan; Rina 9 awal bunyi dan Sari 3|Three times 3 beats plus two gaps=11; Rina three ×3 onsets, Sari one ×3.
+87|3 dan 6|Reversal on eight positions maps p→9−p, so rest3 maps6 and rest6 maps3.
+88|rendah–tinggi–sedang–tinggi|L H M H increases then decreases then increases, middle distinct and initial strictly lowest.
+89|2|Target accents {1,5,9}; extra4 and12 each require deletion, at least two edits.
+90|Raka memindahkan satu ketukan tahan dari bunyi terakhir ke pertama; Sari menukar dua bagian terakhir|Raka durations1,1,2 need 2,1,1; Sari already2,1,1 but order sound/rest reversed.
+91|diam satu ketukan di posisi ketiga|Replacing removed third note with one rest maintains time five and leaves later notes at4,5.
+92|1|A sounds odd {1,3,5}; B silent {1,4}; intersection exactly1.
+93|3 awal bunyi dan 6 ketukan diam|One onset held two and two silent per four-beat motif; three rounds gives3 onset,6 silent.
+94|dua motif B, tetap lembut|A4×2=8 seconds; B4×1=4, twice fits; dynamics independent.
+95|5|First four beats two held notes, second four one rest and three one-beat notes; five onsets.
+96|tambahkan diam satu ketukan di antara dua motif; urutan panjang-pendek tetap berbeda|A total7 with middle rest, B total6 with none; same middle rest fixes duration but B1,2 differs A2,1.
+97|sediakan sembilan ketukan; nada akhir tiap motif tetap dua ketukan|End note4−1−1=2 each, two motifs8 plus one pause9; preserve all durations.
+98|beri setiap diam satu hitungan sesuai letaknya, lalu tunggu tanda akhir setelah hitungan delapan|Rests occupy beat positions just like notes; count them in original positions, total eight unchanged.
+99|rendah–sedang–tinggi–sedang–rendah|Palindrome endpoints low and inner pair medium, center high; reverse equality all matches.
+100|tepuk pada 3 dan 6|Only 3 is one selected beat between2/5 and6 between5/8, no other claps or overlaps in choice.

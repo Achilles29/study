@@ -1,1111 +1,1118 @@
-# Bukti grafik dan penjelasan ilmiah — kelas 4 SD
+# Bukti grafik dan penjelasan ilmiah — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 30 ID telah diperiksa melalui paket sumber sebelumnya dan 70 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
 
-Untuk mencatat hasil hitungan, satu turus disepakati mewakili satu benda. Lima benda perlu diwakili oleh ....
+## 1. Mudah — ID 37884
 
-A. turus sebanyak warna benda, bukan banyak bendanya
-B. lima turus, meskipun ditata menjadi satu kelompok
-C. satu turus karena semuanya satu kelompok benda
-D. sepuluh turus karena tiap benda dilihat dua anak
+Pada kartu hitungan, satu garis turus mewakili satu kancing. Lima kancing harus dicatat sebagai berapa garis?
 
-**Kunci: B.** Aturannya satu tanda per benda. Pengelompokan tanda tidak mengubah jumlah benda yang diwakili, dan banyak pengamat bukan banyak benda.
+- **A.** 1 garis
+- **B.** 5 garis
+- **C.** 4 garis
+- **D.** 10 garis
 
-## 2. Mudah
+**Kunci: B.** Setiap kancing diwakili tepat satu garis, sehingga jumlah garis sama dengan jumlah kancing.
+
+## 2. Mudah — ID 37886
 
 Dua pita sama panjang ditempel sambung tanpa tumpang tindih dan tanpa celah. Panjang gabungannya sama dengan ....
 
-A. panjang satu pita saja
-B. jumlah panjang kedua pita
-C. jumlah ujung pita tanpa melihat panjang
-D. selisih panjang kedua pita
+- **A.** panjang satu pita saja
+- **B.** jumlah panjang kedua pita
+- **C.** jumlah ujung pita tanpa melihat panjang
+- **D.** selisih panjang kedua pita
 
 **Kunci: B.** Sambungan tanpa celah atau tumpang tindih menempatkan panjang kedua bagian berurutan. Karena tidak ada bagian yang dihitung dua kali, panjangnya dijumlahkan.
 
-## 3. Mudah
+## 3. Mudah — ID 37888
 
-Sekelompok murid ingin menyelidiki kecepatan tetesan, bukan kesukaan teman. Pertanyaan yang paling langsung menghasilkan catatan hitungan ialah ....
+Sebuah video kegiatan memperlihatkan tetesan air selama satu menit. Pertanyaan mana dapat dijawab hanya dengan menghitung tetesan dalam video?
 
-A. Nama apa yang paling indah untuk tetesan?
-B. Berapa tetes masuk ke wadah selama satu menit?
-C. Siapa yang paling menyukai wadah ini?
-D. Apakah semua teman menyukai warna air yang sama?
+- **A.** Berapa suhu air itu?
+- **B.** Berapa tetes air jatuh selama satu menit?
+- **C.** Berapa volume setiap tetes?
+- **D.** Berapa massa wadah kosong?
 
-**Kunci: B.** Batas satu menit dan jumlah tetes memberi data yang dapat dihitung. Pertanyaan lain membahas kesukaan atau penamaan, bukan banyak tetesan dalam waktu tertentu.
+**Kunci: B.** Jumlah tetesan dapat dihitung dari video. Suhu, volume tiap tetes, dan massa wadah memerlukan informasi lain.
 
-## 4. Mudah
+## 4. Mudah — ID 37890
 
-Catatan “08.00, wadah P, 60 mL” memuat ....
+Pada lembar pengamatan wadah bertanda P tertulis 08.00, P, 60 mL. Apa yang dinyatakan ketiga bagian itu?
 
-A. nama pengamat, tinggi badan, dan umur
-B. dua volume serta satu hasil penimbangan
-C. waktu, identitas wadah, dan volume
-D. waktu, massa wadah, dan panjang
+- **A.** Massa, waktu, panjang
+- **B.** Volume, kode wadah, suhu
+- **C.** Waktu, kode wadah, volume
+- **D.** Waktu, suhu, massa
 
-**Kunci: C.** 08.00 menyatakan waktu, P mengidentifikasi wadah, 60 mL menyatakan volume. Tiga unsur itu mempunyai fungsi berbeda dalam laporan.
+**Kunci: C.** 08.00 menunjukkan waktu, P adalah kode wadah, dan mL satuan volume.
 
-## 5. Mudah
+## 5. Mudah — ID 37892
 
-Pada model pengukuran dengan balok satuan, setiap balok sama panjang. Agar banyak balok benar-benar mewakili panjang bagian yang diukur, balok perlu disusun ....
+Sebuah garis hendak diukur menggunakan keping satuan yang semuanya sama panjang. Bagaimana keping diletakkan?
 
-A. berjarak agar jumlahnya lebih sedikit
-B. di sekitar benda tanpa mengikuti panjangnya
-C. rapat berurutan tanpa celah dan tanpa bertumpuk sepanjang bagian yang diukur
-D. bertumpuk agar tampak lebih tebal
+- **A.** Bertumpuk di tengah garis
+- **B.** Berjarak bebas sepanjang garis
+- **C.** Berurutan sepanjang garis tanpa celah atau tumpang tindih
+- **D.** Sebagian di luar garis lalu dihitung seluruhnya
 
-**Kunci: C.** Balok satuan mewakili bagian-bagian panjang. Celah memasukkan ruang yang bukan balok, sedangkan tumpang tindih menghitung sebagian panjang lebih dari sekali.
+**Kunci: C.** Satu keping mewakili satu selang panjang. Selang harus menutupi garis tepat sekali agar hasilnya benar.
 
-## 6. Mudah
+## 6. Mudah — ID 37894
 
 Garis cairan pada alat ukur perlu dibaca dari arah yang sesuai petunjuk, dengan mata setinggi bagian yang dibaca. Tujuannya ialah ....
 
-A. menambah garis satuan baru pada alat
-B. mengubah volume cairan tanpa menyentuh wadah
-C. mengurangi kekeliruan karena arah melihat
-D. memastikan semua cairan mempunyai warna sama
+- **A.** menambah garis satuan baru pada alat
+- **B.** mengubah volume cairan tanpa menyentuh wadah
+- **C.** mengurangi kekeliruan karena arah melihat
+- **D.** memastikan semua cairan mempunyai warna sama
 
 **Kunci: C.** Arah pandang dapat membuat letak terhadap skala tampak berbeda. Posisi baca yang sesuai membantu membaca angka; ia tidak mengubah isi wadah.
 
-## 7. Mudah
+## 7. Mudah — ID 37896
 
 Dua hasil “20 detik” dan “20 gram” sama-sama mempunyai angka 20. Mengapa tidak boleh disebut lama yang sama?
 
-A. huruf satuan tidak berpengaruh pada arti angka
-B. detik menyatakan massa sedangkan gram waktu
-C. setiap angka sama selalu mempunyai arti sama
-D. gram menyatakan massa, bukan waktu
+- **A.** huruf satuan tidak berpengaruh pada arti angka
+- **B.** detik menyatakan massa sedangkan gram waktu
+- **C.** setiap angka sama selalu mempunyai arti sama
+- **D.** gram menyatakan massa, bukan waktu
 
 **Kunci: D.** Besaran serta satuan perlu dibaca bersama angka. Hanya 20 detik yang menyatakan lama; 20 gram tidak dapat dibandingkan langsung sebagai waktu.
 
-## 8. Mudah
+## 8. Mudah — ID 37898
 
-Guru meminta foto benda sebelum dan sesudah kegiatan. Agar pasangan fotonya dapat dikenali, yang membantu ialah ....
+Empat benda difoto sebelum dan setelah pengamatan. Apa yang membantu pembaca memasangkan dua foto dari benda yang sama?
 
-A. memilih foto paling terang meskipun bendanya berbeda
-B. kode benda dan waktu foto yang jelas
-C. memakai nama file sama untuk seluruh benda
-D. menghapus semua latar serta label tanpa catatan
+- **A.** Jumlah warna pada foto
+- **B.** Kode benda dan waktu foto
+- **C.** Ukuran berkas foto saja
+- **D.** Nama aplikasi kamera
 
-**Kunci: B.** Kode serta waktu membantu memasangkan benda yang sama pada dua keadaan. Kualitas foto tetap penting, tetapi bukan pengganti identitas dan urutannya.
+**Kunci: B.** Kode mengenali objek, sedangkan waktu membedakan keadaan sebelum dan setelah pengamatan.
 
-## 9. Mudah
+## 9. Mudah — ID 37900
 
 Rencana percobaan perlu dapat diikuti kelompok lain. Informasi yang paling membantu ialah ....
 
-A. daftar alat tanpa langkah dan ukuran yang akan dicatat
-B. alat, bahan, langkah, dan cara menentukan hasil yang diamati
-C. hasil yang diinginkan tanpa menjelaskan cara menentukannya
-D. kesimpulan akhir tanpa informasi bahan atau perlakuan
+- **A.** daftar alat tanpa langkah dan ukuran yang akan dicatat
+- **B.** alat, bahan, langkah, dan cara menentukan hasil yang diamati
+- **C.** hasil yang diinginkan tanpa menjelaskan cara menentukannya
+- **D.** kesimpulan akhir tanpa informasi bahan atau perlakuan
 
 **Kunci: B.** Rencana yang jelas memberi acuan pelaksanaan serta pembacaan hasil. Menulis hasil yang diinginkan belum menjelaskan bagaimana penyelidikan dilakukan.
 
-## 10. Mudah
+## 10. Mudah — ID 75440
 
-Kalimat “air dalam wadah berkurang lima unit” merupakan hasil pengamatan jika ....
+Pada catatan awal wadah terdapat 17 unit air, kemudian tercatat 12 unit. Kalimat mana langsung didukung angka itu?
 
-A. didukung ukuran awal dan akhir yang dicatat
-B. ditulis dengan huruf besar
-C. muncul pada gambar hiasan
-D. hanya disukai pengamat
+- **A.** Isi air yang tercatat berkurang lima unit.
+- **B.** Semua air yang hilang pasti menguap.
+- **C.** Isi air tidak berubah.
+- **D.** Wadah pasti bocor lima unit.
 
-**Kunci: A.** Data ukuran menjadi dasar klaim perubahan. Gaya tulisan atau selera tidak menggantikan pengukuran.
+**Kunci: A.** Selisih kedua pengukuran adalah 17−12=5. Penyebab pengurangan belum ditentukan oleh dua angka itu saja.
 
-## 11. Mudah
+## 11. Mudah — ID 75442
 
-Kalimat “mungkin karena menguap” berbeda dari angka hasil ukur karena ....
+Sebuah laporan menulis “Air berkurang 5 unit; mungkin sebagian menguap.” Bagian mana menyatakan dugaan penjelasan, bukan hasil ukur?
 
-A. tidak boleh dibahas dalam sains
-B. merupakan penjelasan yang perlu diuji
-C. pasti salah
-D. sudah pasti hasil pengamatan langsung
+- **A.** Air berkurang 5 unit.
+- **B.** Mungkin sebagian menguap.
+- **C.** Angka 5 unit merupakan hasil ukur.
+- **D.** Jumlah awal yang tercatat pada alat.
 
-**Kunci: B.** Dugaan penjelasan berguna tetapi statusnya dibedakan dari apa yang diukur. Bukti tambahan menilai kecocokannya.
+**Kunci: B.** Kata mungkin memperkenalkan penjelasan tentang penyebab. Angka perubahan dapat diukur, sedangkan sebab memerlukan bukti tambahan.
 
-## 12. Mudah
+## 12. Mudah — ID 75444
 
-Grafik perlu judul agar ....
+Grafik menunjukkan jumlah bibit pada kebun sekolah setiap Senin selama empat minggu. Judul mana paling menjelaskan isi grafik?
 
-A. sumber tidak dibutuhkan
-B. angka otomatis benar
-C. pembaca mengetahui apa yang ditampilkan
-D. semua kategori wajib sama
+- **A.** Grafik yang paling menarik.
+- **B.** Jumlah seluruh tanaman di dunia.
+- **C.** Jumlah bibit kebun sekolah pada empat Senin.
+- **D.** Perubahan suhu harian selama lima tahun.
 
-**Kunci: C.** Judul memberi konteks variabel dan cakupan. Kebenaran angka serta sumber tetap diperiksa.
+**Kunci: C.** Judul yang sesuai menyebut variabel jumlah bibit, lokasi, dan rentang pengamatan empat Senin.
 
-## 13. Mudah
+## 13. Mudah — ID 75446
 
-Satuan pada sumbu grafik menjelaskan ....
+Sumbu mendatar grafik diberi tulisan “Waktu (menit)”. Apa arti angka 6 pada sumbu tersebut?
 
-A. nilai kesopanan
-B. besaran yang diwakili angka
-C. asal warna kertas
-D. nama semua peneliti
+- **A.** Enam sentimeter panjang.
+- **B.** Waktu enam menit.
+- **C.** Enam gram massa.
+- **D.** Enam jenis bahan.
 
-**Kunci: B.** Angka tanpa satuan dapat disalahartikan. Satuan membantu membedakan panjang, waktu, jumlah dan ukuran lain.
+**Kunci: B.** Satuan menit menjelaskan bahwa sumbu tersebut mengukur waktu, bukan panjang, massa, atau jumlah jenis.
 
-## 14. Mudah
+## 14. Mudah — ID 75448
 
-Satu titik data yang belum diamati sebaiknya ....
+Data suhu untuk Senin dan Rabu tersedia. Selasa tidak diukur karena alat tidak digunakan. Apa yang sebaiknya ditulis pada kolom Selasa?
 
-A. diisi nol pasti
-B. diisi sesuai dugaan
-C. dihapus tanpa keterangan
-D. diberi status belum ada data
+- **A.** 0°C pasti.
+- **B.** Angka yang sama dengan Senin.
+- **C.** Angka tengah antara Senin dan Rabu sebagai hasil pengukuran.
+- **D.** Belum ada hasil ukur.
 
-**Kunci: D.** Ketiadaan hasil berbeda dari pengamatan bernilai nol. Statusnya dijaga agar pola tidak dikarang.
+**Kunci: D.** Tidak adanya pengukuran bukan bukti suhu nol atau nilai tertentu. Jika dibuat perkiraan, statusnya harus dibedakan dari hasil ukur.
 
-## 15. Mudah
+## 15. Mudah — ID 75450
 
-Klaim ilmiah yang dapat ditinjau perlu ....
+Mila menyatakan bahwa es pada tempat P mencair lebih dahulu daripada di Q. Bukti mana paling langsung mendukung perbandingan waktu itu?
 
-A. nama pengusul terkenal saja
-B. bukti relevan dan hubungan alasan yang jelas
-C. banyak pujian saja
-D. warna paling cerah
+- **A.** Warna wadah P lebih menarik.
+- **B.** Catatan waktu es mencair di P dan Q pada pengujian sebanding.
+- **C.** Nama kelompok P lebih panjang.
+- **D.** Jumlah penonton yang menyukai P.
 
-**Kunci: B.** Bukti harus berhubungan dengan klaim. Ketepatan tidak ditentukan popularitas atau tampilan.
+**Kunci: B.** Klaim tentang lebih dahulu memerlukan catatan waktu kedua kondisi. Tampilan wadah dan popularitas bukan bukti langsung.
 
-## 16. Mudah
+## 16. Mudah — ID 75452
 
-Data yang berbeda dari dugaan awal sebaiknya ....
+Dugaan awal menyebut panjang benda model akan bertambah tiga petak. Catatan yang diperiksa menunjukkan bertambah dua petak. Sikap apa yang tepat?
 
-A. disembunyikan dari guru
-B. dibuang otomatis
-C. tetap dicatat jika sah dan dipakai meninjau dugaan
-D. diubah supaya cocok
+- **A.** Ganti hasil menjadi tiga agar sama dengan dugaan.
+- **B.** Hapus semua catatan dan tulis dugaan saja.
+- **C.** Pertahankan hasil dua petak; tinjau dugaan dan metode.
+- **D.** Nyatakan hasil tidak ada karena dugaan berbeda.
 
-**Kunci: C.** Kejujuran data penting bagi penjelasan. Revisi dugaan lebih tepat daripada memalsukan hasil.
+**Kunci: C.** Bukti yang sah tidak disesuaikan dengan harapan. Dugaan dapat ditinjau atau diperbaiki setelah melihat hasil.
 
-## 17. Mudah
+## 17. Mudah — ID 75454
 
-Dua hipotesis sama-sama cocok satu hasil. Artinya ....
+Kertas yang diuji mengering lebih cepat pada tempat yang lebih hangat sekaligus berangin. Dugaan tentang suhu dan dugaan tentang angin sama-sama mungkin. Apa arti hasil awal itu?
 
-A. keduanya pasti benar selamanya
-B. tidak ada informasi sama sekali
-C. keduanya pasti salah
-D. hasil itu belum membedakan keduanya
+- **A.** Pasti hanya suhu yang berpengaruh.
+- **B.** Pasti hanya angin yang berpengaruh.
+- **C.** Tidak ada perubahan jarak atau waktu yang tercatat.
+- **D.** Belum dapat memisahkan pengaruh suhu dan angin.
 
-**Kunci: D.** Satu bukti dapat cocok lebih dari satu penjelasan. Perlu pengamatan pembeda, tanpa menghapus informasi awal.
+**Kunci: D.** Dua kondisi berubah bersama. Hasil berguna tetapi perlu pembanding terarah untuk mengetahui hubungan masing-masing faktor.
 
-## 18. Mudah
+## 18. Mudah — ID 75456
 
-Membandingkan panjang 10 cm dengan waktu 10 detik sebagai ukuran sama ....
+Dua angka pada tabel sama-sama 12. Satu merupakan panjang 12 cm, satu lagi waktu 12 detik. Bolehkah keduanya dijumlah sebagai total panjang?
 
-A. tepat bila warna sama
-B. membuat keduanya menjadi jumlah benda
-C. tidak tepat karena besarannya berbeda
-D. tepat karena angkanya sama
+- **A.** Boleh menjadi 24 cm karena angkanya sama.
+- **B.** Boleh menjadi 24 detik karena keduanya memiliki satuan.
+- **C.** Tidak, karena panjang dan waktu berbeda besaran.
+- **D.** Boleh jika keduanya ditulis pada satu tabel.
 
-**Kunci: C.** Angka sama tidak menyamakan makna atau satuan. Operasi serta perbandingan mengikuti jenis ukuran.
+**Kunci: C.** Operasi penjumlahan memerlukan besaran yang sejenis. Panjang dan durasi tidak dapat langsung dijumlahkan menjadi panjang.
 
-## 19. Mudah
+## 19. Mudah — ID 75458
 
-Sumber data dicatat agar ....
+Kelompok menyalin data hujan dari papan catatan guru. Mengapa tanggal, tempat dan asal catatan ikut dituliskan?
 
-A. semua sumber otomatis benar
-B. pengamat boleh mengarang
-C. orang lain dapat menelusuri asal serta konteksnya
-D. hasil tidak perlu dihitung
+- **A.** Agar semua angka otomatis benar tanpa pemeriksaan.
+- **B.** Agar data dapat diubah tanpa mengetahui asalnya.
+- **C.** Agar pembaca dapat menelusuri data dan memahami cakupannya.
+- **D.** Agar tanggal menggantikan seluruh nilai hujan.
 
-**Kunci: C.** Penelusuran mendukung pemeriksaan, tetapi kecocokan dan mutu sumber tetap dinilai.
+**Kunci: C.** Identitas sumber, waktu dan lokasi membantu menilai apakah data sesuai dengan pertanyaan yang sedang dijawab.
 
-## 20. Mudah
+## 20. Mudah — ID 75460
 
-Grafik batang paling tinggi menunjukkan jumlah terbesar hanya jika ....
+Dua grafik berbeda skala menampilkan hasil pengamatan. Batang grafik pertama tampak lebih tinggi di kertas. Apa yang perlu dibaca sebelum menyebut nilainya lebih besar?
 
-A. batang selalu gambar nyata
-B. judul paling pendek
-C. skala serta ukuran yang dibandingkan sesuai
-D. semua warna berbeda
+- **A.** Warna batang yang paling cerah.
+- **B.** Jumlah kertas yang dipakai.
+- **C.** Nilai setiap batang menurut skala dan satuannya.
+- **D.** Ukuran judul grafik.
 
-**Kunci: C.** Tinggi perlu diterjemahkan melalui skala. Grafik berskala berbeda tidak langsung dibandingkan dari panjang gambar.
+**Kunci: C.** Panjang batang hanya bermakna melalui skala. Skala berbeda dapat membuat batang yang pendek mewakili nilai lebih besar.
 
-## 21. Mudah
+## 21. Mudah — ID 75462
 
-Kesimpulan “pada tiga ulangan ini” membantu ....
+Pada tiga ulangan model, bahan A menyerap lebih banyak daripada B. Mengapa laporan menulis “dalam tiga ulangan ini”?
 
-A. menghapus jumlah ulangan
-B. menentukan semua penyebab
-C. membuktikan semua ulangan mendatang sama
-D. membatasi cakupan klaim pada bukti yang ada
+- **A.** Supaya bahan A dianggap selalu unggul di seluruh keadaan.
+- **B.** Supaya tiga ulangan dihitung menjadi satu.
+- **C.** Supaya angka pengamatan tidak perlu dicantumkan.
+- **D.** Supaya klaim terbatas pada bukti yang telah diperoleh.
 
-**Kunci: D.** Batas laporan menjaga hasil tidak diperluas menjadi aturan universal tanpa bukti tambahan.
+**Kunci: D.** Keterangan cakupan membatasi kesimpulan pada tiga ulangan tersebut. Generalisasi ke keadaan lain membutuhkan bukti tambahan.
 
-## 22. Mudah
+## 22. Mudah — ID 75464
 
-Catatan langkah percobaan mendukung penjelasan karena ....
+Dua catatan memberikan angka berbeda untuk panjang benda. Catatan pertama juga menyebut alat ukur dan titik awal, catatan kedua tidak. Mengapa catatan metode berguna?
 
-A. menyamakan semua bahan
-B. mengubah dugaan menjadi pasti tanpa uji
-C. menjamin tidak ada kesalahan apa pun
-D. menunjukkan bagaimana data diperoleh
+- **A.** Membuktikan angka pertama selalu benar tanpa pemeriksaan.
+- **B.** Menyamakan semua benda yang diukur.
+- **C.** Menghapus kebutuhan mencatat panjang.
+- **D.** Memungkinkan pembaca memeriksa cara angka pertama diperoleh.
 
-**Kunci: D.** Metode membantu menilai relevansi dan keterbandingan. Kelengkapan catatan tidak otomatis menjamin semua langkah bebas kesalahan.
+**Kunci: D.** Alat, acuan, dan langkah membantu menelusuri hasil dan kemungkinan perbedaan. Rincian metode bukan jaminan mutlak ketepatan.
 
-## 23. Mudah
+## 23. Mudah — ID 75466
 
-Satu foto akhir tanaman belum menunjukkan ....
+Foto akhir dua tanaman menunjukkan P lebih tinggi daripada Q. Apa informasi yang masih diperlukan untuk menentukan tanaman mana bertambah tinggi lebih banyak?
 
-A. berapa pertambahannya tanpa informasi awal
-B. bahwa perlu data tambahan untuk perubahan
-C. warna yang terekam dengan batas cahaya
-D. bentuk yang terlihat pada foto
+- **A.** Tinggi awal kedua tanaman dan lama pengamatan.
+- **B.** Warna pot saja.
+- **C.** Nama kedua tanaman saja.
+- **D.** Jumlah foto yang dicetak tanpa catatan waktu.
 
-**Kunci: A.** Perubahan memerlukan dua keadaan atau bukti waktu yang sesuai. Tinggi akhir saja bukan pertambahan.
+**Kunci: A.** Pertambahan tinggi dihitung akhir dikurangi awal. Selang pengamatan juga perlu diperhatikan ketika membandingkan hasil pertumbuhan.
 
-## 24. Mudah
+## 24. Mudah — ID 75468
 
-Laporan menulis angka perkiraan sebagai hasil ukur tepat. Yang perlu dibetulkan ialah ....
+Raka memperkirakan panjang gambar 20 cm tanpa mengukur, lalu menulis “hasil ukur 20 cm”. Apa yang perlu diperbaiki?
 
-A. nama alat palsu agar tampak sah
-B. status angka serta cara memperolehnya
-C. semua data lain tanpa alasan
-D. warna judul
+- **A.** Tuliskan merek alat ukur yang tidak digunakan.
+- **B.** Nyatakan angka itu sebagai perkiraan, bukan hasil ukur yang telah dilakukan.
+- **C.** Ganti angka menjadi 21 dan tetap sebut hasil ukur.
+- **D.** Hapus seluruh data lain yang diperoleh dengan benar.
 
-**Kunci: B.** Perkiraan dapat berguna bila dijelaskan, tetapi tidak disamarkan sebagai pengukuran yang tidak dilakukan.
+**Kunci: B.** Perkiraan dan pengukuran mempunyai cara perolehan berbeda. Status angka harus sesuai dengan bukti yang tersedia.
 
-## 25. Mudah
+## 25. Mudah — ID 75470
 
-Satu alasan tidak relevan terhadap klaim jika ....
+Klaim laporan menyebut alas kain membuat balok mainan berhenti lebih cepat daripada alas kayu. Catatan mana tidak menjawab klaim itu secara langsung?
 
-A. ditulis singkat
-B. tidak membantu menunjukkan hubungan yang sedang dinilai
-C. dibaca teman
-D. memakai kata sederhana
+- **A.** Waktu berhenti pada alas kain.
+- **B.** Warna favorit anggota kelompok yang membuat laporan.
+- **C.** Waktu berhenti pada alas kayu.
+- **D.** Keterangan keadaan awal yang dibuat sama.
 
-**Kunci: B.** Relevansi berkaitan isi hubungan bukti-klaim, bukan panjang atau kerumitan bahasa.
+**Kunci: B.** Warna favorit tidak berkaitan dengan waktu berhenti atau kondisi perbandingan. Bukti lain mendukung penelaahan klaim.
 
-## 26. Mudah
+## 26. Mudah — ID 75472
 
-Pengamatan lebih lanjut sebaiknya dipilih berdasarkan ....
+Laporan menyebut satu jenis kertas lebih menyerap, tetapi hanya mencantumkan data kertas itu. Pengamatan tambahan mana paling dibutuhkan?
 
-A. hasil yang pasti mendukung diri sendiri
-B. angka yang ingin muncul
-C. informasi apa yang masih dibutuhkan untuk menilai dugaan
-D. warna lembar paling disukai
+- **A.** Jumlah huruf nama kertas.
+- **B.** Warna meja saat pengamatan pertama.
+- **C.** Catatan penyerapan kertas pembanding pada metode yang sama.
+- **D.** Salinan ulang angka pertama.
 
-**Kunci: C.** Rancangan mengikuti pertanyaan terbuka, bukan memilih hanya bukti menguntungkan atau mengarang hasil.
+**Kunci: C.** Klaim lebih menyerap memerlukan data bahan pembanding. Metode sebanding membantu menilai perbedaan yang dimaksud.
 
-## 27. Mudah
+## 27. Mudah — ID 75474
 
-Dua laporan memakai kata “jumlah”, satu jenis dan satu individu. Perbandingannya perlu ....
+Tim P melaporkan tiga jenis burung pada gambar, tim Q melaporkan sepuluh individu burung pada gambar yang sama. Apakah kedua angka pasti bertentangan?
 
-A. menyamakan atau membedakan definisi hitung
-B. langsung mengurutkan angkanya
-C. menghapus satuan
-D. menganggap setiap jenis satu individu
+- **A.** Tidak; tiga jenis mungkin terdiri atas sepuluh individu.
+- **B.** Ya; setiap jenis selalu terdiri atas satu individu.
+- **C.** Ya; jumlah individu tidak boleh melebihi jumlah jenis.
+- **D.** Tidak; karena kedua tim sebenarnya pasti menghitung angka sama.
 
-**Kunci: A.** Makna jumlah bergantung unit. Definisi menjaga agar angka tidak dianggap bertentangan padahal mengukur hal berbeda.
+**Kunci: A.** Jenis dan individu merupakan unit hitungan berbeda. Sepuluh burung dapat berasal dari tiga jenis.
 
-## 28. Mudah
+## 28. Mudah — ID 75476
 
-Bukti yang lebih baru tidak otomatis menggantikan yang lama jika ....
+Catatan terbaru membahas suhu air di kolam B, sementara laporan yang sedang diperiksa tentang suhu kolam A. Apakah catatan terbaru otomatis menggantikan catatan kolam A?
 
-A. membahas pertanyaan atau tempat yang berbeda
-B. tanggalnya dicatat
-C. ditulis rapi
-D. memakai sumber
+- **A.** Tidak, karena lokasi dan pertanyaan sumber harus sesuai.
+- **B.** Ya, karena setiap sumber baru berlaku untuk semua lokasi.
+- **C.** Ya, karena catatan terbaru selalu lebih akurat daripada semua data lama.
+- **D.** Tidak, karena data baru tidak pernah boleh digunakan.
 
-**Kunci: A.** Waktu merupakan satu aspek. Kecocokan klaim, lokasi, metode dan isi juga perlu diperiksa.
+**Kunci: A.** Kebaruan hanya satu aspek. Bukti harus relevan dengan lokasi, pertanyaan, waktu, dan metode yang sedang ditelaah.
 
-## 29. Mudah
+## 29. Mudah — ID 75478
 
-Menyebut keterbatasan data merupakan ....
+Laporan pameran menyebut bahwa hanya dua dari lima lokasi telah diamati. Apakah keterangan itu mengurangi kejujuran laporan?
 
-A. bukti semua hasil tak berguna
-B. jaminan semua dugaan salah
-C. alasan memalsukan bagian kosong
-D. bagian penjelasan yang jujur
+- **A.** Ya; lokasi yang belum diamati harus selalu diisi nol.
+- **B.** Ya; data dua lokasi harus dihapus agar laporan lengkap.
+- **C.** Tidak; dua lokasi pasti mewakili lima lokasi.
+- **D.** Tidak; keterangan itu membantu pembaca memahami batas data.
 
-**Kunci: D.** Hasil terbatas tetap dapat memberi informasi. Batasnya membantu menentukan apa yang belum diketahui serta langkah berikutnya.
+**Kunci: D.** Data dua lokasi tetap berguna, tetapi belum mencakup semua. Menyatakan batas menjaga kesimpulan tidak lebih luas daripada bukti.
 
-## 30. Mudah
+## 30. Mudah — ID 75480
 
-Satu kesalahan salin ditemukan melalui catatan asli. Perbaikan yang tepat ialah ....
+Pada buku pengamatan tertulis 14 cm. Saat menyalin ke tabel, Dani menuliskan 41 cm. Apa koreksi yang tepat?
 
-A. ubah semua angka
-B. hapus catatan asli
-C. koreksi dengan alasan serta jejak sumber
-D. pilih angka lebih menarik
+- **A.** Ubah buku asli menjadi 41 cm agar sama dengan tabel.
+- **B.** Pilih 27 cm sebagai nilai tengah kedua angka.
+- **C.** Ubah tabel menjadi 14 cm dengan merujuk catatan asli dan catat alasan koreksi.
+- **D.** Hapus semua pengukuran panjang.
 
-**Kunci: C.** Koreksi terarah berbeda dari penyesuaian sesuka hati. Jejak membantu orang lain memahami perubahan.
+**Kunci: C.** Kesalahan diketahui dari sumber asli. Koreksi diarahkan pada angka salinan, bukan mengganti data lain secara acak.
 
-## 31. Sedang
+## 31. Sedang — ID 37944
 
 Lihat tiga neraca seimbang. Bandingkan penimbangan 1 dan 2 yang sama-sama memuat B. Massa C dibanding A ialah ....
 
 
-![Ilustrasi soal](gambar/031-1.png)
+![Ilustrasi soal](gambar/01-tiga-neraca.png)
 
 
 
-A. C lebih besar 4 g
-B. A lebih besar 4 g
-C. C sama dengan A
-D. C lebih besar 22 g
+- **A.** C lebih besar 4 g
+- **B.** A lebih besar 4 g
+- **C.** C sama dengan A
+- **D.** C lebih besar 22 g
 
 **Kunci: A.** A+B seimbang dengan 18 g dan B+C dengan 22 g. Bagian B sama pada keduanya, sehingga selisih 22−18=4 g berasal dari C yang lebih besar daripada A. Tidak perlu mengetahui massa B untuk membandingkan selisih itu.
 
-## 32. Sedang
+## 32. Sedang — ID 37946
 
-Termometer contoh bertanda derajat Celsius digunakan guru pada dua wadah aman. P terbaca 18 °C, Q 23 °C. Keterangan yang sesuai ialah ....
+Dalam tabel guru, suhu wadah P tercatat 18 °C dan wadah Q 23 °C. Apa yang diperlihatkan angka itu?
 
-A. waktu P lebih singkat 23 detik
-B. volume P lebih kecil 18 mL
-C. suhu Q lebih tinggi 5 °C pada pembacaan itu
-D. massa Q lebih besar 5 g
+- **A.** Suhu P 5 °C lebih tinggi.
+- **B.** Volume Q 5 mL lebih besar.
+- **C.** Suhu Q 5 °C lebih tinggi.
+- **D.** Massa kedua wadah sama.
 
-**Kunci: C.** Termometer membaca suhu, bukan massa, volume, atau waktu. Selisih 23−18=5 °C membandingkan dua pembacaan pada keadaan yang diamati.
+**Kunci: C.** Selisih suhu 23 − 18 = 5 °C. Derajat Celsius menyatakan suhu, bukan volume atau massa.
 
-## 33. Sedang
+## 33. Sedang — ID 37948
 
-Dua kelompok membaca volume wadah yang sama. P membaca pukul 08.00, Q sesudah sebagian air dipakai pukul 08.15. Angkanya berbeda. Apa yang perlu dijelaskan sebelum menyebut alat salah?
+Pagi ini kelompok pertama membaca isi wadah. Lima belas menit kemudian kelompok kedua membaca lagi, sesudah sebagian air dipakai. Kedua hasil berbeda. Informasi apa yang harus dicatat?
 
-A. hasil yang lebih kecil tidak boleh ditulis
-B. dua pembacaan pada wadah sama wajib identik pada semua waktu
-C. pembacaan yang lebih akhir selalu salah
-D. isi wadah telah berubah di antara dua pembacaan
+- **A.** Alat kedua pasti rusak.
+- **B.** Kelompok pertama pasti salah membaca.
+- **C.** Wadah pasti berubah ukuran.
+- **D.** Isi wadah telah berkurang sebelum pembacaan kedua.
 
-**Kunci: D.** Benda yang sama dapat berubah keadaan. Perbedaan waktu serta penggunaan air memberi alasan untuk memeriksa perubahan isi sebelum mengaitkan perbedaan hanya dengan kesalahan alat.
+**Kunci: D.** Isi berubah di antara dua waktu. Tanpa memperhitungkan perubahan itu, perbedaan angka tidak membuktikan alat salah.
 
-## 34. Sedang
+## 34. Sedang — ID 37950
 
-Alat model hanya dapat mengukur ruas sepanjang 10 cm sekali peletakan. Sebuah jalur lurus 34 cm harus diukur seluruhnya, tanpa celah atau tumpang tindih. Paling sedikit diperlukan ....
+Jalur lurus 34 cm diukur dengan alat model yang jangkauannya 10 cm. Tiap peletakan menutupi bagian baru tanpa celah. Berapa kali paling sedikit alat diletakkan?
 
-A. tiga peletakan karena 34 dekat dengan 30
-B. empat peletakan, dengan bagian terakhir 4 cm
-C. lima peletakan karena kedua ujung harus dihitung terpisah
-D. sepuluh peletakan karena angka alatnya 10
+- **A.** 3 kali
+- **B.** 4 kali
+- **C.** 5 kali
+- **D.** 2 kali
 
-**Kunci: B.** Tiga ruas paling panjang mencakup 30 cm dan belum cukup. Empat dapat mencakup 10+10+10+4=34 cm, sehingga empat paling sedikit.
+**Kunci: B.** Tiga peletakan hanya mencapai 30 cm. Empat peletakan dapat mencakup 10 + 10 + 10 + 4 = 34 cm.
 
-## 35. Sedang
+## 35. Sedang — ID 37952
 
 Penggaris pada foto diperbesar bersama bendanya. Teman ingin menghitung panjang dengan ukuran sentimeter pada layar ponsel. Cara yang menjaga makna diagram ialah ....
 
-A. anggap setiap pembesaran gambar menambah panjang benda asal sebanyak ukuran layar
-B. baca angka ujung akhir saja karena pembesaran menghapus titik mulai
-C. ukur layar lalu anggap satu sentimeter layar selalu satu sentimeter benda
-D. baca selisih angka skala pada foto, bukan ukuran fisik tampilan layar
+- **A.** anggap setiap pembesaran gambar menambah panjang benda asal sebanyak ukuran layar
+- **B.** baca angka ujung akhir saja karena pembesaran menghapus titik mulai
+- **C.** ukur layar lalu anggap satu sentimeter layar selalu satu sentimeter benda
+- **D.** baca selisih angka skala pada foto, bukan ukuran fisik tampilan layar
 
 **Kunci: D.** Pembesaran mengubah ukuran tampilan, bukan benda asal. Skala yang tergambar ikut membesar, sehingga hubungan angka serta posisi benda pada skala masih menjadi acuan pembacaan.
 
-## 36. Sedang
+## 36. Sedang — ID 37954
 
-Wadah kosong belum mempunyai skala. Pendamping menuangkan dua gelas ukur penuh yang masing-masing berisi 100 mL, lalu tambahan 30 mL. Semua air masuk tanpa sisa atau tumpahan. Volume air dalam wadah ialah ....
+Dalam simulasi, wadah kosong menerima dua takaran masing-masing 100 mL dan satu takaran 30 mL. Tidak ada air yang hilang. Berapa volume akhirnya?
 
-A. 30 mL
-B. 130 mL
-C. 230 mL
-D. 200 mL
+- **A.** 130 mL
+- **B.** 200 mL
+- **C.** 230 mL
+- **D.** 300 mL
 
-**Kunci: C.** Dua isian penuh menyumbang 2×100=200 mL. Tambahan 30 mL menjadikan 230 mL. Wadah tujuan tidak harus mempunyai skala jika setiap masukan diketahui dan tidak ada air yang hilang.
+**Kunci: C.** Jumlah semua masukan ialah 100 + 100 + 30 = 230 mL.
 
-## 37. Sedang
+## 37. Sedang — ID 37956
 
-Pengamatan serangga dilakukan dengan menghitung dari jarak aman pada tempat tertentu. Kelompok ingin melihat apakah hasil berubah menurut waktu. Rencana mana paling langsung cocok?
+Guru menemani murid mengamati serangga dari jarak aman. Mereka ingin membandingkan jumlah yang terlihat pada pagi dan sore. Data mana yang paling sesuai?
 
-A. amati tempat yang sama pada beberapa waktu yang dicatat, dengan cara hitung serta lama pengamatan yang sama
-B. hitung lebih lama hanya ketika hasil awal sedikit tanpa menjelaskan perubahan
-C. cukup salin hasil satu waktu ke beberapa kolom
-D. pindah tempat dan ubah lama hitung setiap kali tanpa mencatatnya
+- **A.** Hitungan dari tempat, durasi, dan cara yang sama pada dua waktu tersebut.
+- **B.** Hitungan pagi di satu tempat dan sore di tempat berbeda, tanpa mencatat tempat.
+- **C.** Dua salinan hitungan pagi.
+- **D.** Foto pagi tanpa hitungan dan catatan sore tanpa waktu.
 
-**Kunci: A.** Pertanyaan tentang waktu lebih terarah jika tempat, cara, dan durasi dijaga. Perubahan yang tidak dicatat atau salinan bukan pengamatan waktu baru yang sebanding.
+**Kunci: A.** Tempat, durasi, dan cara hitung yang tetap membantu membandingkan waktu pengamatan. Satwa tidak perlu disentuh atau diganggu.
 
-## 38. Sedang
+## 38. Sedang — ID 37958
 
 Satu percobaan menunjukkan hasil sama pada dua bahan. Mengapa hasil itu tetap berguna?
 
-A. hasil sama berarti seluruh percobaan pasti gagal dilakukan
-B. hasil menunjukkan tidak tampak perbedaan pada kondisi yang diuji dan dapat dilaporkan beserta batasnya
-C. salah satu angka wajib diubah agar ada bahan pemenang
-D. hasil sama membuktikan kedua bahan sama dalam semua sifat
+- **A.** hasil sama berarti seluruh percobaan pasti gagal dilakukan
+- **B.** hasil menunjukkan tidak tampak perbedaan pada kondisi yang diuji dan dapat dilaporkan beserta batasnya
+- **C.** salah satu angka wajib diubah agar ada bahan pemenang
+- **D.** hasil sama membuktikan kedua bahan sama dalam semua sifat
 
 **Kunci: B.** Tidak menemukan perbedaan pada suatu kondisi tetap merupakan informasi. Hasil tidak perlu dipaksa berbeda, dan kesamaan satu ukuran bukan kesamaan seluruh sifat pada semua keadaan.
 
-## 39. Sedang
+## 39. Sedang — ID 37960
 
 Pengamatan dengan neraca menunjukkan A lebih besar massanya daripada B. Pemeriksaan lain menunjukkan B sama massanya dengan C. Tanpa mengetahui gram masing-masing, perbandingan yang dapat ditentukan ialah ....
 
-A. A sama dengan C karena B sama dengan C
-B. A lebih besar massanya daripada C
-C. semua massa sama karena memakai neraca yang sama
-D. C lebih besar daripada A
+- **A.** A sama dengan C karena B sama dengan C
+- **B.** A lebih besar massanya daripada C
+- **C.** semua massa sama karena memakai neraca yang sama
+- **D.** C lebih besar daripada A
 
 **Kunci: B.** B dapat digantikan oleh C yang sama massanya untuk perbandingan. Karena A lebih besar daripada B, A juga lebih besar daripada C. Nilai gram tidak selalu diperlukan untuk menentukan urutan massa.
 
-## 40. Sedang
+## 40. Sedang — ID 75482
 
-P awal 4 akhir 11, Q awal 7 akhir 12. Grafik akhir Q lebih tinggi. Pertambahan sebenarnya ialah ....
+Dalam catatan panjang model, P awal 5 cm dan akhir 12 cm. Q awal 9 cm dan akhir 14 cm. Bagaimana perbandingan pertambahannya?
 
-A. P 7, Q 5
-B. P 4, Q 7
-C. keduanya 7
-D. P 11, Q 12
+- **A.** P bertambah 7 cm dan Q 5 cm.
+- **B.** P bertambah 12 cm dan Q 14 cm.
+- **C.** Keduanya bertambah 9 cm.
+- **D.** P bertambah 5 cm dan Q 7 cm.
 
-**Kunci: A.** Selisih akhir-awal P 7 dan Q 5. Ukuran akhir tidak menentukan pertambahan yang lebih besar.
+**Kunci: A.** Perubahan P 12−5=7, Q 14−9=5. Nilai akhir Q lebih tinggi, tetapi pertambahan P lebih besar.
 
-## 41. Sedang
+## 41. Sedang — ID 75484
 
-Grafik A 4 petak/skala 2, B 3 petak/skala 3. Nilai serta urutan ialah ....
+Perhatikan dua grafik model berikut. Berapa selisih nilai yang diwakili, dan grafik mana menunjukkan nilai lebih besar?
 
 
 ![Ilustrasi soal](gambar/skala-grafik.png)
 
 
 
-A. keduanya 12
-B. A lebih besar karena 4>3
-C. A 8, B 9; B lebih besar
-D. A 6,B 8
+- **A.** 1 unit; grafik A lebih besar.
+- **B.** 3 unit; grafik A lebih besar.
+- **C.** 1 unit; grafik B lebih besar.
+- **D.** Keduanya menunjukkan nilai sama.
 
-**Kunci: C.** Ubah tinggi melalui skala masing-masing sebelum membandingkan nilai. Bentuk gambar bukan jumlah langsung.
+**Kunci: C.** A empat petak dikali dua = 8 unit, B tiga petak dikali tiga = 9 unit. Selisihnya satu dan B lebih besar, walaupun batang B lebih pendek.
 
-## 42. Sedang
+## 42. Sedang — ID 75486
 
-Tabel tiga ulangan 2,4,6. Kesimpulan “semua ulangan 4” ....
+Tiga ulangan memberi hasil 3, 6, dan 9 satuan. Laporan hanya menyatakan “rata-rata 6” tanpa daftar hasil. Apakah semua ulangan berarti bernilai enam?
 
-A. benar dari total 12
-B. salah, meski rata-ratanya 4
-C. tidak dapat dinilai
-D. berarti rata-rata 6
+- **A.** Ya; rata-rata sama dengan setiap nilai.
+- **B.** Tidak; rata-rata enam dapat berasal dari hasil 3, 6, 9 yang berbeda.
+- **C.** Ya; jumlah ketiga ulangan enam.
+- **D.** Tidak; rata-rata sebenarnya tiga.
 
-**Kunci: B.** Rata-rata tidak sama dengan setiap anggota. Dua dan enam jelas berbeda dari empat meski seimbang di sekitar rata-rata.
+**Kunci: B.** Jumlah tiga hasil 18, dibagi tiga menjadi enam. Dua hasil berbeda dari enam, sehingga rerata tidak mewakili nilai tiap ulangan secara persis.
 
-## 43. Sedang
+## 43. Sedang — ID 75488
 
-Percobaan mengubah air dan cahaya bersama, hasil berbeda. Penjelasan “hanya air” ....
+Dalam dua model percobaan, jenis kertas dan lama pengamatan berubah bersamaan. Hasil penyerapan berbeda. Apa batas simpulannya?
 
-A. pasti benar
-B. membuktikan semua data salah
-C. belum memisahkan pengaruh cahaya
-D. berarti cahaya tidak berubah
+- **A.** Jenis kertas pasti menjadi satu-satunya penyebab.
+- **B.** Lama pengamatan tidak mungkin memengaruhi hasil.
+- **C.** Belum dapat memastikan perbedaan disebabkan jenis kertas saja.
+- **D.** Kedua hasil tidak boleh dicatat.
 
-**Kunci: C.** Data cocok beberapa penjelasan. Rancangan tambahan perlu menjaga faktor lain untuk menelaah satu pengaruh.
+**Kunci: C.** Dua faktor berbeda sekaligus. Perbandingan lanjutan yang menjaga waktu serta kondisi lain membantu menelaah pengaruh jenis kertas.
 
-## 44. Sedang
+## 44. Sedang — ID 75490
 
-Sumber A memberi jumlah, B memberi metode, C hanya pujian. Untuk menjelaskan cara mendapat angka, prioritas ialah ....
+Tiga lembar tersedia: A berisi angka hasil, B langkah pengukuran, C komentar bahwa percobaan menarik. Untuk meninjau bagaimana angka diperoleh, mana yang diperlukan?
 
-A. B dan C tanpa angka
-B. A dan B
-C. C saja
-D. A dan C
+- **A.** A dan C
+- **B.** A dan B
+- **C.** B dan C
+- **D.** C saja
 
-**Kunci: B.** Angka serta cara memperolehnya relevan. Pujian tidak menggantikan hasil maupun metode.
+**Kunci: B.** Pemeriksaan memerlukan angka yang hendak dijelaskan serta metode yang menghasilkannya. Komentar menarik bukan pengganti data atau metode.
 
-## 45. Sedang
+## 45. Sedang — ID 75492
 
-Dua grafik memuat data sama, satu sumbu mulai 0 dan lain 8. Kesimpulan yang tepat ialah ....
+Dua grafik memakai data 14 dan 16 unit. Grafik pertama menggambar dari nol, kedua mulai dari 12. Apakah selisih nilai berubah karena sumbu kedua terpotong?
 
-A. kesan tinggi dapat berubah, angka dan selisih tetap dibaca dari skala
-B. semua grafik tak berguna
-C. sumbu 8 membuat nilai 8 hilang di alam
-D. data pasti berubah
+- **A.** Tidak; selisih data tetap 2 unit, sedangkan kesan panjang batang berubah.
+- **B.** Ya; selisih menjadi 12 unit.
+- **C.** Ya; nilai asli berubah menjadi 2 dan 4 unit.
+- **D.** Tidak; sebab kedua batang harus tampak sama panjang.
 
-**Kunci: A.** Penyajian memengaruhi kesan, bukan otomatis nilai sumber. Pembaca memeriksa sumbu serta unit.
+**Kunci: A.** Nilai ujung tetap 14 dan 16. Grafik kedua hanya menampilkan bagian di atas 12. Selisih asli tetap 16−14=2.
 
-## 46. Sedang
+## 46. Sedang — ID 75494
 
-Laporan menyebut “lebih banyak”, tetapi hanya satu bahan yang diukur. Kekurangan untuk perbandingan ialah ....
+Laporan berkata wadah P kehilangan lebih banyak air daripada Q, tetapi hanya memuat angka awal dan akhir P. Bukti apa yang kurang?
 
-A. tanggal lahir pengamat
-B. warna pena
-C. hasil bahan pembanding yang sejenis
-D. nama bahan pertama
+- **A.** Komentar tentang warna wadah.
+- **B.** Foto P tanpa skala atau keterangan waktu.
+- **C.** Catatan awal dan akhir Q yang diperoleh pada kondisi sebanding.
+- **D.** Nama penulis yang lebih panjang.
 
-**Kunci: C.** Klaim perbandingan memerlukan pembanding yang sesuai. Satu angka sendiri belum menentukan lebih dari apa.
+**Kunci: C.** Klaim lebih banyak membutuhkan perubahan pada P dan Q. Data Q yang sebanding belum tersedia.
 
-## 47. Sedang
+## 47. Sedang — ID 75496
 
-Dua hasil ukur 8 dan 10 dicatat dari tempat berbeda. Untuk menyebut perubahan pada satu tempat, perlu ....
+Suhu ruang A tercatat 24°C pada pagi hari, ruang B 28°C pada siang. Apakah data membuktikan suhu ruang A naik empat derajat?
 
-A. anggap semua tempat identik
-B. data waktu berbeda dari tempat yang sama atau dasar perbandingan yang sesuai
-C. ganti nama tempat di tabel
-D. pilih angka terbesar
+- **A.** Ya; selisih suhu ruang B pasti perubahan pada A.
+- **B.** Tidak; suhu ruang A pada siang belum tercatat.
+- **C.** Ya; semua ruang berubah dengan jumlah sama.
+- **D.** Tidak; suhu tidak dapat berubah sepanjang hari.
 
-**Kunci: B.** Perbedaan antartempat tidak langsung perubahan satu tempat dari waktu ke waktu. Pertanyaan dan cakupan perlu cocok.
+**Kunci: B.** Perubahan pada A memerlukan pengamatan A pada waktu berbeda. Dua pembacaan ruang berbeda tidak membuktikan perubahan ruang A.
 
-## 48. Sedang
+## 48. Sedang — ID 75498
 
-Catatan P terdiri 3 ulangan,Q 1 ulangan. Total P 15,Q 6. Membandingkan total sebagai hasil khas bahan ....
+Bahan P diuji tiga kali dengan total jarak 21 cm. Bahan Q diuji dua kali dengan total 16 cm. Jika ukuran ringkas yang dibandingkan adalah rata-rata jarak, mana lebih besar?
 
-A. mengabaikan banyak ulangan; ringkasan serta variasi perlu dibaca sesuai tujuan
-B. selalu tepat
-C. membuktikan P selalu lebih besar
-D. membuktikan Q tidak diuji
+- **A.** Q rata-rata 8 cm, P 7 cm.
+- **B.** P, karena 21 lebih besar daripada 16.
+- **C.** Keduanya rata-rata 7 cm.
+- **D.** P 21 cm dan Q 16 cm sebagai rata-rata.
 
-**Kunci: A.** Jumlah data memengaruhi total. P 15 untuk 3 berbeda dasar dari Q 6 untuk 1, dan rata-rata saja juga belum menunjukkan semua variasi.
+**Kunci: A.** P 21÷3=7, Q 16÷2=8. Jumlah ulangan yang berbeda membuat urutan total dapat berbeda dari rerata.
 
-## 49. Sedang
+## 49. Sedang — ID 75500
 
-Hipotesis memprediksi jika kondisi X berubah, hasil naik. Satu uji hasil tidak naik dengan metode terverifikasi. Yang tepat ialah ....
+Hipotesis menyebut semakin banyak air pada model, semakin jauh aliran keluar. Satu percobaan yang sudah diperiksa menunjukkan air masuk bertambah tetapi jarak aliran tetap. Apa tindakan ilmiah?
 
-A. hapus hasil
-B. tinjau hipotesis atau batas berlakunya, jangan mengubah hasil
-C. pasti semua ilmu salah
-D. nyatakan naik tanpa angka
+- **A.** Hapus hasil agar hipotesis selalu benar.
+- **B.** Catat hasil dan tinjau batas atau ketepatan hipotesis.
+- **C.** Nyatakan nilai bertambah meskipun tidak tercatat.
+- **D.** Anggap satu percobaan membatalkan seluruh ilmu tentang air.
 
-**Kunci: B.** Bukti yang tidak cocok merupakan informasi penting. Pemeriksaan metode tetap relevan tetapi bukan alasan otomatis menolak hasil sah.
+**Kunci: B.** Data yang tidak cocok memberi alasan meninjau penjelasan. Tidak boleh mengubah catatan sah semata agar sesuai prediksi.
 
-## 50. Sedang
+## 50. Sedang — ID 75502
 
-Grafik memuat judul “total”, tetapi sebenarnya hanya dua dari lima lokasi. Perbaikan ialah ....
+Diagram diberi judul “total tumbuhan di semua petak”, padahal hanya petak A dan B dari lima petak telah diamati. Bagaimana judul dan catatan diperbaiki?
 
-A. anggap dua mewakili semua pasti
-B. hapus sumber
-C. jelaskan total untuk dua lokasi dan sebut tiga belum tercakup
-D. isi tiga lokasi dengan nol
+- **A.** Total lima petak karena tiga yang kosong dianggap nol.
+- **B.** Total seluruh lokasi sudah pasti lengkap.
+- **C.** Total tumbuhan teramati pada petak A dan B; petak C, D, E belum diamati.
+- **D.** Hapus nama petak yang telah diamati.
 
-**Kunci: C.** Total selalu punya cakupan. Ketiadaan lokasi tidak diisi tanpa bukti dan tidak membuat dua lokasi hilang informasinya.
+**Kunci: C.** Angka total saat ini hanya mencakup dua petak. Tiga petak belum diketahui, bukan otomatis tidak memiliki tumbuhan.
 
-## 51. Sedang
+## 51. Sedang — ID 75504
 
-Satu tabel menulis panjang awal dan akhir dalam satuan berbeda cm/mm. Sebelum menghitung pertambahan, perlu ....
+Catatan awal menunjukkan panjang 4 cm, sesudah perlakuan 55 mm. Berapa pertambahan panjangnya?
 
-A. menganggap dua satuan identik
-B. ganti nama kolom
-C. samakan satuan dengan hubungan yang benar
-D. kurangi angka langsung
+- **A.** 51 mm
+- **B.** 59 mm
+- **C.** 15 mm
+- **D.** 11 mm
 
-**Kunci: C.** Pengurangan memerlukan besaran setara. Kesamaan jenis panjang belum menghapus perbedaan skala satuan.
+**Kunci: C.** Empat sentimeter sama dengan 40 mm. Pertambahan 55−40=15 mm setelah satuannya disamakan.
 
-## 52. Sedang
+## 52. Sedang — ID 75506
 
-Catatan “9 dari 12 contoh berhasil”diubah menjadi“semua berhasil”. Yang salah ialah ....
+Dalam 15 ulangan model, sebelas memenuhi syarat. Ringkasan ditulis “seluruh ulangan memenuhi”. Bagaimana memperbaikinya?
 
-A. semua kalimat sebelumnya salah
-B. cakupan keberhasilan diperluas melebihi data
-C. sembilan berarti nol
-D. jumlah 12 pasti salah
+- **A.** Lima belas ulangan memenuhi syarat karena sebelas sudah banyak.
+- **B.** Sebelas dari lima belas ulangan memenuhi syarat.
+- **C.** Tidak ada ulangan memenuhi syarat.
+- **D.** Empat ulangan memenuhi syarat dan sebelas gagal.
 
-**Kunci: B.** Tiga contoh tidak berhasil atau tidak memenuhi sesuai definisi. Keberhasilan sebagian tidak membuktikan seluruhnya.
+**Kunci: B.** Data menunjukkan 11 keberhasilan dari 15. Kata seluruh akan mengubah cakupan bukti yang tersedia.
 
-## 53. Sedang
+## 53. Sedang — ID 75508
 
-Satu foto memperlihatkan tanaman rebah sesudah angin, tetapi ikatan pot juga terlepas. Menyebut angin satu-satunya sebab ....
+Foto pertama memperlihatkan tanaman masih tegak, foto kedua memperlihatkan tanaman rebah setelah hujan dan perubahan penyangga. Apakah hujan pasti satu-satunya penyebab rebah?
 
-A. membuktikan pot tidak ada
-B. tidak boleh dibahas sama sekali
-C. belum didukung tanpa meninjau faktor lain
-D. pasti benar
+- **A.** Pasti karena hujan terjadi sebelum foto kedua.
+- **B.** Pasti bukan karena hujan sebab penyangga juga berubah.
+- **C.** Belum pasti karena kondisi lain juga berubah dan foto saja belum menjelaskan penyebab tunggal.
+- **D.** Tidak mungkin menelaah data foto apa pun.
 
-**Kunci: C.** Urutan waktu bukan bukti sebab tunggal, terlebih ada kondisi lain yang berubah. Penjelasan alternatif perlu ditelaah.
+**Kunci: C.** Urutan waktu dan perubahan kondisi dapat memberi petunjuk. Namun ada lebih dari satu kemungkinan, sehingga perlu bukti tambahan.
 
-## 54. Sedang
+## 54. Sedang — ID 75510
 
-P memakai skala 1 petak=5, Q 1 petak=2. Masing-masing 4 petak. Jumlah yang diwakili ialah ....
+Grafik P memakai 4 unit per petak dan tingginya tiga petak. Q memakai 2 unit per petak dan tingginya enam petak. Bagaimana nilai kedua batang?
 
-A. P 8,Q 20
-B. keduanya 20
-C. P 20,Q 8
-D. keduanya 4
+- **A.** P 3 unit, Q 6 unit.
+- **B.** P 4 unit, Q 2 unit.
+- **C.** Sama-sama 12 unit.
+- **D.** Q 24 unit, P 12 unit.
 
-**Kunci: C.** Nilai diperoleh dengan mengalikan tinggi sama dengan skala berbeda. Tinggi identik belum berarti jumlah identik.
+**Kunci: C.** P 3×4=12 dan Q 6×2=12, sehingga nilainya sama meski ukuran petak yang digambar berbeda.
 
-## 55. Sedang
+## 55. Sedang — ID 75512
 
-Laporan awal benar pada dua hari. Pengamatan ketiga berbeda dari pola yang diduga. Langkah yang tepat ialah ....
+Dua catatan berturut-turut 6 dan 8 membuat kelompok menduga setiap hasil naik dua. Catatan ketiga yang sah ialah 11. Apa tindak lanjutnya?
 
-A. sebut semua pengamatan palsu
-B. tambahkan hasil dan tinjau pola, jangan memaksakan aturan dari dua hari
-C. hapus hari ketiga
-D. ubah agar sama
+- **A.** Ubah 11 menjadi 10 agar pola tetap.
+- **B.** Perbarui daftar dan tinjau dugaan karena selisih terbaru tiga, bukan dua.
+- **C.** Hapus dua catatan awal tanpa alasan.
+- **D.** Nyatakan setiap data pasti salah karena satu selisih berbeda.
 
-**Kunci: B.** Pola dugaan dapat direvisi ketika data bertambah. Hal itu tidak menghapus pengamatan awal atau membenarkan pemalsuan.
+**Kunci: B.** Selisih awal 8−6=2, berikutnya 11−8=3. Dugaan kenaikan tetap dua belum sesuai seluruh data.
 
-## 56. Sedang
+## 56. Sedang — ID 75514
 
-Pertanyaan meminta hubungan suhu dan waktu mengering. Tabel hanya memuat nama warna kain. Yang perlu dilengkapi ialah ....
+Tujuan model percobaan adalah membandingkan waktu benda mengering pada dua suhu. Tabel saat ini hanya berisi jenis kain. Kolom apa perlu dilengkapi?
 
-A. warna lebih rinci saja
-B. jumlah huruf nama kain
-C. data suhu, waktu serta kondisi uji yang relevan
-D. nama penonton
+- **A.** Warna tas peserta.
+- **B.** Nama penonton dan judul lagu.
+- **C.** Suhu, waktu yang diperlukan, dan kondisi uji relevan.
+- **D.** Panjang judul tabel saja.
 
-**Kunci: C.** Variabel yang dibutuhkan harus tercatat. Detail lain tidak menggantikan bukti hubungan yang ditanyakan.
+**Kunci: C.** Variabel yang diuji dan hasil yang diukur harus tercatat agar hubungan suhu dan waktu dapat ditelaah.
 
-## 57. Sedang
+## 57. Sedang — ID 75516
 
-Dua pengamat sepakat, tetapi yang kedua hanya menyalin catatan pertama. Kesepakatan itu ....
+Rina membuat tabel dari pengamatannya. Bima menyalin tepat tabel Rina ke buku lain. Apakah kini terdapat dua pengamatan mandiri yang sama hasilnya?
 
-A. pasti dua uji berbeda
-B. membuktikan semua data benar
-C. belum dua pengamatan mandiri
-D. menggandakan jumlah organisme nyata
+- **A.** Ya; dua buku selalu berarti dua percobaan berbeda.
+- **B.** Ya; salinan meningkatkan jumlah ulangan menjadi dua.
+- **C.** Tidak; dua buku berasal dari pengamatan yang sama.
+- **D.** Tidak; karena hasil pengamatan awal otomatis salah.
 
-**Kunci: C.** Asal catatan perlu dibedakan. Salinan dapat menyimpan informasi sama tanpa menambah pengamatan baru.
+**Kunci: C.** Menyalin data tidak membuat pengamatan baru. Sumber bukti dihitung dari proses pengamatan, bukan jumlah salinan.
 
-## 58. Sedang
+## 58. Sedang — ID 75518
 
-Catatan sumber lama dan baru berbeda. Sebelum memilih, perlu ....
+Dua laporan suhu memberi angka berbeda. A diambil pagi di halaman, B siang di dalam kelas. Sebelum menyebut salah satunya salah, apa yang perlu diperhatikan?
 
-A. cocokkan pertanyaan, waktu, tempat serta metode
-B. jumlahkan semua angka selalu
-C. pilih yang baru tanpa membaca
-D. pilih yang panjang
+- **A.** Waktu, tempat, dan metode karena pengukuran tidak memakai kondisi sama.
+- **B.** Pilih yang diterbitkan terakhir tanpa membaca keterangan.
+- **C.** Jumlahkan kedua suhu untuk mendapatkan satu-satunya hasil benar.
+- **D.** Hapus satuan agar angka tampak sebanding.
 
-**Kunci: A.** Perbedaan mungkin berasal dari cakupan yang tidak sama. Penilaian sumber memerlukan relevansi, bukan satu atribut saja.
+**Kunci: A.** Perbedaan suhu dapat mencerminkan kondisi yang berbeda. Periksa cakupan serta metode sebelum menarik kesimpulan tentang kesalahan.
 
-## 59. Sedang
+## 59. Sedang — ID 75520
 
-Sebuah hasil diberi label simulasi. Kesimpulan yang sesuai ialah ....
+Simulasi komputer menunjukkan genangan dalam contoh berkurang 3 unit menurut asumsi tertentu. Apa yang dapat dilaporkan?
 
-A. angka pasti pengamatan semua tempat
-B. semua asumsi pasti benar di alam
-C. model menghasilkan angka itu pada asumsi yang diberikan
-D. simulasi tak punya informasi apa pun
+- **A.** Semua genangan nyata pasti berkurang tepat 3 unit.
+- **B.** Angka merupakan hasil ukur semua genangan di lingkungan.
+- **C.** Simulasi menghasilkan pengurangan 3 unit pada asumsi yang dipakai.
+- **D.** Simulasi membuktikan semua asumsi benar di keadaan nyata.
 
-**Kunci: C.** Simulasi membantu menalar konsekuensi asumsi. Keberlakuan nyata memerlukan pemeriksaan tersendiri.
+**Kunci: C.** Hasil model bergantung pada asumsi dan batasnya. Kejadian nyata perlu bukti atau pengukuran tersendiri.
 
-## 60. Sedang
+## 60. Sedang — ID 75522
 
-Kesimpulan sudah dibetulkan, tetapi grafik masih versi lama. Sebelum dibagikan, perlu ....
+Tabel terbaru menunjukkan hasil 13 unit. Grafik yang akan dipajang masih memakai angka lama 11. Apa yang harus dilakukan?
 
-A. anggap pembaca bisa menebak
-B. hapus semua sumber
-C. ganti nama berkas saja
-D. selaraskan semua penyajian dengan data terbaru
+- **A.** Biarkan karena pembaca pasti menebak angka baru.
+- **B.** Ubah nama grafik tanpa memperbarui data.
+- **C.** Ganti angka tabel menjadi 11 tanpa memeriksa sumber.
+- **D.** Periksa sumber terbaru lalu selaraskan grafik dengan angka tabel yang benar.
 
-**Kunci: D.** Teks serta visual harus mewakili dasar yang sama. Memperbarui satu bagian tidak otomatis mengubah bagian lain.
+**Kunci: D.** Dua penyajian hasil harus merujuk pada sumber yang sama. Pembaruan satu bagian perlu diselaraskan dengan bagian lain.
 
-## 61. Sulit
+## 61. Sulit — ID 38018
 
 Penggaris X hanya menampilkan hasil yang dibulatkan ke sentimeter utuh. Panjang yang diperiksa bilangan milimeter utuh; pada aturan soal, bacaan 5 cm mewakili 45–54 mm. Alat Y membaca benda yang sama 52 mm dan dianggap tepat dalam model ini. Apakah kedua catatan bertentangan?
 
-A. ya; 52 dikurangi 5 berarti kedua hasil berbeda 47 mm
-B. tidak; 52 mm termasuk rentang bacaan 5 cm pada X
-C. ya; 5 cm harus selalu tepat 50 mm meskipun aturan pembulatan sudah diberikan
-D. belum dapat dibandingkan sampai kedua alat memakai satuan sama, meskipun aturan perwakilan nilai sudah ada
+- **A.** ya; 52 dikurangi 5 berarti kedua hasil berbeda 47 mm
+- **B.** tidak; 52 mm termasuk rentang bacaan 5 cm pada X
+- **C.** ya; 5 cm harus selalu tepat 50 mm meskipun aturan pembulatan sudah diberikan
+- **D.** belum dapat dibandingkan sampai kedua alat memakai satuan sama, meskipun aturan perwakilan nilai sudah ada
 
 **Kunci: B.** Bacaan X berupa hasil pembulatan, bukan pernyataan ukuran tepat 50 mm. Nilai 52 dari Y masuk rentang 45–54 yang diwakili X. Kedua catatan dapat sesuai meski angka serta satuannya berbeda. Kesepakatan cara membulatkan perlu dibaca sebelum menyimpulkan alat salah.
 
-## 62. Sulit
+## 62. Sulit — ID 38020
 
-Pita 30 cm melingkari sebuah tabung tepat dua putaran penuh, lalu masih ada 4 cm sisa yang tidak menjadi bagian putaran. Pita tidak meregang dan tiap putaran mengikuti keliling yang sama. Berapa keliling tabung dan tambahan pita agar panjang 30 cm itu dapat membuat tiga putaran penuh?
+Dalam model tabung, pita 30 cm mengelilingi tabung dua putaran penuh tanpa meregang. Masih ada ekor 4 cm di luar putaran. Berapa panjang satu putaran dan tambahan panjang untuk tiga putaran penuh?
 
-A. keliling 15 cm; perlu tambahan 15 cm
-B. keliling 13 cm; perlu tambahan 9 cm
-C. keliling 13 cm; tidak perlu tambahan karena 30 lebih dari 13
-D. keliling 26 cm; perlu tambahan 48 cm
+- **A.** 15 cm; tambahan 15 cm
+- **B.** 13 cm; tambahan 9 cm
+- **C.** 13 cm; tambahan 4 cm
+- **D.** 26 cm; tambahan 48 cm
 
-**Kunci: B.** Dua putaran memakai 30−4=26 cm, jadi satu keliling 13 cm. Tiga putaran membutuhkan 39 cm. Dibanding pita 30, masih kurang 9 cm. Sisa 4 bukan bagian keliling, dan cukup untuk dua putaran belum berarti cukup untuk tiga.
+**Kunci: B.** Dua putaran menggunakan 26 cm, satu putaran 13 cm. Tiga membutuhkan 39 cm, sehingga dibanding pita 30 cm, masih kurang 9 cm.
 
-## 63. Sulit
+## 63. Sulit — ID 38022
 
-Pada dua selang sepuluh detik pertama, alat tetes menghasilkan 3 lalu 7 tetes. Untuk selang sepuluh detik ketiga, guru membatasi hasil model antara 3 sampai 7 tetes, semua bilangan utuh mungkin. Jumlah tetes pada akhir 30 detik yang masih mungkin serta status perkiraan 12 ialah ....
+Model tetesan menampilkan 3 tetes pada selang sepuluh detik pertama dan 7 pada selang kedua. Selang ketiga bisa menghasilkan bilangan utuh 3 sampai 7 tetes. Apakah perkiraan 12 tetes untuk total ketiga selang mungkin?
 
-A. 13–17 tetes; perkiraan 12 di luar seluruh kemungkinan
-B. pasti 17 tetes, karena hasil terbesar selalu menjadi hasil berikutnya
-C. 9–21 tetes; perkiraan 12 masih sesuai karena semua tiga selang belum diamati
-D. pasti 15 tetes, karena selang terakhir harus 5
+- **A.** Tidak; jumlah total berada pada 13–17 tetes.
+- **B.** Ya; jumlah total berada pada 9–21 tetes.
+- **C.** Tidak; total harus tepat 17 tetes.
+- **D.** Ya; total harus tepat 12 tetes.
 
-**Kunci: A.** Dua selang yang sudah diamati memberi 3+7=10. Selang ketiga menambah 3, 4, 5, 6, atau 7, sehingga total 13–17. Bagian yang sudah diukur tidak berubah menjadi rentang tak pasti hanya karena bagian berikutnya belum diketahui. Dua belas lebih kecil dari batas bawah 13.
+**Kunci: A.** Dua selang awal sudah menyumbang 10. Tambahan 3 hingga 7 menghasilkan 13–17. Dua belas lebih rendah dari batas minimum.
 
-## 64. Sulit
+## 64. Sulit — ID 38024
 
-Lima wadah diperiksa dua pengamat. Masing-masing pengamat membaca volume setiap wadah tiga kali, tanpa mengganti isi selama pembacaan. Laporan hendak menyebut banyak bacaan serta banyak wadah berbeda yang menjadi objek. Pasangan yang benar ialah ....
+Lima wadah yang sama diperiksa oleh dua pengamat. Masing-masing membaca volume setiap wadah tiga kali. Berapa jumlah hasil pembacaan dan jumlah wadah berbeda yang dilaporkan?
 
-A. 15 bacaan dan 10 wadah, dengan dua pengamat dihitung sebagai dua kelompok objek
-B. 30 bacaan dan 30 wadah, dengan pembacaan ulang dianggap objek terpisah
-C. 10 bacaan dan 5 wadah, dengan tiga pengulangan diabaikan
-D. 30 bacaan dan 5 wadah; banyak bacaan tidak mengubah objek menjadi 30 wadah
+- **A.** 15 pembacaan; 10 wadah
+- **B.** 30 pembacaan; 30 wadah
+- **C.** 10 pembacaan; 5 wadah
+- **D.** 30 pembacaan; 5 wadah
 
-**Kunci: D.** Lima wadah×dua pengamat×tiga pembacaan=30 bacaan. Wadah yang sama tetap lima, sebab isi serta identitasnya tidak diganti. Banyak data pembacaan dapat membantu menilai cara baca, tetapi tidak otomatis mewakili lebih banyak wadah berbeda.
+**Kunci: D.** Lima wadah dikalikan dua pengamat dan tiga pembacaan menghasilkan 30 data. Objeknya tetap lima wadah, bukan tiga puluh.
 
-## 65. Sulit
+## 65. Sulit — ID 38026
 
-Tiga keping dalam kotak hanya mungkin susunan P dua keping 5 g dan satu 2 g; Q satu 5 g dan dua 2 g; R tiga keping 2 g. Kotak kosong 1 g dan neraca yang dipakai dua lengan tanpa angka. Satu penimbangan seluruh kotak terhadap anak timbang mana dapat membedakan ketiga susunan dari hasil lebih besar, sama, atau lebih kecil?
+Kotak kosong bermassa 1 g. Isi kotak mungkin susunan P, Q, atau R seperti pada kartu. Neraca dua lengan membandingkan seluruh kotak dengan satu anak timbang. Massa anak timbang mana menjamin ketiga kemungkinan dapat dibedakan?
 
-A. 10 g
-B. 13 g
-C. 7 g
-D. 1 g
 
-**Kunci: A.** Massa beserta kotak ialah P 13, Q 10, R 7 g. Dibanding 10 g, P lebih besar, Q sama, R lebih kecil: tiga hasil berbeda. Dibanding 7, P dan Q sama-sama lebih besar; dibanding 13, Q dan R sama-sama lebih kecil. Anak timbang 1 juga tidak membedakan karena semua kotak lebih besar. Pengukuran yang dipilih harus memisahkan seluruh kemungkinan, bukan hanya salah satunya.
+![Ilustrasi soal](gambar/revisi-sains3-ukur-093-v1.png)
 
-## 66. Sulit
 
-Benda acuan tetap 10 g terbaca 12 g pada awal dan 14 g pada akhir. Guru memastikan tambahan alat seragam pada tahap awal dan seragam pada tahap akhir, tetapi nilainya dapat berbeda antara dua tahap. Benda yang diteliti terbaca 16 g pada awal dan 21 g pada akhir. Pertambahan massa sebenarnya ialah ....
 
-A. 5 g
-B. 3 g
-C. 7 g
-D. 1 g
+- **A.** 10 g
+- **B.** 13 g
+- **C.** 7 g
+- **D.** 1 g
 
-**Kunci: B.** Kesalahan awal 12−10=2, sehingga massa awal 16−2=14. Kesalahan akhir 14−10=4, sehingga massa akhir 21−4=17. Pertambahan 17−14=3 g. Selisih bacaan mentah 5 mencakup tambahan pergeseran alat 2 g; berbeda dari kasus kesalahan yang tetap sepanjang waktu.
+**Kunci: A.** Massa kotak penuh P = 1 + 5 + 5 + 2 = 13 g, Q = 10 g, R = 7 g. Dibanding 10 g, hasilnya berturut-turut lebih berat, sama, lebih ringan. Pilihan lain membuat setidaknya dua kemungkinan memberi hasil sama.
 
-## 67. Sulit
+## 66. Sulit — ID 38028
+
+Neraca model membaca acuan 10 g sebagai 12 g pada awal dan 14 g pada akhir. Pada setiap tahap, tambahannya sama untuk acuan dan benda uji. Benda uji terbaca 16 g lalu 21 g. Berapa pertambahan massa yang sebenarnya?
+
+- **A.** 5 g
+- **B.** 3 g
+- **C.** 7 g
+- **D.** 1 g
+
+**Kunci: B.** Tambahan awal 2 g dan akhir 4 g. Massa terkoreksi 14 g dan 17 g, selisih 3 g. Bacaan mentah naik 5 g karena tambahan alat juga naik 2 g.
+
+## 67. Sulit — ID 38030
 
 Sepuluh potongan pita mempunyai panjang sentimeter utuh, setiap potongan sedikitnya 1 cm. Lima yang paling panjang sudah diukur dan semuanya 8 cm; potongan lain boleh sama 8 tetapi tidak lebih panjang. Total panjang seluruh sepuluh potongan yang masih mungkin ialah ....
 
-A. 40 cm saja
-B. 40–160 cm
-C. 80 cm saja
-D. 45–80 cm
+- **A.** 40 cm saja
+- **B.** 40–160 cm
+- **C.** 80 cm saja
+- **D.** 45–80 cm
 
 **Kunci: D.** Lima yang diketahui menyumbang 40 cm. Lima lain masing-masing 1 sampai 8, sehingga tambahan paling sedikit 5 dan paling banyak 40. Total 45–80. Batas dapat dicapai dengan lima sisa semuanya 1 atau semuanya 8. Memilih lima terpanjang memberi batas untuk sisa, tetapi tidak memastikan seluruh pita 8 cm.
 
-## 68. Sulit
+## 68. Sulit — ID 38032
 
 Volume bertambah pada tiga selang yang sama lama. Catatan waktu 0, 1, 3 menunjukkan 0, 3, 10 mL; catatan waktu 2 hilang. Pada setiap selang satu langkah waktu, tambahan hanya mungkin 2, 3, atau 4 mL. Volume pada waktu 2 yang sesuai kedua selang di sekitarnya ialah ....
 
-A. 5, 6, atau 7 mL
-B. pasti 5 mL
-C. 6 atau 7 mL
-D. 6, 7, atau 8 mL
+- **A.** 5, 6, atau 7 mL
+- **B.** pasti 5 mL
+- **C.** 6 atau 7 mL
+- **D.** 6, 7, atau 8 mL
 
 **Kunci: C.** Dari waktu 1 bervolume 3, tambahan 2–4 membolehkan waktu 2 sebesar 5–7. Dari waktu 2 ke waktu 3 yang 10, tambahan 2–4 membolehkan waktu 2 sebesar 6–8. Nilai yang memenuhi keduanya hanya 6 atau 7. Kenaikan volume dari 0 menjadi 3 pada selang waktu 0–1 juga memenuhi aturan; bagian yang hilang harus cocok dengan data sebelum dan sesudahnya.
 
-## 69. Sulit
+## 69. Sulit — ID 38034
 
-Panjang tunas tercatat 5 cm pada awal dan 10 cm pada akhir; kedua ukuran telah diperiksa. Dua selang di antaranya hanya dilaporkan pertambahan 2 cm lalu 2 cm. Guru memastikan tepat satu dari dua angka pertambahan itu salah, sedangkan pertambahan sebenarnya tidak negatif. Tinggi pada pertemuan kedua selang yang masih mungkin ialah ....
+Kartu tinggi tanaman yang sudah diperiksa menunjukkan 5 cm pada awal dan 10 cm pada akhir. Dua catatan pertambahan berturut-turut tertulis 2 cm dan 2 cm. Tepat satu pertambahan salah. Berapa tinggi tanaman pada batas kedua selang?
 
-A. pasti 9 cm
-B. 7 atau 8 cm; kedua urutan masih mungkin
-C. pasti 7 cm
-D. pasti 8 cm
+- **A.** Pasti 7 cm
+- **B.** 7 atau 8 cm
+- **C.** Pasti 8 cm
+- **D.** Pasti 9 cm
 
-**Kunci: B.** Pertambahan total 10−5=5. Jika satu pertambahan tetap 2, yang salah harus diperbaiki menjadi 3. Kemungkinannya 2 lalu 3, memberi tinggi tengah 7, atau 3 lalu 2, memberi 8. Dua data ujung serta batas tepat satu salah belum memilih satu dari dua susunan itu; perlu informasi pertengahan.
+**Kunci: B.** Total pertambahan 5 cm. Satu angka 2 benar, angka lainnya harus 3. Urutan dapat 2 lalu 3 atau 3 lalu 2, sehingga tinggi tengah 7 atau 8 cm.
 
-## 70. Sulit
+## 70. Sulit — ID 38036
 
-Dua jam pasir tepat berdurasi 4 menit dan 7 menit dimulai bersama. Dalam model ini aliran pasir tetap dan pembalikan berlangsung seketika. Jam 4 dibalik ketika habis pada menit 4. Jam 7 dibalik ketika habis pada menit 7. Pada menit 8, jam 4 habis lagi; saat itu jam 7 yang baru berjalan 1 menit langsung dibalik. Pada jam pasir, bagian pasir yang sudah turun menjadi bagian yang harus turun setelah dibalik. Kapan jam 7 akan habis setelah pembalikan terakhir, dihitung sejak awal kegiatan?
+Jam pasir A habis dalam 4 menit, B dalam 7 menit. Keduanya dimulai bersama. A dibalik pada menit 4 dan B pada menit 7. Saat A habis lagi pada menit 8, B dibalik sekali lagi. Dalam model dengan aliran tetap dan pembalikan seketika, pada menit ke berapa B habis berikutnya?
 
-A. menit 9
-B. menit 15
-C. menit 14
-D. menit 11
+- **A.** 9
+- **B.** 14
+- **C.** 15
+- **D.** 11
 
-**Kunci: A.** Sejak dibalik pada 7 sampai 8, hanya satu menit pasir yang telah turun pada jam 7. Ketika dibalik lagi, bagian yang sudah turun itu berada di atas dan memerlukan satu menit untuk turun. Maka habis pada 9. Menganggap jam kembali penuh 7 menit setiap dibalik mengabaikan posisi pasir ketika pembalikan terjadi sebelum habis.
+**Kunci: A.** Setelah pembalikan menit 7, hanya pasir sebanyak satu menit yang turun sebelum menit 8. Saat dibalik lagi, bagian itu berada di atas dan habis satu menit kemudian, pada menit 9.
 
-## 71. Sulit
+## 71. Sulit — ID 38038
 
-Isi tiga kotak hanya mungkin P=(2, 4, 6), Q=(3, 3, 6), R=(2, 5, 5), menurut urutan A, B, C. Semua keping sejenis. Penguji ingin menentukan susunan mana yang sebenarnya dengan membuka isi satu kotak saja. Kotak yang cukup untuk membedakan ketiganya ialah ....
+Tiga kotak A, B, C berisi keping. Susunan yang mungkin hanya P: 2, 4, 6; Q: 3, 3, 6; R: 2, 5, 5. Semua jumlah ditulis menurut urutan A, B, C. Kotak mana cukup diperiksa satu kali untuk menentukan susunan?
 
-A. B, karena isinya 4, 3, 5 pada tiga kemungkinan, semuanya berbeda
-B. C, karena 6 dan 5 sudah membedakan seluruh tiga susunan
-C. A, karena 2 dan 3 sudah membedakan seluruh tiga susunan
-D. tidak ada; total sama dianggap membuat satu kotak tidak dapat membedakan susunan
+- **A.** B
+- **B.** A
+- **C.** C
+- **D.** Tidak ada
 
-**Kunci: A.** B mempunyai tiga isi berbeda sehingga satu penghitungan membedakan P, Q, R. A 2 masih dapat P atau R, C 6 masih dapat P atau Q. Kesamaan total 12 tidak membuat rincian sama. Pemeriksaan dipilih dari daya pembeda hasilnya, bukan hanya benda mana yang pertama ditulis.
+**Kunci: A.** Kotak B memiliki 4, 3, atau 5 keping, sehingga tiap kemungkinan dapat dikenali dari satu hitungan. A bernilai 2 pada P dan R; C bernilai 6 pada P dan Q.
 
-## 72. Sulit
+## 72. Sulit — ID 38040
 
-Target uji adalah tiga ulangan sah untuk bahan A dan tiga untuk B. Pada setiap uji standar, panjang serta lebar lembar masing-masing 10 cm dan air 10 mL. Catatan: A-1 sesuai, A-2 memakai 20 mL, A-3 sesuai; B-1 sesuai, B-2 memakai lembar 10×20 cm. Semua lembar serta hasil berbeda dan kondisi lainnya sesuai. Tambahan uji paling sedikit agar target tercapai, tanpa menyebut hasil nonstandar sebagai ulangan standar, ialah ....
+Target kartu percobaan adalah tiga hasil standar untuk A dan tiga untuk B. A memiliki dua hasil standar dan satu hasil dengan takaran berbeda. B memiliki satu hasil standar dan satu hasil dengan ukuran lembar berbeda. Berapa percobaan standar tambahan yang diperlukan tanpa menghapus catatan nonstandar?
 
-A. tiga uji: dua A dan satu B
-B. enam uji baru wajib karena adanya dua hasil nonstandar membatalkan semua hasil lain
-C. tiga uji: satu A dan dua B; dua hasil nonstandar tetap dicatat dengan keterangan tersendiri
-D. satu uji saja karena sudah ada lima hasil dan target seluruhnya enam
+- **A.** Tiga: dua A dan satu B
+- **B.** Satu: cukup agar total enam
+- **C.** Tiga: satu A dan dua B
+- **D.** Enam: semua hasil awal harus diganti
 
-**Kunci: C.** A sudah mempunyai dua ulangan sesuai standar, B satu. Untuk masing-masing tiga diperlukan tambahan satu uji A dan dua uji B, total tiga. A-2 dan B-2 lama mempunyai kondisi berbeda sehingga tidak dicampurkan seolah standar, tetapi catatan serta alasannya tetap dijaga. Dua hasil berbeda kondisi tidak menghapus tiga hasil lama yang sesuai.
+**Kunci: C.** A masih kurang satu hasil standar, B kurang dua, jadi total tiga. Dua catatan dengan kondisi berbeda tetap disimpan dengan keterangan tersendiri.
 
-## 73. Sulit
+## 73. Sulit — ID 75524
 
-Empat data awal 2,4,6,x mempunyai rata-rata 5. Nilai x dan total sesudah x dikoreksi menjadi 10 ialah ....
+Empat data awal memiliki rata-rata 6. Tiga nilai diketahui 3, 5, dan 8. Nilai keempat kemudian dikoreksi menjadi 10. Berapa nilai keempat sebelum koreksi dan rata-rata setelah koreksi?
 
-A. x 8,total 20
-B. x 6,total 20
-C. x 10,total 22
-D. x 8,total 22
+- **A.** 6 dan 6,5
+- **B.** 8 dan 6
+- **C.** 10 dan 7
+- **D.** 8 dan 6,5
 
-**Kunci: D.** Total awal 4×5=20, tiga diketahui 12,sehingga x 8. Koreksi 8 ke 10 menambah dua, total 22.
+**Kunci: D.** Total awal 4×6=24. Tiga data berjumlah16 sehingga data keempat awal8. Setelah diubah menjadi10, total26 dan rata-rata26÷4=6,5.
 
-## 74. Sulit
+## 74. Sulit — ID 75526
 
-P 5,5,11,Q 6,7,8. Keduanya total 21. Target setiap ulangan minimal 5 dan maksimal 9. Yang memenuhi ialah ....
+Tiga bahan model memberikan hasil P 4,7,10; Q 5,7,9; R 6,6,9. Semuanya total 21. Aturan meminta setiap ulangan antara 5 dan 9 termasuk batasnya. Mana memenuhi?
 
-A. tidak ada
-B. Q saja
-C. P saja
-D. P dan Q
+- **A.** P dan Q
+- **B.** Q dan R
+- **C.** P dan R
+- **D.** Semua bahan
 
-**Kunci: B.** P 11 melampaui 9, Q 6/7/8 semuanya dalam rentang. Rata-rata sama 7 tidak menggantikan syarat tiap ulangan.
+**Kunci: B.** P memiliki empat dan sepuluh di luar batas. Semua angka Q dan R berada dalam rentang. Total serta rata-rata sama tidak menjamin semua ulangan memenuhi.
 
-## 75. Sulit
+## 75. Sulit — ID 75528
 
-Dua hipotesis memprediksi sama untuk kasus A/B, tetapi berbeda pada C. Data A/B cocok keduanya. Pengamatan lanjutan paling membedakan ialah ....
+Hipotesis X dan Y sama-sama memprediksi hasil 8 pada kondisi A. Pada kondisi B, X memprediksi 10 dan Y memprediksi 6. Data A sudah sesuai keduanya. Data tambahan mana dapat membedakan dugaan?
 
-A. salinan B
-B. memilih nama hipotesis pendek
-C. salinan A
-D. C dengan metode dan acuan yang sesuai
+- **A.** Salinan angka 8 dari kondisi A.
+- **B.** Judul hipotesis yang memiliki huruf paling banyak.
+- **C.** Data kondisi A tanpa pengamatan baru.
+- **D.** Hasil yang benar-benar diperoleh pada kondisi B dengan metode sebanding.
 
-**Kunci: D.** Uji pembeda memberi prediksi yang berlainan, sehingga hasilnya dapat menilai kecocokan masing-masing. Pengulangan A/B saja tidak memisahkannya.
+**Kunci: D.** Dua prediksi pada B berbeda, sehingga hasil B dapat menilai kecocokan X dan Y. Hasil tidak harus salah satu dari 10 dan 6, sehingga keduanya masih dapat perlu ditinjau.
 
-## 76. Sulit
+## 76. Sulit — ID 75530
 
-Tiga catatan waktu P sesudah 2 sebelum 8, Q sesudah 4 sebelum 10, R sebelum 7. Irisan semua batas ialah ....
+Tiga catatan model membatasi nilai x. P: lebih dari 3 dan kurang dari 11. Q: lebih dari 5 dan kurang dari 10. R: kurang dari 9. Jika x bilangan bulat, berapa nilai yang memenuhi semuanya?
 
-A. tepat 5
-B. lebih dari 2 kurang dari 10
-C. lebih dari 4 kurang dari 7
-D. tepat 7
+- **A.** 5, 6, 7, 8, atau 9
+- **B.** 4 sampai 10
+- **C.** 6, 7, atau 8
+- **D.** 9 saja
 
-**Kunci: C.** Gabungkan batas bawah paling ketat 4 dan atas paling ketat 7. Belum ada satu angka tepat yang dipaksa di dalam rentang.
+**Kunci: C.** Batas bawah terketat ialah x>5 dan batas atas x<9. Jadi bilangan bulat 6,7,8, tidak mencakup kedua batas.
 
-## 77. Sulit
+## 77. Sulit — ID 75532
 
-Data luas P 2/Q 4 dengan hasil 10/16. Klaim Q lebih produktif hanya dari total perlu dibatasi karena ....
+Dua petak rekaan memiliki luas 2 dan 3 satuan. Jumlah tumbuhan yang terlihat masing-masing 8 dan 15. Jika seluruh petak digabung, berapa jumlah teramati per satuan luas?
 
-A. P total lebih besar
-B. kedua luas sama
-C. Q pasti lebih besar per satuan luas
-D. P 5 per satuan luas,Q 4 per satuan luas; total dan hasil per satuan luas berbeda
+- **A.** 4,5
+- **B.** 5
+- **C.** 23
+- **D.** 4,6
 
-**Kunci: D.** Bagi hasil dengan luas, P 10/2=5,Q 16/4=4. Istilah produktif perlu ukuran eksplisit, bukan otomatis total terbesar.
+**Kunci: D.** Jumlah gabungan 8+15=23, luas 2+3=5, sehingga 23÷5=4,6 per satuan luas. Rata-rata sederhana dari 4 dan 5 mengabaikan perbedaan luas.
 
-## 78. Sulit
+## 78. Sulit — ID 75534
 
-Grafik dua kategori P tinggi 3/5 skala 2,Q 4/7 skala 1. Selisih jumlah P/Q ialah ....
+Grafik P memiliki batang 2 dan 5 petak, skala 3 unit per petak. Grafik Q memiliki batang 4 dan 7 petak, skala 2 unit per petak. Selisih dua nilai pada setiap grafik dan perbandingannya ialah ...
 
-A. P 10,Q 7
-B. P 4,Q 3
-C. P 2,Q 3
-D. P 6,Q 7
+- **A.** P 3, Q 3; selisih sama.
+- **B.** P 9, Q 6; selisih P lebih besar 3 unit.
+- **C.** P 15, Q 14; selisih P lebih besar satu.
+- **D.** P 6, Q 9; selisih Q lebih besar tiga.
 
-**Kunci: B.** P(5−3)×2=4,Q(7−4)×1=3. Selisih petak tidak langsung selisih besaran bila skala berbeda.
+**Kunci: B.** Selisih tinggi masing-masing tiga petak. Skala P memberi 3×3=9, Q 3×2=6. Selisih dua grafik berbeda tiga unit.
 
-## 79. Sulit
+## 79. Sulit — ID 75536
 
-Tiga sumber: A ukur asli, B salinan A, C ukur mandiri. Dua konfirmasi mandiri dapat berasal dari ....
+Laporan A berasal dari uji guru. B menyalin A. C merupakan ringkasan B. D berasal dari ulangan lain dengan metode sebanding. Berapa asal pengamatan yang berbeda?
 
-A. A dan C jika cakupannya sebanding
-B. A dan B
-C. ketiganya otomatis tiga
-D. B saja
+- **A.** 2: A dan D
+- **B.** 1 karena semuanya mempunyai judul sama.
+- **C.** 3: A, B, dan D.
+- **D.** 4 karena ada empat laporan.
 
-**Kunci: A.** Mandiri mengacu pada asal bukti, bukan berkas. C tetap perlu diperiksa metode, waktu dan pertanyaan agar perbandingan relevan.
+**Kunci: A.** A, B, C berasal dari satu pengamatan. D merupakan pengamatan lain. Dua asal ini dapat diperbandingkan setelah cakupan dan metode dipastikan sesuai.
 
-## 80. Sulit
+## 80. Sulit — ID 75538
 
-P ada model, awal 20,masuk 7,keluar 5,akhir 19. Ada satu jalur keluar belum dicatat. Besarnya ialah ....
+Pada simulasi wadah, awal 32 unit, masuk 9, keluar tercatat 14, akhir 22. Model menyatakan hanya ada satu keluaran tambahan yang belum dicatat. Berapa besarnya?
 
-A. 7
-B. 3
-C. 5
-D. 2
+- **A.** 3 unit
+- **B.** 5 unit
+- **C.** 8 unit
+- **D.** 9 unit
 
-**Kunci: B.** 20+7−5=22 sebelum jalur hilang. Akhir 19 memberi selisih 3. Ini berlaku karena model menyatakan tidak ada perubahan lain.
+**Kunci: B.** Tanpa keluaran tambahan, isi 32+9−14=27. Akhir 22, sehingga keluaran tambahan 27−22=5.
 
-## 81. Sulit
+## 81. Sulit — ID 75540
 
-Dua pernyataan “semua P punya Q”dan“ada P”benar. Yang wajib mengikuti ialah ....
+Dalam model koleksi batu, semua batu berlabel P juga mempunyai label Q. Catatan memastikan ada dua batu berlabel P. Apa simpulan yang pasti?
 
-A. tidak ada Q
-B. ada Q
-C. semua benda P
-D. semua Q adalah P
+- **A.** Semua batu berlabel Q pasti berlabel P.
+- **B.** Ada sedikitnya dua batu berlabel Q.
+- **C.** Tidak ada batu berlabel Q.
+- **D.** Tepat dua batu berlabel Q dan tidak mungkin lebih.
 
-**Kunci: B.** Keberadaan anggota P yang semuanya Q memastikan sedikitnya satu Q. Kebalikan serta perluasan ke semua benda tidak diberikan.
+**Kunci: B.** Kedua batu P wajib memiliki Q. Batu lain mungkin juga memiliki Q sehingga jumlah tepat belum diketahui; arah aturan tidak boleh dibalik.
 
-## 82. Sulit
+## 82. Sulit — ID 75542
 
-Klaim“semua benda A lebih berat dari B”mempunyai satu uji sah A 1 lebih ringan dari B. Kesimpulan tepat ialah ....
+Laporan mengklaim bahwa semua contoh bahan A memberikan jarak lebih panjang daripada bahan B pada kondisi sebanding. Satu ulangan terverifikasi menunjukkan A 7 cm dan B 9 cm. Bagaimana menilai klaim itu?
 
-A. klaim semua terbantah tanpa menyatakan seluruh A lebih ringan
-B. klaim tetap benar jika banyak yang cocok
-C. B tidak dapat ditimbang
-D. semua A lebih ringan pasti
+- **A.** Klaim semua terbantah pada ulangan tersebut, tanpa menyatakan seluruh A lebih pendek.
+- **B.** Klaim tetap pasti benar jika sebagian ulangan lain sesuai.
+- **C.** Bahan A pasti selalu lebih pendek setelah satu ulangan.
+- **D.** Data tidak boleh dipakai karena berbeda dari klaim.
 
-**Kunci: A.** Satu anggota cakupan yang melanggar menyangkal universal. Tidak menghasilkan kebalikan universal untuk semua anggota.
+**Kunci: A.** Satu ulangan yang memenuhi cakupan tetapi tidak memenuhi hasil lebih panjang cukup membantah klaim universal. Kebalikannya untuk semua ulangan belum terbukti.
 
-## 83. Sulit
+## 83. Sulit — ID 75544
 
-Empat kebutuhan laporan: data,metode,satuan,batas. Kartu A data/metode,B metode/satuan,C satuan/batas,D batas/data. Pasangan lengkap minimum ialah ....
+Laporan harus memuat data, metode, satuan, batas dan sumber. Kartu A data/metode/satuan, B metode/batas, C satuan/batas/sumber, D data/sumber. Berapa pasangan kartu yang bersama-sama memuat kelima unsur?
 
-A. semua pasangan
-B. A–C atau B–D
-C. C–D saja
-D. A–B saja
+- **A.** 2: A dan B, C dan D
+- **B.** 1: A dan C
+- **C.** 3: A dan B, A dan D, C dan D
+- **D.** Semua pasangan
 
-**Kunci: B.** Satu kartu dua kebutuhan, sehingga minimal dua. Dua pasangan yang saling melengkapi mencakup keempatnya; lainnya hanya tiga.
+**Kunci: B.** A-C mencakup kelima unsur. A-B kehilangan sumber; A-D kehilangan batas; B-C kehilangan data; B-D kehilangan satuan; C-D kehilangan metode. Hanya satu pasangan lengkap.
 
-## 84. Sulit
+## 84. Sulit — ID 75546
 
-Rata-rata tiga hasil 6. Dua hasil 4 dan 8, hasil ketiga belum tercatat. Bila rata-ratanya sudah terverifikasi, hasil ketiga ialah ....
+Rata-rata empat hasil model adalah tujuh. Tiga data yang terlihat 4, 6, dan 9. Berapa data yang tertutup?
 
-A. 5
-B. 7
-C. 6
-D. 18
+- **A.** 7
+- **B.** 11
+- **C.** 9
+- **D.** 28
 
-**Kunci: C.** Total 18,diketahui 12,sisa 6. Jawaban diturunkan dari batas yang sah, bukan mengisi berdasarkan dugaan tanpa informasi.
+**Kunci: C.** Total empat hasil 4×7=28. Tiga data berjumlah19, sehingga data keempat 28−19=9.
 
-## 85. Sulit
+## 85. Sulit — ID 75548
 
-Dua hasil benar dari satu alat yang belum dibandingkan acuan tidak otomatis membuktikan ....
+Alat P menunjukkan 12 cm pada tiga pengukuran benda acuan yang diketahui panjangnya 10 cm. Apa perbedaan antara keterulangan dan ketepatan pada catatan P?
 
-A. alat selalu memberi ukuran tepat pada semua rentang
-B. alat dipakai dua kali
-C. acuan masih dapat diperiksa
-D. dua hasil tersebut tercatat
+- **A.** Hasil P terulang sama, tetapi berbeda dua cm dari acuan yang benar.
+- **B.** Hasil P pasti tepat karena selalu 12 cm.
+- **C.** Nilai acuan harus diubah menjadi 12 cm agar alat dianggap benar.
+- **D.** Tiga hasil sama berarti tidak perlu memeriksa acuan.
 
-**Kunci: A.** Keterulangan hasil dan ketepatan terhadap acuan berbeda. Dua hasil sama dapat tetap mempunyai bias alat yang sama.
+**Kunci: A.** Keterulangan menunjukkan hasil seragam. Ketepatan perlu dibandingkan dengan acuan; selisih 12−10=2 cm menunjukkan hasil berbeda dari acuan.
 
-## 86. Sulit
+## 86. Sulit — ID 75550
 
-Model A menjelaskan data 1/2 tetapi gagal 3,model B cocok 1/2/3. Dengan jumlah model hanya A/B dan acuan sah, yang masih cocok semua ialah ....
+Empat data pengamatan diperiksa. Model P cocok data 1 dan 2 tetapi gagal 3/4. Q cocok 1/2/3/4. R cocok 1/3/4 tetapi gagal 2. Mana yang masih cocok seluruh data, dan apa batas simpulannya?
 
-A. A dan B
-B. B pasti benar pada seluruh keadaan masa depan
-C. A saja
-D. B saja, dengan batas hanya tiga data yang diuji
+- **A.** P dan Q karena cukup cocok sebagian.
+- **B.** Q pasti benar di seluruh keadaan tanpa uji lain.
+- **C.** P, Q, R sama karena semuanya pernah cocok satu data.
+- **D.** Q saja pada empat data ini; belum membuktikan semua kondisi di masa depan.
 
-**Kunci: D.** Gagal satu kasus sah menggugurkan kesesuaian penuh A pada set. B cocok tiga tetapi generalisasi lebih luas masih perlu bukti.
+**Kunci: D.** Hanya Q memenuhi keempat data saat ini. Kesesuaian pada cakupan terbatas belum menjamin generalisasi ke kondisi lain.
 
-## 87. Sulit
+## 87. Sulit — ID 75552
 
-Tiga ulangan P 1,4,7,Q 3,4,5. Jika target total minimal 12 dan rentang maksimal 3, yang memenuhi ialah ....
+Tiga model memiliki ulangan P 2,6,10; Q 4,6,8; R 5,6,7. Aturannya total minimal18 dan rentang maksimal4. Mana memenuhi kedua batas?
 
-A. tidak ada
-B. P saja
-C. P dan Q
-D. Q saja
+- **A.** P saja
+- **B.** P dan Q
+- **C.** Semua
+- **D.** Q dan R
 
-**Kunci: D.** Keduanya total 12,P berentang 6,Q 2. Hanya Q menutup dua syarat. Menilai jumlah saja mengabaikan variasi yang ikut diwajibkan.
+**Kunci: D.** Semua total18. Rentang P8, Q4, R2. Hanya Q dan R memenuhi rentang maksimal empat, termasuk tepat empat.
 
-## 88. Sulit
+## 88. Sulit — ID 75554
 
-Satu tabel memakai data pengukuran, satu grafik memakai perkiraan. Angkanya sama. Apakah status bukti menjadi sama?
+Grafik A memakai hasil ukur 10 unit. Grafik B memakai perkiraan 10 unit. Meskipun nilainya cocok, apa keterangan yang perlu dipertahankan?
 
-A. tidak, berarti keduanya salah
-B. ya, angka sama selalu asal sama
-C. tidak, cara memperoleh angka tetap berbeda meski nilai cocok
-D. ya, perkiraan otomatis terukur
+- **A.** Keduanya otomatis hasil ukur karena nilainya sama.
+- **B.** Kedua angka pasti salah karena jenis sumber berbeda.
+- **C.** A adalah pengukuran, B perkiraan; status serta cara perolehan tetap berbeda.
+- **D.** Bukti B otomatis lebih tepat karena hanya perkiraan.
 
-**Kunci: C.** Nilai sama tidak menyamakan asal serta ketidakpastian. Laporan menjelaskan metode, bukan hanya kesamaan angka.
+**Kunci: C.** Kesamaan angka tidak mengubah cara memperoleh data. Pembaca harus mengetahui apakah nilai merupakan hasil pengamatan atau perkiraan.
 
-## 89. Sulit
+## 89. Sulit — ID 75556
 
-Uji P mengubah suhu,uji Q mengubah suhu serta cahaya. Keduanya hasil naik. Untuk menelaah tambahan perubahan cahaya dengan suhu sama, diperlukan ....
+Empat kondisi model berupa P suhu rendah/cahaya redup, Q rendah/terang, R tinggi/redup, S tinggi/terang. Pasangan mana menelaah pengaruh cahaya secara terpisah pada kedua suhu?
 
-A. jumlah huruf judul
-B. dua suhu berbeda dan cahaya berbeda
-C. salinan P dua kali
-D. dua kondisi suhu sama dan cahaya berbeda dengan faktor lain sebanding
+- **A.** P–R dan Q–S
+- **B.** P–S dan Q–R
+- **C.** P–Q dan Q–S
+- **D.** P–Q dan R–S
 
-**Kunci: D.** Pasangan membedakan faktor yang ditanya sambil menjaga faktor lain. Data awal perlu ditinjau apakah benar memenuhi kesetaraan itu sebelum klaim sebab.
+**Kunci: D.** P-Q menjaga suhu rendah, R-S menjaga suhu tinggi. Dalam kedua pasangan, cahaya berbeda. Pasangan lain mengubah suhu atau kedua unsur bersama.
 
-## 90. Sulit
+## 90. Sulit — ID 75558
 
-Empat tugas A/B/C/D sekali. A sebelum B, C sebelum D, B sebelum D. Banyak urutan yang memenuhi ialah ....
+Lima kartu pekerjaan: A periksa data, B periksa satuan, C hitung hasil setelah A dan B, D cocokkan sumber sebelum C, E tulis laporan sesudah C. Berapa urutan yang sah?
 
-A. 4
-B. 6
-C. 3
-D. 2
+- **A.** 3
+- **B.** 4
+- **C.** 6
+- **D.** 12
 
-**Kunci: C.** D terakhir, tiga awal dengan A sebelum B:A-B-C,A-C-B,C-A-B. Ini model pemeriksaan berketergantungan yang eksplisit.
+**Kunci: C.** A,B,D semuanya harus selesai sebelum C, dan E sesudah C. Tiga tugas pertama dapat diurutkan 3×2×1=6 cara; C dan E tetap dua terakhir.
 
-## 91. Sulit
+## 91. Sulit — ID 75560
 
-Data awal P 3 akhir 9,Q 7 akhir 12,R 4 akhir 10. Pertambahan terbesar serta tinggi akhir terbesar ialah ....
+P panjang awal 4 akhir 11, Q awal 8 akhir 13, R awal 3 akhir 10, S awal 7 akhir 12. Mana pertambahan terbesar dan mana nilai akhir terbesar?
 
-A. P/R bertambah 6, Q akhir 12
-B. R akhir tertinggi
-C. Q pada keduanya
-D. semua pertambahan sama
+- **A.** P dan R bertambah tujuh; Q akhir 13 paling besar.
+- **B.** Q pada kedua ukuran.
+- **C.** P akhir terbesar; R pertambahan terkecil.
+- **D.** Semua bertambah lima.
 
-**Kunci: A.** P 6,Q 5,R 6. Akhir Q 12 lebih dari R 10/P 9. Urutan dua ukuran berbeda sehingga keduanya dilaporkan sesuai pertanyaan.
+**Kunci: A.** Pertambahan P7,Q5,R7,S5. Akhir terbesar Q13. Pertambahan dan nilai akhir mengukur hal berbeda.
 
-## 92. Sulit
+## 92. Sulit — ID 75562
 
-P ada set 12 contoh,9 benar,2 salah,1 belum diverifikasi. Angka keberhasilan yang pasti setidaknya ialah ....
+Dari 16 contoh, 10 telah dipastikan sesuai klaim, 3 terbukti tidak sesuai, dan 3 belum diperiksa. Berapa rentang jumlah yang pada akhirnya mungkin sesuai klaim?
 
-A. semua 12 belum
-B. 10 dari 12 pasti
-C. 9 dari 9 seluruh set
-D. 9 dari 12, tetapi satu belum tidak otomatis salah
+- **A.** 13–16 contoh
+- **B.** 10–16 contoh
+- **C.** 3–10 contoh
+- **D.** 10–13 contoh
 
-**Kunci: D.** Sembilan benar telah terkonfirmasi. Satu belum dapat menambah benar atau salah, sehingga batas diketahui dibedakan dari hasil akhir tunggal.
+**Kunci: D.** Sepuluh sudah sesuai. Tiga yang belum diperiksa dapat menambah nol hingga tiga, sedangkan tiga yang telah terbukti tidak sesuai tidak bisa dihitung. Rentangnya 10 sampai 13.
 
-## 93. Sulit
+## 93. Sulit — ID 75564
 
-Sebuah klaim memakai total 20 untuk dua kelompok masing-masing 2 dan 5 anggota. Untuk rata-rata gabungan, informasi tambahan yang diperlukan ialah ....
+Laporan menyebut “total 24” untuk dua kelompok berisi tiga dan lima benda, tetapi tidak jelas apakah 24 total bersama atau total setiap kelompok. Jika hendak menentukan rata-rata gabungan, apa dua nilai yang mungkin menurut dua makna itu?
 
-A. jumlah kata
-B. nama penulis saja
-C. warna tabel saja
-D. apakah 20 total bersama atau 20 tiap kelompok; definisi total belum jelas
+- **A.** 24 jika total bersama, 48 jika total tiap kelompok.
+- **B.** 8 jika total bersama, 5 jika total tiap kelompok.
+- **C.** Keduanya pasti 24.
+- **D.** 3 jika total bersama, 6 jika total tiap kelompok.
 
-**Kunci: D.** Arti angka menentukan operasi. Jika total bersama 20 dibagi 7,jika 20 tiap kelompok total 40 dibagi 7. Klarifikasi diperlukan sebelum memberi satu hasil.
+**Kunci: D.** Total bersama 24 dibagi delapan menjadi3. Jika masing-masing kelompok total24, gabungan48 dibagi delapan menjadi6. Definisi total harus dipastikan.
 
-## 94. Sulit
+## 94. Sulit — ID 75566
 
-Tabel berisi 8 catatan, dua ternyata salinan tambahan dari dua ulangan yang sudah dihitung. Banyak ulangan berbeda setelah koreksi ialah ....
+Daftar 12 catatan berisi tiga salinan tambahan dari ulangan yang sudah dihitung. Setelah salinan dibuang, ditemukan satu catatan asli menggunakan metode lain dan tidak memenuhi syarat untuk perbandingan. Berapa ulangan berbeda yang tetap cocok dengan syarat?
 
-A. 4
-B. 6
-C. 10
-D. 8
+- **A.** 9
+- **B.** 8
+- **C.** 11
+- **D.** 12
 
-**Kunci: B.** Kurangi dua tambahan dari delapan, tetapi simpan masing-masing ulangan asli. Salinan tidak menjadi percobaan baru.
+**Kunci: B.** Hapus tiga salinan tambahan sehingga ada sembilan ulangan asli. Satu ulangan metode berbeda tidak dipakai dalam perbandingan ini, tersisa delapan; penyisihan metode dicatat, bukan disembunyikan.
 
-## 95. Sulit
+## 95. Sulit — ID 75568
 
-Dua hipotesis sama-sama cocok set awal. Setelah uji pembeda, H 1 memprediksi naik,H 2 turun, hasil sah tetap. Penilaian ialah ....
+Hipotesis H1 memprediksi nilai naik dari 10 ke 12, H2 turun dari 10 ke 8. Uji pembeda yang sudah diperiksa justru menghasilkan 10. Apa simpulan yang tepat?
 
-A. H 2 pasti benar
-B. hasil tidak cocok kedua prediksi pada kasus ini, perlu tinjau model/asumsi
-C. H 1 pasti benar
-D. hasil harus diubah naik atau turun
+- **A.** H1 pasti benar karena 10 mendekati 12.
+- **B.** Kedua prediksi tidak cocok pada uji ini; tinjau dugaan atau asumsi.
+- **C.** H2 pasti benar karena 10 mendekati 8.
+- **D.** Hasil harus diubah menjadi salah satu prediksi.
 
-**Kunci: B.** Uji tidak harus memenangkan salah satu bila hasilnya di luar kedua prediksi. Kejujuran data lebih penting daripada memaksa dua pilihan dugaan.
+**Kunci: B.** Hasil tetap 10, tidak naik maupun turun seperti prediksi. Uji pembeda tidak harus mengesahkan salah satu dugaan jika keduanya tidak cocok.
 
-## 96. Sulit
+## 96. Sulit — ID 75570
 
-Catatan asli 3,5,7, laporan total 16. Satu angka salin salah, dua lain benar, total 16 sudah dipastikan dari sumber lain. Jika angka yang salah ialah yang semula dicatat 7, nilai benarnya ialah ....
+Tabel empat angka 2,5,6,8 mempunyai total tertulis 21. Sumber terpisah yang diperiksa memastikan total sebenarnya 24, dan hanya angka ketiga salah salin. Berapa nilai benar angka ketiga?
 
-A. 6
-B. 10
-C. 9
-D. 8
+- **A.** 6
+- **B.** 11
+- **C.** 12
+- **D.** 9
 
-**Kunci: D.** Dua benar 3+5=8, total 16 memerlukan angka terakhir 8. Koreksi didasarkan informasi tambahan, bukan memilih nilai yang tampak dekat saja.
+**Kunci: D.** Angka lain yang benar berjumlah 2+5+8=15. Total benar 24, jadi angka ketiga seharusnya 24−15=9. Informasi jumlah dan lokasi kesalahan memungkinkan koreksi.
 
-## 97. Sulit
+## 97. Sulit — ID 75572
 
-P ada diagram, semua jalur P ke T melewati Q. Tugas menjelaskan mengapa memutus Q memutus jalur. Alasan yang relevan ialah ....
+Model pemeriksaan laporan mempunyai jalur data P→A→Q dan P→B→Q. Dari Q ada dua jalur menuju ringkasan T: Q→T atau Q→C→T. Semua panah ini adalah seluruh hubungan yang diizinkan. Berapa jalur berbeda dari P ke T dan titik apa yang dilalui semuanya selain awal dan akhir?
 
-A. T terletak di kanan kertas
-B. nama pendek
-C. Q warnanya paling cerah
-D. Q ada pada setiap jalur yang diizinkan, bukan sekadar paling besar digambar
+- **A.** 2 jalur; A
+- **B.** 4 jalur; C
+- **C.** 3 jalur; B
+- **D.** 4 jalur; Q
 
-**Kunci: D.** Kesimpulan tentang jalur berasal dari struktur hubungan. Tampilan ukuran/warna tidak menggantikan syarat bahwa semua jalur melewati Q.
+**Kunci: D.** Dua pilihan menuju Q dapat disambung dengan dua pilihan dari Q menuju T, sehingga 2×2=4 jalur. Q ada pada semuanya; A, B, dan C tidak. Ini model jejak pemeriksaan, bukan perubahan dunia nyata.
 
-## 98. Sulit
+## 98. Sulit — ID 75574
 
-Draf P benar angkanya tetapi salah satuan,Q benar satuan angkanya salah,R keduanya benar namun waktu salah. Target angka,satuan,waktu benar. Kesimpulan tepat ialah ....
+Empat draf data dinilai dari angka, satuan, dan waktu yang tepat. P gagal satuan saja; Q gagal angka dan waktu; R gagal waktu saja; S memenuhi semua. Jika satu koreksi memperbaiki satu aspek satu draf, berapa koreksi diperlukan agar semua benar?
 
-A. P selalu siap karena angka
-B. R langsung siap karena dua aspek cukup
-C. gabungkan kelebihan versi tanpa membetulkan masing-masing
-D. belum ada lengkap; perbaiki bagian yang gagal tiap versi dari sumber
+- **A.** 3
+- **B.** 5
+- **C.** 6
+- **D.** 4
 
-**Kunci: D.** Setiap versi yang dipakai perlu lengkap. Kebenaran sebagian tidak mengesahkan bagian lain yang belum sesuai.
+**Kunci: D.** P perlu satu, Q dua, R satu, S tidak perlu. Total empat; setiap draf harus memuat ketiga aspek yang benar sendiri.
 
-## 99. Sulit
+## 99. Sulit — ID 75576
 
-Satu data baru menyangkal dugaan umum. Peneliti mencatatnya, memeriksa metode, lalu membatasi dugaan. Sikap itu ....
+Data awal mendukung dugaan bahwa bahan P selalu mempunyai hasil lebih besar daripada Q. Uji baru terverifikasi menunjukkan Q lebih besar pada kondisi lain. Bagaimana memperbaiki laporan?
 
-A. mewajibkan semua angka diganti
-B. berarti dugaan tidak boleh dibuat
-C. membuktikan penelitian selalu gagal
-D. menjaga hubungan bukti dan klaim tanpa menghapus data yang sah
+- **A.** Hapus uji baru agar pola lama tetap berlaku.
+- **B.** Anggap data awal seluruhnya palsu karena satu hasil berbeda.
+- **C.** Ganti dugaan menjadi Q selalu lebih besar pada semua kondisi.
+- **D.** Jelaskan kondisi yang mendukung P, catat uji baru, dan batasi klaim selalu.
 
-**Kunci: D.** Sains mencakup pengujian serta revisi. Dugaan dapat berguna walau perlu dipersempit; bukti yang tidak cocok tidak disembunyikan.
+**Kunci: D.** Bukti awal dan baru perlu dipertahankan. Uji baru membantah klaim universal, tetapi belum membuktikan klaim universal kebalikannya.
 
-## 100. Sulit
+## 100. Sulit — ID 75578
 
-Tiga pertanyaan belum terjawab diberi label“belum diketahui”. Ringkasan menggantinya“tidak terjadi”. Perbaikan yang tepat ialah ....
+Tabel memuat empat keterangan: A telah diamati terjadi, B teramati tidak terjadi, C belum diamati, D masih dugaan. Ringkasan menggabungkan B, C, D menjadi “pasti tidak terjadi”. Apa koreksi yang tepat?
 
-A. hapus sebagian yang sudah terukur
-B. pertahankan agar semua terisi
-C. pulihkan status belum diketahui; ketiadaan bukti belum sama dengan bukti ketiadaan
-D. ubah semua menjadi terjadi
+- **A.** Semua status harus diubah menjadi tidak terjadi.
+- **B.** A dan D pasti terjadi karena keduanya tertulis.
+- **C.** Pertahankan empat status berbeda; hanya B yang teramati tidak terjadi.
+- **D.** C dan D menjadi B karena tidak ada angka yang pasti.
 
-**Kunci: C.** Dua status berbeda membawa implikasi berbeda. Laporan tidak menambah kepastian hanya demi mengisi semua bagian.
+**Kunci: C.** Tidak diamati dan masih dugaan tidak sama dengan bukti tidak terjadi. Laporan harus mempertahankan status yang benar-benar didukung.

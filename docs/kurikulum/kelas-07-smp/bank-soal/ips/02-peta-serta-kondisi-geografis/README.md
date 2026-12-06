@@ -30,3 +30,19 @@
 6. [ips-02.png](gambar/ips-02.png).
 
 [Kembali ke mata pelajaran](../README.md).
+
+
+<!-- shared-language-20261204-307 -->
+
+## Sinkronisasi ID bersama — tahap 307
+
+1. 42 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 58 baris lain tidak berubah pada tahap ini. Kumulatif 42 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-307.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).
+
+
+<!-- shared-language-20261204-369 -->
+
+## Sinkronisasi ID bersama — tahap 369
+
+1. 16 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 84 baris lain tidak berubah pada tahap ini. Kumulatif 58 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-369.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

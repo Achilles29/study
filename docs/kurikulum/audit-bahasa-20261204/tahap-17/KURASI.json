@@ -1,0 +1,328 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "a259384e18985ec4dfccbea6ca53ff8dac0a271748388fbb5bf7d0e544efeca5",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_review_extent": "All100 old prompts, options, keys and explanations read. Old nine-pattern easy, six-pattern medium and eight-pattern hard repeated names and situations; literal {name} remained in options, school arrival at night repeated, and some questions had Hello and Good evening both defensible. No audio existed. New items vary names, pronouns, greeting function, farewell and time, context, word choice, responding to question, speaker identity, sequence, correction and two or more constraints. Indonesian scaffolding reduces unnecessary English reading load; learner still selects or interprets short English utterances. 32 actual English oral stimuli added.",
+  "audio": {
+    "manifest_sha256": "d5ed49a6b484471e72b78eb4dce84e61bc57e68ba90d4f2a1828b03a3eddc537",
+    "review_sha256": "d7aa61b93c7afc1a7417ed04e5156e2f5ef0cc36854afe42f97de3d487c1be1b",
+    "mp3_files": 32,
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "recognizer_review": {
+      "status": "semantic_review_passed",
+      "audio_manifest_sha256": "d5ed49a6b484471e72b78eb4dce84e61bc57e68ba90d4f2a1828b03a3eddc537",
+      "transcript_sha256": "cd8892d1aa93b9d6b70703da6361526c870c3a3458a03f480b57f719bd544cab",
+      "clips": 32,
+      "reviewed_all_transcripts": true,
+      "human_listening_claim": false,
+      "refined_numbers": [
+        2,
+        20,
+        60,
+        61,
+        65,
+        77,
+        81,
+        87
+      ],
+      "refined_again": [
+        87
+      ],
+      "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+      "voice_license": {
+        "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+        "trainer_url": "https://brycebeattie.com/files/tts/",
+        "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+        "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Lessac model considered but rejected due to restrictive underlying dataset terms; none of its clips published."
+      },
+      "checks": [
+        {
+          "number": 2,
+          "sha256": "5cb77f3568e2daae8d6dcb3fb7c7a180012775d1cb6a69dd1f78d1ce7e43fb64",
+          "transcript": "Hello everyone in the room.",
+          "answer": "semua orang",
+          "note": "Everyone in the room: all listeners.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 5,
+          "sha256": "7433e99a7b26156b7254f7f58b6751cf3ac5159de9714525dd0c3f84276975a1",
+          "transcript": "What is your name?",
+          "answer": "nama",
+          "note": "What is your name: requests name.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 9,
+          "sha256": "dcd4b400c437d9b4721f1d363498aff41026fb8a7c6c8b586f7b780ba6a510ba",
+          "transcript": "Good afternoon, class.",
+          "answer": "siang",
+          "note": "Good afternoon: time after midday.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 12,
+          "sha256": "2f46933804ef2e1c301cf8e5dcb3370b07c64e4f60bec684e1c36f4c72a3f2cc",
+          "transcript": "See you tomorrow, Jack.",
+          "answer": "besok",
+          "note": "See you tomorrow: tomorrow.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 16,
+          "sha256": "1d922f6dfea7a1935ed75b0c0d267180990e0f219aa4325094f871229afc2f1f",
+          "transcript": "Hi there, I'm Sam.",
+          "answer": "Sam",
+          "note": "I'm Sam: speaker Sam.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 20,
+          "sha256": "0141ccf4378af0a79b178c01fb1d42c72c5bb68cb585d9ef5dd799dd025784ec",
+          "transcript": "Today I feel happy.",
+          "answer": "senang",
+          "note": "Today I feel happy: happy, not unhappy as initial transcription.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 24,
+          "sha256": "0b665ce66bc5b1444045362dafe5ccac730dd5adc075fde2dd26651484c96785",
+          "transcript": "Good evening, Grandma.",
+          "answer": "Good evening.",
+          "note": "Good evening: evening greeting.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 28,
+          "sha256": "dcb08e737b694f92bd876cf2fde13565218064b2681d479250e7967067aab9a7",
+          "transcript": "I'm fine, thank you.",
+          "answer": "How are you?",
+          "note": "I'm fine, thank you: answers how are you.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 32,
+          "sha256": "541e17d0118565b3c9f278448b375d4f84c80cc5a1e70e83beee0b9fd1fef00b",
+          "transcript": "Hello, my name is Rose.",
+          "answer": "menyapa dan menyebut nama sendiri",
+          "note": "Hello followed by my name is Rose: greeting and self-introduction.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 36,
+          "sha256": "812b5ac0b4de98227830eab8b0e52d568a827776f111bf1630dabb0490d9fc52",
+          "transcript": "I'm a little tired today.",
+          "answer": "sedikit lelah hari ini",
+          "note": "A little tired today: slightly tired.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 40,
+          "sha256": "6a398039b19b696fd9c15037195acf663eeb18a4463c1ff4a84226f80318424b",
+          "transcript": "Good morning, Miss Lee. How are you?",
+          "answer": "kabarnya",
+          "note": "Miss Lee addressed; how are you asks her condition.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 44,
+          "sha256": "7d338f950a978845124a89dac8fe6128cf69272c36955354e2da6b6879e55b82",
+          "transcript": "Bye for now. See you this afternoon.",
+          "answer": "siang atau sore ini",
+          "note": "Bye for now; this afternoon is the return plan.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 48,
+          "sha256": "1a2cd8442f72f2454c87b19c0f410e551b1f5ff4b5acd9dd319f1fefa775dc8a",
+          "transcript": "It's nice to meet you Tom.",
+          "answer": "senang berkenalan dengan Tom",
+          "note": "Nice to meet you, Tom: pleasure at meeting Tom.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 52,
+          "sha256": "9d31c71dd5c6892808c649a756d9e2c08cddea0f889df24cf5ca5f3a5525bec3",
+          "transcript": "Hello, this is my friend, Emma.",
+          "answer": "teman pembicara",
+          "note": "This is my friend Emma: Emma is a friend, not speaker.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 56,
+          "sha256": "3f20c4faa143498b63613bb0dd72c0b453d161d5fc95d5136878b6c4e7970591",
+          "transcript": "Hi, I'm Lucy. What's your name?",
+          "answer": "mengetahui nama temannya",
+          "note": "I'm Lucy; what's your name asks listener's name.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 60,
+          "sha256": "dd75a3a8fc37d506ea8f4ca5ecdb8e760ae34f090cc08dc8cbc121f7123372db",
+          "transcript": "Ben, I feel sad today. How are you?",
+          "answer": "pembicara sedih dan menanyakan kabar Ben",
+          "note": "Ben addressed; I feel sad; how are you requests his condition.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 61,
+          "sha256": "5ad92d0e1af3e169dd4a26f7244f959d9c470b30e52c00513b2748cb3dee4830",
+          "transcript": "Good morning, Tom. My name is Jack. Nice to meet you.",
+          "answer": "Jack — sapaan pagi",
+          "note": "Tom addressed; my name is Jack identifies speaker; good morning greeting.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 63,
+          "sha256": "043b0ba30ba664c3ef3f69297e050b657c74e6ca1650edf904155fe9ed3db6dd",
+          "transcript": "Hello, Anna. This is my friend Ben. See you later.",
+          "answer": "Anna disapa, Ben diperkenalkan sebagai teman, lalu pembicara berpamitan.",
+          "note": "Anna addressed; Ben introduced as friend; see you later is farewell.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 65,
+          "sha256": "588ce681af77b879a74053496190e3d3ba39c281e14e4dcf425aad7a785996c1",
+          "transcript": "Anna, I am fine, thank you. How are you today?",
+          "answer": "I'm happy, thank you.",
+          "note": "Anna addressed and asked how she is; question gives happy condition.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 67,
+          "sha256": "3a6f9c979a177026cf0712cad32ceb9644a0c8c4b63dca8fe92f9771bf40115c",
+          "transcript": "Good evening, Mom. I'm going to bed now. Good night.",
+          "answer": "yang pertama menyapa ibu, yang terakhir mengucapkan selamat tidur",
+          "note": "Good evening greeting then going to bed and good night. ASR spells Mum as Mom (same relation, not key).",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 69,
+          "sha256": "ac9a70b95435ddbb14ca4744ffc53b7898fefcd469b69e4353bce193d56a2cdb",
+          "transcript": "Hi I'm Tom, not Tim, my name is Tom.",
+          "answer": "Tom",
+          "note": "Tom, not Tim, explicit correction.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 71,
+          "sha256": "06fa608050ff812a4f768cecc3af0d8d508b0571ee9f600530248db929b9467d",
+          "transcript": "Bye, Dad. I'll see you after school today.",
+          "answer": "See you after school today.",
+          "note": "After school today, not tomorrow.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 73,
+          "sha256": "aeffe1ad8d5afb9cc0ad9a8b2ddd10d059c6ade5ef0069ce17d2644e9b2882a7",
+          "transcript": "Hi, Ben. What's your name again? And how are you today?",
+          "answer": "I'm Ben. I'm tired today.",
+          "note": "Name question first, condition question second; prompt specifies Ben is tired.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 75,
+          "sha256": "ceab28197d135d037029b43e459b4f48f8ea9ca7cd38d9a284102e06a1541efb",
+          "transcript": "Good afternoon, Ms. Brown. I'm Lily and this is my friend, Emma.",
+          "answer": "Lily; Emma",
+          "note": "Lily introduces herself and Emma as friend. ASR Ms./Miss title difference is not key.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 77,
+          "sha256": "6f4cc1807438fc645a4d1e747d8b2bd138f286115ab8d61f8988c446a1dcb146",
+          "transcript": "See you tomorrow, Lily. Sorry, I mean this afternoon.",
+          "answer": "siang atau sore hari ini",
+          "note": "Tomorrow superseded by this afternoon after sorry I mean.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 79,
+          "sha256": "fa1d5718087796009b38928e090fbb97822fda7cb63321f31e31456969052d7e",
+          "transcript": "Hi Lucy. I'm sad today. Are you happy?",
+          "answer": "Yes, I'm happy.",
+          "note": "Lucy asked are you happy; prompt specifies she is happy.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 81,
+          "sha256": "292fcb6d00bc79f45de4ea16bb5e5c1a842fed6bb4cd7420ee5921f6a7cc90b6",
+          "transcript": "Hello, my name is Alice. Nice to meet you, Rose.",
+          "answer": "Nice to meet you, too, Alice.",
+          "note": "My name is Alice; Rose addressed, so Rose replies to Alice.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 83,
+          "sha256": "f7f6719e6535d365972436c51bd71dfd5cab0b4411eb18918e6c460628c99c92",
+          "transcript": "I'm Ben. This is my friend Jack. His name is Jack, not John.",
+          "answer": "John",
+          "note": "Ben is speaker, Jack friend, explicitly not John.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 85,
+          "sha256": "b11a6707415dda0a04953b27a2c1d2b72d0c772a9102283ee45adaba548cfd1f",
+          "transcript": "Goodbye class. No school tomorrow. See you on Monday.",
+          "answer": "Monday",
+          "note": "No school tomorrow; see you on Monday.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 87,
+          "sha256": "af0647c42b5f6b0fa231cae80c6c59bde61f76afc27b1231028f0a29fcba1977",
+          "transcript": "Hi Mary, my name is Jane and this is my friend Emma.",
+          "answer": "Mary",
+          "note": "Mary addressed; Jane introduces Emma. Prompt has Emma addressing Mary too.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 89,
+          "sha256": "60e1f39be13cd485da3c2970a3b5833830eb4ed644fd2bf252d5dbdc948938e3",
+          "transcript": "Nice to meet you, Anna. My name is Kate. This is my sister, Lucy.",
+          "answer": "Kate dan Lucy",
+          "note": "Anna addressed; Kate introduces self and sister Lucy.",
+          "semantic_key_supported": true
+        },
+        {
+          "number": 91,
+          "sha256": "21c449d458df45c808c8ec18fe93b7650a2fba17c1170dd2c91c8e67352034f1",
+          "transcript": "Good morning, Sam. I'm not Tom. I'm Ben. Nice to meet you.",
+          "answer": "This is Ben.",
+          "note": "Sam addressed; speaker explicitly Ben, not Tom.",
+          "semantic_key_supported": true
+        }
+      ]
+    }
+  },
+  "images": {
+    "source_image_references": 0,
+    "new_images": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/1/3.%20Final%20Panduan%20Mata%20Pelajaran%20Bahasa%20Inggris_12_09_2025_Revisi%203.pdf",
+    "actually_read": "Panduan Bahasa Inggris2025 PDF lines551–577 and918–941 (printed pages15–16,27–28): optional Fase A language introduction/oral ability; Fase B greetings and leave-taking. Local semester1 topic1.",
+    "limits": "Fase A is optional enrichment, not a separate national mandatory English CP. Short contextual responses, vocabulary and oral recognition; multiple choice does not measure productive speaking proficiency. No empirical competition calibration."
+  },
+  "selected_post_reading_corrections": {
+    "23": "Specify self-introduction so friend is not another valid completion.",
+    "31": "Remove direct revelation of speaker.",
+    "54": "Clarify later need not imply a particular day.",
+    "61": "Do not infer arrival from greeting alone.",
+    "65": "Specify condition and answer to make uniqueness exact.",
+    "72": "Clarify whose name remains unknown.",
+    "80": "Scramble utterances before asking chronological order.",
+    "92": "Use natural arrival/bedtime scenario.",
+    "93": "Improve group greeting reasoning.",
+    "87": "Rerecord with Emma name; final recognized key and names match."
+  },
+  "limits": [
+    "100 old questions reviewed and rewritten; 32 audio clips added.",
+    "Difficulty editorial, not formal competition calibration; speaking still requires practical exercise.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty retained. Entire rest of bank pending."
+  ]
+}

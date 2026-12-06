@@ -1,1101 +1,1178 @@
-# Keberagaman agama dan budaya — kelas 4 SD
+# Keberagaman agama dan budaya — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 70 ID telah diperiksa melalui paket sumber sebelumnya dan 30 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
 
-Identitas seseorang dapat mencakup ....
+## 1. Mudah — ID 39242
 
-A. aturan bahwa setiap anggota keluarga harus sama dalam semua hal
-B. nama dan bahasa yang digunakan dalam keluarganya
-C. dugaan teman yang belum pernah ditanyakan
-D. kesukaan semua orang di kotanya
+Sebuah kartu perkenalan memuat empat kotak: nama panggilan, bahasa yang digunakan di rumah, warna kartu, dan nomor meja. Dua bagian mana berisi keterangan tentang orang yang memperkenalkan diri?
 
-**Kunci: B.** Identitas memuat keterangan tentang seseorang dan hubungannya dengan lingkungan. Keterangan perlu sesuai orang yang dimaksud, bukan dugaan atau generalisasi tentang semua warga kota.
 
-## 2. Mudah
+![Ilustrasi soal](gambar/revisi-panc3-budaya-001-v1.png)
+
+
+
+- **A.** warna kartu dan nomor meja
+- **B.** nama panggilan dan bahasa yang digunakan di rumah
+- **C.** nomor meja dan bahasa yang digunakan di rumah
+- **D.** nama panggilan dan warna kartu
+
+**Kunci: B.** Nama panggilan dan bahasa yang digunakan merupakan keterangan tentang seseorang serta lingkungannya. Warna kartu dan nomor meja hanya membantu mengatur kegiatan perkenalan.
+
+## 2. Mudah — ID 39244
 
 Makna Bhinneka Tunggal Ika yang sesuai ialah ....
 
-A. berbeda-beda tetapi tetap satu
-B. berbeda-beda sehingga tidak dapat bekerja bersama
-C. keragaman membuat satu kelompok lebih berharga dari yang lain
-D. satu bangsa hanya jika semua kebiasaan sama
+- **A.** berbeda-beda tetapi tetap satu
+- **B.** berbeda-beda sehingga tidak dapat bekerja bersama
+- **C.** keragaman membuat satu kelompok lebih berharga dari yang lain
+- **D.** satu bangsa hanya jika semua kebiasaan sama
 
 **Kunci: A.** Semboyan menekankan persatuan dalam keragaman. Persatuan tidak menuntut penghapusan semua perbedaan dan tidak menetapkan martabat berdasarkan kelompok.
 
-## 3. Mudah
+## 3. Mudah — ID 39246
 
-Teman memperkenalkan nama yang ingin dipakainya di kelas. Tindakan yang menghargai ialah ....
+Seorang teman memperkenalkan diri, “Namaku Bening. Panggil aku Bening, ya.” Beberapa teman belum pernah mendengar nama itu. Cara menyapanya yang tepat ialah ...
 
-A. menirukan bunyi namanya untuk ditertawakan
-B. membuat singkatan sendiri tanpa menanyakan kesediaannya
-C. memanggilnya dengan nama yang dikenalkan dengan sopan
-D. memilih nama mirip dari daftar lain tanpa memeriksa orang yang dimaksud
+- **A.** mengganti namanya dengan nama yang lebih biasa tanpa bertanya
+- **B.** memakai singkatan yang tidak ia setujui
+- **C.** memanggil Bening dengan sopan sesuai perkenalannya
+- **D.** menirukan bunyi nama untuk dijadikan bahan tertawaan
 
-**Kunci: C.** Memakai nama yang dikenalkan menunjukkan perhatian terhadap orang tersebut. Nama tidak dijadikan bahan ejekan atau diganti sepihak.
+**Kunci: C.** Nama yang diperkenalkan dapat dipakai dengan hormat. Jika ada kesulitan mengucapkannya, teman dapat bertanya cara pengucapan, bukan mengganti atau mengejek.
 
-## 4. Mudah
+## 4. Mudah — ID 39248
 
 Nanda lahir di Surabaya dan sekarang tinggal di Malang. Kota tempat tinggalnya sekarang ialah ....
 
-A. Surabaya
-B. belum dapat disebut meskipun sudah dijelaskan
-C. Malang
-D. kedua kota pasti tempat lahirnya
+- **A.** Surabaya
+- **B.** belum dapat disebut meskipun sudah dijelaskan
+- **C.** Malang
+- **D.** kedua kota pasti tempat lahirnya
 
 **Kunci: C.** Tempat lahir dan tempat tinggal sekarang merupakan jenis keterangan berbeda. Pada cerita ini, tempat tinggal sekarang disebut Malang.
 
-## 5. Mudah
+## 5. Mudah — ID 39250
 
 Bahasa yang lebih dahulu diperoleh seorang anak melalui interaksi awal disebut ....
 
-A. bahasa yang terakhir dipelajari di kursus
-B. bahasa yang hanya boleh digunakan ibu dan bukan anggota lain
-C. bahasa yang selalu dipakai semua warga negaranya
-D. bahasa pertama
+- **A.** bahasa yang terakhir dipelajari di kursus
+- **B.** bahasa yang hanya boleh digunakan ibu dan bukan anggota lain
+- **C.** bahasa yang selalu dipakai semua warga negaranya
+- **D.** bahasa pertama
 
 **Kunci: D.** Bahasa pertama berkaitan dengan pemerolehan awal. Ia tidak selalu sama pada semua anak dan tidak berarti hanya dipakai oleh ibu.
 
-## 6. Mudah
+## 6. Mudah — ID 39252
 
-Keluarga Arga memakai bahasa Indonesia di rumah. Keluarga Bening memakai bahasa Jawa dan Indonesia. Sikap yang sesuai ialah ....
+Di rumah Arga biasa memakai bahasa Indonesia. Bening biasa memakai bahasa Jawa dan Indonesia. Pada kegiatan perkenalan, apa yang dapat mereka lakukan?
 
-A. memaksa semua percakapan rumah menjadi sama
-B. menganggap salah satu pasti tidak mempunyai identitas
-C. menilai keluarga dari banyaknya kata yang belum dipahami teman
-D. menghargai kedua kebiasaan bahasa keluarga
+- **A.** memilih salah satu kebiasaan agar semua keluarga harus menirunya
+- **B.** mengisi kartu bahasa Bening dengan Indonesia saja tanpa bertanya
+- **C.** menilai siapa yang paling baik dari banyaknya bahasa yang dipakai di rumah
+- **D.** mengenalkan kebiasaan keluarga masing-masing dan mendengarkan dengan hormat
 
-**Kunci: D.** Kebiasaan bahasa keluarga dapat beragam. Perbedaan tidak menghilangkan identitas atau penghargaan terhadap masing-masing keluarga.
+**Kunci: D.** Kebiasaan bahasa keluarga dapat berbeda. Mengenalkan kebiasaan sendiri tidak mengharuskan kelompok menilai atau mengganti bahasa orang lain.
 
-## 7. Mudah
+## 7. Mudah — ID 39254
 
 Untuk membicarakan tugas dengan teman yang mempunyai bahasa keluarga berbeda, bahasa Indonesia dapat membantu sebagai ....
 
-A. bahasa komunikasi bersama
-B. penentu siapa yang paling berhak didengar
-C. bukti bahwa bahasa daerah tidak berguna
-D. pengganti wajib semua cerita keluarga
+- **A.** bahasa komunikasi bersama
+- **B.** penentu siapa yang paling berhak didengar
+- **C.** bukti bahwa bahasa daerah tidak berguna
+- **D.** pengganti wajib semua cerita keluarga
 
 **Kunci: A.** Bahasa Indonesia membantu komunikasi bersama. Pemakaiannya tidak meniadakan penghargaan terhadap bahasa daerah atau menentukan nilai orang.
 
-## 8. Mudah
+## 8. Mudah — ID 39256
 
-Di pameran, Rara melihat kain batik yang berbeda motif dari milik keluarganya. Pertanyaan yang membantu belajar ialah ....
+Dua kain batik pada pameran mempunyai motif berbeda. Rara ingin tahu apa yang diceritakan oleh salah satunya. Pertanyaan mana membantunya belajar dari pemandu?
 
-A. “Semua motif harus sama dengan kainku, kan?”
-B. “Boleh dijelaskan tentang motif kain ini?”
-C. “Bolehkah aku menyebut semua kain keluarga lain keliru?”
-D. “Karena berbeda, motif ini pasti salah, ya?”
+- **A.** “Motifnya berbeda dengan kainku. Apakah yang ini pasti salah?”
+- **B.** “Boleh dijelaskan nama motif ini dan kisah menurut pembuatnya?”
+- **C.** “Bolehkah semua motif diberi nama yang sama supaya mudah?”
+- **D.** “Apakah aku boleh menuliskan makna sendiri menggantikan keterangan pemandu?”
 
-**Kunci: B.** Pertanyaan terbuka memberi ruang penjelasan tentang karya dan konteksnya. Perbedaan motif tidak cukup untuk menilainya salah.
+**Kunci: B.** Pertanyaan pertama meminta keterangan tentang karya dan sumbernya. Perbedaan motif tidak cukup untuk menetapkan satu benar dan yang lain salah.
 
-## 9. Mudah
+## 9. Mudah — ID 39258
 
 Keragaman budaya dapat terlihat pada perbedaan ....
 
-A. keharusan semua teman mempunyai kesukaan sama
-B. hak untuk diperlakukan sebagai manusia
-C. bahasa, kesenian, dan kebiasaan masyarakat
-D. nilai martabat manusia berdasarkan asal
+- **A.** keharusan semua teman mempunyai kesukaan sama
+- **B.** hak untuk diperlakukan sebagai manusia
+- **C.** bahasa, kesenian, dan kebiasaan masyarakat
+- **D.** nilai martabat manusia berdasarkan asal
 
 **Kunci: C.** Bahasa, kesenian, dan kebiasaan merupakan contoh bentuk budaya yang beragam. Perbedaan itu tidak membuat martabat manusia bertingkat.
 
-## 10. Mudah
+## 10. Mudah — ID 39260
 
-Teman belum ingin menceritakan kegiatan keluarganya di depan kelas. Respons yang menghargai ialah ....
+Saat membuat kolase cerita keluarga, Mila tidak ingin membicarakan hal pribadi. Ia menawarkan memperlihatkan gambar kegiatan bermain yang bisa dibagikan. Bagaimana kelompok menerima usul Mila?
 
-A. meminta teman menebak lalu mencatat tebakan sebagai fakta
-B. menjadikan cerita pribadi syarat boleh bergabung dalam kelompok
-C. menganggap semua diam berarti tidak mempunyai budaya
-D. memberi pilihan cerita lain tanpa memaksanya membuka hal pribadi
+- **A.** minta Mila membuka semua cerita keluarga dahulu sebelum ikut
+- **B.** isi cerita yang tidak ingin dibagikan dengan dugaan teman
+- **C.** anggap Mila tidak mempunyai pengalaman keluarga karena menolak menceritakan satu bagian
+- **D.** izinkan Mila memakai gambar itu sebagai bagian kegiatan
 
-**Kunci: D.** Belajar tentang keberagaman tetap memperhatikan kesediaan berbagi. Tidak bercerita saat itu bukan bukti tidak memiliki pengalaman atau identitas budaya.
+**Kunci: D.** Belajar tentang keberagaman tidak memerlukan membuka semua hal pribadi. Pilihan cerita yang disetujui tetap memberi Mila kesempatan ikut kegiatan.
 
-## 11. Mudah
+## 11. Mudah — ID 39262
 
-Pada kartu perkenalan hanya tertulis nama “Alia”. Informasi mana belum dapat dipastikan dari tulisan nama itu saja?
+Perhatikan kartu tokoh rekaan. Bagian manakah yang tidak dapat diketahui dari isi kartu itu saja?
 
-A. huruf awal nama pada kartu adalah A
-B. suku atau keyakinan Alia
-C. tulisan pada kartu berbunyi Alia
-D. nama yang tertulis terdiri atas empat huruf
 
-**Kunci: B.** Nama serta huruf pada kartu dapat dibaca, tetapi tulisan itu tidak memastikan suku atau keyakinan. Identitas lain perlu diketahui melalui sumber yang tepat dengan penghargaan terhadap privasi.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-011-v1.png)
 
-## 12. Mudah
 
-Sikap bangga terhadap budaya keluarga dapat dilakukan dengan ....
 
-A. menilai bahwa perbedaan berarti tidak boleh berteman
-B. mengenal dan merawatnya sambil menghargai budaya lain
-C. mengganti cerita semua teman agar sama dengan keluarganya
-D. menyatakan keluarga lain tidak boleh mengenalkan budayanya
+- **A.** nama yang tertulis
+- **B.** suku atau keyakinan tokoh
+- **C.** huruf pertama nama
+- **D.** jumlah huruf pada nama
 
-**Kunci: B.** Kebanggaan dapat berjalan bersama penghargaan. Mengenal budaya sendiri tidak memerlukan perendahan atau penghapusan budaya orang lain.
+**Kunci: B.** Kartu hanya memperlihatkan tulisan “Alia”. Huruf dan nama dapat dibaca, tetapi suku serta keyakinannya tidak dapat ditetapkan dari nama saja.
 
-## 13. Mudah
+## 12. Mudah — ID 39264
+
+Nisa membawa cerita tentang lagu yang dipelajari bersama keluarganya. Rafi mengenalkan permainan yang dipelajari keluarganya. Sikap yang menunjukkan kebanggaan dan penghargaan ialah ...
+
+- **A.** Nisa menentukan bahwa hanya cerita lagu boleh diperlihatkan
+- **B.** keduanya mengenalkan pengalaman sendiri dan bersedia belajar dari cerita teman
+- **C.** Rafi menilai lagu keluarga lain lebih rendah karena tidak mengenalnya
+- **D.** keduanya menghapus semua perbedaan sebelum boleh bekerja bersama
+
+**Kunci: B.** Mengenal serta merawat budaya sendiri dapat berjalan bersama penghargaan terhadap pengalaman orang lain.
+
+## 13. Mudah — ID 39266
 
 Saat mengenal makanan yang belum pernah dilihat, tindakan yang perlu dihindari Lio ialah ....
 
-A. menyampaikan bahwa ia belum mengenal makanan itu
-B. mendengarkan cerita pembawanya
-C. mengejek makanan atau orang yang membawanya
-D. menanyakan namanya dengan sopan
+- **A.** menyampaikan bahwa ia belum mengenal makanan itu
+- **B.** mendengarkan cerita pembawanya
+- **C.** mengejek makanan atau orang yang membawanya
+- **D.** menanyakan namanya dengan sopan
 
 **Kunci: C.** Belum mengenal sesuatu dapat menjadi awal belajar. Pertanyaan dan pengakuan jujur tentang ketidaktahuan berbeda dari ejekan.
 
-## 14. Mudah
+## 14. Mudah — ID 39268
 
 Keluarga Tika mempunyai kebiasaan berkumpul untuk bercerita pada akhir pekan. Keterangan ini paling tepat disebut ....
 
-A. kebiasaan wajib semua keluarga Indonesia
-B. bukti semua tetangganya melakukan hal yang sama
-C. salah satu kebiasaan keluarga Tika
-D. aturan bahwa keluarga lain tidak boleh berkumpul pada hari berbeda
+- **A.** kebiasaan wajib semua keluarga Indonesia
+- **B.** bukti semua tetangganya melakukan hal yang sama
+- **C.** salah satu kebiasaan keluarga Tika
+- **D.** aturan bahwa keluarga lain tidak boleh berkumpul pada hari berbeda
 
 **Kunci: C.** Cerita menjelaskan satu keluarga, bukan seluruh keluarga atau tetangganya. Cakupan informasi dijaga sesuai sumbernya.
 
-## 15. Mudah
+## 15. Mudah — ID 39270
 
-Menanyakan arti kata daerah yang belum dipahami bertujuan ....
+Saat mendengar kata daerah yang belum ia kenal, Danu bertanya, “Apa artinya dalam cerita tadi?” Apa manfaat pertanyaan itu?
 
-A. menambah pemahaman dalam komunikasi
-B. menetapkan arti dari bunyi yang disukai tanpa memeriksa maksudnya
-C. menganggap penanya pasti memahami seluruh kalimat sebelum kata sulit dijelaskan
-D. membuktikan semua bahasa harus memakai kata yang sama
+- **A.** membantu Danu memahami maksud ucapan dalam konteksnya
+- **B.** membuktikan bahwa setiap bahasa harus memakai kata yang sama
+- **C.** membolehkan Danu mengganti semua ucapan teman tanpa penjelasan
+- **D.** menetapkan bahwa teman yang memakai kata berbeda tidak memahami cerita
 
-**Kunci: A.** Meminta arti membantu memahami ucapan serta konteks. Ketidaktahuan satu kata tidak menjadi dasar merendahkan bahasa atau penuturnya.
+**Kunci: A.** Arti dan konteks pemakaian dapat dijelaskan oleh orang yang memahami bahasa. Bertanya dengan hormat membantu komunikasi tanpa menghapus perbedaan bahasa.
 
-## 16. Mudah
+## 16. Mudah — ID 39272
 
-Angklung dikenal sebagai alat musik yang antara lain menggunakan ....
+Perhatikan ilustrasi empat alat musik. Angklung ditunjukkan oleh gambar yang mempunyai beberapa tabung bambu tegak dalam rangka. Panel manakah itu?
 
-A. tabung-tabung bambu dalam rangka
-B. bilah logam yang disusun untuk dipukul
-C. lembar kulit pada badan berbentuk gendang
-D. dawai yang dibentangkan pada badan alat
 
-**Kunci: A.** Angklung menggunakan tabung bambu yang dirangkai. Bentuk alat dan cara kerja tertentu membedakannya dari sekadar benda lain yang dapat dibuat dari bahan sama.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-016-v1.png)
 
-## 17. Mudah
 
-Dalam teknik batik, malam atau lilin dipakai untuk ....
 
-A. menyatukan potongan kain sebagai anyaman tanpa proses perintang warna
-B. menghapus seluruh warna hasil celupan sehingga tidak ada bagian yang dibedakan
-C. membuat semua corak menjadi sama tanpa memperhatikan rancangan
-D. menghalangi warna masuk pada bagian tertentu kain
+- **A.** B
+- **B.** A
+- **C.** C
+- **D.** D
 
-**Kunci: D.** Perintang warna merupakan unsur penting dalam teknik batik. Motif serta pemakainya dapat beragam; tampilan motif saja belum menjelaskan proses pembuatannya. Proses dengan bahan panas ditangani perajin atau pendamping, bukan dicoba anak tanpa arahan.
+**Kunci: A.** B memperlihatkan tabung-tabung bambu dalam rangka, ciri angklung. Panel A bergambar gendang, C alat berdawai, D alat bilah. Bambu juga dipakai pada benda lain, sehingga susunannya penting.
 
-## 18. Mudah
+## 17. Mudah — ID 39274
 
-Kain bermotif pada baju seseorang tidak cukup untuk menyimpulkan ....
+Pemandu menjelaskan bahwa pada pembuatan batik, bagian kain tertentu dilindungi malam sebelum kain memperoleh warna. Apa fungsi malam dalam penjelasan itu?
 
-A. bahwa ada motif yang tampak pada kain
-B. letak motif pada bagian yang sedang diamati
-C. seluruh identitas budaya orang tersebut
-D. warna yang memang terlihat pada bagian baju
+- **A.** menentukan bahwa semua kain harus bermotif sama
+- **B.** menyatukan dua potongan kain tanpa pewarnaan
+- **C.** mengganti seluruh bahan kain menjadi malam
+- **D.** merintangi warna pada bagian kain tertentu
 
-**Kunci: C.** Benda yang dikenakan dapat dipelajari, tetapi tidak mewakili seluruh identitas pemakainya. Informasi tentang seseorang tidak disimpulkan hanya dari tampilan pakaian.
+**Kunci: D.** Teknik batik memakai perintang warna pada bagian tertentu kain. Malam berfungsi sebagai bahan perintang. Motif saja tidak cukup untuk mengetahui apakah suatu kain dibuat dengan teknik batik.
 
-## 19. Mudah
+## 18. Mudah — ID 39276
+
+Rina mengenakan selendang pinjaman untuk kegiatan pameran. Teman melihat warna dan motifnya. Dari pengamatan itu saja, hal apa yang belum dapat diketahui?
+
+- **A.** warna selendang yang terlihat
+- **B.** motif di bagian yang tampak
+- **C.** seluruh identitas budaya Rina
+- **D.** jenis benda yang dikenakan pada kegiatan itu
+
+**Kunci: C.** Warna, motif, dan benda yang terlihat dapat dicatat sebagai pengamatan. Identitas seseorang memiliki banyak unsur dan tidak dapat dipastikan hanya dari pakaiannya.
+
+## 19. Mudah — ID 39278
 
 Dua anak menyukai tarian yang sama. Dari kesamaan itu, yang dapat diketahui ialah ....
 
-A. mereka pasti berasal dari keluarga yang sama
-B. bahasa pertama mereka pasti sama
-C. ada satu kesukaan yang sama
-D. semua kebiasaan mereka pasti identik
+- **A.** mereka pasti berasal dari keluarga yang sama
+- **B.** bahasa pertama mereka pasti sama
+- **C.** ada satu kesukaan yang sama
+- **D.** semua kebiasaan mereka pasti identik
 
 **Kunci: C.** Kesamaan satu minat tidak membuktikan kesamaan asal, bahasa, atau seluruh kebiasaan. Identitas dapat mempunyai banyak unsur yang tidak diketahui dari satu kesukaan.
 
-## 20. Mudah
+## 20. Mudah — ID 39280
 
-Bahasa keluarga berbeda dapat tetap dikenalkan di kelas dengan cara ....
+Kelompok hendak memasang kartu sapaan daerah yang sudah dijelaskan oleh narasumber. Beberapa pembaca belum memahami sapaan itu. Apa yang membuat kartu dapat dipahami sekaligus menjaga sumber bahasa?
 
-A. menghapus nama bahasa pada setiap cerita
-B. menganggap teman yang belum paham sengaja menolak
-C. memberi penjelasan arti agar teman dapat memahami
-D. mencatat semua bahasa sebagai bahasa yang sama tanpa bertanya
+- **A.** hapus sapaan asli dan hanya beri gambar tanda tanya
+- **B.** ganti arti menurut tebakan pembaca yang paling cepat
+- **C.** tulis sapaan asli dan arti yang telah diperiksa dalam bahasa Indonesia
+- **D.** tulis sapaan tanpa penjelasan lalu anggap semua memahami
 
-**Kunci: C.** Penjelasan arti membuka akses memahami sambil tetap menyebut bahasa dengan tepat. Kebutuhan terjemahan tidak berarti menghapus perbedaan.
+**Kunci: C.** Sapaan asli tetap menjadi bagian pengetahuan budaya. Arti yang diperiksa dalam bahasa bersama membantu pembaca memahami tanpa meniadakan bahasa asal.
 
-## 21. Mudah
+## 21. Mudah — ID 39282
 
-Ketika mendengar ucapan yang belum biasa di telinganya, Danu dapat ....
+Danu belum menangkap ucapan teman karena pelafalannya belum biasa bagi Danu. Mana respons yang membantu komunikasi?
 
-A. meminta pengulangan atau arti dengan sopan
-B. menirukan untuk mempermalukan pembicara
-C. menganggap hanya ucapan yang ia kenal boleh digunakan semua orang
-D. mengumumkan suku pembicara dari satu bunyi saja
+- **A.** “Maaf, boleh diulangi? Aku belum menangkap maksudnya.”
+- **B.** “Sebutannya harus kamu ganti supaya sama persis dengan ucapanku.”
+- **C.** “Dari bunyi itu aku sudah tahu seluruh asal keluargamu.”
+- **D.** “Aku akan meniru bunyinya agar semua tertawa.”
 
-**Kunci: A.** Pengulangan dan penjelasan dapat memperjelas komunikasi. Satu bunyi atau logat tidak menjadi dasar menebak seluruh identitas atau mengolok orang.
+**Kunci: A.** Permintaan pengulangan menunjukkan keinginan memahami isi pesan. Perbedaan pelafalan bukan dasar menebak identitas atau mempermalukan seseorang.
 
-## 22. Mudah
+## 22. Mudah — ID 70720
 
-Dua teman mempunyai agama berbeda dan tetap belajar dalam kelompok yang sama. Sikap yang sesuai ialah ...
+Kelompok membuat diorama bersama. Salah seorang anggota menjalankan ibadah yang berbeda dari anggota lain. Bagaimana kelompok memperlakukannya saat menyelesaikan diorama?
 
-A. menganggap tugas kelompok harus memuat ibadah yang sama
-B. membatasi alat hanya untuk agama terbanyak
-C. menghormati keyakinan sambil bekerja sama dalam tugas kelas
-D. meminta salah satu mengganti agama agar boleh berkelompok
+- **A.** mengharuskan semua mengikuti ibadah yang sama sebelum diizinkan berkarya
+- **B.** mengurangi jatah bahan karena keyakinannya berbeda
+- **C.** tetap memberi kesempatan bekerja sama dengan tugas yang disepakati sambil menghormati keyakinannya
+- **D.** menyerahkan seluruh pekerjaan kepada anggota yang berkeyakinan terbanyak
 
-**Kunci: C.** Perbedaan keyakinan tidak menghapus kesempatan belajar bersama atau menjadi alasan memaksa perubahan keyakinan.
+**Kunci: C.** Perbedaan keyakinan tidak mengurangi kesempatan belajar dan berkontribusi. Kerja sama dapat dilakukan tanpa menyeragamkan ibadah.
 
-## 23. Mudah
+## 23. Mudah — ID 70722
 
-Seorang teman tidak ingin menjelaskan kebiasaan ibadah keluarganya di depan kelas. Tanggapan yang menghargainya ialah ...
+Ketika mendengar pertanyaan tentang kegiatan ibadah keluarganya, Tia berkata bahwa ia lebih nyaman membahas kesenian yang dipelajari di sekolah. Bagaimana teman sekelompok menanggapinya?
 
-A. menganggap diam berarti tidak memiliki keyakinan
-B. menebak lalu mengumumkan sebagai fakta
-C. tidak memaksa dan memilih bahan belajar lain yang dapat dibagikan
-D. memaksanya agar mendapat nilai kelompok
+- **A.** tetap tanyakan rincian ibadah sampai Tia menjawab
+- **B.** isi jawaban sendiri berdasarkan dugaan tentang keluarganya
+- **C.** terima pilihannya dan ajak membahas kesenian yang bersedia ia jelaskan
+- **D.** anggap Tia tidak boleh ikut pameran budaya
 
-**Kunci: C.** Penghargaan mencakup tidak memaksa pengungkapan pribadi. Ketiadaan jawaban tidak membenarkan tebakan tentang keluarga.
+**Kunci: C.** Orang boleh memilih informasi pribadi yang bersedia dibagikan. Tia tetap dapat berpartisipasi melalui topik kesenian.
 
-## 24. Mudah
+## 24. Mudah — ID 70724
 
-Papan pameran budaya memuat penjelasan dari pemilik cerita yang bersedia berbagi. Agar tidak keliru, murid perlu ...
+Siti mendapat izin menuliskan cerita lisan dari seorang perajin untuk pameran kelas. Sebelum memasangnya, apa yang sebaiknya dilakukan?
 
-A. memastikan tulisan sesuai penjelasan dan izin yang diberikan
-B. menentukan isi hanya dari nama keluarga
-C. menambah kebiasaan yang belum pernah dijelaskan
-D. mengubah semua cerita agar tampak seragam
+- **A.** periksa isi cerita bersama narasumber dan gunakan sesuai izin
+- **B.** tambahkan rincian yang belum pernah diceritakan agar tampak lebih menarik
+- **C.** ganti nama perajin dengan nama pembaca poster
+- **D.** anggap izin menulis berarti boleh menyebarkan semua foto keluarganya
 
-**Kunci: A.** Kesesuaian keterangan serta izin membantu menghargai sumber dan mencegah penambahan fakta yang tidak diketahui.
+**Kunci: A.** Mengikuti penjelasan dan batas izin menjaga ketepatan serta penghormatan kepada sumber budaya.
 
-## 25. Mudah
+## 25. Mudah — ID 70726
 
-Teman memakai bahasa keluarga yang belum dikenali. Langkah memahami yang tepat ialah ...
+Mira belum memahami ungkapan yang dipakai temannya saat bercerita. Ia sudah mendengar kalimatnya dengan jelas. Ucapan yang membantu percakapan ialah ... .
 
-A. bertanya dengan sopan jika ia bersedia menjelaskan
-B. menyimpulkan ia tidak dapat memakai bahasa Indonesia
-C. menertawakan cara pengucapannya
-D. melarang semua bahasa keluarga dibicarakan
+- **A.** “Boleh kamu menjelaskan maksud ungkapan itu?”
+- **B.** “Kata itu salah karena aku tidak mengenalnya.”
+- **C.** “Gunakan ungkapan yang kupilih saja.”
+- **D.** “Aku sudah tahu artinya, tidak perlu menjelaskan.”
 
-**Kunci: A.** Bertanya dengan sopan membuka pemahaman tanpa memberi kesimpulan tentang kemampuan dari bahasa yang belum dikenal.
+**Kunci: A.** Meminta arti dengan hormat membantu memahami maksud teman, bukan menilai bahasa yang belum dikenal sebagai salah.
 
-## 26. Mudah
+## 26. Mudah — ID 70728
 
-Pada tugas ini, kartu identitas boleh memuat nama dan hobi. Agama tidak diminta. Apa yang sesuai dengan tujuan tugas?
+Kartu perkenalan kelas hanya meminta nama panggilan dan kegiatan yang disukai. Apa yang sebaiknya ditulis oleh setiap murid?
 
-A. menebak agama dari nama lalu menambahkannya
-B. menganggap hobi dapat membuktikan agama
-C. mengisi informasi yang diminta tanpa memaksa tambahan agama
-D. memaksa semua mengisi agama agar kartu diterima
+- **A.** agama teman yang ditebak dari nama panggilannya
+- **B.** alamat serta kebiasaan ibadah keluarga meskipun tidak diminta
+- **C.** nama panggilan dan kegiatan yang disukai sesuai pilihannya
+- **D.** sebutan suku yang dipilihkan oleh anggota kelompok lain
 
-**Kunci: C.** Tugas telah menentukan jenis informasi. Murid tidak perlu menambah data pribadi yang tidak diminta atau menebaknya.
+**Kunci: C.** Isi kartu mengikuti tujuan perkenalan. Identitas yang tidak diminta tidak perlu ditebak atau dipaksa untuk diungkap.
 
-## 27. Mudah
+## 27. Mudah — ID 70730
 
-Keluarga A menjelaskan cara menyambut tamu yang berbeda dari keluarga B. Kedua cerita dapat ...
+Dua keluarga yang diwawancarai mempunyai cara menyambut tamu berbeda. Bagaimana cara terbaik menyajikan kedua cerita?
 
-A. diubah menjadi satu kebiasaan semua keluarga
-B. dipilih salah satunya sebagai satu-satunya cara manusia
-C. dinilai dari panjang nama keluarga
-D. dicatat sebagai contoh keluarga masing-masing
+- **A.** hapus satu cerita agar semua keluarga tampak sama
+- **B.** gabungkan kedua cerita lalu sebut semua orang melakukan cara itu
+- **C.** pilih cerita berdasarkan jumlah anggota keluarganya saja
+- **D.** tampilkan sebagai dua contoh pengalaman keluarga dengan penjelasan masing-masing
 
-**Kunci: D.** Keterangan satu keluarga dibatasi pada keluarga itu. Perbedaan contoh tidak otomatis membuat salah satunya salah atau mewakili semua orang.
+**Kunci: D.** Cerita masing-masing bernilai sebagai pengalaman tertentu; perbedaan tidak membuat salah satunya otomatis salah.
 
-## 28. Mudah
+## 28. Mudah — ID 70732
 
-Kerja kelompok dapat tetap berjalan ketika seorang anggota menjalankan kewajiban agamanya dengan ...
+Latihan kelompok bertepatan dengan waktu ibadah seorang anggota. Ia ingin tetap menyelesaikan tugasnya. Langkah yang mendukung keinginannya ialah ... .
 
-A. menolak semua penyesuaian tanpa membahas kebutuhan
-B. menghapus nama anggota itu dari semua tugas
-C. menganggap seluruh kelompok harus mengikuti ibadah yang sama
-D. membicarakan penyesuaian waktu dan pembagian tugas bersama guru
+- **A.** menetapkan latihan pada waktu ibadah tanpa mendengarkan usulnya
+- **B.** menganggap kewajiban ibadah berarti ia tidak mau ikut kelompok
+- **C.** meminta semua anggota mengubah keyakinannya agar jadwal sama
+- **D.** bahas penyesuaian jadwal dan tugas bersama guru agar ia tetap bisa berkontribusi
 
-**Kunci: D.** Penyesuaian membantu menghormati keyakinan sekaligus menjaga partisipasi pada tugas bersama.
+**Kunci: D.** Penyesuaian yang dibicarakan bersama membantu kegiatan berlangsung sambil menghormati kebutuhan anggota.
 
-## 29. Mudah
+## 29. Mudah — ID 70734
 
-Poster menyebut satu permainan sebagai contoh budaya daerah. Kesimpulan yang tidak perlu ditambahkan tanpa data ialah ...
+Buku budaya memuat sebuah permainan yang biasa dikenal di suatu daerah. Teman yang berasal dari daerah itu mengatakan ia belum pernah memainkannya. Bagaimana menanggapi keterangannya?
 
-A. semua orang dari daerah itu pasti menyukai permainan tersebut
-B. ada kegiatan budaya dalam penjelasan
-C. permainan itu menjadi contoh yang dibahas
-D. poster mempunyai keterangan permainan
+- **A.** terima penjelasannya; mengenal satu permainan daerah tidak memastikan setiap orang pernah memainkannya
+- **B.** anggap ia pasti pernah bermain karena daerah asalnya disebut di buku
+- **C.** minta ia mengaku menyukai permainan itu sebelum ikut pameran
+- **D.** hapus permainan tersebut dari buku karena satu orang belum memainkannya
 
-**Kunci: A.** Contoh budaya tidak menentukan kesukaan setiap individu dari suatu daerah. Klaim semua memerlukan bukti berbeda.
+**Kunci: A.** Keterangan umum tentang budaya tidak menentukan pengalaman semua individu. Pengalaman yang disampaikan teman tetap perlu dihormati.
 
-## 30. Mudah
+## 30. Mudah — ID 70736
 
-Dalam diskusi, guru meminta menggunakan sebutan yang disukai pemilik nama dan diucapkan dengan hormat. Kebiasaan ini membantu ...
+Saat pameran, seorang narasumber memberi tahu cara mengucapkan nama panggilannya. Pembawa acara kurang yakin dengan pengucapannya. Apa yang sebaiknya dilakukan?
 
-A. menyamakan nama semua murid
-B. meniadakan semua perbedaan keluarga
-C. menghargai identitas orang yang bersangkutan
-D. menentukan agama hanya dari ejaan
+- **A.** mengganti namanya dengan nama lain yang lebih mudah tanpa bertanya
+- **B.** menebak latar kepercayaannya dari cara pengucapan nama
+- **C.** meminta narasumber mengulang dengan sopan dan menggunakan sebutan yang dikehendakinya
+- **D.** meniru pengucapan dengan nada mengejek agar pengunjung tertawa
 
-**Kunci: C.** Cara menyebut nama berkaitan dengan penghargaan kepada orang. Itu bukan dasar menyimpulkan agama atau menghapus nama yang berbeda.
+**Kunci: C.** Nama dan sebutan adalah bagian identitas seseorang. Bertanya serta menyebutnya dengan hormat mendukung suasana inklusif.
 
-## 31. Sedang
+## 31. Sedang — ID 39302
 
-Fina pertama kali terbiasa berbahasa Indonesia di rumah. Setelah sekolah, ia belajar bahasa Sunda. Teman menulis bahasa pertamanya pasti Sunda karena keluarganya tinggal di Bandung. Perbaikan yang sesuai cerita ialah ....
+Fina pertama kali menggunakan bahasa Indonesia di rumah. Setelah masuk sekolah ia belajar Sunda. Ia tinggal di Bandung. Mana keterangan bahasa awal yang sesuai riwayat Fina?
 
-A. Fina tidak boleh belajar Sunda karena bahasa pertamanya Indonesia
-B. bahasa pertama Fina menurut riwayat itu adalah Indonesia, meskipun ia kemudian belajar Sunda
-C. bahasa yang dipelajari terakhir selalu menjadi bahasa pertama
-D. tempat tinggal otomatis menentukan semua bahasa yang dikuasai sejak awal
+- **A.** Sunda karena merupakan bahasa yang dipelajari terakhir
+- **B.** Indonesia; Sunda dipelajari kemudian
+- **C.** Sunda karena Fina tinggal di Bandung
+- **D.** tidak dapat dipastikan meskipun urutan pemerolehan sudah disebut
 
-**Kunci: B.** Riwayat pemerolehan yang dinyatakan menjadi dasar. Tempat tinggal tidak cukup untuk mengganti keterangan bahasa yang lebih dahulu diperoleh; belajar bahasa lain tetap dapat dilakukan.
+**Kunci: B.** Bahasa pertama mengikuti riwayat pemerolehan yang diberikan: Indonesia lebih awal. Tempat tinggal tidak otomatis mengubah bahasa apa yang mula-mula dipakai seseorang.
 
-## 32. Sedang
+## 32. Sedang — ID 39304
 
 Dalam kelas, dua anak sama-sama memakai bahasa Minangkabau di rumah, tetapi makanan kesukaan mereka berbeda. Apa yang dapat disimpulkan?
 
-A. makanan kesukaan membatalkan keterangan bahasa keluarga
-B. persamaan pada satu unsur tidak mengharuskan semua kesukaan sama
-C. salah satu pasti memberi keterangan bahasa yang tidak jujur
-D. semua penutur bahasa itu harus memilih makanan yang sama
+- **A.** makanan kesukaan membatalkan keterangan bahasa keluarga
+- **B.** persamaan pada satu unsur tidak mengharuskan semua kesukaan sama
+- **C.** salah satu pasti memberi keterangan bahasa yang tidak jujur
+- **D.** semua penutur bahasa itu harus memilih makanan yang sama
 
 **Kunci: B.** Identitas mempunyai banyak unsur. Kesamaan bahasa dan perbedaan kesukaan dapat terjadi bersama tanpa membuktikan kebohongan atau menghapus salah satu keterangan.
 
-## 33. Sedang
+## 33. Sedang — ID 39306
 
-Keluarga Tono pindah dari Makassar ke Denpasar. Ia masih memakai bahasa keluarga saat menelepon kakeknya dan memakai Indonesia ketika berdiskusi di kelas. Hubungan dua kebiasaan itu ialah ....
+Tono memakai bahasa keluarga ketika bercakap dengan kakek dan bahasa Indonesia ketika berdiskusi bersama teman dari keluarga berbeda. Apa yang dapat dijelaskan dari dua kebiasaan itu?
 
-A. memakai Indonesia membuktikan panggilan kepada kakek tidak pernah terjadi
-B. pindah tempat berarti ia pasti sudah melupakan semua bahasa sebelumnya
-C. menyesuaikan komunikasi pada lawan bicara sambil tetap memelihara bahasa keluarga
-D. semua teman sekelas harus memakai bahasa keluarga Tono agar boleh berdiskusi
+- **A.** Tono sudah tidak memakai bahasa keluarga karena berdiskusi memakai Indonesia
+- **B.** semua teman wajib mempelajari bahasa keluarga Tono sebelum berdiskusi
+- **C.** Tono menyesuaikan bahasa dengan lawan bicara sambil tetap menggunakan bahasa keluarga
+- **D.** pilihan bahasa di sekolah menentukan seluruh riwayat bahasa Tono
 
-**Kunci: C.** Pilihan bahasa dapat mengikuti konteks dan lawan bicara. Komunikasi bersama dan pemeliharaan bahasa keluarga tidak perlu saling meniadakan.
+**Kunci: C.** Bahasa dapat dipilih sesuai konteks komunikasi. Bahasa bersama membantu diskusi, sedangkan bahasa keluarga tetap dapat dipelihara tanpa pertentangan.
 
-## 34. Sedang
+## 34. Sedang — ID 39308
 
-Lina mengira kain bermotif bunga pasti batik. Pada kunjungan, perajin menjelaskan sebagian kain dicetak biasa, sementara contoh batik menggunakan perintang warna dari malam. Apa yang perlu diperbaiki dalam simpulan Lina?
+Dua kain bermotif bunga tampak mirip. Perajin menjelaskan kain P dibuat memakai perintang malam dan kain Q dicetak tanpa teknik itu. Lina semula menyebut semua kain bermotif bunga batik. Perbaikan mana tepat?
 
-A. kain yang dicetak biasa tidak boleh dihargai sebagai karya
-B. motif bunga saja belum menjelaskan apakah prosesnya batik
-C. semua kain bermotif bunga pasti tidak dapat menjadi batik
-D. nama pemakai kain menentukan prosesnya tanpa melihat keterangan
+- **A.** kain Q tidak layak dihargai karena prosesnya berbeda
+- **B.** motif bunga tidak menentukan teknik batik; keterangan proses perlu diperiksa
+- **C.** kain P dan Q pasti dibuat dengan cara sama karena motifnya mirip
+- **D.** semua kain bermotif bunga justru bukan batik
 
-**Kunci: B.** Bentuk motif dan proses pembuatan berbeda. Penjelasan perajin memberi dasar membedakan teknik tanpa menganggap semua motif bunga batik atau meniadakan nilai jenis kain lain.
+**Kunci: B.** Kesamaan motif tidak menjamin kesamaan proses. Penjelasan tentang perintang malam membantu membedakan teknik tanpa merendahkan karya dengan teknik lain.
 
-## 35. Sedang
+## 35. Sedang — ID 39310
 
-Seorang murid melihat alat dari bambu lalu langsung menulis namanya angklung, tanpa melihat bentuk atau mendengar penjelasan. Keterangan apa yang masih dibutuhkan?
+Benda P berupa alat yang terbuat dari bambu. Label nama belum tersedia dan bentuknya belum diperiksa. Seorang murid menyebut P pasti angklung. Informasi tambahan mana paling membantu?
 
-A. sebutan benda tradisional tanpa penjelasan jenis dan cara kerjanya
-B. kesamaan warna alat dengan satu angklung lain tanpa memeriksa bentuknya
-C. bahan bambu saja tanpa mengetahui ciri susunan alat
-D. ciri susunan dan penjelasan alat, karena bambu dipakai pada berbagai benda
+- **A.** warna bambu saja
+- **B.** nama orang yang memegang alat pada foto
+- **C.** umur pengunjung yang paling menyukai alat
+- **D.** susunan bagian alat dan penjelasan cara alat itu menghasilkan bunyi
 
-**Kunci: D.** Bambu dipakai untuk banyak benda. Identifikasi memerlukan ciri susunan serta penjelasan yang relevan; kesamaan warna atau sebutan umum benda tradisional belum menentukan jenis alat.
+**Kunci: D.** Bambu dipakai untuk banyak benda. Susunan tabung dalam rangka dan ciri alat yang relevan dapat membantu identifikasi; bahan bambu saja belum cukup.
 
-## 36. Sedang
+## 36. Sedang — ID 39312
 
-Pemandu mengatakan nama pada label kain salah eja, lalu menunjukkan catatan pemilik yang telah diperiksa. Murid hendak mengganti seluruh cerita kain dengan tebakannya sendiri karena satu ejaan salah. Respons yang paling tepat ialah ....
+Pemandu menemukan nama pembuat pada label kain salah eja. Catatan pemilik yang telah diperiksa menunjukkan ejaan benar. Bagaimana penyuntingan yang tepat?
 
-A. ganti asal kain menurut bunyi nama yang disukai murid
-B. betulkan ejaan dari sumber yang diperiksa; bagian cerita lain dinilai menurut buktinya sendiri
-C. pertahankan ejaan salah karena sumber lama tidak boleh diperbaiki
-D. hapus semua cerita pemilik meskipun kesalahannya baru ditemukan pada satu ejaan
+- **A.** ganti nama pembuat dan seluruh cerita dengan tebakan sendiri
+- **B.** perbaiki ejaan nama berdasarkan catatan pemilik, lalu nilai keterangan lain menurut buktinya
+- **C.** biarkan ejaan salah karena sudah dicetak pada label
+- **D.** hapus semua cerita pemilik hanya karena satu kekeliruan ejaan
 
-**Kunci: B.** Kesalahan khusus pada ejaan dibetulkan dengan acuan yang sesuai. Ia tidak membuktikan seluruh keterangan lain salah atau memberi izin mengisi asal dengan tebakan. Koreksi menjaga ketepatan tanpa merendahkan sumber atau mempertahankan kekeliruan.
+**Kunci: B.** Koreksi sebaiknya diarahkan pada kekeliruan yang ditemukan. Satu ejaan salah tidak membuktikan seluruh isi label salah.
 
-## 37. Sedang
+## 37. Sedang — ID 39314
 
-Tiga keluarga menceritakan kegiatan akhir pekan yang berbeda. Pencatat menulis “Tidak ada persatuan karena kegiatan mereka tidak sama.” Kekeliruan utamanya ialah ....
+Pameran menampilkan tiga keluarga dengan kegiatan akhir pekan berbeda. Ketiganya bekerja sama membantu pameran. Draf laporan berkata, “Kegiatan berbeda, maka ketiga keluarga tidak bersatu.” Mana perbaikan yang didukung cerita?
 
-A. membedakan nama kegiatan yang diberikan narasumber
-B. menyamakan persatuan dengan keharusan seluruh kebiasaan seragam
-C. menyebut tiap cerita berasal dari keluarga tertentu
-D. mengakui bahwa cerita keluarga memang berbeda
+- **A.** ketiganya pasti mempunyai kegiatan akhir pekan sama karena bekerja sama
+- **B.** ketiganya mempunyai kebiasaan berbeda tetapi dapat bekerja sama dalam pameran
+- **C.** persatuan membutuhkan satu keluarga mengganti kebiasaannya dahulu
+- **D.** perbedaan kegiatan membuktikan pameran tidak dapat berlangsung
 
-**Kunci: B.** Persatuan memungkinkan hidup dan bekerja bersama dalam perbedaan. Menyebut perbedaan secara tepat tidak salah; yang keliru ialah menganggap perbedaan itu sendiri meniadakan persatuan.
+**Kunci: B.** Persatuan dan keberagaman dapat hadir bersama. Kerja sama pada pameran merupakan bukti tujuan bersama, bukan bukti seluruh kebiasaan keluarga sama.
 
-## 38. Sedang
+## 38. Sedang — ID 39316
 
-Saat membuat catatan budaya, Dito hanya mendengar cerita satu keluarga tentang sapaan kepada orang yang lebih tua. Judul mana paling sesuai cakupan datanya?
+Dito mewawancarai satu keluarga mengenai cara menyapa anggota yang lebih tua. Ia belum berbicara dengan keluarga lain. Judul laporan yang sesuai adalah ...
 
-A. Sapaan semua keluarga di seluruh Indonesia
-B. Satu-satunya cara menyapa yang sah untuk setiap daerah
-C. Sapaan dalam keluarga yang diwawancarai Dito
-D. Bukti semua warga sekota mempunyai kebiasaan sama
+- **A.** “Sapaan semua keluarga di Indonesia”
+- **B.** “Cara menyapa wajib bagi seluruh warga kota”
+- **C.** “Sapaan dalam keluarga yang diwawancarai Dito”
+- **D.** “Perbandingan kebiasaan sepuluh keluarga”
 
-**Kunci: C.** Satu keluarga tidak mewakili seluruh warga kota atau bangsa. Judul yang terbatas menjaga hubungan antara isi catatan dan sumber yang benar-benar diwawancarai.
+**Kunci: C.** Sumber Dito hanya satu keluarga. Judul pertama menjaga lingkup pengamatan, sedangkan judul lain mengklaim cakupan yang belum diperiksa.
 
-## 39. Sedang
+## 39. Sedang — ID 39318
 
-Nisa lahir di Yogyakarta, ayahnya lahir di Padang, dan mereka sekarang tinggal di Batam. Catatan “Semua anggota keluarga lahir di Batam” perlu diperbaiki karena ....
+Kartu tokoh rekaan memuat tiga keterangan: Nisa lahir di Yogyakarta, ayah lahir di Padang, dan kini mereka tinggal di Batam. Mana laporan yang benar?
 
-A. kota tinggal sekarang telah tertukar dengan keterangan tempat lahir
-B. keterangan ayah menghapus informasi kelahiran Nisa
-C. tempat lahir seseorang selalu berubah ketika pindah rumah
-D. anggota keluarga harus mempunyai satu kota lahir yang sama
 
-**Kunci: A.** Tempat lahir adalah keterangan peristiwa kelahiran; tinggal sekarang adalah keterangan keadaan kini. Perbedaan kedua jenis informasi perlu dijaga pada setiap anggota keluarga.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-039-v1.png)
 
-## 40. Sedang
 
-Ari bertanya tentang acara keluarga yang berbeda dari pengalamannya. Teman ingin berbagi bagian umum tetapi tidak ingin menceritakan urusan pribadi. Pertanyaan lanjutan yang menghargai ialah ....
 
-A. “Bagian umum apa yang boleh kamu ceritakan agar kami dapat belajar?”
-B. “Bolehkah kami mengarang bagian yang belum kamu ceritakan sebagai fakta?”
-C. “Kalau tidak semua diceritakan, berarti keluargamu tidak punya budaya?”
-D. “Apakah kami harus menebak identitas keluargamu dari bajumu?”
+- **A.** mereka tinggal di kota yang sama sekarang, tetapi lahir di kota berbeda
+- **B.** keduanya lahir di Batam karena sekarang tinggal di sana
+- **C.** tempat lahir Nisa berubah menjadi Padang setelah pindah
+- **D.** keduanya tinggal di Padang karena ayah lahir di sana
 
-**Kunci: A.** Belajar dapat mengikuti batas kesediaan sumber. Cerita yang belum dibagikan bukan kekosongan yang boleh diisi dugaan atau alasan merendahkan keluarga.
+**Kunci: A.** Tempat lahir mengacu pada peristiwa awal, sedangkan tempat tinggal kini dapat berubah. Pada kartu, dua tempat lahir berbeda dan tempat tinggal sama.
 
-## 41. Sedang
+## 40. Sedang — ID 39320
 
-Keluarga A menyebut suatu kegiatan “berkumpul”, keluarga B menyebut kegiatan serupa dengan istilah daerah. Pencatat belum mengetahui rincian keduanya. Sebelum menyatakan kegiatannya pasti identik, ia perlu ....
+Ari ingin mempelajari kebiasaan keluarga Bening. Bening bersedia menjelaskan kegiatan umum, tetapi tidak ingin membicarakan urusan pribadinya. Pertanyaan yang menghargai batas itu ialah ...
 
-A. menyamakan semuanya karena waktu kegiatannya sama-sama sore
-B. mengganti istilah B dengan kata pilihannya tanpa bertanya
-C. menganggap istilah berbeda membuktikan tidak ada persamaan apa pun
-D. memeriksa arti istilah serta pelaksanaannya menurut masing-masing sumber
+- **A.** “Bagian kegiatan umum mana yang bersedia kamu ceritakan?”
+- **B.** “Bisakah kamu menjelaskan semua urusan pribadi supaya catatanku lengkap?”
+- **C.** “Bolehkah aku mengisi bagian yang belum kamu ceritakan dengan dugaan?”
+- **D.** “Kalau tidak menjelaskan semuanya, apakah kegiatan itu berarti tidak pernah ada?”
 
-**Kunci: D.** Istilah dan pelaksanaan perlu dibedakan. Kegiatan dapat mempunyai persamaan maupun perbedaan yang belum diketahui hanya dari nama atau waktu.
+**Kunci: A.** Kesediaan berbagi dapat memiliki batas. Pertanyaan yang meminta bagian umum menjaga kesempatan belajar tanpa memaksakan informasi pribadi.
 
-## 42. Sedang
+## 41. Sedang — ID 39322
 
-Dua teman merasa bangga mengenalkan budayanya. Salah satu berkata kebanggaan hanya sah bila budaya lain disebut lebih rendah. Penjelasan yang tepat ialah ....
+Keluarga A menyebut kegiatan akhir pekannya “bercerita bersama”. Keluarga B memakai istilah daerah untuk kegiatan yang terdengar serupa. Sebelum menulis bahwa keduanya persis sama, pencatat perlu ...
 
-A. hanya budaya yang sering ditonton boleh dihargai
-B. semua cerita budaya harus dihapus agar tidak ada yang bangga
-C. kebanggaan dapat dinyatakan tanpa merendahkan budaya orang lain
-D. keragaman mengharuskan setiap orang menganggap keluarga sendiri tidak bernilai
+- **A.** menganggap istilah yang berbeda pasti berarti kegiatan berbeda seluruhnya
+- **B.** menyamakan langkah karena kedua kegiatan berlangsung pada akhir pekan
+- **C.** mengganti istilah B dengan nama yang dipilih sendiri
+- **D.** memeriksa arti istilah dan bagaimana kegiatan dilakukan menurut kedua sumber
 
-**Kunci: C.** Penghargaan terhadap budaya sendiri dapat berjalan bersama penghargaan pada yang lain. Persatuan tidak meminta penghapusan kebanggaan atau penentuan martabat berdasarkan popularitas.
+**Kunci: D.** Nama, waktu, dan langkah pelaksanaan adalah informasi berbeda. Keterangan dari kedua sumber membantu menemukan persamaan dan perbedaan yang benar.
 
-## 43. Sedang
+## 42. Sedang — ID 39324
 
-Pelatih mengizinkan semua anak belajar angklung sesuai kesiapan, meskipun sebagian keluarganya belum pernah memainkannya. Apa yang ditunjukkan oleh keputusan itu?
+Rina mengatakan bahwa ia bangga dengan cerita budaya keluarganya. Seorang teman berpendapat kebanggaan itu baru berarti jika cerita keluarga lain dianggap lebih rendah. Penjelasan mana sesuai makna Bhinneka Tunggal Ika?
 
-A. keterampilan budaya dapat dipelajari dan tidak otomatis ditentukan asal keluarga
-B. setiap anak pasti sudah mahir hanya karena diizinkan datang
-C. semua penutur bahasa tertentu otomatis mendapat nada yang sama
-D. belajar alat budaya lain menghapus seluruh kebiasaan keluarga sendiri
+- **A.** semua kebanggaan harus dihentikan agar tidak ada perbedaan
+- **B.** budaya yang paling sering ditampilkan berhak mendapat penghormatan saja
+- **C.** bangga terhadap budaya sendiri dapat berjalan bersama penghargaan pada budaya lain
+- **D.** setiap anak perlu meniru semua adat keluarga lain untuk dianggap bersatu
 
-**Kunci: A.** Kesempatan belajar membuka keterampilan baru. Izin ikut bukan bukti kemahiran, dan asal keluarga saja bukan pengganti pengalaman latihan.
+**Kunci: C.** Persatuan tidak meniadakan keragaman. Kebanggaan dapat dinyatakan tanpa merendahkan martabat orang lain atau menghapus pengalaman mereka.
 
-## 44. Sedang
+## 43. Sedang — ID 39326
 
-Rara mengutip neneknya, “Dalam keluarga kami, motif ini mengingatkan pada kebun.” Pencatat mengubahnya menjadi “Motif itu berarti kebun bagi semua orang.” Bagian yang berubah tanpa dukungan ialah ....
+Pelatih membuka latihan angklung bagi semua peserta yang siap, termasuk anak yang keluarganya belum pernah memainkannya. Apa arti keputusan ini bagi peserta?
 
-A. bahwa Rara menyampaikan sumber penjelasannya
-B. bahwa nenek telah memberi penjelasan
-C. cakupan satu keluarga diperluas menjadi semua orang
-D. bahwa motif dapat mempunyai makna dalam keluarga
+- **A.** keterampilan dapat dipelajari melalui latihan, tidak ditentukan asal keluarga saja
+- **B.** semua yang hadir otomatis telah mahir memainkan angklung
+- **C.** hanya peserta yang memakai bahasa keluarga tertentu dapat belajar nada
+- **D.** mempelajari angklung membuat peserta harus meninggalkan seluruh kesenian keluarga
 
-**Kunci: C.** Penjelasan tentang makna dibatasi pada keluarga yang disebut. Pernyataan semua orang lebih luas dan memerlukan bukti lain; sumber serta cakupan awal perlu dipertahankan.
+**Kunci: A.** Kesempatan latihan memungkinkan anak mengembangkan keterampilan baru. Kehadiran bukan bukti kemahiran, dan asal keluarga bukan ukuran tunggal kemampuan.
 
-## 45. Sedang
+## 44. Sedang — ID 39328
 
-Pada festival kelas, Bima ingin memakai pakaian pinjaman. Pemilik sudah mengizinkan dipajang, tetapi belum mengizinkan dikenakan. Langkah yang sesuai ialah ....
+Nenek Rara mengatakan, “Di keluarga kami, motif ini mengingatkan pada kebun.” Draf label menyatakan motif tersebut berarti kebun bagi semua orang. Apa yang perlu diubah?
 
-A. meminta izin pemakaian yang dimaksud dan mengikuti petunjuk perawatannya
-B. mengganti label pemilik agar tidak perlu menanyakan izin mengenakan
-C. menganggap persetujuan pajang sudah meliputi memakai serta membawa pulang
-D. menganggap penggunaan pada ruangan yang sama selalu mempunyai cakupan izin yang sama
+- **A.** ganti makna kebun dengan makna yang belum pernah disebut
+- **B.** hapus sumber sebab motif sudah terlihat pada kain
+- **C.** batasi keterangan makna pada keluarga Rara sebagaimana dijelaskan nenek
+- **D.** pertahankan kata semua orang karena satu keterangan cukup mewakili seluruh keluarga
 
-**Kunci: A.** Izin menampilkan benda dan mengenakannya mempunyai cakupan berbeda. Menghargai benda serta pemilik mencakup memperjelas penggunaan dan cara menjaga kondisi.
+**Kunci: C.** Penjelasan nenek terbatas pada pengalaman keluarganya. Makna itu tidak otomatis berlaku bagi setiap pemakai atau pembuat motif serupa.
 
-## 46. Sedang
+## 45. Sedang — ID 39330
 
-Dua anak berlogat berbeda saat menggunakan Indonesia. Pesan keduanya sudah dipahami. Tanggapan yang mendukung komunikasi ialah ....
+Pemilik kostum menyetujui Bima memajangnya pada manekin. Bima ingin mengenakannya pada pertunjukan. Apa yang masih perlu disepakati?
 
-A. menanggapi isi dengan hormat tanpa menjadikan logat sebagai ejekan
-B. menganggap yang berbeda pasti belum mempunyai pendapat
-C. menilai asal suku secara pasti dari satu bunyi yang terdengar
-D. meminta hanya satu logat boleh terdengar meskipun pesan sudah jelas
+- **A.** izin mengenakan kostum serta cara menjaganya selama pemakaian
+- **B.** nama baru pemilik agar berbeda dari label pameran
+- **C.** tempat menyimpan kostum setelah dibawa pulang tanpa meminta izin
+- **D.** bahwa persetujuan pajang berlaku otomatis untuk semua penggunaan
 
-**Kunci: A.** Keragaman pelafalan dapat hadir dalam komunikasi yang dipahami. Logat tidak menjadi alasan mempermalukan atau kepastian tentang seluruh identitas seseorang.
+**Kunci: A.** Persetujuan memajang belum mencakup mengenakan kostum. Perubahan pemakaian perlu dibicarakan agar hak pemilik dan kondisi benda dihormati.
 
-## 47. Sedang
+## 46. Sedang — ID 39332
 
-Guru ingin mengenalkan kebiasaan keluarga tanpa membuat setiap murid membawa barang mahal. Pilihan yang paling mendukung tujuan ialah ....
+Dua anak berbicara dengan logat berbeda. Keduanya menyampaikan pesan yang dapat dipahami kelompok. Apa yang sebaiknya diperhatikan saat menanggapi?
 
-A. menilai keluarga dari harga benda yang dibawa
-B. membolehkan cerita, gambar, atau benda yang tersedia dengan penjelasan
-C. memilih cerita hanya dari pemilik pakaian paling baru
-D. menghitung yang tidak membawa barang mahal sebagai tidak mempunyai budaya
+- **A.** isi pesan keduanya, dengan tetap menghargai perbedaan pelafalan
+- **B.** anak dengan logat yang paling mirip ketua harus lebih dahulu disetujui
+- **C.** asal suku tiap anak ditentukan hanya dari satu bunyi
+- **D.** pelafalan semua orang harus sama sebelum isi ditanggapi
 
-**Kunci: B.** Tujuan mengenali kebiasaan dapat dicapai melalui beberapa bentuk penjelasan. Kepemilikan barang mahal bukan ukuran ada tidaknya identitas atau nilai budaya keluarga.
+**Kunci: A.** Komunikasi berfokus pada pesan dan pemahaman, bukan menyeragamkan logat. Perbedaan pelafalan tidak menetapkan seluruh identitas atau nilai seseorang.
 
-## 48. Sedang
+## 47. Sedang — ID 39334
+
+Guru ingin setiap murid mengenalkan satu pengalaman budaya yang bersedia dibagikan. Sebagian tidak memiliki benda untuk dipamerkan. Bentuk kegiatan yang memberi kesempatan semua ialah ...
+
+- **A.** hanya benda yang dibeli khusus untuk pameran
+- **B.** cerita, gambar buatan sendiri, atau benda yang tersedia dengan penjelasan
+- **C.** hanya cerita anak yang membawa pakaian paling baru
+- **D.** menghitung harga benda sebagai nilai budaya keluarga
+
+**Kunci: B.** Tujuan belajar mengenal pengalaman dan kebudayaan dapat dicapai melalui beberapa bentuk. Kepemilikan benda mahal bukan syarat mempunyai identitas atau memperoleh kesempatan.
+
+## 48. Sedang — ID 39336
 
 Dika mengatakan ia menyukai permainan dari daerah lain. Teman menyimpulkan Dika pasti lahir di daerah asal permainan itu. Mengapa perlu dibatasi?
 
-A. tempat asal permainan selalu sama dengan tempat lahir semua penyukanya
-B. mengenal permainan berarti ia tidak boleh mempelajari permainan lain
-C. asal permainan dapat langsung ditulis sebagai tempat lahir tanpa sumber lain
-D. kesukaan tidak membuktikan tempat lahir
+- **A.** tempat asal permainan selalu sama dengan tempat lahir semua penyukanya
+- **B.** mengenal permainan berarti ia tidak boleh mempelajari permainan lain
+- **C.** asal permainan dapat langsung ditulis sebagai tempat lahir tanpa sumber lain
+- **D.** kesukaan tidak membuktikan tempat lahir
 
 **Kunci: D.** Minat dapat tumbuh melalui pertemanan, belajar, atau pengalaman lain. Ia bukan catatan kelahiran dan tidak menentukan asal seseorang secara pasti.
 
-## 49. Sedang
+## 49. Sedang — ID 39338
 
-Pada catatan keluarga, “asal orang tua”, “tempat lahir anak”, dan “tempat tinggal kini” dibuat tiga bagian. Kegunaan pemisahan itu ialah ....
+Kartu tokoh rekaan mempunyai tiga bagian: asal keluarga menurut cerita, tempat lahir, dan tempat tinggal sekarang. Mengapa ketiganya dicatat terpisah?
 
-A. mengganti tempat lahir sesuai kota tinggal sekarang pada setiap pembaruan
-B. menjaga jenis informasi berbeda agar tidak tertukar
-C. menggunakan asal orang tua sebagai satu-satunya penjelasan bahasa yang pertama dipakai anak
-D. mengisi tiga bagian memakai satu nama tempat meskipun riwayat yang disampaikan berbeda
+- **A.** tempat tinggal sekarang selalu membetulkan tempat lahir
+- **B.** ketiganya dapat berbeda dan tidak boleh saling menggantikan tanpa keterangan
+- **C.** asal keluarga memastikan semua bahasa yang dikuasai anak
+- **D.** tiga kolom harus diisi nama tempat sama agar kartu sah
 
-**Kunci: B.** Ketiga bagian dapat mempunyai hubungan, tetapi bukan hal yang sama. Memisahkannya membantu membaca riwayat keluarga tanpa membuat kesimpulan yang tidak diberikan.
+**Kunci: B.** Ketiga bagian menjelaskan hal berbeda. Pemisahan membantu menjaga riwayat secara tepat tanpa menebak identitas dari satu informasi.
 
-## 50. Sedang
+## 50. Sedang — ID 39340
 
-Pengunjung mendapat foto kegiatan budaya dengan keterangan “contoh latihan di sekolah”. Ia hendak menyebutnya upacara adat asli yang ia saksikan langsung. Laporan yang lebih tepat ialah ....
+Foto pameran diberi keterangan “Latihan gerak di sekolah”. Rara ingin memasukkannya ke laporan kunjungan. Kalimat yang sesuai bukti ialah ...
 
-A. menyebutnya foto latihan sekolah sesuai keterangannya
-B. menghapus informasi sumber agar status fotonya tidak diketahui
-C. mengaku menyaksikan langsung karena foto terlihat jelas
-D. menganggap semua latihan otomatis upacara asli di tempat asal
+- **A.** foto memperlihatkan latihan gerak di sekolah menurut keterangannya
+- **B.** Rara menyaksikan langsung upacara adat asli di daerah asal
+- **C.** foto membuktikan seluruh urutan acara adat sebenarnya
+- **D.** latihan ini berasal dari semua keluarga yang mengenal gerak tersebut
 
-**Kunci: A.** Dokumentasi latihan mempunyai konteks yang dinyatakan. Melihat foto berbeda dari hadir langsung dan tidak mengubah latihan menjadi kejadian lain tanpa bukti.
+**Kunci: A.** Melihat dokumentasi tidak sama dengan menyaksikan kejadian langsung. Keterangan latihan perlu dipertahankan dan tidak diubah menjadi klaim tentang upacara asli.
 
-## 51. Sedang
+## 51. Sedang — ID 39342
 
-Sekelompok teman ingin menerjemahkan sapaan daerah untuk papan kelas. Ada dua arti yang berbeda dari ingatan mereka. Langkah yang membantu ketepatan ialah ....
+Pada draf kartu sapaan, dua teman menuliskan arti Indonesia yang berbeda untuk kata yang sama. Apa cara memperjelas sebelum kartu dipasang?
 
-A. menetapkan arti dari suara paling keras tanpa pemeriksaan
-B. menulis dua arti sebagai kepastian yang sama tanpa menjelaskan perbedaannya
-C. memilih arti yang paling lucu agar semua mengingat
-D. memeriksa kepada sumber yang memahami pemakaian serta konteks sapaan
+- **A.** pilih arti yang paling pendek agar mudah ditulis
+- **B.** pilih arti dari anak yang paling cepat menjawab
+- **C.** cetak kedua arti sebagai kepastian tanpa memeriksa konteks
+- **D.** tanyakan kepada sumber yang memahami kata itu beserta keadaan pemakaiannya
 
-**Kunci: D.** Makna perlu sesuai konteks penggunaan. Perbedaan ingatan dapat diperiksa melalui sumber yang tepat, bukan diselesaikan dari kelucuan atau kerasnya suara.
+**Kunci: D.** Arti suatu ungkapan dapat bergantung pada konteks. Pemeriksaan dengan sumber yang memahami pemakaiannya membantu memilih penjelasan yang sesuai.
 
-## 52. Sedang
+## 52. Sedang — ID 70738
 
-Lembar wawancara kosong pada bagian kebiasaan keluarga. Tidak ada rekaman atau jawaban lain. Catatan yang tepat ialah ...
+Pada wawancara budaya, keluarga P menjawab bahwa mereka memiliki cerita turun-temurun. Keluarga Q belum mengisi bagian tersebut. Jika laporan mencatat kedua keluarga, bagaimana isi kolom Q?
 
-A. isi harus sama dengan keluarga tetangga
-B. jawaban boleh diisi dari tebakan nama
-C. informasi bagian itu belum diperoleh
-D. keluarga itu pasti tidak memiliki kebiasaan
+- **A.** tidak mempunyai cerita turun-temurun
+- **B.** pasti mempunyai cerita yang sama dengan P
+- **C.** belum ada informasi yang diperoleh
+- **D.** cerita Q sama dengan keluarga tetangga
 
-**Kunci: C.** Kolom kosong menunjukkan ketiadaan data yang diperoleh, bukan bukti ketiadaan kebiasaan atau izin menebak.
+**Kunci: C.** Kolom kosong hanya berarti data belum diperoleh; tidak menunjukkan ada atau tidaknya cerita.
 
-## 53. Sedang
+## 53. Sedang — ID 70740
 
-Dua murid beragama sama, tetapi kebiasaan keluarga yang mereka ceritakan berbeda. Bagaimana menjaga ketepatan laporan?
+Dua murid menyatakan agama mereka sama. Saat membahas kegiatan keluarga pada akhir pekan, keduanya memberikan cerita yang berbeda. Apa catatan yang tepat?
 
-A. jadikan satu keluarga wakil semua orang
-B. hapus salah satunya agar seragam
-C. anggap salah satu pasti berbohong
-D. catat pengalaman masing-masing tanpa menganggap agama sama berarti semua kebiasaan identik
+- **A.** pilih satu cerita sebagai satu-satunya kebiasaan semua orang beragama itu
+- **B.** anggap cerita kedua salah karena agama kedua murid sama
+- **C.** hapus informasi yang berbeda supaya laporan terlihat seragam
+- **D.** agama yang sama tidak memastikan seluruh kebiasaan keluarga sama; catat masing-masing sesuai keterangannya
 
-**Kunci: D.** Identitas agama yang sama tidak memastikan seluruh kebiasaan rumah tangga sama. Laporan perlu setia pada pengalaman yang disampaikan.
+**Kunci: D.** Keterangan agama dan kebiasaan keluarga memiliki cakupan berbeda. Laporan dapat memuat keduanya tanpa membuat kesimpulan menyeluruh.
 
-## 54. Sedang
+## 54. Sedang — ID 70742
 
-Panitia ingin memasang foto kegiatan keluarga. Pemilik hanya mengizinkan penjelasan tertulis, bukan foto. Rencana yang sesuai ialah ...
+Seorang narasumber mengizinkan penjelasannya ditulis pada poster. Ia tidak mengizinkan rekaman suara diputar kepada pengunjung. Kelompok memiliki rekaman dan catatan tertulis. Mana penyajian yang sesuai?
 
-A. meminta teman lain memberi izin atas nama keluarga
-B. menampilkan tulisan sesuai izin tanpa menambahkan foto
-C. memotong sedikit foto lalu menganggap izin tidak diperlukan
-D. memasang foto karena acaranya pendidikan
+- **A.** putar rekaman karena isinya sama dengan tulisan
+- **B.** gunakan catatan tertulis yang diizinkan saja
+- **C.** ubah suara rekaman agar izin tidak lagi diperlukan
+- **D.** hapus tulisan serta putar rekaman dengan volume kecil
 
-**Kunci: B.** Tujuan belajar tidak otomatis memperluas izin penggunaan. Pilihan media perlu mengikuti batas yang telah disampaikan pemilik.
+**Kunci: B.** Izin untuk tulisan tidak otomatis menjadi izin memutar rekaman. Gunakan bentuk yang telah disetujui.
 
-## 55. Sedang
+## 55. Sedang — ID 70744
 
-Anggota kelompok boleh tidak menjawab pertanyaan pribadi, tetapi tetap dapat mengerjakan bagian gambar. Apa makna aturan ini?
+Beni tidak ingin menjelaskan kebiasaan pribadi keluarganya. Ia menawarkan membantu menerjemahkan keterangan umum yang sudah disetujui narasumber. Bagaimana kelompok menyikapinya?
 
-A. bagian gambar otomatis tidak mempunyai sumbangan
-B. menghormati batas informasi sambil menjaga kesempatan berpartisipasi
-C. semua anggota wajib bercerita pribadi agar bekerja
-D. tidak menjawab berarti tidak boleh belajar
+- **A.** tolak semua bantuan Beni sebab ia tidak menjawab pertanyaan keluarga
+- **B.** terima kontribusi penerjemahan tanpa mewajibkan Beni membuka pengalaman pribadi
+- **C.** syaratkan Beni memberikan cerita pribadi terlebih dahulu
+- **D.** tambahkan nama Beni sebagai sumber cerita yang tidak pernah ia berikan
 
-**Kunci: B.** Hak tidak mengungkap informasi pribadi tidak menghapus kemampuan menyumbang pada tugas lain yang disepakati.
+**Kunci: B.** Batas pengungkapan pribadi tidak menghapus kesempatan berpartisipasi pada tugas yang sesuai.
 
-## 56. Sedang
+## 56. Sedang — ID 70746
 
-Poster lama menyebut “setiap keluarga melakukan cara A”. Wawancara yang tersedia hanya dua keluarga dan hanya satu memakai A. Koreksi yang sesuai ialah ...
+Empat keluarga secara sukarela menjelaskan kegiatan mereka pada hari libur. Dua menyebut membuat kerajinan bersama, dua lainnya menceritakan kegiatan berbeda. Judul lama berbunyi “Semua Keluarga Membuat Kerajinan Saat Libur”. Judul pengganti yang sesuai data ialah ... .
 
-A. pada dua keluarga yang diwawancarai, satu menyebut cara A
-B. kedua keluarga pasti A karena diwawancarai
-C. cara A tidak pernah ada
-D. semua keluarga tetap pasti A
+- **A.** Dua dari Empat Keluarga yang Diwawancarai Membuat Kerajinan Saat Libur
+- **B.** Semua Keluarga Sebenarnya Melakukan Kerajinan yang Sama
+- **C.** Kerajinan Tidak Pernah Dilakukan Keluarga Mana Pun
+- **D.** Empat Keluarga Tidak Mempunyai Kegiatan Libur
 
-**Kunci: A.** Data mendukung satu contoh dari dua, bukan klaim universal maupun penghapusan keberadaan cara A.
+**Kunci: A.** Data mencakup empat keluarga tertentu dan dua di antaranya melakukan kerajinan. Judul perlu menjaga batas contoh, bukan klaim universal.
 
-## 57. Sedang
+## 57. Sedang — ID 70748
 
-Jadwal latihan kelompok bertepatan dengan kegiatan keluarga satu anggota. Ia menawarkan menyelesaikan bagian tulisan lebih awal dan membahas waktu pengganti. Tanggapan yang mendukung ialah ...
+Pertemuan kelompok hari Jumat berbenturan dengan kegiatan keluarga Rina. Ia dapat menyelesaikan desain poster Kamis dan mengikuti pembahasan lain Sabtu. Bagaimana kelompok menjaga tujuan bersama?
 
-A. menganggap setiap ketidakhadiran pasti penolakan bekerja
-B. mendiskusikan usul sambil menjaga pembagian yang dapat dijalankan bersama
-C. menghapus semua tanggung jawab tanpa pembahasan
-D. memaksa anggota meninggalkan kegiatan keluarga tanpa mendengar
+- **A.** menolak kontribusi desain karena Rina tidak hadir Jumat
+- **B.** periksa apakah usul Rina memenuhi kebutuhan tugas dan sepakati jadwal pembahasan yang dapat diikuti
+- **C.** menganggap kegiatan keluarga sebagai alasan yang tidak pernah perlu dihormati
+- **D.** membatalkan semua tugas Rina tanpa membicarakan usulnya
 
-**Kunci: B.** Usul memberi informasi tentang kesediaan dan kebutuhan waktu. Kelompok dapat membahas penyesuaian tanpa tuduhan atau penghapusan peran sepihak.
+**Kunci: B.** Usul memberi alternatif kontribusi dan waktu. Kelompok perlu memastikan kebutuhan tugas terpenuhi tanpa menyimpulkan penolakan dari ketidakhadiran.
 
-## 58. Sedang
+## 58. Sedang — ID 70750
 
-Satu nama kegiatan budaya sama dipakai dua keluarga untuk rincian yang berbeda. Sebelum menyatukan laporan, perlu ...
+Dua narasumber memakai nama yang sama untuk sebuah kegiatan, tetapi memberikan penjelasan urutan yang berbeda. Langkah sebelum menulis satu laporan adalah ... .
 
-A. menghapus kedua penjelasan
-B. memeriksa arti dan rincian menurut sumber masing-masing
-C. memilih versi yang lebih panjang sebagai satu-satunya kebenaran
-D. menganggap nama sama menjamin semua langkah sama
+- **A.** pilih penjelasan yang lebih pendek dan gunakan untuk keduanya
+- **B.** catat penjelasan masing-masing dan periksa apakah perbedaan memang bagian dari pengalaman mereka
+- **C.** samakannya karena nama kegiatan sudah sama
+- **D.** anggap satu penjelasan palsu tanpa meminta klarifikasi
 
-**Kunci: B.** Kesamaan nama belum menjamin rincian identik. Penjelasan sumber membantu mempertahankan perbedaan yang memang ada.
+**Kunci: B.** Nama yang sama tidak memastikan setiap rincian sama. Sumber serta konteks masing-masing perlu dipertahankan.
 
-## 59. Sedang
+## 59. Sedang — ID 70752
 
-Murid baru belum mengenal lagu daerah yang sedang dibahas. Sikap yang memberi kesempatan belajar ialah ...
+Nino baru pertama kali mengikuti latihan lagu daerah. Temannya sudah mengenal bagian pembuka. Bagaimana penyelenggara membantu Nino tanpa mengurangi kesempatan anggota lain?
 
-A. menganggap ia tidak menghargai budaya
-B. melarangnya ikut karena belum hafal
-C. mengharuskannya mengaku sudah tahu
-D. menjelaskan konteks dan memberi contoh tanpa mengejek
+- **A.** keluarkan Nino dari latihan sampai ia hafal sendiri
+- **B.** minta Nino berpura-pura sudah mengenal lagu tersebut
+- **C.** anggap Nino tidak menghargai lagu karena belum mengenalnya
+- **D.** berikan contoh bagian pembuka, pastikan Nino memahami, lalu lanjutkan latihan bersama
 
-**Kunci: D.** Belum mengenal adalah kebutuhan belajar, bukan bukti penolakan budaya. Penjelasan membantu tanpa memaksa pengakuan palsu.
+**Kunci: D.** Belum mengenal merupakan kebutuhan belajar, bukan bukti sikap meremehkan. Contoh dan latihan bersama membantu partisipasi.
 
-## 60. Sedang
+## 60. Sedang — ID 70754
 
-Sebuah laporan membedakan kebiasaan keluarga, pilihan pribadi, dan aturan sekolah. Mengapa pemisahan itu membantu?
+Rani menyukai menggambar, keluarganya biasa membaca cerita pada akhir pekan, dan sekolah mengatur pengembalian buku ke rak. Mengapa tiga informasi perlu ditulis terpisah?
 
-A. semua kebiasaan keluarga otomatis aturan sekolah
-B. pilihan pribadi membatalkan seluruh aturan bersama
-C. aturan sekolah selalu menentukan semua kesukaan
-D. ketiganya mempunyai sumber dan lingkup berbeda
+- **A.** Kesukaan Rani otomatis menjadi ketentuan semua keluarga.
+- **B.** Kebiasaan keluarga membatalkan ketentuan sekolah setiap akhir pekan.
+- **C.** Aturan sekolah menetapkan semua minat dan kebiasaan keluarga.
+- **D.** Kesukaan pribadi, kebiasaan keluarga, dan aturan sekolah mempunyai fungsi berbeda.
 
-**Kunci: D.** Pemisahan menjaga agar informasi satu lingkup tidak dipakai seolah-olah berlaku pada seluruh lingkup lain.
+**Kunci: D.** Satu menyatakan minat individu, satu kebiasaan keluarga, dan satu pedoman kegiatan sekolah. Ketiganya tidak boleh saling menggantikan.
 
-## 61. Sulit
+## 61. Sulit — ID 39362
 
-Kartu keluarga rekaan mencatat Naya lahir di Solo, pertama kali belajar Indonesia, kini tinggal di Bandung dan belajar Sunda. Ayah lahir di Bandung dan lebih dahulu memakai Sunda. Mereka tinggal bersama di Bandung. Kesimpulan mana BELUM didukung riwayat itu?
+Kartu tokoh rekaan: Naya lahir di Solo, bahasa awal Indonesia, kini tinggal di Bandung dan sedang belajar Sunda. Ayah lahir di Bandung, bahasa awal Sunda, tinggal bersama Naya. Pernyataan mana tidak didukung data?
 
-A. Naya dapat mempelajari bahasa baru setelah memperoleh bahasa pertama
-B. ayah dan Naya kini mempunyai tempat tinggal yang sama
-C. bahasa pertama Naya berubah menjadi Sunda karena kini tinggal di Bandung
-D. tempat lahir Naya berbeda dari tempat lahir ayah
 
-**Kunci: C.** Tempat tinggal kini tidak mengubah urutan pemerolehan awal yang telah diberikan. Tiga pilihan lain mengikuti data: keduanya kini Bandung, lahir di dua kota berbeda, dan Naya sedang belajar Sunda sesudah Indonesia. Mengetahui bahasa baru tidak menghapus riwayat bahasa pertama.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-061-v1.png)
 
-## 62. Sulit
 
-Tiga pengunjung hanya memahami bahasa berikut: A Jawa, B Sunda, C Jawa dan Sunda. Ada relawan P memahami Jawa dan Indonesia, Q Sunda dan Indonesia, R Indonesia saja. Setiap pengunjung perlu dapat berbicara dengan setidaknya satu relawan memakai bahasa yang sama. Kelompok relawan paling sedikit yang dapat melayani ketiganya ialah ....
 
-A. Q saja
-B. P saja
-C. R dan P
-D. P dan Q
+- **A.** Naya dan ayah kini tinggal di kota yang sama
+- **B.** Naya belajar Sunda setelah lebih dahulu menggunakan bahasa Indonesia
+- **C.** bahasa pertama Naya berubah menjadi Sunda karena sekarang tinggal di Bandung
+- **D.** tempat lahir keduanya berbeda
 
-**Kunci: D.** A memerlukan P karena hanya P pada daftar yang memahami Jawa; B memerlukan Q untuk Sunda. C dapat berbicara dengan salah satunya. Maka dua relawan P/Q cukup dan perlu. Kehadiran R tidak menggantikan kebutuhan Sunda pada pilihan R/P.
+**Kunci: C.** Bahasa yang diperoleh lebih dahulu ditentukan oleh riwayat awal. Belajar Sunda dan tinggal di Bandung tidak mengganti kenyataan bahwa Naya lebih dahulu menggunakan Indonesia.
 
-## 63. Sulit
+## 62. Sulit — ID 39364
 
-Perajin menjelaskan contoh batik memakai malam untuk menghalangi warna pada bagian kain. Tiga kartu benda: P kain bermotif bunga, proses belum diketahui; Q kain bermotif garis, proses memakai malam sebagai perintang warna telah diperiksa; R kain bermotif bunga, pembuat menyebut dicetak biasa tanpa teknik perintang itu. Berdasarkan proses yang diketahui, catatan yang paling tepat ialah ....
+Tiga tokoh pada permainan bahasa perlu berkomunikasi dengan sedikitnya satu relawan yang memahami bahasa mereka. Kemampuan pengunjung dan relawan tersedia pada gambar. Kelompok relawan terkecil yang dapat membantu A, B, dan C ialah ...
 
-A. P dan R pasti batik karena motif bunga sama, sedangkan Q bukan karena garis
-B. Q dan P pasti mempunyai proses sama karena keduanya kain bermotif
-C. semua belum dapat dibedakan meskipun proses Q dan R sudah dijelaskan
-D. Q sesuai teknik yang dijelaskan; R berbeda proses; status proses P belum diketahui
 
-**Kunci: D.** Teknik tidak disimpulkan hanya dari bentuk motif. Proses Q cocok dengan keterangan yang diperiksa, R dinyatakan berbeda, dan P belum mempunyai informasi proses. Tidak tahu satu benda tidak menghapus pengetahuan yang sudah ada pada dua benda lain.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-062-v1.png)
 
-## 64. Sulit
 
-Sejak mulai berbicara, Sari memakai Indonesia dan Jawa bersama anggota keluarga berbeda. Kedua bahasa awal itu diperoleh bersamaan. Sesudah masuk sekolah ia belajar Sunda, lalu beberapa tahun kemudian pindah kota. Informasi mana BELUM dapat dipastikan dari riwayat tersebut?
 
-A. Sari pernah pindah kota setelah masuk sekolah
-B. bahasa yang paling nyaman dipakai Sari sekarang
-C. bahasa awal Sari mencakup Indonesia dan Jawa
-D. Sunda dipelajari setelah dua bahasa awal
+- **A.** P saja
+- **B.** Q saja
+- **C.** P dan R
+- **D.** P dan Q
 
-**Kunci: B.** Urutan awal, pembelajaran Sunda, dan perpindahan disebut dalam riwayat. Namun kenyamanan memakai bahasa sekarang belum ditanyakan. Bahasa pertama, bahasa yang pernah dipelajari, dan pilihan yang paling nyaman kini merupakan jenis informasi berbeda.
+**Kunci: D.** A hanya menggunakan Jawa, yang dipahami P. B hanya menggunakan Sunda, yang dipahami Q. C memahami Jawa serta Sunda, sehingga dapat dibantu salah satu dari mereka. P dan Q perlu dan cukup.
 
-## 65. Sulit
+## 63. Sulit — ID 39366
 
-Empat teman berbagi keterangan yang boleh dicatat: Rani lahir di Bandung dan menyukai angklung; Deni lahir di Semarang dan menyukai angklung; Tita lahir di Bandung dan menyukai menggambar; Bima belum menyebut tempat lahir tetapi menyukai angklung. Teman menyimpulkan penyuka angklung pasti lahir di Bandung. Bagian bukti yang paling langsung membantah kepastian itu ialah ....
+Tiga kartu kain memuat motif dan keterangan proses. Perajin menjelaskan teknik batik memakai malam sebagai perintang warna. Berdasarkan data pada gambar, mana pengelompokan yang tepat?
 
-A. Rani menyukai angklung serta lahir di Bandung
-B. Deni menyukai angklung tetapi lahir di Semarang
-C. Bima menyukai angklung dan belum memberikan tempat lahir
-D. Tita lahir di Bandung tetapi menyukai menggambar
 
-**Kunci: B.** Klaim menghubungkan setiap penyuka angklung dengan kelahiran Bandung. Deni memenuhi kesukaan itu tetapi tidak memenuhi tempat yang diklaim, sehingga membantahnya. Rani contoh yang cocok, Bima belum diketahui tempatnya, dan Tita tidak menguji penyuka angklung yang dimaksud.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-063-v1.png)
 
-## 66. Sulit
 
-Nenek berkata, “Pada keluarga kami, sebagian kain bermotif ini dipakai saat berkumpul, sebagian lain untuk keseharian.” Ringkasan menulis “Semua kain itu hanya dipakai saat berkumpul oleh semua keluarga.” Pasangan perubahan cakupan yang terjadi ialah ....
 
-A. cakupan satu keluarga dipersempit, sedangkan waktu keseharian tetap disebut
-B. cakupan kain tetap sebagian, tetapi penggunaan waktu diperluas menjadi kapan saja
-C. sebagian menjadi semua dan satu keluarga diperluas menjadi semua keluarga
-D. hanya urutan kata berubah; cakupan keluarga dan pembagian pemakaian tetap sama
+- **A.** P dan R pasti batik karena memiliki motif bunga, Q bukan karena bermotif garis
+- **B.** P dan Q pasti diproses sama karena keduanya kain bermotif
+- **C.** proses ketiga kain belum dapat dibedakan meskipun Q dan R sudah dijelaskan
+- **D.** Q cocok dengan teknik yang dijelaskan; R dibuat dengan proses lain; P belum diketahui
 
-**Kunci: C.** Ringkasan mengubah sebagian menjadi semua, memperluas satu keluarga menjadi semua keluarga, serta memakai hanya untuk menutup pemakaian keseharian. Jadi ada perubahan cakupan dan pembagian penggunaan, bukan sekadar urutan kata. Keterangan keluarga tidak dipersempit dan kata sebagian tidak dipertahankan.
+**Kunci: D.** Q mempunyai bukti proses perintang malam. R dibuat dengan pencetakan biasa tanpa teknik tersebut. P hanya diketahui motifnya. Data proses perlu dibedakan dari tampilan kain.
 
-## 67. Sulit
+## 64. Sulit — ID 39368
 
-Tiga ungkapan A/B/C perlu diperiksa arti dan cara bacanya. Arti A/B serta cara baca A sudah diperiksa. Tersedia sumber P yang dapat memastikan arti C dan cara baca B dalam 2 menit; Q memastikan cara baca C dalam 2 menit; R memastikan ketiga bagian yang belum lengkap dalam 5 menit. Waktu setiap sumber dijumlahkan dan sumber dihubungi satu per satu. Pemeriksaan tambahan paling singkat yang melengkapi semua bagian ialah ....
+Sejak mulai berbicara, Sari memakai Indonesia dan Jawa dengan anggota keluarga. Ia memperoleh keduanya bersama-sama. Ketika sekolah ia mempelajari Sunda, lalu pindah kota beberapa tahun kemudian. Hal apa yang belum diketahui dari cerita itu?
 
-A. P saja, total 2 menit, karena arti C sudah cukup untuk cara bacanya
-B. R saja, total 5 menit, sebagai satu-satunya cara lengkap
-C. Q saja, total 2 menit, karena cara baca C melengkapi seluruh ungkapan
-D. P lalu Q, total 4 menit
+- **A.** dua bahasa yang diperolehnya sejak awal
+- **B.** bahasa yang paling nyaman dipakai Sari sekarang
+- **C.** bahasa yang mulai dipelajari ketika sekolah
+- **D.** apakah ia pernah pindah kota setelah masuk sekolah
 
-**Kunci: D.** Bagian yang kurang adalah arti C, cara baca B, dan cara baca C. P mencakup dua bagian pertama, Q melengkapi bagian yang terakhir, total 4 menit. R juga lengkap tetapi 5 menit, bukan paling singkat. P atau Q sendirian masih menyisakan informasi. Keterangan baru tetap dicatat sesuai sumbernya.
+**Kunci: B.** Sari mempunyai dua bahasa awal menurut cerita. Pembelajaran Sunda dan perpindahan disebut kemudian. Cerita tidak menyebut pilihan bahasa yang paling nyaman digunakan sekarang.
 
-## 68. Sulit
+## 65. Sulit — ID 39370
 
-Satu catatan keluarga memuat dua kegiatan: K pernah dilakukan sendiri oleh narasumber, L hanya diceritakan temannya dan belum diperiksa. Anak menulis “Narasumber mengalami K dan L secara langsung.” Narasumber lalu membenarkan K dan menegaskan asal cerita L. Revisi laporan mana tepat?
+Pameran mencatat empat tokoh rekaan yang bersedia mengenalkan minat dan tempat lahir. Rani: Bandung, angklung. Deni: Semarang, angklung. Tita: Bandung, menggambar. Bima: tempat lahir belum disebut, angklung. Mana data yang langsung membantah klaim “Semua penyuka angklung lahir di Bandung”?
 
-A. K dan L pengalaman langsung karena akhirnya disebut oleh orang yang sama
-B. K harus dihapus karena keterbatasan bukti L membatalkan semua keterangan
-C. K pengalaman langsung narasumber; L cerita dari temannya yang belum diperiksa
-D. hanya L pengalaman langsung karena narasumber mengulang ceritanya
 
-**Kunci: C.** Dua isi dalam satu percakapan dapat mempunyai asal bukti berbeda. Penegasan narasumber justru membatasi L sebagai cerita orang lain. Mengulang informasi tidak mengubahnya menjadi pengalaman langsung, dan keterbatasan satu bagian tidak menghapus bagian lain yang terkonfirmasi.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-065-v1.png)
 
-## 69. Sulit
 
-Kelompok menampilkan hanya dua gerak yang dipelajari dari pelatih, kemudian menambah tiga gerak penghubung ciptaan sendiri. Pada versi akhir, satu gerak tambahan dibuang tetapi dua gerak dari pelatih tetap dipakai. Catatan yang sesuai karya akhir dan riwayatnya ialah ....
 
-A. empat gerak akhir seluruhnya dianggap ciptaan kelompok karena susunannya telah diubah
-B. dua gerak pelatih dan tiga tambahan tetap tampil karena semua pernah dicoba
-C. dua gerak pelatih dan dua tambahan kelompok tetap tampil; satu tambahan yang dibuang hanya masuk riwayat percobaan
-D. dua gerak pelatih saja dicatat; dua tambahan yang masih tampil dihapus dari keterangan
+- **A.** Rani menyukai angklung dan lahir di Bandung
+- **B.** Deni menyukai angklung tetapi lahir di Semarang
+- **C.** Bima menyukai angklung tetapi belum memberi keterangan lahir
+- **D.** Tita lahir di Bandung dan menyukai menggambar
 
-**Kunci: C.** Dua gerak dari pelatih tetap dipakai. Dari tiga tambahan kelompok, satu dibuang sehingga dua tetap tampil. Hasil akhir perlu menyebut empat gerak beserta sumbernya; riwayat percobaan dapat menyebut tambahan yang tidak lagi tampil tanpa menganggapnya masih dipakai.
+**Kunci: B.** Klaim universal dapat dibantah oleh seorang penyuka angklung yang lahir di tempat lain. Deni memenuhi kedua ciri itu. Bima belum diketahui tempat lahirnya; Rani sesuai klaim; Tita bukan contoh penyuka angklung.
 
-## 70. Sulit
+## 66. Sulit — ID 39372
 
-Untuk menjelaskan cerita keluarga, ada jaringan penerjemah: Ari memahami Jawa/Indonesia, Bela memahami Indonesia/Sunda, Cici memahami Sunda/Bugis. Narasumber hanya Bugis dan pengunjung hanya Jawa. Pesan perlu melewati orang yang memahami bahasa pada kedua sisi setiap langkah; belum ada penerjemah lain. Rantai yang dapat menyambungkan keduanya ialah ....
+Sumber mengatakan, “Di keluarga kami, sebagian kain ini dipakai saat berkumpul, sebagian lain untuk sehari-hari.” Draf menyatakan, “Semua keluarga memakai semua kain ini hanya saat berkumpul.” Apa perubahan antara sumber dan draf?
 
-A. narasumber–Cici–Bela–Ari–pengunjung
-B. narasumber–Ari–Bela–pengunjung
-C. narasumber–Cici–Ari–pengunjung
-D. narasumber–Bela–Cici–pengunjung
+- **A.** cakupan keluarga tetap sama, hanya nama kain yang berubah
+- **B.** sebagian kain tetap disebut dan pemakaian diperluas menjadi kapan saja
+- **C.** cakupan keluarga dan kain diperluas menjadi semua, serta pemakaian sehari-hari dihilangkan
+- **D.** hanya susunan kalimat berubah tanpa perubahan makna
 
-**Kunci: A.** Narasumber berbagi Bugis dengan Cici; Cici berbagi Sunda dengan Bela; Bela berbagi Indonesia dengan Ari; Ari berbagi Jawa dengan pengunjung. Menghilangkan Bela memutus Sunda ke Indonesia, dan melompati langkah lain juga kehilangan bahasa yang sama. Rantai ini mempertemukan bahasa, bukan menentukan nilai penuturnya.
+**Kunci: C.** Draf mengubah satu keluarga menjadi semua keluarga, sebagian kain menjadi semua kain, serta meniadakan penggunaan sehari-hari melalui kata hanya. Ketiganya tidak didukung sumber.
 
-## 71. Sulit
+## 67. Sulit — ID 39374
 
-Dua sesi cerita memerlukan masing-masing enam menit utuh. Dini hanya tersedia 09.00–09.06, Ema 09.04–09.12. Ruang hanya untuk satu pencerita pada satu waktu dan pergantian perlu satu menit. Pameran selesai 09.13. Apakah ada jadwal lengkap yang sudah memenuhi seluruh batas tanpa penyesuaian?
+A, B, dan C adalah tiga ungkapan rekaan yang perlu dicatat arti dan cara baca. Gambar menunjukkan bagian yang sudah diperiksa. P memastikan arti C dan cara baca B dalam 2 menit; Q cara baca C dalam 2 menit; R ketiga bagian kurang dalam 5 menit. Sumber diperiksa satu per satu. Pilihan tercepat agar semua lengkap ialah ...
 
-A. ada; Ema 09.04–09.10 lalu Dini 09.11–09.17 sudah memenuhi semua
-B. ada; Dini 09.00–09.06 lalu Ema 09.06–09.12 sudah memenuhi semua
-C. ada; mulai bersama 09.04 membuat dua sesi selesai sebelum pameran berakhir
-D. belum; mendahulukan Dini membuat Ema paling cepat selesai 09.13, melewati waktu Ema
 
-**Kunci: D.** Dini hanya dapat memakai 09.00–09.06. Setelah jeda, Ema baru dapat mulai 09.07 dan selesai 09.13, sementara ia tersedia sampai 09.12. Mendahulukan Ema melewati waktu Dini, dan mulai bersama bertumpang tindih. Durasi, kesiapan, serta pergantian belum dapat dipenuhi bersamaan; perlu penyesuaian yang disepakati.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-067-v1.png)
 
-## 72. Sulit
 
-Pada Senin, data lahir/tinggal ialah A Solo/Solo, B Solo/Bogor, C Bogor/Solo, D Bogor/Bogor. B benar-benar pindah ke Solo Selasa. C baru berencana pindah ke Bogor Jumat, dan D baru berencana pindah ke Solo Kamis. Sekarang Rabu. Pasangan kelompok tinggal Solo sekarang dan kelompok lahir Solo ialah ....
 
-A. tinggal A/B; lahir A/B
-B. tinggal A/C; lahir A/B
-C. tinggal A/B/C; lahir A/B
-D. tinggal A/B/C/D; lahir A/B/C/D
+- **A.** P saja, total 2 menit
+- **B.** Q saja, total 2 menit
+- **C.** R saja, total 5 menit
+- **D.** P lalu Q, total 4 menit
 
-**Kunci: C.** Perpindahan B sudah terjadi sehingga ikut kelompok tinggal Solo. C belum pindah pada Rabu dan D belum pindah pula, sehingga tinggal Solo adalah A/B/C. Tempat lahir tidak berubah: A/B. Rencana masa depan tidak dicatat sebagai perpindahan yang sudah terjadi sekarang.
+**Kunci: D.** Bagian yang belum ada: arti C, cara baca B, cara baca C. P memenuhi dua bagian pertama dan Q bagian terakhir. Total 4 menit lebih singkat daripada R (5 menit), sementara P atau Q sendiri belum lengkap.
 
-## 73. Sulit
+## 68. Sulit — ID 39376
 
-Dua keluarga memakai nama permainan sama. Pada P, pemain menyusun kartu lalu bergiliran menceritakan gambar. Pada Q, pemain bercerita lalu menyusun urutan ceritanya. Ringkasan perbandingan mana paling lengkap tentang kegiatan, urutan, dan objek yang disusun?
+Narasumber mengingat kegiatan K yang pernah ia lakukan. Kegiatan L hanya didengar dari seorang teman dan belum diperiksa. Draf menyebut kedua kegiatan pengalaman langsung narasumber. Koreksi yang tepat ialah ...
 
-A. pada P, kartu disusun lebih dahulu, lalu pemain memperoleh giliran menceritakan gambar
-B. kegiatan bercerita ada pada kedua keluarga, sehingga ada unsur yang dapat dibandingkan
-C. pada Q, cerita disampaikan sebelum urutan cerita disusun, berbeda dari tahap awal P
-D. keduanya menyusun serta bercerita, dengan urutan dan objek susunan berbeda
+- **A.** K dan L pengalaman langsung karena narasumber menyebut keduanya
+- **B.** K dihapus karena bukti L belum diperiksa
+- **C.** K pengalaman langsung; L cerita teman narasumber yang belum diperiksa
+- **D.** L pengalaman langsung karena narasumber mengulang ceritanya
 
-**Kunci: D.** Ketiga rincian diperlukan: dua keluarga mempunyai kegiatan menyusun dan bercerita, tetapi urutannya berbeda serta yang disusun berupa kartu pada P dan urutan cerita pada Q. Tiga pilihan lain memberi rincian benar namun belum merangkum ketiga aspek kedua keluarga selengkap kunci. Nama sama tidak menetapkan seluruh cara identik.
+**Kunci: C.** Satu orang dapat menceritakan pengalaman sendiri dan cerita dari orang lain. Kedua jenis sumber tetap berbeda. K dapat diakui; L perlu dicatat sesuai asal serta batas bukti.
 
-## 74. Sulit
+## 69. Sulit — ID 39378
 
-Perajin memberi dua contoh proses pada kain bermotif sama: contoh A memakai perintang malam, contoh B dicetak biasa. Foto dekat hanya menampilkan motif, tanpa label atau proses. Dua foto itu kemudian diacak. Anak ingin memastikan mana hasil proses A, bukan sekadar menduga. Mengapa satu foto motif saja belum mencukupi?
+Kelompok menampilkan dua gerak yang dipelajari dari pelatih dan membuat tiga gerak tambahan. Pada versi akhir satu gerak tambahan dibuang, sedangkan dua gerak pelatih tetap digunakan. Berapa gerak dan bagaimana asalnya pada versi akhir?
 
-A. foto yang lebih cerah pasti A meskipun pencahayaan tidak dicatat
-B. dua proses berbeda sudah diketahui dapat memberi motif yang sama; perlu penghubung foto dengan proses yang diperiksa
-C. motif yang sama membuktikan kedua foto berasal dari proses A
-D. pengacakan foto membuat informasi dua proses yang sudah diperiksa ikut tidak pernah ada
+- **A.** lima gerak: dua dari pelatih dan tiga tambahan kelompok
+- **B.** empat gerak yang semuanya ciptaan kelompok karena susunan berubah
+- **C.** empat gerak: dua dari pelatih dan dua tambahan kelompok
+- **D.** dua gerak pelatih saja karena gerak tambahan tidak perlu disebut
 
-**Kunci: B.** Dalam contoh ini kedua proses dapat menghasilkan motif sama, sehingga ciri yang tersedia tidak membedakan asal proses. Informasi proses tetap ada, tetapi perlu bukti yang menghubungkan foto tertentu dengan proses itu. Cahaya foto yang tidak dikendalikan juga bukan pengganti identitas proses.
+**Kunci: C.** Gerak tetap dari pelatih berjumlah dua. Tambahan yang tampil menjadi 3−1=2. Empat gerak akhir perlu mencantumkan kedua sumber; satu gerak yang dibuang hanya bagian riwayat percobaan.
 
-## 75. Sulit
+## 70. Sulit — ID 39380
 
-Dalam latihan angklung, mula-mula A memegang nada 1/3, B nada 2, C nada 4. Pola delapan nada ialah 1–2–3–4–1–2–4–3. Setelah nada keempat ada jeda: A/B bertukar seluruh alatnya. Sesudah nada keenam ada jeda lagi: alat nada 3 dipindah dari B kepada C; C tetap memegang nada 4. Urutan pemain yang sesuai ialah ....
+Dalam permainan penerjemah, narasumber hanya menggunakan Bugis dan pengunjung hanya Jawa. Ari memahami Jawa dan Indonesia; Bela Indonesia dan Sunda; Cici Sunda dan Bugis. Setiap pasangan berurutan harus mempunyai satu bahasa yang sama. Rantai mana menghubungkan keduanya?
 
-A. A–B–A–C–B–A–C–C
-B. A–B–A–C–B–B–C–C
-C. A–B–A–C–A–B–C–A
-D. A–B–A–C–B–A–C–B
 
-**Kunci: A.** Empat nada awal memakai pembagian semula: A, B, A, C. Sesudah tukar, nada 1 oleh B dan 2 oleh A. Pemindahan berikutnya membuat C memegang 4 dan 3 untuk dua nada terakhir. Mengikuti hanya satu perubahan masih menghasilkan kesalahan pada bagian lain. Pembagian ini khusus latihan dalam soal, bukan pernyataan setiap angklung nyata mempunyai jumlah nada yang sama.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-070-v1.png)
 
-## 76. Sulit
 
-Dalam lokakarya bahasa, satu relawan boleh membantu dua anak pada satu putaran. Setiap anak perlu satu putaran penuh dalam bahasa yang dipahami. P dapat membantu Jawa, Q Sunda. Ada tiga anak hanya memahami Jawa, dua hanya Sunda, dan satu memahami keduanya. Dua relawan bekerja bersamaan selama dua putaran. Rencana mana melayani enam anak tanpa membuat satu relawan melebihi kapasitas?
 
-A. P melayani tiga Jawa dan satu bilingual dalam dua putaran; Q melayani dua Sunda
-B. P melayani dua Jawa total; Q melayani dua Sunda serta dua anak yang hanya Jawa
-C. Q melayani semua anak karena semua peserta berada pada lokakarya yang sama
-D. P melayani tiga Jawa serentak pada putaran 1; Q melayani dua Sunda dan satu bilingual serentak
+- **A.** narasumber–Cici–Bela–Ari–pengunjung
+- **B.** narasumber–Ari–Bela–pengunjung
+- **C.** narasumber–Cici–Ari–pengunjung
+- **D.** narasumber–Bela–Cici–pengunjung
 
-**Kunci: A.** P mempunyai kapasitas empat tempat dalam dua putaran, cukup bagi tiga Jawa dan satu bilingual. Q mempunyai kapasitas empat juga, dipakai dua anak Sunda. Pilihan lain melampaui dua anak per putaran atau mengirim anak ke relawan yang bahasanya tidak dipahami. Anak bilingual memberi keluwesan tanpa menggantikan kebutuhan tiga anak lainnya.
+**Kunci: A.** Narasumber dan Cici berbagi Bugis. Cici dan Bela berbagi Sunda, Bela dan Ari berbagi Indonesia, Ari serta pengunjung berbagi Jawa. Menghilangkan salah satu penghubung memutus bahasa bersama.
 
-## 77. Sulit
+## 71. Sulit — ID 39382
 
-Ada dua sapaan rekaan pada cerita keluarga. P dipakai kepada yang lebih tua hanya saat membuka pertemuan; Q kepada siapa saja saat menutupnya. Pada satu pertemuan: A anak menyapa nenek saat pembukaan; B anak menyapa teman sebaya saat pembukaan; C anak menyapa nenek saat penutupan. Kartu mana menyebut pemakaian yang cocok menurut ketentuan cerita?
+Pada model pameran, Dini tersedia 09.00–09.06, Ema 09.04–09.12. Masing-masing perlu enam menit utuh, tidak dapat tampil bersamaan, dan antarpenampilan perlu jeda satu menit. Pameran selesai 09.13. Apa hasil pemeriksaan?
 
-A. A tidak P; B tidak P; C hanya P
-B. A boleh P; B tidak P; C boleh Q
-C. A boleh P; B boleh P; C boleh Q
-D. A boleh Q; B boleh P; C tidak Q
+- **A.** jadwal Dini 09.00–09.06 dan Ema 09.06–09.12 sudah memenuhi semua
+- **B.** jadwal Ema 09.04–09.10 dan Dini 09.11–09.17 memenuhi semua
+- **C.** keduanya dapat mulai bersama 09.04 agar selesai sebelum 09.13
+- **D.** belum ada jadwal lengkap; setelah Dini, Ema paling cepat selesai 09.13, melewati waktu ketersediaan Ema
 
-**Kunci: B.** A memenuhi sasaran lebih tua serta waktu pembukaan P. B memenuhi waktu tetapi bukan sasaran P. C memenuhi penutupan Q yang tidak membatasi usia lawan bicara. Ini aturan pada cerita rekaan, bukan penetapan sapaan wajib bagi semua keluarga atau budaya nyata.
+**Kunci: D.** Dini harus tampil 09.00–09.06. Jeda selesai 09.07, sehingga waktu Ema sampai 09.13, padahal ia hanya tersedia sampai 09.12. Membalik urutan tidak memungkinkan Dini tampil. Diperlukan penyesuaian yang disepakati.
 
-## 78. Sulit
+## 72. Sulit — ID 39384
 
-Dalam cerita rekaan, Nenek P mengajarkan cerita kepada keluarga A dan B secara terpisah. Keluarga C kemudian belajar dari B, sedangkan D belajar dari A. C mengganti bagian penutup saat menceritakannya kembali. Tidak ada perpindahan cerita lain. Bagan dan keterangan mana menjaga jalur belajar sekaligus perubahan itu?
+Empat tokoh rekaan mempunyai data awal seperti pada gambar. B pindah ke Solo pada Selasa. C berencana pindah ke Bogor Jumat dan D berencana pindah ke Solo Kamis. Kini Rabu. Siapa tinggal di Solo sekarang dan siapa lahir di Solo?
 
-A. P→A→D dan P→B→C; penutup versi C pasti sudah diajarkan Nenek P sejak awal
-B. P→A→D dan P→B→C; versi C memiliki penutup hasil perubahannya, tetapi jalur belajarnya tetap melalui B
-C. P→A→C dan P→B→D; penutup baru C membuat kedua jalur belajar bertukar
-D. P→A→D dan P→B→C; tambahan penutup membuktikan C tidak pernah belajar dari B
 
-**Kunci: B.** Dua cabang pewarisan mengikuti orang yang mengajar: P ke A lalu D, dan P ke B lalu C. Perubahan C terjadi pada jalur kedua, bukan alasan menukar jalur, menghapus proses belajar, atau memindahkan asal tambahan ke P. Ini riwayat rekaan, bukan klaim tradisi keluarga tertentu.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-072-v1.png)
 
-## 79. Sulit
 
-Narasumber P memberi cerita tentang kebiasaan keluarganya; Q memberi data lima keluarga yang ia wawancarai; R hanya menduga kebiasaan satu keluarga dari fotonya. Murid perlu memilih keterangan untuk laporan “menurut sumber yang benar-benar ditanya”, dengan cakupan yang sesuai. Pasangan yang paling tepat ialah ....
 
-A. data Q sebagai kepastian seluruh keluarga Indonesia serta dugaan R sebagai pengalaman langsung
-B. dugaan R saja karena foto selalu lebih luas daripada percakapan
-C. cerita P sebagai kebiasaan semua keluarga dan data Q dianggap cerita pribadi P
-D. cerita keluarga P dan data lima keluarga Q, dengan lingkup masing-masing disebut
+- **A.** tinggal Solo: A, B; lahir Solo: A, B
+- **B.** tinggal Solo: A, C; lahir Solo: A, B
+- **C.** tinggal Solo: A, B, C; lahir Solo: A, B
+- **D.** tinggal Solo: A, B, C, D; lahir Solo: A, B, C, D
 
-**Kunci: D.** P dan Q mempunyai keterangan yang berasal dari sumber yang ditanya, tetapi berbeda cakupan. R belum mempunyai wawancara pada keluarga yang diduga. Memilih sumber tidak mengizinkan perluasan dari satu atau lima keluarga menjadi semua keluarga.
+**Kunci: C.** A, C semula tinggal Solo. B sudah pindah sehingga termasuk kelompok itu. Rencana C dan D belum terjadi pada Rabu. Tempat lahir tetap seperti data awal: A dan B.
 
-## 80. Sulit
+## 73. Sulit — ID 39386
 
-Empat anak belajar arti sapaan. Tiga kemudian dapat menjelaskan tepat; satu belum ditanya. Salah satu dari tiga yang tepat baru mengenal bahasa itu lewat kelas, bukan bahasa yang dipakai keluarganya. Teman menyimpulkan hanya anak yang memakai bahasa itu di rumah dapat memahaminya. Apa dampak bukti tersebut?
+Keluarga P dan Q memakai nama permainan sama. P menyusun kartu, lalu bercerita berdasarkan gambar. Q bercerita, lalu menyusun urutan cerita. Ringkasan mana mencakup persamaan, urutan, dan objek yang disusun?
 
-A. klaim terbukti karena tiga yang diuji sudah tepat walaupun satu belajar dari kelas
-B. semua anak pasti memahami karena satu contoh belajar dari kelas sudah cukup mewakili setiap anak
-C. klaim hanya dari rumah dibantah oleh satu hasil belajar; kemampuan anak yang belum ditanya tetap belum diketahui
-D. anak yang belum ditanya pasti tidak mau mempelajari bahasa tersebut
+- **A.** keduanya bercerita tetapi P saja melakukan penyusunan
+- **B.** P menyusun kartu sebelum bercerita; tidak diketahui kegiatan Q
+- **C.** keduanya selalu menyusun kartu sebelum bercerita karena nama permainan sama
+- **D.** keduanya menyusun dan bercerita; P menyusun kartu dahulu, Q menuturkan cerita dahulu lalu menyusun urutannya
 
-**Kunci: C.** Ada anak yang memperoleh pemahaman melalui kelas meskipun bukan bahasa keluarganya, sehingga membantah batas hanya dari rumah. Itu menunjukkan kemungkinan belajar, bukan jaminan setiap anak sudah memahami. Data satu anak yang belum ditanya tetap tidak diubah menjadi kepastian tentang kemampuan atau niatnya.
+**Kunci: D.** Persamaan ada pada kegiatan bercerita dan menyusun. Perbedaan terletak pada urutan serta hal yang disusun: kartu di P, urutan cerita di Q.
 
-## 81. Sulit
+## 74. Sulit — ID 39388
 
-Tiga anak memiliki riwayat bahasa pertama berbeda: Indonesia, Jawa, Sunda, masing-masing satu. Tempat tinggal kini juga berbeda: Solo, Bogor, Makassar. Data yang disetujui untuk dicatat: Rani bahasa pertamanya Indonesia; yang tinggal Bogor bahasa pertamanya Sunda; Bima tidak tinggal Bogor atau Makassar. Pasangan bahasa pertama dan tempat tinggal Bima yang dapat dipastikan ialah ....
+Dua contoh kain bermotif sama dibuat dengan proses berbeda: satu memakai perintang malam, lainnya dicetak biasa. Foto dekat keduanya hanya menunjukkan motif; label proses telah terpisah dan foto diacak. Apa yang dibutuhkan untuk mengenali foto hasil teknik batik secara pasti?
 
-A. Jawa dan Solo
-B. Indonesia dan Makassar
-C. Jawa dan Bogor
-D. Sunda dan Solo
+- **A.** memilih foto paling cerah walau pencahayaan tidak diketahui
+- **B.** keterangan yang menghubungkan masing-masing foto dengan proses pembuatannya yang telah diperiksa
+- **C.** menganggap kedua foto berasal dari teknik batik karena motif sama
+- **D.** menghapus seluruh keterangan proses karena foto telah diacak
 
-**Kunci: A.** Bima harus tinggal Solo. Ia bukan Rani yang berbahasa pertama Indonesia, dan tidak tinggal Bogor sehingga bukan pemilik riwayat Sunda. Tersisa Jawa. Kesimpulan berasal dari petunjuk kasus serta keunikan tiap pilihan, bukan hubungan wajib antara kota dan bahasa pada semua orang.
+**Kunci: B.** Motif sama tidak menjadi ciri pembeda dalam contoh ini. Bukti yang mengaitkan foto tertentu dengan prosesnya diperlukan untuk menentukan mana karya yang dimaksud.
 
-## 82. Sulit
+## 75. Sulit — ID 39390
 
-Riwayat satu selendang rekaan: perajin Q membuatnya pada 2001; keluarga P memperolehnya pada 2005 lalu menyerahkannya ke museum R pada 2010. Pada 2015 perajin S hanya memperbaiki tepi yang rusak, tanpa membuat ulang seluruh selendang. Pada 2020 benda dipinjam untuk pameran di kota T. Label mana mempertahankan pembuat awal, pekerjaan S, serta batas bukti tempat lahir?
+Pada latihan koordinasi angklung model, A mula-mula memegang alat nada 1 dan 3, B nada 2, C nada 4. Pola: 1–2–3–4–1–2–4–3. Setelah nada keempat A dan B menukar seluruh alat. Setelah nada keenam alat nada 3 dipindah dari B ke C. Siapa memainkan setiap nada secara berurutan?
 
-A. dibuat Q, tepinya diperbaiki S, sehingga tempat lahir Q pasti T
-B. dibuat S karena perbaikan 2015 lebih baru; tempat lahir Q belum disebut
-C. dibuat Q, tepinya diperbaiki S, pernah dipamerkan di T; tempat lahir Q belum disebut
-D. dibuat P karena pernah memiliki; museum R berubah menjadi pembuat setelah menerima benda
 
-**Kunci: C.** Pembuatan awal oleh Q tidak berubah menjadi milik S sebagai pembuat awal hanya karena perbaikan tepi. P dan R memiliki peran dalam kepemilikan/penyimpanan, T tempat pameran. Riwayat itu tidak menyebut tempat lahir Q. Label perlu mempertahankan setiap peran dan batas informasinya.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-075-v1.png)
 
-## 83. Sulit
 
-Lima keluarga dalam data rekaan dibagi dua kelompok. Dua keluarga masing-masing mempunyai tiga anak; ketiga anak pada tiap keluarga itu pertama kali belajar Sunda. Tiga keluarga lainnya masing-masing satu anak yang pertama kali belajar Indonesia. Pernyataan mana tepat tentang jumlah keluarga dan anak, tanpa menilai martabatnya?
 
-A. keluarga kelompok Indonesia lebih banyak, tetapi anak kelompok Sunda lebih banyak
-B. keluarga kelompok Indonesia lebih banyak dan anak kelompoknya juga lebih banyak
-C. keluarga kelompok Sunda lebih banyak, tetapi jumlah anak kelompok Indonesia lebih banyak
-D. jumlah keluarga kedua kelompok sama karena semuanya ikut dalam data yang sama
+- **A.** A–B–A–C–B–A–C–C
+- **B.** A–B–A–C–B–B–C–C
+- **C.** A–B–A–C–A–B–C–A
+- **D.** A–B–A–C–B–A–C–B
 
-**Kunci: A.** Kelompok Sunda memiliki 2 keluarga dan 6 anak; Indonesia 3 keluarga dan 3 anak. Jadi kelompok yang lebih banyak menurut keluarga berbeda dari yang lebih banyak menurut anak. Kategori hitungan perlu disebut dan jumlah tidak menjadi ukuran nilai bahasa atau manusia.
+**Kunci: A.** Empat nada pertama sesuai pembagian awal. Setelah tukar, nada 1 dimainkan B dan nada 2 A. Sesudah perpindahan alat nada 3, C memegang alat nada 3 dan 4, sehingga dua nada terakhir dimainkan C.
 
-## 84. Sulit
+## 76. Sulit — ID 39392
 
-Dua keluarga memakai nama berbeda untuk kegiatan mereka. Seorang teman menganggap nama berbeda membuktikan kegiatan tidak mempunyai hubungan asal. Manakah temuan baru yang paling langsung meninjau alasan itu sambil tetap membolehkan perbedaan pelaksanaan?
+Pada lokakarya rekaan, ada tiga anak yang hanya memahami Jawa, dua hanya Sunda, dan satu memahami kedua bahasa. Relawan P membantu Jawa, Q membantu Sunda. Setiap relawan dapat melayani paling banyak dua anak per putaran, ada dua putaran bersama. Mana rencana yang dapat melayani keenam anak?
 
-A. kedua sumber menelusuri kegiatan ke nenek yang sama, lalu menjelaskan perubahan nama dan hiasan di tiap keluarga
-B. kedua keluarga menyukai warna merah, tanpa menjelaskan hubungan warna dengan kegiatan
-C. kedua keluarga tinggal pada jalan yang sama tetapi belum menceritakan asal kegiatan
-D. kedua kegiatan sama-sama berlangsung sore, tanpa informasi tentang pewarisannya
+- **A.** P melayani tiga anak yang hanya memahami Jawa dan satu anak yang memahami kedua bahasa dalam dua putaran; Q melayani dua anak yang hanya memahami Sunda
+- **B.** P melayani dua anak Jawa; Q melayani dua Sunda dan dua anak yang hanya Jawa
+- **C.** Q melayani semua anak selama dua putaran
+- **D.** P melayani tiga Jawa serentak; Q melayani dua Sunda dan satu anak yang memahami kedua bahasa serentak
 
-**Kunci: A.** Hubungan asal diperiksa melalui riwayat pewarisan yang dijelaskan, bukan hanya bunyi nama, lokasi, waktu, atau warna kesukaan. Temuan pada kunci memberi jembatan asal bersama dan menjelaskan perubahan berikutnya. Asal yang berhubungan tidak mengharuskan semua nama dan pelaksanaan tetap identik.
+**Kunci: A.** P mempunyai empat tempat dalam dua putaran, cukup untuk tiga anak yang hanya memahami Jawa dan satu anak yang memahami kedua bahasa. Q menampung dua anak yang hanya memahami Sunda. Pilihan lain melampaui kapasitas atau tidak sesuai bahasa.
 
-## 85. Sulit
+## 77. Sulit — ID 39394
 
-Tiga kelompok menyampaikan sapaan yang berbeda. Supaya semua dapat memahami arti, ada dua rencana: P menyalin bunyi asli saja; Q menulis bunyi asli, arti yang telah diperiksa, serta siapa memberi keterangan. Seorang anak menolak Q karena arti Indonesia dianggap menghapus nama sapaan daerah. Alasan yang menilai keberatan itu sesuai rencana ialah ....
+Dalam cerita rekaan, sapaan P dipakai kepada yang lebih tua hanya saat membuka pertemuan. Sapaan Q untuk menutup pertemuan kepada siapa saja. A menyapa nenek saat pembukaan, B menyapa teman sebaya saat pembukaan, C menyapa nenek saat penutupan. Mana kecocokan sapaan?
 
-A. mencantumkan sumber membuat arti tidak perlu diperiksa lagi
-B. Q menghapus bunyi asli karena semua tambahan arti pasti menggantikan seluruh tulisan lama
-C. Q mempertahankan bunyi asli sekaligus menambah jembatan arti dan asal keterangan
-D. P otomatis menjelaskan arti kepada semua meskipun hanya bunyi asli dicatat
+- **A.** A tidak boleh P; B tidak boleh P; C hanya boleh P
+- **B.** A boleh P; B tidak memenuhi syarat P; C boleh Q
+- **C.** A boleh P; B boleh P; C boleh Q
+- **D.** A boleh Q; B boleh P; C tidak boleh Q
 
-**Kunci: C.** Rencana Q secara jelas mempertahankan bunyi asli dan menambah informasi. Tambahan arti bukan penghapusan jika unsur awal tetap ada. Sumber juga membantu ketepatan, tetapi tidak menggantikan pemeriksaan arti yang memang disyaratkan.
+**Kunci: B.** A memenuhi waktu pembukaan dan lawan bicara lebih tua. B tidak memenuhi syarat lebih tua. C berada pada penutupan dan memenuhi ketentuan Q. Aturan ini khusus cerita rekaan, bukan aturan sapaan semua budaya.
 
-## 86. Sulit
+## 78. Sulit — ID 39396
 
-Panitia memberi judul umum bagi dua cerita: keluarga P dahulu mengajarkan permainan lewat nenek, kini anak juga mempelajarinya di sanggar; keluarga Q dahulu belajar di sanggar, kini mengajarkannya kepada adik di rumah. Judul mana merangkum hubungan pewarisan tanpa menukar arah pada salah satu cerita?
+Dalam cerita rekaan, Nenek P mengajari keluarga A dan B. Keluarga C belajar dari B, D belajar dari A. Setelah belajar, C mengganti bagian penutup. Bagan dan keterangan mana cocok dengan semua petunjuk?
 
-A. Pengajaran kepada adik membuktikan keluarga Q tidak pernah belajar dari sumber luar
-B. Kedua keluarga selalu belajar lebih dahulu di sanggar lalu berhenti memakai cara keluarga
-C. Semua budaya hanya boleh dipelajari dari nenek, bukan sanggar
-D. Belajar budaya dapat berpindah dari keluarga ke sanggar maupun dari sanggar ke keluarga
 
-**Kunci: D.** P bergerak dari pengalaman keluarga ke sanggar, Q dari sanggar menuju pengajaran di rumah. Dua arah itu mendukung judul yang tidak mengurung pewarisan pada satu jalan saja. Menambah jalur belajar tidak berarti menghentikan atau menyangkal pengalaman yang disebut sebelumnya.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-078-v1.png)
 
-## 87. Sulit
 
-Pada diskusi, seorang teman berkata, “Mira memakai pakaian dari daerah X, jadi pasti semua kebiasaannya sama dengan semua orang di X.” Mira menjelaskan ia meminjam pakaian untuk belajar; keluarganya mempunyai pengalaman dari dua daerah dan belum menceritakan seluruh kebiasaan. Apa batas kesimpulan yang paling tepat?
 
-A. dua daerah dalam pengalaman keluarga harus membuat Mira memilih hanya satu cerita yang boleh dianggap benar
-B. pakaian pinjaman menjelaskan kegiatan saat ini; seluruh kebiasaan serta identitas Mira belum dapat disimpulkan dari itu
-C. karena pakaian dipinjam, Mira pasti tidak pernah mengenal budaya X sebelumnya
-D. pakaian membuktikan semua orang di X memiliki kebiasaan identik meskipun Mira belum menjelaskannya
+- **A.** P→A→D dan P→B→C; penutup baru C pasti berasal dari P
+- **B.** P→A→D dan P→B→C; bagian penutup versi C merupakan perubahannya sendiri
+- **C.** P→A→C dan P→B→D; penutup baru C membuat jalur belajar bertukar
+- **D.** P→A→D dan P→B→C; perubahan C membuktikan C tidak pernah belajar dari B
 
-**Kunci: B.** Informasi baru menyebut peminjaman serta keberagaman pengalaman keluarga, bukan daftar lengkap identitas atau kebiasaan. Tidak tepat mempertahankan kepastian lama maupun menggantinya dengan kepastian berlawanan bahwa Mira tidak pernah mengenal X. Orang tidak diringkas menjadi satu benda yang dikenakan.
+**Kunci: B.** D memperoleh cerita melalui A, C melalui B; kedua cabang berasal dari P. Perubahan C tidak menghapus riwayat belajar, dan asal bagian baru perlu dipisahkan dari bagian yang diwariskan.
 
-## 88. Sulit
+## 79. Sulit — ID 39398
 
-Dua sumber menjelaskan sapaan: keluarga P memakai sebelum makan, keluarga Q memakai setelah makan; bunyinya sama. Terjemahan awal menghilangkan kata sebelum dan sesudah sehingga dua kartu tampak identik. Sebelum menyatukan sebagai satu aturan, perbaikan yang diperlukan ialah ....
+P bersedia menceritakan kebiasaannya sendiri. Q telah mewawancarai lima keluarga. R hanya menduga kebiasaan sebuah keluarga dari satu foto. Laporan akan memakai keterangan dari sumber yang benar-benar ditanya. Apa yang dapat digunakan?
 
-A. pulihkan keterangan waktu serta sumber pada masing-masing kartu
-B. pilih salah satu waktu sebagai ketentuan semua keluarga tanpa pemeriksaan
-C. pertahankan hanya bunyi yang sama agar perbedaan konteks tidak terlihat
-D. hapus kedua cerita karena bunyi yang sama tidak boleh mempunyai konteks berbeda
+- **A.** dugaan R sebagai pengalaman langsung serta data Q sebagai kepastian seluruh Indonesia
+- **B.** dugaan R saja karena foto selalu memberikan keterangan paling lengkap
+- **C.** cerita P sebagai kebiasaan seluruh keluarga dan data Q sebagai pengalaman pribadi P
+- **D.** cerita keluarga P dan data lima keluarga Q dengan cakupan masing-masing
 
-**Kunci: A.** Kata waktu merupakan bagian makna, bukan hiasan. Kartu perlu mempertahankan bahwa sumber berbeda menjelaskan pemakaian pada dua waktu berbeda. Kesamaan bunyi tidak menghapus konteks atau memberi dasar menetapkan aturan universal.
+**Kunci: D.** P dan Q memiliki keterangan dari sumber yang ditanya. Cakupan mereka berbeda, satu dan lima keluarga. R belum memperoleh penjelasan keluarga yang dimaksud, sehingga dugaan tidak boleh menjadi fakta.
 
-## 89. Sulit
+## 80. Sulit — ID 39400
 
-Lima keluarga diwawancarai dengan persetujuan. Tiga menyebut dua bahasa, satu menyebut satu bahasa, satu memilih tidak menjawab. Laporan “empat keluarga sisanya memakai tepat satu bahasa” perlu diperbaiki menjadi ...
+Empat peserta belajar arti sebuah sapaan. Tiga menjelaskannya dengan benar, satu belum ditanya. Di antara tiga yang benar, ada yang baru belajar bahasa tersebut di kelas dan bukan bahasa yang dipakai keluarganya. Bagaimana bukti itu menanggapi klaim bahwa bahasa tersebut hanya bisa dipahami oleh penutur di rumah?
 
-A. seluruh lima pasti dua bahasa
-B. empat pasti satu bahasa karena hanya satu kolom kosong
-C. yang tidak menjawab pasti tidak menggunakan bahasa
-D. tiga menyebut dua bahasa, satu satu bahasa, satu belum memberi data
+- **A.** klaim terbukti karena tiga peserta menjawab benar
+- **B.** keempat peserta pasti sudah memahami karena satu belajar di kelas
+- **C.** klaim dibantah oleh peserta yang belajar di kelas; kemampuan peserta yang belum ditanya tetap belum diketahui
+- **D.** peserta yang belum ditanya pasti tidak mampu mempelajari bahasa itu
 
-**Kunci: D.** Data terdiri atas tiga status yang berbeda. Pilihan tidak menjawab tidak boleh diisi dengan kesimpulan satu bahasa atau tanpa bahasa.
+**Kunci: C.** Peserta yang memahami melalui kelas adalah contoh tandingan untuk kata hanya. Bukti satu orang tidak memastikan kemampuan semua orang. Peserta yang belum ditanya belum menunjukkan hasil.
 
-## 90. Sulit
+## 81. Sulit — ID 39402
 
-Kartu keluarga A mengizinkan tulisan dan foto benda, tetapi bukan wajah; B mengizinkan tulisan saja. Poster harus memuat keterangan kedua keluarga tanpa melampaui izin. Rencana yang lengkap ialah ...
+Dalam permainan tiga kartu tokoh, tiap bahasa awal (Indonesia, Jawa, Sunda) dan kota tinggal (Solo, Bogor, Makassar) dipakai tepat sekali. Rani memakai Indonesia sebagai bahasa awal, tokoh yang tinggal Bogor memakai Sunda sebagai bahasa awal, dan Bima tidak tinggal Bogor maupun Makassar. Apa pasangan pada kartu Bima?
 
-A. foto wajah A dan tulisan B
-B. foto benda A dan foto rumah B tanpa tulisan
-C. tulisan A saja karena B tidak memberi izin foto
-D. tulisan A/B dan foto benda A yang diizinkan, tanpa wajah atau foto B
+- **A.** Jawa dan Solo
+- **B.** Indonesia dan Makassar
+- **C.** Jawa dan Bogor
+- **D.** Sunda dan Solo
 
-**Kunci: D.** Izin B tetap memungkinkan tulisan, sehingga B tidak perlu dihapus. Foto benda A boleh sesuai batasnya, sedangkan wajah A dan foto B belum diizinkan.
+**Kunci: A.** Bima harus menempati Solo. Indonesia sudah untuk Rani, Sunda khusus kartu Bogor, jadi tersisa Jawa. Ini kesimpulan dari aturan pencocokan kartu rekaan, bukan hubungan nyata yang wajib antara kota dan bahasa.
 
-## 91. Sulit
+## 82. Sulit — ID 39404
 
-Satu sesi bersama hanya boleh diikuti jika semua anggota mempunyai satu waktu yang tersedia. A tersedia pagi/siang, B siang/sore, C pagi/sore. Tanpa perubahan jadwal, apa yang tepat?
+Garis waktu benda rekaan: Q membuat selendang pada 2001, P memperolehnya 2005, museum R menerima 2010, S memperbaiki tepi 2015, dipamerkan di kota T pada 2020. Label mana mengikuti seluruh peran tanpa menebak tempat lahir Q?
 
-A. belum ada satu waktu untuk ketiganya; perlu membahas penyesuaian
-B. siang pasti untuk semua
-C. sore pasti untuk semua
-D. pagi pasti untuk semua
 
-**Kunci: A.** Pagi tidak tersedia bagi B, siang tidak bagi C, sore tidak bagi A. Setiap pasangan memiliki pertemuan, tetapi tidak ada satu waktu bersama seluruh tiga orang.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-082-v1.png)
 
-## 92. Sulit
 
-Dalam cerita rekaan, dua peserta bernama sama berasal dari keluarga berbeda. Formulir keluarga pertama menjelaskan bahasa A; formulir kedua belum menjelaskan bahasa. Penyunting menggabungkan keduanya berdasarkan nama. Apa perbaikan yang diperlukan?
 
-A. pisahkan identitas sumber dan biarkan data keluarga kedua belum diketahui
-B. hapus data keluarga pertama yang sudah jelas
-C. tetapkan keluarga kedua pasti berbahasa A
-D. anggap nama yang sama membuktikan satu keluarga
+- **A.** dibuat Q, tepi diperbaiki S, sehingga Q pasti lahir di T
+- **B.** dibuat S karena perbaikannya lebih baru daripada pembuatan Q
+- **C.** dibuat Q, tepi diperbaiki S, dipamerkan di T; tempat lahir Q belum disebut
+- **D.** dibuat P karena memiliki selendang, lalu museum R menjadi pembuat
 
-**Kunci: A.** Nama sama tidak memastikan identitas sumber sama. Menggabungkan dapat memindahkan keterangan keluarga pertama kepada keluarga kedua tanpa bukti.
+**Kunci: C.** Pembuat awal tetap Q, peran S hanya memperbaiki tepi. P serta R mempunyai peran dalam riwayat kepemilikan/penyimpanan. T adalah tempat pameran, bukan bukti tempat lahir.
 
-## 93. Sulit
+## 83. Sulit — ID 39406
 
-Tim memperoleh tiga keterangan: satu keluarga merayakan acara K, keluarga lain tidak memberi keterangan, sumber ketiga hanya menyalin cerita keluarga pertama. Ada berapa keterangan keluarga yang mandiri tentang pelaksanaan K yang sudah ada?
+Data rekaan pada gambar: dua keluarga masing-masing memiliki tiga anak yang pertama belajar Sunda; tiga keluarga lainnya masing-masing memiliki satu anak yang pertama belajar Indonesia. Kelompok mana lebih banyak jika dihitung per keluarga dan per anak?
 
-A. dua karena salinan selalu keluarga baru
-B. tiga karena ada tiga lembar
-C. nol karena satu keluarga tidak menjawab
-D. satu, dengan satu salinan dan satu status belum diketahui
 
-**Kunci: D.** Asal keterangan mandiri hanya keluarga pertama. Salinan tidak menambah pengalaman keluarga lain; ketiadaan jawaban tidak membatalkan data yang ada.
+![Ilustrasi soal](gambar/revisi-panc3-budaya-083-v1.png)
 
-## 94. Sulit
 
-Dua poster dipilih dengan tiga syarat: narasumber memberi izin, nama sumber tepat, tidak mengklaim contoh mewakili semua keluarga. A berizin/nama tepat/klaim semua; B berizin/nama tertukar/tanpa klaim semua. Penilaian yang sesuai ialah ...
 
-A. A sudah lengkap karena berizin
-B. keduanya lengkap sebab masing-masing memenuhi dua syarat
-C. B sudah lengkap karena tidak menggeneralisasi
-D. keduanya perlu satu perbaikan berbeda sebelum memenuhi seluruh syarat
+- **A.** keluarga kelompok Indonesia lebih banyak; anak kelompok Sunda lebih banyak
+- **B.** keluarga dan anak kelompok Indonesia lebih banyak
+- **C.** keluarga kelompok Sunda lebih banyak; anak Indonesia lebih banyak
+- **D.** jumlah keluarga kedua kelompok sama karena ikut kegiatan yang sama
 
-**Kunci: D.** A perlu memperbaiki cakupan klaim, B perlu memperbaiki nama sumber. Dua dari tiga syarat belum cukup untuk menyatakan lengkap.
+**Kunci: A.** Kelompok Sunda: 2 keluarga dan 2×3=6 anak. Kelompok Indonesia: 3 keluarga dan 3×1=3 anak. Hasil perbandingan bergantung pada jenis hitungan, bukan ukuran nilai bahasa atau martabat manusia.
 
-## 95. Sulit
+## 84. Sulit — ID 39408
 
-Pada wawancara pertama, keluarga menyebut satu bahasa yang sering dipakai. Wawancara kedua menambahkan bahasa lain tanpa mencabut keterangan pertama. Catatan terbaru yang sesuai ialah ...
+Dua keluarga memakai nama berbeda untuk kegiatan serupa. Teman berpendapat bahwa perbedaan nama membuktikan asalnya tidak berhubungan. Bukti tambahan mana dapat membantah anggapan itu?
 
-A. hanya bahasa kedua karena informasi terbaru selalu menghapus semuanya
-B. wawancara pertama pasti tidak pernah terjadi
-C. ada dua bahasa yang disebut, dengan keterangan tambahan dari wawancara kedua
-D. keluarga pasti mengganti agama
+- **A.** kedua keluarga menjelaskan kegiatan dipelajari dari nenek yang sama, lalu nama dan hiasannya diubah masing-masing
+- **B.** kedua keluarga menyukai warna merah tetapi tidak menjelaskan asal kegiatan
+- **C.** kedua keluarga tinggal di tempat berdekatan tetapi asal kegiatan belum diceritakan
+- **D.** kedua kegiatan berlangsung sore tetapi tidak ada keterangan pewarisan
 
-**Kunci: C.** Tambahan data berbeda dari pembatalan. Keterangan pertama masih berlaku karena tidak dicabut, sehingga dua bahasa dapat dicatat sesuai sumber.
+**Kunci: A.** Riwayat belajar dari sumber yang sama menunjukkan hubungan asal. Perubahan nama atau hiasan kemudian masih memungkinkan perbedaan cara pelaksanaan. Warna, tempat, dan waktu saja tidak membuktikan jalur asal.
 
-## 96. Sulit
+## 85. Sulit — ID 39410
 
-Pameran harus menampilkan tiga keluarga berbeda dengan izin masing-masing. Ada dua foto A, satu cerita B, dan satu cerita C yang belum berizin. Saat ini apa yang sudah terpenuhi?
+Dua draf papan sapaan dibandingkan. P hanya menulis sapaan asli. Q menulis sapaan asli, arti dalam bahasa Indonesia yang telah diperiksa, dan sumber penjelasannya. Teman berkata Q menghapus sapaan asli. Apa tanggapan yang tepat?
 
-A. hanya A karena cerita tidak boleh digunakan
-B. empat keluarga sebab ada empat bahan
-C. dua keluarga berizin terwakili; salinan A bukan keluarga ketiga dan C perlu izin
-D. tiga keluarga berizin karena foto A dua
+- **A.** Q menghapus sapaan asli karena setiap terjemahan selalu mengganti teks awal
+- **B.** P sudah menjelaskan arti kepada semua pembaca meski tanpa penjelasan
+- **C.** Q mempertahankan sapaan asli sekaligus menambah arti dan sumber yang membantu pembaca
+- **D.** Q tidak perlu memastikan arti karena nama narasumber sudah ada
 
-**Kunci: C.** Jumlah bahan tidak sama dengan jumlah keluarga berbeda. A/B dapat dihitung sesuai izin, sedangkan C belum memenuhi izin yang disyaratkan.
+**Kunci: C.** Draf Q secara eksplisit memuat sapaan asli dan penjelasan tambahan. Menambah arti yang diperiksa memperluas akses tanpa menghapus kata asal. Sumber membantu mempertanggungjawabkan keterangan.
 
-## 97. Sulit
+## 86. Sulit — ID 39412
 
-Sebagian murid meminta suara rekaman, sebagian memerlukan teks. Dua bentuk akan memuat kisah keluarga yang sama sesuai izin. Apa pemeriksaan yang menjaga akses serta ketepatan?
+Keluarga P dahulu belajar permainan dari nenek; kini anak juga belajar di sanggar. Keluarga Q dahulu belajar permainan di sanggar; sekarang mengajarkannya kepada adik di rumah. Judul yang merangkum kedua cerita ialah ...
 
-A. pilih rekaman lalu hapus kebutuhan teks
-B. anggapkan izin tulisan selalu otomatis mencakup rekaman apa pun
-C. pastikan isi kedua bentuk sepadan dan tiap bentuk tetap berada dalam izin
-D. cukup membuat dua berkas walau isi berbeda tanpa penjelasan
+- **A.** seluruh pengajaran dimulai di sanggar sebelum berhenti di rumah
+- **B.** hanya nenek yang dapat menjadi sumber belajar budaya
+- **C.** mengajar adik membuktikan Q tidak pernah belajar di luar rumah
+- **D.** belajar di keluarga dapat dilanjutkan di sanggar, dan belajar di sanggar dapat diteruskan di rumah
 
-**Kunci: C.** Akses bentuk berbeda perlu disertai kesepadanan informasi dan batas penggunaan. Jumlah berkas saja tidak memastikan dua kebutuhan tersebut terpenuhi.
+**Kunci: D.** Pada P, belajar dalam keluarga dilanjutkan di sanggar. Pada Q, belajar di sanggar diteruskan melalui pengajaran di rumah. Kedua sumber belajar dapat berhubungan tanpa meniadakan pengalaman yang lain.
 
-## 98. Sulit
+## 87. Sulit — ID 39414
 
-Catatan “lima keluarga hadir” dan “lima cerita ditampilkan” mempunyai angka sama. Dua cerita ternyata berasal dari keluarga yang sama, dan satu keluarga hadir belum bercerita. Kesimpulan yang tepat ialah ...
+Mira mengenakan pakaian dari daerah X untuk kegiatan belajar. Ia menjelaskan pakaian itu pinjaman, keluarganya mempunyai pengalaman dari dua daerah, dan belum menceritakan semua kebiasaannya. Apa batas simpulan yang tepat?
 
-A. yang hadir otomatis menjadi sumber semua cerita
-B. jumlah cerita tidak membuktikan semua keluarga hadir telah terwakili
-C. dua cerita sama sumber membuat semua cerita tidak sah
-D. lima cerita pasti lima keluarga berbeda
+- **A.** Mira harus memilih satu daerah agar kartu identitasnya benar
+- **B.** pakaian menjelaskan kegiatan Mira saat ini; seluruh kebiasaannya belum dapat disimpulkan
+- **C.** Mira pasti belum pernah mengenal budaya X karena pakaian pinjaman
+- **D.** seluruh kebiasaan Mira pasti sama dengan semua orang di X
 
-**Kunci: B.** Satu sumber dapat memiliki lebih dari satu cerita. Perlu memeriksa identitas keluarga, bukan menyamakan dua total angka.
+**Kunci: B.** Pakaian pinjaman dan pengalaman keluarga merupakan informasi terbatas. Keduanya tidak cukup untuk mengisi seluruh kebiasaan atau identitas Mira, baik dengan dugaan lama maupun dugaan yang berlawanan.
 
-## 99. Sulit
+## 88. Sulit — ID 39416
 
-Aturan diskusi membolehkan bertanya, tetapi tidak memaksa jawaban pribadi. Murid bertanya dengan sopan dan narasumber menolak menjawab. Tindak lanjut yang memenuhi kedua batas ialah ...
+Dua keluarga memakai bunyi sapaan yang sama. Keluarga P menjelaskan pemakaiannya sebelum makan, Q setelah makan. Draf terjemahan menghapus kata sebelum dan setelah sehingga kedua kartu tampak identik. Apa koreksi yang diperlukan?
 
-A. menebak lalu menulis tebakan sebagai jawaban
-B. menerima penolakan dan melanjutkan pada topik yang bersedia dibahas
-C. menganggap penolakan menghapus semua izin sebelumnya
-D. mengulang sampai narasumber terpaksa menjawab
+- **A.** pulihkan keterangan waktu serta sumber pada tiap kartu
+- **B.** pilih satu waktu untuk dijadikan aturan semua keluarga
+- **C.** pertahankan bunyi saja agar perbedaan konteks tidak tampak
+- **D.** hapus kedua catatan karena bunyi sama tidak mungkin dipakai berbeda
 
-**Kunci: B.** Hak bertanya tidak menjadi hak memaksa jawaban. Penolakan pada satu topik juga tidak otomatis mencabut keterangan lain yang sebelumnya diizinkan.
+**Kunci: A.** Waktu pemakaian adalah bagian dari makna yang disampaikan. Memulihkan kedua keterangan menjaga konteks dan sumber, bukan memaksakan satu aturan bersama.
 
-## 100. Sulit
+## 89. Sulit — ID 70756
 
-Keluarga A/B mempunyai kebiasaan sama pada kegiatan yang diamati. Nama daerah asalnya berbeda. Data itu paling langsung menunjukkan ...
+Enam keluarga bersedia diwawancarai tentang bahasa yang biasa dipakai di rumah. Dua menyebut satu bahasa, tiga menyebut dua bahasa, dan satu memilih tidak menjawab. Kemudian salah satu dari dua keluarga pertama menjelaskan bahwa mereka juga memakai bahasa kedua. Apa catatan terbaru yang paling teliti?
 
-A. semua keluarga dari dua daerah pasti sama
-B. asal daerah tidak pernah dapat menjadi informasi
-C. perbedaan asal tidak menghalangi adanya kesamaan kebiasaan pada dua keluarga tersebut
-D. salah satu nama daerah pasti keliru
+- **A.** dua keluarga satu bahasa, tiga dua bahasa, dan satu pasti tidak menggunakan bahasa
+- **B.** dua keluarga satu bahasa, empat dua bahasa, tanpa data yang kosong
+- **C.** semua enam pasti menggunakan dua bahasa
+- **D.** satu keluarga menyebut satu bahasa, empat menyebut dua, satu belum memberi data
 
-**Kunci: C.** Contoh mendukung kesamaan khusus pada dua keluarga, bukan persamaan semua keluarga atau kesalahan identitas asal.
+**Kunci: D.** Satu dari kelompok satu bahasa berpindah ke kelompok yang menyebut dua. Jumlah terbaru 1,4,1. Status belum menjawab tidak diubah menjadi jawaban.
+
+## 90. Sulit — ID 70758
+
+Keluarga A mengizinkan teks dan foto benda tanpa wajah. B mengizinkan teks dan rekaman suara narasi, tetapi tidak foto. C mengizinkan teks saja. Pameran wajib menampilkan cerita ketiganya dan ingin memanfaatkan semua bentuk tambahan yang diizinkan. Paket yang memenuhi syarat adalah ... .
+
+- **A.** teks A dan B; foto semua keluarga; abaikan C
+- **B.** teks A, B, C; rekaman A; foto B dan C
+- **C.** foto A dan B saja karena bentuk gambar lebih menarik
+- **D.** teks A, B, C; foto benda A tanpa wajah; rekaman B
+
+**Kunci: D.** Semua keluarga mengizinkan teks. Tambahan yang tepat adalah foto benda A tanpa wajah dan rekaman B. Tidak ada izin bentuk tambahan dari C.
+
+## 91. Sulit — ID 70760
+
+Tiga anggota proyek budaya membutuhkan satu sesi bersama 20 menit. P tersedia Senin dan Selasa pukul 10.00–10.30. Q tersedia Selasa 10.15–10.45 dan Rabu 10.00–10.30. R tersedia Selasa 10.10–10.35 atau Rabu 10.00–10.30. Apa hasil pemeriksaan jadwal?
+
+- **A.** Selasa adalah satu-satunya hari bersama, tetapi irisan waktunya hanya 15 menit; perlu penyesuaian
+- **B.** Selasa pukul 10.15–10.35 sudah cocok untuk semua
+- **C.** Rabu pukul 10.00–10.20 cocok karena Q dan R tersedia
+- **D.** Senin pukul 10.00–10.20 memenuhi ketiganya
+
+**Kunci: A.** Pada Selasa, irisan mulai paling akhir 10.15 dan berakhir paling awal 10.30, hanya 15 menit. Hari lain kehilangan anggota. Perlu kesepakatan tambahan untuk durasi penuh.
+
+## 92. Sulit — ID 70762
+
+Dua catatan berasal dari narasumber bernama sama, tetapi kode sumbernya P dan Q. P menjelaskan sapaan keluarga, Q belum mengisi bagian itu. Panitia menempel kedua keterangan pada satu label P karena nama sama. Apa perbaikan yang benar?
+
+- **A.** kembalikan identitas P dan Q sebagai sumber berbeda; jangan menyalin sapaan P sebagai data Q
+- **B.** tetapkan bahwa P dan Q pasti satu orang karena nama sama
+- **C.** hapus penjelasan P agar kedua bagian kosong
+- **D.** isi Q dengan sapaan P tanpa meminta klarifikasi
+
+**Kunci: A.** Kode sumber menunjukkan dua keterangan yang harus dibedakan. Nama sama tidak membuktikan sumber sama, dan data Q masih belum diperoleh.
+
+## 93. Sulit — ID 70764
+
+Empat bahan pameran: P berisi cerita langsung keluarga A; Q menyalin P; R berisi cerita langsung keluarga B; S menyalin Q. Semua bahan membahas cara menyambut tamu. Berapa keluarga berbeda yang pengalaman langsungnya sudah tercatat?
+
+- **A.** empat keluarga karena ada empat bahan
+- **B.** tiga keluarga karena salinan mempunyai nama berbeda
+- **C.** satu keluarga karena topiknya sama
+- **D.** dua keluarga, A dan B
+
+**Kunci: D.** P dan turunannya Q/S bertumpu pada A. R berasal dari B. Dua keluarga memberikan pengalaman langsung; salinan tidak menambah sumber keluarga baru.
+
+## 94. Sulit — ID 70766
+
+Papan budaya wajib memuat sumber tepat, izin media, dan penjelasan sesuai cakupan. P memiliki sumber dan izin benar, tetapi menyatakan satu contoh berlaku untuk semua. Q memiliki sumber salah, izin benar, dan cakupan tepat. R sumber/cakupan benar, tetapi izin foto belum ada. Jika satu tindakan hanya mengatasi satu kekurangan, berapa tindakan minimum agar ketiganya memenuhi syarat?
+
+- **A.** dua tindakan: perbaiki sumber P dan cakupan Q
+- **B.** satu tindakan: lengkapi izin R saja, karena P dan Q sudah berizin
+- **C.** empat tindakan: ganti semua sumber meskipun sebagian benar
+- **D.** tiga tindakan: perbaiki cakupan P, sumber Q, dan media R sesuai izin
+
+**Kunci: D.** Tiga kartu masing-masing gagal satu syarat berbeda. Perbaikan harus menargetkan ketiganya, termasuk memilih media yang benar-benar diizinkan untuk R.
+
+## 95. Sulit — ID 70768
+
+Pada wawancara pertama keluarga P menyebut bahasa A dan B. Pada wawancara kedua ia mengatakan B sudah jarang dipakai, A tetap digunakan, dan bahasa C kini juga digunakan. Laporan ingin membedakan data lama dengan kebiasaan terbaru. Isi paling tepat ialah ... .
+
+- **A.** awal: hanya C; terbaru: A tidak pernah digunakan
+- **B.** awal dan terbaru: hanya A karena bahasa lain tidak perlu dicatat
+- **C.** awal: A dan B; terbaru: A dan C digunakan, B jarang dipakai
+- **D.** keluarga P pasti mengganti identitasnya karena menyebut C
+
+**Kunci: C.** Wawancara kedua menambah C dan menjelaskan perubahan frekuensi B, bukan menghapus sejarah penggunaan A/B. Catat waktu dan sumbernya.
+
+## 96. Sulit — ID 70770
+
+Sebuah pameran harus mewakili tiga keluarga berbeda melalui bahan yang diizinkan. Ada dua tulisan dari keluarga A dan satu gambar dari B yang semuanya telah diizinkan untuk pameran, satu tulisan dari C yang belum disetujui, dan satu gambar dari D yang hanya boleh dipakai di kelas, bukan pameran. Berapa keluarga yang sudah memenuhi syarat untuk pameran, dan apa yang masih kurang?
+
+- **A.** empat keluarga; tidak ada kekurangan karena ada lima bahan
+- **B.** tiga keluarga; dua tulisan A dihitung dua keluarga dan gambar B satu
+- **C.** dua keluarga; perlu satu keluarga berbeda dengan bahan yang diizinkan untuk pameran
+- **D.** satu keluarga karena hanya tulisan boleh dipamerkan
+
+**Kunci: C.** A dan B memiliki bahan yang dapat digunakan dalam pameran. C belum disetujui, D dibatasi hanya penggunaan di kelas. Jumlah bahan tidak sama dengan jumlah keluarga.
+
+## 97. Sulit — ID 70772
+
+Satu narasumber mengizinkan cerita ditulis dan dibacakan secara langsung di kelas, tetapi tidak direkam. Sebagian murid memerlukan teks yang jelas dibaca, lainnya terbantu mendengar penjelasan. Rencana mana memenuhi kebutuhan tanpa melampaui izin?
+
+- **A.** rekam pembacaan agar dapat dibagikan, meski narasumber tidak mengizinkan
+- **B.** pakai suara saja dan hilangkan versi teks
+- **C.** siapkan teks terbaca dan bacakan isi yang sama secara langsung tanpa merekam
+- **D.** ubah isi pada salah satu versi tanpa memeriksa cerita asli
+
+**Kunci: C.** Teks serta pembacaan langsung diperbolehkan. Kedua bentuk dapat menyediakan akses dengan makna yang sama tanpa membuat rekaman.
+
+## 98. Sulit — ID 70774
+
+Enam keluarga hadir pada pameran. Ada tujuh cerita: A menyumbang dua, B dua, C satu, D satu, E satu. Keluarga F hadir tetapi tidak memberi cerita. Panitia hendak menyatakan semua keluarga sudah terwakili. Bagaimana koreksinya?
+
+- **A.** tujuh cerita berarti ketujuh keluarga hadir
+- **B.** tujuh cerita berasal dari lima keluarga berbeda; F belum terwakili oleh cerita
+- **C.** enam keluarga hadir dan semua pasti menyumbang satu cerita
+- **D.** jumlah sumber hanya dua karena A dan B mempunyai cerita lebih dari satu
+
+**Kunci: B.** Jumlah cerita 2+2+1+1+1=7, tetapi sumbernya A sampai E, lima keluarga. Kehadiran F tidak berarti telah menyumbang cerita.
+
+## 99. Sulit — ID 70776
+
+Sebelum diskusi, narasumber bersedia menceritakan permainan dan makanan yang dapat dibagikan, tetapi tidak ingin membahas kebiasaan ibadah pribadi. Murid sudah mencatat permainan dengan izin. Ia kemudian meminta rincian ibadah dan narasumber menolak. Apa tindak lanjut yang tepat?
+
+- **A.** anggap izin permainan berarti semua topik pribadi juga wajib dijawab
+- **B.** terima penolakan pada topik ibadah, pertahankan catatan permainan yang diizinkan, dan lanjutkan topik makanan bila narasumber bersedia
+- **C.** isi bagian ibadah dari tebakan dan publikasikan bersama permainan
+- **D.** hapus seluruh izin permainan karena satu pertanyaan baru ditolak
+
+**Kunci: B.** Persetujuan mempunyai batas topik. Penolakan baru tidak otomatis membatalkan izin yang telah diberikan untuk permainan; topik lain tetap perlu mengikuti kesediaan narasumber.
+
+## 100. Sulit — ID 70778
+
+Tiga keluarga dari daerah berbeda berbagi cerita. A dan B sama-sama menggunakan lagu tertentu dalam kegiatan keluarga; B dan C sama-sama mengenal permainan lain. A belum menjelaskan permainan itu, C belum menjelaskan lagu. Pernyataan yang benar-benar didukung ialah ... .
+
+- **A.** ketiga keluarga pasti mempunyai semua kebiasaan yang sama karena B mengenal keduanya
+- **B.** A pasti tidak mengenal permainan dan C pasti tidak mengenal lagu
+- **C.** A/B memiliki kesamaan lagu dan B/C memiliki kesamaan permainan; data lain masih belum diketahui
+- **D.** asal daerah menentukan bahwa tidak mungkin ada kebiasaan yang sama
+
+**Kunci: C.** Dua kesamaan dinyatakan untuk pasangan berbeda. Informasi kosong tentang A/C tidak menjadi bukti ketiadaan atau kepastian semua sama.

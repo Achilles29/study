@@ -1,0 +1,54 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "24f307f6896a67ed613e39163ed04d0ec4362b25f4ee926445c87794d3e51a60",
+  "questions_read": 100,
+  "questions_reauthored": 42,
+  "questions_retained": 58,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "bea12dc32775acd09999d47a13b2d54af283a1cdf44c840f2b89438cdfbe063a",
+  "findings": "100 original and final prompts, options, keys and explanations read; 42 revised,58 retained. Ordinary local conservation, habitat components, safe wildlife watching, food webs, observational limitations, diversity, time strata, symbolic archival planning. #9/14/42/59 respect distance/paths and adult management, no disturbance or evasive distractors; #25 photo archive not animal capture. #33/44/61/64/68/69/70/75/79/81/88/89/92/93/94/99/100 symbolic diagrams, teaching archives and display resource puzzles, not manipulating or propagating live organisms. #34/63/84/90 purely fictional connectivity maps and no actual locations. #54 observed ordinary litter and adult protection, #95 harmless cards instead of contaminant dilution. #67/83 passive observation and limits, #96 hypothetical classification not animal attraction. #97 neutral group R and fictional photo counts with no location. #56 food-web legend. No management of hazardous waste by pupils or animal intervention. #78 same original graph; #84 two optimal abstract sets; #34 competing possible missing cell not in choices, prompt explicitly among listed options.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      34,
+      78,
+      84
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      56,
+      61
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "6b4f560eb7e18c944c46371685ce27cdd4dc48c3b0ba2149535094356c312581",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "097780dce3a5dac7687cf5912c860933300f7512cfdd73625120ee2bbb4fb768",
+    "media_native_sha256": "fa1f1578afba3571999f5edac859ce57570e24d7b1a7a2733277aada1af1a883",
+    "media_design_sha256": "24603318bb19b104103da427f127e9558e1a545d31328f941cd6bd5504e5f4ed",
+    "visual_review": "Three original graphics (grid, observation table, fictional graph) and two new original graphics visually inspected; native/source pixel equality. No real location or animal data.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "Original RESEARCH.md local semester2 unit8 and previously read Fase B CP; NPS wildlife guidance and NOAA/NRCS concept pages reopened 6 Dec 2026",
+    "support_sources": [
+      "https://www.nps.gov/subjects/watchingwildlife/7ways.htm",
+      "https://www.fisheries.noaa.gov/national/habitat-conservation/estuary-habitat",
+      "https://www.nrcs.usda.gov/state-offices/pennsylvania/the-importance-of-pollinators",
+      "https://planologi.kehutanan.go.id/berita/detail/173"
+    ],
+    "guide_read": "NPS safe distance, no disturbing or feeding, established paths, waste handling by adults; no US specific distance or legal claims imported. Original NOAA estuary and local Indonesia mangrove general habitat role, NRCS pollinators habitat concepts. No source rearing, attraction, dispersal, or hunting procedures. Local habitat decisions deferred to professionals. Official OSN syllabus unavailable in original research."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 habitat and conservation basics,30 applied observation and comparison,40 multi-constraint ecological record and symbolic planning puzzles",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 50 shared source export rows in one packet, which previously had 50 distinct hits from stage299.",
+    "Editorial difficulty, no empirical Olympiad calibration."
+  ]
+}

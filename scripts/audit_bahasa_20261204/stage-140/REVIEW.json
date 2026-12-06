@@ -1,0 +1,61 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "076056ca249af495ecdbdc69ee3ba595aefc16b349e8b500457403b06d049285",
+  "questions_read": 100,
+  "questions_reauthored": 78,
+  "questions_retained": 22,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "ca7f67824972152884f73ce3776785790d58ea738ed1d6b0a23f80d05d953e44",
+  "findings": "All 100 prompts, choices, explanations and published keys originally read. 22 retained, 78 revised. Replace low-quality distractors, redundant count questions and generic route/board puzzles with meaningful coordination, communication, fair participation, accessibility, readiness and observation. #82 and #96 replace route questions; #98 uses the explicit cooperation rule rather than an unrelated sliding puzzle. Seven original diagram references retained; 11 new diagrams visually reviewed.",
+  "images": {
+    "source_image_references": 7,
+    "kept_numbers": [
+      3,
+      18,
+      36,
+      42,
+      62,
+      80,
+      91
+    ],
+    "new_numbers": [
+      31,
+      38,
+      50,
+      57,
+      63,
+      67,
+      71,
+      75,
+      82,
+      87,
+      92
+    ],
+    "new_source_count": 11,
+    "retained_media_sha256": "df3870bcac251a2406e6c7b890f62bd1912326627b6eccc0e88596e404c879f8",
+    "media_source_sha256": "95a7a764afb94a54ef14ff24deb2f7553df6c6a782f42dd6180238c12f9d7fa7",
+    "media_native_sha256": "9651e6ac70ccdc98ad5a70c7dc0178e3c4a8630dca8db7a554ddad905b1c61df",
+    "media_design_sha256": "84003764138a9dda35f8a0f96561a079fc7f09e3ca943ba62b9e4141bb7f5b4e",
+    "visual_review": "Original rotation diagram and 11 new charts read visually on three contact sheets. Native pixels exactly matched. No original files removed.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/pjok.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "Fase A, printed pp15,26–27; original RESEARCH.md NSW Physical Education Classroom and Inclusive and adaptive practices, Sport NZ MoveWell Cooperative Games PDF pp1–2,6. Purpose, communication, shared decisions and inclusive role participation. No video playback claimed. Semester1 unit04."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic purpose, roles, listening and readiness;30 applied coordination and evidence;40 combined constraints, role distribution, fairness, evidence and resource allocation",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 78 revised and 22 retained without version change. No new questions.",
+    "Seven original refs and 11 new diagrams; no original files removed.",
+    "Written questions assess knowledge, cooperative decision-making and reflection, not direct motor performance. Models not mandatory time or physical targets. Teacher-guided safe activities.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "All 40 difficult items checked separately including finite visual layouts, matching, rotation, counting, evidence and label distinctions; not empirical difficulty",
+  "plan_sha256": "9c8eb9b69fb6535e3944a73a75f91a81546d377da2d950e0ea96a9d712d1e588",
+  "checks": [
+    {
+      "number": 61,
+      "id": 63362,
+      "key": "B",
+      "answer": "Empat susunan; ujung daun atau titik.",
+      "reason": "{('T', 'D', 'F', 'F', 'D', 'T'), ('T', 'F', 'D', 'D', 'F', 'T'), ('D', 'T', 'F', 'F', 'T', 'D'), ('D', 'F', 'T', 'T', 'F', 'D')}"
+    },
+    {
+      "number": 62,
+      "id": 63364,
+      "key": "A",
+      "answer": "Enam pemasangan",
+      "reason": "[('P', 'Q', 'R'), ('P', 'S', 'Q'), ('P', 'S', 'R'), ('R', 'Q', 'P'), ('R', 'S', 'P'), ('R', 'S', 'Q')]"
+    },
+    {
+      "number": 63,
+      "id": 63366,
+      "key": "D",
+      "answer": "11 dan 13",
+      "reason": "[11, 13]"
+    },
+    {
+      "number": 64,
+      "id": 63368,
+      "key": "D",
+      "answer": "Gambar lebar 4",
+      "reason": "Only widths3/2/2 fit in a set of three."
+    },
+    {
+      "number": 65,
+      "id": 63370,
+      "key": "D",
+      "answer": "Huruf besar dengan kontras rendah",
+      "reason": "[(True, False)]"
+    },
+    {
+      "number": 66,
+      "id": 63372,
+      "key": "B",
+      "answer": "Sembilan sebelum; delapan sesudah.",
+      "reason": "Union of vertices before and after upper right removed."
+    },
+    {
+      "number": 67,
+      "id": 63374,
+      "key": "B",
+      "answer": "Dua rancangan; A atau B.",
+      "reason": "[(('Y', 'B', 'R'), ('B', 'R', 'Y')), (('B', 'R', 'Y'), ('Y', 'B', 'R'))]"
+    },
+    {
+      "number": 68,
+      "id": 63376,
+      "key": "D",
+      "answer": "A dan C",
+      "reason": "[(5, ('A', 'B')), (6, ('A', 'C')), (4, ('A', 'D'))]"
+    },
+    {
+      "number": 69,
+      "id": 63378,
+      "key": "D",
+      "answer": "6",
+      "reason": "[(2, 4, 6, 8)]"
+    },
+    {
+      "number": 70,
+      "id": 63380,
+      "key": "C",
+      "answer": "Dua bidang: pembuat Ana/Beni; bahan kertas/kardus/kain",
+      "reason": "Title unchanged; add Beni and two added materials, retain paper."
+    },
+    {
+      "number": 71,
+      "id": 63382,
+      "key": "D",
+      "answer": "Empat tahap; delapan urutan.",
+      "reason": "[('J', 'N', 'B', 'K'), ('J', 'N', 'K', 'B'), ('J', 'B', 'N', 'K'), ('N', 'J', 'B', 'K'), ('N', 'J', 'K', 'B'), ('N', 'B', 'J', 'K'), ('B', 'J', 'N', 'K'), ('B', 'N', 'J', 'K')]"
+    },
+    {
+      "number": 72,
+      "id": 63384,
+      "key": "A",
+      "answer": "P dan S",
+      "reason": "Ready P/S leaf/flower + paper/fabric/cardboard; R not ready."
+    },
+    {
+      "number": 73,
+      "id": 63386,
+      "key": "A",
+      "answer": "Jumlah dalam catatan melebihi jatah dua stiker; penyebab selisih perlu diperiksa.",
+      "reason": "Recorded difference2; cause/identity not established."
+    },
+    {
+      "number": 74,
+      "id": 63388,
+      "key": "A",
+      "answer": "2 pemeriksaan",
+      "reason": "Any 1 observation leaves two permutations; 2 force remaining."
+    },
+    {
+      "number": 75,
+      "id": 63390,
+      "key": "D",
+      "answer": "Tiga susunan",
+      "reason": "[('G', 'B', 'K', 'L', 'P'), ('B', 'G', 'K', 'L', 'P'), ('B', 'K', 'G', 'L', 'P')]"
+    },
+    {
+      "number": 76,
+      "id": 63392,
+      "key": "D",
+      "answer": "4 pembagian",
+      "reason": "[('C', 'E'), ('C', 'F'), ('D', 'E'), ('D', 'F')]"
+    },
+    {
+      "number": 77,
+      "id": 63394,
+      "key": "B",
+      "answer": "3 baris",
+      "reason": "No split at6; 5/5/2 fits."
+    },
+    {
+      "number": 78,
+      "id": 63396,
+      "key": "A",
+      "answer": "P lalu Q: kuning–merah–biru; Q lalu P: merah–biru–kuning.",
+      "reason": "Explicit array transforms, noncommuting."
+    },
+    {
+      "number": 79,
+      "id": 63398,
+      "key": "C",
+      "answer": "Paling sedikit 1, paling banyak 2",
+      "reason": "Enumerate reader overlap."
+    },
+    {
+      "number": 80,
+      "id": 63400,
+      "key": "D",
+      "answer": "R",
+      "reason": "[('R', 3), ('S', 4)]"
+    },
+    {
+      "number": 81,
+      "id": 63402,
+      "key": "D",
+      "answer": "Judul Kebun Kain, pembuat Raka, bahan kertas.",
+      "reason": "Original B contains paper and cloth; all cloth replaced, title/maker retained."
+    },
+    {
+      "number": 82,
+      "id": 63404,
+      "key": "B",
+      "answer": "Paling sedikit 3, paling banyak 4",
+      "reason": "Enumerate three two-person groups with pairwise intersection exactly1."
+    },
+    {
+      "number": 83,
+      "id": 63406,
+      "key": "D",
+      "answer": "3 karya; 2 kelompok petak",
+      "reason": "Two checkerboard patterns in 2x3 paper grid."
+    },
+    {
+      "number": 84,
+      "id": 63408,
+      "key": "C",
+      "answer": "Tiga jenis",
+      "reason": "Rotation equivalence classes for two identical flowers, one leaf, one dot."
+    },
+    {
+      "number": 85,
+      "id": 63410,
+      "key": "D",
+      "answer": "Kertas saja 2, kain saja 2, keduanya 2",
+      "reason": "Union6 and 2 intersections."
+    },
+    {
+      "number": 86,
+      "id": 63412,
+      "key": "B",
+      "answer": "Ana dan Citra",
+      "reason": "Beni label, Ana background; Damar display board, Citra artwork decoration."
+    },
+    {
+      "number": 87,
+      "id": 63414,
+      "key": "B",
+      "answer": "3 papan",
+      "reason": "Three color groups, pair exclusions; triangle ABC requires3."
+    },
+    {
+      "number": 88,
+      "id": 63416,
+      "key": "A",
+      "answer": "Tiga pasangan",
+      "reason": "[('A', 'D'), ('B', 'E'), ('C', 'F')]"
+    },
+    {
+      "number": 89,
+      "id": 63418,
+      "key": "A",
+      "answer": "W–L–M–T",
+      "reason": "[('W', 'L', 'M', 'T')]"
+    },
+    {
+      "number": 90,
+      "id": 63420,
+      "key": "D",
+      "answer": "4 kelompok",
+      "reason": "[('G1', 'M', 'G', 'M'), ('G1', 'M', 'M', 'G'), ('G2', 'M', 'G', 'M'), ('G2', 'M', 'M', 'G')]"
+    },
+    {
+      "number": 91,
+      "id": 63422,
+      "key": "C",
+      "answer": "6 pengunjung dua stiker; 1 satu stiker",
+      "reason": "7 voters, 13 stickers: six double."
+    },
+    {
+      "number": 92,
+      "id": 63424,
+      "key": "A",
+      "answer": "B bukan kain dan sudah siap; labelnya putih",
+      "reason": "A white => noncloth; B same material; C yellow => not ready, B opposite."
+    },
+    {
+      "number": 93,
+      "id": 63426,
+      "key": "B",
+      "answer": "R dan Q; satu koreksi.",
+      "reason": "[('P', 'Q', 2), ('P', 'S', 3), ('R', 'Q', 1), ('R', 'S', 2)]"
+    },
+    {
+      "number": 94,
+      "id": 63428,
+      "key": "B",
+      "answer": "1, 2, dan 3",
+      "reason": "Compare final order BCAD to original labels ABCD."
+    },
+    {
+      "number": 95,
+      "id": 63430,
+      "key": "A",
+      "answer": "B dan C",
+      "reason": "Enumerate possible rectangles on paper area."
+    },
+    {
+      "number": 96,
+      "id": 63432,
+      "key": "A",
+      "answer": "Tidak; dugaan hanya di kiri gugur oleh label biru di kanan, dan dugaan hanya hitam juga gugur oleh label biru yang terbaca",
+      "reason": "Observed blue/right readable contradicts both exclusive hypotheses."
+    },
+    {
+      "number": 97,
+      "id": 63434,
+      "key": "C",
+      "answer": "D paling banyak; C mendapat 2",
+      "reason": "Per-work counts not total by artist."
+    },
+    {
+      "number": 98,
+      "id": 63436,
+      "key": "B",
+      "answer": "1 putaran; P atau Q dapat dipilih",
+      "reason": "One rotation of either fits paper; none fails."
+    },
+    {
+      "number": 99,
+      "id": 63438,
+      "key": "C",
+      "answer": "Bagian berhasil P lebih besar; hasil itu belum menjamin semua orang akan sama",
+      "reason": "Compare fractions on observed samples only."
+    },
+    {
+      "number": 100,
+      "id": 63440,
+      "key": "B",
+      "answer": "4 label",
+      "reason": "After one hidden, at least three known pairings needed for fourth by elimination."
+    }
+  ]
+}

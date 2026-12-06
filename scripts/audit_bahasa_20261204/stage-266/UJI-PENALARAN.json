@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "5f6149c7eb601ac6e77d5ad4663f510c060e11e5e48d94c31da82a0acc43832c",
+  "scope": "Independent rereading of all 40 difficult observation questions, ratios, scale, translation, reflection, occlusion, reference comparisons and evidence bounds.",
+  "records": [
+    {
+      "number": 61,
+      "id": 32562,
+      "key": "A",
+      "answer": "P",
+      "reason": "P has 8=2×4 and equal widths 4=4. Q/S unequal widths, R height6 not twice4."
+    },
+    {
+      "number": 62,
+      "id": 32564,
+      "key": "C",
+      "answer": "Gambarkan cangkir menutupi botol sesuai foto depan; corak belakang dicatat terpisah.",
+      "reason": "The task selects front view. Back pattern is real but not visible in that view; preserve the actual occlusion."
+    },
+    {
+      "number": 63,
+      "id": 32566,
+      "key": "C",
+      "answer": "pot 2 petak, tanaman 3 petak",
+      "reason": "Divide both heights by 3: 6/3=2,9/3=3; both proportions preserved."
+    },
+    {
+      "number": 64,
+      "id": 32568,
+      "key": "B",
+      "answer": "A terbaca di depan B, B di depan C; tidak perlu menggambar batas A–C seolah saling memotong",
+      "reason": "Two overlaps give A>B and B>C in depth; no overlap between A and C in the picture is required or implied."
+    },
+    {
+      "number": 65,
+      "id": 32570,
+      "key": "D",
+      "answer": "Gagang di kiri, bagian terang di kanan",
+      "reason": "Horizontal reflection maps every x coordinate to its opposite side; both handle and highlight change sides."
+    },
+    {
+      "number": 66,
+      "id": 32572,
+      "key": "A",
+      "answer": "badan menjadi 12, roda tetap 4",
+      "reason": "Body length must equal 3 times wheel width. Keeping wheel4 requires12, keeping body10 gives noninteger width."
+    },
+    {
+      "number": 67,
+      "id": 32574,
+      "key": "D",
+      "answer": "Kuning dan merah",
+      "reason": "Rotation 180 degrees exchanges diagonal corners: original lower-right yellow becomes upper-left, red opposite."
+    },
+    {
+      "number": 68,
+      "id": 32576,
+      "key": "A",
+      "answer": "Tampilan depan dan samping dengan kondisi cahaya sama",
+      "reason": "A view-only comparison maintains lighting, unlike P and Q where both conditions change."
+    },
+    {
+      "number": 69,
+      "id": 32578,
+      "key": "D",
+      "answer": "ubah bibir menjadi 6, badan 8, tinggi tetap",
+      "reason": "Target vector for lip/body is (6,8), not (8,6); height already correct and stays fixed."
+    },
+    {
+      "number": 70,
+      "id": 32580,
+      "key": "C",
+      "answer": "B ke kiri 2 petak, C ke kiri 1 petak",
+      "reason": "Let B shift b, C shift c. 5+b=3 gives b=-2; 2+c-b=3 gives c=-1."
+    },
+    {
+      "number": 71,
+      "id": 32582,
+      "key": "B",
+      "answer": "Jumlah gagang belum pasti; diperlukan gambar acuan lain yang memperlihatkan pangkal dan sambungannya.",
+      "reason": "Visible curves alone cannot distinguish one connected handle from two separate handles; a view of joins supplies missing evidence."
+    },
+    {
+      "number": 72,
+      "id": 32584,
+      "key": "A",
+      "answer": "B–A–C",
+      "reason": "First sketch large contour, then check relative dimensions, then add pattern; this avoids detailing an inaccurate base."
+    },
+    {
+      "number": 73,
+      "id": 32586,
+      "key": "A",
+      "answer": "Hilangkan bagian garis buku yang seharusnya tertutup pensil.",
+      "reason": "The pencil is in front, so the book contour should stop at the foreground boundary rather than cross the pencil."
+    },
+    {
+      "number": 74,
+      "id": 32588,
+      "key": "C",
+      "answer": "Buat ujung runcing dan pindahkan sobekan ke kanan.",
+      "reason": "A has pointed tip, rounded base, tear right. Current tip and tear side disagree, base already matches."
+    },
+    {
+      "number": 75,
+      "id": 32590,
+      "key": "A",
+      "answer": "12, 8, 6",
+      "reason": "Translation by +2 in vertical coordinate applies to every top; 10+2,6+2,4+2."
+    },
+    {
+      "number": 76,
+      "id": 32592,
+      "key": "A",
+      "answer": "tampilan tutup berubah menurut arah pandangan, tanpa bukti bahan atau bentuk benda fisik diganti",
+      "reason": "A circular cap can project as an oval from an oblique angle and closer to a circle from above without changing physical form."
+    },
+    {
+      "number": 77,
+      "id": 32594,
+      "key": "C",
+      "answer": "cocokkan tiap sketsa dengan pandangan acuannya atau samakan pandangan sebelum membandingkan batas",
+      "reason": "Different views may yield different valid contours; compare with matching reference or control viewpoint."
+    },
+    {
+      "number": 78,
+      "id": 32596,
+      "key": "C",
+      "answer": "Daun tegak dengan sobekan kanan",
+      "reason": "The final image restores orientation but not the prior physical intactness. Right tear persists."
+    },
+    {
+      "number": 79,
+      "id": 32598,
+      "key": "A",
+      "answer": "6, 12, 3 petak",
+      "reason": "Let body height equal 4 units, head2, legs1; 7 units total21 gives unit3, hence (6,12,3)."
+    },
+    {
+      "number": 80,
+      "id": 32600,
+      "key": "D",
+      "answer": "gunakan letak terang-gelap P, dan catat bahwa Q adalah tampilan dari kondisi lain",
+      "reason": "P is the selected condition. Different shadows Q do not provide evidence for changing material or the chosen appearance."
+    },
+    {
+      "number": 81,
+      "id": 32602,
+      "key": "A",
+      "answer": "P",
+      "reason": "P satisfies lip=base3, body5>3, height7>5. Q fails equality; R fails width ordering."
+    },
+    {
+      "number": 82,
+      "id": 32604,
+      "key": "A",
+      "answer": "A 6, sela 4, B 8 petak; tepat muat",
+      "reason": "Double each horizontal length: 3→6,2→4,4→8. Sum18 exactly the paper width."
+    },
+    {
+      "number": 83,
+      "id": 32606,
+      "key": "B",
+      "answer": "batas depan mengikuti pengamatan; pola belakang adalah tambahan dari ingatan dan bukan terlihat dari depan",
+      "reason": "The visible front is current observation; remembered back pattern is a distinct creative/source detail and should be labeled accordingly."
+    },
+    {
+      "number": 84,
+      "id": 32608,
+      "key": "D",
+      "answer": "10",
+      "reason": "Available width 12−1−1=10; 10>6 and retains required margins. Any bigger width violates margin."
+    },
+    {
+      "number": 85,
+      "id": 32610,
+      "key": "B",
+      "answer": "Ujung panjang berada di kanan pada salinan.",
+      "reason": "Horizontal reflection swaps left and right. Subsequent translation does not change relative orientation."
+    },
+    {
+      "number": 86,
+      "id": 32612,
+      "key": "A",
+      "answer": "pulihkan batas botol di depan buku, sambil menjaga gelas tetap di depan botol",
+      "reason": "Only bottle/book occlusion is wrong; the glass/bottle relationship is already correct, do not reverse it."
+    },
+    {
+      "number": 87,
+      "id": 32614,
+      "key": "A",
+      "answer": "A dan B",
+      "reason": "A ratio8/4=2; B ratio6/3=2; C ratio6/4=1.5, so A/B only."
+    },
+    {
+      "number": 88,
+      "id": 32616,
+      "key": "B",
+      "answer": "hanya P yang menjaga dua kekhasan yang diamati",
+      "reason": "P retains the observed hole and tear; Q changes their identity/location, R removes both."
+    },
+    {
+      "number": 89,
+      "id": 32618,
+      "key": "A",
+      "answer": "Bagian yang benar-benar terlihat pada foto Q; pandangan lain dapat dicatat terpisah.",
+      "reason": "Only Q represents prescribed front view; the information from P/R is supplementary, not all simultaneously visible."
+    },
+    {
+      "number": 90,
+      "id": 32620,
+      "key": "A",
+      "answer": "6 dan 8",
+      "reason": "Scale 2/3 gives height8 width6, then quarter turn swaps dimensions, height6 width8."
+    },
+    {
+      "number": 91,
+      "id": 32622,
+      "key": "B",
+      "answer": "semula badan tiga kali leher, tetapi 7 bukan tiga kali 3; penambahan sama tidak menjamin perbandingan tetap",
+      "reason": "Original 6=3×2; new body7≠3×3. Equal addition does not preserve ratios."
+    },
+    {
+      "number": 92,
+      "id": 32624,
+      "key": "B",
+      "answer": "1–2 untuk cahaya; 2–3 untuk pandangan",
+      "reason": "Photo1/2 both front with different light; 2/3 both right light with different view; 1/3 both variables."
+    },
+    {
+      "number": 93,
+      "id": 32626,
+      "key": "C",
+      "answer": "bedakan dua kancing dari tiga pola; jangan menambah benang yang tidak teramati pada pola",
+      "reason": "Equal round shapes do not imply equal object/function; only buttons show relevant thread, printed circles remain pattern."
+    },
+    {
+      "number": 94,
+      "id": 32628,
+      "key": "D",
+      "answer": "A atau B; amati jumlah garis pada tutup.",
+      "reason": "A/B match height6 width3; C height8 fails. Cap-line count distinguishes A2 from B4."
+    },
+    {
+      "number": 95,
+      "id": 32630,
+      "key": "C",
+      "answer": "2",
+      "reason": "Initial difference base−pot=−2; action adds2 to difference. Two actions reach +2 and total remains10."
+    },
+    {
+      "number": 96,
+      "id": 32632,
+      "key": "D",
+      "answer": "20 cm pada P dan 20 cm pada Q",
+      "reason": "Physical reference10 cm, P ratio8/4=2, Q ratio6/3=2; each actual height20."
+    },
+    {
+      "number": 97,
+      "id": 32634,
+      "key": "A",
+      "answer": "arah serta sebagian badan dapat diamati, tetapi bentuk kedua ujung tidak tersedia dari foto itu",
+      "reason": "Crop retains central contour and orientation, but missing ends cannot be inferred from it."
+    },
+    {
+      "number": 98,
+      "id": 32636,
+      "key": "A",
+      "answer": "4 lalu 2 petak",
+      "reason": "Double gaps gives (2,4), horizontal reflection reverses order to (4,2)."
+    },
+    {
+      "number": 99,
+      "id": 32638,
+      "key": "B",
+      "answer": "bandingkan foto dengan benda, kenali pencerminan, lalu gunakan letak pada benda sebagai acuan tugas",
+      "reason": "A direct source is selected by task; B mirrored representation flips sides; compare sources then retain real direct view."
+    },
+    {
+      "number": 100,
+      "id": 32640,
+      "key": "C",
+      "answer": "pertahankan bentuk besar, lalu koreksi arah gagang, batas tertutup, dan jumlah kancing sesuai acuan",
+      "reason": "Three distinct observed mismatches call for three targeted corrections while preserving already correct large outline."
+    }
+  ]
+}

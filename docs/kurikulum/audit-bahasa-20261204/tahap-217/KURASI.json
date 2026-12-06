@@ -1,0 +1,46 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "9fa87c1c053e1d0bde15d5c5d41214a1bf8fab33df06092a565d5ad84a428d51",
+  "questions_read": 100,
+  "questions_reauthored": 27,
+  "questions_retained": 73,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "d29d4985833b731b4eeb47b3c803b23987bb2e7b7c7d0302caf514509634f20f",
+  "findings": "Read all 100 original prompts, choices, keys and explanations; 27 revised,73 retained individually. Most original direct mathematical wording, boundary and permutation reasoning was clear. Refine digit terminology, place-value regrouping, tie rounding, abstract number cards rather than codes/identifiers; 3 new diagrams. #75 swaps give multiples of9 and example reaches9; #70/#91 verify reversed digit differences; #94 compare independent rounding intervals. Independent numeric reference for all100. 50 shared SD4 same IDs preserved and source synced.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      11,
+      26,
+      36
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "a834637449d9b216dda38f3b7a51de47eaf359243867f40e49939f49a74426ae",
+    "media_native_sha256": "a20826a2d18045104648fb3ea8537137a9d841f4dc98a8a211b1520c08a78b4e",
+    "media_design_sha256": "8b1bf4c3cabe9b07c2fd57ef890746a3e2529d3a385439a9d7e8812403aa5c64",
+    "visual_review": "Number line step100 with missing tick, 2 thousand and5 hundred cards, place-value table 8506. v2 jump caption no overlap; first images preserved. Native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/matematika.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33608/",
+    "guide_read": "Fase B grade3 semester1 unit1, original RESEARCH and earlier Panduan Matematika BSKAP2025; class III 2022 teaching book starts with 1000 and local Project Pintar scope to10000 is phased grade3–4. OSN2026 context in original source, no copied contest items."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 place value and basic rounding/comparison;30 regrouping, ranges, ordering and swaps;40 enumeration, constraints, minima/maxima, boundary intersections and reverse digits",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing IDs reviewed; 50 shared extra export rows synchronized, not double-counted.",
+    "27 revised,73 retained; three new images.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

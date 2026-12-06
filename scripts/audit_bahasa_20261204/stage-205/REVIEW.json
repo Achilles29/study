@@ -1,0 +1,48 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "9f91e20670b545dd0c15125b3937addc0c29f457222b04b448d736c78f358169",
+  "questions_read": 100,
+  "questions_reauthored": 31,
+  "questions_retained": 69,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "35a7a8ac49bfe5b5397f61310e43d2ae7e1b3597e68083a01ec73991757edb44",
+  "findings": "All original 100 prompts, options, keys, explanations and two original PNGs read. Improve irrelevant distractors and clarity, preserve data relevance, categories, examples, correctness versus prediction, finite coverage, duplicates, evidence and consent. Replace ownership classification with fictional book content and symbolic backside categories. #72 complete all combinations, #73 two swaps, #74 identical fronts but different backside label, #89 three new values. #61 and #83 hypothesis and coverage enumeration; #92 majority checked against reference. No collection of private data, biometric or person identification, no actual AI training on sensitive data, no security exploits.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      7,
+      20,
+      50
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      73
+    ],
+    "new_source_count": 1,
+    "retained_media_sha256": "a65313e5bae535eca0c05e33c37099b4b4ce437088854c7979f58772469efca1",
+    "detached_media_sha256": "8b3cad56c4e961c3ecdc44985680f5589fa5a66555639e298b0c987b95e3de11",
+    "media_source_sha256": "da3feaeb17903a15f16efc17add788d82f6cb415f4cf5184c8561609656fcb2b",
+    "media_native_sha256": "b5f64dc3ad991abaa949b45c08300ff9663570866b912f5081f82b1b32b2ae94",
+    "media_design_sha256": "7d3825c1b1451d458360a9346c5a7bdd5532ef3d706e4fbac8c10ad0cc6dc381",
+    "visual_review": "Original P/Q/R/S color-shapes and two red circle conflicting L/S labels read. New four records correct ABCD, recorded CDAB inspected. Pixels matched, original files preserved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "https://dayofai.org/units/grade-2-data-all-around-us",
+    "guide_read": "Fase A semester2 unit5, original RESEARCH and prior Day of AI Grade2 Data All Around Us, AI4K12 Big Idea3 Learning general examples and labels. Simple toy data and classification; no biometric or personal data collection, no claims all AI algorithms behave identically."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 recognition and appropriate example;30 comparing and correcting categories;40 bounded counting, hypothesis discrimination, combinations, ranges and model/evidence comparisons",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,31 revised,69 retained. No new IDs.",
+    "Three original refs kept and one new diagram. Files preserved.",
+    "Difficulty editorial, not empirical Olympiad calibration. Benign toy models only."
+  ]
+}

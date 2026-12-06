@@ -1,0 +1,246 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 26,
+  "plan_sha256": "4d75dc3b8dc15bf63076eb28dcac4bb921676d75a3176f2e49562b37e8d64324",
+  "scope": "Thirty rewritten pattern and problem-solving items; independently enumerated routes, pairings, counts, schedules, strategies and invariants; prior70 unchanged.",
+  "records": [
+    {
+      "number": 22,
+      "id": 73740,
+      "answer": "A, C, tujuan akhir, dan petak merah",
+      "key": "D",
+      "reason": "Tanda awal, tujuan, titik wajib, dan petak terlarang membantu memastikan setiap calon rute memenuhi syarat soal."
+    },
+    {
+      "number": 23,
+      "id": 73742,
+      "answer": "Kelompokkan berdasarkan angka: 1A, 1B, lalu 2A, 2B, dan seterusnya.",
+      "key": "A",
+      "reason": "Daftar menurut angka menempatkan dua kemungkinan huruf pada setiap angka sehingga keenam pasangan mudah diperiksa.",
+      "bounded_model": "['1A', '1B', '2A', '2B', '3A', '3B']"
+    },
+    {
+      "number": 24,
+      "id": 73744,
+      "answer": "Kurangi balok merah dan periksa kembali syarat lainnya.",
+      "key": "A",
+      "reason": "Percobaan pertama menunjukkan bagian yang gagal. Rancangan baru dapat memperbaiki jumlah merah, kemudian diperiksa terhadap seluruh syarat.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 25,
+      "id": 73746,
+      "answer": "Cara Wulan, karena perubahan dari awal sampai akhir terlihat.",
+      "key": "A",
+      "reason": "Jejak setiap perubahan memungkinkan pemeriksa meninjau syarat dan perhitungan. Hasil sama belum membuktikan setiap langkah benar."
+    },
+    {
+      "number": 26,
+      "id": 73748,
+      "answer": "Membagi tugas menjadi bagian yang lebih kecil.",
+      "key": "B",
+      "reason": "Mengurutkan dan memasangkan merupakan dua submasalah yang dapat dikerjakan bergiliran untuk menyelesaikan tugas."
+    },
+    {
+      "number": 27,
+      "id": 73750,
+      "answer": "Tidak selama tanda tutup masih berlaku.",
+      "key": "A",
+      "reason": "Rute sah mengikuti batas dalam model. Jalan pendek tetap tidak dapat dipakai bila ditandai tertutup."
+    },
+    {
+      "number": 28,
+      "id": 73752,
+      "answer": "Belum; rute satu atau dua langkah masih perlu diperiksa atau dibuktikan tidak mungkin.",
+      "key": "A",
+      "reason": "Tiga langkah terbukti dapat dicapai, tetapi belum terbukti terkecil. Rute yang lebih pendek perlu disingkirkan dengan bukti.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 29,
+      "id": 73754,
+      "answer": "16 menurut P, 14 menurut Q",
+      "key": "A",
+      "reason": "Dengan angka terakhir 8, P menghasilkan 16 dan Q menghasilkan 14. Perbedaan prediksi dapat diuji dengan contoh berikutnya.",
+      "bounded_model": "(16, 14)"
+    },
+    {
+      "number": 30,
+      "id": 73756,
+      "answer": "9 dikurangi 2",
+      "key": "B",
+      "reason": "Operasi kebalikan dari menambah dua adalah mengurangi dua. Hasil awal 7, diperiksa dengan 7+2=9.",
+      "bounded_model": "7"
+    },
+    {
+      "number": 52,
+      "id": 73758,
+      "answer": "2 langkah, melalui B",
+      "key": "D",
+      "reason": "Rute A-B-D memakai dua panah. A-C-E-D memakai tiga. Tidak ada panah langsung A-D sehingga dua minimum.",
+      "bounded_model": "['ABD', 'ACED']"
+    },
+    {
+      "number": 53,
+      "id": 73760,
+      "answer": "D satu-satunya calon tersisa, tetapi ukurannya masih perlu diperiksa.",
+      "key": "D",
+      "reason": "Tiga kartu sudah gugur. D baru lolos warna dan bentuk; pemeriksaan ukuran masih menentukan apakah D sah.",
+      "bounded_model": "['D']"
+    },
+    {
+      "number": 54,
+      "id": 73762,
+      "answer": "1 dan 9; 3 dan 7",
+      "key": "B",
+      "reason": "Daftar ganjil 1,3,5,7,9 memberi pasangan jumlah sepuluh: 1+9 dan 3+7. 5+5 tidak memakai angka berbeda.",
+      "bounded_model": "[(1, 9), (3, 7)]"
+    },
+    {
+      "number": 55,
+      "id": 73764,
+      "answer": "Rute B",
+      "key": "D",
+      "reason": "A membutuhkan 8 menit, B 6, C 8. B tercepat walaupun A memiliki ruas lebih sedikit.",
+      "bounded_model": "'B'"
+    },
+    {
+      "number": 56,
+      "id": 73766,
+      "answer": "HIJ, HJI, JHI, JIH",
+      "key": "B",
+      "reason": "Enam susunan dapat dibentuk. Dua yang berawal I, yaitu IHJ dan IJH, dilarang; empat lainnya sah.",
+      "bounded_model": "['HIJ', 'HJI', 'JHI', 'JIH']"
+    },
+    {
+      "number": 57,
+      "id": 73768,
+      "answer": "Cara A sah; cara B mengulang angka 3.",
+      "key": "C",
+      "reason": "Hasil hitungan kedua cara memang sembilan. Namun aturan penggunaan angka melarang pengulangan, sehingga hanya A sah.",
+      "bounded_model": "([9, 9], 3, 1)"
+    },
+    {
+      "number": 58,
+      "id": 73770,
+      "answer": "6 menit",
+      "key": "B",
+      "reason": "Alat hanya dapat dipakai satu anak pada suatu waktu. Dua tugas tiga menit harus berurutan; total enam menit.",
+      "bounded_model": "6"
+    },
+    {
+      "number": 59,
+      "id": 73772,
+      "answer": "Perubahan 10 ke 14",
+      "key": "D",
+      "reason": "Selisih berturut-turut 3, 3, dan 4. Hanya perubahan terakhir tidak sesuai tambahan tiga.",
+      "bounded_model": "[3]"
+    },
+    {
+      "number": 60,
+      "id": 73774,
+      "answer": "23",
+      "key": "A",
+      "reason": "Sebelum pengurangan lima, nilai harus lima lebih besar: 18+5=23. Periksa 23−5=18.",
+      "bounded_model": "23"
+    },
+    {
+      "number": 89,
+      "id": 73776,
+      "answer": "4",
+      "key": "D",
+      "reason": "Semua rute memakai tiga kanan dan dua atas, total sepuluh. Untuk melewati petak tertutup perlu satu kanan satu atas (dua cara), lalu dua kanan satu atas (tiga cara). Enam rute terlarang, sisa empat.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 90,
+      "id": 73778,
+      "answer": "6 menit",
+      "key": "B",
+      "reason": "Mulai A dan B bersamaan. A selesai menit 4; B selesai menit 2 lalu C selesai menit 5. Gabungan mulai 5 dan selesai 6.",
+      "bounded_model": "6"
+    },
+    {
+      "number": 91,
+      "id": 73780,
+      "answer": "8",
+      "key": "A",
+      "reason": "Tiga pasangan wajib adalah 1–6, 2–5, dan 3–4. Kartu pertama dapat 1 atau 2 dan pasangan pertama langsung ditentukan. Dua pasangan sisanya dapat dipilih dalam dua urutan, pasangan tengah dapat dibalik dua cara, pasangan terakhir harus berakhir genap sehingga orientasinya tetap. Total 2×2×2=8.",
+      "bounded_model": "8"
+    },
+    {
+      "number": 92,
+      "id": 73782,
+      "answer": "3",
+      "key": "D",
+      "reason": "Pasangan jumlah 10 ialah 1–9, 2–8, 3–7, 4–6 dengan selisih 8,6,4,2. Tiga pasangan pertama memenuhi.",
+      "bounded_model": "[(1, 9), (2, 8), (3, 7)]"
+    },
+    {
+      "number": 93,
+      "id": 73784,
+      "answer": "2",
+      "key": "C",
+      "reason": "A harus menuju B, lalu menuju C karena D tidak dapat kembali ke C. Dari C dapat langsung E atau lewat D. Dua rute A-B-C-E serta A-B-C-D-E.",
+      "bounded_model": "['ABCDE', 'ABCE']"
+    },
+    {
+      "number": 94,
+      "id": 73786,
+      "answer": "Timbang tiga keping lawan tiga; sisihkan dua.",
+      "key": "B",
+      "reason": "Timbang 3 lawan 3. Jika tak seimbang, sasaran ada di kelompok tiga yang ringan dan satu lawan satu menyelesaikannya. Jika seimbang, sasaran di dua sisanya dan satu lawan satu juga cukup. Empat kandidat atau enam tidak dapat dibedakan pasti oleh satu penimbangan tiga hasil.",
+      "bounded_model": "[3]"
+    },
+    {
+      "number": 95,
+      "id": 73788,
+      "answer": "5",
+      "key": "D",
+      "reason": "Dari 13, balik langkah terakhir dengan tambah empat menjadi 17, kurangi dua menjadi 15, lalu bagi tiga menjadi 5. Uji maju 5×3+2−4=13.",
+      "bounded_model": "[5]"
+    },
+    {
+      "number": 96,
+      "id": 73790,
+      "answer": "12",
+      "key": "A",
+      "reason": "Tiga posisi tak berdampingan dapat berupa 1,3,5; 1,3,6; 1,4,6; atau 2,4,6. Untuk tiap pilihan posisi, tiga urutan memenuhi A sebelum B: ABC, ACB, CAB. Total 4×3=12.",
+      "bounded_model": "12"
+    },
+    {
+      "number": 97,
+      "id": 73792,
+      "answer": "5",
+      "key": "B",
+      "reason": "Dua genap diambil dari 2,4,6,8. Pasangan 2+4 memerlukan 7, 2+6 perlu 5, 2+8 perlu 3, 4+6 perlu 3, 4+8 perlu 1, 6+8 memerlukan −1 yang tidak tersedia. Lima kelompok sah.",
+      "bounded_model": "[(1, 4, 8), (2, 3, 8), (2, 4, 7), (2, 5, 6), (3, 4, 6)]"
+    },
+    {
+      "number": 98,
+      "id": 73794,
+      "answer": "4",
+      "key": "A",
+      "reason": "Dua aksi maksimal 10. Tiga aksi menghasilkan 9,11,13,15 sesuai jumlah P, bukan 14. Empat aksi P-Q-Q-Q menghasilkan 5+3+3+3=14; minimum empat.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 99,
+      "id": 73796,
+      "answer": "Tidak, karena jumlah total tetap 12, sedangkan tiga kotak berisi lima memerlukan 15.",
+      "key": "A",
+      "reason": "Memindah tidak mengubah total. Isi sama yang mungkin jika semua sama adalah empat per kotak, bukan lima.",
+      "bounded_model": "(12, 15)"
+    },
+    {
+      "number": 100,
+      "id": 73798,
+      "answer": "X dan Y saja",
+      "key": "C",
+      "reason": "X-Y memberi A ya-ya, B ya-tidak, C tidak-ya, D tidak-tidak. X-Z memberi A dan B hasil sama; Y-Z memberi B dan D hasil sama. Hanya X-Y membedakan semua.",
+      "bounded_model": "[('X', 'Y')]"
+    }
+  ]
+}

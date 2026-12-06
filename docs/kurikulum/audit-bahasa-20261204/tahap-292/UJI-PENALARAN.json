@@ -1,0 +1,373 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "270896f7c89f546172fb069d81ec34111ef3172c389aa1d81ce4648ef0f1a22a",
+  "scope": "All forty semantic checks; original 38 bounded aspects rerun before revision; #61/72/83/97 independently checked for redesigned models. Manual 80/81.",
+  "original_verifier_sha256": "6d5de3b9d623d7ab09cf3dd9b09d2ecb515e432f18669c2828e227ffc004a934",
+  "records": [
+    {
+      "number": 61,
+      "id": 40962,
+      "key": "A",
+      "answer": "P dan Q; jumlah terbaru 14 buku.",
+      "reason": "P and Q are distinct original counts; P corrects to8, Q6, total14. R stale10 and S stale16 do not create independent observations.",
+      "updated_model": {
+        "current_counts": {
+          "P": 8,
+          "Q": 6
+        },
+        "current_sum": 14
+      },
+      "old_model_not_applied": "Revised problem state/requirements; independent proof above."
+    },
+    {
+      "number": 62,
+      "id": 40964,
+      "key": "B",
+      "answer": "Belum; koreksi B menetapkan jam 10.00 pada 7 Juni.",
+      "reason": "B gives special June7 opening10.00; planned9.00 before open. Later-forwarded C simply repeats A, not a new policy.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 40966,
+      "key": "C",
+      "answer": "Bagian berhasil A lebih besar; setara 6 dari 8, dibanding B 5 dari 8.",
+      "reason": "3/4 equals6/8, greater than5/8; B larger raw success count but lower proportion.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 40968,
+      "key": "B",
+      "answer": "Ganti R dengan T; Q dan T memiliki dua asal yang sesuai.",
+      "reason": "Q originates P Rani east today, T independent Tono east today. R west, S yesterday, P repeats Q origin. Replace R with T.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 40970,
+      "key": "A",
+      "answer": "A dan B sudah diperiksa; keadaan C belum diketahui.",
+      "reason": "A stamped implies checked; B valid inspection note independently confirms. Unstamped C can be checked or unchecked.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 40972,
+      "key": "A",
+      "answer": "5 sampai 10 anak.",
+      "reason": "Ten class cards; one/two per person yields5–10 persons. Five pairs feasible with four distinct known identities, ten singles feasible.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 40974,
+      "key": "A",
+      "answer": "Sedikitnya 5 buku; jumlah seluruh rak belum diketahui.",
+      "reason": "Visible unique numbers1–5, overlaps3/4 once each. Since crop incomplete, total at least5 not exact.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 40976,
+      "key": "C",
+      "answer": "Ana saja.",
+      "reason": "Ana image only accepted by OR Q but fails O AND and R title. B accepted Q/R; C all.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 40978,
+      "key": "D",
+      "answer": "A tidak berhasil, B berhasil.",
+      "reason": "Left position rule rejects white-right A and accepts black-left B; white color rule opposite. New cases distinguish both.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 40980,
+      "key": "C",
+      "answer": "Sesudah 09.15 dan sebelum 09.20, belum menentukan menit tepat.",
+      "reason": "Open intervals (9.10,9.20) and (9.15,9.25) intersect strictly after9.15 before9.20, no single exact minute.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 40982,
+      "key": "D",
+      "answer": "6 kotak, 30 buku.",
+      "reason": "4×6=24 books plus2×3=6, 30 books across six boxes. Original mixed different times.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 40984,
+      "key": "A",
+      "answer": "1 kartu; adanya tiga ciri belum membuktikan isi benar.",
+      "reason": "Among four evidence cards all have date or author, intersections of 3 date and2 author exactly1. Presence of evidence does not establish correctness.",
+      "updated_model": {
+        "possible_three_way_overlap": [
+          1
+        ]
+      },
+      "old_model_not_applied": "Revised problem state/requirements; independent proof above."
+    },
+    {
+      "number": 73,
+      "id": 40986,
+      "key": "C",
+      "answer": "Belum; jumlah hadir bisa 4 sampai 8, dan klaim memerlukan sedikitnya 5.",
+      "reason": "Four certain yes, four unknown, possible total4–8. Majority threshold half10 is5, uncertain.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 40988,
+      "key": "B",
+      "answer": "P/Q/R hanya satu asal pengamatan; S juga tidak langsung sebanding karena konteksnya berbeda.",
+      "reason": "P,Q,R share one underlying observation; S independent but different type and initial number, not comparable count. No vote by page.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 40990,
+      "key": "B",
+      "answer": "2 tes: X lebih dulu; bila bukan L, pakai Y.",
+      "reason": "X separates L from K/M, Y separates M from K/L. X then Y if needed identifies all in two; one binary outcome cannot distinguish three.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 40992,
+      "key": "D",
+      "answer": "Empat anak berbeda, tiga memuji dan satu mengeluh.",
+      "reason": "A/B repeated, unique A/B/C/D four; praise A/B/D three, complaint C one.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 40994,
+      "key": "A",
+      "answer": "P mempunyai nilai akhir lebih tinggi, tetapi peningkatan Q lebih besar; lama dan bahan berbeda sehingga penyebab belum terpisahkan.",
+      "reason": "Same score scale: P increase14−8=6, Q11−3=8. Durations and readings differ; no isolated effect of cards.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 40996,
+      "key": "C",
+      "answer": "12 dan 14.",
+      "reason": "R copied Q at8.30 when Q still14, Q updated12 at8.40. At8.45 Q12 R14 without sync.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 40998,
+      "key": "B",
+      "answer": "P harus abu-abu, R harus hijau; label belum memastikan kebenaran isi.",
+      "reason": "P lacks open evidence→gray, R has both→green. Q/S already gray. Availability doesn't verify all actual contents.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 41000,
+      "key": "D",
+      "answer": "Buka N dan periksa siapa pengamatnya, waktu, metode serta hubungan angkanya.",
+      "reason": "P/Q/R cite one another without original measure. N may provide independent origin but needs method/context assessment."
+    },
+    {
+      "number": 81,
+      "id": 41002,
+      "key": "B",
+      "answer": "P→Q.",
+      "reason": "O and P preserve 4 poetry/10 total. Q incorrectly calls all10 poetry. R preserves count, S omits detail rather than false count."
+    },
+    {
+      "number": 82,
+      "id": 41004,
+      "key": "D",
+      "answer": "8 pensil.",
+      "reason": "At6 zero statements true, at7 all three true, at8 exactly P/R true. Only 8 fits.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 41006,
+      "key": "D",
+      "answer": "7 menit, A+D+E atau B+C+E.",
+      "reason": "Two distinct origins of L require E plus A or B, time6. A lacks M, B lacks K. D or C one minute gives7; A+B share L origin.",
+      "updated_model": {
+        "minimum_cost": 7,
+        "optimal_sets": [
+          [
+            "A",
+            "D",
+            "E"
+          ],
+          [
+            "B",
+            "C",
+            "E"
+          ]
+        ]
+      },
+      "old_model_not_applied": "Revised problem state/requirements; independent proof above."
+    },
+    {
+      "number": 84,
+      "id": 41008,
+      "key": "D",
+      "answer": "4 label.",
+      "reason": "Need at least6 tall for strict majority. Three extra may add one tall two short: 5 tall4 short, last tall→6:4, last short→5:5. Four worst-case.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 41010,
+      "key": "C",
+      "answer": "Ada 6 buku; menurutku semuanya menarik.",
+      "reason": "4+3−1=6 unique books. A has correct count and clearly marked subjective opinion; no evidence all borrowed.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 41012,
+      "key": "A",
+      "answer": "V, karena masa berlakunya mulai 1 Juli; kemunculan ulang P tidak memperpanjang aturan lama.",
+      "reason": "P expired June30, V effective July1; P reappearance July2 not new authorization. July3 V.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 41014,
+      "key": "D",
+      "answer": "Tidak; pada setiap ronde hanya satu syarat terpenuhi.",
+      "reason": "Gold requires both shapes in same round; each round only one, zero gold frames. Do not combine time-separated conditions.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 41016,
+      "key": "A",
+      "answer": "Jumlah naik tiga buku, bukan menjadi empat kali; tinggi batang B diukur dari dasar delapan.",
+      "reason": "Actual data9,12 change3. Axes zero and8 produce different visual bar ratios but not different counts.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 41018,
+      "key": "D",
+      "answer": "Angka tertutup 6; klaim tetap salah karena satu pot hanya mempunyai dua bunga.",
+      "reason": "Hidden number15−(2+3+4)=6. Original pot with2 contradicts universal minimum3 independently.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 41020,
+      "key": "C",
+      "answer": "1 pengunjung baru dan 5 kunjungan.",
+      "reason": "P registered earlier, Q newly registered one person. Visits total2+3=5, distinct from new people.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 41022,
+      "key": "D",
+      "answer": "8 judul; unggahan R memperluas keadaan setelah penambahan ke waktu lain.",
+      "reason": "09.00 eight, only addition10.30, so10.00 still8. 11.00 ten cannot generalize entire day.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 41024,
+      "key": "A",
+      "answer": "P saja; tiba 09.55 menurut A, Q tiba 10.45.",
+      "reason": "A one hour behind B; P9.20+35=9.55, 65min left; Q10.10+35=10.45, 15min left. Only P at least30.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 41026,
+      "key": "B",
+      "answer": "R, lalu S menerima koreksi melalui R.",
+      "reason": "First copying error at R; downstream S copies R. Send correction R, its child S updated, Q/T correct already.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 41028,
+      "key": "D",
+      "answer": "9 buku dipinjam dalam sehari dan 7 buku masih di peminjam pada sore hari.",
+      "reason": "Daily book borrow events6+3=9. Outstanding6−2+3=7. Return does not negate prior transaction count.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 41030,
+      "key": "B",
+      "answer": "7, 9, 8 petak.",
+      "reason": "Corrected April1 seven, April5 plus2=9, April8 minus1=8. Audit date only changes knowledge, not actual previous event.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 41032,
+      "key": "B",
+      "answer": "A 3 cm dan B 4 cm; B lebih tinggi.",
+      "reason": "A6 grid /2 per cm=3cm, B4/1=4cm. Actual B taller despite drawn A larger.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 41034,
+      "key": "D",
+      "answer": "Ketiganya tidak mungkin benar bersamaan, tetapi P, Q, atau R masing-masing masih mungkin menjadi satu-satunya catatan yang salah.",
+      "reason": "If P false: total9=5+4; if Q false: red4+blue4=8; if R false: red5+blue3=8. Each satisfies exactly one false.",
+      "updated_model": {
+        "consistent_worlds": [
+          {
+            "red": 4,
+            "blue": 4,
+            "incorrect": "Q"
+          },
+          {
+            "red": 5,
+            "blue": 3,
+            "incorrect": "R"
+          },
+          {
+            "red": 5,
+            "blue": 4,
+            "incorrect": "P"
+          }
+        ]
+      },
+      "old_model_not_applied": "Revised problem state/requirements; independent proof above."
+    },
+    {
+      "number": 98,
+      "id": 41036,
+      "key": "C",
+      "answer": "Tidak; tidak ada pasangan dalam daftar yang sama pada ketiga ciri.",
+      "reason": "P/R differ age, P/S duration; Q/R all different, Q/S type, R/S age/duration, P/Q type/duration. No complete pair.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 41038,
+      "key": "D",
+      "answer": "Z saja, 3 menit.",
+      "reason": "X conditional on authenticity, Y authenticity only; Z always determines location in3 minutes; any Y+X at least4, not enough if inauthentic.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 41040,
+      "key": "D",
+      "answer": "Belum lengkap sebelum S; lengkap menurut aturan kasus setelah S dibaca dan cocok.",
+      "reason": "P and Q same observation today, R yesterday. S independent today, when read with same8 meets distinct origins and full review. Before not complete.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "9e207cfc6d42b7ca98b85a37bf109736ea3c326d61e290f984f23c35be2d8e05",
+  "questions_read": 100,
+  "questions_reauthored": 68,
+  "questions_retained": 32,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "963628adf23e3ae0cac3dcc41e1b396d4d254569abb51e09f2b61704d438d9b2",
+  "findings": "All 100 originals, options, keys, explanations and original PNG individually examined. 68 revised,32 retained per ID. Focus precise scope, existence vs universal claims, unknown vs negative/zero, exact vs at-least, counterexamples respecting domain, missing evidence, overlap and incomplete data. Replace physical hidden item/access/occupancy or tracking examples with static printed cards or versioned images (#2/4/9/11/14/15/18/23/24/26/28/29/33/35/36/37/39/41/42/54/59/60/67–70/73–75/80/81/86–88/91/93–94/98). #69 paper card implication only, no real-system probing or access. #61–63 minimum/common/outside counts, #65/66 exact truth conditions, #67/68 missing paper attributes, #69 test implication by P/S, #71 observed subset vs original set, #72 remove two counterexamples, #73 worst-case fictional vote count3, #76/77 valid counterexamples, #78 reasoning for all nonnegative numbers, #84 plurality not majority, #87 existence vs exact, #89 max overlap, #92 exact two true, #94 version change and uncertain count, #97 conjunction, #100 incompatible counts. No real data collection or identification.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      8,
+      34,
+      71,
+      72
+    ],
+    "new_numbers": [
+      2,
+      23,
+      32,
+      37,
+      69,
+      74
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "e58ad14cd2bb716907bbb964e498f487d9e3556fad8b5fbb8b801381f2b82537",
+    "media_source_sha256": "0ae87d9e6d27fa475d93ba741e0f62a20745a70f159dd3d66a1420d0276e44d5",
+    "media_native_sha256": "d48685d78a04adb151df0bdd6d1e5e4d222e33b8644014cc8ef7025a5b9da097",
+    "media_design_sha256": "da21dbe8d2df94cc9d743c6c6c106260168eb63571218c27f9baed4114b81f63",
+    "visual_review": "Original six-card PNG and six new diagrams individually read. #69 sides explicitly labeled so shape fill is not the other attribute; #23/32 unknowns marked. Counts, colors, and native/source pixels matched. No copied source illustrations.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://nrich.maths.org/problems/always-sometimes-or-never-ks1?tab=teacher",
+    "guide_read": "Local Fase A semester2 Unit8 and original RESEARCH.md read. Prior NRICH Always, Sometimes or Never KS1 ages5–7 and https://kcm.nku.edu/MathHub/always_sometimes_never.php general counterexample/reasoning principles only. Original small-number, fictional data and paper examples, no higher-grade examples reproduced or national standalone subject claim."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 simple observation, scope, existence and certainty;30 incomplete data, comparison, counterexamples, bounds and count;40 finite truth counting, overlap, conditional logic, worst-case evidence on paper, valid examples, revisions and contradiction",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,68 revised,32 retained. No new IDs.",
+    "Four original references and six new static diagrams; originals preserved.",
+    "Fictional data and paper puzzles only; no surveillance, access or real-person information collection, no operational workflows.",
+    "Local enrichment not standalone compulsory subject. Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

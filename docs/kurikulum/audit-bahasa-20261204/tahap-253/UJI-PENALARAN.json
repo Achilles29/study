@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "bcd3d43ddced320d806844a0ba2c1970bdb1df23439e50db951bee8b0e14484f",
+  "scope": "Separate semantic rereading of all40 difficult rhythm items, independent periodic intersections, phase, prefix sums, finite edits, rotations, scoring and timing on models, no physical targets.",
+  "records": [
+    {
+      "number": 61,
+      "id": 34362,
+      "key": "B",
+      "answer": "1 dan 13",
+      "reason": "Both patterns begin first state on one; intersection of 1+3k and 1+4k through 16 gives 1 and 13."
+    },
+    {
+      "number": 62,
+      "id": 34364,
+      "key": "A",
+      "answer": "8 langkah, 12 ketukan, kembali ke awal",
+      "reason": "Two full copies of four movement symbols and two holds each give eight moves and twelve beats; equal forward and back."
+    },
+    {
+      "number": 63,
+      "id": 34366,
+      "key": "A",
+      "answer": "2, sehingga keduanya memulai pola pada 5",
+      "reason": "Only Melati's 5 is in 4 to 8, and Kenanga's start 2 yields phases 2 5 8."
+    },
+    {
+      "number": 64,
+      "id": 34368,
+      "key": "A",
+      "answer": "10 sampai 17",
+      "reason": "A occupies 9 inclusively, so B begins 10; eight frames span 10 through 17."
+    },
+    {
+      "number": 65,
+      "id": 34370,
+      "key": "B",
+      "answer": "11 pergeseran, satu petak kanan dari awal",
+      "reason": "Three cycles of K K L D have nine shifts and +3; two added L give eleven shifts and +1."
+    },
+    {
+      "number": 66,
+      "id": 34372,
+      "key": "D",
+      "answer": "delapan",
+      "reason": "Union of six odd and four multiples of three subtracts overlap at 3 and 9, giving eight."
+    },
+    {
+      "number": 67,
+      "id": 34374,
+      "key": "C",
+      "answer": "dua petak kanan dan satu atas, panah kanan",
+      "reason": "Right shift, rotate to right, another right shift, then local left yields one up; heading stays right."
+    },
+    {
+      "number": 68,
+      "id": 34376,
+      "key": "B",
+      "answer": "baru tujuh hitungan; pengulangan berikut mulai satu hitungan terlalu awal walau jumlah langkah tetap enam",
+      "reason": "One of two pauses removed leaves six moves unchanged and one pause, seven beats total."
+    },
+    {
+      "number": 69,
+      "id": 34378,
+      "key": "A",
+      "answer": "Nia menjadi sama dengan utama, Bima tertinggal dua bagian.",
+      "reason": "Primary advances 5 to 6, Nia stays 6 and Bima stays 4; differences zero and minus two."
+    },
+    {
+      "number": 70,
+      "id": 34380,
+      "key": "D",
+      "answer": "empat lengkap, satu belum memenuhi satu pun",
+      "reason": "Intersection four; union 6+5−4=7, out of eight leaving one neither."
+    },
+    {
+      "number": 71,
+      "id": 34382,
+      "key": "D",
+      "answer": "geser lengan satu hitungan lebih lambat menjadi 2, 4, 6, 8",
+      "reason": "Adding one to global list 1,3,5,7 produces exact expected list; all positions still valid."
+    },
+    {
+      "number": 72,
+      "id": 34384,
+      "key": "D",
+      "answer": "kembali ke petak awal dengan panah berlawanan dari arah awal",
+      "reason": "Half-turn reverses local-right direction; second displacement cancels first but arrow points opposite."
+    },
+    {
+      "number": 73,
+      "id": 34386,
+      "key": "A",
+      "answer": "3, karena tindakan P diam, Q langkah, R ayun semuanya berbeda",
+      "reason": "At third beat three different symbols result; earlier beats have repetitions that do not distinguish all."
+    },
+    {
+      "number": 74,
+      "id": 34388,
+      "key": "A",
+      "answer": "dua puluh empat gerak bagian, enam belas hitungan",
+      "reason": "Four then four then eight equals sixteen beats; two bodies' components each twelve actions, twenty-four."
+    },
+    {
+      "number": 75,
+      "id": 34390,
+      "key": "D",
+      "answer": "ganti K pada ketukan 1 dengan L",
+      "reason": "N's first K needs R's L and third L needs R's K, so edit first K only, yielding one of each."
+    },
+    {
+      "number": 76,
+      "id": 34392,
+      "key": "B",
+      "answer": "Nia, dua kelompok",
+      "reason": "Rotation with swap after second yields N,T,R,T,N; group five covers 9 and 10 and is Nia's second."
+    },
+    {
+      "number": 77,
+      "id": 34394,
+      "key": "C",
+      "answer": "tukar isi 2 dengan 3, lalu 6 dengan 7",
+      "reason": "Only the two left labels are one step early; swaps with following pauses correct four mispositioned slots."
+    },
+    {
+      "number": 78,
+      "id": 34396,
+      "key": "D",
+      "answer": "2 kanan dan 9 diam",
+      "reason": "Rap at 3 and K at 6 fit 2 K,3 rap,4 L,5 D,6 K,7 rap,8 L,9 D."
+    },
+    {
+      "number": 79,
+      "id": 34398,
+      "key": "D",
+      "answer": "Kenanga tidak sesuai; waktu langkah Melati masih perlu bukti.",
+      "reason": "Observed steps directly contradict Kenanga's stationary arm role; two steps do not establish Melati's time."
+    },
+    {
+      "number": 80,
+      "id": 34400,
+      "key": "B",
+      "answer": "16 simbol, 24 detik",
+      "reason": "Sixteen symbols at one apiece; eight two-second and eight one-second frames sum twenty-four."
+    },
+    {
+      "number": 81,
+      "id": 34402,
+      "key": "D",
+      "answer": "12 langkah, 5 diam, kembali ke awal",
+      "reason": "Five cycles give ten moves and five pauses; two more moves cancel, twelve moves total."
+    },
+    {
+      "number": 82,
+      "id": 34404,
+      "key": "A",
+      "answer": "Q; P sempat mencapai 2 pada ketukan 2",
+      "reason": "P prefix sums reach two at second; Q alternates 1 and 0 and remains allowed."
+    },
+    {
+      "number": 83,
+      "id": 34406,
+      "key": "D",
+      "answer": "Tio, karena batas lama menjadi akhir 6 sehingga gerak baru dimulai pada 7",
+      "reason": "End boundary 4 plus two equals end 6; begin updated pattern at 7."
+    },
+    {
+      "number": 84,
+      "id": 34408,
+      "key": "C",
+      "answer": "P sesuai, Q perlu meninjau ketukan 3, 4, 6, 7 meski jumlah serta tempat akhir sama",
+      "reason": "Expected list 1,2,4,5,7,8 matches P. Q has extra 3,6 and missing 4,7."
+    },
+    {
+      "number": 85,
+      "id": 34410,
+      "key": "D",
+      "answer": "P kanan tubuh, Q kiri tubuh",
+      "reason": "Top-facing body right is sheet right; bottom-facing body left is sheet right."
+    },
+    {
+      "number": 86,
+      "id": 34412,
+      "key": "C",
+      "answer": "dua kolom keduanya, dua hanya langkah",
+      "reason": "Discard multiples of 3 from odd moves leaving 1,5,7,11 and from swing list leaving 7,11; overlap two, step-only two."
+    },
+    {
+      "number": 87,
+      "id": 34414,
+      "key": "C",
+      "answer": "P dan R",
+      "reason": "N K L T and K L N T meet all three precedence constraints, Q has T before L."
+    },
+    {
+      "number": 88,
+      "id": 34416,
+      "key": "A",
+      "answer": "tangan kiri pada 1 dan kaki kanan pada 2",
+      "reason": "Reflection reverses both named body sides while preserving order in the two notes."
+    },
+    {
+      "number": 89,
+      "id": 34418,
+      "key": "D",
+      "answer": "tiga lengkap dan tiga tepat satu kesalahan",
+      "reason": "Errors union 3+4−2=5; neither 3, exactly one (3−2)+(4−2)=3."
+    },
+    {
+      "number": 90,
+      "id": 34420,
+      "key": "C",
+      "answer": "enam hitungan per kelompok dan dua belas langkah",
+      "reason": "Remaining after 4 and 2 from 24 is 18; three groups of six, each four moves gives twelve."
+    },
+    {
+      "number": 91,
+      "id": 34422,
+      "key": "A",
+      "answer": "Rani tepat, Tio tertinggal satu; selaraskan kartu dengan suara yang menjadi acuan saat ini",
+      "reason": "Audio is reference at 4; 3 is one behind. Coordinate visual cue to current reference."
+    },
+    {
+      "number": 92,
+      "id": 34424,
+      "key": "B",
+      "answer": "P empat, Q delapan",
+      "reason": "Eight seconds divided into two-second or one-second durations gives four and eight complete cards respectively."
+    },
+    {
+      "number": 93,
+      "id": 34426,
+      "key": "B",
+      "answer": "3 saja",
+      "reason": "Arms rise at 3 and 6; foot active at 3 under initial rule, but 6 even and no longer active."
+    },
+    {
+      "number": 94,
+      "id": 34428,
+      "key": "A",
+      "answer": "lima belas tanda dari tujuh kelompok",
+      "reason": "Score four times three plus three times one equals fifteen; seven have positive score."
+    },
+    {
+      "number": 95,
+      "id": 34430,
+      "key": "C",
+      "answer": "maju-diam-mundur-mundur",
+      "reason": "Reverse four positions then negate the move directions, leaving pause as second."
+    },
+    {
+      "number": 96,
+      "id": 34432,
+      "key": "C",
+      "answer": "enam per pola, tambahan empat",
+      "reason": "Twenty minus two is eighteen for three repeats, six each; remaining four for fourth."
+    },
+    {
+      "number": 97,
+      "id": 34434,
+      "key": "B",
+      "answer": "A saja",
+      "reason": "Only A separates all four steps and two swings, six active positions; B and C have only four."
+    },
+    {
+      "number": 98,
+      "id": 34436,
+      "key": "C",
+      "answer": "ganti ketukan 4 dengan A, tambahkan D-A",
+      "reason": "Compare K L D D K L with target K L D A K L D A, one mismatch and two missing."
+    },
+    {
+      "number": 99,
+      "id": 34438,
+      "key": "B",
+      "answer": "Nia; empat kelompok lengkap sudah selesai",
+      "reason": "Eighteen includes four full groups of four and two beats of fifth, which is Nia's turn."
+    },
+    {
+      "number": 100,
+      "id": 34440,
+      "key": "C",
+      "answer": "dua kolom",
+      "reason": "Three rows times two entries is six, with maximum one per column. Four columns lack two."
+    }
+  ]
+}

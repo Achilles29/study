@@ -1,0 +1,50 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "d97976eb835ad7cee8dc445342ae04684973f1d8ca0f16e61b59c43e3f315e6c",
+  "questions_read": 100,
+  "questions_reauthored": 58,
+  "questions_retained": 42,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "5e52d9ccb5e4eca4b4bdd941d1fc8e1bffa2f9a47430de19b7f60792acfabea0",
+  "findings": "All original and final 100 read. Strengthen 20 difficult items: multiple counters, delayed reset, maximum histories, reconcile records, guaranteed states, inverse initial values, conditional update, observational equivalence, old/new reads, rearming abstract markers, physical vs recorded items and minimum transfers. #62 uses chances and paper tokens, #2/23/60 fictional group or catalog labels. All examples are paper models and arithmetic, not implementations of real systems. Shared SD4 pradasar scope retained.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      62,
+      74,
+      94
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "ede1ee5b8ddc168622ad33d4d4f807c57c35895894c9923eb1666b8696893119",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "38f0d5829dc26a37ccc1c4dd8e87b18536b7e77ed32d32033e87b8a9bcb8cc55",
+    "media_native_sha256": "31b7d6b4a05c34037243657b6b6f1c5dfc0c0e7148cbf03b30556195a8b3f490",
+    "media_design_sha256": "97dcf45784af0e3bd1002a9baed80b9d2a6f1fa890a63e67d2cff5b78dea72e9",
+    "visual_review": "Three newly authored diagrams visually reviewed and native pixel matches; original packet had no pictures.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "Original RESEARCH.md semester1 unit4, local enrichment below official Fase C",
+    "support_sources": [
+      "https://www.scratchfoundation.org/learn/learning-library/variables-lists",
+      "https://lesson-plans.code.org/k5-unplugged/fallback/teacher-lesson-plans/Blank-Space-Stories.pdf",
+      "https://kurikulum.kemendikdasmen.go.id/koding-ka"
+    ],
+    "guide_read": "Original research on named storage and value changes, read/write, physical and record distinction; Code.org Fase C source adapted as local paper model, not mandatory class3 content; local Fase B enrichment, not claimed mandatory national programming curriculum."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic reading and writing,30 sequential updates and concrete state,40 multistep constraints, inverse and state reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 60 shared rows in one packet.",
+    "Editorial tier and reasoning checks; no empirical Olympiad calibration."
+  ]
+}

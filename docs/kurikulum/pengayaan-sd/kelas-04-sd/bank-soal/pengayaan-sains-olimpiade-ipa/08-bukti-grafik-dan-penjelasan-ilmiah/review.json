@@ -1,10 +1,11 @@
 {
   "status": "siap_impor",
   "date": "2026-11-18",
-  "sha256_csv": "c230a1d5d1b4aeef55ae87366d5d9a8467c4302825bdf88956eed418738d43d6",
+  "sha256_csv": "58e7733311dc5460dd1a3538ec3ec1b57b828e64c0398b169c5f3fb2e56d7fdb",
   "sha256_images": {
-    "031-1.png": "09feab16e506c0bbbe3afccd7d3b91cb741317b0d741a58eb0563bc917dfe25c",
-    "skala-grafik.png": "e5bf482818f8626e86aa5057c87401c65b2e7f475fdbd600c56d4933555b09cb"
+    "01-tiga-neraca.png": "8cbd8fb96403bdd30cac6405064c0edee89c0acd9498efeb0c7ae24ca12842f9",
+    "skala-grafik.png": "e5bf482818f8626e86aa5057c87401c65b2e7f475fdbd600c56d4933555b09cb",
+    "revisi-sains3-ukur-093-v1.png": "bc59c9875b8f89a3bf2237860bfd36f72bc64047f786601f055197c538ebdde2"
   },
   "rows": 100,
   "difficulty": {
@@ -32,5 +33,47 @@
   },
   "visual_review_completed": true,
   "import_status": "published",
-  "readback_exact_matches": 100
+  "readback_exact_matches": 100,
+  "initial_sha256_csv": "c230a1d5d1b4aeef55ae87366d5d9a8467c4302825bdf88956eed418738d43d6",
+  "initial_sha256_images": {
+    "031-1.png": "09feab16e506c0bbbe3afccd7d3b91cb741317b0d741a58eb0563bc917dfe25c",
+    "skala-grafik.png": "e5bf482818f8626e86aa5057c87401c65b2e7f475fdbd600c56d4933555b09cb"
+  },
+  "latest_shared_language_revision": "SHARED-LANGUAGE-20261204-297.json",
+  "language_audit_shared_ids": [
+    37884,
+    37886,
+    37888,
+    37890,
+    37892,
+    37894,
+    37896,
+    37898,
+    37900,
+    37944,
+    37946,
+    37948,
+    37950,
+    37952,
+    37954,
+    37956,
+    37958,
+    37960,
+    38018,
+    38020,
+    38022,
+    38024,
+    38026,
+    38028,
+    38030,
+    38032,
+    38034,
+    38036,
+    38038,
+    38040
+  ],
+  "language_audit_shared_count": 30,
+  "language_audit_shared_scope": "Existing shared IDs only; other rows pending unless separately audited.",
+  "latest_revision": "REVISION-LANGUAGE-20261204-368.json",
+  "language_audit_total_covered": 100
 }

@@ -1,0 +1,3173 @@
+{
+  "stage": "356",
+  "folder": "docs/kurikulum/pengayaan-sd/kelas-04-sd/bank-soal/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan",
+  "headers": [
+    "mapel",
+    "kelas",
+    "tingkat",
+    "soal",
+    "a",
+    "b",
+    "c",
+    "d",
+    "kunci",
+    "bahasan",
+    "gambar",
+    "kesulitan"
+  ],
+  "source_csv_sha256": "2cf2ae0a8089cc706726b48d6fe07c6438bf097d75e7de84ae87e29e8c8d1c6a",
+  "source_files": {
+    "ASAL-BUTIR.json": "a5073894a910b81d2dd988c38d4c34ced929b6ca7985d7499496909b0da7a1c9",
+    "VERIFIKASI.json": "37aa515de95d88a0552d8b4a3cf786e79a72087e4eb8cb53d8fc29d1c4c444c1",
+    "review.json": "cd74e2d78626be106685b6799f818b289ecd29ffc27049a7b7386760f4428afe",
+    "impor.csv.sha256": "d62be26d4b09a77b0e119de2eb37661ea30424c44bd4a902f6741c1c67df442e",
+    "README.md": "1b842c316fc3725970f12a666a3e57f19e74338a454979876bffaa4a975e9c3a",
+    "SOAL-DAN-PEMBAHASAN.md": "96d82263e5aac88ce1f26549be49f845e39362d7927416a2321a0be647acca67",
+    "SHARED-LANGUAGE-20261204-283.json": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+    "import-receipt.json": "645bdd75bf54bd298fe7acdda0b6646d175a741bfa59854201eef1b0ce0170d1",
+    "impor.csv": "2cf2ae0a8089cc706726b48d6fe07c6438bf097d75e7de84ae87e29e8c8d1c6a"
+  },
+  "baseline_sha256": "268685d1d6f70f4102da5359e71cc58158a5348d724043fd3128b74143f70e28",
+  "authored_sha256": "ca9e5fdce677106434e33da9d51779e8da52a231479eb1be65cdeffbb474dee8",
+  "questions": 30,
+  "source_row_count": 100,
+  "source_row_ids": [
+    44642,
+    44644,
+    44646,
+    44648,
+    44650,
+    44652,
+    44654,
+    44656,
+    44658,
+    44660,
+    44662,
+    44664,
+    44666,
+    44668,
+    44670,
+    44672,
+    44674,
+    44676,
+    44678,
+    44680,
+    44682,
+    73740,
+    73742,
+    73744,
+    73746,
+    73748,
+    73750,
+    73752,
+    73754,
+    73756,
+    44702,
+    44704,
+    44706,
+    44708,
+    44710,
+    44712,
+    44714,
+    44716,
+    44718,
+    44720,
+    44722,
+    44724,
+    44726,
+    44728,
+    44730,
+    44732,
+    44734,
+    44736,
+    44738,
+    44740,
+    44742,
+    73758,
+    73760,
+    73762,
+    73764,
+    73766,
+    73768,
+    73770,
+    73772,
+    73774,
+    44762,
+    44764,
+    44766,
+    44768,
+    44770,
+    44772,
+    44774,
+    44776,
+    44778,
+    44780,
+    44782,
+    44784,
+    44786,
+    44788,
+    44790,
+    44792,
+    44794,
+    44796,
+    44798,
+    44800,
+    44802,
+    44804,
+    44806,
+    44808,
+    44810,
+    44812,
+    44814,
+    44816,
+    73776,
+    73778,
+    73780,
+    73782,
+    73784,
+    73786,
+    73788,
+    73790,
+    73792,
+    73794,
+    73796,
+    73798
+  ],
+  "prior_reviewed": [
+    {
+      "number": 1,
+      "id": 44642,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "ae4678229b992d88f1a89759de71c6238c2e8db44d26879634a177e71260babe"
+    },
+    {
+      "number": 2,
+      "id": 44644,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "2c873382a974e1fe13949a812f3c5021ebe6a30506f72c393e3406932b608e9a"
+    },
+    {
+      "number": 3,
+      "id": 44646,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "4884d842f411a8b36b769ce16ae26f53556c8f90a3f27a4bff565a4ba4df5e21"
+    },
+    {
+      "number": 4,
+      "id": 44648,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "19fedac12d16d788cf8026f21cee7f50456a073404e8cb95cd3555fb8d87fa29"
+    },
+    {
+      "number": 5,
+      "id": 44650,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "aa86840e1fbd9dda701c874e3c8c3edbb812918f1dd81139be12e62ead49efe6"
+    },
+    {
+      "number": 6,
+      "id": 44652,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "e5a0bbd82190ef9f7f899c38d95744ea744435a833649370f9597266d94a7c3a"
+    },
+    {
+      "number": 7,
+      "id": 44654,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "1cc0a0ca8c83a9143e202e0420e8155c91b71992e1ffc4f1226b69a37db1129d"
+    },
+    {
+      "number": 8,
+      "id": 44656,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "10ef268dff907b0a647e0e1da955437af0028722a06b37abe6901721e18eacef"
+    },
+    {
+      "number": 9,
+      "id": 44658,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "f18c52b5c220a5f3fa8600b2a5a5f6c92019960e44f6c3e42a7b805715ffcd99"
+    },
+    {
+      "number": 10,
+      "id": 44660,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "99f14cb86698ee73d943e43721c5fda60e3158e7c1d382fe19451d8f89d831ca"
+    },
+    {
+      "number": 11,
+      "id": 44662,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "5231c7f6da1a75f0a0b86d41ab8b8d145e2a38f030124ce4cc7bbe440938907a"
+    },
+    {
+      "number": 12,
+      "id": 44664,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "d1fc79df1ac88b58b1d2997a2f47ea54b81f39dad713db766056e40623e14a8b"
+    },
+    {
+      "number": 13,
+      "id": 44666,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "5965827c60f1af45b84d832bf66febd4b39f1169c1f5825a411b96ef2d7777dd"
+    },
+    {
+      "number": 14,
+      "id": 44668,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "fd6f936ae67f3b061eeeea13b76a63debe41d854ad4bf9dbc247630339cbedaf"
+    },
+    {
+      "number": 15,
+      "id": 44670,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "20d6c66382338ed63966982415011f919f416c8762da81aecacab7f40a2b8ee4"
+    },
+    {
+      "number": 16,
+      "id": 44672,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "c093bf415caf0d61ff88dc907ed896d85668b973353057695c9ab56461eaeace"
+    },
+    {
+      "number": 17,
+      "id": 44674,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "18857eae65687e7d410602c7f2542ee15481e7b73fafa03be951b6791d76ec3b"
+    },
+    {
+      "number": 18,
+      "id": 44676,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "4985d7bd978fa8296604fdee2effab6e280d8f9605c1ab02ff7ee0f77c8ab88b"
+    },
+    {
+      "number": 19,
+      "id": 44678,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "0484208a210fd0dc6cffd1cb5875705d6cf0e38c9d0ded45d87ed2002d6c9740"
+    },
+    {
+      "number": 20,
+      "id": 44680,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "aab196ec5241d9d743fced5bb1a8e546af306fa874a2a7696f62f791fa6b7748"
+    },
+    {
+      "number": 21,
+      "id": 44682,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "5359b79f580899b50d3b6e574e28f00451788315b654ed32c71f931bb4c83a0d"
+    },
+    {
+      "number": 31,
+      "id": 44702,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "d3e2c1963cc805623cbf85cfc5cd8894b7462a572e1129793949dd8497dea466"
+    },
+    {
+      "number": 32,
+      "id": 44704,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "e176b362db8f110067167f0413bce6808aa112500603a42805627c1fb0e373cf"
+    },
+    {
+      "number": 33,
+      "id": 44706,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "e411f493c72f1a9d81a800db07b6112d842140409d74c8b99f0733ba5917efee"
+    },
+    {
+      "number": 34,
+      "id": 44708,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "f7423b6a8744b5e1d2a0c377acae54a94ab815b02ae2ab115e8b9ed3adcfafc8"
+    },
+    {
+      "number": 35,
+      "id": 44710,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "e0d1d30df671484044d6c872b2d6b2001d6eefc699f47814a423132a7e3131a2"
+    },
+    {
+      "number": 36,
+      "id": 44712,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "fc134c41715d02a822dc56587f3ac5e5e7c183da49e8a4d06321c961d20a691b"
+    },
+    {
+      "number": 37,
+      "id": 44714,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "27e867e2d12f901c5333255cec864b08ca56bfb2b764b0c6da50eacb7aef3cfe"
+    },
+    {
+      "number": 38,
+      "id": 44716,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "4c083ee7450bfd1d6a12f827de6ef30c966e1cb885a64bba823b7b8fda3c40f5"
+    },
+    {
+      "number": 39,
+      "id": 44718,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "4f19a32280e51e0865cf0a8de18f542521aabbf2dcedcaac4f3beb15ad04d83e"
+    },
+    {
+      "number": 40,
+      "id": 44720,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "59e2b23390f3039001c1955c7c91b0c2170c6b59a9ac50deb4cce6efffc965aa"
+    },
+    {
+      "number": 41,
+      "id": 44722,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "09e1553930b6d50551d23e603edabd4a10a496c2520c7bf5f4d9530c0f66e0cd"
+    },
+    {
+      "number": 42,
+      "id": 44724,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "0e442499192da7db67c6586c74eb0c5f8def5af6a1225f8d9bb44db8bdbfa17e"
+    },
+    {
+      "number": 43,
+      "id": 44726,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "d44436bea2fbf46bfe6f7d9feaf1cd2612063e8a8af13e10ce42e60c75bde1dc"
+    },
+    {
+      "number": 44,
+      "id": 44728,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "714f78f05a13fe1592e00f3618dd1cc8c761d0225a0399b828ed5e99b98c1a84"
+    },
+    {
+      "number": 45,
+      "id": 44730,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "87429a97ca037af796a808599abf32df1b47c6d37045b23551b1d9ba5d72c5e7"
+    },
+    {
+      "number": 46,
+      "id": 44732,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "f626b18c4f32dba57bb83a56301e6bc865f3a795f48c3dd8c22f948c30eb2a41"
+    },
+    {
+      "number": 47,
+      "id": 44734,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "4eea22087dee33176659331162fb00a3f8d54830eed837bf1f89cff1188d0873"
+    },
+    {
+      "number": 48,
+      "id": 44736,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "44f3e048f11e09c661df8c3e233552b9eda3c93524c8870654ceceb082a12058"
+    },
+    {
+      "number": 49,
+      "id": 44738,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "5c271758c60324c3f150fab533f8aa1a53a1b061455497decebfb47ac6d0e403"
+    },
+    {
+      "number": 50,
+      "id": 44740,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "1202d17bd3c2912af28510542616cdd28d56a5888b0deee8c217958a5b60f02e"
+    },
+    {
+      "number": 51,
+      "id": 44742,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "2089371c8e982e38f4705ebc17a5431a81280e9b6bfa4a71b3308435f2bf2f61"
+    },
+    {
+      "number": 61,
+      "id": 44762,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "29001b544e2c5d054c843a64369a26a0a6f1eeec65ad78d47cf984227e8d3a1c"
+    },
+    {
+      "number": 62,
+      "id": 44764,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "d2f05b6550682ee693f8fc0ad907490549099849cdbacfe127915952c2120c96"
+    },
+    {
+      "number": 63,
+      "id": 44766,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "7205a8b57f9a0e59a291eb6e379f340ba803f35df276385a87bc96115a2831ae"
+    },
+    {
+      "number": 64,
+      "id": 44768,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "d9f7d4bcce4442a56696c21aeb580581d1fa151d1ea9335ffe6218c1acdca6c1"
+    },
+    {
+      "number": 65,
+      "id": 44770,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "99d7927a3e9cc1cd445ac2bef5e2f73d87fbe777ab2aadcf5edece2a6dc1b5b6"
+    },
+    {
+      "number": 66,
+      "id": 44772,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "d97006faea7247e12e44074a453123c754507be940a8b3ea51048244de5f6fba"
+    },
+    {
+      "number": 67,
+      "id": 44774,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "2302a79ba7c04149b7b741cd58ec97b64549bb7b57ac0ca953f1107330f0e727"
+    },
+    {
+      "number": 68,
+      "id": 44776,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "b6b29333cd6be441518fafb1b4937a26952336a4d42ad203a9208a229d704669"
+    },
+    {
+      "number": 69,
+      "id": 44778,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "555ab61d28918a4d82c7333b5cad6ead5426bb60eb51e317ce47d62ce5294543"
+    },
+    {
+      "number": 70,
+      "id": 44780,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "0f62f81c5dd7e3980550182e31af2e6e6e220bff66dac94b50aac55dd36b8cff"
+    },
+    {
+      "number": 71,
+      "id": 44782,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "47ad572bc58aeaa8ee11220357c9289e936c16eb543630665478c1094db78e78"
+    },
+    {
+      "number": 72,
+      "id": 44784,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "abe2ccdca4d465e55bb637cb670cb637a52eb90b9505eaba5d9522c6422af0ef"
+    },
+    {
+      "number": 73,
+      "id": 44786,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "b17cc57e4166e30f62afdb9956eb59fe5d6a724f34e0ca27717096f05fbd4bed"
+    },
+    {
+      "number": 74,
+      "id": 44788,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "c5011afc244403df0e5da8727e4bec3470b4ecdb36433a5dfbf84fe9855386f5"
+    },
+    {
+      "number": 75,
+      "id": 44790,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "509f81d909a8cd3cc2ad5a33f0008e83647ae08dbc11aa9946044909eeacca62"
+    },
+    {
+      "number": 76,
+      "id": 44792,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "2719747b2eca59af6f6fe5a5a16e14c70891288daef1706d273190a221718487"
+    },
+    {
+      "number": 77,
+      "id": 44794,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "6e2e2afcc916e080bd3d2d1b44b3e1abdb2cc8ffc651da51773dd70b5c8a1b2c"
+    },
+    {
+      "number": 78,
+      "id": 44796,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "ee459b16482f3349d2877c177908f86959c8bd0e06053232308f006b113513ca"
+    },
+    {
+      "number": 79,
+      "id": 44798,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "77c8a2ac231d6d906a31c59c67647c54320990162e0e14e6bcaedfa99afd495f"
+    },
+    {
+      "number": 80,
+      "id": 44800,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "88907f154e422b5eeb5222eb5432eeaf9b10d122f8622e1546ec9f67955b978f"
+    },
+    {
+      "number": 81,
+      "id": 44802,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "5747982fed32e776e98597ee9a2867d752593e5c182011bd76f9df8e6da477d9"
+    },
+    {
+      "number": 82,
+      "id": 44804,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "52b755b7fb15bc08e977dba7c2c457180ba0a5b9127d632e1bb41919abb9b48a"
+    },
+    {
+      "number": 83,
+      "id": 44806,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "467d26cf99a34828245f8e9bc018846bc2bb61f2667772c7c40726d42aa0f6dc"
+    },
+    {
+      "number": 84,
+      "id": 44808,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "756144e007d573c00718903d283fb7c531a81927a3350d4da69f302afc52a165"
+    },
+    {
+      "number": 85,
+      "id": 44810,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "7841a483b55ccc1ae4dbd70a50df615b3ddc4659f342eda0fde35fd3f1930976"
+    },
+    {
+      "number": 86,
+      "id": 44812,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "94637f46b60ce19c04d48b27ac40a093ad614935959ce6e5902ed23a6463672b"
+    },
+    {
+      "number": 87,
+      "id": 44814,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "2",
+      "fingerprint": "c6592e6c88e238e52dc730a05205349a6f4705803d2b4ed66436e5920c6d0afa"
+    },
+    {
+      "number": 88,
+      "id": 44816,
+      "stage": "283",
+      "plan_sha256": "8a9ad49c23e45cdc5c9d8ee0fe1b4b966e7d76083c0246d045f17204353db355",
+      "shared_receipt_sha256": "c8ba8e5dc3145e8569e47a97f150ce314650031386035a240b254ec2381aa963",
+      "version": "1",
+      "fingerprint": "d7922855a714354e9592581a0c088e0d854d5e2820f6fa904fb7593acdf7b8b2"
+    }
+  ],
+  "prior_proof_sha256": "70b98847d7b0bfadc0e116a120b7cef750b35bc913f8f1a55e3c35bde64e5b09",
+  "retained_media_sha256": "1e90b05c47c214e1efe88d9d65dcf76575c443267d826aed51b3fc547b512dc0",
+  "entries": [
+    {
+      "id": 73740,
+      "number": 22,
+      "action": "revise",
+      "competency": "Menentukan batas",
+      "old": {
+        "id": "73740",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Masalah rute mempunyai tujuan dan beberapa larangan. Langkah awal yang membantu ialah ....",
+        "explanation": "Strategi perlu memenuhi tujuan dan batas yang benar, bukan hanya menghasilkan sembarang jalan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "381b0418a6c045c62a9ee322e0b33c343f76a553ac82b6f4214e43fd891b4f7a",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294954",
+            "question_id": "73740",
+            "option_text": "hapus larangan yang menyulitkan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294956",
+            "question_id": "73740",
+            "option_text": "menganggap semua jalan sama",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294958",
+            "question_id": "73740",
+            "option_text": "pilih garis paling menarik tanpa membaca",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294960",
+            "question_id": "73740",
+            "option_text": "catat tujuan serta larangan sebelum mencoba jalur",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73740",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Rute pada permainan papan harus dimulai di A, singgah di C, dan tidak boleh melewati petak merah. Fikri hendak mencari rute yang sah. Apa yang sebaiknya ia tandai dahulu pada denah?",
+      "new_options": [
+        "Hanya petak yang paling dekat tujuan",
+        "Semua petak dengan warna kesukaannya",
+        "Hanya rute yang pernah ia gunakan tanpa mencocokkan aturan",
+        "A, C, tujuan akhir, dan petak merah"
+      ],
+      "new_explanation": "Tanda awal, tujuan, titik wajib, dan petak terlarang membantu memastikan setiap calon rute memenuhi syarat soal.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73742,
+      "number": 23,
+      "action": "revise",
+      "competency": "Daftar sistematis",
+      "old": {
+        "id": "73742",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Daftar kemungkinan disusun teratur untuk membantu ....",
+        "explanation": "Susunan teratur membantu memeriksa kelengkapan, pengulangan dan status kandidat.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "7e3351f43f7286225e50f261f53858dc4259ce21e7ad12d1d68a31c366976a29",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294962",
+            "question_id": "73742",
+            "option_text": "melihat yang sudah dicoba dan yang belum",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "294964",
+            "question_id": "73742",
+            "option_text": "mengganti bukti dengan tebakan",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294966",
+            "question_id": "73742",
+            "option_text": "menjamin pilihan pertama benar",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294968",
+            "question_id": "73742",
+            "option_text": "menghapus semua petunjuk",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73742",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Rara harus mencoba semua pasangan satu kartu angka 1–3 dan satu kartu huruf A–B. Bagaimana ia menulis daftar agar mudah melihat pasangan yang terlewat?",
+      "new_options": [
+        "Kelompokkan berdasarkan angka: 1A, 1B, lalu 2A, 2B, dan seterusnya.",
+        "Tulis pasangan acak tanpa memeriksa ulang.",
+        "Ulangi pasangan dengan angka 1 sebanyak enam kali.",
+        "Tulis semua angka dan huruf tanpa memasangkannya."
+      ],
+      "new_explanation": "Daftar menurut angka menempatkan dua kemungkinan huruf pada setiap angka sehingga keenam pasangan mudah diperiksa.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73744,
+      "number": 24,
+      "action": "revise",
+      "competency": "Belajar dari percobaan",
+      "old": {
+        "id": "73744",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Setelah mencoba satu cara dan gagal, catatan bagian yang gagal berguna untuk ....",
+        "explanation": "Satu kegagalan memberi informasi tentang cara atau syarat tertentu, belum membuktikan semua pilihan gagal.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "37ba470fa68fe7cae9ba9593439ed1c63827ed1bca89a179305c2f914634785b",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294970",
+            "question_id": "73744",
+            "option_text": "memilih perbaikan yang beralasan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "294972",
+            "question_id": "73744",
+            "option_text": "menyalahkan orang yang mengusul",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294974",
+            "question_id": "73744",
+            "option_text": "membuktikan semua cara mustahil",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294976",
+            "question_id": "73744",
+            "option_text": "menghapus tujuan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73744",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Menara balok pertama yang dibuat Arman tidak memenuhi syarat karena menggunakan empat balok merah, padahal maksimal tiga. Apa yang dapat ia lakukan pada rancangan berikutnya?",
+      "new_options": [
+        "Kurangi balok merah dan periksa kembali syarat lainnya.",
+        "Hapus batas maksimal tiga tanpa persetujuan.",
+        "Ulangi rancangan persis sama dan anggap batas berubah.",
+        "Simpulkan semua menara tidak mungkin dibuat."
+      ],
+      "new_explanation": "Percobaan pertama menunjukkan bagian yang gagal. Rancangan baru dapat memperbaiki jumlah merah, kemudian diperiksa terhadap seluruh syarat.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73746,
+      "number": 25,
+      "action": "revise",
+      "competency": "Jejak solusi",
+      "old": {
+        "id": "73746",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua strategi memberi hasil sama. Untuk membandingkan kemudahan pemeriksaan, yang relevan ialah ....",
+        "explanation": "Hasil sama masih dapat dicapai lewat langkah yang berbeda keterlacakan. Pembandingan menggunakan kriteria yang disebut.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "7f9a15e6e408d77bed725223e965e173628d91b2db904ae19f37a90c9e46fdfd",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294978",
+            "question_id": "73746",
+            "option_text": "kejelasan langkah dan jejaknya terhadap aturan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "294980",
+            "question_id": "73746",
+            "option_text": "warna kertas",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294982",
+            "question_id": "73746",
+            "option_text": "jumlah tepuk tangan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294984",
+            "question_id": "73746",
+            "option_text": "panjang nama pengusul",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73746",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dua murid menemukan hasil sama dalam teka-teki angka. Cara Wulan menuliskan setiap perubahan, cara Rudi hanya menuliskan hasil akhir. Manakah lebih mudah diperiksa jika guru ingin menemukan letak kesalahan langkah?",
+      "new_options": [
+        "Cara Wulan, karena perubahan dari awal sampai akhir terlihat.",
+        "Cara Rudi, karena tidak ada langkah yang dapat diperiksa.",
+        "Keduanya sama terperinci karena hasilnya sama.",
+        "Cara Rudi, karena jawaban akhir membuktikan setiap langkah benar."
+      ],
+      "new_explanation": "Jejak setiap perubahan memungkinkan pemeriksa meninjau syarat dan perhitungan. Hasil sama belum membuktikan setiap langkah benar.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73748,
+      "number": 26,
+      "action": "revise",
+      "competency": "Memecah masalah",
+      "old": {
+        "id": "73748",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Masalah besar dibagi menjadi rute pergi dan rute kembali. Tindakan itu disebut ....",
+        "explanation": "Pembagian membantu menangani submasalah, lalu hasilnya tetap perlu disambungkan sesuai tujuan keseluruhan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "ac9208f3a6e17470d0af8e9a3214846aac93e00b68e4d8270530c0cce4773c14",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294986",
+            "question_id": "73748",
+            "option_text": "mengganti peta dengan selera",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "294988",
+            "question_id": "73748",
+            "option_text": "memecah masalah menjadi bagian",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "294990",
+            "question_id": "73748",
+            "option_text": "menambah larangan secara acak",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "294992",
+            "question_id": "73748",
+            "option_text": "menghapus tujuan perjalanan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73748",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Beni hendak memasang kartu nama pada enam map. Ia memilih mengurutkan kartu dahulu, lalu memasangkannya pada map yang sudah diurutkan. Strategi apa yang ia gunakan?",
+      "new_options": [
+        "Menghilangkan tujuan awal.",
+        "Membagi tugas menjadi bagian yang lebih kecil.",
+        "Mencoba semua kartu secara acak tanpa urutan.",
+        "Mengganti aturan nama pada map."
+      ],
+      "new_explanation": "Mengurutkan dan memasangkan merupakan dua submasalah yang dapat dikerjakan bergiliran untuk menyelesaikan tugas.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73750,
+      "number": 27,
+      "action": "revise",
+      "competency": "Batas valid",
+      "old": {
+        "id": "73750",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Satu jalan sudah terbukti tertutup pada model. Saat menyusun rute, jalan itu ....",
+        "explanation": "Batas yang sudah diketahui menjadi bagian syarat rancangan. Jalan pendek tidak menghapus status tertutup.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "39abcc77eda88e1f6fdf1a5cb6ffaabb7917d36ad71621752122783daff75a5d",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "294994",
+            "question_id": "73750",
+            "option_text": "tidak boleh dipakai selama kondisi tersebut berlaku",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "294996",
+            "question_id": "73750",
+            "option_text": "harus dipakai dulu",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "294998",
+            "question_id": "73750",
+            "option_text": "boleh dianggap terbuka karena pendek",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295000",
+            "question_id": "73750",
+            "option_text": "tidak berpengaruh pada apa pun",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73750",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada denah teka-teki, jalan A–B ditutup. Jalan itu paling pendek dari A ke B. Bolehkah rute sah menggunakan jalan tersebut?",
+      "new_options": [
+        "Tidak selama tanda tutup masih berlaku.",
+        "Boleh karena panjangnya paling pendek.",
+        "Boleh jika rute lain lebih panjang dua langkah.",
+        "Boleh asalkan pemain belum melihat tanda tutup."
+      ],
+      "new_explanation": "Rute sah mengikuti batas dalam model. Jalan pendek tetap tidak dapat dipakai bila ditandai tertutup.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73752,
+      "number": 28,
+      "action": "revise",
+      "competency": "Bukti minimum",
+      "old": {
+        "id": "73752",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sebelum mengaku rute paling singkat, perlu ....",
+        "explanation": "Menemukan satu rute membuktikan bisa, belum membuktikan paling singkat. Perlu pembanding atau alasan batas bawah.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "b11f9cd2f3837cfe9fdef6d4f60d698c8a84df8c7ffc8f720939d7e29ffea773",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295002",
+            "question_id": "73752",
+            "option_text": "membandingkan dengan pilihan yang diizinkan atau memberi batas minimum",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295004",
+            "question_id": "73752",
+            "option_text": "hanya melihat warna garis",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295006",
+            "question_id": "73752",
+            "option_text": "bertanya mana nama rute paling pendek",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295008",
+            "question_id": "73752",
+            "option_text": "memilih yang pertama ditemukan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73752",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tio menemukan rute dari P ke Q dengan tiga langkah. Ia belum memeriksa rute satu atau dua langkah. Apakah sudah terbukti tiga adalah minimum?",
+      "new_options": [
+        "Belum; rute satu atau dua langkah masih perlu diperiksa atau dibuktikan tidak mungkin.",
+        "Sudah karena rute tiga langkah ditemukan lebih dahulu.",
+        "Sudah karena semua rute memiliki tiga langkah.",
+        "Belum karena setiap rute harus mempunyai lebih dari tiga langkah."
+      ],
+      "new_explanation": "Tiga langkah terbukti dapat dicapai, tetapi belum terbukti terkecil. Rute yang lebih pendek perlu disingkirkan dengan bukti.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73754,
+      "number": 29,
+      "action": "revise",
+      "competency": "Pola pembeda",
+      "old": {
+        "id": "73754",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pola contoh cocok dengan dua aturan yang berbeda. Langkah berikut yang membantu ialah ....",
+        "explanation": "Kasus pembeda dapat memilih di antara dua aturan yang masih cocok. Contoh sama tidak menghilangkan perbedaan dugaan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "21080a6883830b1b80b1feb2aaee1b8cba77a32e299b58e9c4fc34323daed7b4",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295010",
+            "question_id": "73754",
+            "option_text": "cari kasus yang menghasilkan prediksi berbeda",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295012",
+            "question_id": "73754",
+            "option_text": "hapus contoh lama",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295014",
+            "question_id": "73754",
+            "option_text": "tambah contoh yang selalu sama pada keduanya saja",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295016",
+            "question_id": "73754",
+            "option_text": "menganggap aturan pertama pasti satu-satunya",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73754",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga angka pertama ialah 2, 4, 8. P menduga angka berikutnya adalah dua kali angka terakhir. Q menduga bahwa selisih yang semula 2, lalu 4, akan bertambah menjadi 6. Angka berikut untuk membedakan dugaan keduanya ialah ...",
+      "new_options": [
+        "16 menurut P, 14 menurut Q",
+        "10 menurut P, 10 menurut Q",
+        "14 menurut P, 16 menurut Q",
+        "12 menurut P, 12 menurut Q"
+      ],
+      "new_explanation": "Dengan angka terakhir 8, P menghasilkan 16 dan Q menghasilkan 14. Perbedaan prediksi dapat diuji dengan contoh berikutnya.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73756,
+      "number": 30,
+      "action": "revise",
+      "competency": "Strategi mundur",
+      "old": {
+        "id": "73756",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Mencoba dari sasaran menuju awal dapat menjadi strategi jika ....",
+        "explanation": "Menelusuri mundur tetap menghormati arah serta syarat. Cara berpikir mundur bukan izin berjalan melawan panah pada model.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "fe3f485461bb61c48445bc640155545a1bda7649588599f3c34880189e0269ba",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "295018",
+            "question_id": "73756",
+            "option_text": "semua larangan dihapus",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295020",
+            "question_id": "73756",
+            "option_text": "hubungan langkah dapat ditelusuri sesuai aturan",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295022",
+            "question_id": "73756",
+            "option_text": "semua panah boleh dibalik tanpa izin",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295024",
+            "question_id": "73756",
+            "option_text": "tujuan tidak diketahui",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73756",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Sebuah permainan mengubah angka awal menjadi angka akhir dengan menambah dua. Jika angka akhir 9, cara menemukan angka awal ialah ...",
+      "new_options": [
+        "9 ditambah 2",
+        "9 dikurangi 2",
+        "9 dikali 2",
+        "9 dibagi 2"
+      ],
+      "new_explanation": "Operasi kebalikan dari menambah dua adalah mengurangi dua. Hasil awal 7, diperiksa dengan 7+2=9.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73758,
+      "number": 52,
+      "action": "revise",
+      "competency": "Rute minimum",
+      "old": {
+        "id": "73758",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Jalur tersedia A→B, B→D, A→C, C→D. Tiap ruas satu langkah. Untuk sampai D dari A, minimum ialah ....",
+        "explanation": "Tidak ada A→D. Dua rute A-B-D dan A-C-D masing-masing dua ruas, sehingga minimum dua.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "6f15753feb0d3923c960f5bc452d2b0ded3adb12efae708007ba62ee0d18fd32",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295026",
+            "question_id": "73758",
+            "option_text": "3 langkah wajib",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295028",
+            "question_id": "73758",
+            "option_text": "1 langkah langsung",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295030",
+            "question_id": "73758",
+            "option_text": "4 langkah karena empat ruas tersedia",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295032",
+            "question_id": "73758",
+            "option_text": "2 langkah, lewat B atau C",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73758",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada model satu arah, tersedia A→B, A→C, B→D, C→E, E→D. Tiap panah satu langkah. Jika mulai A dan ingin sampai D, berapa langkah minimum dan melalui simpul mana?",
+      "new_options": [
+        "2 langkah, melalui C",
+        "3 langkah, melalui E wajib",
+        "1 langkah, langsung ke D",
+        "2 langkah, melalui B"
+      ],
+      "new_explanation": "Rute A-B-D memakai dua panah. A-C-E-D memakai tiga. Tidak ada panah langsung A-D sehingga dua minimum.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73760,
+      "number": 53,
+      "action": "revise",
+      "competency": "Batas bukti eliminasi",
+      "old": {
+        "id": "73760",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat kemungkinan sudah dicatat; dua melanggar syarat warna, satu melanggar jumlah. Satu sisanya memenuhi semua yang diperiksa. Laporan yang tepat ialah ....",
+        "explanation": "Eliminasi menyisakan satu berdasarkan pemeriksaan yang dilakukan. Syarat tambahan yang belum diperiksa tidak boleh dianggap otomatis terpenuhi.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "af2d2df32b0d15abd4528944b5ac1b2ab39007a7d650ef19e60248f8a80924b6",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295034",
+            "question_id": "73760",
+            "option_text": "semua empat salah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295036",
+            "question_id": "73760",
+            "option_text": "pasti satu jawaban pada semua syarat yang belum dibaca",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295038",
+            "question_id": "73760",
+            "option_text": "tiga kandidat tetap diterima",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295040",
+            "question_id": "73760",
+            "option_text": "satu kandidat tersisa menurut syarat yang sudah diperiksa",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73760",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Ada empat kartu calon. A dan B gagal syarat warna, C gagal syarat bentuk, D lolos kedua syarat itu. Syarat ukuran belum diperiksa pada D. Catatan apa yang benar?",
+      "new_options": [
+        "D pasti memenuhi semua syarat, termasuk ukuran yang belum dilihat.",
+        "A dan B dapat dipilih sebelum ukuran diperiksa.",
+        "C memenuhi kedua syarat warna dan bentuk.",
+        "D satu-satunya calon tersisa, tetapi ukurannya masih perlu diperiksa."
+      ],
+      "new_explanation": "Tiga kartu sudah gugur. D baru lolos warna dan bentuk; pemeriksaan ukuran masih menentukan apakah D sah.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73762,
+      "number": 54,
+      "action": "revise",
+      "competency": "Mempersempit calon",
+      "old": {
+        "id": "73762",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Masalah mencari pasangan genap berjumlah 10 dari angka 1–8 dapat dipersempit dahulu dengan ....",
+        "explanation": "Syarat genap mengurangi kandidat tanpa mengubah masalah. Syarat pasangan, jumlah dan boleh/tidak pengulangan masih diperiksa.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "e923d81d1dad27356422240afd2a71716d07ceadedbe9f51968b53c195ce76f2",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295042",
+            "question_id": "73762",
+            "option_text": "memilih angka terbesar dua kali tanpa izin",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295044",
+            "question_id": "73762",
+            "option_text": "daftar angka genap 2,4,6,8 lalu uji pasangannya",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295046",
+            "question_id": "73762",
+            "option_text": "membuang semua angka genap",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295048",
+            "question_id": "73762",
+            "option_text": "mengubah jumlah target",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73762",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pilih dua angka berbeda dari 1–9 yang keduanya ganjil dan berjumlah 10. Pasangan mana yang lolos setelah calon dibatasi pada angka ganjil?",
+      "new_options": [
+        "1 dan 9; 5 dan 5",
+        "1 dan 9; 3 dan 7",
+        "2 dan 8; 4 dan 6",
+        "3 dan 7; 5 dan 5"
+      ],
+      "new_explanation": "Daftar ganjil 1,3,5,7,9 memberi pasangan jumlah sepuluh: 1+9 dan 3+7. 5+5 tidak memakai angka berbeda.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73764,
+      "number": 55,
+      "action": "revise",
+      "competency": "Kriteria strategi",
+      "old": {
+        "id": "73764",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Rute P tiga ruas masing-masing 2 menit, Q empat ruas masing-masing 1 menit. Jika sasaran waktu tercepat, pilihan yang sesuai ialah ....",
+        "explanation": "Total P enam dan Q empat. Banyak ruas saja tidak menentukan waktu ketika durasi setiap ruas berbeda.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "6ed40ef31ec9b9d888cc303ed21a494088100c09eca8fc8e6e6acfeb4db2f57c",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295050",
+            "question_id": "73764",
+            "option_text": "keduanya sama tiga menit",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295052",
+            "question_id": "73764",
+            "option_text": "tidak bisa dibandingkan meski durasi diberi",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295054",
+            "question_id": "73764",
+            "option_text": "P karena ruas lebih sedikit selalu lebih cepat",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295056",
+            "question_id": "73764",
+            "option_text": "Q empat menit, meski ruasnya lebih banyak",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73764",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Rute A terdiri atas dua ruas masing-masing 4 menit. Rute B tiga ruas masing-masing 2 menit. Rute C empat ruas masing-masing 2 menit. Jika hanya waktu yang dinilai, mana dipilih?",
+      "new_options": [
+        "Rute A",
+        "Rute C",
+        "A dan C karena waktu keduanya lebih singkat",
+        "Rute B"
+      ],
+      "new_explanation": "A membutuhkan 8 menit, B 6, C 8. B tercepat walaupun A memiliki ruas lebih sedikit.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73766,
+      "number": 56,
+      "action": "revise",
+      "competency": "Daftar semua susunan",
+      "old": {
+        "id": "73766",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga kartu A/B/C disusun, A harus sebelum B. Cara yang menjaga kelengkapan ialah ....",
+        "explanation": "Daftar semua urutan lalu uji syarat memberi jejak yang dapat diperiksa. Menemukan satu contoh belum membuktikan semua kemungkinan sudah terdaftar.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "5b1b68e349c10f1befe5389ffb8e3196316322bd2c3315c3e68235042d7892e1",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295058",
+            "question_id": "73766",
+            "option_text": "hitung warna kartu",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295060",
+            "question_id": "73766",
+            "option_text": "daftar enam urutan lalu coret yang menaruh B sebelum A",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295062",
+            "question_id": "73766",
+            "option_text": "ubah A harus sesudah B",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295064",
+            "question_id": "73766",
+            "option_text": "hanya coba A-B-C lalu nyatakan selesai",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73766",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga kartu H, I, J disusun satu kali masing-masing. I tidak boleh pertama. Daftar lengkap susunan sah ialah ...",
+      "new_options": [
+        "HIJ, HJI, IJH, JIH",
+        "HIJ, HJI, JHI, JIH",
+        "HIJ, HJI, JHI",
+        "IHJ, IJH, JHI, JIH"
+      ],
+      "new_explanation": "Enam susunan dapat dibentuk. Dua yang berawal I, yaitu IHJ dan IJH, dilarang; empat lainnya sah.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73768,
+      "number": 57,
+      "action": "revise",
+      "competency": "Keabsahan solusi",
+      "old": {
+        "id": "73768",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua strategi sama-sama menghasilkan 12. Cara P mempunyai empat langkah yang dicatat, Q dua langkah tetapi satu mengubah aturan tanpa izin. Penilaian tepat ialah ....",
+        "explanation": "Keabsahan langkah perlu diperiksa selain hasil dan jumlah langkah. Jalan pintas yang melanggar tidak menjadi strategi sah.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "87ab5881ee8e289973753c71547ebed8ec87a7acc6311348323a0e954b283c09",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295066",
+            "question_id": "73768",
+            "option_text": "keduanya setara karena angka akhir sama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295068",
+            "question_id": "73768",
+            "option_text": "P salah karena terlalu banyak langkah",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295070",
+            "question_id": "73768",
+            "option_text": "P dapat ditelusuri sesuai aturan; hasil Q sama belum membenarkan langkah terlarang",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "295072",
+            "question_id": "73768",
+            "option_text": "Q selalu lebih baik karena lebih pendek",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73768",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dalam permainan, setiap angka hanya boleh dipakai sekali. Cara A memakai 2+3+4=9. Cara B memakai 3+3+3=9. Keduanya mencapai target 9. Apa perbedaan pentingnya?",
+      "new_options": [
+        "Keduanya sah karena hasil sama.",
+        "Cara B sah karena penjumlahannya lebih pendek.",
+        "Cara A sah; cara B mengulang angka 3.",
+        "Cara A salah karena tidak mengulang angka."
+      ],
+      "new_explanation": "Hasil hitungan kedua cara memang sembilan. Namun aturan penggunaan angka melarang pengulangan, sehingga hanya A sah.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73770,
+      "number": 58,
+      "action": "revise",
+      "competency": "Sumber daya bersama",
+      "old": {
+        "id": "73770",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kelompok menggabungkan dua hasil submasalah, tetapi memakai satu alat pada waktu bersamaan untuk dua tugas yang harus bergantian. Yang perlu diperiksa ialah ....",
+        "explanation": "Keberhasilan terpisah belum menjamin gabungan dapat dijalankan. Sumber daya bersama menambah batas hubungan antarbagiannya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "6cb8a05928fb3b6bf056b4b4bb9a2bdbf486e0edc1f903c09bce9091bf76e792",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295074",
+            "question_id": "73770",
+            "option_text": "nama tugas saja",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295076",
+            "question_id": "73770",
+            "option_text": "hubungan sumber daya ketika bagian digabung",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295078",
+            "question_id": "73770",
+            "option_text": "warna lembar jawaban saja",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295080",
+            "question_id": "73770",
+            "option_text": "apakah hasil tiap bagian ditulis rapi saja",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73770",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dua tugas masing-masing perlu tiga menit dan alat ukur yang sama. Ada dua anak tetapi hanya satu alat, dan masing-masing harus memegang alat sepanjang tugas. Berapa waktu minimum untuk menyelesaikan keduanya?",
+      "new_options": [
+        "3 menit",
+        "6 menit",
+        "4 menit",
+        "5 menit"
+      ],
+      "new_explanation": "Alat hanya dapat dipakai satu anak pada suatu waktu. Dua tugas tiga menit harus berurutan; total enam menit.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73772,
+      "number": 59,
+      "action": "revise",
+      "competency": "Menguji pola",
+      "old": {
+        "id": "73772",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Satu pola mengharuskan jumlah bertambah tiga tiap tahap. Ditemukan tahap 2 berisi 7 dan tahap 3 berisi 11. Kesimpulan awal ialah ....",
+        "explanation": "Selisih 11−7=4 tidak sesuai tiga. Perlu pemeriksaan sumber kesalahan sebelum mengarang aturan atau membetulkan angka tanpa dasar.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "07afcb9b634d11bb1ad689d935092d3ea4f38b3e539a2e847dfdccb434270b48",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295082",
+            "question_id": "73772",
+            "option_text": "pola harus diganti kali dua",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295084",
+            "question_id": "73772",
+            "option_text": "aturan pasti benar dan 11 dianggap 10 tanpa cek",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295086",
+            "question_id": "73772",
+            "option_text": "semua tahap lain pasti salah",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295088",
+            "question_id": "73772",
+            "option_text": "dua data itu tidak cocok dengan tambahan tiga; periksa aturan atau catatan",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73772",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Barisan 4, 7, 10, 14 diklaim bertambah tiga setiap langkah. Di bagian mana klaim tersebut tidak cocok?",
+      "new_options": [
+        "Perubahan 4 ke 7",
+        "Perubahan 7 ke 10",
+        "Semua perubahan cocok",
+        "Perubahan 10 ke 14"
+      ],
+      "new_explanation": "Selisih berturut-turut 3, 3, dan 4. Hanya perubahan terakhir tidak sesuai tambahan tiga.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73774,
+      "number": 60,
+      "action": "revise",
+      "competency": "Operasi terbalik",
+      "old": {
+        "id": "73774",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Strategi mundur dimulai dari total 20 setelah langkah terakhir “tambah 4”. Nilai sebelum langkah itu ialah ....",
+        "explanation": "Membatalkan tambahan empat dilakukan dengan mengurangi empat. Langkah balik mengikuti operasi yang sebenarnya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "082eba45b33b552ed1ba199aa83d5940f492fca4ae9eb638092f9e3df0a1ee5c",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "295090",
+            "question_id": "73774",
+            "option_text": "16",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295092",
+            "question_id": "73774",
+            "option_text": "24",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295094",
+            "question_id": "73774",
+            "option_text": "5",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295096",
+            "question_id": "73774",
+            "option_text": "80",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73774",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Nilai akhir pada sebuah mesin angka adalah 18. Langkah terakhir mesin mengurangi 5. Berapa angka yang masuk pada langkah terakhir itu?",
+      "new_options": [
+        "23",
+        "13",
+        "90",
+        "18"
+      ],
+      "new_explanation": "Sebelum pengurangan lima, nilai harus lima lebih besar: 18+5=23. Periksa 23−5=18.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73776,
+      "number": 89,
+      "action": "revise",
+      "competency": "Menghitung rute terbatas",
+      "old": {
+        "id": "73776",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "P ada petak 3×3, mulai kiri bawah menuju kanan atas. Hanya boleh ke kanan atau ke atas satu petak. Petak pusat ditutup. Banyak rute minimum yang tersisa ialah ....",
+        "explanation": "Semua rute minimum memakai dua kanan dan dua atas, total enam. Empat melewati pusat: dua cara sampai pusat kali dua keluar. Tersisa dua rute di dua tepi.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "e2ed402dfd72b11925bbe16cc4d78914b0b99f360ee7e7db2004011358b62348",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295098",
+            "question_id": "73776",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295100",
+            "question_id": "73776",
+            "option_text": "4",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295102",
+            "question_id": "73776",
+            "option_text": "3",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295104",
+            "question_id": "73776",
+            "option_text": "2",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73776",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada papan 4×3 petak (empat kolom, tiga baris), pemain mulai di kiri bawah dan menuju kanan atas. Setiap langkah hanya boleh ke kanan atau ke atas. Petak pada kolom 2, baris 2 (dihitung dari kiri dan bawah) tertutup. Berapa rute yang masih sah?",
+      "new_options": [
+        "2",
+        "6",
+        "10",
+        "4"
+      ],
+      "new_explanation": "Semua rute memakai tiga kanan dan dua atas, total sepuluh. Untuk melewati petak tertutup perlu satu kanan satu atas (dua cara), lalu dua kanan satu atas (tiga cara). Enam rute terlarang, sisa empat.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73778,
+      "number": 90,
+      "action": "revise",
+      "competency": "Jadwal bergantung",
+      "old": {
+        "id": "73778",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga tugas A 2, B 3, C 2 menit. C menunggu A dan B selesai; A/B dapat serentak pada dua petugas. Jika mulai 0, waktu minimum selesai C ialah ....",
+        "explanation": "A/B selesai paling lambat menit 3, lalu C dua menit. Batas bawah lima dapat dicapai dengan A/B serentak, bukan menjumlah semuanya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "9503669f99885118d1d77c232defceb7ac922cc4f76b90a7f16f2a097c4feabd",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295106",
+            "question_id": "73778",
+            "option_text": "7 menit",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295108",
+            "question_id": "73778",
+            "option_text": "5 menit",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295110",
+            "question_id": "73778",
+            "option_text": "4 menit",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295112",
+            "question_id": "73778",
+            "option_text": "3 menit",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73778",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga petugas mengerjakan tugas A selama 4 menit, B selama 2 menit, dan C selama 3 menit. A dan B dapat dilakukan bersamaan; C baru dapat dimulai setelah B selesai. Penggabungan hasil satu menit harus menunggu A dan C. Berapa waktu minimum seluruh pekerjaan?",
+      "new_options": [
+        "5 menit",
+        "6 menit",
+        "7 menit",
+        "10 menit"
+      ],
+      "new_explanation": "Mulai A dan B bersamaan. A selesai menit 4; B selesai menit 2 lalu C selesai menit 5. Gabungan mulai 5 dan selesai 6.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73780,
+      "number": 91,
+      "action": "revise",
+      "competency": "Kombinasi berpasangan",
+      "old": {
+        "id": "73780",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Empat keping bernomor 1,2,3,4 sekali pakai disusun. Dua pertama harus berjumlah 5, dua terakhir juga 5, dan angka pertama lebih kecil daripada angka ketiga. Berapa urutan?",
+        "explanation": "Dua kelompok angka harus {1,4} serta {2,3}. Ada dua pilihan kelompok awal dan masing-masing dua urutan dalam tiap kelompok, total delapan. Menukar kedua kelompok memasangkan susunan awal lebih kecil dengan awal lebih besar, sehingga separuh atau empat memenuhi.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "07cbc7f383613b6fdaf5ec13893a5b1219eb3ec90d2daab367d83f93e3f26de6",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295114",
+            "question_id": "73780",
+            "option_text": "4",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295116",
+            "question_id": "73780",
+            "option_text": "12",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295118",
+            "question_id": "73780",
+            "option_text": "8",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295120",
+            "question_id": "73780",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73780",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Enam kartu bernomor 1–6 disusun dalam satu baris. Jumlah dua kartu pertama, dua kartu tengah, dan dua kartu terakhir masing-masing harus 7. Kartu pertama harus 1 atau 2, sedangkan kartu terakhir harus genap. Berapa susunan yang memenuhi?",
+      "new_options": [
+        "8",
+        "4",
+        "6",
+        "12"
+      ],
+      "new_explanation": "Tiga pasangan wajib adalah 1–6, 2–5, dan 3–4. Kartu pertama dapat 1 atau 2 dan pasangan pertama langsung ditentukan. Dua pasangan sisanya dapat dipilih dalam dua urutan, pasangan tengah dapat dibalik dua cara, pasangan terakhir harus berakhir genap sehingga orientasinya tetap. Total 2×2×2=8.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73782,
+      "number": 92,
+      "action": "revise",
+      "competency": "Kombinasi tanpa ulang",
+      "old": {
+        "id": "73782",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dari 1 sampai 7 dipilih dua angka berbeda, jumlah 8, tidak boleh berurutan. Urutan tidak dihitung. Daftar lengkap ialah ....",
+        "explanation": "Pasangan berjumlah delapan dengan angka berbeda ialah 1-7,2-6,3-5; selisihnya 6,4,2 sehingga tak ada yang berurutan. 4-4 dilarang angka berbeda.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "c4782c59b1a720130fef8e7366077f18b52cb5e082ab8c659781dfe9488d1182",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295122",
+            "question_id": "73782",
+            "option_text": "1–6, 2–5, 3–4",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295124",
+            "question_id": "73782",
+            "option_text": "2–6 saja",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295126",
+            "question_id": "73782",
+            "option_text": "1–7, 2–6, 3–5, 4–4",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295128",
+            "question_id": "73782",
+            "option_text": "1–7, 2–6, 3–5",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73782",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pilih dua bilangan berbeda dari 1–9, jumlah 10, tetapi selisihnya setidaknya empat. Berapa pasangan yang sah? Urutan tidak dihitung.",
+      "new_options": [
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "new_explanation": "Pasangan jumlah 10 ialah 1–9, 2–8, 3–7, 4–6 dengan selisih 8,6,4,2. Tiga pasangan pertama memenuhi.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73784,
+      "number": 93,
+      "action": "revise",
+      "competency": "Rute dengan kunjungan wajib",
+      "old": {
+        "id": "73784",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Rute harus melalui B sebelum C. Tersedia A→B, A→C, B→D, D→C, C→E, B→E; tak boleh menambah panah. Rute dari A ke E yang memenuhi dan jumlah ruasnya ialah ....",
+        "explanation": "B-D-C satu-satunya jalan dari B menuju C yang tersedia. Rute pendek lain kehilangan satu kunjungan, dan B-C langsung tidak ada.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "55c165fa48c8e8a950f1ab38530f2de697d6c3f2ede0e584067cff234029d032",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295130",
+            "question_id": "73784",
+            "option_text": "A–B–C–E, 3 ruas",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295132",
+            "question_id": "73784",
+            "option_text": "A–C–E, 2 ruas",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295134",
+            "question_id": "73784",
+            "option_text": "A–B–D–C–E, 4 ruas",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "295136",
+            "question_id": "73784",
+            "option_text": "A–B–E, 2 ruas",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73784",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada denah, panah yang tersedia adalah A→B, A→C, B→C, B→D, C→D, C→E, D→E. Mulai A, berakhir E, wajib singgah B dan C. Berapa rute yang sah?",
+      "new_options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "new_explanation": "A harus menuju B, lalu menuju C karena D tidak dapat kembali ke C. Dari C dapat langsung E atau lewat D. Dua rute A-B-C-E serta A-B-C-D-E.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73786,
+      "number": 94,
+      "action": "revise",
+      "competency": "Strategi neraca",
+      "old": {
+        "id": "73786",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Enam koin identik bentuk, tepat satu lebih berat, lainnya sama. Neraca hanya kiri/kanan/seimbang. Penimbangan awal 3 lawan 3 tidak seimbang. Kelompok ingin total paling banyak dua kali. Strategi berikut yang cukup ialah ....",
+        "explanation": "Sasaran pasti satu dari tiga sisi berat. Satu lawan satu di antara dua kandidat memberi tiga hasil yang membedakan ketiganya dalam satu penimbangan tambahan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "cffb6f24bc4bfdbe908dbcd88c40b41a9140e200d1b667853a02edc47deefb84",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295138",
+            "question_id": "73786",
+            "option_text": "pilih sembarang dari sisi ringan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295140",
+            "question_id": "73786",
+            "option_text": "ambil dua dari tiga di sisi berat, timbang satu lawan satu; yang berat atau koin ketiga bila seimbang adalah sasaran",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295142",
+            "question_id": "73786",
+            "option_text": "timbang tiga sisi ringan lawan tiga berat tanpa menyisihkan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295144",
+            "question_id": "73786",
+            "option_text": "timbang dua kelompok tiga yang sama lagi",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73786",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Ada delapan keping; tepat satu lebih ringan, tujuh lainnya sama berat. Neraca hanya menunjukkan kiri ringan, kanan ringan, atau seimbang. Strategi penimbangan pertama mana yang memungkinkan keping ringan pasti ditemukan dalam paling banyak dua penimbangan?",
+      "new_options": [
+        "Timbang empat lawan empat.",
+        "Timbang tiga keping lawan tiga; sisihkan dua.",
+        "Timbang satu lawan satu.",
+        "Timbang dua keping lawan dua."
+      ],
+      "new_explanation": "Timbang 3 lawan 3. Jika tak seimbang, sasaran ada di kelompok tiga yang ringan dan satu lawan satu menyelesaikannya. Jika seimbang, sasaran di dua sisanya dan satu lawan satu juga cukup. Empat kandidat atau enam tidak dapat dibedakan pasti oleh satu penimbangan tiga hasil.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73788,
+      "number": 95,
+      "action": "revise",
+      "competency": "Strategi mundur majemuk",
+      "old": {
+        "id": "73788",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kartu mulai bernilai bulat 1–6. Dua langkah berurutan: kali dua, lalu tambah tiga. Hasil akhir 11. Cara mundur serta nilai awal yang tepat ialah ....",
+        "explanation": "Operasi dibatalkan dari terakhir: kurangi tiga lalu bagi dua. Nilai empat termasuk rentang awal dan maju kembali memberi 4×2+3=11.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "95f5fd8b1bda56e67b63b992393eabe6a3ba9d9df3e891121ea99cfaaf951535",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295146",
+            "question_id": "73788",
+            "option_text": "11 kali 2 lalu tambah 3 menjadi 25",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295148",
+            "question_id": "73788",
+            "option_text": "11 kurang 2 lalu bagi 3 menjadi 3",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295150",
+            "question_id": "73788",
+            "option_text": "11 bagi 2 lalu kurang 3 menjadi 2½",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295152",
+            "question_id": "73788",
+            "option_text": "11 kurang 3 menjadi 8, bagi 2 menjadi 4",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73788",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Sebuah mesin mengalikan angka awal dengan tiga, menambah dua, lalu mengurangi empat. Hasil akhirnya 13. Berapa nilai awal?",
+      "new_options": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ],
+      "new_explanation": "Dari 13, balik langkah terakhir dengan tambah empat menjadi 17, kurangi dua menjadi 15, lalu bagi tiga menjadi 5. Uji maju 5×3+2−4=13.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73790,
+      "number": 96,
+      "action": "revise",
+      "competency": "Penempatan terpisah",
+      "old": {
+        "id": "73790",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Lima tempat harus memuat A/B/C berbeda sekali dan dua kosong, tidak boleh dua karya berdampingan. Jika A harus sebelum C, banyak susunan yang sah ialah ....",
+        "explanation": "Tiga karya dipaksa pada 1,3,5. Enam urutan nama, separuh menaruh A sebelum C: ABC, ACB, BAC. Ada tiga, dua tempat kosong tidak dibedakan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "9455dc9ee5f74fd49274e3f5b2af7a35fb62c47c6577dacce4fad3a0f77504fe",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295154",
+            "question_id": "73790",
+            "option_text": "3",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295156",
+            "question_id": "73790",
+            "option_text": "6",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295158",
+            "question_id": "73790",
+            "option_text": "4",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295160",
+            "question_id": "73790",
+            "option_text": "2",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73790",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Enam tempat berjajar akan diisi kartu A, B, C yang berbeda. Tiga tempat lain kosong. Tidak boleh ada dua kartu bersebelahan, dan A harus sebelum B. Berapa susunan yang memenuhi?",
+      "new_options": [
+        "12",
+        "6",
+        "9",
+        "18"
+      ],
+      "new_explanation": "Tiga posisi tak berdampingan dapat berupa 1,3,5; 1,3,6; 1,4,6; atau 2,4,6. Untuk tiap pilihan posisi, tiga urutan memenuhi A sebelum B: ABC, ACB, CAB. Total 4×3=12.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73792,
+      "number": 97,
+      "action": "revise",
+      "competency": "Pemilihan tiga angka",
+      "old": {
+        "id": "73792",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pilih tiga nomor berbeda dari 1–6, jumlah 10, harus memuat tepat satu nomor genap. Kelompok calon lengkap yang memenuhi ialah ....",
+        "explanation": "Satu genap dan dua ganjil: pasangan ganjil 1+3 perlu 6, 1+5 perlu 4, 3+5 perlu 2. Ketiganya memenuhi tepat satu genap dan jumlah sepuluh. Tidak ada pasangan ganjil lain dari 1–6, sehingga daftar tersebut lengkap.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "64a1257d656a4788529a2d0d9740f2c7ba4642dc7bc1a1e96836718d042914f9",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295162",
+            "question_id": "73792",
+            "option_text": "1–3–6 dan 1–4–5",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295164",
+            "question_id": "73792",
+            "option_text": "1–3–6, 1–4–5, 2–3–5",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "295166",
+            "question_id": "73792",
+            "option_text": "2–3–5 dan 2–4–4",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295168",
+            "question_id": "73792",
+            "option_text": "1–3–6 saja",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73792",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Ambil tiga angka berbeda dari 1–8. Jumlahnya 13 dan tepat dua angka genap. Berapa kelompok yang sah jika urutan angka tidak dihitung?",
+      "new_options": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "new_explanation": "Dua genap diambil dari 2,4,6,8. Pasangan 2+4 memerlukan 7, 2+6 perlu 5, 2+8 perlu 3, 4+6 perlu 3, 4+8 perlu 1, 6+8 memerlukan −1 yang tidak tersedia. Lima kelompok sah.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73794,
+      "number": 98,
+      "action": "revise",
+      "competency": "Aksi minimum",
+      "old": {
+        "id": "73794",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tujuan mengisi 8 tempat. Satu kartu aksi P menambah 3, Q menambah 2, tanpa boleh melampaui 8; mulai 0. P harus dipakai sedikitnya sekali. Minimum banyak aksi dan satu urutan sah ialah ....",
+        "explanation": "Dua aksi paling banyak enam, belum delapan. Tiga aksi P-P-Q memberi 3+3+2=8 dengan P dipakai. Q empat kali melanggar syarat P meski mencapai delapan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "20ddbda2b205f41872b5bd1cd31a8948dbfd8ab41f73ac246755f920524a33ae",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295170",
+            "question_id": "73794",
+            "option_text": "3 aksi; P–P–Q",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295172",
+            "question_id": "73794",
+            "option_text": "3 aksi; P–Q–Q",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295174",
+            "question_id": "73794",
+            "option_text": "4 aksi; Q–Q–Q–Q",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295176",
+            "question_id": "73794",
+            "option_text": "2 aksi; P–P",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73794",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pemain mulai di angka 0 dan harus mencapai 14. Aksi P menambah 5 dan Q menambah 3. P harus digunakan setidaknya sekali, tidak boleh melewati 14. Berapa aksi minimum?",
+      "new_options": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "new_explanation": "Dua aksi maksimal 10. Tiga aksi menghasilkan 9,11,13,15 sesuai jumlah P, bukan 14. Empat aksi P-Q-Q-Q menghasilkan 5+3+3+3=14; minimum empat.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73796,
+      "number": 99,
+      "action": "revise",
+      "competency": "Invarian jumlah",
+      "old": {
+        "id": "73796",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua kotak masing-masing berisi 2 dan 5. Satu aksi memindah satu keping dari salah satu ke yang lain; total tetap 7. Target jumlah sama tidak dapat tercapai karena ....",
+        "explanation": "Dua jumlah bulat sama berjumlah genap. Total tujuh tetap pada setiap perpindahan sehingga kesamaan mustahil, meski selisih dapat berubah.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "00080dc95c69b15c844d34767a9d350ab57f49b475752931ade9e9dc400da667",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295178",
+            "question_id": "73796",
+            "option_text": "jumlah total ganjil tidak dapat dibagi menjadi dua jumlah bulat sama",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "295180",
+            "question_id": "73796",
+            "option_text": "dua kotak selalu harus berbeda tiga",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295182",
+            "question_id": "73796",
+            "option_text": "selisih awal tiga berarti tak boleh memindah",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "295184",
+            "question_id": "73796",
+            "option_text": "kepindahan mengubah total jadi genap",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73796",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Tiga kotak mula-mula berisi 2, 4, dan 6 kelereng. Setiap tindakan memindahkan satu kelereng dari satu kotak ke kotak lain. Bisakah semua kotak akhirnya berisi lima kelereng?",
+      "new_options": [
+        "Tidak, karena jumlah total tetap 12, sedangkan tiga kotak berisi lima memerlukan 15.",
+        "Bisa, dengan memindahkan tiga kelereng dari kotak terbesar.",
+        "Tidak, karena jumlah tiap kotak tidak dapat berubah.",
+        "Bisa, karena jumlah 12 habis dibagi tiga."
+      ],
+      "new_explanation": "Memindah tidak mengubah total. Isi sama yang mungkin jika semua sama adalah empat per kotak, bukan lima.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    },
+    {
+      "id": 73798,
+      "number": 100,
+      "action": "revise",
+      "competency": "Memilih pemeriksaan",
+      "old": {
+        "id": "73798",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Tiga pemeriksaan membedakan objek A/B/C/D. Tes X ya pada A/B, Y ya pada A/C. Setiap hasil benar. Apakah dua tes cukup dan bagaimana jejaknya?",
+        "explanation": "Dua jawaban ya/tidak membentuk empat pasangan berbeda. Keempat objek mendapat jejak unik sehingga dapat dikenali dalam model tanpa kesalahan tes.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; pengayaan-sd-kelas-04-sd/logika-dan-berpikir-kritis/03-pola-dan-strategi-pemecahan; Rancangan pengayaan Project Pintar; CP 046/H/KR/2025 sebagai rujukan fase; 2026-11-18.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-18 10:22:34",
+        "updated_at": "2026-11-18 10:22:34",
+        "answer_key": null,
+        "fingerprint": "17731b214e12cbd784fba06136f299e3db477c18e3c3743624b95c60a8759031",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "295186",
+            "question_id": "73798",
+            "option_text": "tidak, A dan D sama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "295188",
+            "question_id": "73798",
+            "option_text": "cukup hanya jika semua jawaban ya",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "295190",
+            "question_id": "73798",
+            "option_text": "cukup; A ya-ya, B ya-tidak, C tidak-ya, D tidak-tidak",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "295192",
+            "question_id": "73798",
+            "option_text": "tidak, dua tes selalu hanya dua hasil",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "73798",
+            "subject_id": "48",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "logika-dan-berpikir-kritis",
+            "subject_name": "Logika dan Berpikir Kritis",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Empat kartu tersembunyi A/B/C/D ingin dibedakan. Tes X memberi ya untuk A/B; Y untuk A/C; Z untuk A/B/D, selain yang disebut hasilnya tidak. Pilih dua tes yang hasil gabungannya selalu cukup membedakan keempat kartu.",
+      "new_options": [
+        "X dan Z saja",
+        "Y dan Z saja",
+        "X dan Y saja",
+        "Semua pasangan tes cukup"
+      ],
+      "new_explanation": "X-Y memberi A ya-ya, B ya-tidak, C tidak-ya, D tidak-tidak. X-Z memberi A dan B hasil sama; Y-Z memberi B dan D hasil sama. Hanya X-Y membedakan semua.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural goal and constraints, systematic evidence, decomposition, reversible operations, enumeration, optimization and invariants; ID and tier preserved."
+    }
+  ],
+  "alias_sources": []
+}

@@ -17,17 +17,15 @@
     "B": 25,
     "C": 25
   },
-  "gambar": {
-    "jumlah_aset_png": 1,
-    "butir": [
-      18,
-      37,
-      80
-    ],
-    "sumber": "Satu diagram SVG baru dirender menjadi PNG dan diperiksa visual."
-  },
+  "gambar": [
+    "04-lokasi-biji.png",
+    "revisi-sains3-tumbuhan-024-v1.png",
+    "04-lokasi-biji.png",
+    "04-lokasi-biji.png",
+    "revisi-sains3-tumbuhan-091-v2.png"
+  ],
   "review_status": "Kurasi penulis selesai; audit silang pengelola utama dicatat terpisah.",
-  "sha256_csv": "14884d10280c08c2a6b4cc42ebe4fb265166821f1bb9d3ee39b272694c717a22",
+  "sha256_csv": "a8d8840f5c2c29e7ea1da83792b0b555ee1494b06aec7e39d7291c49828a4581",
   "model_checks": 39,
   "model_questions": 39,
   "batas_model": "39 aspek terbatas; tidak menggantikan pembacaan semantik. Nomor 92 kualitatif manual.",
@@ -46,5 +44,15 @@
     }
   ],
   "semantic_review": "Dua pembacaan lengkap 100 stimulus-kunci-bahasan; seluruh 100 setopsi pada putaranpertama,70 setopsisedang-sulit dibacaulangpada putaranakhir.",
-  "cross_revision": "96/99 diganti substantif,100 pengecoh diperbaiki;39 aspek model lulus sesudah revisi. Pemeriksaan semantik tetap terpisah."
+  "cross_revision": "96/99 diganti substantif,100 pengecoh diperbaiki;39 aspek model lulus sesudah revisi. Pemeriksaan semantik tetap terpisah.",
+  "original_image_references": {
+    "jumlah_aset_png": 1,
+    "butir": [
+      18,
+      37,
+      80
+    ],
+    "sumber": "Satu diagram SVG baru dirender menjadi PNG dan diperiksa visual."
+  },
+  "latest_revision": "REVISION-LANGUAGE-20261204-300.json"
 }

@@ -1,0 +1,50 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "cb1d5f840a2c49a89449f307828b1cf03e5c00a1578f2f01d10a65fc1d7da91b",
+  "questions_read": 100,
+  "questions_reauthored": 69,
+  "questions_retained": 31,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "aada6c6d5f95dd36a60734c7bf37b22ed4c246cb9b7067f14869979d24c78ead",
+  "findings": "All100 source and final items individually read. 69 revised,31 retained. Local not angka 1–7 do–si within same octave, 0 rest, separated dot holds previous sounding note one beat (not staff augmentation dot), each symbol duration when needed. Basic questions natural reading or writing contexts instead of repetitive explicit-answer stems. #47 actual ambiguous original (changing either first to3 or third to1 made equal); revised only third can change, first fixed. #51 clarify one re and one fa onset so repeated re not alternative; #55 narrow multiple conditions; #67 combined note count, durations and rest placement. #63/81 explicit choice of valid arrangements instead of false global uniqueness. #64/76/82/86/88/90/93/97/98/100 clarify local dot convention, #71/72/83 full rounds, #70 separate short notes, #93 last sounding note. Fixed missing punctuation spacing across source where needed. Eight original diagram strips and grids visually read; no copied songs or lyrics. 300 shared additional source rows SD4/5/6/SMP7/8, not extra unique IDs.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      1,
+      11,
+      25,
+      29,
+      44,
+      65,
+      76,
+      95
+    ],
+    "new_source_count": 8,
+    "retained_media_sha256": "5bf38718f2fe17e3b281ca7e80cdf9f8d83ab719257013a36c66be5593d9ff4c",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "7ed9b2eed79367243aeb9b252621b05c6dc2a2cf32cc12b775c2dadb6ca6c1c8",
+    "media_native_sha256": "9b7e7221a125d615aaface43d5a6940337193ddd363890862f6dd394cc831c96",
+    "media_design_sha256": "9d3685388254ba3804317f6210a6d5725ce0387a8cbb7ce548b6994b3958a425",
+    "visual_review": "8 original number notation timelines with visibly separate hold dots, rest zeros and numbered positions. Compared cells to every prompt and key; native pixels identical. No actual acoustic test.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/seni-musik.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+    "guide_read": "Original RESEARCH and 2025 BSKAP guide previously read 6 Dec2026 lines817–840,853–865 Fase B p25–26, duration/short-long, melodic and rhythmic patterns and pitch. Local semester1 unit2; not angka and separated dot are specifically defined local representation, not claim universal system or staff notation. Shared SD3/4/5/6/SMP7/8 foundational material not full coverage of higher grade curriculum. Practical performance still needs practice; no copied melody or lyrics."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 recognition and reading,30 comparing duration and sequence,40 notation transformation, onset/hold/overlap, constraints and finite patterns",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs,300 extra shared source rows, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration or practical music performance assessment."
+  ]
+}

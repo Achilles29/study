@@ -1,0 +1,55 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "3d727d7b9fda697216ca4a65939ff390012dae6702613513d0f08ae5ebd3a3ee",
+  "questions_read": 100,
+  "questions_reauthored": 69,
+  "questions_retained": 31,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "87728dd2eb845d9336c6bede28049afb30179ddf95e8ff240310af06f3a64931",
+  "findings": "All 100 original prompts, options, keys and explanations read individually. 31 valid items retained;69 revised for natural phrasing, corrected typos in #14/#24/#45, accessible learning, age-appropriate safety, fairness, consent, evidence and timing. #3/#13/#32/#45/#61/#78/#93 link fictional seating to learning needs rather than geometry alone; #73 uses generic suggestion without identifying an individual. Four new illustrations and eight original refs checked.",
+  "images": {
+    "source_image_references": 8,
+    "kept_numbers": [
+      3,
+      13,
+      32,
+      45,
+      61,
+      73,
+      78,
+      93
+    ],
+    "new_numbers": [
+      68,
+      70,
+      83,
+      95
+    ],
+    "new_source_count": 4,
+    "retained_media_sha256": "7b2ce6d912f6db3c23b8fecdd54c10cab712f3b37cf26b5246606e41a2245730",
+    "media_source_sha256": "ec6a3f67bf6c97b59c1a717d3ef9dc9b74cec0bc1fa7195f7d91073b9a65c37b",
+    "media_native_sha256": "6c66a5cc8385c5e5af6167890e17a6b0396de1bc3fa515e429d7efab10d7e690",
+    "media_design_sha256": "ca0a245747c59e61ae971e41ece82724027ab30d9e3972ce16c9dda3dc9dbdff",
+    "visual_review": "Original fictional six-seat teaching illustration viewed; four new illustrations viewed on contact sheet: loan record, candidate activities, print size, version and format. Source and native pixels identical. All old refs kept.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/pendidikan-pancasila.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33626/1/2.%20Final%20Panduan%20Mata%20Pelajaran%20Pendidikan%20Pancasila_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Earlier stage25 Panduan Pendidikan Pancasila2025 lines240–244,1666–1700,1769–1800: Fase A Fase A familiar rules and responsibility; Fase B explicit school rights/duties. Local semester1 unit04 is introductory enrichment; original unit RESEARCH.md records UNICEF and guide printed pages11,33–35. Respectful support, learning, participation and safety.. Earlier official June2026 clarification only religious CP changes. Local sequence not national chapter mandate."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct rights, care, safety and participation;30 purpose, evidence, access and consent;40 multiple constraints, scheduling, finite allocation, fair opportunity and evidence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 69 revised and 31 retained without version change. No new questions.",
+    "Eight original fictional seating references kept; four new illustrations. No original files removed.",
+    "School learning and protection are rights, not rewards. Age-appropriate safe duties and adult support. Local enrichment, not a national grade2 requirement for all Fase B.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "15f75bdbd0a50389fef9800492801356cf3c8d357b451445bad859b798d2054e",
+  "questions_read": 100,
+  "questions_reauthored": 33,
+  "questions_retained": 67,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "410f271580eec56b1148647a9bdeda7a7bd9cc7b76ff05fa4d907f6fc4889b24",
+  "findings": "Read all100 original prompts, options, keys and explanations. 67 confirmed and retained,33 revised. Improve natural context and plausible wrong choices, strengthen scheduling, set constraints, ordering, minimum changes, model stage routes and clear timing. #80 previous ambiguous readiness replaced explicit end and start. #77 visually read directed graph used in new two-route comparison. Shared first60 IDs SD5/6 and SMP7/8,240 aliases. No real venue safety guarantee or practical assessment claim.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      77
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "49131722405c2e76c07297e53b9c24d9235fb7e159e170ea6fb9d65fc026768a",
+    "visual_review": "Directed route chart visually read and native/source matched.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/seni-tari.md",
+    "source": "Local Fase B semester2 topic3 and RESEARCH; Kemdikdasmen Fase B dance guide and teacher book. Fictional routes and schedules, no legal or physical safety claim.",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/33632/1/21.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Tari_12_09_2025_Revisi%203.pdf#page=32",
+      "https://repositori.kemendikdasmen.go.id/35931/"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 performance basics,30 applied coordination and evidence,40 bounded schedules, constrained ordering, route and selection",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs with 240 aliases across four packets.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

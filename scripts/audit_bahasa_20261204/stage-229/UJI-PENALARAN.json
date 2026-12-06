@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "70fc6bcc4a9170cfb3884972abd7d82fa0682284eecf58862e6e886cf1ec4d7b",
+  "scope": "Separate semantic rereading of all40 difficult items; attribute filters, fictional identities and same-state evidence, pronoun references, behavior versus appearance, counters, ordering, color and count transitions, illustrated facts and limited inference. Manual reasoned checks, not empirical Olympiad calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 34962,
+      "key": "B",
+      "answer": "A",
+      "reason": "Image: A long ears/white fur/short tail, B gray, C short ears, D long tail. All three predicates only A."
+    },
+    {
+      "number": 62,
+      "id": 34964,
+      "key": "D",
+      "answer": "the child with short hair and a red bag",
+      "reason": "Short hair matches Lina,Rafi; red bag matches Lina,Nala. Intersection Lina; each single feature insufficient."
+    },
+    {
+      "number": 63,
+      "id": 34966,
+      "key": "A",
+      "answer": "a red collar is new; fur and tail colours stay the same",
+      "reason": "Old (white,black,no collar) to new (white,black,red collar). Only third field changes."
+    },
+    {
+      "number": 64,
+      "id": 34968,
+      "key": "A",
+      "answer": "Milo membantah aturan 1; Luma membantah aturan 2",
+      "reason": "In fictional world wings(Milo)=true, flies=false contradicts wings⇒flies. Luma no wings but flies contradicts no wings⇒not flies."
+    },
+    {
+      "number": 65,
+      "id": 34970,
+      "key": "D",
+      "answer": "red",
+      "reason": "White Piko cannot red or blue =>green. Black Momo=blue. Distinct three colors leave red for Tutu."
+    },
+    {
+      "number": 66,
+      "id": 34972,
+      "key": "D",
+      "answer": "My hat is blue. Nala's scarf is yellow.",
+      "reason": "Nala's my scarf yellow; your hat blue refers recipient Rafi. Rafi reporting my hat, Nala's scarf."
+    },
+    {
+      "number": 67,
+      "id": 34974,
+      "key": "B",
+      "answer": "ears: white→black; paws: black→white",
+      "reason": "Source tuple ears black,paws white,body grey; draft white,black,grey. Exactly first two fields correction."
+    },
+    {
+      "number": 68,
+      "id": 34976,
+      "key": "B",
+      "answer": "Ari",
+      "reason": "Round glasses filters Ari,Beni, then not short eliminates Beni. Candra no glasses fails first."
+    },
+    {
+      "number": 69,
+      "id": 34978,
+      "key": "C",
+      "answer": "quiet while reading → answers the teacher → talks with friends",
+      "reason": "Answer explicitly after reading; break starts after answer; talk during break. Quiet only reading state."
+    },
+    {
+      "number": 70,
+      "id": 34980,
+      "key": "C",
+      "answer": "large→small; long tail→short tail",
+      "reason": "Requested target small white short ears short tail. Draft large white short ears long tail. Correct size and tail only."
+    },
+    {
+      "number": 71,
+      "id": 34982,
+      "key": "B",
+      "answer": "pertahankan contoh sabar Lia; contoh membantu milik Sari; sifat Dito belum cukup didukung",
+      "reason": "Lia waiting verified; Sari gives paper not Dito. Holding own paper isn't evidence of helping or not helping generally."
+    },
+    {
+      "number": 72,
+      "id": 34984,
+      "key": "C",
+      "answer": "catatan perancang memastikan A dan B menggambarkan tokoh yang sama tanpa perubahan ciri",
+      "reason": "Combining observations requires same fictional design state. Shared background/clothes/print size doesn't ensure identity or unchanged attributes."
+    },
+    {
+      "number": 73,
+      "id": 34986,
+      "key": "B",
+      "answer": "P dan Q dapat cocok sendiri, tetapi tidak dapat bersama-sama memenuhi R",
+      "reason": "Left spot and right spot possible together if no count bound; exact one excludes their conjunction, not each separately."
+    },
+    {
+      "number": 74,
+      "id": 34988,
+      "key": "B",
+      "answer": "naskah cerita menyatakan Nia adalah nama panggilan Rani",
+      "reason": "Direct fictional name mapping identity, identical appearance not sufficient to establish identity."
+    },
+    {
+      "number": 75,
+      "id": 34990,
+      "key": "C",
+      "answer": "red body, yellow wings, blue tail",
+      "reason": "Initial red/body blue/wings yellow/tail; exchange latter two, keep red body."
+    },
+    {
+      "number": 76,
+      "id": 34992,
+      "key": "C",
+      "answer": "Lina: long hair, no glasses; Rina: short hair, glasses",
+      "reason": "Long hair Lina and short Rina; wears glasses Rina, Lina does not. Four facts preserved."
+    },
+    {
+      "number": 77,
+      "id": 34994,
+      "key": "D",
+      "answer": "Tutu; warna bulunya belum diberikan",
+      "reason": "Cats Momo,Tutu; large excluded Momo, only small Tutu. No color provided."
+    },
+    {
+      "number": 78,
+      "id": 34996,
+      "key": "B",
+      "answer": "a donkey with long ears that is not a rabbit",
+      "reason": "Universal claim long ears⇒rabbit contradicted by long ears nonrabbit donkey. More rabbit examples don't refute."
+    },
+    {
+      "number": 79,
+      "id": 34998,
+      "key": "C",
+      "answer": "dua bagian; eye colour unknown tetap sah",
+      "reason": "Hat red→blue; glasses same round present. Thus stays red/removed both wrong; eye color still unknown."
+    },
+    {
+      "number": 80,
+      "id": 35000,
+      "key": "C",
+      "answer": "two red, three blue; five spots in all",
+      "reason": "4 red2 blue→2 red4 blue recolor→2 red3 blue removing one blue; total5."
+    },
+    {
+      "number": 81,
+      "id": 35002,
+      "key": "D",
+      "answer": "Does the person wear glasses?",
+      "reason": "Illustrated A/C short hair survive. No glasses selects A, C has glasses. Other queries either remove both or select C."
+    },
+    {
+      "number": 82,
+      "id": 35004,
+      "key": "A",
+      "answer": "P cocok; kalung merah tidak membatalkan dua ciri yang diminta",
+      "reason": "Positive white body and black ears matches P; no statement against collar. Q/R fail one criterion."
+    },
+    {
+      "number": 83,
+      "id": 35006,
+      "key": "C",
+      "answer": "R",
+      "reason": "Required actor Beni, today, helping. R lent ruler meets all; P yesterday, Q Rafi, S hat not behavior."
+    },
+    {
+      "number": 84,
+      "id": 35008,
+      "key": "C",
+      "answer": "A has two; B has the most.",
+      "reason": "Counts1,2,3 unique and C<A<B; hence C1 A2 B3."
+    },
+    {
+      "number": 85,
+      "id": 35010,
+      "key": "B",
+      "answer": "short hair milik Rafi; long ears dan grey fur milik mainan kelincinya",
+      "reason": "He refers boy Rafi. His toy rabbit introduces a different entity, it refers rabbit. Possessive does not transfer attributes."
+    },
+    {
+      "number": 86,
+      "id": 35012,
+      "key": "D",
+      "answer": "S",
+      "reason": "Target difference exactly ear shape: P(red,long,round), S(red,long,pointed); Q changes tail,R body."
+    },
+    {
+      "number": 87,
+      "id": 35014,
+      "key": "D",
+      "answer": "warna ears dan paws teramati; warna body masih dugaan",
+      "reason": "Visible ears black and paws white, covered body no color evidence; no generalization to covered region."
+    },
+    {
+      "number": 88,
+      "id": 35016,
+      "key": "C",
+      "answer": "A→B: hat added; B→C: hair becomes short",
+      "reason": "A(long,no hat) to B(long,green hat) adds hat; B to C(short,green hat) changes hair only."
+    },
+    {
+      "number": 89,
+      "id": 35018,
+      "key": "C",
+      "answer": "green wings, green tail, green body",
+      "reason": "Tail copies body's green first; wings copy current tail green second; unchanged body green."
+    },
+    {
+      "number": 90,
+      "id": 35020,
+      "key": "D",
+      "answer": "Nala–Rafi–Dito–Lina",
+      "reason": "Inequalities Nala<Rafi, Rafi<Dito, Dito<Lina; all four ordered uniquely."
+    },
+    {
+      "number": 91,
+      "id": 35022,
+      "key": "A",
+      "answer": "Kuki; brown; short; not given",
+      "reason": "Text supplies name Kuki, brown fur, short tail; food field not mentioned."
+    },
+    {
+      "number": 92,
+      "id": 35024,
+      "key": "D",
+      "answer": "Has it got a red beak and yellow wings?",
+      "reason": "Image Q red/yellow; P red/blue; S black/yellow; R black/blue. Conjunction distinguishes Q only."
+    },
+    {
+      "number": 93,
+      "id": 35026,
+      "key": "D",
+      "answer": "P, karena menyambut murid baru ialah tindakan Sari",
+      "reason": "Actor Sari welcomes new pupil (direct friendly behavior); Tia action unrelated to Sari, coat color no evidence."
+    },
+    {
+      "number": 94,
+      "id": 35028,
+      "key": "A",
+      "answer": "two cats with white tails; one dog with a black tail; one dog with a white tail",
+      "reason": "Start cats white-tail3, dogs black-tail2. Remove one each =>2,1. Add dog white-tail1 =>total4."
+    },
+    {
+      "number": 95,
+      "id": 35030,
+      "key": "C",
+      "answer": "P dan Q berbeda pada telinga; R membahas ekor",
+      "reason": "Same fictional state and same ears mutually exclusive long/short by stipulated rule. R tail doesn't resolve."
+    },
+    {
+      "number": 96,
+      "id": 35032,
+      "key": "B",
+      "answer": "A gagal pada kalung; B gagal pada ekor; C memenuhi keduanya",
+      "reason": "Red collar rejects A blue; not short tail rejects B; C red,long meets both."
+    },
+    {
+      "number": 97,
+      "id": 35034,
+      "key": "A",
+      "answer": "hair dari Q dan hat dari P",
+      "reason": "Source long hair yellow hat. Q long correct but blue wrong; P yellow correct but short wrong."
+    },
+    {
+      "number": 98,
+      "id": 35036,
+      "key": "A",
+      "answer": "three with only a hat; two with neither",
+      "reason": "Hat only=6−3=3; union=6+5−3=8; neither10−8=2."
+    },
+    {
+      "number": 99,
+      "id": 35038,
+      "key": "D",
+      "answer": "blue wings, blue tail, white body",
+      "reason": "Must nonred wings, same tail as wings, white body. Three other alternatives each fail one distinct constraint."
+    },
+    {
+      "number": 100,
+      "id": 35040,
+      "key": "D",
+      "answer": "Add a blue hat; keep the short hair and round glasses.",
+      "reason": "Target change no hat→blue hat, retain short hair and round glasses. All other options change preserved fields or omit target."
+    }
+  ]
+}

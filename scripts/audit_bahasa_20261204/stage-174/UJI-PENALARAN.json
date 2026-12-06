@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: paper truth conditions, paired comparisons, evidence boundaries and arithmetic",
+  "plan_sha256": "3d623312a76431957b15fd5150ed6b4f9cfa099f43cee49ebea882fa509fc5c9",
+  "checks": [
+    {
+      "number": 61,
+      "id": 61362,
+      "key": "C",
+      "answer": "Bintang tanpa bingkai",
+      "reason": "Paper AND vs OR differ exactly with one attribute; other options same."
+    },
+    {
+      "number": 62,
+      "id": 61364,
+      "key": "A",
+      "answer": "Kartu merah bergambar bintang",
+      "reason": "Exact-one and at-least-one differ only when both attributes present."
+    },
+    {
+      "number": 63,
+      "id": 61366,
+      "key": "C",
+      "answer": "Aturan B",
+      "reason": "Nonleaf framed card, A predicts no check, B yes."
+    },
+    {
+      "number": 64,
+      "id": 61368,
+      "key": "D",
+      "answer": "Biru-bintang",
+      "reason": "Remaining paper criteria star vs red-and-star; blue star distinguishes."
+    },
+    {
+      "number": 65,
+      "id": 61370,
+      "key": "C",
+      "answer": "4 dan 2 kata",
+      "reason": "Hold text color within each comparison; table C−A and D−B."
+    },
+    {
+      "number": 66,
+      "id": 61372,
+      "key": "C",
+      "answer": "3: ukuran huruf, warna teks, jumlah kata",
+      "reason": "Four differences, target font type excluded."
+    },
+    {
+      "number": 67,
+      "id": 61374,
+      "key": "B",
+      "answer": "P dan R, masing-masing 4 petak",
+      "reason": "P and R tie for largest static length change."
+    },
+    {
+      "number": 68,
+      "id": 61376,
+      "key": "C",
+      "answer": "Tidak ada kotak kosong pada keadaan awal.",
+      "reason": "Rule only applies if empty printed box exists, none at start."
+    },
+    {
+      "number": 69,
+      "id": 61378,
+      "key": "B",
+      "answer": "Ini satu contoh yang membantah klaim selalu.",
+      "reason": "One contrary observation rejects universal claim; does not establish reverse universal."
+    },
+    {
+      "number": 70,
+      "id": 61380,
+      "key": "B",
+      "answer": "hujan dapat menyebabkan keduanya muncul bersama",
+      "reason": "Shared common rain may explain both observed umbrella use and wet street, not causal direction."
+    },
+    {
+      "number": 71,
+      "id": 61382,
+      "key": "A",
+      "answer": "Jumlah awal berbeda sehingga banyak gambar selesai dan sisa perlu dibedakan.",
+      "reason": "Counts completed3 vs6, remaining1 vs2, initial4 vs8; criteria and baseline differ."
+    },
+    {
+      "number": 72,
+      "id": 61384,
+      "key": "B",
+      "answer": "Perubahan keterlihatan judul berkaitan dengan hasil dalam catatan ini, bukan aturan semua gambar.",
+      "reason": "Only visibility differs in described pair and observation changes; no universal guarantee."
+    },
+    {
+      "number": 73,
+      "id": 61386,
+      "key": "B",
+      "answer": "Lihat apakah judul pada gambar asal jelas atau kabur.",
+      "reason": "Two hypotheses predict different source image states, both predict blurry copy."
+    },
+    {
+      "number": 74,
+      "id": 61388,
+      "key": "B",
+      "answer": "2",
+      "reason": "[(3, 5), (3, 6)]"
+    },
+    {
+      "number": 75,
+      "id": 61390,
+      "key": "D",
+      "answer": "1 petak",
+      "reason": "Static printed segments6 and5; difference1."
+    },
+    {
+      "number": 76,
+      "id": 61392,
+      "key": "A",
+      "answer": "P sisa 0, Q sisa 5; hasil diperiksa lebih banyak tidak selalu berarti sisa lebih sedikit.",
+      "reason": "Remaining0 vs5 despite Q completing more."
+    },
+    {
+      "number": 77,
+      "id": 61394,
+      "key": "C",
+      "answer": "Hasil lain menunjukkan variasi dan mungkin mengubah gambaran perbandingan.",
+      "reason": "B highest7 vs6, but B lowest3 vs4; maxima omit variation."
+    },
+    {
+      "number": 78,
+      "id": 61396,
+      "key": "A",
+      "answer": "A dan C",
+      "reason": "[('A', 'C')]"
+    },
+    {
+      "number": 79,
+      "id": 61398,
+      "key": "B",
+      "answer": "Huruf kecil-hitam",
+      "reason": "{('kecil', 'hitam')}"
+    },
+    {
+      "number": 80,
+      "id": 61400,
+      "key": "D",
+      "answer": "Pengaruh masing-masing unsur secara terpisah.",
+      "reason": "Two changes confounded, observed difference does not isolate respective effect."
+    },
+    {
+      "number": 81,
+      "id": 61402,
+      "key": "D",
+      "answer": "Tambah dua setiap langkah",
+      "reason": "Two additions of2 from3 give7; addition1 gives5."
+    },
+    {
+      "number": 82,
+      "id": 61404,
+      "key": "B",
+      "answer": "Semua contoh memiliki kedua ciri bersama atau tidak keduanya, sehingga dua aturan memprediksi sama.",
+      "reason": "All observed examples red==star, cannot distinguish paper rules."
+    },
+    {
+      "number": 83,
+      "id": 61406,
+      "key": "D",
+      "answer": "Aturan A",
+      "reason": "A red criterion passes both red1 and red2; B number1 fails red2."
+    },
+    {
+      "number": 84,
+      "id": 61408,
+      "key": "C",
+      "answer": "P bertambah 6, Q bertambah 4. Pertambahan P lebih besar.",
+      "reason": "Static lengths change6 and4; end11 larger but change less."
+    },
+    {
+      "number": 85,
+      "id": 61410,
+      "key": "B",
+      "answer": "Isi judul dan kriteria pengamatan",
+      "reason": "Text content and criterion fixed; color differs intentionally; outcome not predetermined."
+    },
+    {
+      "number": 86,
+      "id": 61412,
+      "key": "D",
+      "answer": "Centang hanya jika bintang dan bingkai bersama.",
+      "reason": "Observed paper truth table complete AND."
+    },
+    {
+      "number": 87,
+      "id": 61414,
+      "key": "D",
+      "answer": "Centang bila tepat satu dari merah dan bintang dimiliki.",
+      "reason": "Paper truth table exact-one (not inclusive OR)."
+    },
+    {
+      "number": 88,
+      "id": 61416,
+      "key": "A",
+      "answer": "Kegiatan seni membuat anak membawa kedua jenis alat lebih banyak.",
+      "reason": "Fictional art day common cause of drawing books and crayons, not direct causation."
+    },
+    {
+      "number": 89,
+      "id": 61418,
+      "key": "C",
+      "answer": "A dan B",
+      "reason": "Given A/B differ only text color; C/D differ size, cross-pairs unspecified."
+    },
+    {
+      "number": 90,
+      "id": 61420,
+      "key": "C",
+      "answer": "Huruf kecil, hitam, dengan bingkai.",
+      "reason": "Only size differs vs A."
+    },
+    {
+      "number": 91,
+      "id": 61422,
+      "key": "B",
+      "answer": "7 petak; kurangi catatan 2 petak.",
+      "reason": "Line spans 7 intervals; written9 overstates2."
+    },
+    {
+      "number": 92,
+      "id": 61424,
+      "key": "C",
+      "answer": "Kata hanya pada dugaan pertama terbantahkan; contoh cocok dengan dugaan kedua.",
+      "reason": "Flower with no star got sticker, directly contradicts only-star."
+    },
+    {
+      "number": 93,
+      "id": 61426,
+      "key": "D",
+      "answer": "Ukuran huruf dan kejernihan gambar berubah bersama.",
+      "reason": "Large clear vs small blurry confounds two attributes."
+    },
+    {
+      "number": 94,
+      "id": 61428,
+      "key": "D",
+      "answer": "Periksa angka asli dan satuan, lalu gunakan satuan yang sebanding.",
+      "reason": "Different/misread units need correction before comparing values."
+    },
+    {
+      "number": 95,
+      "id": 61430,
+      "key": "A",
+      "answer": "Kedua prediksi masuk kategori ada bintang walaupun jumlah berbeda.",
+      "reason": "Coarse presence category maps both positive counts to same label."
+    },
+    {
+      "number": 96,
+      "id": 61432,
+      "key": "B",
+      "answer": "7 dan 11 petak",
+      "reason": "Sum independent static bar lengths."
+    },
+    {
+      "number": 97,
+      "id": 61434,
+      "key": "C",
+      "answer": "Apakah kondisi benar-benar sama, catatan benar, dan aturan diterapkan konsisten.",
+      "reason": "Contradictory results under purported identical paper conditions require review, cause unknown."
+    },
+    {
+      "number": 98,
+      "id": 61436,
+      "key": "B",
+      "answer": "Hasil akhir sama belum menunjukkan besarnya perubahan atau pengaruh latihan.",
+      "reason": "Initial results and task difficulty unrecorded; final equality cannot establish change or cause."
+    },
+    {
+      "number": 99,
+      "id": 61438,
+      "key": "D",
+      "answer": "urutan waktu sudah tercatat, tetapi tiga penjelasan belum dipisahkan",
+      "reason": "Temporal order only supports sequence; multiple causal hypotheses remain."
+    },
+    {
+      "number": 100,
+      "id": 61440,
+      "key": "A",
+      "answer": "Jumlah titik pada gambar keempat",
+      "reason": "Predictions first3 equal; fourth different, useful distinguishing observation."
+    }
+  ]
+}

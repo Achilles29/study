@@ -1,0 +1,411 @@
+{
+  "status": "passed technical verification; subjective listening still required",
+  "episodeDuration": 43.46,
+  "shots": 9,
+  "wordCues": 76,
+  "providerPreserved": true,
+  "voiceIdentities": {
+    "bima": "id-ID-ArdiNeural",
+    "nara": "id-ID-GadisNeural",
+    "pijar": "id-ID-GadisNeural"
+  },
+  "pitchChanged": false,
+  "interiorSilenceCuts": 0,
+  "processing": "Native synthesis; only outer-edge trim, two-pass loudness normalization, and retained scheduled gaps. No pitch shift, time stretch, or interior edits.",
+  "timingValidation": "Contiguous shot starts; voice offsets and durations match WAV lengths; 30 Hz envelopes; word cues bounded by their own audio; reading/thinking holds 0.40–0.70 s.",
+  "asrMethod": "Existing local faster-whisper small, CPU int8, Indonesian, no initial prompt, no VAD; each full-episode line and complete A/B samples transcribed independently.",
+  "numberChecks": [
+    {
+      "id": "sample-a",
+      "expectedNumbers": [
+        "50",
+        "20",
+        "10",
+        "40"
+      ],
+      "asrNumbers": [
+        "50",
+        "20",
+        "10",
+        "40"
+      ],
+      "pass": true
+    },
+    {
+      "id": "sample-b",
+      "expectedNumbers": [
+        "50",
+        "20",
+        "10",
+        "40"
+      ],
+      "asrNumbers": [
+        "50",
+        "20",
+        "10",
+        "40"
+      ],
+      "pass": true
+    },
+    {
+      "id": "shot-1",
+      "expectedNumbers": [
+        "50",
+        "20",
+        "70"
+      ],
+      "asrNumbers": [
+        "50",
+        "20",
+        "70"
+      ],
+      "pass": true
+    },
+    {
+      "id": "shot-2",
+      "expectedNumbers": [
+        "20"
+      ],
+      "asrNumbers": [
+        "20"
+      ],
+      "pass": true
+    },
+    {
+      "id": "shot-3",
+      "expectedNumbers": [
+        "100"
+      ],
+      "asrNumbers": [
+        "100"
+      ],
+      "pass": true
+    },
+    {
+      "id": "shot-4",
+      "expectedNumbers": [
+        "50"
+      ],
+      "asrNumbers": [
+        "50"
+      ],
+      "pass": true
+    },
+    {
+      "id": "shot-5",
+      "expectedNumbers": [
+        "20",
+        "50",
+        "10"
+      ],
+      "asrNumbers": [
+        "20",
+        "50",
+        "10"
+      ],
+      "pass": true
+    },
+    {
+      "id": "shot-6",
+      "expectedNumbers": [
+        "40"
+      ],
+      "asrNumbers": [
+        "40"
+      ],
+      "pass": true
+    },
+    {
+      "id": "shot-7",
+      "expectedNumbers": [
+        "60",
+        "60"
+      ],
+      "asrNumbers": [
+        "60",
+        "60"
+      ],
+      "pass": true
+    },
+    {
+      "id": "shot-8",
+      "expectedNumbers": [
+        "2"
+      ],
+      "asrNumbers": [
+        "2"
+      ],
+      "pass": true
+    },
+    {
+      "id": "shot-9",
+      "expectedNumbers": [],
+      "asrNumbers": [],
+      "pass": true
+    }
+  ],
+  "asrNotes": [
+    "Both unchanged A/B samples retain 50 thousand, 20 percent, 10 thousand and 40 thousand in order; their existing ASR is reused.",
+    "All episode numeric statements are preserved in ASR, including 100 thousand and savings of 60 thousand / 60 percent.",
+    "ASR spelling and punctuation variations are not by themselves proven audio defects; the full independent transcripts are recorded in voice-asr-episode.json.",
+    "The visible subtitle remains the official Project Pintar spelling; spokenText uses Projek Pintar."
+  ],
+  "subjectiveListening": {
+    "performedByAgent": false,
+    "reason": "The agent has no direct audio-listening/perception capability in this session; it inspected ASR and measured audio signals.",
+    "userPreference": "User explicitly selected B after comparing the samples.",
+    "remainingReview": "The agent has not performed a direct listening review of the full episode."
+  },
+  "selection": {
+    "take": "B",
+    "source": "explicit user preference",
+    "userQuote": "saya prefer B yang lebih natural",
+    "nativeRates": {
+      "bima": "+3%",
+      "nara": "+2%",
+      "pijar": "+2%"
+    },
+    "previousProvisionalRecommendationOverridden": true,
+    "provider": "Microsoft Edge consumer TTS",
+    "spokenPunctuationChanges": [
+      "shot-2 joins the address and question with commas",
+      "shot-4 joins the follow-up question with a comma"
+    ],
+    "subtitleChanges": false,
+    "wordTokensChanged": false,
+    "pitchChanged": false,
+    "interiorSilenceCuts": 0,
+    "readingHoldNote": "Raw staging preserves its original holds. The parent enrichment step owns the additional 0.6 second hold after shot-6.",
+    "sourceStagingSha256": "b35795784c969ed4f15a5de0ba33ff8d519b285d1367ee6ef9791710a6d142df"
+  },
+  "assets": [
+    {
+      "file": "assets/audio/conversation-v4-bima-001137a78b15.wav",
+      "sha256": "dddb6a941d72d5293daadffd96f1c2ef95e2f230f122fa0aafb62326ed112b9d",
+      "bytes": 105678,
+      "duration": 2.2,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.59033203125,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.0,
+      "truePeakDbTP": -4.58
+    },
+    {
+      "file": "assets/audio/conversation-v4-bima-15edaa9756ab.wav",
+      "sha256": "38f3fbb9653a2faaccff2a45a95c8f0a8f10ef95f6f2e634dd270b88f60e37cb",
+      "bytes": 112398,
+      "duration": 2.34,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.52569580078125,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.0,
+      "truePeakDbTP": -5.59
+    },
+    {
+      "file": "assets/audio/conversation-v4-bima-668b13016af2.wav",
+      "sha256": "8ef82107deffc94edebbeeee819035d2248207216c9982bec22f395c051a3458",
+      "bytes": 146478,
+      "duration": 3.05,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.55706787109375,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.0,
+      "truePeakDbTP": -5.06
+    },
+    {
+      "file": "assets/audio/conversation-v4-bima-71b57793df38.wav",
+      "sha256": "b962e900b242b40cb47de691ffc1899e1f43e4c7e32c3bca533ac454f50c52b1",
+      "bytes": 208398,
+      "duration": 4.34,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.62176513671875,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.0,
+      "truePeakDbTP": -4.08
+    },
+    {
+      "file": "assets/audio/conversation-v4-bima-71ecd44afe6b.wav",
+      "sha256": "6fedfe6dea937224da384ca8e2e3f12a2fc7641fdd3c4ef444d53b92a8a3b2ce",
+      "bytes": 146958,
+      "duration": 3.06,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.634521484375,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.0,
+      "truePeakDbTP": -3.92
+    },
+    {
+      "file": "assets/audio/conversation-v4-bima-7fe1904416d8.wav",
+      "sha256": "11e7c94cdc531165373378d276b43d5e9573feab7808a7fe3f01a4456439488f",
+      "bytes": 89838,
+      "duration": 1.87,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.497589111328125,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.02,
+      "truePeakDbTP": -5.97
+    },
+    {
+      "file": "assets/audio/conversation-v4-bima-8ab1d9cd037c.wav",
+      "sha256": "e953d1516920ba718d278279847c77598d5e50e3244f69b5b50db4122b549f15",
+      "bytes": 251598,
+      "duration": 5.24,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.63226318359375,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.0,
+      "truePeakDbTP": -3.98
+    },
+    {
+      "file": "assets/audio/conversation-v4-bima-c70b8e84b034.wav",
+      "sha256": "50ba5acad26b3c6047ff3c039627098a830542f4fd146bdb82e57f5cfeef9f67",
+      "bytes": 108558,
+      "duration": 2.26,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.5770263671875,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.0,
+      "truePeakDbTP": -4.75
+    },
+    {
+      "file": "assets/audio/conversation-v4-nara-0d4e77ae97d5.wav",
+      "sha256": "e0253d7516278374499395e5d2cd4988b3fe661da6a93b0dd252a49781db3390",
+      "bytes": 281358,
+      "duration": 5.86,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.73016357421875,
+      "clippedSamples": 0,
+      "loudnessLUFS": -17.99,
+      "truePeakDbTP": -2.72
+    },
+    {
+      "file": "assets/audio/conversation-v4-nara-132ae0e4ca2e.wav",
+      "sha256": "a10a174f740fbbd012e0decffcd3e2d58d8305262864f05d7725c04b8ab81209",
+      "bytes": 209358,
+      "duration": 4.36,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.64312744140625,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.0,
+      "truePeakDbTP": -3.82
+    },
+    {
+      "file": "assets/audio/conversation-v4-nara-74ca6dbb6fa7.wav",
+      "sha256": "9f2cf717fd7fbf55275a0065db8e619b6287b6b833c6ab832dcdf076277020d7",
+      "bytes": 192558,
+      "duration": 4.01,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.666748046875,
+      "clippedSamples": 0,
+      "loudnessLUFS": -17.99,
+      "truePeakDbTP": -3.47
+    },
+    {
+      "file": "assets/audio/conversation-v4-nara-d8eaade7ff97.wav",
+      "sha256": "01f9fa740d70a9427af31533dba727a8d5bfcaba8d71f90f1882b32a3764cc52",
+      "bytes": 210798,
+      "duration": 4.39,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.705047607421875,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.01,
+      "truePeakDbTP": -3.03
+    },
+    {
+      "file": "assets/audio/conversation-v4-nara-f41678bada5c.wav",
+      "sha256": "172db5165b4417c4019c0774a5286287377d3abe0f24127641711f07aa48d2fb",
+      "bytes": 168558,
+      "duration": 3.51,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.662017822265625,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.0,
+      "truePeakDbTP": -3.52
+    },
+    {
+      "file": "assets/audio/conversation-v4-pijar-cf04735922d5.wav",
+      "sha256": "868e993f448f3904985ff945f234a7e01a016ea6d5ebf2df3c964de75ebf1bd8",
+      "bytes": 175758,
+      "duration": 3.66,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.68048095703125,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.0,
+      "truePeakDbTP": -3.25
+    },
+    {
+      "file": "assets/audio/conversation-v4-pijar-d2a9a9090654.wav",
+      "sha256": "76274d05505f35e5fbaf12751334a88fa801651e6494efbb11e17cf093867b13",
+      "bytes": 279918,
+      "duration": 5.83,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.74554443359375,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.13,
+      "truePeakDbTP": -2.5
+    },
+    {
+      "file": "assets/audio/dialogue-v4-full-review-take-b.wav",
+      "sha256": "06a75060997dffe42f86ee4f31e7f22d779284beca7ba562d7ded13a33760514",
+      "bytes": 2086124,
+      "duration": 43.46,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.74554443359375,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.18,
+      "truePeakDbTP": -2.5
+    },
+    {
+      "file": "assets/audio/dialogue-v4-sample-a.wav",
+      "sha256": "610c772877a2ee1e2c080dffd9be234bb4419f15b7dceefb055c2c7655392b26",
+      "bytes": 554924,
+      "duration": 11.56,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.662017822265625,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.28,
+      "truePeakDbTP": -3.52
+    },
+    {
+      "file": "assets/audio/dialogue-v4-sample-b.wav",
+      "sha256": "1c4328256b3d1584640be4594ab83c542d795a7fa168f098d6f12346100778a6",
+      "bytes": 485804,
+      "duration": 10.12,
+      "channels": 1,
+      "sampleRate": 24000,
+      "samplePeak": 0.666748046875,
+      "clippedSamples": 0,
+      "loudnessLUFS": -18.26,
+      "truePeakDbTP": -3.47
+    },
+    {
+      "file": "assets/audio/rumah-pintar-score-conversation-v4-take-b.wav",
+      "sha256": "3d09f545a06f9d863bade92a93b46aefa4bf98058f80c57b3cbf5beaf132d9ac",
+      "bytes": 8344398,
+      "duration": 43.46,
+      "channels": 2,
+      "sampleRate": 48000,
+      "samplePeak": 0.028350830078125,
+      "clippedSamples": 0,
+      "loudnessLUFS": -40.43,
+      "truePeakDbTP": -30.95
+    }
+  ]
+}

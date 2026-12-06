@@ -1,0 +1,241 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "3de616401e234272741ca2043b2321d86f16b443d0a2518d9900a9e4a1107cec",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "All 100 originals and revisions read. Replaced device-operation, unsafe and ambiguous contexts and repetitive conditions with fictional paper models of input, rule, output, stored state, reset, chains of two models, identical vs differing states, limited evidence, assumptions and human interpretation. #11 value shown in image alone, #25 initial state shown, #90 paired columns clarified. #3/#11 diagrams refined then re-viewed. No real device operation, security mechanisms or hazardous activities.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "replaced_numbers": [],
+    "new_numbers": [
+      3,
+      7,
+      11,
+      15,
+      20,
+      25,
+      32,
+      35,
+      38,
+      41,
+      44,
+      47,
+      50,
+      53,
+      56,
+      59,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93,
+      96
+    ],
+    "new_source_count": 28,
+    "media_design_sha256": "dd4b98ca7b371f4d24a6584fec1a2e5b98572f9ae80c67f027a8d33da0839135",
+    "media_source_sha256": "a3ca6a1bbb1e8e0848b966fa7bd1ffb562a9f7428b7efec4dbd7c14ce330815f",
+    "media_native_sha256": "fd8ace8b1f5e36f7c2b0b0ab652b6ecdd5bba3166913d1dd8d8cabb28012147b",
+    "visual_review": "All 28 illustrations viewed in seven contact sheets; #3 and #11 viewed after refinement. Checked direction, state, rule/outputs, table pairings, shapes and values. Native pixel/hash and marker verified.",
+    "cards": {
+      "3": {
+        "file": "revisi-koding-mesin-003.png",
+        "answer": "kartu huruf Q",
+        "description": "input2, output Q",
+        "authored_number": 3
+      },
+      "7": {
+        "file": "revisi-koding-mesin-007.png",
+        "answer": "huruf R",
+        "description": "square R",
+        "authored_number": 7
+      },
+      "11": {
+        "file": "revisi-koding-mesin-011.png",
+        "answer": "5",
+        "description": "4+1",
+        "authored_number": 11
+      },
+      "15": {
+        "file": "revisi-koding-mesin-015.png",
+        "answer": "kartu Q",
+        "description": "star Q yields B",
+        "authored_number": 15
+      },
+      "20": {
+        "file": "revisi-koding-mesin-020.png",
+        "answer": "2",
+        "description": "rule box2",
+        "authored_number": 20
+      },
+      "25": {
+        "file": "revisi-koding-mesin-025.png",
+        "answer": "nol",
+        "description": "3 cleared to0",
+        "authored_number": 25
+      },
+      "32": {
+        "file": "revisi-koding-mesin-032.png",
+        "answer": "4, 5",
+        "description": "3+1 and3+2",
+        "authored_number": 32
+      },
+      "35": {
+        "file": "revisi-koding-mesin-035.png",
+        "answer": "kotak, bintang, lingkaran",
+        "description": "A C B",
+        "authored_number": 35
+      },
+      "38": {
+        "file": "revisi-koding-mesin-038.png",
+        "answer": "kartu R",
+        "description": "R circle gives line others square dot",
+        "authored_number": 38
+      },
+      "41": {
+        "file": "revisi-koding-mesin-041.png",
+        "answer": "keluaran C belum diketahui",
+        "description": "no C evidence",
+        "authored_number": 41
+      },
+      "44": {
+        "file": "revisi-koding-mesin-044.png",
+        "answer": "dua kartu",
+        "description": "square positions2,4",
+        "authored_number": 44
+      },
+      "47": {
+        "file": "revisi-koding-mesin-047.png",
+        "answer": "6",
+        "description": "2->3->6",
+        "authored_number": 47
+      },
+      "50": {
+        "file": "revisi-koding-mesin-050.png",
+        "answer": "3",
+        "description": "2+1+1-1",
+        "authored_number": 50
+      },
+      "53": {
+        "file": "revisi-koding-mesin-053.png",
+        "answer": "satu dan dua",
+        "description": "4 P1 Q2",
+        "authored_number": 53
+      },
+      "56": {
+        "file": "revisi-koding-mesin-056.png",
+        "answer": "3 dan 6",
+        "description": "1+2,4+2",
+        "authored_number": 56
+      },
+      "59": {
+        "file": "revisi-koding-mesin-059.png",
+        "answer": "dua kartu",
+        "description": "2 at P and S",
+        "authored_number": 59
+      },
+      "63": {
+        "file": "revisi-koding-mesin-063.png",
+        "answer": "angka 3",
+        "description": "only3 difference",
+        "authored_number": 63
+      },
+      "66": {
+        "file": "revisi-koding-mesin-066.png",
+        "answer": "kotak dan segitiga",
+        "description": "only Q square, triangle",
+        "authored_number": 66
+      },
+      "69": {
+        "file": "revisi-koding-mesin-069.png",
+        "answer": "langkah 2",
+        "description": "3+1 not5",
+        "authored_number": 69
+      },
+      "72": {
+        "file": "revisi-koding-mesin-072.png",
+        "answer": "P=1, Q=1",
+        "description": "A then B sets both1",
+        "authored_number": 72
+      },
+      "75": {
+        "file": "revisi-koding-mesin-075.png",
+        "answer": "tiga titik",
+        "description": "star A1, square B2",
+        "authored_number": 75
+      },
+      "78": {
+        "file": "revisi-koding-mesin-078.png",
+        "answer": "1",
+        "description": "2->3->4->4->0->1",
+        "authored_number": 78
+      },
+      "81": {
+        "file": "revisi-koding-mesin-081.png",
+        "answer": "rancangan Q",
+        "description": "only Q c s c s",
+        "authored_number": 81
+      },
+      "84": {
+        "file": "revisi-koding-mesin-084.png",
+        "answer": "kartu R",
+        "description": "unknown number for circle",
+        "authored_number": 84
+      },
+      "87": {
+        "file": "revisi-koding-mesin-087.png",
+        "answer": "P dan R",
+        "description": "two stars diff nums",
+        "authored_number": 87
+      },
+      "90": {
+        "file": "revisi-koding-mesin-090.png",
+        "answer": "4",
+        "description": "2 to3,3 to4",
+        "authored_number": 90
+      },
+      "93": {
+        "file": "revisi-koding-mesin-093.png",
+        "answer": "B",
+        "description": "4 to3 only B",
+        "authored_number": 93
+      },
+      "96": {
+        "file": "revisi-koding-mesin-096.png",
+        "answer": "karya Q",
+        "description": "Q count3 but wrong types",
+        "authored_number": 96
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-01-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "kemendikdasmen": "https://kodingka.kemendikdasmen.go.id/pembelajaran/",
+    "guide": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/33.%20Final%20Panduan%20Mata%20Pelajaran%20Panduan%20Mata%20Pelajaran%20Koding%20dan%20Kecerdasan%20Artifisial_12_Sep_2025_revisi%203.pdf#page=16",
+    "comparative": "https://www.csunplugged.org/en/computational-thinking/",
+    "guide_read": "Official learning lines29–53 Fase C+ elective and unplugged; guide lines374–425 computational thinking and unplugged foundations. CS Unplugged University of Canterbury lines34–39,72–83 input/output, storage, sequence, evaluation and logic as comparative concepts; all original questions and diagrams. Local Fase A enrichment."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "ordering_sha256": "d368bde5c764de752819eecb6b0c225bfa1b483d61ee487627dccdcabe515eb1",
+    "draft_tiers": "30 input/rule/output and simple state;30 sequences, comparisons, chained rules and stored state;40 multiple states, reverse inference, complete domains and evidence limits",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions only; remaining pending.",
+    "IDs, option IDs, key positions, scopes, status and difficulty preserved. 28 new illustrations; no old attachment.",
+    "No original or unrelated media removed.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

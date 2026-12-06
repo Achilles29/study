@@ -1,731 +1,733 @@
-# Pola dan langkah algoritmik — kelas 5 SD
+# Pola dan langkah algoritmik — naskah sinkron
 
-## 1. Mudah
+60 dari 100 baris materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Petunjuk melipat berisi langkah yang dapat diikuti dari awal hingga hasil tertentu. Dalam pembelajaran koding, urutan petunjuk itu dapat disebut ...
+## 1. Mudah — ID 32642
 
-A. nama pembuat kertas
-B. daftar bahan tanpa cara menggunakannya
-C. algoritma
-D. hasil lipatan saja
+Tiga kartu petunjuk pembuatan bentuk kertas dapat disusun menjadi satu algoritma. Apa yang perlu diketahui oleh pembaca agar dapat menjalankannya?
 
-**Kunci: C.** Algoritma menjelaskan langkah untuk mencapai tujuan. Bahan dan hasil penting, tetapi keduanya saja belum memberi urutan tindakan.
+- **A.** Ukuran huruf dan nomor halaman.
+- **B.** Nama pelipat dan jenis meja.
+- **C.** Urutan tindakan dan hasil yang hendak dicapai.
+- **D.** Nama bentuk akhir saja.
 
-## 2. Mudah
+**Kunci: C.** Algoritma perlu menyatakan tindakan yang dapat dijalankan dalam urutan tertentu untuk mencapai hasil yang diinginkan.
+
+## 2. Mudah — ID 32644
 
 Bidak menghadap utara. Perintah “putar kanan” berarti berputar seperempat putaran di tempat. Sesudah satu perintah itu, bidak menghadap ...
 
-A. barat
-B. selatan
-C. utara
-D. timur
+- **A.** barat
+- **B.** selatan
+- **C.** utara
+- **D.** timur
 
 **Kunci: D.** Dari utara, putaran kanan seperempat lingkaran mengarah timur. Bidak belum berpindah petak karena perintah hanya mengubah arah hadap.
 
-## 3. Mudah
+## 3. Mudah — ID 32646
 
-Pada kertas, ↑ berarti naik satu petak tanpa mengubah arti panah lain. Urutan ↑ ↑ ↑ memindahkan pensil sejauh ...
+Di kertas berpetak, bidak berada dua petak di bawah bintang. Panah ↑ berarti geser satu petak ke atas. Kartu mana membuat bidak tepat sampai bintang?
 
-A. 3 petak ke bawah
-B. 2 petak ke atas
-C. 1 petak ke atas
-D. 3 petak ke atas
+- **A.** ↑
+- **B.** ↑ ↑ ↑
+- **C.** ↓ ↓
+- **D.** ↑ ↑
 
-**Kunci: D.** Ada tiga panah naik, masing-masing satu petak. Aturan ini panah arah tetap pada kertas, bukan perintah berputar.
+**Kunci: D.** Dua panah ke atas memindahkan bidak dua petak sesuai jarak ke bintang.
 
-## 4. Mudah
+## 4. Mudah — ID 32648
 
-Ulangi 4 kali [tempel satu bintang]. Jika mula-mula kertas kosong, berapa bintang yang ditempel?
+Lembar hias belum memiliki stiker. Satu putaran menambah dua stiker bulat. Berapa stiker setelah tiga putaran?
 
-A. 4
-B. 3
-C. 1
-D. 5
+- **A.** 6
+- **B.** 2
+- **C.** 3
+- **D.** 5
 
-**Kunci: A.** Satu pengulangan menempel satu bintang. Empat pengulangan menempel empat; tidak ada bintang awal yang perlu ditambahkan.
+**Kunci: A.** Setiap putaran menambah dua, sehingga tiga putaran memberikan 2+2+2=6.
 
-## 5. Mudah
+## 5. Mudah — ID 32650
 
-Label akan dimasukkan ke kantong, lalu kantong disegel. Petunjuk mana sesuai tujuan agar label berada di dalam kantong tertutup?
+Sebuah peta kertas akan dimasukkan ke dalam amplop tertutup. Peta masih terbuka dan lebih besar daripada amplop. Urutan yang dapat dilakukan adalah ... .
 
-A. segel kantong kosong, lalu anggap label sudah masuk
-B. simpan label di luar, lalu segel kantong
-C. masukkan label, lalu segel kantong
-D. segel kantong tanpa pernah memasukkan label
+- **A.** masukkan peta, tutup amplop, lipat peta
+- **B.** tutup amplop, lipat peta, masukkan peta
+- **C.** lipat peta, masukkan ke amplop, tutup amplop
+- **D.** lipat peta, tutup amplop, masukkan peta
 
-**Kunci: C.** Urutan menempatkan isi sebelum menutupnya. Petunjuk harus menghasilkan keadaan akhir yang diminta, bukan sekadar memakai tindakan yang sama.
+**Kunci: C.** Peta perlu dilipat agar dapat masuk. Amplop ditutup setelah peta berada di dalamnya.
 
-## 6. Mudah
+## 6. Mudah — ID 32652
 
 Rangkaian gerak ialah tepuk–tepuk–angkat tangan, diulang tiga kali. Bagian mana yang diulang utuh?
 
-A. angkat tangan saja
-B. tepuk–tepuk–angkat tangan
-C. tepuk saja
-D. tepuk–angkat tangan tanpa tepuk kedua
+- **A.** angkat tangan saja
+- **B.** tepuk–tepuk–angkat tangan
+- **C.** tepuk saja
+- **D.** tepuk–angkat tangan tanpa tepuk kedua
 
 **Kunci: B.** Satu kelompok memuat tiga tindakan dengan dua tepuk. Batas kelompok menentukan seluruh hasil pengulangan.
 
-## 7. Mudah
+## 7. Mudah — ID 32654
 
 Dalam perintah Ulangi 2 kali [buat lingkaran; gambar titik], tanda kurung menunjukkan ...
 
-A. hanya titik yang diulang
-B. dua tindakan harus dilakukan serentak
-C. lingkaran dikerjakan sesudah semua pengulangan selesai
-D. kedua tindakan termasuk bagian yang diulang
+- **A.** hanya titik yang diulang
+- **B.** dua tindakan harus dilakukan serentak
+- **C.** lingkaran dikerjakan sesudah semua pengulangan selesai
+- **D.** kedua tindakan termasuk bagian yang diulang
 
 **Kunci: D.** Setiap putaran mengerjakan lingkaran lalu titik. Kurung memberi batas bagian yang dipakai kembali.
 
-## 8. Mudah
+## 8. Mudah — ID 32656
 
-Guru mengganti “berjalan agak jauh” agar hasil pada denah dapat diperiksa. Pengganti paling jelas ialah ...
+Teman harus menggambar garis sepanjang tiga petak ke kiri dari tanda X. Petunjuk mana paling mudah diperiksa kesesuaiannya?
 
-A. buat bidak lebih jauh tanpa ukuran
-B. geser bidak 2 petak ke kanan pada kertas
-C. lanjutkan sesuai tebakan teman
-D. gerakkan bidak ke tempat yang terasa cukup
+- **A.** Tarik garis dari X sampai ujung kertas.
+- **B.** Mulai dari X, tarik garis tiga petak ke kiri.
+- **C.** Mulai dari X, tarik garis tiga petak ke kanan.
+- **D.** Tarik garis tiga petak ke arah tanda X.
 
-**Kunci: B.** Jumlah dan arah petak dapat dijalankan serta dibandingkan. Kata agak jauh belum menentukan perpindahan yang sama untuk setiap pembaca.
+**Kunci: B.** Kunci menetapkan titik awal, arah dan jarak yang tepat. Ujung kertas belum tentu tiga petak dari X, arah kanan tidak sesuai, dan menuju X bukan mulai dari X.
 
-## 9. Mudah
+## 9. Mudah — ID 32658
 
-Perintah menggambar ialah garis, titik, lingkaran. Tindakan kedua ialah ...
+Empat kotak berisi petunjuk: ambil kartu, gambar bintang, warnai bintang, simpan kartu. Kartu petunjuk ketiga jatuh. Bagian yang harus disisipkan di antara menggambar dan menyimpan ialah ... .
 
-A. membuat titik
-B. membuat garis
-C. membuat lingkaran
-D. mengulang ketiga tindakan dua kali
+- **A.** warnai bintang
+- **B.** ambil kartu
+- **C.** gambar bintang
+- **D.** simpan kartu
 
-**Kunci: A.** Baca urutan dari awal: pertama garis, kedua titik, ketiga lingkaran. Tidak ada perintah pengulangan tambahan.
+**Kunci: A.** Petunjuk ketiga berada setelah menggambar dan sebelum menyimpan, yaitu mewarnai gambar.
 
-## 10. Mudah
+## 10. Mudah — ID 32660
 
 Dua petunjuk ditulis: P mengulang [merah–biru] dua kali; Q menulis merah–biru–merah–biru. Hasil warna keduanya ...
 
-A. berbeda pada warna terakhir
-B. berbeda pada warna pertama
-C. sama urutannya
-D. berbeda jumlah manik birunya
+- **A.** berbeda pada warna terakhir
+- **B.** berbeda pada warna pertama
+- **C.** sama urutannya
+- **D.** berbeda jumlah manik birunya
 
 **Kunci: C.** Mengembangkan pengulangan P menghasilkan persis empat warna pada Q. Bentuk penulisan berbeda dapat menghasilkan urutan yang sama.
 
-## 11. Mudah
+## 11. Mudah — ID 32662
 
 Bidak semula di petak 2 pada baris bernomor 1–8. Perintah geser satu petak ke kanan dijalankan dua kali. Bidak berakhir di petak ...
 
-A. 3
-B. 5
-C. 2
-D. 4
+- **A.** 3
+- **B.** 5
+- **C.** 2
+- **D.** 4
 
 **Kunci: D.** Dari 2 ke 3 lalu 4. Nomor petak awal bukan langkah pertama, sehingga tidak dihitung sebagai satu perpindahan.
 
-## 12. Mudah
+## 12. Mudah — ID 32664
 
 Satu kartu bertuliskan “belok kiri di tempat”. Di permainan ini belok tidak mencakup langkah maju. Sesudah kartu dijalankan, yang berubah ialah ...
 
-A. arah hadap, sementara tempatnya tetap
-B. tempat dan arah hadap pasti keduanya berubah
-C. tempatnya saja, arah hadap tetap
-D. jumlah petak pada papan
+- **A.** arah hadap, sementara tempatnya tetap
+- **B.** tempat dan arah hadap pasti keduanya berubah
+- **C.** tempatnya saja, arah hadap tetap
+- **D.** jumlah petak pada papan
 
 **Kunci: A.** Aturan memisahkan putaran dari perpindahan. Memutar bidak di petak yang sama mengubah hadap tanpa memindahkan posisinya.
 
-## 13. Mudah
+## 13. Mudah — ID 32666
 
-Untuk membuat tiga gambar yang sama, instruksi “gambar satu bunga” dapat ditulis ringkas menjadi ...
+Tiga halaman kosong masing-masing akan dihiasi satu gambar matahari. Petunjuk berulang yang tepat ialah ... .
 
-A. Ulangi 3 kali [hapus satu bunga] pada kertas kosong
-B. Ulangi 1 kali [buat satu bunga]
-C. gambar satu bunga lalu berhenti setelah bunga pertama
-D. Ulangi 3 kali [buat satu bunga]
+- **A.** Gambar tiga matahari pada halaman pertama.
+- **B.** Ulangi 2 kali [buat gambar matahari pada halaman kosong berikutnya].
+- **C.** Ulangi 3 kali [buat gambar matahari pada halaman pertama].
+- **D.** Ulangi 3 kali [buat gambar matahari pada halaman kosong berikutnya].
 
-**Kunci: D.** Pengulangan mempertahankan tindakan dan menyesuaikan banyak pelaksanaannya. Mengganti tindakan menjadi menghapus tidak memenuhi tujuan.
+**Kunci: D.** Tiga halaman yang berbeda membutuhkan satu matahari per halaman. Pengulangan harus berpindah ke halaman berikutnya, bukan kembali ke halaman pertama.
 
-## 14. Mudah
+## 14. Mudah — ID 32668
 
-Ada dua baris: (1) ambil satu kartu; (2) balik kartu itu. Mengapa membalik tidak ditempatkan sebelum mengambil pada petunjuk ini?
+Kartu putih akan dibalik sehingga gambar pada sisi belakang terlihat, lalu gambar itu disalin. Petunjuk membalik perlu dilakukan sebelum menyalin karena ... .
 
-A. membalik selalu menambah jumlah kartu
-B. urutan tidak pernah memengaruhi hasil
-C. semua algoritma wajib dimulai dengan kata ambil
-D. kartu yang akan dibalik harus sudah diambil
+- **A.** membalik kartu membuat gambar salinan lebih besar
+- **B.** gambar salinan menentukan sisi belakang kartu
+- **C.** jumlah kartu bertambah ketika kartu dibalik
+- **D.** gambar yang hendak disalin baru terlihat setelah kartu dibalik
 
-**Kunci: D.** Alasan mengikuti kebutuhan tindakan pada konteks ini. Tidak ada aturan bahwa semua algoritma lain harus diawali mengambil.
+**Kunci: D.** Menyalin gambar membutuhkan gambar sumber yang terlihat. Membalik kartu terlebih dahulu menyediakan masukan tersebut.
 
-## 15. Mudah
+## 15. Mudah — ID 32670
 
-Ulangi 3 kali [buat satu titik], lalu gambar satu kotak. Kotak digambar sebanyak ...
+Pencetak membuat tiga pasangan titik dan garis, kemudian satu bintang sebagai penutup. Berapa kali bintang dicetak?
 
-A. 0
-B. 4
-C. 1
-D. 3
+- **A.** 0
+- **B.** 3
+- **C.** 1
+- **D.** 4
 
-**Kunci: C.** Perintah kotak berada setelah kelompok pengulangan. Yang diulang hanya membuat titik, sedangkan kotak dilakukan sekali.
+**Kunci: C.** Bintang di luar kelompok titik dan garis yang diulang tiga kali, sehingga dicetak sekali.
 
-## 16. Mudah
+## 16. Mudah — ID 32672
 
-Satu langkah algoritma tidak dipahami teman karena simbolnya belum dijelaskan. Yang sebaiknya ditambahkan ialah ...
+Pada petunjuk papan permainan, simbol □ belum mempunyai arti. Apa yang harus ditulis di kartu bantuan?
 
-A. hanya warna kertas petunjuk
-B. nama teman yang menulis paling cepat
-C. arti simbol yang digunakan
-D. nomor halaman tanpa arti simbol
+- **A.** Berapa banyak simbol keseluruhan pada kartu.
+- **B.** Warna kertas untuk setiap pemain.
+- **C.** Tindakan yang harus dilakukan ketika simbol □ muncul.
+- **D.** Nomor putaran terakhir saja.
 
-**Kunci: C.** Simbol perlu makna yang disepakati agar petunjuk dapat dijalankan dengan cara yang sama. Warna atau nomor halaman tidak otomatis menjelaskan tindakannya.
+**Kunci: C.** Legenda menghubungkan simbol dengan tindakan. Tanpa arti simbol □, pembaca tidak dapat menentukan tindakannya.
 
-## 17. Mudah
+## 17. Mudah — ID 32674
 
-Tiap bunyi ketuk memajukan bidak satu petak. Jika diperlukan dua petak, petunjuk bunyi yang sesuai ialah ...
+Satu ketukan berarti bidak maju satu petak, dua ketukan berurutan berarti maju dua petak. Bidak berada di petak 3 dan hendak ke petak 6. Berapa ketukan diperlukan?
 
-A. ketuk tiga kali
-B. diam tanpa ketukan
-C. ketuk dua kali
-D. ketuk satu kali
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 6
 
-**Kunci: C.** Hubungan satu ketuk dengan satu petak sudah diberikan. Dua ketuk menghasilkan tepat dua perpindahan, bukan menghitung tempat awal sebagai ketukan.
+**Kunci: C.** Jarak dari petak 3 ke 6 adalah tiga perpindahan, jadi diperlukan tiga ketuk.
 
-## 18. Mudah
+## 18. Mudah — ID 32676
 
 Algoritma menaruh kancing di dua cangkir berurutan: satu di cangkir A, lalu satu di B. Catatan hasil yang sesuai ialah ...
 
-A. A kosong dan B berisi dua
-B. A berisi satu dan B berisi satu
-C. kedua cangkir kosong
-D. A berisi dua dan B kosong
+- **A.** A kosong dan B berisi dua
+- **B.** A berisi satu dan B berisi satu
+- **C.** kedua cangkir kosong
+- **D.** A berisi dua dan B kosong
 
 **Kunci: B.** Tiap tindakan menunjuk tujuan berbeda. Menghitung jumlah kancing saja belum cukup jika tempatnya tertukar atau tidak sesuai.
 
-## 19. Mudah
+## 19. Mudah — ID 32678
 
 Seorang anak hendak menjalankan ulang petunjuk dari awal. Agar hasil dua percobaan dapat dibandingkan, ia perlu ...
 
-A. memulai dari mana pun tanpa mencatat perbedaan
-B. menghapus semua catatan tujuan
-C. selalu mengganti arti perintah di percobaan kedua
-D. mengembalikan keadaan awal sesuai ketentuan
+- **A.** memulai dari mana pun tanpa mencatat perbedaan
+- **B.** menghapus semua catatan tujuan
+- **C.** selalu mengganti arti perintah di percobaan kedua
+- **D.** mengembalikan keadaan awal sesuai ketentuan
 
 **Kunci: D.** Keadaan awal merupakan bagian penting saat menelusuri algoritma. Petunjuk sama dapat memberi hasil berbeda jika titik mulai atau bahan awal berubah.
 
-## 20. Mudah
+## 20. Mudah — ID 32680
 
-Urutan huruf dicetak dengan Ulangi 2 kali [A; B; C]. Huruf yang tercetak paling akhir ialah ...
+Mesin kartu mencetak dua kelompok K–L–M. Manakah tiga huruf terakhir yang tampak?
 
-A. C
-B. D
-C. A
-D. B
+- **A.** K–L–M
+- **B.** M–L–K
+- **C.** L–M–K
+- **D.** M–K–L
 
-**Kunci: A.** Hasilnya A–B–C–A–B–C. Kelompok kedua juga berakhir dengan C, bukan melanjutkan abjad ke D.
+**Kunci: A.** Hasil dua kelompok adalah K–L–M–K–L–M, jadi tiga terakhir sama dengan satu kelompok utuh.
 
-## 21. Mudah
+## 21. Mudah — ID 32682
 
-Perintah “ulang tiga kali” belum menyebut tindakan yang diulang. Petunjuk itu perlu ...
+Kartu tugas bertuliskan “ulang tiga kali”, tetapi bagian di bawahnya terpotong. Informasi apa yang masih diperlukan?
 
-A. hanya judul dengan huruf lebih besar
-B. perintah berhenti sebelum mulai
-C. batas dan isi kelompok tindakan
-D. nama hari tanpa menambah tindakan
+- **A.** Siapa yang menempel kartu tugas.
+- **B.** Jumlah huruf pada judul.
+- **C.** Tindakan yang diulang beserta batas kelompoknya.
+- **D.** Waktu kartu tugas dibagikan.
 
-**Kunci: C.** Banyak pengulangan saja tidak cukup. Pelaksana harus tahu apa yang dijalankan pada setiap pengulangan.
+**Kunci: C.** Angka tiga sudah memberi banyak pengulangan. Isi dan batas tindakan perlu diketahui agar setiap putaran dapat dikerjakan.
 
-## 22. Mudah
+## 22. Mudah — ID 32684
 
 Bidak di tengah papan digeser satu petak ke kiri lalu satu petak ke kanan, dengan panjang sama. Posisi akhirnya ...
 
-A. dua petak di kiri awal
-B. dua petak di kanan awal
-C. satu petak di atas awal
-D. kembali ke petak awal
+- **A.** dua petak di kiri awal
+- **B.** dua petak di kanan awal
+- **C.** satu petak di atas awal
+- **D.** kembali ke petak awal
 
 **Kunci: D.** Dua perpindahan berlawanan dengan panjang sama saling meniadakan. Tidak ada perubahan arah atas atau bawah.
 
-## 23. Mudah
+## 23. Mudah — ID 32686
 
-Saat menyalin algoritma, satu baris terlewat. Cara memeriksa yang langsung berkaitan dengan masalah ialah ...
+Naskah petunjuk terdiri atas enam baris. Salinannya lima baris. Langkah awal untuk mengetahui bagian yang terlewat ialah ... .
 
-A. cocokkan urutan salinan dengan petunjuk lengkap
-B. ganti warna pena tanpa membaca isi
-C. hanya hitung jumlah huruf judul
-D. anggap semua baris sudah ada karena tulisan rapi
+- **A.** cocokkan isi baris secara berurutan dengan naskah lengkap
+- **B.** tambahkan baris terakhir naskah tanpa membaca salinan
+- **C.** ganti baris pertama dengan baris terakhir
+- **D.** buat semua nomor salinan menjadi enam
 
-**Kunci: A.** Pemeriksaan urutan dan kelengkapan tindakan dapat menemukan baris hilang. Kerapian saja tidak membuktikan petunjuk sudah sama.
+**Kunci: A.** Membandingkan isi dan urutan mengungkap baris hilang. Selisih jumlah belum menunjukkan baris mana yang terlewat.
 
-## 24. Mudah
+## 24. Mudah — ID 32688
 
-Program gambar menyuruh membuat lingkaran lalu kotak. Jika urutannya ditukar, pernyataan yang pasti benar ialah ...
+Program menempel dua stiker berbeda pada tempat terpisah yang sudah ditentukan. Jika urutan menempel ditukar, tetapi tempatnya tetap, pernyataan yang benar ialah ... .
 
-A. urutan pelaksanaan berubah, meski jumlah tiap bentuk tetap satu
-B. kotak pasti digambar dua kali
-C. jumlah bentuk berubah menjadi tiga
-D. lingkaran pasti tidak pernah digambar
+- **A.** susunan akhir sama, urutan pekerjaan berbeda
+- **B.** susunan akhir dan urutan pekerjaan sama
+- **C.** susunan akhir berbeda, urutan pekerjaan sama
+- **D.** salah satu stiker tidak akan terpasang
 
-**Kunci: A.** Data memastikan urutan berbeda dan dua bentuk tetap ada. Apakah hasil visual sama bergantung penempatan, yang tidak dijelaskan dalam soal.
+**Kunci: A.** Dua tempat tetap diisi stiker yang ditentukan, sehingga hasil susunan sama. Yang berubah hanya urutan melakukan tindakan.
 
-## 25. Mudah
+## 25. Mudah — ID 32690
 
-Ulangi 5 kali [beri satu cap]. Sesudah pengulangan selesai, perintah berikutnya ialah simpan alat. Yang dilakukan tepat sebelum menyimpan alat ialah ...
+Dina mencap satu daun pada setiap putaran. Sesudah empat putaran ia mengecek semua cap. Apa tindakan tepat sebelum pengecekan?
 
-A. memberi cap kelima
-B. memberi cap pertama
-C. mengulang dari cap pertama tanpa batas
-D. menyimpan alat sebelum ada cap
+- **A.** Memberi cap daun keempat.
+- **B.** Memberi cap pertama.
+- **C.** Mengulangi empat putaran lagi.
+- **D.** Menyimpan semua kertas sebelum dicap.
 
-**Kunci: A.** Kelompok selesai setelah cap kelima. Sesudah itulah pelaksanaan beralih ke perintah di luar pengulangan.
+**Kunci: A.** Pengecekan terjadi setelah keempat putaran selesai. Tindakan terakhir sebelumnya ialah memberi cap keempat.
 
-## 26. Mudah
+## 26. Mudah — ID 32692
 
-Sebuah petunjuk hanya menyuruh “perbaiki sampai bagus” tanpa menjelaskan yang dinilai. Agar selesai dapat diperiksa, perlu ditambahkan ...
+Tugas menyusun kartu berbunyi “rapikan susunannya”. Hasil yang diminta sebenarnya satu baris berisi kartu bernomor 1 sampai 5 berturut-turut. Petunjuk tambahan yang paling sesuai ialah ... .
 
-A. lebih banyak tanda seru saja
-B. nama pembuat dengan warna berbeda
-C. syarat hasil yang jelas
-D. angka halaman yang lebih besar
+- **A.** Susun lima kartu dalam satu tumpukan.
+- **B.** Kelompokkan kartu menurut warna terlebih dahulu.
+- **C.** Susun kartu dari nomor terkecil ke terbesar dalam satu baris.
+- **D.** Letakkan kartu nomor 5 paling kiri dan 1 paling kanan.
 
-**Kunci: C.** Pelaksana perlu mengetahui hasil yang diharapkan dan kapan petunjuk dianggap memenuhi tujuan. Kata bagus saja dapat ditafsirkan berbeda.
+**Kunci: C.** Kriteria tersebut menentukan tata letak dan urutan angka yang harus dicapai, bukan hanya jumlah atau warna kartu.
 
-## 27. Mudah
+## 27. Mudah — ID 32694
 
 Dalam legenda, M berarti maju satu petak dan K berarti putar kanan di tempat. Urutan M–K terdiri atas ...
 
-A. satu perpindahan ke kanan tanpa putaran
-B. dua perpindahan tanpa putaran
-C. dua putaran tanpa perpindahan
-D. satu perpindahan dan satu putaran
+- **A.** satu perpindahan ke kanan tanpa putaran
+- **B.** dua perpindahan tanpa putaran
+- **C.** dua putaran tanpa perpindahan
+- **D.** satu perpindahan dan satu putaran
 
 **Kunci: D.** Makna tiap simbol diberikan terpisah. K tidak memajukan bidak ke petak kanan; ia hanya mengganti arah hadap.
 
-## 28. Mudah
+## 28. Mudah — ID 32696
 
-Ulangi 2 kali [buat satu garis; gambar satu titik]. Banyak garis dan titik yang dibuat ialah ...
+Setiap kartu ucapan diberi satu garis tepi dan dua titik. Tiga kartu kosong diberi hiasan yang sama. Berapa garis tepi dan titik yang dibuat?
 
-A. 2 garis dan 1 titik
-B. 4 garis tanpa titik
-C. 1 garis dan 2 titik
-D. 2 garis dan 2 titik
+- **A.** 6 garis tepi dan 3 titik
+- **B.** 3 garis tepi dan 2 titik
+- **C.** 1 garis tepi dan 6 titik
+- **D.** 3 garis tepi dan 6 titik
 
-**Kunci: D.** Setiap kelompok memuat satu dari tiap jenis. Dua kelompok menghasilkan dua garis serta dua titik, bukan empat benda dari satu jenis saja.
+**Kunci: D.** Untuk tiga kartu, satu garis diulang tiga kali dan dua titik diulang tiga kali, menjadi tiga garis dan enam titik.
 
-## 29. Mudah
+## 29. Mudah — ID 32698
 
-Petunjuk dinilai tepat jika mencapai bintang, tetapi pelaksana berhenti satu petak sebelumnya. Kesimpulan yang sesuai ialah ...
+Bidak harus berhenti pada petak bertanda segitiga. Hasil uji menunjukkan ia sudah melewati segitiga tetapi berhenti pada petak berikutnya. Apa kesimpulan yang dapat diambil?
 
-A. semua langkah pasti salah tanpa perlu menelusuri
-B. bintangnya harus selalu dipindah agar pelaksana benar
-C. tujuan posisi belum tercapai
-D. tujuan pasti tercapai karena sudah dekat
+- **A.** Semua langkah sebelum segitiga salah.
+- **B.** Bidak sama sekali belum mencapai segitiga.
+- **C.** Posisi berhentinya belum sesuai target.
+- **D.** Petak segitiga pasti berubah tempat.
 
-**Kunci: C.** Hasil dinilai terhadap posisi target yang ditetapkan. Belum sampai tidak membuktikan semua tindakan salah, tetapi perlu menelusuri bagian yang menyebabkan kekurangan langkah.
+**Kunci: C.** Tujuan mensyaratkan berhenti tepat di segitiga. Melewatinya tidak memenuhi syarat itu, meskipun belum diketahui perintah mana yang perlu diperbaiki.
 
-## 30. Mudah
+## 30. Mudah — ID 32700
 
-Pada petunjuk Ulangi 3 kali [letakkan kartu], jumlah 3 menunjukkan ...
+Satu kartu bertuliskan Ulangi 3 kali [lingkaran; kotak]. Angka tiga menunjukkan banyaknya ... .
 
-A. banyak warna yang wajib digunakan
-B. banyak pelaksanaan kelompok
-C. nomor kartu yang harus selalu diambil
-D. banyak orang yang harus melakukan bersama
+- **A.** seluruh bentuk dari kedua jenis
+- **B.** pasangan lingkaran dan kotak yang dibuat
+- **C.** kotak sebelum lingkaran pertama
+- **D.** jenis bentuk yang berbeda
 
-**Kunci: B.** Angka pengulangan menetapkan berapa kali tindakan dijalankan. Nomor kartu, warna, atau jumlah pelaku memerlukan keterangan tersendiri.
+**Kunci: B.** Setiap putaran membuat satu pasangan, sehingga ada tiga pasangan atau enam bentuk. Jenis bentuk hanya dua.
 
-## 31. Sedang
+## 31. Sedang — ID 32702
 
-Dari petak 1, bidak bergerak dengan Ulangi 3 kali [kanan 2 petak; kiri 1 petak]. Papan cukup panjang. Petak akhirnya ialah ...
+Bidak mulai di petak 4 pada baris yang cukup panjang. Dua kali ia maju tiga petak ke kanan lalu mundur satu petak ke kiri. Di petak berapa ia berhenti?
 
-A. 7
-B. 3
-C. 4
-D. 6
+- **A.** 6
+- **B.** 9
+- **C.** 8
+- **D.** 10
 
-**Kunci: C.** Satu kelompok memberi perpindahan bersih satu petak ke kanan, tetapi tetap dijalankan kanan dua lalu kiri satu. Tiga kelompok dari 1 berakhir di 4.
+**Kunci: C.** Setiap putaran memberi perpindahan bersih dua petak ke kanan. Dua putaran membawa bidak dari 4 ke 6 lalu 8.
 
-## 32. Sedang
+## 32. Sedang — ID 32704
 
-Rangkaian gambar: kotak; Ulangi 3 kali [lingkaran; titik]; segitiga. Banyak gambar seluruhnya ialah ...
+Sebuah gantungan hias disusun dari satu bintang di awal, empat kelompok segitiga–lingkaran–lingkaran, dan satu bintang di akhir. Berapa bentuk seluruhnya?
 
-A. 6
-B. 9
-C. 7
-D. 8
+- **A.** 12
+- **B.** 13
+- **C.** 16
+- **D.** 14
 
-**Kunci: D.** Ada satu kotak awal, enam gambar dari tiga pasang, dan satu segitiga akhir. Total 1 + 6 + 1 = 8; perintah luar tidak ikut dikalikan tiga.
+**Kunci: D.** Empat kelompok masing-masing berisi tiga bentuk, jadi 12. Dua bintang di luar kelompok membuat total 14.
 
-## 33. Sedang
+## 33. Sedang — ID 32706
 
 Bidak menghadap timur. Jalankan putar kiri seperempat putaran, maju satu petak, putar kanan seperempat putaran. Arah hadap akhir ialah ...
 
-A. timur
-B. barat
-C. utara
-D. selatan
+- **A.** timur
+- **B.** barat
+- **C.** utara
+- **D.** selatan
 
 **Kunci: A.** Kiri dari timur menjadi utara. Maju tidak mengganti hadap. Kanan dari utara kembali timur, sementara posisi sudah bergeser satu petak ke utara.
 
-## 34. Sedang
+## 34. Sedang — ID 32708
 
-Tali warna yang diinginkan ialah merah–merah–biru–merah–merah–biru. Penulisan berulang yang tepat ialah ...
+Pada pita tertulis A–B–B–A–B–B–A–B–B. Kartu instruksi berulang mana menghasilkan urutan persis sama?
 
-A. Ulangi 2 kali [merah; biru; biru]
-B. merah; Ulangi 2 kali [merah; biru]
-C. Ulangi 2 kali [merah; merah; biru]
-D. Ulangi 3 kali [merah; biru]
+- **A.** Ulangi 3 kali [B; A; B].
+- **B.** Ulangi 3 kali [A; A; B].
+- **C.** Ulangi 3 kali [A; B; B].
+- **D.** A; Ulangi 4 kali [B; A].
 
-**Kunci: C.** Kelompok merah–merah–biru muncul utuh dua kali. Pilihan lain mengubah banyak warna atau letak biru.
+**Kunci: C.** Tiga kelompok ABB membentuk sembilan simbol dengan posisi A pada 1,4,7. Pilihan lain mempunyai susunan A atau panjang yang berbeda.
 
-## 35. Sedang
+## 35. Sedang — ID 32710
 
 M berarti maju satu petak mengikuti hadap, K putar kanan seperempat putaran di tempat. Bidak mulai menghadap utara. Urutan M–M–K–M berakhir ...
 
-A. dua petak utara dan satu petak barat dari awal, menghadap barat
-B. satu petak utara dan dua petak timur dari awal, menghadap timur
-C. tiga petak utara dari awal, menghadap utara
-D. dua petak utara dan satu petak timur dari awal, menghadap timur
+- **A.** dua petak utara dan satu petak barat dari awal, menghadap barat
+- **B.** satu petak utara dan dua petak timur dari awal, menghadap timur
+- **C.** tiga petak utara dari awal, menghadap utara
+- **D.** dua petak utara dan satu petak timur dari awal, menghadap timur
 
 **Kunci: D.** Dua M pertama menuju utara. K menghadapkannya ke timur tanpa pindah, lalu M terakhir menuju timur. Posisi dan hadap perlu ditelusuri terpisah.
 
-## 36. Sedang
+## 36. Sedang — ID 32712
 
-Satu kelompok berbunyi [tepuk; diam; tepuk]. Jika diulang empat kali, berapa tepukan yang terdengar?
+Pada permainan ritme, satu putaran terdiri atas dua ketuk, satu tepuk, lalu jeda. Setelah empat putaran, berapa bunyi terdengar?
 
-A. 4
-B. 8
-C. 6
-D. 12
+- **A.** 8
+- **B.** 12
+- **C.** 16
+- **D.** 4
 
-**Kunci: B.** Setiap kelompok memuat dua tepuk dan satu diam. Empat kelompok memberi delapan tepukan, bukan menghitung diam sebagai bunyi tepuk.
+**Kunci: B.** Setiap putaran mengandung tiga bunyi yang dapat didengar dan satu jeda. Empat putaran memberi 12 bunyi.
 
-## 37. Sedang
+## 37. Sedang — ID 32714
 
-Dua kartu instruksi tertukar. Semula ambil amplop–masukkan surat–tutup amplop, menjadi ambil amplop–tutup amplop–masukkan surat. Kesalahan hubungan yang tampak ialah ...
+Sebuah model kertas dibuat dari dua bagian. Masing-masing harus dilipat sebelum disambung. Bagian P sudah dilipat, Q belum. Tindakan berikutnya yang tidak melanggar syarat adalah ... .
 
-A. amplop diambil sesudah surat dimasukkan
-B. surat menjadi dua hanya karena kartu tertukar
-C. penutupan mendahului pengisian yang seharusnya dilakukan lebih dahulu
-D. semua tiga tindakan hilang dari salinan
+- **A.** sambungkan P dan Q, kemudian lipat Q
+- **B.** lipat P lagi, kemudian sambungkan tanpa melipat Q
+- **C.** lipat Q, kemudian sambungkan P dengan Q
+- **D.** sambungkan Q dengan P, kemudian lipat keduanya
 
-**Kunci: C.** Tindakan tetap tiga, tetapi hubungan isi sebelum tutup dilanggar. Ini memperlihatkan urutan berpengaruh meski daftar tindakan sama.
+**Kunci: C.** P telah memenuhi prasyarat, tetapi Q belum. Lipat Q terlebih dahulu agar kedua bagian siap untuk disambung.
 
-## 38. Sedang
+## 38. Sedang — ID 32716
 
-Perintah A membuat satu garis lalu satu titik. B menjalankan A tiga kali, kemudian satu garis lagi. Banyak garis dan titik pada hasil B ialah ...
+P mencetak satu lingkaran dan dua titik. Q menjalankan P tiga kali lalu mencetak satu lingkaran lagi. Hasil Q berisi ... .
 
-A. 4 garis dan 3 titik
-B. 3 garis dan 4 titik
-C. 3 garis dan 3 titik
-D. 4 garis dan 4 titik
+- **A.** 4 lingkaran dan 6 titik
+- **B.** 3 lingkaran dan 6 titik
+- **C.** 6 lingkaran dan 4 titik
+- **D.** 4 lingkaran dan 9 titik
 
-**Kunci: A.** Tiga A memberi tiga garis serta tiga titik. Garis tambahan di luar pengulangan membuat garis menjadi empat, sedangkan titik tetap tiga.
+**Kunci: A.** Tiga P menghasilkan tiga lingkaran dan enam titik. Lingkaran di luar pengulangan menambah jumlah lingkaran menjadi empat.
 
-## 39. Sedang
+## 39. Sedang — ID 32718
 
 Urutan kanan–kanan–atas diulang dua kali pada petak kertas, tanpa putaran. Dari titik awal, perpindahan akhirnya ialah ...
 
-A. 4 petak kanan dan 2 petak atas
-B. 2 petak kanan dan 4 petak atas
-C. 3 petak kanan dan 3 petak atas
-D. 2 petak kanan dan 2 petak atas
+- **A.** 4 petak kanan dan 2 petak atas
+- **B.** 2 petak kanan dan 4 petak atas
+- **C.** 3 petak kanan dan 3 petak atas
+- **D.** 2 petak kanan dan 2 petak atas
 
 **Kunci: A.** Setiap kelompok memindahkan dua petak kanan dan satu atas. Dua kelompok memberi empat kanan serta dua atas; arah panah tetap mengacu kertas.
 
-## 40. Sedang
+## 40. Sedang — ID 32720
 
-Ulangi 3 kali [tempel satu daun], lalu tempel dua bunga. Jika perintah bunga dipindah ke dalam kurung tanpa mengubah angka, yang berubah ialah ...
+Semula satu bintang dicetak setelah empat pasangan kotak–titik. Bintang lalu dipindahkan ke akhir setiap pasangan. Perubahan hasilnya adalah ... .
 
-A. daun menjadi 6, bunga tetap 2
-B. keduanya menjadi 3
-C. jumlah bunga tetap 2 karena angkanya ditulis sekali
-D. bunga menjadi 6, sementara daun tetap 3
+- **A.** bintang tetap satu, kotak bertambah tiga
+- **B.** bintang bertambah empat, titik berkurang satu
+- **C.** bintang berkurang satu, kotak dan titik bertambah
+- **D.** bintang bertambah tiga, kotak dan titik tetap
 
-**Kunci: D.** Di dalam kurung, dua bunga dilakukan pada setiap kelompok, total enam. Satu daun tetap diulang tiga kali. Letak batas kelompok memengaruhi hasil.
+**Kunci: D.** Di luar kelompok bintang dibuat satu kali. Di dalam empat kelompok ia dibuat empat kali, jadi bertambah tiga. Empat kotak dan empat titik tetap ada.
 
-## 41. Sedang
+## 41. Sedang — ID 32722
 
-Bidak menghadap selatan. Dua kali putar kanan seperempat putaran di tempat akan membuatnya menghadap ...
+Bidak menghadap barat. Ia berputar ke kiri seperempat putaran sebanyak tiga kali, tanpa bergerak dari petak. Arah akhirnya ... .
 
-A. selatan
-B. timur
-C. barat
-D. utara
+- **A.** selatan
+- **B.** timur
+- **C.** barat
+- **D.** utara
 
-**Kunci: D.** Kanan dari selatan menuju barat, kanan lagi menuju utara. Dua putaran seperempat menjadi setengah putaran, dengan posisi tetap.
+**Kunci: D.** Kiri dari barat menuju selatan, lalu timur, kemudian utara. Tiga putaran seperempat menghasilkan arah akhir utara.
 
-## 42. Sedang
+## 42. Sedang — ID 32724
 
 Tiga bendera harus dicetak dalam urutan merah–putih–merah. Dua anak menulis P = merah; putih; merah dan Q = Ulangi 2 kali [merah; putih]. Apakah keduanya tepat?
 
-A. hanya P; Q menambah putih pada akhir
-B. hanya Q; P kurang satu putih yang diwajibkan
-C. keduanya salah karena merah tidak boleh berulang
-D. keduanya tepat karena sama-sama memakai dua warna
+- **A.** hanya P; Q menambah putih pada akhir
+- **B.** hanya Q; P kurang satu putih yang diwajibkan
+- **C.** keduanya salah karena merah tidak boleh berulang
+- **D.** keduanya tepat karena sama-sama memakai dua warna
 
 **Kunci: A.** P menghasilkan tiga warna yang diminta. Q menjadi merah–putih–merah–putih, sehingga berbeda panjang dan warna terakhir.
 
-## 43. Sedang
+## 43. Sedang — ID 32726
 
-Dalam simulasi stempel, Ulangi 0 kali [beri cap], lalu tulis nama. Aturan menyebut nol berarti kelompok dilewati. Hasilnya ialah ...
+Pada papan tulis, perintahnya gambar kotak; ulangi 0 kali [buat gambar lingkaran]; gambar segitiga. Nol berarti tidak melakukan isi kelompok. Bentuk apa yang muncul?
 
-A. cap terus diberikan tanpa menulis nama
-B. nama tidak ditulis karena nol menghentikan seluruh petunjuk
-C. satu cap lalu nama
-D. nama ditulis tanpa cap
+- **A.** kotak saja
+- **B.** kotak, lingkaran, segitiga
+- **C.** segitiga, kemudian kotak
+- **D.** kotak, kemudian segitiga
 
-**Kunci: D.** Kelompok nol kali tidak dijalankan, tetapi perintah sesudahnya tetap dilakukan. Nol pada satu kelompok tidak menghapus seluruh algoritma.
+**Kunci: D.** Kotak dan segitiga berada di luar kelompok nol. Lingkaran tidak dibuat; urutan dua tindakan luar tetap.
 
-## 44. Sedang
+## 44. Sedang — ID 32728
 
-Seorang anak menulis “ulang dua kali: A, B, C”. Temannya mengira hanya A yang diulang. Penulisan paling jelas untuk maksud semua tindakan ialah ...
+Tiga gerak A, B, C harus dikerjakan dua putaran, dengan satu gerak D sebagai penutup. Manakah catatan yang tidak salah menentukan batas kelompok?
 
-A. Ulangi 2 kali [A]; B; C
-B. Ulangi 2 kali [A; B; C]
-C. A; B; Ulangi 2 kali [C]
-D. A; A; B; C tanpa penjelasan lain
+- **A.** Ulangi 2 kali [A; B; C; D].
+- **B.** Ulangi 2 kali [A; B; C]; D.
+- **C.** A; B; Ulangi 2 kali [C]; D.
+- **D.** Ulangi 2 kali [A; B]; C; D.
 
-**Kunci: B.** Kurung melingkupi tiga tindakan yang harus diulang. Pilihan lain menempatkan sebagian tindakan di luar dan menghasilkan urutan berbeda.
+**Kunci: B.** Tiap putaran harus memuat semua A,B,C. D di luar kelompok dijalankan sekali setelah dua putaran.
 
-## 45. Sedang
+## 45. Sedang — ID 32730
 
 Petunjuk 1: ambil merah–ambil biru–tempel merah–tempel biru. Petunjuk 2: ambil merah–tempel merah–ambil biru–tempel biru. Masing-masing warna tersedia satu, dan menempel memerlukan warna itu sudah diambil. Penilaian tepat ialah ...
 
-A. keduanya menempel warna sebelum diambil
-B. keduanya memenuhi kebutuhan mengambil sebelum menempel warna masing-masing
-C. hanya petunjuk 1 karena semua pengambilan harus selalu bersamaan
-D. hanya petunjuk 2 karena mengambil dua warna sebelum menempel dilarang oleh soal
+- **A.** keduanya menempel warna sebelum diambil
+- **B.** keduanya memenuhi kebutuhan mengambil sebelum menempel warna masing-masing
+- **C.** hanya petunjuk 1 karena semua pengambilan harus selalu bersamaan
+- **D.** hanya petunjuk 2 karena mengambil dua warna sebelum menempel dilarang oleh soal
 
 **Kunci: B.** Tidak ada syarat harus mengambil semua dahulu ataupun harus langsung menempel setelah mengambil. Kedua urutan menjaga hubungan yang benar-benar diberikan.
 
-## 46. Sedang
+## 46. Sedang — ID 32732
 
 Bidak mulai di tengah papan yang cukup luas, menghadap utara. Empat kali [maju satu; putar kanan seperempat putaran di tempat] menghasilkan ...
 
-A. kembali ke posisi awal tetapi menghadap timur
-B. satu petak timur dari awal dan menghadap selatan
-C. kembali ke posisi awal dan menghadap utara
-D. empat petak utara dari awal
+- **A.** kembali ke posisi awal tetapi menghadap timur
+- **B.** satu petak timur dari awal dan menghadap selatan
+- **C.** kembali ke posisi awal dan menghadap utara
+- **D.** empat petak utara dari awal
 
 **Kunci: C.** Empat langkah menuju utara, timur, selatan, barat membentuk lintasan persegi kecil. Empat putaran kanan juga mengembalikan hadap semula. Papan dinyatakan cukup untuk seluruh lintasan.
 
-## 47. Sedang
+## 47. Sedang — ID 32734
 
-Untuk pola A–B–B yang diulang lima kali, posisi 6 memuat ...
+Sebuah deret mengulang B–A–A–C sebanyak empat kali. Simbol pada tempat ke-11 adalah ... .
 
-A. B
-B. C
-C. A
-D. tidak ada huruf karena kelompok kedua belum dimulai
+- **A.** A
+- **B.** B
+- **C.** C
+- **D.** tidak ada simbol
 
-**Kunci: A.** Kelompok pertama posisi 1–3, kedua posisi 4–6. Posisi 6 adalah B terakhir kelompok kedua. Huruf C tidak termasuk pola yang diberikan.
+**Kunci: A.** Dua kelompok pertama mengisi posisi 1–8. Posisi 11 adalah tempat ketiga dalam kelompok ketiga, yaitu A.
 
-## 48. Sedang
+## 48. Sedang — ID 32736
 
 Dua algoritma menghasilkan posisi akhir sama. Apakah itu menjamin semua langkah perjalanannya sama?
 
-A. pasti sama karena tujuan menentukan satu-satunya jalan
-B. belum tentu; satu algoritma dapat mengambil jalan memutar lalu tiba di tempat sama
-C. pasti berbeda jumlah langkah meski belum dibaca
-D. tidak mungkin dua algoritma mencapai posisi yang sama
+- **A.** pasti sama karena tujuan menentukan satu-satunya jalan
+- **B.** belum tentu; satu algoritma dapat mengambil jalan memutar lalu tiba di tempat sama
+- **C.** pasti berbeda jumlah langkah meski belum dibaca
+- **D.** tidak mungkin dua algoritma mencapai posisi yang sama
 
 **Kunci: B.** Posisi akhir tidak memuat seluruh riwayat perjalanan. Perlu menelusuri tiap perintah untuk membandingkan lintasan dan panjangnya.
 
-## 49. Sedang
+## 49. Sedang — ID 32738
 
-Sebuah cap awal sudah ada. Jalankan Ulangi 4 kali [beri dua cap]. Banyak cap sesudah semua perintah ialah ...
+Pada lembar awal terdapat dua cap kotak. Mesin menambah satu cap kotak dan dua cap bulat pada setiap putaran. Setelah tiga putaran, ada ... .
 
-A. 8
-B. 9
-C. 5
-D. 10
+- **A.** 3 kotak dan 6 bulat
+- **B.** 5 kotak dan 6 bulat
+- **C.** 6 kotak dan 5 bulat
+- **D.** 5 kotak dan 8 bulat
 
-**Kunci: B.** Pengulangan menambah delapan cap pada satu yang sudah ada, sehingga sembilan. Keadaan awal tidak boleh terlupakan ketika menghitung hasil akhir.
+**Kunci: B.** Dua kotak awal ditambah tiga menjadi lima. Enam bulat berasal dari tiga putaran dikali dua.
 
-## 50. Sedang
+## 50. Sedang — ID 32740
 
-Daftar instruksi memuat 12 kali kata tepuk berturut-turut. Petunjuk pengulangan paling singkat dari pilihan berikut yang menghasilkan tepat daftar itu ialah ...
+Dua belas tepuk berurutan diikuti satu ketuk diminta pada latihan ritme. Catatan paling tepat dari pilihan berikut ialah ... .
 
-A. Ulangi 12 kali [tepuk]
-B. Ulangi 12 kali [tepuk; tepuk]
-C. Ulangi 6 kali [tepuk]
-D. tepuk; Ulangi 12 kali [tepuk]
+- **A.** Ulangi 12 kali [tepuk]; ketuk.
+- **B.** Ulangi 12 kali [tepuk; ketuk].
+- **C.** Ketuk; Ulangi 12 kali [tepuk].
+- **D.** Ulangi 6 kali [tepuk]; ketuk.
 
-**Kunci: A.** Ulangi 12 kali [tepuk] memuat tepat dua belas tepuk. Enam tepuk kurang, dua tepuk dikali dua belas berlebih, dan tepuk awal tambahan di luar dua belas pengulangan menjadi tiga belas.
+**Kunci: A.** Pengulangan berisi tepuk saja, sehingga dua belas tepuk muncul sebelum satu ketuk penutup.
 
-## 51. Sedang
+## 51. Sedang — ID 32742
 
 Dalam gambar garis, perintah angkat pena hanya menghentikan tinta, tidak memindahkan pena. Setelah angkat pena, geser kanan 2 petak, lalu turunkan pena, bagian geser itu ...
 
-A. mengubah posisi pena tanpa membuat garis
-B. mengubah arah kanan menjadi kiri
-C. membuat garis dua petak meskipun pena terangkat
-D. menghapus garis yang sudah ada
+- **A.** mengubah posisi pena tanpa membuat garis
+- **B.** mengubah arah kanan menjadi kiri
+- **C.** membuat garis dua petak meskipun pena terangkat
+- **D.** menghapus garis yang sudah ada
 
 **Kunci: A.** Aturan membedakan perpindahan alat dan jejak tinta. Posisi bergerak dua petak, tetapi tinta hanya muncul saat pena diturunkan.
 
-## 52. Sedang
+## 52. Sedang — ID 32744
 
-Kartu 1 menulis [A; B] tiga kali. Kartu 2 menulis A tiga kali lalu B tiga kali. Apa perbedaannya?
+Dua pita dibuat: P mengulang M–B tiga kali, Q menaruh tiga M lalu tiga B. Pernyataan tepat ialah ... .
 
-A. urutan sama dan jumlah A berbeda
-B. jumlah A dan B sama, tetapi urutannya berbeda
-C. kartu 2 tidak memiliki B
-D. kartu 1 memiliki enam A
+- **A.** keduanya berjumlah enam simbol dan simbol B pertama di tempat kedua
+- **B.** keduanya berjumlah enam simbol, tetapi tempat simbol B pertama berbeda
+- **C.** P lebih panjang daripada Q karena berganti-ganti
+- **D.** Q memiliki lebih banyak B daripada P
 
-**Kunci: B.** Kartu 1 menghasilkan A–B–A–B–A–B, kartu 2 A–A–A–B–B–B. Banyak tiap huruf sama, tetapi penggabungan kelompok berbeda.
+**Kunci: B.** P adalah MBMBMB, sehingga B pertama di posisi 2. Q adalah MMMBBB sehingga B pertama di posisi 4. Jumlah tiap jenis tetap tiga.
 
-## 53. Sedang
+## 53. Sedang — ID 32746
 
-Petunjuk melukis meminta warna kuning dahulu, lalu biru menutupi sebagian kuning. Teman menjalankan biru dahulu, lalu kuning di atasnya. Mengapa kesamaan dua warna belum membuktikan hasil sesuai?
+Stiker hijau dan biru diletakkan tepat bertumpuk. Semula biru berada di atas hijau; lalu percobaan diulang dengan urutan menempel dibalik. Apa yang berubah?
 
-A. warna biru berubah menjadi alat lain
-B. urutan selalu menghapus semua kuning
-C. dua warna tidak dapat digunakan pada algoritma
-D. urutan dapat mengubah warna yang berada paling atas
+- **A.** Jumlah stiker yang dipakai.
+- **B.** Bentuk tempat menempel kedua stiker.
+- **C.** Warna asli kedua stiker.
+- **D.** Warna yang terlihat di bagian atas.
 
-**Kunci: D.** Pada bagian bertumpuk, yang dikerjakan terakhir berada di lapisan atas menurut model ini. Daftar bahan sama tidak menetapkan susunan lapisan sama.
+**Kunci: D.** Jika stiker diletakkan bertumpuk, yang terakhir ditempel berada di paling atas. Membalik urutan menukar warna yang terlihat di atas.
 
-## 54. Sedang
+## 54. Sedang — ID 32748
 
 Paket perintah berisi maju satu lalu putar kiri. Bidak mula-mula menghadap timur. Setelah dua paket, posisinya ...
 
-A. dua petak timur dari awal, menghadap timur
-B. satu petak timur dan satu petak utara dari awal, menghadap barat
-C. satu petak barat dan satu petak selatan dari awal, menghadap timur
-D. kembali ke awal dan menghadap barat
+- **A.** dua petak timur dari awal, menghadap timur
+- **B.** satu petak timur dan satu petak utara dari awal, menghadap barat
+- **C.** satu petak barat dan satu petak selatan dari awal, menghadap timur
+- **D.** kembali ke awal dan menghadap barat
 
 **Kunci: B.** Paket pertama maju timur lalu hadap utara. Paket kedua maju utara lalu hadap barat. Putar dilakukan setelah langkah, sehingga tidak boleh mendahulukan putaran.
 
-## 55. Sedang
+## 55. Sedang — ID 32750
 
-Urutan awal ialah A–B–C–A–B–C–D. Penulisan ringkas yang persis sama ialah ...
+Pita bertuliskan X–A–C–A–C–A–C–Y. Kelompok berulang yang tepat berada di antara X dan Y. Catatan ringkasnya ialah ... .
 
-A. A; B; Ulangi 2 kali [C; D]
-B. D; Ulangi 2 kali [A; B; C]
-C. Ulangi 2 kali [A; B; C]; D
-D. Ulangi 2 kali [A; B; C; D]
+- **A.** Ulangi 3 kali [X; A; C]; Y.
+- **B.** X; Ulangi 3 kali [C; A]; Y.
+- **C.** X; Ulangi 3 kali [A; C]; Y.
+- **D.** X; Ulangi 2 kali [A; C]; Y.
 
-**Kunci: C.** D hanya ada sekali pada ujung, sehingga ditempatkan di luar setelah dua kelompok A–B–C. Memasukkan D ke dalam kelompok membuatnya muncul dua kali.
+**Kunci: C.** X dan Y masing-masing muncul sekali di ujung. Enam simbol tengah merupakan tiga salinan AC.
 
-## 56. Sedang
+## 56. Sedang — ID 32752
 
-Petunjuk meminta enam titik tersusun dua baris, setiap baris tiga titik. Apa yang belum cukup jika hanya ditulis “beri enam titik”?
+Tujuannya membuat delapan titik dalam dua baris yang sama panjang. Teman sudah mempunyai perintah “buat delapan titik”. Tambahan yang paling penting ialah ... .
 
-A. jumlah titik keseluruhan
-B. aturan penempatan ke dua baris
-C. bahwa enam bukan lima
-D. nama bentuk titik
+- **A.** buat dua titik di baris atas dan enam di bawah
+- **B.** buat empat titik di tiap baris
+- **C.** buat delapan titik dalam satu baris
+- **D.** buat empat baris berisi dua titik
 
-**Kunci: B.** Banyak titik sudah tepat, tetapi tata letak belum dijelaskan. Algoritma untuk hasil tertentu perlu memuat ciri penting hasil, termasuk susunan yang diminta.
+**Kunci: B.** Dua baris sama panjang dengan total delapan mengharuskan masing-masing empat.
 
-## 57. Sedang
+## 57. Sedang — ID 32754
 
-Dalam satu permainan, perintah kiri berarti putar kiri di tempat; di permainan lain, kiri berarti geser satu petak ke kiri kertas. Sebelum menyalin algoritma, yang perlu dicek ialah ...
+Pada papan A, panah kanan selalu membuat bidak berpindah satu petak ke kanan kertas. Pada papan B, K berarti putar kanan di tempat. Apakah panah kanan dapat langsung diganti K dalam petunjuk papan A?
 
-A. apakah kata kiri mempunyai empat huruf
-B. siapa yang menulis lebih rapi
-C. warna sampul petunjuk saja
-D. makna perintah di kedua permainan
+- **A.** Ya; keduanya selalu memindahkan satu petak.
+- **B.** Ya; keduanya selalu berputar di tempat.
+- **C.** Tidak; keduanya bergerak berlawanan arah pada kertas.
+- **D.** Tidak; perpindahan dan perubahan arah hadap berbeda.
 
-**Kunci: D.** Kata sama dapat mewakili tindakan berbeda. Kesetaraan algoritma tidak dinilai dari kesamaan tulisan sebelum arti perintahnya diperjelas.
+**Kunci: D.** Panah kanan mengubah posisi, sedangkan K mengubah hadap. Makna perintah perlu dipertahankan ketika mengganti simbol.
 
-## 58. Sedang
+## 58. Sedang — ID 32756
 
-Tiga putaran berisi [tepuk; ketuk], lalu satu ketuk tambahan. Banyak tepuk dan ketuk ialah ...
+Dua kali [tepuk; ketuk; ketuk], lalu satu tepuk penutup. Berapa tepuk dan ketuk yang terdengar?
 
-A. 3 tepuk dan 4 ketuk
-B. 4 tepuk dan 3 ketuk
-C. 3 tepuk dan 3 ketuk
-D. 4 tepuk dan 4 ketuk
+- **A.** 3 tepuk dan 4 ketuk
+- **B.** 2 tepuk dan 4 ketuk
+- **C.** 4 tepuk dan 3 ketuk
+- **D.** 3 tepuk dan 5 ketuk
 
-**Kunci: A.** Pengulangan menghasilkan tiga dari tiap bunyi. Perintah ketuk di luar kelompok menambah satu ketuk saja.
+**Kunci: A.** Dua putaran menghasilkan dua tepuk dan empat ketuk. Tepuk di luar kelompok membuat jumlah tepuk tiga.
 
-## 59. Sedang
+## 59. Sedang — ID 32758
 
 Di papan, ↑ dan ↓ masing-masing menggeser satu petak ke arah tetap pada kertas. Dari titik yang sama, program P = ↑ ↑ ↓ dan Q = ↑ menghasilkan ...
 
-A. posisi akhir berbeda dua petak
-B. jumlah perpindahan dan lintasan sama
-C. posisi akhir sama, tetapi P memakai lebih banyak perpindahan
-D. Q selalu berakhir di bawah titik awal
+- **A.** posisi akhir berbeda dua petak
+- **B.** jumlah perpindahan dan lintasan sama
+- **C.** posisi akhir sama, tetapi P memakai lebih banyak perpindahan
+- **D.** Q selalu berakhir di bawah titik awal
 
 **Kunci: C.** P bergerak naik dua lalu turun satu, bersih naik satu seperti Q. Namun P tiga perpindahan sedangkan Q satu, sehingga lintasan dan panjang tidak sama.
 
-## 60. Sedang
+## 60. Sedang — ID 32760
 
-Urutan B–A–B–A–B–A hendak ditulis sebagai satu kelompok berulang terpendek. Kelompok dan banyak pengulangannya ialah ...
+Sembilan simbol berderet A–B–C–A–B–C–A–B–C. Jika seluruh deret akan ditulis dari satu kelompok terpendek yang diulang utuh, kelompoknya adalah ... .
 
-A. [B; A], tiga kali
-B. [B; A; B], dua kali
-C. [B], enam kali
-D. [A; B], tiga kali
+- **A.** ABC, tiga kali
+- **B.** AB, empat kali
+- **C.** A, sembilan kali
+- **D.** BCA, tiga kali
 
-**Kunci: A.** Dua huruf B–A berulang tiga kali tepat dari awal. Memulai A–B menukar posisi setiap huruf, sedangkan kelompok B–A–B tidak cocok saat disambung dua kali.
+**Kunci: A.** Satu atau dua simbol pertama tidak dapat membentuk semua posisi dan panjang deret. ABC berulang tepat tiga kali sejak awal.
 
-## 61. Sulit
+## 61. Sulit — ID 86634
 
 Sebuah mesin cap mengikuti program: Ulangi 3 kali [cap bintang; cap lingkaran; cap lingkaran], lalu cap segitiga sekali. Semua cap dicetak berurutan pada satu baris yang awalnya kosong.
 
 Cap pada posisi 8 ialah ....
 
-A. segitiga
-B. lingkaran
-C. bintang
-D. belum ada cap
+- **A.** segitiga
+- **B.** lingkaran
+- **C.** bintang
+- **D.** belum ada cap
 
 **Kunci: B.** Tiga kelompok mengisi posisi 1–3, 4–6, 7–9. Posisi 8 adalah cap kedua pada kelompok ketiga.
 
-## 62. Sulit
+## 62. Sulit — ID 86636
 
 Sebuah mesin cap mengikuti program: Ulangi 3 kali [cap bintang; cap lingkaran; cap lingkaran], lalu cap segitiga sekali. Semua cap dicetak berurutan pada satu baris yang awalnya kosong.
 
 Banyak cap seluruhnya ialah ....
 
-A. 9
-B. 7
-C. 10
-D. 12
+- **A.** 9
+- **B.** 7
+- **C.** 10
+- **D.** 12
 
 **Kunci: C.** Pengulangan menghasilkan sembilan cap, lalu satu segitiga di luar pengulangan.
 
-## 63. Sulit
+## 63. Sulit — ID 86638
 
 Sebuah mesin cap mengikuti program: Ulangi 3 kali [cap bintang; cap lingkaran; cap lingkaran], lalu cap segitiga sekali. Semua cap dicetak berurutan pada satu baris yang awalnya kosong.
 
 Jika segitiga dipindah ke dalam kurung tanpa perubahan lain, yang terjadi ialah ....
 
-A. lingkaran berkurang menjadi tiga
-B. bintang muncul empat kali
-C. segitiga muncul tiga kali di sela akhir tiap kelompok
-D. segitiga tetap hanya satu di akhir baris
+- **A.** lingkaran berkurang menjadi tiga
+- **B.** bintang muncul empat kali
+- **C.** segitiga muncul tiga kali di sela akhir tiap kelompok
+- **D.** segitiga tetap hanya satu di akhir baris
 
 **Kunci: C.** Segitiga ikut dijalankan sekali setiap putaran, sehingga ada tiga segitiga dan susunannya berubah.
 
-## 64. Sulit
+## 64. Sulit — ID 86640
 
 Sebuah mesin cap mengikuti program: Ulangi 3 kali [cap bintang; cap lingkaran; cap lingkaran], lalu cap segitiga sekali. Semua cap dicetak berurutan pada satu baris yang awalnya kosong.
 
 Bagian pengulangan terpendek untuk sembilan cap sebelum segitiga ialah ....
 
-A. lingkaran–bintang–lingkaran, diulang tiga kali
-B. bintang–bintang–lingkaran, diulang tiga kali
-C. bintang–lingkaran–lingkaran, diulang tiga kali
-D. bintang–lingkaran, diulang empat kali
+- **A.** lingkaran–bintang–lingkaran, diulang tiga kali
+- **B.** bintang–bintang–lingkaran, diulang tiga kali
+- **C.** bintang–lingkaran–lingkaran, diulang tiga kali
+- **D.** bintang–lingkaran, diulang empat kali
 
 **Kunci: C.** Sembilan cap terdiri atas tiga salinan unit yang sama dimulai bintang, lalu dua lingkaran.
 
-## 65. Sulit
+## 65. Sulit — ID 86642
 
 Sebuah mesin cap mengikuti program: Ulangi 3 kali [cap bintang; cap lingkaran; cap lingkaran], lalu cap segitiga sekali. Semua cap dicetak berurutan pada satu baris yang awalnya kosong.
 
 Program lain mencetak tiga bintang, enam lingkaran, lalu satu segitiga. Dibanding program semula, ....
 
-A. jumlah bintang bertambah tiga
-B. segitiga menjadi bagian pengulangan
-C. urutan dan jumlah seluruh jenis sama
-D. jumlah tiap jenis sama, tetapi urutan berbeda
+- **A.** jumlah bintang bertambah tiga
+- **B.** segitiga menjadi bagian pengulangan
+- **C.** urutan dan jumlah seluruh jenis sama
+- **D.** jumlah tiap jenis sama, tetapi urutan berbeda
 
 **Kunci: D.** Mengelompokkan semua bintang dahulu mempertahankan jumlah, tetapi merusak selang bintang tiap tiga cap.
 
-## 66. Sulit
+## 66. Sulit — ID 86644
 
 Bidak di denah mulai di B2 menghadap utara. Baris A, B, C berurutan dari utara ke selatan; kolom 1–4 dari barat ke timur. M berarti maju satu petak sesuai hadap; K berarti putar kanan seperempat putaran di tempat. Programnya M–K–M–M–K–M. Semua petak yang dilalui bebas.
 
@@ -736,451 +738,451 @@ Posisi akhir bidak ialah ....
 
 
 
-A. B3
-B. C2
-C. A4
-D. B4
+- **A.** B3
+- **B.** C2
+- **C.** A4
+- **D.** B4
 
 **Kunci: D.** B2 menuju A2, berputar timur lalu ke A3 dan A4, berputar selatan lalu ke B4.
 
-## 67. Sulit
+## 67. Sulit — ID 86646
 
 Bidak di denah mulai di B2 menghadap utara. Baris A, B, C berurutan dari utara ke selatan; kolom 1–4 dari barat ke timur. M berarti maju satu petak sesuai hadap; K berarti putar kanan seperempat putaran di tempat. Programnya M–K–M–M–K–M. Semua petak yang dilalui bebas.
 
 Arah hadap akhir ialah ....
 
-A. utara
-B. timur
-C. barat
-D. selatan
+- **A.** utara
+- **B.** timur
+- **C.** barat
+- **D.** selatan
 
 **Kunci: D.** Dua putaran kanan mengubah utara menjadi timur, lalu selatan. M tidak mengubah hadap.
 
-## 68. Sulit
+## 68. Sulit — ID 86648
 
 Bidak di denah mulai di B2 menghadap utara. Baris A, B, C berurutan dari utara ke selatan; kolom 1–4 dari barat ke timur. M berarti maju satu petak sesuai hadap; K berarti putar kanan seperempat putaran di tempat. Programnya M–K–M–M–K–M. Semua petak yang dilalui bebas.
 
 Kapan bidak pertama kali mencapai baris A?
 
-A. setelah instruksi pertama
-B. setelah instruksi kedua
-C. setelah instruksi ketiga
-D. setelah instruksi keenam
+- **A.** setelah instruksi pertama
+- **B.** setelah instruksi kedua
+- **C.** setelah instruksi ketiga
+- **D.** setelah instruksi keenam
 
 **Kunci: A.** Instruksi pertama M memindahkan B2 ke A2. K berikutnya hanya mengubah hadap.
 
-## 69. Sulit
+## 69. Sulit — ID 86650
 
 Bidak di denah mulai di B2 menghadap utara. Baris A, B, C berurutan dari utara ke selatan; kolom 1–4 dari barat ke timur. M berarti maju satu petak sesuai hadap; K berarti putar kanan seperempat putaran di tempat. Programnya M–K–M–M–K–M. Semua petak yang dilalui bebas.
 
 Jika M terakhir dihapus, keadaan akhirnya menjadi ....
 
-A. A4 menghadap timur
-B. A4 menghadap selatan
-C. B3 menghadap selatan
-D. B4 menghadap timur
+- **A.** A4 menghadap timur
+- **B.** A4 menghadap selatan
+- **C.** B3 menghadap selatan
+- **D.** B4 menghadap timur
 
 **Kunci: B.** Putaran kanan kedua tetap dilakukan di A4. Yang dihapus hanya perpindahan dari A4 ke B4.
 
-## 70. Sulit
+## 70. Sulit — ID 86652
 
 Bidak di denah mulai di B2 menghadap utara. Baris A, B, C berurutan dari utara ke selatan; kolom 1–4 dari barat ke timur. M berarti maju satu petak sesuai hadap; K berarti putar kanan seperempat putaran di tempat. Programnya M–K–M–M–K–M. Semua petak yang dilalui bebas.
 
 Mengapa mengganti K dengan geser satu petak ke kanan kertas tidak mempertahankan program?
 
-A. K mengubah hadap tanpa berpindah, sedangkan geser mengubah tempat
-B. K dan geser selalu membawa ke petak sama
-C. M tidak lagi bergantung pada hadap
-D. geser kanan juga selalu mengubah hadap ke selatan
+- **A.** K mengubah hadap tanpa berpindah, sedangkan geser mengubah tempat
+- **B.** K dan geser selalu membawa ke petak sama
+- **C.** M tidak lagi bergantung pada hadap
+- **D.** geser kanan juga selalu mengubah hadap ke selatan
 
 **Kunci: A.** Dua tindakan mempunyai makna berbeda. Algoritma tidak dapat dipindahkan hanya dengan menyamakan kata kanan.
 
-## 71. Sulit
+## 71. Sulit — ID 86654
 
 Pena mulai di titik P. Perintah kanan atau kiri menggeser satu petak pada kertas. Saat pena turun, pergeseran menggambar garis; saat terangkat, tidak ada tinta. Program: turunkan pena; kanan; kanan; angkat pena; kanan; turunkan pena; kiri.
 
 Berapa pergeseran yang menggambar garis?
 
-A. 4
-B. 2
-C. 3
-D. 1
+- **A.** 4
+- **B.** 2
+- **C.** 3
+- **D.** 1
 
 **Kunci: C.** Dua kanan pertama dan kiri terakhir memakai pena turun. Kanan ketiga dilakukan saat pena terangkat.
 
-## 72. Sulit
+## 72. Sulit — ID 86656
 
 Pena mulai di titik P. Perintah kanan atau kiri menggeser satu petak pada kertas. Saat pena turun, pergeseran menggambar garis; saat terangkat, tidak ada tinta. Program: turunkan pena; kanan; kanan; angkat pena; kanan; turunkan pena; kiri.
 
 Posisi akhir pena terhadap P ialah ....
 
-A. dua petak kanan
-B. satu petak kanan
-C. tepat di P
-D. tiga petak kanan
+- **A.** dua petak kanan
+- **B.** satu petak kanan
+- **C.** tepat di P
+- **D.** tiga petak kanan
 
 **Kunci: A.** Ada tiga pergeseran kanan dan satu kiri, sehingga perpindahan bersih dua petak kanan.
 
-## 73. Sulit
+## 73. Sulit — ID 86658
 
 Pena mulai di titik P. Perintah kanan atau kiri menggeser satu petak pada kertas. Saat pena turun, pergeseran menggambar garis; saat terangkat, tidak ada tinta. Program: turunkan pena; kanan; kanan; angkat pena; kanan; turunkan pena; kiri.
 
 Ruas antara petak kedua dan ketiga di kanan P pada hasil akhir ....
 
-A. kosong karena pertama kali dilalui saat pena terangkat
-B. bergambar dua garis karena pena selalu turun
-C. tidak pernah dilalui pena
-D. bergambar garis karena dilalui kembali saat pena turun
+- **A.** kosong karena pertama kali dilalui saat pena terangkat
+- **B.** bergambar dua garis karena pena selalu turun
+- **C.** tidak pernah dilalui pena
+- **D.** bergambar garis karena dilalui kembali saat pena turun
 
 **Kunci: D.** Ruas itu mula-mula dilalui tanpa tinta, lalu digambar ketika pena bergerak kiri dari petak ketiga ke kedua.
 
-## 74. Sulit
+## 74. Sulit — ID 86660
 
 Pena mulai di titik P. Perintah kanan atau kiri menggeser satu petak pada kertas. Saat pena turun, pergeseran menggambar garis; saat terangkat, tidak ada tinta. Program: turunkan pena; kanan; kanan; angkat pena; kanan; turunkan pena; kiri.
 
 Apa yang terjadi jika instruksi kiri terakhir juga dilakukan saat pena terangkat?
 
-A. ruas kedua–ketiga tetap tidak bergaris
-B. posisi akhir berubah menjadi petak ketiga
-C. kedua garis pertama ikut terhapus
-D. pena kembali ke P
+- **A.** ruas kedua–ketiga tetap tidak bergaris
+- **B.** posisi akhir berubah menjadi petak ketiga
+- **C.** kedua garis pertama ikut terhapus
+- **D.** pena kembali ke P
 
 **Kunci: A.** Mengangkat pena mengubah tinta, bukan panjang atau arah perpindahan. Ruas terakhir tidak lagi digambar.
 
-## 75. Sulit
+## 75. Sulit — ID 86662
 
 Pena mulai di titik P. Perintah kanan atau kiri menggeser satu petak pada kertas. Saat pena turun, pergeseran menggambar garis; saat terangkat, tidak ada tinta. Program: turunkan pena; kanan; kanan; angkat pena; kanan; turunkan pena; kiri.
 
 Catatan yang cukup untuk menelusuri hasil program perlu memuat ....
 
-A. posisi akhir saja
-B. warna pena tanpa keadaan turun/angkat
-C. posisi dan keadaan turun/angkat pada tiap perpindahan
-D. jumlah kata kanan tanpa urutan
+- **A.** posisi akhir saja
+- **B.** warna pena tanpa keadaan turun/angkat
+- **C.** posisi dan keadaan turun/angkat pada tiap perpindahan
+- **D.** jumlah kata kanan tanpa urutan
 
 **Kunci: C.** Tinta yang terbentuk bergantung pada keadaan pena saat melewati setiap ruas, bukan hanya titik akhirnya.
 
-## 76. Sulit
+## 76. Sulit — ID 86664
 
 Program kartu menjalankan A = [ambil satu kartu merah; ambil satu kartu biru]. Program P mengulang A tiga kali. Program Q mengambil tiga merah dahulu, kemudian tiga biru. Persediaan cukup, dan kartu diletakkan berurutan saat diambil.
 
 Urutan hasil P ialah ....
 
-A. biru–merah–biru–merah–biru–merah
-B. merah–merah–merah–biru–biru–biru
-C. merah–biru–merah–biru–merah–biru
-D. merah–biru–biru–merah–merah–biru
+- **A.** biru–merah–biru–merah–biru–merah
+- **B.** merah–merah–merah–biru–biru–biru
+- **C.** merah–biru–merah–biru–merah–biru
+- **D.** merah–biru–biru–merah–merah–biru
 
 **Kunci: C.** Setiap pemanggilan A menghasilkan pasangan merah lalu biru. Tiga pasangan mempertahankan urutan itu.
 
-## 77. Sulit
+## 77. Sulit — ID 86666
 
 Program kartu menjalankan A = [ambil satu kartu merah; ambil satu kartu biru]. Program P mengulang A tiga kali. Program Q mengambil tiga merah dahulu, kemudian tiga biru. Persediaan cukup, dan kartu diletakkan berurutan saat diambil.
 
 Posisi paling awal hasil P dan Q berbeda ialah ....
 
-A. 3
-B. 2
-C. 4
-D. 1
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 1
 
 **Kunci: B.** Keduanya dimulai merah. Posisi kedua P biru, sedangkan Q masih merah.
 
-## 78. Sulit
+## 78. Sulit — ID 86668
 
 Program kartu menjalankan A = [ambil satu kartu merah; ambil satu kartu biru]. Program P mengulang A tiga kali. Program Q mengambil tiga merah dahulu, kemudian tiga biru. Persediaan cukup, dan kartu diletakkan berurutan saat diambil.
 
 Jika sasaran hanya mengumpulkan tiga kartu tiap warna tanpa mengatur urutan, ....
 
-A. keduanya tidak memenuhi karena ada enam kartu
-B. hanya P memenuhi karena memakai pengulangan
-C. hanya Q memenuhi karena mengelompokkan warna
-D. P dan Q sama-sama memenuhi sasaran itu
+- **A.** keduanya tidak memenuhi karena ada enam kartu
+- **B.** hanya P memenuhi karena memakai pengulangan
+- **C.** hanya Q memenuhi karena mengelompokkan warna
+- **D.** P dan Q sama-sama memenuhi sasaran itu
 
 **Kunci: D.** Kecocokan dinilai terhadap sasaran. Kedua program menghasilkan tiga merah dan tiga biru.
 
-## 79. Sulit
+## 79. Sulit — ID 86670
 
 Program kartu menjalankan A = [ambil satu kartu merah; ambil satu kartu biru]. Program P mengulang A tiga kali. Program Q mengambil tiga merah dahulu, kemudian tiga biru. Persediaan cukup, dan kartu diletakkan berurutan saat diambil.
 
 Jika sasaran mewajibkan kartu bergantian mulai merah, ....
 
-A. keduanya tidak memenuhi
-B. keduanya memenuhi
-C. Q memenuhi, P tidak
-D. P memenuhi, Q tidak
+- **A.** keduanya tidak memenuhi
+- **B.** keduanya memenuhi
+- **C.** Q memenuhi, P tidak
+- **D.** P memenuhi, Q tidak
 
 **Kunci: D.** P membentuk pasangan berulang, sedangkan Q menempatkan tiga merah berturutan.
 
-## 80. Sulit
+## 80. Sulit — ID 86672
 
 Program kartu menjalankan A = [ambil satu kartu merah; ambil satu kartu biru]. Program P mengulang A tiga kali. Program Q mengambil tiga merah dahulu, kemudian tiga biru. Persediaan cukup, dan kartu diletakkan berurutan saat diambil.
 
 A dipakai dua kali, lalu satu merah ditambahkan. Banyak kartu dan warna terakhir ialah ....
 
-A. lima kartu, terakhir merah
-B. enam kartu, terakhir biru
-C. lima kartu, terakhir biru
-D. empat kartu, terakhir merah
+- **A.** lima kartu, terakhir merah
+- **B.** enam kartu, terakhir biru
+- **C.** lima kartu, terakhir biru
+- **D.** empat kartu, terakhir merah
 
 **Kunci: A.** Dua A menghasilkan empat kartu. Tambahan merah menjadi kartu kelima dan terakhir.
 
-## 81. Sulit
+## 81. Sulit — ID 86674
 
 Algoritma memeriksa tiga kotak dari kiri ke kanan. Untuk setiap kotak: buka, periksa isi, lalu tutup. Barulah pindah ke kotak berikut. Seorang anak menulis buka semua kotak, periksa semua isi, lalu tutup semua kotak. Kedua cara masing-masing membuka, memeriksa, dan menutup setiap kotak satu kali.
 
 Perbedaan yang pasti ada ialah ....
 
-A. jumlah kotak yang diperiksa
-B. jenis tindakan pada satu kotak
-C. urutan tindakan antarkotak
-D. jumlah penutupan seluruhnya
+- **A.** jumlah kotak yang diperiksa
+- **B.** jenis tindakan pada satu kotak
+- **C.** urutan tindakan antarkotak
+- **D.** jumlah penutupan seluruhnya
 
 **Kunci: C.** Cara pertama menyelesaikan satu kotak sebelum berikutnya. Cara kedua mengumpulkan tindakan sejenis.
 
-## 82. Sulit
+## 82. Sulit — ID 86676
 
 Algoritma memeriksa tiga kotak dari kiri ke kanan. Untuk setiap kotak: buka, periksa isi, lalu tutup. Barulah pindah ke kotak berikut. Seorang anak menulis buka semua kotak, periksa semua isi, lalu tutup semua kotak. Kedua cara masing-masing membuka, memeriksa, dan menutup setiap kotak satu kali.
 
 Aturan tambahan mana yang membuat hanya cara pertama sah?
 
-A. setiap kotak wajib diperiksa sekali
-B. paling banyak satu kotak boleh terbuka pada saat yang sama
-C. seluruh kotak diproses dari kiri ke kanan pada tiap tahap
-D. setiap kotak harus ditutup pada akhir kegiatan
+- **A.** setiap kotak wajib diperiksa sekali
+- **B.** paling banyak satu kotak boleh terbuka pada saat yang sama
+- **C.** seluruh kotak diproses dari kiri ke kanan pada tiap tahap
+- **D.** setiap kotak harus ditutup pada akhir kegiatan
 
 **Kunci: B.** Cara kedua membuka semua kotak lebih dahulu, sehingga melanggar batas satu kotak terbuka.
 
-## 83. Sulit
+## 83. Sulit — ID 86678
 
 Algoritma memeriksa tiga kotak dari kiri ke kanan. Untuk setiap kotak: buka, periksa isi, lalu tutup. Barulah pindah ke kotak berikut. Seorang anak menulis buka semua kotak, periksa semua isi, lalu tutup semua kotak. Kedua cara masing-masing membuka, memeriksa, dan menutup setiap kotak satu kali.
 
 Jika aturan hanya menuntut tiap kotak diperiksa lalu ditutup, tanpa batas kotak terbuka, ....
 
-A. kedua cara dapat memenuhi aturan yang disebut
-B. cara pertama harus membuka tiap kotak dua kali
-C. kedua cara melanggar karena tahapnya berbeda
-D. cara kedua pasti melewatkan kotak tengah
+- **A.** kedua cara dapat memenuhi aturan yang disebut
+- **B.** cara pertama harus membuka tiap kotak dua kali
+- **C.** kedua cara melanggar karena tahapnya berbeda
+- **D.** cara kedua pasti melewatkan kotak tengah
 
 **Kunci: A.** Pada kedua cara, pemeriksaan tiap kotak mendahului penutupannya. Perbedaan urutan antarkotak belum dilarang.
 
-## 84. Sulit
+## 84. Sulit — ID 86680
 
 Algoritma memeriksa tiga kotak dari kiri ke kanan. Untuk setiap kotak: buka, periksa isi, lalu tutup. Barulah pindah ke kotak berikut. Seorang anak menulis buka semua kotak, periksa semua isi, lalu tutup semua kotak. Kedua cara masing-masing membuka, memeriksa, dan menutup setiap kotak satu kali.
 
 Penulisan yang paling jelas untuk cara pertama ialah ....
 
-A. ulangi untuk tiap kotak dari kiri: buka, periksa, tutup
-B. tutup, periksa, buka untuk tiap kotak
-C. ulangi tiga kali buka, lalu periksa sekali
-D. buka, lalu ulangi tiga kali periksa, lalu tutup
+- **A.** ulangi untuk tiap kotak dari kiri: buka, periksa, tutup
+- **B.** tutup, periksa, buka untuk tiap kotak
+- **C.** ulangi tiga kali buka, lalu periksa sekali
+- **D.** buka, lalu ulangi tiga kali periksa, lalu tutup
 
 **Kunci: A.** Batas pengulangan mencakup tiga tindakan yang harus selesai pada setiap kotak.
 
-## 85. Sulit
+## 85. Sulit — ID 86682
 
 Algoritma memeriksa tiga kotak dari kiri ke kanan. Untuk setiap kotak: buka, periksa isi, lalu tutup. Barulah pindah ke kotak berikut. Seorang anak menulis buka semua kotak, periksa semua isi, lalu tutup semua kotak. Kedua cara masing-masing membuka, memeriksa, dan menutup setiap kotak satu kali.
 
 Mengapa hasil akhir semua kotak tertutup belum cukup menilai algoritma?
 
-A. syarat selama pelaksanaan mungkin tetap dilanggar
-B. jumlah tindakan tidak dapat dicatat
-C. cara pertama tidak mempunyai hasil akhir
-D. kotak tertutup selalu berarti belum diperiksa
+- **A.** syarat selama pelaksanaan mungkin tetap dilanggar
+- **B.** jumlah tindakan tidak dapat dicatat
+- **C.** cara pertama tidak mempunyai hasil akhir
+- **D.** kotak tertutup selalu berarti belum diperiksa
 
 **Kunci: A.** Batas satu kotak terbuka menyangkut keadaan di tengah proses, yang tidak terlihat hanya dari hasil akhir.
 
-## 86. Sulit
+## 86. Sulit — ID 86684
 
 Sebuah aturan menggambar dimulai dengan satu titik. Pada setiap putaran, tambahkan satu garis lalu dua titik. Proses berhenti setelah tiga putaran lengkap. Titik awal tidak termasuk tindakan dalam putaran.
 
 Banyak titik pada akhir proses ialah ....
 
-A. 7
-B. 9
-C. 6
-D. 4
+- **A.** 7
+- **B.** 9
+- **C.** 6
+- **D.** 4
 
 **Kunci: A.** Titik awal satu, ditambah dua titik pada masing-masing dari tiga putaran: 1+6=7.
 
-## 87. Sulit
+## 87. Sulit — ID 86686
 
 Sebuah aturan menggambar dimulai dengan satu titik. Pada setiap putaran, tambahkan satu garis lalu dua titik. Proses berhenti setelah tiga putaran lengkap. Titik awal tidak termasuk tindakan dalam putaran.
 
 Banyak garis pada akhir proses ialah ....
 
-A. 6
-B. 3
-C. 4
-D. 7
+- **A.** 6
+- **B.** 3
+- **C.** 4
+- **D.** 7
 
 **Kunci: B.** Setiap putaran menambah satu garis. Titik awal tidak menambah garis.
 
-## 88. Sulit
+## 88. Sulit — ID 86688
 
 Sebuah aturan menggambar dimulai dengan satu titik. Pada setiap putaran, tambahkan satu garis lalu dua titik. Proses berhenti setelah tiga putaran lengkap. Titik awal tidak termasuk tindakan dalam putaran.
 
 Petunjuk mana menghasilkan proses yang sama?
 
-A. titik; garis; ulangi 3 kali [titik; titik]
-B. ulangi 3 kali [garis; titik]; titik
-C. titik; ulangi 3 kali [garis; titik; titik]
-D. ulangi 3 kali [titik; garis; titik; titik]
+- **A.** titik; garis; ulangi 3 kali [titik; titik]
+- **B.** ulangi 3 kali [garis; titik]; titik
+- **C.** titik; ulangi 3 kali [garis; titik; titik]
+- **D.** ulangi 3 kali [titik; garis; titik; titik]
 
 **Kunci: C.** Hanya petunjuk pertama menempatkan satu titik awal di luar pengulangan dan tiga unit garis–titik–titik.
 
-## 89. Sulit
+## 89. Sulit — ID 86690
 
 Sebuah aturan menggambar dimulai dengan satu titik. Pada setiap putaran, tambahkan satu garis lalu dua titik. Proses berhenti setelah tiga putaran lengkap. Titik awal tidak termasuk tindakan dalam putaran.
 
 Jika titik awal ikut dimasukkan ke setiap putaran, ....
 
-A. titik menjadi 3
-B. titik menjadi 9 dan tidak lagi sesuai
-C. garis menjadi 9
-D. titik tetap 7 karena garis tidak berubah
+- **A.** titik menjadi 3
+- **B.** titik menjadi 9 dan tidak lagi sesuai
+- **C.** garis menjadi 9
+- **D.** titik tetap 7 karena garis tidak berubah
 
 **Kunci: B.** Masing-masing putaran kini berisi tiga titik, sehingga totalnya sembilan, bukan tujuh.
 
-## 90. Sulit
+## 90. Sulit — ID 86692
 
 Sebuah aturan menggambar dimulai dengan satu titik. Pada setiap putaran, tambahkan satu garis lalu dua titik. Proses berhenti setelah tiga putaran lengkap. Titik awal tidak termasuk tindakan dalam putaran.
 
 Sesudah dua putaran lengkap, sebelum putaran ketiga, catatan yang benar ialah ....
 
-A. satu garis dan tujuh titik
-B. dua garis dan lima titik
-C. dua garis dan empat titik
-D. tiga garis dan lima titik
+- **A.** satu garis dan tujuh titik
+- **B.** dua garis dan lima titik
+- **C.** dua garis dan empat titik
+- **D.** tiga garis dan lima titik
 
 **Kunci: B.** Dua putaran menambah dua garis dan empat titik. Dengan titik awal, ada lima titik.
 
-## 91. Sulit
+## 91. Sulit — ID 86694
 
 Dua program untuk bidak di baris 1–9 dimulai pada petak 3. P = kanan 2; kiri 1; kanan 2. Q = kanan 3. Angka menyatakan banyak perpindahan satu petak dan setiap petak antara turut dilalui. Tidak ada lompatan.
 
 Posisi akhir P dan Q ialah ....
 
-A. keduanya petak 8
-B. P petak 5, Q petak 6
-C. P petak 6, Q petak 5
-D. keduanya petak 6
+- **A.** keduanya petak 8
+- **B.** P petak 5, Q petak 6
+- **C.** P petak 6, Q petak 5
+- **D.** keduanya petak 6
 
 **Kunci: D.** P berjalan 3–4–5–4–5–6, sedangkan Q 3–4–5–6. Keduanya berakhir di 6.
 
-## 92. Sulit
+## 92. Sulit — ID 86696
 
 Dua program untuk bidak di baris 1–9 dimulai pada petak 3. P = kanan 2; kiri 1; kanan 2. Q = kanan 3. Angka menyatakan banyak perpindahan satu petak dan setiap petak antara turut dilalui. Tidak ada lompatan.
 
 Jika ada penanda pada petak 4 yang dicatat setiap kali bidak memasukinya, ....
 
-A. keduanya dua kali
-B. P mencatat dua kali dan Q sekali
-C. keduanya sekali
-D. P sekali dan Q dua kali
+- **A.** keduanya dua kali
+- **B.** P mencatat dua kali dan Q sekali
+- **C.** keduanya sekali
+- **D.** P sekali dan Q dua kali
 
 **Kunci: B.** P memasuki 4 saat maju pertama dan saat mundur dari 5. Q hanya sekali melewati 4.
 
-## 93. Sulit
+## 93. Sulit — ID 86698
 
 Dua program untuk bidak di baris 1–9 dimulai pada petak 3. P = kanan 2; kiri 1; kanan 2. Q = kanan 3. Angka menyatakan banyak perpindahan satu petak dan setiap petak antara turut dilalui. Tidak ada lompatan.
 
 Program yang memakai lebih sedikit perpindahan satu petak ialah ....
 
-A. P, dengan dua perpindahan
-B. Q, dengan satu perpindahan
-C. Q, dengan tiga perpindahan
-D. P, dengan tiga perpindahan
+- **A.** P, dengan dua perpindahan
+- **B.** Q, dengan satu perpindahan
+- **C.** Q, dengan tiga perpindahan
+- **D.** P, dengan tiga perpindahan
 
 **Kunci: C.** P memakai 2+1+2=5 perpindahan; Q memakai tiga. Banyak baris instruksi berbeda dari banyak perpindahan.
 
-## 94. Sulit
+## 94. Sulit — ID 86700
 
 Dua program untuk bidak di baris 1–9 dimulai pada petak 3. P = kanan 2; kiri 1; kanan 2. Q = kanan 3. Angka menyatakan banyak perpindahan satu petak dan setiap petak antara turut dilalui. Tidak ada lompatan.
 
 Jika petak 5 menjadi terlarang, apakah Q tetap sah karena instruksinya langsung kanan 3?
 
-A. tidak, Q tetap melewati petak 5
-B. tidak, karena Q berakhir pada petak 5
-C. ya, karena akhir Q petak 6
-D. ya, angka 3 berarti melompati semua petak antara
+- **A.** tidak, Q tetap melewati petak 5
+- **B.** tidak, karena Q berakhir pada petak 5
+- **C.** ya, karena akhir Q petak 6
+- **D.** ya, angka 3 berarti melompati semua petak antara
 
 **Kunci: A.** Ketentuan menyebut tidak ada lompatan. Perjalanan Q dari 3 ke 6 melewati 4 dan 5.
 
-## 95. Sulit
+## 95. Sulit — ID 86702
 
 Dua program untuk bidak di baris 1–9 dimulai pada petak 3. P = kanan 2; kiri 1; kanan 2. Q = kanan 3. Angka menyatakan banyak perpindahan satu petak dan setiap petak antara turut dilalui. Tidak ada lompatan.
 
 Pengujian yang hanya membandingkan posisi akhir akan melewatkan ....
 
-A. posisi mulai yang sama-sama 3
-B. perbedaan lintasan dan banyak kunjungan penanda
-C. arah kanan pada instruksi pertama
-D. angka akhir yang sama-sama 6
+- **A.** posisi mulai yang sama-sama 3
+- **B.** perbedaan lintasan dan banyak kunjungan penanda
+- **C.** arah kanan pada instruksi pertama
+- **D.** angka akhir yang sama-sama 6
 
 **Kunci: B.** Dua program dapat berakhir sama dengan riwayat berbeda, sehingga tujuan uji perlu menentukan apa yang diperiksa.
 
-## 96. Sulit
+## 96. Sulit — ID 86704
 
 Mesin menyusun label dengan langkah: tulis nama, cetak label, lalu tempel label pada kotak. Pada draf salah, urutannya cetak label, tulis nama, tempel label. Pencetak memakai isi nama yang tersedia saat perintah cetak dijalankan; lembar yang sudah tercetak tidak berubah ketika nama kemudian ditulis.
 
 Kesalahan pertama pada draf ialah ....
 
-A. memakai tiga langkah untuk satu kotak
-B. menempel setelah pencetakan selesai
-C. menulis nama sebelum kotak ditutup
-D. mencetak sebelum nama yang diperlukan tersedia
+- **A.** memakai tiga langkah untuk satu kotak
+- **B.** menempel setelah pencetakan selesai
+- **C.** menulis nama sebelum kotak ditutup
+- **D.** mencetak sebelum nama yang diperlukan tersedia
 
 **Kunci: D.** Pencetak membutuhkan masukan nama. Menulis belakangan tidak memperbarui lembar yang sudah dicetak.
 
-## 97. Sulit
+## 97. Sulit — ID 86706
 
 Mesin menyusun label dengan langkah: tulis nama, cetak label, lalu tempel label pada kotak. Pada draf salah, urutannya cetak label, tulis nama, tempel label. Pencetak memakai isi nama yang tersedia saat perintah cetak dijalankan; lembar yang sudah tercetak tidak berubah ketika nama kemudian ditulis.
 
 Perbaikan dengan menukar dua langkah yang tepat ialah ....
 
-A. tukar tulis nama dan tempel label
-B. jalankan draf tanpa pertukaran
-C. tukar cetak label dan tempel label
-D. tukar cetak label dan tulis nama
+- **A.** tukar tulis nama dan tempel label
+- **B.** jalankan draf tanpa pertukaran
+- **C.** tukar cetak label dan tempel label
+- **D.** tukar cetak label dan tulis nama
 
 **Kunci: D.** Pertukaran dua langkah pertama mengembalikan tulis–cetak–tempel, sesuai hubungan masukan dan hasil.
 
-## 98. Sulit
+## 98. Sulit — ID 86708
 
 Mesin menyusun label dengan langkah: tulis nama, cetak label, lalu tempel label pada kotak. Pada draf salah, urutannya cetak label, tulis nama, tempel label. Pencetak memakai isi nama yang tersedia saat perintah cetak dijalankan; lembar yang sudah tercetak tidak berubah ketika nama kemudian ditulis.
 
 Label kosong telanjur dicetak. Mengapa menulis nama di data saja belum memperbaiki lembar itu?
 
-A. penempelan selalu mengisi nama otomatis
-B. pencetak tidak boleh mencetak nama
-C. data nama tidak dapat diperiksa
-D. lembar cetak tidak ikut berubah setelah pencetakan
+- **A.** penempelan selalu mengisi nama otomatis
+- **B.** pencetak tidak boleh mencetak nama
+- **C.** data nama tidak dapat diperiksa
+- **D.** lembar cetak tidak ikut berubah setelah pencetakan
 
 **Kunci: D.** Aturan menyatakan hasil cetak tetap. Lembar tersebut perlu penanganan tersendiri sesuai prosedur yang disepakati.
 
-## 99. Sulit
+## 99. Sulit — ID 86710
 
 Mesin menyusun label dengan langkah: tulis nama, cetak label, lalu tempel label pada kotak. Pada draf salah, urutannya cetak label, tulis nama, tempel label. Pencetak memakai isi nama yang tersedia saat perintah cetak dijalankan; lembar yang sudah tercetak tidak berubah ketika nama kemudian ditulis.
 
 Uji yang langsung memeriksa perbaikan urutan ialah ....
 
-A. hitung banyak huruf perintah saja
-B. periksa warna kotak tanpa menjalankan program
-C. masukkan nama baru, jalankan, lalu cocokkan label dengan nama itu
-D. tempel label lama pada kotak baru
+- **A.** hitung banyak huruf perintah saja
+- **B.** periksa warna kotak tanpa menjalankan program
+- **C.** masukkan nama baru, jalankan, lalu cocokkan label dengan nama itu
+- **D.** tempel label lama pada kotak baru
 
 **Kunci: C.** Masukan baru dan pencocokan hasil dapat menunjukkan apakah pencetakan memakai data yang dimaksud.
 
-## 100. Sulit
+## 100. Sulit — ID 86712
 
 Mesin menyusun label dengan langkah: tulis nama, cetak label, lalu tempel label pada kotak. Pada draf salah, urutannya cetak label, tulis nama, tempel label. Pencetak memakai isi nama yang tersedia saat perintah cetak dijalankan; lembar yang sudah tercetak tidak berubah ketika nama kemudian ditulis.
 
 Dua algoritma sama-sama mempunyai tiga langkah. Kesimpulan yang tepat ialah ....
 
-A. yang diawali cetak selalu lebih cepat dan benar
-B. jumlah langkah saja belum menentukan kebenaran urutan
-C. keduanya pasti mencetak nama sama
-D. tiga langkah menjamin seluruh masukan telah tersedia
+- **A.** yang diawali cetak selalu lebih cepat dan benar
+- **B.** jumlah langkah saja belum menentukan kebenaran urutan
+- **C.** keduanya pasti mencetak nama sama
+- **D.** tiga langkah menjamin seluruh masukan telah tersedia
 
 **Kunci: B.** Kebenaran juga bergantung pada urutan dan terpenuhinya kebutuhan tiap tahap.

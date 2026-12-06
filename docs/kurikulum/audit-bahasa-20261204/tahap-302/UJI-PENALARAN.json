@@ -1,0 +1,353 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "5b03699d8814b262f8a7b632298312340a3d904dc49c2d51e474a20ecc599f7d",
+  "scope": "40 independent semantic checks; 37 baseline finite aspects reproduced without source writes; 11 explicit adaptation or reasoning proofs. All quantitative models hypothetical.",
+  "original_verifier_sha256": "d6757da04594d6d82a75f352c691428cc4624ff53c4da5932ddc73a637fc2783",
+  "records": [
+    {
+      "number": 61,
+      "id": 42962,
+      "key": "D",
+      "answer": "listrik 2 dan panas 18; cahaya 6 merupakan aliran antaralat, bukan keluaran tambahan untuk dihitung lagi",
+      "reason": "Panas lampu14 dan panel4 menjadi18, listrik2; cahaya6 internal, total akhir20.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 42964,
+      "key": "B",
+      "answer": "Tidak; pada redup selisihnya 2, pada terang 1.",
+      "reason": "Redup besar4−kecil2=2; terang6−5=1, tidak sama.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 42966,
+      "key": "A",
+      "answer": "Jeda 2: tetap menyala, 9 token; jeda 4: padamkan saat jeda, 10 token.",
+      "reason": "Padam-jeda membutuhkan10, tetap menyala membutuhkan3+4+jeda sehingga9 atau11.",
+      "updated_model": [
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 42968,
+      "key": "D",
+      "answer": "Isi 6; 3 token tidak tersimpan.",
+      "reason": "Isi4+8 dibatasi10 overflow2, turun5, +6 dibatasi10 overflow1, turun4 menjadi6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 42970,
+      "key": "C",
+      "answer": "Awal 6; akhir A 4 dan B 8",
+      "reason": "A awal−2, B awal+2 berselisih4. Jika B dua kali A, A4 B8 sehingga awal6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 42972,
+      "key": "C",
+      "answer": "Listrik 3, panas 9; putaran kedua memakai bagian keluaran putaran pertama.",
+      "reason": "Putaran pertama panas6 dan listrik6; putaran kedua panas3, listrik3. Panas total9, listrik akhir3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 42974,
+      "key": "A",
+      "answer": "16 gerak awal; 8 panas",
+      "reason": "Satu kelompok4 awal menghasilkan2 gerak akhir dan2 panas, empat kelompok minimal untuk8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 42976,
+      "key": "D",
+      "answer": "Empat gabungan cahaya tersedia/tidak tersedia dengan beban ringan/berat, alat serta durasi sama.",
+      "reason": "Empat kombinasi memungkinkan perbandingan salah satu faktor saat faktor lain sama, dua lama tidak.",
+      "updated_model": "four cross-factor conditions"
+    },
+    {
+      "number": 69,
+      "id": 42978,
+      "key": "C",
+      "answer": "12 token",
+      "reason": "Awal12 memberi5,9,3,8,0; sebelum tugas R isi awal−4 harus minimal8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 42980,
+      "key": "C",
+      "answer": "3 menit; tidak, jumlah energi kedua tanda tetap 12 token.",
+      "reason": "Cahaya2×3=6, suara3×2=6. Sisa6 dibagi2 per menit menjadi3; tumpang tindih tak mengubah energi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 42982,
+      "key": "C",
+      "answer": "Satu A dan dua B; paling banyak 2 pemeriksaan diperlukan dalam keadaan tersulit",
+      "reason": "Semua B cahaya12, tepat satu A menambah2. Pemeriksaan awal B menyisakan dua kemungkinan, tambahan satu cukup.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 42984,
+      "key": "C",
+      "answer": "Ganti hanya simbol S dengan yang pasti baik, pertahankan T dan lampu baik; menyala berarti S lama, padam berarti T.",
+      "reason": "Lampu baik masih padam menghapus masalah lampu; jika S diganti dan menyala S lama, bila padam T.",
+      "updated_model": "virtual one-fault logic S/T",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 42986,
+      "key": "B",
+      "answer": "1 token",
+      "reason": "A perlu kiriman3+1=4, B3+2=5, total9 kurang 8, perlu tambahan satu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 42988,
+      "key": "D",
+      "answer": "Posisi kedua menggunakan sumber virtual baru: D1 memprediksi6, D2 memprediksi4.",
+      "reason": "D1 mengikuti sumber baru6, D2 mengikuti posisi kedua4; dua kondisi lama sejalan prediksi.",
+      "updated_model": "virtual predictions6 versus4",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 42990,
+      "key": "D",
+      "answer": "P paling sedikit 5 paling banyak 8; P 4 tidak cukup karena Q hanya dapat melengkapi sampai 19",
+      "reason": "Q maksimum15 sehingga P≥5; P sendiri≤8. P4 membutuhkan Q16, melanggar batas.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 42992,
+      "key": "D",
+      "answer": "6 token",
+      "reason": "Awal kosong, siang pertama6 harus disimpan agar sisa2 setelah malam4, ditambah siang2 cukup4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 42994,
+      "key": "B",
+      "answer": "Dua A dan satu B, atau satu A dan dua B.",
+      "reason": "Dua kombinasi memberi cahaya/panas10/8 dan8/10; semua satu jenis memberi6 pada salah satu sasaran.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 42996,
+      "key": "A",
+      "answer": "Tidak ada kelebihan pada catatan: 10 masuk ditambah simpanan awal 4 sama dengan keluaran 13 ditambah simpanan akhir 1",
+      "reason": "Sumber tersedia14 dan keluar8+5=13 serta tersimpan1, neraca sama.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 42998,
+      "key": "C",
+      "answer": "P 8, Q 0, R 2 token; sisa0.",
+      "reason": "P dua bagian ×4 tanda=8; Q sudah6; R naik2, total10.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 43000,
+      "key": "D",
+      "answer": "Pengganti menambah gerak akhir 1 dan menurunkan panas gabungan dari 12 menjadi 11; masukan awal serta bunyi akhir tetap",
+      "reason": "Motor pengganti gerak7→8, panas4→3; generator tetap panas8, sehingga total12→11.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 43002,
+      "key": "D",
+      "answer": "A memakai 13, B 16; A lebih hemat pada rencana ini walau B lebih hemat saat terang saja",
+      "reason": "A2×4+5×1=13, B2×3+5×2=16; pada terang B3<A4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 43004,
+      "key": "C",
+      "answer": "Tambahan 3; tersebar 3",
+      "reason": "Panas9, tertampung6, tersebar3, perlu3 tambahan untuk target9.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 43006,
+      "key": "D",
+      "answer": "Dua menit penuh; data cocok dengan rata-rata 2 per menit pada kedua selang, tetapi kelanjutan tepat itu tetap asumsi model",
+      "reason": "15→11 pada2 menit, 11→5 pada3, rata-rata2 keduanya; sisa5 cukup2 menit penuh.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 43008,
+      "key": "C",
+      "answer": "I dan IV",
+      "reason": "Suhu keduanya sejuk, cahaya berbeda, dan I bergerak pada suhu sejuk membantah keharusan hangat.",
+      "updated_model": "I/IV same cool state different light"
+    },
+    {
+      "number": 85,
+      "id": 43010,
+      "key": "A",
+      "answer": "N dan O, 5 menit",
+      "reason": "N2 menit mencakup M/G, O3 mencakup P; tidak ada satu video mencakup semua, pasangan minimum5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 43012,
+      "key": "C",
+      "answer": "P 7,5 token per lampu; Q 7 token.",
+      "reason": "P sisa20−3−1−1=15, dibagi2; Q20−3−3=14, dibagi2.",
+      "updated_model": [
+        7.5,
+        7
+      ],
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 43014,
+      "key": "D",
+      "answer": "Akhir 3 cocok; angka 5 membuat akhir+keluaran 15, melebihi awal+masukan 13 sebanyak 2",
+      "reason": "Tersedia4+9=13, keluar10, sisa3. Jika akhir5 jumlah15 melebihi13 sebanyak2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 43016,
+      "key": "A",
+      "answer": "Tidak ada urutan yang cukup.",
+      "reason": "Sesudah satu tugas, pengisian hanya sampai6, sisa dua tugas paling sedikit3+4=7, tak ada susunan memenuhi.",
+      "updated_model": "all permutations impossible: remaining minimum7 > capacity6",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 43018,
+      "key": "A",
+      "answer": "Simpan6 token dari siang dan gunakan A selama3 jam.",
+      "reason": "A membutuhkan6, B9. Penyimpan hanya6, sehingga A satu-satunya pilihan layak.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 43020,
+      "key": "D",
+      "answer": "Pada rencana pertama A 10 dan B 10 sama; pada rencana kedua A 14 dan B 11 sehingga B lebih hemat",
+      "reason": "Dua ringan satu berat: A2+2+6=10, B3+3+4=10; satu ringan dua berat:14 vs11.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 43022,
+      "key": "D",
+      "answer": "P dan Q: hemat 9 dari dua barang",
+      "reason": "P/Q kupon4 hemat9; R/S kupon4 hemat8, P/R7, triple termurah5; maksimum9.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 43024,
+      "key": "C",
+      "answer": "G 11 cocok; dua rekaman awal belum membuktikan aturan untuk semua masukan yang belum diuji",
+      "reason": "Dua selisih3 mendukung dugaan,14−3=11 jika berlaku; tidak memastikan semua masukan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 43026,
+      "key": "B",
+      "answer": "Salah satu sakelar cukup; baris hanya A tertutup membedakan.",
+      "reason": "Tabel hanya A atau hanya B memberi menyala, aturan wajib keduanya akan padam pada dua baris itu.",
+      "updated_model": "OR vs AND on one true input",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 43028,
+      "key": "D",
+      "answer": "Belum; kedua sumber dapat berperan sendiri, tetapi penjumlahan tepat belum ditetapkan.",
+      "reason": "Tiga keadaan tidak mencakup keduanya tersedia; tanpa aturan aditif, hasil4+7 bukan kepastian.",
+      "updated_model": "no both-sources observation or addition rule"
+    },
+    {
+      "number": 95,
+      "id": 43030,
+      "key": "B",
+      "answer": "Pada dua menit tengah, satu menit mempunyai 1 lampu dan satu menit 2 lampu; urutannya belum dapat ditentukan",
+      "reason": "Energi12 berarti6 lampu-menit; dua ujung3, tengah3 dan masing-masing minimal1, hanya1/2 atau2/1.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 43032,
+      "key": "C",
+      "answer": "B dan D sama dengan A; E lebih besar",
+      "reason": "A6/10=3/5, B3/5, D9/15 sama, E4/6=2/3 lebih, C1/2 kurang.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 43034,
+      "key": "B",
+      "answer": "Ketiganya cocok karena 20=9+8+3; besar simpanan awal dan akhirnya masing-masing belum diketahui",
+      "reason": "Masukan20 = keluaran17 + pertambahan3; dua nilai simpanan bisa0/3 atau5/8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 43036,
+      "key": "B",
+      "answer": "Cadangan2, kapasitas6",
+      "reason": "Jika2 dulu awal minimal2; bila6 dulu lalu2, kapasitas perlu minimal6. (2,6) memenuhi keduanya.",
+      "updated_model": {
+        "min_reserve": 2,
+        "min_capacity": 6,
+        "valid": true
+      },
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 43038,
+      "key": "B",
+      "answer": "Tambahkan 1 ke P; P/Q untuk A/B, R untuk C.",
+      "reason": "P4 tidak dapat menangani salah satu kebutuhan minimum5; tambah1 pada P membuat pembagian5/6/8 memenuhi5/5/7.",
+      "updated_model": "minimum one token to P",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 43040,
+      "key": "A",
+      "answer": "W dan U; total8, sisa0.",
+      "reason": "X/U9 biaya13 tidak sah; X/V7 biaya11, W/V6 biaya10, W/U8 biaya12 tertinggi.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

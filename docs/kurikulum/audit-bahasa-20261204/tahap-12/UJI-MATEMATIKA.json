@@ -1,0 +1,509 @@
+{
+  "status": "passed",
+  "count": 100,
+  "hard_count": 40,
+  "plan_sha256": "1ae77524f0a43c323cf7d58439621bc2d1301b37e2efb01c4028fe31f376ba7a",
+  "method": "Separate reference solutions using arithmetic, comparison, five visual readings, and finite enumeration for constrained choices.",
+  "checks": [
+    {
+      "number": 1,
+      "expected": "0",
+      "key_match": true
+    },
+    {
+      "number": 2,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 3,
+      "expected": "12",
+      "key_match": true
+    },
+    {
+      "number": 4,
+      "expected": "15",
+      "key_match": true
+    },
+    {
+      "number": 5,
+      "expected": "7",
+      "key_match": true
+    },
+    {
+      "number": 6,
+      "expected": "10",
+      "key_match": true
+    },
+    {
+      "number": 7,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 8,
+      "expected": "2 − 1 = 1",
+      "key_match": true
+    },
+    {
+      "number": 9,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 10,
+      "expected": "10",
+      "key_match": true
+    },
+    {
+      "number": 11,
+      "expected": "5",
+      "key_match": true
+    },
+    {
+      "number": 12,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 13,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 14,
+      "expected": "16",
+      "key_match": true
+    },
+    {
+      "number": 15,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 16,
+      "expected": "10 − 3",
+      "key_match": true
+    },
+    {
+      "number": 17,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 18,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 19,
+      "expected": "16",
+      "key_match": true
+    },
+    {
+      "number": 20,
+      "expected": "Ada 18, diambil 2.",
+      "key_match": true
+    },
+    {
+      "number": 21,
+      "expected": "0",
+      "key_match": true
+    },
+    {
+      "number": 22,
+      "expected": "11",
+      "key_match": true
+    },
+    {
+      "number": 23,
+      "expected": "9 − 5",
+      "key_match": true
+    },
+    {
+      "number": 24,
+      "expected": "5",
+      "key_match": true
+    },
+    {
+      "number": 25,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 26,
+      "expected": "Ya, sisa 8 dan diambil 8.",
+      "key_match": true
+    },
+    {
+      "number": 27,
+      "expected": "7",
+      "key_match": true
+    },
+    {
+      "number": 28,
+      "expected": "11",
+      "key_match": true
+    },
+    {
+      "number": 29,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 30,
+      "expected": "hasil pengurangan",
+      "key_match": true
+    },
+    {
+      "number": 31,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 32,
+      "expected": "15",
+      "key_match": true
+    },
+    {
+      "number": 33,
+      "expected": "8 + 8 = 16, bukan 15.",
+      "key_match": true
+    },
+    {
+      "number": 34,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 35,
+      "expected": "peti kedua",
+      "key_match": true
+    },
+    {
+      "number": 36,
+      "expected": "17",
+      "key_match": true
+    },
+    {
+      "number": 37,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 38,
+      "expected": "15 − □ = 4",
+      "key_match": true
+    },
+    {
+      "number": 39,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 40,
+      "expected": "12",
+      "key_match": true
+    },
+    {
+      "number": 41,
+      "expected": "6 dan 4",
+      "key_match": true
+    },
+    {
+      "number": 42,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 43,
+      "expected": "5 + 7 = 12",
+      "key_match": true
+    },
+    {
+      "number": 44,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 45,
+      "expected": "17 − 6",
+      "key_match": true
+    },
+    {
+      "number": 46,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 47,
+      "expected": "sama banyak",
+      "key_match": true
+    },
+    {
+      "number": 48,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 49,
+      "expected": "16",
+      "key_match": true
+    },
+    {
+      "number": 50,
+      "expected": "5",
+      "key_match": true
+    },
+    {
+      "number": 51,
+      "expected": "13",
+      "key_match": true
+    },
+    {
+      "number": 52,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 53,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 54,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 55,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 56,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 57,
+      "expected": "16 dan 9",
+      "key_match": true
+    },
+    {
+      "number": 58,
+      "expected": "18 − 9",
+      "key_match": true
+    },
+    {
+      "number": 59,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 60,
+      "expected": "12",
+      "key_match": true
+    },
+    {
+      "number": 61,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 62,
+      "expected": "7",
+      "key_match": true
+    },
+    {
+      "number": 63,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 64,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 65,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 66,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 67,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 68,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 69,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 70,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 71,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 72,
+      "expected": "10",
+      "key_match": true
+    },
+    {
+      "number": 73,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 74,
+      "expected": "Raka",
+      "key_match": true
+    },
+    {
+      "number": 75,
+      "expected": "12",
+      "key_match": true
+    },
+    {
+      "number": 76,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 77,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 78,
+      "expected": "7",
+      "key_match": true
+    },
+    {
+      "number": 79,
+      "expected": "6 dan 9",
+      "key_match": true
+    },
+    {
+      "number": 80,
+      "expected": "0",
+      "key_match": true
+    },
+    {
+      "number": 81,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 82,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 83,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 84,
+      "expected": "10",
+      "key_match": true
+    },
+    {
+      "number": 85,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 86,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 87,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 88,
+      "expected": "5",
+      "key_match": true
+    },
+    {
+      "number": 89,
+      "expected": "Tidak, selisih tetap 5.",
+      "key_match": true
+    },
+    {
+      "number": 90,
+      "expected": "11",
+      "key_match": true
+    },
+    {
+      "number": 91,
+      "expected": "5",
+      "key_match": true
+    },
+    {
+      "number": 92,
+      "expected": "5",
+      "key_match": true
+    },
+    {
+      "number": 93,
+      "expected": "4",
+      "key_match": true
+    },
+    {
+      "number": 94,
+      "expected": "9",
+      "key_match": true
+    },
+    {
+      "number": 95,
+      "expected": "3",
+      "key_match": true
+    },
+    {
+      "number": 96,
+      "expected": "6",
+      "key_match": true
+    },
+    {
+      "number": 97,
+      "expected": "8",
+      "key_match": true
+    },
+    {
+      "number": 98,
+      "expected": "2",
+      "key_match": true
+    },
+    {
+      "number": 99,
+      "expected": "11",
+      "key_match": true
+    },
+    {
+      "number": 100,
+      "expected": "5",
+      "key_match": true
+    }
+  ]
+}

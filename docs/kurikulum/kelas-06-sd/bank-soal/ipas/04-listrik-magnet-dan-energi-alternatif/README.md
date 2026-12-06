@@ -7,3 +7,11 @@
 5. [Data penulisan](AUTHORING.json), [asal setiap butir](ASAL-BUTIR.json), [kurasi](KURASI.json), [review](review.json), [bukti impor aktif](import-receipt.json).
 6. [Riset serta batas cakupan](../../RESEARCH.md), [verifikasi isi](../../VERIFIKASI-ISI-TAHAP-1.json), [audit bank](../../AUDIT-TAHAP-1.json), [verifikasi berkas](../../VERIFIKASI-TAHAP-1.json). Semua 100 butir cocok setelah dibaca kembali dari bank.
 7. Paket terbit dibekukan. Label kesulitan editorial belum dikalibrasi pada peserta/seleksi tertentu; pilihan ganda melengkapi praktik. Koreksi berikutnya perlu revisi tercatat yang mempertahankan ID dan memperhatikan kelas lain pada butir bersama.
+
+
+<!-- shared-language-20261204-302 -->
+
+## Sinkronisasi ID bersama — tahap 302
+
+1. 30 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 70 baris lain tidak berubah pada tahap ini. Kumulatif 30 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-302.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

@@ -1,0 +1,768 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 58,
+  "plan_sha256": "56813c3913bf64ee76018657624db7ed71ccfe0a100e8db66f14796366bb2f3b",
+  "scope": "100 individually reasoned keys; bounded arithmetic, scoring, schedule, observations, path models and validity. No real performance prescriptions or clinical inference.",
+  "records": [
+    {
+      "number": 1,
+      "id": 71860,
+      "answer": "Ketiganya termasuk kelompok keterampilan gerak dasar atletik.",
+      "key": "D",
+      "reason": "World Athletics groups include running, jumping and throwing; not a single equipment or measurement."
+    },
+    {
+      "number": 2,
+      "id": 71862,
+      "answer": "Lintasan lari.",
+      "key": "A",
+      "reason": "Track is the space between starting and finishing markers."
+    },
+    {
+      "number": 3,
+      "id": 71864,
+      "answer": "Area pendaratan.",
+      "key": "D",
+      "reason": "Landing area is the designated ending surface of a jump."
+    },
+    {
+      "number": 4,
+      "id": 71866,
+      "answer": "Menunggu arahan guru sampai area kosong.",
+      "key": "A",
+      "reason": "Never start while someone is in the target area; wait for teacher clearance."
+    },
+    {
+      "number": 5,
+      "id": 71868,
+      "answer": "Menunggu di tempat yang ditetapkan sampai dipanggil guru.",
+      "key": "B",
+      "reason": "Second participant waits until first has safely completed."
+    },
+    {
+      "number": 6,
+      "id": 71870,
+      "answer": "P.",
+      "key": "A",
+      "reason": "Diagram P has both foot shapes strictly behind red line."
+    },
+    {
+      "number": 7,
+      "id": 71872,
+      "answer": "R.",
+      "key": "D",
+      "reason": "R has both entirely ahead to the right."
+    },
+    {
+      "number": 8,
+      "id": 71874,
+      "answer": "Q.",
+      "key": "B",
+      "reason": "Only Q overlaps the actual red line."
+    },
+    {
+      "number": 9,
+      "id": 71876,
+      "answer": "Ke kiri pada gambar.",
+      "key": "D",
+      "reason": "Back of line is left; moving from ahead to behind is leftward."
+    },
+    {
+      "number": 10,
+      "id": 71878,
+      "answer": "Siapa yang akan menempuh lintasan paling cepat setelah tanda mulai.",
+      "key": "D",
+      "reason": "Static prestart foot positions reveal no elapsed track time."
+    },
+    {
+      "number": 11,
+      "id": 71880,
+      "answer": "Estafet.",
+      "key": "A",
+      "reason": "Sequential participants passing marker defines relay example."
+    },
+    {
+      "number": 12,
+      "id": 71882,
+      "answer": "Detik.",
+      "key": "B",
+      "reason": "Stopwatch reports time, seconds are time unit."
+    },
+    {
+      "number": 13,
+      "id": 71884,
+      "answer": "P.",
+      "key": "A",
+      "reason": "Same-distance comparable durations 12<14.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 14,
+      "id": 71886,
+      "answer": "Meteran.",
+      "key": "B",
+      "reason": "Tape measures distance rather than elapsed time."
+    },
+    {
+      "number": 15,
+      "id": 71888,
+      "answer": "Mendengarkan masukan guru dan mencoba lagi bila sudah siap.",
+      "key": "D",
+      "reason": "Teacher feedback and readiness support learning, not falsifying results."
+    },
+    {
+      "number": 16,
+      "id": 71890,
+      "answer": "Tubuh kembali menyentuh area yang disiapkan setelah melompat.",
+      "key": "A",
+      "reason": "Landing is return of body onto prepared surface after jumping."
+    },
+    {
+      "number": 17,
+      "id": 71892,
+      "answer": "Membantu mempersiapkan kegiatan yang aman.",
+      "key": "D",
+      "reason": "Preparation of footwear and track reduces avoidable hazards, not ranking participants."
+    },
+    {
+      "number": 18,
+      "id": 71894,
+      "answer": "Start dan finis.",
+      "key": "A",
+      "reason": "Start means beginning, finish means end."
+    },
+    {
+      "number": 19,
+      "id": 71896,
+      "answer": "Lokomotor.",
+      "key": "A",
+      "reason": "Travel between locations is locomotor movement."
+    },
+    {
+      "number": 20,
+      "id": 71898,
+      "answer": "Memberi tahu guru dan menunggu lintasan dinyatakan siap.",
+      "key": "D",
+      "reason": "Report obstruction and await safe clearance."
+    },
+    {
+      "number": 21,
+      "id": 71900,
+      "answer": "Melempar.",
+      "key": "C",
+      "reason": "Throw sends an object away from the body to target."
+    },
+    {
+      "number": 22,
+      "id": 71902,
+      "answer": "Tetap menunggu arahan mengambil bola.",
+      "key": "D",
+      "reason": "Both stopped ball and teacher clearance are required."
+    },
+    {
+      "number": 23,
+      "id": 71904,
+      "answer": "Jarak hasil yang sah.",
+      "key": "C",
+      "reason": "Longest valid distance is the stated criterion."
+    },
+    {
+      "number": 24,
+      "id": 71906,
+      "answer": "Bola busa yang diberikan guru.",
+      "key": "A",
+      "reason": "Use the approved suitable equipment only."
+    },
+    {
+      "number": 25,
+      "id": 71908,
+      "answer": "Hasil sah teman sesuai yang ditunjukkan pengukuran.",
+      "key": "D",
+      "reason": "Record actual valid measurements fairly."
+    },
+    {
+      "number": 26,
+      "id": 71910,
+      "answer": "Ari.",
+      "key": "D",
+      "reason": "Nisa first, Ari next; direct handover Nisa to Ari."
+    },
+    {
+      "number": 27,
+      "id": 71912,
+      "answer": "Mendengarkan petunjuk bersama dan berlatih penyerahan sesuai arahan guru.",
+      "key": "C",
+      "reason": "Common instruction before event supports coordinated handovers."
+    },
+    {
+      "number": 28,
+      "id": 71914,
+      "answer": "Mempersiapkan tubuh secara bertahap sebelum kegiatan utama.",
+      "key": "A",
+      "reason": "Warmup prepares body gradually, not proof of performance."
+    },
+    {
+      "number": 29,
+      "id": 71916,
+      "answer": "Memberi semangat tanpa mengejek atau memaksa melampaui kemampuan.",
+      "key": "A",
+      "reason": "Encouragement without pressure respects differing ability and safety."
+    },
+    {
+      "number": 30,
+      "id": 71918,
+      "answer": "Berhenti, memberi tahu guru, dan mengikuti arahan sebelum melanjutkan.",
+      "key": "D",
+      "reason": "Stop on discomfort and seek trusted adult guidance."
+    },
+    {
+      "number": 31,
+      "id": 71920,
+      "answer": "15 detik.",
+      "key": "D",
+      "reason": "6+9=15.",
+      "bounded_model": "15"
+    },
+    {
+      "number": 32,
+      "id": 71922,
+      "answer": "3 detik.",
+      "key": "B",
+      "reason": "31−28=3.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 33,
+      "id": 71924,
+      "answer": "B, lebih kecil satu detik.",
+      "key": "C",
+      "reason": "A 17, B 16, B shorter by one.",
+      "bounded_model": "(17, 16)"
+    },
+    {
+      "number": 34,
+      "id": 71926,
+      "answer": "Jarak yang ditempuh berbeda.",
+      "key": "A",
+      "reason": "One versus two laps means unequal distance."
+    },
+    {
+      "number": 35,
+      "id": 71928,
+      "answer": "Pada dua percobaan itu, waktu kedua lebih kecil satu detik.",
+      "key": "A",
+      "reason": "9−8=1; observed comparison only.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 36,
+      "id": 71930,
+      "answer": "115 cm.",
+      "key": "C",
+      "reason": "130−15=115.",
+      "bounded_model": "115"
+    },
+    {
+      "number": 37,
+      "id": 71932,
+      "answer": "20 cm.",
+      "key": "A",
+      "reason": "125−105=20.",
+      "bounded_model": "20"
+    },
+    {
+      "number": 38,
+      "id": 71934,
+      "answer": "B, lebih jauh 5 cm.",
+      "key": "D",
+      "reason": "A130, B135, B5 farther.",
+      "bounded_model": "(130, 135, 5)"
+    },
+    {
+      "number": 39,
+      "id": 71936,
+      "answer": "115 cm.",
+      "key": "B",
+      "reason": "Given nearest mark convention, min of115,124.",
+      "bounded_model": "115"
+    },
+    {
+      "number": 40,
+      "id": 71938,
+      "answer": "Angka pada meteran di garis awal.",
+      "key": "D",
+      "reason": "Ending coordinate alone cannot reveal interval length."
+    },
+    {
+      "number": 41,
+      "id": 71940,
+      "answer": "Rani saja.",
+      "key": "D",
+      "reason": "Only Rani has successful target and line compliance.",
+      "bounded_model": "['Rani']"
+    },
+    {
+      "number": 42,
+      "id": 71942,
+      "answer": "5 poin.",
+      "key": "A",
+      "reason": "1+3+1=5.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 43,
+      "id": 71944,
+      "answer": "B, satu-satunya hasil sah di antara keduanya.",
+      "key": "C",
+      "reason": "Only B valid; long invalid throw excluded."
+    },
+    {
+      "number": 44,
+      "id": 71946,
+      "answer": "Yang pertama mengutamakan ketepatan sasaran, yang kedua jarak.",
+      "key": "A",
+      "reason": "Accuracy versus distance are distinct scoring aims."
+    },
+    {
+      "number": 45,
+      "id": 71948,
+      "answer": "Jarak tercatat sama, status sah kedua hasil belum sama-sama diketahui.",
+      "key": "C",
+      "reason": "Distance equality does not resolve unknown validity."
+    },
+    {
+      "number": 46,
+      "id": 71950,
+      "answer": "Detik 9.",
+      "key": "C",
+      "reason": "7+2=9.",
+      "bounded_model": "9"
+    },
+    {
+      "number": 47,
+      "id": 71952,
+      "answer": "26 detik.",
+      "key": "A",
+      "reason": "8+9+7+2=26.",
+      "bounded_model": "26"
+    },
+    {
+      "number": 48,
+      "id": 71954,
+      "answer": "Sita masih menunggu penyerahan dari Danu.",
+      "key": "C",
+      "reason": "Sita awaits handover after Danu finishes; not yet received."
+    },
+    {
+      "number": 49,
+      "id": 71956,
+      "answer": "P lebih singkat dua detik.",
+      "key": "B",
+      "reason": "P added2, Q4, difference2.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 50,
+      "id": 71958,
+      "answer": "Total diubah menjadi 27 detik; rincian tetap.",
+      "key": "D",
+      "reason": "24+2+1=27.",
+      "bounded_model": "27"
+    },
+    {
+      "number": 51,
+      "id": 71960,
+      "answer": "Jarak lintasan dan kondisi penting lain.",
+      "key": "C",
+      "reason": "Equal distance and other relevant conditions isolate surface better."
+    },
+    {
+      "number": 52,
+      "id": 71962,
+      "answer": "Q tidak memasukkan selang awal yang dihitung P.",
+      "key": "C",
+      "reason": "Q started later, same end; duration omits initial interval."
+    },
+    {
+      "number": 53,
+      "id": 71964,
+      "answer": "Mengikuti garis awal yang sama sesuai aturan dan mencatat ulang jika diperlukan.",
+      "key": "C",
+      "reason": "Use same rule-compliant baseline for comparison."
+    },
+    {
+      "number": 54,
+      "id": 71966,
+      "answer": "Belum; cara ukur juga berubah, dan keadaan lain belum tentu sama.",
+      "key": "C",
+      "reason": "Measurement changed along with surface; no exclusive causal conclusion."
+    },
+    {
+      "number": 55,
+      "id": 71968,
+      "answer": "B memiliki bagian lebih besar: 4 dari 5 dibanding 6 dari 10.",
+      "key": "B",
+      "reason": "6/10=0.6, 4/5=0.8, B higher.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 56,
+      "id": 71970,
+      "answer": "Siapa yang menempuh jarak lebih jauh.",
+      "key": "D",
+      "reason": "Step lengths absent, no distance ranking from counts."
+    },
+    {
+      "number": 57,
+      "id": 71972,
+      "answer": "B, sejauh 10 petak dibanding A delapan petak.",
+      "key": "C",
+      "reason": "A8×1=8, B5×2=10.",
+      "bounded_model": "(8, 10)"
+    },
+    {
+      "number": 58,
+      "id": 71974,
+      "answer": "Enam petak.",
+      "key": "D",
+      "reason": "Total distance4+2=6, ending net2.",
+      "bounded_model": "6"
+    },
+    {
+      "number": 59,
+      "id": 71976,
+      "answer": "Tiga putaran.",
+      "key": "C",
+      "reason": "One slot per round for three groups requires3.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 60,
+      "id": 71978,
+      "answer": "Memastikan anggota itu mendapat petunjuk yang sama dari guru dan dapat mencoba sesuai arahan.",
+      "key": "B",
+      "reason": "Give the missed member same instruction, don't exclude or guess."
+    },
+    {
+      "number": 61,
+      "id": 71980,
+      "answer": "Dua kartu.",
+      "key": "A",
+      "reason": "5×6−2n=26 so n=2.",
+      "bounded_model": "[2]"
+    },
+    {
+      "number": 62,
+      "id": 71982,
+      "answer": "Dua susunan.",
+      "key": "B",
+      "reason": "Two alternating sequences of two fives/two sevens and no equal adjacent.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 63,
+      "id": 71984,
+      "answer": "Q.",
+      "key": "A",
+      "reason": "Q sum18 and difference0, both strictly smallest.",
+      "bounded_model": "('Q', 'Q')"
+    },
+    {
+      "number": 64,
+      "id": 71986,
+      "answer": "22 detik.",
+      "key": "D",
+      "reason": "Valid triples 5,7,8 or 6,7,8, plus2 handover gives 22 or23.",
+      "bounded_model": "22"
+    },
+    {
+      "number": 65,
+      "id": 71988,
+      "answer": "4, 8, 6, 10.",
+      "key": "C",
+      "reason": "Last10; third two greater than first and first<second forces4,8,6,10.",
+      "bounded_model": "[(4, 8, 6, 10)]"
+    },
+    {
+      "number": 66,
+      "id": 71990,
+      "answer": "4,4 m sekarang; paling tinggi mungkin 4,6 m.",
+      "key": "D",
+      "reason": "Max known valid4.4; R if valid4.6, Q invalid.",
+      "bounded_model": "(Fraction(22, 5), Fraction(23, 5))"
+    },
+    {
+      "number": 67,
+      "id": 71992,
+      "answer": "B saja.",
+      "key": "C",
+      "reason": "A=C=3/4, B=4/5 greater.",
+      "bounded_model": "'B'"
+    },
+    {
+      "number": 68,
+      "id": 71994,
+      "answer": "P.",
+      "key": "A",
+      "reason": "P7, Q6, R6 after validity check.",
+      "bounded_model": "(7, 6, 6)"
+    },
+    {
+      "number": 69,
+      "id": 71996,
+      "answer": "Q masih dapat mengungguli P, tetapi tidak pasti.",
+      "key": "D",
+      "reason": "Q can get8 vs P6 if 3 vs0, but P can remain ahead; not guaranteed.",
+      "bounded_model": "{False, True}"
+    },
+    {
+      "number": 70,
+      "id": 71998,
+      "answer": "Tiga.",
+      "key": "B",
+      "reason": "4 base plus2 per higher score, need at least3 high scores.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 71,
+      "id": 72000,
+      "answer": "Tiga.",
+      "key": "A",
+      "reason": "A first by exclusions, D before B among remaining3; three sequences.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 72,
+      "id": 72002,
+      "answer": "Dua.",
+      "key": "A",
+      "reason": "A fixed first and CD consecutive leaves BC D or CD B positions.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 73,
+      "id": 72004,
+      "answer": "A–C–B.",
+      "key": "C",
+      "reason": "All runs total21; among listed only ACB lacks A/B adjacency.",
+      "bounded_model": "[23, 24, 24, 24]"
+    },
+    {
+      "number": 74,
+      "id": 72006,
+      "answer": "Merah–biru–kuning.",
+      "key": "D",
+      "reason": "Red first, blue constrained not last, yellow last.",
+      "bounded_model": "[('M', 'B', 'K')]"
+    },
+    {
+      "number": 75,
+      "id": 72008,
+      "answer": "Lari: A, B, C; lompat: B, C, A.",
+      "key": "B",
+      "reason": "AB/BC/CA rotation gives both positions exactly once without conflict.",
+      "bounded_model": "[('ABC', 'BCA')]"
+    },
+    {
+      "number": 76,
+      "id": 72010,
+      "answer": "Q.",
+      "key": "D",
+      "reason": "Ranks yield P4, Q5, R3.",
+      "bounded_model": "(4, 5, 3)"
+    },
+    {
+      "number": 77,
+      "id": 72012,
+      "answer": "P menang gabungan atau seri; Q tidak mungkin unggul gabungan.",
+      "key": "D",
+      "reason": "P starts2–0, can deepen lead, stay ahead after tie, or tie overall; no Q lead.",
+      "bounded_model": "[(4, 0), (3, 1), (2, 2)]"
+    },
+    {
+      "number": 78,
+      "id": 72014,
+      "answer": "Lari Q, lempar R.",
+      "key": "C",
+      "reason": "Minimum run7 Q and maximum valid throw4.5 R.",
+      "bounded_model": "('Q', 'R')"
+    },
+    {
+      "number": 79,
+      "id": 72016,
+      "answer": "R dengan lima poin.",
+      "key": "A",
+      "reason": "P=2,Q=3,R=2+3=5 after validity correction.",
+      "bounded_model": "[2, 3, 5]"
+    },
+    {
+      "number": 80,
+      "id": 72018,
+      "answer": "Q lebih cepat rata-rata dalam model lari; P lebih jauh dalam lompat.",
+      "key": "B",
+      "reason": "Average distance/time P2,Q2.5 and jump P125>115.",
+      "bounded_model": "(Fraction(2, 1), Fraction(5, 2), True)"
+    },
+    {
+      "number": 81,
+      "id": 72020,
+      "answer": "12 petak.",
+      "key": "A",
+      "reason": "Rectangle perimeter10 plus AB2=12.",
+      "bounded_model": "12"
+    },
+    {
+      "number": 82,
+      "id": 72022,
+      "answer": "13 petak.",
+      "key": "D",
+      "reason": "A-D-C without B=5, C-B3, B-D5; minimum13.",
+      "bounded_model": "13"
+    },
+    {
+      "number": 83,
+      "id": 72024,
+      "answer": "11 petak.",
+      "key": "D",
+      "reason": "AB closed leaves chain A-D-C-B8, back to C3, total11.",
+      "bounded_model": "11"
+    },
+    {
+      "number": 84,
+      "id": 72026,
+      "answer": "Satu petak; Q lebih jauh.",
+      "key": "B",
+      "reason": "Via B A-D is 2+5=7; via C A-B 5+3=8. Difference1.",
+      "bounded_model": "[7, 8]"
+    },
+    {
+      "number": 85,
+      "id": 72028,
+      "answer": "Empat.",
+      "key": "C",
+      "reason": "Both visitation orders length10, two equivalent B-D routes each, four.",
+      "bounded_model": "(10, ['ABADA', 'ABCDA', 'ADABA', 'ADCBA'])"
+    },
+    {
+      "number": 86,
+      "id": 72030,
+      "answer": "4 menit 45 detik.",
+      "key": "A",
+      "reason": "8 trials×30 plus3×15 =285 seconds.",
+      "bounded_model": "285"
+    },
+    {
+      "number": 87,
+      "id": 72032,
+      "answer": "Lima.",
+      "key": "C",
+      "reason": "10 slots, two per round lower bound5; distinct pairs AB/CD/EA/BC/DE feasible.",
+      "bounded_model": "(5, [2, 2, 2, 2, 2])"
+    },
+    {
+      "number": 88,
+      "id": 72034,
+      "answer": "Sembilan menit.",
+      "key": "A",
+      "reason": "Three rounds each 2 plus inspection1 before each, total9.",
+      "bounded_model": "9"
+    },
+    {
+      "number": 89,
+      "id": 72036,
+      "answer": "P: T–L–J; Q: L–J–T.",
+      "key": "A",
+      "reason": "TLJ/LJT distinct simultaneous stations, no T in round2; only offered legal pair.",
+      "bounded_model": "[('TLJ', 'LJT')]"
+    },
+    {
+      "number": 90,
+      "id": 72038,
+      "answer": "40 detik.",
+      "key": "C",
+      "reason": "Six trials×25+2×10=170, erroneous6×35=210, difference40.",
+      "bounded_model": "40"
+    },
+    {
+      "number": 91,
+      "id": 72040,
+      "answer": "12 detik dan 11 detik.",
+      "key": "B",
+      "reason": "15−3=12; delayed start at4 gives11.",
+      "bounded_model": "(12, 11)"
+    },
+    {
+      "number": 92,
+      "id": 72042,
+      "answer": "Mulai 9, akhir 23, durasi 14 detik.",
+      "key": "B",
+      "reason": "Offset +4 shifts start and end to9,23; duration remains14.",
+      "bounded_model": "(9, 23, 14)"
+    },
+    {
+      "number": 93,
+      "id": 72044,
+      "answer": "P lebih cepat satu detik.",
+      "key": "B",
+      "reason": "B omitted2, Q14 vs P13, P1 shorter.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 94,
+      "id": 72046,
+      "answer": "B.",
+      "key": "B",
+      "reason": "Only B recorded exactly one less than every actual duration.",
+      "bounded_model": "['B']"
+    },
+    {
+      "number": 95,
+      "id": 72048,
+      "answer": "P selesai dalam waktu lebih sedikit, tetapi urutan kecepatan rata-rata belum dapat ditentukan.",
+      "key": "C",
+      "reason": "Only elapsed durations known, distances differ but not quantified; velocity ordering undetermined."
+    },
+    {
+      "number": 96,
+      "id": 72050,
+      "answer": "Tiga belum dilakukan, enam sah.",
+      "key": "D",
+      "reason": "12 scheduled−9 executed=3 pending, valid sum6.",
+      "bounded_model": "(3, 6)"
+    },
+    {
+      "number": 97,
+      "id": 72052,
+      "answer": "Ketiga percobaan tersisa harus sah.",
+      "key": "A",
+      "reason": "Three further valid needed with exactly three attempts remaining.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 98,
+      "id": 72054,
+      "answer": "Q dengan 130 cm.",
+      "key": "A",
+      "reason": "Valid maxima P125,Q130,R128; Q highest.",
+      "bounded_model": "[125, 130, 128]"
+    },
+    {
+      "number": 99,
+      "id": 72056,
+      "answer": "10 percobaan berbeda, tujuh sah.",
+      "key": "C",
+      "reason": "Remove two duplicate attempts, only one duplicated valid: total10 valid7.",
+      "bounded_model": "(10, 7)"
+    },
+    {
+      "number": 100,
+      "id": 72058,
+      "answer": "A ke lempar, B ke lompat, C ke lari.",
+      "key": "B",
+      "reason": "A missing throw, B jump, C run; distinct stations in final round meet all.",
+      "bounded_model": "[(0, 0, 1), (0, 1, 0), (1, 0, 0)]"
+    }
+  ]
+}

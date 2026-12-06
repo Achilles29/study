@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "1349d7df40716cbb52b70126fec4d18d6de0cba9c94ce0a2cb85995121349281",
+  "scope": "Independent rereading of 40 difficult ensemble cases, range intersections, assignment permutations, timing, constrained scheduling, corrections and evidence; no practical testing.",
+  "records": [
+    {
+      "number": 61,
+      "id": 29762,
+      "key": "B",
+      "answer": "C melodi, A irama, B isyarat",
+      "reason": "C wajib melodi; dari sisa irama/isyarat A hanya mampu irama sehingga B isyarat."
+    },
+    {
+      "number": 62,
+      "id": 29764,
+      "key": "C",
+      "answer": "hanya B pada 5–6; C mulai 7",
+      "reason": "Rentang A 1–4, B 3–6; selisih B-A adalah 5,6. C mulai setelah 6."
+    },
+    {
+      "number": 63,
+      "id": 29766,
+      "key": "C",
+      "answer": "5 menit",
+      "reason": "B adalah tugas awal terlama 3 menit, semua boleh paralel, tahap gabungan wajib menunggu lalu dua menit."
+    },
+    {
+      "number": 64,
+      "id": 29768,
+      "key": "A",
+      "answer": "B 7, C 9",
+      "reason": "A pertama tidak lengkap. A yang sah mengisi 3–6; B 7–8, penutup C 9."
+    },
+    {
+      "number": 65,
+      "id": 29770,
+      "key": "A",
+      "answer": "pakai acuan masuk P dan volume drum Q, lalu uji gabungan",
+      "reason": "P membenahi ketepatan awal saja, Q membenahi kejelasan akhir saja; gabungkan lalu verifikasi kedua sasaran."
+    },
+    {
+      "number": 66,
+      "id": 29772,
+      "key": "B",
+      "answer": "Kode 1 untuk A lalu C; kode 2 untuk B",
+      "reason": "B beririsan dengan A pada 3,4 dan C pada 5,6; A-C tidak beririsan, sehingga satu kode bersama."
+    },
+    {
+      "number": 67,
+      "id": 29774,
+      "key": "A",
+      "answer": "Melodi di Q, pemain lain P dan R; perbaiki tanda R.",
+      "reason": "Q saja mempunyai melodi jelas dan tanda terbaca. R perlu pembenahan tanda untuk pemain nonmelodi."
+    },
+    {
+      "number": 68,
+      "id": 29776,
+      "key": "D",
+      "answer": "ketukan 4 saja",
+      "reason": "Irisan dua pola dalam delapan ketukan ialah 4 dan 8. Syarat tidak di penutup mengeliminasi 8."
+    },
+    {
+      "number": 69,
+      "id": 29778,
+      "key": "D",
+      "answer": "ketiganya masing-masing memerlukan satu revisi, tetapi sasaran berbeda",
+      "reason": "Tiap vektor (awal,melodi,akhir) memiliki tepat satu nilai gagal, yakni aspek kedua, pertama, ketiga."
+    },
+    {
+      "number": 70,
+      "id": 29780,
+      "key": "A",
+      "answer": "3 dan 7",
+      "reason": "Urutan pemilik bagian dua ketukan X,Y,Y,X berubah pada awal bagian 2 serta 4, yaitu 3 dan 7."
+    },
+    {
+      "number": 71,
+      "id": 29782,
+      "key": "A",
+      "answer": "B mengikuti aksen yang terlanjur awal; benahi aksen A ke 4, lalu uji B masuk 5 sementara C tetap 5",
+      "reason": "Rancangan respons B=A+1. Rekaman A3 B4 memenuhi relasi tetapi salah acuan; tepatkan A4, B5, C5."
+    },
+    {
+      "number": 72,
+      "id": 29784,
+      "key": "C",
+      "answer": "menit 10",
+      "reason": "Dua jatah tiga menit tidak tumpang tindih, selesai 6; tahap gabungan tersedia sejak 5, mulai 6, selesai 10."
+    },
+    {
+      "number": 73,
+      "id": 29786,
+      "key": "C",
+      "answer": "2",
+      "reason": "Salah peran berbentuk permutasi siklik tiga unsur. Satu pertukaran tidak cukup; dua pertukaran memulihkan."
+    },
+    {
+      "number": 74,
+      "id": 29788,
+      "key": "C",
+      "answer": "8",
+      "reason": "Durasi 3–5 menempatkan jeda pada 6 dan 7, awal selanjutnya ialah 8."
+    },
+    {
+      "number": 75,
+      "id": 29790,
+      "key": "D",
+      "answer": "P–Q untuk dinamika drum; Q–R untuk pengaturan saluran",
+      "reason": "Vektor P=(K,lama), Q=(L,lama),R=(L,baru). PQ mengubah variabel pertama dan QR kedua."
+    },
+    {
+      "number": 76,
+      "id": 29792,
+      "key": "B",
+      "answer": "6",
+      "reason": "Ada enam kelipatan 2, empat kelipatan 3 dan dua perpotongan; tepat satu =6+4−2×2=6."
+    },
+    {
+      "number": 77,
+      "id": 29794,
+      "key": "D",
+      "answer": "mulai 10; total 13 ketukan",
+      "reason": "Empat ketukan A ditambah sela satu, empat B, membuat sembilan posisi; A terakhir 10–13."
+    },
+    {
+      "number": 78,
+      "id": 29796,
+      "key": "A",
+      "answer": "P; membantu A ke 5 sambil mempertahankan B pada 5 dengan acuan lama",
+      "reason": "A berubah 4→5 dengan tanda baru, B 5→6. Usul P mempertahankan acuan lama B, namun perlu dibuktikan dalam gabungan."
+    },
+    {
+      "number": 79,
+      "id": 29798,
+      "key": "A",
+      "answer": "memendekkan bunyi B menjadi satu ketukan",
+      "reason": "B berdurasi 2 mencakup 7 dan 8, sehingga durasi 1 mempertahankan onset 7 dan mengosongkan 8."
+    },
+    {
+      "number": 80,
+      "id": 29800,
+      "key": "D",
+      "answer": "D 1, A 2, B 3, C 4",
+      "reason": "D wajib 1 memaksa A 2, B 3, C 4 karena masing-masing satu frasa tak boleh ganda."
+    },
+    {
+      "number": 81,
+      "id": 29802,
+      "key": "D",
+      "answer": "satu pertukaran posisi 2 dan 3",
+      "reason": "MMJS berbeda dari MJMS pada dua posisi yang saling bertukar; satu swap menyelesaikan, nol tidak mungkin."
+    },
+    {
+      "number": 82,
+      "id": 29804,
+      "key": "C",
+      "answer": "P–Q–R–S",
+      "reason": "Pilihan P Q R S menempatkan P sebelum Q dan Q tepat sebelum R, S bukan pertama; semua opsi lain gagal."
+    },
+    {
+      "number": 83,
+      "id": 29806,
+      "key": "B",
+      "answer": "pertahankan koordinasi pasangan yang membaik, lalu telusuri dua salah nada dan uji gabungan lagi",
+      "reason": "Target minimal enam waktu tepat sudah dicapai, tetapi dua salah nada belum memenuhi nol, sehingga perbaiki aspek kedua tanpa kehilangan pertama."
+    },
+    {
+      "number": 84,
+      "id": 29808,
+      "key": "A",
+      "answer": "Q",
+      "reason": "Target waktunya 9−1=8 dan bukti melodi jelas; Q memenuhi dua syarat, R jelas tetapi terlambat."
+    },
+    {
+      "number": 85,
+      "id": 29810,
+      "key": "D",
+      "answer": "A dan C memakai X; B dan D memakai Y",
+      "reason": "Dengan A=X, B harus Y, C harus X, D harus Y; kedua pola terwakili."
+    },
+    {
+      "number": 86,
+      "id": 29812,
+      "key": "A",
+      "answer": "Kurangi jatah penyiapan melodi satu menit; iringan tetap.",
+      "reason": "Total max(4,3)+5=9. Menurunkan jatah yang paling panjang ke 3 memberi 8; menurunkan iringan saja tidak mengubah maksimum."
+    },
+    {
+      "number": 87,
+      "id": 29814,
+      "key": "A",
+      "answer": "5 dan 11",
+      "reason": "A={1,3,5,7,9,11}; B={2,5,8,11}; irisan tepat 5 dan 11."
+    },
+    {
+      "number": 88,
+      "id": 29816,
+      "key": "B",
+      "answer": "latih pasangan A–B sambil memeriksa acuan dan waktu keduanya; ketepatan sendiri belum menjamin pasangan ini",
+      "reason": "Bukti menunjuk pasangan tertentu, bukan penyebab individu; menelaah relasi itu lebih tepat daripada menyalahkan salah satu."
+    },
+    {
+      "number": 89,
+      "id": 29818,
+      "key": "A",
+      "answer": "tidak; ada tujuh bunyi untuk enam ketukan sehingga satu bunyi harus dihapus atau aturan jumlah diubah",
+      "reason": "Tujuh peristiwa awal tidak berubah melalui perpindahan; enam slot tepat satu hanya menampung enam peristiwa."
+    },
+    {
+      "number": 90,
+      "id": 29820,
+      "key": "C",
+      "answer": "P: dinamika drum lebih lembut; Q: lengkapi tanda akhir.",
+      "reason": "P memiliki kekurangan keseimbangan, Q kekurangan akses tanda; koreksi diarahkan pada aspek yang gagal."
+    },
+    {
+      "number": 91,
+      "id": 29822,
+      "key": "B",
+      "answer": "A bagian 1 dan 3, B 2, C 4",
+      "reason": "Karena A istirahat pada 2,4 dan C tidak tersedia 2, B mengisi 2, C 4."
+    },
+    {
+      "number": 92,
+      "id": 29824,
+      "key": "B",
+      "answer": "7–10",
+      "reason": "Tambah dua posisi isyarat 5 dan 6; frasa kedua empat posisi bergeser menjadi 7–10."
+    },
+    {
+      "number": 93,
+      "id": 29826,
+      "key": "D",
+      "answer": "dua; A ditunda satu ketukan, C dimajukan satu ketukan",
+      "reason": "Jarak dari target 5 adalah 1+0+1=2, tercapai dengan perubahan A,C."
+    },
+    {
+      "number": 94,
+      "id": 29828,
+      "key": "B",
+      "answer": "P dari A ke C; Q dari B ke A; R dari C ke B",
+      "reason": "Dari vektor AP,BQ,CR ke AQ,BR,CP: masing-masing kartu bergerak satu kolom permutasi siklik."
+    },
+    {
+      "number": 95,
+      "id": 29830,
+      "key": "C",
+      "answer": "0",
+      "reason": "B melodi wajib, A isyarat wajib karena tidak bisa irama, C irama; semua berbeda dari harapan awal."
+    },
+    {
+      "number": 96,
+      "id": 29832,
+      "key": "D",
+      "answer": "Q; R kurang satu keberhasilan waktu masuk",
+      "reason": "Ambang dua komponen masing-masing 7; Q=(7,7), R=(6,8) kurang satu pada komponen pertama."
+    },
+    {
+      "number": 97,
+      "id": 29834,
+      "key": "A",
+      "answer": "A: 1, 3, 6, 8; B: 2, 4, 5, 7",
+      "reason": "Putaran pertama tetap, putaran kedua menukar pola ganjil/genap lokal sehingga A global 6,8 dan B 5,7."
+    },
+    {
+      "number": 98,
+      "id": 29836,
+      "key": "A",
+      "answer": "P dan R",
+      "reason": "Jarak terhadap tiga sasaran adalah P1, Q2, R1; data tambahan mendukung revisi dinamika P."
+    },
+    {
+      "number": 99,
+      "id": 29838,
+      "key": "C",
+      "answer": "B 6, C 9, selesai 9",
+      "reason": "A tiga ketukan dan dua diam mengisi 1–5; B empat ketukan 6–9; C bersamaan 9 tak menambah waktu."
+    },
+    {
+      "number": 100,
+      "id": 29840,
+      "key": "B",
+      "answer": "C melodi, A aksen, D ketukan, B isyarat",
+      "reason": "C hanya melodi, A tersisa aksen, D tersisa ketukan dan B wajib isyarat; empat peran unik."
+    }
+  ]
+}

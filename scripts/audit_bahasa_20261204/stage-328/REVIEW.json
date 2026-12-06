@@ -1,0 +1,21 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "e6855fb8d82957b8f60fdc3f27aa5b081117dda0212af5a4a86370e7b1a3e01d",
+  "questions_read": 20,
+  "questions_reauthored": 20,
+  "questions_retained": 0,
+  "original_questions_read": 20,
+  "editorial_passes": 2,
+  "content_and_editorial_readings": true,
+  "previously_reviewed_rows_preserved": 80,
+  "findings": "All 20 new originals and final items read; prior 80 prompts scanned to avoid overlap. Some original hard items essentially repeated earlier easier perimeter models. Rewritten questions distinguish length and area units, mixed units, exact perimeter, disjoint areas, composite boundaries, integer side constraints, optimization and counting boundary cells after inferring dimensions. 6 easy,6 medium,8 difficult. 80 already audited in stage223 preserved exactly. No media among 20.",
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/matematika.md",
+    "source": "Local curriculum Fase B semester2 topic3 and original packet reference; original README cites 2025 Mathematics guide, area/perimeter and unit conversion within local Fase B scope."
+  },
+  "limits": [
+    "20 newly reviewed unique IDs; previously reviewed 80 preserved exactly.",
+    "Editorial difficulty, not empirically calibrated competition items.",
+    "No empirical contest calibration; arithmetic independently enumerated."
+  ]
+}

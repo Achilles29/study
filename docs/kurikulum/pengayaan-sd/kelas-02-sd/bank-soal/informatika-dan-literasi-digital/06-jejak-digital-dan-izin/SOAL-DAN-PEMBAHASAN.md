@@ -1,1115 +1,1139 @@
-## 1. Mudah
+# Jejak digital dan izin — revisi bahasa 4 Desember 2026
 
-Foto tugas sudah dikirim kepada guru. Mengapa perlu berpikir sebelum mengirimnya lagi ke tempat lain?
+Materi melatih penghormatan karya, persetujuan, privasi, komunikasi sopan, jejak digital, dan bantuan pendamping. Semua kartu izin serta karya contoh bersifat rekaan; tidak meminta pengumpulan atau pengubahan data pribadi.
 
-A. Foto dapat tersimpan atau diteruskan kepada orang lain
-B. Foto hanya dapat dilihat selama satu detik
-C. Setiap kiriman pasti langsung hilang
-D. Orang lain selalu lupa semua gambar
+## 1. Mudah — ID 52042
 
-**Kunci: A.** Penerima dapat menyimpan atau meneruskan foto. Karena itu tujuan dan orang yang boleh melihatnya perlu dipertimbangkan sebelum mengirim.
+Rani mengirim gambar tugas kepada guru dengan izin. Mengapa sebuah kiriman digital tetap perlu dipertimbangkan sebelum dibagikan lagi?
 
-## 2. Mudah
+- **A.** Kiriman bisa tersimpan atau dibaca kembali, dan izin awal belum tentu mencakup penggunaan baru.
+- **B.** Kiriman selalu hilang begitu selesai dibaca.
+- **C.** Gambar digital tidak pernah mempunyai pembuat.
+- **D.** Setiap kiriman hanya dapat dilihat satu kali.
 
-Lala ingin memasukkan gambar buatan Rafi ke poster kelas. Kalimat yang paling jelas untuk meminta izin ialah ...
+**Kunci: A.** Bahan digital dapat tetap tersedia setelah pertama kali dilihat. Setiap penggunaan perlu memperhatikan persetujuan dan tujuan.
 
-A. Kalau kamu diam, aku menganggap boleh
-B. Bolehkah gambarmu kupakai untuk poster yang dipajang di kelas kita?
-C. Aku boleh memakai semua gambarmu selamanya, ya
-D. Gambarmu bagus, jadi sudah kupakai
+## 2. Mudah — ID 52044
 
-**Kunci: B.** Permintaan yang jelas menyebut karya, tujuan, dan tempat penggunaan. Rafi tetap boleh setuju atau menolak.
+Lala menyukai ilustrasi karya Rafi. Ia ingin memakainya pada poster yang hanya dibaca di kelas. Kalimat permintaan izin yang paling jelas ialah ...
 
-## 3. Mudah
+- **A.** Rafi, bagus sekali ilustrasimu, ya?
+- **B.** Rafi, bolehkah ilustrasimu kupakai pada poster di kelas kita?
+- **C.** Rafi, apa judul postermu?
+- **D.** Rafi, kapan kamu membuat ilustrasi itu?
 
-Sari tidak ingin difoto saat bermain. Sikap yang menghormatinya ialah ...
+**Kunci: B.** Permintaan menyebut karya, tujuan, dan penonton. Rafi berhak menolak atau meminta waktu berpikir.
 
-A. memotret diam-diam dari belakang
-B. menurunkan kamera dan tidak memaksanya
-C. mengejeknya agar berubah pikiran
-D. memotret karena teman lain setuju
+## 3. Mudah — ID 52046
 
-**Kunci: B.** Penolakan Sari perlu dihormati. Keinginan teman lain tidak menggantikan persetujuan Sari.
+Sari berkata tidak ingin ikut foto kelompok. Bagaimana teman-temannya dapat menghormati pilihannya?
 
-## 4. Mudah
+- **A.** Pilihan kelompok harus sama untuk setiap peserta.
+- **B.** Terima pilihannya dan ajak guru menyiapkan pilihan kegiatan lain.
+- **C.** Sari pasti tidak ingin ikut kegiatan belajar.
+- **D.** Keputusan teman lain sudah mewakili Sari.
+
+**Kunci: B.** Sari berhak tidak ikut foto. Kegiatan belajar dapat tetap berjalan tanpa memaksanya tampil.
+
+## 4. Mudah — ID 52048
 
 Sebuah gambar bertuliskan “karya Nino” boleh dipakai setelah Nino memberi izin. Tulisan itu berfungsi untuk ...
 
-A. menjamin gambar tidak dapat disalin
-B. membuat izin tidak diperlukan lagi
-C. memindahkan kepemilikan semua karya Nino
-D. mengakui siapa pembuat gambar
+- **A.** menjamin gambar tidak dapat disalin
+- **B.** membuat izin tidak diperlukan lagi
+- **C.** memindahkan kepemilikan semua karya Nino
+- **D.** mengakui siapa pembuat gambar
 
 **Kunci: D.** Nama pembuat memberi pengakuan atas karyanya. Menulis nama bukan pengganti izin dan tidak mencegah penyalinan.
 
-## 5. Mudah
+## 5. Mudah — ID 52050
 
-Foto Raka hanya boleh ditunjukkan kepada guru. Teman mengusulkan memasangnya di halaman umum. Apa yang perlu dilakukan?
+Pembuat gambar mengizinkan gambar itu dilihat guru saja. Kelompok ingin memasukkannya ke galeri kelas. Apa tindakan yang tepat?
 
-A. Pasang dengan ukuran kecil agar izinnya berubah
-B. Anggap izin kepada guru berlaku untuk semua orang
-C. Jangan memasangnya; tanyakan izin untuk tujuan baru bersama pendamping
-D. Pasang karena guru sudah pernah melihatnya
+- **A.** Izin untuk guru sudah mencakup galeri kelas.
+- **B.** Izin bergantung pada jenis gambar saja.
+- **C.** Jangan gunakan untuk galeri sebelum memperoleh persetujuan baru.
+- **D.** Semua galeri mempunyai aturan izin sama.
 
-**Kunci: C.** Izin dengan penonton terbatas tidak otomatis berlaku untuk halaman umum. Perubahan tujuan harus diperiksa lagi.
+**Kunci: C.** Tujuan baru berbeda dari izin awal. Tanyakan persetujuan kepada pembuat dan pendamping terlebih dahulu.
 
-## 6. Mudah
+## 6. Mudah — ID 52052
 
-Putu sudah mengirim foto kepada kakak yang membacanya. Putu lalu menghapus foto dari perangkatnya sendiri. Mana yang masih mungkin terjadi?
+Raka tidak lagi melihat gambar tugasnya pada perangkat sendiri. Apakah itu otomatis berarti gambar tidak pernah tersedia pada perangkat penerima?
 
-A. Kakak tidak pernah membaca foto itu
-B. Kakak masih mempunyai salinan foto
-C. Menghapus foto membuat kakak lupa pernah melihatnya
-D. Semua salinan di semua perangkat pasti hilang
+- **A.** Ya; ketidakterlihatan selalu menghapus seluruh riwayat.
+- **B.** Tidak; salinan lain atau pengalaman melihat bisa tetap ada.
+- **C.** Ya; gambar hanya mungkin tersimpan pada satu perangkat.
+- **D.** Tidak; semua penerima pasti memiliki banyak salinan.
 
-**Kunci: B.** Menghapus satu berkas tidak membuktikan salinan di perangkat kakak ikut terhapus. Cerita juga sudah menyebut kakak pernah membacanya; penghapusan tidak mengubah kejadian itu.
+**Kunci: B.** Tidak terlihat pada satu tempat belum membuktikan keadaan di tempat lain. Bila khawatir terhadap privasi, minta bantuan orang dewasa tepercaya.
 
-## 7. Mudah
+## 7. Mudah — ID 52054
 
-Sebelum foto meja belajar dibagikan, guru melihat kartu alamat rumah di sudutnya. Perbaikan yang tepat ialah ...
+Guru mengingatkan foto tugas memuat informasi pribadi yang tidak diperlukan. Ada pula ilustrasi benda yang diizinkan untuk tugas sama. Apa yang sebaiknya dipilih?
 
-A. menambahkan nomor rumah di judul
-B. menyalin alamat ke keterangan gambar
-C. menutupi alamat atau memilih foto lain bersama guru
-D. menuliskan alamat dengan huruf lebih besar
+- **A.** Informasi pribadi harus menyertai setiap karya.
+- **B.** Foto selalu lebih baik daripada ilustrasi.
+- **C.** Biarkan foto tidak dibagikan dan gunakan ilustrasi yang sudah disetujui guru.
+- **D.** Kedua bahan pasti memiliki izin sama.
 
-**Kunci: C.** Alamat termasuk informasi pribadi. Menghilangkan bagian itu atau memilih foto lain membantu membatasi informasi yang dibagikan.
+**Kunci: C.** Pilih bahan yang memenuhi tujuan tanpa memuat informasi pribadi. Tidak perlu menyebarkan foto yang belum sesuai.
 
-## 8. Mudah
+## 8. Mudah — ID 52056
 
 Teman berkata “Belum, aku mau pikir dulu” saat dimintai izin memakai fotonya. Jawaban itu berarti ...
 
-A. izin untuk semua penggunaan
-B. larangan untuk berteman lagi
-C. izin hanya karena fotonya bagus
-D. izin belum diberikan
+- **A.** izin untuk semua penggunaan
+- **B.** larangan untuk berteman lagi
+- **C.** izin hanya karena fotonya bagus
+- **D.** izin belum diberikan
 
 **Kunci: D.** Belum memberi jawaban setuju berarti penggunaan belum disetujui. Beri waktu tanpa menekan teman.
 
-## 9. Mudah
+## 9. Mudah — ID 52058
 
-Bima menemukan foto dirinya dipasang tanpa persetujuannya. Kepada siapa ia sebaiknya meminta bantuan?
+Bima khawatir karena gambar dirinya muncul tanpa persetujuan. Siapa yang sebaiknya membantunya?
 
-A. Guru atau orang tua yang dipercaya
-B. Orang asing yang meminta alamatnya
-C. Akun tak dikenal yang menjanjikan hadiah
-D. Semua penonton dengan mengirim kata sandi
+- **A.** Guru atau orang tua tepercaya.
+- **B.** Orang yang belum dikenal hanya dari layar.
+- **C.** Penonton mana pun yang memberi komentar.
+- **D.** Teman yang tidak tahu masalahnya.
 
-**Kunci: A.** Orang dewasa tepercaya dapat membantu meminta penghapusan atau menangani masalah dengan aman. Bima tidak perlu membagikan rahasia untuk meminta bantuan.
+**Kunci: A.** Orang dewasa tepercaya dapat mendampingi dan membantu memperbaiki keadaan. Bima tidak perlu memberikan informasi rahasia atau menghadapi masalah sendirian.
 
-## 10. Mudah
+## 10. Mudah — ID 52060
 
-Teks “terima kasih” yang ditulis di ruang diskusi belajar dapat menjadi bagian jejak digital karena ...
+Komentar sopan “Terima kasih atas sarannya” dikirim dalam ruang belajar. Mengapa tulisan itu juga merupakan jejak digital?
 
-A. tulisan sopan pasti tidak dapat disimpan
-B. hanya foto wajah yang dapat tercatat
-C. setiap tulisan langsung berubah menjadi suara
-D. tulisan itu merupakan kegiatan yang mungkin tercatat secara digital
+- **A.** Hanya gambar wajah yang dapat menjadi jejak digital.
+- **B.** Tulisan sopan tidak pernah disimpan.
+- **C.** Semua pesan berubah menjadi gambar.
+- **D.** Pesan dapat tercatat atau dibaca ulang.
 
-**Kunci: D.** Jejak digital tidak hanya berupa foto. Pesan dan komentar juga dapat tercatat atau disimpan.
+**Kunci: D.** Jejak digital dapat berupa pesan, komentar, atau gambar. Isi yang sopan pun mungkin tetap tercatat.
 
-## 11. Mudah
+## 11. Mudah — ID 52062
 
-Anisa mengizinkan gambarnya dipakai utuh. Damar ingin mengubah warna dan bentuknya. Apa yang tepat?
+Anisa memperbolehkan gambar utuhnya digunakan pada tugas. Damar ingin membuat versi berwarna dengan bentuk berbeda. Apa yang perlu dilakukan?
 
-A. Ubah karena izin memakai selalu berarti bebas mengubah
-B. Minta izin kepada teman yang tidak membuatnya
-C. Hapus nama Anisa agar perubahan dianggap milik sendiri
-D. Tanyakan apakah perubahan itu juga diizinkan
+- **A.** Izin memakai gambar utuh sudah meliputi semua perubahan.
+- **B.** Versi berwarna tidak memerlukan persetujuan.
+- **C.** Izin ditentukan dari panjang judul.
+- **D.** Tanyakan kepada Anisa dan guru apakah perubahan tersebut boleh dilakukan.
 
-**Kunci: D.** Izin memakai utuh tidak dengan sendirinya mengizinkan perubahan. Batas penggunaan perlu diperjelas kepada pembuat.
+**Kunci: D.** Izin penggunaan utuh berbeda dari izin mengubah karya. Perjelas sebelum membuat perubahan.
 
-## 12. Mudah
+## 12. Mudah — ID 52064
 
-Guru menawarkan pilihan foto kelompok atau gambar pemandangan untuk tugas digital. Tia tidak nyaman wajahnya dibagikan. Pilihan yang menghormati Tia ialah ...
+Tia tidak nyaman apabila wajahnya dicantumkan dalam tugas kelas. Guru juga menyediakan gambar pemandangan yang boleh digunakan. Pilihan yang menghormati Tia ialah ...
 
-A. memakai gambar pemandangan yang penggunaannya diizinkan
-B. memotret Tia ketika ia menutup mata
-C. mengecilkan foto Tia tanpa bertanya
-D. memaksa Tia masuk foto kelompok
+- **A.** Gunakan gambar pemandangan yang disetujui untuk tugas.
+- **B.** Hanya foto wajah yang dapat menunjukkan pembelajaran.
+- **C.** Pilihan Tia harus ditentukan oleh teman lain.
+- **D.** Semua anak wajib memilih cara tugas yang sama.
 
-**Kunci: A.** Ada cara menyelesaikan tugas tanpa memaksa anak membagikan wajahnya. Pastikan gambar pengganti juga boleh digunakan.
+**Kunci: A.** Tugas dapat diselesaikan lewat alternatif yang aman dan disetujui. Pilihan Tia perlu dihargai.
 
-## 13. Mudah
+## 13. Mudah — ID 52066
 
 
 
-![Ilustrasi soal](gambar/06-kartu-izin.png)
+![Ilustrasi izin dan karya](gambar/06-kartu-izin.png)
 
- Kartu izin menyebut “gambar pohon; untuk poster kelas; tanpa mengubah”. Penggunaan yang sesuai ialah ...
+ Kartu izin menjelaskan karya, tujuan, dan bentuk penggunaan. Rencana yang sesuai adalah ...
 
-A. mengubah pohon menjadi iklan toko
-B. memasang gambar pohon utuh pada poster kelas
-C. memasang semua gambar pembuat di halaman umum
-D. mengubah warna pohon tanpa bertanya
+- **A.** Menampilkan versi pohon berbeda warna pada poster kelas.
+- **B.** Menampilkan gambar pohon utuh pada poster kelas.
+- **C.** Menampilkan gambar pohon utuh pada sampul buku umum.
+- **D.** Menampilkan gambar bunga dari pembuat sama pada poster kelas.
 
-**Kunci: B.** Tiga batas pada kartu ialah karya tertentu, tujuan poster kelas, dan bentuk utuh. Penggunaan harus memenuhi semuanya.
+**Kunci: B.** Hanya gambar pohon utuh untuk poster kelas yang tercantum. Karya berbeda, perubahan bentuk, dan tujuan baru membutuhkan persetujuan tambahan.
 
-## 14. Mudah
+## 14. Mudah — ID 52068
 
-Reno berkata “Tidak boleh, ya” tentang pemakaian gambarnya. Balasan yang sopan ialah ...
+Reno tidak bersedia gambarnya dipakai pada poster. Balasan mana paling menghormati keputusannya?
 
-A. Kalau begitu aku akan mengambilnya diam-diam
-B. Baik, aku akan mencari gambar lain yang boleh dipakai
-C. Aku akan menghapus namamu supaya bebas memakai
-D. Kamu harus mengizinkan karena aku temanmu
+- **A.** Aku berharap semua teman selalu punya pilihan sama.
+- **B.** Baik, terima kasih sudah menjawab. Aku akan memilih gambar lain yang diizinkan.
+- **C.** Kalau begitu, gambar itu pasti tidak bagus.
+- **D.** Tapi aku sudah menyukai gambarmu.
 
-**Kunci: B.** Menolak izin bukan alasan memaksa atau mengambil karya. Mencari alternatif yang diizinkan menjaga hubungan dan menghormati pembuat.
+**Kunci: B.** Penolakan harus diterima tanpa tekanan. Kelompok dapat mencari karya lain atau membuat karya sendiri.
 
-## 15. Mudah
+## 15. Mudah — ID 52070
 
-Nia menerima foto lucu temannya. Sebelum meneruskan, ia perlu ...
+Nia menerima gambar buatan teman untuk dilihat sendiri. Kelas ingin memasukkan gambar ke tugas bersama. Apa yang perlu dipastikan?
 
-A. membuka alamat rumah teman di foto
-B. menganggap menerima sama dengan bebas menyebarkan
-C. meneruskan dahulu agar tidak lupa
-D. memastikan izin dan tujuan pengirimannya bersama pendamping
+- **A.** Bahwa gambar memiliki ukuran paling besar.
+- **B.** Bahwa sebagian teman sudah pernah melihatnya.
+- **C.** Bahwa nama berkas cukup pendek.
+- **D.** Persetujuan pembuat untuk tujuan tugas bersama.
 
-**Kunci: D.** Menerima foto tidak otomatis memberi hak meneruskannya. Pendamping membantu menilai persetujuan serta informasi yang ikut terlihat.
+**Kunci: D.** Izin melihat tidak otomatis mencakup penggunaan berikutnya. Tanyakan kepada pembuat serta pendamping sebelum memakai gambar.
 
-## 16. Mudah
+## 16. Mudah — ID 52072
 
-Guru membuat gambar dan mengizinkannya untuk poster kelas dengan syarat pembuat disebut. Apa yang perlu ditulis pada keterangan poster?
+Guru mengizinkan satu ilustrasi untuk poster kelas dan meminta keterangan pembuat. Keterangan mana sesuai?
 
-A. Nama pengunduh sebagai pembuat
-B. Nama pembuat sesuai kesepakatan
-C. Nama pembuat lain yang lebih terkenal
-D. Nama diri sendiri sebagai pembuat
+- **A.** Nama penjaga poster saja.
+- **B.** Nama atau tanda pembuat menurut kesepakatan.
+- **C.** Judul buku yang tidak berkaitan.
+- **D.** Warna bingkai poster.
 
-**Kunci: B.** Penuhi syarat pengakuan sesuai kesepakatan. Orang yang mengunduh atau memakai gambar tidak otomatis menjadi pembuatnya.
+**Kunci: B.** Pengakuan harus menyebut pembuat sebagaimana disepakati. Orang yang menampilkan karya tidak otomatis menjadi pembuatnya.
 
-## 17. Mudah
+## 17. Mudah — ID 52074
 
-Foto tugas memperlihatkan nomor telepon pada secarik kertas. Bagian yang perlu diperiksa sebelum dibagikan ialah ...
+Sebuah gambar tugas memperlihatkan informasi pribadi yang tidak ada hubungannya dengan tugas. Guru meminta gambar itu ditinjau sebelum dibagikan. Apa yang paling penting?
 
-A. warna pensil biasa saja
-B. jumlah sudut penggaris saja
-C. bentuk awan pada gambar tugas saja
-D. nomor telepon yang ikut terlihat
+- **A.** Pilih hanya berdasarkan warna latar.
+- **B.** Semua informasi di gambar diperlukan untuk tugas.
+- **C.** Ukuran gambar saja menentukan pilihan.
+- **D.** Jaga agar informasi itu tidak dibagikan; minta bantuan guru memilih bahan lain yang sesuai.
 
-**Kunci: D.** Nomor telepon dapat mengungkap informasi pribadi. Guru atau orang tua dapat membantu memilih bagian yang aman ditampilkan.
+**Kunci: D.** Informasi pribadi yang tidak berkaitan tidak perlu dibagikan. Pendamping membantu memastikan bahan tugas sesuai tujuan.
 
-## 18. Mudah
+## 18. Mudah — ID 52076
 
-Tono menyimpan hasil gambarnya pada perangkat bersama. Kebiasaan yang menghormati karya Tono ialah ...
+Pada perangkat kelas terdapat gambar milik Tono. Apakah semua murid otomatis memperoleh izin menyuntingnya?
 
-A. menganggap semua berkas bersama bebas dihapus
-B. meminta izin sebelum mengubah atau menghapusnya
-C. menghapusnya supaya daftar berkas pendek
-D. mengganti nama pembuat tanpa bertanya
+- **A.** Ya; semua berkas pada satu perangkat mempunyai pemilik sama.
+- **B.** Tidak; perlu persetujuan Tono dan guru sesuai aturan karya.
+- **C.** Ya; izin melihat selalu sama dengan izin menyunting.
+- **D.** Tidak; karya bersama tidak pernah boleh digunakan.
 
-**Kunci: B.** Perangkat bersama tidak membuat karya orang lain bebas diubah atau dihapus. Pemilik karya tetap perlu dihormati.
+**Kunci: B.** Perangkat yang dipakai bersama tidak membuat semua isi bebas diubah. Pemilik dan pendamping menentukan penggunaan yang disetujui.
 
-## 19. Mudah
+## 19. Mudah — ID 52078
 
-Izin memotret dan izin membagikan foto perlu dibedakan karena ...
+Teman bersedia ikut foto kenangan, tetapi belum menyatakan persetujuan untuk menampilkannya pada poster. Apa yang tepat?
 
-A. orang dapat setuju difoto tetapi tidak setuju fotonya disebarkan
-B. setiap orang yang difoto pasti ingin terkenal
-C. foto yang belum dibagikan pasti tidak pernah disimpan
-D. kamera selalu meminta izin secara otomatis
+- **A.** Izin mengikuti foto belum berarti izin memajang foto.
+- **B.** Semua foto kenangan otomatis boleh menjadi poster.
+- **C.** Izin memajang pasti ada ketika orang tersenyum.
+- **D.** Izin tidak diperlukan jika poster berwarna.
 
-**Kunci: A.** Persetujuan mengambil foto mempunyai tujuan berbeda dari penyebarannya. Jangan menyimpulkan izin kedua hanya dari izin pertama.
+**Kunci: A.** Kedua kegiatan memiliki tujuan berbeda. Pastikan persetujuan khusus sebelum menampilkan hasil.
 
-## 20. Mudah
+## 20. Mudah — ID 52080
 
-Citra menyadari ia keliru mengirim foto temannya. Langkah yang membantu memperbaiki keadaan ialah ...
+Citra menyadari ia keliru membagikan karya teman. Apa langkah yang membantu memperbaiki keadaan?
 
-A. menyembunyikan kesalahan sambil terus meneruskan
-B. segera memberi tahu pendamping dan membantu meminta penghapusan
-C. mengejek teman yang keberatan
-D. meminta teman menyerahkan kata sandinya
+- **A.** Kesalahan tidak perlu dibicarakan jika tidak sengaja.
+- **B.** Berhenti membagikan, beri tahu guru atau orang tua, dan minta bantuan memperbaiki masalah dengan hormat.
+- **C.** Teman pasti sudah memahami tanpa penjelasan.
+- **D.** Semua orang pasti telah menyetujuinya.
 
-**Kunci: B.** Pendamping dapat membantu menghentikan penyebaran dan meminta penghapusan dengan aman. Mengakui kekeliruan membantu penanganan lebih cepat.
+**Kunci: B.** Mengakui kekeliruan dan mendapatkan pendampingan membantu mengurangi dampak. Tidak menyalahkan teman yang keberatan.
 
-## 21. Mudah
+## 21. Mudah — ID 52082
 
-Mira memberi izin memakai satu gambar bunga. Izin itu tidak otomatis mencakup ...
+Mira mengizinkan ilustrasi bunga tertentu untuk satu tugas. Kelompok juga menyukai ilustrasi kapal buatan Mira. Apa yang belum diizinkan?
 
-A. pemakaian yang tepat sesuai kesepakatan
-B. gambar bunga yang sudah disepakati
-C. semua gambar lain dalam folder Mira
-D. karya yang disebut secara khusus dalam izin itu
+- **A.** Penggunaan ilustrasi bunga sesuai kesepakatan.
+- **B.** Membaca keterangan izin bunga.
+- **C.** Penggunaan ilustrasi kapal.
+- **D.** Menyebut judul ilustrasi bunga dalam permintaan.
 
-**Kunci: C.** Izin terbatas pada karya yang disebut. Keberadaan gambar lain dalam folder yang sama tidak memperluas izin.
+**Kunci: C.** Izin menyebut satu karya. Ilustrasi kapal perlu persetujuan sendiri sebelum digunakan.
 
-## 22. Mudah
+## 22. Mudah — ID 52084
 
-Di kelas, guru meminta anak tidak mencantumkan alamat rumah pada karya yang akan dipajang umum. Tujuannya ialah ...
+Mengapa judul karya untuk galeri kelas sebaiknya tidak memuat informasi pribadi yang tidak berkaitan?
 
-A. membatasi informasi pribadi yang dapat diketahui penonton
-B. membuat karya tidak punya warna
-C. memastikan karya tidak dapat dibaca siapa pun
-D. menghilangkan semua huruf pada karya
+- **A.** Agar karya bisa dinikmati tanpa membagikan informasi yang tidak diperlukan.
+- **B.** Agar gambar tidak memiliki warna.
+- **C.** Agar semua judul selalu sama.
+- **D.** Agar pembuat tidak perlu meminta izin apa pun.
 
-**Kunci: A.** Karya tetap dapat dipahami tanpa alamat rumah. Informasi yang tidak diperlukan sebaiknya tidak ditampilkan kepada umum.
+**Kunci: A.** Judul dapat menjelaskan karya tanpa informasi pribadi. Privasi dan pengakuan pembuat sesuai kesepakatan tetap penting.
 
-## 23. Mudah
+## 23. Mudah — ID 52086
 
 Mengapa komentar yang baik tetap perlu dipikirkan sebelum dikirim?
 
-A. Hanya komentar marah yang menggunakan perangkat
-B. Semua komentar baik harus memuat alamat penulis
-C. Kalimat sopan otomatis menghapus semua foto
-D. Komentar dapat dibaca lagi di lain waktu oleh penerimanya
+- **A.** Hanya komentar marah yang menggunakan perangkat
+- **B.** Semua komentar baik harus memuat alamat penulis
+- **C.** Kalimat sopan otomatis menghapus semua foto
+- **D.** Komentar dapat dibaca lagi di lain waktu oleh penerimanya
 
 **Kunci: D.** Sopan santun penting, dan jejak tulisan juga perlu dipertimbangkan. Pesan yang dikirim dapat disimpan atau dibaca ulang.
 
-## 24. Mudah
+## 24. Mudah — ID 52088
 
-Rani mengizinkan namanya ditulis “karya R” agar tetap dikenali gurunya tanpa nama lengkap di poster. Apa yang sebaiknya diikuti?
+Rani meminta keterangan “karya R” pada poster, bukan nama lengkapnya. Pilihan yang tepat ialah ...
 
-A. Mengganti dengan nama pembuat lain
-B. Penulisan “karya R” sesuai kesepakatan
-C. Menampilkan nama lengkap meskipun ditolak
-D. Menambah alamat Rani agar pengakuan lengkap
+- **A.** Tulis nama pembuat lain.
+- **B.** Tuliskan “karya R” sesuai kesepakatan.
+- **C.** Tulis “karya seluruh kelas” walau tidak disepakati.
+- **D.** Tentukan tanda baru tanpa bertanya.
 
-**Kunci: B.** Pengakuan pembuat dapat mengikuti bentuk yang disepakati dan tetap menjaga privasi. Tidak perlu menambah data yang tidak diizinkan.
+**Kunci: B.** Tanda yang disetujui dapat mengakui pembuat sambil menghormati privasi.
 
-## 25. Mudah
+## 25. Mudah — ID 52090
 
-Sebelum rekaman suara teman dipakai dalam tugas, hal yang perlu diperiksa ialah ...
+Guru menyediakan pilihan membaca teks atau memakai rekaman suara yang sudah disetujui. Sebelum memakai suatu rekaman teman, apa yang perlu diketahui?
 
-A. apakah semua teman memakai sepatu sama
-B. apakah suara dapat diubah menjadi warna
-C. apakah rekaman cukup keras untuk diputar di jalan
-D. apakah teman menyetujui pemakaian suaranya untuk tugas itu
+- **A.** Apakah rekamannya terdengar paling keras.
+- **B.** Apakah namanya paling panjang.
+- **C.** Apakah semua teman menyukai bunyi yang sama.
+- **D.** Apakah teman dan pendamping menyetujui penggunaan untuk tujuan itu.
 
-**Kunci: D.** Suara juga bagian karya atau informasi tentang seseorang. Tujuan penggunaan dan persetujuannya perlu diperhatikan seperti foto.
+**Kunci: D.** Izin berlaku pada karya dan tujuan yang disepakati. Suara juga perlu diperlakukan dengan menghormati privasi.
 
-## 26. Mudah
+## 26. Mudah — ID 52092
 
-Pesan sudah dibaca lima teman sebelum dihapus pengirimnya. Pernyataan yang keliru tentang penghapusan itu ialah ...
+Lima teman telah membaca sebuah komentar, kemudian komentar tidak lagi ditampilkan. Apa yang tidak berubah dari kejadian itu?
 
-A. pesan berhenti ditampilkan pada tempat yang sudah menghapusnya
-B. penghapusan terjadi setelah pesan dibaca
-C. kelima teman menjadi tidak pernah membaca pesan tersebut
-D. penghapusan tidak mengubah kejadian membaca yang sudah berlangsung
+- **A.** Komentar pasti masih tampil pada semua perangkat.
+- **B.** Semua teman pasti menyimpan salinan.
+- **C.** Kelima teman pernah membacanya.
+- **D.** Isi komentar otomatis berubah menjadi cerita.
 
-**Kunci: C.** Menghapus pesan tidak mengubah kejadian yang telah terjadi. Teman tetap pernah membaca pesan, walaupun tampilan pesan kemudian dihapus.
+**Kunci: C.** Komentar yang tidak lagi tampil tidak menghapus pengalaman membaca. Keadaan salinan lain belum diketahui tanpa bukti.
 
-## 27. Mudah
+## 27. Mudah — ID 52094
 
-Temanmu mengirim foto hasil lipatan kertas untuk meminta saran. Komentar yang membantu dan tetap sopan ialah ...
+Teman meminta tanggapan terhadap gambar rumah warna-warni. Kalimat yang paling membantu dan sopan ialah ...
 
-A. Lipatanmu sudah terbentuk. Coba rapikan ujungnya agar sejajar.
-B. Kirim alamat rumahmu dulu, baru aku memberi saran.
-C. Aku akan menyebarkan fotomu supaya semua mengejek.
-D. Karyamu jelek, tidak usah mencoba lagi.
+- **A.** Warna gambarmu jelas. Bagaimana kalau judulnya dibuat lebih mudah dibaca?
+- **B.** Aku hanya ingin gambar sesuai warna kesukaanku.
+- **C.** Menurutku semua gambar harus persis sama.
+- **D.** Aku belum melihatnya, jadi pasti tidak sesuai.
 
-**Kunci: A.** Saran menyebut bagian yang dapat diperbaiki tanpa mengejek atau meminta data pribadi. Komentar yang dikirim dapat dibaca ulang, jadi pilih bahasa yang membantu.
+**Kunci: A.** Saran menyebut hal yang terlihat dan usulan perbaikan dengan sopan. Komentar tidak perlu meminta informasi pribadi.
 
-## 28. Mudah
+## 28. Mudah — ID 52096
 
 
 
-![Ilustrasi soal](gambar/06-salinan.png)
+![Ilustrasi izin dan karya](gambar/revisi-digital2-izin-028.png)
 
- Setelah foto dari A disalin ke B lalu C, A menghapus berkasnya. Menurut diagram, berkas yang masih ada berada di ...
+ Pada papan contoh, guru menyiapkan tiga lembar bergambar sama. Hanya dua lembar dipajang; satu lembar disimpan sebagai contoh awal. Berapa lembar karya masih tersedia seluruhnya?
 
-A. tidak ada di mana pun
-B. A saja
-C. B dan C
-D. A dan B saja
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 0
 
-**Kunci: C.** Diagram menandai A sudah dihapus, sedangkan salinan pada B dan C masih ada. Penghapusan pada A tidak mengubah dua salinan lain pada model ini.
+**Kunci: C.** Dua lembar dipajang dan satu disimpan. Ketiganya tetap tersedia; tidak terlihat di papan pameran bukan berarti tidak ada.
 
-## 29. Mudah
+## 29. Mudah — ID 52098
 
-Teman belum menjawab permintaan izin menggunakan gambarnya. Supaya tugas tetap berjalan, kamu dapat ...
+Teman belum menjawab permintaan penggunaan gambarnya. Agar tugas tetap berjalan tanpa menebak izin, kamu dapat ...
 
-A. memakai gambarnya sambil berharap ia setuju
-B. meminta teman lain berpura-pura menjadi pembuat
-C. membuat gambar sendiri yang sesuai tugas
-D. mengatakan izin sudah ada padahal belum
+- **A.** Permintaan yang belum dijawab sudah berarti setuju.
+- **B.** Semua gambar teman merupakan karya kelompok.
+- **C.** Membuat karya sendiri yang sesuai tugas.
+- **D.** Izin ditentukan dari warna gambar.
 
-**Kunci: C.** Membuat karya sendiri memberi alternatif tanpa menganggap diam sebagai izin. Jika memakai karya lain, cari yang izinnya jelas.
+**Kunci: C.** Membuat sendiri memberi alternatif. Diam belum berarti setuju; jika menggunakan karya lain, pastikan izinnya jelas.
 
-## 30. Mudah
+## 30. Mudah — ID 52100
 
-Saat guru memeriksa foto sebelum dibagikan, apa yang sebaiknya diperiksa selain objek utama?
+Apa yang perlu dipertimbangkan ketika guru membantu memilih gambar untuk tugas yang dibagikan?
 
-A. Tidak ada, latar selalu aman
-B. Hanya merek pensil yang dipegang guru
-C. Informasi dan orang lain yang ikut tampak di latar
-D. Hanya besar layar perangkat
+- **A.** Hanya apakah gambarnya memenuhi layar.
+- **B.** Hanya apakah warna kesukaan guru terlihat.
+- **C.** Izin penggunaan dan apakah gambar memuat informasi pribadi yang tidak diperlukan.
+- **D.** Hanya apakah judulnya pendek.
 
-**Kunci: C.** Latar dapat memperlihatkan orang, alamat, atau informasi yang tidak direncanakan. Pemeriksaan tidak cukup hanya melihat objek utama.
+**Kunci: C.** Isi, tujuan, privasi, dan izin perlu diperhatikan bersama. Pilih bahan belajar yang sudah sesuai.
 
-## 31. Sedang
+## 31. Sedang — ID 52102
 
-Foto kerajinan milik Naya memperlihatkan wajah Luki di belakangnya. Naya setuju foto dipakai untuk poster kelas, tetapi Luki belum ditanya. Pilihan yang tepat ialah ...
+Foto karya Naya juga memuat seorang teman yang belum menyetujui pemakaiannya. Naya sudah mengizinkan karya untuk poster. Guru menyiapkan ilustrasi kosong tanpa orang, dengan izin yang jelas. Apa pilihan yang paling tepat sekarang?
 
-A. samarkan nama berkas saja lalu tampilkan wajah Luki
-B. tulis nama Naya agar persetujuan Luki tidak dibutuhkan
-C. gunakan karena pemilik kerajinan sudah setuju
-D. tanyakan persetujuan Luki atau pilih foto kerajinan tanpa wajahnya
+- **A.** Pakai foto karena izin Naya pasti mewakili semua orang yang terlihat.
+- **B.** Gunakan foto karena karya lebih penting daripada persetujuan teman.
+- **C.** Pilih berdasarkan warna yang paling menarik saja.
+- **D.** Gunakan ilustrasi yang sudah disetujui; jangan memakai foto yang persetujuannya belum lengkap.
 
-**Kunci: D.** Izin atas kerajinan tidak mewakili orang lain yang terlihat. Foto alternatif atau pemeriksaan persetujuan Luki menyelesaikan bagian yang belum jelas.
+**Kunci: D.** Persetujuan pemilik karya tidak menggantikan persetujuan orang yang terlihat. Alternatif yang disetujui dapat menyelesaikan tugas tanpa melanggar batas.
 
-## 32. Sedang
+## 32. Sedang — ID 52104
 
-Dara boleh memakai lagu ciptaan kakaknya untuk presentasi di kelas. Ia ingin mengirim rekaman presentasinya ke halaman umum. Mengapa harus bertanya lagi?
+Dara mendapat izin memakai lagu ciptaan kakaknya untuk presentasi kelas. Ia ingin memasukkannya pada pertunjukan lain. Mengapa perlu bertanya lagi?
 
-A. Semua lagu dilarang didengar di kelas
-B. Merekam presentasi otomatis menghapus pencipta
-C. Tujuan dan penontonnya berubah dari kesepakatan awal
-D. Izin untuk kelas pasti mencakup seluruh dunia
+- **A.** Lagu kehilangan pembuat saat digunakan pada presentasi.
+- **B.** Setiap lagu hanya dapat dipakai satu kali dalam kegiatan apa pun.
+- **C.** Izin presentasi kelas tidak otomatis mencakup tujuan dan penonton baru.
+- **D.** Perubahan judul pertunjukan otomatis memperbarui semua izin.
 
-**Kunci: C.** Persetujuan untuk presentasi terbatas tidak otomatis mencakup pengiriman umum. Rekaman dapat ikut memuat lagu dengan batas penggunaan tertentu.
+**Kunci: C.** Persetujuan diberikan untuk tujuan tertentu. Rencana lain memerlukan konfirmasi, bukan mengandalkan izin lama.
 
-## 33. Sedang
+## 33. Sedang — ID 52106
 
-Yuda boleh melihat gambar di tablet Tio, tetapi tidak mendapat izin menyalin. Tindakan yang melampaui izin ialah ...
+Tio memperbolehkan Yuda melihat gambar, tetapi belum menyatakan boleh memakai gambar itu pada tugas. Pilihan yang menghormati batas tersebut ialah ...
 
-A. memotret layar agar mempunyai salinan gambar
-B. melihat gambar saat Tio menunjukkannya
-C. menutup tampilan setelah selesai melihat
-D. bertanya apakah boleh menyalin untuk tugas
+- **A.** Lihat sesuai izin; tanyakan dulu jika ingin menggunakannya pada tugas.
+- **B.** Izin melihat sama dengan izin semua penggunaan.
+- **C.** Izin melihat pasti berlaku untuk setiap karya Tio.
+- **D.** Judul baru otomatis memberikan izin tugas.
 
-**Kunci: A.** Memotret layar membuat salinan walaupun tidak memakai tombol salin. Melihat dan menggandakan merupakan penggunaan berbeda.
+**Kunci: A.** Melihat karya berbeda dari menggunakan atau menggandakan. Perhatikan cakupan yang benar-benar disepakati.
 
-## 34. Sedang
+## 34. Sedang — ID 52108
 
-Pada foto tugas, tulisan nama sekolah tampak pada seragam dan alamat rumah tampak pada kertas. Guru meminta kedua informasi itu tidak terlihat. Perbaikan lengkap ialah ...
+Guru ingin poster tanpa informasi pribadi dan dengan izin karya. 
 
-A. menuliskan alamat juga pada keterangan foto
-B. mengganti judul foto tanpa mengubah dua tulisan
-C. menutupi alamat saja dan mengabaikan nama sekolah
-D. menutupi kedua tulisan lalu memeriksa hasilnya bersama guru
+![Ilustrasi izin dan karya](gambar/revisi-digital2-izin-034.png)
 
-**Kunci: D.** Dua informasi perlu ditangani, bukan hanya satu. Periksa hasil akhir karena bagian kecil pun dapat tetap terbaca.
+ Tiga kartu calon poster mempunyai catatan seperti pada gambar. Pilihan sekarang ialah ...
 
-## 35. Sedang
+- **A.** P saja
+- **B.** Q saja
+- **C.** P dan Q
+- **D.** R saja
 
-Farah mengizinkan gambar ikannya untuk satu poster kelas. Teman berkata, “Kita boleh mengambil gambar burungnya juga karena pembuatnya sama.” Masalah pada alasan itu ialah ...
+**Kunci: D.** R memenuhi kedua syarat sekaligus. P masih bermasalah privasi, Q masih belum jelas izin.
 
-A. izin berubah karena jenis hewan berbeda
-B. semua karya seorang pembuat pasti sama
-C. izin menyebut satu karya, bukan semua karya pembuat
-D. gambar burung tidak pernah dapat diberi izin
+## 35. Sedang — ID 52110
 
-**Kunci: C.** Karya yang sama pembuatnya tetap dapat mempunyai batas izin berbeda. Permintaan baru perlu menyebut gambar burung jika ingin memakainya.
+Farah mengizinkan satu ilustrasi ikan untuk poster. Ilustrasi burung juga dibuat Farah. Apakah izin ilustrasi ikan otomatis berlaku untuk burung?
 
-## 36. Sedang
+- **A.** Ya; keduanya mempunyai pembuat sama.
+- **B.** Ya; keduanya menggambarkan hewan.
+- **C.** Tidak; persetujuan baru perlu ditanyakan untuk ilustrasi burung.
+- **D.** Tidak; ilustrasi burung tidak pernah dapat diizinkan.
 
-Foto diberikan kepada dua penerima. Salah satunya menyimpan salinan, yang lain tidak. Mengapa pengirim belum dapat memastikan semua salinan hilang hanya dengan menghapus miliknya?
+**Kunci: C.** Izin berlaku pada karya yang disebut. Kesamaan pembuat dan tema tidak memperluas izin.
 
-A. Masih ada salinan pada penerima yang menyimpannya
-B. Penerima yang tidak menyimpan pasti menjadi pembuat foto
-C. Dua penerima pasti mencetak seratus foto
-D. Menghapus milik sendiri menciptakan salinan baru secara wajib
+## 36. Sedang — ID 52112
 
-**Kunci: A.** Pada cerita, satu penerima memang menyimpan salinan. Menghapus berkas pengirim tidak menghapus salinan itu.
+Guru menjelaskan satu gambar pernah ditunjukkan kepada dua penerima. Satu penerima mengatakan memiliki salinan; penerima lain belum memberi kabar. Kesimpulan yang tepat ialah ...
 
-## 37. Sedang
+- **A.** Setidaknya satu salinan pada penerima diketahui ada; keadaan penerima lain belum diketahui.
+- **B.** Pasti tidak ada salinan karena kegiatan sudah selesai.
+- **C.** Pasti keduanya mempunyai salinan.
+- **D.** Pasti hanya pembuat yang pernah melihatnya.
 
-Kiki ingin mencantumkan penghargaan kepada pembuat gambar tanpa membocorkan data pribadi. Informasi yang paling sesuai ialah ...
+**Kunci: A.** Satu penerima telah memberikan keterangan. Belum dapat menyimpulkan tindakan penerima lain. Minta bantuan pendamping jika ada kekhawatiran privasi.
 
-A. kata sandi pembuat agar sumber dapat diperiksa
-B. nama lengkap, alamat, dan nomor telepon sekaligus
-C. alamat rumah saja tanpa pengakuan pembuat
-D. nama atau tanda pembuat yang disepakati, tanpa alamat rumah
+## 37. Sedang — ID 52114
 
-**Kunci: D.** Pengakuan karya dapat memakai nama atau tanda yang diizinkan. Alamat dan kata sandi tidak diperlukan untuk menghargai pembuat.
+Pembuat gambar memilih tanda “Karya K” untuk galeri kelas. Apa yang sudah cukup sebagai pengakuan sesuai kesepakatan itu?
 
-## 38. Sedang
+- **A.** Ukuran kertas dan warna bingkai saja.
+- **B.** Nama orang yang menonton gambar.
+- **C.** Judul karya tanpa tanda pembuat.
+- **D.** Tanda “Karya K” yang disepakati.
 
-Ruang belajar hanya dapat dibuka anggota kelas, tetapi anggota masih dapat memotret layar. Pernyataan yang tepat ialah ...
+**Kunci: D.** Pengakuan mengikuti tanda yang disetujui. Tidak perlu menambahkan informasi pribadi.
 
-A. setiap anggota pasti sudah membuat salinan
-B. akses terbatas membantu membatasi penonton, tetapi tidak menjamin tak ada salinan
-C. ruang terbatas membuktikan salinan tidak mungkin ada
-D. memotret layar otomatis meminta izin pembuat
+## 38. Sedang — ID 52116
 
-**Kunci: B.** Kemungkinan penyalinan tetap ada. Namun kemungkinan tidak berarti semua anggota benar-benar menyalin.
+Guru memberi satu bahan belajar untuk dibaca oleh anggota kelas saja. Apakah aturan penonton terbatas membuktikan tidak ada seorang pun yang mempunyai salinan?
 
-## 39. Sedang
+- **A.** Ya; semua bahan kelas pasti tidak pernah disimpan.
+- **B.** Tidak; aturan membatasi penggunaan yang diizinkan, bukan bukti keadaan setiap salinan.
+- **C.** Ya; hanya karya umum yang bisa mempunyai salinan.
+- **D.** Tidak; setiap anggota pasti membuat salinan.
 
-Ayu semula setuju fotonya dipakai, lalu meminta agar foto tidak dipasang. Poster belum diterbitkan. Apa yang sebaiknya dilakukan?
+**Kunci: B.** Izin dan keadaan salinan merupakan dua hal berbeda. Tidak boleh menyimpulkan semua menyimpan atau tidak menyimpan tanpa keterangan.
 
-A. ganti atau keluarkan foto itu sebelum penerbitan bersama guru
-B. percepat penerbitan sebelum Ayu bertanya lagi
-C. pasang karena permintaan terbaru tidak perlu didengar
-D. tambahkan foto Ayu lain tanpa bertanya
+## 39. Sedang — ID 52118
 
-**Kunci: A.** Menghormati permintaan sebelum penerbitan dapat dilakukan dengan mengganti atau mengeluarkan foto. Guru membantu memilih alternatif yang sesuai.
+Ayu semula menyetujui fotonya pada poster kelas. Sebelum poster ditampilkan, ia berubah pikiran. Apa yang harus dilakukan?
 
-## 40. Sedang
+- **A.** Hormati permintaan terbaru dan pilih alternatif bersama guru.
+- **B.** Persetujuan awal selalu berlaku sekalipun orang berubah pikiran.
+- **C.** Gunakan keputusan teman lain sebagai pengganti pilihan Ayu.
+- **D.** Poster harus dibatalkan seluruhnya tanpa mencari alternatif.
 
-Gambar buatan Bayu boleh dipakai dan dipotong untuk tugas dengan syarat nama pembuat tetap ada. Saat gambar dipotong, nama itu ikut hilang. Cara memperbaikinya ialah ...
+**Kunci: A.** Ayu berhak menyampaikan perubahan persetujuan. Tugas dapat dilanjutkan dengan bahan lain yang disetujui.
 
-A. anggap syarat hilang karena gambar dipotong
-B. tambahkan alamat Bayu menggantikan namanya
-C. cantumkan kembali pengakuan pembuat sesuai izin
-D. tulis nama pengunduh sebagai pembuat
+## 40. Sedang — ID 52120
 
-**Kunci: C.** Perubahan tampilan tidak membatalkan syarat pengakuan. Tulis kembali nama atau tanda pembuat sesuai kesepakatan, tanpa menambah data pribadi.
+Bayu mengizinkan penggunaan ilustrasi dengan syarat diberi tanda “Karya B”. Rancangan poster belum memiliki tanda itu. Bagian yang perlu dilengkapi ialah ...
 
-## 41. Sedang
+- **A.** Warna latar yang belum disebut sebagai syarat.
+- **B.** Judul baru tanpa pengakuan pembuat.
+- **C.** Pengakuan “Karya B” sesuai persetujuan.
+- **D.** Nama seluruh penonton poster.
 
-Lima foto akan diperiksa guru. Dua memuat alamat yang belum ditutup dan satu foto lain belum mendapat persetujuan orang yang terlihat. Berapa foto yang bebas dari kedua jenis masalah itu?
+**Kunci: C.** Persetujuan mensyaratkan tanda pembuat. Lengkapi syarat yang diberikan tanpa menambahkan informasi pribadi.
 
-A. 2
-B. 4
-C. 3
-D. 1
+## 41. Sedang — ID 52122
 
-**Kunci: A.** Ada tiga foto berbeda yang masih bermasalah: dua tentang alamat dan satu tentang persetujuan. Dari lima foto tersisa dua; tetap periksa syarat lain sebelum mengirim.
+Dari lima kartu karya, dua belum diizinkan dan satu kartu lain belum memiliki tanda pembuat yang disepakati. Berapa kartu yang sudah bebas dari kedua masalah tersebut?
 
-## 42. Sedang
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 4
 
-Izin berbunyi “boleh dipakai untuk kartu ulang tahun; jangan untuk iklan”. Pemakaian yang sesuai ialah ...
+**Kunci: A.** Ada tiga kartu berbeda yang belum memenuhi kriteria. Lima dikurangi tiga menyisakan dua. Izin dan syarat lain tetap perlu diperiksa sebelum penggunaan.
 
-A. memasang gambar pada iklan jual mainan
-B. menganggap semua pemakaian berwarna pasti diizinkan
-C. menghias kartu ulang tahun sesuai izin
-D. mengganti nama berkas lalu memasangnya untuk iklan
+## 42. Sedang — ID 52124
 
-**Kunci: C.** Tujuan kartu ulang tahun disebut boleh dan tujuan iklan disebut tidak boleh. Perubahan nama berkas tidak mengubah tujuan penggunaan.
+Kartu izin berbunyi “untuk kartu ulang tahun, bukan untuk iklan”. Rencana mana sesuai?
 
-## 43. Sedang
+- **A.** Gunakan gambar sebagai hiasan iklan produk.
+- **B.** Pakai gambar pada poster jualan ulang tahun.
+- **C.** Gunakan gambar pada kartu ulang tahun.
+- **D.** Pakai gambar pada sampul buku umum.
 
-Video tugas menunjukkan tangan membuat kerajinan, tetapi suaranya menyebut alamat rumah. Apa yang masih perlu diperbaiki?
+**Kunci: C.** Batas menyebut kartu ulang tahun. Tiga pilihan lain adalah tujuan berbeda yang belum diizinkan.
 
-A. hanya warna latar karena wajah tidak tampak
-B. ukuran judul saja agar alamat lebih jelas
-C. bagian suara yang memuat alamat, bersama pendamping
-D. tidak ada karena informasi pribadi hanya pada wajah
+## 43. Sedang — ID 52126
 
-**Kunci: C.** Informasi pribadi dapat muncul dalam suara, bukan hanya tulisan atau wajah. Guru membantu merekam ulang atau menghilangkan bagian itu.
+Guru meninjau media belajar yang berisi gambar dan suara. Bagian suara memuat informasi pribadi yang tidak berkaitan. Apa yang sebaiknya dilakukan?
 
-## 44. Sedang
+- **A.** Media pasti siap karena gambarnya tidak memuat informasi pribadi.
+- **B.** Hanya gambar yang bisa memuat informasi pribadi.
+- **C.** Jangan bagikan media tersebut sebelum guru menyiapkan bahan yang sesuai dan aman.
+- **D.** Semua informasi dalam suara harus disertakan pada tugas.
 
-Teman mengirim gambar tanpa keterangan pembuat atau izin. Kamu ingin memakainya pada tugas yang dibagikan. Langkah paling tepat ialah ...
+**Kunci: C.** Informasi pribadi dapat muncul dalam banyak bentuk, termasuk suara. Gunakan bahan yang tidak memuat informasi yang tidak diperlukan.
 
-A. anggap semua gambar dalam pesan bebas dipakai
-B. telusuri asal dan izin dengan guru atau pilih karya lain yang jelas izinnya
-C. hapus pesan asal untuk membuat gambar menjadi milikmu
-D. tulis namamu sendiri agar sumbernya jelas
+## 44. Sedang — ID 52128
 
-**Kunci: B.** Dapat menerima berkas tidak sama dengan mengetahui izin penggunaannya. Pendamping atau karya alternatif membantu menghindari dugaan yang tidak berdasar.
+Ada gambar menarik tanpa nama pembuat dan tanpa keterangan izin. Apa pilihan terbaik untuk tugas yang akan ditampilkan?
 
-## 45. Sedang
+- **A.** Gambar tanpa nama pasti bebas digunakan untuk apa pun.
+- **B.** Tanyakan asal serta izin kepada guru atau gunakan karya lain yang jelas persetujuannya.
+- **C.** Gambar menarik pasti mempunyai izin penggunaan umum.
+- **D.** Semua gambar dengan tema tugas mempunyai izin yang sama.
 
-Tama menulis komentar mengejek, kemudian menghapusnya setelah temannya membaca. Perbaikan yang masih perlu dilakukan ialah ...
+**Kunci: B.** Ketiadaan keterangan tidak berarti bebas digunakan. Pilih sumber yang jelas bersama pendamping.
 
-A. menganggap temannya pasti sudah lupa
-B. mengatakan penghapusan membuktikan komentar tidak pernah ada
-C. meminta maaf dan meminta bantuan guru memperbaiki keadaan
-D. mengirim ejekan yang sama lewat gambar
+## 45. Sedang — ID 52130
 
-**Kunci: C.** Penghapusan tidak menghapus pengalaman orang yang sudah membaca. Permintaan maaf dan bantuan guru membantu menangani dampaknya.
+Tama menyadari komentar yang pernah dibaca temannya membuat temannya sedih. Komentar itu tidak lagi tampil. Langkah apa tetap penting?
 
-## 46. Sedang
+- **A.** Tidak perlu membicarakannya karena komentar sudah tidak terlihat.
+- **B.** Perasaan teman pasti hilang saat komentar tidak tampil.
+- **C.** Minta maaf dengan tulus dan minta bantuan guru untuk memperbaiki keadaan.
+- **D.** Jumlah pembaca menentukan apakah komentar menyakitkan.
 
-Kelas ingin menampilkan hasil karya, tetapi beberapa anak tidak mau difoto. Rencana yang tetap menunjukkan pembelajaran ialah ...
+**Kunci: C.** Pengalaman teman yang sudah membaca tidak otomatis hilang. Permintaan maaf dan bantuan orang dewasa membantu memperbaiki hubungan.
 
-A. memotret hasil karya yang diizinkan tanpa menampilkan anak yang menolak
-B. menganggap semua teman satu kelas sudah saling mengizinkan
-C. membatalkan hak menolak demi kerapian poster
-D. memotret hanya anak yang sedang lengah
+## 46. Sedang — ID 52132
 
-**Kunci: A.** Tujuan menunjukkan pembelajaran dapat dicapai lewat karya. Periksa izin karya dan latarnya, tanpa memaksa anak masuk foto.
+Beberapa anak tidak ingin tampil pada foto galeri. Kelas mempunyai gambar karya yang sudah diizinkan untuk ditampilkan. Rencana mana memungkinkan semua tetap berpartisipasi?
 
-## 47. Sedang
+- **A.** Pamerkan karya yang diizinkan dan hormati pilihan anak untuk tidak ikut foto.
+- **B.** Semua pameran harus menampilkan wajah seluruh pembuat.
+- **C.** Hanya anak yang ikut foto dapat menunjukkan hasil belajar.
+- **D.** Setiap tugas kelompok wajib memiliki foto semua peserta.
 
-Rina menggambar bunga; Edo memotretnya. Sebelum foto karya itu dipakai untuk poster kelas, apa yang perlu diperjelas?
+**Kunci: A.** Karya yang diizinkan dapat menunjukkan pembelajaran tanpa mengharuskan setiap anak tampil.
 
-A. izin menggunakan gambar dan foto serta pengakuan pembuat yang disepakati
-B. apakah warna bunga disukai semua orang
-C. hanya siapa yang memiliki tablet saat ini
-D. apakah nama berkas cukup pendek untuk menghilangkan izin
+## 47. Sedang — ID 52134
 
-**Kunci: A.** Gambar dan foto melibatkan kontribusi berbeda. Guru dapat membantu memperjelas izin dan pengakuan tanpa menganggap pemegang perangkat mewakili semuanya.
+Rina membuat ilustrasi bunga, Edo membuat judulnya. Kelompok ingin memakai keduanya pada poster. Apa yang perlu diperjelas?
 
-## 48. Sedang
+- **A.** Izin kedua pembuat dan cara mengakui kontribusi masing-masing.
+- **B.** Siapa yang paling cepat menyelesaikan tugas.
+- **C.** Siapa yang paling menyukai warna bunga.
+- **D.** Panjang judul dan ukuran gambar saja.
 
-Pesan “untuk dilihat guru saja” diteruskan ke kelompok teman. Bagian izin yang dilanggar ialah ...
+**Kunci: A.** Ilustrasi dan judul memiliki kontribusi berbeda. Pastikan persetujuan sesuai tujuan yang akan dilakukan.
 
-A. warna pesan
-B. ukuran huruf
-C. batas orang yang boleh melihat
-D. urutan abjad nama berkas
+## 48. Sedang — ID 52136
 
-**Kunci: C.** Penonton yang disepakati adalah guru. Menambahkan kelompok teman mengubah batas itu, meskipun isi pesan sama.
+Kartu izin menyatakan karya hanya boleh dibaca guru. Rencana baru adalah membacanya pada kegiatan kelompok. Syarat mana berubah?
 
-## 49. Sedang
+- **A.** Warna latar karya.
+- **B.** Jenis huruf pada judul.
+- **C.** Penonton atau orang yang boleh melihat karya.
+- **D.** Jumlah bentuk pada gambar.
 
-Sebelum menampilkan foto, guru meminta nama lengkap pada kartu dada disamarkan. Edo hanya mengganti nama berkas. Mengapa itu belum cukup?
+**Kunci: C.** Izin awal untuk guru, rencana baru untuk kelompok. Perlu persetujuan baru sebelum memperluas penonton.
 
-A. Mengganti nama berkas otomatis menutup semua tulisan
-B. Foto tanpa nama berkas tidak mempunyai isi
-C. Nama berkas dan kartu dada selalu sama
-D. Nama lengkap masih terlihat dalam isi foto
+## 49. Sedang — ID 52138
 
-**Kunci: D.** Nama berkas tidak mengubah piksel atau tulisan yang tampak pada kartu dada. Periksa isi foto setelah penyamaran.
+Dua kartu media memiliki judul sama, tetapi satu memuat informasi pribadi dan satu tidak. Apakah judul yang sama membuktikan keduanya sama-sama siap dipakai?
 
-## 50. Sedang
+- **A.** Ya; judul selalu mencerminkan seluruh isi.
+- **B.** Ya; nama yang sama menjamin informasi pribadi tidak ada.
+- **C.** Tidak; setiap judul yang sama pasti berarti kedua media tidak diizinkan.
+- **D.** Tidak; isi serta izin perlu diperiksa bersama guru.
+
+**Kunci: D.** Judul bukan bukti lengkap isi atau persetujuan. Pilih media yang benar-benar sesuai dengan kriteria privasi dan izin.
+
+## 50. Sedang — ID 52140
 
 Empat kartu karya diberi izin berbeda: P untuk kelas, Q untuk rumah, R untuk kelas dan rumah, S belum diizinkan. Kartu yang boleh dipakai di kelas ialah ...
 
-A. P dan R
-B. Q dan S
-C. P dan Q
-D. R dan S
+- **A.** P dan R
+- **B.** Q dan S
+- **C.** P dan Q
+- **D.** R dan S
 
 **Kunci: A.** Cari izin yang menyebut kelas. P dan R memenuhi; Q hanya rumah, sedangkan S belum mempunyai izin.
 
-## 51. Sedang
+## 51. Sedang — ID 52142
 
-Lina mengizinkan foto dipakai pada poster kelas tetapi meminta namanya tidak dicantumkan. Guru tetap memeriksa izin dan privasinya. Pilihan yang sesuai kesepakatan itu ialah ...
+Lina mengizinkan gambarnya pada poster kelas dengan tanda nama singkat yang ia pilih, bukan nama lengkap. Apa rencana yang sesuai?
 
-A. memakai foto sesuai tujuan tanpa menambahkan nama Lina
-B. menuliskan nama lengkap karena foto sudah diizinkan
-C. menyebarkan foto ke halaman umum agar tidak perlu nama
-D. memakai foto lalu menambahkan alamat Lina
+- **A.** Pakai gambar hanya untuk kelas dan tulis tanda yang disepakati.
+- **B.** Gunakan tujuan umum karena tidak memakai nama lengkap.
+- **C.** Tanda pembuat dapat dipilih bebas oleh penonton.
+- **D.** Izin kelas berarti semua keterangan pribadi boleh dicantumkan.
 
-**Kunci: A.** Batas tujuan dan batas identitas sama-sama perlu dipenuhi. Tidak mencantumkan nama tidak memperluas izin ke penonton lain.
+**Kunci: A.** Tujuan dan bentuk pengakuan sama-sama bagian persetujuan. Penuhi keduanya.
 
-## 52. Sedang
+## 52. Sedang — ID 52144
 
-Setelah tugas dikirim, guru mengingatkan agar tidak meneruskan foto teman. Alasannya bukan berarti semua penerima berbuat buruk, melainkan ...
+Mengapa guru meminta kelas tidak meneruskan karya teman tanpa izin?
 
-A. karya digital tidak pernah berguna
-B. setiap penerima pasti ingin mengejek
-C. semua foto tidak dapat dihapus sama sekali
-D. penerusan dapat memperluas penonton di luar persetujuan
+- **A.** Karya yang diteruskan selalu menjadi karya baru yang tidak punya pembuat.
+- **B.** Semua karya digital pasti tidak berguna.
+- **C.** Setiap orang yang menerima karya pasti berniat buruk.
+- **D.** Penerusan dapat membuat karya digunakan oleh penonton di luar kesepakatan.
 
-**Kunci: D.** Masalahnya adalah kendali atas tujuan dan penonton. Risiko penerusan tidak membuktikan niat buruk setiap orang.
+**Kunci: D.** Batas penonton perlu dihormati, tanpa menuduh semua penerima berniat buruk.
 
-## 53. Sedang
+## 53. Sedang — ID 52146
 
-Suatu kartu menyebut “boleh menyalin, tidak boleh mengubah”. Dini mengecilkan jendela tampilan tanpa mengedit berkas asli. Pernyataan yang paling tepat ialah ...
+Di katalog guru, gambar bunga pada kartu A ditampilkan kecil dan pada kartu B ditampilkan besar. Catatan menyebut isi keduanya sama. Apakah perbedaan tampilan berarti isi gambar telah berubah?
 
-A. izin otomatis berubah menjadi boleh mengganti pembuat
-B. berkas pasti kehilangan setengah warnanya
-C. semua salinan asli pasti terhapus
-D. mengecilkan jendela tidak dengan sendirinya mengubah isi berkas
+- **A.** Ya; setiap gambar kecil pasti mempunyai warna berbeda.
+- **B.** Ya; ukuran tampilan menentukan siapa pembuat.
+- **C.** Tidak; semua gambar yang berbeda ukuran pasti mempunyai izin sama.
+- **D.** Tidak; perbedaan besarnya tampilan saja tidak membuktikan isi berbeda.
 
-**Kunci: D.** Ukuran jendela tampilan berbeda dari perubahan isi berkas. Jika akan mengedit karya atau membagikannya, periksa batas izin yang terkait.
+**Kunci: D.** Ukuran tampilan berbeda dari isi karya. Izin tetap diperiksa berdasarkan karya dan tujuan, bukan besar tampilan.
 
-## 54. Sedang
+## 54. Sedang — ID 52148
 
-Tiga tindakan direncanakan: membagikan sesuai izin, meminta izin, dan memeriksa hasil foto. Urutan yang menjaga pemeriksaan sebelum pengiriman ialah ...
+Kelompok memiliki karya untuk poster kelas. Sebelum menampilkan, guru menetapkan cek izin dan cek isi. Rencana yang memenuhi ketentuan ialah ...
 
-A. membagikan, meminta izin, memeriksa foto
-B. meminta izin, memeriksa foto, membagikan
-C. membagikan, memeriksa foto, meminta izin
-D. memeriksa foto, membagikan, baru meminta izin
+- **A.** Tampilkan poster sebelum izin diperiksa.
+- **B.** Pastikan izin dan isi sudah sesuai, baru tampilkan poster.
+- **C.** Pilih berdasarkan warna tanpa meninjau persetujuan.
+- **D.** Cukup periksa judul tanpa kedua pemeriksaan.
 
-**Kunci: B.** Pada rencana ini izin dan pemeriksaan perlu ada sebelum membagikan. Pengiriman tidak didahulukan dari dua langkah itu.
+**Kunci: B.** Kedua pemeriksaan perlu selesai sebelum karya ditampilkan. Tidak perlu menentukan urutan antara pemeriksaan jika tidak disyaratkan.
 
-## 55. Sedang
+## 55. Sedang — ID 52150
 
-Bagas berkata “Aku menulis nama pembuat, jadi pasti boleh memakai fotonya di mana saja.” Apa yang perlu diperbaiki dari pikirannya?
+Bagas menuliskan nama pembuat gambar. Apakah pengakuan tersebut sudah cukup untuk memakai gambar pada semua tujuan?
 
-A. Foto tidak mempunyai pembuat
-B. Pengakuan pembuat dan izin penggunaan adalah dua hal yang perlu dipenuhi
-C. Menyebut nama pembuat selalu dilarang
-D. Menulis nama membuat semua izin bertambah
+- **A.** Ya; nama pembuat otomatis memperluas izin.
+- **B.** Belum; pengakuan pembuat dan izin penggunaan harus sama-sama sesuai.
+- **C.** Ya; semua gambar berlabel nama pembuat bebas digunakan.
+- **D.** Belum; nama pembuat selalu dilarang dicantumkan.
 
-**Kunci: B.** Nama menunjukkan asal karya, sedangkan izin mengatur penggunaan. Pengakuan saja tidak memberi izin untuk setiap tujuan.
+**Kunci: B.** Nama mengakui pembuat, sedangkan izin menyatakan penggunaan yang disetujui. Keduanya berbeda.
 
-## 56. Sedang
+## 56. Sedang — ID 52152
 
-Dua foto sama-sama tidak memuat wajah. Foto P menampilkan kartu alamat; foto Q hanya susunan balok tanpa data pribadi. Bagian yang membuat P perlu perbaikan ialah ...
+Dua bahan P dan Q telah diizinkan untuk tugas yang sama. P masih memuat informasi pribadi yang tidak diperlukan; Q hanya berisi gambar bentuk. Mana yang lebih sesuai?
 
-A. balok pada Q tidak memiliki nama
-B. alamat yang ikut terlihat meskipun wajah tidak ada
-C. tidak adanya wajah selalu membuktikan foto aman
-D. foto P pasti dibuat oleh orang asing
+- **A.** P, karena informasi tambahan selalu memperbaiki tugas.
+- **B.** Q, karena memenuhi tujuan tanpa memuat informasi pribadi.
+- **C.** P dan Q pasti sama karena izin awal sama.
+- **D.** Belum ada pilihan karena gambar bentuk tidak pernah boleh dipakai.
 
-**Kunci: B.** Tanpa wajah pun foto dapat memperlihatkan informasi pribadi. Periksa apa yang tampak, bukan hanya ada tidaknya wajah.
+**Kunci: B.** Izin tidak menggantikan kebutuhan menjaga privasi. Pilih bahan yang memenuhi tugas tanpa informasi pribadi tambahan.
 
-## 57. Sedang
+## 57. Sedang — ID 52154
 
-Mila mengizinkan penggunaan gambarnya jika tidak diubah dan diberi tanda “M”. Poster memakai gambar utuh tetapi mengaku dibuat oleh orang lain. Syarat mana yang belum dipenuhi?
+Mila mengizinkan gambar utuh dengan tanda “M”. Rancangan poster memakai gambar utuh tetapi belum mencantumkan tanda itu. Syarat yang masih kurang adalah ...
 
-A. ukuran kertas yang tidak disebut
-B. jumlah poster yang tidak disebut
-C. pengakuan pembuat sesuai kesepakatan
-D. larangan mengubah warna karena warna pasti berubah
+- **A.** Ukuran poster yang tidak disyaratkan.
+- **B.** Warna bingkai baru.
+- **C.** Tanda pembuat “M” sesuai persetujuan.
+- **D.** Jumlah gambar tambahan.
 
-**Kunci: C.** Gambar utuh memenuhi batas tidak diubah, tetapi pengakuan pembuat keliru. Jangan menambahkan syarat yang tidak tercantum.
+**Kunci: C.** Larangan mengubah telah dipenuhi. Pengakuan yang ditentukan masih perlu dilengkapi.
 
-## 58. Sedang
+## 58. Sedang — ID 52156
 
-Guru ingin mengirim contoh karya tanpa menyebut anak yang membuatnya. Mengapa guru tetap perlu memeriksa izin karya tersebut?
+Sebuah karya tidak menyebut nama anak yang membuatnya. Mengapa tetap perlu memeriksa izin penggunaan?
 
-A. Setiap karya tanpa nama otomatis milik guru
-B. Menghapus nama selalu menghapus seluruh salinan
-C. Semua anak pasti ingin karyanya dibagikan
-D. Tidak menyebut nama belum berarti karya bebas digunakan
+- **A.** Semua karya tanpa nama pasti milik guru.
+- **B.** Ukuran judul bisa menggantikan persetujuan.
+- **C.** Karya tanpa nama selalu berisi informasi pribadi.
+- **D.** Tidak mencantumkan nama tidak berarti karya bebas dipakai untuk tujuan apa pun.
 
-**Kunci: D.** Identitas yang tidak dicantumkan dan izin memakai karya merupakan hal berbeda. Keduanya perlu ditangani sesuai kesepakatan.
+**Kunci: D.** Privasi identitas tidak menghapus hak untuk menyetujui penggunaan karya. Periksa persetujuan bersama pendamping.
 
-## 59. Sedang
+## 59. Sedang — ID 52158
 
-Ruang tugas menyimpan foto sampai guru menghapusnya. Penghapusan dijadwalkan besok. Hari ini, manakah yang benar menurut keterangan itu?
+Pada kartu contoh, guru mencatat karya P sudah tersimpan; status karya Q belum diketahui. Kesimpulan mana tepat?
 
-A. foto masih tersimpan di ruang tugas
-B. semua penerima pasti mencetak foto
-C. foto tidak pernah dapat dilihat guru
-D. foto pasti sudah hilang sejak dikirim
+- **A.** P tercatat tersimpan, status Q belum diketahui.
+- **B.** P dan Q pasti sama-sama tersimpan.
+- **C.** Q pasti tidak pernah dibuat.
+- **D.** P pasti tidak dapat ditampilkan kembali.
 
-**Kunci: A.** Jadwal penghapusan besok berarti pada model yang disebut, foto masih disimpan hari ini. Tidak ada informasi bahwa penerima mencetaknya.
+**Kunci: A.** Catatan memberi informasi mengenai P saja. Kekosongan catatan Q bukan bukti tidak tersimpan.
 
-## 60. Sedang
+## 60. Sedang — ID 52160
 
-Sebuah izin hanya menyebut “boleh dipakai”, tanpa tujuan atau penonton. Sebelum membagikannya secara luas, tindakan yang tepat ialah ...
+Kartu izin hanya berbunyi “boleh dipakai”, tanpa menyebut tujuan atau penonton. Kelompok hendak menampilkan karya. Apa yang perlu dilakukan?
 
-A. menebak dari warna gambar
-B. mengganti nama berkas agar batas izin lengkap
-C. memperjelas tujuan dan penonton yang disetujui
-D. menganggap semua penggunaan pasti diizinkan
+- **A.** Gunakan batas izin dari warna kartu.
+- **B.** Semua bentuk penggunaan pasti diizinkan.
+- **C.** Perjelas tujuan dan penonton yang disetujui sebelum menampilkan karya.
+- **D.** Panjang judul menentukan tujuan yang dibolehkan.
 
-**Kunci: C.** Kalimat izin yang belum jelas perlu diperjelas, terutama sebelum penonton bertambah. Nama berkas tidak menjawab batas persetujuan.
+**Kunci: C.** Persetujuan yang belum jelas perlu diperjelas sebelum penggunaan. Nama atau tampilan tidak menggantikan penjelasan izin.
 
-## 61. Sulit
+## 61. Sulit — ID 52162
 
-Guru memilih satu foto untuk poster kelas. P memuat gambar Ina yang sudah diizinkan, tetapi wajah Beni belum diizinkan. Q memuat gambar Rumi yang belum diizinkan, tanpa wajah. R memuat gambar yang boleh dipakai dan tidak memuat orang atau data pribadi. Tanpa perubahan atau izin baru, pilihan yang memenuhi keterangan itu ialah ...
 
-A. R saja
-B. Q saja
-C. P dan Q
-D. P dan R
 
-**Kunci: A.** P masih memerlukan persetujuan tentang wajah Beni, Q tentang karya Rumi. R sudah memenuhi syarat karya dan tidak mempunyai dua masalah lain menurut keterangan soal.
+![Ilustrasi izin dan karya](gambar/revisi-digital2-izin-061.png)
 
-## 62. Sulit
+ Empat kartu calon poster sudah memiliki catatan; semua tanpa informasi pribadi. Poster membutuhkan gambar bunga, izin, dan tanda pembuat. Mana yang siap tanpa perbaikan atau izin baru?
 
-Dua tulisan pribadi berada pada satu kartu di sudut foto: nama lengkap di atas dan alamat di bawah. Karya utama ada di tengah. Guru ingin karya tetap utuh dan kedua tulisan hilang. Satu perubahan yang menyelesaikan keduanya ialah ...
+- **A.** R saja
+- **B.** P saja
+- **C.** Q dan R
+- **D.** R dan S
 
-A. menutup nama lengkap saja
-B. memotong seluruh sudut berisi kartu tanpa mengenai karya utama
-C. mengganti judul foto
-D. memotong bagian tengah berisi karya saja
+**Kunci: A.** R memenuhi tema, izin, tanda pembuat dan privasi. P kurang tanda, Q salah tema, dan S belum diizinkan.
 
-**Kunci: B.** Karena kedua tulisan terletak pada kartu yang sama di luar karya, mengeluarkan seluruh kartu dapat menutup keduanya sekaligus. Mengganti judul tidak mengubah isi foto.
+## 62. Sulit — ID 52164
 
-## 63. Sulit
+Kartu A memuat gambar yang sesuai tema tetapi belum diizinkan. Kartu B telah diizinkan tetapi salah tema. Kartu C sesuai tema dan izin, tetapi tanda pembuat yang diwajibkan belum dicantumkan. Guru hanya dapat melengkapi satu keterangan pembuat berdasarkan persetujuan yang sudah ada. Pilih calon yang bisa disiapkan.
 
-Dalam simulasi, A mengirim satu salinan ke B dan satu ke C. B lalu mengirim satu salinan ke D. A sudah menghapus miliknya; belum ada penghapusan lain. Jika semua berkas dalam simulasi itu ingin dihapus, berapa perangkat lagi yang harus menghapus salinannya?
+- **A.** A, dengan menambah tanda pembuat tanpa persetujuan karya.
+- **B.** C, dengan melengkapi tanda pembuat yang telah disepakati.
+- **C.** B, dengan memberi judul baru tanpa mengubah tema.
+- **D.** Ketiganya, dengan menambah tanda pembuat sama.
 
-A. 4
-B. 1
-C. 3
-D. 2
+**Kunci: B.** C sudah benar tema dan izin, hanya kurang pengakuan sesuai kesepakatan. A memerlukan izin baru dan B belum sesuai tema.
 
-**Kunci: C.** B, C, dan D masing-masing masih mempunyai satu berkas. A sudah menghapus miliknya, sehingga tersisa tiga perangkat. Ini hanya menghitung salinan yang disebut pada simulasi.
+## 63. Sulit — ID 52166
 
-## 64. Sulit
+Guru mempunyai tiga lembar karya sama pada map A, B, C. Satu dibuat lagi untuk map D. Papan pameran memakai lembar B dan D saja; lembar lain disimpan. Berapa lembar tersedia dan berapa yang dipajang?
 
-Empat langkah diberi nama I meminta izin, P memeriksa data pribadi, K mengirim tugas, S menyimpan hasil akhir. Guru mensyaratkan I sebelum P, P sebelum K, dan S tepat setelah P. Urutan yang memenuhi semua syarat ialah ...
+- **A.** 2 tersedia, 2 dipajang.
+- **B.** 3 tersedia, 2 dipajang.
+- **C.** 4 tersedia, 2 dipajang.
+- **D.** 4 tersedia, 4 dipajang.
 
-A. I–P–K–S
-B. P–I–S–K
-C. I–P–S–K
-D. I–S–P–K
+**Kunci: C.** Tiga lembar ditambah satu menjadi empat. Hanya B dan D digunakan untuk pameran; A dan C tetap tersedia.
 
-**Kunci: C.** I mendahului P. Karena S harus tepat sesudah P, pasangan P–S tidak boleh dipisah. K berada setelah P dan tidak dapat menyela pasangan, jadi di bagian terakhir.
+## 64. Sulit — ID 52168
 
-## 65. Sulit
+Empat kartu tahap: I periksa izin, P periksa isi, S tulis tanda pembuat, T tampilkan karya. Pada aturan galeri kertas, I sebelum P, S tepat setelah P, T sesudah S. Urutan yang memenuhi ialah ...
 
-Gambar A boleh dipajang Senin, Rabu, atau Jumat. Gambar B boleh dipajang Selasa, Rabu, atau Kamis. Ruang pamer hanya tersedia Rabu dan Kamis. Kedua gambar harus dipajang bersama satu hari. Hari yang memenuhi semua batas itu ialah ...
+- **A.** I,P,T,S
+- **B.** P,I,S,T
+- **C.** I,P,S,T
+- **D.** I,S,P,T
 
-A. Rabu
-B. Senin
-C. Kamis
-D. Jumat
+**Kunci: C.** I lebih dahulu. P dan S berurutan, kemudian T sesudah keduanya. Maka urutan I,P,S,T.
 
-**Kunci: A.** Rabu ada pada kedua daftar izin dan jadwal ruang. Kamis ada pada izin B dan jadwal ruang, tetapi tidak pada izin A. Senin dan Jumat juga tidak memenuhi ketiga daftar.
+## 65. Sulit — ID 52170
 
-## 66. Sulit
+Ilustrasi A boleh digunakan untuk kartu ucapan, poster kelas, atau sampul cerita. Ilustrasi B boleh untuk lembar cerita, poster kelas, atau kartu hadiah. Tugas guru hanya memilih poster kelas atau kartu hadiah dan perlu kedua ilustrasi. Tujuan mana sesuai seluruh izin?
 
-Poster memerlukan gambar hewan dan tanaman. P diizinkan untuk kelas dan memuat hewan; Q diizinkan untuk rumah dan memuat tanaman; R diizinkan untuk kelas dan memuat tanaman; S belum diizinkan dan memuat hewan. Dua kartu yang melengkapi poster kelas tanpa izin baru ialah ...
+- **A.** Poster kelas
+- **B.** Kartu hadiah
+- **C.** Kartu ucapan
+- **D.** Sampul cerita
 
-A. P dan Q
-B. Q dan S
-C. R dan S
-D. P dan R
+**Kunci: A.** Poster kelas tercantum pada kedua izin dan pilihan tugas. Kartu hadiah hanya ada pada izin B; tujuan lain tidak memenuhi semua ketentuan.
 
-**Kunci: D.** Poster memerlukan kedua jenis serta izin untuk kelas. P memenuhi hewan, R tanaman. Q salah tujuan, sedangkan S belum mempunyai izin.
+## 66. Sulit — ID 52172
 
-## 67. Sulit
+Poster kelas membutuhkan gambar hewan dan tanaman. P gambar hewan dengan izin kelas, Q gambar tanaman dengan izin buku rumah, R gambar tanaman dengan izin kelas, S gambar hewan belum diizinkan. Pasangan mana memenuhi kedua kebutuhan dan izin?
 
-Dari enam karya, empat boleh dipajang di kelas dan tiga boleh dipajang di rumah. Tepat dua boleh untuk keduanya. Berapa karya yang boleh di kelas tetapi tidak boleh di rumah?
+- **A.** P dan Q
+- **B.** Q dan S
+- **C.** R dan S
+- **D.** P dan R
 
-A. 1
-B. 2
-C. 4
-D. 3
+**Kunci: D.** P untuk tema hewan dan R untuk tanaman, keduanya disetujui untuk kelas. Q dan S belum punya izin tujuan kelas.
 
-**Kunci: B.** Empat izin kelas terdiri dari dua yang juga boleh di rumah dan dua yang hanya untuk kelas. Jadi 4 dikurangi 2 sama dengan 2. Jumlah tiga izin rumah tidak langsung dikurangkan dari empat.
+## 67. Sulit — ID 52174
 
-## 68. Sulit
+Enam kartu karya mempunyai penanda izin kelas atau buku rumah. Empat boleh untuk kelas, tiga boleh untuk buku rumah, tepat dua boleh untuk keduanya. Berapa yang boleh untuk kelas saja?
 
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
+**Kunci: B.** Dari empat izin kelas, dua juga untuk rumah. Sisa dua hanya untuk kelas.
 
-![Ilustrasi soal](gambar/06-kartu-izin.png)
+## 68. Sulit — ID 52176
 
- Kartu hanya mengizinkan gambar pohon utuh untuk poster kelas. Guru menawarkan tiga rencana: P gambar utuh di kelas, Q gambar diganti warna di kelas, R gambar utuh di halaman umum. Mana yang sudah sesuai tanpa memperluas izin?
 
-A. P dan Q
-B. P dan R
-C. P saja
-D. Q dan R
 
-**Kunci: C.** P memenuhi karya, tujuan, dan batas tanpa perubahan. Q mengubah karya; R mengubah penonton. Kedua rencana itu perlu persetujuan yang belum tercantum.
+![Ilustrasi izin dan karya](gambar/06-kartu-izin.png)
 
-## 69. Sulit
+ Berdasarkan kartu izin, rencana P memakai gambar pohon utuh pada poster kelas, Q memakai versi warna berbeda, R memakai gambar utuh pada sampul buku umum. Mana yang sudah sesuai tanpa meminta izin tambahan?
 
-Aturan kegiatan memerlukan izin anak dan pendamping untuk tujuan yang sama. Pada P, anak setuju untuk kelas saja, pendamping untuk kelas dan umum. Pada Q, anak setuju untuk kelas dan umum, pendamping hanya kelas. Pada R, keduanya setuju untuk umum. Foto yang sudah dapat dipakai di halaman umum menurut izin itu ialah ...
+- **A.** P dan Q
+- **B.** P dan R
+- **C.** P saja
+- **D.** Q dan R
 
-A. Q dan R
-B. R saja
-C. P dan R
-D. P dan Q
+**Kunci: C.** P memenuhi karya, tujuan, dan bentuk utuh. Q mengubah isi; R mengubah tujuan.
 
-**Kunci: B.** P belum mempunyai izin anak untuk umum. Q belum mempunyai izin pendamping untuk umum. Hanya R yang mendapat kedua izin untuk tujuan umum. Izin dari orang berbeda tidak digabung sembarangan menjadi izin baru.
+## 69. Sulit — ID 52178
 
-## 70. Sulit
 
-Tara mengirim foto pukul 8. Bimo melihatnya pukul 9 dan menyimpan salinan. Pukul 10 Tara menghapus kirimannya. Pukul 11 Bimo belum melakukan apa-apa lagi. Kesimpulan yang benar ialah ...
 
-A. tidak ada berkas tersisa setelah pukul 10
-B. penghapusan pukul 10 membuat Bimo tidak pernah melihat foto
-C. Bimo pasti meneruskan foto kepada semua teman
-D. Bimo pernah melihat foto dan masih mempunyai salinan menurut cerita
+![Ilustrasi izin dan karya](gambar/revisi-digital2-izin-069.png)
 
-**Kunci: D.** Urutan kejadian penting: melihat dan menyimpan terjadi sebelum penghapusan. Tidak ada keterangan Bimo menghapus atau meneruskan salinan, sehingga jangan menambahkan dua kejadian itu.
+ Setiap karya dibuat dua orang. Tabel memperlihatkan tujuan yang disetujui oleh tiap pembuat. Guru ingin memilih gambar untuk buku. Semua pembuat harus menyetujui tujuan. Gambar yang sudah memenuhi adalah ...
 
-## 71. Sulit
+- **A.** P dan Q
+- **B.** Q dan R
+- **C.** P dan R
+- **D.** R saja
 
-Foto karya guru memuat Lala dan Edi. Aturan kegiatan meminta izin guru pembuat karya, Lala, Edi, dan pendamping keduanya. Guru, Lala, serta dua pendamping sudah setuju; Edi belum menjawab. Bagian yang masih kurang ialah ...
+**Kunci: B.** Kedua pembuat pada Q mengizinkan buku, demikian juga R. P belum diizinkan untuk buku oleh pembuat kedua.
 
-A. persetujuan Edi
-B. persetujuan guru pembuat karya
-C. semua persetujuan sudah lengkap
-D. persetujuan Lala
+## 70. Sulit — ID 52180
 
-**Kunci: A.** Cocokkan setiap pihak pada aturan dengan persetujuan yang ada. Hanya Edi yang belum memberi jawaban; persetujuan pendampingnya tidak menggantikan jawaban Edi pada aturan ini.
+Tiga catatan menyatakan gambar pernah dibaca oleh Bimo; Bimo kemudian mengonfirmasi memiliki salinan; pembuat setelah itu menghentikan penggunaan berikutnya. Apa yang dapat disimpulkan?
 
-## 72. Sulit
+- **A.** Bimo tidak pernah membaca gambar tersebut.
+- **B.** Bimo pasti sudah menggunakan salinannya untuk semua tujuan.
+- **C.** Semua salinan pasti hilang ketika persetujuan berubah.
+- **D.** Bimo pernah membaca, tetapi keadaan salinannya sesudah itu belum dikonfirmasi.
 
-Pembuat mengizinkan gambar untuk poster kelas dengan tanda “karya B”. Foto hasil poster juga memperlihatkan alamat rumah pada dinding. Tanda pembuat sudah benar. Mengapa foto hasil itu belum siap dikirim umum?
+**Kunci: D.** Riwayat membaca dan salinan yang dikonfirmasi sebelumnya tetap merupakan kejadian masa lalu. Perubahan persetujuan tidak membuktikan keadaan salinan sekarang; pendamping dapat membantu bila ada masalah.
 
-A. Tanda B otomatis merupakan alamat lengkap
-B. Izin awal hanya untuk kelas dan foto masih mengungkap alamat
-C. Menulis tanda pembuat membuat izin tidak diperlukan
-D. Gambar yang diizinkan pasti dilarang dilihat guru
+## 71. Sulit — ID 52182
 
-**Kunci: B.** Ada dua masalah berbeda: tujuan baru belum diizinkan dan latar memuat data pribadi. Pengakuan yang benar tidak menyelesaikan keduanya.
+Karya bersama dibuat oleh Ina, Edo, dan Dini. Aturan kegiatan meminta persetujuan ketiganya untuk poster, dengan pendampingan guru. Ina dan Dini setuju, Edo belum menjawab. Syarat yang masih kurang adalah ...
 
-## 73. Sulit
+- **A.** Persetujuan Edo untuk poster.
+- **B.** Persetujuan Ina.
+- **C.** Persetujuan Dini.
+- **D.** Tidak ada karena sudah dua orang setuju.
 
-Guru menutup alamat dengan kotak hitam pada salinan kerja. Dalam latihan ini, kotak itu masih dapat digeser sehingga alamat terlihat. Untuk berkas yang akan dikirim, langkah yang dibutuhkan ialah ...
+**Kunci: A.** Semua pembuat diminta menyetujui tujuan. Dua persetujuan tidak mewakili Edo.
 
-A. kirim salinan kerja karena warna hitam pasti menghapus tulisan asli
-B. buat hasil akhir tanpa alamat lalu periksa berkas yang benar-benar dikirim
-C. ganti nama berkas tanpa memeriksa isi
-D. tambahkan alamat di judul agar tidak bergantung pada kotak
+## 72. Sulit — ID 52184
 
-**Kunci: B.** Pada model ini penutup belum menghilangkan informasi di bawahnya. Periksa hasil akhir yang tidak memuat alamat, bukan mengandalkan tampilan salinan kerja. Pendamping membantu penyuntingan.
+Sebuah ilustrasi diizinkan untuk poster kelas dengan tanda “Karya B”. Poster sudah memiliki tanda itu, tetapi rencana baru untuk buku umum dan media memuat informasi pribadi yang tidak diperlukan. Apa yang perlu dipahami?
 
-## 74. Sulit
+- **A.** Tanda pembuat yang benar otomatis memenuhi semua syarat.
+- **B.** Tujuan baru belum diizinkan dan media belum sesuai privasi; pilih alternatif bersama guru.
+- **C.** Izin poster otomatis berlaku untuk buku umum.
+- **D.** Informasi pribadi tidak penting jika tanda pembuat ada.
 
-Empat anak berdiri berurutan 1–2–3–4 pada foto. Anak 1 dan 4 tidak setuju ditampilkan; anak 2 dan 3 setuju. Guru boleh memotong sisi foto tanpa mengubah wajah, dan izin kegiatan lain sudah lengkap. Potongan mana yang mempertahankan paling banyak anak yang setuju tanpa memuat anak yang menolak?
+**Kunci: B.** Izin penggunaan dan perlindungan privasi merupakan dua pemeriksaan terpisah. Tanda pembuat sudah benar, tetapi keduanya masih perlu ditangani dengan pendamping.
 
-A. bagian anak 2–3
-B. bagian anak 3–4
-C. seluruh anak 1–4
-D. bagian anak 1–3
+## 73. Sulit — ID 52186
 
-**Kunci: A.** Dua anak yang setuju berada berdampingan di tengah. Mempertahankan bagian 2–3 menampilkan keduanya dan mengeluarkan kedua tepi. Potongan lain pada pilihan masih memuat anak yang menolak.
+P memiliki catatan “izin diperiksa, sesuai” tetapi privasi belum diperiksa. Q memiliki catatan “privasi diperiksa, sesuai” tetapi izin belum diperiksa. R telah diperiksa keduanya, dengan catatan izin belum sesuai. Apakah ada media yang terbukti siap digunakan?
 
-## 75. Sulit
+- **A.** P dan Q karena masing-masing sudah lulus satu pemeriksaan.
+- **B.** Belum ada; P/Q belum lengkap, izin R belum sesuai.
+- **C.** R karena keduanya sudah diperiksa meskipun satu belum sesuai.
+- **D.** Ketiganya karena semua mempunyai catatan.
 
-Empat gambar P/Q/R/S akan dipilih berpasangan untuk poster. P, Q, dan R boleh dipakai di kelas; S hanya untuk rumah. Pasangan tidak memperhatikan urutan, dan semua gambar memiliki tema yang cocok. Banyak pasangan yang boleh dipakai ialah ...
+**Kunci: B.** Kesiapan memerlukan dua hasil yang sesuai pada media yang sama. P dan Q belum lengkap; R telah diperiksa tetapi izin tidak sesuai.
 
-A. 3
-B. 6
-C. 4
-D. 2
+## 74. Sulit — ID 52188
 
-**Kunci: A.** Pilih dua di antara P/Q/R: P–Q, P–R, Q–R. Ada tiga pasangan. Semua pasangan yang memuat S tidak sesuai izin kelas.
+Empat kartu karya A,B,C,D: A dan D belum disetujui; B dan C disetujui untuk poster kelas. Pada rancangan pertama, A dan B dipasangkan. Pada rancangan kedua, C dan D dipasangkan. Guru ingin satu pasangan berisi dua kartu berizin, yang masing-masing berasal dari rancangan berbeda. Pasangan mana memenuhi?
 
-## 76. Sulit
+- **A.** B dan C
+- **B.** A dan C
+- **C.** B dan D
+- **D.** A dan D
 
-Aturan pameran menyatakan setiap karya yang terbit sudah lolos izin dan pemeriksaan data pribadi. Karya P terbit, Q belum terbit. Kesimpulan yang pasti mengikuti aturan itu ialah ...
+**Kunci: A.** B berasal dari rancangan pertama dan C dari kedua. Keduanya berizin; A dan D belum.
 
-A. Q pasti tidak punya izin
-B. Q pasti mempunyai data pribadi
-C. P hanya lolos salah satu pemeriksaan
-D. P sudah lolos dua pemeriksaan; status Q belum dapat disimpulkan
+## 75. Sulit — ID 52190
 
-**Kunci: D.** Terbit menjadi petunjuk kedua syarat sudah dipenuhi. Tidak terbit tidak menjelaskan alasannya; Q mungkin belum dijadwalkan atau belum selesai, sehingga status pemeriksaannya belum diketahui.
+Empat ilustrasi P,Q,R,S sesuai tema poster. P,Q,R diizinkan untuk kelas, S hanya untuk buku rumah. Poster membutuhkan dua ilustrasi berbeda tanpa urutan. Berapa pasangan yang sesuai?
 
-## 77. Sulit
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 6
 
-Dua versi poster sama-sama tidak menulis nama anak. P memakai gambar yang belum diizinkan; Q memakai karya guru yang diizinkan untuk tujuan itu. Keduanya tidak memuat data pribadi lain. Apa pembeda yang menentukan kesiapan menurut keterangan ini?
+**Kunci: A.** Pilihan sah P-Q, P-R, Q-R. Pasangan yang memuat S belum sesuai izin kelas.
 
-A. keduanya pasti dibuat oleh guru yang sama
-B. Q mempunyai izin karya yang sesuai, P belum
-C. tanpa nama berarti keduanya otomatis siap
-D. P lebih siap karena tidak menyebut pembuat
+## 76. Sulit — ID 52192
 
-**Kunci: B.** Tidak mencantumkan nama membahas identitas, bukan izin karya. Q memenuhi persetujuan yang disebut; P belum. Jangan menyimpulkan pembuat dari tampilan tanpa nama.
+Aturan galeri menyatakan setiap karya yang dipajang sudah memenuhi izin dan privasi. Karya P sudah dipajang, Q belum. Kesimpulan yang pasti ialah ...
 
-## 78. Sulit
+- **A.** Q pasti tidak mempunyai izin.
+- **B.** Q pasti memuat informasi pribadi.
+- **C.** P hanya memenuhi satu syarat.
+- **D.** P sudah memenuhi kedua syarat; status Q belum diketahui.
 
-Guru perlu memakai dua karya: X dibuat bersama Ina dan Uli, Y dibuat bersama Uli dan Raka. Aturan meminta persetujuan setiap pembuat yang berbeda. Belum ada yang ditanya. Paling sedikit berapa orang perlu dimintai persetujuan untuk memakai X dan Y?
+**Kunci: D.** Aturan menjamin kedua syarat untuk karya yang dipajang. Tidak dipajang belum menunjukkan alasan atau status pemeriksaan Q.
 
-A. 2
-B. 5
-C. 3
-D. 4
+## 77. Sulit — ID 52194
 
-**Kunci: C.** Pembuat yang berbeda ialah Ina, Uli, dan Raka. Uli terlibat pada dua karya, tetapi tetap satu orang. Permintaan kepada Uli perlu menyebut kedua karya agar cakupannya jelas.
+Dua poster tidak mencantumkan informasi pribadi. P memuat ilustrasi yang belum disetujui, Q memuat ilustrasi guru yang telah disetujui untuk tujuan itu. Apa pembeda kesiapan keduanya?
 
-## 79. Sulit
+- **A.** P dan Q otomatis siap karena tanpa informasi pribadi.
+- **B.** Q telah memiliki izin karya yang sesuai, P belum.
+- **C.** Keduanya pasti dibuat orang yang sama.
+- **D.** Nama poster menentukan izin, bukan persetujuan.
 
-Izin gambar menyebut “boleh diperkecil tanpa memotong; nama pembuat harus tetap terbaca”. Rencana mana yang memenuhi kedua syarat?
+**Kunci: B.** Kedua poster menjaga privasi menurut soal, tetapi hanya Q memiliki persetujuan. Izin dan privasi perlu dipenuhi bersama.
 
-A. menghapus nama sebelum memperkecil
-B. memotong tepi yang berisi nama agar gambar muat
-C. memperkecil sampai seluruh gambar muat dan nama masih terbaca
-D. memperkecil sampai nama tidak terbaca
+## 78. Sulit — ID 52196
 
-**Kunci: C.** Boleh memperkecil tidak berarti boleh kehilangan bagian karya atau pengakuan. Rencana yang menjaga keutuhan serta keterbacaan nama memenuhi kedua batas.
+Karya X dibuat Ina dan Uli, Y dibuat Uli dan Raka. Aturan kelas meminta semua pembuat menyetujui pemakaian pada poster. Belum ada yang dimintai persetujuan. Berapa pembuat berbeda perlu dimintai persetujuan?
 
-## 80. Sulit
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
-Dua poster berbeda harus masing-masing mendapat satu gambar, tanpa memakai gambar yang sama dua kali. X untuk kelas, Y untuk halaman umum. P boleh untuk keduanya; Q hanya untuk kelas. Semua syarat lain terpenuhi. Pembagian yang memungkinkan kedua poster sesuai izin ialah ...
+**Kunci: C.** Pembuat yang berbeda Ina, Uli, Raka. Uli terlibat pada dua karya; permintaan kepadanya perlu mencakup keduanya.
 
-A. P untuk kedua poster
-B. Q untuk X dan P untuk Y
-C. P untuk X dan Q untuk Y
-D. Q untuk kedua poster
+## 79. Sulit — ID 52198
 
-**Kunci: B.** Y memerlukan izin umum sehingga harus memakai P. Q kemudian dipakai pada X yang tujuannya kelas. Memakai satu gambar pada kedua poster melanggar batas satu kali pada soal.
+Izin menyebut “pakai ilustrasi utuh, serta cantumkan tanda Karya M”. Tiga calon desain: A gambar utuh dengan tanda M, B gambar utuh tanpa tanda, C versi gambar berbeda dengan tanda M. Mana memenuhi seluruh izin?
 
-## 81. Sulit
+- **A.** B saja
+- **B.** C saja
+- **C.** A saja
+- **D.** A dan C
 
-Untuk poster kelas diperlukan satu karya dan satu latar. Karya A boleh di kelas, karya B hanya untuk rumah. Latar X dan Y boleh di kelas; Z belum diizinkan. Semua pasangan cocok secara tampilan. Pasangan yang memenuhi izin ialah ...
+**Kunci: C.** A memenuhi bentuk utuh dan tanda pembuat. B kurang tanda; C mengubah bentuk dari izin.
 
-A. A–Z dan B–Z
-B. B–X dan B–Z
-C. A–X dan B–Y
-D. A–X dan A–Y
+## 80. Sulit — ID 52200
 
-**Kunci: D.** Karya yang sesuai hanya A, sedangkan latar yang sesuai X atau Y. Gabungkan dua pilihan itu menjadi A–X dan A–Y. Kecocokan tampilan tidak menggantikan izin.
+Dua tugas X poster kelas dan Y kartu ucapan masing-masing memerlukan satu gambar berbeda. P diizinkan untuk kedua tujuan, Q hanya poster kelas. Pembagian yang sesuai adalah ...
 
-## 82. Sulit
+- **A.** P untuk X, Q untuk Y.
+- **B.** Q untuk X, P untuk Y.
+- **C.** P untuk keduanya.
+- **D.** Q untuk keduanya.
 
-Izin gambar berakhir Jumat sore. Sabtu pagi, poster masih tersimpan tetapi belum dibagikan. Dalam kegiatan ini penggunaan setelah Jumat memerlukan izin baru. Apa yang tepat?
+**Kunci: B.** Kartu ucapan membutuhkan P karena Q tidak mencakup tujuan itu. Poster memakai Q agar dua karya berbeda.
 
-A. Mengganti tanggal pada nama berkas memperpanjang izin
-B. Karena berkas ada, izin pasti belum berakhir
-C. Penyimpanan poster tidak membuktikan boleh menampilkannya pada Sabtu
-D. Poster tersimpan membuktikan pembuat sudah memberi izin baru
+## 81. Sulit — ID 52202
 
-**Kunci: C.** Adanya berkas dan masih berlakunya izin merupakan hal berbeda. Untuk pemakaian Sabtu perlu kesepakatan baru sesuai aturan yang diberikan.
+Poster kelas perlu satu ilustrasi dan satu judul hias. Ilustrasi A diizinkan untuk kelas, B hanya untuk buku rumah. Judul hias X dan Y diizinkan untuk kelas, Z belum diizinkan. Semua sesuai tema. Pasangan yang bisa dipakai adalah ...
 
-## 83. Sulit
+- **A.** A-Z atau B-Z
+- **B.** B-X atau B-Y
+- **C.** A-X atau B-Y
+- **D.** A-X atau A-Y
 
+**Kunci: D.** A satu-satunya ilustrasi dengan izin kelas. Untuk judul tersedia X dan Y, sehingga dua pasangan sah.
 
+## 82. Sulit — ID 52204
 
-![Ilustrasi soal](gambar/06-salinan.png)
+Kartu persetujuan versi1 mengizinkan ilustrasi untuk poster dan sampul buku. Pada versi2, pembuat memperbarui persetujuan menjadi poster saja, dan aturan kelas mengikuti versi terbaru. Ilustrasi masih tersimpan. Apakah boleh digunakan pada sampul buku sekarang?
 
- Sesudah keadaan pada diagram, B mengirim satu salinan ke D, lalu B menghapus miliknya. C belum menghapus apa pun. Pada akhir urutan itu, perangkat yang masih mempunyai berkas ialah ...
+- **A.** Boleh karena berkas masih tersimpan.
+- **B.** Boleh karena kedua izin lama dan baru selalu dijumlahkan.
+- **C.** Belum boleh; izin terbaru hanya menyebut poster.
+- **D.** Boleh karena nama karya tidak berubah.
 
-A. C dan D
-B. B dan C
-C. A dan D
-D. A dan B
+**Kunci: C.** Ketersediaan karya bukan izin. Gunakan persetujuan terbaru; tujuan sampul membutuhkan izin baru.
 
-**Kunci: A.** Pada diagram A sudah dihapus dan B/C masih menyimpan. Setelah B menyalin ke D lalu menghapus miliknya, salinan tersisa di C dan D. Penghapusan B tidak menjangkau D pada model ini.
+## 83. Sulit — ID 52206
 
-## 84. Sulit
 
-Dua berkas sama-sama bernama “karya.png”. Guru belum membuka isinya. Mengapa nama yang sama belum membuktikan izin keduanya sama?
 
-A. Berkas dengan nama sama tidak dapat dilihat
-B. Berkas dapat berbeda isi dan kesepakatan walau namanya sama
-C. Nama yang sama memastikan pembuatnya sama
-D. Setiap nama berkas berisi seluruh surat izin
+![Ilustrasi izin dan karya](gambar/revisi-digital2-izin-083.png)
 
-**Kunci: B.** Nama bukan bukti tunggal identitas karya atau izin. Periksa isi, asal, dan kesepakatannya sebelum menggunakan.
+ Tiga lembar contoh berasal dari karya yang sama. Izin pembuat hanya untuk poster kelas. Dua lembar tercatat pada galeri kelas, satu tetap disimpan guru. Apakah semua lembar boleh dipakai pada sampul buku umum?
 
-## 85. Sulit
+- **A.** Tidak; tidak satu pun mendapat izin sampul buku dari catatan ini.
+- **B.** Ya; tiga salinan berarti tiga izin baru.
+- **C.** Ya; dua lembar galeri memperoleh izin umum.
+- **D.** Hanya lembar yang disimpan guru otomatis bebas digunakan.
 
-P, Q, R adalah tiga gambar dengan izin berbeda: hanya kelas, hanya rumah, atau kelas dan rumah, satu jenis tiap gambar. P boleh di kelas tetapi tidak di rumah. Q tidak boleh di kelas. Izin R ialah ...
+**Kunci: A.** Penambahan salinan tidak memperluas tujuan yang disetujui. Semua lembar tetap terkait izin poster kelas.
 
-A. hanya rumah
-B. hanya kelas
-C. kelas dan rumah
-D. belum ada izin sama sekali
+## 84. Sulit — ID 52208
 
-**Kunci: C.** P sudah menempati hanya kelas. Q yang tidak boleh kelas menempati hanya rumah. Karena tiap jenis digunakan sekali, R mendapat kelas dan rumah.
+Dua ilustrasi pada katalog sama-sama berjudul Bunga. Apa yang belum dapat disimpulkan dari nama tersebut?
 
-## 86. Sulit
+- **A.** Bahwa keduanya memiliki judul Bunga.
+- **B.** Bahwa pembuat, isi, dan izin penggunaannya pasti sama.
+- **C.** Bahwa katalog mencantumkan dua ilustrasi.
+- **D.** Bahwa judul keduanya dapat dibaca sama.
 
-Dari delapan foto, tiga memuat alamat dan empat memuat nama lengkap. Dua dari foto itu memuat keduanya. Semua tulisan perlu ditutup. Berapa foto berbeda yang memerlukan penutupan?
+**Kunci: B.** Nama yang sama tidak memastikan karya atau persetujuan yang sama. Periksa catatan masing-masing karya.
 
-A. 7
-B. 5
-C. 2
-D. 8
+## 85. Sulit — ID 52210
 
-**Kunci: B.** Menghitung 3 ditambah 4 menghitung dua foto yang sama dua kali. Kurangi dua hitungan rangkap: 3+4−2=5 foto berbeda. Satu foto dapat memuat lebih dari satu masalah.
+Tiga kartu P,Q,R masing-masing memiliki jenis izin berbeda: poster saja, cerita saja, atau keduanya. P boleh poster tetapi tidak cerita, Q tidak boleh poster. Izin R adalah ...
 
-## 87. Sulit
+- **A.** Poster saja
+- **B.** Cerita saja
+- **C.** Poster dan cerita
+- **D.** Belum ada izin
 
-Tiga penerima boleh melihat foto dalam ruang terbatas. A menyatakan sudah menyimpan satu salinan; B dan C belum menjawab apakah mereka menyimpan. Masing-masing paling banyak menyimpan satu, tidak meneruskan, dan belum ada yang menghapus. Banyak salinan pada ketiga penerima yang masih mungkin ialah ...
+**Kunci: C.** P sudah memiliki poster saja; Q cerita saja. Jenis yang tersisa untuk R ialah keduanya.
 
-A. hanya 1
-B. 1, 2, atau 3
-C. selalu 3
-D. hanya 0
+## 86. Sulit — ID 52212
 
-**Kunci: B.** A memastikan ada satu. Jika B/C tidak menyimpan, total satu; jika hanya satu dari B/C menyimpan, total dua; jika keduanya menyimpan, total tiga. Akses terbatas dan izin tidak menentukan tindakan yang belum diketahui.
 
-## 88. Sulit
 
-Poster X memuat satu gambar dan satu rekaman suara. Pembuat gambar sudah mengizinkan tujuan kelas; pemilik suara belum ditanya. Rencana baru akan dikirim umum. Dua hal yang perlu diperjelas sebelum rencana baru itu ialah ...
+![Ilustrasi izin dan karya](gambar/revisi-digital2-izin-086.png)
 
-A. izin gambar untuk penonton baru dan izin suara untuk tujuan tersebut
-B. hanya ukuran judul dan warna latar
-C. tidak perlu apa pun karena gambar pernah diizinkan
-D. hanya siapa yang memegang tablet dan nama berkas
+ Delapan kartu karya diperiksa. Tabel memperlihatkan jumlah kartu dengan kekurangan tertentu. Berapa kartu berbeda belum siap karena salah satu atau kedua kekurangan itu?
 
-**Kunci: A.** Izin gambar belum mencakup tujuan umum, dan suara belum mempunyai izin sama sekali. Permintaan perlu menjelaskan rencana yang benar-benar akan dilakukan.
+- **A.** 2
+- **B.** 5
+- **C.** 7
+- **D.** 8
 
-## 89. Sulit
+**Kunci: B.** Tiga ditambah empat menghitung dua kartu berulang. Kurangi dua, sehingga lima kartu memiliki sedikitnya satu kekurangan.
 
-Kartu izin menyatakan “gambar utuh saja, tanpa mengubah bagian apa pun”. Agar muat, Tio berencana memotong tepi kosong gambar. Mengapa rencana itu perlu ditanyakan lagi?
+## 87. Sulit — ID 52214
 
-A. Semua gambar dilarang diperkecil dalam keadaan apa pun
-B. Bagian kosong pasti berisi alamat rumah
-C. Tepi kosong otomatis bukan bagian berkas
-D. Pemotongan tetap mengubah keutuhan yang menjadi batas izin
+Dalam contoh pembelajaran, A mengonfirmasi memiliki satu lembar salinan karya. B dan C masing-masing mungkin mempunyai satu lembar atau tidak. Tidak ada keterangan tambahan. Berapa banyak lembar salinan pada A,B,C yang mungkin?
 
-**Kunci: D.** Batas yang diberikan ialah gambar utuh, sehingga pemotongan tepi pun di luar izin yang disebut. Tidak perlu menebak isi tersembunyi atau membuat larangan umum baru.
+- **A.** 0 saja
+- **B.** 1, 2, atau 3
+- **C.** 1 saja
+- **D.** 3 saja
 
-## 90. Sulit
+**Kunci: B.** A memastikan satu. B/C masing-masing menambah nol atau satu, sehingga jumlah yang mungkin satu, dua, atau tiga. Jangan menyatakan salinan tertentu ada tanpa konfirmasi.
 
-Ada tiga pernyataan: P penghapusan satu berkas pasti menghapus semua salinan; Q foto tanpa wajah masih bisa memuat alamat; R menulis nama pembuat belum menggantikan izin. Pernyataan yang tepat ialah ...
+## 88. Sulit — ID 52216
 
-A. P dan R
-B. P dan Q
-C. Q dan R
-D. P saja
+Poster memiliki ilustrasi dan puisi. Ilustrasi sudah disetujui untuk kelas, puisi belum disetujui. Guru ingin menggunakan keduanya dalam buku kelas. Apa yang diperlukan?
 
-**Kunci: C.** Q benar karena informasi pribadi dapat ada di latar. R membedakan pengakuan dan persetujuan. P terlalu pasti, sebab salinan di perangkat lain dapat tetap ada.
+- **A.** Persetujuan ilustrasi untuk buku dan persetujuan puisi untuk tujuan yang sama.
+- **B.** Hanya judul buku baru.
+- **C.** Tidak ada karena satu karya pernah diizinkan untuk kelas.
+- **D.** Hanya persetujuan penonton buku.
 
-## 91. Sulit
+**Kunci: A.** Kedua kontribusi memiliki izin sendiri. Tujuan buku belum disebut untuk ilustrasi, dan puisi belum disetujui sama sekali.
 
-Karya P boleh dilihat kelompok A dan B; karya Q boleh dilihat kelompok B dan C. Guru ingin satu penayangan berisi P serta Q tanpa mengubah izin. Kelompok yang dapat melihat seluruh penayangan ialah ...
+## 89. Sulit — ID 52218
 
-A. A dan C
-B. A dan B
-C. B saja
-D. B dan C
+Kartu izin menyatakan ilustrasi harus dipakai utuh tanpa perubahan. Desain P memakai versi utuh, Q memakai versi yang beberapa bagiannya digambar ulang. Keduanya untuk tujuan yang disetujui. Apa yang perlu dipahami?
 
-**Kunci: C.** Penonton perlu diizinkan untuk kedua karya sekaligus. Hanya B terdapat pada kedua daftar. A tidak boleh Q, C tidak boleh P pada aturan soal.
+- **A.** P dan Q sama-sama sesuai karena tujuan sama.
+- **B.** Q lebih sesuai karena gambar baru selalu bebas penggunaan.
+- **C.** P tidak sesuai karena gambar utuh selalu dilarang.
+- **D.** P sudah sesuai; Q memerlukan persetujuan perubahan.
 
-## 92. Sulit
+**Kunci: D.** Izin memuat batas tujuan dan bentuk. Q memenuhi tujuan, tetapi berbeda bentuk dari yang diizinkan.
 
-Seusai izin foto ditarik, guru menghentikan tampilan pada ruang kelas dan meminta penerima menghapus salinannya. Guru belum mendapat jawaban semua penerima. Pernyataan yang paling jujur ialah ...
+## 90. Sulit — ID 52220
 
-A. tidak ada usaha perbaikan yang dapat dilakukan
-B. semua salinan pasti hilang saat permintaan dikirim
-C. semua penerima pasti menolak permintaan
-D. tampilan kelas sudah dihentikan, tetapi semua salinan belum terkonfirmasi terhapus
+Periksa kalimat berikut: P semua salinan pasti hilang jika satu tempat tidak lagi menampilkan karya; Q gambar tanpa wajah masih mungkin memuat informasi pribadi; R menyebut pembuat tidak menggantikan izin. Pasangan yang tepat ialah ...
 
-**Kunci: D.** Bedakan langkah yang sudah dilakukan dan hasil yang belum diketahui. Menghentikan tampilan serta meminta penghapusan membantu, namun jawaban belum lengkap bukan bukti semua sudah menghapus atau semua menolak.
+- **A.** P dan Q
+- **B.** P dan R
+- **C.** Q dan R
+- **D.** P saja
 
-## 93. Sulit
+**Kunci: C.** Q benar karena informasi pribadi dapat muncul dalam berbagai bentuk. R membedakan pengakuan dan persetujuan. P terlalu pasti: salinan lain belum diketahui.
 
-Poster memuat gambar A yang hanya boleh untuk kelas dan gambar B yang boleh untuk kelas maupun pameran sekolah. Poster ingin dipajang pada pameran. Guru boleh mengganti satu gambar dengan karya sendiri yang sesuai. Perubahan paling sedikit tanpa meminta izin baru ialah ...
+## 91. Sulit — ID 52222
 
-A. tidak mengganti apa pun
-B. mengganti judul saja
-C. mengganti B saja
-D. mengganti A saja
+Karya P diizinkan untuk poster dan buku; karya Q untuk buku dan kartu ucapan. Guru ingin memakai keduanya dalam satu jenis karya baru. Tujuan mana tercantum pada kedua persetujuan?
 
-**Kunci: D.** B sudah mempunyai izin pameran, A belum. Mengganti A dengan karya guru yang sesuai menyelesaikan batas tujuan. Mengganti B tidak menyelesaikan masalah A.
+- **A.** Poster saja
+- **B.** Kartu ucapan saja
+- **C.** Buku saja
+- **D.** Poster dan kartu ucapan
 
-## 94. Sulit
+**Kunci: C.** Buku satu-satunya tujuan bersama. Poster hanya ada pada izin P dan kartu ucapan hanya Q.
 
-Poster X untuk kelas dan Y untuk rumah masing-masing perlu satu gambar. P hanya boleh kelas, Q hanya rumah, R boleh keduanya. Satu gambar tidak boleh dipakai pada kedua poster. Semua syarat lain terpenuhi. Banyak pembagian gambar yang mungkin ialah ...
+## 92. Sulit — ID 52224
 
-A. 6
-B. 4
-C. 2
-D. 3
+Setelah pembuat menyatakan keberatan, guru menghentikan tampilan karya dan membantu menghubungi pihak terkait. Belum ada konfirmasi lengkap mengenai salinan lain. Pernyataan paling jujur ialah ...
 
-**Kunci: D.** Pembagiannya: X=P dan Y=Q; X=P dan Y=R; X=R dan Y=Q. X=R dan Y=R tidak boleh karena memakai gambar sama dua kali. Jadi ada tiga pembagian.
+- **A.** Semua salinan pasti hilang saat guru menghentikan tampilan.
+- **B.** Semua penerima pasti menolak membantu.
+- **C.** Tidak ada tindakan perbaikan yang sudah dilakukan.
+- **D.** Tampilan telah dihentikan, tetapi keadaan semua salinan belum diketahui.
 
-## 95. Sulit
+**Kunci: D.** Guru sudah mengambil langkah membantu. Jangan menganggap hasil yang belum dikonfirmasi sudah terjadi.
 
-Dalam simulasi, satu berkas ditampilkan kepada A/B/C. A dan B memotretnya menjadi masing-masing satu berkas baru; C tidak. Lalu berkas awal dihapus, tetapi dua foto belum dihapus. Banyak berkas yang masih ada dalam simulasi ialah ...
+## 93. Sulit — ID 52226
 
-A. 1
-B. 3
-C. 0
-D. 2
+Poster terdiri atas ilustrasi A yang disetujui untuk kelas saja, dan B yang disetujui untuk kelas serta buku. Guru hendak membuat versi buku. Tersedia gambar buatan guru yang diizinkan untuk buku. Perubahan paling sedikit agar versi buku punya dua ilustrasi berizin adalah ...
 
-**Kunci: D.** Awalnya ada satu berkas dan kemudian dua berkas hasil pemotretan. Setelah berkas awal dihapus, dua foto tetap ada. Melihat saja oleh C tidak dihitung sebagai berkas baru pada model ini.
+- **A.** Ganti B dengan gambar guru.
+- **B.** Tidak ada perubahan; kedua izin kelas otomatis berlaku untuk buku.
+- **C.** Cukup ganti judul poster.
+- **D.** Ganti A dengan gambar guru.
 
-## 96. Sulit
+**Kunci: D.** B telah memiliki izin buku. A belum; gunakan alternatif disetujui guru untuk menggantikannya. Satu penggantian cukup.
 
-Senin, izin foto hanya untuk guru. Selasa, izin diperluas untuk guru dan kelas. Rabu, sebelum pengiriman baru, pembuat meminta kembali hanya untuk guru. Aturan kegiatan mengikuti izin terbaru untuk pengiriman berikutnya. Pada Rabu, foto baru boleh dikirim kepada ...
+## 94. Sulit — ID 52228
 
-A. kelas saja tanpa guru
-B. guru saja
-C. guru dan kelas
-D. semua orang karena Selasa pernah diizinkan
+Tugas X poster dan Y buku masing-masing membutuhkan satu ilustrasi berbeda. P boleh untuk poster, Q untuk buku, R untuk keduanya. Berapa pembagian yang memenuhi izin?
 
-**Kunci: B.** Urutan perubahan perlu diperhatikan. Aturan soal secara jelas memakai izin terbaru, yaitu permintaan Rabu hanya untuk guru. Tidak berlaku menumpuk semua izin lama.
+- **A.** 2
+- **B.** 4
+- **C.** 6
+- **D.** 3
 
-## 97. Sulit
+**Kunci: D.** Pilihan X,Y ialah P,Q; P,R; R,Q. R,R tidak boleh karena tugas membutuhkan dua ilustrasi berbeda.
 
-Guru memiliki enam berkas salinan dari tiga karya: A1/A2 berasal dari A, B1/B2/B3 dari B, dan C1 dari C. Setiap karya mempunyai izin sendiri yang berlaku pada salinan untuk tujuan sama. Paling sedikit berapa catatan izin asal perlu diperiksa?
+## 95. Sulit — ID 52230
 
-A. 5
-B. 2
-C. 6
-D. 3
+Guru menyimpan satu lembar asal dan tiga salinan gambar yang sama. Dua salinan dipajang di kelas, satu disimpan bersama asal. Jika guru menunjukkan satu salinan yang sebelumnya disimpan tanpa menambah lembar baru, jumlah lembar tersedia dan dipajang sekarang adalah ...
 
-**Kunci: D.** Ada tiga karya asal yang berbeda: A/B/C. Memeriksa satu catatan asal tiap karya mencakup salinannya pada batas tujuan yang sama, lalu pastikan berkas benar-benar berasal dari karya tersebut.
+- **A.** 5 dan 3
+- **B.** 3 dan 3
+- **C.** 4 dan 4
+- **D.** 4 dan 3
 
-## 98. Sulit
+**Kunci: D.** Satu asal ditambah tiga salinan berjumlah empat. Memajang satu salinan lain menambah yang tampil dari dua menjadi tiga, tanpa membuat lembar baru.
 
-Tiga kartu izin bertuliskan “kelas”, “rumah”, “keduanya”. Masing-masing seharusnya untuk P/Q/R, tetapi semua ditempel pada gambar yang salah. P ditempeli “kelas”, Q “rumah”, R “keduanya”. Guru memastikan P sebenarnya hanya boleh rumah. Izin Q yang benar ialah ...
+## 96. Sulit — ID 52232
 
-A. keduanya
-B. rumah
-C. kelas
-D. tidak ada izin
+Pada catatan pertama, pembuat mengizinkan gambar untuk poster. Pada catatan kedua ia memperluasnya menjadi poster dan buku. Catatan terbaru menyatakan hanya poster. Aturan kelas mengikuti persetujuan terbaru. Tujuan yang diizinkan sekarang ialah ...
 
-**Kunci: A.** P mengambil izin rumah. Q tidak boleh mengambil rumah karena sudah untuk P, dan tidak boleh kelas jika itu akan membuat R mendapat keduanya, padahal label R juga salah. Maka Q keduanya dan R kelas.
+- **A.** Buku saja
+- **B.** Poster saja
+- **C.** Poster dan buku
+- **D.** Semua tujuan
 
-## 99. Sulit
+**Kunci: B.** Persetujuan terbaru menyebut poster saja. Persetujuan sebelumnya tidak digabung untuk membuat izin yang lebih luas.
 
-Ada sepuluh anggota kelas. Tujuh melihat poster pada pagi hari dan enam pada siang hari. Empat dari mereka melihat pada kedua waktu. Banyak anggota berbeda yang melihat sedikitnya sekali ialah ...
+## 97. Sulit — ID 52234
 
-A. 9
-B. 3
-C. 10
-D. 13
+Enam kartu contoh diberi tanda A1,A2,B1,B2,B3,C1. Dua kartu A berasal dari satu karya, tiga B dari karya lain, C1 dari karya ketiga. Setiap karya asal mempunyai satu catatan izin untuk tujuan sama. Berapa catatan asal yang perlu diperiksa?
 
-**Kunci: A.** Menjumlahkan 7 dan 6 menghitung empat orang dua kali. Kurangi empat hitungan rangkap, sehingga 7+6−4=9 orang. Ini menghitung penonton berbeda, bukan banyak kejadian melihat.
+- **A.** 2
+- **B.** 5
+- **C.** 6
+- **D.** 3
 
-## 100. Sulit
+**Kunci: D.** Ada tiga karya asal A,B,C. Periksa catatan izin masing-masing, dan pastikan hubungan salinan dengan karya asal benar sesuai catatan guru.
 
-Guru menyiapkan poster kelas. P boleh dipakai utuh di kelas, nama pembuat sudah benar, tetapi alamat terlihat di sudut luar karya. Q tanpa data pribadi dan diizinkan utuh untuk kelas dengan syarat pembuat disebut, tetapi nama pembuat belum ditulis. R aman dari data pribadi dan diberi nama pembuat benar, tetapi hanya diizinkan untuk rumah. Jika tiap poster boleh mendapat satu perbaikan tanpa izin baru, pasangan yang dapat disiapkan ialah ...
+## 98. Sulit — ID 52236
 
-A. P dengan menutup alamat dan Q dengan menambahkan pengakuan pembuat
-B. P dengan mengganti nama berkas dan R dengan memperbesar judul
-C. Q dengan menghapus gambar dan R tanpa perubahan
-D. ketiganya tanpa perubahan
 
-**Kunci: A.** P perlu menghilangkan alamat di luar karya tanpa mengubah karya yang diizinkan. Q perlu pengakuan sesuai syarat. R memerlukan perubahan izin tujuan atau penggantian karya, sehingga perubahan tampilan saja tidak cukup. Pada pilihan lain tidak ada rencana yang memenuhi kedua poster.
+
+![Ilustrasi izin dan karya](gambar/revisi-digital2-izin-098.png)
+
+ P,Q,R memiliki jenis izin berbeda: poster saja, buku saja, atau keduanya. Semua label pada gambar salah. Guru memastikan P sebenarnya hanya untuk buku. Izin Q yang benar ialah ...
+
+- **A.** Keduanya
+- **B.** Poster saja
+- **C.** Buku saja
+- **D.** Tidak ada izin
+
+**Kunci: A.** P mengambil jenis buku. Q tidak boleh buku. Jika Q poster, R akan keduanya dan label R menjadi benar, bertentangan dengan syarat. Jadi Q keduanya dan R poster.
+
+## 99. Sulit — ID 52238
+
+Sepuluh kartu karya diperiksa mengenai izin poster dan buku. Tujuh boleh poster, enam boleh buku, empat boleh keduanya. Berapa kartu berbeda boleh digunakan untuk sedikitnya satu dari dua tujuan?
+
+- **A.** 9
+- **B.** 3
+- **C.** 10
+- **D.** 13
+
+**Kunci: A.** Tujuh ditambah enam menghitung empat kartu rangkap. Kurangi empat, sehingga 7+6−4=9 kartu berbeda mempunyai sedikitnya satu izin.
+
+## 100. Sulit — ID 52240
+
+Tiga kartu calon poster: P izin kelas sesuai dan tanda pembuat sudah ada, tetapi memuat informasi pribadi; guru menyediakan gambar pengganti yang telah disetujui, aman, dan sudah memiliki keterangan pembuat. Q izin kelas sesuai dan tanpa informasi pribadi, namun tanda pembuat belum ditulis. R hanya diizinkan untuk buku rumah. Guru ingin menyelesaikan dua calon dengan satu perbaikan pada masing-masing tanpa meminta izin baru. Pilihan yang tepat ialah ...
+
+- **A.** P dengan gambar pengganti yang disetujui; Q dengan tanda pembuat sesuai izin.
+- **B.** P dengan judul baru saja; R dengan warna bingkai baru.
+- **C.** Q tanpa perubahan; R dengan tanda pembuat baru.
+- **D.** P dan R tanpa perubahan.
+
+**Kunci: A.** P perlu bahan alternatif yang memenuhi privasi dan izin; Q tinggal melengkapi pengakuan pembuat. R masih memiliki batas tujuan yang berbeda. Perubahan tampilan saja tidak memberi izin baru.

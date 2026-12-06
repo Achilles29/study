@@ -1,0 +1,778 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 68,
+  "plan_sha256": "a5848101552738ebb87edf7c8f31ffef4b674fdef818c95898ea0f250d6b607f",
+  "scope": "100 English-context key checks, separate bounded time arithmetic and constraints, 4 clock images inspected; not speech assessment or empirical competition calibration.",
+  "records": [
+    {
+      "number": 1,
+      "id": 71100,
+      "answer": "At seven o'clock.",
+      "key": "C",
+      "reason": "What time requests a clock time, not a place, day or companion."
+    },
+    {
+      "number": 2,
+      "id": 71102,
+      "answer": "My class begins.",
+      "key": "D",
+      "reason": "The first class explicitly begins at eight; leaving home is seven."
+    },
+    {
+      "number": 3,
+      "id": 71104,
+      "answer": "9:00",
+      "key": "D",
+      "reason": "O’clock denotes exact hour."
+    },
+    {
+      "number": 4,
+      "id": 71106,
+      "answer": "She feeds her cat.",
+      "key": "A",
+      "reason": "Given morning order, feeding precedes breakfast.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 5,
+      "id": 71108,
+      "answer": "What time does art club start?",
+      "key": "D",
+      "reason": "The answer is a starting time, not location, people or object."
+    },
+    {
+      "number": 6,
+      "id": 71110,
+      "answer": "It's half past seven.",
+      "key": "D",
+      "reason": "Long hand at six and short hand midway between seven and eight."
+    },
+    {
+      "number": 7,
+      "id": 71112,
+      "answer": "the short hand",
+      "key": "B",
+      "reason": "Hour hand is shorter and indicates the intermediate hour."
+    },
+    {
+      "number": 8,
+      "id": 71114,
+      "answer": "thirty minutes",
+      "key": "A",
+      "reason": "Each hour marker corresponds to five minute marks.",
+      "bounded_model": "30"
+    },
+    {
+      "number": 9,
+      "id": 71116,
+      "answer": "7:30",
+      "key": "C",
+      "reason": "Correct digital form of illustrated time.",
+      "bounded_model": "(7, 30)"
+    },
+    {
+      "number": 10,
+      "id": 71118,
+      "answer": "7:30 a.m.",
+      "key": "C",
+      "reason": "Picture reads seven thirty; breakfast before school supplies a.m."
+    },
+    {
+      "number": 11,
+      "id": 71120,
+      "answer": "On Tuesday.",
+      "key": "B",
+      "reason": "Music day is Tuesday; Thursday is art."
+    },
+    {
+      "number": 12,
+      "id": 71122,
+      "answer": "at",
+      "key": "B",
+      "reason": "Exact clock hours take at; days take on, longer periods often in."
+    },
+    {
+      "number": 13,
+      "id": 71124,
+      "answer": "reading",
+      "key": "B",
+      "reason": "Reading is the activity at 9 a.m."
+    },
+    {
+      "number": 14,
+      "id": 71126,
+      "answer": "Tuesday, music, 11:00",
+      "key": "D",
+      "reason": "Retain all three components of teacher’s statement."
+    },
+    {
+      "number": 15,
+      "id": 71128,
+      "answer": "on Thursday",
+      "key": "A",
+      "reason": "Friday minus one weekday.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 16,
+      "id": 71130,
+      "answer": "eight in the morning",
+      "key": "B",
+      "reason": "a.m. specifies morning in this case."
+    },
+    {
+      "number": 17,
+      "id": 71132,
+      "answer": "6 p.m.",
+      "key": "D",
+      "reason": "Evening six is eighteen hundred in 24-hour notation."
+    },
+    {
+      "number": 18,
+      "id": 71134,
+      "answer": "4 p.m.",
+      "key": "A",
+      "reason": "Four in afternoon = 16:00, not morning."
+    },
+    {
+      "number": 19,
+      "id": 71136,
+      "answer": "She starts school.",
+      "key": "C",
+      "reason": "Same day, morning precedes evening.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 20,
+      "id": 71138,
+      "answer": "before dinner",
+      "key": "A",
+      "reason": "Before means sebelum, dinner is evening meal."
+    },
+    {
+      "number": 21,
+      "id": 71140,
+      "answer": "12 p.m.",
+      "key": "B",
+      "reason": "Twelve noon is midday, not midnight."
+    },
+    {
+      "number": 22,
+      "id": 71142,
+      "answer": "At one in the afternoon.",
+      "key": "D",
+      "reason": "When finishing requests a time rather than a duration or place."
+    },
+    {
+      "number": 23,
+      "id": 71144,
+      "answer": "one hour",
+      "key": "D",
+      "reason": "One hour between noon and 1 p.m.",
+      "bounded_model": "60"
+    },
+    {
+      "number": 24,
+      "id": 71146,
+      "answer": "closes",
+      "key": "B",
+      "reason": "Closing is the opposite of opening in a library notice."
+    },
+    {
+      "number": 25,
+      "id": 71148,
+      "answer": "9 p.m.",
+      "key": "D",
+      "reason": "Nine at night means 21:00."
+    },
+    {
+      "number": 26,
+      "id": 71150,
+      "answer": "half an hour",
+      "key": "B",
+      "reason": "Elapsed drawing time thirty minutes.",
+      "bounded_model": "30"
+    },
+    {
+      "number": 27,
+      "id": 71152,
+      "answer": "9:30",
+      "key": "B",
+      "reason": "Half past is 30 minutes after the specified hour."
+    },
+    {
+      "number": 28,
+      "id": 71154,
+      "answer": "What time does the game end?",
+      "key": "C",
+      "reason": "Eleven is the ending time, ten the starting time."
+    },
+    {
+      "number": 29,
+      "id": 71156,
+      "answer": "We open the room.",
+      "key": "C",
+      "reason": "Latest preceding event occurs at 8:20.",
+      "bounded_model": "500"
+    },
+    {
+      "number": 30,
+      "id": 71158,
+      "answer": "seven in the evening",
+      "key": "B",
+      "reason": "7 p.m. is evening clock time."
+    },
+    {
+      "number": 31,
+      "id": 71160,
+      "answer": "Please come at 4:15 p.m.",
+      "key": "C",
+      "reason": "Hour slightly after four; long hand at three; afternoon context."
+    },
+    {
+      "number": 32,
+      "id": 71162,
+      "answer": "Yes, it's fifteen minutes past four.",
+      "key": "A",
+      "reason": "Explicit equivalence of the two spoken forms."
+    },
+    {
+      "number": 33,
+      "id": 71164,
+      "answer": "half past four",
+      "key": "C",
+      "reason": "Add one quarter hour to displayed 4:15.",
+      "bounded_model": "270"
+    },
+    {
+      "number": 34,
+      "id": 71166,
+      "answer": "five minutes early",
+      "key": "A",
+      "reason": "Arrival earlier by five.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 35,
+      "id": 71168,
+      "answer": "a quarter to four",
+      "key": "C",
+      "reason": "Half an hour earlier crosses hour boundary.",
+      "bounded_model": "225"
+    },
+    {
+      "number": 36,
+      "id": 71170,
+      "answer": "The club closes at a quarter to five.",
+      "key": "D",
+      "reason": "Clock shows 4:45, fifteen minutes before five."
+    },
+    {
+      "number": 37,
+      "id": 71172,
+      "answer": "five o'clock",
+      "key": "C",
+      "reason": "Add fifteen minutes to 4:45.",
+      "bounded_model": "300"
+    },
+    {
+      "number": 38,
+      "id": 71174,
+      "answer": "Write “four forty-five” instead.",
+      "key": "D",
+      "reason": "The long hand on nine denotes 45 minutes, not 15."
+    },
+    {
+      "number": 39,
+      "id": 71176,
+      "answer": "4:25",
+      "key": "B",
+      "reason": "Cleaning begins twenty minutes before ending.",
+      "bounded_model": "265"
+    },
+    {
+      "number": 40,
+      "id": 71178,
+      "answer": "half an hour",
+      "key": "A",
+      "reason": "Difference between the two starts.",
+      "bounded_model": "30"
+    },
+    {
+      "number": 41,
+      "id": 71180,
+      "answer": "9:30",
+      "key": "B",
+      "reason": "Half-hour postponement.",
+      "bounded_model": "570"
+    },
+    {
+      "number": 42,
+      "id": 71182,
+      "answer": "Music club finishes at eleven.",
+      "key": "B",
+      "reason": "Add duration to 10:15.",
+      "bounded_model": "660"
+    },
+    {
+      "number": 43,
+      "id": 71184,
+      "answer": "the room, but not the time",
+      "key": "C",
+      "reason": "Moves to B changes location; still begins indicates unchanged clock time."
+    },
+    {
+      "number": 44,
+      "id": 71186,
+      "answer": "a quarter to ten",
+      "key": "D",
+      "reason": "Earlier rather than later.",
+      "bounded_model": "585"
+    },
+    {
+      "number": 45,
+      "id": 71188,
+      "answer": "How long does art club meet?",
+      "key": "C",
+      "reason": "For an hour states duration, not clock time."
+    },
+    {
+      "number": 46,
+      "id": 71190,
+      "answer": "9:40",
+      "key": "B",
+      "reason": "Latest permissible start = deadline minus duration.",
+      "bounded_model": "580"
+    },
+    {
+      "number": 47,
+      "id": 71192,
+      "answer": "start at 10:05",
+      "key": "B",
+      "reason": "Exactly one interval lies within opening hours.",
+      "bounded_model": "[605]"
+    },
+    {
+      "number": 48,
+      "id": 71194,
+      "answer": "10:05",
+      "key": "A",
+      "reason": "Use updated fifteen minutes.",
+      "bounded_model": "605"
+    },
+    {
+      "number": 49,
+      "id": 71196,
+      "answer": "9:40",
+      "key": "C",
+      "reason": "Only 9:40 misses strictly-before deadline.",
+      "bounded_model": "[580]"
+    },
+    {
+      "number": 50,
+      "id": 71198,
+      "answer": "Return it at 10:55.",
+      "key": "D",
+      "reason": "By 11 permits return at or before 11, not afterwards."
+    },
+    {
+      "number": 51,
+      "id": 71200,
+      "answer": "Bus B.",
+      "key": "C",
+      "reason": "Arrival, not departure, determines earlier arrival.",
+      "bounded_model": "'B'"
+    },
+    {
+      "number": 52,
+      "id": 71202,
+      "answer": "twenty-five minutes",
+      "key": "C",
+      "reason": "Across the hour.",
+      "bounded_model": "25"
+    },
+    {
+      "number": 53,
+      "id": 71204,
+      "answer": "Kim, by five minutes.",
+      "key": "A",
+      "reason": "Thirty versus twenty-five minutes.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 54,
+      "id": 71206,
+      "answer": "What time does the ferry arrive?",
+      "key": "D",
+      "reason": "Reaches other side is arrives, not leaves."
+    },
+    {
+      "number": 55,
+      "id": 71208,
+      "answer": "The game lasts forty minutes.",
+      "key": "B",
+      "reason": "Ten + thirty minutes.",
+      "bounded_model": "40"
+    },
+    {
+      "number": 56,
+      "id": 71210,
+      "answer": "9:58",
+      "key": "C",
+      "reason": "Fast clock requires subtraction.",
+      "bounded_model": "598"
+    },
+    {
+      "number": 57,
+      "id": 71212,
+      "answer": "The lesson starts now.",
+      "key": "D",
+      "reason": "Slow clock requires addition, corrected time equals start.",
+      "bounded_model": "855"
+    },
+    {
+      "number": 58,
+      "id": 71214,
+      "answer": "11:05",
+      "key": "B",
+      "reason": "Display leads correct time.",
+      "bounded_model": "665"
+    },
+    {
+      "number": 59,
+      "id": 71216,
+      "answer": "4:20",
+      "key": "D",
+      "reason": "Early arrival before start.",
+      "bounded_model": "260"
+    },
+    {
+      "number": 60,
+      "id": 71218,
+      "answer": "Both clocks give the same correct time after correction.",
+      "key": "D",
+      "reason": "Opposite offsets resolve to same true reading.",
+      "bounded_model": "(510, 510)"
+    },
+    {
+      "number": 61,
+      "id": 71220,
+      "answer": "Art, then music.",
+      "key": "D",
+      "reason": "Five-minute gap and full attendance.",
+      "bounded_model": "[('Art', 'Music')]"
+    },
+    {
+      "number": 62,
+      "id": 71222,
+      "answer": "ten minutes",
+      "key": "B",
+      "reason": "Overlap only 9:00–9:10.",
+      "bounded_model": "10"
+    },
+    {
+      "number": 63,
+      "id": 71224,
+      "answer": "Read from 9:35 to 9:55, then attend the second story.",
+      "key": "C",
+      "reason": "Twenty minutes precede full story and both inside opening hours.",
+      "bounded_model": "[575]"
+    },
+    {
+      "number": 64,
+      "id": 71226,
+      "answer": "Let's meet at twenty-five past ten. We'll finish at 10:35, before your class.",
+      "key": "A",
+      "reason": "Only 10:25 allows ten full minutes before class.",
+      "bounded_model": "[625]"
+    },
+    {
+      "number": 65,
+      "id": 71228,
+      "answer": "I can attend both on Monday, but not on Tuesday.",
+      "key": "B",
+      "reason": "Monday gap ten; Tuesday overlap.",
+      "bounded_model": "(True, False)"
+    },
+    {
+      "number": 66,
+      "id": 71230,
+      "answer": "a quarter to nine",
+      "key": "B",
+      "reason": "Backward plan for two serial tasks.",
+      "bounded_model": "525"
+    },
+    {
+      "number": 67,
+      "id": 71232,
+      "answer": "five minutes",
+      "key": "A",
+      "reason": "Sum practice and break.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 68,
+      "id": 71234,
+      "answer": "Route A gets us there at 9:10, ten minutes before the deadline.",
+      "key": "C",
+      "reason": "A meets deadline, B does not.",
+      "bounded_model": "(550, 565)"
+    },
+    {
+      "number": 69,
+      "id": 71236,
+      "answer": "Yes, it will finish exactly at nine.",
+      "key": "B",
+      "reason": "Shortened check meets inclusive deadline.",
+      "bounded_model": "540"
+    },
+    {
+      "number": 70,
+      "id": 71238,
+      "answer": "We arrive just as the talk begins.",
+      "key": "C",
+      "reason": "Updated check and walk total thirty minutes.",
+      "bounded_model": "560"
+    },
+    {
+      "number": 71,
+      "id": 71240,
+      "answer": "4:05 p.m.",
+      "key": "D",
+      "reason": "Read pictured time then delay.",
+      "bounded_model": "965"
+    },
+    {
+      "number": 72,
+      "id": 71242,
+      "answer": "twenty to four, 3:40",
+      "key": "C",
+      "reason": "Correct phrase is twenty minutes before the next hour."
+    },
+    {
+      "number": 73,
+      "id": 71244,
+      "answer": "4:05 p.m.",
+      "key": "C",
+      "reason": "Leave five minutes before finishing at 4:10.",
+      "bounded_model": "965"
+    },
+    {
+      "number": 74,
+      "id": 71246,
+      "answer": "3:20 and 3:50",
+      "key": "D",
+      "reason": "Compute beginning of story and end of break.",
+      "bounded_model": "(200, 230)"
+    },
+    {
+      "number": 75,
+      "id": 71248,
+      "answer": "3:20 a.m. and 3:50 p.m.",
+      "key": "A",
+      "reason": "Morning and afternoon context plus relative offsets.",
+      "bounded_model": "(200, 950)"
+    },
+    {
+      "number": 76,
+      "id": 71250,
+      "answer": "9:59",
+      "key": "B",
+      "reason": "Parallel critical duration then check.",
+      "bounded_model": "599"
+    },
+    {
+      "number": 77,
+      "id": 71252,
+      "answer": "9:58",
+      "key": "B",
+      "reason": "Both must finish; later endpoint controls.",
+      "bounded_model": "598"
+    },
+    {
+      "number": 78,
+      "id": 71254,
+      "answer": "five minutes earlier",
+      "key": "D",
+      "reason": "Compare equal-start serial and parallel plans.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 79,
+      "id": 71256,
+      "answer": "9:43",
+      "key": "A",
+      "reason": "Latest start given parallel tasks and final check.",
+      "bounded_model": "583"
+    },
+    {
+      "number": 80,
+      "id": 71258,
+      "answer": "The final check ends at 10:05, two minutes later than planned.",
+      "key": "A",
+      "reason": "New critical task changes total by two minutes.",
+      "bounded_model": "(603, 605)"
+    },
+    {
+      "number": 81,
+      "id": 71260,
+      "answer": "Cara",
+      "key": "A",
+      "reason": "Only Cara arrives exactly eight.",
+      "bounded_model": "(470, 485, 480)"
+    },
+    {
+      "number": 82,
+      "id": 71262,
+      "answer": "8:55",
+      "key": "C",
+      "reason": "Recover Kim then Jo.",
+      "bounded_model": "535"
+    },
+    {
+      "number": 83,
+      "id": 71264,
+      "answer": "A, B, C",
+      "key": "C",
+      "reason": "Sort by reconstructed arrival times.",
+      "bounded_model": "[('A', 465), ('B', 475), ('C', 485)]"
+    },
+    {
+      "number": 84,
+      "id": 71266,
+      "answer": "five minutes",
+      "key": "D",
+      "reason": "Sam 8:50, Tom 8:35.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 85,
+      "id": 71268,
+      "answer": "Nia arrives five minutes after Max.",
+      "key": "B",
+      "reason": "Ella before Max; Nia after Ella by fifteen.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 86,
+      "id": 71270,
+      "answer": "9:18",
+      "key": "C",
+      "reason": "Joint schedule, least positive common multiple.",
+      "bounded_model": "18"
+    },
+    {
+      "number": 87,
+      "id": 71272,
+      "answer": "the green picture only",
+      "key": "D",
+      "reason": "Only six-minute schedule meets minute18.",
+      "bounded_model": "(False, True)"
+    },
+    {
+      "number": 88,
+      "id": 71274,
+      "answer": "three",
+      "key": "D",
+      "reason": "Strictly between 8:10 and 8:30.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 89,
+      "id": 71276,
+      "answer": "two",
+      "key": "C",
+      "reason": "Only 12 and24 after start.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 90,
+      "id": 71278,
+      "answer": "9:07",
+      "key": "C",
+      "reason": "Offset schedules meet first at minute7.",
+      "bounded_model": "7"
+    },
+    {
+      "number": 91,
+      "id": 71280,
+      "answer": "Take P; arrive at 9:24.",
+      "key": "D",
+      "reason": "P includes garden stop and meets deadline.",
+      "bounded_model": "564"
+    },
+    {
+      "number": 92,
+      "id": 71282,
+      "answer": "9:38",
+      "key": "D",
+      "reason": "Before ten excludes exact 10:00.",
+      "bounded_model": "578"
+    },
+    {
+      "number": 93,
+      "id": 71284,
+      "answer": "9:05",
+      "key": "B",
+      "reason": "Additional break included.",
+      "bounded_model": "545"
+    },
+    {
+      "number": 94,
+      "id": 71286,
+      "answer": "Only Path A finishes by ten.",
+      "key": "C",
+      "reason": "A ends 9:59, B 10:03.",
+      "bounded_model": "(True, False)"
+    },
+    {
+      "number": 95,
+      "id": 71288,
+      "answer": "We will get there exactly on time.",
+      "key": "C",
+      "reason": "Full plan exactly reaches stated time.",
+      "bounded_model": "565"
+    },
+    {
+      "number": 96,
+      "id": 71290,
+      "answer": "fifty minutes",
+      "key": "D",
+      "reason": "Cross midnight by twenty then thirty.",
+      "bounded_model": "50"
+    },
+    {
+      "number": 97,
+      "id": 71292,
+      "answer": "It ends at 12:30 a.m. on Sunday.",
+      "key": "B",
+      "reason": "One-day rollover from Saturday.",
+      "bounded_model": "(1, 30)"
+    },
+    {
+      "number": 98,
+      "id": 71294,
+      "answer": "12:15 a.m., then 12:15 p.m.",
+      "key": "B",
+      "reason": "After midnight and after noon differ by 12 hours in the same day."
+    },
+    {
+      "number": 99,
+      "id": 71296,
+      "answer": "11:30 p.m. on Sunday",
+      "key": "A",
+      "reason": "Backward crosses to previous day.",
+      "bounded_model": "(-1, 1410)"
+    },
+    {
+      "number": 100,
+      "id": 71298,
+      "answer": "The train trip is ten minutes longer.",
+      "key": "D",
+      "reason": "Forty-minute train versus thirty-minute ferry.",
+      "bounded_model": "10"
+    }
+  ]
+}

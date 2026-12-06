@@ -1,0 +1,49 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "d236b6c95c4cedd49e303a7c827e8066c22d0591e00fb882316cf6a78bd07aa8",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_review_extent": "All100 old prompts, options, keys and explanations examined. Repetition: six-position rotation in easy and medium, eight-position rotation in hard, including single additions mislabeled hard and an equal-result comparison asking which is greater. All14 source images opened in contact sheet and checked pixelwise against native. New prompts vary calculation, composition, equality, conservation, optimization and constrained addition.",
+  "selected_post_reading_corrections": {
+    "67": "Count four qualifying pairs, not three.",
+    "71": "Correct shared card to 9.",
+    "75": "Change available count to6 to make overlapping pair constraints unique.",
+    "78": "Revise to three overlapping sums.",
+    "81": "Add replacement constraint.",
+    "83": "Add replacement constraint.",
+    "84": "Keep resulting sum within20.",
+    "91": "Check disjoint pairs and correct leftover card.",
+    "99": "Replace unnecessarily repeated sum steps with card-copy constraint."
+  },
+  "images": {
+    "kept_numbers": [
+      2,
+      5,
+      8,
+      11,
+      14,
+      17,
+      20,
+      23,
+      26,
+      64,
+      72,
+      80,
+      88,
+      96
+    ],
+    "visual_review": "Five two-group dot cards; four starting-point number lines; five two-tray dot cards. All 14 retained; questions now use count, equation choice, line position, balance, minimum or constrained addition.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/matematika.md",
+    "pdf_sha256": "0b35d66142f98d3d3c3afa299cfb30085bc8e314e2b2086964ae216e2045f306",
+    "actually_read": "Panduan matematika2025 extracted lines668–698; local semester1 topic3 addition20.",
+    "limits": "Concrete addition, equality and composition up to20; selected challenge problems use finite reasoning with cards or objects. No empirical Olympiad calibration."
+  },
+  "limits": [
+    "One additional material reauthored; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status, difficulty and all 14 original media references retained."
+  ]
+}

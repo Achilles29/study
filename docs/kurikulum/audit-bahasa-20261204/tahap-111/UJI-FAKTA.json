@@ -1,0 +1,564 @@
+{
+  "status": "passed",
+  "count": 100,
+  "revised_reference_checks": 46,
+  "retained_editorial_records_verified": 54,
+  "plan_sha256": "1310041a3ee618030361c9cf07fcaf37b703c9d8a212bafa81e0d4271a257588",
+  "scope": "Individually checked observations, judgments, attribution, scope, conflicting evidence and causal uncertainty and keys; retained items verified exact content and original evidence.",
+  "checks": {
+    "1": {
+      "id": 47242,
+      "answer": "Ada tiga buku di meja.",
+      "editorial_rationale": "image three books"
+    },
+    "3": {
+      "id": 47246,
+      "answer": "Ada empat pot pada rak.",
+      "editorial_rationale": "four pictured pots"
+    },
+    "6": {
+      "id": 47252,
+      "answer": "Bima menganggap bagian akhir cerita lucu.",
+      "editorial_rationale": "reported laughter indicates personal amusement, not count"
+    },
+    "8": {
+      "id": 47256,
+      "answer": "catatan Q",
+      "editorial_rationale": "Q Dita comfort vs P time"
+    },
+    "10": {
+      "id": 47260,
+      "answer": "Ada ikan merah dan ikan putih.",
+      "editorial_rationale": "two red one white visible, feelings not visible"
+    },
+    "12": {
+      "id": 47264,
+      "answer": "Lomba gambar dijadwalkan hari Sabtu.",
+      "editorial_rationale": "announcement day Saturday"
+    },
+    "13": {
+      "id": 47266,
+      "answer": "Kakak menganggap ceritanya lucu, sedangkan Adik menganggap akhirnya sedih.",
+      "editorial_rationale": "individual contradictory subjective responses both allowed"
+    },
+    "16": {
+      "id": 47272,
+      "answer": "Lani meminjam dua buku pada Senin.",
+      "editorial_rationale": "Lani Monday 2 in table"
+    },
+    "18": {
+      "id": 47276,
+      "answer": "Dika membawa buku gambar.",
+      "editorial_rationale": "explicit recorded item"
+    },
+    "20": {
+      "id": 47280,
+      "answer": "Panjang pita 20 sentimeter.",
+      "editorial_rationale": "measurement card numeric 20 vs beauty opinion"
+    },
+    "22": {
+      "id": 47284,
+      "answer": "Danu berharap kegiatan Selasa menyenangkan.",
+      "editorial_rationale": "hope explicit, not schedule or universal reaction"
+    },
+    "24": {
+      "id": 47288,
+      "answer": "mengukur panjang kedua bingkai dengan cara yang sama",
+      "editorial_rationale": "checkable length claim requires comparable measurements"
+    },
+    "30": {
+      "id": 47300,
+      "answer": "Pagi adalah waktu membaca yang paling nyaman bagiku.",
+      "editorial_rationale": "comfort is personal comment"
+    },
+    "32": {
+      "id": 47304,
+      "answer": "Kartu A mempunyai tiga bentuk, kartu B dua bentuk.",
+      "editorial_rationale": "counts recorded independent of appeal"
+    },
+    "33": {
+      "id": 47306,
+      "answer": "Nia menyukai petualangan, Fikri menyukai hewan; pilihan Rina belum diketahui.",
+      "editorial_rationale": "two stated individual preferences, third absent"
+    },
+    "34": {
+      "id": 47308,
+      "answer": "Judul Pelangi tercantum, sedangkan judul Ikan tidak lagi tercantum.",
+      "editorial_rationale": "updated list adds Pelangi removes Ikan"
+    },
+    "38": {
+      "id": 47316,
+      "answer": "Terlihat tiga bintang dan dua lingkaran; Adik menilai bintang paling menarik.",
+      "editorial_rationale": "three stars two circles and source Adik"
+    },
+    "39": {
+      "id": 47318,
+      "answer": "Pita P lebih panjang daripada Q; Wawan menilai Q paling cantik.",
+      "editorial_rationale": "12 > 10, shorter Q chosen"
+    },
+    "43": {
+      "id": 47326,
+      "answer": "Kartu awan memuat satu gambar lebih banyak daripada kartu bunga.",
+      "editorial_rationale": "3 - 2 = 1; separate subjective preference"
+    },
+    "44": {
+      "id": 47328,
+      "answer": "Menurut Tia, dongeng P sangat lucu; aku belum membacanya.",
+      "editorial_rationale": "Sari only hears Tia, no own reading"
+    },
+    "45": {
+      "id": 47330,
+      "answer": "perasaan semua pembuat karya",
+      "editorial_rationale": "image supports count four and shapes but not feelings"
+    },
+    "52": {
+      "id": 47344,
+      "answer": "Pada Senin tertulis SERU dan pada Kamis ASYIK; waktu penggantian belum diketahui.",
+      "editorial_rationale": "two observations only; time of change unknown"
+    },
+    "54": {
+      "id": 47348,
+      "answer": "Kartu bintang dipindah dari P ke Q; Danu merasa susunan baru lebih mudah dibaca.",
+      "editorial_rationale": "image P->Q; Danu subjective"
+    },
+    "58": {
+      "id": 47356,
+      "answer": "Apakah pohon dan bunga terlihat pada ilustrasi?",
+      "editorial_rationale": "verify existence in picture rather than preferences"
+    },
+    "60": {
+      "id": 47360,
+      "answer": "alasan setiap anggota lain memilih cerita masing-masing",
+      "editorial_rationale": "only Tono gives reason; counts known"
+    },
+    "61": {
+      "id": 47362,
+      "answer": "Pernyataan Rani sesuai gambar; pernyataan Bimo adalah penilaian pribadi.",
+      "editorial_rationale": "P four Q three; attraction subjective"
+    },
+    "64": {
+      "id": 47368,
+      "answer": "Dua teman mengubah pilihan; alasan yang disebutkan hanya penilaian Nia.",
+      "editorial_rationale": "Nia and Wina change, Dito and Raka same, only Nia reasons"
+    },
+    "65": {
+      "id": 47370,
+      "answer": "Kedua ulasan menyebut tokoh Sari, tetapi berbeda dalam menilai akhir cerita.",
+      "editorial_rationale": "shared character facts, differing evaluations"
+    },
+    "67": {
+      "id": 47374,
+      "answer": "Keduanya memilih biru, tetapi hanya Riko yang menyatakan alasannya.",
+      "editorial_rationale": "identical choice not identical motivation"
+    },
+    "69": {
+      "id": 47378,
+      "answer": "Label menyebut lima, hasil pemeriksaan empat; menarik adalah penilaian Rani.",
+      "editorial_rationale": "label5 actual pictured4 and opinion Rani"
+    },
+    "70": {
+      "id": 47380,
+      "answer": "Penilaian pembaca dalam catatan berbeda, jadi klaim setiap pembaca tidak didukung.",
+      "editorial_rationale": "two find funny one confusing contradicts universal confusion"
+    },
+    "73": {
+      "id": 47386,
+      "answer": "Catatan A menunjukkan pilihan anggota; pilihan B belum dicatat, dan Fira menilai cerita bulan menarik.",
+      "editorial_rationale": "B explicitly unrecorded not zero and Fira personal"
+    },
+    "75": {
+      "id": 47390,
+      "answer": "Tulisan guru melaporkan ucapan Tia, bukan kesepakatan semua murid.",
+      "editorial_rationale": "reported utterance does not endorse claim"
+    },
+    "76": {
+      "id": 47392,
+      "answer": "Kelas lebih tenang pada ketiga kegiatan; penyebabnya belum dapat dipastikan dari catatan itu saja.",
+      "editorial_rationale": "images and reading silently simultaneous"
+    },
+    "77": {
+      "id": 47394,
+      "answer": "buku P memiliki lebih banyak halaman daripada Q",
+      "editorial_rationale": "P count absent, Q 24, star visible, preference stated"
+    },
+    "81": {
+      "id": 47402,
+      "answer": "Menurut laporan Edo, Dita menilai gambar kapal indah; aku belum melihatnya.",
+      "editorial_rationale": "Dita original, Edo reports, Rani no own view"
+    },
+    "82": {
+      "id": 47404,
+      "answer": "Pada papan baru karya bintang berpindah ke baris bawah; Sari menilai susunan baru lebih rapi.",
+      "editorial_rationale": "star top middle to bottom middle, others fixed"
+    },
+    "83": {
+      "id": 47406,
+      "answer": "Panjang cerita dan keberadaan gambar sama-sama berbeda, jadi penyebabnya belum dapat dipisahkan.",
+      "editorial_rationale": "two differing factors; speed not sole image effect"
+    },
+    "84": {
+      "id": 47408,
+      "answer": "Rani melihat Bima membawa map biru, Danu melihat map biru di meja; siapa yang menaruhnya belum pasti.",
+      "editorial_rationale": "neither saw Bima place it"
+    },
+    "87": {
+      "id": 47414,
+      "answer": "Perkiraan Q sesuai gambar; perkiraan P tidak sesuai.",
+      "editorial_rationale": "three stars and three circles equal"
+    },
+    "89": {
+      "id": 47418,
+      "answer": "daftar nama tokoh yang benar-benar disebut dalam kedua cerita, memakai cara hitung yang sama",
+      "editorial_rationale": "check named characters in both actual texts"
+    },
+    "92": {
+      "id": 47424,
+      "answer": "P tercatat dipinjam pada Selasa; tempat Q pada Selasa belum diperiksa, dan Dafa menilai rak bawah lebih rapi.",
+      "editorial_rationale": "P newest record, Q absent newer check, opinion source"
+    },
+    "93": {
+      "id": 47426,
+      "answer": "Ganti kalimat kedua menjadi “Menurut Rini, cerita kelinci paling menarik.”",
+      "editorial_rationale": "first sentence reports activity, replace generalization only"
+    },
+    "96": {
+      "id": 47432,
+      "answer": "Jumlah gambar bintang berkurang satu, pelaku perubahan belum diketahui; penjaga kelas menilai papan siang lebih rapi.",
+      "editorial_rationale": "three to two; no witnessed cause, opinion source"
+    },
+    "97": {
+      "id": 47434,
+      "answer": "P lebih panjang menurut pengukuran, tetapi Lusi mendapat kesan P lebih kecil dari gambar di dalamnya.",
+      "editorial_rationale": "12 versus10 length, subjective impression based on contents"
+    },
+    "99": {
+      "id": 47438,
+      "answer": "Keduanya menghitung enam karya, tetapi Rafi memilih gambar pohon dan Sari memilih gambar kapal.",
+      "editorial_rationale": "same count6, different tree vs boat opinions"
+    },
+    "2": {
+      "id": 47244,
+      "answer": "Mangga lebih enak daripada pepaya.",
+      "editorial_rationale": "Enak adalah selera Sinta, bukan laporan kegiatan berbicara; B, ketiga alternatif lain merupakan pernyataan tentang ujarannya.",
+      "action": "retain"
+    },
+    "4": {
+      "id": 47248,
+      "answer": "Edo lebih suka congklak.",
+      "editorial_rationale": "Edo menyebut lebih suka congklak sebagai selera setelah mencoba dua permainan; A.",
+      "action": "retain"
+    },
+    "5": {
+      "id": 47250,
+      "answer": "Menurut jadwal, kegiatan membaca dimulai pukul delapan.",
+      "editorial_rationale": "Menurut jadwal merupakan batas sumber informasi waktu mulai pukul delapan; B, bukan memastikan kesukaan.",
+      "action": "retain"
+    },
+    "7": {
+      "id": 47254,
+      "answer": "Raka hanya menyampaikan penilaian dirinya sendiri.",
+      "editorial_rationale": "Raka menyatakan kesan pribadi terhadap suara; C, pendapat semua anak tidak diketahui.",
+      "action": "retain"
+    },
+    "9": {
+      "id": 47258,
+      "answer": "Ani dan Rudi mempunyai kesukaan warna yang berbeda.",
+      "editorial_rationale": "Ani hijau dan Rudi biru, A menunjukkan pilihan berbeda tanpa memaksakan kesepakatan.",
+      "action": "retain"
+    },
+    "11": {
+      "id": 47262,
+      "answer": "Karena kelucuan gambar dinilai oleh Nina.",
+      "editorial_rationale": "Lucu adalah penilaian Nina yang dapat berbeda antarpengamat; C.",
+      "action": "retain"
+    },
+    "14": {
+      "id": 47268,
+      "answer": "Dugaan Rudi berbeda dari hasil hitungan.",
+      "editorial_rationale": "Dugaan dua dibanding hitung tiga, B perbedaan yang dapat diperiksa.",
+      "action": "retain"
+    },
+    "15": {
+      "id": 47270,
+      "answer": "paling bagus",
+      "editorial_rationale": "Paling bagus merupakan bagian penilaian Udin; kata tas, biru, itu tidak membawa penilaian tersebut.",
+      "action": "retain"
+    },
+    "17": {
+      "id": 47274,
+      "answer": "Menurutku, rasanya segar.",
+      "editorial_rationale": "Pertanyaan meminta penilaian rasa; B menurutku rasanya segar, bukan count atau lokasi.",
+      "action": "retain"
+    },
+    "19": {
+      "id": 47278,
+      "answer": "Karena ketertarikan pada cerita dapat berbeda bagi setiap orang.",
+      "editorial_rationale": "Ketertarikan pada cerita berbeda menurut pembaca; D, tidak menyamakan judul atau panjang cerita.",
+      "action": "retain"
+    },
+    "21": {
+      "id": 47282,
+      "answer": "Perasaan Adit tentang pengalamannya.",
+      "editorial_rationale": "Adit menyatakan perasaan senang atas pengalamannya, C, bukan ukuran taman.",
+      "action": "retain"
+    },
+    "23": {
+      "id": 47286,
+      "answer": "Keduanya dapat memberi penilaian yang berbeda.",
+      "editorial_rationale": "Kesan lucu dan menakutkan dapat berbeda meski gambar sama; C.",
+      "action": "retain"
+    },
+    "25": {
+      "id": 47290,
+      "answer": "Halaman ini nyaman.",
+      "editorial_rationale": "Nyaman merupakan kesan Bayu; B mengisolasi pendapat tersebut.",
+      "action": "retain"
+    },
+    "26": {
+      "id": 47292,
+      "answer": "Menghitung krayon yang ada di dalam kotak.",
+      "editorial_rationale": "Hitung isi untuk memeriksa angka pada label; A, bukan menebak dari warna atau selera.",
+      "action": "retain"
+    },
+    "27": {
+      "id": 47294,
+      "answer": "Menurut Lani, suara hujan menenangkan.",
+      "editorial_rationale": "Menurut Lani suara hujan menenangkan, A mempertahankan sumber pendapat.",
+      "action": "retain"
+    },
+    "28": {
+      "id": 47296,
+      "answer": "Kelima murid pasti menyukai buku yang sama.",
+      "editorial_rationale": "Lima hadir tidak mengungkap kesukaan semua; A belum didukung, sisa pilihan langsung dari catatan.",
+      "action": "retain"
+    },
+    "29": {
+      "id": 47298,
+      "answer": "Menurut Rara, kue buatan Nenek paling enak.",
+      "editorial_rationale": "Menurut Rara menjaga penilaian enak sebagai milik Rara; A, tidak mengatasnamakan semua orang.",
+      "action": "retain"
+    },
+    "31": {
+      "id": 47302,
+      "answer": "Pukul delapan adalah waktu belajar yang paling nyaman.",
+      "editorial_rationale": "Pukul delapan pada papan informasi jadwal; nyaman merupakan penilaian Sasa; B.",
+      "action": "retain"
+    },
+    "35": {
+      "id": 47310,
+      "answer": "Raka memperkirakan besok hujan.",
+      "editorial_rationale": "Raka memperkirakan hujan; D, esok belum terjadi dan kepastian tidak ada.",
+      "action": "retain"
+    },
+    "36": {
+      "id": 47312,
+      "answer": "Menurut Nisa, buku A paling bagus.",
+      "editorial_rationale": "Nama peminjam dari daftar berbeda dengan pendapat Nisa bahwa buku A bagus; D.",
+      "action": "retain"
+    },
+    "37": {
+      "id": 47314,
+      "answer": "Permukaan tanah di pot tampak kering.",
+      "editorial_rationale": "Pengamatan hanya permukaan tanah tampak kering; C, tidak mengklaim lapisan dalam atau riwayat siram.",
+      "action": "retain"
+    },
+    "40": {
+      "id": 47320,
+      "answer": "Menurut Nenek, taman ini indah.",
+      "editorial_rationale": "Menurut Nenek menjaga sumber penilaian taman indah; C.",
+      "action": "retain"
+    },
+    "41": {
+      "id": 47322,
+      "answer": "Perjalanan itu sangat menyenangkan.",
+      "editorial_rationale": "Perjalanan menyenangkan merupakan penilaian Adit, bukan sekadar fakta menulis; A.",
+      "action": "retain"
+    },
+    "42": {
+      "id": 47324,
+      "answer": "Kolam pasti dibuka kembali besok pagi.",
+      "editorial_rationale": "Waktu buka kembali tidak diketahui; A besok pagi belum pasti.",
+      "action": "retain"
+    },
+    "46": {
+      "id": 47332,
+      "answer": "Roni melihat awan hitam dan memperkirakan hujan.",
+      "editorial_rationale": "Pengamatan awan hitam dan perkiraan Roni, C, tidak mengubah perkiraan menjadi fakta hujan.",
+      "action": "retain"
+    },
+    "47": {
+      "id": 47334,
+      "answer": "Selisih panjang lima sentimeter adalah hasil perhitungan; “paling cantik” adalah penilaian adik.",
+      "editorial_rationale": "Selisih panjang lima sentimeter dapat diperiksa; cantik pendapat adik; B memisahkan keduanya.",
+      "action": "retain"
+    },
+    "48": {
+      "id": 47336,
+      "answer": "Bagian apa dari buku cerita yang membuatmu menyukainya?",
+      "editorial_rationale": "Tanya bagian apa yang disukai dari buku untuk mengetahui alasan penilaian Fani; A.",
+      "action": "retain"
+    },
+    "49": {
+      "id": 47338,
+      "answer": "Kupu-kupu pukul sepuluh adalah salah satu dari dua kupu-kupu sebelumnya.",
+      "editorial_rationale": "Identitas kupu-kupu pukul sepuluh belum dipastikan sama dengan yang terlihat sebelumnya; B.",
+      "action": "retain"
+    },
+    "50": {
+      "id": 47340,
+      "answer": "Beni dan Putri memiliki pilihan yang berbeda.",
+      "editorial_rationale": "Beni dan Putri mempunyai pilihan berbeda; B, tidak menyimpulkan Putri belum melihat warna merah.",
+      "action": "retain"
+    },
+    "51": {
+      "id": 47342,
+      "answer": "Kelas seni Rabu pukul sembilan menurut jadwal; Tono menyukai kelas seni.",
+      "editorial_rationale": "Jadwal Rabu pukul sembilan dan kesukaan Tono berasal dari dua sumber; C.",
+      "action": "retain"
+    },
+    "53": {
+      "id": 47346,
+      "answer": "Bima juga lebih suka buku bergambar.",
+      "editorial_rationale": "Kesukaan Bima belum diberitahukan sehingga tidak bisa dianggap sama dengan Lila; C.",
+      "action": "retain"
+    },
+    "55": {
+      "id": 47350,
+      "answer": "Fina menyampaikan kesannya; Dina mencatat waktu mulai hujan yang ia lihat.",
+      "editorial_rationale": "Kesan sejuk Fina vs waktu mulai hujan pada jam yang diamati Dina; D.",
+      "action": "retain"
+    },
+    "56": {
+      "id": 47352,
+      "answer": "Ada laporan botol merah di rak, tetapi pemiliknya belum dipastikan.",
+      "editorial_rationale": "Laporan botol merah ada, pemilik belum diketahui; B tidak menganggap keyakinan Anwar sebagai bukti.",
+      "action": "retain"
+    },
+    "57": {
+      "id": 47354,
+      "answer": "Rafi dan Seno memberi penilaian berbeda setelah mencoba.",
+      "editorial_rationale": "Rafi merasa mudah dan Seno sulit sesudah mencoba, A; tidak menuduh tidak jujur.",
+      "action": "retain"
+    },
+    "59": {
+      "id": 47358,
+      "answer": "Laporan tentang pendapat Dila, bukan kesukaan semua orang.",
+      "editorial_rationale": "Tulisan Rafi melaporkan pendapat Dila, bukan pendapat Rafi atau seluruh anak; A.",
+      "action": "retain"
+    },
+    "62": {
+      "id": 47364,
+      "answer": "Jumlah bunga merah pada A berkurang satu; jumlah pada B sore hari belum diketahui.",
+      "editorial_rationale": "A bunga merah turun dari enam ke lima; B sore belum diperiksa; B tidak mengarang jumlah B.",
+      "action": "retain"
+    },
+    "63": {
+      "id": 47366,
+      "answer": "Edo melaporkan kesukaan Mira; kesukaan semua anak belum diketahui.",
+      "editorial_rationale": "Edo melaporkan kesukaan Mira, tidak menunjukkan semua anak menyukai; A.",
+      "action": "retain"
+    },
+    "66": {
+      "id": 47372,
+      "answer": "Lani melihat botol hijau di rak; Edo melihat Raka membawa botol hijau kemarin, tetapi pemilik botol di rak belum pasti.",
+      "editorial_rationale": "Dua pengamatan botol hijau pada hari berbeda tidak mengonfirmasi identitas/pemilik; A.",
+      "action": "retain"
+    },
+    "68": {
+      "id": 47376,
+      "answer": "Pameran buka Sabtu pukul 09.00–11.00; menurut Dini, datang pukul sembilan adalah pilihan terbaik.",
+      "editorial_rationale": "Jadwal pameran Sabtu 09.00–11.00 berbeda dari penilaian jam terbaik milik Dini; D.",
+      "action": "retain"
+    },
+    "71": {
+      "id": 47382,
+      "answer": "Beni membandingkan kedua rasa menurut dirinya; Cici belum menyatakan perbandingan dengan jambu.",
+      "editorial_rationale": "Beni membandingkan jeruk dan jambu, Cici hanya mencicipi jeruk; D tidak mengarang penilaian lain.",
+      "action": "retain"
+    },
+    "72": {
+      "id": 47384,
+      "answer": "Pada pukul sepuluh semua permukaan tanah tampak basah; penyebab perubahan belum diketahui.",
+      "editorial_rationale": "Semua permukaan pot tampak basah pukul sepuluh, tidak diketahui penyebab atau keadaan di antara dua waktu; A.",
+      "action": "retain"
+    },
+    "74": {
+      "id": 47388,
+      "answer": "Jadwal terakhir menunjukkan pukul setengah sembilan; Nanda merasa waktu baru lebih nyaman.",
+      "editorial_rationale": "Jadwal baru setengah sembilan dan pendapat Nanda tentang kenyamanan; B sesuai perubahan terakhir.",
+      "action": "retain"
+    },
+    "78": {
+      "id": 47396,
+      "answer": "Dalam ulasan, penulis menyebut buku itu 20 halaman dan menilai akhirnya mengejutkan.",
+      "editorial_rationale": "Sinta melaporkan isi ulasan, 20 halaman dan penilaian akhir pengejut dari pengulas, tidak mengaku sudah membaca; D.",
+      "action": "retain"
+    },
+    "79": {
+      "id": 47398,
+      "answer": "Ucapan Wulan tidak sesuai hasil ukur; kecantikan daun merupakan penilaian Rani.",
+      "editorial_rationale": "Ukuran sembilan lebih pendek dari dua belas sehingga klaim panjang Wulan salah; cantik pendapat Rani; D.",
+      "action": "retain"
+    },
+    "80": {
+      "id": 47400,
+      "answer": "Gambar dikumpulkan Jumat; waktu penilaiannya belum disebut oleh guru.",
+      "editorial_rationale": "Pengumpulan Jumat tidak memastikan tanggal penilaian, A.",
+      "action": "retain"
+    },
+    "85": {
+      "id": 47410,
+      "answer": "Tulisan menyebut sepuluh meja, tetapi hasil hitungan saat diperiksa adalah sembilan.",
+      "editorial_rationale": "Tulisan sepuluh dan hitung sembilan dicatat sebagai dua sumber berbeda; D tidak memaksakan label.",
+      "action": "retain"
+    },
+    "86": {
+      "id": 47412,
+      "answer": "Guru mengumumkan pertandingan Selasa di aula; sebelumnya Tono memperkirakan di lapangan.",
+      "editorial_rationale": "Perkiraan Tono pagi dan pengumuman guru sore berbeda; A menjaga urutan dan informasi terakhir.",
+      "action": "retain"
+    },
+    "88": {
+      "id": 47416,
+      "answer": "Dari empat murid yang ditanya, tiga memilih hijau; Nisa menilai hijau menenangkan baginya.",
+      "editorial_rationale": "Survei hanya empat murid, tiga hijau, satu kuning; A tidak menggeneralisasi kelas, penilaian Nisa pribadi.",
+      "action": "retain"
+    },
+    "90": {
+      "id": 47420,
+      "answer": "Terlihat dua anak membawa payung; kegiatan bernyanyi tidak dapat dipastikan dari foto itu saja.",
+      "editorial_rationale": "Foto memperlihatkan dua anak berpayung, tidak cukup membuktikan sedang bernyanyi; D.",
+      "action": "retain"
+    },
+    "91": {
+      "id": 47422,
+      "answer": "Nisa menilai gambar rumah Danu paling rapi; Danu menyukai gambar taman Nisa.",
+      "editorial_rationale": "Nisa menilai gambar rumah Danu rapi, Danu menyukai gambar taman Nisa; A menjaga sumber dan objek.",
+      "action": "retain"
+    },
+    "94": {
+      "id": 47428,
+      "answer": "Label hari ini menyebut enam pensil, tetapi jumlah sebenarnya belum dihitung.",
+      "editorial_rationale": "Label hari ini enam, pengamatan kemarin tujuh, jumlah hari ini belum dihitung; D.",
+      "action": "retain"
+    },
+    "95": {
+      "id": 47430,
+      "answer": "Catatan guru melaporkan dua kesukaan; kesukaan anak lain belum diketahui.",
+      "editorial_rationale": "Catatan guru melaporkan kesukaan dua anak, bukan pilihan semua anak; C.",
+      "action": "retain"
+    },
+    "98": {
+      "id": 47436,
+      "answer": "Penghapus tidak ditemukan di tas atau laci; meja dan lantai belum diperiksa.",
+      "editorial_rationale": "Tas dan laci sudah diperiksa, meja dan lantai belum; A tidak menebak lokasi penghapus.",
+      "action": "retain"
+    },
+    "100": {
+      "id": 47440,
+      "answer": "Empat payung tersisa, tetapi jumlah masing-masing warna belum pasti; Nina menilai biru lebih bagus.",
+      "editorial_rationale": "Empat payung tersisa setelah satu dibawa tanpa tahu warna; B menjaga jumlah masing-masing warna yang belum pasti dan pendapat Nina.",
+      "action": "retain"
+    }
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "a05d83d0d8b66f56a10ee7e5954d5eb890db8cdc9152f551341bcc8e2df036ef",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "100 originals reviewed: repetitive device function and analog fallback, ambiguous resource constraints, unjustified safety or access assumptions, #9 economical without cost, #20/58 ruler readings, #27 consent and privacy, #39/49/78 adult handling, #64 blurry output has multiple causes, #67 shared copy scheduling, #85 broken tool, #90 quantity beyond local range, #93 attribution. Revisions address concrete digital/analog purposes, information type, actual observations, inclusive access, limited resources and evidence. Avoid unsafe handling and account access.",
+  "selected_post_reading_corrections_draft_numbers": {
+    "6": "Original eleven caps; one tally each.",
+    "28": "Four illustrated types.",
+    "30": "Original source slot30 mapped to draft64: ruler scale 8 cm; screen zoom not physical length.",
+    "33": "Explicit reverse order and function explanation.",
+    "40": "R shows name and sketch, no drawn pencil.",
+    "43": "Require written numeric amount per color, not merely pictogram.",
+    "55": "Green frame excludes private placeholder.",
+    "71": "Compare physical measurement with changing screen size.",
+    "77": "Example drawings, not photograph; totals4,2,3.",
+    "80": "Sequential use permitted, one complete print.",
+    "90": "No unnecessary recording.",
+    "95": "Symbol represents saved recording, not actual playback."
+  },
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      6,
+      30
+    ],
+    "new_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "new_source_count": 27,
+    "media_design_sha256": "7fc6a651996d52fed02c2cd0e2920a4293ae0eb32b896cd5f0da5ab44f352a58",
+    "media_source_sha256": "6e1954359f386ba839e27d995ac8dc65d84ca8c11fe9941488706101ef812250",
+    "media_native_sha256": "726688a751f1e8610d0d36d41d558a2522ddbc7c9261058f6068afc26a0fb234",
+    "visual_review": "All 27 new original diagrams individually viewed in contact sheets and source originals at slots6 and30 inspected, checked counts, labels, previews, scheduling and evidence; native hashes and pixel equality checked.",
+    "cards": {
+      "1": {
+        "file": "revisi-digital-alat-002.png",
+        "answer": "printer",
+        "description": "Generic icons printer, camera, speaker, keyboard; labels.",
+        "authored_number": 2
+      },
+      "2": {
+        "file": "revisi-digital-alat-005.png",
+        "answer": "R",
+        "description": "R ruler; P camera Q speaker S keyboard.",
+        "authored_number": 5
+      },
+      "3": {
+        "file": "revisi-digital-alat-009.png",
+        "answer": "tunjukkan kartu kertas yang sudah ada",
+        "description": "Two nearby pupils, clearly visible paper card between them.",
+        "authored_number": 9
+      },
+      "4": {
+        "file": "revisi-digital-alat-012.png",
+        "answer": "Q",
+        "description": "Q camera, others distinct.",
+        "authored_number": 12
+      },
+      "5": {
+        "file": "revisi-digital-alat-015.png",
+        "answer": "pensil dan penggaris",
+        "description": "Pencil and ruler drawn, camera and speaker alternatives.",
+        "authored_number": 15
+      },
+      "7": {
+        "file": "revisi-digital-alat-018.png",
+        "answer": "Q, jika rekaman disimpan",
+        "description": "P teacher live; Q saved audio plus speaker.",
+        "authored_number": 18
+      },
+      "8": {
+        "file": "revisi-digital-alat-021.png",
+        "answer": "ada salinan pada kertas dan berkas asal tetap tersedia",
+        "description": "Screen file stays visible; printer→single matching paper.",
+        "authored_number": 21
+      },
+      "9": {
+        "file": "revisi-digital-alat-024.png",
+        "answer": "kotak yang terbuka saat ini",
+        "description": "Actual box3 today, screen old2.",
+        "authored_number": 24
+      },
+      "10": {
+        "file": "revisi-digital-alat-028.png",
+        "answer": "Q",
+        "description": "Q waveform/play; P image, R text, S paper.",
+        "authored_number": 28
+      },
+      "11": {
+        "file": "revisi-digital-alat-033.png",
+        "answer": "kamera menangkap gambar, sedangkan speaker mengeluarkan bunyi rekaman",
+        "description": "Camera and speaker shown in sequence.",
+        "authored_number": 33
+      },
+      "12": {
+        "file": "revisi-digital-alat-036.png",
+        "answer": "Q",
+        "description": "P heading beyond right edge clipped; Q complete.",
+        "authored_number": 36
+      },
+      "13": {
+        "file": "revisi-digital-alat-040.png",
+        "answer": "R",
+        "description": "R includes name and sketch on paper, P only sketch, Q only name, S audio.",
+        "authored_number": 40
+      },
+      "14": {
+        "file": "revisi-digital-alat-043.png",
+        "answer": "P",
+        "description": "P color-count records explicit; Q image only, R color names only S total only.",
+        "authored_number": 43
+      },
+      "15": {
+        "file": "revisi-digital-alat-046.png",
+        "answer": "Q",
+        "description": "Q large screen, other tools not display.",
+        "authored_number": 46
+      },
+      "16": {
+        "file": "revisi-digital-alat-049.png",
+        "answer": "R",
+        "description": "R catalog title+rak; others partial.",
+        "authored_number": 49
+      },
+      "17": {
+        "file": "revisi-digital-alat-052.png",
+        "answer": "S",
+        "description": "S keyboard→screen; others not.",
+        "authored_number": 52
+      },
+      "18": {
+        "file": "revisi-digital-alat-055.png",
+        "answer": "Q",
+        "description": "Green frame Q whole art excludes private-data placeholder; P includes both; R cuts art; S private only.",
+        "authored_number": 55
+      },
+      "19": {
+        "file": "revisi-digital-alat-060.png",
+        "answer": "kalimat keterangan kedua",
+        "description": "Title and image checked, first of 2 descriptions checked.",
+        "authored_number": 60
+      },
+      "21": {
+        "file": "revisi-digital-alat-069.png",
+        "answer": "Q",
+        "description": "Q meets >=4, no copy.",
+        "authored_number": 69
+      },
+      "22": {
+        "file": "revisi-digital-alat-071.png",
+        "answer": "tablet dengan aplikasi gambar dan penggaris nyata",
+        "description": "Six generic devices including tablet app and physical ruler.",
+        "authored_number": 71
+      },
+      "23": {
+        "file": "revisi-digital-alat-074.png",
+        "answer": "R",
+        "description": "Only R writes1-2, records3-4.",
+        "authored_number": 74
+      },
+      "24": {
+        "file": "revisi-digital-alat-077.png",
+        "answer": "gunakan gambar contoh untuk menunjukkan bentuk dan tabel untuk menyebut jumlah",
+        "description": "Illustration sample forms, table totals4,2,3.",
+        "authored_number": 77
+      },
+      "25": {
+        "file": "revisi-digital-alat-080.png",
+        "answer": "S",
+        "description": "S one complete sheet and shared turn.",
+        "authored_number": 80
+      },
+      "26": {
+        "file": "revisi-digital-alat-082.png",
+        "answer": "Q",
+        "description": "Q fastest complete on paper.",
+        "authored_number": 82
+      },
+      "27": {
+        "file": "revisi-digital-alat-086.png",
+        "answer": "R",
+        "description": "R pictured ruler plus name+correct function.",
+        "authored_number": 86
+      },
+      "28": {
+        "file": "revisi-digital-alat-090.png",
+        "answer": "Q",
+        "description": "Only plan Q covers both, audio for P.",
+        "authored_number": 90
+      },
+      "29": {
+        "file": "revisi-digital-alat-095.png",
+        "answer": "S",
+        "description": "S sketch, name and playable audio representation; P lacks audio Q lacks sketch R lacks name.",
+        "authored_number": 95
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-01-sd/informatika-dan-literasi-digital.md",
+    "official_joint_guidance_2026": "https://www.kemendikdasmen.go.id/download/file/1697#page=32",
+    "official_school_device_guidance": "https://gurudikdas.kemendikdasmen.go.id/news/sekolah-bebas-distraksi-belajar-lebih-bermakna-mengembalikan-gawai-pada-fungsi-sejatinya",
+    "official_informatics_guide": "https://repositori.kemendikdasmen.go.id/33634/",
+    "guide_read": "Joint guidance actual lines681–705,738–754,315–342,838–860; proportionate age-adapted supervised technology, privacy, analog equivalents. National Informatics guide Fase D–F; local SD1 enrichment only.",
+    "limits": "Introductory devices, offline mockups and supervised classroom tasks; no exploit/intrusion, electrical handling or security evasion. Difficulty editorial not calibrated in external contest."
+  },
+  "difficulty_alignment": {
+    "status": "verified",
+    "ordering_sha256": "e7e4be1d0b979fc900b1e6128257a03f235c7536d9eb3f8d56fc0b36445b2ded",
+    "draft_tiers": "30 basic device/function recognition,30 compare information and purposes,40 combine requirements, resource constraints, limitations, and evidence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": true
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; remaining bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. 27 new source diagrams, 2 retained images.",
+    "No previous original or unrelated image files removed."
+  ]
+}

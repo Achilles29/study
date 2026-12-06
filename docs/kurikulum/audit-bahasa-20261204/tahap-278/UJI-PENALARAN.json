@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "b8d4a73dffe22b820f5a05a9443fe1ebd73c4593e0e5cffcb8036828200ffa33",
+  "scope": "Independent rereading and enumerations of 40 difficult movement motif items: timeline, state cards, sequences, constraints, evidence and abstract code transformations; no physical performance prescriptions.",
+  "records": [
+    {
+      "number": 61,
+      "id": 44362,
+      "key": "B",
+      "answer": "2",
+      "reason": "Kartu keluar U P/R; sesudah P hanya Q kembali U, sesudah R hanya S kembali U; dua urutan tertutup."
+    },
+    {
+      "number": 62,
+      "id": 44364,
+      "key": "C",
+      "answer": "U→V→W→X, 5 hitungan dari tiga penghubung",
+      "reason": "Jumlah 2+1+2=5; alternatif U-X, U-W-X, U-V-X masing-masing enam, tidak ada jalur lain."
+    },
+    {
+      "number": 63,
+      "id": 44366,
+      "key": "C",
+      "answer": "P–Q–T atau Q–R–S",
+      "reason": "PQT putaran 1-1+1=1 dan dua tukar; QRS -1+0+2=1 dan dua tukar, kumpulan lain gagal salah satu."
+    },
+    {
+      "number": 64,
+      "id": 44368,
+      "key": "C",
+      "answer": "A 3, B 4, total 11 hitungan",
+      "reason": "Dari ABA10 dikurangi AB7 didapat A3, B7-3=4, BAB=4+3+4=11."
+    },
+    {
+      "number": 65,
+      "id": 44370,
+      "key": "A",
+      "answer": "6 hitungan; kepala 3 hitungan",
+      "reason": "Akhir tangan6; kaki selesai5 menahan1, tangan0. Kepala menahan sisa2, selesai aktif4, mulai2 berarti3."
+    },
+    {
+      "number": 66,
+      "id": 44372,
+      "key": "B",
+      "answer": "19 hitungan",
+      "reason": "Enam motif bernilai4 total24, lima batas yang digabung semuanya A/C bernilai1, hasil19."
+    },
+    {
+      "number": 67,
+      "id": 44374,
+      "key": "B",
+      "answer": "Jika U, C lalu B; jika V, B; paling lama 4 hitungan.",
+      "reason": "Dari U biaya min(5,1+3)=4. Dari V min(3,2+5)=3. Maksimum kedua minimum tersebut empat."
+    },
+    {
+      "number": 68,
+      "id": 44376,
+      "key": "B",
+      "answer": "bandingkan urutan lama dan baru dengan jangkauan serta tempo lama sama, lalu catat sambungan yang bermasalah",
+      "reason": "Pembanding membutuhkan urutan saja berbeda; jangkauan/tempo lama dipertahankan, sehingga dua faktor lain tidak tercampur."
+    },
+    {
+      "number": 69,
+      "id": 44378,
+      "key": "D",
+      "answer": "X lalu Y: C–B–A–D; Y lalu X: D–C–B–A; letak D berbeda",
+      "reason": "Menambah awal D sebelum reverse membawanya ke akhir, jika reverse dahulu D baru ditambahkan di awal."
+    },
+    {
+      "number": 70,
+      "id": 44380,
+      "key": "A",
+      "answer": "tambah 1; tahan 3–4–3",
+      "reason": "Untuk jumlah9, ujung1,2,3 memberi tengah7,5,3 semuanya gagal. Jumlah10 memungkinkan ujung3 tengah4."
+    },
+    {
+      "number": 71,
+      "id": 44382,
+      "key": "C",
+      "answer": "8",
+      "reason": "Jumlah alternatif tepat dua atribut: tempo-level 1×2, tempo-arah 1×2, level-arah 2×2; total8."
+    },
+    {
+      "number": 72,
+      "id": 44384,
+      "key": "C",
+      "answer": "2",
+      "reason": "Memindah D setelah A dan B setelah E memberi ADCBEF; satu sisipan tidak dapat membalik relasi B terhadap tiga kartu dan C/D sekaligus."
+    },
+    {
+      "number": 73,
+      "id": 44386,
+      "key": "C",
+      "answer": "Semua berakhir depan; P/R pernah belakang; hanya R selalu ke kanan.",
+      "reason": "Representasi arah modulo4: P 1,2,1,0; Q 1,0,1,0; R 1,2,3,0. Hanya R semua K."
+    },
+    {
+      "number": 74,
+      "id": 44388,
+      "key": "B",
+      "answer": "L–L–G–T dan L–G–L–T",
+      "reason": "Total G3, awal L1 akhir T2 meninggalkan satu waktu1 di posisi tengah lainnya; urutan tengah LG atau GL."
+    },
+    {
+      "number": 75,
+      "id": 44390,
+      "key": "D",
+      "answer": "Q diundur 2 menjadi 4–8; R 3–6.",
+      "reason": "P[0,4], Q yang mulai lebih awal dari4 memiliki overlap. R kontigu yang menyentuh keduanya positif tanpa triple memaksa Q mulai4. Jadwal R3–6 sah."
+    },
+    {
+      "number": 76,
+      "id": 44392,
+      "key": "B",
+      "answer": "9 hitungan",
+      "reason": "Akhir kiri pada kelipatan3, kanan pada 5,9,13,...; pertemuan positif pertama setelah siklus kanan adalah9."
+    },
+    {
+      "number": 77,
+      "id": 44394,
+      "key": "C",
+      "answer": "masing-masing 3 hitungan; total 6",
+      "reason": "Foto mungkin pada awal atau akhir pose tahan3, sehingga salah satu sisi perlu tiga penuh. Karena kedua klip sama, masing-masing minimal3."
+    },
+    {
+      "number": 78,
+      "id": 44396,
+      "key": "D",
+      "answer": "3",
+      "reason": "Lima B berdurasi15; perlu dua A. Posisi terakhir A, posisi keempat tidak boleh A, pilihan A lain hanya1,2,3."
+    },
+    {
+      "number": 79,
+      "id": 44398,
+      "key": "A",
+      "answer": "posisi 3",
+      "reason": "Kolom ketiga P,Q,R =A,C,B semuanya berbeda; tiga kolom lainnya memiliki persamaan minimal dua."
+    },
+    {
+      "number": 80,
+      "id": 44400,
+      "key": "C",
+      "answer": "Tidak; pembalikan urutan mempertahankan banyak gerak kanan/kiri, jadi ada perubahan isi arah yang belum disebut",
+      "reason": "Reverse pada urutan kartu merupakan permutasi, tidak mengganti isi; perubahan hitungan arah menunjukkan operasi lain."
+    },
+    {
+      "number": 81,
+      "id": 44402,
+      "key": "A",
+      "answer": "2",
+      "reason": "Dua blok QR wajib dan dua P, awal P akhir QR, dua blok tengah dapat dipertukarkan, dua susunan."
+    },
+    {
+      "number": 82,
+      "id": 44404,
+      "key": "B",
+      "answer": "4",
+      "reason": "Enumerasi panjang 2..4 jumlah8, batas setelah posisi4 dilarang; empat dari enam pembagian lolos."
+    },
+    {
+      "number": 83,
+      "id": 44406,
+      "key": "D",
+      "answer": "3 pilihan",
+      "reason": "Kembali kode awal setelah pertukaran genap berarti tepat dua dari tiga posisi rendah, kombinasi tiga pilih dua=3."
+    },
+    {
+      "number": 84,
+      "id": 44408,
+      "key": "C",
+      "answer": "3 foto jika dipilih sejak awal; paling banyak 2 jika boleh menyesuaikan",
+      "reason": "Dua ambang tetap memberi paling banyak tiga hasil monoton; tiga ambang membedakan empat. Ambang2 membagi 1/2 lawan3/4, uji berikutnya membedakan pasangan."
+    },
+    {
+      "number": 85,
+      "id": 44410,
+      "key": "B",
+      "answer": "Tidak; banyak penanda yang berbeda dari awal selalu 0 atau 2",
+      "reason": "Jumlah bit berbeda modulo2 invariant bila tepat dua bit dibalik, target tiga ganjil dari nol genap mustahil."
+    },
+    {
+      "number": 86,
+      "id": 44412,
+      "key": "C",
+      "answer": "4 kartu; 8 hitungan",
+      "reason": "Urutan C-E-A-D memenuhi sambungan dan waktu8; semua lima bernilai9, empat sah lain A-D-E-C juga8."
+    },
+    {
+      "number": 87,
+      "id": 44414,
+      "key": "C",
+      "answer": "(1, 3) dan (2, 2)",
+      "reason": "Total mengharuskan x+y=4. Jumlah kumulatif pada 1,3 dan2,2 mencapai 4,8,12; pada3,1 melewati4."
+    },
+    {
+      "number": 88,
+      "id": 44416,
+      "key": "B",
+      "answer": "urutan pose dapat sama, tetapi pembagian unit motif serta letak penghubung yang diperlukan belum tentu sama",
+      "reason": "Kurung yang berbeda membatasi grup di posisi berbeda; concatenation sama ABAC, tidak memberi durasi atau sambungan."
+    },
+    {
+      "number": 89,
+      "id": 44418,
+      "key": "D",
+      "answer": "P lalu Q atau Q lalu R; letak batas unit sesudah pose 2 atau 3 membedakan",
+      "reason": "Dekomposisi ABABA = AB+ABA atau ABA+BA; batas panjang dua atau tiga membedakan dua penggunaan unit."
+    },
+    {
+      "number": 90,
+      "id": 44420,
+      "key": "A",
+      "answer": "A–B–C–D–E dan A–D–C–B–E",
+      "reason": "Biaya dasar10, batas11. Dua permutasi tersebut tidak menggunakan pasangan tambahan terlarang, empat lainnya biaya≥12."
+    },
+    {
+      "number": 91,
+      "id": 44422,
+      "key": "A",
+      "answer": "9 kejadian; D dua kali dan E dua kali",
+      "reason": "Gabungan indeks kejadian 1..9, D pada4/7 E pada5/8; salinan di waktu sama dihitung satu."
+    },
+    {
+      "number": 92,
+      "id": 44424,
+      "key": "C",
+      "answer": "banyak pengulangan dua saluran tercatat, tetapi belum dapat menetapkan waktu selesai bersama atau lama motif",
+      "reason": "Jumlah unit tidak menunjukkan lama unit atau awal; duration gabungan membutuhkan kedua parameter, tidak cukup hitungan pengulangan."
+    },
+    {
+      "number": 93,
+      "id": 44426,
+      "key": "D",
+      "answer": "Nia kiri, Oki kanan",
+      "reason": "Setelah rotasi, Nia hadap selatan sisi kirinya timur, Oki hadap utara sisi kanannya timur."
+    },
+    {
+      "number": 94,
+      "id": 44428,
+      "key": "B",
+      "answer": "W→V, di antara J dan K",
+      "reason": "J X→W dan K V→U sudah ada; urutan keadaan wajib X W V U sehingga W→V satu-satunya sambungan hilang."
+    },
+    {
+      "number": 95,
+      "id": 44430,
+      "key": "A",
+      "answer": "Y lalu X; 2 hitungan",
+      "reason": "Dari kedua keadaan, Y menghasilkan bawah lalu X atas. X sendiri menghasilkan dua hasil berbeda, Y sendiri bawah."
+    },
+    {
+      "number": 96,
+      "id": 44432,
+      "key": "D",
+      "answer": "A–B–A–A–B; 7 hitungan tahan",
+      "reason": "Transformasi simultan A→AB, AB→ABA, ABA→ABAAB. Waktu tahan dari gambar 3×1+2×2=7."
+    },
+    {
+      "number": 97,
+      "id": 44434,
+      "key": "D",
+      "answer": "X mengganti isi pada setiap posisi dan Y memindahkan posisi; gerak yang dipindahkan tetap mendapat pertukaran isi yang sama",
+      "reason": "Setiap elemen awal posisi i berakhir n+1−i dengan isi ditukar pada kedua urutan, jadi hasil identik."
+    },
+    {
+      "number": 98,
+      "id": 44436,
+      "key": "D",
+      "answer": "A–B–B–B",
+      "reason": "Dua himpunan catatan radius satu beririsan bila jarak Hamming ≤2; jarak3 memisahkan dan merupakan minimum."
+    },
+    {
+      "number": 99,
+      "id": 44438,
+      "key": "B",
+      "answer": "P dan Q; terlama 12 hitungan",
+      "reason": "S butuh dua perubahan sehingga tak dapat dipasangkan. P/Q memberi12 dan12; P/R 14/10, Q/R 10/14, terburuk14."
+    },
+    {
+      "number": 100,
+      "id": 44440,
+      "key": "A",
+      "answer": "1–2–2–3",
+      "reason": "Karena dua tengah sama, total ujung genap. Ujung menaik dalam 1..3 hanya pasangan1,3 berjumlah genap; tengah masing-masing2."
+    }
+  ]
+}

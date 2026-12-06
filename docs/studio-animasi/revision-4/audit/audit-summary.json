@@ -1,0 +1,240 @@
+{
+  "scope": "Read-only current production visual audit. Only this audit folder was written; owned Chrome closed.",
+  "evidenceLimits": "Images/contact sheets were actually visually inspected. Live page transport and AudioContext clocks were exercised and recorded through a full episode, but no continuous video perception or auditory listening is claimed. Root-position interpolation is supported by captured runtime coordinates and source inspection.",
+  "verified": {
+    "url": "https://www.projectpintar.com/studio/",
+    "episodeSeconds": 31.21,
+    "actualPlayControlCompleted": true,
+    "actualPauseTimeStable": 1.694800000000003,
+    "pageErrors": 0,
+    "exportVideo": "480x854 H.264 30 fps, 937 frames, 31.233333 seconds",
+    "exportAudio": "AAC 48000 Hz, 31.210000 seconds",
+    "fullExportDecodeExitCode": 0
+  },
+  "prioritizedIssues": [
+    {
+      "priority": 1,
+      "issue": "Teaching composition loses expressions and the stable trio",
+      "times": "9.50–21.07; captured 10.30,15.80,19.90",
+      "ratios": "9:16 strongest; 1:1/16:9 have crowding and board competition",
+      "observed": "Portrait speaking humans are visually about one-fifth frame height. Large sky gap separates formula from board. Nara absent from teaching intro; Pijar absent from following steps. Board lower half becomes empty; in landscape the formula overlaps board title.",
+      "runtimeEvidence": "Portrait10.30: Nara focus x1.231. Portrait15.80: Pijar focus x1.201.",
+      "fix": "Keep Bima left/Nara right/Pijar hovering in a stable triangle. Make demonstration occupy central upper region; tighten shot, preserve a readable coin grid, avoid crowd behind faces."
+    },
+    {
+      "priority": 2,
+      "issue": "Repositioning produces sliding and offscreen speaker handoff",
+      "times": "8.82–9.50 and21.11–21.82",
+      "ratios": "9:16 clearest; same staging logic all ratios",
+      "observed": "At21.40 caption names Pijar while visible frame still shows humans and Pijar focus lies beyond right edge. Transition samples reveal large root displacement rather than static stage blocking.",
+      "runtimeEvidence": "Nara x1.65 at8.78→4.01695 at9.12→7 at9.50. Pijar x7 at21.07→4.0632 at21.40→0 at21.82. Bima z4.7→3.1896→1.1 through same latter transition.",
+      "fix": "Keep roots fixed throughout story; use clean camera cuts or short camera-only reframes. Start voice after speaker is visibly settled; use body/face reactions instead of moving standing characters across stage."
+    },
+    {
+      "priority": 3,
+      "issue": "Close shot partner is sliced by frame edge",
+      "times": "2.20,6.60,23.00",
+      "ratios": "1:1 and16:9 at2.20/6.60; 9:16 at23.00",
+      "observed": "Speaker centered but partner half-face/body remains at edge; Pijar closeup leaves a Bima sliver. No actual Bima/Nara left-right reversal observed.",
+      "runtimeEvidence": "Square/landscape Nara face focus x1.027 at2.20; Bima x−0.025 at6.60. Portrait23.00 Bima x−0.128.",
+      "fix": "Frame deliberate two/three shots, or remove partner fully in clean closeup. Never leave a half head. Keep Bima screen-left and Nara screen-right."
+    },
+    {
+      "priority": 4,
+      "issue": "Closing wide wastes sky and makes cast/CTA too small",
+      "times": "29.40, closing shot27.98–31.21",
+      "ratios": "All, strongest9:16 then1:1",
+      "observed": "Portrait human figures visually about10–12% frame height; upper sky consumes roughly40% of frame. URL sits small on bright stage.",
+      "fix": "Use closer trio hold for final line; reserve a clean URL line above subtitle rather than shrinking all seven to fit. Other mascots can remain elsewhere in studio exploration."
+    },
+    {
+      "priority": 5,
+      "issue": "Square captions are too small; baseline safe areas need ratio-specific typography",
+      "times": "2.20,6.60,15.80,29.40",
+      "ratios": "1:1 strongest;16:9 adequate in source but small on compact preview",
+      "observed": "Square subtitle is visibly tiny despite wide empty card; safe separation is present and no subtitle clipping was seen in sampled images. Portrait subtitle card has about12% bottom margin; landscape5.5%.",
+      "codeCalculation": "At540x540 fontSize=21*min(540/1280,540/720)=8.859px; portrait540x960 fontSize=.037*540=19.98px. Square viewed at360px would reduce subtitle to about5.9px.",
+      "fix": "Base typography on readable target pixel size per ratio, allow two lines, and keep action outside caption area. Preserve bottom margins rather than filling them with characters."
+    }
+  ],
+  "framingTargets": {
+    "units": "Normalized screen coordinates: x0 left, y0 top; art-direction targets, not validated camera solutions.",
+    "conversation": {
+      "portrait": {
+        "BimaHead": [
+          0.26,
+          0.48
+        ],
+        "NaraHead": [
+          0.74,
+          0.48
+        ],
+        "PijarHead": [
+          0.5,
+          0.28
+        ],
+        "humanVisibleHeight": ".40–.48H",
+        "subtitleRect": [
+          0.07,
+          0.79,
+          0.86,
+          0.1
+        ]
+      },
+      "square": {
+        "BimaHead": [
+          0.27,
+          0.43
+        ],
+        "NaraHead": [
+          0.73,
+          0.43
+        ],
+        "PijarHead": [
+          0.5,
+          0.25
+        ],
+        "humanVisibleHeight": ".48–.56H",
+        "subtitleRect": [
+          0.07,
+          0.82,
+          0.86,
+          0.11
+        ]
+      },
+      "landscape": {
+        "BimaHead": [
+          0.3,
+          0.41
+        ],
+        "NaraHead": [
+          0.7,
+          0.41
+        ],
+        "PijarHead": [
+          0.5,
+          0.3
+        ],
+        "humanVisibleHeight": ".58–.66H",
+        "subtitleRect": [
+          0.12,
+          0.82,
+          0.76,
+          0.11
+        ]
+      }
+    },
+    "teaching": {
+      "portrait": {
+        "BimaHead": [
+          0.23,
+          0.61
+        ],
+        "NaraHead": [
+          0.77,
+          0.61
+        ],
+        "PijarHead": [
+          0.5,
+          0.53
+        ],
+        "demoRect": [
+          0.16,
+          0.22,
+          0.68,
+          0.28
+        ],
+        "formulaRect": [
+          0.07,
+          0.11,
+          0.86,
+          0.07
+        ],
+        "subtitleRect": [
+          0.07,
+          0.79,
+          0.86,
+          0.1
+        ]
+      },
+      "square": {
+        "BimaHead": [
+          0.23,
+          0.57
+        ],
+        "NaraHead": [
+          0.77,
+          0.57
+        ],
+        "PijarHead": [
+          0.5,
+          0.46
+        ],
+        "demoRect": [
+          0.23,
+          0.22,
+          0.54,
+          0.31
+        ],
+        "formulaRect": [
+          0.07,
+          0.1,
+          0.86,
+          0.08
+        ],
+        "subtitleRect": [
+          0.07,
+          0.82,
+          0.86,
+          0.11
+        ]
+      },
+      "landscape": {
+        "BimaHead": [
+          0.22,
+          0.54
+        ],
+        "NaraHead": [
+          0.78,
+          0.54
+        ],
+        "PijarHead": [
+          0.5,
+          0.58
+        ],
+        "demoRect": [
+          0.32,
+          0.23,
+          0.36,
+          0.42
+        ],
+        "formulaRect": [
+          0.18,
+          0.1,
+          0.64,
+          0.08
+        ],
+        "subtitleRect": [
+          0.12,
+          0.82,
+          0.76,
+          0.11
+        ]
+      }
+    },
+    "continuity": "Keep roots Bima x<0, Nara x>0, Pijar near0 with elevated hover y; camera remains same side of conversation axis. No new decorative assets. Adjust scale/distance/lens per ratio to meet screen targets; do not move roots when speaker changes.",
+    "note": "Target rectangles may need visual iteration for occlusion with existing body dimensions; do not treat them as guaranteed conflict-free coordinates."
+  },
+  "evidenceFiles": [
+    "live-audit.json",
+    "page-initial.png",
+    "page-playback-end.png",
+    "portrait-contact.png",
+    "square-contact.png",
+    "landscape-contact.png",
+    "transition-contact.png",
+    "export-contact.png",
+    "export-metadata.json",
+    "export-decode.json"
+  ]
+}

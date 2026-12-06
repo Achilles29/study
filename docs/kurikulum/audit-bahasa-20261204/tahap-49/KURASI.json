@@ -1,0 +1,144 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "7d4f8bc91e52b450292061e8ddbb69c793f2e5cc348b1a65640aa7d89d2172ef",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "Original repeated 12 references to same generic card not tied to depicted objects. Old3/5/8/44 asks number but choices are names, old15 pizza sector can have curved edge, old60 ambiguous rotation, old70 hidden fold obscures edges, old82 removing one edge does not produce closed triangle, old88 bottom not established, old84 off by one on repeated triangle. Rewritten visual observation, line kinds, open and closed contours, actual shapes, direction, composition, pattern, design constraints, creative process and descriptive feedback. No copied art.",
+  "selected_post_reading_corrections_draft_numbers": {
+    "10": "Read original triangle and circle; compare corners.",
+    "20": "Actual R connected zigzag.",
+    "24": "P circle.",
+    "26": "Q frame top open.",
+    "28": "Label2 round window.",
+    "30": "P and R triangles oriented up/down.",
+    "41": "Body explicitly horizontal rectangle with four right angles.",
+    "47": "Q only vertical left edge, no exact size claim.",
+    "50": "Actual pattern S-C-T-S-?-T.",
+    "54": "Actual P right tail.",
+    "56": "Square diagonal gives two triangles.",
+    "59": "Explicit straight orientations.",
+    "66": "Noncollinear rays stated, closing edge.",
+    "69": "Object observation from differing directions.",
+    "73": "Actual Q one sharp bend.",
+    "82": "Four shapes from specified counts.",
+    "86": "S only exact repeat and circle at2,5.",
+    "88": "Top closes all three specified existing edges.",
+    "94": "Descriptive order explicit.",
+    "98": "P round head, Q triangle, both square body vertical legs.",
+    "100": "Closed pond and open fence."
+  },
+  "images": {
+    "source_image_references": 12,
+    "kept_numbers": [
+      10
+    ],
+    "new_numbers": [
+      1,
+      4,
+      16,
+      20,
+      24,
+      26,
+      30,
+      47,
+      50,
+      54,
+      73
+    ],
+    "new_source_count": 11,
+    "media_design_sha256": "43107e7c73860048dc2ae091cf4fbcb95c411cfd7268fb6eb646a8bd6ae14d0d",
+    "media_source_sha256": "e43c34b6f91a0937eba0ccb8d237a0ee3c475d217e4330c18c2e51aba422ded2",
+    "media_native_sha256": "c83d24efbe72f38a1c62d1224e27b0c80218fc4b99c553b31fce668578b66ef5",
+    "visual_review": "Original 900x500 card opened (red straight, blue curve, green triangle, orange circle). Source and native original pixel equality checked on all 12 IDs. Original kept on #10; 11 distinct locally drawn diagrams attach at difficulty-matched IDs (some formerly had no image). Both contact sheets opened and compared against draft question, answer and explanation: #20 R,24 P,26 Q,28 circle,30 P/R,47 Q,50 circle,54 P right,73 Q,86 S,98 P and Q triangle head. All source/native new pixel matches. No existing file removed.",
+    "cards": {
+      "1": {
+        "file": "revisi-garis-bentuk-073.png",
+        "description": "P straight; Q one sharp bend; R smooth arch; S three sharp bends. All join A to B",
+        "answer": "Q",
+        "authored_number": 73
+      },
+      "4": {
+        "file": "revisi-garis-bentuk-086.png",
+        "description": "P TCSTSC; Q CTSCTS; R TCSTCT; S TCSTCS. T triangle C circle S square",
+        "answer": "S",
+        "authored_number": 86
+      },
+      "16": {
+        "file": "revisi-garis-bentuk-098.png",
+        "description": "P circular head square body two separated vertical legs; Q same body legs but triangular head",
+        "answer": "P sesuai; Q memakai kepala segitiga.",
+        "authored_number": 98
+      },
+      "20": {
+        "file": "revisi-garis-bentuk-020.png",
+        "description": "P horizontal straight; Q smooth open arch; R continuous angular zigzag; S dashed",
+        "answer": "R",
+        "authored_number": 20
+      },
+      "24": {
+        "file": "revisi-garis-bentuk-024.png",
+        "description": "P circle; Q rectangle; R diamond; S triangle",
+        "answer": "P",
+        "authored_number": 24
+      },
+      "26": {
+        "file": "revisi-garis-bentuk-054.png",
+        "description": "P fish oval body tail right, Q tail left",
+        "answer": "P, di kanan badan",
+        "authored_number": 54
+      },
+      "30": {
+        "file": "revisi-garis-bentuk-030.png",
+        "description": "P upright triangle; Q square; R inverted triangle; S rectangle",
+        "answer": "P dan R",
+        "authored_number": 30
+      },
+      "47": {
+        "file": "revisi-garis-bentuk-047.png",
+        "description": "Boat with marked vertical mast; only Q has vertical edge at left",
+        "answer": "Q",
+        "authored_number": 47
+      },
+      "50": {
+        "file": "revisi-garis-bentuk-050.png",
+        "description": "S-C-T-S-?-T (S square, C circle, T triangle)",
+        "answer": "Lingkaran",
+        "authored_number": 50
+      },
+      "54": {
+        "file": "revisi-garis-bentuk-026.png",
+        "description": "P closed rectangular perimeter; Q top missing",
+        "answer": "Q",
+        "authored_number": 26
+      },
+      "73": {
+        "file": "revisi-garis-bentuk-028.png",
+        "description": "1 roof triangle; 2 round window; 3 rectangular door",
+        "answer": "Lingkaran",
+        "authored_number": 28
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-rupa.md",
+    "teacher_guide": "https://repositori.kemendikdasmen.go.id/35940/1/Seni_Rupa_BG_KLS_I_Rev.pdf",
+    "guide_read": "Printed Fase A CP and teacher guide text lines2108–2162,2198–2270,2950–3007: exploration of line, shape and color from experience, reflection, flexible phase ATP, lines and object tracing. Local class1 grouping and cited CP 2025.",
+    "limits": "Original geometric diagrams, no copied artwork. Multiple choice can test observation and planning but does not replace actual artistic practice or subjective evaluation. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "difficulty_alignment": {
+    "status": "verified",
+    "ordering_sha256": "af3b881ab065c85ae4ce7fbd2c0d3b046b2766b7eda6ff8c6da15fa164f8f1d6",
+    "draft_tiers": "30 recognition,30 intermediate,40 reasoning; #10 medium and #47 easy swapped before assignment",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": true
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. Eleven new images replace repeated references, one original reference retained.",
+    "No original or unrelated image files removed."
+  ]
+}

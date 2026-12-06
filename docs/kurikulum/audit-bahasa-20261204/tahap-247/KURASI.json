@@ -1,0 +1,63 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "d366336a75afcaf4922f2c6b767db94d751792bf7e58d92af6c9a445e7d4c033",
+  "questions_read": 100,
+  "questions_reauthored": 72,
+  "questions_retained": 28,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "590950457fa734e0999636dd581658664919ed68bdb3ffc7d9e2a8c15ab15361",
+  "findings": "All100 originals and final items individually read. 72 revised,28 retained. Title, legend, symbols, orientation, scale, relative positions, diagrams, version consistency and evidence; concrete educational landscapes/abstract paper boards rather than school entrance/access/circumvention/location details. Critical anomaly original #61: when north points left, east is UP on paper, west DOWN; old keyed below=east was wrong. Rewritten question/key gives west and independently verified rotation. #62/63/69/70/71/77/78/79/83/86/90/91/93/94/96/98 use sets, component constraints, permutations and finite data; #64/66/67/68/72/73/74/75/80/84/85/88/92/95/97/99/100 abstract coordinates/rotations/maths. 21 diagrams, #64 and #74 v2 improve legend and compass label clearance; original candidate files and staging manifests preserved. No aliases.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      2,
+      8,
+      18,
+      31,
+      34,
+      40,
+      42,
+      52,
+      61,
+      62,
+      64,
+      66,
+      69,
+      74,
+      76,
+      80,
+      83,
+      85,
+      88,
+      99,
+      100
+    ],
+    "new_source_count": 21,
+    "retained_media_sha256": "5bf38718f2fe17e3b281ca7e80cdf9f8d83ab719257013a36c66be5593d9ff4c",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "70a95fc6fadbb285bf1e026b25acc808e0dd746ff62405bde9bd8ceb767199a6",
+    "media_native_sha256": "b7b272de158ae7eb656efa7bec83261b8c0ab91d7a195554b430e273116a16ff",
+    "media_design_sha256": "ee5051c57d31bc159f3b7501aba74b5e7f47b85c5674baf0e15f4e96a59bc758",
+    "visual_review": "21 original compass, symbol, grid, scale, legend and number line diagrams visually read against text and keys; v2 of #64 and #74 selected, first files preserved; native pixels identical.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/ipas.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33599/1/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Original RESEARCH and official 2025 Fase B guide lines859–910: map concepts, map symbols, colours, four directions and geographical position, scale and data, example sequence class IV lines2140–2146; local gradeIII semester2 unit7 foundational concepts, not a fixed national chapter. Original Atlas Junior BIG and Kemendikdasmen components references."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct map components and directions,30 symbolic context/relative position,40 orientations, model grids, numerical scales, sets, permutation and evidence constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs,0 extra source rows.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

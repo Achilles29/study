@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: independent set and truth enumeration, paper evidence bounds and counterexamples",
+  "plan_sha256": "9e207cfc6d42b7ca98b85a37bf109736ea3c326d61e290f984f23c35be2d8e05",
+  "checks": [
+    {
+      "number": 61,
+      "id": 62362,
+      "key": "C",
+      "answer": "3",
+      "reason": "Minimum overlap9−6=3, feasible with 3 both,2 leaf-only,1 frame-only."
+    },
+    {
+      "number": 62,
+      "id": 62364,
+      "key": "D",
+      "answer": "2",
+      "reason": "Union8 guaranteed, intersection2."
+    },
+    {
+      "number": 63,
+      "id": 62366,
+      "key": "A",
+      "answer": "2",
+      "reason": "Union6, complement2."
+    },
+    {
+      "number": 64,
+      "id": 62368,
+      "key": "A",
+      "answer": "paling sedikit 1 kartu",
+      "reason": "[1, 2, 3]"
+    },
+    {
+      "number": 65,
+      "id": 62370,
+      "key": "D",
+      "answer": "3 dan 6",
+      "reason": "[3, 6]"
+    },
+    {
+      "number": 66,
+      "id": 62372,
+      "key": "C",
+      "answer": "1 atau 5",
+      "reason": "[1, 5]"
+    },
+    {
+      "number": 67,
+      "id": 62374,
+      "key": "C",
+      "answer": "3",
+      "reason": "Worst case all remaining red; three paper attributes must be recorded to confirm all8."
+    },
+    {
+      "number": 68,
+      "id": 62376,
+      "key": "A",
+      "answer": "2",
+      "reason": "After one additional attribute, either outcome still possible for last; two needed."
+    },
+    {
+      "number": 69,
+      "id": 62378,
+      "key": "C",
+      "answer": "P dan S",
+      "reason": "Pure printed color⇒shape implication; P and S could violate, Q and R cannot."
+    },
+    {
+      "number": 70,
+      "id": 62380,
+      "key": "C",
+      "answer": "Kartu B juga berada di P.",
+      "reason": "Subset P⊆Q, B in Q not necessarily P."
+    },
+    {
+      "number": 71,
+      "id": 62382,
+      "key": "C",
+      "answer": "Klaim pertama benar; klaim kedua keliru.",
+      "reason": "Visible subset all red; original set includes two blues."
+    },
+    {
+      "number": 72,
+      "id": 62384,
+      "key": "B",
+      "answer": "Kartu 2 dan 6",
+      "reason": "Both red circles violate target; remove both necessary and sufficient."
+    },
+    {
+      "number": 73,
+      "id": 62386,
+      "key": "B",
+      "answer": "3",
+      "reason": "If no more yes, need all remaining3 to rule out sixth yes; a yes may stop earlier."
+    },
+    {
+      "number": 74,
+      "id": 62388,
+      "key": "C",
+      "answer": "4",
+      "reason": "Three lists have seven entries but four unique labels."
+    },
+    {
+      "number": 75,
+      "id": 62390,
+      "key": "C",
+      "answer": "P tiga merah; Q dua merah dan dua biru.",
+      "reason": "Old3 red; new2 red2 blue."
+    },
+    {
+      "number": 76,
+      "id": 62392,
+      "key": "A",
+      "answer": "1 dan 2, jumlah 3",
+      "reason": "Both distinct allowed numbers, sum3 violates ≥5."
+    },
+    {
+      "number": 77,
+      "id": 62394,
+      "key": "B",
+      "answer": "1+5=6 dan 1+2=3",
+      "reason": "Both pairs distinct, within domain, one true one false."
+    },
+    {
+      "number": 78,
+      "id": 62396,
+      "key": "A",
+      "answer": "dua benda baru ditambahkan pada kumpulan awal tanpa mengambil yang lama",
+      "reason": "General argument: adding two new items increases count for any nonnegative count."
+    },
+    {
+      "number": 79,
+      "id": 62398,
+      "key": "C",
+      "answer": "P benar, Q keliru.",
+      "reason": "At-least3 true for4; exactly3 false."
+    },
+    {
+      "number": 80,
+      "id": 62400,
+      "key": "A",
+      "answer": "Setiap panel memiliki sedikitnya satu gambar.",
+      "reason": "Two panels zero; other listed statements supported."
+    },
+    {
+      "number": 81,
+      "id": 62402,
+      "key": "D",
+      "answer": "Mungkin, tetapi belum dapat dipastikan.",
+      "reason": "No shape data to constrain framed cards; all stars possible, not guaranteed."
+    },
+    {
+      "number": 82,
+      "id": 62404,
+      "key": "A",
+      "answer": "Tanpa irisan, dua kelompok membutuhkan 12 kartu berbeda, lebih dari 10.",
+      "reason": "Disjoint lists would require12 distinct; total10."
+    },
+    {
+      "number": 83,
+      "id": 62406,
+      "key": "B",
+      "answer": "5",
+      "reason": "[5]"
+    },
+    {
+      "number": 84,
+      "id": 62408,
+      "key": "A",
+      "answer": "salah; 4 belum lebih dari setengah 9",
+      "reason": "Plurality4, strict majority requires at least5."
+    },
+    {
+      "number": 85,
+      "id": 62410,
+      "key": "A",
+      "answer": "P dan Q sama-sama jumlah suara tertinggi",
+      "reason": "Shared highest tally3; no tiebreaker given."
+    },
+    {
+      "number": 86,
+      "id": 62412,
+      "key": "A",
+      "answer": "0, 1, atau 2",
+      "reason": "[0, 1, 2]"
+    },
+    {
+      "number": 87,
+      "id": 62414,
+      "key": "D",
+      "answer": "Ada kartu bernomor 2 sudah benar; tepat satu belum pasti.",
+      "reason": "Known one2, last could1 or2; existence fixed, exact count not."
+    },
+    {
+      "number": 88,
+      "id": 62416,
+      "key": "A",
+      "answer": "Tidak, bagian tiga tidak mungkin dalam total dua.",
+      "reason": "Triangles subset of all shapes, impossible if min3 and total2."
+    },
+    {
+      "number": 89,
+      "id": 62418,
+      "key": "D",
+      "answer": "5",
+      "reason": "[2, 3, 4, 5]"
+    },
+    {
+      "number": 90,
+      "id": 62420,
+      "key": "B",
+      "answer": "1",
+      "reason": "Outside red∨even: total6−union5."
+    },
+    {
+      "number": 91,
+      "id": 62422,
+      "key": "D",
+      "answer": "Bukti tentang semua kartu halaman B juga.",
+      "reason": "Expanded universal claim includes previously unexamined page B."
+    },
+    {
+      "number": 92,
+      "id": 62424,
+      "key": "A",
+      "answer": "2, 5, 6",
+      "reason": "[2, 5, 6]"
+    },
+    {
+      "number": 93,
+      "id": 62426,
+      "key": "B",
+      "answer": "4",
+      "reason": "A,B,C,D each occurs twice across four lists."
+    },
+    {
+      "number": 94,
+      "id": 62428,
+      "key": "A",
+      "answer": "5 atau 6",
+      "reason": "Remove known red, insert known blue, unknown remaining one may add1."
+    },
+    {
+      "number": 95,
+      "id": 62430,
+      "key": "B",
+      "answer": "kartu itu biru",
+      "reason": "Red implies star; nonstar and colors exhaustive forces blue."
+    },
+    {
+      "number": 96,
+      "id": 62432,
+      "key": "D",
+      "answer": "bertentangan; tidak ada panjang yang memenuhi keduanya",
+      "reason": "Intervals ≥5 and <5 have empty intersection."
+    },
+    {
+      "number": 97,
+      "id": 62434,
+      "key": "D",
+      "answer": "bagian genap benar, tetapi klaim gabungan salah karena 8 tidak kurang dari 8",
+      "reason": "Conjunction fails second condition."
+    },
+    {
+      "number": 98,
+      "id": 62436,
+      "key": "B",
+      "answer": "3",
+      "reason": "Exact-one count3, excludes two shared."
+    },
+    {
+      "number": 99,
+      "id": 62438,
+      "key": "C",
+      "answer": "kartu merah bernomor 5 pada kumpulan yang dibahas",
+      "reason": "Red5 in antecedent and violates even."
+    },
+    {
+      "number": 100,
+      "id": 62440,
+      "key": "D",
+      "answer": "dua kelompok warna terpisah membutuhkan minimal 7 kartu",
+      "reason": "Exclusive colors lower bounds require ≥7, total6."
+    }
+  ]
+}

@@ -1,1151 +1,1153 @@
-# Soal dan pembahasan — 07-panjang-berat-dan-waktu
+# Panjang berat dan waktu — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Latihan ini melatih perbandingan panjang dan berat, satuan tidak baku, penaksiran, keseimbangan, urutan kegiatan dan durasi. Pembacaan jam bulat adalah pengayaan awal pada rancangan lokal. Gunakan alat konkret untuk melatih keterampilan mengukur.
 
+## 1. Mudah — ID 6808
 
 
-![Ilustrasi soal](gambar/ditinjau-001-1.png)
 
+![Gambar panjang dalam petak satuan](gambar/ditinjau-001-1.png)
 
-Benda mana yang lebih panjang pada gambar?
 
-A. sama panjang
-B. tidak bisa ditentukan
-C. pensil
-D. kapur
+Setiap petak berukuran sama. Benda manakah yang panjangnya menutupi lebih banyak petak?
 
-**Kunci: C.** Panjang pensil 2 satuan, kapur 1; maka pensil.
+- **A.** kapur
+- **B.** keduanya sama panjang
+- **C.** pensil
+- **D.** panjangnya tidak dapat dibandingkan
 
-## 2. Mudah
+**Kunci: C.** Pensil menutupi dua petak. Kapur menutupi satu petak, sehingga pensil lebih panjang.
 
-Pita diukur sepanjang 2 klip. Berapa satuan panjangnya?
+## 2. Mudah — ID 6810
 
-A. 4
-B. 2
-C. 1
-D. 3
+Nia ingin mengukur panjang buku dengan klip kertas. Bagaimana sebaiknya klip disusun?
 
-**Kunci: B.** Pita menempati 2 satuan klip.
+- **A.** ditumpuk di tengah buku
+- **B.** berjajar ujung ke ujung tanpa celah
+- **C.** disebar berjauhan di atas buku
+- **D.** disusun saling menutupi
 
-## 3. Mudah
+**Kunci: B.** Klip yang sama panjang perlu menutupi seluruh panjang buku secara berurutan tanpa celah atau tumpang tindih.
 
-Setelah waktu pagi, biasanya datang waktu ...
+## 3. Mudah — ID 6812
 
-A. siang
-B. subuh
-C. pagi
-D. sore
+Bela bangun tidur, mandi, sarapan, lalu berangkat sekolah. Kegiatan apa tepat sebelum berangkat sekolah?
 
-**Kunci: A.** Urutan sehari adalah subuh, pagi, siang, sore, lalu malam. Setelah pagi adalah siang.
+- **A.** sarapan
+- **B.** mandi
+- **C.** bangun tidur
+- **D.** pulang sekolah
 
-## 4. Mudah
+**Kunci: A.** Dalam urutan kegiatan Bela, sarapan dilakukan setelah mandi dan sebelum berangkat.
 
-Papan A sepanjang 2 balok satuan, papan B 3 balok. Mana lebih panjang?
+## 4. Mudah — ID 6814
 
-A. papan A
-B. sama panjang
-C. tidak diketahui
-D. papan B
+Dua pita yang lurus diletakkan dengan ujung kirinya sejajar. Ujung kanan pita kuning lebih jauh ke kanan daripada ujung pita ungu. Pita mana yang lebih panjang?
 
-**Kunci: D.** 3 lebih besar dari 2, jadi papan B lebih panjang.
+- **A.** pita ungu
+- **B.** sama panjang
+- **C.** tidak bisa ditentukan
+- **D.** pita kuning
 
-## 5. Mudah
+**Kunci: D.** Jika titik awal sama, pita yang mencapai lebih jauh mempunyai panjang lebih besar.
 
-Jam menunjukkan pukul 1 tepat. Satu jam kemudian pukul ...
+## 5. Mudah — ID 6816
 
-A. 3
-B. 4
-C. 2
-D. 1
+Satu permainan berlangsung selama satu lagu. Permainan lain berlangsung selama dua kali lagu yang sama. Mana yang lebih lama?
 
-**Kunci: C.** Tambah satu jam: 1+1=2.
+- **A.** permainan pertama
+- **B.** sama lama
+- **C.** permainan kedua
+- **D.** tidak dapat diketahui
 
-## 6. Mudah
+**Kunci: C.** Dua kali lagu yang sama membutuhkan waktu lebih lama daripada satu kali.
 
-Kantong A berisi 3 batu kecil yang sama. Kantong B berisi 2. Mana lebih berat?
+## 6. Mudah — ID 6818
 
-A. tidak cukup informasi
-B. kantong A
-C. kantong B
-D. sama berat
+Neraca dua piring menunjukkan piring berisi benda A turun, sedangkan piring berisi benda B naik. Kedua lengan neraca sama panjang dan piring kosongnya sama berat. Benda mana lebih berat?
 
-**Kunci: B.** Isinya sejenis dan 3>2, jadi A lebih berat.
+- **A.** benda B
+- **B.** benda A
+- **C.** keduanya sama berat
+- **D.** tidak dapat ditentukan
 
-## 7. Mudah
+**Kunci: B.** Pada neraca berlengan sama panjang, piring yang lebih berat turun.
 
+## 7. Mudah — ID 6820
 
 
-![Ilustrasi soal](gambar/ditinjau-007-1.png)
 
+![Gambar panjang dalam petak satuan](gambar/ditinjau-007-1.png)
 
-Benda mana yang lebih panjang pada gambar?
 
-A. pensil
-B. kapur
-C. sama panjang
-D. tidak bisa ditentukan
+Berapa petak satuan yang menunjukkan panjang kapur?
 
-**Kunci: A.** Panjang pensil 3 satuan, kapur 2; maka pensil.
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 4
 
-## 8. Mudah
+**Kunci: A.** Pada baris kapur terdapat dua petak biru yang sama besar.
 
-Pita diukur sepanjang 3 balok kecil. Berapa satuan panjangnya?
+## 8. Mudah — ID 6822
 
-A. 2
-B. 4
-C. 5
-D. 3
+Untuk membandingkan panjang dua meja, alat satuan tidak baku mana yang dapat digunakan secara adil oleh satu anak?
 
-**Kunci: D.** Pita menempati 3 satuan balok kecil.
+- **A.** satu jengkal kecil untuk satu meja dan jengkal besar untuk yang lain
+- **B.** batu berbeda ukuran untuk setiap meja
+- **C.** klip kecil untuk satu meja dan sedotan panjang untuk yang lain
+- **D.** batang kayu yang sama untuk kedua meja
 
-## 9. Mudah
+**Kunci: D.** Satuan yang sama panjang perlu digunakan pada kedua pengukuran agar hasil jumlahnya bisa dibandingkan.
 
-Setelah waktu siang, biasanya datang waktu ...
+## 9. Mudah — ID 6824
 
-A. pagi
-B. siang
-C. sore
-D. subuh
+Riko pergi sekolah pagi hari dan bermain di halaman sore hari. Waktu apa yang berada di antara pagi dan sore pada hari itu?
 
-**Kunci: C.** Urutan sehari adalah subuh, pagi, siang, sore, lalu malam. Setelah siang adalah sore.
+- **A.** pagi
+- **B.** sore
+- **C.** siang
+- **D.** malam
 
-## 10. Mudah
+**Kunci: C.** Pada hari yang sama, siang berada di antara pagi dan sore.
 
-Papan A sepanjang 3 balok satuan, papan B 4 balok. Mana lebih panjang?
+## 10. Mudah — ID 6826
 
-A. tidak diketahui
-B. papan B
-C. papan A
-D. sama panjang
+Tiga balok satuan sama berat menyeimbangkan sebuah buku pada neraca. Pensil hanya membutuhkan satu balok yang sama. Benda mana yang lebih berat?
 
-**Kunci: B.** 4 lebih besar dari 3, jadi papan B lebih panjang.
+- **A.** pensil
+- **B.** buku
+- **C.** sama berat
+- **D.** tidak diketahui
 
-## 11. Mudah
+**Kunci: B.** Buku setara tiga balok, sedangkan pensil satu. Karena setiap balok sama berat, buku lebih berat.
 
-Jam menunjukkan pukul 2 tepat. Satu jam kemudian pukul ...
+## 11. Mudah — ID 6828
 
-A. 3
-B. 2
-C. 4
-D. 5
+Sepanjang pinggir satu kartu pas diletakkan empat batang es krim yang sama panjang, tanpa celah. Panjang kartu itu dinyatakan sebagai ...
 
-**Kunci: A.** Tambah satu jam: 2+1=3.
+- **A.** 4 batang
+- **B.** 3 batang
+- **C.** 5 batang
+- **D.** 1 batang
 
-## 12. Mudah
+**Kunci: A.** Empat batang satuan menutupi panjang kartu dengan tepat.
 
-Kantong A berisi 4 batu kecil yang sama. Kantong B berisi 3. Mana lebih berat?
+## 12. Mudah — ID 6830
 
-A. kantong B
-B. sama berat
-C. tidak cukup informasi
-D. kantong A
+Dani mulai belajar saat jam menunjukkan pukul 7 pagi. Setelah satu jam, jam menunjukkan pukul berapa?
 
-**Kunci: D.** Isinya sejenis dan 4>3, jadi A lebih berat.
+- **A.** 6 pagi
+- **B.** 7 pagi
+- **C.** 9 pagi
+- **D.** 8 pagi
 
-## 13. Mudah
+**Kunci: D.** Satu jam sesudah pukul 7 pagi adalah pukul 8 pagi.
 
+## 13. Mudah — ID 6832
 
 
-![Ilustrasi soal](gambar/ditinjau-013-1.png)
 
+![Gambar panjang dalam petak satuan](gambar/ditinjau-013-1.png)
 
-Benda mana yang lebih panjang pada gambar?
 
-A. sama panjang
-B. tidak bisa ditentukan
-C. pensil
-D. kapur
+Jika panjang kapur ditambah satu petak satuan, apakah sama dengan panjang pensil?
 
-**Kunci: C.** Panjang pensil 4 satuan, kapur 3; maka pensil.
+- **A.** tidak, menjadi tiga petak
+- **B.** tidak, menjadi lima petak
+- **C.** ya, menjadi empat petak
+- **D.** ya, menjadi lima petak
 
-## 14. Mudah
+**Kunci: C.** Kapur sepanjang tiga petak, pensil empat. Tambah satu menjadi empat.
 
-Pita diukur sepanjang 4 jengkal. Berapa satuan panjangnya?
+## 14. Mudah — ID 6834
 
-A. 6
-B. 4
-C. 3
-D. 5
+Aldi mengukur tiga tali dengan batang yang sama. Tali merah 5 batang, putih 3, dan hijau 7. Tali mana paling pendek?
 
-**Kunci: B.** Pita menempati 4 satuan jengkal.
+- **A.** merah
+- **B.** putih
+- **C.** hijau
+- **D.** merah dan hijau
 
-## 15. Mudah
+**Kunci: B.** Jumlah batang terkecil adalah tiga, yaitu tali putih.
 
-Setelah waktu sore, biasanya datang waktu ...
+## 15. Mudah — ID 6836
 
-A. malam
-B. subuh
-C. pagi
-D. siang
+Ibu menggunakan satu lagu yang sama untuk mengatur lama dua tugas. Rani dan Sinta masing-masing menyapu selama satu lagu penuh. Apa yang diketahui tentang waktu mereka?
 
-**Kunci: A.** Urutan sehari adalah subuh, pagi, siang, sore, lalu malam. Setelah sore adalah malam.
+- **A.** sama lama
+- **B.** Rani lebih lama
+- **C.** Sinta lebih lama
+- **D.** keduanya belum bisa dibandingkan
 
-## 16. Mudah
+**Kunci: A.** Satu putaran lagu yang sama memakan waktu sama bagi kedua anak.
 
-Papan A sepanjang 4 balok satuan, papan B 5 balok. Mana lebih panjang?
+## 16. Mudah — ID 6838
 
-A. papan A
-B. sama panjang
-C. tidak diketahui
-D. papan B
+Empat keping logam identik menyeimbangkan satu kotak kosong. Berat kotak dinyatakan dengan satuan keping adalah ...
 
-**Kunci: D.** 5 lebih besar dari 4, jadi papan B lebih panjang.
+- **A.** 3 keping
+- **B.** 5 keping
+- **C.** 1 keping
+- **D.** 4 keping
 
-## 17. Mudah
+**Kunci: D.** Neraca seimbang ketika berat kotak sama dengan empat keping.
 
-Jam menunjukkan pukul 3 tepat. Satu jam kemudian pukul ...
+## 17. Mudah — ID 6840
 
-A. 5
-B. 6
-C. 4
-D. 3
+Hari Minggu, keluarga makan malam sebelum bermain satu permainan. Kegiatan mana yang dilakukan lebih dahulu?
 
-**Kunci: C.** Tambah satu jam: 3+1=4.
+- **A.** bermain permainan
+- **B.** keduanya bersamaan
+- **C.** makan malam
+- **D.** tidak ada yang lebih dahulu
 
-## 18. Mudah
+**Kunci: C.** Kata sebelum menjelaskan makan malam terjadi lebih dahulu.
 
-Kantong A berisi 5 batu kecil yang sama. Kantong B berisi 4. Mana lebih berat?
+## 18. Mudah — ID 6842
 
-A. tidak cukup informasi
-B. kantong A
-C. kantong B
-D. sama berat
+Dua kantong identik masing-masing diisi lima kelereng yang sama berat. Bagaimana berat kedua kantong berisi kelereng itu?
 
-**Kunci: B.** Isinya sejenis dan 5>4, jadi A lebih berat.
+- **A.** kantong pertama lebih berat
+- **B.** sama berat
+- **C.** kantong kedua lebih berat
+- **D.** tidak dapat dibandingkan
 
-## 19. Mudah
+**Kunci: B.** Kantong kosong identik dan jumlah kelerengnya sama, sehingga total beratnya juga sama.
 
+## 19. Mudah — ID 6844
 
 
-![Ilustrasi soal](gambar/ditinjau-019-1.png)
 
+![Gambar panjang dalam petak satuan](gambar/ditinjau-019-1.png)
 
-Benda mana yang lebih panjang pada gambar?
 
-A. pensil
-B. kapur
-C. sama panjang
-D. tidak bisa ditentukan
+Pilih pasangan ukuran yang sesuai gambar, berturut-turut untuk pensil dan kapur.
 
-**Kunci: A.** Panjang pensil 5 satuan, kapur 4; maka pensil.
+- **A.** 5 petak dan 4 petak
+- **B.** 4 petak dan 5 petak
+- **C.** 5 petak dan 3 petak
+- **D.** 6 petak dan 4 petak
 
-## 20. Mudah
+**Kunci: A.** Baris pensil terdiri dari lima petak merah, baris kapur empat petak biru.
 
-Pita diukur sepanjang 5 sedotan. Berapa satuan panjangnya?
+## 20. Mudah — ID 6846
 
-A. 4
-B. 6
-C. 7
-D. 5
+Sebuah batu kecil lebih berat daripada spons besar ketika ditimbang. Apa yang dapat disimpulkan?
 
-**Kunci: D.** Pita menempati 5 satuan sedotan.
+- **A.** spons lebih berat karena lebih besar
+- **B.** berat keduanya sama
+- **C.** ukuran pasti menentukan berat
+- **D.** batu lebih berat meski ukurannya lebih kecil
 
-## 21. Mudah
+**Kunci: D.** Hasil penimbangan menunjukkan benda kecil pun bisa lebih berat daripada benda lain yang berukuran besar.
 
-Setelah waktu malam, biasanya datang waktu ...
+## 21. Mudah — ID 6848
 
-A. siang
-B. sore
-C. subuh
-D. pagi
+Kegiatan mana berlangsung lebih singkat jika satu ketukan selalu memiliki lama sama: mengetuk 5 kali atau 9 kali tanpa jeda?
 
-**Kunci: C.** Urutan sehari adalah subuh, pagi, siang, sore, lalu malam. Setelah malam adalah subuh.
+- **A.** mengetuk 9 kali
+- **B.** sama lama
+- **C.** mengetuk 5 kali
+- **D.** tidak dapat dibandingkan
 
-## 22. Mudah
+**Kunci: C.** Lima ketukan memakai lebih sedikit satuan waktu daripada sembilan ketukan.
 
-Papan A sepanjang 5 balok satuan, papan B 6 balok. Mana lebih panjang?
+## 22. Mudah — ID 6850
 
-A. tidak diketahui
-B. papan B
-C. papan A
-D. sama panjang
+Dua menara dibangun dari kubus berukuran sama. Menara A terdiri dari satu susunan enam kubus ke atas, B empat kubus ke atas. Menara mana lebih tinggi?
 
-**Kunci: B.** 6 lebih besar dari 5, jadi papan B lebih panjang.
+- **A.** B
+- **B.** A
+- **C.** sama tinggi
+- **D.** tidak diketahui
 
-## 23. Mudah
+**Kunci: B.** Satu kubus mempunyai tinggi sama. Enam kubus bertumpuk lebih tinggi dari empat.
 
-Jam menunjukkan pukul 4 tepat. Satu jam kemudian pukul ...
+## 23. Mudah — ID 6852
 
-A. 5
-B. 4
-C. 6
-D. 7
+Kelas seni berlangsung dari pukul 8 hingga pukul 9 pagi. Berapa lama kelas itu?
 
-**Kunci: A.** Tambah satu jam: 4+1=5.
+- **A.** 1 jam
+- **B.** 2 jam
+- **C.** 8 jam
+- **D.** 9 jam
 
-## 24. Mudah
+**Kunci: A.** Dari pukul delapan ke pukul sembilan berlalu satu jam.
 
-Kantong A berisi 6 batu kecil yang sama. Kantong B berisi 5. Mana lebih berat?
+## 24. Mudah — ID 6854
 
-A. kantong B
-B. sama berat
-C. tidak cukup informasi
-D. kantong A
+Neraca berlengan sama panjang dengan dua piring identik seimbang ketika satu apel ada di kiri dan satu benda lain di kanan. Apa yang dapat disimpulkan tentang keduanya?
 
-**Kunci: D.** Isinya sejenis dan 6>5, jadi A lebih berat.
+- **A.** sama panjang
+- **B.** sama bentuk
+- **C.** sama ukuran
+- **D.** sama berat
 
-## 25. Mudah
+**Kunci: D.** Seimbang pada neraca menunjukkan berat kedua benda sama, bukan bentuk atau ukurannya.
 
+## 25. Mudah — ID 6856
 
 
-![Ilustrasi soal](gambar/ditinjau-025-1.png)
 
+![Gambar panjang dalam petak satuan](gambar/ditinjau-025-1.png)
 
-Benda mana yang lebih panjang pada gambar?
 
-A. sama panjang
-B. tidak bisa ditentukan
-C. pensil
-D. kapur
+Berapa potong dengan panjang seperti kapur yang diperlukan untuk menyamai panjang pensil jika disusun ujung ke ujung?
 
-**Kunci: C.** Panjang pensil 6 satuan, kapur 1; maka pensil.
+- **A.** 5
+- **B.** 1
+- **C.** 6
+- **D.** 7
 
-## 26. Mudah
+**Kunci: C.** Kapur sepanjang satu petak, pensil enam petak. Enam potong sepanjang kapur mencapai enam petak.
 
-Pita diukur sepanjang 6 klip. Berapa satuan panjangnya?
+## 26. Mudah — ID 6858
 
-A. 8
-B. 6
-C. 5
-D. 7
+Satu buku seberat 7 keping satuan. Buku lain seberat 9 keping. Semua keping memiliki berat yang sama. Buku yang mana lebih ringan?
 
-**Kunci: B.** Pita menempati 6 satuan klip.
+- **A.** buku kedua
+- **B.** buku pertama
+- **C.** sama berat
+- **D.** tidak dapat ditentukan
 
-## 27. Mudah
+**Kunci: B.** Tujuh keping lebih ringan daripada sembilan keping identik.
 
-Setelah waktu subuh, biasanya datang waktu ...
+## 27. Mudah — ID 6860
 
-A. pagi
-B. subuh
-C. siang
-D. sore
+Rani mengunjungi nenek pagi hari, bermain di rumah sore hari, kemudian tidur malam hari. Mana yang terjadi terakhir dari ketiga kegiatan tersebut?
 
-**Kunci: A.** Urutan sehari adalah subuh, pagi, siang, sore, lalu malam. Setelah subuh adalah pagi.
+- **A.** tidur
+- **B.** bermain
+- **C.** mengunjungi nenek
+- **D.** semuanya bersamaan
 
-## 28. Mudah
+**Kunci: A.** Malam mengikuti pagi dan sore pada hari yang sama.
 
-Papan A sepanjang 6 balok satuan, papan B 7 balok. Mana lebih panjang?
+## 28. Mudah — ID 6862
 
-A. papan A
-B. sama panjang
-C. tidak diketahui
-D. papan B
+Satu batang es krim berjajar dari ujung kotak pensil hingga sekitar tengahnya. Kira-kira berapa batang yang dibutuhkan untuk menutupi panjang kotak?
 
-**Kunci: D.** 7 lebih besar dari 6, jadi papan B lebih panjang.
+- **A.** 1 batang
+- **B.** 4 batang
+- **C.** 6 batang
+- **D.** 2 batang
 
-## 29. Mudah
+**Kunci: D.** Satu batang menutupi sekitar separuh panjang kotak sehingga dua batang kira-kira menutupi keseluruhannya.
 
-Jam menunjukkan pukul 5 tepat. Satu jam kemudian pukul ...
+## 29. Mudah — ID 6864
 
-A. 7
-B. 8
-C. 6
-D. 5
+Piring kiri sebuah neraca berisi empat kubus identik. Piring kanan berisi enam kubus identik, semuanya sama berat. Piring kosong sama berat dan lengan sama panjang. Bagian mana yang akan turun?
 
-**Kunci: C.** Tambah satu jam: 5+1=6.
+- **A.** kiri
+- **B.** keduanya tetap sama tinggi
+- **C.** kanan
+- **D.** tidak diketahui
 
-## 30. Mudah
+**Kunci: C.** Enam kubus lebih berat daripada empat.
 
-Kantong A berisi 7 batu kecil yang sama. Kantong B berisi 6. Mana lebih berat?
+## 30. Mudah — ID 6866
 
-A. tidak cukup informasi
-B. kantong A
-C. kantong B
-D. sama berat
+Kegiatan pagi dilakukan sebelum siang. Jika tugas A dilakukan siang dan B pagi pada hari yang sama, mana yang lebih dahulu?
 
-**Kunci: B.** Isinya sejenis dan 7>6, jadi A lebih berat.
+- **A.** A
+- **B.** B
+- **C.** bersamaan
+- **D.** tidak dapat diketahui
 
-## 31. Sedang
+**Kunci: B.** Pagi datang lebih dahulu daripada siang.
 
+## 31. Sedang — ID 6868
 
 
-![Ilustrasi soal](gambar/ditinjau-031-1.png)
 
+![Gambar panjang dalam petak satuan](gambar/ditinjau-031-1.png)
 
-Berapa satuan lebih panjang papan merah daripada biru?
 
-A. 2
-B. 1
-C. 3
-D. 4
+Papan biru disalin tiga kali dengan panjang yang sama. Ketiga salinan dijajarkan tanpa celah. Bagaimana panjangnya dibandingkan dengan papan merah?
 
-**Kunci: A.** Selisih ukuran 3-1=2.
+- **A.** sama panjang
+- **B.** lebih pendek satu petak
+- **C.** lebih panjang satu petak
+- **D.** lebih panjang dua petak
 
-## 32. Sedang
+**Kunci: A.** Papan biru sepanjang satu petak, merah sepanjang tiga. Tiga salinan biru tepat sepanjang merah.
 
-Tiga tali berukuran 2, 3, dan 4 jengkal. Berapa ukuran tali paling pendek?
+## 32. Sedang — ID 6870
 
-A. 1
-B. 3
-C. 4
-D. 2
+Nina mengukur tali menggunakan klip kecil dan mendapat 8 klip. Ia mengukur tali yang sama menggunakan batang panjang dan mendapat 4 batang. Kedua pengukuran tepat tanpa celah. Apa yang menyebabkan jumlah batang lebih sedikit?
 
-**Kunci: D.** Ukuran terkecil ialah 2 jengkal.
+- **A.** tali menjadi lebih pendek saat diukur
+- **B.** batang lebih pendek daripada klip
+- **C.** jumlah benda selalu sama jika talinya sama
+- **D.** setiap batang lebih panjang daripada satu klip
 
-## 33. Sedang
+**Kunci: D.** Jika kedua pengukuran tepat, satuan lebih panjang membutuhkan lebih sedikit satuan untuk panjang yang sama.
 
-Sesudah pagi, waktu berikutnya dalam urutan sehari adalah ...
+## 33. Sedang — ID 6872
 
-A. pagi
-B. sore
-C. siang
-D. subuh
+Raka harus menyusun tiga kegiatan. Makan siang sesudah mandi; membaca dilakukan sebelum mandi. Urutan kegiatan dari awal adalah ...
 
-**Kunci: C.** Urutan subuh, pagi, siang, sore, malam berlanjut ke siang sesudah pagi.
+- **A.** mandi, membaca, makan siang
+- **B.** makan siang, membaca, mandi
+- **C.** membaca, mandi, makan siang
+- **D.** membaca, makan siang, mandi
 
-## 34. Sedang
+**Kunci: C.** Membaca mendahului mandi, sedangkan mandi mendahului makan siang.
 
-Pita B panjang 4 klip, sedangkan A 2. Berapa klip selisih panjangnya?
+## 34. Sedang — ID 6874
 
-A. 4
-B. 2
-C. 1
-D. 3
+Papan tulis kecil panjangnya 8 batang satuan. Meja mainan panjangnya 5 batang yang sama. Berapa batang selisih panjangnya?
 
-**Kunci: B.** 4-2=2 klip. Periksa aturan pada tiap langkah.
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 5
 
-## 35. Sedang
+**Kunci: B.** Dengan satuan sama, selisihnya 8 − 5 = 3 batang.
 
-Jam menunjukkan pukul 1. Dua jam kemudian pukul ...
+## 35. Sedang — ID 6876
 
-A. 3
-B. 2
-C. 4
-D. 5
+Rina bermain dari pukul 8 sampai 10 pagi. Dodi bermain dari pukul 9 sampai 10 pagi. Siapa bermain lebih lama?
 
-**Kunci: A.** Majukan dua angka jam: 1+2=3.
+- **A.** Rina
+- **B.** Dodi
+- **C.** sama lama
+- **D.** tidak bisa ditentukan
 
-## 36. Sedang
+**Kunci: A.** Rina bermain dua jam, Dodi satu jam.
 
-Neraca diberi 2 batu yang sama berat di kiri dan 4 batu yang sama berat di kanan. Bisakah neraca seimbang?
+## 36. Sedang — ID 6878
 
-A. ya, batu tidak memiliki berat
-B. ya, walau jumlah batunya berbeda
-C. tidak dapat diketahui
-D. tidak
+Pada neraca yang seimbang, sebuah boneka di kiri sama berat dengan enam keping di kanan. Dua keping diambil dari kanan. Bagaimana keadaan neraca?
 
-**Kunci: D.** Semua batu sama berat. Sisi kanan berisi 4 batu, lebih banyak daripada kiri yang berisi 2. Jadi neraca tidak seimbang.
+- **A.** piring kanan turun
+- **B.** tetap seimbang
+- **C.** kedua piring sama tinggi
+- **D.** piring kiri turun
 
-## 37. Sedang
+**Kunci: D.** Boneka tetap seberat enam keping, sementara kanan tinggal empat.
 
+## 37. Sedang — ID 6880
 
 
-![Ilustrasi soal](gambar/ditinjau-037-1.png)
 
+![Gambar panjang dalam petak satuan](gambar/ditinjau-037-1.png)
 
-Berapa satuan lebih panjang papan merah daripada biru?
 
-A. 3
-B. 4
-C. 2
-D. 1
+Papan biru ditambah satu petak, papan merah tidak diubah. Berapa petak lagi yang dibutuhkan papan biru agar sama panjang dengan papan merah?
 
-**Kunci: C.** Selisih ukuran 4-2=2.
+- **A.** 2
+- **B.** 3
+- **C.** 1
+- **D.** 4
 
-## 38. Sedang
+**Kunci: C.** Biru semula dua petak, setelah ditambah satu menjadi tiga. Merah empat, jadi masih kurang satu.
 
-Tiga tali berukuran 3, 4, dan 5 jengkal. Berapa ukuran tali paling pendek?
+## 38. Sedang — ID 6882
 
-A. 5
-B. 3
-C. 2
-D. 4
+Rani memakai tujuh klip untuk mengukur pensil, tetapi dua klip saling menutupi sebagian. Apa yang perlu diperbaiki sebelum membaca panjangnya?
 
-**Kunci: B.** Ukuran terkecil ialah 3 jengkal.
+- **A.** tumpuk seluruh klip
+- **B.** atur klip tanpa tumpang tindih dan tanpa celah
+- **C.** ganti klip terakhir dengan yang paling besar
+- **D.** hitung dua klip itu sebagai satu tanpa mengubah posisi
 
-## 39. Sedang
+**Kunci: B.** Tumpang tindih membuat sebagian panjang dihitung lebih sekali. Satuan harus berjajar tepat.
 
-Sesudah siang, waktu berikutnya dalam urutan sehari adalah ...
+## 39. Sedang — ID 6884
 
-A. sore
-B. subuh
-C. pagi
-D. siang
+Bola dilempar, menggelinding, lalu berhenti. Pada permainan, lama bola menggelinding adalah empat hitungan yang sama panjang, sementara gerakan melempar berlangsung satu hitungan. Berapa hitungan lebih lama bola menggelinding?
 
-**Kunci: A.** Urutan subuh, pagi, siang, sore, malam berlanjut ke sore sesudah siang.
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 5
 
-## 40. Sedang
+**Kunci: A.** Empat hitungan dikurangi satu hitungan menghasilkan selisih tiga.
 
-Pita B panjang 5 klip, sedangkan A 3. Berapa klip selisih panjangnya?
+## 40. Sedang — ID 6886
 
-A. 1
-B. 3
-C. 4
-D. 2
+Satu benda A seimbang dengan dua kubus satuan. B seimbang dengan tiga kubus yang sama berat. Jika A dan B berada bersama dalam satu piring, berapa kubus dibutuhkan di piring lain agar seimbang?
 
-**Kunci: D.** 5-3=2 klip. Periksa aturan pada tiap langkah.
+- **A.** 4
+- **B.** 6
+- **C.** 3
+- **D.** 5
 
-## 41. Sedang
+**Kunci: D.** Berat A setara dua kubus, dan B tiga kubus. Gabungannya lima.
 
-Jam menunjukkan pukul 2. Dua jam kemudian pukul ...
+## 41. Sedang — ID 6888
 
-A. 5
-B. 6
-C. 4
-D. 3
+Suatu kegiatan mulai pukul 10 pagi dan selesai pukul 12 siang. Pada pukul 11 pagi, berapa jam lagi sampai kegiatan selesai?
 
-**Kunci: C.** Majukan dua angka jam: 2+2=4.
+- **A.** 2 jam
+- **B.** 3 jam
+- **C.** 1 jam
+- **D.** 11 jam
 
-## 42. Sedang
+**Kunci: C.** Dari pukul sebelas ke dua belas masih satu jam.
 
-Neraca diberi 3 batu yang sama berat di kiri dan 5 batu yang sama berat di kanan. Bisakah neraca seimbang?
+## 42. Sedang — ID 6890
 
-A. tidak dapat diketahui
-B. tidak
-C. ya, batu tidak memiliki berat
-D. ya, walau jumlah batunya berbeda
+Pada dua penimbangan, apel lebih berat daripada jeruk, dan jeruk lebih berat daripada anggur satu butir. Mana yang paling ringan?
 
-**Kunci: B.** Semua batu sama berat. Sisi kanan berisi 5 batu, lebih banyak daripada kiri yang berisi 3. Jadi neraca tidak seimbang.
+- **A.** apel
+- **B.** anggur satu butir
+- **C.** jeruk
+- **D.** tidak dapat diketahui
 
-## 43. Sedang
+**Kunci: B.** Anggur lebih ringan dari jeruk, dan jeruk lebih ringan dari apel. Maka anggur paling ringan.
 
+## 43. Sedang — ID 6892
 
 
-![Ilustrasi soal](gambar/ditinjau-043-1.png)
 
+![Gambar panjang dalam petak satuan](gambar/ditinjau-043-1.png)
 
-Berapa satuan lebih panjang papan merah daripada biru?
 
-A. 2
-B. 1
-C. 3
-D. 4
+Untuk mencapai ujung kanan papan merah, papan biru perlu diperpanjang. Jika keduanya mulai di kiri yang sama, berapa petak tambahan yang dibutuhkan?
 
-**Kunci: A.** Selisih ukuran 5-3=2.
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 4
 
-## 44. Sedang
+**Kunci: A.** Merah sepanjang lima petak, biru tiga petak. Tambahkan dua petak agar sama.
 
-Tiga tali berukuran 4, 5, dan 6 jengkal. Berapa ukuran tali paling pendek?
+## 44. Sedang — ID 6894
 
-A. 3
-B. 5
-C. 6
-D. 4
+Sebuah pensil dapat diukur dengan klip kecil. Untuk mengukur panjang ruangan, mana satuan tidak baku yang lebih praktis agar tidak perlu memakai sangat banyak benda kecil?
 
-**Kunci: D.** Ukuran terkecil ialah 4 jengkal.
+- **A.** butir beras
+- **B.** klip paling kecil
+- **C.** kancing baju
+- **D.** batang panjang yang sama ukurannya
 
-## 45. Sedang
+**Kunci: D.** Batang panjang menutupi bagian yang lebih besar dalam sekali penempatan, sehingga lebih praktis untuk ruangan.
 
-Sesudah sore, waktu berikutnya dalam urutan sehari adalah ...
+## 45. Sedang — ID 6896
 
-A. pagi
-B. siang
-C. malam
-D. subuh
+Hari ini pelajaran dimulai pukul 8 pagi. Siswa istirahat pukul 10 pagi dan pulang pukul 12 siang. Berapa jam dari awal pelajaran sampai istirahat?
 
-**Kunci: C.** Urutan subuh, pagi, siang, sore, malam berlanjut ke malam sesudah sore.
+- **A.** 1 jam
+- **B.** 3 jam
+- **C.** 2 jam
+- **D.** 4 jam
 
-## 46. Sedang
+**Kunci: C.** Jarak waktu dari pukul 8 hingga pukul 10 adalah dua jam.
 
-Pita B panjang 6 klip, sedangkan A 4. Berapa klip selisih panjangnya?
+## 46. Sedang — ID 6898
 
-A. 4
-B. 2
-C. 1
-D. 3
+Dua pita dipotong dari gulungan. Pita pertama 9 batang satuan dan kedua 6 batang. Pita pertama dipendekkan agar sama panjang dengan kedua. Berapa batang satuan yang harus dipotong?
 
-**Kunci: B.** 6-4=2 klip. Periksa aturan pada tiap langkah.
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 6
 
-## 47. Sedang
+**Kunci: B.** Pita pertama perlu dikurangi selisih 9 − 6 = 3 batang.
 
-Jam menunjukkan pukul 3. Dua jam kemudian pukul ...
+## 47. Sedang — ID 6900
 
-A. 5
-B. 4
-C. 6
-D. 7
+Ani mulai bermain pukul 8 pagi dan selesai pukul 9. Dika mulai pukul 9 dan selesai pukul 10. Apa yang dapat disimpulkan?
 
-**Kunci: A.** Majukan dua angka jam: 3+2=5.
+- **A.** keduanya bermain sama lama
+- **B.** Ani bermain lebih lama
+- **C.** Dika bermain lebih lama
+- **D.** Dika bermain dua kali lebih lama
 
-## 48. Sedang
+**Kunci: A.** Walaupun waktu mulai berbeda, masing-masing bermain selama satu jam.
 
-Neraca diberi 4 batu yang sama berat di kiri dan 6 batu yang sama berat di kanan. Bisakah neraca seimbang?
+## 48. Sedang — ID 6902
 
-A. ya, batu tidak memiliki berat
-B. ya, walau jumlah batunya berbeda
-C. tidak dapat diketahui
-D. tidak
+Neraca menunjukkan tiga apel kecil seimbang dengan satu melon. Ketiga apel sama berat. Apakah satu apel lebih ringan daripada melon?
 
-**Kunci: D.** Semua batu sama berat. Sisi kanan berisi 6 batu, lebih banyak daripada kiri yang berisi 4. Jadi neraca tidak seimbang.
+- **A.** tidak, melon lebih ringan daripada satu apel
+- **B.** tidak, beratnya sama
+- **C.** tidak, karena apel dan melon berbeda bentuk
+- **D.** ya, karena melon seberat tiga apel
 
-## 49. Sedang
+**Kunci: D.** Melon seimbang dengan gabungan tiga apel identik. Satu apel saja lebih ringan daripada gabungan tiga.
 
+## 49. Sedang — ID 6904
 
 
-![Ilustrasi soal](gambar/ditinjau-049-1.png)
 
+![Gambar panjang dalam petak satuan](gambar/ditinjau-049-1.png)
 
-Berapa satuan lebih panjang papan merah daripada biru?
 
-A. 3
-B. 4
-C. 2
-D. 1
+Jika kedua papan dijajarkan ujung ke ujung tanpa tumpang tindih, berapa petak panjang gabungannya?
 
-**Kunci: C.** Selisih ukuran 6-4=2.
+- **A.** 8
+- **B.** 9
+- **C.** 10
+- **D.** 11
 
-## 50. Sedang
+**Kunci: C.** Papan merah enam petak dan papan biru empat petak. Jumlahnya sepuluh.
 
-Tiga tali berukuran 5, 6, dan 7 jengkal. Berapa ukuran tali paling pendek?
+## 50. Sedang — ID 6906
 
-A. 7
-B. 5
-C. 4
-D. 6
+Lia memiliki tiga tongkat, P sepanjang 4 klip besar, Q 7 klip besar, R 6 klip besar. Jika semua klip sama panjang, urutan tongkat dari pendek ke panjang adalah ...
 
-**Kunci: B.** Ukuran terkecil ialah 5 jengkal.
+- **A.** Q, R, P
+- **B.** P, R, Q
+- **C.** R, P, Q
+- **D.** P, Q, R
 
-## 51. Sedang
+**Kunci: B.** Empat lebih kecil dari enam, lalu tujuh.
 
-Sesudah malam, waktu berikutnya dalam urutan sehari adalah ...
+## 51. Sedang — ID 6908
 
-A. subuh
-B. pagi
-C. siang
-D. sore
+Panjang meja berada di antara 5 batang dan 7 batang satuan yang sama. Jika tepat sepanjang bilangan bulat batang, berapa batang panjang meja?
 
-**Kunci: A.** Urutan subuh, pagi, siang, sore, malam berlanjut ke subuh sesudah malam.
+- **A.** 6
+- **B.** 5
+- **C.** 7
+- **D.** 8
 
-## 52. Sedang
+**Kunci: A.** Ukuran bulat yang lebih dari lima tetapi kurang dari tujuh hanya enam.
 
-Pita B panjang 7 klip, sedangkan A 5. Berapa klip selisih panjangnya?
+## 52. Sedang — ID 6910
 
-A. 1
-B. 3
-C. 4
-D. 2
+Dua tugas harus dilakukan berurutan tanpa tumpang tindih. Tugas pertama membutuhkan dua lagu, tugas kedua satu lagu yang sama. Berapa putaran lagu dibutuhkan untuk keduanya?
 
-**Kunci: D.** 7-5=2 klip. Periksa aturan pada tiap langkah.
+- **A.** 1
+- **B.** 2
+- **C.** 4
+- **D.** 3
 
-## 53. Sedang
+**Kunci: D.** Lama kedua tugas dijumlahkan, dua ditambah satu menjadi tiga putaran lagu.
 
-Jam menunjukkan pukul 4. Dua jam kemudian pukul ...
+## 53. Sedang — ID 6912
 
-A. 7
-B. 8
-C. 6
-D. 5
+Satu kotak setara enam keping kecil. Saat ditimbang dengan keping besar yang masing-masing seberat dua keping kecil, kotak itu seimbang dengan tiga keping besar. Mengapa jumlah kepingnya berbeda?
 
-**Kunci: C.** Majukan dua angka jam: 4+2=6.
+- **A.** kotaknya menjadi lebih ringan
+- **B.** ketiga keping besar lebih ringan daripada enam keping kecil
+- **C.** satuan berat kepingnya berbeda
+- **D.** keping besar mempunyai berat yang sama dengan keping kecil
 
-## 54. Sedang
+**Kunci: C.** Jumlah keping hanya sebanding langsung jika setiap satuan mempunyai berat yang sama.
 
-Neraca diberi 5 batu yang sama berat di kiri dan 7 batu yang sama berat di kanan. Bisakah neraca seimbang?
+## 54. Sedang — ID 6914
 
-A. tidak dapat diketahui
-B. tidak
-C. ya, batu tidak memiliki berat
-D. ya, walau jumlah batunya berbeda
+Batang A sepanjang 7 klip, B sepanjang 3 klip yang sama. Jika disambung lurus dan bagian sambungannya tumpang tindih sepanjang satu klip, berapa panjang keseluruhan?
 
-**Kunci: B.** Semua batu sama berat. Sisi kanan berisi 7 batu, lebih banyak daripada kiri yang berisi 5. Jadi neraca tidak seimbang.
+- **A.** 8 klip
+- **B.** 9 klip
+- **C.** 10 klip
+- **D.** 11 klip
 
-## 55. Sedang
+**Kunci: B.** Jumlah sebelum tumpang tindih adalah 10 klip. Satu klip dihitung ganda, jadi panjang gabungan sembilan klip.
 
+## 55. Sedang — ID 6916
 
 
-![Ilustrasi soal](gambar/ditinjau-055-1.png)
 
+![Gambar panjang dalam petak satuan](gambar/ditinjau-055-1.png)
 
-Berapa satuan lebih panjang papan merah daripada biru?
 
-A. 6
-B. 5
-C. 7
-D. 8
+Papan merah dipotong hingga panjangnya menjadi tiga petak. Berapa petak yang terpotong?
 
-**Kunci: A.** Selisih ukuran 7-1=6.
+- **A.** 4
+- **B.** 2
+- **C.** 3
+- **D.** 5
 
-## 56. Sedang
+**Kunci: A.** Papan merah mula-mula tujuh petak. Untuk menjadi tiga, potong empat petak.
 
-Tiga tali berukuran 6, 7, dan 8 jengkal. Berapa ukuran tali paling pendek?
+## 56. Sedang — ID 6918
 
-A. 5
-B. 7
-C. 8
-D. 6
+Ayu meronce selama enam ketukan. Sita meronce selama delapan ketukan dengan lama tiap ketukan sama. Setelah Ayu bekerja dua ketukan lagi, bagaimana lama kerja mereka?
 
-**Kunci: D.** Ukuran terkecil ialah 6 jengkal.
+- **A.** Ayu lebih lama dua ketukan
+- **B.** Sita lebih lama dua ketukan
+- **C.** Ayu lebih lama satu ketukan
+- **D.** sama lama
 
-## 57. Sedang
+**Kunci: D.** Ayu kini bekerja delapan ketukan, sama dengan Sita.
 
-Sesudah subuh, waktu berikutnya dalam urutan sehari adalah ...
+## 57. Sedang — ID 6920
 
-A. siang
-B. sore
-C. pagi
-D. subuh
+Satu pita sepanjang 6 batang satuan. Ujungnya ditekuk sehingga panjang dua bagian dari lipatan ke masing-masing ujung sama. Berapa batang panjang tiap bagian?
 
-**Kunci: C.** Urutan subuh, pagi, siang, sore, malam berlanjut ke pagi sesudah subuh.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 6
 
-## 58. Sedang
+**Kunci: C.** Dua bagian sama panjang berjumlah enam, jadi masing-masing sepanjang tiga batang.
 
-Pita B panjang 8 klip, sedangkan A 6. Berapa klip selisih panjangnya?
+## 58. Sedang — ID 6922
 
-A. 4
-B. 2
-C. 1
-D. 3
+Benda A seimbang dengan benda B. Benda B setara empat kelereng satuan. Jika satu kelereng diletakkan bersama A, berapa kelereng satuan menyeimbangkan gabungan tersebut?
 
-**Kunci: B.** 8-6=2 klip. Periksa aturan pada tiap langkah.
+- **A.** 3
+- **B.** 5
+- **C.** 4
+- **D.** 6
 
-## 59. Sedang
+**Kunci: B.** A sama berat dengan B, yaitu empat kelereng. Tambahkan satu menjadi lima.
 
-Jam menunjukkan pukul 5. Dua jam kemudian pukul ...
+## 59. Sedang — ID 6924
 
-A. 7
-B. 6
-C. 8
-D. 9
+Paman mulai membuat rak pukul 2 siang. Ia selesai dua jam kemudian, lalu langsung membersihkan tempat selama satu jam. Pukul berapa ia selesai membersihkan?
 
-**Kunci: A.** Majukan dua angka jam: 5+2=7.
+- **A.** pukul 5 sore
+- **B.** pukul 3 sore
+- **C.** pukul 4 sore
+- **D.** pukul 6 sore
 
-## 60. Sedang
+**Kunci: A.** Membuat rak selesai pukul empat. Satu jam kemudian pukul lima sore.
 
-Neraca diberi 6 batu yang sama berat di kiri dan 8 batu yang sama berat di kanan. Bisakah neraca seimbang?
+## 60. Sedang — ID 6926
 
-A. ya, batu tidak memiliki berat
-B. ya, walau jumlah batunya berbeda
-C. tidak dapat diketahui
-D. tidak
+Tali A diukur 6 klip, sedangkan tali B 6 jengkal. Kita tahu satu jengkal lebih panjang daripada satu klip. Tali mana lebih panjang jika kedua pengukuran pas?
 
-**Kunci: D.** Semua batu sama berat. Sisi kanan berisi 8 batu, lebih banyak daripada kiri yang berisi 6. Jadi neraca tidak seimbang.
+- **A.** A
+- **B.** sama panjang
+- **C.** tidak bisa dibandingkan
+- **D.** B
 
-## 61. Sulit
+**Kunci: D.** Jumlah satuan sama, tetapi satuan jengkal lebih panjang. Maka tali B lebih panjang.
 
-Papan A panjangnya 3 satuan. Papan B 1 satuan lebih panjang. Panjang B?
+## 61. Sulit — ID 6928
 
-A. 5
-B. 6
-C. 4
-D. 3
+Tali 18 batang satuan dipotong menjadi dua bagian. Bagian pertama empat batang lebih panjang daripada bagian kedua. Berapa batang panjang bagian kedua?
 
-**Kunci: C.** Papan B: 3+1=4 satuan.
+- **A.** 6
+- **B.** 8
+- **C.** 7
+- **D.** 9
 
-## 62. Sulit
+**Kunci: C.** Pasangan panjang 11 dan 7 berjumlah 18 serta berselisih empat. Bagian kedua lebih pendek, yaitu tujuh batang.
 
-Tiga batang berjarak sama ukurannya. Batang tengah 3 satuan; batang pendek satu satuan lebih pendek. Berapa jumlah batang pendek dan panjang?
+## 62. Sulit — ID 6930
 
-A. 8
-B. 6
-C. 5
-D. 7
+Benda A dan B bersama menyeimbangkan 12 keping identik. B dan C bersama menyeimbangkan 10 keping. Ketiga benda bersama menyeimbangkan 16 keping. Berapa keping berat B?
 
-**Kunci: B.** Ukurannya 3-1, 3, 3+1. Ujung-ujungnya berjumlah 2+4=6.
+- **A.** 4
+- **B.** 6
+- **C.** 5
+- **D.** 7
 
-## 63. Sulit
+**Kunci: B.** C setara 16 − 12 = 4 keping. B bersama C setara sepuluh, jadi B setara enam keping.
 
-Jam menunjukkan pukul 1. Berlalu 1 jam, lalu 2 jam lagi. Pukul berapa?
+## 63. Sulit — ID 6932
 
-A. 4
-B. 3
-C. 5
-D. 6
+Rina punya waktu tiga jam sejak pukul 8 pagi sebelum dijemput pukul 11. Ia harus membaca satu jam dan menggambar dua jam, tanpa melakukan dua tugas bersamaan. Jika menggambar dimulai pukul 9, kapan membaca harus dimulai agar semuanya selesai?
 
-**Kunci: A.** Total waktu 1+2 jam; 1+1+2=4.
+- **A.** pukul 8 pagi
+- **B.** pukul 9 pagi
+- **C.** pukul 10 pagi
+- **D.** pukul 11 pagi
 
-## 64. Sulit
+**Kunci: A.** Menggambar berlangsung pukul 9 hingga 11. Hanya jam 8 hingga 9 tersedia untuk membaca.
 
-Dua pita sama-sama membentuk panjang 6 satuan. Pita pertama 4 satuan. Pita kedua?
+## 64. Sulit — ID 6934
 
-A. 1
-B. 3
-C. 4
-D. 2
+Satu batang panjang sama dengan dua klip. Pensil diukur menghabiskan 3 batang panjang dan 2 klip yang disusun tanpa celah. Berapa klip yang menutupi panjang yang sama?
 
-**Kunci: D.** Panjang kedua 6-4=2.
+- **A.** 6
+- **B.** 7
+- **C.** 10
+- **D.** 8
 
-## 65. Sulit
+**Kunci: D.** Tiga batang setara enam klip. Tambah dua klip menjadi delapan.
 
-Benda ringan berbobot 1 batu, benda berat berbobot 5 batu. Berat benda tengah tepat di antara keduanya adalah ...
+## 65. Sulit — ID 6936
 
-A. 4
-B. 5
-C. 3
-D. 2
+Tiga benda ditimbang dengan batu satuan identik. A setara 4 batu. Berat B dua batu lebih besar daripada A. C satu batu lebih ringan daripada B. Bagaimana urutan dari paling ringan hingga paling berat?
 
-**Kunci: C.** Titik tengah antara 1 dan 5 berjarak 2 dari masing-masing: 1+2=3.
+- **A.** C, A, B
+- **B.** A, B, C
+- **C.** A, C, B
+- **D.** B, C, A
 
-## 66. Sulit
+**Kunci: C.** A empat, B enam, C lima batu. Jadi urutannya empat, lima, enam.
 
-Jam sekarang pukul 5. Mundur 1 jam untuk mengetahui waktu sebelumnya.
+## 66. Sulit — ID 6938
 
-A. 6
-B. 4
-C. 3
-D. 5
+Tiga permainan berlangsung berurutan selama total 11 hitungan waktu yang sama. Permainan kedua dua hitungan lebih lama dari pertama; permainan ketiga sama lama dengan pertama. Berapa hitungan lama permainan kedua?
 
-**Kunci: B.** Mundur 1: 5-1=4. Periksa aturan pada tiap langkah.
+- **A.** 4
+- **B.** 5
+- **C.** 6
+- **D.** 7
 
-## 67. Sulit
+**Kunci: B.** Permainan pertama dan ketiga masing-masing tiga hitungan. Yang kedua lima. Ketiganya berjumlah 3 + 5 + 3 = 11.
 
-Kotak berat berisi 1 batu lebih banyak daripada kotak ringan yang memuat 2. Berapa isi kotak berat?
+## 67. Sulit — ID 6940
 
-A. 3
-B. 2
-C. 4
-D. 5
+Piring kiri memuat 9 keping satuan identik dan kanan 5 keping. Piring kosong sama berat. Berapa keping perlu dipindahkan dari kiri ke kanan agar neraca sama berat?
 
-**Kunci: A.** 2+1=3 batu. Periksa aturan pada tiap langkah.
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 4
 
-## 68. Sulit
+**Kunci: A.** Pindah dua membuat kiri tujuh dan kanan tujuh. Pindah satu masih menyisakan selisih dua.
 
-Tali sepanjang 5 sedotan dipotong. Satu potongan 1 sedotan. Panjang potongan lainnya?
+## 68. Sulit — ID 6942
 
-A. 3
-B. 5
-C. 6
-D. 4
+Tersedia potongan pita sepanjang 3, 5, 6, dan 8 batang satuan. Kamu boleh menyambung dua potongan berbeda ujung ke ujung tanpa tumpang tindih. Untuk menghias satu sisi kotak yang panjangnya 12 batang, pasangan mana yang tepat?
 
-**Kunci: D.** Bagian lain 5-1=4 sedotan.
+- **A.** 3 dan 8
+- **B.** 5 dan 6
+- **C.** 5 dan 8
+- **D.** tidak ada pasangan yang tepat
 
-## 69. Sulit
+**Kunci: D.** Semua pasangan menghasilkan 8, 9, 11, 11, 13, atau 14 batang. Tidak satu pun tepat dua belas.
 
-Papan A panjangnya 4 satuan. Papan B 2 satuan lebih panjang. Panjang B?
+## 69. Sulit — ID 6944
 
-A. 7
-B. 8
-C. 6
-D. 5
+Ari mulai membaca pukul 7 pagi. Ia membaca satu jam, berhenti selama satu jam, lalu membaca dua jam lagi. Berapa lama dari mulai sampai selesai, termasuk berhenti?
 
-**Kunci: C.** Papan B: 4+2=6 satuan.
+- **A.** 3 jam
+- **B.** 2 jam
+- **C.** 4 jam
+- **D.** 5 jam
 
-## 70. Sulit
+**Kunci: C.** Waktu berjalan satu jam membaca, satu jam berhenti, lalu dua jam membaca. Totalnya empat jam.
 
-Tiga batang berjarak sama ukurannya. Batang tengah 4 satuan; batang pendek satu satuan lebih pendek. Berapa jumlah batang pendek dan panjang?
+## 70. Sulit — ID 6946
 
-A. 10
-B. 8
-C. 7
-D. 9
+Dua batang mempunyai panjang 8 dan 11 klip. Hanya batang panjang yang boleh dipotong. Setelah dipotong, batang itu harus satu klip lebih pendek daripada batang pertama. Berapa klip panjang yang dipotong?
 
-**Kunci: B.** Ukurannya 4-1, 4, 4+1. Ujung-ujungnya berjumlah 3+5=8.
+- **A.** 3
+- **B.** 4
+- **C.** 5
+- **D.** 6
 
-## 71. Sulit
+**Kunci: B.** Batang pertama delapan, sehingga batang kedua harus menjadi tujuh. Dari sebelas ke tujuh perlu potongan empat klip.
 
-Jam menunjukkan pukul 2. Berlalu 2 jam, lalu 3 jam lagi. Pukul berapa?
+## 71. Sulit — ID 6948
 
-A. 7
-B. 6
-C. 8
-D. 9
+Sebuah pot setara dengan 10 keping berat. Tersedia tiga benda lain yang masing-masing setara 3, 4, dan 7 keping. Buat neraca seimbang dengan tepat dua benda di piring lawan. Pilih pasangan beratnya.
 
-**Kunci: A.** Total waktu 2+3 jam; 2+2+3=7.
+- **A.** 3 dan 7 keping
+- **B.** 3 dan 4 keping
+- **C.** 4 dan 7 keping
+- **D.** tidak ada pasangan
 
-## 72. Sulit
+**Kunci: A.** Tiga dan tujuh berjumlah sepuluh. Pasangan lain berjumlah tujuh dan sebelas.
 
-Dua pita sama-sama membentuk panjang 8 satuan. Pita pertama 5 satuan. Pita kedua?
+## 72. Sulit — ID 6950
 
-A. 2
-B. 4
-C. 5
-D. 3
+Ada tiga kegiatan: membaca, menggambar, dan merapikan meja. Membaca dan merapikan meja masing-masing satu jam. Menggambar berlangsung dua jam. Rina memulai pukul 8 pagi dan mengerjakan ketiga kegiatan secara berurutan tanpa jeda. Ia menggambar setelah membaca dan merapikan meja setelah menggambar. Pada pukul 11 tepat, kegiatan mana baru selesai?
 
-**Kunci: D.** Panjang kedua 8-5=3.
+- **A.** membaca
+- **B.** merapikan meja
+- **C.** semua kegiatan
+- **D.** menggambar
 
-## 73. Sulit
+**Kunci: D.** Membaca selesai pukul 9, menggambar dari 9 sampai 11, lalu merapikan meja dari 11 sampai 12.
 
-Benda ringan berbobot 2 batu, benda berat 6. Berat benda tengah tepat di antara keduanya adalah ...
+## 73. Sulit — ID 6952
 
-A. 5
-B. 6
-C. 4
-D. 3
+Satu klip besar sepanjang dua klip kecil. Tali panjangnya tepat 11 klip kecil. Kamu boleh memakai klip besar dan kecil, tanpa celah atau tumpang tindih. Jika ingin memakai jumlah klip paling sedikit, berapa klip seluruhnya?
 
-**Kunci: C.** Titik tengah antara 2 dan 6 berjarak 2 dari masing-masing: 2+2=4.
+- **A.** 5
+- **B.** 7
+- **C.** 6
+- **D.** 8
 
-## 74. Sulit
+**Kunci: C.** Lima klip besar menutupi sepuluh satuan kecil. Sisa satu satuan ditutup satu klip kecil. Lima klip saja tidak cukup, karena panjang maksimalnya sepuluh.
 
-Jam sekarang pukul 6. Mundur 2 jam untuk mengetahui waktu sebelumnya.
+## 74. Sulit — ID 6954
 
-A. 6
-B. 4
-C. 3
-D. 5
+Satu timbangan memakai keping besar yang beratnya sama dengan tiga keping kecil. Benda X seimbang dengan dua keping besar dan satu kecil. Y seimbang dengan delapan keping kecil. Mana lebih berat dan berapa selisihnya?
 
-**Kunci: B.** Mundur 2: 6-2=4. Periksa aturan pada tiap langkah.
+- **A.** X, satu keping kecil
+- **B.** Y, satu keping kecil
+- **C.** Y, dua keping kecil
+- **D.** sama berat
 
-## 75. Sulit
+**Kunci: B.** X setara tujuh keping kecil, Y delapan. Y lebih berat satu.
 
-Kotak berat berisi 2 batu lebih banyak daripada kotak ringan yang memuat 3. Berapa isi kotak berat?
+## 75. Sulit — ID 6956
 
-A. 5
-B. 4
-C. 6
-D. 7
+Dua pita masing-masing 7 dan 6 petak satuan ditempel dalam satu garis dengan bagian tumpang tindih yang tidak lebih dari panjang pita pendek. Panjang gabungannya 10 petak. Berapa petak saling menutupi?
 
-**Kunci: A.** 3+2=5 batu. Periksa aturan pada tiap langkah.
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 5
 
-## 76. Sulit
+**Kunci: A.** Tanpa tumpang tindih, panjangnya 13. Karena gabungan hanya sepuluh, bagian yang dihitung ganda sepanjang tiga petak.
 
-Tali sepanjang 6 sedotan dipotong. Satu potongan 2 sedotan. Panjang potongan lainnya?
+## 76. Sulit — ID 6958
 
-A. 3
-B. 5
-C. 6
-D. 4
+Tiga tugas A, B, C berlangsung selama total 9 kali putaran lagu yang sama. A berlangsung satu putaran lebih lama daripada B. C satu putaran lebih lama daripada A. Tugas mana berlangsung paling lama dan berapa putaran?
 
-**Kunci: D.** Bagian lain 6-2=4 sedotan.
+- **A.** A, 4 putaran
+- **B.** B, 4 putaran
+- **C.** C, 5 putaran
+- **D.** C, 4 putaran
 
-## 77. Sulit
+**Kunci: D.** Lama B dua putaran, A tiga, C empat. Total sembilan dan C paling lama.
 
-Papan A panjangnya 5 satuan. Papan B 3 satuan lebih panjang. Panjang B?
+## 77. Sulit — ID 6960
 
-A. 9
-B. 10
-C. 8
-D. 7
+Ada dua kantong kosong yang sama berat. Setelah diisi, kantong kiri berisi 12 bola identik dan kanan 4. Dua bola diambil dari kiri dan tidak dimasukkan ke kanan. Berapa bola selanjutnya perlu dipindahkan dari kiri ke kanan agar sama berat?
 
-**Kunci: C.** Papan B: 5+3=8 satuan.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
-## 78. Sulit
+**Kunci: C.** Kiri menjadi sepuluh, kanan empat. Pindahkan tiga, sehingga keduanya berisi tujuh.
 
-Tiga batang berjarak sama ukurannya. Batang tengah 5 satuan; batang pendek satu satuan lebih pendek. Berapa jumlah batang pendek dan panjang?
+## 78. Sulit — ID 6962
 
-A. 12
-B. 10
-C. 9
-D. 11
+Tali A pas sepanjang 4 batang besar. Tali B pas sepanjang 8 batang kecil. Satu batang besar sepanjang tiga batang kecil. Jika tali A harus dibuat sama panjang dengan B, berapa batang kecil panjang yang dipotong dari A?
 
-**Kunci: B.** Ukurannya 5-1, 5, 5+1. Ujung-ujungnya berjumlah 4+6=10.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
-## 79. Sulit
+**Kunci: B.** Tali A sepanjang 12 batang kecil, B delapan. A harus dipendekkan empat batang kecil.
 
-Jam menunjukkan pukul 3. Berlalu 3 jam, lalu 1 jam lagi. Pukul berapa?
+## 79. Sulit — ID 6964
 
-A. 7
-B. 6
-C. 8
-D. 9
+Lima anak masing-masing memerlukan satu lagu yang sama untuk menyusun satu hiasan. Hanya dua anak dapat menyusun secara bersamaan, dan anak berikutnya harus menunggu satu putaran lagu berakhir. Berapa putaran lagu paling sedikit dibutuhkan sampai semua selesai?
 
-**Kunci: A.** Total waktu 3+1 jam; 3+3+1=7.
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 5
 
-## 80. Sulit
+**Kunci: A.** Dua anak bekerja pada putaran pertama, dua pada putaran kedua, dan satu pada putaran ketiga. Dua putaran hanya cukup untuk empat anak.
 
-Dua pita sama-sama membentuk panjang 10 satuan. Pita pertama 6 satuan. Pita kedua?
+## 80. Sulit — ID 6966
 
-A. 3
-B. 5
-C. 6
-D. 4
+Satu benda A seimbang dengan enam keping identik. Benda B seimbang dengan empat keping. Agar kedua piring yang masing-masing memuat A dan B seimbang, kamu hanya boleh menambah keping, masing-masing satu keping setiap kali, pada salah satu piring. Berapa penambahan paling sedikit?
 
-**Kunci: D.** Panjang kedua 10-6=4.
+- **A.** 2 keping ke piring A
+- **B.** 1 keping ke piring B
+- **C.** 3 keping ke piring A
+- **D.** 2 keping ke piring B
 
-## 81. Sulit
+**Kunci: D.** A lebih berat dua satuan. Tambahkan dua keping ke B hingga setara enam.
 
-Benda ringan berbobot 3 batu, benda berat 7. Berat benda tengah tepat di antara keduanya adalah ...
+## 81. Sulit — ID 6968
 
-A. 6
-B. 7
-C. 5
-D. 4
+Tersedia tiga pita panjang 4, 6, dan 9 petak satuan. Dini boleh menyambung tepat dua pita ujung ke ujung tanpa tumpang tindih, lalu memotong bagian ujung hingga panjangnya 12 petak. Ia ingin memotong sesedikit mungkin. Pasangan mana yang dipilih?
 
-**Kunci: C.** Titik tengah antara 3 dan 7 berjarak 2 dari masing-masing: 3+2=5.
+- **A.** 4 dan 6
+- **B.** 6 dan 9
+- **C.** 4 dan 9
+- **D.** semua pasangan sama
 
-## 82. Sulit
+**Kunci: C.** Empat dan enam terlalu pendek. Empat dan sembilan menghasilkan 13, hanya perlu memotong satu; enam dan sembilan menghasilkan 15 dan perlu memotong tiga.
 
-Jam sekarang pukul 7. Mundur 3 jam untuk mengetahui waktu sebelumnya.
+## 82. Sulit — ID 6970
 
-A. 6
-B. 4
-C. 3
-D. 5
+Lina bermain dari pukul 8 sampai 11 pagi. Sasa bermain dari pukul 9 sampai 12 siang. Berapa jam keduanya sama-sama sedang bermain?
 
-**Kunci: B.** Mundur 3: 7-3=4. Periksa aturan pada tiap langkah.
+- **A.** 1 jam
+- **B.** 2 jam
+- **C.** 3 jam
+- **D.** 4 jam
 
-## 83. Sulit
+**Kunci: B.** Lina dan Sasa berbarengan mulai pukul 9 hingga Lina selesai pukul 11. Jadi dua jam.
 
-Kotak berat berisi 3 batu lebih banyak daripada kotak ringan yang memuat 4. Berapa isi kotak berat?
+## 83. Sulit — ID 6972
 
-A. 7
-B. 6
-C. 8
-D. 9
+Tiga benda P, Q, R ditimbang dengan keping identik. P dan Q setara sembilan keping. P dan R setara 13 keping. Jika R setara tujuh keping, benda mana paling ringan?
 
-**Kunci: A.** 4+3=7 batu. Periksa aturan pada tiap langkah.
+- **A.** Q
+- **B.** P
+- **C.** R
+- **D.** P dan Q sama
 
-## 84. Sulit
+**Kunci: A.** P setara enam keping, karena P ditambah tujuh menjadi 13. Q setara tiga, karena P dan Q berjumlah sembilan. Q paling ringan.
 
-Tali sepanjang 7 sedotan dipotong. Satu potongan 3 sedotan. Panjang potongan lainnya?
+## 84. Sulit — ID 6974
 
-A. 3
-B. 5
-C. 6
-D. 4
+Pita sepanjang 14 satuan kecil akan diukur dengan batang yang masing-masing sepanjang 3 satuan kecil atau 2 satuan kecil. Kamu wajib menggunakan tepat lima batang dan semuanya harus menutupi pita tanpa celah. Berapa batang sepanjang 3 satuan yang dipakai?
 
-**Kunci: D.** Bagian lain 7-3=4 sedotan.
+- **A.** 2
+- **B.** 3
+- **C.** 5
+- **D.** 4
 
-## 85. Sulit
+**Kunci: D.** Lima batang sepanjang dua satuan hanya menutupi sepuluh. Mengganti empat batang dengan yang sepanjang tiga menambah empat satuan, sehingga tepat 14.
 
-Papan A panjangnya 6 satuan. Papan B 1 satuan lebih panjang. Panjang B?
+## 85. Sulit — ID 6976
 
-A. 8
-B. 9
-C. 7
-D. 6
+Satu kegiatan X membutuhkan dua putaran lagu, lalu istirahat satu putaran, kemudian dua putaran lagi. Kegiatan Y langsung berjalan selama empat putaran. Keduanya memakai lagu yang sama dan dimulai bersamaan. Berapa lama selisih waktu selesai mereka?
 
-**Kunci: C.** Papan B: 6+1=7 satuan.
+- **A.** 2 putaran lagu
+- **B.** 3 putaran lagu
+- **C.** 1 putaran lagu
+- **D.** sama waktunya
 
-## 86. Sulit
+**Kunci: C.** X selesai setelah lima putaran termasuk istirahat. Y setelah empat putaran. Selisih satu.
 
-Tiga batang berjarak sama ukurannya. Batang tengah 6 satuan; batang pendek satu satuan lebih pendek. Berapa jumlah batang pendek dan panjang?
+## 86. Sulit — ID 6978
 
-A. 14
-B. 12
-C. 11
-D. 13
+Dua kubus A dan satu kubus B seimbang dengan sepuluh keping berat. Setiap A sama berat dengan tiga keping. Berapa keping berat B?
 
-**Kunci: B.** Ukurannya 6-1, 6, 6+1. Ujung-ujungnya berjumlah 5+7=12.
+- **A.** 3
+- **B.** 4
+- **C.** 5
+- **D.** 6
 
-## 87. Sulit
+**Kunci: B.** Dua A setara enam keping. Sepuluh dikurangi enam menyisakan empat keping untuk B.
 
-Jam menunjukkan pukul 4. Berlalu 1 jam, lalu 2 jam lagi. Pukul berapa?
+## 87. Sulit — ID 6980
 
-A. 7
-B. 6
-C. 8
-D. 9
+Tiga lidi ditaruh berjajar ujung ke ujung dengan total panjang 15 klip satuan. Lidi tengah dua klip lebih panjang dari lidi pertama. Lidi terakhir dua klip lebih panjang dari lidi tengah. Berapa panjang lidi terakhir?
 
-**Kunci: A.** Total waktu 1+2 jam; 4+1+2=7.
+- **A.** 7 klip
+- **B.** 5 klip
+- **C.** 6 klip
+- **D.** 8 klip
 
-## 88. Sulit
+**Kunci: A.** Panjang tiga lidi adalah 3, 5, 7. Totalnya lima belas dan masing-masing bertambah dua.
 
-Dua pita sama-sama membentuk panjang 9 satuan. Pita pertama 7 satuan. Pita kedua?
+## 88. Sulit — ID 6982
 
-A. 1
-B. 3
-C. 4
-D. 2
+Sebuah acara dimulai pukul 10 pagi. Bagian pertama berlangsung dua jam, bagian kedua satu jam, tanpa jeda. Pukul berapa acara selesai?
 
-**Kunci: D.** Panjang kedua 9-7=2.
+- **A.** 12 siang
+- **B.** 11 pagi
+- **C.** 2 siang
+- **D.** 1 siang
 
-## 89. Sulit
+**Kunci: D.** Dua jam setelah pukul sepuluh adalah dua belas siang. Tambah satu jam menjadi pukul satu siang.
 
-Benda ringan berbobot 4 batu, benda berat 8. Berat benda tengah tepat di antara keduanya adalah ...
+## 89. Sulit — ID 6984
 
-A. 7
-B. 8
-C. 6
-D. 5
+Tersedia batu satuan identik. Dua benda bersama seimbang dengan 15 batu. Benda yang lebih berat seimbang dengan 3 batu lebih banyak daripada benda ringan. Berapa batu satuan untuk menimbang benda berat?
 
-**Kunci: C.** Titik tengah antara 4 dan 8 berjarak 2 dari masing-masing: 4+2=6.
+- **A.** 7
+- **B.** 8
+- **C.** 9
+- **D.** 10
 
-## 90. Sulit
+**Kunci: C.** Pasangan berat enam dan sembilan berjumlah lima belas dan berbeda tiga. Benda berat setara sembilan.
 
-Jam sekarang pukul 8. Mundur 1 jam untuk mengetahui waktu sebelumnya.
+## 90. Sulit — ID 6986
 
-A. 9
-B. 7
-C. 6
-D. 8
+Beni hendak membuat bingkai dengan panjang tepi yang harus ditutup total 20 satuan. Ia memiliki dua pita, masing-masing 8 dan 6 satuan. Setelah menggunakannya tanpa tumpang tindih, ia hanya dapat mengambil satu pita tambahan dari pilihan yang ada. Pita mana yang paling pendek tetapi mencukupi?
 
-**Kunci: B.** Mundur 1: 8-1=7. Periksa aturan pada tiap langkah.
+- **A.** 4 satuan
+- **B.** 6 satuan
+- **C.** 5 satuan
+- **D.** 8 satuan
 
-## 91. Sulit
+**Kunci: B.** Dua pita menutupi 14 satuan. Kekurangannya enam. Pita enam tepat mencukupi dan lebih pendek dari delapan.
 
-Kotak berat berisi 1 batu lebih banyak daripada kotak ringan yang memuat 5. Berapa isi kotak berat?
+## 91. Sulit — ID 6988
 
-A. 6
-B. 5
-C. 7
-D. 8
+Pukul 7 pagi, Pita mulai membaca selama dua jam. Ia juga harus bermain satu jam dan mandi satu jam, dengan ketiga kegiatan terpisah. Ia ingin mandi selesai pukul 10 tepat. Apakah kegiatan bisa selesai sebelum pukul 11?
 
-**Kunci: A.** 5+1=6 batu. Periksa aturan pada tiap langkah.
+- **A.** tidak, paling cepat pukul 11
+- **B.** ya, paling cepat pukul 10
+- **C.** ya, paling cepat pukul 9
+- **D.** tidak, paling cepat pukul 12
 
-## 92. Sulit
+**Kunci: A.** Keempat jam diperlukan. Membaca dari 7 hingga 9, mandi 9 hingga 10, bermain 10 hingga 11. Paling cepat selesai pukul sebelas.
 
-Tali sepanjang 8 sedotan dipotong. Satu potongan 4 sedotan. Panjang potongan lainnya?
+## 92. Sulit — ID 6990
 
-A. 3
-B. 5
-C. 6
-D. 4
+Tali P dan Q diukur dengan pita kecil yang sama panjang. P membutuhkan enam pita, Q empat. R diukur dengan pita besar, membutuhkan tiga pita besar. Satu pita besar sama panjang dengan dua pita kecil. Manakah dua tali yang sama panjang?
 
-**Kunci: D.** Bagian lain 8-4=4 sedotan.
+- **A.** P dan Q
+- **B.** Q dan R
+- **C.** tidak ada yang sama
+- **D.** P dan R
 
-## 93. Sulit
+**Kunci: D.** P setara enam pita kecil. R setara 2 + 2 + 2 pita kecil, juga enam. Q empat.
 
-Papan A panjangnya 7 satuan. Papan B 2 satuan lebih panjang. Panjang B?
+## 93. Sulit — ID 6992
 
-A. 10
-B. 11
-C. 9
-D. 8
+Suatu benda seimbang dengan 11 keping berat. Ada beban berbobot 2, 4, 5, dan 7 keping, masing-masing satu. Kamu ingin menyeimbangkan benda menggunakan paling sedikit beban. Beban mana yang dipilih?
 
-**Kunci: C.** Papan B: 7+2=9 satuan.
+- **A.** 2 dan 7
+- **B.** 5 dan 7
+- **C.** 4 dan 7
+- **D.** 2, 4 dan 5
 
-## 94. Sulit
+**Kunci: C.** Tidak ada satu beban berbobot sebelas. Empat dan tujuh berjumlah sebelas, cukup dua. Dua, empat, dan lima juga sebelas, tetapi memakai tiga beban.
 
-Tiga batang berjarak sama ukurannya. Batang tengah 7 satuan; batang pendek satu satuan lebih pendek. Berapa jumlah batang pendek dan panjang?
+## 94. Sulit — ID 6994
 
-A. 16
-B. 14
-C. 13
-D. 15
+Tiga penggaris buatan panjangnya sama. Jika disatukan ujung ke ujung, panjangnya 18 klip. Salah satu penggaris dipotong 2 klip, lalu seluruh penggaris disatukan kembali. Berapa selisih panjang penggaris yang dipotong dan panjang gabungan dua penggaris lain?
 
-**Kunci: B.** Ukurannya 7-1, 7, 7+1. Ujung-ujungnya berjumlah 6+8=14.
+- **A.** 6 klip
+- **B.** 8 klip
+- **C.** 7 klip
+- **D.** 10 klip
 
-## 95. Sulit
+**Kunci: B.** Masing-masing awalnya enam. Yang dipotong tinggal empat, dua yang lain berjumlah dua belas. Selisihnya delapan.
 
-Jam menunjukkan pukul 5. Berlalu 2 jam, lalu 3 jam lagi. Pukul berapa?
+## 95. Sulit — ID 6996
 
-A. 10
-B. 9
-C. 11
-D. 12
+Dalam permainan, satu giliran membutuhkan dua ketukan waktu. Urutan pemain selalu Rina, Dodi, Sinta. Setelah 14 ketukan berlalu tanpa jeda, siapa pemain yang tepat baru selesai menjalankan gilirannya?
 
-**Kunci: A.** Total waktu 2+3 jam; 5+2+3=10.
+- **A.** Rina
+- **B.** Dodi
+- **C.** Sinta
+- **D.** semua selesai bersamaan
 
-## 96. Sulit
+**Kunci: A.** Empat belas ketukan sama dengan tujuh giliran. Enam giliran menutup dua putaran pemain, dan giliran ketujuh menjadi milik Rina.
 
-Dua pita sama-sama membentuk panjang 11 satuan. Pita pertama 8 satuan. Pita kedua?
+## 96. Sulit — ID 6998
 
-A. 2
-B. 4
-C. 5
-D. 3
+Tiga potong pita 5, 7, dan 8 satuan disusun satu garis tanpa tumpang tindih. Potong satu pita menjadi tiga satuan dan tetap gunakan ketiganya. Agar panjang akhir paling besar tetapi tidak melebihi 16, pita yang semula berapa satuan harus dipotong?
 
-**Kunci: D.** Panjang kedua 11-8=3.
+- **A.** 5
+- **B.** 8
+- **C.** tidak ada yang cocok
+- **D.** 7
 
-## 97. Sulit
+**Kunci: D.** Total awal 20. Memotong pita lima menjadi tiga memberi 18, pita tujuh memberi 16, dan pita delapan memberi 15. Yang tepat paling besar adalah 16.
 
-Benda ringan berbobot 5 batu, benda berat 9. Berat benda tengah tepat di antara keduanya adalah ...
+## 97. Sulit — ID 7000
 
-A. 8
-B. 9
-C. 7
-D. 6
+Satu kotak A berisi tiga batu identik, kotak B lima. Kotak kosong sama berat. Empat batu baru harus dibagi ke kedua kotak agar berat akhir sama. Berapa batu baru masuk A?
 
-**Kunci: C.** Titik tengah antara 5 dan 9 berjarak 2 dari masing-masing: 5+2=7.
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-## 98. Sulit
+**Kunci: C.** Awalnya total delapan batu, akhir dua belas. Masing-masing harus berisi enam. Kotak A perlu tiga, B satu.
 
-Jam sekarang pukul 9. Mundur 2 jam untuk mengetahui waktu sebelumnya.
+## 98. Sulit — ID 7002
 
-A. 9
-B. 7
-C. 6
-D. 8
+Dua alarm berbunyi bersama pukul 7 pagi. Alarm pertama berbunyi lagi setiap dua jam, alarm kedua setiap tiga jam. Kapan berikutnya keduanya berbunyi bersama pada hari itu?
 
-**Kunci: B.** Mundur 2: 9-2=7. Periksa aturan pada tiap langkah.
+- **A.** pukul 11 pagi
+- **B.** pukul 1 siang
+- **C.** pukul 12 siang
+- **D.** pukul 2 siang
 
-## 99. Sulit
+**Kunci: B.** Alarm pertama berbunyi pukul 9, 11 dan 1; yang kedua pukul 10 dan 1. Pertemuan berikutnya pukul 1 siang.
 
-Kotak berat berisi 2 batu lebih banyak daripada kotak ringan yang memuat 6. Berapa isi kotak berat?
+## 99. Sulit — ID 7004
 
-A. 8
-B. 7
-C. 9
-D. 10
+Satu balok besar sepanjang tiga balok kecil. Tiga balok besar dan lima balok kecil disusun ujung ke ujung. Jika dua balok besar diangkat dan tempatnya diisi dua balok kecil tambahan, lalu susun kembali tanpa celah, berapa panjang susunan akhir dalam balok kecil?
 
-**Kunci: A.** 6+2=8 batu. Periksa aturan pada tiap langkah.
+- **A.** 10
+- **B.** 8
+- **C.** 9
+- **D.** 12
 
-## 100. Sulit
+**Kunci: A.** Awalnya tiga besar setara sembilan kecil, ditambah lima menjadi empat belas. Mengganti dua besar (enam kecil) dengan dua kecil mengurangi empat, menjadi sepuluh.
 
-Tali sepanjang 9 sedotan dipotong. Satu potongan 1 sedotan. Panjang potongan lainnya?
+## 100. Sulit — ID 7006
 
-A. 7
-B. 9
-C. 10
-D. 8
+Dua anak harus menggunakan satu meja secara bergantian. A butuh tiga putaran lagu, B butuh dua putaran, dan ada enam putaran lagu untuk persiapan dan pengerjaan. Putaran pertama khusus untuk menyiapkan meja, jadi tidak boleh dipakai mengerjakan tugas. Jika B harus selesai sebelum A mulai, kapan A mulai?
 
-**Kunci: D.** Bagian lain 9-1=8 sedotan.
+- **A.** awal putaran kedua
+- **B.** awal putaran ketiga
+- **C.** awal putaran kelima
+- **D.** awal putaran keempat
+
+**Kunci: D.** B menggunakan putaran kedua dan ketiga. A harus memakai putaran empat, lima, dan enam agar seluruh tugas selesai.

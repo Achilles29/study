@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "e27004679090da97c964bc74671734dd017915378546404a637511f0014381a5",
+  "scope": "Separate semantic rereading of all40 difficult items; role cards, conversation adjacency, identity fields, references, family relation paths, age comparisons, incomplete information and exact source facts. Manual reasoned checks, not empirical Olympiad calibration.",
+  "records": [
+    {
+      "number": 61,
+      "id": 31162,
+      "key": "B",
+      "answer": "Nala's card",
+      "reason": "Intersect age9 with Solo: only Nala remains; Na confirms it, whereas Nina begins Ni and lives Bogor."
+    },
+    {
+      "number": 62,
+      "id": 31164,
+      "key": "B",
+      "answer": "Rudi is Ina's uncle. Ina and Tono are cousins.",
+      "reason": "Ina's mother Mira has male sibling Rudi: uncle. Rudi's child Tono has parent who is sibling of Ina's parent: cousin."
+    },
+    {
+      "number": 63,
+      "id": 31166,
+      "key": "C",
+      "answer": "This is my sister, Wina. She is nine.",
+      "reason": "Speaker switches to Damar; Wina female, his sibling, age9. No change to age."
+    },
+    {
+      "number": 64,
+      "id": 31168,
+      "key": "D",
+      "answer": "My mother is Rina, and your mother is Dini.",
+      "reason": "Tia writes to Lala. Rina is explicitly named as Tia's mother in stimulus; Dini explicitly Lala's mother. My refers Tia, your Lala."
+    },
+    {
+      "number": 65,
+      "id": 31170,
+      "key": "B",
+      "answer": "Niko; eight; Jepara",
+      "reason": "Map what name to Niko, how old to8, where live to Jepara in exact order."
+    },
+    {
+      "number": 66,
+      "id": 31172,
+      "key": "A",
+      "answer": "How old are you? What is your mother's name?",
+      "reason": "Known fields name,Rani; town,Blitar; brother,Aji. Set difference from required five fields is age and mother's name."
+    },
+    {
+      "number": 67,
+      "id": 31174,
+      "key": "C",
+      "answer": "Lia, age 9; brother Beni, age 10.",
+      "reason": "Only Lia has birthday today. Increment8 to9; Beni still10 until next month. Brother unchanged."
+    },
+    {
+      "number": 68,
+      "id": 31176,
+      "key": "C",
+      "answer": "Riko lives with his aunt and cousin; his mother lives in another town.",
+      "reason": "Nuri aunt, Nuri's son Aldi cousin, both with Riko; Dita mother elsewhere. No inferred siblings or changed mother."
+    },
+    {
+      "number": 69,
+      "id": 31178,
+      "key": "A",
+      "answer": "uncle, karena Ari saudara laki-laki ibu Sita",
+      "reason": "Your mother = Sita's mother, my sister = Ari's sibling. Male sibling of parent = uncle."
+    },
+    {
+      "number": 70,
+      "id": 31180,
+      "key": "A",
+      "answer": "I am Ara. I am nine. Lino is my brother.",
+      "reason": "Match name Ara, age9 and sibling Lino labelled male brother, all three."
+    },
+    {
+      "number": 71,
+      "id": 31182,
+      "key": "A",
+      "answer": "Farhan mengatakan keluarganya memanggil dirinya Han.",
+      "reason": "Me in calls me refers same speaker introduced as Farhan. Phonetic resemblance alone insufficient."
+    },
+    {
+      "number": 72,
+      "id": 31184,
+      "key": "B",
+      "answer": "change eight to nine",
+      "reason": "Target A=(Dina,9,Semarang), copy=(Dina,8,Semarang), Hamming distance1 at age."
+    },
+    {
+      "number": 73,
+      "id": 31186,
+      "key": "B",
+      "answer": "Mira is Danu's sister, and Riko is Danu's uncle.",
+      "reason": "Mira explicitly sibling of Danu; Riko father's brother. Age9 vs7 vs25 doesn't replace relationship."
+    },
+    {
+      "number": 74,
+      "id": 31188,
+      "key": "B",
+      "answer": "the child's name and the other sister's name",
+      "reason": "Known: brother count1 and name Tio; sister count2 and one Lina. Missing speaker name and remaining sister name."
+    },
+    {
+      "number": 75,
+      "id": 31190,
+      "key": "D",
+      "answer": "Danu is my uncle, and Tia is my cousin.",
+      "reason": "Ari's parent Rika has brother Danu. Danu's child Tia is cousin from Ari's viewpoint."
+    },
+    {
+      "number": 76,
+      "id": 31192,
+      "key": "B",
+      "answer": "2–3–4–1–5–6",
+      "reason": "Three question-answer adjacent blocks (2,3),(4,1),(5,6); greeting/name precede addressing Tono."
+    },
+    {
+      "number": 77,
+      "id": 31194,
+      "key": "D",
+      "answer": "This is Lala. She is eight. Her brother is Roni.",
+      "reason": "Keep Lala subject and Roni brother; Lala explicitly female and age8; correct he and ten only."
+    },
+    {
+      "number": 78,
+      "id": 31196,
+      "key": "C",
+      "answer": "Nisa is older than Lani and younger than Dito.",
+      "reason": "Age ordering 7<9<11; Nisa is center. Comparisons strict."
+    },
+    {
+      "number": 79,
+      "id": 31198,
+      "key": "A",
+      "answer": "Who is Nala's mother? Who is Rafi's grandmother?",
+      "reason": "Read illustrated tree: mother of Nala is Sari; parent of Rafi Nala; mother of parent Sari. Other pairs point to two different individuals."
+    },
+    {
+      "number": 80,
+      "id": 31200,
+      "key": "B",
+      "answer": "Seno lives with his aunt in Kudus; Dita lives with their grandmother in Solo.",
+      "reason": "Two residence tuples preserved; Seno male and speaker, Dita sister. Aunt/Kudus and grandmother/Solo cannot swap."
+    },
+    {
+      "number": 81,
+      "id": 31202,
+      "key": "A",
+      "answer": "Do they live in the same house? How old is Raka?",
+      "reason": "Same town not same building; known Ina age9 and unknown Raka age. Need both missing facts."
+    },
+    {
+      "number": 82,
+      "id": 31204,
+      "key": "A",
+      "answer": "This is my mother, Mira, and my brother, Beni.",
+      "reason": "Mira mother Beni; same parents Beni and Sasa implies mother Sasa, Beni brother explicitly."
+    },
+    {
+      "number": 83,
+      "id": 31206,
+      "key": "B",
+      "answer": "A: Adi; B: Bimo; C: Rina",
+      "reason": "A claim my children only parent Adi; B refers Rina as sister, so Bimo; C refers Bimo as brother, so Rina."
+    },
+    {
+      "number": 84,
+      "id": 31208,
+      "key": "C",
+      "answer": "my grandfather Rudi and my uncle Aji",
+      "reason": "Her in her father refers mother Lani; mother's father is grandfather. Aji mother's male sibling, uncle."
+    },
+    {
+      "number": 85,
+      "id": 31210,
+      "key": "C",
+      "answer": "pertahankan Name: Tia, tukar nilai Age dan Town",
+      "reason": "Name Tia valid; type mismatch Age town Cirebon and Town number8. Swap only two values."
+    },
+    {
+      "number": 86,
+      "id": 31212,
+      "key": "D",
+      "answer": "tinggal bersama Lina belum membuktikan siapa ibu penutur",
+      "reason": "A family graph with grandmother Nuri and daughters does not select the child's parent. Co-residence is no evidence to disambiguate."
+    },
+    {
+      "number": 87,
+      "id": 31214,
+      "key": "C",
+      "answer": "apakah Nala dan Lala berbagi setidaknya satu orang tua",
+      "reason": "Countermodel: Nala and Beni share parent A, Beni and Lala share parent B, Nala and Lala share neither. Need direct shared-parent fact."
+    },
+    {
+      "number": 88,
+      "id": 31216,
+      "key": "A",
+      "answer": "Tono's cousin",
+      "reason": "Tono child of Rudi, Rudi sister Rina, her child Nita => cousin via given path. Does not claim other possible relations impossible."
+    },
+    {
+      "number": 89,
+      "id": 31218,
+      "key": "A",
+      "answer": "What is your brother’s name?",
+      "reason": "A and B return Rafi, C returns Rudi. Name same all; age differs A/B instead, so only brother's name meets both equality tests."
+    },
+    {
+      "number": 90,
+      "id": 31220,
+      "key": "A",
+      "answer": "usia dan rumah sama belum membuktikan mereka kembar atau bersaudara",
+      "reason": "Age8 and co-residence can hold for unrelated children or relatives; different mother labels no proof of twin status."
+    },
+    {
+      "number": 91,
+      "id": 31222,
+      "key": "D",
+      "answer": "Dina and her brother live with their aunt, Rika.",
+      "reason": "Teacher third-person reporting female Dina uses her brother; two people Dina,Danu share aunt => their aunt."
+    },
+    {
+      "number": 92,
+      "id": 31224,
+      "key": "C",
+      "answer": "Riki is speaking about Riko.",
+      "reason": "Alias graph Ko→Riki (message sender), Ki→Riko (object named); relation brother remains."
+    },
+    {
+      "number": 93,
+      "id": 31226,
+      "key": "A",
+      "answer": "Lala is my sister, and Nina and Nuri are her daughters.",
+      "reason": "Speaker Budi sibling of Lala; Nina and Nuri are children of Lala. My sister and her daughters correct."
+    },
+    {
+      "number": 94,
+      "id": 31228,
+      "key": "C",
+      "answer": "Arga is from Solo and now lives in Semarang.",
+      "reason": "Origin phrase from Solo vs current live in Semarang now. Names not swapped."
+    },
+    {
+      "number": 95,
+      "id": 31230,
+      "key": "A",
+      "answer": "What is Bima's aunt's name?",
+      "reason": "Known mother Dita, sibling Ruri, Ruri lives Solo. Only name of aunt in Bima's Kudus household unspecified."
+    },
+    {
+      "number": 96,
+      "id": 31232,
+      "key": "B",
+      "answer": "Bimo: “Rani is my sister.” Rani: “Bimo is my brother.”",
+      "reason": "Boy first speaker Bimo known explicitly; second speaker Rani. Reciprocal sister/brother terms not changed."
+    },
+    {
+      "number": 97,
+      "id": 31234,
+      "key": "B",
+      "answer": "Lia and Raka are siblings; Aldi is their cousin.",
+      "reason": "Shared parents Lia/Raka establishes siblings; aunt Sinta's son Aldi is cousin to them."
+    },
+    {
+      "number": 98,
+      "id": 31236,
+      "key": "B",
+      "answer": "Rini is my grandmother, and Danu is my uncle.",
+      "reason": "From Nala, Ari is parent; Ari's mother two generations up, Ari's brother uncle."
+    },
+    {
+      "number": 99,
+      "id": 31238,
+      "key": "D",
+      "answer": "I am Rudi, age 7. My sister is Nisa, age 9.",
+      "reason": "Switch I from Nisa to Rudi; male sibling becomes I, former girl now my sister; ages preserved7 and9."
+    },
+    {
+      "number": 100,
+      "id": 31240,
+      "key": "D",
+      "answer": "Wina and Dito",
+      "reason": "Arif is mother's brother and thus uncle; Wina his daughter, Dito sibling same parents hence both children of uncle and cousins of child speaker."
+    }
+  ]
+}

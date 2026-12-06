@@ -1,1159 +1,1163 @@
-## 1. Mudah
+# Data pengamatan dan kesimpulan — revisi bahasa 4 Desember 2026
+
+Materi ini melatih pembacaan data, satuan, legenda, piktogram dan tabel, perbedaan hasil pengamatan dan dugaan, identitas sumber, serta kesimpulan sesuai cakupan bukti.
+
+## 1. Mudah — ID 63042
 
 Nisa melihat tiga daun berlubang pada tanaman. Kalimat yang langsung mencatat hasil penglihatannya ialah ....
 
-A. pemilik tanaman pasti lupa menyiram
-B. tanaman pasti diserang serangga tadi malam
-C. ada tiga daun berlubang
-D. semua daun akan habis besok
+- **A.** pemilik tanaman pasti lupa menyiram
+- **B.** tanaman pasti diserang serangga tadi malam
+- **C.** ada tiga daun berlubang
+- **D.** semua daun akan habis besok
 
 **Kunci: C.** Jumlah dan keadaan daun dapat dicatat dari penglihatan. Penyebab, waktu kejadian sebelumnya dan kejadian besok memerlukan bukti tambahan.
 
-## 2. Mudah
+## 2. Mudah — ID 63044
 
-Catatan “panjang tunas 6 cm” sebaiknya menyebut satuan karena ....
+Di bawah gambar sebuah penggaris, Dita menulis angka 6 sebagai hasil pengukuran panjang pita. Apa yang perlu ditambahkan agar pembaca memahami ukurannya?
 
-A. sentimeter menyatakan umur tunas
-B. satuan membuat semua tanaman sama tinggi
-C. angka 6 saja belum menjelaskan ukuran yang dipakai
-D. satuan dapat menggantikan angka pengukuran
+- **A.** Nama hari saja.
+- **B.** Warna pita saja.
+- **C.** Satuan, misalnya sentimeter.
+- **D.** Harga penggaris.
 
-**Kunci: C.** Satuan menjelaskan makna angka. Panjang enam sentimeter berbeda dari enam petak atau enam hari.
+**Kunci: C.** Angka panjang harus disertai satuan. Enam sentimeter berbeda dari enam milimeter atau enam petak.
 
-## 3. Mudah
+## 3. Mudah — ID 63046
 
 Dua anak memperoleh hasil berbeda ketika mengukur benda yang sama. Langkah yang membantu ialah ....
 
-A. memeriksa titik awal, satuan dan cara membaca penggaris
-B. memilih angka paling besar tanpa memeriksa
-C. langsung menghapus hasil anak yang lebih muda
-D. menganggap semua penggaris selalu dipakai dengan cara sama
+- **A.** memeriksa titik awal, satuan dan cara membaca penggaris
+- **B.** memilih angka paling besar tanpa memeriksa
+- **C.** langsung menghapus hasil anak yang lebih muda
+- **D.** menganggap semua penggaris selalu dipakai dengan cara sama
 
 **Kunci: A.** Perbedaan cara mengukur dapat memengaruhi catatan. Pemeriksaan prosedur lebih berguna daripada menentukan benar dari usia atau besar angkanya saja.
 
-## 4. Mudah
+## 4. Mudah — ID 63048
 
-Dalam gambar, jumlah biji P yang pernah tercatat berkecambah pada hari 2 ialah .... 
+Pada tabel koleksi gambar sains, berapa gambar batu dalam kelompok P? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-004.png)
 
 
 
-A. 4 biji
-B. 5 biji
-C. 2 biji
-D. 6 biji
+- **A.** 2 gambar
+- **B.** 5 gambar
+- **C.** 4 gambar
+- **D.** 6 gambar
 
-**Kunci: C.** Baris P dan kolom hari dua memperlihatkan dua lingkaran hijau. Enam adalah seluruh biji di wadah, bukan jumlah yang sudah tercatat pada hari itu.
+**Kunci: C.** Pada baris P, kolom Batu berisi angka empat.
 
-## 5. Mudah
+## 5. Mudah — ID 63050
 
 Guru mencatat cuaca setiap pagi. Agar tahu urutan kejadiannya, catatan perlu memuat ....
 
-A. warna pensil saja
-B. harga buku tulis
-C. nama toko tempat membeli buku
-D. tanggal atau hari pengamatan
+- **A.** warna pensil saja
+- **B.** harga buku tulis
+- **C.** nama toko tempat membeli buku
+- **D.** tanggal atau hari pengamatan
 
 **Kunci: D.** Keterangan waktu membantu menghubungkan hasil dengan saat pengamatan. Tanpa waktu, urutan perubahan dapat tertukar.
 
-## 6. Mudah
+## 6. Mudah — ID 63052
 
 Dugaan awal tentang hasil percobaan disebut dugaan karena ....
 
-A. masih perlu diperiksa dengan pengamatan atau uji
-B. harus selalu sama dengan jawaban teman
-C. boleh menggantikan semua data yang tidak cocok
-D. sudah pasti benar sebelum dilakukan
+- **A.** masih perlu diperiksa dengan pengamatan atau uji
+- **B.** harus selalu sama dengan jawaban teman
+- **C.** boleh menggantikan semua data yang tidak cocok
+- **D.** sudah pasti benar sebelum dilakukan
 
 **Kunci: A.** Dugaan memberi arah pertanyaan, tetapi perlu dibandingkan dengan bukti. Hasil yang berbeda dapat membuat dugaan diperbaiki.
 
-## 7. Mudah
+## 7. Mudah — ID 63054
 
 Satu gambar daun tampak hijau, tetapi tidak memperlihatkan bagian bawahnya. Yang dapat dicatat langsung ialah ....
 
-A. bagian daun yang terlihat berwarna hijau
-B. seluruh tanaman pasti tidak punya masalah
-C. bagian bawahnya pasti sama persis
-D. daun pasti berumur dua hari
+- **A.** bagian daun yang terlihat berwarna hijau
+- **B.** seluruh tanaman pasti tidak punya masalah
+- **C.** bagian bawahnya pasti sama persis
+- **D.** daun pasti berumur dua hari
 
 **Kunci: A.** Gambar mendukung keterangan pada bagian yang tampak. Bagian yang tertutup dan umur memerlukan informasi lain.
 
-## 8. Mudah
+## 8. Mudah — ID 63056
 
-Pada diagram, lingkaran putih berarti .... 
+Simbol bulat kosong pada lembar pengamatan berarti apa? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-008.png)
 
 
 
-A. biji sudah dipindah ke wadah lain
-B. pasti biji mati
-C. belum tercatat berkecambah hingga hari itu
-D. wadah tidak berisi biji sama sekali
+- **A.** Jumlah benda pasti nol.
+- **B.** Benda telah hilang.
+- **C.** Keterangan belum tercatat.
+- **D.** Gambar pasti salah.
 
-**Kunci: C.** Legenda menyebut belum tercatat berkecambah. Data itu belum menetapkan apakah biji mati atau akan berkecambah kemudian.
+**Kunci: C.** Legenda menjelaskan bahwa lingkaran kosong berarti keterangan belum dicatat. Itu berbeda dari hasil nol.
 
-## 9. Mudah
+## 9. Mudah — ID 63058
 
 Rani menulis hasil sesuai pengamatan walau berbeda dari dugaannya. Tindakan itu ....
 
-A. membuktikan pengamatan tidak pernah berguna
-B. membantu orang lain memeriksa bukti sebenarnya
-C. harus diganti supaya dugaan terlihat selalu benar
-D. membuat semua percobaan pasti gagal
+- **A.** membuktikan pengamatan tidak pernah berguna
+- **B.** membantu orang lain memeriksa bukti sebenarnya
+- **C.** harus diganti supaya dugaan terlihat selalu benar
+- **D.** membuat semua percobaan pasti gagal
 
 **Kunci: B.** Catatan yang jujur mempertahankan bukti untuk diperiksa. Dugaan bukan aturan yang harus dipaksakan pada hasil.
 
-## 10. Mudah
+## 10. Mudah — ID 63060
 
 Daftar hasil 3, 5, 4 menunjukkan angka terbesar ialah ....
 
-A. 3
-B. 12
-C. 5
-D. 4
+- **A.** 3
+- **B.** 12
+- **C.** 5
+- **D.** 4
 
 **Kunci: C.** Lima lebih besar daripada tiga dan empat. Dua belas adalah jumlah ketiga angka, bukan nilai terbesar pada satu hasil.
 
-## 11. Mudah
+## 11. Mudah — ID 63062
 
 Untuk membandingkan panjang dua daun, alat yang sesuai ialah ....
 
-A. warna label sebagai ukuran
-B. jam sebagai pengganti panjang
-C. timbangan tanpa pengukuran panjang
-D. penggaris dengan satuan yang sama
+- **A.** warna label sebagai ukuran
+- **B.** jam sebagai pengganti panjang
+- **C.** timbangan tanpa pengukuran panjang
+- **D.** penggaris dengan satuan yang sama
 
 **Kunci: D.** Panjang perlu diukur dengan alat dan satuan yang sebanding. Berat, waktu dan warna bukan pengganti panjang.
 
-## 12. Mudah
+## 12. Mudah — ID 63064
 
 Catatan uji yang mudah diperiksa sebaiknya ....
 
-A. menghapus tanggal agar tidak ada perbedaan waktu
-B. hanya berisi kata bagus tanpa hasil
-C. mencampurkan semua dugaan sebagai fakta yang sudah terlihat
-D. memisahkan hasil yang dilihat dari dugaan penyebab
+- **A.** menghapus tanggal agar tidak ada perbedaan waktu
+- **B.** hanya berisi kata bagus tanpa hasil
+- **C.** mencampurkan semua dugaan sebagai fakta yang sudah terlihat
+- **D.** memisahkan hasil yang dilihat dari dugaan penyebab
 
 **Kunci: D.** Pemisahan membantu pembaca mengetahui bukti dan penafsirannya. Dugaan tetap dapat berguna jika statusnya dijelaskan.
 
-## 13. Mudah
+## 13. Mudah — ID 63066
 
-Pada hari 6 di gambar, wadah yang seluruh 6 bijinya sudah pernah tercatat berkecambah ialah .... 
+Manakah kelompok benda yang seluruh enam ilustrasinya telah diberi keterangan? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-013.png)
 
 
 
-A. R
-B. P
-C. Q
-D. Q dan R
+- **A.** Q
+- **B.** P
+- **C.** R
+- **D.** Q dan R
 
-**Kunci: B.** P memiliki enam lingkaran hijau pada hari enam. Q lima dan R empat, sehingga belum memenuhi keterangan seluruh enam.
+**Kunci: B.** Enam tanda pada P terisi. Q baru lima dan R empat, sehingga hanya P lengkap.
 
-## 14. Mudah
+## 14. Mudah — ID 63068
 
-Sebuah kotak tampak kosong dari satu lubang pandang, tetapi sudut lain tertutup. Kesimpulan yang hati-hati ialah ....
+Tika membaca foto dalam buku yang memperlihatkan sebagian sisi batu. Apa yang dapat ia tulis langsung dari foto?
 
-A. kotak pasti tidak mempunyai bagian dalam
-B. tidak terlihat benda dari arah pandang itu
-C. isi kotak pasti sudah menguap
-D. pasti tidak ada benda di seluruh sudut kotak
+- **A.** Warna semua bagian batu pasti sama.
+- **B.** Warna sisi batu yang terlihat.
+- **C.** Seluruh bentuk batu sudah diketahui.
+- **D.** Ukuran batu pasti enam sentimeter.
 
-**Kunci: B.** Tidak tampak dari satu arah belum membuktikan seluruh ruang kosong jika ada bagian yang tidak terlihat. Cakupan pengamatan perlu disebut.
+**Kunci: B.** Batas foto perlu diperhatikan. Bagian yang tidak diperlihatkan tidak dapat dipastikan hanya dari foto tersebut.
 
-## 15. Mudah
+## 15. Mudah — ID 63070
 
 Alya lupa menulis hasil pada hari Selasa. Tanda yang paling jujur untuk catatan itu ialah ....
 
-A. nol hasil sebagai fakta pasti
-B. belum tercatat
-C. sama dengan Senin tanpa pemeriksaan
-D. angka terbesar dari hari lain
+- **A.** nol hasil sebagai fakta pasti
+- **B.** belum tercatat
+- **C.** sama dengan Senin tanpa pemeriksaan
+- **D.** angka terbesar dari hari lain
 
 **Kunci: B.** Kosong karena belum dicatat tidak sama dengan hasil nol. Mengisi dugaan tanpa penjelasan dapat membuat data tampak lebih lengkap daripada sebenarnya.
 
-## 16. Mudah
+## 16. Mudah — ID 63072
 
 Catatan “air terasa lebih hangat” berbeda dari “suhunya 30 derajat Celsius” karena yang kedua ....
 
-A. selalu berarti air aman diminum
-B. pasti dapat diperoleh hanya dari warna gelas
-C. menyatakan hasil dengan angka dan satuan suhu
-D. menyatakan panjang air
+- **A.** selalu berarti air aman diminum
+- **B.** pasti dapat diperoleh hanya dari warna gelas
+- **C.** menyatakan hasil dengan angka dan satuan suhu
+- **D.** menyatakan panjang air
 
 **Kunci: C.** Angka bersatuan suhu memerlukan alat atau sumber pengukuran yang sesuai. Rasa hangat bersifat perbandingan, bukan otomatis satu angka tertentu atau bukti aman diminum.
 
-## 17. Mudah
+## 17. Mudah — ID 63074
 
 Dua gambar memakai simbol daun. Pada gambar I satu simbol berarti satu daun; pada gambar II satu simbol berarti dua daun. Agar jumlahnya dibandingkan, pembaca harus ....
 
-A. membaca arti simbol tiap gambar dahulu
-B. langsung menyamakan jumlah simbol dengan jumlah daun pada keduanya
-C. memilih gambar yang warnanya lebih cerah
-D. mengabaikan legenda
+- **A.** membaca arti simbol tiap gambar dahulu
+- **B.** langsung menyamakan jumlah simbol dengan jumlah daun pada keduanya
+- **C.** memilih gambar yang warnanya lebih cerah
+- **D.** mengabaikan legenda
 
 **Kunci: A.** Satu gambar dapat mewakili lebih dari satu benda. Legenda menentukan cara menerjemahkan simbol menjadi jumlah sebenarnya.
 
-## 18. Mudah
+## 18. Mudah — ID 63076
 
-Pada gambar, setiap lingkaran hijau mewakili .... 
+Pada diagram piktogram, satu gambar lup mewakili berapa benda di koleksi sains? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-018.png)
 
 
 
-A. semua biji yang pasti masih hidup selamanya
-B. 2 biji baru pada hari itu saja
-C. 1 wadah baru
-D. 1 biji yang sudah pernah tercatat berkecambah
+- **A.** 1 lup
+- **B.** 3 lup
+- **C.** 4 lup
+- **D.** 2 lup
 
-**Kunci: D.** Arti simbol dinyatakan satu biji secara kumulatif hingga hari tersebut. Simbol itu tidak menyatakan wadah baru ataupun jaminan hidup selamanya.
+**Kunci: D.** Legenda menyatakan satu ikon mewakili dua lup. Jumlah ikon perlu diterjemahkan sebelum dihitung.
 
-## 19. Mudah
+## 19. Mudah — ID 63078
 
 Seorang anak menyatakan “semua batu di bumi berwarna abu-abu” setelah melihat dua batu. Masalah kesimpulannya ialah ....
 
-A. cakupannya jauh melebihi dua benda yang diamati
-B. semua benda harus berwarna sama dengan batu pertama
-C. pengamatan harus dihapus jika bendanya hanya dua
-D. dua batu pasti tidak boleh diamati
+- **A.** cakupannya jauh melebihi dua benda yang diamati
+- **B.** semua benda harus berwarna sama dengan batu pertama
+- **C.** pengamatan harus dihapus jika bendanya hanya dua
+- **D.** dua batu pasti tidak boleh diamati
 
 **Kunci: A.** Dua sampel mendukung catatan tentang sampel itu, bukan seluruh batu di bumi. Batas jumlah dan jenis yang diamati perlu diperhatikan.
 
-## 20. Mudah
+## 20. Mudah — ID 63080
 
 Hasil uji pertama 4 cm dan kedua 7 cm. Agar pembaca tahu mana hasil pertama, penulisan perlu ....
 
-A. harga alat sebagai pengganti urutan
-B. jumlah huruf nama penulis
-C. label urutan atau waktu yang jelas
-D. warna sampul buku saja
+- **A.** harga alat sebagai pengganti urutan
+- **B.** jumlah huruf nama penulis
+- **C.** label urutan atau waktu yang jelas
+- **D.** warna sampul buku saja
 
 **Kunci: C.** Label urutan menghubungkan angka dengan kejadian. Angka tanpa konteks dapat tertukar maknanya.
 
-## 21. Mudah
+## 21. Mudah — ID 63082
 
 Bukti yang paling sesuai untuk kalimat “tanaman ini mempunyai 5 daun yang terlihat” ialah ....
 
-A. dugaan jumlah daun tanaman lain
-B. hitungan daun pada pengamatan tanaman itu
-C. cerita bahwa semua tanaman harus punya lima daun
-D. warna potnya saja
+- **A.** dugaan jumlah daun tanaman lain
+- **B.** hitungan daun pada pengamatan tanaman itu
+- **C.** cerita bahwa semua tanaman harus punya lima daun
+- **D.** warna potnya saja
 
 **Kunci: B.** Bukti perlu merujuk objek dan ciri yang disebut. Jumlah daun tanaman lain tidak menggantikan hitungan pada tanaman ini.
 
-## 22. Mudah
+## 22. Mudah — ID 63084
 
 Bila pengamatan dilakukan ulang dengan cara sama, tujuannya antara lain ....
 
-A. memeriksa apakah hasil cenderung terulang atau bervariasi
-B. memaksa seluruh angka menjadi identik
-C. menjamin dugaan selalu benar
-D. menghapus semua hasil sebelumnya
+- **A.** memeriksa apakah hasil cenderung terulang atau bervariasi
+- **B.** memaksa seluruh angka menjadi identik
+- **C.** menjamin dugaan selalu benar
+- **D.** menghapus semua hasil sebelumnya
 
 **Kunci: A.** Ulangan dapat menunjukkan konsistensi dan variasi. Hasil yang tidak sama tetap dicatat dan dicari kemungkinan penyebabnya.
 
-## 23. Mudah
+## 23. Mudah — ID 63086
 
-Pada hari 4, jumlah Q dan R di gambar ialah .... 
+Dua baris pada tabel memiliki jumlah kartu deskripsi yang sama. Manakah baris itu? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-023.png)
 
 
 
-A. keduanya 0
-B. Q lebih banyak 1 biji
-C. sama, masing-masing 4 biji
-D. R lebih banyak 2 biji
+- **A.** P dan Q
+- **B.** P dan R
+- **C.** Q dan R
+- **D.** Ketiga baris
 
-**Kunci: C.** Kedua sel pada hari empat masing-masing menunjukkan empat. Jumlah yang sama pada satu hari tidak berarti riwayat sebelum dan sesudahnya pasti sama.
+**Kunci: C.** Q dan R masing-masing empat kartu, sedangkan P lima.
 
-## 24. Mudah
+## 24. Mudah — ID 63088
 
 Catatan “saya belum melihat kupu-kupu pagi ini” berarti ....
 
-A. kupu-kupu tidak pernah ada pada pagi hari
-B. pengamat belum menjumpainya pada pengamatan itu
-C. tidak ada kupu-kupu di seluruh daerah
-D. semua kupu-kupu pasti mati
+- **A.** kupu-kupu tidak pernah ada pada pagi hari
+- **B.** pengamat belum menjumpainya pada pengamatan itu
+- **C.** tidak ada kupu-kupu di seluruh daerah
+- **D.** semua kupu-kupu pasti mati
 
 **Kunci: B.** Pernyataan dibatasi pengamat dan waktu. Tidak terlihat tidak otomatis berarti tidak ada di semua tempat.
 
-## 25. Mudah
+## 25. Mudah — ID 63090
 
-Sebelum mengukur panjang kecambah, titik awal pengukuran perlu disepakati agar ....
+Dua anak mengukur pita kertas dengan penggaris. Mengapa hasil harus ditulis dengan satuan panjang yang sesuai?
 
-A. semua kecambah dipaksa sama panjang
-B. hasil antar pengamat memakai acuan yang sebanding
-C. penggaris tidak perlu satuan
-D. jumlah biji berubah sesuai keinginan
+- **A.** Agar semua pita harus sama panjang.
+- **B.** Agar kedua catatan dapat dibandingkan dengan makna yang sama.
+- **C.** Agar angka tidak diperlukan.
+- **D.** Agar setiap pengukuran otomatis benar.
 
-**Kunci: B.** Acuan yang sama membantu membuat perbandingan adil. Prosedur tidak mengubah benda agar hasilnya cocok.
+**Kunci: B.** Satuan yang sama membantu pembandingan. Pengukuran dan pembacaan alat tetap harus diperiksa.
 
-## 26. Mudah
+## 26. Mudah — ID 63092
 
 Data cuaca selama tiga hari berbunyi cerah, hujan, cerah. Kesimpulan langsung yang sesuai ialah ....
 
-A. hujan tidak mungkin terjadi lagi
-B. seluruh bulan pasti hanya cerah
-C. dua dari tiga hari yang dicatat cerah
-D. besok pasti hujan
+- **A.** hujan tidak mungkin terjadi lagi
+- **B.** seluruh bulan pasti hanya cerah
+- **C.** dua dari tiga hari yang dicatat cerah
+- **D.** besok pasti hujan
 
 **Kunci: C.** Dua hari cerah ada pada catatan tersebut. Prediksi berikutnya mungkin dibuat, tetapi tidak menjadi kepastian hanya dari tiga hari.
 
-## 27. Mudah
+## 27. Mudah — ID 63094
 
 Buku pengamatan terkena air sehingga satu angka tak terbaca. Langkah yang tepat ialah ....
 
-A. menyalin angka teman tanpa memeriksa objeknya
-B. menandai bagian hilang dan mencari catatan asli atau pengukuran yang dapat diperiksa
-C. mengarang angka agar semua kolom terisi
-D. menganggap angka hilang pasti nol
+- **A.** menyalin angka teman tanpa memeriksa objeknya
+- **B.** menandai bagian hilang dan mencari catatan asli atau pengukuran yang dapat diperiksa
+- **C.** mengarang angka agar semua kolom terisi
+- **D.** menganggap angka hilang pasti nol
 
 **Kunci: B.** Keterbatasan catatan perlu ditampilkan. Sumber asli atau uji yang sesuai dapat membantu, tetapi dugaan tidak ditulis seolah bukti lama yang sudah pasti.
 
-## 28. Mudah
+## 28. Mudah — ID 63096
 
 Sebuah gambar alat terlihat besar karena dicetak diperbesar. Untuk mengetahui ukuran bendanya, kita perlu ....
 
-A. warna bingkai
-B. panjang judul gambar
-C. skala gambar atau ukuran asli yang dicatat
-D. jumlah orang yang melihat
+- **A.** warna bingkai
+- **B.** panjang judul gambar
+- **C.** skala gambar atau ukuran asli yang dicatat
+- **D.** jumlah orang yang melihat
 
 **Kunci: C.** Ukuran tampilan berbeda dari ukuran fisik. Skala atau pengukuran asli menghubungkan keduanya.
 
-## 29. Mudah
+## 29. Mudah — ID 63098
 
 Guru berkata “hasil ini berlaku untuk lima sampel yang kita uji”. Kalimat itu membantu ....
 
-A. membatasi kesimpulan sesuai cakupan data
-B. membuat sampel yang tidak diuji menjadi pasti sama
-C. menghilangkan kebutuhan bukti
-D. menyatakan semua benda di dunia sudah diuji
+- **A.** membatasi kesimpulan sesuai cakupan data
+- **B.** membuat sampel yang tidak diuji menjadi pasti sama
+- **C.** menghilangkan kebutuhan bukti
+- **D.** menyatakan semua benda di dunia sudah diuji
 
 **Kunci: A.** Batas cakupan mencegah hasil sampel kecil dinyatakan berlaku otomatis untuk semua objek lain.
 
-## 30. Mudah
+## 30. Mudah — ID 63100
 
 Dalam catatan tiga pengukuran 2, 2, 3 cm, hasil yang muncul paling sering ialah ....
 
-A. 2 cm
-B. 7 cm
-C. 3 cm
-D. tidak ada karena semua angka berbeda
+- **A.** 2 cm
+- **B.** 7 cm
+- **C.** 3 cm
+- **D.** tidak ada karena semua angka berbeda
 
 **Kunci: A.** Dua sentimeter muncul dua kali, tiga sekali. Tujuh adalah jumlah, bukan nilai yang paling sering tampak.
 
-## 31. Sedang
+## 31. Sedang — ID 63102
 
-Pada gambar, tambahan biji P yang baru tercatat antara hari 2 dan 4 ialah .... 
+Setiap simbol batu pada piktogram mewakili satu gambar batu dalam album. Berapa selisih jumlah ilustrasi P dan Q? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-031.png)
 
 
 
-A. 2 biji
-B. 7 biji
-C. 3 biji
-D. 5 biji
+- **A.** 2 gambar
+- **B.** 4 gambar
+- **C.** 3 gambar
+- **D.** 8 gambar
 
-**Kunci: C.** Jumlah kumulatif naik dari dua menjadi lima. Lima dikurangi dua memberi tiga tambahan baru pada selang itu; lima bukan semuanya baru pada hari empat.
+**Kunci: C.** P memiliki lima ikon dan Q dua ikon. Selisih lima dikurangi dua adalah tiga gambar.
 
-## 32. Sedang
+## 32. Sedang — ID 63104
 
-Tiga sampel kertas yang diuji menyerap 2, 3, 2 sendok air. Kesimpulan yang sesuai data tanpa memperluas berlebihan ialah ....
+Tiga pengamatan batu berukuran kecil menghasilkan catatan panjang 2, 3, dan 2 cm. Manakah kesimpulan yang tidak melebihi bukti itu?
 
-A. pada tiga uji ini hasilnya antara 2 dan 3 sendok
-B. hasil 2 harus dihapus karena bukan terbesar
-C. tiga sendok tidak pernah terjadi
-D. semua kertas di dunia selalu menyerap tepat 3 sendok
+- **A.** Ketiga hasil berada antara 2 dan 3 cm.
+- **B.** Semua batu di bumi panjangnya 3 cm.
+- **C.** Hasil dua tidak perlu dicatat.
+- **D.** Ketiga hasil sama persis.
 
-**Kunci: A.** Rentang dua sampai tiga mencakup hasil yang dicatat. Ia tidak menyatakan hukum untuk semua kertas atau semua keadaan.
+**Kunci: A.** Nilai minimum dua dan maksimum tiga. Batas kesimpulan merujuk pada tiga batu yang dicatat, bukan semua batu.
 
-## 33. Sedang
+## 33. Sedang — ID 63106
 
-Catatan hari Senin tanaman 8 cm dan Rabu 10 cm, tetapi Selasa kosong. Yang dapat dipastikan ialah ....
+Tabel koleksi sains mencatat sampel A berlabel 8 cm, B tanpa keterangan panjang, C 10 cm. Nina mengisi B dengan 9 cm karena berada di tengah urutan. Apa kesalahannya?
 
-A. Selasa pasti 10 cm karena sama dengan hari terakhir
-B. Selasa pasti 0 cm karena kolomnya kosong
-C. Selasa pasti 9 cm karena pertumbuhan selalu sama tiap hari
-D. bertambah 2 cm antara Senin dan Rabu, tetapi panjang Selasa belum tercatat
+- **A.** B pasti 10 cm.
+- **B.** B sudah diketahui 0 cm.
+- **C.** B selalu mempunyai panjang rata-rata.
+- **D.** Nomor B belum memiliki data panjang, sehingga 9 cm hanyalah tebakan.
 
-**Kunci: D.** Selisih dua ujung diketahui, tetapi pembagian pertambahan pada setiap hari belum diukur. Nilai tengah tidak otomatis dapat diisi melalui tebakan pertumbuhan seragam.
+**Kunci: D.** Posisi dalam urutan tidak menentukan panjang benda. Catatan B harus ditandai belum tersedia sampai sumbernya diperiksa.
 
-## 34. Sedang
+## 34. Sedang — ID 63108
 
 Hasil percobaan berbeda dari dugaan bahwa semua benda akan tenggelam: satu benda justru mengapung pada uji. Pernyataan yang tepat ialah ....
 
-A. hasil mengapung harus dihapus agar dugaan tetap benar
-B. satu benda mengapung membuktikan semua benda selalu mengapung
-C. dugaan semua tenggelam perlu diperbaiki karena ada hasil yang tidak cocok
-D. tidak boleh membuat dugaan sebelum uji apa pun
+- **A.** hasil mengapung harus dihapus agar dugaan tetap benar
+- **B.** satu benda mengapung membuktikan semua benda selalu mengapung
+- **C.** dugaan semua tenggelam perlu diperbaiki karena ada hasil yang tidak cocok
+- **D.** tidak boleh membuat dugaan sebelum uji apa pun
 
 **Kunci: C.** Satu contoh yang tidak tenggelam menentang kata semua pada dugaan. Hasil itu juga belum cukup untuk membaliknya menjadi semua pasti mengapung.
 
-## 35. Sedang
+## 35. Sedang — ID 63110
 
-Dalam gambar, R tetap tercatat 4 pada hari 4 dan 6. Kesimpulan yang sesuai makna kumulatif ialah .... 
+Apa arti angka yang sama pada kedua kolom dalam baris R? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-035.png)
 
 
 
-A. tidak ada tambahan biji yang baru tercatat berkecambah pada selang itu
-B. empat kecambah pasti tidak tumbuh sama sekali
-C. data membuktikan semua proses di wadah berhenti
-D. seluruh biji R telah mati pada hari 6
+- **A.** Jumlah ilustrasi pada kedua kategori sama.
+- **B.** Kedua kategori pasti berisi benda yang sama.
+- **C.** Tidak ada gambar pada kelompok R.
+- **D.** Semua bentuk dan warna kedua benda sama.
 
-**Kunci: A.** Angka menghitung biji yang pernah berkecambah, bukan panjang kecambah atau seluruh kegiatan di wadah. Ketiadaan tambahan hitungan tidak berarti tidak ada pertumbuhan atau perubahan lain.
+**Kunci: A.** Tabel menunjukkan jumlah yang sama, tetapi tidak menyamakan identitas atau ciri benda di kedua kategori.
 
-## 36. Sedang
+## 36. Sedang — ID 63112
 
-Pot A ditaruh dekat jendela dan disiram setiap hari, B di tempat gelap dan jarang disiram. A lebih tinggi setelah seminggu. Kesimpulan bahwa cahaya satu-satunya penyebab ....
+Bacaan R memuat ilustrasi batu berwarna abu-abu. Bacaan S memuat ilustrasi batu berwarna cokelat. Seorang siswa menyatakan semua perbedaan batu hanya berkaitan dengan warna. Apa kelemahan kesimpulannya?
 
-A. pasti benar karena hanya tinggi akhir yang penting
-B. tidak memerlukan pemeriksaan lain
-C. belum terisolasi karena cara menyiram juga berbeda
-D. pasti salah karena cahaya tidak pernah berpengaruh
+- **A.** Warna tidak pernah menjadi ciri benda.
+- **B.** Semua batu pasti sama bentuknya.
+- **C.** Dua gambar hanya memperlihatkan sebagian ciri; ciri lain belum dijelaskan.
+- **D.** Gambar berbeda tidak dapat dijelaskan sama sekali.
 
-**Kunci: C.** Dua faktor berbeda sekaligus. Uji untuk cahaya perlu menjaga air dan keadaan lain sebanding, bukan menganggap hasil akhir memisahkan penyebab dengan sendirinya.
+**Kunci: C.** Warna dapat diamati, tetapi gambar atau label tersebut belum memberi bukti tentang seluruh sifat batu.
 
-## 37. Sedang
+## 37. Sedang — ID 63114
 
 Dua kartu masing-masing memuat 3 gambar ikan. Kartu I satu gambar berarti 1 ikan, kartu II berarti 2 ikan. Selisih jumlah ikan sebenarnya ialah ....
 
-A. 6 ikan
-B. 0 ikan
-C. 9 ikan
-D. 3 ikan
+- **A.** 6 ikan
+- **B.** 0 ikan
+- **C.** 9 ikan
+- **D.** 3 ikan
 
 **Kunci: D.** Kartu I berarti tiga, kartu II enam. Simbol yang sama banyak tidak berarti jumlah benda sama jika artinya berbeda; selisihnya tiga.
 
-## 38. Sedang
+## 38. Sedang — ID 63116
 
 Catatan hasil uji 5, 6, 5, 7 ditulis ulang menjadi 5, 5, 6, 7. Perubahan itu ....
 
-A. mengubah urutan penyajian tetapi tidak mengubah kumpulan nilai
-B. mengubah jumlah hasil menjadi lebih banyak
-C. membuat angka terbesar menjadi 5
-D. menghilangkan semua nilai 6
+- **A.** mengubah urutan penyajian tetapi tidak mengubah kumpulan nilai
+- **B.** mengubah jumlah hasil menjadi lebih banyak
+- **C.** membuat angka terbesar menjadi 5
+- **D.** menghilangkan semua nilai 6
 
 **Kunci: A.** Keempat nilai tetap ada dengan banyak kemunculan sama. Namun jika urutan waktu penting, urutan asli tetap perlu disimpan dan tidak dianggap sama sebagai riwayat kejadian.
 
-## 39. Sedang
+## 39. Sedang — ID 63118
 
 Tiga anak masing-masing menghitung daun pada tanaman berbeda. Hasilnya 4, 6, 5. Apakah perbedaan itu pasti kesalahan menghitung?
 
-A. ya; semua tanaman harus punya jumlah daun sama
-B. tidak; objek yang dihitung memang berbeda sehingga jumlah dapat berbeda
-C. ya; angka paling kecil selalu salah
-D. tidak, karena penghitungan tidak pernah bisa salah
+- **A.** ya; semua tanaman harus punya jumlah daun sama
+- **B.** tidak; objek yang dihitung memang berbeda sehingga jumlah dapat berbeda
+- **C.** ya; angka paling kecil selalu salah
+- **D.** tidak, karena penghitungan tidak pernah bisa salah
 
 **Kunci: B.** Perbedaan hasil dapat berasal dari objek berbeda, walaupun kesalahan menghitung juga perlu diperiksa bila ada alasan. Data ini saja tidak menentukan satu anak salah.
 
-## 40. Sedang
+## 40. Sedang — ID 63120
 
-Pada diagram, wadah yang paling banyak tercatat berkecambah pada hari 2 belum sama dengan yang terbanyak pada hari 6. Pasangan yang benar ialah .... 
+Pada tabel ilustrasi, kelompok manakah yang paling banyak memiliki gambar daun dan kelompok mana paling banyak memiliki gambar batu? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-040.png)
 
 
 
-A. R pada kedua hari
-B. Q pada hari 2, P pada hari 6
-C. P pada hari 2, Q pada hari 6
-D. Q pada kedua hari
+- **A.** P untuk daun; Q untuk batu.
+- **B.** Q untuk daun; P untuk batu.
+- **C.** R untuk keduanya.
+- **D.** P untuk keduanya.
 
-**Kunci: B.** Hari dua Q memiliki tiga, lebih dari P dua dan R satu. Hari enam P memiliki enam, lebih dari Q lima dan R empat. Urutan dapat berubah sepanjang pengamatan.
+**Kunci: B.** Kolom Daun menunjukkan Q paling banyak, sedangkan kolom Batu menunjukkan P paling banyak.
 
-## 41. Sedang
+## 41. Sedang — ID 63122
 
 Satu pengukuran panjang tertulis 12 tanpa satuan. Teman lain menulis 10 cm. Pernyataan bahwa yang pertama pasti lebih panjang ....
 
-A. tidak berhubungan dengan alat ukur apa pun
-B. pasti salah karena 12 selalu lebih kecil dari 10
-C. belum dapat dipastikan sebelum satuannya diketahui
-D. pasti benar karena 12 lebih besar daripada 10
+- **A.** tidak berhubungan dengan alat ukur apa pun
+- **B.** pasti salah karena 12 selalu lebih kecil dari 10
+- **C.** belum dapat dipastikan sebelum satuannya diketahui
+- **D.** pasti benar karena 12 lebih besar daripada 10
 
 **Kunci: C.** Dua angka dapat dibandingkan sebagai panjang bila satuannya sebanding. Dua belas milimeter, dua belas sentimeter dan dua belas petak tidak otomatis sama.
 
-## 42. Sedang
+## 42. Sedang — ID 63124
 
-Dua pengamatan memakai jadwal berbeda: P 10 menit dan Q 5 menit, lalu P menjumpai lebih banyak burung. Agar membandingkan banyak perjumpaan pada waktu setara, perlu ....
+Satu daftar berisi gambar benda yang telah diberi nama. Daftar lain berisi gambar yang telah diberi nama dan warna. Apakah jumlah dari kedua daftar bisa langsung dianggap sama maknanya?
 
-A. menghapus Q karena diamati lebih singkat
-B. langsung menyebut tempat P selalu punya burung lebih banyak
-C. membandingkan warna buku pencatat
-D. menyamakan durasi atau memperhitungkan perbedaan durasinya
+- **A.** Ya, kata gambar membuat seluruh aturan sama.
+- **B.** Ya, warna tidak pernah bisa dicatat.
+- **C.** Tidak, karena nama benda tidak boleh ditulis.
+- **D.** Belum tentu, syarat masuk ke kedua daftar berbeda.
 
-**Kunci: D.** Kesempatan pengamatan bertambah jika waktunya lebih lama. Durasi harus diperhatikan sebelum menyimpulkan perbedaan lokasi atau banyak hewan.
+**Kunci: D.** Daftar kedua memiliki syarat tambahan. Sebelum membandingkan jumlah, pembaca perlu memahami arti masing-masing daftar.
 
-## 43. Sedang
+## 43. Sedang — ID 63126
 
 Seorang anak menulis “daun ini pasti sakit” hanya dari melihat satu bercak. Catatan yang memisahkan bukti dari dugaan ialah ....
 
-A. terlihat satu bercak; penyebabnya masih perlu diperiksa
-B. seluruh tanaman pasti tidak bisa hidup
-C. semua bercak selalu berasal dari penyebab sama
-D. pasti sakit dan penyebabnya sudah terlihat langsung
+- **A.** terlihat satu bercak; penyebabnya masih perlu diperiksa
+- **B.** seluruh tanaman pasti tidak bisa hidup
+- **C.** semua bercak selalu berasal dari penyebab sama
+- **D.** pasti sakit dan penyebabnya sudah terlihat langsung
 
 **Kunci: A.** Bercak adalah ciri yang tampak, sedangkan diagnosis sebab memerlukan bukti lebih jauh. Dugaan dapat dicatat sebagai kemungkinan, bukan hasil yang sudah dipastikan.
 
-## 44. Sedang
+## 44. Sedang — ID 63128
 
 Dua hasil uji disalin dari satu foto yang sama. Untuk menilai banyak bukti mandiri, kedua salinan itu ....
 
-A. selalu membuktikan dua percobaan sudah dilakukan
-B. pasti memberi dua hasil berlawanan
-C. tidak otomatis menjadi dua pengamatan mandiri yang berbeda
-D. membuat foto asli tidak perlu diperiksa
+- **A.** selalu membuktikan dua percobaan sudah dilakukan
+- **B.** pasti memberi dua hasil berlawanan
+- **C.** tidak otomatis menjadi dua pengamatan mandiri yang berbeda
+- **D.** membuat foto asli tidak perlu diperiksa
 
 **Kunci: C.** Salinan yang berasal dari satu rekaman tetap memiliki sumber kejadian sama. Jumlah berkas tidak sama dengan jumlah uji mandiri.
 
-## 45. Sedang
+## 45. Sedang — ID 63130
 
 Dalam satu data, hasil terbesar 9 cm dan terkecil 4 cm. Selisih keduanya ialah ....
 
-A. 13 cm
-B. 4 cm
-C. 9 cm
-D. 5 cm
+- **A.** 13 cm
+- **B.** 4 cm
+- **C.** 9 cm
+- **D.** 5 cm
 
 **Kunci: D.** Sembilan dikurangi empat lima. Selisih membantu merangkum rentang, tetapi tidak menunjukkan berapa banyak hasil di antaranya.
 
-## 46. Sedang
+## 46. Sedang — ID 63132
 
-Gambar biji pada hari 6 memiliki total yang sudah pernah tercatat sebanyak .... 
+Dari tabel tiga kelompok, berapa jumlah seluruh keterangan yang sudah lengkap dan yang seharusnya tersedia? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-046.png)
 
 
 
-A. 18 biji dari 18
-B. 15 biji dari 18 biji seluruhnya
-C. 9 biji dari 18
-D. 15 wadah baru
+- **A.** 18 lengkap dari 18.
+- **B.** 14 lengkap dari 18.
+- **C.** 12 lengkap dari 18.
+- **D.** 9 lengkap dari 14.
 
-**Kunci: B.** Jumlah P/Q/R pada hari enam adalah enam ditambah lima ditambah empat, yaitu lima belas. Tiga wadah masing-masing enam memberi total delapan belas biji.
+**Kunci: B.** P enam, Q tiga dan R lima, total empat belas. Tiga kelompok masing-masing memerlukan enam, yaitu delapan belas.
 
-## 47. Sedang
+## 47. Sedang — ID 63134
 
-Catatan “tidak terlihat serangga pada 10 menit pengamatan pagi” paling tepat dipakai untuk menyimpulkan ....
+Sebuah ensiklopedia hanya menampilkan foto dua jenis kupu-kupu. Rina menyimpulkan hanya ada dua jenis kupu-kupu di dunia. Apa yang harus diperbaiki?
 
-A. pengamatan tidak dilakukan sama sekali
-B. pada tempat dan waktu itu pengamat tidak menemukannya
-C. tidak pernah ada serangga di tempat itu sepanjang tahun
-D. semua serangga pasti mati
+- **A.** Seluruh foto kupu-kupu harus dihapus.
+- **B.** Kesimpulan hanya menyatakan ada dua jenis yang ditampilkan buku itu.
+- **C.** Semua kupu-kupu pasti sama jenisnya.
+- **D.** Kedua foto membuktikan tidak ada jenis lain.
 
-**Kunci: B.** Kesimpulan mempertahankan batas waktu, tempat dan cara melihat. Hasil tidak ditemukan tetap merupakan data, tetapi bukan bukti ketiadaan mutlak untuk semua waktu.
+**Kunci: B.** Isi buku terbatas pada contoh yang dimuat. Tidak cukup untuk menyimpulkan seluruh keragaman di dunia.
 
-## 48. Sedang
+## 48. Sedang — ID 63136
 
 Tabel mencatat suhu pada pagi dan siang, tetapi tidak malam. Klaim yang langsung didukung ialah ....
 
-A. suhu sepanjang malam pasti sama dengan siang
-B. suhu malam pasti nol
-C. perbandingan suhu pagi dan siang yang tercatat
-D. seluruh hari mempunyai suhu tetap
+- **A.** suhu sepanjang malam pasti sama dengan siang
+- **B.** suhu malam pasti nol
+- **C.** perbandingan suhu pagi dan siang yang tercatat
+- **D.** seluruh hari mempunyai suhu tetap
 
 **Kunci: C.** Data yang tersedia dapat dibandingkan dalam cakupannya. Waktu yang tidak diukur tidak boleh diisi pasti hanya karena ada data dua waktu lain.
 
-## 49. Sedang
+## 49. Sedang — ID 63138
 
 Tiga ulangan dilakukan dengan cara sama. Mengapa hasil satu ulangan yang paling disukai tidak sebaiknya dipilih sendirian sebagai seluruh laporan?
 
-A. karena dapat mengabaikan variasi dan hasil lain yang relevan
-B. karena dugaan tidak perlu bukti
-C. karena angka besar selalu salah
-D. karena semua percobaan hanya boleh dilakukan sekali
+- **A.** karena dapat mengabaikan variasi dan hasil lain yang relevan
+- **B.** karena dugaan tidak perlu bukti
+- **C.** karena angka besar selalu salah
+- **D.** karena semua percobaan hanya boleh dilakukan sekali
 
 **Kunci: A.** Seluruh hasil memberi gambaran lebih lengkap daripada hanya satu pilihan. Bila ada ulangan terganggu, alasannya dicatat, bukan disembunyikan karena hasilnya tidak disukai.
 
-## 50. Sedang
+## 50. Sedang — ID 63140
 
 Pada data 2, 4, 6, dugaan berikutnya 8 hanya layak disebut pasti jika ....
 
-A. jumlah hasil sebelumnya selalu tiga
-B. warna catatan merah
-C. semua angka di alam selalu bertambah 2
-D. aturan model memang menyatakan setiap langkah bertambah 2
+- **A.** jumlah hasil sebelumnya selalu tiga
+- **B.** warna catatan merah
+- **C.** semua angka di alam selalu bertambah 2
+- **D.** aturan model memang menyatakan setiap langkah bertambah 2
 
 **Kunci: D.** Pola beberapa angka dapat mendukung perkiraan, tetapi tidak menjamin aturan selanjutnya tanpa ketentuan atau bukti tambahan. Dalam model dengan aturan eksplisit, delapan dapat ditentukan.
 
-## 51. Sedang
+## 51. Sedang — ID 63142
 
 Dua penggaris berbeda menunjukkan panjang daun 8 cm dan 80 mm. Guru menjelaskan 10 mm sama dengan 1 cm. Data itu ....
 
-A. tidak dapat dibandingkan walau konversinya diberikan
-B. pasti berbeda karena 80 lebih besar daripada 8
-C. pasti salah karena dua alat tidak boleh sama
-D. dapat menyatakan panjang sama setelah satuan disamakan
+- **A.** tidak dapat dibandingkan walau konversinya diberikan
+- **B.** pasti berbeda karena 80 lebih besar daripada 8
+- **C.** pasti salah karena dua alat tidak boleh sama
+- **D.** dapat menyatakan panjang sama setelah satuan disamakan
 
 **Kunci: D.** Delapan sentimeter setara delapan kelompok sepuluh milimeter, yaitu delapan puluh. Angka mentah tidak dibandingkan sebelum satuan diperhatikan.
 
-## 52. Sedang
+## 52. Sedang — ID 63144
 
 Pada satu hari, A ditulis 5 daun dan B 7 daun. Hari berikutnya, label tanaman tertukar tanpa perubahan tanaman. Angka berdasarkan nama label ....
 
-A. tidak pernah terpengaruh identitas sampel
-B. pasti membuktikan kedua tanaman mati
-C. dapat tertukar tanpa membuktikan tanaman mendadak bertukar jumlah daun
-D. pasti menunjukkan seluruh daun berpindah sendiri
+- **A.** tidak pernah terpengaruh identitas sampel
+- **B.** pasti membuktikan kedua tanaman mati
+- **C.** dapat tertukar tanpa membuktikan tanaman mendadak bertukar jumlah daun
+- **D.** pasti menunjukkan seluruh daun berpindah sendiri
 
 **Kunci: C.** Label membantu menautkan hasil dengan objek. Kesalahan label dapat mengubah cerita data meskipun objek fisik tidak berubah dengan cara yang dibayangkan.
 
-## 53. Sedang
+## 53. Sedang — ID 63146
 
 Sebuah hasil pengukuran tercatat di luar tiga hasil lain yang berdekatan. Langkah paling berguna ialah ....
 
-A. memeriksa catatan asli dan kondisi uji sebelum memutuskan perlakuannya
-B. langsung menghapusnya agar pola rapi
-C. mengganti nilainya tanpa catatan
-D. langsung menjadikannya bukti seluruh hasil lain salah
+- **A.** memeriksa catatan asli dan kondisi uji sebelum memutuskan perlakuannya
+- **B.** langsung menghapusnya agar pola rapi
+- **C.** mengganti nilainya tanpa catatan
+- **D.** langsung menjadikannya bukti seluruh hasil lain salah
 
 **Kunci: A.** Hasil berbeda dapat berasal dari kejadian nyata atau kesalahan. Pemeriksaan sumber dan kondisi diperlukan sebelum menyebutnya tidak sah atau mengabaikannya.
 
-## 54. Sedang
+## 54. Sedang — ID 63148
 
 Data pengamatan cuaca di halaman sekolah tidak otomatis menggambarkan cuaca di seluruh kota karena ....
 
-A. semua tempat di kota pasti bercuaca berlawanan
-B. cakupan tempat yang diamati masih terbatas
-C. data hanya benar jika tidak diberi lokasi
-D. pengamatan di halaman selalu tidak berguna
+- **A.** semua tempat di kota pasti bercuaca berlawanan
+- **B.** cakupan tempat yang diamati masih terbatas
+- **C.** data hanya benar jika tidak diberi lokasi
+- **D.** pengamatan di halaman selalu tidak berguna
 
 **Kunci: B.** Lokasi membantu membatasi makna data. Pengamatan setempat tetap berguna, tetapi perlu bukti lokasi lain sebelum diperluas ke seluruh kota.
 
-## 55. Sedang
+## 55. Sedang — ID 63150
 
 Dua pengamatan daun memakai cara hitung berbeda: yang satu menghitung seluruh daun terlihat, yang lain hanya daun besar. Agar hasil dapat dibandingkan, perlu ....
 
-A. menyamakan atau menjelaskan aturan daun mana yang dihitung
-B. memilih angka terbesar sebagai aturan
-C. menghapus seluruh data tanpa mencatat perbedaannya
-D. hanya menyamakan nama penulis
+- **A.** menyamakan atau menjelaskan aturan daun mana yang dihitung
+- **B.** memilih angka terbesar sebagai aturan
+- **C.** menghapus seluruh data tanpa mencatat perbedaannya
+- **D.** hanya menyamakan nama penulis
 
 **Kunci: A.** Aturan memasukkan objek menentukan makna jumlah. Dua angka dapat berbeda karena cakupannya, bukan semata kesalahan aritmetika.
 
-## 56. Sedang
+## 56. Sedang — ID 63152
 
-Dari hari 2 ke 6 pada gambar, jumlah kumulatif Q naik dari 3 menjadi 5. Banyak biji tambahan yang baru tercatat ialah .... 
+Papan data mencatat jumlah kumulatif gambar batu yang sudah diberi nama pada dua tahap. Berapa gambar tambahan yang baru diberi nama pada tahap kedua? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-056.png)
 
 
 
-A. 3 biji
-B. 5 biji
-C. 8 biji
-D. 2 biji
+- **A.** 3 gambar
+- **B.** 5 gambar
+- **C.** 8 gambar
+- **D.** 2 gambar
 
-**Kunci: D.** Selisih lima dengan tiga adalah dua. Menambah dua angka kumulatif menghitung kembali biji yang sudah tercatat pada pengamatan awal.
+**Kunci: D.** Dua catatan merupakan hitungan kumulatif pada kumpulan yang sama. Lima dikurangi tiga berarti dua tambahan baru.
 
-## 57. Sedang
+## 57. Sedang — ID 63154
 
-Tiga kartu bukti menunjukkan tanggal sama tetapi semuanya memotret pot yang berbeda. Untuk membandingkan perubahan SATU pot dari waktu ke waktu, ....
+Tiga foto menunjukkan tiga benda berbeda, masing-masing berketerangan P, Q, R. Apakah tiga foto itu otomatis menjadi urutan perubahan satu benda?
 
-A. kartu itu belum memberikan urutan waktu dari objek yang sama
-B. pilih foto yang paling terang sebagai akhir
-C. cukup mengurutkan harga pot
-D. tanggal sama berarti semua pot merupakan satu objek
+- **A.** Tidak, identitas bendanya berbeda.
+- **B.** Ya, urutan foto selalu berarti satu benda berubah.
+- **C.** Ya, semua foto berasal dari benda P.
+- **D.** Tidak, karena foto tidak dapat menjadi catatan.
 
-**Kunci: A.** Perubahan sepanjang waktu membutuhkan identitas objek serta waktu yang jelas. Foto tiga pot pada satu tanggal berbeda dari foto satu pot pada tiga tanggal.
+**Kunci: A.** Perbandingan perubahan satu benda harus tetap merujuk pada identitas benda yang sama. Tiga benda berbeda bukan riwayat satu benda.
 
-## 58. Sedang
+## 58. Sedang — ID 63156
 
-Hasil uji dipakai untuk memilih bahan yang menahan air paling sedikit 5 sendok. Angka P 4, Q 6, R 5. Yang memenuhi syarat pada uji ialah ....
+Di perpustakaan, catatan P memiliki empat gambar, Q enam, dan R lima. Untuk latihan membaca piktogram diperlukan lembar yang memiliki sedikitnya lima gambar. Lembar mana memenuhi?
 
-A. P dan R
-B. P dan Q
-C. P, Q, dan R
-D. Q dan R
+- **A.** P dan Q
+- **B.** P dan R
+- **C.** Ketiganya
+- **D.** Q dan R
 
-**Kunci: D.** Sedikitnya lima mencakup lima dan enam, tidak empat. Hasil pada ambang tepat lima tetap memenuhi.
+**Kunci: D.** Lima atau lebih mencakup Q enam dan R lima. P empat belum memenuhi.
 
-## 59. Sedang
+## 59. Sedang — ID 63158
 
 Satu jenis hasil dicatat dengan simbol bintang dan lainnya lingkaran. Warna tidak diberi arti. Jika cetakan berubah dari warna ke hitam-putih tetapi bentuk tetap jelas, ....
 
-A. semua angka otomatis menjadi nol
-B. jenis hasil pasti bertukar
-C. data masih dapat dibaca melalui bentuk dan legenda yang sama
-D. seluruh pengamatan berubah secara fisik
+- **A.** semua angka otomatis menjadi nol
+- **B.** jenis hasil pasti bertukar
+- **C.** data masih dapat dibaca melalui bentuk dan legenda yang sama
+- **D.** seluruh pengamatan berubah secara fisik
 
 **Kunci: C.** Arti data disimpan melalui simbol dan legenda. Warna yang tidak mengodekan informasi penting dapat berubah tanpa mengubah hasil, selama bentuk tetap terbaca.
 
-## 60. Sedang
+## 60. Sedang — ID 63160
 
 Kalimat kesimpulan yang paling mudah diperiksa ialah ....
 
-A. benda ini paling bagus di seluruh dunia
-B. hasil pasti cocok karena penulis yakin
-C. pada empat uji ini, tiga hasil lebih dari 5 cm
-D. semuanya selalu benar tanpa melihat hasil
+- **A.** benda ini paling bagus di seluruh dunia
+- **B.** hasil pasti cocok karena penulis yakin
+- **C.** pada empat uji ini, tiga hasil lebih dari 5 cm
+- **D.** semuanya selalu benar tanpa melihat hasil
 
 **Kunci: C.** Kalimat tentang tiga dari empat uji yang lebih dari lima sentimeter menyebut cakupan dan ukuran yang dapat dicocokkan dengan data. Klaim sangat luas atau keyakinan pribadi saja tidak memberi bukti yang dapat diperiksa.
 
-## 61. Sulit
+## 61. Sulit — ID 63162
 
-Pada hari 6 di gambar, guru hendak memberi satu label untuk tiap biji yang BELUM pernah tercatat berkecambah. Banyak label dan pembagiannya ialah .... 
+Papan inventaris ilustrasi menyediakan enam tempat label untuk tiap kelompok P, Q, R. Lingkaran penuh berarti label sudah ada. Berapa label masih kosong seluruhnya dan pembagiannya? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
-
-
-
-A. 15 label: P 6, Q 5, R 4
-B. 3 label: P 1, Q 1, R 1
-C. 3 label: P 0, Q 1, R 2
-D. 18 label: masing-masing 6
-
-**Kunci: C.** Setiap wadah enam biji. Kekurangan dari jumlah itu pada hari enam ialah P nol, Q satu, R dua. Total tiga, tetapi pembagian rata satu per wadah tidak cocok dengan data. Label ini tidak menyebut bijinya mati.
-
-## 62. Sulit
-
-Seorang anak menjumlah seluruh angka pada baris P di gambar menjadi 2+5+6=13, lalu menyebut ada 13 biji berbeda yang berkecambah di P. Perbaikan yang sesuai ialah .... 
-
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-061.png)
 
 
 
-A. ada 5 biji berbeda karena hanya hari 4 yang sah
-B. hingga hari 6 tercatat 6 biji berbeda; jumlah 13 menghitung kembali biji yang sama pada beberapa hari
-C. ada 13 biji berbeda karena seluruh catatan selalu boleh dijumlah sebagai objek baru
-D. ada 2 biji berbeda karena biji baru sesudah hari 2 tidak boleh dihitung
+- **A.** 3 label: P 1, Q 1, R 1.
+- **B.** 15 label: P 6, Q 5, R 4.
+- **C.** 3 label: P 0, Q 1, R 2.
+- **D.** 18 label: masing-masing 6.
 
-**Kunci: B.** Hitungan bersifat kumulatif pada enam biji yang sama. Biji yang masuk catatan hari dua dapat muncul lagi dalam hitungan hari empat dan enam. Angka terakhir menunjukkan enam biji berbeda yang pernah tercatat, bukan tiga belas.
+**Kunci: C.** P penuh enam, Q lima, R empat. Kekurangannya nol, satu, dan dua, seluruhnya tiga.
 
-## 63. Sulit
+## 62. Sulit — ID 63164
 
-Tempat P diamati selama 4 menit dan tercatat 8 perjumpaan burung; Q selama 2 menit tercatat 6. Semua perjumpaan dicatat dengan aturan sama. Pernyataan yang sesuai ialah ....
+Daftar periksa P pada gambar mencatat jumlah halaman berbeda yang telah diperiksa hingga tahap tersebut. Siswa menjumlah semua angka pada tiap tahap dan mengira itu jumlah halaman berbeda. Apa perbaikannya? 
 
-A. P lebih banyak total perjumpaan, Q lebih banyak per menit pada catatan ini; belum membuktikan jumlah burung berbeda sebenarnya
-B. P pasti punya burung lebih banyak karena 8 lebih besar daripada 6
-C. P dan Q pasti sama karena keduanya diamati
-D. Q pasti hanya mempunyai 6 burung berbeda
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-062.png)
 
-**Kunci: A.** P setara dua perjumpaan per menit, Q tiga. Namun burung yang sama mungkin muncul lebih dari sekali, sehingga perjumpaan tidak otomatis individu berbeda. Dua batas perlu dipisahkan: durasi pengamatan dan identitas hewan yang muncul.
 
-## 64. Sulit
 
-Salinan catatan lain menyebut pada hari 4 P 7 biji, Q 4, R 4, tetapi total hari 4 yang sudah diverifikasi ialah 13. Tepat SATU angka wadah salah dan tiap wadah hanya 6 biji. Koreksi yang sesuai ialah ....
+- **A.** Jumlah halaman berbeda 13 karena ada tiga tahap.
+- **B.** Jumlah halaman berbeda adalah 6; penjumlahan 13 menghitung ulang halaman sebelumnya.
+- **C.** Jumlah halaman berbeda hanya 2.
+- **D.** Jumlah halaman berbeda 5 karena tahap tengah yang berlaku.
 
-A. R 4 menjadi 2; P 7 tetap
-B. Q 4 menjadi 2; P 7 tetap
-C. total 13 diubah menjadi 15; angka 7/4/4 dipertahankan
-D. P 7 menjadi 5; Q/R tetap 4
+**Kunci: B.** Data kumulatif menunjukkan tahap awal dua, tengah lima, akhir enam. Angka akhir mencakup halaman yang sebelumnya sudah dihitung; jumlah 13 bukan halaman berbeda.
 
-**Kunci: D.** Tujuh pada satu wadah melampaui enam biji yang tersedia sehingga angka P tidak mungkin benar. Dua angka lain tetap empat karena hanya satu angka wadah salah. Total tiga belas menyisakan lima untuk P. Mengubah Q atau R masih membiarkan P melampaui kapasitas.
+## 63. Sulit — ID 63166
 
-## 65. Sulit
+Katalog P memuat 8 gambar, enam sudah memiliki keterangan. Katalog Q memuat 5 gambar dan semuanya berketerangan. Rani memilih P sebagai katalog yang lebih lengkap karena angka enam lebih besar dari lima. Apa penilaian yang tepat?
+
+- **A.** P mempunyai lebih banyak gambar berketerangan, tetapi hanya Q semua gambarnya lengkap.
+- **B.** P seluruhnya lengkap karena enam lebih besar dari lima.
+- **C.** Q memiliki lebih banyak gambar berketerangan.
+- **D.** P dan Q sama-sama belum memiliki keterangan.
+
+**Kunci: A.** P enam dari delapan, sehingga masih dua tanpa keterangan. Q lima dari lima; seluruh gambar Q sudah berketerangan.
+
+## 64. Sulit — ID 63168
+
+Tiga kelompok menyediakan masing-masing paling banyak enam tempat kartu. Jumlah seluruh kartu terisi adalah 13. Catatan sementara P 7, Q 4, R 4; tepat satu catatan salah. Koreksi mana memenuhi kedua ketentuan?
+
+- **A.** P 7, Q 2, R 4.
+- **B.** P 7, Q 4, R 2.
+- **C.** P 7, Q 4, R 4.
+- **D.** P 5, Q 4, R 4.
+
+**Kunci: D.** P tidak mungkin tujuh karena hanya enam tempat. Q dan R tetap empat sehingga P bernilai 13-4-4=5.
+
+## 65. Sulit — ID 63170
 
 Sembilan kartu hasil pengamatan tertutup terdiri atas 5 kartu kondisi basah dan 4 kartu kering. Guru mengambil kartu tanpa melihat, satu per satu tanpa mengembalikan. Banyak kartu paling sedikit yang menjamin kedua kondisi sudah terwakili ialah ....
 
-A. 9 kartu
-B. 5 kartu
-C. 2 kartu
-D. 6 kartu
+- **A.** 9 kartu
+- **B.** 5 kartu
+- **C.** 2 kartu
+- **D.** 6 kartu
 
 **Kunci: D.** Dua dapat kebetulan berbeda, tetapi belum jaminan. Lima pertama masih mungkin semuanya basah. Pada kartu keenam, setidaknya satu harus kering, dan tidak mungkin keenamnya kering karena hanya ada empat. Jadi enam menjamin kedua jenis tanpa harus membuka semuanya.
 
-## 66. Sulit
+## 66. Sulit — ID 63172
 
-Dua pengamatan pada kolam yang sama masing-masing mencatat 4 ikan berbeda, tanpa menghitung ulang ikan yang sama di dalam satu catatan. Sedikitnya SATU ikan dipastikan muncul pada keduanya, tetapi identitas ikan lainnya belum jelas. Jumlah ikan BERBEDA yang terlihat pada gabungan dua catatan dapat berkisar ....
+Dua halaman album masing-masing memuat empat foto batu yang berbeda dalam satu halaman. Sedikitnya satu foto yang sama terdapat di kedua halaman, tetapi pengulangan lain belum diketahui. Jumlah foto berbeda di gabungan kedua halaman dapat berkisar ...
 
-A. tepat 7
-B. 4 sampai 7
-C. tepat 8
-D. 4 sampai 8
+- **A.** tepat 7 foto
+- **B.** 4 sampai 7 foto
+- **C.** 4 sampai 8 foto
+- **D.** tepat 8 foto
 
-**Kunci: B.** Paling sedikit empat jika keempat ikan pada dua catatan sama. Paling banyak tujuh jika hanya satu ikan yang berulang: empat ditambah empat dikurangi satu. Karena belum diketahui apakah ada pengulangan lain, tidak boleh menetapkan tepat tujuh. Ini jumlah berbeda yang terlihat, bukan seluruh isi kolam.
+**Kunci: B.** Paling sedikit empat jika kedua halaman berisi foto yang sama. Paling banyak tujuh jika hanya satu foto berulang. Banyak pengulangan lain belum diketahui.
 
-## 67. Sulit
+## 67. Sulit — ID 63174
 
-Alat X menampilkan dua kali panjang sebenarnya, alat Y menampilkan panjang sebenarnya. Daun P diukur dengan X dan tampil 12 satuan; daun Q dengan Y tampil 8 satuan. Penulis menyebut P lebih panjang 4. Hasil pembandingan yang benar ialah ....
+Di majalah, ilustrasi P dicetak dua kali ukuran gambar asalnya, sehingga tampil sepanjang 12 petak. Q dicetak pada ukuran asli sepanjang 8 petak. Berapa selisih panjang gambar asli, dan mana yang lebih panjang?
 
-A. Q lebih panjang 2 satuan setelah P dikoreksi menjadi 6
-B. P lebih panjang 4 karena 12 dikurangi 8 adalah 4
-C. keduanya sama karena berasal dari alat berbeda
-D. P lebih panjang 8 karena pembesaran menambah panjang fisik
+- **A.** Q lebih panjang 2 petak.
+- **B.** P lebih panjang 4 petak.
+- **C.** P lebih panjang 8 petak.
+- **D.** P dan Q sama panjang.
 
-**Kunci: A.** Angka dua belas pada X harus dibagi dua untuk memperoleh panjang enam. Q delapan dari alat yang tidak memperbesar. Selisihnya dua dan arahnya berlawanan dengan perbandingan angka tampilan mentah. Pembesaran alat tidak menambah panjang fisik daun.
+**Kunci: A.** Asli P ialah 12 dibagi 2, yaitu 6 petak. Q delapan petak. Selisih dua, Q lebih panjang.
 
-## 68. Sulit
+## 68. Sulit — ID 63176
 
 Tiga laporan jumlah dari SATU foto menuliskan 4, 4, 6. Dua laporan pertama dibuat dengan menyalin satu catatan yang sama, bukan menghitung ulang. Kesimpulan yang tepat ialah ....
 
-A. foto pasti menampilkan dua jumlah berbeda pada saat sama
-B. angka 6 pasti benar karena paling besar
-C. dua angka 4 belum menjadi dua pemeriksaan mandiri; foto asli perlu dihitung kembali untuk menyelesaikan perbedaan
-D. angka 4 pasti benar karena muncul dua kali
+- **A.** foto pasti menampilkan dua jumlah berbeda pada saat sama
+- **B.** angka 6 pasti benar karena paling besar
+- **C.** dua angka 4 belum menjadi dua pemeriksaan mandiri; foto asli perlu dihitung kembali untuk menyelesaikan perbedaan
+- **D.** angka 4 pasti benar karena muncul dua kali
 
 **Kunci: C.** Kemunculan dua salinan tidak menambah bukti penghitungan mandiri. Tidak ada dasar memilih angka benar hanya dari banyak salinan atau besar angkanya. Pemeriksaan ulang foto menjadi langkah yang langsung menyentuh sumber perselisihan.
 
-## 69. Sulit
+## 69. Sulit — ID 63178
 
-Di tiga wadah masing-masing 8 biji, jumlah yang pernah berkecambah pada hari 2 ialah A 1, B 2, C 3 dan pada hari 6 A 5, B 6, C 7. Foto pertengahan hilang, tetapi total saat itu 15 sudah diverifikasi. Hitungan kumulatif tidak berkurang. Banyak biji A pada pertengahan yang mungkin ialah ....
+Tiga folder A, B, C masing-masing berisi delapan halaman. Pada tahap awal, jumlah halaman yang sudah diperiksa adalah 1, 2, 3. Pada tahap akhir 5, 6, 7. Jumlah kumulatif pada tahap tengah 15; pemeriksaan halaman yang telah masuk catatan tetap dihitung. Berapa nilai A pada tahap tengah yang mungkin?
 
-A. tepat 5
-B. 2 sampai 5
-C. tepat 1
-D. 6 sampai 8
+- **A.** tepat 1
+- **B.** 2 sampai 5
+- **C.** tepat 5
+- **D.** 6 sampai 8
 
-**Kunci: B.** B/C pada pertengahan paling banyak enam/tujuh, total tiga belas. Agar total seluruhnya lima belas, A sedikitnya dua. A paling banyak lima karena pada hari enam baru lima secara kumulatif. Nilai dua, tiga, empat atau lima dapat dipadankan dengan B/C yang sesuai, jadi belum ada satu angka tunggal.
+**Kunci: B.** B/C bersama paling banyak 6+7=13, sehingga A sedikitnya 2. A tidak melebihi nilai akhir lima. Nilai 2,3,4,5 masing-masing bisa dipadankan dengan B/C yang memenuhi batas.
 
-## 70. Sulit
+## 70. Sulit — ID 63180
 
 Lima berkas hasil berasal dari sumber berikut: A hasil pengamatan 1, B salinan A, C foto dari pengamatan 2, D potongan C, E hasil pengamatan 3. Semua berkas terlihat berbeda nama. Banyak kejadian pengamatan mandiri yang terwakili ialah ....
 
-A. 5 kejadian
-B. 4 kejadian
-C. 2 kejadian
-D. 3 kejadian
+- **A.** 5 kejadian
+- **B.** 4 kejadian
+- **C.** 2 kejadian
+- **D.** 3 kejadian
 
 **Kunci: D.** A/B mewakili kejadian satu, C/D kejadian dua, E kejadian tiga. Salinan dan potongan dapat membantu membaca, tetapi tidak menciptakan kejadian uji baru. Pengelompokan mengikuti asal bukti, bukan nama berkas.
 
-## 71. Sulit
+## 71. Sulit — ID 63182
 
 Tiga lembar laporan harus memuat dua ulangan mandiri untuk tiap cara A/B/C. Saat ini tercatat A dua ulangan, B satu, C satu. Kemudian diketahui catatan C sebenarnya salinan ulangan B, bukan uji C. Banyak uji baru paling sedikit agar sasaran terpenuhi ialah ....
 
-A. 1 uji C saja
-B. 3 uji: satu B dan dua C
-C. 4 uji: dua A, satu B, satu C
-D. 2 uji: satu B dan satu C
+- **A.** 1 uji C saja
+- **B.** 3 uji: satu B dan dua C
+- **C.** 4 uji: dua A, satu B, satu C
+- **D.** 2 uji: satu B dan satu C
 
 **Kunci: B.** A sudah memiliki dua. B masih hanya satu pengamatan mandiri meskipun ada salinannya. C belum diuji sama sekali, sehingga perlu dua. Tambahan satu B ditambah dua C menjadi tiga, bukan dua seperti jika label salinan diterima sebagai uji baru.
 
-## 72. Sulit
+## 72. Sulit — ID 63184
 
-Rekaman biji pada gambar menunjukkan Q lebih banyak daripada P di hari 2, tetapi P lebih banyak daripada Q di hari 4. Pernyataan tentang keunggulan P SETELAH pengamatan hari 2 yang sesuai ialah .... 
+Tabel memuat jumlah ilustrasi untuk kelompok P dan Q menurut dua sumber katalog. Apa kesimpulan yang paling tepat berdasarkan tabel? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-072.png)
 
 
 
-A. pasti sudah sebelum hari 2 meskipun pada hari 2 P lebih sedikit
-B. pasti tepat hari 3 karena berada di tengah dua tanggal
-C. baru dapat terjadi sesudah hari 6
-D. sesudah pengamatan hari 2 dan paling lambat hari 4 P telah unggul; hari tepatnya pada selang itu belum dipastikan
+- **A.** P selalu lebih banyak di semua sumber.
+- **B.** Q selalu lebih banyak karena menang pada Sumber A.
+- **C.** Kedua kelompok memiliki jumlah sama pada kedua sumber.
+- **D.** Urutan jumlah P dan Q berbeda pada kedua sumber; tidak ada dasar menyatakan satu kelompok selalu lebih banyak.
 
-**Kunci: D.** Batas awal berasal dari Q yang masih lebih banyak pada hari dua; batas akhir berasal dari P yang sudah lebih banyak pada hari empat. Foto tidak memantau setiap saat di antaranya, sehingga tanggal atau jam pertama unggul kembali pada selang itu belum dapat dipilih satu secara pasti.
+**Kunci: D.** Sumber A: Q tiga, P dua. Sumber B: P lima, Q empat. Urutan berubah menurut sumber, bukan aturan bahwa satu kelompok selalu unggul.
 
-## 73. Sulit
+## 73. Sulit — ID 63186
 
-Delapan tanaman diperiksa. Lima bertambah panjang, empat bertambah jumlah daun, dan dua tidak mengalami SATU PUN dari kedua perubahan itu. Banyak tanaman yang mengalami kedua perubahan dan yang tepat satu perubahan ialah ....
+Delapan ilustrasi memiliki ruang untuk label warna dan bentuk. Lima sudah memiliki label warna, empat label bentuk, dan dua tidak memiliki satu pun dari kedua label itu. Berapa ilustrasi memiliki kedua label dan berapa hanya satu label?
 
-A. 3 mengalami keduanya, 5 tepat satu
-B. 5 mengalami keduanya, 1 tepat satu
-C. 3 mengalami keduanya, 3 tepat satu
-D. 1 mengalami keduanya, 7 tepat satu
+- **A.** 3 keduanya; 5 hanya satu.
+- **B.** 1 keduanya; 7 hanya satu.
+- **C.** 3 keduanya; 3 hanya satu.
+- **D.** 5 keduanya; 1 hanya satu.
 
-**Kunci: C.** Dua tidak mengalami satu pun berarti enam mengalami sedikitnya satu. Lima ditambah empat adalah sembilan hitungan, tiga lebih banyak daripada enam karena yang mengalami dua perubahan dihitung dua kali. Keduanya tiga; sisanya enam dikurangi tiga, yaitu tiga, mengalami tepat satu.
+**Kunci: C.** Enam ilustrasi telah memiliki sedikitnya satu label. Jumlah 5+4=9 menghitung tiga secara ganda. Tiga memiliki kedua label dan tiga dari enam lainnya hanya satu.
 
-## 74. Sulit
+## 74. Sulit — ID 63188
 
-Metode P berhasil pada 6 dari 8 sampel, Q pada 5 dari 5 sampel. Seorang anak memilih P karena jumlah berhasilnya lebih besar. Penilaian yang lengkap ialah ....
+Sebuah laporan memuat tiga kalimat: I semua contoh batu dalam laporan berwarna abu-abu; II tiga contoh batu berwarna abu-abu; III satu contoh batu berwarna cokelat. Gambar dan label asli mendukung II serta III. Manakah penilaian yang benar?
 
-A. P memiliki lebih banyak keberhasilan mentah, tetapi Q berhasil pada seluruh sampel yang diuji; jumlah sampel harus diperhatikan dan hasil belum menjamin semua uji berikutnya
-B. Q pasti tidak dapat dibandingkan sama sekali dengan data apa pun
-C. Q pasti selalu berhasil selamanya karena lima uji semuanya berhasil
-D. P pasti lebih baik pada semua keadaan karena 6 lebih dari 5
+- **A.** I perlu diubah karena contoh cokelat membantah klaim semua.
+- **B.** II dan III perlu diubah agar cocok dengan I.
+- **C.** I pasti benar karena ada tiga batu abu-abu.
+- **D.** Ketiga kalimat tidak pernah bisa merujuk pada laporan yang sama.
 
-**Kunci: A.** Enam memang lebih banyak daripada lima sebagai jumlah, tetapi delapan sampel P mencakup dua yang gagal, sedangkan lima Q semua berhasil. Cakupan dan kegagalan tidak boleh dihilangkan. Keberhasilan seluruh lima uji juga tidak menjadi jaminan tanpa batas untuk masa depan.
+**Kunci: A.** Tiga abu-abu tidak berarti semuanya abu-abu. Satu contoh cokelat yang terverifikasi cukup untuk membantah klaim I.
 
-## 75. Sulit
+## 75. Sulit — ID 63190
 
-Tiga prakiraan rekaan tentang tinggi satu tunas sama-sama cocok dengan data hari 2. Prediksi hari 3/hari 4 masing-masing: A 6/8 cm, B 5/8 cm, C 7/8 cm. Hanya satu prakiraan akan cocok dengan hasil baru. Untuk membedakannya lewat satu pengukuran, pilih ....
+Tiga dugaan mengenai sebuah benda pada ilustrasi berbunyi: A merah, bulat; B hijau, bulat; C kuning, bulat. Jika hanya satu dari tiga dugaan sesuai keterangan asli, bagian keterangan mana paling langsung membedakan ketiganya?
 
-A. ukur warna pot sebagai pengganti tinggi
-B. ukur hari 4 karena semua prediksinya 8
-C. ukur hari 2 lagi tanpa perubahan informasi
-D. ukur hari 3 karena ketiga prediksinya berbeda
+- **A.** Bentuk benda.
+- **B.** Jumlah huruf nama penulis.
+- **C.** Warna bingkai halaman.
+- **D.** Warna benda.
 
-**Kunci: D.** Hari tiga memberi tiga hasil pembeda: lima, enam, tujuh. Hari empat tidak membedakan karena semuanya memperkirakan delapan. Memilih waktu pengamatan didasarkan pada perbedaan prediksi, bukan sekadar tanggal paling akhir.
+**Kunci: D.** Ketiganya memperkirakan bentuk bulat, sehingga bentuk tidak membedakan. Warna berbeda pada setiap dugaan.
 
-## 76. Sulit
+## 76. Sulit — ID 63192
 
-Dua catatan menyebut tinggi tanaman berlabel P 4 cm pada Senin dan 6 cm pada Jumat. Catatan lain menyebut P tetap 4 cm, tetapi ternyata berasal dari tanaman berbeda yang juga berlabel P. Penilaian terhadap pertentangan itu ialah ....
+Catatan A menyebut batu P berwarna cokelat. Catatan B menyebut batu P berwarna abu-abu. Pemeriksa baru menyadari kedua nama P dipakai untuk dua batu berbeda. Apakah dua catatan pasti saling bertentangan?
 
-A. nama label sama selalu menjamin tanaman fisik sama
-B. belum merupakan pertentangan pada satu objek; identitas tanaman perlu dipisahkan sebelum membandingkan perubahan
-C. catatan terbesar pasti benar dan lainnya harus dihapus
-D. satu tanaman pasti sekaligus tinggi 4 dan 6 pada saat sama
+- **A.** Ya, dua batu tidak boleh berbeda warna.
+- **B.** Tidak, nama label sama belum berarti objek yang sama.
+- **C.** Ya, satu catatan harus dihapus tanpa cek.
+- **D.** Tidak, sebab warna batu tidak dapat dicatat.
 
-**Kunci: B.** Dua benda dapat menerima label sama karena kesalahan atau aturan berbeda. Perbandingan waktu perlu menelusuri objek fisik yang sama, bukan hanya huruf. Setelah identitas dipisahkan, kedua riwayat mungkin sama-sama sesuai pada tanaman masing-masing.
+**Kunci: B.** Dua benda berbeda bisa memiliki warna berbeda. Identitas sumber perlu dipastikan sebelum membandingkan catatan.
 
-## 77. Sulit
+## 77. Sulit — ID 63194
 
 Jumlah sampel tiga kelompok pada satu waktu sudah diverifikasi 9. Catatan A 4, B kosong, sedangkan C terbaca 2 atau 3. Catatan lain memastikan seluruh sampel B dapat dibagi menjadi pasangan tanpa sisa. Banyak B/C yang memenuhi seluruh informasi ialah ....
 
-A. B 4 dan C 1
-B. B 2 dan C 3
-C. B 0 dan C 5
-D. B 3 dan C 2
+- **A.** B 4 dan C 1
+- **B.** B 2 dan C 3
+- **C.** B 0 dan C 5
+- **D.** B 3 dan C 2
 
 **Kunci: B.** Setelah A empat, B/C bersama-sama lima. Jika C dua, B tiga yang tidak dapat dipasangkan seluruhnya; jika C tiga, B dua yang dapat dipasangkan. Jadi B dua dan C tiga. Angka B tidak diperoleh dengan menganggap kosong pasti nol, melainkan menggabungkan total, dua calon C, dan aturan pasangan.
 
-## 78. Sulit
+## 78. Sulit — ID 63196
 
-Empat kartu jumlah burung pada empat waktu berbeda berisi 2, 3, 4, 5, masing-masing sekali. Angka tidak kumulatif dan urutan waktu hilang. Catatan asli memastikan hasil TERAKHIR 5 dan hasil PERTAMA bukan 2. Banyak urutan waktu yang masih mungkin ialah ....
+Empat ilustrasi buku memiliki nomor 2, 3, 4, 5, masing-masing sekali. Catatan penyusunan memastikan ilustrasi terakhir bernomor 5 dan ilustrasi pertama bukan 2. Berapa susunan nomor yang masih mungkin?
 
-A. 1 urutan
-B. 2 urutan
-C. 6 urutan
-D. 4 urutan
+- **A.** 1 susunan
+- **B.** 2 susunan
+- **C.** 6 susunan
+- **D.** 4 susunan
 
-**Kunci: D.** Angka terakhir lima sudah tetap. Posisi pertama dapat tiga atau empat. Jika pertama tiga, dua angka tengah dapat 2/4 atau 4/2; jika pertama empat, tengah dapat 2/3 atau 3/2. Ada empat urutan lengkap. Mengurutkan kecil ke besar justru memulai dua, yang bertentangan dengan catatan pertama.
+**Kunci: D.** Pertama boleh 3 atau 4. Masing-masing menyisakan dua kemungkinan urutan tengah; terakhir tetap 5. Jadi 2×2=4.
 
-## 79. Sulit
+## 79. Sulit — ID 63198
 
-Tiga wadah A/B/C masing-masing perlu diamati pada DUA hari berbeda. Pada satu hari, dua pengamat hanya dapat menangani dua wadah berbeda; satu pengamat satu wadah. Tidak ada catatan awal. Banyak hari paling sedikit dan salah satu jadwal yang memenuhi ialah ....
+Tiga gambar A, B, C perlu memiliki dua jenis keterangan: nama dan warna. Pada lembar pertama hanya A dan B memiliki nama; pada lembar kedua B dan C memiliki warna. Berapa isian yang masih kurang agar setiap gambar memiliki keduanya?
 
-A. 4 hari adalah minimum karena setiap wadah wajib sendirian
-B. 2 hari: A/B, A/C
-C. 3 hari: A/B, A/B, A/C
-D. 3 hari: A/B, A/C, B/C
+- **A.** 1 isian: nama C saja.
+- **B.** 3 isian: nama A, warna A, nama C.
+- **C.** 2 isian: warna B dan nama B.
+- **D.** 2 isian: warna A dan nama C.
 
-**Kunci: D.** Perlu enam pengamatan wadah, karena tiga wadah masing-masing dua hari. Kapasitas satu hari dua wadah membuat sedikitnya tiga hari. Jadwal A/B, A/C, B/C memberi A dua hari, B dua, C dua. Jadwal berulang A/B, A/B, A/C membuat C tampil sekali dan A tiga, sehingga jumlah hari saja belum cukup tanpa pembagian tepat.
+**Kunci: D.** A punya nama tetapi belum warna. B punya keduanya. C punya warna tetapi belum nama. Dua isian diperlukan.
 
-## 80. Sulit
+## 80. Sulit — ID 63200
 
-Dua sesi pengamatan dapat dipilih dari P/Q/R, tiap sesi hanya sekali. Sampel antarsesi berbeda, tidak ada yang diperiksa ulang di sesi lain. Banyak sampel yang dapat diperiksa pada P dipastikan 5–7, Q 3–6, R tepat 4. Biaya masing-masing P 4 token, Q 2, R 3. Agar sedikitnya 9 sampel TERJAMIN diperiksa dengan biaya terkecil, pilih ....
+Tiga bundel gambar memiliki jumlah halaman berketerangan: P 5–7, Q 3–6, R tepat 4. Pilih tepat dua bundel yang menjamin sedikitnya sembilan halaman berketerangan. Halaman pada setiap bundel berbeda. Pasangan mana yang memenuhi?
 
-A. P saja, biaya 4 token
-B. P dan R, biaya 7 token
-C. Q dan R, biaya 5 token
-D. P dan Q, biaya 6 token
+- **A.** P dan Q
+- **B.** P dan R
+- **C.** Q dan R
+- **D.** Semua pasangan
 
-**Kunci: B.** Jaminan memakai batas bawah. P/Q hanya menjamin delapan, Q/R tujuh, sedangkan P/R menjamin sembilan. Satu P pun belum menjamin sembilan. Biaya lebih murah yang hanya mungkin mencapai sasaran tidak memenuhi kata terjamin.
+**Kunci: B.** Batas bawah P dan R adalah 5+4=9. P+Q baru menjamin 8 dan Q+R menjamin 7.
 
-## 81. Sulit
+## 81. Sulit — ID 63202
 
-Untuk satu catatan tambahan hari 5 pada diagram, total ketiga wadah dipastikan 14 biji yang pernah berkecambah. Hitungan kumulatif tidak berkurang. Semua kemungkinan pembagian P/Q/R pada hari 5 yang sesuai dua tanggal di sekelilingnya ialah .... 
+Tabel pemeriksaan halaman menunjukkan nilai tahap 1 dan 3. Di tahap 2, jumlah P+Q+R tercatat 14. Jumlah kumulatif tidak berkurang. Pembagian pada tahap 2 yang mungkin adalah ... 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-081.png)
 
 
 
-A. 6/4/4 atau 5/5/4
-B. 6/5/3 atau 5/4/5
-C. 6/4/4 saja
-D. 5/5/4 saja
+- **A.** 6,4,4 atau 5,5,4
+- **B.** 6,5,3 atau 5,4,5
+- **C.** hanya 6,4,4
+- **D.** hanya 5,5,4
 
-**Kunci: A.** P pada hari lima di antara lima dan enam; Q di antara empat dan lima; R tetap empat karena pada hari empat dan enam sudah empat. Total empat belas berarti P/Q bersama sepuluh. Pilihannya enam/empat atau lima/lima, keduanya masih mungkin. Memasukkan R tiga atau lima melanggar batas kumulatif di antara dua catatan.
+**Kunci: A.** P berada antara 5 dan 6, Q antara 4 dan 5, R tepat 4. Jumlah P+Q harus 10. Hanya 6+4 atau 5+5 memenuhi.
 
-## 82. Sulit
+## 82. Sulit — ID 63204
 
-Daftar dua pengamat untuk daun pada tanaman sama: K melihat A/B/C/D, L melihat C/D/E/F. Huruf berbeda berarti daun berbeda, dan ada bagian tanaman tertutup yang mungkin memuat daun lain. Yang dapat disimpulkan ialah ....
+Katalog K menampilkan ilustrasi batu A, B, C, D. Katalog L menampilkan C, D, E, F. Huruf berbeda menunjukkan ilustrasi berbeda. Galeri belum menerbitkan daftar lengkap seluruh ilustrasinya. Kesimpulan mana yang tepat?
 
-A. tepat 8 daun seluruh tanaman karena 4 ditambah 4
-B. hanya 2 daun yang sah karena hanya yang dilihat bersama boleh dihitung
-C. sedikitnya 6 daun teridentifikasi; belum diketahui total seluruh daun
-D. tepat 4 daun karena C/D muncul dua kali
+- **A.** Galeri tepat delapan ilustrasi.
+- **B.** Hanya C dan D yang dapat dihitung.
+- **C.** Sedikitnya enam ilustrasi berbeda diketahui; jumlah seluruh galeri belum pasti.
+- **D.** Galeri tepat empat ilustrasi.
 
-**Kunci: C.** Gabungan identitas ialah A/B/C/D/E/F, enam daun. C/D tidak dihitung dua kali. Karena ada bagian belum terlihat, mungkin masih ada daun tambahan. Maka enam adalah batas yang terlihat, bukan kepastian seluruhnya.
+**Kunci: C.** Gabungannya A sampai F, enam ilustrasi berbeda. C/D dihitung sekali. Masih mungkin ada ilustrasi lain di galeri.
 
-## 83. Sulit
+## 83. Sulit — ID 63206
 
 Dua gambar batang dirancang dengan garis dasar mulai dari angka 4. Nilai A 6 dan B 8, sehingga panjang batang dari garis dasar tampak 2 dan 4. Teman menyebut B memiliki dua kali nilai A karena batangnya dua kali panjang. Penilaian yang sesuai ialah ....
 
-A. tidak ada perbedaan nilai karena garis dasar sama
-B. nilai A sebenarnya 2 dan B 4 meskipun labelnya 6 dan 8
-C. selisih nilai sebenarnya 2; panjang batang terpotong itu tidak membuktikan 8 dua kali 6
-D. B benar dua kali A karena 4 dua kali 2 pada cetakan
+- **A.** tidak ada perbedaan nilai karena garis dasar sama
+- **B.** nilai A sebenarnya 2 dan B 4 meskipun labelnya 6 dan 8
+- **C.** selisih nilai sebenarnya 2; panjang batang terpotong itu tidak membuktikan 8 dua kali 6
+- **D.** B benar dua kali A karena 4 dua kali 2 pada cetakan
 
 **Kunci: C.** Nilai yang dilabel adalah enam dan delapan; selisih dua. Garis dasar empat membuat bagian yang digambar menjadi dua dan empat, tetapi pengurangan acuan mengubah perbandingan panjang tampilan. Dua kali enam adalah dua belas, bukan delapan.
 
-## 84. Sulit
+## 84. Sulit — ID 63208
 
-Tiga kali hitungan panjang dilakukan pada benda sama. Dua alat selalu berselisih 2 satuan: X 3/6/9, Y 5/8/11. Skala antargaris kedua alat sama dan satu alat mungkin mempunyai titik nol bergeser. Yang tetap didukung tanpa tahu alat mana yang benar ialah ....
+Ada tiga nilai pada kartu asli: 3, 6, 9. Salinan cetak menambahkan angka dua pada setiap nilai sehingga tertulis 5, 8, 11. Apa yang tetap sama dan apa yang berubah?
 
-A. kenaikan tiap tahap 3 pada kedua catatan; panjang mutlak sebenarnya belum dipastikan
-B. kenaikan sebenarnya 2 karena itu selisih antardua alat
-C. panjang sebenarnya pasti angka Y karena lebih besar
-D. panjang sebenarnya pasti selalu angka X karena lebih kecil
+- **A.** Selisih antarangka berurutan tetap tiga; nilai tertulis berubah.
+- **B.** Selisih antarangka selalu dua.
+- **C.** Nilai asli pasti sama dengan salinan.
+- **D.** Kumpulan nilai sama sekali tidak berubah.
 
-**Kunci: A.** Kedua deret sama-sama bertambah tiga antar pengamatan. Pergeseran nol yang tetap dapat mempertahankan selisih perubahan walaupun bacaan mutlak berbeda. Selisih dua antar alat bukan pertambahan benda dari satu waktu ke waktu berikutnya.
+**Kunci: A.** Baik 6-3 dan 9-6 maupun 8-5 dan 11-8 bernilai tiga. Tambahan tetap dua mengubah nilai, tetapi tidak mengubah selisih antarangka.
 
-## 85. Sulit
+## 85. Sulit — ID 63210
 
-Sepuluh wadah dihitung dengan batas 0–8 objek per wadah. Delapan angka yang terbaca masing-masing antara 4–6 dan jumlahnya 40. Total sepuluh wadah yang diverifikasi 50, tetapi dua angka tersisa tertutup. Penilaian klaim “semua wadah berisi 4–6” serta pemeriksaan paling sedikit untuk mengetahui kedua angka hilang ialah ....
+Sepuluh halaman katalog masing-masing memuat 0–8 gambar. Delapan angka terbaca berjumlah 40 dan setiap angka antara 4–6. Dua angka hilang, tetapi jumlah seluruhnya 50 sudah dipastikan. Bagaimana menilai klaim semua halaman memuat 4–6 gambar?
 
-A. klaim pasti salah; kedua angka hilang harus 2 dan 8
-B. klaim pasti benar; tidak perlu membuka angka apa pun
-C. klaim belum terjamin; wajib membuka kedua angka karena total tidak berguna
-D. klaim belum terjamin; membuka satu angka asli cukup, sebab angka lainnya diperoleh dari jumlah 10 yang tersisa
+- **A.** Pasti benar karena semua delapan angka terbaca memenuhi.
+- **B.** Pasti salah karena dua angka hilang harus 2 dan 8.
+- **C.** Belum pasti dan jumlah dua angka hilang juga tidak diketahui.
+- **D.** Belum pasti; dua angka hilang berjumlah 10, misalnya bisa 5 dan 5 atau 2 dan 8.
 
-**Kunci: D.** Dua wadah tersisa berjumlah sepuluh. Pasangan lima/lima memenuhi rentang, tetapi dua/delapan tidak, dan keduanya masih sesuai batas 0–8. Jadi klaim belum dipastikan. Satu angka yang dibuka dapat dikurangkan dari sepuluh untuk mengetahui pasangan; tanpa membuka apa pun masih ada beberapa kemungkinan.
+**Kunci: D.** Jumlah tersisa 50-40=10. Pasangan 5/5 memenuhi klaim, pasangan 2/8 tidak. Keduanya cocok dengan batas 0–8, jadi klaim belum terjamin.
 
-## 86. Sulit
+## 86. Sulit — ID 63212
 
-Dua cara direncanakan diuji masing-masing 6 kali. P selesai enam uji dengan 4 berhasil. Q baru selesai empat uji dan seluruhnya berhasil; dua uji Q belum dilakukan. Jika hasil tiap uji hanya berhasil/tidak, banyak keberhasilan Q setelah seluruh enam selesai dan perbandingannya dengan P ialah ....
+Dua buku masing-masing berisi enam ilustrasi. Buku P sudah diperiksa seluruhnya, empat keterangan benar. Buku Q baru diperiksa empat ilustrasi dan semuanya benar; dua belum diperiksa. Berapa jumlah keterangan benar Q yang mungkin jika seluruhnya selesai dicek?
 
-A. pasti 6; uji yang belum dilakukan wajib berhasil
-B. pasti 4; uji yang belum dilakukan wajib gagal
-C. 2 sampai 4; Q pasti lebih sedikit daripada P
-D. 4 sampai 6; Q bisa sama dengan P atau lebih banyak pada enam uji itu, belum pasti lebih banyak
+- **A.** Pasti 6 karena empat awal benar.
+- **B.** Pasti 4 karena sisanya belum diperiksa.
+- **C.** 2 sampai 4 sehingga Q pasti lebih sedikit.
+- **D.** 4 sampai 6; bisa sama dengan P atau lebih banyak.
 
-**Kunci: D.** Empat keberhasilan Q sudah tercatat. Dua uji tersisa dapat menambah nol, satu atau dua, sehingga jumlah akhir empat sampai enam. P empat, jadi Q masih dapat sama ataupun lebih banyak. Ini batas pada enam uji yang direncanakan, bukan jaminan mutu umum atau hasil seluruh percobaan masa depan.
+**Kunci: D.** Empat sudah benar, dua sisanya dapat menambah nol, satu, atau dua. Q bisa berjumlah empat, lima, atau enam. P empat.
 
-## 87. Sulit
+## 87. Sulit — ID 63214
 
-Tiga laporan tentang dua wadah berjumlah total 10 biji menyebut “P 4”, “Q 6”, “P 5”. Tepat SATU dari tiga laporan salah. Jumlah P/Q yang sesuai ialah ....
+Dua kelompok gambar P dan Q berjumlah sepuluh. Tiga laporan berbunyi “P 4”, “Q 6”, “P 5”. Tepat satu dari tiga laporan salah. Berapa jumlah P dan Q?
 
-A. P 5 dan Q 5
-B. P 3 dan Q 7
-C. P 6 dan Q 4
-D. P 4 dan Q 6
+- **A.** P 5 dan Q 5.
+- **B.** P 3 dan Q 7.
+- **C.** P 6 dan Q 4.
+- **D.** P 4 dan Q 6.
 
-**Kunci: D.** Dua laporan P 4 dan P 5 tidak dapat sama-sama benar, sehingga satu di antaranya sudah harus salah. Karena tepat satu salah, laporan Q 6 benar. Total sepuluh memberi P empat, sehingga yang salah adalah P 5. Memilih P lima akan membuat Q 6 salah juga.
+**Kunci: D.** Dua laporan P saling bertentangan sehingga salah satunya salah. Laporan Q enam harus benar. Total sepuluh memberi P empat; laporan P lima yang salah.
 
-## 88. Sulit
+## 88. Sulit — ID 63216
 
-Dua anak memakai definisi berbeda untuk menghitung kecambah. A setiap biji yang pernah mengeluarkan akar, B kecambah hidup yang tampak saat itu. Setelah satu kecambah mati, hitungan A 5 dan B 4 dapat ....
+Rani menghitung semua gambar batu yang ada di album, termasuk yang tanpa label. Dito hanya menghitung gambar batu yang sudah diberi label. Rani mendapat lima, Dito empat. Apakah salah satu hasil pasti salah?
 
-A. membuktikan biji baru masuk ke wadah
-B. sama-sama sesuai definisi masing-masing; makna hitungannya tidak boleh disatukan tanpa penjelasan
-C. membuktikan salah satu pasti menghitung salah karena objek sama
-D. berarti jumlah kumulatif harus turun menjadi 4
+- **A.** Ya, hasil hitungan harus selalu sama meskipun aturannya berbeda.
+- **B.** Tidak, aturan hitung berbeda; bisa ada satu gambar batu belum berlabel.
+- **C.** Ya, lima selalu salah jika dibandingkan empat.
+- **D.** Tidak, karena aturan hitung tidak berpengaruh.
 
-**Kunci: B.** Biji yang pernah berkecambah tetap masuk hitungan kumulatif A, sedangkan yang mati dapat tidak lagi masuk hitungan kecambah hidup B. Angka berbeda dapat berasal dari definisi berbeda. Perbandingan memerlukan definisi yang disamakan atau diterangkan.
+**Kunci: B.** Jika ada lima gambar dan satu belum berlabel, dua hitungan benar menurut aturan masing-masing. Definisi harus disebut sebelum membandingkan.
 
-## 89. Sulit
+## 89. Sulit — ID 63218
 
-Jumlah biji yang PERNAH berkecambah dicatat hari 2=2, hari 4=5, hari 6=4. Biji sama tanpa penambahan/pemindahan, dan hitungan hari 2 serta 6 telah diverifikasi. Nilai hari 4 yang masih mungkin beserta alasan koreksi ialah ....
+Jumlah halaman berbeda yang sudah diperiksa tercatat tahap awal 2, tengah 5, akhir 4. Angka awal dan akhir sudah diverifikasi benar; daftar kumulatif tidak berkurang. Angka tengah yang mungkin adalah ...
 
-A. tepat 4 saja meskipun tidak ada foto hari 4
-B. 2 sampai 4; catatan 5 tidak cocok dengan hitungan kumulatif akhir 4
-C. 5 tetap benar karena satu kecambah mungkin mati
-D. tepat 0 karena hari 4 salah
+- **A.** tepat 4 saja
+- **B.** 2 sampai 4
+- **C.** 5 masih benar
+- **D.** tepat 0
 
-**Kunci: B.** Hitungan kumulatif yang benar tidak kurang dari dua pada awal dan tidak lebih dari empat pada akhir. Maka hari empat dapat dua, tiga, atau empat; lima harus diperiksa. Kematian setelah berkecambah tidak menghapus status pernah berkecambah, sehingga bukan alasan hitungan kumulatif turun.
+**Kunci: B.** Kumulatif tengah tidak boleh kurang dari awal dua atau lebih dari akhir empat. Jadi dua, tiga, atau empat mungkin; lima tidak konsisten.
 
-## 90. Sulit
+## 90. Sulit — ID 63220
 
-Untuk memeriksa dugaan “cahaya satu-satunya penyebab”, dua pot dibandingkan: P terang–air cukup, Q gelap–air kurang. Satu pot tambahan R gelap–air cukup diusulkan. Alasan yang paling kuat ialah ....
+Laporan A menghitung seluruh gambar pada halaman besar. Laporan B hanya menghitung gambar berwarna pada halaman kecil. Jumlahnya berbeda. Mengapa belum tepat menyatakan perbedaan hanya karena ukuran halaman?
 
-A. R memberi pembanding dengan P untuk cahaya pada air sama, dan dengan Q untuk air pada cahaya sama
-B. R langsung membuktikan dugaan pasti benar sebelum diukur
-C. R tidak menambah pembanding karena nama pot berbeda
-D. R harus diubah semua cirinya agar hasil lebih tegas
+- **A.** Aturan menghitung gambar juga berbeda, bukan hanya ukuran halaman.
+- **B.** Ukuran halaman tidak pernah dapat dibandingkan.
+- **C.** Semua gambar berwarna pasti dihitung dua kali.
+- **D.** Dua laporan selalu memberi jumlah sama.
 
-**Kunci: A.** R memisahkan dua faktor yang semula berubah bersama. Hasil R tetap perlu diamati; desain yang lebih baik bukan bukti bahwa salah satu dugaan pasti benar sebelum pengukuran dilakukan.
+**Kunci: A.** Jumlah bergantung pada apa yang dihitung. A mencakup semua, B hanya berwarna. Perbedaan aturan ikut membatasi kesimpulan tentang ukuran halaman.
 
-## 91. Sulit
+## 91. Sulit — ID 63222
 
-Sebuah uji terdiri atas tiga langkah teramati: suhu diukur, sampel diletakkan, lalu hasil akhir dicatat. Teman hanya melihat langkah terakhir dan menyebut tidak pernah ada pengukuran suhu. Dua foto lama menunjukkan alat suhu pada langkah awal beserta angka. Penilaian yang sesuai ialah ....
+Tiga foto dari proses penyusunan laporan menunjukkan gambar awal, lembar pencatatan, dan hasil akhir. Rina hanya melihat hasil akhir dan mengatakan tidak pernah ada lembar pencatatan. Foto kedua memperlihatkan lembar itu. Apa penilaian yang benar?
 
-A. klaim tidak pernah tidak didukung oleh penglihatan satu langkah dan bertentangan dengan catatan langkah awal
-B. semua foto lama tidak boleh digunakan sebagai bukti
-C. klaim pasti benar karena langkah terakhir tidak menampilkan alat
-D. angka suhu harus dihapus karena tidak berada di foto akhir
+- **A.** Klaim Rina bertentangan dengan bukti foto kedua; foto akhir saja tidak merekam seluruh proses.
+- **B.** Klaim Rina benar karena foto akhir tidak menampilkan lembar.
+- **C.** Foto kedua tidak boleh digunakan sebagai bukti.
+- **D.** Semua angka dalam laporan pasti salah.
 
-**Kunci: A.** Ketiadaan alat pada satu tahap tidak berarti alat tidak digunakan pada tahap lain. Catatan awal yang berwaktu relevan memberikan bukti tambahan. Urutan kegiatan dan cakupan pengamatan perlu digabung sebelum memakai kata tidak pernah.
+**Kunci: A.** Foto pada satu tahap tidak memperlihatkan semua tahap. Foto kedua menjadi bukti adanya lembar pencatatan.
 
-## 92. Sulit
+## 92. Sulit — ID 63224
 
-Biji dalam diagram diamati lagi pada hari 8, tetapi tidak ada hasil hari 8 di soal. Teman memperkirakan Q akan 6 dan R akan 5 dengan meneruskan pola. Penilaian yang tepat ialah .... 
+Tabel memuat jumlah halaman yang sudah diperiksa pada tiga tahap. Tidak ada aturan kenaikan yang ditetapkan. Siswa meneruskan pola dan menulis angka tahap berikutnya seolah sudah dicatat. Apa koreksinya? 
 
-![Ilustrasi soal](gambar/catatan-biji.png)
+![Ilustrasi tabel dan data pengamatan](gambar/revisi-sains2-data-092.png)
 
 
 
-A. pasti benar karena semua biji bertambah satu setiap dua hari
-B. pasti salah karena tidak ada biji dapat berkecambah sesudah hari 6
-C. boleh sebagai dugaan untuk diperiksa, tetapi hasil hari 8 belum dipastikan dan R sebelumnya tidak selalu bertambah
-D. hasil hari 8 harus diisi nol karena belum disediakan
+- **A.** Semua angka berikut wajib bertambah satu.
+- **B.** Data berikut harus diisi nol.
+- **C.** Tandai sebagai dugaan, bukan data teramati; jumlah berikutnya belum diketahui.
+- **D.** Pola selalu menjamin hasil berikutnya.
 
-**Kunci: C.** Q naik satu pada dua selang yang dicatat, tetapi itu belum menjamin selanjutnya sama. R naik tiga lalu tetap, bukan pola tambah satu. Prediksi dapat diajukan dengan alasan, namun tidak ditulis seolah sudah diukur.
+**Kunci: C.** Catatan yang tersedia dapat menjadi dasar perkiraan. Tanpa aturan atau data tahap berikut, perkiraan tidak dapat disebut hasil pengamatan.
 
-## 93. Sulit
+## 93. Sulit — ID 63226
 
 Catatan ukuran empat sampel kehilangan judul satuan. Salinan lain memastikan angka A 2, B 3, C 4, D 5 semuanya SENTIMETER. Diagram rencana memakai satu kotak untuk 1 cm. Jika semua digambar berjajar tanpa tumpang tindih, panjang dan hal yang tidak boleh disimpulkan ialah ....
 
-A. 9 kotak total karena dua angka tengah tidak perlu dihitung
-B. 14 kotak total; belum memberi urutan waktu perubahan satu benda
-C. 5 kotak total karena hanya nilai terbesar yang dijumlah
-D. 14 kotak total dan pasti menunjukkan satu benda tumbuh 2 ke 5
+- **A.** 9 kotak total karena dua angka tengah tidak perlu dihitung
+- **B.** 14 kotak total; belum memberi urutan waktu perubahan satu benda
+- **C.** 5 kotak total karena hanya nilai terbesar yang dijumlah
+- **D.** 14 kotak total dan pasti menunjukkan satu benda tumbuh 2 ke 5
 
 **Kunci: B.** Dua ditambah tiga ditambah empat ditambah lima empat belas. Keempat nilai berasal dari sampel berbeda, sehingga tidak otomatis menjadi riwayat satu objek dari kecil ke besar. Susunan gambar ukuran bukan pengganti identitas dan waktu pengamatan.
 
-## 94. Sulit
+## 94. Sulit — ID 63228
 
-Dua kelompok mencatat daun dengan aturan sama. Kelompok I melihat tanaman A/B, kelompok II melihat B/C; hasil per tanaman yang sudah diverifikasi A 3, B 4, C 5. Jika laporan kelompok langsung dijumlah, kesalahan dan total daun berbeda yang seharusnya ialah ....
+Kelompok I memeriksa halaman A dan B; kelompok II B dan C. Banyak gambar pada A, B, C adalah 3, 4, 5, semua gambar antarhalaman berbeda. Jika jumlah dari kedua kelompok dijumlah, halaman mana dihitung ulang dan berapa gambar berbeda seharusnya?
 
-A. C terhitung dua kali; total 11
-B. tidak ada pengulangan; total 16 sudah jumlah berbeda
-C. A terhitung dua kali; total 13
-D. B terhitung dua kali; total seharusnya 12
+- **A.** C dihitung ulang; total 11.
+- **B.** Tidak ada pengulangan; total 16.
+- **C.** A dihitung ulang; total 13.
+- **D.** B dihitung ulang; total 12.
 
-**Kunci: D.** Kelompok I mencatat tujuh, kelompok II sembilan, jumlah mentah enam belas. Tanaman B empat daun muncul pada keduanya sehingga dihitung lagi. Objek A/B/C berbeda memberi tiga ditambah empat ditambah lima, total dua belas.
+**Kunci: D.** I mendapat 7, II 9. B empat gambar terhitung dua kali. Jumlah berbeda 3+4+5=12.
 
-## 95. Sulit
+## 95. Sulit — ID 63230
 
-Tiga tanaman mempunyai total 9 daun pada awal minggu. Sepanjang minggu dipastikan 2 daun lama gugur, dan pada akhir ada 11 daun. Tanaman tetap sama dan tidak ada daun lain yang gugur, diambil, atau hilang selain dua daun lama tersebut. Banyak daun baru serta banyak tanaman yang mungkin menghasilkan daun baru ialah ....
+Katalog memiliki sembilan ilustrasi pada edisi pertama. Pada edisi kedua dua ilustrasi lama dihapus, seluruh ilustrasi lain tetap ada, dan ada tambahan baru. Edisi kedua berisi sebelas ilustrasi. Berapa tambahan baru, dan apakah pembagiannya ke tiga bab dapat dipastikan?
 
-A. 4 daun baru; pasti masing-masing sama banyak pada tiga tanaman
-B. 11 daun baru; pasti semua daun awal hilang
-C. 2 daun baru; pasti satu pada dua tanaman
-D. 4 daun baru; dapat berasal dari 1 sampai 3 tanaman
+- **A.** 2 tambahan; pasti satu pada dua bab.
+- **B.** 11 tambahan; semua ilustrasi lama dihapus.
+- **C.** 4 tambahan; ketiga bab pasti memperoleh jumlah sama.
+- **D.** 4 tambahan; pembagiannya ke bab belum diketahui.
 
-**Kunci: D.** Sembilan dikurangi dua menyisakan tujuh daun lama. Agar akhir sebelas perlu empat daun baru. Empat dapat tumbuh pada satu tanaman saja atau terbagi pada dua/tiga tanaman; data total tidak menentukan pembagian. Pertambahan bersih dua berbeda dari banyak daun baru empat.
+**Kunci: D.** Dari sembilan lama, dua dihapus, tersisa tujuh. Edisi kedua sebelas, jadi ada empat tambahan. Tidak ada data jumlah per bab.
 
-## 96. Sulit
+## 96. Sulit — ID 63232
 
-Sepuluh hasil uji berisi 7 berhasil dan 3 tidak berhasil. Dua hasil kemudian dinyatakan tidak sah, tetapi label mana yang gugur hilang. Banyak keberhasilan di DELAPAN hasil yang sah dan klaim “sedikitnya 6 berhasil” ialah ....
+Sepuluh lembar catatan berisi tujuh dengan label lengkap dan tiga belum lengkap. Dua lembar tidak termasuk edisi yang diperiksa, tetapi identitasnya belum ditemukan. Berapa lembar lengkap mungkin tersisa dari delapan yang sah?
 
-A. 5 sampai 7; klaim sedikitnya 6 belum terjamin
-B. pasti 7; kedua yang gugur harus gagal
-C. 6 sampai 8; klaim sedikitnya 6 pasti benar
-D. pasti 5; kedua yang gugur harus berhasil
+- **A.** 5 sampai 7
+- **B.** pasti 7
+- **C.** 6 sampai 8
+- **D.** pasti 5
 
-**Kunci: A.** Jika dua yang gugur keduanya berhasil, tersisa lima. Jika keduanya tidak berhasil, tujuh keberhasilan tetap ada; campuran memberi enam. Jadi batas lima sampai tujuh. Karena lima masih mungkin, pernyataan minimal enam belum dijamin walaupun bisa terjadi.
+**Kunci: A.** Jika dua yang dikeluarkan lengkap, tersisa lima lengkap. Jika dua belum lengkap, tujuh tetap lengkap. Campuran memberi enam.
 
-## 97. Sulit
+## 97. Sulit — ID 63234
 
-Bintik pada satu petak daun dihitung dengan dua cara pada hari sama. Cara biasa: Senin 3, Rabu 5; dengan lup: Senin 7, Rabu 9. Penulis membandingkan biasa Senin 3 dengan lup Rabu 9 dan menyebut pertambahan pasti 6. Penilaian yang lebih sesuai ialah ....
+Pada edisi awal buku, cara A menghitung tiga gambar berwarna dan cara B menghitung tujuh gambar seluruhnya. Edisi baru memberi angka lima dan sembilan menurut cara masing-masing. Anak membandingkan A awal tiga dengan B baru sembilan dan menyebut tambahan pasti enam. Apa kesalahan itu?
 
-A. kedua cara pasti tidak bisa mencatat pola karena jumlahnya berbeda
-B. pertambahan pasti 6 karena 9 dikurangi 3 benar secara hitungan
-C. lup pasti menciptakan 4 bintik baru pada daun
-D. pada tiap cara yang sama kenaikan terdeteksi 2; selisih 6 mencampur waktu dan cara menghitung, bukan langsung pertambahan seluruh bintik sebenarnya
+- **A.** Tambahan pasti enam karena sembilan dikurangi tiga.
+- **B.** Semua angka cara A dan B harus sama.
+- **C.** Cara B pasti menambah empat gambar baru sendiri.
+- **D.** Mencampur cara hitung; pada tiap cara yang sama kenaikannya dua.
 
-**Kunci: D.** Cara biasa berubah tiga ke lima dan lup tujuh ke sembilan, keduanya naik dua yang terdeteksi dengan prosedur sama. Tiga ke sembilan melintasi dua perbedaan sekaligus. Hitungan alat juga tidak otomatis mencakup semua bintik yang sebenarnya ada, sehingga batas makna pengamatan tetap disebut.
+**Kunci: D.** A meningkat 3 ke 5, B meningkat 7 ke 9. Keduanya bertambah dua sesuai aturan sendiri; angka tiga dan sembilan memakai dua definisi.
 
-## 98. Sulit
+## 98. Sulit — ID 63236
 
-Tiga tanaman A/B/C diamati pada Senin dan Rabu. Telah diverifikasi setiap tanaman bertambah tepat 2 cm pada selang itu. Foto Senin menunjukkan tinggi 2, 4, 6 cm; foto Rabu 4, 6, 8 cm, tetapi sebagian label hilang. Sumber asli memastikan A Senin 4 cm dan C Rabu 8 cm. Riwayat yang sesuai ialah ....
+Tiga halaman A, B, C awalnya berisi 2, 4, 6 ilustrasi, masing-masing sekali. Edisi baru menambah tepat dua ilustrasi pada tiap halaman. Nama pada tabel hilang sebagian: A awal 4, C edisi baru 8. Jumlah awal dan akhir yang benar ialah ...
 
-A. A 4→8, B 2→4, C 6→6
-B. A 4→6, B 2→4, C 6→8
-C. A 6→8, B 2→4, C 4→6
-D. A 2→4, B 4→6, C 6→8
+- **A.** A 4→8, B 2→4, C 6→6.
+- **B.** A 4→6, B 2→4, C 6→8.
+- **C.** A 6→8, B 2→4, C 4→6.
+- **D.** A 2→4, B 4→6, C 6→8.
 
-**Kunci: B.** A Senin empat harus menjadi enam pada Rabu. C Rabu delapan harus berasal dari enam. Tinggi Senin dua dan Rabu empat tersisa untuk B. Semua riwayat memakai tiga ukuran pada masing-masing tanggal dan kenaikan dua yang sudah diverifikasi. Menyamakan foto hanya dari urutan kiri–kanan tanpa identitas dapat menukar tanaman.
+**Kunci: B.** A dari empat menjadi enam. C ke delapan harus berasal dari enam. B tersisa dua menjadi empat. Ketiganya bertambah tepat dua.
 
-## 99. Sulit
+## 99. Sulit — ID 63238
 
 Dua catatan berpiktogram berasal dari pengamatan objek yang sama. P mempunyai 3 simbol, tiap simbol berarti 2 objek; Q mempunyai 4 simbol, tiap simbol 1 objek. Tepat 2 objek dipastikan muncul pada kedua catatan. Banyak objek BERBEDA yang tercatat ialah ....
 
-A. 7 objek
-B. 8 objek
-C. 10 objek
-D. 12 objek
+- **A.** 7 objek
+- **B.** 8 objek
+- **C.** 10 objek
+- **D.** 12 objek
 
 **Kunci: B.** P berarti enam dan Q empat, total sepuluh hitungan. Dua objek yang sama dihitung lagi pada keduanya, sehingga jumlah berbeda delapan. Tujuh hanya menjumlah simbol tanpa menerjemahkan legenda, sementara sepuluh belum memperhitungkan pengulangan identitas.
 
-## 100. Sulit
+## 100. Sulit — ID 63240
 
-Tiga pengamat masing-masing mengamati 4 petak berbeda dari 6 petak kebun yang tersedia. Satu pengamat tidak menghitung petak sama dua kali, tetapi petak dapat diamati pengamat lain. Banyak petak yang diamati oleh LEBIH DARI SATU pengamat paling sedikit ialah ....
+Tiga siswa meninjau kartu pengamatan dari enam kartu berbeda. Masing-masing meninjau empat kartu, tanpa meninjau kartu sama dua kali. Berapa kartu yang ditinjau lebih dari satu siswa paling sedikit?
 
-A. 3 petak
-B. 4 petak
-C. 6 petak
-D. 2 petak
+- **A.** 3 kartu
+- **B.** 2 kartu
+- **C.** 4 kartu
+- **D.** 6 kartu
 
-**Kunci: A.** Total ada dua belas kunjungan petak. Jika hanya dua petak diamati bersama, keduanya paling banyak mendapat tiga kunjungan masing-masing, dan empat petak lain paling banyak satu: total sepuluh, belum cukup. Tiga petak bersama dapat mendapat sembilan kunjungan; tiap pengamat lalu memilih satu dari tiga petak tersisa, total dua belas. Jadi minimum tiga, tidak harus empat atau enam.
+**Kunci: A.** Ada dua belas peninjauan. Jika hanya dua kartu ditinjau bersama, paling banyak 2×3+4×1=10 peninjauan. Tiga kartu dapat ditinjau semua siswa; tiap siswa juga membaca satu dari tiga kartu lainnya. Dua belas tercapai, sehingga minimum tiga.

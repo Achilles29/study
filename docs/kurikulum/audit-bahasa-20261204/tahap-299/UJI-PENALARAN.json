@@ -1,0 +1,480 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "fa1f765068043e8f31381efa77a723d4ad42f9ff512d56dd962da1b27aeb7329",
+  "scope": "40 semantic checks, 33 unaffected original model checks and seven replacement proofs on educational material or record models.",
+  "original_verifier_sha256": "3eb4fc271cb356d936ac831e43d14e5f6ffa05dd28c69a0ce4a602dbb032c9d2",
+  "records": [
+    {
+      "number": 61,
+      "id": 39562,
+      "key": "D",
+      "answer": "3 telur, 5 ulat, 3 pupa, 1 dewasa",
+      "reason": "Aliran keluar telur3, masuk dan keluar ulat3/2, pupa2/1, dewasa masuk1; total12.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 39564,
+      "key": "D",
+      "answer": "P pupa dan Q ulat",
+      "reason": "P berganti pada2,5,7; Q5,8,10. Hari6 berada di pupa P dan ulat Q.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 39566,
+      "key": "C",
+      "answer": "A dan D, 3 kupon",
+      "reason": "A mencakup ulat+pupa, D dewasa; pilihan 3 kupon lain tidak mencakup tiga tahap.",
+      "updated_model": {
+        "plans": [
+          [
+            5,
+            [
+              "A",
+              "B"
+            ]
+          ],
+          [
+            3,
+            [
+              "A",
+              "D"
+            ]
+          ],
+          [
+            5,
+            [
+              "B",
+              "C"
+            ]
+          ],
+          [
+            7,
+            [
+              "A",
+              "B",
+              "C"
+            ]
+          ],
+          [
+            6,
+            [
+              "A",
+              "B",
+              "D"
+            ]
+          ],
+          [
+            5,
+            [
+              "A",
+              "C",
+              "D"
+            ]
+          ],
+          [
+            6,
+            [
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          [
+            8,
+            [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          ]
+        ]
+      },
+      "old_model_not_applied": "Superseded by educational material/archival symbolic tasks, not a live organism process."
+    },
+    {
+      "number": 64,
+      "id": 39568,
+      "key": "B",
+      "answer": "3 cm saat air cukup; 1 cm saat air kurang",
+      "reason": "Pada baris air cukup 6−3=3; pada air kurang 2−1=1.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 39570,
+      "key": "D",
+      "answer": "P dan R sama banyak, walaupun Q paling tinggi pada akhir",
+      "reason": "R akhir bilangan bulat9, naik6, P naik6, Q naik5; Q akhir13 tertinggi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 39572,
+      "key": "D",
+      "answer": "Hari 8 dan hari 10",
+      "reason": "Minimum 2+4+2=8, maksimum3+5+2=10; semua kombinasi model diperbolehkan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 39574,
+      "key": "B",
+      "answer": "Q lebih banyak dewasa, P memiliki bagian telur menetas lebih besar, dan bagian ulat menjadi dewasa sama.",
+      "reason": "Q6>P4, 8/10>12/20, 4/8=6/12=1/2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 39576,
+      "key": "A",
+      "answer": "Enam individu; perubahan B dan C",
+      "reason": "Gabungan ABCD dan BCEF adalah enam; hanya irisan B,C memiliki catatan kedua waktu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 39578,
+      "key": "A",
+      "answer": "Tukar nama pada hari 5, sehingga K ulat dan L pupa",
+      "reason": "K tetap ulat, L ulat-pupa-dewasa-dewasa setelah pertukaran; pertukaran hari10 membuat K dewasa lalu ulat.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 39580,
+      "key": "B",
+      "answer": "Hari 6 saja",
+      "reason": "Panel A 4–6, B/C 6–8, D9–11; hanya hari6 ada tiga panel.",
+      "updated_model": {
+        "panel_load_by_day": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 1,
+          "6": 3,
+          "7": 2,
+          "8": 2,
+          "9": 1,
+          "10": 1,
+          "11": 1,
+          "12": 0
+        }
+      },
+      "old_model_not_applied": "Superseded by educational material/archival symbolic tasks, not a live organism process."
+    },
+    {
+      "number": 71,
+      "id": 39582,
+      "key": "B",
+      "answer": "Rata-rata A lebih tinggi, tetapi B lebih tinggi dalam masing-masing kelompok umur.",
+      "reason": "A32/4=8, B20/4=5, namun pada umur muda B3>A2 dan tua B11>A10.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 39584,
+      "key": "B",
+      "answer": "Tidak; selisih II terhadap I adalah 3 cm pada kedua asal, dan selisih B terhadap A adalah 1 cm pada kedua perawatan.",
+      "reason": "Dua beda perawatan 7−4 dan8−5, beda asal5−4 dan8−7; selisih silang4 tidak satu faktor saja.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 39586,
+      "key": "B",
+      "answer": "11: tiga dewasa, lima telur, tiga ulat",
+      "reason": "Delapan keturunan tetap terdiri dari5 telur+3 larva; tiga induk tetap, total11.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 39588,
+      "key": "A",
+      "answer": "Q cocok dengan semua catatan; tidak ada satu batas panjang yang membuat P cocok dengan semuanya",
+      "reason": "Dewasa2 memaksa batas paling banyak2, muda3 memaksa batas lebih dari3; ciri sayap konsisten dalam model.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 39590,
+      "key": "C",
+      "answer": "Tinggi terukur berubah 8 menjadi 6 cm; kenaikan jumlah kotak tidak membuktikan pertambahan tinggi",
+      "reason": "Empat kotak kali2=8, enam kotak kali1=6; kenaikan jumlah kotak bukan peningkatan tinggi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 39592,
+      "key": "C",
+      "answer": "P diminta hari 1 dan Q hari 7",
+      "reason": "Waktu tiba 1+3=4 dan7+2=9, sesuai dua tenggat dan hari pesan berbeda.",
+      "updated_model": {
+        "request_days": [
+          1,
+          7
+        ],
+        "delivery_days": [
+          4,
+          9
+        ]
+      },
+      "old_model_not_applied": "Superseded by educational material/archival symbolic tasks, not a live organism process."
+    },
+    {
+      "number": 77,
+      "id": 39594,
+      "key": "D",
+      "answer": "Paling sedikit 1 dan paling banyak 2",
+      "reason": "Dua foto belum ditemukan, yang masih di map antara nol dan satu; foto hilang2 dikurangi jumlah di map.",
+      "updated_model": {
+        "missing_photo_counts": [
+          1,
+          2
+        ]
+      },
+      "old_model_not_applied": "Superseded by educational material/archival symbolic tasks, not a live organism process."
+    },
+    {
+      "number": 78,
+      "id": 39596,
+      "key": "D",
+      "answer": "Klaim “makin lanjut tahap selalu makin panjang” dibantah; massa individu justru bertambah pada contoh ini",
+      "reason": "Tahap B setelah A, panjang10 ke8, massa4 ke5; contoh lawan klaim mutlak.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 39598,
+      "key": "C",
+      "answer": "7 panel; tambahan satu cetakan P",
+      "reason": "Empat P untuk paling banyak empat dari lima A, tiga Q untuk B; ekstra P memperbaiki, ekstra Q tidak.",
+      "updated_model": {
+        "panel_maxima": [
+          7,
+          8,
+          7
+        ]
+      },
+      "old_model_not_applied": "Superseded by educational material/archival symbolic tasks, not a live organism process."
+    },
+    {
+      "number": 80,
+      "id": 39600,
+      "key": "A",
+      "answer": "12, karena cangkang kosong tidak menambah individu hidup.",
+      "reason": "Jumlah akhir 6 telur+4 larva+2 dewasa; cangkang merupakan bekas, bukan organisme tambahan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 39602,
+      "key": "D",
+      "answer": "4 sampai 7 hari",
+      "reason": "Awal pupa3/4/5, akhir9/10; minimum9−5, maksimum10−3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 39604,
+      "key": "C",
+      "answer": "Ya, masing-masing 12 dewasa, tetapi Q memiliki 18 ulat dan P 16.",
+      "reason": "P24/3×2=16 kemudian12; Q24/4×3=18 kemudian12. Catatan akhir sama.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 39606,
+      "key": "B",
+      "answer": "2 kartu, dengan setidaknya satu cocok untuk A",
+      "reason": "Gabungan10, target12, A hanya punya enam kandidat; satu baru A dan satu B cukup dengan dua kartu bersama dialokasikan A.",
+      "updated_model": {
+        "minimum_additional_cards": 2,
+        "valid_additions": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ]
+      },
+      "old_model_not_applied": "Superseded by educational material/archival symbolic tasks, not a live organism process."
+    },
+    {
+      "number": 84,
+      "id": 39608,
+      "key": "C",
+      "answer": "Setidaknya satu pasangan berbeda panjang benar, sehingga klaim pasti sama panjang tidak dapat dipertahankan",
+      "reason": "Dua pasangan berbeda dan hanya satu boleh keliru; salah satunya pasti berbeda secara sah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 39610,
+      "key": "C",
+      "answer": "Banyak tanaman di bawah 3 cm: A dua, B satu; jumlah serta batas sama belum menentukan ukuran setiap individu",
+      "reason": "Kedua kumpulan empat,total20,min2,max8; distribusi 2,2,8,8 berbeda dari2,5,5,8.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 39612,
+      "key": "A",
+      "answer": "Perbandingan jenis corak yang tersisa dapat berubah ketika latar berubah, meskipun tiap keping tetap bercorak semula",
+      "reason": "Hitungan berubah dari5 terang/2 gelap menjadi1 terang/2 gelap; identitas dan corak tetap.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 39614,
+      "key": "D",
+      "answer": "Cari hasil akhir tanaman Q yang benar-benar diikuti, atau laporkan bahwa satu perubahan individu belum diketahui",
+      "reason": "Dua pasangan Q masih cocok, satu akhir milik pengganti tidak dapat dikurangi dari awal individu lain.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 39616,
+      "key": "C",
+      "answer": "Sebelas pernah terlihat; jumlah burung yang berada di seluruh tempat pada satu saat belum dipastikan oleh dua daftar",
+      "reason": "Gabungan8+8−5=11 berbeda; daftar dua waktu tidak sama dengan sensus semua pada satu waktu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 39618,
+      "key": "A",
+      "answer": "3 ulat ke pupa; 2 pupa ke dewasa",
+      "reason": "Ulat turun3, dewasa bertambah2, pupa4+3−2=5; solusi tunggal.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 39620,
+      "key": "D",
+      "answer": "Setiap 3 hari",
+      "reason": "Setiap rentang tiga bilangan bulat memiliki satu kelipatan3, jadwal4 atau6 melewatkan awal1.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 39622,
+      "key": "B",
+      "answer": "Pertambahan A lebih kecil daripada B pada teduh tetapi lebih besar pada cukup cahaya; hasil C pada cukup cahaya belum diketahui",
+      "reason": "2<4,5>4, C hanya data teduh3; tidak ada dasar mengisi cahaya cukup C.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 39624,
+      "key": "C",
+      "answer": "Jumlah telur yang menetas: lima atau sepuluh.",
+      "reason": "Kedua riwayat dewasa5 dan telur awal10, hanya hitungan menetas membedakan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 39626,
+      "key": "B",
+      "answer": "Q 6 atau 7 cm, keduanya lebih pendek daripada P 8 cm",
+      "reason": "Dari Q hari2=3 memungkinkan3–7 dan menuju10 memungkinkan6–10; irisan6/7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 39628,
+      "key": "C",
+      "answer": "3 mengganti kategori; 2 individu baru",
+      "reason": "Sesudah dua masuk kecil7, berakhir4 berarti3 pindah besar; total naik2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 39630,
+      "key": "A",
+      "answer": "R, enam ilustrasi",
+      "reason": "P selesai10 hari tidak tampil; Q dan R selesai9, jumlah4 dan6, R lebih besar pada hari9.",
+      "updated_model": {
+        "display": {
+          "P": [
+            10,
+            5
+          ],
+          "Q": [
+            9,
+            4
+          ],
+          "R": [
+            9,
+            6
+          ]
+        }
+      },
+      "old_model_not_applied": "Superseded by educational material/archival symbolic tasks, not a live organism process."
+    },
+    {
+      "number": 96,
+      "id": 39632,
+      "key": "A",
+      "answer": "P 4, Q 6, R 7",
+      "reason": "P awal2 hanya4/5, akhir tersedia4; Q awal3 hanya5/6, tersedia6; R akhir7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 39634,
+      "key": "B",
+      "answer": "P 54→55 mm, Q 45→54 mm",
+      "reason": "Pembulatan P5 ke6 dan Q5 ke5, tetapi pertambahan masing-masing1mm dan9mm membantah kepastian.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 39636,
+      "key": "B",
+      "answer": "Dua angka diubah: pupa menjadi 4 dan ulat menjadi 3",
+      "reason": "Telur3, dewasa2, pupa4 menyisakan3 ulat dari12. Dua nilai berubah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 39638,
+      "key": "A",
+      "answer": "Ulat 6–7 dan pupa 2–3",
+      "reason": "Bukti independen ulat5+4−3=6, pupa2, satu belum diketahui. Dua kemungkinan6/3 atau7/2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 39640,
+      "key": "A",
+      "answer": "Hari 15",
+      "reason": "Jalur simbolik 7 hari generasi pertama, jeda satu hari, generasi kedua tujuh hari:15.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

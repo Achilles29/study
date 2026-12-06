@@ -1,0 +1,61 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "d50e5f5eeb84c1665568a7b46b298ca36dad3e7ea451ad102a962185904216a3",
+  "questions_read": 100,
+  "questions_reauthored": 55,
+  "questions_retained": 45,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "fc0df05580f3f1cd2030237cfcb7f1fdb089d35decc971b4b2925a7bd5f6018e",
+  "findings": "All100 source and final items read. 55 revised,45 retained. Elements, line, plane, shape, contrast, composition, focus, visible contours, 2D vs physical object, overlap, placement, constraints and evidence. #31 category problem corrected; #37/41/44 punctuation, #32 contrast not universal; #38/#74 overlap cues; #68 front vs layers and checkerboard denotes negative space; #79 drawn silhouettes and topology; #80 fictional art viewing arrows; #88 distinguishes four boundary and one internal intersection; #91 ideal partition no loss; #97 initial separation and unchanged B position; #100 frame boundary explicitly separate from readability. Sixteen original diagrams. V2 of #31 adds leaf veins, #68 clarifies transparency and label margins, #80 label separated from heading, v1 files and native manifests preserved. 70 alias rows SD4 Seni Rupa01.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      2,
+      5,
+      11,
+      16,
+      23,
+      25,
+      31,
+      38,
+      41,
+      63,
+      68,
+      69,
+      79,
+      80,
+      87,
+      88
+    ],
+    "new_source_count": 16,
+    "retained_media_sha256": "5bf38718f2fe17e3b281ca7e80cdf9f8d83ab719257013a36c66be5593d9ff4c",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "77091412d50ac78aacdd5571d655f309d9776102e35325aedb5c4ab1a547c2ae",
+    "media_native_sha256": "9f6121ab51429bd6fae6990c6ee94599f2d5cbfa26a3095cbb2df52313798d9c",
+    "media_design_sha256": "ffc8f0f384b6ec752da0b8931080bd9896beb65f2cb9965b9829dd95f1266411",
+    "visual_review": "16 original diagrams inspected; v2 leaves, negative space checkerboard and arrow labels; originals preserved. Native pixels match. No copied artwork.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/seni-rupa.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/18.%20Panduan%20Mata%20Pelajaran%20Seni%20Rupa.pdf#page=42",
+    "support_sources": [
+      "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/18.%20Panduan%20Mata%20Pelajaran%20Seni%20Rupa.pdf#page=68"
+    ],
+    "guide_read": "Original RESEARCH cites printed 10–11,35–37; fresh 6 Dec2026 indexed official page42 excerpt printed36 confirms Fase B focus, reflection, 2D/3D art and teacher-guided materials; direct PDF open via web returned inaccessible. General elements from official indexed page68. Local semester1 unit1, emphasis/focus; layout constraints are model data, not universal aesthetics."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct visual concepts,30 applied observation and revision,40 finite placement, layer ordering, constraints, counting, geometry, comparisons and evidence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 70 additional shared export rows in one packet are not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration or practical artistic assessment."
+  ]
+}

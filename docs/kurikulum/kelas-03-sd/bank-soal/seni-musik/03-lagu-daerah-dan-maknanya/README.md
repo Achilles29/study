@@ -8,3 +8,13 @@
 6. Paket belum diimpor oleh penulis. Checksum yang telah dikurasi tercatat pada `review.json`; reviewer tugas utama dapat mengembalikan butir sebelum impor.
 
 7. Audit pengelola menemukan pilihan yang berasal dari kasus lain pada nomor89–93 setelah penulisan ulang; pasangan itu diperbaiki, kemudian keselarasan semua100baris dibaca ulang sebelum checksum dikunci kembali.
+
+
+<!-- language-review-20261204-259 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 67 soal direvisi dan 33 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 8 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-259.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

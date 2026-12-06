@@ -1,0 +1,242 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 22,
+  "plan_sha256": "f1fcb5eef339f3ae378e03b4a393205e3e62eebc14501ea67742d19a55e9a2b9",
+  "scope": "Thirty rewritten map reading and scale items, fictitious contexts, direction, legends, unit conversions, bounded grid and graph enumeration and area. Prior70 unchanged.",
+  "records": [
+    {
+      "number": 22,
+      "id": 75580,
+      "answer": "450 meter",
+      "key": "B",
+      "reason": "Kalikan panjang pada peta dengan jarak yang diwakili tiap sentimeter: 3 × 150 = 450 meter.",
+      "bounded_model": "450"
+    },
+    {
+      "number": 23,
+      "id": 75582,
+      "answer": "Timur",
+      "key": "A",
+      "reason": "Jika utara menghadap ke kiri, timur berada di bagian atas kertas. Arah harus dibaca dari panah utara, bukan dari tepi atas halaman.",
+      "bounded_model": "(0, 1)"
+    },
+    {
+      "number": 24,
+      "id": 75584,
+      "answer": "Ukuran panjang masing-masing jalur",
+      "key": "A",
+      "reason": "Denah tanpa skala dapat menyederhanakan panjang jalur. Ukuran dari sumber yang sesuai diperlukan untuk mengetahui jarak yang sebenarnya."
+    },
+    {
+      "number": 25,
+      "id": 75586,
+      "answer": "Legenda",
+      "key": "A",
+      "reason": "Legenda menerangkan arti lambang, garis, dan warna yang digunakan dalam peta."
+    },
+    {
+      "number": 26,
+      "id": 75588,
+      "answer": "Kolom",
+      "key": "D",
+      "reason": "Huruf B menunjukkan kolom yang sama, tetapi angka 2 dan 4 menunjukkan baris yang berbeda."
+    },
+    {
+      "number": 27,
+      "id": 75590,
+      "answer": "500 meter",
+      "key": "A",
+      "reason": "Jarak 2 km sama dengan 2.000 meter. Jika panjang garis skalanya 4 cm, setiap sentimeter mewakili 2.000 ÷ 4 = 500 meter.",
+      "bounded_model": "500"
+    },
+    {
+      "number": 28,
+      "id": 75592,
+      "answer": "Peta menggambarkan keadaan sebelum taman dibuka.",
+      "key": "C",
+      "reason": "Peta mencerminkan keadaan pada waktu pemetaan. Taman yang baru dibuka beberapa tahun kemudian dapat belum tergambar pada peta lama."
+    },
+    {
+      "number": 29,
+      "id": 75594,
+      "answer": "Jarak kedua tanda di kertas",
+      "key": "D",
+      "reason": "Pembesaran memengaruhi ukuran pada kertas, bukan lokasi geografis atau jarak sesungguhnya."
+    },
+    {
+      "number": 30,
+      "id": 75596,
+      "answer": "Urutan lokasi yang terhubung pada sketsa",
+      "key": "C",
+      "reason": "Sketsa dapat membantu mengenali hubungan lokasi. Tanpa skala, ukuran pada gambar tidak langsung menentukan jarak atau luas sesungguhnya."
+    },
+    {
+      "number": 52,
+      "id": 75598,
+      "answer": "840 m",
+      "key": "D",
+      "reason": "Panjang jalur keseluruhan 4 + 3 = 7 cm. Jarak yang diwakili 7 × 120 = 840 meter.",
+      "bounded_model": "840"
+    },
+    {
+      "number": 53,
+      "id": 75600,
+      "answer": "100 m",
+      "key": "D",
+      "reason": "Ruas P mewakili 600 m dan ruas Q 700 m. Selisihnya 100 m.",
+      "bounded_model": "100"
+    },
+    {
+      "number": 54,
+      "id": 75602,
+      "answer": "Satu petak ke timur dan satu ke utara",
+      "key": "C",
+      "reason": "Gerak timur bersihnya 3 − 2 = 1 petak. Gerak ke utara tetap satu petak.",
+      "bounded_model": "(1, 1)"
+    },
+    {
+      "number": 55,
+      "id": 75604,
+      "answer": "1.350 m",
+      "key": "A",
+      "reason": "Satu kilometer sama dengan 1.000 meter. Tambahkan 350 meter sehingga hasilnya 1.350 meter.",
+      "bounded_model": "1350"
+    },
+    {
+      "number": 56,
+      "id": 75606,
+      "answer": "K",
+      "key": "D",
+      "reason": "Panah dari L menuju M, lalu dari M menuju K.",
+      "bounded_model": "'K'"
+    },
+    {
+      "number": 57,
+      "id": 75608,
+      "answer": "100 m",
+      "key": "B",
+      "reason": "Satu sentimeter pada salinan mewakili sepertiga sentimeter pada peta awal. Jarak yang diwakilinya 300 ÷ 3 = 100 m.",
+      "bounded_model": "100"
+    },
+    {
+      "number": 58,
+      "id": 75610,
+      "answer": "Pintu A",
+      "key": "B",
+      "reason": "Hanya pintu A yang mempunyai sambungan langsung ke stan buku pada denah."
+    },
+    {
+      "number": 59,
+      "id": 75612,
+      "answer": "5",
+      "key": "D",
+      "reason": "Perlu tiga perpindahan kolom dari B ke E serta dua perpindahan baris dari 1 ke 3. Jumlah minimal 5 langkah.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 60,
+      "id": 75614,
+      "answer": "Panjang jalur diperkirakan sekitar 1,5 km.",
+      "key": "D",
+      "reason": "Kedua hasil mendekati 1,5 km. Karena pengukuran dengan benang dan pembacaan skala dapat memiliki galat, laporan menggunakan kata sekitar."
+    },
+    {
+      "number": 89,
+      "id": 75616,
+      "answer": "2 jalur, masing-masing 400 m",
+      "key": "A",
+      "reason": "Dari S harus bergerak dua kali ke kanan dan dua kali ke atas. Enam susunan langkah mungkin jika pusat terbuka. Empat melewati X, sehingga hanya jalur kanan-kanan-atas-atas dan atas-atas-kanan-kanan yang tersisa. Setiap jalur panjangnya 4 × 100 = 400 m.",
+      "bounded_model": "(2, {400})"
+    },
+    {
+      "number": 90,
+      "id": 75618,
+      "answer": "140 m",
+      "key": "B",
+      "reason": "Peta pertama mewakili 7 × 80 = 560 m. Peta kedua menghasilkan 5 × 140 = 700 m. Kelebihannya 140 m.",
+      "bounded_model": "140"
+    },
+    {
+      "number": 91,
+      "id": 75620,
+      "answer": "800 m",
+      "key": "D",
+      "reason": "A-B-D panjangnya 3 + 5 = 8 cm. A-B-C-D sepanjang 9 cm, A-C-B-D 9 cm. Jalur A-C-D hanya 6 cm tetapi tidak singgah di B. Jarak minimum yang memenuhi syarat 800 m.",
+      "bounded_model": "800"
+    },
+    {
+      "number": 92,
+      "id": 75622,
+      "answer": "800 m; 160 m ke timur dan 160 m ke utara",
+      "key": "C",
+      "reason": "Sepuluh langkah menghasilkan lintasan 800 m. Perubahan bersih adalah 4 − 2 = 2 langkah timur dan 3 − 1 = 2 langkah utara, masing-masing 160 m.",
+      "bounded_model": "(800, 160, 160)"
+    },
+    {
+      "number": 93,
+      "id": 75624,
+      "answer": "9 cm",
+      "key": "B",
+      "reason": "P-Q mewakili 540 m dan Q-R juga 540 m. Jumlah 1.080 m dibagi 120 m per cm menghasilkan 9 cm.",
+      "bounded_model": "9"
+    },
+    {
+      "number": 94,
+      "id": 75626,
+      "answer": "3",
+      "key": "D",
+      "reason": "Urutan yang memenuhi adalah P-Q-R-T, P-Q-S-T, dan P-R-S-T. P-R-T hanya dua langkah, sedangkan P-Q-R-S-T empat langkah.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 95,
+      "id": 75628,
+      "answer": "37 keluarga",
+      "key": "C",
+      "reason": "Wilayah A memiliki 112 keluarga dan B 147 keluarga. Jumlah 259 keluarga dibagi 7 dusun menghasilkan rata-rata 37, bukan rata-rata sederhana dari 28 dan 49.",
+      "bounded_model": "Fraction(37, 1)"
+    },
+    {
+      "number": 96,
+      "id": 75630,
+      "answer": "5",
+      "key": "A",
+      "reason": "Peta A mewakili 28 pohon dan B 22 pohon. Jumlahnya 50 pohon, sehingga diperlukan 5 ikon berukuran 10 pohon.",
+      "bounded_model": "Fraction(5, 1)"
+    },
+    {
+      "number": 97,
+      "id": 75632,
+      "answer": "10.000 m²",
+      "key": "B",
+      "reason": "Luas satu petak A 10.000 m², jadi P 60.000 m². Luas petak B 2.500 m², sehingga Q 50.000 m². Selisihnya 10.000 m².",
+      "bounded_model": "10000"
+    },
+    {
+      "number": 98,
+      "id": 75634,
+      "answer": "3",
+      "key": "D",
+      "reason": "C harus pada putaran 4. A1 dapat dipasangkan dengan B2 atau B3; A2 hanya dapat dipasangkan dengan B3. Ada tiga jadwal.",
+      "bounded_model": "3"
+    },
+    {
+      "number": 99,
+      "id": 75636,
+      "answer": "50 m, hijau",
+      "key": "C",
+      "reason": "Merah panjangnya 11 cm atau 275 m. Hijau 9 cm atau 225 m. Jalur hijau lebih pendek 50 m walaupun jumlah ruasnya lebih banyak.",
+      "bounded_model": "50"
+    },
+    {
+      "number": 100,
+      "id": 75638,
+      "answer": "Segitiga pasar, lingkaran museum, persegi taman",
+      "key": "A",
+      "reason": "Lingkaran sudah pasti museum. Taman bukan segitiga maupun lingkaran, jadi persegi. Lambang yang tersisa, segitiga, berarti pasar.",
+      "bounded_model": "[('pasar', 'museum', 'taman')]"
+    }
+  ]
+}

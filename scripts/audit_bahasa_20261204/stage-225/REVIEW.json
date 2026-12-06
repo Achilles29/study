@@ -1,0 +1,48 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "e27004679090da97c964bc74671734dd017915378546404a637511f0014381a5",
+  "questions_read": 100,
+  "questions_reauthored": 45,
+  "questions_retained": 55,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "069e627f0604c41ee295b3a53a318c147ff4838180111c2f52b57dc7a9ae8aa9",
+  "findings": "All100 read;45 revised55 retained. #7 speaker gender explicit, #15/22/33/48/51/58/61/65/66/70/72/85 fictional identity role cards, #28 clear antecedent, #34 correct relationship, #38 subject they, #41 relationship preserved, #57 exact age not asserted, #59/#79 chart relationships, #71 nickname evidence, #81 house and age unknown, #83 spacing and speaker mapping, #86 co-residence not proof of parentage, #88 relation along given family path not exclusive label, #91 possessive, #97 perspective. Five diagrams, first draft #24 preserved and connected neck/arms corrected v2. No shared source IDs. Hard40 independent reasoning checks.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      24,
+      33,
+      59,
+      61,
+      79
+    ],
+    "new_source_count": 5,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "4fcd75e38d55d749b5ece81c1ac065d280991a828f94d4bf5e8179e7904a109e",
+    "media_native_sha256": "a8a3d20e2104000d30a41dbb1cbec750c2fdd6c9d3916e605a8fc70d533ec486",
+    "media_design_sha256": "80266a90126f8b6da9e1f16f05c440e12c822ebb3938cf8b48ee35f3173e5679",
+    "visual_review": "Five diagrams: two fictional cartoon speakers labelled Dito and Speaker, role card Seno8, Nuri mother with Rani and Tio, four fictional cards Nala9 Solo/Nina9 Bogor/Nela8 Solo/Nila8 Bogor, Sari family tree with Nala and Bima and child Rafi. All diagram facts, roles and connecting lines checked; visual24 v2 connected head and limbs, v1 saved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/",
+    "guide_read": "Original RESEARCH and previous English2025 guide Fase B CP046, local grade3 sem1 unit1 identity and family, short everyday expressions, greetings, names/ages/places in fictional contexts, family words, simple personal and possessive pronouns."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct everyday expressions and words,30 two linked facts or referent,40 multiple clues, family graph relations, editing, viewpoint, uncertainty, sequence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique existing IDs reviewed,no shared IDs.",
+    "45 revised,55 retained; five new diagrams.",
+    "Difficulty editorial, not empirical Olympiad calibration; higher difficulty combines evidence rather than advanced English."
+  ]
+}

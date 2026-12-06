@@ -1,1106 +1,1108 @@
-# Soal dan pembahasan — 07-menghargai-perbedaan
+# Menghargai Perbedaan — Pendidikan Pancasila kelas 1 SD
 
-## 1. Mudah
+Revisi bahasa 5 Desember 2026. Materi menggunakan situasi konkret untuk memahami persatuan dalam perbedaan, komunikasi yang menghargai, kebiasaan dan keyakinan yang beragam, penyesuaian kebutuhan, kesempatan berpartisipasi, batas izin, penyelesaian salah paham, dan pencegahan ejekan.
 
-Semboyan negara Indonesia adalah ...
+## 1. Mudah — ID 10008
 
-A. Garuda Pancasila
-B. Bhinneka Tunggal Ika
-C. Merah Putih
-D. Indonesia Raya
+Kelas membuat poster bertuliskan Bhinneka Tunggal Ika. Apa pesan sederhana yang hendak disampaikan poster itu?
 
-**Kunci: B.** Bhinneka Tunggal Ika adalah semboyan negara Indonesia.
+- **A.** kita hanya boleh berteman dengan yang memiliki kesukaan sama
+- **B.** kita dapat tetap bersatu walaupun berbeda
+- **C.** semua orang harus memakai pakaian seragam di rumah
+- **D.** setiap kelompok harus menjauh dari kelompok lainnya
 
-## 2. Mudah
+**Kunci: B.** Bhinneka Tunggal Ika mengingatkan bahwa perbedaan tidak menghalangi persatuan. Kita dapat tetap hidup rukun sebagai satu bangsa.
 
-Makna sederhana Bhinneka Tunggal Ika adalah ...
+## 2. Mudah — ID 10010
 
-A. Teman berbeda tidak boleh bermain
-B. Setiap orang bermain sendiri
-C. Berbeda-beda tetapi tetap satu
-D. Semua harus sama
+Rani memilih lagu daerah untuk diceritakan, sedangkan Tio memilih permainan daerah. Guru memberikan ruang bagi kedua pilihan. Sikap apa yang sesuai?
 
-**Kunci: C.** Semboyan itu mengingatkan kita tetap bersatu walau beragam.
+- **A.** mengganti pilihan Tio tanpa bertanya
+- **B.** menilai pilihan Rani lebih berharga hanya karena sama dengan pilihan guru
+- **C.** menghargai kedua pilihan sebagai bagian dari keberagaman
+- **D.** meminta semua murid memilih satu jenis cerita saja
 
-## 3. Mudah
+**Kunci: C.** Setiap pilihan yang sesuai kegiatan dapat dihargai. Anak tidak perlu mempunyai minat yang sama untuk belajar bersama.
 
+## 3. Mudah — ID 10012
 
 
-![Ilustrasi soal](gambar/ditinjau-003-1.png)
 
+![Kartu Berbeda tetap bersama](gambar/ditinjau-003-1.png)
 
-Teman memakai bahasa keluarga yang berbeda. Sikap baik kita adalah ...
 
-A. Menertawakan bahasanya
-B. Melarangnya berbicara
-C. Menyebut bahasanya buruk
-D. Mendengarkan dan menghargainya
+Baca judul dan kata-kata pada kartu. Kalimat apa yang paling sesuai dengan pesan gambar itu?
 
-**Kunci: D.** Bahasa keluarga yang berbeda patut dihargai.
+- **A.** “Hanya teman dengan baju yang sama boleh bermain bersama.”
+- **B.** “Kita harus mengganti nama teman agar semua sama.”
+- **C.** “Setiap anak harus berada di kelompok terpisah.”
+- **D.** “Mari bersikap ramah dan rukun dengan teman yang berbeda.”
 
-## 4. Mudah
+**Kunci: D.** Judul kartu adalah “Berbeda tetap bersama”. Kata-kata pada ilustrasi mengajak berteman dan hidup rukun. Warna tokoh pada gambar bukan dasar menebak identitas seseorang.
 
-Teman mempunyai hobi yang tidak sama dengan kita. Kita sebaiknya ...
+## 4. Mudah — ID 10014
 
-A. Tetap berteman dan menghormati kesukaannya
-B. Memaksanya mengikuti hobi kita
-C. Menghindarinya selamanya
-D. Mengejek pilihannya
+Saat kegiatan kelas, seorang teman mendapat waktu dan tempat untuk beribadah sesuai keyakinannya. Apa yang dapat dilakukan anak lain?
 
-**Kunci: A.** Perbedaan hobi tidak menghalangi pertemanan.
+- **A.** menjaga agar kegiatan ibadahnya tidak terganggu
+- **B.** memaksanya meninggalkan ibadah agar seluruh siswa melakukan kegiatan sama
+- **C.** meminta teman mengganti keyakinannya
+- **D.** meniru cara ibadah hanya sebagai bahan ejekan
 
-## 5. Mudah
+**Kunci: A.** Setiap teman layak mendapat kesempatan menjalankan keyakinannya dengan hormat. Anak lain dapat melanjutkan kegiatan yang tidak mengganggu.
 
-Keluarga teman merayakan hari besar dengan cara berbeda. Sikap yang baik adalah ...
+## 5. Mudah — ID 10016
 
-A. Memaksa mereka mengikuti cara keluarga kita
-B. Menghormati dan tidak mengganggu
-C. Mengejek perayaannya
-D. Merusak hiasan
+Dina membawa makanan yang berbeda dari bekal Beni. Beni ditawari mencicipi, tetapi tidak ingin. Apa ucapan yang tetap menghargai Dina?
 
-**Kunci: B.** Cara merayakan dapat berbeda dan perlu dihormati.
+- **A.** “Semua orang seharusnya membawa bekal seperti milikku.”
+- **B.** “Terima kasih, aku memilih makan bekalku sendiri.”
+- **C.** “Bekalmu tidak pantas dibawa ke sekolah.”
+- **D.** “Kalau kamu tidak menukar bekal, aku tidak mau berteman.”
 
-## 6. Mudah
+**Kunci: B.** Beni boleh menolak tawaran dengan sopan. Ia tidak perlu merendahkan makanan atau pilihan Dina.
 
-Di kelas, beberapa anak menyukai makanan berbeda. Saat makan bersama, kita dapat ...
+## 6. Mudah — ID 10018
 
-A. Membuang bekal teman
-B. Mengatakan makanan teman menjijikkan
-C. Tidak mengejek bekal teman
-D. Memaksa teman menukar makanan
+Riko menggambar rumah dengan warna biru, sedangkan Nia menggunakan warna hijau. Tugas guru membolehkan warna sesuai pilihan. Apa komentar yang tepat?
 
-**Kunci: C.** Pilihan makanan dapat berbeda; ejekan membuat teman tidak nyaman.
+- **A.** “Gambarmu salah karena tidak sama denganku.”
+- **B.** “Kamu tidak boleh memakai warna kesukaanmu.”
+- **C.** “Warna rumah kita berbeda, dan kita sama-sama menyelesaikan gambar.”
+- **D.** “Aku akan mengganti warna gambarmu tanpa bertanya.”
 
-## 7. Mudah
+**Kunci: C.** Perbedaan pilihan warna diperbolehkan dalam tugas. Setiap murid dapat menghargai hasil karya dan usaha orang lain.
 
-Teman baru memiliki nama yang belum kita kenal. Apa yang baik dilakukan?
+## 7. Mudah — ID 10020
 
-A. Mengganti namanya dengan julukan
-B. Memanggil dengan suara mengejek
-C. Tidak mengajaknya bermain
-D. Bertanya dan berusaha menyebut namanya dengan benar
+Saat berbicara dengan temannya, Rino mendengar sebuah kata yang belum dipahaminya. Apa tindakan yang tepat?
 
-**Kunci: D.** Nama orang lain perlu dihormati.
+- **A.** langsung menganggap kata itu ejekan
+- **B.** menirukan kata itu untuk membuat temannya malu
+- **C.** meminta teman tidak memakai bahasa keluarga lagi
+- **D.** meminta penjelasan arti kata dengan sopan
 
-## 8. Mudah
+**Kunci: D.** Kata yang belum dipahami dapat ditanyakan artinya. Tidak mengetahui makna kata bukan bukti bahwa orang lain berniat buruk.
 
-Bhinneka Tunggal Ika mengajarkan kita untuk ...
+## 8. Mudah — ID 10022
 
-A. Tetap rukun meskipun berbeda
-B. Membuat semua orang sama persis
-C. Hanya berteman dengan yang serupa
-D. Menghindari kerja kelompok
+Sari baru masuk kelas dan belum mempunyai pasangan kerja. Guru meminta semua anak bergabung dalam kelompok kecil. Apa yang dapat dilakukan kelompok yang masih memiliki tempat?
 
-**Kunci: A.** Semboyan itu menekankan persatuan dalam keberagaman.
+- **A.** mengajak Sari bergabung dengan ramah
+- **B.** menunggu sampai Sari dapat meniru semua kebiasaan kelompok
+- **C.** menetapkan kelompok hanya untuk anak dari satu daerah
+- **D.** meminta Sari mengerjakan tugas lain sendirian tanpa alasan
 
-## 9. Mudah
+**Kunci: A.** Teman baru mendapat kesempatan belajar bersama sebagaimana murid lain. Ajakan yang ramah membantu ia ikut berpartisipasi.
 
-Saat teman beribadah sesuai agamanya, kita sebaiknya ...
+## 9. Mudah — ID 10024
 
-A. Membuat suara gaduh di dekatnya
-B. Memberi kesempatan dan tidak mengganggu
-C. Menertawakan cara ibadahnya
-D. Memaksa ikut tanpa izin
+Beni sudah mengetahui cara memainkan puzzle. Dira belum pernah mencobanya dan ingin belajar. Apa bantuan yang menghargai Dira?
 
-**Kunci: B.** Menghormati ibadah teman merupakan sikap saling menghargai.
+- **A.** mengambil seluruh kepingan agar Beni saja yang menyelesaikan
+- **B.** menunjukkan cara bermain dan membiarkannya mencoba
+- **C.** memilih permainan tanpa memberi Dira kesempatan belajar
+- **D.** menilai Dira berdasarkan pengalaman yang belum ia miliki
 
-## 10. Mudah
+**Kunci: B.** Dira dapat belajar melalui contoh dan percobaan sendiri. Perbedaan pengalaman tidak berarti ia tidak berhak mencoba.
 
-Jika tidak mengerti kebiasaan teman, kita dapat ...
+## 10. Mudah — ID 10026
 
-A. Meniru untuk mengejek
-B. Menyuruhnya berhenti
-C. Bertanya dengan sopan bila ia bersedia menjelaskan
-D. Langsung menyebutnya aneh
+Dalam hari budaya, murid mengenakan pakaian dari berbagai daerah sesuai izin guru. Apa sikap yang sesuai terhadap pakaian yang belum pernah kita lihat?
 
-**Kunci: C.** Bertanya dengan santun lebih baik daripada mengejek atau menebak.
+- **A.** meminta pemilik menggantinya dengan pakaian yang kita kenal
+- **B.** menertawakan bentuknya karena berbeda
+- **C.** memperhatikan dengan hormat dan bertanya jika pemilik bersedia menjelaskan
+- **D.** mengambil bagian pakaiannya sebagai kenang-kenangan tanpa izin
 
-## 11. Mudah
+**Kunci: C.** Keragaman pakaian budaya dapat dipelajari tanpa merendahkan atau melanggar barang milik orang lain.
 
-Teman berbicara dengan logat berbeda. Sikap yang baik ialah ...
+## 11. Mudah — ID 67362
 
-A. mendengarkan dengan hormat
-B. menyembunyikan bukunya
-C. mengejek logatnya
-D. melarangnya bicara
+Tono ingin membantu teman yang membawa alat bantu untuk berjalan. Temannya mengatakan ia dapat berjalan sendiri. Apa yang dapat Tono lakukan?
 
-**Kunci: A.** Logat berbeda tetap perlu dihargai.
+- **A.** menerima jawabannya dan tetap siap membantu jika diminta
+- **B.** memegang alat bantunya tanpa izin
+- **C.** menganggap teman tidak boleh bergerak sendiri
+- **D.** meminta orang lain mengambil alat bantu itu
 
-## 12. Mudah
+**Kunci: A.** Menawarkan bantuan tetap perlu menghormati pilihan dan kemampuan orang yang dibantu. Teman dapat memilih menerima atau menolak.
 
-Rina dan Tia berbeda kegemaran. Mereka tetap bisa ...
+## 12. Mudah — ID 67364
 
-A. saling menghina
-B. merusak karya
-C. melarang belajar
-D. berteman
+Dua murid mendapat petunjuk yang sama. Rina memahami melalui tulisan, tetapi Dodi lebih mudah memahami setelah melihat contoh. Apa yang tepat dilakukan guru?
 
-**Kunci: D.** Persahabatan tidak memerlukan kegemaran yang sama.
+- **A.** menganggap hanya satu cara belajar boleh digunakan
+- **B.** menolak Dodi mengikuti pelajaran karena ia memerlukan contoh
+- **C.** meminta Rina mengubah cara belajarnya meskipun sudah memahami petunjuk
+- **D.** menyediakan penjelasan melalui cara yang membantu keduanya
 
-## 13. Mudah
+**Kunci: D.** Cara memahami informasi dapat berbeda. Penjelasan yang beragam membantu setiap anak memperoleh kesempatan belajar.
 
-Ada teman baru dari daerah lain. Sambutan yang baik ialah ...
+## 13. Mudah — ID 67366
 
-A. melarangnya duduk
-B. menertawakan asalnya
-C. mengusirnya
-D. mengajaknya berkenalan
+Saat memilih warna hiasan, Niko mengusulkan biru dan Lala mengusulkan kuning. Apa yang dapat mereka lakukan pertama?
 
-**Kunci: D.** Perkenalan yang ramah membantu teman diterima.
+- **A.** menentukan orang yang paling cepat berbicara selalu benar
+- **B.** menghapus kesempatan Lala karena warna pilihannya berbeda
+- **C.** menyatakan kedua usul tidak boleh dibicarakan
+- **D.** mendengarkan alasan masing-masing sebelum memutuskan
 
-## 14. Mudah
+**Kunci: D.** Perbedaan pendapat dapat dibahas dengan tenang. Mendengar alasan membantu mencari kesepakatan tanpa merendahkan pengusul.
 
-Makanan kesukaan Beni berbeda dengan Sari. Keduanya perlu ...
+## 14. Mudah — ID 67368
 
-A. membuang makanan teman
-B. menghargai pilihan masing-masing
-C. menghina keluarga
-D. saling memaksa
+Rani menyukai sebuah tarian tetapi belum bersedia tampil pada acara kelas. Ia ingin membantu menata gambar untuk acara itu. Apa sikap yang tepat bagi teman kelompok?
 
-**Kunci: B.** Pilihan makanan tidak menjadi alasan merendahkan.
+- **A.** menganggap Rani tidak berhak ikut karena tidak menari
+- **B.** memberi kesempatan Rani membantu menata gambar
+- **C.** memaksa Rani tampil agar kegemarannya dianggap benar
+- **D.** mengumumkan bahwa Rani tidak menyukai acara kelas
 
-## 15. Mudah
+**Kunci: B.** Setiap peserta dapat mengambil peran yang disetujui. Menyukai tarian tidak mewajibkan tampil di depan orang lain.
 
-Ketika teman beribadah, kita menunjukkan hormat dengan ...
+## 15. Mudah — ID 67370
 
-A. menarik bajunya
-B. mengambil perlengkapannya
-C. tidak mengganggu
-D. berteriak mengejek
+Dodi dan Nia mengerjakan tugas yang berbeda pada satu poster. Mereka saling memberi ruang dan membantu jika dibutuhkan. Sikap itu disebut ...
 
-**Kunci: C.** Tidak mengganggu menghargai kegiatan ibadah.
+- **A.** memaksakan semua pilihan menjadi sama
+- **B.** mengabaikan hasil orang lain
+- **C.** hidup rukun dan bekerja sama
+- **D.** memisahkan diri karena berbeda
 
-## 16. Mudah
+**Kunci: C.** Rukun terlihat ketika orang dapat berhubungan baik dan bekerja sama meskipun tugas atau pilihan mereka tidak sama.
 
-Teman belum mengenal permainan. Sebelum mengajaknya ikut, kita ...
+## 16. Mudah — ID 67372
 
-A. menjelaskan caranya
-B. melarang bertanya
-C. memberi aturan palsu
-D. mengejeknya
+Dalam perbincangan kelompok, Amir belum siap menyampaikan pendapat. Temannya telah selesai berbicara. Apa yang dapat dilakukan?
 
-**Kunci: A.** Penjelasan memberi kesempatan ikut bermain.
+- **A.** menawarkan kesempatan kepada Amir tanpa memaksanya segera berbicara
+- **B.** menganggap Amir pasti tidak mempunyai pendapat
+- **C.** menyampaikan pendapat atas nama Amir tanpa bertanya
+- **D.** menetapkan Amir tidak boleh ikut keputusan berikutnya
 
-## 17. Mudah
+**Kunci: A.** Setiap anggota dapat diberi kesempatan. Jika belum siap, ia dapat menyampaikan pendapat kemudian tanpa dipaksa.
 
-Dua anak memakai bahasa rumah berbeda. Untuk berbicara bersama, mereka dapat ...
+## 17. Mudah — ID 67374
 
-A. berpura-pura selalu mengerti
-B. saling mengejek
-C. memakai bahasa yang sama-sama dipahami
-D. memaksa salah satu diam
+Dina menggunakan satu bahasa daerah di rumahnya dan Ica menggunakan bahasa daerah lain. Keduanya memahami bahasa Indonesia. Apa bahasa yang dapat mereka gunakan untuk mengerjakan tugas bersama?
 
-**Kunci: C.** Bahasa bersama membantu saling memahami.
+- **A.** hanya bahasa rumah Dina meskipun Ica tidak memahaminya
+- **B.** hanya bahasa rumah Ica meskipun Dina tidak memahaminya
+- **C.** bahasa Indonesia yang dipahami keduanya
+- **D.** mereka tidak boleh berbicara karena bahasa rumah berbeda
 
-## 18. Mudah
+**Kunci: C.** Bahasa Indonesia dapat membantu keduanya saling memahami. Bahasa keluarga masing-masing tetap dapat dihargai.
 
-Teman memiliki kebutuhan bantuan saat bergerak. Sikap yang tepat ialah ...
+## 18. Mudah — ID 67376
 
-A. menawarkan bantuan dengan izin
-B. menariknya tanpa bertanya
-C. mengejeknya
-D. menyembunyikan alat bantunya
+Nina bercerita bahwa keluarganya membuat hiasan khusus pada perayaan tertentu. Rino belum pernah melihatnya. Apa komentar yang ramah?
 
-**Kunci: A.** Bantuan perlu menghargai kebutuhan dan persetujuan.
+- **A.** “Aku belum mengenal hiasan itu. Boleh kamu ceritakan jika mau?”
+- **B.** “Hiasan keluarga yang berbeda pasti tidak baik.”
+- **C.** “Mulai sekarang keluargamu harus membuat hiasan seperti milikku.”
+- **D.** “Aku akan menceritakan tradisimu kepada semua orang tanpa bertanya.”
 
-## 19. Mudah
+**Kunci: A.** Rasa ingin tahu dapat disampaikan dengan sopan dan memberi Nina pilihan untuk menjelaskan atau tidak.
 
-Raka tidak setuju dengan pilihan permainan teman. Ia dapat ...
+## 19. Mudah — ID 67378
 
-A. memukul teman
-B. menyampaikan usul dengan sopan
-C. mengejek keluarganya
-D. merusak alat
+Ari mengajak Sari bermain bola. Sari ingin menyelesaikan buku yang sedang dibacanya terlebih dahulu. Apa yang dilakukan Ari?
 
-**Kunci: B.** Perbedaan pendapat disampaikan tanpa merendahkan.
+- **A.** ambil bukunya agar ia langsung ikut
+- **B.** terima jawaban Sari dan tawarkan bermain setelahnya jika ia mau
+- **C.** anggap Sari tidak mau berteman selamanya
+- **D.** ubah kegiatan Sari tanpa berbicara dengannya
 
-## 20. Mudah
+**Kunci: B.** Ajakan bermain memberi teman kesempatan memilih. Menyelesaikan kegiatan yang sedang dilakukan tidak berarti menolak persahabatan.
 
-Baju adat dari berbagai daerah dapat ...
+## 20. Mudah — ID 67380
 
-A. berbeda bentuk dan tetap dihargai
-B. menjadi alasan melarang berteman
-C. dipaksa satu bentuk
-D. diejek karena asing
+Dalam kegiatan senam, guru menyediakan gerakan yang dapat dilakukan sambil duduk untuk beberapa murid. Apa yang patut dipahami teman lain?
 
-**Kunci: A.** Keragaman budaya tetap dihargai.
+- **A.** cara mengikuti kegiatan boleh disesuaikan agar tetap aman dan dapat diikuti
+- **B.** murid yang duduk tidak boleh menjadi anggota kelas
+- **C.** semua harus mengikuti satu gerakan walaupun kurang aman bagi sebagian anak
+- **D.** gerakan yang berbeda berarti murid tidak menghargai guru
 
-## 21. Mudah
+**Kunci: A.** Penyesuaian membantu setiap murid berpartisipasi sesuai kondisi. Penghargaan tidak ditentukan hanya oleh kesamaan gerakan.
 
-Sari mengucapkan nama teman dengan keliru. Setelah dikoreksi, ia ...
+## 21. Mudah — ID 67382
 
-A. mencoba menyebutnya dengan benar
-B. menyalahkan teman
-C. menolak semua koreksi
-D. mengulang ejekan
+Dito menyebut temannya dengan julukan yang membuat teman itu tidak nyaman. Temannya meminta Dito berhenti. Apa tindakan perbaikan?
 
-**Kunci: A.** Menerima koreksi menunjukkan penghargaan.
+- **A.** berhenti memakai julukan dan gunakan panggilan yang disukai teman
+- **B.** ulangi julukan hanya pada saat bercanda
+- **C.** ganti julukan dengan ejekan lain
+- **D.** minta teman membiasakan diri dengan panggilan tersebut
 
-## 22. Mudah
+**Kunci: A.** Permintaan berhenti perlu dihormati. Memakai panggilan yang disukai membantu menjaga pertemanan.
 
-Kelas terdiri dari anak dengan kebiasaan keluarga beragam. Saat bekerja, mereka perlu ...
+## 22. Mudah — ID 67384
 
-A. memilih hanya keluarga tertentu
-B. saling menghargai
-C. menolak semua kerja sama
-D. mengejek kebiasaan lain
+Dalam pameran, guru menuliskan “Berbeda-beda tetapi tetap satu”. Semboyan negara yang menyampaikan makna tersebut adalah ...
 
-**Kunci: B.** Keragaman tetap memungkinkan kerja sama.
+- **A.** Sang Merah Putih
+- **B.** Bhinneka Tunggal Ika
+- **C.** Indonesia Raya
+- **D.** nama regu kelas
 
-## 23. Mudah
+**Kunci: B.** Bhinneka Tunggal Ika menggambarkan persatuan di tengah berbagai perbedaan. Merah Putih adalah bendera dan Indonesia Raya lagu kebangsaan.
 
-Mira belum memahami kata dalam bahasa daerah teman. Ia sebaiknya ...
+## 23. Mudah — ID 67386
 
-A. bertanya arti dengan sopan
-B. membalas mengejek
-C. menganggap kata itu ejekan tanpa bukti
-D. melarang teman bicara selamanya
+Sepulang sekolah, Rani ingin berbincang, tetapi temannya mengatakan ia ingin duduk tenang dahulu. Apa yang dapat Rani lakukan?
 
-**Kunci: A.** Bertanya membantu memahami maksud sebenarnya.
+- **A.** menghargai permintaan itu dan menawarkan berbincang nanti
+- **B.** menuntut teman langsung bercerita agar Rani merasa senang
+- **C.** menganggap ia tidak lagi menjadi teman
+- **D.** menyebarkan alasan yang ditebak sendiri
 
-## 24. Mudah
+**Kunci: A.** Seseorang mungkin mempunyai kebutuhan berbeda pada waktu tertentu. Rani dapat menghargai pilihan tanpa mengakhiri hubungan baik.
 
-Hasil gambar teman berbeda dari milik kita. Sikap yang tepat ialah ...
+## 24. Mudah — ID 67388
 
-A. menyembunyikan hasilnya
-B. menghargai usahanya
-C. merobek gambarnya
-D. mengejek warnanya
+Murid baru mempunyai warna kulit yang berbeda dari beberapa teman. Apa alasan untuk tetap mengajaknya bergabung dalam tugas kelompok?
 
-**Kunci: B.** Karya berbeda tetap layak dihargai.
+- **A.** kesamaan warna kulit dengan anggota lama
+- **B.** kesempatan belajar yang sama bagi setiap murid
+- **C.** dugaan mengenai kegemarannya dari warna kulit
+- **D.** penilaian siapa yang paling mirip penampilannya
 
-## 25. Mudah
+**Kunci: B.** Warna kulit bukan ukuran kemampuan, hak, atau nilai seseorang. Semua murid memperoleh kesempatan mengikuti kegiatan yang sesuai.
 
-Dua teman berbeda keyakinan ingin bermain balok. Mereka dapat ...
+## 25. Mudah — ID 67390
 
-A. mengejek ibadah
-B. dilarang berteman
-C. saling memaksa keyakinan
-D. bermain bersama dengan saling menghormati
+Keluarga seorang teman menghindari makanan tertentu sesuai kebiasaannya. Saat membawa camilan, apa cara menawarkan yang menghargai kebiasaan itu?
 
-**Kunci: D.** Berteman dapat dilakukan sambil menghormati keyakinan.
+- **A.** minta ia mencicipi supaya kebiasaannya menjadi sama
+- **B.** tentukan sendiri bahwa semua orang harus makan camilan itu
+- **C.** menganggap penolakannya selalu berarti ia tidak menyukai teman
+- **D.** tanyakan dengan bantuan orang dewasa apakah camilan sesuai untuknya dan hormati jika ia menolak
 
-## 26. Mudah
+**Kunci: D.** Teman dapat mempunyai pilihan atau aturan makanan yang berbeda. Penawaran tidak mengharuskan seseorang menerimanya. Jika ada bahan yang belum diketahui, tanyakan kepada orang dewasa sebelum berbagi.
 
-Teman tidak ingin dipanggil dengan julukan tertentu. Kita perlu ...
+## 26. Mudah — ID 67392
 
-A. mengulang lebih keras
-B. berhenti memakai julukan itu
-C. menuliskannya di semua buku
-D. mengajak semua mengejek
+Kelas memiliki waktu untuk bermain dengan dua jenis permainan yang aman. Rino lebih menyukai yang pertama, Mira lebih menyukai yang kedua. Apa sikap paling baik terhadap pilihan mereka?
 
-**Kunci: B.** Panggilan sebaiknya tidak merendahkan orangnya.
+- **A.** tetapkan satu pilihan sebagai satu-satunya kegemaran yang boleh ada
+- **B.** akui kedua pilihan dan cari waktu atau cara agar keduanya dapat mencoba
+- **C.** anggap perbedaan permainan membuat mereka tidak bisa berteman
+- **D.** hilangkan kesempatan memilih karena mereka tidak sependapat
 
-## 27. Mudah
+**Kunci: B.** Perbedaan selera dapat dihargai melalui pembicaraan atau kesempatan bergiliran.
 
-Roni ingin mengenal kebiasaan teman. Ia dapat ...
+## 27. Mudah — ID 67394
 
-A. memaksa membuka rahasia
-B. mengejek jawabannya
-C. bertanya jika teman bersedia bercerita
-D. mengarang cerita
+Lala membawa benda cerita keluarga untuk pameran, tetapi tidak ingin menjelaskan semua hal tentangnya. Apa yang dapat teman lakukan?
 
-**Kunci: C.** Keingintahuan disertai kesopanan dan izin.
+- **A.** mendesak sampai ia menjelaskan hal yang ingin dirahasiakan
+- **B.** mengambil benda agar dapat memeriksa sendiri
+- **C.** mendengarkan keterangan yang ia mau bagikan
+- **D.** membuat cerita baru atas nama Lala
 
-## 28. Mudah
+**Kunci: C.** Menghargai keberagaman mencakup menghormati batas informasi. Lala dapat berbagi sesuai kenyamanannya.
 
-Ada teman lebih lambat belajar gerakan. Sikap yang membantu ialah ...
+## 28. Mudah — ID 67396
 
-A. mendorong agar cepat
-B. memberi waktu dan bantuan yang sesuai
-C. melarangnya belajar
-D. mengejeknya
+Seorang teman memerlukan waktu lebih lama untuk memahami petunjuk permainan. Kelompok dapat menunggu sebentar sebelum mulai. Apa bantuan yang sesuai?
 
-**Kunci: B.** Kesempatan belajar disesuaikan kebutuhan.
+- **A.** mulai tanpa menjelaskan lalu menilai kemampuan teman dari hasil pertama
+- **B.** jelaskan petunjuk dengan sabar dan beri waktu untuk siap
+- **C.** mengurangi kesempatan teman karena ia belum memahami
+- **D.** mengubah aturan diam-diam khusus untuk membuatnya kalah
 
-## 29. Mudah
+**Kunci: B.** Penjelasan dan waktu membantu teman memperoleh kesempatan yang wajar untuk ikut bermain.
 
-Kelas mengerjakan satu poster bersama. Anak yang berbeda daerah ...
+## 29. Mudah — ID 67398
 
-A. tetap mendapat kesempatan berperan
-B. hanya boleh menonton
-C. harus mengganti asalnya
-D. tidak boleh membantu
+Guru meminta semua murid membuat satu hiasan untuk pameran, termasuk anak yang baru pindah dari daerah lain. Apa arti ajakan itu?
 
-**Kunci: A.** Asal daerah tidak membatasi kesempatan berpartisipasi.
+- **A.** setiap murid diberi kesempatan menyumbang karya
+- **B.** asal daerah menentukan siapa yang boleh memajang karya
+- **C.** hanya hasil murid yang sama bentuknya boleh ditampilkan
+- **D.** anak baru harus menunggu sampai seleranya sama dengan teman
 
-## 30. Mudah
+**Kunci: A.** Keberagaman asal tidak mengurangi kesempatan belajar atau berkarya. Semua anak dapat berperan sesuai tugas.
 
-Beni tidak menyukai semua permainan yang disukai kakak. Hal itu ...
+## 30. Mudah — ID 67400
 
-A. harus dihukum
-B. membuatnya tidak berharga
-C. wajar dan dapat dibicarakan
-D. berarti mereka tidak boleh akur
+Tio tidak setuju dengan usul permainan Ani. Apa ucapan yang menyatakan pilihan berbeda tanpa merendahkan Ani?
 
-**Kunci: C.** Pilihan pribadi dapat berbeda dalam satu keluarga.
+- **A.** “Usulmu salah karena tidak sama dengan usulku.”
+- **B.** “Mulai sekarang hanya aku yang boleh memilih permainan.”
+- **C.** “Aku punya usul lain. Boleh kita membicarakan keduanya?”
+- **D.** “Aku tidak mau mendengar alasan apa pun dari kamu.”
 
-## 31. Sedang
+**Kunci: C.** Perbedaan pendapat dapat disampaikan secara tegas dan sopan. Membicarakan usul memberi kesempatan mencari pilihan bersama.
 
-Di kelompok kelas ada anak yang menggunakan sapaan daerah bersama keluarganya. Apa tanggapan teman yang baik?
+## 31. Sedang — ID 10068
 
-A. Melarang sapaan itu
-B. Menertawakan bunyinya
-C. Mengatakan hanya satu bahasa boleh digunakan di rumah
-D. Minta diajari jika ia mau, tanpa memaksa
+Rani memperkenalkan permainan yang sering dimainkan keluarganya. Dodi belum pernah memainkannya. Apa tanggapan yang mengakui keadaan Dodi tanpa merendahkan permainan tersebut?
 
-**Kunci: D.** Rasa ingin tahu dapat disampaikan dengan santun dan memberi pilihan.
+- **A.** “Karena belum tahu, aku yakin permainan itu tidak menarik.”
+- **B.** “Permainan itu hanya boleh dikenal keluargamu.”
+- **C.** “Aku sudah mengerti,” padahal belum mendengar petunjuk
+- **D.** “Aku belum tahu caranya. Boleh jelaskan sebelum kita mulai?”
 
-## 32. Sedang
+**Kunci: D.** Mengakui bahwa kita belum tahu membuka kesempatan belajar. Hal yang belum dikenal tidak dengan sendirinya buruk.
 
-Dua teman membawa bekal yang berbeda. Satu anak ingin menukar, tetapi temannya tidak mau. Apa yang harus dilakukan?
+## 32. Sedang — ID 10070
 
-A. Menghormati jawaban teman dan menikmati bekal sendiri
-B. Mengambil bekal tanpa izin
-C. Mengejek pilihannya
-D. Menyembunyikan kotak bekalnya
+Kelompok membuat kolase. Lala mudah menggunakan krayon, sedangkan Amir lebih mudah memakai pensil warna yang agak besar. Kedua jenis alat tersedia. Bagaimana membagikannya?
 
-**Kunci: A.** Barang dan pilihan teman perlu dihormati.
+- **A.** biarkan masing-masing memakai alat yang sesuai kebutuhannya dan merapikannya setelah digunakan
+- **B.** berikan semua krayon kepada keduanya meskipun Amir kesulitan
+- **C.** simpan semua pensil warna agar tidak ada perbedaan alat
+- **D.** minta Amir hanya mengamati hasil Lala
 
-## 33. Sedang
+**Kunci: A.** Kesempatan berkarya dapat tetap sama meskipun alat yang digunakan berbeda. Pemilihan alat mempertimbangkan kebutuhan peserta.
 
-Murid baru mengikuti kebiasaan keluarga yang belum dikenal teman-teman. Apa yang membantu suasana tetap nyaman?
+## 33. Sedang — ID 10072
 
-A. Mengabaikannya saat bermain
-B. Menyambutnya dan bertanya dengan sopan jika ia ingin bercerita
-C. Meminta ia segera mengubah kebiasaannya
-D. Membuat julukan dari kebiasaannya
+Pada pameran, satu keluarga biasa menggunakan kain bermotif untuk menghias ruang, keluarga lain menggunakan anyaman. Apa tanggapan yang membangun penghargaan?
 
-**Kunci: B.** Sambutan ramah membuat teman baru merasa diterima.
+- **A.** menyatakan hanya kain bermotif yang dapat menjadi karya budaya
+- **B.** menyebut masing-masing sebagai contoh kebiasaan keluarga yang patut dihargai
+- **C.** menyimpulkan semua rumah harus menggunakan salah satu hiasan
+- **D.** menilai salah satu keluarga tidak boleh mengunjungi pameran
 
-## 34. Sedang
+**Kunci: B.** Cara menghias dapat berbeda antarkeluarga. Perbedaan tidak menentukan nilai atau kedudukan keluarga.
 
-Satu anak lebih nyaman bermain tenang, sementara teman-temannya ingin berlari. Bagaimana mereka dapat bermain bersama?
+## 34. Sedang — ID 10074
 
-A. Larangkan teman-temannya bermain
-B. Tertawakan anak yang memilih tenang
-C. Cari permainan yang aman dan bergiliran memilih kegiatan
-D. Paksa anak itu berlari
+Tia tidak menyukai permainan yang dipilih Beni, tetapi tetap mendengarkan ketika Beni menjelaskan mengapa ia menyukainya. Apakah Tia harus menyukai permainan itu agar dapat menghargai Beni?
 
-**Kunci: C.** Mencari jalan tengah memberi ruang bagi minat yang berbeda.
+- **A.** ya, setiap penghargaan harus diikuti perubahan kegemaran
+- **B.** tidak, tetapi Tia harus melarang Beni memainkannya
+- **C.** tidak, Tia dapat menghormati Beni walaupun memiliki pilihan berbeda
+- **D.** ya, karena perbedaan pilihan selalu merupakan pertengkaran
 
-## 35. Sedang
+**Kunci: C.** Menghargai orang lain tidak sama dengan menyetujui semua pilihannya. Tia dapat mendengarkan dan menjaga sikap sopan.
 
-Tono salah mengira bahasa teman sebagai kata-kata lucu. Apa yang patut ia lakukan setelah menyadari temannya tersinggung?
+## 35. Sedang — ID 10076
 
-A. Mengulangi ejekan lebih keras
-B. Menyalahkan teman karena tersinggung
-C. Mengajak kelas ikut menertawakan
-D. Minta maaf dan berhenti mengejek, lalu dengarkan penjelasannya
+Saat percakapan, Lino belum memahami satu kata yang diucapkan Dina. Dina menjelaskan bahwa kata tersebut berarti sapaan ramah dalam bahasa keluarganya. Apa yang sebaiknya dilakukan Lino?
 
-**Kunci: D.** Meminta maaf dan mengubah sikap menunjukkan rasa hormat.
+- **A.** tetap menyebut sapaan itu ejekan meskipun telah diberi keterangan
+- **B.** mengatakan semua kata dalam bahasa keluarga Dina mempunyai arti yang sama
+- **C.** mengulang sapaan dengan cara mempermalukan Dina
+- **D.** menerima penjelasan dan meminta contoh penggunaan jika Dina bersedia
 
-## 36. Sedang
+**Kunci: D.** Penjelasan memberi informasi tentang maksud yang sebelumnya belum diketahui. Lino dapat belajar tanpa menjadikan perbedaan bahasa sebagai bahan ejekan.
 
-Teman tidak ikut kegiatan tertentu karena sedang menjalankan kebiasaan keluarganya. Apa yang bisa dilakukan kelompok?
+## 36. Sedang — ID 10078
 
-A. Tanyakan peran lain yang nyaman atau beri kesempatan ikut kegiatan berikutnya
-B. Menganggapnya tidak mau berteman
-C. Memaksanya ikut
-D. Mengeluarkannya dari kelompok
+Saat istirahat, murid-murid biasa berkumpul di pojok baca. Seorang murid baru belum tahu apakah ia boleh masuk. Pojok tersebut tersedia untuk seluruh kelas. Bagaimana menyambutnya?
 
-**Kunci: A.** Menghormati pilihan dan mencari peran lain membantu teman tetap diterima.
+- **A.** jelaskan bahwa pojok baca dapat digunakan semua murid dan tunjukkan cara bergabung
+- **B.** minta ia menunggu beberapa minggu sebelum boleh memakai
+- **C.** tetapkan bahwa hanya murid lama yang dapat membaca di sana
+- **D.** anggap ia memilih tidak ikut karena belum mengenal tempat
 
-## 37. Sedang
+**Kunci: A.** Murid baru mungkin memerlukan informasi tentang kebiasaan yang belum ia ketahui. Ajakan dan penjelasan membantu ia memperoleh kesempatan yang sama.
 
-Saat kerja kelompok, dua anak mengusulkan permainan daerah yang berbeda. Apa cara yang baik?
+## 37. Sedang — ID 10080
 
-A. Minta keduanya berhenti bicara
-B. Dengarkan kedua usul lalu pilih bersama atau bergiliran
-C. Tolak usul yang terdengar asing
-D. Pilih berdasarkan asal teman
+Sari melihat benda hias keluarga temannya. Ia ingin memegangnya agar dapat melihat lebih dekat. Temannya berkata benda tersebut hanya boleh dilihat. Apa tindakan yang tepat?
 
-**Kunci: B.** Usul yang berbeda dapat dibicarakan dengan adil.
+- **A.** pegang sebentar karena ia hanya ingin belajar
+- **B.** amati dari tempat yang diizinkan dan jangan memegangnya
+- **C.** minta orang lain memegangnya sebagai pengganti
+- **D.** anggap tidak boleh memegang berarti temannya tidak mau berbagi budaya
 
-## 38. Sedang
+**Kunci: B.** Belajar tentang benda budaya tetap perlu menghargai aturan pemilik. Izin melihat tidak berarti izin memegang.
 
-Seorang teman memakai pakaian yang berbeda saat acara sekolah. Apa yang tidak boleh disimpulkan hanya dari pakaian itu?
+## 38. Sedang — ID 10082
 
-A. Ia tetap teman kelas
-B. Pakaiannya boleh dihina
-C. Kita tidak bisa memastikan semua hal tentang dirinya dari pakaiannya
-D. Ia pasti menyukai permainan tertentu
+Seorang murid memakai kain tradisional pada hari budaya. Temannya mengatakan pakaian itu membuktikan bahwa murid tersebut pasti menyukai satu permainan daerah tertentu. Mana penjelasan yang tepat?
 
-**Kunci: C.** Penampilan tidak cukup untuk menebak seluruh identitas atau kesukaan seseorang.
+- **A.** semua pemakai kain tradisional memiliki kegemaran yang sama
+- **B.** orang yang menyukai permainan itu harus memakai kain yang sama
+- **C.** pakaian saja tidak cukup untuk menentukan permainan yang disukai seseorang
+- **D.** pakaian menunjukkan seluruh kebiasaan pemiliknya
 
-## 39. Sedang
+**Kunci: C.** Pakaian dapat berkaitan dengan budaya atau kegiatan, tetapi tidak menetapkan seluruh minat seseorang. Kesukaan perlu diketahui dari keterangan yang bersangkutan.
 
-Anak-anak menyusun poster Bhinneka Tunggal Ika. Adegan yang paling sesuai adalah ...
+## 39. Sedang — ID 10084
 
-A. Anak-anak seragam yang saling berebut
-B. Satu anak melarang yang lain masuk
-C. Kelompok yang membuang karya teman
-D. Teman berbeda-beda bekerja bersama dengan rukun
+Dalam poster kelas, ada empat anak membuat satu karya. Mereka memakai warna kesukaan berbeda dan sepakat memajang hasil di satu papan. Apa yang membuat contoh itu sesuai dengan Bhinneka Tunggal Ika?
 
-**Kunci: D.** Poster sebaiknya menunjukkan persatuan dan sikap menghargai perbedaan.
+- **A.** hasil mereka baik hanya jika seluruh warna diganti menjadi satu
+- **B.** empat anak itu harus berasal dari daerah yang sama
+- **C.** papan harus dipisahkan menurut warna pakaian anak
+- **D.** mereka bekerja bersama tanpa perlu menyamakan warna kesukaan
 
-## 40. Sedang
+**Kunci: D.** Persatuan terlihat dari kebersamaan dalam berkarya, bukan kesamaan pilihan atau penampilan.
 
-Teman menceritakan kepercayaan keluarganya dengan sukarela. Apa yang sebaiknya dilakukan pendengar?
+## 40. Sedang — ID 10086
 
-A. Mendengarkan dengan hormat tanpa membandingkan secara mengejek
-B. Memaksa teman menjawab semua pertanyaan
-C. Menertawakan ceritanya
-D. Menyebarkan ceritanya sebagai bahan candaan
+Doni mendengar cerita tentang perayaan keluarga Sinta yang berbeda dari perayaan di rumahnya. Apa pertanyaan yang menghargai Sinta?
 
-**Kunci: A.** Mendengarkan dengan hormat menjaga kepercayaan dan kenyamanan teman.
+- **A.** “Kalau kamu nyaman bercerita, apa kegiatan yang kamu sukai saat perayaan itu?”
+- **B.** “Mengapa kamu tidak mengganti perayaan itu dengan perayaan keluargaku?”
+- **C.** “Siapa yang harus disalahkan karena perayaan kalian berbeda?”
+- **D.** “Kapan semua keluarga akan mempunyai perayaan yang sama?”
 
-## 41. Sedang
+**Kunci: A.** Pertanyaan pertama memberikan pilihan kepada Sinta untuk berbagi pengalaman. Perbedaan perayaan tidak menjadi alasan membandingkan keluarga secara merendahkan.
 
-Rara belum paham bahasa permainan. Sebelum mulai, kelompok sebaiknya ...
+## 41. Sedang — ID 67402
 
-A. memulai lalu menyalahkannya
-B. melarangnya bertanya
-C. mengubah aturan diam-diam
-D. menjelaskan aturan dengan bahasa yang dipahaminya
+Petunjuk membuat hiasan disampaikan dengan kata yang belum dipahami satu anggota. Anggota lain sudah mempunyai contoh bentuk hiasan. Bagaimana membantu agar teman tersebut dapat ikut?
 
-**Kunci: D.** Semua peserta perlu memahami aturan.
+- **A.** minta ia segera menebak tanpa mengetahui petunjuk
+- **B.** biarkan ia mengamati sampai kegiatan selesai tanpa kesempatan berkarya
+- **C.** ubah tugasnya tanpa menyampaikan penjelasan
+- **D.** jelaskan petunjuk dengan kata yang dipahaminya dan tunjukkan contoh bentuk
 
-## 42. Sedang
+**Kunci: D.** Penjelasan lisan dan contoh yang dapat dilihat membantu murid memahami kegiatan. Ia tetap memperoleh kesempatan membuat karya sendiri.
 
-Dua teman berbeda pilihan warna. Bahan cukup untuk dua warna. Cara bekerja sama ialah ...
+## 42. Sedang — ID 67404
 
-A. menyembunyikan satu warna
-B. memutuskan yang paling keras selalu benar
-C. membahas rancangan yang mempertimbangkan keduanya
-D. merusak hasil teman
+Kelompok membutuhkan hiasan berbentuk daun dan bunga. Dira menawarkan membuat daun, sedangkan Lala ingin membuat bunga. Keduanya dapat digunakan dalam satu karya. Apa pembagian yang sesuai?
 
-**Kunci: C.** Musyawarah dapat memadukan usul yang berbeda.
+- **A.** keduanya membuat daun dan bagian bunga dibiarkan kosong
+- **B.** keduanya membuat bunga dan bagian daun dibiarkan kosong
+- **C.** Dira membuat daun, Lala membuat bunga, lalu susun menjadi satu hiasan
+- **D.** hanya satu anak bekerja, yang lain membatalkan pilihannya
 
-## 43. Sedang
+**Kunci: C.** Dua pilihan berbeda memenuhi kebutuhan karya bersama. Pembagian sesuai peran memungkinkan setiap anak berkontribusi.
 
-Mira mendengar satu kebiasaan keluarga Seno. Ia sebaiknya mencatat ...
+## 43. Sedang — ID 67406
 
-A. itu kebiasaan keluarga Seno
-B. semua anak wajib meniru
-C. keluarga lain pasti salah
-D. semua keluarga pasti sama
+Dua anak tertarik mencoba gerakan dari cerita budaya temannya. Teman menawarkan menunjukkan satu gerakan sederhana yang boleh dicoba. Apa yang sesuai tawaran itu?
 
-**Kunci: A.** Satu keluarga tidak mewakili seluruh keluarga.
+- **A.** pelajari gerakan yang ditawarkan secara sopan dan ikuti arahan
+- **B.** menganggap seluruh kegiatan budaya boleh dilakukan tanpa batas
+- **C.** meminta teman memperagakan bagian yang tidak ingin ditunjukkannya
+- **D.** menjadikan gerakan itu bahan ejekan setelah belajar
 
-## 44. Sedang
+**Kunci: A.** Kesempatan belajar diberikan pada bagian tertentu. Mengikuti tawaran dan menghormati batas menjaga kegiatan tetap nyaman.
 
-Teman membutuhkan kursi saat kegiatan, sedangkan yang lain berdiri. Sikap yang adil ialah ...
+## 44. Sedang — ID 67408
 
-A. mengejek karena berbeda
-B. mengusirnya dari kegiatan
-C. memaksanya berdiri meski sakit
-D. menghargai penyesuaian sesuai arahan guru
+Guru membolehkan satu murid duduk lebih dekat ke papan karena sulit melihat tulisan dari jauh. Murid lain melihat tulisan dengan jelas dari tempatnya. Mengapa penyesuaian tersebut wajar?
 
-**Kunci: D.** Adil dapat berupa bantuan berbeda sesuai kebutuhan.
+- **A.** adil berarti semua harus memperoleh kursi pada jarak yang persis sama
+- **B.** murid yang dibantu tidak lagi boleh mengerjakan tugas
+- **C.** tempat duduk selalu menentukan siapa paling pandai
+- **D.** kebutuhan yang berbeda dapat memerlukan bantuan berbeda agar kesempatan memahami pelajaran tetap sama
 
-## 45. Sedang
+**Kunci: D.** Penyesuaian jarak membantu murid memperoleh informasi yang juga dapat diterima murid lain. Tujuannya kesempatan belajar yang setara.
 
-Rino tidak suka satu jenis makanan. Ia tetap dapat menghargai teman dengan ...
+## 45. Sedang — ID 67410
 
-A. menyebut makanan itu menjijikkan
-B. mengejek asal keluarga
-C. membuang milik teman
-D. menolak sopan tanpa menghina makanannya
+Dua teman bertukar cerita tentang makanan kesukaan. Nia tidak menyukai makanan yang diceritakan Riko. Riko bertanya apakah Nia ingin memakannya jika suatu hari tersedia. Bagaimana Nia menjawab dengan hormat?
 
-**Kunci: D.** Pilihan sendiri dapat dinyatakan tanpa merendahkan pilihan orang lain.
+- **A.** “Makanan pilihanmu pasti buruk.”
+- **B.** “Kalau aku tidak suka, kamu juga harus berhenti menyukainya.”
+- **C.** “Orang yang memilih makanan itu tidak boleh bermain denganku.”
+- **D.** “Terima kasih, aku lebih suka makanan lain.”
 
-## 46. Sedang
+**Kunci: D.** Nia boleh menyatakan selera yang berbeda. Menolak pilihan tidak perlu merendahkan orang yang menyukainya.
 
-Dua anak salah memahami logat masing-masing. Langkah yang membantu ialah ...
+## 46. Sedang — ID 67412
 
-A. menyebarkan tuduhan
-B. saling membentak
-C. langsung menuduh menghina
-D. meminta penjelasan maksud dengan tenang
+Sari mengira teman sedang menertawakannya karena tidak memahami kata yang diucapkan. Ia merasa tidak nyaman. Apa langkah yang membantu menjernihkan keadaan?
 
-**Kunci: D.** Memastikan maksud mencegah salah paham.
+- **A.** langsung sebarkan bahwa teman itu pasti menghina
+- **B.** membalas kata yang belum dimengerti dengan ejekan
+- **C.** anggap setiap kata yang asing mempunyai maksud buruk
+- **D.** sampaikan perasaannya dengan tenang dan minta penjelasan, dengan bantuan guru bila perlu
 
-## 47. Sedang
+**Kunci: D.** Perasaan tidak nyaman boleh disampaikan. Meminta klarifikasi membantu membedakan arti kata, maksud, dan dugaan sebelum mengambil kesimpulan.
 
-Kelas ingin semua anak ikut permainan. Satu anak belum mampu berlari cepat. Usul yang tepat ialah ...
+## 47. Sedang — ID 67414
 
-A. memaksanya melewati batas kemampuan
-B. membahas peran atau cara bermain yang sesuai
-C. mengejek agar berlari
-D. menolak anak itu selamanya
+Dalam permainan kelas, satu anak tidak dapat berjalan cepat tetapi ingin ikut. Guru menyediakan pilihan menyusun kartu sambil duduk dan permainan lari. Anak-anak ingin semua ikut pada kegiatan yang sama. Pilihan yang sesuai adalah ...
 
-**Kunci: B.** Penyesuaian dapat membuka kesempatan berpartisipasi.
+- **A.** memilih permainan lari tanpa penyesuaian meskipun satu anak tidak dapat ikut aman
+- **B.** menyusun kartu bersama dengan aturan yang dapat diikuti semuanya
+- **C.** membagi kelompok berdasarkan siapa yang paling cepat tanpa bertanya
+- **D.** meminta anak tersebut mengamati dari luar seluruh kegiatan
 
-## 48. Sedang
+**Kunci: B.** Kegiatan menyusun kartu dapat diikuti sesuai kemampuan dan tujuan kebersamaan. Keputusan mempertimbangkan keselamatan, bukan hanya kebiasaan bermain sebagian anggota.
 
-Nala ingin tahu arti sapaan daerah teman. Ia bertanya, tetapi teman belum yakin artinya. Tindak lanjut yang tepat ialah ...
+## 48. Sedang — ID 67416
 
-A. mengejek teman
-B. memeriksa kepada guru atau sumber yang sesuai
-C. menganggap semua arti pasti sama
-D. membuat arti palsu
+Rani ingin membuat kartu berisi satu kata sapaan dari bahasa daerah yang ia pelajari. Ia belum yakin cara mengucapkan dan menulisnya. Apa yang sebaiknya dilakukan sebelum kartu dipajang?
 
-**Kunci: B.** Ketidakpastian diperiksa, bukan ditutup dengan tebakan.
+- **A.** menulis kata yang mirip bunyinya dan menganggap pasti sama
+- **B.** minta bantuan guru atau sumber yang memahami agar penulisan dan artinya tepat
+- **C.** memilih arti berdasarkan warna kartu
+- **D.** meminta teman yang tidak mengetahui bahasa itu menetapkan artinya
 
-## 49. Sedang
+**Kunci: B.** Kata yang belum pasti perlu diperiksa kepada sumber yang memahami. Ketepatan membantu menghargai bahasa yang sedang dipelajari.
 
-Teman memilih kegiatan tenang ketika yang lain ingin bergerak. Keputusan bersama sebaiknya ...
+## 49. Sedang — ID 67418
 
-A. mempertimbangkan kebutuhan semua anggota
-B. melarang pilihan berbeda
-C. hanya mengikuti yang paling ramai
-D. mengejek yang diam
+Beni ingin ikut membuat poster, tetapi sedang lelah dan meminta jeda singkat. Guru mengizinkan, dan tugas masih dapat dilanjutkan nanti. Apa tanggapan kelompok?
 
-**Kunci: A.** Keputusan bersama memerlukan pertimbangan kebutuhan anggota.
+- **A.** terima jeda yang disetujui dan siapkan bagian yang dapat dilanjutkan Beni saat siap
+- **B.** anggap Beni menolak seluruh kegiatan dan hapus perannya
+- **C.** minta ia menyelesaikan tugas ketika ia sudah meminta jeda
+- **D.** ubah nama hasil karyanya tanpa perlu bertanya
 
-## 50. Sedang
+**Kunci: A.** Kondisi seseorang dapat berubah. Jeda yang diperlukan tidak berarti ia kehilangan hak berpartisipasi atau tidak peduli pada kelompok.
 
-Raka meniru cara bicara teman untuk membuatnya malu. Apa yang perlu diperbaiki?
+## 50. Sedang — ID 67420
 
-A. mengajak teman lain tertawa
-B. memperkeras tiruan
-C. menghentikan ejekan dan meminta maaf
-D. menyalahkan korban
+Raka meniru logat temannya untuk membuat orang lain tertawa. Setelah ditegur, ia meminta maaf. Apa yang perlu dilakukan agar perbaikan nyata?
 
-**Kunci: C.** Candaan yang merendahkan perlu dihentikan.
+- **A.** tetap mengulangi tiruan tetapi pada waktu berbeda
+- **B.** meminta orang yang diejek mengubah cara berbicaranya
+- **C.** berhenti meniru untuk mengejek dan berbicara dengan hormat
+- **D.** menganggap ucapan maaf membuat ejekan berikutnya diperbolehkan
 
-## 51. Sedang
+**Kunci: C.** Permintaan maaf perlu diikuti perubahan perilaku. Perbedaan cara bicara bukan bahan untuk merendahkan seseorang.
 
-Dua saudara dari keluarga sama memiliki kebiasaan berbeda saat membaca. Kesimpulan yang tepat ialah ...
+## 51. Sedang — ID 67422
 
-A. semua kebiasaan harus identik
-B. mereka tak boleh bekerja sama
-C. orang dalam satu keluarga pun dapat berbeda
-D. salah satu pasti berbohong
+Saat bercerita, Nisa berkata keluarganya biasa membaca bersama setelah sore. Riko berkata keluarganya membaca sebelum tidur. Manakah tanggapan sesuai kerukunan?
 
-**Kunci: C.** Keberagaman juga dapat ditemukan dalam satu keluarga.
+- **A.** Nisa harus menyesuaikan jadwal agar sama dengan Riko
+- **B.** Riko tidak boleh membaca karena waktu keluarganya berbeda
+- **C.** keduanya dapat mempunyai waktu membaca berbeda dan tetap berteman
+- **D.** salah satu cerita pasti tidak benar karena kegiatan serupa
 
-## 52. Sedang
+**Kunci: C.** Waktu kegiatan dapat berbeda sesuai keadaan keluarga. Kesamaan jenis kegiatan tidak mensyaratkan jadwal yang persis sama.
 
-Murid baru belum punya pasangan kerja. Sikap yang mendukung ialah ...
+## 52. Sedang — ID 67424
 
-A. menolak karena logat berbeda
-B. menertawakannya
-C. mengajaknya bergabung sesuai arahan guru
-D. menyuruhnya bekerja sendirian sebagai hukuman
+Dalam kegiatan kelompok, seorang murid belum mempunyai kelompok. Kelompok dengan tempat kosong dapat mengajak satu anggota lagi atas arahan guru. Apa yang tepat?
 
-**Kunci: C.** Ajakan bergabung membantu penerimaan dan kerja sama.
+- **A.** pilih hanya murid dengan hobi yang sama meskipun tempat masih kosong
+- **B.** menganggap ia tidak ingin bergabung tanpa bertanya
+- **C.** tawarkan kepada murid itu untuk bergabung dan jelaskan tugasnya
+- **D.** menambah syarat bahwa ia harus meniru cara bicara kelompok
 
-## 53. Sedang
+**Kunci: C.** Ajakan yang ramah dan penjelasan tugas membuka kesempatan berpartisipasi. Keanggotaan tidak ditentukan oleh kesamaan latar.
 
-Teman tidak bersedia menceritakan kebiasaan ibadah keluarganya. Kita perlu ...
+## 53. Sedang — ID 67426
 
-A. mengejek keluarganya
-B. menghormati batas yang ia sampaikan
-C. memaksanya menjawab
-D. mengarang cerita untuknya
+Guru membolehkan murid memilih cerita budaya, kebiasaan keluarga, atau kegemaran. Tia memilih bercerita tentang kerajinan karena tidak ingin membicarakan keyakinan keluarganya. Apa yang tepat dilakukan pendengar?
 
-**Kunci: B.** Menghargai orang termasuk menghormati informasi yang tidak ingin dibagikan.
+- **A.** meminta Tia mengganti topik dengan keyakinan agar dianggap ikut kegiatan
+- **B.** dengarkan cerita kerajinan tanpa menuntut informasi tentang keyakinan
+- **C.** menentukan sendiri keyakinannya berdasarkan kerajinan
+- **D.** menganggap Tia menolak persahabatan karena memilih topik lain
 
-## 54. Sedang
+**Kunci: B.** Pilihan topik telah diizinkan guru. Menghargai Tia berarti menerima topik yang ia pilih dan tidak menuntut pengungkapan informasi lain.
 
-Semua anggota mendapat kesempatan memberi usul. Apa makna kesempatan yang sama itu?
+## 54. Sedang — ID 67428
 
-A. setiap orang boleh menyampaikan pendapat dengan tertib
-B. semua usul pasti harus dipilih
-C. pendapat ketua selalu paling benar
-D. yang diam tidak berharga
+Dalam rapat kecil, setiap anggota diberi satu kesempatan menyampaikan pendapat. Setelah semua bicara, hanya satu rancangan yang dapat dipilih. Apa makna kesempatan yang sama?
 
-**Kunci: A.** Kesempatan bicara tidak berarti semua usul harus menjadi keputusan.
+- **A.** setiap orang dapat menyampaikan usul, walaupun tidak semua usul akhirnya terpilih
+- **B.** setiap usul harus digunakan walaupun bahan hanya cukup untuk satu rancangan
+- **C.** pendapat terakhir tidak perlu didengar jika sudah ada pilihan
+- **D.** semua yang usulnya tidak terpilih kehilangan hak ikut bekerja
 
-## 55. Sedang
+**Kunci: A.** Kesempatan bicara memastikan pendapat dapat dipertimbangkan. Keputusan bersama tetap dapat memilih satu rancangan sesuai kebutuhan.
 
-Sari tidak mengerti gerakan yang diperagakan. Teman dapat ...
+## 55. Sedang — ID 67430
 
-A. menjelaskan ulang dengan sabar
-B. menolak membantu karena berbeda
-C. mengubah petunjuk menjadi ejekan
-D. menyalahkan asal daerahnya
+Dedi sudah memahami cara menyusun kartu. Mira belum paham, tetapi ingin menyusunnya sendiri setelah melihat contoh. Apa yang dapat dilakukan Dedi?
 
-**Kunci: A.** Bimbingan diarahkan pada kebutuhan belajar, bukan latar diri.
+- **A.** tunjukkan contoh dan beri Mira kesempatan mencoba
+- **B.** susun seluruh kartu Mira agar ia tidak perlu belajar
+- **C.** meminta guru hanya menilai hasil Dedi
+- **D.** menyimpulkan Mira tidak mungkin belajar karena belum memahami
 
-## 56. Sedang
+**Kunci: A.** Bantuan yang sesuai memberi petunjuk tanpa mengambil alih. Mira tetap berhak berlatih.
 
-Lani ingin memakai nama panggilan yang membuatnya nyaman. Kelompok sebaiknya ...
+## 56. Sedang — ID 67432
 
-A. menghapus namanya
-B. memaksa panggilan yang menyakitkan
-C. menggunakan panggilan sopan yang disepakati
-D. memilih julukan ejekan
+Nino sebelumnya memilih menyanyi. Hari ini ia ingin membantu membuat gambar karena guru membolehkan memilih peran baru. Bagaimana kelompok menanggapi?
 
-**Kunci: C.** Panggilan menghormati orang yang dipanggil.
+- **A.** memaksa Nino terus bernyanyi karena pernah memilihnya
+- **B.** menghapus seluruh perannya setelah pilihan berubah
+- **C.** dengarkan pilihan baru dan bicarakan pembagian peran sesuai kebutuhan
+- **D.** menyatakan ia berbohong tentang kegemaran sebelumnya
 
-## 57. Sedang
+**Kunci: C.** Pilihan dapat berubah. Kelompok dapat menyesuaikan peran melalui pembicaraan, tanpa menjadikan perubahan sebagai alasan merendahkan seseorang.
 
-Satu makanan tidak boleh dimakan teman karena alergi yang diketahui pendamping. Apa sikap yang tepat?
+## 57. Sedang — ID 67434
 
-A. mengejek kebutuhan kesehatannya
-B. mengikuti arahan pendamping tanpa memaksa teman
-C. memaksanya mencoba agar sama
-D. menyembunyikan bahan makanan
+Orang dewasa telah memberi tahu bahwa satu teman harus menghindari jenis makanan tertentu karena alergi. Kelompok ingin membawa makanan untuk kegiatan bersama. Apa yang tepat dilakukan?
 
-**Kunci: B.** Kebutuhan kesehatan dihormati sesuai arahan orang dewasa.
+- **A.** anggap makanan dalam porsi kecil pasti aman tanpa memeriksa
+- **B.** minta guru atau pengasuh memastikan pilihan makanan yang aman dan jangan memaksa teman mencicipi
+- **C.** minta teman mengikuti pilihan makanan terbanyak agar semua sama
+- **D.** keluarkan teman dari seluruh kegiatan makan bersama
 
-## 58. Sedang
+**Kunci: B.** Kebutuhan kesehatan perlu dihormati dan pilihan makanan ditentukan dengan bantuan orang dewasa. Semua anak dapat ikut secara aman tanpa harus makan jenis yang sama.
 
-Reno mengira semua anak dari satu daerah pasti menyukai permainan sama. Apa koreksinya?
+## 58. Sedang — ID 67436
 
-A. anak tidak boleh memilih sendiri
-B. yang berbeda harus pindah
-C. semua daerah menentukan satu permainan
-D. pilihan tiap anak perlu ditanyakan, bukan dipastikan dari daerahnya
+Tono pernah mendengar satu keluarga dari daerah tertentu menyukai permainan A. Ia mengatakan semua anak dari daerah itu harus memilih A. Apa koreksi yang tepat?
 
-**Kunci: D.** Asal daerah tidak menentukan seluruh pilihan pribadi.
+- **A.** semua keluarga selalu mempunyai pilihan persis sama
+- **B.** anak yang memilih permainan lain tidak berasal dari daerah sebelumnya
+- **C.** permainan A tidak boleh dimainkan di daerah lain
+- **D.** cerita satu keluarga tidak cukup untuk menentukan permainan yang disukai setiap anak di daerah itu
 
-## 59. Sedang
+**Kunci: D.** Pengalaman satu keluarga memberi contoh, bukan aturan bagi semua orang. Anak dapat mempunyai pilihan sendiri.
 
-Dua anak berdebat tentang permainan yang lebih menarik. Tanggapan yang menghargai perbedaan ialah ...
+## 59. Sedang — ID 67438
 
-A. melarang semua pendapat
-B. mengakui selera berbeda lalu mencari kesepakatan
-C. merusak permainan yang tidak disukai
-D. menetapkan satu anak tidak berharga
+Rina dan Dodi memilih kegiatan berbeda dalam kelompok. Rina mengatakan alasannya dengan tenang dan tetap mendengarkan Dodi. Apa yang benar tentang tindakan Rina?
 
-**Kunci: B.** Selera dapat berbeda tanpa merendahkan orangnya.
+- **A.** ia tidak menghormati Dodi karena pendapatnya berbeda
+- **B.** ia dapat menghormati Dodi meskipun belum menyetujui pilihannya
+- **C.** ia harus menghapus pendapat sendiri agar disebut rukun
+- **D.** ia perlu mengganti kegiatan Dodi tanpa pembicaraan
 
-## 60. Sedang
+**Kunci: B.** Menghormati orang tidak mengharuskan menyetujui semua usul. Perbedaan dapat ditangani melalui pembicaraan.
 
-Satu anggota belum memahami usul kelompok. Sebelum meminta persetujuan, kelompok perlu ...
+## 60. Sedang — ID 67440
 
-A. menyembunyikan rincian
-B. memaksanya mengangguk
-C. menganggap diam pasti setuju
-D. menjelaskan usul dengan cara yang dipahaminya
+Kelompok mengajak murid yang baru bergabung mengikuti permainan dengan aturan tertentu. Teman itu belum memahami cara bermain dan ingin mendengar penjelasan dahulu. Apa yang sebaiknya dilakukan?
 
-**Kunci: D.** Persetujuan perlu didahului pemahaman tentang usulnya.
+- **A.** catat bahwa ia setuju karena belum mengatakan tidak
+- **B.** mulai permainan dan anggap ia pasti mengerti setelah melihat teman
+- **C.** minta ia memilih sebelum mengetahui aturan
+- **D.** jelaskan aturan dengan cara yang dipahami sebelum meminta keputusan
 
-## 61. Sulit
+**Kunci: D.** Seseorang perlu memahami pilihan sebelum dapat menyatakan kesediaan. Penjelasan membantu teman mengikuti kegiatan secara sukarela.
 
-Kelompok memilih permainan. Dua anak belum pernah memainkan permainan pilihan teman-temannya. Apa yang membuat keputusan itu adil?
+## 61. Sulit — ID 10128
 
-A. Larangkan dua anak ikut
-B. Jelaskan aturan, dengarkan usul lain, lalu sepakati permainan yang dapat diikuti bersama
-C. Langsung bermain dan menyalahkan yang belum tahu
-D. Pilih permainan hanya untuk anak yang paling cepat
+Kelompok akan membuat pola dari kartu. Rina sudah mengetahui aturannya, Dodi belum, dan Tia memerlukan contoh yang lebih besar agar terlihat. Guru menyediakan kartu besar dan waktu penjelasan. Apa rencana yang membuat ketiganya bisa mulai bersama?
 
-**Kunci: B.** Penjelasan dan kesepakatan membantu semua anak berpartisipasi.
+- **A.** jelaskan aturan dengan kartu kecil lalu mulai bersama
+- **B.** jelaskan aturan dengan kartu besar, beri Dodi dan Tia waktu memahami, lalu mulai bersama Rina
+- **C.** perlihatkan kartu besar, minta Dodi memahami aturan sendiri
+- **D.** tunggu Dodi memahami aturan, tetapi berikan Tia contoh kecil
 
-## 62. Sulit
+**Kunci: B.** Kartu besar membantu Tia melihat; penjelasan membantu Dodi memahami. Rina tetap mendapat peran dan kesempatan mulai bersama.
 
-Farhan ingin bertanya tentang bahasa teman, tetapi teman itu tampak tidak ingin bercerita saat ini. Apa tindakan terbaik?
+## 62. Sulit — ID 10130
 
-A. Mengejek karena tidak mau menjelaskan
-B. Menyimpulkan bahasanya tidak penting
-C. Hormati suasana hatinya dan tanyakan lagi pada waktu yang tepat jika ia berkenan
-D. Terus mendesak sampai ia menjawab
+Dina mengajak Mira menceritakan satu sapaan daerah saat pameran. Mira menolak bercerita tetapi bersedia menata kartu pameran. Kelompok membutuhkan kedua jenis peran. Apa pembagian yang menghargai Mira sekaligus menjaga kegiatan?
 
-**Kunci: C.** Menghargai perbedaan juga berarti menghargai pilihan untuk tidak bercerita.
+- **A.** Mira menjelaskan sapaan, penata kartu dicari kemudian
+- **B.** Mira menata kartu dan menjelaskan sapaan sekaligus meskipun ia menolak
+- **C.** Mira menata kartu; cari penutur yang bersedia untuk menjelaskan sapaan
+- **D.** cari penutur lain dan berikan juga peran penata kepada penutur itu sehingga Mira tidak mendapat peran
 
-## 63. Sulit
+**Kunci: C.** Mira telah menawarkan kontribusi yang nyaman baginya. Peran penutur dapat diisi oleh orang yang bersedia, tanpa menebak alasan penolakan.
 
-Satu anak ditertawakan karena bekalnya berbeda. Apa langkah yang paling membantu korban dan kelas?
+## 63. Sulit — ID 10132
 
-A. Ikut tertawa agar dianggap teman
-B. Merebut bekal anak itu
-C. Meminta korban tidak makan
-D. Hentikan ejekan dengan sopan dan ajak semua menghargai pilihan bekal
+Saat makan, satu murid diejek karena bekalnya berbeda. Anak yang menyaksikan merasa aman untuk mengingatkan agar ejekan dihentikan, dan guru berada di dekat mereka. Apa langkah yang membantu?
 
-**Kunci: D.** Mencegah ejekan dan menegaskan penghargaan membantu menciptakan kelas aman.
+- **A.** minta teman yang diejek mengganti bekalnya agar tidak berbeda
+- **B.** ajak semua orang menilai bekal siapa yang paling baik
+- **C.** balas ejekan terhadap pelaku supaya ia malu di depan kelas
+- **D.** ingatkan bahwa bekal berbeda tetap dihargai, dekati teman yang diejek jika ia mau, dan beri tahu guru agar masalah ditangani
 
-## 64. Sulit
+**Kunci: D.** Ejekan perlu dihentikan tanpa membalas merendahkan. Teman yang mengalami ejekan dapat didukung. Guru membantu menangani masalah; anak tidak harus menanganinya sendirian.
 
-Saat bermain, anak-anak memilih dua cara berbeda untuk membentuk tim. Tidak ada cara yang berbahaya. Bagaimana mereka dapat menentukan pilihan?
+## 64. Sulit — ID 10134
 
-A. Bicarakan cara yang disepakati, atau coba satu cara lalu berganti pada permainan berikutnya
-B. Memaksa satu kelompok selalu menang
-C. Berhenti berteman karena beda usul
-D. Menyembunyikan alat permainan
+Dua kelompok mengusulkan permainan A dan B. Keduanya aman untuk seluruh peserta, ada dua sesi bermain, dan setiap kelompok bersedia mencoba permainan lain. Mana kesepakatan yang memberi tempat pada kedua usul?
 
-**Kunci: A.** Kesepakatan atau pergiliran membantu menerima perbedaan pendapat.
+- **A.** gunakan satu sesi untuk A dan satu sesi untuk B sesuai urutan yang disepakati
+- **B.** gunakan kedua sesi untuk A dan beri kesempatan B pada hari yang belum ditentukan
+- **C.** gabungkan aturan tanpa memeriksa apakah pemain memahaminya
+- **D.** gunakan satu sesi untuk memilih, lalu sisa waktu hanya untuk satu permainan padahal keduanya dapat dilakukan
 
-## 65. Sulit
+**Kunci: A.** Karena waktu tersedia dua sesi dan semua bersedia mencoba, kedua usul dapat dilaksanakan melalui pergiliran. Urutan ditentukan bersama.
 
-Seorang murid menirukan cara bicara teman untuk membuat kelas tertawa. Apa yang patut dilakukan teman lain?
+## 65. Sulit — ID 10136
 
-A. Menyuruh teman yang diejek pindah sekolah
-B. Ingatkan bahwa cara bicara tidak boleh dijadikan ejekan, lalu ajak berbicara baik-baik
-C. Menirukan lebih keras
-D. Membuat video untuk ditertawakan
+Dua teman melakukan hal berbeda. A meminta contoh pengucapan satu kata kepada penuturnya dan mencoba dengan izin. B meniru logat temannya untuk membuat teman itu malu. Apa penilaian yang tepat?
 
-**Kunci: B.** Cara bicara teman tidak pantas dijadikan bahan ejekan. Ingatkan teman yang meniru itu untuk berbicara dengan baik.
+- **A.** keduanya sama karena sama-sama mengulang bunyi
+- **B.** A belajar dengan hormat; B perlu menghentikan ejekan dan memperbaiki sikap
+- **C.** A tidak boleh belajar bahasa lain; B bebas meniru untuk bercanda
+- **D.** B menghargai bahasa karena banyak orang tertawa
 
-## 66. Sulit
+**Kunci: B.** Mengulang bunyi dapat digunakan untuk belajar secara sopan, tetapi juga dapat disalahgunakan untuk merendahkan. Tujuan, persetujuan, dan dampaknya membedakan kedua tindakan.
 
-Kelas ingin mengadakan acara. Ada teman yang tidak dapat hadir pada waktu yang diusulkan. Apa sikap yang menunjukkan kebersamaan?
+## 66. Sulit — ID 10138
 
-A. Salahkan teman yang tidak bisa
-B. Batalkan pertemanannya
-C. Tanyakan waktunya dan pertimbangkan pilihan yang memungkinkan lebih banyak teman ikut
-D. Tetap memilih waktu tanpa mendengar
+Tiga anak ingin membuat karya bersama. Rani dapat hadir hari Senin, Dodi hari Senin atau Selasa, dan Sari hanya Selasa. Guru menyediakan dua pertemuan dan membolehkan tugas dibagi. Apa rencana yang melibatkan semuanya?
 
-**Kunci: C.** Mempertimbangkan keadaan teman membuat kegiatan lebih inklusif.
+- **A.** semua wajib hadir Senin meskipun Sari tidak dapat
+- **B.** semua wajib hadir Selasa meskipun Rani tidak dapat
+- **C.** Rani dan Dodi menyiapkan bagian pada Senin; Dodi dan Sari melanjutkan pada Selasa dengan pembagian tugas yang disepakati
+- **D.** Dodi mengerjakan sendiri pada kedua hari agar jadwalnya sama
 
-## 67. Sulit
+**Kunci: C.** Pembagian pekerjaan ke dua hari memungkinkan keseluruhan anggota berkontribusi. Dodi dapat membantu menghubungkan hasil dari kedua pertemuan sesuai kesepakatan.
 
-Kirana melihat simbol keagamaan di rumah temannya dan tidak tahu artinya. Apa cara yang tepat untuk belajar?
+## 67. Sulit — ID 10140
 
-A. Menyentuh atau memindahkannya tanpa izin
-B. Menyebutnya benda aneh
-C. Memotretnya untuk bahan lelucon
-D. Bertanya dengan sopan kepada teman atau orang dewasa jika situasinya sesuai
+Pada pameran kecil, seorang teman membawa benda yang menurut keluarganya diperlakukan secara khusus dalam ibadah. Ia mengizinkan benda dilihat, tetapi tidak dipegang atau difoto. Apa tindakan yang memenuhi kedua batas tersebut?
 
-**Kunci: D.** Bertanya dengan hormat dan menjaga benda orang lain adalah sikap yang baik.
+- **A.** amati tanpa memegang, tetapi ambil foto sebagai catatan
+- **B.** amati dan pegang sebentar, tetapi jangan mengambil foto
+- **C.** minta izin melihat sekali lagi, lalu pinjamkan benda kepada teman lain tanpa izin
+- **D.** amati benda dari tempat yang diizinkan tanpa menyentuh atau mengambil foto
 
-## 68. Sulit
+**Kunci: D.** Izin pemilik terbatas pada melihat. Menghormati kebiasaan juga berarti menaati batas penggunaan benda, bukan mencari jalan menghindarinya.
 
-Dua anak menyukai lagu yang berbeda. Mereka harus memilih satu lagu untuk dinyanyikan bersama kelas. Apa cara yang adil?
+## 68. Sulit — ID 10142
 
-A. Mendengar usul, memilih bersama, dan memberi kesempatan lagu lain pada kesempatan berikutnya
-B. Mengatakan lagu satu anak buruk
-C. Memaksa kelas hanya mendukung satu anak selamanya
-D. Menutup telinga saat teman bicara
+Kelas ingin menyanyikan satu lagu bersama. Dua murid mengusulkan lagu berbeda. Setelah mendengar kedua usul, guru memberi kriteria: lagu yang dipilih harus dapat diikuti semua peserta dengan contoh yang tersedia. Lagu A hanya dikenal dua anak dan belum tersedia contoh; lagu B memiliki contoh yang dapat digunakan semua. Apa pilihan sesuai kriteria sekarang?
 
-**Kunci: A.** Pemilihan bersama dan pergiliran memberi tempat bagi selera yang beragam.
+- **A.** gunakan lagu B untuk kegiatan ini dan bahas kemungkinan lagu A saat contoh tersedia
+- **B.** pilih lagu A karena hanya dua anak yang mengenalnya
+- **C.** pilih lagu A meskipun kriteria contoh belum terpenuhi
+- **D.** hanya anak yang sudah hafal boleh mengikuti kegiatan apa pun
 
-## 69. Sulit
+**Kunci: A.** Pilihan B memenuhi kebutuhan contoh bagi seluruh kelompok. Lagu A dapat dipertimbangkan pada kesempatan lain setelah bahan pendukung tersedia.
 
-Seorang teman menyebut kelompok lain “tidak cocok” karena kesukaan mereka berbeda. Bagaimana menjelaskan semboyan Bhinneka Tunggal Ika secara sederhana?
+## 69. Sulit — ID 10144
 
-A. Hanya kelompok sendiri yang boleh bekerja sama
-B. Kita dapat berbeda kesukaan tetapi tetap belajar dan bermain bersama
-C. Semua harus menyukai hal yang sama
-D. Teman berbeda harus dipisahkan
+Kelompok A memakai dua warna pilihan dan bekerja sama. Kelompok B memakai warna yang sama, tetapi setiap anggota memilihnya dengan bebas. Apakah salah satu kelompok harus mengubah pilihan warna agar dapat rukun?
 
-**Kunci: B.** Makna sederhananya adalah beragam namun tetap satu.
+- **A.** ya, A harus mengganti warna menjadi sama agar dapat bekerja sama
+- **B.** tidak; keduanya dapat rukun tanpa memaksa pilihan warna
+- **C.** ya, B wajib mengganti sebagian warna karena semua kelompok harus berbeda
+- **D.** ya, kedua kelompok harus menggunakan warna yang sama
 
-## 70. Sulit
+**Kunci: B.** Kerukunan ditunjukkan oleh penghargaan dan kerja sama. Pilihan yang sama boleh terjadi secara sukarela, dan pilihan yang berbeda juga dapat dihargai.
 
-Dalam kelompok ada teman yang belum lancar membaca. Ia ingin membantu membuat poster. Apa pembagian peran yang menghargai kemampuannya?
+## 70. Sulit — ID 10146
 
-A. Paksa membaca tulisan panjang di depan kelas
-B. Tertawakan jika ia lambat
-C. Tawarkan tugas menggambar, memilih warna, atau menyampaikan ide bersama
-D. Jangan beri tugas apa pun
+Untuk membuat poster, Lala belum lancar membaca tetapi ingin menggambar dan memberikan gagasan. Tio bersedia menulis, dan Rina bersedia membacakan petunjuk. Ketiganya dibutuhkan. Pembagian mana memenuhi kebutuhan dan pilihan mereka?
 
-**Kunci: C.** Peran dapat disesuaikan agar setiap anak ikut menyumbang.
+- **A.** Lala membaca petunjuk panjang, Tio menulis, Rina menggambar
+- **B.** Lala menggambar, Tio membacakan petunjuk, Rina menulis
+- **C.** Lala menggambar serta memberi ide, Tio menulis, Rina membacakan petunjuk
+- **D.** Lala hanya menonton, Tio menulis dan menggambar, Rina membacakan petunjuk
 
-## 71. Sulit
+**Kunci: C.** Pembagian yang sesuai kesempatan dan kemampuan membuat ketiga anak berkontribusi. Kemampuan membaca tidak menentukan apakah seseorang boleh memberikan ide.
 
-Satu anak tidak ikut menyentuh makanan tertentu karena kebiasaan keluarganya. Bagaimana teman sebaiknya menyikapi?
+## 71. Sulit — ID 10148
 
-A. Memaksanya mencicipi
-B. Mengatakan kebiasaannya salah
-C. Menyembunyikan makanannya
-D. Jangan memaksa; tawarkan pilihan lain yang sesuai bila ada
+Dalam acara kelas, guru memberi setiap murid pilihan camilan yang telah diperiksa kesesuaiannya dengan kebutuhan murid. Satu anak memilih camilan A dan anak lain memilih B. Kelompok ingin mereka makan bersama tanpa pertukaran makanan yang tidak diizinkan. Apa rencananya?
 
-**Kunci: D.** Pilihan makanan terkait kebiasaan pribadi perlu dihormati.
+- **A.** tukar kedua camilan agar setiap anak mencoba makanan lain tanpa izin
+- **B.** hanya anak yang memilih A boleh duduk bersama kelompok
+- **C.** campurkan kedua camilan tanpa memeriksa kebutuhan dan izin
+- **D.** masing-masing menikmati camilan yang disetujui dan duduk bersama
 
-## 72. Sulit
+**Kunci: D.** Kegiatan bersama tidak mensyaratkan makanan yang sama. Pilihan yang telah disetujui guru tetap dihargai dan tidak dipertukarkan tanpa izin.
 
-Anak-anak menyusun kelompok berdasarkan hobi, tetapi seorang anak menyukai banyak kegiatan. Bagaimana memastikan ia tetap dilibatkan?
+## 72. Sulit — ID 10150
 
-A. Biarkan ia memilih kelompok atau bergabung dalam dua kegiatan secara bergiliran
-B. Paksa memilih sesuai dugaan teman
-C. Keluarkan karena tidak punya satu hobi saja
-D. Pilihkan berdasarkan pakaiannya
+Pameran menyediakan dua stan, gambar dan musik. Rani memilih gambar pada sesi pertama, tetapi ingin melihat musik pada sesi kedua. Semua murid boleh berganti stan saat sesi berubah. Apa keputusan yang sesuai untuk Rani?
 
-**Kunci: A.** Anak boleh memiliki lebih dari satu minat dan ikut sesuai pilihannya.
+- **A.** Rani dapat pindah ke stan musik pada sesi kedua seperti peserta lain
+- **B.** Rani harus tetap di stan gambar karena minat tidak boleh berubah
+- **C.** Rani kehilangan kesempatan kedua karena memilih gambar dahulu
+- **D.** Rani harus dikeluarkan dari kedua stan karena menyukai lebih dari satu hal
 
-## 73. Sulit
+**Kunci: A.** Aturan menyediakan kesempatan memilih kembali. Memiliki beberapa minat tidak mengurangi hak mengikuti kegiatan.
 
-Teman baru memiliki nama yang belum bisa diucapkan sebagian anak. Apa langkah yang tepat?
+## 73. Sulit — ID 10152
 
-A. Tertawa setiap kali salah
-B. Tanyakan pengucapan yang benar dan berlatih menyebutnya dengan hormat
-C. Buat nama pengganti tanpa izin
-D. Hindari memanggilnya sama sekali
+Di kelas, dua murid salah mengucapkan nama Nia. Nia telah menjelaskan pengucapannya. Murid A berusaha memperbaiki, murid B malah mengulang kesalahan untuk membuat teman tertawa. Apa penilaian yang sesuai?
 
-**Kunci: B.** Berusaha mengucapkan nama dengan benar adalah bentuk penghargaan.
+- **A.** keduanya melakukan hal yang sama karena sama-sama belum lancar
+- **B.** A sedang belajar menghormati nama; B perlu berhenti menjadikan nama sebagai ejekan
+- **C.** B lebih baik karena memperoleh perhatian kelas
+- **D.** Nia harus mengganti nama agar kedua murid tidak salah
 
-## 74. Sulit
+**Kunci: B.** Kesalahan saat belajar dapat diperbaiki dengan niat baik. Mengulang sebutan untuk mempermalukan orang berbeda dari mencoba mempelajari pengucapan.
 
-Ketika kegiatan kelas berlangsung, seorang anak meminta ruang tenang. Temannya ingin bermain ramai. Apa kesepakatan yang memungkinkan keduanya nyaman?
+## 74. Sulit — ID 10154
 
-A. Larangkan semua anak bermain
-B. Membuat suara lebih keras
-C. Atur area dan waktu berbeda dengan persetujuan guru
-D. Paksa anak yang butuh tenang keluar
+Saat jeda, satu kelompok ingin bermain dengan suara biasa dan satu kelompok memerlukan tempat tenang untuk membaca. Guru menyediakan ruang baca dan halaman bermain yang terpisah serta aman. Bagaimana mengatur kegiatan?
 
-**Kunci: C.** Mengatur ruang dan waktu dapat menampung kebutuhan yang berbeda.
+- **A.** kedua kelompok memakai ruang baca dengan suara permainan ramai
+- **B.** kelompok membaca pindah ke halaman ramai agar semua di tempat sama
+- **C.** kelompok membaca memakai ruang baca, kelompok bermain memakai halaman sesuai aturan
+- **D.** kedua kelompok dilarang berkegiatan walaupun dua tempat tersedia
 
-## 75. Sulit
+**Kunci: C.** Dua ruang tersedia untuk kebutuhan yang berbeda. Pemisahan kegiatan berdasarkan fungsi tempat menjaga kesempatan kedua kelompok, bukan memisahkan teman berdasarkan identitas.
 
-Sebuah cerita menyebut teman memakai bahasa daerah. Apa yang dapat diketahui dengan pasti dari informasi itu?
+## 75. Sulit — ID 10156
 
-A. Kita tahu semua sifatnya
-B. Ia pasti tidak bisa bahasa lain
-C. Ia tidak boleh bermain dengan teman
-D. Ia menggunakan bahasa tersebut dalam konteks tertentu; kita tidak tahu semua identitasnya
+Dari cerita, Lala memakai bahasa daerah ketika berbincang dengan nenek, dan memakai bahasa Indonesia bersama guru. Dodi berkata Lala pasti tidak dapat berteman dengan anak yang berbeda bahasa rumah. Apa koreksinya?
 
-**Kunci: D.** Satu kebiasaan tidak cukup untuk menyimpulkan seluruh identitas seseorang.
+- **A.** Lala hanya boleh berteman dengan anak yang memakai bahasa rumah sama
+- **B.** Lala tidak bisa menggunakan bahasa Indonesia karena memakai bahasa daerah
+- **C.** anak berbeda bahasa rumah harus selalu dipisahkan saat belajar
+- **D.** Lala dapat memakai bahasa yang sesuai keadaan; informasi itu tidak menentukan siapa yang dapat menjadi temannya
 
-## 76. Sulit
+**Kunci: D.** Keterangan menunjukkan Lala menggunakan lebih dari satu bahasa pada keadaan berbeda. Pertemanan tidak ditentukan kesamaan bahasa keluarga.
 
-Seorang anak tidak ingin menjelaskan upacara keluarga. Bagaimana teman dapat tetap menunjukkan rasa ingin tahu yang santun?
+## 76. Sulit — ID 10158
 
-A. Katakan ia boleh bercerita jika nyaman, lalu lanjutkan kegiatan bersama
-B. Mengikuti keluarganya tanpa izin
-C. Mengorek cerita sampai ia marah
-D. Membuat cerita sendiri tentang keluarganya
+Kelompok ingin membuat pameran cerita kebudayaan. Tia mengizinkan satu contoh kerajinan ditampilkan, tetapi tidak ingin menjelaskan perayaan keluarganya. Guru membolehkan memilih salah satu topik. Apa yang perlu dicatat?
 
-**Kunci: A.** Memberi pilihan menjaga privasi dan tetap membuka hubungan baik.
+- **A.** Tia memilih kerajinan; jangan tambahkan cerita perayaan keluarga tanpa persetujuan
+- **B.** Tia memilih semua topik karena membawa kerajinan
+- **C.** Tia harus memberikan cerita perayaan sebelum hasilnya boleh ditampilkan
+- **D.** kelompok dapat membuat cerita keluarga Tia sendiri agar lengkap
 
-## 77. Sulit
+**Kunci: A.** Tia memenuhi tugas dengan topik yang diizinkan guru. Menghargai keberagaman juga berarti menghormati batas yang ia sampaikan.
 
-Kelompok sedang memilih ketua permainan. Satu anak mengusulkan diri dan anak lain juga ingin mencoba. Apa cara yang adil?
+## 77. Sulit — ID 10160
 
-A. Menghapus semua peran dari permainan
-B. Sepakati cara memilih dan beri kesempatan tiap anak berperan pada giliran berikut
-C. Pilih teman dekat tanpa memberi tahu
-D. Mengejek anak yang mengusulkan diri
+Permainan mempunyai dua putaran dan satu pemimpin tiap putaran. Sari dan Dodi sama-sama ingin mencoba memimpin. Keduanya mampu mengikuti aturan, dan kelompok bersedia memilih urutan bersama. Apa keputusan yang memberi kesempatan kepada keduanya?
 
-**Kunci: B.** Kesepakatan yang jelas dan pergiliran memberi kesempatan yang adil.
+- **A.** salah satu memimpin dua putaran, lainnya hanya melihat
+- **B.** Sari dan Dodi masing-masing memimpin satu putaran menurut urutan yang disepakati
+- **C.** kedua anak memimpin bersamaan meskipun aturan satu pemimpin
+- **D.** hapus peran pemimpin agar tidak perlu menentukan urutan
 
-## 78. Sulit
+**Kunci: B.** Dua putaran menyediakan kesempatan bergiliran. Urutan dapat dipilih dengan cara yang disepakati tanpa mengambil kesempatan salah satu anak.
 
-Bima punya gaya rambut yang berbeda dan teman bertanya dengan nada mengejek. Apa tanggapan yang membantu?
+## 78. Sulit — ID 10162
 
-A. Menyentuh rambut tanpa izin
-B. Meminta Mira mengubah penampilannya
-C. Ingatkan untuk bertanya dengan sopan dan tidak menilai penampilan teman
-D. Menertawakan rambutnya bersama
+Ada dua komentar tentang gambar diri teman. A: “Rambut pada gambar Riko berbeda dari rambutku; gambarnya tetap boleh dipajang.” B: “Gambar Riko harus diubah karena rambutnya tidak sama dengan punyaku.” Apa penilaian yang tepat?
 
-**Kunci: C.** Penampilan yang berbeda bukan bahan ejekan; pertanyaan perlu disampaikan dengan santun.
+- **A.** keduanya menghargai Riko karena menyebut rambut
+- **B.** B lebih tepat karena gambar semua anak harus sama
+- **C.** A mengakui perbedaan dan kesempatan yang sama; B memaksakan keseragaman
+- **D.** A tidak sesuai karena murid hanya boleh menggambar bentuk yang serupa
 
-## 79. Sulit
+**Kunci: C.** Gambar diri dapat mencerminkan ciri seseorang. Meminta semua orang mengubah cirinya agar sama bukan syarat penghargaan atau partisipasi.
 
-Guru meminta anak menggambar kelas yang rukun. Mana ciri yang paling sesuai dengan Bhinneka Tunggal Ika?
+## 79. Sulit — ID 10164
 
-A. Semua murid berebut alat
-B. Satu anak melarang teman masuk
-C. Murid menghapus karya yang berbeda
-D. Murid yang berbeda minat saling membantu menyelesaikan karya
+Tiga murid ingin membuat poster bertema rukun. Satu memilih menggambar, satu memilih menulis judul, satu memilih menata hasil. Semua tugas diperlukan. Ketika poster dipajang, apa kesimpulan yang tepat tentang peran mereka?
 
-**Kunci: D.** Kerukunan terlihat saat anak yang beragam dapat bekerja bersama.
+- **A.** anak yang menggambar saja yang berperan membuat poster
+- **B.** anak yang menata hasil tidak ikut berkarya karena tidak menggambar
+- **C.** semua harus diberi nama tugas yang sama agar disebut bekerja sama
+- **D.** tugas berbeda dapat saling melengkapi untuk menghasilkan satu karya bersama
 
-## 80. Sulit
+**Kunci: D.** Kerja sama dapat terdiri atas tindakan berbeda menuju tujuan yang sama. Ketiga kontribusi tetap dihargai.
 
-Dua teman berbeda pendapat tentang aturan permainan dan sama-sama ingin didengar. Apa langkah awal yang baik?
+## 80. Sulit — ID 10166
 
-A. Dengarkan penjelasan keduanya sebelum membuat kesepakatan
-B. Potong pembicaraan teman
-C. Pilih yang bicara paling keras
-D. Batalkan permainan tanpa alasan
+Dua anak mengenal aturan permainan A yang berbeda dari rumah masing-masing. Guru meminta kelompok menentukan aturan sebelum bermain bersama dan semua anak harus mengerti. Apa urutan yang sesuai?
 
-**Kunci: A.** Mendengarkan kedua pihak menjadi awal kesepakatan yang adil.
+- **A.** dengarkan dua cara, sepakati aturan yang aman, lalu pastikan semua memahami sebelum mulai
+- **B.** mulai dengan aturan salah satu anak dan jelaskan setelah ada yang kalah
+- **C.** gabungkan aturan tanpa memberi tahu peserta lalu langsung mulai
+- **D.** memilih aturan berdasarkan siapa paling lama tinggal di daerah itu
 
-## 81. Sulit
+**Kunci: A.** Perbedaan kebiasaan dapat dibicarakan. Kesepakatan dan pemahaman bersama sebelum kegiatan mencegah salah paham.
 
-Dua anak ingin menggambar, satu ingin membaca, dan semua bersedia mencoba kedua kegiatan. Ada dua waktu kegiatan. Rencana adil ialah ...
+## 81. Sulit — ID 67442
 
-A. mengeluarkan anak yang memilih membaca
-B. menyepakati urutan menggambar dan membaca
-C. membaca dilarang karena pemilihnya lebih sedikit
-D. hanya menggambar sepanjang waktu
+Tiga anak ingin membuat kegiatan bersama. Dua memilih menggambar, satu memilih membaca. Semuanya telah bersedia mencoba keduanya jika ada waktu. Guru memberi sesi pagi untuk kegiatan yang memerlukan meja kosong dan sesi siang untuk membaca. Meja kosong hanya pagi. Apa rencana yang memenuhi pilihan serta waktu?
 
-**Kunci: B.** Dua waktu memungkinkan kedua kegiatan dilakukan sesuai kesediaan semua.
+- **A.** membaca pagi, menggambar siang ketika meja tidak tersedia
+- **B.** menggambar bersama pagi, membaca bersama siang
+- **C.** menggambar pada dua sesi karena pemilihnya lebih banyak
+- **D.** membaca pada dua sesi karena hanya satu anak memilihnya
 
-## 82. Sulit
+**Kunci: B.** Menggambar memerlukan meja yang tersedia pada pagi hari. Membaca dapat berlangsung pada sesi kedua, sehingga kedua pilihan terlaksana bersama.
 
-Rani tidak makan telur karena alergi yang sudah diketahui guru. Menu bersama harus aman dan semua dapat ikut. Pilihan yang tepat ialah ...
+## 82. Sulit — ID 67444
 
-A. menyembunyikan telur dalam makanannya
-B. memaksa semua makan telur
-C. guru membantu memastikan pilihan makanan aman untuk Rani tanpa memaksanya makan telur
-D. melarang Rani ikut makan
+Guru menyampaikan bahwa satu murid perlu makanan yang aman baginya dan membawa pilihan yang telah disetujui pengasuh. Kelas akan makan bersama. Apa cara menjaga keselamatan dan kebersamaan?
 
-**Kunci: C.** Penyesuaian menjaga keselamatan sekaligus kesempatan berpartisipasi.
+- **A.** minta murid menukar makanan agar semua terlihat sama
+- **B.** sediakan tempat duduk terpisah karena makanan berbeda tanpa perlu membahasnya dengan guru
+- **C.** biarkan murid makan pilihan yang disetujui, tidak memaksanya bertukar, dan tetap sediakan tempat bersama
+- **D.** gabungkan makanan dalam satu wadah tanpa memastikan pilihan aman
 
-## 83. Sulit
+**Kunci: C.** Makanan yang berbeda dapat dinikmati dalam kegiatan yang sama. Pilihan kesehatan dikelola orang dewasa dan tidak menjadi alasan mengucilkan murid.
 
-Teman berkata satu kata yang belum dipahami Riko. Riko merasa diejek, tetapi belum tahu artinya. Langkah paling tepat ialah ...
+## 83. Sulit — ID 67446
 
-A. merusak barang teman
-B. menyebarkan bahwa teman pasti menghina
-C. membalas mengejek sebelum bertanya
-D. meminta penjelasan maksud dengan bantuan guru bila perlu
+Riko merasa tidak nyaman mendengar kata asing yang diucapkan temannya. Ia belum tahu artinya. Apa ucapan yang jujur ketika meminta bantuan guru?
 
-**Kunci: D.** Maksud dan arti perlu dipastikan sebelum menyimpulkan penghinaan.
+- **A.** “Kata itu pasti penghinaan dan semua orang harus menganggapnya begitu.”
+- **B.** “Saya tahu artinya,” walaupun belum memahami
+- **C.** “Seluruh bahasa temanku tidak boleh digunakan.”
+- **D.** “Saya merasa tidak nyaman, tetapi belum mengerti kata itu. Boleh bantu menjelaskan maksudnya?”
 
-## 84. Sulit
+**Kunci: D.** Perasaan Riko perlu didengarkan, tetapi arti dan maksud masih belum diketahui. Meminta bantuan guru membantu menangani keadaan tanpa tuduhan yang belum terbukti.
 
-Kelas ingin semua ikut permainan. A perlu petunjuk lebih lambat, B sudah memahami. Rencana yang memenuhi kebutuhan keduanya ialah ...
+## 84. Sulit — ID 67448
 
-A. menjelaskan dengan tempo yang dipahami A sambil memberi B peran membantu jika bersedia
-B. mengeluarkan A
-C. memaksa A menebak
-D. melarang B bermain karena lebih cepat paham
+Dalam kegiatan membaca, A membutuhkan tulisan besar, B membutuhkan contoh dibacakan, dan C ingin membaca sendiri. Guru menyediakan teks besar serta contoh lisan dan membolehkan bacaan mandiri. Apa pengaturan yang memenuhi kebutuhan A, B, dan pilihan C?
 
-**Kunci: A.** Penyesuaian penjelasan dapat berjalan bersama peran yang sesuai bagi B.
+- **A.** sediakan teks besar bagi A, contoh lisan bagi B, dan kesempatan C membaca mandiri
+- **B.** sediakan teks besar bagi A dan bacaan mandiri C, tetapi tanpa contoh lisan B
+- **C.** bacakan contoh bagi B dan beri C teks, tetapi ukuran tulisan A tidak disesuaikan
+- **D.** A diberi teks besar, B dibacakan contoh, tetapi C wajib berhenti membaca sendiri
 
-## 85. Sulit
+**Kunci: A.** Setiap dukungan menjawab kebutuhan berbeda. A, B, dan C tetap dapat mencapai tujuan belajar dengan cara yang membantu masing-masing.
 
-Dua anak satu daerah memberi cerita kebiasaan yang berbeda. Apa catatan yang paling tepat?
+## 85. Sulit — ID 67450
 
-A. catat kebiasaan masing-masing tanpa menganggap satu mewakili seluruh daerah
-B. tuduh salah satu pasti bohong
-C. pilih cerita yang paling keras disampaikan
-D. hapus cerita yang berbeda
+Pada pameran, dua anak dari daerah yang sama membawa cerita perayaan dengan kebiasaan keluarga berbeda. Guru ingin mencatat kedua cerita tanpa membuat klaim tentang semua penduduk daerah itu. Mana judul yang sesuai?
 
-**Kunci: A.** Perbedaan cerita dapat mencerminkan kebiasaan keluarga atau pribadi yang berbeda.
+- **A.** Dua contoh kebiasaan keluarga dari satu daerah
+- **B.** Satu-satunya perayaan yang benar di daerah itu
+- **C.** Seluruh keluarga di daerah itu selalu merayakan dengan cara pertama
+- **D.** Bukti bahwa satu anak tidak berasal dari daerah tersebut
 
-## 86. Sulit
+**Kunci: A.** Kedua cerita merupakan pengalaman keluarga tertentu. Judul yang tepat tidak menyulap dua contoh menjadi kesimpulan tentang semua orang di daerah tersebut.
 
-Mira ingin mengenalkan sapaan daerah dan menjaga ketepatan artinya. Ia belum yakin terjemahannya. Apa yang dilakukan sebelum memajang?
+## 86. Sulit — ID 67452
 
-A. menebak arti yang lucu
-B. memeriksa arti kepada sumber yang memahami dan meminta izin berbagi
-C. menulis semua orang pasti memakai sapaan itu
-D. mengubah nama penutur
+Kelompok ingin menuliskan satu sapaan daerah pada poster. Mereka telah memperoleh izin penutur untuk membagikan sapaan, tetapi belum yakin terjemahannya. Apa syarat yang belum dipenuhi sebelum kartu dipajang?
 
-**Kunci: B.** Ketepatan dan izin perlu dipastikan sebelum informasi dibagikan.
+- **A.** mengulangi izin sambil tetap menebak arti
+- **B.** memastikan arti atau penulisan dengan sumber yang memahami
+- **C.** memilih warna poster baru tanpa memeriksa kata
+- **D.** menetapkan terjemahan menurut jumlah huruf
 
-## 87. Sulit
+**Kunci: B.** Persetujuan berbagi telah diperoleh. Ketepatan arti dan penulisan masih perlu diperiksa, sehingga informasi budaya tidak disajikan secara keliru.
 
-Satu anak ingin duduk karena lelah, anak lain siap berdiri. Guru mengizinkan penyesuaian. Apa penilaian yang adil?
+## 87. Sulit — ID 67454
 
-A. yang duduk pasti tidak menghargai kegiatan
-B. yang berdiri boleh mengejek
-C. cara ikut dapat berbeda sesuai kebutuhan, tetapi keduanya tetap dihargai
-D. semua harus dipaksa sama
+Guru mengadakan permainan melempar bola ke sasaran dengan dua jarak yang telah disesuaikan agar murid dapat mencoba secara aman. Rani memakai jarak lebih dekat, Beni memakai jarak lain. Tujuan kegiatan adalah semua berlatih, bukan menentukan pemenang. Apa penilaian yang tepat?
 
-**Kunci: C.** Kesetaraan penghargaan tidak selalu memerlukan tindakan fisik yang identik.
+- **A.** semua harus memakai jarak yang sama meskipun tidak sesuai kondisi
+- **B.** Rani tidak boleh berlatih karena jaraknya berbeda
+- **C.** jarak boleh berbeda sesuai kebutuhan supaya keduanya dapat berlatih aman
+- **D.** Beni harus mengubah jaraknya agar Rani tidak mendapat kesempatan
 
-## 88. Sulit
+**Kunci: C.** Tujuan pembelajaran adalah kesempatan berlatih. Penyesuaian yang ditentukan guru membantu kedua anak mengikuti kegiatan sesuai kemampuan.
 
-Kelompok harus memilih permainan aman dan boleh diikuti semua. P disukai banyak anak tetapi satu anak belum bisa ikut dengan aman. Q disukai lebih sedikit dan dapat diikuti semua. Apa yang perlu dibahas?
+## 88. Sulit — ID 67456
 
-A. penyesuaian P atau pemilihan Q yang memenuhi syarat
-B. semua usul diejek
-C. P langsung dipilih tanpa mempertimbangkan keselamatan
-D. anak yang kesulitan dikeluarkan
+Guru meminta permainan yang aman, dipahami semua peserta, serta memberi setiap orang peran. A aman dan dipahami, tetapi satu anggota hanya menonton padahal ingin ikut. B aman, aturannya sudah dijelaskan dan dipahami semua, serta memiliki peran bagi seluruh peserta. C dipahami semua tetapi belum dinyatakan aman. D aman dan semua memiliki peran, tetapi aturannya belum dipahami beberapa peserta. Mana yang paling sesuai?
 
-**Kunci: A.** Kesukaan tidak menghapus syarat keselamatan dan partisipasi.
+- **A.** B
+- **B.** A karena sudah dipahami seluruh peserta
+- **C.** C karena semua tahu caranya
+- **D.** D karena semua memiliki peran walaupun beberapa belum memahami aturan
 
-## 89. Sulit
+**Kunci: A.** B memenuhi keselamatan, pemahaman, dan peran bagi setiap anggota. A, C, dan D masing-masing memiliki ketentuan yang belum terpenuhi.
 
-Nala setuju bermain balok jika diberi penjelasan dulu. Kelompok langsung menyebutnya setuju tanpa syarat. Apa koreksinya?
+## 89. Sulit — ID 67458
 
-A. catat bahwa persetujuan Nala memerlukan penjelasan lebih dahulu
-B. anggap ia menolak semua kegiatan
-C. paksa ia menebak
-D. hapus kebutuhan penjelasan
+Nia berkata, “Aku mau mengikuti permainan jika dapat melihat contoh terlebih dahulu.” Kelompok memiliki contoh, tetapi belum menunjukkannya. Apa yang perlu dilakukan sebelum mencatat Nia bersedia mengikuti permainan sekarang?
 
-**Kunci: A.** Kesediaan bersyarat tidak sama dengan persetujuan tanpa syarat.
+- **A.** tunjukkan contoh dan tanyakan apakah ia siap setelah memahami
+- **B.** catat persetujuan tanpa syarat karena Nia mengucapkan mau
+- **C.** catat penolakan tetap karena Nia meminta contoh
+- **D.** mulai tanpa contoh lalu anggap Nia harus menyesuaikan diri
 
-## 90. Sulit
+**Kunci: A.** Kesediaan Nia mempunyai syarat. Menunjukkan contoh dan meminta konfirmasi menghormati pilihan serta membantu pemahamannya.
 
-Ari mengejek makanan teman lalu meminta maaf. Agar perbaikan nyata, apa yang perlu dilakukan berikutnya?
+## 90. Sulit — ID 67460
 
-A. mengulang ejekan sebagai candaan
-B. berhenti mengejek dan menyampaikan pilihan sendiri dengan sopan
-C. mengejek keluarganya
-D. memaksa teman mengganti makanan
+Dalam dua kegiatan, Rino mengejek cara bicara teman dan kemudian meminta maaf. Pada kegiatan berikutnya guru meminta tanda perubahan perilaku. Apa yang menunjukkan perubahan tersebut?
 
-**Kunci: B.** Permintaan maaf perlu diikuti perubahan perilaku.
+- **A.** Rino berhenti menyebut nama, tetapi meniru logat saat teman berbicara
+- **B.** Rino menggunakan panggilan yang disetujui dan mendengarkan cerita teman tanpa mengejek logat
+- **C.** Rino meminta maaf sambil mengulangi candaan yang sama
+- **D.** Rino menjauhkan teman agar tidak perlu memperbaiki cara bicaranya
 
-## 91. Sulit
+**Kunci: B.** Perubahan terlihat ketika Rino menghentikan perilaku merendahkan dan menggantinya dengan tindakan menghargai teman.
 
-Rani memakai bahasa Indonesia di sekolah dan bahasa daerah di rumah. Teman menyebut dua cerita itu bertentangan. Mengapa belum tepat?
+## 91. Sulit — ID 67462
 
-A. salah satu tempat pasti tidak ada
-B. bahasa dapat berbeda menurut tempat atau lawan bicara
-C. semua bahasa selalu bermakna sama
-D. setiap orang hanya boleh satu bahasa
+Tiga teman melakukan tugas kelompok. A dan B memakai bahasa daerah berbeda di rumah. C hanya memahami bahasa Indonesia dalam percakapan ini. Ketiganya memahami bahasa Indonesia. Apa kesepakatan yang membantu tugas tanpa melarang bahasa keluarga?
 
-**Kunci: B.** Konteks berbeda memungkinkan pemakaian bahasa berbeda.
+- **A.** gunakan hanya bahasa daerah A untuk tugas agar B dan C belajar dengan menebak
+- **B.** gunakan bahasa Indonesia untuk membahas tugas bersama, tetap hormati bahasa rumah masing-masing
+- **C.** larang semua bahasa daerah dalam setiap keadaan meskipun tugas selesai
+- **D.** pisahkan seluruh kelompok berdasarkan bahasa rumah
 
-## 92. Sulit
+**Kunci: B.** Bahasa yang dipahami bersama membantu semua mengetahui tugas. Kesepakatan penggunaan pada satu kegiatan tidak meniadakan hak menghargai bahasa lain.
 
-Dua anak mempunyai kegemaran sama tetapi cara bermain berbeda. Apa yang perlu dilakukan sebelum bermain bersama?
+## 92. Sulit — ID 67464
 
-A. menganggap kegemaran sama berarti aturan pasti sama
-B. langsung menghukum yang berbeda
-C. menyepakati aturan yang aman dan dipahami keduanya
-D. melarang bertanya
+Rani dan Tio sama-sama menyukai balok. Di rumah Rani, setiap orang memilih warna berbeda. Di rumah Tio warna bebas dipilih. Untuk permainan bersama mereka sepakat setiap orang boleh memilih warna, tetapi balok yang sedang dipakai teman hanya boleh dipinjam dengan persetujuan. Apa dampak kesepakatan itu?
 
-**Kunci: C.** Persamaan kegemaran belum memastikan persamaan aturan yang diketahui.
+- **A.** Rani harus selalu memilih warna berbeda dari Tio meskipun aturan bersama membolehkan
+- **B.** Tio boleh mengambil semua balok karena warna bebas
+- **C.** keduanya dapat memakai warna pilihan sambil menjaga giliran dan hak pemakai lain
+- **D.** keduanya tidak boleh bermain bersama karena aturan rumah berbeda
 
-## 93. Sulit
+**Kunci: C.** Kesepakatan kegiatan memberikan kebebasan memilih warna dan tetap melindungi penggunaan barang. Aturan rumah yang berbeda dapat disatukan dalam kesepakatan yang baru.
 
-Teman baru belum menjawab apakah bersedia bercerita tentang keluarga. Apa yang dapat dicatat?
+## 93. Sulit — ID 67466
 
-A. keluarganya pasti sama dengan ketua
-B. kesediaannya belum diketahui
-C. ia pasti menolak berteman
-D. ia pasti setuju karena diam
+Guru meminta catatan pilihan peserta pameran. Rani memilih gambar, Beni memilih musik, dan Nia belum menjawab karena ingin melihat contoh. Mana pernyataan yang benar?
 
-**Kunci: B.** Belum ada jawaban tidak dapat diubah menjadi persetujuan atau penolakan pasti.
+- **A.** ketiganya memilih gambar karena itu pilihan pertama
+- **B.** Rani memilih gambar, Beni memilih musik, pilihan Nia belum ditetapkan
+- **C.** Nia menolak kedua kegiatan karena belum menjawab
+- **D.** Nia pasti memilih musik karena Beni telah memilihnya
 
-## 94. Sulit
+**Kunci: B.** Pilihan yang disampaikan dapat dicatat. Belum menjawab bukan persetujuan atau penolakan pasti.
 
-Dua usul kegiatan sama-sama aman. Satu anak belum mendapat kesempatan bicara. Apa langkah sebelum menetapkan hasil?
+## 94. Sulit — ID 67468
 
-A. menghapus kedua usul
-B. langsung menganggap suaranya tidak penting
-C. menyuruhnya meniru ketua
-D. memberinya kesempatan dan mendengarkan usulnya
+Empat anak hendak menentukan satu tema poster. Tiga sudah menyebut pendapat, sedangkan murid keempat belum mendapat kesempatan karena petunjuk belum dipahami. Apa yang dilakukan sebelum menetapkan tema?
 
-**Kunci: D.** Proses yang menghargai perbedaan memberi kesempatan berpendapat.
+- **A.** tawarkan kesempatan tanpa menjelaskan tugas, lalu anggap diam sebagai setuju
+- **B.** langsung pilih tema dari tiga pendapat karena jumlahnya lebih banyak
+- **C.** hapus tiga pendapat yang sudah ada dan paksa murid keempat memilih sendiri
+- **D.** jelaskan tujuan poster kepada murid keempat, beri kesempatan mengusulkan, lalu pertimbangkan semua gagasan
 
-## 95. Sulit
+**Kunci: D.** Agar kesempatan berpendapat bermakna, siswa perlu memahami kegiatan. Semua usul yang dinyatakan kemudian dapat dipertimbangkan.
 
-Murid ingin menampilkan cerita teman yang memuat nama dan kebiasaan keluarga. Teman hanya mengizinkan nama. Apa yang boleh ditampilkan menurut izin itu?
+## 95. Sulit — ID 67470
 
-A. semua alamat rumah
-B. cerita tambahan hasil tebakan
-C. nama yang disetujui saja
-D. seluruh kebiasaan keluarga
+Pada poster, Riko sudah mengizinkan gambar kerajinannya dipajang. Guru ingin memberi keterangan nama panggilan Riko dan cerita keluarga, tetapi Riko hanya setuju memakai nama panggilan. Apa yang sesuai?
 
-**Kunci: C.** Izin terbatas tidak otomatis mencakup informasi pribadi lainnya.
+- **A.** pajang gambar serta cerita keluarga tanpa nama panggilan
+- **B.** pajang semua karena izin gambar mencakup cerita keluarga
+- **C.** pajang gambar dan nama panggilan; jangan cantumkan cerita keluarga yang belum diizinkan
+- **D.** jangan pajang karya yang diizinkan karena ia tidak mau berbagi cerita pribadi
 
-## 96. Sulit
+**Kunci: C.** Izin diberikan terhadap karya dan nama panggilan. Menghormati identitas berarti tidak memperluas persetujuan ke cerita pribadi lain.
 
-Kelompok A membolehkan semua ikut tetapi mengejek logat satu anggota. Kelompok B ramah tetapi menolak anggota dari daerah lain. Penilaian yang tepat ialah ...
+## 96. Sulit — ID 67472
 
-A. ejekan dan penolakan tidak bermasalah
-B. keduanya masih perlu memperbaiki sikap menghargai
-C. B sudah memenuhi semua nilai
-D. A sudah memenuhi semua nilai
+Kelompok A memberi semua anak kesempatan bekerja, tetapi beberapa anggotanya mengejek cara bicara seorang teman. Kelompok B berbicara sopan, tetapi menolak anggota dari satu daerah tertentu. Apa perbaikan masing-masing?
 
-**Kunci: B.** Penerimaan dan sikap hormat sama-sama diperlukan.
+- **A.** A perlu menjelaskan pembagian tugas, tetapi boleh meneruskan ejekan; B perlu membuka kesempatan
+- **B.** A perlu menghentikan ejekan; B perlu membuka kesempatan tanpa membeda-bedakan asal
+- **C.** A perlu menghentikan ejekan; B cukup berbicara sopan tanpa membuka kesempatan
+- **D.** A perlu menutup kesempatan bagi teman yang diejek; B perlu membuka kesempatan
 
-## 97. Sulit
+**Kunci: B.** Penghargaan mencakup kesempatan yang setara dan sikap yang tidak merendahkan. Kedua kelompok perlu memperbaiki masalah yang berbeda.
 
-Sari bertanya arti sapaan; Rino menjelaskan; Tia mencatat. Catatan yang adil tentang peran ialah ...
+## 97. Sulit — ID 67474
 
-A. Tia pasti sumber semua arti karena menulis
-B. Sari tidak memiliki peran apa pun
-C. semua peran harus dianggap sama persis
-D. Rino menjelaskan arti dan Tia menulisnya
+Sari bertanya arti satu sapaan, Rino bersedia menjelaskan, dan Tia menulis penjelasan yang telah diperiksa bersama mereka. Ketiganya ingin dikenal sebagai kelompok pembuat kartu. Bagaimana menyebut kontribusi tanpa menghilangkan peran salah satu?
 
-**Kunci: D.** Penjelas dan pencatat dapat memiliki peran berbeda yang sama-sama dihargai.
+- **A.** Tia menjadi satu-satunya sumber arti karena menulis kartu
+- **B.** Rino tidak berperan karena bukan pencatat
+- **C.** Sari membuat seluruh kartu karena ia pertama kali bertanya
+- **D.** Sari mengajukan pertanyaan, Rino menjelaskan, Tia mencatat; ketiganya bekerja bersama
 
-## 98. Sulit
+**Kunci: D.** Setiap anggota memiliki kontribusi berbeda. Penghargaan terhadap kerja bersama dapat menyebut peran masing-masing secara tepat.
 
-Teman suka permainan P, tetapi tidak ingin memainkannya hari ini karena lelah. Kesimpulan yang tepat ialah ...
+## 98. Sulit — ID 67476
 
-A. ia tidak boleh berubah kegiatan
-B. kegemaran tidak selalu sama dengan pilihan pada setiap kesempatan
-C. ia pasti berbohong tentang kegemarannya
-D. semua pilihan sebelumnya palsu
+Tio menyukai permainan bola, tetapi hari ini ingin membaca karena lelah. Saudaranya menyukai bola dan berencana mengajaknya lagi nanti. Apa tanggapan yang menghargai keduanya?
 
-**Kunci: B.** Kondisi hari ini dapat memengaruhi pilihan meski kegemaran tetap ada.
+- **A.** anggap Tio sudah berhenti menyukai bola tanpa bertanya
+- **B.** terima pilihan membaca hari ini dan tanyakan lagi pada kesempatan lain jika Tio ingin bermain
+- **C.** paksa Tio ikut karena kegemaran harus selalu dilakukan
+- **D.** minta saudaranya berhenti menyukai bola agar pilihan sama
 
-## 99. Sulit
+**Kunci: B.** Kegemaran jangka panjang tidak memaksa seseorang melakukan kegiatan itu setiap saat. Kondisi hari ini dapat memengaruhi pilihan.
 
-Dua anak berbeda pilihan makanan, tetapi keduanya ingin menjaga kebersihan meja. Kegiatan yang dapat menjadi kerja sama mereka ialah ...
+## 99. Sulit — ID 67478
 
-A. memaksa makanan keduanya sama
-B. menyembunyikan tempat sampah
-C. merapikan meja sesuai arahan setelah makan
-D. mengejek bekal masing-masing
+Nia memilih membawa bekal nasi, Dodi memilih bekal roti. Setelah makan, keduanya mendapat tugas memastikan meja bersih dan sampah dibuang. Bagaimana menunjukkan kerja sama tanpa menyeragamkan makanan mereka?
 
-**Kunci: C.** Tujuan bersama dapat dijalankan meskipun pilihan pribadi berbeda.
+- **A.** tukar bekal tanpa izin sebelum merapikan meja agar pilihan sama
+- **B.** hanya yang membawa nasi merapikan meja karena jenis makanannya berbeda
+- **C.** masing-masing makan bekal sendiri, lalu berbagi tugas merapikan meja dan membuang sampah
+- **D.** setiap anak membawa pulang sampah milik orang lain tanpa kesepakatan
 
-## 100. Sulit
+**Kunci: C.** Jenis makanan dapat berbeda, sedangkan tujuan menjaga kebersihan adalah kebutuhan bersama. Mereka dapat bekerja sama pada tugas yang telah diberikan.
 
-Guru meminta komentar yang jujur dan menghargai teman. Mana yang memenuhi keduanya?
+## 100. Sulit — ID 67480
 
-A. “Permainan dari daerahmu pasti buruk.”
-B. “Aku belum mengenal permainan itu. Boleh dijelaskan?”
-C. “Aku sudah paham,” padahal belum
-D. “Kamu tidak boleh ikut karena berbeda.”
+Dalam pameran kelas, guru meminta semua anak memperoleh peran, tidak ada ejekan atas bahasa atau asal, dan cerita pribadi hanya dibagikan sesuai persetujuan. Mana rencana yang memenuhi ketiga syarat?
 
-**Kunci: B.** Komentar itu mengakui belum tahu dan meminta penjelasan dengan sopan.
+- **A.** berikan peran dan komentar sopan, tetapi tampilkan semua cerita pribadi tanpa bertanya
+- **B.** berikan peran sesuai pilihan, gunakan komentar yang sopan, dan tampilkan hanya cerita yang diizinkan
+- **C.** minta izin cerita dan gunakan komentar sopan, tetapi hanya beri peran kepada anak dari satu daerah
+- **D.** beri semua peran dan minta izin cerita, tetapi biarkan ejekan logat terjadi
+
+**Kunci: B.** Pilihan pertama memenuhi kesempatan yang setara, penghormatan terhadap perbedaan, serta batas persetujuan. Pilihan lain mengabaikan salah satu syarat.

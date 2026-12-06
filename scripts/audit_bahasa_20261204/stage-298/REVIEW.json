@@ -1,0 +1,58 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "5ddd5f41918f73c5723141b332ee82964272ac4acff87e24b59a9dc70a5ef3ed",
+  "questions_read": 100,
+  "questions_reauthored": 49,
+  "questions_retained": 51,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "1a78c7ba182f02a35632e28164380468f32e887e5e8d94ebbc2a9c25ebba589a",
+  "findings": "100 original/final prompts, options, keys and explanations read. 49 revised 51 retained. Normal vision, hearing, taste, smell and touch, signal recognition and processing, bodily responses, inclusion and conditions of observation. #7/12/19/22/24/29 safe adult assistance and educational materials; no actionable unsafe distractors. #64 redesigned inclusive channel coverage; #65 fictional robot timing, not child ranking; #67/68 fictitious sensory records, no tasting procedures. #92 aggregate intersection only without names. #96 strengthened to count eight possible changesets. #93 fictional hearing data, no loud noise exposure. #86 purely hypothetical qualitative conduction, no hot objects. No diagnosis, numeric physiological thresholds, or ranking real children.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      14,
+      39,
+      55,
+      61,
+      62,
+      91
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "1d320dff7b764cd1e7b651511c32dcb2a477da9ad50ede0cc5413ee87ff18fdd",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "17bb00f73450d5912c84756f9ce22d4dbcbb8668ddfebfe65599cf03357835d8",
+    "media_native_sha256": "f375f6b4c6364be8b50d18d8e8eb303830322076767213d473e32f14918f2ba0",
+    "media_design_sha256": "37b57ac1e73d1344c7d6fa19d3e571b600108b574a873b397495391f6332d5a6",
+    "visual_review": "Six original author-created graphics visually reviewed; #61 first version border cropped, superseded by v2 before bank writes, files preserved. Exact native pixel matching.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "Original RESEARCH.md, local semester1 unit2, IPAS Fase B prior official CP, authoritative sources reopened 6 Dec 2026",
+    "support_sources": [
+      "https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/about-eye",
+      "https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/first-aid-tips",
+      "https://www.nidcd.nih.gov/health/how-do-we-hear",
+      "https://www.nidcd.nih.gov/health/taste-disorders",
+      "https://www.nidcd.nih.gov/health/how-does-noise-damage-your-hearing",
+      "https://www.nidcd.nih.gov/health/balance-disorders",
+      "https://faculty.washington.edu/chudler/receptor.html",
+      "https://www.acs.org/middleschoolchemistry/lessonplans/chapter2/lesson1.html"
+    ],
+    "guide_read": "NEI iris/pupil and help with eye injury; NIDCD sound signals, basic tastes including umami, non-exclusive tongue regions, smell and flavor, and hearing protection; multisensory balance, skin receptors, heat direction and different conduction. Original smell adaptation paper cited in source RESEARCH. Educational simplification; no real health tests or clinical diagnosis. Official Olympiad syllabus not accessible in original research."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct sensory concepts and protection,30 interpretation of observation, comparisons and accessible signs,40 multi-constraint reasoning from fictional sensory data and inclusive scenarios",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 130 shared export rows across two packets, not extra IDs.",
+    "Editorial tier and independence review, no empirical Olympiad calibration."
+  ]
+}

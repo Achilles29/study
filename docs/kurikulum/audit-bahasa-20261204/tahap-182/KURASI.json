@@ -1,0 +1,57 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "f1b3d22abc61d06d14c3586520b676c86cda1142cd24c6331b664a1043ab9db6",
+  "questions_read": 100,
+  "questions_reauthored": 96,
+  "questions_retained": 4,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "419dee961f8f9639d4917fc225186b1317d002018dfd776de453bffdf79ecac7",
+  "findings": "All originals and both PNGs reviewed. Remove invasive/abusive alternatives, unauthorized copying, technical redaction, deletion workflows, private details, and physical schedules; emphasize consent, privacy, adult support and approved alternatives. #28/83 replace deletion diagram references with retained printed copies and purpose permissions. #34/61 multiple conditions, #39 consent may change, #54 both checks before display not unnecessary order, #62 consent and attribution, #69 Q/R requires both creators, #70 past confirmed copy not current certainty, #73 none fully demonstrated, #75 three pairs, #78 three unique creators, #80/81/94 matching purpose cards, #86 overlap five, #87 1–3 unknown copies, #92 no guarantee all copies disappeared, #98 derangement, #99 9 distinct permission cards, #100 approved substitute and existing attribution. No actual collection, concealment, system operations or unauthorized sharing.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      13,
+      68
+    ],
+    "detached_numbers": [
+      28,
+      83
+    ],
+    "new_numbers": [
+      28,
+      34,
+      61,
+      69,
+      83,
+      86,
+      98
+    ],
+    "new_source_count": 7,
+    "retained_media_sha256": "df9541319d5eff02b3c71fdd924f26f83c651fc366c2204cb4633af9bd7b887c",
+    "detached_media_sha256": "6bf16e680e21625207beb807e2973ff8fd3231c2909343047aa9b1d7a4bfcab4",
+    "media_source_sha256": "b98f2d7a978e799657d64acbf34c34316311522a0bb99ac6df0b35cce932bcf1",
+    "media_native_sha256": "255c18f77a5994d65e7be3f5499a9e98c1782194bb08b230ae6f8f4d3bde0990",
+    "media_design_sha256": "01f9bc2deb2713a41fbcb9ebcc4b02da5fc06763c6d8b6c67e4f3c693e30f113",
+    "visual_review": "Both original PNGs and all seven new paper catalog tables individually viewed. Verify purposes, creator approvals, copy counts, labels and overlap. Native/source pixels matched; old image files preserved.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/informatika-dan-literasi-digital.md",
+    "source": "https://www.esafety.gov.au/educators/classroom-resources/mighty-heroes/role-play-respect-online-a-mighty-heroes-resource",
+    "guide_read": "Local Fase A semester2 unit6 and original RESEARCH.md read. Prior eSafety lower primary Role-play respect online and privacy-child broad adult support, consent, privacy, and respect; no legal or current platform requirements asserted."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic consent/privacy and kind communication;30 compare permissions and evidence;40 multiple conditions, matching, source count, overlap and incomplete evidence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,96 revised,4 retained. No new IDs.",
+    "Two old refs retained, two detached, seven new paper diagrams. Original files preserved.",
+    "Fictional approved artwork; no personal-data processing, unauthorized copying, account or system actions.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

@@ -1,0 +1,40 @@
+61|2|Kartu keluar U P/R; sesudah P hanya Q kembali U, sesudah R hanya S kembali U; dua urutan tertutup.
+62|U→V→W→X, 5 hitungan dari tiga penghubung|Jumlah 2+1+2=5; alternatif U-X, U-W-X, U-V-X masing-masing enam, tidak ada jalur lain.
+63|P–Q–T atau Q–R–S|PQT putaran 1-1+1=1 dan dua tukar; QRS -1+0+2=1 dan dua tukar, kumpulan lain gagal salah satu.
+64|A 3, B 4, total 11 hitungan|Dari ABA10 dikurangi AB7 didapat A3, B7-3=4, BAB=4+3+4=11.
+65|6 hitungan; kepala 3 hitungan|Akhir tangan6; kaki selesai5 menahan1, tangan0. Kepala menahan sisa2, selesai aktif4, mulai2 berarti3.
+66|19 hitungan|Enam motif bernilai4 total24, lima batas yang digabung semuanya A/C bernilai1, hasil19.
+67|Jika U, C lalu B; jika V, B; paling lama 4 hitungan.|Dari U biaya min(5,1+3)=4. Dari V min(3,2+5)=3. Maksimum kedua minimum tersebut empat.
+68|bandingkan urutan lama dan baru dengan jangkauan serta tempo lama sama, lalu catat sambungan yang bermasalah|Pembanding membutuhkan urutan saja berbeda; jangkauan/tempo lama dipertahankan, sehingga dua faktor lain tidak tercampur.
+69|X lalu Y: C–B–A–D; Y lalu X: D–C–B–A; letak D berbeda|Menambah awal D sebelum reverse membawanya ke akhir, jika reverse dahulu D baru ditambahkan di awal.
+70|tambah 1; tahan 3–4–3|Untuk jumlah9, ujung1,2,3 memberi tengah7,5,3 semuanya gagal. Jumlah10 memungkinkan ujung3 tengah4.
+71|8|Jumlah alternatif tepat dua atribut: tempo-level 1×2, tempo-arah 1×2, level-arah 2×2; total8.
+72|2|Memindah D setelah A dan B setelah E memberi ADCBEF; satu sisipan tidak dapat membalik relasi B terhadap tiga kartu dan C/D sekaligus.
+73|Semua berakhir depan; P/R pernah belakang; hanya R selalu ke kanan.|Representasi arah modulo4: P 1,2,1,0; Q 1,0,1,0; R 1,2,3,0. Hanya R semua K.
+74|L–L–G–T dan L–G–L–T|Total G3, awal L1 akhir T2 meninggalkan satu waktu1 di posisi tengah lainnya; urutan tengah LG atau GL.
+75|Q diundur 2 menjadi 4–8; R 3–6.|P[0,4], Q yang mulai lebih awal dari4 memiliki overlap. R kontigu yang menyentuh keduanya positif tanpa triple memaksa Q mulai4. Jadwal R3–6 sah.
+76|9 hitungan|Akhir kiri pada kelipatan3, kanan pada 5,9,13,...; pertemuan positif pertama setelah siklus kanan adalah9.
+77|masing-masing 3 hitungan; total 6|Foto mungkin pada awal atau akhir pose tahan3, sehingga salah satu sisi perlu tiga penuh. Karena kedua klip sama, masing-masing minimal3.
+78|3|Lima B berdurasi15; perlu dua A. Posisi terakhir A, posisi keempat tidak boleh A, pilihan A lain hanya1,2,3.
+79|posisi 3|Kolom ketiga P,Q,R =A,C,B semuanya berbeda; tiga kolom lainnya memiliki persamaan minimal dua.
+80|Tidak; pembalikan urutan mempertahankan banyak gerak kanan/kiri, jadi ada perubahan isi arah yang belum disebut|Reverse pada urutan kartu merupakan permutasi, tidak mengganti isi; perubahan hitungan arah menunjukkan operasi lain.
+81|2|Dua blok QR wajib dan dua P, awal P akhir QR, dua blok tengah dapat dipertukarkan, dua susunan.
+82|4|Enumerasi panjang 2..4 jumlah8, batas setelah posisi4 dilarang; empat dari enam pembagian lolos.
+83|3 pilihan|Kembali kode awal setelah pertukaran genap berarti tepat dua dari tiga posisi rendah, kombinasi tiga pilih dua=3.
+84|3 foto jika dipilih sejak awal; paling banyak 2 jika boleh menyesuaikan|Dua ambang tetap memberi paling banyak tiga hasil monoton; tiga ambang membedakan empat. Ambang2 membagi 1/2 lawan3/4, uji berikutnya membedakan pasangan.
+85|Tidak; banyak penanda yang berbeda dari awal selalu 0 atau 2|Jumlah bit berbeda modulo2 invariant bila tepat dua bit dibalik, target tiga ganjil dari nol genap mustahil.
+86|4 kartu; 8 hitungan|Urutan C-E-A-D memenuhi sambungan dan waktu8; semua lima bernilai9, empat sah lain A-D-E-C juga8.
+87|(1, 3) dan (2, 2)|Total mengharuskan x+y=4. Jumlah kumulatif pada 1,3 dan2,2 mencapai 4,8,12; pada3,1 melewati4.
+88|urutan pose dapat sama, tetapi pembagian unit motif serta letak penghubung yang diperlukan belum tentu sama|Kurung yang berbeda membatasi grup di posisi berbeda; concatenation sama ABAC, tidak memberi durasi atau sambungan.
+89|P lalu Q atau Q lalu R; letak batas unit sesudah pose 2 atau 3 membedakan|Dekomposisi ABABA = AB+ABA atau ABA+BA; batas panjang dua atau tiga membedakan dua penggunaan unit.
+90|A–B–C–D–E dan A–D–C–B–E|Biaya dasar10, batas11. Dua permutasi tersebut tidak menggunakan pasangan tambahan terlarang, empat lainnya biaya≥12.
+91|9 kejadian; D dua kali dan E dua kali|Gabungan indeks kejadian 1..9, D pada4/7 E pada5/8; salinan di waktu sama dihitung satu.
+92|banyak pengulangan dua saluran tercatat, tetapi belum dapat menetapkan waktu selesai bersama atau lama motif|Jumlah unit tidak menunjukkan lama unit atau awal; duration gabungan membutuhkan kedua parameter, tidak cukup hitungan pengulangan.
+93|Nia kiri, Oki kanan|Setelah rotasi, Nia hadap selatan sisi kirinya timur, Oki hadap utara sisi kanannya timur.
+94|W→V, di antara J dan K|J X→W dan K V→U sudah ada; urutan keadaan wajib X W V U sehingga W→V satu-satunya sambungan hilang.
+95|Y lalu X; 2 hitungan|Dari kedua keadaan, Y menghasilkan bawah lalu X atas. X sendiri menghasilkan dua hasil berbeda, Y sendiri bawah.
+96|A–B–A–A–B; 7 hitungan tahan|Transformasi simultan A→AB, AB→ABA, ABA→ABAAB. Waktu tahan dari gambar 3×1+2×2=7.
+97|X mengganti isi pada setiap posisi dan Y memindahkan posisi; gerak yang dipindahkan tetap mendapat pertukaran isi yang sama|Setiap elemen awal posisi i berakhir n+1−i dengan isi ditukar pada kedua urutan, jadi hasil identik.
+98|A–B–B–B|Dua himpunan catatan radius satu beririsan bila jarak Hamming ≤2; jarak3 memisahkan dan merupakan minimum.
+99|P dan Q; terlama 12 hitungan|S butuh dua perubahan sehingga tak dapat dipasangkan. P/Q memberi12 dan12; P/R 14/10, Q/R 10/14, terburuk14.
+100|1–2–2–3|Karena dua tengah sama, total ujung genap. Ujung menaik dalam 1..3 hanya pasangan1,3 berjumlah genap; tengah masing-masing2.

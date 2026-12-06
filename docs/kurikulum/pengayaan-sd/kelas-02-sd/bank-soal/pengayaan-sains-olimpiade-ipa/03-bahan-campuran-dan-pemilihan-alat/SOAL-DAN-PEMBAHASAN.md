@@ -1,1147 +1,1151 @@
-## 1. Mudah
+# Bahan campuran dan pemilihan alat — revisi bahasa 4 Desember 2026
 
-Tumpahan air kecil di meja akan dilap dengan kain yang mudah menyerap. Sifat yang dibutuhkan ialah ....
+Materi ini melatih pengenalan benda dan bahan, wujud, perbedaan larut dan mencair, campuran, sifat bahan, serta kesimpulan berdasarkan keterangan.
 
-A. bahan berubah menjadi air
-B. permukaan selalu berwarna merah
-C. bahan harus sekeras batu
-D. air dapat masuk dan tertahan di dalam bahan
+## 1. Mudah — ID 58842
 
-**Kunci: D.** Bahan penyerap membantu mengambil air dari permukaan. Warna tidak menentukan apakah bahan dapat menyerap air.
+Buku sains menjelaskan bahwa spons dapat menahan air di dalam bahannya. Sifat yang dimaksud disebut ...
 
-## 2. Mudah
+- **A.** Tembus pandang
+- **B.** Larut
+- **C.** Kaku
+- **D.** Menyerap air
+
+**Kunci: D.** Penyerapan berarti air masuk dan tertahan pada bahan. Ini berbeda dari larut atau meneruskan cahaya.
+
+## 2. Mudah — ID 58844
 
 Pada percobaan guru, garam diaduk dalam air sampai butirnya tidak tampak. Kejadian itu disebut ....
 
-A. berubah menjadi pasir
-B. membeku
-C. larut
-D. mencair karena dipanaskan
+- **A.** berubah menjadi pasir
+- **B.** membeku
+- **C.** larut
+- **D.** mencair karena dipanaskan
 
 **Kunci: C.** Garam bercampur sangat merata dalam air sebagai zat terlarut. Ini berbeda dari mencair karena pemanasan dan tidak berarti garam hilang.
 
-## 3. Mudah
+## 3. Mudah — ID 58846
 
-Campuran pasir dan kerikil dapat dipisah dengan ayakan yang sesuai karena ....
+Gambar campuran pasir dan kerikil menunjukkan butir kecil serta besar. Sifat mana paling jelas membedakan kedua jenis gambar itu?
 
-A. semua kerikil dapat larut
-B. ukuran butirnya berbeda
-C. keduanya harus berubah menjadi air
-D. warna ayakan sama dengan pasir
+- **A.** Kemampuan berbicara
+- **B.** Ukuran butir
+- **C.** Daur hidup
+- **D.** Jumlah huruf pada nama
 
-**Kunci: B.** Ayakan dapat melewatkan butir kecil dan menahan butir lebih besar sesuai ukuran lubang. Tidak perlu mengubah bahan menjadi zat lain.
+**Kunci: B.** Pasir digambarkan sebagai butir kecil, kerikil lebih besar. Ukuran merupakan salah satu ciri fisik bahan.
 
-## 4. Mudah
+## 4. Mudah — ID 58848
 
-Untuk melindungi isi tas dari tetesan air, lapisan luar contoh sebaiknya ....
+Sebuah buku dibuat dari kertas dan sampulnya dapat dibuat dari plastik. Pernyataan mana membedakan benda dan bahan dengan tepat?
 
-A. selalu lebih pendek daripada isi tas
-B. mudah larut dalam air
-C. berlubang besar di seluruh permukaan
-D. tidak mudah ditembus air dan terpasang tanpa celah terbuka
+- **A.** Buku, kertas dan plastik selalu nama satu jenis bahan.
+- **B.** Plastik merupakan tahap pertumbuhan buku.
+- **C.** Kertas hanya nama untuk warna sampul.
+- **D.** Buku adalah benda; kertas dan plastik merupakan bahan.
 
-**Kunci: D.** Sifat bahan dan pemasangannya sama-sama berpengaruh. Bahan yang tidak mudah ditembus air tetap dapat bocor melalui lubang atau sambungan.
+**Kunci: D.** Benda dapat tersusun dari satu atau lebih bahan. Kertas dan plastik adalah contoh jenis bahan.
 
-## 5. Mudah
+## 5. Mudah — ID 58850
 
 Guru mencampur air dengan kerikil. Kerikil masih terlihat terpisah. Campuran itu ....
 
-A. pasti hanya terdiri dari air
-B. masih memperlihatkan bagian penyusunnya
-C. membuktikan kerikil telah menjadi gas
-D. tidak boleh disebut campuran
+- **A.** pasti hanya terdiri dari air
+- **B.** masih memperlihatkan bagian penyusunnya
+- **C.** membuktikan kerikil telah menjadi gas
+- **D.** tidak boleh disebut campuran
 
 **Kunci: B.** Bagian penyusun campuran dapat tetap terlihat. Campuran tidak selalu tampak seragam atau bening.
 
-## 6. Mudah
+## 6. Mudah — ID 58852
 
 Bahan yang mudah ditekuk tanpa patah disebut ....
 
-A. tidak mempunyai bentuk
-B. selalu larut
-C. selalu tembus pandang
-D. lentur
+- **A.** tidak mempunyai bentuk
+- **B.** selalu larut
+- **C.** selalu tembus pandang
+- **D.** lentur
 
 **Kunci: D.** Kelenturan berkaitan dengan kemudahan ditekuk. Ini berbeda dari kelarutan atau kemampuan meneruskan cahaya.
 
-## 7. Mudah
+## 7. Mudah — ID 58854
 
 Kaca bening pada jendela membantu orang melihat lewatnya karena ....
 
-A. meneruskan cahaya sehingga benda di baliknya dapat terlihat
-B. selalu menarik benda besi
-C. berubah menjadi udara
-D. menyerap seluruh cahaya
+- **A.** meneruskan cahaya sehingga benda di baliknya dapat terlihat
+- **B.** selalu menarik benda besi
+- **C.** berubah menjadi udara
+- **D.** menyerap seluruh cahaya
 
 **Kunci: A.** Kemampuan meneruskan cahaya membuat bahan berguna sebagai jendela. Mengamati sifat ini tidak perlu menyentuh pecahan kaca.
 
-## 8. Mudah
+## 8. Mudah — ID 58856
 
-Sampel percobaan tampak seperti air minum, tetapi isinya belum diketahui. Cara memeriksanya yang sesuai ialah ....
+Guru menunjukkan wadah yang isinya belum diketahui murid. Apa kebiasaan yang tepat?
 
-A. meminum sampai habis
-B. menghirupnya dari dekat
-C. memakai pengamatan dan petunjuk guru tanpa mencicipi
-D. mencicipi agar cepat tahu
+- **A.** Warna bening membuktikan isi aman.
+- **B.** Nama wadah selalu menjamin isinya sama dengan air.
+- **C.** Jangan mencicipi atau menyentuh isinya; minta penjelasan guru.
+- **D.** Isi wadah dapat dikenali pasti dari bentuk tutup.
 
-**Kunci: C.** Penampilan tidak menjamin keamanan. Sampel percobaan tidak dicicipi atau diminum untuk mengetahui isinya.
+**Kunci: C.** Penampilan saja tidak membuktikan isi atau keamanan. Ikuti petunjuk guru dan gunakan bahan pembelajaran yang disiapkan.
 
-## 9. Mudah
-
-Pada model ayakan, butir berukuran 1 satuan dibanding lubang P 2 satuan. Butir lebih kecil dapat lolos. Hasilnya .... 
-
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
+## 9. Mudah — ID 58858
 
 
 
-A. butir 1 lolos P
-B. ukuran tidak berpengaruh
-C. P berubah menjadi butir 1
-D. butir 1 pasti tertahan P
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-009.png)
 
-**Kunci: A.** Satu lebih kecil daripada dua, sehingga butir dapat lewat menurut aturan model. Yang dibandingkan adalah ukuran butir dan lubang.
+ Pada tiga kartu sifat bahan, mana yang diberi keterangan lentur?
 
-## 10. Mudah
+- **A.** P
+- **B.** Q
+- **C.** R
+- **D.** Semua kartu
+
+**Kunci: A.** Kartu P diberi keterangan lentur. Kartu Q dicatat kaku, R bening dan kaku. Sifat bahan dibaca dari keterangan yang tersedia.
+
+## 10. Mudah — ID 58860
 
 Air bercampur minyak makan lalu didiamkan. Lapisan minyak terlihat terpisah. Ini menunjukkan ....
 
-A. air berubah menjadi kerikil
-B. minyak pasti sudah hilang
-C. kedua cairan itu tidak bercampur merata pada pengamatan tersebut
-D. semua cairan selalu menjadi satu lapisan
+- **A.** air berubah menjadi kerikil
+- **B.** minyak pasti sudah hilang
+- **C.** kedua cairan itu tidak bercampur merata pada pengamatan tersebut
+- **D.** semua cairan selalu menjadi satu lapisan
 
 **Kunci: C.** Lapisan yang terpisah merupakan bukti keadaan campuran saat diamati. Tidak semua cairan membentuk campuran seragam satu sama lain.
 
-## 11. Mudah
+## 11. Mudah — ID 58862
 
-Sendok pengaduk yang sesuai untuk percobaan harus ....
+Guru menyiapkan alat tulis untuk menamai gambar bahan, serta wadah contoh untuk mengamati bentuk benda. Apa yang harus dipertimbangkan saat memilih alat untuk pelajaran?
 
-A. terbuat dari sampel yang belum diketahui
-B. selalu paling berat tanpa menilai kegunaannya
-C. aman, bersih, dan cocok dengan bahan yang diaduk
-D. mempunyai ujung tajam yang mudah patah
+- **A.** Warna alat yang paling mencolok saja.
+- **B.** Nama alat yang paling panjang.
+- **C.** Fungsi alat dan petunjuk keselamatan dari guru.
+- **D.** Harga tertinggi tanpa melihat kebutuhan.
 
-**Kunci: C.** Pemilihan alat mempertimbangkan fungsi dan keamanan. Ukuran atau berat saja tidak menentukan kecocokannya.
+**Kunci: C.** Alat dipilih sesuai tujuan tugas dan digunakan dengan aman sesuai arahan guru.
 
-## 12. Mudah
+## 12. Mudah — ID 58864
 
 Air menetes di permukaan plastik utuh lalu menggelinding ke pinggir. Kejadian itu belum menunjukkan bahwa ....
 
-A. tetesan terlihat pada plastik
-B. air terserap ke dalam plastik
-C. air berada di permukaan
-D. air dapat bergerak di permukaan
+- **A.** tetesan terlihat pada plastik
+- **B.** air terserap ke dalam plastik
+- **C.** air berada di permukaan
+- **D.** air dapat bergerak di permukaan
 
 **Kunci: B.** Basah di permukaan berbeda dari air masuk dan tertahan di dalam bahan. Tetesan yang menggelinding bukan bukti penyerapan.
 
-## 13. Mudah
-
-Ayakan Q mempunyai lubang lebih besar daripada P. Pada gambar, ukuran lubang Q ialah .... 
-
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
+## 13. Mudah — ID 58866
 
 
 
-A. 4 satuan
-B. 7 satuan
-C. 1 satuan
-D. 2 satuan
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-013.png)
 
-**Kunci: A.** Label Q menyatakan empat satuan. P dua dan R enam; ukuran satu serta tujuh pada bagian bawah merupakan ukuran butir contoh.
+ Kartu A, B, C menunjukkan beberapa benda dari bahan berbeda. Mana benda yang diberi label terbuat dari kayu?
 
-## 14. Mudah
+- **A.** B
+- **B.** A
+- **C.** C
+- **D.** A dan C
 
-Pasir yang tidak larut dapat tertahan pada kertas penyaring yang sesuai, sedangkan ....
+**Kunci: A.** Kartu B menunjukkan penggaris kayu. A kertas dan C kain. Nama benda tidak sama dengan nama bahan penyusunnya.
 
-A. air dapat mengalir melalui penyaring
-B. semua isi wadah hilang
-C. air pasti berubah menjadi pasir
-D. warna penyaring selalu menjadi putih
+## 14. Mudah — ID 58868
 
-**Kunci: A.** Penyaring dapat memisahkan butir pasir dari cairan jika ukuran serta keadaan alat sesuai. Cairan yang lewat masih perlu dinilai isinya.
+Buku menggambarkan pasir berada di bagian bawah wadah berisi air. Apa yang ditunjukkan pasir yang masih tampak sebagai butir?
 
-## 15. Mudah
+- **A.** Bagian pasir dalam campuran belum larut.
+- **B.** Pasir pasti berubah menjadi air.
+- **C.** Campuran hanya mempunyai satu bahan.
+- **D.** Semua bahan padat larut dalam air.
 
-Untuk mengetahui bahan mana menyerap air, yang dibandingkan ialah ....
+**Kunci: A.** Butir pasir masih terlihat dan berbeda dari cairan. Campuran tidak harus tampak seragam.
 
-A. keadaan bahan setelah diuji dengan cara sebanding
-B. jumlah huruf label
-C. warna buku catatan saja
-D. panjang nama pemilik bahan
+## 15. Mudah — ID 58870
 
-**Kunci: A.** Sifat bahan diteliti melalui pengamatan yang sesuai. Nama atau warna buku tidak menunjukkan kemampuan menyerap air.
+Dua kartu bahan memiliki warna sama. Satu diberi keterangan menyerap air, satu belum memiliki keterangan sifat itu. Apa yang belum dapat dipastikan?
 
-## 16. Mudah
+- **A.** Apakah kartu kedua menggambarkan bahan penyerap.
+- **B.** Bahwa kedua kartu memiliki warna sama.
+- **C.** Bahwa keterangan pertama menyebut penyerapan.
+- **D.** Bahwa kedua kartu tersedia.
+
+**Kunci: A.** Sifat harus didukung keterangan atau pengamatan yang sesuai. Warna sama belum menentukan kemampuan menyerap.
+
+## 16. Mudah — ID 58872
 
 Kayu, kain, dan plastik merupakan contoh ....
 
-A. tiga jenis hewan
-B. tiga tahap daur hidup
-C. bahan untuk membuat benda
-D. tiga arah angin
+- **A.** tiga jenis hewan
+- **B.** tiga tahap daur hidup
+- **C.** bahan untuk membuat benda
+- **D.** tiga arah angin
 
 **Kunci: C.** Benda dapat dibuat dari bahan dengan sifat berbeda. Satu jenis bahan dapat dipakai pada beberapa benda sesuai kebutuhan.
 
-## 17. Mudah
+## 17. Mudah — ID 58874
 
 Air garam yang tampak bening ....
 
-A. selalu boleh langsung diminum dalam percobaan
-B. menunjukkan semua garam menjadi pasir
-C. pasti tidak mengandung apa pun selain air
-D. masih dapat mengandung garam terlarut
+- **A.** selalu boleh langsung diminum dalam percobaan
+- **B.** menunjukkan semua garam menjadi pasir
+- **C.** pasti tidak mengandung apa pun selain air
+- **D.** masih dapat mengandung garam terlarut
 
 **Kunci: D.** Zat terlarut tidak harus terlihat sebagai butir. Bening tidak sama dengan murni dan tidak menjamin aman diminum.
 
-## 18. Mudah
-
-Pada gambar, butir 7 satuan dibanding lubang R 6 satuan. Hasil menurut aturan model ialah .... 
-
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
+## 18. Mudah — ID 58876
 
 
 
-A. tertahan karena nama R paling akhir
-B. lolos karena R paling besar dari tiga ayakan
-C. lolos karena warna butir cerah
-D. tertahan karena butir lebih besar
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-018.png)
 
-**Kunci: D.** Ukuran tujuh lebih besar daripada lubang enam. Lubang terbesar dalam pilihan tetap dapat menahan butir yang lebih besar lagi.
+ Tabel berisi bahan yang bening dan bahan yang buram. Kartu mana memiliki keterangan buram dan lentur?
 
-## 19. Mudah
+- **A.** P
+- **B.** R
+- **C.** P dan R
+- **D.** Q
 
-Air garam dibiarkan menguap dalam demonstrasi guru tanpa tercecer. Garam dapat ....
+**Kunci: D.** Q disebut buram dan lentur. P bening dan lentur, R buram dan kaku. Dua sifat perlu dicocokkan bersama.
 
-A. seluruhnya berubah menjadi uap air bersama air
-B. menjadi air murni hanya karena wadah terbuka
-C. tertinggal sebagai bahan padat ketika air berkurang
-D. tidak ada lagi karena butirnya sebelumnya tidak terlihat
+## 19. Mudah — ID 58878
 
-**Kunci: C.** Penguapan mengurangi air, sedangkan garam terlarut dapat tertinggal. Ini membantu menunjukkan bahwa larut bukan berarti garam tidak ada lagi.
+Pada gambar buku tentang air garam, butir garam tidak tampak terpisah. Penjelasan yang benar adalah ...
 
-## 20. Mudah
+- **A.** Garam berubah menjadi air murni.
+- **B.** Garam tidak lagi menjadi bagian campuran.
+- **C.** Garam dapat tetap ada dalam campuran sebagai zat terlarut.
+- **D.** Campuran pasti hanya terdiri dari udara.
 
-Tali karet contoh memanjang saat ditarik pelan dan kembali setelah dilepas. Sifat yang ditunjukkan ialah ....
+**Kunci: C.** Larut berarti suatu bahan bercampur merata dengan bahan lain dalam larutan. Tidak terlihat sebagai butir bukan berarti hilang.
 
-A. larut dalam air
-B. dapat meregang lalu kembali mendekati bentuk awal
-C. selalu tembus cahaya
-D. tidak mempunyai panjang
+## 20. Mudah — ID 58880
 
-**Kunci: B.** Pengamatan menunjukkan sifat karet pada tarikan yang sesuai. Ini berbeda dari kelarutan atau transparansi.
+Kartu sains menggambarkan penggaris plastik lentur dan penggaris kayu kaku. Kata lentur berarti ...
 
-## 21. Mudah
+- **A.** Selalu larut dalam air.
+- **B.** Mudah ditekuk tanpa langsung patah.
+- **C.** Selalu tembus pandang.
+- **D.** Tidak mempunyai panjang.
 
-Kertas saring robek besar sebelum dipakai. Akibat yang perlu diwaspadai ialah ....
+**Kunci: B.** Kelenturan berkaitan dengan kemampuan benda ditekuk. Sifat ini berbeda dari bening atau kelarutan.
 
-A. butir yang seharusnya ditahan dapat lewat melalui robekan
-B. air tidak mungkin mengalir
-C. semua pasir otomatis berubah ukuran
-D. seluruh garam terlarut pasti tertahan
+## 21. Mudah — ID 58882
 
-**Kunci: A.** Keadaan alat ikut menentukan hasil penyaringan. Robekan dapat menjadi jalan lain bagi butir, berbeda dari pori penyaring yang semestinya.
+Dua gambar kertas berasal dari bahan sama. Satu lembar utuh, satu lembar digambar sobek. Apa bedanya?
 
-## 22. Mudah
+- **A.** Keadaan lembar berbeda, tetapi bahan penyusunnya tetap kertas.
+- **B.** Lembar sobek otomatis menjadi logam.
+- **C.** Lembar utuh pasti bahan cair.
+- **D.** Bahan ditentukan oleh panjang judul gambar.
+
+**Kunci: A.** Perubahan bentuk atau keadaan satu benda tidak otomatis mengubah jenis bahan penyusunnya.
+
+## 22. Mudah — ID 58884
 
 Benda berisi dua jenis butiran yang dicampur tetap disebut campuran meskipun ....
 
-A. warna kedua butiran hampir sama
-B. kedua butiran tidak pernah dimasukkan
-C. sudah menjadi satu jenis hewan
-D. wadahnya kehilangan seluruh isi
+- **A.** warna kedua butiran hampir sama
+- **B.** kedua butiran tidak pernah dimasukkan
+- **C.** sudah menjadi satu jenis hewan
+- **D.** wadahnya kehilangan seluruh isi
 
 **Kunci: A.** Kesamaan warna tidak menghapus keberadaan dua bahan. Penentuan campuran tidak hanya berdasarkan warna.
 
-## 23. Mudah
+## 23. Mudah — ID 58886
 
-Spons dipakai mengambil air, sedangkan lembar plastik utuh dipakai melindungi buku dari tetesan. Ini menunjukkan ....
+Pada buku, kain lap dijelaskan sebagai bahan penyerap, sedangkan lembar plastik bening dijelaskan dapat meneruskan cahaya. Apa yang dapat dipahami?
 
-A. semua fungsi harus memakai bahan yang sama
-B. bahan penyerap selalu paling baik untuk melindungi buku
-C. warna benda merupakan satu-satunya pertimbangan
-D. bahan berbeda dapat cocok untuk fungsi berbeda
+- **A.** Semua bahan memiliki sifat dan kegunaan sama.
+- **B.** Bening selalu sama dengan menyerap air.
+- **C.** Kain dan plastik merupakan tahap satu makhluk hidup.
+- **D.** Bahan memiliki sifat berbeda yang membuat kegunaannya berbeda.
 
-**Kunci: D.** Sifat yang baik untuk satu tujuan belum tentu baik untuk tujuan lain. Menyerap air cocok untuk lap, sedangkan pelindung perlu menghambat air masuk.
+**Kunci: D.** Penyerapan dan kemampuan meneruskan cahaya adalah sifat berbeda. Bahan dipilih sesuai keadaan dan tujuan, dengan petunjuk guru.
 
-## 24. Mudah
+## 24. Mudah — ID 58888
 
 Sebelum menggunakan campuran yang disediakan guru, label wadah membantu mengetahui ....
 
-A. bahwa ukuran butir pasti berubah
-B. bahwa semua bahan mempunyai sifat sama
-C. identitas sampel yang akan diamati
-D. bahwa sampel pasti aman diminum
+- **A.** bahwa ukuran butir pasti berubah
+- **B.** bahwa semua bahan mempunyai sifat sama
+- **C.** identitas sampel yang akan diamati
+- **D.** bahwa sampel pasti aman diminum
 
 **Kunci: C.** Label menghubungkan hasil dengan sampel yang benar. Label tidak menggantikan aturan keamanan atau pengujian sifat.
 
-## 25. Mudah
+## 25. Mudah — ID 58890
 
 Dua bahan mempunyai warna sama tetapi satu mudah menyerap air dan satu tidak. Keduanya ....
 
-A. pasti bahan yang sama dalam segala sifat
-B. dapat memiliki sifat berbeda meskipun warnanya sama
-C. akan selalu larut bersama
-D. tidak dapat dibandingkan sama sekali
+- **A.** pasti bahan yang sama dalam segala sifat
+- **B.** dapat memiliki sifat berbeda meskipun warnanya sama
+- **C.** akan selalu larut bersama
+- **D.** tidak dapat dibandingkan sama sekali
 
 **Kunci: B.** Warna hanya salah satu ciri. Sifat lain perlu diuji, tidak otomatis sama karena warna sama.
 
-## 26. Mudah
+## 26. Mudah — ID 58892
 
-Saringan untuk memisahkan benda padat dari cairan sebaiknya dipilih berdasarkan ....
+Dalam buku terdapat gambar ayakan, penggaris, dan kuas. Keterangan alat yang biasa dikaitkan dengan pengelompokan butir menurut ukuran adalah ...
 
-A. urutan anak yang memegangnya
-B. sifat campuran serta ukuran bagian yang hendak ditahan
-C. huruf nama alat saja
-D. warna meja saja
+- **A.** Penggaris
+- **B.** Ayakan
+- **C.** Kuas
+- **D.** Buku catatan
 
-**Kunci: B.** Alat perlu cocok dengan target pemisahan. Penyaring yang salah ukuran atau rusak tidak menjadi tepat hanya karena tampilannya menarik.
+**Kunci: B.** Ayakan merupakan alat yang berkaitan dengan pengelompokan butir menurut perbedaan ukuran. Penggaris mengukur panjang, kuas digunakan untuk melukis. Soal hanya mengenali fungsi umum alat.
 
-## 27. Mudah
+## 27. Mudah — ID 58894
 
-Garam yang dilarutkan dalam air tidak terlihat sebagai butir. Untuk menjelaskan apakah masih ada, pengamat dapat memakai ....
+Buku menyebut gula telah tercampur merata dalam air sehingga butir tidak tampak. Apa yang dapat disimpulkan?
 
-A. catatan penambahan garam dan hasil penguapan demonstrasi guru
-B. jumlah huruf pada gelas
-C. warna pakaian pengamat
-D. rasa sampel percobaan yang dicicipi sendiri
+- **A.** Gula dapat tetap ada di dalam larutan meskipun tidak terlihat sebagai butir.
+- **B.** Gula pasti berubah menjadi air.
+- **C.** Larutan pasti aman diminum karena tampak bening.
+- **D.** Semua bahan larut dengan cara yang sama.
 
-**Kunci: A.** Bukti penambahan dan sisa sesudah air menguap membantu menunjukkan garam masih ada. Sampel percobaan tidak perlu dicicipi.
+**Kunci: A.** Larut bukan berarti bahan hilang. Sampel belajar tidak perlu dicicipi untuk mengetahui isinya.
 
-## 28. Mudah
+## 28. Mudah — ID 58896
 
-Pada model, butir harus LEBIH KECIL dari lubang agar lolos. Butir yang ukurannya sama dengan lubang dicatat ....
+Selembar ilustrasi menampilkan dua jenis butir yang warnanya hampir sama tetapi diberi label berbeda. Apakah kesamaan warna menghapus perbedaan jenis bahan?
 
-A. pasti lolos menurut aturan model
-B. tertahan menurut aturan model
-C. tidak mempunyai ukuran
-D. berubah menjadi air
+- **A.** Ya; setiap benda dengan warna sama pasti satu bahan.
+- **B.** Tidak; warna sama tidak membuktikan jenis dan sifatnya sama.
+- **C.** Ya; warna menentukan semua sifat bahan.
+- **D.** Tidak; dua jenis bahan selalu memiliki warna berbeda.
 
-**Kunci: B.** Aturan batas diberikan agar keputusan tidak ambigu. Pada model ini sama besar termasuk tertahan, bukan lebih kecil.
+**Kunci: B.** Warna hanya salah satu ciri. Identitas bahan juga perlu informasi lain.
 
-## 29. Mudah
+## 29. Mudah — ID 58898
 
-Kain lap masih basah setelah digunakan. Sebelum dipakai untuk uji penyerapan baru yang dibandingkan dengan kain kering, sebaiknya ....
+Dua gambar kain memiliki label “kering” dan “basah”. Apakah perbedaan label itu selalu berarti keduanya dibuat dari bahan berbeda?
 
-A. hasil sebelumnya dihapus tanpa catatan
-B. keadaan awalnya disamakan atau dicatat jelas
-C. dianggap sama kering tanpa memeriksa
-D. jumlah air ditambah secara acak
+- **A.** Ya; kain basah selalu berubah menjadi jenis bahan baru.
+- **B.** Tidak; satu bahan dapat berada pada keadaan basah atau kering.
+- **C.** Ya; semua bahan kering pasti kaku.
+- **D.** Tidak; keadaan kering berarti kain tidak pernah terkena air.
 
-**Kunci: B.** Keadaan awal memengaruhi kemampuan menerima air lagi. Perbandingan perlu dimulai dengan keadaan sebanding atau menjelaskan perbedaannya.
+**Kunci: B.** Basah dan kering merupakan keadaan, bukan nama jenis bahan. Satu bahan dapat berada pada kondisi berbeda.
 
-## 30. Mudah
+## 30. Mudah — ID 58900
 
-Pemanasan dalam demonstrasi pemisahan ditangani guru. Anak bertugas ....
+Buku sains memuat gambar benda padat dan cair. Untuk kegiatan yang melibatkan bahan atau alat yang belum dikenal, apa aturan tepat bagi murid?
 
-A. mengamati dari tempat sesuai dan mencatat hasil yang diberikan
-B. menyalakan api sendiri
-C. mendekatkan wajah ke uap
-D. memegang wadah panas dengan tangan
+- **A.** Gunakan bacaan dan bahan yang disiapkan guru, ikuti petunjuk keselamatan.
+- **B.** Semua bahan yang terlihat menarik pasti aman disentuh.
+- **C.** Nama alat boleh dijadikan bukti keamanan.
+- **D.** Percobaan apa pun tidak perlu pendampingan.
 
-**Kunci: A.** Pemisahan dengan panas dapat dipelajari melalui pengamatan yang didampingi. Anak tidak diminta memegang alat panas atau memakai api sendiri.
+**Kunci: A.** Keselamatan merupakan bagian belajar sains. Anak tidak menangani bahan atau alat yang belum dipahami tanpa pendamping.
 
-## 31. Sedang
+## 31. Sedang — ID 58902
 
-Dua kain diuji. Kain P lebih besar dan mendapat waktu lebih lama dalam air daripada Q. Agar menilai perbedaan bahan lebih terarah, yang perlu disamakan ialah ....
+Pada buku, kain P disebut menyerap air dan Q belum memiliki keterangan penyerapan. P digambar lebih besar dari Q. Apa yang dapat disimpulkan?
 
-A. jumlah huruf pada catatan
-B. ukuran sampel dan lama perlakuan
-C. nama sampel saja
-D. warna pensil saja
+- **A.** P pasti menyerap lebih banyak karena gambar lebih besar.
+- **B.** P memiliki keterangan menyerap; sifat Q belum diketahui dari ukuran gambar.
+- **C.** Q pasti tidak menyerap karena gambarnya kecil.
+- **D.** Kedua kain pasti mempunyai sifat sama.
 
-**Kunci: B.** Sampel besar dan waktu lama dapat memengaruhi hasil penyerapan. Jika bahan hendak dibandingkan, perlakuannya perlu sebanding.
+**Kunci: B.** Ukuran ilustrasi bukan bukti sifat bahan. Keterangan P belum bisa digeneralisasi ke Q.
 
-## 32. Sedang
-
-Pada model ayakan, campuran butir 1 dan 5 satuan dimasukkan ke Q yang berlubang 4. Hasilnya .... 
-
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
+## 32. Sedang — ID 58904
 
 
 
-A. keduanya tertahan
-B. keduanya lolos
-C. 1 lolos, 5 tertahan
-D. 5 lolos, 1 tertahan
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-032.png)
 
-**Kunci: C.** Ukuran satu lebih kecil dari empat, sedangkan lima lebih besar. Ayakan memisahkan dua kelompok berdasarkan batas ukuran yang diberikan.
+ Perhatikan dua kartu benda pada gambar. Jika pengelompokan berdasarkan bahan, bagaimana kedua kartu diletakkan?
 
-## 33. Sedang
+- **A.** Keduanya pada kelompok kayu.
+- **B.** Keduanya pada kelompok kain.
+- **C.** Satu pada kelompok kayu dan satu pada kelompok kain.
+- **D.** Keduanya pada kelompok cair.
 
-Sampel plastik utuh tidak menyerap pada uji guru. Setelah diberi lubang, air menetes ke bawah. Kesimpulan yang membedakan bahan dari bentuk benda ialah ....
+**Kunci: C.** Bahan pada kedua kartu berbeda: kayu dan kain. Kelompok ditentukan dari jenis bahan yang dinyatakan dalam gambar.
 
-A. plastik berlubang pasti berubah menjadi kain
-B. hasil uji pertama harus dihapus karena lubang muncul kemudian
-C. lubang dapat membuat benda bocor walau bahan dasarnya tidak menyerap
-D. menetes selalu berarti seluruh air terserap
+## 33. Sedang — ID 58906
 
-**Kunci: C.** Air dapat melewati lubang tanpa masuk dan tertahan dalam bahan. Keadaan benda setelah dilubangi berbeda dari sampel utuh yang diuji pertama.
+Dua ilustrasi kertas menunjukkan lembar datar dan lembar dilipat. Pernyataan yang benar ialah ...
 
-## 34. Sedang
+- **A.** Kertas dilipat otomatis menjadi plastik.
+- **B.** Kertas datar berubah menjadi cair jika diletakkan pada meja.
+- **C.** Bentuk berbeda, tetapi keduanya masih berbahan kertas.
+- **D.** Kedua gambar pasti bukan berasal dari bahan sama.
 
-Pasir dicampur air garam. Guru memakai penyaring biasa yang menahan pasir tetapi meloloskan garam terlarut. Isi cairan yang ditampung di bawah ialah ....
+**Kunci: C.** Melipat mengubah bentuk benda. Jenis bahan tidak otomatis berubah akibat perbedaan bentuk.
 
-A. garam kering tanpa air
-B. pasir kering saja
-C. air dengan garam terlarut
-D. air murni tanpa garam
+## 34. Sedang — ID 58908
 
-**Kunci: C.** Penyaring sesuai menahan pasir yang tidak larut. Garam yang sudah larut tetap ikut bersama air; beningnya cairan bukan bukti garam sudah dipisahkan.
+Buku menunjukkan campuran air dan pasir dengan bagian pasir tampak. Gambar kedua menunjukkan air garam bening. Apa perbedaan yang sesuai?
 
-## 35. Sedang
+- **A.** Air pasir adalah unsur tunggal, air garam bukan campuran.
+- **B.** Garam telah hilang menjadi udara.
+- **C.** Pasir masih tampak sebagai butir; garam dapat terlarut dan tidak tampak sebagai butir.
+- **D.** Pasir pasti berubah menjadi zat terlarut.
 
-Tiga sampel sama ukuran menerima air sama banyak. P menyerap 3 takar, Q 5, R 2 menurut data pengukuran guru. Jika memilih penyerap terbesar untuk kondisi uji ini, pilih ....
+**Kunci: C.** Campuran dapat memiliki bagian yang masih terlihat, atau zat yang larut sehingga tampak merata. Kedua contoh tetap campuran.
 
-A. ketiganya pasti sama karena ukurannya sama
-B. Q
-C. R
-D. P
+## 35. Sedang — ID 58910
 
-**Kunci: B.** Data menunjukkan Q menahan lima, lebih banyak daripada tiga dan dua. Kesimpulan berlaku pada sampel serta kondisi pengukuran yang diberikan.
+Tiga kartu bahan P,Q,R diperiksa pada buku. P disebut menyerap, Q disebut tidak menyerap, R belum memiliki keterangan. Mana kesimpulan yang didukung?
 
-## 36. Sedang
+- **A.** Q pasti lebih menyerap daripada P.
+- **B.** P memiliki keterangan menyerap; R belum diketahui.
+- **C.** R pasti menyerap air terbanyak.
+- **D.** Ketiganya sama karena satu buku.
 
-Dari 8 butir campuran, 3 tertahan ayakan dan sisanya lolos. Tidak ada yang hilang. Banyak butir yang lolos ialah ....
+**Kunci: B.** Data hanya menyebut sifat P dan Q. Tidak ada bukti untuk menyimpulkan sifat R.
 
-A. 3
-B. 5
-C. 8
-D. 11
+## 36. Sedang — ID 58912
 
-**Kunci: B.** Jumlah awal terdiri dari yang tertahan dan lolos. Delapan dikurangi tiga menghasilkan lima; penyaringan tidak menambah butir baru.
+Delapan kartu contoh bahan dikelompokkan. Tiga bergambar kayu, sisanya kain. Berapa kartu yang menunjukkan kain?
 
-## 37. Sedang
+- **A.** 3
+- **B.** 5
+- **C.** 8
+- **D.** 11
 
-Anak ingin mengambil kerikil dari campuran pasir dan kerikil, dengan pasir tetap terkumpul. Alat yang cocok ialah ....
+**Kunci: B.** Delapan dikurangi tiga menjadi lima. Ini klasifikasi gambar berdasarkan label bahan.
 
-A. wadah kosong tanpa proses
-B. kain tanpa lubang yang menahan semuanya
-C. penggaris untuk melarutkan kerikil
-D. ayakan dengan lubang yang melewatkan pasir tetapi menahan kerikil
+## 37. Sedang — ID 58914
 
-**Kunci: D.** Perbedaan ukuran dapat dimanfaatkan. Pasir ditampung di bawah, kerikil tinggal di ayakan. Sekadar menahan semuanya belum memisahkan kedua bagian.
+Buku A memperlihatkan campuran pasir dan kerikil yang dapat dikenali sebagai dua jenis butir. Buku B memperlihatkan larutan gula bening. Mengapa kartu ayakan pada buku A tidak otomatis menjelaskan cara melihat butir gula pada buku B?
 
-## 38. Sedang
+- **A.** Keduanya pasti memuat ukuran butir yang sama.
+- **B.** Gula berubah menjadi kerikil di dalam air.
+- **C.** Campuran yang bening pasti bukan campuran.
+- **D.** Pada A butir masih tampak, pada B gula telah terlarut sehingga tidak tampak sebagai butir terpisah.
+
+**Kunci: D.** Perbedaan ukuran pada campuran berbutir berbeda dari keadaan zat yang larut. Fungsi alat berkaitan dengan jenis campuran, bukan warna saja.
+
+## 38. Sedang — ID 58916
 
 Air gula tampak bening, air berpasir tampak berbutir. Kesimpulan yang tepat ialah ....
 
-A. air gula pasti sudah menjadi air murni
-B. pasir yang terlihat berarti air tidak ada
-C. hanya air berpasir yang dapat disebut campuran
-D. keduanya campuran, tetapi keadaan bagian yang terlihat berbeda
+- **A.** air gula pasti sudah menjadi air murni
+- **B.** pasir yang terlihat berarti air tidak ada
+- **C.** hanya air berpasir yang dapat disebut campuran
+- **D.** keduanya campuran, tetapi keadaan bagian yang terlihat berbeda
 
 **Kunci: D.** Campuran dapat terlihat seragam jika bahannya larut. Bagian penyusun tidak harus tampak terpisah agar disebut campuran.
 
-## 39. Sedang
+## 39. Sedang — ID 58918
 
-Bahan P kuat tetapi air menembusnya, Q tidak ditembus air tetapi mudah robek, R kuat dan tidak mudah ditembus air pada uji. Untuk pelindung luar model yang perlu kedua sifat, pilih ....
+Tiga kartu: P bening dan kaku, Q buram dan lentur, R bening dan lentur. Kartu mana memiliki kedua sifat bening dan lentur?
 
-A. P dan Q pasti sama fungsinya dengan R tanpa menguji sambungan
-B. R
-C. Q saja
-D. P saja
+- **A.** P
+- **B.** R
+- **C.** Q
+- **D.** P dan Q
 
-**Kunci: B.** R memenuhi dua sifat sekaligus menurut data. Satu sifat baik tidak otomatis memenuhi sifat lain; gabungan bahan juga perlu dinilai cara pemasangannya.
+**Kunci: B.** R memenuhi dua sifat. P bening tetapi kaku, Q lentur tetapi buram. Dua sifat perlu muncul pada contoh yang sama.
 
-## 40. Sedang
-
-Pada gambar, butir 3 melewati Q lalu masuk P. Keadaan akhirnya ialah .... 
-
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
+## 40. Sedang — ID 58920
 
 
 
-A. lolos Q lalu tertahan P
-B. lolos kedua ayakan
-C. berubah menjadi butir 1 saat melewati Q
-D. tertahan Q sehingga tidak masuk P
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-040.png)
 
-**Kunci: A.** Tiga lebih kecil dari empat sehingga melewati Q, tetapi lebih besar daripada dua sehingga ditahan P. Proses tidak menyusutkan butir menurut model.
+ Kartu P, Q, R memuat keterangan bahan pada tabel. Manakah pernyataan yang didukung?
 
-## 41. Sedang
+- **A.** Q menyerap air; R bening.
+- **B.** Q dan R sama-sama bening.
+- **C.** Q kaku, R lentur.
+- **D.** Semua bahan pasti mempunyai sifat sama.
 
-Dua wadah berisi pasir dan larutan garam dengan jumlah serta jenis yang sama disaring dengan kertas utuh dan kertas robek. Jika cairan dari kertas robek tampak lebih berpasir, yang perlu diperiksa ialah ....
+**Kunci: A.** Keterangan Q dan R berbeda. Sifat menyerap dan kemampuan meneruskan cahaya tidak saling menggantikan.
 
-A. kertas robek pasti menyaring lebih teliti
-B. pasir mungkin lewat celah robekan
-C. seluruh garam berubah menjadi pasir
-D. larutan tidak lagi mempunyai air
+## 41. Sedang — ID 58922
 
-**Kunci: B.** Robekan dapat melewatkan butir yang seharusnya ditahan. Hasil itu tidak berarti zat terlarut berubah menjadi pasir.
+Ilustrasi campuran P tampak berbutir dan Q tampak seragam. Keterangan bahan penyusun Q belum tersedia. Apa yang tepat?
 
-## 42. Sedang
+- **A.** Q pasti hanya air murni karena tidak tampak butir.
+- **B.** Bentuk campuran yang terlihat berbeda; isi Q belum dapat dipastikan.
+- **C.** P pasti bukan campuran.
+- **D.** Jumlah bahan Q ditentukan dari warna ilustrasi.
 
-Seorang anak memilih kain hanya karena tampak paling tebal. Agar mengetahui apakah cocok menyerap air, ia masih perlu ....
+**Kunci: B.** Satu ciri tampilan tidak menjelaskan seluruh bahan penyusun. Larutan dapat tampak seragam.
 
-A. menguji penyerapan dengan cara sebanding
-B. membandingkan panjang namanya
-C. menyatakan semua kain tebal pasti terbaik
-D. menghapus sampel lain tanpa diuji
+## 42. Sedang — ID 58924
 
-**Kunci: A.** Tebal dapat memengaruhi hasil, tetapi tidak menggantikan pengamatan sifat. Perbandingan harus menjelaskan ukuran, keadaan awal, dan perlakuan yang relevan.
+Benda A diberi label “kain tebal”, tetapi sifat menyerap belum disebut. B diberi label “kain tipis dan menyerap”. Apakah A pasti lebih menyerap daripada B?
 
-## 43. Sedang
+- **A.** Belum; ketebalan saja tidak menetapkan sifat penyerapan.
+- **B.** Ya; semua kain tebal selalu lebih menyerap daripada kain tipis.
+- **C.** Ya; ketebalan merupakan sinonim penyerapan.
+- **D.** Belum; semua kain tebal pasti tidak menyerap.
+
+**Kunci: A.** Keterangan ketebalan dan penyerapan merupakan informasi berbeda. Data A belum cukup untuk klaim tersebut.
+
+## 43. Sedang — ID 58926
 
 Garam dicampur air dan diaduk, sedangkan es diberi panas dalam demonstrasi terpisah. Perbedaan prosesnya ialah ....
 
-A. keduanya selalu disebut mencair
-B. keduanya membuat bahan hilang tanpa sisa
-C. garam menjadi air murni, es menjadi garam
-D. garam larut dalam air, es mencair menjadi air
+- **A.** keduanya selalu disebut mencair
+- **B.** keduanya membuat bahan hilang tanpa sisa
+- **C.** garam menjadi air murni, es menjadi garam
+- **D.** garam larut dalam air, es mencair menjadi air
 
 **Kunci: D.** Larut mengacu pada bercampurnya bahan dalam pelarut, sedangkan mencair perubahan keadaan padat ke cair. Tidak tampak butir tidak otomatis berarti prosesnya mencair.
 
-## 44. Sedang
+## 44. Sedang — ID 58928
 
 Dua lap memakai bahan sama. P mula-mula kering, Q sudah basah. Q mengambil lebih sedikit air tambahan. Data ini belum cukup untuk menyatakan ....
 
-A. bahan Q pasti berbeda atau lebih buruk daripada bahan P
-B. Q menerima lebih sedikit air tambahan pada uji itu
-C. keadaan awal kedua lap berbeda
-D. P mula-mula kering
+- **A.** bahan Q pasti berbeda atau lebih buruk daripada bahan P
+- **B.** Q menerima lebih sedikit air tambahan pada uji itu
+- **C.** keadaan awal kedua lap berbeda
+- **D.** P mula-mula kering
 
 **Kunci: A.** Sisa daya menerima air dapat dipengaruhi keadaan awal basah. Perbedaan hasil tidak otomatis menjadi bukti jenis bahan berbeda.
 
-## 45. Sedang
+## 45. Sedang — ID 58930
 
-Dalam campuran kering contoh, magnet menarik klip besi tetapi tidak menarik butir plastik yang diuji. Sesudah magnet mengambil semua klip, yang tertinggal ialah ....
+Pada kartu ilmu bahan, besi dicontohkan sebagai bahan yang dapat tertarik magnet, sedangkan plastik tidak. Pernyataan mana tepat?
 
-A. air garam
-B. tidak ada benda karena magnet menarik semuanya
-C. butir plastik
-D. semua klip saja
+- **A.** Semua bahan plastik tertarik magnet.
+- **B.** Setiap logam pasti memiliki sifat persis sama.
+- **C.** Magnet tidak menarik semua jenis bahan.
+- **D.** Magnet membuat plastik berubah menjadi air.
 
-**Kunci: C.** Sifat dua sampel sudah diberikan. Magnet mengambil bagian yang tertarik, bukan semua benda atau semua jenis logam secara umum.
+**Kunci: C.** Magnet dapat menarik bahan tertentu, misalnya besi. Tidak semua bahan atau logam berperilaku sama.
 
-## 46. Sedang
-
-Model ayakan menyatakan ukuran sama tertahan. Butir 4 dimasukkan ke Q berlubang 4. Keputusan sesuai aturan ialah .... 
-
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
+## 46. Sedang — ID 58932
 
 
 
-A. tertahan
-B. pasti larut
-C. melewati Q lalu berubah menjadi 3
-D. lolos karena angkanya sama
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-046.png)
 
-**Kunci: A.** Aturan model meminta butir lebih kecil, bukan sama besar. Karena empat sama dengan empat, hasil dicatat tertahan.
+ Tabel P,Q,R menunjukkan bahan bening atau buram. Kartu P dan Q sama-sama bening. Apakah itu membuktikan keduanya juga memiliki sifat lentur yang sama?
 
-## 47. Sedang
+- **A.** Tidak; pada gambar keduanya memiliki keterangan kelenturan berbeda.
+- **B.** Ya; bening selalu berarti lentur.
+- **C.** Ya; semua sifat sama karena satu ciri sama.
+- **D.** Tidak; bahan bening tidak pernah mempunyai kelenturan.
+
+**Kunci: A.** Bening dan lentur merupakan sifat berbeda. Keterangan P menyebut lentur, Q kaku, sehingga persamaan satu sifat tidak menentukan sifat lain.
+
+## 47. Sedang — ID 58934
 
 Air hasil menyaring campuran yang tidak diketahui menjadi lebih bening. Untuk menjaga kesimpulan tepat, catat ....
 
-A. semua zat terlarut pasti terambil
-B. penyaring telah membuktikan tidak ada kuman
-C. butir yang terlihat berkurang; keamanan minum belum dipastikan
-D. air pasti dapat diminum
+- **A.** semua zat terlarut pasti terambil
+- **B.** penyaring telah membuktikan tidak ada kuman
+- **C.** butir yang terlihat berkurang; keamanan minum belum dipastikan
+- **D.** air pasti dapat diminum
 
 **Kunci: C.** Penyaring sederhana dapat mengurangi butir tertentu. Zat terlarut atau hal lain yang tidak tampak belum otomatis hilang, sehingga bening tidak menjamin aman diminum.
 
-## 48. Sedang
+## 48. Sedang — ID 58936
 
-Guru menimbang bahan campuran: 4 gram pasir dan 3 gram garam. Jika semuanya dimasukkan dan tidak ada yang tercecer, massa campuran kering ialah ....
+Pada katalog bahan, satu contoh kertas mempunyai massa empat gram dan satu contoh kain tiga gram. Berapa massa total kedua contoh menurut catatan?
 
-A. 12 gram
-B. 7 gram
-C. 1 gram
-D. 4 gram
+- **A.** 1 gram
+- **B.** 7 gram
+- **C.** 4 gram
+- **D.** 12 gram
 
-**Kunci: B.** Massa kedua bahan dijumlahkan menjadi tujuh gram. Ini penjumlahan massa, bukan aturan bahwa setiap pencampuran mempunyai volume yang langsung dapat dijumlahkan.
+**Kunci: B.** Empat ditambah tiga menjadi tujuh gram. Massa total dua contoh berbeda adalah jumlah massanya.
 
-## 49. Sedang
+## 49. Sedang — ID 58938
 
-Kertas berlapis lilin menahan tetesan lebih baik daripada kertas yang sama sebelum dilapisi. Hal yang didukung ialah ....
+Buku memuat gambar kertas polos dan kertas bergambar. Apakah gambar tambahan selalu berarti bahan dasar kertas berubah?
 
-A. kertas berubah menjadi logam
-B. warna lilin pasti satu-satunya penyebab
-C. lapisan dapat mengubah cara permukaan berinteraksi dengan air
-D. semua kertas berlapis tidak mungkin bocor dalam keadaan apa pun
+- **A.** Ya; setiap warna baru mengubah kertas menjadi logam.
+- **B.** Ya; gambar menentukan bahan menjadi cair.
+- **C.** Tidak; tampilan dapat berbeda tanpa jenis bahan dasar berubah.
+- **D.** Tidak; semua kertas bergambar tidak memiliki bahan penyusun.
 
-**Kunci: C.** Perlakuan permukaan dapat mengubah sifat benda saat terkena air. Hasil satu uji tetap tidak menjamin semua jenis lapisan serta sambungan tidak dapat bocor.
+**Kunci: C.** Tampilan dan jenis bahan berbeda. Keterangan dasar keduanya masih kertas.
 
-## 50. Sedang
+## 50. Sedang — ID 58940
 
-Ada 6 kerikil dan 9 butir contoh kecil. Ayakan menahan semua kerikil dan meloloskan semua butir kecil. Banyak benda pada dua wadah hasil ialah ....
+Kumpulan kartu berisi enam ilustrasi batu dan sembilan ilustrasi benda kayu. Setelah dikelompokkan menurut bahan, berapa kartu tiap kelompok?
 
-A. 15 tertahan dan 9 lolos
-B. 9 tertahan dan 6 lolos
-C. 6 tertahan dan 15 lolos
-D. 6 tertahan dan 9 lolos
+- **A.** 9 batu dan 6 kayu.
+- **B.** 6 batu dan 15 kayu.
+- **C.** 15 batu dan 9 kayu.
+- **D.** 6 batu dan 9 kayu.
 
-**Kunci: D.** Setiap benda masuk salah satu kelompok hasil sesuai sifat ukuran. Enam ditambah sembilan tetap lima belas, tidak dihitung lagi pada kedua sisi.
+**Kunci: D.** Jumlah kartu masing-masing sesuai kategori yang disebut, enam dan sembilan. Total tetap lima belas.
 
-## 51. Sedang
+## 51. Sedang — ID 58942
 
-Untuk membandingkan kekuatan dua jembatan kertas, satu dibuat datar dan satu dilipat. Jenis kertasnya sama. Pertanyaan yang paling sesuai percobaan itu ialah ....
+Dua ilustrasi memperlihatkan kertas berbentuk persegi dan kertas berbentuk lingkaran. Jenis kertasnya sama. Informasi mana yang berbeda?
 
-A. bagaimana bentuk lipatan memengaruhi kekuatan pada rancangan tersebut
-B. apakah kedua kertas berasal dari hewan
-C. apakah warna meja mengubah air garam
-D. kertas jenis mana pasti paling kuat di dunia
+- **A.** Bentuk lembar kertas
+- **B.** Jenis bahan
+- **C.** Nama bahan kertas
+- **D.** Keadaan sebagai benda padat
 
-**Kunci: A.** Perbedaan yang dibuat ialah bentuk, bukan jenis kertas. Percobaan dapat menilai rancangan lipatan pada keadaan uji yang sama.
+**Kunci: A.** Persegi dan lingkaran merupakan bentuk berbeda. Keduanya masih contoh benda yang dibuat dari kertas.
 
-## 52. Sedang
+## 52. Sedang — ID 58944
 
-Sebuah penyaring hanya melewatkan butir kecil. Jika yang diinginkan justru bagian BESAR, hasil diambil dari ....
+Guru menyusun dua daftar kartu: “benda padat” dan “benda cair”. Gambar batu berada pada kelompok padat, gambar air pada kelompok cair. Apa dasar pengelompokan itu?
 
-A. cairan yang lolos saja
-B. bagian yang tertahan
-C. wadah semula yang sudah kosong
-D. udara di atas meja
+- **A.** Warna kartu
+- **B.** Keadaan wujud bahan
+- **C.** Jumlah huruf pada judul
+- **D.** Harga gambar
 
-**Kunci: B.** Target menentukan bagian mana yang disimpan. Yang tertahan bukan selalu sampah; dapat menjadi bahan yang justru ingin diperoleh.
+**Kunci: B.** Batu digambarkan padat, air cair. Pengelompokan berdasarkan wujud yang dinyatakan, bukan warna.
 
-## 53. Sedang
+## 53. Sedang — ID 58946
 
-Pasir pada penyaring masih basah. Menyebut hasil itu “pasir kering” ....
+Satu ilustrasi menunjukkan pasir basah, ilustrasi lain pasir kering. Apakah kata pasir cukup untuk membedakan kedua keadaan itu?
 
-A. berarti seluruh pasir sudah larut
-B. pasti benar karena pasir sudah terpisah dari sebagian air
-C. menunjukkan air berubah menjadi kerikil
-D. belum sesuai karena air masih menempel atau tertahan bersama pasir
+- **A.** Ya; nama pasir selalu berarti kering.
+- **B.** Ya; pasir basah pasti menjadi bahan baru.
+- **C.** Belum; pasir hanya dapat berada pada keadaan basah.
+- **D.** Belum; perlu menyebut pasir basah dan pasir kering.
 
-**Kunci: D.** Pemisahan dari aliran cairan belum sama dengan pengeringan. Keadaan hasil perlu ditulis sesuai pengamatan.
+**Kunci: D.** Nama bahan sama, keadaan berbeda. Keterangan harus menyebut ciri yang sedang dijelaskan.
 
-## 54. Sedang
+## 54. Sedang — ID 58948
 
-Dua sampel sama bahan dan bentuk; satu utuh dan satu memiliki celah pada sambungannya. Air masuk melalui celah. Perbaikan yang menyasar penyebab yang terlihat ialah ....
+Dua gambar tas dibuat dari kain yang sama, tetapi bentuk dan warna tas berbeda. Apa yang dapat dipastikan dari catatan itu?
 
-A. hanya mengganti nama benda
-B. memperbaiki sambungan dan menguji ulang
-C. menganggap bahan pasti menyerap karena isi basah
-D. mengganti angka hasil tanpa memperbaiki
+- **A.** Kedua tas pasti punya semua sifat identik.
+- **B.** Bahan dasarnya sama, bentuk dan warna berbeda.
+- **C.** Bentuk berbeda selalu berarti bahannya berbeda.
+- **D.** Warna menentukan semua kegunaan tas.
 
-**Kunci: B.** Letak masuk air terlihat pada sambungan. Memperbaiki bagian itu lalu menguji ulang lebih terarah daripada menyamakan semua kebocoran dengan penyerapan bahan.
+**Kunci: B.** Satu jenis bahan dapat digunakan pada benda dengan bentuk berbeda. Kesamaan bahan tidak otomatis menetapkan semua ciri benda.
 
-## 55. Sedang
+## 55. Sedang — ID 58950
 
-Pada percobaan guru, zat X larut dan pasir tidak. Setelah ditambah air cukup sampai seluruh X larut lalu disaring dengan alat yang sesuai, yang diharapkan tinggal pada penyaring ialah ....
+Pada buku tertulis “garam terlarut dalam air” dan “butir pasir berada dalam air”. Pernyataan yang paling tepat ialah ...
 
-A. pasir
-B. air murni saja
-C. semua bahan menjadi gas
-D. seluruh X terlarut
+- **A.** Garam digambarkan terlarut; pasir masih berupa bagian butiran dalam campuran.
+- **B.** Kedua bahan hilang sama sekali.
+- **C.** Pasir pasti berubah menjadi zat terlarut pada gambar.
+- **D.** Air garam tidak termasuk campuran.
 
-**Kunci: A.** Pemisahan memanfaatkan perbedaan kelarutan serta kemampuan penyaring menahan pasir. Zat yang larut tetap ikut cairan pada penyaring biasa yang dimaksud.
+**Kunci: A.** Zat terlarut tidak tampak sebagai butir yang terpisah. Pasir yang masih berbutir menunjukkan campuran dengan bagian tampak.
 
-## 56. Sedang
+## 56. Sedang — ID 58952
 
-Dua kelompok melaporkan “menyerap 5”, tetapi satu menghitung tetes kecil dan satu memakai takar besar. Perbandingan itu perlu memperjelas ....
+Dua catatan massa bertuliskan angka lima. Satu memakai gram, satu lagi tidak menyebut satuan. Apakah kedua angka langsung dapat dibandingkan?
 
-A. urutan huruf nama bahan
-B. warna tulisan saja
-C. satuan dan ukuran alat takar
-D. jumlah anak yang tersenyum
+- **A.** Ya; angka lima selalu menyatakan jenis ukuran sama.
+- **B.** Ya; satuan tidak pernah diperlukan.
+- **C.** Belum; satuannya perlu diketahui.
+- **D.** Tidak; kedua angka pasti berbeda.
 
-**Kunci: C.** Angka sama tidak selalu menyatakan jumlah air sama bila satuan berbeda. Alat serta satuan perlu sebanding.
+**Kunci: C.** Angka tanpa satuan belum menjelaskan besar yang diwakili. Keterangan satuan diperlukan untuk perbandingan.
 
-## 57. Sedang
+## 57. Sedang — ID 58954
 
-Campuran air dan pasir diaduk sampai keruh, lalu pasir mengendap saat didiamkan. Mengaduknya kembali dapat ....
+Gambar air dengan pasir tampak keruh pada panel P, dan panel lain memperlihatkan pasir sebagai butir pada dasar wadah. Apa yang dapat dipahami?
 
-A. menjadikan keruh sebagai bukti air murni
-B. menyebarkan butir pasir lagi tanpa membuktikan pasir larut
-C. mengubah seluruh pasir menjadi gula
-D. menghilangkan seluruh butir selamanya
+- **A.** Pasir pasti berubah menjadi gula.
+- **B.** Pasir dapat terlihat sebagai bagian campuran; kekeruhan sendiri bukan bukti bahwa pasir larut.
+- **C.** Setiap cairan keruh pasti air murni.
+- **D.** Butir pasir telah hilang seluruhnya.
 
-**Kunci: B.** Butir dapat tersebar dan membuat cairan keruh tanpa larut. Mengendapnya bagian itu membantu membedakan sebaran butir dari zat terlarut.
+**Kunci: B.** Bagian padat dapat terlihat di dalam campuran. Jangan menyamakan keadaan keruh dengan zat yang telah larut.
 
-## 58. Sedang
+## 58. Sedang — ID 58956
 
-Empat bahan dilabeli, lalu diuji dengan air. Satu label lepas dan tidak diketahui asalnya. Agar hasil tidak salah dikaitkan, pengamat perlu ....
+Tiga gambar bahan P,Q,R memiliki catatan sifat. Keterangan Q tidak mencantumkan nama bahan: hanya “bening”. Apakah dapat menetapkan jenis bahan Q dari satu sifat itu?
 
-A. menempelkan nama yang paling disukai
-B. menggabungkan semua hasil sebagai satu bahan
-C. menghapus hasil bahan lain yang jelas labelnya
-D. menelusuri identitas sampel itu sebelum memberi kesimpulan per bahan
+- **A.** Ya; semua bahan bening adalah kaca.
+- **B.** Ya; warna bening berarti pasti kain.
+- **C.** Belum; semua bahan bening selalu berjenis sama.
+- **D.** Belum; nama atau keterangan lain masih diperlukan.
 
-**Kunci: D.** Pengamatan yang benar dapat salah ditafsirkan jika identitas sampelnya tertukar. Bagian yang masih jelas tidak perlu dihapus, tetapi sampel tanpa asal perlu ditelusuri.
+**Kunci: D.** Bening adalah satu sifat, bukan identitas tunggal. Beberapa bahan mempunyai sifat yang sama.
 
-## 59. Sedang
+## 59. Sedang — ID 58958
 
 Satu sampel bening mudah ditekuk, sampel lain bening tetapi kaku. Kesimpulan yang sesuai ialah ....
 
-A. transparansi yang sama tidak menjamin kelenturan sama
-B. bahan bening pasti lentur
-C. kedua sampel tidak mungkin dibandingkan
-D. bahan kaku tidak dapat meneruskan cahaya
+- **A.** transparansi yang sama tidak menjamin kelenturan sama
+- **B.** bahan bening pasti lentur
+- **C.** kedua sampel tidak mungkin dibandingkan
+- **D.** bahan kaku tidak dapat meneruskan cahaya
 
 **Kunci: A.** Kemampuan meneruskan cahaya dan kelenturan merupakan sifat berbeda. Persamaan satu sifat tidak menghapus perbedaan sifat lainnya.
 
-## 60. Sedang
+## 60. Sedang — ID 58960
 
-Untuk memisahkan garam terlarut dari air, penyaring biasa tidak cukup. Berdasarkan demonstrasi guru, proses yang dapat meninggalkan garam ialah ....
+Buku menyatakan air dapat berubah menjadi uap dan garam dalam air garam tetap merupakan bahan terlarut. Apa yang tepat?
 
-A. menambah robekan pada penyaring
-B. membalik label air dan garam
-C. menguapkan air dengan penanganan yang sesuai
-D. mengganti warna corong
+- **A.** Keduanya berarti bahan tidak pernah ada lagi.
+- **B.** Air selalu berubah menjadi garam.
+- **C.** Kelarutan garam dan perubahan wujud air merupakan konsep berbeda.
+- **D.** Garam terlarut pasti merupakan udara.
 
-**Kunci: C.** Air dapat berkurang melalui penguapan sementara garam tertinggal. Perubahan warna alat atau label tidak memisahkan zat terlarut; pemanasan tidak dilakukan sendiri oleh anak.
+**Kunci: C.** Larut dan perubahan wujud tidak sama. Bahan terlarut tidak otomatis hilang; perubahan wujud membahas keadaan bahan.
 
-## 61. Sulit
+## 61. Sulit — ID 58962
 
-Campuran berisi butir 1, 3, dan 5 satuan. Mula-mula campuran masuk Q, lalu semua yang LOLOS Q dimasukkan P. Daftar hasil pada Q, pada P, dan yang lolos terakhir ialah .... 
 
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
 
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-061.png)
 
+ Tiga kartu P,Q,R menggambarkan benda berbahan kertas, plastik, atau kain, dengan tiap jenis tepat satu kali. Ikuti petunjuk pada kartu. Susunan bahan P,Q,R yang sesuai ialah ...
 
-A. Q menahan 5; P menahan 1; terakhir 3
-B. Q menahan 5; P menahan 3; terakhir 1
-C. Q menahan 1; P menahan 3; terakhir 5
-D. Q menahan 3; P menahan 5; terakhir 1
+- **A.** Plastik, kertas, kain
+- **B.** Kertas, plastik, kain
+- **C.** Kain, plastik, kertas
+- **D.** Kertas, kain, plastik
 
-**Kunci: B.** Q berlubang empat menahan lima dan melewatkan satu/tiga. P berlubang dua kemudian menahan tiga dan melewatkan satu. Aliran tahap kedua berasal dari bagian yang lolos tahap pertama, bukan semua campuran diulang tanpa memisahkan hasil.
+**Kunci: B.** Q adalah plastik. P tidak boleh kain dan plastik sudah digunakan, sehingga P kertas. R tersisa kain, sesuai keterangan bukan kertas.
 
-## 62. Sulit
+## 62. Sulit — ID 58964
 
-Tersedia butir ukuran 1, 3, 5, dan 7, serta ayakan P, Q, R. Semua ukuran ingin terkumpul pada kelompok sendiri; setiap ayakan hanya memberi dua kelompok, lolos dan tertahan. Banyak ayakan berbeda paling sedikit yang diperlukan ialah .... 
 
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
 
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-062.png)
 
+ Empat contoh bahan mempunyai keterangan berbeda mengenai bening atau buram dan lentur atau kaku. Setiap kartu harus dikelompokkan berdasarkan kedua sifat sekaligus. Berapa kelompok berbeda yang terbentuk?
 
-A. 2 ayakan
-B. 4 ayakan
-C. 3 ayakan
-D. 1 ayakan
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 1
 
-**Kunci: C.** P memisahkan satu dari ukuran lebih besar; Q memisahkan tiga dari lima/tujuh; R memisahkan lima dari tujuh. Tiga batas ukuran diperlukan untuk empat kelompok berurutan. Dengan hanya dua ukuran lubang, sedikitnya dua ukuran butir masih berada di antara batas yang sama sehingga tidak terpisah.
+**Kunci: C.** Keempat pasangan sifat pada tabel berbeda: bening-lentur, bening-kaku, buram-lentur, buram-kaku. Pengelompokan dua ciri menghasilkan empat kategori contoh.
 
-## 63. Sulit
+## 63. Sulit — ID 58966
 
-Dalam pemisahan pasir dan garam, seluruh pasir tertahan dan semua garam masuk cairan. Sesudah penanganan guru, hasil pasir masih basah 6 gram lalu menjadi 4 gram saat kering; garam kering dari cairan 3 gram. Tidak ada padatan hilang. Massa campuran KERING awal dan massa air yang semula menyertai pasir ialah ....
+Pada katalog, satu contoh batu bermassa empat gram dan satu contoh potongan kertas tiga gram. Kotak tempat keduanya bermassa dua gram. Berapa massa benda dalam kotak dan massa kotak beserta keduanya?
 
-A. 7 gram campuran kering awal dan 6 gram air pada pasir basah
-B. 6 gram campuran kering awal dan 3 gram air pada pasir basah
-C. 9 gram campuran kering awal dan 2 gram air pada pasir basah
-D. 7 gram campuran kering awal dan 2 gram air pada pasir basah
+- **A.** 9 gram dan 7 gram
+- **B.** 6 gram dan 8 gram
+- **C.** 7 gram dan 2 gram
+- **D.** 7 gram dan 9 gram
 
-**Kunci: D.** Dua padatan kering ialah empat pasir ditambah tiga garam, sehingga awalnya tujuh gram. Hasil pasir basah enam mencakup empat padatan dan dua air. Memasukkan massa basah sebagai padatan awal akan ikut menghitung air yang ditambahkan.
+**Kunci: D.** Benda di dalam kotak 4+3=7 gram. Kotak menambah dua gram, sehingga massa keseluruhan sembilan. Massa isi dan massa wadah harus dibedakan.
 
-## 64. Sulit
+## 64. Sulit — ID 58968
 
-Dua bantalan penyerap utuh mempunyai kapasitas 3 dan 5 takar. Ada dua tumpahan, masing-masing 4 takar. Dalam model ini satu bantalan hanya digunakan pada satu tumpahan dan tidak dipotong atau diperas. Tambahan kapasitas paling sedikit yang masih perlu ditempatkan ialah ....
+Kartu A menjelaskan suatu benda terbuat dari kayu dan berbentuk persegi. Kartu B menjelaskan kain dan menyerap air. Kartu C menjelaskan benda berbentuk segitiga, tetapi nama bahan belum diketahui. Jika tabel harus berisi bahan dan bentuk untuk setiap kartu, bagian mana masih kurang?
 
-A. 1 takar pada tumpahan yang memakai bantalan 3
-B. tidak ada karena 3+5 sama dengan 4+4
-C. 1 takar pada tumpahan yang memakai bantalan 5
-D. 2 takar pada kedua tumpahan masing-masing
+- **A.** B kurang bentuk; C kurang bahan.
+- **B.** A kurang bentuk; B kurang bahan.
+- **C.** B dan C sama-sama kurang bahan.
+- **D.** Ketiganya sudah lengkap.
 
-**Kunci: A.** Bantalan lima cukup untuk satu tumpahan empat, tetapi kelebihan kapasitas satu tidak dapat dipindah karena bantalan utuh hanya dipakai pada satu tempat. Bantalan tiga kurang satu untuk tumpahan lainnya. Jadi satu tambahan di tempat itu cukup dan diperlukan.
+**Kunci: A.** A sudah punya dua keterangan. B menyebut bahan dan sifat, belum bentuk. C mencatat bentuk tetapi belum bahan. Sifat menyerap bukan nama bentuk.
 
-## 65. Sulit
+## 65. Sulit — ID 58970
 
-Kain P saat kering 3 gram dan sesudah uji air 7 gram. Q saat kering 6 gram dan sesudah uji 9 gram. Tidak ada bahan kain lepas, dan tambahan massa hanya air yang tertahan. Perbandingan air yang diserap ialah ....
+Kartu P memiliki tiga gambar benda dari kayu dan tujuh gambar keseluruhan. Kartu Q memiliki enam gambar keseluruhan yang di antaranya tiga benda kayu. Bagaimana jumlah gambar yang bukan kayu pada P dan Q?
 
-A. P dan Q sama karena keduanya basah
-B. Q lebih banyak 2 gram karena 9 lebih besar daripada 7
-C. Q lebih banyak 3 gram karena massa keringnya lebih besar
-D. P lebih banyak 1 gram meskipun massa basah Q lebih besar
+- **A.** P tujuh, Q enam; P lebih banyak satu.
+- **B.** P tiga, Q tiga; sama.
+- **C.** P empat, Q enam; Q lebih banyak dua.
+- **D.** P empat, Q tiga; P lebih banyak satu.
 
-**Kunci: D.** Air pada P menambah massa 7−3=4 gram, pada Q 9−6=3 gram. P menyerap satu gram lebih banyak. Massa basah total mencakup kain awal, sehingga bukan langsung ukuran banyak air yang diserap.
+**Kunci: D.** Kurangi jumlah kayu dari total. P: 7−3=4; Q: 6−3=3. P memiliki satu gambar bukan kayu lebih banyak.
 
-## 66. Sulit
+## 66. Sulit — ID 58972
 
-Sepuluh takar air diteteskan pada sampel. Enam mengalir ke wadah bawah dan dua tetap berupa tetesan di permukaan. Tidak ada air menguap atau tercecer; sisanya masuk ke dalam bahan. Banyak yang terserap dan alasan menghitungnya ialah ....
+Buku mencantumkan tiga keadaan: P air menempel pada permukaan suatu benda, Q air digambarkan masuk dan tertahan dalam bahan, R butir gula tidak tampak ketika telah larut dalam air. Pasangan istilah yang tepat untuk P,Q,R adalah ...
 
-A. 6 takar; air yang mengalir adalah air terserap
-B. 2 takar; air di wadah bawah dan di permukaan bukan bagian yang masuk bahan
-C. 4 takar; semua yang tidak di wadah bawah pasti terserap
-D. 8 takar; semua yang pernah menyentuh sampel terserap
+- **A.** Penyerapan, pelarutan, basah di permukaan.
+- **B.** Basah di permukaan, penyerapan, pelarutan.
+- **C.** Pelarutan, penyerapan, pencairan.
+- **D.** Penyerapan, basah di permukaan, pembekuan.
 
-**Kunci: B.** Dari sepuluh, enam sudah diketahui mengalir dan dua masih di permukaan. Sisa 10−6−2=2 masuk bahan. Menganggap seluruh air yang tidak mengalir sebagai terserap mengabaikan tetesan yang tetap berada di luar bahan.
+**Kunci: B.** Permukaan basah belum menunjukkan penyerapan. Q menerangkan air yang tertahan dalam bahan. R menerangkan zat terlarut, bukan bertambah basah pada permukaan.
 
-## 67. Sulit
+## 67. Sulit — ID 58974
 
-Campuran kering terdiri dari pasir, garam, dan klip besi. Pada contoh ini magnet hanya menarik klip; air melarutkan seluruh garam tetapi tidak pasir. Urutan untuk mengumpulkan tiga bahan terpisah tanpa meninggalkan pasir bercampur garam ialah ....
+Tiga contoh buku: kartu X menunjukkan benda dari kayu, logam, dan plastik; Y menunjukkan larutan gula; Z menunjukkan pasir yang tampak di dalam air. Mana yang tepat untuk menjelaskan tiga konsep “benda dari bahan berbeda”, “campuran seragam”, dan “campuran dengan bagian tampak”?
 
-A. larutkan garam, saring, guru menguapkan cairan garam, lalu cari klip hanya pada cairan yang sudah lewat penyaring
-B. ambil klip dengan magnet, larutkan garam, saring, lalu ambil garam dari padatan yang tertahan dan pasir dari cairan
-C. ambil klip dengan magnet, larutkan garam, saring pasir, lalu guru menguapkan air dari cairan hasil saring
-D. ambil klip dengan magnet, larutkan garam, lalu guru menguapkan seluruh campuran pasir dan larutan tanpa memisahkan pasir
+- **A.** Y, X, Z
+- **B.** Z, Y, X
+- **C.** X, Y, Z
+- **D.** X, Z, Y
 
-**Kunci: C.** Magnet mengambil klip lebih dulu. Air memisahkan sifat garam yang larut dari pasir yang tidak; penyaring menahan pasir, dan penguapan cairannya dapat meninggalkan garam. Menguapkan sebelum memisahkan pasir mengembalikan keduanya sebagai padatan bercampur. Pemanasan ditangani guru.
+**Kunci: C.** X memuat beberapa bahan benda. Larutan Y tampak merata, sedangkan pasir Z masih terlihat sebagai butir. Ketiga konsep berbeda.
 
-## 68. Sulit
+## 68. Sulit — ID 58976
 
-Tiga sampel mempunyai sifat berikut: P menyerap dan lentur, Q tidak menyerap tetapi lentur, R tidak menyerap dan kaku. Pada sampel tanpa label, uji pertama menunjukkan tidak menyerap. Agar membedakan dua kemungkinan yang masih tersisa, rencana uji dan penafsiran berikut yang menyelesaikan identitas ialah ....
+Tiga kartu P,Q,R mempunyai deskripsi: P bening dan lentur, Q bening dan kaku, R buram dan kaku. Kartu yang labelnya lepas mempunyai keterangan bening dan kaku. Kartu mana yang cocok?
 
-A. menguji kelenturan; lentur dinyatakan R dan kaku dinyatakan Q
-B. mengulang penyerapan pada keadaan sama untuk membedakan Q dari R
-C. kelenturan; lentur cocok Q dan kaku cocok R
-D. mengukur panjang untuk memilih Q atau R
+- **A.** P
+- **B.** R
+- **C.** Q
+- **D.** Tidak satu pun
 
-**Kunci: C.** Tidak menyerap menyingkirkan P tetapi belum membedakan Q/R. Kelenturan berbeda pada kedua kandidat itu, sehingga uji kedua dapat menyelesaikan identitas menurut daftar sifat contoh. Mengulang sifat yang sama pada keadaan sama belum membedakan keduanya.
+**Kunci: C.** Kartu yang cocok harus memenuhi kedua ciri. P bening tetapi lentur, R kaku tetapi buram. Hanya Q bening dan kaku.
 
-## 69. Sulit
+## 69. Sulit — ID 58978
 
-Kertas berlapis diuji dua kali: utuh menahan air, lalu setelah diberi satu robekan air lewat robekan. Kertas tanpa lapisan pada uji utuh menyerap air. Kesimpulan yang menjelaskan ketiga hasil ialah ....
+Dua sampul buku diberi keterangan A berbahan kertas, berbentuk persegi; B berbahan kertas, berbentuk lingkaran. Sampul C berbahan plastik, berbentuk persegi. Dua pernyataan: P “A dan B satu jenis bahan”; Q “A dan C satu bentuk”. Mana yang didukung?
 
-A. air yang lewat robekan membuktikan seluruh bahan telah larut
-B. lapisan membantu pada sampel utuh, tetapi kerusakan benda tetap dapat menjadi jalan air
-C. lapisan tidak berpengaruh karena sampel robek bocor
-D. semua kertas berlapis pasti menyerap air sama dengan kertas tanpa lapisan
+- **A.** P saja
+- **B.** P dan Q
+- **C.** Q saja
+- **D.** Tidak satu pun
 
-**Kunci: B.** Perbandingan sampel utuh menunjukkan pengaruh lapisan pada keadaan uji. Kebocoran setelah robek menunjukkan sifat benda juga dipengaruhi keutuhan. Kedua pengaruh dapat benar bersama; bocor pada satu celah tidak sama dengan air terserap merata atau bahan larut.
+**Kunci: B.** A/B sama-sama kertas. A/C sama-sama persegi. Kesamaan satu sifat atau bentuk tidak berarti seluruh ciri sama.
 
-## 70. Sulit
+## 70. Sulit — ID 58980
 
-Pada demonstrasi ini, air yang disediakan mampu melarutkan paling banyak 5 gram garam. Guru memasukkan 8 gram dan mengaduk hingga batas itu tercapai. Penyaring menahan garam yang belum larut dan meloloskan larutannya. Setelah cairan hasil saring diuapkan guru tanpa kehilangan garam, dua hasil padatan ialah ....
+Tiga catatan: P menyebut suatu larutan bening berisi air dan gula, Q menyebut cairan bening tetapi isi belum diketahui, R menyebut air dan pasir yang tampak berbutir. Pernyataan yang tepat ialah ...
 
-A. 5 gram tertahan dan 3 gram dari cairan
-B. 8 gram tertahan dan 0 gram dari cairan
-C. 0 gram tertahan dan 8 gram dari cairan
-D. 3 gram tertahan dan 5 gram dari cairan
+- **A.** P dan Q pasti air murni karena bening.
+- **B.** Hanya R bisa dianggap campuran.
+- **C.** Q pasti larutan gula karena bening.
+- **D.** P dan R diketahui campuran; Q belum dapat ditentukan hanya dari tampilannya.
 
-**Kunci: D.** Hanya lima dari delapan gram larut, sehingga tiga masih padat dan tertahan. Lima yang larut ikut cairan dan dapat diperoleh lagi setelah air diuapkan. Mengetahui bahwa garam dapat larut tidak berarti jumlah berapa pun pasti larut dalam air yang terbatas.
+**Kunci: D.** P dan R memiliki dua bahan yang disebut. P tampak merata, R tidak. Kebeningan Q belum menjelaskan bahan penyusunnya.
 
-## 71. Sulit
+## 71. Sulit — ID 58982
 
-Untuk mengambil tumpahan 10 takar, tersedia bantalan X berkapasitas 4 takar dan Y 6 takar. Harga X 2 keping, Y 4 keping; boleh membeli lebih dari satu dan semua kapasitas boleh digabung. Biaya paling sedikit ialah ....
+Buku bahan perlu contoh mengenai bening, lentur, dan menyerap. Kartu X membahas bening dan lentur; Y lentur dan menyerap; Z menyerap. Semua kartu contoh terpisah. Jika memilih dua kartu, pasangan mana memenuhi tiga topik?
 
-A. 4 keping, dengan dua X
-B. 8 keping sebagai minimum, dengan dua Y
-C. 4 keping, dengan satu Y
-D. 6 keping, dengan tiga X atau satu X dan satu Y
+- **A.** Y dan Z saja
+- **B.** X saja
+- **C.** Y saja
+- **D.** X dan Y atau X dan Z
 
-**Kunci: D.** Biaya empat hanya memberi satu Y berkapasitas enam atau dua X berkapasitas delapan, belum cukup. Biaya enam dapat memberi tiga X berkapasitas dua belas atau X+Y tepat sepuluh. Keduanya mencapai minimum; dua Y cukup tetapi lebih mahal.
+**Kunci: D.** X memberi bening dan lentur. Y atau Z memberi penyerapan. Y+Z tidak memuat bening, sehingga dua pasangan yang memenuhi.
 
-## 72. Sulit
+## 72. Sulit — ID 58984
 
-Empat sampel diuji. P air masuk bahan; Q air menggelinding tanpa masuk; R air lewat celah tetapi tidak masuk bahan; S air tetap di permukaan. Pernyataan yang membedakan penyerapan dari kebocoran ialah ....
+Empat catatan gambar bahan: P air pada permukaan saja; Q air dinyatakan masuk dan tertahan dalam bahan; R diberi label bening, tanpa informasi air; S diberi label kaku. Catatan yang secara langsung menjelaskan penyerapan adalah ...
 
-A. P menyerap; lewatnya air pada R belum membuktikan R menyerap
-B. Q menyerap karena air bergerak ke pinggir
-C. P dan R pasti menyerap karena air berpindah
-D. S menyerap karena permukaannya terlihat basah
+- **A.** Q saja
+- **B.** P dan Q
+- **C.** R saja
+- **D.** Q dan S
 
-**Kunci: A.** Air yang masuk dan tertahan dalam bahan merupakan penyerapan. Pada R air melalui celah, sehingga gerak ke bawah tidak otomatis menunjukkan penyerapan bahan. Air menggelinding atau tetap di permukaan juga tidak cukup untuk membuktikannya.
+**Kunci: A.** Q menyebut air di dalam bahan dan tertahan. P hanya basah di permukaan, sementara R/S belum membahas penyerapan.
 
-## 73. Sulit
+## 73. Sulit — ID 58986
 
-Dalam campuran ada empat butir 1 satuan, tiga butir 3, dan dua butir 5. Semuanya masuk Q, lalu yang lolos Q masuk P. Banyak butir yang tertahan pada Q, tertahan P, dan lolos terakhir ialah .... 
 
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
 
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-073.png)
 
+ Kartu bahan bertuliskan kayu, kain, atau plastik. Berapa jumlah kartu kayu, kain, serta plastik berturut-turut?
 
-A. 3, 2, dan 4
-B. 4, 3, dan 2
-C. 2, 4, dan 3
-D. 2, 3, dan 4
+- **A.** 2,3,4
+- **B.** 3,4,2
+- **C.** 4,2,3
+- **D.** 4,3,2
 
-**Kunci: D.** Q berlubang empat menahan dua butir ukuran lima. Tujuh butir lain lolos ke P; P menahan tiga ukuran tiga dan melewatkan empat ukuran satu. Jumlah hasil 2+3+4=9 sama dengan jumlah awal.
+**Kunci: D.** Pada tabel, kayu berjumlah empat, kain tiga, plastik dua. Total sembilan kartu; kelompok didasarkan nama bahan.
 
-## 74. Sulit
+## 74. Sulit — ID 58988
 
-Campuran butir 1, 3, 5 lebih dulu masuk P. Butir 1 lolos, sedangkan 3 dan 5 tertahan bersama. Rencana dengan Q yang menghasilkan TIGA kelompok ukuran terpisah ialah .... 
 
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
 
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-074.png)
 
+ Sebuah tabel memiliki tiga kelompok bahan: kayu, kain, plastik. Perhatikan pengelompokan yang tercatat pada tabel. Perubahan yang membetulkan seluruh tabel ialah ...
 
-A. masukkan yang tertahan P ke Q; beri label hasil lolos Q ukuran 5 dan tertahan Q ukuran 3
-B. masukkan yang tertahan P ke Q; gabungkan hasil lolos Q dengan butir yang lolos P
-C. masukkan yang lolos P ke Q; simpan semua yang tertahan P sebagai satu kelompok
-D. simpan butir yang lolos P; masukkan yang tertahan P ke Q, lalu pisahkan hasil lolos dan tertahan Q
+- **A.** Tukar kartu kain lap dengan penggaris kayu.
+- **B.** Tukar kartu kain lap dan lembar plastik.
+- **C.** Ganti nama semua bahan menjadi kayu.
+- **D.** Tukar posisi kartu penggaris kayu dan lembar plastik.
 
-**Kunci: D.** Butir satu sudah terpisah pada bagian lolos P. Yang perlu diproses ialah campuran tiga/lima pada bagian tertahan P. Q melewatkan tiga dan menahan lima; kedua hasil itu disimpan terpisah. Menggabungkan tiga dengan satu akan menghilangkan pemisahan yang sudah dicapai.
+**Kunci: D.** Kain lap sudah cocok dengan kelompok kain. Penggaris kayu dan lembar plastik tertukar, sehingga pertukaran keduanya memperbaiki dua kesalahan.
 
-## 75. Sulit
+## 75. Sulit — ID 58990
 
-Tiga wadah masing-masing berisi satu bahan: garam, pasir, atau klip besi. Semua label SALAH: P berlabel GARAM, Q PASIR, R BESI. Pada uji ini hanya klip besi tertarik magnet; isi P ternyata tertarik. Susunan isi sebenarnya ialah ....
+Tiga kartu P,Q,R menggambarkan bahan kayu, kain, plastik, masing-masing jenis tepat satu kali. Label pertama berturut-turut KAYU, KAIN, PLASTIK, dan ketiganya salah. Guru memastikan P sebenarnya plastik. Susunan yang benar ialah ...
 
-A. P pasir, Q garam, R besi
-B. P besi, Q garam, R pasir
-C. P garam, Q besi, R pasir
-D. P besi, Q pasir, R garam
+- **A.** P kain, Q kayu, R plastik.
+- **B.** P plastik, Q kayu, R kain.
+- **C.** P plastik, Q kain, R kayu.
+- **D.** P kayu, Q plastik, R kain.
 
-**Kunci: B.** Hasil magnet memastikan P berisi besi. Dua bahan lain garam/pasir. Karena label Q PASIR harus salah, Q berisi garam, sehingga R berisi pasir. Ketiga label salah dan hasil magnet sama-sama dipakai, bukan hanya satu petunjuk.
+**Kunci: B.** P sudah plastik. Q tidak boleh kain, sehingga Q kayu. R tersisa kain. Semua label awal memang salah.
 
-## 76. Sulit
+## 76. Sulit — ID 58992
 
-Sebuah campuran sembilan butir diproses lewat Q lalu P. Pada Q tertahan dua, yang lolos terakhir dari P empat. Tidak ada butir hilang, dan ukurannya hanya 1, 3, 5. Banyak butir ukuran 3 ialah .... 
 
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
 
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-076.png)
 
+ Total sembilan gambar bahan terdiri dari tiga kategori tanpa pengulangan. Tabel mencatat dua jumlah kategori; satu belum diisi. Berapa kartu kain?
 
-A. 3
-B. 2
-C. 4
-D. 7
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 7
 
-**Kunci: A.** Dua yang ditahan Q berukuran lima dan empat yang melewati P berukuran satu. Sisanya 9−2−4=3 berukuran tiga, ditahan pada P. Hasil dua bagian menentukan bagian tengah tanpa perlu menghitungnya langsung.
+**Kunci: A.** Tiga kayu dan empat plastik berjumlah tujuh. Dari sembilan, dua kartu sisanya kain.
 
-## 77. Sulit
+## 77. Sulit — ID 58994
 
-Butir ukuran 2 dan 3 masih bercampur. Alat baru memakai lubang berukuran bilangan utuh; hanya butir yang LEBIH KECIL dapat lolos. Ukuran lubang yang dapat melewatkan 2 tetapi menahan 3 ialah ....
+Dua bahan pada ilustrasi disebut P benda padat dan Q benda cair. Keterangan R belum ada, tetapi gambarnya memiliki bentuk wadah persegi. Apakah bentuk wadah menentukan wujud isi R?
 
-A. 3 satuan
-B. 4 satuan
-C. 2 satuan
-D. 1 satuan
+- **A.** Tidak; bentuk wadah tidak menentukan wujud isi yang belum dijelaskan.
+- **B.** Ya; semua wadah persegi berisi benda padat.
+- **C.** Ya; bentuk wadah membuktikan R cair.
+- **D.** Tidak; R pasti tidak berisi bahan.
 
-**Kunci: A.** Lubang harus lebih besar daripada dua agar butir dua lolos, tetapi paling besar tiga agar butir tiga tidak lebih kecil darinya. Dari pilihan bilangan utuh itu, hanya tiga memenuhi kedua batas. Lubang empat melewatkan keduanya.
+**Kunci: A.** Wujud isi harus diketahui dari keterangan bahan, bukan bentuk wadah. Benda padat dan cair dapat berada dalam wadah berbeda.
 
-## 78. Sulit
+## 78. Sulit — ID 58996
 
-Dua kain diberi 8 takar air dengan cara sama. Pada P ada 3 takar mengalir keluar dan 1 di permukaan; pada Q ada 2 mengalir dan 3 di permukaan. Tidak ada kehilangan lain. Bahan yang lebih banyak menyerap dan selisihnya ialah ....
+Delapan kartu contoh bahan ditinjau. Empat berlabel lentur, tiga berlabel bening, dua memiliki kedua label itu. Berapa kartu memuat setidaknya salah satu label?
 
-A. keduanya sama karena sama-sama diberi 8
-B. P, lebih banyak 2 takar
-C. Q, lebih banyak 1 takar
-D. P, lebih banyak 1 takar
+- **A.** 7
+- **B.** 2
+- **C.** 8
+- **D.** 5
 
-**Kunci: D.** Yang masuk bahan P ialah 8−3−1=4, Q ialah 8−2−3=3. P menyerap satu lebih banyak. Memeriksa aliran keluar saja dapat memberi urutan berbeda karena air yang masih di permukaan juga harus dikurangi.
+**Kunci: D.** Gabungan 4+3−2=5. Dua kartu dengan kedua label tidak boleh dihitung dua kali.
 
-## 79. Sulit
+## 79. Sulit — ID 58998
 
-Sampel P mula-mula kering 2 gram, lalu diberi lapisan kering 1 gram sebelum uji air. Massa akhir sesudah menyerap air 7 gram. Q tanpa lapisan keringnya 4 gram dan akhir sesudah uji 8 gram. Lapisan tidak lepas; satu-satunya tambahan selama uji adalah air. Banyak air yang diserap ialah ....
+Kartu P berbahan kertas, bening tidak disebut, lentur disebut. Kartu Q berbahan plastik, bening disebut, lentur disebut. Kartu R berbahan plastik, bening disebut, lentur belum diketahui. Mana yang pasti memenuhi bening dan lentur?
 
-A. P dan Q sama-sama 4 gram
-B. P 5 gram dan Q 4 gram
-C. P 4 gram dan Q 8 gram
-D. P 3 gram dan Q 4 gram
+- **A.** Q saja
+- **B.** P dan Q
+- **C.** Q dan R
+- **D.** P dan R
 
-**Kunci: A.** Massa kering P saat mulai uji sudah 2+1=3 gram, sehingga airnya 7−3=4. Q menyerap 8−4=4. Menggunakan dua gram untuk P mengabaikan lapisan yang ditambahkan sebelum air; menghitung lapisan dua kali juga keliru.
+**Kunci: A.** Q mempunyai kedua keterangan. P belum memiliki keterangan bening, R belum memiliki keterangan lentur. Ketidaklengkapan bukan bukti kedua ciri terpenuhi.
 
-## 80. Sulit
+## 80. Sulit — ID 59000
 
-Empat percobaan memakai jenis kertas sama: P utuh tanpa lapisan, Q utuh berlapis, R robek tanpa lapisan, S robek berlapis. Ukuran, air, dan waktu sama. Dua pasangan yang masing-masing menguji pengaruh lapisan tanpa mengubah keadaan robekan ialah ....
+Empat kartu P,Q,R,S: P kertas persegi, Q kertas lingkaran, R kain persegi, S kain lingkaran. Pasangan mana masing-masing mempunyai jenis bahan sama tetapi bentuk berbeda?
 
-A. P–S dan Q–R
-B. P–R dan Q–S
-C. P–Q dan P–R
-D. P–Q dan R–S
+- **A.** P-R dan Q-S
+- **B.** P-S dan Q-R
+- **C.** P-Q dan P-R
+- **D.** P-Q dan R-S
 
-**Kunci: D.** P/Q sama-sama utuh tetapi berbeda lapisan. R/S sama-sama robek tetapi berbeda lapisan. P/R atau Q/S menguji keadaan robekan; pasangan silang P/S dan Q/R mencampurkan dua perbedaan sekaligus.
+**Kunci: D.** P dan Q sama-sama kertas dengan bentuk berbeda, R dan S kain dengan bentuk berbeda. Pasangan silang dapat memiliki bentuk sama tetapi bahan berbeda.
 
-## 81. Sulit
+## 81. Sulit — ID 59002
 
-Pada demonstrasi pertama, es dalam wadah tanpa tambahan air menjadi cair setelah menerima panas. Pada kedua, gula diaduk dalam air tanpa pemanasan hingga butir tidak terlihat; setelah air diuapkan guru, gula tertinggal. Penjelasan yang cocok untuk keduanya ialah ....
+Buku menjelaskan es menjadi air cair dan gula yang telah larut dalam air. Meskipun keduanya membuat bentuk padat awal tidak tampak, prosesnya berbeda. Penjelasan tepat ialah ...
 
-A. gula berubah seluruhnya menjadi air sehingga tak dapat tertinggal
-B. keduanya mencair karena butir padat tidak terlihat
-C. es mencair, sedangkan gula larut dan tetap ada dalam campuran
-D. es larut dalam air tambahan, gula mencair karena diaduk
+- **A.** Es dan gula keduanya selalu larut dalam air yang ditambahkan.
+- **B.** Gula berubah menjadi air cair tanpa zat lain.
+- **C.** Es mengalami perubahan wujud; gula menjadi zat terlarut dalam campuran.
+- **D.** Es dan gula pasti menghilang menjadi udara.
 
-**Kunci: C.** Es berubah keadaan padat menjadi cair. Pada gula ada air sebagai pelarut, dan sisa setelah penguapan menunjukkan gula tidak hilang menjadi air. Dua proses tidak disamakan hanya karena bentuk padat awal tidak tampak lagi.
+**Kunci: C.** Mencair berarti padat berubah menjadi cair. Larut berarti zat bercampur merata dalam suatu pelarut; zat terlarut tidak hilang.
 
-## 82. Sulit
+## 82. Sulit — ID 59004
 
-Untuk penutup kotak model, dibutuhkan bahan yang tidak mudah ditembus air dan tetap memungkinkan melihat isi. P kedap air tetapi buram; Q bening tetapi air menembus; R bening dan kedap air tetapi mudah sobek bila ditarik keras. Kotak tidak memerlukan penutup ditarik keras, dan semua sampel utuh. Pilihan sesuai kebutuhan yang DINYATAKAN ialah ....
+Benda P diberi label bening tetapi kaku, Q buram dan lentur, R bening dan lentur. Buku perlu dua contoh yang sama-sama bening tetapi menunjukkan kelenturan berbeda. Pasangan yang memenuhi ialah ...
 
-A. tidak ada karena semua penutup harus dipakai dengan tarikan keras
-B. P; kedap air selalu cukup walau isi perlu terlihat
-C. Q; bening selalu cukup walau air tidak boleh masuk
-D. R; sifat mudah sobek tidak otomatis menggugurkan fungsi yang tidak memerlukan tarikan keras
+- **A.** P dan Q
+- **B.** Q dan R
+- **C.** R saja
+- **D.** P dan R
 
-**Kunci: D.** R memenuhi dua kebutuhan yang diminta pada keadaan utuh tanpa tarikan keras. Kekurangan pada uji lain tetap dicatat, tetapi tidak menambah syarat yang tidak diperlukan tugas. P dan Q masing-masing kehilangan satu sifat yang secara jelas diperlukan.
+**Kunci: D.** P/R sama-sama bening. P kaku dan R lentur, sehingga menunjukkan dua sifat yang dapat berbeda pada bahan bening.
 
-## 83. Sulit
+## 83. Sulit — ID 59006
 
-Dalam demonstrasi, 4 gram garam dicampurkan dengan 6 gram air. Guru menguapkan tepat 3 gram air; tidak ada garam tercecer atau ikut keluar. Keadaan sisa dan massanya ialah ....
+Kartu massa A: kertas 4 gram, kain 6 gram. Kartu B memuat gambar kertas yang sama serta contoh kain 3 gram. Berapa massa total contoh pada A dan B berturut-turut?
 
-A. 7 gram campuran, masih mengandung 3 gram air
-B. 4 gram garam kering saja
-C. 3 gram air murni saja
-D. 10 gram campuran karena air tidak dapat berkurang
+- **A.** 10 gram dan 7 gram
+- **B.** 10 gram dan 3 gram
+- **C.** 7 gram dan 10 gram
+- **D.** 4 gram dan 6 gram
 
-**Kunci: A.** Mula-mula massa sepuluh gram. Tiga gram air keluar, tersisa tujuh: empat garam dan tiga air. Belum seluruh air hilang, sehingga sisa belum boleh disebut garam kering.
+**Kunci: A.** Pada A, 4+6=10. Pada B, 4+3=7. Kertas sama pada dua kartu; massa kain pada catatan berbeda.
 
-## 84. Sulit
+## 84. Sulit — ID 59008
 
-Hasil yang tertahan pada penyaring ditimbang setelah massa penyaring kosong dikurangi. Hasil basah 5 gram; sesudah dikeringkan guru menjadi 3 gram. Tidak ada padatan tercecer. Massa padatan dan air yang semula menyertainya ialah ....
+Catatan katalog menyebut kotak kosong 2 gram. Kotak bersama satu contoh benda berisi 5 gram menurut catatan total. Contoh lain bermassa 4 gram pada catatan terpisah. Berapa massa isi kotak dan selisihnya dari contoh lain?
 
-A. 3 gram padatan dan 5 gram air
-B. 2 gram padatan dan 3 gram air
-C. 3 gram padatan dan 2 gram air
-D. 5 gram padatan dan 2 gram air
+- **A.** 5 gram; satu gram lebih berat.
+- **B.** 2 gram; dua gram lebih ringan.
+- **C.** 3 gram; satu gram lebih ringan.
+- **D.** 7 gram; tiga gram lebih berat.
 
-**Kunci: C.** Pengeringan menghilangkan dua gram air dari lima gram hasil basah. Tiga gram tersisa merupakan padatan. Massa penyaring sudah dikurangi sehingga tidak perlu ditambahkan atau dikurangi lagi.
+**Kunci: C.** Massa isi =5−2=3 gram. Contoh lain empat gram, sehingga isi satu gram lebih ringan.
 
-## 85. Sulit
+## 85. Sulit — ID 59010
 
-Penutup kotak model harus bening, menahan tetesan, dan kuat pada penyangganya. Lembar A bening dan tidak ditembus air, tetapi tidak kuat menyangga dirinya tanpa rangka. B kuat tetapi buram; tersedia sebagai lembar penuh atau rangka berlubang tengah. Rangka B yang disiapkan guru dapat menopang A tanpa merobeknya. Susunan yang memenuhi ketiga tujuan ialah ....
+Papan bahan memiliki tiga topik: jenis bahan, wujud, dan kemampuan meneruskan cahaya. Kartu A memuat jenis bahan dan wujud; B memuat wujud dan kemampuan meneruskan cahaya; C hanya jenis bahan. Pasangan yang mencakup semua topik ialah ...
 
-A. lembar A tanpa rangka
-B. lembar B penuh sebagai penutup dengan A ditempel di atasnya
-C. rangka B berlubang tengah tanpa lembar penutup
-D. lembar A utuh menutup bagian tengah rangka B
+- **A.** A dan C saja
+- **B.** A saja
+- **C.** B saja
+- **D.** A dan B atau B dan C
 
-**Kunci: D.** Lembar A menjaga pandangan serta menghalangi tetesan, sedangkan rangka B menopangnya. B penuh menghalangi pandangan; A sendiri tidak memenuhi kekuatan penyangga; rangka tanpa lembar membiarkan bagian tengah terbuka. Gabungan perlu ditempatkan sesuai fungsi masing-masing bagian.
+**Kunci: D.** B memuat wujud serta cahaya. A atau C menambahkan jenis bahan. A+C tidak memberi informasi kemampuan meneruskan cahaya.
 
-## 86. Sulit
+## 86. Sulit — ID 59012
 
-Jumlah awal 12 butir dan 5 yang tertahan pada ayakan pertama sudah diverifikasi. Sisanya masuk ayakan kedua tanpa tambahan. Dua catatan tahap kedua berbunyi “2 tertahan” dan “9 lolos”; tepat SATU dari dua catatan itu salah. Koreksi yang membuat aliran jumlah sesuai ialah ....
+Awalnya ada dua belas kartu bahan; lima bergambar kayu dan sisanya kain/plastik. Catatan kelompok kedua menyebut dua kartu kain dan sembilan plastik. Diketahui tepat satu dari kedua angka terakhir salah. Koreksi yang benar adalah ...
 
-A. ubah 9 lolos menjadi 7 lolos
-B. ubah 9 lolos menjadi 5 lolos
-C. ubah 2 tertahan menjadi 4 tertahan
-D. ubah jumlah awal 12 menjadi 16
+- **A.** Kartu plastik seharusnya tujuh.
+- **B.** Kartu plastik seharusnya lima, bukan sembilan.
+- **C.** Kartu kain seharusnya empat.
+- **D.** Jumlah awal seharusnya enam belas.
 
-**Kunci: B.** Yang masuk tahap kedua hanya 12−5=7. Sembilan tidak mungkin lolos dari tujuh, sehingga catatan sembilanlah yang salah. Karena tepat satu dari dua catatan tahap kedua salah, dua tertahan tetap benar dan yang lolos 7−2=5. Fakta awal yang sudah diperiksa tidak diubah.
+**Kunci: B.** Setelah lima kartu kayu, tersisa tujuh. Sembilan plastik mustahil melebihi tujuh, maka catatan itu salah. Dua kain benar, plastik 7−2=5.
 
-## 87. Sulit
+## 87. Sulit — ID 59014
 
-Pada contoh, klip besi dapat diambil magnet; pasir tidak larut; garam larut dalam air dan ikut lewat penyaring biasa. Targetnya tiga hasil terpisah. Dua rencana memakai magnet pada waktu berbeda. P mengambil klip sebelum air ditambah; Q mengambil klip dari campuran pasir–klip yang tertahan setelah pelarutan dan penyaringan. Penilaian yang sesuai ialah ....
+Sebuah buku mencantumkan tiga label bahan: besi, plastik, kain. Catatan P menyebut bahan besi dapat tertarik magnet, Q menyebut plastik tidak tertarik seperti besi, R menyebut kain penyerap. Apakah sifat magnet dapat dijadikan satu-satunya pembeda ketiga jenis tersebut?
 
-A. hanya Q dapat berhasil karena garam harus selalu menjadi padat sebelum klip dipisah
-B. keduanya gagal karena pasir dan garam tidak dapat dipisah dengan cara tersebut
-C. keduanya dapat berhasil jika setiap bagian yang diperlukan tetap dikumpulkan, lalu guru menguapkan cairan garam
-D. hanya P dapat berhasil karena magnet kehilangan semua kemampuan setelah air digunakan
+- **A.** Ya; semua bahan selain besi pasti kain.
+- **B.** Ya; bahan yang tidak tertarik magnet selalu plastik.
+- **C.** Belum; satu sifat tidak cukup menentukan jenis semua bahan.
+- **D.** Tidak; magnet tidak pernah berhubungan dengan sifat bahan.
 
-**Kunci: C.** P memisahkan klip lebih awal. Pada Q, garam larut ikut cairan, sedangkan pasir dan klip tertahan; magnet kemudian memisahkan kedua padatan itu. Cairan dikumpulkan untuk memperoleh garam melalui demonstrasi penguapan. Urutan berbeda dapat berhasil bila aliran bahan dan sifat alat tetap sesuai.
+**Kunci: C.** Keterarikan magnet hanya salah satu sifat. Bahan yang tidak tertarik bisa memiliki berbagai jenis, sehingga perlu keterangan lain.
 
-## 88. Sulit
+## 88. Sulit — ID 59016
 
-Dua bantalan dibuat dari bahan yang sama dengan kapasitas total masing-masing 4 takar air. P sudah berisi 1 takar air; Q masih kering. Tumpahan baru 7 takar akan diambil tanpa memeras bantalan. Sisa yang belum terambil sesudah keduanya penuh ialah ....
+Benda A dibuat dari kayu, B dari kayu dan kain, C dari plastik dan kain. Guru ingin menampilkan dua benda yang bersama-sama menunjukkan ketiga bahan kayu, kain, plastik. Semua pasangan yang sesuai ialah ...
 
-A. 3 takar
-B. 1 takar
-C. 2 takar
-D. 0 takar
+- **A.** A-B saja
+- **B.** A-C saja
+- **C.** A-B atau B-C
+- **D.** A-C atau B-C
 
-**Kunci: D.** P masih dapat menerima 4−1=3 takar, Q menerima empat. Total kapasitas tambahan tujuh, tepat untuk tumpahan. Air yang sudah ada dalam P mengurangi ruang kosong, tetapi bukan bagian dari tujuh takar tumpahan baru.
+**Kunci: D.** C satu-satunya contoh plastik, sekaligus memiliki kain. A atau B menambahkan kayu. Kedua pasangan mencakup ketiga bahan.
 
-## 89. Sulit
+## 89. Sulit — ID 59018
 
-Tujuan percobaan ialah mengumpulkan garam DAN air secara terpisah. Penyaring biasa meloloskan larutan; penguapan di wadah terbuka kemudian meninggalkan garam tetapi air pergi ke udara dan tidak dikumpulkan. Penilaian hasil yang sesuai ialah ....
+Kartu P menyatakan air gula telah dibuat sebagai contoh larutan. Kartu Q hanya memperlihatkan cairan bening tanpa catatan jenis. Dua pernyataan: A “P mengandung gula”, B “Q tidak mengandung bahan lain selain air”. Mana yang didukung?
 
-A. kedua bahan sudah dikumpulkan terpisah karena air tidak terlihat
-B. penyaring telah memberi air murni sehingga tak perlu menilai cairan
-C. garam tidak mungkin ada karena larutan semula bening
-D. garam dapat diperoleh, tetapi tujuan mengumpulkan air juga belum terpenuhi
+- **A.** B saja
+- **B.** A dan B
+- **C.** Tidak satu pun
+- **D.** A saja
 
-**Kunci: D.** Menghilangkan air dari wadah dapat meninggalkan garam, tetapi air yang pergi ke udara belum dikumpulkan sebagai hasil terpisah. Tujuan mengambil satu bahan berbeda dari tujuan mengambil keduanya. Dibutuhkan rancangan tambahan bila air juga hendak ditampung.
+**Kunci: D.** Catatan P menyebut gula di dalam air. Q tidak diketahui isinya, sehingga kebeningan belum mendukung B.
 
-## 90. Sulit
+## 90. Sulit — ID 59020
 
-Dua jenis kertas diuji dengan ukuran dan cara membebani sama. X datar menahan 3 beban contoh, X dilipat 6; Y datar menahan 4, Y dilipat 5. Penilaian tentang jenis dan bentuk yang sesuai seluruh data ialah ....
+Empat contoh: A bening-lentur, B bening-kaku, C buram-lentur, D buram-kaku. Jika seorang teman berkata “semua bahan bening lentur” dan “semua bahan buram kaku”, kartu mana membantah masing-masing klaim?
 
-A. Y lebih kuat pada kedua bentuk karena hasil datarnya 4
-B. bentuk tidak berpengaruh karena jenis kertasnya hanya dua
-C. Y lebih kuat pada bentuk datar, tetapi X lebih kuat pada bentuk lipatan yang diuji
-D. X lebih kuat pada kedua bentuk karena hasil tertingginya 6
+- **A.** A dan D
+- **B.** C dan B
+- **C.** B dan C
+- **D.** D dan A
 
-**Kunci: C.** Saat datar, Y empat melampaui X tiga. Saat dilipat, X enam melampaui Y lima. Urutan keunggulan jenis berubah menurut bentuk pada uji ini. Satu hasil tertinggi tidak menetapkan satu jenis terbaik pada setiap rancangan.
+**Kunci: C.** B bening tetapi kaku, contoh lawan klaim pertama. C buram tetapi lentur, contoh lawan klaim kedua. Ciri cahaya tidak menentukan kelenturan.
 
-## 91. Sulit
+## 91. Sulit — ID 59022
 
-Dua cairan tak berlabel diketahui hanya mungkin air murni atau air garam. Keduanya bening dan sama-sama melewati penyaring biasa. Guru boleh melakukan demonstrasi penguapan dengan wadah bersih. Bukti yang dapat membedakan keduanya menurut dua kemungkinan itu ialah ....
+Dua kartu bahan sama-sama disebut bening. P berlabel kaca, Q belum diketahui namanya. Catatan lain menyebut gambar Q lentur pada contoh buku. Apa kesimpulan yang paling tepat?
 
-A. keduanya tampak bening sebelum disaring
-B. keduanya berada dalam wadah sama bentuk
-C. salah satu diberi label lebih panjang
-D. satu meninggalkan garam, satu tidak meninggalkan zat padat
+- **A.** Q pasti sama dengan P karena bening.
+- **B.** Q pasti kayu karena lentur.
+- **C.** Kebeningan pasti merupakan nama bahan.
+- **D.** Keduanya mempunyai satu ciri sama, tetapi nama Q belum dapat dipastikan dari keterangan itu saja.
 
-**Kunci: D.** Kebeningan dan lolos penyaring cocok dengan kedua kemungkinan, sehingga belum membedakan. Dalam dua kandidat yang dibatasi, sisa garam sesudah air diuapkan memberi pembeda. Tidak perlu mencicipi; jika kandidat bahan lain dibuka, kesimpulan juga perlu diperiksa lagi.
+**Kunci: D.** Bening dapat dimiliki berbagai bahan. Kelenturan Q merupakan informasi tambahan, tetapi tidak dengan sendirinya menetapkan satu jenis tertentu.
 
-## 92. Sulit
+## 92. Sulit — ID 59024
 
-Tiga catatan penyerapan hanya memberi massa akhir: P 7 gram, Q 8, R 9. Massa kering dan ukuran sampel tidak dicatat. Seseorang memilih R sebagai penyerap terbanyak. Masalah yang perlu diselesaikan terlebih dahulu ialah ....
+Kartu P menunjukkan benda beserta wadah bermassa tujuh gram; Q delapan gram; R sembilan gram. Massa masing-masing wadah tidak dicatat. Anak menganggap isi R paling berat. Apa yang harus diperjelas?
 
-A. P dan Q pasti tidak menyerap karena massanya lebih kecil
-B. massa awal dan keadaan sampel perlu diketahui agar tambahan air dapat dibandingkan
-C. angka paling besar selalu merupakan massa air saja
-D. warna sampel harus diganti agar angka akhirnya sama
+- **A.** Warna dan judul wadah saja.
+- **B.** Massa wadah atau langsung massa isi masing-masing.
+- **C.** Panjang nama bahan pada kartu R.
+- **D.** Urutan huruf P,Q,R.
 
-**Kunci: B.** Massa akhir mencakup bahan awal dan air. Tanpa massa awal, tambahan air belum dapat dihitung; ukuran serta keadaan uji juga dapat berbeda. Memilih angka akhir terbesar saja belum membandingkan penyerapan secara terarah.
+**Kunci: B.** Massa total mencakup isi dan wadah. Tanpa mengetahui massa wadah, perbandingan massa isi belum pasti.
 
-## 93. Sulit
+## 93. Sulit — ID 59026
 
-Dua percobaan memakai 10 butir sama ukuran. Ayakan P kering meloloskan semua dalam satu uji; P yang sama dengan lubang tersumbat hanya meloloskan 6. Sebelum menyimpulkan ukuran empat butir berubah, tindakan yang paling terarah ialah ....
+Tiga catatan benda: P kertas persegi berwarna biru, Q kertas lingkaran berwarna biru, R kain lingkaran berwarna biru. Dua pasangan berurutan P-Q dan Q-R berbeda pada aspek apa?
 
-A. membersihkan sumbatan, memeriksa butir tetap sama, lalu menguji dengan keadaan alat sebanding
-B. mengubah ukuran yang tercatat tanpa memeriksa alat
-C. mencampurkan butir baru yang lebih besar agar hasil terlihat tetap
-D. menganggap semua ayakan P selalu meloloskan tepat enam
+- **A.** P-Q bentuk; Q-R jenis bahan.
+- **B.** P-Q jenis bahan; Q-R warna.
+- **C.** P-Q warna; Q-R bentuk.
+- **D.** Keduanya tidak mempunyai perbedaan.
 
-**Kunci: A.** Perbedaan yang diketahui ialah keadaan lubang tersumbat. Alat yang tidak sebanding dapat mengubah hasil tanpa perubahan butir. Memulihkan keadaan alat serta memeriksa identitas butir membantu menguji penjelasan itu, bukan langsung mengubah ukuran catatan.
+**Kunci: A.** P dan Q sama bahan dan warna, berbeda bentuk. Q dan R sama bentuk dan warna, berbeda bahan.
 
-## 94. Sulit
+## 94. Sulit — ID 59028
 
-Sampel garam–pasir dilarutkan dan disaring guru. Semua pasir tertahan, seluruh garam terlarut ikut cairan. Wadah cairan tanpa sengaja diberi label PASIR, hasil padat diberi label GARAM. Perbaikan yang menjaga identitas serta proses selanjutnya ialah ....
+Katalog menyatakan foto P memperlihatkan kayu dan foto Q memperlihatkan kain. Pada salinan halaman, label P tertulis KAIN dan Q KAYU. Judul halaman sudah benar. Apa perbaikan yang sesuai?
 
-A. betulkan label padat menjadi pasir dan cairan menjadi larutan garam; garam padat diambil dari cairan lewat demonstrasi penguapan
-B. keringkan padatan tertahan lalu sebut garam tanpa menilai proses
-C. anggap label yang tertulis membuktikan garam sudah tertahan pada penyaring
-D. cukup menukar nama wadah tanpa mengubah catatan isi dan tahap berikutnya
+- **A.** Tukar kedua label agar keterangan sesuai dengan gambar.
+- **B.** Ganti semua foto menjadi satu bahan.
+- **C.** Biarkan label karena nama tidak pernah keliru.
+- **D.** Ganti judul saja tanpa menyesuaikan keterangan.
 
-**Kunci: A.** Label harus mengikuti aliran bahan yang dipastikan, bukan menentukan apa yang terjadi. Pasir tertahan, larutan garam lewat. Mengeringkan pasir tidak mengubahnya menjadi garam; bahan garam tetap perlu diperoleh dari cairan yang sesuai.
+**Kunci: A.** Keterangan harus mengikuti bahan yang telah dipastikan. Kedua label tertukar; masalah tidak ada pada judul halaman.
 
-## 95. Sulit
+## 95. Sulit — ID 59030
 
-Satu lembar bahan model berbentuk 4 kolom dan 3 baris petak. Setiap penutup harus berupa persegi utuh 2×2 petak, sejajar garis petak. Bagian tidak boleh bertumpang tindih atau disambung dari sisa kecil; pengaturan dikerjakan sebagai gambar rencana. Banyak penutup paling banyak yang dapat diperoleh ialah ....
+Enam kartu contoh bahan. Empat disebut bening, tiga disebut lentur, dan tepat dua memenuhi keduanya. Berapa kartu yang hanya bening, hanya lentur, dan tidak memiliki satu pun dari kedua label itu?
 
-A. 4 penutup
-B. 3 penutup
-C. 2 penutup
-D. 1 penutup
+- **A.** 4,3,0
+- **B.** 2,3,1
+- **C.** 2,1,1
+- **D.** 2,1,2
 
-**Kunci: C.** Setiap persegi 2×2 pada lembar tiga baris pasti memakai baris tengah. Pada baris tengah yang panjangnya empat petak, hanya dua persegi berlebar dua yang dapat berdampingan. Dua memang dapat ditempatkan pada baris pertama–kedua. Luas dua belas saja belum menjamin tiga persegi bisa disusun.
+**Kunci: C.** Bening saja 4−2=2, lentur saja 3−2=1. Gabungan 4+3−2=5, sehingga satu dari enam tidak memiliki satu pun dari dua label. Sifat lain belum dapat dipastikan.
 
-## 96. Sulit
+## 96. Sulit — ID 59032
 
-Penutup model harus bening dan tidak bocor. A bening tetapi bocor, B buram tetapi tidak bocor, C bening dan tidak bocor dengan biaya 5 keping. Perbaikan lapisan pada A berbiaya 2 dari harga awal 2; sesudah diperbaiki A tetap bening dan tidak bocor. Pilihan termurah yang memenuhi dua syarat ialah ....
+Tiga poster bahan P,Q,R dinilai berdasarkan keterangan bahan benar dan gambar sesuai. P benar bahan tetapi gambar salah, Q gambar sesuai tetapi bahan belum diketahui, R keduanya benar. Jika belum boleh mengubah, poster yang siap ialah ...
 
-A. A tanpa perbaikan, biaya 2
-B. C, biaya 5 sebagai satu-satunya pilihan yang sesuai
-C. A dengan perbaikan, biaya 4
-D. B karena satu sifat sudah terpenuhi
+- **A.** P dan Q
+- **B.** P dan R
+- **C.** R saja
+- **D.** Q dan R
 
-**Kunci: C.** A setelah perbaikan memenuhi kedua syarat dengan biaya 2+2=4. C juga memenuhi, tetapi biayanya lima. A awal bocor dan B buram, sehingga harga rendah atau satu sifat yang baik belum cukup.
+**Kunci: C.** Satu poster harus memenuhi kedua syarat. P/Q belum lengkap, R sudah benar keduanya.
 
-## 97. Sulit
+## 97. Sulit — ID 59034
 
-Butir 2 dan 4 diuji pada ayakan X dengan lubang bilangan utuh yang belum diketahui. Butir 2 lolos, 4 tertahan; hanya ukuran lebih kecil dari lubang dapat lolos. Uji satu butir tambahan yang dapat membedakan seluruh kemungkinan ukuran X ialah ....
+Kartu A menyatakan “benda ini padat”, kartu B menyatakan “benda ini cair”, kartu C menyatakan “benda ini berbahan plastik”. Ketiga kartu adalah keterangan untuk tiga benda berbeda, bukan satu benda yang sama. Apa yang tidak boleh disimpulkan?
 
-A. butir 3
-B. butir 4 lagi
-C. butir 2 lagi
-D. butir 1
+- **A.** Ketiga kartu menggambarkan satu benda yang sekaligus padat dan cair.
+- **B.** A memakai istilah wujud padat.
+- **C.** B memakai istilah wujud cair.
+- **D.** C menyebut bahan plastik.
 
-**Kunci: A.** Lolosnya dua memberi batas lubang lebih besar dari dua; tertahannya empat memberi batas paling besar empat. Kemungkinan bilangan utuhnya tiga atau empat. Butir tiga tertahan pada lubang tiga dan lolos pada lubang empat, sedangkan satu/dua sama-sama lolos dan empat sama-sama tertahan.
+**Kunci: A.** Catatan tersebut merujuk benda berbeda. Menggabungkan keterangan mereka sebagai satu benda menghasilkan kesimpulan yang tidak didukung.
 
-## 98. Sulit
+## 98. Sulit — ID 59036
 
-Guru mencatat hasil pengeringan pasir: massa basah setelah penyaringan 8 gram, massa padatan kering 5 gram. Pada percobaan ulang dengan jumlah pasir sama, hasil basah 7 gram. Jika seluruh perbedaan hanya air yang masih menyertai pasir, pernyataan yang cocok ialah ....
+Data P mencatat enam gambar benda padat dan tiga benda cair. Q mencatat lima gambar benda padat, tetapi jumlah cair belum dituliskan. Teman menyimpulkan P memiliki lebih banyak benda cair dibanding Q. Penilaian tepat ialah ...
 
-A. pasir berkurang 1 gram hanya karena angka basah turun
-B. percobaan pertama mempunyai 8 gram pasir, kedua 7
-C. percobaan pertama membawa 3 gram air, kedua 2; massa pasirnya tetap 5
-D. kedua hasil sama-sama membawa 5 gram air
+- **A.** Ya, karena enam lebih besar daripada lima.
+- **B.** Ya, jumlah benda padat menentukan jumlah benda cair.
+- **C.** Belum dapat dipastikan karena jumlah gambar benda cair Q tidak diketahui.
+- **D.** Tidak, Q pasti memiliki lebih dari tiga benda cair.
 
-**Kunci: C.** Massa basah pertama terdiri dari lima pasir dan tiga air. Dengan pasir tetap lima, hasil basah kedua tujuh berarti air dua. Angka basah lebih kecil tidak otomatis berarti padatan hilang bila kandungan air berbeda.
+**Kunci: C.** Angka enam dan lima menggambarkan benda padat. Perbandingan benda cair memerlukan jumlah cair di kedua daftar, yang belum tersedia untuk Q.
 
-## 99. Sulit
+## 99. Sulit — ID 59038
 
-Campuran awal berisi 5 gram pasir dan 4 gram garam. Air cukup ditambahkan hingga garam larut. Sesudah disaring, pasir masih disertai 5 gram larutan yang dipastikan berisi 1 gram garam dan 4 gram air. Semua larutan lain terkumpul di bawah; tidak ada bahan tercecer. Massa garam di wadah bawah dan massa BASAH bagian pasir ialah ....
+Kartu P seorang guru mencatat lima gambar berbahan kayu dan empat berbahan kain. Pada revisi, tiga kartu kain diberi keterangan lebih lengkap; satu ternyata gambar plastik, dua tetap kain. Jumlah kartu kayu, kain, plastik pada catatan akhir ialah ...
 
-A. 1 gram garam di bawah dan 10 gram bagian basah
-B. 3 gram garam di bawah dan 10 gram bagian basah
-C. 3 gram garam di bawah dan 6 gram bagian basah
-D. 4 gram garam di bawah dan 5 gram bagian basah
+- **A.** 5,4,1
+- **B.** 5,3,1
+- **C.** 5,1,3
+- **D.** 4,4,1
 
-**Kunci: B.** Dari empat gram garam awal, satu masih dalam larutan yang menyertai pasir, sehingga di bawah ada tiga. Bagian basah memuat lima gram pasir dan lima gram larutan, total sepuluh. Menghitung pasir kering atau hanya garam yang menyertainya mengabaikan sebagian massa air.
+**Kunci: B.** Lima kayu tidak berubah. Dari empat kartu yang semula dicatat kain, satu diperbaiki menjadi plastik, sehingga tersisa tiga kain dan satu plastik. Total kartu tetap sembilan.
 
-## 100. Sulit
+## 100. Sulit — ID 59040
 
-Pada gambar, campuran ukuran 1, 3, 5 masuk R lebih dulu. Semua yang lolos R kemudian masuk Q. Tujuan akhirnya mendapatkan tiga kelompok ukuran terpisah. Langkah yang masih diperlukan ialah .... 
 
-![Ilustrasi soal](gambar/ukuran-ayakan.png)
 
+![Ilustrasi bahan dan sifat](gambar/revisi-sains2-bahan-100.png)
 
+ Empat kartu bahan harus mempunyai nama jenis dan satu sifat yang sesuai. Baca status keterangan tiap kartu pada tabel. Berapa kartu masih perlu dilengkapi, dan apa yang kurang?
 
-A. menganggap tertahannya nol pada R sudah memisahkan semua ukuran
-B. memasukkan bagian yang lolos Q ke P dan menampung hasil kedua sisinya
-C. membuang bagian yang lolos Q meskipun berisi dua ukuran target
-D. memasukkan butir 5 yang tertahan Q kembali ke R lalu menggabungkannya dengan yang lain
+- **A.** 1 kartu: nama Q saja.
+- **B.** 2 kartu: sifat Q dan nama R.
+- **C.** 3 kartu: P,Q,R.
+- **D.** 2 kartu: nama Q dan sifat R.
 
-**Kunci: B.** R berlubang enam melewatkan semua ukuran satu/tiga/lima. Q lalu menahan lima tetapi melewatkan satu dan tiga bersama. P dapat memisahkan dua ukuran yang masih bercampur itu. Memakai alat tambahan perlu menyasar bagian yang belum terpisah.
+**Kunci: B.** P dan S sudah lengkap. Q belum memiliki sifat, R belum memiliki nama. Tambahkan masing-masing satu keterangan yang benar.

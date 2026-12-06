@@ -1,0 +1,55 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "0b90339e58ec244f9f6606a27cc457bc6d83b6617664f437e590846cd16b752d",
+  "questions_read": 100,
+  "questions_reauthored": 86,
+  "questions_retained": 14,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "513e370bf008ff236b2b3b31739200e6ef953388103bf0eeb47c245b694937dd",
+  "findings": "100 original and final items read. 86 revised,14 retained. Keyword context, appropriate sources, search scope, set relations, conditional decisions, coverage, evidence and privacy. #17/18/44 avoid private details and unsafe distractors; #20 uses benign moon/calendar ambiguity; #35 general fictional library scope, no vendor syntax. #82 uses color description instead of reproduction wording; #96 distinguishes identification after three exclusions from actual reading to avoid repeated guarantee question #74. #61/66 same original image different tasks; #70 reading bagan. Three new tables, #63 v2 includes neutral column headings, superseded draft media not referenced and preserved.",
+  "images": {
+    "source_image_references": 3,
+    "kept_numbers": [
+      61,
+      66,
+      70
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      63,
+      69,
+      89
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "deffbe5d5d3d4d57111c8edda891bd5f73eecc821135c708255c2cab06ca89a4",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "9ad8e66ed56bb6ea7514b588eb9dddfaaee04786558e3b2a9a1219ee4a5ee034",
+    "media_native_sha256": "b54719a1dd7377913494a12374bad9039894029b4389427d544eb7190d8607d5",
+    "media_design_sha256": "8ae6415f53a444b8503ba72eea69dd034b4149c00bffc91f3ffa34b3f2921502",
+    "visual_review": "Two original diagrams with three refs and three new tables visually reviewed; exact native pixels. Superseded #63 v1 was not used.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/informatika-dan-literasi-digital.md",
+    "source": "Original RESEARCH.md, local semester1 unit3",
+    "support_sources": [
+      "https://support.google.com/websearch/answer/2466433?hl=en",
+      "https://support.google.com/websearch/answer/134479?hl=en",
+      "https://support.google.com/websearch/answer/9351707?hl=en",
+      "https://natlib.govt.nz/schools/digital-literacy/strategies-for-developing-digital-literacy/digital-content-finding-evaluating-using-and-creating-it"
+    ],
+    "guide_read": "Local enrichment semester1 unit3. Original Google search help on refining, tips, snippets; National Library NZ only originally official snippets, not full text. Current problems specify fictional rules; not a claim that actual dynamic services behave identically. Not compulsory separate national subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct search concepts and safety,30 context/relevance and applied strategies,40 logical coverage, evidence, and constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 204 shared export rows in five packets, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

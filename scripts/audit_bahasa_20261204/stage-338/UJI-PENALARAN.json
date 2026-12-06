@@ -1,0 +1,235 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 15,
+  "plan_sha256": "af8f6bd558a42cdcd658a8a6afa10e05074402c0db8225649263b9268f7a5bab",
+  "scope": "30 individually reasoned keys, bounded geographic, set, time and representation models; prior70 unchanged; fictional cases.",
+  "records": [
+    {
+      "number": 22,
+      "id": 70840,
+      "answer": "NKRI",
+      "key": "B",
+      "reason": "N, K, R, I match the given words in order.",
+      "bounded_model": "'NKRI'"
+    },
+    {
+      "number": 23,
+      "id": 70842,
+      "answer": "Desa itu merupakan bagian dari wilayah Indonesia.",
+      "key": "D",
+      "reason": "A village stated to lie in Indonesia is included in its geographic territory."
+    },
+    {
+      "number": 24,
+      "id": 70844,
+      "answer": "Mengajak teman itu bekerja sama dalam kelompok.",
+      "key": "C",
+      "reason": "Invitation to participate respects different origins; other choices exclude or demand impossible identity change."
+    },
+    {
+      "number": 25,
+      "id": 70846,
+      "answer": "Selatan.",
+      "key": "A",
+      "reason": "South is opposite north; the given orientation makes it below."
+    },
+    {
+      "number": 26,
+      "id": 70848,
+      "answer": "Bunga.",
+      "key": "C",
+      "reason": "Bunga follows the explicit Desa label."
+    },
+    {
+      "number": 27,
+      "id": 70850,
+      "answer": "Mengembalikan perlengkapan setelah digunakan.",
+      "key": "D",
+      "reason": "Returning shared equipment keeps it available, unlike monopolizing, erasing the schedule or littering."
+    },
+    {
+      "number": 28,
+      "id": 70852,
+      "answer": "Letak pintu masuk.",
+      "key": "C",
+      "reason": "The supplied legend assigns star to entrance."
+    },
+    {
+      "number": 29,
+      "id": 70854,
+      "answer": "Keterangan alamat sekolah yang diberikan sekolah.",
+      "key": "A",
+      "reason": "The school's own address directly identifies its village."
+    },
+    {
+      "number": 30,
+      "id": 70856,
+      "answer": "Jalan dari gerbang ke perpustakaan, jika keduanya tergambar.",
+      "key": "B",
+      "reason": "A local map can show a route within its depicted area, not national or population totals."
+    },
+    {
+      "number": 52,
+      "id": 70858,
+      "answer": "Nomor RW yang dituju.",
+      "key": "A",
+      "reason": "RW is the distinguishing attribute between two occurrences of RT02 in one village.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 53,
+      "id": 70860,
+      "answer": "Sekolah berada di desa lain dari rumah model.",
+      "key": "B",
+      "reason": "One crossing out of Pala puts the endpoint in the other village; no inference about province or distance."
+    },
+    {
+      "number": 54,
+      "id": 70862,
+      "answer": "Kecamatan Tunas, Desa Kenari, RW 01.",
+      "key": "B",
+      "reason": "The stated nesting order is Tunas/Kenari/RW01; no branch through Nila."
+    },
+    {
+      "number": 55,
+      "id": 70864,
+      "answer": "Membahas kebutuhan kedua desa dan mencari pembagian waktu yang dapat digunakan bersama.",
+      "key": "A",
+      "reason": "Both villages request the same time and both are affected; discuss schedule before deciding."
+    },
+    {
+      "number": 56,
+      "id": 70866,
+      "answer": "Periksa kembali keterangan lokasi taman pada sumber yang dapat dipercaya.",
+      "key": "D",
+      "reason": "Conflicting names for the same site require verification rather than guessing or editing unrelated entries."
+    },
+    {
+      "number": 57,
+      "id": 70868,
+      "answer": "Keempat kartu mencantumkan kecamatan yang sama.",
+      "key": "D",
+      "reason": "All four explicitly list the same kecamatan; two village fields are absent.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 58,
+      "id": 70870,
+      "answer": "Apakah kelompok Nara terdaftar dan berasal dari salah satu desa yang disebut.",
+      "key": "C",
+      "reason": "The announcement joins origin and registration; location alone is insufficient.",
+      "bounded_model": "[(True, True)]"
+    },
+    {
+      "number": 59,
+      "id": 70872,
+      "answer": "Denah lingkungan dengan lokasi fasilitas umum dan rumah model tanpa identitas pribadi.",
+      "key": "B",
+      "reason": "A public-facility model including fictional houses is adequate without private family records."
+    },
+    {
+      "number": 60,
+      "id": 70874,
+      "answer": "Memastikan unit wilayah dari fasilitas tujuan kepada pengelola.",
+      "key": "C",
+      "reason": "The matching name does not resolve divergent location labels; ask the facility manager."
+    },
+    {
+      "number": 89,
+      "id": 70876,
+      "answer": "K dan M berbeda desa serta berbeda RW.",
+      "key": "A",
+      "reason": "K and L share RW and therefore village; M is in another village and necessarily another RW.",
+      "bounded_model": "(True, True)"
+    },
+    {
+      "number": 90,
+      "id": 70878,
+      "answer": "Dua kali.",
+      "key": "B",
+      "reason": "Count crossings only at village changes: Pinus-Duren, Duren-Duren, Duren-Pinus.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 91,
+      "id": 70880,
+      "answer": "5, 6, dan 5.",
+      "key": "D",
+      "reason": "Net corrections -2,+2-1,+1 give 5,6,5 and conserve 16.",
+      "bounded_model": "(5, 6, 5, 16)"
+    },
+    {
+      "number": 92,
+      "id": 70882,
+      "answer": "P segitiga dan Q kotak.",
+      "key": "B",
+      "reason": "Decode A to balai/taman then encode on B using triangle/square.",
+      "bounded_model": "['segitiga', 'kotak']"
+    },
+    {
+      "number": 93,
+      "id": 70884,
+      "answer": "A di Desa P, C di Desa Q.",
+      "key": "D",
+      "reason": "B=Q hence C=Q; A must be in K but not Q, leaving P.",
+      "bounded_model": "[('P', 'Q')]"
+    },
+    {
+      "number": 94,
+      "id": 70886,
+      "answer": "Ana, Citra, dan Ema.",
+      "key": "C",
+      "reason": "All options have three distinct persons and both origins, but Ana/Citra/Ema omits both eligible note-takers.",
+      "bounded_model": "['ACE']"
+    },
+    {
+      "number": 95,
+      "id": 70888,
+      "answer": "P saja.",
+      "key": "A",
+      "reason": "Friday falls in the interval Monday through Friday, not before Monday or from Saturday.",
+      "bounded_model": "['P']"
+    },
+    {
+      "number": 96,
+      "id": 70890,
+      "answer": "7 anak, dari kedua desa.",
+      "key": "B",
+      "reason": "Nonposter participants in P=4, Q=3; both positive and sum to seven.",
+      "bounded_model": "(4, 3, 7)"
+    },
+    {
+      "number": 97,
+      "id": 70892,
+      "answer": "Ketiga keterangan diperlukan.",
+      "key": "B",
+      "reason": "Each two-attribute projection matches one competitor, while the complete triple is unique.",
+      "bounded_model": "[2, 2, 2, 1]"
+    },
+    {
+      "number": 98,
+      "id": 70894,
+      "answer": "A dan C.",
+      "key": "B",
+      "reason": "Available pairs AB, AC, BC cover three, four, three zones respectively; AC is unique.",
+      "bounded_model": "[('A', 'C')]"
+    },
+    {
+      "number": 99,
+      "id": 70896,
+      "answer": "Wakil dari tiga desa menyepakati jadwal lapangan.",
+      "key": "D",
+      "reason": "Agreement among named delegates establishes delegate agreement only and not unanimous community approval."
+    },
+    {
+      "number": 100,
+      "id": 70898,
+      "answer": "P/RW 02, P/RW 03, dan Q/RW 01.",
+      "key": "D",
+      "reason": "Subtract sent composite identifiers P01 and Q02 from five distinct destinations; remaining P02,P03,Q01.",
+      "bounded_model": "['P02', 'P03', 'Q01']"
+    }
+  ]
+}

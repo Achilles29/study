@@ -1,1171 +1,1173 @@
-# Soal dan pembahasan — 03-penjumlahan-sampai-20
+# Penjumlahan sampai 20 — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Latihan ini melatih penggabungan benda, strategi penjumlahan sampai 20, makna kesetaraan, serta pemecahan masalah dengan beberapa syarat. Gunakan benda konkret bila diperlukan.
 
-0 + 2 = ...
+## 1. Mudah — ID 6072
 
-A. 3
-B. 4
-C. 2
-D. 1
+Sebuah keranjang masih kosong. Ayah memasukkan 4 jeruk. Kini berapa isi keranjang?
 
-**Kunci: C.** Gabungkan kedua bilangan: 0+2=2.
+- **A.** 0
+- **B.** 3
+- **C.** 4
+- **D.** 5
 
-## 2. Mudah
+**Kunci: C.** Tidak ada jeruk sebelumnya. Jadi 0 + 4 = 4.
 
+## 2. Mudah — ID 6074
 
 
-![Ilustrasi soal](gambar/ditinjau-002-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-002-1.png)
 
-Semua titik pada kedua baris digabung. Berapa banyak titiknya?
 
-A. 12
-B. 10
-C. 9
-D. 11
+Berapa jumlah titik merah dan biru seluruhnya?
 
-**Kunci: B.** Baris pertama berisi 3 titik dan baris kedua 7; semuanya 3+7=10.
+- **A.** 7
+- **B.** 10
+- **C.** 9
+- **D.** 11
 
-## 3. Mudah
+**Kunci: B.** Ada 3 titik merah dan 7 titik biru. Jumlahnya 3 + 7 = 10.
 
-Sepuluh ditambah 3 sama dengan ...
+## 3. Mudah — ID 6076
 
-A. 13
-B. 12
-C. 14
-D. 15
+Vina punya satu ikat 10 lidi dan 6 lidi lepas. Berapa banyak lidi Vina?
 
-**Kunci: A.** Mulai dari 10, lanjut 3 langkah: hasilnya 13.
+- **A.** 16
+- **B.** 6
+- **C.** 10
+- **D.** 15
 
-## 4. Mudah
+**Kunci: A.** Sepuluh lidi terikat ditambah enam lidi lepas menjadi 16 lidi.
 
-Di meja ada 1 kelereng. Ibu meletakkan 2 lagi. Sekarang ada ...
+## 4. Mudah — ID 6078
 
-A. 2
-B. 4
-C. 5
-D. 3
+Di jemuran ada 5 kaus dan 3 celana. Ada berapa potong pakaian di sana?
 
-**Kunci: D.** Benda yang datang digabung dengan yang sudah ada: 1+2=3.
+- **A.** 2
+- **B.** 7
+- **C.** 9
+- **D.** 8
 
-## 5. Mudah
+**Kunci: D.** Kaus dan celana sama-sama dihitung: 5 + 3 = 8 potong.
 
+## 5. Mudah — ID 6080
 
 
-![Ilustrasi soal](gambar/ditinjau-005-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-005-1.png)
 
-Mulai di 7, lalu maju 1 langkah. Berhenti di angka ...
 
-A. 9
-B. 10
-C. 8
-D. 7
+Dari titik merah, berapa angka yang dicapai dengan satu lompatan ke kanan?
 
-**Kunci: C.** Lompatan maju berarti menambah: 7+1=8.
+- **A.** 6
+- **B.** 7
+- **C.** 8
+- **D.** 9
 
-## 6. Mudah
+**Kunci: C.** Titik merah ada di 7. Maju satu langkah berarti 7 + 1 = 8.
 
-Isilah kotak agar benar: □ + 3 = 4.
+## 6. Mudah — ID 6082
 
-A. 3
-B. 1
-C. 0
-D. 2
+4 + □ = 9. Bilangan apa yang perlu ditulis di kotak?
 
-**Kunci: B.** Bilangan yang jika ditambah 3 menjadi 4 adalah 4-3=1.
+- **A.** 4
+- **B.** 5
+- **C.** 6
+- **D.** 9
 
-## 7. Mudah
+**Kunci: B.** Dari 4, hitung lima langkah maju untuk sampai di 9.
 
-7 + 4 = ...
+## 7. Mudah — ID 6084
 
-A. 11
-B. 10
-C. 12
-D. 13
+Bilangannya 8. Tambahkan 4. Hasilnya adalah ...
 
-**Kunci: A.** Gabungkan kedua bilangan: 7+4=11.
+- **A.** 12
+- **B.** 11
+- **C.** 13
+- **D.** 14
 
-## 8. Mudah
+**Kunci: A.** Setelah 8, hitung 9, 10, 11, 12.
 
+## 8. Mudah — ID 6086
 
 
-![Ilustrasi soal](gambar/ditinjau-008-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-008-1.png)
 
-Semua titik pada kedua baris digabung. Berapa banyak titiknya?
 
-A. 13
-B. 15
-C. 16
-D. 14
+Manakah penjumlahan yang sesuai dengan kedua kelompok titik?
 
-**Kunci: D.** Baris pertama berisi 10 titik dan baris kedua 4; semuanya 10+4=14.
+- **A.** 10 + 3 = 13
+- **B.** 9 + 4 = 13
+- **C.** 9 + 5 = 14
+- **D.** 10 + 4 = 14
 
-## 9. Mudah
+**Kunci: D.** Kelompok A memuat 10 titik, kelompok B 4 titik. Keduanya berjumlah 14.
 
-Sepuluh ditambah 1 sama dengan ...
+## 9. Mudah — ID 6088
 
-A. 12
-B. 13
-C. 11
-D. 10
+Mira dan Lani masing-masing mendapat 7 stiker. Berapa stiker mereka jika digabung?
 
-**Kunci: C.** Mulai dari 10, lanjut 1 langkah: hasilnya 11.
+- **A.** 7
+- **B.** 12
+- **C.** 14
+- **D.** 15
 
-## 10. Mudah
+**Kunci: C.** Masing-masing berarti keduanya mendapat 7. Jadi 7 + 7 = 14.
 
-Di meja ada 2 manik-manik. Ibu meletakkan 3 lagi. Sekarang ada ...
+## 10. Mudah — ID 6090
 
-A. 7
-B. 5
-C. 4
-D. 6
+Mula-mula ada 6 anak di sudut baca. Dua teman datang ikut membaca. Berapa anak sekarang?
 
-**Kunci: B.** Benda yang datang digabung dengan yang sudah ada: 2+3=5.
+- **A.** 4
+- **B.** 8
+- **C.** 7
+- **D.** 10
 
-## 11. Mudah
+**Kunci: B.** Anak yang baru datang ditambahkan: 6 + 2 = 8.
 
+## 11. Mudah — ID 6092
 
 
-![Ilustrasi soal](gambar/ditinjau-011-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-011-1.png)
 
-Mulai di 5, lalu maju 3 langkah. Berhenti di angka ...
 
-A. 8
-B. 7
-C. 9
-D. 10
+Penjumlahan manakah yang membawa kita dari titik merah ke angka terakhir pada garis?
 
-**Kunci: A.** Lompatan maju berarti menambah: 5+3=8.
+- **A.** 5 + 3
+- **B.** 5 + 2
+- **C.** 5 + 4
+- **D.** 3 + 3
 
-## 12. Mudah
+**Kunci: A.** Dari 5 ke 8 diperlukan tiga lompatan satu langkah.
 
-Isilah kotak agar benar: □ + 3 = 5.
+## 12. Mudah — ID 6094
 
-A. 1
-B. 3
-C. 4
-D. 2
+Satu kotak telur berisi 10 tempat. Tujuh tempat sudah terisi. Berapa telur lagi agar kotak penuh?
 
-**Kunci: D.** Bilangan yang jika ditambah 3 menjadi 5 adalah 5-3=2.
+- **A.** 2
+- **B.** 4
+- **C.** 7
+- **D.** 3
 
-## 13. Mudah
+**Kunci: D.** Tiga telur melengkapi tujuh menjadi sepuluh.
 
-3 + 8 = ...
+## 13. Mudah — ID 6096
 
-A. 12
-B. 13
-C. 11
-D. 10
+Manakah hasil dari 9 + 6?
 
-**Kunci: C.** Gabungkan kedua bilangan: 3+8=11.
+- **A.** 13
+- **B.** 14
+- **C.** 15
+- **D.** 16
 
-## 14. Mudah
+**Kunci: C.** Ambil 1 dari 6 untuk melengkapi 9 menjadi 10. Masih ada 5, sehingga hasilnya 15.
 
+## 14. Mudah — ID 6098
 
 
-![Ilustrasi soal](gambar/ditinjau-014-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-014-1.png)
 
-Semua titik pada kedua baris digabung. Berapa banyak titiknya?
 
-A. 15
-B. 13
-C. 12
-D. 14
+Temanmu menghitung 6 titik merah. Jika ia juga menghitung semua titik biru, berapa titik yang dihitung?
 
-**Kunci: B.** Baris pertama berisi 6 titik dan baris kedua 7; semuanya 6+7=13.
+- **A.** 6
+- **B.** 13
+- **C.** 7
+- **D.** 14
 
-## 15. Mudah
+**Kunci: B.** Enam titik merah dan tujuh titik biru berjumlah 13.
 
-Sepuluh ditambah 10 sama dengan ...
+## 15. Mudah — ID 6100
 
-A. 20
-B. 19
-C. 18
-D. 17
+Dua kantong masing-masing berisi 10 biji jagung. Jika seluruh biji dituang ke mangkuk, berapa jumlahnya?
 
-**Kunci: A.** Mulai dari 10, lanjut 10 langkah: hasilnya 20.
+- **A.** 20
+- **B.** 10
+- **C.** 18
+- **D.** 19
 
-## 16. Mudah
+**Kunci: A.** Setiap kantong menyumbang sepuluh biji. 10 + 10 = 20.
 
-Di meja ada 3 kancing. Ibu meletakkan 4 lagi. Sekarang ada ...
+## 16. Mudah — ID 6102
 
-A. 6
-B. 8
-C. 9
-D. 7
+Kiki mengambil 4 buku dari rak atas dan 5 buku dari rak bawah. Operasi apa untuk menghitung buku yang diambil Kiki?
 
-**Kunci: D.** Benda yang datang digabung dengan yang sudah ada: 3+4=7.
+- **A.** 5 - 4
+- **B.** 4 + 4
+- **C.** 5 + 5
+- **D.** 4 + 5
 
-## 17. Mudah
+**Kunci: D.** Buku yang diambil dari kedua rak digabung, jadi gunakan 4 + 5.
 
+## 17. Mudah — ID 6104
 
 
-![Ilustrasi soal](gambar/ditinjau-017-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-017-1.png)
 
-Mulai di 3, lalu maju 1 langkah. Berhenti di angka ...
 
-A. 5
-B. 6
-C. 4
-D. 3
+Jika lompatan pada garis diteruskan satu langkah lagi ke kanan setelah 4, kita sampai di ...
 
-**Kunci: C.** Lompatan maju berarti menambah: 3+1=4.
+- **A.** 3
+- **B.** 4
+- **C.** 5
+- **D.** 6
 
-## 18. Mudah
+**Kunci: C.** Dari 3 maju ke 4, lalu maju lagi ke 5.
 
-Isilah kotak agar benar: □ + 3 = 6.
+## 18. Mudah — ID 6106
 
-A. 5
-B. 3
-C. 2
-D. 4
+Di kotak ada 9 pensil. Tiga di antaranya merah, sisanya hijau. Berapa pensil hijau?
 
-**Kunci: B.** Bilangan yang jika ditambah 3 menjadi 6 adalah 6-3=3.
+- **A.** 3
+- **B.** 6
+- **C.** 5
+- **D.** 7
 
-## 19. Mudah
+**Kunci: B.** Enam pensil hijau ditambah tiga merah tepat sembilan.
 
-10 + 4 = ...
+## 19. Mudah — ID 6108
 
-A. 14
-B. 13
-C. 15
-D. 16
+Dua wadah berisi koin mainan: 12 koin dan 3 koin. Berapa koin semuanya?
 
-**Kunci: A.** Gabungkan kedua bilangan: 10+4=14.
+- **A.** 15
+- **B.** 9
+- **C.** 12
+- **D.** 16
 
-## 20. Mudah
+**Kunci: A.** Kedua isi wadah dijumlahkan, 12 + 3 = 15.
 
+## 20. Mudah — ID 6110
 
 
-![Ilustrasi soal](gambar/ditinjau-020-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-020-1.png)
 
-Semua titik pada kedua baris digabung. Berapa banyak titiknya?
 
-A. 3
-B. 5
-C. 6
-D. 4
+Tiap titik akan diberi satu bintang kecil. Berapa bintang yang harus disiapkan untuk kedua kelompok?
 
-**Kunci: D.** Baris pertama berisi 2 titik dan baris kedua 2; semuanya 2+2=4.
+- **A.** 2
+- **B.** 3
+- **C.** 5
+- **D.** 4
 
-## 21. Mudah
+**Kunci: D.** Kelompok A dan B masing-masing punya dua titik, jadi dibutuhkan empat bintang.
 
-Sepuluh ditambah 8 sama dengan ...
+## 21. Mudah — ID 6112
 
-A. 19
-B. 20
-C. 18
-D. 17
+Di kotak makan ada 2 roti, 1 pisang, dan 3 biskuit. Berapa makanan itu seluruhnya?
 
-**Kunci: C.** Mulai dari 10, lanjut 8 langkah: hasilnya 18.
+- **A.** 5
+- **B.** 4
+- **C.** 6
+- **D.** 7
 
-## 22. Mudah
+**Kunci: C.** Dua roti dan satu pisang berjumlah tiga. Tambah tiga biskuit menjadi enam.
 
-Di meja ada 4 kerang. Ibu meletakkan 5 lagi. Sekarang ada ...
+## 22. Mudah — ID 6114
 
-A. 11
-B. 9
-C. 8
-D. 10
+5 + 2 = 7. Angka 7 menunjukkan ...
 
-**Kunci: B.** Benda yang datang digabung dengan yang sudah ada: 4+5=9.
+- **A.** banyak langkah mundur
+- **B.** jumlah kedua bilangan
+- **C.** bilangan yang ditambah
+- **D.** banyak bilangan yang dijumlahkan
 
-## 23. Mudah
+**Kunci: B.** Tanda sama dengan menunjukkan bahwa gabungan 5 dan 2 bernilai 7.
 
+## 23. Mudah — ID 6116
 
 
-![Ilustrasi soal](gambar/ditinjau-023-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-023-1.png)
 
-Mulai di 9, lalu maju 3 langkah. Berhenti di angka ...
 
-A. 12
-B. 11
-C. 13
-D. 14
+Ada berapa langkah satu angka dari titik awal sampai 12?
 
-**Kunci: A.** Lompatan maju berarti menambah: 9+3=12.
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 12
 
-## 24. Mudah
+**Kunci: A.** Lompatan 9 ke 10, 10 ke 11, dan 11 ke 12 berjumlah tiga.
 
-Isilah kotak agar benar: □ + 3 = 7.
+## 24. Mudah — ID 6118
 
-A. 3
-B. 5
-C. 6
-D. 4
+Pasangan mana yang jumlahnya 11?
 
-**Kunci: D.** Bilangan yang jika ditambah 3 menjadi 7 adalah 7-3=4.
+- **A.** 7 dan 3
+- **B.** 8 dan 4
+- **C.** 6 dan 4
+- **D.** 8 dan 3
 
-## 25. Mudah
+**Kunci: D.** Delapan ditambah tiga bernilai sebelas.
 
-6 + 2 = ...
+## 25. Mudah — ID 6120
 
-A. 9
-B. 10
-C. 8
-D. 7
+Apa hasil 2 + 14?
 
-**Kunci: C.** Gabungkan kedua bilangan: 6+2=8.
+- **A.** 12
+- **B.** 15
+- **C.** 16
+- **D.** 17
 
-## 26. Mudah
+**Kunci: C.** Mulai dari 14 dan hitung dua langkah maju: 15, 16.
 
+## 26. Mudah — ID 6122
 
 
-![Ilustrasi soal](gambar/ditinjau-026-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-026-1.png)
 
-Semua titik pada kedua baris digabung. Berapa banyak titiknya?
 
-A. 18
-B. 16
-C. 15
-D. 17
+Apakah jumlah titik kedua kelompok tepat 16?
 
-**Kunci: B.** Baris pertama berisi 9 titik dan baris kedua 7; semuanya 9+7=16.
+- **A.** Tidak, ada 9 + 6 titik.
+- **B.** Ya, ada 9 + 7 titik.
+- **C.** Tidak, ada 8 + 7 titik.
+- **D.** Tidak, ada 9 + 8 titik.
 
-## 27. Mudah
+**Kunci: B.** Terlihat sembilan titik merah dan tujuh titik biru. Jumlahnya memang 16.
 
-Sepuluh ditambah 6 sama dengan ...
+## 27. Mudah — ID 6124
 
-A. 16
-B. 15
-C. 17
-D. 18
+Nilai 13 + 0 adalah ...
 
-**Kunci: A.** Mulai dari 10, lanjut 6 langkah: hasilnya 16.
+- **A.** 13
+- **B.** 0
+- **C.** 12
+- **D.** 14
 
-## 28. Mudah
+**Kunci: A.** Menambah nol berarti banyaknya tidak berubah.
 
-Di meja ada 5 kelereng. Ibu meletakkan 6 lagi. Sekarang ada ...
+## 28. Mudah — ID 6126
 
-A. 10
-B. 12
-C. 13
-D. 11
+Kelas Rara menyiapkan 8 gelas dan 7 piring. Berapa jumlah gelas dan piring?
 
-**Kunci: D.** Benda yang datang digabung dengan yang sudah ada: 5+6=11.
+- **A.** 14
+- **B.** 16
+- **C.** 8
+- **D.** 15
 
-## 29. Mudah
+**Kunci: D.** Jumlah kedua jenis benda adalah 8 + 7 = 15.
 
-Di sarang ada 6 telur. Induk ayam bertelur lagi 2 butir. Berapa telur sekarang?
+## 29. Mudah — ID 66442
 
-A. 8
-B. 7
-C. 4
-D. 9
+Sepuluh kartu ada di tangan Tono. Lima kartu lainnya terletak di meja. Berapa jumlah semua kartu?
 
-**Kunci: A.** Enam telur ditambah dua telur menjadi delapan telur: 6 + 2 = 8.
+- **A.** 15
+- **B.** 10
+- **C.** 5
+- **D.** 14
 
-## 30. Mudah
+**Kunci: A.** Kartu di tangan dan meja dihitung bersama: 10 + 5 = 15.
 
-Isilah kotak agar benar: □ + 3 = 8.
+## 30. Mudah — ID 6128
 
-A. 7
-B. 5
-C. 4
-D. 6
+Supaya □ + 6 = 14, isi kotaknya harus ...
 
-**Kunci: B.** Bilangan yang jika ditambah 3 menjadi 8 adalah 8-3=5.
+- **A.** 7
+- **B.** 8
+- **C.** 9
+- **D.** 6
 
-## 31. Sedang
+**Kunci: B.** Enam ditambah delapan tepat menjadi empat belas.
 
-0 + □ = 1. Angka di dalam kotak adalah ...
+## 31. Sedang — ID 6130
 
-A. 1
-B. 0
-C. 2
-D. 3
+Saat menghitung 8 + 7, Bela mengambil 2 dari 7 sehingga 8 menjadi 10. Berapa bagian dari 7 yang masih harus ditambahkan?
 
-**Kunci: A.** Kurangi jumlah 1 dengan bagian 0: 1-0=1.
+- **A.** 5
+- **B.** 2
+- **C.** 6
+- **D.** 7
 
-## 32. Sedang
+**Kunci: A.** Tujuh dipecah menjadi 2 dan 5. Setelah 8 + 2, tambahkan 5 untuk mendapat 15.
 
-Tiga kantong berisi 2, 3, dan 4 kancing. Berapa semua kancing?
+## 32. Sedang — ID 6132
 
-A. 8
-B. 10
-C. 11
-D. 9
+Pilih penjumlahan lain yang sama nilainya dengan 6 + 6.
 
-**Kunci: D.** Hitung dua kantong lebih dahulu: 2+3=5; lalu tambah 4, hasilnya 9.
+- **A.** 7 + 4
+- **B.** 9 + 4
+- **C.** 5 + 6
+- **D.** 8 + 4
 
-## 33. Sedang
+**Kunci: D.** Kedua bentuk, 6 + 6 dan 8 + 4, sama-sama bernilai 12.
 
-Perhatikan cara ini: 6+5 = 6+4+1. Hasil akhirnya ...
+## 33. Sedang — ID 6134
 
-A. 12
-B. 13
-C. 11
-D. 10
+Riko menulis 9 + 5 = 13. Apa hasil yang seharusnya?
 
-**Kunci: C.** Pisahkan 5 menjadi 4 dan 1. Hitung 6+4=10, lalu tambah 1 sehingga hasilnya 11.
+- **A.** 12
+- **B.** 13
+- **C.** 14
+- **D.** 15
 
-## 34. Sedang
+**Kunci: C.** Dari 9 maju lima langkah: 10, 11, 12, 13, 14. Riko kurang satu langkah.
 
-Bandingkan dua hasil: 8+3 dan 3+6. Mana yang lebih besar?
+## 34. Sedang — ID 6136
 
-A. belum bisa ditentukan
-B. jumlah kiri
-C. jumlah kanan
-D. kedua jumlah sama
+Tia mengumpulkan 7 kerikil pagi hari dan 6 saat sore. Beni mendapat 8 pagi dan 4 sore. Siapa yang mengumpulkan lebih banyak?
 
-**Kunci: B.** Jumlah kiri 8+3=11; jumlah kanan 3+6=9. Jadi jumlah kiri.
+- **A.** Beni
+- **B.** Tia
+- **C.** Sama banyak
+- **D.** Tidak dapat ditentukan
 
-## 35. Sedang
+**Kunci: B.** Tia punya 13, Beni punya 12. Tia lebih banyak satu.
 
-Pagi terkumpul 6 botol. Siang datang 2, lalu sore 4 lagi. Berapa botol terkumpul seluruhnya?
+## 35. Sedang — ID 6138
 
-A. 12
-B. 11
-C. 13
-D. 14
+Mulanya ada 5 bunga dalam vas. Nenek menambah 4 bunga putih dan 6 bunga kuning. Berapa bunga di dalam vas sekarang?
 
-**Kunci: A.** Pagi dan siang berjumlah 6+2=8. Tambah 4 botol pada sore hari, sehingga hasilnya 12.
+- **A.** 15
+- **B.** 9
+- **C.** 10
+- **D.** 14
 
-## 36. Sedang
+**Kunci: A.** Lima bunga awal ditambah empat dan enam. 5 + (4 + 6) = 15.
 
-Nilai dua kotak sama dengan 3. Kotak pertama bernilai 2. Berapa nilai kotak kedua?
+## 36. Sedang — ID 6140
 
-A. 0
-B. 2
-C. 3
-D. 1
+Kue yang disiapkan untuk dua piring berjumlah 17. Piring kiri mendapat 8 kue. Berapa kue untuk piring kanan?
 
-**Kunci: D.** Kedua kotak jika dijumlah menjadi 3; jadi isi kotak kedua 3-2=1.
+- **A.** 8
+- **B.** 10
+- **C.** 7
+- **D.** 9
 
-## 37. Sedang
+**Kunci: D.** Cari pasangan delapan untuk mencapai tujuh belas. Pasangannya sembilan.
 
-1 + □ = 3. Angka di dalam kotak adalah ...
+## 37. Sedang — ID 6142
 
-A. 3
-B. 4
-C. 2
-D. 1
+Sari sudah tahu 7 + 9 = 16. Dengan pengetahuan itu, manakah yang langsung ia ketahui tanpa menghitung ulang?
 
-**Kunci: C.** Kurangi jumlah 3 dengan bagian 1: 3-1=2.
+- **A.** 7 + 7 = 16
+- **B.** 9 + 9 = 16
+- **C.** 9 + 7 = 16
+- **D.** 16 + 7 = 9
 
-## 38. Sedang
+**Kunci: C.** Menukar urutan dua bilangan yang dijumlahkan tidak mengubah hasilnya.
 
-Tiga kantong berisi 2, 5, dan 2 kancing. Berapa semua kancing?
+## 38. Sedang — ID 6144
 
-A. 11
-B. 9
-C. 8
-D. 10
+Untuk menghitung 6 + 3 + 4, pasangan mana sebaiknya dijumlah dulu jika ingin langsung mendapat 10?
 
-**Kunci: B.** Hitung dua kantong lebih dahulu: 2+5=7; lalu tambah 2, hasilnya 9.
+- **A.** 6 dan 3
+- **B.** 6 dan 4
+- **C.** 3 dan 4
+- **D.** 6 dan 6
 
-## 39. Sedang
+**Kunci: B.** Enam dan empat membentuk 10. Tinggal menambah 3 untuk mencapai 13.
 
-Perhatikan cara ini: 5+5 = 5+4+1. Hasil akhirnya ...
+## 39. Sedang — ID 6146
 
-A. 10
-B. 9
-C. 11
-D. 12
+4 + 9 = 5 + □. Angka di kotak adalah ...
 
-**Kunci: A.** Pisahkan 5 menjadi 4 dan 1. Hitung 5+4=9, lalu tambah 1 sehingga hasilnya 10.
+- **A.** 8
+- **B.** 7
+- **C.** 9
+- **D.** 10
 
-## 40. Sedang
+**Kunci: A.** Sisi kiri bernilai 13. Lima harus ditambah delapan agar hasilnya juga 13.
 
-Bandingkan dua hasil: 6+7 dan 5+2. Mana yang lebih besar?
+## 40. Sedang — ID 6148
 
-A. jumlah kanan
-B. kedua jumlah sama
-C. belum bisa ditentukan
-D. jumlah kiri
+Setelah mendapat 5 stiker baru, Sinta punya 18 stiker. Berapa stiker yang dimilikinya sebelum mendapat tambahan?
 
-**Kunci: D.** Jumlah kiri 6+7=13; jumlah kanan 5+2=7. Jadi jumlah kiri.
+- **A.** 12
+- **B.** 14
+- **C.** 17
+- **D.** 13
 
-## 41. Sedang
+**Kunci: D.** Tiga belas ditambah lima sama dengan delapan belas.
 
-Pagi terkumpul 2 botol. Siang datang 2, lalu sore 1 lagi. Berapa botol terkumpul seluruhnya?
+## 41. Sedang — ID 6150
 
-A. 6
-B. 7
-C. 5
-D. 4
+Tas bekal memuat paling banyak 15 barang. Sudah ada 9 barang. Berapa barang lagi paling banyak yang boleh dimasukkan?
 
-**Kunci: C.** Pagi dan siang berjumlah 2+2=4. Tambah 1 botol pada sore hari, sehingga hasilnya 5.
+- **A.** 5
+- **B.** 7
+- **C.** 6
+- **D.** 9
 
-## 42. Sedang
+**Kunci: C.** 9 + 6 = 15. Menambah lebih dari enam akan melebihi batas.
 
-Nilai dua kotak sama dengan 5. Kotak pertama bernilai 3. Berapa nilai kotak kedua?
+## 42. Sedang — ID 6152
 
-A. 4
-B. 2
-C. 1
-D. 3
+Dari kartu 3, 4, 6, dan 8, pilih dua kartu berbeda yang jika dijumlah menjadi 10.
 
-**Kunci: B.** Kedua kotak jika dijumlah menjadi 5; jadi isi kotak kedua 5-3=2.
+- **A.** 3 dan 6
+- **B.** 4 dan 6
+- **C.** 3 dan 8
+- **D.** 4 dan 8
 
-## 43. Sedang
+**Kunci: B.** Hanya 4 + 6 yang memenuhi jumlah sepuluh.
 
-2 + □ = 5. Angka di dalam kotak adalah ...
+## 43. Sedang — ID 6154
 
-A. 3
-B. 2
-C. 4
-D. 5
+Jumlah 5 + 8 adalah 13. Kalau angka 5 diganti 6 dan angka 8 tetap, hasilnya menjadi ...
 
-**Kunci: A.** Kurangi jumlah 5 dengan bagian 2: 5-2=3.
+- **A.** 14
+- **B.** 12
+- **C.** 13
+- **D.** 15
 
-## 44. Sedang
+**Kunci: A.** Salah satu bilangan bertambah satu, sehingga jumlah juga bertambah satu.
 
-Tiga kantong berisi 2, 2, dan 4 kancing. Berapa semua kancing?
+## 44. Sedang — ID 6156
 
-A. 7
-B. 9
-C. 10
-D. 8
+Kamu tahu 7 + 7 = 14. Berapa hasil 7 + 8?
 
-**Kunci: D.** Hitung dua kantong lebih dahulu: 2+2=4; lalu tambah 4, hasilnya 8.
+- **A.** 13
+- **B.** 14
+- **C.** 16
+- **D.** 15
 
-## 45. Sedang
+**Kunci: D.** Delapan adalah satu lebih dari tujuh, jadi 14 + 1 = 15.
 
-Perhatikan cara ini: 4+5 = 4+4+1. Hasil akhirnya ...
+## 45. Sedang — ID 6158
 
-A. 10
-B. 11
-C. 9
-D. 8
+Lima bebek masuk ke kolam yang sudah dihuni beberapa bebek. Sekarang ada 12 bebek. Penjumlahan mana menggambarkan jumlah awal yang belum diketahui?
 
-**Kunci: C.** Pisahkan 5 menjadi 4 dan 1. Hitung 4+4=8, lalu tambah 1 sehingga hasilnya 9.
+- **A.** 12 + 5 = □
+- **B.** □ + 12 = 5
+- **C.** □ + 5 = 12
+- **D.** 5 + 5 = □
 
-## 46. Sedang
+**Kunci: C.** Isi kotak menyatakan jumlah awal. Lima yang datang menambah jumlah itu menjadi 12.
 
-Bandingkan dua hasil: 4+4 dan 7+5. Mana yang lebih besar?
+## 46. Sedang — ID 6160
 
-A. belum bisa ditentukan
-B. jumlah kanan
-C. jumlah kiri
-D. kedua jumlah sama
+Ada 4 anak bermain congklak. Di meja lain ada 6 anak menggambar dan 7 membaca. Berapa anak dalam ketiga kelompok?
 
-**Kunci: B.** Jumlah kiri 4+4=8; jumlah kanan 7+5=12. Jadi jumlah kanan.
+- **A.** 13
+- **B.** 17
+- **C.** 16
+- **D.** 18
 
-## 47. Sedang
+**Kunci: B.** Empat dan enam membentuk sepuluh. Tambahkan tujuh, hasilnya tujuh belas.
 
-Pagi terkumpul 3 botol. Siang datang 2, lalu sore 3 lagi. Berapa botol terkumpul seluruhnya?
+## 47. Sedang — ID 6162
 
-A. 8
-B. 7
-C. 9
-D. 10
+Isi keranjang A bertambah dari 8 menjadi 11. Isi keranjang B bertambah dari 6 menjadi 11. Keranjang mana menerima lebih banyak tambahan?
 
-**Kunci: A.** Pagi dan siang berjumlah 3+2=5. Tambah 3 botol pada sore hari, sehingga hasilnya 8.
+- **A.** B
+- **B.** A
+- **C.** Sama banyak
+- **D.** Tidak diketahui
 
-## 48. Sedang
+**Kunci: A.** A mendapat 3 tambahan, B mendapat 5. Lima lebih banyak daripada tiga.
 
-Nilai dua kotak sama dengan 7. Kotak pertama bernilai 4. Berapa nilai kotak kedua?
+## 48. Sedang — ID 6164
 
-A. 2
-B. 4
-C. 5
-D. 3
+Ada dua gelas dengan jumlah sedotan yang sama. Jika seluruhnya ada 16 sedotan, berapa sedotan per gelas?
 
-**Kunci: D.** Kedua kotak jika dijumlah menjadi 7; jadi isi kotak kedua 7-4=3.
+- **A.** 6
+- **B.** 7
+- **C.** 9
+- **D.** 8
 
-## 49. Sedang
+**Kunci: D.** Delapan ditambah delapan menghasilkan enam belas.
 
-3 + □ = 7. Angka di dalam kotak adalah ...
+## 49. Sedang — ID 6166
 
-A. 5
-B. 6
-C. 4
-D. 3
+Nia ingin tepat 18 manik-manik. Ia sudah punya 11. Di kotak ada paket isi 5, 6, 7, dan 8. Paket apa yang harus dipilih?
 
-**Kunci: C.** Kurangi jumlah 7 dengan bagian 3: 7-3=4.
+- **A.** isi 5
+- **B.** isi 6
+- **C.** isi 7
+- **D.** isi 8
 
-## 50. Sedang
+**Kunci: C.** Sebelas ditambah tujuh menjadi delapan belas.
 
-Tiga kantong berisi 2, 4, dan 2 kancing. Berapa semua kancing?
+## 50. Sedang — ID 6168
 
-A. 10
-B. 8
-C. 7
-D. 9
+9 + 8 dapat dihitung sebagai 9 + 1 + ... . Bilangan terakhir adalah ...
 
-**Kunci: B.** Hitung dua kantong lebih dahulu: 2+4=6; lalu tambah 2, hasilnya 8.
+- **A.** 6
+- **B.** 7
+- **C.** 8
+- **D.** 9
 
-## 51. Sedang
+**Kunci: B.** Delapan dipecah menjadi 1 dan 7. Dengan begitu, 9 + 1 + 7 = 17.
 
-Perhatikan cara ini: 10+5 = 10+4+1. Hasil akhirnya ...
+## 51. Sedang — ID 6170
 
-A. 15
-B. 14
-C. 16
-D. 17
+8 + 5 = □ + 8. Bilangan mana yang melengkapi persamaan?
 
-**Kunci: A.** Pisahkan 5 menjadi 4 dan 1. Hitung 10+4=14, lalu tambah 1 sehingga hasilnya 15.
+- **A.** 5
+- **B.** 8
+- **C.** 12
+- **D.** 13
 
-## 52. Sedang
+**Kunci: A.** Kedua sisi memuat angka 8. Agar jumlah sama, bilangan yang satu lagi juga harus 5.
 
-Bandingkan dua hasil: 2+1 dan 2+1. Mana yang lebih besar?
+## 52. Sedang — ID 6172
 
-A. jumlah kanan
-B. jumlah kiri
-C. belum bisa ditentukan
-D. kedua jumlah sama
+Di antara empat jumlah berikut, mana yang paling kecil?
 
-**Kunci: D.** Jumlah kiri 2+1=3; jumlah kanan 2+1=3. Jadi kedua jumlah sama.
+- **A.** 6 + 7
+- **B.** 5 + 8
+- **C.** 9 + 4
+- **D.** 8 + 3
 
-## 53. Sedang
+**Kunci: D.** 8 + 3 = 11. Ketiga penjumlahan lain bernilai 13.
 
-Pagi terkumpul 4 botol. Siang datang 2, lalu sore 5 lagi. Berapa botol terkumpul seluruhnya?
+## 53. Sedang — ID 6174
 
-A. 12
-B. 13
-C. 11
-D. 10
+Rak memiliki 20 tempat untuk buku. Empat novel dan sembilan buku gambar sudah diletakkan. Berapa tempat masih kosong?
 
-**Kunci: C.** Pagi dan siang berjumlah 4+2=6. Tambah 5 botol pada sore hari, sehingga hasilnya 11.
+- **A.** 6
+- **B.** 8
+- **C.** 7
+- **D.** 13
 
-## 54. Sedang
+**Kunci: C.** Tempat terisi 4 + 9 = 13. Tujuh tempat sisanya melengkapi 20.
 
-Nilai dua kotak sama dengan 9. Kotak pertama bernilai 5. Berapa nilai kotak kedua?
+## 54. Sedang — ID 6176
 
-A. 6
-B. 4
-C. 3
-D. 5
+Eka dan Dita memiliki total 12 kelereng; Dita punya 7. Eka kemudian mendapat 2 dari temannya yang lain. Berapa kelereng Eka sekarang?
 
-**Kunci: B.** Kedua kotak jika dijumlah menjadi 9; jadi isi kotak kedua 9-5=4.
+- **A.** 5
+- **B.** 7
+- **C.** 9
+- **D.** 14
 
-## 55. Sedang
+**Kunci: B.** Eka awalnya punya 5 karena 5 + 7 = 12. Dua kelereng baru menjadikan miliknya 7.
 
-4 + □ = 9. Angka di dalam kotak adalah ...
+## 55. Sedang — ID 6178
 
-A. 5
-B. 4
-C. 6
-D. 7
+Di kelas ada 10 kursi merah dan 8 kursi kuning. Dua kursi kuning dipindah dekat kursi merah, tetapi tetap di kelas. Berapa kursi di kelas sekarang?
 
-**Kunci: A.** Kurangi jumlah 9 dengan bagian 4: 9-4=5.
+- **A.** 18
+- **B.** 16
+- **C.** 20
+- **D.** 10
 
-## 56. Sedang
+**Kunci: A.** Memindahkan kursi tanpa menambah atau mengeluarkannya tidak mengubah jumlah 10 + 8 = 18.
 
-Tiga kantong berisi 2, 1, dan 4 kancing. Berapa semua kancing?
+## 56. Sedang — ID 6180
 
-A. 6
-B. 8
-C. 9
-D. 7
+Hasil mana yang berbeda dari 3 + 4 + 5?
 
-**Kunci: D.** Hitung dua kantong lebih dahulu: 2+1=3; lalu tambah 4, hasilnya 7.
+- **A.** 7 + 5
+- **B.** 8 + 4
+- **C.** 6 + 6
+- **D.** 7 + 6
 
-## 57. Sedang
+**Kunci: D.** Jumlah 3 + 4 + 5 adalah 12. Hanya 7 + 6 yang bernilai 13.
 
-Perhatikan cara ini: 9+5 = 9+4+1. Hasil akhirnya ...
+## 57. Sedang — ID 6182
 
-A. 15
-B. 16
-C. 14
-D. 13
+Dari angka 6, Dodi maju 4 langkah lalu 3 langkah. Agar tiba di 16, berapa langkah maju lagi yang dibutuhkan?
 
-**Kunci: C.** Pisahkan 5 menjadi 4 dan 1. Hitung 9+4=13, lalu tambah 1 sehingga hasilnya 14.
+- **A.** 2
+- **B.** 4
+- **C.** 3
+- **D.** 5
 
-## 58. Sedang
+**Kunci: C.** Dodi sudah sampai di 13, karena 6 + 4 + 3 = 13. Tiga langkah lagi mencapai 16.
 
-Bandingkan dua hasil: 7+5 dan 4+4. Mana yang lebih besar?
+## 58. Sedang — ID 6184
 
-A. belum bisa ditentukan
-B. jumlah kiri
-C. jumlah kanan
-D. kedua jumlah sama
+Dalam satu tim ada 8 anak. Di tim lain ada 3 anak lebih banyak daripada tim pertama. Berapa anak di tim kedua?
 
-**Kunci: B.** Jumlah kiri 7+5=12; jumlah kanan 4+4=8. Jadi jumlah kiri.
+- **A.** 5
+- **B.** 11
+- **C.** 8
+- **D.** 12
 
-## 59. Sedang
+**Kunci: B.** Tim kedua memiliki 8 + 3 = 11 anak.
 
-Pagi terkumpul 5 botol. Siang datang 2, lalu sore 2 lagi. Berapa botol terkumpul seluruhnya?
+## 59. Sedang — ID 6186
 
-A. 9
-B. 8
-C. 10
-D. 11
+□ + 4 + 2 = 15. Bilangan apa yang harus berada di kotak?
 
-**Kunci: A.** Pagi dan siang berjumlah 5+2=7. Tambah 2 botol pada sore hari, sehingga hasilnya 9.
+- **A.** 9
+- **B.** 8
+- **C.** 10
+- **D.** 11
 
-## 60. Sedang
+**Kunci: A.** Empat dan dua berjumlah enam. Sembilan ditambah enam menghasilkan 15.
 
-Nilai dua kotak sama dengan 11. Kotak pertama bernilai 6. Berapa nilai kotak kedua?
+## 60. Sedang — ID 6188
 
-A. 4
-B. 6
-C. 7
-D. 5
+Nala menghitung 8 + 6 dengan 10 + 4. Rafi memakai 8 + 5 + 1. Bagaimana hasil mereka?
 
-**Kunci: D.** Kedua kotak jika dijumlah menjadi 11; jadi isi kotak kedua 11-6=5.
+- **A.** Nala mendapat 16, Rafi 14.
+- **B.** Nala mendapat 14, Rafi 13.
+- **C.** Keduanya 15.
+- **D.** Keduanya 14.
 
-## 61. Sulit
+**Kunci: D.** Nala memindah dua dari enam ke delapan. Rafi memecah enam menjadi lima dan satu. Keduanya memperoleh 14.
 
-Dua bilangan berjumlah 6. Bilangan pertama 2. Bilangan kedua dua lebih besar daripada bilangan pertama. Berapa bilangan kedua?
+## 61. Sulit — ID 6190
 
-A. 5
-B. 6
-C. 4
-D. 3
+Lina dan Danu mempunyai 15 kancing bersama. Danu punya 3 lebih banyak daripada Lina. Berapa kancing Lina?
 
-**Kunci: C.** Bilangan kedua ditentukan langsung oleh selisihnya: 2+2=4. Pemeriksaan: 2+4=6.
+- **A.** 5
+- **B.** 7
+- **C.** 6
+- **D.** 8
 
-## 62. Sulit
+**Kunci: C.** Coba pasangan yang berbeda tiga: 6 + 9 = 15. Jadi Lina punya enam.
 
-Sebuah bilangan 1 ditambah 3, lalu ditambah 2, menghasilkan 6. Berapa hasil jika urutannya dibalik: 1 ditambah 2, lalu ditambah 3?
+## 62. Sulit — ID 6192
 
-A. 8
-B. 6
-C. 5
-D. 7
+Ada kartu 1, 4, 6, 7, dan 9. Ambil tiga kartu berbeda dengan jumlah terbesar yang tidak melebihi 18. Berapa jumlah terbesar itu?
 
-**Kunci: B.** Mengubah urutan dua tambahan tidak mengubah jumlah: 1+2+3=6.
+- **A.** 16
+- **B.** 17
+- **C.** 18
+- **D.** 19
 
-## 63. Sulit
+**Kunci: B.** 9 + 7 + 1 = 17 dan 7 + 6 + 4 = 17. Untuk membuat 18 tidak ada tiga kartu yang cocok; kombinasi di atas 17 berikutnya mencapai 19.
 
-Tiga kartu berjumlah 12. Kartu tengah bernilai 4; kartu pertama 3. Berapa nilai kartu ketiga?
+## 63. Sulit — ID 6194
 
-A. 5
-B. 4
-C. 6
-D. 7
+Tiga kotak berjajar. Isi kotak kiri dan tengah berjumlah 11; isi tengah dan kanan berjumlah 12. Kotak tengah berisi 5. Berapa jumlah isi ketiga kotak?
 
-**Kunci: A.** Jumlah dua kartu yang diketahui 3+4=7. Sisanya 12-7=5.
+- **A.** 18
+- **B.** 17
+- **C.** 19
+- **D.** 23
 
-## 64. Sulit
+**Kunci: A.** Kiri berisi 6, kanan 7. Jumlah seluruhnya 6 + 5 + 7 = 18; tengah dihitung sekali.
 
+## 64. Sulit — ID 6196
 
 
-![Ilustrasi soal](gambar/ditinjau-064-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-064-1.png)
 
-Semua benda dari dua baki pada gambar dipindah ke satu wadah. Berapa benda di dalam wadah?
 
-A. 9
-B. 11
-C. 12
-D. 10
+Dua keping merah baru dimasukkan ke baki pertama. Baki kedua tetap. Berapa jumlah keping di kedua baki jika kemudian satu keping dipindahkan dari baki pertama ke kedua?
 
-**Kunci: D.** Benda dari kedua baki tidak hilang saat dipindah: 5+5=10.
+- **A.** 10
+- **B.** 11
+- **C.** 13
+- **D.** 12
 
-## 65. Sulit
+**Kunci: D.** Awalnya 5 + 5 = 10. Dua keping baru membuat total 12. Pemindahan tidak mengubah total.
 
-Tiga bilangan dijumlahkan menjadi 14. Bilangan tengah 2, bilangan pertama 7. Berapa bilangan terakhir?
+## 65. Sulit — ID 6198
 
-A. 6
-B. 7
-C. 5
-D. 4
+Tiga anak berbagi 18 biji. Anak pertama mendapat 5. Anak kedua mendapat 1 lebih banyak daripada anak pertama. Berapa bagian anak ketiga?
 
-**Kunci: C.** Kurangi jumlah dengan dua bilangan yang diketahui: 14-7-2=5.
+- **A.** 6
+- **B.** 8
+- **C.** 7
+- **D.** 12
 
-## 66. Sulit
+**Kunci: C.** Anak kedua mendapat 6. Kedua anak memperoleh 11 bersama. Tujuh biji melengkapi jumlah 18.
 
-Dari 7+2, kita ingin memperoleh 10. Berapa satuan yang harus ditambahkan pada bilangan kedua saja?
+## 66. Sulit — ID 6200
 
-A. 3
-B. 1
-C. 0
-D. 2
+Tanpa menghitung ulang kedua sisi dari awal, ubahlah 9 + 7 menjadi penjumlahan yang diawali 12 tetapi hasilnya tetap sama.
 
-**Kunci: B.** Jumlah awal 7+2=9. Agar menjadi 10, perlu 10-9=1 tambahan pada suku kedua.
+- **A.** 12 + 5
+- **B.** 12 + 4
+- **C.** 12 + 7
+- **D.** 12 + 3
 
-## 67. Sulit
+**Kunci: B.** Angka 9 bertambah 3 menjadi 12. Agar total tetap 16, angka 7 dikurangi 3 menjadi 4.
 
-Tiga bilangan berurutan berjumlah 6. Berapa bilangan yang berada di tengah?
+## 67. Sulit — ID 6202
 
-A. 2
-B. 1
-C. 3
-D. 4
+Reno ingin memilih dua kartu berbeda dari 2, 5, 6, dan 9. Berapa banyak pilihan pasangan dengan jumlah lebih dari 10?
 
-**Kunci: A.** Tiga bilangan berurutan yang cocok adalah 1, 2, 3; jumlahnya 6. Bilangan tengah 2.
+- **A.** 4
+- **B.** 2
+- **C.** 3
+- **D.** 5
 
-## 68. Sulit
+**Kunci: A.** Pasangan yang memenuhi ialah 2 dan 9, 5 dan 6, 5 dan 9, serta 6 dan 9. Ada empat pasangan.
 
-Dua kelompok sama besar masing-masing berisi sejumlah benda yang sama. Setelah ditambah 1 benda tunggal, jumlahnya 9. Berapa isi tiap kelompok?
+## 68. Sulit — ID 6204
 
-A. 3
-B. 5
-C. 6
-D. 4
+Di baris pertama ada 6 anak dan di baris kedua ada 9 anak. Tiga anak baru bebas memilih salah satu baris. Agar jumlah anak di kedua baris sama, bagaimana caranya?
 
-**Kunci: D.** Kurangi benda tunggal: 9-1=8. Bagian yang tersisa terbagi sama menjadi dua kelompok, masing-masing 4.
+- **A.** Semua masuk baris kedua.
+- **B.** Satu ke pertama, dua ke kedua.
+- **C.** Dua ke pertama, satu ke kedua.
+- **D.** Semua masuk baris pertama.
 
-## 69. Sulit
+**Kunci: D.** Baris pertama menjadi 6 + 3 = 9, sama dengan baris kedua.
 
-Dua bilangan berjumlah 8. Bilangan pertama 3. Bilangan kedua dua lebih besar daripada bilangan pertama. Berapa bilangan kedua?
+## 69. Sulit — ID 6206
 
-A. 6
-B. 7
-C. 5
-D. 4
+Dua kotak berisi total 16 kelereng. Isi kotak kiri kurang dari 8. Kedua kotak berisi bilangan genap. Isi kedua kotak berbeda paling sedikit 4 dan paling banyak 6. Berapa isi kotak kiri?
 
-**Kunci: C.** Bilangan kedua ditentukan langsung oleh selisihnya: 3+2=5. Pemeriksaan: 3+5=8.
+- **A.** 4
+- **B.** 8
+- **C.** 6
+- **D.** 2
 
-## 70. Sulit
+**Kunci: C.** Pasangan genap yang totalnya 16 ialah 2 dan 14, 4 dan 12, 6 dan 10, 8 dan 8. Hanya 6 dan 10 berselisih antara 4 dan 6, serta kiri kurang dari 8.
 
-Sebuah bilangan 2 ditambah 6, lalu ditambah 3, menghasilkan 11. Berapa hasil jika urutannya dibalik: 2 ditambah 3, lalu ditambah 6?
+## 70. Sulit — ID 6208
 
-A. 13
-B. 11
-C. 10
-D. 12
+Tiga wadah berisi 15 buah. Wadah kedua berisi dua buah lebih banyak daripada yang pertama. Wadah ketiga berisi dua buah lebih banyak daripada yang kedua. Berapa isi wadah kedua?
 
-**Kunci: B.** Mengubah urutan dua tambahan tidak mengubah jumlah: 2+3+6=11.
+- **A.** 4
+- **B.** 5
+- **C.** 6
+- **D.** 7
 
-## 71. Sulit
+**Kunci: B.** Isi wadah cocok dengan 3, 5, dan 7. Jumlahnya lima belas.
 
-Tiga kartu berjumlah 9. Kartu tengah bernilai 4; kartu pertama 1. Berapa nilai kartu ketiga?
+## 71. Sulit — ID 6210
 
-A. 4
-B. 3
-C. 5
-D. 6
+Empat kartu bertuliskan 2, 5, 7, dan 9. Kartu mana yang dapat dipasangkan dengan dua kartu berbeda untuk memperoleh hasil 11 dan 14?
 
-**Kunci: A.** Jumlah dua kartu yang diketahui 1+4=5. Sisanya 9-5=4.
+- **A.** 9
+- **B.** 2
+- **C.** 5
+- **D.** 7
 
-## 72. Sulit
+**Kunci: A.** Kartu 9 dapat dipasangkan dengan 2 untuk memperoleh 11, dan dengan 5 untuk memperoleh 14. Tidak ada kartu lain yang dapat membentuk kedua hasil itu.
 
+## 72. Sulit — ID 6212
 
 
-![Ilustrasi soal](gambar/ditinjau-072-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-072-1.png)
 
-Semua benda dari dua baki pada gambar dipindah ke satu wadah. Berapa benda di dalam wadah?
 
-A. 9
-B. 11
-C. 12
-D. 10
+Dari baki atas, beberapa keping dipindahkan ke baki bawah hingga kedua baki sama banyak. Berapa keping yang harus dipindahkan?
 
-**Kunci: D.** Benda dari kedua baki tidak hilang saat dipindah: 7+3=10.
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-## 73. Sulit
+**Kunci: D.** Awalnya 7 dan 3, total 10. Pindahkan 2 dari atas ke bawah sehingga tiap baki berisi 5.
 
-Tiga bilangan dijumlahkan menjadi 14. Bilangan tengah 2, bilangan pertama 5. Berapa bilangan terakhir?
+## 73. Sulit — ID 6214
 
-A. 8
-B. 9
-C. 7
-D. 6
+Ari dan Bima bersama punya 13 kartu. Bima dan Cici bersama punya 11 kartu. Ari punya 2 kartu lebih banyak daripada Cici. Bila Cici punya 4 kartu, berapa jumlah kartu ketiganya?
 
-**Kunci: C.** Kurangi jumlah dengan dua bilangan yang diketahui: 14-5-2=7.
+- **A.** 15
+- **B.** 16
+- **C.** 17
+- **D.** 24
 
-## 74. Sulit
+**Kunci: C.** Bima punya 7, Ari 6. Jumlahnya 6 + 7 + 4 = 17.
 
-Dari 3+3, kita ingin memperoleh 7. Berapa satuan yang harus ditambahkan pada bilangan kedua saja?
+## 74. Sulit — ID 6216
 
-A. 3
-B. 1
-C. 0
-D. 2
+Tiga kartu berbeda diambil dari 2, 3, 5, 6, dan 8. Jumlah ketiganya harus paling sedikit 14. Berapa jumlah terkecil yang dapat dibuat?
 
-**Kunci: B.** Jumlah awal 3+3=6. Agar menjadi 7, perlu 7-6=1 tambahan pada suku kedua.
+- **A.** 13
+- **B.** 14
+- **C.** 15
+- **D.** 16
 
-## 75. Sulit
+**Kunci: B.** Kartu 3, 5, dan 6 menghasilkan 14. Karena sudah tepat pada batas minimum, tidak ada jumlah yang lebih kecil dan masih memenuhi syarat.
 
-Tiga bilangan berurutan berjumlah 9. Berapa bilangan yang berada di tengah?
+## 75. Sulit — ID 6218
 
-A. 3
-B. 2
-C. 4
-D. 5
+Empat kotak berjajar berisi 2, 4, 6, dan 7 kelereng dalam urutan yang belum diketahui. Kotak pertama dan kedua berjumlah 9. Kotak kedua dan ketiga berjumlah 11. Berapa isi kotak keempat?
 
-**Kunci: A.** Tiga bilangan berurutan yang cocok adalah 2, 3, 4; jumlahnya 9. Bilangan tengah 3.
+- **A.** 6
+- **B.** 2
+- **C.** 4
+- **D.** 7
 
-## 76. Sulit
+**Kunci: A.** Pasangan yang berjumlah 9 adalah 2 dan 7. Pasangan yang berjumlah 11 adalah 4 dan 7. Jadi kotak kedua berisi 7, kotak pertama 2, dan ketiga 4. Sisa 6 mengisi kotak terakhir.
 
-Dua kelompok sama besar masing-masing berisi sejumlah benda yang sama. Setelah ditambah 2 benda tunggal, jumlahnya 6. Berapa isi tiap kelompok?
+## 76. Sulit — ID 6220
 
-A. 1
-B. 3
-C. 4
-D. 2
+Mila punya 4 kancing. Ia dapat mengambil paket isi 2 atau isi 5, sebanyak yang diperlukan. Ia ingin tepat 15 kancing, dengan mengambil jumlah paket paling sedikit. Berapa paket yang dipakai?
 
-**Kunci: D.** Kurangi benda tunggal: 6-2=4. Bagian yang tersisa terbagi sama menjadi dua kelompok, masing-masing 2.
+- **A.** 3
+- **B.** 5
+- **C.** 6
+- **D.** 4
 
-## 77. Sulit
+**Kunci: D.** Perlu tambahan 11. Satu paket 5 dan tiga paket 2 menjadi 11. Tiga paket hanya bisa berjumlah 6, 9, 12, atau 15.
 
-Dua bilangan berjumlah 10. Bilangan pertama 4. Bilangan kedua dua lebih besar daripada bilangan pertama. Berapa bilangan kedua?
+## 77. Sulit — ID 6222
 
-A. 7
-B. 8
-C. 6
-D. 5
+Dua kotak memuat 8 dan 6 bola. Dita menambah jumlah bola yang sama ke masing-masing kotak. Jumlah gabungan kini 20. Berapa isi kotak yang semula lebih sedikit?
 
-**Kunci: C.** Bilangan kedua ditentukan langsung oleh selisihnya: 4+2=6. Pemeriksaan: 4+6=10.
+- **A.** 7
+- **B.** 8
+- **C.** 9
+- **D.** 10
 
-## 78. Sulit
+**Kunci: C.** Total bertambah 6, yang dibagi dua sama banyak menjadi 3. Kotak kedua kini 6 + 3 = 9.
 
-Sebuah bilangan 3 ditambah 4, lalu ditambah 4, menghasilkan 11. Berapa hasil jika urutannya dibalik: 3 ditambah 4, lalu ditambah 4?
+## 78. Sulit — ID 6224
 
-A. 13
-B. 11
-C. 10
-D. 12
+Raka menaruh kartu angka berbeda pada tiga tempat. Kartu pertama dan kedua berjumlah 12. Kartu pertama dan ketiga berjumlah 13. Jika kartu kedua dan ketiga berjumlah 11, berapa angka pada kartu pertama?
 
-**Kunci: B.** Mengubah urutan dua tambahan tidak mengubah jumlah: 3+4+4=11.
+- **A.** 5
+- **B.** 7
+- **C.** 6
+- **D.** 8
 
-## 79. Sulit
+**Kunci: B.** Jika kartu pertama 7, kartu kedua 5 dan kartu ketiga 6. Kedua kartu terakhir berjumlah 11. Jika kartu pertama lebih kecil dari 7, jumlah kedua kartu terakhir lebih besar dari 11; jika lebih besar, jumlahnya lebih kecil.
 
-Tiga kartu berjumlah 11. Kartu tengah bernilai 4; kartu pertama 4. Berapa nilai kartu ketiga?
+## 79. Sulit — ID 6226
 
-A. 3
-B. 2
-C. 4
-D. 5
+Sebuah pion berada di angka 4. Setiap kali melompat, pion maju 2 atau 5 angka. Setelah tepat tiga lompatan, pion berada di angka 13. Berapa kali pion melompat 5 angka?
 
-**Kunci: A.** Jumlah dua kartu yang diketahui 4+4=8. Sisanya 11-8=3.
+- **A.** 1
+- **B.** 0
+- **C.** 2
+- **D.** 3
 
-## 80. Sulit
+**Kunci: A.** Tiga lompatan perlu total 9. Satu lompatan 5 dan dua lompatan 2 memberikan 5 + 2 + 2 = 9.
 
+## 80. Sulit — ID 6228
 
 
-![Ilustrasi soal](gambar/ditinjau-080-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-080-1.png)
 
-Semua benda dari dua baki pada gambar dipindah ke satu wadah. Berapa benda di dalam wadah?
 
-A. 8
-B. 10
-C. 11
-D. 9
+Siapkan keping tambahan agar kedua baki sama banyak, dengan jumlah akhir keduanya 16. Berapa keping tambahan yang masuk ke baki atas?
 
-**Kunci: D.** Benda dari kedua baki tidak hilang saat dipindah: 3+6=9.
+- **A.** 2
+- **B.** 4
+- **C.** 7
+- **D.** 5
 
-## 81. Sulit
+**Kunci: D.** Terlihat 3 keping di atas dan 6 di bawah. Jika kedua baki total 16 dan sama banyak, masing-masing harus 8. Baki atas perlu 5.
 
-Tiga bilangan dijumlahkan menjadi 14. Bilangan tengah 2, bilangan pertama 3. Berapa bilangan terakhir?
+## 81. Sulit — ID 6230
 
-A. 10
-B. 11
-C. 9
-D. 8
+Luki memilih dua kartu berbeda dari 1 sampai 9. Jumlahnya 15. Ia mengganti salah satu kartu dengan 5 sehingga jumlah baru 13. Apa pasangan kartu semula?
 
-**Kunci: C.** Kurangi jumlah dengan dua bilangan yang diketahui: 14-3-2=9.
+- **A.** 6 dan 9
+- **B.** 5 dan 9
+- **C.** 7 dan 8
+- **D.** 7 dan 9
 
-## 82. Sulit
+**Kunci: C.** Jumlah baru 13 berarti kartu yang tidak diganti adalah 8, sebab 8 + 5 = 13. Kartu pasangan awalnya 7 agar jumlah awal 15.
 
-Dari 5+4, kita ingin memperoleh 10. Berapa satuan yang harus ditambahkan pada bilangan kedua saja?
+## 82. Sulit — ID 6232
 
-A. 3
-B. 1
-C. 0
-D. 2
+Kotak A berisi 7 bola dan B berisi 5. Tambahkan 4 bola baru semuanya ke satu kotak. Lalu pindahkan 1 bola dari A ke B. Jika akhirnya A berisi 10, bagaimana jumlah akhir kedua kotak?
 
-**Kunci: B.** Jumlah awal 5+4=9. Agar menjadi 10, perlu 10-9=1 tambahan pada suku kedua.
+- **A.** A 8, B 8
+- **B.** A 10, B 6
+- **C.** A 6, B 10
+- **D.** A 11, B 5
 
-## 83. Sulit
+**Kunci: B.** Empat bola baru menambah jumlah menjadi 16. A akhir 10 berarti B 6. Ini terjadi jika 4 bola masuk A, lalu satu berpindah ke B.
 
-Tiga bilangan berurutan berjumlah 12. Berapa bilangan yang berada di tengah?
+## 83. Sulit — ID 6234
 
-A. 4
-B. 3
-C. 5
-D. 6
+Tika memilih dua kartu berbeda dari 2, 4, 5, 8, dan 9. Jumlah kedua kartu lebih besar dari 12 tetapi kurang dari 16. Jika salah satu kartu diganti kartu 2 yang belum dipakai, jumlahnya menjadi 10. Pasangan awalnya apa?
 
-**Kunci: A.** Tiga bilangan berurutan yang cocok adalah 3, 4, 5; jumlahnya 12. Bilangan tengah 4.
+- **A.** 5 dan 8
+- **B.** 4 dan 9
+- **C.** 5 dan 9
+- **D.** 8 dan 9
 
-## 84. Sulit
+**Kunci: A.** Karena 2 + 8 = 10, kartu 8 tetap dipakai. Kartu lain semula 5: 5 + 8 = 13. Pasangan 8 dan 9 berjumlah 17, melewati batas.
 
-Dua kelompok sama besar masing-masing berisi sejumlah benda yang sama. Setelah ditambah 3 benda tunggal, jumlahnya 13. Berapa isi tiap kelompok?
+## 84. Sulit — ID 6236
 
-A. 4
-B. 6
-C. 7
-D. 5
+Ada tiga kartu dengan bilangan berbeda yang berurutan. Jumlah dua kartu terbesar adalah 13. Berapa jumlah ketiga kartu?
 
-**Kunci: D.** Kurangi benda tunggal: 13-3=10. Bagian yang tersisa terbagi sama menjadi dua kelompok, masing-masing 5.
+- **A.** 16
+- **B.** 17
+- **C.** 19
+- **D.** 18
 
-## 85. Sulit
+**Kunci: D.** Dua terbesar adalah 6 dan 7. Kartu terkecil 5, sehingga total 5 + 6 + 7 = 18.
 
-Dua bilangan berjumlah 12. Bilangan pertama 5. Bilangan kedua dua lebih besar daripada bilangan pertama. Berapa bilangan kedua?
+## 85. Sulit — ID 6238
 
-A. 8
-B. 9
-C. 7
-D. 6
+Tersedia tiga kotak isi 4, 6, dan 9 kelereng. Tono mempunyai 3 kelereng sendiri. Ia boleh mengambil dua kotak utuh. Ia ingin total paling dekat dengan 18 tanpa melebihi 18. Berapa total yang dapat diperoleh?
 
-**Kunci: C.** Bilangan kedua ditentukan langsung oleh selisihnya: 5+2=7. Pemeriksaan: 5+7=12.
+- **A.** 13
+- **B.** 16
+- **C.** 18
+- **D.** 17
 
-## 86. Sulit
+**Kunci: C.** Pilihan total 3 + 4 + 6 = 13, 3 + 4 + 9 = 16, atau 3 + 6 + 9 = 18. Yang terakhir tepat pada target.
 
-Sebuah bilangan 4 ditambah 2, lalu ditambah 5, menghasilkan 11. Berapa hasil jika urutannya dibalik: 4 ditambah 5, lalu ditambah 2?
+## 86. Sulit — ID 6240
 
-A. 13
-B. 11
-C. 10
-D. 12
+Jumlah pensil Pita dan Sela adalah 14. Sela memberikan 2 pensilnya kepada Pita. Setelah itu Pita punya 4 pensil lebih banyak daripada Sela. Berapa jumlah pensil Sela sebelum diberikan?
 
-**Kunci: B.** Mengubah urutan dua tambahan tidak mengubah jumlah: 4+5+2=11.
+- **A.** 5
+- **B.** 7
+- **C.** 6
+- **D.** 9
 
-## 87. Sulit
+**Kunci: B.** Sesudah dipindah, pasangan yang totalnya 14 dan berbeda 4 adalah 9 dan 5. Sebelum memberi dua, Sela punya 5 + 2 = 7.
 
-Tiga kartu berjumlah 11. Kartu tengah bernilai 4; kartu pertama 2. Berapa nilai kartu ketiga?
+## 87. Sulit — ID 6242
 
-A. 5
-B. 4
-C. 6
-D. 7
+Ada empat kantong isi 3, 4, 5, dan 6 biji. Susun kantong menjadi dua kelompok, masing-masing dua kantong, supaya kedua kelompok berisi biji sama banyak. Kantong isi 3 harus bersama kantong isi ...
 
-**Kunci: A.** Jumlah dua kartu yang diketahui 2+4=6. Sisanya 11-6=5.
+- **A.** 6
+- **B.** 4
+- **C.** 5
+- **D.** 3
 
-## 88. Sulit
+**Kunci: A.** Total 18, jadi tiap kelompok harus 9. Kantong 3 cocok dengan kantong 6.
 
+## 88. Sulit — ID 6244
 
 
-![Ilustrasi soal](gambar/ditinjau-088-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-088-1.png)
 
-Semua benda dari dua baki pada gambar dipindah ke satu wadah. Berapa benda di dalam wadah?
 
-A. 8
-B. 10
-C. 11
-D. 9
+Tambahkan tepat 5 keping baru ke kedua baki. Jika setelah penambahan baki atas harus berisi 2 keping lebih banyak daripada baki bawah, berapa keping baru yang masuk ke baki bawah?
 
-**Kunci: D.** Benda dari kedua baki tidak hilang saat dipindah: 5+4=9.
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-## 89. Sulit
+**Kunci: D.** Awalnya 5 di atas dan 4 di bawah. Total akhir 14 dengan selisih 2, yaitu 8 dan 6. Baki bawah perlu 2 tambahan.
 
-Tiga bilangan dijumlahkan menjadi 14. Bilangan tengah 2, bilangan pertama 6. Berapa bilangan terakhir?
+## 89. Sulit — ID 6246
 
-A. 7
-B. 8
-C. 6
-D. 5
+Dua bilangan berbeda dipilih dari 1 sampai 9. Jumlahnya 17. Dodi berkata bahwa salah satunya 7. Mengapa itu tidak mungkin?
 
-**Kunci: C.** Kurangi jumlah dengan dua bilangan yang diketahui: 14-6-2=6.
+- **A.** Angka 7 tidak boleh dipakai.
+- **B.** Jumlah 17 hanya dari 7 + 9.
+- **C.** Pasangannya harus 10.
+- **D.** Kedua bilangan harus sama.
 
-## 90. Sulit
+**Kunci: C.** Agar 7 mencapai 17, harus ditambah 10. Namun 10 di luar pilihan 1–9.
 
-Dari 7+5, kita ingin memperoleh 13. Berapa satuan yang harus ditambahkan pada bilangan kedua saja?
+## 90. Sulit — ID 6248
 
-A. 3
-B. 1
-C. 0
-D. 2
+Ada tiga kartu berjajar berisi angka berbeda: 3, 5, dan 8. Jumlah kartu pertama dan kedua lebih besar daripada jumlah kartu kedua dan ketiga. Kartu kedua adalah 3. Bilangan pada kartu pertama adalah ...
 
-**Kunci: B.** Jumlah awal 7+5=12. Agar menjadi 13, perlu 13-12=1 tambahan pada suku kedua.
+- **A.** 5
+- **B.** 8
+- **C.** 3
+- **D.** 11
 
-## 91. Sulit
+**Kunci: B.** Kedua jumlah memuat kartu tengah 3. Agar jumlah pertama lebih besar, kartu pertama harus 8, bukan 5.
 
-Tiga bilangan berurutan berjumlah 15. Berapa bilangan yang berada di tengah?
+## 91. Sulit — ID 6250
 
-A. 5
-B. 4
-C. 6
-D. 7
+Ada kartu 1, 3, 5, 7, dan 9. Bentuk dua pasangan: satu berjumlah 10, satu lagi 12. Setiap kartu hanya boleh dipakai sekali. Kartu mana yang tersisa?
 
-**Kunci: A.** Tiga bilangan berurutan yang cocok adalah 4, 5, 6; jumlahnya 15. Bilangan tengah 5.
+- **A.** 3
+- **B.** 1
+- **C.** 5
+- **D.** 7
 
-## 92. Sulit
+**Kunci: A.** Pasangan 10 adalah 1 dan 9 atau 3 dan 7. Jika memakai 3 dan 7, sisa kartu 1, 5, 9 tidak dapat membentuk 12. Karena itu, gunakan 1 dan 9 untuk 10, serta 5 dan 7 untuk 12. Kartu 3 tersisa.
 
-Dua kelompok sama besar masing-masing berisi sejumlah benda yang sama. Setelah ditambah 4 benda tunggal, jumlahnya 10. Berapa isi tiap kelompok?
+## 92. Sulit — ID 6252
 
-A. 2
-B. 4
-C. 5
-D. 3
+Ada 5 apel di keranjang. Pagi ditambahkan beberapa apel. Sore ditambahkan dua lebih banyak daripada tambahan pagi. Kini ada 17 apel. Berapa apel ditambahkan sore?
 
-**Kunci: D.** Kurangi benda tunggal: 10-4=6. Bagian yang tersisa terbagi sama menjadi dua kelompok, masing-masing 3.
+- **A.** 5
+- **B.** 6
+- **C.** 8
+- **D.** 7
 
-## 93. Sulit
+**Kunci: D.** Tambahan total 12. Dua tambahan yang berbeda 2 dan berjumlah 12 adalah 5 dan 7. Sore mendapat 7.
 
-Dua bilangan berjumlah 14. Bilangan pertama 6. Bilangan kedua dua lebih besar daripada bilangan pertama. Berapa bilangan kedua?
+## 93. Sulit — ID 6254
 
-A. 9
-B. 10
-C. 8
-D. 7
+Kotak A punya 4 kelereng, B punya 6, C punya 7. Tersedia 3 kelereng baru. Agar ketiga kotak punya jumlah berbeda dan kotak A menjadi lebih banyak daripada B, semua kelereng baru harus masuk ke mana?
 
-**Kunci: C.** Bilangan kedua ditentukan langsung oleh selisihnya: 6+2=8. Pemeriksaan: 6+8=14.
+- **A.** A
+- **B.** B
+- **C.** Tidak dapat memenuhi kedua syarat.
+- **D.** C
 
-## 94. Sulit
+**Kunci: C.** A paling banyak menjadi 7 jika menerima ketiganya. Itu lebih banyak dari B, tetapi sama dengan C. Bila A menerima kurang dari tiga, A tidak bisa melebihi B.
 
-Sebuah bilangan 5 ditambah 5, lalu ditambah 2, menghasilkan 12. Berapa hasil jika urutannya dibalik: 5 ditambah 2, lalu ditambah 5?
+## 94. Sulit — ID 6256
 
-A. 14
-B. 12
-C. 11
-D. 13
+Tiga kartu bernilai berbeda, semuanya 1 sampai 9. Dua jumlah dari pasangan kartu adalah 12 dan 13. Kartu yang dipakai pada kedua pasangan itu bernilai 7. Berapa total nilai tiga kartu?
 
-**Kunci: B.** Mengubah urutan dua tambahan tidak mengubah jumlah: 5+2+5=12.
+- **A.** 17
+- **B.** 18
+- **C.** 19
+- **D.** 25
 
-## 95. Sulit
+**Kunci: B.** Pasangan 7 untuk 12 adalah 5. Pasangan 7 untuk 13 adalah 6. Ketiga nilai berjumlah 7 + 5 + 6 = 18.
 
-Tiga kartu berjumlah 13. Kartu tengah bernilai 4; kartu pertama 5. Berapa nilai kartu ketiga?
+## 95. Sulit — ID 6258
 
-A. 4
-B. 3
-C. 5
-D. 6
+Ada tiga kotak berisi 3, 5, dan 7 kancing. Kamu mempunyai 3 kancing tambahan. Kamu ingin dua kotak terkecil saja menjadi sama banyak, sementara kotak ketiga tidak berubah. Apabila semua tambahan harus dipakai ke dua kotak terkecil, apakah itu mungkin?
 
-**Kunci: A.** Jumlah dua kartu yang diketahui 5+4=9. Sisanya 13-9=4.
+- **A.** Tidak, jumlah kedua kotak menjadi 11.
+- **B.** Ya, masing-masing menjadi 5.
+- **C.** Ya, masing-masing menjadi 6.
+- **D.** Tidak, kedua kotak menjadi 10.
 
-## 96. Sulit
+**Kunci: A.** Dua kotak awal berjumlah 8. Ditambah 3 menjadi 11, tidak bisa dibagi menjadi dua kelompok sama banyak.
 
+## 96. Sulit — ID 6260
 
 
-![Ilustrasi soal](gambar/ditinjau-096-1.png)
 
+![Gambar penjumlahan](gambar/ditinjau-096-1.png)
 
-Semua benda dari dua baki pada gambar dipindah ke satu wadah. Berapa benda di dalam wadah?
 
-A. 8
-B. 10
-C. 11
-D. 9
+Keping ditambahkan satu demi satu, semuanya ke baki bawah. Berapa tambahan paling sedikit agar baki bawah berisi lebih banyak daripada baki atas?
 
-**Kunci: D.** Benda dari kedua baki tidak hilang saat dipindah: 7+2=9.
+- **A.** 4
+- **B.** 5
+- **C.** 7
+- **D.** 6
 
-## 97. Sulit
+**Kunci: D.** Baki atas mempunyai 7 keping, baki bawah 2. Lima tambahan membuatnya sama-sama 7; enam tambahan membuat bawah 8.
 
-Tiga bilangan dijumlahkan menjadi 14. Bilangan tengah 2, bilangan pertama 4. Berapa bilangan terakhir?
+## 97. Sulit — ID 6262
 
-A. 9
-B. 10
-C. 8
-D. 7
+Empat kartu bertuliskan 2, 3, 6, dan 8. Dua kartu dipilih. Jika nilainya dijumlah, hasilnya bilangan genap lebih besar dari 8. Berapa pasangan yang memenuhi syarat?
 
-**Kunci: C.** Kurangi jumlah dengan dua bilangan yang diketahui: 14-4-2=8.
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-## 98. Sulit
+**Kunci: C.** 2 + 6 = 8 belum memenuhi. 2 + 8 = 10 dan 6 + 8 = 14 memenuhi. Semua pasangan yang melibatkan 3 berjumlah ganjil.
 
-Dari 3+6, kita ingin memperoleh 10. Berapa satuan yang harus ditambahkan pada bilangan kedua saja?
+## 98. Sulit — ID 6264
 
-A. 3
-B. 1
-C. 0
-D. 2
+Adit, Budi, dan Caca membawa total 20 balok. Adit dan Budi punya sama banyak. Caca membawa 2 lebih banyak daripada Adit. Berapa balok milik Adit?
 
-**Kunci: B.** Jumlah awal 3+6=9. Agar menjadi 10, perlu 10-9=1 tambahan pada suku kedua.
+- **A.** 5
+- **B.** 6
+- **C.** 7
+- **D.** 8
 
-## 99. Sulit
+**Kunci: B.** Jika Adit dan Budi masing-masing 6, Caca punya 8. Jumlah 6 + 6 + 8 = 20. Jumlah lebih kecil atau lebih besar tidak memenuhi.
 
-Tiga bilangan berurutan berjumlah 18. Berapa bilangan yang berada di tengah?
+## 99. Sulit — ID 6266
 
-A. 6
-B. 5
-C. 7
-D. 8
+Tiga kartu berisi bilangan berurutan dengan jumlah 12, disusun dari yang terkecil ke terbesar. Kita boleh membuat satu kartu baru yang menyalin angka pada salah satu kartu lama. Agar jumlah empat kartu menjadi 16, kartu mana yang harus disalin?
 
-**Kunci: A.** Tiga bilangan berurutan yang cocok adalah 5, 6, 7; jumlahnya 18. Bilangan tengah 6.
+- **A.** kartu tengah
+- **B.** kartu terkecil
+- **C.** kartu terbesar
+- **D.** tidak ada kartu yang cocok
 
-## 100. Sulit
+**Kunci: A.** Tiga kartu lama adalah 3, 4, dan 5. Jumlah 12 membutuhkan tambahan 4 agar menjadi 16. Maka salin kartu tengah.
 
-Dua kelompok sama besar masing-masing berisi sejumlah benda yang sama. Setelah ditambah 1 benda tunggal, jumlahnya 13. Berapa isi tiap kelompok?
+## 100. Sulit — ID 6268
 
-A. 5
-B. 7
-C. 8
-D. 6
+Sebuah kotak berisi 5 balok. Kotak lain berisi 8. Tujuh balok baru dibagi ke kedua kotak. Kotak yang semula lebih sedikit harus berakhir dengan 2 balok lebih banyak daripada kotak lain. Berapa balok baru yang harus masuk kotak pertama?
 
-**Kunci: D.** Kurangi benda tunggal: 13-1=12. Bagian yang tersisa terbagi sama menjadi dua kelompok, masing-masing 6.
+- **A.** 4
+- **B.** 5
+- **C.** 7
+- **D.** 6
+
+**Kunci: D.** Jumlah akhir 5 + 8 + 7 = 20. Pasangan yang berbeda 2 adalah 11 dan 9. Kotak pertama harus menjadi 11, sehingga perlu 6 tambahan.

@@ -1,0 +1,51 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "8fcf6e8ab030bfa5b0c4dafba71a9781af8e64922885c4dbbc8fe96dac2de059",
+  "questions_read": 100,
+  "questions_reauthored": 32,
+  "questions_retained": 68,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "37278606cbc10d3fe5f708b1888811a40034e431f9633557e2d4225b492fa4fa",
+  "findings": "All100 read;32 revised68 retained. Correct #7 two colors three elements, #24 separate counts, #43 bilangan not digit, #45 first value not index, #53 compensation, #77 each group2 red2 blue total8 each, #90 replace entire number, #99 enforce straight row and only adjacent one shared side; remove allcaps templates and clarify #62/68/78/85/89/94. Clear explicit repeating rules and steps vs terms, fixed shape values, finite toy-board puzzles and grid, no real-world routing. Eight diagrams. Independent all100 numeric and combinational checks. Shared IDs SD4 all100, SD6 60, SMP7 Olympic program60; same foundational math content, levels/scopes preserved, not a claim grade7 Olympiad depth for shared base questions.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      7,
+      12,
+      17,
+      33,
+      48,
+      79,
+      81,
+      99
+    ],
+    "new_source_count": 8,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "1243a5469089a93b9b9a9699acde91d0414b442970e618fb83c8d742ce8ab9a9",
+    "media_native_sha256": "59e851a71bcaaa82fc5056dd2763d05abe3d97ad31ceee141487bca5bd93c7c3",
+    "media_design_sha256": "2149c764026409e89b672a97dc018f11674add6f757aa238bc8b4c5e883185d5",
+    "visual_review": "Eight diagrams visually verified: red-blue-blue; three initial blocks; line jumps6; four repeating shapes; top4 bottom2/4; clockwise ten-number toy board start3; 3x3 sums30; straight three squares shared sides. Native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/matematika.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33608/",
+    "guide_read": "Fase B grade3 semester2 unit5, original RESEARCH and prior Math2025 Aljabar, CP/TP mapping; addition/subtraction patterns within100, equation balance with concrete shapes and repeated groups. Shared scopes remain foundation of patterns/variables, not full higher-grade depth."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct explicit pattern or missing value,30 alternating rules or balance,40 finite sequences, intersections, inequality, shapes systems, changing states, optimization, deletion and correction",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique existing IDs reviewed,220 shared additional rows synchronized without double counting.",
+    "32 revised,68 retained; eight new diagrams.",
+    "Difficulty editorial, not empirical Olympiad calibration; higher-grade shared foundation not full rigor assessment."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "method": "Provider word boundary gaps, not direct acoustic silence and not a subjective naturalness score.",
+  "before": {
+    "Oh_to_jadi": 0.243,
+    "separuh_to_tinggal": 0.218,
+    "Nah_to_dua": 0.429
+  },
+  "after": {
+    "Oh_to_jadi": 0.0,
+    "separuh_to_berarti": 0.0,
+    "Nah_removed": "Explanatory line starts directly at Dua; no dangling filler or comma."
+  },
+  "interiorCuts": 0,
+  "pitchChange": false,
+  "rate": "Same native B rates for Bima/Nara; +2% Pijar. No time stretch.",
+  "authoredPauses": "Full sentence boundaries remain; they support thinking and shot reactions."
+}

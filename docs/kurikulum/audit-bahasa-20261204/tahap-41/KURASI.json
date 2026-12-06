@@ -1,0 +1,119 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "b3aa4abd12690e61d7ae953bfb6fc69c058005536dd0a1922847608990a5e9fb",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 originals use repeated option/explanation blocks. Critical wrong key/explanations #4 and #9 jangkrik and #5 katak labeled bird. Old70 ordinary bicycle bell attributed to wheel movement, old84 body/benda ambiguous for footsteps, old78 water vs faucet oversimple, #82 fair comparison weak, #97 confuses stopped and sounding source. New source recognition based on actual scenes, human/body, animals, environmental interactions, instruments and ways played, sound versus source and location, original versus imitation and playback, observation and artistic use, feedback and hearing comfort. Six original digital listening clips test discrimination, not falsely represented as actual recordings of instruments or animals.",
+  "selected_post_reading_corrections": {
+    "4": "Explicit observed katak and koak, no bird key.",
+    "5": "Rain striking roof, not false animal category.",
+    "9": "Human humming.",
+    "11": "Some mechanical clocks tick, not universal.",
+    "13": "Interaction of moving sheets.",
+    "19": "Benda buatan distinct from animal sounds.",
+    "22": "Creative imitation is not actual rain.",
+    "24": "Hearing comfort and adult support.",
+    "27": "Human imitation vs actual animal.",
+    "28": "Unknown source recorded as unknown.",
+    "31": "Location does not classify source.",
+    "37": "Same tambourine can be played differently.",
+    "42": "Only active source after bell stops.",
+    "43": "Audio ABCB, fourth matches second.",
+    "45": "Recorded source vs current speaker.",
+    "49": "Audio ABAC, three distinct.",
+    "51": "Class map convention explicitly named.",
+    "57": "Audio ABBA paired positions.",
+    "61": "Regularity does not determine source.",
+    "64": "Vibrating string observed.",
+    "67": "Compare separately, comparable listening conditions.",
+    "70": "Bell explicitly sounded by rider, not wheel.",
+    "74": "Simultaneous sounds remain distinct sources.",
+    "76": "Audio ABBAB, last three BAB.",
+    "78": "Water/container interaction not label alone.",
+    "80": "Read actual map column and add new example.",
+    "82": "Same instrument, two approved ways played.",
+    "83": "Playback source vs recorded content unknown.",
+    "84": "Audio ABM, mixture of A and B.",
+    "87": "Interaction between two objects; proximity does not determine cause.",
+    "88": "Two changed factors cannot be isolated.",
+    "94": "Audio ABAB, no clue in stem gives sequence.",
+    "97": "One source stops, the other continues.",
+    "100": "Report relation of actual sources to story."
+  },
+  "audio": {
+    "manifest_sha256": "dd482d347f479df93fcb5c2b03e884079e9c05ad3bd587c6eeab9de09390bedc",
+    "review_sha256": "1df2511aff32e7f51ca322162c88cdbf6ef21f3b5628f08384d130dc67464cbe",
+    "mp3_files": 6,
+    "decoded_segments": 24,
+    "audio_type": "original nonverbal digital examples, not recordings of real sources",
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "decoded_answer_review": {
+      "status": "decoded_answer_reference_verified",
+      "audio_manifest_sha256": "dd482d347f479df93fcb5c2b03e884079e9c05ad3bd587c6eeab9de09390bedc",
+      "questions": [
+        {
+          "number": 43,
+          "decoded_sequence": "ABCB",
+          "answer": "bunyi kedua",
+          "source_and_copy_sha256": "644af83ca4cbc719c33107a879ebf6894e16ce0f09001fc42b0bfd1c7511e9ff"
+        },
+        {
+          "number": 49,
+          "decoded_sequence": "ABAC",
+          "answer": "tiga macam",
+          "source_and_copy_sha256": "5652bc67fed5562a692ed037502a37d1faa9b960e180e6221ab7b89fe4af7a45"
+        },
+        {
+          "number": 57,
+          "decoded_sequence": "ABBA",
+          "answer": "posisi 1 dan 4, serta 2 dan 3",
+          "source_and_copy_sha256": "03b001db26ffea9adbd2904254ca13e71933e3b289ba611eee8f9f6205d07870"
+        },
+        {
+          "number": 76,
+          "decoded_sequence": "ABBAB",
+          "answer": "B–A–B",
+          "source_and_copy_sha256": "8ed45033278385bcf205d8e5a08e81752284cb1b66b9736c1feb60b6ac246f56"
+        },
+        {
+          "number": 84,
+          "decoded_sequence": "ABM",
+          "answer": "dua contoh sebelumnya berbunyi bersama",
+          "source_and_copy_sha256": "87ea2f1505e25b4a7c0174cef61fc2f8de48f8c062cca63ed59bcfedb1dd81d7"
+        },
+        {
+          "number": 94,
+          "decoded_sequence": "ABAB",
+          "answer": "A–B–A–B",
+          "source_and_copy_sha256": "09c5c0624e4da9c4eb153f754aa0a9cccde62f6626eb74828893993a84788c59"
+        }
+      ],
+      "limits": [
+        "Answer matched to decoded generated sequences; no human listening claim."
+      ]
+    }
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      80
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original source opened: Peta sumber bunyi, ALAM burung kicau; BENDA jam tik-tik; TUBUH tepuk tangan. Source/native pixels matched. New item reads actual column and adds senandung to TUBUH, class convention not universal scientific ontology."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-musik.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+    "guide_read": "PDF layout extraction lines592–615,920–999,1080–1126 actual read: Fase A experiences sounds/rhythm/pitch, environmental inspiration, recognize instruments and sound, safe care, reflection, creativity, audiovisual exploration. Project Pintar local grade1 grouping.",
+    "teacher_book": "https://repositori.kemendikdasmen.go.id/35947/1/Seni_Musik_BG_KLS_I_Rev.pdf search excerpt environmental sounds.",
+    "limits": "Written source-recognition uses described evidence, not auditory guess without sample. Six audio questions use original synthetic digital samples and decoded waveform/sequence evidence, not human listening verification. No hazardous sounds, operational risky procedures or copied recordings. Practice and actual audition still valuable; difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; six original digital audio references added; one original image retained. Rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. No original files removed."
+  ]
+}

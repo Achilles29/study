@@ -1,0 +1,33 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "f1fcb5eef339f3ae378e03b4a393205e3e62eebc14501ea67742d19a55e9a2b9",
+  "questions_read": 30,
+  "questions_reauthored": 30,
+  "questions_retained": 0,
+  "original_questions_read": 30,
+  "editorial_passes": 2,
+  "content_and_editorial_readings": true,
+  "previously_reviewed_rows_preserved": 70,
+  "findings": "Read all30 original items, options, keys and explanations; rewrite nine easy, nine moderate, twelve difficult. Correct broken spacing, clarify grid and map orientation, revise hard problems with scale comparisons, abstract minimum paths, legend constraints, count and area. Retain original #89 image; preserve prior70 and synchronize 64 alias rows.",
+  "images": {
+    "retained_numbers": [
+      89
+    ],
+    "retained_media_sha256": "1b15941f49b963f6ddd4b6a89e3b66648a29d623806d55ed21e1e82ac02fa57e",
+    "source_image_references": 1,
+    "new": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-04-sd/pengayaan-sosial-olimpiade-ips.md",
+    "source": "Local Fase B Unit 1 and BIG Atlas Junior map legend and scale definitions; use only fictitious maps and game models, no real-world sensitive routes.",
+    "support_sources": [
+      "https://big.go.id/uploads/ebook/EBookGeospasial/21/FAIsi_AtlasJuniorBIGEdisi2019.pdf#page=92",
+      "https://big.go.id/assets/download/sni/SNI/19.%20SNI%206502.3-2010%20Spesifikasi%20penyajian%20peta%20rupa%20bumi%2050.000.pdf#page=7"
+    ]
+  },
+  "limits": [
+    "30 newly reviewed unique IDs; previously reviewed 70 preserved exactly.",
+    "Editorial difficulty, not empirically calibrated competition items.",
+    "No empirical contest calibration; arithmetic independently enumerated."
+  ]
+}

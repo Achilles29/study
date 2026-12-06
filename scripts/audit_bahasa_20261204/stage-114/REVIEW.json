@@ -1,0 +1,115 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "533808c5392258d40392ab0a3e80593cc29dc64549c769e4a768eb4e65cf6553",
+  "questions_read": 100,
+  "questions_reauthored": 33,
+  "questions_retained": 67,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "4e9b99c6c2ea817de3c730d15ad071bed0fca9380cdbf8759949a6bea1b232ba",
+  "findings": "All 100 originals individually read. 67 retained with specific rationale; 33 revised for operation direction, target equality, model counts, part-whole bars, reverse checks, alternative methods, range, exact changes and constraints. #7 explicitly rightward, #80 addition/subtraction rather than stray place-value enumeration, #81 grid total under100, #87 two constraints (sum and difference), #96 two transfers plus changes. All100 mathematical keys, including40 difficult, independently checked.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "new_numbers": [
+      6,
+      7,
+      8,
+      11,
+      16,
+      18,
+      32,
+      40,
+      47,
+      53,
+      81,
+      87
+    ],
+    "new_source_count": 12,
+    "media_design_sha256": "d15ba262dd3a006cdb9847e56454638d3932596aaa7a00a8377346f1f8fef68f",
+    "media_source_sha256": "37321670023b461fc84862f85bce7f12df9346e3b5e8715b77c3e92528f0fc26",
+    "media_native_sha256": "1cf20b0794cd5fdc6a1227f5f623297d1b6ef8dec24e80faf59e91a378c101dd",
+    "visual_review": "All 12 illustrations viewed in three sheets; checked score, rabbit start/direction, two groups10, manik counts and negative marking, line direction 88 to80, bar totals and part labels, sequential table, 2x2 row/column sums and six cards.",
+    "cards": {
+      "6": {
+        "file": "revisi-mat2-tambah-kurang-006.png",
+        "answer": "62",
+        "description": "92 minus30"
+      },
+      "7": {
+        "file": "revisi-mat2-tambah-kurang-007.png",
+        "answer": "20",
+        "description": "rabbit starts 19, one step right to20"
+      },
+      "8": {
+        "file": "revisi-mat2-tambah-kurang-008.png",
+        "answer": "76",
+        "description": "56 plus two packs10"
+      },
+      "11": {
+        "file": "revisi-mat2-tambah-kurang-011.png",
+        "answer": "27 + 3 = 30",
+        "description": "two tens7 loose plus3"
+      },
+      "16": {
+        "file": "revisi-mat2-tambah-kurang-016.png",
+        "answer": "53",
+        "description": "six rods one crossed out and three units"
+      },
+      "18": {
+        "file": "revisi-mat2-tambah-kurang-018.png",
+        "answer": "80",
+        "description": "88 minus8 equals80"
+      },
+      "32": {
+        "file": "revisi-mat2-tambah-kurang-032.png",
+        "answer": "46",
+        "description": "whole74 one part28 other46"
+      },
+      "40": {
+        "file": "revisi-mat2-tambah-kurang-040.png",
+        "answer": "45",
+        "description": "27 plus18"
+      },
+      "47": {
+        "file": "revisi-mat2-tambah-kurang-047.png",
+        "answer": "53",
+        "description": "45+18−10"
+      },
+      "53": {
+        "file": "revisi-mat2-tambah-kurang-053.png",
+        "answer": "48 sentimeter",
+        "description": "whole95 cm left47 right48"
+      },
+      "81": {
+        "file": "revisi-mat2-tambah-kurang-081.png",
+        "answer": "57",
+        "description": "top42 bottom50 left35 top left17, right57"
+      },
+      "87": {
+        "file": "revisi-mat2-tambah-kurang-087.png",
+        "answer": "12 dan 36",
+        "description": "remaining12 and36 sum48 difference24"
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/matematika.md",
+    "guide_sha256": "0b35d66142f98d3d3c3afa299cfb30085bc8e314e2b2086964ae216e2045f306",
+    "guide_read": "Official Panduan Matematika Fase A lines668–698, number sense to100, reading, writing, place value, ordering, composition/decomposition; concrete formal operations to20. Local semester1 unit02; arithmetic beyond20 is explicitly enrichment of concrete addition/subtraction, not a claim of compulsory Fase A arithmetic beyond20."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 operations and concrete models;30 multiple stages, inverse and compensation;40 enumeration, range, equalities, transfer constraints and grid",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 33 revised and 67 retained with exact original content and versions; no new questions.",
+    "12 new illustrations; none removed.",
+    "Addition/subtraction challenge up to100, arithmetic beyond formal Fase A as enrichment; no empirical Olympiad calibration.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "76638a06edbe1b4fe8c4095c395d7ea5490ebc15b88d8ebf5b76a68c706fd97f",
+  "questions_read": 100,
+  "questions_reauthored": 72,
+  "questions_retained": 28,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "aa4bfba0b95b605b752b45c387e4732c2d030e2620d7e9abaf68c50af2a8ac7e",
+  "findings": "100 original and final items read. 72 revised,28 retained. Everyday inference errors, relevance, coverage, circular references, counterexamples, assumptions, claims and bounds. #61 redesigned to verify two directions after revealing red and odd cards, avoids repeating stage281 #67; original old-model proof replaced. #73 simultaneous complete inspection and duplicated entries clarified. #2/13/29/32/33/35/40/67/70/78/81/100 use benign cards, reading, or symbolic comparisons. #49/86 neutral questioning, no implied accusation. Two original diagrams kept, three new. Original finite verifier 37 aspects rerun with #61 updated; 40 semantic proofs.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      61,
+      68
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      31,
+      67,
+      84
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "55c8e57d6e9f598fff699da42d80d552a9d3eeae9e356f80577349be54b9a988",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "fd019a23d5101e528615f480e733c9a378edea9a165a1a1b07481235eed5a2f5",
+    "media_native_sha256": "750867049d57aa852748a07e99b655d222aa7bd66aa82a1ff50a0994abe41fa0",
+    "media_design_sha256": "f6fc5409637fa8a91b7f6d5bf9dcf6cd25c0e47b552dfa33ca1c441aa3fef3b3",
+    "visual_review": "Two original diagrams and three new tables or cards visually reviewed; exact native pixels. #61 original diagram gives rule I, prompt adds rule II and revealed information.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+    "support_sources": [
+      "https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies",
+      "https://owl.purdue.edu/owl/general_writing/academic_writing/logic_in_argumentative_writing/fallacies.html"
+    ],
+    "guide_read": "Local enrichment semester2 unit4 annual8; original RESEARCH CP Bahasa Indonesia Fase B, interpretation, evidence and discussion; adult source concepts used from original research without rote terminology or adapted tasks. Not compulsory separate subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct distinctions of evidence/relevance,30 applied everyday claims,40 formal reasoning, counterexample, source coverage, ambiguity and constraints",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 180 shared export rows in five packets, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "d3f208c2859d95f32cbeb2c29558fb701abd81d5342a7c98241ec7aa4f6acf30",
+  "scope": "All forty semantic checks; original 32 bounded aspects rerun against original CSV; #63 and #81 independently recalculated for current model.",
+  "original_verifier_sha256": "85d49f5e9b1b3a7395c0dfd83f1a2a87b56a485a2c1e91dade234a82790caf9d",
+  "records": [
+    {
+      "number": 61,
+      "id": 38562,
+      "key": "B",
+      "answer": "5 keping.",
+      "reason": "S+R atau P+T berbiaya lima; satu kartu tidak mencakup tiga fungsi, dua kartu tunggal tidak cukup.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 38564,
+      "key": "B",
+      "answer": "Y, dari pemroses menuju speaker.",
+      "reason": "Masukan, simpan, dan layar berhasil. Dari cabang yang tersisa, hanya Y ke speaker cocok dengan catatan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 38566,
+      "key": "B",
+      "answer": "P, Q, dan R.",
+      "reason": "Satu kartu tiap tipe: PQR masing-masing tiga saluran; PQ hanya satu keluaran, PR satu masukan, QR hanya dua masing-masing.",
+      "updated_capacity_allocations": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "old_model_not_applied": "New explicit one-of-each card limit."
+    },
+    {
+      "number": 64,
+      "id": 38568,
+      "key": "B",
+      "answer": "menit 11",
+      "reason": "Rekam 0–3,3–6,6–9; dengarkan 3–5,6–8,9–11. Rekaman terakhir paling awal menit sembilan dan perlu dua menit lagi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 38570,
+      "key": "C",
+      "answer": "Pada P dan Q, huruf tidak berasal dari ikon sentuh; kartu keyboard masih mungkin menjadi sumber.",
+      "reason": "P gagal syarat mode, Q gagal syarat sentuhan; keduanya tidak menerima huruf melalui ikon sentuh."
+    },
+    {
+      "number": 66,
+      "id": 38572,
+      "key": "A",
+      "answer": "A.",
+      "reason": "B tidak data berarti daya saja; A mendukung daya sehingga keduanya; C data saja.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 38574,
+      "key": "B",
+      "answer": "B.",
+      "reason": "B menerima A serta mengirim ke C; dua kemampuan wajib. A dan C masing-masing hanya satu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 38576,
+      "key": "A",
+      "answer": "tepat muat tanpa ruang sisa",
+      "reason": "Tiga ruang program ditambah delapan foto dan sembilan suara tepat dua puluh.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 38578,
+      "key": "A",
+      "answer": "Detik 9.",
+      "reason": "Masukan selesai pada 2 dan4; proses pada 5 dan8, tampil pada6 dan9. Dua proses serial enam detik plus masukan awal dan tampilan akhir.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 38580,
+      "key": "B",
+      "answer": "Belakang P dan depan R.",
+      "reason": "Urutan depan P, belakang P, depan Q, depan R, belakang R; posisi genap 2 dan4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 38582,
+      "key": "A",
+      "answer": "2 uji.",
+      "reason": "Tiga jenis fungsi, satu uji biner maksimal dua hasil; dua uji memberikan pola 10,01,11.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 38584,
+      "key": "C",
+      "answer": "Pada bagan simulasi, hubungkan fungsi layar B dengan jalur A yang sudah dipastikan benar, kemudian amati apakah B menampilkan hasil.",
+      "reason": "Pada bagan simbol, fungsi B dan jalur A diketahui: jika B bekerja di jalur A maka B baik dan cabang B gagal; jika tidak, fungsi B penyebab."
+    },
+    {
+      "number": 73,
+      "id": 38586,
+      "key": "C",
+      "answer": "B dan Y.",
+      "reason": "A/X berhasil memastikan A dan X baik; B/X gagal berarti B, A/Y gagal berarti Y.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 38588,
+      "key": "A",
+      "answer": "paling banyak tiga hasil berbeda tidak dapat memberi tanda unik untuk empat kemungkinan",
+      "reason": "Empat keadaan memerlukan empat tanda berbeda agar identifikasi satu kali; tiga hasil tidak cukup.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 38590,
+      "key": "D",
+      "answer": "2 tempat, memakai X+C atau A+Y",
+      "reason": "Satu gabungan hanya dua fungsi. X+C atau A+Y masing-masing dua tempat dan tiga fungsi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 38592,
+      "key": "B",
+      "answer": "Jika rekaman pembanding berbunyi, dugaan K bermasalah cocok; jika tetap senyap, dugaan penerima program cocok.",
+      "reason": "Dalam dua hipotesis model, masukan pembanding yang dinyatakan bekerja menghasilkan data bila penerima bekerja. Hasil berbeda pada kedua hipotesis."
+    },
+    {
+      "number": 77,
+      "id": 38594,
+      "key": "C",
+      "answer": "Kamera, pemroses, penyimpanan, layar; biaya 9 keping.",
+      "reason": "Kamera, proses, simpan dan layar berbiaya 2+3+2+2=9; semua lima berbiaya sebelas.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 38596,
+      "key": "A",
+      "answer": "A timur, B barat.",
+      "reason": "A utara menjadi timur, pertukaran dua timur tak berubah, B setengah putaran menjadi barat.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 38598,
+      "key": "D",
+      "answer": "perlu lima lembar dan delapan sisi cetak; kurang satu lembar",
+      "reason": "Dua poster dua lembar dua sisi, tiga kartu tiga lembar enam sisi; total lima lembar delapan sisi, kurang satu lembar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 38600,
+      "key": "A",
+      "answer": "Menit 10.",
+      "reason": "Kamera selesai menit2,4,6; P mencetak 2–6 dan6–10, Q4–8. Gambar terakhir perlu empat menit setelah menit6, jadi batas10.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 38602,
+      "key": "D",
+      "answer": "Keduanya aktif tidak cocok dengan satu masukan sah pada aturan program tersebut.",
+      "reason": "Masukan gelap memberi (bunyi aktif,lampu mati), terang memberi (bunyi mati,lampu aktif). Tidak ada keadaan keduanya aktif.",
+      "updated_truth_table": [
+        [
+          false,
+          [
+            false,
+            true
+          ]
+        ],
+        [
+          true,
+          [
+            true,
+            false
+          ]
+        ]
+      ],
+      "old_model_not_applied": "Original truth-table second output formula was incorrect; independent corrected table."
+    },
+    {
+      "number": 82,
+      "id": 38604,
+      "key": "A",
+      "answer": "A versi sebelum perubahan dan B.",
+      "reason": "A disalin sebelum edit dan B sebelum dihapus. S tidak disinkronkan dan penutupan hanya mengosongkan T.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 38606,
+      "key": "A",
+      "answer": "Simbol dapat mencapai penyimpanan, tetapi tidak dapat mencapai layar menurut diagram.",
+      "reason": "Tombol→B→penyimpanan tersedia. Tidak ada panah B→A; layar hanya dari A.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 38608,
+      "key": "A",
+      "answer": "B, C, D; berikutnya B keluar.",
+      "reason": "Sebelum detik9 ada A–D, kapasitas tiga mempertahankan BCD; ketika E datang B keluar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 38610,
+      "key": "B",
+      "answer": "Masukan masih bekerja meskipun satu sumber bunyi berhenti.",
+      "reason": "Bunyi lonceng tetap diterima pada ronde kedua walaupun sumber cerita mati; fungsi masukan tidak sama dengan sumber bunyi."
+    },
+    {
+      "number": 86,
+      "id": 38612,
+      "key": "B",
+      "answer": "2",
+      "reason": "Hanya bilangan 2 berada sekaligus pada himpunan genap 2,4,6 dan tidak tampil 1,2,3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 38614,
+      "key": "B",
+      "answer": "Empat kartu terpisah dapat ditampung dengan H, atau kartu gabungan bersama layar/printer langsung memakai tiga tempat.",
+      "reason": "H menghabiskan satu tempat dan memberi dua, tersedia empat tempat fungsi; gabungan kamera-mic + layar + printer cukup tiga tanpa H.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 38616,
+      "key": "A",
+      "answer": "Ronde pertama mungkin C atau A+B; ronde kedua pasti A+B.",
+      "reason": "Jumlah tiga dapat C atau A+B. C tidak tersedia ronde kedua, maka tepat A+B."
+    },
+    {
+      "number": 89,
+      "id": 38618,
+      "key": "C",
+      "answer": "3 alat: P untuk pos pertama, Q serta R untuk pos kedua",
+      "reason": "Pos foto dan bunyi memerlukan Q dan R; P sendiri memenuhi pindai/cetak di pos pertama. Tidak dapat berbagi, minimum tiga.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 38620,
+      "key": "C",
+      "answer": "Penyimpanan→program penggabung, sebagai pembacaan gambar yang diizinkan.",
+      "reason": "Gambar berizin ada di penyimpanan dan judul dari keyboard; program harus membaca gambar sebelum menggabungkan tanpa menghapus salinan."
+    },
+    {
+      "number": 91,
+      "id": 38622,
+      "key": "B",
+      "answer": "keempatnya",
+      "reason": "Keberlanjutan setelah satu fungsi hilang menuntut dua masukan dan dua keluaran; empat sejak awal.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 38624,
+      "key": "D",
+      "answer": "P→Q lalu Q→R, dua kartu.",
+      "reason": "Dari P hanya ke Q dan dari Q ke R; tidak ada P→R langsung, dua panah minimum.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 38626,
+      "key": "B",
+      "answer": "A, D, E, C",
+      "reason": "A sedang berjalan; BCD menjadi BD, DB, DEB, DE, DEC. Jadi A,D,E,C.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 38628,
+      "key": "C",
+      "answer": "Belum ada; dua selang bersama masing-masing hanya dua menit.",
+      "reason": "Irisan selang kamera dan mikrofon 2–4 serta6–8 masing-masing dua menit, tidak ada tiga menit berurutan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 38630,
+      "key": "B",
+      "answer": "Laporan tidak sesuai aturan pada kedua kemungkinan P; nilai P saja tidak dapat membenarkannya.",
+      "reason": "Q tidak dipilih, syarat AND tidak terpenuhi baik gelap maupun terang. Laporan terang tidak cocok.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 38632,
+      "key": "C",
+      "answer": "foto tanpa judul dari T; judul perlu dimasukkan lagi",
+      "reason": "T memuat F sebelum diberi judul, hanya S menyimpan versi J, T masih memiliki data foto tanpa judul.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 38634,
+      "key": "B",
+      "answer": "Pasangan baru berhasil, tetapi belum diketahui apakah K, X, atau keduanya menjelaskan kegagalan awal.",
+      "reason": "Keberhasilan pasangan baru belum memisahkan pengaruh K dan X; salah satu atau keduanya mungkin menjelaskan hasil lama."
+    },
+    {
+      "number": 98,
+      "id": 38636,
+      "key": "A",
+      "answer": "8",
+      "reason": "Tiga posisi masing-masing dua pilihan, 2×2×2=8 urutan dan perlu delapan pola unik.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 38638,
+      "key": "C",
+      "answer": "Suara melalui 2 dan foto melalui 3; tidak ada teks baru dari keyboard.",
+      "reason": "Kamera/keyboard/mikrofon menjadi keyboard/kamera/mikrofon, lalu keyboard/mikrofon/kamera. Kotak1 tidak menerima, sisa suara2 foto3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 38640,
+      "key": "D",
+      "answer": "K dan S aktif untuk memperoleh serta menyimpan gambar; setelah itu ganti K dengan P dan gunakan gambar yang masih tersedia untuk cetak.",
+      "reason": "K+S memperoleh dan menyimpan gambar; setelah K digantikan P sementara gambar masih tersedia, P menghasilkan cetak tanpa kehilangan salinan."
+    }
+  ]
+}

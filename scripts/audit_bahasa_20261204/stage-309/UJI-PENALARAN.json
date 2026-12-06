@@ -1,0 +1,327 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "d5de02784b843ca8453df7d7871cd37389dd55e5f719691faa6bcaa703d2628a",
+  "scope": "40 independent semantic checks, 38 finite model aspects with the same arithmetic structures, #70 financial privacy inference and #86 evidence interpretation manually checked.",
+  "original_verifier_sha256": "18e960cbcb214e15abbf1f6321da9f927a05e88a1f9d5ad99005b83fad05f05e",
+  "records": [
+    {
+      "number": 61,
+      "id": 45962,
+      "key": "C",
+      "answer": "11 kartu, dari satu Q dan dua P",
+      "reason": "Dana bebas7k; Q0 memberi3P9, Q1 mengizinkan2P total11, Q2 hanya10, Q3 melebihi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 45964,
+      "key": "D",
+      "answer": "Rp4.000 dan Rp4.000",
+      "reason": "Celengan akhir2k ditambah pindahan2k jadi4k; dompet akhir3−1+4−2=4k.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 45966,
+      "key": "D",
+      "answer": "4 kartu: Rp2.000+Rp2.000+Rp1.000+Rp500",
+      "reason": "Nominal berakhir500 perlu ganjil kartu500; tiga kartu bisa maksimal4.5k dengan satu500. Empat susunan memenuhi stok.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 45968,
+      "key": "B",
+      "answer": "3 pensil dan 2 penghapus, menyisakan Rp2.000",
+      "reason": "2p+e=5k, p+2e=4k, selisih p−e=1k sehingga p2k e1k. Dua e2k, sisa6k tiga p.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 45970,
+      "key": "C",
+      "answer": "Rp2.000.",
+      "reason": "Jika bantuan tunai B hilang, kupon buku cukup, kertas kurang1k plus cadangan1k. Dua k juga cukup jika A atau C hilang.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 45972,
+      "key": "C",
+      "answer": "Dua P, Rp4.000.",
+      "reason": "Kurang6 penanda dan2 lem, dua P memberi8/2. Semua paket total≤3k belum memenuhi dua kebutuhan sekaligus.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 45974,
+      "key": "A",
+      "answer": "dua pensil dari A dan penghapus dari B; total Rp5.000 termasuk dua ongkos",
+      "reason": "Barang A2×1k dan B1k, ongkos dua toko2k total5k. Belanja semua A/B masing-masing6k.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 45976,
+      "key": "A",
+      "answer": "2 kartu",
+      "reason": "Dua keadaan harga bahan 4+1 atau3+2 sama5k; 10−5−1−2=2k, cukup dua kartu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 45978,
+      "key": "D",
+      "answer": "bayar biaya alat/jaminan, pakai dan kembalikan alat, terima jaminan kembali, lalu beli buku; uang akhir Rp3.000",
+      "reason": "8−4−2=2 cadangan, jaminan kembali hati-hati menjadi4, baru buku1 akhir3. Membeli sebelum pengembalian mengganggu cadangan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 45980,
+      "key": "C",
+      "answer": "I salah, II belum diketahui, III benar.",
+      "reason": "A4k kurang B5k, data permainan tidak menunjukkan kekayaan keluarga, B pinjam gratis sehingga saldo sama."
+    },
+    {
+      "number": 71,
+      "id": 45982,
+      "key": "C",
+      "answer": "satu pembayaran Rp1.000 dari C kepada A",
+      "reason": "Target kontribusi1/2/3k dari enam lembar, awal2/2/2. Satu transfer C ke A1k menyelesaikan, nol tidak.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 45984,
+      "key": "D",
+      "answer": "satu K; dua keping Rp500 dibagi satu ke tiap amplop",
+      "reason": "Awal hanya kelipatan1000, dua amplop memerlukan500 masing-masing. Tukar satu1k ke dua500, pembagian 2+.5 dan2+1+.5 sisakan2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 45986,
+      "key": "B",
+      "answer": "bayar sisa Rp3.000; sesudahnya cadangan Rp2.000 tetap tersedia",
+      "reason": "Dua nomor unik pembayaran2+3=5k, harga8k kurang3k, kas5k dikurangi3 sisakan2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 45988,
+      "key": "D",
+      "answer": "Rp1.000, Rp1.000, Rp2.000",
+      "reason": "Buku4 kurang dana khusus3=1; bahan3 kurang dana khusus2=1; Q4 menutup dua kekurangan serta cadangan2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 45990,
+      "key": "A",
+      "answer": "Rp6.000 dengan empat kartu: Rp2.000, Rp2.000, Rp1.000, Rp1.000.",
+      "reason": "Pembayar5k dahulu butuh4k langsung dan dua pembayar2k perlu dua1k. Minimum6k, dua2k dan dua1k memenuhi semua urutan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 45992,
+      "key": "A",
+      "answer": "biaya Rp8.000 dan sisa Rp2.000, sehingga cadangan tepat terpenuhi",
+      "reason": "Lima barang harga lama7k berarti dua Q (masing-masing tambahan1k) dan tiga P. Baru3×2+2×1=8k.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 45994,
+      "key": "C",
+      "answer": "3 pensil dengan potongan Rp1.000, total Rp7.000 termasuk ongkos",
+      "reason": "Tiga memberi6k harga dan potongan1k plus ongkos2k=7k; empat barang8k dengan ongkos gratis, lebih mahal.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 45996,
+      "key": "B",
+      "answer": "Senin/Rabu, Selasa/Rabu, atau Selasa/Kamis; masing-masing total Rp5.000",
+      "reason": "Tidak ada hari mencakup kertas/kartu sekaligus. Tiga pasangan dua hari mencakup semua bahan, biaya3k+2k=5k.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 45998,
+      "key": "B",
+      "answer": "Satu pertanyaan: ‘Apakah A lebih dari Rp2.000?’ Jika ya pilih B; jika tidak pilih A.",
+      "reason": "A/B 1/3,2/2,3/1. Pertanyaan ambang memisah satu keadaan B murah; dua lainnya A tidak mahal. Nol pertanyaan gagal.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 46000,
+      "key": "A",
+      "answer": "Rp7.000",
+      "reason": "Perubahan kumulatif−3,−1,−5,−4k, terendah −5k. Cadangan2 memerlukan7k.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 46002,
+      "key": "C",
+      "answer": "P perlu pembayaran baru Rp3.000 dan total keluar untuknya Rp5.000; Q perlu Rp4.000 lagi sehingga total uang keluar jika beralih ke Q Rp6.000. P menjaga cadangan.",
+      "reason": "Tanda pesan2k hanya dikreditkan P5k, kurang3k dan kas4 tersisa1. Q penuh4k plus lama2k terlepas, kas0.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 46004,
+      "key": "A",
+      "answer": "A/D, B/C, dan B/D: tiga pasangan",
+      "reason": "A/D dua pensil harga lebih tinggi, B/C sama tiga dengan harga tinggi, B/D dua justru kurang daripada tiga meski harga D lebih tinggi.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 46006,
+      "key": "A",
+      "answer": "A untuk kertas dan B untuk buku; bayar tunai Rp3.000, tersisa Rp3.000",
+      "reason": "Kupon fleksibel2k dialokasikan kertas, kupon buku1k ke buku; potongan maksimum3k dari6k dan cash tersisa3k.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 46008,
+      "key": "C",
+      "answer": "sisa bersama Rp2.000; sisa A mungkin dari Rp0 sampai Rp2.000, belum satu nilai tertentu",
+      "reason": "Dana total8k minus6k=2k. Pembagian5/1 memberi sisa A0, 3/3 memberi sisa A2. Sisa tak negatif.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 46010,
+      "key": "B",
+      "answer": "A/D atau B/C; belum ada satu bukti yang pasti dibayar pendamping",
+      "reason": "Kas berkurang5k sehingga dua bukti kelas harus1+4 atau2+3; pendamping pasangan pelengkap. Tidak ada bukti pasti.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 46012,
+      "key": "D",
+      "answer": "Pada harga yang sama hasilnya dapat berbeda di catatan ini. Kertas sejalan dengan hasil, tetapi data belum membedakan peran kertas dari kemungkinan perbedaan pena.",
+      "reason": "A/C sama harga1 berbeda hasil, B/D sama2 berbeda; semua kertas baru jelas lama putus, tetapi jenis pena/kondisi belum dikendalikan."
+    },
+    {
+      "number": 87,
+      "id": 46014,
+      "key": "B",
+      "answer": "B dan C, masing-masing Rp4.000.",
+      "reason": "B durasi25 dengan harga3+ongkos1=4, C durasi20 biaya4. A durasi35 terlambat, D durasi20 biaya5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 46016,
+      "key": "D",
+      "answer": "B/C/D: 4 kartu baca, 5 kartu gambar, biaya Rp6.000",
+      "reason": "Dana6k, enam bacaan perlu A+B7k tidak sah. Empat bacaan bisa A/C, B/C atau B/C/D, terakhir gambar5 terbesar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 46018,
+      "key": "A",
+      "answer": "5 atau 7 keping; nilai tetap Rp4.000",
+      "reason": "Lima perubahan ±1 dari4 membuat ganjil. Nilai tetap4k dengan pecahan500/1000 membatasi4–8. Capai5 dengan3 pecah2 gabung,7 dengan4 pecah1 gabung.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 46020,
+      "key": "D",
+      "answer": "dana awal Rp5.000; bayar M/D dahulu, terima penggantian, lalu bayar B",
+      "reason": "M/D perlu3 sebelum ganti, tambah cadangan2=5. Setelah ganti3 saldo5, bayar B3 tersisa2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 46022,
+      "key": "C",
+      "answer": "1 penanda lagi",
+      "reason": "Kas8−3+4−1=8; kebutuhan buku7+cadangan2=9, satu penjualan1k mencapai.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 46024,
+      "key": "D",
+      "answer": "benar bila kartu digabung dalam pesanan barang wajib: total tetap Rp6.000; jika dipisah, total Rp9.000 dan cadangan habis",
+      "reason": "Tanpa kartu4+2=6; gabungan5−1+2=6; terpisah4+2+1+2=9 karena tak ada diskon.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 46026,
+      "key": "D",
+      "answer": "Ema mempunyai 1 pensil dan menginginkan penghapus",
+      "reason": "A buku ke C, C paket2 ke B, B puzzle ke A. D eraser ke E dan E pensil ke D melengkapi dua lingkaran.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 46028,
+      "key": "B",
+      "answer": "sekurangnya satu barang berharga Rp1.000",
+      "reason": "Dana masuk1 atau2 membuat belanja2 atau3; dua harga positif minimal1 hanya (1,1) atau(1,2).",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 46030,
+      "key": "B",
+      "answer": "Sewa satu alat dan beli satu lembar bahan, total Rp1.500.",
+      "reason": "Empat pekerjaan total10, dua alat kapasitas8 tidak cukup; tiga alat dapat2+2 /3/3. Sewa1k dan bahan500.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 46032,
+      "key": "C",
+      "answer": "Rp3.000, satu Q menghasilkan dua tanda.",
+      "reason": "Semua 2×2 pada 3×3 beririsan pusat sehingga satu P satu tanda; 4×2 dua berdampingan, Q3k lebih murah dari dua P4k.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 46034,
+      "key": "B",
+      "answer": "Rp1.500",
+      "reason": "Penjepit500, dua penghapus4 penjepit2k jadi penghapus1k. Dua pensil3 penghapus3k jadi1.5k, buku4.5k, sisa1.5k.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 46036,
+      "key": "C",
+      "answer": "A mengirim 3 alat ke B, lalu B mengirim 2 ke C; ongkos Rp2.000",
+      "reason": "Stok5/1/0 ke2/4/0 lalu2/2/2. Dua lokasi defisit memerlukan dua pengiriman, dua ongkos1k minimum.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 46038,
+      "key": "C",
+      "answer": "B Rp2.000; biaya A Rp4.000 dan C Rp3.000",
+      "reason": "A7+2−5=4; B6−4=2 karena janji tak masuk; C biaya bersih8−5=3, refund sudah tercermin.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 46040,
+      "key": "C",
+      "answer": "satu Q dan satu R, biaya Rp3.500",
+      "reason": "Diperlukan5 kartu agar satu rusak masih4. Q+R=5 dengan3.5k, dua Q6 dengan4k, pilihan murah ≤3k maksimal4.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

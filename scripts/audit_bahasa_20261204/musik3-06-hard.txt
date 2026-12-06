@@ -1,0 +1,40 @@
+61|4|Enam posisi dalam, ambil tiga tanpa bertetangga: 246,247,257,357; empat susunan.
+62|2|Enam string unik dua T dua K terbagi orbit empat string berdampingan dan dua berselang.
+63|3|Enam permutasi tiga objek berbeda; pembalikan tanpa titik tetap merupakan tiga orbit ukuran dua.
+64|4|Dua pilihan posisi kedua menetapkan posisi empat, dua pilihan pusat bebas: empat.
+65|3|Sisa durasi empat; 1+3,2+2,3+1 adalah tiga pasangan berurutan yang berada dalam batas.
+66|6|Pasangan posisi K tidak bertetangga pada 1–5: 13,14,15,24,25,35.
+67|dua A dan tiga B|Persamaan 3a+4b=18 dengan keduanya positif memberi b=3 dan a=2.
+68|14 ketukan, 10 awal bunyi, 2 ketukan diam|Dua motif A memberi (8,4,2), dua motif B (6,6,0); jumlah komponen (14,10,2).
+69|2|L hanya dapat berjarak dari D sebagai SDSL atau LSDS; D wajib di tengah.
+70|3|Ketiga simbol K,K,D wajib terpisah dan di antara dua T ujung; hanya posisi 2,4,6; D salah satu.
+71|3|Jumlah durasi lima dibentuk dua 2 dan satu 1; letak 1 dapat dipilih tiga cara.
+72|tiga A dan dua B|Sistem a+b=5,2a+3b=12 menghasilkan b=2 dan a=3.
+73|setiap posisi diam harus mempunyai pasangan diam, jadi jumlahnya genap|Refleksi enam posisi tidak memiliki titik pusat tunggal, semua diam membentuk pasangan.
+74|2|Bukti irisan bawah 9−7=2 dan himpunan A={1,2,3,4,5},B={4,5,6,7} mencapainya.
+75|R; tukar posisi 1 dan 3 pada P|Menukar T pertama dengan K ketiga memberi K–D–T–T; D tetap pada dua dan awal berbeda.
+76|3|D tetap terakhir, tiga urutan sebelumnya ABC,ACB,CAB memenuhi A mendahului B.
+77|2|Dua pilihan jumlah positif yaitu a=1,b=4 dan a=4,b=2; semua lainnya tidak tepat 14.
+78|T–K–D–T–K–T–D–T|D di 3 dan 7, K di 2 dan 5, T di 1 dan 8, delapan posisi.
+79|ketuk–diam–tepuk–ketuk|Urutan kebalikan TDKT, substitusi T↔K menghasilkan KDTK.
+80|ganti ketukan 7 menjadi diam|Target: motif pertama TKDT; sambung TKDD. Catatan hanya berbeda pada posisi global 7.
+81|Hapus satu jeda dan pertahankan jeda lainnya.|Waktu 14 tetap, durasi baru 13, satu jeda satu ketukan harus tersisa.
+82|Q|Q={1,3,4,6} mengandung 4 dan 6 serta tidak mengandung 7 atau 8; P dan R gagal.
+83|L–D–L–L–D–L|Durasi 2+1+2+2+1+2=10, D terpisah dan awal akhir L.
+84|T–D–T–K|D di posisi2, T di posisi1 dan3, akhir K berbeda dari akhir T sebelumnya.
+85|Perbandingan P dan Q mendukung manfaat jeda pada tempo 80; R juga berbeda tempo.|Pada sampel yang sama, P→Q naik satu orang dengan tempo tetap; Q→R juga mengubah tempo.
+86|gabungkan dua bunyi pendek bersebelahan menjadi satu bunyi 2 ketukan|Dua durasi 1 dijadikan satu durasi 2: lama 9 tetap, awal bunyi turun enam menjadi lima.
+87|7 dan 8|B berawal global 5, bunyi akhir B pada 5+2=7; A berikut berawal 8.
+88|dua panjang dan dua pendek|p+s=4,2p+s=6 karena dua ketukan diam; p=2,s=2.
+89|hanya P|Kelas pasangan residue 1,3 berjarak dua; 1,2 dan 1,4 bertetangga siklik.
+90|1|U mungkin di 1,3,5; syarat selisih posisi minimal tiga hanya dipenuhi (1,5).
+91|pindah bunyi ketukan 8 ke 7|B baru {2,4,6,7}; irisan akhir dengan A di 7, posisi8 kosong, jumlah dan awal tetap.
+92|tukar isi posisi 4 dan 5|T K D T K D menjadi T K D K T D dengan satu pertukaran.
+93|P–Q untuk jumlah jeda; P–R untuk sumber penutup|Vektor P=(8,2,T),Q=(8,1,T),R=(8,2,K); jarak Hamming PQ dan PR satu.
+94|Dua; pindah 4 ke 3 dan 7 ke 8.|Dua isi salah dan dua kosong target; pertukaran blok saja menghasilkan 2367, bukan 1368; dua perpindahan langsung cukup.
+95|A–A–B atau A–B–A|Tiga motif dengan tujuh awal menuntut dua A dan satu B; syarat awal A mengeliminasi BAA.
+96|2 dan 5|Posisi diam harus berbeda tiga dan tidak 1 atau 6, sehingga hanya 2,5.
+97|Q, satu tindakan menambah L|P memiliki dua K, perlu dua perubahan terpisah; Q tiga L, butuh satu penambahan; R nol.
+98|tidak ada; salah satu batasan perlu diubah|Empat posisi dengan dua S bukan ujung memaksa SS di tengah dan melanggar larangan tetangga.
+99|1|ABC serta ACB saja memenuhi syarat; satu dibuang maka tepat satu tersisa.
+100|Tidak ada Q yang memenuhi semua syarat.|Q mungkin TDTK,TDKT,KDTT; dua awal T melanggar sambungan P, KDTT melanggar di dalam Q.

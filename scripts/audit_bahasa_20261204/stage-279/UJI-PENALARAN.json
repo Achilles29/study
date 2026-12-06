@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "bd2fbe2f002846ea27011bf54090d3945d8686fa4409f6affef111fbbb11564d",
+  "scope": "Independent rereading and formal checks for all 40 difficult group-learning items: fictional schedules, symbolic card coverage, matching, timing, attribution and evidence. No physical prescriptions; native image pixels checked.",
+  "records": [
+    {
+      "number": 61,
+      "id": 44962,
+      "key": "B",
+      "answer": "9 menit",
+      "reason": "Empat orang menghasilkan enam pasangan. Dua disjoint per putaran membutuhkan tiga putaran, masing-masing tiga menit."
+    },
+    {
+      "number": 62,
+      "id": 44964,
+      "key": "D",
+      "answer": "dua putaran: A–B/C–D, lalu A–C/B–D",
+      "reason": "Putaran pertama membentuk dua himpunan tanda ukuran2. Putaran kedua pasangan silang menggabungkan keempat pada setiap anggota."
+    },
+    {
+      "number": 63,
+      "id": 44966,
+      "key": "B",
+      "answer": "Nia datang 4 atau Mira pulang 12",
+      "reason": "Irisan awal [5,11] panjang6, perlu7. Nia mulai4 memberi [4,11]; Mira akhir12 memberi [5,12]; Oki tidak mengubah batas."
+    },
+    {
+      "number": 64,
+      "id": 44968,
+      "key": "B",
+      "answer": "(1,4), (2,4), (2,5)",
+      "reason": "Tiap kotak menutupi interval jarak≤1 pada 1..5. Enumerasi pasangan memberi tiga yang menjangkau seluruh lima kotak."
+    },
+    {
+      "number": 65,
+      "id": 44970,
+      "key": "A",
+      "answer": "Nia→Mira dan Rafi→Oki",
+      "reason": "Dua pemberi yang berkurang adalah Nia/Rafi; dua penerima Oki/Mira. Oki tidak dari Nia, sehingga harus dari Rafi."
+    },
+    {
+      "number": 66,
+      "id": 44972,
+      "key": "B",
+      "answer": "3",
+      "reason": "Dari diagram A/B tumpang pada3, B/C pada6; A/C tidak tumpang tetapi 3+3=6 melebihi5. Tidak ada penggabungan."
+    },
+    {
+      "number": 67,
+      "id": 44974,
+      "key": "C",
+      "answer": "jarak waktu setiap masuk dari tanda tetap 1, 3, 5; rekaman itu sendiri belum membedakan angka video bergeser dari tanda yang benar-benar terlambat",
+      "reason": "Hitung selisih 3−2,5−2,7−2. Semua sama rencana; pergeseran global waktu tidak dapat diidentifikasi tanpa jam luar."
+    },
+    {
+      "number": 68,
+      "id": 44976,
+      "key": "C",
+      "answer": "A; bersama pada 2, tanda A1, B0, C2.",
+      "reason": "A semula memiliki waktu hasil ganjil, dua lainnya genap; pengecualian diperlukan A. B membutuhkan dua sejak nol, target2 paling awal."
+    },
+    {
+      "number": 69,
+      "id": 44978,
+      "key": "A",
+      "answer": "B atau C",
+      "reason": "B mulai0 selesai1, A/D selesai3, C4; C mulai0 selesai1, B2, A/D4. A mulai0 membuat akhir6, D tidak memutus siklus."
+    },
+    {
+      "number": 70,
+      "id": 44980,
+      "key": "C",
+      "answer": "4",
+      "reason": "Jika hanya tiga label lalu satu hilang, dua benda tak berlabel tak dapat dibedakan; empat label cukup karena satu yang hilang dapat diinferensi."
+    },
+    {
+      "number": 71,
+      "id": 44982,
+      "key": "D",
+      "answer": "4; P+Q atau R+S",
+      "reason": "Empat atribut hilang, PQ dan RS masing-masing mencakup semua, biaya2+2 dan1+3, pasangan lain kehilangan atribut."
+    },
+    {
+      "number": 72,
+      "id": 44984,
+      "key": "A",
+      "answer": "3 posisi; 000, 011, 101, 110",
+      "reason": "Dua posisi tersisa satu bila satu tertutup, hanya dua nilai; empat codeword paritas genap panjang3 memiliki jarak dua."
+    },
+    {
+      "number": 73,
+      "id": 44986,
+      "key": "A",
+      "answer": "C saja",
+      "reason": "Titik tengah berjarak maksimum dua dari semua petak, tambah satu penundaan menghasilkan3; titik lain memiliki maksimum≥3, bisa lewat batas."
+    },
+    {
+      "number": 74,
+      "id": 44988,
+      "key": "A",
+      "answer": "II pada hubungan B ke C; III pada hubungan A ke B",
+      "reason": "Selisih berturut I (2,1), II(2,2), III(3,1). Bandingkan dengan ketentuan (2,1)."
+    },
+    {
+      "number": 75,
+      "id": 44990,
+      "key": "B",
+      "answer": "Merah di bawah; I memperkirakan terbaca, II tidak.",
+      "reason": "Hipotesis warna memprediksi merah terbaca, hipotesis posisi menganggap bawah belum terbaca. Kombinasi lama memberi prediksi sama."
+    },
+    {
+      "number": 76,
+      "id": 44992,
+      "key": "D",
+      "answer": "Perbaikan terkait kartu yang kini tampak; gunakan tampilan lengkap untuk uji berikut dengan kondisi lain sebanding.",
+      "reason": "Sumber memperlihatkan dua hasil membaik dengan bingkai baru; yang ketiga belum melihat kartu. Uji tampilan utuh tidak mengubah faktor lain sekaligus."
+    },
+    {
+      "number": 77,
+      "id": 44994,
+      "key": "D",
+      "answer": "Nia jarak, Oki tanda, Rafi properti",
+      "reason": "Tepat dua pernyataan benar saat Nia jarak dan Rafi properti, Oki tanda adalah tugas tersisa dan bukan properti."
+    },
+    {
+      "number": 78,
+      "id": 44996,
+      "key": "D",
+      "answer": "5 menit",
+      "reason": "Q 3 sebelum R2 memberi batas bawah5. P2 dan Q3 paralel, S1 setelah P hingga3, R3–5 memakai dua petugas."
+    },
+    {
+      "number": 79,
+      "id": 44998,
+      "key": "A",
+      "answer": "3; misalnya urutan ABC, ABC, CAB",
+      "reason": "Slot B−A minimal1 pada masing-masing dari tiga, sehingga spread≥3. Jadwal contoh A4 B7 C7."
+    },
+    {
+      "number": 80,
+      "id": 45000,
+      "key": "B",
+      "answer": "9 menit",
+      "reason": "Pengamat memiliki enam menit percobaan dan tiga menit umpan balik, minimum sembilan. Jadwal 0–2A,2–4B,4–5 balikA,5–7C,7–8 balikB,8–9 balikC memenuhi jeda."
+    },
+    {
+      "number": 81,
+      "id": 45002,
+      "key": "B",
+      "answer": "A dan C",
+      "reason": "Putaran pertama keadaan A/B baru, C/D lama. Kedua B mengirim baru D, C mengirim lama A, akhir A/C lama."
+    },
+    {
+      "number": 82,
+      "id": 45004,
+      "key": "B",
+      "answer": "pembuka 0–4, penutup 5–9",
+      "reason": "Antara kedua blok empat menit perlu selang minimal satu. Dari empat pasangan mulai, hanya pembuka0 penutup5 yang memenuhi."
+    },
+    {
+      "number": 83,
+      "id": 45006,
+      "key": "D",
+      "answer": "5",
+      "reason": "Biru bergerak dari tepi ke B/D1 dan tengah2. Tengah menjadi kuning3, tetangga4, tepi5."
+    },
+    {
+      "number": 84,
+      "id": 45008,
+      "key": "A",
+      "answer": "2; satu untuk A lalu C, satu untuk B lalu D",
+      "reason": "A berakhir2 dan siap3 untuk C, B berakhir4 siap5 untuk D. Satu prop gagal pada A/B dan B/C."
+    },
+    {
+      "number": 85,
+      "id": 45010,
+      "key": "C",
+      "answer": "Gunakan bentuk tanda visual berbeda pada sisi yang diperiksa.",
+      "reason": "Bunyi dapat hilang, sehingga bentuk yang terlihat harus berbeda untuk dua simbol. Sisi identik memberi data sama saat bunyi tidak ada."
+    },
+    {
+      "number": 86,
+      "id": 45012,
+      "key": "B",
+      "answer": "ABC atau CAB",
+      "reason": "Tepat dua dari tiga hubungan siklik benar pada ABC,BCA,CAB. Syarat B bukan awal menyisakan ABC/CAB."
+    },
+    {
+      "number": 87,
+      "id": 45014,
+      "key": "D",
+      "answer": "1 dan 3",
+      "reason": "Klip [1,4] memuat waktu1..3 di sekitar sambungan2; klip [3,6] memuat4..6 sekitar5."
+    },
+    {
+      "number": 88,
+      "id": 45016,
+      "key": "A",
+      "answer": "Merah0 untuk A/B, biru2 untuk C; A1, B/C3.",
+      "reason": "B hanya aktif minimal3 karena jeda3 dan waktu nonnegatif. Merah0 memberi A1/B3, biru2 C3, dua tanda cukup berjarak2."
+    },
+    {
+      "number": 89,
+      "id": 45018,
+      "key": "D",
+      "answer": "2",
+      "reason": "Kelayakan tugas siklik membuat dua pilihan tugas A memaksa tiga tugas lain, dua assignment lengkap."
+    },
+    {
+      "number": 90,
+      "id": 45020,
+      "key": "A",
+      "answer": "DCBEA",
+      "reason": "Mulai ABCDE, swap posisi2/4 menjadi ADCBE, pindahkan posisi pertama ke ujung menghasilkan DCBEA."
+    },
+    {
+      "number": 91,
+      "id": 45022,
+      "key": "D",
+      "answer": "dua penambahan: A belajar jarak dan B belajar properti",
+      "reason": "Jika C atau D absen, perlu kemampuan pengganti berbeda. Dua tambahan pada A/B menutup semua empat kasus; satu tidak cukup."
+    },
+    {
+      "number": 92,
+      "id": 45024,
+      "key": "D",
+      "answer": "isyarat 4; catatan C",
+      "reason": "Waktu dugaan dari empat masuk dikurangi durasi tunggu adalah 4,4,5,4. Mayoritas sesuai4, C salah."
+    },
+    {
+      "number": 93,
+      "id": 45026,
+      "key": "C",
+      "answer": "nyatakan setiap potongan yang diamati cocok pada latihan masing-masing; untuk klaim satu penampilan utuh, rekam seluruh bagian pada satu latihan dengan acuan waktu bersama",
+      "reason": "Bukti dua sesi berbeda tidak menyatakan satu pelaksanaan utuh. Mempertahankan sumber tiap potongan dan uji keseluruhan menjaga klaim."
+    },
+    {
+      "number": 94,
+      "id": 45028,
+      "key": "C",
+      "answer": "3; dua hitungan lain mempunyai dua kelompok bergerak",
+      "reason": "Jika x dari lima hitungan triple, total 3+2(5−x)+3x=13+x=16, maka x=3, dua ganda."
+    },
+    {
+      "number": 95,
+      "id": 45030,
+      "key": "B",
+      "answer": "3 perpindahan; 4 pasangan tujuan",
+      "reason": "Enam tanda awal; memilih target nonsebelah mempertahankan maksimal tiga pada 25,26,35,36. Maka tiga pindah dan empat target."
+    },
+    {
+      "number": 96,
+      "id": 45032,
+      "key": "D",
+      "answer": "8",
+      "reason": "Setiap dua giliran mengubah posisi bersih −1 modulo4; instruksi berikut ganjil hanya setelah giliran genap. Empat pasang diperlukan."
+    },
+    {
+      "number": 97,
+      "id": 45034,
+      "key": "D",
+      "answer": "pertahankan dua hubungan waktu yang terlihat pada rekaman, dan lepaskan penggunaan urutan barisan sebagai bukti waktu; foto tidak harus salah agar simpulan waktunya keliru",
+      "reason": "Foto posisi tidak berisi data waktu, sehingga relasi temporal dari foto tak didukung. Dua relasi rekaman tetap berlaku."
+    },
+    {
+      "number": 98,
+      "id": 45036,
+      "key": "C",
+      "answer": "3 urutan",
+      "reason": "Enumerasi keenam sisi terarah sekali dari A dengan sisi pertama AB memberi tiga lintasan lengkap kembali A."
+    },
+    {
+      "number": 99,
+      "id": 45038,
+      "key": "A",
+      "answer": "2",
+      "reason": "Tim A memuat A/B dan bukan C; kandidat D/E/F. F menyebabkan D/E di tim lain melanggar syarat, dua lainnya sah."
+    },
+    {
+      "number": 100,
+      "id": 45040,
+      "key": "C",
+      "answer": "4",
+      "reason": "Posisi3 C, masing-masing kiri dan kanan harus AB atau BA. Empat susunan memenuhi dua A, dua B dan larangan tetangga sama."
+    }
+  ]
+}

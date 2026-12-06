@@ -1,0 +1,794 @@
+{
+  "status": "generated_and_decoded_verified",
+  "authored_sha256": "0ab0af27fd2eba960ddc9f83bf0a8587ef3f1578680ddaec15bdea86cfd8af3d",
+  "sample_rate": 24000,
+  "kind": "original digital tones, relative pitch comparison, not real instruments",
+  "records": [
+    {
+      "number": 4,
+      "sha256": "ddc737fade3818a05c6ee9a7134898c7c2e486f8b0faf727c6ff62f6a947d11d",
+      "bytes": 13101,
+      "seconds": 1.54,
+      "peak": 0.13301,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.24,
+          "rms": 0.094,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          1,
+          5
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "up"
+        ]
+      ],
+      "correct_answer": "Nada kedua"
+    },
+    {
+      "number": 8,
+      "sha256": "0fa9e8a690afb3acf23c635c8e3430137c6d51b53104c6f65b76a6a1cd426eb7",
+      "bytes": 18285,
+      "seconds": 2.19,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "down",
+          "down"
+        ]
+      ],
+      "correct_answer": "Makin rendah"
+    },
+    {
+      "number": 12,
+      "sha256": "60e930f7699bd16bb19f66e19d9cc782f5cb1bdd9f50639e686a796fa3ca9a87",
+      "bytes": 13101,
+      "seconds": 1.54,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          3,
+          3
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "same"
+        ]
+      ],
+      "correct_answer": "Keduanya sama tinggi"
+    },
+    {
+      "number": 16,
+      "sha256": "c7a004c0790e12a6aedb6837f864fea40043288aa1ee3988420f1637da21443b",
+      "bytes": 18285,
+      "seconds": 2.19,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.09426,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.24,
+          "rms": 0.094,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          2,
+          5,
+          3
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "up",
+          "down"
+        ]
+      ],
+      "correct_answer": "kedua"
+    },
+    {
+      "number": 20,
+      "sha256": "7210c810584a3770016ae3ee88f5b7bd19563e0aaaf3638b37705bedcda1330b",
+      "bytes": 14253,
+      "seconds": 1.7,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.48,
+          "rms": 0.09385,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 1.15,
+          "duration": 0.2,
+          "rms": 0.09408,
+          "pitch_hz": 349.0,
+          "decoded_pitch_rank": 4
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          2,
+          4
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "up"
+        ]
+      ],
+      "correct_answer": "Nada kedua"
+    },
+    {
+      "number": 25,
+      "sha256": "5d9ee251d6b7d1190d7dce1e9b17c586db2020f4c20837fc6e9bc2d43bf91781",
+      "bytes": 13101,
+      "seconds": 1.54,
+      "peak": 0.20901,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.14782,
+          "pitch_hz": 349.0,
+          "decoded_pitch_rank": 4
+        },
+        {
+          "onset": 0.96,
+          "duration": 0.22,
+          "rms": 0.05039,
+          "pitch_hz": 349.0,
+          "decoded_pitch_rank": 4
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          4,
+          4
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "same"
+        ]
+      ],
+      "correct_answer": "Tinggi nada tetap sama"
+    },
+    {
+      "number": 34,
+      "sha256": "257007687256d22d7e5febb2151498703210d7a310cba1a9b830e95103aa4aad",
+      "bytes": 23469,
+      "seconds": 2.84,
+      "peak": 0.13301,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.24,
+          "rms": 0.094,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.24,
+          "rms": 0.094,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 2.25,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          1,
+          5,
+          5,
+          3
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "up",
+          "same",
+          "down"
+        ]
+      ],
+      "correct_answer": "Nada 2 ke nada 3"
+    },
+    {
+      "number": 41,
+      "sha256": "d2e3d50106274e4ac69363d68bea83bac193906bea81cc9ac10bf71bf77e930a",
+      "bytes": 46317,
+      "seconds": 5.69,
+      "peak": 0.13301,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.24,
+          "rms": 0.094,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 3.8,
+          "duration": 0.24,
+          "rms": 0.094,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 4.45,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 5.1,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          5,
+          3,
+          1
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "up",
+          "up"
+        ],
+        [
+          "down",
+          "down"
+        ]
+      ],
+      "correct_answer": "Pertama naik, kedua turun"
+    },
+    {
+      "number": 48,
+      "sha256": "a74c89dfbc171593e8cdc0086e0ed7e7ae08ee1e10d1952e6bd6b23d9b2df8b8",
+      "bytes": 46317,
+      "seconds": 5.69,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.09426,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.24,
+          "rms": 0.094,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.24,
+          "rms": 0.09426,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 3.8,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 4.45,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 5.1,
+          "duration": 0.24,
+          "rms": 0.09407,
+          "pitch_hz": 349.0,
+          "decoded_pitch_rank": 4
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          2,
+          5,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "up",
+          "down"
+        ],
+        [
+          "up",
+          "up"
+        ]
+      ],
+      "correct_answer": "Kelompok pertama"
+    },
+    {
+      "number": 54,
+      "sha256": "6319ae6ac12881c31ebb641b206fe433085350da4bb0ea38536c03929b1e234a",
+      "bytes": 18285,
+      "seconds": 2.19,
+      "peak": 0.23752,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.16787,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.24,
+          "rms": 0.08065,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 1.61,
+          "duration": 0.22,
+          "rms": 0.05036,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "up",
+          "up"
+        ]
+      ],
+      "correct_answer": "Nada ketiga"
+    },
+    {
+      "number": 64,
+      "sha256": "3d555b347b75376a387ae69bef086d4cc6be8ae56b482eaefd57b2c18d2f49e5",
+      "bytes": 46317,
+      "seconds": 5.69,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 3.8,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 4.45,
+          "duration": 0.24,
+          "rms": 0.09393,
+          "pitch_hz": 440.0,
+          "decoded_pitch_rank": 6
+        },
+        {
+          "onset": 5.1,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          6,
+          3
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "up",
+          "down"
+        ],
+        [
+          "up",
+          "down"
+        ]
+      ],
+      "correct_answer": "Keduanya naik-turun, tetapi mulai pada nada berbeda."
+    },
+    {
+      "number": 76,
+      "sha256": "75a9fa3140d06cec903f348808d15de73f70c8e89ac04cbdf060cf600f5723fb",
+      "bytes": 56301,
+      "seconds": 6.94,
+      "peak": 0.13303,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.24,
+          "rms": 0.09426,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.24,
+          "rms": 0.09406,
+          "pitch_hz": 349.0,
+          "decoded_pitch_rank": 4
+        },
+        {
+          "onset": 2.25,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 4.4,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 5.05,
+          "duration": 0.24,
+          "rms": 0.09407,
+          "pitch_hz": 349.0,
+          "decoded_pitch_rank": 4
+        },
+        {
+          "onset": 5.7,
+          "duration": 0.24,
+          "rms": 0.09426,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 6.35,
+          "duration": 0.24,
+          "rms": 0.094,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          2,
+          5
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "up",
+          "up",
+          "up"
+        ],
+        [
+          "up",
+          "down",
+          "up"
+        ]
+      ],
+      "correct_answer": "2 dan 3"
+    },
+    {
+      "number": 84,
+      "sha256": "8b0f4cc7f5a8e5629930339383150b0831e3252c6b270a833a4da0fa136f8a25",
+      "bytes": 28077,
+      "seconds": 3.43,
+      "peak": 0.13302,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.48,
+          "rms": 0.09405,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 1.15,
+          "duration": 0.23,
+          "rms": 0.09426,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 2.0,
+          "duration": 0.2,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        },
+        {
+          "onset": 2.85,
+          "duration": 0.23,
+          "rms": 0.09402,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          3,
+          2,
+          3,
+          5
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "down",
+          "up",
+          "up"
+        ]
+      ],
+      "correct_answer": "1 dan 3"
+    },
+    {
+      "number": 94,
+      "sha256": "47b31f002abb336575c706dfdba30a66f5d30259c4ce51a4817997c7cd5ba1ae",
+      "bytes": 56301,
+      "seconds": 6.94,
+      "peak": 0.13303,
+      "checks": [
+        {
+          "onset": 0.3,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 0.95,
+          "duration": 0.24,
+          "rms": 0.09426,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 1.6,
+          "duration": 0.24,
+          "rms": 0.09426,
+          "pitch_hz": 294.0,
+          "decoded_pitch_rank": 2
+        },
+        {
+          "onset": 2.25,
+          "duration": 0.24,
+          "rms": 0.09407,
+          "pitch_hz": 349.0,
+          "decoded_pitch_rank": 4
+        },
+        {
+          "onset": 4.4,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 262.0,
+          "decoded_pitch_rank": 1
+        },
+        {
+          "onset": 5.05,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 5.7,
+          "duration": 0.24,
+          "rms": 0.09401,
+          "pitch_hz": 392.0,
+          "decoded_pitch_rank": 5
+        },
+        {
+          "onset": 6.35,
+          "duration": 0.24,
+          "rms": 0.09409,
+          "pitch_hz": 330.0,
+          "decoded_pitch_rank": 3
+        }
+      ],
+      "group_pitch_ranks": [
+        [
+          5,
+          2,
+          2,
+          4
+        ],
+        [
+          1,
+          5,
+          5,
+          3
+        ]
+      ],
+      "decoded_contours": [
+        [
+          "down",
+          "same",
+          "up"
+        ],
+        [
+          "up",
+          "same",
+          "down"
+        ]
+      ],
+      "correct_answer": "Kelompok kedua"
+    }
+  ],
+  "decoded_events": 59,
+  "human_listening_review": false
+}

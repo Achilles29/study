@@ -1,0 +1,57 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "adf8bb300367c72aa369522155244a26c59fbf161becad33fde2b8ece035ff6c",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 originals use identical option/explanation blocks with superficial wording. Old #65 leaves line boundary unresolved, many hard questions ask trivial counts or general moral choices rather than applying game rules. Revisions include explicit fictional game rules, score/attempt distinction, roles, actual turn/round constraints, fair play tied to evidence, inclusion, strategies and outcomes, safety and teacher supervision.",
+  "selected_post_reading_corrections": {
+    "5": "Score criterion explicit, no hidden point rule.",
+    "13": "Attempt differs from success.",
+    "21": "Read actual order from original image.",
+    "27": "Ordinary rule stays in force until agreed change; safety stop treated elsewhere.",
+    "32": "Explicit each receives initial turn before repeats.",
+    "34": "Unresolved line criterion requires fair clarification.",
+    "44": "Conflicting direct report and missing observation, seek adjudication.",
+    "49": "Different players for each marker.",
+    "55": "Not yet attempted differs from failure; adult guidance.",
+    "58": "Unknown score because view obstructed.",
+    "61": "Trace order constraints.",
+    "65": "Fully inside without touching line explicit.",
+    "67": "Either stop condition suffices.",
+    "68": "Comparable rules, tools and opportunities.",
+    "70": "Two lanes independently occupied and four participants.",
+    "72": "Correct score from agreed evidence.",
+    "76": "Scoring changes apply prospectively.",
+    "82": "Different explicit score rule, use final position not earlier.",
+    "84": "Complete one turn each from previous round and readiness.",
+    "85": "Fair response to verified evidence, no altered score to favor team.",
+    "87": "Two simultaneous changes do not prove one effect.",
+    "90": "Four cards, two lanes, no repeated turns.",
+    "92": "Need start sign after inspection.",
+    "93": "Mutually exclusive scoring conditions.",
+    "95": "Separate excess turn from unearned point.",
+    "99": "Explicit attempt and boundary rules.",
+    "100": "New evidence checks one criterion only."
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      21
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original 1000x400 source opened, title Giliran bermain; panels 1 Rani, 2 Seno, 3 Tia. Actual read of next player when first finished. Source/native pixels matched. No additional illustrations needed."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/pjok.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33612/1/6.%20Panduan%20Mata%20Pelajaran%20PJOK.pdf",
+    "guide_read": "PDF layout extraction previously read, lines774–797,1028–1056,1215–1290: Fase A fundamental movements, movement concepts, strategies, reflection, observation, fair play through adhering to rules and cooperation in movement activities. Project Pintar local grade1 grouping.",
+    "limits": "Written scenario questions assess knowledge of game rules, decision and reflection; no empirical Olympiad calibration or direct assessment of physical skill. Teacher-supervised non-contact and soft-ball play only."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. One original image retained, no files removed."
+  ]
+}

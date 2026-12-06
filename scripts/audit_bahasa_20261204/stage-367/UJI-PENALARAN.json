@@ -1,0 +1,837 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 27,
+  "plan_sha256": "52a95d197b1830bae619940c463697e001ff29d4eaace3aac35a6e25558423e7",
+  "scope": "100 individually reasoned Earth, weather and environmental questions; 59 revised/41 retained, all 40 hard rewritten as standalone. Bounded models and conceptual astronomy. Exact repeated prompts addressed across scopes; no actual forecast.",
+  "records": [
+    {
+      "number": 1,
+      "id": 78512,
+      "answer": "rotasi",
+      "key": "C",
+      "reason": "Bumi berputar pada sumbunya disebut rotasi; revolusi merupakan gerak orbit.",
+      "action": "retain"
+    },
+    {
+      "number": 2,
+      "id": 78514,
+      "answer": "rotasi Bumi",
+      "key": "B",
+      "reason": "Rotasi mengubah bagian Bumi yang menghadap Matahari sehingga terjadi pergantian siang dan malam.",
+      "action": "retain"
+    },
+    {
+      "number": 3,
+      "id": 78516,
+      "answer": "Revolusi Bumi",
+      "key": "A",
+      "reason": "Revolusi Bumi merupakan gerak Bumi mengelilingi Matahari. Rotasi adalah gerak berputar pada poros sendiri.",
+      "action": "revise"
+    },
+    {
+      "number": 4,
+      "id": 78518,
+      "answer": "365¼ hari",
+      "key": "C",
+      "reason": "Satu tahun revolusi Bumi kira-kira 365¼ hari. Nilai ini pendekatan, bukan durasi yang selalu tepat sama.",
+      "action": "revise",
+      "bounded_model": "Fraction(1461, 4)"
+    },
+    {
+      "number": 5,
+      "id": 78520,
+      "answer": "24 jam",
+      "key": "A",
+      "reason": "Siklus matahari harian sekitar 24 jam; dibedakan dari rotasi bintang yang sedikit lebih singkat.",
+      "action": "retain"
+    },
+    {
+      "number": 6,
+      "id": 78522,
+      "answer": "Bumi berotasi sehingga bagian berbeda bergantian menerima cahaya",
+      "key": "C",
+      "reason": "Bumi berotasi dan beda bujur berarti posisi terhadap penyinaran berbeda pada saat sama.",
+      "action": "retain"
+    },
+    {
+      "number": 7,
+      "id": 78524,
+      "answer": "Matahari",
+      "key": "C",
+      "reason": "Matahari merupakan sumber utama cahaya siang bagi Bumi, bukan pantulan benda atau lampu kota.",
+      "action": "retain"
+    },
+    {
+      "number": 8,
+      "id": 78526,
+      "answer": "Tidak; bagian terang yang terlihat berubah ketika posisi Matahari, Bumi, dan Bulan berubah.",
+      "key": "A",
+      "reason": "Bulan memantulkan cahaya Matahari. Saat mengorbit Bumi, bagian yang disinari terlihat berbeda dari sudut pandang kita.",
+      "action": "revise"
+    },
+    {
+      "number": 9,
+      "id": 78528,
+      "answer": "Cuaca",
+      "key": "A",
+      "reason": "Cuaca menyatakan keadaan atmosfer pada lokasi dan waktu tertentu. Iklim membahas pola dalam jangka panjang.",
+      "action": "revise"
+    },
+    {
+      "number": 10,
+      "id": 78530,
+      "answer": "iklim",
+      "key": "A",
+      "reason": "Iklim merujuk karakter statistik atmosfer jangka panjang, bukan satu kejadian.",
+      "action": "retain"
+    },
+    {
+      "number": 11,
+      "id": 78532,
+      "answer": "termometer",
+      "key": "D",
+      "reason": "Termometer mengukur suhu sesuai penempatan dan cara pengukuran.",
+      "action": "retain"
+    },
+    {
+      "number": 12,
+      "id": 78534,
+      "answer": "curah hujan",
+      "key": "B",
+      "reason": "Penakar hujan mengukur curah hujan melalui tangkapan sesuai acuan metode.",
+      "action": "retain"
+    },
+    {
+      "number": 13,
+      "id": 78536,
+      "answer": "Penunjuk arah angin",
+      "key": "B",
+      "reason": "Penunjuk arah angin membantu mengetahui arah asal angin. Termometer mengukur suhu, penakar hujan mengukur curah hujan, timbangan mengukur massa.",
+      "action": "revise"
+    },
+    {
+      "number": 14,
+      "id": 78538,
+      "answer": "cair menjadi gas",
+      "key": "B",
+      "reason": "Penguapan mengubah air cair menjadi gas atau uap.",
+      "action": "retain"
+    },
+    {
+      "number": 15,
+      "id": 78540,
+      "answer": "butir air cair",
+      "key": "A",
+      "reason": "Pengembunan mengubah uap air menjadi butiran cair dalam kondisi sesuai.",
+      "action": "retain"
+    },
+    {
+      "number": 16,
+      "id": 78542,
+      "answer": "Awan",
+      "key": "A",
+      "reason": "Awan menjadi tampak karena mengandung partikel air cair atau es yang amat kecil. Uap air sebagai gas berbeda dari butir atau kristal yang terlihat dalam kumpulan awan.",
+      "action": "revise"
+    },
+    {
+      "number": 17,
+      "id": 78544,
+      "answer": "peresapan atau infiltrasi",
+      "key": "A",
+      "reason": "Masuknya air melalui tanah disebut infiltrasi atau peresapan.",
+      "action": "retain"
+    },
+    {
+      "number": 18,
+      "id": 78546,
+      "answer": "aliran permukaan",
+      "key": "D",
+      "reason": "Air bergerak di atas permukaan menuju tempat lebih rendah disebut aliran permukaan.",
+      "action": "retain"
+    },
+    {
+      "number": 19,
+      "id": 78548,
+      "answer": "transpirasi",
+      "key": "C",
+      "reason": "Transpirasi merupakan pelepasan uap air dari tumbuhan, antara lain melalui daun.",
+      "action": "retain"
+    },
+    {
+      "number": 20,
+      "id": 78550,
+      "answer": "pembekuan",
+      "key": "A",
+      "reason": "Perubahan wujud air cair menjadi es padat disebut pembekuan.",
+      "action": "retain"
+    },
+    {
+      "number": 21,
+      "id": 78552,
+      "answer": "ketinggian berkaitan dengan kondisi udara dan suhu",
+      "key": "B",
+      "reason": "Ketinggian umumnya berhubungan dengan suhu udara lebih rendah, dengan variasi lokal.",
+      "action": "retain"
+    },
+    {
+      "number": 22,
+      "id": 78554,
+      "answer": "Tidak; musim kemarau umumnya lebih kering, tetapi hujan masih mungkin turun.",
+      "key": "B",
+      "reason": "Musim menggambarkan pola yang lazim, bukan larangan mutlak kejadian hujan. Pola antardaerah Indonesia juga dapat berbeda.",
+      "action": "revise"
+    },
+    {
+      "number": 23,
+      "id": 78556,
+      "answer": "membantu menahan tanah dan memengaruhi peresapan",
+      "key": "B",
+      "reason": "Akar serta tutupan tumbuhan dapat menahan tanah dan memengaruhi jalur air, bukan jaminan semua dampak hilang.",
+      "action": "retain"
+    },
+    {
+      "number": 24,
+      "id": 78558,
+      "answer": "bagian air yang mengalir di permukaan pada kondisi sebanding",
+      "key": "D",
+      "reason": "Permukaan kedap dapat mengurangi peresapan dan menambah bagian aliran permukaan pada kondisi sebanding.",
+      "action": "retain"
+    },
+    {
+      "number": 25,
+      "id": 78560,
+      "answer": "erosi",
+      "key": "B",
+      "reason": "Erosi mengangkut bahan tanah atau batuan oleh agen seperti air dan angin.",
+      "action": "retain"
+    },
+    {
+      "number": 26,
+      "id": 78562,
+      "answer": "Karbon dioksida",
+      "key": "B",
+      "reason": "Pembakaran bahan bakar fosil melepaskan karbon dioksida. Tambahan gas rumah kaca memengaruhi keseimbangan energi Bumi.",
+      "action": "revise"
+    },
+    {
+      "number": 27,
+      "id": 78564,
+      "answer": "Sebagian panas tertahan oleh gas atmosfer sehingga Bumi lebih hangat daripada tanpa efek tersebut.",
+      "key": "B",
+      "reason": "Gas rumah kaca menyerap dan memancarkan kembali sebagian radiasi panas. Efek alami membantu menjaga suhu Bumi, sedangkan peningkatan gas dapat menambah pemanasan.",
+      "action": "revise"
+    },
+    {
+      "number": 28,
+      "id": 78566,
+      "answer": "keadaan dapat berubah menurut waktu dan tempat",
+      "key": "C",
+      "reason": "Tempat dan tanggal membatasi kondisi; konteks diperlukan untuk membaca serta membandingkan.",
+      "action": "retain"
+    },
+    {
+      "number": 29,
+      "id": 78568,
+      "answer": "Menggabungkan perjalanan dalam kendaraan bersama yang sesuai.",
+      "key": "A",
+      "reason": "Menggabungkan perjalanan dapat mengurangi jumlah perjalanan kendaraan untuk kebutuhan yang sama. Hasil nyata tetap bergantung pada kondisi transportasi.",
+      "action": "revise"
+    },
+    {
+      "number": 30,
+      "id": 78570,
+      "answer": "ada proses dalam daur air seperti penguapan, pengembunan, hujan, dan aliran",
+      "key": "A",
+      "reason": "Daur air menghubungkan penguapan, pengembunan, hujan dan berbagai jalur perpindahan.",
+      "action": "retain"
+    },
+    {
+      "number": 31,
+      "id": 78572,
+      "answer": "kejadian cuaca setempat berbeda dari kecenderungan iklim jangka panjang",
+      "key": "A",
+      "reason": "Satu sore dingin tidak menyangkal kecenderungan iklim jangka panjang; variasi cuaca masih terjadi.",
+      "action": "retain"
+    },
+    {
+      "number": 32,
+      "id": 78574,
+      "answer": "Belum; waktu, penempatan alat, metode, dan cakupan wilayah perlu disetarakan.",
+      "key": "A",
+      "reason": "Selisih dapat berasal dari waktu serta lokasi pengukuran, bukan hanya perbedaan kota. Catatan sebanding dalam cakupan memadai diperlukan.",
+      "action": "revise"
+    },
+    {
+      "number": 33,
+      "id": 78576,
+      "answer": "kondisi geografis dan pola hujan tiap wilayah bervariasi",
+      "key": "D",
+      "reason": "Pola hujan dan kondisi geografis/atmosfer berbeda antardaerah sehingga awal musim tidak seragam.",
+      "action": "retain"
+    },
+    {
+      "number": 34,
+      "id": 78578,
+      "answer": "peresapan membawa air ke tanah, penguapan membawanya sebagai gas ke udara",
+      "key": "C",
+      "reason": "Resapan merupakan perpindahan air ke tanah, penguapan perubahan cair ke gas.",
+      "action": "retain"
+    },
+    {
+      "number": 35,
+      "id": 78580,
+      "answer": "uap air sekitar mengembun pada permukaan dingin",
+      "key": "A",
+      "reason": "Air dari udara dapat mengembun pada gelas dingin tanpa kebocoran isi.",
+      "action": "retain"
+    },
+    {
+      "number": 36,
+      "id": 78582,
+      "answer": "menyediakan energi yang membantu penguapan",
+      "key": "C",
+      "reason": "Energi Matahari membantu penguapan air, bukan menggantikan gravitasi atau seluruh proses.",
+      "action": "retain"
+    },
+    {
+      "number": 37,
+      "id": 78584,
+      "answer": "tutupan serta akar yang menahan tanah dan memengaruhi air berkurang",
+      "key": "A",
+      "reason": "Perubahan tutupan dan akar dapat memengaruhi tanah dan aliran, besarnya bergantung kondisi.",
+      "action": "retain"
+    },
+    {
+      "number": 38,
+      "id": 78586,
+      "answer": "Jumlah hujan, jalur aliran, kondisi permukaan dan saluran lain juga perlu ditinjau.",
+      "key": "D",
+      "reason": "Sampah mungkin berpengaruh, tetapi satu gambar tidak mencakup semua faktor. Kesimpulan sebab kejadian membutuhkan bukti lebih luas.",
+      "action": "revise"
+    },
+    {
+      "number": 39,
+      "id": 78588,
+      "answer": "daerah malam",
+      "key": "D",
+      "reason": "Sisi globe yang membelakangi lampu merupakan wilayah malam pada peraga sederhana.",
+      "action": "retain"
+    },
+    {
+      "number": 40,
+      "id": 78590,
+      "answer": "Bumi berotasi dari barat ke timur sehingga Matahari tampak bergerak ke barat.",
+      "key": "D",
+      "reason": "Rotasi Bumi menimbulkan gerak semu harian Matahari di langit. Pengamatan tidak berarti Matahari mengorbit rumah atau kota.",
+      "action": "revise"
+    },
+    {
+      "number": 41,
+      "id": 78592,
+      "answer": "rotasi pada poros, revolusi mengelilingi Matahari",
+      "key": "B",
+      "reason": "Rotasi pada poros, revolusi mengelilingi Matahari; gerak berbeda dapat bersamaan.",
+      "action": "retain"
+    },
+    {
+      "number": 42,
+      "id": 78594,
+      "answer": "bagian terang yang terlihat berubah karena posisi relatif, sedangkan bayangan Bumi terjadi pada gerhana tertentu",
+      "key": "B",
+      "reason": "Fase terjadi karena posisi relatif berubah; bayangan Bumi mengenai Bulan pada gerhana tertentu.",
+      "action": "retain"
+    },
+    {
+      "number": 43,
+      "id": 78596,
+      "answer": "kemiringan sumbu Bumi bersama revolusi yang mengubah penyinaran",
+      "key": "A",
+      "reason": "Empat musim lintang sedang terkait kemiringan sumbu serta revolusi yang mengubah penyinaran.",
+      "action": "retain"
+    },
+    {
+      "number": 44,
+      "id": 78598,
+      "answer": "kemiringan sumbu membuat penyinaran kedua belahan berbeda sepanjang revolusi",
+      "key": "D",
+      "reason": "Pada waktu sama, belahan Bumi menerima penyinaran berbeda akibat kemiringan sumbu dan posisi orbit.",
+      "action": "retain"
+    },
+    {
+      "number": 45,
+      "id": 78600,
+      "answer": "Pola musim bergantung lintang, geografi dan sirkulasi atmosfer; daerah tropis tidak semuanya mengikuti kalender empat musim itu.",
+      "key": "C",
+      "reason": "Pola iklim dipengaruhi lokasi dan dinamika atmosfer. Indonesia berada di wilayah tropis dengan karakter hujan regional yang beragam.",
+      "action": "revise"
+    },
+    {
+      "number": 46,
+      "id": 78602,
+      "answer": "membantu melihat pola waktu yang lebih panjang",
+      "key": "D",
+      "reason": "Catatan hujan beberapa bulan memberi pola lebih panjang dari satu kejadian, belum menjamin tiap tahun sama.",
+      "action": "retain"
+    },
+    {
+      "number": 47,
+      "id": 78604,
+      "answer": "Tidak; jumlah hujan dipengaruhi kondisi awan dan atmosfer yang belum diketahui.",
+      "key": "A",
+      "reason": "Awan dapat menjadi petunjuk cuaca, tetapi penampakannya sendiri tidak memberikan ukuran pasti curah hujan pada lokasi dan waktu tertentu.",
+      "action": "revise"
+    },
+    {
+      "number": 48,
+      "id": 78606,
+      "answer": "peresapan berkurang dan aliran perlu mendapat jalur yang sesuai",
+      "key": "D",
+      "reason": "Permukaan beton dapat mengurangi peresapan, sehingga jalur aliran perlu dikelola sesuai kondisi.",
+      "action": "retain"
+    },
+    {
+      "number": 49,
+      "id": 78608,
+      "answer": "kondisi titik pengukuran berbeda dan cakupannya sangat terbatas",
+      "key": "D",
+      "reason": "Naungan dan permukaan pengukuran berbeda, dua titik belum mewakili dua kota.",
+      "action": "retain"
+    },
+    {
+      "number": 50,
+      "id": 78610,
+      "answer": "melepaskan uap air melalui transpirasi",
+      "key": "A",
+      "reason": "Tumbuhan juga melepaskan uap air melalui transpirasi setelah menerima air dari lingkungan.",
+      "action": "retain"
+    },
+    {
+      "number": 51,
+      "id": 78612,
+      "answer": "sebagian dapat mengalir di permukaan, tertahan, atau menguap",
+      "key": "D",
+      "reason": "Hujan dapat meresap, tertahan, mengalir, atau menguap; tidak seluruhnya menjadi air tanah.",
+      "action": "retain"
+    },
+    {
+      "number": 52,
+      "id": 78614,
+      "answer": "dapat mengubah tutupan, peresapan, habitat, dan pemanasan lokal",
+      "key": "A",
+      "reason": "Penggunaan lahan dapat mengubah tutupan, habitat, peresapan dan pemanasan lokal, bukan hasil identik.",
+      "action": "retain"
+    },
+    {
+      "number": 53,
+      "id": 78616,
+      "answer": "Kejernihan saja belum menentukan kelayakan; perlu pemeriksaan oleh pihak yang sesuai.",
+      "key": "D",
+      "reason": "Sebagian zat terlarut dan organisme tidak tampak langsung. Kelayakan air untuk kebutuhan tertentu tidak dinilai dari warna saja.",
+      "action": "revise"
+    },
+    {
+      "number": 54,
+      "id": 78618,
+      "answer": "materi air dapat berpindah wujud melalui proses berbeda",
+      "key": "A",
+      "reason": "Mencair padat ke cair dan menguap cair ke gas merupakan dua perubahan wujud air.",
+      "action": "retain"
+    },
+    {
+      "number": 55,
+      "id": 78620,
+      "answer": "pemakaian sumber tertentu berkaitan dengan emisi dan kebutuhan sumber daya",
+      "key": "A",
+      "reason": "Pemakaian energi tertentu berkaitan sumber daya dan emisi; tidak menjamin cuaca seketika berubah.",
+      "action": "retain"
+    },
+    {
+      "number": 56,
+      "id": 78622,
+      "answer": "Penyerapan karbon oleh tumbuhan terbatas, sehingga pengurangan emisi juga penting.",
+      "key": "D",
+      "reason": "Tumbuhan dapat menyimpan karbon selama pertumbuhan, tetapi tidak meniadakan seluruh emisi tanpa batas. Pengurangan emisi dan perawatan lingkungan dapat saling melengkapi.",
+      "action": "revise"
+    },
+    {
+      "number": 57,
+      "id": 78624,
+      "answer": "A menerima lebih sedikit hujan selama lima hari tersebut; pola seluruh tahun belum diketahui.",
+      "key": "C",
+      "reason": "Data membandingkan dua wilayah dalam periode tertentu. Generalisasi seluruh tahun memerlukan data lain.",
+      "action": "revise"
+    },
+    {
+      "number": 58,
+      "id": 78626,
+      "answer": "udara bergerak membawa kandungan serta kondisi atmosfer",
+      "key": "D",
+      "reason": "Angin adalah pergerakan udara yang dapat membawa uap dan awan; hasil cuaca bergantung kondisi lain.",
+      "action": "retain"
+    },
+    {
+      "number": 59,
+      "id": 78628,
+      "answer": "luas bukaan, penempatan, periode, dan cara membaca",
+      "key": "B",
+      "reason": "Perbandingan penakar memerlukan pemeriksaan luas bukaan, penempatan, periode dan cara membaca.",
+      "action": "retain"
+    },
+    {
+      "number": 60,
+      "id": 78630,
+      "answer": "Catatan sebelum dan sesudah penggunaan energi, layanan, serta kondisi yang relevan.",
+      "key": "C",
+      "reason": "Evaluasi menelaah bukti perubahan dan apakah tujuan serta layanan tetap terpenuhi. Sebab perubahan tetap perlu diperiksa sesuai konteks.",
+      "action": "revise"
+    },
+    {
+      "number": 61,
+      "id": 78632,
+      "answer": "12 jam",
+      "key": "D",
+      "reason": "Setengah dari 24 jam adalah 12 jam. Dalam model, rotasi membawa tanda dari sisi terang ke sisi yang membelakangi lampu.",
+      "action": "revise",
+      "bounded_model": "Fraction(12, 1)"
+    },
+    {
+      "number": 62,
+      "id": 78634,
+      "answer": "C",
+      "key": "D",
+      "reason": "Bumi berputar pada poros (rotasi) sambil mengelilingi Matahari (revolusi). Model C menampilkan dua jenis gerak sekaligus.",
+      "action": "revise",
+      "bounded_model": "['C']"
+    },
+    {
+      "number": 63,
+      "id": 78636,
+      "answer": "Semestinya sumber tetap menyala dan orientasi Bumi berubah, sehingga pada satu saat sisi berbeda dapat siang dan malam.",
+      "key": "D",
+      "reason": "Siang dan malam disebabkan perubahan sisi Bumi yang menghadap Matahari. Memadamkan sumber untuk semua sisi menghilangkan perbedaan yang hendak dimodelkan.",
+      "action": "revise"
+    },
+    {
+      "number": 64,
+      "id": 78638,
+      "answer": "365",
+      "key": "B",
+      "reason": "730÷2=365 putaran rotasi dalam model. Angka pendekatan cocok untuk membedakan skala satu hari dengan satu tahun, bukan penghitungan astronomi presisi.",
+      "action": "revise",
+      "bounded_model": "Fraction(365, 1)"
+    },
+    {
+      "number": 65,
+      "id": 78640,
+      "answer": "Selisih sama besar, 60 mm pada kedua bulan.",
+      "key": "B",
+      "reason": "Selisih Januari 180−120=60; Juli 100−40=60. Wilayah yang lebih basah bertukar, tetapi besarnya selisih sama.",
+      "action": "revise",
+      "bounded_model": "(60, 60)"
+    },
+    {
+      "number": 66,
+      "id": 78642,
+      "answer": "360 mm",
+      "key": "A",
+      "reason": "Total empat bulan 120+100+80+60=360 mm. Bulan lain tidak mungkin mengurangi total, sehingga 360 adalah batas bawah, bukan total tahunan pasti.",
+      "action": "revise",
+      "bounded_model": "360"
+    },
+    {
+      "number": 67,
+      "id": 78644,
+      "answer": "P rentang 100 mm, Q nol, meski total keduanya 280 mm.",
+      "key": "D",
+      "reason": "P terbesar120 dan terkecil20, rentang100; Q semua70, rentang0. Total masing-masing280 tidak menentukan pola bulanan identik.",
+      "action": "revise",
+      "bounded_model": "([280, 280], [100, 0])"
+    },
+    {
+      "number": 68,
+      "id": 78646,
+      "answer": "C",
+      "key": "C",
+      "reason": "Pola iklim memerlukan rentang panjang dengan lokasi dan metode jelas. Foto atau ramalan satu waktu belum setara dengan catatan puluhan tahun.",
+      "action": "revise"
+    },
+    {
+      "number": 69,
+      "id": 78648,
+      "answer": "10 satuan volume",
+      "key": "D",
+      "reason": "Masukan pada gambar30; total keluaran20+15+5=40. Isi berkurang10. Tambahan masukan10 menutup selisih dan membuat isi akhir sama dengan awal.",
+      "action": "revise",
+      "bounded_model": "10"
+    },
+    {
+      "number": 70,
+      "id": 78650,
+      "answer": "6 unit melalui saluran; penguapan membawa air sebagai gas.",
+      "key": "C",
+      "reason": "Keluaran saluran ialah 25−12−7=6. Air masuk udara sebagai uap pada penguapan; peresapan dan aliran membawa air cair.",
+      "action": "revise",
+      "bounded_model": "6"
+    },
+    {
+      "number": 71,
+      "id": 78652,
+      "answer": "Selisih 4 unit antara hasil neraca 55 dan ukuran 51.",
+      "key": "B",
+      "reason": "Neraca tercatat 60+15−8−12=55. Hasil ukur51 berbeda empat. Periksa metode atau jalur lain sebelum menetapkan penyebab.",
+      "action": "revise",
+      "bounded_model": "4"
+    },
+    {
+      "number": 72,
+      "id": 78654,
+      "answer": "Air berpindah ke tanah, tempat lain, dan udara; perubahan isi lokal bukan lenyapnya materi.",
+      "key": "C",
+      "reason": "Ketiga jalur menggambarkan perpindahan air. Penguapan mengubah wujud, peresapan dan aliran mengubah lokasi, bukan menghapus materi dari Bumi.",
+      "action": "revise",
+      "bounded_model": "12"
+    },
+    {
+      "number": 73,
+      "id": 78656,
+      "answer": "Belum; selisih aliran 16 tercatat, tetapi jalur air lain perlu diukur untuk menentukan peresapan.",
+      "key": "D",
+      "reason": "28−12=16. Air yang tidak tercatat sebagai aliran dapat tertahan, meresap atau mengikuti jalur lain. Neraca lengkap diperlukan.",
+      "action": "revise",
+      "bounded_model": "16"
+    },
+    {
+      "number": 74,
+      "id": 78658,
+      "answer": "P 9, Q 7 unit per satuan luas; P lebih besar.",
+      "key": "D",
+      "reason": "P 18÷2=9 dan Q 28÷4=7. Total besar Q tidak berarti aliran per satuan luas lebih besar. Ini hitungan model saja.",
+      "action": "revise",
+      "bounded_model": "(Fraction(9, 1), Fraction(7, 1))"
+    },
+    {
+      "number": 75,
+      "id": 78660,
+      "answer": "A 15 dan B 10 unit",
+      "key": "C",
+      "reason": "A tersisa 50−20−15=15. B tersisa 50−35−5=10. Dua jalur terukur saja belum memberi sisa tanpa masukan dan batas neraca.",
+      "action": "revise",
+      "bounded_model": "(15, 10)"
+    },
+    {
+      "number": 76,
+      "id": 78662,
+      "answer": "A–B dan D–C",
+      "key": "B",
+      "reason": "A-B menjaga kemiringan datar; D-C menjaga kemiringan miring. Tiap pasangan membedakan bahan. Model tidak langsung memprediksi luapan di lokasi nyata.",
+      "action": "revise",
+      "bounded_model": "[('A', 'B'), ('C', 'D')]"
+    },
+    {
+      "number": 77,
+      "id": 78664,
+      "answer": "Hari yang lebih dingin tidak meniadakan kenaikan rata-rata antardasawarsa yang terlihat pada data model.",
+      "key": "D",
+      "reason": "Rata-rata jangka panjang dapat berubah meskipun masih ada variasi cuaca harian. Data model menunjukkan kenaikan rata-rata, bukan kepastian suhu setiap hari.",
+      "action": "revise",
+      "bounded_model": "(True, True)"
+    },
+    {
+      "number": 78,
+      "id": 78666,
+      "answer": "27°C",
+      "key": "A",
+      "reason": "Total P 4×25=100. Q 2×31=62. Gabungan162 dibagi enam, menghasilkan27, bukan rerata sederhana 25 dan31.",
+      "action": "revise",
+      "bounded_model": "Fraction(27, 1)"
+    },
+    {
+      "number": 79,
+      "id": 78668,
+      "answer": "Ada; dari hari kedua ke ketiga turun dua derajat dan dari keempat ke kelima juga turun dua.",
+      "key": "B",
+      "reason": "Perubahan 31→29 dan32→30 adalah penurunan. Klaim selalu naik terbantah, tanpa menetapkan kecenderungan iklim dari lima hari.",
+      "action": "revise",
+      "bounded_model": "[2, 4]"
+    },
+    {
+      "number": 80,
+      "id": 78670,
+      "answer": "Gunakan seri lokasi pesisir yang sebanding menurut waktu/metode; seri pegunungan tidak otomatis menggantikannya.",
+      "key": "B",
+      "reason": "Panjang seri saja belum cukup. Lokasi, definisi, konsistensi pengukuran dan cakupan menjadi bagian penilaian kecenderungan.",
+      "action": "revise"
+    },
+    {
+      "number": 81,
+      "id": 78672,
+      "answer": "Pengaruh waktu pengukuran dan kondisi titik ukur selain naungan.",
+      "key": "D",
+      "reason": "Jam berbeda dan titik ukur berbeda dapat turut memengaruhi hasil. Selisih yang tercatat benar, penyebab tunggal belum ditentukan.",
+      "action": "revise",
+      "bounded_model": "7"
+    },
+    {
+      "number": 82,
+      "id": 78674,
+      "answer": "P–Q dan R–S",
+      "key": "D",
+      "reason": "P-Q sama pagi, R-S sama siang. Perbedaan naungan dibandingkan dalam waktu yang sebanding.",
+      "action": "revise",
+      "bounded_model": "[('P', 'Q'), ('R', 'S')]"
+    },
+    {
+      "number": 83,
+      "id": 78676,
+      "answer": "Kartu aliran/peresapan air dan kartu keadaan habitat.",
+      "key": "B",
+      "reason": "Tujuan mencakup jalur air dan habitat selain suhu. Dua catatan relevan itu memperluas bukti terhadap aspek yang dituju.",
+      "action": "revise"
+    },
+    {
+      "number": 84,
+      "id": 78678,
+      "answer": "P lebih sejuk dan aliran tercatat 9 unit lebih kecil; penyebab tiap selisih belum terpisah.",
+      "key": "C",
+      "reason": "Aliran Q23−14=9 lebih banyak. Suhu dan aliran menunjukkan dua hasil, sedangkan permukaan serta naungan sama-sama berbeda sehingga sebab tunggal belum ditetapkan.",
+      "action": "revise",
+      "bounded_model": "9"
+    },
+    {
+      "number": 85,
+      "id": 78680,
+      "answer": "Dalam ruang, Bulan dapat melewati atas atau bawah bayangan Bumi sehingga tetap disinari.",
+      "key": "B",
+      "reason": "Gerhana Bulan membutuhkan Bulan masuk bayangan Bumi pada keselarasan yang sesuai. Kemiringan orbit membuat tidak semua purnama mengalami gerhana.",
+      "action": "revise"
+    },
+    {
+      "number": 86,
+      "id": 78682,
+      "answer": "Bagian sisi terang yang terlihat, bukan ukuran fisik Bulan.",
+      "key": "B",
+      "reason": "Fase timbul karena bagian yang disinari Matahari tampak berbeda saat posisi relatif berubah. Benda Bulan tidak dipotong menjadi bentuk fase.",
+      "action": "revise"
+    },
+    {
+      "number": 87,
+      "id": 78684,
+      "answer": "Orbit Bulan miring terhadap bidang orbit Bumi; representasi datar belum menunjukkan posisi di atas atau bawah bidang.",
+      "key": "C",
+      "reason": "Model dua dimensi dapat menyembunyikan kemiringan orbit. Posisi tiga dimensi menentukan apakah Bulan berada dalam bayangan Bumi.",
+      "action": "revise"
+    },
+    {
+      "number": 88,
+      "id": 78686,
+      "answer": "Bulan memantulkan cahaya Matahari, bukan memancarkan cahaya sendiri seperti bintang.",
+      "key": "A",
+      "reason": "Cahaya yang terlihat dari Bulan terutama merupakan pantulan sinar Matahari. Penampakan terang tidak menjadikannya sumber cahaya seperti bintang.",
+      "action": "revise"
+    },
+    {
+      "number": 89,
+      "id": 78688,
+      "answer": "A, karena kemiringan dengan arah relatif tetap membuat belahan berbeda bergantian lebih condong.",
+      "key": "C",
+      "reason": "Asal musim lintang sedang berkaitan dengan kemiringan sumbu Bumi serta revolusi. Mempertahankan belahan yang sama terus condong tidak menggambarkan pergantian tahunan.",
+      "action": "revise"
+    },
+    {
+      "number": 90,
+      "id": 78690,
+      "answer": "Malam Y lebih panjang enam jam daripada X.",
+      "key": "A",
+      "reason": "Malam X 24−15=9 jam dan malam Y 24−9=15 jam. Y lebih panjang enam. Ini ilustrasi perubahan panjang siang/malam antarmusim, bukan jadwal lokasi nyata.",
+      "action": "revise",
+      "bounded_model": "(9, 15, 6)"
+    },
+    {
+      "number": 91,
+      "id": 78692,
+      "answer": "Kedua belahan berada pada Bumi yang sama, sehingga satu jarak planet tidak menjelaskan musim berlawanan; sudut dan lama penyinaran berbeda.",
+      "key": "C",
+      "reason": "Kemiringan sumbu dan revolusi membuat penyinaran dua belahan berbeda pada saat yang sama. Jarak Bumi-Matahari saja tidak menjelaskan perbedaan tersebut.",
+      "action": "revise"
+    },
+    {
+      "number": 92,
+      "id": 78694,
+      "answer": "Pola angin, kelembapan, pengaruh laut, geografi, dan catatan hujan regional.",
+      "key": "C",
+      "reason": "Pola hujan tropis bergantung pada proses atmosfer dan geografi regional. Peraga penyinaran tidak cukup untuk menjelaskan seluruh keragaman hujan.",
+      "action": "revise"
+    },
+    {
+      "number": 93,
+      "id": 78696,
+      "answer": "P 30 mm dan Q 20 mm; P lebih tinggi10 mm.",
+      "key": "C",
+      "reason": "P 180÷60=3 cm=30 mm, Q 240÷120=2 cm=20 mm. Volume Q lebih besar, tetapi tinggi model P lebih besar.",
+      "action": "revise",
+      "bounded_model": "(Fraction(30, 1), Fraction(20, 1))"
+    },
+    {
+      "number": 94,
+      "id": 78698,
+      "answer": "80 cm³",
+      "key": "C",
+      "reason": "A 2×80=160 cm³, B 2×120=240 cm³. Selisih 80 cm³ meskipun tinggi hujan sama.",
+      "action": "revise",
+      "bounded_model": "80"
+    },
+    {
+      "number": 95,
+      "id": 78700,
+      "answer": "A dan C, masing-masing 3 cm.",
+      "key": "D",
+      "reason": "A 150÷50=3 cm, B 250÷100=2,5 cm, C225÷75=3 cm. Volume total bukan ukuran tinggi model tanpa memperhitungkan luas.",
+      "action": "revise",
+      "bounded_model": "['A', 'C']"
+    },
+    {
+      "number": 96,
+      "id": 78702,
+      "answer": "A dan C",
+      "key": "C",
+      "reason": "Atap dapat mengubah air yang diterima B. A dan C sama-sama di kondisi terbuka dan waktu sama; alat/metode lain tetap perlu diperiksa agar perbandingan adil.",
+      "action": "revise"
+    },
+    {
+      "number": 97,
+      "id": 78704,
+      "answer": "R",
+      "key": "A",
+      "reason": "P melampaui anggaran. Q dan R memenuhi batas4, tetapi R menghemat28 lebih banyak daripada Q24. Pilihan mengikuti kriteria yang disebut, bukan penilaian semua dampak.",
+      "action": "revise",
+      "bounded_model": "'R'"
+    },
+    {
+      "number": 98,
+      "id": 78706,
+      "answer": "Q, delapan unit energi per biaya.",
+      "key": "D",
+      "reason": "Rasio P36÷6=6, Q24÷3=8, R30÷5=6. Q unggul pada rasio, meski hemat totalnya bukan terbesar.",
+      "action": "revise",
+      "bounded_model": "'Q'"
+    },
+    {
+      "number": 99,
+      "id": 78708,
+      "answer": "Penghematan energi dapat berkaitan dengan emisi serta lingkungan, tetapi tidak menjamin perubahan cuaca setempat pada hari berikutnya.",
+      "key": "D",
+      "reason": "Penggunaan energi dan sumbernya dapat berhubungan dengan emisi jangka lebih luas. Cuaca besok ditentukan banyak kondisi atmosfer dan tidak dapat dipastikan dari satu kegiatan.",
+      "action": "revise"
+    },
+    {
+      "number": 100,
+      "id": 78710,
+      "answer": "Besarnya penghematan, sumber energi, layanan yang dipertahankan, dan kondisi penggunaan yang sebanding.",
+      "key": "B",
+      "reason": "Dampak penghematan terkait sumber energi dan konteks pemakaian. Tujuan layanan tetap membuat perbandingan perlu memperhitungkan layanan yang benar-benar terpenuhi, bukan hanya angka total.",
+      "action": "revise"
+    }
+  ]
+}

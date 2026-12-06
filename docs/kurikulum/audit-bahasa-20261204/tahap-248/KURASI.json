@@ -1,0 +1,50 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "e38ae0392a28ba281db41790ec8b9c44a22601c9adc191d58b460c89038fc2d8",
+  "questions_read": 100,
+  "questions_reauthored": 13,
+  "questions_retained": 87,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "06f0498388c33fcd3bf62f973381aa79f35d090434d42cdb599393a835131660",
+  "findings": "All100 original and final questions individually read. 13 revised,87 retained with notes for strong existing distinct scenarios and calculation/evidence reasoning. Roles production/distribution/consumption, profession and local needs, financial literacy using fictional prices, needs vs wants, stock and reserved/returned items, payment vs refundable deposit, revenue vs all costs, quantity/type/family counts without ranking, reuse and resource models. #26 material/finished goods, #61 packages, #65 paper craft model, #68 deposit timing, #70 counts without ranking, #72 preparation plus inspection, #89 capacity and cost, #92 profession data, #94 finite max, #100 stock constraint. Eight original illustrations checked; no actual currency reproductions or real financial advice. No aliases.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      8,
+      26,
+      61,
+      68,
+      70,
+      92,
+      94,
+      100
+    ],
+    "new_source_count": 8,
+    "retained_media_sha256": "5bf38718f2fe17e3b281ca7e80cdf9f8d83ab719257013a36c66be5593d9ff4c",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "31d499b8271576a73d90d3c183c8274aef0730e0e818a56aa1f83f1d543861b4",
+    "media_native_sha256": "610b11c04421dc52108a30fbe5f9cf73d51819ad19d7d74d1f1fd37994a0475a",
+    "media_design_sha256": "a83893a5f59c43a694ea0ffec48a1ccbc4ed1224b1e8560942bdcfe864d92654",
+    "visual_review": "Eight original price, material, inventory and profession data cards visually inspected; native pixels identical. Fictional practice card, not currency image.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/ipas.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33599/1/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Original RESEARCH, official 2025 Fase B guide lines1029–1085: functions/value of rupiah, contextual needs/wants and simple monetary planning; lines2060–2068 professions and geography; sample ATP class IV lines2135–2139, local gradeIII semester2 unit8 is a foundation. Bank Indonesia https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/Paham-Rupiah-Bijak-Belanja-Sebagai-Investasi.aspx lines209–212 needs and avoiding excess; no investments or actual market prices."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct roles and money,30 contextual proof and arithmetic,40 capacity, resource, inventory, minimum and maximum, cost/revenue, mixed constraints and data interpretation",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs,0 extra source rows.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

@@ -10,3 +10,13 @@
 8. [audit.json](audit.json) dan [review.json](review.json) menyimpan catatan kurasi, checksum CSV, serta SHA256 raw PNG. Penulis belum mengimpor; tinjauan akhir dan pemeriksaan native ditangani pengelola utama.
 
 9. Tinjauan pengelola memperkuat lima butir sulit: pemilihan urutan dengan waktu tunggu, tiga gelang dengan satu sambungan dibuka, massa serta cara pajang akhir, orientasi yang cocok pada dua ruang, dan bukaan untuk dua sasaran dengan satu sisi wajib utuh. Ketiga gambar sumber tetap identik.
+
+
+<!-- language-review-20261204-270 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 84 soal direvisi dan 16 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 19 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-270.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

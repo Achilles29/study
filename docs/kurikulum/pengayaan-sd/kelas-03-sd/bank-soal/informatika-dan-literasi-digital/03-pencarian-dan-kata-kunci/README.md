@@ -9,3 +9,13 @@
 7. Pertanyaan lengkap maupun kata ringkas dapat berguna. Kata lebih banyak tidak selalu lebih baik; hasil kosong tidak membuktikan topik tidak ada; judul yang cocok belum membuktikan seluruh isi sesuai. Anak tidak diminta membuat akun atau memasukkan identitas pribadi.
 8. Tiga tahap kurasi mencakup riset/draf, pembacaan penuh CSV dan seluruh 40 set sulit, lalu pembacaan penuh kedua setelah revisi. Dua PNG dibuka; 35 pemeriksaan model terbatas mendukung perhitungan serta logika. Lima sulit lain ditelaah secara semantik. Tidak mengklaim kalibrasi kesulitan psikometrik atau pengesahan lomba.
 9. Status pemeriksaan silang dan impor ada di review.json; CSV yang tersedia belum otomatis berarti soal sudah aktif.
+
+
+<!-- language-review-20261204-291 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 86 soal direvisi dan 14 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 3 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-291.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

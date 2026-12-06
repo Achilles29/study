@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "6af456c779276c4c0a2f843e721278eff782b23df950673eeb0f410b8012e67c",
+  "scope": "Independent reasoning and bounded enumeration for all forty difficult items; benign paper instruction debugging, editorial calibration only.",
+  "records": [
+    {
+      "number": 61,
+      "id": 55562,
+      "key": "C",
+      "answer": "2",
+      "reason": "All 4-step toy-grid sequences; minimum two substitutions."
+    },
+    {
+      "number": 62,
+      "id": 55564,
+      "key": "D",
+      "answer": "hasil antara pertama tidak sesuai, meskipun kekurangan lalu kelebihan saling menutupi pada akhir",
+      "reason": "End same but target intermediate2 vs observed1."
+    },
+    {
+      "number": 63,
+      "id": 55566,
+      "key": "A",
+      "answer": "periksa jumlah awal sebelum tindakan dijalankan lagi",
+      "reason": "Initial state distinguishes two hypotheses, final count does not."
+    },
+    {
+      "number": 64,
+      "id": 55568,
+      "key": "B",
+      "answer": "Bintang, lalu cocokkan masing-masing hasil dengan targetnya.",
+      "reason": "Only symbolic star differs between candidate patterns; other cases still may need validation."
+    },
+    {
+      "number": 65,
+      "id": 55570,
+      "key": "B",
+      "answer": "2 dan 5",
+      "reason": "Only inclusive endpoints incorrectly rejected."
+    },
+    {
+      "number": 66,
+      "id": 55572,
+      "key": "A",
+      "answer": "merah segitiga yang masih mendapat titik",
+      "reason": "Red triangle is false acceptance despite earlier correct red circle."
+    },
+    {
+      "number": 67,
+      "id": 55574,
+      "key": "A",
+      "answer": "merah kecil dan biru besar",
+      "reason": "Exactly one property true yields false positive for OR."
+    },
+    {
+      "number": 68,
+      "id": 55576,
+      "key": "D",
+      "answer": "belum ada bug asal yang ditunjukkan; tambahan itu hanya memberi rute lain dengan akhir sama",
+      "reason": "Toy endpoint correct both before and after extra two movements."
+    },
+    {
+      "number": 69,
+      "id": 55578,
+      "key": "B",
+      "answer": "Posisi kedua dan keempat.",
+      "reason": "Image mismatch exactly positions2 and4; swap resolves."
+    },
+    {
+      "number": 70,
+      "id": 55580,
+      "key": "B",
+      "answer": "akhir yang diklaim belum membuktikan urutan sah; prasyarat langkah pertama gagal",
+      "reason": "No item available for first remove; end claim not proof of valid trace."
+    },
+    {
+      "number": 71,
+      "id": 55582,
+      "key": "A",
+      "answer": "3",
+      "reason": "Breadth-first enumeration of adjacent swaps, min3."
+    },
+    {
+      "number": 72,
+      "id": 55584,
+      "key": "D",
+      "answer": "2",
+      "reason": "Length constraint at least two deletions, valid paper sequence exists."
+    },
+    {
+      "number": 73,
+      "id": 55586,
+      "key": "A",
+      "answer": "Q mengubah data asli, meskipun keluaran satu contoh tampak cocok",
+      "reason": "Q violates no-change constraint of paper cards."
+    },
+    {
+      "number": 74,
+      "id": 55588,
+      "key": "D",
+      "answer": "P saja",
+      "reason": "First C removal exactly fits target; last C removal not."
+    },
+    {
+      "number": 75,
+      "id": 55590,
+      "key": "D",
+      "answer": "mulai kembali dari nol sebelum menilai setiap kartu",
+      "reason": "Independent initial zero prevents score carryover."
+    },
+    {
+      "number": 76,
+      "id": 55592,
+      "key": "D",
+      "answer": "6.",
+      "reason": "Only listed six distinguishes even vs at most4."
+    },
+    {
+      "number": 77,
+      "id": 55594,
+      "key": "A",
+      "answer": "6 diterima padahal tidak termasuk target.",
+      "reason": "New rule false positive six remains despite fixing two."
+    },
+    {
+      "number": 78,
+      "id": 55596,
+      "key": "C",
+      "answer": "hapus putar kanan",
+      "reason": "Toy arrow: remove turn, advance upward preserves heading."
+    },
+    {
+      "number": 79,
+      "id": 55598,
+      "key": "A",
+      "answer": "2",
+      "reason": "Each input visits common phase and only one of two branches; both cards needed."
+    },
+    {
+      "number": 80,
+      "id": 55600,
+      "key": "C",
+      "answer": "P saja",
+      "reason": "P adds requested shapes preserving existing red triangle."
+    },
+    {
+      "number": 81,
+      "id": 55602,
+      "key": "B",
+      "answer": "Tidak ada rute tiga gerak kanan/kiri yang berakhir 3 dari 1",
+      "reason": "Three steps odd parity, cannot net +2."
+    },
+    {
+      "number": 82,
+      "id": 55604,
+      "key": "B",
+      "answer": "satu keberhasilan belum menunjukkan jalur tetap sah dan sesuai target lain",
+      "reason": "Toy grid different start may lead to new outcome or edge; limited scope."
+    },
+    {
+      "number": 83,
+      "id": 55606,
+      "key": "A",
+      "answer": "angka 4 belum diuji dan justru membedakan kedua batas",
+      "reason": "Exact boundary missing from tests."
+    },
+    {
+      "number": 84,
+      "id": 55608,
+      "key": "D",
+      "answer": "2 pertukaran.",
+      "reason": "Four mismatches, each swap changes at most two; two explicit swaps suffice."
+    },
+    {
+      "number": 85,
+      "id": 55610,
+      "key": "D",
+      "answer": "Q",
+      "reason": "Exact length and all positions compared, unlike count or first color alone."
+    },
+    {
+      "number": 86,
+      "id": 55612,
+      "key": "C",
+      "answer": "syarat kedua menolak saat isi tinggal satu, sehingga masih ada satu",
+      "reason": "Two current-state checks, first removes one, second false."
+    },
+    {
+      "number": 87,
+      "id": 55614,
+      "key": "C",
+      "answer": "dahulukan pemeriksaan lingkaran untuk B, lalu merah untuk A",
+      "reason": "Priority matches all concrete card categories."
+    },
+    {
+      "number": 88,
+      "id": 55616,
+      "key": "B",
+      "answer": "tidak menyasar hubungan nama keluaran yang salah dan dapat menambah perubahan lain",
+      "reason": "Targeted label correction, not unrelated instruction."
+    },
+    {
+      "number": 89,
+      "id": 55618,
+      "key": "B",
+      "answer": "Tepat sebelum C.",
+      "reason": "Only insertion after third symbol yields target."
+    },
+    {
+      "number": 90,
+      "id": 55620,
+      "key": "B",
+      "answer": "Q saja",
+      "reason": "Only Q respects same start, resources and goal."
+    },
+    {
+      "number": 91,
+      "id": 55622,
+      "key": "A",
+      "answer": "total menjadi lima, berbeda dari empat yang harus dijaga",
+      "reason": "Copy vs move changes total."
+    },
+    {
+      "number": 92,
+      "id": 55624,
+      "key": "D",
+      "answer": "P memenuhi ketentuan yang diuji, Q masih melanggar satu syarat antara",
+      "reason": "End match does not excuse mandatory intermediate condition."
+    },
+    {
+      "number": 93,
+      "id": 55626,
+      "key": "C",
+      "answer": "tukar perintah kedua dan ketiga menjadi atas–atas–kanan–kanan",
+      "reason": "All three adjacent swaps on paper grid, unique avoids center."
+    },
+    {
+      "number": 94,
+      "id": 55628,
+      "key": "A",
+      "answer": "Kartu kedua atau ketiga.",
+      "reason": "Both one-property cards expose different candidate rules, other two agree."
+    },
+    {
+      "number": 95,
+      "id": 55630,
+      "key": "B",
+      "answer": "P saja",
+      "reason": "Both reach3 but only P preserves initial one."
+    },
+    {
+      "number": 96,
+      "id": 55632,
+      "key": "C",
+      "answer": "hapus langkah kedua",
+      "reason": "Last assignment overwrites first; remove overwrite."
+    },
+    {
+      "number": 97,
+      "id": 55634,
+      "key": "D",
+      "answer": "setiap perubahan sendirian pasti cukup memperbaiki seluruh tugas",
+      "reason": "Combined success not proof individual sufficiency."
+    },
+    {
+      "number": 98,
+      "id": 55636,
+      "key": "A",
+      "answer": "seluruh masukan dalam lingkup empat kasus itu sudah diuji, tanpa mengklaim semua warna atau keadaan lain",
+      "reason": "Exhaustive within specified finite toy domain only."
+    },
+    {
+      "number": 99,
+      "id": 55638,
+      "key": "A",
+      "answer": "apakah ketepatan tahap dan cara membangun tiap langkah juga menjadi syarat, bukan akhir saja",
+      "reason": "Need explicit goals before judging intermediate overwrite."
+    },
+    {
+      "number": 100,
+      "id": 55640,
+      "key": "C",
+      "answer": "R saja",
+      "reason": "Only option meets all fictional puzzle constraints."
+    }
+  ]
+}

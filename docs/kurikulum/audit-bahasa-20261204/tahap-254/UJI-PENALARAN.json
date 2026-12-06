@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "b2d7e81b3e7f935d37949ac08a7b3361b8f65572a608df2b8a5b306a22126b7e",
+  "scope": "Separate semantic rereading of all40 difficult fitness and pulse items, arithmetic on fictional counts, intervals, metadata, uncertainty, sets, finite assignments, no medical assessment or physical targets.",
+  "records": [
+    {
+      "number": 61,
+      "id": 35362,
+      "key": "A",
+      "answer": "87 teramati, tujuh lebih banyak daripada taksiran 80",
+      "reason": "Full count 20+24+22+21=87, first-sample estimate 20×4=80; difference 7."
+    },
+    {
+      "number": 62,
+      "id": 35364,
+      "key": "C",
+      "answer": "Q dan R sama 100, empat di atas P 96",
+      "reason": "Convert P24×4=96,Q50×2=100,R100×1=100; relative difference four."
+    },
+    {
+      "number": 63,
+      "id": 35366,
+      "key": "C",
+      "answer": "jeda Q satu menit lebih lama; 09.07",
+      "reason": "P wait is two minutes, Q is three, difference one; 09.05 plus two is 09.07."
+    },
+    {
+      "number": 64,
+      "id": 35368,
+      "key": "D",
+      "answer": "dari 100 ke 104, naik empat, meski jumlah mentah turun 24",
+      "reason": "First estimate 50×2=100, next 26×4=104, raw difference 26−50=−24 but rate difference +4."
+    },
+    {
+      "number": 65,
+      "id": 35370,
+      "key": "B",
+      "answer": "18 menit tercakup, penjumlahan melebihkan enam menit",
+      "reason": "Intervals cover [0,18] without gaps; lengths 10+10+4=24, excess six."
+    },
+    {
+      "number": 66,
+      "id": 35372,
+      "key": "D",
+      "answer": "P-Q; R perlu disamakan waktu tunggu dan lama hitung sebelum dipakai untuk tujuan yang sama",
+      "reason": "P,Q differ only activity, R has different wait and sampling duration. Cannot attribute only activity if both differ."
+    },
+    {
+      "number": 67,
+      "id": 35374,
+      "key": "D",
+      "answer": "60 sampai 90",
+      "reason": "Earliest start 60, interval of length30 ends90, within availability through100."
+    },
+    {
+      "number": 68,
+      "id": 35376,
+      "key": "C",
+      "answer": "45 detik: A-B, lalu C-D",
+      "reason": "Compatible pairs of equal durations are A B and C D; two consecutive plays total 15+30."
+    },
+    {
+      "number": 69,
+      "id": 35378,
+      "key": "B",
+      "answer": "R dan S; P lengkapi keadaan, Q taksiran menjadi 96",
+      "reason": "P missing state, Q's raw48/30 converts by two not four, R92/60 and S24/15 correct."
+    },
+    {
+      "number": 70,
+      "id": 35380,
+      "key": "B",
+      "answer": "kenaikan Rani 8; Tio 6 sampai 8, dapat sama tetapi tidak melebihi Rani pada data yang mungkin",
+      "reason": "Rani increase 8, Tio 30−22,23,24 gives 8,7,6, so at most equal."
+    },
+    {
+      "number": 71,
+      "id": 35382,
+      "key": "D",
+      "answer": "15, 30, 60 detik",
+      "reason": "Ratios four, two, one imply 60 divided by each =15,30,60."
+    },
+    {
+      "number": 72,
+      "id": 35384,
+      "key": "D",
+      "answer": "24 selama 12 detik; menulis selama 15 detik tidak sesuai pengamatan",
+      "reason": "Actual count begins at3 ends15, length12 and rate2 yields24; first three seconds unobserved."
+    },
+    {
+      "number": 73,
+      "id": 35386,
+      "key": "D",
+      "answer": "dua paket G, enam token",
+      "reason": "Two G cover two K and B examples cost6; one G plus both singles cost7, no G costs8."
+    },
+    {
+      "number": 74,
+      "id": 35388,
+      "key": "D",
+      "answer": "Rani lebih banyak pada total 45 lawan 40, tetapi dua hari Rani paling banyak 35 sehingga kurang dari dua hari Tio 40",
+      "reason": "Total 45 exceeds40; excluding at least10 leaves at most35, feasible e.g. 10/15/20."
+    },
+    {
+      "number": 75,
+      "id": 35390,
+      "key": "C",
+      "answer": "naik 44, dari 84 ke 128",
+      "reason": "60/20 multiplier3, 60/15 multiplier4; 28×3=84,32×4=128, difference44."
+    },
+    {
+      "number": 76,
+      "id": 35392,
+      "key": "C",
+      "answer": "R, P, Q",
+      "reason": "R20×4=80, P30×4=120, Q50×2=100; matches stated labels exactly."
+    },
+    {
+      "number": 77,
+      "id": 35394,
+      "key": "D",
+      "answer": "50 dan 80",
+      "reason": "Display begins zero at real time10, so subtract ten from both actual markers."
+    },
+    {
+      "number": 78,
+      "id": 35396,
+      "key": "B",
+      "answer": "X, Z, Y",
+      "reason": "Only 20 to28 gives +8; 28 to22 gives −6; maps X,Z,Y."
+    },
+    {
+      "number": 79,
+      "id": 35398,
+      "key": "B",
+      "answer": "belum; rentang bertemu dan misalnya P 84, Q 80 mungkin dari data itu",
+      "reason": "P may actually21→84 while Q actually20→80; different ordering possible, not invariant."
+    },
+    {
+      "number": 80,
+      "id": 35400,
+      "key": "C",
+      "answer": "tiga putaran: A K-K-B, F B-B-K",
+      "reason": "Each group has three cards, each round permits one per group; complementary labels cover every required card in three."
+    },
+    {
+      "number": 81,
+      "id": 35402,
+      "key": "B",
+      "answer": "lima menit bertumpang tindih dan 30 menit aktif",
+      "reason": "Active actual35−5=30; two labels sum35, intersection5."
+    },
+    {
+      "number": 82,
+      "id": 35404,
+      "key": "B",
+      "answer": "Nia 60–75, Bima 80–95",
+      "reason": "Bima ready80 and length15 establishes 95 earliest end; Nia fits earlier 60–75 with no overlap."
+    },
+    {
+      "number": 83,
+      "id": 35406,
+      "key": "C",
+      "answer": "44 dan 88; taksiran dua lebih kecil daripada 90",
+      "reason": "90−46=44 first half, double44=88, two less than full90."
+    },
+    {
+      "number": 84,
+      "id": 35408,
+      "key": "B",
+      "answer": "P, dengan mengubah waktu mulai; Q masih berbeda pada dua unsur",
+      "reason": "P differs in lag only, Q in position and duration, R already matches."
+    },
+    {
+      "number": 85,
+      "id": 35410,
+      "key": "A",
+      "answer": "naik 8 lalu turun 6; D adalah pengulangan tahap tenang, bukan pengganti B",
+      "reason": "28−20=8,28−22=6. D's label is separate second rest observation and not an automatic substitute."
+    },
+    {
+      "number": 86,
+      "id": 35412,
+      "key": "C",
+      "answer": "jumlah teramati seharusnya 24; tulisan 22 perlu ditambah dua, bukan langsung dirata-ratakan 23",
+      "reason": "Known exact count error of two missed by second recorder means22+2=24, supported by first."
+    },
+    {
+      "number": 87,
+      "id": 35414,
+      "key": "C",
+      "answer": "model P 8 dari 12 dan Q 6 dari 12; belum menjamin uji P berikut pasti menghasilkan 8",
+      "reason": "Rescale4/6 to8/12 for comparison; this proportional model is not prediction of repeat."
+    },
+    {
+      "number": 88,
+      "id": 35416,
+      "key": "D",
+      "answer": "lama menunggu berbeda bukan pengali jumlah denyut; perlu menyamakan atau mencatat tahap pengamatan, bukan mengalikan angka semata",
+      "reason": "Elapsed time after activity is metadata distinct from sampling duration; multiply cannot change recorded state."
+    },
+    {
+      "number": 89,
+      "id": 35418,
+      "key": "B",
+      "answer": "kartu 2 menjadi berjalan, kartu 3 menjadi gerak musik",
+      "reason": "Fixed 1/4 ball, missing walk/music require two edits; card2 cannot be music, so unique choice."
+    },
+    {
+      "number": 90,
+      "id": 35420,
+      "key": "C",
+      "answer": "Tio mendapat S; angka akhir Rani masih satu lebih tinggi dari awalnya.",
+      "reason": "Compare same character baseline: Tio24=24, Rani21−20=1. S is a table symbol only."
+    },
+    {
+      "number": 91,
+      "id": 35422,
+      "key": "B",
+      "answer": "100",
+      "reason": "P ready60 Q ready70, joint display earliest70 through100 after30 seconds."
+    },
+    {
+      "number": 92,
+      "id": 35424,
+      "key": "D",
+      "answer": "tiga pengamatan perlu dilengkapi, total tiga unsur",
+      "reason": "Six minus three complete gives three; count deficit2 and duration deficit1 yields three missing fields."
+    },
+    {
+      "number": 93,
+      "id": 35426,
+      "key": "D",
+      "answer": "26",
+      "reason": "Total raw552/4=138; known values sum112; missing26."
+    },
+    {
+      "number": 94,
+      "id": 35428,
+      "key": "A",
+      "answer": "74 sampai 78; 72 bukan hitung nyata yang mungkin pada batas data ini",
+      "reason": "First two subintervals total38; adding range36–40 yields74–78, neither endpoint includes72."
+    },
+    {
+      "number": 95,
+      "id": 35430,
+      "key": "D",
+      "answer": "P 36, Q 25; P lebih banyak 11 menit pada jurnal itu",
+      "reason": "3×12=36;30−5 overlap=25; 36−25=11, only journal duration."
+    },
+    {
+      "number": 96,
+      "id": 35432,
+      "key": "B",
+      "answer": "P hanya; Q memakai tiga orang berbeda sehingga bukan urutan perubahan satu orang",
+      "reason": "P rows preserve a single person's observations, Q mixes three identities, identical numbers insufficient."
+    },
+    {
+      "number": 97,
+      "id": 35434,
+      "key": "C",
+      "answer": "P memulihkan label 15 detik, Q memulihkan taksiran 96",
+      "reason": "Original record is 24/15→96; P changed duration, Q changed final estimate, restore only incorrect fields."
+    },
+    {
+      "number": 98,
+      "id": 35436,
+      "key": "C",
+      "answer": "masing-masing dua; tidak ada nomor yang lengkap pada keduanya",
+      "reason": "P intersection2,3; Q intersection1,4; each size two, their common intersection empty."
+    },
+    {
+      "number": 99,
+      "id": 35438,
+      "key": "A",
+      "answer": "empat susunan, selalu dua hari berisi dua jenis",
+      "reason": "Pair sums3 and3 each allow 1,2 or2,1; product four, exactly two days with two."
+    },
+    {
+      "number": 100,
+      "id": 35440,
+      "key": "C",
+      "answer": "Nia musik, Tio berjalan, Rani bola; tiga berubah",
+      "reason": "Rani only ball, Tio then walk, Nia music; all three differ from initial."
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "03e9445c81a8ec0c93ecec34ef5555b57f638878667b58151bf369dec448f853",
+  "scope": "40 independent semantic checks, 37 finite model aspects with same mathematical structures, including artifact age, archive coverage and object counts; #71/90/94 historical source interpretation manually checked.",
+  "original_verifier_sha256": "b68c4c7d4147b352def790c56522a3a987e0c72df95b1aac0edd2aad5b89397b",
+  "records": [
+    {
+      "number": 61,
+      "id": 46962,
+      "key": "B",
+      "answer": "5 urutan.",
+      "reason": "A awal memberi dua ABCD/ABDC, B awal memberi BACD/BADC/BDAC; C dan D punya prasyarat B.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 46964,
+      "key": "A",
+      "answer": "Juni.",
+      "reason": "Bulan pembukaan minimal April+2=Juni dan maksimal Juli−1=Juni.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 46966,
+      "key": "B",
+      "answer": "tahun: 2 asal; atap kayu: 1 asal.",
+      "reason": "A/D independen untuk tahun; B/C menyalin A, E menyalin D; atap semua berakar D.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 46968,
+      "key": "D",
+      "answer": "15 pasangan.",
+      "reason": "Untuk perubahan jalan2015–19, jumlah tahun buka memenuhi jarak minimal5 berturut-turut lima, empat, tiga, dua, satu.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 46970,
+      "key": "D",
+      "answer": "8 tahun saat foto; 6 tahun hingga unggahan",
+      "reason": "Selisih angka tahun9 tetapi tanggal Juni mendahului 15 Juli; usia penuh8. Foto dan unggahan tanggal sama enam tahun kemudian.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 46972,
+      "key": "A",
+      "answer": "foto 2012 menunjukkan P, perbaikan 2020 di Q; bangunan yang disebut Toko pada 2010 kemudian dipakai Balai.",
+      "reason": "Perpindahan fungsi pada2015; nama Balai sebelumnya P lalu Q seterusnya; Q sebelumnya Toko.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 46974,
+      "key": "D",
+      "answer": "A 2014, B 2015, C 2016.",
+      "reason": "C paling akhir2016 karena foto2017 sesudah, C−A=2; satu tahun di tengah2015.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 46976,
+      "key": "D",
+      "answer": "2020, 2021, atau 2022.",
+      "reason": "Foto tidak sebelum objek dipasang2020 dan sudah ada dalam amplop tersegel2022; tiga tahun mungkin.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 46978,
+      "key": "B",
+      "answer": "pembangunan mulai 2015, pemakaian mulai 2016; foto 2017 berada sesudah mulai dipakai tetapi sebelum peresmian.",
+      "reason": "2018−2=2016, 2016−1=2015, foto2017 di antara2016 dan2018.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 46980,
+      "key": "A",
+      "answer": "Label I benar; salah satu dari II atau III perlu dikoreksi, belum tahu yang mana.",
+      "reason": "Konfirmasi2010 menetapkan I; identitas papan dan pertama ada2012 tidak dapat sama-sama benar, satu salah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 46982,
+      "key": "C",
+      "answer": "perubahan tampak antara dua foto; usulan menunjukkan niat, dan wawancara memberi pengalaman pedagang, belum membuktikan satu-satunya penyebab perubahan.",
+      "reason": "Dua foto memberi perubahan dalam waktu, usulan2013 sebelum hasil dan pengalaman2019 setelah; tidak menetapkan sebab tunggal."
+    },
+    {
+      "number": 72,
+      "id": 46984,
+      "key": "C",
+      "answer": "6 papan asli dan 2 papan baru.",
+      "reason": "Mulai8 asli, langkah −3+2−1 menjadi6. Total selalu8 sehingga baru2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 46986,
+      "key": "A",
+      "answer": "2018.",
+      "reason": "Periode dua dan tiga beririsan setiap enam tahun, sesudah2014 hingga2021 hanya2020; buka dua tahun sebelumnya.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 46988,
+      "key": "C",
+      "answer": "Sisi depan balai tetap tiga kali lebar gerbang; pembesaran gambar bukan bukti balai diperlebar.",
+      "reason": "Ukuran gambar masing-masing 6/2 dan9/3 sama3. Gerbang nyata tetap, sehingga sisi juga tetap.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 46990,
+      "key": "C",
+      "answer": "A salah; ada dua urutan: pasar–perpustakaan–jembatan–balai atau pasar–jembatan–perpustakaan–balai.",
+      "reason": "Dua siklus berpotongan pada sisi A saja. Balik A menghasilkan pasar pertama balai terakhir, dua tengah bebas bertukar.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 46992,
+      "key": "D",
+      "answer": "8 tahun berbeda; 3 tahun memuat dua jenis kegiatan.",
+      "reason": "Rentang gabung2010–17 delapan; irisan 2012,13 dan2015 tiga tahun.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 46994,
+      "key": "A",
+      "answer": "6 atau 7 kios.",
+      "reason": "Gabungan9 foto, irisan minimal2 maksimal3 karena satu telah dibongkar; hasil7 atau6.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 46996,
+      "key": "D",
+      "answer": "B dan C: 5 menit, dua bahan.",
+      "reason": "Tujuan hanya B tiga menit. C mencakup dua sisa dalam dua menit; A+D sama durasi tapi tiga bahan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 46998,
+      "key": "D",
+      "answer": "sumur selesai 2014; pasar dipindah dan pagar dibangun pada tahun yang sama, tetapi belum tentu hari yang sama.",
+      "reason": "Pagar2019 kurang5 jadi sumur2014, perpustakaan2017, pasar2019; tanggal tidak diketahui.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 80,
+      "id": 47000,
+      "key": "D",
+      "answer": "A, B, C",
+      "reason": "2013 hanya A/B,2014 hanya B/C, jadi tiga arsip wajib; 2015 juga B/C ada.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 47002,
+      "key": "B",
+      "answer": "paling sedikit 4, paling banyak 6 pekerjaan.",
+      "reason": "Empat awal berbeda. Tiga kartu satu pekerjaan, lima sisa masing-masing berbeda untuk batas6; pasangkan dua tengah dengan awal lain untuk batas4.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 47004,
+      "key": "C",
+      "answer": "fungsi berubah; jumlah jendela bisa bertambah satu atau berkurang satu, belum dapat dipilih mana.",
+      "reason": "Dua depan ditambah samping1 atau3 memberi3 atau5, kini empat. Perubahan fungsi terpisah dari jumlah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 47006,
+      "key": "A",
+      "answer": "B menjadi 2015 atau C menjadi 2011.",
+      "reason": "Pertahankan C2014 perlu B2015, pertahankan B2012 perlu C2011; 2013 tidak memenuhi kedua kasus.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 47008,
+      "key": "A",
+      "answer": "2020",
+      "reason": "Pada 30 Juni 2017 total usia model17, 2018 total20, 2019 total23. Tahun foto2018 ditambah2.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 47010,
+      "key": "A",
+      "answer": "usia 9 tahun, pesta yang terlaksana ke-8.",
+      "reason": "2021−2012=9, pesta 2013 sampai2021 sembilan jadwal, satu tidak jadi sehingga delapan.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 47012,
+      "key": "B",
+      "answer": "3 daftar.",
+      "reason": "B hanya2014/15. C2015/16 jika B2014 dan C2016 jika B2015; A=B−3.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 47014,
+      "key": "D",
+      "answer": "3 sampai 6 benda",
+      "reason": "Lima benda kembali dari2020, minimal dua karena hanya tiga baru, maksimal lima; tambah satu benda2019 yang tidak tampil2020.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 47016,
+      "key": "A",
+      "answer": "paling sedikit 3, paling banyak 5.",
+      "reason": "Siklus lima pasangan tak bisa dua identitas berganti selang-seling; A/C, B/D, E memberi3; lima unik juga mungkin.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 47018,
+      "key": "A",
+      "answer": "10 April 2018.",
+      "reason": "Pagar baru20 Maret menolak tafsir4 Maret, tersisa3 April; tambah tujuh hari10 April.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 47020,
+      "key": "C",
+      "answer": "rencana sempat berpindah dari 20 ke 27 Maret lalu dibatalkan; foto 28 Maret belum menentukan tanggal pembukaan yang terlaksana.",
+      "reason": "Catatan pembatalan sebelum27, foto orang bukan identifikasi pembukaan; tidak ada tanggal pelaksanaan terkonfirmasi."
+    },
+    {
+      "number": 91,
+      "id": 47022,
+      "key": "C",
+      "answer": "pembukaan 2015, atap genting, penutupan jalan 2016.",
+      "reason": "Jika A benar, B salah tahun dan C salah bahan, melanggar hanya satu narasumber keliru; B/C konsisten.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 47024,
+      "key": "D",
+      "answer": "16 benda",
+      "reason": "Jumlah24 dikurangi pasangan9 lalu tambah irisan rangkap tiga1, hasil16.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 47026,
+      "key": "A",
+      "answer": "2 susunan.",
+      "reason": "C paling kiri karena A bukan pertama dan D harus sesudah C, D kedua atau ketiga memberi CDAB/CADB.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 47028,
+      "key": "C",
+      "answer": "Bu Mira mulai berjualan pada 2016; cerita kakaknya menyebut lapangan pernah dipakai menjemur hasil panen sebelum ia pindah, tetapi tahunnya belum diketahui.",
+      "reason": "Pengalaman langsung berjualan2016, penjemuran hanya cerita kakak, waktu tepat belum diketahui."
+    },
+    {
+      "number": 95,
+      "id": 47030,
+      "key": "C",
+      "answer": "foto Q lebih dahulu; foto P diambil 4 menit sesudahnya.",
+      "reason": "P09.12 ditambah2=09.14; Q09.13 dikurangi3=09.10; empat menit selisih.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 47032,
+      "key": "B",
+      "answer": "3 arsip.",
+      "reason": "Buka2016; ruang baca menyisakan4 pasangan, buka2015 dan2017 memberi 2 pembeda. Model minimaks menolak dua.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 97,
+      "id": 47034,
+      "key": "D",
+      "answer": "2 daftar.",
+      "reason": "Jumlah satuan 2a+2+c=15; C setelah B=a+2 dan ≤9 memaksa a2 atau3, pasangan2/4/9 atau3/5/7.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 47036,
+      "key": "B",
+      "answer": "3 kios.",
+      "reason": "Empat utara akhir termasuk satu asal selatan dan tiga asal utara; dua dari lima awal utara ke selatan, total3 berubah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 47038,
+      "key": "A",
+      "answer": "K 2014 dan N 2017; L/M masih dapat bertukar antara 2015/2016.",
+      "reason": "L terakhir berarti M tengah, N setelah M dan K sebelum L bukan pertama, tak bisa semua. Jadi K pertama, N terakhir, dua urutan tengah.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 47040,
+      "key": "D",
+      "answer": "2016 atau 2017; pohon yang di luar bingkai tidak dapat menyingkirkan 2017.",
+      "reason": "Papan mulai2016, bangku berakhir2017; amplop2019 batas lebih longgar dan luar bingkai tidak memberi batas.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

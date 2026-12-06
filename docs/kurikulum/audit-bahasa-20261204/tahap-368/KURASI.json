@@ -1,0 +1,35 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "af19af44297f3e783a27c38766b694e12908793bec8ae09ebb90181414931774",
+  "questions_read": 70,
+  "questions_reauthored": 70,
+  "questions_retained": 0,
+  "original_questions_read": 70,
+  "editorial_passes": 2,
+  "content_and_editorial_readings": true,
+  "previously_reviewed_rows_preserved": 30,
+  "findings": "Read all70 original prompts, options, keys and explanations. Rewritten 21 easy,21 moderate,28 difficult. Observation vs inference, honest missing and estimated data, method and source relevance, scale and unit, weighted totals, variation, fair comparisons, counterexamples, bounded correction and source coverage. Clear self-contained questions, not repetitive generic templates. Original graphic #41 read and retained with new difference task. Prior30 stage297 exactly preserved. No aliases or new image; no actual biological procedures, medical diagnoses or hazardous experiments.",
+  "images": {
+    "retained_numbers": [
+      41
+    ],
+    "retained_media_sha256": "ae296f38948e142549287a770fd138ef7b2e6182ae2d7b3580fc78ccf0828608",
+    "source_image_references": 1,
+    "new": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-04-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "Local Fase B enrichment semester2 unit4 and RESEARCH; Kemdikdasmen IPAS process skills, NGSS grades3–5 evidence and fair tests consulted stage361, ABS statistical communication and mean stage357. Fictional data only, no official contest equivalence.",
+    "support_sources": [
+      "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_03_10_2025_Revisi%204.pdf#page=16",
+      "https://www.nextgenscience.org/pe/3-5-ets1-3-engineering-design",
+      "https://www.abs.gov.au/ausstats/abs%40.nsf/lookup/1500.0chapter92010",
+      "https://www.abs.gov.au/statistics/understanding-statistics/statistical-terms-and-concepts/measures-central-tendency"
+    ]
+  },
+  "limits": [
+    "70 newly reviewed unique IDs; previously reviewed 30 preserved exactly.",
+    "Editorial difficulty, not empirically calibrated competition items.",
+    "No empirical contest calibration; arithmetic independently enumerated."
+  ]
+}

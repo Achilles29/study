@@ -1,0 +1,343 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "389abad710f5cc2c40fb7afac033bb0c7d1e89d49c433db3da90785199d3fde4",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "First60 originals use repeated 10-row option/explanation blocks. Old19 keys regular despite irregular intervals, #13 unhurried vs regular ambiguous, #66 earlier start confused with faster tempo, #68 ambiguous number of repeated opening sounds, #94 undefined trailing gap, #11/75 refer to recordings not supplied. Revised steady pulse versus rhythm/pattern, temporal interval, tempo vs volume, source change, planned rests vs unknown observation, coordination, feedback, artistic play, accessible visual/aural cues, and actual digital audio. Distinguish musical timing from PJOK movement.",
+  "selected_post_reading_corrections": {
+    "4": "Audible count4 in actual clip.",
+    "8": "Four clicks with three unequal intervals; actual clip.",
+    "12": "Three beats per group, second twice faster in decoded intervals.",
+    "16": "First regular, second irregular.",
+    "19": "Four named counts, not erroneous irregular example.",
+    "20": "Soft/strong alternation without tempo change.",
+    "25": "Count actual sounds only, no assumption about silent pulse.",
+    "34": "Different timbre, equal tempo actual clip.",
+    "38": "Pulse differs from syllable rhythm.",
+    "41": "Actual higher overlay at1,3.",
+    "42": "Start time vs tempo.",
+    "44": "Three counts but two audible sounds.",
+    "48": "First louder but irregular, second regular.",
+    "54": "Same pulse, different active rhythm.",
+    "55": "Explicit rest differs from missing observation.",
+    "62": "Timing shift versus missed count.",
+    "64": "4 vs3 sounds, identical spacing.",
+    "68": "Explicit four card constraints.",
+    "70": "Long sung sound does not remove pulse.",
+    "74": "Two layers in selected counts.",
+    "77": "Pulse continues through rest.",
+    "80": "Actual image missing third item and counted rest.",
+    "84": "Actual higher overlay on1,2,4, base continues3.",
+    "89": "Two three-count patterns before tempo change.",
+    "92": "Post-end silence not automatically extra beat.",
+    "94": "First overlay1,3 and second2,4.",
+    "95": "Pulse and accent roles differ.",
+    "100": "Evidence newer for one criterion only."
+  },
+  "audio": {
+    "manifest_sha256": "38d5ed49ed566a78fdc74b6e49111138c0a54647ec5a1790dc90defd8bc26b1c",
+    "review_sha256": "6f43c6b63ffeddc83bed6d30d1d62d4564815899bdcb807d473f034cb77d031a",
+    "mp3_files": 12,
+    "decoded_events": 68,
+    "audio_type": "original synthesized digital beats and clearly distinguished higher overlays, not real instrument recordings",
+    "source_and_audio_link_verified": true,
+    "human_listening_claim": false,
+    "decoded_answer_review": {
+      "status": "decoded_answer_reference_verified",
+      "audio_manifest_sha256": "38d5ed49ed566a78fdc74b6e49111138c0a54647ec5a1790dc90defd8bc26b1c",
+      "questions": [
+        {
+          "number": 4,
+          "decoded_counts": [
+            4
+          ],
+          "decoded_intervals": [
+            [
+              0.7,
+              0.7,
+              0.7
+            ]
+          ],
+          "decoded_accent_positions": [
+            []
+          ],
+          "answer": "empat",
+          "source_and_copy_sha256": "2019c956a4c9ccdccbd8d33ec58e7ad977d741b6adc6c3e1c0edf43a07d61aef"
+        },
+        {
+          "number": 8,
+          "decoded_counts": [
+            4
+          ],
+          "decoded_intervals": [
+            [
+              0.31,
+              0.91,
+              0.43
+            ]
+          ],
+          "decoded_accent_positions": [
+            []
+          ],
+          "answer": "berubah-ubah atau tidak rata",
+          "source_and_copy_sha256": "5c7e1d001882abb2b28204e0d6c2e4dbc9c7d9b6449744e473982daaee269853"
+        },
+        {
+          "number": 12,
+          "decoded_counts": [
+            3,
+            3
+          ],
+          "decoded_intervals": [
+            [
+              0.88,
+              0.88
+            ],
+            [
+              0.44,
+              0.44
+            ]
+          ],
+          "decoded_accent_positions": [
+            [],
+            []
+          ],
+          "answer": "kelompok kedua",
+          "source_and_copy_sha256": "70692cb3f530aa1b69302cba199db1c27a7a2f1489b869544476d3fbd9a15ee1"
+        },
+        {
+          "number": 16,
+          "decoded_counts": [
+            4,
+            4
+          ],
+          "decoded_intervals": [
+            [
+              0.58,
+              0.58,
+              0.58
+            ],
+            [
+              0.34,
+              0.88,
+              0.44
+            ]
+          ],
+          "decoded_accent_positions": [
+            [],
+            []
+          ],
+          "answer": "kelompok pertama saja",
+          "source_and_copy_sha256": "b6e82f144a841d4c60d7a29ce0fe33dc350dc6a7756479f184b2b441a45c4e38"
+        },
+        {
+          "number": 20,
+          "decoded_counts": [
+            4
+          ],
+          "decoded_intervals": [
+            [
+              0.6,
+              0.6,
+              0.6
+            ]
+          ],
+          "decoded_accent_positions": [
+            []
+          ],
+          "answer": "tidak, jarak waktu tetap sama",
+          "source_and_copy_sha256": "62725a7105dfefecd34891c6c4f226f0da2b7ce168f51f0ad5e4dedfd14d4407"
+        },
+        {
+          "number": 25,
+          "decoded_counts": [
+            3
+          ],
+          "decoded_intervals": [
+            [
+              0.64,
+              1.41
+            ]
+          ],
+          "decoded_accent_positions": [
+            []
+          ],
+          "answer": "tiga",
+          "source_and_copy_sha256": "8a74a62f93b0a4c62ac4be0c457bd9427e273cee7fd6bc27e2e01e01e976c934"
+        },
+        {
+          "number": 34,
+          "decoded_counts": [
+            4,
+            4
+          ],
+          "decoded_intervals": [
+            [
+              0.66,
+              0.66,
+              0.66
+            ],
+            [
+              0.66,
+              0.66,
+              0.66
+            ]
+          ],
+          "decoded_accent_positions": [
+            [],
+            []
+          ],
+          "answer": "tidak, kedua kelompok mempunyai jarak ketuk sama",
+          "source_and_copy_sha256": "a23d4a6c6e1504a97e84cbbf62c343fceeebede0cae0b5b0a32a5563b8a132dc"
+        },
+        {
+          "number": 41,
+          "decoded_counts": [
+            4
+          ],
+          "decoded_intervals": [
+            [
+              0.71,
+              0.69,
+              0.71
+            ]
+          ],
+          "decoded_accent_positions": [
+            [
+              1,
+              3
+            ]
+          ],
+          "answer": "1 dan 3",
+          "source_and_copy_sha256": "47336cd6066ff42c77ecfe7bc5dcdc7ef9cc724b5502d1b6a9610af4582a5624"
+        },
+        {
+          "number": 48,
+          "decoded_counts": [
+            4,
+            4
+          ],
+          "decoded_intervals": [
+            [
+              0.33,
+              0.98,
+              0.41
+            ],
+            [
+              0.6,
+              0.6,
+              0.6
+            ]
+          ],
+          "decoded_accent_positions": [
+            [],
+            []
+          ],
+          "answer": "kelompok kedua saja",
+          "source_and_copy_sha256": "7e974e91db1a4be0a997a6d888ff1b69f4770139ce407ef74f206b3d647bd12f"
+        },
+        {
+          "number": 64,
+          "decoded_counts": [
+            4,
+            3
+          ],
+          "decoded_intervals": [
+            [
+              0.62,
+              0.62,
+              0.62
+            ],
+            [
+              0.62,
+              0.62
+            ]
+          ],
+          "decoded_accent_positions": [
+            [],
+            []
+          ],
+          "answer": "kelompok pertama memiliki empat ketuk, kelompok kedua tiga, tetapi tempo sama",
+          "source_and_copy_sha256": "e908c238bb4f2c459d3aa4057a94ea7adfcead6237f4efdbb905abca1de304aa"
+        },
+        {
+          "number": 84,
+          "decoded_counts": [
+            4
+          ],
+          "decoded_intervals": [
+            [
+              0.74,
+              0.74,
+              0.74
+            ]
+          ],
+          "decoded_accent_positions": [
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "answer": "hitungan ketiga",
+          "source_and_copy_sha256": "a3641af670fa421002f480c98c61e49928985a6af26c96ca5ac929487d98aebe"
+        },
+        {
+          "number": 94,
+          "decoded_counts": [
+            4,
+            4
+          ],
+          "decoded_intervals": [
+            [
+              0.65,
+              0.65,
+              0.65
+            ],
+            [
+              0.65,
+              0.65,
+              0.65
+            ]
+          ],
+          "decoded_accent_positions": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "answer": "2 dan 4",
+          "source_and_copy_sha256": "b2dc77298dd37a762d7eddbc5e113bc8cd19cbf41c77745c86770552b6e14bac"
+        }
+      ],
+      "limits": [
+        "Answer matched to decoded count, onset intervals and overlay positions; no human audition claim."
+      ]
+    }
+  },
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      80
+    ],
+    "detached_numbers": [],
+    "visual_review": "Original source opened: Pola ketukan, PUTARAN 1 tepuk/jeda/tepuk; PUTARAN 2 same; LANJUTAN tepuk/jeda/?. Source/native pixels matched. Uses actual missing item, with one beat per label and counted rest."
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-01-sd/seni-musik.md",
+    "official_guide": "https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf",
+    "guide_read": "PDF layout extraction previously read lines592–615,920–999,1080–1126. Fase A rhythm and pitch exploration, body/instruments, imitate rhythm, reflection, creative practice. Project Pintar local grade1 grouping.",
+    "limits": "Twelve actual digital listening clips, decoded onsets/intervals/overlay positions verified against keys, no human audition or browser playback claim. Comfortable volume, no unsafe sound intensity. Written scenarios do not replace practical playing. Difficulty editorial, not empirical Olympiad calibration."
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; twelve original digital audio references added; one original image retained. Rest of bank remains pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. No original files removed."
+  ]
+}

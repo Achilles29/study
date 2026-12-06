@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard items checked via constraint, evidence, selected exhaustive enumeration; not empirical difficulty",
+  "plan_sha256": "c5a8c070576c5b06442e0c6a9556112365f26fadb72255858abdcf01ac77a81b",
+  "checks": [
+    {
+      "number": 61,
+      "id": 51562,
+      "key": "A",
+      "answer": "Tukar kedua alat; Nia suling dan Oki marakas",
+      "reason": "Only Oki can take marakas; Nia then takes suling."
+    },
+    {
+      "number": 62,
+      "id": 51564,
+      "key": "A",
+      "answer": "P–R, lalu R–S.",
+      "reason": "P and R 3 notes differing techniques; R and S same technique different outputs."
+    },
+    {
+      "number": 63,
+      "id": 51566,
+      "key": "C",
+      "answer": "Bayu suling, Oki marakas.",
+      "reason": "[('rebana', 'marakas', 'rebana', 'suling')]"
+    },
+    {
+      "number": 64,
+      "id": 51568,
+      "key": "A",
+      "answer": "2 uji tambahan",
+      "reason": "Three positions, two binary comparisons sufficient; one insufficient."
+    },
+    {
+      "number": 65,
+      "id": 51570,
+      "key": "D",
+      "answer": "A, sehingga B dan C dapat mengisi dua tugas goyang",
+      "reason": "[('B', 'A', 'C'), ('C', 'A', 'B')]"
+    },
+    {
+      "number": 66,
+      "id": 51572,
+      "key": "A",
+      "answer": "Tiga alat dengan kedua teknik, tujuh alat dengan sedikitnya satu teknik.",
+      "reason": "One card moves from hit-only into intersection; union unchanged."
+    },
+    {
+      "number": 67,
+      "id": 51574,
+      "key": "C",
+      "answer": "Tidak; tiga alat itu perlu berada pada tiga pemain agar setiap pasangan dapat berbunyi",
+      "reason": "Triangle simultaneous constraints need three distinct holders."
+    },
+    {
+      "number": 68,
+      "id": 51576,
+      "key": "C",
+      "answer": "Kayu, digoyang",
+      "reason": "Q material matches P wood; playing method matches R shake."
+    },
+    {
+      "number": 69,
+      "id": 51578,
+      "key": "B",
+      "answer": "Urutan semula P–Q–R berubah menjadi Q–R–P.",
+      "reason": "Q > R unchanged, R > P in second record."
+    },
+    {
+      "number": 70,
+      "id": 51580,
+      "key": "A",
+      "answer": "P dan R.",
+      "reason": "[('P', 'R')]"
+    },
+    {
+      "number": 71,
+      "id": 51582,
+      "key": "C",
+      "answer": "2 kelompok; 1 rebana dan 1 marakas tersisa",
+      "reason": "Resource limits 3 vs floor(5/2)=2."
+    },
+    {
+      "number": 72,
+      "id": 51584,
+      "key": "B",
+      "answer": "Bandingkan kembali dengan pengaturan sebanding; perubahan pemutar belum menunjukkan sifat alat dalam semua keadaan",
+      "reason": "Playback settings differ; comparison cannot identify source universally."
+    },
+    {
+      "number": 73,
+      "id": 51586,
+      "key": "B",
+      "answer": "B dan C",
+      "reason": "B wood/shake, C wood/strike."
+    },
+    {
+      "number": 74,
+      "id": 51588,
+      "key": "C",
+      "answer": "Coba kembali pengaturan Q; belum diketahui cara tepat yang membuat nyanyian terdengar lebih jelas.",
+      "reason": "Q only all three clear; no measured mechanism."
+    },
+    {
+      "number": 75,
+      "id": 51590,
+      "key": "C",
+      "answer": "2 penggantian",
+      "reason": "Exhaustive four-beat state transitions minimum 2."
+    },
+    {
+      "number": 76,
+      "id": 51592,
+      "key": "C",
+      "answer": "Rebana, marakas, suling",
+      "reason": "Y butiran, Z tiup, X remaining rebana."
+    },
+    {
+      "number": 77,
+      "id": 51594,
+      "key": "A",
+      "answer": "Tidak dapat memenuhi pola karena dua nada tersedia pada dua alat berbeda.",
+      "reason": "One chosen fixed note cannot cover do and mi."
+    },
+    {
+      "number": 78,
+      "id": 51596,
+      "key": "D",
+      "answer": "Satu rebana",
+      "reason": "Three marakas ready, two rebana need third."
+    },
+    {
+      "number": 79,
+      "id": 51598,
+      "key": "C",
+      "answer": "Belum dapat dipastikan jenis isi yang menyebabkan perbedaan; kekuatan goyang juga berbeda",
+      "reason": "Two variables changed; no isolated effect."
+    },
+    {
+      "number": 80,
+      "id": 51600,
+      "key": "B",
+      "answer": "P–Q, lalu Q–S.",
+      "reason": "P/Q same tamborin diff method; Q/S same method diff instrument."
+    },
+    {
+      "number": 81,
+      "id": 51602,
+      "key": "D",
+      "answer": "2 pasangan, A–D dan B–C",
+      "reason": "[('A', 'D'), ('B', 'C')]"
+    },
+    {
+      "number": 82,
+      "id": 51604,
+      "key": "B",
+      "answer": "Pada contoh ini, isi saja atau goyangan saja belum cukup; gabungan keduanya menghasilkan bunyi butiran",
+      "reason": "Observed subset of conditions, no universal claim."
+    },
+    {
+      "number": 83,
+      "id": 51606,
+      "key": "D",
+      "answer": "2 rebana",
+      "reason": "Alternating A B A feasible under stated inspection interval."
+    },
+    {
+      "number": 84,
+      "id": 51608,
+      "key": "D",
+      "answer": "1 rebana",
+      "reason": "One rebana vulnerable, make two of each before possible one loss."
+    },
+    {
+      "number": 85,
+      "id": 51610,
+      "key": "A",
+      "answer": "Alat D",
+      "reason": "D satisfies petik, available, tried; A untried B unavailable C wrong type."
+    },
+    {
+      "number": 86,
+      "id": 51612,
+      "key": "D",
+      "answer": "Bandingkan A dengan B terlebih dahulu.",
+      "reason": "A/B same tempo, changed instrument; C/D changed tempo not instrument."
+    },
+    {
+      "number": 87,
+      "id": 51614,
+      "key": "D",
+      "answer": "Beri contoh teknik P, coba Q sebagai pengiring, pakai R sesuai pola yang telah dipelajari.",
+      "reason": "P new, Q known not applied, R already learned."
+    },
+    {
+      "number": 88,
+      "id": 51616,
+      "key": "A",
+      "answer": "Perubahan cara menahan P dapat berkaitan dengan perubahan hasil; satu alat tidak selalu berbunyi sama panjang dalam semua cara main",
+      "reason": "Observed changed P duration and technique; Q fixed."
+    },
+    {
+      "number": 89,
+      "id": 51618,
+      "key": "C",
+      "answer": "Satu alat lain yang menyediakan kedua nada do dan mi.",
+      "reason": "Two shake roles fulfilled, one two-note source for two melody roles."
+    },
+    {
+      "number": 90,
+      "id": 51620,
+      "key": "D",
+      "answer": "Marakas dari P dengan rebana dari Q.",
+      "reason": "Original visual P 1R2M Q 2R1M; exchange M for R."
+    },
+    {
+      "number": 91,
+      "id": 51622,
+      "key": "B",
+      "answer": "Jumlah bunyi sama, tetapi letak bunyi dan warna bunyi belum tentu sama.",
+      "reason": "Two strikes per four counts does not determine positions or timbre."
+    },
+    {
+      "number": 92,
+      "id": 51624,
+      "key": "B",
+      "answer": "Geser giliran rebana dari 5 ke 4.",
+      "reason": "[(5, 4)]"
+    },
+    {
+      "number": 93,
+      "id": 51626,
+      "key": "D",
+      "answer": "B",
+      "reason": "Only B holds container, type, motion comparable while added filling observed quieter."
+    },
+    {
+      "number": 94,
+      "id": 51628,
+      "key": "B",
+      "answer": "B tidak bisa mendapat tugas tersisa; alihkan ketuk ke B dan goyang ke A, C melodi",
+      "reason": "[('B', 'A', 'C')]"
+    },
+    {
+      "number": 95,
+      "id": 51630,
+      "key": "A",
+      "answer": "Tekan tuts satu hitungan lebih awal.",
+      "reason": "[('k', -1)]"
+    },
+    {
+      "number": 96,
+      "id": 51632,
+      "key": "A",
+      "answer": "A, sehingga urutan alat B–A–B",
+      "reason": "['BAB']"
+    },
+    {
+      "number": 97,
+      "id": 51634,
+      "key": "C",
+      "answer": "Dua: C–A–B atau C–B–A.",
+      "reason": "['CAB', 'CBA']"
+    },
+    {
+      "number": 98,
+      "id": 51636,
+      "key": "C",
+      "answer": "Kayu A dan B; pukulan B.",
+      "reason": "A and B wood, B alone strike; overlapping groups."
+    },
+    {
+      "number": 99,
+      "id": 51638,
+      "key": "A",
+      "answer": "B, C, D",
+      "reason": "No wind A; must hit C shake D and pluck B."
+    },
+    {
+      "number": 100,
+      "id": 51640,
+      "key": "D",
+      "answer": "Berurutan 2 alat; serentak 3 alat",
+      "reason": "Sequential A+D cover 3, simultaneous 3 separate tools."
+    }
+  ]
+}

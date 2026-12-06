@@ -1,0 +1,57 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "121a4bdb7c4f71fb62a0bc9c4ac9791a7d999555646434534ff2f496cd74f29e",
+  "questions_read": 100,
+  "questions_reauthored": 66,
+  "questions_retained": 34,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "50c822f1fda291109155e30f27e163ec08fe51259ddf229d96aa8b3ac7806642",
+  "findings": "All original questions, options, keys, explanations and original phase-change PNG reviewed. Retain basic phase concepts and safe static diagrams. Replace process conditions, rates, heating/cooling schedules, vapor collection, pressure-related design, temperature and airflow optimization, mass-process calculations and hazardous distractors with descriptive phase-change concepts, textbook examples, comparison, classification and logical evidence. #61/83 label corrections, #62/96 pair counts, #63/80/88/91 distinct phase transitions, #64/71/82 topic coverage, #65/84/86/94/95/98/99 category data, #67/78/100 counterexamples, #68/89 retained diagram enumeration, #70/81/85 reversible vs irreversible and identification limits, #76 phase coding, #77 set union, #87 missing illustration, #92 insufficient scale, #97 inverse phase labels. No procedures for heating, collection or optimizing physical processes.",
+  "images": {
+    "source_image_references": 9,
+    "kept_numbers": [
+      8,
+      14,
+      17,
+      21,
+      31,
+      47,
+      60,
+      68,
+      89
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      62,
+      83,
+      94
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "280827507da14d16b28019c10a3b1fb0e337de4ff6ece7d882ae8458e7f6545e",
+    "detached_media_sha256": "38fc367ec11119758b5b6c2c5ae1035cbe8742941e586958b9396563e3381e5c",
+    "media_source_sha256": "27bb8dc0c7b154a5d35f5109e5d4ed0c6f5c1cf2d605bde903a185b888fca07e",
+    "media_native_sha256": "76c3c38004c57ecb4c9d30ccaca6a1f6949371c3842dfca0e040e25c1c25b630",
+    "media_design_sha256": "8133c278e59487a0c13415b09f409c477596e299e1f7e9bb67e55a29d56dd98a",
+    "visual_review": "Original phase-change diagram A ice to liquid, B liquid to ice, C liquid to vapor, D vapor to liquid. Three new diagrams of water examples, erroneous middle label and data table viewed individually. Counts and categories confirmed; source/native pixels matched.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-02-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle",
+    "guide_read": "Local Fase A semester1 unit4 and original RESEARCH.md read. Prior USGS condensation, UCAR humidity and ACS second grade general reversible/irreversible changes. Only basic conceptual phase transitions, common dew, distinction between droplets and gas, and identity of water. No process parameters or actual procedures."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic phase concepts;30 examples and compare definitions;40 logical conditions, pair counts, static illustrations, evidence, corrections and set reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed,66 revised,34 retained. No new IDs.",
+    "Nine original references retained and three new static illustrations. Original files preserved.",
+    "Basic phase concepts only, no heating or collection procedure, rates or physical optimization.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

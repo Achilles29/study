@@ -1,0 +1,40 @@
+61|ACBD dan ACDB.|C can only be second or third; second leaves B/D adjacent at end, third cannot.
+62|4 kode|With even first2 or4, remaining even digit must separate1 and3; two orders each.
+63|ada dua pembagian: Arum/Bela/Caca 4/6/2 atau 6/2/4; nomor Bela belum pasti|Arum4 forces Caca2; Arum6 forces Bela2 by Bela not4.
+64|BAAC dan BCAA.|Four occupied time slots, A begins2 or3, B precedes C, both schedules.
+65|1–6, 2–5, 3–6|Mixed parity and sum>6, exclude consecutive pairs, exactly these three.
+66|ACE, BCE, BDE, BDF.|A only followed C only E; B followed C or D with E/F as applicable.
+67|42 dan 60|Distinct sum6 pairs0/6 and2/4; descending first nonzero gives60/42.
+68|Arum biru-segitiga, Bela merah-persegi, Caca hijau-lingkaran|Bela red neither circle nor triangle, hence square; Caca circle, Arum blue triangle.
+69|4 pasangan.|First schedules ABC/ACB/CAB; derangements with C not Monday give1/1/2.
+70|P bersama R, atau Q bersama S; minimum dua kartu.|Five pairwise subsets size2; covering four requires disjoint sets; PR and QS only.
+71|4 susunan|A fixed, D not neighbor A leaves positions3/4. BC occupies adjacent remaining positions twice each.
+72|1/2/4 atau 1/3/4|Nia must1, not5, at most one of2/3, hence4 mandatory plus2 or3.
+73|2/5/3, 3/2/5, 5/3/2.|Exactly one false means exactly one coordinate matches forbidden value; each yields one permutation.
+74|9 urutan.|0 twos gives1, 1 two gives5 arrangements, 2 twos gives3 separated, 3 twos impossible.
+75|A pasti 5; B/C mungkin 3/2 atau 4/1|A≤4 implies sum≤9, so A5; B+C5 positive descending yields3/2 or4/1.
+76|2: KKBKB dan KKBBK.|Two of three prefixes to (2,1) hit blocked (1,1); one prefix with two suffixes.
+77|II; catatan salah masih mungkin I, III, atau IV.|I and III imply A,D separated, IV false; II cannot sole false; witness three cases.
+78|135, 153, 234, 315|Only sets135 or234 sum9; odd middle and increasing ends yield three plus one.
+79|Tidak; gabungan ketiga petunjuk memastikan 3, sedangkan setiap pasangan masih memberi dua kemungkinan.|Pairwise intersections {2,3},{3,4},{3,5}; triple intersection3.
+80|A+B atau C+D; masing-masing 9 kartu dan memenuhi kedua batas|AB/CD value9 with costs5 slots5; BC value8, all other pairs violate some bound.
+81|8 urutan|E last, B third gives2 choices, fourth gives6; sum8.
+82|10 pembagian|Each of five possible recorders leaves exactly two valid pairings; ordering ignored.
+83|ABAB dan BABA|Two nonadjacent A positions 1/3,1/4,2/4; ends different excludes middle case.
+84|A atau C; B membuat ketiga pernyataan benar.|Truth counts A1,B3,C1, exactly one selects A/C.
+85|Belum; D dan E memberi pola jawaban sama, sehingga satu pertanyaan “apakah D?” melengkapi.|A110,B100,C010,D001,E001; one D query splits sole collision.
+86|Arum.|Four allowed permutations place Arum at1,2,3,4 uniquely; other names share positions.
+87|S–A–C–T dan S–B–A–C–T, keduanya bernilai 6.|All five directed board paths costs6,8,6,8,8; two tied minimum.
+88|4 satuan waktu; satu baris berisi tugas 3+1 dan baris lain 2+2.|Total8 units, two rows need at least4; partition4/4 reaches bound.
+89|3 pola|Six permutations pair with reverses, no palindromes since distinct symbols, three.
+90|2/5/1, 3/4/2, 5/2/4|For B=2/4/5 unique A/C in range, distinct; B1 too large, B3 repeats C.
+91|B–A–C–D|D must Thursday before Monday rotation; A Tuesday; B precedes C, so Monday/Wednesday.
+92|A/B mungkin 1/5 atau 2/4; B selalu lebih banyak daripada C, tetapi selisih B−A belum pasti|A+B6, C3 different and A<B gives1/5,2/4; B>3 both.
+93|Bintang di 1/3 atau 2/4; periksa petak 1.|Each adjacent pair exactly1 forces alternating star/nonstar; initial slot chooses two cases.
+94|1/4/7 dan 2/4/6|Distinct sorted triples sum12 with gaps≥2 only147 and246.
+95|Q saja; A pada 1–2, B pada 3–4, C pada 5, biaya 1.|Only P/Q remove collision; P costs2, Q1; R and S fail shared slots.
+96|2 keping P dan 2 keping R; Q tidak dipakai|Exactly two kinds and 4 tokens total12; P/R with two each only.
+97|P; S–B–D–A–C–T, biaya 2 dan 5 panah.|No cost≤1 reaches A after B; cost2 P five arrows versus R/U six; Q cost3.
+98|1342 dan 2314|Second3 and 1 precedes4 allows1324/1342/2314; last two have one plus-one adjacency.
+99|4 susunan.|A second gives DABC/CADB; A third gives CDAB/DCAB, four.
+100|ACB atau CAB.|Swaps at first and last disjoint, both before middle yields2413; other four not.

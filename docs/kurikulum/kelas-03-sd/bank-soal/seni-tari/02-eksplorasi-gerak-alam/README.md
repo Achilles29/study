@@ -8,3 +8,13 @@
 6. **Validasi:** struktur 100 baris serta 30/30/40 lulus; kunci A–D masing-masing 25; 35 model independen terbatas lulus. Validasi tidak membuktikan semua soal sulit setara olimpiade atau menggantikan tinjauan pengajar dan uji peserta didik.
 7. **Status:** siap untuk tinjauan silang dan impor terpusat. Penulis tidak menjalankan impor database.
 8. **SHA-256 CSV:** `79e1576cc6822722b07af4b61fa9691e63cb422e8b093bc3d61f20bad07b6cbd`.
+
+
+<!-- language-review-20261204-274 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 51 soal direvisi dan 49 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 5 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-274.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

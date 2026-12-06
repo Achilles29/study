@@ -1,1116 +1,1115 @@
-# Desimal dan hubungan dengan pecahan — kelas 4 SD
+# Desimal dan hubungan dengan pecahan — revisi bahasa 4 Desember 2026
 
-## 1. Mudah
+Pilihan ganda ini melatih pemahaman dan penalaran atas teks. Keterampilan menulis atau menceritakan kembali secara mandiri tetap memerlukan tugas praktik.
 
-Pita 3/10 meter dinyatakan dalam desimal menjadi ...
+## 1. Mudah — ID 69262
 
-A. 0,31
-B. 0,03
-C. 0,29
-D. 0,30
+Garis sepanjang satu meter dibagi sepuluh bagian sama. Empat bagian diberi cat merah. Panjang yang dicat dalam meter ialah ... .
 
-**Kunci: D.** Satu persepuluhan sama dengan sepuluh perseratus: 3/10 = 30/100 = 0,30.
+- **A.** 0,04
+- **B.** 0,14
+- **C.** 4,0
+- **D.** 0,4
 
-## 2. Mudah
+**Kunci: D.** Empat dari sepuluh bagian meter sama dengan 4/10 = 0,4 m.
 
-Bilangan 13/100 ditulis dalam bentuk desimal ialah ...
+## 2. Mudah — ID 69264
 
-A. 0,14
-B. 0,12
-C. 0,13
-D. 0,23
+Pada label tertulis 7/100 kg. Mana penulisan desimal yang senilai?
 
-**Kunci: C.** Penyebut 100 memakai dua tempat di belakang koma, sehingga 13/100 = 0,13.
+- **A.** 0,7 kg
+- **B.** 7,0 kg
+- **C.** 0,07 kg
+- **D.** 0,17 kg
 
-## 3. Mudah
+**Kunci: C.** Tujuh perseratus menempati dua angka di belakang koma: 0,07.
 
-Pada 0,23, angka 3 menempati nilai ...
+## 3. Mudah — ID 69266
 
-A. satuan
-B. persepuluhan
-C. puluhan
-D. perseratusan
+Angka 5 pada 2,58 menyatakan ... .
 
-**Kunci: D.** Angka kedua di belakang koma menempati perseratusan.
+- **A.** lima perseratusan
+- **B.** lima satuan
+- **C.** lima puluhan
+- **D.** lima persepuluhan
 
-## 4. Mudah
+**Kunci: D.** Angka 5 berada pada tempat pertama setelah koma, sehingga nilainya 5/10.
 
+## 4. Mudah — ID 69268
 
 
-![Ilustrasi soal](gambar/kisi-10x10-warna-13.png)
 
+![Kartu pengalaman](gambar/kisi-10x10-warna-13.png)
 
-Kisi memiliki 100 petak sama luas. Berapa perseratus bagian yang berwarna biru?
+ Berapa desimal yang menyatakan bagian putih pada kisi?
 
-A. 13
-B. 14
-C. 12
-D. 23
+- **A.** 0,87
+- **B.** 0,13
+- **C.** 0,83
+- **D.** 0,90
 
-**Kunci: A.** 13 dari 100 petak berarti 13/100 bagian.
+**Kunci: A.** Kisi mempunyai 100 petak, 13 biru. Petak putih 100−13=87, atau 0,87.
 
-## 5. Mudah
+## 5. Mudah — ID 69270
 
-Bilangan terkecil di antara 0,23; 0,25; 0,33; 0,35 ialah ...
+Empat hasil ukur dalam meter adalah 0,4; 0,09; 0,35; dan 0,42. Hasil terpendek ialah ... .
 
-A. 0,23
-B. 0,25
-C. 0,33
-D. 0,35
+- **A.** 0,09 m
+- **B.** 0,4 m
+- **C.** 0,35 m
+- **D.** 0,42 m
 
-**Kunci: A.** Semua memiliki satuan sama. Banyak perseratusnya paling kecil 23.
+**Kunci: A.** Dalam perseratus meter, panjangnya 40, 9, 35, dan 42; terkecil sembilan.
 
-## 6. Mudah
+## 6. Mudah — ID 69272
 
-Bentuk pecahan berpenyebut 100 untuk 0,30 ialah berapa per seratus?
+Bilangan 0,6 dapat ditulis sebagai pecahan berpenyebut 10. Pecahan itu ... .
 
-A. 31
-B. 30
-C. 29
-D. 40
+- **A.** 6/100
+- **B.** 6/10
+- **C.** 60/10
+- **D.** 1/6
 
-**Kunci: B.** 0,30 sama dengan 3/10 atau 30/100.
+**Kunci: B.** Enam persepuluhan bernilai 0,6.
 
-## 7. Mudah
+## 7. Mudah — ID 69274
 
-Satu meter sama dengan 100 cm. Jarak 0,23 m sama dengan ... cm.
+Di atas meja terdapat pita 0,37 m. Pada penggaris sentimeter, panjangnya sama dengan ... .
 
-A. 22
-B. 24
-C. 23
-D. 33
+- **A.** 3,7 cm
+- **B.** 73 cm
+- **C.** 37 cm
+- **D.** 370 cm
 
-**Kunci: C.** 0,23 m adalah 23/100 meter, yaitu 23 cm.
+**Kunci: C.** Satu meter sama dengan 100 cm, sehingga 0,37 m = 37 cm.
 
-## 8. Mudah
+## 8. Mudah — ID 69276
 
-Dari pita satu meter dibagi 100 bagian sama panjang, 13 bagian diambil. Panjang yang diambil ... meter.
+Dua botol berisi air masing-masing satu liter penuh dan sepersepuluh liter. Jika dicatat satu angka total dalam liter, hasilnya ... .
 
-A. 0,23
-B. 0,13
-C. 0,14
-D. 0,12
+- **A.** 0,11 L
+- **B.** 1,1 L
+- **C.** 1,01 L
+- **D.** 2,1 L
 
-**Kunci: B.** Setiap bagian 1/100 m, jadi 13 bagian bernilai 0,13 m.
+**Kunci: B.** Satu liter ditambah 0,1 liter adalah 1,1 liter.
 
-## 9. Mudah
+## 9. Mudah — ID 69278
 
-Kartu bertuliskan 30/100 dan 3/10. Hubungan kedua nilainya ialah ...
+Alat ukur pertama menunjukkan 0,50 m dan alat kedua 0,5 m. Bagaimana kedua hasil itu dibandingkan?
 
-A. kartu kedua selalu lebih besar
-B. sama besar
-C. kartu pertama selalu lebih besar
-D. tidak dapat dibandingkan
+- **A.** yang pertama sepuluh kali lebih panjang
+- **B.** keduanya sama panjang
+- **C.** yang kedua sepuluh kali lebih panjang
+- **D.** yang pertama lebih panjang 0,45 m
 
-**Kunci: B.** 30/100 dapat disederhanakan dengan membagi pembilang dan penyebut dengan 10 menjadi 3/10.
+**Kunci: B.** 0,50 = 50/100 = 5/10 = 0,5; nol terakhir tidak mengubah nilai.
 
-## 10. Mudah
+## 10. Mudah — ID 69280
 
-Gabungan 2/10 dan 3/100 dinyatakan sebagai desimal ialah ...
+Sebuah kartu bernilai 0,84. Jika dipecah menjadi persepuluhan dan perseratusan, bentuk yang benar ialah ... .
 
-A. 0,22
-B. 0,23
-C. 0,33
-D. 0,24
+- **A.** 8/100 + 4/10
+- **B.** 8/10 + 4/100
+- **C.** 8/10 + 4/10
+- **D.** 8/100 + 4/100
 
-**Kunci: B.** 2/10 = 20/100. Tambahkan 3/100 sehingga menjadi 23/100 = 0,23.
+**Kunci: B.** Angka 8 di tempat persepuluhan dan 4 di perseratusan.
 
-## 11. Mudah
+## 11. Mudah — ID 69282
 
-Pita 6/10 meter dinyatakan dalam desimal menjadi ...
+Tiga persepuluhan meter dibandingkan 0,29 m. Mana yang lebih panjang?
 
-A. 0,61
-B. 0,60
-C. 0,06
-D. 0,59
+- **A.** 0,29 m
+- **B.** 3/10 m
+- **C.** sama panjang
+- **D.** keduanya kurang dari 0,20 m
 
-**Kunci: B.** Satu persepuluhan sama dengan sepuluh perseratus: 6/10 = 60/100 = 0,60.
+**Kunci: B.** 3/10 m sama dengan 0,30 m, melebihi 0,29 m.
 
-## 12. Mudah
+## 12. Mudah — ID 69284
 
-Bilangan 27/100 ditulis dalam bentuk desimal ialah ...
+Kalimat “nol koma nol lima” ditulis menggunakan angka sebagai ... .
 
-A. 0,37
-B. 0,28
-C. 0,26
-D. 0,27
+- **A.** 0,5
+- **B.** 0,50
+- **C.** 5,0
+- **D.** 0,05
 
-**Kunci: D.** Penyebut 100 memakai dua tempat di belakang koma, sehingga 27/100 = 0,27.
+**Kunci: D.** Dua angka setelah koma adalah 0 dan 5, yaitu lima perseratus.
 
-## 13. Mudah
+## 13. Mudah — ID 69286
 
-Pada 0,46, angka 6 menempati nilai ...
+Pada 4,36, angka 6 bernilai ... .
 
-A. perseratusan
-B. persepuluhan
-C. puluhan
-D. satuan
+- **A.** 0,06
+- **B.** 0,6
+- **C.** 6
+- **D.** 60
 
-**Kunci: A.** Angka kedua di belakang koma menempati perseratusan.
+**Kunci: A.** Angka kedua setelah koma merupakan perseratusan, jadi enam perseratus 0,06.
 
-## 14. Mudah
+## 14. Mudah — ID 69288
 
 
 
-![Ilustrasi soal](gambar/kisi-10x10-warna-27.png)
+![Kartu pengalaman](gambar/kisi-10x10-warna-27.png)
 
+ Bagian biru pada kisi menyatakan pecahan berpenyebut 100 yang mana?
 
-Kisi memiliki 100 petak sama luas. Berapa perseratus bagian yang berwarna biru?
+- **A.** 73/100
+- **B.** 27/100
+- **C.** 2/10
+- **D.** 7/100
 
-A. 37
-B. 27
-C. 28
-D. 26
+**Kunci: B.** Dua baris penuh dan tujuh petak berikutnya berwarna biru, jumlahnya 27 dari 100.
 
-**Kunci: B.** 27 dari 100 petak berarti 27/100 bagian.
+## 15. Mudah — ID 69290
 
-## 15. Mudah
+Jarak langkah dua robot mainan adalah 0,8 m dan 0,79 m. Berapa selisih langkahnya?
 
-Bilangan terkecil di antara 0,46; 0,48; 0,56; 0,58 ialah ...
+- **A.** 0,01 m
+- **B.** 0,09 m
+- **C.** 0,1 m
+- **D.** 0,71 m
 
-A. 0,46
-B. 0,48
-C. 0,58
-D. 0,56
+**Kunci: A.** 0,8 = 0,80; selisih 0,80−0,79 adalah 0,01 m.
 
-**Kunci: A.** Semua memiliki satuan sama. Banyak perseratusnya paling kecil 46.
+## 16. Mudah — ID 69292
 
-## 16. Mudah
+Satu liter dibagi menjadi dua wadah sama banyak. Isi tiap wadah dalam liter adalah ... .
 
-Bentuk pecahan berpenyebut 100 untuk 0,60 ialah berapa per seratus?
+- **A.** 0,05
+- **B.** 0,2
+- **C.** 0,5
+- **D.** 0,25
 
-A. 59
-B. 70
-C. 60
-D. 61
+**Kunci: C.** 1/2 = 5/10 = 0,5 liter.
 
-**Kunci: C.** 0,60 sama dengan 6/10 atau 60/100.
+## 17. Mudah — ID 69294
 
-## 17. Mudah
+Sebuah paket kertas bermassa 25/100 kg. Massa paket itu dapat ditulis ... .
 
-Satu meter sama dengan 100 cm. Jarak 0,46 m sama dengan ... cm.
+- **A.** 0,25 kg
+- **B.** 0,025 kg
+- **C.** 2,5 kg
+- **D.** 25 kg
 
-A. 46
-B. 47
-C. 56
-D. 45
+**Kunci: A.** Dua puluh lima perseratus kilogram ditulis 0,25 kg.
 
-**Kunci: A.** 0,46 m adalah 46/100 meter, yaitu 46 cm.
+## 18. Mudah — ID 69296
 
-## 18. Mudah
+Kartu satuan menunjukkan 3, kartu persepuluhan menunjukkan 0, dan kartu perseratusan menunjukkan 8. Gabungan nilai ketiganya ialah ... .
 
-Dari pita satu meter dibagi 100 bagian sama panjang, 27 bagian diambil. Panjang yang diambil ... meter.
+- **A.** 3,8
+- **B.** 3,08
+- **C.** 30,8
+- **D.** 0,38
 
-A. 0,26
-B. 0,27
-C. 0,28
-D. 0,37
+**Kunci: B.** Tiga satuan, nol persepuluhan, dan delapan perseratusan membentuk 3,08.
 
-**Kunci: B.** Setiap bagian 1/100 m, jadi 27 bagian bernilai 0,27 m.
+## 19. Mudah — ID 69298
 
-## 19. Mudah
+Mana pasangan yang kedua nilainya sama?
 
-Kartu bertuliskan 60/100 dan 6/10. Hubungan kedua nilainya ialah ...
+- **A.** 4/10 dan 0,40
+- **B.** 4/100 dan 0,4
+- **C.** 40/100 dan 0,04
+- **D.** 4/10 dan 0,04
 
-A. sama besar
-B. kartu kedua selalu lebih besar
-C. tidak dapat dibandingkan
-D. kartu pertama selalu lebih besar
+**Kunci: A.** 4/10 = 40/100 = 0,40.
 
-**Kunci: A.** 60/100 dapat disederhanakan dengan membagi pembilang dan penyebut dengan 10 menjadi 6/10.
+## 20. Mudah — ID 69300
 
-## 20. Mudah
+Papan kertas terdiri atas sepuluh bagian sama. Tujuh bagian sudah tertutup gambar. Berapa desimal bagian yang belum tertutup?
 
-Gabungan 4/10 dan 6/100 dinyatakan sebagai desimal ialah ...
+- **A.** 0,7
+- **B.** 0,03
+- **C.** 0,07
+- **D.** 0,3
 
-A. 0,56
-B. 0,45
-C. 0,47
-D. 0,46
+**Kunci: D.** Tiga dari sepuluh bagian belum tertutup, jadi 3/10 = 0,3.
 
-**Kunci: D.** 4/10 = 40/100. Tambahkan 6/100 sehingga menjadi 46/100 = 0,46.
+## 21. Mudah — ID 69302
 
-## 21. Mudah
+Titik A terletak tepat di tengah antara 0,2 dan 0,4 pada garis bilangan. Nilai A adalah ... .
 
-Pita 8/10 meter dinyatakan dalam desimal menjadi ...
+- **A.** 0,1
+- **B.** 0,3
+- **C.** 0,25
+- **D.** 0,6
 
-A. 0,81
-B. 0,80
-C. 0,08
-D. 0,79
+**Kunci: B.** Jarak dari 0,2 ke 0,4 adalah 0,2; setengahnya 0,1, sehingga A = 0,3.
 
-**Kunci: B.** Satu persepuluhan sama dengan sepuluh perseratus: 8/10 = 80/100 = 0,80.
+## 22. Mudah — ID 69304
 
-## 22. Mudah
+Rani melipat selembar kertas menjadi empat bagian yang sama. Satu bagian diarsir. Bagian yang diarsir dalam desimal ialah ... .
 
-Bilangan 48/100 ditulis dalam bentuk desimal ialah ...
+- **A.** 0,25
+- **B.** 0,4
+- **C.** 0,04
+- **D.** 0,75
 
-A. 0,48
-B. 0,58
-C. 0,47
-D. 0,49
+**Kunci: A.** Satu dari empat bagian sama dengan 1/4 = 25/100 = 0,25.
 
-**Kunci: A.** Penyebut 100 memakai dua tempat di belakang koma, sehingga 48/100 = 0,48.
+## 23. Mudah — ID 69306
 
-## 23. Mudah
+Dua catatan tinggi adalah 1,03 m dan 1,30 m. Catatan yang lebih besar ialah ... .
 
-Pada 0,72, angka 2 menempati nilai ...
+- **A.** 1,03 m
+- **B.** sama tinggi
+- **C.** 0,30 m
+- **D.** 1,30 m
 
-A. satuan
-B. persepuluhan
-C. puluhan
-D. perseratusan
+**Kunci: D.** Satuan keduanya sama-sama satu; 30 perseratus lebih besar daripada 3 perseratus.
 
-**Kunci: D.** Angka kedua di belakang koma menempati perseratusan.
+## 24. Mudah — ID 69308
 
-## 24. Mudah
 
 
+![Kartu pengalaman](gambar/kisi-10x10-warna-48.png)
 
-![Ilustrasi soal](gambar/kisi-10x10-warna-48.png)
+ Jika dua petak putih diubah menjadi biru, desimal bagian biru menjadi ... .
 
+- **A.** 0,50
+- **B.** 0,46
+- **C.** 0,48
+- **D.** 0,52
 
-Kisi memiliki 100 petak sama luas. Berapa perseratus bagian yang berwarna biru?
+**Kunci: A.** Biru mula-mula 48 petak. Penambahan dua menjadi 50 dari 100 petak, yaitu 0,50.
 
-A. 48
-B. 49
-C. 47
-D. 58
+## 25. Mudah — ID 69310
 
-**Kunci: A.** 48 dari 100 petak berarti 48/100 bagian.
+Kertas berlabel 0,75 hendak dipasangkan dengan pecahan senilai. Pecahan mana yang tepat?
 
-## 25. Mudah
+- **A.** 1/4
+- **B.** 3/10
+- **C.** 7/10
+- **D.** 3/4
 
-Bilangan terkecil di antara 0,72; 0,74; 0,82; 0,84 ialah ...
+**Kunci: D.** 3/4 sama dengan 75/100, yaitu 0,75.
 
-A. 0,74
-B. 0,82
-C. 0,84
-D. 0,72
+## 26. Mudah — ID 69312
 
-**Kunci: D.** Semua memiliki satuan sama. Banyak perseratusnya paling kecil 72.
+Jalur pendek pada denah berukuran 9 cm. Jika satuan harus meter, tulis ... .
 
-## 26. Mudah
+- **A.** 0,9 m
+- **B.** 0,19 m
+- **C.** 9,0 m
+- **D.** 0,09 m
 
-Bentuk pecahan berpenyebut 100 untuk 0,80 ialah berapa per seratus?
+**Kunci: D.** Sembilan sentimeter adalah sembilan perseratus meter.
 
-A. 79
-B. 90
-C. 81
-D. 80
+## 27. Mudah — ID 69314
 
-**Kunci: D.** 0,80 sama dengan 8/10 atau 80/100.
+Satu unit, tiga persepuluhan, dan dua perseratusan dijumlahkan. Hasilnya ... .
 
-## 27. Mudah
+- **A.** 1,23
+- **B.** 0,32
+- **C.** 1,32
+- **D.** 3,21
 
-Satu meter sama dengan 100 cm. Jarak 0,72 m sama dengan ... cm.
+**Kunci: C.** 1 + 0,3 + 0,02 = 1,32.
 
-A. 73
-B. 82
-C. 72
-D. 71
+## 28. Mudah — ID 69316
 
-**Kunci: C.** 0,72 m adalah 72/100 meter, yaitu 72 cm.
+Wadah A berisi 0,45 L, wadah B 0,54 L. Mana yang memuat lebih banyak cairan?
 
-## 28. Mudah
+- **A.** wadah A
+- **B.** keduanya sama banyak
+- **C.** wadah A lebih banyak 0,09 L
+- **D.** wadah B
 
-Dari pita satu meter dibagi 100 bagian sama panjang, 48 bagian diambil. Panjang yang diambil ... meter.
+**Kunci: D.** 54 perseratus lebih besar daripada 45 perseratus.
 
-A. 0,49
-B. 0,58
-C. 0,47
-D. 0,48
+## 29. Mudah — ID 69318
 
-**Kunci: D.** Setiap bagian 1/100 m, jadi 48 bagian bernilai 0,48 m.
+Label 0,20 dapat disederhanakan menjadi pecahan berpenyebut 5. Pecahan yang cocok ialah ... .
 
-## 29. Mudah
+- **A.** 1/5
+- **B.** 2/5
+- **C.** 2/10
+- **D.** 1/2
 
-Kartu bertuliskan 80/100 dan 8/10. Hubungan kedua nilainya ialah ...
+**Kunci: A.** 0,20 = 20/100 = 1/5. 2/10 juga senilai tetapi penyebutnya bukan 5.
 
-A. sama besar
-B. tidak dapat dibandingkan
-C. kartu kedua selalu lebih besar
-D. kartu pertama selalu lebih besar
+## 30. Mudah — ID 69320
 
-**Kunci: A.** 80/100 dapat disederhanakan dengan membagi pembilang dan penyebut dengan 10 menjadi 8/10.
+Satu kisi utuh bernilai 1. Dua kisi yang masing-masing terisi 0,3 dan 0,2 ditulis sebagai jumlah bagian. Berapa totalnya?
 
-## 30. Mudah
+- **A.** 0,05
+- **B.** 0,5
+- **C.** 0,6
+- **D.** 1,5
 
-Gabungan 7/10 dan 2/100 dinyatakan sebagai desimal ialah ...
+**Kunci: B.** Tiga persepuluhan ditambah dua persepuluhan menjadi lima persepuluhan.
 
-A. 0,71
-B. 0,72
-C. 0,82
-D. 0,73
+## 31. Sedang — ID 69322
 
-**Kunci: B.** 7/10 = 70/100. Tambahkan 2/100 sehingga menjadi 72/100 = 0,72.
+Empat potongan kertas memiliki panjang 0,61 m, 3/5 m, 0,56 m, dan 0,59 m. Mana urutan terpendek ke terpanjang?
 
-## 31. Sedang
+- **A.** 3/5; 0,56; 0,59; 0,61
+- **B.** 0,56; 3/5; 0,59; 0,61
+- **C.** 0,61; 3/5; 0,59; 0,56
+- **D.** 0,56; 0,59; 3/5; 0,61
 
-Urutkan 0,26; 0,35; 0,29; 0,38 dari kecil. Bilangan kedua ialah ...
+**Kunci: D.** 3/5 = 0,60. Urutan perseratus 56, 59, 60, 61.
 
-A. 0,35
-B. 0,26
-C. 0,38
-D. 0,29
+## 32. Sedang — ID 69324
 
-**Kunci: D.** Banyak perseratusnya berurutan 26, 29, 35, 38.
+Sebuah papan menunjukkan kesetaraan 0,37 + □/100 = 0,5. Angka yang perlu diisi pada pembilang ialah ... .
 
-## 32. Sedang
+- **A.** 3
+- **B.** 17
+- **C.** 13
+- **D.** 23
 
-Pada kesetaraan □/100 = 0,26, bilangan dalam kotak ialah ...
+**Kunci: C.** 0,50−0,37=0,13, jadi □/100 = 13/100.
 
-A. 36
-B. 25
-C. 26
-D. 27
+## 33. Sedang — ID 69326
 
-**Kunci: C.** 0,26 berarti 26 perseratus, sehingga pembilangnya 26.
+Panjang tali kertas 1 m 20 cm. Dua potong dipakai, sepanjang 0,35 m dan 0,4 m. Berapa meter sisanya?
 
-## 33. Sedang
+- **A.** 0,35 m
+- **B.** 0,55 m
+- **C.** 0,45 m
+- **D.** 0,75 m
 
-Pita 1 m dipotong sepanjang 0,26 m. Berapa meter sisanya?
+**Kunci: C.** Panjang awal 120 cm. Terpakai 35+40=75 cm. Sisa 45 cm = 0,45 m.
 
-A. 0,73
-B. 0,84
-C. 0,74
-D. 0,75
+## 34. Sedang — ID 69328
 
-**Kunci: C.** Satu meter sama dengan 100/100 m. Sisa 74/100 m = 0,74 m.
+Dari 100 petak, 19 berwarna kuning dan 3/10 bagian berwarna hijau, tanpa tumpang tindih. Desimal bagian yang tidak berwarna ialah ... .
 
-## 34. Sedang
+- **A.** 0,49
+- **B.** 0,51
+- **C.** 0,78
+- **D.** 0,81
 
-26 petak merah dan 7 petak biru tidak saling menumpuk pada kisi 100 petak. Bagian berwarna dalam desimal ialah ...
+**Kunci: B.** Hijau 30 petak, kuning 19. Tidak berwarna 100−49=51.
 
-A. 0,43
-B. 0,33
-C. 0,32
-D. 0,34
+## 35. Sedang — ID 69330
 
-**Kunci: B.** Jumlah petak berwarna 26+7=33; bagi 100 menjadi 0,33.
+Penanda A berada di 0,17 m dan penanda B di 0,92 m dari awal pita. Berapa jarak A ke B?
 
-## 35. Sedang
+- **A.** 0,75 m
+- **B.** 0,55 m
+- **C.** 0,69 m
+- **D.** 1,09 m
 
-Dua tanda pada pita berada di 0,26 m dan 0,33 m. Jarak antartanda ialah ... meter.
+**Kunci: A.** Kurangi kedua posisi: 92−17=75 cm = 0,75 m.
 
-A. 0,07
-B. 0,17
-C. 0,06
-D. 0,08
+## 36. Sedang — ID 69332
 
-**Kunci: A.** Selisihnya 33−26=7 perseratus meter, yaitu 0,07 m.
+Bilangan berpembilang bulat dan penyebut 100 dipilih agar nilainya lebih besar dari 0,4 tetapi lebih kecil dari 0,44. Jumlah pilihan adalah ... .
 
-## 36. Sedang
+- **A.** 4
+- **B.** 2
+- **C.** 5
+- **D.** 3
 
-Manakah bilangan yang lebih besar dari 0,26 tetapi lebih kecil dari 0,33?
+**Kunci: D.** Perseratus yang mungkin 41, 42, dan 43. Batas 40 dan 44 tidak ikut.
 
-A. 0,26
-B. 0,33
-C. 0,25
-D. 0,27
+## 37. Sedang — ID 69334
 
-**Kunci: D.** 27 lebih besar dari 26 dan lebih kecil dari 33; kedua batas tidak termasuk.
+Dari persediaan satu liter, kelompok menuang 3/10 L ke wadah A dan 0,28 L ke wadah B. Berapa liter yang belum dituang?
 
-## 37. Sedang
+- **A.** 0,42 L
+- **B.** 0,58 L
+- **C.** 0,52 L
+- **D.** 0,39 L
 
-Rina menulis 7/10 = □/100. Agar senilai, pembilang dalam kotak ialah ...
+**Kunci: A.** 3/10 = 0,30; total 0,58. Sisa 1−0,58 = 0,42 L.
 
-A. 70
-B. 71
-C. 80
-D. 69
+## 38. Sedang — ID 69336
 
-**Kunci: A.** Penyebut dikalikan 10, sehingga pembilang juga dikalikan 10: 7×10=70.
+Kartu angka 3 dan 8 digunakan masing-masing sekali di belakang koma pada bilangan 0,□□. Bilangan terbesar yang dapat dibuat ialah ... .
 
-## 38. Sedang
+- **A.** 0,83
+- **B.** 0,38
+- **C.** 0,88
+- **D.** 0,33
 
-Pada pita, 1 meter penuh ditambah 26/100 meter dinyatakan sebagai ... meter.
+**Kunci: A.** Letakkan digit terbesar di tempat persepuluhan: 8, lalu 3 di perseratusan.
 
-A. 1,26
-B. 1,36
-C. 1,25
-D. 1,27
+## 39. Sedang — ID 69338
 
-**Kunci: A.** Satu penuh ditambah 26 perseratus ditulis 1,26 m.
+Sinta mencatat panjang 0,6 m; Dina mencatat 59 cm. Berapa panjang Sinta melebihi Dina?
 
-## 39. Sedang
+- **A.** 1 cm
+- **B.** 6 cm
+- **C.** 10 cm
+- **D.** 11 cm
 
-Panjang 0,70 m dibandingkan 0,69 m. Pernyataan yang benar ialah ...
+**Kunci: A.** 0,6 m = 60 cm. Selisih 60−59=1 cm.
 
-A. 0,70 m lebih panjang
-B. keduanya sama panjang
-C. panjang tidak dapat dibandingkan
-D. 0,69 m lebih panjang
+## 40. Sedang — ID 69340
 
-**Kunci: A.** Bandingkan perseratusnya: 70 lebih besar daripada 69. Nol terakhir tidak mengurangi nilai.
+Selembar kertas persegi dibagi menjadi lima bagian sama luas. Dua bagian dicat merah, satu biru. Berapa desimal bagian yang kosong?
 
-## 40. Sedang
+- **A.** 0,2
+- **B.** 0,4
+- **C.** 0,6
+- **D.** 0,8
 
-Kisi 100 petak memiliki 26 petak kosong. Bagian yang sudah diisi dalam desimal ialah ...
+**Kunci: B.** Dua bagian dari lima masih kosong, yaitu 2/5 = 0,4.
 
-A. 0,73
-B. 0,74
-C. 0,84
-D. 0,75
+## 41. Sedang — ID 69342
 
-**Kunci: B.** Petak terisi 100−26=74, sehingga bagiannya 0,74.
+Tiga kartu menyatakan nilai sama, sedangkan satu berbeda. Kartu berbeda adalah ... .
 
-## 41. Sedang
+- **A.** 0,5
+- **B.** 5/10
+- **C.** 50/100
+- **D.** 0,45
 
-Urutkan 0,43; 0,52; 0,46; 0,55 dari kecil. Bilangan kedua ialah ...
+**Kunci: D.** 0,5, 5/10, dan 50/100 semuanya 0,50. 0,45 berbeda.
 
-A. 0,52
-B. 0,55
-C. 0,43
-D. 0,46
+## 42. Sedang — ID 69344
 
-**Kunci: D.** Banyak perseratusnya berurutan 43, 46, 52, 55.
+Angka 0 pada tempat persepuluhan dalam 2,07 diganti menjadi 4, sedangkan digit lainnya tetap. Berapa besar kenaikannya?
 
-## 42. Sedang
+- **A.** 0,04
+- **B.** 0,4
+- **C.** 4
+- **D.** 0,47
 
-Pada kesetaraan □/100 = 0,43, bilangan dalam kotak ialah ...
+**Kunci: B.** Perubahan di tempat persepuluhan dari 0 ke 4 menambah 4/10 = 0,4.
 
-A. 44
-B. 43
-C. 53
-D. 42
+## 43. Sedang — ID 69346
 
-**Kunci: B.** 0,43 berarti 43 perseratus, sehingga pembilangnya 43.
+Satu gulung pita 0,96 m dibagi menjadi empat potongan sama panjang. Berapa panjang setiap potongan dalam meter?
 
-## 43. Sedang
+- **A.** 0,48 m
+- **B.** 0,32 m
+- **C.** 0,24 m
+- **D.** 0,12 m
 
-Pita 1 m dipotong sepanjang 0,43 m. Berapa meter sisanya?
+**Kunci: C.** 96 cm dibagi empat adalah 24 cm, atau 0,24 m.
 
-A. 0,58
-B. 0,56
-C. 0,57
-D. 0,67
+## 44. Sedang — ID 69348
 
-**Kunci: C.** Satu meter sama dengan 100/100 m. Sisa 57/100 m = 0,57 m.
+Satu wadah memiliki 0,07 L, wadah lain 2/10 L, dan wadah ketiga 15/100 L. Jumlah seluruhnya ialah ... .
 
-## 44. Sedang
+- **A.** 0,24 L
+- **B.** 0,32 L
+- **C.** 0,42 L
+- **D.** 0,57 L
 
-43 petak merah dan 8 petak biru tidak saling menumpuk pada kisi 100 petak. Bagian berwarna dalam desimal ialah ...
+**Kunci: C.** Dalam perseratus liter jumlahnya 7+20+15=42.
 
-A. 0,61
-B. 0,52
-C. 0,51
-D. 0,50
+## 45. Sedang — ID 69350
 
-**Kunci: C.** Jumlah petak berwarna 43+8=51; bagi 100 menjadi 0,51.
+Garis bilangan dari 0,35 sampai 0,65 dibagi tiga selang sama panjang. Nilai tanda kedua setelah 0,35 ialah ... .
 
-## 45. Sedang
+- **A.** 0,55
+- **B.** 0,45
+- **C.** 0,50
+- **D.** 0,60
 
-Dua tanda pada pita berada di 0,43 m dan 0,51 m. Jarak antartanda ialah ... meter.
+**Kunci: A.** Rentang 0,30 dibagi tiga memberi 0,10 per selang. Tanda kedua 0,55.
 
-A. 0,08
-B. 0,18
-C. 0,09
-D. 0,07
+## 46. Sedang — ID 69352
 
-**Kunci: A.** Selisihnya 51−43=8 perseratus meter, yaitu 0,08 m.
+Empat hasil ukur 0,48 m; 0,52 m; 0,55 m; dan 0,51 m. Manakah yang paling dekat dengan 0,5 m?
 
-## 46. Sedang
+- **A.** 0,48 m
+- **B.** 0,51 m
+- **C.** 0,52 m
+- **D.** 0,55 m
 
-Manakah bilangan yang lebih besar dari 0,43 tetapi lebih kecil dari 0,51?
+**Kunci: B.** Jarak ke 0,50 dalam perseratus adalah 2, 2, 5, 1. Yang terdekat 0,51.
 
-A. 0,43
-B. 0,44
-C. 0,51
-D. 0,42
+## 47. Sedang — ID 69354
 
-**Kunci: B.** 44 lebih besar dari 43 dan lebih kecil dari 51; kedua batas tidak termasuk.
+Tujuh pita kertas masing-masing sepanjang 0,1 m dan lima potong tambahan masing-masing 0,01 m disusun tanpa tumpang tindih. Total panjangnya ... .
 
-## 47. Sedang
+- **A.** 0,12 m
+- **B.** 0,57 m
+- **C.** 0,705 m
+- **D.** 0,75 m
 
-Rina menulis 8/10 = □/100. Agar senilai, pembilang dalam kotak ialah ...
+**Kunci: D.** Tujuh persepuluhan 0,70 dan lima perseratus 0,05; total 0,75.
 
-A. 81
-B. 90
-C. 79
-D. 80
+## 48. Sedang — ID 69356
 
-**Kunci: D.** Penyebut dikalikan 10, sehingga pembilang juga dikalikan 10: 8×10=80.
+Satu tali 2/5 m disambung dengan 1/4 m. Berapa desimal panjang sambungan jika tidak ada tumpang tindih?
 
-## 48. Sedang
+- **A.** 0,45 m
+- **B.** 0,75 m
+- **C.** 0,65 m
+- **D.** 0,55 m
 
-Pada pita, 1 meter penuh ditambah 43/100 meter dinyatakan sebagai ... meter.
+**Kunci: C.** 2/5 = 0,40 dan 1/4 = 0,25. Total 0,65.
 
-A. 1,44
-B. 1,42
-C. 1,43
-D. 1,53
+## 49. Sedang — ID 69358
 
-**Kunci: C.** Satu penuh ditambah 43 perseratus ditulis 1,43 m.
+Dari masing-masing pita 1 m, pita A dipotong 0,35 m dan pita B dipotong 0,52 m. Berapa sentimeter sisa A lebih panjang daripada sisa B?
 
-## 49. Sedang
+- **A.** 17 cm
+- **B.** 13 cm
+- **C.** 35 cm
+- **D.** 48 cm
 
-Panjang 0,80 m dibandingkan 0,79 m. Pernyataan yang benar ialah ...
+**Kunci: A.** Sisa A 65 cm, sisa B 48 cm. Selisih 17 cm.
 
-A. 0,80 m lebih panjang
-B. 0,79 m lebih panjang
-C. panjang tidak dapat dibandingkan
-D. keduanya sama panjang
+## 50. Sedang — ID 69360
 
-**Kunci: A.** Bandingkan perseratusnya: 80 lebih besar daripada 79. Nol terakhir tidak mengurangi nilai.
+Bilangan berbentuk 0,ab memuat dua digit. Digit a adalah 6 dan digit b dua lebih kecil dari a. Nilainya ... .
 
-## 50. Sedang
+- **A.** 0,46
+- **B.** 0,62
+- **C.** 0,68
+- **D.** 0,64
 
-Kisi 100 petak memiliki 43 petak kosong. Bagian yang sudah diisi dalam desimal ialah ...
+**Kunci: D.** Digit kedua 6−2=4, jadi 0,64.
 
-A. 0,67
-B. 0,58
-C. 0,56
-D. 0,57
+## 51. Sedang — ID 69362
 
-**Kunci: D.** Petak terisi 100−43=57, sehingga bagiannya 0,57.
+Catatan panjang: P 0,7 m, Q 68 cm, R 3/4 m. Susunan panjang dari terbesar ke terkecil ialah ... .
 
-## 51. Sedang
+- **A.** P, R, Q
+- **B.** R, P, Q
+- **C.** Q, P, R
+- **D.** R, Q, P
 
-Urutkan 0,61; 0,70; 0,64; 0,73 dari kecil. Bilangan kedua ialah ...
+**Kunci: B.** R 75 cm, P 70 cm, Q 68 cm.
 
-A. 0,70
-B. 0,64
-C. 0,73
-D. 0,61
+## 52. Sedang — ID 69364
 
-**Kunci: B.** Banyak perseratusnya berurutan 61, 64, 70, 73.
+Kartika mencatat 0,83 dan 8/10. Berapa perseratus selisih nilai keduanya?
 
-## 52. Sedang
+- **A.** 8
+- **B.** 13
+- **C.** 23
+- **D.** 3
 
-Pada kesetaraan □/100 = 0,61, bilangan dalam kotak ialah ...
+**Kunci: D.** 8/10 = 80/100. Selisih 83−80=3 perseratus.
 
-A. 71
-B. 60
-C. 62
-D. 61
+## 53. Sedang — ID 69366
 
-**Kunci: D.** 0,61 berarti 61 perseratus, sehingga pembilangnya 61.
+Rak pajangan mempunyai panjang 1,18 m. Di atasnya diletakkan dua panel sepanjang 42 cm dan 0,59 m, tanpa tumpang tindih. Berapa sentimeter rak yang belum tertutup?
 
-## 53. Sedang
+- **A.** 27 cm
+- **B.** 35 cm
+- **C.** 76 cm
+- **D.** 17 cm
 
-Pita 1 m dipotong sepanjang 0,61 m. Berapa meter sisanya?
+**Kunci: D.** Rak 118 cm. Panel 42+59=101 cm. Sisa 17 cm.
 
-A. 0,38
-B. 0,49
-C. 0,40
-D. 0,39
+## 54. Sedang — ID 69368
 
-**Kunci: D.** Satu meter sama dengan 100/100 m. Sisa 39/100 m = 0,39 m.
+Tiga potong pita masing-masing 0,15 m dan satu pita 0,2 m digabung tanpa tumpang tindih. Panjang gabungan ialah ... .
 
-## 54. Sedang
+- **A.** 0,35 m
+- **B.** 0,47 m
+- **C.** 0,65 m
+- **D.** 0,80 m
 
-61 petak merah dan 9 petak biru tidak saling menumpuk pada kisi 100 petak. Bagian berwarna dalam desimal ialah ...
+**Kunci: C.** Tiga kali 15 cm ditambah 20 cm, total 65 cm.
 
-A. 0,71
-B. 0,69
-C. 0,70
-D. 0,80
+## 55. Sedang — ID 69370
 
-**Kunci: C.** Jumlah petak berwarna 61+9=70; bagi 100 menjadi 0,70.
+Dari titik 0,25 pada garis bilangan, penanda digeser ke kanan sejauh 1/10, kemudian ke kiri 3/100. Letak akhir ... .
 
-## 55. Sedang
+- **A.** 0,22
+- **B.** 0,35
+- **C.** 0,32
+- **D.** 0,38
 
-Dua tanda pada pita berada di 0,61 m dan 0,70 m. Jarak antartanda ialah ... meter.
+**Kunci: C.** Dalam perseratus, 25+10−3=32.
 
-A. 0,08
-B. 0,19
-C. 0,09
-D. 0,10
+## 56. Sedang — ID 69372
 
-**Kunci: C.** Selisihnya 70−61=9 perseratus meter, yaitu 0,09 m.
+Pasangan mana mempunyai selisih tepat 0,12?
 
-## 56. Sedang
+- **A.** 0,38 dan 0,50
+- **B.** 0,47 dan 0,60
+- **C.** 0,28 dan 0,30
+- **D.** 0,7 dan 0,69
 
-Manakah bilangan yang lebih besar dari 0,61 tetapi lebih kecil dari 0,70?
+**Kunci: A.** 0,50−0,38=0,12; pilihan lain berbeda 0,13, 0,02, dan 0,01.
 
-A. 0,62
-B. 0,61
-C. 0,60
-D. 0,70
+## 57. Sedang — ID 69374
 
-**Kunci: A.** 62 lebih besar dari 61 dan lebih kecil dari 70; kedua batas tidak termasuk.
+Pada satu kisi 100 petak, 2/10 bagian dicat biru dan 35 petak lain dicat merah. Berapa bagian kisi yang tidak berwarna?
 
-## 57. Sedang
+- **A.** 0,55
+- **B.** 0,45
+- **C.** 0,63
+- **D.** 0,35
 
-Rina menulis 9/10 = □/100. Agar senilai, pembilang dalam kotak ialah ...
+**Kunci: B.** Biru 2/10 = 20/100, merah 35/100; tidak berwarna 45/100.
 
-A. 89
-B. 90
-C. 100
-D. 91
+## 58. Sedang — ID 69376
 
-**Kunci: B.** Penyebut dikalikan 10, sehingga pembilang juga dikalikan 10: 9×10=90.
+Kotak berisi potongan pita sepanjang 0,12 m. Jika empat potongan digunakan, berapa panjang tambahan untuk mencapai 0,7 m?
 
-## 58. Sedang
+- **A.** 0,32 m
+- **B.** 0,58 m
+- **C.** 0,22 m
+- **D.** 0,48 m
 
-Pada pita, 1 meter penuh ditambah 61/100 meter dinyatakan sebagai ... meter.
+**Kunci: C.** Empat potongan 0,48 m. Selisih menuju 0,70 m adalah 0,22 m.
 
-A. 1,71
-B. 1,60
-C. 1,61
-D. 1,62
+## 59. Sedang — ID 69378
 
-**Kunci: C.** Satu penuh ditambah 61 perseratus ditulis 1,61 m.
+Kelompok A menutup 45/100 kisi. Kelompok B menutup 4/10 kisi lalu 6/100 bagian lain. Mana yang benar?
 
-## 59. Sedang
+- **A.** A menutup 0,01 bagian lebih banyak.
+- **B.** B menutup 0,01 bagian lebih banyak.
+- **C.** Keduanya menutup 0,45 bagian.
+- **D.** B menutup 0,06 bagian lebih banyak.
 
-Panjang 0,90 m dibandingkan 0,89 m. Pernyataan yang benar ialah ...
+**Kunci: B.** B menutup 40/100+6/100=46/100. Selisih dengan A 1/100.
 
-A. panjang tidak dapat dibandingkan
-B. 0,90 m lebih panjang
-C. 0,89 m lebih panjang
-D. keduanya sama panjang
+## 60. Sedang — ID 69380
 
-**Kunci: B.** Bandingkan perseratusnya: 90 lebih besar daripada 89. Nol terakhir tidak mengurangi nilai.
+Satu meter pita dipakai untuk tiga hiasan. Dua hiasan memakai 0,25 m masing-masing, satu lagi 0,18 m. Pecahan berpenyebut 100 yang mewakili sisa pita ialah ... .
 
-## 60. Sedang
+- **A.** 32/100
+- **B.** 57/100
+- **C.** 68/100
+- **D.** 43/100
 
-Kisi 100 petak memiliki 61 petak kosong. Bagian yang sudah diisi dalam desimal ialah ...
+**Kunci: A.** Terpakai 25+25+18=68 cm. Sisa 32 cm = 32/100 m.
 
-A. 0,39
-B. 0,49
-C. 0,40
-D. 0,38
+## 61. Sulit — ID 69382
 
-**Kunci: A.** Petak terisi 100−61=39, sehingga bagiannya 0,39.
+Sebuah bilangan di antara 0,25 dan 0,65 (kedua batas tidak ikut) ditulis dengan tepat dua digit di belakang koma. Jumlah kedua digitnya 9. Berapa bilangan yang memenuhi?
 
-## 61. Sulit
+- **A.** 3
+- **B.** 5
+- **C.** 4
+- **D.** 6
 
-Hanya bilangan dengan tepat dua angka di belakang koma yang dihitung, tiap nilai satu kali. Ada berapa nilai lebih dari 0,21 dan kurang dari 0,30?
+**Kunci: B.** Digit persepuluhan 2,3,4,5 atau 6. Pasangan dengan jumlah 9 menghasilkan 0,27; 0,36; 0,45; 0,54; 0,63. Semuanya berada di dalam rentang, jadi lima.
 
-A. 18
-B. 8
-C. 7
-D. 9
+## 62. Sulit — ID 69384
 
-**Kunci: B.** Perseratusnya 22 sampai 29. Banyaknya 29−22+1=8.
+Tiga pita berjumlah 1,05 m. Pita B lebih panjang 0,10 m daripada A, dan C lebih pendek 0,05 m daripada B. Berapa panjang B?
 
-## 62. Sulit
+- **A.** 0,30 m
+- **B.** 0,35 m
+- **C.** 0,45 m
+- **D.** 0,40 m
 
-Dua pita panjangnya berjumlah 0,76 m. Pita kedua lebih panjang 0,12 m. Berapa meter pita pertama?
+**Kunci: D.** Jika A=x cm, B=x+10, C=x+5, maka 3x+15=105. A=30, B=40, C=35 cm.
 
-A. 0,33
-B. 0,31
-C. 0,42
-D. 0,32
+## 63. Sulit — ID 69386
 
-**Kunci: D.** Dua kali pita pertama bernilai 76−12=64 perseratus. Panjang pertama 32/100 m.
+Kartu 0, 2, 5, dan 8 digunakan sekali pada dua bilangan 0,□□. Kedua bilangan harus lebih dari 0,1. Jumlah terbesar keduanya adalah ... .
 
-## 63. Sulit
+- **A.** 1,23
+- **B.** 1,32
+- **C.** 1,30
+- **D.** 1,37
 
-Kartu 1, 2, 3, 4 dipakai sekali untuk mengisi 0,□□ + 0,□□. Jumlah terbesar ialah ...
+**Kunci: B.** Tempat persepuluhan paling besar adalah 8 dan 5; digit perseratusan tersisa 0 dan 2. Jumlahnya 80+50+2=132 perseratus. Keduanya lebih dari 0,1.
 
-A. 0,74
-B. 0,73
-C. 0,83
-D. 0,72
+## 64. Sulit — ID 69388
 
-**Kunci: B.** Tempat persepuluhan diisi dua digit terbesar; perseratusan memakai dua sisanya. Jumlah maksimum 0,73.
+Digit 1, 4, 6, dan 9 dipakai tepat sekali untuk dua bilangan 0,□□. Kedua bilangan harus berbeda. Selisih terkecil yang bisa dibuat adalah ... .
 
-## 64. Sulit
+- **A.** 0,08
+- **B.** 0,12
+- **C.** 0,18
+- **D.** 0,21
 
-Kartu 1, 2, 3, 4 dipakai sekali untuk dua bilangan 0,□□. Selisih terkecil kedua bilangan ialah ...
+**Kunci: B.** Persepuluhan 4 dan 6 paling berdekatan, berbeda 0,20. Tempat perseratusan dapat mengurangi selisih maksimal 0,08 dengan digit 9 dan 1: 0,61−0,49=0,12. Persepuluhan lain berselisih minimal 0,30 dan tak dapat menghasilkan selisih 0,12 atau kurang.
 
-A. 0,17
-B. 0,07
-C. 0,06
-D. 0,08
+## 65. Sulit — ID 69390
 
-**Kunci: B.** Untuk tiap pasangan digit persepuluhan, atur dua digit sisa agar selisih mengecil. Selisih minimum menurut pilihan persepuluhan: 1 dan 2: 0,09; 1 dan 3: 0,18; 1 dan 4: 0,29; 2 dan 3: 0,07; 2 dan 4: 0,18; 3 dan 4: 0,09. Minimum dicapai misalnya oleh 0,24 dan 0,31, selisih 0,07.
+Suatu bilangan 0,ab mempunyai digit berbeda. Jika digit ditukar, nilainya bertambah 0,36. Jumlah a dan b adalah 10. Bilangan semula ialah ... .
 
-## 65. Sulit
+- **A.** 0,46
+- **B.** 0,28
+- **C.** 0,37
+- **D.** 0,73
 
-Bilangan 0,ab memiliki digit persepuluhan a bukan nol, digit perseratusan b genap, dan a+b=7. Ada berapa nilai berbeda?
+**Kunci: C.** Pertukaran menaikkan nilai 9(b−a) perseratus. Karena kenaikannya 36, b−a=4. Dengan a+b=10, a=3, b=7.
 
-A. 3
-B. 5
-C. 4
-D. 14
+## 66. Sulit — ID 69392
 
-**Kunci: C.** Pasangan digit sah menghasilkan 0,16; 0,34; 0,52; 0,70. Ada 4 nilai.
+Bilangan 0,ab lebih besar dari 0,30 tetapi kurang dari 0,60. Digit persepuluhan genap, sedangkan digit perseratusan lebih besar dari digit persepuluhan. Berapa nilai yang mungkin?
 
-## 66. Sulit
+- **A.** 5
+- **B.** 4
+- **C.** 6
+- **D.** 9
 
-Suatu nilai 0,ab berada di antara 0,30 dan 0,50, tidak termasuk batas. Digit b lebih kecil daripada a. Berapa nilai yang mungkin?
+**Kunci: A.** Satu-satunya digit persepuluhan genap dalam rentang adalah 4. Digit kedua dapat 5,6,7,8,9: lima nilai.
 
-A. 6
-B. 5
-C. 7
-D. 16
+## 67. Sulit — ID 69394
 
-**Kunci: A.** Nilai yang memenuhi semua batas ialah 0,31; 0,32; 0,40; 0,41; 0,42; 0,43. Jumlahnya 6.
+Tiga potong pita mempunyai panjang berbeda, masing-masing berupa bilangan bulat sentimeter dari 8 sampai 16. Jumlahnya 0,36 m. Jika urutan potongan tidak dibedakan, berapa pilihan panjang?
 
-## 67. Sulit
+- **A.** 7
+- **B.** 8
+- **C.** 9
+- **D.** 10
 
-Tiga pita berbeda panjangnya. Masing-masing antara 0,05 m dan 0,20 m, termasuk batas, dengan tepat dua angka di belakang koma. Jumlahnya 0,36 m. Jika urutan tiga pita tidak dibedakan, ada berapa pilihan panjang?
+**Kunci: B.** Urut naik. Untuk potongan terpendek 8 cm, pasangan lain 12–16 atau 13–15; 9 cm: 11–16,12–15,13–14; 10 cm: 11–15,12–14; 11 cm: 12–13. Total 2+3+2+1=8.
 
-A. 27
-B. 28
-C. 29
-D. 38
+## 68. Sulit — ID 69396
 
-**Kunci: B.** Urutkan pita dari pendek ke panjang dalam cm. Untuk panjang terkecil 5 cm ada 5 pasangan lanjutan; 6 cm ada 5 pasangan lanjutan; 7 cm ada 6 pasangan lanjutan; 8 cm ada 5 pasangan lanjutan; 9 cm ada 4 pasangan lanjutan; 10 cm ada 2 pasangan lanjutan; 11 cm ada 1 pasangan lanjutan. Jumlahnya 28. Urutan tetap mencegah satu pilihan dihitung berulang.
+Satu kisi 100 petak bisa diisi blok merah berisi 8 petak atau blok biru berisi 12 petak. Kedua warna harus dipakai dan seluruh blok tidak bertumpuk. Berapa kombinasi banyak blok untuk menutup tepat 0,72 bagian jika jumlah blok paling banyak tujuh?
 
-## 68. Sulit
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 1
 
-Kisi 100 petak diwarnai memakai blok merah 10 petak dan blok biru 15 petak. Blok tidak bertumpuk dan kedua warna dipakai sedikitnya satu blok. Agar bagian berwarna 0,70, ada berapa pasangan banyak blok merah dan biru?
+**Kunci: D.** Persamaan 8r+12b=72 atau 2r+3b=18 memberi pasangan positif (6,2), (3,4). Yang pertama 8 blok melampaui batas, yang kedua 7 blok memenuhi. Jadi hanya satu.
 
-A. 12
-B. 1
-C. 3
-D. 2
+## 69. Sulit — ID 69398
 
-**Kunci: D.** Pasangan (merah,biru) yang memenuhi ialah (1, 4), (4, 2). Semua menutup 70 petak.
+Pada kisi 100 petak, 0,45 bagian diberi tanda bulat dan 0,38 bagian diberi tanda segitiga. Tepat 0,14 bagian menerima kedua tanda. Berapa desimal bagian yang hanya menerima salah satu tanda?
 
-## 69. Sulit
+- **A.** 0,69
+- **B.** 0,83
+- **C.** 0,55
+- **D.** 0,41
 
-Dari 100 petak, 44 terkena warna merah dan 38 biru. Ada 12 petak terkena keduanya. Bagian yang terkena sedikitnya satu warna ialah ...
+**Kunci: C.** Hanya bulat 45−14=31; hanya segitiga 38−14=24. Tepat satu tanda mencakup 31+24=55 petak.
 
-A. 0,71
-B. 0,80
-C. 0,70
-D. 0,69
+## 70. Sulit — ID 69400
 
-**Kunci: C.** Petak ganda dihitung sekali: 44+38−12=70. Bagian berwarna 0,70.
+Tiga kotak kertas masing-masing mempunyai 1/4 m, 1/5 m, dan 1/10 m per potong. Tersedia maksimal dua potong tiap ukuran. Semua ukuran harus digunakan sedikitnya sekali. Berapa kombinasi yang menghasilkan 0,90 m?
 
-## 70. Sulit
+- **A.** 0
+- **B.** 2
+- **C.** 1
+- **D.** 3
 
-Dua pita masing-masing 1 m. Pita A dibagi 4 bagian sama, pita B dibagi 5 bagian sama. Sejumlah bagian utuh dari keduanya dipakai hingga panjang total 1,15 m. Sedikitnya satu bagian dari tiap pita dipakai. Berapa bagian dari A yang dipakai?
+**Kunci: C.** Dengan satu tiap ukuran, panjang 25+20+10=55 cm. Tambahan yang diperlukan 35 cm; tambahan tiap ukuran paling banyak satu, sehingga hanya 25+10 mencapai 35. Kombinasi (2,1,2).
 
-A. 2
-B. 13
-C. 3
-D. 4
+## 71. Sulit — ID 69402
 
-**Kunci: C.** Satu bagian A 25 cm dan B 20 cm. Hanya 3 bagian A serta 2 bagian B memberi 75+40=115 cm dalam batas bahan yang tersedia.
+Dari 0,20 sampai 0,80, termasuk batas, hanya titik perseratus dihitung. Titik dipilih jika digit perseratusan 0 atau 5, tetapi titik yang merupakan kelipatan 0,20 dihapus. Berapa titik tersisa?
 
-## 71. Sulit
+- **A.** 8
+- **B.** 9
+- **C.** 10
+- **D.** 13
 
-Nilai berkisi perseratus dari 0,34 sampai 0,44, termasuk kedua ujung, dipilih jika digit terakhirnya genap. Ada berapa pilihan?
+**Kunci: B.** Titik awal adalah 0,20; 0,25; ...; 0,80, ada 13. Hapus 0,20;0,40;0,60;0,80, tersisa 9.
 
-A. 7
-B. 6
-C. 16
-D. 5
+## 72. Sulit — ID 69404
 
-**Kunci: B.** Periksa perseratus berurutan pada rentang termasuk dua batas. Nilai dengan digit terakhir genap berjumlah 6.
+Pita 1,12 m dibagi tiga. Bagian terpendek x, bagian kedua dua kali x, dan bagian ketiga lebih panjang 0,12 m daripada bagian kedua. Berapa panjang bagian ketiga?
 
-## 72. Sulit
+- **A.** 0,48 m
+- **B.** 0,52 m
+- **C.** 0,40 m
+- **D.** 0,56 m
 
-Pita 1 m dipotong tiga. Bagian kedua lebih panjang 0,10 m dari pertama, dan ketiga lebih panjang 0,20 m dari kedua. Panjang bagian pertama ialah ... meter.
+**Kunci: B.** Total 5x+0,12=1,12, sehingga x=0,20 m. Bagian ketiga 2×0,20+0,12=0,52 m.
 
-A. 0,19
-B. 0,20
-C. 0,21
-D. 0,30
+## 73. Sulit — ID 69406
 
-**Kunci: B.** Jika tiga bagian disamakan dengan bagian pertama, kelebihan seluruhnya 40 cm. Sisa 60 cm adalah tiga bagian pertama, jadi masing-masing 20 cm.
+Dua bilangan positif yang berbeda, masing-masing ditulis dengan dua angka di belakang koma, berjumlah 0,30. Kedua nilai harus sekurangnya 0,05 dan selisihnya tidak lebih dari 0,08. Berapa pasangan tanpa memperhatikan urutan?
 
-## 73. Sulit
+- **A.** 3
+- **B.** 5
+- **C.** 4
+- **D.** 6
 
-Dua nilai positif berbentuk 0,□□ berbeda dan berjumlah 0,13. Pasangan terbalik dihitung sama. Ada berapa pasangan?
+**Kunci: C.** Misalkan nilai kecil x perseratus, nilai besar 30−x. Syarat selisih 30−2x≤8 berarti x≥11; karena berbeda x≤14. Maka x 11,12,13,14, yaitu empat pasangan.
 
-A. 16
-B. 5
-C. 6
-D. 7
+## 74. Sulit — ID 69408
 
-**Kunci: C.** Dalam perseratus, pilih bilangan pertama yang lebih kecil dari kedua dan jumlahnya 13. Pasangan sah berjumlah 6.
+Dari kartu 0, 3, 5 dan 7, pilih tiga kartu berbeda untuk membentuk bilangan a,bc yang nilainya kurang dari 5,5. Nilai paling besar yang mungkin adalah ... .
 
-## 74. Sulit
+- **A.** 5,30
+- **B.** 5,37
+- **C.** 5,70
+- **D.** 3,75
 
-Dua dari kartu 0, 2, 5 dipakai sekali untuk mengisi 0,□□. Nilai harus melebihi 0,40, digit perseratusannya tidak nol, dan sekecil mungkin. Nilainya ...
+**Kunci: B.** Digit satuan terbesar yang mungkin 5. Digit persepuluhan yang tersedia dan kurang dari batas persepuluhan 5 ialah 3 atau 0. Pilih 3 lalu digit perseratusan 7, sehingga 5,37.
 
-A. 0,53
-B. 0,52
-C. 0,51
-D. 0,62
+## 75. Sulit — ID 69410
 
-**Kunci: B.** Nilai di atas batas dengan digit perseratusan tidak nol adalah 0,52. Yang terkecil 0,52.
+Suatu desimal 0,ab lebih besar dari 0,2. Jika ditulis terbalik menjadi 0,ba, jumlah kedua nilai menjadi 0,99. Nilai awal lebih kecil 0,09 daripada nilai hasil pertukaran. Nilai awal ... .
 
-## 75. Sulit
+- **A.** 0,45
+- **B.** 0,54
+- **C.** 0,36
+- **D.** 0,27
 
-Dua digit di belakang koma pada 0,ab berjumlah 9 dan a bukan nol. Saat kedua digit ditukar, nilai bertambah 0,27. Nilai semula ialah ...
+**Kunci: A.** Jumlah kedua nilai adalah 11(a+b) perseratus, jadi a+b=9. Selisih 9(b−a)=9, b−a=1. a=4, b=5 sehingga 0,45.
 
-A. 0,36
-B. 0,35
-C. 0,37
-D. 0,46
+## 76. Sulit — ID 69412
 
-**Kunci: A.** Tukar digit berarti menukar persepuluhan dan perseratusan. Pasangan digit berjumlah 9 diperiksa: 1–8, 2–7, 3–6, 4–5. Hanya 3 dan 6 yang memberi kenaikan 27 perseratus, sehingga nilai awal 0,36.
+Panjang A+B=0,83 m, B+C=0,92 m, A+C=0,75 m. Mana urutan panjang A,B,C dari terpendek ke terpanjang?
 
-## 76. Sulit
+- **A.** B, A, C
+- **B.** A, C, B
+- **C.** C, B, A
+- **D.** A, B, C
 
-Panjang pita A dan B berjumlah 0,70 m; B dan C berjumlah 0,90 m; A dan C berjumlah 0,80 m. Panjang B ialah ... meter.
+**Kunci: B.** Jumlah semua pasangan 250 cm berarti total A+B+C=125 cm. A=125−92=33, B=125−75=50, C=125−83=42 cm.
 
-A. 0,41
-B. 0,40
-C. 0,39
-D. 0,50
+## 77. Sulit — ID 69414
 
-**Kunci: B.** Jumlah dua catatan pertama adalah A+C+dua B. Kurangi A+C: 70+90−80=80 cm, yaitu dua B. Jadi B 40 cm.
+Wadah penuh kecil menampung 0,15 L, wadah besar 0,35 L. Tepat 1,45 L hendak ditakar dengan tuangan penuh; kedua wadah harus dipakai. Berapa sedikitnya jumlah tuangan?
 
-## 77. Sulit
+- **A.** 7
+- **B.** 5
+- **C.** 6
+- **D.** 9
 
-Gelas A berisi 0,25 liter dan gelas B 0,20 liter setiap kali penuh. Keduanya harus dipakai sedikitnya sekali. Untuk menuang tepat 1,45 liter, paling sedikit berapa kali menuang gelas penuh?
+**Kunci: A.** Dalam satuan 5 perseratus liter, 3k+7b=29. Uji b=1,2,3,4: b=2 menyisakan 15, b=1 menyisakan22, b=3 menyisakan8, b=4 menyisakan1. Hanya (5,2).
 
-A. 6
-B. 16
-C. 5
-D. 7
+## 78. Sulit — ID 69416
 
-**Kunci: A.** Pasangan banyak tuang (A,B) yang sah ialah (1, 6), (5, 1). Jumlah tuang terkecil 6, dicapai pada (5, 1).
+Papan 0,24 m harus diperpanjang menggunakan potongan utuh 0,13 m. Panjang akhir harus sekurangnya 0,85 m tetapi tidak lebih dari 1 m. Berapa pilihan jumlah potongan yang memenuhi?
 
-## 78. Sulit
+- **A.** 0
+- **B.** 2
+- **C.** 3
+- **D.** 1
 
-Rani sudah mempunyai pita 0,25 m. Ia menambah potongan masing-masing 0,20 m. Paling sedikit berapa potongan tambahan agar total sedikitnya 0,70 m?
+**Kunci: D.** n=4 memberi 76 cm (kurang), n=5 memberi 89 cm dan n=6 memberi 102 cm (lebih). Hanya lima potongan memenuhi.
 
-A. 4
-B. 13
-C. 2
-D. 3
+## 79. Sulit — ID 69418
 
-**Kunci: D.** Dalam perseratus, cari n terkecil dengan 25+n×20 sedikitnya 70. Nilai terkecil yang memenuhi ialah 3.
+Garis bilangan dari 0 hingga 1 diberi titik merah pada setiap kelipatan 0,05 dan biru pada setiap kelipatan 0,08, termasuk 0. Berapa titik selain 0 berwarna tepat salah satu warna?
 
-## 79. Sulit
+- **A.** 30
+- **B.** 28
+- **C.** 32
+- **D.** 34
 
-Pada garis 0 sampai 1, titik merah dibuat tiap 0,04 dan biru tiap 0,06, mulai dari 0. Selain 0, ada berapa titik yang mendapat kedua warna sampai 1?
+**Kunci: B.** Merah pada 5,10,...,100 perseratus ada 20. Biru pada 8,16,...,96 ada 12. Keduanya pada 40 dan 80, ada 2. Tepat satu warna 20+12−2×2=28.
 
-A. 7
-B. 8
-C. 9
-D. 18
+## 80. Sulit — ID 69420
 
-**Kunci: B.** Dalam perseratus, cari kelipatan bersama 4 dan 6: 0,12; 0,24; 0,36; 0,48; 0,60; 0,72; 0,84; 0,96. Ada 8 titik.
+Tiga panjang berbeda memiliki total 0,72 m. Terpendek 0,18 m dan terpanjang harus lebih dari 0,30 m. Ketiga panjang adalah kelipatan 0,03 m. Berapa panjang terpanjang?
 
-## 80. Sulit
+- **A.** 0,36 m
+- **B.** 0,39 m
+- **C.** 0,33 m
+- **D.** 0,42 m
 
-Dua pita pendek sama panjang. Satu pita lain 0,06 m lebih panjang daripada satu pita pendek. Ketiga pita berjumlah 0,57 m. Panjang pita yang lebih panjang ialah ... meter.
+**Kunci: C.** Dua panjang lain total 54 cm. Kelipatan 3 yang lebih dari 18 dan berbeda dapat 21 dan 33, atau 24 dan 30; hanya 33 lebih dari 30.
 
-A. 0,24
-B. 0,33
-C. 0,23
-D. 0,22
+## 81. Sulit — ID 69422
 
-**Kunci: C.** Kurangi kelebihan 6 cm dari jumlah 57 cm. Sisanya 51 cm setara tiga pita pendek, masing-masing 17 cm. Pita panjang 17+6=23 cm.
+Kartu desimal dari 0,01 sampai 0,99 masing-masing satu nilai. Pilih kartu yang kedua digitnya berbeda, kedua digit ganjil, dan nilainya lebih kecil dari 0,60. Berapa kartu terpilih?
 
-## 81. Sulit
+- **A.** 10
+- **B.** 15
+- **C.** 20
+- **D.** 12
 
-Hanya bilangan dengan tepat dua angka di belakang koma yang dihitung, tiap nilai satu kali. Ada berapa nilai lebih dari 0,33 dan kurang dari 0,42?
+**Kunci: D.** Digit pertama 1,3,5: tiga pilihan. Digit kedua dapat 1,3,5,7,9 selain digit pertama: empat per pilihan. Total 12.
 
-A. 7
-B. 9
-C. 18
-D. 8
+## 82. Sulit — ID 69424
 
-**Kunci: D.** Perseratusnya 34 sampai 41. Banyaknya 41−34+1=8.
+Pita A dan B berjumlah 0,94 m. Setelah A kehilangan 0,12 m dan B mendapat tambahan 0,04 m, panjangnya sama. Berapa panjang A semula?
 
-## 82. Sulit
+- **A.** 0,55 m
+- **B.** 0,47 m
+- **C.** 0,39 m
+- **D.** 0,59 m
 
-Dua pita panjangnya berjumlah 0,84 m. Pita kedua lebih panjang 0,14 m. Berapa meter pita pertama?
+**Kunci: A.** Kesamaan baru A−12=B+4 berarti A−B=16 cm. A+B=94, jadi A=(94+16)/2=55 cm.
 
-A. 0,35
-B. 0,34
-C. 0,36
-D. 0,45
+## 83. Sulit — ID 69426
 
-**Kunci: A.** Dua kali pita pertama bernilai 84−14=70 perseratus. Panjang pertama 35/100 m.
+Dua bilangan 0,□□ dibuat dari digit 1, 3, 6, 8 yang masing-masing dipakai sekali. Jumlah tidak boleh melebihi 1,20. Jumlah terbesar yang dapat dibuat adalah ... .
 
-## 83. Sulit
+- **A.** 1,44
+- **B.** 0,99
+- **C.** 1,22
+- **D.** 1,17
 
-Kartu 2, 4, 5, 7 dipakai sekali untuk mengisi 0,□□ + 0,□□. Jumlah terbesar ialah ...
+**Kunci: D.** Jika digit persepuluhan 8 dan 6, jumlahnya 1,44 dan melampaui batas. Pilihan berikutnya 8 dan 3, dengan satuan perseratus 1 dan 6; jumlahnya 0,80+0,30+0,07=1,17. Pasangan persepuluhan yang lainnya memiliki jumlah digit lebih kecil, sehingga total lebih kecil.
 
-A. 1,27
-B. 1,36
-C. 1,25
-D. 1,26
+## 84. Sulit — ID 69428
 
-**Kunci: D.** Tempat persepuluhan diisi dua digit terbesar; perseratusan memakai dua sisanya. Jumlah maksimum 1,26.
+Dua kisi masing-masing 100 petak. Kisi P berwarna 2/5 bagian, kisi Q berwarna 0,68 bagian. Sejumlah petak berwarna Q dihapus warnanya, dan jumlah sama petak putih P diberi warna. Berapa petak yang perlu diubah di masing-masing kisi agar bagian berwarna sama?
 
-## 84. Sulit
+- **A.** 28
+- **B.** 12
+- **C.** 14
+- **D.** 16
 
-Kartu 2, 4, 5, 7 dipakai sekali untuk dua bilangan 0,□□. Selisih terkecil kedua bilangan ialah ...
+**Kunci: C.** P 40, Q 68; setiap langkah menambah P dan mengurangi Q satu sehingga selisih turun dua. 28/2=14 petak pada masing-masing.
 
-A. 0,06
-B. 0,04
-C. 0,05
-D. 0,15
+## 85. Sulit — ID 69430
 
-**Kunci: C.** Untuk tiap pasangan digit persepuluhan, atur dua digit sisa agar selisih mengecil. Selisih minimum menurut pilihan persepuluhan: 2 dan 4: 0,18; 2 dan 5: 0,27; 2 dan 7: 0,49; 4 dan 5: 0,05; 4 dan 7: 0,27; 5 dan 7: 0,18. Minimum dicapai misalnya oleh 0,47 dan 0,52, selisih 0,05.
+Desimal a,bc kurang dari 3 dan lebih dari 1,5. Semua digit berbeda dan dipilih dari 1,2,4,8. Berapa bilangan yang mungkin?
 
-## 85. Sulit
+- **A.** 6
+- **B.** 9
+- **C.** 12
+- **D.** 8
 
-Bilangan 0,ab memiliki digit persepuluhan a bukan nol, digit perseratusan b genap, dan a+b=8. Ada berapa nilai berbeda?
+**Kunci: D.** Jika a=1, digit persepuluhan harus 8, satuan perseratus bisa 2 atau4: dua. Jika a=2, digit persepuluhan dipilih dari 1,4,8, digit perseratus dari dua sisanya: enam. Total delapan.
 
-A. 14
-B. 5
-C. 3
-D. 4
+## 86. Sulit — ID 69432
 
-**Kunci: D.** Pasangan digit sah menghasilkan 0,26; 0,44; 0,62; 0,80. Ada 4 nilai.
+Kisi A mula-mula terisi 0,64 dan kisi B terisi 0,37. Lima petak berwarna A dikosongkan, lalu beberapa petak kosong B diberi warna. Agar setelahnya bagian terisi A tepat 0,09 lebih besar daripada B, berapa petak B perlu diwarnai?
 
-## 86. Sulit
+- **A.** 9
+- **B.** 18
+- **C.** 13
+- **D.** 22
 
-Suatu nilai 0,ab berada di antara 0,40 dan 0,60, tidak termasuk batas. Digit b lebih kecil daripada a. Berapa nilai yang mungkin?
+**Kunci: C.** A tersisa 59 petak. B harus menjadi 59−9=50 petak. Dari 37 menjadi 50 berarti tambahan 13.
 
-A. 18
-B. 9
-C. 8
-D. 7
+## 87. Sulit — ID 69434
 
-**Kunci: C.** Nilai yang memenuhi semua batas ialah 0,41; 0,42; 0,43; 0,50; 0,51; 0,52; 0,53; 0,54. Jumlahnya 8.
+Enam potong pita panjangnya 0,05; 0,12; 0,18; 0,23; 0,27; dan 0,32 m tersedia. Pilih tepat tiga tanpa memotong, sehingga total panjang 0,62 m. Berapa pilihan tiga potong?
 
-## 87. Sulit
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 4
 
-Tiga pita berbeda panjangnya. Masing-masing antara 0,05 m dan 0,20 m, termasuk batas, dengan tepat dua angka di belakang koma. Jumlahnya 0,39 m. Jika urutan tiga pita tidak dibedakan, ada berapa pilihan panjang?
+**Kunci: A.** Jumlah 62 cm dicapai oleh 12+18+32 dan 12+23+27. Kombinasi lain dari enam panjang tidak mencapai 62.
 
-A. 28
-B. 38
-C. 29
-D. 27
+## 88. Sulit — ID 69436
 
-**Kunci: A.** Urutkan pita dari pendek ke panjang dalam cm. Untuk panjang terkecil 5 cm ada 3 pasangan lanjutan; 6 cm ada 4 pasangan lanjutan; 7 cm ada 4 pasangan lanjutan; 8 cm ada 5 pasangan lanjutan; 9 cm ada 5 pasangan lanjutan; 10 cm ada 4 pasangan lanjutan; 11 cm ada 2 pasangan lanjutan; 12 cm ada 1 pasangan lanjutan. Jumlahnya 28. Urutan tetap mencegah satu pilihan dihitung berulang.
+Satu keranjang berisi empat potong masing-masing 0,2 m dan tiga potong masing-masing 0,15 m. Kelompok ingin mengambil tepat 0,75 m, paling sedikit satu dari kedua jenis. Berapa cara memilih jika hanya menghitung banyak potong setiap jenis?
 
-## 88. Sulit
+- **A.** 0
+- **B.** 1
+- **C.** 2
+- **D.** 3
 
-Kisi 100 petak diwarnai memakai blok merah 10 petak dan blok biru 15 petak. Blok tidak bertumpuk dan kedua warna dipakai sedikitnya satu blok. Agar bagian berwarna 0,85, ada berapa pasangan banyak blok merah dan biru?
+**Kunci: B.** 20a+15b=75, dengan a 1–4 dan b 1–3. B=1 memberi a=3; b=2 memberi 45/20 bukan bulat; b=3 memberi 30/20 bukan bulat. Hanya (3,1).
 
-A. 2
-B. 3
-C. 4
-D. 13
+## 89. Sulit — ID 69438
 
-**Kunci: B.** Pasangan (merah,biru) yang memenuhi ialah (1, 5), (4, 3), (7, 1). Semua menutup 85 petak.
+Tiga pita panjangnya 0,35; 0,48; dan 0,67 m. Seluruh panjang dipertahankan dengan memotong dan menyambung tanpa tumpang tindih sampai ketiganya sama panjang. Berapa panjang yang harus dipotong dari pita terpanjang untuk dibagikan ke dua pita lain?
 
-## 89. Sulit
+- **A.** 0,15 m
+- **B.** 0,19 m
+- **C.** 0,17 m
+- **D.** 0,32 m
 
-Dari 100 petak, 48 terkena warna merah dan 41 biru. Ada 13 petak terkena keduanya. Bagian yang terkena sedikitnya satu warna ialah ...
+**Kunci: C.** Total 35+48+67=150 cm, sehingga tiap pita harus 50 cm. Pita terpanjang perlu melepas 17 cm, yaitu 15 cm untuk pita pertama dan 2 cm untuk pita tengah.
 
-A. 0,77
-B. 0,86
-C. 0,76
-D. 0,75
+## 90. Sulit — ID 69440
 
-**Kunci: C.** Petak ganda dihitung sekali: 48+41−13=76. Bagian berwarna 0,76.
+Pita A terdiri atas empat potong 0,25 m dan pita B lima potong 0,20 m. Seseorang mengambil minimal satu potong tiap jenis dan tepat lima potong seluruhnya. Total panjang yang dipilih 1,15 m. Berapa potong A?
 
-## 90. Sulit
+- **A.** 1
+- **B.** 2
+- **C.** 4
+- **D.** 3
 
-Dua pita masing-masing 1 m. Pita A dibagi 4 bagian sama, pita B dibagi 5 bagian sama. Sejumlah bagian utuh dari keduanya dipakai hingga panjang total 1,10 m. Sedikitnya satu bagian dari tiap pita dipakai. Berapa bagian dari A yang dipakai?
+**Kunci: D.** Jika semua lima potong bernilai 20 cm, total 100 cm. Setiap potong A menggantikan B menambah 5 cm. Kelebihan 15 cm berarti tiga potong A, dua B.
 
-A. 1
-B. 12
-C. 3
-D. 2
+## 91. Sulit — ID 69442
 
-**Kunci: D.** Satu bagian A 25 cm dan B 20 cm. Hanya 2 bagian A serta 3 bagian B memberi 50+60=110 cm dalam batas bahan yang tersedia.
+Empat kartu berbeda, semuanya dalam bentuk desimal perseratus, disusun naik. Kartu pertama bernilai 0,34 dan kartu keempat 0,48. Selisih setiap dua kartu berurutan adalah 0,03 atau 0,08. Jika kartu ketiga 0,40, kartu kedua ialah ... .
 
-## 91. Sulit
+- **A.** 0,35
+- **B.** 0,38
+- **C.** 0,39
+- **D.** 0,37
 
-Nilai berkisi perseratus dari 0,44 sampai 0,54, termasuk kedua ujung, dipilih jika digit terakhirnya genap. Ada berapa pilihan?
+**Kunci: D.** Selisih pertama ke ketiga 0,06 dalam dua langkah. Satu-satunya cara adalah dua selisih 0,03. Kartu kedua 0,37; selisih dari ketiga ke keempat 0,08 sesuai.
 
-A. 5
-B. 16
-C. 7
-D. 6
+## 92. Sulit — ID 69444
 
-**Kunci: D.** Periksa perseratus berurutan pada rentang termasuk dua batas. Nilai dengan digit terakhir genap berjumlah 6.
+Tiga pita A, B, C berjumlah 0,94 m. B dua kali A; C lebih pendek 0,06 m dari B. Panjang C adalah ... .
 
-## 92. Sulit
+- **A.** 0,30 m
+- **B.** 0,20 m
+- **C.** 0,40 m
+- **D.** 0,34 m
 
-Pita 1 m dipotong tiga. Bagian kedua lebih panjang 0,05 m dari pertama, dan ketiga lebih panjang 0,15 m dari kedua. Panjang bagian pertama ialah ... meter.
+**Kunci: D.** A=x cm, B=2x, C=2x−6. 5x−6=94, x=20; C=34 cm atau 0,34 m.
 
-A. 0,24
-B. 0,26
-C. 0,35
-D. 0,25
+## 93. Sulit — ID 69446
 
-**Kunci: D.** Jika tiga bagian disamakan dengan bagian pertama, kelebihan seluruhnya 25 cm. Sisa 75 cm adalah tiga bagian pertama, jadi masing-masing 25 cm.
+Dua bilangan positif berbeda dalam perseratus berjumlah 0,42. Yang kecil adalah kelipatan 0,03 dan yang besar kelipatan 0,05. Berapa pasangan memenuhi?
 
-## 93. Sulit
+- **A.** 0
+- **B.** 2
+- **C.** 3
+- **D.** 1
 
-Dua nilai positif berbentuk 0,□□ berbeda dan berjumlah 0,15. Pasangan terbalik dihitung sama. Ada berapa pasangan?
+**Kunci: D.** Kandidat nilai besar kelipatan 5 perseratus lebih dari 21 dan kurang dari 42: 25,30,35,40. Nilai kecil masing-masing 17,12,7,2; hanya 12 kelipatan 3.
 
-A. 8
-B. 6
-C. 17
-D. 7
+## 94. Sulit — ID 69448
 
-**Kunci: D.** Dalam perseratus, pilih bilangan pertama yang lebih kecil dari kedua dan jumlahnya 15. Pasangan sah berjumlah 7.
+Tiga kartu 1, 4, 9 digunakan tepat sekali dalam bilangan a,bc. Bilangan yang paling dekat dengan 4,50 adalah ... .
 
-## 94. Sulit
+- **A.** 4,91
+- **B.** 1,94
+- **C.** 9,14
+- **D.** 4,19
 
-Dua dari kartu 0, 3, 7 dipakai sekali untuk mengisi 0,□□. Nilai harus melebihi 0,60, digit perseratusannya tidak nol, dan sekecil mungkin. Nilainya ...
+**Kunci: D.** Kandidat dengan satuan 4 yaitu 4,19 (jarak 0,31) dan 4,91 (jarak 0,41). Satuan 1 atau 9 lebih jauh. Pilih 4,19.
 
-A. 0,83
-B. 0,72
-C. 0,74
-D. 0,73
+## 95. Sulit — ID 69450
 
-**Kunci: D.** Nilai di atas batas dengan digit perseratusan tidak nol adalah 0,73. Yang terkecil 0,73.
+Bilangan 0,ab dan hasil tukarnya 0,ba memiliki selisih 0,18. Jumlah keduanya kurang dari 0,70. Kedua digit bukan nol dan a<b. Berapa nilai awal yang mungkin?
 
-## 95. Sulit
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 4
 
-Dua digit di belakang koma pada 0,ab berjumlah 9 dan a bukan nol. Saat kedua digit ditukar, nilai bertambah 0,45. Nilai semula ialah ...
+**Kunci: B.** b−a=2. Jumlah 11(a+b)<70 berarti a+b≤6. Pasangan positif yang memenuhi ialah (1,3) dan (2,4); jadi dua.
 
-A. 0,26
-B. 0,27
-C. 0,28
-D. 0,37
+## 96. Sulit — ID 69452
 
-**Kunci: B.** Tukar digit berarti menukar persepuluhan dan perseratusan. Pasangan digit berjumlah 9 diperiksa: 1–8, 2–7, 3–6, 4–5. Hanya 2 dan 7 yang memberi kenaikan 45 perseratus, sehingga nilai awal 0,27.
+Pada papan pemotongan, A+B=0,60 m, B+C=0,84 m, C+D=0,72 m. Berapa jumlah panjang A dan D?
 
-## 96. Sulit
+- **A.** 0,48 m
+- **B.** 0,12 m
+- **C.** 0,36 m
+- **D.** 0,60 m
 
-Panjang pita A dan B berjumlah 0,80 m; B dan C berjumlah 1,00 m; A dan C berjumlah 0,90 m. Panjang B ialah ... meter.
+**Kunci: A.** Jumlah A+B dan C+D adalah A+B+C+D=132 cm. Kurangi B+C=84 cm untuk mendapatkan A+D=48 cm.
 
-A. 0,45
-B. 0,44
-C. 0,55
-D. 0,46
+## 97. Sulit — ID 69454
 
-**Kunci: A.** Jumlah dua catatan pertama adalah A+C+dua B. Kurangi A+C: 80+100−90=90 cm, yaitu dua B. Jadi B 45 cm.
+Dua ukuran kartu kertas memiliki luas 0,12 dan 0,18 bagian kisi. Kedua jenis harus digunakan, tanpa tumpang tindih. Agar menutup tepat 0,90 bagian, paling sedikit berapa kartu?
 
-## 97. Sulit
+- **A.** 5
+- **B.** 7
+- **C.** 6
+- **D.** 8
 
-Gelas A berisi 0,25 liter dan gelas B 0,20 liter setiap kali penuh. Keduanya harus dipakai sedikitnya sekali. Untuk menuang tepat 1,20 liter, paling sedikit berapa kali menuang gelas penuh?
+**Kunci: C.** 12a+18b=90 atau 2a+3b=15. b=1 memberi a=6 (7 kartu); b=3 memberi a=3 (6 kartu); b=5 memberi a=0 tidak sah. Minimum 6.
 
-A. 6
-B. 4
-C. 5
-D. 15
+## 98. Sulit — ID 69456
 
-**Kunci: C.** Pasangan banyak tuang (A,B) yang sah ialah (4, 1). Jumlah tuang terkecil 5, dicapai pada (4, 1).
+Satu pita sepanjang 1,00 m hendak dibuat dua hiasan. Panjang masing-masing hiasan boleh 0,28 m, 0,35 m atau 0,42 m dan kedua hiasan harus berbeda. Sisa pita harus kurang dari 0,30 m. Berapa sisa yang mungkin memenuhi semua syarat?
 
-## 98. Sulit
+- **A.** 0,30 m
+- **B.** 0,37 m
+- **C.** 0,16 m
+- **D.** 0,23 m
 
-Rani sudah mempunyai pita 0,35 m. Ia menambah potongan masing-masing 0,25 m. Paling sedikit berapa potongan tambahan agar total sedikitnya 0,80 m?
+**Kunci: D.** Tiga pasangan berbeda memberi total 63,70,77 cm. Sisanya 37,30,23 cm. Hanya 23 cm kurang dari 30 cm.
 
-A. 12
-B. 3
-C. 1
-D. 2
+## 99. Sulit — ID 69458
 
-**Kunci: D.** Dalam perseratus, cari n terkecil dengan 35+n×25 sedikitnya 80. Nilai terkecil yang memenuhi ialah 2.
+Pada garis bilangan, penanda A dibuat setiap 0,06 dan B setiap 0,09 mulai dari 0. Penanda C dibuat setiap 0,15 mulai dari 0. Untuk titik setelah 0 sampai 1, berapa titik mendapat A dan B tetapi tidak C?
 
-## 99. Sulit
+- **A.** 4
+- **B.** 3
+- **C.** 5
+- **D.** 6
 
-Pada garis 0 sampai 1, titik merah dibuat tiap 0,05 dan biru tiap 0,08, mulai dari 0. Selain 0, ada berapa titik yang mendapat kedua warna sampai 1?
+**Kunci: A.** A dan B bertemu pada 18,36,54,72,90 perseratus. C termasuk kelipatan 15; hanya 90 ada pada daftar pertemuan itu. Tersisa empat.
 
-A. 2
-B. 12
-C. 1
-D. 3
+## 100. Sulit — ID 69460
 
-**Kunci: A.** Dalam perseratus, cari kelipatan bersama 5 dan 8: 0,40; 0,80. Ada 2 titik.
+Tiga pita berbeda panjangnya, total 0,96 m. Pita A 0,16 m lebih panjang daripada B, C 0,08 m lebih pendek daripada A. Setelah B disambung dengan 0,10 m, berapa selisih panjang A dan B yang baru?
 
-## 100. Sulit
+- **A.** 0,08 m
+- **B.** 0,06 m
+- **C.** 0,10 m
+- **D.** 0,16 m
 
-Dua pita pendek sama panjang. Satu pita lain 0,07 m lebih panjang daripada satu pita pendek. Ketiga pita berjumlah 0,64 m. Panjang pita yang lebih panjang ialah ... meter.
-
-A. 0,25
-B. 0,26
-C. 0,36
-D. 0,27
-
-**Kunci: B.** Kurangi kelebihan 7 cm dari jumlah 64 cm. Sisanya 57 cm setara tiga pita pendek, masing-masing 19 cm. Pita panjang 19+7=26 cm.
+**Kunci: B.** A=B+16 cm dan C=B+8 cm. Total 3B+24=96, jadi B=24 cm dan A=40 cm. B baru 34 cm, sehingga selisih 6 cm.

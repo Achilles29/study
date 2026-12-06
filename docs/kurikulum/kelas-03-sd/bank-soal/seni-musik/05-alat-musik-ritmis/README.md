@@ -8,3 +8,13 @@
 6. Paket belum diimpor oleh penulis. `review.json` menyimpan checksum naskah yang telah dikurasi untuk penelaahan pengelola tugas utama.
 
 7. Review pusat diikuti penulisan ulang lima soal sulit: perbandingan peran iringan, eliminasi dua petunjuk sumber bunyi, koordinasi berdasarkan hasil latihan, pembedaan tempo-volume dari waktu pukulan, dan pengendalian panjang dering. Posisi bagian sesudah jeda baru dibuat eksplisit.
+
+
+<!-- language-review-20261204-261 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 70 soal direvisi dan 30 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 7 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-261.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

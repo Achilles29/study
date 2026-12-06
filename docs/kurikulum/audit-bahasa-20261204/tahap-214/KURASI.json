@@ -1,0 +1,46 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "59a3bfbfd866241bb342de2fd784b58b01710ae0edab859a7e9ed65513aca155",
+  "questions_read": 100,
+  "questions_reauthored": 79,
+  "questions_retained": 21,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "df6af6f6e77c9db66a783060e54da994383b0aae57a6b4d991041cc80a476f76",
+  "findings": "All 100 original read; 79 revised, 21 individually retained. More natural first-person experience, varied diary, flashback, temporal anchor, roles, causal limits, reference, compare summaries and evidence, change of attitude, partial progress. Correct #66 one move, #69 quote-Friday, #76 chronology not cause, #79 days, #87 unknown vs known, #96 three roles. Benign school/reading/art narratives instead of growth, hazardous physical activity or personal routes. 50 shared IDs SD4 narrative packet, second half; synchronize only those rows without changing previous 50.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      10,
+      74,
+      83
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "995ea297414f956b277bdc3fb4645ecb16a1081503f668c46e45c0eafa239759",
+    "media_native_sha256": "24e099459718ec6d4dfd2312e11acc2c9791158dff05a0e8252a49128da89b23",
+    "media_design_sha256": "d1003c7b12709e36fb7c63ad7223a62f4430ebe1f7770317efbcb1f4bc67ea27",
+    "visual_review": "Three storyboards visually checked: Rani chooses/writes/decorates, Lila poster title improvement only, five notes of missing card/search/found. Native pixels compared.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/bahasa-indonesia.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33598/",
+    "guide_read": "Fase B grade3 semester2 unit6, original RESEARCH and prior official Bahasa Indonesia guide2025/CP046 context. Shared SD4 narrative04 targets character, cause/result, order and story events."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 explicit events, context and temporal connectives;30 connect events, speaker and lesson;40 chronology and flashback, multiple roles, scope of evidence, competing summaries, causal limits and editorial revisions",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing IDs reviewed, 50 additional shared export rows synchronized, not double-counted.",
+    "79 revised,21 retained; three new diagrams.",
+    "Difficulty editorial, not empirical Olympiad calibration; narrative writing requires independent practice."
+  ]
+}

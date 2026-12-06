@@ -1,0 +1,833 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 23,
+  "plan_sha256": "b234bb451bdec7bee6f27058a53cfce4f15b4e7b673c17d6df9c336bc380daa9",
+  "scope": "100 individually reasoned defensive account-safety questions,38 revised/62 retained; abstract permission sets, ordering, logic and evidence. No offensive methods, actual account testing, or cybersecurity guarantee.",
+  "records": [
+    {
+      "number": 1,
+      "id": 74060,
+      "answer": "Permintaan mengirim kata sandi kepada pengirim.",
+      "key": "D",
+      "reason": "Pesan meminta rahasia akses. Kata sandi tidak dibagikan kepada pengirim; sebaiknya anak menunjukkan pesan kepada pendamping tepercaya.",
+      "action": "revise",
+      "bounded_model": "True"
+    },
+    {
+      "number": 2,
+      "id": 74062,
+      "answer": "rahasia yang tidak diberikan kepada pengirim pesan",
+      "key": "D",
+      "reason": "Kode verifikasi bersifat rahasia akses, bukan nomor publik; jangan diberikan kepada peminta.",
+      "action": "retain"
+    },
+    {
+      "number": 3,
+      "id": 74064,
+      "answer": "menjadi alasan berhenti dan memeriksa melalui saluran yang dikenal",
+      "key": "D",
+      "reason": "Desakan waktu ialah alasan berhenti dan memeriksa lewat jalur dikenal, bukan langsung percaya.",
+      "action": "retain"
+    },
+    {
+      "number": 4,
+      "id": 74066,
+      "answer": "belum membuktikan pengirimnya benar dari sekolah",
+      "key": "C",
+      "reason": "Logo sekolah tidak membuktikan identitas pengirim; perlu konfirmasi independen.",
+      "action": "retain"
+    },
+    {
+      "number": 5,
+      "id": 74068,
+      "answer": "minta pendamping menutup sesi lama dan memakai akses yang sesuai",
+      "key": "A",
+      "reason": "Perangkat bersama masih memakai akun orang lain; pendamping menutup sesi lama sebelum akses sendiri.",
+      "action": "retain"
+    },
+    {
+      "number": 6,
+      "id": 74070,
+      "answer": "Jangan isi kolom itu; tanyakan kepada pendamping melalui saluran yang dikenal.",
+      "key": "C",
+      "reason": "Kolom komentar bukan tempat memasukkan rahasia akses. Pendamping membantu memeriksa permintaan tanpa membagikan kata sandi.",
+      "action": "revise"
+    },
+    {
+      "number": 7,
+      "id": 74072,
+      "answer": "jangan membuka sembarang lampiran; periksa lewat pendamping dan sumber lomba yang dikenal",
+      "key": "D",
+      "reason": "Jangan membuka lampiran tak dikenal untuk menguji; konsultasikan pendamping dan sumber lomba resmi.",
+      "action": "retain"
+    },
+    {
+      "number": 8,
+      "id": 74074,
+      "answer": "tetap mencari bantuan orang dewasa tepercaya",
+      "key": "A",
+      "reason": "Larangan merahasiakan dari pendamping tidak menghapus hak anak mencari bantuan.",
+      "action": "retain"
+    },
+    {
+      "number": 9,
+      "id": 74076,
+      "answer": "Tidak; gunakan cara kerja sama yang diizinkan guru tanpa berbagi kata sandi.",
+      "key": "D",
+      "reason": "Kegiatan kolaboratif dapat memakai akses masing-masing atau fasilitas berbagi yang diatur guru. Kata sandi pribadi tetap dilindungi.",
+      "action": "revise"
+    },
+    {
+      "number": 10,
+      "id": 74078,
+      "answer": "berhenti dan cek tujuan melalui saluran yang telah dikenal",
+      "key": "B",
+      "reason": "Alamat berbeda perlu diperiksa melalui saluran dikenal, bukan dengan memasukkan data.",
+      "action": "retain"
+    },
+    {
+      "number": 11,
+      "id": 74080,
+      "answer": "tidak sendiri membuktikan pengelola situs jujur",
+      "key": "D",
+      "reason": "Indikator keamanan sambungan tidak membuktikan kejujuran atau kewenangan pengelola situs.",
+      "action": "retain"
+    },
+    {
+      "number": 12,
+      "id": 74082,
+      "answer": "segera beri tahu pendamping agar akses diamankan melalui saluran resmi",
+      "key": "B",
+      "reason": "Beri tahu pendamping segera agar pemulihan melalui saluran resmi, jangan tambah rahasia.",
+      "action": "retain"
+    },
+    {
+      "number": 13,
+      "id": 74084,
+      "answer": "tidak sesuai kebutuhan melihat jadwal dan perlu ditinjau pendamping",
+      "key": "B",
+      "reason": "Foto identitas keluarga tidak relevan untuk melihat jadwal; periksa kebutuhan bersama pendamping.",
+      "action": "retain"
+    },
+    {
+      "number": 14,
+      "id": 74086,
+      "answer": "Apakah penerima adalah akun guru yang benar dan memang diizinkan menerima foto.",
+      "key": "B",
+      "reason": "Nama mirip belum membuktikan penerima yang tepat. Periksa identitas dan izin berbagi sebelum mengirim.",
+      "action": "revise"
+    },
+    {
+      "number": 15,
+      "id": 74088,
+      "answer": "hubungi teman melalui cara lain yang sudah dikenal bersama pendamping",
+      "key": "A",
+      "reason": "Nama tampilan belum membuktikan orangnya; hubungi lewat saluran lama yang sudah dikenal.",
+      "action": "retain"
+    },
+    {
+      "number": 16,
+      "id": 74090,
+      "answer": "batasi pada bukti relevan dengan bantuan pendamping, tanpa rincian pribadi yang tidak diperlukan",
+      "key": "A",
+      "reason": "Bukti laporan dibatasi pada informasi relevan, tanpa menyebarkan rincian keluarga yang tidak perlu.",
+      "action": "retain"
+    },
+    {
+      "number": 17,
+      "id": 74092,
+      "answer": "tidak ikut meneruskan tekanan itu dan memeriksanya bersama pendamping",
+      "key": "A",
+      "reason": "Jangan meneruskan pesan tekanan hadiah; minta pendamping memeriksa sumber.",
+      "action": "retain"
+    },
+    {
+      "number": 18,
+      "id": 74094,
+      "answer": "Tidak; akun demonstrasi digunakan dalam batas yang ditetapkan guru.",
+      "key": "C",
+      "reason": "Akses demonstrasi diatur guru untuk tujuan belajar. Izin tersebut tidak meluas ke akun pribadi orang lain.",
+      "action": "revise"
+    },
+    {
+      "number": 19,
+      "id": 74096,
+      "answer": "jangan membalas rahasia, gunakan jalur bantuan yang dikenal",
+      "key": "A",
+      "reason": "Kata sandi lama dan baru tidak dibagikan lewat pesan; gunakan bantuan resmi.",
+      "action": "retain"
+    },
+    {
+      "number": 20,
+      "id": 74098,
+      "answer": "Pengirim mengaku sebagai petugas, tetapi identitasnya belum terkonfirmasi.",
+      "key": "C",
+      "reason": "Pernyataan tentang identitas merupakan klaim sampai diperiksa melalui saluran resmi yang telah dikenal.",
+      "action": "revise"
+    },
+    {
+      "number": 21,
+      "id": 74100,
+      "answer": "Agar masalah pada satu akun tidak otomatis berdampak pada akun lain dengan kata sandi sama.",
+      "key": "C",
+      "reason": "Kata sandi unik mengurangi risiko berkaitan dengan pemakaian ulang. Pengelolaan kata sandi tetap dilakukan bersama pendamping yang tepat.",
+      "action": "revise"
+    },
+    {
+      "number": 22,
+      "id": 74102,
+      "answer": "tanyakan kepada pendamping dan gunakan pembaruan melalui jalur yang dikenal",
+      "key": "D",
+      "reason": "Pembaruan dikelola pendamping melalui jalur dikenal, bukan pop-up tak diketahui.",
+      "action": "retain"
+    },
+    {
+      "number": 23,
+      "id": 74104,
+      "answer": "Periksa pengiriman bersama pendamping atau guru tanpa menambah data pribadi yang tidak diperlukan.",
+      "key": "A",
+      "reason": "Status gagal belum memastikan tugas diterima. Penyebab pengiriman dan cara mengulang diperiksa melalui jalur yang tepat.",
+      "action": "revise"
+    },
+    {
+      "number": 24,
+      "id": 74106,
+      "answer": "ceritakan kepada pendamping tepercaya tanpa membalas ancaman",
+      "key": "C",
+      "reason": "Saat menerima ancaman, cari bantuan dewasa tepercaya dan jangan membalas ancaman.",
+      "action": "retain"
+    },
+    {
+      "number": 25,
+      "id": 74108,
+      "answer": "Kode verifikasi akun",
+      "key": "C",
+      "reason": "Kode verifikasi digunakan untuk keamanan akses pribadi. Jadwal dan judul yang memang diumumkan bukan kode akses.",
+      "action": "revise"
+    },
+    {
+      "number": 26,
+      "id": 74110,
+      "answer": "kontak atau layanan resmi yang sudah dikenal, bukan nomor dari pesan mencurigakan saja",
+      "key": "C",
+      "reason": "Kontak resmi yang sebelumnya diketahui memberikan pemeriksaan independen dari pesan mencurigakan.",
+      "action": "retain"
+    },
+    {
+      "number": 27,
+      "id": 74112,
+      "answer": "tetap perlu pemeriksaan tujuan, bukan dianggap aman karena bentuknya gambar",
+      "key": "B",
+      "reason": "Bentuk QR tidak menjamin sumber aman; tujuan dan kebutuhan data perlu diperiksa bersama pendamping.",
+      "action": "retain"
+    },
+    {
+      "number": 28,
+      "id": 74114,
+      "answer": "Minta pendamping membantu membuat bukti yang hanya berisi hasil tugas yang diperlukan.",
+      "key": "B",
+      "reason": "Tujuan bukti hanya menunjukkan hasil tugas. Bagian pribadi teman tidak dibutuhkan dan tidak ikut dibagikan.",
+      "action": "revise"
+    },
+    {
+      "number": 29,
+      "id": 74116,
+      "answer": "anak tetap boleh meminta bantuan saat merasa tidak aman atau bingung",
+      "key": "C",
+      "reason": "Anak tetap dapat meminta bantuan; klaim rahasia dari pengirim tidak wajib dipatuhi.",
+      "action": "retain"
+    },
+    {
+      "number": 30,
+      "id": 74118,
+      "answer": "P saja",
+      "key": "A",
+      "reason": "P sudah mendapat konfirmasi langsung. Q baru memiliki klaim identitas, yang belum cukup menjadi bukti.",
+      "action": "revise",
+      "bounded_model": "['P']"
+    },
+    {
+      "number": 31,
+      "id": 74120,
+      "answer": "tunda tindakan, jangan kirim kode, konfirmasi lewat kontak sekolah yang sudah dikenal",
+      "key": "A",
+      "reason": "Jangan kirim kode, periksa ketidakcocokan jadwal lewat kontak sekolah yang sudah dikenal.",
+      "action": "retain"
+    },
+    {
+      "number": 32,
+      "id": 74122,
+      "answer": "pengirim yang mengendalikan akun masih teman yang sama",
+      "key": "C",
+      "reason": "Akun yang biasa terlihat belum membuktikan siapa yang mengirim sekarang; perlu pemeriksaan.",
+      "action": "retain"
+    },
+    {
+      "number": 33,
+      "id": 74124,
+      "answer": "Karena Rina memperoleh konfirmasi dari saluran yang sudah dikenal, bukan dari pesan yang diragukan saja.",
+      "key": "B",
+      "reason": "Konfirmasi terpisah membantu menguji klaim pesan. Bahkan setelah identitas dikonfirmasi, kebutuhan data dan izin masih perlu diperiksa.",
+      "action": "revise"
+    },
+    {
+      "number": 34,
+      "id": 74126,
+      "answer": "tinjau kebutuhan serta identitas layanan bersama pendamping",
+      "key": "B",
+      "reason": "Gambar tumbuhan tidak memerlukan informasi keluarga yang berlebihan; tanyakan tujuan dan sumber.",
+      "action": "retain"
+    },
+    {
+      "number": 35,
+      "id": 74128,
+      "answer": "Pastikan salinan yang akan dikirim tidak memuat data pribadi yang tidak diperlukan, dengan bantuan pendamping.",
+      "key": "A",
+      "reason": "Data yang tidak terlihat belum tentu hilang dari berkas. Gunakan salinan yang hanya memuat informasi yang diperlukan dan periksa sesuai arahan pendamping.",
+      "action": "revise"
+    },
+    {
+      "number": 36,
+      "id": 74130,
+      "answer": "keduanya mencoba memperoleh rahasia melalui tekanan atau imbalan",
+      "key": "B",
+      "reason": "Kedua pesan sama meminta rahasia, sehingga keputusan aman tidak mengikuti hadiah atau ancaman.",
+      "action": "retain"
+    },
+    {
+      "number": 37,
+      "id": 74132,
+      "answer": "berhenti melanjutkan, beri tahu pendamping dan minta pemeriksaan perangkat/akun yang sesuai",
+      "key": "B",
+      "reason": "Sudah membuka tautan belum berarti aman meski belum mengisi data; berhenti dan cari bantuan.",
+      "action": "retain"
+    },
+    {
+      "number": 38,
+      "id": 74134,
+      "answer": "lampiran disiapkan ulang tanpa rahasia tersebut bersama pendamping",
+      "key": "D",
+      "reason": "Formulir resmi tidak mengharuskan rahasia yang tidak diperlukan; siapkan lampiran bersih.",
+      "action": "retain"
+    },
+    {
+      "number": 39,
+      "id": 74136,
+      "answer": "pakai P sesuai tujuan, minta pendamping bila Q memang diperlukan",
+      "key": "B",
+      "reason": "Izin folder P tidak meliputi Q; minta pengelola jika kebutuhan Q sah.",
+      "action": "retain"
+    },
+    {
+      "number": 40,
+      "id": 74138,
+      "answer": "periksa masa berlaku serta pembaruan melalui saluran dikenal",
+      "key": "D",
+      "reason": "Pesan lama autentik belum tentu masih berlaku setelah jadwal/petugas berganti.",
+      "action": "retain"
+    },
+    {
+      "number": 41,
+      "id": 74140,
+      "answer": "Q dan R",
+      "key": "A",
+      "reason": "Q meminta kode akses dan R data keluarga tidak terkait; keduanya perlu perhatian sebelum berbagi.",
+      "action": "retain",
+      "bounded_model": "['Q', 'R']"
+    },
+    {
+      "number": 42,
+      "id": 74142,
+      "answer": "Membantu mengamankan akun dan memastikan rahasia tidak lagi tampil atau dibagikan.",
+      "key": "B",
+      "reason": "Rahasia yang sempat terlihat mungkin telah terpapar. Pendamping membantu pemulihan melalui pengelola akun tanpa menyebarkan rahasia lagi.",
+      "action": "revise"
+    },
+    {
+      "number": 43,
+      "id": 74144,
+      "answer": "keputusan tidak dipaksa oleh tekanan waktu tanpa konfirmasi",
+      "key": "C",
+      "reason": "Desakan waktu jangan memaksa keputusan; konfirmasi tanpa menganggap setiap tenggat pasti palsu.",
+      "action": "retain"
+    },
+    {
+      "number": 44,
+      "id": 74146,
+      "answer": "Tidak memasukkan kode; verifikasi layanan melalui jalur sekolah yang telah dikenal.",
+      "key": "D",
+      "reason": "Kemiripan visual tidak menjamin keaslian layanan. Kode verifikasi tetap tidak dibagikan kepada peminta yang belum terkonfirmasi.",
+      "action": "revise"
+    },
+    {
+      "number": 45,
+      "id": 74148,
+      "answer": "dengarkan tanpa mempermalukan dan bantu langkah pemulihan",
+      "key": "C",
+      "reason": "Dengarkan tanpa mempermalukan dan bantu pemulihan; dukungan mempermudah pelaporan.",
+      "action": "retain"
+    },
+    {
+      "number": 46,
+      "id": 74150,
+      "answer": "Contoh tugas tanpa nama dan alamat.",
+      "key": "C",
+      "reason": "Salinan untuk kelas harus mengikuti batas izin: hanya contoh tugas. Nama dan alamat tidak dibutuhkan.",
+      "action": "revise",
+      "bounded_model": "['task']"
+    },
+    {
+      "number": 47,
+      "id": 74152,
+      "answer": "belum membuktikan pengirim berhak meminta rahasia",
+      "key": "A",
+      "reason": "Nama anak yang benar tidak membuktikan kewenangan menerima rahasia akses.",
+      "action": "retain"
+    },
+    {
+      "number": 48,
+      "id": 74154,
+      "answer": "saluran itu juga dapat dikendalikan peminta, belum pemeriksaan independen",
+      "key": "B",
+      "reason": "Kontak yang hanya disediakan peminta belum bukti independen; gunakan kontak resmi dikenal.",
+      "action": "retain"
+    },
+    {
+      "number": 49,
+      "id": 74156,
+      "answer": "buat ringkasan jumlah tanpa daftar nama",
+      "key": "C",
+      "reason": "Izin jumlah buku tidak meliputi daftar nama; buat ringkasan jumlah yang diperlukan.",
+      "action": "retain"
+    },
+    {
+      "number": 50,
+      "id": 74158,
+      "answer": "jangan memasang, bahas melalui pendamping",
+      "key": "C",
+      "reason": "Jangan memasang aplikasi tak dikenal tanpa izin; bahas dengan pengelola perangkat.",
+      "action": "retain"
+    },
+    {
+      "number": 51,
+      "id": 74160,
+      "answer": "penerusan dapat memperluas tautan/tekanan dan membuka bukti pribadi",
+      "key": "D",
+      "reason": "Pelaporan kepada pendamping berbeda dari menyebar ulang pesan dan data ke grup umum.",
+      "action": "retain"
+    },
+    {
+      "number": 52,
+      "id": 74162,
+      "answer": "Jangan berikan kode; beri tahu pendamping untuk memeriksa akun melalui layanan resmi.",
+      "key": "D",
+      "reason": "Kode verifikasi bukan untuk dibagikan. Jika muncul tanpa aktivitas yang diketahui, pendamping perlu membantu memeriksa keamanan akun.",
+      "action": "revise"
+    },
+    {
+      "number": 53,
+      "id": 74164,
+      "answer": "bagian awal benar belum mengesahkan semua permintaan berikutnya",
+      "key": "C",
+      "reason": "Informasi awal yang benar tidak menjadikan semua permintaan sensitif berikutnya sah.",
+      "action": "retain"
+    },
+    {
+      "number": 54,
+      "id": 74166,
+      "answer": "Hentikan langkah pendaftaran dan tanyakan alternatif kepada guru.",
+      "key": "C",
+      "reason": "Izin awal tidak mencakup pendaftaran dengan data keluarga. Guru dapat menyesuaikan kegiatan tanpa meminta data yang tidak diperlukan.",
+      "action": "revise"
+    },
+    {
+      "number": 55,
+      "id": 74168,
+      "answer": "belum lengkap, dua unsur lain masih perlu diperiksa",
+      "key": "A",
+      "reason": "Penerima sudah benar belum cukup jika isi dan izin belum diperiksa.",
+      "action": "retain",
+      "bounded_model": "2"
+    },
+    {
+      "number": 56,
+      "id": 74170,
+      "answer": "P dan Q secukupnya, tanpa menyalin rahasia R",
+      "key": "B",
+      "reason": "Waktu serta isi permintaan relevan untuk laporan awal; tidak perlu menyebarkan rahasia asli.",
+      "action": "retain",
+      "bounded_model": "['P', 'Q']"
+    },
+    {
+      "number": 57,
+      "id": 74172,
+      "answer": "ada klaim ancaman, bukan diagnosis perangkat terkonfirmasi",
+      "key": "D",
+      "reason": "Ancaman teks belum menjadi diagnosis perangkat; pemeriksaan melalui pengelola dikenal.",
+      "action": "retain"
+    },
+    {
+      "number": 58,
+      "id": 74174,
+      "answer": "Dampingi Sari menghubungi guru atau pengelola akun untuk pemulihan resmi.",
+      "key": "B",
+      "reason": "Pemulihan harus dilakukan melalui pemilik dan pengelola yang berwenang. Teman dapat membantu mencari pendamping, bukan mengambil alih akses.",
+      "action": "revise"
+    },
+    {
+      "number": 59,
+      "id": 74176,
+      "answer": "tidak; kerapian bahasa berbeda dari kewenangan meminta rahasia",
+      "key": "B",
+      "reason": "Bahasa rapi tidak membuktikan kewenangan, juga tidak membuktikan bahwa pesan pasti palsu.",
+      "action": "retain"
+    },
+    {
+      "number": 60,
+      "id": 74178,
+      "answer": "Tidak; serahkan pemeriksaan kepada pendamping dan jangan membuka tautan mencurigakan.",
+      "key": "A",
+      "reason": "Latihan memakai contoh aman, bukan izin menguji pesan nyata. Pendamping menangani situasi pada perangkat keluarga tanpa membuka tautan sembarangan.",
+      "action": "revise"
+    },
+    {
+      "number": 61,
+      "id": 74180,
+      "answer": "Belum; kebutuhan P tidak sesuai tujuan, dan identitas Q belum terkonfirmasi.",
+      "key": "D",
+      "reason": "P telah dikenali, tetapi alamat tidak diperlukan untuk menghitung buku. Permintaan Q lebih terbatas, tetapi perlu verifikasi penerima dan izin. Satu aspek yang baik belum menyelesaikan pemeriksaan lainnya.",
+      "action": "revise",
+      "bounded_model": "[]"
+    },
+    {
+      "number": 62,
+      "id": 74182,
+      "answer": "3: TN, TS, S",
+      "key": "A",
+      "reason": "Tiga isi yang diizinkan berbeda, TN, TS, dan S; tiga salinan tepat diperlukan.",
+      "action": "retain",
+      "bounded_model": "3"
+    },
+    {
+      "number": 63,
+      "id": 74184,
+      "answer": "hubungi R melalui kontak lama, tanpa mengirim kode kepada P/Q",
+      "key": "B",
+      "reason": "Kontak lama R merupakan jalur konfirmasi mandiri, tanpa memberi kode ke peminta.",
+      "action": "retain"
+    },
+    {
+      "number": 64,
+      "id": 74186,
+      "answer": "B saja",
+      "key": "C",
+      "reason": "A kehilangan izin; C belum menjadi anggota aktif; D belum berizin. B memenuhi kedua syarat pada keadaan terbaru.",
+      "action": "revise",
+      "bounded_model": "['B']"
+    },
+    {
+      "number": 65,
+      "id": 74188,
+      "answer": "A, B, C dalam urutan itu.",
+      "key": "B",
+      "reason": "Salinan dibuat setelah memilih isi, lalu seluruh salinan diperiksa sebelum dibagikan. Model ini menunjukkan bahwa keamanan isi tidak dinilai hanya dari niat baik.",
+      "action": "revise",
+      "bounded_model": "[('A', 'B', 'C', 'D')]"
+    },
+    {
+      "number": 66,
+      "id": 74190,
+      "answer": "Lembar pertama sudah memenuhi batas itu; lembar kedua belum diketahui.",
+      "key": "B",
+      "reason": "Bukti pemeriksaan hanya mendukung bagian yang ditinjau. Lembar kedua belum diketahui, sehingga keseluruhan laporan belum dapat dinyatakan siap.",
+      "action": "revise"
+    },
+    {
+      "number": 67,
+      "id": 74192,
+      "answer": "3: A–B, A–D, B–C",
+      "key": "B",
+      "reason": "AB, AD dan BC menutup waktu, isi dan kontak; tiga pasangan memenuhi.",
+      "action": "retain",
+      "bounded_model": "[('A', 'B'), ('A', 'D'), ('B', 'C')]"
+    },
+    {
+      "number": 68,
+      "id": 74194,
+      "answer": "membantah klaim semua tersebut, tanpa membuktikan semua aspek akun penerima lain",
+      "key": "D",
+      "reason": "Satu penerima tidak mengirim kode dan tugas tetap ada membantah klaim universal kehilangan tugas.",
+      "action": "retain"
+    },
+    {
+      "number": 69,
+      "id": 74196,
+      "answer": "minta pendamping memastikan keluar dari sesi A, baru memakai akses B yang sesuai",
+      "key": "D",
+      "reason": "Dalam model, tutup jendela bukan keluar akun; pendamping memastikan sesi lama berakhir.",
+      "action": "retain"
+    },
+    {
+      "number": 70,
+      "id": 74198,
+      "answer": "R saja",
+      "key": "D",
+      "reason": "P berlebih alamat, Q tidak memuat judul, S masih memuat nama. R tepat memuat dua unsur yang diperlukan tanpa rincian lain.",
+      "action": "revise",
+      "bounded_model": "['R']"
+    },
+    {
+      "number": 71,
+      "id": 74200,
+      "answer": "Tidak; masa berlaku kode tidak memberikan kewenangan kepada pengirim pesan.",
+      "key": "B",
+      "reason": "Kode digunakan hanya dalam proses akses resmi yang sesuai. Masa berlakunya tidak mengubah kewenangan orang yang meminta.",
+      "action": "revise"
+    },
+    {
+      "number": 72,
+      "id": 74202,
+      "answer": "dua salinan satu sumber bukan dua konfirmasi mandiri",
+      "key": "B",
+      "reason": "Dua salinan dari satu kiriman bukan dua sumber independen yang mengonfirmasi identitas.",
+      "action": "retain",
+      "bounded_model": "1"
+    },
+    {
+      "number": 73,
+      "id": 74204,
+      "answer": "P dan R",
+      "key": "A",
+      "reason": "P serta R sesuai tujuan dan batas izin. Q berisi data kontak yang tidak diperlukan, S memuat rahasia akses.",
+      "action": "revise",
+      "bounded_model": "[('P', 'R')]"
+    },
+    {
+      "number": 74,
+      "id": 74206,
+      "answer": "sambungan terenkripsi belum membuktikan pengelola terverifikasi",
+      "key": "C",
+      "reason": "Enkripsi sambungan bukan verifikasi kewenangan pengelola; status V masih belum diketahui.",
+      "action": "retain"
+    },
+    {
+      "number": 75,
+      "id": 74208,
+      "answer": "4",
+      "key": "C",
+      "reason": "A-B-C wajib berurutan. D dapat ditempatkan sebelum A, antara A-B, antara B-C, atau setelah C. Empat urutan sah, dan semua selesai sebelum pembagian.",
+      "action": "revise",
+      "bounded_model": "4"
+    },
+    {
+      "number": 76,
+      "id": 74210,
+      "answer": "dua laporan sudah ada; ketiadaan laporan dua lainnya belum membuktikan mereka aman atau setuju",
+      "key": "A",
+      "reason": "Empat menerima, dua melapor; ketiadaan laporan tidak menentukan keamanan dua lainnya.",
+      "action": "retain"
+    },
+    {
+      "number": 77,
+      "id": 74212,
+      "answer": "P sudah diterima; Q perlu pemeriksaan penerima; R belum dikirim.",
+      "key": "C",
+      "reason": "Status draf, terkirim, diterima, dan terkonfirmasi berbeda. Masing-masing harus dibaca sesuai catatan yang tersedia.",
+      "action": "revise"
+    },
+    {
+      "number": 78,
+      "id": 74214,
+      "answer": "4",
+      "key": "A",
+      "reason": "P membutuhkan satu, Q dua, R satu. Total empat, karena tiap draf harus memenuhi kedua syarat sendiri.",
+      "action": "revise",
+      "bounded_model": "4"
+    },
+    {
+      "number": 79,
+      "id": 74216,
+      "answer": "K, sambil memeriksa kebutuhan data; I/J tidak cukup sendiri",
+      "key": "B",
+      "reason": "Konfirmasi kontak yang sudah dikenal lebih relevan, tetap periksa kebutuhan dan izin.",
+      "action": "retain"
+    },
+    {
+      "number": 80,
+      "id": 74218,
+      "answer": "hak pengirim menerima seluruh data keluarga",
+      "key": "D",
+      "reason": "Fakta kelas yang benar tidak membuktikan hak memperoleh data keluarga.",
+      "action": "retain"
+    },
+    {
+      "number": 81,
+      "id": 74220,
+      "answer": "3",
+      "key": "C",
+      "reason": "A berlebih alamat, B kurang sumber, C kurang hasil. D sudah tepat. Tiga draf memerlukan koreksi.",
+      "action": "revise",
+      "bounded_model": "3"
+    },
+    {
+      "number": 82,
+      "id": 74222,
+      "answer": "menit 6",
+      "key": "A",
+      "reason": "Izin2, persiapan3, konfirmasi4 serentak, kirim1; waktu minimum enam.",
+      "action": "retain",
+      "bounded_model": "6"
+    },
+    {
+      "number": 83,
+      "id": 74224,
+      "answer": "pihak yang sama mengesahkan klaimnya sendiri, belum bukti independen",
+      "key": "A",
+      "reason": "Balasan akun sama belum konfirmasi mandiri; periksa lewat saluran resmi yang terpisah.",
+      "action": "retain"
+    },
+    {
+      "number": 84,
+      "id": 74226,
+      "answer": "jelaskan jenis data, waktu dan tindakan kepada pendamping secara sesuai tanpa mengulang rahasia di ruang umum",
+      "key": "B",
+      "reason": "Jenis data dan waktu dapat dilaporkan kepada pendamping tanpa membuka nilai rahasia di ruang umum.",
+      "action": "retain"
+    },
+    {
+      "number": 85,
+      "id": 74228,
+      "answer": "Tidak. Perlu konfirmasi pengelola karena keberadaan tautan berbeda dari izin saat ini.",
+      "key": "B",
+      "reason": "Keanggotaan merupakan syarat izin dalam rancangan tersebut. Tautan yang masih terlihat tidak membuktikan bahwa syarat izin saat ini terpenuhi. Jangan menggunakan akses sebelum dikonfirmasi.",
+      "action": "revise"
+    },
+    {
+      "number": 86,
+      "id": 74230,
+      "answer": "libatkan C dan B sesuai kewenangan, bukan meminta teman menebak akses",
+      "key": "C",
+      "reason": "Pemilik akun dewasa dan pengelola perangkat memiliki peran yang relevan, bukan semua pihak.",
+      "action": "retain"
+    },
+    {
+      "number": 87,
+      "id": 74232,
+      "answer": "belum cukup memastikan seluruh berkas sesuai batas",
+      "key": "D",
+      "reason": "Pemeriksaan halaman depan tidak menjamin halaman belakang yang ikut dibagi bersih.",
+      "action": "retain"
+    },
+    {
+      "number": 88,
+      "id": 74234,
+      "answer": "Q",
+      "key": "A",
+      "reason": "Q rapi tetapi tidak resmi adalah pembantah langsung klaim semua pesan rapi resmi.",
+      "action": "retain",
+      "bounded_model": "['Q']"
+    },
+    {
+      "number": 89,
+      "id": 74236,
+      "answer": "Masing-masing gunakan akses yang diizinkan dan minta guru mengatur berbagi bahan yang diperlukan.",
+      "key": "D",
+      "reason": "Kedua izin mempunyai batas masing-masing. Guru dapat mengatur berbagi bahan yang memang diperlukan tanpa membuka akses atau rahasia pribadi.",
+      "action": "revise"
+    },
+    {
+      "number": 90,
+      "id": 74238,
+      "answer": "paket belum memenuhi; periksa izin foto bernama dan keluarkan data alamat, jangan anggap izin kelas berlaku publik",
+      "key": "A",
+      "reason": "Izin berbagi kelas berbeda dari publik; periksa izin foto bernama dan keluarkan alamat.",
+      "action": "retain"
+    },
+    {
+      "number": 91,
+      "id": 74240,
+      "answer": "A, B, C",
+      "key": "A",
+      "reason": "Berhenti memberi data, cari pendamping, konfirmasi independen; jangan memperluas tautan.",
+      "action": "retain"
+    },
+    {
+      "number": 92,
+      "id": 74242,
+      "answer": "klaim universal sudah terbantah oleh akun yang tetap ada; keadaan akun kedua masih belum diketahui",
+      "key": "A",
+      "reason": "Satu akun tetap ada membantah klaim universal kehilangan; keadaan akun kedua belum diketahui.",
+      "action": "retain"
+    },
+    {
+      "number": 93,
+      "id": 74244,
+      "answer": "3",
+      "key": "C",
+      "reason": "Ada tiga himpunan isi berbeda: tugas+sumber, tugas saja, sumber saja. Kelas dan kelompok belajar dapat memakai isi yang sama karena izin identik.",
+      "action": "revise",
+      "bounded_model": "3"
+    },
+    {
+      "number": 94,
+      "id": 74246,
+      "answer": "Pelaporan dan konfirmasi pemulihan adalah dua tahap berbeda; tunggu hasil pemeriksaan resmi.",
+      "key": "B",
+      "reason": "Laporan memberikan informasi, sedangkan penilaian dan pemulihan memerlukan pemeriksaan. Status selesai hanya dicatat untuk hal yang telah dikonfirmasi.",
+      "action": "revise"
+    },
+    {
+      "number": 95,
+      "id": 74248,
+      "answer": "A/B satu jalur sumber pesan, C jalur konfirmasi berbeda",
+      "key": "B",
+      "reason": "A dan B melihat satu jalur pesan; C memperoleh konfirmasi terpisah, jumlah pembaca bukan jumlah sumber.",
+      "action": "retain",
+      "bounded_model": "2"
+    },
+    {
+      "number": 96,
+      "id": 74250,
+      "answer": "4",
+      "key": "B",
+      "reason": "P satu, Q dua, R satu, S nol. Total empat perbaikan. Setiap laporan harus memenuhi ketiga syarat sendiri.",
+      "action": "revise",
+      "bounded_model": "4"
+    },
+    {
+      "number": 97,
+      "id": 74252,
+      "answer": "siapkan bukti tugas yang memang diperlukan bersama pendamping dan tinjau seluruh bagian yang ikut terkirim",
+      "key": "C",
+      "reason": "Bukti tugas perlu meninjau semua bagian foto yang ikut terkirim, bukan judul saja.",
+      "action": "retain"
+    },
+    {
+      "number": 98,
+      "id": 74254,
+      "answer": "izin serta kebutuhan datanya; kebalikan aturan tidak menyatakan semua yang dikonfirmasi otomatis boleh menerima",
+      "key": "B",
+      "reason": "Penerima terkonfirmasi belum otomatis boleh menerima; periksa izin dan kebutuhan.",
+      "action": "retain"
+    },
+    {
+      "number": 99,
+      "id": 74256,
+      "answer": "2: B dan D",
+      "key": "D",
+      "reason": "Satu petugas hanya mencakup dua halaman. B dan D bersama mencakup 1,2,3,4. Pasangan B-C kehilangan halaman 1; C-D kehilangan halaman 2. Dua sudah cukup.",
+      "action": "revise",
+      "bounded_model": "[('B', 'D')]"
+    },
+    {
+      "number": 100,
+      "id": 74258,
+      "answer": "Akun telah dipulihkan; pesan di grup masih perlu ditangani oleh pendamping/pengelola tanpa diteruskan.",
+      "key": "D",
+      "reason": "Pemulihan satu akun dan penanganan pesan yang beredar berbeda. Capaian yang dikonfirmasi dicatat, sementara risiko yang tersisa ditangani melalui pihak yang berwenang.",
+      "action": "revise"
+    }
+  ]
+}

@@ -1,1115 +1,1139 @@
-## 1. Mudah
+# Keamanan dan kata sandi — revisi bahasa 4 Desember 2026
+
+Materi melatih menjaga kerahasiaan akun, menghormati privasi, membedakan bahan umum dan rahasia, memeriksa sumber, serta mencari bantuan orang dewasa tepercaya. Tidak ada contoh kata sandi nyata, latihan menebak, atau pengoperasian akses akun.
+
+## 1. Mudah — ID 52842
 
 Apa fungsi utama kata sandi pada akun belajar?
 
-A. mengubah semua gambar menjadi merah
-B. menambah ukuran layar
-C. membantu membatasi akses agar tidak sembarang orang masuk
-D. membuat semua jawaban tugas benar
+- **A.** mengubah semua gambar menjadi merah
+- **B.** menambah ukuran layar
+- **C.** membantu membatasi akses agar tidak sembarang orang masuk
+- **D.** membuat semua jawaban tugas benar
 
 **Kunci: C.** Kata sandi membantu memeriksa akses ke akun. Ia bukan alat mengubah layar atau jaminan jawaban benar.
 
-## 2. Mudah
+## 2. Mudah — ID 52844
 
-Riko melihat temannya sedang memasukkan kata sandi. Sikap yang menghormati rahasia temannya ialah ...
+Riko sedang belajar bersama teman yang memakai akun miliknya sendiri. Temannya ingin merahasiakan kata sandi. Apa tindakan Riko?
 
-A. menyebut huruf yang terlihat kepada kelas
-B. mengalihkan pandangan tanpa mencatatnya
-C. memotret layar untuk disimpan
-D. mengintip agar bisa membantu menebak
+- **A.** Tanyakan apakah semua teman harus memiliki akun sama.
+- **B.** Beri ruang dan hormati rahasia temannya.
+- **C.** Anggap rahasia temannya menjadi milik kelompok.
+- **D.** Nilai persahabatan dari kesediaan berbagi rahasia.
 
-**Kunci: B.** Tidak mengintip atau merekam membantu menjaga rahasia orang lain. Berteman tidak berarti berhak mengetahui kata sandinya.
+**Kunci: B.** Setiap orang berhak menjaga rahasia akunnya. Teman dapat belajar bersama tanpa mengetahui kata sandi satu sama lain.
 
-## 3. Mudah
+## 3. Mudah — ID 52846
 
-Pesan dari orang tak dikenal meminta sandi untuk memberikan hadiah. Apa yang sebaiknya dilakukan?
+Pesan yang tidak dikenal menawarkan hadiah dan meminta informasi rahasia akun. Apa respons yang tepat?
 
-A. minta teman mengirim sandinya juga
-B. tulis sandi pada balasan umum
-C. kirim sandi dahulu agar hadiah tidak habis
-D. jangan kirim sandi; tunjukkan pesan kepada pendamping tepercaya
+- **A.** Hadiah membuat pesan pasti berasal dari sumber resmi.
+- **B.** Kecepatan balasan lebih penting dari keamanan.
+- **C.** Nama pengirim saja sudah cukup membuktikan pesan aman.
+- **D.** Jangan berikan rahasia; tunjukkan pesan kepada pendamping tepercaya.
 
-**Kunci: D.** Hadiah bukan alasan memberikan sandi. Pendamping membantu memeriksa pesan tanpa membalas dengan informasi rahasia.
+**Kunci: D.** Tawaran hadiah tidak membuktikan identitas atau keamanan. Guru atau orang tua dapat mendampingi anak tanpa membagikan rahasia.
 
-## 4. Mudah
+## 4. Mudah — ID 52848
 
-Setelah selesai memakai akun pada komputer kelas, tindakan yang perlu dilakukan ialah ...
+Setelah menyelesaikan tugas pada perangkat kelas, Dini akan menyerahkannya kepada pengguna berikutnya. Apa kebiasaan yang baik?
 
-A. meninggalkan akun terbuka untuk siapa saja
-B. menyimpan tugas lalu keluar akun sesuai arahan guru
-C. mengirim sandi ke kelompok teman
-D. menempelkan sandi di dekat layar
+- **A.** Pilih warna layar yang disukai pengguna berikutnya saja.
+- **B.** Pastikan tugas tersimpan dan ikuti petunjuk guru untuk mengakhiri penggunaan akun.
+- **C.** Anggap setiap pengguna pasti memiliki akun yang sama.
+- **D.** Tinggalkan kegiatan tanpa mengikuti ketentuan guru.
 
-**Kunci: B.** Simpan pekerjaan dan akhiri akses akun sesuai arahan. Dengan begitu tugas tidak hilang dan pengguna berikutnya tidak langsung memakai akun yang sama.
+**Kunci: B.** Guru mengatur penggunaan perangkat dan akun. Selesaikan pekerjaan sesuai arahan untuk menjaga hasil dan privasi.
 
-## 5. Mudah
+## 5. Mudah — ID 52850
 
-Nana lupa kata sandi akun belajar yang dikelola bersama orang tuanya. Langkah yang tepat ialah ...
+Nana tidak dapat masuk ke akun belajar yang dikelola orang tuanya. Siapa yang paling tepat membantunya?
 
-A. mencoba memasuki semua akun yang muncul
-B. mengirim alamat rumah kepada akun penolong tak dikenal
-C. menebak sandi akun teman
-D. minta bantuan orang tua melalui pemulihan resmi
+- **A.** Pengirim pesan yang belum dikenal.
+- **B.** Teman yang tidak mengetahui aturan akun.
+- **C.** Orang yang menjanjikan bantuan tanpa sumber jelas.
+- **D.** Orang tua dan pengelola akun resmi.
 
-**Kunci: D.** Pendamping yang mengelola akun dapat membantu lewat cara pemulihan resmi. Jangan berpindah ke akun orang lain atau mempercayai penolong tak dikenal.
+**Kunci: D.** Masalah akun perlu ditangani oleh pendamping tepercaya dan pengelola yang berwenang. Jangan mencoba akun orang lain.
 
-## 6. Mudah
+## 6. Mudah — ID 52852
 
-Mengapa tanggal lahir tidak cocok dijadikan satu-satunya dasar kata sandi?
+Guru menjelaskan kata sandi perlu kuat dan dijaga kerahasiaannya. Apa yang tepat jika anak membutuhkan kata sandi baru?
 
-A. Tanggal lahir selalu berubah setiap jam
-B. Semua angka tidak bisa dipakai pada perangkat
-C. Informasi itu mungkin sudah diketahui orang lain
-D. Kata sandi harus sama dengan tanggal hari ini
+- **A.** Semua akun belajar harus memakai satu kata yang diketahui kelas.
+- **B.** Pilih kata dari judul tugas karena judul menentukan keamanan.
+- **C.** Minta bantuan orang tua atau pengelola resmi untuk memilih dan mengelolanya dengan aman.
+- **D.** Nama akun dan kata sandi harus selalu sama.
 
-**Kunci: C.** Informasi pribadi yang mudah diketahui dapat memudahkan tebakan. Guru atau orang tua membantu membuat dan mengelola sandi yang lebih sulit ditebak.
+**Kunci: C.** Anak tidak perlu membuat atau menampilkan contoh sandi di depan kelas. Pendamping membantu mengelola akses secara aman.
 
-## 7. Mudah
+## 7. Mudah — ID 52854
 
-Guru menunjukkan dua kertas: daftar warna poster dan catatan sandi akun. Kertas yang tidak boleh ditempel pada papan umum ialah ...
+Guru menyiapkan kartu “Daftar warna”, “Judul cerita”, “Rahasia akun”, dan “Bentuk segitiga”. Kartu yang hanya membahas informasi rahasia ialah ...
 
-A. daftar alat gambar tanpa data pribadi
-B. catatan sandi akun
-C. daftar warna poster
-D. kertas kosong
+- **A.** Daftar warna
+- **B.** Rahasia akun
+- **C.** Judul cerita
+- **D.** Bentuk segitiga
 
-**Kunci: B.** Sandi yang ditempel di tempat umum dapat dibaca siapa saja. Daftar alat atau warna tanpa informasi pribadi mempunyai fungsi berbeda.
+**Kunci: B.** Informasi akses akun bersifat rahasia. Daftar warna, judul yang disetujui, dan bentuk geometris adalah bahan belajar umum.
 
-## 8. Mudah
+## 8. Mudah — ID 52856
 
-Saat ada hal di layar yang membuatmu takut atau bingung, kamu sebaiknya ...
+Saat melihat pesan yang membuatmu takut atau bingung, sikap mana paling membantu?
 
-A. berhenti dan meminta bantuan orang dewasa tepercaya
-B. mengikuti semua perintah agar cepat selesai
-C. menyimpan masalah sendirian karena takut dimarahi
-D. memberikan sandi kepada siapa saja yang menjanjikan bantuan
+- **A.** Berhenti sejenak dan minta bantuan orang dewasa tepercaya.
+- **B.** Selesaikan sendiri agar dianggap berani.
+- **C.** Anggap setiap pesan harus segera dijawab.
+- **D.** Nilai keamanan hanya dari tampilan pesan.
 
-**Kunci: A.** Anak berhak mendapatkan bantuan. Berhenti sejenak dan menghubungi pendamping membantu memeriksa masalah tanpa terburu-buru mengikuti perintah.
+**Kunci: A.** Anak berhak mendapatkan bantuan tanpa merasa bersalah. Pendamping membantu menilai keadaan dengan tenang.
 
-## 9. Mudah
+## 9. Mudah — ID 52858
 
-Kakak menutup jendela gambar, tetapi akun masih terbuka. Menutup jendela itu ...
+Tampilan sebuah perangkat kelas sudah dirapikan. Apakah itu membuktikan semua aturan penggunaan akun telah dipenuhi?
 
-A. membuat komputer tidak dapat digunakan lagi
-B. pasti mengubah sandi akun
-C. belum membuktikan akun sudah keluar
-D. pasti menghapus semua tugas
+- **A.** Ya; layar rapi berarti semua aturan dipenuhi.
+- **B.** Ya; warna layar dapat membuktikan keamanan.
+- **C.** Belum; ikuti pemeriksaan dan arahan guru.
+- **D.** Belum; perangkat rapi selalu tidak aman.
 
-**Kunci: C.** Menutup jendela dan keluar akun merupakan tindakan berbeda. Periksa status akun sesuai petunjuk guru atau orang tua.
+**Kunci: C.** Tampilan rapi tidak menjadi bukti lengkap keamanan. Guru membantu memastikan prosedur penggunaan yang sesuai.
 
-## 10. Mudah
+## 10. Mudah — ID 52860
 
 
 
-![Ilustrasi soal](gambar/07-tiga-layar.png)
+![Ilustrasi nasihat keamanan](gambar/revisi-digital2-aman-010.png)
 
- Dalam latihan ini, layar A bertuliskan “akun masih masuk”, B “layar terkunci”, C “sudah keluar akun”. Layar yang menyatakan akun sudah keluar ialah ...
+ Tiga kartu saran digunakan ketika anak mengalami masalah akun belajar. Mana saran yang membantu tanpa membagikan rahasia?
 
-A. semuanya
-B. C
-C. A
-D. B
+- **A.** A
+- **B.** C
+- **C.** B
+- **D.** Ketiganya
 
-**Kunci: B.** Keterangan pada C secara jelas menyatakan sudah keluar akun. Layar terkunci membantu membatasi pemakaian perangkat, tetapi berbeda dari mengakhiri sesi akun.
+**Kunci: B.** C menyarankan meminta pendamping tepercaya. A hanya mengandalkan tawaran tanpa kejelasan; B tidak mencari bantuan.
 
-## 11. Mudah
+## 11. Mudah — ID 52862
 
-Teman ingin meminjam akunmu karena malas membuka akun yang disediakan guru. Jawaban yang tepat ialah ...
+Teman ingin memakai akun belajar pribadi milikmu. Kalimat yang baik adalah ...
 
-A. Ini sandiku, gunakan kapan saja.
-B. Aku tulis sandinya di meja agar semua mudah masuk.
-C. Aku tidak membagikan sandi. Kita minta bantuan guru untuk akses yang sesuai.
-D. Kamu boleh masuk asalkan tidak bilang siapa-siapa.
+- **A.** Aku tidak tahu apakah setiap murid memiliki akun berbeda.
+- **B.** Aku berharap kita mempunyai judul tugas sama.
+- **C.** Aku menjaga kata sandiku. Mari minta guru menyiapkan akses untukmu.
+- **D.** Kita perlu mencari tahu warna tampilan yang disukai.
 
-**Kunci: C.** Guru dapat membantu akses yang sesuai tanpa membagikan rahasia akun pribadi. Permintaan teman tidak membuat berbagi sandi menjadi perlu.
+**Kunci: C.** Menjaga rahasia tidak berarti menolak berteman. Guru dapat membantu menyiapkan akses sesuai aturan tanpa berbagi kata sandi.
 
-## 12. Mudah
+## 12. Mudah — ID 52864
 
-Kode verifikasi datang saat orang tua mendampingi proses masuk resmi. Orang tak dikenal lalu meminta kode itu lewat pesan. Kamu perlu ...
+Apa yang perlu dilakukan ketika pesan meminta informasi rahasia untuk masuk akun?
 
-A. membacakan kode kepada semua teman
-B. tidak mengirimnya dan segera memberi tahu pendamping
-C. membalas cepat dengan kode lengkap
-D. memasang kode pada poster kelas
+- **A.** Pesan bercetak rapi pasti berasal dari sekolah.
+- **B.** Jangan bagikan informasi tersebut; minta pendamping membantu melalui cara resmi.
+- **C.** Informasi rahasia boleh dianggap sebagai jawaban tugas biasa.
+- **D.** Setiap pesan yang memakai nama sekolah otomatis benar.
 
-**Kunci: B.** Kode verifikasi dapat memberi akses seperti rahasia masuk. Gunakan hanya pada proses resmi dengan pendamping, bukan membalas permintaan orang tak dikenal.
+**Kunci: B.** Informasi untuk masuk akun perlu dijaga. Periksa melalui pendamping dan pengelola resmi, bukan melalui permintaan yang belum jelas.
 
-## 13. Mudah
+## 13. Mudah — ID 52866
 
-Mengapa kata sandi tidak perlu ditulis pada halaman depan tugas yang akan dipajang?
+Mengapa lembar tugas yang dipajang tidak perlu mencantumkan kata sandi akun?
 
-A. Penonton tugas tidak memerlukan rahasia untuk melihat hasil karya
-B. Semua huruf sandi akan hilang saat dicetak
-C. Tugas hanya boleh dilihat jika sandinya diumumkan
-D. Kata sandi membuat judul menjadi lebih cantik
+- **A.** Penonton hanya memerlukan hasil karya, bukan rahasia masuk akun.
+- **B.** Semua judul tugas harus memuat rahasia.
+- **C.** Kata sandi dapat menggantikan isi jawaban.
+- **D.** Judul tanpa kata sandi tidak dapat dibaca.
 
-**Kunci: A.** Hasil karya dapat dipajang tanpa membuka rahasia akses. Jangan menyertakan sandi di tempat yang akan dilihat penonton.
+**Kunci: A.** Tugas dapat dipahami dari jawaban dan judul. Rahasia akses tidak diperlukan untuk menilai karya.
 
-## 14. Mudah
+## 14. Mudah — ID 52868
 
-Guru mengunci layar saat meninggalkan meja sebentar. Apa manfaatnya?
+Guru menerapkan aturan menjaga perangkat antara dua kegiatan belajar. Apa tujuan aturan itu?
 
-A. membantu mencegah pemakaian perangkat tanpa izin saat ditinggal
-B. membuat sandi boleh diumumkan
-C. menjadikan semua akun otomatis keluar di semua perangkat
-D. menjamin semua berkas hilang
+- **A.** Membantu melindungi perangkat dan karya dari penggunaan tanpa izin.
+- **B.** Agar setiap pengguna mengetahui semua rahasia akun.
+- **C.** Agar karya otomatis mendapat nilai tinggi.
+- **D.** Agar setiap perangkat memiliki warna layar sama.
 
-**Kunci: A.** Kunci layar membatasi akses perangkat yang ditinggal. Ia tidak dengan sendirinya menghapus berkas atau keluar dari semua akun di tempat lain.
+**Kunci: A.** Aturan perangkat membantu menjaga akses dan privasi. Ikuti petunjuk guru, tanpa menganggap satu kebiasaan menjamin semua keamanan.
 
-## 15. Mudah
+## 15. Mudah — ID 52870
 
-Sandi contoh dalam buku latihan sudah dapat dibaca semua murid. Apa yang tepat tentang contoh itu?
+Seorang guru memakai kartu gambar biasa saat membahas rahasia akun. Mengapa murid tidak perlu menuliskan kata sandi sungguhan?
 
-A. Jangan menyalinnya menjadi sandi nyata karena sudah diketahui pembaca
-B. Semua contoh pasti aman selamanya
-C. Contoh itu pasti rahasia karena dicetak di buku
-D. Sandi yang sudah diketahui menjadi lebih rahasia jika diberi judul
+- **A.** Prinsip keamanan dapat dipelajari tanpa mengungkap rahasia nyata.
+- **B.** Latihan hanya dapat dinilai jika rahasia akun dicantumkan.
+- **C.** Semua gambar biasa harus menjadi kata sandi.
+- **D.** Rahasia menjadi aman jika dicetak di lembar latihan.
 
-**Kunci: A.** Contoh untuk belajar memang terbuka. Sandi nyata perlu dibuat serta dikelola dengan pendamping dan tidak menyalin contoh yang sudah tersebar.
+**Kunci: A.** Kartu contoh cukup untuk membahas mana informasi umum dan rahasia. Rahasia nyata dijaga dengan bantuan pendamping.
 
-## 16. Mudah
+## 16. Mudah — ID 52872
 
-Luki melihat sandi temannya tertulis pada kertas yang jatuh. Tindakan yang membantu ialah ...
+Luki menemukan catatan milik temannya yang bertanda rahasia. Apa yang sebaiknya dilakukan?
 
-A. mencoba sandi itu pada akun teman
-B. memotretnya lalu mengunggahnya
-C. mengembalikannya dengan tenang kepada pemilik atau guru tanpa menyebarkan
-D. membacakan isinya agar pemilik mendengar
+- **A.** Anggap semua catatan yang ditemukan menjadi bahan belajar bersama.
+- **B.** Tentukan sendiri bahwa catatan rahasia sudah tidak diperlukan.
+- **C.** Jaga privasi dan serahkan kepada guru atau pemiliknya tanpa menyebarkan.
+- **D.** Pilih catatan berdasarkan warna yang menarik.
 
-**Kunci: C.** Rahasia yang ditemukan tidak memberi izin memakainya. Bantu mengembalikan tanpa memperluas orang yang mengetahui isinya.
+**Kunci: C.** Menemukan catatan bukan izin menggunakan atau menyebarkan isinya. Guru dapat membantu mengembalikannya dengan aman.
 
-## 17. Mudah
+## 17. Mudah — ID 52874
 
-Mana yang termasuk informasi rahasia untuk masuk akun?
+Manakah hal yang berkaitan dengan rahasia masuk akun?
 
-A. kata sandi
-B. jumlah sisi segitiga
-C. warna langit pada gambar
-D. judul lagu yang diumumkan guru
+- **A.** Kata sandi
+- **B.** Nama warna yang diumumkan guru
+- **C.** Jumlah sisi segitiga
+- **D.** Judul buku yang dipajang
 
-**Kunci: A.** Sandi digunakan untuk akses dan perlu dijaga. Fakta umum atau judul yang diumumkan bukan rahasia akses.
+**Kunci: A.** Kata sandi membantu menjaga akses akun dan tidak untuk diumumkan. Tiga pilihan lain merupakan bahan belajar umum pada contoh.
 
-## 18. Mudah
+## 18. Mudah — ID 52876
 
-Mengapa jangan memberi tahu sandi hanya karena pesan memasang foto guru?
+Pesan yang menggunakan nama guru meminta rahasia akun. Mengapa nama pada pesan belum cukup untuk mempercayainya?
 
-A. Foto selalu mengunci akun
-B. Semua foto guru pasti tidak benar
-C. Nama guru tidak pernah boleh tertulis di pesan
-D. Foto dan nama pengirim dapat ditiru
+- **A.** Setiap nama guru adalah jaminan pesan resmi.
+- **B.** Isi pesan pasti benar jika judulnya panjang.
+- **C.** Pesan dari sekolah tidak perlu diperiksa sama sekali.
+- **D.** Nama yang tertulis belum membuktikan siapa pengirim sebenarnya.
 
-**Kunci: D.** Identitas pada pesan belum membuktikan pengirim sebenarnya. Periksa lewat guru yang dikenal atau pendamping menggunakan saluran yang sudah dipercaya.
+**Kunci: D.** Keterangan pengirim belum menjadi jaminan identitas. Tanyakan kepada guru yang dikenal atau orang tua melalui cara yang tepercaya.
 
-## 19. Mudah
+## 19. Mudah — ID 52878
 
-Saat memakai perangkat bersama, pemeriksaan yang membantu sebelum mulai bekerja ialah ...
+Sebelum belajar menggunakan perangkat bersama, apa yang perlu dipastikan?
 
-A. mengganti semua sandi tanpa meminta arahan
-B. menebak akun teman agar tugas lebih cepat
-C. memastikan akun yang digunakan memang sesuai izin guru
-D. memakai akun siapa pun yang masih terbuka
+- **A.** Semua murid menggunakan perangkat untuk tujuan pribadi masing-masing.
+- **B.** Ukuran perangkat menentukan izin.
+- **C.** Guru telah mengizinkan penggunaan untuk kegiatan yang sesuai.
+- **D.** Judul tugas menggantikan arahan guru.
 
-**Kunci: C.** Perangkat bersama tetap mempunyai aturan akses. Guru membantu memastikan akun yang sesuai untuk kegiatan dan pengguna.
+**Kunci: C.** Perangkat bersama tetap mempunyai ketentuan penggunaan. Guru dapat menyiapkan kegiatan tanpa murid menggunakan akun orang lain.
 
-## 20. Mudah
+## 20. Mudah — ID 52880
 
-Sandi yang sulit ditebak tetap perlu dijaga karena ...
+Sebuah kata sandi sudah dikelola oleh pendamping. Mengapa tetap tidak boleh diumumkan pada papan kelas?
 
-A. orang yang diberi sandi dapat masuk tanpa perlu menebaknya
-B. sandi sulit pasti melarang semua bantuan guru
-C. sandi sulit membuat semua pesan pasti benar
-D. sandi sulit menghapus informasi pribadi di semua foto
+- **A.** Rahasia akun harus tetap dijaga meskipun telah dipilih dengan baik.
+- **B.** Jika sandi dibuat bersama pendamping, semua orang boleh mengetahuinya.
+- **C.** Papan kelas menjamin setiap tulisan menjadi rahasia.
+- **D.** Kata sandi dapat menggantikan nama tugas.
 
-**Kunci: A.** Kekuatan terhadap tebakan tidak membantu jika rahasianya diberikan kepada orang lain. Kebiasaan menjaga sandi dan memeriksa pesan tetap diperlukan.
+**Kunci: A.** Memilih dan mengelola kata sandi dengan baik harus disertai kebiasaan menjaganya. Tugas umum tidak perlu mencantumkan rahasia.
 
-## 21. Mudah
+## 21. Mudah — ID 52882
 
-Layar menyatakan “sandi salah”. Apa yang sebaiknya dilakukan anak?
+Ketika akun belajar tidak dapat digunakan, apa tindakan anak yang aman?
 
-A. memberi sandi kepada penonton agar ditebak bersama
-B. mencoba sandi milik semua teman
-C. minta pendamping memeriksa proses masuk resmi dengan tenang
-D. mengumumkan data pribadi supaya ada yang menolong
+- **A.** Anggap semua tugas pasti hilang selamanya.
+- **B.** Tentukan sendiri penyebabnya tanpa bantuan.
+- **C.** Beritahu pendamping dan minta bantuan resmi dengan tenang.
+- **D.** Pilih akun berdasarkan nama yang menarik.
 
-**Kunci: C.** Pendamping dapat membantu memeriksa akun dan cara masuk. Pesan salah tidak menjadi alasan mencoba akun orang lain atau mengumumkan rahasia.
+**Kunci: C.** Masalah akses dapat memiliki berbagai penyebab. Pendamping dan pengelola resmi membantu memeriksa tanpa mencoba akun lain.
 
-## 22. Mudah
+## 22. Mudah — ID 52884
 
-Ibu mengelola akses belajar anak pada perangkat rumah. Saat anak membutuhkan bantuan, cara yang sesuai ialah ...
+Ibu mendampingi penggunaan akun belajar Rani. Jika Rani perlu bantuan, cara yang tepat ialah ...
 
-A. meminta orang asing masuk ke akun ibu
-B. meneruskan sandi ibu ke teman
-C. meminta ibu mendampingi proses resmi tanpa menyiarkan rahasia
-D. menyiarkan sandi agar ibu dapat melihat dari mana saja
+- **A.** Tentukan bantuan berdasarkan jumlah pengikut orang yang menawarkan saran.
+- **B.** Anggap bantuan harus dilakukan tanpa memberi tahu ibu.
+- **C.** Minta ibu mendampingi dan jaga informasi akun tetap rahasia.
+- **D.** Gunakan informasi akun sebagai bagian jawaban tugas.
 
-**Kunci: C.** Pendampingan dapat dilakukan langsung melalui cara resmi. Tidak perlu menyebarkan sandi ibu atau memberi akses kepada orang yang tak dikenal.
+**Kunci: C.** Pendamping tepercaya dapat membantu melalui cara resmi. Tidak perlu membagikan informasi akses kepada orang lain.
 
-## 23. Mudah
+## 23. Mudah — ID 52886
 
-Foto meja akan dibagikan kepada guru, tetapi catatan sandi ikut terlihat. Apa yang perlu dilakukan lebih dulu?
+Guru mengingatkan satu calon gambar tugas memuat informasi rahasia. Ada gambar alternatif yang bersih dari data pribadi dan sesuai tugas. Pilihan yang tepat ialah ...
 
-A. menambahkan sandi pada judul foto
-B. mengeluarkan catatan dari foto dan memeriksa ulang hasilnya
-C. memperbesar tulisan sandi
-D. mengganti warna meja tanpa menghilangkan sandi
+- **A.** Pilih gambar pertama karena ukurannya lebih besar.
+- **B.** Gunakan alternatif yang disetujui; jangan bagikan gambar yang memuat rahasia.
+- **C.** Anggap semua gambar memiliki isi yang sama.
+- **D.** Pilih gambar yang memiliki paling banyak tulisan.
 
-**Kunci: B.** Sandi dapat bocor melalui latar foto. Pilih atau perbaiki foto agar catatan rahasia tidak ikut dikirim.
+**Kunci: B.** Rahasia tidak diperlukan untuk tugas. Pilih bahan yang sesuai bersama pendamping.
 
-## 24. Mudah
+## 24. Mudah — ID 52888
 
 
 
-![Ilustrasi soal](gambar/07-kartu-main.png)
+![Ilustrasi nasihat keamanan](gambar/revisi-digital2-aman-024.png)
 
- Dua kartu mainan berisi gambar: P “bintang–bulan”, Q “bulan–bintang”. Mengapa keduanya berbeda?
+ Perhatikan jenis informasi pada kartu P dan Q. Kartu mana bukan bahan untuk papan umum?
 
-A. Q tidak memuat bintang
-B. Urutan gambar berbeda
-C. P tidak memuat bulan
-D. Jumlah gambar P lebih banyak
+- **A.** P
+- **B.** Q
+- **C.** P dan Q
+- **D.** Tidak satu pun
 
-**Kunci: B.** Kedua kartu sama-sama memuat dua gambar yang sama jenisnya, tetapi susunannya terbalik. Ini permainan urutan, bukan contoh sandi aman.
+**Kunci: B.** Judul yang disetujui dapat dipajang. Informasi rahasia akun tetap dijaga.
 
-## 25. Mudah
+## 25. Mudah — ID 52890
 
-Sebelum perangkat diberikan kepada pengguna berikutnya, pekerjaan yang masih ingin disimpan perlu ...
+Sebelum perangkat kelas diserahkan pada pengguna lain, apa yang perlu dilakukan terhadap karya yang ingin dipertahankan?
 
-A. dihapus agar akun menjadi aman
-B. disimpan pada tempat yang diarahkan guru
-C. diumumkan bersama rahasia akun
-D. dijadikan sandi untuk semua teman
+- **A.** Anggap karya selalu tersimpan tanpa pemeriksaan.
+- **B.** Pastikan karya tersimpan sesuai petunjuk guru.
+- **C.** Tentukan isi karya dari nama perangkat.
+- **D.** Ganti judul karya agar dianggap selesai.
 
-**Kunci: B.** Menyimpan tugas menjaga hasil kerja. Sesudah itu akhiri sesi atau ikuti prosedur perangkat bersama dari guru.
+**Kunci: B.** Penyimpanan membantu menjaga pekerjaan yang telah dibuat. Ikuti arahan guru untuk mengakhiri penggunaan perangkat setelah tugas aman.
 
-## 26. Mudah
+## 26. Mudah — ID 52892
 
-Pesan memaksa “Kirim sandi sekarang atau semua tugasmu hilang!” Sikap yang tepat ialah ...
+Sebuah pesan mendesak anak memberikan rahasia akun dengan segera. Apa tanggapan yang tepat?
 
-A. membagikan sandi semua teman untuk berjaga-jaga
-B. jangan terpancing; periksa bersama pendamping tepercaya
-C. segera kirim tanpa memeriksa
-D. mengeklik semua tautan agar ancaman berhenti
+- **A.** Anggap pesan penting selalu harus dijawab saat itu juga.
+- **B.** Jangan berikan rahasia; berhenti dan cari bantuan pendamping.
+- **C.** Kecepatan menjawab menjamin pesan aman.
+- **D.** Pesan mendesak pasti berasal dari guru.
 
-**Kunci: B.** Tekanan waktu dapat mendorong keputusan ceroboh. Berhenti dan minta bantuan; ancaman dalam pesan bukan bukti tuntutannya harus diikuti.
+**Kunci: B.** Desakan bukan bukti bahwa permintaan harus dipenuhi. Pendamping dapat membantu menilai pesan dengan tenang.
 
-## 27. Mudah
+## 27. Mudah — ID 52894
 
-Jika orang lain mungkin sudah mengetahui sandi, siapa yang dapat membantu langkah pengamanan?
+Anak menduga informasi akun miliknya tidak lagi rahasia. Apa yang sebaiknya ia lakukan?
 
-A. semua penonton dengan menebak sandi baru bersama
-B. akun asing yang meminta kode masuk
-C. orang yang mengancam menyebarkan tugas
-D. pendamping tepercaya atau pengelola akun melalui cara resmi
+- **A.** Anggap masalah keamanan harus diselesaikan sendiri.
+- **B.** Pilih penolong hanya dari kecepatan balasannya.
+- **C.** Anggap seluruh akun pasti kehilangan semua karya.
+- **D.** Segera beri tahu orang tua, guru, atau pengelola resmi agar dibantu.
 
-**Kunci: D.** Pendamping dan pengelola resmi dapat membantu pemulihan serta pemeriksaan akses. Jangan memberikan rahasia tambahan kepada penolong tak dikenal.
+**Kunci: D.** Pendamping dan pengelola resmi dapat membantu menentukan langkah perlindungan. Anak tidak perlu membagikan rahasia tambahan.
 
-## 28. Mudah
+## 28. Mudah — ID 52896
 
-Pada komputer kelas, tulisan “Simpan tugas” dan “Keluar akun” mempunyai fungsi ...
+Guru meminta murid menyelesaikan pekerjaan dan mengikuti aturan penggunaan perangkat. Apakah menjaga hasil tugas sama saja dengan menjaga keamanan akun?
 
-A. sama persis pada semua aplikasi
-B. menghapus seluruh isi internet
-C. mengganti semua kata sandi teman
-D. berbeda: menyimpan hasil dan mengakhiri sesi
+- **A.** Ya; karya tersimpan selalu membuktikan semua aturan akun dipenuhi.
+- **B.** Ya; keduanya hanya berkaitan warna layar.
+- **C.** Tidak; tugas tidak boleh disimpan pada perangkat belajar.
+- **D.** Tidak; hasil tugas perlu dipertahankan, dan keamanan penggunaan perlu dijaga.
 
-**Kunci: D.** Menyimpan menjaga pekerjaan, sedangkan keluar mengakhiri sesi akun. Pada kegiatan tertentu kedua langkah dibutuhkan.
+**Kunci: D.** Kedua tanggung jawab penting, tetapi tidak saling menggantikan. Minta guru membantu memastikan keduanya.
 
-## 29. Mudah
+## 29. Mudah — ID 52898
 
-Mengapa layar yang gelap belum tentu berarti akun sudah keluar?
+Layar perangkat tidak menampilkan tugas sebelumnya. Apakah itu cukup untuk memastikan semua aturan pemakaian selesai?
 
-A. Warna gelap selalu menghapus semua sandi
-B. Setiap layar gelap pasti rusak
-C. Akun tidak pernah dapat keluar
-D. Layar dapat hanya mati atau tertidur sementara sesi masih ada
+- **A.** Ya; tidak ada gambar berarti seluruh kegiatan pasti selesai.
+- **B.** Ya; tampilan kosong otomatis menjamin semua karya aman.
+- **C.** Belum; perangkat kosong selalu berarti ada masalah.
+- **D.** Belum; keadaan tampilan saja tidak menjadi bukti lengkap.
 
-**Kunci: D.** Keadaan layar dan keadaan sesi akun berbeda. Gunakan petunjuk status atau bantuan guru, bukan hanya warna layar.
+**Kunci: D.** Tampilan dapat berubah tanpa menjelaskan seluruh keadaan pekerjaan atau penggunaan. Ikuti pemeriksaan guru.
 
-## 30. Mudah
+## 30. Mudah — ID 52900
 
-Guru meminta murid memakai kartu gambar untuk latihan keamanan, tanpa sandi nyata. Apa yang harus dipakai?
+Guru menyiapkan kartu keterangan “umum” dan “rahasia” untuk latihan membedakan jenis informasi. Apa yang harus murid gunakan?
 
-A. sandi teman yang tidak tahu sedang dipakai
-B. kartu permainan yang disediakan
-C. kode verifikasi yang baru datang
-D. sandi akun orang tua
+- **A.** Data akun sungguhan agar permainan menjadi lebih nyata.
+- **B.** Kartu latihan yang disediakan, tanpa kata sandi sebenarnya.
+- **C.** Informasi pribadi teman yang tidak berkaitan dengan tugas.
+- **D.** Isi akun keluarga sebagai bahan permainan.
 
-**Kunci: B.** Permainan dapat melatih penalaran tanpa mengungkap rahasia sebenarnya. Gunakan bahan simulasi sesuai petunjuk guru.
+**Kunci: B.** Latihan dapat memakai label rekaan. Tujuannya memahami perlindungan informasi, bukan mengumpulkan rahasia.
 
-## 31. Sedang
+## 31. Sedang — ID 52902
 
-Maya menyimpan tugas lalu menutup tab. Saat tab dibuka kembali, akun masih masuk. Langkah yang belum dilakukan sesuai tujuan mengakhiri sesi ialah ...
+Catatan guru menyebut karya Maya sudah tersimpan. Pemeriksaan penggunaan perangkat belum diselesaikan. Kesimpulan yang tepat ialah ...
 
-A. menghapus semua tugas
-B. menyimpan tugas untuk pertama kali
-C. keluar akun melalui perintah yang sesuai
-D. mengganti warna latar
+- **A.** Semua aturan perangkat pasti sudah dipenuhi.
+- **B.** Karya pasti belum tersimpan karena pemeriksaan belum selesai.
+- **C.** Karya tersimpan, tetapi kepatuhan terhadap ketentuan perangkat belum dipastikan.
+- **D.** Pemeriksaan keamanan menggantikan penyimpanan karya.
 
-**Kunci: C.** Cerita sudah menyebut tugas disimpan, tetapi sesi masih aktif. Perlu keluar akun, bukan mengulang penyimpanan sebagai pengganti keluar.
+**Kunci: C.** Catatan penyimpanan dan pemeriksaan penggunaan menyatakan dua hal berbeda. Perlu bukti bagi masing-masing.
 
-## 32. Sedang
+## 32. Sedang — ID 52904
 
-Sandi terdiri dari banyak huruf, tetapi tertulis jelas pada kertas di layar umum. Masalah utamanya ialah ...
+Sebuah informasi akses telah dipilih dan dikelola pendamping. Keterangan lain menyebut informasi itu diketahui umum. Mengapa tetap perlu melapor kepada pendamping?
 
-A. huruf banyak otomatis menghapus catatan
-B. kertas mencegah semua orang membaca
-C. sandi pasti terlalu pendek untuk semua aplikasi
-D. rahasia dapat dibaca tanpa perlu ditebak
+- **A.** Semua informasi yang diketahui umum otomatis menjadi rahasia kembali.
+- **B.** Kerahasiaan bergantung hanya pada banyak huruf.
+- **C.** Informasi akun tidak perlu diperhatikan bila tugas selesai.
+- **D.** Pengelolaan yang baik tidak cukup jika rahasia sudah tidak terjaga.
 
-**Kunci: D.** Panjang sandi tidak menyelesaikan kebocoran karena ditampilkan terbuka. Catatan akses perlu dikelola dengan aman oleh pendamping.
+**Kunci: D.** Kerahasiaan adalah bagian penting perlindungan akun. Pendamping membantu menjaga dan menangani masalah melalui cara resmi.
 
-## 33. Sedang
+## 33. Sedang — ID 52906
 
-Dua pesan mengaku berasal dari guru. P meminta sandi lewat percakapan baru; Q mengingatkan jadwal tugas tanpa meminta rahasia. Apa yang perlu dilakukan terhadap P?
+Pesan P meminta informasi rahasia akun dan mengaku dari guru. Pesan Q hanya menyebut topik tugas yang telah diumumkan guru. Apa sikap yang tepat terhadap P?
 
-A. periksa langsung lewat guru atau pendamping, jangan kirim sandi
-B. balas dengan sandi agar identitas pengirim terbukti
-C. minta teman mengirim kode masuk sebagai pengganti
-D. anggap pasti guru karena menulis nama yang benar
+- **A.** Jangan berikan informasi rahasia; minta guru atau pendamping memeriksa pesan.
+- **B.** Nama guru pada P sudah membuktikan pengirimnya.
+- **C.** Pasti gunakan P karena permintaannya lebih panjang.
+- **D.** Anggap isi Q membuktikan seluruh isi P juga benar.
 
-**Kunci: A.** Permintaan rahasia melalui pesan baru perlu diperiksa melalui saluran yang dipercaya. Menulis nama guru tidak membuktikan identitas.
+**Kunci: A.** Keterangan pengirim dan isi tugas tidak dengan sendirinya membuktikan keaslian pesan P. Jaga rahasia dan cari bantuan.
 
-## 34. Sedang
+## 34. Sedang — ID 52908
 
-Kata sandi tidak diumumkan, tetapi kode verifikasi dibagikan ke kelompok. Mengapa akun masih berisiko?
+Dalam pelajaran tentang keamanan, guru memperlihatkan kartu “rahasia akun”, “alamat pribadi”, dan “judul poster”. Manakah yang merupakan informasi umum pada tugas ini?
 
-A. Kode selalu sekadar angka untuk menghitung murid
-B. Menjaga sandi membuat semua kode bebas diumumkan
-C. Kelompok otomatis menghapus semua pesan rahasia
-D. Kode verifikasi juga dapat membantu orang lain mengakses akun
+- **A.** Rahasia akun
+- **B.** Alamat pribadi
+- **C.** Ketiganya
+- **D.** Judul poster yang telah disetujui
 
-**Kunci: D.** Akses dapat bergantung pada lebih dari satu rahasia. Menjaga sandi saja belum cukup jika kode masuk ikut dibagikan.
+**Kunci: D.** Judul poster yang disetujui dapat dipajang; informasi akses dan alamat pribadi tidak diperlukan untuk tugas umum.
 
-## 35. Sedang
+## 35. Sedang — ID 52910
 
-Dalam simulasi kelas, layar terkunci membutuhkan pembuka layar, sedangkan akun yang sudah keluar membutuhkan proses masuk akun. Pernyataan yang sesuai ialah ...
+Guru menulis dua tujuan: menjaga rahasia akun dan menjaga karya agar tidak hilang. Apakah keduanya sama?
 
-A. keluar akun membuat perangkat tidak bisa dinyalakan
-B. kunci layar berarti akun keluar pada semua perangkat
-C. keduanya pasti menghapus tugas
-D. dua tindakan itu membatasi akses pada bagian yang berbeda
+- **A.** Ya; menyimpan satu karya menjamin akun aman seluruhnya.
+- **B.** Ya; menjaga rahasia otomatis menyelesaikan semua penyimpanan.
+- **C.** Tidak; menjaga karya tidak pernah penting bagi anak.
+- **D.** Tidak; rahasia berkaitan dengan akses, karya berkaitan dengan hasil belajar yang disimpan.
 
-**Kunci: D.** Simulasi membedakan akses perangkat dan sesi akun. Jangan menyamakan fungsinya atau menambah akibat yang tidak disebut.
+**Kunci: D.** Dua tujuan berbeda tetapi saling melengkapi. Ikuti prosedur belajar yang disiapkan guru untuk keduanya.
 
-## 36. Sedang
+## 36. Sedang — ID 52912
 
-Guru menyiapkan akun khusus kegiatan bersama. Sandi dikelola guru, murid memakai perangkat saat guru sudah menyiapkan akses. Apa yang tepat?
+Guru menyiapkan perangkat untuk latihan seni digital. Apa yang tepat ketika kegiatan sudah siap?
 
-A. gunakan akun guru untuk semua keperluan pribadi
-B. ikuti akses yang disiapkan tanpa meminta sandi untuk disebarkan
-C. umumkan sandi supaya guru tidak perlu mendampingi
-D. salin sandi diam-diam agar bisa masuk di rumah
+- **A.** Setiap izin kegiatan berlaku bagi semua penggunaan lain.
+- **B.** Gunakan perangkat sesuai tujuan latihan yang diberikan guru.
+- **C.** Izin guru menentukan semua karya menjadi milik murid.
+- **D.** Tujuan latihan boleh dipilih tanpa memperhatikan arahan.
 
-**Kunci: B.** Guru mengelola akses kegiatan, bukan memberi izin bebas memakai akun di luar kegiatan. Murid tidak perlu menyalin rahasia pengelola.
+**Kunci: B.** Akses belajar diberikan untuk kegiatan tertentu, bukan seluruh keperluan yang mungkin dilakukan pada perangkat.
 
-## 37. Sedang
+## 37. Sedang — ID 52914
 
-Foto tugas sudah dikirim dan ternyata catatan sandi terlihat. Menutupi catatan pada foto asli saja belum cukup karena ...
+Seseorang menduga informasi rahasia akunnya telah ikut tersebar dalam karya. Mengapa ia perlu memberi tahu pendamping meskipun karya berikutnya tidak memuat rahasia?
 
-A. foto asli tidak mungkin dapat diperbaiki
-B. salinan yang sudah terkirim mungkin masih memperlihatkan sandi
-C. semua penerima pasti sudah menghapus foto
-D. menutupi foto asli selalu mengganti sandi akun
+- **A.** Karya baru otomatis membuktikan tidak pernah terjadi masalah.
+- **B.** Masalah pada penggunaan sebelumnya belum tentu selesai.
+- **C.** Tidak terlihat lagi berarti semua orang pasti lupa.
+- **D.** Karya berikutnya tidak perlu diperiksa.
 
-**Kunci: B.** Perbaikan foto asli tidak otomatis mengubah salinan terkirim. Beri tahu pendamping agar salinan serta keamanan akun ditangani bersama.
+**Kunci: B.** Perbaikan untuk tugas baru tidak membuktikan kondisi sebelumnya telah aman. Pendamping membantu menangani kekhawatiran secara resmi.
 
-## 38. Sedang
+## 38. Sedang — ID 52916
 
-Empat kartu memuat informasi: P sandi, Q kode masuk sekali pakai, R daftar alat tanpa data pribadi, S judul gambar. Kartu yang perlu dijaga sebagai rahasia akses ialah ...
+Empat kartu: P informasi rahasia akun, Q data pribadi yang tidak diperlukan, R judul karya yang disetujui, S daftar warna. Kartu mana belum sesuai untuk papan umum?
 
-A. P dan R
-B. Q dan S
-C. R dan S
-D. P dan Q
+- **A.** P dan R
+- **B.** Q dan S
+- **C.** R dan S
+- **D.** P dan Q
 
-**Kunci: D.** P dan Q dapat membantu akses akun. Daftar alat atau judul gambar yang memang untuk tugas bukan rahasia akses pada cerita ini.
+**Kunci: D.** Informasi rahasia dan data pribadi tidak perlu dipajang. Judul dan daftar warna disediakan sebagai bahan umum.
 
-## 39. Sedang
+## 39. Sedang — ID 52918
 
-Teman berkata sandi berbasis nama hewan peliharaan pasti aman karena hanya keluarga tahu. Namun nama hewan itu tercantum di poster umum. Kesimpulan yang tepat ialah ...
+Satu kartu bertanda “informasi rahasia” ternyata tercantum pada bahan yang sebelumnya dibagikan umum. Apakah tanda rahasia saja membuktikan informasinya masih terjaga?
 
-A. alasan hanya keluarga tahu tidak sesuai bukti pada poster
-B. poster umum membuat semua akun terkunci
-C. semua sandi yang panjang pasti aman walau diumumkan
-D. nama hewan otomatis tidak dapat dibaca pada poster
+- **A.** Tidak; catatan pembagian umum menunjukkan perlu meminta bantuan pendamping.
+- **B.** Ya; label rahasia selalu membuat semua orang tidak dapat membacanya.
+- **C.** Ya; warna label memastikan tidak pernah terjadi masalah.
+- **D.** Tidak; semua bahan umum pasti berisi rahasia.
 
-**Kunci: A.** Informasi pada poster umum tidak lagi terbatas pada keluarga. Data yang dapat diketahui orang lain tidak cocok dianggap rahasia hanya berdasarkan dugaan.
+**Kunci: A.** Label menyatakan perlakuan yang diharapkan, bukan bukti keamanan. Laporkan jika informasi yang semestinya dijaga ternyata dibagikan.
 
-## 40. Sedang
+## 40. Sedang — ID 52920
 
-Pada kegiatan ini, tugas harus disimpan sebelum keluar akun. Tiga rencana: P simpan lalu keluar; Q keluar tanpa menyimpan; R simpan tetapi tetap masuk. Rencana yang memenuhi dua tujuan ialah ...
+Guru memeriksa tiga karya berbeda untuk dua tujuan: penyimpanan dan ketentuan penggunaan. P mempunyai catatan keduanya sudah sesuai. Q hanya catatan simpan; R hanya catatan penggunaan selesai. Karya mana telah memenuhi kedua tujuan?
 
-A. Q dan R
-B. P dan R
-C. Q saja
-D. P saja
+- **A.** Q saja
+- **B.** R saja
+- **C.** Q dan R
+- **D.** P saja
 
-**Kunci: D.** P menjaga tugas dan mengakhiri sesi. Q melewatkan penyimpanan, R belum keluar. Kedua tujuan perlu dipenuhi bersama.
+**Kunci: D.** P memenuhi kedua tujuan pada karya yang sama. Q dan R masing-masing baru memiliki satu keterangan; dua catatan tentang karya berbeda tidak saling melengkapi.
 
-## 41. Sedang
+## 41. Sedang — ID 52922
 
-Akun yang masih terbuka bukan milikmu. Kamu hanya perlu mengerjakan tugas sendiri. Langkah yang sesuai ialah ...
+Guru belum menyiapkan akses belajar untukmu pada perangkat bersama. Apa sikap tepat?
 
-A. membuka semua pesan agar tahu siapa pemiliknya
-B. mengirim tugas atas nama pemilik akun
-C. minta guru menyiapkan akses yang tepat tanpa membuka berkas pribadi pemilik
-D. mengganti sandinya supaya tidak dipakai lagi
+- **A.** Anggap perangkat bersama berarti semua akun bebas digunakan.
+- **B.** Anggap nama tugas menentukan pemilik setiap akun.
+- **C.** Tunggu arahan guru dan gunakan hanya akses yang diizinkan untuk tugasmu.
+- **D.** Tentukan sendiri bahwa seluruh isi perangkat boleh dilihat.
 
-**Kunci: C.** Akun terbuka tidak otomatis boleh digunakan. Guru dapat menangani sesi itu dan menyiapkan akses kegiatanmu tanpa mengusik berkas pribadi.
+**Kunci: C.** Akses yang belum disiapkan bukan izin untuk memakai milik orang lain. Guru dapat menetapkan kegiatan yang sesuai.
 
-## 42. Sedang
+## 42. Sedang — ID 52924
 
-Tiga perangkat dipakai bergiliran. Dua sudah keluar akun dan satu hanya ditutup jendelanya. Jika tujuan semua sesi berakhir, perangkat mana yang perlu diperiksa lagi?
+Pada lembar persiapan guru terdapat empat karya. Tiga telah diperiksa sesuai ketentuan, satu belum. Apa yang perlu dilakukan?
 
-A. perangkat yang hanya ditutup jendelanya
-B. dua perangkat yang sudah keluar saja
-C. semua perangkat harus dihapus seluruh berkasnya
-D. tidak ada karena semua jendela pasti sama dengan keluar
+- **A.** Tanyakan pemeriksaan karya keempat kepada guru sebelum menganggap semua lulus.
+- **B.** Nyatakan empat karya lulus karena tiga sudah diperiksa.
+- **C.** Anggap karya keempat pasti gagal.
+- **D.** Ulangi judul tiga karya yang sudah diperiksa saja.
 
-**Kunci: A.** Status sesi pada perangkat yang hanya ditutup belum jelas. Periksa lalu keluar jika masih masuk; tidak perlu menghapus seluruh berkas.
+**Kunci: A.** Karya keempat belum mempunyai hasil pemeriksaan. Belum diperiksa tidak berarti lulus atau gagal.
 
-## 43. Sedang
+## 43. Sedang — ID 52926
 
 
 
-![Ilustrasi soal](gambar/07-kartu-main.png)
+![Ilustrasi nasihat keamanan](gambar/revisi-digital2-aman-043.png)
 
- Pada permainan ini, urutan harus sama persis. Kartu P “bintang–bulan” dibalik urutannya dua kali. Hasil akhirnya sama dengan ...
+ Dua catatan tentang satu karya diperlihatkan. Apakah kedua kartu membuktikan karya siap dibagikan?
 
-A. P
-B. kartu dengan tiga bintang
-C. kartu tanpa gambar
-D. Q
+- **A.** Belum; pemeriksaan privasi masih diperlukan bersama guru.
+- **B.** Ya; penyimpanan otomatis membuat karya layak dibagikan.
+- **C.** Ya; kata belum berarti pemeriksaan pasti sudah lulus.
+- **D.** Belum; karya pasti tidak pernah disimpan.
 
-**Kunci: A.** Pembalikan pertama menghasilkan bulan–bintang, pembalikan kedua kembali bintang–bulan. Aturan main ini tidak menggunakan rahasia akun nyata.
+**Kunci: A.** Catatan penyimpanan sudah ada, tetapi privasi belum terkonfirmasi. Tunggu arahan guru sebelum berbagi.
 
-## 44. Sedang
+## 44. Sedang — ID 52928
 
-Anak membuat sandi baru bersama pendamping, tetapi menulisnya pada keterangan foto yang akan dikirim umum. Mengapa perbaikannya belum lengkap?
+Orang tua telah membantu mengurus masalah akses akun. Mengapa kebiasaan menjaga informasi rahasia tetap dibutuhkan?
 
-A. Pendamping pasti tidak boleh membantu akun
-B. Sandi baru selalu dilarang dibuat
-C. Keterangan foto tidak mungkin terbaca
-D. Sandi baru kembali dibuka kepada penonton
+- **A.** Bantuan sekali berarti seluruh risiko masa depan pasti hilang.
+- **B.** Informasi akun menjadi bahan umum setelah mendapat bantuan.
+- **C.** Pemeriksaan sebelumnya membuat semua pesan berikut pasti benar.
+- **D.** Perlindungan perlu diteruskan setelah masalah ditangani.
 
-**Kunci: D.** Mengganti sandi harus disertai kebiasaan menjaganya. Jangan menyertakan sandi baru dalam kiriman atau foto terbuka.
+**Kunci: D.** Bantuan pengelola menyelesaikan masalah tertentu, tetapi kebiasaan aman tetap berlaku untuk kegiatan berikutnya.
 
-## 45. Sedang
+## 45. Sedang — ID 52930
 
-Pesan meminta kode masuk dan melarangmu memberi tahu orang tua. Tindakan yang tepat ialah ...
+Pesan yang membuat Lala khawatir meminta agar masalah tidak diceritakan kepada orang tua. Apa yang tepat?
 
-A. berhenti membalas dan meminta bantuan orang dewasa tepercaya
-B. mengirim kode dari akun lain
-C. membagikan alamat rumah agar tidak perlu kode
-D. menuruti larangan agar hadiah tetap ada
+- **A.** Tetap mencari bantuan guru atau orang tua tepercaya.
+- **B.** Masalah harus ditanggung sendiri karena pesan memintanya.
+- **C.** Pesan yang menyebut orang tua pasti berasal dari keluarga.
+- **D.** Tunggu tanpa membicarakan kekhawatiran kepada siapa pun.
 
-**Kunci: A.** Permintaan merahasiakan masalah dari pendamping patut diwaspadai. Anak tetap berhak mencari bantuan tanpa mengirim kode.
+**Kunci: A.** Anak berhak meminta pertolongan. Permintaan merahasiakan masalah tidak menghapus hak untuk memperoleh perlindungan.
 
-## 46. Sedang
+## 46. Sedang — ID 52932
 
-Kelas berlatih membedakan nama akun dan kata sandi. Pernyataan yang tepat ialah ...
+Dalam belajar keamanan, guru membedakan nama akun dan kata sandi. Apa fungsi yang berbeda?
 
-A. semua nama akun otomatis merupakan sandi
-B. kata sandi seharusnya sama persis untuk semua orang
-C. nama akun membantu mengenali akun, sandi membantu membatasi akses
-D. nama akun selalu boleh diumumkan meskipun berisi data pribadi
+- **A.** Keduanya merupakan informasi yang selalu boleh dipajang.
+- **B.** Nama akun otomatis menjadi kata sandi.
+- **C.** Nama membantu mengenali akun; kata sandi membantu melindungi akses.
+- **D.** Kata sandi hanya nama untuk judul tugas.
 
-**Kunci: C.** Fungsi nama akun dan sandi berbeda. Namun nama akun pun perlu diperiksa privasinya jika memuat informasi pribadi.
+**Kunci: C.** Nama akun dan rahasia akses tidak sama. Nama yang memuat informasi pribadi pun tetap perlu dilindungi.
 
-## 47. Sedang
+## 47. Sedang — ID 52934
 
-Raka diberi tahu bahwa hanya menambahkan satu tanda pada sandi yang sudah bocor belum menjadi perbaikan yang baik. Alasannya ialah ...
+Raka khawatir kata sandinya tidak lagi rahasia. Apa sikap tepat sesudah menceritakan masalahnya kepada orang tua?
 
-A. sandi lama pasti belum pernah diketahui siapa pun
-B. semua tanda baca selalu dilarang pada sandi
-C. setiap perubahan otomatis menghapus salinan foto sandi lama
-D. pola lama masih diketahui; pendamping perlu membantu memilih pengganti yang berbeda dan tidak mudah ditebak
+- **A.** Cukup ubah judul tugas agar masalah akses dianggap selesai.
+- **B.** Pilih perbaikan berdasarkan warna perangkat.
+- **C.** Anggap kekhawatiran pasti tidak benar karena karya masih terlihat.
+- **D.** Ikuti bantuan orang tua dan pengelola resmi untuk mengamankan akun.
 
-**Kunci: D.** Mengubah sedikit pola yang telah diketahui bukan alasan merasa aman. Pengamanan perlu dibantu pendamping lewat proses resmi, tanpa menampilkan contoh sandi baru di soal.
+**Kunci: D.** Masalah keamanan perlu ditangani melalui orang yang berwenang. Jangan mengandalkan perubahan tampilan atau menebak penyebab.
 
-## 48. Sedang
+## 48. Sedang — ID 52936
 
-Sekolah mengirim pengingat agar tidak menyimpan sandi di papan kelas. Dika memindahkannya ke balik kertas yang masih dapat dibuka semua orang. Apa masalahnya?
+Satu bahan belajar diberi tulisan “aman”, tetapi guru belum memeriksa apakah bahan berisi informasi pribadi. Apa penilaian tepat?
 
-A. sandi berubah hanya karena kertas dipindah
-B. tempat baru tetap dapat dibaca banyak orang
-C. membalik kertas selalu membuat huruf hilang
-D. semua catatan kertas pasti dilarang di mana pun
+- **A.** Kata aman pada judul menjamin semua isi cocok untuk umum.
+- **B.** Label aman belum menjadi bukti pemeriksaan privasi.
+- **C.** Setiap bahan berlabel aman pasti sudah diperiksa.
+- **D.** Bahan tanpa label aman selalu salah.
 
-**Kunci: B.** Menutupi sesaat berbeda dari penyimpanan yang dibatasi aksesnya. Pendamping perlu membantu pengelolaan rahasia yang sesuai.
+**Kunci: B.** Pemeriksaan dan hasilnya perlu dicatat. Label saja belum memastikan isi.
 
-## 49. Sedang
+## 49. Sedang — ID 52938
 
-Nina hanya pergi sebentar saat akun masih dipakai untuk tugas. Guru mengarahkan kunci layar sesuai prosedur. Tindakan itu bertujuan ...
+Guru meminta anak mengikuti aturan menjaga perangkat dan meminta bantuan bila masalah akses muncul. Apa hubungan kedua kebiasaan itu?
 
-A. memastikan tidak perlu menyimpan tugas lagi
-B. membuat semua akun baru untuk teman
-C. membatasi akses perangkat selama ditinggal, tanpa menganggap semua akun sudah keluar
-D. mengganti nama semua berkas
+- **A.** Jika aturan diikuti, semua masalah pasti tidak mungkin terjadi.
+- **B.** Meminta bantuan berarti tidak perlu mengikuti aturan.
+- **C.** Keduanya mendukung keamanan; mengikuti aturan tidak menghapus kebutuhan meminta bantuan bila ada masalah.
+- **D.** Keduanya hanya berkaitan ukuran layar.
 
-**Kunci: C.** Kunci layar membantu ketika perangkat ditinggal sementara. Penyimpanan tugas dan keluar sesi mempunyai tujuan lain serta mengikuti prosedur yang sesuai.
+**Kunci: C.** Aturan pencegahan dan mencari bantuan saat mengalami masalah memiliki peran berbeda yang saling mendukung.
 
-## 50. Sedang
+## 50. Sedang — ID 52940
 
-Satu sandi dipakai pada dua akun. Jika sandi itu diketahui orang lain, mengapa keduanya perlu diperiksa bersama pendamping?
+Orang tua mengelola beberapa akun belajar. Mengapa kebiasaan memakai kata sandi yang berbeda dan menjaganya penting?
 
-A. Rahasia yang sama dapat memberi jalan ke kedua akun
-B. Akun kedua tidak memerlukan perlindungan
-C. Sandi yang sama pasti tidak bisa diketik dua kali
-D. Dua akun otomatis berubah menjadi satu akun
+- **A.** Mengurangi hubungan risiko antarakun dan membantu melindungi privasi.
+- **B.** Semua akun dengan sandi berbeda pasti tidak dapat mengalami masalah apa pun.
+- **C.** Sandi berbeda membuat informasi rahasia boleh diumumkan.
+- **D.** Jumlah akun menentukan semua karya otomatis tersimpan.
 
-**Kunci: A.** Pemakaian ulang dapat memperluas dampak kebocoran. Pendamping membantu mengamankan akun terkait dan mengelola sandi berbeda.
+**Kunci: A.** Kata sandi berbeda merupakan satu kebiasaan perlindungan, bukan jaminan mutlak. Pengelolaan dilakukan oleh pendamping tanpa menampilkan rahasia nyata.
 
-## 51. Sedang
+## 51. Sedang — ID 52942
 
-Akun tak dikenal menawarkan pemulihan akun dengan meminta kode masuk. Pilihan bantuan yang lebih tepat ialah ...
+Ada dua tawaran bantuan untuk masalah akun: P adalah pengirim yang belum dikenal; Q adalah pengelola resmi yang dapat dihubungi bersama orang tua. Pilihan yang tepat ialah ...
 
-A. siapa saja yang memakai foto sekolah
-B. orang yang meminta paling banyak rahasia
-C. akun tersebut karena menjawab paling cepat
-D. pengelola akun resmi atau orang tua melalui saluran yang sudah dikenal
+- **A.** P karena pesannya langsung muncul
+- **B.** P karena semua pengirim baru pasti terpercaya
+- **C.** Keduanya tanpa pemeriksaan
+- **D.** Q bersama orang tua
 
-**Kunci: D.** Kecepatan balasan atau foto sekolah tidak membuktikan penolong resmi. Gunakan pendamping dan saluran yang sudah dipercaya.
+**Kunci: D.** Pengelola resmi dan pendamping merupakan pihak yang sesuai untuk masalah akun. Jangan memberi rahasia kepada pengirim tak dikenal.
 
-## 52. Sedang
+## 52. Sedang — ID 52944
 
-Lima gambar tugas diperiksa. Dua gambar memuat catatan sandi dan satu gambar lain memuat kode masuk. Berapa gambar yang perlu diperbaiki karena memuat rahasia akses?
+Lima kartu bahan tugas diperiksa. Dua memuat informasi rahasia, satu kartu lain belum diizinkan pembuatnya. Berapa kartu yang perlu ditunda penggunaannya karena salah satu dari masalah tersebut?
 
-A. 3
-B. 2
-C. 4
-D. 5
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 5
 
-**Kunci: A.** Dua gambar pertama dan satu gambar lain adalah tiga gambar berbeda. Sandi dan kode masuk sama-sama perlu dikeluarkan sebelum kiriman diperiksa lagi.
+**Kunci: A.** Dua kartu rahasia dan satu kartu lain berbeda, total tiga. Gunakan alternatif yang disetujui dan sesuai privasi.
 
-## 53. Sedang
+## 53. Sedang — ID 52946
 
-Sandi baru dibuat, tetapi teman masih bisa memakai sesi lama yang terbuka pada perangkat lain. Mengapa perlu memberi tahu pengelola akun?
+Catatan menyebut pengelola resmi sudah membantu satu masalah keamanan. Apakah catatan itu membuktikan semua masalah lain pasti selesai?
 
-A. Sandi baru pasti salah karena tugas masih ada
-B. Teman otomatis menjadi pemilik akun
-C. Perubahan sandi belum membuktikan semua sesi lama berakhir
-D. Perangkat lain tidak pernah dapat keluar akun
+- **A.** Ya; bantuan satu kali menjamin semua masalah akun selesai.
+- **B.** Ya; kata bantuan berarti seluruh perangkat sudah pasti aman.
+- **C.** Belum; perlu memastikan hasil bantuan sesuai kebutuhan bersama pengelola.
+- **D.** Tidak; bantuan pengelola tidak pernah berguna.
 
-**Kunci: C.** Cara layanan menangani sesi dapat berbeda. Pengelola resmi perlu membantu memeriksa dan mengakhiri akses yang tidak semestinya, bukan menganggap ganti sandi sudah menyelesaikan semua hal.
+**Kunci: C.** Satu hasil yang dikonfirmasi tidak membuktikan seluruh kondisi lain. Pendamping membantu memeriksa masalah yang masih relevan.
 
-## 54. Sedang
+## 54. Sedang — ID 52948
 
-Pada tablet pinjaman, kolom sandi terisi otomatis dari pengguna sebelumnya. Guru belum menyiapkan akses untukmu. Tindakan yang menghormati privasi sekaligus menyiapkan kegiatan ialah ...
+Saat menerima perangkat pinjaman, kamu menemukan bahan sebelumnya milik orang lain. Apa yang tepat?
 
-A. salin sandi sebelum menghapus kolomnya
-B. minta guru menangani akses sebelumnya dan menyiapkan akses yang sesuai
-C. gunakan sandi terisi itu pada semua akun
-D. tampilkan isi sandi agar tahu siapa penggunanya
+- **A.** Semua bahan sebelumnya otomatis menjadi bahan tugasmu.
+- **B.** Jaga privasi pemilik dan minta guru menyiapkan kegiatanmu sendiri.
+- **C.** Perangkat pinjaman berarti isi orang lain sudah boleh digunakan.
+- **D.** Judul lama menentukan semua izin.
 
-**Kunci: B.** Sandi tersimpan tidak menjadi milik peminjam berikutnya. Guru dapat mengakhiri atau menangani akses sebelumnya dan menyiapkan kegiatan tanpa murid membuka rahasia orang lain.
+**Kunci: B.** Karya dan informasi pengguna sebelumnya tetap perlu dihormati. Guru menangani pergantian penggunaan tanpa anak mengakses informasi orang lain.
 
-## 55. Sedang
+## 55. Sedang — ID 52950
 
-Pesan pengingat tugas tidak meminta rahasia, tetapi memuat tautan yang belum dikenali anak. Apa yang sebaiknya dilakukan?
+Pesan pengingat tugas memuat tautan yang belum dipahami. Pesan tidak menyebut rahasia akun. Apa sikap tepat?
 
-A. kirim tautan kepada semua teman agar mereka mencoba
-B. minta pendamping memeriksa tujuan tautan sebelum membukanya
-C. masukkan sandi terlebih dahulu untuk menguji tautan
-D. anggap semua tautan pasti aman jika tak meminta sandi
+- **A.** Pesan tanpa permintaan rahasia pasti aman.
+- **B.** Minta pendamping memeriksa pesan sebelum melanjutkan.
+- **C.** Judul tautan yang menarik menjamin sumbernya resmi.
+- **D.** Tidak menyebut kata sandi berarti tidak perlu pendamping.
 
-**Kunci: B.** Tidak meminta sandi pada awal pesan belum membuktikan seluruh tautan aman. Pendamping membantu memeriksa tanpa meminta anak menguji dengan rahasianya.
+**Kunci: B.** Tidak meminta rahasia pada pesan awal bukan jaminan keamanan. Tanyakan kepada pendamping tepercaya.
 
-## 56. Sedang
+## 56. Sedang — ID 52952
 
-Pada lembar tugas, anak perlu menulis nama panggilan yang disetujui guru dan jawaban. Kolom sandi tidak diminta. Yang sesuai tujuan lembar itu ialah ...
+Pada tugas kelas, guru meminta nama panggilan yang disepakati dan jawaban. Informasi mana perlu dituliskan?
 
-A. menambahkan sandi agar guru mudah mengoreksi
-B. mengganti jawaban dengan kode masuk
-C. menulis sandi orang tua sebagai tanda tangan
-D. menulis nama panggilan dan jawaban tanpa menambah sandi
+- **A.** Nama panggilan saja tanpa jawaban.
+- **B.** Judul tugas saja.
+- **C.** Seluruh informasi pribadi agar jawaban lebih lengkap.
+- **D.** Nama panggilan dan jawaban sesuai tugas.
 
-**Kunci: D.** Berikan informasi yang diperlukan tugas. Rahasia akses tidak membantu guru menilai jawaban dan tidak perlu ditambahkan.
+**Kunci: D.** Berikan informasi yang diperlukan untuk tugas, bukan data yang tidak diminta, terutama informasi rahasia.
 
-## 57. Sedang
+## 57. Sedang — ID 52954
 
-Dua tindakan: P menceritakan masalah akun kepada orang tua tanpa menyebut rahasia di ruang umum; Q mengumumkan sandi kepada teman agar mendapat saran. Tindakan yang mencari bantuan dengan menjaga rahasia ialah ...
+P menceritakan masalah akun kepada orang tua secara pribadi. Q hanya membicarakan masalahnya kepada teman tanpa meminta bantuan pendamping. Cara yang menjaga privasi dan mencari bantuan ialah ...
 
-A. tidak ada karena masalah harus disembunyikan
-B. P dan Q sama-sama tepat
-C. P saja
-D. Q saja
+- **A.** Q saja
+- **B.** P dan Q
+- **C.** P saja
+- **D.** Tidak satu pun
 
-**Kunci: C.** Mencari bantuan berbeda dari menyiarkan rahasia. Orang tua dapat mendampingi proses resmi; anak tidak perlu menyembunyikan masalah atau mengumumkan sandi.
+**Kunci: C.** P meminta pertolongan kepada pendamping yang sesuai. Masalah akun tidak perlu diumumkan kepada semua teman.
 
-## 58. Sedang
+## 58. Sedang — ID 52956
 
-Sandi tertulis dalam pesan yang akan diteruskan. Menghapus sandi dari pesan baru tidak mengubah pesan lama yang sudah diterima orang lain. Kesimpulan yang tepat ialah ...
+Bahan yang akan dipajang telah diganti dengan pilihan aman, tetapi sebelumnya ada kekhawatiran tentang informasi rahasia yang pernah dibagikan. Apa yang perlu dilakukan?
 
-A. pesan baru pasti tidak dapat diperbaiki
-B. tidak perlu memberi tahu siapa pun karena huruf sudah dihapus
-C. periksa pesan baru dan minta pendamping menangani kebocoran sebelumnya
-D. semua pesan lama otomatis ikut bersih
+- **A.** Karya pengganti membuktikan masalah lama tidak pernah ada.
+- **B.** Tidak perlu menceritakan masalah karena tugas baru selesai.
+- **C.** Gunakan bahan aman dan beri tahu pendamping tentang masalah sebelumnya.
+- **D.** Bahan aman membuat semua informasi lain otomatis berubah.
 
-**Kunci: C.** Perbaikan kiriman berikutnya membantu, tetapi salinan lama perlu ditangani juga. Pendamping membantu menentukan langkah keamanan akun yang terkait.
+**Kunci: C.** Perbaikan bahan baru tidak menjadi bukti masalah sebelumnya selesai. Pendamping membantu menilai tindakan yang diperlukan.
 
-## 59. Sedang
+## 59. Sedang — ID 52958
 
-Di simulasi kelas, pengunci perangkat dan perintah keluar akun tersedia. Guru ingin perangkat tetap menyala tetapi akun kegiatan selesai. Perintah yang sesuai tujuan akun ialah ...
+Pada lembar kegiatan, catatan “karya selesai” sudah diisi, sedangkan catatan “ketentuan penggunaan dipenuhi” belum diisi. Apa yang tepat?
 
-A. mengubah kecerahan layar
-B. keluar akun
-C. mengganti latar
-D. menyembunyikan ikon tugas
+- **A.** Semua aturan pasti sudah dipenuhi.
+- **B.** Karya selesai; pemenuhan aturan penggunaan masih perlu dikonfirmasi.
+- **C.** Karya belum dibuat karena catatan kedua kosong.
+- **D.** Kedua catatan selalu mempunyai isi sama.
 
-**Kunci: B.** Keluar mengakhiri sesi akun dalam simulasi. Perangkat tetap dapat menyala untuk pengguna berikutnya sesuai prosedur guru.
+**Kunci: B.** Dua catatan membahas hal berbeda. Belum diisi tidak berarti lulus atau gagal, sehingga perlu konfirmasi guru.
 
-## 60. Sedang
+## 60. Sedang — ID 52960
 
-Mengapa teman yang baik tidak memaksa meminta sandimu sebagai bukti persahabatan?
+Teman berkata bahwa menjaga kata sandi adalah tanda tidak percaya. Apa jawaban yang benar dan sopan?
 
-A. Menjaga rahasia akses tidak mengurangi persahabatan
-B. Sandi yang diumumkan menjadi lebih sulit diketahui
-C. Semua teman harus memakai satu akun
-D. Berteman berarti boleh membuka semua pesan pribadi
+- **A.** Persahabatan tetap baik walau kita menjaga informasi akses tetap rahasia.
+- **B.** Persahabatan harus dibuktikan dengan berbagi semua informasi.
+- **C.** Semua teman wajib memiliki rahasia yang sama.
+- **D.** Jika menjaga rahasia, seseorang tidak boleh belajar bersama.
 
-**Kunci: A.** Hubungan baik menghormati batas pribadi. Bantuan dan kegiatan bersama dapat dilakukan tanpa memberikan sandi akun.
+**Kunci: A.** Hubungan baik menghormati privasi. Belajar dan saling membantu dapat dilakukan tanpa berbagi rahasia akun.
 
-## 61. Sulit
+## 61. Sulit — ID 52962
 
-Dalam simulasi, akun tetap masuk ketika layar dikunci. Agar perangkat kembali menampilkan tugas yang sama, layar dibuka oleh guru tanpa proses masuk akun lagi. Kesimpulan yang sesuai ialah ...
+Karya P sudah diperiksa oleh guru sesuai aturan privasi. Karya Q juga sudah disimpan, tetapi belum diperiksa privasinya. Apakah catatan penyimpanan Q dapat menggantikan catatan pemeriksaan P?
 
-A. kunci layar tadi membatasi perangkat, tetapi tidak mengakhiri sesi akun
-B. guru membuat akun baru setiap kali membuka layar
-C. semua berkas pasti terhapus saat dikunci
-D. akun pasti keluar ketika layar dikunci
+- **A.** Tidak; penyimpanan Q dan pemeriksaan privasi P memberi bukti berbeda tentang karya berbeda.
+- **B.** Ya; semua karya tersimpan pasti memenuhi privasi.
+- **C.** Ya; satu hasil pemeriksaan berlaku untuk setiap karya yang disimpan.
+- **D.** Tidak; karya P yang diperiksa pasti tidak tersimpan.
 
-**Kunci: A.** Aturan simulasi menyebut akun tetap masuk. Tampilan tugas kembali setelah pembuka layar digunakan, sehingga jangan menyamakan kunci perangkat dengan keluar akun.
+**Kunci: A.** Keterangan masing-masing terbatas pada karya dan tujuan pemeriksaannya. Perlu pemeriksaan Q sebelum menyatakan privasinya sesuai.
 
-## 62. Sulit
+## 62. Sulit — ID 52964
 
-Empat langkah kegiatan diberi nama S simpan tugas, K keluar akun, P periksa status keluar, M matikan perangkat. Guru mensyaratkan S sebelum K, P tepat sesudah K, dan M sesudah P. Urutan yang memenuhi semua syarat ialah ...
+Pada galeri aturan keamanan, kartu P berarti periksa kebutuhan, I periksa izin, C catat hasil pemeriksaan, T tampilkan bahan umum. Guru menetapkan P sebelum I, C tepat setelah I, T setelah C. Susunan yang memenuhi ialah ...
 
-A. S–K–M–P
-B. K–S–P–M
-C. S–K–P–M
-D. S–P–K–M
+- **A.** P,I,T,C
+- **B.** I,P,C,T
+- **C.** P,I,C,T
+- **D.** P,C,I,T
 
-**Kunci: C.** S mendahului K; pasangan K–P tidak boleh dipisah; M sesudah P. Gabungan batas itu menghasilkan S–K–P–M, bukan sekadar sembarang urutan yang memuat semua langkah.
+**Kunci: C.** P mendahului I. C wajib langsung setelah I, sedangkan T setelah C. Satu urutan memenuhi semua ketentuan.
 
-## 63. Sulit
+## 63. Sulit — ID 52966
 
-Tiga kebutuhan belum selesai: menyimpan tugas, keluar akun, dan mengeluarkan catatan rahasia dari foto. Dalam simulasi, tombol P menyimpan saja, Q mengunci layar saja, R menyimpan lalu keluar, T mengeluarkan catatan dari foto. Tombol berbeda boleh dipakai berurutan. Pasangan paling sedikit yang menyelesaikan ketiganya ialah ...
+Kelas menyusun poster keamanan dengan tiga pesan: jaga rahasia, hormati izin, minta bantuan. Kartu P membahas rahasia dan bantuan, Q bantuan saja, R izin saja, S rahasia saja. Berapa kartu paling sedikit, dan pasangan mana mencakup ketiga pesan?
 
-A. P dan Q
-B. P dan T
-C. Q dan T
-D. R dan T
+- **A.** Dua, Q dan R.
+- **B.** Dua, R dan S.
+- **C.** Satu, P saja.
+- **D.** Dua, P dan R.
 
-**Kunci: D.** R mencakup simpan serta keluar, T menangani foto. Tidak ada satu tombol yang mengerjakan ketiganya. Pasangan lain yang ditawarkan belum mengakhiri sesi atau belum memenuhi seluruh kebutuhan.
+**Kunci: D.** P memberi dua dari tiga pesan, R memberi izin yang belum ada. Tidak ada satu kartu yang mencakup semua. Pasangan lain masih kurang satu pesan.
 
-## 64. Sulit
+## 64. Sulit — ID 52968
 
-Aturan kelas menyatakan setiap murid yang memakai akun kegiatan harus mendapat izin guru. Dina sedang memakai akun kegiatan sesuai aturan itu. Tentang Dina, yang dapat disimpulkan ialah ...
+Aturan kelas menyatakan semua bahan yang dipakai pada galeri belajar telah disetujui guru untuk galeri itu. Karya Dina ditampilkan menurut ketentuan. Apa yang dapat dipastikan?
 
-A. Dina boleh memakai semua akun di rumah
-B. Dina pasti mengetahui semua sandi guru
-C. izin guru tidak diperlukan karena akun sudah terbuka
-D. Dina mendapat izin guru untuk kegiatan itu, bukan izin bebas memakai semua akun
+- **A.** Karya Dina boleh digunakan untuk seluruh kegiatan lain.
+- **B.** Semua karya Dina pasti bebas digunakan.
+- **C.** Nama Dina membuktikan siapa pun boleh mengubah karyanya.
+- **D.** Karya Dina memiliki persetujuan untuk galeri itu, bukan otomatis untuk semua tujuan.
 
-**Kunci: D.** Dari pemakaian yang dinyatakan sesuai aturan, izin kegiatan mengikuti. Batas itu tidak memperluas izin ke semua akun atau membuktikan murid mengetahui sandi pengelola.
+**Kunci: D.** Aturan menjamin izin pada galeri yang disebut. Izin karya tertentu dan tujuan lain perlu diperiksa terpisah.
 
-## 65. Sulit
+## 65. Sulit — ID 52970
 
-Ada empat perangkat. A dan B terbukti sudah keluar akun. C hanya ditutup jendelanya dan belum diperiksa lagi. D terbukti masih masuk. Banyak perangkat yang sesinya mungkin masih aktif ialah ...
 
-A. 3 atau 4
-B. selalu 3
-C. selalu 0
-D. 1 atau 2
 
-**Kunci: D.** D pasti aktif; C bisa aktif atau sudah tidak, karena belum diperiksa. A/B sudah keluar. Jadi jumlah yang mungkin satu atau dua, bukan menebak semua jendela mempunyai akibat sama.
+![Ilustrasi nasihat keamanan](gambar/revisi-digital2-aman-065.png)
 
-## 66. Sulit
+ Empat kartu P,Q,R,S memiliki catatan hasil pemeriksaan pada tabel. Berapa banyak kartu yang mungkin sudah sesuai?
 
-Permainan kartu memakai tiga tempat berurutan. Tiap tempat diisi merah atau biru; warna boleh berulang. Syaratnya warna pertama dan terakhir berbeda. Banyak susunan yang mungkin ialah ...
+- **A.** 1 atau 2
+- **B.** 3 atau 4
+- **C.** Selalu 4
+- **D.** 2 atau 3
 
-A. 4
-B. 8
-C. 2
-D. 6
+**Kunci: D.** P dan Q pasti sesuai. R bisa sesuai atau tidak, S tidak sesuai. Jadi dua atau tiga, bukan empat.
 
-**Kunci: A.** Jika awal merah, akhir harus biru dan tengah punya dua pilihan. Jika awal biru, akhir merah dan tengah juga dua pilihan. Total empat. Kartu mainan ini bukan contoh sandi akun.
+## 66. Sulit — ID 52972
 
-## 67. Sulit
+Kartu pesan P dan Q membahas privasi, R dan S membahas bantuan orang dewasa. Poster harus memakai tepat satu kartu dari tiap kelompok. Berapa pasangan berbeda yang bisa dipilih?
 
-Tiga kartu mainan bergambar bulan, bintang, dan awan disusun berurutan, masing-masing sekali. Bulan harus lebih dulu daripada bintang, sedangkan awan boleh di mana saja. Banyak susunan yang memenuhi ialah ...
+- **A.** 4
+- **B.** 2
+- **C.** 6
+- **D.** 8
 
-A. 2
-B. 4
-C. 3
-D. 6
+**Kunci: A.** Dua pilihan privasi masing-masing dapat dipasangkan dengan dua pilihan bantuan. Pasangan P-R, P-S, Q-R, Q-S membuat empat.
 
-**Kunci: C.** Susunannya bulan–bintang–awan, bulan–awan–bintang, dan awan–bulan–bintang. Ada tiga; bulan lebih dulu tidak berarti harus tepat berdampingan dengan bintang.
+## 67. Sulit — ID 52974
 
-## 68. Sulit
+Empat kartu nasihat yang disetujui guru: A menjaga rahasia, B meminta bantuan, C menghormati izin, D menjaga rahasia dan meminta bantuan. Poster harus memuat tiga pesan dengan dua kartu yang berbeda. Pasangan yang memenuhi ialah ...
 
+- **A.** A dan B
+- **B.** A dan C
+- **C.** C dan D
+- **D.** B dan D
 
+**Kunci: C.** Hanya D memuat dua pesan sekaligus. C menambahkan pesan izin, sehingga ketiga pesan lengkap. Pilihan lain kehilangan satu pesan.
 
-![Ilustrasi soal](gambar/07-kartu-main.png)
+## 68. Sulit — ID 52976
 
- Pada permainan kartu, P dibalik urutannya sekali, lalu ditambah bulan di ujung kanan. Q tidak dibalik dan juga ditambah bulan di ujung kanan. Perbandingan hasil akhirnya ialah ...
 
-A. sama-sama bulan–bintang–bulan
-B. P menjadi bintang–bulan–bulan, Q bulan–bintang–bulan
-C. keduanya kembali tepat sama dengan kartu P asli
-D. hasil P mempunyai satu gambar lebih sedikit daripada hasil Q
 
-**Kunci: A.** P semula bintang–bulan, dibalik menjadi bulan–bintang lalu ditambah bulan. Q sejak awal bulan–bintang lalu mendapat bulan. Keduanya menjadi urutan sama dengan tiga gambar.
+![Ilustrasi nasihat keamanan](gambar/revisi-digital2-aman-068.png)
 
-## 69. Sulit
+ Dua kartu P dan Q mempunyai tanda U untuk isi umum dan I untuk izin, seperti pada gambar. Kartu mana memenuhi kedua syarat untuk dipajang?
 
-Dalam simulasi, rahasia akun A sama dengan B; rahasia B sama dengan C. Rahasia D berbeda dari C dan sama dengan E. Foto memperlihatkan rahasia C. Akun yang memakai rahasia yang sama dengan yang terlihat pada foto ialah ...
+- **A.** P saja
+- **B.** Q saja
+- **C.** P dan Q
+- **D.** Tidak satu pun
 
-A. D dan E
-B. C dan D
-C. A, B, dan C
-D. C saja
+**Kunci: A.** P mempunyai kedua tanda, sedangkan Q hanya menyatakan isi umum. Izin Q belum ada pada catatan.
 
-**Kunci: C.** A sama dengan B, dan B sama dengan C, sehingga ketiganya memakai rahasia yang sama. D berbeda dari C; E sama dengan D, jadi E juga tidak memakai rahasia C pada model ini.
+## 69. Sulit — ID 52978
 
-## 70. Sulit
+Lima kartu A,B,C,D,E berasal dari dua bahan nasihat yang disiapkan guru. A,B,C mengutip bahan pertama; D,E mengutip bahan kedua. Seorang murid mengira lima kartu merupakan lima sumber nasihat mandiri. Apa penilaian yang tepat?
 
-Tina masuk pada perangkat P dan Q. Ia keluar dari P, lalu guru memeriksa P sudah keluar. Q belum disentuh lagi. Pernyataan yang didukung pemeriksaan itu ialah ...
+- **A.** Ada lima sumber berbeda karena setiap kartu memiliki nama sendiri.
+- **B.** Ada satu sumber karena semua kartu tentang keamanan.
+- **C.** Ada dua sumber asal, meskipun lima kartu tersedia.
+- **D.** Ada tiga sumber karena bahan pertama memiliki tiga kartu.
 
-A. P dan Q pasti sudah keluar
-B. P harus masih aktif karena Q pernah digunakan
-C. P sudah keluar; status Q belum dibuktikan oleh pemeriksaan P
-D. Q pasti tidak pernah dipakai Tina
+**Kunci: C.** Tiga kartu mengutip sumber yang sama dan dua mengutip sumber lainnya. Jumlah salinan bukan jumlah sumber mandiri.
 
-**Kunci: C.** Bukti dari satu perangkat tidak langsung mewakili perangkat lain. Jangan menyimpulkan bagaimana layanan menangani sesi Q tanpa pemeriksaan yang sesuai.
+## 70. Sulit — ID 52980
 
-## 71. Sulit
+Poster P dan Q memiliki judul sama. P telah diperiksa dan sesuai privasi; Q belum diperiksa. Dua pernyataan: A “judul P dan Q sama”; B “keduanya sudah sesuai privasi”. Penilaian yang tepat ialah ...
 
-Pesan memakai nama guru, meminta kode masuk, dan mengatakan jangan bertanya langsung kepada guru. Kamu mengenal guru itu di sekolah. Langkah yang menilai identitas tanpa membocorkan kode ialah ...
+- **A.** A dan B pasti benar.
+- **B.** A pasti salah, B benar.
+- **C.** A didukung; B belum didukung.
+- **D.** A dan B pasti salah.
 
-A. minta teman mencoba kode pada tautan pesan
-B. balas dengan sandi lalu tanyakan nama lengkapnya
-C. tanyakan langsung kepada guru melalui saluran yang sudah dikenal bersama pendamping
-D. kirim sebagian kode agar pengirim membuktikan sisanya
+**Kunci: C.** Judul sama tercatat langsung. Pemeriksaan P tidak menjadi bukti bahwa Q sudah sesuai; B belum terkonfirmasi.
 
-**Kunci: C.** Permintaan melarang pemeriksaan bukan bukti identitas. Memakai saluran yang sudah dikenal membantu memastikan pesan tanpa memberikan kode, sebagian maupun lengkap.
+## 71. Sulit — ID 52982
 
-## 72. Sulit
+Saat anak menerima pesan yang mengaku dari sekolah dan membuatnya khawatir, apa cara yang menjaga keamanan sekaligus memastikan sumber?
 
-Dalam simulasi, mengganti sandi tidak mengakhiri sesi yang sudah terbuka. Sandi lama terlihat umum, dan satu sesi terbuka pada perangkat pinjaman. Pendamping ingin rahasia bocor tak berlaku lagi dan sesi pinjaman selesai. Dua tindakan yang diperlukan ialah ...
+- **A.** Nilai pesan cukup dari nama pengirim yang tertulis.
+- **B.** Simpulkan pesan resmi karena topiknya tentang sekolah.
+- **C.** Minta guru yang dikenal atau orang tua memeriksa melalui cara resmi, tanpa memberikan rahasia akun.
+- **D.** Percayai pesan yang terlihat paling rapi.
 
-A. mengganti nama tugas lalu meredupkan layar
-B. mengganti sandi melalui cara resmi dan mengakhiri sesi perangkat pinjaman
-C. mengunci perangkat sendiri saja
-D. mengganti sandi saja lalu menganggap semua selesai
+**Kunci: C.** Verifikasi melalui pihak tepercaya, bukan berdasarkan tampilan atau nama semata. Rahasia akses tetap dijaga.
 
-**Kunci: B.** Tujuan pertama ditangani dengan pengganti rahasia bocor. Tujuan kedua memerlukan pengakhiran sesi pinjaman, karena aturan simulasi menyebut perubahan sandi tidak menutupnya.
+## 72. Sulit — ID 52984
 
-## 73. Sulit
+Satu bahan tugas pernah memuat informasi pribadi, sementara anak juga khawatir terhadap keamanan akun. Guru telah menyiapkan bahan alternatif untuk tugas. Apa yang masih perlu dilakukan?
 
-Ada tujuh foto. Empat memuat sandi dan tiga memuat kode masuk. Tepat dua foto memuat keduanya. Setiap foto yang memuat sedikitnya satu rahasia perlu diperbaiki. Paling sedikit berapa foto berbeda yang perlu diperbaiki?
+- **A.** Karya alternatif membuktikan akun sudah aman tanpa pemeriksaan.
+- **B.** Gunakan alternatif yang disetujui dan minta pendamping serta pengelola resmi menangani kekhawatiran akun.
+- **C.** Masalah akun pasti selesai hanya karena judul berubah.
+- **D.** Keduanya tidak perlu dibicarakan setelah tugas selesai.
 
-A. 2
-B. 7
-C. 4
-D. 5
+**Kunci: B.** Alternatif melindungi bahan berikutnya. Kekhawatiran akun merupakan masalah berbeda dan perlu bantuan pihak berwenang.
 
-**Kunci: D.** Empat ditambah tiga menghitung dua foto yang sama dua kali. Kurangi dua hitungan rangkap: 4+3−2=5 foto berbeda. Dua jenis rahasia dalam satu foto tidak berarti dua foto.
+## 73. Sulit — ID 52986
 
-## 74. Sulit
 
-Guru memberi aturan: jika lupa akses, hubungi pendamping resmi; jika ada pesan meminta rahasia, jangan balas rahasia dan minta pemeriksaan. Luki lupa akses dan menerima tawaran bantuan dari akun tak dikenal yang meminta kode. Rencana yang memenuhi kedua aturan ialah ...
 
-A. meminta pendamping resmi membantu pemulihan sambil tidak mengirim kode ke akun itu
-B. menunggu hadiah tanpa memberi tahu pendamping
-C. mencoba akun teman sambil membalas tawaran
-D. mengirim kode karena sedang lupa akses
+![Ilustrasi nasihat keamanan](gambar/revisi-digital2-aman-073.png)
 
-**Kunci: A.** Dua kondisi terjadi bersamaan. Pemulihan tetap lewat pendamping resmi dan permintaan rahasia dari akun tak dikenal tidak dituruti. Kebutuhan bantuan tidak menghapus aturan menjaga kode.
+ Tujuh calon bahan belajar ditinjau dengan jumlah kekurangan pada tabel. Berapa kartu berbeda belum siap?
 
-## 75. Sulit
+- **A.** 2
+- **B.** 4
+- **C.** 7
+- **D.** 5
 
-Di simulasi kelas, akses tugas boleh diberikan jika pengguna mendapat izin dan akun yang dipilih sesuai kegiatan. P mempunyai izin tetapi memilih akun pribadi guru; Q memilih akun kegiatan tetapi belum mendapat izin; R memenuhi keduanya. Pilihan yang memenuhi aturan ialah ...
+**Kunci: D.** Empat ditambah tiga menghitung dua kartu berulang. Kurangi dua, sehingga lima belum siap karena sedikitnya satu persoalan.
 
-A. P dan R
-B. R saja
-C. Q dan R
-D. P dan Q
+## 74. Sulit — ID 52988
 
-**Kunci: B.** Izin pengguna dan kesesuaian akun harus hadir bersamaan. P dan Q masing-masing baru memenuhi satu syarat, sehingga belum cukup.
+Luki belum dapat menggunakan akun belajar. Ia juga menerima pesan dari pengirim yang belum dikenal yang meminta informasi rahasia. Rencana yang memenuhi kedua kebutuhan ialah ...
 
-## 76. Sulit
+- **A.** Jaga rahasia dan minta orang tua serta pengelola resmi menangani masalah akun dan pesan.
+- **B.** Nilai tawaran bantuan hanya dari kecepatan balasan.
+- **C.** Anggap pesan otomatis benar karena sedang membutuhkan bantuan.
+- **D.** Tunda pembicaraan dengan semua orang dewasa.
 
-Guru memeriksa tiga laporan tentang dua perangkat: “A sudah keluar”, “B sudah keluar”, “keduanya masih masuk”. Dalam simulasi ini status tiap perangkat hanya masuk atau keluar. Dapatkah tepat dua laporan itu benar?
+**Kunci: A.** Kebutuhan akses tidak menghapus kewajiban menjaga rahasia. Pendamping tepercaya dapat membantu kedua masalah melalui cara resmi.
 
-A. Dapat, hanya jika A masih masuk dan B keluar
-B. Tidak, selalu tepat satu benar
-C. Dapat, jika A dan B sama-sama sudah keluar
-D. Dapat, hanya jika A keluar dan B masih masuk
+## 75. Sulit — ID 52990
 
-**Kunci: C.** Jika A/B keluar, dua laporan pertama benar dan laporan ketiga salah. Jika hanya satu keluar, hanya satu laporan benar. Jika keduanya masuk, hanya laporan ketiga benar. Tepat dua benar terjadi saat keduanya keluar.
+Tiga bahan untuk poster keamanan: P sudah disetujui tetapi belum diperiksa isinya; Q isinya telah diperiksa dan sesuai, tetapi izin belum ada; R isi dan izinnya sesuai. Pilihan yang sudah memiliki bukti lengkap ialah ...
 
-## 77. Sulit
+- **A.** P dan R
+- **B.** R saja
+- **C.** Q dan R
+- **D.** P dan Q
 
-Tiga kartu mainan disusun dari merah dan biru. Setiap dua kartu yang bersebelahan wajib berbeda warna. Warna boleh dipakai lagi jika tidak berdampingan. Banyak susunan yang mungkin ialah ...
+**Kunci: B.** Kesiapan memerlukan isi sesuai dan izin pada bahan yang sama. P dan Q masing-masing belum memenuhi satu syarat.
 
-A. 8
-B. 3
-C. 4
-D. 2
+## 76. Sulit — ID 52992
 
-**Kunci: D.** Jika mulai merah, berikutnya harus biru lalu merah. Jika mulai biru, berikutnya merah lalu biru. Hanya merah–biru–merah dan biru–merah–biru memenuhi semua syarat.
+Kartu P dan Q masing-masing mungkin sudah diperiksa atau belum diperiksa. Tiga klaim ialah “P sudah diperiksa”, “Q sudah diperiksa”, dan “keduanya belum diperiksa”. Tepat dua klaim benar. Apa yang pasti?
 
-## 78. Sulit
+- **A.** P saja sudah diperiksa.
+- **B.** Q saja sudah diperiksa.
+- **C.** P dan Q sudah diperiksa.
+- **D.** P dan Q belum diperiksa.
 
-Empat perangkat P/Q/R/S diperiksa sekali masing-masing. P harus sebelum R; R sebelum Q; S juga sebelum Q. Banyak urutan pemeriksaan yang memenuhi ialah ...
+**Kunci: C.** Jika keduanya diperiksa, dua klaim pertama benar. Jika hanya satu, hanya satu benar. Jika belum keduanya, hanya klaim ketiga benar. Tepat dua benar hanya pada kondisi pertama.
 
-A. 2
-B. 3
-C. 6
-D. 4
+## 77. Sulit — ID 52994
 
-**Kunci: B.** Q harus terakhir karena P melalui R, R, dan S mendahuluinya. Tiga urutan sisanya ialah P–R–S, P–S–R, S–P–R. Jadi urutan lengkapnya P–R–S–Q, P–S–R–Q, dan S–P–R–Q.
 
-## 79. Sulit
 
-Dalam permainan mainan, kartu rahasia mempunyai dua tempat, masing-masing merah atau biru. Sebelum petunjuk dibuka, ada empat susunan. Guru membuka petunjuk “tempat pertama merah”. Banyak susunan yang masih sesuai petunjuk ialah ...
+![Ilustrasi nasihat keamanan](gambar/revisi-digital2-aman-077.png)
 
-A. 1
-B. 4
-C. 3
-D. 2
+ Empat kartu bertema keamanan memiliki catatan judul dan izin pada tabel. Klaim P: “Semua kartu berjudul diizinkan.” Klaim Q: “Hanya kartu berjudul yang diizinkan.” Kartu mana masing-masing membantah P dan Q?
 
-**Kunci: D.** Tempat pertama sudah tetap merah. Tempat kedua bisa merah atau biru, sehingga tinggal dua susunan. Ini menunjukkan petunjuk membatasi kemungkinan dalam permainan, bukan cara mencoba akun nyata.
+- **A.** A untuk P, D untuk Q.
+- **B.** C untuk P, B untuk Q.
+- **C.** D untuk P, A untuk Q.
+- **D.** B untuk P, C untuk Q.
 
-## 80. Sulit
+**Kunci: D.** B memiliki judul tetapi belum diizinkan, membantah P. C diizinkan walaupun tidak berjudul, membantah Q.
 
-Pada awalnya ada dua salinan catatan sandi, di A dan B. Dalam simulasi, B menyalin ke C, lalu A dan B menghapus catatannya. Belum ada tindakan lain. Apakah rahasia itu pasti tidak tersisa dalam simulasi?
+## 78. Sulit — ID 52996
 
-A. Ya, karena pemilik A sudah menghapus
-B. Tidak, masih ada catatan di C
-C. Ya, karena dua penghapusan lebih banyak dari satu penyalinan
-D. Tidak, karena catatan pasti kembali ke A secara otomatis
+Empat kartu topik untuk buku keamanan: P privasi, R rasa hormat, S bantuan, Q rangkuman. R harus sesudah P; Q sesudah R dan S. Berapa susunan yang mungkin?
 
-**Kunci: B.** Ikuti tempat berkas, bukan hanya membandingkan jumlah tindakan. C menerima salinan sebelum A/B menghapus; salinan C belum dihapus.
+- **A.** 2
+- **B.** 3
+- **C.** 4
+- **D.** 6
 
-## 81. Sulit
+**Kunci: B.** Q harus terakhir. Tiga kartu awal dapat disusun P-R-S, P-S-R, atau S-P-R sambil menjaga P sebelum R.
 
-Guru memilih satu foto untuk dikirim. P memuat karya utuh tetapi catatan sandi masih terlihat; Q tidak memuat rahasia tetapi memakai foto teman tanpa persetujuan; R berisi karya yang diizinkan dan tidak memuat data pribadi atau rahasia. Tanpa perbaikan tambahan, pilihan yang memenuhi semua syarat itu ialah ...
+## 79. Sulit — ID 52998
 
-A. P dan Q
-B. Q dan R
-C. R saja
-D. P dan R
+Katalog bantuan berisi empat kartu. P dan Q telah diperiksa oleh guru, R belum, S belum. Hanya P dinyatakan sesuai; Q tidak sesuai. Berapa banyak kartu yang mungkin sesuai setelah semua diperiksa?
 
-**Kunci: C.** Ketiadaan rahasia bukan satu-satunya syarat. P bermasalah pada sandi, Q pada persetujuan, sedangkan R memenuhi kedua pemeriksaan yang disebut.
+- **A.** 0 sampai 4
+- **B.** Pasti 1
+- **C.** Pasti 3
+- **D.** 1, 2, atau 3
 
-## 82. Sulit
+**Kunci: D.** P sudah sesuai dan Q tidak. R/S masing-masing mungkin sesuai atau tidak. Jumlah total bisa satu, dua, atau tiga.
 
-Dalam simulasi, akun ditandai sudah keluar hanya setelah layar menampilkan konfirmasi keluar. P menutup jendela tanpa konfirmasi; Q menekan keluar dan mendapat konfirmasi; R hanya membuat layar gelap. Bukti yang cukup menurut aturan simulasi ialah ...
+## 80. Sulit — ID 53000
 
-A. ketiganya
-B. P dan R
-C. Q saja
-D. P dan Q
+Guru membuat tiga lembar nasihat dari satu poster yang sudah disetujui untuk kelas. Satu lembar dipajang, dua disimpan. Apakah jumlah tiga lembar berarti ada izin untuk tiga tujuan berbeda?
 
-**Kunci: C.** Aturan bukti sudah dinyatakan: perlu konfirmasi keluar. Q mempunyai bukti itu; keadaan P/R belum cukup. Ini bukan klaim semua aplikasi memakai tampilan konfirmasi yang sama.
+- **A.** Ya; setiap lembar otomatis mendapat tujuan baru.
+- **B.** Tidak; semua lembar tetap mengikuti satu persetujuan tujuan kelas.
+- **C.** Ya; dua lembar yang disimpan sudah pasti boleh digunakan umum.
+- **D.** Tidak; poster tidak mungkin mempunyai izin sama sekali.
 
-## 83. Sulit
+**Kunci: B.** Salinan tidak memperluas cakupan izin. Periksa tujuan bila ingin memakai karya pada kegiatan berbeda.
 
-Empat foto diperiksa. P berisi sandi, Q kode masuk, R keduanya, S tidak keduanya. Pengelola ingin semua foto yang memuat rahasia tidak dikirim. Foto yang perlu ditahan ialah ...
+## 81. Sulit — ID 53002
 
-A. S saja
-B. R saja
-C. P, Q, dan R
-D. P dan Q saja
+Poster kelas harus membahas keamanan, tidak memuat informasi pribadi dan telah disetujui guru. P tepat topik dan disetujui tetapi privasi belum sesuai; Q sesuai privasi serta topik tetapi belum disetujui; R memenuhi semuanya; S izin dan privasi sesuai tetapi membahas lagu. Calon yang siap ialah ...
 
-**Kunci: C.** Satu rahasia saja sudah cukup untuk menahan foto. R tidak dihitung sebagai dua foto walaupun memuat dua jenis rahasia. S tidak memiliki masalah itu menurut cerita.
+- **A.** P dan Q
+- **B.** Q dan R
+- **C.** R saja
+- **D.** R dan S
 
-## 84. Sulit
+**Kunci: C.** Hanya R memenuhi tiga ketentuan sekaligus. P kurang privasi, Q kurang izin, S tidak tepat topik.
 
-Guru punya waktu dua tindakan sebelum perangkat dipinjamkan. Dalam simulasi, P menyimpan tugas, Q keluar akun, R mengubah warna layar, S mengganti nama folder. Tugas belum disimpan dan sesi masih aktif. Pasangan yang menyelesaikan dua kebutuhan ialah ...
+## 82. Sulit — ID 53004
 
-A. P lalu Q
-B. R lalu S
-C. S lalu P
-D. Q lalu R
+Guru memerlukan bukti judul, persetujuan, dan hasil cek privasi sebuah karya. A mencatat judul dan izin, B mencatat hasil privasi, C mencatat judul saja, D mencatat izin dan hasil privasi. Kartu catatan merujuk karya yang sama. Pilihan dua catatan yang tidak cukup ialah ...
 
-**Kunci: A.** Tugas perlu disimpan sebelum sesi diakhiri. P lalu Q memenuhi keduanya. Perubahan tampilan atau nama folder bukan pengganti simpan dan keluar.
+- **A.** A dan B
+- **B.** C dan D
+- **C.** A dan C
+- **D.** A dan D
 
-## 85. Sulit
+**Kunci: C.** A dan C bersama hanya memuat judul dan izin, tanpa hasil privasi. Pasangan lain mencakup tiga informasi.
 
-Tiga perangkat P/Q/R masing-masing berada pada satu status berbeda: masuk, terkunci tetapi masih masuk, atau sudah keluar. P layarnya dapat menampilkan tugas tanpa pembuka layar. Q belum keluar tetapi memerlukan pembuka layar. Status R ialah ...
+## 83. Sulit — ID 53006
 
-A. terkunci tetapi masih masuk
-B. sudah keluar
-C. pasti mati dan rusak
-D. masuk tanpa kunci
 
-**Kunci: B.** P menempati masuk tanpa kunci, Q terkunci tetapi masih masuk. Karena setiap status dipakai sekali, R mendapat status sudah keluar. Tidak ada status rusak dalam aturan soal.
 
-## 86. Sulit
+![Ilustrasi nasihat keamanan](gambar/revisi-digital2-aman-083.png)
 
-Dalam permainan kartu, tiga tempat diisi satu merah dan dua biru. Kartu dengan warna sama tidak dibedakan sebagai benda berbeda. Banyak susunan berbeda yang mungkin ialah ...
+ Empat kartu bahan memiliki catatan izin dan privasi yang berbeda. Kartu mana perlu ditunda sebelum penggunaan?
 
-A. 6
-B. 3
-C. 2
-D. 4
+- **A.** P dan Q saja
+- **B.** R saja
+- **C.** P,Q,R
+- **D.** S saja
 
-**Kunci: B.** Merah dapat berada di awal, tengah, atau akhir: merah–biru–biru, biru–merah–biru, biru–biru–merah. Menukar dua biru tidak menghasilkan susunan baru.
+**Kunci: C.** Satu kekurangan cukup membuat kartu belum siap. P, Q, dan R masing-masing belum memenuhi setidaknya satu syarat; S sudah cocok.
 
-## 87. Sulit
+## 84. Sulit — ID 53008
 
-Laporan menyebut tiga akun memakai sandi berbeda satu sama lain. Sandi satu akun bocor. Apakah laporan itu membuktikan dua akun lain pasti aman dari semua masalah?
+Empat kartu nasihat P,Q,R,S. P dan Q mengingatkan menjaga rahasia; R meminta bantuan; S membahas privasi dan bantuan. Poster membutuhkan pesan menjaga rahasia, privasi, dan bantuan dalam dua kartu. Semua pasangan yang memenuhi ialah ...
 
-A. Ya; sandi berbeda menjamin tidak ada masalah apa pun
-B. Ya; dua akun lain otomatis keluar dari semua perangkat
-C. Tidak; berarti ketiga sandi pasti sudah bocor
-D. Tidak; hanya diketahui keduanya tidak memakai sandi bocor yang sama
+- **A.** P dan S atau Q dan S
+- **B.** P dan R atau Q dan R
+- **C.** P dan Q atau R dan S
+- **D.** Hanya R dan S
 
-**Kunci: D.** Sandi berbeda membatasi satu jenis hubungan kebocoran, tetapi tidak membuktikan semua aspek keamanan akun lain. Dua akun lain tetap perlu dijaga tanpa menyatakan sandinya pasti bocor.
+**Kunci: A.** S satu-satunya kartu yang membahas privasi, sekaligus bantuan. P atau Q menambahkan pesan menjaga rahasia.
 
-## 88. Sulit
+## 85. Sulit — ID 53010
 
-Sesi A berakhir pukul 9, sesi B pukul 10, dan sesi C pukul 11. Ketiganya mulai sebelum pukul 8 dan tidak dibuka kembali. Tepat pukul 10.30, berapa sesi yang masih berjalan?
+Tiga kartu P,Q,R masing-masing mempunyai satu jenis berbeda: informasi umum, informasi pribadi, atau nasihat keamanan. P memuat nasihat keamanan, Q bukan informasi umum. Jenis R ialah ...
 
-A. 2
-B. 1
-C. 0
-D. 3
+- **A.** Informasi pribadi
+- **B.** Informasi umum
+- **C.** Nasihat keamanan
+- **D.** Belum ada jenis
 
-**Kunci: B.** A dan B sudah berakhir sebelum 10.30, sedangkan C baru berakhir pukul 11. Jadi masih satu sesi. Perhatikan batas waktunya, bukan urutan huruf saja.
+**Kunci: B.** P menempati nasihat. Karena tiap jenis hanya sekali, Q harus pribadi. R mendapat jenis umum.
 
-## 89. Sulit
+## 86. Sulit — ID 53012
 
-Pada permainan kartu, susunan P adalah merah–biru–merah. Mula-mula kartu pertama dan kedua bertukar tempat, lalu kartu kedua dan ketiga bertukar. Susunan akhirnya ialah ...
+Buku A telah disetujui guru sebagai bahan nasihat. Dua lembar B dan C sama-sama mengutip A, sedangkan D adalah bahan lain yang disetujui. Guru ingin dua bacaan dari sumber asal berbeda. Pasangan mana memenuhi?
 
-A. biru–merah–merah
-B. merah–biru–merah
-C. merah–merah–biru
-D. biru–biru–merah
+- **A.** A dan B
+- **B.** B dan D
+- **C.** B dan C
+- **D.** A dan C
 
-**Kunci: A.** Setelah pertukaran pertama menjadi biru–merah–merah. Pertukaran kedua menukar dua merah sehingga tampilannya tetap sama. Warna yang sama membuat pertukaran tidak selalu tampak mengubah susunan.
+**Kunci: B.** B berasal dari A dan D berasal dari sumber lain. Pasangan lain hanya mengulang satu sumber.
 
-## 90. Sulit
+## 87. Sulit — ID 53014
 
-Anak menerima pesan yang tahu judul tugasnya, tetapi meminta sandi. Judul tugas telah diumumkan pada papan sekolah. Mengapa mengetahui judul belum membuktikan pengirim resmi?
+Orang tua membantu menjaga rahasia akun dengan baik. Seorang murid menyimpulkan “Sekarang tidak ada risiko digital apa pun”. Apa penilaian tepat?
 
-A. Orang lain dapat mengetahui informasi yang diumumkan itu
-B. Judul tugas merupakan kata sandi semua akun
-C. Menulis judul otomatis memberi izin masuk
-D. Hanya guru dapat membaca papan sekolah
+- **A.** Kesimpulan itu tepat karena satu tindakan menjamin semua keamanan.
+- **B.** Kesimpulan itu salah karena menjaga rahasia tidak pernah berguna.
+- **C.** Seluruh risiko hilang jika perangkat baru.
+- **D.** Kebiasaan itu membantu melindungi akses, tetapi tidak membuktikan seluruh risiko hilang.
 
-**Kunci: A.** Informasi umum tidak menjadi bukti rahasia identitas pengirim. Periksa melalui pendamping atau saluran guru yang sudah dikenal tanpa memberikan sandi.
+**Kunci: D.** Kerahasiaan akses merupakan satu bagian keamanan. Tetap berhati-hati, menghormati privasi, dan meminta bantuan saat ada masalah.
 
-## 91. Sulit
+## 88. Sulit — ID 53016
 
-Dalam simulasi kelas, tiga foto A/B/C disimpan di dua folder. A ada di folder 1 dan 2; B hanya di 1; C hanya di 2. Hanya A memuat catatan sandi. Menghapus folder 1 saja masih menyisakan foto yang memuat sandi pada ...
+Pada catatan awal, tiga bahan P,Q,R belum diperiksa. Catatan kedua menyebut P dan Q telah diperiksa dan sesuai, R belum diperiksa. Catatan ketiga menegaskan R juga telah diperiksa tetapi belum sesuai. Berapa bahan yang telah diperiksa dan sesuai pada catatan terakhir?
 
-A. tidak ada folder
-B. folder 2, hanya C
-C. folder 1, hanya B
-D. folder 2, berupa A
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 0
 
-**Kunci: D.** A mempunyai dua salinan pada folder berbeda. Menghapus folder 1 menghilangkan salinan di sana, tetapi A pada folder 2 masih ada. B/C tidak memuat sandi pada keterangan soal.
+**Kunci: B.** Ketiga bahan telah diperiksa, tetapi hanya P dan Q memenuhi ketentuan. Pemeriksaan dan hasil sesuai berbeda.
 
-## 92. Sulit
+## 89. Sulit — ID 53018
 
-Empat catatan status bertuliskan “P keluar”, “Q keluar”, “P dan Q keluar”, “P masih masuk”. Pada simulasi ini tepat tiga catatan benar. Status P dan Q ialah ...
+Poster versi1 memiliki label “belum diperiksa” dan tema keamanan. Versi2 memiliki judul baru serta catatan guru “sumber telah diperiksa, sesuai”. Belum ada catatan persetujuan karya. Apa yang dapat disimpulkan?
 
-A. keduanya keluar
-B. P masuk, Q keluar
-C. P keluar, Q masuk
-D. keduanya masuk
+- **A.** Sumber versi2 sudah diperiksa dengan hasil sesuai, tetapi izin karya belum diketahui.
+- **B.** Judul baru membuktikan izin karya ada.
+- **C.** Semua isi versi1 pasti tidak sesuai.
+- **D.** Sumber dan izin versi2 pasti sama-sama lengkap.
 
-**Kunci: A.** Jika keduanya keluar, tiga catatan pertama benar dan yang terakhir salah. Tiga keadaan lain masing-masing memberi satu, dua, atau satu catatan benar, sehingga tidak memenuhi tepat tiga.
+**Kunci: A.** Catatan baru memberi bukti sumber, bukan bukti izin. Perubahan judul juga tidak menggantikan persetujuan.
 
-## 93. Sulit
+## 90. Sulit — ID 53020
 
-Ada dua kebutuhan: mencegah orang lain membaca catatan rahasia di meja dan mengakhiri sesi akun pada tablet. Menyimpan catatan di tempat yang dikelola aman oleh guru menyelesaikan kebutuhan pertama. Mengapa masih perlu keluar akun?
+Pesan menyebut judul gambar yang pernah diumumkan di kelas. Pesan kemudian meminta rahasia akun. Apakah judul yang cocok membuktikan sumber pesan resmi?
 
-A. Melindungi catatan tidak mengubah status sesi pada tablet
-B. Keluar akun membuat catatan otomatis terbaca
-C. Dua kebutuhan selalu selesai dengan satu tindakan apa pun
-D. Memindahkan kertas pasti menghapus semua akun
+- **A.** Tidak; informasi umum bukan bukti identitas. Minta bantuan pendamping dan jangan berikan rahasia.
+- **B.** Ya; semua orang yang tahu judul pasti pengelola resmi.
+- **C.** Ya; judul gambar otomatis merupakan persetujuan akses.
+- **D.** Tidak; semua pesan yang membahas karya pasti palsu.
 
-**Kunci: A.** Letak catatan dan sesi akun merupakan dua jalur akses berbeda. Perbaikan satu bagian tidak dengan sendirinya memperbaiki bagian lain.
+**Kunci: A.** Kecocokan judul bukan jaminan sumber. Periksa melalui pihak yang dikenal, tanpa membagikan informasi rahasia.
 
-## 94. Sulit
+## 91. Sulit — ID 53022
 
-Permainan kartu mempunyai dua tempat. Tempat pertama boleh merah atau biru; tempat kedua boleh bulan, awan, atau bintang. Setiap pilihan pertama boleh dipasangkan dengan setiap pilihan kedua. Banyak kartu lengkap berbeda ialah ...
+Kartu P menjelaskan menjaga rahasia dan memeriksa sumber; Q menjelaskan memeriksa sumber; R menghormati izin; S meminta bantuan. Tugas pertama meminta pesan menjaga rahasia dan memeriksa sumber. Tugas kedua meminta izin dan bantuan. Berapa kartu paling sedikit total untuk kedua tugas?
 
-A. 6
-B. 2
-C. 5
-D. 3
+- **A.** 2, yaitu Q,R.
+- **B.** 2, yaitu P,S.
+- **C.** 4, semua kartu wajib.
+- **D.** 3, yaitu P,R,S.
 
-**Kunci: A.** Untuk merah ada tiga pasangan, untuk biru juga tiga. Total 3+3=6. Menjumlahkan banyak pilihan tempat saja menghasilkan lima, tetapi belum menghitung semua pasangan lengkap.
+**Kunci: D.** P sendirian mencakup dua kebutuhan pertama. R dan S diperlukan untuk dua kebutuhan kedua. Q tidak menambah topik yang belum ada.
 
-## 95. Sulit
+## 92. Sulit — ID 53024
 
-Dalam simulasi, guru mencoba mengakhiri sesi P dan Q. Catatan kemudian menunjukkan P berhasil keluar, sedangkan Q gagal keluar karena sambungan terputus dan masih aktif. Tindakan yang perlu ditindaklanjuti ialah ...
+Dua kartu P dan Q masing-masing sudah diperiksa atau belum. Empat klaim: P sudah diperiksa; Q sudah diperiksa; keduanya sudah diperiksa; P belum diperiksa. Tepat tiga klaim benar. Keadaan P/Q ialah ...
 
-A. mengubah nama Q agar sesi dianggap selesai
-B. menganggap perintah sudah cukup tanpa memeriksa hasil
-C. memeriksa dan mengakhiri sesi Q melalui pengelola resmi
-D. mengulang penyimpanan tugas P sebagai pengganti keluar Q
+- **A.** Keduanya sudah diperiksa.
+- **B.** P sudah, Q belum.
+- **C.** P belum, Q sudah.
+- **D.** Keduanya belum diperiksa.
 
-**Kunci: C.** Bedakan perintah yang dicoba dan hasil yang tercapai. Catatan menunjukkan Q masih aktif, jadi tujuan keluar Q belum terpenuhi walaupun perintah pernah diberikan.
+**Kunci: A.** P sudah dan Q sudah membuat tiga klaim pertama benar. Kombinasi lain menghasilkan paling banyak dua klaim benar.
 
-## 96. Sulit
+## 93. Sulit — ID 53026
 
-Dalam simulasi, satu tindakan mengakhiri semua sesi pada satu perangkat. P mempunyai dua sesi, Q satu sesi, R dua sesi, semuanya aktif. Guru sudah berhasil mengakhiri semua sesi di P. Belum ada tindakan pada Q/R. Paling sedikit berapa tindakan lagi diperlukan agar seluruh sesi berakhir?
+Guru memastikan bahan P bebas informasi rahasia. Namun pembuat karya P belum mengizinkan pemakaian pada poster. Mengapa karya itu belum siap?
 
-A. 2
-B. 5
-C. 1
-D. 3
+- **A.** Privasi dan izin merupakan dua syarat berbeda yang harus dipenuhi bersama.
+- **B.** Tidak memuat rahasia selalu menggantikan semua persetujuan.
+- **C.** Izin hanya diperlukan bila warna gambar belum diketahui.
+- **D.** Pemeriksaan privasi pasti salah karena izin belum ada.
 
-**Kunci: A.** Satu tindakan di Q mengakhiri satu sesinya, satu tindakan di R mengakhiri kedua sesinya sekaligus. P sudah selesai. Jadi perlu dua tindakan lagi, bukan menghitung tiga sesi sebagai tiga tindakan.
+**Kunci: A.** Privasi P telah sesuai, tetapi izin belum lengkap. Pilih bahan yang memiliki kedua syarat atau minta persetujuan sebelum memakai.
 
-## 97. Sulit
+## 94. Sulit — ID 53028
 
-Dalam permainan kartu, R berisi tiga simbol yang semuanya berbeda. S dibuat dengan membalik urutan R. Mengapa R dan S tidak mungkin sama persis?
+Kartu A/B berisi narasi tentang meminta bantuan; C/D/E berisi gambar yang menjelaskan menghormati privasi. Semuanya disetujui. Poster perlu satu narasi dan satu gambar. Berapa pasangan berbeda yang dapat dibuat?
 
-A. Simbol tengah pasti hilang
-B. Setiap susunan tiga simbol sama saat dibalik
-C. Pembalikan selalu menambah satu simbol
-D. Simbol pertama R berpindah ke akhir dan berbeda dari simbol terakhir R
+- **A.** 6
+- **B.** 2
+- **C.** 3
+- **D.** 5
 
-**Kunci: D.** Jika semua simbol berbeda, dua ujung berbeda. Pembalikan menukar kedua ujung, sehingga urutannya berubah walaupun simbol tengah tetap. Ini alasan tentang susunan, bukan tebakan sandi nyata.
+**Kunci: A.** Dua narasi masing-masing dapat dipasangkan dengan tiga gambar. Total enam pasangan, bukan sekadar jumlah lima kartu.
 
-## 98. Sulit
+## 95. Sulit — ID 53030
 
-Kebocoran sandi diketahui pukul 8. Pendamping mengganti sandi resmi pukul 9. Dalam simulasi, sesi lama tetap aktif sampai diakhiri; sesi pinjaman baru diakhiri pukul 10. Pada pukul 9.30, keadaan yang sesuai ialah ...
+Catatan guru menyatakan pemeriksaan P sudah selesai dengan hasil sesuai; pemeriksaan Q telah dimulai tetapi hasilnya belum dicatat. Apa yang harus dilakukan?
 
-A. sesi pinjaman pasti sudah berakhir pukul 9
-B. semua tugas pasti hilang pukul 9
-C. sandi lama belum diganti karena sesi masih aktif
-D. sandi lama sudah diganti, tetapi sesi pinjaman masih aktif
+- **A.** Anggap Q sudah lulus karena pemeriksaan dimulai.
+- **B.** Anggap Q pasti gagal karena belum tercatat.
+- **C.** Minta guru memastikan hasil Q sebelum menyatakan keduanya sesuai.
+- **D.** Ulangi nama P dan Q untuk mengubah status.
 
-**Kunci: D.** Perubahan sandi dan akhir sesi terjadi pada waktu berbeda menurut aturan simulasi. Di antara pukul 9 dan 10, hanya tujuan penggantian sandi yang sudah tercapai.
+**Kunci: C.** Mulai memeriksa tidak sama dengan memperoleh hasil. Catatan Q masih perlu konfirmasi.
 
-## 99. Sulit
+## 96. Sulit — ID 53032
 
-Tiga rencana menangani foto sandi: P menghapus foto dari kiriman berikutnya saja; Q memberi tahu pendamping untuk mengamankan akun dan menangani salinan lama; R membagikan sandi baru dalam foto pengganti. Tujuannya memperbaiki akses serta mengurangi penyebaran rahasia. Rencana yang menangani dua masalah itu tanpa membuat kebocoran baru ialah ...
+Tiga bahan P,Q,R harus memiliki persetujuan dan hasil cek privasi yang sesuai. P memiliki keduanya; Q punya izin tetapi belum ada hasil cek privasi; R telah diperiksa privasinya dan sesuai tetapi izin belum ada. Berapa bahan perlu dibantu guru agar keduanya lengkap?
 
-A. P
-B. Q
-C. R
-D. P dan R
+- **A.** 2, Q dan R.
+- **B.** 1, P saja.
+- **C.** 1, Q saja.
+- **D.** 3, semua bahan.
 
-**Kunci: B.** Q mengarahkan penanganan pada keamanan akun dan salinan yang sudah ada. P hanya memperbaiki kiriman berikutnya, sedangkan R membuka rahasia baru. Pendamping membantu tanpa mengumumkan sandi pengganti.
+**Kunci: A.** P sudah memenuhi dua syarat. Q dan R masing-masing memiliki satu hal yang belum lengkap. Kedua bahan perlu bantuan guru.
 
-## 100. Sulit
+## 97. Sulit — ID 53034
 
-Empat perangkat dipakai untuk tugas. P sudah menyimpan dan keluar; Q sudah menyimpan tetapi masih masuk; R belum menyimpan dan masih masuk; S sudah menyimpan dan terkunci tetapi sesinya masih masuk. Guru ingin semua tugas tersimpan dan semua sesi berakhir. Perangkat yang masih membutuhkan tindakan ialah ...
+Aturan galeri menyatakan setiap bahan yang dipajang telah diperiksa sumber dan privasinya. Kartu P tidak dipajang, lalu guru menjelaskan P sudah lulus kedua pemeriksaan tetapi belum dipilih. Apa yang terjadi pada aturan sebelumnya?
 
-A. Q saja
-B. Q, R, dan S
-C. R saja
-D. P dan S
+- **A.** Aturan pasti salah karena semua bahan yang lulus wajib dipajang.
+- **B.** P pasti belum memiliki hasil pemeriksaan.
+- **C.** P yang tidak dipajang membuktikan semua yang dipajang belum diperiksa.
+- **D.** Aturan tetap dapat benar; tidak dipajang bukan berarti belum lulus.
 
-**Kunci: B.** Q perlu keluar; R perlu simpan lalu keluar; S perlu mengakhiri sesi karena kunci layar belum keluar pada cerita ini. P sudah memenuhi kedua tujuan. Status yang tampak rapi belum tentu menyelesaikan seluruh kebutuhan.
+**Kunci: D.** Aturan hanya menyatakan kondisi bahan yang dipajang, bukan bahwa semua yang lulus wajib dipajang. P dapat lulus tanpa ditampilkan.
+
+## 98. Sulit — ID 53036
+
+Pada catatan pertama, bahan P belum diperiksa. Catatan kedua menyebut P telah diperiksa tetapi belum sesuai. Guru kemudian memilih bahan Q yang sesuai dan disetujui. Manakah kesimpulan tepat?
+
+- **A.** P otomatis sesuai karena Q sudah dipilih.
+- **B.** Keduanya belum diperiksa karena status awal P belum diperiksa.
+- **C.** P dan Q pasti sama karena topiknya serupa.
+- **D.** Q sesuai untuk tugas; P tetap belum sesuai menurut catatan terakhirnya.
+
+**Kunci: D.** Perhatikan catatan tiap bahan. Pemilihan alternatif Q tidak mengubah hasil pemeriksaan P.
+
+## 99. Sulit — ID 53038
+
+Kelas telah memilih media alternatif tanpa informasi pribadi. Seorang anak tetap khawatir rahasia akunnya pernah tersebar. Apa langkah lengkap yang menghormati privasi?
+
+- **A.** Cukup gunakan media alternatif tanpa membicarakan masalah sebelumnya.
+- **B.** Gunakan media alternatif dan minta pendamping serta pengelola resmi membantu kekhawatiran akun.
+- **C.** Nilai keamanan akun dari warna media baru.
+- **D.** Anggap semua orang yang pernah melihat media pasti berbuat buruk.
+
+**Kunci: B.** Bahan baru sudah sesuai; kekhawatiran tentang akun perlu bantuan terpisah. Jangan menyebarkan rahasia atau menyalahkan orang tanpa bukti.
+
+## 100. Sulit — ID 53040
+
+
+
+![Ilustrasi nasihat keamanan](gambar/revisi-digital2-aman-100.png)
+
+ Empat kartu tugas memiliki catatan pada tabel. Kartu yang masih memerlukan bantuan sebelum digunakan ialah ...
+
+- **A.** Q saja
+- **B.** Q,R,S
+- **C.** R saja
+- **D.** P dan S
+
+**Kunci: B.** P telah memenuhi kedua kriteria. Q kurang izin, R belum memiliki hasil privasi, S hasil privasinya belum sesuai. Tiga kartu perlu bantuan guru.

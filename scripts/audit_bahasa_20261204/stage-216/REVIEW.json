@@ -1,0 +1,45 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "7c26df0c5b07cded048bfa4f08271a6f342dcdd6b7dc555953fba5b073316c1a",
+  "questions_read": 100,
+  "questions_reauthored": 54,
+  "questions_retained": 46,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "e1f4baec66dbb585bdfb18388cd272de2a5343f6e111f789e50970c94839ac49",
+  "findings": "All 100 original items read; 54 revisions,46 retained individually. Keep deliberate incorrect spelling in distractors and explicitly marked draft stimuli, not errors in keys. Vary editing context, reference, chronology, evidence and fact preservation. Correct #32 explanation typo, #44 vague prompt, #61/90 visual revision, #65 reposition step, #72 four spelling forms, #75 continuation after interrupted quotation, #81/85/89 paragraph logic, #86 specify actual time markers, #95 roles. Fresh EYD V rules checked (capital, prepositions, commas). Safe paper/reading contexts rather than biological procedures or private data. 80 existing IDs shared with SD4 editing08; 20 other rows untouched.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "detached_numbers": [],
+    "new_numbers": [
+      61,
+      90
+    ],
+    "new_source_count": 2,
+    "retained_media_sha256": "1c7c90e2a29efb3e0e4310a24239507e2d29c484bd485204068b215e15a75931",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "0ae45d38b5aa1afaa62a45a3afb6b9d81d25d479ed163ab847c7fb85681fd21e",
+    "media_native_sha256": "31345fb0cc6828b30e91287000ed43ca1c4a6e68cb836217a85f2e62f972a9c3",
+    "media_design_sha256": "6e3a050ce043d839f6251b219ae11854891348348d9777711ea15751d4a89ce4",
+    "visual_review": "Two visually checked editor cards: reordered A/B/C with deliberate lowercase senin, announcement with three deliberate errors senin/di pajang/didepan. Native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/bahasa-indonesia.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33598/",
+    "guide_read": "Fase B grade3 semester2 unit8, original RESEARCH and prior guide2025/CP046 context. Official EYD V read 6 December 2026: capitalization https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-huruf/huruf-kapital/ ; preposition https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/kata-depan/ ; comma https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-koma/ . Shared SD4 editing foundational competency."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 recognize forms, punctuation and introductions;30 several spelling elements or cohesion;40 synchronize sequence referents and facts, evaluate alternate edits with several requirements",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs reviewed; 80 shared extra export rows reconciled separately.",
+    "54 revised,46 retained; two new images.",
+    "Difficulty editorial, not empirical Olympiad calibration. Independent composition, oral presentation and editing practice still needed."
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "All 40 difficult items checked separately using symbolic rotation, pose codes, visual quantities, finite constraint enumeration and evidence; not empirical difficulty",
+  "plan_sha256": "8b1b99ac03f81fe659b3819102bb7a5a66491ddd94b31f1b9248ffe0908b46f4",
+  "checks": [
+    {
+      "number": 61,
+      "id": 63962,
+      "key": "D",
+      "answer": "Hadap selatan; level R.",
+      "reason": "Arrow indices U0 E1 S2 W3; W+1+2=S, level R."
+    },
+    {
+      "number": 62,
+      "id": 63964,
+      "key": "D",
+      "answer": "1 urutan: R-R-T-T",
+      "reason": "{('R', 'R', 'T', 'T')}"
+    },
+    {
+      "number": 63,
+      "id": 63966,
+      "key": "A",
+      "answer": "Jumlah pertama 2 menjadi 0, atau jumlah terakhir 1 menjadi 3.",
+      "reason": "[(0, 0), (2, 3)]"
+    },
+    {
+      "number": 64,
+      "id": 63968,
+      "key": "C",
+      "answer": "Belum didukung: bukti dari dua versi berbeda tidak memastikan kedua perubahan terjadi dalam satu penampilan",
+      "reason": "Different versions cannot establish simultaneous properties in one performance."
+    },
+    {
+      "number": 65,
+      "id": 63970,
+      "key": "B",
+      "answer": "Timur jika searah jarum jam, atau barat jika berlawanan",
+      "reason": "Middle E or W, end S both."
+    },
+    {
+      "number": 66,
+      "id": 63972,
+      "key": "D",
+      "answer": "2 penempatan; Q dapat rendah atau sedang",
+      "reason": "[(0, 1, 2), (1, 0, 2)]"
+    },
+    {
+      "number": 67,
+      "id": 63974,
+      "key": "C",
+      "answer": "Hadap kanan, level T.",
+      "reason": "Two CW, one CCW => right; two level increments R to T."
+    },
+    {
+      "number": 68,
+      "id": 63976,
+      "key": "A",
+      "answer": "Tangan saja; putaran Nia sudah mengikuti aturan sisi tubuh",
+      "reason": "Both should use own right; left hand wrong, right turn already matches."
+    },
+    {
+      "number": 69,
+      "id": 63978,
+      "key": "D",
+      "answer": "Perubahan A lebih besar daripada B; belum pasti A menjadi paling rendah pada akhir.",
+      "reason": "Relative changes 2 vs1; unknown initial values preclude final order."
+    },
+    {
+      "number": 70,
+      "id": 63980,
+      "key": "B",
+      "answer": "Memutar panah setengah putaran tanpa mengubah level.",
+      "reason": "Right to left exactly half-turn."
+    },
+    {
+      "number": 71,
+      "id": 63982,
+      "key": "B",
+      "answer": "Ganti B dengan gerak di tempat, pertahankan tujuan A dan C.",
+      "reason": "One movement category differs; retain lowering then raising goals."
+    },
+    {
+      "number": 72,
+      "id": 63984,
+      "key": "A",
+      "answer": "A turun lebih besar dan kepala akhir A lebih dekat ke lantainya.",
+      "reason": "Compare changes and heights relative to separate baselines."
+    },
+    {
+      "number": 73,
+      "id": 63986,
+      "key": "D",
+      "answer": "Kiri",
+      "reason": "One clockwise rotation sends down to left."
+    },
+    {
+      "number": 74,
+      "id": 63988,
+      "key": "A",
+      "answer": "Keduanya level S; A hadap atas dan B hadap bawah.",
+      "reason": "A level S to T to S leaves up; B half-turn changes up to down without level."
+    },
+    {
+      "number": 75,
+      "id": 63990,
+      "key": "D",
+      "answer": "2 urutan: R-T-T-R dan T-R-R-T",
+      "reason": "{('T', 'R', 'R', 'T'), ('R', 'T', 'T', 'R')}"
+    },
+    {
+      "number": 76,
+      "id": 63992,
+      "key": "D",
+      "answer": "Sama; tetapi panah tetap mengalami beberapa putaran.",
+      "reason": "Net0 nonzero intermediate transformations."
+    },
+    {
+      "number": 77,
+      "id": 63994,
+      "key": "B",
+      "answer": "2 urutan",
+      "reason": "[(0, 1, 0, 1, 2), (0, 1, 2, 1, 2)]"
+    },
+    {
+      "number": 78,
+      "id": 63996,
+      "key": "B",
+      "answer": "Gerak di tempat dengan perubahan hadap dan tinggi tubuh",
+      "reason": "Observations complement, foot stationary, direction and level change."
+    },
+    {
+      "number": 79,
+      "id": 63998,
+      "key": "D",
+      "answer": "Dua pemeriksaan; satu posisi tengah masih menyamakan dua pilihan.",
+      "reason": "Single middle column ambiguous, both distinguish."
+    },
+    {
+      "number": 80,
+      "id": 64000,
+      "key": "A",
+      "answer": "B dan C",
+      "reason": "[('B', 'C'), ('A', 'B', 'C')]"
+    },
+    {
+      "number": 81,
+      "id": 64002,
+      "key": "D",
+      "answer": "Tinggi",
+      "reason": "[(2, 0, 1), (2, 1, 0)]"
+    },
+    {
+      "number": 82,
+      "id": 64004,
+      "key": "B",
+      "answer": "Sama tinggi, meskipun perubahan P lebih besar.",
+      "reason": "Initial difference1, drop difference1."
+    },
+    {
+      "number": 83,
+      "id": 64006,
+      "key": "D",
+      "answer": "Tidak ada pasangan yang mencakup ketiganya; perlu A/B/C",
+      "reason": "Each of three cards supplies only one required change."
+    },
+    {
+      "number": 84,
+      "id": 64008,
+      "key": "B",
+      "answer": "Kartu kedua menjadi S",
+      "reason": "[(2, 'S', 'RSTS')]"
+    },
+    {
+      "number": 85,
+      "id": 64010,
+      "key": "B",
+      "answer": "Tangan kanan A di kiri kertas; panah B ke kanan kertas.",
+      "reason": "Front-facing right anatomical side appears on reader left; paper arrow right."
+    },
+    {
+      "number": 86,
+      "id": 64012,
+      "key": "A",
+      "answer": "Pertama M–P, kedua P–M.",
+      "reason": "Record before orientation change saves up; after saves right."
+    },
+    {
+      "number": 87,
+      "id": 64014,
+      "key": "C",
+      "answer": "Merah rendah, biru sedang, kuning tinggi",
+      "reason": "[(0, 1, 2)]"
+    },
+    {
+      "number": 88,
+      "id": 64016,
+      "key": "C",
+      "answer": "4 perubahan; S pasti dilewati saat naik dan turun",
+      "reason": "[(0, 1, 2, 1, 0)]"
+    },
+    {
+      "number": 89,
+      "id": 64018,
+      "key": "A",
+      "answer": "Timur saja",
+      "reason": "A/C complements, B must hold."
+    },
+    {
+      "number": 90,
+      "id": 64020,
+      "key": "C",
+      "answer": "Turun satu satuan.",
+      "reason": "Relative head-to-floor distance decreases1."
+    },
+    {
+      "number": 91,
+      "id": 64022,
+      "key": "C",
+      "answer": "2 pasangan: 1/3 atau 2/5",
+      "reason": "[(1, 3), (2, 5)]"
+    },
+    {
+      "number": 92,
+      "id": 64024,
+      "key": "B",
+      "answer": "1 urutan: utara-timur-selatan-barat",
+      "reason": "[(0, 1, 2, 3)]"
+    },
+    {
+      "number": 93,
+      "id": 64026,
+      "key": "C",
+      "answer": "Sama-sama ke kanan ruang",
+      "reason": "Relative turn from opposite starts yields same right facing."
+    },
+    {
+      "number": 94,
+      "id": 64028,
+      "key": "C",
+      "answer": "2 urutan: B-C-D-A atau D-A-B-C",
+      "reason": "[('B', 'C', 'D', 'A'), ('D', 'A', 'B', 'C')]"
+    },
+    {
+      "number": 95,
+      "id": 64030,
+      "key": "A",
+      "answer": "Empat urutan",
+      "reason": "['ABDC', 'ADBC', 'CBDA', 'CDBA']"
+    },
+    {
+      "number": 96,
+      "id": 64032,
+      "key": "D",
+      "answer": "Aturan kanan tubuh; simbol B berada di kiri kertas.",
+      "reason": "Front actor own right appears left, back actor own right right; after facing viewer B marker appears left."
+    },
+    {
+      "number": 97,
+      "id": 64034,
+      "key": "C",
+      "answer": "B-C-A",
+      "reason": "[('B', 'C', 'A')]"
+    },
+    {
+      "number": 98,
+      "id": 64036,
+      "key": "D",
+      "answer": "Z",
+      "reason": "['Z']"
+    },
+    {
+      "number": 99,
+      "id": 64038,
+      "key": "D",
+      "answer": "Keduanya mungkin; kanan tubuh membuat B salah, kanan kertas membuat C salah.",
+      "reason": "{'body': [1], 'paper': [2]}"
+    },
+    {
+      "number": 100,
+      "id": 64040,
+      "key": "D",
+      "answer": "Minimum 2: A lalu B; jika dibalik hasilnya S",
+      "reason": "Two symbolic swaps, order matters."
+    }
+  ]
+}

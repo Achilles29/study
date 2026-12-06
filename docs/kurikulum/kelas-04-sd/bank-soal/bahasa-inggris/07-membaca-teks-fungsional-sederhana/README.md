@@ -5,3 +5,11 @@
 3. 0 butir baru dan 100 butir bersama Fase B; [asal per butir](ASAL-BUTIR.json).
 4. Gambar yang dipakai tersedia dalam folder gambar dan manifest pada catatan kurasi. Seluruh 100 soal telah dicocokkan kembali dari bank.
 5. [Acuan dan batas penilaian mapel](../RESEARCH.md).
+
+
+<!-- shared-language-20261204-232 -->
+
+## Sinkronisasi ID bersama — tahap 232
+
+1. 100 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 0 baris lain tidak berubah pada tahap ini. Kumulatif 100 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-232.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

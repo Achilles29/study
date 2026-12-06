@@ -1,0 +1,110 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "63334e20684bdb6b028d1e7d8bf7634fc079a003854f0159a7fef3ac2ce64e71",
+  "questions_read": 100,
+  "questions_reauthored": 55,
+  "questions_retained": 45,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "fb01e4b3caf9c8f2a5936b548360a29d1c9afb82596d70dcedc000c694c7734b",
+  "findings": "All 100 original items individually read. 45 retained with item-specific rationale; 55 revised for varied retell targets, visual order, plot cause and resolution, narrator changes, roles, information not in source, corrections, flashbacks, and synthesis from two tellers. #8 preserve source speech, #45 audience question, #65 and #90 narrator shift, #68 partial chronology, #73 distinction between showing and audience reaction, #76 minimal swap, #85 flashback, #100 combine two narrators and relative days. Fictional harmless contexts.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "new_numbers": [
+      2,
+      9,
+      19,
+      24,
+      35,
+      43,
+      50,
+      72,
+      73,
+      85,
+      93
+    ],
+    "new_source_count": 11,
+    "media_design_sha256": "630d39371416f39532788e5d3745dcb16a0a473ecbee5ed60adf00712803981c",
+    "media_source_sha256": "4a4e44e886eaf1ca8a97c76f47c61965e830b66dd050469394312dde998151b7",
+    "media_native_sha256": "8ebfa6fc6e943ffcb92f08ab81f5ecf8f4d908a1181d9219e43f319684effab1",
+    "visual_review": "All 11 illustrations viewed in three sheets. Verified filled and closed box, flower title and showing, rabbit selection, sequence timeline, puzzle placement, page-relative butterfly wing, roles and changes, red/yellow outcomes, flashback timing and arrow order.",
+    "cards": {
+      "2": {
+        "file": "revisi-bindo-cerita-ulang-002.png",
+        "answer": "Kakak membantu menutup kardus yang diisi Bimo.",
+        "description": "box filled by Bimo closed by Kakak placed reading room"
+      },
+      "9": {
+        "file": "revisi-bindo-cerita-ulang-009.png",
+        "answer": "Sela memilih gambar bunga, menambahkan judul, lalu memperlihatkan hasil kepada Ibu.",
+        "description": "flower selected then Bunga title then mother sees"
+      },
+      "19": {
+        "file": "revisi-bindo-cerita-ulang-019.png",
+        "answer": "kelinci",
+        "description": "rabbit chosen marked check, bird unmarked"
+      },
+      "24": {
+        "file": "revisi-bindo-cerita-ulang-024.png",
+        "answer": "2–1–3",
+        "description": "2 preparation 1 performance 3 thanks"
+      },
+      "35": {
+        "file": "revisi-bindo-cerita-ulang-035.png",
+        "answer": "Sinta memasang kepingan yang ditemukan ke bagian gambar yang kosong.",
+        "description": "missing bottom right triangle found then fitted then complete"
+      },
+      "43": {
+        "file": "revisi-bindo-cerita-ulang-043.png",
+        "answer": "Rana menambahkan sayap kanan, lalu sayap kiri, kemudian memperlihatkan kupu-kupu lengkap.",
+        "description": "viewer-right wing first both wings second result shown last"
+      },
+      "50": {
+        "file": "revisi-bindo-cerita-ulang-050.png",
+        "answer": "Nuri menulis nama dan Indra membuat gambar bunga.",
+        "description": "Nuri names Indra flowers"
+      },
+      "72": {
+        "file": "revisi-bindo-cerita-ulang-072.png",
+        "answer": "Tia dan Wati menyiapkan judul bersama; Banu tetap membuat gambar.",
+        "description": "Wati joins title while Banu remains picture"
+      },
+      "73": {
+        "file": "revisi-bindo-cerita-ulang-073.png",
+        "answer": "Gambar merah dipamerkan pagi; gambar kuning baru diperlihatkan sore setelah judulnya diperbaiki, komentar penonton belum diketahui.",
+        "description": "red displayed morning; yellow title corrected noon shown later unknown comment"
+      },
+      "85": {
+        "file": "revisi-bindo-cerita-ulang-085.png",
+        "answer": "3–1–4–2",
+        "description": "3 1 4 2 chronological"
+      },
+      "93": {
+        "file": "revisi-bindo-cerita-ulang-093.png",
+        "answer": "Raka menulis awal, Sita menulis akhir, lalu Nino menerima buku; tugas tambahan Nino belum diketahui.",
+        "description": "Raka writes beginning -> Sita ending -> Nino receives, no later task listed"
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/bahasa-indonesia.md",
+    "url": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/4.%20Panduan%20Mata%20Pelajaran%20Bahasa%20Indonesia_16_09_2025_Revisi%203.pdf",
+    "guide_sha256": "61cfd4020251df77c98686ac6f5cdd02bab0569e642a23dbe89d36137a498532",
+    "guide_read": "Official Fase A lines683–716, comprehending and retelling simple narratives; local semester2 unit08."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct event or character and short retell;30 plot connections, audience, reference and role;40 combined source, shifts in narrator, partial order, flashback and correction",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited, 55 revised and 45 retained with exact original content and versions; no new questions.",
+    "11 new illustrations; none removed.",
+    "Multiple choice assesses recognizing an accurate retelling, not producing one independently.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

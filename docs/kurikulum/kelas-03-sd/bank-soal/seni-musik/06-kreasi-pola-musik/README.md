@@ -7,3 +7,13 @@
 5. [verify.py](verify.py) mengecek 40 model terbatas: enumerasi susunan, durasi, transformasi, irisan suara, pengendalian variabel, dan jarak revisi. Model membantu memeriksa hasil tertentu; model tidak mengukur validitas psikometrik ataupun mutu artistik penampilan nyata.
 6. Draf yang sekadar mengganti jumlah jeda diganti dengan menelaah kelengkapan catatan irama. Pengecoh tidak berkaitan pada soal konsep diganti opsi musikal. Pada soal sulit, pemenuhan satu syarat saja belum cukup jika ada syarat lain.
 7. Penulis belum melakukan impor. [review.json](review.json) mencatat checksum yang dapat ditinjau sebelum pengelola utama melakukan impor dan pemeriksaan hasilnya.
+
+
+<!-- language-review-20261204-262 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 50 soal direvisi dan 50 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 6 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-262.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

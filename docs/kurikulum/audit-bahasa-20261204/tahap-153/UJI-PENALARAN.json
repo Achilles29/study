@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard items independently checked by visual constraints, enumeration, stroke graphs, evidence; not empirical difficulty",
+  "plan_sha256": "b72cc0caff56a1af28b4f551834a494e8f907db620a7db362d91fafdc44f6502",
+  "checks": [
+    {
+      "number": 61,
+      "id": 55162,
+      "key": "A",
+      "answer": "Dua bidang, yaitu B dan E.",
+      "reason": "Shared-side grid unique RBR/BRB fixed A, changes B,E."
+    },
+    {
+      "number": 62,
+      "id": 55164,
+      "key": "D",
+      "answer": "Dua susunan",
+      "reason": "[('R', 'B', 'R', 'B', 'R'), ('B', 'R', 'R', 'R', 'B')]"
+    },
+    {
+      "number": 63,
+      "id": 55166,
+      "key": "D",
+      "answer": "P biru, Q kuning, R merah",
+      "reason": "[('B', 'K', 'M')]"
+    },
+    {
+      "number": 64,
+      "id": 55168,
+      "key": "B",
+      "answer": "C",
+      "reason": "['ACDABC', 'ACBADC', 'ADCBAC', 'ADCABC', 'ABCADC', 'ABCDAC']"
+    },
+    {
+      "number": 65,
+      "id": 55170,
+      "key": "A",
+      "answer": "Dapat, tetapi dua biru harus berdampingan di salah satu celah antarmerah",
+      "reason": "['RBBRBR', 'RBRBBR']"
+    },
+    {
+      "number": 66,
+      "id": 55172,
+      "key": "C",
+      "answer": "Tukar keping 1 dan 2, lalu ubah kotak merah menjadi biru",
+      "reason": "Triangle from2→1; converting one red to blue gives two blues."
+    },
+    {
+      "number": 67,
+      "id": 55174,
+      "key": "D",
+      "answer": "Balik P saja atau Q saja.",
+      "reason": "[(0, 1), (1, 0)]"
+    },
+    {
+      "number": 68,
+      "id": 55176,
+      "key": "D",
+      "answer": "Keduanya cocok dengan tiga bagian awal; warna bagian keempat dapat membedakan",
+      "reason": "A RBRB, B RBRR."
+    },
+    {
+      "number": 69,
+      "id": 55178,
+      "key": "B",
+      "answer": "Satu kali",
+      "reason": "Exhaustive no full B-start stroke; two strokes BACB + CDA cover each edge exactly once."
+    },
+    {
+      "number": 70,
+      "id": 55180,
+      "key": "D",
+      "answer": "Garis merah tipis",
+      "reason": "Only red thick and blue thin differ both color and width."
+    },
+    {
+      "number": 71,
+      "id": 55182,
+      "key": "C",
+      "answer": "Hapus garis bantu sebelum memakai cat Q.",
+      "reason": "Erasable pencil removed before single partially showing coat; preserve Q."
+    },
+    {
+      "number": 72,
+      "id": 55184,
+      "key": "D",
+      "answer": "bulat–kotak–segitiga–bulat",
+      "reason": "['CKTC']"
+    },
+    {
+      "number": 73,
+      "id": 55186,
+      "key": "C",
+      "answer": "Q lalu P",
+      "reason": "Q then P gives BYYB; P then Q YYYY."
+    },
+    {
+      "number": 74,
+      "id": 55188,
+      "key": "B",
+      "answer": "Bidang 4 atau 5",
+      "reason": "P confirms1–3 blue; single yellow in Q 3–5."
+    },
+    {
+      "number": 75,
+      "id": 55190,
+      "key": "B",
+      "answer": "Satu perubahan, bentuk pertama menjadi segitiga.",
+      "reason": "{'CTCTC': 4, 'TCTCT': 1}"
+    },
+    {
+      "number": 76,
+      "id": 55192,
+      "key": "B",
+      "answer": "Tidak mungkin; dua aturan sisi memaksa A dan C sama warna",
+      "reason": "Two shared-side relations force same color for ends."
+    },
+    {
+      "number": 77,
+      "id": 55194,
+      "key": "D",
+      "answer": "C, E, atau F.",
+      "reason": "['C', 'E', 'F']"
+    },
+    {
+      "number": 78,
+      "id": 55196,
+      "key": "A",
+      "answer": "Lengkung biru tebal",
+      "reason": "Existing counts each 1, add line with all three properties."
+    },
+    {
+      "number": 79,
+      "id": 55198,
+      "key": "D",
+      "answer": "Tidak; kedua potong sama sehingga pertukaran tidak mengubah hasil yang tidak simetris",
+      "reason": "Swap identical strips leaves sequence unchanged."
+    },
+    {
+      "number": 80,
+      "id": 55200,
+      "key": "C",
+      "answer": "Bulat merah",
+      "reason": "Square red fixed, choose red other shape among options."
+    },
+    {
+      "number": 81,
+      "id": 55202,
+      "key": "A",
+      "answer": "Pasti biru, meskipun nomor tempat pasangan belum diketahui",
+      "reason": "Every RY pair in periodic RYB followed by B."
+    },
+    {
+      "number": 82,
+      "id": 55204,
+      "key": "B",
+      "answer": "Hasil Oki seperti semula; Rani menghasilkan panah kiri–bulat–panah kanan.",
+      "reason": "Swap positions vs mirror position AND orientation."
+    },
+    {
+      "number": 83,
+      "id": 55206,
+      "key": "D",
+      "answer": "Raka A dan B; Nia B dan C.",
+      "reason": "Only specified trait differs in each pair."
+    },
+    {
+      "number": 84,
+      "id": 55208,
+      "key": "A",
+      "answer": "A–C",
+      "reason": "Enumeration closed strokes after one removed edge only diagonal removal."
+    },
+    {
+      "number": 85,
+      "id": 55210,
+      "key": "B",
+      "answer": "Merah, kuning, biru.",
+      "reason": "[('R', 'Y', 'B')]"
+    },
+    {
+      "number": 86,
+      "id": 55212,
+      "key": "C",
+      "answer": "Nama pasangan warna sama belum menjamin hasil persis; samakan cat dan cara campur jika ingin membandingkan",
+      "reason": "Different brands and mixture conditions; no universal exact hue."
+    },
+    {
+      "number": 87,
+      "id": 55214,
+      "key": "C",
+      "answer": "Tiga pasangan",
+      "reason": "[(2, 4), (2, 5), (3, 5)]"
+    },
+    {
+      "number": 88,
+      "id": 55216,
+      "key": "D",
+      "answer": "Setiap segitiga menjadi lingkaran, setiap lingkaran menjadi kotak.",
+      "reason": "Simultaneous map reading old symbols."
+    },
+    {
+      "number": 89,
+      "id": 55218,
+      "key": "A",
+      "answer": "C menjadi Q",
+      "reason": "[('thin', [2])]"
+    },
+    {
+      "number": 90,
+      "id": 55220,
+      "key": "D",
+      "answer": "merah–biru–kuning dan kuning–merah–biru",
+      "reason": "['MBK', 'KMB']"
+    },
+    {
+      "number": 91,
+      "id": 55222,
+      "key": "C",
+      "answer": "Garis lurus tegak yang tipis",
+      "reason": "Straight vertical refutes straight only horizontal; vertical thin refutes vertical always thick."
+    },
+    {
+      "number": 92,
+      "id": 55224,
+      "key": "B",
+      "answer": "Ganti satu lingkaran menjadi segitiga, lalu susun tiga pasangan.",
+      "reason": "One substitution balances 4/2 into target3/3."
+    },
+    {
+      "number": 93,
+      "id": 55226,
+      "key": "B",
+      "answer": "Buat garis merah pendek dan biru panjang dengan ketebalan yang sama",
+      "reason": "Complete cross combinations length/color; compare one factor at equal length."
+    },
+    {
+      "number": 94,
+      "id": 55228,
+      "key": "B",
+      "answer": "Enam susunan",
+      "reason": "[(0, 0, 1), (0, 1, 0), (0, 1, 1), (1, 0, 0), (1, 0, 1), (1, 1, 0)]"
+    },
+    {
+      "number": 95,
+      "id": 55230,
+      "key": "C",
+      "answer": "Biru–kuning–merah",
+      "reason": "['RBY', 'BRY', 'BYR']"
+    },
+    {
+      "number": 96,
+      "id": 55232,
+      "key": "D",
+      "answer": "Ketebalan merah dan biru pada karya asli memang sama",
+      "reason": "Original thickness R>B>G, photo hides R/B difference; cannot infer original equality."
+    },
+    {
+      "number": 97,
+      "id": 55234,
+      "key": "D",
+      "answer": "Posisi 4 lengkung, posisi 5 dan 6 lurus",
+      "reason": "[('C', 'C', 'C', 'C', 'L', 'L')]"
+    },
+    {
+      "number": 98,
+      "id": 55236,
+      "key": "B",
+      "answer": "segitiga–bulat–bulat–segitiga",
+      "reason": "['TCCT']"
+    },
+    {
+      "number": 99,
+      "id": 55238,
+      "key": "B",
+      "answer": "Tidak, jarak garis biru tiga satuan dan merah empat satuan.",
+      "reason": "Translation preserves spacing; 3≠4."
+    },
+    {
+      "number": 100,
+      "id": 55240,
+      "key": "A",
+      "answer": "Kedua ujung merah dan jumlah merah empat",
+      "reason": "['RBRBRBR']"
+    }
+  ]
+}

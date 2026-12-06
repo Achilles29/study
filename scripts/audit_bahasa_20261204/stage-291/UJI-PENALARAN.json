@@ -1,0 +1,337 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "0b90339e58ec244f9f6606a27cc457bc6d83b6617664f437e590846cd16b752d",
+  "scope": "All forty semantic checks; original 35 bounded aspects rerun before revision; #82 and #96 independently checked after model changes. Manual 72/79/89/91/95.",
+  "original_verifier_sha256": "2984c348a7df3ded3dc0bdbc234aabf9eefb4f5290b029eb76553176624c09e8",
+  "records": [
+    {
+      "number": 61,
+      "id": 40562,
+      "key": "D",
+      "answer": "3 syarat, misalnya wajib kacang, akar, pot.",
+      "reason": "Target C tags kacang akar pot. Every valid one or two conditions accepts another card, while all three positive tags select C uniquely; enumerate all eight tag signs.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 62,
+      "id": 40564,
+      "key": "C",
+      "answer": "3 pasti, paling banyak 5.",
+      "reason": "Distinct pages P,Q,R,S,T,U. P/Q/T known good, R bad, S/U uncertain, good count 3–5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 40566,
+      "key": "D",
+      "answer": "Awan hujan: P memberi A, Q memberi A, B, D.",
+      "reason": "Single word AND and OR same. For awan+hujan AND gives A, OR gives A/B/D, distinguishing rules.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 40568,
+      "key": "A",
+      "answer": "A dan C, 7 menit.",
+      "reason": "Type only A or D, life cycle only C or D. Without D choose both A+C covering all, time7 less than8 for D.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 65,
+      "id": 40570,
+      "key": "C",
+      "answer": "Hilangkan syarat PDF dan gunakan P.",
+      "reason": "P is a printable root diagram, thus format requirement unnecessary. Q loses diagram and R loses root.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 40572,
+      "key": "C",
+      "answer": "3 pertanyaan.",
+      "reason": "Two binary queries at most four identities. Root splits A/E and B/C/D/F; pot divides A/E; kacang then pot divides B/C and D/F.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 40574,
+      "key": "D",
+      "answer": "A saja.",
+      "reason": "A and D have exact contiguous phrase; D contains mini, so only A survives. E is single token.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 40576,
+      "key": "C",
+      "answer": "Pemeriksaan hasil; buka E pada hasil ketiga Q.",
+      "reason": "P viewport A/B, Q viewport C/D. A and C cover materials and steps, E not visible until third Q.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 69,
+      "id": 40578,
+      "key": "C",
+      "answer": "P–R dan Q–S.",
+      "reason": "P/R same entire collection; Q/S same school collection. Each pair varies only word mangrove.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 40580,
+      "key": "C",
+      "answer": "6 tindakan: S–A–C–S–B–C–T, atau menukar urutan kunjungan A/B.",
+      "reason": "Need both branches: S→A→C→S→B→C→T or swap A/B. Each branch two edges, return and finalize one each, total six minimum.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 40582,
+      "key": "B",
+      "answer": "Isi X/Y tersedia, tetapi baru satu asal informasi walau ada tiga tautan dan dua dokumen.",
+      "reason": "X/Y confirmed from P. Q merely copies P. Three links two documents one origin, independent evidence still missing.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 40584,
+      "key": "B",
+      "answer": "Pilih kategori topik hewan tanpa melarang setiap penyebutan mobil.",
+      "reason": "Category animal contains P/Q; exclusion mobil would remove P despite correct topic. Category filter alone yields all intended."
+    },
+    {
+      "number": 73,
+      "id": 40586,
+      "key": "C",
+      "answer": "Akar wajib, serta sedikitnya satu dari tumbuhan atau tanaman; P, Q, S.",
+      "reason": "All root pages P/Q/S and at least one of tumbuhan/tanaman. R lacks root, so correctly excluded.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 40588,
+      "key": "A",
+      "answer": "5 pembukaan",
+      "reason": "Worst two irrelevant first, then three relevant. Five openings guarantee, four may provide only two relevant.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 40590,
+      "key": "D",
+      "answer": "P, glosarium lima istilah membutuhkan lima menit.",
+      "reason": "Union four plus four minus three overlaps =five labels, five minutes; Q costs six.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 40592,
+      "key": "A",
+      "answer": "V dan W.",
+      "reason": "Only top two V=C,A and W=B,D cover all four. U combines A,X; one query at most two, other pairs miss needed pages.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 77,
+      "id": 40594,
+      "key": "D",
+      "answer": "Tidak; setiap kartu yang memenuhi tiga syarat kata juga memenuhi dua syarat awal, jadi hasil B harus termasuk dalam hasil A.",
+      "reason": "Satisfying three mandatory tags implies first two tags. With unchanged catalog/rules, B subset of A, no new outside result.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 40596,
+      "key": "C",
+      "answer": "Hasil 11.00 mengikuti indeks lama; setelah 12.00 P tidak lagi cocok untuk akar meski halaman tetap ada.",
+      "reason": "Old index has akar until update. After update page still exists but tags batang, not akar, so no longer matches.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 40598,
+      "key": "D",
+      "answer": "Melepas Y membantu ketika X tetap digunakan; pengaruh X dalam keadaan lain belum diketahui.",
+      "reason": "Removing Y while X held constant produces relevant results. Removing X alone while Y retained does not. No universal conclusion for X."
+    },
+    {
+      "number": 80,
+      "id": 40600,
+      "key": "D",
+      "answer": "Q, karena daun bulat tetapi hidup di darat.",
+      "reason": "Q is round-leaf but land habitat, counterexample; P supports and R not round-leaf.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 40602,
+      "key": "D",
+      "answer": "Hapus merah dan tambah hijau; dua perubahan kata.",
+      "reason": "Q must contain daun/hijau to appear in first record and cannot contain merah if daun is present; remove red and add green, both necessary.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 40604,
+      "key": "A",
+      "answer": "P relevan tetapi hasil belum lengkap; Q juga sesuai dan perlu ditemukan melalui makna keterangannya.",
+      "reason": "P only blue and Q says no red, both match meaning. Q contains red word so lexical exclusion rejects it despite negated meaning.",
+      "updated_semantic_categories": [
+        "P",
+        "Q"
+      ],
+      "updated_word_filter": [
+        "P"
+      ],
+      "old_model_not_applied": "Changed examples to benign color descriptions."
+    },
+    {
+      "number": 83,
+      "id": 40606,
+      "key": "A",
+      "answer": "10 halaman; nomor 4 dan 7 masing-masing terhitung dua kali.",
+      "reason": "Screens 1–4,4–7,7–10 have twelve appearances but repeated4 and7, ten distinct.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 40608,
+      "key": "C",
+      "answer": "Akar tanah → tanah → tanah air → air → air kolam, empat langkah.",
+      "reason": "Remove two old words and add two new minimum four steps. Route through tanah, tanah air, air always produces hits P, P/Q,Q,Q/R,R.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 40610,
+      "key": "B",
+      "answer": "A dan B.",
+      "reason": "A and B each one word, accepted by rule P but rejected Q. C rejected both, D accepted both.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 40612,
+      "key": "D",
+      "answer": "3 kemunculan frasa, 2 halaman.",
+      "reason": "P phrase at positions1–3 and3–5, Q once. Total three occurrences in two separate pages.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 40614,
+      "key": "D",
+      "answer": "A→B→C→D, tiga tindakan.",
+      "reason": "Only route to C through B, D through C: A→B→C→D three. Repeated Lanjut loops A/B and does not reach C/D.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 40616,
+      "key": "B",
+      "answer": "Dua perubahan: lepas wajib tanah dan lepas larangan pot.",
+      "reason": "P lacks tanah and contains pot, must remove both incompatible conditions. Remaining wajib akar excludes S, forbidden harga excludes Q/R.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 40618,
+      "key": "B",
+      "answer": "A 6 menit dari P dan B 9 menit dari Q.",
+      "reason": "Compare same shade context: A6 from P and B9 from Q. A3/B4 are open-air, not the requested condition."
+    },
+    {
+      "number": 90,
+      "id": 40620,
+      "key": "A",
+      "answer": "A awal 2 cm, B 7 cm; pertambahan A 8 cm dan B 5 cm.",
+      "reason": "A growth 10−2=8, B12−7=5. Other choices have A less growth than B, cannot falsify.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 40622,
+      "key": "B",
+      "answer": "Kata mirip itu berada pada dua konteks berbeda; arti dalam susunan folder tidak otomatis berlaku pada tumbuhan.",
+      "reason": "Roots plant and root folder computing are two contexts; lexical similarity alone does not preserve meaning."
+    },
+    {
+      "number": 92,
+      "id": 40624,
+      "key": "B",
+      "answer": "Keduanya mempunyai empat sumber sesuai; hanya Q mencakup ketiga jenis informasi.",
+      "reason": "Both strategies have four relevant pages, but P materials only; Q materials+steps+checking. Q covers all.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 40626,
+      "key": "D",
+      "answer": "P/Q/R masing-masing memuat awan dan hujan; halaman lain masih mungkin memuat hujan tanpa awan.",
+      "reason": "P/Q/R appear even after requiring hujan so all contain both. Other catalog pages may contain only hujan and thus be absent.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 40628,
+      "key": "D",
+      "answer": "P/R untuk waktu di Timur, selisih 3 rumah; Q/R untuk wilayah pada 2020, selisih 1 rumah.",
+      "reason": "P/R East 2010,2020 difference7−4=3; Q/R same2020 different regions7−6=1, P/Q changes both factors.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 40630,
+      "key": "C",
+      "answer": "8 menit; kedua sumber cocok bila dibandingkan pada waktu membuat saja.",
+      "reason": "P total20=8 making+12 drying; Q8 making excludes drying. Comparable duration exactly8, no disagreement."
+    },
+    {
+      "number": 96,
+      "id": 40632,
+      "key": "C",
+      "answer": "Identitas halaman sesuai sudah dapat ditentukan, tetapi satu pembukaan lagi diperlukan untuk membaca isinya.",
+      "reason": "Exactly one valid among four, three explicitly eliminated. Fourth necessarily valid, but its content unread, so one additional open required.",
+      "updated_state": {
+        "possible_identity_after_three_exclusions": [
+          "D"
+        ],
+        "additional_opens_to_read": 1
+      },
+      "old_model_not_applied": "Now asks after three explicit rejected pages, not worst-case total."
+    },
+    {
+      "number": 97,
+      "id": 40634,
+      "key": "D",
+      "answer": "Z, karena memberi C dan pembanding mandiri untuk B.",
+      "reason": "Z supplies C plus independent B, meeting both deficits; Y only same origin and W only A.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 40636,
+      "key": "D",
+      "answer": "Ada halaman untuk masing-masing kata, tetapi belum ada halaman yang memenuhi keduanya; tinjau apakah tugas benar-benar menuntut kedua kata pada satu halaman.",
+      "reason": "Five A and four B with no overlap; combined AND empty despite separate results. Whether separate sources suffice depends purpose.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 40638,
+      "key": "B",
+      "answer": "4: buka C, buka D, cari pengganti E, lalu baca hasilnya.",
+      "reason": "C/D need one source opening each; E new search then opening two. No action serves two, total four.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 40640,
+      "key": "A",
+      "answer": "Klaim tidak mungkin benar; setidaknya lima halaman memuat kedua kata.",
+      "reason": "Two subsets of total10 have sizes8 and7; intersection at least8+7−10=5, not zero. No claim exact.",
+      "original_finite_aspect_rerun": true
+    }
+  ]
+}

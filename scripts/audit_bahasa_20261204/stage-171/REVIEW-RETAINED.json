@@ -1,0 +1,358 @@
+{
+  "status": "editorially_reviewed_no_mutation",
+  "count": 44,
+  "records": [
+    {
+      "number": 7,
+      "id": 59654,
+      "correct": "C",
+      "answer": "A, B",
+      "reason": "Motif AB terpendek untuk enam simbol ABABAB, satu simbol gagal dan motif tiga tidak menghasilkan target.",
+      "original_content_sha256": "bad96ddacf09a8f641f23400661cb6574026d32a3c2cdd96848fa5b4e53bf1e6"
+    },
+    {
+      "number": 9,
+      "id": 59658,
+      "correct": "A",
+      "answer": "3",
+      "reason": "PQQ berisi tiga posisi tetapi dua jenis; pertanyaan secara tepat membedakan unit dari jenis simbol.",
+      "original_content_sha256": "5df9c213b7e6e68b511ddbe8f3b044fd303e3b5673e55509c8f9db265095db87"
+    },
+    {
+      "number": 15,
+      "id": 59670,
+      "correct": "D",
+      "answer": "ikan, burung, ikan, burung",
+      "reason": "Pemetaan A ke ikan dan B ke burung menghasilkan ikan–burung bergantian, urutan dipertahankan.",
+      "original_content_sha256": "12e3206a949fd24e4337a5183ac52fd447782028caaa48d858f93531006352e1"
+    },
+    {
+      "number": 20,
+      "id": 59680,
+      "correct": "D",
+      "answer": "5 menjadi R",
+      "reason": "Perbaikan posisi kelima menjadi R menghasilkan RBRBRB, tepat satu posisi yang salah.",
+      "original_content_sha256": "e5cff883da796baf332f315814f6cdd6acc7f4a02ee45e1108adf554ee284c09"
+    },
+    {
+      "number": 24,
+      "id": 59688,
+      "correct": "A",
+      "answer": "C, B, A",
+      "reason": "Membaca ABC dari kanan ke kiri menghasilkan CBA, bukan mengganti simbol atau memutar satu gambar.",
+      "original_content_sha256": "1fa6fa5703f9ba2a93b67f6ec24cf7e0226be02e992856566f1e09aeff7d85c7"
+    },
+    {
+      "number": 25,
+      "id": 59690,
+      "correct": "C",
+      "answer": "B ke A, sesuai pergantian yang sama",
+      "reason": "Sambungan B terakhir ke A pertama pada empat manik juga bergantian, aturan lingkaran terpenuhi.",
+      "original_content_sha256": "54598da77a3b065a236a033a91633298ad970460ec8b2301293afc83bc55bcda"
+    },
+    {
+      "number": 31,
+      "id": 59702,
+      "correct": "A",
+      "answer": "B, A",
+      "reason": "Celah sesudah ABBAB diisi B lalu A, melanjutkan motif terpotong sebelum memulai berikutnya.",
+      "original_content_sha256": "42237b40eae760c6a0d5072222816d779c34db276a80f4635d2bdbed924b7538"
+    },
+    {
+      "number": 35,
+      "id": 59710,
+      "correct": "C",
+      "answer": "8 atau 2",
+      "reason": "Dua aturan cocok untuk awal 2,4,6, lalu memberikan 8 atau 2; tidak memaksakan kelanjutan tunggal.",
+      "original_content_sha256": "2ce78323cc6aa177e74058decb7daed89122b34d8cc9f087784fdf0836182e95"
+    },
+    {
+      "number": 39,
+      "id": 59718,
+      "correct": "C",
+      "answer": "B dan besar",
+      "reason": "Posisi keempat warna B dan ukuran besar dari dua pola yang berjalan sendiri, penjelasan tepat.",
+      "original_content_sha256": "6365955f683bc9f87207568b61aee9351cc08811055c9c458be28125709c23c6"
+    },
+    {
+      "number": 41,
+      "id": 59722,
+      "correct": "D",
+      "answer": "sama untuk deretan itu, tetapi motif Bimo lebih pendek",
+      "reason": "AB dan ABAB memberi deretan sama bila diulang dari awal, tetapi panjang motif pertama lebih pendek.",
+      "original_content_sha256": "339ff27cac616fcc4c00cccfe41c458665830dd3e18d2ad4f4cd4c87279c4399"
+    },
+    {
+      "number": 45,
+      "id": 59730,
+      "correct": "B",
+      "answer": "akhir A menyentuh awal A, tidak sesuai pergantian pada sambungan",
+      "reason": "Lima manik ABABA mempunyai dua A pada sambungan; aturan termasuk sambungan dinyatakan tegas.",
+      "original_content_sha256": "f04044692051a743ecbbcaa69886b85654925a8600e9229e8bd14d5c3948bbaa"
+    },
+    {
+      "number": 46,
+      "id": 59732,
+      "correct": "D",
+      "answer": "6",
+      "reason": "Hanya enam dari pilihan 4,5,6,7 dapat memuat motif tiga lengkap, tidak meninggalkan potongan.",
+      "original_content_sha256": "0b5bdaebfca9dec66b7156051aa268dd988286fe0c72f62e0f8073b4010c4a2b"
+    },
+    {
+      "number": 47,
+      "id": 59734,
+      "correct": "B",
+      "answer": "Tidak; aturan tumbuh memberi 4, sedangkan mengulang akan memberi 1",
+      "reason": "Aturan tumbuh tambah satu telah dinyatakan; kelanjutan empat, berbeda dari mengulang 123.",
+      "original_content_sha256": "b4b0e6dcf7ab0d8cf60c67ca89b275fb93f696c1a443e7af18bcaa41e402a3dc"
+    },
+    {
+      "number": 49,
+      "id": 59738,
+      "correct": "A",
+      "answer": "B, C, A",
+      "reason": "Menghapus posisi pertama dari pita ABC berulang menyebabkan awal sisa BCA, bukan memulai ulang.",
+      "original_content_sha256": "cd5d8270685409acadaa0c2526ae1f0912176574a122c4d6e937abf6a01eed5f"
+    },
+    {
+      "number": 50,
+      "id": 59740,
+      "correct": "B",
+      "answer": "4 tepuk dalam 6 hitungan",
+      "reason": "TDT dua kali memuat empat tepuk dan enam hitungan dengan diam dihitung sebagai satu tempat waktu.",
+      "original_content_sha256": "850481fb8613674fc3d7c2ef804177e7cc2d422bbbefc7d03567079096b55ea8"
+    },
+    {
+      "number": 58,
+      "id": 59756,
+      "correct": "D",
+      "answer": "hasil sudah berbeda: P tiga, Q dua",
+      "reason": "Dua resep mulai dua; tahap kedua P3, Q2. Awal sama belum menjamin aturan sama.",
+      "original_content_sha256": "ba603150c57b1f78feea48d7d71ed64745a49a35657f5bfcca8fa503e8c1009a"
+    },
+    {
+      "number": 61,
+      "id": 59762,
+      "correct": "D",
+      "answer": "menukar kartu keenam dan ketujuh, satu langkah",
+      "reason": "Target ABABABAB berbeda hanya posisi keenam dan ketujuh; satu tukar bersebelahan memperbaiki keduanya.",
+      "original_content_sha256": "2a237e7f5310d92d62265e142e06b8448d19368e5a87f61a2e1da35530853d89"
+    },
+    {
+      "number": 62,
+      "id": 59764,
+      "correct": "C",
+      "answer": "4 kartu",
+      "reason": "Empat kelompok sama AA BB AA BB hanya memungkinkan satu per kelompok dalam susunan bergantian, minimal empat hapus.",
+      "original_content_sha256": "fc8f48bc22c78d2957b3f9c1731e1d804c052ee702c207054ceeaaf5efe8ef95"
+    },
+    {
+      "number": 63,
+      "id": 59766,
+      "correct": "A",
+      "answer": "2 huruf",
+      "reason": "Sisip satu B di AA dan satu A di BB menghasilkan ABABAB, dua sisipan minimum karena dua celah terpisah.",
+      "original_content_sha256": "a1248aa91a3e39ea2bf190bd1fe8c8dd3c5808f6d5bbaefa30fde1f6342f6c58"
+    },
+    {
+      "number": 64,
+      "id": 59768,
+      "correct": "B",
+      "answer": "menyisipkan B di antara A terakhir dan A pertama",
+      "reason": "Menambahkan B antara A terakhir dan A pertama menyelesaikan sambungan, perubahan satu simbol atau rotasi tidak cukup.",
+      "original_content_sha256": "fff7fabf85e6f8c2ad14b18456e39ff1cc58b3bcc78acb62ebc8cdf8f1d21a51"
+    },
+    {
+      "number": 65,
+      "id": 59770,
+      "correct": "A",
+      "answer": "membuang A terakhir, satu langkah",
+      "reason": "Panjang sepuluh ABC berulang dapat menjadi sembilan lewat satu penghapusan paling kanan; dua penambahan lebih panjang.",
+      "original_content_sha256": "96d7238c847a20db7cced9f6d92392a04da3a026c5d9f6c24174d491d36a249a"
+    },
+    {
+      "number": 66,
+      "id": 59772,
+      "correct": "C",
+      "answer": "A, B, A",
+      "reason": "A gagal posisi kedua, AB gagal posisi keempat, dan ABA cocok seluruh tujuh huruf, calon motif terpendek unik.",
+      "original_content_sha256": "0aba2db95c0b5f8f8fb75929f7b36f9b34ed07194268975e820e7ad68a8e1887"
+    },
+    {
+      "number": 68,
+      "id": 59776,
+      "correct": "A",
+      "answer": "keempat",
+      "reason": "P bergantian dan Q blok naik 1,2,3 sama pada tiga posisi pertama, berbeda pada posisi empat.",
+      "original_content_sha256": "3d70f3f4aa7ac119f58781cc8bde7340476412567113c760525442899333ecc5"
+    },
+    {
+      "number": 69,
+      "id": 59778,
+      "correct": "A",
+      "answer": "8 dan 4",
+      "reason": "Dua deret selang-seling ganjil dan genap memberi 8 pada posisi enam dan 4 pada tujuh; data konsisten.",
+      "original_content_sha256": "3ad44fb2baf5cfdf4ae9ae23b939b7a5967abb2d8f6301fb77038c6c7656b6f2"
+    },
+    {
+      "number": 70,
+      "id": 59780,
+      "correct": "B",
+      "answer": "ketujuh",
+      "reason": "Warna merah berulang tiap dua, besar tiap tiga; kombinasi awal kembali pada posisi tujuh, bukan enam.",
+      "original_content_sha256": "a27878f94b9b3dfae8e34d5009abf54ff81f2d157a1c3d30888d12f2ed6d17a3"
+    },
+    {
+      "number": 73,
+      "id": 59786,
+      "correct": "D",
+      "answer": "3 A dan 6 B",
+      "reason": "Posisi genap dari 18 kartu ABB menghasilkan BABBABBAB, tiga A dan enam B; jumlah tepat sembilan.",
+      "original_content_sha256": "063769228b3f686c846f12a4bff6a83692de03c1f9a207edec271bf39204d3fa"
+    },
+    {
+      "number": 74,
+      "id": 59788,
+      "correct": "D",
+      "answer": "satu P dan satu Q, dua cetakan",
+      "reason": "P dua huruf dan Q empat huruf, target enam; satu P dan satu Q memberi dua cetakan minimum.",
+      "original_content_sha256": "9ee27b101cfd59bc374ce4059f6a89f799f081af736c279c0edc2399f9682da1"
+    },
+    {
+      "number": 75,
+      "id": 59790,
+      "correct": "A",
+      "answer": "2 manik: B lalu C",
+      "reason": "Sepuluh ABC berakhir A; tambah B,C untuk menutup gelang satu putaran penuh, minimal dua.",
+      "original_content_sha256": "8f02b0d9467bd77c22bc3ba05a32b5ec2ff6e64cfb03c1bf989221b7bc5f98d0"
+    },
+    {
+      "number": 77,
+      "id": 59794,
+      "correct": "D",
+      "answer": "A, A, B",
+      "reason": "Balik AAB tiga kali menjadi BAA tiga kali, geser B awal ke akhir mengembalikan AAB, langkah berurutan tepat.",
+      "original_content_sha256": "4ed50f8343b1860370c6f9c16bfcb0d08fb3eb87ac4468205c4e5a8f52f74274"
+    },
+    {
+      "number": 78,
+      "id": 59796,
+      "correct": "C",
+      "answer": "3 langkah",
+      "reason": "Geser pita simbol ABC secara siklik, dua langkah belum sama, tiga pertama mengembalikan seluruh tulisan.",
+      "original_content_sha256": "6e1f1742599b3a8ac80d8f09a4216548263f1ba1a0f7d6e3ea9011eca8425621"
+    },
+    {
+      "number": 79,
+      "id": 59798,
+      "correct": "B",
+      "answer": "4",
+      "reason": "Empat motif AAB memuat empat B, penggantian serentak A↔B menghasilkan empat A, tidak mengganti dua kali.",
+      "original_content_sha256": "70522291ebfe083d06044e9f2b3a41c80935df2463912fa248007ba3e4c69d13"
+    },
+    {
+      "number": 80,
+      "id": 59800,
+      "correct": "C",
+      "answer": "keenam",
+      "reason": "AB dan ABABA sama pada lima kotak awal, berbeda pada keenam (B vs A), posisi terdekat unik.",
+      "original_content_sha256": "ca5d06aa566dd649569ad11d26c6e291af20ace66a7f5df4bd75750a7e6e64bc"
+    },
+    {
+      "number": 81,
+      "id": 59802,
+      "correct": "D",
+      "answer": "P punya 5 A; Q punya 6 A",
+      "reason": "Sepuluh AB memuat lima A; AABB dua motif tambah AA memuat enam A, jumlah tiap jenis berbeda.",
+      "original_content_sha256": "9079919e44c0b20ed7c739f64c4355cae0e600bdfa2014ec234c5cb429c726ad"
+    },
+    {
+      "number": 82,
+      "id": 59804,
+      "correct": "B",
+      "answer": "4 pasangan",
+      "reason": "Memotong dua belas ABB berpasangan menghasilkan AB BA BB AB BA BB; empat pasangan tepat satu A.",
+      "original_content_sha256": "6c5e33b882472b98bedde724337febf9094663dda8a1842aa22d6690d624c828"
+    },
+    {
+      "number": 83,
+      "id": 59806,
+      "correct": "B",
+      "answer": "2, 3, 5, 6, 8, 9",
+      "reason": "Selisih bergantian satu dan dua dari 2 menghasilkan 2,3,5,6,8,9, tepat enam angka.",
+      "original_content_sha256": "152a2983f2a7320c00eb12bac7952a0de60c15b8e044f5edb70437694b716807"
+    },
+    {
+      "number": 85,
+      "id": 59810,
+      "correct": "A",
+      "answer": "keduanya mengulang urutan putaran yang sama, tetapi hanya Nia memenuhi syarat awal",
+      "reason": "Nia dan Tono sama-sama berpola siklik, tetapi hanya Nia memenuhi syarat awal A, tidak menuduh Tono tanpa pola.",
+      "original_content_sha256": "dfa9cab61312af93c33c4b8909b4f6ed4478359b865cd4a0508817200ffb6698"
+    },
+    {
+      "number": 86,
+      "id": 59812,
+      "correct": "C",
+      "answer": "4 kartu",
+      "reason": "Tiga baris memakai 12 kartu seimbang, tersisa dua A dan dua B sehingga panjang baris keempat empat.",
+      "original_content_sha256": "6e434110b20a6b863534ee2f84e4b6a1e860658ea039dfb67e038e37e9f30932"
+    },
+    {
+      "number": 89,
+      "id": 59818,
+      "correct": "B",
+      "answer": "2",
+      "reason": "Dua perpindahan dari tiga titik menghasilkan 5 dan 7; selisih dua, tahap awal tidak dihitung sebagai langkah.",
+      "original_content_sha256": "cbe657be9078ddf3bf6d67215d3f56fb34b0a8419add8dc7c8ea781841e0bf61"
+    },
+    {
+      "number": 91,
+      "id": 59822,
+      "correct": "C",
+      "answer": "kedua dan ketiga",
+      "reason": "ABAB vs AABB berbeda di posisi kedua dan ketiga, sama di pertama dan keempat.",
+      "original_content_sha256": "bd52d6b0a68f0fc5baf92672a25100a017ef66b687b43a89bc12104703f84227"
+    },
+    {
+      "number": 92,
+      "id": 59824,
+      "correct": "C",
+      "answer": "16 kotak",
+      "reason": "Empat kotak merah menjadi delapan, delapan biru tetap; panjang 16 tanpa menggandakan seluruh pita.",
+      "original_content_sha256": "18bd97441c2e7c94e4e2843e47217a7c099ecb433dc2bb3e6659cd06699095c8"
+    },
+    {
+      "number": 93,
+      "id": 59826,
+      "correct": "B",
+      "answer": "bagian ketiga saja",
+      "reason": "Tiga potongan empat tempat, P hanya satu di pertama/dua dan dua di potongan ketiga (9,12).",
+      "original_content_sha256": "bf1173844b97beb7a8be12559bc11ee4e22ae75d4e16b1e50806dc26f1d01007"
+    },
+    {
+      "number": 95,
+      "id": 59830,
+      "correct": "C",
+      "answer": "9 B",
+      "reason": "Lima motif AAB menyisakan sepuluh A, celah antar A sembilan; sembilan B diperlukan untuk ujung sama A.",
+      "original_content_sha256": "27854cbebe9ef0f4c5e616107d67682dcbf6300c812b1667a0b51359e9a8459c"
+    },
+    {
+      "number": 97,
+      "id": 59834,
+      "correct": "D",
+      "answer": "P dua B dan Q dua B",
+      "reason": "Posisi B2,5,8,11 dibagi dua genap dan dua ganjil, masing-masing kotak dua B.",
+      "original_content_sha256": "d0b9f7deeae24420e1514b21166833993075d1f11f60fa06e11306dceaeea57d"
+    },
+    {
+      "number": 100,
+      "id": 59840,
+      "correct": "A",
+      "answer": "P tiga kali",
+      "reason": "Tiga cetakan dua huruf tepat target ABABAB, setiap pasangan harus AB, sehingga P tiga kali satu-satunya opsi.",
+      "original_content_sha256": "43c438343f4c41e5f0625d4e99e8bed521b92eecbb45de5a246ccc72ccbc6472"
+    }
+  ]
+}

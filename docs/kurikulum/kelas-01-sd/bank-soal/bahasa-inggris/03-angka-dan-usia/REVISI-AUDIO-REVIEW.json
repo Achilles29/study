@@ -1,0 +1,182 @@
+{
+  "status": "semantic_review_passed",
+  "audio_manifest_sha256": "3f6b9a3fcb527898a449d9b620067e73a5c15b7c138ca688174d807bb9f8e702",
+  "transcript_sha256": "b5be22e55021596bcc733322e856b43e2207363c1e3755bc29870b2f52f5ea91",
+  "clips": 20,
+  "reviewed_all_transcripts": true,
+  "human_listening_claim": false,
+  "refined_numbers": [
+    61,
+    89
+  ],
+  "refined_again": [],
+  "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+  "voice_license": {
+    "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+    "trainer_url": "https://brycebeattie.com/files/tts/",
+    "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+    "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Same LJSpeech medium model as stage17; no Lessac clips used."
+  },
+  "checks": [
+    {
+      "number": 13,
+      "sha256": "8b1fd19c5d21a7862b024a92130505f1f9dbf02f578772aabeab4727e9018bc6",
+      "transcript": "I am seven years old.",
+      "answer": "7 tahun",
+      "note": "Seven years old: age seven.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 16,
+      "sha256": "35a1b663c16b965b2f35c53ee16de7a469e1cd405621d8a4957b4a96abbe9b82",
+      "transcript": "How old are you?",
+      "answer": "usia",
+      "note": "How old are you: asks age.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 20,
+      "sha256": "5fc2eb41b56c9537a5a13ac38d8877c2afd86f510c0b5aad0894027d3dbebcee",
+      "transcript": "I have three pencils.",
+      "answer": "3",
+      "note": "Three pencils: three.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 24,
+      "sha256": "4a361fadd3ac86abca248831d60a105bb9f8153117d2567abcbb3d40f4650992",
+      "transcript": "My name is Emma. I am 6.",
+      "answer": "6 tahun",
+      "note": "Name Emma followed by I am six. Numeral in ASR has same meaning.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 28,
+      "sha256": "29ff664cbe5e43807cce098450940f968b0353ceafd35c81413e13656fb14822",
+      "transcript": "We need four cups.",
+      "answer": "4",
+      "note": "Four cups requested.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 32,
+      "sha256": "2560bae041117056754eb06a70b71632885c28402dc3208030f7b533d6b14735",
+      "transcript": "I am six years old. I have four books.",
+      "answer": "6 tahun, 4 buku",
+      "note": "Six years old, four books: age and count distinct.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 38,
+      "sha256": "e8d4e0c8ddb123c217a1dcb142ffd89ee3c51e9ff4f7f64617e1902a51c348f8",
+      "transcript": "Please take two red pencils, not three.",
+      "answer": "2",
+      "note": "Two red pencils requested, three excluded.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 44,
+      "sha256": "b6978c68e204f7222e95941b3e35dce256cdb98263ce65f898e74aa3546ef281",
+      "transcript": "Ben is 8, his sister is 5.",
+      "answer": "saudara perempuan Ben",
+      "note": "Ben eight, his sister five; age question identifies sister.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 50,
+      "sha256": "decf1cd174690b592d01fae483e6ceff4453c2f5e5d59a364ac5d0b8fc54364b",
+      "transcript": "Put five crayons on the desk.",
+      "answer": "lima krayon",
+      "note": "Five crayons on the desk.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 56,
+      "sha256": "5aedfe3602fd484a955cff7f9429224df657e9103d6f9ea9058d3eb19c1dd1ff",
+      "transcript": "I have nine stickers. Sorry, I have eight stickers.",
+      "answer": "8",
+      "note": "Nine stickers corrected to eight.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 61,
+      "sha256": "7a26b31fc94963ec8d18a76f301abac8493acb2e6c62ace3b50ccbeeeba749f4",
+      "transcript": "My name is Lucy. I am 8 years old. My brother Tom is 6. He has 9 stickers.",
+      "answer": "Tom — 6 tahun, 9 stiker",
+      "note": "Lucy eight; brother Tom six and he has nine stickers. Initial self-introduction re-recorded; final recognition correct.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 65,
+      "sha256": "484128bb67622cd232ae79173dbe03ec05550d93e7e23969ea33039a780a7118",
+      "transcript": "My name is Jack. I have six pencils. Oh, sorry. I have seven pencils. I am eight years old.",
+      "answer": "Age: eight; pencils: seven",
+      "note": "Jack six pencils corrected to seven; age eight unchanged.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 69,
+      "sha256": "48876b6feb199501fd4d5f6b9f3649222ae52cfc2e0c1b4a5b89523e2cfbb16d",
+      "transcript": "go to room 4, please take two books with you.",
+      "answer": "ruang nomor 4, dua buku",
+      "note": "Room four and two books. ASR uses numeral 4, correct.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 73,
+      "sha256": "3950a9b7a2e3c17b047ab09e7d9decf539aa2f804d3e65a2993bab894386057d",
+      "transcript": "There are five red balls and three blue balls. Take the blue balls, please.",
+      "answer": "three",
+      "note": "Five red and three blue balls; blue requested.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 77,
+      "sha256": "25a172f78145140c7ceeff409c25b9e1509b52aeb7f2f959835b806eddae0725",
+      "transcript": "I need three cups. I have two cups here. Please bring one more cup.",
+      "answer": "three cups",
+      "note": "Need three, two present, one more requested.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 81,
+      "sha256": "989b2d188aee198cb6d9b105585d80fbe8cb48e3ecbf62b8683c9765a7b1a5f9",
+      "transcript": "Take four books and two pens. Wait, leave the pens here. Take the books only.",
+      "answer": "four books",
+      "note": "Four books, two pens initially; leave pens and take books only.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 85,
+      "sha256": "d441e0e5c89be7544574f0eac03249d161625e125d86885cab10cb4cd92dfa28",
+      "transcript": "Room 6 has 4 chairs. Room 4 has 6 chairs.",
+      "answer": "four chairs",
+      "note": "Room six has four chairs; room four has six chairs. Numerals recognized.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 89,
+      "sha256": "c2acebc974bf973eed05c5cf133d9adbf3bc67162ed3231d546eb57055e63e3b",
+      "transcript": "I want five red stickers. Sorry, I want four red stickers and one blue sticker.",
+      "answer": "four red stickers and one blue sticker",
+      "note": "Five red corrected to four red and one blue, final clear after sorry re-recording.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 93,
+      "sha256": "c782e5ab7d22b9b8ed56df29bec34185980e1e234d5bc8be9ee01847e4ab0d23",
+      "transcript": "My little sister is five years old. She has seven crayons. I am nine.",
+      "answer": "seven",
+      "note": "Little sister age five, her crayons seven; speaker nine.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 97,
+      "sha256": "220917fc4941a8590496b5fc4bce597edfc351e4c3875cf0088718a7037f2c8e",
+      "transcript": "First say 2, then say 5. Finish with 8.",
+      "answer": "2, 5, 8",
+      "note": "Two, five, eight in order. ASR outputs digits with correct values.",
+      "semantic_key_supported": true
+    }
+  ]
+}

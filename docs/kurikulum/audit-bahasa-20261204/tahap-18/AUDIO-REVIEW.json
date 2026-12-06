@@ -1,0 +1,182 @@
+{
+  "status": "semantic_review_passed",
+  "audio_manifest_sha256": "f9fe54cac288388e92191419aff96a7bb2829458a1e5b0f028aa421c3ad1ce6d",
+  "transcript_sha256": "76e6eb5b0418fe86dae8a242bd141bd72043feb5e0d163ba7f479775089132ed",
+  "clips": 20,
+  "reviewed_all_transcripts": true,
+  "human_listening_claim": false,
+  "refined_numbers": [
+    20,
+    50
+  ],
+  "refined_again": [],
+  "limits": "Automatic recognition and semantic key review, not a human auditory assessment. LJSpeech single voice for single-speaker utterances.",
+  "voice_license": {
+    "model_card_sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d",
+    "trainer_url": "https://brycebeattie.com/files/tts/",
+    "dataset_url": "https://keithito.com/LJ-Speech-Dataset/",
+    "checked": "Trainer explicitly lists LJSpeech medium model as public domain; dataset page states public domain. Same LJSpeech medium model as stage17; no Lessac clips used."
+  },
+  "checks": [
+    {
+      "number": 13,
+      "sha256": "a4b153ca7b98548fc47b8b0781910973b6f498c91cc478405167e44b3756e19e",
+      "transcript": "This is my pencil.",
+      "answer": "pensil",
+      "note": "This is my pencil: pencil.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 16,
+      "sha256": "f49f926ae4f19da9c760225c286f755d3f491cf81d75647c356c3735c9de76dc",
+      "transcript": "I have a blue pen.",
+      "answer": "biru",
+      "note": "Blue pen: blue color.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 20,
+      "sha256": "76ccb8eb7dbfa72f8f04afc3594c668bb0e6ac49637ad459a286df2ae11de6a6",
+      "transcript": "This is my ruler. It is yellow.",
+      "answer": "ruler",
+      "note": "This is my ruler. It is yellow: ruler. Final transcription correct after roller error.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 24,
+      "sha256": "768b40299414e5af924fb04e50c3d747a23ec4428c2e54b259d25af218ef73cb",
+      "transcript": "Open your book, please.",
+      "answer": "buku",
+      "note": "Open your book: book is object of action.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 28,
+      "sha256": "afd110fb834640e8079a97c94bb329383c02ec64fb3b92af21e7f0a0d0331e16",
+      "transcript": "What color is your bag?",
+      "answer": "warna tas",
+      "note": "What color is your bag asks color of bag, not owner. US spelling same meaning.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 32,
+      "sha256": "3d9722106431b2691dae4026984b136ad980a0561549189b9d863ee281336523",
+      "transcript": "I have a red pencil and a green book.",
+      "answer": "book",
+      "note": "Red pencil and green book: book green.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 38,
+      "sha256": "0f7d810f9832e885f72234cdcfa8da74276212017dfcdbb9aa75a6e3604971ee",
+      "transcript": "Please give me the black pen, not the blue pen.",
+      "answer": "pena hitam",
+      "note": "Black pen explicitly requested, blue pen excluded.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 44,
+      "sha256": "3fff33d35d677e6450467d345270bcfb03b0f6c018ec6c8027664cad8a5f1380",
+      "transcript": "The Red Book is on the desk.",
+      "answer": "di atas meja",
+      "note": "Red book on the desk: desk location.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 50,
+      "sha256": "2e582a9ccb462d3e2a4c72cb4f7fdc7de546a0e7a4d38ccd62ddbf90dcef96fe",
+      "transcript": "The eraser is pink. Take it and take the yellow crayon.",
+      "answer": "krayon kuning dan penghapus merah muda",
+      "note": "Eraser pink and yellow crayon, both taken. Final transcript after rewording.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 56,
+      "sha256": "a8f07925c9e9690312cd9495b96b3161f3430a54e7976b2a1be9250740004d2c",
+      "transcript": "It is not a bag, it is a book.",
+      "answer": "book",
+      "note": "Not bag, is book: correction.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 61,
+      "sha256": "ad481efad8766fcd7aa30a64d16024820a68ca536a39bc197a0dc48f3d6ea6ad",
+      "transcript": "I need the red book and the blue ruler. Leave the green pencil on the desk.",
+      "answer": "buku merah dan penggaris biru",
+      "note": "Red book and blue ruler requested; green pencil stays on desk.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 65,
+      "sha256": "fcb54e4094a22b128b19d1dc39915709c31cf6da826023b0c9771d6c576811e2",
+      "transcript": "My book is green. Oh, sorry. My book is blue. My bag is green.",
+      "answer": "book: blue; bag: green",
+      "note": "Green book corrected to blue; bag green.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 69,
+      "sha256": "ccb73eaed0a5f4369e27761f1298bdb80d9b01d6123f8ffe853c5ff3620d2329",
+      "transcript": "First, take a pencil. Next, take an eraser. Then, put the ruler on the desk.",
+      "answer": "pencil, eraser, ruler",
+      "note": "Pencil, eraser, ruler in that order.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 73,
+      "sha256": "3717a6f421da12ae3e0e59cd91ff6344e23857edbff9f093978d9c3a275f94ee",
+      "transcript": "The yellow pencil is in the bag. The green ruler is on the desk.",
+      "answer": "penggaris di atas meja",
+      "note": "Yellow pencil in bag, green ruler on desk.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 77,
+      "sha256": "8ab2ed079adb67a9372ee5ce948752d9a096b81e915d7cc6a1e2d77c00faf93d",
+      "transcript": "Tom has a black bag. My bag is blue. I am Anna.",
+      "answer": "Anna: blue; Tom: black",
+      "note": "Tom black bag; Anna is speaker and has blue bag.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 81,
+      "sha256": "1d05aa9d4bd63c4ad983ce0270abe9caaed561f1ed81fa2c2e8290e986433593",
+      "transcript": "Give me the red pen. No, sorry. Give me the red pencil and the blue book.",
+      "answer": "pensil merah dan buku biru",
+      "note": "Red pen cancelled then red pencil and blue book requested.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 85,
+      "sha256": "fb9a97850ec3d5631a9e5d1a3859c27f62bc647a6c23391548a1095fdaab794a",
+      "transcript": "I am Lucy. This is my orange bag. The purple bag is for my friend, Emma.",
+      "answer": "purple",
+      "note": "Lucy orange bag, purple bag for Emma.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 89,
+      "sha256": "a65f0e2784b260e6f1a612730abf7ba24f24e53fc1c27018af4304a9b963899d",
+      "transcript": "The chair is brown, the desk is brown, the door is green.",
+      "answer": "kursi dan meja",
+      "note": "Chair and desk brown, door green.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 93,
+      "sha256": "96a7b1308640e8fd544ccccb63b170827a22c52f2c3ee23f454bf7a76b9e3dff",
+      "transcript": "In my bag there is a yellow ruler, a black pen, and a red book. The ruler is for Ben.",
+      "answer": "pena hitam dan buku merah",
+      "note": "Yellow ruler for Ben, black pen and red book remain given the handover in prompt.",
+      "semantic_key_supported": true
+    },
+    {
+      "number": 97,
+      "sha256": "2cb84025568e833d480a2301f1a178a8d5461c40c5aebbd61c6aacbe53190af1",
+      "transcript": "Take the green bag, please. Put the blue pen in it. Leave the red book here.",
+      "answer": "blue pen",
+      "note": "Green bag, blue pen put in it, red book left here.",
+      "semantic_key_supported": true
+    }
+  ]
+}

@@ -18,3 +18,15 @@ Soal menguji pengamatan bunyi, pola, pilihan praktik, dan tanggapan sederhana. T
 
 1. [Panduan Mata Pelajaran Seni Musik Fase A–F, Pusat Kurikulum dan Pembelajaran, 2025](https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf).
 2. [Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran](https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf).
+
+
+<!-- language-review-20261204-46 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dirancang ulang untuk mengganti pola monoton; opsi dan pembahasan ikut diperbaiki. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. Satu gambar asli dipertahankan dan empat belas klip tanda irama digital orisinal ditambahkan.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-46.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.
+
+5. Revisi menguatkan pola bunyi tubuh, gerak tanpa bunyi, denyut, jeda, kerjasama, isyarat, dan penyesuaian gerak sesuai kenyamanan. Gambar asli nomor 80 digunakan untuk melengkapi pola berulang. Empat belas [klip tanda digital](../../../../audit-bahasa-20261204/tahap-46/AUDIO.json) diuji lewat hasil dekode (jumlah, jenis bunyi, RMS relatif, jarak waktu, slot jeda dan urutan) terhadap kunci. Klip tidak diklaim sebagai bunyi tubuh nyata. Belum ada uji pendengaran manusia atau pemutaran browser. Acuan [Panduan Seni Musik Fase A 2025](https://repositori.kemendikdasmen.go.id/33605/1/19.%20Final%20Panduan%20Mata%20Pelajaran%20Seni%20Musik_13_09_2025_Revisi%203.pdf).

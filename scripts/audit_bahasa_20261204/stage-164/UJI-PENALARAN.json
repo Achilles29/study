@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "All 40 difficult items separately checked with symbolic motifs, finite enumerations, cultural facts from verified sources, evidence and attribution; not empirical difficulty",
+  "plan_sha256": "877083c493d394cb318f7c2baa3f1d417d4366b14d63fd4acb877e6545064065",
+  "checks": [
+    {
+      "number": 61,
+      "id": 65962,
+      "key": "A",
+      "answer": "Tiga pembagian; Citra belum tentu mendapat G.",
+      "reason": "[('PM', 'MG', 'PG'), ('PG', 'PM', 'MG'), ('PG', 'MG', 'PM')]"
+    },
+    {
+      "number": 62,
+      "id": 65964,
+      "key": "A",
+      "answer": "Sebut cuplikan sumber yang dipakai dan jelaskan bahwa susunan ini olahan kelas",
+      "reason": "Creator statement distinguishes original visual inspiration from class arrangement."
+    },
+    {
+      "number": 63,
+      "id": 65966,
+      "key": "B",
+      "answer": "P 2/Q 2; 6 urutan",
+      "reason": "[('P', 'P', 'Q', 'Q'), ('P', 'Q', 'P', 'Q'), ('P', 'Q', 'Q', 'P'), ('Q', 'P', 'P', 'Q'), ('Q', 'P', 'Q', 'P'), ('Q', 'Q', 'P', 'P')]"
+    },
+    {
+      "number": 64,
+      "id": 65968,
+      "key": "D",
+      "answer": "B atau C, bukan A.",
+      "reason": "['B', 'C']"
+    },
+    {
+      "number": 65,
+      "id": 65970,
+      "key": "D",
+      "answer": "A-C-B; 7 gerak",
+      "reason": "Unique matching joins, length9−2=7."
+    },
+    {
+      "number": 66,
+      "id": 65972,
+      "key": "A",
+      "answer": "Tiga salinan menelusur ke satu penjelasan; perlu memeriksa sumber asalnya, bukan menganggap tiga bukti mandiri",
+      "reason": "Shared source may propagate same error; count not independent."
+    },
+    {
+      "number": 67,
+      "id": 65974,
+      "key": "A",
+      "answer": "Q belum memperlihatkan pembuka lengkap, sehingga jumlah potongan tidak dapat langsung dibandingkan dengan keseluruhan P",
+      "reason": "Partial capture cannot establish full count."
+    },
+    {
+      "number": 68,
+      "id": 65976,
+      "key": "D",
+      "answer": "Enam penanda",
+      "reason": "Three parallel rows at4/5 require six; reuse A markers for C afterward."
+    },
+    {
+      "number": 69,
+      "id": 65978,
+      "key": "C",
+      "answer": "1 Gantar,2 Piring,3 Merak",
+      "reason": "[('G', 'P', 'M')]"
+    },
+    {
+      "number": 70,
+      "id": 65980,
+      "key": "C",
+      "answer": "Satu kelompok X 1/Y 2; 3 urutan",
+      "reason": "[('X', 'Y', 'Y'), ('Y', 'X', 'Y'), ('Y', 'Y', 'X')]"
+    },
+    {
+      "number": 71,
+      "id": 65982,
+      "key": "A",
+      "answer": "Dua, L lalu V.",
+      "reason": "Order matters; no single permitted operation reaches B."
+    },
+    {
+      "number": 72,
+      "id": 65984,
+      "key": "C",
+      "answer": "Inspirasi Tari Merak dapat dicatat; identitas peragaan foto tetap perlu diperiksa, bukan dipastikan dari tangan lebar saja",
+      "reason": "Source cultural inspiration distinct from unverified picture identity."
+    },
+    {
+      "number": 73,
+      "id": 65986,
+      "key": "D",
+      "answer": "Kanan-kiri-kanan; jumlah per sisi sama tetapi urutan berbeda",
+      "reason": "Reflection, insertion, deletion, symbolic order."
+    },
+    {
+      "number": 74,
+      "id": 65988,
+      "key": "C",
+      "answer": "Ketiga pasangan benar lagi; dua judul pertama berganti urutan.",
+      "reason": "[['M', 'JB'], ['P', 'SB'], ['G', 'KT']]"
+    },
+    {
+      "number": 75,
+      "id": 65990,
+      "key": "C",
+      "answer": "6 gerak; ya, dua buka terakhir bersebelahan",
+      "reason": "Merge once, append new not merged."
+    },
+    {
+      "number": 76,
+      "id": 65992,
+      "key": "D",
+      "answer": "Tidak; satu pengamatan dan satu kesukaan belum mewakili semua penonton",
+      "reason": "Observation vs one person preference, not universal."
+    },
+    {
+      "number": 77,
+      "id": 65994,
+      "key": "B",
+      "answer": "10 gerak semula,12 sesudah transisi",
+      "reason": "One merge removed, one new transition inserted."
+    },
+    {
+      "number": 78,
+      "id": 65996,
+      "key": "A",
+      "answer": "Delapan gambar",
+      "reason": "One duplicate montage, all others distinct."
+    },
+    {
+      "number": 79,
+      "id": 65998,
+      "key": "C",
+      "answer": "A, B, dan C.",
+      "reason": "All three: arm start, feet, beat times; synchronized observations."
+    },
+    {
+      "number": 80,
+      "id": 66000,
+      "key": "D",
+      "answer": "Belum; bagian pada dua versi tidak membuktikan semua penampilan memiliki keduanya",
+      "reason": "Different versions cannot establish simultaneous or universal content."
+    },
+    {
+      "number": 81,
+      "id": 66002,
+      "key": "B",
+      "answer": "3 kartu, M/P/Q semua",
+      "reason": "[('M', 'P', 'Q')]"
+    },
+    {
+      "number": 82,
+      "id": 66004,
+      "key": "B",
+      "answer": "Piring atau Merak; inspirasi burung belum dapat dipastikan.",
+      "reason": "Two matching regional words, not enough to infer Merak."
+    },
+    {
+      "number": 83,
+      "id": 66006,
+      "key": "A",
+      "answer": "Klaim kesamaan seluruh urutan dan status olahan; pasangan nama/asal dapat dipertahankan",
+      "reason": "Source facts correct, class sequence differs; fields independent."
+    },
+    {
+      "number": 84,
+      "id": 66008,
+      "key": "A",
+      "answer": "R-Q-P; Q mulai 3",
+      "reason": "R before middle Q, two slots R."
+    },
+    {
+      "number": 85,
+      "id": 66010,
+      "key": "D",
+      "answer": "Semula tidak mungkin; dengan sekali melewati pergantian tangan, minimum 4 aba-aba",
+      "reason": "Quarter rotations mod4, toggle parity even; skip once changes parity."
+    },
+    {
+      "number": 86,
+      "id": 66012,
+      "key": "A",
+      "answer": "Tidak dengan tiga operasi awal; satu penggantian jenis cukup",
+      "reason": "Original transformations preserve types; replace B at pos2."
+    },
+    {
+      "number": 87,
+      "id": 66014,
+      "key": "C",
+      "answer": "Latihan terinspirasi cuplikan Gantar dengan jangkauan disesuaikan; makna khusus belum ditetapkan sumber yang dipakai",
+      "reason": "No documented specific meaning, inspiration and class adjustment allowed as stated."
+    },
+    {
+      "number": 88,
+      "id": 66016,
+      "key": "D",
+      "answer": "Gunakan bidang judul yang diperiksa pada A dan daerah yang diperiksa pada B, sambil memastikan keduanya tentang latihan yang sama",
+      "reason": "Verified fields separate; same subject check."
+    },
+    {
+      "number": 89,
+      "id": 66018,
+      "key": "B",
+      "answer": "1/2 didukung; belum,4 juga perlu diperbaiki",
+      "reason": "Origins from verified sources; universal bird claim and sole visual ID unsupported."
+    },
+    {
+      "number": 90,
+      "id": 66020,
+      "key": "B",
+      "answer": "Sama,10 gerak",
+      "reason": "Three motifs, two transitions, equal lengths regardless order."
+    },
+    {
+      "number": 91,
+      "id": 66022,
+      "key": "A",
+      "answer": "3 pembagian; tidak, pasangan Piring/Gantar tidak mencakup Jawa Barat",
+      "reason": "Three distinct pairs, PG excludes M."
+    },
+    {
+      "number": 92,
+      "id": 66024,
+      "key": "C",
+      "answer": "Dua susunan: X-Y-Z dan X-Z-Y; X pasti pertama.",
+      "reason": "[('X', 'Y', 'Z'), ('X', 'Z', 'Y')]"
+    },
+    {
+      "number": 93,
+      "id": 66026,
+      "key": "B",
+      "answer": "6 urutan",
+      "reason": "[('A', 'B', 'A', 'C'), ('A', 'C', 'B', 'C'), ('B', 'A', 'B', 'C'), ('B', 'C', 'A', 'C'), ('C', 'A', 'B', 'C'), ('C', 'B', 'A', 'C')]"
+    },
+    {
+      "number": 94,
+      "id": 66028,
+      "key": "C",
+      "answer": "Dua kombinasi; P2 tidak bisa.",
+      "reason": "[('P1', 'M1', 'G2'), ('P1', 'M2', 'G1')]"
+    },
+    {
+      "number": 95,
+      "id": 66030,
+      "key": "A",
+      "answer": "P-Q-R 4 gerak; Q-P-R 6 gerak",
+      "reason": "Merge only adjacent identical groups."
+    },
+    {
+      "number": 96,
+      "id": 66032,
+      "key": "B",
+      "answer": "7 kartu",
+      "reason": "Pigeonhole: six can be 2 each, seventh guarantees3."
+    },
+    {
+      "number": 97,
+      "id": 66034,
+      "key": "B",
+      "answer": "3 giliran; 12 urutan",
+      "reason": "Enumerate sharing complete symbolic knowledge."
+    },
+    {
+      "number": 98,
+      "id": 66036,
+      "key": "A",
+      "answer": "3 keduanya; 2 hanya X",
+      "reason": "Union6, overlap3, X-only2."
+    },
+    {
+      "number": 99,
+      "id": 66038,
+      "key": "B",
+      "answer": "Empat kotak; R dan S bersama pada kotak 2–3.",
+      "reason": "P and T constrain both R/S into same two intermediate time boxes."
+    },
+    {
+      "number": 100,
+      "id": 66040,
+      "key": "D",
+      "answer": "Tidak. Jika semua judul salah, daerah pada tabel bisa semuanya benar atau semuanya salah, bukan tepat satu.",
+      "reason": "[(('P', 'G', 'M'), 0), (('M', 'P', 'G'), 3)]"
+    }
+  ]
+}

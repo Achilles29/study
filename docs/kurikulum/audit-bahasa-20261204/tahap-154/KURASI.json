@@ -1,0 +1,70 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "1c1859d34d8274b3d73c197a6ae44e0c40c3d5fd6bd634101837f5b8db1a0260",
+  "questions_read": 100,
+  "questions_reauthored": 36,
+  "questions_retained": 64,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "13ad03b8ee666df2a7f39ab07c29b5bbe18aaca53bad2ca4a9c7f81d6acf534f",
+  "findings": "All 100 originals individually read with four choices, keys and explanations. 36 revised,64 retained. Diversified observation and visual comparison with drawings; #16/#25 no unsafe object manipulation even distractors; leaf charts explicitly upper tip opposite stem; #32 all other features correct, #37 occlusion not removal, #58 actual visual progress, #64/85 proportional width, #69 observed distinct minimum not total, #71 visual clue instead of generic swaps, #73/99 cube projection nonempty stacks and equal base, #78 motif seam with clear diagram, #90 unknown side intentionally gray placeholder, #95 equal scale within each ideal photo rather than arbitrary schedule, #96 exact half-turn including triangle direction and symmetric stars. No species inference, unsafe samples or biological dual-use details.",
+  "images": {
+    "source_image_references": 10,
+    "kept_numbers": [
+      4,
+      12,
+      21,
+      32,
+      38,
+      48,
+      62,
+      66,
+      77,
+      87
+    ],
+    "new_numbers": [
+      10,
+      15,
+      20,
+      37,
+      42,
+      55,
+      58,
+      64,
+      69,
+      73,
+      78,
+      83,
+      85,
+      90,
+      95,
+      96,
+      99
+    ],
+    "new_source_count": 17,
+    "retained_media_sha256": "acbb84b0b45b168b57964a7633b4b50a299fba515b9b5bd878bcdf36952c07bc",
+    "media_source_sha256": "33fb372c4816c647afc7f1c650b35ddb2d49d0083fe83ae643536861f46614bf",
+    "media_native_sha256": "319ae828b1b44429730f5d8bb9afd9466139340c2c7a248ce2b624fc8ff9a319",
+    "media_design_sha256": "dbd916d3d2d6fef8db89f9bc78f6af5f5516d75a40dffa72cbf50518d3630fb6",
+    "visual_review": "Two original PNGs and 17 new diagrams viewed across five contact sheets. Source/native pixels matched; originals retained. Leaf diagrams not actual species identification. Gray face explained as unknown color; half-turn triangle inverted and stars symmetric.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-02-sd/seni-rupa.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf",
+    "guide_read": "Local official Fase A guide p10 lines515–532 reread, original RESEARCH.md cites pp68,74–76 previously read local; https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/18.%20Panduan%20Mata%20Pelajaran%20Seni%20Rupa.pdf. Focus environment visual elements, observation, experimentation and reflecting on own work. All source and new diagrams fictional; comparison of light, image and physical size limited to given conditions."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 recognize visual features/safe observation;30 compare parts, views and record;40 combining observations, scaling, rotating, occlusion and incomplete evidence",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions audited,36 revised and64 retained without version change. No new IDs.",
+    "Ten original refs, seventeen new illustrations; no originals removed.",
+    "Illustrations not real specimens, actual photographs or empirical measurements; no claims universal depiction requirements.",
+    "Difficulty editorial, not empirical Olympiad calibration."
+  ]
+}

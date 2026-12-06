@@ -1,0 +1,54 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "a509b4ebec9e9438753d7429dac8db383107cb73c45192c868d8ac902ce73789",
+  "questions_read": 100,
+  "questions_reauthored": 56,
+  "questions_retained": 44,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "397b5d88bdd9e617cb689fca040ba1214b92bcb3d46a55e7c66f0ccda51a06a6",
+  "findings": "All100 read;56 revised44 retained. #1 image asks activity rather than infer hobby, #18 can not inferred from dislike, #30 like+to and -ing both valid, #33 does not + bare verb, #53 preference not chosen club, #66 condition alone/with friends, #75 available club not new favourite, #84 intersection counts, #85 action not proof of preference, #87 limit alone, #88 practical availability, #91 only unsupported, #93 no answer not denial, #95 update frequencies, #96 preference does not assert liking second activity, #99 swap/copy, #100 constraints. Six new diagrams and four original poster refs visually checked and native pixels exact. 70 shared SD4 English05 rows; no duplicate counts. Hard40 separate reasoning.",
+  "images": {
+    "source_image_references": 4,
+    "kept_numbers": [
+      15,
+      39,
+      64,
+      92
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      1,
+      7,
+      16,
+      27,
+      83,
+      95
+    ],
+    "new_source_count": 6,
+    "retained_media_sha256": "f43937e0367cf9f9f764c431af43bc190fcfc5e4c7780823c07c368ebf1a4664",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "0c003a2c1e498546f7b407d96e3af3fecdd9097353bc981643aa2d80b8442a9b",
+    "media_native_sha256": "0b3c0046b30cf351d9b45862177bea03b9ae90ada0e97c1eb573a46fc3c02f33",
+    "media_design_sha256": "f0d7b68a032f1914eab52f54a47d63c9cf4ec05a4c51490fa96a6e6fff73cb75",
+    "visual_review": "Original fictional club poster shows ART draw/paint Thu, BOOK read Thu, MUSIC sing Fri, all 3:30–4pm, verified in four questions. Six new diagrams: singer microphone/music notes, chess board and pieces, bicycle, badminton racket/shuttle, A/B/C paper-pencil-brush kits, initial survey table 3/1/2. All visually checked; native pixels exact.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-03-sd/bahasa-inggris.md",
+    "source": "https://repositori.kemendikdasmen.go.id/33628/",
+    "guide_read": "Original RESEARCH and prior English2025 Fase B CP046 local grade3 sem1 unit4 hobbies. British Council Like + ing and verbs followed by -ing or infinitive documented in RESEARCH, like/love allow both patterns. Simple likes, abilities, favourite, prefer, reasons and functional fictional club cards."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct activity/preference/ability words and questions,30 two linked facts, contrast and grammar,40 preference sets, conditional choices, ranking, corrections, surveys and limited claims",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique existing IDs reviewed,70 shared extra rows synchronized without double counting.",
+    "56 revised,44 retained; six new diagrams and four retained references.",
+    "Difficulty editorial, not empirical Olympiad calibration; higher difficulty combines evidence rather than advanced English."
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: independent computation, finite symbol enumeration, logic and interpretation",
+  "plan_sha256": "949369527b60f62fee1e7c19c1dd9115d52df0902a5e08fd07473c4099692dab",
+  "checks": [
+    {
+      "number": 61,
+      "id": 49562,
+      "key": "A",
+      "answer": "4",
+      "reason": "Reverse two operations; forward 4->7->14."
+    },
+    {
+      "number": 62,
+      "id": 49564,
+      "key": "D",
+      "answer": "10 dan 8",
+      "reason": "Operation order differs."
+    },
+    {
+      "number": 63,
+      "id": 49566,
+      "key": "B",
+      "answer": "TOK",
+      "reason": "ATOK then TOK."
+    },
+    {
+      "number": 64,
+      "id": 49568,
+      "key": "A",
+      "answer": "6",
+      "reason": "Second example distinguishes +2; inverse 8−2."
+    },
+    {
+      "number": 65,
+      "id": 49570,
+      "key": "C",
+      "answer": "3",
+      "reason": "Results at 1,2 share pairs; 3 gives 4,5,6."
+    },
+    {
+      "number": 66,
+      "id": 49572,
+      "key": "C",
+      "answer": "3 urutan sebelum, 1 sesudah",
+      "reason": "['PPQ', 'PQP', 'QPP']"
+    },
+    {
+      "number": 67,
+      "id": 49574,
+      "key": "C",
+      "answer": "8",
+      "reason": "1->3->6->8."
+    },
+    {
+      "number": 68,
+      "id": 49576,
+      "key": "C",
+      "answer": "6 dan 5",
+      "reason": "A capped at 5 only."
+    },
+    {
+      "number": 69,
+      "id": 49578,
+      "key": "A",
+      "answer": "2→4",
+      "reason": "Only first valid in both candidate rules."
+    },
+    {
+      "number": 70,
+      "id": 49580,
+      "key": "A",
+      "answer": "Matahari dan matahari",
+      "reason": "['Matahari', 'Matahari']"
+    },
+    {
+      "number": 71,
+      "id": 49582,
+      "key": "D",
+      "answer": "Merah saja",
+      "reason": "Red alone yields star under M, circle under B; both or neither agrees."
+    },
+    {
+      "number": 72,
+      "id": 49584,
+      "key": "B",
+      "answer": "P–Q atau R–Q",
+      "reason": "Both high sources, only Q low."
+    },
+    {
+      "number": 73,
+      "id": 49586,
+      "key": "B",
+      "answer": "jumlah tambahannya diketahui, tetapi urutan jenis mesin X dan Y belum terpilih",
+      "reason": "Both possible assignments yield 5."
+    },
+    {
+      "number": 74,
+      "id": 49588,
+      "key": "C",
+      "answer": "4",
+      "reason": "Stored paper copy remains 3."
+    },
+    {
+      "number": 75,
+      "id": 49590,
+      "key": "B",
+      "answer": "5 dan 3",
+      "reason": "Both entries increment then reverse."
+    },
+    {
+      "number": 76,
+      "id": 49592,
+      "key": "A",
+      "answer": "masukan 2",
+      "reason": "Only 2 remains."
+    },
+    {
+      "number": 77,
+      "id": 49594,
+      "key": "D",
+      "answer": "3",
+      "reason": "Shared input 3 satisfies both independent results."
+    },
+    {
+      "number": 78,
+      "id": 49596,
+      "key": "A",
+      "answer": "3, sehingga tambah satu dilakukan lebih dahulu",
+      "reason": "Only first order yields 6."
+    },
+    {
+      "number": 79,
+      "id": 49598,
+      "key": "A",
+      "answer": "Ganti kartu pertama menjadi bintang.",
+      "reason": "Only first shape must change; third not read."
+    },
+    {
+      "number": 80,
+      "id": 49600,
+      "key": "B",
+      "answer": "tidak; kedua urutan mempunyai jumlah warna sama",
+      "reason": "Counts ignore order."
+    },
+    {
+      "number": 81,
+      "id": 49602,
+      "key": "A",
+      "answer": "BOLA dan BOLA",
+      "reason": "BOL+A and BOLAA minus final A."
+    },
+    {
+      "number": 82,
+      "id": 49604,
+      "key": "C",
+      "answer": "2 atau 6",
+      "reason": "Both branches yield 4."
+    },
+    {
+      "number": 83,
+      "id": 49606,
+      "key": "C",
+      "answer": "urutan kejadian yang membedakan masukan A dan B",
+      "reason": "Sum loses order."
+    },
+    {
+      "number": 84,
+      "id": 49608,
+      "key": "B",
+      "answer": "Belum; dua contoh cocok, tetapi tanpa batas aturan mungkin ada aturan lain.",
+      "reason": "Constructive counterexample: +2 only for 1,2; copy others."
+    },
+    {
+      "number": 85,
+      "id": 49610,
+      "key": "A",
+      "answer": "P dan P",
+      "reason": "Last paper entry P, read does not change it."
+    },
+    {
+      "number": 86,
+      "id": 49612,
+      "key": "C",
+      "answer": "masukan awal C",
+      "reason": "Inverse of two symbolic mappings."
+    },
+    {
+      "number": 87,
+      "id": 49614,
+      "key": "C",
+      "answer": "Dua kartu, masing-masing bertuliskan 3.",
+      "reason": "Count of dots unchanged by making two paper copies."
+    },
+    {
+      "number": 88,
+      "id": 49616,
+      "key": "B",
+      "answer": "Bintang, bintang, lingkaran",
+      "reason": "['bintang', 'bintang', 'lingkaran']"
+    },
+    {
+      "number": 89,
+      "id": 49618,
+      "key": "A",
+      "answer": "A–A–A, A–B, atau B–A",
+      "reason": "['AB', 'BA', 'AAA']"
+    },
+    {
+      "number": 90,
+      "id": 49620,
+      "key": "B",
+      "answer": "Ubah 2 menjadi 4 atau ubah 5 menjadi 7.",
+      "reason": "[(0, 4), (1, 7)]"
+    },
+    {
+      "number": 91,
+      "id": 49622,
+      "key": "B",
+      "answer": "biru–biru–biru",
+      "reason": "Blue fixed on second application."
+    },
+    {
+      "number": 92,
+      "id": 49624,
+      "key": "A",
+      "answer": "B",
+      "reason": "B toggled twice."
+    },
+    {
+      "number": 93,
+      "id": 49626,
+      "key": "B",
+      "answer": "Penyalinan hasil ke kolom akhir.",
+      "reason": "First two paper entries consistent, final differs."
+    },
+    {
+      "number": 94,
+      "id": 49628,
+      "key": "A",
+      "answer": "5 dan 6",
+      "reason": "Reverse final result 8−2=6;6−1=5."
+    },
+    {
+      "number": 95,
+      "id": 49630,
+      "key": "D",
+      "answer": "4, 5",
+      "reason": "Select then increment."
+    },
+    {
+      "number": 96,
+      "id": 49632,
+      "key": "A",
+      "answer": "Tidak; masing-masing memberi 4 dan A.",
+      "reason": "Both measured attributes identical."
+    },
+    {
+      "number": 97,
+      "id": 49634,
+      "key": "A",
+      "answer": "dua proses dapat saling mengembalikan nilai sehingga hasil akhir sama dengan masukan",
+      "reason": "Intermediate 4 differs, final returns 3."
+    },
+    {
+      "number": 98,
+      "id": 49636,
+      "key": "C",
+      "answer": "9 lalu 5",
+      "reason": "Equal increases preserve subtraction difference."
+    },
+    {
+      "number": 99,
+      "id": 49638,
+      "key": "D",
+      "answer": "1, 2, 1",
+      "reason": "Two one-to-one symbolic maps."
+    },
+    {
+      "number": 100,
+      "id": 49640,
+      "key": "D",
+      "answer": "5",
+      "reason": "New rule not applied; prior paper result remains."
+    }
+  ]
+}

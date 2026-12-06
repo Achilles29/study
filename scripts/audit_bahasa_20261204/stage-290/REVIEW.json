@@ -1,0 +1,54 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "f8bd67c9cb8a8071de5200a8ca23f110bbe410b825b7f6dd5a43a6dd466addfd",
+  "questions_read": 100,
+  "questions_reauthored": 81,
+  "questions_retained": 19,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "3da33f724f4ea52c8cf73a230a190250c422e7f3a6daa560bb7566f462cb2940",
+  "findings": "100 original and final items read. 81 revised,19 retained. File hierarchy, naming, versions, formats, capacity, independent copies, authorized classroom use, and evidence. #20 redesigned independent editable copies, #35 and #44 distinguish time and contents. #83 redesigned to minimize changes under distinct naming, rather than repeating previous binary sequence count. #65/66/67/71/77/81/84/88 use fictional paper or model operations. #13/14/21/25/36/47/60 remove destructive distractors. Two original diagrams kept and three new tables.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      61,
+      88
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      63,
+      69,
+      100
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "71d029e7387eff5e7437d3c613ec805f33742b941662cafe946b3097eb31620f",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "82af3cdbcbf3017cce65d0a9822bce9925ea0387ef96fdc55f3128f52fa2b61a",
+    "media_native_sha256": "0396a919531f92854374ae528a051931e2c390c24d3c944080522cd843f9a335",
+    "media_design_sha256": "7f833fa52d45bfbb96309301b517cb90a5406e373863f3fd3bfefcefac9d92d7",
+    "visual_review": "Original folder hierarchy and version tree, three new tables visually reviewed; exact native pixels.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/informatika-dan-literasi-digital.md",
+    "source": "Original RESEARCH.md, local semester1 unit2",
+    "support_sources": [
+      "https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows",
+      "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows",
+      "https://support.google.com/drive/answer/2375091?hl=en",
+      "https://www.nnlm.org/resources/data/data-glossary/file-naming-conventions"
+    ],
+    "guide_read": "Local enrichment semester1 unit2. Original research on file organization, names, extensions, and predictable ownership/permissions. Operations are hypothetical scenario rules, not vendor-specific UI instructions or mandatory separate subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct concepts,30 applied file organization,40 constrained sequences, counting and logic",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 340 shared export rows in five packets, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

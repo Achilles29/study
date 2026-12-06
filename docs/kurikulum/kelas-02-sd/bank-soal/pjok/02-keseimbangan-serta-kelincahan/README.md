@@ -8,3 +8,13 @@
 6. Penulis membaca 100 set dan seluruh 400 opsi, kunci, serta pembahasan satu kali. Sebanyak 37 set berubah dibaca ulang, dengan lima penyesuaian akhir. [Catatan pembacaan](catatan-pembacaan.json) dan [review.json](review.json) menyimpan lingkup sebenarnya.
 7. [Pemeriksa terarah](verify_models.py) memeriksa 31 aspek berhingga, dengan [hasil lulus](verifikasi-model.txt). Sembilan hard lainnya serta seluruh bahasa dan gambar dibaca manual. Pemeriksaan struktur tidak menggantikan kurasi semantik atau kalibrasi kesulitan empiris.
 8. **Status: aktif.** Sebanyak 100 soal sudah diimpor dan diaktifkan; isi, pilihan, kunci serta pembahasan cocok 100/100 saat pemeriksaan baca balik. Lihat [hasil pemeriksaan](review.json) dan [bukti impor](import-receipt.json).
+
+
+<!-- language-review-20261204-138 -->
+
+## Revisi bahasa 4 Desember 2026
+
+1. Seluruh 100 soal materi ini dibaca ulang; 96 soal direvisi dan 4 soal yang memenuhi penilaian editorial dipertahankan tanpa perubahan versi. Komposisi tetap 30 mudah, 30 sedang, 40 sulit.
+2. ID soal/opsi, posisi kunci, kelas/mapel, status aktif, dan tag kesulitan tetap. 18 rujukan ilustrasi orisinal ditambahkan melalui penyimpanan media native dan diverifikasi piksel.
+3. [Jurnal revisi](REVISION-LANGUAGE-20261204-138.json), [soal dan pembahasan](SOAL-DAN-PEMBAHASAN.md), [laporan audit berjalan](../../../../audit-bahasa-20261204/README.md).
+4. Jurnal lama adalah riwayat, bukan bukti bahwa versi ini sudah diaudit pada tanggal lama. Tantangan sulit merupakan penalaran editorial sesuai usia, belum kalibrasi lomba.

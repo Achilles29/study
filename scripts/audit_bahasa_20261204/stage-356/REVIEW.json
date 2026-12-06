@@ -1,0 +1,31 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "4d75dc3b8dc15bf63076eb28dcac4bb921676d75a3176f2e49562b37e8d64324",
+  "questions_read": 30,
+  "questions_reauthored": 30,
+  "questions_retained": 0,
+  "original_questions_read": 30,
+  "editorial_passes": 2,
+  "content_and_editorial_readings": true,
+  "previously_reviewed_rows_preserved": 70,
+  "findings": "Read30 original prompts, options, keys and explanations; revised nine easy,nine moderate,twelve difficult. Clear goal and restrictions, distinguish proof of feasible vs minimal, controlled hypothesis, invert operations, compare criteria and constrained scheduling, routes, number combinations, information from tests, invariants. Original #100 said three tests then only defined two; new explicit three tests with pair comparison. Prior70 stage283 exactly preserved. No new media.",
+  "images": {
+    "retained_numbers": [],
+    "retained_media_sha256": "1e90b05c47c214e1efe88d9d65dcf76575c443267d826aed51b3fc547b512dc0",
+    "source_image_references": 0,
+    "new": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-04-sd/logika-dan-berpikir-kritis.md",
+    "source": "Local Fase B enrichment semester1 unit3 and RESEARCH, NRICH University of Cambridge on systematic working, pattern spotting, trial and improvement and backwards reasoning. New original problems, no claim national mandatory subject or contest equivalence.",
+    "support_sources": [
+      "https://nrich.maths.org/articles/using-nrich-tasks-develop-key-problem-solving-skills",
+      "https://nrich.maths.org/articles/developing-excellence-problem-solving-young-learners"
+    ]
+  },
+  "limits": [
+    "30 newly reviewed unique IDs; previously reviewed 70 preserved exactly.",
+    "Editorial difficulty, not empirically calibrated competition items.",
+    "No empirical contest calibration; arithmetic independently enumerated."
+  ]
+}

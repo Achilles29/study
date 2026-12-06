@@ -1,0 +1,329 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "5c5ebdfc6d06ae318cb761325ef9afc361a71859caaa62f0299cb4ae9cf31e1a",
+  "scope": "Independent semantic checks for all keys, original finite verifier rerun, general case invariants checked manually.",
+  "original_verifier_sha256": "e683a686b1c929994ab686f221ef79ec792fb3abcfa454b44e0807124d7e3f59",
+  "records": [
+    {
+      "number": 61,
+      "id": 44562,
+      "key": "A",
+      "answer": "ACBD dan ACDB.",
+      "reason": "C can only be second or third; second leaves B/D adjacent at end, third cannot.",
+      "finite_case": "['ACBD', 'ACDB']"
+    },
+    {
+      "number": 62,
+      "id": 44564,
+      "key": "B",
+      "answer": "4 kode",
+      "reason": "With even first2 or4, remaining even digit must separate1 and3; two orders each.",
+      "finite_case": "['2143', '2341', '4123', '4321']"
+    },
+    {
+      "number": 63,
+      "id": 44566,
+      "key": "C",
+      "answer": "ada dua pembagian: Arum/Bela/Caca 4/6/2 atau 6/2/4; nomor Bela belum pasti",
+      "reason": "Arum4 forces Caca2; Arum6 forces Bela2 by Bela not4.",
+      "finite_case": "[[4, 6, 2], [6, 2, 4]]"
+    },
+    {
+      "number": 64,
+      "id": 44568,
+      "key": "B",
+      "answer": "BAAC dan BCAA.",
+      "reason": "Four occupied time slots, A begins2 or3, B precedes C, both schedules.",
+      "finite_case": "[(1, 0, 3), (2, 0, 1)]"
+    },
+    {
+      "number": 65,
+      "id": 44570,
+      "key": "A",
+      "answer": "1–6, 2–5, 3–6",
+      "reason": "Mixed parity and sum>6, exclude consecutive pairs, exactly these three.",
+      "finite_case": "[(1, 6), (2, 5), (3, 6)]"
+    },
+    {
+      "number": 66,
+      "id": 44572,
+      "key": "A",
+      "answer": "ACE, BCE, BDE, BDF.",
+      "reason": "A only followed C only E; B followed C or D with E/F as applicable.",
+      "finite_case": "[('A', 'C', 'E'), ('B', 'C', 'E'), ('B', 'D', 'E'), ('B', 'D', 'F')]"
+    },
+    {
+      "number": 67,
+      "id": 44574,
+      "key": "A",
+      "answer": "42 dan 60",
+      "reason": "Distinct sum6 pairs0/6 and2/4; descending first nonzero gives60/42.",
+      "finite_case": "[42, 60]"
+    },
+    {
+      "number": 68,
+      "id": 44576,
+      "key": "C",
+      "answer": "Arum biru-segitiga, Bela merah-persegi, Caca hijau-lingkaran",
+      "reason": "Bela red neither circle nor triangle, hence square; Caca circle, Arum blue triangle.",
+      "finite_case": "[('BRG', 'TSO')]"
+    },
+    {
+      "number": 69,
+      "id": 44578,
+      "key": "D",
+      "answer": "4 pasangan.",
+      "reason": "First schedules ABC/ACB/CAB; derangements with C not Monday give1/1/2.",
+      "finite_case": "[('ABC', 'BCA'), ('ACB', 'BAC'), ('CAB', 'ABC'), ('CAB', 'BCA')]"
+    },
+    {
+      "number": 70,
+      "id": 44580,
+      "key": "C",
+      "answer": "P bersama R, atau Q bersama S; minimum dua kartu.",
+      "reason": "Five pairwise subsets size2; covering four requires disjoint sets; PR and QS only.",
+      "finite_case": "[('P', 'R'), ('Q', 'S')]"
+    },
+    {
+      "number": 71,
+      "id": 44582,
+      "key": "D",
+      "answer": "4 susunan",
+      "reason": "A fixed, D not neighbor A leaves positions3/4. BC occupies adjacent remaining positions twice each.",
+      "finite_case": "['BCDE', 'CBDE', 'EDBC', 'EDCB']"
+    },
+    {
+      "number": 72,
+      "id": 44584,
+      "key": "A",
+      "answer": "1/2/4 atau 1/3/4",
+      "reason": "Nia must1, not5, at most one of2/3, hence4 mandatory plus2 or3.",
+      "finite_case": "['AABAB', 'ABAAB']"
+    },
+    {
+      "number": 73,
+      "id": 44586,
+      "key": "C",
+      "answer": "2/5/3, 3/2/5, 5/3/2.",
+      "reason": "Exactly one false means exactly one coordinate matches forbidden value; each yields one permutation.",
+      "finite_case": "[(2, 5, 3), (3, 2, 5), (5, 3, 2)]"
+    },
+    {
+      "number": 74,
+      "id": 44588,
+      "key": "B",
+      "answer": "9 urutan.",
+      "reason": "0 twos gives1, 1 two gives5 arrangements, 2 twos gives3 separated, 3 twos impossible.",
+      "finite_case": "([(1, 2, 1, 2), (2, 1, 1, 2), (2, 1, 2, 1), (1, 1, 1, 1, 2), (1, 1, 1, 2, 1), (1, 1, 2, 1, 1), (1, 2, 1, 1, 1), (2, 1, 1, 1, 1), (1, 1, 1, 1, 1, 1)], 9)"
+    },
+    {
+      "number": 75,
+      "id": 44590,
+      "key": "B",
+      "answer": "A pasti 5; B/C mungkin 3/2 atau 4/1",
+      "reason": "A≤4 implies sum≤9, so A5; B+C5 positive descending yields3/2 or4/1.",
+      "finite_case": "[(5, 3, 2), (5, 4, 1)]"
+    },
+    {
+      "number": 76,
+      "id": 44592,
+      "key": "D",
+      "answer": "2: KKBKB dan KKBBK.",
+      "reason": "Two of three prefixes to (2,1) hit blocked (1,1); one prefix with two suffixes.",
+      "finite_case": "['RRDDR', 'RRDRD']"
+    },
+    {
+      "number": 77,
+      "id": 44594,
+      "key": "A",
+      "answer": "II; catatan salah masih mungkin I, III, atau IV.",
+      "reason": "I and III imply A,D separated, IV false; II cannot sole false; witness three cases.",
+      "finite_case": "[('ABCD', [True, True, True, False]), ('ADBC', [True, True, False, True]), ('BCAD', [False, True, True, True])]"
+    },
+    {
+      "number": 78,
+      "id": 44596,
+      "key": "C",
+      "answer": "135, 153, 234, 315",
+      "reason": "Only sets135 or234 sum9; odd middle and increasing ends yield three plus one.",
+      "finite_case": "[135, 153, 234, 315]"
+    },
+    {
+      "number": 79,
+      "id": 44598,
+      "key": "B",
+      "answer": "Tidak; gabungan ketiga petunjuk memastikan 3, sedangkan setiap pasangan masih memberi dua kemungkinan.",
+      "reason": "Pairwise intersections {2,3},{3,4},{3,5}; triple intersection3.",
+      "finite_case": "({3}, [{2, 3}, {3, 4}, {3, 5}])"
+    },
+    {
+      "number": 80,
+      "id": 44600,
+      "key": "D",
+      "answer": "A+B atau C+D; masing-masing 9 kartu dan memenuhi kedua batas",
+      "reason": "AB/CD value9 with costs5 slots5; BC value8, all other pairs violate some bound.",
+      "finite_case": "[(('A', 'B'), 9), (('B', 'C'), 8), (('C', 'D'), 9)]"
+    },
+    {
+      "number": 81,
+      "id": 44602,
+      "key": "B",
+      "answer": "8 urutan",
+      "reason": "E last, B third gives2 choices, fourth gives6; sum8.",
+      "finite_case": "['ACBDE', 'ACDBE', 'ADCBE', 'CABDE', 'CADBE', 'CDABE', 'DACBE', 'DCABE']"
+    },
+    {
+      "number": 82,
+      "id": 44604,
+      "key": "D",
+      "answer": "10 pembagian",
+      "reason": "Each of five possible recorders leaves exactly two valid pairings; ordering ignored.",
+      "finite_case": "(10, [(('A', 'C'), ('B', 'D')), (('A', 'C'), ('B', 'E')), (('A', 'C'), ('D', 'E')), (('A', 'D'), ('B', 'C')), (('A', 'D'), ('B', 'E')), (('A', 'D'), ('C', 'E')), (('A', 'E'), ('B', 'C')), (('A', 'E'), ('B', 'D')), (('B', 'C'), ('D', 'E')), (('B', 'D'), ('C', 'E'))])"
+    },
+    {
+      "number": 83,
+      "id": 44606,
+      "key": "D",
+      "answer": "ABAB dan BABA",
+      "reason": "Two nonadjacent A positions 1/3,1/4,2/4; ends different excludes middle case.",
+      "finite_case": "['ABAB', 'BABA']"
+    },
+    {
+      "number": 84,
+      "id": 44608,
+      "key": "D",
+      "answer": "A atau C; B membuat ketiga pernyataan benar.",
+      "reason": "Truth counts A1,B3,C1, exactly one selects A/C.",
+      "finite_case": "[('A', [True, False, False]), ('B', [True, True, True]), ('C', [False, False, True])]"
+    },
+    {
+      "number": 85,
+      "id": 44610,
+      "key": "C",
+      "answer": "Belum; D dan E memberi pola jawaban sama, sehingga satu pertanyaan “apakah D?” melengkapi.",
+      "reason": "A110,B100,C010,D001,E001; one D query splits sole collision.",
+      "finite_case": "[('A', (True, True, False)), ('B', (True, False, False)), ('C', (False, True, False)), ('D', (False, False, True)), ('E', (False, False, True))]"
+    },
+    {
+      "number": 86,
+      "id": 44612,
+      "key": "A",
+      "answer": "Arum.",
+      "reason": "Four allowed permutations place Arum at1,2,3,4 uniquely; other names share positions.",
+      "finite_case": "[['ABCD', 'CABD', 'CBAD', 'CDBA'], ['A']]"
+    },
+    {
+      "number": 87,
+      "id": 44614,
+      "key": "D",
+      "answer": "S–A–C–T dan S–B–A–C–T, keduanya bernilai 6.",
+      "reason": "All five directed board paths costs6,8,6,8,8; two tied minimum.",
+      "finite_case": "[('SACT', 6), ('SAT', 8), ('SBACT', 6), ('SBAT', 8), ('SBCT', 8)]"
+    },
+    {
+      "number": 88,
+      "id": 44616,
+      "key": "A",
+      "answer": "4 satuan waktu; satu baris berisi tugas 3+1 dan baris lain 2+2.",
+      "reason": "Total8 units, two rows need at least4; partition4/4 reaches bound.",
+      "finite_case": "[((0, 0, 0, 0), 8), ((0, 0, 0, 1), 7), ((0, 0, 1, 0), 6), ((0, 0, 1, 1), 5), ((0, 1, 0, 0), 6), ((0, 1, 0, 1), 5), ((0, 1, 1, 0), 4), ((0, 1, 1, 1), 5)]"
+    },
+    {
+      "number": 89,
+      "id": 44618,
+      "key": "D",
+      "answer": "3 pola",
+      "reason": "Six permutations pair with reverses, no palindromes since distinct symbols, three.",
+      "finite_case": "['123', '132', '213']"
+    },
+    {
+      "number": 90,
+      "id": 44620,
+      "key": "C",
+      "answer": "2/5/1, 3/4/2, 5/2/4",
+      "reason": "For B=2/4/5 unique A/C in range, distinct; B1 too large, B3 repeats C.",
+      "finite_case": "[(2, 5, 1), (3, 4, 2), (5, 2, 4)]"
+    },
+    {
+      "number": 91,
+      "id": 44622,
+      "key": "D",
+      "answer": "B–A–C–D",
+      "reason": "D must Thursday before Monday rotation; A Tuesday; B precedes C, so Monday/Wednesday.",
+      "finite_case": "['BACD']"
+    },
+    {
+      "number": 92,
+      "id": 44624,
+      "key": "A",
+      "answer": "A/B mungkin 1/5 atau 2/4; B selalu lebih banyak daripada C, tetapi selisih B−A belum pasti",
+      "reason": "A+B6, C3 different and A<B gives1/5,2/4; B>3 both.",
+      "finite_case": "[(1, 5, 3), (2, 4, 3)]"
+    },
+    {
+      "number": 93,
+      "id": 44626,
+      "key": "B",
+      "answer": "Bintang di 1/3 atau 2/4; periksa petak 1.",
+      "reason": "Each adjacent pair exactly1 forces alternating star/nonstar; initial slot chooses two cases.",
+      "finite_case": "[[1, 3], [2, 4]]"
+    },
+    {
+      "number": 94,
+      "id": 44628,
+      "key": "D",
+      "answer": "1/4/7 dan 2/4/6",
+      "reason": "Distinct sorted triples sum12 with gaps≥2 only147 and246.",
+      "finite_case": "[(1, 4, 7), (2, 4, 6)]"
+    },
+    {
+      "number": 95,
+      "id": 44630,
+      "key": "B",
+      "answer": "Q saja; A pada 1–2, B pada 3–4, C pada 5, biaya 1.",
+      "reason": "Only P/Q remove collision; P costs2, Q1; R and S fail shared slots.",
+      "finite_case": "[[], [(1, 4, 3)], [(1, 3, 5)], [], []]"
+    },
+    {
+      "number": 96,
+      "id": 44632,
+      "key": "B",
+      "answer": "2 keping P dan 2 keping R; Q tidak dipakai",
+      "reason": "Exactly two kinds and 4 tokens total12; P/R with two each only.",
+      "finite_case": "[(2, 0, 2)]"
+    },
+    {
+      "number": 97,
+      "id": 44634,
+      "key": "D",
+      "answer": "P; S–B–D–A–C–T, biaya 2 dan 5 panah.",
+      "reason": "No cost≤1 reaches A after B; cost2 P five arrows versus R/U six; Q cost3.",
+      "finite_case": "(2, 5, 'P')"
+    },
+    {
+      "number": 98,
+      "id": 44636,
+      "key": "C",
+      "answer": "1342 dan 2314",
+      "reason": "Second3 and 1 precedes4 allows1324/1342/2314; last two have one plus-one adjacency.",
+      "finite_case": "['1342', '2314']"
+    },
+    {
+      "number": 99,
+      "id": 44638,
+      "key": "D",
+      "answer": "4 susunan.",
+      "reason": "A second gives DABC/CADB; A third gives CDAB/DCAB, four.",
+      "finite_case": "['CADB', 'CDAB', 'DABC', 'DCAB']"
+    },
+    {
+      "number": 100,
+      "id": 44640,
+      "key": "D",
+      "answer": "ACB atau CAB.",
+      "reason": "Swaps at first and last disjoint, both before middle yields2413; other four not.",
+      "finite_case": "{'ABC': '2341', 'ACB': '2413', 'BAC': '3142', 'BCA': '3142', 'CAB': '2413', 'CBA': '4123'}"
+    }
+  ]
+}

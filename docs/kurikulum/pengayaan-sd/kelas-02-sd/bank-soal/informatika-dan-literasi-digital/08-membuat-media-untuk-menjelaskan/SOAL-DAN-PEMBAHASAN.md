@@ -1,1115 +1,1143 @@
-## 1. Mudah
+# Membuat media untuk menjelaskan — revisi bahasa 4 Desember 2026
+
+Materi melatih memilih judul, ilustrasi, keterangan, urutan, piktogram, dan susunan halaman yang jelas, benar, berizin serta menjaga privasi. Semua contoh data dan rancangan bersifat rekaan.
+
+## 1. Mudah — ID 53442
 
 Poster bertujuan mengajak murid merapikan rak buku. Judul yang paling sesuai ialah ...
 
-A. Cara Membuat Jus
-B. Daftar Warna Langit
-C. Yuk, Rapikan Rak Buku!
-D. Hasil Lomba Lari
+- **A.** Cara Membuat Jus
+- **B.** Daftar Warna Langit
+- **C.** Yuk, Rapikan Rak Buku!
+- **D.** Hasil Lomba Lari
 
 **Kunci: C.** Judul membantu pembaca mengenali pesan utama. Ajakan merapikan rak sesuai tujuan poster, sedangkan judul lain membahas kegiatan berbeda.
 
-## 2. Mudah
+## 2. Mudah — ID 53444
 
-Rina membuat penjelasan menanam biji. Gambar yang mendukung isi ialah ...
+Rina membuat poster untuk mengenalkan bentuk lingkaran. Ilustrasi mana yang paling mendukung penjelasan?
 
-A. tangan memasukkan biji ke tanah dalam pot
-B. sepatu di rak
-C. kereta di stasiun
-D. bola di lapangan
+- **A.** Gambar roda berbentuk lingkaran yang jelas
+- **B.** Gambar rak berbentuk persegi panjang
+- **C.** Gambar bendera segitiga
+- **D.** Gambar garis zig-zag
 
-**Kunci: A.** Gambar sebaiknya berkaitan langsung dengan penjelasan. Memasukkan biji ke tanah membantu memperlihatkan kegiatan yang dimaksud.
+**Kunci: A.** Ilustrasi yang sesuai membantu pembaca mengenali bentuk yang dibahas. Roda pada pilihan pertama menggambarkan lingkaran.
 
-## 3. Mudah
+## 3. Mudah — ID 53446
 
 Pada poster, tulisan tertutup gambar besar sehingga tak terbaca. Perbaikan yang tepat ialah ...
 
-A. biarkan karena gambar selalu lebih penting
-B. tambahkan gambar di atas tulisan
-C. hapus semua kata termasuk pesan utama
-D. pindahkan gambar agar tulisan penting terlihat
+- **A.** biarkan karena gambar selalu lebih penting
+- **B.** tambahkan gambar di atas tulisan
+- **C.** hapus semua kata termasuk pesan utama
+- **D.** pindahkan gambar agar tulisan penting terlihat
 
 **Kunci: D.** Teks dan gambar dapat saling membantu jika tidak menutupi informasi penting. Atur ulang letaknya agar pesan tetap terbaca.
 
-## 4. Mudah
+## 4. Mudah — ID 53448
 
-Sebelum membuat media penjelasan, pertanyaan awal yang membantu ialah ...
+Sebelum membuat poster penjelasan, apa yang sebaiknya dipikirkan terlebih dahulu?
 
-A. Bagaimana memenuhi layar dengan hiasan?
-B. Bagaimana menutupi semua tulisan?
-C. Apa yang ingin kujelaskan dan kepada siapa?
-D. Berapa rahasia akun teman?
+- **A.** Banyaknya warna yang bisa memenuhi halaman.
+- **B.** Jumlah hiasan yang dapat menutupi tulisan.
+- **C.** Pesan yang ingin disampaikan dan siapa pembacanya.
+- **D.** Nama berkas yang paling panjang.
 
-**Kunci: C.** Tujuan dan pembaca memandu isi serta cara penyajiannya. Hiasan dipilih kemudian jika membantu, bukan menggantikan pesan.
+**Kunci: C.** Tujuan dan pembaca menentukan jenis isi dan bahasa. Hiasan dapat dipilih kemudian jika membantu pesan.
 
-## 5. Mudah
+## 5. Mudah — ID 53450
 
-Tiga gambar menunjukkan pot kosong, pot berisi tanah, lalu biji ditanam. Susunan itu membantu pembaca memahami ...
+Pada buku bergambar, panel awal menunjukkan awan putih, panel kedua awan abu-abu, panel terakhir matahari. Mengapa gambar disusun dalam urutan cerita yang benar? ...
 
-A. urutan kegiatan
-B. kata sandi perangkat
-C. harga semua tanaman
-D. alamat rumah pembuat
+- **A.** Agar pembaca memahami kejadian awal hingga akhir cerita.
+- **B.** Agar semua panel tampak sama.
+- **C.** Agar jumlah pembaca dapat dihitung.
+- **D.** Agar judul tidak perlu dibaca.
 
-**Kunci: A.** Gambar bertahap memperlihatkan perubahan dari awal ke langkah berikutnya. Urutan memudahkan mengikuti proses yang dijelaskan.
+**Kunci: A.** Panel berurutan memperlihatkan perkembangan cerita. Gambar yang tertukar dapat mengubah makna alurnya.
 
-## 6. Mudah
+## 6. Mudah — ID 53452
 
 Tulisan hitam pada latar putih terbaca jelas dalam uji kelas. Mengapa pilihan itu berguna untuk poster yang sama?
 
-A. Pembaca pada uji dapat membedakan tulisan dari latarnya
-B. Latar putih otomatis memperbaiki salah eja
-C. Semua warna lain pasti dilarang
-D. Tulisan hitam selalu memuat informasi paling benar
+- **A.** Pembaca pada uji dapat membedakan tulisan dari latarnya
+- **B.** Latar putih otomatis memperbaiki salah eja
+- **C.** Semua warna lain pasti dilarang
+- **D.** Tulisan hitam selalu memuat informasi paling benar
 
 **Kunci: A.** Keterbedaan teks dan latar dapat membantu keterbacaan. Warna tidak menjamin isi benar atau mengganti pemeriksaan ejaan.
 
-## 7. Mudah
+## 7. Mudah — ID 53454
 
-Poster berbunyi “Bawa botol minum sendiri” tetapi gambarnya sepeda. Gambar yang lebih menjelaskan pesannya ialah ...
+Poster berbunyi “Rawat buku dengan baik”, tetapi gambar utamanya berupa sepeda. Ilustrasi mana lebih sesuai?
 
-A. bola di rumput
-B. tiga gunung yang jauh
-C. sepatu di lemari
-D. botol minum yang digunakan kembali
+- **A.** Gambar bola di rumput
+- **B.** Gambar gunung
+- **C.** Gambar sepatu
+- **D.** Gambar buku bersampul rapi
 
-**Kunci: D.** Gambar botol langsung berkaitan dengan benda yang diminta. Kesesuaian ini mengurangi kebingungan pembaca.
+**Kunci: D.** Pesan membahas buku. Gambar buku bersampul rapi berkaitan langsung dengan topik poster.
 
-## 8. Mudah
+## 8. Mudah — ID 53456
 
 
 
-![Ilustrasi soal](gambar/08-urutan-tanaman.png)
+![Ilustrasi rancangan media dan piktogram](gambar/revisi-digital2-media-008.png)
 
- Kartu P memperlihatkan pot kosong, Q pot berisi tanah, R biji ditanam. Untuk menjelaskan tahap tersebut, urutannya ialah ...
+ Tiga kartu memperlihatkan tahap ilustrasi. Urutan yang sesuai ialah ...
 
-A. R–Q–P
-B. R–P–Q
-C. Q–R–P
-D. P–Q–R
+- **A.** R-Q-P
+- **B.** R-P-Q
+- **C.** Q-R-P
+- **D.** P-Q-R
 
-**Kunci: D.** Pot disiapkan, tanah ditambahkan, kemudian biji ditanam. Urutan mengikuti perubahan yang ditunjukkan, bukan urutan huruf secara kebetulan.
+**Kunci: D.** P kertas kosong, Q sudah memiliki gambar, R sudah memiliki gambar dan judul. Itulah urutan perkembangan karya.
 
-## 9. Mudah
+## 9. Mudah — ID 53458
 
 Mengapa judul biasanya dibuat mudah ditemukan?
 
-A. Agar setiap gambar tampak sama
-B. Agar pembaca segera tahu topik media
-C. Agar pembaca mengetahui sandi pembuat
-D. Agar semua penjelasan lain harus dihapus
+- **A.** Agar setiap gambar tampak sama
+- **B.** Agar pembaca segera tahu topik media
+- **C.** Agar pembaca mengetahui sandi pembuat
+- **D.** Agar semua penjelasan lain harus dihapus
 
 **Kunci: B.** Judul memberi petunjuk topik. Judul yang menonjol tetap perlu diikuti isi yang sesuai dan cukup jelas.
 
-## 10. Mudah
+## 10. Mudah — ID 53460
 
-Lala ingin memakai karya temannya sebagai gambar penjelas. Sebelum memakainya, ia perlu ...
+Lala ingin mencantumkan gambar temannya sebagai ilustrasi pada tugas. Apa yang perlu dilakukan sebelum memakai gambar?
 
-A. mengaku sebagai pembuat gambar
-B. memeriksa izin dan menyebut pembuat sesuai kesepakatan
-C. menghapus nama pembuat agar bebas memakai
-D. menganggap semua gambar yang terlihat boleh disalin
+- **A.** Pilih berdasarkan warna paling menarik saja.
+- **B.** Pastikan izin tujuan penggunaan dan cara menyebut pembuat bersama guru.
+- **C.** Anggap ilustrasi yang dilihat sudah tentu boleh dipakai.
+- **D.** Tentukan pembuat berdasarkan nama orang yang membawa kertas.
 
-**Kunci: B.** Media yang jelas juga perlu menghormati pembuat. Periksa izin penggunaan serta bentuk pengakuannya sebelum memasukkan karya.
+**Kunci: B.** Izin dan pengakuan pembuat berbeda dari kesesuaian tampilan. Keduanya perlu diperhatikan.
 
-## 11. Mudah
+## 11. Mudah — ID 53462
 
 Sebuah halaman dipenuhi hiasan hingga pesan utamanya sulit ditemukan. Apa yang sebaiknya dikurangi?
 
-A. petunjuk penting yang belum jelas
-B. semua informasi utama
-C. hiasan yang tidak membantu penjelasan
-D. nama kegiatan yang perlu diketahui
+- **A.** petunjuk penting yang belum jelas
+- **B.** semua informasi utama
+- **C.** hiasan yang tidak membantu penjelasan
+- **D.** nama kegiatan yang perlu diketahui
 
 **Kunci: C.** Mengurangi unsur yang tidak mendukung pesan memberi ruang pada informasi penting. Tidak semua hiasan harus hilang, tetapi jangan sampai mengganggu.
 
-## 12. Mudah
+## 12. Mudah — ID 53464
 
 Dua foto sama-sama menunjukkan kerajinan. Foto P tajam dan objeknya utuh; foto Q buram sehingga bentuk sulit dikenali. Untuk menjelaskan bentuk kerajinan, yang lebih membantu ialah ...
 
-A. keduanya pasti sama jelas
-B. P
-C. Q
-D. foto mana pun asal ukurannya kecil
+- **A.** keduanya pasti sama jelas
+- **B.** P
+- **C.** Q
+- **D.** foto mana pun asal ukurannya kecil
 
 **Kunci: B.** P memperlihatkan bentuk yang dibahas secara jelas. Pemilihan mengikuti tujuan mengenali bentuk, bukan sekadar keberadaan foto.
 
-## 13. Mudah
+## 13. Mudah — ID 53466
 
-Rafi menulis “Siram pelan-pelan” di bawah gambar orang menyiram pot. Fungsi tulisan pendek itu ialah ...
+Rafi menampilkan ilustrasi segitiga dengan tulisan “memiliki tiga sisi”. Apa fungsi tulisan pendek tersebut?
 
-A. menjelaskan tindakan yang ditunjukkan gambar
-B. menentukan harga pot
-C. mengumumkan rahasia akun
-D. mengubah pemilik tanaman
+- **A.** Menjelaskan ciri yang diperlihatkan gambar.
+- **B.** Menunjukkan harga ilustrasi.
+- **C.** Menentukan warna kesukaan pembaca.
+- **D.** Mengganti gambar menjadi bentuk lingkaran.
 
-**Kunci: A.** Keterangan memberi makna pada gambar dan dapat menegaskan bagian tindakan yang perlu diperhatikan.
+**Kunci: A.** Keterangan memperjelas ciri yang dibahas. Gambar dan kalimat singkat saling mendukung.
 
-## 14. Mudah
+## 14. Mudah — ID 53468
 
-Poster harus dibaca dari belakang kelas. Dalam uji, tulisan kecil tidak terbaca. Perbaikan yang sesuai ialah ...
+Pada contoh poster, judul mudah dibaca, tetapi tulisan penjelasan terlalu kecil untuk pembaca yang membutuhkannya. Apa perbaikan paling sesuai?
 
-A. perbesar tulisan penting lalu uji dari jarak itu lagi
-B. tambahkan lebih banyak tulisan kecil
-C. ganti nama berkas saja
-D. letakkan semua teks di balik gambar
+- **A.** Sediakan tulisan penjelasan yang lebih mudah dibaca.
+- **B.** Tambah hiasan di sekeliling tulisan kecil.
+- **C.** Buat seluruh penjelasan menjadi gambar tanpa kata.
+- **D.** Ganti nama berkas saja.
 
-**Kunci: A.** Ukuran perlu disesuaikan dengan jarak baca. Menguji ulang memastikan perubahan benar-benar membantu dalam kondisi pemakaian.
+**Kunci: A.** Penjelasan harus dapat dibaca oleh pembacanya. Ukuran dan tata letak perlu menyesuaikan kebutuhan pembaca.
 
-## 15. Mudah
+## 15. Mudah — ID 53470
 
-Ika ingin menjelaskan tiga alat membuat kolase. Susunan yang membantu mengenali alat ialah ...
+Ika membuat media mengenal tiga alat seni: kuas, krayon, dan pensil. Susunan mana paling membantu pemula mengenali masing-masing?
 
-A. nama alat ditutup hiasan
-B. tiga gambar tanpa hubungan dengan alat
-C. gambar tiap alat disertai nama yang tepat
-D. satu kata sandi besar di tengah
+- **A.** Ketiga nama dikumpulkan tanpa hubungan dengan gambar.
+- **B.** Nama alat diganti tema warna.
+- **C.** Setiap gambar disertai nama alat yang sesuai.
+- **D.** Satu gambar saja dengan tiga label berbeda.
 
-**Kunci: C.** Pasangan gambar dan nama membantu pembaca mengenali benda. Label perlu sesuai, bukan sekadar ditambahkan sembarangan.
+**Kunci: C.** Pasangan gambar dan label memperjelas benda yang dimaksud. Nama harus cocok dengan ilustrasi tiap alat.
 
-## 16. Mudah
+## 16. Mudah — ID 53472
 
-Poster sudah indah tetapi tanggal kegiatan salah. Hal yang paling perlu diperbaiki sebelum dibagikan ialah ...
+Poster terlihat indah, tetapi tulisan “segitiga memiliki empat sisi” keliru. Perbaikan yang harus didahulukan ialah ...
 
-A. membuat tanggal lebih kecil agar tidak terlihat
-B. menambah bingkai tanpa mengubah tanggal
-C. tanggal agar sesuai informasi kegiatan
-D. menghapus judul yang sudah benar
+- **A.** Tambahkan bingkai tanpa mengubah informasi.
+- **B.** Perbesar tulisan yang keliru.
+- **C.** Ubah keterangan menjadi segitiga memiliki tiga sisi.
+- **D.** Ganti judul menjadi lebih menarik saja.
 
-**Kunci: C.** Tampilan menarik belum cukup jika informasi penting keliru. Periksa dan perbaiki fakta yang dipakai pembaca.
+**Kunci: C.** Segitiga memiliki tiga sisi. Tampilan menarik tidak menggantikan informasi yang benar.
 
-## 17. Mudah
+## 17. Mudah — ID 53474
 
-Bagaimana mengetahui apakah teman memahami penjelasan pada poster?
+Dua teman membaca poster buatan Nino. Apa tanggapan yang paling langsung menunjukkan apakah pesan dipahami?
 
-A. menanyakan sandi teman
-B. menganggap semua yang tersenyum pasti memahami
-C. hanya menghitung warna yang dipakai
-D. minta teman menjelaskan kembali pesan dengan bahasanya sendiri
+- **A.** Mereka menyebut warna bingkai favorit.
+- **B.** Mereka menghitung jumlah hiasan.
+- **C.** Mereka mengatakan nama pembuatnya.
+- **D.** Mereka menyampaikan kembali pesan dengan kata-kata sendiri.
 
-**Kunci: D.** Penjelasan kembali memberi petunjuk bagian mana yang dipahami. Gunakan tanggapan teman untuk memperbaiki bagian yang membingungkan.
+**Kunci: D.** Penjelasan kembali memberi petunjuk apakah pesan utama dipahami. Kesukaan terhadap hiasan tidak mengukur pemahaman isi.
 
-## 18. Mudah
+## 18. Mudah — ID 53476
 
 Gambar panah dari kotak 1 ke kotak 2 biasanya membantu menunjukkan ...
 
-A. bahwa isi kotak 1 pasti salah
-B. arah membaca atau urutan yang dimaksud pembuat
-C. bahwa kotak 2 selalu lebih mahal
-D. siapa pemilik semua kotak
+- **A.** bahwa isi kotak 1 pasti salah
+- **B.** arah membaca atau urutan yang dimaksud pembuat
+- **C.** bahwa kotak 2 selalu lebih mahal
+- **D.** siapa pemilik semua kotak
 
 **Kunci: B.** Panah dapat memandu alur sesuai keterangan media. Tetap periksa maknanya jika pembuat memakai panah dengan aturan khusus.
 
-## 19. Mudah
+## 19. Mudah — ID 53478
 
 Keterangan gambar menyebut “dua daun”, tetapi gambar memperlihatkan tiga daun. Apa yang perlu dilakukan?
 
-A. biarkan karena semua jumlah dianggap sama
-B. hapus sumber gambar saja
-C. cocokkan kembali gambar dan keterangan dengan maksud penjelasan
-D. ganti warna judul agar jumlah sesuai
+- **A.** biarkan karena semua jumlah dianggap sama
+- **B.** hapus sumber gambar saja
+- **C.** cocokkan kembali gambar dan keterangan dengan maksud penjelasan
+- **D.** ganti warna judul agar jumlah sesuai
 
 **Kunci: C.** Teks dan gambar yang bertentangan dapat menyesatkan. Periksa jumlah yang benar lalu sesuaikan keduanya.
 
-## 20. Mudah
+## 20. Mudah — ID 53480
 
 Dodi menjelaskan cara melipat kertas. Ia memakai kalimat pendek per langkah. Mengapa itu membantu pembaca kelas awal?
 
-A. Semua kata panjang harus dilarang
-B. Pembaca tidak perlu melihat urutan lagi
-C. Setiap langkah lebih mudah ditemukan dan diikuti
-D. Kalimat pendek selalu benar walau isinya salah
+- **A.** Semua kata panjang harus dilarang
+- **B.** Pembaca tidak perlu melihat urutan lagi
+- **C.** Setiap langkah lebih mudah ditemukan dan diikuti
+- **D.** Kalimat pendek selalu benar walau isinya salah
 
 **Kunci: C.** Memisahkan langkah dapat membantu mengikuti proses. Kalimat tetap perlu cukup jelas, benar, dan berurutan.
 
-## 21. Mudah
+## 21. Mudah — ID 53482
 
-Media untuk mengumumkan pertemuan kelas perlu memuat tempat yang tepat. Tulisan yang memberi informasi tempat ialah ...
+Poster mengenalkan sebuah cerita dan perlu menyebut pembuatnya. Bagian mana yang memberi informasi pembuat?
 
-A. di ruang kelas 2
-B. pukul delapan
-C. bawa pensil
-D. hari Jumat
+- **A.** “Ditulis oleh Rani.”
+- **B.** “Ada tiga tokoh.”
+- **C.** “Judul: Awan Putih.”
+- **D.** “Ilustrasi berwarna.”
 
-**Kunci: A.** Tempat menjawab di mana kegiatan berlangsung. Hari, waktu, dan perlengkapan mempunyai fungsi informasi berbeda.
+**Kunci: A.** Kata ditulis oleh menunjukkan penulis. Pilihan lain memberi jumlah tokoh, judul, atau jenis ilustrasi.
 
-## 22. Mudah
+## 22. Mudah — ID 53484
 
-Guru meminta poster tidak memuat alamat rumah anak. Saat foto hasil karya memperlihatkan kartu alamat di sudut, tindakan yang tepat ialah ...
+Guru melihat bahan poster memuat informasi pribadi yang tidak diperlukan. Ia menyediakan ilustrasi alternatif yang sesuai dan diizinkan. Pilihan yang tepat ialah ...
 
-A. biarkan karena objek utamanya bagus
-B. tambahkan alamat pada judul
-C. hilangkan bagian alamat dengan bantuan guru lalu periksa ulang
-D. kirim dulu dan periksa minggu depan
+- **A.** Pilih bahan pertama karena memiliki lebih banyak tulisan.
+- **B.** Anggap semua informasi pada poster diperlukan.
+- **C.** Gunakan ilustrasi alternatif; jangan bagikan bahan yang memuat informasi pribadi.
+- **D.** Pilih hanya menurut warna yang paling menarik.
 
-**Kunci: C.** Periksa seluruh bagian media, termasuk latar. Kejelasan pesan dapat dijaga tanpa membagikan informasi pribadi yang tidak diperlukan.
+**Kunci: C.** Tujuan penjelasan dapat tercapai dengan bahan yang aman serta berizin. Informasi pribadi tidak perlu ikut dipajang.
 
-## 23. Mudah
+## 23. Mudah — ID 53486
 
 
 
-![Ilustrasi soal](gambar/08-data-buku.png)
+![Ilustrasi rancangan media dan piktogram](gambar/08-data-buku.png)
 
- Satu gambar buku mewakili satu buku. Senin ada tiga gambar buku dan Selasa dua. Hari dengan jumlah lebih banyak ialah ...
+ Piktogram menunjukkan jumlah buku yang dibaca dalam contoh rekaan. Hari mana memiliki jumlah lebih banyak?
 
-A. Selasa
-B. tidak ada buku sama sekali
-C. keduanya sama
-D. Senin
+- **A.** Selasa
+- **B.** Keduanya sama
+- **C.** Tidak bisa diketahui karena arti simbol tidak ada.
+- **D.** Senin
 
-**Kunci: D.** Senin menunjukkan tiga, Selasa dua. Dengan satu simbol untuk satu buku, tiga lebih banyak daripada dua.
+**Kunci: D.** Senin memuat tiga gambar buku dan Selasa dua. Arti tiap gambar ialah satu buku, sehingga Senin lebih banyak.
 
-## 24. Mudah
+## 24. Mudah — ID 53488
 
 Poster ditujukan kepada teman sekelas yang belum memahami kata teknis pada judul. Perbaikan yang membantu ialah ...
 
-A. gunakan kata yang dikenal atau jelaskan artinya dengan contoh
-B. anggap setiap pembaca sudah tahu semua istilah
-C. sembunyikan semua isi di balik hiasan
-D. tambahkan kata teknis yang lebih banyak tanpa penjelasan
+- **A.** gunakan kata yang dikenal atau jelaskan artinya dengan contoh
+- **B.** anggap setiap pembaca sudah tahu semua istilah
+- **C.** sembunyikan semua isi di balik hiasan
+- **D.** tambahkan kata teknis yang lebih banyak tanpa penjelasan
 
 **Kunci: A.** Bahasa dipilih sesuai pembaca. Kata baru boleh dikenalkan, tetapi perlu penjelasan agar pesan tidak bergantung pada tebakan.
 
-## 25. Mudah
+## 25. Mudah — ID 53490
 
-Ani menemukan salah eja pada judul. Perintah yang dibutuhkan pada aplikasi penulisan ialah ...
+Judul draf poster bertuliskan “Bentuk Segitga”. Perubahan yang langsung memperbaiki ejaan ialah ...
 
-A. membagikan sandi aplikasi
-B. menghapus semua gambar yang benar
-C. mengubah jam perangkat
-D. memperbaiki teks judul
+- **A.** Bentuk Segitega
+- **B.** Bentuk Segitga Baru
+- **C.** Bentuk Segtiga
+- **D.** Bentuk Segitiga
 
-**Kunci: D.** Kesalahan ada pada tulisan, sehingga perbaiki teksnya. Tindakan lain tidak langsung menyelesaikan salah eja itu.
+**Kunci: D.** Kata yang tepat adalah segitiga. Huruf i perlu ada setelah t. Perbaikan teks membuat judul jelas.
 
-## 26. Mudah
+## 26. Mudah — ID 53492
 
 Mengapa nama berkas “poster-hemat-air” membantu menemukan karya dibanding nama “baru”?
 
-A. Nama pertama membuat karya bebas izin
-B. Nama pertama menyebut topik karya dengan lebih jelas
-C. Nama pertama menjamin semua isi benar
-D. Nama kedua pasti tidak bisa disimpan
+- **A.** Nama pertama membuat karya bebas izin
+- **B.** Nama pertama menyebut topik karya dengan lebih jelas
+- **C.** Nama pertama menjamin semua isi benar
+- **D.** Nama kedua pasti tidak bisa disimpan
 
 **Kunci: B.** Nama berkas yang informatif membantu mencari karya. Ia tidak menggantikan pemeriksaan isi atau izin.
 
-## 27. Mudah
+## 27. Mudah — ID 53494
 
 Poster ajakan membawa bekal menampilkan satu foto kotak makan dan kalimat ajakan jelas. Apa yang membuat keduanya saling mendukung?
 
-A. Gambar menggantikan semua kebutuhan informasi
-B. Teks dan gambar membahas tujuan yang sama
-C. Foto membuat setiap ajakan otomatis benar
-D. Kalimat harus sama dengan nama berkas
+- **A.** Gambar menggantikan semua kebutuhan informasi
+- **B.** Teks dan gambar membahas tujuan yang sama
+- **C.** Foto membuat setiap ajakan otomatis benar
+- **D.** Kalimat harus sama dengan nama berkas
 
 **Kunci: B.** Kesesuaian isi membantu pembaca menghubungkan kata dan benda yang ditunjukkan. Informasi lain tetap ditambahkan jika diperlukan tujuan poster.
 
-## 28. Mudah
+## 28. Mudah — ID 53496
 
 Pada poster digital, satu bagian teks terpotong di tepi halaman. Sebelum dikirim, pembuat perlu ...
 
-A. mengatur letak atau ukuran agar teks utuh terlihat
-B. mengirimnya karena berkas sudah tersimpan
-C. menutup bagian lain dengan teks yang terpotong
-D. menambah gambar di luar halaman
+- **A.** mengatur letak atau ukuran agar teks utuh terlihat
+- **B.** mengirimnya karena berkas sudah tersimpan
+- **C.** menutup bagian lain dengan teks yang terpotong
+- **D.** menambah gambar di luar halaman
 
 **Kunci: A.** Berkas yang tersimpan belum tentu tampil utuh. Periksa hasil akhir pada batas halaman yang akan dibaca atau dicetak.
 
-## 29. Mudah
+## 29. Mudah — ID 53498
 
 Guru ingin penjelasan proses tanpa suara agar bisa dipakai saat kelas lain belajar. Media yang sesuai ialah ...
 
-A. musik keras tanpa gambar atau teks
-B. gambar berurutan dengan keterangan singkat yang jelas
-C. halaman kosong
-D. rekaman suara saja tanpa teks
+- **A.** musik keras tanpa gambar atau teks
+- **B.** gambar berurutan dengan keterangan singkat yang jelas
+- **C.** halaman kosong
+- **D.** rekaman suara saja tanpa teks
 
 **Kunci: B.** Gambar dan teks dapat menyampaikan langkah tanpa bunyi. Pilihan perlu sesuai kondisi penggunaan, bukan memaksakan suara pada semua media.
 
-## 30. Mudah
+## 30. Mudah — ID 53500
 
 Dua teman memberi saran berbeda tentang poster. Langkah yang membantu memilih perbaikan ialah ...
 
-A. ganti semua isi tanpa membaca saran
-B. ikuti siapa yang berbicara paling keras
-C. anggap semua saran pasti sama
-D. cocokkan saran dengan tujuan poster dan uji keterbacaannya
+- **A.** ganti semua isi tanpa membaca saran
+- **B.** ikuti siapa yang berbicara paling keras
+- **C.** anggap semua saran pasti sama
+- **D.** cocokkan saran dengan tujuan poster dan uji keterbacaannya
 
 **Kunci: D.** Tujuan dan bukti penggunaan membantu menilai saran. Perbaikan bukan sekadar mengikuti suara paling keras atau mengganti semuanya.
 
-## 31. Sedang
+## 31. Sedang — ID 53502
 
-Poster lomba menulis memuat judul, hari, dan hadiah, tetapi tidak menyebut tempat pengumpulan. Pembaca bertanya ke mana membawa karya. Informasi yang perlu ditambahkan ialah ...
+Poster mengenalkan tiga bentuk dasar dan sudah memuat gambar lingkaran serta persegi. Pembaca bertanya bentuk ketiga. Jika materi membahas lingkaran, persegi, segitiga, apa yang perlu ditambahkan?
 
-A. lebih banyak gambar hadiah
-B. warna sepatu panitia
-C. nama hewan peliharaan peserta
-D. tempat pengumpulan karya
+- **A.** Hiasan di sekeliling lingkaran.
+- **B.** Gambar persegi kedua tanpa label.
+- **C.** Nama pembaca poster.
+- **D.** Gambar dan label segitiga.
 
-**Kunci: D.** Pertanyaan pembaca menunjukkan informasi tempat masih kurang. Tambahan sebaiknya menjawab kebutuhan itu, bukan sekadar memperbanyak hiasan.
+**Kunci: D.** Lingkaran dan persegi sudah tersedia. Bentuk yang belum dikenalkan ialah segitiga.
 
-## 32. Sedang
+## 32. Sedang — ID 53504
 
-Pada penjelasan menanam, gambar tanah dan gambar biji sudah benar, tetapi keterangan keduanya tertukar. Perbaikan paling langsung ialah ...
+Gambar A menunjukkan lingkaran dan B segitiga. Keterangan di bawah A tertulis segitiga, di bawah B lingkaran. Perbaikan paling sederhana ialah ...
 
-A. ubah warna latar saja
-B. pindahkan keterangan agar cocok dengan masing-masing gambar
-C. tambahkan judul lain di atas keterangan yang salah
-D. hapus seluruh penjelasan yang benar
+- **A.** Ubah warna kedua gambar.
+- **B.** Tukar kedua keterangan.
+- **C.** Tambahkan judul tanpa memperbaiki label.
+- **D.** Biarkan karena keduanya bentuk geometri.
 
-**Kunci: B.** Masalah ada pada pasangan teks–gambar, bukan isi gambar. Menukar kembali keterangan menyelesaikan kecocokannya tanpa mengganti seluruh media.
+**Kunci: B.** Bentuk gambar sudah benar, label yang tertukar. Menukar keterangan membuat keduanya sesuai.
 
-## 33. Sedang
+## 33. Sedang — ID 53506
 
-Teks poster dapat dibaca pembuat dari dekat, tetapi teman di belakang kelas tidak bisa membacanya. Kesimpulan yang tepat ialah ...
+Pemilik poster bisa membaca semua teksnya, tetapi beberapa teman mengatakan keterangan terlalu kecil. Apa yang perlu diperbaiki?
 
-A. sudah pasti jelas karena pembuat bisa membaca
-B. perlu diuji dan diperbaiki sesuai jarak baca penonton
-C. teman harus mengetahui isi tanpa membaca
-D. semua tulisan besar selalu lebih benar
+- **A.** Judul karena semua judul pasti salah.
+- **B.** Keterangan agar lebih mudah dibaca oleh pembaca yang membutuhkan.
+- **C.** Jumlah halaman tanpa melihat teks.
+- **D.** Warna gambar berdasarkan selera pemilik saja.
 
-**Kunci: B.** Kondisi penonton berbeda dari pembuat yang melihat dekat. Ukuran dan susunan perlu menyesuaikan penggunaan sebenarnya.
+**Kunci: B.** Kejelasan perlu dilihat dari kebutuhan pembaca, bukan hanya pembuat yang sudah mengetahui isi.
 
-## 34. Sedang
+## 34. Sedang — ID 53508
 
-Guru meminta satu pesan utama tentang menghemat air. Poster P berisi ajakan menutup keran dan gambar keran; Q memuat jadwal piket, menu bekal, dan daftar mainan tanpa hubungan dengan air. Yang lebih sesuai tujuan ialah ...
+Guru meminta poster tentang menjaga buku. P berisi ajakan merawat buku dan ilustrasi buku bersampul, Q memuat daftar mainan, lagu, dan gambar buah. Poster mana sesuai tujuan?
 
-A. Q
-B. keduanya pasti sama sesuai
-C. P
-D. tidak ada karena poster tidak boleh bergambar
+- **A.** Q
+- **B.** Keduanya pasti sama sesuai.
+- **C.** P
+- **D.** Tidak satu pun karena poster tidak boleh bergambar.
 
-**Kunci: C.** P memusatkan teks dan gambar pada pesan yang diminta. Q mencampur informasi yang tidak mendukung tujuan itu.
+**Kunci: C.** P menghubungkan satu pesan dengan visual yang relevan. Q mempunyai banyak isi, tetapi tidak berkaitan dengan tujuan.
 
-## 35. Sedang
+## 35. Sedang — ID 53510
 
 Sebuah petunjuk mempunyai langkah 1 menyiapkan kertas, langkah 2 melipat, langkah 3 menempelkan hasil. Langkah 2 tidak sengaja hilang. Mengapa perlu dikembalikan?
 
-A. Pembaca kehilangan bagian proses antara persiapan dan hasil
-B. Hilangnya nomor selalu membuat gambar lebih tajam
-C. Petunjuk hanya boleh mempunyai dua langkah
-D. Langkah terakhir otomatis mencakup semua langkah sebelumnya
+- **A.** Pembaca kehilangan bagian proses antara persiapan dan hasil
+- **B.** Hilangnya nomor selalu membuat gambar lebih tajam
+- **C.** Petunjuk hanya boleh mempunyai dua langkah
+- **D.** Langkah terakhir otomatis mencakup semua langkah sebelumnya
 
 **Kunci: A.** Langkah yang hilang memutus penjelasan proses. Nomor dan isi yang sesuai membantu pembaca memahami tahap di antaranya.
 
-## 36. Sedang
+## 36. Sedang — ID 53512
 
 Poster membedakan larangan dan anjuran hanya dengan warna merah dan hijau, tanpa kata atau simbol pembeda. Beberapa pembaca sulit membedakan dua warna itu. Perbaikan yang membantu ialah ...
 
-A. tambahkan kata atau simbol yang jelas selain perbedaan warna
-B. gunakan warna yang sama tanpa keterangan apa pun
-C. hapus semua pesan larangan dan anjuran
-D. anggap setiap orang melihat warna dengan cara sama
+- **A.** tambahkan kata atau simbol yang jelas selain perbedaan warna
+- **B.** gunakan warna yang sama tanpa keterangan apa pun
+- **C.** hapus semua pesan larangan dan anjuran
+- **D.** anggap setiap orang melihat warna dengan cara sama
 
 **Kunci: A.** Informasi tidak sebaiknya bergantung pada warna saja. Kata atau simbol yang dijelaskan membantu lebih banyak pembaca membedakan maksudnya.
 
-## 37. Sedang
+## 37. Sedang — ID 53514
 
-Gambar benda diperlebar sehingga bentuk bulat menjadi lonjong, padahal tujuan menjelaskan bentuk aslinya. Apa yang perlu diperbaiki?
+Poster ingin mengenalkan lingkaran, tetapi gambar contoh telah berubah menjadi lonjong. Penyajian apa yang sesuai?
 
-A. tambahkan tulisan bulat tanpa memperbaiki gambar
-B. ubah nama pembuat agar gambar dianggap asli
-C. ubah ukuran sambil menjaga perbandingan bentuk
-D. gunakan gambar itu sebagai bukti semua lingkaran lonjong
+- **A.** Pertahankan gambar lonjong dan beri label lingkaran.
+- **B.** Ganti tujuan tanpa memeriksa materi.
+- **C.** Gunakan ilustrasi lingkaran yang benar.
+- **D.** Tambahkan ornamen agar bentuk tidak terlihat.
 
-**Kunci: C.** Untuk menjelaskan bentuk, gambar jangan meregangkan satu arah secara menyesatkan. Menjaga perbandingan sisi membantu mempertahankan bentuk.
+**Kunci: C.** Lingkaran berbeda dari bentuk lonjong. Ilustrasi seharusnya sesuai konsep yang diterangkan.
 
-## 38. Sedang
+## 38. Sedang — ID 53516
 
 Keterangan “yang ini” ditempatkan di antara dua gambar alat. Teman tidak tahu alat yang dimaksud. Perbaikan yang membuat rujukannya jelas ialah ...
 
-A. hapus semua nama alat lain yang sudah benar
-B. ganti nama berkas saja
-C. tambahkan hiasan di antara kedua alat
-D. sebut nama alat atau hubungkan keterangan dengan gambar yang tepat
+- **A.** hapus semua nama alat lain yang sudah benar
+- **B.** ganti nama berkas saja
+- **C.** tambahkan hiasan di antara kedua alat
+- **D.** sebut nama alat atau hubungkan keterangan dengan gambar yang tepat
 
 **Kunci: D.** Rujukan perlu menunjukkan benda tertentu. Nama atau penghubung yang jelas menyelesaikan keraguan tanpa mengubah isi yang sudah tepat.
 
-## 39. Sedang
+## 39. Sedang — ID 53518
 
-Lima kalimat poster memuat tiga informasi penting dan dua hiasan kata yang mengulang pesan sama. Ruang harus dikurangi tanpa kehilangan informasi penting. Yang layak dihapus lebih dulu ialah ...
+Poster memiliki lima kalimat. Tiga memuat informasi berbeda yang diperlukan, dua hanya mengulang informasi tanpa tambahan makna. Bila harus meringkas, mana paling tepat dihilangkan?
 
-A. tiga kalimat penting
-B. seluruh judul dan tempat kegiatan
-C. semua kata yang bisa dibaca
-D. dua kalimat pengulangan yang tidak menambah informasi
+- **A.** Tiga informasi yang diperlukan.
+- **B.** Judul utama saja walau diperlukan.
+- **C.** Semua kalimat yang pendek.
+- **D.** Dua kalimat pengulangan.
 
-**Kunci: D.** Pengulangan yang tidak menambah makna dapat dipangkas. Pertahankan informasi yang diperlukan pembaca untuk memahami dan bertindak.
+**Kunci: D.** Pengulangan tidak menambah informasi. Meringkasnya mengurangi kepadatan sambil menjaga pesan utama.
 
-## 40. Sedang
+## 40. Sedang — ID 53520
 
 
 
-![Ilustrasi soal](gambar/08-data-buku.png)
+![Ilustrasi rancangan media dan piktogram](gambar/08-data-buku.png)
 
- Pada grafik ini satu gambar mewakili satu buku. Agar orang tahu apa yang dihitung, bagian yang penting dipertahankan ialah ...
+ Piktogram ini harus dapat dibaca tanpa penjelasan lisan. Bagian mana yang penting dipertahankan?
 
-A. nama rahasia akun pembuat
-B. label hari, simbol buku, dan arti satu simbol
-C. hiasan tanpa label atau arti simbol
-D. bingkai yang menutup jumlah simbol
+- **A.** Bingkai hias saja.
+- **B.** Label hari, gambar buku, dan arti satu simbol.
+- **C.** Judul tanpa simbol atau penjelasan nilai.
+- **D.** Gambar buku tanpa nama baris.
 
-**Kunci: B.** Pembaca perlu tahu kategori, banyak simbol, dan nilai tiap simbol. Hiasan tidak menggantikan tiga informasi itu.
+**Kunci: B.** Pembaca perlu mengetahui kategori, simbol, dan nilai tiap simbol agar bisa membaca data dengan benar.
 
-## 41. Sedang
+## 41. Sedang — ID 53522
 
-Dalam uji coba, tiga teman salah mengikuti langkah karena panah menuju kotak yang keliru. Perbaikan pertama yang sesuai temuan ialah ...
+Pada cerita bergambar, panel pertama seharusnya diikuti panel kedua, tetapi tanda panah menunjukkan panel ketiga. Teman keliru membaca urutan. Perbaikan yang sesuai ialah ...
 
-A. betulkan arah panah agar mengikuti urutan proses
-B. tambahkan foto teman yang salah
-C. perkecil semua teks tanpa mengubah panah
-D. ganti warna sepatu pada gambar
+- **A.** Betulkan penunjuk urutan panel agar cocok dengan cerita.
+- **B.** Tambah warna baru tanpa memperbaiki urutan.
+- **C.** Ganti nama file saja.
+- **D.** Anggap pembaca sudah mengetahui cerita tanpa melihat panel.
 
-**Kunci: A.** Temuan menunjuk alur yang salah, sehingga perbaiki penghubungnya. Jangan menyalahkan pembaca atau mengubah unsur yang tidak terkait masalah.
+**Kunci: A.** Masalahnya hubungan antarbagian. Penanda urutan harus mencerminkan susunan cerita.
 
-## 42. Sedang
+## 42. Sedang — ID 53524
 
-Petunjuk membuat hiasan akan dipakai tanpa internet. Pilihan yang mendukung kondisi itu ialah ...
+Guru menyiapkan dua bahan yang sama-sama menjelaskan bentuk dasar. A berupa lembar cetak lengkap, B hanya berisi tautan dan belum tersedia sebagai bacaan. Untuk kegiatan membaca langsung tanpa perangkat, mana sesuai?
 
-A. anggap semua tautan pasti dapat dibuka luring
-B. pakai tautan ke media daring saja tanpa salinan
-C. simpan media yang dapat dibuka setempat lalu uji tanpa sambungan
-D. hapus gambar yang sudah jelas
+- **A.** B
+- **B.** Keduanya pasti dapat dibaca tanpa perangkat.
+- **C.** A
+- **D.** Tidak satu pun.
 
-**Kunci: C.** Ketersediaan media perlu diuji sesuai kondisi. Tautan saja belum memastikan bahan bisa dibuka ketika tidak ada sambungan.
+**Kunci: C.** Lembar cetak dapat digunakan langsung. Tautan saja bukan isi penjelasan yang tersedia pada saat itu.
 
-## 43. Sedang
+## 43. Sedang — ID 53526
 
-Poster mengumumkan kegiatan Rabu pukul 8. Foto lama yang dipakai memuat tulisan Selasa pukul 9. Apa yang perlu dilakukan?
+Poster mengenalkan tiga tokoh cerita versi kedua. Teks sudah menyebut tiga tokoh, tetapi ilustrasi lama bertuliskan “dua tokoh, versi pertama”. Apa yang perlu dilakukan?
 
-A. perbesar kedua jadwal yang berbeda
-B. hapus sumber informasi jadwal yang sudah benar
-C. sesuaikan atau ganti foto agar tidak memberi jadwal yang bertentangan
-D. biarkan dua jadwal agar pembaca memilih sendiri
+- **A.** Perbesar kedua angka tanpa menjelaskan perbedaan.
+- **B.** Anggap jumlah tokoh sama karena judulnya mirip.
+- **C.** Gunakan ilustrasi yang sesuai versi kedua atau jelaskan perbedaan versinya.
+- **D.** Gunakan angka dua karena ilustrasinya lebih menarik.
 
-**Kunci: C.** Teks dan foto sama-sama dapat membawa informasi. Periksa keduanya agar pembaca tidak mendapat petunjuk waktu yang saling bertentangan.
+**Kunci: C.** Keterangan dan ilustrasi perlu mengikuti versi yang dimaksud. Jika memakai versi berbeda, nyatakan konteksnya agar tidak menyesatkan.
 
-## 44. Sedang
+## 44. Sedang — ID 53528
 
-Rani boleh memakai gambar temannya untuk poster kelas dengan syarat pembuat disebut. Poster utuh dan jelas tetapi tidak ada pengakuan pembuat. Bagian yang perlu ditambahkan ialah ...
+Rani diizinkan memakai ilustrasi temannya pada poster dengan syarat tanda pembuat disebut. Poster belum memuat tanda itu. Apa yang perlu dilengkapi?
 
-A. kata sandi pembuat
-B. alamat rumah pembuat
-C. nama pengunduh sebagai pencipta baru
-D. pengakuan pembuat sesuai izin
+- **A.** Warna favorit pembuat.
+- **B.** Nama orang yang membawa poster.
+- **C.** Ukuran gambar yang tidak disyaratkan.
+- **D.** Pengakuan pembuat sesuai kesepakatan.
 
-**Kunci: D.** Tampilan yang jelas tetap harus memenuhi persetujuan penggunaan. Nama atau tanda pembuat dicantumkan sesuai kesepakatan tanpa menambah data pribadi.
+**Kunci: D.** Izin memuat syarat pengakuan. Lengkapi tanda yang disepakati tanpa informasi pribadi tambahan.
 
-## 45. Sedang
+## 45. Sedang — ID 53530
 
-Foto menunjukkan seluruh alat, tetapi alat utama sangat kecil karena latar kosong terlalu luas. Jika tujuan mengenali alat utama, perbaikan yang sesuai ialah ...
+Dua ilustrasi alat seni tersedia. A memperlihatkan kuas dengan jelas dan utuh, B menampilkan hiasan besar sehingga kuas sulit dikenali. Untuk menjelaskan bentuk kuas, pilih ...
 
-A. tutupi alat dengan judul
-B. tambahkan lebih banyak latar kosong
-C. pilih bingkai yang menonjolkan alat utama tanpa memotong bagian penting
-D. perkecil alat utama lagi
+- **A.** B
+- **B.** Keduanya pasti sama jelas.
+- **C.** A
+- **D.** Judul saja tanpa melihat ilustrasi.
 
-**Kunci: C.** Penonjolan objek dapat membantu mengenali bagian yang dibahas. Jangan sampai perubahan bingkai menghilangkan bagian yang diperlukan penjelasan.
+**Kunci: C.** A menunjukkan objek yang dibahas. Hiasan pada B tidak membantu kebutuhan mengenali bentuk kuas.
 
-## 46. Sedang
+## 46. Sedang — ID 53532
 
-Guru menguji dua versi poster kepada pembaca yang sama dari jarak sama. Versi B lebih banyak terbaca benar. Apa kesimpulan yang sesuai bukti ini?
+Guru menunjukkan dua versi poster kepada kelompok pembaca yang sama. Lebih banyak pembaca mampu menyebut pesan utama B. Kesimpulan yang didukung ialah ...
 
-A. B pasti memuat informasi benar tanpa perlu diperiksa
-B. semua warna pada B selalu terbaik untuk semua orang
-C. A tidak boleh dipakai siapa pun selamanya
-D. B lebih terbaca pada uji tersebut, bukan pasti terbaik pada semua keadaan
+- **A.** Semua isi B pasti benar.
+- **B.** B pasti menjadi poster terbaik bagi setiap orang.
+- **C.** A tidak mungkin dipahami siapa pun.
+- **D.** Pesan utama B lebih mudah dikenali dalam kegiatan itu.
 
-**Kunci: D.** Hasil uji berlaku pada kondisi yang dicoba. Keterbacaan dan kebenaran informasi tetap merupakan dua hal berbeda.
+**Kunci: D.** Hasil hanya membahas pemahaman pesan utama dalam kegiatan tersebut. Kebenaran isi dan tanggapan semua orang belum ditentukan.
 
-## 47. Sedang
+## 47. Sedang — ID 53534
 
-Penjelasan membutuhkan nama kegiatan, tempat, dan waktu. Draf sudah mempunyai nama kegiatan dan waktu; sisa ruang hanya satu kotak. Isi yang paling melengkapi tujuan ialah ...
+Media mengenalkan judul cerita, tokoh, dan sifat tokoh. Draf sudah memuat judul dan tokoh; satu kotak kosong tersedia. Isi yang paling melengkapi ialah ...
 
-A. hiasan yang mengulang judul
-B. nama berkas dari perangkat
-C. tempat kegiatan
-D. daftar warna favorit pembuat
+- **A.** Hiasan yang mengulang judul
+- **B.** Nama berkas
+- **C.** Sifat tokoh
+- **D.** Daftar warna favorit
 
-**Kunci: C.** Tambahkan informasi yang belum ada dan diperlukan pembaca. Sisa ruang sebaiknya tidak dipakai untuk pengulangan yang tidak menjawab kebutuhan.
+**Kunci: C.** Dua informasi sudah ada. Kotak kosong sebaiknya memuat sifat tokoh yang belum disebut.
 
-## 48. Sedang
+## 48. Sedang — ID 53536
 
 Keterangan grafik menyebut satu gambar mewakili dua buku. Baris Rabu memuat tiga gambar. Jumlah buku Rabu ialah ...
 
-A. 6
-B. 2
-C. 3
-D. 5
+- **A.** 6
+- **B.** 2
+- **C.** 3
+- **D.** 5
 
 **Kunci: A.** Setiap gambar bernilai dua, jadi tiga gambar berarti 2+2+2=6 buku. Nilai simbol perlu dibaca sebelum menghitung.
 
-## 49. Sedang
+## 49. Sedang — ID 53538
 
-Slide pertama membahas alat, slide kedua langkah, slide ketiga hasil. Judul slide kedua yang sesuai ialah ...
+Tiga halaman media membahas bentuk, warna, dan contoh penggunaan dalam karya seni. Apa judul halaman kedua yang tepat?
 
-A. Hasil Akhir Saja
-B. Cara Mengerjakan
-C. Daftar Alat Saja
-D. Rahasia Masuk Akun
+- **A.** Bentuk
+- **B.** Warna
+- **C.** Contoh Karya
+- **D.** Daftar Pembuat
 
-**Kunci: B.** Judul perlu mencerminkan bagian isi. Slide langkah menjelaskan cara, berbeda dari daftar alat dan hasil akhir.
+**Kunci: B.** Halaman kedua berisi warna, sehingga judul harus menunjukkan topiknya langsung.
 
-## 50. Sedang
+## 50. Sedang — ID 53540
 
 Dua gambar mempunyai ukuran tampilan sama, tetapi P memperlihatkan detail yang diperlukan, sedangkan Q memperlihatkan benda lain yang tidak terkait. Apa dasar memilih P?
 
-A. P pasti bebas izin karena dipilih guru
-B. kesesuaian detail dengan penjelasan
-C. ukuran sama membuat semua gambar setara
-D. gambar tidak perlu punya hubungan dengan teks
+- **A.** P pasti bebas izin karena dipilih guru
+- **B.** kesesuaian detail dengan penjelasan
+- **C.** ukuran sama membuat semua gambar setara
+- **D.** gambar tidak perlu punya hubungan dengan teks
 
 **Kunci: B.** Kecocokan isi dan detail lebih penting daripada sekadar ukuran. Izin tetap perlu diperiksa secara terpisah.
 
-## 51. Sedang
+## 51. Sedang — ID 53542
 
 Pada poster, dua judul berbeda sama-sama paling besar. Pembaca tidak tahu pesan utamanya. Perbaikan yang membantu ialah ...
 
-A. tambahkan judul ketiga tanpa hubungan
-B. hapus semua penjelasan di bawahnya
-C. pilih satu judul utama dan atur bagian lain sebagai pendukung
-D. perbesar semua teks lain agar sama penuh
+- **A.** tambahkan judul ketiga tanpa hubungan
+- **B.** hapus semua penjelasan di bawahnya
+- **C.** pilih satu judul utama dan atur bagian lain sebagai pendukung
+- **D.** perbesar semua teks lain agar sama penuh
 
 **Kunci: C.** Susunan tingkat perhatian membantu menunjukkan apa yang utama. Bagian pendukung tetap boleh ada dengan peran yang lebih jelas.
 
-## 52. Sedang
+## 52. Sedang — ID 53544
 
-Sebuah media menjelaskan hasil pengamatan empat biji. Gambar hiasan menampilkan sepuluh tanaman, tetapi tanpa keterangan bahwa itu hiasan. Agar tidak menyesatkan, pembuat perlu ...
+Piktogram contoh menyatakan ada empat ilustrasi buah. Hiasan di tepi halaman menampilkan sepuluh ikon buah tanpa label. Apa yang perlu diperbaiki agar pembaca tidak salah menghitung?
 
-A. menyebut semua tanaman hiasan sebagai hasil nyata
-B. bedakan hiasan dari data atau ganti dengan gambar yang sesuai hasil
-C. mengubah jumlah pengamatan menjadi sepuluh tanpa bukti
-D. menghapus angka empat dari catatan asli
+- **A.** Hitung sepuluh hiasan sebagai data utama.
+- **B.** Bedakan hiasan secara jelas dari piktogram data atau gunakan hiasan lain.
+- **C.** Ubah angka empat menjadi sepuluh tanpa bukti.
+- **D.** Hapus arti simbol pada piktogram.
 
-**Kunci: B.** Gambar yang menyerupai data dapat memengaruhi kesimpulan pembaca. Jelaskan perannya atau gunakan gambar yang sesuai pengamatan.
+**Kunci: B.** Hiasan yang menyerupai simbol data dapat membingungkan. Pisahkan atau beri keterangan sehingga perhitungan hanya menggunakan bagian data.
 
-## 53. Sedang
+## 53. Sedang — ID 53546
 
 Ada empat langkah pada petunjuk, tetapi dua diberi nomor 2 dan tidak ada nomor 3. Isi langkah sebenarnya sudah benar berurutan. Perbaikan yang diperlukan ialah ...
 
-A. hapus dua langkah yang benar
-B. tambahkan nomor 5 di akhir saja
-C. balik semua gambar
-D. betulkan nomor menjadi 1, 2, 3, 4 sesuai urutannya
+- **A.** hapus dua langkah yang benar
+- **B.** tambahkan nomor 5 di akhir saja
+- **C.** balik semua gambar
+- **D.** betulkan nomor menjadi 1, 2, 3, 4 sesuai urutannya
 
 **Kunci: D.** Masalah terdapat pada penomoran, bukan otomatis pada isi. Perbaiki label agar pembaca mengikuti urutan tanpa keraguan.
 
-## 54. Sedang
+## 54. Sedang — ID 53548
 
-Mila memutar rekaman penjelasan pada perangkat sekolah. Suara latar menutupi ucapan penting. Perbaikan yang mendukung pemahaman ialah ...
+Media berisi rekaman penjelasan yang telah disiapkan guru. Teman kesulitan memahami bagian penting karena suara latar mengganggu. Pilihan yang membantu ialah ...
 
-A. kurangi suara latar atau rekam ulang agar penjelasan jelas, lalu uji
-B. hapus semua kata penting
-C. ganti judul berkas saja
-D. perkeras musik tanpa mengubah ucapan
+- **A.** Gunakan versi penjelasan yang jelas atau teks pendamping dengan isi yang sama.
+- **B.** Tambahkan bunyi hiasan baru saja.
+- **C.** Ganti judul rekaman tanpa memperbaiki isi.
+- **D.** Hilangkan seluruh informasi penting.
 
-**Kunci: A.** Suara pendukung tidak boleh menutupi informasi yang dibutuhkan. Uji hasilnya untuk memastikan penjelasan dapat didengar dalam kondisi pemakaian.
+**Kunci: A.** Media semestinya membuat pesan dapat dipahami. Versi jelas atau keterangan teks dapat membantu pembaca/pendengar tanpa mengubah informasi.
 
-## 55. Sedang
+## 55. Sedang — ID 53550
 
 Poster cetak akan dibuat hitam-putih. Informasi kategori awalnya dibedakan dengan warna saja. Langkah yang perlu dilakukan sebelum mencetak banyak ialah ...
 
-A. anggap semua warna pasti tetap berbeda jelas
-B. tambahkan label atau pola pembeda lalu uji salinan hitam-putih
-C. memperbanyak cetakan dulu baru memeriksa
-D. hilangkan semua kategori data
+- **A.** anggap semua warna pasti tetap berbeda jelas
+- **B.** tambahkan label atau pola pembeda lalu uji salinan hitam-putih
+- **C.** memperbanyak cetakan dulu baru memeriksa
+- **D.** hilangkan semua kategori data
 
 **Kunci: B.** Media perlu sesuai bentuk akhirnya. Label atau pola dapat mempertahankan perbedaan kategori ketika warna tidak ikut tercetak.
 
-## 56. Sedang
+## 56. Sedang — ID 53552
 
-Keterangan di bawah foto berbunyi “hasil percobaan hari ketiga”, tetapi foto ternyata diambil sebelum percobaan. Apa perbaikannya?
+Ilustrasi versi pertama diberi label “hasil versi ketiga”. Catatan pembuat memastikan gambar berasal dari versi pertama. Apa yang benar?
 
-A. pertahankan karena foto itu paling cantik
-B. pakai foto yang sesuai atau ubah keterangan agar jujur pada isi foto
-C. tambahkan hiasan untuk menutupi kekeliruan
-D. ganti tanggal berkas saja tanpa memeriksa foto
+- **A.** Pertahankan label karena gambar terlihat bagus.
+- **B.** Gunakan label versi pertama, atau pilih ilustrasi versi ketiga yang sesuai.
+- **C.** Ubah nama berkas tanpa memperbaiki keterangan.
+- **D.** Anggap semua versi pasti identik.
 
-**Kunci: B.** Keterangan harus sesuai asal dan isi gambar. Penampilan cantik tidak membenarkan foto yang menimbulkan kesan kejadian berbeda.
+**Kunci: B.** Keterangan harus cocok dengan riwayat gambar. Tampilan menarik tidak menjadi alasan untuk menyebut versi yang keliru.
 
-## 57. Sedang
+## 57. Sedang — ID 53554
 
-Teman meminta bagian alat dan bahan dipisah karena sulit ditemukan saat bekerja. Tanggapan yang sesuai ialah ...
+Teman kesulitan menemukan daftar alat karena tercampur dengan keterangan hasil karya. Perubahan yang membantu ialah ...
 
-A. menolak semua saran tanpa mencoba
-B. buat bagian berlabel jelas lalu uji apakah lebih mudah ditemukan
-C. menambah semua alat ke dalam judul panjang
-D. menghapus daftar bahan yang diperlukan
+- **A.** Tambahkan semua kata ke judul utama.
+- **B.** Pisahkan bagian Alat dan Hasil dengan label yang jelas.
+- **C.** Hilangkan daftar alat.
+- **D.** Atur berdasarkan warna favorit pembuat saja.
 
-**Kunci: B.** Pemisahan berdasarkan fungsi dapat membantu pencarian informasi. Uji saran terhadap kebutuhan pembaca, bukan sekadar mengubah tampilan tanpa tujuan.
+**Kunci: B.** Pengelompokan menurut fungsi membantu pembaca menemukan informasi sesuai kebutuhan.
 
-## 58. Sedang
+## 58. Sedang — ID 53556
 
-Dua versi poster berbeda hanya pada ukuran teks. Jarak, isi, dan pembaca uji sama. Pengujian itu terutama membantu menilai pengaruh ...
+Guru memiliki dua versi poster dengan isi sama. Versi A menonjolkan judul, B menonjolkan gambar. Pembaca memberi tanggapan A lebih mudah ditemukan topiknya. Apa yang terutama didukung?
 
-A. nama pembuat terhadap harga cetak
-B. jumlah gambar yang tetap sama
-C. ukuran teks terhadap keterbacaan pada uji itu
-D. warna latar yang tidak diubah
+- **A.** Semua warna pada A lebih baik untuk semua orang.
+- **B.** Seluruh fakta A pasti benar.
+- **C.** Topik versi A lebih mudah dikenali pada tanggapan tersebut.
+- **D.** A pasti lebih murah dicetak.
 
-**Kunci: C.** Jika faktor lain dijaga sama, perbedaan hasil lebih sesuai untuk menilai ukuran teks yang diubah. Jangan menyimpulkan pengaruh faktor yang tidak diuji.
+**Kunci: C.** Tanggapan membahas kemudahan mengenali topik, bukan kebenaran isi, selera semua orang atau biaya cetak.
 
-## 59. Sedang
+## 59. Sedang — ID 53558
 
-Petunjuk yang benar perlu dua gambar urut dan kalimat “tunggu sampai kering”. Wina menghapus kalimat itu agar halaman lebih kosong. Mengapa perlu dipertimbangkan lagi?
+Keterangan gambar yang menjelaskan perbedaan persegi dan persegi panjang dihapus agar poster tampak lebih kosong. Apa yang perlu dipertimbangkan?
 
-A. Ruang kosong bertambah, tetapi petunjuk waktu yang diperlukan hilang
-B. Semua halaman kosong selalu lebih baik
-C. Kalimat tidak pernah membantu penjelasan
-D. Gambar pasti menjelaskan lama tunggu secara lengkap
+- **A.** Ruang bertambah, tetapi informasi penting tentang perbedaan bentuk hilang.
+- **B.** Poster kosong selalu lebih jelas.
+- **C.** Gambar pasti menjelaskan seluruh perbedaan tanpa keterangan.
+- **D.** Jumlah hiasan menentukan kebenaran isi.
 
-**Kunci: A.** Kerapian tidak berarti menghapus informasi yang diperlukan. Cari cara meringkas atau mengatur letak tanpa kehilangan langkah penting.
+**Kunci: A.** Rancangan yang rapi perlu tetap mempertahankan informasi yang dibutuhkan. Ringkas atau atur kembali, bukan menghilangkan konsep utama.
 
-## 60. Sedang
+## 60. Sedang — ID 53560
 
-Karya sudah disimpan, tetapi guru belum memeriksa tampilan hasil akhir. Apa yang sebaiknya dilakukan sebelum dibagikan?
+Karya sudah disimpan. Sebelum digunakan pada galeri kelas, apa yang masih perlu dipastikan?
 
-A. sebarkan dahulu agar orang lain menemukan semua kesalahan
-B. buka hasil akhir dan cek teks, gambar, izin, serta informasi pribadi
-C. anggap simpan berarti semua bagian sudah benar
-D. hapus semua versi tanpa melihat isinya
+- **A.** Nama berkas paling pendek.
+- **B.** Teks dan gambar pada hasil akhir jelas, sesuai isi, berizin dan menjaga privasi.
+- **C.** Jumlah hiasan lebih banyak daripada karya lain.
+- **D.** Warna utama sama dengan warna favorit pembuat.
 
-**Kunci: B.** Penyimpanan menjaga berkas, bukan membuktikan kualitas isi. Pemeriksaan hasil yang akan dibagikan dapat menemukan bagian terpotong, keliru, atau belum sesuai izin.
+**Kunci: B.** Penyimpanan tidak membuktikan kualitas tampilan atau persetujuan. Periksa hasil akhir bersama pendamping.
 
-## 61. Sulit
+## 61. Sulit — ID 53562
 
-Untuk poster, gambar P paling jelas tetapi belum diizinkan dan izinnya baru dapat diperiksa besok. Q cukup jelas dan sudah diizinkan; R sudah diizinkan tetapi detail utama tidak terlihat. Poster harus terbit hari ini, memuat detail yang dapat dikenali, dan memakai gambar berizin. Jika syarat lain lengkap, pilihan yang memenuhi ketiganya ialah ...
+Gambar P paling jelas tetapi izin belum diberikan. Q cukup jelas untuk mengenali bentuk, sudah berizin dan bertema sesuai. R berizin tetapi detail utama tidak terlihat. Pilihan yang memenuhi kebutuhan media penjelas tanpa perubahan adalah ...
 
-A. Q
-B. P
-C. R
-D. P dan R
+- **A.** Q
+- **B.** P
+- **C.** R
+- **D.** P dan R
 
-**Kunci: A.** P gagal pada waktu kesiapan izin, R pada detail yang dibutuhkan. Q memenuhi keterbacaan, izin, dan batas waktu. Gambar paling jelas belum tentu pilihan yang dapat dipakai pada kondisi ini.
+**Kunci: A.** Q memperlihatkan detail yang diperlukan serta mempunyai izin. P belum diizinkan; R tidak menyampaikan bentuk yang diminta.
 
-## 62. Sulit
+## 62. Sulit — ID 53564
 
-Empat kartu menjelaskan proses. P adalah hasil akhir; Q tahap sebelum R; S tahap pertama. R langsung sebelum P. Setiap kartu dipakai sekali. Urutan yang memenuhi semua petunjuk ialah ...
+Empat panel cerita P,Q,R,S akan disusun. P akhir cerita, S pembukaan, Q terjadi sebelum R, dan R tepat sebelum P. Urutan yang memenuhi semua petunjuk ialah ...
 
-A. Q–S–P–R
-B. S–P–Q–R
-C. S–R–Q–P
-D. S–Q–R–P
+- **A.** Q-S-P-R
+- **B.** S-P-Q-R
+- **C.** S-R-Q-P
+- **D.** S-Q-R-P
 
-**Kunci: D.** S harus pertama dan pasangan R–P menutup urutan karena P hasil akhir. Q berada sebelum R, sehingga menempati tempat kedua.
+**Kunci: D.** S harus pertama dan R-P menutup rangkaian. Q ditempatkan sebelum R, sehingga menjadi urutan kedua.
 
-## 63. Sulit
+## 63. Sulit — ID 53566
 
-Media perlu menjawab apa kegiatannya, kapan, dan di mana. Kartu P berisi kegiatan serta hari, Q berisi tempat, R mengulang kegiatan, S berisi warna favorit. Hanya boleh memilih dua kartu. Pasangan yang mencakup semua informasi itu ialah ...
+Media tentang cerita perlu memuat judul, nama penulis, dan tokoh. Kartu P berisi judul serta penulis, Q nama tokoh, R judul saja, S warna sampul. Hanya dua kartu boleh dipilih. Pasangan yang memenuhi ialah ...
 
-A. P dan Q
-B. P dan R
-C. P dan S
-D. Q dan R
+- **A.** P dan Q
+- **B.** P dan R
+- **C.** P dan S
+- **D.** Q dan R
 
-**Kunci: A.** P sudah mencakup kegiatan dan hari; Q melengkapi tempat. Pasangan lain melewatkan tempat atau hari, walaupun memuat dua kartu.
+**Kunci: A.** P mencakup dua kebutuhan pertama dan Q melengkapi nama tokoh. Pasangan lain kehilangan setidaknya satu informasi penting.
 
-## 64. Sulit
+## 64. Sulit — ID 53568
 
-Pada rancangan, tinggi halaman 12 kotak satuan. Judul memakai 2, gambar 4, teks 5, dan bagian sumber 1. Bagian tidak boleh tumpang tindih. Ruang tersisa untuk hiasan tambahan ialah ...
 
-A. 1 kotak
-B. 2 kotak
-C. 3 kotak
-D. 0 kotak
 
-**Kunci: D.** Jumlah kebutuhan 2+4+5+1=12, sama dengan tinggi halaman. Hiasan tambahan memerlukan perubahan rancangan, bukan menimpa informasi penting.
+![Ilustrasi rancangan media dan piktogram](gambar/revisi-digital2-media-064.png)
 
-## 65. Sulit
+ Tinggi halaman terdiri dari 12 petak dengan bagian-bagian seperti pada diagram. Bagian tidak boleh bertumpuk. Sisa petak untuk hiasan ialah ...
 
-Versi A diuji dari dekat dengan ruangan terang. Versi B diuji dari jauh dengan ruangan redup dan teks lebih besar. B lebih sulit dibaca. Mengapa hasil ini belum menunjukkan teks besar penyebab kesulitan?
+- **A.** 1
+- **B.** 2
+- **C.** 3
+- **D.** 0
 
-A. Semua pengujian tidak berguna
-B. Ruangan terang pasti membuat semua isi benar
-C. Ukuran, jarak, dan pencahayaan berubah bersama, jadi penyebab belum dipisahkan
-D. Teks besar selalu paling sulit pada semua keadaan
+**Kunci: D.** Jumlah kebutuhan 2+4+5+1=12, sama dengan tinggi halaman. Tidak ada ruang tersisa tanpa perubahan susunan.
 
-**Kunci: C.** Beberapa keadaan berubah sekaligus. Uji dengan jarak dan pencahayaan sama dapat membantu menilai ukuran teks tanpa mencampur pengaruhnya dengan faktor lain.
+## 65. Sulit — ID 53570
 
-## 66. Sulit
+Versi A poster memuat satu judul besar dan satu ilustrasi. Versi B mempunyai judul kecil, dua ilustrasi, dan kalimat yang berbeda. Lebih banyak pembaca memahami pesan A. Mengapa belum dapat disimpulkan ukuran judul satu-satunya penyebab?
 
+- **A.** Ukuran judul A pasti tidak berpengaruh apa pun.
+- **B.** Jumlah pembaca otomatis membuktikan isi A selalu benar.
+- **C.** Ukuran, jumlah ilustrasi, dan isi kalimat berbeda, sehingga penyebab belum diketahui secara terpisah.
+- **D.** Semua poster dengan satu ilustrasi pasti lebih baik.
 
+**Kunci: C.** Bukti menunjukkan hasil tanggapan berbeda pada dua versi. Beberapa unsur berbeda bersamaan, sehingga belum diketahui pengaruh satu unsur saja.
 
-![Ilustrasi soal](gambar/08-data-buku.png)
+## 66. Sulit — ID 53572
 
- Pembuat mengubah aturan menjadi satu simbol mewakili dua buku, tetapi tetap memakai tiga simbol Senin dan dua Selasa. Menurut aturan baru, selisih jumlah buku dua hari itu ialah ...
 
-A. 3 buku
-B. 2 buku
-C. 5 buku
-D. 1 buku
 
-**Kunci: B.** Senin menjadi enam dan Selasa empat buku. Selisihnya dua. Soal menyebut perubahan nilai simbol secara jelas; bukan menilai gambar dengan aturan lama.
+![Ilustrasi rancangan media dan piktogram](gambar/revisi-digital2-media-066.png)
 
-## 67. Sulit
+ Pada piktogram contoh, satu gambar buku mewakili dua buku. Berapa selisih jumlah buku pada dua kategori?
 
-Dua poster memakai nilai simbol berbeda. Pada P, dua simbol mewakili dua buku per simbol. Pada Q, tiga simbol mewakili satu buku per simbol. Pernyataan yang sesuai ialah ...
+- **A.** 1 buku
+- **B.** 2 buku
+- **C.** 3 buku
+- **D.** 5 buku
 
-A. keduanya menunjukkan 5 buku
-B. keduanya pasti sama karena sama-sama gambar buku
-C. Q lebih banyak karena simbolnya lebih banyak
-D. P menunjukkan 4 buku dan Q 3, jadi P lebih banyak
+**Kunci: B.** Kategori P tiga simbol, berarti enam buku. Q dua simbol, berarti empat buku. Selisihnya dua.
 
-**Kunci: D.** Nilai P ialah 2+2=4, Q ialah 1+1+1=3. Banyak simbol saja tidak dapat dibandingkan tanpa membaca nilai tiap simbol.
+## 67. Sulit — ID 53574
 
-## 68. Sulit
+Pada piktogram P ada dua gambar buku, setiap gambar bernilai dua buku. Pada Q ada tiga gambar buku, setiap gambar bernilai satu. Pernyataan yang tepat ialah ...
 
-Alur poster proses harus berakhir di kartu S. Panah yang ada P ke Q, Q ke R, R kembali ke Q. Jika hanya satu panah boleh diganti dan P tetap awal, perubahan yang membuat semua kartu dilalui lalu selesai ialah ...
+- **A.** Q menunjukkan lebih banyak karena simbolnya lebih banyak.
+- **B.** Keduanya menunjukkan lima buku.
+- **C.** P dan Q sama karena simbolnya berbentuk buku.
+- **D.** P menunjukkan empat buku, Q tiga; P lebih banyak.
 
-A. ganti panah R ke Q menjadi R ke P
-B. ganti panah R ke Q menjadi R ke S
-C. ganti panah Q ke R menjadi Q ke P
-D. ganti panah P ke Q menjadi P ke S
+**Kunci: D.** Nilai simbol pada P adalah 2+2=4 dan pada Q 1+1+1=3. Bandingkan data berdasarkan arti simbol, bukan jumlah ikon saja.
 
-**Kunci: B.** P–Q–R sudah mencapai tiga kartu. Mengarahkan R ke S melengkapi akhir. Panah kembali menyebabkan pembacaan berputar; langsung P ke S melewatkan Q/R.
+## 68. Sulit — ID 53576
 
-## 69. Sulit
+Cerita memiliki empat panel P,Q,R,S. P awal, Q kedua, R ketiga, S akhir. Pada rancangan, penunjuk dari P ke Q dan Q ke R benar, tetapi R menunjuk Q lagi. Bagaimana memperbaiki penunjuk agar sesuai urutan cerita?
 
-Tiga foto menunjukkan alat, langkah, dan hasil. Keterangan awal A “alat”, B “langkah”, C “hasil” semuanya tertukar. Guru memastikan foto A sebenarnya hasil. Maka isi foto B yang benar ialah ...
+- **A.** Ubah penunjuk setelah R menjadi P.
+- **B.** Ubah penunjuk setelah R menjadi S.
+- **C.** Ubah penunjuk setelah Q menjadi P.
+- **D.** Ubah penunjuk setelah P menjadi S.
 
-A. langkah
-B. tidak ada foto yang berisi alat
-C. hasil
-D. alat
+**Kunci: B.** Urutan cerita seharusnya P,Q,R,S. Dua hubungan pertama sudah tepat, sehingga bagian yang perlu diperbaiki hanya sesudah R.
 
-**Kunci: D.** A memakai hasil. B tidak boleh langkah karena semua keterangan salah, dan hasil sudah untuk A. Jadi B alat, C langkah. Gunakan seluruh petunjuk, bukan satu keterangan awal.
+## 69. Sulit — ID 53578
 
-## 70. Sulit
+Tiga ilustrasi A,B,C masing-masing memperlihatkan alat, rancangan, dan hasil, satu jenis tiap ilustrasi. Label semula A “alat”, B “rancangan”, C “hasil” semuanya keliru. Guru memastikan A sebenarnya hasil. Label yang benar untuk B ialah ...
 
-Guru memastikan acara Jumat pukul 9. Judul poster menyebut Jumat, teks kecil menyebut pukul 8, dan foto lama memuat tulisan Kamis pukul 9. Semua informasi waktu pada hasil akhir harus sesuai acara. Bagian yang perlu diperbaiki ialah ...
+- **A.** Rancangan
+- **B.** Hasil
+- **C.** Tidak ada kategori yang tersisa.
+- **D.** Alat
 
-A. teks kecil dan foto lama
-B. tidak ada karena pukul 9 sudah tertulis di foto
-C. foto lama saja
-D. judul saja
+**Kunci: D.** Hasil sudah untuk A. B tidak boleh rancangan karena label awal seluruhnya salah. Maka B alat dan C rancangan.
 
-**Kunci: A.** Judul sudah benar. Teks kecil salah jam, foto lama salah hari. Adanya satu bagian benar pada foto tidak membuat seluruh jadwalnya sesuai.
+## 70. Sulit — ID 53580
 
-## 71. Sulit
+Guru memastikan cerita Awan Putih mempunyai tiga tokoh pada versi kedua. Judul poster sudah menyebut versi kedua. Teks kecil menyebut dua tokoh dan ilustrasi lama memperlihatkan empat tokoh versi pertama. Bagian mana perlu dikoreksi atau diganti agar sesuai versi kedua?
 
-Lembar hanya cukup untuk tiga kotak informasi. Yang wajib: nama kegiatan, tempat, waktu. Draf memuat nama kegiatan, tempat, dan hiasan; waktu belum ada. Tanpa menambah kotak, perubahan paling langsung ialah ...
+- **A.** Teks kecil dan ilustrasi lama.
+- **B.** Judul saja.
+- **C.** Ilustrasi lama saja.
+- **D.** Tidak ada karena judul sudah menyebut versi kedua.
 
-A. perbesar hiasan tanpa menambah waktu
-B. hapus tempat dan biarkan kotaknya kosong
-C. ganti kotak hiasan dengan waktu
-D. ganti nama kegiatan dengan hiasan baru
+**Kunci: A.** Judul versi kedua benar. Teks kecil salah jumlah. Ilustrasi versi pertama memperlihatkan empat tokoh; pilih ilustrasi versi kedua yang sesuai. Judul sudah benar.
 
-**Kunci: C.** Dua kotak sudah memuat kebutuhan yang benar. Kotak hiasan dapat dipakai untuk informasi wajib yang hilang sehingga ketiga kebutuhan tetap ada.
+## 71. Sulit — ID 53582
 
-## 72. Sulit
+Poster hanya memiliki tiga kotak informasi. Wajib memuat judul cerita, nama penulis, dan nama tokoh. Draf memuat judul, penulis, serta hiasan tanpa informasi. Perubahan yang cukup adalah ...
+
+- **A.** Ganti judul dengan hiasan baru.
+- **B.** Hilangkan nama penulis tanpa menambah tokoh.
+- **C.** Ganti kotak hiasan dengan nama tokoh.
+- **D.** Perbesar hiasan tanpa mencantumkan nama tokoh.
+
+**Kunci: C.** Judul dan penulis sudah tersedia. Mengganti hiasan dengan tokoh memenuhi tiga kebutuhan tanpa menambah kotak.
+
+## 72. Sulit — ID 53584
 
 Enam foto diperiksa. Empat relevan dengan topik, tiga cukup jelas, dan satu tidak relevan sekaligus tidak jelas. Syarat dipilih adalah relevan serta jelas. Banyak foto yang memenuhi kedua syarat ialah ...
 
-A. 3
-B. 5
-C. 2
-D. 1
+- **A.** 3
+- **B.** 5
+- **C.** 2
+- **D.** 1
 
 **Kunci: C.** Lima foto memiliki sedikitnya satu ciri karena satu foto tidak punya keduanya. Hitungan 4+3=7 menghitung foto yang punya kedua ciri dua kali. Selisih 7−5=2 menunjukkan ada dua foto yang memenuhi kedua syarat.
 
-## 73. Sulit
+## 73. Sulit — ID 53586
 
-Ruang selebar 12 kotak dipakai untuk dua gambar berdampingan dan satu celah di antaranya. Gambar pertama lebar 5, gambar kedua 6. Celah paling lebar yang masih muat tanpa menumpuk ialah ...
 
-A. 3 kotak
-B. 1 kotak
-C. 2 kotak
-D. 6 kotak
 
-**Kunci: B.** Dua gambar memakai 5+6=11 kotak. Sisa dari 12 ialah satu kotak untuk celah. Celah lebih lebar membuat total melewati ruang yang tersedia.
+![Ilustrasi rancangan media dan piktogram](gambar/revisi-digital2-media-073.png)
 
-## 74. Sulit
+ Rancangan halaman terdiri dari 12 petak mendatar. Dua blok gambar tidak bertumpuk. Berapa petak ruang kosong tersisa?
 
-Sebuah poster menyatakan hasil untuk seluruh kelas berisi 20 anak. Datanya hanya jawaban lima anak, semuanya suka membaca. Perbaikan kesimpulan yang didukung data ialah ...
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 6
 
-A. lima anak yang ditanya menyukai membaca; seluruh kelas belum diketahui
-B. 15 anak lain pasti tidak suka membaca
-C. semua 20 anak pasti menyukai membaca
-D. seluruh kelas tidak mempunyai minat apa pun
+**Kunci: B.** Dua blok memakai 5+6=11 petak. Dari lebar 12, tersisa satu petak pada rancangan halaman.
 
-**Kunci: A.** Data membahas lima anak yang ditanya, bukan 15 anak lain. Gunakan kalimat yang membatasi kesimpulan pada cakupan pengamatan.
+## 74. Sulit — ID 53588
 
-## 75. Sulit
+Poster minat baca menyatakan “Semua 20 anak suka membaca.” Catatannya hanya memuat tanggapan lima anak, semuanya suka membaca. Kalimat yang sesuai data ialah ...
 
-Gambar P boleh dipakai utuh untuk kelas dengan nama pembuat. Draf memakai P utuh dan namanya benar, tetapi poster akan dipajang umum. Gambar Q buatan guru sudah boleh dipakai untuk umum dan sesuai isi. Tanpa meminta izin baru, perbaikan yang sesuai ialah ...
+- **A.** Kelima anak yang ditanya suka membaca; tanggapan 15 lainnya belum diketahui.
+- **B.** Kelima anak membuktikan semua 20 suka membaca.
+- **C.** Lima belas lainnya pasti tidak suka membaca.
+- **D.** Tidak ada anak yang suka membaca.
 
-A. hapus nama pembuat P lalu tetap pajang umum
-B. perkecil P agar tujuan umum dianggap kelas
-C. ganti P dengan Q dan ikuti pengakuan pembuat sesuai kesepakatan
-D. ganti nama berkas P agar izinnya berubah
+**Kunci: A.** Bukti hanya mencakup lima tanggapan. Kesimpulan tentang semua anak belum dapat didukung.
 
-**Kunci: C.** P belum mempunyai izin tujuan umum. Q dapat menjadi alternatif yang sesuai. Nama berkas, ukuran, atau hilangnya pengakuan tidak memperluas persetujuan.
+## 75. Sulit — ID 53590
 
-## 76. Sulit
+Gambar P boleh digunakan utuh pada poster kelas dengan tanda pembuat. Draf poster hendak dijadikan sampul buku umum, yang belum disetujui. Guru menyediakan gambar Q yang sesuai isi dan diizinkan untuk buku. Pilihan tanpa izin baru ialah ...
 
-Media mempunyai satu judul utama dan tiga bagian pendukung. Bagian paling besar justru berisi “hiasan pilihan”, sedangkan judul utama nyaris tak terlihat. Tujuannya pembaca cepat tahu topik. Perubahan yang paling sesuai ialah ...
+- **A.** Gunakan P karena tanda pembuat sudah benar.
+- **B.** Gunakan P karena semua poster boleh menjadi sampul buku.
+- **C.** Gunakan Q dan ikuti keterangan pembuat sesuai kesepakatan.
+- **D.** Judul buku menggantikan izin gambar.
 
-A. perbesar hiasan lagi dan sembunyikan judul
-B. tonjolkan judul utama dan kurangi dominasi hiasan
-C. hapus judul sehingga pembaca menebak topik
-D. ganti semua isi dengan nama berkas
+**Kunci: C.** Izin P untuk kelas tidak mencakup sampul umum. Q merupakan alternatif yang sudah sesuai tujuan.
 
-**Kunci: B.** Ukuran dan penempatan memandu perhatian. Untuk tujuan mengenali topik, judul perlu mudah ditemukan, sedangkan hiasan ditempatkan sebagai pendukung.
+## 76. Sulit — ID 53592
 
-## 77. Sulit
+Dalam rancangan poster, hiasan menjadi bagian paling menonjol, sedangkan judul hampir tak terlihat. Tujuan media ialah mengenalkan bentuk dasar. Perbaikan yang relevan ialah ...
 
-Satu penjelasan akan dipakai dua kelompok. Kelompok P dapat memakai teks tetapi tidak dapat memutar suara; Q memakai suara tetapi saat itu tidak dapat melihat layar. Pilihan yang melayani kedua kondisi ialah ...
+- **A.** Tambah judul lain yang tidak terkait dengan bentuk.
+- **B.** Buat judul Bentuk Dasar mudah ditemukan, kurangi hiasan yang mengganggu.
+- **C.** Buat semua isi berupa hiasan.
+- **D.** Ganti nama berkas tanpa mengubah rancangan.
 
-A. musik tanpa teks atau penjelasan lisan
-B. teks jelas dan narasi yang menyampaikan informasi inti sama
-C. gambar tanpa keterangan atau suara
-D. teks saja tanpa suara
+**Kunci: B.** Judul memberi petunjuk topik. Hiasan sebaiknya mendukung isi, bukan menutupi pesan utama.
 
-**Kunci: B.** P memerlukan jalur teks, Q jalur suara. Informasi inti perlu tersedia pada keduanya agar tidak ada kelompok kehilangan pesan hanya karena bentuk medianya.
+## 77. Sulit — ID 53594
 
-## 78. Sulit
+Kelompok P membutuhkan bacaan tertulis, Q membutuhkan penjelasan lisan. Guru menyediakan bahan untuk keduanya. Pilihan media yang membantu kedua kebutuhan ialah ...
 
-Setiap kotak isi hanya muat satu gambar. Ada empat kotak: satu harus judul, satu teks langkah, satu pengakuan sumber; sisanya untuk gambar. Jika ingin memasang tiga gambar tanpa menambah kotak, rencana itu ...
+- **A.** Musik tanpa penjelasan.
+- **B.** Teks jelas dan narasi yang menyampaikan informasi inti sama.
+- **C.** Ilustrasi tanpa label atau narasi.
+- **D.** Teks saja tanpa alternatif lisan.
 
-A. tidak muat karena hanya satu kotak gambar tersisa
-B. pasti muat karena jumlah gambar kurang dari empat
-C. muat karena pengakuan sumber tidak memakai ruang
-D. muat jika judul ditutup gambar tanpa perubahan lain
+**Kunci: B.** P membutuhkan teks, Q penjelasan suara. Informasi inti sebaiknya tersedia pada kedua format, sehingga kebutuhan belajar tidak diabaikan.
 
-**Kunci: A.** Dari empat kotak, tiga sudah diperlukan. Hanya satu tersisa untuk gambar, bukan tiga. Perlu menyusun ulang rancangan atau memakai bentuk gabungan yang memang disepakati, bukan menumpuk tanpa aturan.
+## 78. Sulit — ID 53596
 
-## 79. Sulit
+Rancangan mempunyai empat kotak. Judul, teks penjelasan, dan sumber masing-masing harus menempati satu kotak. Sisanya untuk satu gambar per kotak. Jika ingin memuat tiga gambar, berapa kotak tambahan diperlukan?
 
-Empat langkah P/Q/R/S harus dibaca sekali berurutan. P selalu awal dan S selalu akhir; Q serta R tidak mempunyai batas urutan lain. Banyak alur berbeda yang memenuhi ialah ...
+- **A.** 2
+- **B.** 1
+- **C.** 3
+- **D.** 0
 
-A. 4
-B. 1
-C. 2
-D. 3
+**Kunci: A.** Empat dikurangi tiga kotak wajib menyisakan satu kotak. Tiga gambar membutuhkan tiga kotak, sehingga masih kurang dua.
 
-**Kunci: C.** Dua tempat tengah dapat diisi Q–R atau R–Q. Alurnya P–Q–R–S dan P–R–Q–S. Awal dan akhir yang tetap membatasi pilihan lain.
+## 79. Sulit — ID 53598
 
-## 80. Sulit
+Cerita berbentuk empat panel P,Q,R,S. P wajib pembukaan dan S penutup. Q dan R boleh berada dalam urutan mana pun di tengah. Berapa susunan berbeda yang memenuhi aturan?
 
-Grafik memakai satu simbol untuk dua buku. Baris Senin empat simbol, Selasa tiga, Rabu satu. Satu simbol Selasa ternyata tercetak dua kali padahal datanya hanya dua simbol. Setelah kesalahan cetak diperbaiki, jumlah buku tiga hari ialah ...
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-A. 8
-B. 16
-C. 12
-D. 14
+**Kunci: C.** Dua posisi tengah dapat diisi Q-R atau R-Q. Hanya dua susunan karena awal dan akhir sudah tetap.
 
-**Kunci: D.** Senin delapan buku, Selasa seharusnya empat, Rabu dua. Total 8+4+2=14. Perbaiki hitungan simbol Selasa dahulu sebelum menjumlahkan.
+## 80. Sulit — ID 53600
 
-## 81. Sulit
 
-Foto P menunjukkan tanaman sebelum disiram, Q tanaman sesudah disiram. Guru memastikan keduanya tanaman yang sama dan diambil sesuai urutan. Pernyataan yang didukung foto serta keterangan itu ialah ...
 
-A. kedua foto pasti menunjukkan tanaman berbeda
-B. semua perubahan tanaman di mana pun pasti hanya karena air
-C. foto tanpa teks otomatis membuktikan sebab perubahan
-D. P dan Q dapat memperlihatkan dua keadaan tanaman itu, tetapi belum membuktikan semua perubahan hanya disebabkan air
+![Ilustrasi rancangan media dan piktogram](gambar/revisi-digital2-media-080.png)
 
-**Kunci: D.** Asal dan urutan yang jelas membantu menjelaskan dua keadaan. Namun dua foto saja belum menyingkirkan semua faktor lain atau membuktikan penyebab tunggal.
+ Piktogram contoh memakai satu ikon untuk dua buku. Pemeriksaan menunjukkan B seharusnya hanya dua ikon karena ada satu pengulangan cetak. Berapa total buku setelah diperbaiki?
 
-## 82. Sulit
+- **A.** 8
+- **B.** 12
+- **C.** 16
+- **D.** 14
 
-Tiga versi poster dinilai dengan syarat: judul terlihat, jadwal benar, dan gambar sesuai. A judulnya terlihat dan jadwalnya benar tetapi gambar tidak sesuai; B jadwal dan gambarnya sesuai tetapi judul tidak terlihat; C memenuhi ketiganya. Tanpa perubahan, versi yang sudah memenuhi seluruh syarat ialah ...
+**Kunci: D.** A mewakili delapan, B empat setelah koreksi, C dua. Total 8+4+2=14 buku.
 
-A. C saja
-B. B dan C
-C. A dan C
-D. A dan B
+## 81. Sulit — ID 53602
 
-**Kunci: A.** A masih kurang pada gambar, B pada judul. Menggabungkan ciri A/B secara pikiran tidak membuat salah satu berkas memenuhi semua syarat. C sendiri memenuhi ketiganya.
+Ilustrasi P menunjukkan karya sebelum diberi warna dan Q setelah diberi warna. Catatan memastikan keduanya karya yang sama pada dua versi. Apa kesimpulan yang ditunjang gambar?
 
-## 83. Sulit
+- **A.** Keduanya pasti berasal dari dua karya berbeda.
+- **B.** Warna baru pasti disukai setiap pembaca.
+- **C.** Semua karya tanpa warna pasti salah.
+- **D.** Keduanya memperlihatkan dua keadaan karya; tidak membuktikan penilaian semua pembaca terhadap perubahan itu.
 
-Di layar penyunting, semua teks tampak. Pada berkas hasil akhir, baris tempat kegiatan terpotong. File hasil akhir itulah yang akan dikirim. Pemeriksaan yang perlu menjadi dasar perbaikan ialah ...
+**Kunci: D.** Riwayat yang jelas menjelaskan perubahan tampilan. Penilaian keindahan atau pemahaman pembaca belum diberikan.
 
-A. nama berkas yang terdengar paling bagus
-B. jumlah warna pada ikon aplikasi
-C. tampilan berkas lama yang tidak akan dikirim
-D. tampilan berkas akhir yang benar-benar dikirim, bukan hanya layar penyunting
+## 82. Sulit — ID 53604
 
-**Kunci: D.** Pembaca menerima hasil akhir. Perbaiki batas atau letak teks, ekspor lagi, lalu periksa hasil yang benar-benar akan dibagikan.
 
-## 84. Sulit
 
-Tinggi halaman 9 kotak. Judul memakai 1, dua gambar masing-masing 3, celah 1, dan sumber 1. Semuanya wajib dan tidak boleh menumpuk. Setelah itu, menambah hiasan setinggi 1 tanpa mengubah bagian lain ...
+![Ilustrasi rancangan media dan piktogram](gambar/revisi-digital2-media-082.png)
 
-A. muat karena hiasan bukan tulisan
-B. muat karena sumber tidak dihitung
-C. selalu menghapus celah secara otomatis
-D. tidak muat karena kebutuhan awal sudah 9 kotak
+ Tiga poster dinilai berdasarkan tiga kriteria; hasilnya ditunjukkan pada tabel. Mana yang siap menurut syarat?
 
-**Kunci: D.** Kebutuhan awal 1+3+3+1+1=9, sudah penuh. Hiasan satu kotak menambah total menjadi sepuluh; sifat hiasan tidak membuatnya bebas ruang.
+- **A.** C saja
+- **B.** A dan C
+- **C.** B dan C
+- **D.** A dan B
 
-## 85. Sulit
+**Kunci: A.** A gagal pada gambar, B pada judul. Hanya C memenuhi seluruh kriteria sekaligus.
 
-Poster harus memuat tepat tiga langkah berbeda. Petunjuk guru menyatakan P sebelum Q, Q sebelum R, dan R sebelum P. Apakah ketiga syarat bisa dipenuhi dalam satu urutan lurus tanpa mengulang?
+## 83. Sulit — ID 53606
 
-A. Tidak, syarat membentuk putaran yang saling bertentangan
-B. Ya, R–P–Q memenuhi semuanya
-C. Ya, urutan apa pun bisa memenuhi
-D. Ya, P–Q–R memenuhi semuanya
+Pada draf, semua tulisan terlihat. Pada lembar hasil yang hendak digunakan, satu baris penjelasan terpotong. Mana yang perlu dijadikan dasar perbaikan?
 
-**Kunci: A.** Jika P sebelum Q sebelum R, R berada setelah P, bukan sebelum P. Mengawali dari huruf lain tetap menyisakan satu syarat gagal. Perlu memperbaiki petunjuk yang bertentangan.
+- **A.** Warna ikon program.
+- **B.** Nama berkas yang paling menarik.
+- **C.** Draf lama tanpa memeriksa lembar hasil.
+- **D.** Lembar hasil yang benar-benar akan dibaca.
 
-## 86. Sulit
+**Kunci: D.** Pembaca menerima hasil akhir, bukan hanya draf penyunting. Periksa apakah semua tulisan pada lembar itu terbaca.
 
-Berkas A berisi jadwal lama, disimpan pukul 10. B berisi jadwal hasil koreksi guru, disimpan pukul 9.30. Belum ada perubahan lain. Jika tujuan mengumumkan jadwal yang sudah dikoreksi, pilihan dan alasannya ialah ...
+## 84. Sulit — ID 53608
 
-A. B, karena isinya sesuai koreksi meskipun waktu simpannya lebih awal
-B. A, karena jadwal lama selalu berlaku
-C. A, karena berkas terbaru waktunya pasti paling benar
-D. keduanya pasti benar karena berada di folder yang sama
+Tinggi rancangan sembilan petak. Judul memerlukan 1, dua gambar masing-masing 3, celah 1, sumber 1. Semua wajib tidak tumpang tindih. Apakah tambahan hiasan satu petak bisa dimasukkan tanpa perubahan?
 
-**Kunci: A.** Waktu simpan membantu mencari versi, tetapi tidak menjamin isi paling benar. Bukti koreksi guru membuat B sesuai tujuan pada cerita ini.
+- **A.** Ya; hiasan tidak memerlukan ruang.
+- **B.** Ya; bagian sumber tidak perlu dihitung.
+- **C.** Ya; dua gambar bersama hanya memakai tiga petak.
+- **D.** Tidak; sembilan petak sudah terpakai.
 
-## 87. Sulit
+**Kunci: D.** Jumlah kebutuhan 1+3+3+1+1=9. Tambahan satu membuat sepuluh, melebihi halaman.
 
-Dalam uji enam pembaca, empat memahami poster A dan lima memahami B. Tiga memahami keduanya. Berapa pembaca yang memahami B tetapi belum memahami A?
+## 85. Sulit — ID 53610
 
-A. 5
-B. 1
-C. 2
-D. 3
+Tiga panel cerita harus masing-masing dibaca sekali. Catatan menyatakan P sebelum Q, Q sebelum R, R sebelum P. Apakah semua petunjuk dapat dipenuhi sekaligus?
 
-**Kunci: C.** Lima pembaca B terdiri atas tiga yang juga memahami A dan dua yang tidak. Jadi 5−3=2. Menjumlahkan semua kelompok tidak menjawab kelompok khusus yang ditanyakan.
+- **A.** Tidak; ketiga petunjuk membentuk hubungan yang bertentangan.
+- **B.** Ya, jika urutannya R-P-Q.
+- **C.** Ya, jika urutannya P-Q-R.
+- **D.** Ya, jika urutannya Q-R-P.
 
-## 88. Sulit
+**Kunci: A.** P sebelum Q dan Q sebelum R berarti P sebelum R. Ini bertentangan dengan R sebelum P. Tidak ada urutan lurus yang memenuhi ketiganya.
 
-Satu media memakai tiga gambar P/Q/R. Dua potongan teks yang benar menyebut “P lalu Q” dan “R sebelum P”. Setiap gambar hanya satu kali. Draf justru R–Q–P. Perbaikan dengan menukar dua gambar yang membuat urutan cocok dengan kedua potongan teks ialah ...
+## 86. Sulit — ID 53612
 
-A. tidak perlu perubahan
-B. tukar Q dan P sehingga menjadi R–P–Q
-C. tukar R dan P sehingga menjadi P–Q–R
-D. tukar R dan Q sehingga menjadi Q–R–P
+Berkas A diberi judul “versi terbaru” tetapi masih berisi keterangan bentuk yang salah. Berkas B diberi judul “versi latihan” tetapi isinya telah dikoreksi guru. Mana yang tepat untuk menjelaskan konsep yang sudah dikoreksi?
 
-**Kunci: B.** Gabungkan R sebelum P dan P sebelum Q menjadi R–P–Q. Draf sudah menempatkan R lebih dulu, tetapi Q/P terbalik. Pertukaran Q/P memperbaiki dua hubungan tanpa menambah gambar.
+- **A.** B, karena catatan isi sudah sesuai koreksi.
+- **B.** A, karena judul terbaru selalu benar.
+- **C.** A, karena keterangan salah tidak memengaruhi materi.
+- **D.** Kedua berkas pasti identik.
 
-## 89. Sulit
+**Kunci: A.** Catatan isi lebih kuat daripada nama yang dipilih. Gunakan versi yang sesuai materi, bukan anggapan dari judul.
 
-Tiga kartu informasi memuat: P kegiatan dan tempat; Q waktu dan barang yang dibawa; R kegiatan dan warna bingkai. Poster perlu kegiatan, tempat, waktu, serta barang. Jika hanya boleh dua kartu, pasangan yang melengkapi semua ialah ...
+## 87. Sulit — ID 53614
 
-A. Q dan R
-B. R saja
-C. P dan R
-D. P dan Q
+Pada kegiatan membaca enam pembaca, empat memahami poster A dan lima memahami B. Tiga memahami keduanya. Berapa yang memahami B tetapi belum memahami A?
 
-**Kunci: D.** P dan Q bersama memenuhi empat kebutuhan. P–R tidak mempunyai waktu/barang, sedangkan Q–R tidak mempunyai tempat. Periksa cakupan, bukan banyak kata saja.
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 5
 
-## 90. Sulit
+**Kunci: C.** Lima pembaca B terdiri atas tiga yang juga memahami A dan dua lainnya. Jadi 5−3=2.
 
-Versi B terbaca benar oleh lima dari enam anak pada uji kelas. Klaim mana yang melebihi bukti uji itu?
+## 88. Sulit — ID 53616
 
-A. Versi B pasti terbaca benar oleh semua orang pada semua jarak
-B. Satu anak pada uji itu belum membaca B dengan benar
-C. Lima anak pada uji itu membaca B dengan benar
-D. Hasil uji dapat dipakai untuk mencari perbaikan
+Potongan teks cerita menyatakan R sebelum P, P sebelum Q. Setiap panel dipakai sekali. Draf R-Q-P. Pertukaran dua panel yang membuat urutan benar ialah ...
 
-**Kunci: A.** Bukti lima dari enam dalam satu uji tidak mencakup semua orang dan semua jarak. Pernyataan lain tetap terbatas pada hasil yang disebut atau penggunaan wajar temuan untuk perbaikan.
+- **A.** Tukar R dan P sehingga P-Q-R.
+- **B.** Tukar Q dan P sehingga R-P-Q.
+- **C.** Tukar R dan Q sehingga Q-R-P.
+- **D.** Tidak perlu pertukaran.
 
-## 91. Sulit
+**Kunci: B.** Kedua petunjuk menghasilkan R-P-Q. R sudah di posisi benar, cukup menukar Q dan P.
 
-Rancangan mempunyai tujuh kotak: judul, tempat, waktu, pesan utama, sumber, hiasan A, hiasan B. Semua kecuali hiasan wajib. Halaman hanya muat lima kotak. Pengurangan paling sedikit yang menjaga seluruh isi wajib ialah ...
+## 89. Sulit — ID 53618
 
-A. hapus judul dan sumber
-B. hapus satu hiasan saja
-C. hapus hiasan A dan B
-D. hapus tempat saja
+Media mengenalkan puisi dengan judul, penulis, tema, dan satu contoh baris. Kartu P berisi judul serta penulis; Q tema serta contoh baris; R judul serta warna bingkai. Jika hanya boleh memilih dua kartu, pasangan lengkap ialah ...
 
-**Kunci: C.** Ada lima isi wajib dan dua hiasan. Menghapus kedua hiasan membuat tepat lima kotak tanpa kehilangan isi wajib. Menghapus satu saja masih menyisakan enam kotak.
+- **A.** P dan R
+- **B.** Q dan R
+- **C.** R saja
+- **D.** P dan Q
 
-## 92. Sulit
+**Kunci: D.** P memberi judul dan penulis, Q tema dan contoh baris. R tidak menyediakan informasi yang hilang untuk pasangan lain.
 
-Empat kartu gambar A/B/C/D akan dipilih untuk dua bagian berbeda. A dan B sama-sama hanya menjelaskan alat; C dan D sama-sama hanya menjelaskan hasil. Satu gambar alat dan satu hasil harus dipilih. Banyak pasangan berbeda ialah ...
+## 90. Sulit — ID 53620
 
-A. 6
-B. 2
-C. 3
-D. 4
+Lima dari enam pembaca dalam kegiatan mampu menyebut pesan utama poster B. Pernyataan mana terlalu luas dibanding bukti?
 
-**Kunci: D.** Pasangannya A–C, A–D, B–C, B–D. Setiap pilihan alat mempunyai dua pilihan hasil. A–B dan C–D tidak memenuhi dua bagian yang berbeda.
+- **A.** Semua orang pasti memahami poster B dalam semua kondisi.
+- **B.** Lima pembaca pada kegiatan berhasil menyebut pesan utama.
+- **C.** Satu pembaca belum berhasil menyebut pesan utama.
+- **D.** Tanggapan dapat dipertimbangkan untuk perbaikan.
 
-## 93. Sulit
+**Kunci: A.** Data hanya mencakup enam pembaca pada kegiatan tersebut. Klaim semua orang dan semua kondisi melampaui bukti.
 
-Poster harus menyampaikan hari Jumat, kegiatan membaca, dan tempat perpustakaan. Aturan menghitung satu kata adalah bagian yang dipisah spasi. Mana kalimat empat kata yang memuat ketiganya tanpa informasi tambahan?
+## 91. Sulit — ID 53622
 
-A. Jumat menggambar di perpustakaan
-B. Jumat membaca di perpustakaan
-C. Jumat membaca
-D. Membaca di perpustakaan sekolah
+Rancangan mempunyai tujuh kotak: judul, pembuat, tema, pesan utama, sumber, hiasan A, hiasan B. Hanya lima bagian pertama wajib dan halaman hanya muat lima kotak. Pengurangan paling sedikit yang tetap menjaga bagian wajib ialah ...
 
-**Kunci: B.** Jumat/membaca/di/perpustakaan berjumlah empat kata dan mencakup hari, kegiatan, tempat. Pilihan lain kehilangan informasi atau mengganti kegiatannya.
+- **A.** Hilangkan satu hiasan saja.
+- **B.** Hilangkan judul dan sumber.
+- **C.** Hilangkan hiasan A dan B.
+- **D.** Hilangkan tema saja.
 
-## 94. Sulit
+**Kunci: C.** Tujuh kotak harus menjadi lima. Dua hiasan tidak wajib, sehingga menghilangkan keduanya mempertahankan semua isi yang perlu.
 
-Tiga gambar P/Q/R dipasang berurutan, tiap gambar sekali. P bukan pertama; R bukan terakhir; Q harus tepat sebelum P. Urutan yang memenuhi ialah ...
+## 92. Sulit — ID 53624
 
-A. R–P–Q
-B. P–R–Q
-C. R–Q–P
-D. Q–P–R
+Empat kartu gambar A,B,C,D tersedia. A dan B menjelaskan bentuk dasar, C dan D memperlihatkan contoh motif hias. Media membutuhkan satu dari tiap kelompok. Berapa pasangan berbeda dapat dipilih?
 
-**Kunci: C.** Pasangan Q–P bisa di awal atau akhir. Jika di awal, R terakhir melanggar syarat. Jadi R di awal, Q–P di akhir. P juga bukan pertama.
+- **A.** 2
+- **B.** 3
+- **C.** 6
+- **D.** 4
 
-## 95. Sulit
+**Kunci: D.** A-C, A-D, B-C, B-D. Dua pilihan bentuk masing-masing dapat dipasangkan dengan dua pilihan motif.
 
-Poster menjelaskan jumlah buku, bukan banyak simbol. P memakai empat simbol bernilai satu buku per simbol. Q memakai dua simbol bernilai dua buku per simbol. Jika label nilai jelas, hubungan data P dan Q ialah ...
+## 93. Sulit — ID 53626
 
-A. keduanya sama-sama 4 buku meskipun simbolnya berbeda banyak
-B. P pasti dua kali Q karena simbolnya dua kali
-C. keduanya menunjukkan 6 buku
-D. Q pasti lebih sedikit dari 4 buku
+Poster harus memuat tiga informasi: nama tokoh Lili, benda buku, dan tindakan membaca. Aturan menghitung kata menggunakan spasi. Kalimat tiga kata yang memenuhi semua informasi ialah ...
 
-**Kunci: A.** Nilai P 4×1=4, Q 2×2=4. Perbedaan banyak simbol tidak selalu berarti perbedaan data jika nilai simbol berbeda dan dijelaskan.
+- **A.** Lili menggambar buku.
+- **B.** Lili membaca buku.
+- **C.** Rara membaca buku.
+- **D.** Lili membaca cerita.
 
-## 96. Sulit
+**Kunci: B.** Lili, membaca, dan buku merupakan tiga kata yang memuat tokoh, tindakan, serta benda yang diminta.
 
-Tiga perbaikan ditawarkan: P membetulkan jadwal keliru; Q membesarkan judul yang sudah terbaca; R menghilangkan alamat rumah yang tidak diperlukan. Waktu hanya cukup untuk dua perubahan dan tujuannya informasi benar serta privasi terjaga. Pilihan prioritas yang memenuhi tujuan ialah ...
+## 94. Sulit — ID 53628
 
-A. Q dan R
-B. P dan Q
-C. Q saja
-D. P dan R
+Tiga panel P,Q,R tampil sekali. P bukan panel pertama, R bukan terakhir, dan Q harus tepat sebelum P. Susunan yang benar ialah ...
 
-**Kunci: D.** P menangani kebenaran jadwal, R privasi. Q dapat menjadi pilihan tampilan lain, tetapi judul sudah terbaca dan Q tidak menyelesaikan dua masalah yang disebut.
+- **A.** R-P-Q
+- **B.** P-R-Q
+- **C.** R-Q-P
+- **D.** Q-P-R
 
-## 97. Sulit
+**Kunci: C.** Pasangan Q-P harus berdampingan. Jika keduanya di awal, R terakhir dan melanggar ketentuan. Maka R di awal, disusul Q-P.
 
-Teks menyebut tiga langkah: siapkan alat, kerjakan, periksa hasil. Foto X menunjukkan hasil, Y alat, Z pengerjaan. Pembuat ingin label 1/2/3 sesuai teks. Pasangan label–foto yang tepat ialah ...
+## 95. Sulit — ID 53630
 
-A. 1–Y, 2–Z, 3–X
-B. 1–X, 2–Y, 3–Z
-C. 1–Y, 2–X, 3–Z
-D. 1–Z, 2–Y, 3–X
 
-**Kunci: A.** Cocokkan peran tiap foto dengan urutan teks: alat Y dulu, pengerjaan Z berikutnya, hasil X terakhir. Urutan nama foto bukan patokan proses.
 
-## 98. Sulit
+![Ilustrasi rancangan media dan piktogram](gambar/revisi-digital2-media-095.png)
 
-Keterangan foto harus ditulis di bawah fotonya sendiri. Ada tiga foto berjajar kiri ke kanan A/B/C dan tiga keterangan X/Y/Z. X untuk C; Y bukan untuk A. Semua pasangan satu-satu. Keterangan untuk A ialah ...
+ Dua piktogram P dan Q mempunyai nilai simbol yang berbeda. Jika kedua legenda jelas, apa hubungan data?
 
-A. X dan Y sekaligus
-B. Z
-C. X
-D. Y
+- **A.** Keduanya menunjukkan empat buku.
+- **B.** P dua kali Q karena simbolnya dua kali.
+- **C.** Q hanya dua buku.
+- **D.** Jumlah keduanya selalu enam buku.
 
-**Kunci: B.** X sudah untuk C. Y tidak untuk A dan C sudah terisi, sehingga Y untuk B. Keterangan Z tersisa untuk A. Gunakan aturan satu-satu bersama dua petunjuk.
+**Kunci: A.** P: 4×1=4. Q: 2×2=4. Jumlah simbol berbeda, tetapi data yang diwakili sama.
 
-## 99. Sulit
+## 96. Sulit — ID 53632
 
-Ada tujuh kotak teks. Empat berisi tanggal, tiga berisi tempat. Guru menyebut tepat dua kotak tanggal dan satu kotak tempat salah, tetapi belum menandai kotaknya. Jenis kotak sudah berlabel. Setiap pembacaan memastikan satu kotak benar atau salah. Dengan strategi paling hemat yang tetap memastikan ketiganya, berapa pembacaan diperlukan pada keadaan paling lambat?
+Draf media memiliki tiga masalah: P keterangan bentuk keliru, Q warna judul kurang disukai tetapi sudah terbaca, R gambar belum sesuai privasi. Guru menyediakan gambar alternatif yang aman dan berizin. Dua perbaikan mana paling perlu agar isi benar dan privasi terjaga?
 
-A. 6
-B. 3
-C. 7
-D. 5
+- **A.** P dan Q
+- **B.** Q dan R
+- **C.** Q saja
+- **D.** P dan R
 
-**Kunci: D.** Untuk empat kotak tanggal dengan tepat dua salah, setelah tiga dibaca status kotak terakhir dapat disimpulkan dari jumlah salah yang masih harus ada. Untuk tiga kotak tempat dengan tepat satu salah, paling lambat dua pembacaan cukup dengan alasan sama. Jadi paling lambat 3+2=5. Dalam kasus salah belum ditemukan semua pada pembacaan awal, jumlah yang diketahui membantu menyimpulkan sisanya.
+**Kunci: D.** P perlu koreksi informasi. R perlu pilihan media aman yang disetujui. Q terkait selera dan tidak menyelesaikan dua kebutuhan utama.
 
-## 100. Sulit
+## 97. Sulit — ID 53634
 
-Guru memeriksa empat versi poster: A jelas tetapi tempat salah; B tempat benar tetapi teks terpotong; C jelas, tempat benar, gambar diizinkan; D jelas dan tempat benar tetapi gambar belum diizinkan. Jika harus siap dibagikan tanpa perubahan, pilihan yang memenuhi seluruh syarat tersebut ialah ...
+Tiga panel X,Y,Z memperlihatkan akhir cerita, awal cerita, dan bagian tengah. Pembuat ingin memberi label 1 untuk awal, 2 tengah, 3 akhir. Pasangan tepat ialah ...
 
-A. B dan D
-B. A dan C
-C. C saja
-D. C dan D
+- **A.** 1-Y, 2-Z, 3-X
+- **B.** 1-X, 2-Y, 3-Z
+- **C.** 1-Y, 2-X, 3-Z
+- **D.** 1-Z, 2-Y, 3-X
 
-**Kunci: C.** A gagal pada informasi tempat; B pada keterbacaan utuh; D pada izin gambar. C memenuhi kejelasan, informasi tempat, dan izin yang ditetapkan. Satu keunggulan tidak menutupi syarat lain yang belum terpenuhi.
+**Kunci: A.** Y menunjukkan awal, Z tengah, X akhir. Label disesuaikan dengan peran pada cerita.
+
+## 98. Sulit — ID 53636
+
+
+
+![Ilustrasi rancangan media dan piktogram](gambar/revisi-digital2-media-098.png)
+
+ Tiga ilustrasi A,B,C perlu masing-masing satu keterangan X,Y,Z. Ikuti kedua catatan pada kartu. Keterangan A ialah ...
+
+- **A.** X
+- **B.** Z
+- **C.** Y
+- **D.** X dan Y
+
+**Kunci: B.** X sudah dipasangkan dengan C. Y tidak boleh A dan C telah terisi, sehingga Y untuk B. Z tersisa untuk A.
+
+## 99. Sulit — ID 53638
+
+Pada satu poster terdapat empat label bentuk dan tiga label warna. Guru memastikan tepat dua label bentuk keliru dan tepat satu label warna keliru. Setiap pemeriksaan satu label memastikan benar atau salah. Berapa label paling sedikit perlu diperiksa pada keadaan terburuk untuk mengetahui status semua label?
+
+- **A.** 3
+- **B.** 6
+- **C.** 7
+- **D.** 5
+
+**Kunci: D.** Tiga dari empat label bentuk cukup; status label terakhir dapat ditentukan dari jumlah dua kesalahan. Untuk label warna, dua dari tiga cukup karena tepat satu salah. Dalam keadaan terburuk, dua cek bentuk dapat memberi satu benar satu salah sehingga masih perlu cek ketiga, dan satu cek warna bisa benar sehingga masih perlu cek kedua. Total lima.
+
+## 100. Sulit — ID 53640
+
+Guru menilai empat rancangan media: A jelas tetapi keterangan bentuk salah; B isi benar tetapi tulisan terpotong; C jelas dan benar dengan gambar berizin; D jelas dan benar tetapi izin gambar belum ada. Mana yang siap tanpa perubahan menurut syarat?
+
+- **A.** A dan C
+- **B.** B dan D
+- **C.** C saja
+- **D.** C dan D
+
+**Kunci: C.** A perlu perbaikan isi, B keterbacaan, D persetujuan. C memenuhi ketiga kebutuhan.

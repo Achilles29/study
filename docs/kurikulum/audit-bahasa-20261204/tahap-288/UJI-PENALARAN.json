@@ -1,0 +1,581 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "76638a06edbe1b4fe8c4095c395d7ea5490ebc15b88d8ebf5b76a68c706fd97f",
+  "scope": "All forty semantic checks; original 37 bounded aspects rerun, old #61 proof replaced with updated truth worlds, manual-only86/95/100 verified.",
+  "original_verifier_sha256": "d9db8101523cf77e972597cad88dffa729bd88e6dafccbac326decb2b8ff7b6d",
+  "records": [
+    {
+      "number": 61,
+      "id": 43962,
+      "key": "D",
+      "answer": "I terpenuhi pada keempat kartu; II belum dapat dipastikan karena sisi belakang kartu biru dan 4 belum diketahui.",
+      "reason": "Red back even6, odd5 color blue; remaining blue/4 cannot violate I, can violate converse II.",
+      "finite_case_updated": [
+        {
+          "blue_even": false,
+          "four_red": false,
+          "I": true,
+          "II": false
+        },
+        {
+          "blue_even": false,
+          "four_red": true,
+          "I": true,
+          "II": true
+        },
+        {
+          "blue_even": true,
+          "four_red": false,
+          "I": true,
+          "II": false
+        },
+        {
+          "blue_even": true,
+          "four_red": true,
+          "I": true,
+          "II": false
+        }
+      ],
+      "old_model_not_applied": "Redesigned two-rule audit after revealed red6 and blue5."
+    },
+    {
+      "number": 62,
+      "id": 43964,
+      "key": "B",
+      "answer": "Pasti ada kartu bergaris tanpa bintang; jumlahnya mungkin dari satu sampai lima.",
+      "reason": "Stripe count8 exceeds star7; minimum1, intersection at least8+7−12=3 gives max5.",
+      "finite_case": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "calculation_aspect": "feasible striped nonstar counts from intersections"
+    },
+    {
+      "number": 63,
+      "id": 43966,
+      "key": "A",
+      "answer": "3 kartu",
+      "reason": "Counterexamples I red nontriangle, II triangle small, III big nonred; pairwise incompatible conditions, three needed.",
+      "finite_case": 3,
+      "calculation_aspect": "minimum counterexample cards covering three failed implications"
+    },
+    {
+      "number": 64,
+      "id": 43968,
+      "key": "C",
+      "answer": "Enam tulisan berangka delapan berasal dari kutipan berputar, bukan hitungan mandiri; pemeriksaan lengkap R menetapkan enam.",
+      "reason": "P and Q circular, 4 copies create6 texts not observations; R trusted complete count6.",
+      "finite_case": [
+        [
+          "P",
+          []
+        ],
+        [
+          "Q",
+          []
+        ],
+        [
+          "R",
+          [
+            "R"
+          ]
+        ],
+        [
+          "S1",
+          []
+        ],
+        [
+          "S2",
+          []
+        ],
+        [
+          "S3",
+          []
+        ],
+        [
+          "S4",
+          []
+        ]
+      ],
+      "calculation_aspect": "terminal observation sets for all claims"
+    },
+    {
+      "number": 65,
+      "id": 43970,
+      "key": "A",
+      "answer": "2 kartu: satu bergaris/bertitik/merah dan satu polos/bertitik/biru",
+      "reason": "One striped and one dotted blue separate; single witness would both striped and blue, contrary target.",
+      "finite_case": 2,
+      "calculation_aspect": "minimum existential countermodel cards"
+    },
+    {
+      "number": 66,
+      "id": 43972,
+      "key": "C",
+      "answer": "satu, pada G; dua pemeriksaan C/D adalah pengulangan kartu yang sudah diperiksa",
+      "reason": "Union ABCD/CDEF = ABCDEF, only G missing. Two repeated checks C/D not new cards.",
+      "finite_case": [
+        "G"
+      ],
+      "calculation_aspect": "unobserved unique identifiers"
+    },
+    {
+      "number": 67,
+      "id": 43974,
+      "key": "C",
+      "answer": "Satu besar dan satu kecil; biaya3, tiga petak, tersisa ruang satu kartu.",
+      "reason": "Budget and space both3; large+small capacity7 vs three small6; larger pair disallowed.",
+      "finite_case": [
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "calculation_aspect": "all feasible arrangements and maximum spare capacity"
+    },
+    {
+      "number": 68,
+      "id": 43976,
+      "key": "D",
+      "answer": "hanya 2 atau 4; laporan G tidak pernah seluruhnya benar",
+      "reason": "Exactly one K/L true, copies count4 or2; conjunction G never true.",
+      "finite_case": [
+        2,
+        4
+      ],
+      "calculation_aspect": "truth propagation over exactly one true origin"
+    },
+    {
+      "number": 69,
+      "id": 43978,
+      "key": "B",
+      "answer": "setiap buku di rak R berkode P",
+      "reason": "Exists blue in R; R→P gives witness blue P. Original P→R alone insufficient.",
+      "finite_case": [
+        true,
+        false
+      ],
+      "calculation_aspect": "countermodels before and after every R is P"
+    },
+    {
+      "number": 70,
+      "id": 43980,
+      "key": "D",
+      "answer": "K dan L; K membuat lulus, L membuat tidak lulus.",
+      "reason": "N lacks A, status equals its own B; K true B, L false B, other symbols irrelevant.",
+      "finite_case": [
+        true,
+        false
+      ],
+      "calculation_aspect": "B presence determines access when A false"
+    },
+    {
+      "number": 71,
+      "id": 43982,
+      "key": "D",
+      "answer": "A dan B",
+      "reason": "A red triangle small refutes I/II, B red square refutes III, no one card covers all.",
+      "finite_case": [
+        2,
+        [
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "calculation_aspect": "minimum available-card cover"
+    },
+    {
+      "number": 72,
+      "id": 43984,
+      "key": "C",
+      "answer": "periksa kelompok P/Q lalu Q/R; dua jawaban itu membedakan keempat letak dan dua pemeriksaan merupakan minimum",
+      "reason": "Membership codes P10 Q11 R01 S00; one answer bit only2 possibilities for4.",
+      "finite_case": [
+        4,
+        true
+      ],
+      "calculation_aspect": "distinct group-test signatures and one-test lower bound"
+    },
+    {
+      "number": 73,
+      "id": 43986,
+      "key": "B",
+      "answer": "Ya; kedua kotak telah diperiksa lengkap, dan salinan tambahan tidak menciptakan buku tak bertanda.",
+      "reason": "All books in two boxes, both inspected fully at same time; duplicate record affects counts not property.",
+      "finite_case": false,
+      "calculation_aspect": "no unmarked object in union with both local implications"
+    },
+    {
+      "number": 74,
+      "id": 43988,
+      "key": "C",
+      "answer": "I dan III.",
+      "reason": "Rain days Mon/Thu wet; Tue wet without rain, refutes II supports III; future IV not known.",
+      "finite_case": [
+        true,
+        false,
+        true
+      ],
+      "calculation_aspect": "rain=>wet, wet=>rain, wet without rain"
+    },
+    {
+      "number": 75,
+      "id": 43990,
+      "key": "A",
+      "answer": "1, 2, atau 3",
+      "reason": "Red counts1/2/3 give two truths among threshold3, blue≥2, both colors;0/4 only one.",
+      "finite_case": [
+        1,
+        2,
+        3
+      ],
+      "calculation_aspect": "red counts with exactly two true reports"
+    },
+    {
+      "number": 76,
+      "id": 43992,
+      "key": "A",
+      "answer": "C berisi minimal satu pensil; jumlah tepatnya belum diketahui.",
+      "reason": "A+B capacity4 cannot hold total5, at least1 at C.",
+      "finite_case": 1,
+      "calculation_aspect": "minimum C with exhaustive A/B capacity"
+    },
+    {
+      "number": 77,
+      "id": 43994,
+      "key": "C",
+      "answer": "S menentang aturan utama, Q menentang pembalikannya",
+      "reason": "S circle odd invalid primary; Q noncircle even invalid inverse noncircle→odd.",
+      "finite_case": [
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "calculation_aspect": "violators of main and alleged reverse"
+    },
+    {
+      "number": 78,
+      "id": 43996,
+      "key": "D",
+      "answer": "Pengukuran massa C tepat empat satuan pada neraca yang sama.",
+      "reason": "A=(8−2)/2=3, B5, C4 exceeds3, ease scores do not measure mass.",
+      "finite_case": [
+        [
+          [
+            3,
+            5
+          ]
+        ],
+        true,
+        false
+      ],
+      "calculation_aspect": "inverse masses and appropriate additional measurement"
+    },
+    {
+      "number": 79,
+      "id": 43998,
+      "key": "B",
+      "answer": "simpulan semuanya 1 didukung oleh batas nilai dan jumlah 8; dua nilai tertutup harus 1 dan 1",
+      "reason": "Total equals minimum8 for eight values≥1; remaining2 for2 cards forces1/1.",
+      "finite_case": [
+        [
+          1,
+          1
+        ]
+      ],
+      "calculation_aspect": "hidden two values compatible with verified total"
+    },
+    {
+      "number": 80,
+      "id": 44000,
+      "key": "B",
+      "answer": "III tidak mungkin satu-satunya yang salah; I atau II masing-masing masih mungkin salah.",
+      "reason": "I and II true imply III; order B>A>C or A>C>B permits I or II sole error.",
+      "finite_case": [
+        1,
+        2
+      ],
+      "calculation_aspect": "all possible unique false report identifiers"
+    },
+    {
+      "number": 81,
+      "id": 44002,
+      "key": "A",
+      "answer": "A paling besar dan B paling murah menurut ukuran masing-masing; C memenuhi kedua kebutuhan kelas.",
+      "reason": "A12 capacity max but cost6>4; B3 cheapest but cap8<10; C10/4 feasible.",
+      "finite_case": [
+        "C"
+      ],
+      "calculation_aspect": "all racks meeting both purpose constraints"
+    },
+    {
+      "number": 82,
+      "id": 44004,
+      "key": "D",
+      "answer": "dua kelompok tidak beririsan dan jumlahnya 3+3=6, sama dengan seluruh benda, sehingga tidak tersisa benda di luar keduanya",
+      "reason": "Disjoint sets3/3 in fixed universe6 cover all, unlike assumed dichotomy.",
+      "finite_case": [
+        0
+      ],
+      "calculation_aspect": "uncovered objects when two size3 sets disjoint"
+    },
+    {
+      "number": 83,
+      "id": 44006,
+      "key": "D",
+      "answer": "Tujuh peserta memenuhi, termasuk dua yang memakai kedua cara.",
+      "reason": "Union8−1=7, intersection5+4−7=2; inclusive or keeps dual users.",
+      "finite_case": [
+        [
+          3,
+          2,
+          2,
+          1
+        ]
+      ],
+      "calculation_aspect": "all membership-region counts compatible with complete survey"
+    },
+    {
+      "number": 84,
+      "id": 44008,
+      "key": "A",
+      "answer": "Awal P6/Q4/R4; sesudah P4/Q6/R4. Isi awal P dan R berbeda.",
+      "reason": "R=14−10=4 unchanged; Q after10−4=6; Q before4; P before6.",
+      "finite_case": [
+        [
+          6,
+          4,
+          4
+        ]
+      ],
+      "calculation_aspect": "all initial states meeting both dated records"
+    },
+    {
+      "number": 85,
+      "id": 44010,
+      "key": "B",
+      "answer": "Tidak mengikuti aturan; setiap saat minimal empat buku di lemari, meskipun keenamnya mungkin pernah dipinjam pada waktu berbeda.",
+      "reason": "Total6 and at most2 outside implies at least4 inside at all times.",
+      "finite_case": 4,
+      "calculation_aspect": "minimum still inside at every legal occupancy"
+    },
+    {
+      "number": 86,
+      "id": 44012,
+      "key": "D",
+      "answer": "‘Bisa kamu jelaskan pemindahan K pada Selasa dengan izin I 1 dan pengembaliannya pada Rabu?’",
+      "reason": "Question preserves known move/return dates and permission; no invented prior repetition, intent or changed permit."
+    },
+    {
+      "number": 87,
+      "id": 44014,
+      "key": "D",
+      "answer": "A dapat lebih pendek, sama, atau lebih panjang; ketiga keadaan masih cocok dengan batas potong ketiga",
+      "reason": "A length9+1..5 gives10..14 vs B12; examples10/12/14 satisfy all.",
+      "finite_case": [
+        -1,
+        0,
+        1
+      ],
+      "calculation_aspect": "all comparison directions permitted by unknown third piece"
+    },
+    {
+      "number": 88,
+      "id": 44016,
+      "key": "D",
+      "answer": "K menyangkal bagian pertama, L bagian kedua; status N belum diketahui.",
+      "reason": "K loud false refutes loud→true, L quiet true refutes quiet→false; N uncertain.",
+      "finite_case": [
+        [
+          "K"
+        ],
+        [
+          "L"
+        ]
+      ],
+      "calculation_aspect": "counterexamples to loud=>true and quiet=>false"
+    },
+    {
+      "number": 89,
+      "id": 44018,
+      "key": "A",
+      "answer": "K kini di Oki; agar K sampai Rafi perlu pertukaran K dari Oki ke Rafi sesuai aturan model.",
+      "reason": "Named object K only transferred once Nia→Oki; Oki→Rafi carried L instead.",
+      "finite_case": {
+        "K": "Oki",
+        "L": "Rafi",
+        "M": "Nia"
+      },
+      "calculation_aspect": "owners after the entire specified sequence"
+    },
+    {
+      "number": 90,
+      "id": 44020,
+      "key": "C",
+      "answer": "Klaim A mendapat bukti langsung; klaim B dan C belum terbukti hanya dari hitungan P.",
+      "reason": "Direct P count proves only A, circular references no stated valid implication to distinct claims.",
+      "finite_case": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "calculation_aspect": "possible other truth values after direct A verification"
+    },
+    {
+      "number": 91,
+      "id": 44022,
+      "key": "B",
+      "answer": "1, 2, atau 3; tidak mungkin keempatnya benar atau keempatnya salah",
+      "reason": "Strict cycle impossible in either direction; explicit order witnesses for1,2,3 true.",
+      "finite_case": [
+        1,
+        2,
+        3
+      ],
+      "calculation_aspect": "possible truth counts around strict comparison cycle"
+    },
+    {
+      "number": 92,
+      "id": 44024,
+      "key": "C",
+      "answer": "Dua: status catat A dan status pinjam C.",
+      "reason": "A meets both antecedents, check consequent; C missing record and home, check loan. B,D fail antecedent.",
+      "finite_case": [
+        [
+          0,
+          2
+        ]
+      ],
+      "calculation_aspect": "minimum fields identifying any borrowing-record violation"
+    },
+    {
+      "number": 93,
+      "id": 44026,
+      "key": "D",
+      "answer": "3 anak: dengan regu A/B, B/C, A/C",
+      "reason": "Three two-person sets intersect pairwise, not triple; with2 people all sets must same.",
+      "finite_case": 3,
+      "calculation_aspect": "minimum children for pairwise but not global common member"
+    },
+    {
+      "number": 94,
+      "id": 44028,
+      "key": "B",
+      "answer": "Potong pendek 4 atau 5 cm, dengan pasangan 8 atau 7 cm; pasangan lain justru di atas 6.",
+      "reason": "Integer short≥4<6 gives4/5; complement to12 yields8/7, both below6 impossible.",
+      "finite_case": [
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "calculation_aspect": "possible short/long lengths"
+    },
+    {
+      "number": 95,
+      "id": 44030,
+      "key": "A",
+      "answer": "II",
+      "reason": "Only II reports a relevant direct complete count; other true conclusions use price, circular source or name."
+    },
+    {
+      "number": 96,
+      "id": 44032,
+      "key": "A",
+      "answer": "panjang A empat kali C mengikuti dua perbandingan; Nia mengenal Rafi belum mengikuti hanya dari dua hubungan kenal",
+      "reason": "A=2B=4C; acquaintance is not necessarily transitive, different relationship types.",
+      "finite_case": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "calculation_aspect": "multiplicative relation versus nontransitive acquaintance"
+    },
+    {
+      "number": 97,
+      "id": 44034,
+      "key": "B",
+      "answer": "tambahan tiga benar tidak cocok dengan pilihan mana pun; setiap kotak membuat tepat dua catatan benar",
+      "reason": "Each possible location belongs to exactly two of cyclic listed subsets; no three-true world.",
+      "finite_case": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "calculation_aspect": "truth counts at every possible single gift location"
+    },
+    {
+      "number": 98,
+      "id": 44036,
+      "key": "D",
+      "answer": "A–B–C–D, A–C–B–D, C–A–B–D; urutan terakhir menentang kepastian A pertama",
+      "reason": "D after all; A precedes B, C can be placed in any of three slots.",
+      "finite_case": [
+        "ABCD",
+        "ACBD",
+        "CABD"
+      ],
+      "calculation_aspect": "all permitted partial orders"
+    },
+    {
+      "number": 99,
+      "id": 44038,
+      "key": "A",
+      "answer": "Q tidak lebih pendek daripada P, tetapi mungkin sama 11 cm; selisih Q atas P berkisar 0 sampai 4 cm",
+      "reason": "Q≥11≥P, equal11/11 possible, max difference13−9=4, min0.",
+      "finite_case": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "calculation_aspect": "all possible length differences"
+    },
+    {
+      "number": 100,
+      "id": 44040,
+      "key": "C",
+      "answer": "I dan III didukung; II disangkal buku merah M; IV belum didukung maupun terbantah hanya dari jumlah pilihan.",
+      "reason": "Complete L proves I; red M contradicts II;7>5 proves III; survey not readability proof."
+    }
+  ]
+}

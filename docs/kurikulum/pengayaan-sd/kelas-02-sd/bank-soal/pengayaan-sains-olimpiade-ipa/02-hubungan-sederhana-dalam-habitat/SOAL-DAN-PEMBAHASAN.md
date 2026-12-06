@@ -1,1147 +1,1175 @@
-## 1. Mudah
+# Hubungan sederhana dalam habitat — revisi bahasa 4 Desember 2026
+
+Materi melatih mengenali unsur hidup dan tak hidup, kebutuhan habitat, hubungan makan pada diagram, dan batas bukti pada ilustrasi. Tidak meminta perubahan habitat, penanganan hewan atau pengaturan kebutuhan nyata.
+
+## 1. Mudah — ID 58042
 
 Suatu tempat menyediakan makanan, air, perlindungan, dan ruang yang sesuai bagi hewan. Tempat itu merupakan ....
 
-A. daftar usia hewan
-B. habitat hewan tersebut
-C. alat pengukur tinggi
-D. urutan daur hidup
+- **A.** daftar usia hewan
+- **B.** habitat hewan tersebut
+- **C.** alat pengukur tinggi
+- **D.** urutan daur hidup
 
 **Kunci: B.** Habitat adalah tempat dengan keadaan dan sumber kebutuhan yang sesuai bagi makhluk hidup. Menyebut tempat saja belum menjelaskan apakah kebutuhan hewan terpenuhi.
 
-## 2. Mudah
+## 2. Mudah — ID 58044
 
 Pada gambar kebun, panah dari tumbuhan menuju ulat berarti .... 
 
-![Ilustrasi soal](gambar/hubungan-kebun.png)
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
 
 
 
-A. ulat menjadi makanan tumbuhan
-B. tumbuhan berjalan mengejar ulat
-C. tumbuhan berubah menjadi ulat
-D. tumbuhan menjadi makanan ulat
+- **A.** ulat menjadi makanan tumbuhan
+- **B.** tumbuhan berjalan mengejar ulat
+- **C.** tumbuhan berubah menjadi ulat
+- **D.** tumbuhan menjadi makanan ulat
 
 **Kunci: D.** Keterangan gambar menyatakan arah makanan menuju pemakan. Panah itu menunjukkan hubungan makan, bukan arah berjalan atau perubahan jenis.
 
-## 3. Mudah
+## 3. Mudah — ID 58046
 
-Ranting yang rapat dapat membantu burung ....
+Pada gambar hutan, ada burung dan pohon. Buku menjelaskan bahwa pohon dapat menjadi tempat berlindung bagi burung tertentu. Kebutuhan habitat apa yang dimaksud?
 
-A. mengubah telur menjadi daun
-B. menggantikan seluruh kebutuhan air
-C. berlindung dan membuat tempat bersarang yang sesuai
-D. tidak lagi membutuhkan makanan
+- **A.** Air minum
+- **B.** Makanan berupa buah
+- **C.** Perlindungan
+- **D.** Cahaya untuk membuat makanan
 
-**Kunci: C.** Tempat berlindung merupakan bagian habitat. Ranting sesuai dapat menyediakan perlindungan, tetapi tidak menggantikan air dan makanan.
+**Kunci: C.** Tempat berlindung membantu hewan memperoleh lingkungan yang sesuai. Air dan makanan tetap merupakan kebutuhan lain.
 
-## 4. Mudah
+## 4. Mudah — ID 58048
 
 Cahaya membantu tumbuhan hijau di kebun ....
 
-A. menghasilkan batu
-B. membuat makanan
-C. berjalan menuju air
-D. memakan semua serangga
+- **A.** menghasilkan batu
+- **B.** membuat makanan
+- **C.** berjalan menuju air
+- **D.** memakan semua serangga
 
 **Kunci: B.** Tumbuhan hijau memakai cahaya dalam membuat makanan. Hubungan ini ikut mendukung hewan yang memperoleh makanan dari tumbuhan.
 
-## 5. Mudah
+## 5. Mudah — ID 58050
 
 Di kolam ada air dan tumbuhan air. Contoh makhluk hidup yang memakai kolam sebagai habitat ialah ....
 
-A. batu hias
-B. boneka ikan plastik
-C. bayangan awan
-D. ikan yang sesuai dengan keadaan kolam itu
+- **A.** batu hias
+- **B.** boneka ikan plastik
+- **C.** bayangan awan
+- **D.** ikan yang sesuai dengan keadaan kolam itu
 
 **Kunci: D.** Ikan merupakan makhluk hidup yang memerlukan keadaan air sesuai. Boneka, batu, dan bayangan bukan makhluk hidup penghuni kolam.
 
-## 6. Mudah
+## 6. Mudah — ID 58052
 
 Yang termasuk bagian tak hidup dalam kebun ialah ....
 
-A. rumput hidup
-B. ulat
-C. air
-D. burung
+- **A.** rumput hidup
+- **B.** ulat
+- **C.** air
+- **D.** burung
 
 **Kunci: C.** Air bukan makhluk hidup, tetapi dapat menjadi bagian penting habitat. Ulat, rumput hidup, dan burung merupakan makhluk hidup.
 
-## 7. Mudah
+## 7. Mudah — ID 58054
 
 Lebah mengunjungi bunga untuk memperoleh makanan, misalnya ....
 
-A. cat pagar
-B. pasir pot
-C. nektar
-D. pecahan kaca
+- **A.** cat pagar
+- **B.** pasir pot
+- **C.** nektar
+- **D.** pecahan kaca
 
 **Kunci: C.** Banyak lebah memperoleh nektar atau serbuk sari dari bunga. Kunjungan tertentu juga dapat membantu perpindahan serbuk sari.
 
-## 8. Mudah
+## 8. Mudah — ID 58056
 
 Menurut gambar, dua pemakan tumbuhan secara langsung ialah .... 
 
-![Ilustrasi soal](gambar/hubungan-kebun.png)
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
 
 
 
-A. ulat dan katak
-B. katak dan burung
-C. ulat dan belalang
-D. belalang dan burung
+- **A.** ulat dan katak
+- **B.** katak dan burung
+- **C.** ulat dan belalang
+- **D.** belalang dan burung
 
 **Kunci: C.** Dua panah dari tumbuhan menuju ulat dan belalang. Katak pada gambar memakan belalang dan burung memakan hewan yang ditunjukkan.
 
-## 9. Mudah
+## 9. Mudah — ID 58058
 
 Tanaman kebun sudah mendapat cahaya yang sesuai, tetapi masih perlu memperoleh air. Hal ini menunjukkan ....
 
-A. cahaya menghapus kebutuhan air
-B. cahaya dan air memenuhi kebutuhan yang berbeda
-C. tanaman bercahaya cukup dirawat tanpa air
-D. air hanya diperlukan ketika tidak ada cahaya
+- **A.** cahaya menghapus kebutuhan air
+- **B.** cahaya dan air memenuhi kebutuhan yang berbeda
+- **C.** tanaman bercahaya cukup dirawat tanpa air
+- **D.** air hanya diperlukan ketika tidak ada cahaya
 
 **Kunci: B.** Cahaya membantu pembuatan makanan dan air tetap diperlukan untuk kehidupan tanaman. Memenuhi satu kebutuhan tidak menghapus kebutuhan lainnya.
 
-## 10. Mudah
+## 10. Mudah — ID 58060
 
-Kolam kecil terus mengering. Salah satu bagian habitat hewan air yang berkurang ialah ....
+Ilustrasi kolam dan padang rumput ditampilkan berdampingan. Ciri yang berkaitan langsung dengan kehidupan ikan pada ilustrasi ialah ...
 
-A. air tempat hidupnya
-B. arah tulisan pada label
-C. jumlah huruf nama hewan
-D. warna buku pengamat
+- **A.** Kolam merupakan lingkungan perairan.
+- **B.** Rumput selalu menjadi makanan semua ikan.
+- **C.** Padang rumput adalah tempat hidup semua hewan air.
+- **D.** Kedua gambar selalu memiliki penghuni yang sama.
 
-**Kunci: A.** Air menjadi tempat hidup serta bagian kebutuhan hewan air. Mengeringnya kolam dapat mengubah keadaan habitatnya.
+**Kunci: A.** Ikan hidup pada lingkungan air yang sesuai jenisnya. Tidak semua hewan memiliki habitat yang sama.
 
-## 11. Mudah
+## 11. Mudah — ID 58062
 
-Sampah plastik yang menutup saluran air sebaiknya ....
+Dalam cerita kelas, terdapat sampah plastik di lingkungan kebun. Sikap yang membantu menjaga habitat ialah ...
 
-A. ditangani dengan bantuan orang dewasa agar aliran dan lingkungan terjaga
-B. diletakkan di sarang burung
-C. didorong ke kolam lain
-D. dibiarkan karena bukan makhluk hidup
+- **A.** Laporkan kepada guru dan ikuti kegiatan kebersihan yang aman.
+- **B.** Anggap semua sampah merupakan makanan hewan.
+- **C.** Pilih sampah yang warnanya paling bagus untuk dihias di kebun.
+- **D.** Anggap kebersihan tidak berhubungan dengan kehidupan makhluk hidup.
 
-**Kunci: A.** Menjaga aliran dan kebersihan dapat melindungi habitat. Memindahkan sampah ke tempat hidup lain tidak menyelesaikan masalah.
+**Kunci: A.** Sampah dapat mengganggu lingkungan. Mintalah bantuan orang dewasa dalam kegiatan menjaga habitat yang aman.
 
-## 12. Mudah
+## 12. Mudah — ID 58064
 
 Kupu-kupu dan ulat dapat memerlukan makanan yang ....
 
-A. berbeda sesuai tahap hidup dan jenisnya
-B. pasti sama banyak tiap hari
-C. tidak perlu tersedia
-D. selalu berupa makanan kucing
+- **A.** berbeda sesuai tahap hidup dan jenisnya
+- **B.** pasti sama banyak tiap hari
+- **C.** tidak perlu tersedia
+- **D.** selalu berupa makanan kucing
 
 **Kunci: A.** Kebutuhan makanan dapat berbeda menurut tahap dan jenis. Ulat tertentu makan daun, sedangkan kupu-kupu dewasa dapat mengambil nektar.
 
-## 13. Mudah
+## 13. Mudah — ID 58066
 
-Tanah di bawah daun lebar terasa lebih teduh daripada tanah terbuka. Hubungan yang terlihat ialah ....
 
-A. tanah teduh tidak memerlukan air
-B. daun mengubah tanah menjadi air
-C. semua hewan harus tinggal di tempat paling gelap
-D. daun membantu mengurangi cahaya langsung yang mencapai tanah di bawahnya
 
-**Kunci: D.** Daun dapat memberi naungan. Satu hubungan itu tidak menentukan kebutuhan semua hewan atau menghapus kebutuhan air.
+![Ilustrasi unsur habitat dan hubungan makan](gambar/revisi-sains2-habitat-013.png)
 
-## 14. Mudah
+ Perhatikan empat unsur habitat pada gambar. Bagian tak hidup yang memberi energi cahaya bagi tumbuhan hijau ialah ...
 
-Daun mempunyai lubang bekas gigitan. Yang dapat dicatat langsung ialah ....
+- **A.** Burung
+- **B.** Tumbuhan
+- **C.** Batu
+- **D.** Matahari
 
-A. semua ulat di kebun berjumlah lima
-B. daun pasti sudah tidak hidup
-C. pasti seekor burung yang membuat semua lubang
-D. ada bagian daun yang hilang membentuk lubang
+**Kunci: D.** Cahaya matahari membantu tumbuhan hijau membuat makanan. Matahari bukan makhluk hidup.
 
-**Kunci: D.** Lubang merupakan tanda yang dapat diamati. Untuk menentukan pembuatnya atau jumlah hewan, diperlukan bukti tambahan.
+## 14. Mudah — ID 58068
 
-## 15. Mudah
+Satu gambar daun menunjukkan beberapa lubang, tanpa gambar hewan. Apa yang dapat dinyatakan berdasarkan gambar itu?
+
+- **A.** Semua lubang pasti dibuat satu jenis hewan.
+- **B.** Daun itu pasti tidak hidup.
+- **C.** Jumlah hewan di kebun pasti sama dengan jumlah lubang.
+- **D.** Daun yang digambarkan mempunyai beberapa lubang.
+
+**Kunci: D.** Ilustrasi menunjukkan ciri daun saja. Pembuat lubang atau keadaan tumbuhan belum diketahui.
+
+## 15. Mudah — ID 58070
 
 Ikan memerlukan air yang sesuai dan oksigen untuk bernapas. Karena itu air yang tampak bening ....
 
-A. belum otomatis menjamin semua kebutuhan ikan terpenuhi
-B. membuat ikan tidak lagi bernapas
-C. menghilangkan kebutuhan ruang
-D. pasti cocok untuk semua jenis ikan
+- **A.** belum otomatis menjamin semua kebutuhan ikan terpenuhi
+- **B.** membuat ikan tidak lagi bernapas
+- **C.** menghilangkan kebutuhan ruang
+- **D.** pasti cocok untuk semua jenis ikan
 
 **Kunci: A.** Penampilan bening tidak memberi seluruh informasi tentang keadaan air, termasuk oksigen. Kebutuhan habitat tidak dinilai dari satu ciri tampak saja.
 
-## 16. Mudah
+## 16. Mudah — ID 58072
 
-Selain makanan, air, dan perlindungan, hewan perlu ruang yang sesuai untuk ....
+Salah satu ciri habitat yang sesuai dengan hewan ialah tersedianya ...
 
-A. mengubah jenis tubuhnya
-B. membuat udara tidak diperlukan
-C. bergerak dan menjalankan kegiatan hidupnya
-D. mengganti semua makanan
+- **A.** Ukuran huruf nama hewan yang sama.
+- **B.** Benda hias dengan warna favorit manusia.
+- **C.** Ruang yang sesuai bagi kegiatan hidupnya.
+- **D.** Kartu daftar harga hewan.
 
-**Kunci: C.** Ruang merupakan bagian habitat. Besar dan susunannya harus sesuai dengan hewan, bukan sekadar kotak yang dapat menampung tubuhnya.
+**Kunci: C.** Makhluk hidup membutuhkan ruang dan lingkungan yang sesuai dengan kehidupannya. Hal ini tidak ditentukan oleh label atau warna benda hias.
 
-## 17. Mudah
+## 17. Mudah — ID 58074
 
 Burung dan ikan sama-sama memerlukan air, tetapi ....
 
-A. keduanya tidak membutuhkan makanan
-B. burung harus selalu hidup terendam
-C. ikan boleh hidup selamanya di kertas kering
-D. tempat dan cara memakai air dapat berbeda
+- **A.** keduanya tidak membutuhkan makanan
+- **B.** burung harus selalu hidup terendam
+- **C.** ikan boleh hidup selamanya di kertas kering
+- **D.** tempat dan cara memakai air dapat berbeda
 
 **Kunci: D.** Kebutuhan bersama tidak berarti cara hidup sama. Habitat burung dan ikan perlu disesuaikan dengan jenis serta kebutuhannya.
 
-## 18. Mudah
+## 18. Mudah — ID 58076
 
 Pada gambar, arah panah antara belalang dan katak ialah .... 
 
-![Ilustrasi soal](gambar/hubungan-kebun.png)
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
 
 
 
-A. keduanya menuju tumbuhan
-B. belalang menuju katak
-C. katak menuju belalang
-D. burung menuju belalang
+- **A.** keduanya menuju tumbuhan
+- **B.** belalang menuju katak
+- **C.** katak menuju belalang
+- **D.** burung menuju belalang
 
 **Kunci: B.** Belalang merupakan makanan katak pada model. Arah panah makanan menuju pemakan, sehingga dari belalang ke katak.
 
-## 19. Mudah
+## 19. Mudah — ID 58078
 
 Kunjungan hewan penyerbuk dapat membantu tumbuhan tertentu dengan ....
 
-A. mengganti semua akar dengan sayap
-B. memindahkan serbuk sari pada bunga
-C. mengubah setiap bunga menjadi hewan
-D. menghapus kebutuhan cahaya
+- **A.** mengganti semua akar dengan sayap
+- **B.** memindahkan serbuk sari pada bunga
+- **C.** mengubah setiap bunga menjadi hewan
+- **D.** menghapus kebutuhan cahaya
 
 **Kunci: B.** Perpindahan serbuk sari merupakan bagian proses yang dapat membantu pembentukan biji atau buah pada tumbuhan tertentu. Tidak setiap kunjungan pasti berhasil menghasilkan buah.
 
-## 20. Mudah
+## 20. Mudah — ID 58080
 
-Batu dan serasah dapat menjadi tempat berlindung hewan kecil. Saat mengamati, sebaiknya ....
+Guru ingin murid mengenali hewan kecil yang hidup di antara daun gugur. Apa pilihan belajar yang aman dan menghormati hewan?
 
-A. menutup tempat itu dengan lem
-B. menangkap semua hewan di bawahnya
-C. membuang semua serasah karena tampak tidak hidup
-D. menghindari merusak atau mengacak tempatnya
+- **A.** Anggap semua sisa daun tidak mempunyai peran dalam habitat.
+- **B.** Tentukan jenis hewan dari warna kertas saja.
+- **C.** Gunakan cerita rekaan sebagai satu-satunya bukti.
+- **D.** Gunakan ilustrasi dan penjelasan guru tanpa mengganggu tempat hidup hewan.
 
-**Kunci: D.** Bagian tak hidup atau sisa tumbuhan tetap dapat berperan dalam habitat. Pengamatan sebaiknya tidak merusak tempat perlindungan.
+**Kunci: D.** Daun gugur dapat menjadi bagian habitat. Ilustrasi membantu belajar tanpa perlu mengusik hewan atau lingkungannya.
 
-## 21. Mudah
+## 21. Mudah — ID 58082
 
 Daun gugur perlahan terurai dengan bantuan makhluk hidup seperti jamur. Proses itu berkaitan dengan ....
 
-A. pengembalian bahan penyusun daun ke lingkungan
-B. perubahan daun menjadi plastik
-C. pembuatan cahaya oleh tanah
-D. hilangnya seluruh kebutuhan tanaman
+- **A.** pengembalian bahan penyusun daun ke lingkungan
+- **B.** perubahan daun menjadi plastik
+- **C.** pembuatan cahaya oleh tanah
+- **D.** hilangnya seluruh kebutuhan tanaman
 
 **Kunci: A.** Penguraian mengembalikan bahan ke lingkungan yang dapat dimanfaatkan dalam siklus kehidupan. Sisa daun tidak otomatis tidak berguna bagi habitat.
 
-## 22. Mudah
+## 22. Mudah — ID 58084
 
-Wadah berisi banyak air, tetapi jalan menuju wadah tertutup rapat bagi hewan yang memerlukannya. Kebutuhan air hewan itu ....
+Buku menyebut makanan, air, dan tempat berlindung sebagai kebutuhan habitat hewan. Mengapa satu gambar makanan belum cukup untuk menjelaskan semua kebutuhan?
 
-A. tidak lagi diperlukan
-B. belum tentu terpenuhi karena air tidak terjangkau
-C. pasti terpenuhi karena jumlah air besar
-D. berubah menjadi kebutuhan warna
+- **A.** Makanan otomatis menggantikan air dan perlindungan.
+- **B.** Karena makanan hanya satu dari beberapa kebutuhan hidup.
+- **C.** Setiap habitat hanya mempunyai satu ciri.
+- **D.** Kebutuhan hewan sepenuhnya ditentukan warna makanan.
 
-**Kunci: B.** Sumber kebutuhan perlu dapat dijangkau dengan cara sesuai. Tersedia di dekat habitat belum selalu berarti dapat digunakan.
+**Kunci: B.** Makanan membantu kehidupan, tetapi air serta perlindungan juga penting. Satu kebutuhan tidak menggantikan kebutuhan yang lain.
 
-## 23. Mudah
+## 23. Mudah — ID 58086
 
 Burung pada pengamatan memakan buah di semak. Hubungan yang dicatat ialah ....
 
-A. burung tidak memerlukan air
-B. semak menjadi anak burung
-C. semak menyediakan salah satu sumber makanannya
-D. buah memakan burung
+- **A.** burung tidak memerlukan air
+- **B.** semak menjadi anak burung
+- **C.** semak menyediakan salah satu sumber makanannya
+- **D.** buah memakan burung
 
 **Kunci: C.** Buah merupakan bagian tumbuhan yang dapat dimakan burung tertentu. Catatan ini tidak menyatakan buah sebagai satu-satunya kebutuhan.
 
-## 24. Mudah
+## 24. Mudah — ID 58088
 
-Anak menemukan sarang berisi telur burung liar. Cara mengamati yang sesuai ialah ....
+Pada buku, Rani menemukan gambar sarang burung dan telur. Cara memahami fungsi sarang yang paling tepat untuk kegiatan kelas ialah ...
 
-A. melihat dari jarak wajar tanpa memegang telur
-B. membuka sarang agar mudah difoto
-C. memindahkan telur ke tas
-D. membawa induknya ke kelas
+- **A.** Baca ilustrasi dan penjelasan sumber yang disiapkan guru.
+- **B.** Gunakan cerita khayal sebagai bukti semua sarang sama.
+- **C.** Tentukan fungsi sarang hanya dari warna telur.
+- **D.** Abaikan kebutuhan burung karena gambar menunjukkan telur saja.
 
-**Kunci: A.** Mengamati tidak perlu mengganggu sarang atau memindahkan telur. Jarak wajar membantu mengurangi gangguan pada penghuni habitat.
+**Kunci: A.** Sarang merupakan bagian kehidupan burung tertentu. Belajar dapat menggunakan bahan tepercaya tanpa mengganggu sarang nyata.
 
-## 25. Mudah
+## 25. Mudah — ID 58090
 
 Sumber makanan katak yang ditunjukkan langsung pada gambar ialah .... 
 
-![Ilustrasi soal](gambar/hubungan-kebun.png)
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
 
 
 
-A. burung
-B. belalang
-C. tumbuhan
-D. ulat
+- **A.** burung
+- **B.** belalang
+- **C.** tumbuhan
+- **D.** ulat
 
 **Kunci: B.** Panah yang masuk ke katak berasal dari belalang. Hubungan yang tidak digambar tidak ditambahkan sebagai data model.
 
-## 26. Mudah
+## 26. Mudah — ID 58092
 
-Di petak kebun terlihat 2 burung dan 3 belalang. Banyak hewan yang sedang terlihat ialah ....
 
-A. 2
-B. 6
-C. 3
-D. 5
 
-**Kunci: D.** Dua burung ditambah tiga belalang menghasilkan lima hewan terlihat. Angka ini tidak menyatakan seluruh hewan yang mungkin tersembunyi di kebun.
+![Ilustrasi unsur habitat dan hubungan makan](gambar/revisi-sains2-habitat-026.png)
 
-## 27. Mudah
+ Perhatikan ilustrasi kartu hewan. Berapa gambar hewan seluruhnya?
 
-Pengamat tidak melihat katak selama satu menit. Catatan yang jujur ialah ....
+- **A.** 2
+- **B.** 3
+- **C.** 6
+- **D.** 5
 
-A. katak tidak lagi membutuhkan makanan
-B. semua katak pasti telah mati
-C. tidak ada katak di seluruh kebun sepanjang hari
-D. katak tidak terlihat selama satu menit itu
+**Kunci: D.** Dua gambar ditambah tiga gambar menjadi lima. Yang dihitung adalah ilustrasi pada halaman, bukan jumlah hewan di lingkungan nyata.
 
-**Kunci: D.** Tidak terlihat pada pengamatan singkat tidak membuktikan tidak ada. Catatan dibatasi pada waktu dan jangkauan penglihatan.
+## 27. Mudah — ID 58094
 
-## 28. Mudah
+Katalog habitat P menampilkan gambar burung dan belalang, tetapi tidak menyertakan katak. Apa yang tepat?
+
+- **A.** Katak pasti tidak pernah hidup di kebun mana pun.
+- **B.** Semua hewan yang tidak dicantumkan pasti mati.
+- **C.** Katak pasti berubah menjadi belalang.
+- **D.** Katalog P tidak mencantumkan katak; tidak membuktikan katak tidak hidup di habitat tersebut.
+
+**Kunci: D.** Satu katalog hanya memuat beberapa contoh. Ketiadaan gambar tidak menentukan keberadaan semua hewan nyata.
+
+## 28. Mudah — ID 58096
 
 Pohon dapat menyediakan makanan dan tempat berlindung. Ini menunjukkan satu bagian habitat ....
 
-A. dapat memenuhi lebih dari satu kebutuhan
-B. menggantikan seluruh bagian habitat lainnya
-C. selalu tidak berguna bagi burung
-D. hanya boleh mempunyai satu peran
+- **A.** dapat memenuhi lebih dari satu kebutuhan
+- **B.** menggantikan seluruh bagian habitat lainnya
+- **C.** selalu tidak berguna bagi burung
+- **D.** hanya boleh mempunyai satu peran
 
 **Kunci: A.** Satu tumbuhan dapat memberi buah, naungan, atau tempat berlindung. Banyak peran tidak berarti seluruh kebutuhan hewan otomatis terpenuhi.
 
-## 29. Mudah
+## 29. Mudah — ID 58098
 
 Pada gambar, makanan burung contoh berasal langsung dari .... 
 
-![Ilustrasi soal](gambar/hubungan-kebun.png)
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
 
 
 
-A. belalang dan ulat
-B. tumbuhan dan katak
-C. tumbuhan dan belalang
-D. ulat dan katak
+- **A.** belalang dan ulat
+- **B.** tumbuhan dan katak
+- **C.** tumbuhan dan belalang
+- **D.** ulat dan katak
 
 **Kunci: D.** Dua panah masuk ke burung berasal dari ulat serta katak. Ini daftar hubungan yang digambarkan, bukan daftar lengkap makanan semua burung nyata.
 
-## 30. Mudah
+## 30. Mudah — ID 58100
 
-Setiap kali seekor kupu-kupu mendarat di bunga dicatat sebagai satu kunjungan. Tiga kunjungan ....
+Buku memuat tiga ilustrasi kupu-kupu. Apakah jumlah tiga gambar membuktikan ada tiga jenis kupu-kupu berbeda?
 
-A. dapat berasal dari kupu-kupu yang sama atau berbeda
-B. pasti membuktikan tiga kupu-kupu berbeda
-C. berarti tidak ada bunga yang dikunjungi
-D. pasti berasal dari tiga jenis kupu-kupu
+- **A.** Tidak; beberapa gambar bisa menggambarkan jenis yang sama.
+- **B.** Ya; setiap gambar selalu mempunyai jenis berbeda.
+- **C.** Ya; warna kertas menentukan jenis hewan.
+- **D.** Tidak; semua gambar pasti menggambarkan satu individu saja.
 
-**Kunci: A.** Kunjungan menghitung kejadian mendarat, bukan identitas hewan. Tanpa tanda individu, satu hewan dapat berkunjung beberapa kali.
+**Kunci: A.** Jumlah ilustrasi tidak dengan sendirinya menentukan jumlah jenis. Perlu membaca keterangan jenis pada bahan tepercaya.
 
-## 31. Sedang
+## 31. Sedang — ID 58102
 
 Pada gambar, tumbuhan menjadi makanan belalang dan belalang menjadi makanan katak. Hubungan tumbuhan dengan katak ialah .... 
 
-![Ilustrasi soal](gambar/hubungan-kebun.png)
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
 
 
 
-A. tidak ada hubungan karena tidak ada panah langsung
-B. terhubung tidak langsung melalui belalang
-C. katak berubah menjadi tumbuhan
-D. tumbuhan langsung memakan katak
+- **A.** tidak ada hubungan karena tidak ada panah langsung
+- **B.** terhubung tidak langsung melalui belalang
+- **C.** katak berubah menjadi tumbuhan
+- **D.** tumbuhan langsung memakan katak
 
 **Kunci: B.** Tidak adanya panah langsung tidak berarti tidak terhubung. Jalur tumbuhan–belalang–katak menghubungkan makanan melalui satu hewan perantara.
 
-## 32. Sedang
+## 32. Sedang — ID 58104
 
-Model kebun menyatakan ulat memakan daun dan burung memakan ulat. Jika daun yang sesuai berkurang, dua kebutuhan yang mungkin ikut terganggu ialah ....
+Buku mencatat ulat memakan daun dan burung contoh memakan ulat. Pernyataan yang tepat ialah ...
 
-A. makanan ulat, lalu sumber makanan burung
-B. burung langsung tidak membutuhkan ulat
-C. air berubah menjadi makanan burung
-D. tempat berlindung batu menjadi jenis hewan
+- **A.** Tumbuhan, ulat, dan burung saling berkaitan melalui hubungan makan.
+- **B.** Daun memakan burung.
+- **C.** Burung berubah menjadi ulat.
+- **D.** Ulat tidak berhubungan dengan tumbuhan.
 
-**Kunci: A.** Daun berkurang dapat menyulitkan ulat memperoleh makanan. Jika keadaan itu memengaruhi ulat, burung yang memakannya juga dapat terdampak. Besar pengaruh nyata tetap bergantung keadaan lain.
+**Kunci: A.** Tumbuhan menjadi makanan bagi ulat, dan ulat dapat menjadi makanan burung. Hubungan ini menunjukkan contoh rantai makanan.
 
-## 33. Sedang
+## 33. Sedang — ID 58106
 
-Tempat P mempunyai makanan dan air, tetapi tidak ada perlindungan yang sesuai. Tempat Q mempunyai perlindungan dan air, tetapi tidak ada makanan yang sesuai. Perbaikan yang cocok ialah ....
+Poster P menjelaskan makanan dan air, tetapi belum menjelaskan perlindungan. Poster Q menjelaskan perlindungan dan air, tetapi belum menjelaskan makanan. Bagian informasi yang perlu ditambahkan pada P dan Q ialah ...
 
-A. menambah makanan pada P saja agar kedua tempat lengkap
-B. mengurangi air pada kedua tempat
-C. menambah perlindungan pada P dan sumber makanan pada Q
-D. menukar nama P dan Q tanpa mengubah isi
+- **A.** Makanan pada P, air pada Q.
+- **B.** Air pada kedua poster.
+- **C.** Perlindungan pada P, makanan pada Q.
+- **D.** Judul baru tanpa tambahan isi.
 
-**Kunci: C.** Bagian yang kurang pada kedua tempat berbeda. Ketersediaan banyak makanan pada P tidak menggantikan perlindungan; perlindungan Q tidak menggantikan makanan.
+**Kunci: C.** Kedua poster belum mencakup seluruh konsep. P kurang perlindungan, Q kurang makanan. Yang ditambahkan adalah penjelasan dalam poster.
 
-## 34. Sedang
+## 34. Sedang — ID 58108
 
-Lima kunjungan kupu-kupu dicatat. Dua pertama dipastikan berasal dari individu K yang sama; tiga sisanya belum dikenali. Jumlah individu berbeda yang PASTI teramati sedikitnya ialah ....
+Album kupu-kupu memuat lima gambar. Dua gambar pertama memiliki keterangan “jenis K”; tiga lainnya belum diberi nama jenis. Berapa jenis berbeda paling sedikit yang dapat dipastikan tercantum?
 
-A. 3
-B. 5
-C. 1
-D. 2
+- **A.** 2 jenis
+- **B.** 3 jenis
+- **C.** 1 jenis
+- **D.** 5 jenis
 
-**Kunci: C.** K sudah dipastikan terlihat sehingga sedikitnya satu individu. Tiga kunjungan lain mungkin juga K; tidak boleh otomatis dihitung sebagai tiga hewan baru.
+**Kunci: C.** Dua gambar pertama jelas menunjukkan jenis K. Tiga gambar lainnya mungkin juga K atau berbeda; setidaknya satu jenis sudah diketahui.
 
-## 35. Sedang
+## 35. Sedang — ID 58110
 
-Petak A dihitung selama 10 menit dan terlihat 6 burung. Petak B hanya 1 menit dan terlihat 2. Agar membandingkan jumlah terlihat lebih adil, pengamat perlu ....
+Buku P mencatat enam gambar burung pada dua halaman. Buku Q mencatat dua gambar burung hanya pada satu halaman. Mengapa belum cukup menyatakan P memiliki lebih banyak jenis burung?
 
-A. menambah angka B tanpa mengamati
-B. menyamakan lama dan cara pengamatan
-C. menghapus angka B karena lebih kecil
-D. langsung menyatakan A pasti lebih kaya hewan
+- **A.** Dua halaman selalu memiliki jenis yang sama.
+- **B.** Jumlah gambar dan jumlah jenis berbeda; keterangan jenis tiap gambar belum diketahui.
+- **C.** Gambar yang lebih banyak selalu membuktikan lebih banyak jenis.
+- **D.** Buku Q tidak mungkin memuat burung.
 
-**Kunci: B.** Waktu pencarian berbeda dapat memengaruhi jumlah terlihat. Menyamakan durasi dan cara membantu membuat perbandingan, meski tidak otomatis mengetahui seluruh penghuni tersembunyi.
+**Kunci: B.** Kemunculan gambar dapat berulang. Untuk mengetahui jumlah jenis, baca identitas jenis, bukan jumlah halaman atau gambar saja.
 
-## 36. Sedang
+## 36. Sedang — ID 58112
 
-Tiga tempat berlindung dipakai 3 katak. Satu tempat rusak dan tidak dapat dipakai. Pada model ini satu tempat cukup untuk satu katak. Kekurangan tempat ialah ....
+Guru menyiapkan tiga kartu simbol: makanan, air, perlindungan. Pada salinan poster baru, kartu perlindungan belum tercantum. Berapa kategori kebutuhan yang sudah tercantum?
 
-A. 3
-B. 0
-C. 1
-D. 2
+- **A.** 1
+- **B.** 3
+- **C.** 2
+- **D.** 4
 
-**Kunci: C.** Tiga tempat dikurangi satu rusak menyisakan dua, sedangkan kebutuhan tiga. Kekurangannya satu, dengan kapasitas khusus model yang dinyatakan.
+**Kunci: C.** Makanan dan air sudah ada. Perlindungan belum dicantumkan, jadi dua kategori pada salinan.
 
-## 37. Sedang
+## 37. Sedang — ID 58114
 
-Di kebun contoh, seekor burung makan ulat dan buah. Saat ulat berkurang tetapi buah masih tersedia, kemungkinan yang belum bertentangan dengan data ialah ....
+Sebuah buku menyebut burung contoh memakan ulat dan buah. Apakah kalimat itu berarti semua burung memakan kedua makanan tersebut?
 
-A. burung dapat memakai sumber buah yang sesuai, tetapi jumlah makan nyatanya perlu diamati
-B. burung pasti tidak memerlukan air lagi
-C. buah pasti berubah menjadi ulat
-D. burung pasti tidak mempunyai makanan apa pun
+- **A.** Tidak; keterangan hanya berlaku untuk burung yang dibahas.
+- **B.** Ya; semua jenis burung pasti makan sama.
+- **C.** Ya; seluruh hewan memakan buah dan ulat.
+- **D.** Tidak; burung tidak pernah memerlukan makanan.
 
-**Kunci: A.** Data menyebut dua sumber makanan. Hilangnya satu sumber tidak sama dengan hilangnya keduanya, tetapi tersedianya alternatif belum memberi jumlah yang benar-benar dimakan.
+**Kunci: A.** Jenis hewan dapat memiliki kebiasaan makan berbeda. Hindari memperluas satu contoh menjadi pernyataan semua jenis.
 
-## 38. Sedang
-
-Tumbuhan pada diagram dihapus dari model tanpa menambahkan makanan lain. Dua hewan yang kehilangan sumber makanan LANGSUNG yang digambar ialah .... 
-
-![Ilustrasi soal](gambar/hubungan-kebun.png)
+## 38. Sedang — ID 58116
 
 
 
-A. belalang dan katak
-B. ulat dan belalang
-C. katak dan burung
-D. ulat dan burung
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
 
-**Kunci: B.** Keduanya menerima panah langsung dari tumbuhan. Katak dan burung dapat terkena dampak lanjutan, tetapi bukan pemakan langsung tumbuhan pada gambar.
+ Mengapa pernyataan “tumbuhan langsung menjadi makanan burung pada diagram” belum didukung oleh gambar?
 
-## 39. Sedang
+- **A.** Burung dan tumbuhan merupakan satu makhluk hidup.
+- **B.** Tidak ada panah langsung tumbuhan menuju burung pada model.
+- **C.** Semua panah menuju tumbuhan.
+- **D.** Tumbuhan adalah hewan pemakan burung.
 
-Catatan sebelum hujan: 2 katak terlihat. Sesudah hujan: 5 terlihat. Kesimpulan yang paling sesuai ialah ....
+**Kunci: B.** Gambar menunjukkan hubungan tumbuhan dengan ulat dan belalang. Burung berkaitan melalui hubungan makanan yang digambar, bukan melalui panah langsung dari tumbuhan.
 
-A. jumlah katak terlihat tidak berubah
-B. pasti semua katak kebun hanya 5
-C. pasti ada 3 katak baru lahir saat hujan
-D. jumlah katak yang terlihat meningkat 3; belum membuktikan ada 3 kelahiran
+## 39. Sedang — ID 58118
 
-**Kunci: D.** Kenaikan hitungan terlihat ialah 5−2=3. Perubahan keterlihatan atau perpindahan juga mungkin, sehingga kelahiran tidak dapat ditetapkan dari hitungan itu saja.
+Buku edisi pertama memuat dua gambar katak; edisi kedua memuat lima. Apa yang diketahui dari kedua data itu?
 
-## 40. Sedang
+- **A.** Tiga katak baru pasti lahir di kolam.
+- **B.** Edisi kedua membuktikan hanya lima katak hidup di alam.
+- **C.** Jumlah jenis katak pasti bertambah tiga.
+- **D.** Edisi kedua memiliki tiga gambar katak lebih banyak.
 
-Kebun mempunyai bunga tetapi tidak ada sumber air yang dapat dipakai hewan yang diamati. Menambah bunga saja ....
+**Kunci: D.** Selisih jumlah gambar adalah 5−2=3. Jumlah gambar dalam buku bukan data jumlah hewan hidup atau kelahiran.
 
-A. mengubah kebutuhan air menjadi cahaya
-B. menjamin semua hewan berkembang biak
-C. belum memperbaiki kekurangan air
-D. pasti memenuhi semua kebutuhan
+## 40. Sedang — ID 58120
 
-**Kunci: C.** Makanan dan air merupakan kebutuhan berbeda. Perbaikan perlu menyasar bagian yang kurang, bukan menganggap lebih banyak bunga mengatasi semua kekurangan.
+Pada poster habitat, bunga dijelaskan sebagai sumber makanan bagi beberapa serangga. Bagian mengenai kebutuhan air belum tercantum. Mengapa gambar bunga saja belum cukup?
 
-## 41. Sedang
+- **A.** Setiap bunga otomatis menggantikan kebutuhan air semua hewan.
+- **B.** Air hanya berfungsi sebagai warna gambar.
+- **C.** Makanan dan air merupakan kebutuhan yang berbeda.
+- **D.** Semua serangga pasti hidup di bunga.
 
-Dua daun diberi tanda. Pada daun P, ulat terlihat menggigit dan lubang bertambah; pada Q ada lubang tetapi tidak terlihat pembuatnya. Bukti yang menghubungkan ulat dengan lubang lebih langsung berasal dari ....
+**Kunci: C.** Poster perlu membedakan kebutuhan. Gambar satu sumber makanan tidak menerangkan seluruh kebutuhan.
 
-A. Q
-B. P
-C. tidak satu pun karena daun dapat berlubang
-D. keduanya sama karena sama-sama berlubang
+## 41. Sedang — ID 58122
 
-**Kunci: B.** P memuat pengamatan tindakan menggigit serta perubahan daun. Pada Q, lubang terlihat tetapi identitas pembuatnya belum tercatat.
+Buku P menggambarkan ulat yang sedang makan daun dan memberi keterangan tentang hubungan makan. Buku Q hanya menunjukkan gambar daun berlubang. Bahan mana lebih langsung menjelaskan bahwa ulat dapat memakan daun pada contoh?
 
-## 42. Sedang
+- **A.** Q
+- **B.** P
+- **C.** Keduanya sama karena memuat daun.
+- **D.** Tidak satu pun karena daun tidak pernah menjadi makanan.
 
-Dalam model, 4 burung masing-masing memerlukan 2 jatah makanan. Persediaan 6 jatah dan tidak boleh dibagi kurang dari kebutuhan tiap burung. Banyak burung yang dapat dipenuhi kebutuhannya ialah ....
+**Kunci: B.** P menyertakan keterangan hubungan makan. Gambar lubang Q saja tidak mengidentifikasi pembuatnya.
 
-A. 3
-B. 4
-C. 2
-D. 6
+## 42. Sedang — ID 58124
 
-**Kunci: A.** Enam jatah dapat dibagi menjadi tiga kelompok berisi dua. Empat burung memerlukan delapan. Takaran ini khusus model, bukan kebutuhan semua burung nyata.
+Poster habitat mempunyai empat kotak untuk ilustrasi hewan; setiap ilustrasi mendapat dua label penjelas kebutuhan. Jika tersedia enam label, berapa ilustrasi yang dapat diberi dua label lengkap?
 
-## 43. Sedang
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 6
+
+**Kunci: A.** Enam label dibagi menjadi kelompok dua, menghasilkan tiga ilustrasi lengkap. Ini penataan label pada poster, bukan pemberian makanan hewan.
+
+## 43. Sedang — ID 58126
 
 Katak pada gambar dimakan burung sekaligus memakan belalang. Ini berarti .... 
 
-![Ilustrasi soal](gambar/hubungan-kebun.png)
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
 
 
 
-A. katak berubah menjadi burung saat dimakan
-B. satu hewan dapat menjadi pemakan dan makanan hewan lain
-C. katak tidak mempunyai hubungan makan
-D. semua panah harus berbalik arah
+- **A.** katak berubah menjadi burung saat dimakan
+- **B.** satu hewan dapat menjadi pemakan dan makanan hewan lain
+- **C.** katak tidak mempunyai hubungan makan
+- **D.** semua panah harus berbalik arah
 
 **Kunci: B.** Peran dalam hubungan makan bergantung pada pasangan yang dilihat. Katak pemakan belalang dan dapat menjadi makanan burung contoh pada model.
 
-## 44. Sedang
+## 44. Sedang — ID 58128
 
-Tempat X dekat makanan tetapi jalur ke air tertutup. Tempat Y dekat air dan makanan yang dapat dijangkau, serta mempunyai perlindungan sesuai. Berdasarkan informasi yang diberikan, Y lebih lengkap karena ....
+Diagram X memuat simbol makanan dan air. Diagram Y memuat simbol makanan, air, dan perlindungan. Untuk menjelaskan tiga kebutuhan habitat, mana lebih lengkap?
 
-A. kebutuhan tersedia sekaligus dapat digunakan
-B. jaraknya ke air pasti paling jauh
-C. semua hewan harus memilih tempat bernama Y
-D. tempat yang dekat makanan tidak pernah berguna
+- **A.** Y
+- **B.** X
+- **C.** Keduanya sama lengkap.
+- **D.** Tidak satu pun karena simbol bukan makhluk hidup.
 
-**Kunci: A.** Kedekatan dengan satu kebutuhan saja belum cukup. Y menyediakan beberapa kebutuhan yang terjangkau serta perlindungan, sesuai informasi yang dinilai.
+**Kunci: A.** Y memuat ketiga konsep. X hanya dua, belum menjelaskan perlindungan.
 
-## 45. Sedang
+## 45. Sedang — ID 58130
 
-Seekor lebah terlihat di bunga pada pagi hari dan tidak terlihat pada siang hari. Pernyataan yang belum didukung ialah ....
+Katalog hewan menampilkan gambar lebah pada halaman bunga, tetapi tidak mencantumkan lebah pada halaman kolam. Apa kesimpulan yang tidak didukung?
 
-A. lebah terlihat pagi hari
-B. lebah itu pasti mati sebelum siang
-C. dua pengamatan dilakukan pada waktu berbeda
-D. pada pengamatan siang lebah tidak terlihat
+- **A.** Lebah digambar pada halaman bunga.
+- **B.** Lebah pasti tidak hidup lagi jika tidak ada pada halaman kolam.
+- **C.** Katalog mempunyai dua halaman berbeda.
+- **D.** Halaman kolam tidak memuat gambar lebah.
 
-**Kunci: B.** Ketidakhadiran dalam penglihatan bisa memiliki banyak sebab. Dua catatan itu tidak membuktikan kematian individu.
+**Kunci: B.** Ketiadaan gambar pada satu halaman tidak membuktikan keadaan hidup atau mati hewan. Katalog hanya contoh ilustrasi.
 
-## 46. Sedang
+## 46. Sedang — ID 58132
 
-Tiga pot berbunga dan dua pot belum berbunga diamati. Jika pertanyaan menyasar jumlah pot yang menyediakan bunga SAAT INI, jawabannya ....
+Album tumbuhan memuat tiga gambar tumbuhan berbunga dan dua gambar tumbuhan belum berbunga. Berapa gambar menunjukkan tumbuhan berbunga?
 
-A. 3
-B. 5
-C. 2
-D. 6
+- **A.** 3
+- **B.** 2
+- **C.** 5
+- **D.** 6
 
-**Kunci: A.** Yang sudah berbunga ada tiga. Dua pot lain tetap tumbuhan, tetapi belum menyediakan bunga pada waktu pengamatan.
+**Kunci: A.** Tiga gambar dinyatakan berbunga. Dua lainnya merupakan tumbuhan yang belum digambar berbunga.
 
-## 47. Sedang
+## 47. Sedang — ID 58134
 
-Seekor burung terlihat membawa bahan sarang dari dua tempat berbeda. Habitatnya ....
+Satu diagram habitat memuat tumbuhan, hewan, air, cahaya, dan tanah. Mengapa gambar hewan saja belum cukup untuk menjelaskan habitat?
 
-A. dapat mencakup lebih dari satu tempat yang saling terjangkau
-B. harus tepat sebesar sarangnya saja
-C. berubah jenis karena berpindah tempat
-D. tidak mungkin mempunyai sumber makanan
+- **A.** Habitat mencakup makhluk hidup serta keadaan dan unsur lingkungan yang berkaitan.
+- **B.** Habitat hanya nama hewan yang digambar.
+- **C.** Semua unsur tidak hidup selalu tidak berguna.
+- **D.** Tumbuhan bukan bagian lingkungan.
 
-**Kunci: A.** Ruang yang digunakan hewan dapat mencakup lokasi mencari makan, minum, bahan sarang, dan perlindungan. Sarang bukan selalu seluruh wilayah hidupnya.
+**Kunci: A.** Habitat merupakan lingkungan kehidupan makhluk hidup, bukan hanya daftar hewannya.
 
-## 48. Sedang
+## 48. Sedang — ID 58136
 
-Pagar kebun diperbaiki tanpa menutup celah aman yang biasa dilewati hewan kecil. Tujuan menjaga celah itu ialah ....
+Guru membawa ilustrasi kebun yang kaya tumbuhan dan hewan. Apa pesan yang sesuai untuk melestarikannya?
 
-A. menghilangkan kebutuhan tempat berlindung
-B. membuat setiap celah menjadi tempat makan
-C. memaksa semua hewan tinggal pada satu daun
-D. mempertahankan akses yang sesuai antarbagiannya
+- **A.** Semua tumbuhan harus mempunyai bentuk sama.
+- **B.** Kebun hanya berguna sebagai latar foto.
+- **C.** Hewan yang tidak terlihat tidak penting.
+- **D.** Jaga lingkungan dan jangan mengganggu makhluk hidup di dalamnya.
 
-**Kunci: D.** Susunan ruang serta akses berpengaruh pada penggunaan habitat. Perbaikan tidak sebaiknya menghalangi jalur yang diperlukan tanpa menilai dampaknya.
+**Kunci: D.** Menjaga lingkungan membantu melindungi kehidupan. Kegiatan merawat habitat dilakukan dengan pendampingan yang aman.
 
-## 49. Sedang
+## 49. Sedang — ID 58138
 
-Kunjungan penyerbuk pada kebun dicatat sebelum dan sesudah bunga berkurang: 8 lalu 3 dalam durasi sama. Catatan perubahan yang benar ialah ....
+Album P memuat delapan gambar serangga, album Q tiga. Catatan mana tepat?
 
-A. bertambah 5 kunjungan
-B. pasti 5 hewan mati
-C. tidak berubah karena masih ada bunga
-D. berkurang 5 kunjungan; penyebab pastinya belum ditetapkan hanya dari dua hitungan
+- **A.** Album P memuat lima jenis lebih banyak secara pasti.
+- **B.** Lima hewan pasti mati karena gambar Q lebih sedikit.
+- **C.** Kedua album selalu memiliki jumlah gambar sama.
+- **D.** Album P memuat lima gambar lebih banyak; belum menunjukkan jumlah jenis serangga berbeda.
 
-**Kunci: D.** Delapan dikurangi tiga ialah lima kunjungan. Kunjungan bukan jumlah individu, dan hubungan waktu belum memastikan satu-satunya penyebab perubahan.
+**Kunci: D.** Selisih gambar 8−3=5. Jumlah jenis memerlukan informasi label yang sesuai, bukan hitungan gambar saja.
 
-## 50. Sedang
+## 50. Sedang — ID 58140
 
 Dalam diagram makanan, rantai yang seluruh panahnya searah ialah .... 
 
-![Ilustrasi soal](gambar/hubungan-kebun.png)
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
 
 
 
-A. burung–ulat–tumbuhan
-B. tumbuhan–katak–belalang–burung
-C. belalang–tumbuhan–ulat
-D. tumbuhan–belalang–katak–burung
+- **A.** burung–ulat–tumbuhan
+- **B.** tumbuhan–katak–belalang–burung
+- **C.** belalang–tumbuhan–ulat
+- **D.** tumbuhan–belalang–katak–burung
 
 **Kunci: D.** Jalur yang benar mengikuti panah dari makanan ke pemakan: tumbuhan ke belalang, belalang ke katak, katak ke burung. Jalur lain menambahkan hubungan atau membalik arah.
 
-## 51. Sedang
+## 51. Sedang — ID 58142
 
-Sebuah petak memiliki makanan sesuai tetapi selalu terganggu saat hewan mendekat. Agar menilai kegunaannya, perlu diamati ....
+Buku menjelaskan beberapa hewan memerlukan sumber makanan sesuai jenisnya. Satu gambar hewan berdampingan dengan buah tanpa keterangan. Apa yang masih belum diketahui?
 
-A. hanya warna pagar petak
-B. apakah hewan dapat memakai makanan itu tanpa gangguan yang menghalangi
-C. hanya jumlah makanan di foto
-D. berapa huruf nama hewan
+- **A.** Bahwa gambar memperlihatkan hewan dan buah.
+- **B.** Apakah buah itu merupakan makanan hewan yang digambarkan.
+- **C.** Bahwa buah merupakan bagian tumbuhan.
+- **D.** Bahwa kedua objek berada dalam satu ilustrasi.
 
-**Kunci: B.** Sumber makanan yang tersedia belum tentu dapat dipakai. Gangguan dan akses ikut menentukan apakah bagian habitat berfungsi bagi hewan yang diamati.
+**Kunci: B.** Keberadaan bersama dalam satu gambar tidak membuktikan hubungan makan. Perlu penjelasan yang sesuai jenis hewan.
 
-## 52. Sedang
+## 52. Sedang — ID 58144
 
-Enam kotak berlindung dibuat, tetapi dua belum dinyatakan aman oleh guru. Untuk model perencanaan, jumlah yang sudah boleh dimasukkan sebagai tempat siap pakai ialah ....
+Enam kartu ilustrasi habitat disiapkan. Empat sudah diberi keterangan yang diperiksa guru, dua belum. Berapa kartu memiliki keterangan yang sudah diperiksa?
 
-A. 4
-B. 6
-C. 8
-D. 2
+- **A.** 4
+- **B.** 2
+- **C.** 6
+- **D.** 8
 
-**Kunci: A.** Enam dikurangi dua yang belum siap menghasilkan empat. Kotak yang belum diperiksa tidak otomatis dihitung sebagai tempat sesuai untuk digunakan.
+**Kunci: A.** Dari enam kartu, hanya dua belum diperiksa, sehingga empat sudah mempunyai hasil pemeriksaan.
 
-## 53. Sedang
+## 53. Sedang — ID 58146
 
 Burung pada satu pengamatan memakan buah merah. Kesimpulan yang masih terbatas pada bukti itu ialah ....
 
-A. buah hijau tidak dapat dimakan hewan mana pun
-B. burung tersebut memakan buah merah yang diamati
-C. semua buah merah aman untuk semua hewan
-D. burung tidak pernah memakan makanan lain
+- **A.** buah hijau tidak dapat dimakan hewan mana pun
+- **B.** burung tersebut memakan buah merah yang diamati
+- **C.** semua buah merah aman untuk semua hewan
+- **D.** burung tidak pernah memakan makanan lain
 
 **Kunci: B.** Satu pengamatan menunjukkan kejadian tertentu. Warna saja tidak menetapkan keamanan semua buah atau seluruh kebiasaan makan suatu hewan.
 
-## 54. Sedang
+## 54. Sedang — ID 58148
 
-Dua kelompok ingin membandingkan tempat teduh dan terbuka. Kelompok pertama mengamati keduanya pada jam dan durasi sama; kedua mengamati teduh pagi tetapi terbuka malam. Perbandingan yang lebih terarah berasal dari ....
+Buku P memiliki daftar hewan dengan nama jenis dan gambar habitat. Buku Q hanya memuat gambar tanpa nama jenis. Untuk membandingkan jenis yang dibahas pada dua bahan, apa informasi yang kurang?
 
-A. keduanya pasti memberi hasil sama
-B. tidak satu pun karena tempat berbeda tidak boleh dibandingkan
-C. kelompok kedua karena perbedaan waktu lebih besar
-D. kelompok pertama karena waktu pengamatan tidak ikut berbeda
+- **A.** Jumlah warna pada sampul P.
+- **B.** Tanggal lahir pembuat buku.
+- **C.** Ukuran huruf pada judul saja.
+- **D.** Keterangan jenis hewan pada Q.
 
-**Kunci: D.** Waktu pengamatan dapat memengaruhi hewan terlihat. Menyamakan jam dan durasi membantu membandingkan keadaan tempat dengan lebih sedikit perbedaan lain.
+**Kunci: D.** Identitas jenis diperlukan agar daftar dapat dibandingkan. Gambar tanpa nama belum cukup untuk memastikan semua jenis.
 
-## 55. Sedang
+## 55. Sedang — ID 58150
 
-Ada ulat pada daun dan burung pada ranting. Dua pengamatan itu saja belum memastikan ....
+Gambar ulat dan burung tercetak pada satu halaman tanpa panah, sedangkan diagram lain menunjukkan panah ulat menuju burung dengan arti panah dari makanan ke pemakan. Informasi apa yang tidak tersedia pada halaman pertama?
 
-A. dua jenis hewan tampak di kebun
-B. ulat berada pada daun saat diamati
-C. burung berada pada ranting saat diamati
-D. burung tersebut memakan ulat itu
+- **A.** Gambar dua jenis hewan.
+- **B.** Identitas umum ulat.
+- **C.** Identitas umum burung.
+- **D.** Keterangan hubungan makan antara ulat dan burung.
 
-**Kunci: D.** Kehadiran bersama belum menunjukkan tindakan makan. Hubungan nyata pada saat tertentu memerlukan bukti lebih langsung.
+**Kunci: D.** Letak bersama tidak menjelaskan bahwa satu menjadi makanan bagi yang lain. Diagram berlabel memberi informasi tambahan tentang hubungan makan.
 
-## 56. Sedang
+## 56. Sedang — ID 58152
 
 Tumbuhan dalam contoh menyediakan daun bagi ulat dan bunga bagi lebah. Bagian tumbuhan yang berbeda ....
 
-A. membuktikan ulat adalah bunga muda
-B. dapat menyediakan makanan bagi hewan berbeda
-C. membuktikan lebah memakan ulat
-D. harus selalu dimakan hewan yang sama
+- **A.** membuktikan ulat adalah bunga muda
+- **B.** dapat menyediakan makanan bagi hewan berbeda
+- **C.** membuktikan lebah memakan ulat
+- **D.** harus selalu dimakan hewan yang sama
 
 **Kunci: B.** Daun dan bunga mempunyai peran berbeda bagi pengunjung tertentu. Kesamaan tanaman asal tidak membuat makanan atau hewannya sama.
 
-## 57. Sedang
+## 57. Sedang — ID 58154
 
-Model kolam menampung 5 tempat perlindungan yang sesuai; tiap tempat untuk satu hewan. Jika ada 7 hewan, tambahan tempat paling sedikit agar semuanya mendapat tempat ialah ....
+Poster habitat direncanakan memuat tujuh kartu ciri makhluk hidup dan lingkungan. Lima sudah memiliki label, sisanya belum. Berapa label perlu ditambahkan jika setiap kartu memerlukan satu label?
 
-A. 5
-B. 2
-C. 7
-D. 1
+- **A.** 1
+- **B.** 2
+- **C.** 5
+- **D.** 7
 
-**Kunci: B.** Kebutuhan tujuh dikurangi lima yang tersedia menghasilkan kekurangan dua. Kapasitas satu per tempat berlaku pada model ini.
+**Kunci: B.** Tujuh kartu memerlukan tujuh label, lima sudah tersedia. Dua label masih diperlukan.
 
-## 58. Sedang
+## 58. Sedang — ID 58156
 
-Daftar pengamatan menyebut 3 burung, 3 belalang, dan 1 katak. Banyak kelompok hewan menurut tiga nama pada daftar ialah ....
+Katalog mencantumkan tiga gambar burung, tiga gambar belalang, dan satu gambar katak. Berapa kelompok nama hewan berbeda yang tercantum?
 
-A. 1 kelompok
-B. 6 kelompok
-C. 3 kelompok
-D. 7 kelompok
+- **A.** 1
+- **B.** 6
+- **C.** 3
+- **D.** 7
 
-**Kunci: C.** Kelompok nama yang dicatat ialah burung, belalang, dan katak, sehingga ada tiga. Tujuh adalah jumlah individu terlihat. Daftar umum ini belum mengidentifikasi semua spesies biologisnya.
+**Kunci: C.** Tiga kelompok nama adalah burung, belalang, katak. Tujuh ialah jumlah gambar, bukan jumlah kelompok; nama umum juga belum menentukan spesies.
 
-## 59. Sedang
+## 59. Sedang — ID 58158
 
-Peta kebun memperlihatkan air di satu sisi dan makanan di sisi lain. Sebelum menyatakan keduanya dapat dipakai hewan kecil, informasi penting yang masih perlu diketahui ialah ....
+Pada ilustrasi habitat terdapat gambar air, cahaya, tumbuhan, dan beberapa hewan. Keterangan apa yang perlu ditambahkan untuk menjelaskan hubungan, bukan hanya nama unsur?
 
-A. apakah ada jalur yang dapat dilalui dengan sesuai di antara tempatnya
-B. siapa yang menulis nama paling besar
-C. apakah kertas petanya berwarna putih
-D. berapa kali peta dilipat
+- **A.** Penjelasan peran tiap unsur bagi makhluk hidup sesuai konsep.
+- **B.** Panjang nama tiap unsur saja.
+- **C.** Warna bingkai tiap gambar.
+- **D.** Jumlah huruf pada judul.
 
-**Kunci: A.** Letak sumber saja belum menjelaskan aksesnya. Jalur yang terputus atau terhalang dapat membuat kebutuhan tidak terjangkau.
+**Kunci: A.** Diagram yang baik menjelaskan hubungan: air merupakan kebutuhan hidup, cahaya membantu tumbuhan hijau, tumbuhan dan hewan mempunyai peran. Tidak cukup hanya memberi nama.
 
-## 60. Sedang
+## 60. Sedang — ID 58160
 
-Setelah daun gugur dipindah, lebih sedikit hewan kecil terlihat di tempat semula. Penjelasan yang masuk akal tetapi masih perlu diperiksa ialah ....
+Satu buku menunjukkan hewan kecil berada di antara daun gugur. Ilustrasi lain menunjukkan hewan hidup pada tumbuhan. Apa pernyataan yang tepat?
 
-A. hewan tidak lagi memerlukan habitat
-B. pasti tidak pernah ada hewan sebelumnya
-C. sebagian kehilangan perlindungan atau berpindah ke tempat lain
-D. semua hewan itu pasti berubah menjadi daun
+- **A.** Semua daun gugur pasti menjadi makhluk hidup baru.
+- **B.** Setiap hewan kecil memiliki habitat persis sama.
+- **C.** Hewan dapat memakai bagian lingkungan yang berbeda sebagai habitat; satu ilustrasi belum mewakili semua jenis.
+- **D.** Hewan tidak membutuhkan lingkungan tempat hidup.
 
-**Kunci: C.** Perubahan perlindungan dapat memengaruhi keberadaan atau keterlihatan. Catatan ini belum memastikan seluruh hewan mati atau satu penyebab tunggal.
+**Kunci: C.** Habitat sesuai kebutuhan jenis hewan. Gambar memperlihatkan contoh, tanpa menentukan seluruh kehidupan hewan di lingkungan nyata.
 
-## 61. Sulit
+## 61. Sulit — ID 58162
 
-Pada diagram kebun, satu hubungan makan akan ditutup dalam permainan kartu. Katak harus kehilangan seluruh makanan yang digambar, tetapi burung harus tetap mempunyai sedikitnya satu sumber makanan langsung. Panah yang dapat ditutup ialah .... 
 
-![Ilustrasi soal](gambar/hubungan-kebun.png)
 
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
 
+ Perhatikan dua klaim: P “burung contoh memakan ulat secara langsung”; Q “katak memakan tumbuhan secara langsung”. Klaim mana didukung oleh panah pada diagram?
 
-A. tumbuhan menuju ulat
-B. ulat menuju burung
-C. belalang menuju katak
-D. katak menuju burung
+- **A.** Q saja
+- **B.** P dan Q
+- **C.** P saja
+- **D.** Tidak satu pun
 
-**Kunci: C.** Satu-satunya makanan langsung katak pada diagram ialah belalang. Menutup panah itu memutus seluruh makanan katak, sementara burung masih dapat menerima makanan dari ulat. Menutup panah menuju burung justru tidak menghilangkan makanan katak.
+**Kunci: C.** Ada panah ulat menuju burung, sehingga P sesuai. Katak menerima panah dari belalang, bukan langsung dari tumbuhan. Q tidak ditunjukkan oleh model.
 
-## 62. Sulit
+## 62. Sulit — ID 58164
 
-Di kebun contoh, burung memakan ulat atau buah. Katak hanya memakan belalang pada catatan ini. Jika ulat berkurang tetapi buah dan belalang tetap tersedia, dua penilaian yang sesuai ialah ....
+Buku menjelaskan burung contoh memakan buah dan ulat; katak contoh memakan belalang. Tiga label makanan A buah, B ulat, C belalang. Label mana dapat dipasangkan dengan hewan sesuai keterangan?
 
-A. burung dan katak sama-sama dapat mengganti makanannya dengan buah
-B. burung masih mempunyai alternatif makanan dan makanan katak yang dicatat belum berkurang
-C. burung kehilangan seluruh makanan, tetapi makanan katak belum berkurang
-D. burung masih mempunyai buah, tetapi sumber makanan katak berkurang
+- **A.** A dan C untuk burung, B untuk katak.
+- **B.** A dan B untuk burung, C untuk katak.
+- **C.** A untuk katak, B dan C untuk burung.
+- **D.** Ketiganya untuk katak.
 
-**Kunci: B.** Burung mempunyai sumber buah yang sudah disebut sebagai makanannya. Katak masih mempunyai belalang. Alternatif makanan tidak dapat dipindahkan ke hewan lain tanpa data bahwa hewan itu memakannya; jumlah yang benar-benar dimakan tetap perlu diamati.
+**Kunci: B.** Keterangan menentukan hubungan makan yang dicontohkan. Buah dan ulat untuk burung, belalang untuk katak. Ini contoh, bukan aturan semua jenis hewan.
 
-## 63. Sulit
+## 63. Sulit — ID 58166
 
-Dua ulat contoh masing-masing membutuhkan 2 jatah daun X. Tiga belalang contoh masing-masing membutuhkan 1 jatah, boleh X atau Y. Persediaan X ada 5 dan Y ada 2. Pembagian agar semua kebutuhan terpenuhi ialah ....
+Poster habitat mempunyai tiga bagian: makhluk hidup, unsur tak hidup, dan hubungan makan. 
 
-A. 4 X untuk ulat; 3 Y untuk belalang
-B. 5 X untuk ulat; 2 Y untuk belalang
-C. 2 X untuk ulat; 3 X dan 2 Y untuk belalang
-D. 4 X untuk ulat; 1 X dan 2 Y untuk belalang
+![Ilustrasi unsur habitat dan hubungan makan](gambar/revisi-sains2-habitat-063.png)
 
-**Kunci: D.** Dua ulat wajib mendapat empat X. Tersisa satu X dan dua Y, tepat tiga jatah untuk tiga belalang. Rencana lain memberi ulat kurang, meminta Y melebihi persediaan, atau menghabiskan X sehingga jatah belalang kurang. Takaran berlaku pada contoh, bukan resep makanan hewan nyata.
+ Perhatikan isi tiga kartu A,B,C. Di mana setiap kartu paling tepat ditempatkan?
 
-## 64. Sulit
+- **A.** A unsur tak hidup, B hubungan makan, C makhluk hidup.
+- **B.** A hubungan makan, B makhluk hidup, C unsur tak hidup.
+- **C.** A dan B makhluk hidup, C unsur tak hidup.
+- **D.** A makhluk hidup, B unsur tak hidup, C hubungan makan.
 
-Rancangan habitat mempunyai makanan untuk 4 hewan, air untuk 3, dan perlindungan untuk 2. Semua kebutuhan harus terpenuhi bagi hewan yang dihitung. Setelah ditambah 2 tempat perlindungan, jumlah yang dapat dipenuhi seluruh kebutuhannya dan tambahan berikutnya agar menjadi 4 ialah ....
+**Kunci: D.** Tumbuhan/burung adalah makhluk hidup, air/batu bukan. C menjelaskan peran makan yang menghubungkan dua makhluk hidup.
 
-A. 2 hewan; tambah makanan untuk 2 hewan
-B. 3 hewan; tambah air untuk 1 hewan
-C. 4 hewan; tidak perlu tambahan
-D. 3 hewan; tambah perlindungan untuk 1 hewan
+## 64. Sulit — ID 58168
 
-**Kunci: B.** Sesudah penambahan, batas makanan empat, air tiga, perlindungan empat. Air membatasi jumlah yang dapat dilayani menjadi tiga. Untuk mencapai empat, tambahan yang masih kurang ialah air bagi satu, bukan perlindungan lagi.
+Buku P mempunyai empat kartu tentang habitat. Tiga di antaranya membahas tumbuhan; satu kartu tumbuhan juga menjelaskan kebutuhan air. Buku Q terdiri dari dua kartu hewan dan dua kartu unsur tak hidup. Guru ingin memilih satu bahan yang membahas tumbuhan dan air sekaligus pada satu kartu. Pilihan mana didukung?
 
-## 65. Sulit
+- **A.** Semua kartu P pasti membahas air.
+- **B.** Satu kartu tumbuhan pada P.
+- **C.** Dua kartu hewan pada Q.
+- **D.** Semua kartu Q pasti membahas tumbuhan.
 
-Dua petak sama-sama diamati 10 menit pagi hari. Pada Selasa petak P berbunga 6 dan mendapat 8 kunjungan; Q berbunga 3 dan mendapat 5 kunjungan. Kamis P tinggal 2 bunga dan mendapat 3 kunjungan, Q tetap 3 bunga tetapi mendapat 2 kunjungan. Kesimpulan yang melampaui bukti ialah ....
+**Kunci: B.** Catatan P menyebut satu kartu memenuhi kedua topik. Q tidak memberi keterangan satu kartu yang mencakup tumbuhan dan air bersama.
 
-A. kunjungan P turun dan bunganya juga berkurang
-B. kunjungan Q turun meskipun jumlah bunganya tetap
-C. seluruh penurunan kunjungan pasti disebabkan berkurangnya bunga
-D. data Kamis berbeda dari data Selasa
+## 65. Sulit — ID 58170
 
-**Kunci: C.** Penurunan pada P beriringan dengan bunga berkurang, tetapi Q juga turun tanpa kehilangan bunga. Ada perubahan lain yang perlu diperiksa, misalnya keadaan cuaca atau aktivitas hewan. Dua petak itu tidak mendukung bunga berkurang sebagai penjelasan tunggal seluruh penurunan.
+Dua halaman buku habitat dibandingkan. Halaman P memuat enam ilustrasi tumbuhan dengan delapan label; Q memuat tiga ilustrasi tumbuhan dengan lima label. Pada edisi baru, P memuat dua ilustrasi dengan tiga label, Q tetap tiga ilustrasi tetapi hanya dua label. Klaim mana melampaui bukti?
 
-## 66. Sulit
+- **A.** Jumlah ilustrasi P berkurang.
+- **B.** Jumlah label Q berkurang meski jumlah ilustrasinya tetap.
+- **C.** Jumlah label hanya ditentukan oleh banyak ilustrasi pada semua halaman.
+- **D.** Edisi baru berbeda dari edisi awal.
 
-Pada permainan diagram, beberapa panah boleh dilepas dari lembar. Semua jalur makanan dari tumbuhan ke burung harus terputus, tetapi jalur tumbuhan–belalang–katak harus tetap lengkap. Banyak panah paling sedikit yang perlu dilepas ialah .... 
+**Kunci: C.** Data Q menunjukkan label berubah walau jumlah ilustrasi tetap. Jadi jumlah ilustrasi tidak menjadi satu-satunya penentu banyak label.
 
-![Ilustrasi soal](gambar/hubungan-kebun.png)
+## 66. Sulit — ID 58172
 
 
 
-A. 1 panah
-B. 3 panah
-C. 4 panah
-D. 2 panah
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
 
-**Kunci: D.** Ada dua cabang terpisah menuju burung: lewat ulat dan lewat katak. Satu panah tidak memutus keduanya. Dua cukup, misalnya ulat→burung dan katak→burung dilepas. Jalur tumbuhan–belalang–katak tetap utuh. Ini perubahan pada lembar model, bukan usul merusak habitat nyata.
+ Dua rantai makanan dibaca dari tumbuhan menuju burung melalui contoh gambar. Rantai P melalui ulat, rantai Q melalui belalang dan katak. Makhluk hidup yang hanya tercantum pada rantai Q ialah ...
 
-## 67. Sulit
+- **A.** Tumbuhan dan burung
+- **B.** Ulat dan katak
+- **C.** Ulat dan belalang
+- **D.** Belalang dan katak
 
-Petak yang dibatasi tanda pengamatan mula-mula mempunyai 8 belalang yang sudah menetas. Selama catatan, 4 lagi menetas dari telur yang telah ada di petak, 2 belalang masuk, dan pada akhir ada 9 belalang yang sudah menetas. Tidak ada kematian atau kedatangan lain; selisih yang hilang dari kelompok ini dipastikan keluar. Banyak belalang yang keluar ialah ....
+**Kunci: D.** P: tumbuhan, ulat, burung. Q: tumbuhan, belalang, katak, burung. Belalang dan katak hanya ada pada Q. Keduanya merupakan contoh hubungan pada diagram, tanpa menilai jumlah hewan di alam.
 
-A. 7
-B. 4
-C. 3
-D. 5
+## 67. Sulit — ID 58174
 
-**Kunci: D.** Jika belum ada yang keluar, jumlahnya 8+4+2=14. Jumlah akhir sembilan berarti lima keluar. Selisih awal dan akhir hanya satu, tetapi itu merupakan hasil gabungan penetasan, kedatangan, dan keluarnya hewan.
+Katalog serangga mula-mula memuat delapan kartu gambar belalang. Penulis menambahkan empat kartu belalang dan dua kartu contoh lain yang juga berlabel belalang. Pada edisi akhir tercantum sembilan kartu belalang, karena sebagian kartu lama dipindahkan ke bagian arsip. Berapa kartu belalang yang dipindahkan?
 
-## 68. Sulit
+- **A.** 3
+- **B.** 4
+- **C.** 7
+- **D.** 5
 
-Dua tempat menyediakan makanan bagi hewan contoh. P menyediakan 4 jatah pagi dan 2 sore; Q menyediakan 2 pagi dan 4 sore. Hewan memerlukan 3 pagi serta 3 sore. Jatah pagi tidak dapat disimpan sampai sore, tetapi hewan boleh memakai kedua tempat yang saling terjangkau. Kesimpulan yang tepat ialah ....
+**Kunci: D.** Sebelum pemindahan ada 8+4+2=14 kartu. Edisi akhir sembilan, sehingga lima kartu dipindahkan. Yang dihitung adalah kartu buku.
 
-A. P saja cukup karena jumlahnya 6
-B. Q saja cukup karena jumlahnya 6
-C. gabungan tidak cukup karena kedua tempat masing-masing pernah kurang
-D. P saja kurang sore, Q saja kurang pagi, tetapi gabungan keduanya dapat memenuhi kebutuhan
+## 68. Sulit — ID 58176
 
-**Kunci: D.** Kebutuhan enam jatah harus tepat terbagi menurut waktu. P hanya dua sore dan Q hanya dua pagi, sehingga jumlah harian sama belum cukup. Menggunakan P untuk pagi dan Q untuk sore dapat menyediakan tiga pada masing-masing waktu.
+Buku P menunjukkan makanan dan air, tetapi tidak menjelaskan perlindungan. Buku Q menunjukkan air dan perlindungan, tetapi tidak menjelaskan makanan. Buku R hanya mengulang penjelasan air. Guru ingin memakai dua bahan untuk mengenalkan seluruh tiga kebutuhan. Pilihan mana lengkap?
 
-## 69. Sulit
+- **A.** P dan R
+- **B.** Q dan R
+- **C.** R saja
+- **D.** P dan Q
 
-Bunga pada tanaman contoh dapat dibantu lebah atau angin dalam perpindahan serbuk sari. Buah terlihat, tetapi cara perpindahannya tidak terekam. Catatan mana yang menjaga hubungan sebab dan batas bukti?
+**Kunci: D.** P memberi makanan dan air, Q menambahkan perlindungan. P dan R tidak mempunyai perlindungan; Q dan R belum membahas makanan.
 
-A. buah menunjukkan proses pembentukan buah berhasil, tetapi belum memastikan lebah yang memindahkan serbuk sari
-B. buah membuktikan angin tidak pernah berperan
-C. buah membuktikan lebah pasti berkunjung karena hewan dapat menyerbuki
-D. tidak ada rekaman berarti tidak mungkin terjadi penyerbukan
+## 69. Sulit — ID 58178
 
-**Kunci: A.** Dua cara perpindahan disebut mungkin pada tanaman ini. Hasil buah saja tidak memilih salah satu cara. Tidak terekam juga tidak sama dengan tidak terjadi; diperlukan catatan lebih langsung untuk menghubungkan kunjungan lebah dengan perpindahan serbuk sari.
+Buku menggambarkan seekor lebah pada bunga dan mencantumkan keterangan bahwa lebah memperoleh nektar. Bagian lain menjelaskan lebah dapat membantu penyerbukan tumbuhan tertentu. Manakah penjelasan yang tepat?
 
-## 70. Sulit
+- **A.** Hubungan lebah dan bunga dapat berkaitan dengan makanan hewan serta kehidupan tumbuhan.
+- **B.** Bunga selalu memakan lebah.
+- **C.** Semua bunga hanya dapat hidup bila dikunjungi satu jenis lebah.
+- **D.** Setiap kunjungan lebah pasti menghasilkan buah.
 
-Pada peta habitat, perlindungan di A, air di B, makanan di C. Jalur A–B panjang 2 petak, B–C 2 petak, A–C 5 petak. Jalur A–B ditutup; dua lainnya tetap dapat dilalui dua arah. Dari perlindungan, cara mencapai air yang masih terbuka dan panjangnya ialah ....
+**Kunci: A.** Nektar dapat menjadi makanan lebah, dan sebagian kunjungan penyerbuk berperan dalam penyerbukan. Keterangan umum tidak menjamin keberhasilan setiap bunga.
 
-A. A–C–B, 7 petak
-B. A–C, 5 petak dan sudah mencapai air
-C. A–B, 2 petak
-D. A–C–B, 4 petak
+## 70. Sulit — ID 58180
 
-**Kunci: A.** Jalur langsung ke B tidak dapat dipakai. Rute terbuka harus dari A ke C sepanjang lima lalu C ke B dua, total tujuh. Sampai C saja baru mencapai makanan, bukan air. Peta ini model hubungan akses, bukan petunjuk melewati jalur berisiko nyata.
+Tiga kartu A,B,C bergambar ikan, burung, dan tumbuhan hijau, masing-masing satu. Keterangan X “hidup pada lingkungan air yang sesuai”, Y “membuat makanan menggunakan cahaya”, Z “memiliki bulu”. A bukan tumbuhan, B memiliki bulu, C bukan ikan. Pemadanan yang tepat ialah ...
 
-## 71. Sulit
+- **A.** A-X, B-Z, C-Y
+- **B.** A-Y, B-X, C-Z
+- **C.** A-Z, B-Y, C-X
+- **D.** A-X, B-Y, C-Z
 
-Dalam contoh, burung memakan ulat dan katak; katak memakan belalang; ulat serta belalang memakan daun. Jika burung berkurang, ulat dapat lebih sedikit dimangsa, tetapi katak juga dapat lebih sedikit dimangsa. Mengapa perubahan daun belum dapat dipastikan hanya dari informasi itu?
+**Kunci: A.** B memiliki bulu sehingga burung. C bukan ikan dan bukan burung yang sudah B, sehingga tumbuhan. A tersisa ikan. X terkait habitat air, Y tumbuhan hijau, Z burung.
 
-A. ulat yang bertambah dapat menambah pemakan daun, sedangkan katak yang bertambah dapat mengurangi belalang pemakan daun
-B. daun pasti berkurang karena pengaruh ulat yang bertambah lebih kuat daripada berkurangnya belalang
-C. daun pasti tetap karena dua perubahan jumlah hewan saling meniadakan tepat
-D. daun pasti bertambah karena pengaruh berkurangnya belalang lebih kuat daripada bertambahnya ulat
+## 71. Sulit — ID 58182
 
-**Kunci: A.** Ada dua pengaruh yang bisa berlawanan pada pemakan daun. Lebih banyak ulat dapat menambah tekanan pada daun; lebih banyak katak dapat menekan belalang. Besar masing-masing perubahan belum diketahui, sehingga arah akhir perubahan daun tidak dijamin oleh satu jalur saja.
+Pada diagram kebun, tumbuhan menjadi sumber makanan ulat dan belalang. Burung contoh terkait dengan ulat dan katak. Mengapa diagram tersebut belum cukup untuk menyebut seluruh jenis makanan pada setiap hewan nyata?
 
-## 72. Sulit
+- **A.** Diagram hanya memuat hubungan yang dicontohkan; hewan nyata dapat memiliki hubungan lain.
+- **B.** Karena diagram harus menggambarkan setiap benda tak hidup sebagai hewan.
+- **C.** Karena semua hewan selalu hanya memiliki satu makanan.
+- **D.** Karena panah menggambarkan perubahan jenis hewan.
 
-Pagi hari teridentifikasi tiga kupu-kupu K, L, M. Sore hari ada empat individu berbeda; K dan L dipastikan termasuk, tetapi dua lainnya belum dikenali dan bisa mencakup M. Banyak individu berbeda selama dua pengamatan dapat berjumlah ....
+**Kunci: A.** Rantai makanan merupakan model beberapa hubungan. Tidak tercantum pada contoh tidak berarti mustahil pada semua jenis hewan.
 
-A. 6 atau 7
-B. tepat 3
-C. tepat 7
-D. 4 atau 5
+## 72. Sulit — ID 58184
 
-**Kunci: D.** Pagi ada tiga individu, sore empat dengan sedikitnya dua yang sama. Jika M juga termasuk sore, hanya satu individu baru sehingga total empat. Jika M tidak termasuk, ada dua baru sehingga total lima. Menjumlah tiga dan empat tanpa memeriksa pertemuan identitas menghasilkan hitungan ganda.
+Album P memiliki tiga kartu jenis serangga K,L,M. Album Q memiliki empat jenis, K dan L dipastikan ada, dua nama lainnya belum terbaca dan bisa mencakup M. Berapa jenis berbeda yang mungkin tercantum pada gabungan daftar?
 
-## 73. Sulit
+- **A.** 3 saja
+- **B.** 6 atau 7
+- **C.** 7 saja
+- **D.** 4 atau 5
 
-Dua petak dicatat: P mempunyai 7 tanaman yang sesuai sebagai makanan ulat, Q 5. Dua tanaman P ternyata sudah termasuk dalam daftar Q karena batas petaknya bertumpang tindih. Jumlah tanaman berbeda dan kesalahan jika langsung menjumlahkan 7+5 ialah ....
+**Kunci: D.** Jika M juga ada di Q, gabungan empat jenis. Jika M tidak ada di Q, gabungan lima jenis. Ini cakupan label pada dua album, bukan jumlah populasi.
 
-A. 14 tanaman berbeda karena daerah pertemuan ditambah lagi
-B. 5 tanaman berbeda karena hanya Q yang boleh dihitung
-C. 10 tanaman berbeda; dua tanaman terhitung ganda
-D. 12 tanaman berbeda; tidak ada hitungan ganda
+## 73. Sulit — ID 58186
 
-**Kunci: C.** Dua tanaman yang sama berada pada kedua daftar. Jumlah berbeda ialah 7+5−2=10, bukan dua belas. Daftar tempat tidak otomatis menyatakan individu berbeda jika wilayah atau identitasnya bertemu.
+Daftar A mencantumkan tujuh kartu contoh tumbuhan dan daftar B lima. Dua judul kartu dinyatakan sama persis dan merujuk ilustrasi yang sama. Berapa kartu contoh berbeda pada gabungan?
 
-## 74. Sulit
+- **A.** 5
+- **B.** 12
+- **C.** 10
+- **D.** 14
 
-Ada tiga rencana perbaikan petak. P menambah makanan dan air dengan biaya 4 keping; Q menambah air dan perlindungan dengan biaya 3; R menambah makanan dan perlindungan dengan biaya 5. Petak awal belum memiliki satu pun dari ketiga bagian itu. Untuk model biaya ini, pilihan termurah yang melengkapi semua bagian ialah ....
+**Kunci: C.** Tujuh ditambah lima menghitung dua kartu yang sama dua kali. Kurangi dua, sehingga sepuluh contoh berbeda.
 
-A. P dan R, biaya 9
-B. P dan Q, biaya 7
-C. Q dan R, biaya 8
-D. P saja, biaya 4
+## 74. Sulit — ID 58188
 
-**Kunci: B.** Satu rencana selalu kurang satu bagian. Pasangan P/Q memberi makanan, air, perlindungan dengan biaya 4+3=7. Dua pasangan lain juga lengkap, tetapi lebih mahal. Jadi membandingkan kelengkapan saja belum cukup; biaya ikut dinilai.
+Kartu P membahas makhluk hidup dan air; Q membahas air dan perlindungan; R membahas makhluk hidup dan perlindungan. Biaya pada permainan cetak kartu berturut-turut 4,3,5 keping. Poster perlu ketiga topik dengan biaya paling kecil. Pilihan mana tepat?
 
-## 75. Sulit
+- **A.** P dan R, sembilan keping.
+- **B.** P dan Q, tujuh keping.
+- **C.** Q dan R, delapan keping.
+- **D.** P saja, empat keping.
 
-Tempat makan memenuhi syarat bila makanannya sesuai DAN dapat dijangkau. P: makanan sesuai, akses belum diketahui. Q: akses sesuai, makanan belum diketahui. R: makanan tidak sesuai, akses belum diketahui. Sekali pemeriksaan hanya menjawab satu hal pada satu tempat. Agar daftar SEMUA tempat yang memenuhi syarat dapat ditentukan, pemeriksaan minimum ialah ....
+**Kunci: B.** Satu kartu belum lengkap. Semua pasangan memberi tiga topik, tetapi P+Q biayanya tujuh, paling kecil di antara tujuh, delapan, sembilan.
 
-A. 1 pemeriksaan: makanan Q saja
-B. 2 pemeriksaan: akses P dan makanan Q
-C. 1 pemeriksaan: akses P saja
-D. 3 pemeriksaan: akses P, makanan Q, dan akses R
+## 75. Sulit — ID 58190
 
-**Kunci: B.** P dan Q masing-masing masih mungkin memenuhi atau gagal, sehingga kedua hal yang belum diketahui harus diperiksa. R sudah gagal pada makanan; memeriksa aksesnya tidak mengubah keputusan. Dua pemeriksaan cukup, satu belum memastikan daftar semua tempat.
+Guru memeriksa tiga kartu habitat menurut dua syarat: gambar dan keterangan harus sesuai. P gambar sesuai, keterangan belum diperiksa. Q keterangan sesuai, gambar belum diperiksa. R gambar tidak sesuai, keterangan belum diketahui. Berapa pemeriksaan kriteria tambahan diperlukan untuk memastikan kartu mana memenuhi keduanya?
 
-## 76. Sulit
+- **A.** 1: keterangan P saja.
+- **B.** 2: keterangan P dan gambar Q.
+- **C.** 1: gambar Q saja.
+- **D.** 3: keterangan P, gambar Q, keterangan R.
 
-Untuk satu tanaman dalam model, tersedia 12 bagian daun pada awal hari 1. Setiap hari ulat memakan 3 bagian, lalu tanaman menumbuhkan 2 bagian baru; urutan itu tetap dan tidak ada perubahan lain. Sesudah pertumbuhan baru pada akhir hari 4, daun yang tersedia ialah ....
+**Kunci: B.** P dan Q masing-masing masih bisa memenuhi kedua syarat. R sudah diketahui gagal pada gambar; keterangan R tidak akan mengubah keputusan itu. Dua pemeriksaan kertas ini cukup.
 
-A. 20 bagian
-B. 8 bagian
-C. 0 bagian
-D. 6 bagian
+## 76. Sulit — ID 58192
 
-**Kunci: B.** Setiap hari jumlah akhirnya berkurang satu: 12−3+2=11, lalu 10, 9, dan 8. Memakai empat kali makan tetapi melupakan daun baru memberi nol. Ini model perubahan persediaan, bukan laju tumbuh nyata semua tanaman.
+Lembar habitat memiliki dua belas gambar unsur lingkungan. Dalam edisi baru, tiga gambar batu diganti menjadi tiga gambar tumbuhan dan dua gambar air ditambahkan. Semua gambar lain tetap. Berapa gambar pada edisi baru?
 
-## 77. Sulit
+- **A.** 9
+- **B.** 14
+- **C.** 11
+- **D.** 17
 
-Kolam model berisi 10 takar air. Pagi hari ditambah 4 takar, lalu 3 mengalir keluar dan 2 berkurang ke udara. Mulai hari berikutnya berkurang 1 takar per hari tanpa tambahan. Batas model untuk tempat berlindung air itu paling sedikit 6 takar. Berapa hari berikutnya kolam masih memenuhi batas pada AKHIR setiap hari?
+**Kunci: B.** Tiga gambar diganti dengan tiga gambar lain, sehingga jumlahnya tetap dua belas. Tambahan dua gambar air membuat empat belas.
 
-A. 2 hari
-B. 4 hari
-C. 6 hari
-D. 3 hari
+## 77. Sulit — ID 58194
 
-**Kunci: D.** Sesudah perubahan pertama air tersisa 10+4−3−2=9. Akhir tiga hari berikut menjadi 8, 7, 6 dan masih memenuhi batas. Hari keempat tinggal lima, di bawah batas. Angka enam adalah ketentuan model, bukan kebutuhan semua kolam atau hewan.
+Buku A memuat sepuluh kartu habitat. Empat adalah gambar makhluk hidup, tiga unsur tak hidup, dua keterangan hubungan makan, dan satu judul. Buku B memerlukan satu kartu masing-masing tiga kategori isi. Berapa jenis kartu isi yang tersedia, dan apakah kartu judul dapat menggantikan salah satunya?
 
-## 78. Sulit
+- **A.** 4 jenis; judul dapat menggantikan hubungan makan.
+- **B.** 2 jenis; semua unsur tak hidup sama dengan makhluk hidup.
+- **C.** 10 jenis; setiap kartu pasti jenis berbeda.
+- **D.** 3 jenis; judul tidak menggantikan isi salah satu kategori.
 
-Dua petak berbeda tidak hanya pada jumlah bunga: P juga teduh, Q terbuka. Kunjungan serangga berbeda. Rencana lanjutan ingin memisahkan pengaruh bunga dari pengaruh naungan. Perbandingan tambahan yang paling terarah ialah ....
+**Kunci: D.** Tiga kategori adalah makhluk hidup, tak hidup, hubungan makan. Judul bukan contoh dari ketiganya. Banyak kartu tidak sama dengan jumlah jenis kategori.
 
-A. petak P pagi dibanding Q malam tanpa mengubah lainnya
-B. dua petak berbunga sama banyak tetapi berbeda naungan dan diamati pada durasi berbeda
-C. dua petak dengan naungan sama tetapi jumlah bunga berbeda, diamati pada waktu serta durasi sama
-D. menambah bunga hanya pada petak yang juga dibuat lebih teduh
+## 78. Sulit — ID 58196
 
-**Kunci: C.** Bunga perlu dibuat berbeda sementara naungan dan cara mengamati disamakan. Mengubah bunga serta naungan bersama tetap mencampur pengaruhnya. Waktu serta durasi yang setara mengurangi perbedaan lain dalam hitungan kunjungan.
+Dua ilustrasi kolam berbeda: P memperlihatkan tumbuhan air dan ikan, Q memperlihatkan tumbuhan air tetapi tidak menggambar ikan. Tidak ada keterangan mengapa gambar dipilih. Apa simpulan yang tepat?
 
-## 79. Sulit
+- **A.** Tumbuhan air selalu menyebabkan ikan tidak hidup.
+- **B.** Semua kolam bergambar ikan pasti memiliki air paling baik.
+- **C.** Isi ilustrasi berbeda; alasan perbedaan dan keadaan kolam nyata belum diketahui.
+- **D.** Ilustrasi Q membuktikan seluruh kolam tidak mempunyai ikan.
 
-Petak P mempunyai 8 bunga; setiap bunganya dipastikan mendapat 1 kunjungan. Petak Q mempunyai 2 bunga dengan jumlah 6 kunjungan, pembagiannya belum dicatat. Ada klaim “setiap bunga Q lebih sering dikunjungi daripada setiap bunga P”. Pembagian Q yang sesuai jumlah enam tetapi membantah klaim itu ialah ....
+**Kunci: C.** Perbedaan ilustrasi merupakan fakta tentang bahan yang dibaca, tidak membuktikan penyebab biologis atau keberadaan nyata.
 
-A. 3 pada masing-masing bunga
-B. 6 pada satu bunga dan 0 pada bunga lainnya
-C. 5 pada satu bunga dan 2 pada lainnya
-D. 4 pada satu bunga dan 2 pada lainnya
+## 79. Sulit — ID 58198
 
-**Kunci: B.** Pembagian 6 dan 0 berjumlah enam, tetapi bunga tanpa kunjungan tidak lebih sering didatangi daripada bunga P yang masing-masing satu. Pembagian 3/3 dan 4/2 membuat keduanya lebih dari satu; 5/2 tidak sesuai total enam. Jumlah petak saja belum membuktikan klaim tentang setiap bunga.
+P mempunyai delapan kartu bunga, masing-masing satu keterangan. Q mempunyai dua kartu bunga dengan total enam keterangan. Ada klaim “Setiap kartu Q memiliki lebih banyak keterangan daripada setiap kartu P.” Pembagian enam keterangan pada Q yang membantah klaim ialah ...
 
-## 80. Sulit
+- **A.** 3 pada masing-masing kartu.
+- **B.** 6 pada satu kartu dan 0 pada kartu lain.
+- **C.** 4 dan 2.
+- **D.** 5 dan 2.
 
-Perlindungan ada di A yang terhubung ke D. Makanan di B dan air di C belum tersambung ke D. Perbaikan X membuka D–B dengan biaya 1 keping, Y membuka D–C biaya 2, Z membuka kedua sambungan sekaligus biaya 3. Pilih rencana dengan BIAYA minimum agar makanan dan air terjangkau. Hasilnya ialah ....
+**Kunci: B.** Pembagian enam dan nol cocok total, tetapi kartu nol tidak melebihi satu keterangan pada P. Pembagian 5+2 tidak sama dengan enam. Klaim setiap membutuhkan seluruh kartu, bukan hanya total.
 
-A. biaya 3; hanya Z yang mencapai biaya minimum
-B. biaya 2; X bersama Y
-C. biaya 3; ada dua pilihan, Z saja atau X bersama Y
-D. biaya 1; X saja sudah menjangkau kedua kebutuhan
+## 80. Sulit — ID 58200
 
-**Kunci: C.** Kedua cabang harus terbuka. Z melakukannya dengan tiga keping; X ditambah Y juga 1+2=3. Dua rencana berbeda mencapai biaya minimum yang sama. Banyak tindakan berbeda, tetapi yang diminta ialah biaya, bukan jumlah tindakan.
+Guru ingin melengkapi buku habitat dengan dua topik: kebutuhan air dan hubungan makan. Kartu X memuat air dengan harga satu keping permainan, Y hubungan makan dua keping, Z keduanya tiga keping. Jika tujuan biaya paling kecil, pernyataan tepat ialah ...
 
-## 81. Sulit
+- **A.** Biaya dua, Y saja cukup.
+- **B.** Biaya tiga, hanya Z yang sesuai.
+- **C.** Biaya tiga, dapat memilih Z saja atau X dan Y.
+- **D.** Biaya satu, X saja cukup.
 
-Tanaman contoh memerlukan kunjungan penyerbuk pada bunga untuk menghasilkan buah, tetapi daun mudanya juga dimakan ulat. Penutup jaring pada contoh menghalangi kedua hewan mendekati bagian yang ditutup. Rencana yang melindungi daun muda sekaligus tetap membuka kesempatan penyerbukan ialah ....
+**Kunci: C.** Z mencakup kedua topik dengan tiga keping. X dan Y bersama juga 1+2=3. Kedua pilihan sama murah dan lengkap.
 
-A. menutup bunga saja dan membiarkan daun muda terbuka
-B. membiarkan seluruh tanaman terbuka tanpa perlindungan daun
-C. melindungi bagian daun muda dengan jaring dan membiarkan bunga dapat dikunjungi
-D. membungkus seluruh tanaman dengan jaring rapat
+## 81. Sulit — ID 58202
 
-**Kunci: C.** Menutup bagian daun muda menghalangi ulat pada bagian yang dilindungi, sementara bunga yang tetap terjangkau masih dapat dikunjungi penyerbuk. Penutup seluruh tanaman menutup kedua akses; menutup bunga saja justru tidak memenuhi kedua tujuan. Hubungan penutup ini ketentuan contoh, bukan petunjuk menangkap hewan liar.
+Buku memuat satu ilustrasi pohon berbuah dan satu ilustrasi pohon dengan burung pada dahan. Keterangan pertama menyebut buah sebagai makanan burung tertentu; keterangan kedua menyebut pohon sebagai tempat berlindung. Apa yang tepat?
 
-## 82. Sulit
+- **A.** Makanan dan perlindungan selalu merupakan hal yang sama.
+- **B.** Pohon dapat menggantikan semua kebutuhan semua burung.
+- **C.** Satu tumbuhan dapat berperan pada lebih dari satu kebutuhan habitat.
+- **D.** Buah tidak pernah berkaitan dengan makanan hewan.
 
-Seekor burung bertanda K terlihat memakan buah pada Senin. Pada Rabu burung tanpa tanda terlihat memakan ulat. Kesimpulan mana yang membedakan daftar makanan burung yang teramati dari kebiasaan individu K?
+**Kunci: C.** Kedua keterangan menjelaskan peran yang berbeda: makanan dan perlindungan. Tidak berarti seluruh kebutuhan burung terpenuhi oleh satu pohon.
 
-A. buah dan ulat teramati dimakan burung, tetapi belum pasti keduanya dimakan K
-B. K pasti makan buah dan ulat karena semua burung sama
-C. ulat pasti tidak dimakan burung karena tanda tidak terlihat
-D. K hanya mungkin makan buah selama hidupnya
+## 82. Sulit — ID 58204
 
-**Kunci: A.** Dua jenis makanan memang tercatat pada burung. Identitas pada Rabu belum terhubung ke K, sehingga tidak boleh menggabungkan dua kejadian sebagai riwayat individu K. Satu makanan yang tercatat juga tidak membatasi seluruh makanannya sepanjang hidup.
+Album K memiliki keterangan satu jenis burung yang memakan buah. Album lain menampilkan burung tanpa keterangan jenis yang memakan ulat. Apakah kedua ilustrasi membuktikan burung jenis K memakan kedua makanan itu?
 
-## 83. Sulit
+- **A.** Tidak; hubungan makan kedua belum dihubungkan dengan jenis K.
+- **B.** Ya; semua burung memiliki daftar makanan identik.
+- **C.** Ya; kedua album pasti menggambar satu individu sama.
+- **D.** Tidak; ulat tidak pernah menjadi makanan burung.
 
-Dalam model, ulat hanya makan daun X, belalang makan X atau Y, katak makan belalang, burung makan katak atau ulat. Daun X habis, Y tetap tersedia. Hubungan mana yang menjelaskan burung BELUM tentu kehilangan seluruh makanan?
+**Kunci: A.** K hanya dikaitkan dengan buah. Identitas pada ilustrasi kedua belum diketahui. Bukti tidak boleh digabungkan sebagai satu jenis atau individu tanpa keterangan.
 
-A. katak berubah menjadi ulat agar dimakan burung
-B. Y masih dapat mendukung belalang, lalu katak, lalu burung
-C. Y langsung menjadi makanan ulat yang hanya menerima X
-D. burung dapat langsung makan Y karena ada di habitat yang sama
+## 83. Sulit — ID 58206
 
-**Kunci: B.** Hilangnya X mengganggu ulat, tetapi jalur Y–belalang–katak–burung tetap tersedia menurut aturan makanan yang diberikan. Menelusuri alternatif bertahap berbeda dari menganggap semua hewan dapat langsung makan setiap daun.
+Buku menampilkan rantai tumbuhan–belalang–katak, dengan arti setiap tanda hubung adalah makanan bagi hewan berikutnya. Apa perbedaan peran tumbuhan dan belalang terhadap katak menurut model?
 
-## 84. Sulit
+- **A.** Tumbuhan dan belalang keduanya makanan langsung katak.
+- **B.** Belalang makanan langsung katak; tumbuhan berkaitan secara tidak langsung melalui belalang.
+- **C.** Katak merupakan makanan langsung tumbuhan.
+- **D.** Tumbuhan tidak berkaitan dengan rantai itu.
 
-Satu foto menunjukkan 4 burung di petak P. Foto lain menunjukkan 4 di Q. Dua burung bertanda yang sama dipastikan terlihat pada kedua foto; empat burung tanpa tanda pada kedua foto juga dipastikan berbeda satu sama lain. Banyak burung berbeda dan alasan jumlah foto tidak langsung dijumlahkan ialah ....
+**Kunci: B.** Katak contoh memakan belalang. Belalang memakan tumbuhan. Hubungan tumbuhan dengan katak pada diagram tidak langsung.
 
-A. 6 burung; dua individu bertanda dihitung pada kedua foto
-B. 8 burung; lokasi berbeda menjamin individu berbeda
-C. 10 burung; dua tanda ditambahkan lagi ke jumlah foto
-D. 4 burung; semua foto pasti hewan yang sama
+## 84. Sulit — ID 58208
 
-**Kunci: A.** Empat ditambah empat menghasilkan delapan kemunculan. Dua individu bertanda masing-masing muncul dua kali, sehingga dikurangi dua hitungan ganda: enam burung berbeda. Empat tanpa tanda sudah dipastikan berbeda sehingga tidak perlu menebak pertemuan tambahan.
+Album P memuat empat gambar hewan, album Q juga empat. Dua kartu bergambar yang sama dipastikan terdapat di keduanya. Empat kartu lain berbeda satu sama lain. Berapa contoh gambar berbeda pada gabungan?
 
-## 85. Sulit
+- **A.** 6
+- **B.** 4
+- **C.** 8
+- **D.** 10
 
-Kupu-kupu contoh memerlukan daun X untuk tahap ulat dan nektar pada siang hari untuk tahap dewasa. Tanaman P menyediakan nektar siang tetapi bukan daun X. Q menyediakan daun X tanpa nektar. R menyediakan daun X dan nektar yang hanya tersedia malam. Pilihan tanaman paling sedikit yang memenuhi KEDUA tahap pada waktu sesuai ialah ....
+**Kunci: A.** Empat ditambah empat menjadi delapan kemunculan kartu. Dua merupakan pengulangan, sehingga enam contoh berbeda.
 
-A. R saja karena mempunyai daun dan nektar
-B. Q saja karena ulat merupakan tahap kupu-kupu
-C. Q dan R karena keduanya mempunyai daun X
-D. P dan Q, atau P dan R; dua tanaman diperlukan
+## 85. Sulit — ID 58210
 
-**Kunci: D.** Nektar siang hanya ada pada P, sehingga P wajib dipilih. Daun X dapat diperoleh dari Q atau R. Jadi dua tanaman cukup dengan dua kemungkinan pasangan. Nektar malam R tidak menggantikan kebutuhan siang pada contoh ini.
+Buku kupu-kupu P menjelaskan tahap ulat dan hubungannya dengan daun; Q menjelaskan tahap dewasa dan bunga; R memuat kedua tahap tetapi tanpa keterangan hubungan habitat. Guru ingin membandingkan hubungan habitat dua tahap, bukan sekadar bentuk. Pilihan yang memenuhi ialah ...
 
-## 86. Sulit
+- **A.** R saja
+- **B.** P dan R
+- **C.** Q dan R
+- **D.** P dan Q
+
+**Kunci: D.** P dan Q masing-masing menjelaskan tahap dan hubungan makan yang berbeda. R menampilkan bentuk tetapi belum menjelaskan hubungan, sehingga tidak menggantikan kedua keterangan.
+
+## 86. Sulit — ID 58212
 
 Pada salinan diagram, lima panah tertulis tumbuhan→ulat, tumbuhan→belalang, ulat→burung, katak→belalang, burung→katak. Catatan terverifikasi menyatakan ulat/belalang memakan tumbuhan, katak memakan belalang, dan burung memakan ulat serta katak. Panah makanan menuju pemakan. Dua panah yang perlu dibalik agar seluruh salinan cocok ialah ....
 
-A. tumbuhan→belalang dan katak→belalang
-B. tumbuhan→ulat dan ulat→burung
-C. katak→belalang dan burung→katak
-D. ulat→burung dan burung→katak
+- **A.** tumbuhan→belalang dan katak→belalang
+- **B.** tumbuhan→ulat dan ulat→burung
+- **C.** katak→belalang dan burung→katak
+- **D.** ulat→burung dan burung→katak
 
 **Kunci: C.** Belalang dimakan katak membutuhkan belalang→katak, sedangkan katak dimakan burung membutuhkan katak→burung. Dua panah itulah yang berlawanan pada salinan. Tiga panah lain sudah cocok dan tidak perlu diubah.
 
-## 87. Sulit
+## 87. Sulit — ID 58214
 
-Ada 4 hewan pemakan daun dalam model, terdiri dari ulat dan belalang; masing-masing jenis sedikitnya satu. Tiap ulat perlu 2 jatah X. Tiap belalang perlu 1 jatah dan boleh memakai Y yang tersedia 4. Jumlah ulat belum diketahui. Banyak X paling sedikit yang MENJAMIN semua ulat terpenuhi untuk setiap susunan yang mungkin ialah ....
+Empat kartu hewan terdiri dari ilustrasi ulat dan belalang, masing-masing jenis sedikitnya satu. Setiap kartu ulat memerlukan dua label penjelas, setiap belalang satu label. Berapa label paling banyak dapat diperlukan ketika jumlah tiap jenis belum diketahui?
 
-A. 6 jatah X
-B. 4 jatah X
-C. 2 jatah X
-D. 8 jatah X
+- **A.** 7
+- **B.** 4
+- **C.** 5
+- **D.** 8
 
-**Kunci: A.** Ulat dapat berjumlah satu, dua, atau tiga karena sedikitnya ada satu belalang. Kemungkinan terbanyak tiga ulat memerlukan enam X; jumlah itu juga cukup bila ulat hanya satu atau dua. Delapan berlebih untuk jaminan minimum, sedangkan dua atau empat gagal pada kemungkinan tiga ulat.
+**Kunci: A.** Jumlah ulat dapat satu, dua, atau tiga, karena ada setidaknya satu belalang. Jika tiga ulat, label 3×2+1=7; kemungkinan lain enam atau lima. Ini hitungan label kertas.
 
-## 88. Sulit
+## 88. Sulit — ID 58216
 
-Pada model waktu habitat, makanan di P hanya tersedia pada waktu 1–3, di Q pada waktu 5–7. Makan di satu tempat memerlukan 1 bagian waktu, perjalanan P–Q 3 bagian. Hewan mulai di P pada waktu 1 dan perlu makan sekali di masing-masing tempat sebelum waktunya tutup. Jika makan di P terlebih dahulu lalu langsung berangkat, waktu selesai kedua makan paling awal ialah ....
+Empat bagian buku: P makhluk hidup, Q unsur tak hidup, R kebutuhan, S hubungan makan. P harus sebelum R, Q harus sebelum R, R sebelum S. Berapa urutan yang memenuhi semua petunjuk?
 
-A. waktu 7
-B. waktu 6
-C. waktu 5
-D. waktu 9
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 6
 
-**Kunci: B.** Makan di P berlangsung 1–2. Perjalanan tiga bagian berakhir di Q pada waktu 5, tepat saat makanan Q tersedia. Makan berikutnya 5–6, selesai enam. Mengabaikan waktu makan pertama atau perjalanan menghasilkan waktu terlalu awal. Angka ini model, bukan jadwal makan hewan nyata.
+**Kunci: B.** P dan Q berada pada dua posisi awal, boleh bertukar. R dan S tetap di posisi ketiga dan keempat. Ada P-Q-R-S dan Q-P-R-S.
 
-## 89. Sulit
-
-Tiga petak dapat dipakai hewan contoh bila mempunyai air DAN perlindungan. P: air ada, perlindungan tidak ada. Q: perlindungan ada, air belum diketahui. R: air dan perlindungan ada. Pernyataan yang tepat sekaligus menentukan pemeriksaan berikut ialah ....
-
-A. P dan R sudah memenuhi, Q tidak mungkin memenuhi
-B. R sudah memenuhi, P dan Q pasti sama-sama tidak mempunyai air
-C. R sudah memenuhi, P belum, Q perlu diperiksa airnya
-D. Q sudah memenuhi karena mempunyai satu kebutuhan yang dipastikan
-
-**Kunci: C.** R mempunyai dua syarat; P gagal pada perlindungan yang diketahui tidak ada. Q belum dipastikan karena airnya belum diperiksa, bukan otomatis tidak ada. Memeriksa air Q menutup kekosongan data yang relevan.
-
-## 90. Sulit
-
-Dalam permainan tebak jenis dari album pengamatan, ada tiga kemungkinan label burung. Daftar makanan yang tercatat berikut lengkap untuk album ini: X tercatat makan buah dan ulat, Y buah dan biji, Z ulat dan biji. Sekali membuka catatan hanya boleh bertanya ya/tidak apakah burung itu tercatat makan SATU jenis makanan. Banyak pertanyaan minimum yang menjamin jenisnya dapat ditentukan ialah ....
-
-A. 4 pertanyaan
-B. 1 pertanyaan
-C. 2 pertanyaan
-D. 3 pertanyaan
-
-**Kunci: C.** Satu pertanyaan ya/tidak hanya memisahkan dua kelompok jawaban, belum membedakan ketiga kemungkinan sekaligus. Dua cukup: tanya buah dan ulat. X menjawab ya/ya, Y ya/tidak, Z tidak/ya. Ini menebak label menurut album dengan daftar tetap, bukan menyimpulkan semua makanan hewan nyata dari satu percobaan.
-
-## 91. Sulit
-
-Pengamatan dua petak memakai total tepat 20 menit. Perjalanan antarpetak memerlukan 6 menit dan persiapan alat di tiap petak 2 menit. Dua petak diamati sama lama; tidak ada kegiatan yang bersamaan. Lama MENGAMATI di masing-masing petak ialah ....
-
-A. 8 menit
-B. 7 menit
-C. 10 menit
-D. 5 menit
-
-**Kunci: D.** Perjalanan enam dan dua persiapan masing-masing dua memakai sepuluh menit. Tersisa sepuluh untuk dua pengamatan sama lama, yaitu lima dan lima. Sepuluh per petak melupakan waktu perjalanan serta persiapan.
-
-## 92. Sulit
-
-Hewan contoh memerlukan 7 takar air pada model perencanaan. Di dekat perlindungan ada 5 takar yang terjangkau. Di seberang jalur tertutup ada 4 takar lain yang tidak dapat dijangkau. Jalur belum boleh dibuka. Tambahan air paling sedikit yang memperbaiki kekurangan yang dapat dipakai ialah ....
-
-A. 2 takar di tempat yang terjangkau
-B. 4 takar di tempat terjangkau sebagai jumlah minimum
-C. tidak perlu tambahan karena seluruh air berjumlah 9
-D. 2 takar di seberang jalur yang masih tertutup
-
-**Kunci: A.** Untuk kebutuhan ini hanya lima takar yang dapat dipakai, bukan seluruh sembilan. Kekurangan tujuh dikurangi lima ialah dua, dan tambahan itu harus terjangkau. Menambah di tempat tertutup tidak memperbaiki akses; empat di dekat perlindungan cukup tetapi bukan minimum.
-
-## 93. Sulit
-
-Daftar Senin memuat 6 burung bertanda A, B, C, D, E, F. Daftar Selasa memuat 5 burung, tiga di antaranya A, B, C, dan dua bertanda G, H. Pernyataan yang benar ialah ....
-
-A. 8 individu berbeda tercatat; belum terlihatnya D, E, F pada Selasa tidak membuktikan mati
-B. 8 individu berbeda tercatat dan D, E, F pasti mati
-C. 11 individu berbeda tercatat karena daftar hari berbeda
-D. 5 individu berbeda tercatat karena daftar terakhir menggantikan sejarah
-
-**Kunci: A.** Gabungan tanda adalah A sampai H, delapan individu. A/B/C tidak dihitung dua kali. Tiga yang tidak terlihat Selasa dapat berada di tempat lain atau luput diamati; daftar itu sendiri bukan bukti kematian.
-
-## 94. Sulit
-
-Persediaan daun X ada 4 jatah dan Y ada 3. Ulat contoh hanya dapat memakai X, sedangkan belalang dapat X atau Y; semuanya perlu satu jatah dalam model. Ada 5 ulat dan 2 belalang. Guru dapat menambah SATU jatah saja, memilih X atau Y. Pilihan yang dapat memenuhi semua ialah ....
-
-A. menambah X lalu memberikan semua Y kepada ulat
-B. tidak ada pilihan cukup karena kedua hewan harus makan X
-C. menambah X; 5 X untuk ulat dan 2 Y untuk belalang
-D. menambah Y; total delapan sudah cukup tanpa melihat jenis
-
-**Kunci: C.** Lima ulat membutuhkan lima X, sehingga kekurangan yang menentukan adalah satu X. Belalang dapat memakai dua Y yang sudah tersedia. Menambah Y memang menambah total, tetapi tidak mengganti makanan X yang wajib bagi ulat.
-
-## 95. Sulit
-
-Diagram semula mempunyai dua jalur makanan dari tumbuhan ke burung. Pengamatan baru menambahkan dua hubungan: katak juga memakan ulat dan burung juga memakan belalang. Semua hubungan lama tetap. Banyak jalur berbeda yang sekarang mengikuti panah dari tumbuhan hingga burung ialah .... 
-
-![Ilustrasi soal](gambar/hubungan-kebun.png)
+## 89. Sulit — ID 58218
 
 
 
-A. 3 jalur
-B. 2 jalur
-C. 4 jalur
-D. 5 jalur
+![Ilustrasi unsur habitat dan hubungan makan](gambar/revisi-sains2-habitat-089.png)
 
-**Kunci: C.** Jalurnya tumbuhan–ulat–burung; tumbuhan–ulat–katak–burung; tumbuhan–belalang–burung; tumbuhan–belalang–katak–burung. Dua hubungan baru memberi dua jalur tambahan tanpa membalik panah lama. Gambar menunjukkan keadaan awal, penambahan ditentukan oleh teks.
+ Tiga kartu habitat memiliki catatan isi pada tabel. Yang sudah terbukti membahas kedua kebutuhan dan yang masih perlu diperiksa adalah ...
 
-## 96. Sulit
+- **A.** P dan R sudah lengkap, Q pasti tidak lengkap.
+- **B.** Q sudah lengkap karena perlindungan ada.
+- **C.** R sudah lengkap; periksa keterangan air Q.
+- **D.** Semua kartu lengkap karena satu kebutuhan cukup.
 
-Dua tanaman sejenis sama umur diamati. P dapat dikunjungi hewan penyerbuk, Q diberi pelindung yang menghalangi kunjungan tetapi tetap memberi cahaya serta udara sesuai. Pada akhir, P berbuah, Q tidak. Mengapa pengamat masih perlu mencatat keadaan pelindung selain kunjungan hewan?
+**Kunci: C.** R memenuhi kedua isi. P diketahui kurang perlindungan. Q belum jelas airnya, sehingga hanya catatan air Q yang perlu diklarifikasi.
 
-A. pelindung mungkin juga mengubah keadaan lain, sehingga perbedaan hasil belum otomatis hanya akibat kunjungan
-B. buah P saja sudah mengukur seluruh pengaruh pelindung pada Q tanpa memeriksa Q
-C. cahaya dan udara yang dijaga berarti semua keadaan lain di dalam pelindung pasti sama
-D. foto hasil akhir menggantikan kebutuhan mencatat keadaan selama pelindung terpasang
+## 90. Sulit — ID 58220
 
-**Kunci: A.** Perbandingan lebih terarah bila kondisi selain kunjungan hewan tidak ikut berubah. Walau cahaya dan udara dijaga, pelindung mungkin memengaruhi hal lain seperti kelembapan atau akses perawatan. Data awal mendukung pertanyaan lanjutan, bukan kepastian sebab tunggal tanpa memeriksa batasnya.
 
-## 97. Sulit
 
-Pada pagi hari ada 8 hewan bertanda di petak. Empat terlihat lagi sore hari; dua tanda lain dipastikan sudah berpindah keluar. Dua sisanya tidak ditemukan, dan tidak ada bukti mati atau catatan perpindahannya. Kesimpulan yang menjaga batas informasi ialah ....
+![Ilustrasi unsur habitat dan hubungan makan](gambar/revisi-sains2-habitat-090.png)
 
-A. kedelapan pasti tetap di petak karena pernah terlihat pagi
-B. 6 pasti masih di petak karena hanya 2 diketahui keluar
-C. sedikitnya 4 masih terlihat di petak, 2 diketahui keluar, dan keadaan 2 belum dipastikan
-D. semua yang tidak terlihat pasti mati sehingga 4 mati
+ Perhatikan ciri tiga ilustrasi hewan X,Y,Z. Tersedia label burung, ikan, dan katak. Pasangan yang paling sesuai dengan ilustrasi contoh ialah ...
 
-**Kunci: C.** Empat mempunyai bukti keberadaan sore, dua mempunyai bukti keluar. Dua belum mempunyai lokasi atau keadaan yang dipastikan. Belum tercatat keluar tidak membuktikan tetap di petak; tidak terlihat juga tidak membuktikan mati.
+- **A.** X ikan, Y katak, Z burung.
+- **B.** X katak, Y burung, Z ikan.
+- **C.** X burung, Y ikan, Z katak.
+- **D.** X burung, Y katak, Z ikan.
 
-## 98. Sulit
+**Kunci: C.** Bulu dan sayap sesuai burung contoh; sisik dan sirip ikan contoh; kulit licin dan kaki katak contoh. Keterangan ini untuk ilustrasi, bukan semua ciri seluruh spesies.
 
-Pada peta model, A perlindungan tersambung ke D, D tersambung ke B tempat air dan ke C tempat makanan. Jalur A–D selalu terbuka. Dalam pengujian cadangan, salah satu D–B ATAU D–C akan ditutup, tidak keduanya. Satu sambungan tambahan yang membuat air dan makanan tetap terjangkau pada KEDUA kemungkinan penutupan ialah ....
+## 91. Sulit — ID 58222
 
-A. A–C
-B. A–D yang sudah ada
-C. A–B
-D. B–C
+Halaman buku habitat memuat dua puluh kotak satuan. Enam kotak untuk ilustrasi tumbuhan; dua kotak masing-masing untuk judul dan sumber. Sisa ruang dibagi sama untuk gambar hewan dan unsur tak hidup. Berapa kotak tiap bagian sisa?
 
-**Kunci: D.** Dengan tambahan B–C, saat D–B tutup, air B dapat dicapai lewat D–C–B. Saat D–C tutup, makanan C dicapai lewat D–B–C. A–B hanya menyelamatkan cabang B, A–C hanya cabang C; mengulang A–D tidak menambah jalan cadangan. Ini pengujian peta, bukan instruksi memakai jalur nyata tertutup.
+- **A.** 6
+- **B.** 8
+- **C.** 10
+- **D.** 5
 
-## 99. Sulit
+**Kunci: D.** Enam + dua + dua = sepuluh kotak terpakai. Sisa sepuluh dibagi dua sama besar, sehingga lima kotak per bagian.
 
-Dalam permainan kartu habitat, tiap putaran mengikuti aturan ini: jumlah ulat putaran berikut berkurang 1 bila burung saat ini sedikitnya 2; jika burung kurang dari 2, ulat bertambah 1. Burung tetap 2 pada putaran 1, lalu menjadi 1 pada putaran 2. Ulat mula-mula 4 pada putaran 1. Banyak ulat pada putaran 2 dan 3 ialah ....
+## 92. Sulit — ID 58224
 
-A. 4 lalu 3
-B. 5 lalu 6
-C. 3 lalu 4
-D. 3 lalu 2
+Buku membutuhkan tujuh label penjelas habitat. Lima label sudah sesuai, empat label lain berisi judul dekorasi yang tidak termasuk penjelasan. Berapa label penjelas tambahan masih diperlukan?
 
-**Kunci: C.** Dari putaran 1 ke 2 dipakai burung saat putaran 1, yaitu dua, sehingga ulat 4−1=3. Dari 2 ke 3 burung saat putaran 2 hanya satu, sehingga ulat 3+1=4. Perubahan burung tidak diterapkan mundur. Aturan kartu bukan rumus pasti populasi hewan nyata.
+- **A.** 2
+- **B.** 0
+- **C.** 4
+- **D.** 7
 
-## 100. Sulit
+**Kunci: A.** Hanya lima label memenuhi jenis yang diminta. Kebutuhan tujuh dikurangi lima adalah dua. Label dekorasi bukan penjelasan habitat.
 
-Tiga rancangan petak harus memenuhi makanan, air, dan perlindungan. P sudah mempunyai makanan serta perlindungan, kurang air. Q mempunyai makanan serta air, kurang perlindungan. R hanya mempunyai perlindungan. Sekali perbaikan menambah SATU kebutuhan pada SATU petak. Perbaikan paling sedikit untuk membuat sedikitnya DUA petak lengkap ialah ....
+## 93. Sulit — ID 58226
 
-A. 1 perbaikan: air P saja
-B. 2 perbaikan: makanan R dan air R
-C. 3 perbaikan sebagai minimum: air P, makanan R, air R
-D. 2 perbaikan: air P dan perlindungan Q
+Dua daftar ilustrasi habitat: daftar P berlabel A,B,C,D,E,F; daftar Q berlabel A,B,C,G,H. Semua label berbeda merujuk jenis contoh berbeda. Berapa jenis pada gabungan, dan apakah hilangnya D,E,F dari daftar Q berarti jenis itu tidak ada di alam?
 
-**Kunci: D.** P dan Q masing-masing kurang satu sehingga dua perbaikan dapat melengkapi keduanya. Satu perbaikan paling banyak melengkapi satu petak. R memerlukan dua sendiri, sehingga memperbaiki R saja belum memberi dua petak lengkap; memilih P dan R perlu tiga, bukan minimum.
+- **A.** 8; tidak, daftar Q saja tidak membuktikan ketiadaan di alam.
+- **B.** 8; D,E,F pasti punah.
+- **C.** 11; kedua daftar tidak boleh memiliki jenis sama.
+- **D.** 5; daftar Q menggantikan seluruh daftar P.
+
+**Kunci: A.** Gabungan label A–H delapan, karena A/B/C dihitung sekali. Daftar buku tidak membuktikan semua jenis yang ada atau tidak ada di alam.
+
+## 94. Sulit — ID 58228
+
+
+
+![Ilustrasi unsur habitat dan hubungan makan](gambar/revisi-sains2-habitat-094.png)
+
+ Setiap gambar pada poster harus diberi label jenis yang tepat; tabel menunjukkan gambar dan label yang tersedia. Jika boleh menambah satu label, mana membuat semua gambar bisa diberi label jenis yang tepat?
+
+- **A.** Tambahkan satu label tumbuhan karena jumlah total cukup.
+- **B.** Gunakan label tumbuhan untuk gambar hewan kelima.
+- **C.** Tambahkan satu label hewan; lima untuk hewan, dua untuk tumbuhan.
+- **D.** Tidak ada pilihan karena hewan dan tumbuhan memiliki label sama.
+
+**Kunci: C.** Lima gambar hewan memerlukan lima label hewan, saat ini baru empat. Dua gambar tumbuhan sudah bisa diberi dua dari tiga label. Tambah satu label hewan memenuhi semua kebutuhan gambar.
+
+## 95. Sulit — ID 58230
+
+
+
+![Ilustrasi unsur habitat dan hubungan makan](gambar/hubungan-kebun.png)
+
+ Dalam dua contoh rantai makanan dari tumbuhan ke burung, satu melalui ulat dan satu melalui belalang serta katak. Jika setiap nama makhluk hidup ditulis sekali dalam daftar gabungan, berapa nama berbeda dan berapa nama yang muncul pada kedua rantai?
+
+- **A.** 7 berbeda, 2 pada keduanya.
+- **B.** 5 berbeda, 3 pada keduanya.
+- **C.** 5 berbeda, 2 pada keduanya.
+- **D.** 4 berbeda, 1 pada keduanya.
+
+**Kunci: C.** Daftarnya tumbuhan, ulat, belalang, katak, burung, total lima. Tumbuhan dan burung muncul pada kedua rantai. Ini pembacaan model, bukan perubahan hubungan makan.
+
+## 96. Sulit — ID 58232
+
+Buku A memuat gambar bunga dan lebah, buku B menampilkan bunga dan buah, tetapi tidak ada keterangan bahwa dua gambar berasal dari tumbuhan yang sama atau urutan kejadian yang sama. Apa yang belum dapat disimpulkan?
+
+- **A.** Bahwa lebah dalam A menyebabkan terbentuknya buah dalam B.
+- **B.** Bahwa A menggambarkan bunga dan lebah.
+- **C.** Bahwa B memperlihatkan buah.
+- **D.** Bahwa kedua buku memuat ilustrasi tumbuhan.
+
+**Kunci: A.** Hubungan sebab-akibat pada dua gambar terpisah tidak dapat ditetapkan tanpa kaitan dan bukti. Gambar hanya memberi informasi tentang yang ditampilkan.
+
+## 97. Sulit — ID 58234
+
+Satu daftar berisi delapan label kartu hewan. Empat diperoleh kembali pada daftar contoh baru, dua ditandai sebagai tidak termasuk contoh baru, dua lainnya belum diperiksa. Ringkasan paling tepat ialah ...
+
+- **A.** Enam pasti tercantum karena hanya dua tidak termasuk.
+- **B.** Empat yang tidak terlihat pasti sama dengan dua yang dikeluarkan.
+- **C.** Empat tercantum, dua tidak termasuk, status dua belum diketahui.
+- **D.** Delapan pasti tercantum karena label awal sudah ada.
+
+**Kunci: C.** Empat dan dua memiliki bukti berbeda. Dua status belum diperiksa tidak dapat dinyatakan tercantum maupun tidak tercantum.
+
+## 98. Sulit — ID 58236
+
+Poster membutuhkan keterangan air dan perlindungan. A memuat air saja, B perlindungan saja, C keduanya, D hanya judul. Guru harus memilih satu kartu dan memperoleh kedua informasi. Kartu mana memenuhi syarat?
+
+- **A.** A saja
+- **B.** B saja
+- **C.** D saja
+- **D.** C saja
+
+**Kunci: D.** C mencakup kedua topik. A/B hanya satu, judul D tidak menjelaskan salah satunya secara langsung.
+
+## 99. Sulit — ID 58238
+
+Papan mula-mula memiliki empat gambar tumbuhan dan tiga gambar hewan. Guru menambahkan dua gambar tumbuhan untuk memperjelas contoh, lalu mengganti satu gambar tumbuhan dengan gambar hewan. Jumlah akhir gambar tumbuhan dan hewan ialah ...
+
+- **A.** 6 tumbuhan dan 3 hewan
+- **B.** 4 tumbuhan dan 5 hewan
+- **C.** 5 tumbuhan dan 4 hewan
+- **D.** 3 tumbuhan dan 6 hewan
+
+**Kunci: C.** Tumbuhan 4+2−1=5. Hewan 3+1=4. Ini perubahan isi ilustrasi, bukan perubahan populasi di habitat nyata.
+
+## 100. Sulit — ID 58240
+
+Tiga poster habitat harus memuat keterangan makanan, air, perlindungan. P sudah memiliki makanan dan perlindungan; Q makanan dan air; R perlindungan saja. Satu perbaikan menambahkan satu keterangan yang benar pada satu poster. Minimum perbaikan agar dua poster lengkap ialah ...
+
+- **A.** 1; tambah keterangan air P saja.
+- **B.** 2; tambah makanan dan air R saja.
+- **C.** 3 sebagai minimum; lengkapi P dan R.
+- **D.** 2; tambah keterangan air P dan perlindungan Q.
+
+**Kunci: D.** P dan Q masing-masing kurang satu keterangan; dua tambahan melengkapi keduanya. Satu tambahan paling banyak melengkapi satu poster, sedangkan melengkapi R saja membutuhkan dua.

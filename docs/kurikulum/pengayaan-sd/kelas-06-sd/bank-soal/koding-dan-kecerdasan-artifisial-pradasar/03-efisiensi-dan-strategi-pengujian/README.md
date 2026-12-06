@@ -7,3 +7,11 @@
 5. [Kurasi](KURASI.json), [bukti impor](import-receipt.json), [status pemeriksaan](review.json), [checksum](impor.csv.sha256).
 6. [Kurikulum](../../../koding-dan-kecerdasan-artifisial-pradasar.md), [riset](../../RESEARCH-TAHAP-9.md), [ringkasan tahap](../../TAHAP-9.md), [katalog mapel](../README.md).
 7. Aturan program, biaya langkah, kebijakan dan skor mengikuti simulasi yang dijelaskan. Skor yakin bukan peluang benar yang terkalibrasi. Anak tidak diminta membuat akun AI atau membagikan rahasia; kegiatan memakai data rekaan dan pendampingan.
+
+
+<!-- shared-language-20261204-317 -->
+
+## Sinkronisasi ID bersama — tahap 317
+
+1. 12 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 88 baris lain tidak berubah pada tahap ini. Kumulatif 12 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-317.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

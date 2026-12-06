@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "c84f18f989a23050f9f1f48714079ec9151224ca8cd2fac66a53af87559fb79c",
+  "questions_read": 100,
+  "questions_reauthored": 64,
+  "questions_retained": 36,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "7629e6baa43454cbbbfbd7ad4cf1a07cab61f27962c83e5367e22d10e0590226",
+  "findings": "Read all 100 original and final items. Rework template language; strengthen 16 difficult items on paper-only rectangular cover, fictional card feature minimisation, distinct source support, required review scheduling, contributions, consent status, counting sharing events, final vs trial assistance, budget and scope, intersection bounds, version validity, accessibility, source update dependency, missing checks, paper copies and version groups. No real personal data, secrets, redaction implementation, account bypass, exploitation, impersonation or evasion. All sharing/permission rules explicitly classroom toy models; trusted adult support. #61 image retained but paper-only not digital guarantee; #62 abstract colour/shape/size not real demographic matching. Preserve shared SD4-SMP7 scopes.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      61,
+      97
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      66,
+      67,
+      95
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "4ba361018abe1ff4105363f1f95b23da1ea1e31041698c07e6ec26d086fdf11a",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "dc0196cb7ee338467d541631250deac98cffb71e4016f9881fcf01c3a1deb2f3",
+    "media_native_sha256": "67ab4c94ff256bbe8a1c430092e5ae9b353ec4da0a1440fbb0c2c14a3a51d70e",
+    "media_design_sha256": "a38f63a3b73dd027c20e95557a947d04ad696ae7ece7b451f084a10f527fe78d",
+    "visual_review": "Three new diagrams and two original graphics visually read, source and native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "Original RESEARCH.md semester2 unit8, local enrichment below official Fase C",
+    "support_sources": [
+      "https://www.unicef.org/innocenti/reports/policy-guidance-ai-children",
+      "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+      "https://kurikulum.kemendikdasmen.go.id/koding-ka"
+    ],
+    "guide_read": "Original research on child privacy, safety, transparency, source verification and human guidance; original UNICEF and UNESCO summaries and adapted acknowledgment concepts, not legal rules or account age limits; local Fase B enrichment, not claimed mandatory national programming curriculum."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic consent and honest use,30 applied school scenarios,40 multi-constraint and ethical reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 280 shared rows across four packets.",
+    "Editorial tier and reasoning checks; no empirical Olympiad calibration."
+  ]
+}

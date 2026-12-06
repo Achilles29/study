@@ -1,0 +1,42 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "79ea43f2570cfd9c2c9eb2fa3e5681090448a483117543f47fa759cc28b502cf",
+  "questions_read": 100,
+  "questions_reauthored": 58,
+  "questions_retained": 42,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "7608f8c632e5a47b62e28253d56782ae9a98a9e1228e9cb15e09c3959113c3e6",
+  "findings": "Read all100 original prompts, options, keys and explanations. 42 confirmed and retained,58 revised. Correct repeated malformed P ada wording, #31 diagram has fifth Q→B arrow omitted in original prompt, #62 previously depended on prior question, #87 energy categories made nonoverlapping and fictional, #96 clarify eight records vs six distinct relationships. Strengthen hard routes, coverage, density, proportions, evidence and bounds. Food web legend and limited model explicit; no harmful bio procedures, real ecological alteration or demographic predictions. 48 shared foundational IDs SD5/6 and SMP7 IPA,144 aliases. Original graphic kept.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      31
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "12ca45b59f66807e9268220edc25aea752a7188b2d78efdc39b139ff7ee6a166",
+    "visual_review": "Graph P→A,P→B,Q→B,A→C,B→C; visually read and native/source pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-04-sd/pengayaan-sains-olimpiade-ipa.md",
+    "source": "Local Fase B enrichment semester1 unit4 and RESEARCH; NOAA aquatic food webs, NGSS matter cycles, NatGeo energy transfer. Conceptual ecological models only; no manipulation of living organisms, real habitat interventions or claims about specific future populations.",
+    "support_sources": [
+      "https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs",
+      "https://www.nextgenscience.org/pe/5-ls2-1-ecosystems-interactions-energy-and-dynamics",
+      "https://education.nationalgeographic.org/resource/energy-transfer-ecosystems/"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 ecosystem basics,30 applied diagram and evidence,40 bounded reachability, counts, coverage, density, model limitations",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs with 144 aliases across three packets.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

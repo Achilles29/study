@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "770bc17bef8d9c84b70202a7b73c5a08b176dacaf05ac3ace635023b0e7a8182",
+  "scope": "Independent rereading and enumeration of 40 challenging paper-grid and floor pattern questions: positions, transformations, combinations, timing, evidence, symbolic graphs and marker games. Native images checked; no actual movement safety or path prescriptions.",
+  "records": [
+    {
+      "number": 61,
+      "id": 42762,
+      "key": "B",
+      "answer": "Nia ke 1, Oki ke 6, Rafi ke 7; total 5 petak",
+      "reason": "Tiga awal (2,3,8) dipasangkan ke permutasi (1,6,7). Minimum jumlah selisih mutlak adalah 5, pilihan ini unik."
+    },
+    {
+      "number": 62,
+      "id": 42764,
+      "key": "A",
+      "answer": "10 tanda",
+      "reason": "Tiga garis punya tiga titik nonpusat masing-masing yang tidak tumpang, ditambah satu pusat, total 10."
+    },
+    {
+      "number": 63,
+      "id": 42766,
+      "key": "D",
+      "answer": "2 tanda: A2 dan C3",
+      "reason": "Orbit sudut memerlukan C3, orbit tengah atas-bawah memerlukan A2. Tidak ada orbit lain terisi sebagian."
+    },
+    {
+      "number": 64,
+      "id": 42768,
+      "key": "D",
+      "answer": "2 petak",
+      "reason": "Lebar isi 11−1−2=8; 3 sela bulat maksimal dua. Kedalaman isi 9−2−1=6 cukup untuk dua sela."
+    },
+    {
+      "number": 65,
+      "id": 42770,
+      "key": "D",
+      "answer": "6",
+      "reason": "Empat nama memberi enam pasangan; membalik urutan semua memerlukan satu inversi tiap pasangan, enam pertukaran bertetangga."
+    },
+    {
+      "number": 66,
+      "id": 42772,
+      "key": "D",
+      "answer": "12",
+      "reason": "Posisi1 tetap Nia; dua tempat A tersisa dapat diisi dua cara, tiga B mempunyai enam permutasi, total12."
+    },
+    {
+      "number": 67,
+      "id": 42774,
+      "key": "B",
+      "answer": "Hitungan 2",
+      "reason": "Pada animasi T dilalui A hitungan1, C hitungan2, B perlu satu sebelum T. Mulai2 mencapai T3 dan akhir4."
+    },
+    {
+      "number": 68,
+      "id": 42776,
+      "key": "C",
+      "answer": "3",
+      "reason": "Dua kartu harus berpindah dan tujuan keduanya awalnya terisi. Gunakan tempat kosong sebagai selingan, memerlukan tiga gerakan."
+    },
+    {
+      "number": 69,
+      "id": 42778,
+      "key": "A",
+      "answer": "kiri 1 dan 4; kanan 2 dan 3",
+      "reason": "Pasangan berbeda berjumlah lima hanya 1/4,2/3; minimum kiri1 lebih kecil daripada kanan2."
+    },
+    {
+      "number": 70,
+      "id": 42780,
+      "key": "C",
+      "answer": "7",
+      "reason": "Pada kisi gambar, jarak minimum A1 ke C2 tiga; C2 ke A4 empat. Ada rangkaian tujuh langkah yang tidak masuk A2/A3."
+    },
+    {
+      "number": 71,
+      "id": 42782,
+      "key": "A",
+      "answer": "3 dan 5",
+      "reason": "Dua himpunan kolom masing-masing tiga dapat berimpit seluruhnya (3) atau mencakup lima kolom maksimal."
+    },
+    {
+      "number": 72,
+      "id": 42784,
+      "key": "D",
+      "answer": "C",
+      "reason": "Derajat ganjil terdapat A dan C saja; lintasan memakai lima sisi sekali yang dimulai A harus berakhir C."
+    },
+    {
+      "number": 73,
+      "id": 42786,
+      "key": "D",
+      "answer": "Tidak; perjalanan ke C3 selalu berjumlah genap, dari 4 langkah terpendek lalu tambahan berpasangan",
+      "reason": "Jumlah koordinat paritas sama bagi A1 dan C3, tiap langkah membalik paritas. Waktu ganjil lima mustahil."
+    },
+    {
+      "number": 74,
+      "id": 42788,
+      "key": "A",
+      "answer": "A–C–A–B–C–A; 5 hitungan",
+      "reason": "B paling awal pada3 membutuhkan dua langkah awal kembali A, lalu B; kembali A dari B membutuhkan dua tambahan."
+    },
+    {
+      "number": 75,
+      "id": 42790,
+      "key": "A",
+      "answer": "C4, D2, A1",
+      "reason": "Refleksi pada 4×4 memberi (r,5-c), rotasi searah menghasilkan (5-c,5-r); terapkan pada P,Q,R."
+    },
+    {
+      "number": 76,
+      "id": 42792,
+      "key": "D",
+      "answer": "3",
+      "reason": "Tiga kartu terpisah minimal satu kosong dalam lima tempat memaksa 1,3,5. Tiga dari enam permutasi menempatkan Nia lebih awal Oki."
+    },
+    {
+      "number": 77,
+      "id": 42794,
+      "key": "D",
+      "answer": "3",
+      "reason": "Enumerasi pasangan sisi tanpa tumpang: tiga tegak, dua mendatar kiri dan satu tegak kanan, atau tegak kiri dan dua mendatar kanan."
+    },
+    {
+      "number": 78,
+      "id": 42796,
+      "key": "C",
+      "answer": "6",
+      "reason": "Pemilihan kolom yang belum digunakan pada tiap baris menghasilkan 3×2×1=6 kumpulan."
+    },
+    {
+      "number": 79,
+      "id": 42798,
+      "key": "B",
+      "answer": "19 dan 17",
+      "reason": "24 sisi per enam petak terpisah dikurangi lima sisi bersama pada 1×6 atau tujuh pada 2×3 memberi 19/17."
+    },
+    {
+      "number": 80,
+      "id": 42800,
+      "key": "A",
+      "answer": "A–C–B",
+      "reason": "Pergerakan siklik tanpa menyalip hanya dapat menghasilkan rotasi ABC, BCA, CAB. ACB bukan rotasi."
+    },
+    {
+      "number": 81,
+      "id": 42802,
+      "key": "B",
+      "answer": "P dan Q; 8 petak",
+      "reason": "Jumlah perkomponen P+Q (3,3,1,1) memenuhi 1..3 dengan total8; pasangan sah lain R+S total11."
+    },
+    {
+      "number": 82,
+      "id": 42804,
+      "key": "C",
+      "answer": "2 belokan",
+      "reason": "Dua ruas dengan satu belokan hanya melewati tepi atas/kanan atau kiri/bawah dan tidak B3; tiga ruas yang lewat kolom3 memenuhi."
+    },
+    {
+      "number": 83,
+      "id": 42806,
+      "key": "B",
+      "answer": "2 pasangan",
+      "reason": "Setiap dari dua Biru menyumbang paling banyak dua pasangan berbeda warna, maksimum empat dari enam sehingga sisa minimal dua."
+    },
+    {
+      "number": 84,
+      "id": 42808,
+      "key": "C",
+      "answer": "4",
+      "reason": "Dua titik pada sumbu B3/D3 ditambah satu dari tiga pasangan samping, atau dua pasangan samping B/D, total empat."
+    },
+    {
+      "number": 85,
+      "id": 42810,
+      "key": "D",
+      "answer": "putar B; lebar B menjadi 2 dan dalamnya 3",
+      "reason": "Lebar semula 2+3+4+2=11; rotasi B menjadikannya10, kedalaman 3. Rotasi C berkedalaman4 melanggar."
+    },
+    {
+      "number": 86,
+      "id": 42812,
+      "key": "A",
+      "answer": "9 petak, berakhir C",
+      "reason": "Seluruh cabang harus dikunjungi. Biaya dua arah 12, hilangkan kepulangan cabang terakhir yang paling panjang 3, hasil9."
+    },
+    {
+      "number": 87,
+      "id": 42814,
+      "key": "C",
+      "answer": "3 petak; 3 pilihan",
+      "reason": "Sela total10, tiga sela bulat minimum terbaik3. Satu sela harus4 dan dua sela3, terdapat tiga permutasi."
+    },
+    {
+      "number": 88,
+      "id": 42816,
+      "key": "C",
+      "answer": "A1",
+      "reason": "Kolom tengah lengkap; dua tanda luar masing-masing pada baris A/C dan kolom1/3, sehingga hanya A1+C3 atau A3+C1."
+    },
+    {
+      "number": 89,
+      "id": 42818,
+      "key": "B",
+      "answer": "P=1, Q=2, R=1 kartu",
+      "reason": "Cadangan di tengah dapat mengisi sisi mana pun dalam satu langkah dan tetap menyisakan satu di tengah."
+    },
+    {
+      "number": 90,
+      "id": 42820,
+      "key": "C",
+      "answer": "3 garis",
+      "reason": "Graf kertas memiliki tiga jalur sisi-terpisah dari A ke C, masing-masing harus terputus. Tiga penghapusan pada A mencukupi."
+    },
+    {
+      "number": 91,
+      "id": 42822,
+      "key": "B",
+      "answer": "1 atau 5",
+      "reason": "Coba setiap k 1..5, susunan k,k+2,k+5; k2 mengenai4, k3 mengenai8, k4 mengenai4; k1/k5 sah."
+    },
+    {
+      "number": 92,
+      "id": 42824,
+      "key": "B",
+      "answer": "8 tanda",
+      "reason": "Dua refleksi pada kisi genap membentuk orbit empat titik berbeda; jumlah wajib kelipatan empat, hanya8 pada opsi."
+    },
+    {
+      "number": 93,
+      "id": 42826,
+      "key": "C",
+      "answer": "12 petak; 5 pilihan titik",
+      "reason": "Jumlah jarak ke1/9 minimal8 pada intervalnya, dan ke3/7 minimal4 pada interval 3..7; irisan lima titik, total12."
+    },
+    {
+      "number": 94,
+      "id": 42828,
+      "key": "C",
+      "answer": "8",
+      "reason": "Semua susunan enam perpindahan tiga kanan dan tiga bawah ada20; yang melalui B2 adalah 2 cara masuk dan6 cara meneruskan=12; sisa8."
+    },
+    {
+      "number": 95,
+      "id": 42830,
+      "key": "D",
+      "answer": "B1",
+      "reason": "Empat citra B1 adalah B1,B3,A2,C2. Titik sudut A1/A3 memiliki dua, titik pusat satu."
+    },
+    {
+      "number": 96,
+      "id": 42832,
+      "key": "A",
+      "answer": "2 langkah; 2 rencana",
+      "reason": "Semua perlu dua sisi untuk ke seberang dan tidak boleh diam dalam dua langkah; perpindahan yang sah seragam arah, dua kemungkinan."
+    },
+    {
+      "number": 97,
+      "id": 42834,
+      "key": "B",
+      "answer": "Tiba hitungan 5; 3 perpindahan dan 2 diam.",
+      "reason": "Rute langsung tiga perpindahan, B2 baru tersedia3, tiba5. Tanpa B2 memerlukan lima perpindahan, sehingga pada waktu sama 3 gerak lebih sedikit."
+    },
+    {
+      "number": 98,
+      "id": 42836,
+      "key": "D",
+      "answer": "36",
+      "reason": "Pulangan empat langkah dibagi dua pasang horizontal, dua pasang vertikal, atau satu dari masing-masing arah; 6+6+24=36."
+    },
+    {
+      "number": 99,
+      "id": 42838,
+      "key": "A",
+      "answer": "A3 dan C1",
+      "reason": "Truth table A1 111, A3 101, C1 011, C3 000; tepat dua benar pada A3 dan C1."
+    },
+    {
+      "number": 100,
+      "id": 42840,
+      "key": "C",
+      "answer": "Hitungan 1 dan 4",
+      "reason": "Kartu O harus meninggalkan A2 saat N tiba1; C2 ditempati R pada3 sehingga O harus menunda perpindahan kedua sampai4."
+    }
+  ]
+}

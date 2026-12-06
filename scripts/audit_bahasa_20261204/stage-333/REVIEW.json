@@ -1,0 +1,43 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "920c6579a3898de46fedb8b0286ba1ce607b71dffb79595fd66412f95ecac85f",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "questions_retained": 0,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "Read all 100 originals and revised items, all 20 original scripts, 20 small ASR and 10 medium ASR. Keep 20 audio source files and 100 references exact. Small #9 check vs checked and #12 bitter vs bigger resolved by medium; gray/grey, its/it s, centimetres/centimeters and numeral renderings are harmless. Reauthor all 100 English prompts/options with Indonesian explanations, with more natural context, no revealed transcript, more related distractors. Hard items combine original presentation information with explicitly hypothetical changed counts, conditions, known skill and readiness, schedule bounds, plan status, and limited evidence. Ordinary school objects, non-dual plant observation, fictional travel, safe food poster vocabulary. No human listening/browser certification.",
+  "audio": {
+    "source_audio_retained": 100,
+    "unique_recordings": 20,
+    "manifest_sha256": "c67e72c5d0171bc7f5a6e9719163804bdefbccb6f08e4bbd441ca812eb18d905",
+    "source_and_native_files_verified": true,
+    "source_transcript_records_reviewed": 20,
+    "medium_transcript_records_reviewed": 10,
+    "ffmpeg_decodes": 20,
+    "human_listening_claim": false
+  },
+  "images": {
+    "source_image_references": 0,
+    "new_images": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/bahasa-inggris.md",
+    "source": "Local semester2 topic4 Fase B and original subject RESEARCH/packet README/audio review. Original cited official 2025 Bahasa Inggris guide, no claim latest legal standard.",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/33628/1/3.%20Final%20Panduan%20Mata%20Pelajaran%20Bahasa%20Inggris_12_09_2025_Revisi%203.pdf"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct aural facts,30 relations and context,40 evidence, multistep inference, synthesis and careful evaluation",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 20 original audio recordings and 100 original references verified. No shared alias rows.",
+    "No human-auditory certification; source/native SHA-256, original ASR transcripts and current decode/render checks.",
+    "Editorial difficulty, not empirical competition calibration."
+  ]
+}

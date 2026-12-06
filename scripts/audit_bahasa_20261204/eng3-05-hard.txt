@@ -1,0 +1,40 @@
+61|A|Image: A long ears/white fur/short tail, B gray, C short ears, D long tail. All three predicates only A.
+62|the child with short hair and a red bag|Short hair matches Lina,Rafi; red bag matches Lina,Nala. Intersection Lina; each single feature insufficient.
+63|a red collar is new; fur and tail colours stay the same|Old (white,black,no collar) to new (white,black,red collar). Only third field changes.
+64|Milo membantah aturan 1; Luma membantah aturan 2|In fictional world wings(Milo)=true, flies=false contradicts wings⇒flies. Luma no wings but flies contradicts no wings⇒not flies.
+65|red|White Piko cannot red or blue =>green. Black Momo=blue. Distinct three colors leave red for Tutu.
+66|My hat is blue. Nala's scarf is yellow.|Nala's my scarf yellow; your hat blue refers recipient Rafi. Rafi reporting my hat, Nala's scarf.
+67|ears: white→black; paws: black→white|Source tuple ears black,paws white,body grey; draft white,black,grey. Exactly first two fields correction.
+68|Ari|Round glasses filters Ari,Beni, then not short eliminates Beni. Candra no glasses fails first.
+69|quiet while reading → answers the teacher → talks with friends|Answer explicitly after reading; break starts after answer; talk during break. Quiet only reading state.
+70|large→small; long tail→short tail|Requested target small white short ears short tail. Draft large white short ears long tail. Correct size and tail only.
+71|pertahankan contoh sabar Lia; contoh membantu milik Sari; sifat Dito belum cukup didukung|Lia waiting verified; Sari gives paper not Dito. Holding own paper isn't evidence of helping or not helping generally.
+72|catatan perancang memastikan A dan B menggambarkan tokoh yang sama tanpa perubahan ciri|Combining observations requires same fictional design state. Shared background/clothes/print size doesn't ensure identity or unchanged attributes.
+73|P dan Q dapat cocok sendiri, tetapi tidak dapat bersama-sama memenuhi R|Left spot and right spot possible together if no count bound; exact one excludes their conjunction, not each separately.
+74|naskah cerita menyatakan Nia adalah nama panggilan Rani|Direct fictional name mapping identity, identical appearance not sufficient to establish identity.
+75|red body, yellow wings, blue tail|Initial red/body blue/wings yellow/tail; exchange latter two, keep red body.
+76|Lina: long hair, no glasses; Rina: short hair, glasses|Long hair Lina and short Rina; wears glasses Rina, Lina does not. Four facts preserved.
+77|Tutu; warna bulunya belum diberikan|Cats Momo,Tutu; large excluded Momo, only small Tutu. No color provided.
+78|a donkey with long ears that is not a rabbit|Universal claim long ears⇒rabbit contradicted by long ears nonrabbit donkey. More rabbit examples don't refute.
+79|dua bagian; eye colour unknown tetap sah|Hat red→blue; glasses same round present. Thus stays red/removed both wrong; eye color still unknown.
+80|two red, three blue; five spots in all|4 red2 blue→2 red4 blue recolor→2 red3 blue removing one blue; total5.
+81|Does the person wear glasses?|Illustrated A/C short hair survive. No glasses selects A, C has glasses. Other queries either remove both or select C.
+82|P cocok; kalung merah tidak membatalkan dua ciri yang diminta|Positive white body and black ears matches P; no statement against collar. Q/R fail one criterion.
+83|R|Required actor Beni, today, helping. R lent ruler meets all; P yesterday, Q Rafi, S hat not behavior.
+84|A has two; B has the most.|Counts1,2,3 unique and C<A<B; hence C1 A2 B3.
+85|short hair milik Rafi; long ears dan grey fur milik mainan kelincinya|He refers boy Rafi. His toy rabbit introduces a different entity, it refers rabbit. Possessive does not transfer attributes.
+86|S|Target difference exactly ear shape: P(red,long,round), S(red,long,pointed); Q changes tail,R body.
+87|warna ears dan paws teramati; warna body masih dugaan|Visible ears black and paws white, covered body no color evidence; no generalization to covered region.
+88|A→B: hat added; B→C: hair becomes short|A(long,no hat) to B(long,green hat) adds hat; B to C(short,green hat) changes hair only.
+89|green wings, green tail, green body|Tail copies body's green first; wings copy current tail green second; unchanged body green.
+90|Nala–Rafi–Dito–Lina|Inequalities Nala<Rafi, Rafi<Dito, Dito<Lina; all four ordered uniquely.
+91|Kuki; brown; short; not given|Text supplies name Kuki, brown fur, short tail; food field not mentioned.
+92|Has it got a red beak and yellow wings?|Image Q red/yellow; P red/blue; S black/yellow; R black/blue. Conjunction distinguishes Q only.
+93|P, karena menyambut murid baru ialah tindakan Sari|Actor Sari welcomes new pupil (direct friendly behavior); Tia action unrelated to Sari, coat color no evidence.
+94|two cats with white tails; one dog with a black tail; one dog with a white tail|Start cats white-tail3, dogs black-tail2. Remove one each =>2,1. Add dog white-tail1 =>total4.
+95|P dan Q berbeda pada telinga; R membahas ekor|Same fictional state and same ears mutually exclusive long/short by stipulated rule. R tail doesn't resolve.
+96|A gagal pada kalung; B gagal pada ekor; C memenuhi keduanya|Red collar rejects A blue; not short tail rejects B; C red,long meets both.
+97|hair dari Q dan hat dari P|Source long hair yellow hat. Q long correct but blue wrong; P yellow correct but short wrong.
+98|three with only a hat; two with neither|Hat only=6−3=3; union=6+5−3=8; neither10−8=2.
+99|blue wings, blue tail, white body|Must nonred wings, same tail as wings, white body. Three other alternatives each fail one distinct constraint.
+100|Add a blue hat; keep the short hair and round glasses.|Target change no hat→blue hat, retain short hair and round glasses. All other options change preserved fields or omit target.

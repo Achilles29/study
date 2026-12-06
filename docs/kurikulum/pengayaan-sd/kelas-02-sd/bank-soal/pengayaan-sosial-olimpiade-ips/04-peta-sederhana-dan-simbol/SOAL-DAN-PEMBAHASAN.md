@@ -1,1219 +1,1187 @@
-## 1. Mudah
+# Peta sederhana dan simbol — revisi bahasa 4 Desember 2026
+
+Materi ini melatih pembacaan simbol dan legenda, orientasi mata angin pada kertas, judul, skala dan batas informasi peta, serta konsistensi dan kelengkapan keterangan.
+
+## 1. Mudah — ID 65642
 
 Pada denah, gambar kecil dipakai untuk mewakili tempat. Gambar pengganti itu disebut ...
 
-A. jadwal
-B. cuaca
-C. suara
-D. simbol
+- **A.** jadwal
+- **B.** cuaca
+- **C.** suara
+- **D.** simbol
 
 **Kunci: D.** Simbol mewakili suatu tempat atau unsur pada peta. Artinya perlu diketahui melalui keterangan, bukan selalu ditebak dari bentuknya.
 
-## 2. Mudah
+## 2. Mudah — ID 65644
 
 Rani menemukan tanda segitiga pada peta tetapi belum tahu artinya. Bagian yang perlu dibaca ialah ...
 
-A. tanggal lahir penonton
-B. daftar harga makanan
-C. legenda atau kunci simbol
-D. nama pembuat tas
+- **A.** tanggal lahir penonton
+- **B.** daftar harga makanan
+- **C.** legenda atau kunci simbol
+- **D.** nama pembuat tas
 
 **Kunci: C.** Legenda menerangkan arti simbol pada peta tersebut. Bentuk yang sama dapat dipakai berbeda pada peta lain.
 
-## 3. Mudah
+## 3. Mudah — ID 65646
 
 Panah utara pada denah mengarah ke bagian atas kertas. Pada denah itu, timur berada di ...
 
-A. tengah pasti
-B. kanan
-C. kiri
-D. bawah
+- **A.** tengah pasti
+- **B.** kanan
+- **C.** kiri
+- **D.** bawah
 
 **Kunci: B.** Dengan utara di atas, timur di kanan, selatan di bawah dan barat di kiri. Jawaban mengikuti orientasi yang dinyatakan.
 
-## 4. Mudah
+## 4. Mudah — ID 65648
 
 Doni melihat denah kelas dari atas. Denah terutama membantu mengetahui ...
 
-A. suara semua orang sepanjang hari
-B. pikiran setiap murid
-C. rasa semua makanan
-D. letak benda dan tempat
+- **A.** suara semua orang sepanjang hari
+- **B.** pikiran setiap murid
+- **C.** rasa semua makanan
+- **D.** letak benda dan tempat
 
 **Kunci: D.** Denah mewakili letak yang dipilih pembuatnya. Tidak otomatis memberi informasi suara, rasa atau pikiran.
 
-## 5. Mudah
+## 5. Mudah — ID 65650
+
+Menurut legenda contoh berikut, simbol persegi biru berarti ... 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-005.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** sekolah
+- **B.** rumah
+- **C.** taman
+- **D.** perpustakaan
 
- Menurut legenda, persegi biru mewakili ...
+**Kunci: A.** Pada legenda gambar, persegi biru dipasangkan dengan sekolah. Arti simbol dapat berbeda pada peta lain.
 
-A. sekolah
-B. rumah
-C. perpustakaan
-D. kantor pos
+## 6. Mudah — ID 65652
 
-**Kunci: A.** Persegi biru pada legenda diberi arti sekolah. Gunakan kunci pada denah ini, bukan anggapan bahwa setiap persegi biru di semua peta pasti sekolah.
+Peta cerita yang baru dibaca Rani mempunyai beberapa simbol yang belum ia pahami. Apa yang sebaiknya dilakukan?
 
-## 6. Mudah
+- **A.** Mengarang arti bagi seluruh simbol.
+- **B.** Menghapus simbol yang tidak dikenalnya.
+- **C.** Menebak dari nama pembuat.
+- **D.** Membaca legenda dan meminta penjelasan bila belum jelas.
 
-Lala berjalan satu ruas dari tanda A ke B pada denah. Jika ruas A-B ditutup, ia sebaiknya ...
+**Kunci: D.** Legenda menuliskan arti tanda dalam peta. Jika ada bagian tidak jelas, mintalah penjelasan.
 
-A. menghapus tanda tutup agar jalan terbuka
-B. tetap menerobos karena biasanya lewat sana
-C. menganggap semua jalan lain pasti tertutup
-D. mencari jalur yang diizinkan dengan pendamping
-
-**Kunci: D.** Penutupan jalur perlu dipatuhi sesuai informasi yang diberikan. Pilihan jalan lain dan kondisi nyata diperiksa bersama orang dewasa.
-
-## 7. Mudah
+## 7. Mudah — ID 65654
 
 Pada kunci peta, lingkaran berarti rumah. Saat membaca peta yang sama, tanda lingkaran menunjuk ...
 
-A. jumlah penghuni pasti
-B. harga bangunan pasti
-C. waktu tempuh pasti
-D. rumah
+- **A.** jumlah penghuni pasti
+- **B.** harga bangunan pasti
+- **C.** waktu tempuh pasti
+- **D.** rumah
 
 **Kunci: D.** Kunci menghubungkan tanda dengan jenis tempat. Informasi jumlah orang, harga atau lama perjalanan memerlukan keterangan tambahan.
 
-## 8. Mudah
+## 8. Mudah — ID 65656
 
-Satu rute melewati tiga ruas yang sama panjang. Rute lain melewati lima ruas dengan ukuran ruas sama. Rute yang lebih pendek ialah ...
+Pada contoh peta rekaan terdapat lima bintang; legenda menyatakan satu bintang sebagai tanda taman. Berapa tanda taman tercetak pada peta?
 
-A. rute lima ruas
-B. tidak ada yang memiliki panjang
-C. keduanya pasti sama
-D. rute tiga ruas
+- **A.** 3
+- **B.** 1
+- **C.** 10
+- **D.** 5
 
-**Kunci: D.** Dalam model ruas sama panjang, tiga lebih sedikit daripada lima. Soal tidak menyatakan keadaan jalan atau waktu tempuhnya.
+**Kunci: D.** Setiap bintang berarti satu tanda taman pada legenda itu. Lima bintang menunjukkan lima tanda tercetak, bukan jumlah semua taman di dunia nyata.
 
-## 9. Mudah
+## 9. Mudah — ID 65658
+
+Bela melihat simbol bintang hijau berikut. Apa arti simbol tersebut menurut contoh legendanya? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-009.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** Taman.
+- **B.** Rumah.
+- **C.** Kantor pos.
+- **D.** Sekolah.
 
- Tempat pada titik E ialah ...
+**Kunci: A.** Bintang hijau pada kartu legenda berarti taman.
 
-A. taman
-B. sekolah
-C. kantor pos
-D. rumah
-
-**Kunci: A.** Bintang hijau di E cocok dengan lambang taman pada legenda. Huruf E menandai lokasi, bukan nama arah mata angin.
-
-## 10. Mudah
+## 10. Mudah — ID 65660
 
 Pada denah dengan utara di atas, arah berlawanan dari utara ialah ...
 
-A. selatan
-B. barat
-C. kanan selalu
-D. timur
+- **A.** selatan
+- **B.** barat
+- **C.** kanan selalu
+- **D.** timur
 
 **Kunci: A.** Selatan berlawanan arah dengan utara. Kanan bergantung acuan dan pada denah ini menunjukkan timur.
 
-## 11. Mudah
+## 11. Mudah — ID 65662
 
 Mika ingin membedakan sungai dan jalan pada gambar. Yang membantu ialah ...
 
-A. menebak hanya dari nama pembuat
-B. menghapus judul dan legenda
-C. keterangan dua simbol yang berbeda dan jelas
-D. semua garis dibuat sama tanpa keterangan
+- **A.** menebak hanya dari nama pembuat
+- **B.** menghapus judul dan legenda
+- **C.** keterangan dua simbol yang berbeda dan jelas
+- **D.** semua garis dibuat sama tanpa keterangan
 
 **Kunci: C.** Simbol berbeda yang diberi arti membantu membedakan unsur. Gambar perlu tetap mudah dibaca bagi orang yang baru melihatnya.
 
-## 12. Mudah
+## 12. Mudah — ID 65664
 
-Petunjuk menyebut belok ke arah taman setelah perpustakaan. Untuk mengikutinya, Cici perlu mengetahui ...
+Dalam cerita, seorang anak melihat denah ruang baca. Ia ingin memahami gambar segitiga di bagian denah. Informasi yang langsung diperlukan ialah ...
 
-A. nama pemilik semua rumah
-B. harga buku di perpustakaan saja
-C. warna tas semua pejalan
-D. letak perpustakaan, taman, dan jalan yang dapat dilalui
+- **A.** harga buku di ruang baca
+- **B.** jumlah orang yang membaca sekarang
+- **C.** nama pemilik semua benda
+- **D.** arti segitiga pada legenda denah
 
-**Kunci: D.** Petunjuk rute menghubungkan tempat dan jalur. Mengetahui tujuan saja belum memberi seluruh arah perjalanan.
+**Kunci: D.** Legenda menjelaskan arti bentuk tertentu. Informasi lain tidak otomatis ditunjukkan oleh simbol.
 
-## 13. Mudah
+## 13. Mudah — ID 65666
 
 Pada peta kecil, dua rumah dilukis berdekatan. Apakah itu langsung memberi jumlah meter di antara keduanya?
 
-A. ya, pasti satu meter
-B. belum, perlu skala atau keterangan jarak
-C. ya, pasti sepuluh meter
-D. ya, selalu seratus meter
+- **A.** ya, pasti satu meter
+- **B.** belum, perlu skala atau keterangan jarak
+- **C.** ya, pasti sepuluh meter
+- **D.** ya, selalu seratus meter
 
 **Kunci: B.** Jarak pada gambar tidak langsung menjadi meter nyata tanpa skala atau data. Kedekatan relatif berbeda dari angka jarak sebenarnya.
 
-## 14. Mudah
+## 14. Mudah — ID 65668
 
 Raka memegang denah terbalik. Untuk mengetahui utara, ia perlu ...
 
-A. menutup seluruh legenda
-B. memeriksa panah arah yang ikut tergambar
-C. menentukan dari warna sepatu
-D. menganggap utara selalu bagian atas pandangannya
+- **A.** menutup seluruh legenda
+- **B.** memeriksa panah arah yang ikut tergambar
+- **C.** menentukan dari warna sepatu
+- **D.** menganggap utara selalu bagian atas pandangannya
 
 **Kunci: B.** Utara tidak berubah hanya karena kertas diputar. Panah arah membantu membaca orientasi pada posisi kertas yang sedang dipegang.
 
-## 15. Mudah
+## 15. Mudah — ID 65670
+
+Perhatikan tiga kartu legenda. Kartu manakah yang belum memiliki arti simbol? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-015.png)
 
 
 
-![Ilustrasi soal](gambar/04-informasi-rute.png)
+- **A.** R
+- **B.** P
+- **C.** Q
+- **D.** Semua kartu
 
- Rute yang ditandai ditutup ialah ...
+**Kunci: A.** Kartu P dan Q memiliki arti; R menampilkan simbol dengan kolom arti kosong.
 
-A. R
-B. Q
-C. semua rute
-D. P
-
-**Kunci: A.** Kartu R memuat keterangan ditutup. Informasi itu membatasi pilihan rute pada model, terlepas dari panjangnya.
-
-## 16. Mudah
+## 16. Mudah — ID 65672
 
 Bela membuat denah kebun sekolah. Agar orang tahu tempat yang digambar, ia perlu ...
 
-A. semua angka tanpa keterangan
-B. judul yang menjelaskan denah kebun sekolah
-C. judul makanan favorit yang tak terkait
-D. hanya nama sepatu
+- **A.** semua angka tanpa keterangan
+- **B.** judul yang menjelaskan denah kebun sekolah
+- **C.** judul makanan favorit yang tak terkait
+- **D.** hanya nama sepatu
 
 **Kunci: B.** Judul membantu pembaca mengenali tujuan dan wilayah gambar. Legenda serta keterangan lain tetap diperlukan untuk unsur di dalamnya.
 
-## 17. Mudah
+## 17. Mudah — ID 65674
 
 Ada gambar bangku di legenda dan tanda yang sama pada peta. Tanda pada peta menunjukkan ...
 
-A. letak bangku yang dipetakan
-B. harga bangku pasti
-C. siapa pasti sedang duduk
-D. berapa lama orang duduk
+- **A.** letak bangku yang dipetakan
+- **B.** harga bangku pasti
+- **C.** siapa pasti sedang duduk
+- **D.** berapa lama orang duduk
 
 **Kunci: A.** Simbol lokasi menunjukkan tempat yang direpresentasikan. Penggunaan oleh orang atau biaya tidak diketahui hanya dari tanda itu.
 
-## 18. Mudah
+## 18. Mudah — ID 65676
 
 Denah hanya menampilkan sekolah, taman dan jalan utama. Toko tidak digambar. Kesimpulan yang tepat ialah ...
 
-A. semua toko pasti tutup
-B. toko tidak tercantum pada denah itu
-C. tidak ada toko di seluruh lingkungan nyata
-D. sekolah pasti berubah menjadi toko
+- **A.** semua toko pasti tutup
+- **B.** toko tidak tercantum pada denah itu
+- **C.** tidak ada toko di seluruh lingkungan nyata
+- **D.** sekolah pasti berubah menjadi toko
 
 **Kunci: B.** Peta memilih informasi tertentu. Tidak digambar belum berarti tidak ada di dunia nyata atau sudah tutup.
 
-## 19. Mudah
+## 19. Mudah — ID 65678
+
+Pada gambar kompas, huruf T mempunyai arti ... 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-019.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** Utara.
+- **B.** Barat.
+- **C.** Selatan.
+- **D.** Timur.
 
- Dari A ke B mengikuti garis jalan, arah geraknya ialah ...
+**Kunci: D.** Dalam keterangan arah mata angin Indonesia, T adalah Timur. U Utara, S Selatan, B Barat.
 
-A. barat
-B. utara
-C. selatan
-D. timur
-
-**Kunci: D.** Panah utara di atas, sehingga kanan gambar adalah timur. B berada satu ruas di kanan A.
-
-## 20. Mudah
+## 20. Mudah — ID 65680
 
 Di sebuah peta, garis putus-putus berarti jalan kaki. Pada peta lain, maknanya belum diketahui. Yang benar ialah ...
 
-A. baca legenda peta kedua sebelum memastikan artinya
-B. garis putus-putus tidak boleh digunakan
-C. pasti jalur kendaraan di peta kedua
-D. pasti sama di semua peta
+- **A.** baca legenda peta kedua sebelum memastikan artinya
+- **B.** garis putus-putus tidak boleh digunakan
+- **C.** pasti jalur kendaraan di peta kedua
+- **D.** pasti sama di semua peta
 
 **Kunci: A.** Makna simbol mengikuti kunci dan konteks peta yang sedang dibaca. Pengalaman dari peta pertama tidak otomatis menentukan peta kedua.
 
-## 21. Mudah
+## 21. Mudah — ID 65682
 
-Guru memberi rute A-B-C. Titik yang dilalui di antara A dan C ialah ...
+Sebuah peta mempunyai judul “Peta taman rekaan” serta daftar arti simbol. Bagian manakah yang menyebut tempat atau kawasan yang digambar secara umum?
 
-A. B
-B. tidak ada
-C. E
-D. D
+- **A.** Judul.
+- **B.** Bentuk bingkai.
+- **C.** Warna kertas.
+- **D.** Nomor halaman.
 
-**Kunci: A.** Urutan yang ditulis menempatkan B sebagai titik antara awal A dan akhir C. Jawaban mengikuti rute, bukan semua kemungkinan jalan lain.
+**Kunci: A.** Judul memberi konteks peta secara keseluruhan, sedangkan legenda menerangkan simbol tertentu.
 
-## 22. Mudah
+## 22. Mudah — ID 65684
 
 Nara ingin memakai peta lama untuk perjalanan hari ini. Sebelum berangkat, ia perlu ...
 
-A. menganggap semua kondisi pasti sama selamanya
-B. memeriksa informasi terbaru dengan orang dewasa
-C. menganggap semua jalan di peta pasti rusak
-D. menghapus tanggal agar tampak baru
+- **A.** menganggap semua kondisi pasti sama selamanya
+- **B.** memeriksa informasi terbaru dengan orang dewasa
+- **C.** menganggap semua jalan di peta pasti rusak
+- **D.** menghapus tanggal agar tampak baru
 
 **Kunci: B.** Informasi jalur dapat berubah. Peta lama dapat membantu, tetapi keadaan nyata perlu dicek; tidak otomatis semua jalurnya salah atau benar.
 
-## 23. Mudah
+## 23. Mudah — ID 65686
 
-Pada model, dari rumah ke taman perlu dua ruas, lalu dari taman ke balai tiga ruas. Jika dilakukan berurutan, totalnya ...
+Sebuah kartu latihan legenda memakai dua persegi dan tiga lingkaran. Berapa jumlah simbol yang tercetak?
 
-A. 3 ruas
-B. 5 ruas
-C. 6 ruas
-D. 2 ruas
+- **A.** 3
+- **B.** 5
+- **C.** 6
+- **D.** 2
 
-**Kunci: B.** Dua ruas dilanjutkan tiga ruas menjadi lima. Soal menyatakan satu perjalanan berurutan melalui taman.
+**Kunci: B.** Dua persegi ditambah tiga lingkaran menghasilkan lima simbol.
 
-## 24. Mudah
+## 24. Mudah — ID 65688
 
 Denah memperlihatkan tiga jalan keluar. Satu diberi tanda tidak boleh dilalui. Pilihan awal harus ...
 
-A. mengeluarkan jalan yang tidak boleh dilalui dari pilihan
-B. menentukan dari warna baju penunjuk
-C. memilih yang ditutup karena ada tanda
-D. menganggap semua jalan selalu sama
+- **A.** mengeluarkan jalan yang tidak boleh dilalui dari pilihan
+- **B.** menentukan dari warna baju penunjuk
+- **C.** memilih yang ditutup karena ada tanda
+- **D.** menganggap semua jalan selalu sama
 
 **Kunci: A.** Batas penggunaan jalur harus diperhatikan sebelum membandingkan panjangnya. Kondisi nyata tetap diperiksa pendamping.
 
-## 25. Mudah
+## 25. Mudah — ID 65690
+
+Kartu mana menggunakan lingkaran sebagai simbol rumah sesuai legenda contoh? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-025.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** A.
+- **B.** B.
+- **C.** C.
+- **D.** Tidak ada.
 
- Simbol rumah berada di titik ...
+**Kunci: C.** C menampilkan lingkaran ungu dengan keterangan Rumah; A dan B adalah simbol lain.
 
-A. I
-B. C
-C. G
-D. A
+## 26. Mudah — ID 65692
 
-**Kunci: C.** Lingkaran ungu di G sesuai legenda rumah. Warna dan bentuk pada kunci cocok dengan tanda di peta.
+Di dalam buku, peta pertama memakai gambar pohon untuk taman, sedangkan peta kedua memakai bintang untuk taman. Apa yang penting untuk kedua simbol itu?
 
-## 26. Mudah
+- **A.** Kedua legenda menjelaskan arti masing-masing dengan jelas.
+- **B.** Keduanya harus selalu memiliki bentuk sama.
+- **C.** Simbol pohon tidak boleh dipakai pada peta apa pun.
+- **D.** Setiap simbol pasti menunjukkan tempat dengan ukuran sama.
 
-Fajar mencatat satu ruas sebagai satu satuan pada model. Empat ruas mempunyai panjang ...
+**Kunci: A.** Simbol dapat digambar dengan cara berbeda. Yang penting bentuk dan artinya cocok dengan legenda pada masing-masing peta.
 
-A. 4 satuan model
-B. 2 satuan model
-C. 8 satuan model
-D. 1 satuan model
-
-**Kunci: A.** Setiap ruas bernilai satu satuan model sehingga empat ruas bernilai empat. Satuan model belum otomatis meter nyata.
-
-## 27. Mudah
+## 27. Mudah — ID 65694
 
 Tia melihat huruf U di dekat panah yang diberi tulisan Utara. Fungsi panah itu ialah ...
 
-A. menentukan jumlah rumah
-B. memberi tahu cuaca setiap hari
-C. menghitung semua pengunjung
-D. menunjukkan orientasi arah
+- **A.** menentukan jumlah rumah
+- **B.** memberi tahu cuaca setiap hari
+- **C.** menghitung semua pengunjung
+- **D.** menunjukkan orientasi arah
 
 **Kunci: D.** Panah utara membantu menghubungkan posisi pada kertas dengan arah mata angin. Simbol itu tidak memberikan data cuaca atau jumlah orang.
 
-## 28. Mudah
+## 28. Mudah — ID 65696
 
-Garis jalan pada denah harus tampak tersambung bila memang jalurnya tersambung. Tujuannya agar ...
+Seorang penata mencetak legenda dengan judul kecil dan warna yang sulit dibedakan. Perbaikan mana membantu pembaca?
 
-A. semua tempat berubah nama
-B. pembaca dapat mengikuti hubungan jalur
-C. orang tidak perlu membaca legenda
-D. semua rute otomatis sama panjang
+- **A.** Menghapus nama simbol.
+- **B.** Memakai bentuk berbeda dan tulisan yang jelas.
+- **C.** Membuat semua simbol identik.
+- **D.** Mengurangi ukuran tulisan lagi.
 
-**Kunci: B.** Keterhubungan jalan memberi informasi rute yang mungkin. Pembaca tetap perlu memperhatikan aturan jalur dan kondisi lapangan.
+**Kunci: B.** Bentuk serta tulisan yang berbeda membantu memahami kategori, termasuk jika warna sulit dibedakan.
 
-## 29. Mudah
+## 29. Mudah — ID 65698
 
-Ari berjalan ke timur pada denah, lalu kembali lewat ruas yang sama. Arah kembali itu ialah ...
+Pada kartu empat mata angin, arah yang berlawanan dengan timur ialah ...
 
-A. barat
-B. selatan
-C. utara
-D. timur lagi
+- **A.** barat
+- **B.** utara
+- **C.** selatan
+- **D.** timur juga
 
-**Kunci: A.** Barat adalah arah berlawanan dengan timur. Kembali pada ruas yang sama membalik arah perjalanan.
+**Kunci: A.** Timur dan barat merupakan pasangan arah berlawanan. Utara dan selatan pasangan lainnya.
 
-## 30. Mudah
+## 30. Mudah — ID 65700
 
 Setelah membuat denah, Rani meminta teman membacanya. Manfaat langkah itu ialah ...
 
-A. menjamin semua jalan nyata selalu aman
-B. membuktikan semua orang tinggal di tempat sama
-C. mengetahui apakah simbol dan petunjuknya dipahami
-D. menghapus kebutuhan memberi keterangan
+- **A.** menjamin semua jalan nyata selalu aman
+- **B.** membuktikan semua orang tinggal di tempat sama
+- **C.** mengetahui apakah simbol dan petunjuknya dipahami
+- **D.** menghapus kebutuhan memberi keterangan
 
 **Kunci: C.** Teman dapat menunjukkan bagian yang membingungkan. Uji keterbacaan membantu memperbaiki denah.
 
-## 31. Sedang
+## 31. Sedang — ID 65702
+
+Gambar memperlihatkan simbol sekolah dan perpustakaan. Keduanya mempunyai bentuk berbeda. Apa yang membuat pembaca tahu mana sekolah? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-031.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** Warna kertas seluruhnya.
+- **B.** Keterangan yang memasangkan simbol dengan nama tempat.
+- **C.** Besar gambar selalu berarti ukuran gedung asli.
+- **D.** Huruf nama pembaca.
 
- Letak sekolah terhadap perpustakaan ialah ...
+**Kunci: B.** Legenda menunjukkan hubungan simbol dengan artinya. Besar gambar tidak otomatis menunjukkan ukuran bangunan asli.
 
-A. di timur perpustakaan
-B. di barat perpustakaan
-C. di utara perpustakaan
-D. di selatan perpustakaan
+## 32. Sedang — ID 65704
 
-**Kunci: B.** Sekolah A dan perpustakaan C berada pada baris sama. A di kiri C pada denah berutara atas, sehingga sekolah di barat perpustakaan.
+Sebuah poster peta ditampilkan dalam ukuran kecil dan besar dengan isi yang sama. Apakah gambar yang lebih besar berarti wilayah yang diwakilinya juga menjadi lebih luas?
 
-## 32. Sedang
+- **A.** Ya, ukuran cetak selalu mengubah wilayah nyata.
+- **B.** Ya, wilayah menjadi dua kali luas walau skala tidak diberikan.
+- **C.** Tidak, peta besar tidak bisa memuat simbol.
+- **D.** Tidak; ukuran cetak dapat berubah, sementara wilayah yang diwakili tetap sama.
 
-Petunjuk dari rumah berbunyi dua ruas ke timur, lalu satu ruas ke utara. Tanpa ruas lain, panjang perjalanan itu ialah ...
+**Kunci: D.** Ukuran cetak dan wilayah yang diwakilinya berbeda. Perlu skala atau data untuk membandingkan ukuran wilayah nyata.
 
-A. 4 ruas
-B. 2 ruas
-C. 1 ruas
-D. 3 ruas
-
-**Kunci: D.** Jalan berurutan memuat 2+1=3 ruas. Perjalanan dapat berganti arah tetapi semua ruas yang ditempuh tetap dihitung.
-
-## 33. Sedang
+## 33. Sedang — ID 65706
 
 Pada denah, lingkaran berarti rumah dan bintang berarti taman. Nara mengganti tanda taman menjadi lingkaran tetapi tidak memperbarui legenda. Akibat yang paling mungkin ialah ...
 
-A. semua rumah nyata menjadi taman
-B. pembaca mengira taman itu rumah
-C. panah utara pasti berputar
-D. jumlah jalan pasti bertambah
+- **A.** semua rumah nyata menjadi taman
+- **B.** pembaca mengira taman itu rumah
+- **C.** panah utara pasti berputar
+- **D.** jumlah jalan pasti bertambah
 
 **Kunci: B.** Pembaca memakai arti yang diberikan legenda. Ketidakcocokan simbol dapat menyesatkan jenis tempat, bukan mengubah tempat nyata secara fisik.
 
-## 34. Sedang
+## 34. Sedang — ID 65708
+
+Tiga lembar peta rekaan memiliki rincian yang berbeda. Manakah lembar yang sudah mempunyai judul dan legenda sekaligus? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-034.png)
 
 
 
-![Ilustrasi soal](gambar/04-informasi-rute.png)
+- **A.** P
+- **B.** Q
+- **C.** R
+- **D.** Q dan R
 
- Hanya rute terbuka boleh dipilih. Jika tangga bukan kendala, rute terbuka paling pendek ialah ...
+**Kunci: A.** P mempunyai judul serta legenda. Q hanya judul dan R hanya legenda.
 
-A. P
-B. tidak ada rute terbuka
-C. R
-D. Q
+## 35. Sedang — ID 65710
 
-**Kunci: A.** P 4 ruas terbuka, Q 6 ruas terbuka, R 5 ruas ditutup. Di antara dua yang boleh dipilih, P lebih pendek. Ini keputusan pada informasi model yang disebut.
+Sebuah kompas kertas memiliki arah U, T, S, B. Jika kartu U tertulis Utara, pasangan nama yang benar untuk T dan B ialah ...
 
-## 35. Sedang
+- **A.** Barat dan Timur.
+- **B.** Selatan dan Timur.
+- **C.** Utara dan Selatan.
+- **D.** Timur dan Barat.
 
-Rani berjalan ke utara lalu berbelok ke timur. Jika ia ingin kembali melalui rute yang sama, urutan arah pulangnya ialah ...
+**Kunci: D.** T adalah Timur, B adalah Barat. Keduanya berlawanan.
 
-A. timur lalu utara
-B. utara lalu barat
-C. selatan lalu barat
-D. barat lalu selatan
+## 36. Sedang — ID 65712
 
-**Kunci: D.** Kembali membalik urutan ruas sekaligus arah tiap ruas. Ruas terakhir ke timur dibalas ke barat, lalu ruas awal utara dibalas ke selatan.
+Perhatikan legenda dan kartu contoh. Dari gambar, pasangan tanda yang mempunyai arti berbeda adalah ... 
 
-## 36. Sedang
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-036.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** A dan C
+- **B.** A dan B
+- **C.** C dan D
+- **D.** Tidak ada pasangan berbeda arti.
 
- Dari rumah G menuju taman E, rute mana mengikuti dua ruas jalan yang tergambar?
+**Kunci: A.** A dan B sama-sama bintang yang berarti taman. C dan D sama-sama segitiga yang berarti perpustakaan. A dan C berbeda jenis.
 
-A. G-D-E
-B. G-E
-C. G-A-E
-D. G-F-E
-
-**Kunci: A.** G-D satu ruas ke utara, D-E satu ruas ke timur. G-E diagonal tanpa jalan langsung; G-A dan G-F bukan satu ruas jalan pada denah.
-
-## 37. Sedang
+## 37. Sedang — ID 65714
 
 Dua peta memakai bintang untuk arti berbeda. Peta pertama untuk taman, peta kedua untuk balai. Cara membaca yang tepat ialah ...
 
-A. anggap peta kedua pasti salah
-B. anggap semua bintang berarti taman karena dilihat lebih dulu
-C. hapus kedua legenda
-D. gunakan legenda masing-masing peta
+- **A.** anggap peta kedua pasti salah
+- **B.** anggap semua bintang berarti taman karena dilihat lebih dulu
+- **C.** hapus kedua legenda
+- **D.** gunakan legenda masing-masing peta
 
 **Kunci: D.** Simbol merupakan kesepakatan pada peta tertentu. Perbedaan makna tidak otomatis membuat salah satu peta salah selama kuncinya jelas dan konsisten.
 
-## 38. Sedang
+## 38. Sedang — ID 65716
 
-Bayu ingin tahu waktu berjalan dari rumah ke sekolah. Denah hanya memberi jalan dan posisi, tanpa jarak atau kecepatan. Apa yang dapat dikatakan?
+Denah rekaan memberi tanda rumah, taman, dan sekolah. Tidak ada keterangan kegiatan orang. Apakah dari simbol tersebut pembaca tahu semua kegiatan yang berlangsung di setiap tempat?
 
-A. waktu perjalanan belum dapat dihitung dari informasi itu
-B. pasti lima menit karena ada lima tempat
-C. pasti satu jam karena denah kecil
-D. waktu selalu sama untuk semua orang
+- **A.** Tidak, simbol menunjukkan jenis tempat, bukan kegiatan orang pada saat tertentu.
+- **B.** Ya, setiap rumah pasti memiliki kegiatan sama.
+- **C.** Ya, simbol sekolah mencatat seluruh kegiatan belajar.
+- **D.** Tidak, simbol tidak mempunyai makna apa pun.
 
-**Kunci: A.** Letak dan jalur saja belum memberi durasi. Perlu data jarak, kecepatan atau waktu tempuh yang sesuai; ukuran gambar tidak cukup.
+**Kunci: A.** Peta hanya memuat informasi yang direpresentasikan. Kegiatan orang bukan informasi yang otomatis diperoleh dari tanda tempat.
 
-## 39. Sedang
+## 39. Sedang — ID 65718
 
 Dalam petunjuk, barat adalah sisi kiri gambar dan utara sisi atas. Sebuah toko tepat di bawah sekolah pada kolom yang sama. Toko berada di ...
 
-A. utara sekolah
-B. barat sekolah
-C. selatan sekolah
-D. timur sekolah
+- **A.** utara sekolah
+- **B.** barat sekolah
+- **C.** selatan sekolah
+- **D.** timur sekolah
 
 **Kunci: C.** Di bawah pada orientasi utara atas berarti selatan. Kolom sama meniadakan perbedaan timur-barat pada keterangan soal.
 
-## 40. Sedang
+## 40. Sedang — ID 65720
 
-Satu ruas pada model bernilai 2 satuan. Rute melewati tiga ruas. Panjangnya ...
+Tiga simbol dalam legenda peta dicetak pada dua lembar latihan yang sama. Berapa simbol tercetak pada kedua lembar?
 
-A. 6 satuan
-B. 5 satuan
-C. 8 satuan
-D. 3 satuan
+- **A.** 6
+- **B.** 3
+- **C.** 5
+- **D.** 8
 
-**Kunci: A.** Tiga ruas masing-masing 2 memberi 2+2+2=6. Satuan model dinyatakan eksplisit; tidak otomatis diubah menjadi meter atau menit.
+**Kunci: A.** Tiap lembar tiga simbol. Dua lembar berarti enam simbol, meskipun jenis simbol tetap tiga.
 
-## 41. Sedang
+## 41. Sedang — ID 65722
+
+Berapa banyak tanda pada kedua baris kartu berikut yang berbentuk segitiga? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-041.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** 3
+- **B.** 2
+- **C.** 4
+- **D.** 5
 
- Perjalanan A-D-E-F memakai berapa ruas?
+**Kunci: A.** Ada dua segitiga di baris pertama dan satu di baris kedua, seluruhnya tiga.
 
-A. 3
-B. 2
-C. 4
-D. 5
+## 42. Sedang — ID 65724
 
-**Kunci: A.** Ruas yang ditempuh A-D, D-E dan E-F, berjumlah 3. Banyak titik yang disebut 4, tetapi ruas penghubungnya 3.
+Pada sebuah denah, bentuk segitiga digunakan untuk perpustakaan, sedangkan bintang taman. Nia melihat tanda persegi yang tidak ada di legenda. Apa yang harus ia lakukan sebelum memberi arti?
 
-## 42. Sedang
+- **A.** Menganggap persegi pasti berarti rumah.
+- **B.** Menganggap setiap tanda berarti taman.
+- **C.** Menghapus seluruh peta.
+- **D.** Mencari keterangan tambahan tentang persegi.
 
-Petunjuk Bela mengatakan melewati taman sebelum kantor pos. Rute mana memenuhi urutan tempat itu?
+**Kunci: D.** Simbol yang tidak terdaftar belum memiliki arti yang diketahui. Keterangan tambahan diperlukan agar tidak menebak.
 
-A. rumah-kantor pos-taman
-B. rumah-kantor pos lalu selesai
-C. taman-rumah lalu berhenti tanpa pos
-D. rumah-taman-kantor pos
-
-**Kunci: D.** Urutan yang diminta menempatkan taman sebelum pos. Soal hanya menilai susunan tujuan; kondisi jalan nyata memerlukan informasi tambahan.
-
-## 43. Sedang
+## 43. Sedang — ID 65726
 
 Pada denah, perpustakaan berada di timur sekolah. Jika dijelaskan dari perpustakaan, sekolah berada ...
 
-A. di barat
-B. di selatan
-C. di timur
-D. di utara
+- **A.** di barat
+- **B.** di selatan
+- **C.** di timur
+- **D.** di utara
 
 **Kunci: A.** Hubungan timur-barat berbalik ketika titik acuan ditukar. Perpustakaan di timur sekolah berarti sekolah di barat perpustakaan.
 
-## 44. Sedang
+## 44. Sedang — ID 65728
 
-Tanda jalan ditutup ditambahkan pada peta lama. Apa yang perlu diperbarui agar petunjuk tetap berguna?
+Denah cerita edisi pertama memakai bintang sebagai tanda taman. Pada edisi baru, taman diwakili gambar pohon. Apa yang perlu diubah pada legenda edisi baru?
 
-A. seluruh tempat pasti dipindah
-B. semua jalan lain dianggap tertutup
-C. nama semua penonton harus diganti
-D. rute yang semula memakai jalan itu perlu ditinjau
+- **A.** Judul harus menyebut semua taman hilang.
+- **B.** Semua simbol lain pasti perlu dihapus.
+- **C.** Panah utara harus berubah menjadi selatan.
+- **D.** Keterangan taman harus memakai simbol pohon.
 
-**Kunci: D.** Perubahan satu jalur memengaruhi rute yang melewatinya. Tidak otomatis semua tempat atau jalan lain berubah.
+**Kunci: D.** Legenda perlu mencerminkan simbol yang benar-benar tercetak pada edisi tersebut.
 
-## 45. Sedang
+## 45. Sedang — ID 65730
+
+Perhatikan tiga contoh legenda. Rani memerlukan legenda dengan simbol berbeda bentuk dan arti tertulis jelas. Manakah yang memenuhi kedua syarat? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-045.png)
 
 
 
-![Ilustrasi soal](gambar/04-informasi-rute.png)
+- **A.** P
+- **B.** Q
+- **C.** R
+- **D.** P dan R
 
- Raka perlu rute terbuka tanpa tangga. Rute mana memenuhi dua syarat itu?
+**Kunci: B.** Q memperlihatkan tiga bentuk berbeda dengan arti lengkap. P mengulang bentuk untuk arti berbeda, R memiliki arti belum lengkap.
 
-A. P
-B. Q
-C. R
-D. P dan R
-
-**Kunci: B.** Q dinyatakan terbuka dan tanpa tangga. P terbuka tetapi bertangga, R ditutup. Dua syarat perlu dipenuhi sekaligus, bukan memilih panjang saja.
-
-## 46. Sedang
+## 46. Sedang — ID 65732
 
 Pada peta, simbol rumah dan sekolah hampir sama sehingga teman sering tertukar. Revisi paling langsung ialah ...
 
-A. hapus arti simbol
-B. bedakan bentuk simbol lalu cocokkan kembali dengan legenda
-C. ubah judul tetapi biarkan tanda membingungkan
-D. perkecil semua tulisan sampai sulit dibaca
+- **A.** hapus arti simbol
+- **B.** bedakan bentuk simbol lalu cocokkan kembali dengan legenda
+- **C.** ubah judul tetapi biarkan tanda membingungkan
+- **D.** perkecil semua tulisan sampai sulit dibaca
 
 **Kunci: B.** Masalahnya perbedaan simbol belum jelas. Bentuk berbeda disertai legenda yang cocok membantu pembaca, termasuk ketika warna sulit dibedakan.
 
-## 47. Sedang
+## 47. Sedang — ID 65734
 
-Doni berjalan dari P ke Q, lalu ke R. Ia melewati dua ruas. Bila pulang melalui R-Q-P, banyak ruas seluruh pergi-pulang ialah ...
+Sebuah peta rekaan berisi dua bintang, satu persegi, dan satu lingkaran. Berapa jumlah tanda dan jenis bentuk yang berbeda?
 
-A. 6
-B. 4
-C. 3
-D. 2
+- **A.** 3 tanda, 4 jenis.
+- **B.** 4 tanda, 3 jenis.
+- **C.** 4 tanda, 4 jenis.
+- **D.** 2 tanda, 3 jenis.
 
-**Kunci: B.** Pergi 2 ruas dan pulang 2 ruas pada jalan sama, sehingga total 4. Mengunjungi titik awal lagi tetap memerlukan ruas perjalanan pulang.
+**Kunci: B.** Dua bintang tambah persegi dan lingkaran menghasilkan empat tanda. Bentuknya tiga jenis: bintang, persegi, lingkaran.
 
-## 48. Sedang
+## 48. Sedang — ID 65736
 
 Sebuah panah utara justru menunjuk ke kanan kertas. Pada peta itu, sisi kiri kertas menunjukkan ...
 
-A. selatan
-B. barat
-C. utara
-D. timur
+- **A.** selatan
+- **B.** barat
+- **C.** utara
+- **D.** timur
 
 **Kunci: A.** Sisi kiri berlawanan dengan kanan. Karena utara menunjuk kanan, arah berlawanan di kiri adalah selatan. Jangan memakai anggapan utara selalu di atas.
 
-## 49. Sedang
+## 49. Sedang — ID 65738
+
+Pada contoh gambar, legenda asli dan salinan berbeda pada satu baris. Baris mana yang keliru? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-049.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** Baris bintang.
+- **B.** Baris persegi.
+- **C.** Baris lingkaran.
+- **D.** Semua baris benar.
 
- Dari taman E ke kantor pos I, pilihan dua ruas yang tergambar ialah ...
+**Kunci: B.** Persegi pada legenda asli berarti sekolah. Salinan menulis rumah pada persegi; lingkaran dan bintang tetap sesuai.
 
-A. E-G-I
-B. E-F-I
-C. E-I
-D. E-C-I
-
-**Kunci: B.** E-F dan F-I masing-masing satu ruas. E-I, E-C dan E-G diagonal, sedangkan G-I melewati H sehingga bukan satu ruas langsung.
-
-## 50. Sedang
+## 50. Sedang — ID 65740
 
 Lina menulis sekolah di sebelah kanan rumah tetapi tidak menyebut arah utara. Pernyataan mana belum dapat dipastikan dari kalimat itu saja?
 
-A. sekolah digambarkan di sisi kanan rumah
-B. rumah menjadi salah satu acuan posisi
-C. sekolah pasti di timur rumah
-D. ada dua tempat yang dibandingkan
+- **A.** sekolah digambarkan di sisi kanan rumah
+- **B.** rumah menjadi salah satu acuan posisi
+- **C.** sekolah pasti di timur rumah
+- **D.** ada dua tempat yang dibandingkan
 
 **Kunci: C.** Kanan gambar belum tentu timur tanpa orientasi. Tiga pernyataan lain hanya mengulang informasi hubungan pada gambar, bukan arah mata angin yang belum diberikan.
 
-## 51. Sedang
+## 51. Sedang — ID 65742
 
-Dua rute ke balai masing-masing 4 dan 6 ruas sama panjang. Rute 4 ruas ditutup. Jika rute 6 terbuka dan diizinkan pendamping, pilihan berdasarkan data ialah ...
+Seorang teman dapat membaca bentuk dengan jelas, tetapi sulit membedakan warna. Legenda mana yang lebih membantu?
 
-A. tidak boleh mempertimbangkan status jalan
-B. keduanya pasti ditutup
-C. rute 4 ruas karena selalu harus terpendek
-D. rute 6 ruas
+- **A.** Legenda yang hanya membedakan warna tanpa teks.
+- **B.** Legenda tanpa simbol dan tanpa judul.
+- **C.** Legenda yang semua keterangan disembunyikan.
+- **D.** Legenda yang memakai bentuk berbeda beserta teks arti.
 
-**Kunci: D.** Jalur paling pendek tidak dapat dipilih bila ditutup. Model menyediakan pilihan lain yang terbuka dan diizinkan; kondisi nyata tetap diperiksa orang dewasa.
+**Kunci: D.** Bentuk dan teks memberi pembeda tambahan selain warna. Legenda lebih mudah digunakan oleh pembaca dengan kebutuhan berbeda.
 
-## 52. Sedang
+## 52. Sedang — ID 65744
 
 Nara melihat satu bangunan digambar lebih besar di denah sederhana yang tidak berskala. Ia ingin memastikan bangunan itu paling luas di dunia nyata. Sikap yang tepat ialah ...
 
-A. pastikan paling luas hanya dari gambar
-B. pastikan bangunan terbesar selalu sekolah
-C. cari data ukuran karena besar simbol belum cukup
-D. anggap semua bangunan nyata ukurannya sama
+- **A.** pastikan paling luas hanya dari gambar
+- **B.** pastikan bangunan terbesar selalu sekolah
+- **C.** cari data ukuran karena besar simbol belum cukup
+- **D.** anggap semua bangunan nyata ukurannya sama
 
 **Kunci: C.** Simbol dapat dibesarkan agar terlihat. Tanpa skala atau ukuran, luas nyata tidak dapat dibandingkan hanya dari besar gambar.
 
-## 53. Sedang
+## 53. Sedang — ID 65746
+
+Huruf pada kompas kertas sebagian hilang. Utara dan Selatan sudah ditandai. Huruf yang seharusnya mengisi kotak kiri dan kanan adalah ... 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-053.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** T dan B
+- **B.** U dan S
+- **C.** B dan T
+- **D.** S dan U
 
- Dari C ke F lalu I, arah kedua ruas ialah ...
+**Kunci: C.** Dengan Utara di atas, Barat di kiri dan Timur di kanan. Hurufnya B dan T.
 
-A. timur lalu timur
-B. barat lalu barat
-C. selatan lalu selatan
-D. utara lalu utara
-
-**Kunci: C.** C, F dan I satu kolom, tersusun dari atas ke bawah. Dengan utara atas, tiap ruas menuju selatan.
-
-## 54. Sedang
+## 54. Sedang — ID 65748
 
 Kunci denah memakai lingkaran hijau untuk taman, tetapi di gambar taman ditandai segitiga hijau. Apa yang perlu diperbaiki?
 
-A. samakan bentuk simbol taman pada peta dan kunci
-B. anggap warna sama membuat semua bentuk otomatis sama
-C. ubah arah utara agar segitiga menjadi lingkaran
-D. hapus letak taman dari dunia nyata
+- **A.** samakan bentuk simbol taman pada peta dan kunci
+- **B.** anggap warna sama membuat semua bentuk otomatis sama
+- **C.** ubah arah utara agar segitiga menjadi lingkaran
+- **D.** hapus letak taman dari dunia nyata
 
 **Kunci: A.** Kecocokan legenda mencakup bentuk, bukan warna saja. Mengubah orientasi peta tidak mengubah segitiga menjadi lingkaran.
 
-## 55. Sedang
+## 55. Sedang — ID 65750
 
-Satu petunjuk berbunyi dari sekolah ke tempat di selatan taman. Ada dua tempat di selatan taman pada kolom berbeda. Mengapa petunjuk belum cukup?
+Di sebuah peta rekaan, dua bintang tampak sama. Legenda menyatakan bintang berarti taman. Pembaca ingin tahu nama masing-masing taman, tetapi tidak ada tulisan nama. Apa yang masih kurang?
 
-A. kedua tempat pasti nama yang sama
-B. belum menentukan tempat mana dari dua yang dimaksud
-C. semua tempat di selatan pasti berdampingan
-D. arah selatan tidak pernah dapat dipakai
+- **A.** Jumlah simbol bintang.
+- **B.** Keterangan nama untuk membedakan kedua taman.
+- **C.** Jenis tempat yang diwakili bintang.
+- **D.** Warna kedua bintang.
 
-**Kunci: B.** Satu hubungan arah bisa cocok dengan lebih dari satu lokasi. Perlu petunjuk tambahan seperti nama, simbol atau jalur, bukan mengarang kepastian.
+**Kunci: B.** Legenda memberi jenis tempat, bukan nama khusus tiap tanda. Nama perlu dicantumkan jika ingin membedakan keduanya.
 
-## 56. Sedang
+## 56. Sedang — ID 65752
 
-Guru memberi rute yang harus melalui jembatan pada gambar. Saat diperiksa, jembatan itu tidak boleh dipakai hari ini. Tindakan yang sesuai ialah ...
+Dua peta rekaan dari buku berbeda mempunyai daftar simbol yang tidak sama. Manakah cara membaca paling teliti?
 
-A. menghapus keterangan hari ini
-B. anggap semua sungai hilang
-C. tinjau rute bersama pendamping memakai keadaan terbaru
-D. tetap menyeberang karena tercantum di kertas
+- **A.** Pakai legenda pertama untuk semua peta tanpa memeriksa.
+- **B.** Anggap seluruh simbol pasti salah.
+- **C.** Periksa judul dan legenda pada setiap peta.
+- **D.** Hapus perbedaan dari kedua peta.
 
-**Kunci: C.** Kondisi terbaru membatasi jalur yang dapat digunakan. Peta membantu perencanaan, tetapi tidak mengalahkan informasi penutupan di lapangan.
+**Kunci: C.** Makna simbol bergantung pada legenda peta. Dua peta dapat memakai bentuk berbeda atau memilih informasi berbeda.
 
-## 57. Sedang
+## 57. Sedang — ID 65754
+
+Perhatikan lembar contoh simbol. Pasangan apa yang berada pada baris bawah? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-057.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** persegi dan segitiga
+- **B.** bintang dan lingkaran
+- **C.** persegi dan bintang
+- **D.** segitiga dan lingkaran
 
- Dua tempat mana berada pada baris bawah yang sama?
+**Kunci: B.** Kedua simbol pada baris bawah ialah bintang dan lingkaran. Ini posisi tanda di lembar, bukan rute perjalanan.
 
-A. taman E dan kantor pos I
-B. rumah G dan kantor pos I
-C. sekolah A dan taman E
-D. perpustakaan C dan rumah G
+## 58. Sedang — ID 65756
 
-**Kunci: B.** G dan I berada pada baris G-H-I. Dua titik pada baris sama belum berarti mempunyai satu ruas langsung di antaranya; H berada di tengah.
+Sebuah peta rekaan dicetak dua kali dari berkas yang sama. Cetakan kedua memiliki kertas lebih besar; semua simbol sama. Apa yang tetap sama pada kedua peta?
 
-## 58. Sedang
+- **A.** Besar fisik setiap tanda pasti sama.
+- **B.** Luas wilayah nyata menjadi dua kali.
+- **C.** Arti simbol sesuai legenda.
+- **D.** Jumlah warga pasti berubah.
 
-Dari rumah, Ari berjalan satu ruas ke timur lalu satu ke barat lewat jalan sama. Posisi akhirnya ...
+**Kunci: C.** Pencetakan dapat memperbesar tampilan tanpa mengubah arti simbol dan informasi yang diwakili.
 
-A. dua ruas di utara rumah
-B. satu ruas di timur rumah
-C. kembali di rumah
-D. satu ruas di barat rumah
-
-**Kunci: C.** Perpindahan satu ruas dan kebalikannya saling meniadakan. Panjang yang ditempuh 2 ruas, tetapi posisi akhirnya kembali semula.
-
-## 59. Sedang
+## 59. Sedang — ID 65758
 
 Tiga tempat berjajar barat ke timur: rumah, taman, sekolah. Tempat yang berada di antara rumah dan sekolah ialah ...
 
-A. rumah
-B. taman
-C. tidak ada
-D. sekolah
+- **A.** rumah
+- **B.** taman
+- **C.** tidak ada
+- **D.** sekolah
 
 **Kunci: B.** Urutan menempatkan taman pada posisi tengah. Letak di antara mengikuti dua acuan yang disebut, bukan letak terhadap semua tempat lain.
 
-## 60. Sedang
+## 60. Sedang — ID 65760
 
 Peta baru dan lama memuat jalan berbeda. Sebelum menyebut salah satunya pasti keliru, informasi yang paling membantu ialah ...
 
-A. tanggal, tujuan peta, dan perubahan yang terjadi di tempat itu
-B. siapa bernama lebih pendek
-C. jumlah huruf pada judul saja
-D. warna tas pembuat
+- **A.** tanggal, tujuan peta, dan perubahan yang terjadi di tempat itu
+- **B.** siapa bernama lebih pendek
+- **C.** jumlah huruf pada judul saja
+- **D.** warna tas pembuat
 
 **Kunci: A.** Peta dapat dibuat pada waktu atau untuk tujuan berbeda. Perbedaan perlu ditinjau dengan konteks serta bukti keadaan, bukan penilaian pribadi pembuat.
 
-## 61. Sulit
+## 61. Sulit — ID 65762
+
+Dua legenda rekaan P dan Q sama-sama memakai bintang, persegi, dan lingkaran. Manakah arti yang sama pada kedua legenda? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-061.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** Persegi berarti sekolah.
+- **B.** Bintang berarti taman.
+- **C.** Lingkaran berarti rumah.
+- **D.** Ketiganya sama.
 
- Titik E tidak boleh dilalui. Dari sekolah A ke pos I, rute mana memakai ruas paling sedikit di antara pilihan yang boleh dilalui?
+**Kunci: B.** Bintang berarti taman di P dan Q. Pergantian arti persegi serta lingkaran membuat dua unsur lain berbeda.
 
-A. A-B-E-H-I
-B. A-B-C-F-I
-C. A-D-E-F-I
-D. A-D-G-H-G-H-I
+## 62. Sulit — ID 65764
 
-**Kunci: B.** Rute A-B-C-F-I memakai 4 ruas tanpa E. Dua pilihan melewati E dan tidak diizinkan; rute yang berulang melalui G-H lebih panjang, 6 ruas.
+Gambar peta rekaan memuat tanda taman, sekolah dan perpustakaan. Berdasarkan legenda dan deret simbol, berapa tanda sekolah dan perpustakaan seluruhnya? 
 
-## 62. Sulit
-
-
-
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
-
- Dari rumah G ke perpustakaan C harus melalui taman E. Berapa ruas paling sedikit?
-
-A. 6
-B. 2
-C. 4
-D. 3
-
-**Kunci: C.** G ke E paling sedikit 2 ruas, lalu E ke C 2 ruas. Contoh G-D-E-B-C membuktikan total 4 dapat dicapai. Syarat melalui E tidak berarti harus kembali ke rumah.
-
-## 63. Sulit
-
-Denah berutara atas menunjukkan balai satu ruas di timur rumah, dan sekolah dua ruas di utara balai. Dari sekolah, posisi rumah berada ...
-
-A. dua ruas ke utara lalu satu ke barat
-B. satu ruas ke barat lalu dua ke utara
-C. dua ruas ke selatan lalu satu ke barat
-D. dua ruas ke selatan lalu satu ke timur
-
-**Kunci: C.** Balik hubungan bertahap: sekolah ke balai dua ruas selatan, balai ke rumah satu ruas barat. Arah balik harus disesuaikan pada kedua hubungan.
-
-## 64. Sulit
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-062.png)
 
 
 
-![Ilustrasi soal](gambar/04-informasi-rute.png)
+- **A.** 4 tanda
+- **B.** 6 tanda
+- **C.** 5 tanda
+- **D.** 7 tanda
 
- Hari ini R dibuka kembali dan dinyatakan tanpa tangga. Data P dan Q tetap. Pendamping membutuhkan rute terbuka tanpa tangga yang paling pendek. Pilihan barunya ialah ...
+**Kunci: C.** Ada tiga persegi sekolah dan dua segitiga perpustakaan. Jumlah keduanya lima; bintang taman tidak dihitung.
 
-A. R
-B. P
-C. tidak satu pun
-D. Q
+## 63. Sulit — ID 65766
 
-**Kunci: A.** Sesudah pembaruan, R 5 ruas terbuka tanpa tangga, Q 6 ruas juga tanpa tangga. P 4 masih bertangga sehingga tidak memenuhi kebutuhan. Maka R lebih pendek di antara rute yang memenuhi dua syarat.
+Sebuah kompas kertas mempunyai U di atas, T di kanan, S di bawah, dan B di kiri. Seluruh kertas diputar setengah putaran. Huruf manakah sekarang di bagian atas dan kanan kertas?
 
-## 65. Sulit
+- **A.** U dan T
+- **B.** T dan U
+- **C.** S dan B
+- **D.** B dan S
+
+**Kunci: C.** Setengah putaran mempertukarkan atas-bawah dan kanan-kiri. S berpindah ke atas; B ke kanan.
+
+## 64. Sulit — ID 65768
+
+Tiga sketsa legenda pada tabel mula-mula memiliki beberapa keterangan kosong. Setelah tanda tanya pada kartu R diberi arti “taman”, manakah kartu yang belum lengkap? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-064.png)
+
+
+
+- **A.** Q saja
+- **B.** P saja
+- **C.** R saja
+- **D.** Tidak ada
+
+**Kunci: A.** P lengkap sejak awal; R sekarang lengkap setelah satu arti diberikan. Q masih memiliki satu arti kosong.
+
+## 65. Sulit — ID 65770
 
 Kunci sebuah denah memakai lingkaran, segitiga dan persegi untuk tiga tempat berbeda: sekolah, rumah dan kantor pos. Persegi berarti kantor pos. Segitiga bukan sekolah. Simbol sekolah ialah ...
 
-A. tidak mungkin diketahui meskipun tiap simbol hanya untuk satu tempat
-B. persegi
-C. segitiga
-D. lingkaran
+- **A.** tidak mungkin diketahui meskipun tiap simbol hanya untuk satu tempat
+- **B.** persegi
+- **C.** segitiga
+- **D.** lingkaran
 
 **Kunci: D.** Persegi sudah untuk kantor pos. Segitiga bukan sekolah, sehingga segitiga harus rumah. Tempat yang tersisa, sekolah, diwakili lingkaran. Setiap simbol diberi satu arti berbeda sesuai syarat soal.
 
-## 66. Sulit
+## 66. Sulit — ID 65772
 
+Satu peta rekaan memakai simbol sekolah, taman, dan sungai. Peta lain memakai simbol taman, sungai, dan perpustakaan. Dalam legenda gabungan untuk semua jenis yang disebut, berapa arti simbol berbeda diperlukan jika satu jenis dijelaskan sekali?
 
+- **A.** 6
+- **B.** 3
+- **C.** 5
+- **D.** 4
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+**Kunci: D.** Taman dan sungai terulang. Gabungannya sekolah, taman, sungai, perpustakaan: empat jenis.
 
- Ruas B-C ditutup, ruas lain tetap terbuka. Berapa ruas paling sedikit dari sekolah A ke perpustakaan C?
+## 67. Sulit — ID 65774
 
-A. 2
-B. 3
-C. 6
-D. 4
+Legenda A memakai bintang untuk taman. Rini mencari kartu lain yang artinya taman tetapi bentuknya bukan bintang. Pilihannya P persegi sekolah, Q persegi taman, R bintang taman, S lingkaran rumah. Mana kartu yang memenuhi kedua syarat?
 
-**Kunci: D.** Jalan lurus A-B-C tidak dapat dipakai. Contoh A-B-E-F-C memerlukan 4 ruas. Rute lurus 2 ruas terhalang. Memutar melalui baris tengah memerlukan turun dan naik kembali, menambah sedikitnya 2 ruas dari panjang lurus. Contoh yang diberikan mencapai batas 4.
+- **A.** P
+- **B.** Q
+- **C.** R
+- **D.** S
 
-## 67. Sulit
+**Kunci: B.** Q mempunyai arti taman seperti bintang pada legenda A, tetapi menggunakan persegi. R memakai bentuk bintang sehingga gagal syarat kedua.
 
-Rani mendapat petunjuk tempat X pada denah: di timur D pada baris yang sama, dan di utara H pada kolom yang sama. Susunan denah ialah A-B-C di atas, D-E-F di tengah, G-H-I di bawah; utara di atas. X ialah ...
+## 68. Sulit — ID 65776
 
-A. B
-B. E
-C. F
-D. G
+Empat kartu P, Q, R, S akan disusun dalam satu baris legenda. Kartu P harus sebelum Q; S harus setelah Q; R harus di antara P dan Q. Urutan yang memenuhi seluruh petunjuk adalah ...
 
-**Kunci: B.** Petunjuk timur D memberi pilihan E atau F. Petunjuk utara H memberi pilihan B atau E. Hanya E cocok dengan keduanya. Setiap petunjuk sendiri belum cukup, tetapi gabungannya menentukan satu titik.
+- **A.** P-Q-R-S
+- **B.** R-P-S-Q
+- **C.** S-Q-R-P
+- **D.** P-R-Q-S
 
-## 68. Sulit
+**Kunci: D.** R di antara P dan Q menjadikan P-R-Q. S harus sesudah Q, sehingga P-R-Q-S.
 
-Dari rumah, Dito berjalan 2 ruas ke timur, 1 ke utara, lalu 2 ke barat. Setiap ruas sama panjang pada model dan jalan itu tersambung. Posisi akhir terhadap rumah ialah ...
+## 69. Sulit — ID 65778
 
-A. dua ruas di timur
-B. tepat kembali di rumah
-C. satu ruas di selatan
-D. satu ruas di utara
+Lembar legenda P mempunyai lima tanda: tiga bintang dan dua lingkaran. Lembar Q juga lima tanda: satu bintang, dua lingkaran, dua persegi. Apakah jumlah tanda sama berarti jenis dan banyak setiap jenis juga sama?
 
-**Kunci: D.** Perpindahan 2 timur dan 2 barat saling menghapus. Sisa perubahan satu ruas ke utara. Panjang perjalanan 5 ruas berbeda dari jarak posisi awal-akhir satu ruas.
+- **A.** Ya, semua tanda sama karena total lima.
+- **B.** Tidak, jumlah total Q lebih besar.
+- **C.** Ya, bentuk tanda tidak perlu diperhatikan.
+- **D.** Tidak; jumlah total sama, tetapi jenis persegi hanya ada di Q dan jumlah bintangnya berbeda.
 
-## 69. Sulit
+**Kunci: D.** P dan Q sama-sama lima tanda, tetapi komposisi berbeda. P tiga bintang, Q satu; Q juga mempunyai persegi.
 
-Nara membandingkan dua rute 4 ruas. Rute pertama setiap ruasnya 1 satuan, kedua setiap ruasnya 2 satuan. Ia berkata sama banyak ruas berarti sama panjang. Apa koreksinya?
+## 70. Sulit — ID 65780
 
-A. rute pertama 8 dan kedua 4 satuan
-B. kedua rute pasti sama lama untuk semua pejalan
-C. keduanya 4 satuan karena angka ruas sama
-D. rute pertama 4 satuan, kedua 8 satuan; banyak ruas sama belum cukup bila panjang ruas berbeda
+Tiga simbol pada satu legenda harus mewakili tiga jenis berbeda: taman, rumah, sekolah. Pada salinan, bintang ditulis taman, lingkaran rumah, persegi taman. Bila bintang dan lingkaran sudah diperiksa benar, apa arti persegi yang perlu diperbaiki?
 
-**Kunci: D.** Panjang perlu menghitung ukuran ruas. Empat kali 1 memberi 4 dan empat kali 2 memberi 8. Kesamaan banyak ruas hanya menjamin panjang sama bila ukuran ruas juga sama.
+- **A.** Taman.
+- **B.** Rumah.
+- **C.** Sekolah.
+- **D.** Tidak dapat ditentukan.
 
-## 70. Sulit
+**Kunci: C.** Dua jenis telah dipasangkan benar. Karena setiap bentuk mewakili satu dari tiga jenis berbeda, persegi tersisa sekolah.
 
+## 71. Sulit — ID 65782
 
+Tiga simbol pada satu baris diberi nama A, B, C. B berada di kanan A, C di kiri B tetapi di kanan A. Urutan tanda dari kiri ke kanan adalah ...
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** A-C-B
+- **B.** A-B-C
+- **C.** B-C-A
+- **D.** C-A-B
 
- Taman E ditutup dan ruas B-C juga ditutup. Rute mana masih dapat menghubungkan A ke I melalui jalan yang diizinkan?
+**Kunci: A.** C di kanan A dan kiri B berarti C di tengah; urutan A-C-B.
 
-A. A-B-E-F-I
-B. A-B-C-F-I
-C. A-D-G-H-I
-D. A-D-E-H-I
-
-**Kunci: C.** Penutupan E menghapus pilihan yang melaluinya, dan B-C menghalangi rute atas. Jalur A-D-G-H-I memakai ruas terbuka di sisi kiri dan bawah.
-
-## 71. Sulit
-
-Rumah, taman dan kantor pos berada pada satu garis barat-timur dan tidak bertumpuk. Taman di timur rumah. Kantor pos di barat taman, tetapi di timur rumah. Urutan ketiganya dari barat ke timur ialah ...
-
-A. rumah, kantor pos, taman
-B. taman, kantor pos, rumah
-C. rumah, taman, kantor pos
-D. kantor pos, rumah, taman
-
-**Kunci: A.** Kantor pos berada di sebelah timur rumah sekaligus barat taman, sehingga di antara dua tempat itu. Gabungan petunjuk menghasilkan rumah, kantor pos, taman.
-
-## 72. Sulit
+## 72. Sulit — ID 65784
 
 Satu denah tidak berskala menampilkan jalan melengkung dan garis lurus. Jarak nyata kedua jalur tidak diberi. Kesimpulan mana belum boleh dipastikan?
 
-A. bentuk gambar saja belum menentukan jumlah meter
-B. garis yang lebih pendek di kertas pasti rute nyata terpendek
-C. jarak nyata perlu informasi tambahan
-D. denah memuat dua bentuk jalur yang berbeda
+- **A.** bentuk gambar saja belum menentukan jumlah meter
+- **B.** garis yang lebih pendek di kertas pasti rute nyata terpendek
+- **C.** jarak nyata perlu informasi tambahan
+- **D.** denah memuat dua bentuk jalur yang berbeda
 
 **Kunci: B.** Tanpa skala atau keterangan panjang, pembuat dapat menyederhanakan bentuk. Ukuran garis pada kertas belum cukup untuk memastikan urutan panjang nyata.
 
-## 73. Sulit
+## 73. Sulit — ID 65786
+
+Setiap lembar peta cerita perlu judul, legenda, dan panah utara. Tabel menunjukkan kelengkapan empat lembar. Manakah yang memenuhi ketiganya? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-073.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** P saja
+- **B.** R dan S
+- **C.** Q saja
+- **D.** P dan Q
 
- Dari rumah G ke perpustakaan C harus mampir sekolah A. Berapa ruas paling sedikit?
+**Kunci: C.** Q memiliki tiga unsur. P tidak punya legenda, R tidak punya judul, dan S tidak punya panah utara.
 
-A. 3
-B. 6
-C. 4
-D. 2
-
-**Kunci: C.** G-D-A memerlukan 2 ruas, A-B-C 2 ruas. Total 4 dan dapat dicapai tanpa mengulang jalan. Rute yang melalui A tetap dapat sesingkat rute lain ke C dalam model ini.
-
-## 74. Sulit
+## 74. Sulit — ID 65788
 
 Panah utara pada peta mengarah ke kanan kertas. Timur pada peta itu mengarah ke ...
 
-A. kiri kertas
-B. bawah kertas
-C. kanan kertas
-D. atas kertas
+- **A.** kiri kertas
+- **B.** bawah kertas
+- **C.** kanan kertas
+- **D.** atas kertas
 
 **Kunci: B.** Bayangkan empat arah ikut diputar bersama: ketika utara menunjuk kanan, timur menunjuk bawah, selatan kiri, barat atas. Timur selalu sisi kanan dari arah hadap utara, bukan selalu kanan kertas.
 
-## 75. Sulit
+## 75. Sulit — ID 65790
 
 Legenda denah memakai satu simbol berbeda untuk setiap tempat: lingkaran, segitiga dan persegi mewakili sekolah, rumah dan taman. Keterangan lingkaran sebagai sekolah masih terbaca, tetapi dua keterangan lain tertutup. Apa yang dapat dipastikan tentang simbol taman?
 
-A. taman pasti lingkaran karena itu satu-satunya keterangan yang terbaca
-B. ketiga simbol pasti berarti taman sekaligus
-C. taman bisa segitiga atau persegi, belum dapat dipilih salah satunya
-D. taman pasti tidak ada karena keterangannya tertutup
+- **A.** taman pasti lingkaran karena itu satu-satunya keterangan yang terbaca
+- **B.** ketiga simbol pasti berarti taman sekaligus
+- **C.** taman bisa segitiga atau persegi, belum dapat dipilih salah satunya
+- **D.** taman pasti tidak ada karena keterangannya tertutup
 
 **Kunci: C.** Lingkaran sudah diketahui sebagai sekolah dan tiap simbol mempunyai arti berbeda. Rumah serta taman masih dapat saling bertukar antara segitiga dan persegi. Informasi yang tersisa membatasi ke dua kemungkinan, belum menetapkan satu.
 
-## 76. Sulit
+## 76. Sulit — ID 65792
 
+Tiga simbol berbeda—bintang, lingkaran, persegi—akan diberi tiga arti berbeda: taman, rumah, sekolah. Jika bintang tidak boleh mewakili sekolah, berapa susunan legenda yang mungkin?
 
+- **A.** 2 susunan
+- **B.** 3 susunan
+- **C.** 4 susunan
+- **D.** 6 susunan
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+**Kunci: C.** Bintang memilih taman atau rumah. Dua simbol lain menerima dua arti tersisa dalam dua urutan. Dua dikali dua menghasilkan empat.
 
- Dari A ke I harus melalui C dan G, urutan mampir boleh dipilih. Jalan boleh dilalui lagi bila perlu. Berapa ruas paling sedikit?
-
-A. 6
-B. 10
-C. 8
-D. 4
-
-**Kunci: C.** A-C 2, C-G 4, G-I 2 memberi 8. Urutan A-G-C-I juga 2+4+2=8. Contoh A-B-C-F-E-D-G-H-I mencapai 8 tanpa mengulang titik. Mengunjungi dua sudut yang berbeda membuat rute 4 tidak cukup.
-
-## 77. Sulit
+## 77. Sulit — ID 65794
 
 Rute aman versi catatan sekolah harus memenuhi dua ketentuan: jalurnya terbuka dan ada pendamping. Rute P terbuka tetapi pendamping belum tersedia; Q ditutup meskipun pendamping siap. Berdasar ketentuan itu ...
 
-A. P sudah memenuhi hanya karena terbuka
-B. tidak mungkin ada pilihan lain yang memenuhi
-C. Q sudah memenuhi hanya karena ada pendamping
-D. keduanya belum memenuhi dua syarat
+- **A.** P sudah memenuhi hanya karena terbuka
+- **B.** tidak mungkin ada pilihan lain yang memenuhi
+- **C.** Q sudah memenuhi hanya karena ada pendamping
+- **D.** keduanya belum memenuhi dua syarat
 
 **Kunci: D.** Masing-masing pilihan baru memenuhi satu syarat. Keduanya belum dapat dipilih menurut ketentuan soal; ini tidak membuktikan seluruh rute atau waktu lain mustahil memenuhi kebutuhan.
 
-## 78. Sulit
+## 78. Sulit — ID 65796
 
 Seorang pembaca tahu sekolah ditandai persegi pada peta tertentu. Ia menemukan dua persegi di peta itu. Apa yang dapat disimpulkan bila legenda konsisten?
 
-A. kedua tanda pasti bangunan yang sama
-B. semua bangunan di lingkungan pasti sekolah
-C. ada dua tanda lokasi sekolah pada peta, bukan pasti satu bangunan yang sama
-D. setiap sekolah pasti mempunyai dua bangunan
+- **A.** kedua tanda pasti bangunan yang sama
+- **B.** semua bangunan di lingkungan pasti sekolah
+- **C.** ada dua tanda lokasi sekolah pada peta, bukan pasti satu bangunan yang sama
+- **D.** setiap sekolah pasti mempunyai dua bangunan
 
 **Kunci: C.** Simbol sama dapat menandai dua tempat dengan jenis sama. Jumlah atau identitas bangunan nyata secara lengkap memerlukan keterangan lain; dua tanda tidak otomatis satu lokasi.
 
-## 79. Sulit
+## 79. Sulit — ID 65798
+
+Tabel menunjukkan legenda lama dan legenda baru. Simbol taman baru diganti dari bintang ke segitiga, sedangkan arti lain seharusnya tetap. Manakah bagian salinan baru yang belum mengikuti perubahan? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-079.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** Arti rumah harus diganti sekolah.
+- **B.** Panah mata angin berubah.
+- **C.** Tanda taman masih memakai bintang.
+- **D.** Semua arti sudah tepat.
 
- Sekolah A ke pos I mula-mula memakai A-B-E-F-I. Ruas E-F kemudian ditutup. Penggantian bagian yang tetap menghasilkan 4 ruas ialah ...
+**Kunci: C.** Perubahan hanya pada simbol taman. Salinan baru masih menunjukkan bintang pada taman, sehingga harus diganti segitiga sesuai keterangan.
 
-A. A-B-E-D-G-H-I
-B. A-B-C-F-E-H-I
-C. A-B-E-H-I
-D. A-D-G-H-E-F-I
-
-**Kunci: C.** A-B-E-H-I memakai 4 ruas dan menghindari E-F. Rute A-B-E-D-G-H-I lebih panjang. Rute A-B-C-F-E-H-I dan A-D-G-H-E-F-I masih memakai ruas E-F dalam salah satu arahnya. Perubahan rute harus diperiksa terhadap ruas yang ditutup, bukan nama titik saja.
-
-## 80. Sulit
+## 80. Sulit — ID 65800
 
 Pada denah lama, simbol rumah berada di timur sekolah. Kertas diputar setengah putaran bersama semua tulisan dan panah utara. Letak nyata rumah terhadap sekolah ...
 
-A. tetap di timur jika isi peta tidak berubah
-B. tidak mungkin lagi diketahui meskipun panah utara tetap ada
-C. berubah menjadi utara
-D. berubah menjadi barat hanya karena kertas diputar
+- **A.** tetap di timur jika isi peta tidak berubah
+- **B.** tidak mungkin lagi diketahui meskipun panah utara tetap ada
+- **C.** berubah menjadi utara
+- **D.** berubah menjadi barat hanya karena kertas diputar
 
 **Kunci: A.** Memutar kertas mengubah tampilan kiri-kanan bagi pembaca, bukan hubungan tempat nyata. Panah arah ikut berputar sehingga tetap membantu membaca rumah di timur sekolah.
 
-## 81. Sulit
+## 81. Sulit — ID 65802
 
-Dua rute ke balai sama-sama terbuka. Rute P 4 ruas, Q 6 ruas. Tidak ada informasi panjang tiap ruas atau waktu tempuh. Kesimpulan mana terlalu jauh?
+Lembar peta P memiliki empat tanda taman, Q enam. Tidak ada keterangan luas setiap taman atau luas wilayah. Manakah klaim yang melampaui bukti?
 
-A. Q memuat dua ruas lebih banyak
-B. P pasti lebih cepat ditempuh
-C. P memuat lebih sedikit ruas
-D. keduanya disebut terbuka
+- **A.** Q menampilkan dua tanda taman lebih banyak.
+- **B.** Wilayah pada peta Q pasti mempunyai taman yang lebih luas secara keseluruhan.
+- **C.** P menampilkan empat tanda taman.
+- **D.** Q menampilkan enam tanda taman.
 
-**Kunci: B.** Banyak ruas belum menentukan waktu, terutama ukuran ruas pun belum diketahui. Kecepatan dan kondisi perjalanan juga memerlukan data; tiga pernyataan lain mengikuti angka dan status yang diberikan.
+**Kunci: B.** Jumlah tanda yang dicetak tidak otomatis menunjukkan luas setiap taman atau luas gabungan. Perlu data ukuran dan cakupan peta.
 
-## 82. Sulit
+## 82. Sulit — ID 65804
+
+Perhatikan empat kartu simbol. Pilih kartu yang berbentuk segitiga tetapi tidak berwarna merah. 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-082.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** C
+- **B.** A
+- **C.** B
+- **D.** D
 
- Ari ingin dari A ke I tanpa melalui B maupun H. Rute mana memenuhi syarat?
+**Kunci: A.** C segitiga hijau. A persegi merah, B segitiga merah, D lingkaran hijau. Hanya C memenuhi kedua syarat.
 
-A. A-D-E-F-I
-B. A-D-E-H-I
-C. A-D-G-H-I
-D. A-B-C-F-I
-
-**Kunci: A.** A-D-E-F-I tidak memuat B atau H dan mengikuti setiap ruas. Tiga pilihan lain melanggar sedikitnya satu titik yang dilarang. Larangan dua titik perlu diperiksa sekaligus.
-
-## 83. Sulit
+## 83. Sulit — ID 65806
 
 Pada legenda asli, lingkaran berarti rumah, segitiga taman dan persegi sekolah. Fina menyalin menjadi lingkaran sekolah, segitiga taman dan persegi rumah. Hanya dua keterangan arti perlu ditukar agar cocok dengan legenda asli. Pasangan mana?
 
-A. tidak perlu ditukar karena bentuk boleh berarti apa saja walau ada acuan asli
-B. keterangan lingkaran dan segitiga
-C. keterangan lingkaran dan persegi
-D. keterangan segitiga dan persegi
+- **A.** tidak perlu ditukar karena bentuk boleh berarti apa saja walau ada acuan asli
+- **B.** keterangan lingkaran dan segitiga
+- **C.** keterangan lingkaran dan persegi
+- **D.** keterangan segitiga dan persegi
 
 **Kunci: C.** Arti segitiga sudah benar sebagai taman. Lingkaran dan persegi tertukar antara rumah dan sekolah; menukar kembali dua keterangannya memperbaiki semua. Menukar pasangan lain justru merusak arti segitiga yang sudah sesuai.
 
-## 84. Sulit
+## 84. Sulit — ID 65808
 
-Doni menghadap utara, berbelok kanan lalu kanan lagi. Ia kemudian berjalan satu ruas lurus. Arah ruas itu ialah ...
+Pada satu kompas kertas, U mengarah ke kiri. Semua arah lain mengikuti orientasi kompas yang sama. Di bagian mana T dan S berada secara berurutan?
 
-A. utara
-B. barat
-C. timur
-D. selatan
+- **A.** Bawah dan kiri.
+- **B.** Kanan dan atas.
+- **C.** Atas dan kiri.
+- **D.** Atas dan kanan.
 
-**Kunci: D.** Belok kanan pertama dari utara menuju timur, kedua menuju selatan. Ini arah tubuh setelah dua belokan, bukan kanan kertas tanpa acuan.
+**Kunci: D.** Jika U berada di kiri, S yang berlawanan berada di kanan. T berada seperempat putaran searah jarum jam dari U, yaitu atas.
 
-## 85. Sulit
+## 85. Sulit — ID 65810
 
+Tiga legenda rekaan memakai bentuk persegi untuk sekolah. Seorang anak menyimpulkan setiap peta di dunia wajib memakai persegi untuk sekolah. Tabel memperlihatkan contoh keempat. Apa penilaian yang tepat? 
 
-
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
-
- Semua jalan terbuka. Dua rute A-B-C-F-I dan A-D-G-H-I sama-sama 4 ruas. Apakah itu membuktikan hanya ada dua rute terpendek dari A ke I?
-
-A. tidak, karena dua rute awal sebenarnya masing-masing 6 ruas
-B. belum, misalnya A-B-E-F-I juga 4 ruas
-C. ya, menemukan dua contoh membuktikan semua kemungkinan sudah habis
-D. ya, karena setiap denah hanya boleh punya dua rute
-
-**Kunci: B.** Dua contoh tidak otomatis mencakup semua pilihan. Contoh ketiga A-B-E-F-I juga sah dan sama panjang, sehingga klaim hanya dua terbantahkan.
-
-## 86. Sulit
-
-Dua catatan menggambarkan panjang perjalanan dengan satuan model. Catatan pertama memecahnya menjadi 6 ruas, masing-masing 1 satuan. Catatan kedua menjadi 3 ruas, masing-masing 2 satuan. Perbandingan panjang yang benar ialah ...
-
-A. pertama 6 satuan, kedua 2 satuan, selisih 4
-B. pertama 1 satuan, kedua 2 satuan, selisih 1
-C. pertama 6 satuan, kedua 3 satuan, selisih 3
-D. keduanya 6 satuan, selisih 0
-
-**Kunci: D.** Catatan pertama 1+1+1+1+1+1=6. Catatan kedua 2+2+2=6. Banyak ruas berbeda dapat mewakili panjang sama bila ukuran ruas juga berbeda; ruas dan satuan panjang tidak boleh disamakan begitu saja.
-
-## 87. Sulit
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-085.png)
 
 
 
-![Ilustrasi soal](gambar/04-informasi-rute.png)
+- **A.** Klaim benar karena tiga contoh pertama sudah cukup untuk semua peta.
+- **B.** Klaim terlalu luas; contoh keempat memakai segitiga untuk sekolah dengan legenda yang jelas.
+- **C.** Contoh keempat tidak boleh disebut peta hanya karena simbolnya berbeda.
+- **D.** Setiap legenda harus memiliki simbol identik.
 
- Rani memilih Q karena perlu tanpa tangga. Doni menyebut Q salah hanya karena P lebih pendek. Penilaian mana sesuai informasi?
+**Kunci: B.** Makna simbol merupakan kesepakatan tiap peta. Satu contoh yang memakai segitiga dengan legenda konsisten membantah aturan semua sekolah harus persegi.
 
-A. semua rute tanpa tangga otomatis sama panjang
-B. P selalu benar untuk semua kebutuhan karena 4 lebih kecil dari 6
-C. R pasti lebih baik karena panjangnya di antara P dan Q
-D. pilihan Q sesuai kebutuhan, Rani tidak hanya menilai panjang
+## 86. Sulit — ID 65812
 
-**Kunci: D.** P memiliki tangga sedangkan Q tidak. Kebutuhan dapat membatasi pilihan sebelum membandingkan panjang. R juga ditutup pada kartu sehingga bukan alternatif yang diizinkan.
+Lembar P berisi enam tanda sekolah dari satu jenis simbol. Lembar Q berisi tiga tanda sekolah serta tiga tanda rumah. Bagaimana perbandingannya?
 
-## 88. Sulit
+- **A.** P memiliki lebih banyak tanda seluruhnya.
+- **B.** Q hanya punya satu jenis tempat.
+- **C.** P dan Q memiliki jenis tempat yang persis sama.
+- **D.** Total tanda sama, tetapi Q memiliki dua jenis tempat, P satu.
+
+**Kunci: D.** Enam tanda pada masing-masing lembar. P semuanya sekolah; Q sekolah dan rumah.
+
+## 87. Sulit — ID 65814
+
+Dua legenda memiliki jumlah simbol sama. P memakai bentuk berbeda dan memberi arti kepada semua tanda; Q memakai warna berbeda tetapi dua artinya tidak dicantumkan. Legenda mana lebih membantu memahami isi peta dengan informasi yang tersedia?
+
+- **A.** Q, karena warna otomatis menjelaskan arti tanpa keterangan.
+- **B.** Keduanya sama lengkap karena jumlah simbol sama.
+- **C.** Q, karena arti kosong membuktikan tempat itu tidak ada.
+- **D.** P, karena bentuk dan arti semua simbol dapat dibaca.
+
+**Kunci: D.** Jumlah simbol tidak menentukan kelengkapan. P memasangkan setiap simbol dengan arti; Q masih mempunyai keterangan kosong.
+
+## 88. Sulit — ID 65816
 
 Petunjuk pertama menyebut balai di utara taman. Petunjuk kedua menyebut taman di utara balai, pada peta dan waktu yang sama. Jika kedua tempat berbeda dan arah utara sama, kedua petunjuk ...
 
-A. pasti hubungan sama dari dua acuan
-B. membuktikan kedua tempat berada di timur sekolah
-C. tidak dapat sama-sama benar
-D. dapat dipastikan benar tanpa informasi apa pun
+- **A.** pasti hubungan sama dari dua acuan
+- **B.** membuktikan kedua tempat berada di timur sekolah
+- **C.** tidak dapat sama-sama benar
+- **D.** dapat dipastikan benar tanpa informasi apa pun
 
 **Kunci: C.** Jika balai di utara taman, maka taman di selatan balai, bukan juga di utaranya. Dengan tempat berbeda dan acuan sama, dua hubungan itu bertentangan.
 
-## 89. Sulit
+## 89. Sulit — ID 65818
 
+Pada dua lembar peta, A mempunyai enam tanda berbeda, B lima. Dua tanda tertentu pada A juga ada pada B dengan kode yang sama, dan tanda lainnya berbeda. Berapa tanda berkode berbeda pada gabungannya?
 
+- **A.** 11
+- **B.** 7
+- **C.** 9
+- **D.** 2
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+**Kunci: C.** Enam ditambah lima menghitung dua kode dua kali. Sebelas dikurangi dua sama dengan sembilan tanda berbeda.
 
- Ari dari G menuju C melalui E. Ia memilih G-H-E-F-C. Bela memilih G-D-E-B-C. Mana yang lebih pendek pada model ruas sama panjang?
+## 90. Sulit — ID 65820
 
-A. Ari lebih pendek, 3 ruas
-B. Bela lebih pendek, 3 ruas
-C. keduanya sama, 4 ruas
-D. keduanya sama, 5 ruas
+Empat arti berbeda (rumah, sekolah, sungai, taman) dipasangkan pada empat bentuk. Legenda lama yang salah berurutan rumah, sekolah, sungai, taman. Catatan asli memastikan tidak ada satu pun arti pada posisi yang benar. Posisi pertama seharusnya sekolah, posisi kedua seharusnya taman. Apa arti posisi ketiga dan keempat?
 
-**Kunci: C.** Setiap rute memuat lima titik dan empat ruas. Keduanya melalui E serta menggunakan ruas yang tergambar. Arah berbeda tidak otomatis mengubah panjang total.
+- **A.** posisi ketiga rumah, keempat sungai
+- **B.** posisi ketiga sungai, keempat rumah
+- **C.** posisi ketiga taman, keempat rumah
+- **D.** posisi ketiga sekolah, keempat sungai
 
-## 90. Sulit
+**Kunci: A.** Posisi pertama dan kedua memakai sekolah dan taman. Tersisa rumah dan sungai. Posisi ketiga semula sungai sehingga tidak boleh tetap sungai. Posisi ketiga rumah, keempat sungai.
 
-Pada denah, setiap ruas menghubungkan satu titik kelompok A-C-E-G-I dengan satu titik kelompok B-D-F-H. Perjalanan mulai A dan harus kembali A tepat setelah 5 ruas, boleh mengulang ruas. Apakah mungkin?
-
-A. tidak, setiap ruas berganti kelompok sehingga kembali memerlukan banyak ruas genap
-B. ya, jika titik awal dihitung sebagai ruas pertama tanpa berjalan
-C. ya, semua jumlah ruas pasti dapat kembali
-D. tidak, karena A sama sekali tidak memiliki jalan keluar
-
-**Kunci: A.** Mulai kelompok pertama, sesudah 1 ruas kelompok kedua, 2 kembali pertama, 3 kedua, 4 pertama, 5 kedua. Maka lima ruas tidak dapat berakhir A yang ada pada kelompok pertama. Titik bukan ruas perjalanan.
-
-## 91. Sulit
+## 91. Sulit — ID 65822
 
 Sebuah peta memuat jalan, tetapi tidak memberi tanggal atau keterangan penutupan terbaru. Raka berkata semua jalan pasti dapat dipakai hari ini. Apa yang perlu diperbaiki?
 
-A. peta tanpa tanggal pasti tidak pernah punya informasi berguna
-B. jumlah jalan menentukan cuaca hari ini
-C. keberadaan garis pada peta belum memastikan status jalan hari ini
-D. setiap jalan yang digambar pasti sudah ditutup
+- **A.** peta tanpa tanggal pasti tidak pernah punya informasi berguna
+- **B.** jumlah jalan menentukan cuaca hari ini
+- **C.** keberadaan garis pada peta belum memastikan status jalan hari ini
+- **D.** setiap jalan yang digambar pasti sudah ditutup
 
 **Kunci: C.** Peta dapat tetap memberi letak, tetapi status terkini membutuhkan informasi tambahan. Tidak boleh menyimpulkan semua terbuka maupun semua ditutup dari ketiadaan pembaruan.
 
-## 92. Sulit
+## 92. Sulit — ID 65824
+
+Kartu P menjelaskan rumah dan taman, Q sekolah dan sungai, R taman dan sekolah. Pembaca sudah memiliki P dan R. Ia membutuhkan empat jenis arti berbeda. Kartu mana masih diperlukan dan apa informasi baru yang diberikannya?
+
+- **A.** P, menambahkan arti taman.
+- **B.** R, menambahkan arti sekolah.
+- **C.** Tidak perlu kartu lain karena P dan R memuat empat jenis berbeda.
+- **D.** Q, menambahkan arti sungai.
+
+**Kunci: D.** P/R bersama baru memuat rumah, taman, sekolah. Q menambahkan sungai; arti sekolah pada Q sudah dikenal.
+
+## 93. Sulit — ID 65826
+
+Satu peta sudah memiliki judul, panah utara, dan legenda bentuk. Namun tidak ada skala. Teman ingin mengetahui luas nyata suatu wilayah dari ukuran simbol saja. Apakah tiga unsur yang lengkap itu sudah cukup?
+
+- **A.** Ya, legenda memuat semua ukuran nyata secara otomatis.
+- **B.** Ya, panah utara dapat mengukur luas.
+- **C.** Belum, skala atau data ukuran tetap diperlukan.
+- **D.** Tidak, peta tanpa skala tidak memiliki arti simbol.
+
+**Kunci: C.** Judul, orientasi dan legenda mempunyai fungsi berbeda. Ketiganya tidak memberikan ukuran nyata jika skala atau data ukuran tidak disediakan.
+
+## 94. Sulit — ID 65828
+
+Tiga simbol A, B, C berbeda bentuk. A di kiri B pada kertas, C di kanan B. Lina berkata A di kanan C. Apa penilaian yang sesuai?
+
+- **A.** Benar, karena kedua hubungan melibatkan B.
+- **B.** Salah, urutannya A-B-C dari kiri sehingga A di kiri C.
+- **C.** Benar, C pasti di kiri semua simbol.
+- **D.** Tidak dapat ditentukan meski posisi ketiganya jelas.
+
+**Kunci: B.** A sebelum B dari kiri, B sebelum C. Jadi A juga di kiri C dalam susunan kertas.
+
+## 95. Sulit — ID 65830
+
+Tabel menunjukkan empat kelompok peta dan banyak simbol pada tiap kelompok. Kedua jenis simbol mencakup seluruh tanda. Setiap kelompok disebut berisi tujuh tanda. Baris mana yang angkanya tidak cocok? 
+
+![Ilustrasi simbol, legenda dan kompas](gambar/revisi-sosial2-peta-095.png)
 
 
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** R
+- **B.** P
+- **C.** Q
+- **D.** S
 
- Dari rumah G ke pos I harus lewat B. Berapa ruas paling sedikit?
+**Kunci: A.** P 3+4=7, Q 2+5=7, S 1+6=7. R 4+2=6, sehingga R tidak sesuai dengan klaim.
 
-A. 2
-B. 8
-C. 4
-D. 6
-
-**Kunci: D.** G ke B sedikitnya 3 ruas dan B ke I 3 ruas. Contoh G-D-A-B-C-F-I mencapai 6. Jalan langsung G-H-I hanya 2 tetapi tidak memenuhi syarat mampir B.
-
-## 93. Sulit
-
-Tiga keterangan dicatat untuk rute: terbuka, 6 ruas, ada pendamping. Keluarga membutuhkan jalan tanpa tangga, tetapi soal tangga belum dicatat. Kesimpulan yang tepat ialah ...
-
-A. semua kebutuhan pasti terpenuhi karena ada tiga keterangan
-B. jalur pasti tanpa tangga karena terbuka
-C. belum cukup memastikan semua kebutuhan terpenuhi
-D. jalur pasti bertangga karena tidak dicatat
-
-**Kunci: C.** Terbuka dan didampingi tidak otomatis menjelaskan ada atau tidaknya tangga. Informasi yang belum tersedia perlu ditanyakan, bukan diganti dugaan.
-
-## 94. Sulit
-
-Ari berjalan 2 ruas ke utara lalu 1 ke timur. Bela dari tempat awal yang sama berjalan 1 ruas ke timur lalu 2 ke utara. Semua ruas tersambung dan sama panjang dalam kisi. Posisi akhir mereka ...
-
-A. selalu berbeda tiga ruas
-B. sama, meskipun urutan rutenya berbeda
-C. Bela pasti dua ruas di selatan Ari
-D. Ari pasti satu ruas di barat Bela
-
-**Kunci: B.** Keduanya menambah dua ruas ke utara dan satu ke timur dari titik awal sama. Urutan dapat berbeda tetapi hasil perpindahan sama.
-
-## 95. Sulit
-
-
-
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
-
- Rute pergi A-D-E-B-C. Pulang harus tepat melalui jalur yang sama. Setelah menempuh dua ruas perjalanan pulang dari C, Ari berada di ...
-
-A. E
-B. B
-C. A
-D. D
-
-**Kunci: A.** Urutan pulang C-B-E-D-A. Ruas pertama C-B membawa ke B, ruas kedua B-E membawa ke E. Titik awal C tidak dihitung sebagai ruas; urutan pergi perlu dibalik dahulu.
-
-## 96. Sulit
+## 96. Sulit — ID 65832
 
 Dua denah menunjukkan sekolah dan rumah pada tempat yang sama, tetapi satu memilih gambar bangunan, satu memilih bentuk sederhana. Keduanya punya legenda jelas dan konsisten. Apa penilaian yang tepat?
 
-A. gambar bangunan selalu berarti bangunannya lebih mahal
-B. denah dengan bentuk sederhana pasti tidak boleh dibaca
-C. simbol berbeda pasti menunjukkan wilayah berbeda
-D. keduanya dapat mewakili tempat sama dengan cara simbol berbeda
+- **A.** gambar bangunan selalu berarti bangunannya lebih mahal
+- **B.** denah dengan bentuk sederhana pasti tidak boleh dibaca
+- **C.** simbol berbeda pasti menunjukkan wilayah berbeda
+- **D.** keduanya dapat mewakili tempat sama dengan cara simbol berbeda
 
 **Kunci: D.** Cara mewakili tempat dapat berbeda. Tujuan, keterbacaan dan kecocokan legenda perlu diperiksa, bukan menganggap satu gaya simbol wajib untuk semua denah.
 
-## 97. Sulit
+## 97. Sulit — ID 65834
 
+Empat bentuk P,Q,R,S harus memakai empat arti berbeda: rumah, sekolah, taman, sungai. P berarti rumah. Q atau R harus berarti taman. S bukan sekolah. Berapa susunan arti lengkap yang mungkin?
 
+- **A.** 1 susunan
+- **B.** 4 susunan
+- **C.** 6 susunan
+- **D.** 2 susunan
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+**Kunci: D.** P rumah, sehingga tersisa sekolah, taman, sungai. S bukan sekolah dan taman harus Q atau R, jadi S sungai. Q/R menukar sekolah dan taman; ada dua susunan.
 
- Dari A harus mengunjungi semua sembilan titik tepat sekali dan berakhir I. Berapa ruas paling sedikit jika tugas itu dapat diselesaikan?
+## 98. Sulit — ID 65836
 
-A. 6
-B. 9
-C. 10
-D. 8
+Peta cerita P menonjolkan jenis tempat dengan simbol besar, peta Q menonjolkan nama tempat dengan tulisan. Keduanya punya legenda berbeda tetapi sesuai isi dan tujuan masing-masing. Mana kesimpulan yang paling tepat?
 
-**Kunci: D.** Sembilan titik berbeda memerlukan sedikitnya delapan perpindahan. Contoh A-B-C-F-E-D-G-H-I benar-benar memakai 8 ruas, memuat semua titik sekali dan berakhir I. Jadi batas minimum itu dapat dicapai.
+- **A.** Pasti P lebih baik untuk semua keperluan.
+- **B.** Pasti Q salah karena memiliki tulisan.
+- **C.** Keduanya dapat berguna; peta yang sesuai bergantung pada informasi yang dibutuhkan pembaca.
+- **D.** Peta hanya boleh dibuat dengan satu gaya.
 
-## 98. Sulit
+**Kunci: C.** Peta dapat menyederhanakan informasi berdasarkan tujuan. Keterbacaan, ketepatan legenda, dan kebutuhan pembaca perlu diperhatikan.
 
-Bela menulis rute terpendek tidak pernah pilihan terbaik. Ari menulis rute terpendek selalu terbaik. Pendapat yang paling tepat ialah ...
+## 99. Sulit — ID 65838
 
-A. Bela pasti benar untuk semua perjalanan
-B. Ari pasti benar untuk semua perjalanan
-C. keduanya terlalu mutlak, pilihan bergantung status jalan dan kebutuhan yang ditetapkan
-D. panjang dan kondisi jalan tidak pernah berkaitan dengan pilihan
+Empat kartu legenda mempunyai topik: P sekolah dan taman, Q rumah dan taman, R sekolah dan sungai, S rumah dan sungai. Jika dua kartu harus mencakup semua empat topik, pasangan yang mungkin adalah ...
 
-**Kunci: C.** Ada rute pendek yang memenuhi kebutuhan, ada pula yang ditutup atau tidak sesuai kebutuhan. Pemilihan menimbang kriteria yang relevan, bukan kata selalu atau tidak pernah tanpa konteks.
+- **A.** P-Q atau R-S
+- **B.** P-S atau Q-R
+- **C.** P-R atau Q-S
+- **D.** Semua pasangan
 
-## 99. Sulit
+**Kunci: B.** P-S mencakup sekolah, taman, rumah, sungai. Q-R juga lengkap. Pasangan lainnya mengulang satu topik sehingga kehilangan sedikitnya satu.
 
+## 100. Sulit — ID 65840
 
+Empat bentuk P, Q, R, S harus memiliki arti berbeda: sekolah, rumah, taman, perpustakaan. P berarti sekolah. Q tidak boleh rumah. R tidak boleh taman, sedangkan S belum diketahui artinya. Berapa pemadanan yang masih mungkin?
 
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
+- **A.** 1 pemadanan
+- **B.** 2 pemadanan
+- **C.** 3 pemadanan
+- **D.** 4 pemadanan
 
- Semua ruas jalan mendatar ditutup, sedangkan yang tegak tetap terbuka. Pendamping boleh membuka kembali tepat dua ruas mendatar. Pasangan mana menghubungkan A dengan I?
-
-A. A-B dan D-E
-B. A-B dan B-C
-C. D-E dan G-H
-D. B-C dan E-F
-
-**Kunci: B.** Penutupan mendatar memisahkan kolom kiri A-D-G, tengah B-E-H, dan kanan C-F-I. Perlu satu sambungan kiri-tengah serta satu tengah-kanan. A-B dan B-C memberi keduanya, misalnya rute A-B-C-F-I. Pasangan lain hanya menyambung satu batas kolom.
-
-## 100. Sulit
-
-
-
-![Ilustrasi soal](gambar/04-denah-lingkungan.png)
-
- Ari mulai A, harus mengunjungi semua sembilan titik, dan kembali A. Ruas boleh diulang. Berapa ruas paling sedikit?
-
-A. 12
-B. 8
-C. 10
-D. 9
-
-**Kunci: C.** Untuk mengunjungi delapan titik lain lalu kembali, sedikitnya 9 ruas diperlukan. Tetapi setiap ruas berganti antara kelompok A-C-E-G-I dan B-D-F-H, sehingga kembali A harus genap. Batas naik menjadi 10. Contoh A-B-C-F-I-H-G-D-E-B-A memakai 10 ruas dan mengunjungi semua titik, sehingga 10 tercapai.
+**Kunci: C.** Jika Q taman, R bisa rumah atau perpustakaan. Jika Q perpustakaan, R harus rumah. Masing-masing menentukan S, sehingga ada tiga pemadanan.

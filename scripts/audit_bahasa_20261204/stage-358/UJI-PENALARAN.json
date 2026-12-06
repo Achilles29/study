@@ -1,0 +1,859 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 49,
+  "plan_sha256": "981d2f9664362a2e810e9bf092c0d2af5228182eb8557b1a93bc6b714c9b414c",
+  "scope": "100 individually reasoned survey questions,36 revised/64 retained; bounded counts, set intersection, majority, quota, nonresponse and pair models. No real survey validity or unbiased selection claim.",
+  "records": [
+    {
+      "number": 1,
+      "id": 73860,
+      "answer": "Seluruh murid kelas 4",
+      "key": "B",
+      "reason": "Tujuan survei mencakup seluruh kelas 4. Kelompok penyusun atau pengunjung perpustakaan hanya merupakan sebagian sasaran.",
+      "action": "revise"
+    },
+    {
+      "number": 2,
+      "id": 73862,
+      "answer": "sebagian sasaran yang sudah ditanya",
+      "key": "A",
+      "reason": "Enam orang yang ditanya dari 30 adalah sebagian sasaran; belum mewakili seluruhnya otomatis.",
+      "action": "retain",
+      "bounded_model": "True"
+    },
+    {
+      "number": 3,
+      "id": 73864,
+      "answer": "mendorong jawaban setuju lewat penilaian dalam pertanyaan",
+      "key": "C",
+      "reason": "Kata tentu dan bagus serta bentuk bukan mendorong persetujuan; pertanyaan tidak netral.",
+      "action": "retain"
+    },
+    {
+      "number": 4,
+      "id": 73866,
+      "answer": "pilihan yang menampung tanggapan berbeda",
+      "key": "C",
+      "reason": "Hanya opsi suka tidak mencakup responden tidak suka; pilihan harus lengkap.",
+      "action": "retain"
+    },
+    {
+      "number": 5,
+      "id": 73868,
+      "answer": "belum menjawab",
+      "key": "D",
+      "reason": "Belum mengisi tidak membuktikan suka ataupun tidak suka; catat nonrespons.",
+      "action": "retain"
+    },
+    {
+      "number": 6,
+      "id": 73870,
+      "answer": "cakupan responden terlalu terbatas untuk sasaran seluruh kelas",
+      "key": "C",
+      "reason": "Teman dekat saja tidak mencakup pengalaman seluruh sasaran, bukan berarti teman berbohong.",
+      "action": "retain"
+    },
+    {
+      "number": 7,
+      "id": 73872,
+      "answer": "Berikan satu kartu jawaban bernomor unik kepada tiap murid dengan pendampingan guru.",
+      "key": "D",
+      "reason": "Nomor kartu dapat membantu membedakan lembar dan mendeteksi pengulangan tanpa mengumpulkan rincian keluarga yang tidak dibutuhkan.",
+      "action": "revise"
+    },
+    {
+      "number": 8,
+      "id": 73874,
+      "answer": "kelompokkan serta hitung jawaban sesuai kategori",
+      "key": "D",
+      "reason": "Kelompokkan dan hitung tanggapan sesuai kategori yang konsisten, bukan mengubah jawaban.",
+      "action": "retain"
+    },
+    {
+      "number": 9,
+      "id": 73876,
+      "answer": "Rentang waktu yang ditanyakan",
+      "key": "B",
+      "reason": "Pertanyaan pertama mencakup satu hari, pertanyaan kedua satu minggu. Angka dari keduanya tidak langsung sebanding.",
+      "action": "revise"
+    },
+    {
+      "number": 10,
+      "id": 73878,
+      "answer": "tinjau kebutuhan data bersama guru dan hindari rincian pribadi yang tidak diperlukan",
+      "key": "C",
+      "reason": "Alamat dan rincian pribadi tidak diperlukan untuk memilih warna sampul; tinjau bersama guru.",
+      "action": "retain"
+    },
+    {
+      "number": 11,
+      "id": 73880,
+      "answer": "pisahkan menjadi dua pertanyaan",
+      "key": "C",
+      "reason": "Membaca dan olahraga adalah dua aspek; pisah pertanyaan agar masing-masing dapat dijawab.",
+      "action": "retain"
+    },
+    {
+      "number": 12,
+      "id": 73882,
+      "answer": "catat sesuai jawaban teman",
+      "key": "A",
+      "reason": "Catat jawaban yang sebenarnya, bahkan jika berbeda dari pendapat petugas.",
+      "action": "retain"
+    },
+    {
+      "number": 13,
+      "id": 73884,
+      "answer": "orang yang menjawab survei itu",
+      "key": "D",
+      "reason": "Responden ialah orang yang memberikan jawaban pada survei, bukan semua sasaran otomatis.",
+      "action": "retain"
+    },
+    {
+      "number": 14,
+      "id": 73886,
+      "answer": "Tanyakan jumlah kunjungan selama satu minggu tertentu.",
+      "key": "A",
+      "reason": "Jumlah kunjungan dalam rentang yang jelas dapat dibandingkan, sedangkan kata sering dapat berarti berbeda bagi setiap anak.",
+      "action": "revise"
+    },
+    {
+      "number": 15,
+      "id": 73888,
+      "answer": "memeriksa apakah pertanyaan dipahami sebagaimana dimaksud",
+      "key": "B",
+      "reason": "Uji coba membantu mengecek apakah kata dan pilihan dipahami, bukan mengukur hasil final.",
+      "action": "retain"
+    },
+    {
+      "number": 16,
+      "id": 73890,
+      "answer": "belum mencakup pengalaman pengguna menu lain",
+      "key": "C",
+      "reason": "Pembeli satu menu saja tidak mewakili pengalaman semua pengguna kantin.",
+      "action": "retain"
+    },
+    {
+      "number": 17,
+      "id": 73892,
+      "answer": "1–2 buku",
+      "key": "A",
+      "reason": "Nilai dua masuk rentang 1–2 saja. Tiga kategori menampung nilai yang berbeda tanpa hitungan ganda.",
+      "action": "revise",
+      "bounded_model": "[1]"
+    },
+    {
+      "number": 18,
+      "id": 73894,
+      "answer": "responden perlu bebas memberi jawaban sebenarnya",
+      "key": "B",
+      "reason": "Cara yang tidak mengejek membantu responden menyatakan tanggapan tanpa tekanan.",
+      "action": "retain"
+    },
+    {
+      "number": 19,
+      "id": 73896,
+      "answer": "15",
+      "key": "A",
+      "reason": "Dua belas menjawab dan tiga belum, total orang yang diminta lima belas.",
+      "action": "retain",
+      "bounded_model": "15"
+    },
+    {
+      "number": 20,
+      "id": 73898,
+      "answer": "Memilih salah satu dari dua kegiatan yang lebih disukainya.",
+      "key": "B",
+      "reason": "Instruksi meminta satu pilihan dari tiga. Jika ingin mengetahui semua kegiatan yang disukai, pertanyaan harus dirancang berbeda.",
+      "action": "revise"
+    },
+    {
+      "number": 21,
+      "id": 73900,
+      "answer": "koreksi dari lembar asli dan catat alasannya",
+      "key": "C",
+      "reason": "Koreksi salah salin menurut lembar asli dan catat alasan, bukan mengubah tanpa bukti.",
+      "action": "retain"
+    },
+    {
+      "number": 22,
+      "id": 73902,
+      "answer": "Di mana kamu berencana membaca Minggu depan?",
+      "key": "B",
+      "reason": "Rencana untuk Minggu depan ialah taman. Kebiasaan membaca di rumah adalah informasi berbeda.",
+      "action": "revise"
+    },
+    {
+      "number": 23,
+      "id": 73904,
+      "answer": "mendorong jawaban ke taman, sehingga hasil tidak netral terhadap pilihan",
+      "key": "D",
+      "reason": "Hadiah bergantung pada pilihan dapat mengarahkan respons; hasil mungkin bukan selera bebas.",
+      "action": "retain"
+    },
+    {
+      "number": 24,
+      "id": 73906,
+      "answer": "Nama pilihan permainan dan jumlah pemilih tiap pilihan.",
+      "key": "D",
+      "reason": "Jumlah tiap pilihan menjawab tujuan laporan. Identitas atau alamat tidak dibutuhkan.",
+      "action": "revise"
+    },
+    {
+      "number": 25,
+      "id": 73908,
+      "answer": "simpan jawaban lalu tentukan pengelompokan dengan aturan yang jelas",
+      "key": "C",
+      "reason": "Jawaban terbuka baru disimpan dan dikelompokkan dengan aturan jelas, bukan dihapus.",
+      "action": "retain"
+    },
+    {
+      "number": 26,
+      "id": 73910,
+      "answer": "Rentang waktu dan pengertian membaca dalam pencatatan.",
+      "key": "D",
+      "reason": "Durasi bergantung pada rentang pengamatan dan definisi kegiatan. Samakan keduanya agar perbandingan bermakna.",
+      "action": "revise"
+    },
+    {
+      "number": 27,
+      "id": 73912,
+      "answer": "batasi laporan pada empat responden itu dan perluas cakupan bila sasaran semua anak",
+      "key": "D",
+      "reason": "Empat anggota klub tidak mendukung klaim semua anak; sebut batas dan perluas cakupan.",
+      "action": "retain"
+    },
+    {
+      "number": 28,
+      "id": 73914,
+      "answer": "5 kali",
+      "key": "A",
+      "reason": "Angka lima dimuat pada dua rentang terakhir. Jika hanya satu kategori boleh dipilih, batas harus diperbaiki.",
+      "action": "revise",
+      "bounded_model": "[5]"
+    },
+    {
+      "number": 29,
+      "id": 73916,
+      "answer": "Di tempat mana kamu paling sering membaca minggu lalu?",
+      "key": "C",
+      "reason": "Pertanyaan tempat membaca minggu lalu netral dan jelas, alternatif menekan atau menilai.",
+      "action": "retain"
+    },
+    {
+      "number": 30,
+      "id": 73918,
+      "answer": "Agar pembaca mengetahui cakupan jawaban, termasuk enam yang belum menjawab.",
+      "key": "B",
+      "reason": "Terdapat 24 sasaran, 18 jawaban, dan enam belum menjawab. Cakupan ini penting untuk menafsirkan hasil.",
+      "action": "revise",
+      "bounded_model": "6"
+    },
+    {
+      "number": 31,
+      "id": 73920,
+      "answer": "belum pasti, meski taman unggul pada responden",
+      "key": "A",
+      "reason": "Taman unggul 7 lawan 5 pada responden; delapan sisa dapat membalik hasil.",
+      "action": "retain",
+      "bounded_model": "['=', 'A', 'B']"
+    },
+    {
+      "number": 32,
+      "id": 73922,
+      "answer": "A tetap lebih banyak daripada B walau dua sisa memilih B",
+      "key": "A",
+      "reason": "A minimal sebelas, B maksimal tujuh sehingga A tetap unggul.",
+      "action": "retain",
+      "bounded_model": "True"
+    },
+    {
+      "number": 33,
+      "id": 73924,
+      "answer": "jumlah pemilih buku lebih banyak di regu kedua, tetapi bagiannya lebih besar di regu pertama",
+      "key": "B",
+      "reason": "Regu pertama 8/10=4/5 dan kedua 12/20=3/5, jumlah dan proporsi berbeda.",
+      "action": "retain",
+      "bounded_model": "(True, True)"
+    },
+    {
+      "number": 34,
+      "id": 73926,
+      "answer": "A mengukur jumlah dalam satu minggu, B mengukur pengalaman pernah dalam satu tahun.",
+      "key": "C",
+      "reason": "Pertanyaan pertama berisi jumlah dan batas satu minggu, kedua berisi pengalaman pernah atau tidak selama tahun ini. Keduanya mengukur hal berbeda.",
+      "action": "revise"
+    },
+    {
+      "number": 35,
+      "id": 73928,
+      "answer": "konfirmasi pengulangan lalu hitung satu jawaban orang itu sesuai aturan",
+      "key": "D",
+      "reason": "Konfirmasi lembar tambahan dari orang sama, hitung hanya satu sesuai instruksi.",
+      "action": "retain"
+    },
+    {
+      "number": 36,
+      "id": 73930,
+      "answer": "dua kelompok pengalaman sudah ikut tercakup, tetapi belum otomatis semua murid terwakili sempurna",
+      "key": "B",
+      "reason": "Anggota dan nonanggota tercakup; belum otomatis mewakili setiap murid atau tanpa bias.",
+      "action": "retain"
+    },
+    {
+      "number": 37,
+      "id": 73932,
+      "answer": "menandai bahwa durasi dilaporkan atau diperkirakan responden",
+      "key": "A",
+      "reason": "Durasi dilaporkan responden sebagai perkiraan, bukan pengukuran langsung.",
+      "action": "retain"
+    },
+    {
+      "number": 38,
+      "id": 73934,
+      "answer": "46 menit atau lebih",
+      "key": "A",
+      "reason": "Durasi satu jam adalah 60 menit, tidak masuk kategori awal. Rentang 46 ke atas melengkapi tanpa tumpang tindih.",
+      "action": "revise",
+      "bounded_model": "True"
+    },
+    {
+      "number": 39,
+      "id": 73936,
+      "answer": "pengalaman murid yang tidak datang karena hambatan",
+      "key": "A",
+      "reason": "Pengumpulan di perpustakaan dapat melewatkan orang yang tidak datang karena hambatan.",
+      "action": "retain"
+    },
+    {
+      "number": 40,
+      "id": 73938,
+      "answer": "mengubah makna jawaban yang pertama",
+      "key": "D",
+      "reason": "Tidak tahu berbeda makna dari tidak suka, sehingga harus dipisah.",
+      "action": "retain"
+    },
+    {
+      "number": 41,
+      "id": 73940,
+      "answer": "rentang waktu pertanyaan berbeda",
+      "key": "C",
+      "reason": "Pengalaman kemarin dan minggu lalu memakai rentang berbeda, tidak langsung sebanding.",
+      "action": "retain"
+    },
+    {
+      "number": 42,
+      "id": 73942,
+      "answer": "A terbanyak, tetapi belum lebih dari setengah 15",
+      "key": "C",
+      "reason": "A enam dari 15 paling banyak, tetapi mayoritas perlu sedikitnya delapan.",
+      "action": "retain",
+      "bounded_model": "(True, False)"
+    },
+    {
+      "number": 43,
+      "id": 73944,
+      "answer": "Setidaknya ada orang yang membuat lebih dari satu pilihan.",
+      "key": "D",
+      "reason": "Jumlah tanda 24 melebihi 16 orang. Jika tidak ada yang memilih lebih dari satu, jumlah tanda paling banyak 16. Banyak orang dengan pilihan ganda belum diketahui.",
+      "action": "revise",
+      "bounded_model": "True"
+    },
+    {
+      "number": 44,
+      "id": 73946,
+      "answer": "sediakan cara setara melalui pendamping tanpa mengubah pertanyaan",
+      "key": "A",
+      "reason": "Cara alternatif setara memberi kesempatan murid tanpa akses daring untuk merespons.",
+      "action": "retain"
+    },
+    {
+      "number": 45,
+      "id": 73948,
+      "answer": "Hasil sementara mencakup 22 dari 46 murid yang dituju.",
+      "key": "B",
+      "reason": "Jumlah sasaran 22+24=46. Responden saat ini hanya 22 dari kelas 4A.",
+      "action": "revise",
+      "bounded_model": "46"
+    },
+    {
+      "number": 46,
+      "id": 73950,
+      "answer": "belum mencoba atau belum dapat menilai",
+      "key": "D",
+      "reason": "Orang yang belum menggunakan kursi mungkin belum dapat menilai; beri pilihan sesuai status.",
+      "action": "retain"
+    },
+    {
+      "number": 47,
+      "id": 73952,
+      "answer": "lima untuk kategori tempat itu, dengan aturan penyamaan dicatat",
+      "key": "A",
+      "reason": "Dua sebutan tempat yang dipastikan sama dapat digabung menjadi 3+2=5 dengan jejak.",
+      "action": "retain",
+      "bounded_model": "5"
+    },
+    {
+      "number": 48,
+      "id": 73954,
+      "answer": "Minta penjelasan jika memungkinkan; bila tidak, catat statusnya sesuai aturan survei.",
+      "key": "C",
+      "reason": "Jawaban belum memenuhi batas satu pilihan. Klarifikasi atau tanda status sesuai ketentuan menghindari dugaan petugas.",
+      "action": "revise"
+    },
+    {
+      "number": 49,
+      "id": 73956,
+      "answer": "6 belum; tiga perempat sudah",
+      "key": "A",
+      "reason": "Dari 24 sasaran, 18 menjawab, enam belum dan bagian sudah tiga perempat.",
+      "action": "retain",
+      "bounded_model": "(6, Fraction(3, 4))"
+    },
+    {
+      "number": 50,
+      "id": 73958,
+      "answer": "rata-rata itu untuk peserta yang tercakup, belum semua murid",
+      "key": "A",
+      "reason": "Rata-rata peserta tantangan baca belum mewakili semua murid; rata-rata bukan nilai tiap anak.",
+      "action": "retain"
+    },
+    {
+      "number": 51,
+      "id": 73960,
+      "answer": "Pisahkan dua hitungan ya menurut pertanyaannya.",
+      "key": "C",
+      "reason": "Kedua pertanyaan mengukur kesukaan dan ketersediaan tempat. Kata ya yang sama tidak membuat variabel sama.",
+      "action": "revise"
+    },
+    {
+      "number": 52,
+      "id": 73962,
+      "answer": "Sediakan kesempatan menjawab secara tenang tanpa mengejek pilihan.",
+      "key": "D",
+      "reason": "Tekanan teman dapat membuat pilihan tidak mencerminkan pendapat responden. Cara menjawab yang tenang dan menghormati pilihan membantu mengurangi pengaruh.",
+      "action": "revise"
+    },
+    {
+      "number": 53,
+      "id": 73964,
+      "answer": "memberi kesempatan pemilihan menurut aturan undian, tetapi hasil satu sampel tetap dapat berbeda",
+      "key": "B",
+      "reason": "Undian dari daftar lengkap memberi peluang berdasarkan aturan, bukan jaminan hasil persis populasi.",
+      "action": "retain"
+    },
+    {
+      "number": 54,
+      "id": 73966,
+      "answer": "data bertambah, tetapi batas cakupan kelompok masih ada",
+      "key": "A",
+      "reason": "Menambah responden dari klub yang sama tidak memperluas cakupan ke luar klub.",
+      "action": "retain"
+    },
+    {
+      "number": 55,
+      "id": 73968,
+      "answer": "penolakan menjawab tidak menyatakan keadaan sarapan",
+      "key": "A",
+      "reason": "Tidak ingin menjawab bukan pernyataan tidak sarapan; status harus dibedakan.",
+      "action": "retain"
+    },
+    {
+      "number": 56,
+      "id": 73970,
+      "answer": "tidak didukung, dan data gabungan justru A 9/B 11",
+      "key": "C",
+      "reason": "Dua kelompok memberi A 6+3=9 dan B 4+7=11, klaim semua A terbantah.",
+      "action": "retain",
+      "bounded_model": "(9, 11)"
+    },
+    {
+      "number": 57,
+      "id": 73972,
+      "answer": "masuk tidak selalu meminjam dan definisi hitung berbeda",
+      "key": "A",
+      "reason": "Orang yang datang tidak semuanya meminjam; variabel diukur berbeda.",
+      "action": "retain"
+    },
+    {
+      "number": 58,
+      "id": 73974,
+      "answer": "Berapa kali kamu mengembalikan buku pinjaman tepat waktu selama bulan lalu?",
+      "key": "A",
+      "reason": "Pertanyaan pertama menyebut satu tindakan dan batas waktu yang sama dengan tujuan. Kalimat lain berbelit, mengarahkan atau mengukur hal berbeda.",
+      "action": "revise"
+    },
+    {
+      "number": 59,
+      "id": 73976,
+      "answer": "ringkasan dapat diperiksa kembali terhadap sumber dengan akses yang sesuai",
+      "key": "B",
+      "reason": "Lembar asli dan ringkasan memungkinkan pemeriksaan dengan akses sesuai, bukan membuka semua identitas.",
+      "action": "retain"
+    },
+    {
+      "number": 60,
+      "id": 73978,
+      "answer": "Hasil sementara sampai Kamis (15 jawaban dari 25 murid)",
+      "key": "A",
+      "reason": "Pengumpulan belum selesai. Lima belas jawaban tersedia, sepuluh belum; tidak ada bukti bahwa sepuluh murid menolak.",
+      "action": "revise",
+      "bounded_model": "10"
+    },
+    {
+      "number": 61,
+      "id": 73980,
+      "answer": "A 9–15; pemenang belum pasti",
+      "key": "C",
+      "reason": "A akhir 9–15; bila sisa semua B hasil 9 lawan11, bila semua A hasil15 lawan5.",
+      "action": "retain",
+      "bounded_model": "(9, 15, ['=', 'A', 'B'])"
+    },
+    {
+      "number": 62,
+      "id": 73982,
+      "answer": "A tetap unggul, tetapi angka akhirnya belum pasti",
+      "key": "A",
+      "reason": "A minimum 11 dan B maksimum 9, pemenang pasti meski angka akhir belum pasti.",
+      "action": "retain",
+      "bounded_model": "True"
+    },
+    {
+      "number": 63,
+      "id": 73984,
+      "answer": "5 dan 8",
+      "key": "A",
+      "reason": "Irisan minimum 9+8−12=5 dan maksimum min(9,8)=8, keduanya dapat dicapai.",
+      "action": "retain",
+      "bounded_model": "(5, 8)"
+    },
+    {
+      "number": 64,
+      "id": 73986,
+      "answer": "17 responden; A 9 dan B 8",
+      "key": "C",
+      "reason": "Hapus tiga salinan: A 11−2=9, B 9−1=8, total 17 responden. Lembar asli tetap dihitung.",
+      "action": "revise",
+      "bounded_model": "(17, 9, 8)"
+    },
+    {
+      "number": 65,
+      "id": 73988,
+      "answer": "keliru untuk gabungan; A 20 dari 40 atau 50%",
+      "key": "D",
+      "reason": "Gabungan dua kelas memiliki 20 pemilih dari 40, 50%; bukan rerata persentase tanpa pembobotan.",
+      "action": "retain",
+      "bounded_model": "Fraction(1, 2)"
+    },
+    {
+      "number": 66,
+      "id": 73990,
+      "answer": "3",
+      "key": "B",
+      "reason": "P berlebih tiga dan Q kurang tiga. Tiga penggantian mengubah 9/3 menjadi 6/6. Pemilihan peserta yang diganti harus mengikuti aturan yang tidak bergantung pada jawaban.",
+      "action": "revise",
+      "bounded_model": "3"
+    },
+    {
+      "number": 67,
+      "id": 73992,
+      "answer": "2",
+      "key": "B",
+      "reason": "Mayoritas 19 berarti sedikitnya 10. A sudah delapan; dua lagi menjamin A minimal sepuluh, apa pun pilihan sisanya.",
+      "action": "revise",
+      "bounded_model": "2"
+    },
+    {
+      "number": 68,
+      "id": 73994,
+      "answer": "4",
+      "key": "A",
+      "reason": "Penurunan A dari 10 ke 6 berarti minimal empat berpindah, dicapai bila tak ada perpindahan balik.",
+      "action": "retain",
+      "bounded_model": "4"
+    },
+    {
+      "number": 69,
+      "id": 73996,
+      "answer": "9",
+      "key": "B",
+      "reason": "Dengan x−y=5 dan y paling banyak 2, maksimum x+y=7+2=9.",
+      "action": "retain",
+      "bounded_model": "9"
+    },
+    {
+      "number": 70,
+      "id": 73998,
+      "answer": "4",
+      "key": "A",
+      "reason": "Tujuh orang memilih sedikitnya satu; total tanda sebelas, irisan empat.",
+      "action": "retain",
+      "bounded_model": "4"
+    },
+    {
+      "number": 71,
+      "id": 74000,
+      "answer": "0–2, 3–5, 6–8",
+      "key": "D",
+      "reason": "Rentang 0–2,3–5,6–8 mencakup semua sembilan bilangan bulat tepat sekali.",
+      "action": "retain",
+      "bounded_model": "[0, 1, 2, 3, 4, 5, 6, 7, 8]"
+    },
+    {
+      "number": 72,
+      "id": 74002,
+      "answer": "2",
+      "key": "D",
+      "reason": "Sesudah A ada blok BC atau CB dan D. Karena D tidak boleh langsung setelah A, blok harus muncul lebih dahulu. Urutan A-B-C-D dan A-C-B-D.",
+      "action": "revise",
+      "bounded_model": "[('A', 'B', 'C', 'D'), ('A', 'C', 'B', 'D')]"
+    },
+    {
+      "number": 73,
+      "id": 74004,
+      "answer": "itu mengarang jawaban; catat belum menjawab dan rencanakan pengumpulan lanjutan",
+      "key": "B",
+      "reason": "Menyalin jawaban teman untuk yang absen mengarang data, catat belum menjawab.",
+      "action": "retain"
+    },
+    {
+      "number": 74,
+      "id": 74006,
+      "answer": "5",
+      "key": "A",
+      "reason": "AB=(9+8−7)/2=5; AC4 dan BC3, total12 peserta, semua konsisten.",
+      "action": "retain",
+      "bounded_model": "[(5, 4, 3)]"
+    },
+    {
+      "number": 75,
+      "id": 74008,
+      "answer": "2",
+      "key": "A",
+      "reason": "Kelompok pertama dan kedua masing-masing berlebih satu. Kelompok kelima dan keenam masing-masing kurang satu. Dua pertukaran cukup dan diperlukan agar semuanya dua.",
+      "action": "revise",
+      "bounded_model": "2"
+    },
+    {
+      "number": 76,
+      "id": 74010,
+      "answer": "14",
+      "key": "D",
+      "reason": "Dua sampel 10 beririsan enam, total orang berbeda 14.",
+      "action": "retain",
+      "bounded_model": "14"
+    },
+    {
+      "number": 77,
+      "id": 74012,
+      "answer": "tidak; dua pertama baru mencakup 14, masih 10 orang belum",
+      "key": "A",
+      "reason": "Dua sampel awal mencakup 14, tersisa sepuluh, sampel ketiga delapan tidak cukup.",
+      "action": "retain",
+      "bounded_model": "10"
+    },
+    {
+      "number": 78,
+      "id": 74014,
+      "answer": "S saja",
+      "key": "C",
+      "reason": "P melanggar kesamaan pertanyaan, Q melanggar kelengkapan, R melanggar satu kali pencatatan. S memenuhi ketiganya.",
+      "action": "revise"
+    },
+    {
+      "number": 79,
+      "id": 74016,
+      "answer": "7",
+      "key": "B",
+      "reason": "Semua 18 memilih salah satu atau keduanya; irisan5, buku saja12−5=7.",
+      "action": "retain",
+      "bounded_model": "7"
+    },
+    {
+      "number": 80,
+      "id": 74018,
+      "answer": "delapan responden memilih A; pilihan 22 murid lainnya belum diketahui",
+      "key": "A",
+      "reason": "Delapan dari 30 sudah memilih A, 22 belum diketahui; proporsi cakupan kelompok berbeda.",
+      "action": "retain",
+      "bounded_model": "22"
+    },
+    {
+      "number": 81,
+      "id": 74020,
+      "answer": "A 6, B 4, C 5",
+      "key": "B",
+      "reason": "A kehilangan dua dan mendapat satu, menjadi 6. B kehilangan satu menjadi 4. C mendapat dua menjadi 5. Jumlah tetap 15.",
+      "action": "revise",
+      "bounded_model": "(6, 4, 5)"
+    },
+    {
+      "number": 82,
+      "id": 74022,
+      "answer": "pasangan data pada anak sama; waktu dan kelompok berubah bersama",
+      "key": "D",
+      "reason": "Kelompok yang berbeda pada pagi dan siang tidak memenuhi tujuan membandingkan orang yang sama.",
+      "action": "retain"
+    },
+    {
+      "number": 83,
+      "id": 74024,
+      "answer": "3",
+      "key": "C",
+      "reason": "A akhir tepat 10 dari 20, sudah tujuh, perlu tiga A tambahan.",
+      "action": "retain",
+      "bounded_model": "3"
+    },
+    {
+      "number": 84,
+      "id": 74026,
+      "answer": "A saja",
+      "key": "A",
+      "reason": "Mayoritas membutuhkan 13. A dapat mencapai 14, B paling banyak 12, C paling banyak 9. Hanya A masih mungkin mendapatkan mayoritas.",
+      "action": "revise",
+      "bounded_model": "['A']"
+    },
+    {
+      "number": 85,
+      "id": 74028,
+      "answer": "1",
+      "key": "A",
+      "reason": "Total tanda 24 sesuai aturan. Sebelas peserta memilih A, jadi satu peserta tidak memilih A. Peserta itu pasti memilih B-C. Pasangan lain dapat dihitung AB=7, AC=4.",
+      "action": "revise",
+      "bounded_model": "[(7, 4, 1)]"
+    },
+    {
+      "number": 86,
+      "id": 74030,
+      "answer": "Hadiah mungkin berkaitan dengan perbedaan hasil; data belum memisahkan pengaruh hadiah dan perbedaan antarresponden.",
+      "key": "C",
+      "reason": "Kondisi insentif berbeda, dan kelompok responden juga berbeda. Perbedaan hasil tidak membuktikan satu penyebab atau selera asli tanpa pengaruh.",
+      "action": "revise"
+    },
+    {
+      "number": 87,
+      "id": 74032,
+      "answer": "A 9, B 7; 16 responden",
+      "key": "B",
+      "reason": "Duplikat mengurangi B dari 8 ke 6 dan total ke 16. Koreksi salah salin memindahkan satu dari A ke B, sehingga A 9 dan B 7.",
+      "action": "revise",
+      "bounded_model": "(9, 7, 16)"
+    },
+    {
+      "number": 88,
+      "id": 74034,
+      "answer": "ya, A minimum 16 sudah lebih dari setengah 30",
+      "key": "C",
+      "reason": "A minimal 16 dari 30 sudah melewati separuh, mayoritas pasti meski angka akhir belum.",
+      "action": "retain",
+      "bounded_model": "True"
+    },
+    {
+      "number": 89,
+      "id": 74036,
+      "answer": "2,4 dan 4 buku",
+      "key": "B",
+      "reason": "Total minimum 24+0+0=24, maksimum 24+8+8=40. Dibagi sepuluh, batas rata-rata adalah 2,4 dan 4.",
+      "action": "revise",
+      "bounded_model": "(Fraction(12, 5), Fraction(4, 1))"
+    },
+    {
+      "number": 90,
+      "id": 74038,
+      "answer": "4",
+      "key": "D",
+      "reason": "Kehilangan satu atau kedua catatan terjadi pada A, B, C, D. Empat murid lain memiliki kedua catatan, sehingga dapat dibandingkan langsung.",
+      "action": "revise",
+      "bounded_model": "4"
+    },
+    {
+      "number": 91,
+      "id": 74040,
+      "answer": "samakan definisi orang berbeda dan waktunya; jangan langsung mengurutkan 12,9,15 sebagai hitungan sejenis",
+      "key": "C",
+      "reason": "Orang berbeda, peminjam, dan kejadian kunjungan berbeda satuan; perlu definisi dan waktu sebanding.",
+      "action": "retain"
+    },
+    {
+      "number": 92,
+      "id": 74042,
+      "answer": "cara penggantian mengubah pemilihan sampel, meski undian awal memberi kesempatan yang adil",
+      "key": "B",
+      "reason": "Penggantian nonresponden dengan teman dekat mengubah proses sampling; tidak menilai kejujuran mereka.",
+      "action": "retain"
+    },
+    {
+      "number": 93,
+      "id": 74044,
+      "answer": "2",
+      "key": "C",
+      "reason": "A=9+x, B=11−x; A unggul ketika x≥2, satu baru menghasilkan seri.",
+      "action": "retain",
+      "bounded_model": "2"
+    },
+    {
+      "number": 94,
+      "id": 74046,
+      "answer": "total tanda 26 tidak cocok dengan 24 yang diwajibkan",
+      "key": "D",
+      "reason": "Wajib 24 tanda tetapi tercatat 26, aturan atau pencatatan harus ditinjau sebelum menghitung pasangan.",
+      "action": "retain",
+      "bounded_model": "(26, 24)"
+    },
+    {
+      "number": 95,
+      "id": 74048,
+      "answer": "minimal 2 dan maksimal 12",
+      "key": "C",
+      "reason": "Selisih perubahan dua, minimal dua dapat berpindah, maksimal semua12 dapat bertukar pilihan.",
+      "action": "retain",
+      "bounded_model": "(2, 12)"
+    },
+    {
+      "number": 96,
+      "id": 74050,
+      "answer": "perjelas kriteria atau pisahkan aspek agar jawaban dapat ditafsir pada dasar sama",
+      "key": "C",
+      "reason": "Kata adil memiliki dua tafsir; klarifikasi kriteria atau tanyakan aspek terpisah.",
+      "action": "retain"
+    },
+    {
+      "number": 97,
+      "id": 74052,
+      "answer": "3 dari A dan 6 dari B",
+      "key": "C",
+      "reason": "A masih kurang 15−12=3, B kurang 15−9=6. Jumlah kurang sembilan saja belum cukup jika komposisi kelas tidak sesuai.",
+      "action": "revise",
+      "bounded_model": "(3, 6)"
+    },
+    {
+      "number": 98,
+      "id": 74054,
+      "answer": "12 anggota klub memilih A; pilihan 18 nonanggota belum diketahui.",
+      "key": "C",
+      "reason": "Data hanya mencakup anggota klub. Karena 12 kurang dari mayoritas 30, pilihan nonanggota dapat menentukan hasil keseluruhan.",
+      "action": "revise",
+      "bounded_model": "False"
+    },
+    {
+      "number": 99,
+      "id": 74056,
+      "answer": "3",
+      "key": "A",
+      "reason": "Gabungan 14, irisan 11+10−14=7, hanya Q ialah 10−7=3.",
+      "action": "retain",
+      "bounded_model": "3"
+    },
+    {
+      "number": 100,
+      "id": 74058,
+      "answer": "5",
+      "key": "D",
+      "reason": "Dua orang dari masing-masing kelompok dapat dipilih tiga cara, sehingga ada sembilan kombinasi. Empat memuat A dan D bersama: A dengan B/C dan D dengan E/F. Sembilan dikurangi empat menghasilkan lima.",
+      "action": "revise",
+      "bounded_model": "5"
+    }
+  ]
+}

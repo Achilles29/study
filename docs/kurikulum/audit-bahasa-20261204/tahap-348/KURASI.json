@@ -1,0 +1,43 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "5b08d9eba10305082221bb07ed76a6824a7783516d44c939bfedc26f423a2cd4",
+  "questions_read": 100,
+  "questions_reauthored": 25,
+  "questions_retained": 75,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "673c3fa345665cd5e8468a6be36485907085a4789269f7cef7862e5de1703619",
+  "findings": "Read all100 original prompts, choices, keys and explanations. 75 individually confirmed and retained, 25 revised. Fixed #61 wrong option reference, #65 incorrect distractor descriptions, #84 only middle transition differs, #89 omitted possible pair sum through redesigned task. Original #31 contour retained and question requires transformation. Revised motif vocabulary, natural contexts, separate attack vs held note, changes preserving melody, bounded symmetry and selection. 60 introductory IDs also scoped SD5/6 and SMP7/8 composition/arrangement/notation; synchronized 240 aliases without extra unique count.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      31
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "5a42ea0a529c90705652cdddf8a011cc3c3af89f79fc8a3a697739249ed9cf7e",
+    "visual_review": "Motif plot do-mi-mi-re visually read; native/source pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/seni-musik.md",
+    "source": "Local Fase B semester2 topic1, RESEARCH, Kemendikdasmen Fase B guide and earlier OpenLearn music theory source. Solfege and scale positions explicitly modeled, no unprovided interval or chromatic claims. Original motif examples only, no copied melody or lyrics.",
+    "support_sources": [
+      "https://repositori.kemendikdasmen.go.id/35944/1/Seni_Musik_BG_KLS_IV_Rev.pdf#page=27",
+      "https://www.open.edu/openlearn/history-the-arts/music/an-introduction-music-theory/content-section-7/?printable=1",
+      "https://www.nzmeb.org/syllabuses/theory/term1",
+      "https://www.abrsm.org/sites/default/files/2023-09/Music%20Theory%20Qual%20Spec%20April%202023%20%5B2023%20rebrand%5D.pdf#page=18"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 motif terms and relations,30 applied transformations and timing,40 constrained sequences, counts and duration",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs with 240 aliases across four packets.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

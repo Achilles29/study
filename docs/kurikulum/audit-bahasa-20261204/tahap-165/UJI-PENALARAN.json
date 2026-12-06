@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "All 40 difficult items checked separately using finite temporal models, symbolic role and arrow transformations, evidence and inclusive participation; not empirical difficulty",
+  "plan_sha256": "d1edf22cec87406258be6ee596a41f7307b4c3ff7297bb26e962619697a826e9",
+  "checks": [
+    {
+      "number": 61,
+      "id": 64162,
+      "key": "D",
+      "answer": "hitungan 5",
+      "reason": "A uses1–4, B length4 after A within8."
+    },
+    {
+      "number": 62,
+      "id": 64164,
+      "key": "D",
+      "answer": "Tiga susunan",
+      "reason": "[('P', 'Q', 'R', 'S'), ('P', 'S', 'Q', 'R'), ('P', 'S', 'R', 'Q')]"
+    },
+    {
+      "number": 63,
+      "id": 64166,
+      "key": "D",
+      "answer": "Bela sebagai pemberi contoh",
+      "reason": "First turn4 slots, next leader Bela."
+    },
+    {
+      "number": 64,
+      "id": 64168,
+      "key": "D",
+      "answer": "Tidak; keduanya menghasilkan pasangan arah seperti Q.",
+      "reason": "Static arrows P RL, both invert or exchange gives LR."
+    },
+    {
+      "number": 65,
+      "id": 64170,
+      "key": "C",
+      "answer": "Ari mulai mengalir, Bela membalas setelah tanda yang disepakati dengan gerak daun",
+      "reason": "Two story roles differ but response follows agreed cue."
+    },
+    {
+      "number": 66,
+      "id": 64172,
+      "key": "B",
+      "answer": "Ari 3, Bela 5",
+      "reason": "Inclusive durations for common final slot8."
+    },
+    {
+      "number": 67,
+      "id": 64174,
+      "key": "A",
+      "answer": "Dinda dan Ratna sama-sama membuka lalu menutup tangan, tetapi Dinda mulai 1 dan Ratna 3",
+      "reason": "Counterexample same motif, different start."
+    },
+    {
+      "number": 68,
+      "id": 64176,
+      "key": "B",
+      "answer": "belum ada satu dari dua tanda itu yang memenuhi kebutuhan keduanya",
+      "reason": "Each reaches only one; other options not ruled out."
+    },
+    {
+      "number": 69,
+      "id": 64178,
+      "key": "B",
+      "answer": "Hitungan 3 dan 4.",
+      "reason": "Shift B from5–8 to3–6, A1–4."
+    },
+    {
+      "number": 70,
+      "id": 64180,
+      "key": "C",
+      "answer": "Q",
+      "reason": "Visual Q only: simultaneous opening and ending, separate middle."
+    },
+    {
+      "number": 71,
+      "id": 64182,
+      "key": "D",
+      "answer": "F lalu G: keduanya Tutup; G lalu F: keduanya Buka.",
+      "reason": "Noncommuting symbolic operations."
+    },
+    {
+      "number": 72,
+      "id": 64184,
+      "key": "D",
+      "answer": "Ari P, Ari Q, Bela P, Bela Q",
+      "reason": "Both example symbols before both response symbols."
+    },
+    {
+      "number": 73,
+      "id": 64186,
+      "key": "C",
+      "answer": "2",
+      "reason": "First and delayed row overlap at3/4."
+    },
+    {
+      "number": 74,
+      "id": 64188,
+      "key": "B",
+      "answer": "waktu mulai Bela dengan acuan hitungan yang sama",
+      "reason": "Observe comparable start times, not static hand pose."
+    },
+    {
+      "number": 75,
+      "id": 64190,
+      "key": "A",
+      "answer": "Dua urutan; Ari pasti terakhir.",
+      "reason": "[('B', 'B', 'A', 'B', 'A'), ('B', 'A', 'B', 'B', 'A')]"
+    },
+    {
+      "number": 76,
+      "id": 64192,
+      "key": "B",
+      "answer": "Belum; akhir bergantung pada waktu mulai dan durasi masing-masing.",
+      "reason": "Earlier start can end before/equal/after later start depending duration."
+    },
+    {
+      "number": 77,
+      "id": 64194,
+      "key": "B",
+      "answer": "Tambahkan satu kotak jeda setelah Q, tanpa mengubah urutan P-Q.",
+      "reason": "Paper interval extension retains motif order, no added motif."
+    },
+    {
+      "number": 78,
+      "id": 64196,
+      "key": "C",
+      "answer": "ya, keduanya 6 hitungan meskipun banyak bagiannya berbeda",
+      "reason": "Equal total lengths despite different part counts."
+    },
+    {
+      "number": 79,
+      "id": 64198,
+      "key": "C",
+      "answer": "F-T: panah sisi kanan; T-F: panah sisi kiri.",
+      "reason": "Two ordered operations on static arrow symbols; indices right then swap / swap then left."
+    },
+    {
+      "number": 80,
+      "id": 64200,
+      "key": "A",
+      "answer": "uji hubungan balasan kedua usul terhadap tujuan, karena bentuk sama atau berbeda belum menentukan kecocokan",
+      "reason": "Objective is response timing, not identical movements."
+    },
+    {
+      "number": 81,
+      "id": 64202,
+      "key": "B",
+      "answer": "Q–R–P",
+      "reason": "Reversal, move last to front, reversal; intermediate operation changes result."
+    },
+    {
+      "number": 82,
+      "id": 64204,
+      "key": "B",
+      "answer": "akhir hitungan 10",
+      "reason": "Four plus two pause plus four."
+    },
+    {
+      "number": 83,
+      "id": 64206,
+      "key": "D",
+      "answer": "Ari mulai 3 sementara Bela tetap 1",
+      "reason": "Bela1–6, A3–6."
+    },
+    {
+      "number": 84,
+      "id": 64208,
+      "key": "C",
+      "answer": "percobaan kedua memenuhi syarat waktu yang disebut, meskipun geraknya berbeda",
+      "reason": "Form free, timing after example required."
+    },
+    {
+      "number": 85,
+      "id": 64210,
+      "key": "B",
+      "answer": "Contoh tetap P-Q dan balasan Q-P; pelakunya bertukar sehingga Bela memberi contoh.",
+      "reason": "Role labels exchanged, task contents unchanged."
+    },
+    {
+      "number": 86,
+      "id": 64212,
+      "key": "C",
+      "answer": "P, R, Q",
+      "reason": "Separates adjacent requirement."
+    },
+    {
+      "number": 87,
+      "id": 64214,
+      "key": "D",
+      "answer": "Bela Q-P; Ari P-R.",
+      "reason": "Reverse each independent example, roles swapped."
+    },
+    {
+      "number": 88,
+      "id": 64216,
+      "key": "C",
+      "answer": "usul layak dicoba bersama guru, tetapi keberhasilan saat bergerak masih perlu diperiksa",
+      "reason": "Both perceive visual cue in initial condition, not guaranteed during movement."
+    },
+    {
+      "number": 89,
+      "id": 64218,
+      "key": "D",
+      "answer": "Bela pada hitungan 1–4, Ari pada 5–8.",
+      "reason": "Original timeline intervals retained, performer names switched."
+    },
+    {
+      "number": 90,
+      "id": 64220,
+      "key": "D",
+      "answer": "hubungan waktu balasan masih tidak sesuai syarat",
+      "reason": "Changed form does not change earlier start that violates follow-on requirement."
+    },
+    {
+      "number": 91,
+      "id": 64222,
+      "key": "C",
+      "answer": "Geser Bela satu satuan waktu lebih akhir; dua tanda berimpit, pada 2 dan 8.",
+      "reason": "{-1: {6}, 1: {8, 2}}"
+    },
+    {
+      "number": 92,
+      "id": 64224,
+      "key": "A",
+      "answer": "satu syarat terdukung, bagian berbalasan belum diketahui",
+      "reason": "Observed simultaneous opening only."
+    },
+    {
+      "number": 93,
+      "id": 64226,
+      "key": "C",
+      "answer": "contoh yang ditiru sudah berubah urutannya, sehingga hasil belum menguji urutan awal",
+      "reason": "Two changes, successful imitation of new ordering not old."
+    },
+    {
+      "number": 94,
+      "id": 64228,
+      "key": "A",
+      "answer": "Tiga hitungan bersama; Ari melakukan Q pada hitungan 5.",
+      "reason": "Delayed one slot, three overlap, A alone final."
+    },
+    {
+      "number": 95,
+      "id": 64230,
+      "key": "B",
+      "answer": "awal dan akhir sama tidak menentukan jumlah atau susunan gerak di antaranya",
+      "reason": "Different number of middle actions with identical overall durations."
+    },
+    {
+      "number": 96,
+      "id": 64232,
+      "key": "C",
+      "answer": "nama pelaku pada contoh dan balasan beserta tanda pergantiannya",
+      "reason": "Role labels must follow new assignment."
+    },
+    {
+      "number": 97,
+      "id": 64234,
+      "key": "A",
+      "answer": "Keduanya kembali ke urutan awal masing-masing.",
+      "reason": "Swap then reverse each, initial rows mirror each other."
+    },
+    {
+      "number": 98,
+      "id": 64236,
+      "key": "A",
+      "answer": "coba ukuran gerak lebih kecil dengan acuan waktu tetap dan arahan guru",
+      "reason": "Adjust spatial span only under teacher guidance, retain timing."
+    },
+    {
+      "number": 99,
+      "id": 64238,
+      "key": "C",
+      "answer": "Dua susunan: P-Q-R-S dan P-R-Q-S.",
+      "reason": "[('P', 'Q', 'R', 'S'), ('P', 'R', 'Q', 'S')]"
+    },
+    {
+      "number": 100,
+      "id": 64240,
+      "key": "B",
+      "answer": "pertahankan acuan waktu yang berhasil, lalu bahas penyesuaian gerak dengan guru",
+      "reason": "Preserve timing success while addressing discomfort."
+    }
+  ]
+}

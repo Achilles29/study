@@ -1,1101 +1,1103 @@
-# Soal dan pembahasan — 05-aturan-dan-tanggung-jawab
+# Aturan dan Tanggung Jawab — Pendidikan Pancasila kelas 1 SD
 
-## 1. Mudah
+Revisi bahasa 5 Desember 2026. Materi memakai aturan tertulis, jadwal, tanda, pembagian peran, dan cerita sederhana untuk memahami tujuan aturan, hak serta tanggung jawab, izin, konsekuensi yang wajar, dan penyesuaian yang aman. Pemahaman pilihan ganda tetap perlu dilengkapi praktik sehari-hari.
 
-Aturan dibuat untuk membantu keluarga hidup ...
+## 1. Mudah — ID 9608
 
-A. Selalu berebut
-B. Saling mengganggu
-C. Tidak peduli satu sama lain
-D. Tertib dan aman
+Di rumah Rani ada kesepakatan, “Sepatu disimpan di rak setelah masuk rumah.” Kesepakatan itu merupakan contoh ...
 
-**Kunci: D.** Aturan membantu kegiatan bersama berjalan tertib dan aman.
+- **A.** nama salah satu anggota keluarga
+- **B.** daftar alat bermain
+- **C.** cerita pengalaman kemarin
+- **D.** aturan keluarga
 
-## 2. Mudah
+**Kunci: D.** Aturan memberi petunjuk mengenai tindakan yang perlu dilakukan. Kesepakatan ini mengatur tempat menyimpan sepatu.
 
-Jika keluarga menyepakati sepatu disimpan di rak, setelah pulang anak sebaiknya ...
+## 2. Mudah — ID 9610
 
-A. Meletakkan sepatu di rak
-B. Meninggalkannya di tengah jalan
-C. Menyembunyikan sepatu saudara
-D. Melempar sepatu ke dapur
+Tas tidak boleh diletakkan di depan pintu rumah. Mengapa keluarga membuat aturan itu?
 
-**Kunci: A.** Mengikuti kesepakatan menjaga rumah tetap rapi.
+- **A.** agar pintu dan jalan tetap dapat dilalui
+- **B.** agar semua tas harus berwarna sama
+- **C.** agar anak tidak pernah membawa tas
+- **D.** agar pintu digunakan sebagai tempat menyimpan tas
 
-## 3. Mudah
+**Kunci: A.** Jalan yang lapang membantu anggota keluarga masuk dan keluar dengan aman.
 
-Sebelum menyeberang jalan bersama keluarga, anak sebaiknya ...
+## 3. Mudah — ID 9612
 
-A. Menyeberang sambil bermain bola
-B. Berpegangan pada orang dewasa dan mengikuti arahannya
-C. Berlari sendiri tanpa melihat
-D. Mendorong saudara ke jalan
+Keluarga Beni sepakat merapikan mainan setelah selesai bermain. Beni telah selesai menyusun balok. Apa kegiatan berikut yang sesuai aturan?
 
-**Kunci: B.** Anak kelas 1 perlu didampingi dan mengikuti arahan orang dewasa di jalan.
+- **A.** memulai permainan lain tanpa merapikan balok
+- **B.** menyimpan balok pada tempatnya
+- **C.** memindahkan balok ke jalur masuk rumah
+- **D.** menunggu sampai besok meskipun waktunya sudah tiba
 
-## 4. Mudah
+**Kunci: B.** Aturan menyebut waktu setelah bermain. Saat permainan selesai, balok perlu dikembalikan ke tempat penyimpanan.
 
-Di kelas, aturan mendengarkan saat teman berbicara membantu kita ...
+## 4. Mudah — ID 9614
 
-A. Memotong semua cerita
-B. Membuat teman takut bertanya
-C. Memahami dan menghargai teman
-D. Membuat semua suara lebih gaduh
+Pada pintu kelas tertulis “Masuk setelah guru mempersilakan”. Riko baru tiba sebelum pelajaran dimulai. Apa yang dilakukan?
 
-**Kunci: C.** Mendengarkan membantu percakapan berlangsung baik.
+- **A.** masuk karena sebelumnya pernah belajar di ruangan itu
+- **B.** mengubah tulisan agar semua boleh masuk
+- **C.** menunggu petunjuk guru di tempat yang aman
+- **D.** membuka pintu dan mengajak teman masuk sendiri
 
-## 5. Mudah
+**Kunci: C.** Tulisan tersebut menjelaskan syarat sebelum murid masuk kelas. Riko menunggu guru mempersilakan, bukan menentukan sendiri.
 
-Setelah selesai membaca buku pinjaman kelas, tindakan yang tepat ialah ...
+## 5. Mudah — ID 9616
 
-A. Menyelipkannya di bawah meja
-B. Membawanya pulang tanpa izin
-C. Mencoret halamannya
-D. Mengembalikannya ke tempat yang disepakati
+Buku milik pojok baca boleh dipinjam dan harus kembali pada hari yang ditentukan. Hari pengembalian buku Dira adalah hari ini. Apa tugas Dira?
 
-**Kunci: D.** Barang bersama perlu dijaga dan dikembalikan.
+- **A.** memindahkan buku ke rak rumah tanpa memberi tahu
+- **B.** mengubah tanggal kembali pada kartu sendiri
+- **C.** menyerahkan buku kepada murid lain tanpa izin pemilik
+- **D.** mengembalikan buku sesuai aturan
 
-## 6. Mudah
+**Kunci: D.** Peminjam bertanggung jawab mengembalikan buku sesuai tanggal atau membicarakan perubahan dengan petugas jika perlu.
 
-Ketika bermain permainan yang memiliki aturan giliran, anak sebaiknya ...
+## 6. Mudah — ID 9618
 
-A. Menunggu giliran
-B. Merebut semua alat
-C. Mengubah aturan saat kalah
-D. Melarang teman ikut bermain
+Aturan permainan menyebut urutan Ani, Riko, lalu Tia. Ani baru selesai bermain. Siapa yang mendapat giliran berikutnya?
 
-**Kunci: A.** Menunggu giliran membuat permainan berlangsung adil.
+- **A.** Riko
+- **B.** Tia
+- **C.** Ani lagi
+- **D.** semua sekaligus
 
-## 7. Mudah
+**Kunci: A.** Urutan yang disepakati menempatkan Riko setelah Ani. Tia mendapat giliran setelah Riko.
 
-Jika belum memahami aturan rumah, anak dapat ...
+## 7. Mudah — ID 9620
 
-A. Mengabaikan semua aturan
-B. Bertanya kepada orang tua atau pengasuh
-C. Menebak lalu marah-marah
-D. Menyuruh adik menentukan sendiri
+Dani baru pindah rumah dan tidak tahu tempat menyimpan alat makan bersih. Apa yang tepat ia lakukan?
 
-**Kunci: B.** Bertanya membantu anak mengetahui aturan dengan jelas.
+- **A.** menyimpan semua alat di tempat yang dipilihnya sendiri
+- **B.** bertanya kepada orang dewasa di rumah
+- **C.** menganggap tidak ada aturan penyimpanan
+- **D.** meminta tamu menebak tempatnya
 
-## 8. Mudah
+**Kunci: B.** Pertanyaan membantu Dani mengenal aturan rumah baru, sehingga ia dapat menyimpan barang pada tempat yang benar.
 
-Sebelum makan, keluarga meminta anak mencuci tangan. Tujuannya antara lain menjaga ...
+## 8. Mudah — ID 9622
 
-A. Lampu tetap menyala
-B. Sepatu tidak basah
-C. Kebersihan diri
-D. Mainan tetap baru
+Keluarga meminta setiap orang mencuci tangan sebelum makan sesuai kebiasaan bersih. Apa tujuan aturan itu?
 
-**Kunci: C.** Mencuci tangan merupakan kebiasaan bersih sebelum makan.
+- **A.** membuat semua orang memakai gelas yang sama
+- **B.** menentukan warna makanan yang boleh dipilih
+- **C.** menjaga kebersihan tangan sebelum menyentuh makanan
+- **D.** membatasi siapa yang boleh duduk bersama
 
-## 9. Mudah
+**Kunci: C.** Mencuci tangan merupakan cara menjaga kebersihan saat menyiapkan diri untuk makan.
 
-Di kelas ada kesepakatan merapikan alat mewarnai setelah dipakai. Siapa yang ikut bertanggung jawab?
+## 9. Mudah — ID 9624
 
-A. Hanya petugas sekolah
-B. Hanya teman yang tidak memakainya
-C. Tidak ada yang bertanggung jawab
-D. Anak yang memakai alat mewarnai
+Setelah pelajaran seni, kuas bersama harus dikembalikan ke tempat yang ditentukan. Siapa yang bertanggung jawab memastikan kuas yang dipakai Rani kembali?
 
-**Kunci: D.** Pengguna alat ikut mengembalikan dan merapikannya.
+- **A.** murid yang tidak memakai kuas saja
+- **B.** petugas sekolah saja meskipun Rani masih di kelas
+- **C.** teman yang memakai pensil
+- **D.** Rani sebagai pengguna, sesuai arahan guru
 
-## 10. Mudah
+**Kunci: D.** Pengguna ikut menjaga dan mengembalikan alat bersama. Tugas Rani tidak hilang hanya karena barang itu milik kelas.
 
-Aturan tidur yang berlaku di satu keluarga sebaiknya ...
+## 10. Mudah — ID 9626
 
-A. Diketahui dan diikuti anggota keluarga itu
-B. Dipaksakan sama persis ke semua keluarga
-C. Diubah diam-diam setiap malam
-D. Dilanggar agar cepat pagi
+Di rumah Dita waktu tidur disepakati setelah pukul delapan malam, sedangkan rumah Bimo memiliki jadwal berbeda. Apa kesimpulan yang tepat?
 
-**Kunci: A.** Setiap keluarga dapat memiliki kesepakatan yang berbeda; anggota keluarga mengikuti kesepakatannya.
+- **A.** keluarga dapat memiliki jadwal yang berbeda sesuai kebutuhan dan kesepakatannya
+- **B.** hanya satu jadwal keluarga yang boleh digunakan semua orang
+- **C.** rumah dengan jadwal berbeda pasti tidak memiliki aturan
+- **D.** anak boleh mengubah jadwalnya tanpa memberi tahu
 
-## 11. Mudah
+**Kunci: A.** Aturan rumah dapat disesuaikan dengan keadaan masing-masing keluarga. Perbedaan jadwal tidak berarti salah satu keluarga tidak mempunyai aturan.
 
-Sesudah bermain, balok dikembalikan ke ...
+## 11. Mudah — ID 67122
 
-A. tempat penyimpanannya
-B. jalan masuk rumah
-C. atas kompor
-D. tangga
+Terdapat dua kotak bertuliskan “Balok” dan “Krayon”. Setelah mewarnai, Rina memegang tiga krayon. Di kotak mana ia harus menyimpannya?
 
-**Kunci: A.** Penyimpanan yang sesuai membuat balok mudah dicari dan tidak menghalangi jalan.
+- **A.** kotak Krayon
+- **B.** kotak Balok
+- **C.** kedua kotak sekaligus
+- **D.** di antara kedua kotak
 
-## 12. Mudah
+**Kunci: A.** Label menunjukkan tempat yang diperuntukkan bagi setiap benda. Krayon disimpan di kotak Krayon.
 
-Aturan kelas meminta berbicara bergiliran. Ketika teman bicara, kita ...
+## 12. Mudah — ID 67124
 
-A. berteriak menutup suaranya
-B. mengejek
-C. mendengarkan
-D. merebut bukunya
+Guru mengatakan bahwa murid yang ingin menjawab perlu mengangkat tangan dan menunggu dipersilakan. Lia mengetahui jawabannya. Apa yang harus dilakukan?
 
-**Kunci: C.** Mendengarkan memberi teman kesempatan berbicara.
+- **A.** menyebut jawaban sambil guru membantu murid lain
+- **B.** berpindah ke depan kelas agar lebih dekat
+- **C.** mengangkat tangan dan menunggu guru memberi kesempatan
+- **D.** meminta teman lain berhenti belajar
 
-## 13. Mudah
+**Kunci: C.** Lia tetap dapat mengemukakan jawaban dengan mengikuti cara yang memberi kesempatan kepada semua murid.
 
-Sebelum keluar kelas saat pelajaran, murid perlu ...
+## 13. Mudah — ID 67126
 
-A. mengajak semua kabur
-B. pergi diam-diam
-C. meminta izin guru
-D. menyembunyikan tas teman
+Raka hendak ke luar ruang kelas selama pelajaran untuk mengambil buku yang tertinggal. Tidak ada keadaan darurat. Apa yang perlu dilakukan?
 
-**Kunci: C.** Izin membantu guru mengetahui keberadaan murid.
+- **A.** pergi tanpa memberi tahu karena akan kembali
+- **B.** meminta temannya meninggalkan kelas terlebih dahulu
+- **C.** meminta izin guru sebelum keluar
+- **D.** meninggalkan tas sebagai pengganti izin
 
-## 14. Mudah
+**Kunci: C.** Izin membantu guru mengetahui keberadaan murid selama pelajaran. Karena tidak mendesak, Raka dapat melapor dahulu.
 
-Buku perpustakaan dipinjam sampai waktu yang disepakati. Tanggung jawab peminjam ialah ...
+## 14. Mudah — ID 67128
 
-A. menjualnya
-B. mengembalikan tepat waktu
-C. menyimpannya selamanya
-D. mencoretnya
+Aturan piket meminta meja bebas dari sampah sebelum kelompok pulang. Meja Tio masih berisi potongan kertas bekas. Apa tandanya tugas belum selesai?
 
-**Kunci: B.** Barang pinjaman dikembalikan sesuai kesepakatan.
+- **A.** tas Tio sudah ada di rak
+- **B.** potongan kertas masih perlu dibuang ke tempat yang sesuai
+- **C.** bel pulang akan berbunyi
+- **D.** meja kelompok lain sudah bersih
 
-## 15. Mudah
+**Kunci: B.** Kriteria tugas adalah keadaan meja. Potongan kertas yang masih ada menunjukkan kerapian belum tercapai.
 
-Kelas melarang saling mendorong. Tujuan utamanya ialah ...
+## 15. Mudah — ID 67130
 
-A. menjaga keselamatan
-B. melarang punya teman
-C. membuat kelas kotor
-D. membuat semua takut belajar
+Di tangga tertulis “Berjalan tertib, jangan saling mendahului”. Apa tujuan aturan pada tempat itu?
 
-**Kunci: A.** Larangan mendorong membantu mencegah cedera.
+- **A.** mengurangi risiko bertabrakan atau terjatuh
+- **B.** melarang murid naik ke lantai lain selamanya
+- **C.** membuat semua murid selalu berjalan paling cepat
+- **D.** menentukan siapa yang memiliki tangga
 
-## 16. Mudah
+**Kunci: A.** Aturan berjalan tertib membantu orang menggunakan tangga bersama tanpa saling menghalangi.
 
-Nina selesai menggunakan krayon bersama. Ia sebaiknya ...
+## 16. Mudah — ID 67132
 
-A. membawanya pulang diam-diam
-B. mematahkannya
-C. mengembalikan ke kotak
-D. melemparkannya
+Pensil biru bertuliskan nama Deni terletak di meja bersama. Aturan keluarga mengatakan barang pribadi perlu izin pemilik. Apa arti aturan itu bagi Rani yang ingin memakai pensil?
 
-**Kunci: C.** Mengembalikan alat menjaga ketersediaannya bagi pemakai berikut.
+- **A.** pensil menjadi milik Rani karena berada di meja bersama
+- **B.** Rani hanya perlu meminta izin jika pensilnya mahal
+- **C.** Rani perlu meminta izin Deni
+- **D.** nama pemilik boleh dihapus agar semua bebas memakai
 
-## 17. Mudah
+**Kunci: C.** Letak barang tidak mengubah kepemilikan. Aturan izin tetap berlaku pada barang pribadi.
 
-Saat antre mencuci tangan, Riko perlu ...
+## 17. Mudah — ID 67134
 
-A. mendorong antrean
-B. menunggu giliran
-C. mematikan keran teman
-D. menyerobot
+Di tempat cuci tangan, Sari berada tepat di belakang Riko. Saat Riko selesai, orang yang berada setelah Sari ingin maju dahulu. Siapa sesuai urutan mendapat kesempatan berikutnya?
 
-**Kunci: B.** Giliran membantu semua mendapat kesempatan dengan tertib.
+- **A.** Riko lagi
+- **B.** Sari
+- **C.** orang setelah Sari
+- **D.** orang yang paling cepat berjalan
 
-## 18. Mudah
+**Kunci: B.** Posisi antre menentukan giliran. Sari berada tepat setelah Riko dan memperoleh kesempatan berikut.
 
-Pintu keluar harus tetap lapang. Tas sebaiknya diletakkan ...
+## 18. Mudah — ID 67136
 
-A. di tengah jalan
-B. di tempat penyimpanan yang ditentukan
-C. melintang di pintu
-D. di anak tangga
+Riko membawa bungkus makanan kosong ketika berjalan ke kelas. Tempat sampah tersedia dekat pintu. Apa tindakan sesuai aturan menjaga kelas bersih?
 
-**Kunci: B.** Tas disimpan agar tidak menghalangi orang lewat.
+- **A.** menyimpan bungkus di rak buku kelas
+- **B.** membuang bungkus di tempat sampah yang disediakan
+- **C.** menitipkan bungkus di meja teman tanpa izin
+- **D.** membiarkan bungkus karena sudah tidak berisi makanan
 
-## 19. Mudah
+**Kunci: B.** Mengelola sampah pada tempatnya membantu menjaga ruang belajar tetap bersih.
 
-Setelah meminjam penghapus, Beni perlu ...
+## 19. Mudah — ID 67138
 
-A. menghapus nama pemilik
-B. mengembalikannya kepada pemilik
-C. mengaku membelinya
-D. menyembunyikannya
+Salah satu aturan rumah berbunyi “Tutup keran setelah selesai digunakan.” Apa manfaat aturan itu?
 
-**Kunci: B.** Mengembalikan barang merupakan tanggung jawab peminjam.
+- **A.** membuat setiap orang tidak boleh memakai air
+- **B.** menghindari air terbuang ketika tidak diperlukan
+- **C.** mengatur jadwal bermain di luar rumah
+- **D.** menentukan siapa yang boleh makan dahulu
 
-## 20. Mudah
+**Kunci: B.** Keran yang tidak lagi diperlukan ditutup agar air tidak mengalir sia-sia.
 
-Guru memberi petunjuk permainan baru. Sebelum bermain, murid ...
+## 20. Mudah — ID 67140
 
-A. mendorong petugas
-B. mengubah semua aturan sendiri
-C. menyimak petunjuk
-D. menyembunyikan alat
+Guru mengumumkan bahwa setelah bel akhir istirahat, murid kembali ke kelas dengan tertib. Bel akhir istirahat sudah berbunyi. Apa informasi yang diberikan bel itu dalam aturan tersebut?
 
-**Kunci: C.** Petunjuk membantu murid mengetahui cara dan batas permainan.
+- **A.** waktu untuk pulang ke rumah
+- **B.** waktu memulai istirahat baru
+- **C.** waktu istirahat telah selesai
+- **D.** semua murid harus pindah sekolah
 
-## 21. Mudah
+**Kunci: C.** Dalam kesepakatan ini, bel menjadi tanda berakhirnya istirahat dan dimulainya kegiatan kelas berikutnya.
 
-Aturan mencuci tangan sebelum makan mendukung ...
+## 21. Mudah — ID 67142
 
-A. penumpukan sampah
-B. kebersihan
-C. perebutan giliran
-D. kerusakan alat
+Di rumah, Rio bebas memilih buku cerita sebelum tidur. Ia juga harus menyimpan buku sesudah membaca. Manakah yang merupakan tanggung jawab yang telah ditetapkan?
 
-**Kunci: B.** Mencuci tangan merupakan kebiasaan menjaga kebersihan.
+- **A.** memilih buku yang sama setiap malam
+- **B.** menyimpan buku setelah dibaca
+- **C.** membaca buku yang disukai saudaranya
+- **D.** mengubah judul buku sebelum menyimpan
 
-## 22. Mudah
+**Kunci: B.** Rio mempunyai pilihan mengenai buku yang ingin dibaca. Mengembalikannya merupakan tanggung jawab sesuai aturan rumah.
 
-Lala mendapat tugas merapikan buku ringan. Ia menunjukkan tanggung jawab dengan ...
+## 22. Mudah — ID 67144
 
-A. menuduh teman tanpa sebab
-B. menjalankan tugas sesuai arahan
-C. meninggalkan buku di lantai
-D. menyembunyikan semua buku
+Pagi ini tugas Lala adalah menata buku di rak rendah, sementara Dimas menyusun kartu. Apa yang menunjukkan Lala menjalankan tugasnya?
 
-**Kunci: B.** Tanggung jawab tampak saat tugas dilaksanakan dengan baik.
+- **A.** hanya menghitung kartu milik Dimas
+- **B.** menata buku pada rak yang ditentukan
+- **C.** memindahkan seluruh tugas kepada Dimas tanpa kesepakatan
+- **D.** meminta guru menghapus jadwal karena ia punya tugas
 
-## 23. Mudah
+**Kunci: B.** Lala menjalankan tanggung jawab dengan menyelesaikan peran yang diberikan, bukan mengganti tugas orang lain tanpa pembicaraan.
 
-Teman tidak sengaja melanggar aturan dan belum memahaminya. Kita dapat ...
+## 23. Mudah — ID 67146
 
-A. merusak barangnya
-B. langsung memukul
-C. mengejek terus-menerus
-D. mengingatkan dengan sopan
+Mira lupa aturan menyimpan topi di gantungan. Ia masih mempelajari kebiasaan kelas. Apa kalimat pengingat yang membantu?
 
-**Kunci: D.** Penjelasan sopan membantu teman memahami aturan.
+- **A.** “Kamu seharusnya sudah tahu semuanya.”
+- **B.** “Semua topi yang dibawa menjadi milikku.”
+- **C.** “Karena lupa, kamu tidak boleh menggunakan gantungan lagi.”
+- **D.** “Topinya disimpan di gantungan ini, ya.”
 
-## 24. Mudah
+**Kunci: D.** Pengingat yang jelas menunjukkan tempat penyimpanan dan membantu Mira menerapkan aturan tanpa direndahkan.
 
-Sebelum memakai alat bersama, kita perlu memeriksa ...
+## 24. Mudah — ID 67148
 
-A. siapa yang paling tinggi
-B. siapa yang berteriak paling keras
-C. warna sepatu teman
-D. izin dan aturan pemakaiannya
+Di kelas, kotak alat seni hanya boleh dibuka setelah guru memberi izin. Beni hendak mengambil pensil warna. Apa yang perlu dilakukan sebelum mengambil pensil warna?
 
-**Kunci: D.** Izin dan aturan menentukan penggunaan yang sesuai.
+- **A.** mengetahui warna kotak terlebih dahulu
+- **B.** memilih pensil yang paling mahal
+- **C.** memastikan semua murid membawa tas
+- **D.** menunggu izin guru untuk membuka kotak
 
-## 25. Mudah
+**Kunci: D.** Aturan berkaitan dengan izin membuka alat seni. Keinginan memakai alat tidak menghapus syarat tersebut.
 
-Laci diberi label pensil. Benda yang sesuai dimasukkan ialah ...
+## 25. Mudah — ID 67150
 
-A. gelas berisi air
-B. sepatu basah
-C. sampah makanan
-D. pensil
+Saat permainan selesai, dua balok tertinggal di dekat pintu. Jika tidak disimpan, masalah apa dapat terjadi?
 
-**Kunci: D.** Label membantu menyimpan benda pada tempatnya.
+- **A.** balok otomatis berubah menjadi buku
+- **B.** waktu tidur semua orang pasti berubah
+- **C.** semua mainan lain kehilangan warna
+- **D.** jalan menjadi terhalang oleh balok
 
-## 26. Mudah
+**Kunci: D.** Mainan di jalur berjalan dapat menjadi penghalang. Aturan merapikan membantu mencegah masalah itu.
 
-Aturan mematikan keran setelah dipakai bertujuan ...
+## 26. Mudah — ID 67152
 
-A. menghalangi semua anak
-B. menghemat air
-C. merusak wastafel
-D. membuat lantai banjir
+Di rumah sepupu terdapat aturan melepas alas kaki di pintu sebelum masuk ruang tertentu. Sepupu memberi tahu Rino sebagai tamu. Apa yang sebaiknya dilakukan Rino?
 
-**Kunci: B.** Keran yang dimatikan mencegah air mengalir sia-sia.
+- **A.** memaksa sepupu mengikuti aturan rumah Rino
+- **B.** mengikuti aturan yang aman dan jelas di rumah sepupu
+- **C.** mengabaikan karena ia bukan orang yang tinggal di sana
+- **D.** mengubah aturan bagi seluruh tamu tanpa bertanya
 
-## 27. Mudah
+**Kunci: B.** Tamu menghargai aturan tempat yang dikunjungi selama aman dan wajar. Jika belum paham, ia dapat meminta penjelasan.
 
-Dua anak ingin memakai satu gunting. Mereka sebaiknya ...
+## 27. Mudah — ID 67154
 
-A. menarik gunting bersama
-B. bergiliran dengan arahan guru
-C. saling mendorong
-D. menyembunyikannya
+Papan tugas menuliskan “Ambil buku, baca, lalu kembalikan ke rak.” Rani sudah mengambil dan membaca buku. Langkah mana yang masih perlu dilakukan?
 
-**Kunci: B.** Giliran memungkinkan alat digunakan lebih aman.
+- **A.** ambil lagi buku yang sudah dibaca
+- **B.** kembalikan buku ke rak
+- **C.** ubah nama rak
+- **D.** menunggu orang lain membaca untuknya
 
-## 28. Mudah
+**Kunci: B.** Dua tahap pertama telah selesai. Tanggung jawab yang tersisa ialah mengembalikan buku pada tempatnya.
 
-Bel selesai istirahat berbunyi. Sesuai aturan kelas, murid ...
+## 28. Mudah — ID 67156
 
-A. berlari mendorong teman
-B. bersembunyi di luar
-C. kembali dengan tertib
-D. menarik pintu kelas
+Rudi tidak dapat menjangkau rak penyimpanan yang terlalu tinggi. Ia diminta mengembalikan alat belajar. Apa yang perlu dilakukan?
 
-**Kunci: C.** Kembali dengan tertib membantu kegiatan berikut dimulai.
+- **A.** menumpuk kursi untuk mencapai rak
+- **B.** meninggalkan alat di jalur berjalan
+- **C.** meminta bantuan orang dewasa agar alat disimpan dengan aman
+- **D.** meminta teman yang juga tidak dapat menjangkau rak mengangkatnya
 
-## 29. Mudah
+**Kunci: C.** Tugas perlu dilakukan dengan aman. Orang dewasa dapat membantu penyimpanan di tempat yang tidak terjangkau anak.
 
-Sampah bungkus makanan dimasukkan ke ...
+## 29. Mudah — ID 67158
 
-A. kotak krayon
-B. rak buku
-C. tas teman
-D. tempat sampah yang sesuai
+Sebelum permainan dimulai, guru menjelaskan bahwa setiap pemain mendapat satu percobaan. Pada giliran pertama Fani sudah mencoba. Apa arti aturan itu bagi Fani?
 
-**Kunci: D.** Sampah ditempatkan pada tempat yang disediakan.
+- **A.** langsung mencoba lagi sampai berhasil
+- **B.** menentukan bahwa temannya cukup melihat
+- **C.** mulai menghitung giliran hanya setelah dirinya menang
+- **D.** menunggu kesempatan pemain lain sebelum meminta giliran tambahan
 
-## 30. Mudah
+**Kunci: D.** Satu percobaan telah dipakai Fani. Aturan memberi kesempatan yang sama kepada pemain lain.
 
-Jika tidak memahami aturan, anak sebaiknya ...
+## 30. Mudah — ID 67160
 
-A. bertanya kepada guru
-B. menolak semua petunjuk
-C. menebak lalu menyalahkan teman
-D. berteriak mengganggu
+Keluarga menulis “Matikan lampu ruang yang kosong jika penerangan tidak diperlukan”. Pada kartu lain tertulis “Kamu boleh memilih warna hiasan kesukaanmu”. Manakah yang berisi aturan tanggung jawab bersama?
 
-**Kunci: A.** Bertanya membantu memahami aturan sebelum bertindak.
+- **A.** matikan lampu ruang yang kosong jika penerangan tidak diperlukan
+- **B.** memilih warna kesukaan
+- **C.** semua hiasan harus dipilih oleh tamu
+- **D.** tidak satu pun karena kedua kartu berisi nama warna
 
-## 31. Sedang
+**Kunci: A.** Pernyataan pertama menetapkan tindakan untuk menjaga penggunaan listrik; bila sakelar tidak terjangkau dengan aman, minta bantuan orang dewasa. Pernyataan kedua memberikan pilihan pribadi, bukan menetapkan warna wajib.
 
-Keluarga Raka sepakat mainan dibereskan sebelum tidur. Raka masih ingin bermain, tetapi sudah waktunya beristirahat. Apa yang perlu ia lakukan?
+## 31. Sedang — ID 9668
 
-A. Menyembunyikan mainan di lemari tertutup
-B. Merapikan mainan lebih dahulu lalu bersiap tidur
-C. Meninggalkan mainan di lantai
-D. Menyuruh adik merapikan semua
+Keluarga sepakat: selesai bermain, mainan disimpan; setelah itu anak boleh memilih buku sebelum tidur. Sinta telah selesai bermain tetapi baloknya masih di lantai. Kapan ia dapat memilih buku?
 
-**Kunci: B.** Raka mengikuti urutan aturan yang disepakati keluarganya.
+- **A.** ketika balok masih digunakan
+- **B.** sesudah menyimpan balok
+- **C.** sesudah buku selesai dibaca
+- **D.** pada waktu yang hanya dipilih Sinta tanpa merapikan
 
-## 32. Sedang
+**Kunci: B.** Kesepakatan menempatkan penyimpanan mainan sebelum membaca. Sinta dapat memilih buku setelah tanggung jawab pertama selesai.
 
-Kelompok kelas berbagi gunting dengan aturan satu anak memakai lalu mengembalikan. Giliran Tono selesai. Apa langkah berikutnya?
+## 32. Sedang — ID 9670
 
-A. Menyimpan gunting di tas
-B. Memotong kertas teman tanpa izin
-C. Mengembalikan gunting agar teman berikutnya dapat memakai
-D. Membawa gunting ke rumah
+Ada dua papan: “Bicara pelan agar pembaca tidak terganggu” dan “Kembalikan bola setelah bermain.” Papan pertama diperlukan di tempat ...
 
-**Kunci: C.** Mengembalikan alat membuat aturan giliran berjalan.
+- **A.** lapangan bola
+- **B.** tempat penyimpanan bola saja
+- **C.** pojok baca
+- **D.** rak sepatu
 
-## 33. Sedang
+**Kunci: C.** Aturan berbicara pelan sesuai kebutuhan orang yang sedang membaca. Aturan pengembalian bola sesuai kegiatan bermain.
 
-Di perpustakaan, ada aturan berbicara pelan. Bima ingin memanggil temannya di ujung ruangan. Apa cara yang sesuai?
+## 33. Sedang — ID 9672
 
-A. Berteriak dari tempat duduk
-B. Mengetuk rak buku keras-keras
-C. Menyuruh semua orang diam dengan teriakan
-D. Mendekat dan berbicara pelan
+Rini meminjam satu buku hingga akhir hari Selasa. Pada Selasa pagi, ia masih membaca dan akan mengembalikan sebelum batas waktu. Apakah ia sudah terlambat?
 
-**Kunci: D.** Berbicara pelan menjaga kenyamanan orang yang membaca.
+- **A.** sudah, karena ia belum mengembalikan pada Senin
+- **B.** sudah, karena buku harus selalu kembali segera setelah dipinjam
+- **C.** belum, karena buku boleh disimpan sampai hari apa pun
+- **D.** belum, batas pengembalian adalah akhir hari Selasa
 
-## 34. Sedang
+**Kunci: D.** Perjanjian masih memberikan waktu sampai akhir Selasa. Ia perlu mengembalikan sesuai batas tersebut.
 
-Sebelum bermain di halaman, guru meminta murid berbaris dan menunggu arahan. Mengapa mereka tidak langsung berlari?
+## 34. Sedang — ID 9674
 
-A. Agar kegiatan dimulai tertib dan semua tahu tempat bermain
-B. Karena murid tidak boleh bermain
-C. Agar satu anak bisa bermain sendiri
-D. Supaya barisan menghalangi pintu
+Papan piket: “Simpan alat tulis dan bersihkan remah kertas.” Kelas sudah menyimpan alat tulis, tetapi masih ada remah di meja. Apa pekerjaan yang tersisa?
 
-**Kunci: A.** Menunggu arahan membantu menjaga keamanan dan ketertiban.
+- **A.** membersihkan remah kertas
+- **B.** mengeluarkan alat tulis yang sudah disimpan
+- **C.** mengganti semua alat tulis
+- **D.** menunggu bel tanpa menyelesaikan tugas
 
-## 35. Sedang
+**Kunci: A.** Penyimpanan alat tulis sudah selesai. Tugas kebersihan masih perlu dilakukan.
 
-Keluarga Tia punya aturan menutup keran setelah mencuci tangan. Tia melihat keran masih mengalir. Apa tindakannya?
+## 35. Sedang — ID 9676
 
-A. Membuka keran lain
-B. Menutup keran dan memastikan tidak ada yang kesulitan memakainya
-C. Membiarkan air terus mengalir
-D. Mendorong adik mendekati keran
+Raka melihat keran terbuka ketika Lala masih mencuci tangan. Aturan rumah menyebut keran ditutup setelah dipakai. Apa yang sebaiknya Raka lakukan?
 
-**Kunci: B.** Menutup keran mengikuti aturan dan menghemat air.
+- **A.** tutup keran saat Lala masih mencuci tangan
+- **B.** biarkan Lala menyelesaikan cuci tangan, lalu ingatkan untuk menutup keran
+- **C.** anggap aturan tidak berlaku untuk Lala
+- **D.** laporkan bahwa Lala telah melanggar meski belum selesai
 
-## 36. Sedang
+**Kunci: B.** Syarat aturan adalah setelah penggunaan. Lala masih menggunakan air; kewajiban menutup keran berlaku ketika ia selesai.
 
-Aturan kelas meminta murid mengangkat tangan jika ingin berbicara. Hana punya jawaban, sedangkan temannya sedang berbicara. Apa yang tepat?
+## 36. Sedang — ID 9678
 
-A. Berteriak lebih keras
-B. Mengambil buku teman agar diperhatikan
-C. Menunggu lalu mengangkat tangan
-D. Memotong pembicaraan teman
+Di kelas, tempat tas diberi tanda khusus dan murid diminta meletakkan tas di sana. Pernyataan mana menjelaskan tujuan, bukan bunyi aturan itu sendiri?
 
-**Kunci: C.** Mengangkat tangan dan menunggu memberi giliran kepada teman.
+- **A.** tas diletakkan di tempat bertanda khusus
+- **B.** murid menyimpan tas sebelum duduk
+- **C.** jalan di antara meja tetap mudah dilalui
+- **D.** tempat tas diberi tanda
 
-## 37. Sedang
+**Kunci: C.** Tujuannya ialah menjaga jalur berjalan. Menempatkan tas di lokasi tertentu merupakan cara menjalankan aturan.
 
-Anak melihat aturan di rumahnya berbeda dari aturan rumah temannya. Apa sikap yang baik?
+## 37. Sedang — ID 9680
 
-A. Menyebut keluarga teman aneh
-B. Meminta teman melanggar aturannya
-C. Memaksa semua keluarga memiliki aturan yang sama
-D. Mengikuti aturan keluarganya dan tidak mengejek aturan teman
+Di rumah Dodi, buku disimpan di rak biru. Di rumah nenek, rak buku berwarna cokelat. Nenek menjelaskan letak penyimpanan buku miliknya. Apa tindakan Dodi saat berkunjung?
 
-**Kunci: D.** Kesepakatan keluarga bisa berbeda dan patut dihormati selama aman.
+- **A.** hanya mencari rak biru karena itu aturan di rumahnya
+- **B.** ganti label rumah nenek sesuai kebiasaan sendiri
+- **C.** letakkan buku di sembarang tempat karena rak berbeda
+- **D.** ikuti tempat penyimpanan yang ditentukan nenek
 
-## 38. Sedang
+**Kunci: D.** Aturan penyimpanan bergantung pada tempat. Dodi dapat mengikuti kebiasaan yang dijelaskan di rumah nenek.
 
-Dalam permainan, aturan mengatakan bola digulirkan, bukan dilempar. Apa yang dilakukan saat giliran Lukman?
+## 38. Sedang — ID 9682
 
-A. Menggulirkan bola perlahan kepada teman
-B. Melempar bola ke wajah teman
-C. Membawa bola tanpa bergiliran
-D. Mengganti aturan tanpa memberi tahu
+Pada hari Sabtu, Rina diizinkan memakai gunting kertas dengan pendamping. Hari Minggu ia ingin memakainya lagi, tetapi aturan meminta izin setiap kali akan menggunakan gunting. Apa yang harus dilakukan?
 
-**Kunci: A.** Lukman menggulirkan bola karena itulah aturan yang sudah disepakati bersama.
+- **A.** meminta izin dan menunggu pendamping pada hari Minggu
+- **B.** menganggap izin Sabtu berlaku untuk semua hari
+- **C.** bertanya hanya jika guntingnya tidak ditemukan
+- **D.** memutuskan sendiri bahwa aturan berubah pada akhir pekan
 
-## 39. Sedang
+**Kunci: A.** Izin sebelumnya terbatas oleh aturan yang berlaku setiap kali penggunaan. Rina meminta izin kembali dan mengikuti pendampingan.
 
-Guru meminta meja dikosongkan sebelum pulang. Ada pensil milik teman di meja Niko. Apa yang sebaiknya dilakukan?
+## 39. Sedang — ID 9684
 
-A. Membawanya pulang tanpa bertanya
-B. Menyerahkan pensil kepada pemiliknya atau guru
-C. Menyimpannya untuk diri sendiri
-D. Membuangnya ke tempat sampah
+Dalam permainan, tiap anak mendapat satu kesempatan mengambil kartu. Bima mengambil kartu untuk kedua kalinya sebelum Sari memperoleh kesempatan pertama. Hak siapa yang terganggu langsung?
 
-**Kunci: B.** Barang bukan miliknya harus dikembalikan, bukan diambil atau dibuang.
+- **A.** Bima, karena ia sudah mendapatkan satu kartu
+- **B.** Sari, karena gilirannya didahului
+- **C.** semua anak yang telah selesai bermain sama banyaknya
+- **D.** tidak seorang pun karena kartu dapat ditambah kapan saja
 
-## 40. Sedang
+**Kunci: B.** Kesalahan Bima membuat Sari didahului dalam urutan yang telah disepakati. Aturan giliran menjaga kesempatan setiap peserta.
 
-Setelah memakai keran sekolah, Putu melihat lantai basah. Apa yang sebaiknya ia lakukan?
+## 40. Sedang — ID 9686
 
-A. Berlari melewati genangan
-B. Menambah air agar semua melihat
-C. Memberi tahu guru dan membantu mengeringkan jika aman
-D. Membiarkan orang terpeleset
+Keluarga mengizinkan bermain di halaman jika orang dewasa sudah mendampingi. Nisa sudah memakai sepatu, tetapi pendamping belum datang. Apa yang diperlukan sebelum bermain di halaman?
 
-**Kunci: C.** Memberi tahu guru membantu lantai dibersihkan dengan aman.
+- **A.** menambah satu pasang sepatu
+- **B.** memulai permainan karena perlengkapannya siap
+- **C.** menunggu orang dewasa mendampingi
+- **D.** meminta adik menggantikan pendamping dewasa
 
-## 41. Sedang
+**Kunci: C.** Syarat pendampingan belum terpenuhi. Sepatu yang sudah siap tidak menggantikan syarat keselamatan tersebut.
 
-Aturan meminta kuas dicuci sebelum disimpan. Kuas Rani masih berwarna cat. Langkah berikutnya ialah ...
+## 41. Sedang — ID 67162
 
-A. mencuci sesuai arahan lalu menyimpan
-B. langsung menutup kuas kotor
-C. membuang kuas yang masih baik
-D. meminjamkan kuas kotor
+Kelas sudah merapikan meja sebelum pelajaran seni. Setelah kegiatan seni, beberapa potongan kertas kembali berserakan. Apa arti aturan “Meja rapi setelah dipakai” sekarang?
 
-**Kunci: A.** Kuas perlu dibersihkan sebelum masuk tempat penyimpanan.
+- **A.** meja perlu dirapikan lagi setelah kegiatan terakhir
+- **B.** aturan sudah dipenuhi pagi sehingga tidak berlaku kembali
+- **C.** meja harus tetap dibiarkan karena kegiatan seni telah selesai
+- **D.** aturan hanya berlaku bagi murid yang datang paling awal
 
-## 42. Sedang
+**Kunci: A.** Keadaan meja berubah setelah kegiatan. Pemeriksaan pagi tidak menggantikan kewajiban merapikan hasil pemakaian berikutnya.
 
-Bimo mendapat giliran sesudah Sari. Sari belum selesai. Apa yang tepat dilakukan Bimo?
+## 42. Sedang — ID 67164
 
-A. menunggu hingga giliran Sari selesai
-B. mengubah urutan sendiri
-C. mendorong Sari
-D. merebut alat saat dipakai
+Tia dan Riko bersepakat memakai satu buku bergantian selama satu cerita. Tia ingin memperpanjang gilirannya karena hendak membaca cerita kedua. Apa tindakan yang menjaga kesepakatan?
 
-**Kunci: A.** Kesepakatan giliran tetap berlaku saat alat masih dipakai.
+- **A.** minta persetujuan Riko sebelum memperpanjang; jika tidak setuju, serahkan buku sesuai giliran
+- **B.** tetap membaca karena cerita kedua lebih menarik
+- **C.** ubah aturan pada kartu tanpa memberi tahu Riko
+- **D.** serahkan buku setelah membaca semua cerita meskipun Riko belum setuju
 
-## 43. Sedang
+**Kunci: A.** Aturan dapat disesuaikan jika pihak yang terkena perubahan setuju. Jika tidak ada kesepakatan baru, batas satu cerita tetap berlaku.
 
-Kotak mainan terlalu tinggi untuk adik. Aturan mengembalikan mainan tetap perlu dijalankan. Solusi yang sesuai ialah ...
+## 43. Sedang — ID 67166
 
-A. menyalahkan adik karena pendek
-B. menyuruh adik memanjat lemari
-C. meminta bantuan dan membahas tempat yang mudah dijangkau
-D. membiarkan mainan di pintu
+Dari empat pernyataan berikut, mana yang merupakan aturan penggunaan benda bersama dan bukan sekadar kesukaan?
 
-**Kunci: C.** Aturan dapat dilaksanakan dengan bantuan serta penataan yang aman.
+- **A.** “Aku senang membaca cerita hewan.”
+- **B.** “Warna biru adalah warna kesukaanku.”
+- **C.** “Buku bersama dikembalikan ke rak sesudah dibaca.”
+- **D.** “Aku pernah membawa buku tentang hujan.”
 
-## 44. Sedang
+**Kunci: C.** Pernyataan pertama menetapkan tanggung jawab terhadap benda bersama. Pilihan lain menceritakan kesukaan atau pengalaman.
 
-Dina datang terlambat karena kendaraan mengalami gangguan. Sikap bertanggung jawab ialah ...
+## 44. Sedang — ID 67168
 
-A. meninggalkan kelas lagi
-B. mengarang alasan lain
-C. menjelaskan dengan jujur dan mengikuti arahan guru
-D. menyalahkan teman yang hadir
+Doni terlambat tiba di tempat kegiatan karena kendaraan keluarga mogok. Guru bertanya mengapa ia terlambat. Ucapan mana menjelaskan keadaan dengan bertanggung jawab?
 
-**Kunci: C.** Kejujuran membantu guru memahami keadaan dan memberi arahan.
+- **A.** “Aku datang tepat waktu meskipun baru tiba.”
+- **B.** “Temanku pasti menyebabkan aku terlambat.”
+- **C.** “Kendaraan kami mengalami gangguan. Apa yang perlu saya lakukan sekarang?”
+- **D.** “Tidak ada jadwal kegiatan yang harus diikuti.”
 
-## 45. Sedang
+**Kunci: C.** Doni menyampaikan keadaan yang ia ketahui dan meminta petunjuk melanjutkan kegiatan. Ia tidak perlu membuat alasan yang tidak benar.
 
-Aturan meminta meja bersih setelah menggambar. Kertas sudah rapi, tetapi serutan pensil masih tersisa. Apa yang perlu dilakukan?
+## 45. Sedang — ID 67170
 
-A. menganggap tugas pasti selesai
-B. mengacak kertas lagi
-C. menaruh serutan di kursi teman
-D. membersihkan serutan
+Aturan keluarga menyatakan setiap anggota membantu merapikan ruang keluarga. Dita dapat menyusun kartu, tetapi tidak mampu mengangkat kotak berat. Apa yang dapat dilakukan untuk memenuhi tujuan aturan?
 
-**Kunci: D.** Sisa serutan perlu ditangani agar meja benar-benar bersih.
+- **A.** mencoba mengangkat kotak agar semua tugas sama
+- **B.** meninggalkan semua kartu karena tidak dapat mengangkat kotak
+- **C.** meminta anak yang lebih kecil memindahkan kotak
+- **D.** menyusun kartu dan meminta orang dewasa menangani kotak berat
 
-## 46. Sedang
+**Kunci: D.** Aturan kerja bersama dapat dilaksanakan melalui tugas sesuai kemampuan. Barang berat ditangani orang dewasa, sementara Dita tetap dapat membantu pekerjaan ringan.
 
-Keluarga sepakat suara televisi pelan saat ada yang belajar. Mengapa?
+## 46. Sedang — ID 67172
 
-A. agar televisi rusak
-B. agar kegiatan belajar tidak terganggu
-C. agar tidak ada yang boleh menonton selamanya
-D. agar semua harus tidur
+Anak-anak sering kesulitan mencari pensil bersama karena pensil tidak dikembalikan ke tempat yang sama. Aturan mana langsung membantu menyelesaikan masalah itu?
 
-**Kunci: B.** Aturan mengatur dua kegiatan agar dapat berlangsung nyaman.
+- **A.** semua anak memakai sepatu dengan warna sama
+- **B.** kembalikan pensil ke kotak berlabel setelah dipakai
+- **C.** setiap anak memilih judul buku sendiri
+- **D.** angkat tangan ketika guru menanyakan kegemaran
 
-## 47. Sedang
+**Kunci: B.** Tempat penyimpanan yang konsisten memudahkan pengguna berikutnya menemukan pensil. Aturan lain tidak langsung menyelesaikan masalah penyimpanan.
 
-Dua anak sama-sama lupa urutan antre. Apa penyelesaian yang baik?
+## 47. Sedang — ID 67174
 
-A. menyembunyikan nomor antre
-B. saling mendorong
-C. mengaku selalu paling awal
-D. membicarakan dengan tenang dan meminta bantuan petugas
+Rina telah meminta izin memakai buku milik temannya. Saat membaca, ia melipat halaman padahal pemilik meminta buku diberi penanda lepas agar halaman tidak rusak. Apakah semua syarat terpenuhi?
 
-**Kunci: D.** Petugas dapat membantu menyelesaikan urutan tanpa pertengkaran.
+- **A.** sudah, karena izin menggantikan semua aturan perawatan
+- **B.** belum; izin tidak pernah bisa diberikan untuk buku
+- **C.** sudah, karena halaman yang dilipat menjadi penanda yang diwajibkan
+- **D.** belum; izin sudah diperoleh, cara merawat buku masih perlu diperbaiki
 
-## 48. Sedang
+**Kunci: D.** Izin memakai barang dan cara merawatnya merupakan tanggung jawab yang berbeda. Rina perlu menggunakan penanda yang sesuai aturan pemilik.
 
-Sari menemukan krayon kelas dalam tasnya karena terbawa tidak sengaja. Ia sebaiknya ...
+## 48. Sedang — ID 67176
 
-A. menghapus label kelas
-B. memberi tahu guru lalu mengembalikannya
-C. menjual krayon
-D. menyimpannya karena tidak ketahuan
+Kelompok akan bermain dengan tanda mulai dan urutan giliran. Seorang teman datang setelah aturan dijelaskan. Apa yang harus disiapkan sebelum temannya mulai?
 
-**Kunci: B.** Barang yang terbawa tetap perlu dikembalikan.
+- **A.** jelaskan hanya nama permainan tanpa aturan
+- **B.** jelaskan tanda mulai dan urutan giliran kepadanya
+- **C.** minta teman mulai sendiri lalu menebak aturan
+- **D.** ubah urutan agar hanya anggota lama yang bisa bermain
 
-## 49. Sedang
+**Kunci: B.** Semua peserta perlu mengetahui syarat yang sama. Menjelaskan tanda dan urutan memberi teman baru kesempatan bermain secara tertib.
 
-Aturan melarang berlari di lantai licin. Raka ingin cepat sampai. Cara yang tepat ialah ...
+## 49. Sedang — ID 67178
 
-A. mendorong teman agar menyingkir
-B. melompat sambil memejamkan mata
-C. berjalan hati-hati sesuai arahan
-D. tetap berlari secepatnya
+Keluarga biasanya bermain di teras pada sore hari. Saat ini permukaan teras licin setelah hujan. Orang dewasa belum memeriksa keadaan. Apa yang sebaiknya dilakukan anak?
 
-**Kunci: C.** Kecepatan tidak boleh mengabaikan keselamatan.
+- **A.** tetap bermain di teras karena waktu bermain sudah tiba
+- **B.** menganggap aturan keselamatan tidak berlaku saat hujan
+- **C.** laporkan keadaan teras dan minta pilihan tempat yang aman
+- **D.** memindahkan seluruh perlengkapan melalui teras licin sendiri
 
-## 50. Sedang
+**Kunci: C.** Jadwal bermain tidak menghapus kebutuhan keselamatan. Orang dewasa dapat membantu memilih tempat atau waktu yang aman.
 
-Satu teman melanggar aturan, tetapi belum ada yang melihat siapa. Sikap yang benar ialah ...
+## 50. Sedang — ID 67180
 
-A. melaporkan keadaan tanpa menuduh sembarangan
-B. menyalahkan murid baru
-C. menyebarkan tebakan sebagai fakta
-D. menghukum semua sendiri
+Guru melihat kotak krayon terbuka di meja. Nia menemukan tiga krayon di lantai tetapi tidak melihat siapa yang menjatuhkannya. Apa laporan yang tepat?
 
-**Kunci: A.** Laporan membedakan kejadian yang diketahui dari pelaku yang belum diketahui.
+- **A.** “Ada tiga krayon di lantai. Saya belum mengetahui siapa yang menjatuhkannya.”
+- **B.** “Pemilik meja pasti sengaja menjatuhkan semua krayon.”
+- **C.** “Kotak itu tidak pernah dibuka oleh siapa pun.”
+- **D.** “Semua murid pasti tidak menaati aturan.”
 
-## 51. Sedang
+**Kunci: A.** Nia dapat melaporkan jumlah dan tempat benda yang terlihat. Pelaku dan niat belum diketahui, sehingga keduanya tidak boleh dipastikan.
 
-Aturan permainan sudah dijelaskan, tetapi teman baru datang. Sebelum ia ikut, kelompok perlu ...
+## 51. Sedang — ID 67182
 
-A. membiarkannya menebak lalu menghukum
-B. mengubah aturan diam-diam
-C. melarangnya bertanya
-D. menjelaskan aturan kepadanya
+Aturan baru di rumah adalah menyimpan buku sebelum waktu makan. Riko belum mengetahui apakah buku yang sedang dibaca dapat diberi penanda lebih dulu. Apa cara yang membantunya menjalankan aturan?
 
-**Kunci: D.** Semua pemain perlu mengetahui aturan yang sama.
+- **A.** menganggap ia tidak boleh membaca buku lagi sepanjang hari
+- **B.** menyimpan buku tanpa penanda meskipun ingin melanjutkan dan belum tahu aturannya
+- **C.** mengubah aturan sendiri agar semua orang berhenti makan
+- **D.** bertanya kepada orang tua atau pengasuh sebelum waktu makan
 
-## 52. Sedang
+**Kunci: D.** Meminta penjelasan tidak berarti menolak aturan. Jawaban pengasuh dapat membantu Riko menyimpan buku sambil mengetahui cara melanjutkan bacaannya.
 
-Tono sudah meminta maaf karena menyerobot. Perubahan yang perlu ditunjukkan ialah ...
+## 52. Sedang — ID 67184
 
-A. mengajak teman menyerobot
-B. menyerobot lagi dengan lebih cepat
-C. mengejek yang masih antre
-D. kembali mengikuti urutan antre
+Ari meminta maaf setelah mendahului satu anak dalam antrean. Anak lain masih menunggu. Apa langkah yang membuat aturan giliran benar-benar dipulihkan?
 
-**Kunci: D.** Permintaan maaf perlu diikuti perilaku yang sesuai aturan.
+- **A.** tetap di depan karena sudah meminta maaf
+- **B.** mengajak teman lain ikut berpindah ke depan
+- **C.** menghapus nomor giliran semua orang
+- **D.** kembali ke tempat antre sesuai urutan atau petunjuk petugas
 
-## 53. Sedang
+**Kunci: D.** Ucapan maaf penting, tetapi kesempatan orang yang didahului juga perlu dipulihkan. Ari mengikuti urutan atau arahan petugas.
 
-Aturan membersihkan meja tidak berarti anak boleh memakai cairan pembersih yang belum dikenal sendiri. Ia perlu ...
+## 53. Sedang — ID 67186
 
-A. menyemprot wajah teman
-B. mencampur semua cairan
-C. mencicipi cairan
-D. meminta arahan orang dewasa
+Keluarga mengatur alat gambar dikembalikan ke kotak berlabel. Setelah seminggu, setiap anggota mudah menemukan alat yang diperlukan. Kebiasaan apa yang langsung membantu mereka menemukan alat?
 
-**Kunci: D.** Pelaksanaan tugas tetap memperhatikan keamanan bahan.
+- **A.** alat mudah ditemukan karena setiap orang membeli alat baru
+- **B.** label tidak memiliki hubungan dengan lokasi alat
+- **C.** aturan harus dihapus karena alat sudah mudah ditemukan
+- **D.** alat dikembalikan ke tempat yang tetap
 
-## 54. Sedang
+**Kunci: D.** Pemakaian tempat yang tetap merupakan sebab yang masuk akal bagi kemudahan mencari alat. Manfaat tersebut mendukung tujuan aturan.
 
-Murid ingin mengubah aturan peminjaman karena waktu terlalu singkat. Cara yang tepat ialah ...
+## 54. Sedang — ID 67188
 
-A. melanggar diam-diam setiap hari
-B. mengusulkan perubahan dengan alasan melalui guru
-C. mengancam petugas
-D. merusak buku aturan
+Selama makan bersama keluarga sepakat memberi kesempatan setiap anak menceritakan satu pengalaman. Sari selesai bercerita dan ingin menambahkan cerita lain. Dua anak belum bicara. Apa yang sesuai kesepakatan?
 
-**Kunci: B.** Aturan bersama dievaluasi melalui pembicaraan yang sesuai.
+- **A.** lanjutkan cerita kedua sebelum anak lain bicara
+- **B.** beri kesempatan dua anak itu terlebih dahulu, lalu tanyakan waktu untuk cerita tambahan
+- **C.** minta dua anak hanya mendengarkan sampai waktu habis
+- **D.** ganti kesepakatan menjadi siapa yang paling banyak cerita
 
-## 55. Sedang
+**Kunci: B.** Batas satu pengalaman memberi semua anak kesempatan. Cerita tambahan dapat disampaikan setelah kesempatan awal terpenuhi jika masih ada waktu.
 
-Mainan harus masuk kotak setelah selesai, tetapi Rina masih memakainya sesuai waktu bermain. Kesimpulan yang tepat ialah ...
+## 55. Sedang — ID 67190
 
-A. Rina pasti melanggar saat sedang bermain
-B. mainan harus dibuang
-C. waktu pengembalian tiba setelah ia selesai bermain
-D. aturan tidak berlaku lagi
+Kotak balok biasanya disimpan di lemari rendah, tetapi tempat itu sedang dipakai untuk barang yang akan dipindahkan. Ibu meminta Rani menunggu keterangan lokasi sementara. Apa yang dapat dilakukan Rani?
 
-**Kunci: C.** Syarat waktunya ialah setelah bermain, bukan saat kegiatan masih berlangsung.
+- **A.** letakkan balok di depan lemari sampai menghalangi jalan
+- **B.** anggap aturan penyimpanan tidak berlaku selamanya
+- **C.** simpan balok sementara di tempat aman yang disetujui dan tunggu arahan lokasi akhir
+- **D.** pakai rak buku pribadi anggota lain tanpa meminta izin
 
-## 56. Sedang
+**Kunci: C.** Lokasi lama belum tersedia. Penyesuaian sementara yang aman dan disepakati tetap memenuhi tujuan aturan, yaitu menjaga barang rapi dan mudah ditemukan.
 
-Andi sudah menaruh tas di rak tetapi sepatunya menghalangi pintu. Apa yang perlu diperbaiki?
+## 56. Sedang — ID 67192
 
-A. menutup pintu dengan paksa
-B. menambahkan tas di pintu
-C. mengambil kembali tas dari rak
-D. memindahkan sepatu ke tempatnya
+Tugas Bimo adalah memasukkan krayon ke kotak. Tia membantu mengambil kotak kosong. Apakah Bimo masih perlu memasukkan krayon?
 
-**Kunci: D.** Tas sudah benar; sepatu yang menghalangi jalan perlu dipindahkan.
+- **A.** tidak, karena membawa kotak sama dengan memasukkan semua krayon
+- **B.** tidak, karena tindakan membantu selalu memindahkan seluruh tanggung jawab
+- **C.** ya, tetapi kotak kosong harus dibuang dahulu
+- **D.** ya, bantuan Tia menyiapkan kotak; tugas Bimo belum selesai
 
-## 57. Sedang
+**Kunci: D.** Tia membantu menyiapkan perlengkapan. Bimo masih bertanggung jawab memasukkan krayon sesuai pembagian tugas.
 
-Kelas sepakat alat dikembalikan dalam keadaan baik. Jika alat rusak saat dipakai, peminjam ...
+## 57. Sedang — ID 67194
 
-A. menuduh peminjam berikut
-B. membuang alat tanpa izin
-C. melapor dan membicarakan penanganannya
-D. menyembunyikan kerusakan
+Rani lupa menutup kotak kartu sehingga beberapa kartu tercecer. Setelah menemukan semuanya di tempat aman, tindakan mana langsung memperbaiki keadaan?
 
-**Kunci: C.** Pelaporan merupakan bagian tanggung jawab atas barang bersama.
+- **A.** hanya berkata akan lebih teliti besok
+- **B.** ganti label kotak tanpa memasukkan kartu
+- **C.** masukkan semua kartu kembali dan tutup kotaknya
+- **D.** masukkan kartu tetapi biarkan kotak terbuka seperti semula
 
-## 58. Sedang
+**Kunci: C.** Aturan penyimpanan menghendaki kartu tersimpan dan kotak tertutup. Kedua hal itu perlu dilakukan agar masalah tidak berulang.
 
-Tugas piket dirancang untuk menjaga kelas bersih. Jika ada bagian yang tidak aman dijangkau anak, ia ...
+## 58. Sedang — ID 67196
 
-A. memaksa menyelesaikan meski berbahaya
-B. memanjat rak sendiri
-C. membiarkan teman kecil memanjat
-D. meminta bantuan guru untuk bagian itu
+Guru berkata, “Tidak berbicara saat teman membacakan cerita, kecuali perlu segera meminta bantuan.” Seno ingin menyebut judul buku favoritnya. Apakah ia menggunakan pengecualian itu?
 
-**Kunci: D.** Tujuan kebersihan dicapai dengan cara aman.
+- **A.** ya, karena setiap judul buku termasuk kebutuhan mendesak
+- **B.** ya, karena Seno sudah mengetahui apa yang hendak dikatakan
+- **C.** tidak, tetapi ia tidak boleh berbicara lagi setelah cerita selesai
+- **D.** tidak, ia dapat menunggu cerita selesai
 
-## 59. Sedang
+**Kunci: D.** Pengecualian ditujukan bagi kebutuhan pertolongan yang mendesak. Menyebut buku favorit dapat menunggu tanpa mengganggu pembaca.
 
-Aturan berbagi alat berlaku untuk seluruh anggota. Ketua kelompok ingin mendapat dua giliran sekaligus tanpa kesepakatan. Tanggapan yang tepat ialah ...
+## 59. Sedang — ID 67198
 
-A. ketua bebas mengubah semua urutan
-B. ketua juga mengikuti giliran yang disepakati
-C. anggota lain tidak punya hak
-D. alat hanya boleh dipakai ketua
+Pojok baca menetapkan dua hal: buku boleh dibawa pulang dengan izin dan dikembalikan pada tanggal tertentu. Lina mengembalikan tepat waktu, tetapi sebelumnya membawanya tanpa izin. Penilaian mana tepat?
 
-**Kunci: B.** Jabatan tidak menghapus aturan bersama.
+- **A.** ia telah memenuhi kedua ketentuan hanya karena waktu pengembaliannya tepat
+- **B.** ia memenuhi ketentuan waktu, tetapi belum mematuhi izin peminjaman
+- **C.** ia tidak memenuhi waktu pengembalian walaupun kembali pada tanggal yang benar
+- **D.** ia tidak perlu meminta izin jika buku berada di ruang kelas
 
-## 60. Sedang
+**Kunci: B.** Waktu pengembalian dan izin merupakan syarat yang terpisah. Menjalankan satu tidak membuat syarat lain menjadi tidak perlu.
 
-Nisa selesai makan dan telah membuang bungkusnya, tetapi meja masih terkena remah. Tanggung jawabnya belum lengkap karena ...
+## 60. Sedang — ID 67200
 
-A. meja masih perlu dibersihkan sesuai arahan
-B. teman wajib membersihkan semua
-C. bungkus harus diambil dari tempat sampah
-D. makan membuat semua aturan berhenti
+Di rumah, setiap anggota boleh menggunakan meja makan pada waktunya. Mengapa mereka diminta mengosongkan meja setelah selesai membuat kerajinan?
 
-**Kunci: A.** Kebersihan mencakup sisa remah pada meja.
+- **A.** agar anggota lain dapat menggunakan meja untuk makan sesuai keperluannya
+- **B.** agar kerajinan tidak pernah boleh dibuat di rumah
+- **C.** agar meja menjadi milik pembuat kerajinan terakhir
+- **D.** agar orang lain harus meminta meja itu dari luar rumah
 
-## 61. Sulit
+**Kunci: A.** Mengosongkan meja memenuhi tanggung jawab pemakai sebelumnya dan menjaga kesempatan anggota keluarga lain memakai fasilitas bersama.
 
-Aturan keluarga menyebut anak membereskan mainan sebelum tidur. Gita menemukan satu keping kecil di dekat adik yang sedang merangkak. Apa urutan paling aman?
+## 61. Sulit — ID 9728
 
-A. Biarkan keping agar cepat tidur
-B. Minta adik memungutnya sendiri
-C. Melempar keping ke bawah lemari
-D. Jauhkan keping dari adik, lalu lanjutkan merapikan mainan
+Jadwal sore keluarga: pukul 3 merapikan alat belajar, pukul 4 bermain, pukul 5 menyimpan mainan. Hari ini Rani selesai belajar sebelum pukul 3 dan belum menyimpan alatnya. Apa yang harus dipastikan sebelum ia mulai bermain pukul 4?
 
-**Kunci: D.** Menjauhkan benda kecil dari adik lebih dulu menjaga keselamatan sambil tetap menjalankan aturan.
+- **A.** mainan sudah disimpan sebelum ia sempat memakainya
+- **B.** waktu bermain dipindah ke pukul 5 tanpa kesepakatan
+- **C.** alat belajar dan mainan baru disimpan setelah waktu bermain selesai
+- **D.** alat belajar sudah dirapikan sesuai jadwal
 
-## 62. Sulit
+**Kunci: D.** Jadwal menempatkan merapikan alat belajar sebelum bermain. Menyimpan mainan dilakukan sesudah bermain. Syarat yang harus dipenuhi dahulu adalah merapikan alat belajar.
 
-Satu kelompok harus mengembalikan buku dan menyusun kursi sebelum pulang. Waktu tinggal sedikit dan teman masih membaca buku pinjaman. Apa rencana yang tepat?
+## 62. Sulit — ID 9730
 
-A. Minta teman menyelesaikan dan mengembalikan bukunya, sementara yang lain menyusun kursi
-B. Merebut buku dari tangan teman
-C. Meninggalkan semua kursi berantakan
-D. Menyembunyikan buku agar pekerjaan cepat selesai
+Sebelum pulang, kelompok harus mengembalikan buku ke rak rendah dan mengumpulkan kartu ke kotak. Rani masih membaca dalam gilirannya yang akan selesai sebelum waktu pulang, sedangkan Edo dapat mengumpulkan kartu sekarang. Apa rencana yang memenuhi kedua tugas tanpa mengganggu hak membaca Rani?
 
-**Kunci: A.** Membagi tugas dengan tetap menghormati teman menyelesaikan dua tanggung jawab.
+- **A.** Edo mengumpulkan kartu; Rani mengembalikan buku segera setelah gilirannya selesai
+- **B.** Edo mengambil buku Rani sekarang dan menunda kartu
+- **C.** Rani berhenti membaca dan Edo baru mengumpulkan kartu setelah pulang
+- **D.** Rani mengembalikan kartu dan Edo menyimpan buku yang masih digunakan
 
-## 63. Sulit
+**Kunci: A.** Tugas kartu dapat berjalan sementara Rani menggunakan waktu baca yang sudah diberikan. Setelah itu buku dikembalikan sebelum kelompok pulang.
 
-Di rumah, aturan menyimpan sepatu di rak. Rak penuh oleh sepatu keluarga. Apa yang sebaiknya dilakukan anak?
+## 63. Sulit — ID 9732
 
-A. Melempar sepatu keluar rumah
-B. Bertanya kepada orang tua tempat sementara yang aman
-C. Menyusun sepatu di tangga
-D. Menyelipkannya di tempat yang membuat orang tersandung
+Di rumah tertulis “Sepatu diletakkan pada rak, jalur keluar harus kosong.” Rak sepatu sudah penuh. Ada alas sementara di sudut yang tidak menghalangi jalan, tetapi belum disetujui pemakaiannya. Apa keputusan yang tepat?
 
-**Kunci: B.** Jika aturan belum dapat dilakukan karena rak penuh, tanyakan solusi yang aman.
+- **A.** taruh sepatu di depan rak meskipun menutup jalan agar dekat rak
+- **B.** minta persetujuan pengasuh menggunakan alas sementara yang tidak menutup jalur
+- **C.** gunakan sudut yang aman sebagai tempat baru tetap tanpa memberi tahu
+- **D.** biarkan sepatu di jalur keluar sampai ada rak kosong
 
-## 64. Sulit
+**Kunci: B.** Aturan mempunyai tujuan penyimpanan rapi dan jalur aman. Persetujuan tempat sementara membantu menjaga keduanya saat rak tidak tersedia.
 
-Permainan kelompok memiliki aturan menunggu giliran. Seorang teman belum memahami aturan dan mengambil bola. Bagaimana menyikapinya?
+## 64. Sulit — ID 9734
 
-A. Merebut bola sambil mendorong
-B. Membiarkannya bermain sendirian selamanya
-C. Jelaskan aturan dengan ramah lalu mulai giliran secara jelas
-D. Mengusirnya tanpa penjelasan
+Aturan menyebut tiga anak mendapat satu kesempatan berurutan: Tio, Nia, Dodi. Catatan: Tio sudah mencoba, Nia sedang bersiap, Dodi belum mencoba. Tio ingin mencoba lagi. Apa keputusan yang memenuhi urutan awal?
 
-**Kunci: C.** Penjelasan ramah membantu teman ikut bermain sesuai kesepakatan.
+- **A.** Tio mencoba lagi sebelum Nia, lalu Dodi menunggu
+- **B.** Dodi mendahului Nia karena belum bersiap
+- **C.** Nia dan Dodi mendapat kesempatan dahulu, kemudian tambahan giliran dibicarakan
+- **D.** hanya Nia dan Tio mencoba lagi tanpa Dodi
 
-## 65. Sulit
+**Kunci: C.** Tio telah menggunakan kesempatan awal. Nia dan Dodi harus mendapat giliran sesuai urutan sebelum ada pembicaraan giliran berikutnya.
 
-Guru meminta murid antre di pintu, tetapi ada teman yang terjatuh dekat barisan. Apa yang paling baik dilakukan?
+## 65. Sulit — ID 9736
 
-A. Tetap mendorong antrean maju
-B. Melangkahi teman agar cepat keluar
-C. Menertawakan teman yang jatuh
-D. Berhenti dengan aman dan memberi tahu guru agar teman ditolong
+Ketika murid berbaris untuk keluar kelas, guru melihat seorang anak terjatuh di jalur yang akan dilalui. Barisan belum mendapat tanda berjalan. Apa yang tepat dilakukan murid di dekatnya?
 
-**Kunci: D.** Keselamatan teman lebih dulu; guru dapat membantu tanpa membuat dorongan.
+- **A.** melanjutkan barisan karena semua sudah berada dalam urutan
+- **B.** memindahkan anak sendiri agar barisan segera berjalan
+- **C.** menganggap jatuhnya teman membatalkan semua aturan sepanjang hari
+- **D.** tetap di tempat aman, segera beri tahu guru bila diperlukan, dan tunggu arahan
 
-## 66. Sulit
+**Kunci: D.** Aturan barisan bertujuan menjaga keselamatan. Jika ada anak terjatuh, bantuan orang dewasa dan arahan yang aman perlu diutamakan sebelum melanjutkan.
 
-Di rumah ada aturan mencuci tangan sebelum makan, tetapi air keran sedang mati. Apa tindakan yang bertanggung jawab?
+## 66. Sulit — ID 9738
 
-A. Beri tahu orang dewasa dan gunakan cara bersih yang disediakan
-B. Makan dengan tangan kotor tanpa bicara
-C. Membuka pipa sendiri
-D. Memarahi anggota keluarga
+Kartu aturan menyatakan tangan dibersihkan sebelum makan. Air pada tempat cuci tangan biasa tidak tersedia. Orang dewasa mengetahui tempat cuci tangan lain yang dapat digunakan. Apa cara yang memenuhi tujuan aturan?
 
-**Kunci: A.** Anak sebaiknya memberi tahu orang dewasa dan mengikuti solusi kebersihan yang aman.
+- **A.** ikuti orang dewasa menuju tempat yang tersedia sebelum makan
+- **B.** makan dahulu lalu membersihkan tangan karena tempat pertama tidak berfungsi
+- **C.** menunggu di tempat pertama sampai waktu makan lewat tanpa menyampaikan masalah
+- **D.** mengubah aturan kebersihan untuk seluruh keluarga
 
-## 67. Sulit
+**Kunci: A.** Tujuannya adalah kebersihan diri sebelum makan, bukan menggunakan satu tempat tertentu. Tempat pengganti yang disediakan orang dewasa memenuhi tujuan itu.
 
-Ruang kelas punya kesepakatan: alat dibagi rata dan dikembalikan. Satu kelompok kekurangan pensil karena jumlah anak lebih banyak. Apa solusi yang sesuai?
+## 67. Sulit — ID 9740
 
-A. Mengambil alat dari kelas lain tanpa izin
-B. Berbagi pemakaian bergiliran dan mengembalikan setiap pensil
-C. Satu anak menyimpan semua pensil
-D. Mematahkan pensil agar jumlahnya bertambah
+Tiga anak harus menggambar. Alat yang tersedia hanya dua set krayon. Guru mengizinkan pemakaian bergilir, satu set hanya untuk satu anak pada satu waktu, dan setiap anak mendapat kesempatan. Mana rencana yang sesuai?
 
-**Kunci: B.** Bergiliran menggunakan alat menjaga aturan dan memberi semua anak kesempatan.
+- **A.** dua anak memakai set sepanjang waktu dan anak ketiga hanya menonton
+- **B.** dua anak mulai, anak ketiga mendapat set pertama yang dikembalikan
+- **C.** satu anak memegang kedua set sementara dua anak menunggu
+- **D.** ketiganya mulai tanpa menyepakati cara menggunakan dua set
 
-## 68. Sulit
+**Kunci: B.** Alat terbatas dapat digunakan bergiliran. Rencana pertama memastikan masing-masing set digunakan sesuai aturan dan anak ketiga tetap mendapat kesempatan.
 
-Niko diminta menutup pintu kelas setelah semua orang keluar. Ia melihat guru masih berada di dalam. Apa yang perlu dilakukan?
+## 68. Sulit — ID 9742
 
-A. Menutup pintu keras-keras tanpa melihat
-B. Meninggalkan pintu terbuka selamanya
-C. Menunggu dan bertanya kepada guru sebelum menutup pintu
-D. Mengunci guru di dalam
+Tugas Rino adalah menutup pintu ruang kegiatan setelah semua peserta dan guru keluar, tanpa mengunci pintu. Ia melihat teman-teman sudah keluar, tetapi guru masih di dalam. Apa yang Rino lakukan?
 
-**Kunci: C.** Memeriksa keadaan dan bertanya mencegah tindakan yang mengganggu orang lain.
+- **A.** tutup sekarang karena peserta lain sudah keluar
+- **B.** kunci pintu karena tugas penutupan hampir selesai
+- **C.** tunggu guru keluar atau minta arahan; tutup pintu sesuai tugas sesudahnya
+- **D.** tinggalkan tugas tanpa memberi tahu meskipun guru segera keluar
 
-## 69. Sulit
+**Kunci: C.** Syarat “semua” dalam tugas mencakup guru. Rino menunggu kondisi terpenuhi atau mengikuti arahan guru, lalu menutup tanpa mengunci.
 
-Aturan membuang sampah pada tempatnya berlaku di halaman. Tempat sampah penuh, sedangkan kelas masih buka. Apa pilihan yang baik?
+## 69. Sulit — ID 9744
 
-A. Melempar sampah ke taman
-B. Menyelipkan di bawah bangku
-C. Meninggalkannya di jalan
-D. Bawa sampah ke tempat lain yang disediakan atau minta bantuan guru
+Aturan kegiatan: sampah dibuang pada tempat yang disediakan, ruang belajar ditinggalkan bersih. Tempat sampah kelas penuh. Guru menunjukkan tempat sampah lain di dekat kelas yang boleh digunakan. Apa tindakan yang sesuai kedua hal?
 
-**Kunci: D.** Jika tempat sampah penuh, cari tempat lain atau bantuan, bukan mengotori lingkungan.
+- **A.** letakkan sampah di meja karena tempat pertama sudah penuh
+- **B.** bawa sampah ke lorong tanpa memasukkannya ke tempat yang disediakan
+- **C.** abaikan sampah meja karena ada tempat lain yang kosong
+- **D.** bawa sampah ke tempat yang ditunjukkan, lalu periksa tempat belajar tetap bersih
 
-## 70. Sulit
+**Kunci: D.** Tempat sampah pengganti telah disetujui. Membuangnya ke sana dan memeriksa meja memenuhi aturan pembuangan serta kebersihan.
 
-Sebuah aturan kelas terasa sulit bagi sebagian murid. Apa cara yang baik jika aturan itu perlu diperbaiki?
+## 70. Sulit — ID 9746
 
-A. Bicarakan dengan guru dan usulkan perubahan yang aman untuk semua
-B. Langsung melanggarnya diam-diam
-C. Mengejek murid yang kesulitan
-D. Menghapus aturan tanpa persetujuan
+Salah satu aturan kelas meminta semua murid menyimpan buku di rak yang sama. Beberapa murid tidak mampu menjangkau bagian rak tinggi. Tujuan aturan adalah buku mudah ditemukan dan tersimpan rapi. Usul mana mempertahankan tujuan serta akses semua murid?
 
-**Kunci: A.** Aturan bersama dapat dibicarakan dan diperbaiki dengan bimbingan guru.
+- **A.** usulkan rak rendah berlabel atau bantuan yang jelas kepada guru
+- **B.** hapus tempat penyimpanan sehingga buku boleh diletakkan di mana saja
+- **C.** tetapkan aturan hanya untuk murid tinggi tanpa mengatur penyimpanan murid lainnya
+- **D.** ganti label buku tanpa memindahkan lokasi atau menyediakan bantuan
 
-## 71. Sulit
+**Kunci: A.** Penyesuaian rak atau bantuan memungkinkan aturan dijalankan oleh semua murid tanpa menghilangkan kerapian maupun keselamatan.
 
-Tia punya aturan keluarga untuk meminta izin sebelum memakai barang orang lain. Ia membutuhkan penggaris milik kakak yang sedang tidak di kamar. Apa tindakan yang tepat?
+## 71. Sulit — ID 9748
 
-A. Meminjam semua barang kakak
-B. Tunggu atau minta izin kepada kakak/orang tua sebelum memakainya
-C. Mengambil diam-diam lalu menyembunyikan
-D. Mematahkan penggaris
+Di rumah, izin untuk memakai barang pribadi harus berasal dari pemiliknya. Dita memerlukan penggaris milik kakak yang sedang tidak ada. Ada penggaris bersama yang dapat dipakai sesuai aturan. Apa pilihan yang memenuhi kebutuhan sekarang tanpa mengubah aturan?
 
-**Kunci: B.** Meminta izin menghargai barang milik orang lain.
+- **A.** ambil penggaris kakak karena pemilik sedang tidak ada
+- **B.** pakai penggaris bersama dan kembalikan setelah digunakan
+- **C.** tunggu kakak sambil menyimpan penggaris bersama sebagai milik Dita
+- **D.** ubah tanda penggaris pribadi menjadi penggaris bersama
 
-## 72. Sulit
+**Kunci: B.** Barang bersama tersedia untuk kebutuhan Dita. Hak kakak tetap dihargai karena izin memakai penggaris pribadinya belum diperoleh.
 
-Saat berbaris, Raka melihat temannya salah tempat karena baru datang. Bagaimana membantunya tanpa mengacaukan antrean?
+## 72. Sulit — ID 9750
 
-A. Mendorong murid lain keluar
-B. Membiarkannya bingung sambil tertawa
-C. Tunjukkan tempat yang benar dan beri tahu guru bila perlu
-D. Menariknya ke depan barisan
+Pada meja peminjaman, urutan yang tertulis adalah Ani, Wawan, Dini, Raka. Ani dan Wawan telah selesai. Dini baru tiba di meja dan Raka sedang menunggu. Seorang teman mengira Raka harus didahulukan karena datang lebih dulu ke meja. Apa yang sesuai catatan?
 
-**Kunci: C.** Petunjuk sederhana menjaga aturan antre sekaligus membantu teman.
+- **A.** Raka kemudian Dini karena posisi fisik selalu menghapus urutan tertulis
+- **B.** Wawan mengulang giliran sebelum keduanya
+- **C.** Dini kemudian Raka, kecuali petugas menyetujui perubahan
+- **D.** Dini dan Raka tidak mendapat giliran karena tidak datang bersamaan
 
-## 73. Sulit
+**Kunci: C.** Urutan telah dicatat dan dua peserta pertama selesai. Dini dan Raka mengikuti urutan itu; perubahan dibicarakan dengan petugas, bukan dibuat sepihak.
 
-Keluarga sepakat mematikan televisi pada waktu belajar. Acara kesukaan anak sedang berlangsung. Apa pilihan yang sesuai kesepakatan?
+## 73. Sulit — ID 9752
 
-A. Menaikkan suara agar tetap menonton
-B. Menyembunyikan remote
-C. Menyuruh anggota keluarga lain belajar
-D. Matikan televisi dan lanjutkan belajar, lalu tanyakan kapan boleh menonton
+Keluarga menyepakati waktu belajar sebelum menonton. Hari ini guru memberi pengumuman pembelajaran melalui televisi pada waktu belajar, dan orang tua mengatakan tayangan itu boleh digunakan untuk tugas. Apa yang paling tepat?
 
-**Kunci: D.** Mengikuti aturan belajar membantu tanggung jawabnya; waktu menonton bisa dibicarakan.
+- **A.** menonton acara hiburan setelah pengumuman karena televisi telah diizinkan
+- **B.** menolak semua tayangan pembelajaran karena televisi selalu dilarang saat belajar
+- **C.** mengubah waktu belajar menjadi waktu hiburan tanpa pembicaraan
+- **D.** gunakan televisi untuk tayangan pembelajaran yang diizinkan, lalu ikuti kesepakatan tentang hiburan
 
-## 74. Sulit
+**Kunci: D.** Izin khusus diberikan untuk tujuan belajar. Izin itu tidak menghapus aturan tentang menonton untuk hiburan.
 
-Teman ingin mengubah aturan permainan setelah timnya kalah. Kelompok lain sudah setuju aturan awal. Apa yang paling adil?
+## 74. Sulit — ID 9754
 
-A. Selesaikan permainan dengan aturan awal, lalu diskusikan perubahan untuk babak berikutnya
-B. Ubah diam-diam hanya untuk timnya
-C. Hentikan permainan sambil marah
-D. Paksa semua teman pulang
+Sebelum lomba menyusun kartu, kedua kelompok sepakat setiap anak mendapat satu percobaan. Setelah satu kelompok tertinggal, mereka mengusulkan dua percobaan. Permainan masih berjalan dan tidak ada masalah keselamatan. Apa keputusan adil?
 
-**Kunci: A.** Kesepakatan yang sudah dibuat dihormati; perubahan dapat dibahas untuk permainan berikutnya.
+- **A.** selesaikan babak dengan aturan awal; bicarakan usul untuk babak berikutnya
+- **B.** langsung beri kelompok yang tertinggal dua percobaan dalam babak ini
+- **C.** ganti aturan kelompok yang unggul menjadi satu percobaan setiap dua pemain
+- **D.** batalkan hasil sementara dan mulai aturan baru tanpa persetujuan
 
-## 75. Sulit
+**Kunci: A.** Kedua kelompok memulai dengan ketentuan sama. Mengubah hanya satu pihak di tengah babak merusak keadilan; usul dapat dibahas sebelum babak berikutnya.
 
-Seusai melukis, meja kotor dan bel pulang hampir berbunyi. Apa tindakan terbaik?
+## 75. Sulit — ID 9756
 
-A. Bersihkan dengan bahan kimia tanpa izin
-B. Simpan alat dengan aman dan minta izin guru untuk menyelesaikan pembersihan bersama
-C. Tinggalkan cat terbuka untuk teman berikutnya
-D. Sembunyikan kuas di tas
+Guru meminta alat dikembalikan pukul empat sore. Ia juga meminta karya yang masih basah tidak dipindahkan. Meja karya belum dapat dikosongkan, tetapi alat sudah dapat disimpan dengan aman. Apa rencana yang memenuhi arahan?
 
-**Kunci: B.** Alat perlu diamankan; guru membantu menentukan cara membersihkan dengan aman.
+- **A.** tunda semua tugas termasuk alat yang sudah dapat disimpan
+- **B.** simpan alat tepat waktu dan tanyakan tempat atau waktu karya boleh dipindahkan
+- **C.** pindahkan karya segera agar meja kosong tanpa mengikuti arahan
+- **D.** simpan karya bersama alat di kotak tertutup tanpa bertanya
 
-## 76. Sulit
+**Kunci: B.** Tanggung jawab yang dapat dilakukan diselesaikan dahulu. Untuk karya basah, guru menentukan penyesuaian agar instruksi tidak saling bertentangan.
 
-Adik melanggar aturan menyimpan mainan karena ia belum tahu tempatnya. Apa respons kakak yang mendidik?
+## 76. Sulit — ID 9758
 
-A. Menyembunyikan mainannya
-B. Membiarkan mainan menghalangi jalan
-C. Tunjukkan tempat mainan dan ajak menyimpannya bersama
-D. Memarahinya tanpa memberi tahu aturan
+Rina baru bergabung pada kelompok seni. Ia meletakkan pensil di kotak balok sebelum mengetahui label. Kelompok ingin mengajarkan aturan sekaligus memulihkan tempat penyimpanan. Apa tindakan tepat?
 
-**Kunci: C.** Menjelaskan dan mengajak mencoba membantu adik belajar aturan.
+- **A.** langsung catat pelanggaran tanpa memberi tahu lokasi yang benar
+- **B.** pindahkan semua balok ke kotak pensil agar tidak ada yang salah
+- **C.** jelaskan label dan ajak Rina memindahkan pensil ke kotak yang benar
+- **D.** biarkan pensil di sana karena aturan tidak pernah berlaku pada anak baru
 
-## 77. Sulit
+**Kunci: C.** Penjelasan memberi Rina informasi untuk mengikuti aturan. Memindahkan pensil memulihkan penyimpanan yang telah disepakati.
 
-Murid diminta bergantian berbicara dalam diskusi kelas. Rani punya banyak ide, tetapi dua teman belum mendapat giliran. Apa yang sebaiknya Rani lakukan?
+## 77. Sulit — ID 9760
 
-A. Terus berbicara agar ide tidak hilang
-B. Menyuruh dua teman diam
-C. Keluar dari kelompok
-D. Dengarkan dulu teman lalu sampaikan idenya pada giliran berikut
+Empat anggota kelompok akan berbicara satu kali sebelum keputusan: Nia, Riko, Sari, Dodi. Nia dan Riko sudah menyampaikan pendapat. Riko memiliki ide tambahan. Apa urutan yang memberi kesempatan semua anggota?
 
-**Kunci: D.** Bergiliran membuat setiap anak dapat berpartisipasi.
+- **A.** dengarkan Riko lagi, kemudian Sari, dan abaikan Dodi
+- **B.** langsung ambil keputusan berdasarkan Nia dan Riko karena keduanya sudah berbicara
+- **C.** mulai kembali dari Nia, sehingga Sari menunggu lebih lama
+- **D.** dengarkan Sari dan Dodi dahulu, lalu bahas ide tambahan bila waktu tersisa
 
-## 78. Sulit
+**Kunci: D.** Kesepakatan awal memberi satu kesempatan kepada setiap anggota sebelum keputusan. Ide tambahan dibahas setelah Sari dan Dodi memperoleh giliran.
 
-Di rumah, ada aturan tidak bermain dekat kompor. Bola menggelinding ke dekat kompor ketika orang dewasa sedang memasak. Apa tindakan aman?
+## 78. Sulit — ID 9762
 
-A. Jangan mengambilnya sendiri; beri tahu orang dewasa
-B. Meraih bola melewati panci panas
-C. Meniup bola ke arah api
-D. Memanjat kompor untuk mengambilnya
+Aturan rumah meminta bola disimpan setelah bermain. Bola berhenti di dekat tempat orang dewasa bekerja dengan benda panas. Anak tidak dapat menjangkaunya dengan aman. Apa cara memenuhi tanggung jawab tanpa mengabaikan keselamatan?
 
-**Kunci: A.** Area kompor berbahaya bagi anak; orang dewasa harus mengambilkan bola.
+- **A.** beri tahu orang dewasa dan minta bantuan mengambil bola ketika aman
+- **B.** ambil segera sendiri karena aturan penyimpanan tidak boleh ditunda
+- **C.** minta anak yang lebih kecil mengambil bola
+- **D.** anggap semua mainan tidak perlu disimpan mulai hari ini
 
-## 79. Sulit
+**Kunci: A.** Tujuan aturan ialah merapikan barang. Karena terdapat bahaya, orang dewasa membantu pengambilan saat aman; aturan tidak menuntut anak mengambil risiko.
 
-Eka mengetahui aturan baru di kelas, tetapi seorang teman tidak hadir saat aturan dijelaskan. Apa yang dapat ia lakukan?
+## 79. Sulit — ID 9764
 
-A. Menyuruhnya melanggar aturan lama
-B. Menyampaikan aturan dengan ramah dan mengajak teman bertanya kepada guru
-C. Menghukum teman karena belum tahu
-D. Menyembunyikan informasi
+Aturan lama menyebut buku disimpan di rak A. Guru mengubahnya ke rak B mulai Rabu dan memberi keterangan kepada semua murid. Tio tidak hadir pada Rabu. Ketika ia hendak memakai rak A pada Kamis, apa yang dapat dilakukan temannya?
 
-**Kunci: B.** Berbagi informasi membantu teman memahami aturan yang berlaku.
+- **A.** biarkan Tio memakai rak A selamanya karena ia tidak hadir
+- **B.** sampaikan aturan baru dan tunjukkan rak B dengan sopan
+- **C.** biarkan Tio menebak lokasi dan laporkan jika salah
+- **D.** atur rak C khusus untuk Tio tanpa izin guru
 
-## 80. Sulit
+**Kunci: B.** Perubahan berlaku mulai Rabu. Teman dapat membantu Tio memperoleh informasi yang terlewat agar ia mengikuti aturan baru.
 
-Satu kegiatan punya aturan keselamatan dan aturan merapikan alat. Anak menemukan gunting terbuka di lantai setelah kegiatan. Tindakan mana yang didahulukan?
+## 80. Sulit — ID 9766
 
-A. Menendang gunting ke bawah meja
-B. Memberikan gunting kepada adik
-C. Jangan menyentuh sisi tajam; panggil guru untuk mengamankannya
-D. Merapikan kursi dahulu dan membiarkan gunting
+Piket mempunyai dua tujuan: meja rapi dan jalur berjalan aman. Anak melihat genangan air di dekat pintu yang perlu diperiksa guru, sementara meja masih penuh kertas. Apa urutan yang tepat?
 
-**Kunci: C.** Bahaya tajam perlu segera dilaporkan agar guru mengamankannya.
+- **A.** rapikan meja dahulu tanpa memberitahu guru tentang genangan
+- **B.** minta teman melewati genangan untuk mengambil alat bersih
+- **C.** beri tahu guru segera dan jauhi genangan, lalu rapikan meja jika area meja aman
+- **D.** anggap meja yang rapi sudah memenuhi aturan keselamatan pintu
 
-## 81. Sulit
+**Kunci: C.** Bahaya di jalur perlu diberitahukan kepada orang dewasa. Tugas meja dapat dilanjutkan jika aman, tanpa mengabaikan masalah jalur.
 
-Aturan meminta buku kembali dan meja bersih sebelum pulang. Buku sudah kembali, tetapi meja masih kotor. Rencana yang memenuhi keduanya ialah ...
+## 81. Sulit — ID 67202
 
-A. mengatakan kedua syarat sudah selesai
-B. menutup meja dengan buku pinjaman
-C. langsung pulang karena buku sudah kembali
-D. membersihkan meja tanpa mengambil kembali buku
+Daftar tugas: buku kembali ke rak, kotak alat tertutup, meja bersih. Catatan kelompok: buku kembali; kotak masih terbuka; meja bersih. Hal apa yang masih perlu dilakukan?
 
-**Kunci: D.** Satu syarat sudah terpenuhi; syarat lainnya masih perlu dilakukan.
+- **A.** keluarkan kembali buku dari rak dan tutup kotak
+- **B.** bersihkan meja yang telah bersih serta biarkan kotak terbuka
+- **C.** kerjakan ulang seluruh tugas tanpa membedakan keadaan
+- **D.** tutup kotak alat sesuai petunjuk
 
-## 82. Sulit
+**Kunci: D.** Dua syarat telah terpenuhi. Kotak masih terbuka, jadi menutupnya merupakan pekerjaan yang tersisa.
 
-Ada satu alat untuk Rani, Seno, dan Tia dengan urutan itu. Seno sudah selesai lalu ingin memakai lagi sebelum Tia. Apa keputusan yang adil?
+## 82. Sulit — ID 67204
 
-A. Rani mengulang dari awal
-B. Seno selalu boleh mendahului
-C. Tia mendapat giliran dahulu, lalu bahas giliran berikutnya
-D. Tia kehilangan giliran karena diam
+Keluarga memakai meja untuk belajar pukul 3–4 sore dan makan pukul 5 sore. Setelah belajar, kedua anak sepakat memakai meja untuk membuat satu kartu sampai pukul 5, termasuk waktu merapikan alat. Pukul 4, alat belajar masih di meja. Apa rencana yang memenuhi semua kegiatan?
 
-**Kunci: C.** Urutan awal dipenuhi sebelum menambah giliran baru.
+- **A.** mulai membuat kartu di atas alat belajar, lalu rapikan semua setelah waktu makan
+- **B.** tunda merapikan alat belajar sampai besok supaya waktu kartu lebih panjang
+- **C.** rapikan alat belajar dahulu, buat kartu, dan sisakan waktu merapikan meja sebelum makan
+- **D.** buat kartu sampai pukul 5 tanpa menyiapkan meja makan
 
-## 83. Sulit
+**Kunci: C.** Kegiatan belajar telah selesai sehingga alatnya disimpan. Pembuatan kartu harus memberi waktu merapikan meja sebelum jadwal makan.
 
-Kelas ingin alat mudah dijangkau dan jalan tetap lapang. Tempat A rendah tetapi menutup pintu; B rendah dan tidak menutup jalan; C terlalu tinggi. Pilihan yang memenuhi dua syarat ialah ...
+## 83. Sulit — ID 67206
 
-A. semuanya
-B. C
-C. B
-D. A
+Guru meminta tempat kotak alat yang rendah, kering, dan tidak menutup pintu. A rendah dan kering tetapi menutup pintu. B rendah, kering, dan tidak menutup pintu. C rendah dan tidak menutup pintu, tetapi terkena air. D tinggi, kering, dan tidak menutup pintu. Mana yang memenuhi semua syarat?
 
-**Kunci: C.** Hanya B memenuhi jangkauan dan kelapangan jalan sekaligus.
+- **A.** A
+- **B.** C
+- **C.** B
+- **D.** D
 
-## 84. Sulit
+**Kunci: C.** B mudah dijangkau, kering, serta tidak menghalangi pintu. A gagal pada jalur, C pada kondisi kering, dan D pada jangkauan.
 
-Rafi sudah merapikan mainan lalu mengeluarkannya lagi untuk menghitung. Saat selesai menghitung, apa kewajibannya?
+## 84. Sulit — ID 67208
 
-A. mengembalikan lagi karena keadaan sudah berubah
-B. menutup pintu di atas mainan
-C. tidak perlu merapikan karena tadi sudah
-D. menyalahkan aturan
+Raka sudah mengembalikan balok ke kotak pada pagi hari. Siang ia memakai balok lagi dan selesai bermain sebelum makan. Aturan menyebut balok disimpan setiap selesai dipakai. Apa kesimpulan yang benar?
 
-**Kunci: A.** Kerapian sebelumnya tidak menggantikan kebutuhan merapikan setelah dipakai lagi.
+- **A.** penyimpanan pagi sudah memenuhi kegiatan pagi; balok harus disimpan lagi setelah pemakaian siang
+- **B.** aturan hanya berlaku pada pemakaian pertama dalam satu hari
+- **C.** balok boleh dibiarkan karena kotaknya telah digunakan pagi
+- **D.** aturan penyimpanan berhenti saat waktu makan tiba
 
-## 85. Sulit
+**Kunci: A.** Kata setiap menunjukkan kewajiban berulang setelah tiap selesai bermain. Pemakaian kembali menimbulkan tanggung jawab penyimpanan baru.
 
-Aturan meminta meja bersih pukul empat, tetapi lem belum kering dan guru meminta karya tidak dipindah dulu. Apa keputusan yang tepat?
+## 85. Sulit — ID 67210
 
-A. merobek karya agar cepat
-B. memindahkan karya meski dilarang
-C. menyembunyikan masalah
-D. meminta penyesuaian tempat atau waktu kepada guru
+Aturan rumah meminta buku disimpan di rak yang sama. Suatu hari buku diletakkan di meja lain. Esok anggota keluarga tidak menemukan buku tersebut. Apa langkah yang langsung memperbaiki akibat dan menjalankan aturan?
 
-**Kunci: D.** Dua arahan perlu diselaraskan melalui guru, bukan dilanggar sepihak.
+- **A.** buat label baru pada meja lain tanpa membahas aturan
+- **B.** hapus buku dari daftar agar tidak lagi dicari
+- **C.** ubah aturan tanpa mencari buku yang diperlukan
+- **D.** cari buku bersama, lalu kembalikan ke rak yang ditentukan
 
-## 86. Sulit
+**Kunci: D.** Kesalahan lokasi menyebabkan buku sulit ditemukan. Menemukan buku dan mengembalikannya ke tempat yang disepakati memperbaiki keadaan.
 
-Tiga anak menyampaikan laporan: A melihat lantai basah, B menebak Rani penyebabnya, C melihat Rani berada di kelas lain. Laporan yang pasti didukung pengamatan A ialah ...
+## 86. Sulit — ID 67212
 
-A. semua anak bersalah
-B. B sudah melihat pelakunya
-C. lantai basah
-D. Rani sengaja menumpahkan air
+Catatan A: saat bel berbunyi, Sari melihat dua tas menghalangi pintu. Catatan B: Riko menduga tas itu milik Nia. Catatan C: guru belum memeriksa nama pemilik. Apa informasi yang sudah pasti dari pengamatan A?
 
-**Kunci: C.** Pengamatan A hanya memastikan keadaan lantai, bukan pelaku atau niatnya.
+- **A.** kedua tas pasti milik Nia
+- **B.** pemilik tas sengaja melanggar aturan
+- **C.** dua tas menghalangi pintu ketika bel berbunyi
+- **D.** guru telah menentukan siapa pelakunya
 
-## 87. Sulit
+**Kunci: C.** Pengamatan A menyebut jumlah, lokasi, dan waktu. Kepemilikan dan niat belum diketahui, sehingga tidak dapat disimpulkan dari catatan tersebut.
 
-Dua syarat peminjaman: izin dan menjaga barang. Tono sudah meminta izin tetapi mencoret buku. Penilaian yang tepat ialah ...
+## 87. Sulit — ID 67214
 
-A. tidak satu pun terpenuhi
-B. izin membolehkan mencoret apa saja
-C. izin terpenuhi, perawatan barang belum
-D. semua syarat terpenuhi
+Tiga syarat tertulis untuk meminjam buku: izin, menjaga buku, dan kembali pada hari Jumat. Ari mendapat izin, menjaga buku dengan baik, tetapi belum mengembalikan hingga hari Jumat berakhir. Apa yang tersisa dari tanggung jawabnya?
 
-**Kunci: C.** Izin tidak menghapus tanggung jawab menjaga barang.
+- **A.** meminta izin awal sekali lagi lalu menyimpan buku tanpa batas
+- **B.** hanya menunjukkan bahwa buku tidak rusak
+- **C.** menghubungi pemilik atau petugas, menjelaskan keterlambatan, dan mengembalikan buku
+- **D.** mengubah catatan tanggal agar tampak tepat waktu
 
-## 88. Sulit
+**Kunci: C.** Dua syarat awal terpenuhi, tetapi batas waktu terlewati. Ari tetap perlu jujur, mengembalikan, dan mengikuti arahan pemilik mengenai keterlambatan.
 
-Aturan giliran sudah disepakati, tetapi anak yang mendapat giliran sedang meminta pertolongan karena sakit. Tindakan kelompok yang tepat ialah ...
+## 88. Sulit — ID 67216
 
-A. memberi tahu guru dan membahas penyesuaian giliran
-B. mengejeknya kehilangan giliran
-C. menyembunyikan keadaannya
-D. memaksanya bermain agar urutan tidak berubah
+Urutan bermain adalah Nia, Bimo, Dodi. Saat nama Nia dipanggil, ia merasa tidak sehat dan meminta bantuan pengasuh. Pengasuh sedang menanganinya. Bimo dan Dodi ingin bermain. Apa usul yang menjaga kesempatan Nia serta kegiatan lain?
 
-**Kunci: A.** Kesehatan ditangani dahulu dan perubahan dibicarakan melalui pendamping.
+- **A.** minta pengasuh membantu menyepakati penyesuaian giliran; Nia tidak langsung kehilangan kesempatan
+- **B.** paksa Nia bermain sekarang agar urutan tetap sama
+- **C.** hapus giliran Nia tanpa bertanya karena Bimo siap
+- **D.** hentikan seluruh kesempatan Bimo dan Dodi tanpa mempertimbangkan penyesuaian
 
-## 89. Sulit
+**Kunci: A.** Kesehatan perlu diutamakan. Aturan giliran dapat disesuaikan dengan bantuan pengasuh agar semua tetap memperoleh kesempatan yang wajar.
 
-Sari mengembalikan gunting ke tempat benar, tetapi ujungnya mengarah ke jalur lewat sesuai laporan guru. Apa tindak lanjutnya?
+## 89. Sulit — ID 67218
 
-A. memainkan gunting itu
-B. meminta arahan guru untuk menyimpan dengan posisi aman
-C. menganggap nama tempat cukup menjamin aman
-D. menyuruh adik membawanya berlari
+Pagi hari petugas memeriksa lima kartu di kotak. Siang dua kelompok memakai kartu bergantian. Sore kotak sudah tertutup, tetapi jumlah kartunya belum diperiksa lagi. Apa informasi yang diperlukan sebelum kotak dinyatakan lengkap?
 
-**Kunci: B.** Tempat dan posisi penyimpanan sama-sama perlu aman.
+- **A.** jumlah kartu pagi saja
+- **B.** jumlah kartu sesudah penggunaan terakhir
+- **C.** jumlah kelompok yang pernah menyentuh kotak
+- **D.** warna tutup kotak pada sore hari
 
-## 90. Sulit
+**Kunci: B.** Isi kotak dapat berubah saat dipakai. Pemeriksaan setelah penggunaan terakhir memberi informasi keadaan saat ini, bukan hanya keadaan pagi.
 
-Dua anak sama-sama membutuhkan buku yang sama. Ada dua waktu membaca dan keduanya belum memakai. Kesepakatan yang memenuhi kebutuhan ialah ...
+## 90. Sulit — ID 67220
 
-A. memberi dua giliran kepada yang paling keras
-B. menyimpan buku agar tak dipakai
-C. membagi satu giliran untuk masing-masing
-D. merobek buku menjadi dua
+Jadwal membaca: Rani mendapat sesi pagi, Bimo sesi siang. Guru mengizinkan Rani menunda sesi pagi karena ia sedang mengikuti kegiatan wajib lain, dengan syarat sesi Bimo tetap tersedia. Ada satu sesi kosong pada sore hari. Apa keputusan yang memenuhi izin tersebut?
 
-**Kunci: C.** Dua kesempatan dapat dibagi tanpa merusak buku.
+- **A.** Rani membaca siang dan Bimo kehilangan sesi
+- **B.** Bimo membaca pagi dan Rani siang meskipun sesi Bimo dipindah tanpa persetujuan
+- **C.** Bimo tetap membaca siang, Rani membaca pada sesi kosong sore
+- **D.** kedua anak membaca sore dengan satu buku pada waktu yang sama
 
-## 91. Sulit
+**Kunci: C.** Izin perubahan diberikan kepada Rani dengan syarat kesempatan Bimo dipertahankan. Sesi kosong sore dapat digunakan Rani tanpa mengubah giliran Bimo.
 
-Guru meminta laporan jujur dan tidak menuduh tanpa bukti. Kalimat yang memenuhi ialah ...
+## 91. Sulit — ID 67222
 
-A. “Ada krayon di lantai; saya belum tahu siapa yang menjatuhkan.”
-B. “Semua teman pasti bersalah.”
-C. “Murid baru pasti sengaja menjatuhkan.”
-D. “Tidak ada krayon,” meski melihatnya
+Papan menyebut “alat bersama dipakai bergantian”. Kelompok belum mengetahui kapan giliran berakhir. Dua anak mulai bertengkar karena mengira waktu giliran masing-masing berbeda. Usul apa membuat aturan lebih jelas?
 
-**Kunci: A.** Kalimat pertama menyebut pengamatan dan batas pengetahuan secara jujur.
+- **A.** sepakati tanda akhir atau lama giliran yang sama dengan bimbingan guru
+- **B.** ganti aturan menjadi siapa memegang alat terakhir boleh menyimpannya
+- **C.** biarkan waktu giliran ditentukan oleh perasaan pemegang alat saja
+- **D.** buat daftar nama tanpa menjelaskan kapan giliran berganti
 
-## 92. Sulit
+**Kunci: A.** Sumber salah paham adalah batas giliran yang tidak jelas. Penentuan tanda akhir atau durasi membantu aturan dapat dijalankan bersama.
 
-Aturan bersama ialah semua anak mendapat kesempatan bicara. Tiga anak sudah bicara, satu belum. Sebelum keputusan dibuat, kelompok perlu ...
+## 92. Sulit — ID 67224
 
-A. menawarkan kesempatan kepada anak yang belum bicara
-B. mengulang hanya pendapat ketua
-C. menganggap diam berarti selalu setuju
-D. menutup semua pembicaraan
+Dua anak sepakat mengembalikan buku pukul empat sore. Sebelum pukul empat, pemilik mengizinkan buku dikembalikan pukul lima. Buku dikembalikan pada pukul lima. Apa penilaian berdasarkan kesepakatan terbaru?
 
-**Kunci: A.** Kesempatan bicara perlu diberikan sebelum menyimpulkan persetujuan.
+- **A.** peminjam memenuhi waktu baru yang disetujui pemilik
+- **B.** peminjam pasti terlambat karena aturan tidak pernah dapat berubah
+- **C.** peminjam tidak perlu mengembalikan buku setelah mendapat izin tambahan
+- **D.** pemilik kehilangan haknya karena menyetujui perubahan
 
-## 93. Sulit
+**Kunci: A.** Kesepakatan berubah dengan izin pemilik sebelum batas lama. Pengembalian pukul lima sesuai batas baru, bukan alasan untuk menyimpan selamanya.
 
-Pagi kotak alat lengkap. Siang dipakai tiga kelompok. Untuk memastikan lengkap sebelum disimpan, apa yang dibutuhkan?
+## 93. Sulit — ID 67226
 
-A. menanyakan warna kotak
-B. hanya mengandalkan pemeriksaan pagi
-C. memeriksa isi setelah pemakaian terakhir
-D. menghitung kelompok tanpa memeriksa alat
+Rani lupa mengembalikan kartu bersama sehingga kelompok berikutnya tidak dapat memakainya. Guru memberi dua tujuan perbaikan: kartu dikembalikan, dan Rani mengingat tempat penyimpanan. Tindakan mana sesuai?
 
-**Kunci: C.** Keadaan dapat berubah setelah dipakai, sehingga perlu pemeriksaan terbaru.
+- **A.** Rani tidak boleh belajar lagi meskipun kartu sudah kembali
+- **B.** Rani mengembalikan kartu tetapi merusak label tempatnya
+- **C.** Rani mengembalikan kartu dan menggunakan pengingat untuk menyimpannya setelah dipakai
+- **D.** kelompok berikutnya harus mencari kartu sendiri tanpa bantuan
 
-## 94. Sulit
+**Kunci: C.** Perbaikan yang wajar berkaitan dengan masalah dan tujuan aturan. Mengembalikan kartu memulihkan kesempatan kelompok lain; pengingat membantu mencegah lupa kembali.
 
-Aturan meminta botol tertutup dan meja kering. Botol sudah tertutup, tetapi tumpahan lama belum dibersihkan. Penilaian yang tepat ialah ...
+## 94. Sulit — ID 67228
 
-A. keduanya pasti terpenuhi
-B. tumpahan tidak berkaitan dengan meja
-C. satu syarat terpenuhi, meja masih perlu dikeringkan
-D. botol harus dibuka lagi
+Aturan setelah kegiatan di meja: tutup botol minum dan lap meja apabila ada tumpahan. Botol sudah tertutup, tetapi tumpahan lama masih ada. Apa penilaian dan langkah tepat ketika meja aman dibersihkan sesuai arahan?
 
-**Kunci: C.** Menutup botol tidak otomatis menghilangkan tumpahan sebelumnya.
+- **A.** kedua syarat terpenuhi; tidak perlu memeriksa air yang tertinggal
+- **B.** buka botol kembali agar kedua tugas dimulai bersamaan
+- **C.** syarat botol terpenuhi; lap tumpahan sesuai arahan
+- **D.** lap meja, lalu biarkan botol terbuka
 
-## 95. Sulit
+**Kunci: C.** Menutup botol mencegah tumpahan baru tetapi tidak menghilangkan air yang sudah tumpah. Kewajiban mengeringkan meja masih perlu diselesaikan dengan aman.
 
-Rina lupa menaruh buku pada rak yang tepat. Ia sudah tahu letaknya kini. Perbaikan yang paling langsung ialah ...
+## 95. Sulit — ID 67230
 
-A. memindahkan buku ke rak benar dan mengecek label
-B. menghapus label agar tak terlihat salah
-C. membuat rak lain berantakan
-D. menuduh pembaca berikutnya
+Tio diizinkan membawa buku ke ruang keluarga asalkan dikembalikan utuh ke rak. Ia selesai membaca dan mengembalikan ke rak, tetapi melihat halaman robek ketika dipakai. Apa yang perlu dilakukannya?
 
-**Kunci: A.** Kesalahan penyimpanan diperbaiki pada buku yang salah letak.
+- **A.** beri tahu pemilik atau pengasuh tentang keadaan halaman dan bicarakan perbaikannya
+- **B.** anggap tugas lengkap karena buku sudah kembali ke rak
+- **C.** pindahkan buku ke rak lain agar kerusakan tidak diketahui
+- **D.** mengambil halaman robek dari buku lain tanpa membicarakan masalah
 
-## 96. Sulit
+**Kunci: A.** Letak pengembalian sudah benar, tetapi kondisi buku masih perlu dilaporkan. Menjaga barang termasuk menyampaikan kerusakan yang diketahui.
 
-Satu aturan baru menyulitkan teman yang belum bisa menjangkau rak. Tujuan aturan ialah menjaga alat rapi untuk semua. Usul yang sejalan ialah ...
+## 96. Sulit — ID 67232
 
-A. membiarkan alat berserakan
-B. mengecualikan teman itu dari semua kegiatan
-C. memaksanya memanjat
-D. membahas rak aman yang terjangkau atau bantuan yang jelas
+Di rumah A, anak merapikan mainan sebelum makan malam. Di rumah B, anak merapikan mainan sebelum tidur. Keduanya mempunyai tempat penyimpanan yang aman dan waktu yang jelas. Apa kesimpulan yang tepat?
 
-**Kunci: D.** Tujuan kerapian dipertahankan sambil menyesuaikan kebutuhan pengguna.
+- **A.** hanya rumah A memiliki aturan karena waktunya lebih awal
+- **B.** hanya rumah B memiliki aturan karena dekat waktu tidur
+- **C.** aturan salah jika tidak sama dengan rumah lain
+- **D.** kedua rumah memiliki aturan yang dapat menjaga kerapian, dengan waktu berbeda
 
-## 97. Sulit
+**Kunci: D.** Tujuan kedua aturan adalah merapikan mainan. Waktu dapat disesuaikan dengan kegiatan keluarga masing-masing tanpa menyatakan salah satu pasti buruk.
 
-Dua catatan berbeda: meja rapi pagi, berantakan setelah menggambar siang. Apa kesimpulan yang tepat?
+## 97. Sulit — ID 67234
 
-A. catatan pagi pasti bohong
-B. keduanya bisa benar karena waktunya berbeda
-C. kegiatan siang pasti tidak terjadi
-D. meja tidak pernah rapi
+Seorang saudara lebih besar mengatakan bahwa aturan permainan mewajibkan anak kelas satu mengambil benda di tempat tinggi tanpa bantuan. Rina merasa tidak aman dan orang dewasa tepercaya ada di rumah. Apa yang harus dilakukan Rina?
 
-**Kunci: B.** Perubahan kegiatan dapat mengubah keadaan meja.
+- **A.** ikuti saja karena semua aturan buatan saudara harus dijalankan
+- **B.** menolak tindakan yang tidak aman dan meminta bantuan orang dewasa tepercaya untuk memeriksa aturan
+- **C.** minta anak lain melakukan tugas yang sama tanpa pendamping
+- **D.** sembunyikan aturan dari orang dewasa agar permainan tidak berhenti
 
-## 98. Sulit
+**Kunci: B.** Aturan tidak boleh dijadikan alasan untuk menempatkan anak dalam keadaan berbahaya. Rina berhak berhenti dan mencari bantuan orang dewasa.
 
-Murid ingin cepat pulang, tetapi guru meminta alat diperiksa dahulu. Tindakan yang menunjukkan tanggung jawab ialah ...
+## 98. Sulit — ID 67236
 
-A. menuduh teman sudah memeriksa
-B. berlari pergi tanpa izin
-C. menyembunyikan alat yang belum diperiksa
-D. memeriksa sesuai arahan lalu pulang pada waktunya
+Catatan pagi menyebut semua buku sudah rapi. Catatan siang menyebut buku berserakan setelah kelompok membaca. Petugas menyatakan kedua catatan dibuat ketika keadaan tersebut terlihat. Apa kesimpulan yang dapat diambil?
 
-**Kunci: D.** Pemeriksaan diselesaikan sebelum meninggalkan tugas.
+- **A.** catatan pagi pasti tidak benar karena keadaan siang berbeda
+- **B.** buku harus selalu berserakan jika pernah digunakan
+- **C.** catatan siang tidak mungkin benar karena buku telah disimpan pagi
+- **D.** kedua catatan dapat benar; pemakaian siang mengubah keadaan dan buku perlu dirapikan lagi
 
-## 99. Sulit
+**Kunci: D.** Kedua catatan merujuk waktu berbeda. Keadaan dapat berubah sesudah penggunaan sehingga aturan pengembalian perlu diterapkan lagi.
 
-Seno berkata “Aku sudah minta maaf, jadi tidak perlu mengembalikan mainan.” Tanggapan yang benar ialah ...
+## 99. Sulit — ID 67238
 
-A. mainan boleh disimpan selamanya
-B. semua aturan pinjam berhenti
-C. pemilik kehilangan hak setelah mendengar maaf
-D. permintaan maaf tidak menggantikan kewajiban mengembalikan
+Anak boleh memakai ruang baca jika sudah mendapat izin dan tidak mengganggu pembaca lain. Dodi mendapat izin, tetapi bermain dengan suara keras saat orang lain membaca. Apa penjelasan yang tepat?
 
-**Kunci: D.** Perbaikan mencakup ucapan dan tindakan yang masih diperlukan.
+- **A.** izin memakai ruang menggantikan seluruh aturan kenyamanan
+- **B.** Dodi belum mendapat izin walaupun petugas telah mengizinkan
+- **C.** pembaca lain harus meninggalkan ruang karena Dodi datang terakhir
+- **D.** hak memakai ruang telah diberikan; kewajiban menjaga kenyamanan pembaca tetap berlaku
 
-## 100. Sulit
+**Kunci: D.** Izin memberi Dodi kesempatan memakai ruang, bukan kebebasan mengganggu orang lain. Ia perlu menyesuaikan kegiatan dengan aturan kenyamanan.
 
-Untuk memakai ruang, kelompok harus mendapat izin dan tidak menghalangi pintu. Kelompok sudah mendapat izin, tetapi tas menutup pintu. Apa yang harus dilakukan?
+## 100. Sulit — ID 67240
 
-A. menghapus tanda pintu
-B. memindahkan tas agar dua syarat terpenuhi
-C. menganggap izin membolehkan pintu tertutup tas
-D. menambah tas agar rata
+Untuk memakai ruang keluarga, kakak dan adik sepakat memilih kegiatan lewat pembicaraan, meletakkan barang pada tempat yang aman, dan merapikannya ketika selesai. Mana rencana yang memenuhi ketiganya?
 
-**Kunci: B.** Izin dan keselamatan jalur merupakan syarat berbeda yang harus dipenuhi bersama.
+- **A.** bahas pilihan bersama, gunakan tempat yang menghalangi pintu, lalu simpan perlengkapan
+- **B.** bahas pilihan bersama, gunakan tempat aman, lalu simpan perlengkapan
+- **C.** pilih kegiatan hanya oleh kakak, gunakan tempat aman, lalu simpan perlengkapan
+- **D.** bahas pilihan bersama, gunakan tempat aman, lalu tinggalkan perlengkapan sampai besok
+
+**Kunci: B.** Rencana pertama memenuhi cara memilih, keselamatan penggunaan ruang, dan tanggung jawab setelah kegiatan. Setiap pilihan lain mengabaikan satu ketentuan.

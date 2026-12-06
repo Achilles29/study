@@ -7,3 +7,11 @@
 5. [Kurasi](KURASI.json), [bukti impor](import-receipt.json), [status pemeriksaan](review.json), [checksum](impor.csv.sha256).
 6. [Kurikulum](../../../koding-dan-kecerdasan-artifisial.md), [riset](../../RESEARCH-TAHAP-4.md), [ringkasan tahap](../../TAHAP-4.md), [katalog mapel](../README.md).
 7. Kesulitan editorial belum dikalibrasi pada peserta atau seleksi olimpiade tertentu. Pilihan ganda melengkapi praktik pemrograman visual, penggunaan AI yang didampingi, dan proyek.
+
+
+<!-- shared-language-20261204-320 -->
+
+## Sinkronisasi ID bersama — tahap 320
+
+1. 60 baris direkonsiliasi dengan revisi ID yang sama dalam paket sumber; 40 baris lain tidak berubah pada tahap ini. Kumulatif 60 ID materi ini telah tercakup audit melalui paket sumber.
+2. Tidak menambah soal atau mengubah cakupan kelas, tingkat kesulitan, maupun posisi kunci. [Bukti per ID](SHARED-LANGUAGE-20261204-320.json); [naskah sinkron](SOAL-DAN-PEMBAHASAN.md).

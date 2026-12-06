@@ -1,931 +1,932 @@
-# Pameran — kelas 8 SMP
+# Pameran — naskah sinkron
 
-## 1. Mudah
+60 dari 100 baris materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Kelas akan memamerkan karya bertema kehidupan di kebun. Memilih karya dan menyusun hubungannya dengan tema termasuk kegiatan ....
+## 1. Mudah — ID 73080
 
-A. menghitung nada lagu
-B. kurasi pameran
-C. menghapus semua sketsa
-D. mengganti nama pembuat
+Siswa dari tiga kelompok membuat banyak karya tentang lingkungan sekolah. Panitia memilih beberapa karya sesuai tema, menentukan hubungannya, dan menyiapkan urutan pajang. Kegiatan merancang pilihan dan hubungan karya itu disebut ...
 
-**Kunci: B.** Kurasi membantu memilih dan menghubungkan karya sesuai gagasan pameran, sambil menghargai identitas dan konteksnya.
+- **A.** Membuat sketsa karya baru.
+- **B.** Kurasi pameran.
+- **C.** Mencampur warna dasar.
+- **D.** Mereproduksi semua karya tanpa memilih.
 
-## 2. Mudah
+**Kunci: B.** Kurasi adalah kegiatan menyeleksi dan menata karya berdasarkan gagasan serta konteks pameran. Pembuatan karya dan reproduksi memiliki tujuan berbeda.
 
-Label di samping karya mencantumkan nama pembuat. Informasi itu menjawab ....
+## 2. Mudah — ID 73082
 
-A. siapa yang membuat karya
-B. apakah semua orang akan suka
-C. berapa umur seluruh bahan
-D. berapa banyak pengunjung pasti datang
+Sebuah label pameran berisi “Burung di Taman — karya Kelompok Melati — kolase kertas”. Keterangan mana menunjukkan identitas pembuat?
 
-**Kunci: A.** Nama pembuat menjelaskan identitas yang perlu dihargai. Label tersebut tidak menjamin tanggapan pengunjung atau menjelaskan seluruh bahan.
+- **A.** Kelompok Melati.
+- **B.** Burung di Taman.
+- **C.** Kolase kertas.
+- **D.** Pameran kelas.
 
-## 3. Mudah
+**Kunci: A.** Nama kelompok menjelaskan siapa yang membuat. Burung di Taman adalah judul, sedangkan kolase kertas menjelaskan teknik dan bahan.
+
+## 3. Mudah — ID 73084
 
 Dua karya mempunyai judul sama tetapi pembuat berbeda. Agar tidak tertukar, label perlu ....
 
-A. membedakan identitas pembuat dan karya secara jelas
-B. menganggap kedua karya satu benda
-C. memberi nama rekaan
-D. menghapus salah satu nama tanpa izin
+- **A.** membedakan identitas pembuat dan karya secara jelas
+- **B.** menganggap kedua karya satu benda
+- **C.** memberi nama rekaan
+- **D.** menghapus salah satu nama tanpa izin
 
 **Kunci: A.** Judul saja tidak selalu unik. Keterangan pembuat atau nomor karya membantu membedakan karya dengan tepat.
 
-## 4. Mudah
+## 4. Mudah — ID 73086
 
-Karya kecil yang rapuh ditempatkan di tepi meja yang mudah tersenggol. Hal yang perlu ditinjau ialah ....
+Panitia menempatkan model rumah dari kertas di tepi meja, dekat tempat pengunjung berbelok. Model mudah tersenggol. Apa penyesuaian yang sebaiknya dibahas dengan guru?
 
-A. jumlah huruf judul
-B. warna sepatu pengunjung
-C. keamanan penempatan dengan pendamping
-D. tinggi nada musik
+- **A.** Meletakkan model di lantai jalur pengunjung agar lebih dekat.
+- **B.** Mengganti semua label menjadi lebih besar tanpa mengubah letak model.
+- **C.** Memindahkan ke tempat stabil yang mudah dilihat tetapi tidak berada di jalur orang lewat.
+- **D.** Mendaftarkan model sebagai karya paling utama agar pengunjung tidak perlu berhati-hati.
 
-**Kunci: C.** Kondisi penempatan berhubungan dengan risiko karya tersenggol. Perubahan dibantu pendamping tanpa menyimpulkan bahan aman hanya dari bentuknya.
+**Kunci: C.** Karya rapuh memerlukan letak sesuai kondisi dan ruang pengunjung. Penyesuaian perlu menjaga keterlihatan serta keamanan dengan pendampingan.
 
-## 5. Mudah
+## 5. Mudah — ID 73088
 
-Tema pameran tertulis pada pengantar. Tujuannya ialah ....
+Pameran berjudul “Dari Sampah Menjadi Karya” memuat kolase, patung kertas, dan kerajinan dari kardus bekas. Apa fungsi judul tema tersebut?
 
-A. menggantikan seluruh karya
-B. membantu pengunjung memahami gagasan penghubung karya
-C. menyamakan semua selera pengunjung
-D. menentukan nilai dari harga bahan
+- **A.** Menetapkan semua karya harus berukuran sama.
+- **B.** Menjelaskan gagasan yang menghubungkan karya-karya berbeda.
+- **C.** Menjelaskan harga jual setiap karya.
+- **D.** Menggantikan setiap label karya sehingga identitas pembuat tidak perlu ditulis.
 
-**Kunci: B.** Tema memberi arah membaca hubungan karya, tetapi pengunjung tetap dapat mempunyai tanggapan beragam.
+**Kunci: B.** Tema memberi gambaran hubungan karya yang dipilih. Identitas dan rincian setiap karya tetap perlu dicantumkan.
 
-## 6. Mudah
+## 6. Mudah — ID 73090
 
 Foto karya akan dimasukkan ke katalog kelas. Sikap yang tepat ialah ....
 
-A. anggap semua foto bebas tanpa bertanya
-B. minta izin pembuat dan tulis identitas sesuai kesepakatan
-C. ganti judul diam-diam
-D. hapus nama lalu akui milik panitia
+- **A.** anggap semua foto bebas tanpa bertanya
+- **B.** minta izin pembuat dan tulis identitas sesuai kesepakatan
+- **C.** ganti judul diam-diam
+- **D.** hapus nama lalu akui milik panitia
 
 **Kunci: B.** Izin dan identitas menghargai pembuat. Dokumentasi tidak membenarkan penghilangan asal karya.
 
-## 7. Mudah
+## 7. Mudah — ID 73092
 
-Jalur pengunjung tidak boleh tertutup meja pamer. Yang perlu diperiksa ialah ....
+Dalam maket pameran, satu meja ditempatkan tepat di jalur masuk. Meja itu masih dapat dipindahkan dengan bantuan guru. Apa perbaikan yang mendukung akses pengunjung?
 
-A. merek pensil
-B. jumlah cat merah
-C. ruang lewat yang disepakati bersama pendamping
-D. judul karya terpanjang
+- **A.** Tambahkan meja di sisi lain sehingga jalur lebih sempit.
+- **B.** Ubah warna label tanpa membebaskan ruang lewat.
+- **C.** Atur meja di tempat yang tidak menghalangi jalur lalu periksa kembali akses masuk.
+- **D.** Pindahkan tanda masuk ke tengah meja tanpa mengubah jalur.
 
-**Kunci: C.** Tata pamer mempertimbangkan orang yang lewat selain tempat benda. Pemeriksaan ruang dilakukan pada kondisi nyata.
+**Kunci: C.** Tata pamer mempertimbangkan keterlihatan karya dan kelancaran pengunjung. Menghilangkan hambatan harus dilakukan bersama pendamping.
 
-## 8. Mudah
+## 8. Mudah — ID 73094
 
-Katalog sederhana dapat membantu pengunjung ....
+Pengunjung ingin mencari judul, pembuat, dan bahan sebuah karya, tetapi saat itu tidak sedang berada di ruang pameran. Bahan yang dapat membantu adalah ...
 
-A. mengenali karya dan informasi yang dicatat
-B. menggantikan izin foto
-C. menjamin semua karya terjual
-D. mengubah warna asli karya
+- **A.** Katalog yang memuat informasi karya tersebut.
+- **B.** Catatan peminjaman alat tulis tanpa daftar karya.
+- **C.** Daftar jadwal pelajaran yang tidak memuat pameran.
+- **D.** Denah kosong tanpa nama atau keterangan karya.
 
-**Kunci: A.** Katalog menyimpan informasi pengenal dan konteks. Ia bukan jaminan penjualan, perubahan warna, atau izin otomatis.
+**Kunci: A.** Katalog memberikan informasi pengenal dan konteks karya untuk pembaca. Ia tidak menggantikan izin penggunaan foto atau pengamatan semua sisi karya.
 
-## 9. Mudah
+## 9. Mudah — ID 73096
 
-Sebelum memasang karya teman, panitia perlu mengetahui ....
+Seorang teman meminjamkan kerajinan dengan bagian yang mudah lepas. Sebelum menempatkannya, panitia perlu menanyakan ...
 
-A. lagu favorit semua penonton
-B. jumlah pengikut akun temannya
-C. nilai rapor temannya
-D. cara penanganan dan izin yang sesuai
+- **A.** Harga semua kerajinan lain pada pameran.
+- **B.** Jumlah komentar yang ingin diterima pembuat.
+- **C.** Warna taplak meja tanpa membahas penanganan.
+- **D.** Cara memegang dan memajang yang disepakati pembuat bersama guru.
 
-**Kunci: D.** Penanganan bergantung karya, bahan, serta kesepakatan pembuat dan pendamping, bukan informasi pribadi yang tidak terkait.
+**Kunci: D.** Kebutuhan penanganan berbeda menurut karya dan bahan. Penjelasan pembuat dan pendamping membantu mencegah perubahan atau kerusakan.
 
-## 10. Mudah
+## 10. Mudah — ID 73098
 
-Label “kolase kertas” memberi informasi tentang ....
+Pada label tertulis “Kolase dari potongan kain”. Apa yang dapat diketahui dari frasa itu?
 
-A. waktu tempuh ke sekolah
-B. jumlah pengunjung
-C. asal semua pembuat
-D. teknik dan bahan yang dipakai
+- **A.** Judul karya beserta tanggal pameran.
+- **B.** Jumlah pengunjung yang telah melihatnya.
+- **C.** Ukuran seluruh karya dalam sentimeter.
+- **D.** Teknik penyusunan tempelan dan bahan kain.
 
-**Kunci: D.** Kolase mengacu pada penyusunan tempelan, dan kertas menyebut bahan. Keduanya berbeda dari identitas atau jadwal.
+**Kunci: D.** Kolase ialah susunan bahan tempel pada bidang; potongan kain menjelaskan bahan yang digunakan. Informasi lain belum disebut.
 
-## 11. Mudah
+## 11. Mudah — ID 73100
 
 Panitia menyimpan daftar karya yang dipinjam. Manfaatnya ialah ....
 
-A. mengubah judul semua karya
-B. membantu mencatat penerimaan dan pengembalian
-C. membuat karya tidak mungkin rusak
-D. menetapkan selera penonton
+- **A.** mengubah judul semua karya
+- **B.** membantu mencatat penerimaan dan pengembalian
+- **C.** membuat karya tidak mungkin rusak
+- **D.** menetapkan selera penonton
 
 **Kunci: B.** Daftar membantu tanggung jawab pengelolaan, tetapi perawatan dan pemeriksaan kondisi tetap diperlukan.
 
-## 12. Mudah
+## 12. Mudah — ID 73102
 
-Karya dipilih karena mempunyai hubungan dengan tema, bukan karena pembuatnya teman dekat. Sikap itu menunjukkan ....
+Panitia memilih karya untuk pameran “Kehidupan Air”. Sebelum membuka daftar nama pembuat, mereka membaca tema dan keterangan setiap karya. Mengapa cara itu lebih sesuai tujuan?
 
-A. larangan membahas tema
-B. kewajiban memilih karya paling mahal
-C. penolakan semua karya teman
-D. pemilihan berdasarkan kriteria karya
+- **A.** Karya yang pembuatnya tidak dikenal otomatis tidak layak.
+- **B.** Hanya karya dengan bahan paling mahal yang boleh dipilih.
+- **C.** Nama pembuat harus dihapus dari label setelah karya dipilih.
+- **D.** Pemilihan berangkat dari hubungan karya dengan tema, bukan kedekatan dengan pembuat.
 
-**Kunci: D.** Kriteria yang relevan memberi alasan pemilihan yang dapat dibahas, bukan mengandalkan kedekatan pribadi.
+**Kunci: D.** Kriteria isi berkaitan langsung dengan tujuan pameran. Identitas tetap dihargai pada label, tetapi kedekatan pribadi tidak menjadi dasar pemilihan.
 
-## 13. Mudah
+## 13. Mudah — ID 73104
 
-Pengunjung ingin tahu mengapa dua karya diletakkan berdampingan. Panitia dapat ....
+Dua gambar di panel pertama menunjukkan taman pada musim kering dan taman setelah hujan. Pengunjung bertanya mengapa keduanya diletakkan berdekatan. Jawaban kurator yang sesuai ialah ...
 
-A. menilai pakaian pengunjung
-B. menjelaskan hubungan yang menjadi alasan penataan
-C. menjawab bahwa semua pilihan tidak boleh ditanya
-D. mengarang riwayat pembuat
+- **A.** Bahan dan teknik kedua gambar pasti sama karena berdekatan.
+- **B.** Karya dikelompokkan agar pengunjung dapat membandingkan dua keadaan pada tema taman.
+- **C.** Kedua gambar pasti dibuat pada hari yang sama.
+- **D.** Semua pengunjung harus menyukai salah satu gambar lebih daripada yang lain.
 
-**Kunci: B.** Penjelasan hubungan karya membantu membaca keputusan kurasi. Alasannya perlu sesuai karya dan tujuan penataan.
+**Kunci: B.** Susunan berdekatan dapat membantu membandingkan isi. Keterangan yang diberikan tidak membuktikan kesamaan pembuat, waktu atau teknik.
 
-## 14. Mudah
+## 14. Mudah — ID 73106
 
 Lampu membuat pantulan menutupi gambar pada bingkai. Yang layak diuji bersama pendamping ialah ....
 
-A. mengganti nama pembuat
-B. penataan cahaya atau sudut pajang
-C. menambah teks di belakang bingkai
-D. menghapus label bahan
+- **A.** mengganti nama pembuat
+- **B.** penataan cahaya atau sudut pajang
+- **C.** menambah teks di belakang bingkai
+- **D.** menghapus label bahan
 
 **Kunci: B.** Pantulan merupakan masalah keterlihatan. Penataan cahaya/sudut dapat diuji tanpa mengubah isi karya sembarangan.
 
-## 15. Mudah
+## 15. Mudah — ID 73108
 
-Pada pameran proses, sketsa dan karya akhir disertai tanggal. Tanggal membantu ....
+Di panel seorang pembuat terdapat sketsa awal, sketsa revisi, dan karya akhir. Panitia memberi keterangan tahap serta tanggal yang telah dipastikan. Apa tujuan keterangan itu?
 
-A. membuktikan karya lama selalu buruk
-B. mengetahui harga bahan pasti
-C. menentukan selera semua orang
-D. menelusuri urutan perkembangan
+- **A.** Menentukan bahwa karya dengan tanggal terbaru selalu paling baik.
+- **B.** Membuktikan semua karya dibuat dalam satu hari.
+- **C.** Menggantikan kebutuhan menunjukkan gambar yang sebenarnya.
+- **D.** Membantu pengunjung mengikuti perkembangan karya dari awal sampai akhir.
 
-**Kunci: D.** Urutan waktu membantu melihat perubahan proses. Tua-muda versi tidak otomatis menentukan mutu.
+**Kunci: D.** Tahap dan tanggal membantu membaca urutan proses. Tidak setiap karya lama lebih buruk atau baru lebih baik; penilaian memerlukan tujuan dan bukti.
 
-## 16. Mudah
+## 16. Mudah — ID 73110
 
-Buku tanggapan sebaiknya mengajak pengunjung ....
+Teman melihat lukisan dengan banyak garis lengkung dan warna biru. Tanggapan yang baik dalam buku pengunjung adalah ...
 
-A. menulis hinaan agar ramai
-B. menilai pribadi pembuat
-C. menyalin data pribadi semua pengunjung
-D. menyebut pengamatan dan alasan dengan hormat
+- **A.** “Pembuatnya pasti orang yang tidak suka diam.”
+- **B.** “Semua pengunjung pasti merasa persis seperti saya.”
+- **C.** “Saya tidak akan menanggapi unsur karya, hanya menilai orangnya.”
+- **D.** “Garis lengkung membuat lukisan ini terasa bergerak bagi saya.”
 
-**Kunci: D.** Pengamatan dan alasan bermanfaat bagi pembelajaran karya. Penghormatan dan pembatasan data pribadi tetap penting.
+**Kunci: D.** Tanggapan pertama menyebut unsur rupa yang diamati serta pengalaman pribadi secara hormat. Ia tidak menebak sifat pembuat atau pengalaman semua pengunjung.
 
-## 17. Mudah
+## 17. Mudah — ID 73112
 
-Judul karya belum dikonfirmasi kepada pembuat. Sebelum mencetak label, panitia sebaiknya ....
+Panitia menerima karya tanpa judul pada daftar awal. Di lembar lama ada dua calon judul. Sebelum label dicetak, bagaimana judul dipilih?
 
-A. memastikan judul yang disetujui
-B. menyalin judul karya lain
-C. mengarang judul lalu menyebutnya judul asli
-D. menghapus identitas tanpa memberi tahu
+- **A.** Konfirmasi kepada pembuat dan catat judul yang telah disetujui.
+- **B.** Pilih judul lebih panjang tanpa bertanya.
+- **C.** Gunakan judul karya teman karena gambarnya mirip.
+- **D.** Cetak dua judul sebagai dua karya yang berbeda.
 
-**Kunci: A.** Label perlu informasi yang tepat dan disepakati. Ketidakpastian diselesaikan dengan konfirmasi, bukan karangan.
+**Kunci: A.** Label perlu sesuai informasi karya dan kesepakatan pembuat. Dua calon judul belum membuktikan ada dua karya atau judul yang benar.
 
-## 18. Mudah
+## 18. Mudah — ID 73114
 
-Benda tiga dimensi dapat mempunyai sisi yang tidak tampak dari depan. Penataan dapat mempertimbangkan ....
+Pengunjung akan mengamati model rumah tiga dimensi yang bagian sampingnya juga berisi hiasan. Dalam rancangan tata pamer, hal apa yang perlu diperhatikan?
 
-A. memaksa pengunjung memegang semua karya
-B. menganggap hanya sisi depan yang ada
-C. kesempatan melihat sisi relevan dengan tetap aman
-D. menaruhnya di jalur sempit
+- **A.** Tempel semua sisi model ke dinding sehingga hanya atap terlihat.
+- **B.** Anggap foto dari depan sudah memperlihatkan seluruh hiasan sisi.
+- **C.** Sediakan kesempatan melihat sisi yang relevan tanpa mengharuskan pengunjung menyentuh karya atau menghalangi jalan.
+- **D.** Arahkan semua pengunjung mengangkat model secara bergiliran tanpa pengawasan.
 
-**Kunci: C.** Rupa tiga dimensi dapat perlu sudut lihat berbeda. Penataan menjaga akses pengamatan tanpa mengharuskan sentuhan atau menghalangi jalan.
+**Kunci: C.** Penempatan objek tiga dimensi dapat mempertimbangkan berbagai sudut pengamatan. Keselamatan karya dan akses orang tetap diperhatikan.
 
-## 19. Mudah
+## 19. Mudah — ID 73116
 
 Panitia menempel nomor pada label, bukan pada permukaan karya yang mudah rusak. Tujuannya ialah ....
 
-A. menghapus nama pembuat
-B. mengenali karya sambil menjaga kondisinya
-C. mengubah nomor menjadi bagian asli karya
-D. membuat semua karya sama
+- **A.** menghapus nama pembuat
+- **B.** mengenali karya sambil menjaga kondisinya
+- **C.** mengubah nomor menjadi bagian asli karya
+- **D.** membuat semua karya sama
 
 **Kunci: B.** Sistem pengenal perlu membantu pencatatan dengan cara yang sesuai bahan dan kesepakatan penanganan.
 
-## 20. Mudah
+## 20. Mudah — ID 73118
 
 Satu karya belum masuk pameran karena ruang terbatas. Penjelasan yang adil ialah ....
 
-A. anggap karya yang tidak dipilih selalu salah
-B. sampaikan kriteria dan batas ruang tanpa merendahkan pembuat
-C. rahasiakan semua kriteria
-D. sebut pembuatnya tidak berbakat
+- **A.** anggap karya yang tidak dipilih selalu salah
+- **B.** sampaikan kriteria dan batas ruang tanpa merendahkan pembuat
+- **C.** rahasiakan semua kriteria
+- **D.** sebut pembuatnya tidak berbakat
 
 **Kunci: B.** Tidak dipilih dalam satu pameran tidak sama dengan kegagalan pribadi. Kriteria dan kendala perlu dijelaskan secara hormat.
 
-## 21. Mudah
+## 21. Mudah — ID 73120
 
-Pengantar menyebut “karya tentang lingkungan sekitar”. Contoh yang langsung terkait ialah ....
+Pameran “Suasana Sekitar Rumah” meminta karya yang memperlihatkan pengalaman di lingkungan tempat tinggal. Calon karya mana paling langsung mendukung tema berdasarkan keterangannya?
 
-A. nomor telepon rekaan
-B. gambar pengalaman di taman sekolah
-C. daftar harga alat tanpa karya
-D. jadwal pelajaran tanpa kaitan
+- **A.** Kartu latihan mencampur warna tanpa hubungan dengan lingkungan rumah.
+- **B.** Kolase yang menggambarkan halaman dan kegiatan tetangga.
+- **C.** Daftar alat gambar yang tidak disertai karya.
+- **D.** Gambar pola acak dengan keterangan bahwa temanya luar angkasa.
 
-**Kunci: B.** Pengalaman taman sekolah berkaitan dengan lingkungan sekitar. Bahan informasi lain tidak langsung mewakili tema tanpa konteks tambahan.
+**Kunci: B.** Kolase halaman dan kegiatan tetangga secara jelas terkait lingkungan tempat tinggal. Karya lain tidak mempunyai hubungan yang disebut dengan tema itu.
 
-## 22. Mudah
+## 22. Mudah — ID 73122
 
 Sesudah pameran, karya pinjaman perlu ....
 
-A. dibagikan kepada pengunjung tanpa izin
-B. diubah namanya menjadi milik panitia
-C. dikembalikan sesuai catatan dan kesepakatan
-D. ditinggal di luar ruangan
+- **A.** dibagikan kepada pengunjung tanpa izin
+- **B.** diubah namanya menjadi milik panitia
+- **C.** dikembalikan sesuai catatan dan kesepakatan
+- **D.** ditinggal di luar ruangan
 
 **Kunci: C.** Tanggung jawab pengelolaan mencakup pengembalian kepada pihak yang berhak serta pemeriksaan yang disepakati.
 
-## 23. Mudah
+## 23. Mudah — ID 73124
 
 Pameran kelas tidak harus menyeragamkan semua karya karena ....
 
-A. tema berarti semua benda harus identik
-B. semua pembuat harus punya selera tunggal
-C. keragaman bentuk dapat dibaca melalui gagasan penghubung
-D. bahan mahal wajib sama
+- **A.** tema berarti semua benda harus identik
+- **B.** semua pembuat harus punya selera tunggal
+- **C.** keragaman bentuk dapat dibaca melalui gagasan penghubung
+- **D.** bahan mahal wajib sama
 
 **Kunci: C.** Tema dapat menghubungkan karya berbeda, bukan menghapus perbedaan bentuk, bahan atau pengalaman pembuat.
 
-## 24. Mudah
+## 24. Mudah — ID 73126
 
 Satu label sulit dibaca karena tertutup pot tanaman. Revisi yang terkait ialah ....
 
-A. tambah tanaman di depan huruf
-B. ganti semua karya
-C. atur kembali letak label atau penghalangnya
-D. hapus nama pembuat
+- **A.** tambah tanaman di depan huruf
+- **B.** ganti semua karya
+- **C.** atur kembali letak label atau penghalangnya
+- **D.** hapus nama pembuat
 
 **Kunci: C.** Masalah ada pada keterlihatan label. Menata penghalang atau posisi menanggapi kebutuhan itu secara langsung.
 
-## 25. Mudah
+## 25. Mudah — ID 73128
 
 Pengunjung diberi petunjuk “lihat tanpa menyentuh” pada karya rapuh. Maksud petunjuk itu ialah ....
 
-A. tidak boleh melihat karya
-B. semua karya pasti berbahaya
-C. mengamati sambil menjaga karya sesuai aturan pameran
-D. pengunjung harus menebak tanpa mendekat
+- **A.** tidak boleh melihat karya
+- **B.** semua karya pasti berbahaya
+- **C.** mengamati sambil menjaga karya sesuai aturan pameran
+- **D.** pengunjung harus menebak tanpa mendekat
 
 **Kunci: C.** Petunjuk membatasi cara interaksi, bukan melarang pengamatan atau menyatakan semua benda berbahaya.
 
-## 26. Mudah
+## 26. Mudah — ID 73130
 
 Catatan kondisi dibuat saat karya diterima. Fungsinya ialah ....
 
-A. menilai harga pembuat
-B. menjadi acuan pemeriksaan saat dikembalikan
-C. membuktikan karya tidak akan berubah
-D. menggantikan semua perlindungan
+- **A.** menilai harga pembuat
+- **B.** menjadi acuan pemeriksaan saat dikembalikan
+- **C.** membuktikan karya tidak akan berubah
+- **D.** menggantikan semua perlindungan
 
 **Kunci: B.** Catatan awal membantu membandingkan kondisi kemudian. Ia melengkapi perawatan, bukan menjamin tidak ada perubahan.
 
-## 27. Mudah
+## 27. Mudah — ID 73132
 
-Panitia ingin pengunjung mengenali bahan yang berbeda. Pengelompokan awal yang relevan ialah ....
+Panitia ingin pengunjung membandingkan sifat tiga bahan karya: kertas, kain, dan tanah liat. Label karya sudah mencatat bahan sebenarnya. Cara menata kelompok yang paling sesuai ialah ...
 
-A. berdasarkan nomor sepatu
-B. berdasarkan warna tas pembuat
-C. berdasarkan tinggi badan pembuat
-D. berdasarkan bahan yang benar-benar digunakan
+- **A.** Kelompokkan berdasarkan panjang nama pembuat.
+- **B.** Susun berdasarkan urutan harga tanpa informasi bahan.
+- **C.** Samakan keterangan semua karya menjadi kertas agar terlihat rapi.
+- **D.** Kelompokkan karya berdasarkan bahan, sambil memberi keterangan bila karya memakai campuran.
 
-**Kunci: D.** Kriteria bahan harus merujuk karya. Sifat pribadi pembuat tidak menjawab tujuan pengelompokan.
+**Kunci: D.** Pengelompokan perlu mengikuti tujuan membandingkan bahan. Karya campuran tetap dijelaskan secara jujur.
 
-## 28. Mudah
+## 28. Mudah — ID 73134
 
 Satu karya dibuat tiga anak. Label yang jujur perlu ....
 
-A. menulis nama panitia sebagai satu-satunya pembuat
-B. mengakui ketiga pembuat sesuai kesepakatan
-C. menganggap karya bersama tanpa pembuat
-D. memilih nama yang paling terkenal saja
+- **A.** menulis nama panitia sebagai satu-satunya pembuat
+- **B.** mengakui ketiga pembuat sesuai kesepakatan
+- **C.** menganggap karya bersama tanpa pembuat
+- **D.** memilih nama yang paling terkenal saja
 
 **Kunci: B.** Kerja bersama tetap mempunyai pembuat yang perlu diakui, tanpa mengarang atau menghilangkan kontribusi.
 
-## 29. Mudah
+## 29. Mudah — ID 73136
 
-Denah pameran membantu panitia merencanakan ....
+Panitia menggunakan gambar kotak-kotak pada kertas untuk merencanakan tempat karya, meja, dan jalur pengunjung sebelum pameran. Gambar rencana ruang itu disebut ...
 
-A. warna asli setiap foto pasti
-B. letak karya dan jalur pengunjung
-C. semua tafsir pengunjung
-D. nilai semua karya secara otomatis
+- **A.** Label identitas karya.
+- **B.** Denah pameran.
+- **C.** Katalog bahan.
+- **D.** Sketsa proses pembuatan sebuah karya.
 
-**Kunci: B.** Denah memberi model ruang. Ia tidak menentukan semua pengalaman atau penilaian pengunjung.
+**Kunci: B.** Denah memetakan penempatan dan jalur di ruang pameran. Label dan katalog memberi informasi karya, bukan rencana ruang secara langsung.
 
-## 30. Mudah
+## 30. Mudah — ID 73138
 
-Setelah penataan selesai, panitia berjalan mengikuti jalur pengunjung untuk ....
+Sesudah karya diletakkan, panitia berdiri di jalur yang akan digunakan pengunjung. Mereka memeriksa apakah label terbaca dan karya terlihat tanpa harus masuk area terlarang. Kegiatan itu berguna untuk ...
 
-A. menganggap tidak ada lagi kebutuhan revisi
-B. menghitung karya tanpa melihat tempatnya
-C. menguji keterlihatan, urutan, dan kelancaran jalur
-D. menghapus semua aturan pameran
+- **A.** Menentukan jumlah pengunjung yang pasti datang.
+- **B.** Menggantikan semua informasi pembuat pada label.
+- **C.** Menilai tata letak dari posisi pengguna sebelum pembukaan.
+- **D.** Membuktikan seluruh karya pasti disukai.
 
-**Kunci: C.** Uji dari posisi pengguna dapat menemukan masalah yang tidak terlihat dari meja perencanaan.
+**Kunci: C.** Uji dari tempat pengunjung membantu menemukan hambatan keterlihatan dan akses. Ia tidak memprediksi selera atau jumlah pengunjung secara pasti.
 
-## 31. Sedang
+## 31. Sedang — ID 73140
 
-Empat gambar bertema taman dan dua model bertema rumah tersedia. Pameran hanya bertema taman. Kriteria pemilihan yang langsung terkait ialah ....
+Panitia pameran “Perubahan Taman” mendapat empat karya: P gambar taman sebelum dibersihkan; Q kolase taman setelah dirawat; R gambar rumah tanpa keterangan taman; S gambar alat musik. Jika perlu dua karya yang menunjukkan perubahan taman, pilih ...
 
-A. harga lem
-B. hubungan isi karya dengan taman
-C. jumlah pengikut akun
-D. ukuran sepatu pembuat
+- **A.** P dan R.
+- **B.** P dan Q.
+- **C.** Q dan S.
+- **D.** R dan S.
 
-**Kunci: B.** Kriteria tema menelaah isi atau gagasan karya. Faktor pribadi dan harga alat tidak langsung menjawab kesesuaian itu.
+**Kunci: B.** P dan Q menampilkan dua keadaan taman yang berbeda dan relevan dengan alur tema. R serta S tidak memiliki hubungan yang disebut dengan perubahan taman.
 
-## 32. Sedang
+## 32. Sedang — ID 73142
 
 Karya A dan B mempunyai label tertukar, tetapi posisi pada denah sudah sesuai. Perbaikan paling terarah ialah ....
 
-A. pindah semua karya tanpa memeriksa label
-B. tukar kembali label sesuai daftar karya
-C. hapus kedua label
-D. ganti judul kedua karya dengan nama baru
+- **A.** pindah semua karya tanpa memeriksa label
+- **B.** tukar kembali label sesuai daftar karya
+- **C.** hapus kedua label
+- **D.** ganti judul kedua karya dengan nama baru
 
 **Kunci: B.** Kesalahan dinyatakan pada pasangan label. Membetulkannya mempertahankan penataan yang sudah sesuai.
 
-## 33. Sedang
+## 33. Sedang — ID 73144
 
 Dua gambar sama-sama tentang sungai, tetapi satu menampilkan air bersih dan satu banyak sampah. Menaruh berdampingan dapat membantu ....
 
-A. menetapkan semua sungai selalu kotor
-B. menghapus perbedaan isi
-C. membuktikan kedua pembuat orang yang sama
-D. membandingkan dua keadaan dalam tema yang sama
+- **A.** menetapkan semua sungai selalu kotor
+- **B.** menghapus perbedaan isi
+- **C.** membuktikan kedua pembuat orang yang sama
+- **D.** membandingkan dua keadaan dalam tema yang sama
 
 **Kunci: D.** Hubungan tema sama dan keadaan berbeda dapat menjadi alasan kurasi. Penataan tidak membuktikan identitas pembuat atau keadaan semua sungai.
 
-## 34. Sedang
+## 34. Sedang — ID 73146
 
 Daftar memuat enam karya, tetapi di ruang hanya lima. Sebelum menutup pencatatan, panitia perlu ....
 
-A. menganggap satu karya hilang tanpa pemeriksaan
-B. cocokkan nomor dan catatan penerimaan untuk menelusuri satu selisih
-C. menyalahkan pengunjung tertentu
-D. mengganti enam menjadi lima tanpa mencari
+- **A.** menganggap satu karya hilang tanpa pemeriksaan
+- **B.** cocokkan nomor dan catatan penerimaan untuk menelusuri satu selisih
+- **C.** menyalahkan pengunjung tertentu
+- **D.** mengganti enam menjadi lima tanpa mencari
 
 **Kunci: B.** Selisih memerlukan penelusuran. Belum ada bukti apakah satu belum diterima, salah catat, berada di tempat lain atau mengalami masalah lain.
 
-## 35. Sedang
+## 35. Sedang — ID 73148
 
 Label A judul benar tetapi nama pembuat salah. Label B nama benar tetapi bahan salah. Rencana yang tepat ialah ....
 
-A. hapus identitas keduanya
-B. tukar judul keduanya pasti cukup
-C. A pastikan nama, B pastikan bahan; pertahankan bagian yang benar
-D. ganti semua dengan informasi rekaan
+- **A.** hapus identitas keduanya
+- **B.** tukar judul keduanya pasti cukup
+- **C.** A pastikan nama, B pastikan bahan; pertahankan bagian yang benar
+- **D.** ganti semua dengan informasi rekaan
 
 **Kunci: C.** Perbaikan mengikuti kekurangan masing-masing dan menggunakan konfirmasi. Menukar bagian yang sudah benar tidak otomatis memperbaiki data lain.
 
-## 36. Sedang
+## 36. Sedang — ID 73150
 
 Pameran proses menampilkan tiga versi, tanggal 2, 5, 8 November. Bila urutan waktu yang dituju, susunan yang sesuai ialah ....
 
-A. 2–5–8 November
-B. 8–2–5 November
-C. urutan apa pun selalu menunjukkan awal ke akhir
-D. 5–8–2 November
+- **A.** 2–5–8 November
+- **B.** 8–2–5 November
+- **C.** urutan apa pun selalu menunjukkan awal ke akhir
+- **D.** 5–8–2 November
 
 **Kunci: A.** Urutan kronologis membaca tanggal lebih awal menuju lebih akhir. Susunan lain dapat dipilih untuk tujuan lain, tetapi bukan urutan yang diminta.
 
-## 37. Sedang
+## 37. Sedang — ID 73152
 
 Satu karya dipinjam tanpa izin difoto. Katalog akan dipotret untuk dibagikan. Langkah yang tepat ialah ....
 
-A. konfirmasi izin dokumentasi lebih dahulu atau gunakan cara yang disetujui
-B. anggap izin memajang selalu sama dengan izin membagikan foto
-C. menghapus nama agar izin tidak perlu
-D. memotret diam-diam
+- **A.** konfirmasi izin dokumentasi lebih dahulu atau gunakan cara yang disetujui
+- **B.** anggap izin memajang selalu sama dengan izin membagikan foto
+- **C.** menghapus nama agar izin tidak perlu
+- **D.** memotret diam-diam
 
 **Kunci: A.** Izin memajang tidak otomatis mencakup semua bentuk dokumentasi atau pembagian. Kesepakatan perlu diperjelas sebelum bertindak.
 
-## 38. Sedang
-
-Panel lebar 12 petak memuat dua karya lebar 4 masing-masing, sela 2, serta tepi kiri/kanan 1. Rancangan itu ....
-
-
-![Ilustrasi soal](gambar/038-1.png)
+## 38. Sedang — ID 73154
 
 
 
-A. menyisakan 2 petak
-B. tepat muat
-C. kelebihan 2 petak
-D. tidak dapat dihitung
+![Ilustrasi soal](gambar/panel-12.png)
 
-**Kunci: B.** Total 4+4+2+1+1=12. Sela dan kedua tepi termasuk kebutuhan ruang.
+ Panel baru tetap selebar 12 petak, tetapi sela harus diperlebar dari 2 menjadi 3 petak. Tepi kiri dan kanan tetap. Karya A tidak boleh diperkecil, sedangkan lebar Karya B boleh disesuaikan. Berapa lebar terbesar Karya B agar tetap muat?
 
-## 39. Sedang
+- **A.** Empat petak.
+- **B.** Tiga petak.
+- **C.** Dua petak.
+- **D.** Lima petak.
 
-Pengunjung belum tahu mana sketsa dan mana karya akhir. Tambahan label yang paling membantu ialah ....
+**Kunci: B.** Diagram menunjukkan A lebar4, tepi1+1. Dengan sela baru3, bagian tetap memakai4+2+3=9 petak. Tersisa12−9=3 petak untuk B.
 
-A. tahap proses beserta urutan yang sudah diperiksa
-B. jumlah pengunjung kemarin
-C. nilai rapor pembuat
-D. merek meja
+## 39. Sedang — ID 73156
 
-**Kunci: A.** Tahap proses menjawab perbedaan status karya. Keterangan itu diverifikasi dengan pembuat atau catatan, bukan ditebak dari kerapian saja.
+Dua gambar berjudul sama milik satu pembuat. Gambar pertama menjadi rancangan yang masih memuat garis bantu; gambar kedua merupakan hasil akhir yang telah dikonfirmasi. Kedua gambar akan diletakkan berdampingan. Label tambahan apa yang memperjelas hubungannya?
 
-## 40. Sedang
+- **A.** Tulis “sketsa awal” dan “karya akhir” pada gambar yang sesuai.
+- **B.** Tulis kedua-duanya sebagai karya akhir karena judul sama.
+- **C.** Hapus judul pertama agar dianggap karya berbeda pembuat.
+- **D.** Beri nomor yang sama lalu tidak perlu keterangan tahap.
+
+**Kunci: A.** Keterangan tahap membantu pengunjung memahami hubungan proses dan hasil. Perbedaan itu didukung konfirmasi, bukan ditebak hanya dari penampilan.
+
+## 40. Sedang — ID 73158
 
 Tema pameran “Jejak Hujan” memuat gambar, cetak, dan model. Keragaman teknik itu dapat dipertahankan jika ....
 
-A. hanya karya paling mahal diberi label
-B. semua karya dipaksa memakai bahan identik
-C. semua judul dihapus
-D. hubungan setiap karya dengan tema dapat dijelaskan
+- **A.** hanya karya paling mahal diberi label
+- **B.** semua karya dipaksa memakai bahan identik
+- **C.** semua judul dihapus
+- **D.** hubungan setiap karya dengan tema dapat dijelaskan
 
 **Kunci: D.** Tema dapat menghubungkan teknik berbeda. Hubungan gagasan lebih relevan daripada menyeragamkan bahan tanpa alasan.
 
-## 41. Sedang
+## 41. Sedang — ID 73160
 
 Karya besar menutup karya kecil dari jalur utama. Penataan yang dapat diuji ialah ....
 
-A. tambah penghalang di depan keduanya
-B. ubah letak atau tinggi pajang sesuai pendampingan agar keduanya terlihat
-C. biarkan karena besar selalu lebih penting
-D. hapus label karya kecil
+- **A.** tambah penghalang di depan keduanya
+- **B.** ubah letak atau tinggi pajang sesuai pendampingan agar keduanya terlihat
+- **C.** biarkan karena besar selalu lebih penting
+- **D.** hapus label karya kecil
 
 **Kunci: B.** Penataan perlu memberi kesempatan pengamatan sesuai rancangan. Ukuran besar tidak otomatis memberi hak menutupi karya lain.
 
-## 42. Sedang
+## 42. Sedang — ID 73162
 
 Panitia ingin membandingkan bahan alami dan bahan buatan. Satu karya memakai keduanya. Label yang teliti ialah ....
 
-A. tentukan dari nama pembuat
-B. sebut campuran bahan sesuai yang digunakan
-C. anggap semua bahan sama
-D. paksa memilih satu sambil menghapus bahan lain
+- **A.** tentukan dari nama pembuat
+- **B.** sebut campuran bahan sesuai yang digunakan
+- **C.** anggap semua bahan sama
+- **D.** paksa memilih satu sambil menghapus bahan lain
 
 **Kunci: B.** Karya campuran tidak perlu dipalsukan agar masuk satu kelompok tunggal. Label atau pengelompokan dapat menjelaskan sifat campurannya.
 
-## 43. Sedang
+## 43. Sedang — ID 73164
 
 Dua tamu memberi tafsir berbeda pada bentuk yang sama. Panitia sebaiknya ....
 
-A. mengganti nama pembuat menurut tafsir
-B. melarang semua tanggapan
-C. mengajak menunjukkan unsur karya yang mendasari tafsir masing-masing
-D. menetapkan hanya tamu paling keras yang benar
+- **A.** mengganti nama pembuat menurut tafsir
+- **B.** melarang semua tanggapan
+- **C.** mengajak menunjukkan unsur karya yang mendasari tafsir masing-masing
+- **D.** menetapkan hanya tamu paling keras yang benar
 
 **Kunci: C.** Perbedaan tafsir dapat dibahas dengan bukti visual dan alasan. Itu berbeda dari kesalahan fakta label yang perlu dikonfirmasi.
 
-## 44. Sedang
+## 44. Sedang — ID 73166
 
 Pameran dibuka pukul 09.00. Penataan 30 menit dan pemeriksaan akhir 15 menit harus selesai sebelum buka, berurutan tanpa jeda. Mulai paling lambat ialah ....
 
-A. 08.30
-B. 09.00
-C. 08.15
-D. 08.45
+- **A.** 08.30
+- **B.** 09.00
+- **C.** 08.15
+- **D.** 08.45
 
 **Kunci: C.** Dua kegiatan perlu 45 menit. Mundur 45 menit dari 09.00 menghasilkan 08.15.
 
-## 45. Sedang
+## 45. Sedang — ID 73168
 
-Keterangan “bahan daur ulang” belum menyebut bahan sebenarnya. Jika tujuan belajar membandingkan bahan, tambahan yang berguna ialah ....
+Pada pameran bahan sekitar, label sebuah model hanya berbunyi “bahan bekas”. Pembuat mengonfirmasi bahwa model dibuat dari karton kemasan dan kain bekas. Apa perbaikan yang paling berguna bagi pengunjung yang ingin membandingkan bahan?
 
-A. jumlah teman pembuat
-B. nama bahan yang dipakai beserta proses relevan yang diperiksa
-C. warna seragam panitia
-D. harga tiket kota lain
+- **A.** Ubah label menjadi “bahan terbaik” tanpa rincian.
+- **B.** Sebutkan karton kemasan dan kain bekas sesuai konfirmasi pembuat.
+- **C.** Tulis salah satu bahan saja tanpa mengakui bahan lainnya.
+- **D.** Sebut semua bahan lain yang ada di ruang pamer walau tidak dipakai model.
 
-**Kunci: B.** Keterangan spesifik membantu membandingkan bahan, bukan sekadar satu label luas. Proses tidak boleh dikarang tanpa catatan.
+**Kunci: B.** Keterangan spesifik menjelaskan bahan sebenarnya yang dipakai dalam karya. Label umum tidak menunjukkan perbedaan material yang ingin dibandingkan.
 
-## 46. Sedang
+## 46. Sedang — ID 73170
 
 Kurator kelas memilih karya berdasarkan tema, tetapi belum memeriksa kondisi pajang. Kekurangan yang perlu dikerjakan ialah ....
 
-A. ubah tema agar kondisi tak perlu diperiksa
-B. periksa kebutuhan penanganan dan tempat bersama pendamping
-C. pilih hanya karya paling disukai sendiri
-D. tempel apa pun dengan lem langsung
+- **A.** ubah tema agar kondisi tak perlu diperiksa
+- **B.** periksa kebutuhan penanganan dan tempat bersama pendamping
+- **C.** pilih hanya karya paling disukai sendiri
+- **D.** tempel apa pun dengan lem langsung
 
 **Kunci: B.** Kesesuaian tema dan kelayakan penanganan adalah pertimbangan berbeda. Satu terpenuhi belum menggantikan pemeriksaan yang lain.
 
-## 47. Sedang
+## 47. Sedang — ID 73172
 
 Nomor karya pada katalog 12, sedangkan label tertulis 21. Judul dan nama pembuat sama. Sebelum mengubah, panitia sebaiknya ....
 
-A. menganggap dua nomor berbeda pasti dua karya
-B. pilih angka lebih besar
-C. cocokkan dengan daftar induk lalu selaraskan kedua media
-D. hapus nama yang sudah benar
+- **A.** menganggap dua nomor berbeda pasti dua karya
+- **B.** pilih angka lebih besar
+- **C.** cocokkan dengan daftar induk lalu selaraskan kedua media
+- **D.** hapus nama yang sudah benar
 
 **Kunci: C.** Daftar induk membantu menentukan nomor acuan. Kesamaan judul/nama memberi petunjuk untuk memeriksa, bukan dasar mengarang nomor baru.
 
-## 48. Sedang
+## 48. Sedang — ID 73174
 
 Satu karya belum dipilih karena memerlukan ruang yang tidak tersedia. Cara menyimpan catatan keputusan ialah ....
 
-A. sebut kendala ruang dan kriteria, bukan menyebut karya buruk
-B. klaim bahan pasti jelek tanpa memeriksa
-C. tulis pembuat tidak pandai
-D. hapus judul agar keputusan tak terlacak
+- **A.** sebut kendala ruang dan kriteria, bukan menyebut karya buruk
+- **B.** klaim bahan pasti jelek tanpa memeriksa
+- **C.** tulis pembuat tidak pandai
+- **D.** hapus judul agar keputusan tak terlacak
 
 **Kunci: A.** Keputusan dibatasi konteks pameran dan ruang. Mutu pribadi atau bahan tidak disimpulkan dari kendala yang berbeda.
 
-## 49. Sedang
+## 49. Sedang — ID 73176
 
 Urutan tiga panel ingin menunjukkan masalah, upaya, lalu harapan. Kartu berisi taman kotor, gotong royong, taman terawat. Susunan yang sesuai ialah ....
 
-A. gotong royong–terawat–kotor
-B. kotor–gotong royong–terawat
-C. kotor–terawat–gotong royong
-D. terawat–kotor–gotong royong
+- **A.** gotong royong–terawat–kotor
+- **B.** kotor–gotong royong–terawat
+- **C.** kotor–terawat–gotong royong
+- **D.** terawat–kotor–gotong royong
 
 **Kunci: B.** Tiga gambar dipetakan ke keadaan masalah, tindakan upaya, dan kondisi harapan. Ini urutan gagasan pameran yang diberikan, bukan bukti dokumentasi kejadian nyata.
 
-## 50. Sedang
+## 50. Sedang — ID 73178
 
 Panitia mengganti letak satu karya dan memperbesar label sekaligus. Pengunjung lebih cepat menemukan namanya. Kesimpulan yang tepat ialah ....
 
-A. pasti ukuran saja penyebab
-B. pasti letak saja penyebab
-C. hasil membaik pada gabungan perubahan, pengaruh letak dan ukuran belum terpisah
-D. hasil tidak boleh dicatat
+- **A.** pasti ukuran saja penyebab
+- **B.** pasti letak saja penyebab
+- **C.** hasil membaik pada gabungan perubahan, pengaruh letak dan ukuran belum terpisah
+- **D.** hasil tidak boleh dicatat
 
 **Kunci: C.** Perbaikan dapat dicatat, tetapi dua perubahan bersama belum mengisolasi satu sebab. Uji lanjutan dapat menjaga satu kondisi.
 
-## 51. Sedang
+## 51. Sedang — ID 73180
 
 Enam karya dipinjam. Empat sudah kembali dengan tanda terima. Informasi yang perlu ditelusuri ialah ....
 
-A. ubah daftar awal menjadi empat
-B. status dua karya yang belum tercatat kembali
-C. nyatakan dua karya rusak tanpa bukti
-D. anggap enam sudah kembali karena pameran selesai
+- **A.** ubah daftar awal menjadi empat
+- **B.** status dua karya yang belum tercatat kembali
+- **C.** nyatakan dua karya rusak tanpa bukti
+- **D.** anggap enam sudah kembali karena pameran selesai
 
 **Kunci: B.** Selisih dua adalah kebutuhan pelacakan. Belum ada bukti mengenai kondisi atau keberadaan selain ketiadaan catatan kembali.
 
-## 52. Sedang
+## 52. Sedang — ID 73182
 
 Karya sentuh untuk pembelajaran mempunyai izin disentuh pada bagian tertentu. Petunjuk yang tepat ialah ....
 
-A. jelaskan bagian dan cara interaksi yang disetujui pendamping serta pembuat
-B. sembunyikan aturan
-C. izinkan semua bagian semua karya disentuh
-D. samakan dengan karya lain yang dilarang disentuh
+- **A.** jelaskan bagian dan cara interaksi yang disetujui pendamping serta pembuat
+- **B.** sembunyikan aturan
+- **C.** izinkan semua bagian semua karya disentuh
+- **D.** samakan dengan karya lain yang dilarang disentuh
 
 **Kunci: A.** Izin khusus tidak berlaku otomatis untuk semua bagian atau semua karya. Informasi perlu membatasi interaksi sesuai kesepakatan.
 
-## 53. Sedang
+## 53. Sedang — ID 73184
 
-Pada denah, panah menunjukkan arah berkeliling, bukan arah hadap setiap karya. Untuk memastikan muka karya terlihat dari jalur, panitia masih perlu ....
+Pada denah pameran, panah menunjukkan pengunjung menuju panel A dari kiri, lalu ke panel B dari kanan. Denah belum menampilkan sisi depan kedua panel. Apa yang belum dapat dipastikan?
 
-A. hanya menghitung panah
-B. menghapus semua label
-C. menganggap semua muka pasti menghadap panah
-D. petunjuk arah hadap atau uji penempatan
+- **A.** Bahwa panah menunjukkan urutan perjalanan A lalu B.
+- **B.** Bahwa pengunjung menuju A dari kiri sesuai denah.
+- **C.** Bahwa panel B tercantum setelah A pada rute.
+- **D.** Apakah muka setiap karya dapat dilihat dari jalur yang diarahkan panah.
 
-**Kunci: D.** Arah perjalanan dan arah hadap benda adalah informasi berbeda. Legenda membatasi apa yang ditunjukkan panah.
+**Kunci: D.** Jalur gerak pengunjung dan arah hadap karya adalah informasi berbeda. Denah perjalanan saja belum menunjukkan sisi karya yang akan terlihat.
 
-## 54. Sedang
+## 54. Sedang — ID 73186
 
 Katalog menyebut satu karya “gambar pensil”, padahal pembuat mengonfirmasi menggunakan arang. Langkah yang tepat ialah ....
 
-A. pertahankan karena sama-sama hitam
-B. perbarui bahan sesuai konfirmasi dan cocokkan label
-C. ubah nama pembuat
-D. anggap semua alat hitam adalah pensil
+- **A.** pertahankan karena sama-sama hitam
+- **B.** perbarui bahan sesuai konfirmasi dan cocokkan label
+- **C.** ubah nama pembuat
+- **D.** anggap semua alat hitam adalah pensil
 
 **Kunci: B.** Warna tampak tidak menentukan alat/bahan. Konfirmasi pembuat membetulkan fakta proses yang salah.
 
-## 55. Sedang
+## 55. Sedang — ID 73188
 
 Pengantar pameran ingin menjelaskan alasan pemilihan, bukan daftar semua alat. Kalimat yang sesuai ialah ....
 
-A. ketiga karya menunjukkan perubahan taman dari pengalaman pembuat yang berbeda
-B. judul terdiri dari tiga kata
-C. semua pensil dibeli pada toko sama
-D. meja panitia berjumlah dua
+- **A.** ketiga karya menunjukkan perubahan taman dari pengalaman pembuat yang berbeda
+- **B.** judul terdiri dari tiga kata
+- **C.** semua pensil dibeli pada toko sama
+- **D.** meja panitia berjumlah dua
 
 **Kunci: A.** Kalimat kunci menghubungkan isi karya dan tujuan kurasi. Informasi logistik dapat dicatat di tempat lain sesuai kebutuhannya.
 
-## 56. Sedang
+## 56. Sedang — ID 73190
 
 Pameran menargetkan label terbaca pada jarak yang disepakati. Dua label belum diuji dari jarak itu meski terlihat bagus di layar. Langkah berikut ialah ....
 
-A. hapus nama pembuat agar lebih singkat
-B. uji ukuran cetak dalam kondisi pemakaian
-C. hitung warna layar saja
-D. langsung nyatakan lulus
+- **A.** hapus nama pembuat agar lebih singkat
+- **B.** uji ukuran cetak dalam kondisi pemakaian
+- **C.** hitung warna layar saja
+- **D.** langsung nyatakan lulus
 
 **Kunci: B.** Tampilan layar dekat belum membuktikan keterbacaan label tercetak dari jarak penggunaan.
 
-## 57. Sedang
+## 57. Sedang — ID 73192
 
 Dalam satu kelompok tema, dua karya hampir menutupi satu sama lain. Perbaikan yang menjaga keduanya ialah ....
 
-A. hapus identitas karya belakang
-B. anggap karya depan selalu utama
-C. tutup satu sepenuhnya
-D. uji jarak atau penataan baru agar hubungan tema dan keterlihatan tetap ada
+- **A.** hapus identitas karya belakang
+- **B.** anggap karya depan selalu utama
+- **C.** tutup satu sepenuhnya
+- **D.** uji jarak atau penataan baru agar hubungan tema dan keterlihatan tetap ada
 
 **Kunci: D.** Keterkaitan tema tidak mengharuskan tumpang tindih yang menyembunyikan. Alternatif susunan diuji pada kebutuhan dua karya.
 
-## 58. Sedang
+## 58. Sedang — ID 73194
 
 Catatan pengunjung “warna gelap pada bagian bawah membuat suasana terasa berat” merupakan ....
 
-A. keterangan bahan yang terverifikasi
-B. fakta pasti perasaan pembuat
-C. tafsir yang mempunyai alasan visual untuk dibahas
-D. bukti semua pengunjung merasakan sama
+- **A.** keterangan bahan yang terverifikasi
+- **B.** fakta pasti perasaan pembuat
+- **C.** tafsir yang mempunyai alasan visual untuk dibahas
+- **D.** bukti semua pengunjung merasakan sama
 
 **Kunci: C.** Pengamat menghubungkan unsur warna/letak dengan tanggapannya. Itu belum membuktikan niat pembuat atau pengalaman semua orang.
 
-## 59. Sedang
+## 59. Sedang — ID 73196
 
-Dua karya dicetak dalam katalog dengan foto berbeda terang, tetapi aslinya belum dibandingkan. Apa yang perlu dibatasi?
+Foto karya P diambil di bawah cahaya kekuningan, foto Q di bawah cahaya putih. Pada foto, P tampak lebih hangat warnanya. Mengapa katalog sebaiknya tidak langsung menyatakan warna asli kedua karya berbeda persis seperti foto?
 
-A. jumlah karya yang tercatat dua
-B. klaim perbedaan warna asli hanya dari foto dengan kondisi berbeda
-C. keberadaan dua foto
-D. identitas judul yang sudah dikonfirmasi
+- **A.** Warna yang tampak pada foto selalu identik dengan warna benda dalam semua kondisi.
+- **B.** Pencahayaan pengambilan foto dapat memengaruhi warna tampak; perlu pembanding sepadan atau melihat karya asli.
+- **C.** Karya P pasti terbuat dari bahan berbeda karena cahaya foto berbeda.
+- **D.** Semua foto tidak dapat memberi informasi visual sama sekali.
 
-**Kunci: B.** Perbedaan pencahayaan foto dapat memengaruhi warna tampak. Data lain yang sudah dikonfirmasi tidak perlu dihapus karena batas itu.
+**Kunci: B.** Foto mendokumentasikan tampilan pada kondisi tertentu. Pencahayaan berbeda dapat memengaruhi perbandingan, sehingga warna asli perlu diperiksa melalui bukti yang lebih sesuai.
 
-## 60. Sedang
+## 60. Sedang — ID 73198
 
 Panitia menerima karya baru sesudah denah dibuat. Sebelum menambahkannya, perlu ....
 
-A. menghapus karya lain tanpa catatan
-B. periksa kesesuaian tema, izin, kondisi dan ruang pada rancangan terbaru
-C. memberi nomor yang sama dengan karya lama
-D. menaruhnya di jalur keluar karena kosong
+- **A.** menghapus karya lain tanpa catatan
+- **B.** periksa kesesuaian tema, izin, kondisi dan ruang pada rancangan terbaru
+- **C.** memberi nomor yang sama dengan karya lama
+- **D.** menaruhnya di jalur keluar karena kosong
 
 **Kunci: B.** Penambahan memengaruhi beberapa kebutuhan kurasi serta pengelolaan. Denah dan daftar perlu mencerminkan keadaan baru dengan identitas jelas.
 
-## 61. Sulit
+## 61. Sulit — ID 98880
 
 Pameran mempunyai karya halus yang tidak boleh disentuh dan contoh tekstur terpisah yang memang disediakan untuk diraba sesuai pengawasan. Tanda keduanya tampak mirip. Beberapa pengunjung mengira semua permukaan boleh disentuh. Panitia ingin memberi pengalaman tekstur tanpa membahayakan karya.
 
 Revisi yang paling sesuai ialah ....
 
-A. bedakan tanda serta posisi interaksi
-B. menghapus semua pengawasan karena ada sampel
-C. menyalahkan pengunjung tanpa memperbaiki tanda
-D. mengizinkan menyentuh seluruh karya
+- **A.** bedakan tanda serta posisi interaksi
+- **B.** menghapus semua pengawasan karena ada sampel
+- **C.** menyalahkan pengunjung tanpa memperbaiki tanda
+- **D.** mengizinkan menyentuh seluruh karya
 
 **Kunci: A.** Dua jenis interaksi perlu dikomunikasikan jelas melalui beberapa petunjuk yang konsisten.
 
-## 62. Sulit
+## 62. Sulit — ID 98882
 
 Pameran mempunyai karya halus yang tidak boleh disentuh dan contoh tekstur terpisah yang memang disediakan untuk diraba sesuai pengawasan. Tanda keduanya tampak mirip. Beberapa pengunjung mengira semua permukaan boleh disentuh. Panitia ingin memberi pengalaman tekstur tanpa membahayakan karya.
 
 Mengapa pengalaman raba tidak harus dilakukan pada karya asli?
 
-A. semua karya asli pasti tidak bertekstur
-B. menyentuh selalu dilarang di semua pameran
-C. sampel otomatis sama dengan seluruh karya
-D. sampel memberi pengalaman terbatas
+- **A.** semua karya asli pasti tidak bertekstur
+- **B.** menyentuh selalu dilarang di semua pameran
+- **C.** sampel otomatis sama dengan seluruh karya
+- **D.** sampel memberi pengalaman terbatas
 
 **Kunci: D.** Pilihan pengalaman dapat disediakan tanpa menyamakan sampel dengan benda utama.
 
-## 63. Sulit
+## 63. Sulit — ID 98884
 
 Pameran mempunyai karya halus yang tidak boleh disentuh dan contoh tekstur terpisah yang memang disediakan untuk diraba sesuai pengawasan. Tanda keduanya tampak mirip. Beberapa pengunjung mengira semua permukaan boleh disentuh. Panitia ingin memberi pengalaman tekstur tanpa membahayakan karya.
 
 Apa yang perlu diuji setelah tanda diganti?
 
-A. hanya apakah warna tanda disukai
-B. jumlah foto ruangan
-C. harga bahan sampel
-D. uji tindakan yang dipahami pengunjung
+- **A.** hanya apakah warna tanda disukai
+- **B.** jumlah foto ruangan
+- **C.** harga bahan sampel
+- **D.** uji tindakan yang dipahami pengunjung
 
 **Kunci: D.** Uji menyasar keputusan penggunaan yang sebelumnya keliru.
 
-## 64. Sulit
+## 64. Sulit — ID 98886
 
 Pameran mempunyai karya halus yang tidak boleh disentuh dan contoh tekstur terpisah yang memang disediakan untuk diraba sesuai pengawasan. Tanda keduanya tampak mirip. Beberapa pengunjung mengira semua permukaan boleh disentuh. Panitia ingin memberi pengalaman tekstur tanpa membahayakan karya.
 
 Jika sampel tidak mewakili seluruh lapisan karya, label sebaiknya ....
 
-A. menentukan semua makna karya dari sampel
-B. menghapus informasi bahan
-C. sebut bagian bahan yang diwakili
-D. mengaku sampel identik semua sisi
+- **A.** menentukan semua makna karya dari sampel
+- **B.** menghapus informasi bahan
+- **C.** sebut bagian bahan yang diwakili
+- **D.** mengaku sampel identik semua sisi
 
 **Kunci: C.** Representasi sebagian perlu dinyatakan agar tidak menyesatkan.
 
-## 65. Sulit
+## 65. Sulit — ID 98888
 
 Pameran mempunyai karya halus yang tidak boleh disentuh dan contoh tekstur terpisah yang memang disediakan untuk diraba sesuai pengawasan. Tanda keduanya tampak mirip. Beberapa pengunjung mengira semua permukaan boleh disentuh. Panitia ingin memberi pengalaman tekstur tanpa membahayakan karya.
 
 Refleksi yang paling tepat ialah ....
 
-A. karya berharga tidak boleh dijelaskan
-B. tanda hanya dekorasi
-C. semua pengunjung harus berinteraksi dengan cara identik
-D. rancang pengalaman serta perlindungan
+- **A.** karya berharga tidak boleh dijelaskan
+- **B.** tanda hanya dekorasi
+- **C.** semua pengunjung harus berinteraksi dengan cara identik
+- **D.** rancang pengalaman serta perlindungan
 
 **Kunci: D.** Penataan mendukung pembelajaran serta keadaan benda yang dipamerkan.
 
-## 66. Sulit
+## 66. Sulit — ID 98890
 
 Kurator kelas memilih karya untuk tema “ruang di sekitar kita”. Ada sketsa lorong, model taman dan poster kegiatan tanpa hubungan ruang yang dijelaskan. Ruang pamer terbatas. Tugas kurator bukan memilih karya teman terdekat atau hanya karya paling besar.
 
 Dasar pemilihan paling sesuai ialah ....
 
-A. ukuran terbesar sebagai satu-satunya ukuran
-B. hubungan karya dengan tema
-C. urutan siapa menyerahkan paling cepat
-D. kedekatan pribadi dengan panitia
+- **A.** ukuran terbesar sebagai satu-satunya ukuran
+- **B.** hubungan karya dengan tema
+- **C.** urutan siapa menyerahkan paling cepat
+- **D.** kedekatan pribadi dengan panitia
 
 **Kunci: B.** Kurasi menggunakan pertimbangan isi serta hubungan antarkarya sesuai tujuan.
 
-## 67. Sulit
+## 67. Sulit — ID 98892
 
 Kurator kelas memilih karya untuk tema “ruang di sekitar kita”. Ada sketsa lorong, model taman dan poster kegiatan tanpa hubungan ruang yang dijelaskan. Ruang pamer terbatas. Tugas kurator bukan memilih karya teman terdekat atau hanya karya paling besar.
 
 Jika poster hendak disertakan, apa perlu ditelaah?
 
-A. bagaimana memaksa semua karya mempunyai makna sama
-B. kaitan visual atau gagasan ruang
-C. berapa warna yang dimiliki pembuat
-D. siapa paling banyak memuji poster
+- **A.** bagaimana memaksa semua karya mempunyai makna sama
+- **B.** kaitan visual atau gagasan ruang
+- **C.** berapa warna yang dimiliki pembuat
+- **D.** siapa paling banyak memuji poster
 
 **Kunci: B.** Keterkaitan perlu ditemukan melalui bukti, bukan diada-adakan demi memasukkan karya.
 
-## 68. Sulit
+## 68. Sulit — ID 98894
 
 Kurator kelas memilih karya untuk tema “ruang di sekitar kita”. Ada sketsa lorong, model taman dan poster kegiatan tanpa hubungan ruang yang dijelaskan. Ruang pamer terbatas. Tugas kurator bukan memilih karya teman terdekat atau hanya karya paling besar.
 
 Mengapa pilihan karya tidak harus berarti karya lain buruk?
 
-A. kurator tidak boleh mempunyai alasan
-B. karya besar selalu dipilih
-C. semua karya di luar tema pasti gagal
-D. lingkup pameran berbeda dari mutu
+- **A.** kurator tidak boleh mempunyai alasan
+- **B.** karya besar selalu dipilih
+- **C.** semua karya di luar tema pasti gagal
+- **D.** lingkup pameran berbeda dari mutu
 
 **Kunci: D.** Tidak terpilih pada satu rancangan berbeda dari penilaian mutu menyeluruh.
 
-## 69. Sulit
+## 69. Sulit — ID 98896
 
 Kurator kelas memilih karya untuk tema “ruang di sekitar kita”. Ada sketsa lorong, model taman dan poster kegiatan tanpa hubungan ruang yang dijelaskan. Ruang pamer terbatas. Tugas kurator bukan memilih karya teman terdekat atau hanya karya paling besar.
 
 Keterangan kuratorial yang baik ialah ....
 
-A. jelaskan tema serta pilihan nyata
-B. mengurutkan nama teman dekat saja
-C. menyembunyikan tema dari pengunjung
-D. menyebut semua karya pasti mewakili seluruh pengalaman manusia
+- **A.** jelaskan tema serta pilihan nyata
+- **B.** mengurutkan nama teman dekat saja
+- **C.** menyembunyikan tema dari pengunjung
+- **D.** menyebut semua karya pasti mewakili seluruh pengalaman manusia
 
 **Kunci: A.** Pengantar membantu penonton memahami alasan susunan pameran.
 
-## 70. Sulit
+## 70. Sulit — ID 98898
 
 Kurator kelas memilih karya untuk tema “ruang di sekitar kita”. Ada sketsa lorong, model taman dan poster kegiatan tanpa hubungan ruang yang dijelaskan. Ruang pamer terbatas. Tugas kurator bukan memilih karya teman terdekat atau hanya karya paling besar.
 
 Refleksi panitia yang paling sesuai ialah ....
 
-A. kriteria terkait tujuan dan ruang
-B. semua selera harus menjadi satu
-C. kurasi hanya menghitung benda
-D. alasan tidak perlu disampaikan
+- **A.** kriteria terkait tujuan dan ruang
+- **B.** semua selera harus menjadi satu
+- **C.** kurasi hanya menghitung benda
+- **D.** alasan tidak perlu disampaikan
 
 **Kunci: A.** Refleksi membuat keputusan pameran dapat dipahami serta ditinjau.
 
-## 71. Sulit
+## 71. Sulit — ID 98900
 
 Buku tanggapan memuat tiga komentar: “Saya suka warna biru”, “Label kanan sulit dibaca dari posisi antre”, dan “Bentuk gelap di sudut terasa berat”. Panitia hendak membedakan perbaikan layanan baca dari tanggapan artistik terhadap karya.
 
 Komentar yang paling langsung menjadi sasaran penataan label ialah ....
 
-A. label kanan sulit dibaca
-B. suka warna biru
-C. semua komentar sama-sama tentang ukuran huruf
-D. bentuk gelap terasa berat
+- **A.** label kanan sulit dibaca
+- **B.** suka warna biru
+- **C.** semua komentar sama-sama tentang ukuran huruf
+- **D.** bentuk gelap terasa berat
 
 **Kunci: A.** Komentar kedua menyebut hambatan akses informasi pada lokasi tertentu.
 
-## 72. Sulit
+## 72. Sulit — ID 98902
 
 Buku tanggapan memuat tiga komentar: “Saya suka warna biru”, “Label kanan sulit dibaca dari posisi antre”, dan “Bentuk gelap di sudut terasa berat”. Panitia hendak membedakan perbaikan layanan baca dari tanggapan artistik terhadap karya.
 
 Bagaimana memperlakukan dua komentar lainnya?
 
-A. hapus karena bukan masalah label
-B. anggap perasaan berat sebagai ukuran berat fisik
-C. catat sebagai tanggapan visual
-D. ubah semua karya menjadi biru tanpa bertanya
+- **A.** hapus karena bukan masalah label
+- **B.** anggap perasaan berat sebagai ukuran berat fisik
+- **C.** catat sebagai tanggapan visual
+- **D.** ubah semua karya menjadi biru tanpa bertanya
 
 **Kunci: C.** Kesan serta preferensi mempunyai fungsi apresiasi yang berbeda dari laporan keterbacaan.
 
-## 73. Sulit
+## 73. Sulit — ID 98904
 
 Buku tanggapan memuat tiga komentar: “Saya suka warna biru”, “Label kanan sulit dibaca dari posisi antre”, dan “Bentuk gelap di sudut terasa berat”. Panitia hendak membedakan perbaikan layanan baca dari tanggapan artistik terhadap karya.
 
 Uji setelah label dipindah perlu dilakukan dari ....
 
-A. meja panitia tanpa pengunjung
-B. belakang karya saja
-C. foto sampul buku tanggapan
-D. posisi pengunjung yang terhambat
+- **A.** meja panitia tanpa pengunjung
+- **B.** belakang karya saja
+- **C.** foto sampul buku tanggapan
+- **D.** posisi pengunjung yang terhambat
 
 **Kunci: D.** Kondisi yang menimbulkan masalah perlu dilibatkan dalam pemeriksaan hasil.
 
-## 74. Sulit
+## 74. Sulit — ID 98906
 
 Buku tanggapan memuat tiga komentar: “Saya suka warna biru”, “Label kanan sulit dibaca dari posisi antre”, dan “Bentuk gelap di sudut terasa berat”. Panitia hendak membedakan perbaikan layanan baca dari tanggapan artistik terhadap karya.
 
 Mengapa satu komentar belum mewakili semua pengunjung?
 
-A. pengalaman serta kebutuhan dapat beragam
-B. semua pengunjung harus melihat dari titik sama
-C. komentar pribadi selalu salah
-D. tanggapan tidak boleh dicatat
+- **A.** pengalaman serta kebutuhan dapat beragam
+- **B.** semua pengunjung harus melihat dari titik sama
+- **C.** komentar pribadi selalu salah
+- **D.** tanggapan tidak boleh dicatat
 
 **Kunci: A.** Masukan merupakan bukti terbatas yang berguna tanpa menjadi generalisasi otomatis.
 
-## 75. Sulit
+## 75. Sulit — ID 98908
 
 Buku tanggapan memuat tiga komentar: “Saya suka warna biru”, “Label kanan sulit dibaca dari posisi antre”, dan “Bentuk gelap di sudut terasa berat”. Panitia hendak membedakan perbaikan layanan baca dari tanggapan artistik terhadap karya.
 
 Refleksi yang paling tepat ialah ....
 
-A. bedakan tanggapan dan tindak lanjut
-B. semua komentar diselesaikan dengan warna biru
-C. komentar panjang pasti paling benar
-D. hanya pujian boleh dibaca
+- **A.** bedakan tanggapan dan tindak lanjut
+- **B.** semua komentar diselesaikan dengan warna biru
+- **C.** komentar panjang pasti paling benar
+- **D.** hanya pujian boleh dibaca
 
 **Kunci: A.** Kesesuaian tindakan bergantung pada pemahaman jenis masalah atau pengalaman.
 
-## 76. Sulit
+## 76. Sulit — ID 98910
 
 Setelah pameran, satu karya pinjaman mempunyai sambungan yang lebih longgar daripada saat diterima. Catatan kondisi awal serta foto tersedia. Panitia ingin mengembalikan karya dengan bertanggung jawab, tanpa menyimpulkan siapa penyebab sebelum diperiksa.
 
 Langkah paling tepat ialah ....
 
-A. menyalahkan pengunjung yang terakhir lewat
-B. catat, komunikasikan dan sepakati penanganan
-C. menghapus foto awal
-D. merekat sendiri tanpa izin agar tidak diketahui
+- **A.** menyalahkan pengunjung yang terakhir lewat
+- **B.** catat, komunikasikan dan sepakati penanganan
+- **C.** menghapus foto awal
+- **D.** merekat sendiri tanpa izin agar tidak diketahui
 
 **Kunci: B.** Penanganan karya pinjaman memerlukan fakta, komunikasi serta tindakan sesuai persetujuan.
 
-## 77. Sulit
+## 77. Sulit — ID 98912
 
 Setelah pameran, satu karya pinjaman mempunyai sambungan yang lebih longgar daripada saat diterima. Catatan kondisi awal serta foto tersedia. Panitia ingin mengembalikan karya dengan bertanggung jawab, tanpa menyimpulkan siapa penyebab sebelum diperiksa.
 
 Apa fungsi catatan kondisi awal?
 
-A. membuktikan tidak mungkin ada perubahan
-B. pembanding kondisi awal-akhir
-C. menentukan pelaku tanpa bukti lain
-D. menghapus kebutuhan memeriksa karya
+- **A.** membuktikan tidak mungkin ada perubahan
+- **B.** pembanding kondisi awal-akhir
+- **C.** menentukan pelaku tanpa bukti lain
+- **D.** menghapus kebutuhan memeriksa karya
 
 **Kunci: B.** Catatan membantu mengenali perubahan tetapi tidak otomatis menjelaskan sebab atau pelakunya.
 
-## 78. Sulit
+## 78. Sulit — ID 98914
 
 Setelah pameran, satu karya pinjaman mempunyai sambungan yang lebih longgar daripada saat diterima. Catatan kondisi awal serta foto tersedia. Panitia ingin mengembalikan karya dengan bertanggung jawab, tanpa menyimpulkan siapa penyebab sebelum diperiksa.
 
 Mengapa perbaikan tidak dilakukan sembarangan?
 
-A. panitia tidak mempunyai tanggung jawab apa pun
-B. foto dapat memperbaiki benda nyata
-C. sifat karya dan persetujuan diperlukan
-D. semua sambungan harus dibiarkan rusak
+- **A.** panitia tidak mempunyai tanggung jawab apa pun
+- **B.** foto dapat memperbaiki benda nyata
+- **C.** sifat karya dan persetujuan diperlukan
+- **D.** semua sambungan harus dibiarkan rusak
 
 **Kunci: C.** Niat memperbaiki perlu mempertimbangkan sifat karya dan persetujuan yang sesuai.
 
-## 79. Sulit
+## 79. Sulit — ID 98916
 
 Setelah pameran, satu karya pinjaman mempunyai sambungan yang lebih longgar daripada saat diterima. Catatan kondisi awal serta foto tersedia. Panitia ingin mengembalikan karya dengan bertanggung jawab, tanpa menyimpulkan siapa penyebab sebelum diperiksa.
 
 Informasi yang perlu dilaporkan ialah ....
 
-A. fakta perubahan serta tindakan pasti
-B. cerita tambahan agar laporan lengkap
-C. tuduhan yang paling ramai
-D. daftar penilaian watak pengunjung
+- **A.** fakta perubahan serta tindakan pasti
+- **B.** cerita tambahan agar laporan lengkap
+- **C.** tuduhan yang paling ramai
+- **D.** daftar penilaian watak pengunjung
 
 **Kunci: A.** Laporan membedakan fakta dari dugaan serta mendukung penyelesaian.
 
-## 80. Sulit
+## 80. Sulit — ID 98918
 
 Setelah pameran, satu karya pinjaman mempunyai sambungan yang lebih longgar daripada saat diterima. Catatan kondisi awal serta foto tersedia. Panitia ingin mengembalikan karya dengan bertanggung jawab, tanpa menyimpulkan siapa penyebab sebelum diperiksa.
 
 Refleksi pameran yang paling sesuai ialah ....
 
-A. karya pinjaman tidak memerlukan pemeriksaan
-B. rancang pengelolaan sampai pengembalian
-C. pameran selesai saat foto pembukaan diambil
-D. setiap kerusakan membuktikan seluruh pameran gagal
+- **A.** karya pinjaman tidak memerlukan pemeriksaan
+- **B.** rancang pengelolaan sampai pengembalian
+- **C.** pameran selesai saat foto pembukaan diambil
+- **D.** setiap kerusakan membuktikan seluruh pameran gagal
 
 **Kunci: B.** Pengelolaan karya merupakan bagian proses pameran yang berkelanjutan sampai pengembalian.
 
-## 81. Sulit
+## 81. Sulit — ID 107952
 
 Pameran bertema proses perubahan bahan mempunyai sketsa, sampel uji, dan karya akhir. Draf susunan mengelompokkan semuanya menurut warna bingkai sehingga hubungan tahapan terputus.
 
@@ -937,256 +938,256 @@ Revisi yang paling mendukung tema ialah …
 
 
 
-A. hapus semua sampel.
-B. pilih karya terbesar tanpa hubungan.
-C. tambah bingkai sama saja.
-D. hubungkan tahapan dan alasan pemilihannya.
+- **A.** hapus semua sampel.
+- **B.** pilih karya terbesar tanpa hubungan.
+- **C.** tambah bingkai sama saja.
+- **D.** hubungkan tahapan dan alasan pemilihannya.
 
 **Kunci: D.** Kurasi menata hubungan karya terhadap gagasan pameran.
 
-## 82. Sulit
+## 82. Sulit — ID 107953
 
 Pameran bertema proses perubahan bahan mempunyai sketsa, sampel uji, dan karya akhir. Draf susunan mengelompokkan semuanya menurut warna bingkai sehingga hubungan tahapan terputus.
 
 Mengapa warna bingkai saja belum cukup?
 
-A. Warna tidak pernah penting.
-B. Semua bingkai harus dihapus.
-C. Tema hanya nama.
-D. Tidak menjelaskan perjalanan proses yang dituju.
+- **A.** Warna tidak pernah penting.
+- **B.** Semua bingkai harus dihapus.
+- **C.** Tema hanya nama.
+- **D.** Tidak menjelaskan perjalanan proses yang dituju.
 
 **Kunci: D.** Kriteria penataan perlu sesuai tujuan komunikasi pameran.
 
-## 83. Sulit
+## 83. Sulit — ID 107954
 
 Pameran bertema proses perubahan bahan mempunyai sketsa, sampel uji, dan karya akhir. Draf susunan mengelompokkan semuanya menurut warna bingkai sehingga hubungan tahapan terputus.
 
 Label yang membantu pengunjung memuat …
 
-A. harga sepatu pembuat.
-B. klaim semua proses sama.
-C. tahap, bahan, dan perubahan yang relevan.
-D. nama pengunjung.
+- **A.** harga sepatu pembuat.
+- **B.** klaim semua proses sama.
+- **C.** tahap, bahan, dan perubahan yang relevan.
+- **D.** nama pengunjung.
 
 **Kunci: C.** Informasi menjelaskan hubungan proses dengan hasil.
 
-## 84. Sulit
+## 84. Sulit — ID 107955
 
 Pameran bertema proses perubahan bahan mempunyai sketsa, sampel uji, dan karya akhir. Draf susunan mengelompokkan semuanya menurut warna bingkai sehingga hubungan tahapan terputus.
 
 Uji alur pameran yang tepat ialah …
 
-A. nilai dari pujian panitia.
-B. minta pengunjung menelusuri tahapan.
-C. pilih foto teramai.
-D. hitung lampu saja.
+- **A.** nilai dari pujian panitia.
+- **B.** minta pengunjung menelusuri tahapan.
+- **C.** pilih foto teramai.
+- **D.** hitung lampu saja.
 
 **Kunci: B.** Pengujian mengikuti pengalaman belajar yang dirancang.
 
-## 85. Sulit
+## 85. Sulit — ID 107956
 
 Pameran bertema proses perubahan bahan mempunyai sketsa, sampel uji, dan karya akhir. Draf susunan mengelompokkan semuanya menurut warna bingkai sehingga hubungan tahapan terputus.
 
 Kesimpulan yang tidak tepat ialah …
 
-A. urutan dapat membantu pemahaman.
-B. karya akhir saja selalu menjelaskan seluruh proses.
-C. sampel dapat memberi bukti.
-D. tema mengarahkan pilihan.
+- **A.** urutan dapat membantu pemahaman.
+- **B.** karya akhir saja selalu menjelaskan seluruh proses.
+- **C.** sampel dapat memberi bukti.
+- **D.** tema mengarahkan pilihan.
 
 **Kunci: B.** Hasil akhir tidak otomatis memperlihatkan seluruh keputusan dan percobaan.
 
-## 86. Sulit
+## 86. Sulit — ID 107957
 
 Meja memuat karya yang perlu dilihat mengelilingi. Panitia menaruhnya rapat dinding. Gambar datar justru berdiri di jalur lewat tanpa penopang sesuai. Pameran harus dapat diamati dengan tertib.
 
 Perbaikan yang paling tepat ialah …
 
-A. padatkan semua karya.
-B. tutup semua sisi.
-C. abaikan penopang.
-D. sesuaikan display dengan bentuk dan jalur.
+- **A.** padatkan semua karya.
+- **B.** tutup semua sisi.
+- **C.** abaikan penopang.
+- **D.** sesuaikan display dengan bentuk dan jalur.
 
 **Kunci: D.** Cara penyajian perlu mendukung bentuk karya dan penggunaan ruang.
 
-## 87. Sulit
+## 87. Sulit — ID 107958
 
 Meja memuat karya yang perlu dilihat mengelilingi. Panitia menaruhnya rapat dinding. Gambar datar justru berdiri di jalur lewat tanpa penopang sesuai. Pameran harus dapat diamati dengan tertib.
 
 Mengapa satu tata letak belum tentu cocok semua karya?
 
-A. Pengunjung tidak bergerak.
-B. Kebutuhan sudut pandang dan penopang berbeda.
-C. Semua karya sama dimensi.
-D. Karya datar tak perlu ditopang.
+- **A.** Pengunjung tidak bergerak.
+- **B.** Kebutuhan sudut pandang dan penopang berbeda.
+- **C.** Semua karya sama dimensi.
+- **D.** Karya datar tak perlu ditopang.
 
 **Kunci: B.** Jenis karya memengaruhi kebutuhan display.
 
-## 88. Sulit
+## 88. Sulit — ID 107959
 
 Meja memuat karya yang perlu dilihat mengelilingi. Panitia menaruhnya rapat dinding. Gambar datar justru berdiri di jalur lewat tanpa penopang sesuai. Pameran harus dapat diamati dengan tertib.
 
 Apa yang perlu diuji pada karya keliling?
 
-A. jumlah komentar daring.
-B. akses pandang dan jarak yang sesuai.
-C. harga meja saja.
-D. nama ruangan.
+- **A.** jumlah komentar daring.
+- **B.** akses pandang dan jarak yang sesuai.
+- **C.** harga meja saja.
+- **D.** nama ruangan.
 
 **Kunci: B.** Pengamatan dan pergerakan perlu sesuai rancangan serta kondisi ruang.
 
-## 89. Sulit
+## 89. Sulit — ID 107960
 
 Meja memuat karya yang perlu dilihat mengelilingi. Panitia menaruhnya rapat dinding. Gambar datar justru berdiri di jalur lewat tanpa penopang sesuai. Pameran harus dapat diamati dengan tertib.
 
 Jika jalur sempit, keputusan sebaiknya …
 
-A. tinjau jumlah atau letak tanpa menutup akses penting.
-B. tambah semua karya.
-C. minta pengunjung berdesakan.
-D. hapus aturan penggunaan.
+- **A.** tinjau jumlah atau letak tanpa menutup akses penting.
+- **B.** tambah semua karya.
+- **C.** minta pengunjung berdesakan.
+- **D.** hapus aturan penggunaan.
 
 **Kunci: A.** Batas ruang perlu diperhitungkan dalam pemilihan dan penataan.
 
-## 90. Sulit
+## 90. Sulit — ID 107961
 
 Meja memuat karya yang perlu dilihat mengelilingi. Panitia menaruhnya rapat dinding. Gambar datar justru berdiri di jalur lewat tanpa penopang sesuai. Pameran harus dapat diamati dengan tertib.
 
 Indikator keberhasilan ialah …
 
-A. semua label paling panjang.
-B. karya terbaca dan alur dapat diikuti.
-C. foto ramai saja.
-D. jumlah karya tertinggi.
+- **A.** semua label paling panjang.
+- **B.** karya terbaca dan alur dapat diikuti.
+- **C.** foto ramai saja.
+- **D.** jumlah karya tertinggi.
 
 **Kunci: B.** Kualitas pameran tidak hanya ditentukan kuantitas.
 
-## 91. Sulit
+## 91. Sulit — ID 107962
 
 Panitia mempunyai enam karya. Tema menekankan eksperimen bahan; tiga karya mempunyai catatan eksperimen relevan, dua hanya terkait warna bingkai, satu belum jelas prosesnya. Kriteria pemilihan perlu diumumkan sebelum keputusan.
 
 Dasar seleksi yang paling sesuai ialah …
 
-A. hubungan karya dan bukti dengan tema.
-B. popularitas saja.
-C. kedekatan pembuat dengan panitia.
-D. ukuran nama.
+- **A.** hubungan karya dan bukti dengan tema.
+- **B.** popularitas saja.
+- **C.** kedekatan pembuat dengan panitia.
+- **D.** ukuran nama.
 
 **Kunci: A.** Pemilihan perlu mengikuti tujuan yang dinyatakan.
 
-## 92. Sulit
+## 92. Sulit — ID 107963
 
 Panitia mempunyai enam karya. Tema menekankan eksperimen bahan; tiga karya mempunyai catatan eksperimen relevan, dua hanya terkait warna bingkai, satu belum jelas prosesnya. Kriteria pemilihan perlu diumumkan sebelum keputusan.
 
 Karya berproses belum jelas sebaiknya …
 
-A. dibuatkan cerita pasti.
-B. diakui seluruh prosesnya tanpa sumber.
-C. ditelusuri sebelum diberi klaim.
-D. langsung dianggap tak bernilai.
+- **A.** dibuatkan cerita pasti.
+- **B.** diakui seluruh prosesnya tanpa sumber.
+- **C.** ditelusuri sebelum diberi klaim.
+- **D.** langsung dianggap tak bernilai.
 
 **Kunci: C.** Ketidakjelasan perlu pemeriksaan, bukan dugaan atau penolakan martabat karya.
 
-## 93. Sulit
+## 93. Sulit — ID 107964
 
 Panitia mempunyai enam karya. Tema menekankan eksperimen bahan; tiga karya mempunyai catatan eksperimen relevan, dua hanya terkait warna bingkai, satu belum jelas prosesnya. Kriteria pemilihan perlu diumumkan sebelum keputusan.
 
 Mengapa karya tidak terpilih bukan otomatis buruk?
 
-A. Pameran tidak punya tujuan.
-B. Seleksi dibatasi tema dan ruang tertentu.
-C. Panitia tak boleh memilih.
-D. Semua hasil selalu sama mutu.
+- **A.** Pameran tidak punya tujuan.
+- **B.** Seleksi dibatasi tema dan ruang tertentu.
+- **C.** Panitia tak boleh memilih.
+- **D.** Semua hasil selalu sama mutu.
 
 **Kunci: B.** Kecocokan pameran berbeda dari nilai keseluruhan karya.
 
-## 94. Sulit
+## 94. Sulit — ID 107965
 
 Panitia mempunyai enam karya. Tema menekankan eksperimen bahan; tiga karya mempunyai catatan eksperimen relevan, dua hanya terkait warna bingkai, satu belum jelas prosesnya. Kriteria pemilihan perlu diumumkan sebelum keputusan.
 
 Catatan keputusan yang dapat ditinjau memuat …
 
-A. komentar pribadi tentang pembuat.
-B. hasil voting tanpa tujuan.
-C. nama keluarga.
-D. kriteria dan alasan terkait karya.
+- **A.** komentar pribadi tentang pembuat.
+- **B.** hasil voting tanpa tujuan.
+- **C.** nama keluarga.
+- **D.** kriteria dan alasan terkait karya.
 
 **Kunci: D.** Keterlacakan membantu menilai konsistensi seleksi.
 
-## 95. Sulit
+## 95. Sulit — ID 107966
 
 Panitia mempunyai enam karya. Tema menekankan eksperimen bahan; tiga karya mempunyai catatan eksperimen relevan, dua hanya terkait warna bingkai, satu belum jelas prosesnya. Kriteria pemilihan perlu diumumkan sebelum keputusan.
 
 Jika tema berubah, pilihan perlu …
 
-A. ditinjau kembali terhadap kriteria baru.
-B. tetap dianggap sama otomatis.
-C. ditentukan dari bingkai saja.
-D. dihapus tanpa alasan.
+- **A.** ditinjau kembali terhadap kriteria baru.
+- **B.** tetap dianggap sama otomatis.
+- **C.** ditentukan dari bingkai saja.
+- **D.** dihapus tanpa alasan.
 
 **Kunci: A.** Perubahan tujuan dapat mengubah kecocokan karya.
 
-## 96. Sulit
+## 96. Sulit — ID 107967
 
 Label karya memuat judul, bahan, dan keterangan proses. Salah satu label menyebut replika kelas sebagai benda asli lama. Pembuat sudah menjelaskan bahwa karya baru dibuat berdasarkan pengamatan sumber.
 
 Prioritas koreksi ialah …
 
-A. hapus nama pembuat asli.
-B. pertahankan agar menarik.
-C. ubah tanggal sumber.
-D. jelaskan status replika dan sumber inspirasinya.
+- **A.** hapus nama pembuat asli.
+- **B.** pertahankan agar menarik.
+- **C.** ubah tanggal sumber.
+- **D.** jelaskan status replika dan sumber inspirasinya.
 
 **Kunci: D.** Label perlu sesuai asal dan proses yang benar-benar diketahui.
 
-## 97. Sulit
+## 97. Sulit — ID 107968
 
 Label karya memuat judul, bahan, dan keterangan proses. Salah satu label menyebut replika kelas sebagai benda asli lama. Pembuat sudah menjelaskan bahwa karya baru dibuat berdasarkan pengamatan sumber.
 
 Mengapa kemiripan bentuk belum membuktikan keaslian sejarah?
 
-A. Label selalu menentukan fakta.
-B. Bentuk tak dapat diamati.
-C. Proses dan waktu pembuatannya berbeda.
-D. Semua replika pasti tidak berguna.
+- **A.** Label selalu menentukan fakta.
+- **B.** Bentuk tak dapat diamati.
+- **C.** Proses dan waktu pembuatannya berbeda.
+- **D.** Semua replika pasti tidak berguna.
 
 **Kunci: C.** Kemiripan visual bukan bukti identitas benda atau usia.
 
-## 98. Sulit
+## 98. Sulit — ID 107969
 
 Label karya memuat judul, bahan, dan keterangan proses. Salah satu label menyebut replika kelas sebagai benda asli lama. Pembuat sudah menjelaskan bahwa karya baru dibuat berdasarkan pengamatan sumber.
 
 Nilai pembelajaran replika dapat terletak pada …
 
-A. klaim palsu agar dihargai.
-B. harga benda asli.
-C. pengamatan dan penjelasan proses adaptasi.
-D. penyamaran seluruh sumber.
+- **A.** klaim palsu agar dihargai.
+- **B.** harga benda asli.
+- **C.** pengamatan dan penjelasan proses adaptasi.
+- **D.** penyamaran seluruh sumber.
 
 **Kunci: C.** Status baru tidak menghapus manfaat pembelajaran yang dijelaskan jujur.
 
-## 99. Sulit
+## 99. Sulit — ID 107970
 
 Label karya memuat judul, bahan, dan keterangan proses. Salah satu label menyebut replika kelas sebagai benda asli lama. Pembuat sudah menjelaskan bahwa karya baru dibuat berdasarkan pengamatan sumber.
 
 Jika informasi sumber belum pasti, label perlu …
 
-A. menghapus semua rujukan.
-B. memilih dari suara terbanyak.
-C. mengisi asal dari tebakan.
-D. menyatakan batas verifikasi.
+- **A.** menghapus semua rujukan.
+- **B.** memilih dari suara terbanyak.
+- **C.** mengisi asal dari tebakan.
+- **D.** menyatakan batas verifikasi.
 
 **Kunci: D.** Status pengetahuan perlu sesuai bukti.
 
-## 100. Sulit
+## 100. Sulit — ID 107971
 
 Label karya memuat judul, bahan, dan keterangan proses. Salah satu label menyebut replika kelas sebagai benda asli lama. Pembuat sudah menjelaskan bahwa karya baru dibuat berdasarkan pengamatan sumber.
 
 Uji keterbacaan label yang relevan ialah …
 
-A. pengunjung membedakan asli, replika, dan adaptasi.
-B. panjang nama pembuat.
-C. banyak hiasan.
-D. jumlah huruf terbanyak.
+- **A.** pengunjung membedakan asli, replika, dan adaptasi.
+- **B.** panjang nama pembuat.
+- **C.** banyak hiasan.
+- **D.** jumlah huruf terbanyak.
 
 **Kunci: A.** Label dinilai dari informasi yang perlu dipahami.

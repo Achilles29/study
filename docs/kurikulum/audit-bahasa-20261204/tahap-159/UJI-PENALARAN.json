@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "All 40 difficult items separately checked with finite constraint enumeration, visual evidence and distinctions between observation, interpretation and report; not empirical difficulty",
+  "plan_sha256": "057a9f0e057ae167ac8632c6c77e981109ee78d41d520e01bb340491f85c52c9",
+  "checks": [
+    {
+      "number": 61,
+      "id": 62162,
+      "key": "D",
+      "answer": "B dan C, total empat kalimat.",
+      "reason": "[(5, ('A', 'D')), (4, ('B', 'C')), (6, ('A', 'B', 'C')), (7, ('A', 'B', 'D')), (7, ('A', 'C', 'D')), (7, ('B', 'C', 'D')), (9, ('A', 'B', 'C', 'D'))]"
+    },
+    {
+      "number": 62,
+      "id": 62164,
+      "key": "B",
+      "answer": "4 atau 5 daun",
+      "reason": "At least two shared, at most three."
+    },
+    {
+      "number": 63,
+      "id": 62166,
+      "key": "A",
+      "answer": "C-A-B-D",
+      "reason": "Old two spots covered by green, then new spots one by one."
+    },
+    {
+      "number": 64,
+      "id": 62168,
+      "key": "A",
+      "answer": "C untuk depan akhir dan B untuk belakang, dengan keterangan belakang tidak berubah",
+      "reason": "Final front C and known unchanged rear B."
+    },
+    {
+      "number": 65,
+      "id": 62170,
+      "key": "A",
+      "answer": "Raka bahan, Sari gagasan, Nia perbaikan",
+      "reason": "[('R', 'B', 'G')]"
+    },
+    {
+      "number": 66,
+      "id": 62172,
+      "key": "C",
+      "answer": "Versi garis biru tua sempat lebih jelas; setelah corak latar ditambah, batasnya kembali sulit terlihat.",
+      "reason": "Observed sequence difficult, clear, difficult. Scope to each version."
+    },
+    {
+      "number": 67,
+      "id": 62174,
+      "key": "A",
+      "answer": "Sesudah seluruh perubahan hari ketiga",
+      "reason": "[(3, 0), (2, 1), (2, 2), (1, 2)]"
+    },
+    {
+      "number": 68,
+      "id": 62176,
+      "key": "B",
+      "answer": "Memotret hasil sesudah kartu nama dipindah sehingga kelima bunga terlihat",
+      "reason": "Reveal previously occluded one rather than modify photograph."
+    },
+    {
+      "number": 69,
+      "id": 62178,
+      "key": "B",
+      "answer": "3 foto: A, B, D",
+      "reason": "Current front A, unchanged rear B with note, current inside D; one each."
+    },
+    {
+      "number": 70,
+      "id": 62180,
+      "key": "A",
+      "answer": "Tiga daun diganti; satu daun lama bertahan meskipun tampak depan sama",
+      "reason": "One identifier persists; three new and three removed."
+    },
+    {
+      "number": 71,
+      "id": 62182,
+      "key": "C",
+      "answer": "8 titik; jumlah bertambah dua dari awal",
+      "reason": "Net change+1 each step."
+    },
+    {
+      "number": 72,
+      "id": 62184,
+      "key": "D",
+      "answer": "Ia pernah menyukai bidang kuning pada A; perasaannya terhadap keseluruhan B perlu ditanyakan",
+      "reason": "Reported preference only for previous version and part."
+    },
+    {
+      "number": 73,
+      "id": 62186,
+      "key": "D",
+      "answer": "Paling sedikit 3, paling banyak 5",
+      "reason": "Three confirmed, 0–2 possible additional."
+    },
+    {
+      "number": 74,
+      "id": 62188,
+      "key": "C",
+      "answer": "Garis tebal berwarna kuning, dengan latar dan bentuk tetap sama.",
+      "reason": "Match thickness/background/shape of new version, change only blue to yellow."
+    },
+    {
+      "number": 75,
+      "id": 62190,
+      "key": "B",
+      "answer": "2 urutan",
+      "reason": "[('G', 'B', 'F', 'S', 'R'), ('G', 'F', 'S', 'B', 'R')]"
+    },
+    {
+      "number": 76,
+      "id": 62192,
+      "key": "C",
+      "answer": "1 bagian bersama; 2 bagian hanya satu anak",
+      "reason": "Union3 and each set size2."
+    },
+    {
+      "number": 77,
+      "id": 62194,
+      "key": "A",
+      "answer": "F sebelum P.",
+      "reason": "[('L', 'F', 'P'), ('F', 'P', 'L')]"
+    },
+    {
+      "number": 78,
+      "id": 62196,
+      "key": "A",
+      "answer": "I saja; II dan III dapat sama-sama benar",
+      "reason": "Same full count contradiction, front subset and subjective differences compatible."
+    },
+    {
+      "number": 79,
+      "id": 62198,
+      "key": "D",
+      "answer": "Dua kegiatan menambah dan satu menghapus; urutannya belum pasti",
+      "reason": "2 additions +4 and one removal -1. All three orders feasible."
+    },
+    {
+      "number": 80,
+      "id": 62200,
+      "key": "C",
+      "answer": "1 kali",
+      "reason": "Exactly one red to blue."
+    },
+    {
+      "number": 81,
+      "id": 62202,
+      "key": "B",
+      "answer": "Jumlah gambar tiga",
+      "reason": "[('A', 2, 1), ('B', 1, 2)]"
+    },
+    {
+      "number": 82,
+      "id": 62204,
+      "key": "C",
+      "answer": "Kedua cerita dapat menghasilkan tampilan itu; foto depan belum memilih P atau Q",
+      "reason": "Both recolor or replace same shape produce 1 red and2 blue."
+    },
+    {
+      "number": 83,
+      "id": 62206,
+      "key": "C",
+      "answer": "6 bunga awal; 2 tidak terlihat",
+      "reason": "Recover original count; subtract visible count."
+    },
+    {
+      "number": 84,
+      "id": 62208,
+      "key": "D",
+      "answer": "D",
+      "reason": "[('A', 'D', 'C', 'B')]"
+    },
+    {
+      "number": 85,
+      "id": 62210,
+      "key": "B",
+      "answer": "Dugaan jumlah masih cocok; dugaan garis tebal saja tidak cocok",
+      "reason": "Scope to one listener and three examples; thick version C calm."
+    },
+    {
+      "number": 86,
+      "id": 62212,
+      "key": "B",
+      "answer": "2 urutan",
+      "reason": "[('G', 'B', 'U', 'R'), ('G', 'U', 'B', 'R')]"
+    },
+    {
+      "number": 87,
+      "id": 62214,
+      "key": "A",
+      "answer": "Kedua foto utuh memperlihatkan tanda panah pada alas dan motif di kertas.",
+      "reason": "Paper alone rotated relative to fixed arrow vs whole photo rotation leaves relation unchanged."
+    },
+    {
+      "number": 88,
+      "id": 62216,
+      "key": "D",
+      "answer": "Hiasan selesai dan alas kering sebelum foto; urutan keduanya belum pasti",
+      "reason": "[('H', 'K', 'B', 'F'), ('K', 'H', 'B', 'F')]"
+    },
+    {
+      "number": 89,
+      "id": 62218,
+      "key": "C",
+      "answer": "Gambar itu bukan versi hari hujan; gagasan tepatnya belum diketahui.",
+      "reason": "If personal rule followed, absence of required umbrella rules out rain."
+    },
+    {
+      "number": 90,
+      "id": 62220,
+      "key": "B",
+      "answer": "P untuk garis serta R untuk alasan warna, dengan keterangan garis tidak diubah",
+      "reason": "P supported for unchanged lines; R latest color reason."
+    },
+    {
+      "number": 91,
+      "id": 62222,
+      "key": "C",
+      "answer": "Dari cerita seharusnya terlihat empat hiasan depan, meski jumlah seluruhnya lima.",
+      "reason": "Front four, total five, discrepancy."
+    },
+    {
+      "number": 92,
+      "id": 62224,
+      "key": "A",
+      "answer": "Enam rangkaian.",
+      "reason": "[('B', 'U', 'F', 'S'), ('B', 'F', 'U', 'S'), ('B', 'F', 'S', 'U'), ('F', 'B', 'U', 'S'), ('F', 'B', 'S', 'U'), ('F', 'S', 'B', 'U')]"
+    },
+    {
+      "number": 93,
+      "id": 62226,
+      "key": "B",
+      "answer": "I sudah sesuai jumlahnya; II belum boleh dipastikan untuk karya lain tanpa pemeriksaan bahan",
+      "reason": "Same count establishes quantity, not materials."
+    },
+    {
+      "number": 94,
+      "id": 62228,
+      "key": "C",
+      "answer": "3 kartu; 4 kelompok pilihan",
+      "reason": "[('A', 'B', 'C'), ('A', 'B', 'D'), ('A', 'C', 'D'), ('B', 'C', 'D'), ('A', 'B', 'C', 'D')]"
+    },
+    {
+      "number": 95,
+      "id": 62230,
+      "key": "A",
+      "answer": "Paling sedikit 4, paling banyak 5",
+      "reason": "3 process cards + one distinct from process for each remaining category; may overlap."
+    },
+    {
+      "number": 96,
+      "id": 62232,
+      "key": "D",
+      "answer": "6 bunga",
+      "reason": "Only copy first yields final four."
+    },
+    {
+      "number": 97,
+      "id": 62234,
+      "key": "D",
+      "answer": "7 pembuat sudah menyebut kebun; gagasan 1 pembuat belum diketahui",
+      "reason": "Seven distinct, remaining one unknown."
+    },
+    {
+      "number": 98,
+      "id": 62236,
+      "key": "C",
+      "answer": "Cuaca dalam dua gambar berbeda, tetapi cuaca nyata sewaktu berkarya belum diketahui.",
+      "reason": "Fictional rain/sun, explicitly created same morning; actual weather unknown."
+    },
+    {
+      "number": 99,
+      "id": 62238,
+      "key": "D",
+      "answer": "Tidak; dapat mengenai 1 atau 2 daun berbeda",
+      "reason": "Either recolor same leaf twice or a previously blue one."
+    },
+    {
+      "number": 100,
+      "id": 62240,
+      "key": "D",
+      "answer": "5 susunan; D tidak selalu dipakai",
+      "reason": "[('A', 'C', 'B'), ('A', 'C', 'D'), ('B', 'A', 'C'), ('B', 'A', 'D'), ('B', 'C', 'D')]"
+    }
+  ]
+}

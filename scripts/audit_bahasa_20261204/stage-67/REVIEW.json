@@ -1,0 +1,274 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "32081537dd1e47f6179bb5aae3dc4f8c74f82657fd7484c1fdd18a2a0545d5bc",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "Repeated old examples: #5/31/34/61 coin/orange, #20/30 cup/bottle, #24/56 bus/train. #18 paper/fabric flexibility not universal; #23 asks visible but key function; #25 flowers not standalone plants necessarily; #27 color not determined only by maturity; #29 compares pine cone and mango fruit imprecisely; #42 two unsupported claims; #44 already states amount equal and height sentence unclear; #45 socks need not be inside shoes; #64 vague classification; #65 geometry insufficient; #67 thickness, initial state and method not controlled; #71 distance and force unclear; #73 exterior size not guarantee capacity; #74 material not sole determinant; #75 conditional fracture; #90 confounds wearers; #91 weight and volume distinct; #93 controls missing; #95 living flower not established; #97 no access guarantee; #99 light source type unspecified. Rewritten complete100 with concrete traits, meaningful contrasts, count and geometric comparison, evidence limits, relative measurements, transitive comparisons, multiple criteria, changes from initial to final and counterexamples.",
+  "selected_post_reading_corrections_draft_numbers": {
+    "12": "Acuan star circle, R star triangle.",
+    "15": "Three types, triangle moves middle to right.",
+    "21": "P excluded from count, only R.",
+    "25": "S green two holes, P red two.",
+    "33": "Circle count3 each, other counts and totals differ.",
+    "36": "Both4 grid units, starting offset.",
+    "37": "Compare internal dimensions with aligned sides.",
+    "43": "P cross four squares, Q diagonals four triangles.",
+    "46": "L triomino Q rotated.",
+    "64": "R blue circle with changed dot count.",
+    "69": "Q L-tetromino clockwise rotation, not mirror.",
+    "71": "P/R two circles, totals5/4.",
+    "74": "Only T and S exchange positions.",
+    "77": "P/S translate exact four-cell shape, no rotation.",
+    "79": "Both boxes nonempty.",
+    "80": "Q can contain3,4,5, cannot exceed P5.",
+    "82": "Wednesday 2+4=6 vs Monday3+3=6.",
+    "90": "Q circle fixed, triangle moves,4 shapes.",
+    "95": "Q only blue, S only3 dots.",
+    "100": "Q/R different both color and size through P/R equality."
+  },
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "new_numbers": [
+      1,
+      4,
+      7,
+      10,
+      12,
+      15,
+      18,
+      21,
+      25,
+      29,
+      33,
+      36,
+      40,
+      43,
+      46,
+      49,
+      52,
+      55,
+      58,
+      60,
+      64,
+      69,
+      71,
+      74,
+      77,
+      80,
+      82,
+      86,
+      90,
+      95
+    ],
+    "new_source_count": 30,
+    "media_design_sha256": "76be1c60928b7395bf3f5d59cd5a1c44a7e526b10e7aa741899078042e429b92",
+    "media_source_sha256": "2b57ed9ed2d18ab8c7fc7453ad98e161e9b7a40c0e57ffa0427cdc6e44ba318f",
+    "media_native_sha256": "347981dc6f7f56700967b4dc0a0bd49018c670732429ddbc6ded6a60491d5a09",
+    "visual_review": "No source refs. All 30 original diagrams individually viewed in contact sheets, matched visible marks, forms, colors, grid counts, rotations, positional changes, table data and correct answers. Native pixel equality and hashes checked.",
+    "cards": {
+      "1": {
+        "file": "revisi-logika-banding-001.png",
+        "answer": "P dan S",
+        "description": "P S triangles, Q circle R square.",
+        "authored_number": 1
+      },
+      "4": {
+        "file": "revisi-logika-banding-004.png",
+        "answer": "sama banyak",
+        "description": "Four fruit toys on each plate, P apples, Q apples and pears.",
+        "authored_number": 4
+      },
+      "7": {
+        "file": "revisi-logika-banding-007.png",
+        "answer": "P di atas, Q di bawah",
+        "description": "Star P top row Q lower row.",
+        "authored_number": 7
+      },
+      "10": {
+        "file": "revisi-logika-banding-010.png",
+        "answer": "Q dan R",
+        "description": "P3 Q4 R4 S2.",
+        "authored_number": 10
+      },
+      "12": {
+        "file": "revisi-logika-banding-012.png",
+        "answer": "R",
+        "description": "Acuan star circle P same Q round mark triangle R star triangle S round mark square.",
+        "authored_number": 12
+      },
+      "15": {
+        "file": "revisi-logika-banding-015.png",
+        "answer": "segitiga",
+        "description": "P circle triangle square; Q circle square triangle, same colors per shape.",
+        "authored_number": 15
+      },
+      "18": {
+        "file": "revisi-logika-banding-018.png",
+        "answer": "Q",
+        "description": "Q curved circle, P triangle R square S zigzag.",
+        "authored_number": 18
+      },
+      "21": {
+        "file": "revisi-logika-banding-021.png",
+        "answer": "satu",
+        "description": "All red, P/R triangles, Q circle S square.",
+        "authored_number": 21
+      },
+      "25": {
+        "file": "revisi-logika-banding-025.png",
+        "answer": "S",
+        "description": "P red2 Q red2 R blue4 S green2 T yellow4.",
+        "authored_number": 25
+      },
+      "29": {
+        "file": "revisi-logika-banding-029.png",
+        "answer": "P dan R",
+        "description": "P short right R long right, Q up S down.",
+        "authored_number": 29
+      },
+      "33": {
+        "file": "revisi-logika-banding-033.png",
+        "answer": "jumlah lingkaran",
+        "description": "P C3 T1 S2 total6; Q C3 T2 S3 total8.",
+        "authored_number": 33
+      },
+      "36": {
+        "file": "revisi-logika-banding-036.png",
+        "answer": "ya, masing-masing empat petak",
+        "description": "P from0 to4 Q from2 to6.",
+        "authored_number": 36
+      },
+      "40": {
+        "file": "revisi-logika-banding-040.png",
+        "answer": "Lani saja",
+        "description": "Five stars each, P one row Q two rows.",
+        "authored_number": 40
+      },
+      "43": {
+        "file": "revisi-logika-banding-043.png",
+        "answer": "P membagi jendela menjadi empat persegi kecil; Q menjadi empat segitiga",
+        "description": "P cross Q diagonal cross.",
+        "authored_number": 43
+      },
+      "46": {
+        "file": "revisi-logika-banding-046.png",
+        "answer": "Q",
+        "description": "L triomino reference, Q rotated, others straight3 square4 domino2.",
+        "authored_number": 46
+      },
+      "49": {
+        "file": "revisi-logika-banding-049.png",
+        "answer": "R",
+        "description": "R3, others2.",
+        "authored_number": 49
+      },
+      "52": {
+        "file": "revisi-logika-banding-052.png",
+        "answer": "Selasa",
+        "description": "Tuesday4 each, others unequal.",
+        "authored_number": 52
+      },
+      "55": {
+        "file": "revisi-logika-banding-055.png",
+        "answer": "S",
+        "description": "Only S first=last, middle different.",
+        "authored_number": 55
+      },
+      "58": {
+        "file": "revisi-logika-banding-058.png",
+        "answer": "jumlah bintang P dan Q sama",
+        "description": "P full5, Q3 visible and cover; both complete frames same.",
+        "authored_number": 58
+      },
+      "60": {
+        "file": "revisi-logika-banding-060.png",
+        "answer": "P",
+        "description": "P increases3, Q increases2.",
+        "authored_number": 60
+      },
+      "64": {
+        "file": "revisi-logika-banding-064.png",
+        "answer": "R",
+        "description": "R same circle blue,3 dots vs2. P red2 Q square3 S same.",
+        "authored_number": 64
+      },
+      "69": {
+        "file": "revisi-logika-banding-069.png",
+        "answer": "Q",
+        "description": "L tetromino rotated clockwise; others line, square, T.",
+        "authored_number": 69
+      },
+      "71": {
+        "file": "revisi-logika-banding-071.png",
+        "answer": "P dan R",
+        "description": "P C2 total5, Q C1 total4, R C2 total4, S C3 total4.",
+        "authored_number": 71
+      },
+      "74": {
+        "file": "revisi-logika-banding-074.png",
+        "answer": "Bimo; segitiga dan persegi bertukar tempat",
+        "description": "Star/circle fixed; triangle/square swap.",
+        "authored_number": 74
+      },
+      "77": {
+        "file": "revisi-logika-banding-077.png",
+        "answer": "P dan S",
+        "description": "P/S same 4-cell zigzag shape, Q different4, R only3.",
+        "authored_number": 77
+      },
+      "80": {
+        "file": "revisi-logika-banding-080.png",
+        "answer": "Q tidak mungkin memiliki lebih banyak titik daripada P",
+        "description": "P five, Q three visible, opaque panel covers exactly two spots.",
+        "authored_number": 80
+      },
+      "82": {
+        "file": "revisi-logika-banding-082.png",
+        "answer": "Rabu",
+        "description": "Monday total6 equal, Wed total6 unequal, other totals7/8.",
+        "authored_number": 82
+      },
+      "86": {
+        "file": "revisi-logika-banding-086.png",
+        "answer": "S",
+        "description": "Reference3C2S, P same, Q total4, R4C1S, S2C3S.",
+        "authored_number": 86
+      },
+      "90": {
+        "file": "revisi-logika-banding-090.png",
+        "answer": "Q",
+        "description": "Q fixed C at top left, T moves and four shapes. P unchanged, R C moves, S3.",
+        "authored_number": 90
+      },
+      "95": {
+        "file": "revisi-logika-banding-095.png",
+        "answer": "Q dan S",
+        "description": "Q only blue, S only3 dots.",
+        "authored_number": 95
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-01-sd/logika-dan-berpikir-kritis.md",
+    "official_ipas_guide_2025": "https://repositori.kemendikdasmen.go.id/33599/1/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_12_09_2025_Revisi%203.pdf",
+    "guide_read": "Actual IPAS 2025 text lines509–527,560–608 process skills, observation, question, data representation and evaluation; specifically Fase B/C, used only as later developmental progression. Actual earlier downloaded official math guide Fase A lines715–720 collection, sorting, simple comparison, pictograms up to four categories. Local enrichment unit targets comparing same and different features; not a required national separate subject.",
+    "limits": "Fictional objects, records and comparison tasks; no physical handling of hazardous objects. Hard tag editorial reasoning, not national contest calibration. No claim of exhaustive proof of real-world causal effects."
+  },
+  "difficulty_alignment": {
+    "status": "verified",
+    "ordering_sha256": "c22fe7b15ce9bfc0fcadf2b9f5ed52c541eec0688d4d2cacdbe98b9ef4b4e33a",
+    "draft_tiers": "30 concrete comparisons,30 intermediate relevant criteria,40 multiple criteria, transitive relations, changing results, missing evidence and fair comparison",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions reviewed and rewritten; remaining bank pending.",
+    "Question IDs, option IDs, key positions, scopes, status and difficulty preserved. 30 original diagrams added.",
+    "No previous original or unrelated image files removed."
+  ]
+}

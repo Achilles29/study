@@ -1,0 +1,540 @@
+{
+  "status": "passed",
+  "checks": 70,
+  "difficult_semantic_checks": 28,
+  "bounded_models": 40,
+  "plan_sha256": "af19af44297f3e783a27c38766b694e12908793bec8ae09ebb90181414931774",
+  "scope": "Seventy rewritten scientific evidence and graph items; independent data, scale, counts, intervals, method and abstract source models. Prior30 unchanged.",
+  "records": [
+    {
+      "number": 10,
+      "id": 75440,
+      "answer": "Isi air yang tercatat berkurang lima unit.",
+      "key": "A",
+      "reason": "Selisih kedua pengukuran adalah 17−12=5. Penyebab pengurangan belum ditentukan oleh dua angka itu saja.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 11,
+      "id": 75442,
+      "answer": "Mungkin sebagian menguap.",
+      "key": "B",
+      "reason": "Kata mungkin memperkenalkan penjelasan tentang penyebab. Angka perubahan dapat diukur, sedangkan sebab memerlukan bukti tambahan."
+    },
+    {
+      "number": 12,
+      "id": 75444,
+      "answer": "Jumlah bibit kebun sekolah pada empat Senin.",
+      "key": "C",
+      "reason": "Judul yang sesuai menyebut variabel jumlah bibit, lokasi, dan rentang pengamatan empat Senin."
+    },
+    {
+      "number": 13,
+      "id": 75446,
+      "answer": "Waktu enam menit.",
+      "key": "B",
+      "reason": "Satuan menit menjelaskan bahwa sumbu tersebut mengukur waktu, bukan panjang, massa, atau jumlah jenis."
+    },
+    {
+      "number": 14,
+      "id": 75448,
+      "answer": "Belum ada hasil ukur.",
+      "key": "D",
+      "reason": "Tidak adanya pengukuran bukan bukti suhu nol atau nilai tertentu. Jika dibuat perkiraan, statusnya harus dibedakan dari hasil ukur."
+    },
+    {
+      "number": 15,
+      "id": 75450,
+      "answer": "Catatan waktu es mencair di P dan Q pada pengujian sebanding.",
+      "key": "B",
+      "reason": "Klaim tentang lebih dahulu memerlukan catatan waktu kedua kondisi. Tampilan wadah dan popularitas bukan bukti langsung."
+    },
+    {
+      "number": 16,
+      "id": 75452,
+      "answer": "Pertahankan hasil dua petak; tinjau dugaan dan metode.",
+      "key": "C",
+      "reason": "Bukti yang sah tidak disesuaikan dengan harapan. Dugaan dapat ditinjau atau diperbaiki setelah melihat hasil.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 17,
+      "id": 75454,
+      "answer": "Belum dapat memisahkan pengaruh suhu dan angin.",
+      "key": "D",
+      "reason": "Dua kondisi berubah bersama. Hasil berguna tetapi perlu pembanding terarah untuk mengetahui hubungan masing-masing faktor."
+    },
+    {
+      "number": 18,
+      "id": 75456,
+      "answer": "Tidak, karena panjang dan waktu berbeda besaran.",
+      "key": "C",
+      "reason": "Operasi penjumlahan memerlukan besaran yang sejenis. Panjang dan durasi tidak dapat langsung dijumlahkan menjadi panjang."
+    },
+    {
+      "number": 19,
+      "id": 75458,
+      "answer": "Agar pembaca dapat menelusuri data dan memahami cakupannya.",
+      "key": "C",
+      "reason": "Identitas sumber, waktu dan lokasi membantu menilai apakah data sesuai dengan pertanyaan yang sedang dijawab."
+    },
+    {
+      "number": 20,
+      "id": 75460,
+      "answer": "Nilai setiap batang menurut skala dan satuannya.",
+      "key": "C",
+      "reason": "Panjang batang hanya bermakna melalui skala. Skala berbeda dapat membuat batang yang pendek mewakili nilai lebih besar."
+    },
+    {
+      "number": 21,
+      "id": 75462,
+      "answer": "Supaya klaim terbatas pada bukti yang telah diperoleh.",
+      "key": "D",
+      "reason": "Keterangan cakupan membatasi kesimpulan pada tiga ulangan tersebut. Generalisasi ke keadaan lain membutuhkan bukti tambahan."
+    },
+    {
+      "number": 22,
+      "id": 75464,
+      "answer": "Memungkinkan pembaca memeriksa cara angka pertama diperoleh.",
+      "key": "D",
+      "reason": "Alat, acuan, dan langkah membantu menelusuri hasil dan kemungkinan perbedaan. Rincian metode bukan jaminan mutlak ketepatan."
+    },
+    {
+      "number": 23,
+      "id": 75466,
+      "answer": "Tinggi awal kedua tanaman dan lama pengamatan.",
+      "key": "A",
+      "reason": "Pertambahan tinggi dihitung akhir dikurangi awal. Selang pengamatan juga perlu diperhatikan ketika membandingkan hasil pertumbuhan."
+    },
+    {
+      "number": 24,
+      "id": 75468,
+      "answer": "Nyatakan angka itu sebagai perkiraan, bukan hasil ukur yang telah dilakukan.",
+      "key": "B",
+      "reason": "Perkiraan dan pengukuran mempunyai cara perolehan berbeda. Status angka harus sesuai dengan bukti yang tersedia."
+    },
+    {
+      "number": 25,
+      "id": 75470,
+      "answer": "Warna favorit anggota kelompok yang membuat laporan.",
+      "key": "B",
+      "reason": "Warna favorit tidak berkaitan dengan waktu berhenti atau kondisi perbandingan. Bukti lain mendukung penelaahan klaim."
+    },
+    {
+      "number": 26,
+      "id": 75472,
+      "answer": "Catatan penyerapan kertas pembanding pada metode yang sama.",
+      "key": "C",
+      "reason": "Klaim lebih menyerap memerlukan data bahan pembanding. Metode sebanding membantu menilai perbedaan yang dimaksud."
+    },
+    {
+      "number": 27,
+      "id": 75474,
+      "answer": "Tidak; tiga jenis mungkin terdiri atas sepuluh individu.",
+      "key": "A",
+      "reason": "Jenis dan individu merupakan unit hitungan berbeda. Sepuluh burung dapat berasal dari tiga jenis.",
+      "bounded_model": "10"
+    },
+    {
+      "number": 28,
+      "id": 75476,
+      "answer": "Tidak, karena lokasi dan pertanyaan sumber harus sesuai.",
+      "key": "A",
+      "reason": "Kebaruan hanya satu aspek. Bukti harus relevan dengan lokasi, pertanyaan, waktu, dan metode yang sedang ditelaah."
+    },
+    {
+      "number": 29,
+      "id": 75478,
+      "answer": "Tidak; keterangan itu membantu pembaca memahami batas data.",
+      "key": "D",
+      "reason": "Data dua lokasi tetap berguna, tetapi belum mencakup semua. Menyatakan batas menjaga kesimpulan tidak lebih luas daripada bukti."
+    },
+    {
+      "number": 30,
+      "id": 75480,
+      "answer": "Ubah tabel menjadi 14 cm dengan merujuk catatan asli dan catat alasan koreksi.",
+      "key": "C",
+      "reason": "Kesalahan diketahui dari sumber asli. Koreksi diarahkan pada angka salinan, bukan mengganti data lain secara acak.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 40,
+      "id": 75482,
+      "answer": "P bertambah 7 cm dan Q 5 cm.",
+      "key": "A",
+      "reason": "Perubahan P 12−5=7, Q 14−9=5. Nilai akhir Q lebih tinggi, tetapi pertambahan P lebih besar.",
+      "bounded_model": "(7, 5)"
+    },
+    {
+      "number": 41,
+      "id": 75484,
+      "answer": "1 unit; grafik B lebih besar.",
+      "key": "C",
+      "reason": "A empat petak dikali dua = 8 unit, B tiga petak dikali tiga = 9 unit. Selisihnya satu dan B lebih besar, walaupun batang B lebih pendek.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 42,
+      "id": 75486,
+      "answer": "Tidak; rata-rata enam dapat berasal dari hasil 3, 6, 9 yang berbeda.",
+      "key": "B",
+      "reason": "Jumlah tiga hasil 18, dibagi tiga menjadi enam. Dua hasil berbeda dari enam, sehingga rerata tidak mewakili nilai tiap ulangan secara persis.",
+      "bounded_model": "(Fraction(6, 1), 3)"
+    },
+    {
+      "number": 43,
+      "id": 75488,
+      "answer": "Belum dapat memastikan perbedaan disebabkan jenis kertas saja.",
+      "key": "C",
+      "reason": "Dua faktor berbeda sekaligus. Perbandingan lanjutan yang menjaga waktu serta kondisi lain membantu menelaah pengaruh jenis kertas."
+    },
+    {
+      "number": 44,
+      "id": 75490,
+      "answer": "A dan B",
+      "key": "B",
+      "reason": "Pemeriksaan memerlukan angka yang hendak dijelaskan serta metode yang menghasilkannya. Komentar menarik bukan pengganti data atau metode."
+    },
+    {
+      "number": 45,
+      "id": 75492,
+      "answer": "Tidak; selisih data tetap 2 unit, sedangkan kesan panjang batang berubah.",
+      "key": "A",
+      "reason": "Nilai ujung tetap 14 dan 16. Grafik kedua hanya menampilkan bagian di atas 12. Selisih asli tetap 16−14=2.",
+      "bounded_model": "(2, 2)"
+    },
+    {
+      "number": 46,
+      "id": 75494,
+      "answer": "Catatan awal dan akhir Q yang diperoleh pada kondisi sebanding.",
+      "key": "C",
+      "reason": "Klaim lebih banyak membutuhkan perubahan pada P dan Q. Data Q yang sebanding belum tersedia."
+    },
+    {
+      "number": 47,
+      "id": 75496,
+      "answer": "Tidak; suhu ruang A pada siang belum tercatat.",
+      "key": "B",
+      "reason": "Perubahan pada A memerlukan pengamatan A pada waktu berbeda. Dua pembacaan ruang berbeda tidak membuktikan perubahan ruang A."
+    },
+    {
+      "number": 48,
+      "id": 75498,
+      "answer": "Q rata-rata 8 cm, P 7 cm.",
+      "key": "A",
+      "reason": "P 21÷3=7, Q 16÷2=8. Jumlah ulangan yang berbeda membuat urutan total dapat berbeda dari rerata.",
+      "bounded_model": "(Fraction(7, 1), Fraction(8, 1))"
+    },
+    {
+      "number": 49,
+      "id": 75500,
+      "answer": "Catat hasil dan tinjau batas atau ketepatan hipotesis.",
+      "key": "B",
+      "reason": "Data yang tidak cocok memberi alasan meninjau penjelasan. Tidak boleh mengubah catatan sah semata agar sesuai prediksi."
+    },
+    {
+      "number": 50,
+      "id": 75502,
+      "answer": "Total tumbuhan teramati pada petak A dan B; petak C, D, E belum diamati.",
+      "key": "C",
+      "reason": "Angka total saat ini hanya mencakup dua petak. Tiga petak belum diketahui, bukan otomatis tidak memiliki tumbuhan."
+    },
+    {
+      "number": 51,
+      "id": 75504,
+      "answer": "15 mm",
+      "key": "C",
+      "reason": "Empat sentimeter sama dengan 40 mm. Pertambahan 55−40=15 mm setelah satuannya disamakan.",
+      "bounded_model": "15"
+    },
+    {
+      "number": 52,
+      "id": 75506,
+      "answer": "Sebelas dari lima belas ulangan memenuhi syarat.",
+      "key": "B",
+      "reason": "Data menunjukkan 11 keberhasilan dari 15. Kata seluruh akan mengubah cakupan bukti yang tersedia.",
+      "bounded_model": "(11, 4)"
+    },
+    {
+      "number": 53,
+      "id": 75508,
+      "answer": "Belum pasti karena kondisi lain juga berubah dan foto saja belum menjelaskan penyebab tunggal.",
+      "key": "C",
+      "reason": "Urutan waktu dan perubahan kondisi dapat memberi petunjuk. Namun ada lebih dari satu kemungkinan, sehingga perlu bukti tambahan."
+    },
+    {
+      "number": 54,
+      "id": 75510,
+      "answer": "Sama-sama 12 unit.",
+      "key": "C",
+      "reason": "P 3×4=12 dan Q 6×2=12, sehingga nilainya sama meski ukuran petak yang digambar berbeda.",
+      "bounded_model": "(12, 12)"
+    },
+    {
+      "number": 55,
+      "id": 75512,
+      "answer": "Perbarui daftar dan tinjau dugaan karena selisih terbaru tiga, bukan dua.",
+      "key": "B",
+      "reason": "Selisih awal 8−6=2, berikutnya 11−8=3. Dugaan kenaikan tetap dua belum sesuai seluruh data.",
+      "bounded_model": "(2, 3)"
+    },
+    {
+      "number": 56,
+      "id": 75514,
+      "answer": "Suhu, waktu yang diperlukan, dan kondisi uji relevan.",
+      "key": "C",
+      "reason": "Variabel yang diuji dan hasil yang diukur harus tercatat agar hubungan suhu dan waktu dapat ditelaah."
+    },
+    {
+      "number": 57,
+      "id": 75516,
+      "answer": "Tidak; dua buku berasal dari pengamatan yang sama.",
+      "key": "C",
+      "reason": "Menyalin data tidak membuat pengamatan baru. Sumber bukti dihitung dari proses pengamatan, bukan jumlah salinan.",
+      "bounded_model": "1"
+    },
+    {
+      "number": 58,
+      "id": 75518,
+      "answer": "Waktu, tempat, dan metode karena pengukuran tidak memakai kondisi sama.",
+      "key": "A",
+      "reason": "Perbedaan suhu dapat mencerminkan kondisi yang berbeda. Periksa cakupan serta metode sebelum menarik kesimpulan tentang kesalahan."
+    },
+    {
+      "number": 59,
+      "id": 75520,
+      "answer": "Simulasi menghasilkan pengurangan 3 unit pada asumsi yang dipakai.",
+      "key": "C",
+      "reason": "Hasil model bergantung pada asumsi dan batasnya. Kejadian nyata perlu bukti atau pengukuran tersendiri."
+    },
+    {
+      "number": 60,
+      "id": 75522,
+      "answer": "Periksa sumber terbaru lalu selaraskan grafik dengan angka tabel yang benar.",
+      "key": "D",
+      "reason": "Dua penyajian hasil harus merujuk pada sumber yang sama. Pembaruan satu bagian perlu diselaraskan dengan bagian lain.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 73,
+      "id": 75524,
+      "answer": "8 dan 6,5",
+      "key": "D",
+      "reason": "Total awal 4×6=24. Tiga data berjumlah16 sehingga data keempat awal8. Setelah diubah menjadi10, total26 dan rata-rata26÷4=6,5.",
+      "bounded_model": "(8, Fraction(13, 2))"
+    },
+    {
+      "number": 74,
+      "id": 75526,
+      "answer": "Q dan R",
+      "key": "B",
+      "reason": "P memiliki empat dan sepuluh di luar batas. Semua angka Q dan R berada dalam rentang. Total serta rata-rata sama tidak menjamin semua ulangan memenuhi.",
+      "bounded_model": "([21, 21, 21], ['Q', 'R'])"
+    },
+    {
+      "number": 75,
+      "id": 75528,
+      "answer": "Hasil yang benar-benar diperoleh pada kondisi B dengan metode sebanding.",
+      "key": "D",
+      "reason": "Dua prediksi pada B berbeda, sehingga hasil B dapat menilai kecocokan X dan Y. Hasil tidak harus salah satu dari 10 dan 6, sehingga keduanya masih dapat perlu ditinjau.",
+      "bounded_model": "(True, True)"
+    },
+    {
+      "number": 76,
+      "id": 75530,
+      "answer": "6, 7, atau 8",
+      "key": "C",
+      "reason": "Batas bawah terketat ialah x>5 dan batas atas x<9. Jadi bilangan bulat 6,7,8, tidak mencakup kedua batas.",
+      "bounded_model": "[6, 7, 8]"
+    },
+    {
+      "number": 77,
+      "id": 75532,
+      "answer": "4,6",
+      "key": "D",
+      "reason": "Jumlah gabungan 8+15=23, luas 2+3=5, sehingga 23÷5=4,6 per satuan luas. Rata-rata sederhana dari 4 dan 5 mengabaikan perbedaan luas.",
+      "bounded_model": "Fraction(23, 5)"
+    },
+    {
+      "number": 78,
+      "id": 75534,
+      "answer": "P 9, Q 6; selisih P lebih besar 3 unit.",
+      "key": "B",
+      "reason": "Selisih tinggi masing-masing tiga petak. Skala P memberi 3×3=9, Q 3×2=6. Selisih dua grafik berbeda tiga unit.",
+      "bounded_model": "(9, 6, 3)"
+    },
+    {
+      "number": 79,
+      "id": 75536,
+      "answer": "2: A dan D",
+      "key": "A",
+      "reason": "A, B, C berasal dari satu pengamatan. D merupakan pengamatan lain. Dua asal ini dapat diperbandingkan setelah cakupan dan metode dipastikan sesuai.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 80,
+      "id": 75538,
+      "answer": "5 unit",
+      "key": "B",
+      "reason": "Tanpa keluaran tambahan, isi 32+9−14=27. Akhir 22, sehingga keluaran tambahan 27−22=5.",
+      "bounded_model": "5"
+    },
+    {
+      "number": 81,
+      "id": 75540,
+      "answer": "Ada sedikitnya dua batu berlabel Q.",
+      "key": "B",
+      "reason": "Kedua batu P wajib memiliki Q. Batu lain mungkin juga memiliki Q sehingga jumlah tepat belum diketahui; arah aturan tidak boleh dibalik.",
+      "bounded_model": "2"
+    },
+    {
+      "number": 82,
+      "id": 75542,
+      "answer": "Klaim semua terbantah pada ulangan tersebut, tanpa menyatakan seluruh A lebih pendek.",
+      "key": "A",
+      "reason": "Satu ulangan yang memenuhi cakupan tetapi tidak memenuhi hasil lebih panjang cukup membantah klaim universal. Kebalikannya untuk semua ulangan belum terbukti.",
+      "bounded_model": "False"
+    },
+    {
+      "number": 83,
+      "id": 75544,
+      "answer": "1: A dan C",
+      "key": "B",
+      "reason": "A-C mencakup kelima unsur. A-B kehilangan sumber; A-D kehilangan batas; B-C kehilangan data; B-D kehilangan satuan; C-D kehilangan metode. Hanya satu pasangan lengkap.",
+      "bounded_model": "[('A', 'C')]"
+    },
+    {
+      "number": 84,
+      "id": 75546,
+      "answer": "9",
+      "key": "C",
+      "reason": "Total empat hasil 4×7=28. Tiga data berjumlah19, sehingga data keempat 28−19=9.",
+      "bounded_model": "9"
+    },
+    {
+      "number": 85,
+      "id": 75548,
+      "answer": "Hasil P terulang sama, tetapi berbeda dua cm dari acuan yang benar.",
+      "key": "A",
+      "reason": "Keterulangan menunjukkan hasil seragam. Ketepatan perlu dibandingkan dengan acuan; selisih 12−10=2 cm menunjukkan hasil berbeda dari acuan.",
+      "bounded_model": "([2, 2, 2], 0)"
+    },
+    {
+      "number": 86,
+      "id": 75550,
+      "answer": "Q saja pada empat data ini; belum membuktikan semua kondisi di masa depan.",
+      "key": "D",
+      "reason": "Hanya Q memenuhi keempat data saat ini. Kesesuaian pada cakupan terbatas belum menjamin generalisasi ke kondisi lain.",
+      "bounded_model": "['Q']"
+    },
+    {
+      "number": 87,
+      "id": 75552,
+      "answer": "Q dan R",
+      "key": "D",
+      "reason": "Semua total18. Rentang P8, Q4, R2. Hanya Q dan R memenuhi rentang maksimal empat, termasuk tepat empat.",
+      "bounded_model": "['Q', 'R']"
+    },
+    {
+      "number": 88,
+      "id": 75554,
+      "answer": "A adalah pengukuran, B perkiraan; status serta cara perolehan tetap berbeda.",
+      "key": "C",
+      "reason": "Kesamaan angka tidak mengubah cara memperoleh data. Pembaca harus mengetahui apakah nilai merupakan hasil pengamatan atau perkiraan."
+    },
+    {
+      "number": 89,
+      "id": 75556,
+      "answer": "P–Q dan R–S",
+      "key": "D",
+      "reason": "P-Q menjaga suhu rendah, R-S menjaga suhu tinggi. Dalam kedua pasangan, cahaya berbeda. Pasangan lain mengubah suhu atau kedua unsur bersama.",
+      "bounded_model": "[('P', 'Q'), ('R', 'S')]"
+    },
+    {
+      "number": 90,
+      "id": 75558,
+      "answer": "6",
+      "key": "C",
+      "reason": "A,B,D semuanya harus selesai sebelum C, dan E sesudah C. Tiga tugas pertama dapat diurutkan 3×2×1=6 cara; C dan E tetap dua terakhir.",
+      "bounded_model": "6"
+    },
+    {
+      "number": 91,
+      "id": 75560,
+      "answer": "P dan R bertambah tujuh; Q akhir 13 paling besar.",
+      "key": "A",
+      "reason": "Pertambahan P7,Q5,R7,S5. Akhir terbesar Q13. Pertambahan dan nilai akhir mengukur hal berbeda.",
+      "bounded_model": "(['P', 'R'], 'Q')"
+    },
+    {
+      "number": 92,
+      "id": 75562,
+      "answer": "10–13 contoh",
+      "key": "D",
+      "reason": "Sepuluh sudah sesuai. Tiga yang belum diperiksa dapat menambah nol hingga tiga, sedangkan tiga yang telah terbukti tidak sesuai tidak bisa dihitung. Rentangnya 10 sampai 13.",
+      "bounded_model": "(10, 13)"
+    },
+    {
+      "number": 93,
+      "id": 75564,
+      "answer": "3 jika total bersama, 6 jika total tiap kelompok.",
+      "key": "D",
+      "reason": "Total bersama 24 dibagi delapan menjadi3. Jika masing-masing kelompok total24, gabungan48 dibagi delapan menjadi6. Definisi total harus dipastikan.",
+      "bounded_model": "(Fraction(3, 1), Fraction(6, 1))"
+    },
+    {
+      "number": 94,
+      "id": 75566,
+      "answer": "8",
+      "key": "B",
+      "reason": "Hapus tiga salinan tambahan sehingga ada sembilan ulangan asli. Satu ulangan metode berbeda tidak dipakai dalam perbandingan ini, tersisa delapan; penyisihan metode dicatat, bukan disembunyikan.",
+      "bounded_model": "8"
+    },
+    {
+      "number": 95,
+      "id": 75568,
+      "answer": "Kedua prediksi tidak cocok pada uji ini; tinjau dugaan atau asumsi.",
+      "key": "B",
+      "reason": "Hasil tetap 10, tidak naik maupun turun seperti prediksi. Uji pembeda tidak harus mengesahkan salah satu dugaan jika keduanya tidak cocok.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 96,
+      "id": 75570,
+      "answer": "9",
+      "key": "D",
+      "reason": "Angka lain yang benar berjumlah 2+5+8=15. Total benar 24, jadi angka ketiga seharusnya 24−15=9. Informasi jumlah dan lokasi kesalahan memungkinkan koreksi.",
+      "bounded_model": "9"
+    },
+    {
+      "number": 97,
+      "id": 75572,
+      "answer": "4 jalur; Q",
+      "key": "D",
+      "reason": "Dua pilihan menuju Q dapat disambung dengan dua pilihan dari Q menuju T, sehingga 2×2=4 jalur. Q ada pada semuanya; A, B, dan C tidak. Ini model jejak pemeriksaan, bukan perubahan dunia nyata.",
+      "bounded_model": "(4, {'Q'})"
+    },
+    {
+      "number": 98,
+      "id": 75574,
+      "answer": "4",
+      "key": "D",
+      "reason": "P perlu satu, Q dua, R satu, S tidak perlu. Total empat; setiap draf harus memuat ketiga aspek yang benar sendiri.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 99,
+      "id": 75576,
+      "answer": "Jelaskan kondisi yang mendukung P, catat uji baru, dan batasi klaim selalu.",
+      "key": "D",
+      "reason": "Bukti awal dan baru perlu dipertahankan. Uji baru membantah klaim universal, tetapi belum membuktikan klaim universal kebalikannya."
+    },
+    {
+      "number": 100,
+      "id": 75578,
+      "answer": "Pertahankan empat status berbeda; hanya B yang teramati tidak terjadi.",
+      "key": "C",
+      "reason": "Tidak diamati dan masih dugaan tidak sama dengan bukti tidak terjadi. Laporan harus mempertahankan status yang benar-benar didukung."
+    }
+  ]
+}

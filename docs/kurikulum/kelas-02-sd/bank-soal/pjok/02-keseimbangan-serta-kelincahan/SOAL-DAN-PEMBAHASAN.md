@@ -1,1111 +1,1208 @@
-## 1. Mudah
+# Keseimbangan serta kelincahan — revisi bahasa 4 Desember 2026
 
-Mira berdiri dengan satu kaki di lantai datar sambil mempertahankan bentuk tubuhnya. Kemampuan yang sedang dilatih ialah ....
+Soal ini melatih keseimbangan diam dan bergerak, daerah tumpuan, respons perubahan arah, pengendalian tubuh, serta refleksi pengamatan. Keterampilan nyata tetap dinilai melalui praktik aman dengan guru sesuai kebutuhan.
 
-A. kekuatan memukul benda
-B. keseimbangan saat diam
-C. lemparan bola ke sasaran
-D. kecepatan berlari lurus
+## 1. Mudah — ID 51042
 
-**Kunci: B.** Mira menjaga tubuh pada posisi yang sama tanpa berpindah. Latihan ini berkaitan dengan keseimbangan diam, bukan lemparan, pukulan, atau lari.
+Mira berdiri pada lantai datar dengan kaki kiri menapak dan kaki kanan terangkat. Ia berusaha mempertahankan posisi di tempatnya dengan bimbingan guru. Kemampuan yang dilatih ialah ...
 
-## 2. Mudah
+- **A.** kelincahan berpindah arah
+- **B.** keseimbangan saat diam
+- **C.** kecepatan berlari
+- **D.** keterampilan menangkap benda
 
-Yoga berjalan mengikuti garis lantai sambil menjaga tubuh tidak mudah oleng. Ia sedang memakai keseimbangan ....
+**Kunci: B.** Mira menjaga posisi tubuh tanpa berpindah. Itu contoh keseimbangan diam atau statis.
 
-A. hanya ketika kedua tangan menapak
-B. hanya setelah tiba di tempat akhir
-C. sambil bergerak
-D. tanpa tubuh berpindah antartanda
+## 2. Mudah — ID 51044
 
-**Kunci: C.** Keseimbangan juga diperlukan ketika berpindah. Menjaga tubuh saat berjalan di garis merupakan contoh keseimbangan bergerak.
+Yoga mengikuti garis yang dibuat guru di lantai. Selama melangkah, ia menjaga pijakan dan tubuhnya agar tetap terkendali. Jenis keseimbangan ini disebut ...
 
-## 3. Mudah
+- **A.** keseimbangan saat berdiri diam
+- **B.** keseimbangan hanya ketika berhenti
+- **C.** keseimbangan sambil bergerak
+- **D.** kekuatan memindahkan benda
 
-Alya berpindah arah mengikuti tanda kerucut dengan cepat dan tetap terkendali. Kemampuan yang paling berkaitan dengan tugas itu ialah ....
+**Kunci: C.** Berpindah tempat dengan tubuh tetap terkendali memerlukan keseimbangan bergerak atau dinamis.
 
-A. kelenturan jari untuk menulis
-B. kelincahan
-C. ketepatan melempar
-D. kekuatan genggaman benda
+## 3. Mudah — ID 51046
 
-**Kunci: B.** Kelincahan melibatkan perubahan arah yang cepat dan terkontrol. Tugas Alya tidak memakai lemparan atau genggaman.
+Alya mengikuti aba-aba perubahan arah saat permainan gerak di ruang yang sudah disiapkan guru. Ia merespons dengan cepat dan tetap mengendalikan tubuh. Kemampuan apa yang tampak?
 
-## 4. Mudah
+- **A.** Kelenturan pergelangan untuk menulis.
+- **B.** Kelincahan.
+- **C.** Kekuatan menggenggam alat.
+- **D.** Ketepatan melempar bola.
 
-Pada lantai yang sama, kaki Sani semula sangat rapat. Guru memintanya membuka jarak kedua kaki sewajarnya untuk mencoba posisi lebih stabil. Yang diubah ialah ....
+**Kunci: B.** Kelincahan memadukan perubahan arah dengan ketepatan respons dan pengendalian tubuh, bukan sekadar kecepatan lurus.
 
-A. lebar tumpuan kaki
-B. jarak dengan teman yang sedang menunggu
-C. arah pandangan menuju tanda akhir
-D. posisi lengan di atas kepala
+## 4. Mudah — ID 51048
 
-**Kunci: A.** Kedua kaki tetap dua, tetapi daerah tumpuannya menjadi lebih lebar. Ini salah satu penyesuaian yang dapat membantu keseimbangan pada kondisi setara.
+Sani berdiri dengan kaki berdekatan. Guru meminta ia mencoba posisi kaki yang sedikit lebih terbuka pada lantai yang sama. Unsur apa yang diubah?
 
-## 5. Mudah
+- **A.** Lebar daerah tumpuan.
+- **B.** Jumlah kaki yang dimiliki.
+- **C.** Arah hadap tubuh.
+- **D.** Arah pandangan mata.
 
-Saat berdiri satu kaki, Hana merentangkan lengan ke samping sesuai contoh guru. Lengan itu membantu ....
+**Kunci: A.** Kedua kaki tetap menapak, tetapi tempatnya lebih renggang. Daerah tumpuan yang lebih lebar dapat membantu kestabilan dalam kondisi lain setara.
 
-A. menyesuaikan keseimbangan tubuh
-B. menjadi tumpuan di lantai walau tidak menyentuhnya
-C. membuat kaki tidak perlu menapak lagi
-D. mengubah posisi diam menjadi lari
+## 5. Mudah — ID 51050
 
-**Kunci: A.** Lengan dapat membantu mengatur keseimbangan. Namun lengan di udara bukan titik tumpuan pada lantai dan kaki tetap menopang tubuh.
+Hana berusaha menjaga posisi berdiri satu kaki dengan lengan direntangkan sesuai contoh guru. Apa fungsi lengan pada kegiatan itu?
 
-## 6. Mudah
+- **A.** Membantu menyesuaikan keseimbangan tubuh.
+- **B.** Menambah dua kontak lantai meskipun lengan terangkat.
+- **C.** Menggantikan kaki sebagai satu-satunya penopang.
+- **D.** Mengubah kegiatan diam menjadi lari.
 
-Kelompok akan berlatih di garis lantai. Sebagian lantai basah. Bagian yang perlu ditangani sebelum latihan ialah ....
+**Kunci: A.** Lengan dapat membantu mengendalikan posisi tubuh. Karena tidak menyentuh lantai, lengan bukan tambahan kontak lantai.
 
-A. permukaan basah agar tidak menjadi tempat latihan yang licin
-B. mengubah urutan belokan sebelum memeriksa permukaan
-C. memajukan tanda akhir sebagai pengganti memeriksa lantai
-D. menambah jumlah ulangan lebih dahulu
+## 6. Mudah — ID 51052
 
-**Kunci: A.** Kondisi lantai berkaitan langsung dengan pijakan. Guru perlu memastikan tempat latihan sesuai; mengubah ulangan, belokan, atau tanda akhir tidak mengatasi permukaan yang masih basah.
+Guru melihat lantai tempat latihan keseimbangan terkena air. Apa yang harus dilakukan sebelum murid mencoba geraknya?
 
-## 7. Mudah
+- **A.** Tunggu sampai tempat dinyatakan aman oleh guru atau gunakan tempat lain yang sesuai.
+- **B.** Tambah jumlah percobaan agar semua anak cepat terbiasa.
+- **C.** Pindahkan tanda akhir tanpa memeriksa bagian basah.
+- **D.** Pertahankan latihan pada bagian yang basah karena tanda sudah dipasang.
 
-Di antara tempat berikut, yang lebih sesuai untuk awal latihan keseimbangan dengan bimbingan guru ialah ....
+**Kunci: A.** Lantai basah dapat mengganggu pijakan. Kondisi tempat harus ditangani orang dewasa sebelum dipakai.
 
-A. susunan bangku yang belum diperiksa
-B. lantai datar yang kering dan ruangnya cukup
-C. tepi meja tinggi yang sempit
-D. permukaan kursi yang beroda
+## 7. Mudah — ID 51054
 
-**Kunci: B.** Latihan awal memakai tempat datar, kering, serta ruang cukup. Permukaan bergerak, tinggi, atau belum diperiksa menambah risiko yang tidak diperlukan.
+Untuk latihan menjaga keseimbangan saat berdiri, guru memilih tempat yang ...
 
-## 8. Mudah
+- **A.** berisi perabot yang belum diperiksa
+- **B.** datar, kering, dan memiliki ruang cukup
+- **C.** sempit dengan banyak barang di sekitar tempat berdiri
+- **D.** memiliki permukaan bergerak yang belum sesuai petunjuk
 
-Dua kaki Nia semula menapak. Ia lalu mengangkat kaki kanan. Kaki yang masih menjadi tumpuan ialah ....
+**Kunci: B.** Latihan awal memerlukan permukaan yang stabil serta ruang cukup. Kegiatan mengikuti kesiapan anak dan pengawasan guru.
 
-A. kanan yang diangkat
-B. kedua kaki tetap menapak
-C. kiri
-D. tidak ada kaki yang menapak
+## 8. Mudah — ID 51056
 
-**Kunci: C.** Jika kaki kanan sudah terangkat, kaki kiri yang tersisa menyentuh lantai. Mengangkat satu kaki mengubah daerah tumpuan.
 
-## 9. Mudah
 
-Guru meminta anak memilih satu titik di depan untuk dipandang saat menjaga posisi. Tujuannya membantu ....
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-008.png)
 
-A. memperpanjang langkah secara otomatis
-B. mengubah posisi diam menjadi lari
-C. menambah jumlah bagian tubuh yang menyentuh lantai
-D. fokus saat mengendalikan keseimbangan
 
-**Kunci: D.** Fokus pandangan pada titik membantu pengendalian. Mata tetap terbuka dan tubuh masih perlu ditopang serta disesuaikan.
+Pada kartu Nia, kaki kanan terangkat. Simbol kontak lantai menunjukkan kaki yang menopang tubuhnya. Mana kaki tersebut?
 
-## 10. Mudah
+- **A.** Kaki kanan.
+- **B.** Kedua kaki.
+- **C.** Kaki kiri.
+- **D.** Tidak satu pun.
 
-Anak berjalan pelan lalu berhenti dan mempertahankan posisi seperti patung. Urutan tugasnya ialah ....
+**Kunci: C.** Kaki kiri masih menapak; kaki kanan tidak menjadi tumpuan lantai karena terangkat.
 
-A. bergerak lalu menjaga keseimbangan diam
-B. memutar benda lalu melepasnya
-C. melempar lalu menangkap
-D. diam lalu terus berlari tanpa berhenti
+## 9. Mudah — ID 51058
 
-**Kunci: A.** Bagian pertama berpindah tempat, bagian kedua menjaga posisi tetap. Permainan patung menghubungkan pengendalian gerak dengan posisi diam.
+Guru meminta murid menjaga pandangan pada satu tanda di depan ketika mencoba berdiri stabil. Mengapa petunjuk itu membantu?
 
-## 11. Mudah
+- **A.** Menambah jumlah kontak kaki di lantai.
+- **B.** Membuat langkah setiap murid sama panjang.
+- **C.** Menetapkan bahwa posisi sudah stabil tanpa perlu diamati.
+- **D.** Menjaga fokus saat mengendalikan posisi tubuh.
 
-Tanda panah mengarahkan gerak ke kanan anak. Agar merespons sesuai arah, anak perlu ....
+**Kunci: D.** Fokus pandangan dapat membantu pengendalian keseimbangan. Hasilnya tetap perlu diamati.
 
-A. selalu bergerak ke sisi teman yang paling cepat
-B. mengikuti kanan penonton tanpa memeriksa arah hadapnya
-C. mengganti arah dengan pilihan sendiri
-D. membaca arah tanda dari acuan yang dijelaskan guru
+## 10. Mudah — ID 51060
 
-**Kunci: D.** Petunjuk arah dibaca menurut acuan tugas. Mengikuti teman atau mengganti arah sendiri belum tentu sesuai dengan tanda.
+Dalam permainan patung, anak berjalan pelan. Saat aba-aba berhenti muncul, ia menjaga posisi tubuh tanpa berpindah. Dua kemampuan yang digunakan berturut-turut ialah ...
 
-## 12. Mudah
+- **A.** keseimbangan bergerak lalu keseimbangan diam
+- **B.** keseimbangan diam lalu bergerak
+- **C.** dua gerak melempar dan menangkap
+- **D.** keseimbangan diam pada kedua bagian
 
-Kedua kaki Sita menyentuh lantai. Tumit kanannya kemudian diangkat, tetapi jari kaki kanan tetap menyentuh lantai. Berapa kaki yang masih menyentuh lantai?
+**Kunci: A.** Pengendalian diperlukan selama berjalan, kemudian saat mempertahankan posisi setelah berhenti.
 
-A. 3
-B. 2
-C. 4
-D. 1
+## 11. Mudah — ID 51062
 
-**Kunci: B.** Kaki kiri tetap menapak dan bagian depan kaki kanan masih menyentuh lantai. Mengangkat tumit saja tidak sama dengan mengangkat seluruh kaki.
+Guru mengangkat panah yang berarti bergerak ke kanan menurut sisi tubuh masing-masing murid. Dua anak berdiri dengan arah hadap berbeda. Apa yang perlu mereka lakukan?
 
-## 13. Mudah
+- **A.** Selalu mengikuti sisi kanan teman yang lebih cepat.
+- **B.** Menggunakan kanan penonton sebagai acuan tanpa memperhatikan petunjuk.
+- **C.** Mengganti arah berdasarkan pilihan sendiri.
+- **D.** Ikuti kanan tubuh sendiri sesuai acuan yang dijelaskan guru.
+
+**Kunci: D.** Arah panah harus dipahami sesuai acuan. Kanan tubuh dapat berbeda dari kanan pengamat ketika arah hadap berbeda.
+
+## 12. Mudah — ID 51064
+
+
+
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-012.png)
+
+
+Pada gambar, tumit kanan terangkat tetapi bagian depan telapak kanan masih menyentuh lantai. Kaki kiri menapak penuh. Berapa kaki masih menyentuh lantai?
+
+- **A.** 1 kaki
+- **B.** 2 kaki
+- **C.** 0 kaki
+- **D.** 3 kaki
+
+**Kunci: B.** Kedua kaki masih memiliki kontak dengan permukaan, meskipun tumit kanan tidak menapak penuh.
+
+## 13. Mudah — ID 51066
 
 Pada model tubuh, dua kaki dan satu tangan menyentuh matras; tangan lain terangkat. Ada berapa bagian tubuh yang menjadi tumpuan?
 
-A. 1 bagian
-B. 3 bagian
-C. 4 bagian
-D. 2 bagian
+- **A.** 1 bagian
+- **B.** 3 bagian
+- **C.** 4 bagian
+- **D.** 2 bagian
 
 **Kunci: B.** Dua kaki ditambah satu tangan memberi tiga bagian yang menyentuh matras. Tangan yang terangkat tidak ikut dihitung.
 
-## 14. Mudah
+## 14. Mudah — ID 51068
 
-Lengan kiri diangkat, tetapi tubuh tetap diam dengan dua kaki menapak. Hal yang tetap sama pada cerita ini ialah ....
+Ita mengangkat satu lengan saat berdiri diam. Kedua kaki tetap menapak. Apa yang tidak berubah pada tumpuannya?
 
-A. jumlah kaki yang menjadi tumpuan
-B. bentuk posisi lengan
-C. letak lengan kiri
-D. tinggi tangan kiri dari lantai
+- **A.** Jumlah kaki yang menyentuh lantai.
+- **B.** Letak lengan yang diangkat.
+- **C.** Tinggi tangan dari lantai.
+- **D.** Bentuk posisi tangan.
 
-**Kunci: A.** Kedua kaki tetap menapak seperti semula. Mengubah letak lengan dapat membantu penyesuaian tubuh, tetapi tidak otomatis mengubah jumlah tumpuan kaki.
+**Kunci: A.** Perubahan letak lengan tidak mengurangi atau menambah kontak kaki jika kedua kaki tetap menapak.
 
-## 15. Mudah
+## 15. Mudah — ID 51070
 
-Saat mencoba berbelok, Deni merasa pusing. Ia sebaiknya ....
+Deni merasa pusing saat latihan perubahan arah. Ia belum menyelesaikan giliran. Apa yang sebaiknya dilakukan?
 
-A. berhenti dan memberi tahu guru
-B. melanjutkan sambil memejamkan mata
-C. mencoba belokan lebih tajam sendiri
-D. berputar lebih cepat sampai rasa pusing hilang
+- **A.** Berhenti dan beri tahu guru.
+- **B.** Menambah jumlah belokan agar tugas segera tuntas.
+- **C.** Menunggu sampai sesi berakhir untuk menyampaikan keluhan.
+- **D.** Mengganti latihan dengan putaran tubuh yang lebih cepat.
 
-**Kunci: A.** Pusing perlu disampaikan agar orang dewasa dapat membantu. Menambah putaran atau menutup mata sambil bergerak tidak memperbaiki kesiapan latihan.
+**Kunci: A.** Rasa pusing perlu mendapat perhatian orang dewasa. Tidak perlu memaksakan gerakan ketika merasa tidak nyaman.
 
-## 16. Mudah
+## 16. Mudah — ID 51072
 
-Jalur tanda sempit menuntut langkah yang terarah. Bagi murid yang baru belajar, yang lebih sesuai ialah ....
+Murid baru belajar mengikuti garis lantai sambil mempertahankan keseimbangan. Apa pilihan awal yang sesuai?
 
-A. memandang ke belakang sepanjang jalur
-B. langsung mengejar kecepatan teman tercepat
-C. membuat langkah sejauh mungkin setiap kali
-D. mulai dengan laju yang dapat dikendalikan
+- **A.** Menyesuaikan laju pada teman tercepat tanpa melihat kesiapan.
+- **B.** Memilih langkah paling panjang di setiap bagian.
+- **C.** Berjalan sambil mengabaikan garis yang menjadi sasaran.
+- **D.** Bergerak pada laju yang dapat dikendalikan dengan bimbingan guru.
 
-**Kunci: D.** Laju yang dapat dikendalikan membantu mengarahkan pijakan pada tanda. Penyesuaian mengikuti kesiapan murid dan bimbingan guru.
+**Kunci: D.** Gerak terkontrol dan pijakan yang sesuai lebih penting daripada mengejar laju orang lain.
 
-## 17. Mudah
+## 17. Mudah — ID 51074
 
-Rara melangkah dengan kedua lengan direntangkan. Untuk menilai keseimbangan bergeraknya, pengamat perlu melihat ....
+Rara merentangkan lengan ketika berjalan pelan di garis. Apa yang perlu diperhatikan guru untuk menilai keseimbangannya?
 
-A. apakah badan dan pijakan tetap terkendali selama melangkah
-B. lebar lengan saja tanpa melihat gerak badan
-C. jumlah langkah saja tanpa melihat cara berpindah
-D. apakah lengan sama tinggi dengan teman lain
+- **A.** Kendali badan dan pijakan selama berpindah.
+- **B.** Tinggi kedua lengan dibandingkan dengan teman saja.
+- **C.** Jumlah langkah tanpa melihat gerakan badan.
+- **D.** Warna tanda yang telah dilewati Rara.
 
-**Kunci: A.** Lengan direntangkan dapat membantu, tetapi belum mewakili seluruh pengendalian saat berpindah. Pengamat juga melihat badan serta pijakan selama gerak, bukan hanya bentuk satu anggota tubuh atau jumlah langkah.
+**Kunci: A.** Bentuk lengan merupakan salah satu penyesuaian, tetapi keseimbangan bergerak perlu dinilai dari keseluruhan pengendalian.
 
-## 18. Mudah
+## 18. Mudah — ID 51076
 
 Pada posisi satu kaki, kaki kanan diangkat dan kaki kiri menapak. Agar tetap seimbang, letak badan perlu dikendalikan terhadap ....
 
-A. sisi ruang yang paling jauh dari kaki kiri
-B. tempat kaki kanan yang sedang di udara
-C. letak teman yang sedang menonton
-D. daerah tumpuan kaki kiri
+- **A.** sisi ruang yang paling jauh dari kaki kiri
+- **B.** tempat kaki kanan yang sedang di udara
+- **C.** letak teman yang sedang menonton
+- **D.** daerah tumpuan kaki kiri
 
 **Kunci: D.** Kaki kiri menjadi tumpuan yang menyentuh lantai. Pengendalian badan berkaitan dengan daerah tumpuan tersebut; lengan dan bentuk posisi disesuaikan dengan bimbingan guru. Ini bukan perintah memiringkan badan sejauh mungkin.
 
-## 19. Mudah
+## 19. Mudah — ID 51078
 
-Menjaga seimbang tidak berarti seluruh tubuh harus dikunci kaku. Saat mulai oleng, anak dapat ....
+Saat mencoba posisi diam, Nala mulai oleng. Guru mendampinginya. Apa yang perlu dilakukan Nala sesuai tujuan latihan?
 
-A. menambah gerakan mendadak tanpa melihat ruang
-B. menyesuaikan posisi tubuh dan lengan sesuai bimbingan guru
-C. meminta teman mendorong agar tahu batasnya
-D. memaksa semua sendi tetap lurus tanpa penyesuaian
+- **A.** Pertahankan semua sendi kaku walaupun posisi tidak nyaman.
+- **B.** Kembali ke posisi yang dapat dikendalikan dengan bantuan guru bila diperlukan.
+- **C.** Tambah gerakan mendadak tanpa mengamati keadaan.
+- **D.** Minta teman mengubah posisi Nala tanpa memberi petunjuk.
 
-**Kunci: B.** Keseimbangan dipertahankan melalui penyesuaian yang terkendali. Mengunci semua sendi atau menerima dorongan bukan tujuan latihan awal.
+**Kunci: B.** Keseimbangan melibatkan penyesuaian badan secara terkendali. Bantuan dan bentuk gerak disesuaikan kesiapan.
 
-## 20. Mudah
+## 20. Mudah — ID 51080
 
-Satu anak belum nyaman berdiri satu kaki. Sikap pendamping yang mendukung ialah ....
+Satu murid belum nyaman saat mencoba berdiri satu kaki, tetapi sudah dapat menjaga posisi dua kaki. Apa langkah yang mendukung belajarnya?
 
-A. memberi kesempatan mencoba bentuk yang lebih mudah sesuai arahan guru
-B. menarik tumpuannya agar ia cepat belajar
-C. memaksanya meniru lama berdiri teman lain
-D. menilai semua anak harus langsung berhasil dengan cara sama
+- **A.** Beri latihan yang lebih mudah dahulu dan bantuan sesuai arahan guru.
+- **B.** Paksa ia menyamai lama berdiri teman yang sudah mahir.
+- **C.** Anggap ia tidak bisa mengikuti kegiatan keseimbangan apa pun.
+- **D.** Catat ia sudah mandiri berdiri satu kaki karena telah datang latihan.
 
-**Kunci: A.** Kesiapan tiap anak berbeda. Bentuk tugas dapat disesuaikan agar ia berlatih dengan dukungan, bukan dipaksa memenuhi kemampuan orang lain.
+**Kunci: A.** Kesiapan anak berbeda. Kemampuan yang telah ada dapat menjadi awal untuk latihan berikutnya dengan dukungan yang sesuai.
 
-## 21. Mudah
+## 21. Mudah — ID 51082
 
-Sebelum permainan perubahan arah, kelompok melakukan gerak awal ringan sesuai arahan guru. Kegiatan itu membantu ....
+Sebelum permainan perubahan arah, guru mengajak anak melakukan gerakan awal ringan. Tujuannya antara lain ...
 
-A. membuat jalur licin menjadi aman
-B. menyiapkan tubuh untuk aktivitas berikutnya
-C. menjamin setiap anak tidak akan pernah kehilangan keseimbangan
-D. menggantikan semua latihan utama secara otomatis
+- **A.** menggantikan pemeriksaan keamanan tempat
+- **B.** menyiapkan tubuh untuk kegiatan berikutnya
+- **C.** membuktikan semua anak pasti tidak akan oleng
+- **D.** menentukan siapa paling cepat dalam permainan utama
 
-**Kunci: B.** Gerak awal membantu persiapan tubuh, tetapi tidak menggantikan pemeriksaan tempat atau menjamin tidak ada kesulitan sama sekali.
+**Kunci: B.** Gerak awal merupakan persiapan aktivitas. Keamanan tempat dan pengendalian gerak tetap perlu diperhatikan.
 
-## 22. Mudah
+## 22. Mudah — ID 51084
 
-Riko mengubah arah untuk melewati sisi kerucut tanpa menyentuhnya. Tanda keberhasilan yang sesuai tugas ialah ....
+Pada kegiatan mengikuti tanda, guru meminta Riko berubah arah di titik yang ditentukan dan mempertahankan gerak terkendali. Kejadian mana memenuhi tugas itu?
 
-A. ia berlari lurus walau menuju kerucut
-B. ia berhenti sebelum mulai bergerak sama sekali
-C. ia menyentuh semua kerucut agar tahu letaknya
-D. jalur berubah dan gerak tetap terkendali melewati kerucut
+- **A.** Riko terus lurus meskipun tanda meminta belok.
+- **B.** Riko memilih arah sendiri yang berbeda dari aba-aba.
+- **C.** Riko berlari lebih cepat tanpa memperhatikan ketepatan arah.
+- **D.** Riko berubah arah sesuai tanda serta tetap mengendalikan tubuh.
 
-**Kunci: D.** Tugas memerlukan perubahan arah dan pengendalian sehingga kerucut terlewati tanpa benturan. Berlari lurus ke arah kerucut tidak memenuhi tugas itu.
+**Kunci: D.** Kelincahan pada tugas ini berhubungan dengan respons arah dan pengendalian, bukan hanya laju.
 
-## 23. Mudah
+## 23. Mudah — ID 51086
 
-Pada papan arah, penanda dari tengah dipindah satu petak ke kiri. Untuk kembali ke tengah dengan satu gerak yang sama panjang, arahnya ....
+Dalam latihan langkah menyamping, guru meminta Nara bergerak satu langkah ke kiri dengan arah hadap tetap. Untuk kembali ke tempat mulai dengan langkah sama panjang, arah yang sesuai ialah ...
 
-A. ke kanan
-B. ke belakang
-C. ke depan
-D. ke kiri lagi
+- **A.** ke kanan
+- **B.** ke kiri lagi
+- **C.** ke depan
+- **D.** ke belakang
 
-**Kunci: A.** Gerak berlawanan dengan panjang sama membatalkan perpindahan pertama. Dari sisi kiri, penanda kembali dengan bergerak ke kanan.
+**Kunci: A.** Satu perpindahan ke kanan membalik perpindahan kiri sebelumnya ketika arah hadap dan panjang langkah tetap.
 
-## 24. Mudah
+## 24. Mudah — ID 51088
 
-Aba-aba “beku” berarti berhenti di ruang sendiri lalu mempertahankan posisi. Yang sesuai ialah ....
+Aba-aba "patung" diberikan ketika murid berjalan pelan. Guru meminta setiap anak berhenti dalam ruang masing-masing dan menjaga posisi. Apa tindakan yang tepat?
 
-A. melompat ke ruang teman yang sudah berhenti
-B. menambah lari untuk menghindari tugas diam
-C. mengurangi gerak secara terkendali lalu menjaga tumpuan
-D. menggerakkan kaki terus sambil menyebut diri patung
+- **A.** Tetap berjalan karena gerak telah dimulai.
+- **B.** Pindah ke tempat teman yang telah berhenti.
+- **C.** Kurangi gerak secara terkendali, lalu pertahankan tumpuan di tempat sendiri.
+- **D.** Tambah laju sebelum menentukan posisi berhenti.
 
-**Kunci: C.** Aba-aba meminta tubuh berhenti dan dipertahankan pada ruangnya. Mengubah laju untuk tetap bergerak atau masuk ruang teman tidak sesuai.
+**Kunci: C.** Aba-aba meminta perubahan dari bergerak menjadi menjaga posisi diam. Ruang sendiri tetap dihormati.
 
-## 25. Mudah
+## 25. Mudah — ID 51090
 
-Urutan arah pada kartu ialah kanan–kiri–kanan. Ada berapa pergantian arah di dalam urutan itu?
+Kartu latihan menampilkan tiga aba-aba menyamping: kanan, kiri, kanan. Dengan arah hadap tetap, berapa kali arah berubah antara ketiga aba-aba?
 
-A. 2 pergantian
-B. 3 pergantian
-C. 1 pergantian
-D. 4 pergantian
+- **A.** 2 kali
+- **B.** 1 kali
+- **C.** 3 kali
+- **D.** 0 kali
 
-**Kunci: A.** Pergantian terjadi dari kanan ke kiri dan dari kiri ke kanan: dua kali. Arah pertama menjadi awal urutan, bukan pergantian dari arah sebelumnya yang tidak diberikan.
+**Kunci: A.** Perubahan terjadi kanan ke kiri dan kiri ke kanan. Arah pertama menjadi awal, bukan pergantian dari arah lama yang tidak disebut.
 
-## 26. Mudah
+## 26. Mudah — ID 51092
 
-Saat akan berhenti sebelum berbelok, sedikit menekuk lutut dapat membantu ....
+Guru memberi contoh memperlambat gerak ketika mendekati tanda belok dan menyesuaikan posisi lutut secara wajar. Apa tujuannya?
 
-A. memastikan tempat basah tidak lagi licin
-B. mengendalikan tubuh sebelum arah berubah
-C. menghapus kebutuhan melihat ruang tujuan
-D. membuat kaki harus selalu terangkat bersamaan
+- **A.** Membuat lantai basah menjadi tidak licin.
+- **B.** Membantu mengendalikan tubuh ketika arah akan berubah.
+- **C.** Menghilangkan kebutuhan melihat ruang gerak.
+- **D.** Memastikan kedua kaki selalu melayang bersamaan.
 
-**Kunci: B.** Penyesuaian lutut membantu pengendalian ketika memperlambat dan berganti arah. Kondisi permukaan serta ruang tetap perlu diperiksa.
+**Kunci: B.** Pengendalian laju dan posisi tubuh membantu perubahan arah. Tempat latihan tetap harus sesuai dan aman.
 
-## 27. Mudah
+## 27. Mudah — ID 51094
 
-Kartu latihan meminta tiga bagian tubuh menyentuh matras. Pilihan yang memenuhi hitungan itu ialah ....
 
-A. dua tangan dan dua kaki
-B. dua kaki dan satu tangan
-C. dua kaki saja
-D. satu kaki saja
 
-**Kunci: B.** Dua kaki dan satu tangan berjumlah tiga bagian tumpuan. Pelaksanaan bentuk tubuh tetap dipilih serta dibimbing guru; hitungan bukan perintah menumpu pada kepala atau leher.
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-027.png)
 
-## 28. Mudah
+
+Empat kartu model memuat catatan bagian tubuh yang menyentuh matras. Guru meminta memilih kartu dengan dua kaki dan satu tangan sebagai kontak. Kartu manakah sesuai?
+
+- **A.** A
+- **B.** B
+- **C.** C
+- **D.** D
+
+**Kunci: B.** B memiliki dua simbol kaki dan satu tangan, total tiga kontak. Kartu ini model pengamatan, bukan perintah melakukan pose sendiri.
+
+## 28. Mudah — ID 51096
 
 Kedua kaki semula sejajar. Satu kaki kemudian ditempatkan lebih ke depan, dan keduanya tetap menapak. Pernyataan yang tepat ialah ....
 
-A. susunan tumpuan tidak berubah karena jumlah kaki sama
-B. jumlah kaki menapak menjadi tiga karena ada tempat baru
-C. jumlah kaki menapak tinggal satu karena tidak sejajar lagi
-D. jumlah kaki menapak tetap dua, tetapi susunan daerah tumpuan berubah
+- **A.** susunan tumpuan tidak berubah karena jumlah kaki sama
+- **B.** jumlah kaki menapak menjadi tiga karena ada tempat baru
+- **C.** jumlah kaki menapak tinggal satu karena tidak sejajar lagi
+- **D.** jumlah kaki menapak tetap dua, tetapi susunan daerah tumpuan berubah
 
 **Kunci: D.** Perubahan tempat kaki mengubah susunan tumpuan walau jumlah kontak kaki tetap dua. Banyak bagian yang menapak dan letak bagian-bagian tersebut merupakan informasi berbeda.
 
-## 29. Mudah
+## 29. Mudah — ID 51098
 
-Hasil lari lurus Jodi paling cepat. Apakah hasil itu saja cukup menilai kemampuannya mengubah arah dengan terkendali?
+Jodi menempuh garis lurus lebih cepat daripada teman. Guru ingin mengetahui kemampuan Jodi mengikuti aba-aba perubahan arah. Apakah catatan lari lurus cukup?
 
-A. tidak, pelari cepat pasti tidak bisa berbelok
-B. belum, perlu mengamati tugas perubahan arah juga
-C. ya, ketepatan arah tidak termasuk tugas kelincahan
-D. ya, semua pelari lurus tercepat pasti paling tepat saat berbelok
+- **A.** Ya, setiap pelari tercepat pasti paling baik saat berbelok.
+- **B.** Belum; perlu mengamati ketepatan perubahan arah dan pengendalian tubuh.
+- **C.** Belum, karena pelari cepat pasti tidak mampu menjaga keseimbangan.
+- **D.** Ya, arah gerak tidak berkaitan dengan kelincahan.
 
-**Kunci: B.** Lari lurus belum memperlihatkan respons belok dan pengendalian arah. Data tambahan pada tugas yang sesuai diperlukan tanpa menganggap pelari cepat pasti bagus atau buruk dalam berbelok.
+**Kunci: B.** Kelincahan menuntut respons terhadap perubahan arah serta kontrol. Waktu lurus saja tidak menunjukkan keduanya.
 
-## 30. Mudah
+## 30. Mudah — ID 51100
 
-Dua aba-aba berturut-turut sama-sama meminta bergerak ke kanan, dengan acuan tubuh yang tidak berubah. Pergantian arah di antara kedua aba-aba itu sebanyak ....
+Dua kartu berturut-turut sama-sama meminta melangkah ke kanan, tanpa perubahan arah hadap. Apakah telah terjadi perubahan arah di antara dua aba-aba?
 
-A. 1 kali
-B. 2 kali
-C. 0 kali
-D. 3 kali
+- **A.** Ya, karena jumlah kartunya dua.
+- **B.** Ya, dua kali karena setiap langkah mengubah arah.
+- **C.** Tidak; arah kedua masih sama dengan arah pertama.
+- **D.** Ya, karena arah hadap otomatis berubah setelah satu langkah.
 
-**Kunci: C.** Arah kedua masih kanan seperti yang pertama. Ada dua aba-aba, tetapi tidak ada pergantian arah di antaranya.
+**Kunci: C.** Dua gerak dapat berturut-turut menuju arah yang sama. Pergantian aba-aba tidak otomatis berarti perubahan arah.
 
-## 31. Sedang
+## 31. Sedang — ID 51102
 
-Adi ingin membandingkan berdiri dengan kaki rapat dan agak terbuka. Agar lebar tumpuan yang dibandingkan, pasangan percobaan yang lebih sesuai ialah ....
+Adi akan membandingkan posisi kaki rapat dan sedikit terbuka dengan bimbingan guru. Jika ingin melihat pengaruh jarak kaki, keadaan apa yang semestinya tetap sama?
 
-A. jarak kaki sama tetapi anak pertama menutup mata
-B. anak, lantai, dan posisi badan sama; hanya jarak kaki yang diubah
-C. anak berbeda dan lantai berbeda, lalu jarak kaki ikut diubah
-D. lantai sama tetapi badan diubah dari berdiri menjadi duduk
+- **A.** Lebar kaki tetap, tetapi cara pandang berubah.
+- **B.** Anak, permukaan latihan, dan posisi tubuh selain jarak kaki.
+- **C.** Anak dan permukaan berbeda pada dua percobaan.
+- **D.** Percobaan satu berdiri, percobaan lain duduk.
 
-**Kunci: B.** Menjaga anak, permukaan, dan posisi tubuh sama membantu membandingkan perbedaan jarak kaki. Mengubah beberapa hal sekaligus menyulitkan penilaian lebar tumpuan.
+**Kunci: B.** Menjaga kondisi lain setara membantu menilai pengaruh perubahan jarak kaki. Semua percobaan memakai tempat sesuai dan aman.
 
-## 32. Sedang
+## 32. Sedang — ID 51104
 
-Lina dapat berdiri tenang pada tanda. Saat berjalan mengikuti garis ia masih sering keluar. Dari dua pengamatan itu, latihan yang lebih langsung menanggapi kesulitannya ialah ....
+Lina dapat berdiri stabil, tetapi beberapa kali keluar garis ketika berjalan mengikutinya. Guru ingin memberi latihan lanjutan. Fokus apa yang paling sesuai?
 
-A. pengendalian tubuh sambil berpindah di jalur yang sesuai kesiapan
-B. menambah lama berdiri diam saja tanpa pernah mencoba perpindahan
-C. menilai bahwa ia pasti tidak mampu berdiri seimbang
-D. mengganti tujuan menjadi lari lurus secepat mungkin
+- **A.** Pengendalian badan dan pijakan saat berpindah pada jalur yang cocok bagi Lina.
+- **B.** Menambah waktu berdiri diam saja tanpa pernah mengamati perpindahan.
+- **C.** Mengulang lari lurus dengan laju maksimum.
+- **D.** Menganggap kemampuan keseimbangan diam Lina belum pernah ditunjukkan.
 
-**Kunci: A.** Keberhasilan diam belum sama dengan pengendalian ketika berpindah. Lina memerlukan kesempatan melatih keseimbangan bergerak, dengan jalur dan dukungan sesuai arahan guru.
+**Kunci: A.** Keberhasilan menjaga posisi diam belum membuktikan keseimbangan bergerak. Masukan mengikuti kesulitan yang sedang terlihat.
 
-## 33. Sedang
+## 33. Sedang — ID 51106
 
-Pada model kartu, posisi A memakai dua kaki dan dua tangan sebagai tumpuan. Posisi B memakai dua kaki dan satu tangan. Perbedaan jumlah tumpuannya ialah ....
+Model A memperlihatkan dua kaki dan dua tangan menapak. Model B dua kaki dan satu tangan. Apakah model dengan kontak lebih banyak pasti lebih stabil?
 
-A. A lebih banyak 2 bagian
-B. A lebih banyak 1 bagian
-C. sama banyak karena keduanya memakai dua kaki
-D. B lebih banyak 1 bagian
+- **A.** A pasti selalu stabil karena empat kontak lebih banyak daripada tiga.
+- **B.** A memiliki satu kontak lebih banyak, tetapi kestabilan masih dipengaruhi letak badan dan keadaan tumpuan.
+- **C.** B memiliki empat kontak karena kedua kaki dihitung dua kali.
+- **D.** Jumlah kontak keduanya sama karena sama-sama mempunyai dua kaki.
 
-**Kunci: B.** A mempunyai 2+2=4 bagian, B 2+1=3. Jadi A lebih banyak satu. Menghitung kaki saja akan mengabaikan tangan yang juga menapak.
+**Kunci: B.** A memiliki empat kontak dan B tiga. Jumlah kontak merupakan satu informasi; kestabilan nyata juga bergantung pada pengendalian tubuh serta keadaan permukaan.
 
-## 34. Sedang
+## 34. Sedang — ID 51108
 
-Reno merentangkan lengan ketika berdiri satu kaki. Teman mencatat “sekarang ada tiga tumpuan lantai”. Perbaikan catatan yang tepat ialah ....
+Reno berdiri satu kaki sambil merentangkan dua lengan. Teman mencatat tiga kontak lantai karena menghitung kedua lengan. Bagaimana memperbaiki catatan itu?
 
-A. catatan tiga sudah tepat walaupun lengan tidak menyentuh lantai
-B. tumpuan lantai menjadi nol karena lengan telah direntangkan
-C. tumpuan lantai menjadi dua karena dua lengan dihitung sebagai satu
-D. tumpuan lantai masih satu kaki; kedua lengan di udara membantu penyesuaian tubuh
+- **A.** Tiga kontak benar karena semua anggota tubuh yang digunakan dihitung.
+- **B.** Dua kontak karena lengan kiri dan kanan dianggap satu penopang.
+- **C.** Tidak ada kontak karena kaki kanan terangkat.
+- **D.** Satu kaki menapak; lengan membantu penyesuaian tetapi tidak menyentuh lantai.
 
-**Kunci: D.** Titik tumpuan lantai memerlukan kontak dengan lantai. Lengan di udara dapat membantu mengendalikan tubuh, tetapi tidak dihitung sebagai dua kontak lantai tambahan.
+**Kunci: D.** Kontak lantai memerlukan bagian tubuh yang benar-benar menyentuh permukaan. Lengan di udara membantu kontrol, tetapi bukan kontak tambahan.
 
-## 35. Sedang
+## 35. Sedang — ID 51110
 
-Dalam dua catatan simulasi, model A memakai kaki agak terbuka di permukaan datar; model B kaki rapat di permukaan bergoyang. A lebih stabil. Mengapa hasil itu belum cukup menilai pengaruh jarak kaki saja?
+Dua animasi menunjukkan model A dengan kaki terbuka pada permukaan datar dan model B dengan kaki rapat di permukaan bergerak. Model A lebih stabil. Mengapa belum dapat menyimpulkan jarak kaki saja sebagai penyebab?
 
-A. permukaan tidak pernah berkaitan dengan keseimbangan
-B. kestabilan hanya dapat dinilai dari nama posisi
-C. jarak kaki dan keadaan permukaan berbeda bersama
-D. dua posisi kaki tidak boleh dibandingkan pada anak yang belajar
+- **A.** Kondisi permukaan tidak pernah memengaruhi keseimbangan.
+- **B.** Model yang memakai kaki terbuka selalu pasti stabil.
+- **C.** Permukaan dan jarak kaki berubah bersama.
+- **D.** Dua animasi harus memakai anak berbeda agar dapat dibandingkan.
 
-**Kunci: C.** Selain jarak kaki, permukaan juga berubah. Perbandingan yang lebih jelas menjaga permukaan sama dan sesuai untuk latihan, lalu menyesuaikan jarak kaki.
+**Kunci: C.** Untuk membahas satu faktor, kondisi lain perlu dijaga setara. Permukaan bergerak dalam contoh adalah model, bukan tempat latihan anak.
 
-## 36. Sedang
+## 36. Sedang — ID 51112
 
-Saat tubuh Nala mulai condong ke satu sisi, ia mengatur kembali letak badan dan lengannya dengan pelan sesuai bantuan guru. Hal yang sedang diperbaiki ialah ....
+Pada latihan diam, badan Nala mulai condong. Dengan masukan guru, ia memperbaiki letak tubuh hingga dapat kembali berdiri terkendali. Aspek gerak apa yang ditingkatkan?
 
-A. pola kerucut pada jalur berikutnya
-B. jumlah belokan dalam urutan tugas
-C. pengendalian letak tubuh terhadap tumpuan
-D. lama aba-aba sebelum berjalan
+- **A.** Jumlah perubahan arah dalam permainan berikutnya.
+- **B.** Lama menunggu sebelum mendapat giliran.
+- **C.** Pengendalian letak badan terhadap tumpuan.
+- **D.** Kecepatan berpindah menuju kerucut.
 
-**Kunci: C.** Penyesuaian badan dan lengan berkaitan langsung dengan pengendalian letak tubuh terhadap tumpuan. Lama aba-aba atau pola jalur berikutnya tidak menjelaskan perbaikan posisi yang sedang dilakukan.
+**Kunci: C.** Penyesuaian letak badan terhadap penopangnya membantu mengendalikan keseimbangan. Guru mendampingi sesuai kebutuhan.
 
-## 37. Sedang
+## 37. Sedang — ID 51114
 
-Pada latihan berdiri satu kaki, guru menyediakan bantuan yang kokoh dan diawasi. Tujuan bantuan pada tahap awal ialah ....
+Guru memberi tumpuan bantuan yang kokoh dan diawasi saat murid belajar berdiri satu kaki. Murid dapat bertahan dengan bantuan tersebut. Apa catatan yang tepat?
 
-A. menghilangkan kebutuhan melihat tempat dan tumpuan
-B. membuktikan murid sudah selalu mampu tanpa bantuan
-C. mendukung murid mencoba posisi sesuai kesiapan sebelum bantuan dikurangi bila sesuai
-D. membuat semua murid wajib bertahan selama anak terlama
+- **A.** Murid pasti sudah menguasai posisi tanpa bantuan pada semua keadaan.
+- **B.** Murid tidak memiliki pengalaman belajar karena menerima bantuan.
+- **C.** Murid mampu mencoba posisi dengan bantuan; kemampuan tanpa bantuan perlu dinilai tersendiri bila sesuai kesiapan.
+- **D.** Bantuan perlu dihentikan segera agar murid dapat menyamai teman.
 
-**Kunci: C.** Bantuan merupakan bagian penyesuaian belajar. Pengamatan dengan bantuan tidak langsung dianggap sama dengan kemampuan tanpa bantuan, dan kemajuan tiap murid dapat berbeda.
+**Kunci: C.** Dukungan merupakan bagian proses belajar. Catatan membedakan hasil yang dibantu dan kemampuan mandiri.
 
-## 38. Sedang
+## 38. Sedang — ID 51116
 
-Di papan, penanda di tengah menerima urutan kiri–kanan–kanan, satu petak tiap gerak. Semua arah memakai acuan yang tetap. Letak akhirnya ialah ....
+Dalam contoh langkah menyamping dengan panjang sama, Rani mengikuti tiga aba-aba: kiri, kanan, kanan. Tubuh menghadap depan sepanjang tugas. Bagaimana arah hadap dan tempat akhirnya?
 
-A. satu petak di kiri awal
-B. dua petak di kanan awal
-C. satu petak di kanan awal
-D. tepat di awal
+- **A.** Menghadap kanan dan dua langkah di kanan tempat awal.
+- **B.** Menghadap kiri dan satu langkah di kiri tempat awal.
+- **C.** Tetap menghadap depan; satu langkah di kanan tempat awal.
+- **D.** Tetap menghadap depan dan berada tepat di tempat awal.
 
-**Kunci: C.** Kiri dan kanan pertama saling membatalkan. Satu gerak kanan terakhir menyisakan letak satu petak di kanan awal.
+**Kunci: C.** Kiri dan kanan pertama saling membatalkan; satu kanan terakhir menyisakan perpindahan kanan. Langkah menyamping tidak harus memutar tubuh.
 
-## 39. Sedang
+## 39. Sedang — ID 51118
 
-Dua anak memerlukan waktu total sama untuk menyelesaikan jalur belok. Anak pertama langsung merespons isyarat, anak kedua menunggu lebih lama lalu bergerak lebih cepat. Dari seluruh cerita, kesimpulan yang keliru ialah ....
+Dua murid menempuh kegiatan yang sama dalam waktu total sama. Rina langsung mengikuti aba-aba, sedangkan Beni menunggu lebih lama sebelum bergerak, lalu bergerak lebih cepat. Apa yang belum boleh dianggap sama?
 
-A. bahwa kedua anak selesai dalam waktu total sama
-B. bahwa kecepatan merespons isyarat keduanya sama
-C. bahwa anak kedua sempat menunggu lebih lama
-D. bahwa jalur yang dikerjakan mempunyai belokan
+- **A.** Waktu total sejak awal hingga kegiatan selesai.
+- **B.** Waktu yang diperlukan untuk mulai merespons aba-aba.
+- **C.** Adanya bagian gerak setelah aba-aba.
+- **D.** Tujuan kegiatan yang diberikan guru.
 
-**Kunci: B.** Waktu total menggabungkan menunggu serta bergerak. Hasil total sama tidak berarti kedua bagian waktunya sama, apalagi cerita sudah menyebut waktu menunggu berbeda.
+**Kunci: B.** Waktu total mencakup menunggu dan bergerak. Rina dan Beni berbeda pada waktu menunggu meskipun totalnya sama.
 
-## 40. Sedang
+## 40. Sedang — ID 51120
 
-Rani harus berbelok di tanda lalu berhenti dalam kotak. Ia berbelok tepat tanda tetapi berhenti di luar kotak. Catatan yang sesuai ialah ....
+Rani harus mengubah arah pada tanda lalu berhenti dalam kotak lantai. Ia berbelok tepat tanda tetapi berhenti di luar kotak. Apa masukan yang sesuai?
 
-A. belokannya salah karena tempat berhenti di luar
-B. semua tugas sudah sesuai karena beloknya tepat
-C. letak belokan sudah sesuai, tempat berhenti masih perlu diperbaiki
-D. tidak ada gerak berbelok karena ia belum berhenti di dalam
+- **A.** Seluruh gerak salah karena tempat berhenti di luar.
+- **B.** Kedua syarat terpenuhi karena belokan tepat.
+- **C.** Letak belokan sesuai; letak berhenti perlu diperbaiki.
+- **D.** Tidak ada belokan karena posisi akhir di luar kotak.
 
-**Kunci: C.** Titik berbelok dan tempat berhenti merupakan dua sasaran terpisah. Keberhasilan satu sasaran tidak otomatis memenuhi sasaran lainnya.
+**Kunci: C.** Titik belokan dan tempat berhenti ialah dua sasaran berbeda. Keberhasilan satu bagian tidak menutup kekurangan bagian lain.
 
-## 41. Sedang
+## 41. Sedang — ID 51122
 
-Pada animasi, tokoh menjaga posisi satu kaki terangkat selama 4 detik, menurunkan kaki, lalu mengulang posisi yang sama selama 4 detik. Pernyataan yang sesuai ialah ....
+Animasi menunjukkan posisi satu kaki selama empat detik, kembali ke dua kaki, lalu posisi satu kaki lagi empat detik. Apakah tokoh menahan posisi satu kaki selama delapan detik tanpa putus?
 
-A. total waktu posisi itu 8 detik, tetapi bukan satu tahanan tanpa putus selama 8 detik
-B. ia menahan posisi 8 detik tanpa putus
-C. menurunkan kaki tidak memutus rangkaian menahan posisi
-D. total waktu posisi itu hanya 4 detik karena jenisnya sama
+- **A.** Tidak. Total delapan detik terdiri atas dua bagian terpisah.
+- **B.** Ya, karena kedua bagian posisi satu kaki sama.
+- **C.** Tidak. Total satu kaki hanya empat detik.
+- **D.** Ya, menurunkan kaki tidak mengakhiri posisi satu kaki.
 
-**Kunci: A.** Dua bagian masing-masing 4 memberi total 8. Namun ada penurunan kaki di antaranya, sehingga dua tahanan dipisahkan. Ini durasi animasi, bukan target lama berdiri wajib.
+**Kunci: A.** Dua bagian empat detik berjumlah delapan, tetapi ada perubahan ke dua kaki di antaranya. Durasi ini hanya model animasi.
 
-## 42. Sedang
+## 42. Sedang — ID 51124
 
-Model tubuh semula bertumpu pada dua tangan dan dua kaki. Satu kaki kemudian diangkat; tangan dan kaki lain tetap menapak. Berapa bagian tumpuan tersisa?
+Dalam catatan model, dua tangan dan dua kaki menyentuh matras. Satu simbol kaki kemudian dihapus karena kaki tersebut tidak lagi menapak, sedangkan tiga bagian lain tetap. Berapa kontak yang tersisa?
 
-A. 4
-B. 2
-C. 1
-D. 3
+- **A.** 2 kontak
+- **B.** 4 kontak
+- **C.** 1 kontak
+- **D.** 3 kontak
 
-**Kunci: D.** Semula ada empat bagian. Mengangkat satu kaki mengurangi satu, menyisakan dua tangan serta satu kaki, total tiga.
+**Kunci: D.** Empat kontak dikurangi satu menjadi tiga, yaitu dua tangan dan satu kaki. Kartu mencatat perubahan kontak, bukan arahan mencoba pose.
 
-## 43. Sedang
+## 43. Sedang — ID 51126
 
-Tia mula-mula menghadap ke depan. Dalam permainan penanda, kata “kiri” selalu berarti ke sisi kiri ruang yang telah ditentukan guru, bukan berganti mengikuti arah hadap baru. Setelah penanda ke kiri lalu maju, yang perlu dijaga saat membaca petunjuk berikutnya ialah ....
+Pada permainan arah di kelas, panah kiri selalu berarti sisi kiri papan sebagaimana dilihat murid, walaupun gambar tokoh diputar. Apa yang perlu diperhatikan ketika membaca panah berikutnya?
 
-A. arah hadap penanda sebagai penentu ulang sisi kiri setiap giliran
-B. posisi pengamat yang selalu dianggap sama dengan sisi kiri penanda
-C. acuan arah ruang yang sejak awal ditetapkan
-D. arah gerak sebelumnya yang dianggap otomatis memutar acuan ruang
+- **A.** Ubah kiri mengikuti arah hadap tokoh setiap selesai gerak.
+- **B.** Gunakan kiri guru meskipun berada di sisi berlawanan.
+- **C.** Gunakan acuan sisi papan yang telah ditetapkan.
+- **D.** Anggap panah sebelumnya memutar seluruh acuan.
 
-**Kunci: C.** Soal sudah menetapkan acuan ruang tetap. Petunjuk berikutnya perlu dibaca dengan acuan itu, bukan mengubah arti kiri setelah tiap gerak.
+**Kunci: C.** Petunjuk sudah menentukan acuan yang tetap. Arah tokoh yang berubah tidak mengubah sisi papan yang dimaksud.
 
-## 44. Sedang
+## 44. Sedang — ID 51128
 
 Feri dan guru sama-sama menghadap dinding depan. Feri meniru gerak tangan kanan guru. Tangan yang sesuai bagi Feri ialah ....
 
-A. kedua tangan selalu sekaligus
-B. tangan kiri, karena meniru selalu harus berlawanan
-C. tangan kanan juga, karena arah hadap mereka sama
-D. tangan yang paling dekat pintu, walau arah hadap belum diperiksa
+- **A.** kedua tangan selalu sekaligus
+- **B.** tangan kiri, karena meniru selalu harus berlawanan
+- **C.** tangan kanan juga, karena arah hadap mereka sama
+- **D.** tangan yang paling dekat pintu, walau arah hadap belum diperiksa
 
 **Kunci: C.** Dengan arah hadap sama, sisi kanan guru searah dengan kanan Feri. Meniru tidak selalu berarti berlawanan; acuan posisi perlu diperhatikan.
 
-## 45. Sedang
+## 45. Sedang — ID 51130
 
-Tugas contoh meminta melewati belokan tanpa menyentuh kerucut. P menyentuh 2 kerucut dalam 6 detik; Q tidak menyentuh kerucut dalam 8 detik. Jika keberhasilan tugas didahulukan daripada waktu, yang dipilih ialah ....
+P menyelesaikan tugas perubahan arah dalam enam detik tetapi dua kali melewatkan tanda yang harus diikuti. Q membutuhkan delapan detik dan mengikuti semua tanda dengan tubuh terkendali. Guru memilih contoh yang memenuhi ketepatan dahulu. Mana yang sesuai?
 
-A. keduanya sama berhasil karena sama-sama selesai
-B. Q, karena memenuhi syarat tidak menyentuh kerucut
-C. P, karena lebih banyak sentuhan berarti lebih teliti
-D. P, karena 6 detik lebih singkat tanpa perlu menilai sentuhan
+- **A.** P, karena waktu lebih singkat menggantikan ketepatan.
+- **B.** Q, karena memenuhi semua petunjuk arah dan pengendalian.
+- **C.** Keduanya sama sesuai karena selesai.
+- **D.** P, karena melewatkan tanda menunjukkan perubahan arah lebih banyak.
 
-**Kunci: B.** Q memenuhi syarat yang ditetapkan, meski memerlukan waktu lebih lama. Kecepatan tidak menggantikan sasaran pengendalian jalur pada tugas ini.
+**Kunci: B.** Dalam tugas ini ketepatan dan kontrol menjadi syarat pertama. Waktu lebih singkat tidak menggantikan keduanya.
 
-## 46. Sedang
+## 46. Sedang — ID 51132
 
-Guru menyusun jalur perubahan arah untuk pemula. Pilihan yang lebih sesuai untuk mencoba tugas dengan terkendali ialah ....
+Guru menyiapkan contoh perubahan arah bagi murid yang baru belajar. Susunan mana membantu gerak terkendali?
 
-A. tanda terlihat jelas, jarak memadai, dan permukaan datar kering
-B. tanda disembunyikan agar murid menebak saat sudah dekat
-C. permukaan belum diperiksa tetapi waktu harus lebih singkat
-D. tanda rapat di jalan yang juga dipakai kelompok lain sekaligus
+- **A.** Tanda jelas, ruang cukup, permukaan datar dan kering.
+- **B.** Tanda disembunyikan sehingga murid baru melihatnya saat sangat dekat.
+- **C.** Ruang digunakan banyak kelompok bersamaan tanpa giliran.
+- **D.** Permukaan belum diperiksa dan murid diminta meningkatkan laju.
 
-**Kunci: A.** Jalur yang terbaca dan mempunyai ruang cukup membantu murid merencanakan pijakan. Jalur bersama yang padat atau tanda tersembunyi menambah masalah yang tidak perlu.
+**Kunci: A.** Tanda yang jelas dan tempat aman memungkinkan anak merespons sesuai kemampuan dengan bimbingan.
 
-## 47. Sedang
+## 47. Sedang — ID 51134
 
-Perhatikan jejak tumpuan. 
 
-![Ilustrasi soal](gambar/jejak-tumpuan.png)
 
- Model A mempunyai jarak kaki lebih dekat daripada B. Perbedaan yang dapat dipastikan dari gambar ialah ....
+![Kartu pengalaman](gambar/jejak-tumpuan.png)
 
-A. model B tidak lagi memerlukan pengendalian tubuh
-B. model B pasti tidak pernah kehilangan keseimbangan
-C. model A mempunyai satu kaki lebih sedikit
-D. jumlah kaki sama, tetapi lebar tumpuannya berbeda
 
-**Kunci: D.** Dua kaki tetap dua pada kedua model. Jarak kaki yang berbeda mengubah lebar tumpuan, tetapi belum menjamin hasil keseimbangan dalam semua keadaan.
+Bandingkan posisi A dan B. Apa yang pasti dari jejak tumpuan sebelum mengamati tubuh orang yang berdiri?
 
-## 48. Sedang
+- **A.** B memiliki lebih banyak kaki yang menapak daripada A.
+- **B.** B pasti tidak pernah oleng pada semua kondisi.
+- **C.** A tidak memerlukan pengendalian tubuh karena jarak kaki dekat.
+- **D.** Kedua posisi memiliki dua kontak kaki; jarak kedua kaki B lebih lebar.
 
-Rangkaian tugasnya berjalan di garis, berhenti menjaga bentuk, lalu berjalan lagi. Jenis keseimbangan yang tampak berturut-turut ialah ....
+**Kunci: D.** Gambar memperlihatkan dua kaki pada setiap posisi, dengan jarak berbeda. Kestabilan nyata membutuhkan pengamatan badan dan kondisi lain.
 
-A. diam–bergerak–diam
-B. bergerak–bergerak–bergerak saja
-C. bergerak–diam–bergerak
-D. diam–diam–diam saja
+## 48. Sedang — ID 51136
 
-**Kunci: C.** Berjalan memerlukan pengendalian saat berpindah. Menahan bentuk setelah berhenti merupakan keseimbangan diam; bagian ketiga berpindah lagi.
+Rani berjalan pelan mengikuti tanda, berhenti seperti patung, lalu berjalan lagi saat aba-aba. Bagaimana jenis keseimbangan pada ketiga tahap?
 
-## 49. Sedang
+- **A.** diam – bergerak – diam
+- **B.** bergerak pada semua tahap
+- **C.** bergerak – diam – bergerak
+- **D.** diam pada semua tahap
 
-Aba-aba merah berarti berhenti di tempat sendiri, hijau berarti berjalan mengikuti jalur. Pada urutan hijau–merah–hijau, tindakan yang sesuai ialah ....
+**Kunci: C.** Saat berpindah diperlukan keseimbangan bergerak; ketika berhenti dan menjaga bentuk diperlukan keseimbangan diam.
 
-A. berjalan lebih cepat–berjalan pelan–berjalan lebih cepat
-B. berjalan–berhenti menjaga posisi–berjalan lagi
-C. berhenti–berjalan–berhenti
-D. bergerak ke ruang teman–diam–bergerak lagi
+## 49. Sedang — ID 51138
 
-**Kunci: B.** Kode dibaca sesuai arti yang diberikan. Merah meminta berhenti, bukan sekadar memperlambat langkah; hijau berikutnya mengawali gerak kembali.
+Guru menetapkan hijau berarti berjalan, merah berarti berhenti dan menjaga posisi. Kartu yang muncul hijau–merah–hijau. Rangkaian apa yang sesuai?
 
-## 50. Sedang
+- **A.** Berhenti, berjalan, lalu berhenti.
+- **B.** Berjalan, berhenti stabil, lalu berjalan lagi.
+- **C.** Berjalan cepat, berjalan pelan, lalu berjalan cepat tanpa berhenti.
+- **D.** Tetap diam pada setiap warna.
 
-Dari empat belokan, A mengikuti arah benar 3 kali, B 4 kali. Tidak ada catatan waktu. Kesimpulan yang sesuai ialah ....
+**Kunci: B.** Kartu merah mengubah jenis tugas menjadi berhenti, bukan hanya berjalan lebih pelan. Hijau berikutnya memulai berjalan lagi.
 
-A. keduanya mempunyai jumlah benar sama karena mencoba empat kali
-B. B lebih sering benar arah pada data ini; siapa lebih cepat belum diketahui
-C. B pasti lebih cepat karena lebih sering benar arah
-D. A pasti lebih lincah dalam semua tugas
+## 50. Sedang — ID 51140
 
-**Kunci: B.** Jumlah percobaan sama memungkinkan membandingkan frekuensi benar: B 4 lebih banyak daripada A 3. Waktu dan kemampuan pada tugas lain belum diberikan.
+A mengikuti arah yang benar pada tiga dari empat percobaan, B pada keempatnya. Catatan tidak menyimpan waktu. Apa kesimpulan yang didukung?
 
-## 51. Sedang
+- **A.** B pasti lebih cepat karena semua arah benar.
+- **B.** B lebih sering tepat arah; perbandingan waktu belum diketahui.
+- **C.** Keduanya mempunyai ketepatan sama karena melakukan empat percobaan.
+- **D.** A selalu lebih lincah dalam tugas lain.
 
-Lembar pengamatan hanya memuat waktu menyelesaikan jalur. Tujuan juga meminta berhenti stabil dalam kotak. Catatan yang perlu ditambahkan ialah ....
+**Kunci: B.** B mencapai empat ketepatan dibanding tiga pada A. Kecepatan atau kemampuan di aktivitas lain tidak ditentukan oleh data ini.
 
-A. banyak langkah sebelum berhenti
-B. apakah berhenti stabil dan apakah letaknya di dalam kotak
-C. letak berhenti saja sebagai pengganti catatan kestabilan
-D. letak belokan sebelum memasuki kotak
+## 51. Sedang — ID 51142
 
-**Kunci: B.** Waktu saja belum memuat dua sasaran akhir: kestabilan dan letak. Catatan perlu berkaitan dengan kejadian yang dinilai.
+Pengamat hanya mencatat waktu tiba di kotak akhir. Tugas meminta berhenti stabil di dalam kotak. Informasi apa yang harus ditambahkan?
 
-## 52. Sedang
+- **A.** Warna kotak tanpa melihat posisi setelah berhenti.
+- **B.** Apakah posisi berhenti di dalam kotak dan tubuh tetap stabil.
+- **C.** Jumlah langkah sebelum aba-aba pertama saja.
+- **D.** Waktu tiba yang sama dicatat dua kali.
 
-Animasi menampilkan posisi diam pertama 3 detik, perpindahan 2 detik, lalu posisi diam kedua 3 detik. Total waktu diam dan total seluruh animasi ialah ....
+**Kunci: B.** Kestabilan serta letak akhir adalah dua sasaran yang tidak ditunjukkan hanya oleh waktu tiba.
 
-A. 8 detik diam dan 8 detik seluruhnya
-B. 6 detik diam dan 6 detik seluruhnya
-C. 6 detik diam dan 8 detik seluruhnya
-D. 3 detik diam dan 8 detik seluruhnya
+## 52. Sedang — ID 51144
 
-**Kunci: C.** Dua posisi diam memberi 3+3=6 detik. Tambahan perpindahan 2 membuat seluruh animasi 8; perpindahan tidak masuk hitungan diam.
 
-## 53. Sedang
 
-Naya berhasil mengikuti garis dengan tangan dibantu ringan oleh guru. Catatan yang jujur sekaligus berguna ialah ....
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-052.png)
 
-A. mengikuti garis dengan bantuan guru pada percobaan tersebut
-B. belum pernah mencoba karena masih dibantu
-C. mengikuti garis tanpa bantuan karena akhirnya sampai
-D. pasti mampu mengulang sendiri pada semua jalur
 
-**Kunci: A.** Keterangan bantuan merupakan bagian penting kondisi percobaan. Berhasil dengan bantuan tetap merupakan pengalaman belajar, tetapi tidak langsung membuktikan mampu tanpa bantuan atau pada semua jalur.
+Video memuat tiga bagian seperti pada kartu. Berapa lama bagian diam dan berapa lama seluruh video?
 
-## 54. Sedang
+- **A.** 8 detik diam, 8 detik seluruhnya.
+- **B.** 3 detik diam, 8 detik seluruhnya.
+- **C.** 6 detik diam, 8 detik seluruhnya.
+- **D.** 6 detik diam, 6 detik seluruhnya.
 
-Satu foto menampilkan Rudi berdiri stabil. Tujuan latihan meminta berjalan di garis lalu berhenti stabil. Apa yang belum dibuktikan oleh foto itu saja?
+**Kunci: C.** Dua bagian diam masing-masing tiga detik, total enam. Perpindahan dua detik menambah durasi seluruh video menjadi delapan, bukan tambahan waktu diam.
 
-A. bahwa foto menunjukkan satu cuplikan latihan
-B. cara Rudi mengendalikan tubuh selama perjalanan di garis
-C. bahwa Rudi terlihat berada pada satu tempat saat foto
-D. bentuk tubuh pada saat foto diambil
+## 53. Sedang — ID 51146
 
-**Kunci: B.** Foto dapat menunjukkan posisi sesaat. Bagaimana ia mengikuti jalur sebelum foto memerlukan pengamatan rangkaian gerak, bukan disimpulkan dari posisi akhir saja.
+Naya mengikuti garis dengan bantuan ringan guru yang telah disepakati. Ia berhasil menuju tanda akhir. Catatan apa yang paling berguna untuk latihan berikutnya?
 
-## 55. Sedang
+- **A.** Naya mengikuti garis hingga akhir dengan bantuan guru pada percobaan itu.
+- **B.** Naya mengikuti seluruh jalur tanpa bantuan karena akhirnya sampai.
+- **C.** Naya belum pernah mencoba karena guru mendampingi.
+- **D.** Naya pasti bisa mengulang sendiri di setiap jalur.
 
-Pada kartu model, A memakai empat bagian tumpuan, B tiga, C dua. Sasaran meminta SEDIKITNYA tiga bagian, bukan harus tepat tiga. Kartu yang memenuhi syarat ialah ....
+**Kunci: A.** Bantuan merupakan informasi penting untuk melihat perkembangan. Keberhasilan dengan dukungan tidak sama dengan bukti kemampuan mandiri.
 
-A. B dan C
-B. B saja
-C. A saja
-D. A dan B
+## 54. Sedang — ID 51148
 
-**Kunci: D.** Sedikitnya tiga berarti tiga atau lebih. A mempunyai empat dan B tiga, keduanya memenuhi. C hanya dua, belum mencapai batas. Bukan hanya yang tepat tiga yang diperbolehkan. Ini perbandingan kartu; bentuk tubuh nyata tetap dipilih dan dibimbing guru.
+Foto Rudi menunjukkan posisi berdiri stabil di akhir latihan. Tugasnya berjalan mengikuti garis lalu berhenti. Apa yang belum dapat dibuktikan dari foto akhir saja?
 
-## 56. Sedang
+- **A.** Bagaimana bentuk tubuh Rudi pada saat foto diambil.
+- **B.** Bagaimana Rudi menjaga tubuh dan pijakan selama mengikuti garis.
+- **C.** Apakah Rudi terlihat diam di satu tempat pada foto.
+- **D.** Bahwa foto tersebut menunjukkan satu cuplikan.
 
-Di papan kelompok, A dan B harus melewati satu petak sempit. Aturan menyebut hanya satu penanda boleh di petak itu setiap giliran. Cara yang memenuhi aturan ialah ....
+**Kunci: B.** Foto akhir dapat menunjukkan posisi sesaat, bukan rangkaian perpindahan yang terjadi sebelumnya.
 
-A. B masuk sebelum A keluar karena ukuran penandanya kecil
-B. keduanya berhenti di petak sempit lalu saling menunggu
-C. A lewat pada satu giliran, B pada giliran berikut setelah petak kosong
-D. keduanya masuk bersamaan asal berasal dari sisi berbeda
+## 55. Sedang — ID 51150
 
-**Kunci: C.** Aturan membatasi satu penanda, sehingga perlu giliran setelah petak kosong. Asal sisi atau ukuran penanda tidak mengubah batas yang diberikan.
+Guru membutuhkan kartu yang menunjukkan dua kaki berbeda dan paling sedikit tiga kontak lantai. Kartu A memuat dua kaki serta dua tangan; B dua kaki serta satu tangan; C satu kaki serta dua tangan; D dua kaki saja. Pilihan mana memenuhi kedua syarat?
 
-## 57. Sedang
+- **A.** B dan C
+- **B.** A dan C
+- **C.** B dan D
+- **D.** A dan B
 
-Model A bertumpu pada satu tangan dan dua kaki. Model B bertumpu pada dua tangan dan dua kaki. Perubahan dari A ke B yang sesuai ialah ....
+**Kunci: D.** A memiliki dua kaki dan total empat kontak; B dua kaki dan total tiga. C total tiga tetapi hanya satu kaki; D dua kaki tetapi hanya dua kontak. Ini catatan model, bukan perintah pose.
 
-A. kedua kaki diangkat; tumpuan tetap 4
-B. satu tangan tambahan menyentuh matras; jumlah tumpuan dari 3 menjadi 4
-C. satu kaki berpindah tempat tanpa kontak tambahan; jumlah tumpuan dianggap menjadi 4
-D. satu tangan tetap di udara; jumlah tumpuan dianggap bertambah menjadi 4
+## 56. Sedang — ID 51152
 
-**Kunci: B.** A mempunyai tiga kontak, B empat. Perbedaannya berasal dari tangan kedua yang menapak, bukan perubahan jumlah anggota badan.
+Dua murid ingin menggunakan tanda latihan keseimbangan yang sama. Guru mengatur satu murid setiap giliran. Apa yang perlu dilakukan sebelum murid berikutnya mulai?
 
-## 58. Sedang
+- **A.** Mulai bersama-sama karena tanda digunakan untuk jenis gerak sama.
+- **B.** Mendahului aba-aba selama murid pertama masih berlatih.
+- **C.** Pastikan giliran pertama selesai dan ruang siap, lalu ikuti aba-aba.
+- **D.** Masuk ke tempat praktik tanpa memeriksa apakah giliran sudah berganti.
 
-Vino selalu benar memilih arah panah, tetapi beberapa kali masih oleng setelah belok. Kalimat penilaian yang sesuai ialah ....
+**Kunci: C.** Pengaturan giliran membantu menjaga ruang latihan dan keselamatan. Murid memperoleh kesempatan masing-masing.
 
-A. seluruh kelincahan pasti sudah sempurna karena panah selalu benar
-B. oleng membuktikan ia tidak pernah membaca isyarat
-C. pemilihan arah sudah sesuai, pengendalian setelah belok masih perlu dilatih
-D. pemilihan arahnya selalu salah karena sempat oleng
+## 57. Sedang — ID 51154
 
-**Kunci: C.** Memilih arah dan mengendalikan tubuh setelah perubahan arah merupakan dua aspek berbeda. Keberhasilan satu aspek tidak otomatis menyelesaikan aspek lainnya.
+Model A berisi catatan dua kaki dan satu tangan menapak. Model B mencatat dua kaki serta dua tangan. Apa perubahan jumlah dari A ke B?
 
-## 59. Sedang
+- **A.** Satu kontak kaki berkurang sehingga jumlah tinggal dua.
+- **B.** Satu kontak tangan bertambah; jumlah berubah dari tiga menjadi empat.
+- **C.** Jumlah tetap tiga karena kedua model memiliki dua kaki.
+- **D.** Dua kontak tangan bertambah sekaligus karena awalnya tangan tidak menapak.
 
-Enam kali berhenti di kotak dicatat. Empat stabil dan dua perlu dibantu guru. Pernyataan yang sesuai ialah ....
+**Kunci: B.** A sudah memiliki satu tangan sebagai kontak. B mencatat kedua tangan, sehingga satu kontak tambahan.
 
-A. semua enam mandiri karena akhirnya tetap di kotak
-B. dua bantuan berarti empat kejadian stabil harus dihapus
-C. ada 4 kejadian stabil dan 2 dengan bantuan; kondisi bantuannya perlu ikut dicatat
-D. satu bantuan membuktikan anak tidak mampu melakukan tugas apa pun
+## 58. Sedang — ID 51156
 
-**Kunci: C.** Jumlah serta kondisi kejadian sama-sama dicatat. Bantuan tidak diubah menjadi keberhasilan mandiri, tetapi juga tidak menghapus kejadian stabil yang memang teramati.
+Vino selalu memilih arah yang benar saat panah guru muncul. Namun beberapa kali ia oleng setelah mengubah arah. Aspek apa yang perlu diperhatikan pada latihan berikut?
 
-## 60. Sedang
+- **A.** Memilih arah panah dari awal meskipun sudah tepat.
+- **B.** Menambah laju lurus tanpa memeriksa kestabilan.
+- **C.** Pengendalian tubuh saat dan setelah perubahan arah.
+- **D.** Menyimpulkan ia selalu salah membaca panah.
 
-Kelompok A mencatat 4 keberhasilan dari 4 percobaan, B 4 dari 8. Tanpa menyimpulkan kemampuan pada semua tugas, yang benar tentang data ini ialah ....
+**Kunci: C.** Ketepatan memilih arah sudah terbukti. Pengendalian saat berubah arah merupakan bagian lain yang masih perlu dibantu.
 
-A. A tidak boleh dibandingkan dengan B pada informasi apa pun
-B. keduanya mempunyai hasil yang sama dalam setiap percobaan karena sama-sama berhasil 4
-C. semua percobaan A berhasil; pada B tidak semuanya berhasil meski jumlah berhasil sama
-D. B pasti lebih baik karena jumlah percobaannya lebih banyak
+## 59. Sedang — ID 51158
 
-**Kunci: C.** Jumlah keberhasilan sama, tetapi seluruh percobaan A berhasil sedangkan B mempunyai 8−4=4 yang belum berhasil. Data itu belum menentukan kemampuan kedua kelompok pada setiap tugas lain.
+Enam percobaan berhenti di kotak dicatat: empat kali stabil tanpa bantuan, dua kali stabil setelah mendapat bantuan guru. Bagaimana laporan yang tepat?
 
-## 61. Sulit
+- **A.** Semua enam kali mandiri karena akhirnya stabil.
+- **B.** Hanya dua kali terlibat latihan karena ada bantuan.
+- **C.** Empat kali mandiri dan dua kali dengan bantuan.
+- **D.** Seluruh hasil tidak perlu diakui jika pernah dibantu.
 
-Empat kondisi dicoba masing-masing empat kali oleh anak yang sama di lantai sama. Hasil stabil: kaki rapat/badan tinggi 1, kaki terbuka/badan tinggi 2, kaki rapat/badan lebih rendah 3, kaki terbuka/badan lebih rendah 4. Perbandingan yang memisahkan kedua penyesuaian ialah ....
+**Kunci: C.** Kedua jenis hasil dapat dihargai, tetapi kondisi bantuan perlu dicatat. Stabil dengan bantuan berbeda dari mandiri.
 
-A. merendahkan badan hanya membantu bila kaki terbuka, karena hasil terbesar ada pada kondisi itu
-B. jarak kaki tidak berkaitan pada data ini karena kondisi kaki rapat juga pernah stabil
-C. membuka kaki saja menambah 3 karena kondisi pertama dan terakhir berbeda 3
-D. membuka kaki menambah 1 pada kedua tinggi badan; merendahkan badan menambah 2 pada kedua jarak kaki
+## 60. Sedang — ID 51160
 
-**Kunci: D.** Bandingkan jarak kaki pada tinggi sama: 2−1=1 dan 4−3=1. Bandingkan tinggi badan pada jarak kaki sama: 3−1=2 dan 4−2=2. Membandingkan kondisi pertama/terakhir mengubah dua hal bersama. Hasil ini bahan refleksi percobaan tersebut, bukan jaminan semua anak memperoleh selisih yang sama.
+Kelompok A mencatat empat kali berhasil menjaga posisi dari empat percobaan. B berhasil empat kali dari delapan percobaan. Bagaimana membaca dua hasil itu?
 
-## 62. Sulit
+- **A.** Kedua kelompok selalu berhasil karena jumlah keberhasilan sama.
+- **B.** B pasti lebih baik karena mencoba lebih banyak kali.
+- **C.** Jumlah berhasil sama, tetapi A berhasil pada setiap percobaan dan B belum berhasil pada empat percobaan.
+- **D.** Data tidak memberikan informasi apa pun tentang keberhasilan keduanya.
 
-Satu tugas memuat berjalan di garis detik 0–3, menjaga posisi diam 3–5, lalu berjalan lagi 5–8. Rekaman X, bertanda percobaan 7, utuh dari 0 sampai 4. Rekaman Y, juga percobaan 7, utuh dari 4 sampai 8. Rekaman Z memuat seluruh tugas tetapi bertanda percobaan 8. Agar bisa menilai SELURUH percobaan 7, bahan yang cukup ialah ....
+**Kunci: C.** A berhasil 4 dari 4. B berhasil 4 dari 8 dan empat belum berhasil. Catatan ini tidak menetapkan kemampuan dalam setiap kegiatan lain.
 
-A. gabungkan X dan Y sesuai waktu; Z tidak mengganti bagian yang diperlukan dari percobaan 7
-B. X dan Z, karena Z lebih panjang daripada Y
-C. Y saja, karena berakhir pada saat seluruh tugas selesai
-D. X saja, karena sudah memperlihatkan satu bagian berjalan dan awal posisi diam
+## 61. Sulit — ID 51162
 
-**Kunci: A.** X/Y sama-sama merekam percobaan 7 dan rentang waktunya menyambung, meliputi seluruh 0–8 termasuk semua bagian diam serta bergerak. X sendiri kehilangan akhir; Y kehilangan awal. Z berasal dari percobaan berbeda, sehingga tidak dapat dipakai menyatakan bagian yang belum terlihat dari percobaan 7.
 
-## 63. Sulit
 
-Dua sasaran akhir ialah berada DI DALAM kotak dan bertahan STABIL. Empat catatan menyebut: A di dalam dan stabil; B di dalam tetapi oleng; C di luar tetapi stabil; D di luar dan oleng. Satu tindakan perbaikan hanya boleh menanggapi satu sasaran yang belum terpenuhi. Jumlah tindakan paling sedikit agar keempat catatan model memenuhi kedua sasaran ialah ....
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-061.png)
 
-A. 2 tindakan
-B. 3 tindakan
-C. 5 tindakan
-D. 4 tindakan
 
-**Kunci: D.** A sudah memenuhi keduanya, tidak perlu tindakan. B hanya perlu kestabilan; C hanya perlu letak. D kekurangan dua sasaran, dan satu tindakan hanya boleh menanggapi satu, sehingga D memerlukan dua. Jumlahnya 0+1+1+2=4. Ini hitungan pada kartu model; latihan nyata disesuaikan guru, bukan menganggap satu saran pasti langsung memperbaiki kemampuan.
+Empat kondisi dicatat pada simulasi pengamatan di tempat sama, masing-masing empat kali. Guru ingin memisahkan pengaruh lebar tumpuan dan tinggi posisi badan dari catatan hasil. Manakah perbandingan yang tepat?
 
-## 64. Sulit
+- **A.** Membuka kaki saja menambah tiga karena kondisi pertama dan terakhir berbeda tiga.
+- **B.** Merendahkan badan sendiri tidak pernah membantu ketika kaki rapat.
+- **C.** Jarak kaki tidak berhubungan karena posisi rapat pernah stabil.
+- **D.** Membuka kaki menambah satu hasil stabil pada kedua tinggi badan; merendahkan badan menambah dua pada kedua jarak kaki.
 
-Penanda mulai di petak 2. Lima isyarat berturut-turut ialah kanan, kiri, kanan, kanan, kiri; setiap gerak satu petak pada garis yang sama. Catatan yang menggabungkan letak akhir dan pergantian arah secara tepat ialah ....
+**Kunci: D.** Pada badan tinggi, terbuka2−rapat1=1; badan rendah 4−3=1. Pada kaki rapat, rendah3−tinggi1=2; kaki terbuka 4−2=2. Ini hasil model, bukan jaminan pada setiap murid.
 
-A. akhir di petak 5, dengan 5 pergantian arah
-B. akhir di petak 3, dengan 4 pergantian arah
-C. akhir di petak 3, dengan 3 pergantian arah
-D. akhir di petak 2, dengan 3 pergantian arah
+## 62. Sulit — ID 51164
 
-**Kunci: C.** Letaknya 2→3→2→3→4→3, jadi akhir 3. Perubahan arah terjadi kanan→kiri, kiri→kanan, dan kanan→kiri terakhir; kanan→kanan di tengah tidak berubah. Ada tiga pergantian, bukan setiap batas antarisyarat dihitung berubah.
+Guru memeriksa percobaan 7 yang mencakup berjalan, menjaga posisi diam, dan kembali berjalan. Cuplikan X berisi detik 0–4 dari percobaan 7, Y detik 4–8 dari percobaan 7, dan Z seluruh delapan detik dari percobaan 8. Bukti mana cukup untuk menilai seluruh percobaan 7?
 
-## 65. Sulit
+- **A.** X dan Y digabung sesuai urutan waktunya.
+- **B.** X dan Z karena Z lebih panjang daripada Y.
+- **C.** Y saja karena memuat akhir tugas.
+- **D.** Z saja karena jenis tugasnya sama.
 
-Guru ingin membandingkan lebar tumpuan dan tinggi posisi badan secara TERPISAH. Catatan awal hanya A: kaki rapat/badan tinggi, B: kaki terbuka/badan rendah, keduanya di lantai sama. Cukup menambah satu kondisi agar tersedia satu pasangan pembanding lebar dan satu pasangan pembanding tinggi. Pilihan tambahan yang dapat dipakai ialah ....
+**Kunci: A.** X/Y mencakup seluruh rentang 0–8 dari percobaan yang sama. Z menunjukkan kejadian berbeda dan tidak membuktikan bagian yang hilang pada percobaan 7.
 
-A. hanya mengulang terbuka/rendah dengan lantai sama
-B. hanya mengulang rapat/tinggi dengan lantai sama
-C. terbuka/tinggi pada permukaan berbeda dari dua catatan awal
-D. rapat/rendah ATAU terbuka/tinggi, dengan lantai dan kondisi lain tetap
+## 63. Sulit — ID 51166
 
-**Kunci: D.** Tambahan rapat/rendah dibanding A memisahkan tinggi, dibanding B memisahkan lebar. Tambahan terbuka/tinggi dibanding A memisahkan lebar, dibanding B memisahkan tinggi. Mengulang A atau B belum menyediakan pasangan yang hanya beda satu hal. Mengubah permukaan pada kondisi baru menambah perbedaan lain.
 
-## 66. Sulit
 
-Dua gambar jejak sama-sama menunjukkan dua kaki: A berdekatan, B lebih terbuka. 
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-063.png)
 
-![Ilustrasi soal](gambar/jejak-tumpuan.png)
 
- Di luar gambar diberi keterangan bahwa kedua lengan B direntangkan di udara. Seorang anak menyimpulkan “B mempunyai empat tumpuan lantai dan pasti tidak pernah oleng.” Penilaian kedua bagian ucapannya ialah ....
+Tujuan latihan adalah berhenti di dalam kotak dan menjaga posisi stabil. Empat catatan model A–D tampak pada kartu. Guru ingin memberi masukan khusus hanya pada bagian yang belum terpenuhi. Pembagian masukan mana paling sesuai?
 
-A. kedua bagian benar karena semua anggota tubuh yang terbuka dihitung tumpuan
-B. bagian empat tumpuan salah, tetapi jejak lebih lebar menjamin tidak oleng
-C. bagian empat tumpuan benar, tetapi jaminan tidak oleng belum tepat
-D. keduanya belum tepat: tumpuan lantai tetap 2, sedangkan kestabilan belum terjamin
+- **A.** B tentang letak, C kestabilan, D letak saja, A kestabilan.
+- **B.** A dan D tentang kestabilan saja; B dan C sudah sesuai.
+- **C.** B, C, D semuanya tentang laju lari karena ketiganya belum sempurna.
+- **D.** B tentang kestabilan, C letak berhenti, D keduanya, A tidak memerlukan perbaikan dari dua sasaran ini.
 
-**Kunci: D.** Kontak lantai pada gambar B tetap dua kaki. Lebar tumpuan dapat membantu dalam keadaan lain setara, tetapi letak tubuh, permukaan, serta pengendalian juga berkaitan. Gambar jejak dan lengan saja tidak menetapkan bahwa anak tidak akan pernah oleng. Kedua klaim perlu diperbaiki dengan alasan yang berbeda.
+**Kunci: D.** B sudah di dalam tetapi oleng; C stabil tetapi di luar; D belum memenuhi dua syarat. A memenuhi keduanya pada catatan ini. Masukan disesuaikan dengan pengamatan.
 
-## 67. Sulit
+## 64. Sulit — ID 51168
 
-Anak yang sama mencoba dua cara mengendalikan belokan dalam dua seri. Seri pertama: A dicoba dahulu berhasil 3 kali, B sesudahnya 4 kali. Seri kedua: B dahulu berhasil 2 kali, A sesudahnya 4 kali. Semua bagian masing-masing empat percobaan. Kesimpulan yang paling sesuai ialah ....
+Lima kartu mengarahkan langkah menyamping: kanan, kiri, kanan, kanan, kiri. Setiap langkah sama panjang dan tubuh tetap menghadap depan. Apa catatan akhir yang benar?
 
-A. kedua cara mempunyai hasil persis sama dalam setiap bagian karena sama-sama pernah mendapat 4
-B. A sudah pasti lebih baik karena jumlah berhasil A dari kedua seri lebih banyak
-C. B sudah pasti lebih baik karena pada seri pertama 4 lebih besar daripada 3
-D. pilihan yang tampak lebih baik berganti antarseri; urutan mencoba perlu diperhatikan sebelum mengaitkan hasil hanya pada cara A/B
+- **A.** Lima pergantian arah, posisi akhir tiga langkah kanan.
+- **B.** Empat pergantian arah, posisi akhir satu langkah kanan.
+- **C.** Tiga pergantian arah, posisi akhir satu langkah di kanan awal.
+- **D.** Tiga pergantian arah, posisi akhir tepat di awal.
 
-**Kunci: D.** Seri pertama memihak B, seri kedua memihak A. Jumlah hasil A memang 7 dan B 6, tetapi urutan awal/akhir dan seri percobaan ikut berbeda. Data belum memisahkan pengaruh cara dari pengalaman atau kondisi seri. Perlu perbandingan yang dirancang lebih jelas, bukan memilih satu potongan yang disukai atau memastikan urutan pasti penyebabnya.
+**Kunci: C.** Kanan ke kiri, kiri ke kanan, dan kanan ke kiri terakhir adalah tiga perubahan. Tiga kanan dan dua kiri menghasilkan neto satu langkah kanan. Kanan ke kanan tidak mengubah arah.
 
-## 68. Sulit
+## 65. Sulit — ID 51170
 
-Dua aturan penanda sedang dibandingkan. P mengikuti panah bila tujuan kosong; bila terisi, tetap di tengah. Q juga mengikuti panah bila kosong, tetapi bila tujuan terisi dan sisi lain kosong, berpindah ke sisi lain. Jika kedua sisi terisi, Q tetap di tengah. Uji mana yang membedakan P dan Q?
+Guru mempunyai catatan model A: kaki rapat dengan badan tinggi; B: kaki terbuka dengan badan lebih rendah. Keduanya pada lantai sama. Ia hanya dapat menambah satu kondisi untuk membuat perbandingan lebar kaki dan tinggi posisi badan secara terpisah. Pilihan mana sesuai?
 
-A. panah kiri, kiri terisi, kanan kosong
-B. panah kanan, kedua sisi terisi
-C. panah kiri, kiri kosong, kanan terisi
-D. panah kanan, kanan kosong, kiri terisi
+- **A.** Mengulang A saja tanpa perubahan.
+- **B.** Mengulang B saja tanpa perubahan.
+- **C.** Terbuka/tinggi tetapi menggunakan permukaan berbeda.
+- **D.** Rapat/rendah atau terbuka/tinggi pada kondisi lain yang tetap sama.
 
-**Kunci: A.** Pada uji yang benar, P tetap di tengah karena tujuan kiri terisi; Q bergerak kanan karena sisi lain kosong. Pada dua pilihan tujuan kosong, keduanya mengikuti panah. Ketika kedua sisi terisi, keduanya diam. Jadi bukan sembarang uji berbeda arah dapat membedakan kedua aturan.
+**Kunci: D.** Rapat/rendah dapat dibandingkan dengan A untuk tinggi dan B untuk lebar. Terbuka/tinggi juga membentuk dua perbandingan beda satu faktor. Mengganti permukaan menambah faktor lain.
 
-## 69. Sulit
+## 66. Sulit — ID 51172
 
-Pada papan 3 × 3, A berpindah A2→B2→C2 pada giliran 0, 1, 2, lalu tetap di C2. B mulai B1 pada giliran 0 dan ingin ke B3. Huruf kolom A/B/C dari kiri, nomor baris 1/2/3 dari atas. B boleh tiap giliran pindah satu petak yang berbagi sisi atau menunggu. Dua penanda tidak boleh menempati petak sama pada satu giliran. Cara tiba paling awal ialah ....
 
-A. langsung B1–B2–B3; tiba giliran 2
-B. tunggu dua giliran di B1, lalu B2 dan B3; tiba giliran 4 sebagai yang tercepat
-C. memutar B1–A1–A2–A3–B3; tiba giliran 4 sebagai yang tercepat
-D. tunggu satu giliran di B1, lalu B2 dan B3; tiba giliran 3
 
-**Kunci: D.** Rute dua gerak langsung menempatkan B di B2 pada giliran 1, sama dengan A, sehingga dilarang. Menunggu satu kali membuat B2 ditempati pada giliran 2 ketika A sudah C2, lalu B3 giliran 3. Tidak dapat tiba sebelum 2 karena butuh dua perpindahan; satu-satunya rute dua perpindahan bertabrakan. Jadi 3 tercapai dan minimum. Ini perencanaan penanda, bukan tugas berlari bersama ke petak sempit.
+![Kartu pengalaman](gambar/jejak-tumpuan.png)
 
-## 70. Sulit
 
-Model keseimbangan memakai titik badan pada salah satu angka 1–5. Aturan model: posisi dinilai stabil bila titik berada di antara dua tumpuan, termasuk tepat di ujungnya. Titik badan tidak berubah selama tiga catatan. Tumpuan di 1 dan 3: stabil. Tumpuan di 2 dan 4: stabil. Tumpuan di 3 dan 5: tidak stabil. Titik badan berada di ....
+Model B mempunyai kedua lengan direntangkan di udara. Seorang anak berkata B mempunyai empat kontak lantai dan pasti selalu stabil. Apa koreksi terhadap dua klaim itu?
 
-A. 4
-B. 3
-C. 1
-D. 2
+- **A.** B mempunyai empat kontak dan pasti stabil.
+- **B.** B mempunyai dua kontak tetapi jarak kaki selalu menjamin kestabilan.
+- **C.** B mempunyai empat kontak lantai, hanya kestabilan yang belum diketahui.
+- **D.** B masih memiliki dua kontak kaki; kestabilan tidak terjamin hanya dari jejak dan lengan.
 
-**Kunci: D.** Catatan pertama membatasi titik pada 1/2/3, kedua pada 2/3/4. Keduanya menyisakan 2 atau 3. Catatan ketiga tidak stabil berarti titik bukan 3/4/5, sehingga 3 disingkirkan dan tersisa 2. Aturan titik ini penyederhanaan model papan untuk berpikir tentang tumpuan, bukan alat menilai kestabilan tubuh nyata secara lengkap.
+**Kunci: D.** Dua kaki menyentuh lantai pada gambar. Lengan membantu pengendalian tanpa menjadi kontak. Lebar tumpuan dapat membantu, tetapi kondisi tubuh dan permukaan tetap berpengaruh.
 
-## 71. Sulit
+## 67. Sulit — ID 51174
 
-A oleng 2 kali dari 4 percobaan; B 3 kali dari 6. Kedua catatan berasal dari tugas yang sama. Pernyataan yang membedakan jumlah kejadian dan bagian percobaan dengan tepat ialah ....
 
-A. B mempunyai kejadian oleng lebih banyak, tetapi bagian percobaan keduanya sama-sama setengah
-B. A lebih sedikit jumlah maupun bagiannya karena 2 lebih kecil daripada 3
-C. B mempunyai bagian oleng lebih kecil: 3 dari 6 setengah, sedangkan 2 dari 4 hanya seperempat
-D. jumlah oleng keduanya sama, tetapi bagian percobaan B lebih kecil
 
-**Kunci: A.** A 2 dari 4 dan B 3 dari 6 sama-sama setengah. Jumlah kejadian B memang lebih besar karena jumlah percobaannya juga lebih besar. Hasil keseluruhan setengah tidak menetapkan urutan selang-seling atau memastikan hasil percobaan masa depan.
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-067.png)
 
-## 72. Sulit
 
-Empat percobaan diam dan empat percobaan bergerak dicoba setiap tokoh simulasi. A berhasil diam 4/bergerak 2; B diam 3/bergerak 3; C diam 2/bergerak 4. Rancangan I memberi 2 bintang tiap keberhasilan diam, 1 tiap bergerak. Rancangan II membaliknya: diam 1, bergerak 2. Kesimpulan tentang peraih bintang terbanyak ialah ....
+Seorang murid mencoba dua cara perubahan arah pada dua seri. Setiap cara dilakukan empat kali per seri dengan urutan berbeda seperti pada tabel. Apakah satu cara pasti lebih baik berdasarkan seluruh data?
 
-A. A menang pada kedua rancangan karena keberhasilan diamnya paling banyak.
-B. C menang pada kedua rancangan karena keberhasilan bergeraknya paling banyak.
-C. B menang pada keduanya karena hasil kedua jenisnya paling seimbang.
-D. A menang pada I, C pada II; tidak ada satu tokoh yang menang pada keduanya.
+- **A.** A pasti selalu lebih baik karena jumlah totalnya tujuh.
+- **B.** B pasti selalu lebih baik karena hasil seri pertama lebih tinggi.
+- **C.** Dua cara selalu memberikan hasil sama karena keduanya pernah berhasil empat kali.
+- **D.** Hasil yang lebih tinggi berganti antarseri; urutan dan kondisi percobaan perlu dipertimbangkan.
 
-**Kunci: D.** Pada I, A mendapat 4+4+2=10, B 3+3+3=9, C 2+2+4=8; A terbanyak. Pada II, A 4+2+2=8, B 3+3+3=9, C 2+4+4=10; C terbanyak. Keberhasilan total ketiganya sama 6, tetapi penekanan skor mengubah pemenang. B paling seimbang bukan berarti skornya selalu terbesar. Bintang hanya aturan simulasi, bukan ukuran nilai seseorang.
+**Kunci: D.** Seri1 memihak B, seri2 memihak A. Urutan mencoba berbeda dan mungkin berkaitan dengan pengalaman atau kondisi. Belum ada dasar menilai satu cara selalu terbaik.
 
-## 73. Sulit
+## 68. Sulit — ID 51176
 
-Pada permainan perencanaan, tiga sasaran ialah diam seimbang, bergerak seimbang, dan mengubah arah. Pos A melatih diam+bergerak, waktu 3; B bergerak+arah, waktu 4; C diam saja, waktu 1; D arah saja, waktu 2. Paling banyak dua pos boleh dipilih. Pilihan yang mencakup semua sasaran dengan jumlah waktu terkecil ialah ....
+Pada animasi latihan, aturan P meminta tokoh berdiri diam dengan dua kaki ketika kartu merah muncul, lalu kembali berjalan saat hijau. Aturan Q juga meminta berjalan saat hijau, tetapi pada merah harus menjaga posisi satu kaki. Percobaan awal hanya memakai hijau. Kartu tambahan apa membedakan kedua aturan?
 
-A. A+B saja, total 7 sebagai yang terkecil
-B. A+C atau B+D, masing-masing total 4 atau 6
-C. A+D atau B+C, masing-masing total 5
-D. C+D saja, total 3
+- **A.** Merah; P berdiri dua kaki, Q memperagakan posisi satu kaki.
+- **B.** Hijau; keduanya akan menunjukkan gerak berbeda.
+- **C.** Dua kartu hijau berurutan; P berpindah sedangkan Q tetap diam.
+- **D.** Tidak perlu kartu baru karena kedua aturan telah dibedakan oleh hijau.
 
-**Kunci: C.** C/D memang murah tetapi tidak mempunyai sasaran bergerak. A/C belum memuat arah; B/D belum memuat diam. Pasangan A/D mencakup ketiganya dengan 3+2=5; B/C juga dengan 4+1=5. A/B mencakup semuanya tetapi perlu 7. Tidak ada satu pos yang memuat tiga sasaran, sehingga minimum 5 dicapai dua pasangan. Ini satuan waktu rencana, bukan dosis latihan wajib.
+**Kunci: A.** Kedua aturan memberi respons sama pada hijau. Merah memiliki tugas berbeda, sehingga dapat membedakan kedua rencana animasi.
 
-## 74. Sulit
+## 69. Sulit — ID 51178
 
-Empat kartu arah menggerakkan penanda satu petak ke kanan atau kiri pada garis 0–4. Mulai di 2 dan kembali tepat di 2. Di antara empat arah hanya ada SATU kali pergantian arah. Rangkaian yang mungkin ialah ....
+Guru menyiapkan tiga giliran demonstrasi: berjalan terkendali pada garis, berhenti stabil, dan perubahan arah sesuai isyarat. A tersedia pada giliran pertama atau kedua; B hanya dapat giliran kedua; C dapat kedua atau ketiga. Setiap anak mendapat satu giliran dan semua bersedia. Susunan mana sesuai?
 
-A. kanan–kanan–kanan–kiri, atau kiri–kiri–kiri–kanan
-B. kanan–kiri–kiri–kanan, atau kiri–kanan–kanan–kiri
-C. kanan–kiri–kanan–kiri, atau kiri–kanan–kiri–kanan
-D. kanan–kanan–kiri–kiri, atau kiri–kiri–kanan–kanan
+- **A.** B berjalan pada pertama; A berhenti pada kedua; C perubahan arah pada ketiga.
+- **B.** A berjalan pada pertama; C berhenti pada kedua; B perubahan arah pada ketiga.
+- **C.** C berjalan pada pertama; B berhenti pada kedua; A perubahan arah pada ketiga.
+- **D.** A berjalan pada giliran pertama; B berhenti stabil pada kedua; C perubahan arah pada ketiga.
 
-**Kunci: D.** Kembali ke 2 dengan empat gerak sama panjang memerlukan dua kanan dan dua kiri. Satu pergantian berarti dua arah yang sama harus berkumpul, sehingga hanya kanan–kanan–kiri–kiri atau kebalikannya. Pilihan lain ada yang mempunyai lebih dari satu pergantian atau jumlah kanan/kirinya tidak sama. Kedua rute yang benar tetap berada dalam 0–4.
+**Kunci: D.** B harus mengisi giliran kedua. A hanya memiliki alternatif pertama, lalu C mengisi ketiga. Giliran memberi kesempatan semua anak dengan jadwal sesuai kesediaan.
 
-## 75. Sulit
+## 70. Sulit — ID 51180
 
-Enam kartu hasil simulasi berurutan: ✓, ✓, ×, ✓, ×, ✓. ✓ berarti berhasil menjaga bentuk, × belum. Dalam permainan kartu, satu × boleh diganti ✓ untuk merancang kemungkinan perbaikan. Tujuan memilih deretan ✓ BERURUTAN paling panjang, bukan jumlah ✓ seluruhnya. Yang dipilih ialah ....
 
-A. kartu 3, sehingga deretan terpanjang menjadi 5
-B. kartu 3, sehingga deretan terpanjang menjadi 4
-C. kartu 5, sehingga deretan terpanjang menjadi 5
-D. kartu 5, sehingga deretan terpanjang menjadi 3 sebagai hasil terbaik
 
-**Kunci: B.** Mengganti kartu 3 memberi ✓✓✓✓×✓: empat keberhasilan berurutan di awal. Mengganti kartu 5 memberi ✓✓×✓✓✓: deretan terpanjang tiga di akhir. Keduanya sama-sama mempunyai lima ✓ secara total, tetapi tujuan menghitung yang berurutan. Perubahan hanya pada model kartu, bukan mengubah laporan hasil yang sungguh terjadi.
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-070.png)
 
-## 76. Sulit
 
-Animasi lima detik mempunyai satu status tiap detik: stabil atau oleng. Semua detik oleng harus berada dalam satu deretan utuh. Foto yang sudah terbuka: detik 1 stabil, 3 oleng, 5 stabil. Detik 2/4 belum diketahui. Foto tambahan paling sedikit untuk menentukan status KELIMA detik ialah ....
+Pada kartu ini, titik badan model dianggap stabil jika berada di antara dua tumpuan termasuk ujungnya. Titik kuning menandai kedua tumpuan. Letak titik badan tetap, tetapi tiga pasangan tumpuan menghasilkan catatan seperti gambar. Di angka mana titik badan model berada?
 
-A. 2 foto, yaitu detik 2 dan 3
-B. 1 foto detik 4 saja
-C. 2 foto, yaitu detik 2 dan 4
-D. 1 foto detik 2 saja
+- **A.** 1
+- **B.** 3
+- **C.** 4
+- **D.** 2
 
-**Kunci: C.** Deretan oleng dapat hanya 3, atau 2–3, atau 3–4, atau 2–3–4. Keempat kemungkinan sesuai foto awal. Melihat 2 saja masih menyisakan dua kemungkinan yang berbeda di 4; melihat 4 saja juga belum menetapkan 2. Membuka 2 dan 4 melengkapi semua status, sehingga dua foto perlu dan cukup. Foto 3 tambahan tidak berguna karena statusnya sudah diketahui.
+**Kunci: D.** Pasangan 1–3 stabil berarti titik 1/2/3. Pasangan 2–4 stabil menyisakan 2/3. Pasangan 3–5 tidak stabil menyingkirkan 3. Jadi 2. Ini model sederhana, bukan alat lengkap menilai tubuh nyata.
 
-## 77. Sulit
+## 71. Sulit — ID 51182
 
-Pada permainan tiru, guru dan anak mula-mula menghadap arah yang sama; gerak satu petak ke kanan guru ditiru ke sisi ruang yang sama. Sesudah itu guru berbalik berhadapan, anak tidak berputar. Guru memberi gerak ke kiri guru lalu ke kanan guru, tetap ditiru ke sisi ruang yang sama. Semua panjang satu petak. Arah bagi anak serta letak akhirnya ialah ....
+A oleng dua kali dari empat percobaan, B tiga kali dari enam. Latihannya sama dan semua percobaan dicatat. Bagaimana membandingkan dua hasil?
 
-A. kanan–kiri–kanan; satu petak di kanan awal
-B. kanan–kanan–kiri; satu petak di kanan awal
-C. kanan–kiri–kiri; satu petak di kiri awal
-D. kiri–kanan–kiri; satu petak di kiri awal
+- **A.** B lebih banyak kejadian oleng, tetapi bagian percobaan yang oleng sama-sama setengah.
+- **B.** A lebih kecil jumlah dan bagian karena dua lebih kecil daripada tiga.
+- **C.** B mempunyai bagian oleng lebih kecil; A hanya seperempat.
+- **D.** Jumlah oleng keduanya sama karena bagiannya setengah.
 
-**Kunci: B.** Awalnya kanan guru searah kanan anak. Setelah guru berbalik, kiri guru searah kanan anak, dan kanan guru searah kiri anak. Maka anak bergerak kanan–kanan–kiri, menyisakan satu petak kanan. Walaupun pilihan kanan–kiri–kanan memberi akhir sama, urutan tiruannya tidak cocok ketika arah hadap guru berubah.
+**Kunci: A.** Dua dari empat dan tiga dari enam sama-sama setengah. Banyak percobaan berbeda membuat jumlah oleng berbeda walaupun bagiannya sama.
 
-## 78. Sulit
+## 72. Sulit — ID 51184
 
-Satu anak mencoba empat kondisi sebanding, masing-masing empat kali. Kaki rapat/lengan dekat badan berhasil 2; kaki terbuka/lengan dekat badan 2; kaki rapat/lengan terbuka 2; kaki terbuka/lengan terbuka 4. Apa yang paling tepat tentang hasil dua penyesuaian pada data ini?
 
-A. peningkatan baru tampak ketika keduanya digabung; masing-masing penyesuaian sendirian belum menaikkan jumlah berhasil pada catatan tersebut
-B. membuka lengan sendiri menambah 2, sedangkan membuka kaki sendiri tidak menambah
-C. membuka kaki sendiri menambah 2, sedangkan membuka lengan sendiri tidak menambah
-D. setiap perubahan sendiri menambah 1, sedangkan gabungannya menambah 2
 
-**Kunci: A.** Dari kondisi dasar, mengubah hanya kaki tetap 2; mengubah hanya lengan juga tetap 2. Mengubah keduanya bersama memberi 4. Jadi selisih gabungan tidak boleh ditempelkan pada satu penyesuaian sendirian. Ini pola hasil percobaan terbatas, bukan kepastian bahwa semua anak harus menggunakan dua perubahan agar dapat stabil.
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-072.png)
 
-## 79. Sulit
 
-Pada uji respons, aba-aba pertama muncul saat timer 3. A mulai bergerak saat 2, B saat 4. Pada uji kedua, aba-aba saat 6, A bergerak saat 8; aba-aba B saat 8, B bergerak saat 9. Hanya mulai SETELAH aba-aba dihitung respons sah. Kesimpulan dari respons sah yang ada ialah ....
+Guru menyeleksi cuplikan untuk dua pembahasan. P memerlukan sedikitnya tiga keberhasilan diam DAN tiga bergerak. Q memerlukan sedikitnya dua keberhasilan diam DAN empat bergerak. Setiap pembahasan memakai satu cuplikan. Siapa yang memenuhi masing-masing kriteria?
 
-A. A paling cepat karena angka 2 paling kecil di semua catatan
-B. A mempunyai respons sah 1 detik pada uji pertama dan 2 pada uji kedua
-C. B mempunyai respons sah 4 detik dan 9 detik karena angka geraknya langsung dihitung
-D. A mempunyai respons sah 2 detik pada uji kedua; B dua kali 1 detik, sedangkan gerak A saat 2 terlalu awal
+- **A.** A untuk P dan C untuk Q.
+- **B.** B untuk P dan A untuk Q.
+- **C.** C untuk P dan B untuk Q.
+- **D.** B untuk P dan C untuk Q.
 
-**Kunci: D.** A bergerak sebelum aba-aba pada uji pertama, jadi bukan respons sah yang berdurasi 3−2. Respons sah A kedua 8−6=2. B pertama 4−3=1, kedua 9−8=1. Angka pada timer bukan langsung lama respons; perlu dibandingkan dengan aba-aba masing-masing. Data ini contoh model, bukan standar kecepatan reaksi anak.
+**Kunci: D.** Hanya B mencapai minimal tiga pada kedua jenis, yaitu 3 dan 3. Q membutuhkan empat keberhasilan bergerak; C memiliki 2 diam dan 4 bergerak. Pilihan berbeda mengikuti tujuan pengamatan, bukan peringkat seluruh kemampuan.
 
-## 80. Sulit
+## 73. Sulit — ID 51186
 
-Tugas model dinyatakan lengkap bila tokoh stabil selama seluruh bagian DAN tanpa bantuan. A diketahui menerima bantuan. B stabil sepanjang bagian, tetapi bantuan belum diperiksa. C dipastikan tanpa bantuan, tetapi kestabilan bagian tengah belum diperiksa. D sudah dipastikan stabil seluruh bagian tanpa bantuan. Pemeriksaan tambahan yang diperlukan untuk mengelompokkan semuanya ialah ....
+Empat cuplikan memperlihatkan keterampilan: A diam dan bergerak, tiga satuan waktu; B bergerak dan perubahan arah, empat; C diam saja, satu; D arah saja, dua. Guru ingin paling banyak dua cuplikan mencakup tiga topik dengan total waktu tayang paling sedikit. Pasangan mana dapat dipilih?
 
-A. bantuan pada B serta kestabilan bagian tengah C; A/D sudah dapat dikelompokkan dari catatan
-B. hanya bagian tengah C; B cukup dinilai dari kestabilan
-C. hanya bantuan B; C cukup dinilai dari ketiadaan bantuan
-D. kestabilan A serta bantuan D; B/C sudah dapat dianggap lengkap
+- **A.** A+B, tujuh sebagai minimum.
+- **B.** A+C atau B+D, empat atau enam.
+- **C.** A+D atau B+C, masing-masing lima satuan waktu.
+- **D.** C+D, tiga dan sudah mencakup semua.
 
-**Kunci: A.** A sudah tidak memenuhi syarat tanpa bantuan, walaupun stabil atau tidak. D sudah memenuhi keduanya. B masih bergantung informasi bantuan, C masih bergantung kestabilan tengah. Memeriksa dua hal yang belum diketahui itu menyelesaikan pengelompokan; mengulang syarat yang sudah pasti tidak menggantikan informasi yang hilang.
+**Kunci: C.** A/D dan B/C mencakup diam, bergerak, serta arah dengan 3+2 atau 4+1=5. C/D tidak memiliki keseimbangan bergerak; A/B lebih lama. Waktu ini durasi cuplikan, bukan target latihan.
 
-## 81. Sulit
+## 74. Sulit — ID 51188
 
-Dua pencatat animasi menyalakan timer pada waktu berbeda, tetapi keduanya berjalan sama cepat. Satu tepuk yang sama tercatat pada timer X=2 dan Y=5. Awal oleng tercatat Y=7, kembali stabil tercatat X=5. Berapa lama bagian oleng menurut catatan yang telah diselaraskan?
+Empat aba-aba langkah menyamping sama panjang harus membawa tokoh demonstrasi kembali ke posisi awal, dengan tepat satu kali pergantian arah. Urutan mana memenuhi kedua ciri?
 
-A. 3 detik
-B. 5 detik
-C. 1 detik
-D. 2 detik
+- **A.** Kanan–kiri–kanan–kiri atau kiri–kanan–kiri–kanan.
+- **B.** Kanan–kiri–kiri–kanan atau kiri–kanan–kanan–kiri.
+- **C.** Kanan–kanan–kanan–kiri atau kebalikannya.
+- **D.** Kanan–kanan–kiri–kiri atau kiri–kiri–kanan–kanan.
 
-**Kunci: C.** Timer Y selalu 3 lebih besar daripada X karena tepuk yang sama diberi 2 dan 5. Awal oleng Y 7 berarti X 4. Kembali stabil X 5, sehingga lamanya 5−4=1. Mengurangkan angka 7 dan 5 secara langsung mencampur dua titik awal timer yang berbeda.
+**Kunci: D.** Kembali ke awal memerlukan dua gerak kanan dan dua kiri. Tepat satu pergantian berarti kedua arah dikelompokkan; bukan berganti berulang.
 
-## 82. Sulit
+## 75. Sulit — ID 51190
 
-Empat penanda A/B/C/D harus masuk tempat latihan model. Tempat S memuat paling banyak 2, T paling banyak 1, U paling banyak 1. A hanya boleh S, B boleh T/U, C hanya U, D boleh S/T. Semua harus mendapat tempat. Penempatan yang mungkin ialah ....
 
-A. A di S, B di T, C di U, D di U
-B. A dan D di S, B di T, C di U
-C. A dan B di S, D di T, C di U
-D. A di S, B dan C di U, D di T
 
-**Kunci: B.** A harus S dan C harus U. Karena U sudah penuh, B harus T. T kemudian penuh sehingga D harus S bersama A; kapasitas S 2 masih cukup. Pilihan lain ada yang melanggar izin B atau D, atau menempatkan dua penanda di tempat berkapasitas satu. Semua batas perlu dipakai bersama.
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-075.png)
 
-## 83. Sulit
 
-Dua pengamat mencatat kejadian stabil pada latihan yang sama. Pengamat X mencatat nomor 1/2/4, Y mencatat 2/3/4; nomor sama berarti kejadian yang sama, bukan ulangan baru. Kejadian 3 diketahui memakai bantuan, yang lain tanpa bantuan. Banyak kejadian stabil berbeda dan yang tanpa bantuan ialah ....
+Enam potongan rekaman diberi tanda stabil atau oleng. Guru hendak meninjau satu potongan oleng yang berada tepat di antara dua kelompok bagian stabil. Ia menghitung banyak bagian stabil yang bersebelahan langsung sebelum dan sesudah setiap potongan oleng. Potongan mana memiliki jumlah gabungan terbesar?
 
-A. 6 berbeda, di antaranya 5 tanpa bantuan
-B. 4 berbeda dan semuanya tanpa bantuan
-C. 4 berbeda, di antaranya 3 tanpa bantuan
-D. 3 berbeda dan semuanya tanpa bantuan
+- **A.** Potongan 5; kedua sisinya masing-masing dua stabil.
+- **B.** Potongan 3; di kiri ada dua stabil dan di kanannya satu stabil.
+- **C.** Potongan 3; di kiri dan kanan masing-masing tiga stabil.
+- **D.** Potongan 5; di kiri ada tiga stabil dan kanan satu stabil.
 
-**Kunci: C.** Gabungan nomor adalah 1, 2, 3, 4; nomor 2/4 yang muncul pada dua catatan tidak dihitung dua kali. Jadi ada empat kejadian stabil berbeda. Mengeluarkan kejadian 3 yang memakai bantuan menyisakan 1, 2, 4, tiga tanpa bantuan. Membedakan duplikat catatan dan kondisi bantuan mencegah jumlah dibesar-besarkan.
+**Kunci: B.** Potongan 3 berada di antara 1–2 yang stabil dan 4 yang stabil, total tiga di kedua sisi. Potongan 5 dipisahkan oleh bagian stabil 4 dan 6, total dua. Guru meninjau rekamannya, tidak mengubah hasil pengamatan.
 
-## 84. Sulit
+## 76. Sulit — ID 51192
 
-Dalam animasi jalur, tiga rencana dari awal ke tempat akhir tersedia. P berjalan 2 detik ke gerbang yang baru buka detik 5, lalu perlu 1 detik lagi. Q memakai jalur lain selama 5 detik tanpa gerbang. R berjalan 4 detik ke gerbang yang buka detik 4, lalu perlu 2 detik lagi. Semuanya mulai detik 0, dan di akhir wajib menjaga posisi 2 detik. Rencana yang menyelesaikan seluruh tugas paling awal ialah ....
+Animasi keseimbangan memiliki lima cuplikan. Nomor 1 stabil, 3 oleng, dan 5 stabil sudah diketahui. Nomor 2 dan 4 belum terlihat. Catatan menyebut semua oleng terjadi dalam satu rangkaian utuh. Berapa cuplikan tambahan minimum untuk mengetahui setiap status?
 
-A. Q, selesai pada detik 7
-B. P, selesai pada detik 8 sebagai yang paling awal
-C. R, selesai pada detik 8 sebagai yang paling awal
-D. P, selesai pada detik 5
+- **A.** 1 cuplikan nomor 2 saja.
+- **B.** 1 cuplikan nomor 4 saja.
+- **C.** 2 cuplikan: nomor 2 dan 4.
+- **D.** 2 cuplikan nomor 2 dan 3.
 
-**Kunci: A.** P tiba gerbang 2 tetapi menunggu sampai 5, lalu sampai akhir 6 dan selesai menjaga posisi 8. Q sampai 5 dan selesai 7. R sampai gerbang 4, langsung lewat, sampai akhir 6 dan selesai 8. Waktu gerak P yang hanya 3 tidak sama dengan seluruh waktu karena ada menunggu. Menambah bagian akhir wajib membuat perbandingan selesai 7, 8, 8.
+**Kunci: C.** Bagian oleng bisa hanya3, 2–3, 3–4, atau 2–3–4. Melihat satu bagian belum menentukan bagian lain. Cuplikan 2 dan 4 perlu dibuka.
 
-## 85. Sulit
+## 77. Sulit — ID 51194
 
-Empat kondisi dicoba oleh anak yang sama, dengan kondisi lain tetap, pada lantai A/B yang jenis permukaannya berbeda meski sama-sama datar dan kering: P kaki rapat/lengan terbuka/lantai A; Q kaki terbuka/lengan dekat badan/lantai A; R kaki terbuka/lengan terbuka/lantai B; S kaki terbuka/lengan terbuka/lantai A. Untuk membandingkan lebar kaki dan posisi lengan secara terpisah, dua pasangan yang sesuai ialah ....
+Guru dan murid mula-mula menghadap arah sama. Murid mengikuti satu langkah kanan guru. Guru kemudian berbalik untuk menghadap murid, sedangkan murid tetap. Guru memperagakan kiri lalu kanan, dan murid harus menuju sisi ruang yang sama dengan guru. Urutan langkah murid ialah ...
 
-A. P–S untuk kaki, R–S untuk lengan
-B. P–S untuk kaki, Q–S untuk lengan
-C. P–R untuk kaki, Q–S untuk lengan
-D. P–Q untuk kaki, R–S untuk lengan
+- **A.** kanan–kiri–kanan; berakhir satu langkah di kanan awal
+- **B.** kanan–kanan–kiri; berakhir satu langkah di kanan awal
+- **C.** kanan–kiri–kiri; berakhir satu langkah di kiri awal
+- **D.** kiri–kanan–kiri; berakhir satu langkah di kiri awal
 
-**Kunci: B.** P/S hanya berbeda jarak kaki; lengan dan lantai sama. Q/S hanya berbeda lengan; kaki dan lantai sama. P/R juga mengubah lantai, sehingga tidak memisahkan kaki saja. R/S justru membandingkan lantai, bukan lengan. Memakai dua pasangan yang tepat memisahkan dua pertanyaan berbeda.
+**Kunci: B.** Ketika menghadap sama, kanan guru sama dengan kanan murid. Ketika berhadapan, kiri guru menjadi sisi kanan murid dan kanan guru menjadi sisi kiri. Jumlah bersih satu ke kanan.
 
-## 86. Sulit
+## 78. Sulit — ID 51196
 
-Pada animasi empat bagian waktu, tiap bagian berisi satu gerak satu petak ke kanan/kiri ATAU tetap diam. Penanda terlihat pada petak 2 di awal dan akhir. Diketahui penanda sempat berpindah, tetapi bagian mana belum terbuka. Paling banyak berapa bagian yang dapat berupa diam?
 
-A. 1 bagian
-B. 3 bagian
-C. 4 bagian
-D. 2 bagian
 
-**Kunci: D.** Karena sempat berpindah lalu kembali ke 2, perlu sedikitnya satu gerak pergi dan satu gerak berlawanan untuk pulang. Dari empat bagian, sedikitnya dua bergerak sehingga paling banyak dua diam. Batas itu dapat dicapai, misalnya kanan–kiri–diam–diam. Foto awal/akhir sama tidak membuktikan semua bagian diam.
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-078.png)
 
-## 87. Sulit
 
-Pada papan, penanda pergi kanan–atas–atas–kiri. Arah ini mengikuti sisi kertas yang tetap, bukan arah hadap tubuh. Ia harus kembali dengan menelusuri semua ruas yang sama dalam urutan terbalik, bukan mengambil jalan baru yang lebih singkat. Urutan pulangnya ialah ....
+Tabel mencatat empat kondisi model keseimbangan, masing-masing empat percobaan. Guru membandingkan jarak kaki dan posisi lengan. Apa simpulan dari hasil terbatas itu?
 
-A. kiri–bawah–bawah–kanan
-B. kiri–atas–atas–kanan
-C. bawah–bawah saja
-D. kanan–bawah–bawah–kiri
+- **A.** Jumlah berhasil naik ketika kedua perubahan digabung; satu perubahan saja belum menaikkan jumlah pada data ini.
+- **B.** Membuka lengan saja meningkatkan dua keberhasilan.
+- **C.** Membuka kaki saja meningkatkan dua keberhasilan.
+- **D.** Setiap perubahan sendiri menambah satu keberhasilan.
 
-**Kunci: D.** Mulai dari ujung, balik ruas terakhir kiri menjadi kanan. Dua ruas atas menjadi dua bawah, lalu ruas kanan pertama menjadi kiri terakhir. Jadi perlu membalik urutan sekaligus membalik arah tiap ruas. Dua bawah dapat mengembalikan letak akhir pada contoh ini, tetapi tidak menelusuri semua ruas perjalanan semula.
+**Kunci: A.** Dasar bernilai 2. Mengubah kaki saja tetap 2 dan lengan saja tetap 2. Gabungan terbuka/terbuka menjadi 4. Ini pola data, bukan keharusan teknik untuk setiap anak.
 
-## 88. Sulit
+## 79. Sulit — ID 51198
 
-Kartu tumpuan model semula memuat kaki kiri+tangan kanan. Targetnya kaki kanan+tangan kiri. Satu tindakan mengganti SATU simbol saja. Pada setiap kartu antara harus tetap ada sedikitnya satu kaki; tidak boleh dua simbol yang sama. Pilihan minimum yang benar ialah ....
 
-A. 2 tindakan, misalnya melalui kaki kiri+tangan kiri atau melalui kedua kaki
-B. 2 tindakan, harus melalui kedua tangan
-C. 3 tindakan atau lebih, karena kedua simbol awal berbeda dari target
-D. 1 tindakan, mengganti kedua simbol sekaligus
 
-**Kunci: A.** Kedua simbol perlu berubah sehingga satu penggantian tidak cukup. Dapat mengganti tangan kanan menjadi tangan kiri dahulu, lalu kaki kiri menjadi kaki kanan. Atau mengganti tangan kanan menjadi kaki kanan dahulu, lalu kaki kiri menjadi tangan kiri. Dua kartu antara ini tetap mempunyai kaki. Melalui kedua tangan melanggar aturan. Ini penggantian simbol, bukan perintah mencoba tumpuan tubuh tanpa arahan guru.
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-079.png)
 
-## 89. Sulit
 
-Dua keadaan pada papan: pintu kiri atau kanan yang terbuka, hanya satu. Jalur aman tetap perlu 5 satuan waktu. Jika tahu pintu terbuka, jalur kiri perlu 2, kanan 4. Sebelum bergerak, penanda boleh bertanya kepada guru; jawabannya pasti benar dan memakai 1 satuan waktu. Rencana yang tidak lebih lama daripada jalur tetap pada kedua keadaan dan lebih singkat pada sedikitnya satu keadaan ialah ....
+Catatan timer dalam detik pada dua uji ditampilkan pada tabel. Hanya gerak yang dimulai sesudah aba-aba dihitung sebagai respons sah. Apa hasil yang tepat?
 
-A. selalu memilih pintu kiri tanpa bertanya
-B. selalu memilih pintu kanan tanpa bertanya
-C. bertanya dahulu, lalu memakai pintu yang dinyatakan terbuka
-D. memakai jalur tetap 5 pada kedua keadaan sebagai satu-satunya rencana yang mungkin
+- **A.** A pada uji pertama memiliki selisih sah satu detik dan kedua dua detik.
+- **B.** B pertama empat detik dan kedua sembilan detik karena itulah angka timer mulai.
+- **C.** A selalu paling singkat karena angka dua adalah yang terkecil.
+- **D.** A pada uji pertama terlalu awal, A kedua dua detik; B masing-masing satu detik.
 
-**Kunci: C.** Bertanya lalu ke kiri perlu 1+2=3 saat kiri terbuka; ke kanan perlu 1+4=5 saat kanan terbuka. Dibanding jalur tetap 5, rencana itu lebih singkat pada keadaan kiri dan sama pada keadaan kanan. Memilih satu pintu tanpa tahu dapat memilih yang tertutup. Jalur tetap memang selalu dapat dipakai, tetapi bukan satu-satunya rencana yang memenuhi batas 5 dan tidak memberi keuntungan waktu 3.
+**Kunci: D.** A mulai 2 sebelum aba-aba 3, tidak sah. A kedua 8−6=2. B pertama 4−3=1 dan kedua 9−8=1. Lama respons dihitung dari aba-aba tiap kejadian, bukan angka timer langsung.
 
-## 90. Sulit
+## 80. Sulit — ID 51200
 
-Empat catatan model: A tidak berpindah dan stabil; B tidak berpindah tetapi oleng; C berpindah dan stabil; D berpindah tetapi oleng. Dua klaim teman ialah “semua yang tidak berpindah pasti stabil” dan “semua yang berpindah pasti oleng”. Pasangan bukti yang masing-masing membantah kedua klaim itu ialah ....
+Penilaian model lengkap jika tokoh stabil sepanjang bagian dan tanpa bantuan. A menerima bantuan, B stabil sepanjang bagian tetapi bantuan belum diperiksa, C tanpa bantuan tetapi kestabilan tengah belum diperiksa, D memenuhi dua syarat. Pemeriksaan tambahan apa cukup untuk mengelompokkan semuanya?
 
-A. A untuk klaim pertama, C untuk klaim kedua
-B. A untuk klaim pertama, D untuk klaim kedua
-C. B untuk klaim pertama, C untuk klaim kedua
-D. B untuk klaim pertama, D untuk klaim kedua
+- **A.** Periksa bantuan pada B dan kestabilan bagian tengah C.
+- **B.** Periksa hanya kestabilan C; B sudah pasti mandiri.
+- **C.** Periksa hanya bantuan B; C pasti stabil karena tanpa bantuan.
+- **D.** Periksa bantuan D dan abaikan B serta C.
 
-**Kunci: C.** B merupakan contoh tidak berpindah tetapi tidak stabil sehingga membantah klaim semua yang tidak berpindah stabil. C merupakan contoh berpindah yang tetap stabil sehingga membantah klaim semua yang berpindah oleng. A/D justru cocok dengan klaim masing-masing, bukan contoh yang membantahnya. Kategori tidak berpindah/berpindah saja tidak menggantikan pengamatan kestabilan.
+**Kunci: A.** A tidak memenuhi syarat tanpa bantuan. D memenuhi keduanya. B dan C masing-masing kehilangan satu informasi berbeda, sehingga dua pemeriksaan itu diperlukan.
 
-## 91. Sulit
+## 81. Sulit — ID 51202
 
-Dua kartu model tumpuan berisi: A kaki kiri+tangan kanan; B kaki kanan+tangan kiri+tangan kanan. 
+Dua pengamat menggunakan timer berbeda untuk satu animasi. Tepuk yang sama tercatat pada X=2 dan Y=5. Awal oleng tercatat pada Y=7; posisi stabil kembali pada X=5. Berapa lama bagian oleng setelah jam diselaraskan?
 
-![Ilustrasi soal](gambar/kartu-tumpuan.png)
+- **A.** 2 detik
+- **B.** 3 detik
+- **C.** 1 detik
+- **D.** 5 detik
 
- Target tiap kartu ialah dua kaki berbeda dan satu tangan. Satu tindakan boleh MENAMBAH satu simbol atau MENGGANTI satu simbol. Satu tindakan juga boleh menukar dua simbol antarkartu, tetapi tidak mengubah jumlah simbol keseluruhan. Perbaikan paling sedikit yang memenuhi target ialah ....
+**Kunci: C.** Timer Y tiga detik lebih besar dari X untuk kejadian sama. Y=7 berarti X=4. Kembali stabil X=5, sehingga durasinya satu detik.
 
-A. 2 tindakan: tambah kaki kanan pada A, ganti salah satu tangan B menjadi kaki kiri
-B. 3 tindakan wajib karena setiap kartu perlu dua kaki
-C. dua penukaran antarkartu saja tanpa menambah atau mengganti simbol
-D. 1 tindakan: cukup menambah kaki kanan pada A
+## 82. Sulit — ID 51204
 
-**Kunci: A.** A kurang satu simbol kaki kanan; menambahnya membuat dua kaki dan satu tangan. B sudah tiga simbol tetapi hanya satu kaki, sehingga satu tangan perlu diganti kaki kiri. Dua tindakan cukup. Satu tindakan tidak dapat memperbaiki kedua kartu sekaligus. Penukaran saja mempertahankan jumlah awal lima simbol, padahal target memerlukan enam; jadi tidak cukup walau diulang. Ini pengolahan kartu, bukan anjuran mencoba bentuk tubuh tanpa bimbingan.
 
-## 92. Sulit
 
-Potongan animasi memakai D untuk posisi dua kaki, S untuk satu kaki. Ada potongan D–S–D dan S–D–S dari satu rangkaian. Rangkaian lengkap harus dimulai serta diakhiri D. Potongan boleh bertumpang tindih pada kejadian yang sama. Rangkaian lengkap paling singkat ialah ....
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-082.png)
 
-A. D–S–D–S, empat kejadian
-B. D–S–D, tiga kejadian
-C. D–S–D–S–D–S–D, tujuh kejadian sebagai minimum
-D. D–S–D–S–D, lima kejadian
 
-**Kunci: D.** Tiga kejadian tidak dapat memuat dua potongan yang berbeda. Dengan empat, yang memuat keduanya ialah D–S–D–S atau S–D–S–D; salah satu ujung bukan D. Lima D–S–D–S–D memuat keduanya dan kedua ujung D, sehingga cukup serta minimum. Kejadian tumpang tindih tidak dihitung sebagai dua kejadian terpisah.
+Guru telah menyiapkan tiga tempat latihan dengan batas dan dukungan sesuai gambar. Pilihan yang sesuai bagi setiap murid tercantum pada kartu. Bagaimana menempatkan keempat murid agar setiap kebutuhan terpenuhi tanpa melebihi kapasitas?
 
-## 93. Sulit
+- **A.** A di S, B di T, C dan D di U.
+- **B.** A dan D di S, B di T, C di U.
+- **C.** A dan B di S, D di T, C di U.
+- **D.** A di S, B dan C di U, D di T.
 
-Setiap anak mencoba empat kali. A selalu tepat jalur, tetapi hanya dua kali berhenti stabil. B tepat jalur tiga kali dan berhenti stabil tiga kali; nomor percobaan yang memenuhi masing-masing belum disimpan. Keberhasilan lengkap memerlukan kedua sasaran pada percobaan SAMA. Perbandingan jumlah lengkap yang dijamin ialah ....
+**Kunci: B.** A membutuhkan S dan C U. U penuh, maka B di T. T penuh, sehingga D di S bersama A. Kapasitas S dua cukup. Ini bagan alokasi tempat yang sudah disiapkan guru, bukan ukuran ruang nyata.
 
-A. A pasti lebih banyak karena selalu tepat jalur
-B. B tidak mungkin lebih sedikit daripada A, tetapi masih mungkin seri dengannya
-C. tidak ada perbandingan yang dapat dibuat sama sekali dari catatan itu
-D. B pasti lebih banyak daripada A karena masing-masing catatannya 3
+## 83. Sulit — ID 51206
 
-**Kunci: B.** A tepat jalur pada keempat percobaan, sehingga dua yang stabil menjadi dua lengkap. Pada B, dua kumpulan tiga dari empat harus bertemu sedikitnya dua: bila kegagalan jalur dan stabil berbeda nomor, lengkapnya 2; bila nomor gagal sama, lengkapnya 3. Jadi B bisa 2 atau 3, tidak kurang dari A 2, tetapi belum tentu lebih banyak. Jumlah sasaran terpisah tidak langsung menjadi jumlah lengkap.
+Dua pengamat mencatat keberhasilan stabil dari latihan yang sama. X menulis nomor1/2/4, Y nomor2/3/4. Nomor sama menunjukkan kejadian sama. Nomor 3 memakai bantuan; lainnya mandiri. Berapa kejadian berbeda dan berapa yang mandiri?
 
-## 94. Sulit
+- **A.** 6 kejadian berbeda, 5 mandiri.
+- **B.** 4 kejadian berbeda dan semua mandiri.
+- **C.** 4 kejadian berbeda, 3 di antaranya mandiri.
+- **D.** 3 kejadian berbeda dan semua mandiri.
 
-Papan kisi mempunyai kolom A/B/C dari kiri dan baris 1/2/3 dari atas. Penanda mulai A1 dan selesai C3; setiap gerak ke petak berbagi sisi. Ia wajib singgah di A3 dan C1, dengan urutan bebas. Setiap gerak bernilai 1. Banyak gerak paling sedikit ialah ....
+**Kunci: C.** Gabungan nomor ialah1,2,3,4. Nomor2 dan4 tidak dihitung dua kali. Dari empat kejadian, nomor3 dibantu sehingga tiga mandiri.
 
-A. 4
-B. 6
-C. 10
-D. 8
+## 84. Sulit — ID 51208
 
-**Kunci: D.** Dari A1 ke salah satu tanda wajib perlu sedikitnya 2 gerak. Antara A3 dan C1 perlu 2 mendatar+2 tegak=4, lalu dari tanda wajib terakhir ke C3 sedikitnya 2. Jadi batas 2+4+2=8. Dapat dicapai misalnya A1–A2–A3–B3–B2–B1–C1–C2–C3. Empat hanya jarak langsung tanpa dua singgahan wajib.
 
-## 95. Sulit
 
-Dalam animasi isyarat, lampu muncul pada detik 2/4/6/8 dan bunyi pada 3/6/9. Tokoh baru mulai menahan posisi ketika lampu DAN bunyi muncul bersamaan pertama kali, lalu menahan selama 2 detik. Lampu atau bunyi sendiri tidak memulai. Animasi menahan posisi selesai pada detik ....
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-084.png)
 
-A. 8
-B. 11
-C. 4
-D. 6
 
-**Kunci: A.** Kemunculan bersama pertama adalah 6: daftar lampu dan bunyi sama-sama memuat 6, belum bertemu pada 2/3/4. Mulai menahan pada 6 selama 2 berarti selesai 8. Detik 2 atau 3 hanya satu isyarat; 6 baru mulai, bukan selesai. Ini jadwal animasi yang aturannya diberikan, bukan sasaran respons fisik wajib.
+Guru memilih cuplikan animasi yang memperlihatkan bergerak terkendali, berhenti terkendali, serta bertahan stabil dua detik penuh di akhir. Batas tayang delapan detik. Tahap bergerak dan berhenti yang memiliki catatan waktu sudah terlihat terkendali. Pilihan mana memenuhi semua tahap dengan durasi paling sedikit?
 
-## 96. Sulit
+- **A.** Q, tujuh detik.
+- **B.** P, enam detik tetapi hanya satu detik stabil.
+- **C.** R, enam detik dengan tahap berhenti tidak terlihat.
+- **D.** S, sembilan detik.
 
-Enam kartu percobaan memuat tepat empat ✓ dan dua ×. Kartu pertama serta terakhir diketahui ✓, empat di tengah belum dibuka. Panjang deretan ✓ berurutan yang paling kecil dan paling besar yang masih mungkin ialah ....
+**Kunci: A.** Q memakai empat detik bergerak, satu berhenti, dan dua stabil, total tujuh. P kurang durasi stabil, R tidak menunjukkan berhenti terkendali, S melampaui batas. Ini waktu klip, bukan target murid.
 
-A. paling kecil 2, paling besar 4
-B. paling kecil 2, paling besar 3
-C. paling kecil 3, paling besar 3
-D. paling kecil 1, paling besar 4
+## 85. Sulit — ID 51210
 
-**Kunci: B.** Empat ✓ tidak dapat semuanya terpisah oleh hanya dua ×, sehingga ada sedikitnya dua ✓ bertetangga. Contoh ✓✓×✓×✓ mempunyai deretan terpanjang 2. Deretan 3 mungkin pada ✓✓✓××✓. Deretan 4 tidak mungkin karena kedua ujung harus ✓: empat ✓ berurutan pasti menyisakan ujung lain di luarnya, sehingga membutuhkan paling sedikit lima ✓. Maka batasnya 2 sampai 3.
 
-## 97. Sulit
 
-Pada lantai X, A berhasil menjaga bentuk 3 dari 4 percobaan dan B 2 dari 4. Pada lantai Y, B 3 dari 4 dan C 2 dari 4. Setiap lantai datar kering, tetapi jenis permukaannya berbeda. Seorang teman merangkai “A lebih banyak daripada B, B lebih banyak daripada C, jadi A pasti lebih banyak daripada C pada lantai apa pun.” Penilaian yang tepat ialah ....
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-085.png)
 
-A. seluruh rangkaian sudah pasti benar karena huruf B muncul pada kedua perbandingan
-B. selisih A/C pada satu kondisi pasti 2, karena dua selisih 1 dalam laporan dijumlahkan
-C. dua perbandingan setempat sesuai data, tetapi kesimpulan untuk A/C di semua lantai belum didukung
-D. A dan C pasti sama karena belum pernah dibandingkan langsung
 
-**Kunci: C.** A 3 lebih banyak daripada B 2 pada X; B 3 lebih banyak daripada C 2 pada Y. Namun kondisi lantai tidak sama, dan A/C belum dibandingkan pada kondisi yang sama. Rantai nama tidak menghapus perbedaan konteks. Tidak adanya perbandingan A/C juga tidak membuktikan seri atau membalik urutan menjadi C lebih baik. Menjumlahkan selisih yang memakai B pada kondisi berbeda juga belum menetapkan selisih A/C pada satu kondisi.
+Empat model posisi ditampilkan pada dua permukaan datar, dengan kondisi lain tetap. Guru ingin menentukan satu pasangan yang hanya berbeda lebar kaki dan satu yang hanya berbeda posisi lengan. Pilih pasangan yang sesuai.
 
-## 98. Sulit
+- **A.** P–S untuk lebar kaki, R–S untuk lengan.
+- **B.** P–S untuk lebar kaki, Q–S untuk lengan.
+- **C.** P–R untuk lebar kaki, Q–S untuk lengan.
+- **D.** P–Q untuk lebar kaki, R–S untuk lengan.
 
-Permainan papan mempunyai dua penanda kaki dan satu titik badan. Awal kaki di 1/3, titik di 2; target kaki di 2/4, titik di 3. Satu tindakan memindah SATU penanda kaki atau titik. Titik boleh dipindah ke mana pun di antara kedua kaki, termasuk tepat di atas salah satu kaki. Untuk memindah satu kaki, titik harus tepat di atas kaki lain yang tidak dipindah. Kaki kiri selalu di kiri kaki kanan. Tindakan minimum ialah ....
+**Kunci: B.** P/S menggunakan lengan terbuka serta lantai A yang sama dan hanya beda jarak kaki. Q/S sama-sama kaki terbuka/lantai A, hanya lengan berbeda. R/S membandingkan permukaan.
 
-A. 6
-B. 3
-C. 4
-D. 5
+## 86. Sulit — ID 51212
 
-**Kunci: D.** Contoh lima: pindah titik 2→3; kaki kiri 1→2; titik 3→2; kaki kanan 3→4; titik 2→3. Masing-masing kaki wajib berpindah sekali, dua tindakan. Sebelum kaki pertama bergerak titik awal 2 harus ke kaki yang tinggal; antara dua gerak kaki titik harus pindah ke kaki lain; sesudah kaki kedua target titik 3 bukan kaki yang sedang menahannya, jadi perlu pindah lagi. Sedikitnya tiga tindakan titik ditambah dua kaki=5, dan contoh mencapainya. Ini aturan model yang menyederhanakan tubuh, bukan prosedur latihan tubuh nyata.
+Empat bagian animasi dapat menunjukkan satu langkah kanan, satu langkah kiri, atau diam. Tokoh terlihat di tanda yang sama pada awal dan akhir. Pengamat memastikan tokoh sempat berpindah. Paling banyak berapa bagian berupa diam?
 
-## 99. Sulit
+- **A.** 1 bagian
+- **B.** 3 bagian
+- **C.** 4 bagian
+- **D.** 2 bagian
 
-Tiga aturan lampu pada model sedang ditebak: P menyala tepat bila kaki terbuka; Q tepat bila badan rendah; R tepat bila keduanya terpenuhi. Data yang terbuka hanya kaki rapat/badan tinggi: padam, serta kaki terbuka/badan rendah: menyala. Pernyataan yang sesuai ialah ....
+**Kunci: D.** Agar sempat berpindah lalu kembali, diperlukan sedikitnya dua gerak berlawanan. Dari empat bagian, paling banyak dua diam. Contoh kanan–kiri–diam–diam memenuhi.
 
-A. ketiga aturan masih mungkin; mengulang dua kondisi sama saja tidak akan membedakannya
-B. hanya Q mungkin karena saat badan rendah lampu terlihat menyala
-C. hanya P mungkin karena saat kaki terbuka lampu terlihat menyala
-D. hanya R mungkin karena contoh menyala mempunyai dua syarat sekaligus
+## 87. Sulit — ID 51214
 
-**Kunci: A.** Pada kondisi rapat/tinggi, P/Q/R semuanya padam. Pada kondisi terbuka/rendah, ketiganya menyala. Jadi dua hasil cocok dengan semua aturan, bukan hanya salah satu. Mengulang dua kondisi itu tidak menghasilkan perbedaan antaraturan. Kondisi campuran, misalnya terbuka/tinggi atau rapat/rendah, diperlukan untuk mulai membedakannya. Lampu ini mengikuti aturan rekaan, bukan alat mengukur kesehatan atau kestabilan tubuh.
+Kartu gerak pada papan menunjukkan urutan kanan–maju–maju–kiri dengan arah hadap tetap. Untuk membahas koordinasi, guru meminta murid menyusun urutan kartu pulang yang membalik kejadian satu per satu dan menempuh langkah berlawanan. Bagaimana urutan kartunya?
 
-## 100. Sulit
+- **A.** Kiri–mundur–mundur–kanan.
+- **B.** Kiri–maju–maju–kanan.
+- **C.** Mundur–mundur saja.
+- **D.** Kanan–mundur–mundur–kiri.
 
-Rencana animasi memakai kartu diam seimbang selama 2 satuan waktu, bernilai 3 bintang; bergerak seimbang selama 3, bernilai 5. Tiap berganti jenis kartu perlu tambahan 1 satuan waktu. Batas seluruhnya 9, harus ada kedua jenis, dan setiap jenis paling banyak dua kartu. Rencana sah dengan bintang terbanyak ialah ....
+**Kunci: D.** Mulai dari gerak terakhir, kiri dibalik jadi kanan, dua maju menjadi dua mundur, dan kanan awal menjadi kiri. Dua langkah mundur langsung mungkin mengembalikan posisi, tetapi tidak membalik semua bagian.
 
-A. diam–bergerak–bergerak, memperoleh 13 bintang
-B. diam–diam–bergerak, memperoleh 11 bintang sebagai yang terbanyak
-C. diam–diam–bergerak–bergerak, memperoleh 16 bintang
-D. bergerak–diam–bergerak, memperoleh 13 bintang
+## 88. Sulit — ID 51216
 
-**Kunci: A.** Satu diam+dua bergerak memerlukan 2+3+3=8, ditambah satu pergantian menjadi 9, memberi 3+5+5=13. Jika diselingi bergerak–diam–bergerak, dua pergantian membuat 10 dan tidak muat. Dua diam+satu bergerak dengan satu pergantian perlu 8 tetapi bintangnya 11. Dua masing-masing perlu 2+2+3+3+1=11, melebihi batas. Semua kemungkinan jumlah kedua jenis yang diizinkan sudah terwakili, sehingga 13 maksimum. Ini nilai permainan, bukan janji hasil latihan fisik.
+Kartu awal model berisi simbol kaki kiri dan tangan kanan. Kartu sasaran harus berisi kaki kanan dan tangan kiri. Satu koreksi mengganti satu simbol saja; setiap kartu antara memuat paling sedikit satu kaki dan tidak mengulang simbol sama. Berapa koreksi minimum?
+
+- **A.** 2 koreksi, misalnya ubah tangan kanan menjadi tangan kiri, lalu kaki kiri menjadi kaki kanan.
+- **B.** 2 koreksi, tetapi harus membuat kartu dua tangan lebih dahulu.
+- **C.** 3 koreksi atau lebih karena kedua simbol awal berbeda dari sasaran.
+- **D.** 1 koreksi dengan mengganti kedua simbol sekaligus.
+
+**Kunci: A.** Kedua simbol perlu diperbaiki, paling sedikit dua koreksi. Urutan yang disebut memenuhi batas kartu antara. Kartu ini bukan instruksi melakukan pose.
+
+## 89. Sulit — ID 51218
+
+Tiga rekaman menunjukkan perubahan arah. P bergerak sesuai aba-aba tetapi oleng setelah belok; Q tetap stabil tetapi memilih arah berbeda dari aba-aba; R mengikuti arah tepat dan stabil sebelum serta setelah belok. Guru memerlukan satu rekaman yang memberikan bukti dua aspek kelincahan. Mana yang sesuai?
+
+- **A.** P, karena ketepatan arah menggantikan pengendalian.
+- **B.** Q, karena stabil tanpa perlu menilai arah yang diminta.
+- **C.** R, karena tepat mengikuti arah dan tetap terkendali.
+- **D.** P dan Q masing-masing sudah membuktikan kedua aspek.
+
+**Kunci: C.** Kelincahan pada tugas ini meliputi respons arah dan kontrol. P hanya memenuhi ketepatan, Q hanya kontrol, R menunjukkan keduanya.
+
+## 90. Sulit — ID 51220
+
+
+
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-090.png)
+
+
+Teman menganggap semua orang yang diam pasti seimbang dan semua yang berpindah pasti oleng. Pasangan catatan mana membantah kedua dugaan itu secara langsung?
+
+- **A.** A membantah dugaan pertama, C dugaan kedua.
+- **B.** B membantah dugaan pertama, D dugaan kedua.
+- **C.** B membantah dugaan pertama, C membantah dugaan kedua.
+- **D.** A membantah dugaan pertama, D dugaan kedua.
+
+**Kunci: C.** B diam tetapi oleng, sehingga diam belum menjamin stabil. C berpindah namun stabil, sehingga gerak tidak selalu membuat oleng.
+
+## 91. Sulit — ID 51222
+
+
+
+![Kartu pengalaman](gambar/kartu-tumpuan.png)
+
+
+Target setiap kartu adalah dua simbol kaki yang berbeda dan satu tangan. Satu tindakan boleh menambahkan satu simbol, mengganti satu simbol, atau menukar dua simbol antarkartu. Dari susunan awal pada gambar, berapa tindakan paling sedikit?
+
+- **A.** 2 tindakan: tambah kaki kanan pada A, lalu ganti salah satu tangan pada B dengan kaki kiri.
+- **B.** 1 tindakan: tambah kaki kanan pada A saja.
+- **C.** 3 tindakan wajib karena masing-masing perlu dua kaki.
+- **D.** Dua pertukaran antarkartu tanpa penambahan simbol.
+
+**Kunci: A.** A kurang satu simbol, B memiliki tiga simbol tetapi hanya satu kaki. Menambahkan kaki kanan pada A dan mengganti tangan pada B mencukupi target. Pertukaran saja mempertahankan total lima simbol, padahal diperlukan enam. Ini kartu model.
+
+## 92. Sulit — ID 51224
+
+Cuplikan animasi berisi D–S–D dan S–D–S, dengan D berarti dua kaki dan S berarti satu kaki sebagai kontak. Urutan lengkap harus mulai serta berakhir D. Cuplikan boleh bertumpang tindih. Urutan paling singkat yang memuat keduanya ialah ...
+
+- **A.** D–S–D–S, empat kejadian.
+- **B.** D–S–D, tiga kejadian.
+- **C.** D–S–D–S–D–S–D, tujuh kejadian wajib.
+- **D.** D–S–D–S–D, lima kejadian.
+
+**Kunci: D.** Dua cuplikan berbeda tidak cukup ditampung pada tiga kejadian. Empat kejadian yang memuat keduanya berakhir S atau mulai S. Lima dengan kedua ujung D dapat memuat keduanya.
+
+## 93. Sulit — ID 51226
+
+
+
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-093.png)
+
+
+Target lengkap berarti mengikuti garis dengan tepat DAN berhenti stabil pada percobaan yang sama. Empat percobaan tiap anak tercatat secara terpisah menurut dua sasaran pada gambar. Apa perbandingan jumlah lengkap yang dapat dijamin?
+
+- **A.** A selalu lebih banyak karena tepat garis empat kali.
+- **B.** B tidak mungkin kurang dari A, tetapi masih mungkin sama.
+- **C.** B pasti lebih banyak karena memenuhi masing-masing tiga kali.
+- **D.** Tidak ada informasi apa pun untuk membandingkan batas jumlah.
+
+**Kunci: B.** A tepat garis pada semua empat, sehingga dua stabil berarti dua lengkap. B memenuhi tiap sasaran tiga kali dari empat; keduanya harus bertemu sedikitnya dua dan dapat tiga jika satu kegagalan pada nomor sama. B mungkin dua atau tiga.
+
+## 94. Sulit — ID 51228
+
+Guru memerlukan bukti posisi dua kaki stabil, posisi satu kaki dengan bantuan yang dicatat, keseimbangan saat berjalan, dan perubahan arah terkendali. Catatan P mencakup dua posisi diam; Q mencakup berjalan dan perubahan arah; R hanya perubahan arah; S hanya posisi dua kaki dan berjalan. Pasangan mana memuat semua sasaran?
+
+- **A.** P dan R
+- **B.** Q dan S
+- **C.** R dan S
+- **D.** P dan Q
+
+**Kunci: D.** P satu-satunya yang menunjukkan posisi satu kaki dengan bantuan. Q melengkapi berjalan dan perubahan arah. R hanya arah, S tidak memuat posisi satu kaki; pasangan lain tidak lengkap.
+
+## 95. Sulit — ID 51230
+
+Lampu muncul pada detik 2,4,6,8, sedangkan bunyi pada detik 3,6,9. Tokoh animasi baru mulai menjaga posisi ketika lampu dan bunyi muncul bersamaan untuk pertama kali. Posisi itu ditampilkan dua detik penuh. Pada detik berapa bagian diam selesai?
+
+- **A.** 8
+- **B.** 6
+- **C.** 4
+- **D.** 11
+
+**Kunci: A.** Lampu dan bunyi pertama kali bertemu pada detik6. Tambah dua detik animasi, selesai detik8. Ini jadwal contoh, bukan lama wajib latihan anak.
+
+## 96. Sulit — ID 51232
+
+Enam kartu pengamatan berisi tepat empat hasil stabil dan dua belum stabil. Kartu pertama serta terakhir sudah diketahui stabil. Panjang rangkaian stabil tanpa terputus paling kecil dan paling besar yang masih mungkin ialah ...
+
+- **A.** paling kecil satu dan paling besar empat
+- **B.** paling kecil dua dan paling besar tiga
+- **C.** paling kecil dua dan paling besar empat
+- **D.** selalu tiga
+
+**Kunci: B.** Empat stabil tidak dapat dipisahkan semuanya oleh hanya dua bagian belum stabil. Susunan S–S–O–S–O–S memiliki rangkaian terpanjang2; S–S–S–O–O–S memiliki3. Empat sekaligus akan memerlukan stabil tambahan di ujung lain.
+
+## 97. Sulit — ID 51234
+
+Pada lantai X, A stabil tiga dari empat percobaan, B dua. Pada lantai Y yang jenis permukaannya berbeda tetapi juga sesuai, B stabil tiga dari empat, C dua. Teman menyimpulkan A pasti lebih stabil daripada C pada setiap permukaan. Apa penilaian yang tepat?
+
+- **A.** A pasti dua keberhasilan lebih banyak daripada C karena kedua selisih satu dijumlahkan.
+- **B.** A dan C pasti memiliki jumlah sama karena belum pernah dibandingkan.
+- **C.** Dua perbandingan sesuai data masing-masing, tetapi urutan A dan C pada kondisi sama belum diketahui.
+- **D.** B menjadi penghubung yang membuktikan urutan berlaku pada setiap permukaan.
+
+**Kunci: C.** B diamati pada dua kondisi berbeda. A dan C belum dibandingkan pada kondisi yang sama, sehingga tidak tepat memperluas simpulan ke semua permukaan.
+
+## 98. Sulit — ID 51236
+
+Pada catatan P anak berdiri dengan kaki lebih terbuka tetapi masih oleng. Pada Q anak memakai kaki agak terbuka dan fokus pada tanda depan, lalu stabil. Pada R anak memakai kaki berdekatan, fokus pada tanda yang sama, dan stabil. Pernyataan mana didukung?
+
+- **A.** Kaki lebih terbuka selalu menjamin hasil stabil karena P berbeda dari R.
+- **B.** R pasti tidak mungkin stabil karena kaki lebih berdekatan.
+- **C.** Fokus pandangan tidak pernah berkaitan dengan keseimbangan karena Q dan R sama-sama stabil.
+- **D.** Fokus dan bentuk tumpuan perlu diamati bersama; Q dan R stabil pada percobaan itu meskipun lebar kaki berbeda.
+
+**Kunci: D.** Hasil P menunjukkan lebar tumpuan saja tidak menjamin kontrol. Q dan R membuktikan dua bentuk kaki dapat stabil pada kondisi teramati, tanpa menetapkan sebab tunggal.
+
+## 99. Sulit — ID 51238
+
+Model animasi menunjukkan kaki rapat/badan tinggi belum stabil, kaki terbuka/badan rendah stabil. Guru ingin membahas tiga dugaan: lebar tumpuan saja, tinggi badan saja, atau keduanya berkaitan dengan hasil. Data tambahan mana paling membantu membedakan?
+
+- **A.** Dua kondisi campuran pada lingkungan model yang sama: rapat/rendah dan terbuka/tinggi.
+- **B.** Ulangi dua kondisi yang sama tanpa mencatat perbedaan lain.
+- **C.** Hanya tampilkan kondisi terbuka/rendah karena sudah stabil.
+- **D.** Ganti permukaan dan posisi sekaligus agar semua hasil berbeda.
+
+**Kunci: A.** Dua data awal berubah dua faktor bersamaan. Kondisi campuran memberi pembanding beda satu faktor dan membantu melihat apakah hasil berubah. Model tidak menjamin hasil fisik semua anak.
+
+## 100. Sulit — ID 51240
+
+
+
+![Kartu pengalaman](gambar/revisi-pjok2-seimbang-100.png)
+
+
+Guru menyiapkan evaluasi ringan untuk tiga tujuan: menjaga posisi diam, menjaga tubuh saat berpindah, dan merespons perubahan arah dengan kendali. Rencana juga harus memuat waktu pemulihan atau penyesuaian sesuai kesiapan, tanpa menjadikan laju sebagai tuntutan utama. Dari kartu, mana memenuhi seluruh tujuan?
+
+- **A.** Q
+- **B.** P
+- **C.** R
+- **D.** S
+
+**Kunci: A.** Q mencakup ketiga unsur dan penyesuaian melalui guru. P belum mengamati perpindahan, R tidak memuat perubahan arah, S hanya mengejar laju. Penilaian nyata tetap melalui praktik aman sesuai kemampuan.

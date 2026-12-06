@@ -1,1137 +1,1167 @@
-# Ulasan karya berdasarkan unsur — kelas 4 SD
+# Ulasan karya berdasarkan unsur — naskah sinkron
 
-## 1. Mudah
+100 dari 100 ID dalam materi ini sudah tercakup audit melalui paket sumber lain. ID yang sama tidak dihitung dua kali. Status lainnya mengikuti laporan audit.
 
-Saat mengapresiasi gambar teman, kita berusaha ...
+## 1. Mudah — ID 38042
 
-A. menyamakan semua gambar dengan milik sendiri
-B. mengamati dan menghargai pilihan dalam karya
-C. menentukan semua teman harus menyukai hal yang sama
-D. mengganti nama pembuat dengan nama pengamat
+Saat teman memperlihatkan hasil kolasenya, apa yang termasuk kegiatan apresiasi?
 
-**Kunci: B.** Apresiasi melibatkan perhatian dan tanggapan terhadap karya. Menghargai tidak mengharuskan selera seragam atau pengambilalihan karya orang lain.
+- **A.** Membuat ulang kolase menurut selera sendiri
+- **B.** Mengamati susunan dan membicarakan pilihan bentuk
+- **C.** Menghitung alat tanpa melihat kolase
+- **D.** Memilih bingkai untuk karya sendiri
 
-## 2. Mudah
+**Kunci: B.** Apresiasi dilakukan dengan memperhatikan karya dan memberikan tanggapan yang menghargai pilihan pembuat.
+
+## 2. Mudah — ID 38044
 
 Kalimat mana menyebut sesuatu yang dapat diamati pada gambar?
 
-A. Semua orang tentu paling menyukai gambar ini.
-B. Pembuatnya pasti sedang marah kepada semua orang.
-C. Ada tiga daun di sebelah pot bunga.
-D. Harga kertas pasti lebih mahal daripada semua gambar lain.
+- **A.** Semua orang tentu paling menyukai gambar ini.
+- **B.** Pembuatnya pasti sedang marah kepada semua orang.
+- **C.** Ada tiga daun di sebelah pot bunga.
+- **D.** Harga kertas pasti lebih mahal daripada semua gambar lain.
 
 **Kunci: C.** Jumlah dan letak daun dapat diperiksa pada gambar. Perasaan pembuat, selera semua orang, dan harga bahan memerlukan informasi lain.
 
-## 3. Mudah
+## 3. Mudah — ID 38046
 
-Sebelum menanggapi karya, Dira melihat warna, garis, dan bentuknya. Ia sedang ...
+Dira memperhatikan lekuk garis, warna dan bentuk dalam sebuah gambar. Apa yang sedang diamatinya?
 
-A. mengamati unsur rupa
-B. mengganti bahan karya
-C. menetapkan usia pembuat
-D. menghitung nilai semua mata pelajaran
+- **A.** Unsur rupa
+- **B.** Tahap pemberian judul
+- **C.** Daftar bahan dan alat
+- **D.** Urutan kegiatan pameran
 
-**Kunci: A.** Warna, garis, dan bentuk ialah unsur yang dapat menjadi bahan pengamatan rupa. Pengamatan memberi dasar untuk tanggapan yang lebih khusus.
+**Kunci: A.** Garis, warna dan bentuk merupakan unsur rupa yang dapat diamati dan dibahas.
 
-## 4. Mudah
+## 4. Mudah — ID 38048
 
-Seorang teman memakai garis berombak untuk menggambar air. Kata yang sesuai untuk membahas garisnya ialah ...
+Apa jenis garis air pada gambar? 
 
-A. harum
-B. bergelombang
-C. nyaring
-D. asin
+![Ilustrasi soal](gambar/revisi-rupa3-apresiasi-004-v1.png)
 
-**Kunci: B.** Bergelombang menjelaskan bentuk garis. Kata harum, asin, dan nyaring berkaitan dengan pengalaman indra lain, bukan bentuk garis yang sedang dibahas.
 
-## 5. Mudah
 
-“Aku suka perahunya karena tepi layar terlihat jelas.” Ucapan itu menyertakan ...
+- **A.** Lurus mendatar
+- **B.** Bergelombang
+- **C.** Zigzag
+- **D.** Tegak lurus
 
-A. kesukaan beserta alasan yang terkait bagian karya
-B. bukti harga kertas
-C. perintah menghapus semua bagian lain
-D. jaminan bahwa semua orang harus suka perahu
+**Kunci: B.** Garis pada gambar memiliki lengkungan naik dan turun berulang seperti ombak.
 
-**Kunci: A.** Pengamat menyebut respons pribadi dan alasan visualnya. Itu tidak sama dengan menetapkan selera semua orang atau menyuruh pembuat menghapus bagian lain.
+## 5. Mudah — ID 38050
 
-## 6. Mudah
+“Aku suka gambar ini karena layar perahunya mudah terlihat di atas laut.” Apa yang membuat tanggapan tersebut lebih jelas daripada sekadar “aku suka”?
 
-Label kecil bertuliskan “Pembuat: Sinta”. Informasi itu menunjukkan ...
+- **A.** Ada bagian karya dan alasan kesukaan yang disebutkan.
+- **B.** Ada nama pembuat dan tanggal pameran.
+- **C.** Ada ukuran perahu yang telah diukur.
+- **D.** Ada saran mengganti seluruh laut.
 
-A. nama pasti bahan perekat
-B. orang yang membuat karya menurut label
-C. semua orang yang menyukai karya
-D. harga semua alat yang dipakai
+**Kunci: A.** Pengamat menyampaikan kesukaan pribadi sekaligus ciri visual yang mendasarinya.
 
-**Kunci: B.** Kolom pembuat memberi informasi kepengarangan yang dicatat. Judul, bahan, dan harga merupakan jenis informasi berbeda.
+## 6. Mudah — ID 38052
 
-## 7. Mudah
+Sebuah kartu pameran bertuliskan “Judul: Taman; Pembuat: Sinta; Bahan: Kertas”. Siapa pembuat karya menurut kartu?
 
-Lukisan berjudul Kebun Pagi dibuat oleh Arga. Yang merupakan judul karya ialah ...
+- **A.** Taman
+- **B.** Sinta
+- **C.** Kertas
+- **D.** Pengelola pameran
 
-A. Kebun Pagi
-B. nama semua pengunjung
-C. kata dibuat
-D. Arga
+**Kunci: B.** Informasi pada bagian Pembuat adalah Sinta, sedangkan Taman merupakan judul dan kertas adalah bahan.
 
-**Kunci: A.** Judul ialah nama karya, sedangkan Arga disebut sebagai pembuat. Dua informasi itu perlu dibaca sesuai perannya.
+## 7. Mudah — ID 38054
 
-## 8. Mudah
+Arga memberi nama lukisannya Kebun Pagi. Jika kartu pameran perlu diisi, apa yang ditulis pada bagian judul?
 
-Permukaan kolase tampak berduri. Sebelum menyentuhnya, pengunjung sebaiknya ...
+- **A.** Kebun Pagi
+- **B.** Arga
+- **C.** Lukisan karya Arga
+- **D.** Pameran kelas
 
-A. menganggap semua karya bebas dipindah
-B. memeriksa aturan dan meminta izin jika diperlukan
-C. menarik satu bagian agar mudah diamati
-D. langsung meraba semua bagiannya
+**Kunci: A.** Judul yang diberikan pembuat adalah Kebun Pagi. Nama pembuat dicantumkan terpisah.
 
-**Kunci: B.** Pengamatan perlu menjaga karya dan mengikuti aturan. Tampilan suatu permukaan tidak memberi izin otomatis untuk menyentuh atau menariknya.
+## 8. Mudah — ID 38056
 
-## 9. Mudah
+Di meja pameran tersedia karya yang tidak boleh disentuh dan sampel tekstur yang disiapkan guru. Bagaimana cara mengetahui tekstur bahan tanpa menyentuh karya?
 
-Gambar kucing teman berwarna ungu. Tanggapan yang menghargai gagasan ialah ...
+- **A.** Membaca judul untuk menentukan tekstur
+- **B.** Mengamati karya dan memakai sampel yang diizinkan
+- **C.** Menghitung bentuk tanpa melihat permukaan
+- **D.** Menganggap semua tekstur sama dengan alas meja
 
-A. menanyakan alasan pilihan ungu tanpa langsung menganggapnya kesalahan
-B. memastikan kucing ungu berarti pembuat tidak bisa menggambar
-C. menghapus warna sebelum meminta izin
-D. mewajibkan semua hewan hanya satu warna yang sama
+**Kunci: B.** Sampel yang disediakan memungkinkan pengamatan sesuai aturan; jangan menyentuh karya yang tidak diizinkan.
 
-**Kunci: A.** Karya dapat memuat imajinasi dan pilihan ekspresif. Alasan warna dapat dibicarakan tanpa menilai keliru hanya karena tidak menyerupai kucing nyata.
+## 9. Mudah — ID 38058
 
-## 10. Mudah
+Gambar kucing berwarna ungu menarik perhatian Wati. Tanggapan mana membuka percakapan tentang pilihan warna?
 
-Dua pengamat merasakan suasana berbeda dari gambar yang sama. Hal itu ...
+- **A.** Apa yang ingin kamu tunjukkan dengan warna ungu?
+- **B.** Apakah kamu bersedia mengganti warna sesuai warna favoritku?
+- **C.** Apakah gambar ini harus menjadi foto kucing?
+- **D.** Apakah semua gambar kucing harus berwarna ungu?
 
-A. mewajibkan salah satu pengamat berhenti melihat
-B. membuktikan gambar berubah sendiri setiap dilihat
-C. membuktikan keduanya memakai kertas berbeda
-D. dapat terjadi karena tanggapan orang tidak selalu sama
+**Kunci: A.** Pilihan warna dapat bersifat imajinatif. Pertanyaan tentang alasan memberi ruang bagi pembuat menjelaskan gagasannya.
 
-**Kunci: D.** Pengalaman serta perhatian pengamat dapat berbeda. Respons yang berbeda tidak otomatis berarti karya fisiknya berubah atau salah satu orang tidak boleh menanggapi.
+## 10. Mudah — ID 38060
 
-## 11. Mudah
+Dua sahabat melihat lukisan yang sama. Satu merasa tenang, satu merasa bersemangat. Apa makna perbedaan itu?
 
-Saran mana menyebut bagian yang dapat diperiksa?
+- **A.** Lukisan yang sama pasti mempunyai dua judul.
+- **B.** Salah satu pasti melihat bentuk yang lain.
+- **C.** Kedua sahabat harus memilih satu kesan bersama.
+- **D.** Keduanya dapat mengalami kesan yang berbeda.
 
-A. Batas perahu dekat air kurang tampak; boleh kita lihat bagian itu?
-B. Gambar ini tidak perlu dilihat lagi.
-C. Nama pembuat harus diganti menjadi namaku.
-D. Semua harus bagus menurutku.
+**Kunci: D.** Respons pribadi dipengaruhi cara pengamat memperhatikan karya. Perbedaan kesan tidak membuktikan karya berubah.
 
-**Kunci: A.** Saran khusus memberi sasaran pengamatan. Pengamat dapat membicarakannya bersama pembuat tanpa mengambil alih karya atau memakai penilaian umum tanpa penjelasan.
+## 11. Mudah — ID 38062
 
-## 12. Mudah
+Tika ingin memberi masukan tentang gambar perahu. Kalimat mana menunjuk bagian tertentu dan dapat dibicarakan?
 
-Saat teman menjelaskan karya, sikap mendengarkan tampak melalui ...
+- **A.** Batas perahu dekat air belum jelas; boleh kita lihat bagian itu?
+- **B.** Gambarnya masih kurang menarik bagiku.
+- **C.** Aku lebih suka tema kebun daripada laut.
+- **D.** Coba buatnya lebih bagus.
 
-A. menutup karya supaya penjelasan segera berhenti
-B. menjawab semua pertanyaan atas namanya tanpa diminta
-C. memberi kesempatan teman menyelesaikan penjelasan
-D. menebak isi sebelum teman berbicara lalu melarang koreksi
+**Kunci: A.** Pada pilihan pertama, bagian dan masalah yang diamati jelas. Masukan itu bisa ditinjau tanpa mengharuskan pembuat mengganti seluruh karya.
 
-**Kunci: C.** Kesempatan menjelaskan membantu pengamat memahami pilihan pembuat. Mendengarkan tetap memungkinkan pertanyaan sesudahnya.
+## 12. Mudah — ID 38064
 
-## 13. Mudah
+Ketika teman sedang menjelaskan alasan memilih warna dalam karyanya, kapan sebaiknya pengamat mengajukan pertanyaan lanjutan?
 
-Satu gambar memakai banyak titik kecil. Dalam tanggapan, pengamat dapat menyebut ...
+- **A.** Sebelum mendengar alasannya sama sekali
+- **B.** Saat teman baru mulai berbicara
+- **C.** Setelah teman selesai menjelaskan
+- **D.** Setelah diskusi ditutup tanpa sempat berbicara
 
-A. pengulangan titik pada gambar
-B. suara pasti yang dibuat kertas
-C. rasa manis bahan tanpa mencobanya
-D. agama pembuat berdasarkan titik
+**Kunci: C.** Mendengarkan sampai penjelasan selesai membuat pertanyaan berikutnya lebih tepat.
 
-**Kunci: A.** Titik serta pengulangannya merupakan ciri rupa yang dapat diamati. Ciri itu tidak menetapkan rasa bahan, suara, atau identitas pribadi pembuat.
+## 13. Mudah — ID 38066
 
-## 14. Mudah
+Pada gambar, banyak titik biru kecil disusun berulang mengitari lingkaran. Apa yang dapat disebut dalam tanggapan berdasarkan tampilan itu?
 
-Pujian “Bagian yang kamu susun membuat bentuk rumah mudah dikenali” terutama membahas ...
+- **A.** Pengulangan titik biru
+- **B.** Pengulangan garis zigzag
+- **C.** Perubahan ukuran lingkaran
+- **D.** Campuran bidang merah dan kuning
 
-A. kewajiban semua rumah digambar sama
-B. hasil penataan bentuk pada karya
-C. harga lem yang pasti
-D. nilai pembuat sebagai manusia dibanding teman lain
+**Kunci: A.** Titik biru yang berulang merupakan ciri visual yang disebutkan. Tidak ada informasi bahwa unsur lain ikut berulang atau berganti.
 
-**Kunci: B.** Pujian berkaitan dengan pilihan serta hasil rupa. Menilai suatu bagian karya tidak sama dengan menentukan martabat orang atau aturan untuk semua gambar rumah.
+## 14. Mudah — ID 38068
 
-## 15. Mudah
+“Potongan bentuk yang kamu susun membuat rumah mudah dikenali.” Bagian karya apa yang dihargai dalam pujian tersebut?
 
-Jika belum mengerti makna suatu bentuk, pertanyaan yang membuka penjelasan ialah ...
+- **A.** Pilihan judul
+- **B.** Penataan bentuk
+- **C.** Ukuran alas
+- **D.** Warna latar
 
-A. Apa yang ingin kamu ceritakan lewat bentuk ini?
-B. Kapan semua orang wajib setuju denganku?
-C. Mengapa kamu pasti bermaksud sama denganku?
-D. Siapa yang mengizinkanmu mempunyai gagasan berbeda?
+**Kunci: B.** Pujian membahas bagaimana bentuk-bentuk disusun menjadi gambar rumah yang dapat dikenali.
 
-**Kunci: A.** Pertanyaan terbuka memberi pembuat ruang menjelaskan. Makna tidak perlu dipaksakan sama dengan dugaan pengamat.
+## 15. Mudah — ID 38070
 
-## 16. Mudah
+Lutfi belum mengenali bentuk yang ada di tengah karya temannya. Pertanyaan mana paling membantu memahami gagasan pembuat?
 
-Karya teman menggunakan kertas sobek. Sobekan pada tepinya dapat dibicarakan sebagai ...
+- **A.** Apa yang ingin kamu ceritakan lewat bentuk ini?
+- **B.** Berapa bentuk lain yang ada di sekelilingnya?
+- **C.** Apakah warna tengah sama dengan tepi?
+- **D.** Apakah ukuran bidang telah diukur?
 
-A. alasan mengganti nama pembuat
-B. bukti semua kertas sobek tidak berguna
-C. bukti pasti karya dibuat tanpa rencana
-D. bagian tampilan dan pilihan cara berkarya
+**Kunci: A.** Pertanyaan tentang cerita atau maksud langsung membuka penjelasan makna bentuk; opsi lainnya hanya membahas ciri lain.
 
-**Kunci: D.** Tepi sobek dapat menjadi pilihan visual. Cara itu tidak dengan sendirinya membuktikan ketiadaan rencana atau meniadakan kegunaan bahan.
+## 16. Mudah — ID 38072
 
-## 17. Mudah
+Tepi kertas pada kolase tampak tidak rata karena potongannya berupa sobekan. Ciri apa yang dapat dibahas?
 
-Pengunjung diminta melihat patung dari beberapa arah tanpa memindahkannya. Ia dapat ...
+- **A.** Besar bingkai yang belum terlihat
+- **B.** Jumlah warna pada karya lain
+- **C.** Judul yang belum tercantum
+- **D.** Tampilan tepi dan pilihan teknik kolase
 
-A. mengambil bagian belakang sebagai kenang-kenangan
-B. berjalan melalui jalur pengamatan yang diizinkan
-C. mengangkat alas tanpa izin
-D. menarik patung agar membelakangi semua orang
+**Kunci: D.** Tepi sobekan merupakan ciri visual dan berkaitan dengan teknik yang dipilih pembuat.
 
-**Kunci: B.** Perpindahan posisi pengamat dapat membuka sisi berbeda sambil menjaga karya. Jalur serta aturan pengamatan tetap diikuti.
+## 17. Mudah — ID 38074
 
-## 18. Mudah
+Model burung dapat diperlihatkan melalui foto depan, samping dan belakang yang disiapkan guru. Mengapa melihat ketiga foto itu berguna?
 
-“Menurutku gambar ini terasa tenang” menyatakan ...
+- **A.** Ketiga foto pasti menampilkan tiga benda berbeda.
+- **B.** Ada bagian bentuk yang mungkin tertutup dari satu sudut.
+- **C.** Jumlah warna akan selalu bertambah pada setiap foto.
+- **D.** Ukuran benda asli pasti dapat diukur dari foto saja.
 
-A. ukuran kertas yang sudah diukur
-B. nama bahan yang telah diuji
-C. tanggapan pribadi terhadap suasana
-D. jumlah garis yang pasti
+**Kunci: B.** Perbedaan sudut pandang dapat memperlihatkan bagian yang tidak terlihat pada foto lain.
 
-**Kunci: C.** Kata menurutku menandai respons pengamat. Perasaan suasana berbeda dari hasil pengukuran atau informasi bahan.
+## 18. Mudah — ID 38076
 
-## 19. Mudah
+“Menurutku pemandangan ini terasa tenang.” Kalimat tersebut berisi ...
 
-Teman tidak memilih warna favoritmu. Apresiasi tetap dapat dilakukan dengan ...
+- **A.** hasil pengukuran bidang
+- **B.** keterangan bahan dari label
+- **C.** kesan pribadi pengamat
+- **D.** nama teknik menggambar
 
-A. memastikan pembuat pasti tidak menghargaimu
-B. menolak melihat semua bentuknya
-C. memperhatikan hubungan warna itu dengan bagian lain
-D. mengganti warna diam-diam
+**Kunci: C.** Kata menurutku menunjukkan bahwa tenang adalah respons pengamat, bukan ukuran atau fakta bahan.
 
-**Kunci: C.** Pengamatan tidak harus menunggu semua pilihan sesuai selera sendiri. Hubungan warna, bentuk, dan gagasan dapat dibicarakan dengan alasan.
+## 19. Mudah — ID 38078
 
-## 20. Mudah
+Warna kuning bukan warna favorit Beni. Namun ia ingin tetap memberi tanggapan tentang gambar yang memakai kuning. Apa yang dapat ia bahas?
+
+- **A.** Keinginan mengganti seluruh gambar menjadi warna favorit
+- **B.** Judul karya lain tanpa melihat gambar ini
+- **C.** Hubungan warna kuning dengan warna sekitarnya
+- **D.** Warna kuning pada benda yang tidak ada dalam gambar
+
+**Kunci: C.** Mengamati hubungan warna memungkinkan tanggapan berdasar karya meskipun selera berbeda.
+
+## 20. Mudah — ID 38080
 
 Saat mengutip penjelasan pembuat karya, pengamat perlu ...
 
-A. mengubah kata-katanya agar sama dengan dugaan sendiri
-B. mengaku kalimat itu hasil pengamatan langsungnya
-C. menyampaikan isinya dengan tepat serta menyebut sumbernya
-D. menghapus bagian yang mengubah makna tanpa penjelasan
+- **A.** mengubah kata-katanya agar sama dengan dugaan sendiri
+- **B.** mengaku kalimat itu hasil pengamatan langsungnya
+- **C.** menyampaikan isinya dengan tepat serta menyebut sumbernya
+- **D.** menghapus bagian yang mengubah makna tanpa penjelasan
 
 **Kunci: C.** Kutipan menjaga hubungan ucapan dengan orang yang menyampaikannya. Penjelasan pembuat tidak boleh diam-diam diganti atau diakui sebagai sumber lain.
 
-## 21. Mudah
+## 21. Mudah — ID 38082
 
-Sebuah gambar menampilkan rumah melayang. Hal yang dapat dibicarakan ialah ...
+Pada gambar, rumah dapat melayang di atas awan. Apa yang dapat ditanyakan kepada pembuat untuk membahas imajinasi dalam karya?
 
-A. hubungan gagasan imajinatif dengan cara rumah digambar
-B. harga tanah yang dapat diketahui dari gambar saja
-C. kewajiban membongkar rumah pembuat
-D. kepastian rumah pembuat juga melayang di dunia nyata
+- **A.** Bagaimana gagasan rumah melayang muncul dalam ceritamu?
+- **B.** Berapa harga rumah nyata di sekitar sekolah?
+- **C.** Apakah seluruh awan dalam gambar harus sama besar?
+- **D.** Berapa panjang rumah yang sebenarnya di dunia nyata?
 
-**Kunci: A.** Gambar dapat menceritakan sesuatu yang tidak terjadi secara nyata. Cerita dalam karya tidak otomatis menjadi laporan keadaan hidup pembuat.
+**Kunci: A.** Pertanyaan membahas gagasan cerita dalam gambar. Gambar khayal tidak harus merepresentasikan peristiwa nyata.
 
-## 22. Mudah
+## 22. Mudah — ID 38084
 
-Jika ingin memotret karya teman untuk dipajang pada papan kelas, tindakan awal yang menghargai ialah ...
+Kelas berencana memajang foto karya teman pada papan kelas. Apa yang sebaiknya disepakati bersama guru dan pembuat sebelum pemajangan?
 
-A. mengaku sebagai pembuat foto sekaligus pembuat karya asli
-B. memastikan semua karya boleh dipajang tanpa dibicarakan
-C. menghapus nama supaya tampilan seragam
-D. membicarakan izin dan cara mencantumkan pembuat
+- **A.** Warna bingkai saja tanpa membahas penggunaan
+- **B.** Ukuran foto saja tanpa mencantumkan sumber
+- **C.** Tema foto agar sama dengan karya lain
+- **D.** Izin penggunaan foto dan penyebutan pembuat karya
 
-**Kunci: D.** Pembicaraan izin serta penyebutan pembuat menghargai orang dan karyanya. Izin melihat tidak otomatis menjawab setiap penggunaan berikutnya.
+**Kunci: D.** Persetujuan dan penyebutan pembuat menghargai karya. Melihat karya tidak otomatis memberikan izin penggunaan foto.
 
-## 23. Mudah
+## 23. Mudah — ID 38086
 
-Dua karya bertema pohon boleh berbeda karena ...
+Dua kolase bertema pohon menggunakan bentuk yang berbeda. Satu menyusun daun bulat, yang lain daun runcing. Apa yang dapat disimpulkan?
 
-A. karya yang berbeda tidak dapat dibicarakan bersama
-B. semua pohon dalam karya wajib dibuat dari bahan sama
-C. satu tema membuat ukuran kedua karya pasti sama
-D. pembuat dapat memilih bahan, susunan, dan gagasan yang berlainan
+- **A.** Bentuk berbeda berarti kedua tema pasti berbeda.
+- **B.** Salah satu harus mengganti seluruh daunnya.
+- **C.** Kedua pembuat pasti memakai pola yang sama.
+- **D.** Tema sama dapat diwujudkan melalui pilihan bentuk berbeda.
 
-**Kunci: D.** Kesamaan tema tidak mengharuskan semua unsur serta cara kerja identik. Perbedaan justru dapat menjadi bahan pengamatan yang berguna.
+**Kunci: D.** Tema adalah gagasan umum, sedangkan bentuk merupakan pilihan visual untuk mewujudkannya.
 
-## 24. Mudah
+## 24. Mudah — ID 38088
 
-Komentar yang menghargai orang sambil menyebut hal yang belum jelas ialah ...
+Rudi belum mengenali bentuk di sudut lukisan. Tanggapan mana sopan dan sesuai pengamatannya?
 
-A. Kamu pasti tidak mampu membuat apa pun.
-B. Aku belum mengenali bagian di sudut ini; boleh kamu ceritakan?
-C. Semua gagasanmu harus sama dengan gagasanku.
-D. Aku berhak mengubahnya tanpa izin.
+- **A.** Bagian itu seharusnya sama seperti gambarku.
+- **B.** Aku belum mengenali bagian di sudut ini; boleh ceritakan?
+- **C.** Aku akan membahas judul saja walau ingin mengerti bentuknya.
+- **D.** Semua bentuk di sudut harus dihapus.
 
-**Kunci: B.** Pengamat menyebut keterbatasan pemahamannya dan membuka penjelasan. Hal itu tidak merendahkan kemampuan orang atau mengambil alih keputusan karya.
+**Kunci: B.** Rudi menyatakan apa yang belum dipahaminya dan memberi kesempatan pembuat menjelaskan.
 
-## 25. Mudah
+## 25. Mudah — ID 38090
 
-Bentuk besar berada di tengah gambar dan menarik perhatian pengamat. Dalam pembicaraan, bagian yang menarik perhatian itu dapat disebut ...
+Motif bunga besar paling menarik perhatian pengunjung pada gambar ini. 
 
-A. pusat perhatian atau fokus
-B. tanggal pameran
-C. nama pembuat
-D. daftar harga alat
+![Ilustrasi soal](gambar/revisi-rupa3-apresiasi-025-v1.png)
 
-**Kunci: A.** Fokus berkaitan dengan perhatian dalam melihat susunan karya. Istilah itu tidak menggantikan informasi pembuat, waktu, atau alat.
+ Istilah untuk bagian yang menonjol dalam pengamatan tersebut adalah ...
 
-## 26. Mudah
+- **A.** fokus
+- **B.** latar
+- **C.** bingkai
+- **D.** judul
 
-Keterangan bahan pada label menyebut “kain dan kertas”. Kalimat laporan yang sesuai sumber ialah ...
+**Kunci: A.** Fokus merupakan bagian yang menarik perhatian dalam susunan visual. Tidak semua karya memiliki satu fokus yang dirasakan seragam oleh semua orang.
 
-A. Label bahan menentukan perasaan setiap pengunjung.
-B. Semua bahan pada seluruh pameran pasti sama.
-C. Menurut label, karya memakai kain dan kertas.
-D. Aku menguji semua serat dengan alat, meskipun hanya membaca label.
+## 26. Mudah — ID 38092
 
-**Kunci: C.** Laporan menyebut asal informasinya secara tepat. Membaca label bukan pengujian serat dan tidak menetapkan bahan seluruh pameran.
+Kartu karya bertuliskan “Bahan: kain dan kertas”. Rima hanya membaca kartu itu. Bagaimana sebaiknya ia mencatat informasi bahan?
 
-## 27. Mudah
+- **A.** Saya telah memeriksa serat kain secara langsung.
+- **B.** Karya dibuat dari cat menurut judulnya.
+- **C.** Menurut kartu, bahan karya adalah kain dan kertas.
+- **D.** Semua karya di ruangan memakai kain dan kertas.
+
+**Kunci: C.** Kartu memberi keterangan bahan pada karya tertentu. Rima belum memeriksa bahan secara langsung.
+
+## 27. Mudah — ID 38094
 
 Seorang teman selesai menerima tanggapan dan mengucapkan terima kasih. Ia tetap boleh ...
 
-A. menyatakan semua karya sekarang milik pengamat
-B. mempertimbangkan saran sesuai tujuan karyanya
-C. menganggap semua ucapan pengamat pasti benar
-D. menghapus semua pilihannya tanpa berpikir
+- **A.** menyatakan semua karya sekarang milik pengamat
+- **B.** mempertimbangkan saran sesuai tujuan karyanya
+- **C.** menganggap semua ucapan pengamat pasti benar
+- **D.** menghapus semua pilihannya tanpa berpikir
 
 **Kunci: B.** Berterima kasih atas perhatian tidak mengharuskan menjalankan seluruh saran. Pembuat dapat menimbang alasan serta tujuan karyanya.
 
-## 28. Mudah
+## 28. Mudah — ID 38096
 
-Ketika membandingkan dua kolase, hal yang langsung terkait karya ialah ...
+Dua karya tempel menggunakan potongan bentuk yang mirip. Hal apa yang dapat dibandingkan untuk membahas komposisinya?
 
-A. urutan nama pembuat dalam daftar hadir saja
-B. tinggi sepatu pengunjung
-C. jumlah jendela ruang kelas lain
-D. cara bentuk dan bahan disusun
+- **A.** Urutan kedatangan pembuat
+- **B.** Nama map penyimpanannya
+- **C.** Harga semua alat di toko
+- **D.** Cara bentuk diletakkan pada bidang
 
-**Kunci: D.** Perbandingan karya perlu memakai ciri yang relevan. Informasi di luar karya tidak otomatis menjelaskan susunan atau cara pembuatannya.
+**Kunci: D.** Komposisi berkaitan dengan susunan unsur dalam bidang karya.
 
-## 29. Mudah
+## 29. Mudah — ID 38098
 
-Pengamat belum melihat bagian belakang sebuah model. Catatan yang jujur ialah ...
+Dina melihat foto bagian depan model rumah, belum melihat bagian belakang. Catatan yang tepat ialah ...
 
-A. Model pasti hanya mempunyai sisi depan.
-B. Semua model di pameran mempunyai belakang yang sama.
-C. Bagian belakang pasti kosong karena tidak tampak dari depan.
-D. Bagian belakang belum saya amati.
+- **A.** bagian belakang pasti kosong
+- **B.** bagian belakang sama dengan depan
+- **C.** model rumah tidak memiliki bagian belakang
+- **D.** bagian belakang belum diamati
 
-**Kunci: D.** Bagian yang belum dilihat dibedakan dari bagian yang sudah dipastikan kosong. Pengamatan tambahan dapat diperlukan jika bagian itu penting bagi tanggapan.
+**Kunci: D.** Foto depan tidak memperlihatkan semua sisi, jadi belum ada bukti keadaan belakang.
 
-## 30. Mudah
+## 30. Mudah — ID 38100
 
-Setelah mendengar tafsiran teman, pembuat menjelaskan makna yang ia maksud. Pengamat dapat ...
+Lala menganggap bentuk bulan seperti lampu. Pembuat menyebutnya bulan dalam cerita. Bagaimana mencatat dua pendapat itu?
 
-A. mengaku sejak awal sudah mengetahui semua maksud pembuat
-B. mengganti semua ucapan pembuat dengan ucapan sendiri
-C. melarang pembuat menjelaskan karyanya sendiri
-D. mencatat penjelasan pembuat dan tetap menyebut tafsir pribadinya sebagai tafsir
+- **A.** Lala dan pembuat sama-sama mengatakan benda itu lampu.
+- **B.** Pembuat pasti bermaksud lampu karena Lala melihatnya begitu.
+- **C.** Bentuk fisik harus diubah menjadi lampu agar pendapat sama.
+- **D.** Lala menafsirkan seperti lampu; pembuat menjelaskan bentuk itu sebagai bulan.
 
-**Kunci: D.** Maksud pembuat dan respons pengamat dapat dicatat sebagai sumber yang berbeda. Menghargai keduanya memerlukan penyebutan yang jelas, bukan saling menggantikan.
+**Kunci: D.** Tafsir pribadi dan penjelasan pembuat dapat dicatat terpisah. Keduanya tidak otomatis saling menggantikan.
 
-## 31. Sedang
+## 31. Sedang — ID 38102
 
 Ayu berkata, “Ada lingkaran kecil di atas rumah; bagiku itu seperti matahari pagi.” Bagian mana merupakan tafsir, bukan sekadar penyebutan bentuk dan letak?
 
-A. ada lingkaran
-B. letaknya di atas rumah
-C. lingkarannya kecil
-D. lingkaran itu seperti matahari pagi
+- **A.** ada lingkaran
+- **B.** letaknya di atas rumah
+- **C.** lingkarannya kecil
+- **D.** lingkaran itu seperti matahari pagi
 
 **Kunci: D.** Bentuk, ukuran relatif, dan letak dapat diamati. Menghubungkannya dengan matahari pagi ialah pemaknaan yang masuk akal, tetapi tetap perlu dibedakan dari data bentuk yang disebut.
 
-## 32. Sedang
+## 32. Sedang — ID 38104
 
 Garis hitam berkelok di gambar ditafsirkan sebagai sungai oleh satu teman dan jalan oleh teman lain. Belum ada judul atau penjelasan pembuat. Cara membahas dua tanggapan itu ialah ...
 
-A. menyebut keduanya sebagai kemungkinan lalu memeriksa petunjuk lain
-B. menetapkan tafsir pertama pasti maksud pembuat karena disampaikan lebih dulu
-C. menyebut kedua pengamat pasti melihat dua kertas berbeda
-D. menganggap garis fisiknya pasti berubah ketika tafsir berganti
+- **A.** menyebut keduanya sebagai kemungkinan lalu memeriksa petunjuk lain
+- **B.** menetapkan tafsir pertama pasti maksud pembuat karena disampaikan lebih dulu
+- **C.** menyebut kedua pengamat pasti melihat dua kertas berbeda
+- **D.** menganggap garis fisiknya pasti berubah ketika tafsir berganti
 
 **Kunci: A.** Satu bentuk dapat memancing lebih dari satu tafsir. Judul, bagian lain, atau penjelasan pembuat dapat menambah konteks, tanpa memaksa salah satu dugaan sebagai fakta sejak awal.
 
-## 33. Sedang
+## 33. Sedang — ID 38106
 
 Pada kolase, tepi pohon terasa kasar menurut label bahan, tetapi pengamat hanya melihat foto. Kalimat laporan mana menjaga sumber informasinya?
 
-A. Aku sudah meraba tepinya dan memastikan kasar, padahal hanya melihat foto.
-B. Foto membuktikan setiap permukaan kertas pasti kasar.
-C. Tepi tampak tidak rata pada foto; keterangan bahan menyebut permukaannya kasar.
-D. Karena label menyebut kasar, bentuk pohon pasti tidak dapat dilihat.
+- **A.** Aku sudah meraba tepinya dan memastikan kasar, padahal hanya melihat foto.
+- **B.** Foto membuktikan setiap permukaan kertas pasti kasar.
+- **C.** Tepi tampak tidak rata pada foto; keterangan bahan menyebut permukaannya kasar.
+- **D.** Karena label menyebut kasar, bentuk pohon pasti tidak dapat dilihat.
 
 **Kunci: C.** Ciri tampak dan keterangan sentuhan mempunyai sumber berbeda. Pengamat tidak boleh mengaku melakukan perabaan yang tidak terjadi.
 
-## 34. Sedang
+## 34. Sedang — ID 38108
 
-Pameran memakai judul karya berbahasa daerah dan penjelasan dalam bahasa Indonesia. Seorang pengunjung belum memahami judul daerah itu. Pertanyaan yang relevan ialah ...
+Keterangan pameran menggunakan judul berbahasa daerah. Ira belum mengerti artinya. Pertanyaan mana paling membantu memahami konteks?
 
-A. Mengapa judulnya harus diganti sebelum siapa pun melihat?
-B. Apa arti judul itu menurut pembuat atau keterangan pameran?
-C. Apakah semua karya dari daerah itu wajib mempunyai judul sama?
-D. Siapa yang pasti salah karena memakai bahasa keluarga?
+- **A.** Berapa huruf yang ada dalam judul?
+- **B.** Apa arti judul itu menurut pembuat atau keterangan pameran?
+- **C.** Apakah judul ini harus diganti menjadi judul karya sebelah?
+- **D.** Apakah semua judul daerah mempunyai arti yang sama?
 
-**Kunci: B.** Meminta arti membantu memahami konteks tanpa menghapus judul atau merendahkan bahasa. Penjelasan dapat menjadi jembatan komunikasi.
+**Kunci: B.** Pertanyaan arti mengundang penjelasan sambil menghargai judul yang dipilih.
 
-## 35. Sedang
+## 35. Sedang — ID 38110
 
 Dua pengamat menyukai bagian berbeda: satu warna langit, satu bentuk perahu. Kesimpulan “mereka pasti bertentangan tentang seluruh karya” belum tepat karena ...
 
-A. setiap pengamat pasti menyukai bagian yang persis sama
-B. menyebut kesukaan pada bagian berbeda tidak otomatis saling menyangkal
-C. hanya satu pengamat boleh memberi tanggapan
-D. satu karya tidak boleh mempunyai langit dan perahu
+- **A.** setiap pengamat pasti menyukai bagian yang persis sama
+- **B.** menyebut kesukaan pada bagian berbeda tidak otomatis saling menyangkal
+- **C.** hanya satu pengamat boleh memberi tanggapan
+- **D.** satu karya tidak boleh mempunyai langit dan perahu
 
 **Kunci: B.** Kedua ucapan dapat benar sebagai respons masing-masing. Belum ada pernyataan bahwa salah satu menolak bagian yang disukai temannya.
 
-## 36. Sedang
+## 36. Sedang — ID 38112
 
-Pembuat sengaja memberi tokoh enam lengan untuk cerita khayal. Pengamat mengusulkan menghapus empat karena manusia nyata biasanya dua lengan. Sebelum menilai usul itu, yang perlu diperhatikan ialah ...
+Tokoh dalam cerita bergambar memiliki enam lengan. Seorang pengamat ingin menyarankan agar hanya dua lengan. Apa yang perlu dipertimbangkan terlebih dahulu?
 
-A. harga penghapus sebagai satu-satunya alasan
-B. tujuan khayal dan fungsi enam lengan dalam cerita
-C. kewajiban semua gambar khayal sama dengan foto manusia
-D. kepastian pembuat tidak mengetahui tubuh manusia
+- **A.** Jumlah lengan semua tokoh pada karya lain
+- **B.** Peran enam lengan dalam cerita khayal
+- **C.** Ukuran kertas tanpa membaca cerita
+- **D.** Apakah judulnya terdiri dari dua kata
 
-**Kunci: B.** Jumlah yang tidak realistis dapat menjadi pilihan cerita. Usul perlu ditimbang terhadap tujuan, tanpa langsung menyimpulkan kurang pengetahuan atau mewajibkan satu gaya.
+**Kunci: B.** Ciri yang tidak realistis dapat sengaja digunakan untuk cerita. Saran bergantung pada tujuan tokoh tersebut.
 
-## 37. Sedang
+## 37. Sedang — ID 38114
 
-Satu patung dilihat dari depan lalu samping. Ekor tidak terlihat dari depan tetapi terlihat dari samping. Catatan yang sesuai ialah ...
+Foto depan model kucing tidak memperlihatkan ekor. Dalam foto samping, ekornya tampak. 
 
-A. ekor pasti baru tumbuh saat pengamat berjalan
-B. patung depan dan samping pasti dua benda berbeda
-C. ekor ada, tetapi tertutup atau tidak tampak dari arah depan
-D. setiap bagian yang tidak terlihat dari depan berarti tidak ada
+![Ilustrasi soal](gambar/revisi-rupa3-apresiasi-037-v1.png)
 
-**Kunci: C.** Arah pengamatan dapat menyembunyikan bagian. Ketidaknampakan dari satu sisi tidak membuktikan bagian itu tidak ada pada benda.
+ Kesimpulan mana sesuai kedua foto?
 
-## 38. Sedang
+- **A.** Ekor hanya ada di foto, bukan model.
+- **B.** Model depan tidak memiliki ekor dan pasti berbeda benda.
+- **C.** Model memiliki ekor yang tidak tampak dari arah depan.
+- **D.** Semua ciri model terlihat lengkap pada foto depan.
 
-Kalimat “Bunga besar membuatku melihat bagian kiri lebih dahulu” terutama menghubungkan ...
+**Kunci: C.** Ekor tersembunyi dari satu arah dapat terlihat dari arah lain pada model yang sama.
 
-A. banyak pengunjung dengan tanggal pembuatan
-B. nama pembuat dengan seluruh selera kelas
-C. harga bahan dengan tinggi bunga nyata
-D. ciri susunan dengan pengalaman melihat pengamat
+## 38. Sedang — ID 38116
 
-**Kunci: D.** Ukuran dan letak dapat berkaitan dengan perhatian seseorang. Ucapan itu merupakan laporan pengalaman pengamat, bukan hukum untuk semua orang.
+“Bunga besar membuatku memperhatikan sisi kiri lebih dahulu.” Pernyataan ini menghubungkan apa saja?
 
-## 39. Sedang
+- **A.** Judul dengan tanggal pembuatan
+- **B.** Warna dengan harga bahan
+- **C.** Jumlah pembuat dengan ukuran bidang
+- **D.** Ukuran dan letak unsur dengan perhatian pengamat
 
-Kartu pameran bertuliskan “Judul: Pulang; Pembuat: Lani”. Seorang pencatat menulis “Lukisan karya Pulang berjudul Lani”. Pembetulan yang tepat ialah ...
+**Kunci: D.** Bunga berada di kiri dan berukuran besar menurut tanggapan. Pengamat menjelaskan kaitan ciri itu dengan perhatiannya sendiri.
 
-A. Pulang dan Lani keduanya pasti nama bahan
-B. karya Pulang berjudul Lani tetap benar karena kata-katanya sama
-C. judul tidak pernah boleh dicatat
-D. karya Lani berjudul Pulang
+## 39. Sedang — ID 38118
 
-**Kunci: D.** Informasi perlu menjaga hubungan label dengan isinya. Memuat dua kata yang sama belum cukup jika perannya tertukar.
+Kartu pameran bertuliskan “Judul: Pulang; Pembuat: Lani”. Dalam laporan tertulis “karya Pulang berjudul Lani”. Mana pembetulan tepat?
 
-## 40. Sedang
+- **A.** Lukisan karya Pulang berjudul Lani.
+- **B.** Lukisan karya Lani berjudul Lani.
+- **C.** Lukisan karya Pulang berjudul Pulang.
+- **D.** Lukisan karya Lani berjudul Pulang.
 
-Teman berkata, “Aku suka gambar ini.” Guru meminta tanggapan yang lebih khusus tanpa memaksa saran perubahan. Ucapan lanjutan mana sesuai?
+**Kunci: D.** Nama pembuat dan judul memiliki peran berbeda. Label menyebut Lani sebagai pembuat dan Pulang sebagai judul.
 
-A. Pengulangan garis pada air membuatku tertarik pada bagian bawah.
-B. Aku wajib menemukan kesalahan meskipun belum melihat.
-C. Nama pembuat saja sudah menjelaskan semua unsur gambar.
-D. Semua orang harus memberi nilai sama denganku.
+## 40. Sedang — ID 38120
 
-**Kunci: A.** Apresiasi dapat memperjelas alasan kesukaan melalui ciri visual. Tanggapan tidak selalu harus berupa koreksi atau penilaian angka.
+Beni mengatakan ia suka gambar laut. Guru meminta alasan yang menyebut bagian visual, bukan meminta Beni mencari kesalahan. Jawaban mana memenuhi?
 
-## 41. Sedang
+- **A.** Lengkung garis ombak membuat bagian bawah menarik bagiku.
+- **B.** Aku suka karena temanku juga berkata suka.
+- **C.** Aku belum melihat gambarnya secara keseluruhan.
+- **D.** Aku akan memberi angka tanpa alasan.
 
-Pengunjung mengatakan semua bagian karya dibuat dari daun kering setelah melihat satu daun pada sudutnya. Yang perlu diperbaiki ialah ...
+**Kunci: A.** Alasan pertama menunjuk unsur garis dan bagian gambar yang menarik perhatian.
 
-A. setiap penyebutan daun harus dihapus dari laporan
-B. klaim tentang seluruh bahan melampaui bagian yang diperiksa
-C. satu daun membuktikan tidak ada bahan lain di dunia
-D. bahan tidak pernah dapat dibicarakan dalam apresiasi
+## 41. Sedang — ID 38122
 
-**Kunci: B.** Pengamatan satu bagian belum memastikan seluruh karya memakai bahan yang sama. Daun yang benar-benar dilihat tetap dapat disebut dengan cakupan terbatas.
+Saat melihat sudut kolase, Rani mengenali satu daun kering. Ia belum mengetahui bahan pada bagian lainnya. Laporan yang sesuai ialah ...
 
-## 42. Sedang
+- **A.** semua bagian pasti daun kering
+- **B.** satu daun kering tampak; bahan bagian lain belum diketahui
+- **C.** seluruh karya menggunakan bahan yang sama dengan bingkai
+- **D.** daun kering tidak ada karena bagian lain belum diketahui
 
-Dua gambar sama-sama menampilkan laut. A memakai garis rapat dan tajam; B memakai garis jarang dan melengkung. Perbandingan yang paling terkait data ialah ...
+**Kunci: B.** Pengamatan pada satu sudut belum menjelaskan bahan seluruh kolase. Daun yang sudah terlihat dapat dicatat.
 
-A. garis tajam membuktikan pembuat A sedang marah di rumah
-B. B pasti lebih mahal karena garisnya jarang
-C. tema sama berarti seluruh unsur pasti sama
-D. tema serupa, tetapi sifat garisnya berbeda
+## 42. Sedang — ID 38124
 
-**Kunci: D.** Tema dan cara penyajian merupakan aspek berbeda. Informasi garis mendukung perbandingan tampilan, bukan kepastian keadaan pribadi atau harga.
+Dua gambar laut ditunjukkan pada panel. 
 
-## 43. Sedang
+![Ilustrasi soal](gambar/revisi-rupa3-apresiasi-042-v1.png)
+
+ Apa perbandingan yang langsung sesuai tampilan?
+
+- **A.** Tema berbeda, tetapi bentuk garis sama.
+- **B.** A dan B sama-sama memakai garis renggang melengkung.
+- **C.** A dan B memiliki susunan garis rapat bersudut yang sama.
+- **D.** Tema sama, tetapi A bergaris rapat dan bersudut, B lebih renggang dan melengkung.
+
+**Kunci: D.** Keduanya menampilkan tema laut dengan cara berbeda. Panel A menggunakan zigzag rapat, panel B lengkung renggang.
+
+## 43. Sedang — ID 38126
 
 Satu siswa menganggap gambar cerah terasa gembira. Pembuat menjelaskan gambar itu mengenang teman yang jauh. Laporan yang menjaga dua suara ialah ...
 
-A. pengamat merasakan kegembiraan, sedangkan pembuat menyebut kenangan pada teman yang jauh
-B. pembuat pasti gembira karena pengamat melihat warna cerah
-C. penjelasan pembuat membuktikan warna cerah tidak ada pada gambar
-D. pengamat dilarang merasakan sesuatu yang berbeda dari maksud pembuat
+- **A.** pengamat merasakan kegembiraan, sedangkan pembuat menyebut kenangan pada teman yang jauh
+- **B.** pembuat pasti gembira karena pengamat melihat warna cerah
+- **C.** penjelasan pembuat membuktikan warna cerah tidak ada pada gambar
+- **D.** pengamat dilarang merasakan sesuatu yang berbeda dari maksud pembuat
 
 **Kunci: A.** Respons pengamat tidak otomatis menjadi keadaan atau maksud pembuat. Dua keterangan dapat disampaikan dengan sumber masing-masing.
 
-## 44. Sedang
+## 44. Sedang — ID 38128
 
 Untuk menilai bentuk model, kelompok melihat foto depan saja. Mereka hendak menyimpulkan bahwa semua sisi memiliki pola yang sama. Apa yang dibutuhkan sebelum klaim itu layak?
 
-A. pengamatan sisi lain yang termasuk dalam klaim
-B. penghapusan kata semua dari label bahan
-C. jumlah orang yang menyukai foto depan saja
-D. foto depan yang sama dengan nama berkas baru
+- **A.** pengamatan sisi lain yang termasuk dalam klaim
+- **B.** penghapusan kata semua dari label bahan
+- **C.** jumlah orang yang menyukai foto depan saja
+- **D.** foto depan yang sama dengan nama berkas baru
 
 **Kunci: A.** Klaim tentang seluruh sisi memerlukan bukti yang mencakup sisi-sisi tersebut. Menggandakan foto tidak menambah sudut pengamatan.
 
-## 45. Sedang
+## 45. Sedang — ID 38130
 
-Seorang teman menawarkan saran “Buat lebih hidup”. Pembuat belum tahu bagian yang dimaksud. Respons pengamat yang memperjelas sarannya ialah ...
+“Buat lebih hidup,” kata Dodi saat melihat sketsa. Pembuat belum mengetahui bagian yang perlu dikembangkan. Apa yang dapat dilakukan Dodi?
 
-A. mengaku kata hidup selalu berarti satu warna tertentu
-B. menunjukkan bagian serta menjelaskan kesan yang ingin dibicarakan
-C. mengulangi kalimat yang sama lebih keras tanpa penjelasan
-D. menuntut semua unsur diganti sekaligus
+- **A.** Mengganti judul saja tanpa menjelaskan maksud
+- **B.** Menunjukkan bagian yang dimaksud dan menjelaskan kesan yang diharapkan
+- **C.** Memperpanjang semua garis tanpa melihat bagian yang dimaksud
+- **D.** Mengulang saran yang sama tanpa keterangan
 
-**Kunci: B.** Istilah kesan dapat mempunyai arti luas. Menjelaskan bagian dan maksud membantu pembicaraan tanpa menetapkan satu jawaban rupa untuk semua karya.
+**Kunci: B.** Istilah lebih hidup bersifat luas. Menyebut sasaran serta kesan membantu pembuat mempertimbangkan usul.
 
-## 46. Sedang
+## 46. Sedang — ID 38132
 
-Kelas memasang karya dalam jarak aman dan menyediakan ruang untuk melihat sisi samping. Susunan itu terutama membantu ...
+Guru menata model sehingga sisi depan dan samping dapat diamati dari tempat yang telah disediakan. Apa manfaatnya?
 
-A. nama pembuat tidak perlu dicantumkan
-B. semua gambar otomatis menjadi model tiga dimensi
-C. pengunjung bebas mengambil potongan karya
-D. pengamatan sambil menjaga karya serta jalur pengunjung
+- **A.** Semua model menjadi benda dua dimensi.
+- **B.** Setiap pengamat melihat bagian yang persis sama.
+- **C.** Label pembuat tidak diperlukan lagi.
+- **D.** Pengamat dapat melihat lebih banyak bagian tanpa memindahkan karya.
 
-**Kunci: D.** Cara penyajian memengaruhi kesempatan mengamati. Ruang pengamatan tidak menghapus aturan menjaga benda atau informasi pembuat.
+**Kunci: D.** Penataan yang sesuai aturan membantu pengamatan beberapa sisi dan menjaga karya tetap pada tempat yang ditentukan.
 
-## 47. Sedang
+## 47. Sedang — ID 38134
 
 Seorang pencatat menulis “Mira memakai warna biru karena sedih.” Ia hanya melihat warna dan belum bertanya kepada Mira. Kalimat yang lebih sesuai bukti ialah ...
 
-A. Mira pasti tidak sedih karena biru tidak dapat memengaruhi kesan.
-B. Mira pasti sedih karena semua biru berarti kesedihan.
-C. Warna biru tampak pada karya; alasan pilihan Mira belum ditanyakan.
-D. Warna biru membuktikan nama pembuat bukan Mira.
+- **A.** Mira pasti tidak sedih karena biru tidak dapat memengaruhi kesan.
+- **B.** Mira pasti sedih karena semua biru berarti kesedihan.
+- **C.** Warna biru tampak pada karya; alasan pilihan Mira belum ditanyakan.
+- **D.** Warna biru membuktikan nama pembuat bukan Mira.
 
 **Kunci: C.** Warna dapat diamati, sedangkan alasan pribadi memerlukan keterangan tambahan. Menghindari satu dugaan pasti tidak berarti menggantinya dengan dugaan pasti yang berlawanan.
 
-## 48. Sedang
+## 48. Sedang — ID 38136
 
-Karya kelompok dibuat bersama: Fina menyusun bentuk, Riko memotong sesuai rancangan, dan Sari merekatkan. Label yang menghargai proses ialah ...
+Fina menggambar bentuk, Riko menyiapkan potongan bentuk, dan Sari menyusun kolase. Keterangan mana menghargai kerja mereka?
 
-A. hanya menyebut siapa yang membawa karya ke pameran
-B. menghapus nama karena ada lebih dari satu orang
-C. mencantumkan ketiganya dengan peran yang sesuai
-D. memberi semua pekerjaan kepada satu nama yang paling singkat
+- **A.** Fina mengerjakan semuanya.
+- **B.** Riko menggambar, Sari menyiapkan bentuk, Fina menyusun.
+- **C.** Fina menggambar; Riko menyiapkan potongan; Sari menyusun.
+- **D.** Sari menggambar dan menyusun tanpa bantuan.
 
-**Kunci: C.** Label dapat mengakui kerja bersama secara tepat. Membawa karya bukan bukti mengerjakan semua tahap, dan banyak pembuat bukan alasan menghilangkan informasi.
+**Kunci: C.** Keterangan harus mengikuti pembagian kerja yang dijelaskan, bukan memberi seluruh kontribusi kepada seorang saja.
 
-## 49. Sedang
+## 49. Sedang — ID 38138
 
-Pengamat membaca judul Hujan, tetapi gambar memakai garis pendek berwarna-warni. Tanggapan yang membuka pembicaraan ialah ...
+Lukisan berjudul Hujan memiliki banyak garis pendek berwarna-warni. Pertanyaan mana menghubungkan judul dan pilihan visual?
 
-A. memastikan semua hujan wajib digambar abu-abu
-B. menyebut pembuat pasti tidak pernah melihat hujan
-C. menghapus judul tanpa menanyakan maksud
-D. menanyakan hubungan garis berwarna dengan gagasan hujan
+- **A.** Berapa ruang kelas yang mempunyai gambar hujan?
+- **B.** Apakah judulnya harus diubah menjadi satu warna?
+- **C.** Apakah setiap garis berasal dari karya yang berbeda?
+- **D.** Bagaimana garis berwarna menggambarkan hujan dalam karyamu?
 
-**Kunci: D.** Judul memberi konteks, tetapi cara penyajian dapat imajinatif. Pertanyaan hubungan bentuk dan gagasan lebih berguna daripada memaksakan satu warna.
+**Kunci: D.** Judul membantu membaca gagasan, sementara garis dan warna adalah cara pembuat menyajikannya.
 
-## 50. Sedang
+## 50. Sedang — ID 38140
 
 Sebuah foto hanya memperlihatkan bagian kanan karya. Seorang pengamat tidak melihat tanda tangan yang menurut label berada di kiri bawah. Apa yang tepat?
 
-A. foto itu belum mencakup tempat tanda tangan sehingga belum membuktikan tanda tangan tidak ada
-B. bagian kiri tidak termasuk karya lagi sesudah dipotret
-C. tanda tangan pasti dihapus karena tidak terlihat pada potongan foto
-D. pembuat pasti berubah karena foto hanya separuh
+- **A.** foto itu belum mencakup tempat tanda tangan sehingga belum membuktikan tanda tangan tidak ada
+- **B.** bagian kiri tidak termasuk karya lagi sesudah dipotret
+- **C.** tanda tangan pasti dihapus karena tidak terlihat pada potongan foto
+- **D.** pembuat pasti berubah karena foto hanya separuh
 
 **Kunci: A.** Cakupan foto membatasi apa yang dapat diperiksa. Ketidaknampakan dalam potongan berbeda dari ketiadaan pada karya lengkap.
 
-## 51. Sedang
+## 51. Sedang — ID 38142
 
-Rina menilai saran teman berguna tetapi belum ingin mengubah gambar sebelum pameran. Ia menjelaskan alasannya dengan tenang. Sikap yang menghargai pembuat ialah ...
+Rina mendengar saran untuk mengganti latar. Ia menjelaskan bahwa suasana cerita perlu tetap dipertahankan, jadi ia belum memilih perubahan. Tanggapan teman yang tepat ialah ...
 
-A. memindahkan nama pembuat kepada pemberi saran
-B. mengubah gambar saat Rina tidak melihat
-C. menerima bahwa saran dapat dipertimbangkan tanpa harus langsung dijalankan
-D. menganggap penjelasan Rina berarti ia tidak pernah mendengar
+- **A.** menganggap semua saran sudah pasti diterapkan
+- **B.** menulis bahwa Rina menolak mendengarkan
+- **C.** menghargai pertimbangannya dan mendiskusikan tujuan karya
+- **D.** meminta seluruh karya disalin dari rancangan teman
 
-**Kunci: C.** Saran memberi bahan pertimbangan, bukan hak mengubah karya tanpa izin. Mendengar dan menjelaskan keputusan dapat berjalan bersama.
+**Kunci: C.** Saran adalah masukan untuk dipertimbangkan; pembuat dapat memutuskan berdasarkan tujuan dengan tetap mendengarkan.
 
-## 52. Sedang
+## 52. Sedang — ID 38144
 
 Dua pengamat sepakat ada lima bentuk merah, tetapi berbeda apakah susunannya terasa ramai. Bagian tanggapan yang disepakati ialah ...
 
-A. jumlah serta warna bentuk; kesan keramaian masih berbeda
-B. bahwa kedua pengamat wajib memilih susunan baru yang sama
-C. bahwa bentuk merah pasti bertambah ketika merasa ramai
-D. semua perasaan dan maksud pembuat
+- **A.** jumlah serta warna bentuk; kesan keramaian masih berbeda
+- **B.** bahwa kedua pengamat wajib memilih susunan baru yang sama
+- **C.** bahwa bentuk merah pasti bertambah ketika merasa ramai
+- **D.** semua perasaan dan maksud pembuat
 
 **Kunci: A.** Kesepakatan pada ciri tampak tidak mengharuskan kesan identik. Laporan dapat membedakan data bersama dan tanggapan yang berlainan.
 
-## 53. Sedang
+## 53. Sedang — ID 38146
 
 Seorang teman bertanya bahan apa yang digunakan. Pembuat menjawab tanah liat, tetapi pengamat sebelumnya menduga sabun dari foto. Ringkasan yang tepat ialah ...
 
-A. pembuat pasti salah karena foto tidak sama dengan dugaan
-B. dugaan awal pengamat ialah sabun; pembuat menyebut tanah liat
-C. pengamat sejak awal sudah memastikan tanah liat
-D. sabun dan tanah liat selalu bahan yang sama
+- **A.** pembuat pasti salah karena foto tidak sama dengan dugaan
+- **B.** dugaan awal pengamat ialah sabun; pembuat menyebut tanah liat
+- **C.** pengamat sejak awal sudah memastikan tanah liat
+- **D.** sabun dan tanah liat selalu bahan yang sama
 
 **Kunci: B.** Keterangan baru dapat memperbarui informasi sambil menjaga riwayat dugaan. Dugaan dari foto tidak otomatis mengalahkan penjelasan sumber tanpa pemeriksaan lain.
 
-## 54. Sedang
+## 54. Sedang — ID 38148
 
-Gambar pertama mempunyai ruang kosong luas di sekitar pohon, gambar kedua dipenuhi pohon hingga tepi. Komentar yang menyebut perbedaan nyata ialah ...
+Dua gambar pohon memiliki bidang yang sama besar. Pada A, pohon mengisi bagian tengah dan menyisakan banyak ruang. Pada B, pepohonan mengisi sampai tepi. 
 
-A. salah satu pembuat pasti tidak suka pohon
-B. luas ruang kosong di sekitar bentuk pohon berbeda
-C. ruang kosong berarti kertas tidak pernah dapat menjadi bagian susunan
-D. kedua gambar pasti sama karena temanya pohon
+![Ilustrasi soal](gambar/revisi-rupa3-apresiasi-054-v1.png)
 
-**Kunci: B.** Ruang di antara dan sekitar bentuk dapat menjadi bagian susunan yang diamati. Kesamaan tema tidak meniadakan perbedaan penggunaan bidang.
+ Apa perbedaan yang dapat diamati?
 
-## 55. Sedang
+- **A.** Tema kedua gambar
+- **B.** Luas ruang kosong di sekitar pohon
+- **C.** Ukuran bidang kedua gambar
+- **D.** Jenis objek utama pada kedua gambar
 
-Pada pameran, lampu membuat bayangan model jatuh ke kiri. Kalimat pengamatan yang sesuai ialah ...
+**Kunci: B.** A memakai lebih banyak ruang kosong daripada B. Tema, objek utama dan ukuran bidang tetap sama menurut skenario.
 
-A. bayangan kiri pasti bagian yang dicat pada model
-B. arah bayangan selalu sama di semua tempat dan waktu
-C. dalam pencahayaan pameran itu, bayangan tampak di kiri model
-D. nama pembuat dapat diketahui dari arah bayangan saja
+## 55. Sedang — ID 38150
 
-**Kunci: C.** Pengamatan menyebut keadaan serta konteks pencahayaan. Bayangan yang terbentuk oleh lampu dibedakan dari cat pada permukaan dan tidak dianggap selalu tetap.
+Pada foto pameran, bayangan sebuah model tampak di sebelah kiri alas. Kalimat mana paling cermat?
 
-## 56. Sedang
+- **A.** Bayangan pasti merupakan cat hitam pada alas.
+- **B.** Bayangan berada di kiri pada semua kondisi cahaya.
+- **C.** Dalam foto itu, bayangan berada di kiri model.
+- **D.** Bayangan menunjukkan tinggi benda tanpa acuan ukuran.
 
-Seorang teman menggunakan kata “jelek” tanpa penjelasan. Pembicaraan yang lebih membantu dapat diarahkan ke ...
+**Kunci: C.** Catatan membatasi pernyataan pada foto dan kondisi pengamatan yang tersedia.
 
-A. tuntutan agar semua orang berhenti berkarya
-B. penilaian terhadap keluarga pembuat
-C. perubahan nama semua karya di kelas
-D. bagian yang diamati, alasan tanggapan, dan pertanyaan yang sopan
+## 56. Sedang — ID 38152
 
-**Kunci: D.** Tanggapan khusus dapat dibicarakan dan diperiksa. Penilaian umum tidak menjelaskan ciri karya, dan tidak memberi alasan merendahkan pribadi.
+Ali berkata, “Kurang bagus.” Pembuat bertanya apa yang membuatnya berpendapat demikian. Apa yang perlu disampaikan Ali?
 
-## 57. Sedang
+- **A.** Nilai angka tanpa melihat bagian karya
+- **B.** Warna kesukaan semua teman
+- **C.** Keinginan agar karya sama seperti miliknya
+- **D.** Bagian yang diamati dan alasan kesannya secara sopan
+
+**Kunci: D.** Alasan berbasis bagian karya lebih bermanfaat daripada penilaian umum atau keharusan menyamakan selera.
+
+## 57. Sedang — ID 38154
 
 Keterangan pameran menyebut burung emas melambangkan harapan menurut pembuat. Pengamat hendak menulis ulang. Kalimat yang menjaga cakupan itu ialah ...
 
-A. Semua burung emas pada semua karya pasti mempunyai arti sama.
-B. Pengamat sudah membuktikan semua pembuat selalu berpikir sama.
-C. Burung dalam karya tidak boleh mempunyai makna yang dijelaskan.
-D. Menurut pembuat, burung emas dalam karya ini melambangkan harapan.
+- **A.** Semua burung emas pada semua karya pasti mempunyai arti sama.
+- **B.** Pengamat sudah membuktikan semua pembuat selalu berpikir sama.
+- **C.** Burung dalam karya tidak boleh mempunyai makna yang dijelaskan.
+- **D.** Menurut pembuat, burung emas dalam karya ini melambangkan harapan.
 
 **Kunci: D.** Penjelasan milik pembuat dan karya tertentu. Mempertahankan sumber serta cakupan menghindari perluasan menjadi arti tunggal untuk semua karya.
 
-## 58. Sedang
+## 58. Sedang — ID 38156
 
-Foto karya diberi hiasan digital oleh pengunjung sebelum dibagikan di papan kelas. Agar pembaca tidak mengira hiasan itu bagian asli, keterangan sebaiknya ...
+Dengan izin guru dan pembuat, foto kolase diberi bintang hias digital untuk papan kelas. Agar tidak disangka bagian kolase asli, keterangan perlu menyatakan ...
 
-A. menyatakan bahan asli pasti berubah menjadi layar
-B. menyebut seluruh tambahan digital pasti dibuat pembuat karya asli
-C. menghapus keterangan agar semua tampak berasal dari satu sumber
-D. membedakan karya asli dan tambahan pada foto serta mencantumkan pembuat yang sesuai
+- **A.** bintang telah ditempel pada benda asli
+- **B.** seluruh kolase dibuat oleh pengedit foto
+- **C.** foto bukan berasal dari kolase tersebut
+- **D.** bintang merupakan tambahan pada foto, bukan bagian kolase asli
 
-**Kunci: D.** Tambahan pada dokumentasi bukan otomatis bagian dari benda asli. Keterangan yang jelas menjaga pembaca memahami asal unsur yang dilihat.
+**Kunci: D.** Keterangan membedakan karya yang didokumentasikan dengan perubahan yang hanya terdapat pada berkas foto.
 
-## 59. Sedang
+## 59. Sedang — ID 38158
 
 Dalam diskusi, satu teman melihat hubungan bentuk dan judul, yang lain memperhatikan cara bahan disambung. Kedua arah pembicaraan itu ...
 
-A. dapat saling melengkapi karena membahas aspek yang berbeda
-B. harus diubah menjadi pemilihan pemenang pengamat
-C. pasti saling membatalkan sehingga tidak boleh dicatat bersama
-D. membuktikan hanya satu yang melihat karya
+- **A.** dapat saling melengkapi karena membahas aspek yang berbeda
+- **B.** harus diubah menjadi pemilihan pemenang pengamat
+- **C.** pasti saling membatalkan sehingga tidak boleh dicatat bersama
+- **D.** membuktikan hanya satu yang melihat karya
 
 **Kunci: A.** Apresiasi dapat mencakup gagasan serta cara penyajian. Membicarakan aspek berbeda tidak otomatis menjadi pertentangan atau perlombaan pendapat.
 
-## 60. Sedang
+## 60. Sedang — ID 38160
 
 Pembuat berkata pola tidak rapi itu sengaja menunjukkan angin kencang. Sebelum menyarankan pola seragam, pengamat dapat ...
 
-A. menghapus penjelasan pembuat dari catatan
-B. menganggap setiap pola wajib sama jaraknya
-C. menimbang hubungan ketidakteraturan dengan cerita angin yang dijelaskan
-D. memastikan semua angin harus selalu digambar dengan bentuk sama
+- **A.** menghapus penjelasan pembuat dari catatan
+- **B.** menganggap setiap pola wajib sama jaraknya
+- **C.** menimbang hubungan ketidakteraturan dengan cerita angin yang dijelaskan
+- **D.** memastikan semua angin harus selalu digambar dengan bentuk sama
 
 **Kunci: C.** Pilihan susunan dapat berkaitan dengan gagasan. Penjelasan pembuat menjadi konteks yang dipertimbangkan, tanpa menetapkan satu cara menggambar untuk semua karya.
 
-## 61. Sulit
+## 61. Sulit — ID 38162
 
 Komentar pameran menyebut sebuah kartu: “Lingkarannya lebih banyak daripada segitiganya. Warna lingkarannya sama dengan warna segitiga pada kartu B.” Kartu mana sesuai KEDUA petunjuk? 
 
-![Ilustrasi soal](gambar/061-1.png)
+![Ilustrasi soal](gambar/61-empat-kartu.png)
 
 
 
-A. B
-B. C
-C. D
-D. A
+- **A.** B
+- **B.** C
+- **C.** D
+- **D.** A
 
 **Kunci: B.** Pada B, segitiga berwarna kuning. Maka kartu yang dicari harus mempunyai lingkaran kuning dan jumlah lingkaran melebihi segitiga. C mempunyai tiga lingkaran kuning dan satu segitiga biru. D mempunyai lingkaran kuning tetapi jumlah kedua bentuk sama; A mempunyai lingkaran lebih banyak tetapi warnanya biru.
 
-## 62. Sulit
+## 62. Sulit — ID 38164
 
 Dua bentuk awal pada rancangan motif ialah satu lingkaran tepat di garis tegak dan satu segitiga di kiri atas. Tidak ada bentuk tepat di garis mendatar. Motif lengkap harus sama jika dicerminkan pada masing-masing garis putus-putus. Hanya kedua bentuk awal beserta semua hasil pencerminannya yang dipakai. Berapa lingkaran dan segitiga berbeda pada motif lengkap? 
 
-![Ilustrasi soal](gambar/062-1.png)
+![Ilustrasi soal](gambar/62-dua-cermin.png)
 
 
 
-A. 4 lingkaran dan 4 segitiga
-B. 2 lingkaran dan 2 segitiga
-C. 1 lingkaran dan 4 segitiga
-D. 2 lingkaran dan 4 segitiga
+- **A.** 4 lingkaran dan 4 segitiga
+- **B.** 2 lingkaran dan 2 segitiga
+- **C.** 1 lingkaran dan 4 segitiga
+- **D.** 2 lingkaran dan 4 segitiga
 
 **Kunci: D.** Lingkaran berada pada garis tegak sehingga pencerminan kiri–kanan tidak membuat lingkaran baru di tempat berbeda. Pencerminan atas–bawah memberi lingkaran kedua. Segitiga tidak berada pada kedua garis, sehingga hadir di empat bagian. Hasil yang bertumpuk pada tempat sama dihitung sekali, bukan sebagai dua bentuk berbeda.
 
-## 63. Sulit
+## 63. Sulit — ID 38166
 
 Tiga karya berjudul Pagi, Hujan, Malam dibuat Arya, Bima, Cici, masing-masing satu. Arya memakai teknik kolase, Bima cat, Cici tanah liat. Hujan bukan tanah liat dan bukan karya Arya. Malam bukan karya Cici. Label karya Cici yang dapat dipastikan ialah ...
 
-A. Hujan, berbahan tanah liat
-B. Pagi, berbahan tanah liat
-C. Malam, berbahan tanah liat
-D. Pagi, memakai cat
+- **A.** Hujan, berbahan tanah liat
+- **B.** Pagi, berbahan tanah liat
+- **C.** Malam, berbahan tanah liat
+- **D.** Pagi, memakai cat
 
 **Kunci: B.** Hujan tidak dapat milik Cici karena bukan tanah liat, dan bukan Arya, sehingga milik Bima. Malam bukan Cici dan Bima sudah Hujan, maka Malam milik Arya. Sisa Pagi milik Cici, dengan bahan tanah liat. Judul dan bahan dicocokkan melalui semua petunjuk, bukan nama karya saja.
 
-## 64. Sulit
+## 64. Sulit — ID 38168
 
 Ada tiga tokoh pada lukisan. Pembuat berkata ia ingin menceritakan perpisahan; pengamat Rani justru merasa hangat melihat ketiganya saling berdekatan. Tidak ada informasi tentang perasaan pembuat ketika melukis. Ringkasan mana menjaga perbedaan data, maksud, dan respons?
 
-A. tiga tokoh tampak; pembuat pasti merasa hangat saat melukis; Rani mengenali keadaan pribadinya
-B. tiga tokoh tampak; maksud perpisahan berasal dari Rani; rasa hangat berasal dari pembuat
-C. tiga tokoh tampak; penjelasan perpisahan tidak boleh dicatat karena respons Rani berbeda
-D. tiga tokoh tampak; maksud perpisahan berasal dari pembuat; rasa hangat berasal dari Rani
+- **A.** tiga tokoh tampak; pembuat pasti merasa hangat saat melukis; Rani mengenali keadaan pribadinya
+- **B.** tiga tokoh tampak; maksud perpisahan berasal dari Rani; rasa hangat berasal dari pembuat
+- **C.** tiga tokoh tampak; penjelasan perpisahan tidak boleh dicatat karena respons Rani berbeda
+- **D.** tiga tokoh tampak; maksud perpisahan berasal dari pembuat; rasa hangat berasal dari Rani
 
 **Kunci: D.** Jumlah tokoh ialah ciri yang diamati. Penjelasan maksud berasal dari pembuat, sedangkan rasa hangat adalah respons Rani. Respons itu tidak memastikan keadaan pribadi pembuat atau membatalkan cerita yang dimaksudnya. Ketiga jenis keterangan dapat dicatat tanpa saling dipertukarkan.
 
-## 65. Sulit
+## 65. Sulit — ID 38170
 
 Dua karya sama-sama tampak memiliki bidang merah. Label A menyebut tempelan kertas merah; label B menyebut cat merah. Pengamat belum melihat tahap pembuatannya. Pernyataan mana sekaligus mempertahankan kesamaan tampilan dan batas sumber teknik?
 
-A. bidang merah tampak pada keduanya; perbedaan bahan diketahui dari label, bukan dari menyaksikan proses
-B. bidang merah tampak pada keduanya; perbedaan bahan berarti pengamat telah menyaksikan proses pembuatannya
-C. warna sama cukup membuktikan bahan sama; label bahan dapat diabaikan dalam perbandingan
-D. bahan pada label berbeda, sehingga kesamaan warna tidak perlu dicatat meski terlihat
+- **A.** bidang merah tampak pada keduanya; perbedaan bahan diketahui dari label, bukan dari menyaksikan proses
+- **B.** bidang merah tampak pada keduanya; perbedaan bahan berarti pengamat telah menyaksikan proses pembuatannya
+- **C.** warna sama cukup membuktikan bahan sama; label bahan dapat diabaikan dalam perbandingan
+- **D.** bahan pada label berbeda, sehingga kesamaan warna tidak perlu dicatat meski terlihat
 
 **Kunci: A.** Kesamaan warna tampak tidak menetapkan teknik identik. Label memberikan informasi bahan dengan sumber yang perlu disebut. Pengamat boleh melaporkan tampilan serta keterangan label tanpa mengaku menyaksikan proses yang tidak dilihatnya.
 
-## 66. Sulit
+## 66. Sulit — ID 38172
 
-Dua patung kecil dipasang tetap: merah di barat, biru di timur. Nala berdiri di utara menghadap selatan; Beni di selatan menghadap utara. Mereka tidak memutar patung. Nala berkata biru di kirinya, Beni berkata merah di kirinya. Penilaian mana sesuai acuan posisi mereka?
+Pada skema pengamatan dua model, Nala di sisi utara menghadap selatan; Beni di sisi selatan menghadap utara. Model merah tetap di barat, biru di timur. 
 
-A. keduanya dapat benar; kiri pengamat berbeda, sedangkan posisi barat–timur patung tetap
-B. Nala pasti salah karena kiri setiap orang selalu barat
-C. Beni pasti salah karena kiri setiap orang selalu timur
-D. keduanya benar hanya jika patung bertukar tempat saat mereka berbicara
+![Ilustrasi soal](gambar/revisi-rupa3-apresiasi-066-v1.png)
 
-**Kunci: A.** Menghadap selatan membuat timur berada di kiri Nala. Menghadap utara membuat barat berada di kiri Beni. Dua penggunaan kata kiri memakai acuan pengamat yang berbeda, tetapi tidak memindahkan patung. Memakai nama arah bersama dapat memperjelas laporan.
+ Nala menyebut biru di kiri; Beni menyebut merah di kiri. Mana yang tepat?
 
-## 67. Sulit
+- **A.** Keduanya tepat karena arah hadap berlawanan.
+- **B.** Nala tepat tetapi Beni salah karena kiri selalu timur.
+- **C.** Beni tepat tetapi Nala salah karena kiri selalu barat.
+- **D.** Keduanya salah karena posisi model tidak berubah.
+
+**Kunci: A.** Kiri pengamat yang menghadap selatan adalah timur; kiri pengamat menghadap utara adalah barat. Model tidak perlu berpindah agar kedua keterangan benar.
+
+## 67. Sulit — ID 38174
 
 Logo daun asli menunjuk kanan dan mempunyai titik di kiri atas. Pada salinan, daun menunjuk kiri dan titik berada di kanan bawah. Dua kemungkinan yang diperiksa hanya putaran setengah lingkaran atau pencerminan kiri–kanan pada seluruh logo. Salinan cocok dengan ...
 
-A. keduanya; karena arah daun saja cukup menentukan tempat titik sama
-B. tidak keduanya; karena titik pada logo tidak dapat berpindah saat keseluruhan logo berubah
-C. pencerminan kiri–kanan; karena cermin selalu menukar atas dan bawah juga
-D. putaran setengah lingkaran; arah kanan menjadi kiri dan kiri atas menjadi kanan bawah
+- **A.** keduanya; karena arah daun saja cukup menentukan tempat titik sama
+- **B.** tidak keduanya; karena titik pada logo tidak dapat berpindah saat keseluruhan logo berubah
+- **C.** pencerminan kiri–kanan; karena cermin selalu menukar atas dan bawah juga
+- **D.** putaran setengah lingkaran; arah kanan menjadi kiri dan kiri atas menjadi kanan bawah
 
 **Kunci: D.** Putaran setengah lingkaran menukar kanan–kiri sekaligus atas–bawah. Cermin kiri–kanan memang mengubah arah daun, tetapi titik kiri atas akan menjadi kanan atas, bukan kanan bawah. Dua ciri dibutuhkan untuk membedakan perubahan, bukan arah daun saja.
 
-## 68. Sulit
+## 68. Sulit — ID 38176
 
-Sebuah kolase menampilkan tiga burung besar dan beberapa bintik. Penjelasan pembuat menyebut setiap burung yang ia maksud memiliki badan DAN sepasang sayap; bintik hanya hiasan. Foto jauh membuat sayap tidak terlihat jelas, sehingga pengamat menyebut semua bintik sebagai burung tambahan. Bukti mana paling langsung memeriksa hitungan itu sesuai penjelasan pembuat?
+Pembuat kolase menyebut tiga burung besar sebagai tokoh. Setiap tokoh burung memiliki badan dan dua sayap, sedangkan tanda kecil lain merupakan hiasan. Foto jauh tidak memperlihatkan sayap dengan jelas. Pengamat menduga beberapa tanda juga burung. Bukti mana paling langsung menguji dugaan itu?
 
-A. ukuran tiga burung besar diukur saja, lalu semua tanda lebih kecil dianggap burung muda
-B. judul diperiksa saja, lalu jumlah bintik dijadikan jumlah burung tanpa melihat bentuk
-C. foto lebih dekat yang memperlihatkan apakah tiap tanda memiliki badan serta dua sayap
-D. foto seluruh bidang dari jarak sama, lalu semua bintik kecil dihitung sebagai burung tanpa memeriksa bagiannya
+- **A.** Hitungan semua tanda kecil tanpa membedakan bentuk
+- **B.** Ukuran burung besar tanpa melihat tanda kecil
+- **C.** Foto detail yang memperlihatkan badan dan sayap pada tanda yang diperdebatkan
+- **D.** Perbandingan judul dengan kolase lain
 
-**Kunci: C.** Penjelasan pembuat memberikan dua ciri untuk mengenali burung dalam karya ini. Pemeriksaan perlu melihat hubungan bagian-bagian itu pada tanda yang diperdebatkan. Ukuran kecil saja atau penghitungan bintik belum memastikan tanda memenuhi ciri yang dijelaskan. Ini bukan definisi bentuk burung wajib pada semua karya.
+**Kunci: C.** Pembuat memberikan kriteria bentuk pada karya ini. Detail foto dapat memperlihatkan apakah tanda kecil memiliki bagian yang dimaksud.
 
-## 69. Sulit
+## 69. Sulit — ID 38178
 
-Di bawah lampu pertama, model mempunyai tanda hitam P di dada dan daerah gelap Q di sebelah alas. Lampu dipindah, tetapi model serta arah kamera tetap. P tetap pada dada; Q bergeser berlawanan arah lampu. Pengelola memastikan hanya satu dari P, Q merupakan bayangan lampu dan yang lain cat. Identifikasi paling sesuai ialah ...
+Dua foto model mempunyai posisi kamera sama, tetapi arah cahaya berbeda. Tanda gelap P tetap di dada, sedangkan daerah gelap Q berpindah di dekat alas. Dalam model soal, tepat satu merupakan cat dan satu bayangan. Mana identifikasi yang sesuai?
 
-A. P dan Q keduanya cat, meskipun pengelola memastikan hanya satu
-B. P dan Q keduanya bayangan, sebab semua bagian gelap pasti bayangan
-C. P cat, Q bayangan; laporan letak Q perlu menyebut pencahayaan
-D. P bayangan, Q cat; cat selalu berpindah saat lampu digeser
+- **A.** P bayangan; Q cat.
+- **B.** P dan Q cat.
+- **C.** P cat; Q bayangan.
+- **D.** P dan Q bayangan.
 
-**Kunci: C.** Dalam syarat yang diberikan, daerah yang berpindah mengikuti perubahan cahaya cocok sebagai bayangan, sedangkan tanda tetap pada permukaan cocok sebagai cat. P dan Q tidak dapat sama-sama dipilih satu jenis karena keterangan menyebut tepat satu masing-masing. Catatan bayangan perlu menjaga konteks lampu, tidak dianggap bagian tetap model.
+**Kunci: C.** Dalam skenario ini P tetap berada pada permukaan saat kondisi cahaya berubah, sedangkan Q berpindah. Dengan syarat tepat satu cat dan satu bayangan, P cat dan Q bayangan.
 
-## 70. Sulit
+## 70. Sulit — ID 38180
 
-Satu lukisan memperlihatkan tokoh membawa payung di bawah bentuk-bentuk pendek. Pembuat berkata itu cerita rekaan tentang hujan bintang. Penonton menulis, “Pembuat benar-benar berjalan di bawah hujan bintang kemarin.” Mengapa penjelasan pembuat belum mendukung laporan penonton itu?
+Lukisan menggambarkan tokoh dengan payung di tengah hujan bintang. Pembuat menjelaskan bahwa ini cerita rekaan. Katalog justru menulis, “Kemarin pembuat berjalan di bawah hujan bintang.” Dua hal apa yang tidak didukung informasi awal?
 
-A. isi cerita rekaan tidak otomatis menjadi kejadian pribadi pembuat, dan waktu kemarin juga tidak diberikan
-B. gambar payung membuktikan siapa pembawanya, meski pembuat menyebutnya tokoh khayal
-C. cerita pembuat memastikan peristiwa nyata, tetapi waktunya saja yang belum dapat ditentukan
-D. cerita rekaan memastikan pembuat tidak pernah membawa payung dalam kehidupan nyata
+- **A.** Peristiwa nyata dialami pembuat dan waktu kemarin.
+- **B.** Adanya payung dan adanya tokoh pada gambar.
+- **C.** Adanya payung dalam gambar dan waktu kemarin.
+- **D.** Adanya hujan bintang dalam cerita dan tokoh yang membawa payung.
 
-**Kunci: A.** Pembuat menjelaskan dunia cerita, sementara penonton mengubahnya menjadi peristiwa nyata dalam hidup pembuat serta menambahkan waktu. Dua tambahan itu belum didukung. Menghargai cerita khayal tidak menuntut menganggapnya laporan kejadian pribadi atau menolaknya sebagai gambar.
+**Kunci: A.** Cerita rekaan tidak memastikan pengalaman nyata pembuat; tidak ada pula informasi tentang kapan peristiwa nyata itu terjadi.
 
-## 71. Sulit
+## 71. Sulit — ID 38182
 
 Empat karya A, B, C, D memiliki bunga yang tidak diketahui jumlahnya satu per satu. Setiap foto mencakup dua karya lengkap. Hitungan foto menunjukkan A+B berjumlah 9 bunga, B+C berjumlah 11, dan C+A berjumlah 10. D mempunyai 3 bunga. Label Kebun Kecil salah ditempel pada A; petunjuk pembuat menyebut karya berjudul itu memiliki bunga dua kali sebanyak D. Label tersebut seharusnya pada ...
 
-A. C
-B. D
-C. A
-D. B
+- **A.** C
+- **B.** D
+- **C.** A
+- **D.** B
 
 **Kunci: A.** Membandingkan B+C 11 dengan A+B 9 memberi C dua bunga lebih banyak daripada A. Karena A+C 10, pasangan itu A 4 dan C 6; B kemudian 5. Dua kali D yang berjumlah 3 adalah 6, sehingga judul milik C. Semua foto mencakup dua karya lengkap, sehingga penjumlahan tidak kehilangan bunga di luar foto.
 
-## 72. Sulit
+## 72. Sulit — ID 38184
 
 Satu bingkai lingkaran dipenuhi pola berurutan merah–biru–kuning–biru mengelilingi empat tempat. Foto diambil sesudah bingkai diputar tanpa dibalik. Pengamat menulis urutan merah–biru–biru–kuning, searah jarum jam mulai dari merah. Apakah perbedaan itu cukup dijelaskan oleh putaran bingkai saja?
 
-A. tidak; hanya karena setiap putaran wajib mengubah jumlah warna
-B. ya; putaran bebas mengubah siapa pun menjadi tetangga merah
-C. tidak; dua tetangga merah pada pola awal sama-sama biru, tetapi urutan baru memberi satu biru dan satu kuning
-D. ya; karena jumlah setiap warna tetap, urutan apa pun merupakan putaran
+- **A.** tidak; hanya karena setiap putaran wajib mengubah jumlah warna
+- **B.** ya; putaran bebas mengubah siapa pun menjadi tetangga merah
+- **C.** tidak; dua tetangga merah pada pola awal sama-sama biru, tetapi urutan baru memberi satu biru dan satu kuning
+- **D.** ya; karena jumlah setiap warna tetap, urutan apa pun merupakan putaran
 
 **Kunci: C.** Putaran mempertahankan hubungan bertetangga di lingkaran. Pada pola awal, kedua sisi merah berhadapan dengan biru. Urutan baru menempatkan kuning di salah satu sisi merah. Jumlah warna memang sama, tetapi kesamaan jumlah tidak cukup untuk menjamin urutan melingkar sama setelah diputar.
 
-## 73. Sulit
+## 73. Sulit — ID 38186
 
 Dua kartu pada gambar akan dipajang bersama. Pengelola ingin jumlah seluruh bentuk biru sama dengan kuning, dan jumlah lingkaran tepat tiga kali jumlah segitiga. Dua kartu berbeda mana yang memenuhi kedua hubungan itu? 
 
-![Ilustrasi soal](gambar/073-1.png)
+![Ilustrasi soal](gambar/61-empat-kartu.png)
 
 
 
-A. A dan C
-B. A dan D
-C. B dan C
-D. B dan D
+- **A.** A dan C
+- **B.** A dan D
+- **C.** B dan C
+- **D.** B dan D
 
 **Kunci: A.** A dan C bersama mempunyai empat bentuk biru dan empat kuning. Lingkarannya enam, segitiganya dua, sehingga lingkaran tiga kali segitiga. B dan D memang seimbang warnanya, tetapi mempunyai empat lingkaran dan empat segitiga. Dua pasangan lainnya tidak mempunyai jumlah biru–kuning sama. Kedua jenis hitungan perlu diperiksa bersama.
 
-## 74. Sulit
+## 74. Sulit — ID 38188
 
-Empat model dibandingkan pada alas yang sama tinggi. Tinggi benda A melebihi B; C juga melebihi B; D melebihi A. Tidak ada ukuran atau perbandingan lain. Model mana masih mungkin menjadi yang paling tinggi?
+Empat benda seni P, Q, R, S diletakkan pada alas setinggi sama. P lebih tinggi daripada Q; R lebih tinggi daripada Q; S lebih tinggi daripada P. Tidak ada informasi lain. Benda mana yang mungkin tertinggi?
 
-A. A atau D saja
-B. C atau D saja
-C. B atau C saja
-D. D saja, pasti lebih tinggi daripada C
+- **A.** P atau S
+- **B.** R atau S
+- **C.** P atau Q
+- **D.** S saja
 
-**Kunci: B.** D lebih tinggi daripada A, dan A lebih tinggi daripada B, sehingga A serta B tidak dapat menjadi tertinggi. C lebih tinggi daripada B, tetapi belum dibandingkan dengan A atau D. C dapat berada di atas D atau di bawahnya. Laporan belum berhak memilih D sebagai pasti tertinggi hanya karena satu rantai perbandingan lebih panjang.
+**Kunci: B.** S melebihi P yang melebihi Q. R juga melebihi Q, tetapi belum dibandingkan dengan S. R atau S masih mungkin paling tinggi.
 
-## 75. Sulit
+## 75. Sulit — ID 38190
 
 Dua karya berjudul Rumah Angin memiliki gambar serta bahan berbeda. Pembuat A menerangkan rumah itu tempat berlindung; pembuat B menerangkan rumah itu kendaraan khayal. Katalog menulis, “Karena judul sama, isi dan maksud kedua karya sama.” Pembetulan yang mempertahankan semua data ialah ...
 
-A. judul sama membuat maksud pembuat harus disatukan, meskipun bahan serta gambar boleh berbeda
-B. bahan berbeda cukup untuk menghapus kesamaan judul yang sudah tercatat
-C. maksud berbeda membuktikan salah satu penjelasan pembuat tidak boleh dicantumkan
-D. judul sama, tetapi wujud dan penjelasan maksud berbeda menurut masing-masing pembuat
+- **A.** judul sama membuat maksud pembuat harus disatukan, meskipun bahan serta gambar boleh berbeda
+- **B.** bahan berbeda cukup untuk menghapus kesamaan judul yang sudah tercatat
+- **C.** maksud berbeda membuktikan salah satu penjelasan pembuat tidak boleh dicantumkan
+- **D.** judul sama, tetapi wujud dan penjelasan maksud berbeda menurut masing-masing pembuat
 
 **Kunci: D.** Judul yang sama belum memastikan wujud, bahan, atau maksud identik. Dalam data ini, dua pembuat justru memberikan penjelasan yang berbeda. Katalog dapat menyebut kesamaan judul tanpa menyamakan hal lain atau menolak hak pembuat menjelaskan gagasannya.
 
-## 76. Sulit
+## 76. Sulit — ID 38192
 
-Ada lingkaran dan segitiga di balik jendela bingkai berbentuk persegi. Hanya bagian dalam jendela tampak. Seorang pengunjung berkata semua bentuk kertas di belakang pasti persegi karena tepi yang terlihat membentuk jendela persegi. Mengapa tepi jendela belum membuktikan bentuk kertas di baliknya?
+Sebuah jendela persegi memperlihatkan sebagian dua bentuk besar di baliknya. 
 
-A. adanya bidang persegi cukup untuk menyimpulkan seluruh benda di belakang mempunyai empat sudut
-B. lingkaran di belakang tidak mungkin disebut karena yang dilihat hanya sebagian, bahkan jika sumber lengkap tersedia
-C. tepi bingkai menunjukkan semua tepi asli kertas di belakang, meski bagian luar tertutup
-D. tepi bingkai membatasi daerah pandang; bentuk yang lebih besar dapat mempunyai tepi asli di luar jendela
+![Ilustrasi soal](gambar/revisi-rupa3-apresiasi-076-v1.png)
 
-**Kunci: D.** Tepi jendela dan tepi benda di belakang merupakan batas yang berbeda. Lingkaran atau segitiga besar dapat hanya tampak sebagian di dalam jendela persegi. Bentuk lengkap perlu diperiksa melalui informasi lain yang sesuai, tanpa menganggap batas pandang sebagai batas asli benda.
+ Mengapa tepi persegi yang tampak belum membuktikan bentuk utuh kedua benda persegi?
 
-## 77. Sulit
+- **A.** Tepi yang terlihat selalu merupakan tepi asli benda.
+- **B.** Setiap bentuk di balik jendela harus mengikuti bentuk jendela.
+- **C.** Seluruh benda berubah bentuk ketika diamati melalui jendela.
+- **D.** Jendela membatasi daerah yang tampak; tepi benda dapat berada di luar jendela.
 
-Empat karya dicatat: A daun dari kertas, B daun dari tanah liat, C hewan dari tanah liat, D hewan dari kertas. Pengunjung mulai dari A. Setiap perpindahan bergantian memakai aturan: tema sama–bahan berbeda, lalu bahan sama–tema berbeda, lalu tema sama–bahan berbeda. Setiap karya dilihat sekali. Urutan yang sesuai ialah ...
+**Kunci: D.** Batas jendela berbeda dari batas benda. Lingkaran atau segitiga mungkin hanya tampak sebagian karena tertutup.
 
-A. A–D–B–C
-B. A–B–D–C
-C. A–B–C–D
-D. A–C–B–D
+## 77. Sulit — ID 38194
 
-**Kunci: C.** Dari A, tema daun sama dengan B dan bahannya berbeda. Dari B, bahan tanah liat sama dengan C tetapi temanya hewan. Dari C, tema hewan sama dengan D dan bahannya kertas berbeda. Mengikuti satu kesamaan saja pada semua perpindahan tidak memenuhi pergantian aturan pembandingan.
+Empat kartu karya: A daun kertas, B daun tanah liat, C hewan tanah liat, D hewan kertas. Mulai dari A, susun semua kartu sekali. Hubungan berturut-turut harus tema sama dan bahan berbeda, lalu bahan sama dan tema berbeda, lalu tema sama dan bahan berbeda. Urutan yang memenuhi ialah ...
 
-## 78. Sulit
+- **A.** A–D–B–C
+- **B.** A–B–D–C
+- **C.** A–B–C–D
+- **D.** A–C–B–D
+
+**Kunci: C.** A dan B bertema daun, B dan C berbahan tanah liat, C dan D bertema hewan. Setiap pasangan memenuhi aturan yang berbeda secara berurutan.
+
+## 78. Sulit — ID 38196
 
 Tiga pita hias A, B, C berpotongan. Menurut legenda, hanya titik hitam berarti pita direkatkan; persilangan tanpa titik bukan sambungan. Pada diagram, A bertitik dengan B, sedangkan C melintas A dan B tanpa titik. Berapa kelompok pita yang tersambung, dan paling sedikit berapa sambungan baru agar semua menjadi satu? 
 
-![Ilustrasi soal](gambar/078-1.png)
+![Ilustrasi soal](gambar/78-sambungan-pita.png)
 
 
 
-A. 1 kelompok; 0 sambungan karena semua garis tampak berpotongan
-B. 2 kelompok; 2 sambungan baru pada setiap persilangan C
-C. 3 kelompok; 2 sambungan karena titik hitam tidak dihitung
-D. 2 kelompok; 1 sambungan baru antara C dan A atau B
+- **A.** 1 kelompok; 0 sambungan karena semua garis tampak berpotongan
+- **B.** 2 kelompok; 2 sambungan baru pada setiap persilangan C
+- **C.** 3 kelompok; 2 sambungan karena titik hitam tidak dihitung
+- **D.** 2 kelompok; 1 sambungan baru antara C dan A atau B
 
 **Kunci: D.** A dan B sudah satu kelompok karena direkatkan. C tetap terpisah meskipun gambarnya melintasi keduanya. Maka ada dua kelompok, dan satu sambungan C dengan salah satu anggota kelompok A–B cukup menghubungkan semua. Persilangan tampak dibedakan dari sambungan menurut legenda khusus diagram.
 
-## 79. Sulit
+## 79. Sulit — ID 38198
 
-Hiasan bunga terlihat datar pada foto depan. Pada foto samping yang diambil dengan acuan alas sama, bagian tengahnya jelas lebih menonjol daripada kelopak. Pembuat menyebutnya relief kertas. Laporan mana memakai bukti yang sesuai tanpa menghilangkan salah satu sudut?
+Pada foto depan, bunga relief tampak datar. Foto samping dengan acuan alas yang sama menunjukkan pusat bunga lebih menonjol daripada kelopaknya. Pembuat menyebutnya relief kertas. Mana catatan yang tepat?
 
-A. foto depan lebih dahulu diambil, sehingga bukti tonjolan pada foto samping harus diabaikan
-B. keterangan relief menggantikan pemeriksaan foto, meski dua sudut tampak belum dibandingkan
-C. foto depan belum menunjukkan seluruh kedalaman; foto samping mendukung perbedaan tonjolan yang dijelaskan pembuat
-D. foto samping membuktikan pusat menonjol, maka seluruh kelopak juga pasti menonjol sama tinggi
+- **A.** Foto depan membuktikan semua bagian datar sehingga foto samping harus diabaikan.
+- **B.** Pusat menonjol, maka semua kelopak pasti memiliki tinggi yang sama dengan pusat.
+- **C.** Foto samping mendukung adanya perbedaan tonjolan yang belum jelas pada foto depan.
+- **D.** Keterangan pembuat menghapus kebutuhan membandingkan kedua foto.
 
-**Kunci: C.** Tampak depan dapat menyembunyikan kedalaman. Foto samping memberikan hubungan tonjolan pusat dan kelopak yang belum jelas dari depan, dan mendukung keterangan pembuat. Bukti itu tidak menetapkan tinggi semua kelopak atau meniadakan kegunaan pengamatan.
+**Kunci: C.** Foto depan dan samping memberi informasi berbeda tentang benda yang sama. Perbedaan tonjolan pada foto samping mendukung ciri relief tanpa menetapkan ukuran semua bagian.
 
-## 80. Sulit
+## 80. Sulit — ID 38200
 
 Pengamat membandingkan kartu B dan D. Ia menghitung jumlah tiap bentuk dan jumlah tiap warna terlebih dahulu, lalu melihat pasangan warna dengan bentuknya. Ringkasan mana sesuai gambar? 
 
-![Ilustrasi soal](gambar/080-1.png)
+![Ilustrasi soal](gambar/61-empat-kartu.png)
 
 
 
-A. jumlah tiap bentuk sama, dan setiap lingkaran pada keduanya juga berwarna sama
-B. jumlah tiap bentuk serta warna berbeda, jadi tidak ada bagian yang dapat dibandingkan
-C. jumlah lingkaran, segitiga, biru, dan kuning sama; tetapi warna yang melekat pada lingkaran serta segitiga tertukar
-D. jumlah tiap warna sama, tetapi jumlah lingkaran pada B lebih banyak daripada D
+- **A.** jumlah tiap bentuk sama, dan setiap lingkaran pada keduanya juga berwarna sama
+- **B.** jumlah tiap bentuk serta warna berbeda, jadi tidak ada bagian yang dapat dibandingkan
+- **C.** jumlah lingkaran, segitiga, biru, dan kuning sama; tetapi warna yang melekat pada lingkaran serta segitiga tertukar
+- **D.** jumlah tiap warna sama, tetapi jumlah lingkaran pada B lebih banyak daripada D
 
 **Kunci: C.** B dan D sama-sama mempunyai dua lingkaran serta dua segitiga, dua biru serta dua kuning. Pada B, lingkaran biru dan segitiga kuning; D sebaliknya. Jumlah tiap kelompok secara terpisah dapat sama, sementara hubungan warna–bentuknya berbeda. Karena itu menghitung warna saja belum menjelaskan seluruh tampilan.
 
-## 81. Sulit
+## 81. Sulit — ID 38202
 
-Pada pameran, gambar lingkaran besar diberi judul Matahari Tidur. Pembuat menerangkan bahwa lingkaran itu bukan matahari nyata, tetapi tokoh khayal yang ia bayangkan bisa beristirahat. Dua pengamat menulis: P “Saya melihat lingkaran”; Q “Dalam cerita pembuat, tokoh itu bisa beristirahat”. Hubungan dua catatan yang tepat ialah ...
+Judul gambar Matahari Tidur. P mengatakan ia melihat lingkaran; pembuat menjelaskan bahwa bentuk itu adalah tokoh khayal yang dapat beristirahat. Apa yang dapat dicatat sekaligus?
 
-A. P menyebut maksud pembuat, Q menyebut bentuk yang diukur; karena keduanya sama-sama berbicara tentang gambar
-B. P menyebut bentuk, Q menyebut konteks cerita; keduanya dapat dipakai tanpa menganggap matahari nyata sedang tidur
-C. P membatalkan Q; begitu bentuknya dikenali, cerita pembuat tidak boleh dicatat
-D. Q membatalkan P; begitu lingkaran disebut tokoh, ia tidak lagi dapat disebut bentuk lingkaran
+- **A.** Lingkaran tidak lagi berbentuk lingkaran karena menjadi tokoh.
+- **B.** Bentuknya lingkaran, dan dalam cerita ia berperan sebagai tokoh khayal.
+- **C.** Keterangan pembuat membuktikan matahari nyata sedang tidur.
+- **D.** Jika P melihat lingkaran, penjelasan cerita pasti keliru.
 
-**Kunci: B.** Bentuk tampak dan peran dalam cerita berada pada tingkat keterangan berbeda. Lingkaran dapat menjadi tokoh khayal. Menjaga sumber cerita mencegahnya diubah menjadi kejadian nyata atau dihapus hanya karena bentuk dasarnya sederhana.
+**Kunci: B.** Ciri visual dan peran dalam cerita merupakan informasi berbeda. Keduanya dapat dikenali pada karya yang sama.
 
-## 82. Sulit
+## 82. Sulit — ID 38204
 
 Foto dua karya ditampilkan sama tinggi pada layar. Di karya A, tokoh mengisi setengah tinggi bidang; di B, tokoh mengisi tiga perempat. Karya asli A setinggi 24 cm, B setinggi 12 cm; tidak ada perubahan perbandingan saat difoto. Pernyataan mana benar tentang tinggi tokoh ASLI dan bagiannya pada bidang?
 
-A. tokoh A dan B sama tinggi karena foto ditampilkan sama tinggi
-B. tokoh A 9 cm, B 12 cm; bagian bidang A lebih besar
-C. tokoh A 12 cm, B 9 cm; tokoh B mengambil bagian bidang lebih besar walau aslinya lebih pendek
-D. tokoh A 12 cm, B 18 cm; tokoh B lebih tinggi pada benda asli
+- **A.** tokoh A dan B sama tinggi karena foto ditampilkan sama tinggi
+- **B.** tokoh A 9 cm, B 12 cm; bagian bidang A lebih besar
+- **C.** tokoh A 12 cm, B 9 cm; tokoh B mengambil bagian bidang lebih besar walau aslinya lebih pendek
+- **D.** tokoh A 12 cm, B 18 cm; tokoh B lebih tinggi pada benda asli
 
 **Kunci: C.** Setengah 24 adalah 12, tiga perempat 12 adalah 9. Tokoh A lebih tinggi dalam sentimeter, tetapi B mengisi bagian bidang lebih besar. Menyamakan tinggi tampilan foto tidak menyamakan ukuran benda asli. Ukuran mutlak dan bagian terhadap bidang perlu dibedakan.
 
-## 83. Sulit
+## 83. Sulit — ID 38206
 
 Dua dokumentasi karya memiliki bentuk yang sama, namun seluruh bagian pada foto kedua tampak lebih kuning, termasuk kartu putih yang sengaja diletakkan di samping karya. Pengamat belum mengetahui pengaturan kamera atau lampu. Simpulan mana menjaga bukti itu?
 
-A. bentuk sama memastikan seluruh warna asli tidak mungkin berubah dengan cara apa pun
-B. perubahan dokumentasi dapat memengaruhi warna seluruh foto; belum cukup bukti karya dicat ulang
-C. perbedaan warna foto cukup untuk menyatakan karya berbeda, tanpa memeriksa kartu acuannya
-D. kartu putih ikut menguning membuktikan pengamat telah memastikan cat asli pada karya berubah
+- **A.** bentuk sama memastikan seluruh warna asli tidak mungkin berubah dengan cara apa pun
+- **B.** perubahan dokumentasi dapat memengaruhi warna seluruh foto; belum cukup bukti karya dicat ulang
+- **C.** perbedaan warna foto cukup untuk menyatakan karya berbeda, tanpa memeriksa kartu acuannya
+- **D.** kartu putih ikut menguning membuktikan pengamat telah memastikan cat asli pada karya berubah
 
 **Kunci: B.** Kartu acuan yang seharusnya putih ikut berubah tampak, sehingga lampu atau perekaman dapat menjadi penjelasan perbedaan foto. Itu bukan bukti pasti karya dicat ulang. Kemungkinan perubahan asli juga belum diperiksa sepenuhnya; laporan menjaga ketidakpastian dengan alasan yang relevan.
 
-## 84. Sulit
+## 84. Sulit — ID 38208
 
-Pameran menyediakan sampel kain yang boleh diraba. Karya menggunakan jenis kain sama, tetapi permukaannya diberi lapisan yang tidak ada pada sampel. Pengamat meraba sampel lalu menulis “Saya sudah meraba permukaan akhir karya”. Pembetulan mana tepat?
+Guru menyediakan sampel kain yang boleh diraba. Karya menggunakan jenis kain yang sama dengan lapisan permukaan berbeda. Pengamat sudah meraba sampel, belum menyentuh karya. Simpulan apa yang sesuai?
 
-A. sampel sudah diraba, permukaan akhir karya belum; lapisan berbeda dapat membuat pengalaman sentuh tidak identik
-B. meraba sampel cukup untuk mengaku menyentuh karya, asalkan kedua benda berada di ruang sama
-C. lapisan pada karya membatalkan seluruh pengamatan sampel, sehingga hasil sampel tidak boleh disebut sama sekali
-D. sampel dan karya pasti sama sentuhannya karena nama kain sama, meski lapisan berbeda
+- **A.** Tekstur sampel sudah dirasakan; tekstur permukaan akhir karya belum diperiksa.
+- **B.** Tekstur sampel dan karya pasti sama karena jenis kain sama.
+- **C.** Meraba sampel sama dengan meraba karya yang dipajang.
+- **D.** Tekstur sampel tidak dapat dicatat karena karya memiliki lapisan lain.
 
-**Kunci: A.** Sumber pengalaman sentuh adalah sampel, tanpa lapisan akhir yang ada pada karya. Nama kain sama tidak menyamakan seluruh keadaan permukaan. Catatan dapat melaporkan sampel secara jujur tanpa mengaku sudah menyentuh benda yang berbeda.
+**Kunci: A.** Lapisan berbeda dapat memengaruhi kesan tekstur. Laporan harus menyebut benda yang benar-benar diamati.
 
-## 85. Sulit
+## 85. Sulit — ID 38210
 
 Abaikan kode A–D dan bagian labelnya; bandingkan hanya empat bentuk dalam tiap kartu. Keempat kartu diubah menjadi cetakan satu warna: semua biru DAN kuning menjadi abu-abu yang sama, sedangkan bentuk serta letak tidak berubah. Berapa tampilan berbeda yang tersisa jika kartu yang benar-benar sama setelah perubahan dihitung sekali? 
 
-![Ilustrasi soal](gambar/085-1.png)
+![Ilustrasi soal](gambar/61-empat-kartu.png)
 
 
 
-A. 4 tampilan; nama kartu yang berbeda selalu berarti tampilannya berbeda
-B. 2 tampilan; A sama dengan C, dan B sama dengan D
-C. 3 tampilan; hanya A dan B yang menjadi sama
-D. 1 tampilan; hilangnya perbedaan warna selalu menghapus semua perbedaan bentuk
+- **A.** 4 tampilan; nama kartu yang berbeda selalu berarti tampilannya berbeda
+- **B.** 2 tampilan; A sama dengan C, dan B sama dengan D
+- **C.** 3 tampilan; hanya A dan B yang menjadi sama
+- **D.** 1 tampilan; hilangnya perbedaan warna selalu menghapus semua perbedaan bentuk
 
 **Kunci: B.** A dan C mempunyai bentuk serta posisi sama, berbeda pada pasangan warna. Setelah dua warna disamakan, mereka identik. B dan D juga identik satu sama lain, tetapi pola dua lingkaran–dua segitiganya tetap berbeda dari tiga lingkaran–satu segitiga. Jadi masih dua tampilan, bukan empat nama atau satu kelompok tanpa bentuk.
 
-## 86. Sulit
+## 86. Sulit — ID 38212
 
 Pada pameran, tinggi sampai puncak benda P 12 cm, Q 11 cm, R 13 cm, diukur dari lantai yang sama. Alas masing-masing setinggi P 3 cm, Q 1 cm, R 5 cm. Pengelola ingin membedakan tinggi benda dari tinggi pajang termasuk alas. Pernyataan yang tepat ialah ...
 
-A. benda P, Q, R sama tinggi karena semuanya memakai alas
-B. puncak pajangan R paling tinggi, tetapi benda Q sendiri paling tinggi
-C. Q paling pendek sebagai benda karena puncak pajangannya paling rendah
-D. R paling tinggi baik benda maupun pajangannya karena 13 paling besar
+- **A.** benda P, Q, R sama tinggi karena semuanya memakai alas
+- **B.** puncak pajangan R paling tinggi, tetapi benda Q sendiri paling tinggi
+- **C.** Q paling pendek sebagai benda karena puncak pajangannya paling rendah
+- **D.** R paling tinggi baik benda maupun pajangannya karena 13 paling besar
 
 **Kunci: B.** Tinggi benda diperoleh setelah tinggi alas dikeluarkan: P 9, Q 10, R 8 cm. Jadi Q bendanya tertinggi, meski puncak pajangannya paling rendah. R mempunyai puncak pajangan tertinggi karena alasnya tinggi. Acuan lantai dan bagian yang termasuk pengukuran perlu dibedakan sebelum membandingkan.
 
-## 87. Sulit
+## 87. Sulit — ID 38214
 
-Jalur pada gambar dapat ditafsirkan sebagai sungai atau jalan. Di ujungnya ada bentuk kecil yang belum dikenali. Pembuat bersedia membahas hubungan bentuk dalam cerita rekaan, tetapi belum ingin menyebut nama benda atau pengalaman keluarganya. Pengamat ingin memahami PERAN jalur sambil menjaga dua batas itu. Pertanyaan mana sesuai?
+Dalam gambar rekaan ada garis berkelok menuju sebuah bentuk. Pembuat bersedia menerangkan peran garis dalam cerita, tetapi belum ingin memberi nama bentuk tersebut. Pertanyaan manakah sesuai tujuan dan batas tersebut?
 
-A. Apakah benda di ujung itu rumahmu, dan pengalaman keluargamu apa yang menjadi ceritanya?
-B. Nama benda di ujung itu apa? Aku akan mencatat namanya tanpa bertanya tentang pengalaman keluarga.
-C. Bagaimana jalur berhubungan dengan tempat tinggal keluargamu, tanpa perlu menyebut nama benda di ujungnya?
-D. Apa peran jalur itu, dan bagaimana hubungannya dengan bentuk di ujungnya dalam ceritamu?
+- **A.** Apa nama bentuk di ujung garis, tanpa membahas peran garis?
+- **B.** Apa nama semua bentuk dalam gambar sebelum membicarakan garis?
+- **C.** Apakah garis itu harus diubah menjadi garis lurus?
+- **D.** Apa peran garis itu dalam cerita dan hubungannya dengan bentuk di ujung?
 
-**Kunci: D.** Kunci menanyakan hubungan serta peran dalam cerita rekaan, yang pembuat bersedia jelaskan. Ia tidak memaksa nama benda atau pengalaman keluarga. Menjaga salah satu batas saja belum cukup: pertanyaan nama masih melampaui batas meskipun tidak menanyakan keluarga, dan pertanyaan keluarga tetap melampaui batas meskipun menghindari nama benda.
+**Kunci: D.** Pertanyaan pertama membahas peran garis dan hubungan visual yang bersedia diceritakan pembuat, tanpa memaksanya menyebut nama bentuk.
 
-## 88. Sulit
+## 88. Sulit — ID 38216
 
 Dua pengamat melihat bentuk merah panjang yang sama. A menulis “Bentuk itu seperti lidah api bagiku”; B menulis “Bentuk itu mengingatkanku pada pita pesta”. Pembuat hanya memberi judul Bergerak, tanpa penjelasan benda yang dimaksud. Laporan mana paling tepat?
 
-A. tafsir pita memastikan warna merah yang dilihat A sebenarnya tidak ada
-B. judul Bergerak memastikan bentuk itu api dan meniadakan tafsir pita
-C. bentuk dan judul dapat disebut bersama dua perbandingan pribadi; belum ada dasar menetapkan salah satunya sebagai nama benda dari pembuat
-D. dua tafsir berbeda membuktikan salah satu pengamat tidak melihat bentuk yang sama
+- **A.** tafsir pita memastikan warna merah yang dilihat A sebenarnya tidak ada
+- **B.** judul Bergerak memastikan bentuk itu api dan meniadakan tafsir pita
+- **C.** bentuk dan judul dapat disebut bersama dua perbandingan pribadi; belum ada dasar menetapkan salah satunya sebagai nama benda dari pembuat
+- **D.** dua tafsir berbeda membuktikan salah satu pengamat tidak melihat bentuk yang sama
 
 **Kunci: C.** Perbandingan seperti atau mengingatkan menyebut pengalaman pengamat. Judul Bergerak belum memilih api atau pita sebagai benda yang dimaksud. Dua tafsir dapat hadir sambil tetap menjaga kesamaan bentuk yang mereka lihat dan batas informasi pembuat.
 
-## 89. Sulit
+## 89. Sulit — ID 38218
 
 Empat ujung pita berlabel A, B, C, D masuk ke balik penutup bundar berurutan mengelilinginya. Di bawah penutup, ujung-ujung itu harus dipasangkan menjadi dua pita utuh tanpa cabang. Jalur tetap seluruhnya di dalam penutup, tidak boleh bersilangan atau saling melompati. Berapa pasangan sambungan berbeda yang masih mungkin? 
 
-![Ilustrasi soal](gambar/089-1.png)
+![Ilustrasi soal](gambar/89-ujung-tertutup.png)
 
 
 
-A. 4: karena tiap ujung dapat dipasangkan dengan dirinya sendiri
-B. 3: semua cara memasangkan termasuk A–C bersama B–D
-C. 1: hanya A–B bersama C–D
-D. 2: A–B bersama C–D, atau A–D bersama B–C
+- **A.** 4: karena tiap ujung dapat dipasangkan dengan dirinya sendiri
+- **B.** 3: semua cara memasangkan termasuk A–C bersama B–D
+- **C.** 1: hanya A–B bersama C–D
+- **D.** 2: A–B bersama C–D, atau A–D bersama B–C
 
 **Kunci: D.** A dapat bertemu B, C, atau D. A–B menyisakan C–D dan keduanya dapat dibuat tanpa persilangan; A–D menyisakan B–C juga dapat. A–C bersama B–D menghubungkan dua pasangan berseberangan, sehingga harus bersilangan di dalam bidang bundar. Ujung tidak boleh dipasangkan dengan dirinya sendiri karena yang diminta dua ujung membentuk pita utuh.
 
-## 90. Sulit
+## 90. Sulit — ID 38220
 
 Pengunjung ingin mengutip pembuat: “Saya memakai merah untuk keberanian tokoh dalam cerita ini.” Draf kutipan mengubahnya menjadi “Merah adalah keberanian semua orang di semua karya.” Pasangan masalah dalam perubahan itu ialah ...
 
-A. hanya jumlah kata berubah, sedangkan sumber serta cakupan makna tetap sama
-B. cakupan tetap satu tokoh, tetapi sumber berpindah dari pengamat kepada pembuat
-C. sumber khusus pembuat hilang, dan cakupan satu cerita diperluas menjadi semua orang serta karya
-D. penyebutan semua orang memperjelas bahwa keterangan tetap terbatas pada cerita yang sama
+- **A.** hanya jumlah kata berubah, sedangkan sumber serta cakupan makna tetap sama
+- **B.** cakupan tetap satu tokoh, tetapi sumber berpindah dari pengamat kepada pembuat
+- **C.** sumber khusus pembuat hilang, dan cakupan satu cerita diperluas menjadi semua orang serta karya
+- **D.** penyebutan semua orang memperjelas bahwa keterangan tetap terbatas pada cerita yang sama
 
 **Kunci: C.** Ucapan asli menyebut pilihan pembuat untuk tokoh dalam cerita tertentu. Draf mengubahnya menjadi makna umum tanpa batas serta tidak lagi menandai siapa menjelaskan. Menyingkat dapat dilakukan, tetapi sumber dan cakupan penting tidak boleh diganti dengan klaim yang lebih luas.
 
-## 91. Sulit
+## 91. Sulit — ID 38222
 
-Karya diberi dua cermin di sisi kiri dan kanan. Petugas menjelaskan tiga sosok burung yang terlihat terdiri atas satu burung kertas dan dua bayangannya di cermin. Seorang pencatat memasukkan tiga sosok itu sebagai tiga burung kertas berbeda. Pemeriksaan mana paling langsung membedakan benda dan pantulan tanpa menyentuh karya?
+Foto pameran memperlihatkan tiga sosok burung, satu di luar cermin dan dua di dalam bidang cermin. Catatan pengelola menyebut hanya satu burung kertas. Bukti tambahan mana paling membantu memeriksa catatan tanpa menyentuh karya?
 
-A. hitung tiga sosok sekali lagi lalu anggap setiap sosok benda terpisah
-B. amati batas bidang cermin dan hubungan gerak pantulan saat posisi pengamat bergeser pada jalur yang diizinkan
-C. bandingkan kesamaan warna saja karena warna sama membuktikan benda selalu satu
-D. bandingkan besar sosok saja, lalu anggap pantulan selalu lebih kecil daripada benda
+- **A.** Menghitung tiga sosok lagi tanpa memperhatikan cermin
+- **B.** Foto dari sudut berbeda yang memperlihatkan batas cermin dan pantulan burung
+- **C.** Membandingkan warna ketiga sosok saja
+- **D.** Mengukur lebar kartu keterangan
 
-**Kunci: B.** Cermin dapat memperlihatkan sosok tanpa menambah benda kertas. Batas cermin serta perubahan tampilan dari posisi pengamat memberi petunjuk pantulan yang tidak diperoleh dengan menghitung sosok saja. Kesamaan warna sendiri belum memastikan identitas benda, dan catatan awal bukan pemeriksaan independen.
+**Kunci: B.** Pantulan dapat menambah jumlah sosok tampak tanpa menambah benda kertas. Sudut lain dan batas cermin membantu membedakan keduanya.
 
-## 92. Sulit
+## 92. Sulit — ID 38224
 
 Gambar yang sama diberi judul berbeda dalam dua diskusi: Di Tepi Laut dan Menunggu Kawan. Para pengamat diberi tahu gambar fisiknya tidak berubah. Kesimpulan mana dapat dipertahankan jika penafsiran mereka berbeda?
 
-A. penafsiran berbeda cukup untuk menolak informasi bahwa kedua diskusi memakai gambar fisik sama
-B. karena gambar sama, setiap perbedaan penafsiran harus dianggap kesalahan salah satu pengamat
-C. judul dapat memberi konteks baca berbeda, tetapi jumlah serta letak bentuk pada gambar tetap sama
-D. judul boleh memberi konteks berbeda, maka letak bentuk fisik juga boleh dinyatakan berubah tanpa pengamatan
+- **A.** penafsiran berbeda cukup untuk menolak informasi bahwa kedua diskusi memakai gambar fisik sama
+- **B.** karena gambar sama, setiap perbedaan penafsiran harus dianggap kesalahan salah satu pengamat
+- **C.** judul dapat memberi konteks baca berbeda, tetapi jumlah serta letak bentuk pada gambar tetap sama
+- **D.** judul boleh memberi konteks berbeda, maka letak bentuk fisik juga boleh dinyatakan berubah tanpa pengamatan
 
 **Kunci: C.** Informasi konteks dapat mengarahkan perhatian atau penafsiran tanpa mengubah unsur fisik. Judul baru bukan tindakan memindahkan bentuk. Perbedaan penafsiran juga tidak membuktikan benda berbeda ketika kesamaan benda sudah dinyatakan.
 
-## 93. Sulit
+## 93. Sulit — ID 38226
 
 Foto lengkap versi 1 memperlihatkan keseluruhan karya dengan lima burung. Pada rekaman saat itu, pembuat menyebut dua burung yang paling dekat bulan sebagai gambaran dua adiknya. Catatan versi 2 menyatakan: dua burung baru ditambahkan lebih dekat ke bulan daripada semua burung lama; tidak ada burung dihapus. Belum ada penjelasan makna kedua burung baru. Tanggapan mana sesuai jumlah terkini dan sumber makna?
 
-A. versi 2 berisi tujuh burung; rekaman versi 1 memastikan dua burung baru itu juga gambaran adik
-B. versi 2 berisi dua burung; hanya yang paling dekat bulan termasuk jumlah keseluruhan
-C. versi 2 berisi tujuh burung; makna dua burung baru yang kini paling dekat bulan belum dapat dipastikan dari rekaman versi 1
-D. versi 2 tetap lima burung; yang ditambahkan tidak dihitung karena foto versi 1 tidak memuatnya
+- **A.** versi 2 berisi tujuh burung; rekaman versi 1 memastikan dua burung baru itu juga gambaran adik
+- **B.** versi 2 berisi dua burung; hanya yang paling dekat bulan termasuk jumlah keseluruhan
+- **C.** versi 2 berisi tujuh burung; makna dua burung baru yang kini paling dekat bulan belum dapat dipastikan dari rekaman versi 1
+- **D.** versi 2 tetap lima burung; yang ditambahkan tidak dihitung karena foto versi 1 tidak memuatnya
 
 **Kunci: C.** Lima burung lama ditambah dua tanpa penghapusan menjadi tujuh. Dua yang paling dekat bulan pada versi 2 adalah burung baru, bukan dua yang dirujuk rekaman versi 1. Rekaman lama belum menetapkan makna gambar baru; perlu keterangan pembuat jika maknanya ingin disebut. Informasi jumlah dapat diperbarui dari catatan tanpa memperluas rujukan penjelasan lama.
 
-## 94. Sulit
+## 94. Sulit — ID 38228
 
 Pada gambar dua warna ini, bidang putih tengah dapat dilihat sebagai vas, sedangkan batas yang sama dapat dibaca sebagai dua wajah yang saling berhadapan. Garis A dan B menandai batas putih–gelap. Dua komentar dibuat: P “Tepi vas dan tepi wajah memakai batas A dan B yang sama”; Q “Melihat wajah lalu vas membuktikan kertas fisiknya berubah”. Penilaian mana sesuai? 
 
-![Ilustrasi soal](gambar/094-1.png)
+![Ilustrasi soal](gambar/94-vas-dan-wajah.png)
 
 
 
-A. P dan Q sesuai; setiap perpindahan perhatian mengubah letak batas pada kertas
-B. P tidak sesuai; Q sesuai, karena dua pembacaan memakai kertas yang berbeda
-C. P dan Q tidak sesuai; garis yang sama tidak dapat ikut membatasi dua bidang yang bersebelahan
-D. P sesuai; Q tidak, karena perhatian dapat berganti pada dua pembacaan tanpa perubahan kertas
+- **A.** P dan Q sesuai; setiap perpindahan perhatian mengubah letak batas pada kertas
+- **B.** P tidak sesuai; Q sesuai, karena dua pembacaan memakai kertas yang berbeda
+- **C.** P dan Q tidak sesuai; garis yang sama tidak dapat ikut membatasi dua bidang yang bersebelahan
+- **D.** P sesuai; Q tidak, karena perhatian dapat berganti pada dua pembacaan tanpa perubahan kertas
 
 **Kunci: D.** Batas putih–gelap yang sama dapat berperan sebagai tepi bentuk berbeda menurut bidang mana yang diperhatikan. Beralih perhatian tidak mengubah kertas fisiknya. Dua pembacaan pada diagram tidak perlu dianggap sebagai dua peristiwa pembuatan atau dua benda kertas berbeda.
 
-## 95. Sulit
+## 95. Sulit — ID 38230
 
 Empat petak 2 × 2 membentuk satu motif. Warnanya dua merah, satu biru, satu kuning. Kedua merah tidak boleh berbagi sisi, tetapi boleh bertemu pada sudut. Ada tanda atas, sehingga susunan yang hanya berbeda karena diputar tetap dihitung berbeda. Berapa susunan memenuhi ketentuan?
 
-A. 12 susunan
-B. 6 susunan
-C. 4 susunan
-D. 2 susunan
+- **A.** 12 susunan
+- **B.** 6 susunan
+- **C.** 4 susunan
+- **D.** 2 susunan
 
 **Kunci: C.** Dua merah harus berada pada salah satu dari dua diagonal, karena semua pasangan petak lain berbagi sisi. Setelah diagonal merah dipilih, dua petak sisa dapat diisi biru–kuning atau kuning–biru. Dua pilihan diagonal dikali dua urutan warna memberi empat. Tanpa tanda atas, sebagian susunan dapat dianggap sama setelah diputar, tetapi aturan di sini membedakannya.
 
-## 96. Sulit
+## 96. Sulit — ID 38232
 
 Pada diagram pita, semula hanya A–B direkatkan. Kemudian dua titik sambungan baru ditambahkan: A–C, disusul B–C. Berapa kali penambahan itu benar-benar mengurangi banyak kelompok pita terpisah? 
 
-![Ilustrasi soal](gambar/096-1.png)
+![Ilustrasi soal](gambar/78-sambungan-pita.png)
 
 
 
-A. 1 kali; A–C menyatukan C dengan kelompok A–B, sedangkan B–C menghubungkan bagian yang sudah satu kelompok
-B. 0 kali; A, B, C selalu terpisah karena memakai nama berbeda
-C. 3 kali; jumlah titik sama dengan pengurangan kelompok
-D. 2 kali; setiap titik baru selalu mengurangi kelompok terpisah satu
+- **A.** 1 kali; A–C menyatukan C dengan kelompok A–B, sedangkan B–C menghubungkan bagian yang sudah satu kelompok
+- **B.** 0 kali; A, B, C selalu terpisah karena memakai nama berbeda
+- **C.** 3 kali; jumlah titik sama dengan pengurangan kelompok
+- **D.** 2 kali; setiap titik baru selalu mengurangi kelompok terpisah satu
 
 **Kunci: A.** Semula A–B satu kelompok dan C terpisah. Sambungan A–C mengubah dua kelompok menjadi satu. Saat B–C ditambahkan, ketiganya sudah terhubung lewat A, sehingga sambungan kedua tidak lagi mengurangi kelompok. Jumlah sambungan dan jumlah kelompok bukan besaran yang selalu berubah satu banding satu.
 
-## 97. Sulit
+## 97. Sulit — ID 38234
 
 Lukisan asli Raka mempunyai lima daun. Nia memotretnya, tetapi dua daun berada di luar potongan foto. Oki menggambar ulang tepat tiga daun yang tampak pada foto itu di kertas baru. Tara memotret seluruh sketsa Oki, lalu menambahkan satu daun DIGITAL pada berkas fotonya. Tidak ada perubahan pada lukisan Raka atau kertas Oki. Laporan jumlah yang tepat ialah ...
 
-A. lukisan Raka 5, sketsa Oki 3, berkas akhir 4; daun digital tidak menambah daun pada dua benda kertas
-B. lukisan Raka 4, sketsa Oki 4, berkas akhir 4; berkas terbaru menjadi bukti semua benda mempunyai jumlah sama
-C. lukisan Raka 5, sketsa Oki 4, berkas akhir 4; daun digital ikut menambah isi kertas sketsa
-D. lukisan Raka 3, sketsa Oki 3, berkas akhir 4; dua daun di luar foto tidak lagi termasuk lukisan asli
+- **A.** lukisan Raka 5, sketsa Oki 3, berkas akhir 4; daun digital tidak menambah daun pada dua benda kertas
+- **B.** lukisan Raka 4, sketsa Oki 4, berkas akhir 4; berkas terbaru menjadi bukti semua benda mempunyai jumlah sama
+- **C.** lukisan Raka 5, sketsa Oki 4, berkas akhir 4; daun digital ikut menambah isi kertas sketsa
+- **D.** lukisan Raka 3, sketsa Oki 3, berkas akhir 4; dua daun di luar foto tidak lagi termasuk lukisan asli
 
 **Kunci: A.** Potongan foto Nia hanya menampilkan tiga dari lima daun lukisan Raka. Oki membuat sketsa tiga daun berdasarkan bagian itu. Berkas foto Tara kemudian menampilkan empat setelah satu tambahan digital, tetapi dua benda kertas tidak berubah. Sumber yang bertingkat perlu ditelusuri; jumlah pada berkas akhir tidak otomatis menjadi jumlah pada karya asal atau sketsa fisik.
 
-## 98. Sulit
+## 98. Sulit — ID 38236
 
 Satu pita motif memiliki tepat lima gambar: tiga bulat berkode O, satu kotak K, satu segitiga T. Tiga foto memperlihatkan potongan TIGA gambar berdampingan, semuanya dibaca dari kiri ke kanan tanpa dibalik: O–K–O, O–T–O, dan K–O–T. Urutan lengkap yang sesuai seluruh foto ialah ...
 
-A. O–K–O–T–O
-B. O–T–O–K–O
-C. K–O–O–T–O
-D. O–K–T–O–O
+- **A.** O–K–O–T–O
+- **B.** O–T–O–K–O
+- **C.** K–O–O–T–O
+- **D.** O–K–T–O–O
 
 **Kunci: A.** K–O–T memberi hubungan tengah antara kotak dan segitiga. Agar juga memuat O–K–O, diperlukan O sebelum K. Agar memuat O–T–O, diperlukan O sesudah T. Lima posisi menjadi O–K–O–T–O, dengan tepat tiga O. Membalik urutan memberi T–O–K, bukan potongan K–O–T yang disyaratkan.
 
-## 99. Sulit
+## 99. Sulit — ID 38238
 
 Gambar asli mempunyai empat bidang sama luas: tiga berisi pohon, satu kosong. Saat dipajang, ditambahkan bingkai kertas seluas DUA bidang seukuran itu, seluruhnya kosong. A menyebut seperempat gambar ASLI kosong; B menyebut setengah bidang PAJANGAN termasuk bingkai kosong. Penilaian mana sesuai dua acuan itu?
 
-A. keduanya salah; semua bagian kosong harus dikeluarkan dari setiap hitungan luas
-B. keduanya tepat; gambar asli 1 dari 4 kosong, pajangan 3 dari 6 kosong
-C. hanya B tepat; setelah dibingkai, bagian kosong gambar asli otomatis berubah menjadi 3 dari 4
-D. hanya A tepat; bingkai tidak boleh dihitung walaupun B jelas membahas seluruh pajangan
+- **A.** keduanya salah; semua bagian kosong harus dikeluarkan dari setiap hitungan luas
+- **B.** keduanya tepat; gambar asli 1 dari 4 kosong, pajangan 3 dari 6 kosong
+- **C.** hanya B tepat; setelah dibingkai, bagian kosong gambar asli otomatis berubah menjadi 3 dari 4
+- **D.** hanya A tepat; bingkai tidak boleh dihitung walaupun B jelas membahas seluruh pajangan
 
 **Kunci: B.** Gambar asli tetap empat bidang dengan satu kosong. Pajangan menambah dua bidang kosong, jadi seluruhnya enam dengan tiga kosong, setengah. Dua pernyataan memakai keseluruhan yang berbeda dan dapat benar bersama. Menambah bingkai tidak mengganti bagian dalam gambar asli, namun mengubah luas keseluruhan pajangan yang dihitung B.
 
-## 100. Sulit
+## 100. Sulit — ID 38240
 
 Empat label pada karya Pagi, Hujan, Malam, Taman berturut-turut mencantumkan Hana, Iwan, Jeni, Kiki. Pengelola memastikan KEEMPAT label nama itu salah. Keempat orang memang membuat tepat satu dari empat karya tersebut, dan tidak ada pembuat lain. Sebelum ada petunjuk baru, berapa susunan nama yang mungkin memperbaiki semua label?
 
-A. 6 susunan; karena satu nama harus tetap pada label awal
-B. 9 susunan; informasi semua salah belum menentukan satu daftar unik
-C. 1 susunan; karena empat kesalahan selalu hanya dapat diperbaiki dengan satu cara
-D. 12 susunan; karena setiap pilihan untuk tiga nama berikutnya selalu bebas
+- **A.** 6 susunan; karena satu nama harus tetap pada label awal
+- **B.** 9 susunan; informasi semua salah belum menentukan satu daftar unik
+- **C.** 1 susunan; karena empat kesalahan selalu hanya dapat diperbaiki dengan satu cara
+- **D.** 12 susunan; karena setiap pilihan untuk tiga nama berikutnya selalu bebas
 
 **Kunci: B.** Hana dapat ditempatkan pada tiga judul selain Pagi. Untuk setiap pilihan itu, ada tiga cara menempatkan nama lain tanpa seorang pun kembali ke label awal. Contoh Hana pada Hujan: urutan nama Pagi–Hujan–Malam–Taman dapat Iwan–Hana–Kiki–Jeni, Jeni–Hana–Kiki–Iwan, atau Kiki–Hana–Iwan–Jeni. Tiga pilihan posisi Hana dikali tiga cara memberi sembilan, bukan satu kepastian nama.

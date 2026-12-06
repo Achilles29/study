@@ -1,0 +1,240 @@
+{
+  "status": "passed",
+  "checks": 30,
+  "difficult_semantic_checks": 12,
+  "bounded_models": 20,
+  "plan_sha256": "fbd9c9711c87635e9d1f2649310b221f6bf12209d93f6b7e8f2ae5780e761ffc",
+  "scope": "30 individually reasoned keys, bounded proportion, scale, orientation, comparison and composition models. Not actual practical art assessment. Prior70 unchanged.",
+  "records": [
+    {
+      "number": 22,
+      "id": 72820,
+      "answer": "Proporsi.",
+      "key": "C",
+      "reason": "Relative dimensions of handle/spout/body define proportion, not color, texture, rhythm."
+    },
+    {
+      "number": 23,
+      "id": 72822,
+      "answer": "Lebar setang dibandingkan dengan bagian sepeda lainnya.",
+      "key": "D",
+      "reason": "Setang too wide relative to rest; directly review that part-to-part relation."
+    },
+    {
+      "number": 24,
+      "id": 72824,
+      "answer": "Pertimbangkan tujuan ekspresinya; ukuran dapat sengaja diubah dalam ilustrasi.",
+      "key": "A",
+      "reason": "Intentional eye enlargement for expressive characterization is evaluated against stated goal, not compulsory realism."
+    },
+    {
+      "number": 25,
+      "id": 72826,
+      "answer": "Empat petak.",
+      "key": "D",
+      "reason": "Length factor2 also applies to width2, yielding4.",
+      "bounded_model": "4"
+    },
+    {
+      "number": 26,
+      "id": 72828,
+      "answer": "Hubungan ukuran bagian dan susunan bentuk dapat ditinjau sebelum menambah rincian.",
+      "key": "C",
+      "reason": "Main shape sketch facilitates size and arrangement review before detail."
+    },
+    {
+      "number": 27,
+      "id": 72830,
+      "answer": "Tiang kecil tampak lebih jauh dari pengamat.",
+      "key": "A",
+      "reason": "Small apparent object among same physical-size objects can suggest distance."
+    },
+    {
+      "number": 28,
+      "id": 72832,
+      "answer": "Penekanan pada objek utama.",
+      "key": "D",
+      "reason": "Relative enlargement of main flower supports emphasis, with effect context-dependent."
+    },
+    {
+      "number": 29,
+      "id": 72834,
+      "answer": "Dari sudut yang sama dengan pengamatan awal.",
+      "key": "D",
+      "reason": "Same observation angle helps compare same projected form."
+    },
+    {
+      "number": 30,
+      "id": 72836,
+      "answer": "Topi setengah tinggi kepala.",
+      "key": "D",
+      "reason": "Top hat2 compared to head4 gives half.",
+      "bounded_model": "Fraction(1, 2)"
+    },
+    {
+      "number": 52,
+      "id": 72838,
+      "answer": "Badan 9 petak, seluruhnya 12 petak.",
+      "key": "C",
+      "reason": "Chart neck2/body6, scaling to neck3 factor1.5; body9 total12.",
+      "bounded_model": "(Fraction(9, 1), Fraction(12, 1))"
+    },
+    {
+      "number": 53,
+      "id": 72840,
+      "answer": "P saja.",
+      "key": "A",
+      "reason": "P both factor2, Q width1.5 height2, only P proportional.",
+      "bounded_model": "['P']"
+    },
+    {
+      "number": 54,
+      "id": 72842,
+      "answer": "Tiga petak.",
+      "key": "B",
+      "reason": "Body8→6 factor3/4 applied to wheel4→3.",
+      "bounded_model": "Fraction(3, 1)"
+    },
+    {
+      "number": 55,
+      "id": 72844,
+      "answer": "4½ petak.",
+      "key": "B",
+      "reason": "Height8→6 factor3/4; width6 becomes4.5.",
+      "bounded_model": "Fraction(9, 2)"
+    },
+    {
+      "number": 56,
+      "id": 72846,
+      "answer": "Perbedaan ruang serta kepadatan latar dapat berkaitan dengan keterlihatan burung.",
+      "key": "A",
+      "reason": "Same bird dimensions/colors/forms; different surroundings associated with observed easier finding, not universal aesthetic law."
+    },
+    {
+      "number": 57,
+      "id": 72848,
+      "answer": "Kepala pada gambar kedua menjadi bagian lebih besar dari tinggi total.",
+      "key": "C",
+      "reason": "Head share rises from3/12 to4/12 while overall height stays12.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 58,
+      "id": 72850,
+      "answer": "Tidak, kebutuhan lebar 14 petak.",
+      "key": "D",
+      "reason": "Vases10+gap2+margins2=14, exceeds12.",
+      "bounded_model": "14"
+    },
+    {
+      "number": 59,
+      "id": 72852,
+      "answer": "Bidang relatif lebih lebar, karena lebar bertambah dua kali tetapi tinggi hanya satu setengah kali.",
+      "key": "A",
+      "reason": "Width factor2 vs height1.5 so aspect changes from1/2 to2/3, relatively wider.",
+      "bounded_model": "(Fraction(1, 2), Fraction(2, 3))"
+    },
+    {
+      "number": 60,
+      "id": 72854,
+      "answer": "Pendekkan leher sesuai pengamatan sambil menjaga ukuran badan, kemudian periksa kembali.",
+      "key": "A",
+      "reason": "Alter only excessive neck height while preserving observed correct body, recheck relation."
+    },
+    {
+      "number": 89,
+      "id": 72856,
+      "answer": "1½, 3¾, dan 3¾ petak.",
+      "key": "C",
+      "reason": "Scale9/12=3/4 maps 2,5,5 to1.5,3.75,3.75 sum9.",
+      "bounded_model": "(Fraction(3, 2), Fraction(15, 4), Fraction(15, 4))"
+    },
+    {
+      "number": 90,
+      "id": 72858,
+      "answer": "Dua, tidak ada sisa.",
+      "key": "A",
+      "reason": "Fixed gaps and margins7 leave14, original sum7, largest integer2, exact fit.",
+      "bounded_model": "(2, 0)"
+    },
+    {
+      "number": 91,
+      "id": 72860,
+      "answer": "P saja.",
+      "key": "B",
+      "reason": "P ratio3:6=1:2 and sum9≤10; Q ratio wrong, R sum12 too tall.",
+      "bounded_model": "['P']"
+    },
+    {
+      "number": 92,
+      "id": 72862,
+      "answer": "Dua, setelah diputar sehingga lebar enam dan tinggi 14.",
+      "key": "D",
+      "reason": "Scale2 rotated6×14 fits 10×15, nonrotated14×6 fails; scale3 neither orientation fits.",
+      "bounded_model": "[(1, False), (1, True), (2, True)]"
+    },
+    {
+      "number": 93,
+      "id": 72864,
+      "answer": "A dan C.",
+      "key": "D",
+      "reason": "A both1.5,C both0.75; B factors2 and1.8 different.",
+      "bounded_model": "['A', 'C']"
+    },
+    {
+      "number": 94,
+      "id": 72866,
+      "answer": "1½, sisa satu petak.",
+      "key": "C",
+      "reason": "Margins and gaps6, original10; factor1.5 gives21, one spare; factor2 gives26 fails.",
+      "bounded_model": "(Fraction(3, 2), Fraction(1, 1))"
+    },
+    {
+      "number": 95,
+      "id": 72868,
+      "answer": "A–B, lalu B–C.",
+      "key": "D",
+      "reason": "A/B differs only head size; B/C differs only head color while size large.",
+      "bounded_model": "([('A', 'B')], [('B', 'C')])"
+    },
+    {
+      "number": 96,
+      "id": 72870,
+      "answer": "Hiasan tiga petak; tepi atas dan bawah masing-masing ½ petak.",
+      "key": "C",
+      "reason": "Scale3/4 gives decoration3 and total height9; centered in10 leaves0.5 each.",
+      "bounded_model": "(Fraction(3, 1), Fraction(1, 2))"
+    },
+    {
+      "number": 97,
+      "id": 72872,
+      "answer": "Dua petak; faktor ½.",
+      "key": "C",
+      "reason": "Remaining width15−6−5−2=2 for second, factor1/2.",
+      "bounded_model": "(2, Fraction(1, 2))"
+    },
+    {
+      "number": 98,
+      "id": 72874,
+      "answer": "A menjadi lima dan B delapan, dua-duanya bertambah dua tetapi rasio berubah.",
+      "key": "D",
+      "reason": "Add2 to both yields5:8 vs3:6, a counterexample to guaranteed invariance.",
+      "bounded_model": "True"
+    },
+    {
+      "number": 99,
+      "id": 72876,
+      "answer": "Tujuannya berbeda; kemiripan dinilai pada sketsa pengamatan, pilihan penekanan perlu ditelaah sesuai tujuan ilustrasi.",
+      "key": "C",
+      "reason": "Observation and expressive illustration have differing goals; evaluate proportion relative to purpose."
+    },
+    {
+      "number": 100,
+      "id": 72878,
+      "answer": "Tidak; ruang isi 10×10, sedangkan hasil 8×12 atau 12×8.",
+      "key": "D",
+      "reason": "Usable width/height each10 after margins; doubled8×12 or12×8 fail one dimension each.",
+      "bounded_model": "[False, False]"
+    }
+  ]
+}

@@ -1,1231 +1,1143 @@
-# Cerita pengalaman pendek — kelas 4 SD
+# Cerita pengalaman pendek — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 50 ID telah diperiksa melalui paket sumber sebelumnya dan 50 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
 
-“Mila takes a banana to school. She eats it at break.” It merujuk ...
+## 1. Mudah — ID 35646
 
-A. the school
-B. Mila's friend
-C. the banana
-D. the break
+“Mila takes a banana to school. She eats it at break.” What does it mean in the second sentence?
 
-**Kunci: C.** Objek yang dibawa lalu dimakan ialah banana. It menghubungkan dua kalimat pada benda yang sama.
+- **A.** the school
+- **B.** Mila's friend
+- **C.** the banana
+- **D.** the break
 
-## 2. Mudah
+**Kunci: C.** It menggantikan banana, benda yang dibawa Mila dan kemudian dimakan. At break memberi waktu, bukan benda.
+
+## 2. Mudah — ID 35652
 
 Perhatikan cerita bergambar. Benda apa yang dibuka Beni ketika hujan mulai turun?
 
 
-![Ilustrasi soal](gambar/002-1.png)
+![Ilustrasi soal](gambar/07-umbrella-story.png)
 
 
 
-A. a book
-B. an umbrella
-C. a window
-D. a school bag
+- **A.** a book
+- **B.** an umbrella
+- **C.** a window
+- **D.** a school bag
 
 **Kunci: B.** Panel B menyatakan He opens his umbrella dan memperlihatkan payung terbuka. Tiga benda lain bukan yang dibuka pada cerita.
 
-## 3. Mudah
+## 3. Mudah — ID 35656
 
 “Piko is my cat. Piko sleeps in a basket.” Where does Piko sleep?
 
-A. on a chair
-B. beside a pond
-C. under a desk
-D. in a basket
+- **A.** on a chair
+- **B.** beside a pond
+- **C.** under a desk
+- **D.** in a basket
 
 **Kunci: D.** In a basket memberi tempat tidur Piko. Teks tidak menyatakan kebiasaan kucing lain.
 
-## 4. Mudah
+## 4. Mudah — ID 35658
 
 “The children clean the table after lunch.” Yang dibersihkan ialah ...
 
-A. the window
-B. the shoes
-C. the table
-D. the floor
+- **A.** the window
+- **B.** the shoes
+- **C.** the table
+- **D.** the floor
 
 **Kunci: C.** Clean diikuti objek the table. After lunch memberi waktu, bukan benda yang dibersihkan.
 
-## 5. Mudah
+## 5. Mudah — ID 35662
 
 “I have a blue box. My crayons are inside.” Di mana krayon penutur?
 
-A. beside the blue box
-B. inside the blue box
-C. outside the classroom
-D. under a different box
+- **A.** beside the blue box
+- **B.** inside the blue box
+- **C.** outside the classroom
+- **D.** under a different box
 
 **Kunci: B.** Inside merujuk bagian dalam box yang baru diperkenalkan. Tidak ada kotak kedua atau ruang kelas pada stimulus.
 
-## 6. Mudah
+## 6. Mudah — ID 35668
 
 “Rafi feeds the fish every morning.” Hewan yang diberi makan ialah ...
 
-A. rabbits
-B. cats
-C. birds
-D. fish
+- **A.** rabbits
+- **B.** cats
+- **C.** birds
+- **D.** fish
 
 **Kunci: D.** Fish ialah ikan. Feeds menyatakan kegiatan memberi makan dan morning waktunya.
 
-## 7. Mudah
+## 7. Mudah — ID 35670
 
-“The kite is stuck in a tree. Dad helps me get it.” It merujuk ...
+“The toy kite is stuck on a shelf. Dad helps me get it.” What does it refer to?
 
-A. the tree
-B. Dad
-C. another child
-D. the kite
+- **A.** the shelf
+- **B.** Dad
+- **C.** another child
+- **D.** the toy kite
 
-**Kunci: D.** Benda yang tersangkut dan hendak diambil ialah kite. Tree menjadi tempat tersangkutnya, bukan benda yang diambil.
+**Kunci: D.** Benda yang tersangkut dan diambil ialah toy kite. Shelf adalah tempat, bukan benda yang menjadi acuan it.
 
-## 8. Mudah
+## 8. Mudah — ID 35674
 
 “Nala reads a funny story. She laughs.” Funny story berarti ...
 
-A. cerita yang belum ditulis
-B. cerita sedih
-C. cerita menakutkan
-D. cerita lucu
+- **A.** cerita yang belum ditulis
+- **B.** cerita sedih
+- **C.** cerita menakutkan
+- **D.** cerita lucu
 
 **Kunci: D.** Funny pada konteks ini lucu, sesuai tindakan laughs atau tertawa. Bukan berarti buku belum selesai dibuat.
 
-## 9. Mudah
+## 9. Mudah — ID 35680
 
 “Bimo is looking for his cap. It is under the chair.” Where is the cap?
 
-A. behind the door
-B. under the chair
-C. on the chair
-D. inside the bag
+- **A.** behind the door
+- **B.** under the chair
+- **C.** on the chair
+- **D.** inside the bag
 
 **Kunci: B.** Kalimat kedua memberi tempat cap. Under berbeda dari on, dan tidak ada perubahan tempat pada teks.
 
-## 10. Mudah
+## 10. Mudah — ID 35684
 
 “Two birds sit on the fence. One bird flies away.” Berapa yang masih duduk di pagar?
 
-A. one
-B. two
-C. three
-D. none
+- **A.** one
+- **B.** two
+- **C.** three
+- **D.** none
 
 **Kunci: A.** Dari dua burung, satu terbang pergi sehingga satu tinggal. Jawaban menghitung yang masih duduk, bukan yang semula ada.
 
-## 11. Mudah
+## 11. Mudah — ID 35686
 
 Pada cerita payung, siapa dinyatakan tidak membawa umbrella?
 
 
-![Ilustrasi soal](gambar/011-1.png)
+![Ilustrasi soal](gambar/07-umbrella-story.png)
 
 
 
-A. both children
-B. Beni
-C. the teacher
-D. Nala
+- **A.** both children
+- **B.** Beni
+- **C.** the teacher
+- **D.** Nala
 
 **Kunci: D.** Panel C menyebut Nala has no umbrella. Beni justru membuka payung; tidak ada guru yang disebut dalam cerita.
 
-## 12. Mudah
+## 12. Mudah — ID 35690
 
-“Our team plants flowers beside the gate.” Apa yang ditanam?
+“Our team makes paper flowers for the display.” What does the team make?
 
-A. flowers
-B. grass only
-C. trees only
-D. vegetables only
+- **A.** paper flowers
+- **B.** paper trees
+- **C.** paper birds
+- **D.** paper boats
 
-**Kunci: A.** Flowers berarti bunga. Beside the gate memberi tempat menanam, bukan jenis tanaman lain.
+**Kunci: A.** Paper flowers berarti bunga dari kertas yang dibuat untuk pajangan. Teks tidak menyebut bentuk kertas lain.
 
-## 13. Mudah
+## 13. Mudah — ID 35692
 
-“The bag is heavy. Rani carries it with both hands.” Heavy berarti ...
+“The box is heavy. Rani carries it with both hands.” Heavy menjelaskan bahwa kotak itu ...
 
-A. kosong
-B. robek
-C. ringan
-D. berat
+- **A.** kosong
+- **B.** robek
+- **C.** ringan
+- **D.** berat
 
-**Kunci: D.** Heavy menjelaskan berat tas. Menggunakan kedua tangan mendukung konteks, tetapi tidak menetapkan tas robek atau kosong.
+**Kunci: D.** Heavy berarti berat. With both hands menyatakan cara Rani membawanya, bukan menunjukkan kotak pasti robek atau kosong.
 
-## 14. Mudah
+## 14. Mudah — ID 35698
 
 “I put my wet shoes outside. My dry shoes are inside.” Sepatu yang berada di luar ialah ...
 
-A. all shoes
-B. wet shoes
-C. no shoes
-D. dry shoes
+- **A.** all shoes
+- **B.** wet shoes
+- **C.** no shoes
+- **D.** dry shoes
 
 **Kunci: B.** Kalimat pertama menempatkan wet shoes di luar. Kalimat kedua membedakan dry shoes di dalam, sehingga keduanya tidak boleh digabung sebagai semua sepatu.
 
-## 15. Mudah
+## 15. Mudah — ID 35700
 
 “The bell rings. The children go back to class.” Ke mana anak-anak kembali?
 
-A. to the forest
-B. to the pool
-C. to class
-D. to the market
+- **A.** to the forest
+- **B.** to the pool
+- **C.** to class
+- **D.** to the market
 
 **Kunci: C.** Go back to class menunjukkan kembali ke kelas setelah bel berbunyi. Tempat lain tidak disebut sebagai tujuan.
 
-## 16. Mudah
+## 16. Mudah — ID 71560
 
-Yesterday our class visited a small book room. A helper showed us a shelf of animal stories. I chose one about a turtle. We read quietly and returned the books before leaving. Kata bantu: yesterday = kemarin; chose = memilih; returned = mengembalikan.
+Yesterday, our class visited the book room. Today we are drawing pictures of the visit. When did the visit take place?
 
-When did the visit happen?
+- **A.** today
+- **B.** yesterday
+- **C.** tomorrow
+- **D.** next week
 
-A. next week
-B. yesterday
-C. tomorrow
-D. every Sunday only
+**Kunci: B.** Yesterday menunjukkan waktu kemarin, sedangkan kegiatan today adalah menggambar.
 
-**Kunci: B.** Yesterday menunjukkan kunjungan yang sudah terjadi kemarin, berbeda dari waktu mendatang pada pilihan.
+## 17. Mudah — ID 71562
 
-## 17. Mudah
+At the book room, Miss Lee read us a story about a lost turtle. Afterwards we drew a picture of the animal. What was the story about?
 
-Yesterday our class visited a small book room. A helper showed us a shelf of animal stories. I chose one about a turtle. We read quietly and returned the books before leaving. Kata bantu: yesterday = kemarin; chose = memilih; returned = mengembalikan.
+- **A.** a rabbit
+- **B.** a turtle
+- **C.** a bird
+- **D.** a fish
 
-What kind of stories were on the shelf?
+**Kunci: B.** Cerita secara langsung menyebut a lost turtle, kura-kura yang tersesat.
 
-A. football rules only
-B. animal stories
-C. shopping lists only
-D. train timetables
+## 18. Mudah — ID 71564
 
-**Kunci: B.** Helper menunjukkan shelf of animal stories, sehingga topik buku adalah hewan.
+Sam opened his book and chose a short animal story. What does chose mean here?
 
-## 18. Mudah
+- **A.** membaca dengan keras
+- **B.** mengembalikan
+- **C.** meminjamkan
+- **D.** memilih
 
-Yesterday our class visited a small book room. A helper showed us a shelf of animal stories. I chose one about a turtle. We read quietly and returned the books before leaving. Kata bantu: yesterday = kemarin; chose = memilih; returned = mengembalikan.
+**Kunci: D.** Chose adalah bentuk lampau dari choose, artinya memilih.
 
-What animal was in the speaker's chosen story?
+## 19. Mudah — ID 71566
 
-A. a horse
-B. a tiger
-C. a bird
-D. a turtle
+We sat on the mat in the library. Our teacher read a funny story to us. Where did we sit?
 
-**Kunci: D.** Buku yang dipilih pembicara disebut about a turtle, yaitu kura-kura.
+- **A.** on the bookshelf
+- **B.** under the desk
+- **C.** on the mat
+- **D.** beside the school gate
 
-## 19. Mudah
+**Kunci: C.** Cerita menyebut on the mat, di atas tikar.
 
-Yesterday our class visited a small book room. A helper showed us a shelf of animal stories. I chose one about a turtle. We read quietly and returned the books before leaving. Kata bantu: yesterday = kemarin; chose = memilih; returned = mengembalikan.
+## 20. Mudah — ID 71568
 
-How did the class read?
+We borrowed two books and read them at the table. Before we went home, we returned them to the helper. What did we do before going home?
 
-A. while running outside
-B. without any books
-C. quietly
-D. while shouting together
+- **A.** We bought two more books.
+- **B.** We took the table home.
+- **C.** We left before reading.
+- **D.** We returned the books.
 
-**Kunci: C.** Keterangan quietly menyebut membaca dengan tenang; pilihan lain menambahkan cara yang tidak sesuai cerita.
+**Kunci: D.** Before we went home menempatkan pengembalian buku sebelum pulang.
 
-## 20. Mudah
+## 21. Mudah — ID 71570
 
-Yesterday our class visited a small book room. A helper showed us a shelf of animal stories. I chose one about a turtle. We read quietly and returned the books before leaving. Kata bantu: yesterday = kemarin; chose = memilih; returned = mengembalikan.
+Last Saturday I painted a card for my grandfather. He smiled when I gave it to him. Who received the card?
 
-What happened before leaving?
+- **A.** my teacher
+- **B.** my brother
+- **C.** my aunt
+- **D.** my grandfather
 
-A. They hid the books.
-B. They left every book outside.
-C. They bought the whole shelf.
-D. They returned the books.
+**Kunci: D.** For my grandfather menetapkan penerima, dan him merujuk kepada grandfather.
 
-**Kunci: D.** Kalimat akhir menempatkan pengembalian buku sebelum meninggalkan tempat, tanpa pembelian atau penyembunyian.
+## 22. Mudah — ID 71572
 
-## 21. Mudah
+On Sunday, I made a card with a blue star and a red border. What colour was the border?
 
-Last Sunday I made a birthday card for my aunt. I drew a yellow flower and wrote her name. My brother helped with the envelope. We gave the card to her after lunch. Kata bantu: made = membuat; drew = menggambar; gave = memberikan.
+- **A.** blue
+- **B.** green
+- **C.** yellow
+- **D.** red
 
-Who was the card for?
+**Kunci: D.** Blue menerangkan star; red menerangkan border atau tepi kartu.
 
-A. the speaker's brother
-B. every teacher
-C. a bus driver
-D. the speaker's aunt
+## 23. Mudah — ID 71574
 
-**Kunci: D.** Frasa for my aunt menjelaskan penerima kartu, bukan orang yang membantu membuat amplop.
+Yesterday I made a paper kite with my sister. She helped me draw a star on it. Who helped me?
 
-## 22. Mudah
+- **A.** my father
+- **B.** my friend
+- **C.** my sister
+- **D.** my teacher
 
-Last Sunday I made a birthday card for my aunt. I drew a yellow flower and wrote her name. My brother helped with the envelope. We gave the card to her after lunch. Kata bantu: made = membuat; drew = menggambar; gave = memberikan.
+**Kunci: C.** With my sister diikuti She menjelaskan bahwa saudara perempuan membantu.
 
-What colour was the flower?
+## 24. Mudah — ID 71576
 
-A. blue
-B. white
-C. purple
-D. yellow
+We finished our cards before lunch. We gave them to our teacher after lunch. When did we give the cards?
 
-**Kunci: D.** Warna bunga secara langsung disebut yellow.
+- **A.** before lunch
+- **B.** before we made the cards
+- **C.** after lunch
+- **D.** the next morning
 
-## 23. Mudah
+**Kunci: C.** After lunch berarti setelah makan siang, saat kartu diberikan.
 
-Last Sunday I made a birthday card for my aunt. I drew a yellow flower and wrote her name. My brother helped with the envelope. We gave the card to her after lunch. Kata bantu: made = membuat; drew = menggambar; gave = memberikan.
+## 25. Mudah — ID 71578
 
-Who helped with the envelope?
+Last Sunday, I painted a flower on a card and wrote, “Happy Birthday, Aunt May!” My aunt liked it. Which title fits this story?
 
-A. the whole class
-B. the aunt alone
-C. the speaker's brother
-D. a neighbour
+- **A.** A Game at School
+- **B.** A Visit to the Library
+- **C.** A Birthday Card for Aunt May
+- **D.** A Day at the Beach
 
-**Kunci: C.** Cerita menyebut brother sebagai pembantu bagian amplop, bukan pembuat seluruh kartu.
+**Kunci: C.** Judul menyebut kartu ulang tahun dan penerima sesuai kejadian.
 
-## 24. Mudah
+## 26. Mudah — ID 71580
 
-Last Sunday I made a birthday card for my aunt. I drew a yellow flower and wrote her name. My brother helped with the envelope. We gave the card to her after lunch. Kata bantu: made = membuat; drew = menggambar; gave = memberikan.
+After music class, Jo put the drum away and closed the cupboard. Which instrument was mentioned?
 
-When was the card given?
+- **A.** a piano
+- **B.** a drum
+- **C.** a guitar
+- **D.** a flute
 
-A. before it was made
-B. before breakfast
-C. after lunch
-D. next Friday
+**Kunci: B.** Drum atau drum merupakan alat musik yang disimpan Jo.
 
-**Kunci: C.** After lunch menempatkan pemberian kartu sesudah makan siang pada hari yang diceritakan.
+## 27. Mudah — ID 71582
 
-## 25. Mudah
+Hana picked up the crayons and put them in a blue box. Where did the crayons go?
 
-Last Sunday I made a birthday card for my aunt. I drew a yellow flower and wrote her name. My brother helped with the envelope. We gave the card to her after lunch. Kata bantu: made = membuat; drew = menggambar; gave = memberikan.
+- **A.** under the chair
+- **B.** in the blue box
+- **C.** on the reading shelf
+- **D.** in her lunch bag
 
-Which title fits?
+**Kunci: B.** Put them in a blue box menjelaskan lokasi krayon setelah dirapikan.
 
-A. My Aunt Makes Every Envelope
-B. Every Pupil Buys a Flower
-C. A Birthday Card for My Aunt
-D. A Trip to the Station
+## 28. Mudah — ID 71584
 
-**Kunci: C.** Judul pertama merangkum objek dan penerima utama tanpa mengubah peran tokoh atau menambah perjalanan.
+Paul collected the pieces of paper from his desk. What did he collect?
 
-## 26. Mudah
+- **A.** paint brushes
+- **B.** pencil cases
+- **C.** story books
+- **D.** pieces of paper
 
-After art class, three friends cleaned their table. Hana put the crayons in a box. Paul collected the clean paper. Erin wiped the table with the teacher's help. They checked the floor before returning to their seats. Kata bantu: collected = mengumpulkan; wiped = mengelap.
+**Kunci: D.** Collected berarti mengumpulkan; benda yang dikumpulkan ialah pieces of paper.
 
-How many friends are named?
+## 29. Mudah — ID 71586
 
-A. two
-B. three
-C. six
-D. four
+The teacher gave Erin a clean cloth. Erin wiped the table with it. What did Erin use?
 
-**Kunci: B.** Tiga teman yang disebut ialah Hana, Paul, dan Erin; guru membantu tetapi bukan teman keempat pada kategori yang ditanyakan.
+- **A.** a brush
+- **B.** a pencil
+- **C.** a book
+- **D.** a cloth
 
-## 27. Mudah
+**Kunci: D.** It merujuk cloth yang diberikan guru, digunakan untuk mengelap meja.
 
-After art class, three friends cleaned their table. Hana put the crayons in a box. Paul collected the clean paper. Erin wiped the table with the teacher's help. They checked the floor before returning to their seats. Kata bantu: collected = mengumpulkan; wiped = mengelap.
+## 30. Mudah — ID 71588
 
-Who put crayons in a box?
+After art class, we cleaned the tables and put away our tools. Finally, we went back to our seats. What did we do last?
 
-A. every visitor
-B. Hana
-C. Erin
-D. Paul
+- **A.** We cleaned the tables.
+- **B.** We put away our tools.
+- **C.** We started art class.
+- **D.** We went back to our seats.
 
-**Kunci: B.** Tugas memasukkan krayon secara langsung dipasangkan dengan Hana.
+**Kunci: D.** Finally memperkenalkan kejadian terakhir, yaitu kembali ke tempat duduk.
 
-## 28. Mudah
+## 31. Sedang — ID 35704
 
-After art class, three friends cleaned their table. Hana put the crayons in a box. Paul collected the clean paper. Erin wiped the table with the teacher's help. They checked the floor before returning to their seats. Kata bantu: collected = mengumpulkan; wiped = mengelap.
+“Mila has no red paper. Beni gives her one red sheet. Mila makes a flower.” What does Beni do to help?
 
-What did Paul collect?
+- **A.** membuat bunga sebelum Mila mendapat bahan
+- **B.** memberikan kertas merah yang dibutuhkan Mila
+- **C.** mengambil seluruh bunga Mila
+- **D.** mengganti kegiatan menjadi membaca
 
-A. dirty plates
-B. every school bag
-C. toy cars
-D. clean paper
+**Kunci: B.** Mila tidak mempunyai kertas merah. Beni memberinya satu lembar sehingga Mila bisa membuat bunga. Teks tidak mengatakan bahwa Beni membuat bunganya.
 
-**Kunci: D.** Paul mengumpulkan clean paper, bukan benda lain pada pilihan.
+## 32. Sedang — ID 35710
 
-## 29. Mudah
+“This is Tia's paper flower. She puts it on the shelf.” Apa yang ditunjuk it?
 
-After art class, three friends cleaned their table. Hana put the crayons in a box. Paul collected the clean paper. Erin wiped the table with the teacher's help. They checked the floor before returning to their seats. Kata bantu: collected = mengumpulkan; wiped = mengelap.
+- **A.** the shelf
+- **B.** Tia
+- **C.** the paper flower
+- **D.** another flower
 
-Who helped Erin?
+**Kunci: C.** Paper flower telah diperkenalkan pada kalimat pertama. It merujuk bunga kertas yang diletakkan di rak, sedangkan Tia pelaku.
 
-A. a driver
-B. an aunt
-C. a shopkeeper
-D. the teacher
-
-**Kunci: D.** Bantuan guru disebut pada tugas mengelap meja, sehingga peran pendampingnya jelas.
-
-## 30. Mudah
-
-After art class, three friends cleaned their table. Hana put the crayons in a box. Paul collected the clean paper. Erin wiped the table with the teacher's help. They checked the floor before returning to their seats. Kata bantu: collected = mengumpulkan; wiped = mengelap.
-
-What did they check before going back to their seats?
-
-A. the bus time
-B. the lunch menu
-C. every book title
-D. the floor
-
-**Kunci: D.** Pemeriksaan terakhir pada cerita ialah lantai sebelum kembali duduk.
-
-## 31. Sedang
-
-“Mila has no red paper. Beni gives her one red sheet. Mila makes a flower.” Peran Beni dalam kejadian itu ialah ...
-
-A. membuat bunga sebelum Mila mendapat kertas
-B. membantu menyediakan bahan yang belum dimiliki Mila
-C. mengambil semua bunga milik Mila
-D. mengganti kegiatan menjadi membaca
-
-**Kunci: B.** No red paper menunjukkan kekurangan bahan. Memberikan selembar merah membantu Mila membuat bunga; teks tidak menyatakan Beni mengerjakan seluruh bunga.
-
-## 32. Sedang
-
-“This is Tia’s bean plant. She waters it every morning.” Bean plant berarti tanaman kacang. Pada kalimat kedua, it merujuk ...
-
-A. the morning
-B. another gardener
-C. the bean plant
-D. Tia
-
-**Kunci: C.** Bean plant ialah tanaman yang baru diperkenalkan, lalu disiram Tia. Tidak ada pot lain pada stimulus sehingga rujukan it tidak perlu ditebak dari wadah tanaman.
-
-## 33. Sedang
+## 33. Sedang — ID 35716
 
 “Beni borrows a storybook from Rina. He puts it in his bag.” Siapa peminjam dan apa yang dimasukkan ke tas?
 
-A. Rina; the storybook
-B. Beni; the storybook
-C. Beni; an empty bag
-D. Rina; Beni’s bag
+- **A.** Rina; the storybook
+- **B.** Beni; the storybook
+- **C.** Beni; an empty bag
+- **D.** Rina; Beni’s bag
 
 **Kunci: B.** Beni melakukan borrows sehingga ia peminjam. It merujuk storybook; his bag tas Beni dalam rangkaian kalimat itu.
 
-## 34. Sedang
+## 34. Sedang — ID 35718
 
 Lihat panel B dan D cerita payung. Kata it pada “They walk together under it” menunjuk ...
 
 
-![Ilustrasi soal](gambar/034-1.png)
+![Ilustrasi soal](gambar/07-umbrella-story.png)
 
 
 
-A. gerbang sekolah yang ditinggalkan
-B. nama salah satu anak
-C. awan yang menjadi tempat berjalan
-D. payung yang telah dibuka Beni
+- **A.** gerbang sekolah yang ditinggalkan
+- **B.** nama salah satu anak
+- **C.** awan yang menjadi tempat berjalan
+- **D.** payung yang telah dibuka Beni
 
 **Kunci: D.** Panel B memperkenalkan payung terbuka, dan D memperlihatkan dua anak berjalan di bawahnya. It merujuk payung, sedangkan they mencakup kedua anak.
 
-## 35. Sedang
+## 35. Sedang — ID 35720
 
-“Sari puts a bowl under the tap. She fills it with water. Then she carries it to the plants.” Urutan yang didukung ialah ...
+“Sari puts a paper flower in a vase. She carries the vase to the desk. Then she adds a small label.” Mana urutan yang tepat?
 
-A. mengisi wadah, mengosongkannya, lalu membawa ke tanaman
-B. menyiapkan wadah, membawa ke tanaman, baru mengisi air
-C. menyiapkan wadah, mengisi air, membawa ke tanaman
-D. membawa wadah ke tanaman, menyiapkan di keran, lalu mengisi air
+- **A.** menambah label, membawa vas, memasukkan bunga
+- **B.** membawa vas, menambah label, lalu memasukkan bunga
+- **C.** memasukkan bunga kertas ke vas, membawa vas ke meja, menambah label
+- **D.** memasukkan bunga, menambah label, lalu membawa vas
 
-**Kunci: C.** It pada dua tahap mengacu bowl. Then menempatkan membawa ke tanaman sesudah wadah diisi, bukan sebelum semua proses.
+**Kunci: C.** Kalimat pertama memasukkan bunga ke vas; kalimat kedua membawa vas ke meja. Then menempatkan penambahan label setelah kedua kegiatan itu.
 
-## 36. Sedang
+## 36. Sedang — ID 35724
 
-“Rafi is ready for the walk. He has a hat and water, but no raincoat.” Barang mana belum ada pada Rafi menurut teks?
+“Rafi has a hat and a bottle of water, but no raincoat.” Which item is missing?
 
-A. all three items
-B. a hat
-C. a raincoat
-D. water
+- **A.** a hat
+- **B.** water
+- **C.** a raincoat
+- **D.** all three items
 
-**Kunci: C.** But no raincoat membedakan kekurangan dari dua barang yang sudah dibawa. Ready pada kalimat awal tidak menghapus rincian eksplisit barang yang belum ada.
+**Kunci: C.** But no raincoat menyebut barang yang belum ada. Hat dan water sudah dibawa menurut teks.
 
-## 37. Sedang
+## 37. Sedang — ID 35726
 
-“The toy is not broken. Its battery is empty.” Empty diberi arti habis. Simpulan mana sesuai?
+“The toy is not broken. Its battery is empty.” Pilih laporan yang tepat.
 
-A. semua bagian mainan harus dibuang
-B. baterai penuh dan mainan tidak pernah dipakai
-C. mainan pasti pecah karena tidak berjalan
-D. mainan tidak dinyatakan rusak; daya baterainya habis
+- **A.** semua bagian mainan harus dibuang
+- **B.** daya baterai penuh dan tidak pernah digunakan
+- **C.** mainan pasti pecah karena tidak bergerak
+- **D.** mainan tidak disebut rusak, tetapi daya baterainya habis
 
-**Kunci: D.** Teks menyangkal broken dan memberi masalah khusus baterai. Tidak berfungsi karena daya habis berbeda dari kepastian kerusakan badan mainan.
+**Kunci: D.** Not broken menyangkal kerusakan. Empty pada battery berarti dayanya habis. Kalimat tidak menetapkan bagian lain rusak.
 
-## 38. Sedang
+## 38. Sedang — ID 35730
 
-“Bimo looks in the blue box for the scissors. The scissors are in the red box.” Pernyataan mana benar?
+“Bimo looks in the blue box for a pencil. The pencil is in the red box.” What can we tell?
 
-A. kotak biru pasti tidak berisi benda apa pun
-B. Bimo sudah mencari di kotak yang benar
-C. gunting berada di dua kotak sekaligus
-D. tempat dicari Bimo berbeda dari letak gunting
+- **A.** kotak biru pasti kosong dari semua benda
+- **B.** Bimo sudah mencari di kotak yang benar
+- **C.** pensil berada dalam dua kotak sekaligus
+- **D.** Bimo mencari di kotak berbeda dari tempat pensil berada
 
-**Kunci: D.** Kalimat pertama tindakan mencari, kedua fakta lokasi. Mencari di satu tempat belum membuktikan benda berada di sana atau bahwa kotaknya kosong dari segala benda.
+**Kunci: D.** Looking in the blue box menyatakan tindakan mencari, tetapi lokasi sebenarnya in the red box. Tidak ada informasi bahwa seluruh isi kotak biru kosong.
 
-## 39. Sedang
+## 39. Sedang — ID 35734
 
-“First the children pick up leaves. Then they put the leaves in a basket. Finally they clean the path.” Kata finally memberi tahu ...
+“First, the children read a story. Then, they draw one scene. Finally, they put the pictures on a shelf.” What does finally introduce?
 
-A. membersihkan jalur adalah tahap terakhir yang disebut
-B. keranjang menjadi benda yang pertama dibuang
-C. mengumpulkan daun harus dilakukan sesudah semua tahap
-D. tidak ada urutan tindakan pada teks
+- **A.** tahap terakhir: meletakkan gambar di rak
+- **B.** tahap pertama: membaca cerita
+- **C.** tahap setelah semua gambar dibuang
+- **D.** keterangan tanpa urutan
 
-**Kunci: A.** Finally menandai akhir rangkaian. First dan then menjaga dua tahap sebelumnya; tidak ada instruksi membuang keranjang.
+**Kunci: A.** Finally menandai langkah terakhir yang disebut. First dan then memberi langkah sebelumnya.
 
-## 40. Sedang
+## 40. Sedang — ID 35736
 
 “The sun is hot. Nala moves her chair into the shade.” Shade berarti tempat teduh. Hubungan yang paling didukung ialah ...
 
-A. Nala memindahkan kursi sebelum ada matahari panas
-B. Nala memilih tempat teduh ketika matahari terasa panas
-C. Nala tetap duduk di tempat semula tanpa memindahkan kursi
-D. Nala memindahkan kursi agar semakin terpapar panas
+- **A.** Nala memindahkan kursi sebelum ada matahari panas
+- **B.** Nala memilih tempat teduh ketika matahari terasa panas
+- **C.** Nala tetap duduk di tempat semula tanpa memindahkan kursi
+- **D.** Nala memindahkan kursi agar semakin terpapar panas
 
 **Kunci: B.** Kondisi panas lebih dahulu disebut, lalu Nala memindah kursi into the shade atau ke tempat teduh. Kunci mempertahankan kedua keadaan dan arahnya, tanpa membalik urutan atau mengatakan kursi tidak dipindahkan.
 
-## 41. Sedang
+## 41. Sedang — ID 35740
 
 “I can see a small boat. Two people are in it.” Pernyataan mana sesuai?
 
-A. teks sudah menyebut nama kedua penumpangnya
-B. dua orang berada di luar perahu yang dilihat
-C. dua orang berada di perahu yang dilihat
-D. perahu itu tidak berpenumpang
+- **A.** teks sudah menyebut nama kedua penumpangnya
+- **B.** dua orang berada di luar perahu yang dilihat
+- **C.** dua orang berada di perahu yang dilihat
+- **D.** perahu itu tidak berpenumpang
 
 **Kunci: C.** It merujuk boat dan two people penumpang yang disebut. Ukuran small tidak menghapus jumlah orang yang secara jelas ada di dalamnya.
 
-## 42. Sedang
+## 42. Sedang — ID 35742
 
-“Rina cannot find her eraser. Nino says, ‘You can use mine.’” Mine pada ucapan Nino ialah ...
+“Rina cannot find her eraser. Nino says, ‘You can use mine.’” Apa arti mine pada ucapan Nino?
 
-A. pensil Nino yang baru dipinjam Rina
-B. penghapus guru yang sudah diberikan kepada Rina
-C. penghapus Rina yang sudah dipastikan ditemukan
-D. penghapus milik Nino
+- **A.** pensil Nino
+- **B.** penghapus guru
+- **C.** penghapus Rina yang sudah ditemukan
+- **D.** penghapus milik Nino
 
-**Kunci: D.** Benda yang dibutuhkan eraser sehingga mine menggantikan my eraser dalam ucapan Nino. Teks menawarkan miliknya, bukan memastikan penghapus Rina telah ditemukan.
+**Kunci: D.** Mine menggantikan my eraser karena benda yang dibicarakan sebelumnya adalah eraser. Nino menawarkan miliknya; penghapus Rina belum dinyatakan ditemukan.
 
-## 43. Sedang
+## 43. Sedang — ID 35746
 
-“Tia draws a bird. She wants a blue wing, but her blue pencil is missing.” Masalah yang dihadapi Tia ialah ...
+“Tia draws a bird. She wants a blue wing, but her blue pencil is missing.” Apa masalah Tia menurut teks?
 
-A. ia tidak ingin menggambar burung
-B. alat warna yang dibutuhkan belum ditemukan
-C. semua pensil hilang dari kelas
-D. burung tidak memiliki sayap pada cerita
+- **A.** ia tidak ingin menggambar burung
+- **B.** pensil biru yang dibutuhkan belum ditemukan
+- **C.** semua pensil dari kelas hilang
+- **D.** burung yang digambar tidak mempunyai sayap
 
-**Kunci: B.** Wants a blue wing memberi tujuan, missing blue pencil hambatan khusus. Teks tidak menyatakan seluruh alat hilang atau Tia meninggalkan keinginannya.
+**Kunci: B.** Wants a blue wing menjelaskan tujuan, sedangkan blue pencil is missing hambatan. Teks tidak mengatakan semua alat hilang.
 
-## 44. Sedang
+## 44. Sedang — ID 35750
 
-“The puppy follows Rafi to the gate. Rafi stops there and waits.” There merujuk ...
+“The toy train stops at the star. A small ball is there, too.” Where is the ball?
 
-A. the gate
-B. the puppy's name
-C. a different street
-D. the place of yesterday's picnic
+- **A.** at the star
+- **B.** inside another train
+- **C.** at yesterday's picnic
+- **D.** at an unnamed place
 
-**Kunci: A.** Gate ialah tempat terakhir yang menjadi tujuan gerak. There melanjutkan lokasi itu tanpa memperkenalkan tempat baru.
+**Kunci: A.** There merujuk posisi star yang disebut pada kalimat pertama. Bola berada di tempat yang sama dengan tanda berhenti kereta mainan.
 
-## 45. Sedang
+## 45. Sedang — ID 35754
 
 “Beni wants to play outside. The rain is heavy, so he stays inside.” So paling dekat menghubungkan ...
 
-A. Beni pulang sebelum ia mengetahui cuaca
-B. Beni tetap bermain di luar meskipun hujan deras
-C. Beni tidak berminat bermain sehingga hujan tidak terkait pilihannya
-D. keadaan hujan dengan keputusan tinggal di dalam
+- **A.** Beni pulang sebelum ia mengetahui cuaca
+- **B.** Beni tetap bermain di luar meskipun hujan deras
+- **C.** Beni tidak berminat bermain sehingga hujan tidak terkait pilihannya
+- **D.** keadaan hujan dengan keputusan tinggal di dalam
 
 **Kunci: D.** Rain is heavy diikuti so he stays inside, sehingga hujan berkaitan keputusan tinggal di dalam. Kalimat awal tetap menyebut keinginan bermain di luar; tidak sama dengan tidak berminat atau tetap bermain di luar.
 
-## 46. Sedang
+## 46. Sedang — ID 71590
 
-During the art lesson, my green pencil broke. I asked our teacher for help. She let me use a spare green pencil. I finished the leaves on my picture and returned the spare pencil. My own broken pencil stayed in my case for my parent to check.
+During art class, my blue pencil was too short for me to hold easily. I asked my teacher for a spare pencil. She gave me one, and I finished the picture. What helped me finish it?
 
-What was the first problem?
+- **A.** a new picture from my friend
+- **B.** a different art lesson
+- **C.** a spare pencil from the teacher
+- **D.** the short pencil left unused
 
-A. the picture had no paper
-B. the class had no seats
-C. the speaker's green pencil broke
-D. the teacher lost every pencil
+**Kunci: C.** Masalah ditangani dengan pensil cadangan yang diberikan guru.
 
-**Kunci: C.** Masalah awal disebut pada kalimat pertama, bukan ketiadaan seluruh perlengkapan.
+## 47. Sedang — ID 71592
 
-## 47. Sedang
+I lent Jo my ruler. She lent me her yellow pencil. At the end of the lesson, we gave the things back. Who had Jo's pencil during the lesson?
 
-During the art lesson, my green pencil broke. I asked our teacher for help. She let me use a spare green pencil. I finished the leaves on my picture and returned the spare pencil. My own broken pencil stayed in my case for my parent to check.
+- **A.** Jo did the whole time.
+- **B.** the teacher
+- **C.** nobody
+- **D.** I did.
 
-How was the problem handled?
+**Kunci: D.** Jo meminjamkan pensil miliknya kepada pembicara; pembicara memegangnya selama pelajaran.
 
-A. the broken pencil repaired itself
-B. the speaker took a friend's pencil without asking
-C. the leaves were removed from every picture
-D. the teacher allowed a spare pencil to be used
+## 48. Sedang — ID 71594
 
-**Kunci: D.** Pembicara meminta bantuan lalu menerima izin memakai pensil cadangan, sehingga bantuan dan izin menjadi bagian penyelesaian.
+My green pencil broke. Miss Rose gave me a spare one. I used it to finish the leaves on my drawing. What does it refer to?
 
-## 48. Sedang
+- **A.** the broken pencil
+- **B.** the spare pencil
+- **C.** the drawing
+- **D.** Miss Rose
 
-During the art lesson, my green pencil broke. I asked our teacher for help. She let me use a spare green pencil. I finished the leaves on my picture and returned the spare pencil. My own broken pencil stayed in my case for my parent to check.
+**Kunci: B.** It dalam kalimat terakhir menunjuk pensil cadangan yang baru diterima dan digunakan.
 
-Which pencil was returned?
+## 49. Sedang — ID 71596
 
-A. every pencil in the class
-B. the spare pencil
-C. a red pencil not mentioned
-D. the speaker's broken pencil
+Ben borrowed a red pencil from Tia because his own red pencil was missing. He returned Tia's pencil after colouring. Which fact is true at the end?
 
-**Kunci: B.** Spare pencil yang dipinjam digunakan lalu dikembalikan, sedangkan pensil rusak tetap di tempat pensil pembicara.
+- **A.** Ben kept Tia's pencil.
+- **B.** Tia got her pencil back.
+- **C.** Ben found his missing pencil.
+- **D.** Tia borrowed Ben's pencil.
 
-## 49. Sedang
+**Kunci: B.** Teks menyebut pengembalian pensil Tia; nasib pensil Ben sendiri belum disebut ditemukan.
 
-During the art lesson, my green pencil broke. I asked our teacher for help. She let me use a spare green pencil. I finished the leaves on my picture and returned the spare pencil. My own broken pencil stayed in my case for my parent to check.
+## 50. Sedang — ID 71598
 
-Where was the broken pencil at the end?
+I forgot my notebook at home. My teacher let me write on a spare sheet, and I copied the work into my notebook that evening. What does the story tell us?
 
-A. inside the finished picture
-B. in the speaker's case
-C. in the teacher's spare box
-D. on every friend's desk
+- **A.** I used a sheet at school and copied the work into my notebook later.
+- **B.** I found my notebook at school before class started.
+- **C.** The teacher copied all my work at home.
+- **D.** I did not do any work because I forgot the notebook.
 
-**Kunci: B.** Kalimat penutup secara tegas menyebut lokasi pensil milik sendiri yang rusak.
+**Kunci: A.** Ringkasan mempertahankan masalah, penggunaan lembar cadangan, dan penyalinan pada malam hari.
 
-## 50. Sedang
+## 51. Sedang — ID 71600
 
-During the art lesson, my green pencil broke. I asked our teacher for help. She let me use a spare green pencil. I finished the leaves on my picture and returned the spare pencil. My own broken pencil stayed in my case for my parent to check.
+Our group made five paper stars. We put two on the window and three on the wall. Later, one wall star was moved to the window. How many stars were on the window then?
 
-Which summary keeps the two pencils separate?
+- **A.** two
+- **B.** four
+- **C.** three
+- **D.** five
 
-A. A spare pencil helped finish the picture; the broken one stayed for a parent to check.
-B. Both pencils were thrown away.
-C. The broken pencil was returned as the spare.
-D. The speaker kept the spare forever.
+**Kunci: C.** Ada dua di jendela, lalu menerima satu dari dinding, jadi tiga pada jendela.
 
-**Kunci: A.** Ringkasan pertama mempertahankan kepemilikan serta nasib dua benda berbeda dan tidak menyamakan pensil cadangan dengan yang rusak.
+## 52. Sedang — ID 71602
 
-## 51. Sedang
+We made four paper birds on Monday and three more on Tuesday. On Wednesday, we gave two of them to another class. How many did our class have left?
 
-At our craft morning, we folded six paper birds. Two went on the class window and three on the reading shelf. One stayed on the teacher's desk. We did not make any more birds that day. Later, the teacher moved the desk bird to the shelf.
+- **A.** five
+- **B.** six
+- **C.** seven
+- **D.** nine
 
-How many paper birds were made?
+**Kunci: A.** Empat ditambah tiga menjadi tujuh; dua diberikan, tersisa lima pada kelas.
 
-A. seven
-B. five
-C. six
-D. twelve
+## 53. Sedang — ID 71604
 
-**Kunci: C.** Jumlah yang dibuat sejak awal enam dan cerita menegaskan tidak ada tambahan hari itu.
+Ria drew pictures on three cards. Ben wrote the words on them. The teacher put all three cards on the wall. Who added the written words?
 
-## 52. Sedang
+- **A.** Ben
+- **B.** Ria
+- **C.** the teacher
+- **D.** all three people together
 
-At our craft morning, we folded six paper birds. Two went on the class window and three on the reading shelf. One stayed on the teacher's desk. We did not make any more birds that day. Later, the teacher moved the desk bird to the shelf.
+**Kunci: A.** Wrote the words merupakan tugas Ben, sedangkan Ria menggambar dan guru memajang.
 
-How many birds were on the shelf after the move?
+## 54. Sedang — ID 71606
 
-A. four
-B. six
-C. three
-D. one
+On Friday, my picture was on the class noticeboard. On Monday, the teacher moved it to the reading corner. Where was the same picture on Monday?
 
-**Kunci: A.** Awalnya tiga di rak; satu dari meja dipindah ke rak, sehingga rak menjadi empat tanpa membuat benda baru.
+- **A.** on the noticeboard
+- **B.** in my school bag
+- **C.** on the teacher's desk
+- **D.** in the reading corner
 
-## 53. Sedang
+**Kunci: D.** It merujuk gambar yang sama, yang dipindah ke reading corner pada Senin.
 
-At our craft morning, we folded six paper birds. Two went on the class window and three on the reading shelf. One stayed on the teacher's desk. We did not make any more birds that day. Later, the teacher moved the desk bird to the shelf.
+## 55. Sedang — ID 71608
 
-What happened to the total number after the move?
+We planned to make eight cards. We made five before lunch and two after lunch. The teacher said we could finish the last one tomorrow. Which sentence describes what actually happened today?
 
-A. it stayed six
-B. it became seven
-C. it became five
-D. it became four
+- **A.** We made seven cards today.
+- **B.** We made all eight cards today.
+- **C.** We made one card today.
+- **D.** We planned only seven cards.
 
-**Kunci: A.** Pemindahan mengubah lokasi satu burung, bukan jumlah benda keseluruhan.
+**Kunci: A.** Pelaksanaan hari ini ialah 5+2=7. Kartu terakhir direncanakan besok, bukan sudah dibuat.
 
-## 54. Sedang
+## 56. Sedang — ID 71610
 
-At our craft morning, we folded six paper birds. Two went on the class window and three on the reading shelf. One stayed on the teacher's desk. We did not make any more birds that day. Later, the teacher moved the desk bird to the shelf.
+We wanted to show our drawing on the screen, but the screen did not work. Mrs Lee found a printed copy. We used the copy in our talk. What changed?
 
-Which birds stayed in the same stated place?
+- **A.** the way we showed the drawing
+- **B.** the topic of our talk
+- **C.** the names of our speakers
+- **D.** the day we drew the picture
 
-A. all three groups changed place
-B. the desk bird
-C. no bird stayed anywhere
-D. the two window birds
+**Kunci: A.** Pergantian screen ke printed copy mengubah media penayangan gambar, tidak menyatakan perubahan topik atau pembicara.
 
-**Kunci: D.** Cerita hanya memindahkan burung meja. Dua burung jendela tidak disebut dipindah dan tetap pada lokasi yang dinyatakan.
+## 57. Sedang — ID 71612
 
-## 55. Sedang
+Yesterday we planned to read outside, but it rained. The teacher moved the reading activity into the hall. Why did we read in the hall?
 
-At our craft morning, we folded six paper birds. Two went on the class window and three on the reading shelf. One stayed on the teacher's desk. We did not make any more birds that day. Later, the teacher moved the desk bird to the shelf.
+- **A.** because we forgot all the books
+- **B.** because every pupil went home
+- **C.** because the hall was closed
+- **D.** because it was raining
 
-Which sentence is not supported?
+**Kunci: D.** Hujan disebut sebagai keadaan yang menyebabkan kegiatan berpindah ke dalam aula.
 
-A. They made a new bird when moving the desk bird.
-B. Six birds were made.
-C. One bird left the teacher's desk.
-D. The shelf ended with four birds.
+## 58. Sedang — ID 71614
 
-**Kunci: A.** Perpindahan benda yang sama tidak sama dengan pembuatan baru; tiga fakta lain mengikuti catatan.
+We planned to sing two songs in the school hall. The hall was already in use, so we sang the same two songs in our classroom instead. What stayed the same?
 
-## 56. Sedang
+- **A.** the place of the show
+- **B.** the hall booking
+- **C.** all parts of the plan
+- **D.** the two songs
 
-Yesterday our group planned to show a picture on the screen. The screen did not work. The teacher found our printed copy, and we used it for the talk. The topic and the speakers stayed the same. Only the way of showing the picture changed.
+**Kunci: D.** Same two songs menyatakan lagu tetap; tempat berubah menjadi classroom.
 
-What part of the first plan did not work?
+## 59. Sedang — ID 71616
 
-A. the screen display
-B. the speaker's name
-C. the classroom floor
-D. the topic itself
+Our group wanted to draw a picture after reading a book. There was no large paper, so our teacher gave us two smaller sheets. We drew one scene across both sheets. Which report is right?
 
-**Kunci: A.** Gangguan yang disebut adalah layar tidak bekerja, bukan perubahan topik atau identitas pembicara.
+- **A.** We used one large sheet, as planned.
+- **B.** We drew two different stories.
+- **C.** We cancelled the drawing activity.
+- **D.** We used two smaller sheets for one picture.
 
-## 57. Sedang
+**Kunci: D.** Teks menyatakan satu gambar pada dua lembar yang lebih kecil, tanpa mengubah topik menjadi dua cerita.
 
-Yesterday our group planned to show a picture on the screen. The screen did not work. The teacher found our printed copy, and we used it for the talk. The topic and the speakers stayed the same. Only the way of showing the picture changed.
+## 60. Sedang — ID 71618
 
-What did the group use instead?
+A class note read, “Meet by the window.” The teacher later said, “Meet by the noticeboard; we need room for the display.” We followed the new message. Which sentence explains both messages?
 
-A. a bus timetable
-B. a different topic with no picture
-C. every pupil's lunch box
-D. a printed copy
+- **A.** The two notes named the same place.
+- **B.** The first note was written after the meeting.
+- **C.** The teacher cancelled the meeting when we arrived.
+- **D.** The first was our plan; the second gave a new place for the meeting.
 
-**Kunci: D.** Guru menemukan salinan cetak dan kelompok memakainya sebagai pengganti tampilan layar.
+**Kunci: D.** Catatan awal dan pembaruan mempunyai waktu serta fungsi berbeda. Tempat berubah, pertemuan tetap dilakukan.
 
-## 58. Sedang
+## 61. Sulit — ID 35762
 
-Yesterday our group planned to show a picture on the screen. The screen did not work. The teacher found our printed copy, and we used it for the talk. The topic and the speakers stayed the same. Only the way of showing the picture changed.
+Rina menemukan bola biru seperti gambar. Pesan Beni berbunyi “My lost ball is blue. It has a white star.” Ciri tambahan mana memperkuat kecocokan jika warna biru sudah diketahui?
 
-What stayed the same?
 
-A. no part of the plan
-B. the display method
-C. the working screen
-D. the topic and the speakers
+![Ilustrasi soal](gambar/revisi-eng3-baca-061-v1.png)
 
-**Kunci: D.** Kalimat cerita secara langsung mempertahankan topik dan pembicara, sementara cara menampilkan gambar berubah.
 
-## 59. Sedang
 
-Yesterday our group planned to show a picture on the screen. The screen did not work. The teacher found our printed copy, and we used it for the talk. The topic and the speakers stayed the same. Only the way of showing the picture changed.
+- **A.** Rina lebih dahulu melihat warna biru
+- **B.** Beni menulis pesan setelah bola ditemukan
+- **C.** bintang putih pada bola sesuai deskripsi Beni
+- **D.** bola berada di tempat yang belum disebut
 
-Which report keeps the change limited?
+**Kunci: C.** Warna biru mungkin dimiliki banyak bola. Bintang putih memenuhi ciri kedua yang disebut Beni, sehingga pencocokan lebih kuat tanpa menjamin tidak ada bola lain yang serupa.
 
-A. The screen started working and no print was used.
-B. We cancelled every talk forever.
-C. We changed all speakers and the topic.
-D. We used print instead of the screen for the same talk.
-
-**Kunci: D.** Laporan perlu mengikuti penggantian media saja, tanpa menambah pembatalan atau perubahan orang/topik.
-
-## 60. Sedang
-
-Yesterday our group planned to show a picture on the screen. The screen did not work. The teacher found our printed copy, and we used it for the talk. The topic and the speakers stayed the same. Only the way of showing the picture changed.
-
-Why is The whole plan was unchanged inaccurate?
-
-A. no printed copy existed
-B. all speakers left
-C. the topic was replaced
-D. one part changed: how the picture was shown
-
-**Kunci: D.** Menyatakan tidak ada perubahan mengabaikan penggantian media. Namun perubahan itu juga tidak mencakup seluruh unsur rencana.
-
-## 61. Sulit
-
-“Rina finds a blue ball under a bench. Beni says, ‘My lost ball is blue. It has a white star.’ Rina turns the ball and sees a white star.” Informasi baru mana paling memperkuat kecocokan bola temuan dengan deskripsi Beni, dibanding hanya memakai warna blue?
-
-A. Rina lebih dahulu melihat warna blue
-B. Beni berbicara sesudah Rina menemukan bola
-C. bintang putih pada bola cocok dengan ciri tambahan yang disebut Beni
-D. bola berada di bawah bench ketika ditemukan
-
-**Kunci: C.** Warna blue sudah diketahui dan dapat dimiliki banyak bola. White star memberi ciri kedua yang sesuai deskripsi, sehingga memperkuat pencocokan. Tempat temuan dan urutan bicara tidak menguji ciri tambahan bola. Ini bukti lebih kuat, bukan kepastian bahwa tidak ada bola serupa di dunia.
-
-## 62. Sulit
+## 62. Sulit — ID 35764
 
 Pada cerita bergambar, seorang pembaca menulis “Nala gives Beni a second umbrella, so they each use one.” Dua bagian mana perlu diperbaiki agar sesuai gambar dan teks?
 
 
-![Ilustrasi soal](gambar/062-1.png)
+![Ilustrasi soal](gambar/07-umbrella-story.png)
 
 
 
-A. Nala tidak membawa payung; dua anak berbagi payung Beni
-B. Nala membawa payung sendiri; keduanya berbagi payung Beni
-C. Nala tidak membawa payung; masing-masing memakai payung terpisah
-D. Nala tidak membawa payung; Beni tetap berjalan sendiri
+- **A.** Nala tidak membawa payung; dua anak berbagi payung Beni
+- **B.** Nala membawa payung sendiri; keduanya berbagi payung Beni
+- **C.** Nala tidak membawa payung; masing-masing memakai payung terpisah
+- **D.** Nala tidak membawa payung; Beni tetap berjalan sendiri
 
 **Kunci: A.** Panel B menunjukkan Beni membuka payungnya. Panel C menyatakan Nala tidak punya payung dan D memperlihatkan keduanya di bawah satu payung. Ringkasan keliru pada asal payung tambahan sekaligus cara memakainya; berjalan bersama tidak berarti masing-masing memiliki payung sendiri.
 
-## 63. Sulit
+## 63. Sulit — ID 35768
 
-Empat kalimat cerita terlepas: A “She gives the dry book to Rafi.” B “The book is wet, so Mila puts it in a warm room.” C “When Rafi receives the dry book, he thanks Mila.” D “Later the book is dry.” Urutan mana menjaga perubahan keadaan dan rujukan tokoh?
+Empat potongan cerita: A “She gives the dry paper to Rafi.” B “The paper is wet, so Mila leaves it to dry.” C “Rafi receives the dry paper and thanks Mila.” D “Later the paper is dry.” Susunan mana menjaga urutan dan rujukan tokoh?
 
-A. A–B–C–D
-B. B–A–D–C
-C. D–B–A–C
-D. B–D–A–C
+- **A.** A–B–C–D
+- **B.** B–A–D–C
+- **C.** D–B–A–C
+- **D.** B–D–A–C
 
-**Kunci: D.** B mengenalkan Mila serta buku basah. D menyatakan perubahan menjadi kering, baru A menyebut dry book yang diberikan. C berterima kasih setelah menerima bantuan. A sebelum D menyebut keadaan kering sebelum perubahan yang diceritakan, dan D sebelum B membalik proses.
+**Kunci: D.** B memperkenalkan Mila dan kertas basah. D menyatakan sudah kering. A menunjukkan pemberian kertas yang kering, baru C menerima dan berterima kasih.
 
-## 64. Sulit
+## 64. Sulit — ID 35770
 
-Pesan Rafi kepada Nala: “Your storybook is in my bag. I can give it to Mila after school.” Nala melapor kepada guru, “My book is in Rafi's bag; Mila has not received it yet.” Jika pesan baru menyatakan rencana pemberian, penilaian mana tepat?
+Pesan Rafi kepada Nala: “Your storybook is in my bag. I can give it to Mila after school.” Laporan mana menjaga pemilik buku, lokasi saat ini, dan status pemberian?
 
-A. laporan salah karena your selalu berarti buku Rafi
-B. laporan benar hanya jika tas juga milik Mila
-C. laporan menjaga pemilik buku, tempat kini, dan status rencana
-D. laporan salah karena menyebut Mila berarti buku sudah diserahkan
+- **A.** Rafi's book is in Nala's bag; Mila has received it.
+- **B.** Nala's book is in Mila's bag now because Rafi mentions her.
+- **C.** Nala's book is in Rafi's bag; Rafi offers to give it to Mila later.
+- **D.** Mila owns the storybook because Rafi plans to give it to her.
 
-**Kunci: C.** Your storybook pada pesan kepada Nala berarti buku Nala, my bag dari Rafi berarti tas Rafi. Can give after school menawarkan tindakan berikutnya, belum menyatakan penyerahan selesai. Menyebut calon penerima tidak membuatnya sudah memegang buku.
+**Kunci: C.** Your merujuk Nala, my bag milik Rafi. Can give after school merupakan tawaran tindakan pada waktu berikutnya, belum bukti penyerahan sudah terjadi atau kepemilikan berubah.
 
-## 65. Sulit
+## 65. Sulit — ID 35774
 
-“Nino puts water in a bird bowl and goes inside. A camera shows a bird near the bowl, but does not show it drinking. Later there is less water.” Nino menulis, “The bird drinks all the missing water.” Penilaian mana membedakan tiga pengamatan dari sebab yang belum terbukti?
+Catatan percobaan meja: “Nino puts five toy blocks in a box. Later one block is outside the box. A drawing shows a toy bear beside the box, but it does not show anyone moving a block.” Seorang pembaca menyatakan beruang mainan memindahkan balok. Apa penilaian yang tepat?
 
-A. burung terlihat sehingga seluruh air yang hilang pasti diminumnya
-B. air berkurang sehingga rekaman burung pasti tidak benar
-C. tidak terlihat minum membuktikan burung tidak mungkin minum pada waktu lain
-D. burung terlihat dan air berkurang; jumlah air yang diminumnya belum teramati
+- **A.** beruang pasti memindahkan semua balok
+- **B.** balok berada di luar sehingga gambar pasti salah
+- **C.** karena pemindahan tidak terlihat, balok tidak mungkin pernah dipindah
+- **D.** satu balok berada di luar dan boneka beruang ada di dekat kotak; pelaku pemindahan belum diketahui
 
-**Kunci: D.** Rekaman memastikan burung dekat wadah dan pemeriksaan berikutnya memastikan air berkurang. Tidak ada pengamatan minum atau pengukuran bagian air yang diminum burung. Ketiadaan rekaman tindakan bukan bukti mustahil bertindak, tetapi juga bukan izin menetapkan seluruh penyebab kehilangan air.
+**Kunci: D.** Catatan menunjukkan keadaan awal dan perubahan letak balok, serta letak boneka beruang pada gambar. Tidak ada bukti siapa yang memindahkan balok. Kedekatan saja tidak membuktikan sebab.
 
-## 66. Sulit
+## 66. Sulit — ID 35776
 
 “Lina lends her pencil to Rafi. With Lina’s permission, Rafi lends it to Mila. Mila gives it back to Lina before lunch.” Lends berarti meminjamkan. Laporan akhir mana menjaga pemilik, pemegang terakhir, dan siapa melakukan pengembalian?
 
-A. Lina tetap pemilik; pensil masih dipegang Rafi sesudah pengembalian
-B. Rafi menjadi pemilik dan pemegang terakhir; Lina mengembalikannya
-C. Lina tetap pemilik dan pemegang terakhir; Mila mengembalikannya
-D. Mila menjadi pemilik; Rafi mengembalikannya kepada Mila
+- **A.** Lina tetap pemilik; pensil masih dipegang Rafi sesudah pengembalian
+- **B.** Rafi menjadi pemilik dan pemegang terakhir; Lina mengembalikannya
+- **C.** Lina tetap pemilik dan pemegang terakhir; Mila mengembalikannya
+- **D.** Mila menjadi pemilik; Rafi mengembalikannya kepada Mila
 
 **Kunci: C.** Dua peminjaman memindahkan pemegang sementara tanpa hadiah kepemilikan. Tindakan terakhir gives back to Lina menempatkan pensil kembali pada Lina dan dilakukan Mila. Izin peminjaman lanjutan tidak membuat Rafi atau Mila pemilik baru.
 
-## 67. Sulit
+## 67. Sulit — ID 35780
 
-Catatan percobaan kelas: “We put a dry cloth under the leaking bottle. After ten minutes the cloth is wet. The floor under it is dry.” Leaking berarti bocor. Kesimpulan terbatas mana didukung?
+“We put a dry cloth under a bottle of water. The bottle leaks. Later the cloth is wet, but the floor under it is still dry.” Kesimpulan mana sesuai pengamatan ini?
 
-A. semua jenis kain selalu menghentikan setiap kebocoran
-B. botol pasti sudah tidak bocor karena lantai kering
-C. kain tetap kering karena lantai yang diperiksa kering
-D. kain menerima air pada percobaan ini, lantai di bawahnya tetap kering
+- **A.** semua jenis kain selalu menghentikan kebocoran
+- **B.** botol pasti sudah tidak bocor karena lantai kering
+- **C.** kain tetap kering karena lantainya kering
+- **D.** kain menerima air pada kejadian ini, sedangkan lantai di bawahnya tetap kering
 
-**Kunci: D.** Kain berubah dry menjadi wet sedangkan lantai tetap dry. Dua hasil itu mendukung kain menampung air pada kondisi percobaan, bukan kepastian botol berhenti bocor atau semua kain mampu menyelesaikan setiap kebocoran.
+**Kunci: D.** Dry cloth berubah wet. Floor still dry berarti lantai tetap kering pada pengamatan ini. Itu tidak membuktikan kebocoran berhenti atau semua kain memberi hasil sama.
 
-## 68. Sulit
+## 68. Sulit — ID 35786
 
-Dua pot semula berjajar: kiri berisi bean dengan label Bean, kanan berisi corn dengan label Corn. Tanaman belum tumbuh. Kakak menukar LABEL saja. Sesudahnya Tia menukar LETAK kedua pot bersama isi dan labelnya. Penilaian akhir dan perbaikan label mana benar?
+Dua kotak mainan berjajar: kiri berisi blue blocks berlabel Blue, kanan berisi red blocks berlabel Red. Pertama label saja ditukar. Kemudian kedua kotak bertukar posisi bersama isi dan label yang melekat. Di mana blue blocks akhirnya berada, dan apa yang membetulkan label?
 
-A. bean kini di kiri; tukar dua label agar cocok kembali
-B. bean kini di kanan; tukar letak pot saja agar label cocok
-C. bean kini di kiri; label Bean sudah pasti benar karena ada di kiri
-D. bean kini di kanan; tukar dua label agar cocok kembali
+- **A.** blue blocks di kiri; tukar kembali dua label
+- **B.** blue blocks di kanan; cukup tukar posisi kedua kotak
+- **C.** blue blocks di kiri; label Blue otomatis benar
+- **D.** blue blocks di kanan; tukar kembali dua label
 
-**Kunci: D.** Setelah label ditukar, bean kiri berlabel Corn dan corn kanan berlabel Bean. Menukar letak pot membawa isi serta label bersama, jadi bean berpindah kanan tetapi tetap berlabel Corn. Menukar label lagi memulihkan kecocokan. Memindah seluruh pot saja tidak memperbaiki hubungan label dengan isinya.
+**Kunci: D.** Setelah label ditukar, blue blocks berlabel Red di kiri. Pertukaran posisi membawa isi serta label bersama, jadi blue blocks di kanan masih berlabel Red. Hanya pertukaran label lagi membetulkan pasangan isi–label.
 
-## 69. Sulit
+## 69. Sulit — ID 35788
 
 Potongan cerita: “The room is dark. Beni opens the curtain, and the room becomes bright. The lamp is still off.” Curtain berarti tirai. Ringkasan “The lamp makes the room bright” perlu diperbaiki karena ...
 
-A. perubahan mengikuti tirai dibuka; lampu tetap tidak menyala
-B. ruang tetap dark sesudah tirai dibuka
-C. membuka tirai selalu membuat setiap tempat terang meski malam
-D. lampu pasti menyala sebelum semua kejadian
+- **A.** perubahan mengikuti tirai dibuka; lampu tetap tidak menyala
+- **B.** ruang tetap dark sesudah tirai dibuka
+- **C.** membuka tirai selalu membuat setiap tempat terang meski malam
+- **D.** lampu pasti menyala sebelum semua kejadian
 
 **Kunci: A.** Keterangan becomes bright mengikuti opens curtain dan lamp still off menolak sebab lampu menyala pada kejadian ini. Teks tidak memberi aturan semua waktu atau semua ruangan; simpulan dibatasi cerita.
 
-## 70. Sulit
+## 70. Sulit — ID 35792
 
 Teks A “Mila arrives before Rafi.” Teks B “Nala arrives after Rafi but before Dito.” Keempat anak datang pada waktu berbeda. Urutan kedatangan mana memadukan kedua teks?
 
-A. Rafi–Mila–Nala–Dito
-B. Mila–Rafi–Nala–Dito
-C. Mila–Nala–Rafi–Dito
-D. Mila–Rafi–Dito–Nala
+- **A.** Rafi–Mila–Nala–Dito
+- **B.** Mila–Rafi–Nala–Dito
+- **C.** Mila–Nala–Rafi–Dito
+- **D.** Mila–Rafi–Dito–Nala
 
 **Kunci: B.** A menempatkan Mila sebelum Rafi. B menempatkan Rafi sebelum Nala sebelum Dito. Dua rangkaian bertemu pada Rafi sehingga terbentuk satu urutan empat anak tanpa menebak waktu angka.
 
-## 71. Sulit
+## 71. Sulit — ID 35796
 
 Cerita “Lina carries a basket of apples. One apple falls. Bimo picks it up and gives it back. Lina thanks him.” Which sentence can replace “Bimo picks it up and gives it back” without changing who helps whom?
 
-A. Lina gives the fallen apple to a new owner.
-B. Bimo takes all the apples home.
-C. Bimo returns the fallen apple to Lina.
-D. Lina returns Bimo's basket to him.
+- **A.** Lina gives the fallen apple to a new owner.
+- **B.** Bimo takes all the apples home.
+- **C.** Bimo returns the fallen apple to Lina.
+- **D.** Lina returns Bimo's basket to him.
 
 **Kunci: C.** It merujuk satu apple yang jatuh dan back berarti kembali kepada pemilik/pembawa sebelumnya, Lina. Him pada terima kasih merujuk Bimo yang membantu. Kunci menjaga benda tunggal, arah pengembalian, dan pelaku.
 
-## 72. Sulit
+## 72. Sulit — ID 35800
 
-Perpustakaan hanya mempunyai satu salinan buku K. Catatan P: “Rina borrows K on Monday. She plans to return it on Thursday.” Catatan Q: “Beni borrows K on Tuesday.” Buku hanya dapat dipinjam setelah peminjam sebelumnya mengembalikannya. Data apa menentukan apakah dua catatan benar-benar bertentangan?
+Dalam cerita perpustakaan hanya ada satu salinan buku K. P “Rina borrows K on Monday. She plans to return it on Thursday.” Q “Beni borrows K on Tuesday.” Buku baru dapat dipinjam setelah dikembalikan. Bukti mana dibutuhkan untuk menentukan apakah P dan Q bertentangan?
 
-A. waktu pengembalian Rina yang benar-benar terjadi, bukan rencananya saja
-B. apakah judul buku yang disebut kedua kartu sama, padahal keduanya sudah menyebut K
-C. rencana Kamis saja, yang pasti sama dengan waktu pengembalian nyata
-D. jam buka perpustakaan Kamis tanpa catatan pengembalian Rina
+- **A.** waktu pengembalian Rina yang benar-benar terjadi
+- **B.** judul buku yang sudah sama-sama disebut K
+- **C.** rencana Kamis saja tanpa memeriksa pelaksanaan
+- **D.** waktu buka perpustakaan Kamis saja
 
-**Kunci: A.** Plans menyatakan rencana, belum memastikan pengembalian nyata Kamis. Jika Rina mengembalikan lebih awal sebelum Beni meminjam Selasa, dua catatan dapat cocok; jika masih dibawanya, perlu pemeriksaan. Data kejadian pengembalian menghubungkan satu salinan dan aturan peminjaman berikutnya.
+**Kunci: A.** Plans berarti berencana, belum memastikan pengembalian terjadi Kamis. Jika Rina telah mengembalikan sebelum pinjaman Selasa, P dan Q dapat cocok. Catatan pengembalian aktual menentukan kecocokannya.
 
-## 73. Sulit
+## 73. Sulit — ID 35802
 
-Dua sumber tentang kotak: P “Nino puts three red blocks in the empty box.” Q “Rina adds two blue blocks, then removes one red block.” Tidak ada tindakan lain. Catatan akhir yang benar ialah ...
+Baca catatan awal dan instruksi pada gambar. Setelah kedua instruksi dilakukan, berapa balok tiap warna dan totalnya?
 
-A. one red block and three blue blocks; four in all
-B. two red blocks and one blue block; three in all
-C. three red blocks and two blue blocks; five in all
-D. two red blocks and two blue blocks; four in all
 
-**Kunci: D.** Kotak kosong menerima tiga merah lalu dua biru. Mengambil satu merah menyisakan dua merah dan dua biru, total empat. Warna benda yang diambil penting; jumlah akhir tidak diperoleh hanya dari penambahan.
+![Ilustrasi soal](gambar/revisi-eng3-baca-081-v1.png)
 
-## 74. Sulit
+
+
+- **A.** one red block and three blue blocks; four in all
+- **B.** two red blocks and one blue block; three in all
+- **C.** three red blocks and two blue blocks; five in all
+- **D.** two red blocks and two blue blocks; four in all
+
+**Kunci: D.** Kotak awal setelah penambahan memiliki 3 merah dan 2 biru. Satu merah dikeluarkan, tersisa 2 merah dan 2 biru, total 4.
+
+## 74. Sulit — ID 35810
 
 Pada panel D cerita payung, pembaca menyimpulkan Nala sekarang memiliki payung baru karena berjalan di bawahnya. Dari pilihan berikut, bukti tambahan mana cukup untuk menunjukkan kepemilikan berpindah, bukan sekadar dipakai bersama?
 
 
-![Ilustrasi soal](gambar/074-1.png)
+![Ilustrasi soal](gambar/07-umbrella-story.png)
 
 
 
-A. Beni berkata, “Please bring my umbrella back tomorrow.”
-B. Beni berkata, “This umbrella is yours now. You can keep it.”
-C. Beni berkata, “You can stand beside me under the umbrella.”
-D. Beni berkata, “You can use my umbrella for this walk.”
+- **A.** Beni berkata, “Please bring my umbrella back tomorrow.”
+- **B.** Beni berkata, “This umbrella is yours now. You can keep it.”
+- **C.** Beni berkata, “You can stand beside me under the umbrella.”
+- **D.** Beni berkata, “You can use my umbrella for this walk.”
 
 **Kunci: B.** Yours now serta can keep it memberi pernyataan pemberian kepada Nala, cukup menunjukkan pemilik baru pada cerita. Use my umbrella for this walk atau stand beside me hanya pemakaian bersama sementara. Bring my umbrella back tomorrow justru mempertahankan milik Beni dan meminta pengembalian.
 
-## 75. Sulit
+## 75. Sulit — ID 35812
 
 Tiga kartu membahas salinan buku yang sama: P “The Little Boat — written by Rina”; Q “borrowed by Beni”; R “returned by Nala for Beni”. For Beni berarti mewakili Beni. Siapa penulis, peminjam tercatat, dan orang yang menyerahkan pengembalian?
 
-A. Nala; Beni; Rina
-B. Rina; Beni; Nala
-C. Rina; Nala; Beni
-D. Beni; Rina; Nala
+- **A.** Nala; Beni; Rina
+- **B.** Rina; Beni; Nala
+- **C.** Rina; Nala; Beni
+- **D.** Beni; Rina; Nala
 
 **Kunci: B.** Written by memberi pembuat teks Rina, borrowed by peminjam Beni, dan returned by Nala menunjukkan pelaksana pengembalian. For Beni menjelaskan bahwa Nala mewakili Beni, bukan mengganti nama peminjam atau menjadi penulis buku.
 
-## 76. Sulit
+## 76. Sulit — ID 35818
 
 Rina menulis dua pesan. P kepada Beni: “Your folder is with Nala.” Q kepada Nala: “Please give his folder back to Beni after art.” Folder yang sama dibicarakan. Siapa pemilik, siapa pemegang sekarang, dan siapa penerima pengembalian yang diminta?
 
-A. Nala; Rina; Beni
-B. Rina; Beni; Nala
-C. Beni; Beni; Rina
-D. Beni; Nala; Beni
+- **A.** Nala; Rina; Beni
+- **B.** Rina; Beni; Nala
+- **C.** Beni; Beni; Rina
+- **D.** Beni; Nala; Beni
 
 **Kunci: D.** Your pada pesan kepada Beni menunjuk map Beni. P menyebut with Nala sebagai pemegang. Q memakai his untuk map yang sama dan secara eksplisit meminta kembali kepada Beni setelah art; Rina hanya penulis pesan.
 
-## 77. Sulit
+## 77. Sulit — ID 35820
 
-“The jar is full. Rafi pours some water into a bowl. The jar still has water. He then pours all the water left in the jar into a second bowl.” Kedua bowl mula-mula kosong; tidak ada air dipindah dari bowl pertama. Laporan akhir mana mengikuti dua pemindahan?
+“The jar is full. Rafi pours some water into a bowl. The jar still has water. He then pours all the water left into a second bowl.” Kedua mangkuk mula-mula kosong. Tidak ada air dipindah dari mangkuk pertama. Keadaan akhir yang tepat adalah ...
 
-A. jar kosong; kedua bowl berisi air
-B. jar masih berisi air; kedua bowl kosong
-C. jar masih penuh; hanya bowl pertama berisi air
-D. jar kosong; bowl pertama kembali kosong karena ada bowl kedua
+- **A.** jar kosong; kedua bowl berisi air
+- **B.** jar masih berisi air; kedua bowl kosong
+- **C.** jar masih penuh; hanya bowl pertama berisi air
+- **D.** jar kosong; bowl pertama kosong kembali
 
-**Kunci: A.** Pemindahan pertama sebagian mengisi bowl pertama dan menyisakan air dalam jar. Pemindahan kedua mengambil all the water left sehingga jar kosong dan bowl kedua berisi air. Membuka tujuan kedua tidak otomatis mengosongkan bowl pertama.
+**Kunci: A.** Some water masuk ke mangkuk pertama dan meninggalkan sisa di jar. All the water left dipindah ke mangkuk kedua. Jar kosong dan kedua mangkuk berisi air.
 
-## 78. Sulit
+## 78. Sulit — ID 35824
 
-Foto awal “six children: four standing, two sitting”. Untuk foto berikut, satu dari yang standing duduk, lalu satu anak baru masuk dan berdiri. Semua anak lama tetap di foto. Berapa anak dan posisi yang harus dilaporkan pada foto baru?
+Ilustrasi mula-mula berisi six dolls: four standing, two sitting. Satu boneka berdiri dibuat duduk, lalu satu boneka baru ditambahkan berdiri. Bagaimana deskripsi akhir?
 
-A. seven children: five standing, two sitting
-B. seven children: four standing, three sitting
-C. six children: three standing, three sitting
-D. five children: three standing, two sitting
+- **A.** seven dolls: five standing, two sitting
+- **B.** seven dolls: four standing, three sitting
+- **C.** six dolls: three standing, three sitting
+- **D.** five dolls: three standing, two sitting
 
-**Kunci: B.** Perubahan posisi membuat tiga standing dan tiga sitting, masih enam. Anak baru yang berdiri menambah satu standing dan satu jumlah anak, sehingga empat standing, tiga sitting, total tujuh. Pergantian posisi bukan keluar dari foto; masuknya anak baru berbeda jenis perubahan.
+**Kunci: B.** Pergantian posisi memberi 3 standing, 3 sitting, masih enam. Penambahan satu standing berarti 4 berdiri dan 3 duduk, total tujuh.
 
-## 79. Sulit
+## 79. Sulit — ID 35832
 
-Surat Rina: “Dear Nino, thank you for the drawing. I put it beside my bed. The blue sea makes me think of our trip.” Tanggapan mana paling didukung tanpa mengubah penulis, pemberi, dan benda yang dihargai?
+Surat Rina kepada Nino: “Dear Nino, thank you for the drawing. I put it beside my bed. The blue sea makes me think of our trip.” Ringkasan mana menjaga penulis, penerima, dan alasan terima kasih?
 
-A. Rina berterima kasih kepada Nino atas gambar yang mengingatkannya pada perjalanan
-B. Rina menyatakan gambar itu pasti dibuat saat mereka sedang berada di laut
-C. Nino berterima kasih kepada Rina atas gambar kenangan perjalanan
-D. Rina berterima kasih kepada Nino atas tempat tidur yang diberikan
+- **A.** Rina berterima kasih kepada Nino atas gambar yang mengingatkannya pada perjalanan
+- **B.** Rina memastikan gambar dibuat ketika mereka berada di laut
+- **C.** Nino berterima kasih kepada Rina atas gambar
+- **D.** Rina berterima kasih kepada Nino atas tempat tidur
 
-**Kunci: A.** Sapaan Dear Nino memberi penerima, sedangkan konteks menyatakan surat Rina. Thank you for the drawing menyebut gambar yang dihargai dan blue sea di dalamnya membangkitkan ingatan perjalanan. Teks tidak berterima kasih atas tempat tidur, tidak menukar pengirim–penerima, dan tidak memastikan gambar dibuat di laut.
+**Kunci: A.** Dear Nino menunjuk penerima surat Rina. Thank you for the drawing menyatakan benda yang dihargai. Laut biru mengingatkan perjalanan, bukan bukti tempat gambar dibuat.
 
-## 80. Sulit
+## 80. Sulit — ID 35836
 
 Tiga laporan tentang akhir cerita payung: P “Beni and Nala share one umbrella”; Q “They are already inside their classroom”; R “Nala is the new owner of the umbrella”. Label A hanya menyebut Beni walks to school. Bagaimana status ketiga laporan terhadap gambar serta teks?
 
 
-![Ilustrasi soal](gambar/080-1.png)
+![Ilustrasi soal](gambar/07-umbrella-story.png)
 
 
 
-A. P dan Q didukung; R belum ditentukan
-B. P didukung; Q bertentangan dengan gambar; R belum ditentukan
-C. P belum ditentukan; Q bertentangan dengan gambar; R didukung
-D. P didukung; Q bertentangan dengan gambar; R didukung
+- **A.** P dan Q didukung; R belum ditentukan
+- **B.** P didukung; Q bertentangan dengan gambar; R belum ditentukan
+- **C.** P belum ditentukan; Q bertentangan dengan gambar; R didukung
+- **D.** P didukung; Q bertentangan dengan gambar; R didukung
 
 **Kunci: B.** Panel D menunjukkan dua anak di bawah satu payung sehingga P didukung. Walks to school pada A menyatakan menuju sekolah, bukan sudah berada di kelas; D tetap memperlihatkan ruang luar. Berbagi payung juga tidak menyatakan hadiah atau pemilik baru. Q bertentangan dengan gambar luar ruang, sedangkan R belum dibuktikan oleh penggunaan bersama.
 
-## 81. Sulit
+## 81. Sulit — ID 71620
 
-At the class game, Kim started beside the blue line. She took two steps forward and one step back, all facing the same way. Each step in this game has the same length. She then stopped and passed the soft ball to Lee, who was ready. Lee stayed at his own mark. Our teacher wrote the game record.
+In a board game, Kim's toy bird began on square 5. She moved it forward three squares, back two, then forward two. A friend's bird stayed on square 8. Which sentence is right at the end?
 
-Compared with her start, Kim stopped ...
+- **A.** Both birds are on square 8, and Kim moved hers a total of only three squares.
+- **B.** Kim's bird ends on square 7, one behind her friend's.
+- **C.** Kim's bird ends on square 12, because every move goes forward.
+- **D.** Both birds are on square 8, but Kim moved hers a total of seven squares.
 
-A. one step back
-B. three steps forward
-C. at exactly the starting line
-D. one step forward
+**Kunci: D.** Posisi Kim 5+3−2+2=8; total gerak 3+2+2=7 petak. Burung teman tetap di petak 8.
 
-**Kunci: D.** Dua langkah maju dikurangi satu mundur menghasilkan posisi satu langkah di depan titik awal, dengan arah hadap tidak berubah.
+## 82. Sulit — ID 71622
 
-## 82. Sulit
+Our group had six blue counters and four red counters. First, we gave two blue counters to the other group. Then, we received one red counter. Finally, we traded one blue counter for one red counter. Which record shows our last count?
 
-At the class game, Kim started beside the blue line. She took two steps forward and one step back, all facing the same way. Each step in this game has the same length. She then stopped and passed the soft ball to Lee, who was ready. Lee stayed at his own mark. Our teacher wrote the game record.
+- **A.** four blue and five red
+- **B.** five blue and four red
+- **C.** three blue and six red
+- **D.** three blue and five red
 
-How many steps did Kim take before stopping?
+**Kunci: C.** Biru 6−2−1=3, merah 4+1+1=6. Pertukaran satu biru dengan satu merah tidak menambah total.
 
-A. one
-B. two
-C. three
-D. four
+## 83. Sulit — ID 71624
 
-**Kunci: C.** Jumlah gerak langkah 2+1=3 berbeda dari perpindahan bersih satu langkah.
+On Monday, I lent my storybook to Ana. On Tuesday, she lent it to Ben with my permission. Ben returned the book to me on Wednesday. A friend writes, “Ben borrowed Ana's own book.” Which correction is best?
 
-## 83. Sulit
+- **A.** Ben owned the book before Ana lent it to me.
+- **B.** Ana owned the book and Ben kept it on Wednesday.
+- **C.** Ben borrowed my book from Ana, who was holding it at the time.
+- **D.** I borrowed the book from Ben on Monday.
 
-At the class game, Kim started beside the blue line. She took two steps forward and one step back, all facing the same way. Each step in this game has the same length. She then stopped and passed the soft ball to Lee, who was ready. Lee stayed at his own mark. Our teacher wrote the game record.
+**Kunci: C.** I lent my storybook menetapkan pemilik pembicara; Ana memegang buku lalu meminjamkannya kepada Ben dengan izin; Ben mengembalikan kepada pemilik.
 
-Who received the pass?
+## 84. Sulit — ID 71626
 
-A. every player
-B. no one was named
-C. Lee
-D. Kim herself
+Our group wanted to take a photo of its poster. Rina finished the picture before Ben wrote the last word. The teacher checked the poster only after both parts were complete. We then took the photo. Which order follows the story?
 
-**Kunci: C.** Cerita menyebut Kim mengoper kepada Lee yang sudah siap; posisi Lee tidak berubah.
+- **A.** Rina finished the picture, Ben finished the words, the teacher checked, we took the photo.
+- **B.** Ben finished the words, Rina finished the picture, we took the photo, the teacher checked.
+- **C.** The teacher checked, Ben finished the words, Rina finished the picture, we took the photo.
+- **D.** We took the photo first, then Rina and Ben finished their work.
 
-## 84. Sulit
+**Kunci: A.** Rina selesai sebelum Ben. Pemeriksaan menunggu keduanya; foto sesudah pemeriksaan.
 
-At the class game, Kim started beside the blue line. She took two steps forward and one step back, all facing the same way. Each step in this game has the same length. She then stopped and passed the soft ball to Lee, who was ready. Lee stayed at his own mark. Our teacher wrote the game record.
+## 85. Sulit — ID 71628
 
-Which order matches the story?
+At 9:00 I put my paper kite on the teacher's desk. At 9:15 I found it on the shelf. I saw Beni standing near the shelf, but I did not see anyone move the kite. What is the strongest report I can make?
 
-A. move, stop, pass
-B. pass, move, stop
-C. move and never stop
-D. stop, pass, move
+- **A.** The kite changed places; Beni was near the shelf, but I did not see who moved it.
+- **B.** Beni moved the kite because he was near the shelf.
+- **C.** The teacher must have moved the kite at 9:05.
+- **D.** The kite remained on the desk the whole time.
 
-**Kunci: A.** Tiga tahap dinyatakan berurutan: langkah selesai, berhenti, lalu operan. Tidak perlu menambah gerak di antara tahap.
+**Kunci: A.** Perubahan lokasi dan kehadiran Beni diketahui, tetapi pelaku maupun waktu pemindahan tepat belum diamati.
 
-## 85. Sulit
+## 86. Sulit — ID 71630
 
-At the class game, Kim started beside the blue line. She took two steps forward and one step back, all facing the same way. Each step in this game has the same length. She then stopped and passed the soft ball to Lee, who was ready. Lee stayed at his own mark. Our teacher wrote the game record.
+For a family party, our plan was to put red paper flowers on the table. We found only three red flowers and four yellow ones. Dad said we could use all seven. We used every flower. Which line should go into the diary?
 
-Which statement adds information the record does not give?
+- **A.** We put seven red flowers on the table, as planned.
+- **B.** We put three red and four yellow flowers on the table, instead of using red ones only.
+- **C.** We used three red flowers and kept all the yellow ones in the box.
+- **D.** We used no flowers because there were not seven red ones.
 
-A. Every pass Kim makes is always accurate.
-B. Kim used a soft ball.
-C. Lee stayed at his own mark.
-D. Kim faced the same way.
+**Kunci: B.** Rencana semula hanya merah. Pelaksanaan setelah penyesuaian ialah tiga merah dan empat kuning, seluruh tujuh bunga.
 
-**Kunci: A.** Satu catatan tidak menetapkan semua operan Kim selalu akurat. Tiga rincian lain disebut pada kejadian tersebut.
+## 87. Sulit — ID 71632
 
-## 86. Sulit
+I planned to give my aunt a blue card. The blue paper had already been used, so I asked Dad for another colour. He gave me green paper. I made the same kind of card with the green paper. Which detail changed?
 
-For a family party, Dad baked a cake. It had to cool before the children could decorate it. The plan was to use strawberries, but none were available. After asking Dad, the children used clean banana pieces instead. They decorated the cool cake and then took a picture. No one decorated it while it was hot.
+- **A.** the person receiving the card, but not its colour
+- **B.** the colour of the card, but not its purpose
+- **C.** the idea of giving a card, because I made nothing
+- **D.** both the aunt and the kind of card
 
-Which order keeps the condition about the cake?
+**Kunci: B.** Blue paper tidak tersedia, diganti green. Penerima dan jenis kartu tetap.
 
-A. take a picture, bake, decorate hot
-B. bake, cool, decorate, take a picture
-C. bake, decorate hot, cool, take a picture
-D. decorate, ask Dad, bake
+## 88. Sulit — ID 71634
 
-**Kunci: B.** Kue perlu dingin sebelum dekorasi. Foto terjadi sesudah dekorasi; urutan yang sesuai mempertahankan dua ketergantungan itu.
+We wanted six paper flowers for a class decoration. We made four yellow and three red ones. The teacher asked us to use exactly three of each colour and keep the others for later. Which record matches the display and its leftovers?
 
-## 87. Sulit
+- **A.** Seven flowers were displayed, with none left.
+- **B.** Six flowers were displayed, with one yellow flower left.
+- **C.** Six flowers were displayed, with one red flower left.
+- **D.** Three yellow flowers were displayed and all red ones were kept.
 
-For a family party, Dad baked a cake. It had to cool before the children could decorate it. The plan was to use strawberries, but none were available. After asking Dad, the children used clean banana pieces instead. They decorated the cool cake and then took a picture. No one decorated it while it was hot.
+**Kunci: B.** Tersedia 4 kuning dan 3 merah. Pajang 3 tiap warna (6); sisa satu kuning.
 
-Which part changed from the plan?
+## 89. Sulit — ID 71636
 
-A. the need to let the cake cool
-B. the fruit used for decoration
-C. who baked the cake
-D. the event into a school race
+At the party, Mum took a photo of the decorated table at noon. The red paper flowers were on it. Later, the children moved the flowers to a shelf. A pupil sees the photo in the evening. Which caption gives the photo's time and avoids a false current claim?
 
-**Kunci: B.** Stroberi diganti pisang, sedangkan Dad tetap memanggang dan syarat mendinginkan tetap berlaku.
+- **A.** The red flowers are still on the table in the evening.
+- **B.** The flowers were never moved because we have a photo.
+- **C.** At noon, the red flowers were on the table; they were moved later.
+- **D.** The photo shows the flowers on the shelf.
 
-## 88. Sulit
+**Kunci: C.** Foto merekam tengah hari, bukan keadaan malam; teks menyebut pemindahan setelah foto.
 
-For a family party, Dad baked a cake. It had to cool before the children could decorate it. The plan was to use strawberries, but none were available. After asking Dad, the children used clean banana pieces instead. They decorated the cool cake and then took a picture. No one decorated it while it was hot.
+## 90. Sulit — ID 71638
 
-Why is They used strawberries not an accurate final report?
+Jo writes, “I made the party card and Sam drew its picture.” Sam writes, “I drew the picture, and Jo wrote the message.” They describe the same card. Which statement is supported by both?
 
-A. the picture was taken before the party was planned
-B. strawberries were planned, but bananas were actually used
-C. strawberries were used before bananas
-D. Dad said no fruit was ever planned
+- **A.** There were two different cards, one made by each pupil.
+- **B.** Sam made the card alone and Jo did nothing.
+- **C.** Sam drew the picture, and Jo helped make the card.
+- **D.** Jo drew the picture, and Sam wrote the message.
 
-**Kunci: B.** Cerita membedakan rencana dan pelaksanaan. Laporan akhir memakai buah yang benar-benar digunakan setelah penyesuaian.
+**Kunci: C.** Kedua catatan sepakat Sam menggambar dan Jo berperan dalam pembuatan. Rincian menulis pesan berasal dari laporan Sam.
 
-## 89. Sulit
+## 91. Sulit — ID 71640
 
-For a family party, Dad baked a cake. It had to cool before the children could decorate it. The plan was to use strawberries, but none were available. After asking Dad, the children used clean banana pieces instead. They decorated the cool cake and then took a picture. No one decorated it while it was hot.
+Four diary notes were mixed up: A, “After the show, we put the chairs back.” B, “We entered the hall after the teacher opened its door.” C, “The teacher opened the door while we waited.” D, “We watched the show once we were inside.” Which order puts the day back together?
 
-Which detail shows permission before the change?
+- **A.** B–C–D–A
+- **B.** C–B–D–A
+- **C.** C–D–B–A
+- **D.** A–C–B–D
 
-A. the cake was already hot
-B. a strawberry was not available
-C. the children asked Dad
-D. the picture had a frame
+**Kunci: B.** Pintu dibuka sebelum masuk; pertunjukan setelah berada di dalam; pengembalian kursi sesudah pertunjukan.
 
-**Kunci: C.** Ketiadaan bahan menjelaskan alasan perubahan, tetapi tindakan meminta Dad menunjukkan proses izin yang disebut.
+## 92. Sulit — ID 71642
 
-## 90. Sulit
+We arrived at the hall at 9:15. The first reading began at 9:00 and ended at 9:10. The second began at 9:20 and we stayed until it ended. Which diary entry is accurate?
 
-For a family party, Dad baked a cake. It had to cool before the children could decorate it. The plan was to use strawberries, but none were available. After asking Dad, the children used clean banana pieces instead. They decorated the cool cake and then took a picture. No one decorated it while it was hot.
+- **A.** We heard both readings from the beginning.
+- **B.** We arrived before the first reading started.
+- **C.** We missed the first reading but attended the second in full.
+- **D.** We left before the second reading began.
 
-Which conclusion stays within this family story?
+**Kunci: C.** Kedatangan 9:15 setelah akhir sesi pertama, sebelum sesi kedua. Kami tetap sampai akhir kedua.
 
-A. Bananas must replace strawberries at every party.
-B. All cakes are always decorated by children.
-C. In this event, banana pieces replaced the planned strawberries.
-D. Pictures must be taken before cakes cool.
+## 93. Sulit — ID 71644
 
-**Kunci: C.** Simpulan dibatasi kejadian keluarga yang diceritakan. Cerita bukan aturan semua pesta atau semua kue.
+Note A: “The class thanked the helper before leaving the hall.” Note B: “After returning the chairs, we thanked the helper.” Both notes describe the same visit. Which event happened between returning the chairs and leaving?
 
-## 91. Sulit
+- **A.** thanking the helper
+- **B.** entering the hall
+- **C.** starting a different visit
+- **D.** moving to a new town
 
-Three short notes describe one class visit. A: We waited outside while our teacher checked the hall. B: After the check, we entered and looked at the picture boards. C: Before leaving, we thanked the helper and put the chairs back. All notes refer to the same visit, not different trips.
+**Kunci: A.** Note B menempatkan thanking setelah pengembalian; Note A menempatkan thanking sebelum pergi.
 
-Which order follows the notes?
+## 94. Sulit — ID 71646
 
-A. A–C–B
-B. A–B–C
-C. B–A–C
-D. C–B–A
+A diary contains one page about entering a museum, another about looking at pictures, and a third about leaving. All three pages describe the same Monday morning visit. A second diary entry is labelled “Tuesday: another visit”. How many visits does the writer describe?
 
-**Kunci: B.** Pemeriksaan dilakukan sebelum masuk, sedangkan pengembalian kursi dan ucapan terima kasih sebelum pulang menjadi bagian penutup.
+- **A.** three visits, all on Monday
+- **B.** two visits, one on Monday and one on Tuesday
+- **C.** four visits because there are four entries
+- **D.** one visit because all entries are on Monday
 
-## 92. Sulit
+**Kunci: B.** Tiga catatan Senin berada pada satu kunjungan yang sama (masuk, melihat, pergi), lalu another visit pada Selasa. Total dua.
 
-Three short notes describe one class visit. A: We waited outside while our teacher checked the hall. B: After the check, we entered and looked at the picture boards. C: Before leaving, we thanked the helper and put the chairs back. All notes refer to the same visit, not different trips.
+## 95. Sulit — ID 71648
 
-What happened before pupils entered?
+We planned to visit two rooms in the hall. The first room was closed, so our teacher took us to the second room only. We saw a picture show there, thanked the helper, and went back to class. Which summary fits?
 
-A. the helper wrote a new trip date
-B. pupils left for home
-C. the teacher checked the hall
-D. all chairs were put back after the visit
+- **A.** We visited both rooms as planned and watched two shows.
+- **B.** We went back to class before seeing the picture show.
+- **C.** We visited one room instead of two, watched the show, thanked the helper and returned to class.
+- **D.** We visited no room because the first room was closed.
 
-**Kunci: C.** After the check menghubungkan masuk dengan pemeriksaan sebelumnya pada catatan A.
+**Kunci: C.** Pelaksanaan satu ruang, bukan dua. Urutan selanjutnya show, berterima kasih, kembali ke kelas.
 
-## 93. Sulit
+## 96. Sulit — ID 71650
 
-Three short notes describe one class visit. A: We waited outside while our teacher checked the hall. B: After the check, we entered and looked at the picture boards. C: Before leaving, we thanked the helper and put the chairs back. All notes refer to the same visit, not different trips.
+A card written on Monday says, “Meet at the garden gate on Friday.” On Thursday the teacher writes, “New meeting place: the hall door.” Friday's diary says, “We met by the painted wall beside the hall door.” Which report is correct?
 
-Which detail belongs to the ending?
+- **A.** We met at the garden gate because the first card was written earlier.
+- **B.** We met in two places at exactly the same time.
+- **C.** The original plan was the garden gate; the actual meeting followed the updated hall-door location.
+- **D.** The hall door was the original plan and the garden gate was the new one.
 
-A. putting the chairs back
-B. looking for a new hall before entering
-C. changing every board
-D. waiting for the first check
+**Kunci: C.** Catatan Senin adalah rencana lama; Kamis pembaruan; diary Jumat menempatkan kejadian nyata di dekat hall door.
 
-**Kunci: A.** Catatan C menggambarkan kegiatan sebelum meninggalkan tempat, termasuk mengembalikan kursi.
+## 97. Sulit — ID 71652
 
-## 94. Sulit
+Before the visit, my card said to bring a red notebook. Later the teacher allowed any colour. I brought a blue notebook and used it to write my notes. Which sentence explains why my diary names blue?
 
-Three short notes describe one class visit. A: We waited outside while our teacher checked the hall. B: After the check, we entered and looked at the picture boards. C: Before leaving, we thanked the helper and put the chairs back. All notes refer to the same visit, not different trips.
+- **A.** I did not bring a notebook at all.
+- **B.** The old card proved all notebooks were blue.
+- **C.** The earlier card gave the plan, but the teacher changed the rule before the visit.
+- **D.** I brought red and blue notebooks because both were required.
 
-A report says there were three separate visits because there are three notes. What is wrong?
+**Kunci: C.** Aturan awal menetapkan merah, lalu any colour mengizinkan biru. Catatan pengalaman mencatat yang benar-benar dibawa.
 
-A. the pupils never entered any hall
-B. the notes are stated to describe parts of one visit
-C. three notes always mean three years
-D. the teacher checked three halls
+## 98. Sulit — ID 71654
 
-**Kunci: B.** Jumlah media catatan tidak sama dengan jumlah peristiwa. Konteks tegas menyatakan satu kunjungan yang dibagi beberapa tahap.
+I left my picture folder on the desk by mistake. Jo saw it there and told the teacher. The teacher put it on the shelf and gave it back to me after class. Who told the teacher, and where was the folder before it was returned?
 
-## 95. Sulit
+- **A.** the teacher; on the desk
+- **B.** I; in Jo's bag
+- **C.** Jo; on the shelf
+- **D.** Jo; outside the class
 
-Three short notes describe one class visit. A: We waited outside while our teacher checked the hall. B: After the check, we entered and looked at the picture boards. C: Before leaving, we thanked the helper and put the chairs back. All notes refer to the same visit, not different trips.
+**Kunci: C.** Jo melihat dan memberi tahu guru. Guru memindahkan folder ke rak sebelum mengembalikan kepada pembicara.
 
-Which short report preserves both preparation and closing?
+## 99. Sulit — ID 71656
 
-A. The pupils entered first and the teacher checked after everyone left.
-B. Three groups each visited a different hall.
-C. The teacher checked first; the pupils entered, then thanked the helper and tidied before leaving.
-D. The pupils left without returning the chairs.
+At 8:00 our group wrote, “The display is ready.” At 8:20 one label fell off. We replaced it at 8:25. A visitor's photo taken at 8:22 shows the display without that label. Which explanation keeps all the times correct?
 
-**Kunci: C.** Ringkasan pertama menjaga urutan, satu kunjungan, serta dua tindakan penutup yang dinyatakan.
+- **A.** The display never had any labels because the photo shows one missing.
+- **B.** The label was replaced at 8:22 before the photo.
+- **C.** The 8:00 note must be false because the label later fell off.
+- **D.** The display was ready at 8:00; the photo captured the missing label before we replaced it.
 
-## 96. Sulit
+**Kunci: D.** Status berubah: 8:00 siap; 8:20 label lepas; foto 8:22 sebelum penggantian 8:25. Catatan awal tidak otomatis salah.
 
-I wrote a card before our trip: Meet at the garden gate. On the trip day, the gate was closed, and our teacher told us to meet at the hall door instead. We followed the new message. My diary later said, We met at the hall door, although my old card still had the garden gate.
+## 100. Sulit — ID 71658
 
-Where did the group actually meet?
+On Tuesday, I told Rafi, “I will return your book on Friday.” My diary on Thursday says, “I returned Rafi's book to him today.” On Friday, he thanked me for the book. Which report is best?
 
-A. at both places at the same time
-B. at the garden gate
-C. at the hall door
-D. at a bus station
+- **A.** I returned the book twice, first Thursday and then Friday.
+- **B.** I returned it on Friday because my promise was the only valid record.
+- **C.** I planned a Friday return, but actually returned the book on Thursday; Rafi thanked me Friday.
+- **D.** Rafi owned no book because I returned it early.
 
-**Kunci: C.** Diary dan cerita pelaksanaan menyebut hall door. Garden gate merupakan rencana lama yang diperbarui.
-
-## 97. Sulit
-
-I wrote a card before our trip: Meet at the garden gate. On the trip day, the gate was closed, and our teacher told us to meet at the hall door instead. We followed the new message. My diary later said, We met at the hall door, although my old card still had the garden gate.
-
-Why can the old card and the diary name different places without the diary being wrong?
-
-A. both places must be the same object
-B. all diaries are always correct
-C. one gives the old plan, the other reports what happened after an update
-D. the trip never happened
-
-**Kunci: C.** Dua sumber mempunyai waktu dan fungsi berbeda. Perubahan rencana menjelaskan perbedaan tanpa menjamin semua diary atau semua kartu selalu benar.
-
-## 98. Sulit
-
-I wrote a card before our trip: Meet at the garden gate. On the trip day, the gate was closed, and our teacher told us to meet at the hall door instead. We followed the new message. My diary later said, We met at the hall door, although my old card still had the garden gate.
-
-What caused the change in the story?
-
-A. the pupils lost every card
-B. the date changed to another year
-C. the garden gate was closed
-D. the hall door disappeared
-
-**Kunci: C.** Penutupan gate disebut sebagai keadaan yang membuat guru memberi tempat pengganti.
-
-## 99. Sulit
-
-I wrote a card before our trip: Meet at the garden gate. On the trip day, the gate was closed, and our teacher told us to meet at the hall door instead. We followed the new message. My diary later said, We met at the hall door, although my old card still had the garden gate.
-
-Which sentence would be wrong to add to the diary without evidence?
-
-A. The group followed the teacher's update.
-B. The group met at the hall door.
-C. The old card named the garden gate.
-D. The garden gate was open all day.
-
-**Kunci: D.** Cerita menyebut gate closed pada saat yang relevan. Tidak ada bukti gate terbuka sepanjang hari, sehingga klaim tersebut tidak didukung.
-
-## 100. Sulit
-
-I wrote a card before our trip: Meet at the garden gate. On the trip day, the gate was closed, and our teacher told us to meet at the hall door instead. We followed the new message. My diary later said, We met at the hall door, although my old card still had the garden gate.
-
-Which label fits the two texts?
-
-A. both: the same unchanged instruction
-B. both: proof of two different countries
-C. old card: plan; diary: report of the visit
-D. old card: final report; diary: plan before the trip
-
-**Kunci: C.** Label perlu memisahkan rencana awal dari pengalaman yang dicatat sesudah pelaksanaan dan pembaruan.
+**Kunci: C.** Will return menyatakan rencana Jumat, diary menyebut pengembalian nyata Kamis. Terima kasih Jumat bukan pengembalian kedua.

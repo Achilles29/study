@@ -1,0 +1,242 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "d63ca190919eaaed542ffcf608be66a9f05d4c38727338582321b3cac8fb8e2d",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "All 100 originals and revisions read. Replaced repetitive and speculative AI questions about real photos, voices, personal data, device use, real route or care advice with fictional paper evidence: fixed rules versus descriptions of learned patterns, classification versus verified labels, limited prior choices, explicit uncertainty, sample coverage, confounded attributes, fair comparisons, interpreting test counts, checking stories, distinguishing illustrations from observations, and human decision-making. #47 visual shape/wording aligned; #59 title disambiguated; #61 both hypotheses complete; #74 two criteria; #78 table cell clarified; #97 all six tests recorded. No real personal data or actual model training/deployment.",
+  "images": {
+    "source_image_references": 0,
+    "kept_numbers": [],
+    "replaced_numbers": [],
+    "new_numbers": [
+      3,
+      7,
+      11,
+      15,
+      20,
+      25,
+      32,
+      35,
+      38,
+      41,
+      44,
+      47,
+      50,
+      53,
+      56,
+      59,
+      63,
+      66,
+      69,
+      72,
+      75,
+      78,
+      81,
+      84,
+      87,
+      90,
+      93,
+      96
+    ],
+    "new_source_count": 28,
+    "media_design_sha256": "e88a997c6beea56479ef823056b9fa55f4162a7a464ec1ee1c8114c76026d202",
+    "media_source_sha256": "a0f5a036fdceead0ca4ab9d626e7375330692cad3cd36e8947ba7afb16596169",
+    "media_native_sha256": "b301ed91bd5fd6e24aa0cef3b65125f049def3ab7f7eecc758bee436053d84bd",
+    "visual_review": "All 28 illustrations viewed in seven contact sheets; #47 and #59 refined then re-viewed. Checked shape/category labels, example counts, comparison data, cover, titles, missing evidence, and test counts. Native pixel/hash and marker verified.",
+    "cards": {
+      "3": {
+        "file": "revisi-koding-ai-003.png",
+        "answer": "tidak, gambar baru segitiga tetapi perkiraan lingkaran",
+        "description": "new triangle predicted circle",
+        "authored_number": 3
+      },
+      "7": {
+        "file": "revisi-koding-ai-007.png",
+        "answer": "dua",
+        "description": "circles1,3",
+        "authored_number": 7
+      },
+      "11": {
+        "file": "revisi-koding-ai-011.png",
+        "answer": "Q",
+        "description": "Q triangle mislabeled square",
+        "authored_number": 11
+      },
+      "15": {
+        "file": "revisi-koding-ai-015.png",
+        "answer": "kelompok Q",
+        "description": "P equal sizes Q 3 distinct",
+        "authored_number": 15
+      },
+      "20": {
+        "file": "revisi-koding-ai-020.png",
+        "answer": "tiga",
+        "description": "3 checkmarks",
+        "authored_number": 20
+      },
+      "25": {
+        "file": "revisi-koding-ai-025.png",
+        "answer": "R",
+        "description": "only R correct",
+        "authored_number": 25
+      },
+      "32": {
+        "file": "revisi-koding-ai-032.png",
+        "answer": "gambar besar",
+        "description": "3>1",
+        "authored_number": 32
+      },
+      "35": {
+        "file": "revisi-koding-ai-035.png",
+        "answer": "segitiga",
+        "description": "small yes large no",
+        "authored_number": 35
+      },
+      "38": {
+        "file": "revisi-koding-ai-038.png",
+        "answer": "dua",
+        "description": "Q S mismatch",
+        "authored_number": 38
+      },
+      "41": {
+        "file": "revisi-koding-ai-041.png",
+        "answer": "bagian bentuk yang terlihat",
+        "description": "same square partial cover",
+        "authored_number": 41
+      },
+      "44": {
+        "file": "revisi-koding-ai-044.png",
+        "answer": "gambar merah cocok, gambar biru tidak cocok pada dua uji ini",
+        "description": "same triangles, red true, blue false",
+        "authored_number": 44
+      },
+      "47": {
+        "file": "revisi-koding-ai-047.png",
+        "answer": "kartu R",
+        "description": "blue square not green",
+        "authored_number": 47
+      },
+      "50": {
+        "file": "revisi-koding-ai-050.png",
+        "answer": "dua",
+        "description": "4-2",
+        "authored_number": 50
+      },
+      "53": {
+        "file": "revisi-koding-ai-053.png",
+        "answer": "S",
+        "description": "S differs",
+        "authored_number": 53
+      },
+      "56": {
+        "file": "revisi-koding-ai-056.png",
+        "answer": "tidak, satu dari tiga bintang diberi label kotak",
+        "description": "one of3 stars fails",
+        "authored_number": 56
+      },
+      "59": {
+        "file": "revisi-koding-ai-059.png",
+        "answer": "Bulan dan Bintang",
+        "description": "only space topic",
+        "authored_number": 59
+      },
+      "63": {
+        "file": "revisi-koding-ai-063.png",
+        "answer": "segitiga biru",
+        "description": "only missing combo",
+        "authored_number": 63
+      },
+      "66": {
+        "file": "revisi-koding-ai-066.png",
+        "answer": "P dan Q",
+        "description": "small fixed colors different",
+        "authored_number": 66
+      },
+      "69": {
+        "file": "revisi-koding-ai-069.png",
+        "answer": "R dan S",
+        "description": "large fixed backgrounds different",
+        "authored_number": 69
+      },
+      "72": {
+        "file": "revisi-koding-ai-072.png",
+        "answer": "kartu 3",
+        "description": "P only correct row3",
+        "authored_number": 72
+      },
+      "75": {
+        "file": "revisi-koding-ai-075.png",
+        "answer": "kelas B, tiga dan tiga",
+        "description": "B equal 3 and3",
+        "authored_number": 75
+      },
+      "78": {
+        "file": "revisi-koding-ai-078.png",
+        "answer": "kotak besar",
+        "description": "missing q large",
+        "authored_number": 78
+      },
+      "81": {
+        "file": "revisi-koding-ai-081.png",
+        "answer": "Q dan S",
+        "description": "mismatch Q S",
+        "authored_number": 81
+      },
+      "84": {
+        "file": "revisi-koding-ai-084.png",
+        "answer": "model 1 lebih banyak cocok pada uji gambar kecil, hasil gambar besar belum diketahui",
+        "description": "4 vs3; no large evidence",
+        "authored_number": 84
+      },
+      "87": {
+        "file": "revisi-koding-ai-087.png",
+        "answer": "Q dan S",
+        "description": "blue fixed background changes",
+        "authored_number": 87
+      },
+      "90": {
+        "file": "revisi-koding-ai-090.png",
+        "answer": "P tiga, Q empat",
+        "description": "P1,3,4 Q1,2,3,5",
+        "authored_number": 90
+      },
+      "93": {
+        "file": "revisi-koding-ai-093.png",
+        "answer": "R",
+        "description": "no reference R",
+        "authored_number": 93
+      },
+      "96": {
+        "file": "revisi-koding-ai-096.png",
+        "answer": "P lebih banyak cocok pada gambar kecil, Q lebih banyak cocok pada gambar besar",
+        "description": "3 vs1; 1 vs3",
+        "authored_number": 96
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-01-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "kemendikdasmen": "https://kodingka.kemendikdasmen.go.id/pembelajaran/",
+    "guide": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/33.%20Final%20Panduan%20Mata%20Pelajaran%20Panduan%20Mata%20Pelajaran%20Koding%20dan%20Kecerdasan%20Artifisial_12_Sep_2025_revisi%203.pdf#page=16",
+    "comparative": "https://www.unesco.org/en/articles/ai-competency-framework-students?hub=66903",
+    "unesco_faq": "https://www.unesco.org/en/articles/what-you-need-know-about-unescos-ai-competency-frameworks-students-and-teachers",
+    "guide_read": "Official learning lines29–53 Fase C+ elective and unplugged; guide lines374–425 computational thinking and unplugged foundations. UNESCO framework 2024 lines78–93 and FAQ lines29–49,86,112–116 foundations, limits, human agency, and responsible use; Fase A conceptual application; all original questions and diagrams. Local Fase A enrichment."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "ordering_sha256": "d368bde5c764de752819eecb6b0c225bfa1b483d61ee487627dccdcabe515eb1",
+    "draft_tiers": "30 concept and direct evidence;30 comparison, uncertain outputs, check results and source;40 multivariable evidence, counts, selection constraints and logical limits",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions only; remaining pending.",
+    "IDs, option IDs, key positions, scopes, status and difficulty preserved. 28 new illustrations; no old attachment.",
+    "No original or unrelated media removed.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

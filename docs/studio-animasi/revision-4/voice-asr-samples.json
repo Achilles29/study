@@ -1,0 +1,243 @@
+{
+  "method": "Local faster-whisper small, CPU int8, language=id, no initial prompt, no VAD, beam size 5.",
+  "humanListeningPerformed": false,
+  "limitation": "ASR can check intelligibility and numbers; it cannot establish that the voices feel natural to a human listener.",
+  "model": "/tmp/pintar-supertonic/asr-model/models--Systran--faster-whisper-small/snapshots/536b0662742c02347bc0e980a01041f333bce120",
+  "items": [
+    {
+      "id": "sample-a",
+      "audio": "assets/audio/dialogue-v4-sample-a.wav",
+      "expected": "Tinggal lima puluh ribu. Terus, diskon dua puluh persen lagi? Iya, potongannya sepuluh ribu, Bim. Oh, jadi bayar empat puluh ribu.",
+      "transcript": "Tinggal 50 ribu. Terus, diskon 20 persen lagi? Iya, potongannya 10 ribu, BIM! Oh, jadi bayar 40 ribu.",
+      "duration": 11.56,
+      "words": [
+        {
+          "text": "Tinggal",
+          "start": 0.0,
+          "end": 0.5,
+          "probability": 0.8241
+        },
+        {
+          "text": "50",
+          "start": 0.5,
+          "end": 0.76,
+          "probability": 0.6982
+        },
+        {
+          "text": "ribu.",
+          "start": 0.76,
+          "end": 1.92,
+          "probability": 0.8227
+        },
+        {
+          "text": "Terus,",
+          "start": 2.14,
+          "end": 2.64,
+          "probability": 0.9744
+        },
+        {
+          "text": "diskon",
+          "start": 3.0,
+          "end": 3.34,
+          "probability": 0.8158
+        },
+        {
+          "text": "20",
+          "start": 3.34,
+          "end": 3.6,
+          "probability": 0.9917
+        },
+        {
+          "text": "persen",
+          "start": 3.6,
+          "end": 3.92,
+          "probability": 0.8441
+        },
+        {
+          "text": "lagi?",
+          "start": 3.92,
+          "end": 4.22,
+          "probability": 0.9981
+        },
+        {
+          "text": "Iya,",
+          "start": 4.8,
+          "end": 5.22,
+          "probability": 0.4615
+        },
+        {
+          "text": "potongannya",
+          "start": 5.8,
+          "end": 6.44,
+          "probability": 0.9891
+        },
+        {
+          "text": "10",
+          "start": 6.44,
+          "end": 6.86,
+          "probability": 0.9634
+        },
+        {
+          "text": "ribu,",
+          "start": 6.86,
+          "end": 7.62,
+          "probability": 0.9916
+        },
+        {
+          "text": "BIM!",
+          "start": 7.78,
+          "end": 8.18,
+          "probability": 0.6424
+        },
+        {
+          "text": "Oh,",
+          "start": 8.84,
+          "end": 9.2,
+          "probability": 0.9544
+        },
+        {
+          "text": "jadi",
+          "start": 9.62,
+          "end": 9.92,
+          "probability": 0.9951
+        },
+        {
+          "text": "bayar",
+          "start": 9.92,
+          "end": 10.28,
+          "probability": 0.9909
+        },
+        {
+          "text": "40",
+          "start": 10.28,
+          "end": 10.58,
+          "probability": 0.9696
+        },
+        {
+          "text": "ribu.",
+          "start": 10.58,
+          "end": 11.1,
+          "probability": 0.9977
+        }
+      ]
+    },
+    {
+      "id": "sample-b",
+      "audio": "assets/audio/dialogue-v4-sample-b.wav",
+      "expected": "Tinggal lima puluh ribu, terus diskon dua puluh persen lagi? Iya. Potongannya sepuluh ribu, Bim. Oh... jadi bayar empat puluh ribu!",
+      "transcript": "Tinggal 50 ribu, terus diskon 20 persen lagi. Iya. Potongannya 10 ribu, BIM. Oh, jadi bayar 40 ribu.",
+      "duration": 10.12,
+      "words": [
+        {
+          "text": "Tinggal",
+          "start": 0.0,
+          "end": 0.44,
+          "probability": 0.8605
+        },
+        {
+          "text": "50",
+          "start": 0.44,
+          "end": 0.66,
+          "probability": 0.6921
+        },
+        {
+          "text": "ribu,",
+          "start": 0.66,
+          "end": 1.48,
+          "probability": 0.9233
+        },
+        {
+          "text": "terus",
+          "start": 1.48,
+          "end": 1.7,
+          "probability": 0.9911
+        },
+        {
+          "text": "diskon",
+          "start": 1.7,
+          "end": 2.06,
+          "probability": 0.8176
+        },
+        {
+          "text": "20",
+          "start": 2.06,
+          "end": 2.34,
+          "probability": 0.9926
+        },
+        {
+          "text": "persen",
+          "start": 2.34,
+          "end": 2.64,
+          "probability": 0.861
+        },
+        {
+          "text": "lagi.",
+          "start": 2.64,
+          "end": 2.92,
+          "probability": 0.9977
+        },
+        {
+          "text": "Iya.",
+          "start": 3.4,
+          "end": 3.76,
+          "probability": 0.782
+        },
+        {
+          "text": "Potongannya",
+          "start": 4.84,
+          "end": 5.52,
+          "probability": 0.9694
+        },
+        {
+          "text": "10",
+          "start": 5.52,
+          "end": 5.96,
+          "probability": 0.956
+        },
+        {
+          "text": "ribu,",
+          "start": 5.96,
+          "end": 6.72,
+          "probability": 0.9942
+        },
+        {
+          "text": "BIM.",
+          "start": 6.82,
+          "end": 7.24,
+          "probability": 0.613
+        },
+        {
+          "text": "Oh,",
+          "start": 7.9,
+          "end": 8.14,
+          "probability": 0.949
+        },
+        {
+          "text": "jadi",
+          "start": 8.38,
+          "end": 8.58,
+          "probability": 0.9945
+        },
+        {
+          "text": "bayar",
+          "start": 8.58,
+          "end": 8.9,
+          "probability": 0.9913
+        },
+        {
+          "text": "40",
+          "start": 8.9,
+          "end": 9.22,
+          "probability": 0.9859
+        },
+        {
+          "text": "ribu.",
+          "start": 9.22,
+          "end": 9.64,
+          "probability": 0.9967
+        }
+      ]
+    }
+  ],
+  "elapsedSeconds": 7.46
+}

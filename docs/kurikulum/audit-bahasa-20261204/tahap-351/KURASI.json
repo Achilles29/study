@@ -1,0 +1,43 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "a769c6c7f847fbcdc9d251ae02c150432772f8c1fb842b58e8d4ab4ff0cbd335",
+  "questions_read": 100,
+  "questions_reauthored": 32,
+  "questions_retained": 68,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "5f51fd187c868ea0fa494bf6fa054548fc6ed43aac81c5b53c017521cf84e736",
+  "findings": "Read all 100 original prompts, options, keys and explanations. 68 individually confirmed and retained, 32 revised. Fix original #17 wrong ordinal of answer; #72 insufficient equality condition clarified maximum; #53 chart used to solve new margin requirement; #76 targeted readability/information/image correction; strengthen hard #67/77/89/92/93/100. Improve natural contexts, more meaningful distractors, accessibility and accurate messages, attribution and privacy. Diagram preserved, no new media. Original 60 introductory IDs also scoped SD5/6 and SMP7/8 poster typography/communication topics; 240 alias rows synchronized. No universal aesthetic or web compliance claim.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [
+      53
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "retained_media_sha256": "d491ab521102c6b14ede55c7af430055e7fe5e9ab5d73a4cbb2309364a4e80ff",
+    "visual_review": "Original poster layout visually read and native/source matched.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/kelas-04-sd/seni-rupa.md",
+    "source": "Local Fase B semester1 topic4 and RESEARCH; Kemdikdasmen art guide poster and meaningful visual messages. CDC communication index and W3C design guidance as general readability/contrast concepts, no claim print poster WCAG compliance. Cases fictional, no real personal details.",
+    "support_sources": [
+      "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/18.%20Panduan%20Mata%20Pelajaran%20Seni%20Rupa.pdf#page=43",
+      "https://www.cdc.gov/ccindex/tool/page-3.html",
+      "https://www.cdc.gov/ccindex/tool/page-4.html",
+      "https://www.w3.org/WAI/tips/designing/"
+    ]
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 poster purposes/elements,30 applied editing and design,40 bounded layout, interpretation and constrained selection",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs with 240 aliases across four packets.",
+    "Editorial difficulty, not empirical Olympiad calibration."
+  ]
+}

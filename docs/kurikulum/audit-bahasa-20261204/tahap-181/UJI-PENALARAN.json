@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "40 hard questions: independent paper counts, permutations, evidence and source attribution",
+  "plan_sha256": "8da4c325b6fb7453155389bb4694f8ece713ba13fc12fa6f38c2235beffec127",
+  "checks": [
+    {
+      "number": 61,
+      "id": 51762,
+      "key": "B",
+      "answer": "2, oleh Rani dan Bima.",
+      "reason": "Two independent counts; different pictures."
+    },
+    {
+      "number": 62,
+      "id": 51764,
+      "key": "A",
+      "answer": "cerita rekaan, iklan, petunjuk kerja",
+      "reason": "Unique type allocation under stated restrictions."
+    },
+    {
+      "number": 63,
+      "id": 51766,
+      "key": "B",
+      "answer": "5 berbeda, 2 pada keduanya",
+      "reason": "Union five, intersection two."
+    },
+    {
+      "number": 64,
+      "id": 51768,
+      "key": "A",
+      "answer": "Q saja",
+      "reason": "Count colored cells only; P 4 vs 2, Q 3 vs 1."
+    },
+    {
+      "number": 65,
+      "id": 51770,
+      "key": "C",
+      "answer": "R membantah klaim semua kartu; P dan Q tetap memenuhi.",
+      "reason": "One counterexample refutes all; others satisfy."
+    },
+    {
+      "number": 66,
+      "id": 51772,
+      "key": "D",
+      "answer": "menghitung penyalinan satu gambar seolah empat pemotretan",
+      "reason": "All four derive from P, not independent observations."
+    },
+    {
+      "number": 67,
+      "id": 51774,
+      "key": "D",
+      "answer": "Q, karena memberikan jumlah pada gambar yang diminta.",
+      "reason": "Fictional utterance is not evidence for separate picture."
+    },
+    {
+      "number": 68,
+      "id": 51776,
+      "key": "D",
+      "answer": "Dua; Q tidak sesuai.",
+      "reason": "P and R true, Q false."
+    },
+    {
+      "number": 69,
+      "id": 51778,
+      "key": "D",
+      "answer": "Reni dan Tono",
+      "reason": "Image maker and title writer distinct; copying does not change origin."
+    },
+    {
+      "number": 70,
+      "id": 51780,
+      "key": "B",
+      "answer": "Gambar lama sesuai versi1, tetapi keterangan versi2 salah karena hanya tiga bintang.",
+      "reason": "Five original, two replaced, three stars in version2."
+    },
+    {
+      "number": 71,
+      "id": 51782,
+      "key": "C",
+      "answer": "jumlah kartu R belum dipastikan oleh aturan paket kuning saja",
+      "reason": "Yellow implies six, nonyellow can have six or other number."
+    },
+    {
+      "number": 72,
+      "id": 51784,
+      "key": "D",
+      "answer": "P didukung, Q masih perlu pemeriksaan warna",
+      "reason": "Count evidence does not determine colors."
+    },
+    {
+      "number": 73,
+      "id": 51786,
+      "key": "C",
+      "answer": "Dua cerita; tiga gambar bintang hanya hiasan.",
+      "reason": "Contents list states two; decoration not count."
+    },
+    {
+      "number": 74,
+      "id": 51788,
+      "key": "B",
+      "answer": "Tidak membantah aturan awal; kartu selain puisi pun dapat memiliki judul.",
+      "reason": "Poem -> title does not mean title -> poem."
+    },
+    {
+      "number": 75,
+      "id": 51790,
+      "key": "D",
+      "answer": "Belum; objek dan latar berbeda, alasan pembaca belum dicatat.",
+      "reason": "Two differing attributes and no preference reasons; cause not isolated."
+    },
+    {
+      "number": 76,
+      "id": 51792,
+      "key": "A",
+      "answer": "2,1,3 atau 3,2,1",
+      "reason": "[(2, 1, 3), (3, 2, 1)]"
+    },
+    {
+      "number": 77,
+      "id": 51794,
+      "key": "D",
+      "answer": "Tidak; ketiga bintang pada bagian yang dihitung tetap terlihat.",
+      "reason": "Relevant count preserved even though picture cropped."
+    },
+    {
+      "number": 78,
+      "id": 51796,
+      "key": "C",
+      "answer": "8 berbeda, 2 mempunyai kedua fungsi",
+      "reason": "Union all 8; overlap 4,5."
+    },
+    {
+      "number": 79,
+      "id": 51798,
+      "key": "D",
+      "answer": "2, yaitu C dan D.",
+      "reason": "Copies of A do not cover additional works."
+    },
+    {
+      "number": 80,
+      "id": 51800,
+      "key": "C",
+      "answer": "Ada tiga kotak merah dan satu biru pada gambar itu.",
+      "reason": "Keep full counts; all-red contradicted."
+    },
+    {
+      "number": 81,
+      "id": 51802,
+      "key": "D",
+      "answer": "P lalu R atau Q lalu R, tetapi bukan P lalu Q.",
+      "reason": "Add-only paper symbols stay present; singleton then both."
+    },
+    {
+      "number": 82,
+      "id": 51804,
+      "key": "C",
+      "answer": "bagian jumlah pilihan didukung, kesimpulan kualitas untuk semua anak belum didukung",
+      "reason": "Three of five prefer P, quality generalization unsupported."
+    },
+    {
+      "number": 83,
+      "id": 51806,
+      "key": "C",
+      "answer": "Minta guru membantu memilih sumber tentang B; P salah lingkup, Q belum jelas asalnya.",
+      "reason": "One source wrong topic, other unverified; adult help."
+    },
+    {
+      "number": 84,
+      "id": 51808,
+      "key": "D",
+      "answer": "Paling sedikit 3, paling banyak 5.",
+      "reason": "[3, 4, 5]"
+    },
+    {
+      "number": 85,
+      "id": 51810,
+      "key": "B",
+      "answer": "Q merah, R biru",
+      "reason": "Unique derangement with P black."
+    },
+    {
+      "number": 86,
+      "id": 51812,
+      "key": "B",
+      "answer": "Rani menerima kabar melalui Tono, belum melaporkan hitungannya sendiri.",
+      "reason": "Transmission from unnamed source, not count."
+    },
+    {
+      "number": 87,
+      "id": 51814,
+      "key": "A",
+      "answer": "jumlah lima tetap, klaim semua merah diperbaiki menjadi dua merah dan tiga biru",
+      "reason": "Keep confirmed total, correct color claim."
+    },
+    {
+      "number": 88,
+      "id": 51816,
+      "key": "D",
+      "answer": "Klaim tambahan Q salah; gambar depan P belum membuktikan warna belakang.",
+      "reason": "Front image not evidence for back; actual blue contradicts red."
+    },
+    {
+      "number": 89,
+      "id": 51818,
+      "key": "A",
+      "answer": "4, 5, atau 6",
+      "reason": "Overlap 1 to 3, union 7 minus overlap."
+    },
+    {
+      "number": 90,
+      "id": 51820,
+      "key": "B",
+      "answer": "tidak cocok; paket empat kartu memerlukan 8 keping",
+      "reason": "Unit price times count."
+    },
+    {
+      "number": 91,
+      "id": 51822,
+      "key": "D",
+      "answer": "jumlah dua kartu dan panjang tiga petak",
+      "reason": "Both measurable; preference and invitation not measurable by count."
+    },
+    {
+      "number": 92,
+      "id": 51824,
+      "key": "C",
+      "answer": "Lima pembaca memilih P lebih mudah dipahami; sebabnya belum dipisahkan dari perbedaan lain.",
+      "reason": "Preference observations, shape and background covary."
+    },
+    {
+      "number": 93,
+      "id": 51826,
+      "key": "B",
+      "answer": "6",
+      "reason": "[('A', 'C'), ('A', 'E'), ('B', 'C'), ('B', 'E'), ('D', 'C'), ('D', 'E')]"
+    },
+    {
+      "number": 94,
+      "id": 51828,
+      "key": "C",
+      "answer": "Enam gambar, tiga jenis bentuk.",
+      "reason": "Two copies of three distinct symbols."
+    },
+    {
+      "number": 95,
+      "id": 51830,
+      "key": "A",
+      "answer": "Senin",
+      "reason": "Yesterday refers to original fictional Tuesday note."
+    },
+    {
+      "number": 96,
+      "id": 51832,
+      "key": "A",
+      "answer": "1 sampai 4",
+      "reason": "Not all titled implies at least one untitled."
+    },
+    {
+      "number": 97,
+      "id": 51834,
+      "key": "C",
+      "answer": "P termasuk terpanjang, tetapi Q sama panjang.",
+      "reason": "Maximum tied."
+    },
+    {
+      "number": 98,
+      "id": 51836,
+      "key": "A",
+      "answer": "P dan Q",
+      "reason": "Count/color from picture, origin verified separately."
+    },
+    {
+      "number": 99,
+      "id": 51838,
+      "key": "D",
+      "answer": "hitungan itu didukung pemeriksaan mandiri, tetapi tidak membuat seluruh peristiwa cerita menjadi nyata",
+      "reason": "Correct arithmetic independent of fictional context."
+    },
+    {
+      "number": 100,
+      "id": 51840,
+      "key": "C",
+      "answer": "P dan S",
+      "reason": "Four boxes, blue exists; two readers not all; Rani original, Tono copier."
+    }
+  ]
+}

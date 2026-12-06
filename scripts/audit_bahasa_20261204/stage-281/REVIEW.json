@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "3f1334d3ae65c807aa17fe7f2c2b48da2e22f90b55d1fa93c801f5ffbc58d885",
+  "questions_read": 100,
+  "questions_reauthored": 67,
+  "questions_retained": 33,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "d4d720c58eba8b8c37b4cba2313b16b7273b29e3d554dfd4ae6da5316e7635fc",
+  "findings": "100 original and final items read. 67 revised,33 retained. Relevant evidence, scope, completeness, multiple source claims, formal inference, counterexample. #8 replaced unstable chair with print error; #17 thickness, #55 fictional identifiers, #57 and #77 paper card models. #50 shared SMP8 Pancasila ID46340 kept appropriate to responsible discussion and evidence. #62 avoids inferring unexamined from absence on correct lists. Eight image references preserved, no additional images needed.",
+  "images": {
+    "source_image_references": 8,
+    "kept_numbers": [
+      2,
+      11,
+      24,
+      32,
+      41,
+      52,
+      61,
+      78
+    ],
+    "detached_numbers": [],
+    "new_numbers": [],
+    "new_source_count": 0,
+    "retained_media_sha256": "a7873e4a66c6a3b8be99983cbba71274868c0c7e144c87cd81cef6d2a8ce5d7e",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "0fdfc0d7f43d1b390ac9cde3f5aa57d9b1d7bf3fc4250ed94f34a806f714dbce",
+    "media_native_sha256": "fa8a8b0b0e7c6b2afe1800547fe8a159e2a110b21a0484b4335e011db26ba1b6",
+    "media_design_sha256": "66d1fb169ec7de70451bed49a9b33938fcbc74b9c2bd726f6f905b648c97b645",
+    "visual_review": "Two original diagrams visually checked; exact native pixels; no new media.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/logika-dan-berpikir-kritis.md",
+    "source": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/7.%20Final%20Panduan%20Mata%20Pelajaran%20IPAS_03_10_2025_Revisi%204.pdf",
+    "support_sources": [
+      "https://pz.harvard.edu/resources/claim-support-question"
+    ],
+    "guide_read": "Local enrichment semester1 unit1, original RESEARCH. Official Fase B IPAS guide and Harvard concept reference opened anew (no reproduction of its material). Not a compulsory separate national subject."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 direct identification and evidence,30 scope and source comparison,40 formal reasoning, counterexamples, bounds and testing",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 281 shared export rows in five packets, not extra IDs.",
+    "Editorial difficulty; no empirical Olympiad calibration."
+  ]
+}

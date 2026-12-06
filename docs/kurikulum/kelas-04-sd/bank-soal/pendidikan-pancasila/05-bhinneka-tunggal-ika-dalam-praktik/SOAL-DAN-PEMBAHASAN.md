@@ -1,1117 +1,1176 @@
-# Bhinneka tunggal ika dalam praktik — kelas 4 SD
+# Bhinneka tunggal ika dalam praktik — versi terkurasi
 
-## 1. Mudah
+Seluruh 100 baris terkurasi: 70 ID telah diperiksa melalui paket sumber sebelumnya dan 30 ID unik pada tahap ini. ID sebelumnya tidak dihitung ulang.
+
+## 1. Mudah — ID 40042
 
 Gotong royong berarti ....
 
-A. memilih teman hanya dari kesamaan asal keluarga
-B. bekerja bersama untuk kepentingan atau tujuan bersama
-C. mengharuskan satu anak mengerjakan seluruh tugas kelompok
-D. menganggap bantuan tidak memerlukan tujuan yang jelas
+- **A.** memilih teman hanya dari kesamaan asal keluarga
+- **B.** bekerja bersama untuk kepentingan atau tujuan bersama
+- **C.** mengharuskan satu anak mengerjakan seluruh tugas kelompok
+- **D.** menganggap bantuan tidak memerlukan tujuan yang jelas
 
 **Kunci: B.** Gotong royong melibatkan usaha bersama dan kepedulian pada tujuan. Tugas dapat berbeda, tetapi saling mendukung, bukan dilimpahkan seluruhnya kepada satu orang.
 
-## 2. Mudah
+## 2. Mudah — ID 40044
 
-Teman menggunakan bahasa rumah yang berbeda. Agar petunjuk kerja dipahami bersama, kelompok sebaiknya ....
+Rina dan dua temannya menggunakan bahasa berbeda di rumah. Mereka akan menyusun kartu cerita bersama. Bagaimana petunjuk kerja disampaikan agar semua dapat ikut?
 
-A. menganggap semua pasti paham tanpa memeriksa
-B. melarang teman menjelaskan istilah dari pengalamannya
-C. memakai cara komunikasi yang dipahami anggota dan menjelaskan istilah yang belum jelas
-D. menilai kecerdasan teman dari bahasa rumahnya
+- **A.** gunakan bahasa yang paling dikuasai ketua saja
+- **B.** anggap semua paham jika bahasanya belum pernah dipertanyakan
+- **C.** gunakan bahasa yang dipahami bersama dan jelaskan istilah yang belum jelas
+- **D.** minta seluruh keluarga mengubah bahasa sehari-harinya sebelum kelompok bekerja
 
-**Kunci: C.** Komunikasi membantu kerja sama jika maknanya dapat diikuti. Bahasa rumah tidak menjadi ukuran kecerdasan; penjelasan dapat memakai bahasa persatuan serta cara lain yang sesuai kebutuhan.
+**Kunci: C.** Bahasa bersama dan penjelasan istilah memudahkan komunikasi untuk kegiatan tertentu. Hal itu tidak mengharuskan anak mengganti bahasa keluarga atau menganggap bahasa menentukan kemampuan.
 
-## 3. Mudah
+## 3. Mudah — ID 40046
 
-Sebelum membagi tugas, informasi yang paling berguna ialah ....
+Kelompok mempunyai tugas menggambar, menulis, dan memeriksa. Sebelum memberikan peran, apa yang perlu ditanyakan kepada anggota?
 
-A. dugaan bahwa semua anak dari satu daerah pasti pandai tugas yang sama
-B. jumlah huruf pada nama anggota sebagai satu-satunya ukuran
-C. kebutuhan pekerjaan serta kemampuan dan kesediaan anggota yang telah ditanyakan
-D. siapa yang paling dekat dengan pemilik alat tanpa menanyakan kebutuhan tugas
+- **A.** berapa banyak alat pribadi yang dibawa agar dapat menentukan semua peran
+- **B.** berapa lama setiap anggota telah bergabung tanpa membahas kesediaannya
+- **C.** kemampuan, kesediaan dan kebutuhan bantuan terkait tiap tugas
+- **D.** asal daerah masing-masing untuk menebak kemampuan
 
-**Kunci: C.** Pembagian memerlukan informasi tentang pekerjaan dan orangnya secara nyata. Dugaan berdasarkan asal, nama, atau kedekatan tidak menggantikan pemeriksaan kemampuan maupun kesediaan.
+**Kunci: C.** Peran dapat dipilih menurut kebutuhan pekerjaan dan informasi nyata tentang anggota. Asal, kepemilikan barang, atau lama menjadi anggota tidak menentukan kemampuan seseorang secara otomatis.
 
-## 4. Mudah
+## 4. Mudah — ID 40048
 
 Pada bagan, dua pekerjaan awal yang dapat dikerjakan bersamaan oleh orang berbeda ialah .... 
 
-![Ilustrasi soal](gambar/004-1.png)
+![Ilustrasi soal](gambar/06-alur-papan-karya.png)
 
 
 
-A. memeriksa dan menempel sebelum gambar tersedia
-B. menempel dan menyiapkan keterangan sebelum pemeriksaan
-C. memeriksa pasangan sebelum kedua bahan siap
-D. memilih gambar dan menyiapkan keterangan
+- **A.** memeriksa dan menempel sebelum gambar tersedia
+- **B.** menempel dan menyiapkan keterangan sebelum pemeriksaan
+- **C.** memeriksa pasangan sebelum kedua bahan siap
+- **D.** memilih gambar dan menyiapkan keterangan
 
 **Kunci: D.** Bagan menunjukkan A/B sebagai dua jalur awal yang dapat berlangsung bersamaan. C menunggu hasil keduanya, sedangkan D menunggu pemeriksaan C.
 
-## 5. Mudah
+## 5. Mudah — ID 40050
 
-Membantu teman mengerjakan tugas kelompok sebaiknya dilakukan dengan ....
+Ayu baru mulai menyusun kartu dan terlihat memerlukan bantuan pada beberapa bagian. Beni sudah selesai menyusun kartunya. Bagaimana ia dapat membantu tanpa mengambil alih tugas Ayu?
 
-A. menganggap penerima bantuan tidak boleh memberi gagasan
-B. menawarkan bantuan dan menyepakati bagian yang dibantu
-C. mengganti namanya pada hasil kerja menjadi nama pemberi bantuan
-D. langsung mengambil seluruh pekerjaannya tanpa menanyakan
+- **A.** pindahkan semua kartu Ayu ke tempat Beni lalu kerjakan sendiri
+- **B.** tanyakan bagian yang membutuhkan bantuan dan sepakati yang akan dikerjakan bersama
+- **C.** anggap Ayu tidak mampu menyusun karena ia masih belajar
+- **D.** ganti nama Ayu pada daftar tugas menjadi nama Beni
 
-**Kunci: B.** Bantuan dapat mendukung tanpa mengambil alih pilihan dan pengakuan teman. Bertanya membantu mengetahui kebutuhan nyata serta bagian yang tetap dikerjakan masing-masing.
+**Kunci: B.** Menanyakan bantuan yang diperlukan menghargai pilihan Ayu dan mempertahankan kesempatan mencoba. Peran bantuan tidak otomatis memindahkan seluruh tanggung jawab atau kepengarangan.
 
-## 6. Mudah
+## 6. Mudah — ID 40052
 
-Satu anak pandai menggambar, anak lain teliti membaca. Perbedaan itu dapat ....
+Mila suka menggambar, Nino teliti membaca tulisan. Kelompok hendak membuat poster dengan judul yang benar dan ilustrasi yang jelas. Apa manfaat perbedaan kemampuan mereka?
 
-A. membuat salah satu anak lebih berhak dihormati sebagai manusia
-B. membuktikan mereka tidak mungkin satu kelompok
-C. menentukan bahwa pembaca tidak boleh belajar menggambar
-D. saling melengkapi dalam membuat dan memeriksa karya
+- **A.** Nino tidak boleh mencoba menggambar pada kegiatan lain
+- **B.** Mila harus mengerjakan semua tugas karena gambar lebih terlihat
+- **C.** keduanya harus memiliki keterampilan identik sebelum bekerja bersama
+- **D.** peran menggambar dan membaca ulang dapat saling melengkapi
 
-**Kunci: D.** Kemampuan yang berbeda dapat mendukung tujuan bersama. Pembagian tugas bukan penetapan nilai manusia atau larangan mempelajari kemampuan lain.
+**Kunci: D.** Tugas berbeda dapat digunakan untuk mencapai satu tujuan. Pembagian menurut kemampuan sekarang tidak menetapkan nilai seseorang atau melarang belajar peran lain.
 
-## 7. Mudah
+## 7. Mudah — ID 40054
 
-Ketika hasil karya kelompok dipamerkan, nama anggota yang berkontribusi perlu ....
+Karya kelompok dibuat oleh penulis, penggambar, dan pemeriksa. Saat foto hasil diambil, pemeriksa sedang mengembalikan alat. Bagaimana nama anggota dicatat?
 
-A. diurutkan menurut harga barang yang dibawanya sebagai ukuran martabat
-B. dihapus jika tugasnya tidak terlihat pada foto akhir
-C. diganti dengan nama pemilik alat saja
-D. diakui sesuai kontribusinya
+- **A.** tulis hanya dua orang yang terlihat pada foto
+- **B.** tulis nama pemilik alat sebagai pembuat seluruh karya
+- **C.** hapus pemeriksa karena pekerjaannya tidak menambah gambar
+- **D.** tulis setiap nama dan kontribusi yang benar-benar dikerjakannya
 
-**Kunci: D.** Pengakuan mengikuti pekerjaan serta sumber gagasan, termasuk bagian yang tidak tampak pada foto. Memiliki alat atau memberi bahan tidak menghapus kontribusi orang lain.
+**Kunci: D.** Pemeriksaan dan pengembalian alat merupakan kontribusi nyata bila dilakukan. Foto hasil tidak selalu mencakup seluruh proses atau menunjukkan semua anggota.
 
-## 8. Mudah
+## 8. Mudah — ID 40056
 
-Kerja sama lintas perbedaan dapat terjadi ketika ....
+Tiga peserta menyukai permainan yang berbeda, tetapi sepakat bersama-sama menata koleksi kartu. Apa yang ditunjukkan kegiatan itu?
 
-A. perbedaan dijadikan alasan menutup kesempatan bergabung
-B. anak hanya boleh membantu yang mempunyai kesukaan sama
-C. anak dengan latar berbeda saling mendukung menyelesaikan kegiatan
-D. semua anggota diwajibkan mengaku mempunyai kebiasaan keluarga sama
+- **A.** ketiganya harus memilih permainan keluarga yang sama lebih dahulu
+- **B.** peserta yang mempunyai kesukaan paling berbeda tidak boleh menata kartu
+- **C.** perbedaan kesukaan tidak menghalangi kerja menuju tujuan bersama
+- **D.** kegiatan bersama membuktikan semua kesukaan mereka telah berubah menjadi sama
 
-**Kunci: C.** Persatuan tidak mengharuskan identitas dan pengalaman sama. Kerja bersama dapat dibangun dengan tujuan, komunikasi, dan sikap menghargai perbedaan.
+**Kunci: C.** Kerja sama dapat dilakukan oleh orang dengan minat dan pengalaman berbeda. Tujuan bersama tidak memerlukan semua identitas atau kesukaan sama.
 
-## 9. Mudah
+## 9. Mudah — ID 40058
 
-Satu kelompok hanya mempunyai satu penggaris. Cara memakai yang mendukung kerja bersama ialah ....
+Satu penggaris dipakai tiga anggota. Rafi perlu mengukur dua sisi kartu, Mila baru memerlukannya setelah menulis judul, Nino baru perlu penggaris ketika kartu berikutnya siap. Apa langkah yang membantu kelompok?
 
-A. menyembunyikannya agar hanya satu anggota dapat bekerja
-B. mengatur giliran berdasarkan kebutuhan tugas yang disepakati
-C. menulis pemilik penggaris sebagai pembuat semua bagian
-D. menganggap yang belum mendapat alat tidak mempunyai tugas
+- **A.** simpan penggaris untuk anggota pertama sepanjang kegiatan
+- **B.** bicarakan urutan pemakaian sesuai kebutuhan tahap masing-masing
+- **C.** bagikan giliran tanpa menjelaskan kapan alat berpindah
+- **D.** tulis pemilik penggaris sebagai pembuat semua kartu
 
-**Kunci: B.** Giliran yang jelas membantu penggunaan sumber terbatas. Kepemilikan alat, kesempatan memakai, serta kontribusi merupakan hal yang perlu dibedakan.
+**Kunci: B.** Pengaturan berdasarkan kebutuhan tugas membantu alat berpindah ketika dapat digunakan. Pemilikan barang dan kontribusi terhadap hasil tetap merupakan hal berbeda.
 
-## 10. Mudah
+## 10. Mudah — ID 40060
 
-Saat seorang anggota belum mengerti petunjuk, kelompok perlu ....
+Danu belum memahami arti tanda panah pada petunjuk menyusun kartu. Dua temannya sudah mulai bekerja. Bagaimana kelompok dapat membantu Danu tetap berperan?
 
-A. mencatat bahwa tugasnya sudah selesai agar rapat cepat berakhir
-B. menyamakan belum mengerti dengan tidak mau membantu
-C. langsung menghapus namanya dari kelompok
-D. memberi penjelasan dengan cara yang dapat diikutinya
+- **A.** anggap Danu tidak mau membantu karena belum mulai
+- **B.** tulis bahwa pekerjaan Danu telah selesai agar daftar lengkap
+- **C.** pindahkan seluruh tugas Danu ke anggota lain tanpa menjelaskan
+- **D.** jelaskan makna panah dengan contoh, lalu periksa apakah Danu dapat melanjutkan
 
-**Kunci: D.** Belum memahami memerlukan kejelasan, bukan tebakan niat atau hasil. Penjelasan dapat disesuaikan sambil memeriksa kembali pemahamannya.
+**Kunci: D.** Kesulitan memahami petunjuk dapat diatasi dengan penjelasan dan kesempatan mencoba. Belum mulai tidak otomatis berarti menolak atau tidak mampu berkontribusi.
 
-## 11. Mudah
+## 11. Mudah — ID 40062
 
-Pembagian tugas yang adil perlu memperhatikan ....
+Sebuah kelompok hendak membagi tiga peran. Salah satu anak membutuhkan petunjuk dibacakan, anak lain baru belajar menggambar. Apa yang sebaiknya dipertimbangkan?
 
-A. asal keluarga sebagai penentu tetap semua peran
-B. kebutuhan tugas, kondisi anggota, kesempatan, dan kesepakatan
-C. harga sumbangan sebagai satu-satunya dasar memberi kesempatan
-D. anggapan bahwa semua kebutuhan selalu sama
+- **A.** jumlah barang yang dibawa sebagai ukuran hak berperan
+- **B.** kebutuhan tugas, kemampuan, bantuan yang diperlukan dan kesediaan masing-masing
+- **C.** anggapan semua anak memerlukan bantuan yang sama
+- **D.** asal keluarga untuk menentukan peran tetap setiap anak
 
-**Kunci: B.** Adil memerlukan perhatian pada keadaan dan kesempatan nyata. Ia tidak berarti menebak kemampuan dari identitas atau menghapus kebutuhan berbeda agar tampak seragam.
+**Kunci: B.** Pembagian yang adil memperhatikan kesempatan nyata dan kebutuhan pekerjaan. Bantuan yang berbeda tidak mengurangi nilai atau hak anggota.
 
-## 12. Mudah
+## 12. Mudah — ID 40064
 
-Nuri membersihkan meja, Raka menyusun buku. Mereka dapat disebut bekerja sama jika ....
+Nuri membersihkan permukaan meja, Raka menyusun buku di rak, dan Mila mencatat jumlahnya. Ketiganya menyiapkan pojok baca. Mengapa mereka disebut bekerja sama?
 
-A. kedua pekerjaan mendukung tujuan bersama yang mereka jalankan
-B. masing-masing dilarang mengetahui tujuan kegiatan
-C. setiap gerakan tubuh mereka harus persis sama
-D. salah satu mengambil nama hasil pekerjaan yang lain
+- **A.** pekerjaan berbeda mereka saling mendukung tujuan yang sama
+- **B.** setiap anak harus melakukan gerakan yang persis sama
+- **C.** semua hasil perlu dicatat sebagai pekerjaan satu orang
+- **D.** mereka hanya bekerja sama jika menggunakan alat yang sama
 
-**Kunci: A.** Kerja sama dapat berisi peran berbeda yang saling mendukung. Kesamaan gerak tidak diperlukan, tetapi tujuan dan hubungan pekerjaan perlu dipahami.
+**Kunci: A.** Kerja sama menghubungkan beberapa tindakan menuju satu tujuan. Tindakan berbeda dapat sama-sama diperlukan.
 
-## 13. Mudah
+## 13. Mudah — ID 40066
 
-Teman belum dapat membawa bahan dari rumah. Sikap kelompok yang menjaga kesempatan belajar ialah ....
+Dito belum dapat membawa kertas dari rumah, tetapi siap mengerjakan tugas bersama. Apa yang dapat dilakukan kelompok?
 
-A. mencari bahan bersama atau menyesuaikan tugas tanpa merendahkan
-B. membuatnya mengaku sudah membawa bahan agar catatan tampak lengkap
-C. menilai semua gagasannya lebih rendah dari pembawa bahan
-D. menghapus hak belajarnya sampai membawa bahan baru
+- **A.** membicarakan bahan bersama yang boleh dipakai serta peran Dito
+- **B.** membuat Dito mengaku membawa kertas agar daftar terlihat sama
+- **C.** menilai semua usul Dito kurang baik karena tidak membawa bahan
+- **D.** menghilangkan giliran belajar Dito sampai ia membawa bahan sendiri
 
-**Kunci: A.** Keterbatasan bahan dapat diatasi melalui pengelolaan dan penyesuaian. Hak belajar serta penghormatan tidak dibeli dengan sumbangan bahan, dan catatan tetap jujur.
+**Kunci: A.** Kendala persediaan dapat dibahas tanpa mempermalukan atau menghilangkan hak belajar. Dito tetap dapat berkontribusi melalui peran yang sesuai.
 
-## 14. Mudah
+## 14. Mudah — ID 40068
 
-Ketika dua cara kerja berbeda muncul, langkah awal yang membantu ialah ....
+Rina ingin mengurutkan gambar berdasarkan warna; Beni berdasarkan isi cerita. Keduanya mempunyai alasan. Apa langkah awal yang membantu?
 
-A. menyebut semua perbedaan sebagai penolakan bekerja sama
-B. mengubah catatan agar seolah tidak pernah ada dua cara
-C. memahami alasan serta kebutuhan tiap cara sebelum memilih atau menggabungkan
-D. menganggap cara dari anggota baru pasti salah
+- **A.** pilih cara dari anak yang lebih dahulu bergabung tanpa mendengar alasan
+- **B.** hapus salah satu usul dari catatan sebelum pembahasan
+- **C.** dengar alasan masing-masing, lalu bandingkan kecocokan dengan tujuan karya
+- **D.** anggap perbedaan cara selalu berarti menolak bekerja sama
 
-**Kunci: C.** Perbedaan dapat menjadi bahan untuk memperbaiki kerja. Memahami alasan memberi dasar memilih tanpa menilai gagasan dari status anggota atau memalsukan riwayat.
+**Kunci: C.** Alasan dan tujuan memberi dasar untuk membandingkan atau menggabungkan cara. Perbedaan tidak otomatis menunjukkan ketidakmauan bekerja bersama.
 
-## 15. Mudah
+## 15. Mudah — ID 40070
 
 Beni menawarkan memegang kotak ketika Ana menata isinya. Ana setuju. Peristiwa ini menunjukkan ....
 
-A. bantuan yang disepakati untuk mendukung pekerjaan
-B. bukti bahwa Ana tidak dapat mengerjakan tugas apa pun
-C. kewajiban Ana menyerahkan seluruh barang pribadinya
-D. pengambilalihan semua gagasan Ana oleh Beni
+- **A.** bantuan yang disepakati untuk mendukung pekerjaan
+- **B.** bukti bahwa Ana tidak dapat mengerjakan tugas apa pun
+- **C.** kewajiban Ana menyerahkan seluruh barang pribadinya
+- **D.** pengambilalihan semua gagasan Ana oleh Beni
 
 **Kunci: A.** Bantuan terbatas yang disetujui tidak memindahkan seluruh pekerjaan atau kepemilikan. Kita cukup menyimpulkan peran yang benar-benar disebutkan.
 
-## 16. Mudah
+## 16. Mudah — ID 40072
 
 Seorang anggota sedang beristirahat sesuai kesepakatan karena kelelahan. Dari keadaan itu saja, teman tidak boleh langsung menyimpulkan ....
 
-A. kondisinya pada saat itu perlu diperhatikan
-B. ada kesepakatan yang disebut dalam cerita
-C. ia sedang beristirahat pada waktu yang diamati
-D. ia sengaja tidak mau berkontribusi sama sekali
+- **A.** kondisinya pada saat itu perlu diperhatikan
+- **B.** ada kesepakatan yang disebut dalam cerita
+- **C.** ia sedang beristirahat pada waktu yang diamati
+- **D.** ia sengaja tidak mau berkontribusi sama sekali
 
 **Kunci: D.** Jeda yang sesuai kesepakatan bukan bukti niat menghindari seluruh kontribusi. Perlu melihat riwayat serta keadaan, bukan menilai dari satu potongan waktu.
 
-## 17. Mudah
+## 17. Mudah — ID 40074
 
-Tujuan memberi penjelasan tugas kepada anggota baru ialah ....
+Rafi baru bergabung ketika kelompok sedang mempersiapkan kartu. Ia belum tahu tujuan kegiatan atau tugas yang tersisa. Apa langkah pertama yang membantu?
 
-A. agar anggota lama tidak perlu lagi mendengar usulnya
-B. agar ia selalu mendapat bagian sisa tanpa bertanya
-C. agar hasil lama dianggap dibuat olehnya sendiri
-D. agar ia memahami tujuan dan dapat ikut berperan
+- **A.** beri seluruh sisa tugas tanpa menjelaskan apa yang perlu dibuat
+- **B.** catat Rafi sudah mengerjakan semua tugas lama
+- **C.** minta Rafi menonton saja walaupun masih ada peran yang dapat diisi
+- **D.** jelaskan tujuan dan pilihan peran, lalu tanyakan peran yang dapat ia jalankan
 
-**Kunci: D.** Penjelasan membuka kesempatan berpartisipasi. Status baru tidak menghapus hak memberi gagasan dan tidak mengubah riwayat siapa membuat pekerjaan sebelumnya.
+**Kunci: D.** Informasi tujuan dan kesempatan memilih peran memungkinkan anggota baru ikut berpartisipasi. Pekerjaan lama tetap dicatat pada pelaksana sebenarnya.
 
-## 18. Mudah
+## 18. Mudah — ID 40076
 
-Jika tugas seorang anggota sudah selesai lebih dahulu, ia dapat ....
+Rina selesai mewarnai judul, sedangkan Mila masih menata gambar. Apa tindakan Rina yang mendukung kerja sama?
 
-A. memeriksa kebutuhan kelompok dan menawarkan bantuan yang sesuai
-B. langsung mengubah semua tugas teman tanpa izin
-C. mencatat seluruh hasil kelompok sebagai pekerjaannya
-D. menganggap teman yang masih bekerja pasti sengaja lambat
+- **A.** tanyakan apakah Mila memerlukan bantuan pada bagian tertentu
+- **B.** ambil semua gambar tanpa persetujuan lalu atur sendiri
+- **C.** catat seluruh karya sebagai pekerjaan Rina karena selesai lebih cepat
+- **D.** anggap Mila sengaja memperlambat kelompok sebelum menanyakan hambatan
 
-**Kunci: A.** Selesai pada satu bagian dapat membuka bantuan pada bagian lain. Penawaran memperhatikan kebutuhan, tanpa menebak niat atau menghapus kontribusi teman.
+**Kunci: A.** Tugas yang selesai dapat membuka kesempatan membantu. Menawarkan bantuan sesuai kebutuhan menjaga peran Mila serta ketepatan pengakuan.
 
-## 19. Mudah
+## 19. Mudah — ID 40078
 
-Hasil kelompok belum tentu menunjukkan ....
+Sebuah poster sudah lengkap, tetapi tidak ada catatan siapa membuat gambar dan siapa menulis teks. Informasi mana belum dapat diketahui dari poster saja?
 
-A. bahwa ada benda atau karya yang dapat diperiksa
-B. siapa mengerjakan setiap bagian jika riwayatnya tidak dicatat
-C. bahwa hasil dapat dibandingkan dengan tujuan
-D. bahwa anggota dapat membahas tindak lanjut
+- **A.** bahwa poster dapat diperiksa kondisinya
+- **B.** asal setiap bagian dan kontribusi masing-masing anggota
+- **C.** bahwa terdapat gambar dan teks yang terlihat
+- **D.** bahwa hasil dapat dibandingkan dengan tujuan kegiatan
 
-**Kunci: B.** Karya akhir memberi informasi tentang hasil, tetapi asal tiap bagian memerlukan catatan atau keterangan proses. Kita tidak menebaknya hanya dari penampilan hasil akhir.
+**Kunci: B.** Karya akhir menunjukkan apa yang dihasilkan, tetapi belum tentu menunjukkan siapa mengerjakan setiap bagian. Catatan atau keterangan proses dibutuhkan.
 
-## 20. Mudah
+## 20. Mudah — ID 40080
 
-Kelompok yang bekerja sama perlu menyampaikan hambatan agar ....
+Kelompok menunggu gambar dari Nino sebelum dapat menulis keterangan. Nino belum memiliki bahan yang dibutuhkan. Mengapa ia perlu menyampaikan kendalanya?
 
-A. tugas serta bantuan dapat disesuaikan berdasarkan keadaan nyata
-B. nama orang yang meminta bantuan dihapus dari hasil
-C. semua pekerjaan langsung dianggap tidak pernah terjadi
-D. hambatan dapat dipakai merendahkan satu anggota
+- **A.** agar kelompok dapat mencari bahan atau menyesuaikan tugas berdasarkan keadaan nyata
+- **B.** agar semua pekerjaan yang sudah dilakukan dianggap hilang
+- **C.** agar nama Nino dihapus dari hasil
+- **D.** agar kelompok dapat menuliskan bahwa gambar sudah tersedia
 
-**Kunci: A.** Informasi hambatan memberi dasar tindak lanjut. Menyampaikan kebutuhan bukan alasan menghapus penghargaan atau mengabaikan pekerjaan yang sudah selesai.
+**Kunci: A.** Informasi hambatan membantu kelompok menentukan dukungan atau perubahan yang layak. Melaporkannya bukan alasan untuk menganggap pekerjaan sudah selesai atau menghapus anggota.
 
-## 21. Mudah
+## 21. Mudah — ID 40082
 
-Sikap menghargai perbedaan kebiasaan keluarga dalam kerja kelompok ialah ....
+Dalam kegiatan membuat kartu, Rina mengenalkan cara yang biasa dipakai keluarganya. Nala memiliki cara berbeda. Apa sikap yang menunjukkan penghargaan?
 
-A. mendengarkan penjelasan dan mencari cara bersama tanpa memaksa semua mengaku sama
-B. memutuskan kemampuan anak dari daerah keluarganya
-C. melarang orang yang berbeda kebiasaan ikut memeriksa hasil
-D. menganggap kebiasaan yang belum dikenal pasti salah
+- **A.** dengarkan cara keduanya dan cari cara bersama yang cocok untuk tugas
+- **B.** minta semua keluarga mengakui kebiasaan yang sama
+- **C.** pilih cara berdasarkan daerah asal tanpa mendengar penjelasan
+- **D.** anggap kebiasaan yang belum dikenal pasti tidak berguna
 
-**Kunci: A.** Kebiasaan dapat dijelaskan dan diatur pertemuannya dalam kegiatan bersama. Penghargaan tidak memerlukan penyeragaman identitas atau dugaan tentang kemampuan.
+**Kunci: A.** Kebiasaan dapat menjadi sumber ide. Mendengar dan memeriksa kecocokan cara menghargai perbedaan tanpa menganggap semua cara harus selalu sama.
 
-## 22. Mudah
+## 22. Mudah — ID 70780
 
-Semboyan Bhinneka Tunggal Ika menekankan ...
+Di sekolah, teman-teman memiliki kebiasaan keluarga yang beragam. Mereka tetap saling menghormati dan bekerja sama. Makna Bhinneka Tunggal Ika yang tampak adalah ... .
 
-A. perbedaan selalu menghalangi kerja bersama
-B. persatuan dalam keberagaman
-C. satu kelompok boleh menghapus kelompok lain
-D. semua orang harus mempunyai kebiasaan identik
+- **A.** semua kebiasaan harus dibuat persis sama sebelum bekerja sama
+- **B.** bersatu walaupun memiliki perbedaan
+- **C.** setiap kelompok hanya boleh membantu yang memiliki kebiasaan sama
+- **D.** perbedaan harus diabaikan agar setiap orang kehilangan identitas
 
-**Kunci: B.** Persatuan dapat dibangun sambil menghargai keberagaman, bukan mensyaratkan semua latar dan kebiasaan menjadi sama.
+**Kunci: B.** Bhinneka Tunggal Ika mengajak menjaga persatuan dalam keberagaman tanpa menghapus perbedaan.
 
-## 23. Mudah
+## 23. Mudah — ID 70782
 
-Kelompok terdiri atas murid dari beberapa daerah. Agar semua dapat mengikuti petunjuk bersama, pilihan yang membantu ialah ...
+Pada lokakarya kelas, penjelasan awal menggunakan ungkapan yang belum dipahami dua peserta. Bagaimana agar semua dapat ikut tanpa menghilangkan ungkapan budaya itu?
 
-A. menentukan arti petunjuk dari asal daerah
-B. bahasa Indonesia yang dipahami bersama disertai penjelasan bila perlu
-C. hanya bahasa yang dikuasai ketua meski teman belum paham
-D. melarang teman meminta penjelasan
+- **A.** hapus seluruh ungkapan budaya sebelum peserta bisa belajar
+- **B.** jelaskan arti ungkapan dalam bahasa yang dipahami bersama dan periksa apakah semua memahami
+- **C.** mulai kegiatan tanpa menunggu dua peserta memahami
+- **D.** minta dua peserta menghafal bunyinya tanpa menjelaskan arti
 
-**Kunci: B.** Bahasa Indonesia dapat menjadi bahasa penghubung. Pemahaman tetap diperiksa agar bahasa bersama benar-benar membantu akses.
+**Kunci: B.** Penjelasan makna memungkinkan akses bagi semua sambil mempertahankan ungkapan sebagai bahan belajar.
 
-## 24. Mudah
+## 24. Mudah — ID 70784
 
-Murid yang dapat menggambar dan yang dapat menyusun kata ingin membuat poster bersama. Cara memanfaatkan keragaman kemampuan ialah ...
+Dina pandai menulis dan Rafi senang menyusun ilustrasi. Keduanya akan menyiapkan poster. Pembagian awal yang mendukung kerja sama ialah ... .
 
-A. memberi nama tanpa kesempatan memilih tugas
-B. menganggap satu kemampuan menggantikan semua orang
-C. menilai seluruh sumbangan hanya dari gambar
-D. mendiskusikan peran yang saling melengkapi dan disetujui
+- **A.** berikan kedua pekerjaan kepada Dina tanpa menanyakan Rafi
+- **B.** pisahkan keduanya menjadi kelompok yang tidak boleh berbagi karya
+- **C.** pilih tugas dari urutan nama saja
+- **D.** bicarakan peran menulis serta ilustrasi dengan keduanya
 
-**Kunci: D.** Kerja sama dapat memakai kelebihan berbeda sambil memberi ruang persetujuan serta belajar, bukan menghapus sumbangan selain satu jenis.
+**Kunci: D.** Kemampuan dan minat dapat saling melengkapi jika peran disepakati sesuai tujuan dan kebutuhan.
 
-## 25. Mudah
+## 25. Mudah — ID 70786
 
-Persatuan dalam kegiatan membersihkan kelas tampak ketika ...
+Empat anak menyiapkan sudut baca. Ada yang menata buku, ada yang mencatat label, dan ada yang membersihkan meja. Mengapa pekerjaan itu menjadi gotong royong?
 
-A. anggota yang berbeda dilarang membantu
-B. setiap kelompok mengotori bagian kelompok lain
-C. anggota menyepakati tugas untuk kepentingan ruang bersama
-D. alat bersama disimpan untuk satu daerah saja
+- **A.** semua anak harus mengerjakan satu pekerjaan yang persis sama
+- **B.** setiap anak menyiapkan ruang bagi dirinya sendiri
+- **C.** pekerjaan berbeda-beda mendukung pojok baca yang dapat digunakan bersama
+- **D.** tujuan ditentukan oleh anak yang bekerja paling lama saja
 
-**Kunci: C.** Tujuan bersama menjadi penghubung tindakan anggota. Pembatasan berdasarkan daerah atau saling merugikan tidak mendukungnya.
+**Kunci: C.** Gotong royong menggabungkan sumbangan berbeda untuk manfaat bersama.
 
-## 26. Mudah
+## 26. Mudah — ID 70788
 
-Teman belum memahami petunjuk kerja. Bantuan yang paling berkaitan ialah ...
+Nala dapat menempel gambar, tetapi belum memahami urutan yang tertulis pada petunjuk. Apa bantuan paling langsung sebelum ia mulai?
 
-A. mengganti nama kelompok saja
-B. menjelaskan bagian yang belum dipahami
-C. menganggap tanda tangan selalu berarti paham
-D. menambah hiasan tanpa menjelaskan
+- **A.** ambil seluruh pekerjaannya tanpa bertanya
+- **B.** jelaskan urutan dengan contoh sederhana dan pastikan ia memahami
+- **C.** ganti semua gambar yang sudah ia pilih
+- **D.** beri tahu bahwa namanya sudah tertulis sehingga ia pasti memahami
 
-**Kunci: B.** Kebutuhan yang diketahui adalah pemahaman. Penjelasan menjawabnya, sedangkan tampilan atau tanda tangan tidak otomatis memenuhinya.
+**Kunci: B.** Bantuan menargetkan bagian petunjuk yang belum dipahami dan memungkinkan Nala tetap mengerjakan tugasnya.
 
-## 27. Mudah
+## 27. Mudah — ID 70790
 
-Kelompok menyukai dua warna berbeda untuk poster bersama. Perbedaan itu dapat disikapi dengan ...
+Kelompok ingin menentukan latar poster. Dua anggota menyukai biru dan dua lainnya menyukai kuning. Mereka belum membahas tujuan warna. Langkah pertama yang membantu adalah ... .
 
-A. membahas alasan dan mencari pilihan yang sesuai tujuan
-B. melarang semua pendapat kecuali ketua
-C. menilai persahabatan hanya dari kesamaan warna
-D. menyimpulkan kelompok pasti tidak dapat bekerja sama
+- **A.** dengarkan alasan pilihan dan bandingkan keterbacaan tulisan pada kedua latar
+- **B.** tetapkan warna menurut siapa yang berbicara lebih dulu
+- **C.** pilih kedua warna tanpa memeriksa apakah tulisan terlihat
+- **D.** akhiri kerja kelompok sebab pilihan berbeda
 
-**Kunci: A.** Perbedaan pilihan tidak otomatis meniadakan tujuan bersama. Pembahasan dapat menghubungkan alasan dengan kebutuhan kegiatan.
+**Kunci: A.** Perbedaan kesukaan dapat dibicarakan dengan ukuran yang sesuai tujuan poster, misalnya keterbacaan, bukan alasan memutus kerja sama.
 
-## 28. Mudah
+## 28. Mudah — ID 70792
 
-Sumbangan anggota dalam kerja bersama sebaiknya dicatat ...
+Lina menyiapkan bahan, Beni menulis judul, dan Tia membawakan hasil di depan kelas. Nama yang seharusnya memperoleh penghargaan sebagai kelompok adalah ... .
 
-A. sesuai pekerjaan yang benar-benar dilakukan
-B. seluruhnya atas nama orang yang paling dikenal
-C. hanya atas nama pembawa hasil
-D. menurut banyaknya huruf nama
+- **A.** ketiganya, dengan peran masing-masing dicatat
+- **B.** hanya Tia karena terlihat pada saat presentasi
+- **C.** hanya Beni karena judul paling menonjol
+- **D.** hanya Lina karena bekerja paling awal
 
-**Kunci: A.** Pencatatan peran yang tepat menghargai kerja anggota. Membawa hasil bukan bukti menjadi satu-satunya pembuat.
+**Kunci: A.** Tiga peran berbeda mendukung karya kelompok. Penghargaan tidak bergantung hanya pada siapa yang tampil.
 
-## 29. Mudah
+## 29. Mudah — ID 70794
 
-Murid baru boleh membantu setelah petunjuk dijelaskan dan tugas disepakati. Yang menunjukkan persatuan ialah ...
+Seorang murid baru datang ketika kelas mulai membagi tugas pameran. Ia belum mengetahui tujuan kegiatan. Apa sambutan yang membantunya ikut bekerja?
 
-A. memberi akses penjelasan serta kesempatan ikut sesuai kesepakatan
-B. menyuruhnya menebak tugas
-C. menganggap semua pendatang pasti tidak ingin membantu
-D. menetapkan murid baru selalu penonton
+- **A.** jelaskan tujuan dan peran yang tersedia, kemudian dengarkan pilihan serta kebutuhannya
+- **B.** berikan pekerjaan yang belum dipahami tanpa penjelasan
+- **C.** biarkan hanya melihat sampai semua tugas selesai
+- **D.** minta ia memilih tanpa mengetahui isi tugas
 
-**Kunci: A.** Keanggotaan baru tidak menghapus kesempatan. Penjelasan dan kesepakatan menolong partisipasi nyata.
+**Kunci: A.** Keikutsertaan berarti memperoleh informasi serta kesempatan nyata memilih peran, bukan sekadar hadir.
 
-## 30. Mudah
+## 30. Mudah — ID 70796
 
-Kegiatan bersama memakai satu alat yang terbatas. Sikap yang membantu semua anggota ialah ...
+Empat anak membutuhkan satu penggaris untuk membuat karya. Tidak semuanya memerlukannya pada saat yang sama. Apa keputusan awal yang tepat?
 
-A. menutup kesempatan kelompok kecil
-B. menganggap yang paling cepat berhak atas seluruh waktu
-C. membawa pulang alat tanpa izin
-D. mengatur giliran sesuai kebutuhan dan tujuan
+- **A.** beri penggaris kepada anak yang paling cepat hingga kegiatan selesai
+- **B.** biarkan setiap anak mengambilnya tanpa memperhatikan yang sedang memakai
+- **C.** simpan penggaris agar tidak seorang pun dapat mencoba
+- **D.** bicarakan urutan berdasarkan tahap pekerjaan agar semua dapat menggunakannya
 
-**Kunci: D.** Keterbatasan alat perlu dikelola melalui pembagian yang disepakati, bukan dijadikan alasan menguasai kesempatan sendiri.
+**Kunci: D.** Pengaturan giliran membantu keterbatasan alat tidak menghilangkan kesempatan anggota lain.
 
-## 31. Sedang
+## 31. Sedang — ID 40102
 
-Dua anggota menulis rapi, tetapi satu lebih suka membaca hasil dan satu lebih suka menyusun tulisan. Apa pembagian awal yang paling sesuai data, sambil tetap memberi kesempatan belajar?
+Dua anak sama-sama dapat menulis rapi. Bening ingin mencoba membaca hasil, Seno ingin menyusun tulisan. Bagaimana kelompok membagi peran awal?
 
-A. wajibkan keduanya selalu menulis karena satu kemampuan yang sama menghapus kesukaan mereka
-B. tanyakan kesediaan mereka untuk peran membaca dan menyusun, lalu sepakati pembagiannya
-C. berikan semua peran pada yang membawa buku agar pembagian tidak perlu dibahas
-D. tetapkan pembaca hanya dari siapa datang paling awal
+- **A.** tetapkan keduanya menulis karena mempunyai kemampuan sama
+- **B.** tanyakan dan sepakati peran membaca serta menyusun berdasarkan kebutuhan kegiatan
+- **C.** beri seluruh peran kepada anak yang membawa buku
+- **D.** pilih pembaca berdasarkan siapa datang terlebih dahulu tanpa bertanya
 
-**Kunci: B.** Kemampuan sama pada satu hal tidak berarti kesediaan dan kebutuhan belajar sama. Pembagian dapat memakai data yang ditanyakan, bukan urutan datang atau kepemilikan bahan sebagai aturan otomatis.
+**Kunci: B.** Kemampuan yang sama tidak meniadakan minat dan kesempatan mencoba peran berbeda. Pembagian perlu sesuai tujuan serta kesediaan yang diketahui.
 
-## 32. Sedang
+## 32. Sedang — ID 40104
 
-Lina menyusun gambar, Rafi menulis keterangan. Pada foto akhir hanya Rafi terlihat karena Lina sedang mengambil alas. Catatan proses menyebut keduanya menyelesaikan tugasnya. Kesimpulan yang sesuai ialah ....
+Lina menyusun gambar dan Rafi menulis keterangan. Catatan proses mengonfirmasi keduanya selesai. Foto akhir hanya memuat Rafi. Apa simpulan yang tepat?
 
-A. hanya Rafi bekerja karena hanya ia terlihat pada foto
-B. Lina belum melakukan apa pun karena berada di luar foto
-C. keduanya pasti mengerjakan bagian persis sama
-D. keduanya berkontribusi; satu foto tidak mencakup seluruh proses
+- **A.** Rafi satu-satunya pembuat karena terlihat pada foto
+- **B.** Lina tidak mempunyai kontribusi karena tidak ikut berfoto
+- **C.** keduanya pasti melakukan tugas yang persis sama
+- **D.** keduanya berkontribusi meskipun foto hanya memperlihatkan Rafi
 
-**Kunci: D.** Catatan proses memberi bukti tugas dua anak. Foto hanya menunjukkan satu saat dan cakupan tertentu, sehingga tidak menghapus pekerjaan Lina maupun menyamakan kedua jenis tugas.
+**Kunci: D.** Foto adalah dokumentasi satu waktu, bukan seluruh proses. Catatan yang terkonfirmasi memperlihatkan kontribusi keduanya pada bagian berbeda.
 
-## 33. Sedang
+## 33. Sedang — ID 40106
 
-Tiga anak diminta membawa karton. Dua membawa dan satu belum dapat membawa, tetapi sudah membantu menyiapkan judul. Cara mencatat yang tepat ialah ....
+Dalam satu kelompok, dua anak membawa karton; seorang anak belum punya karton tetapi telah membantu membuat judul. Bagaimana laporan yang jujur?
 
-A. hanya penyedia karton disebut anggota yang bekerja
-B. penulis judul dianggap membawa karton juga agar catatan merata
-C. dua penyedia karton dianggap tidak memberi kontribusi karena tidak menulis judul
-D. dua anak menyediakan karton, satu membantu judul; keadaan bahan tidak menghapus kontribusi judul
+- **A.** ketiganya tercatat membawa karton agar jumlah kontribusi sama
+- **B.** hanya penyedia karton dihitung sebagai anggota yang bekerja
+- **C.** anak yang membawa karton tidak membantu karena tidak menulis judul
+- **D.** dua anak menyediakan karton, satu anak menyiapkan judul
 
-**Kunci: D.** Kontribusi dapat berbeda jenis. Catatan mempertahankan fakta bahan dan pekerjaan tanpa merendahkan anak yang belum membawa atau mengarang bahwa semua melakukan hal sama.
+**Kunci: D.** Karton dan judul merupakan kontribusi berbeda. Catatan tidak perlu mengubahnya menjadi bentuk yang sama atau menilai martabat anak berdasarkan bahan yang dibawa.
 
-## 34. Sedang
+## 34. Sedang — ID 40108
 
 Di bagan, A dan B dimulai bersamaan oleh dua orang; semua tahap berjalan tanpa jeda sesuai waktunya. C baru dapat mulai setelah keduanya selesai. Berapa lama dari mulai sampai D selesai? 
 
-![Ilustrasi soal](gambar/034-1.png)
+![Ilustrasi soal](gambar/06-alur-papan-karya.png)
 
 
 
-A. 12 menit
-B. 9 menit
-C. 10 menit
-D. 7 menit
+- **A.** 12 menit
+- **B.** 9 menit
+- **C.** 10 menit
+- **D.** 7 menit
 
 **Kunci: B.** A selesai menit 3 dan B menit 5, sehingga C dimulai menit 5 lalu selesai 7. D selesai 9. Durasi A/B tidak dijumlahkan karena berlangsung bersamaan, tetapi C harus menunggu jalur B yang lebih lama.
 
-## 35. Sedang
+## 35. Sedang — ID 40110
 
-Kelompok mempunyai dua tugas: membaca petunjuk keras-keras dan menulis daftar. Nisa bersedia membaca; Bayu bersedia menulis. Teman mengusulkan menukar hanya karena nama Nisa dianggap cocok untuk penulis. Tanggapan yang berdasar data ialah ....
+Nisa bersedia membacakan petunjuk dan Bayu menulis daftar. Teman mengusulkan membalik peran karena merasa nama Nisa lebih cocok untuk penulis. Tanggapan yang tepat ialah ...
 
-A. gunakan kemampuan serta kesediaan yang diketahui, bukan dugaan dari nama
-B. anggap Bayu tidak dapat membaca sama sekali karena memilih menulis
-C. ikuti dugaan nama karena lebih pasti daripada keterangan langsung
-D. anggap Nisa tidak dapat menulis sama sekali karena memilih membaca
+- **A.** ikuti informasi kesediaan dan kemampuan yang telah diketahui, bukan dugaan dari nama
+- **B.** tukar berdasarkan nama karena lebih pasti daripada keterangan anggota
+- **C.** anggap Bayu sama sekali tidak bisa membaca karena memilih menulis
+- **D.** anggap Nisa tidak boleh belajar menulis karena memilih membaca
 
-**Kunci: A.** Pilihan peran tidak membuktikan ketidakmampuan pada peran lain. Informasi langsung lebih tepat daripada dugaan dari nama; pembagian dapat dibicarakan sesuai kebutuhan dan kesempatan belajar.
+**Kunci: A.** Nama tidak menentukan keterampilan. Kesediaan untuk satu peran juga tidak membuktikan ketidakmampuan pada peran lain.
 
-## 36. Sedang
+## 36. Sedang — ID 40112
 
-Ayu ingin belajar membuat judul. Damar sudah terbiasa membuat judul dan menawarkan mengerjakan semuanya. Bantuan yang tetap memberi ruang belajar Ayu ialah ....
+Ayu ingin belajar membuat judul. Damar sudah lancar dan menawarkan membuat semua judul untuknya. Apa bantuan yang lebih cocok dengan tujuan Ayu?
 
-A. Damar memberi contoh pada bagian awal lalu Ayu mencoba dengan dukungan yang disepakati
-B. Ayu hanya memegang hasil akhir tanpa kesempatan mencoba
-C. Damar menyelesaikan semua bagian lalu menyebut Ayu sudah berlatih
-D. hapus nama Ayu dari kegiatan karena ia belum terbiasa
+- **A.** Damar memberi contoh satu bagian, lalu Ayu mencoba dengan dukungan yang disepakati
+- **B.** Damar membuat seluruh judul dan melaporkan Ayu sudah berlatih
+- **C.** Ayu hanya memegang hasil setelah pekerjaan selesai
+- **D.** Ayu tidak ikut karena belum terbiasa
 
-**Kunci: A.** Jika tujuannya belajar, Ayu perlu mendapat kesempatan melakukan bagian tugas. Contoh serta pendampingan dapat membantu tanpa mengganti latihan nyata dengan sekadar memegang hasil.
+**Kunci: A.** Tujuan belajar memerlukan kesempatan mencoba. Contoh dan dukungan membantu Ayu, sementara mengambil alih tidak membuktikan Ayu telah berlatih.
 
-## 37. Sedang
+## 37. Sedang — ID 40114
 
-Kelompok menerima instruksi tertulis. Satu anggota baru lancar memahami bahasa lisan yang dipakai bersama, tetapi kesulitan membaca tulisan petunjuk itu. Apa penyesuaian yang membantu tanpa menebak kemampuannya pada hal lain?
+Petunjuk kerja tercetak sulit dipahami oleh seorang anggota, tetapi ia lancar mengikuti penjelasan lisan. Penyesuaian mana tetap menghargai kemampuan lain yang mungkin dimilikinya?
 
-A. anggap ia tidak dapat memberi gagasan tentang isi kegiatan
-B. tetapkan bahwa semua bahasa rumahnya tidak boleh dipakai dalam kehidupan sehari-hari
-C. jelaskan petunjuk secara lisan dan periksa pemahamannya sebelum membagi tindakan
-D. berikan tulisan yang sama tanpa penjelasan lalu sebut ia sudah memahami
+- **A.** anggap ia tidak dapat memberi gagasan karena kesulitan membaca
+- **B.** minta ia mengganti bahasa yang dipakai keluarganya
+- **C.** jelaskan secara lisan dan periksa pemahaman sebelum mulai bekerja
+- **D.** berikan teks yang sama dan anggap sudah paham jika ia hadir
 
-**Kunci: C.** Kesulitan pada petunjuk tertulis dapat dibantu melalui jalur lisan yang dipahami. Itu tidak membuktikan tidak mempunyai gagasan dan tidak memberi alasan melarang bahasa rumah secara umum.
+**Kunci: C.** Kesulitan pada satu cara menerima informasi tidak menetapkan kemampuan berpikir secara keseluruhan. Penjelasan lisan dapat membantu agar ia dapat berpartisipasi.
 
-## 38. Sedang
+## 38. Sedang — ID 40116
 
-Satu kotak harus dipegang tetap saat isinya disusun. Tia dapat menyusun, Gani bersedia memegang. Setelah Gani memegang kotak dengan persetujuan Tia, pekerjaan lebih mudah dilakukan. Kesimpulannya ialah ....
+Tia menata kartu di sebuah kotak; Gani memegang kotak tetap pada tempatnya dengan persetujuan Tia. Hasilnya kartu lebih mudah disusun. Bagaimana peran kedua anak dipahami?
 
-A. dua peran berbeda saling mendukung satu pekerjaan
-B. memegang kotak tidak pernah dapat disebut kontribusi
-C. Tia pasti tidak pernah dapat menyusun pada keadaan apa pun
-D. Gani kini menjadi pembuat semua susunan tanpa peran Tia
+- **A.** menata dan memegang kotak merupakan dua peran yang saling membantu
+- **B.** Gani menjadi pembuat semua susunan karena memegang kotak
+- **C.** Tia pasti tidak dapat menata apa pun pada kegiatan lain
+- **D.** memegang kotak tidak pernah termasuk kontribusi
 
-**Kunci: A.** Peran memegang dan menyusun berbeda tetapi berhubungan langsung. Bantuan Gani diakui tanpa menghapus pekerjaan Tia atau membuat simpulan menyeluruh tentang kemampuan Tia.
+**Kunci: A.** Tindakan Gani mendukung penataan Tia. Keduanya berbeda tetapi berhubungan pada tujuan yang sama; satu peran tidak menghapus peran lain.
 
-## 39. Sedang
+## 39. Sedang — ID 40118
 
-Daftar tugas menyebut empat nama. Saat diperiksa, satu nama belum diberi tugas dan belum ditanya ingin membantu bagian mana. Pernyataan yang tepat ialah ....
+Papan mencantumkan empat anggota. Tiga peran terisi, tetapi Dito belum mendapat tugas maupun kesempatan memilih. Apa tindak lanjut yang sesuai?
 
-A. seluruh tugas tiga anggota lain harus dianggap tidak ada
-B. pencantuman nama belum memastikan kesempatan berperan sudah diberikan kepada semua
-C. nama yang belum diberi tugas pasti menolak bekerja
-D. semua sudah mendapat kesempatan nyata karena jumlah namanya empat
 
-**Kunci: B.** Daftar keanggotaan berbeda dari pembagian yang dapat dijalankan. Bagian yang belum jelas perlu dibahas, tanpa menebak penolakan atau menghapus pekerjaan anggota lain.
+![Ilustrasi soal](gambar/revisi-panc3-kerjasama-039-v1.png)
 
-## 40. Sedang
 
-Dua kelompok menggunakan satu alat cap. Kelompok A memerlukan alat pukul 09.00–09.10, B pukul 09.05–09.15. Alat hanya dapat dipakai satu kelompok. Masalah rencana ini ialah ....
 
-A. B otomatis mendapat alat tanpa pembahasan karena mulai belakangan
-B. A dan B tidak pernah membutuhkan alat pada waktu yang sama
-C. ada tumpang tindih 09.05–09.10 yang perlu diatur ulang
-D. A harus dianggap selesai memakai alat sebelum 09.05 meskipun rencananya 09.10
+- **A.** catat Dito sudah berperan karena namanya tercantum
+- **B.** bicarakan peran yang dapat Dito jalankan tanpa menghapus tiga peran yang sudah ada
+- **C.** anggap Dito menolak tanpa pernah menanyakan pilihannya
+- **D.** hapus seluruh tugas anggota lain agar daftar menjadi kosong
 
-**Kunci: C.** Rentang 09.05 sampai 09.10 termasuk kebutuhan A dan B sekaligus. Karena alat satu, kelompok perlu mengubah jadwal dengan pembahasan, bukan mengarang waktu selesai atau hak otomatis.
+**Kunci: B.** Pencantuman nama tidak sama dengan kesempatan berperan. Dito perlu dilibatkan dalam pembagian tugas sesuai kebutuhan dan kesediaannya.
 
-## 41. Sedang
+## 40. Sedang — ID 40120
 
-Satu anggota berkata, “Di rumahku kami biasa mengerjakan bagian ini dengan cara berbeda.” Teman belum mengetahui alasan dan hasil caranya. Tanggapan yang membantu ialah ....
+Kelompok A perlu satu alat cap dari 09.00 sampai 09.10, B dari 09.05 sampai 09.15. Alat hanya bisa digunakan satu kelompok pada satu waktu. Pada rentang mana kebutuhan mereka bertumpuk?
 
-A. meminta ia menjelaskan cara serta kegunaannya, lalu menilai kecocokannya untuk tugas bersama
-B. menolak sebelum mendengar karena cara keluarganya berbeda
-C. menghapus cara lama dan baru sekaligus agar tidak perlu membandingkan
-D. menetapkan caranya pasti terbaik untuk semua pekerjaan tanpa memeriksa
 
-**Kunci: A.** Kebiasaan baru dapat menjadi sumber gagasan. Mendengar dan memeriksa kecocokan menjaga penghargaan tanpa menganggap perbedaan sebagai bukti salah atau bukti selalu terbaik.
+![Ilustrasi soal](gambar/revisi-panc3-kerjasama-040-v1.png)
 
-## 42. Sedang
 
-Rani membuat pola, Beni menyalin pola atas izin Rani dan menambahkan bingkai ciptaannya. Pengakuan yang sesuai ialah ....
 
-A. Rani tidak berkontribusi setelah Beni menambahkan bingkai
-B. pola dari Rani, penyalinan serta bingkai tambahan dikerjakan Beni
-C. bingkai pasti ciptaan Rani karena pola awal darinya
-D. semua pola dan bingkai berasal dari Beni karena ia menyelesaikan terakhir
+- **A.** 09.00–09.05
+- **B.** 09.10–09.15
+- **C.** 09.05–09.10
+- **D.** 09.00–09.15
 
-**Kunci: B.** Hasil dapat memuat kontribusi beberapa orang. Penambahan tidak menghapus sumber pola, sedangkan sumber pola tidak otomatis menjadi pencipta tambahan yang dinyatakan berasal dari Beni.
+**Kunci: C.** A menggunakan alat mulai 09.00 hingga 09.10, B mulai 09.05. Bagian yang sama adalah 09.05–09.10. Kedua kelompok perlu menyepakati penyesuaian giliran.
 
-## 43. Sedang
+## 41. Sedang — ID 40122
 
-Tugas mengangkat rak berat direncanakan untuk anak. Setelah melihat ukuran dan beratnya, guru menyatakan perlu orang dewasa. Apa peran kerja sama anak yang masih tepat?
+Rina berkata, “Di rumah kami menata gambar dengan cara lain.” Kelompok belum mengetahui caranya. Bagaimana tanggapan sebelum memilih?
 
-A. menganggap kegiatan aman lain tidak boleh dikerjakan karena rak belum dipindah
-B. mengangkat bersama tanpa arahan agar terlihat kompak
-C. meminta bantuan orang dewasa untuk rak dan mengerjakan bagian aman yang disepakati
-D. menugaskan anak yang belum pernah mencoba untuk menguji beratnya sendiri
+- **A.** minta Rina menjelaskan cara dan kegunaannya, lalu nilai kecocokan dengan tugas
+- **B.** tolak hanya karena cara itu berbeda
+- **C.** pilih cara Rina untuk semua kegiatan tanpa memeriksa
+- **D.** hapus seluruh usul supaya tidak perlu membandingkan
 
-**Kunci: C.** Kerja sama tidak menghapus batas keselamatan. Tugas berat dapat diserahkan kepada orang dewasa, sementara anak berperan pada bagian yang aman dan telah dibicarakan.
+**Kunci: A.** Perbedaan pengalaman dapat menyediakan alternatif. Mendengarkan penjelasan dan memeriksa kebutuhan memberi dasar memilih tanpa berprasangka.
 
-## 44. Sedang
+## 42. Sedang — ID 40124
 
-Empat anggota mengerjakan peran berbeda. Penilai hanya menghitung banyak lembar tulisan, padahal satu anggota bertugas memeriksa ketepatan seluruh lembar. Apa yang belum tercakup penilaian itu?
+Rani membuat pola. Dengan izinnya, Beni menyalin pola tersebut lalu membuat bingkai sendiri. Mana keterangan yang tepat pada label hasil?
 
-A. kontribusi pemeriksaan yang tidak diukur oleh jumlah lembar baru
-B. bukti bahwa pemeriksa tidak mengerjakan apa pun
-C. keharusan menyamakan semua peran menjadi menulis
-D. kepastian semua tulisan sudah benar sebelum diperiksa
+- **A.** pola dan bingkai semuanya dibuat Beni karena ia menyelesaikan pekerjaan terakhir
+- **B.** pola oleh Rani; penyalinan pola dan bingkai tambahan oleh Beni
+- **C.** seluruh bingkai dibuat Rani karena pola awal miliknya
+- **D.** Rani tidak berkontribusi setelah Beni menambahkan bingkai
 
-**Kunci: A.** Satu ukuran dapat melewatkan jenis kontribusi lain. Pemeriksaan dinilai melalui tugas serta hasilnya, bukan otomatis dianggap nol karena tidak menambah lembar baru.
+**Kunci: B.** Sumber pola tetap Rani, sementara Beni mempunyai kontribusi penyalinan yang diizinkan serta bingkai baru. Kedua peran perlu dicatat.
 
-## 45. Sedang
+## 43. Sedang — ID 40126
 
-Kelompok membutuhkan gambar serta keterangan yang cocok. Gambar sudah selesai, tetapi tulisan menerangkan gambar versi lama. Sebelum menempel, mereka perlu ....
+Guru menyatakan pemindahan rak berat hanya boleh dilakukan orang dewasa. Kelompok anak juga dapat menyiapkan label dan merapikan buku ringan. Apa rencana yang sesuai?
 
-A. menganggap selesai menggambar berarti selesai memeriksa tulisan juga
-B. menempel segera karena dua bahan sudah tersedia walaupun tidak cocok
-C. menyesuaikan keterangan dengan gambar yang dipakai dan memeriksa pasangannya
-D. mengubah nama penulis agar isi tulisan otomatis sesuai
+- **A.** batalkan semua tugas anak meskipun bagian lain aman
+- **B.** catat rak sudah dipindahkan sebelum orang dewasa menanganinya
+- **C.** serahkan pemindahan rak kepada orang dewasa, lakukan tugas label dan buku ringan sesuai arahan
+- **D.** jadikan pemindahan rak sebagai syarat memperoleh giliran belajar
 
-**Kunci: C.** Ketersediaan dua bagian belum memastikan hubungannya benar. Menyesuaikan serta memeriksa kecocokan memenuhi kebutuhan hasil, bukan sekadar mengejar jumlah bahan selesai.
+**Kunci: C.** Kerja sama tidak mengharuskan semua orang menjalankan pekerjaan sama. Anak tetap dapat berkontribusi pada bagian aman, tanpa menggantikan peran orang dewasa.
 
-## 46. Sedang
+## 44. Sedang — ID 40128
 
-Seorang anggota membutuhkan jeda lima menit dan sudah menyampaikan sebelumnya. Kelompok memindahkan tugasnya ke bagian sesudah jeda dengan persetujuannya. Apa yang ditunjukkan tindakan ini?
+Penilai hanya menghitung jumlah lembar baru yang ditulis. Nala telah memeriksa ketepatan semua lembar tetapi tidak membuat lembar baru. Bagian mana terlewat oleh penilaian tersebut?
 
-A. tugas sesudah jeda sudah selesai hanya karena namanya dicatat
-B. anggota yang berjeda pasti tidak mempunyai tugas apa pun
-C. semua anggota wajib berjeda tepat lima menit pada saat yang sama dalam setiap kegiatan
-D. penyesuaian waktu dapat menjaga kontribusi tanpa menghapus keanggotaannya
+- **A.** pekerjaan memeriksa ketepatan tulisan
+- **B.** jumlah lembar baru yang ditulis anggota lain
+- **C.** nama kelompok pemilik lembar
+- **D.** jumlah kertas yang dipakai penulis
 
-**Kunci: D.** Pengaturan waktu menyesuaikan kondisi nyata dan tetap menyediakan peran. Kesepakatan satu kasus tidak menjadi aturan wajib bagi semua keadaan dan tidak membuktikan hasil sudah selesai.
+**Kunci: A.** Menghitung lembar baru mengukur produksi tulisan, bukan pemeriksaan ketepatan. Peran Nala perlu dinilai melalui pekerjaan nyata yang sesuai tugasnya.
 
-## 47. Sedang
+## 45. Sedang — ID 40130
 
-Dalam kegiatan berpasangan, Riko selalu menjawab lebih dahulu sehingga Nala belum mencoba. Mereka ingin keduanya berlatih. Perubahan yang sesuai tujuan ialah ....
+Gambar versi baru menunjukkan tiga buku. Keterangan lama masih menulis empat buku. Keduanya tersedia untuk ditempel. Apa yang perlu dilakukan terlebih dahulu?
 
-A. Riko tetap menjawab semua lalu menulis dua nama sebagai bukti latihan setara
-B. Nala hanya menyalin jawaban Riko tanpa kesempatan menyusun jawaban
-C. bergantian menjelaskan dan memberi waktu Nala mencoba sebelum bantuan tambahan
-D. hapus giliran Nala karena Riko lebih cepat
+- **A.** tempel keduanya karena masing-masing sudah tersedia
+- **B.** ubah nama penulis agar angka menjadi benar
+- **C.** perbarui keterangan menurut gambar yang digunakan, lalu periksa kecocokan
+- **D.** anggap gambar selesai sekaligus membuktikan tulisan cocok
 
-**Kunci: C.** Tujuan berlatih bagi keduanya memerlukan kesempatan melakukan, bukan sekadar dua nama atau penyalinan. Giliran serta waktu dapat menjaga kesempatan tanpa meniadakan dukungan.
+**Kunci: C.** Ketersediaan gambar dan tulisan belum menjamin keduanya sesuai. Jumlah buku pada keterangan perlu mengikuti gambar terbaru dan diperiksa sebelum ditempel.
 
-## 48. Sedang
+## 46. Sedang — ID 40132
 
-Aida menawarkan memakai kotak pribadinya hanya untuk kegiatan di kelas. Kelompok hendak membawanya ke halaman. Langkah yang menghargai bantuan Aida ialah ....
+Seorang anggota membutuhkan jeda lima menit yang sudah disepakati. Ia tetap bersedia memeriksa label setelah jeda. Bagaimana kelompok dapat menjaga perannya?
 
-A. memindah diam-diam karena kelompok mempunyai tujuan baik
-B. menganggap sekali meminjam berarti bebas memakai di semua tempat
-C. meminta izin untuk perubahan tempat atau memilih kotak lain dengan izin sesuai
-D. menulis bahwa kotak milik kelompok setelah dipakai satu kali
+- **A.** catat pemeriksaan selesai ketika ia baru mulai beristirahat
+- **B.** hapus seluruh perannya karena membutuhkan waktu berbeda
+- **C.** wajibkan semua anggota beristirahat tepat lima menit setiap kegiatan
+- **D.** atur pekerjaan memeriksa setelah jeda dengan persetujuannya
 
-**Kunci: C.** Izin mempunyai lingkup yang disebutkan. Tujuan baik tidak memperluas izin otomatis; kelompok dapat menanyakan atau mencari alternatif yang memang diizinkan.
+**Kunci: D.** Penyesuaian waktu membantu anggota tetap berkontribusi sesuai kebutuhan. Jeda tidak menghapus keanggotaan dan rencana pemeriksaan belum sama dengan hasil.
 
-## 49. Sedang
+## 47. Sedang — ID 40134
 
-Ketua berkata semua tugas tuntas karena gambar sudah ditempel. Namun daftar tugas juga mencakup mengembalikan alat, dan alat masih tergeletak di meja. Koreksi yang tepat ialah ....
+Riko selalu menyampaikan jawaban terlebih dahulu. Nala baru sempat menyalinnya. Tujuan keduanya latihan menjelaskan sendiri. Apa perubahan kegiatan yang sesuai?
 
-A. tidak ada pekerjaan apa pun yang sudah selesai
-B. karya sudah ditempel, tetapi tanggung jawab pengembalian alat belum tuntas
-C. alat pasti sudah kembali karena gambar menempel
-D. pengembalian alat tidak pernah menjadi bagian tugas meskipun disepakati
+- **A.** Riko menjawab semuanya dan menuliskan dua nama sebagai bukti latihan
+- **B.** Nala terus menyalin supaya jawabannya selalu sama
+- **C.** bergantian memberi jawaban, sediakan waktu Nala mencoba sebelum memintanya melihat contoh
+- **D.** hapus giliran Nala karena Riko lebih cepat
 
-**Kunci: B.** Dua bagian mempunyai status berbeda. Mengakui penyelesaian karya tidak berarti pengembalian alat selesai; catatan perlu mencerminkan bagian yang masih harus ditindaklanjuti.
+**Kunci: C.** Latihan membutuhkan kesempatan menyusun jawaban. Bergiliran memberi keduanya ruang mencoba dan bantuan tetap dapat diberikan setelah percobaan.
 
-## 50. Sedang
+## 48. Sedang — ID 40136
 
-Rani tinggal dekat sekolah, Bima tinggal jauh. Keduanya mempunyai kemampuan menyusun yang sama. Jadwal paling pagi sulit bagi Bima karena angkutan belum tersedia. Apa yang perlu dibahas?
+Aida memberi izin menggunakan kotak pribadinya hanya di dalam kelas. Kelompok ingin memakai kotak pada kegiatan di halaman. Apa yang perlu dibahas?
 
-A. menulis Bima sudah datang pagi agar jadwal tampak sesuai
-B. waktu atau bentuk pembagian yang tetap memberi kesempatan Bima sesuai keadaan yang diketahui
-C. menghapus seluruh peran Bima tanpa mencari pilihan
-D. menganggap jarak rumah membuktikan kemampuan menyusun Bima lebih rendah
+- **A.** anggap satu izin berlaku untuk semua tempat
+- **B.** pindahkan label kepemilikan agar tidak perlu bertanya
+- **C.** minta izin untuk penggunaan baru atau pilih kotak lain yang memang boleh digunakan
+- **D.** catat kotak telah menjadi milik kelompok setelah kegiatan di kelas
 
-**Kunci: B.** Hambatan waktu perjalanan bukan ukuran kemampuan. Pembahasan dapat mencari waktu atau bentuk peran yang dapat dijalankan, tanpa mengarang kehadiran maupun menutup kesempatan.
+**Kunci: C.** Izin memiliki lingkup. Tujuan kerja bersama tidak memperluas persetujuan pemilik secara otomatis. Penyesuaian dapat dilakukan melalui izin baru atau alternatif.
 
-## 51. Sedang
+## 49. Sedang — ID 40138
 
-Kelompok A menyelesaikan tiga poster sederhana, kelompok B satu poster dengan penjelasan lisan untuk pengunjung yang belum dapat membaca. Tanpa mengetahui tujuan dan tugas lengkap, apakah banyak poster cukup untuk menilai seluruh kerja sama?
+Poster sudah ditempel, tetapi alat pinjaman masih di atas meja. Daftar tanggung jawab juga memuat “mengembalikan alat”. Mana catatan kemajuan yang tepat?
 
-A. belum; karena poster tidak pernah boleh menjadi hasil kerja kelompok
-B. cukup; satu selalu berarti tidak ada usaha bersama
-C. belum; jenis tugas, kebutuhan yang dilayani, dan proses kontribusi juga perlu diketahui
-D. cukup; tiga selalu berarti semua aspek kerja sama lebih baik daripada satu
+- **A.** semua tugas selesai karena poster sudah ditempel
+- **B.** poster selesai ditempel; pengembalian alat belum dilakukan
+- **C.** belum ada pekerjaan apa pun yang selesai
+- **D.** hapus pengembalian alat dari daftar tanpa persetujuan
 
-**Kunci: C.** Jumlah produk merupakan satu informasi, bukan keseluruhan mutu kerja sama. Perbedaan kebutuhan serta tugas dapat menjelaskan hasil berbeda; bukan berarti jumlah sama sekali tidak berguna.
+**Kunci: B.** Menempel poster dan mengembalikan alat merupakan tahap berbeda. Pengakuan pada karya tetap benar, tetapi pengembalian perlu dilakukan.
 
-## 52. Sedang
+## 50. Sedang — ID 40140
 
-Dua anggota memakai cara berbeda untuk menyiapkan bahan. Hasil keduanya sesuai kebutuhan dan aman. Penilaian yang tepat ialah ...
+Dalam kegiatan model, Rani dan Bima memiliki keterampilan menyusun yang sama. Rani tersedia pada sesi pertama, Bima baru tersedia sesi kedua. Bagaimana kesempatan keduanya dijaga?
 
-A. cara dapat berbeda sambil mendukung tujuan bersama yang sama
-B. cara harus identik agar persatuan ada
-C. hasil tidak boleh diperiksa karena semua bebas
-D. cara berbeda membuktikan salah satu menolak kerja sama
+- **A.** anggap Bima kurang mampu karena belum hadir pada sesi pertama
+- **B.** bicarakan jadwal atau peran yang dapat mereka jalankan sesuai ketersediaan
+- **C.** catat Bima hadir sejak awal walaupun belum tersedia
+- **D.** beri semua kesempatan kepada Rani tanpa mencari jadwal kedua
 
-**Kunci: A.** Persatuan berkaitan dengan tujuan serta penghargaan, bukan kewajiban selalu menggunakan cara identik ketika keduanya sesuai.
+**Kunci: B.** Ketersediaan waktu dan kemampuan adalah dua hal berbeda. Perencanaan dapat menyelaraskan giliran dengan keadaan yang diketahui tanpa membuat dugaan atau laporan palsu.
 
-## 53. Sedang
+## 51. Sedang — ID 40142
 
-Daftar tugas mencantumkan semua nama, tetapi satu anggota tidak pernah mendapat penjelasan. Apa yang masih perlu diperbaiki?
+Kelompok A membuat tiga poster sederhana. Kelompok B membuat satu poster serta penjelasan lisan agar pengunjung tertentu dapat mengikutinya. Apakah tiga lawan satu cukup untuk menilai seluruh kerja sama?
 
-A. warna daftar supaya tampak adil
-B. jumlah nama agar dikurangi satu
-C. akses petunjuk agar kesempatan ikut benar-benar tersedia
-D. nama ketua agar ditulis dua kali
+- **A.** cukup; tiga poster selalu berarti semua aspek kerja sama lebih baik
+- **B.** cukup; satu poster berarti tidak ada kerja bersama
+- **C.** belum; tujuan, jenis tugas, kebutuhan dan kontribusi perlu dibandingkan
+- **D.** belum; jumlah hasil tidak pernah berguna untuk penilaian apa pun
 
-**Kunci: C.** Pencantuman nama belum memastikan akses. Tanpa penjelasan, kesempatan berpartisipasi yang bermakna belum terpenuhi.
+**Kunci: C.** Jumlah produk adalah salah satu informasi. Karya dengan dukungan berbeda dapat memerlukan pekerjaan lain. Penilaian juga perlu melihat tujuan dan proses nyata.
 
-## 54. Sedang
+## 52. Sedang — ID 70798
 
-Kelompok ingin semua dapat menyampaikan usul. Ada yang memilih bicara, ada yang menulis untuk dibacakan dengan izin. Rencana yang mendukung tujuan ialah ...
+Rani menyiapkan label dengan tulisan tangan, Bimo menggunakan stempel huruf yang disediakan guru. Kedua hasil terbaca dan sesuai isi yang diperiksa. Apakah cara yang berbeda mengurangi persatuan kelompok?
 
-A. menghapus usul tertulis karena bukan lisan
-B. menganggap semua usul selalu sama
-C. hanya menghitung suara pembaca tulisan
-D. menerima kedua cara dengan menyebut sumber usul yang tepat
+- **A.** Tidak; kedua cara dapat mendukung tujuan yang sama selama hasil dan ketentuannya sesuai.
+- **B.** Ya; seluruh anggota harus selalu memakai alat yang persis sama.
+- **C.** Tidak; karena cara berbeda berarti hasilnya tidak perlu diperiksa.
+- **D.** Ya; setiap orang yang memilih cara lain pasti menolak kerja sama.
 
-**Kunci: D.** Bentuk penyampaian berbeda dapat melayani tujuan setara. Penulis usul tetap dibedakan dari orang yang membacakannya.
+**Kunci: A.** Persatuan tidak menuntut cara identik. Cara yang berbeda dapat melayani tujuan bersama ketika ketepatan dan kesepakatan tetap dijaga.
 
-## 55. Sedang
+## 53. Sedang — ID 70800
 
-Ketua menyimpulkan semua setuju karena tidak terdengar penolakan, padahal dua anggota belum menerima usul. Apa yang perlu dilakukan sebelum menyatakan semua telah mendapat kesempatan?
+Papan membagi lima peran. Empat anggota tahu cara memulai, tetapi yang kelima tidak pernah mendapat penjelasan tentang perannya. Apa kekurangan yang harus diselesaikan?
 
-A. menganggap belum menerima berarti menolak
-B. menyampaikan isi usul kepada dua anggota itu dan membuka tanggapan
-C. langsung menulis setuju untuk keduanya
-D. menghapus kebutuhan informasi karena mayoritas sudah tahu
+- **A.** tuliskan namanya dua kali supaya tampak mendapat banyak peran
+- **B.** ganti nama anggota kelima tanpa membicarakannya
+- **C.** jelaskan perannya dan pastikan ia dapat memperoleh kesempatan menjalankannya
+- **D.** anggap daftar lengkap sudah membuktikan semua dapat bekerja
 
-**Kunci: B.** Diam tanpa akses informasi tidak membuktikan persetujuan ataupun penolakan. Kesempatan perlu didahului penerimaan informasi.
+**Kunci: C.** Daftar nama saja tidak menjamin akses petunjuk. Penjelasan dan kesempatan menjalankan peran mendukung partisipasi nyata.
 
-## 56. Sedang
+## 54. Sedang — ID 70802
 
-Satu kelompok selesai lebih cepat karena mempunyai lebih banyak alat. Sebelum menilai kerja kelompok lain kurang bersungguh-sungguh, perlu ...
+Saat diskusi, sebagian anggota menyukai menyampaikan usul langsung; seorang lebih nyaman menuliskannya untuk dibacakan dengan izin. Bagaimana catatan hasil harus dibuat?
 
-A. menilai dari asal daerah anggota
-B. memperhatikan perbedaan alat serta kondisi pekerjaan
-C. menganggap waktu selesai menjelaskan seluruh usaha
-D. menghapus seluruh hasil kelompok cepat
+- **A.** catat hanya orang yang membacakan tulisan
+- **B.** hapus usul tertulis karena tidak disampaikan sendiri dengan suara
+- **C.** jadikan semua usul sama tanpa membaca isinya
+- **D.** catat isi setiap usul dan nama pengusul asli, baik lisan maupun tulisan
 
-**Kunci: B.** Hasil waktu dipengaruhi kondisi yang berbeda. Perbandingan perlu mempertimbangkan sarana, bukan langsung memberi sifat pada kelompok.
+**Kunci: D.** Bentuk penyampaian dapat berbeda. Isi dan asal usul tetap dicatat dengan tepat sehingga pemilik gagasan tidak kehilangan perannya.
 
-## 57. Sedang
+## 55. Sedang — ID 70804
 
-Papan penghargaan hanya menyebut pembicara, meskipun bahan disusun tim lain. Perbaikan yang menghargai kerja sama ialah ...
+Empat dari enam anggota sudah membaca usulan. Dua dari empat itu setuju, dua lainnya belum menyatakan pilihan. Dua anggota lain belum menerima usulan. Ketua ingin mengumumkan seluruh anggota sepakat. Apa yang harus dibetulkan?
 
-A. menentukan peran dari urutan datang
-B. mengganti semua nama dengan pembicara kedua
-C. menghapus nama penyusun karena tidak tampil
-D. mencantumkan penyusun bahan dan pembicara sesuai perannya
+- **A.** anggap empat anggota setuju karena sudah membaca
+- **B.** baru dua persetujuan tercatat; sampaikan usulan kepada dua anggota yang belum menerima dan buka kesempatan tanggapan lainnya
+- **C.** anggap dua yang belum menerima pasti menolak usulan
+- **D.** anggap keenam anggota setuju karena tidak ada bantahan keras
 
-**Kunci: D.** Tugas menyusun dan membawakan sama-sama sumbangan dengan peran berbeda. Tampilan di depan tidak menjadi bukti seluruh pekerjaan dilakukan pembicara.
+**Kunci: B.** Persetujuan dinyatakan, bukan ditebak dari membaca atau diam. Akses dan kesempatan tanggapan perlu dipenuhi bagi seluruh anggota.
 
-## 58. Sedang
+## 56. Sedang — ID 70806
 
-Aturan kerja bersama telah dipahami empat dari lima anggota. Lima orang sudah menandatangani daftar hadir. Kesimpulan yang tepat ialah ...
+Dua kelompok membuat poster berukuran sama. Kelompok A memperoleh empat alat dan kelompok B hanya dua. A selesai lebih cepat. Mengapa waktu selesai saja belum cukup untuk menilai ketekunan anggota?
 
-A. empat anggota pasti tidak bekerja
-B. kehadiran lima orang belum membuktikan pemahaman kelimanya
-C. semua pasti paham karena bertanda tangan
-D. orang kelima pasti tidak hadir
+- **A.** dua kelompok pasti memiliki kemampuan sama karena jumlah alat berbeda
+- **B.** jumlah alat yang tersedia berbeda, sehingga kondisi kerja perlu dibandingkan sebelum menyimpulkan usaha
+- **C.** kelompok yang selesai terakhir selalu tidak mau bekerja sama
+- **D.** kecepatan menunjukkan seluruh mutu hasil tanpa perlu memeriksa poster
 
-**Kunci: B.** Daftar hadir memberi informasi keberadaan, bukan otomatis pemahaman petunjuk. Satu kebutuhan penjelasan masih perlu ditangani.
+**Kunci: B.** Perbedaan sarana dapat memengaruhi lama kerja. Penilaian yang adil memeriksa kondisi, hasil dan kontribusi, tidak memberi label sifat hanya dari durasi.
 
-## 59. Sedang
+## 57. Sedang — ID 70808
 
-Kelas hendak memakai kebiasaan satu keluarga sebagai contoh. Cara menyebutnya yang tepat ialah ...
+Foto pameran hanya menunjukkan Rina sedang menjelaskan poster. Catatan proses menunjukkan Beni membuat ilustrasi dan Tia memeriksa tulisan. Label awal hanya menyebut Rina. Revisi paling tepat ialah ... .
 
-A. bukti bahwa kebiasaan keluarga lain salah
-B. syarat masuk kelompok untuk semua anak
-C. cara semua keluarga tanpa pengecualian
-D. contoh dari keluarga itu, bukan aturan wajib bagi seluruh kelas
+- **A.** Rina sebagai pembuat seluruh karya karena ia tampak pada foto.
+- **B.** Beni dan Tia sebagai penonton karena mereka tidak tampak pada foto.
+- **C.** Ketiganya sebagai pembuat ilustrasi tanpa membedakan perannya.
+- **D.** Rina sebagai penyaji, Beni sebagai pembuat ilustrasi, Tia sebagai pemeriksa tulisan.
 
-**Kunci: D.** Contoh dapat dipelajari tanpa dijadikan kewajiban yang menghapus perbedaan kebiasaan keluarga lain.
+**Kunci: D.** Foto akhir bukan bukti seluruh pekerjaan. Catatan proses menjelaskan kontribusi berbeda yang perlu dihargai.
 
-## 60. Sedang
+## 58. Sedang — ID 70810
 
-Tempat pertemuan diubah agar anggota yang kesulitan akses dapat ikut. Tugas utama tetap sama. Laporan yang tepat ialah ...
+Lima peserta hadir saat petunjuk disampaikan. Tiga dapat mencontohkan langkahnya dengan benar, dua belum mencoba. Catatan mana menjaga kedua fakta?
 
-A. anggota lain kehilangan seluruh hak bekerja
-B. tujuan hilang karena tempat berbeda
-C. cara berpartisipasi disesuaikan sambil mempertahankan tujuan
-D. penyesuaian berarti semua kebutuhan pasti identik
+- **A.** Kelima peserta terbukti paham karena hadir saat penjelasan.
+- **B.** Lima hadir; tiga sudah menunjukkan pemahaman melalui contoh, dua masih perlu diberi kesempatan mencoba.
+- **C.** Dua peserta yang belum mencoba pasti tidak mampu belajar.
+- **D.** Hanya tiga peserta yang hadir karena dua belum mencoba.
 
-**Kunci: C.** Penyesuaian sarana dapat membantu tujuan yang sama, bukan membuktikan tujuan hilang atau seluruh kebutuhan peserta sama.
+**Kunci: B.** Kehadiran dan bukti pemahaman berbeda. Belum mencoba berarti hasil kemampuan masih perlu diketahui, bukan pasti gagal.
 
-## 61. Sulit
+## 59. Sedang — ID 70812
 
-Perhatikan bagan. A/B dimulai bersamaan oleh dua orang berbeda, C/D dilanjutkan tanpa jeda setelah syaratnya selesai. Kelompok dapat memperoleh satu bantuan: mempercepat A dari 3 menjadi 1 menit ATAU mempercepat B dari 5 menjadi 3 menit. Waktu C/D tetap. Bantuan mana mempersingkat waktu seluruh karya lebih banyak? 
+Seorang narasumber menjelaskan satu kebiasaan keluarganya dalam membuat hiasan. Kelompok ingin memakainya sebagai salah satu referensi karya. Bagaimana menyajikannya dengan hormat?
 
-![Ilustrasi soal](gambar/061-1.png)
+- **A.** nyatakan kebiasaan narasumber sebagai syarat wajib bagi semua keluarga
+- **B.** hapus penjelasan sumber agar semua hiasan dianggap sama
+- **C.** tolak semua referensi lain karena satu contoh telah tersedia
+- **D.** sebut sebagai contoh yang dijelaskan narasumber, lalu beri ruang bagi contoh lain
 
+**Kunci: D.** Contoh dapat dihargai tanpa mengklaim sebagai satu-satunya cara. Sumber dan lingkup tetap dijelaskan.
 
+## 60. Sedang — ID 70814
 
-A. mempercepat B; karya selesai 7 menit, sedangkan mempercepat A saja tetap 9 menit
-B. keduanya tidak berguna karena semua empat tahap wajib dikerjakan
-C. keduanya sama; masing-masing mengurangi waktu karya 2 menit
-D. mempercepat A; karya selesai 7 menit, sedangkan mempercepat B tetap 9
+Kelompok semula akan menata koleksi pada meja tinggi, tetapi beberapa peserta tidak dapat menjangkau meja itu. Guru menyediakan meja lain yang dapat digunakan semua. Apakah tujuan kegiatan berubah?
 
-**Kunci: A.** C menunggu kedua hasil, sehingga ditentukan tahap awal yang paling lama. Mengurangi A menjadi 1 tidak mempercepat B yang tetap 5, hasil tetap 5+2+2=9. Mengurangi B menjadi 3 membuat A/B sama-sama selesai 3, sehingga hasil 3+2+2=7. Penghematan satu bagian belum tentu sama dengan penghematan seluruh proses.
+- **A.** Ya; peserta yang memerlukan meja lain tidak lagi menjadi anggota kelompok.
+- **B.** Ya; mengganti meja berarti seluruh koleksi harus diganti.
+- **C.** Tidak; tempat kerja disesuaikan sehingga semua dapat ikut menata koleksi yang sama.
+- **D.** Tidak; tetapi beberapa peserta tetap tidak boleh mengikuti kegiatan.
 
-## 62. Sulit
+**Kunci: C.** Perubahan sarana meningkatkan akses tanpa mengubah tujuan pekerjaan bersama.
 
-Empat anak masing-masing mengambil satu peran berbeda: menggambar, menulis, membaca, memeriksa. Ana bersedia menggambar/menulis; Beni menulis/membaca; Cici membaca/memeriksa; Danu hanya menggambar. Semua peran harus terisi tanpa memaksa di luar kesediaan. Susunan yang mungkin ialah ....
+## 61. Sulit — ID 40162
 
-A. Ana menggambar, Beni menulis, Cici membaca, Danu memeriksa
-B. Danu menggambar, Ana menulis, Beni memeriksa, Cici membaca
-C. Danu menggambar, Ana menulis, Beni membaca, Cici memeriksa
-D. Danu menggambar, Ana membaca, Beni menulis, Cici memeriksa
 
-**Kunci: C.** Karena Danu hanya bersedia menggambar, peran itu perlu diberikan kepadanya. Ana lalu menulis, Beni membaca, Cici memeriksa. Mengambil pilihan Ana menggambar lebih dahulu justru menyisakan peran di luar kesediaan Danu; setiap pilihan lain melanggar kesediaan seseorang.
 
-## 63. Sulit
+![Ilustrasi soal](gambar/06-alur-papan-karya.png)
 
-Ana membuat 4 label dan Cici 4 label lain. Cici memperbaiki 1 labelnya SEBELUM Beni memeriksa seluruh 8 label. Sesudah pemeriksaan, Ana mengubah 2 label; tidak ada label baru dan label lain tetap. Berapa label berbeda sekarang ada, dan berapa yang isinya masih sama dengan saat dinyatakan sesuai oleh Beni?
 
-A. 8 label; 5 masih sesuai isi yang telah diperiksa
-B. 8 label; 6 masih sesuai isi yang telah diperiksa
-C. 9 label; 7 masih sesuai isi yang telah diperiksa
-D. 10 label; 8 masih sesuai isi yang telah diperiksa
+Dua orang memulai A dan B secara bersamaan, lalu C dan D berlangsung sesuai bagan tanpa jeda. Bantuan hanya bisa mempercepat A dari 3 menjadi 1 menit, atau B dari 5 menjadi 3 menit. Bantuan mana menghemat waktu seluruh proses lebih banyak?
 
-**Kunci: B.** Perbaikan tidak membuat label baru, jadi jumlah tetap 8. Perubahan Cici terjadi sebelum pemeriksaan sehingga versi itu sudah diperiksa. Hanya dua perubahan Ana sesudah pemeriksaan yang belum dicakup; enam label lain tetap sesuai versi yang diperiksa. Riwayat waktu mencegah menghitung tiga perubahan sebagai tiga label belum diperiksa.
+- **A.** B dipercepat: selesai 7 menit; mempercepat A saja tetap 9 menit
+- **B.** A dipercepat: selesai 7 menit; mempercepat B saja tetap 9 menit
+- **C.** keduanya menghemat dua menit dari seluruh proses
+- **D.** keduanya tidak mengubah durasi karena empat tahap wajib dikerjakan
 
-## 64. Sulit
+**Kunci: A.** C menunggu A dan B. Jika A lebih cepat, B tetap memerlukan 5 menit sehingga total 5+2+2=9. Jika B dipercepat, A dan B selesai pada menit 3 sehingga total 3+2+2=7.
 
-Kelompok memerlukan satu penulis dan satu pembuat gambar yang berbeda orang. Mereka harus mempunyai sedikitnya satu cara komunikasi bersama yang dipahami keduanya. Adi dapat menulis dan berkomunikasi dengan I atau J; Budi dapat menggambar dan memakai I; Cici dapat menggambar dan memakai J. Data kemampuan lain belum ada. Semua pasangan yang sudah dapat memenuhi dua peran serta komunikasi berdasarkan data ialah ....
+## 62. Sulit — ID 40164
 
-A. Adi–Budi saja; Adi tidak dapat memakai J ketika bekerja berpasangan
-B. Adi–Budi, Adi–Cici, dan Budi–Cici semuanya tanpa perlu meninjau peran
-C. Budi–Cici saja; dua pembuat gambar otomatis menyediakan penulis
-D. Adi–Budi memakai I, atau Adi–Cici memakai J
+Empat anak mengambil satu peran berbeda: menggambar, menulis, membaca dan memeriksa. Gambar memuat kesediaan tiap anggota. Mana pembagian yang memenuhi seluruh peran dengan kesediaan yang dinyatakan?
 
-**Kunci: D.** Adi mengisi menulis. Budi dapat menggambar dan berkomunikasi I dengan Adi; Cici juga dapat menggambar dan berkomunikasi J dengan Adi. Budi–Cici belum mempunyai penulis maupun cara bersama yang diketahui. Jadi ada dua pasangan yang sudah lengkap. Data ini kemampuan yang dinyatakan pada kasus, bukan tebakan dari nama atau latar keluarga.
 
-## 65. Sulit
+![Ilustrasi soal](gambar/revisi-panc3-kerjasama-062-v1.png)
 
-Dua kelompok harus menjalankan tahap menata kartu, lalu tahap memberi cap. Tiap tahap berlangsung satu giliran. Dalam satu giliran setiap kelompok hanya mengerjakan satu tahap. Ada dua meja untuk menata tetapi hanya satu alat cap; kelompok boleh bekerja bersamaan bila alatnya tidak berebut. Berapa giliran paling sedikit untuk menyelesaikan dua kelompok?
 
-A. 1 giliran: bagian cap boleh dimulai sebelum menata kartunya selesai
-B. 3 giliran: keduanya menata kartu; satu kelompok cap; kelompok lain cap
-C. 4 giliran: kelompok pertama menata lalu cap, baru kelompok kedua menata lalu cap; tidak ada cara lebih singkat
-D. 2 giliran: keduanya menata kartu lalu keduanya cap bersamaan
 
-**Kunci: B.** Masing-masing butuh urutan menata→cap. Dua cap tidak dapat bersamaan, dan cap pertama paling awal pada giliran 2. Jadi cap kedua paling awal giliran 3; susunan pada kunci mencapainya. Memiliki dua meja menata tidak menggandakan alat cap.
+- **A.** Ana menggambar, Beni menulis, Cici membaca, Danu memeriksa
+- **B.** Danu menggambar, Ana menulis, Beni memeriksa, Cici membaca
+- **C.** Danu menggambar, Ana menulis, Beni membaca, Cici memeriksa
+- **D.** Danu menggambar, Ana membaca, Beni menulis, Cici memeriksa
 
-## 66. Sulit
+**Kunci: C.** Danu hanya bersedia menggambar, sehingga menggambar untuknya. Ana lalu harus menulis; Beni membaca; Cici memeriksa. Semua mendapatkan peran yang dinyatakan bersedia dilakukan.
 
-Ayu memberi izin Bima membantu membetulkan ejaan tanpa mengubah isi cerita. Bima kemudian membetulkan ejaan dan mengganti penutup. Catatan akhir menyebut semuanya sudah sesuai izin Ayu karena Bima membantu. Penilaian yang tepat ialah ....
+## 63. Sulit — ID 40166
 
-A. semua perubahan termasuk izin karena bantuan selalu memberi wewenang atas seluruh karya
-B. ejaan pasti tidak boleh dibetulkan karena Bima bukan penulis awal
-C. bantuan ejaan termasuk izin, perubahan penutup perlu persetujuan lain; sebut keduanya terpisah
-D. perubahan penutup membuat Ayu tidak lagi menjadi penulis cerita awal
+Ana membuat 4 label dan Cici 4 label lain. Cici memperbaiki satu sebelum Beni memeriksa seluruh delapan label. Setelah pemeriksaan, Ana mengubah dua label, yang lain tidak berubah dan tidak ada label baru. Berapa label sekarang dan berapa yang tetap sama dengan versi saat diperiksa?
 
-**Kunci: C.** Izin membatasi jenis bantuan. Membetulkan ejaan sesuai, sedangkan mengubah penutup menyangkut isi yang dikecualikan. Pengakuan peran serta persetujuan perubahan dipisahkan; bantuan tidak memindahkan seluruh kepengarangan.
 
-## 67. Sulit
+![Ilustrasi soal](gambar/revisi-panc3-kerjasama-063-v1.png)
 
-Kelompok menerima petunjuk “Bagi 12 kartu sama banyak kepada tiga pasangan.” Seorang anak membaginya 4 kartu untuk tiap anak karena menganggap setiap pasangan hanya satu orang. Pasangan tetap terdiri atas dua anak. Pemeriksaan mana langsung menemukan masalah pembagiannya?
 
-A. jumlah 12 membuktikan siapa pun boleh mendapat 4 tanpa menghitung penerimanya
-B. tiga pasangan berarti 3 anak; 4 tiap anak sudah memakai tepat 12
-C. kata sama banyak cukup dipenuhi meskipun jumlah kartu yang dibagikan melewati persediaan
-D. tiga pasangan berarti 6 anak; 4 kartu tiap anak membutuhkan 24, sedangkan pembagian yang diminta 4 tiap pasangan
 
-**Kunci: D.** Satuan penerima dalam petunjuk adalah pasangan, tiga kelompok berisi dua anak. Dua belas dibagi tiga memberi 4 per pasangan. Mengubah menjadi 4 tiap anak menggandakan kebutuhan menjadi 24, sehingga arti satuan dan kecukupan persediaan sama-sama perlu diperiksa.
+- **A.** 8 label; 5 tidak berubah sejak pemeriksaan
+- **B.** 8 label; 6 tidak berubah sejak pemeriksaan
+- **C.** 9 label; 7 tidak berubah sejak pemeriksaan
+- **D.** 10 label; 8 tidak berubah sejak pemeriksaan
 
-## 68. Sulit
+**Kunci: B.** Jumlah tetap 4+4=8 karena perubahan isi bukan label baru. Perubahan Cici dilakukan sebelum pemeriksaan, jadi sudah tercakup. Hanya dua perubahan Ana terjadi setelahnya, masih enam label dengan isi sama.
 
-Laporan menyebut Sari tidak membantu karena ia tidak tampak pada foto pukul 10.00. Catatan yang diperiksa menunjukkan Sari menyiapkan bahan 09.30 dan mengembalikan alat 10.15. Foto hanya memperlihatkan sebagian ruang saat tahap menempel 10.00. Kesimpulan mana mempertahankan batas masing-masing bukti?
+## 64. Sulit — ID 40168
 
-A. Sari pasti ikut menempel 10.00 karena ia bekerja pada waktu lain
-B. Sari mempunyai kontribusi sebelum/sesudah foto; foto tidak menunjukkan apakah ia ikut menempel
-C. catatan persiapan dan pengembalian otomatis membuktikan semua tahap dikerjakan Sari
-D. Sari tidak mempunyai kontribusi apa pun karena foto tidak memuatnya
+Kelompok memerlukan seorang penulis dan seorang pembuat gambar. Pasangan perlu mempunyai setidaknya satu cara komunikasi yang sama. Adi dapat menulis dan memakai I atau J; Budi menggambar dan memakai I; Cici menggambar dan memakai J. Mana semua pasangan yang sudah terbukti memenuhi kebutuhan?
 
-**Kunci: B.** Catatan memberi bukti dua tugas pada dua waktu, sedangkan foto membatasi informasi tahap menempel. Ketiadaan dalam foto tidak menghapus dua kontribusi dan bukti dua kontribusi tidak diubah menjadi kepastian mengerjakan tahap ketiga.
 
-## 69. Sulit
+![Ilustrasi soal](gambar/revisi-panc3-kerjasama-064-v1.png)
 
-Tiga anak bergiliran pada tiga peran: menulis, memeriksa, dan menata. Tiap putaran setiap peran diisi satu anak; dalam tiga putaran tiap anak harus pernah menjalani semuanya. Putaran 1: Ana menulis, Beni memeriksa, Cici menata. Putaran 2: Ana memeriksa, Beni menata, Cici menulis. Putaran 3 yang memenuhi seluruh giliran ialah ....
 
-A. Ana menulis, Beni menata, Cici memeriksa
-B. Ana menata, Beni memeriksa, Cici menulis
-C. Ana menata, Beni menulis, Cici memeriksa
-D. Ana memeriksa, Beni menulis, Cici menata
 
-**Kunci: C.** Ana belum menata, Beni belum menulis, Cici belum memeriksa. Ketiganya saling melengkapi pada putaran 3. Pilihan lain mengulang setidaknya satu peran sehingga meskipun tiga peran terisi, kesempatan seluruh putaran belum terpenuhi.
+- **A.** Adi–Budi saja meskipun Adi juga memakai J
+- **B.** semua tiga pasangan, termasuk Budi–Cici
+- **C.** Budi–Cici saja karena keduanya menggambar
+- **D.** Adi–Budi melalui I atau Adi–Cici melalui J
 
-## 70. Sulit
+**Kunci: D.** Adi memenuhi peran penulis. Budi dan Adi berbagi I, Cici dan Adi berbagi J. Budi–Cici belum mempunyai penulis ataupun cara bersama yang diketahui. Dua pasangan telah terbukti sesuai.
 
-Empat tugas mandiri berdurasi 2, 3, 4, 5 menit harus dibagi kepada dua anggota. Setiap tugas dikerjakan utuh oleh satu orang; mereka mulai bersamaan dan tidak boleh mengerjakan dua tugas sekaligus. Keduanya bersedia pada semua tugas. Pembagian yang membuat waktu selesai bersama paling singkat ialah ....
+## 65. Sulit — ID 40170
 
-A. satu mengerjakan 2+5, satu 3+4; selesai pada menit 7
-B. satu 2+3, satu 4+5; selesai pada menit 9 sebagai yang paling singkat
-C. satu 2+4, satu 3+5; selesai pada menit 8 sebagai yang paling singkat
-D. satu mengerjakan 2+3+4, satu 5; selesai pada menit 9 sebagai yang paling singkat
+Dua kelompok masing-masing menata kartu selama satu giliran, lalu memberi cap satu giliran. Tersedia dua meja menata, tetapi satu alat cap. Satu kelompok hanya mengerjakan satu tahap per giliran. Berapa giliran minimum untuk menyelesaikan keduanya?
 
-**Kunci: A.** Seluruh tugas membutuhkan 14 menit kerja, sehingga dua orang tidak dapat selesai kurang dari 7 menit. Pembagian 2+5 dan 3+4 membuat keduanya tepat 7, mencapai batas itu. Pembagian dengan satu beban lebih lama membuat seluruh kegiatan menunggu orang tersebut.
+- **A.** 1 giliran
+- **B.** 3 giliran
+- **C.** 2 giliran
+- **D.** 4 giliran
 
-## 71. Sulit
+**Kunci: B.** Kedua kelompok dapat menata pada giliran pertama. Alat cap hanya melayani satu kelompok per giliran sehingga dipakai kelompok pertama pada giliran kedua dan kelompok lain ketiga. Dua giliran tidak cukup untuk dua tahap cap setelah tahap menata.
 
-Kelompok menyiapkan penjelasan untuk pengunjung yang dapat membaca atau mendengar dengan kebutuhan berbeda. Satu tulisan dan satu rekaman sudah dibuat. Tulisan menerangkan gambar versi 2; rekaman masih versi 1. Gambar yang dipajang versi 2, dan satu petunjuk di versi 1 tidak berlaku lagi. Anggota menyimpulkan “dua cara sudah tersedia, jadi semua menerima petunjuk yang sama”. Penilaian yang tepat ialah ....
+## 66. Sulit — ID 40172
 
-A. dua jalur tersedia, tetapi isinya belum setara; perbarui rekaman dan periksa kecocokannya dengan versi 2
-B. rekaman cukup diganti namanya menjadi versi 2 tanpa meninjau petunjuk yang masih lama
-C. dua jalur sudah setara karena sama-sama membahas tema yang sama
-D. hapus tulisan versi 2 agar rekaman lama otomatis sesuai gambar yang tetap dipajang
+Ayu mengizinkan Bima membetulkan ejaan tanpa mengubah isi cerita. Bima memperbaiki ejaan lalu mengganti penutup cerita. Bagaimana kedua perubahan itu dinilai?
 
-**Kunci: A.** Ketersediaan cara berbeda belum menjamin informasi yang diterima sama. Perbedaan satu petunjuk yang tidak berlaku memerlukan perbaikan isi rekaman serta pemeriksaan, bukan hanya nama. Menghapus tulisan tanpa mengubah gambar tetap menyisakan rekaman lama yang tidak cocok.
+- **A.** keduanya sesuai karena sekali membantu berarti boleh mengubah seluruh cerita
+- **B.** keduanya tidak sesuai meskipun ejaan telah diizinkan
+- **C.** perbaikan ejaan sesuai izin; perubahan penutup perlu persetujuan lain
+- **D.** perubahan penutup menghapus Ayu sebagai penulis awal
 
-## 72. Sulit
+**Kunci: C.** Ejaan merupakan bagian bantuan yang sudah diizinkan. Penyuntingan penutup mengubah isi, di luar batas izin. Kepengarangan Ayu tetap tidak berpindah.
 
-Pada suatu kegiatan, kelompok 1 mendapat petunjuk lengkap dan cukup alat, kelompok 2 mendapat petunjuk sebagian dan kekurangan alat. Kelompok 1 selesai lebih cepat. Klaim mana belum didukung perbandingan ini?
+## 67. Sulit — ID 40174
 
-A. kelompok 1 lebih cepat pada kegiatan yang diamati
-B. dua kelompok tidak menerima kondisi awal yang sebanding
-C. kelompok 1 pasti lebih mampu bekerja sama pada semua keadaan
-D. kelompok 2 mengalami hambatan petunjuk dan alat pada kasus ini
+Petunjuk berbunyi “Bagikan 12 kartu sama banyak kepada tiga pasangan.” Setiap pasangan terdiri dari dua anak. Rafi mengusulkan masing-masing anak memperoleh empat kartu. Apa pemeriksaan yang menunjukkan masalah?
 
-**Kunci: C.** Waktu berbeda terjadi bersama perbedaan kondisi. Data itu belum memisahkan pengaruh kemampuan kerja sama dari petunjuk serta alat, apalagi memberi penilaian untuk semua keadaan. Kejadian terbatas dan kondisi awalnya tetap dapat dicatat.
+- **A.** tiga pasangan berarti tiga anak, jadi empat per anak menghabiskan 12
+- **B.** empat per anak selalu sesuai selama semua mendapat jumlah sama
+- **C.** jumlah kartu tidak perlu dihitung karena ada tiga pasangan
+- **D.** tiga pasangan adalah enam anak; empat per anak memerlukan 24, padahal empat untuk setiap pasangan sudah tepat
 
-## 73. Sulit
+**Kunci: D.** Dua belas kartu dibagi tiga pasangan adalah empat per pasangan. Enam anak masing-masing empat membutuhkan 6×4=24, melebihi persediaan. Satuan penerima perlu diperhatikan.
 
-Ana bersedia menulis setelah ia selesai beristirahat pada 09.10. Beni perlu tulisan selesai paling lambat 09.20 agar dapat memeriksa sebelum pergi. Menulis butuh 8 menit dan memeriksa 2 menit. Apa rencana yang memakai kontribusi keduanya tanpa memotong jeda Ana dan selesai pemeriksaan paling lambat 09.20?
+## 68. Sulit — ID 40176
 
-A. Ana menulis 09.05–09.13, Beni memeriksa 09.13–09.15
-B. Ana menulis 09.10–09.18, Beni memeriksa 09.17–09.19
-C. Ana menulis 09.10–09.18, Beni memeriksa 09.18–09.20
-D. Ana menulis 09.12–09.20, Beni memeriksa 09.20–09.22
+Sari tidak tampak pada foto tahap menempel pukul 10.00. Catatan yang diperiksa menunjukkan ia menyiapkan bahan pada 09.30 dan mengembalikan alat pada 10.15. Foto hanya mencakup sebagian tempat. Apa kesimpulan yang didukung?
 
-**Kunci: C.** Rencana kunci menghormati jeda sampai 09.10, memakai 8 menit menulis dan 2 menit pemeriksaan sesudah tulisan selesai. Pilihan lain memotong jeda, memeriksa sebelum seluruh tulisan siap, atau melewati batas pemeriksaan 09.20.
+- **A.** Sari pasti ikut menempel karena pernah menyiapkan bahan
+- **B.** Sari berkontribusi sebelum dan sesudah foto; keterlibatannya dalam menempel belum diketahui dari foto itu
+- **C.** seluruh tahap dilakukan Sari karena ada dua catatan kontribusi
+- **D.** Sari tidak bekerja karena tidak terlihat pada foto
 
-## 74. Sulit
+**Kunci: B.** Dua pekerjaan Sari terkonfirmasi. Foto satu waktu dan sebagian tempat tidak menetapkan apakah ia ikut tahap menempel. Tidak tampak juga tidak membatalkan kontribusi yang telah diketahui.
 
-Dua anggota sama-sama menyumbang 4 potong kertas. Ukuran lembar penuh yang menjadi acuan sama. Setelah diperiksa, kertas Ana berukuran satu lembar penuh, kertas Beni masing-masing setengah lembar. Mereka tidak sedang menilai martabat pemberi, hanya kecukupan bahan dengan kebutuhan LUAS setara 6 lembar penuh; potongan setengah lembar boleh dipakai. Penilaian yang tepat ialah ....
+## 69. Sulit — ID 40178
 
-A. jumlah potongan 8 setara 6 lembar penuh; bahan cukup, tetapi banyak potongan bukan ukuran kontribusi isi yang sama
-B. jumlah potongan 8 setara 8 lembar penuh karena setiap potong dianggap satu lembar penuh
-C. jumlah potongan 8 setara 8 lembar penuh karena semua disebut lembar
-D. bahan cukup, sehingga Beni harus disebut membawa 4 lembar penuh agar catatannya sama
+Tiga anak bergiliran menulis, memeriksa dan menata. Dalam tiga putaran, setiap anak harus mencoba setiap peran sekali. Dua putaran pertama tercatat pada gambar. Susunan putaran ketiga yang sesuai adalah ...
 
-**Kunci: A.** Empat lembar penuh ditambah empat setengah lembar setara 4+2=6 lembar penuh. Kecukupan dapat dihitung tanpa mengubah fakta ukuran atau memberi peringkat nilai manusia. Cerita tidak melarang memakai potongan setengah.
 
-## 75. Sulit
+![Ilustrasi soal](gambar/revisi-panc3-kerjasama-069-v1.png)
 
-Tiga anak semula saling menunggu. Ana hendak menata setelah Beni mencatat; Beni hendak mencatat setelah Cici menghitung; Cici mengira harus menunggu Ana menata. Guru kemudian memastikan kartu yang belum ditata sudah dapat dihitung dengan benar. Kelompok sepakat Cici boleh mulai dari kartu itu; dua kebutuhan hasil lain tetap. Urutan mana menghilangkan penantian berputar tanpa melewati bahan yang masih diperlukan?
 
-A. Cici menghitung, Beni mencatat hasil hitungan, Ana menata berdasarkan catatan
-B. Ana menata, Beni mencatat, Cici menghitung; catatan dianggap ada sebelum hitungan
-C. Cici menghitung lalu Ana menata; Beni tidak perlu mencatat meskipun catatan masih menjadi syarat Ana
-D. Beni mencatat hasil sebelum Cici menghitung, lalu Ana menata dan Cici menyusul
 
-**Kunci: A.** Kesalahpahaman ada pada anggapan menghitung harus menunggu penataan. Setelah itu dikoreksi, Cici dapat memberi hasil hitungan kepada Beni; catatan Beni kemudian menjadi dasar Ana. Dua ketergantungan nyata tetap dipenuhi, sementara satu ketergantungan yang tidak diperlukan dihapus.
+- **A.** Ana menulis, Beni menata, Cici memeriksa
+- **B.** Ana menata, Beni memeriksa, Cici menulis
+- **C.** Ana menata, Beni menulis, Cici memeriksa
+- **D.** Ana memeriksa, Beni menulis, Cici menata
 
-## 76. Sulit
+**Kunci: C.** Ana telah menulis dan memeriksa sehingga masih perlu menata. Beni telah memeriksa dan menata sehingga masih perlu menulis. Cici telah menata dan menulis sehingga masih perlu memeriksa.
 
-Kelompok enam anak memerlukan satu kesempatan menyampaikan gagasan bagi tiap orang. Empat sudah mendapat giliran lisan. Ema mengirim tulisan yang dibaca saat ia bukan salah satu dari empat itu. Fajar meminta pembacaan tulisan oleh Ema; tulisan Fajar belum dibaca. Ema sudah setuju membantu, tetapi izin membantu bukan bukti pelaksanaan. Berapa anak yang gagasannya sudah benar-benar disampaikan, dan tindakan apa yang masih diperlukan?
+## 70. Sulit — ID 40180
 
-A. enam; kesediaan Ema otomatis membuat tulisan Fajar sudah disampaikan
-B. lima; bacakan tulisan Fajar dengan izin yang sudah ia berikan
-C. empat; tulisan Ema tidak boleh dihitung walaupun sudah dibaca
-D. lima; ulang tulisan Ema dan anggap itu menggantikan gagasan Fajar
+Empat tugas mandiri berdurasi 2, 3, 4, dan 5 menit, dikerjakan oleh dua anak. Setiap tugas harus dikerjakan utuh oleh satu anak, keduanya mulai bersamaan dan tidak boleh merangkap tugas. Keduanya bersedia mengambil semua jenis tugas. Pembagian minimum durasi akhir adalah ...
 
-**Kunci: B.** Empat penyampaian lisan ditambah tulisan Ema yang dibaca menjadi lima orang berbeda. Kesediaan membacakan belum sama dengan tulisan Fajar sudah dibaca. Karena Fajar meminta pembacaan dan Ema setuju, pelaksanaan pembacaan itulah yang masih diperlukan, bukan mengulang gagasan Ema.
 
-## 77. Sulit
+![Ilustrasi soal](gambar/revisi-panc3-kerjasama-070-v1.png)
 
-Dua kelompok berbagi satu meja menata dan satu alat cap. Kelompok A perlu menata 4 menit lalu cap 2 menit. Kelompok B perlu cap 3 menit lalu menata 1 menit. Tiap alat hanya dipakai satu kelompok pada satu waktu; tiap tahap tidak dapat dijeda. Keduanya siap mulai 09.00 dan boleh bekerja bersamaan pada alat berbeda. Jadwal yang membuat keduanya selesai paling cepat ialah ....
 
-A. A menata 09.00–09.04 lalu cap 09.04–09.06; B cap 09.00–09.03, menunggu, lalu menata 09.04–09.05
-B. B cap 09.00–09.03 lalu menata 09.03–09.04; A menata 09.04–09.08 lalu cap 09.08–09.10 sebagai jadwal paling cepat
-C. A menata 09.00–09.04 lalu cap 09.04–09.06; B cap 09.00–09.03 lalu menata 09.03–09.04
-D. A menata 09.00–09.04 lalu cap 09.04–09.06; B cap 09.04–09.07 lalu menata 09.07–09.08
 
-**Kunci: A.** A memerlukan 6 menit berurutan sehingga tidak mungkin selesai sebelum 09.06. Jadwal kunci mencapai batas itu: B memakai cap saat A menata, lalu B menunggu meja sampai 09.04 dan selesai menata 09.05. Pilihan lain bertabrakan pada cap atau meja, atau membuat seluruh pekerjaan baru selesai 09.10. Menunggu satu menit dapat menjadi bagian pembagian yang paling efisien.
+- **A.** 2+5 dan 3+4; selesai dalam 7 menit
+- **B.** 2+3 dan 4+5; selesai dalam 9 menit
+- **C.** 2+4 dan 3+5; selesai dalam 8 menit
+- **D.** 2+3+4 dan 5; selesai dalam 9 menit
 
-## 78. Sulit
+**Kunci: A.** Total waktu kerja 14 menit. Dua anak tidak mungkin menyelesaikan seluruhnya kurang dari 7 menit. Beban 2+5 dan 3+4 masing-masing tepat 7, sehingga mencapai batas tercepat.
 
-Tiga anggota membagi tugas menurut kemampuan yang sudah dipastikan. Ana dapat menulis/memeriksa, Beni memeriksa/menata, Cici menata. Mereka memilih Ana menulis, Beni memeriksa, Cici menata. Kemudian Cici perlu izin pulang sebelum tahap menata, tetapi sudah menyelesaikan penyiapan bahan. Ana sudah memahami penataan dan bersedia menata setelah menulis; waktunya cukup dan tugas tidak wajib dilakukan serentak. Kesimpulan mana tepat?
+## 71. Sulit — ID 40182
 
-A. penataan tidak mungkin dilakukan karena setiap orang harus mempertahankan peran awal meskipun kelompok menyetujui perubahan
-B. kontribusi Cici harus dihapus karena ia tidak hadir pada tahap menata
-C. penataan dapat dialihkan kepada Ana setelah menulis dengan kesepakatan; kontribusi persiapan Cici tetap diakui
-D. Ana sudah dianggap menata begitu ia bersedia, sehingga tahap penataan tidak perlu dilakukan lagi
+Pameran menggunakan tulisan dan rekaman penjelasan. Tulisan sudah menggambarkan versi 2 karya. Rekaman masih menjelaskan versi 1, termasuk petunjuk lama yang tidak berlaku lagi. Apa yang dibutuhkan agar kedua cara memberi informasi yang setara?
 
-**Kunci: C.** Tugas tersisa dapat dialihkan jika kemampuan, kesediaan, dan waktu sesuai. Cerita menyatakan Ana memahami penataan serta bersedia, dan waktu mencukupi; pekerjaan persiapan Cici tetap benar. Kesediaan bukan hasil sudah selesai, dan peran awal tidak harus menjadi larangan perubahan yang disepakati.
+- **A.** perbarui isi rekaman dan periksa kecocokannya dengan karya versi 2
+- **B.** ganti nama berkas rekaman menjadi versi 2 tanpa memperbarui isi
+- **C.** anggap kedua cara sudah sama karena tema karya sama
+- **D.** hapus tulisan terbaru tetapi pertahankan rekaman lama dan karya versi 2
 
-## 79. Sulit
+**Kunci: A.** Akses melalui tulisan atau suara perlu menyampaikan informasi yang tepat dan terkini. Nama berkas atau tema sama tidak memastikan rincian setara.
 
-Di bagan, C menemukan dua ketidakcocokan pada satu gambar dan dua keterangannya. Kelompok dapat memilih: mengganti gambar dengan X butuh 1 menit dan hanya memperbaiki satu ketidakcocokan, atau dengan Y butuh 2 menit dan memperbaiki keduanya. Perbaikan lain yang boleh digabung dengan penggantian gambar ialah menulis ulang keterangan yang masih salah, 2 menit tiap keterangan. Sesudah perubahan, C tetap harus diulang 2 menit lalu D 2 menit. Satu orang mengerjakan tindak lanjut, semua bahan siap. Pilihan paling singkat yang menyelesaikan kedua masalah sampai D selesai ialah .... 
+## 72. Sulit — ID 40184
 
-![Ilustrasi soal](gambar/079-1.png)
+Kelompok 1 mendapat alat cukup dan petunjuk lengkap. Kelompok 2 kekurangan alat serta petunjuknya hanya sebagian. Kelompok 1 lebih cepat selesai. Mana simpulan yang belum didukung data?
 
+- **A.** kelompok 1 selesai lebih cepat pada kegiatan ini
+- **B.** kondisi awal kedua kelompok tidak sebanding
+- **C.** kelompok 1 pasti lebih mampu bekerja sama pada semua keadaan
+- **D.** kelompok 2 menghadapi hambatan alat dan petunjuk
 
+**Kunci: C.** Perbedaan waktu terjadi bersamaan dengan perbedaan kondisi awal. Data belum memisahkan pengaruh keterampilan kerja sama dari alat dan petunjuk, sehingga tidak mendukung simpulan berlaku pada semua keadaan.
 
-A. pakai X 1 menit, periksa 2, tempel 2; total 5 menit
-B. pakai Y 2 menit, periksa 2, tempel 2; total 6 menit
-C. tulis ulang dua keterangan 4 menit, periksa 2, tempel 2; total 8 menit sebagai yang paling singkat
-D. pakai X 1 menit dan tulis ulang satu keterangan 2, periksa 2, tempel 2; total 7 menit sebagai yang paling singkat
+## 73. Sulit — ID 40186
 
-**Kunci: B.** Y memperbaiki kedua ketidakcocokan dalam 2 menit, lalu pemeriksaan dan penempelan menambah 4, total 6. X saja 1 menit belum lengkap; X ditambah satu penulisan ulang membutuhkan 3 sebelum dua tahap akhir, total 7. Dua penulisan ulang memerlukan 4 lalu 4, total 8. Dua rencana terakhir dapat lengkap tetapi lebih lama; pemeriksaan tidak mengganti perbaikan yang belum dilakukan.
+Ana beristirahat hingga 09.10. Sesudah itu ia dapat menulis selama delapan menit. Beni harus memeriksa selama dua menit setelah tulisan selesai dan pergi pukul 09.20. Jadwal mana memenuhi semua kebutuhan?
 
-## 80. Sulit
+- **A.** Ana 09.05–09.13 menulis; Beni 09.13–09.15 memeriksa
+- **B.** Ana 09.10–09.18 menulis; Beni 09.17–09.19 memeriksa
+- **C.** Ana 09.10–09.18 menulis; Beni 09.18–09.20 memeriksa
+- **D.** Ana 09.12–09.20 menulis; Beni 09.20–09.22 memeriksa
 
-Seorang anak memakai menit memegang alat sebagai satu-satunya bukti untuk membandingkan besarnya bantuan. Data mana menunjukkan mengapa ukuran itu belum cukup, tanpa menyatakan kegiatan memegang alat selalu tidak berguna?
+**Kunci: C.** Menulis mulai setelah jeda 09.10 dan selesai 09.18. Pemeriksaan dua menit berikutnya selesai tepat 09.20, pada batas yang diperbolehkan. Pilihan lain memotong jeda, memeriksa sebelum tulisan selesai, atau melewati batas.
 
-A. alat yang sama pernah dipakai pada kegiatan lain dengan waktu berbeda
-B. pemegang alat menyukai alat itu dan sering meminta giliran tambahan
-C. dua anggota sama-sama hadir sejak awal sampai akhir
-D. satu anak memegang alat 10 menit tanpa memakainya saat bahan belum ada; anak lain menyiapkan bahan 6 menit sehingga tugas baru dapat dimulai
+## 74. Sulit — ID 40188
 
-**Kunci: D.** Waktu memegang dapat berisi menunggu, sedangkan persiapan yang lebih singkat justru memungkinkan pekerjaan dimulai. Satu jenis hitungan belum menjelaskan apa yang dilakukan dan kaitannya dengan tujuan. Ini tidak menyatakan memegang alat selalu tidak berguna pada setiap keadaan.
+Ana membawa empat lembar kertas penuh. Beni empat potong, masing-masing setengah lembar ukuran yang sama. Tugas membutuhkan luas setara enam lembar penuh; potongan dapat dipakai terpisah. Apakah bahan cukup dan berapa luasnya?
 
-## 81. Sulit
 
-Tiga kelompok menulis satu petunjuk bersama. P mengajukan “Gunakan bahan sisa yang bersih.” Q menambahkan “Pastikan izin pemiliknya.” R mengganti kata sisa menjadi baru karena mengira semua yang bersih harus baru. Kelompok ingin mempertahankan dua tujuan awal tanpa kesimpulan R yang belum terbukti. Rumusan yang sesuai ialah ....
+![Ilustrasi soal](gambar/revisi-panc3-kerjasama-074-v1.png)
 
-A. gunakan bahan sisa yang bersih; izin tidak diperlukan karena sisa selalu tanpa pemilik
-B. gunakan bahan sisa yang bersih dan telah diizinkan pemiliknya
-C. gunakan bahan baru yang bersih; izin otomatis ada jika bahannya baru
-D. gunakan semua bahan baru atau sisa tanpa memeriksa kebersihan maupun izin
 
-**Kunci: B.** Dua tujuan awal adalah kebersihan bahan sisa serta izin. Bersih tidak sama dengan harus baru, dan sisa tidak sama dengan bebas pemilik. Rumusan kunci mempertahankan dua syarat tanpa menambahkan generalisasi yang keliru.
 
-## 82. Sulit
+- **A.** cukup; delapan potongan setara enam lembar penuh
+- **B.** cukup; delapan potongan setara delapan lembar penuh
+- **C.** belum cukup; luasnya setara empat lembar penuh
+- **D.** belum cukup; luasnya setara lima lembar penuh
 
-Ana, Beni, dan Cici membantu satu karya. Ana membuat pola, Beni menulis petunjuk berdasarkan pola itu, Cici memeriksa keduanya. Sesudah pemeriksaan, Ana mengubah pola, tetapi petunjuk belum diperbarui. Pernyataan mana tepat mengenai status pemeriksaan?
+**Kunci: A.** Empat lembar penuh ditambah empat setengah lembar (4×1/2=2) memberi luas setara 6 lembar penuh. Banyak potongan bukan luas; perhitungan bahan tidak menentukan nilai atau martabat penyumbang.
 
-A. pemeriksaan lama berlaku untuk pasangan lama; pasangan pola baru dan petunjuk lama perlu diperiksa kecocokannya lagi
-B. petunjuk harus tetap dianggap cocok karena kertasnya tidak berubah
-C. Cici pasti tidak pernah memeriksa karena hasil kemudian berubah
-D. pola baru otomatis sudah diperiksa karena pembuatnya sama
+## 75. Sulit — ID 40190
 
-**Kunci: A.** Perubahan sesudah pemeriksaan dapat mengubah hubungan pola dan petunjuk. Riwayat pemeriksaan lama tetap benar, tetapi tidak otomatis mengesahkan pasangan versi baru. Pemeriksaan baru menyasar kecocokan yang mungkin terpengaruh.
+Ana perlu catatan Beni sebelum menata; Beni perlu hitungan Cici sebelum mencatat; Cici mengira harus menunggu hasil penataan Ana. Guru menjelaskan kartu yang masih belum tertata sudah dapat dihitung. Dua syarat lainnya tetap. Pilih urutan yang dapat dijalankan.
 
-## 83. Sulit
+- **A.** Cici menghitung, Beni mencatat, Ana menata berdasarkan catatan
+- **B.** Ana menata, Beni mencatat, Cici menghitung
+- **C.** Cici menghitung, Ana menata tanpa menunggu catatan, Beni mencatat terakhir
+- **D.** Beni mencatat sebelum hitungan, lalu Ana menata, Cici menghitung
 
-Pengunjung terdiri dari 4 orang yang awalnya hanya memahami penjelasan lisan, 3 hanya tulisan, 2 keduanya. Setelah latihan, 2 dari kelompok lisan saja juga dapat memakai tulisan, dan 1 dari kelompok tulisan saja juga dapat memakai lisan. Tidak ada perubahan lain. Jika tulisan tidak tersedia, berapa orang kini kehilangan seluruh cara yang dapat dipahaminya?
+**Kunci: A.** Anggapan Cici harus menunggu Ana telah dikoreksi. Cici dapat menghitung dahulu; Beni menggunakan hasil hitungan; Ana kemudian menggunakan catatan. Dua ketergantungan nyata tetap dipenuhi.
 
-A. 5 orang
-B. 3 orang
-C. 4 orang
-D. 2 orang
+## 76. Sulit — ID 40192
 
-**Kunci: D.** Tiga yang awalnya hanya tulisan berkurang satu karena ia kini juga memahami lisan. Tersisa dua yang tidak mempunyai jalur selain tulisan. Perubahan dua orang dari lisan saja menjadi keduanya tidak menambah kehilangan ketika tulisan hilang, karena mereka tetap memahami lisan. Dua yang sejak awal memahami keduanya juga tetap punya jalur lisan.
+Enam anggota masing-masing perlu menyampaikan satu gagasan. Empat anggota selain Ema dan Fajar telah berbicara. Tulisan Ema sudah dibacakan. Fajar meminta Ema membacakan tulisannya; Ema setuju, tetapi tulisan belum dibaca. Berapa anggota sudah menyampaikan gagasan dan apa langkah berikutnya?
 
-## 84. Sulit
+- **A.** enam; kesediaan Ema otomatis menunjukkan tulisan Fajar telah dibaca
+- **B.** lima; bacakan gagasan Fajar dengan persetujuan yang sudah diberikan
+- **C.** empat; tulisan Ema tidak dapat dihitung walaupun sudah disampaikan
+- **D.** lima; ulang tulisan Ema sebagai pengganti gagasan Fajar
 
-Empat karya A/B/C/D harus diperiksa orang lain tepat satu kali. Ana tidak boleh memeriksa A miliknya dan belum memahami isi C; Beni tidak boleh B miliknya dan belum memahami D; Cici tidak boleh C miliknya dan belum memahami A; Danu tidak boleh D miliknya dan belum memahami B. Selain batas yang disebut, mereka memahami karya lainnya. Pembagian mana tidak melanggar batas dan mencakup seluruh karya tanpa pengulangan?
+**Kunci: B.** Empat pembicara ditambah satu penulis yang gagasannya sudah disampaikan menjadi lima orang. Fajar masih menunggu pembacaan. Persetujuan membantu belum sama dengan tindakan membacakan.
 
-A. Ana→B, Beni→C, Cici→D, Danu→A
-B. Ana→D, Beni→C, Cici→B, Danu→C
-C. Ana→A, Beni→C, Cici→D, Danu→B
-D. Ana→B, Beni→D, Cici→A, Danu→C
+## 77. Sulit — ID 40194
 
-**Kunci: A.** Kunci memberi tiap pemeriksa karya yang bukan miliknya serta dapat ia pahami, dan karya B/C/D/A semuanya berbeda. Susunan Ana→D, Beni→C, Cici→B, Danu→C mengulang C dan melewatkan A; pilihan lain memberi karya yang dilarang atau belum dipahami. Cakupan seluruh karya perlu diperiksa bersama kesesuaian tiap orang.
+Dalam permainan model, kelompok A menata di meja 4 menit lalu memakai alat cap 2 menit. B memakai cap 3 menit lalu meja 1 menit. Satu meja, satu cap, masing-masing hanya satu kelompok setiap waktu; tahap tidak terputus. Keduanya siap pada menit 0. Jadwal tercepat yang tidak bertabrakan adalah ...
 
-## 85. Sulit
 
-Kelompok 1 bekerja bersama 8 menit, kelompok 2 bekerja bersama 6 menit. Kelompok 1 mempunyai 4 anggota dan kelompok 2 mempunyai 6 anggota, semuanya aktif selama waktu masing-masing. Mana pernyataan hitungan yang benar sekaligus tidak berlebihan menilai mutu?
+![Ilustrasi soal](gambar/revisi-panc3-kerjasama-077-v1.png)
 
-A. total menit kerja anggota 12 dan 12, sehingga seluruh kontribusi sama jenisnya
-B. total menit kerja anggota 32 dan 36, sehingga setiap hasil kelompok 2 pasti lebih benar
-C. total menit kerja anggota 8 dan 6, sehingga kelompok 1 pasti lebih adil
-D. total menit kerja anggota 32 dan 36; hitungan itu belum menentukan mutu atau keadilan seluruh proses
 
-**Kunci: D.** Menit kerja anggota dihitung orang×waktu: 4×8=32 dan 6×6=36. Angka itu mengukur satu jenis kuantitas, bukan ketepatan hasil, kesempatan tiap anggota, atau kesamaan jenis kontribusi. Waktu kelompok dan jumlah waktu seluruh anggota berbeda satuan.
 
-## 86. Sulit
+- **A.** A meja 0–4, cap 4–6; B cap 0–3, meja 4–5
+- **B.** B cap 0–3, meja 3–4; A meja 4–8, cap 8–10
+- **C.** A meja 0–4, cap 4–6; B cap 0–3, meja 3–4
+- **D.** A meja 0–4, cap 4–6; B cap 4–7, meja 7–8
 
-Dua anak saling membantu memahami petunjuk. Rani sudah memahami cara menyusun tetapi belum memahami cara memeriksa. Seno memahami pemeriksaan tetapi belum susunan. Mereka saling menjelaskan, lalu masing-masing diminta mencoba bagian yang baru dipelajari. Rani berhasil menyusun, Seno berhasil memeriksa. Apakah hasil percobaan itu sudah membuktikan keduanya menguasai bagian baru?
+**Kunci: A.** A memerlukan 4+2=6 menit sehingga seluruh pekerjaan tidak mungkin selesai lebih cepat. Pada jadwal kunci, B memakai cap selama A menata, lalu menunggu meja satu menit. B selesai menit 5 dan A menit 6. Jadwal lain bertabrakan atau lebih lama.
 
-A. belum; yang diuji justru bagian lama masing-masing, perlu Rani mencoba pemeriksaan dan Seno mencoba susunan
-B. belum; penjelasan antarteman tidak pernah dapat membantu belajar pada bagian mana pun
-C. sudah; setiap keberhasilan sesudah penjelasan pasti menunjukkan bagian baru telah dikuasai
-D. sudah; kemampuan Rani menyusun otomatis menguji pemahaman Seno tentang susunan
+## 78. Sulit — ID 40196
 
-**Kunci: A.** Sebelum saling menjelaskan, Rani sudah bisa menyusun dan Seno sudah bisa memeriksa. Uji yang dilaporkan mengulang dua kemampuan itu, sehingga belum memberi bukti bagian baru pada orang yang mempelajarinya. Perlu mencocokkan siapa, kemampuan awal, dan tugas percobaan.
+Ana semula menulis, Beni memeriksa, Cici menata. Cici sudah menyiapkan bahan, tetapi harus pulang sebelum tahap menata. Ana juga memahami penataan dan bersedia menata setelah menulis; waktu cukup dan tugas tidak perlu serentak. Apa penyesuaian yang layak?
 
-## 87. Sulit
+- **A.** hapus nama Cici karena tidak hadir pada tahap menata
+- **B.** nyatakan tahap menata selesai begitu Ana menyatakan bersedia
+- **C.** sepakati Ana menata setelah menulis; tetap catat persiapan bahan oleh Cici
+- **D.** anggap penataan mustahil meskipun Ana mampu dan punya waktu
 
-Kelompok menggabungkan garis cara Ana dan warna cara Beni. Ketika diuji, warna Beni membuat garis kurang terbaca. Beni mengizinkan penyesuaian terang-gelap, tetapi tidak mengizinkan mengganti susunan warnanya; Ana mengizinkan penebalan garis. Tujuannya mempertahankan dua sumber sambil memperbaiki keterbacaan. Rencana mana masih berada dalam dua izin itu?
+**Kunci: C.** Perubahan peran dapat disepakati berdasarkan kemampuan, kesediaan, serta waktu nyata. Cici sudah berkontribusi melalui persiapan. Kesediaan Ana masih perlu diikuti pelaksanaan.
 
-A. pertahankan garis tetapi tukar seluruh urutan warna, lalu tetap sebut hanya penyesuaian terang-gelap
-B. ubah semua bagian dan pindahkan seluruh sumber ke nama penguji karena ia menemukan masalah
-C. hapus pola garis Ana seluruhnya agar warna tampak lebih jelas tanpa meminta izin lain
-D. coba tebalkan garis dan sesuaikan terang-gelap tanpa menukar susunan warna, lalu uji keterbacaan
+## 79. Sulit — ID 40198
 
-**Kunci: D.** Dua jenis perubahan telah diizinkan: menebalkan garis serta menyesuaikan terang-gelap dengan susunan warna tetap. Menguji hasil menjaga tujuan keterbacaan. Menukar urutan warna atau menghapus pola melampaui perubahan yang disebut, dan penguji tidak otomatis menjadi sumber seluruh karya.
 
-## 88. Sulit
 
-Dua kelompok berbagi satu meja periksa. Kelompok A siap diperiksa pada 09.03 dan perlu 4 menit, B siap 09.05 dan perlu 2 menit. Meja kosong sejak 09.00, pemeriksaan tidak boleh dihentikan atau bersamaan. Apa jadwal yang membuat kedua pemeriksaan selesai paling awal?
+![Ilustrasi soal](gambar/06-alur-papan-karya.png)
 
-A. A 09.03–09.07 dan B 09.05–09.07 pada meja yang sama
-B. B 09.05–09.07 lalu A 09.07–09.11; keduanya selesai 09.11 sebagai paling awal
-C. A 09.00–09.04 lalu B 09.05–09.07 walaupun A belum siap 09.00
-D. A 09.03–09.07 lalu B 09.07–09.09; keduanya selesai 09.09
 
-**Kunci: D.** A dapat mulai 09.03, selesai 09.07, lalu B dua menit sampai 09.09. Mendahulukan B membuat A baru selesai 09.11. Mulai A sebelum siap dan memakai meja bersamaan melanggar syarat. Kerja bersama memerlukan menyelaraskan kesiapan dengan alat terbatas.
+Tahap C menemukan dua keterangan tidak cocok dengan satu gambar. Pilihan: ganti gambar X dalam 1 menit (membetulkan hanya satu ketidakcocokan), gambar Y dalam 2 menit (membetulkan keduanya), atau tulis ulang keterangan yang masih salah (2 menit tiap keterangan). Sesudah perbaikan, ulang C selama 2 menit lalu D 2 menit. Satu pekerja menyelesaikan tindak lanjut. Rencana tercepat yang memperbaiki kedua masalah ialah ...
 
-## 89. Sulit
+- **A.** pakai X saja, periksa, tempel; 5 menit
+- **B.** pakai Y, ulang periksa, tempel; 6 menit
+- **C.** tulis ulang kedua keterangan, periksa, tempel; 8 menit
+- **D.** pakai X dan tulis ulang satu keterangan, periksa, tempel; 7 menit
 
-Empat anak membutuhkan kesempatan memakai satu alat masing-masing dua menit. Alat hanya boleh satu pemakai sekali waktu dan harus kosong satu menit setiap pergantian untuk pemeriksaan. Tidak perlu pemeriksaan sebelum pertama atau sesudah terakhir. Waktu minimum seluruh kesempatan ialah ...
+**Kunci: B.** X saja tidak cukup karena satu masalah tersisa. Y memperbaiki keduanya dalam 2 menit, lalu C+D menambah 4, jadi 6. X dan satu penulisan ulang membutuhkan 7 total, dua penulisan ulang 8. Pemeriksaan tidak menggantikan perbaikan.
 
-A. 8 menit
-B. 12 menit
-C. 10 menit
-D. 11 menit
+## 80. Sulit — ID 40200
 
-**Kunci: D.** Pemakaian memerlukan 4×2=8 menit. Empat pemakai mempunyai tiga pergantian, masing-masing satu menit. Total minimum 8+3=11, bukan empat jeda.
+Penilai hanya menghitung berapa lama setiap anak memegang alat. Contoh apa paling menunjukkan kekurangan ukuran itu?
 
-## 90. Sulit
+- **A.** dua anak hadir sejak awal hingga akhir, tanpa mengetahui pekerjaan mereka
+- **B.** alat yang sama pernah dipakai pada kegiatan sebelumnya
+- **C.** pemegang alat meminta giliran lagi karena menyukai bentuknya
+- **D.** satu anak memegang alat 10 menit sambil menunggu bahan; anak lain menyiapkan bahan 6 menit sehingga pekerjaan dapat dimulai
 
-Tiga tahap kerja ialah membuat gambar G dua putaran, tulisan T satu putaran, dan menyatukan S satu putaran sesudah G/T selesai. Dua anggota dapat bekerja bersamaan pada G dan T; satu tugas tidak dapat dipercepat dengan menambah orang. Waktu paling sedikit ialah ...
+**Kunci: D.** Memegang alat dapat berisi waktu tunggu. Persiapan lebih singkat dapat membuka jalan bagi pekerjaan. Untuk menilai kontribusi, tindakan, tujuan dan kondisi perlu diperiksa, bukan durasi memegang saja.
 
-A. empat putaran
-B. lima putaran
-C. dua putaran
-D. tiga putaran
+## 81. Sulit — ID 40202
 
-**Kunci: D.** G memerlukan dua putaran sementara T dapat selesai pada putaran pertama. S baru pada putaran ketiga. Menjumlah semua durasi tanpa memperhatikan pekerjaan bersamaan memberi angka lebih besar.
+P mengusulkan memakai bahan sisa yang bersih. Q menambah syarat bahan telah diizinkan pemilik. R mengganti kata sisa menjadi baru karena menganggap semua yang bersih harus baru, padahal tidak selalu. Kalimat mana mempertahankan dua tujuan awal?
 
-## 91. Sulit
+- **A.** gunakan semua bahan sisa karena barang sisa pasti tidak punya pemilik
+- **B.** gunakan bahan sisa yang bersih dan diizinkan pemiliknya
+- **C.** gunakan bahan baru karena pembelian baru selalu berarti izin ada
+- **D.** gunakan bahan baru atau sisa tanpa memeriksa kondisi dan izin
 
-Dalam simulasi, kelompok harus melayani pesan melalui gambar atau suara. A hanya menerima gambar, B hanya suara, C keduanya. Kedua bentuk memuat isi lengkap yang sama. Pilihan yang memenuhi akses semua ialah ...
+**Kunci: B.** Kebersihan bahan dan izin pemilik adalah dua syarat nyata. Bahan sisa dapat bersih, sehingga tidak perlu menambahkan syarat harus baru atau menghapus izin.
 
-A. gambar saja karena C bisa gambar
-B. menyediakan gambar dan suara dengan isi sepadan
-C. suara saja karena C bisa suara
-D. memilih salah satu melalui suara terbanyak
+## 82. Sulit — ID 40204
 
-**Kunci: B.** A dan B memerlukan bentuk berbeda. Kemampuan C menerima keduanya tidak menghapus kebutuhan A/B; pilihan mayoritas juga tidak melengkapi bentuk yang hilang.
+Ana membuat pola, Beni menulis petunjuk berdasarkan pola, Cici mencocokkan keduanya. Setelah dinyatakan sesuai, Ana mengubah pola tetapi petunjuk tetap lama. Mana status pemeriksaan sekarang?
 
-## 92. Sulit
+- **A.** pemeriksaan lama berlaku untuk pasangan lama; pola baru dan petunjuk lama perlu dicocokkan ulang
+- **B.** kertas petunjuk tidak berubah, jadi isinya pasti masih cocok
+- **C.** hasil lama tidak pernah diperiksa karena pola kemudian berubah
+- **D.** pola baru otomatis sudah diperiksa karena pembuatnya sama
 
-Laporan karya mencatat 8 kartu: Ana membuat 5, Beni membuat 3. Cici memperbaiki 2 dari kartu Ana, tanpa membuat kartu baru. Catatan yang menghargai kontribusi dan tidak menggandakan benda ialah ...
+**Kunci: A.** Perubahan pola dapat memengaruhi hubungan dengan petunjuk. Riwayat pemeriksaan lama tetap benar, tetapi tidak membuktikan pasangan yang telah berubah masih sesuai.
 
-A. 6 kartu karena yang diperbaiki tidak dihitung
-B. 8 kartu; Ana/Beni pembuat, Cici memperbaiki dua kartu Ana
-C. 8 kartu seluruhnya buatan Cici
-D. 10 kartu karena perbaikan menambah dua benda
+## 83. Sulit — ID 40206
 
-**Kunci: B.** Perbaikan menambah jenis sumbangan, bukan benda baru. Asal kartu dan peran memperbaiki tetap dapat dicatat terpisah.
+Data rekaan: empat pengunjung awalnya hanya memahami lisan, tiga hanya tulisan, dua keduanya. Setelah latihan, dua dari kelompok lisan saja juga memahami tulisan, satu dari kelompok tulisan saja juga memahami lisan. Tidak ada perubahan lain. Jika tulisan tidak tersedia, berapa pengunjung kini kehilangan satu-satunya cara yang dapat dipahami?
 
-## 93. Sulit
 
-Aturan menjamin setiap anggota satu kesempatan memilih tugas sebelum tugas kedua dibagi. Catatan: Rani memilih dua tugas, Seno satu, Tia belum. Apa perbaikan minimum pada proses sebelum menetapkan tugas kedua Rani?
+![Ilustrasi soal](gambar/revisi-panc3-kerjasama-083-v1.png)
 
-A. anggap Tia sudah memilih karena namanya ada
-B. beri Tia kesempatan memilih tugas pertamanya, lalu bahas pembagian berikut
-C. hapus pilihan Seno yang sudah sesuai
-D. tetapkan tugas kedua Rani karena jumlah total tiga
 
-**Kunci: B.** Jumlah tugas total tidak menunjukkan giliran pertama semua terpenuhi. Kesempatan Tia merupakan bagian yang terlewat; pilihan pertama yang sudah sesuai tidak perlu dihapus.
 
-## 94. Sulit
+- **A.** 3 orang
+- **B.** 4 orang
+- **C.** 5 orang
+- **D.** 2 orang
 
-Dua kelompok terdiri atas 4 dan 6 murid. Semua memerlukan satu kartu siap pakai serentak. Ada 10 kartu, dua belum layak dan satu guru hanya bisa menyiapkan satu kartu per putaran. Tidak ada kartu baru. Berapa putaran minimum agar jumlah siap cukup untuk semua?
+**Kunci: D.** Tiga orang semula hanya memahami tulisan. Satu memperoleh kemampuan memahami lisan, sehingga tersisa dua yang hanya dapat memakai tulisan. Mereka kehilangan akses jika tulisan tidak tersedia. Kelompok lain masih mempunyai jalur lisan.
 
-A. dua putaran
-B. tidak perlu karena jumlah kartu sudah sepuluh
-C. tiga putaran
-D. satu putaran
+## 84. Sulit — ID 40208
 
-**Kunci: A.** Sepuluh benda belum sama dengan sepuluh kartu siap. Dua perlu disiapkan, satu tiap putaran. Dua putaran cukup untuk memenuhi kebutuhan sepuluh murid.
+Karya A, B, C, D masing-masing harus diperiksa tepat sekali oleh orang lain. Satu pemeriksa memegang satu karya. Gambar menunjukkan karya yang dapat diperiksa setiap anak, tanpa karya miliknya atau karya yang belum dipahami. Mana susunan yang mencakup semua karya?
 
-## 95. Sulit
 
-Tiga wakil akan bergiliran berbicara A/B/C. A harus sebelum B, C tidak boleh pertama. Semua berbicara sekali. Berapa urutan yang mungkin?
+![Ilustrasi soal](gambar/revisi-panc3-kerjasama-084-v1.png)
 
-A. satu: A–B–C saja
-B. enam, semua urutan
-C. tiga, termasuk C–A–B
-D. dua: A–B–C dan A–C–B
 
-**Kunci: D.** Jika B pertama, A tidak dapat mendahuluinya; C dilarang pertama. Jadi A harus pertama, sementara B/C dapat bertukar di dua posisi berikutnya.
 
-## 96. Sulit
+- **A.** Ana→B, Beni→C, Cici→D, Danu→A
+- **B.** Ana→D, Beni→C, Cici→B, Danu→C
+- **C.** Ana→A, Beni→C, Cici→D, Danu→B
+- **D.** Ana→B, Beni→D, Cici→A, Danu→C
 
-Empat anggota sepakat poster harus mudah dibaca. A/B mengusulkan biru, C mengusulkan kuning, D belum memilih warna. Tidak ada aturan keputusan warna berdasarkan suara terbanyak yang sudah disepakati. Catatan hasil yang menjaga kesepakatan serta perbedaan ialah ...
+**Kunci: A.** Pada susunan kunci, semua karya A/B/C/D muncul satu kali dan sesuai daftar kemampuan. Susunan kedua mengulang C; ketiga dan keempat memakai setidaknya satu karya yang tidak boleh diperiksa orang tersebut.
 
-A. kemudahan dibaca telah disepakati; warna masih perlu diputuskan melalui cara yang disepakati
-B. tidak ada kesepakatan apa pun karena warna berbeda
-C. semua sudah sepakat biru karena dua orang memilihnya
-D. D pasti memilih kuning karena belum menjawab
+## 85. Sulit — ID 40210
 
-**Kunci: A.** Kesepakatan pada tujuan keterbacaan tidak sama dengan keputusan warna. Dua usul biru bukan persetujuan semua anggota, dan tanpa cara keputusan yang disepakati tidak boleh otomatis menjadi keputusan final. Jawaban D yang belum ada tidak boleh ditebak.
+Kelompok 1 terdiri atas empat anak aktif selama delapan menit, kelompok 2 enam anak aktif selama enam menit. Berapa jumlah menit kerja seluruh anggota pada tiap kelompok, dan apakah angka itu membuktikan mutu keseluruhan?
 
-## 97. Sulit
+- **A.** 32 dan 36 menit; semua hasil kelompok 2 pasti lebih benar
+- **B.** 8 dan 6 menit; kelompok 1 pasti lebih adil
+- **C.** 12 dan 12 menit; kedua kelompok pasti melakukan pekerjaan sama
+- **D.** 32 dan 36 menit kerja anggota; belum membuktikan seluruh mutu atau keadilan
 
-Kegiatan membutuhkan penggambar dan pembaca pada saat bersamaan. A bersedia keduanya, B hanya menggambar, C hanya membaca. Semua mempunyai kemampuan sesuai kesediaannya. Ada berapa pasangan pengisi peran berbeda yang mungkin jika satu orang tidak boleh dua peran bersamaan?
+**Kunci: D.** Jumlah menit anggota dihitung 4×8=32 dan 6×6=36. Waktu tersebut menunjukkan jumlah keterlibatan pada model, bukan kualitas setiap tugas atau tingkat keadilan.
 
-A. tiga: A gambar/C baca, B gambar/A baca, B gambar/C baca
-B. dua, tanpa pasangan B/C
-C. empat, termasuk A mengisi keduanya
-D. satu, B gambar/C baca saja
+## 86. Sulit — ID 40212
 
-**Kunci: A.** Pilihan penggambar A atau B dan pembaca A atau C memberi empat gabungan awal. A/A tidak boleh karena bersamaan, sehingga tersisa tiga pasangan berbeda yang sah.
+Rani sudah bisa menyusun, tetapi belum bisa memeriksa. Seno bisa memeriksa, belum bisa menyusun. Setelah saling menjelaskan, Rani kembali berhasil menyusun dan Seno memeriksa. Uji apa masih diperlukan untuk mengetahui hasil belajar baru?
 
-## 98. Sulit
+- **A.** Rani mencoba memeriksa, Seno mencoba menyusun
+- **B.** Rani mencoba menyusun lagi dan Seno memeriksa lagi
+- **C.** Rani menjelaskan susunan, Seno memeriksa susunan Rani
+- **D.** keduanya mengulang tugas awal tanpa mencoba tugas baru
 
-Papan menampilkan satu usul asli Ana dan satu salinan usul Ana yang dibacakan Beni. Cici mempunyai usul berbeda tetapi belum dicatat. Untuk klaim tiga usul berbeda, keadaan yang benar ialah ...
+**Kunci: A.** Uji tadi memeriksa kemampuan awal masing-masing, bukan bagian yang baru dipelajari. Menguji Rani pada pemeriksaan dan Seno pada penyusunan memberi bukti yang relevan.
 
-A. baru satu isi asal tercatat; jika usul Cici dicatat menjadi dua isi berbeda, bukan tiga
-B. sudah dua isi berbeda karena dua pembaca
-C. sudah tiga isi berbeda karena ada tiga nama
-D. menambahkan usul Cici pasti membuat tiga isi berbeda
+## 87. Sulit — ID 40214
 
-**Kunci: A.** Jumlah nama dan jumlah pembacaan berbeda dari jumlah isi asal. Salinan Ana tidak menambah isi baru. Cici dapat menambah satu sehingga dua, tetapi belum ada gagasan ketiga berbeda yang disebut.
+Kelompok menggabungkan garis rancangan Ana dan warna rancangan Beni. Uji menunjukkan garis kurang terbaca. Ana mengizinkan garis ditebalkan. Beni mengizinkan penyesuaian terang-gelap tanpa menukar susunan warna. Apa perubahan yang menjaga kedua izin?
 
-## 99. Sulit
+- **A.** pertahankan garis, tukar seluruh susunan warna tanpa meminta izin
+- **B.** hapus garis rancangan Ana agar warna lebih terlihat
+- **C.** ubah semua bagian dan catat penguji sebagai pembuat seluruh karya
+- **D.** tebalkan garis dan atur terang-gelap tanpa menukar urutan warna, lalu periksa keterbacaan
 
-Dua syarat tempat kerja ialah dapat diakses seluruh anggota dan jalur keluar tetap lapang. P memenuhi akses tetapi menutup jalur; Q jalurnya lapang tetapi satu anggota tidak dapat masuk. Tanpa perubahan, kesimpulan yang tepat ialah ...
+**Kunci: D.** Penebalan dan penyesuaian terang-gelap sesuai dua izin. Susunan warna tetap dan pola garis tidak dihapus. Hasil perlu diuji ulang untuk memastikan keterbacaan.
 
-A. belum ada pilihan yang memenuhi keduanya; perlu memperbaiki atau mencari tempat lain
-B. Q pasti memenuhi karena lebih lapang
-C. P pasti memenuhi karena akses lebih dulu disebut
-D. dua pilihan digabung dalam daftar otomatis membuat masing-masing memenuhi
+## 88. Sulit — ID 40216
 
-**Kunci: A.** Setiap pilihan masih gagal satu syarat. Menggabungkan daftar kelebihan tidak mengubah keadaan fisik P atau Q; penyesuaian diperlukan.
+A siap diperiksa pada menit 3 dan butuh 4 menit. B siap pada menit 5 dan butuh 2 menit. Meja model sudah kosong sejak menit 0, tetapi hanya satu pemeriksaan pada satu waktu dan tidak boleh terputus. Mana jadwal yang membuat keduanya selesai paling awal?
 
-## 100. Sulit
+- **A.** A menit 3–7, B menit 5–7
+- **B.** B menit 5–7, A menit 7–11
+- **C.** A menit 0–4, B menit 5–7
+- **D.** A menit 3–7, B menit 7–9
 
-Target gotong royong adalah setiap anggota berperan dan hasil siap digunakan. Semua nama mempunyai tugas, tetapi satu bagian belum selesai sehingga hasil belum siap. Penilaian yang sesuai ialah ...
+**Kunci: D.** A dapat mulai menit 3 dan selesai 7, lalu B selesai menit 9. Jika B lebih dahulu, A selesai 11. Pilihan lain bertumpuk atau memulai sebelum kelompok siap.
 
-A. tidak ada seorang pun menyumbang
-B. pembagian peran telah ada, kesiapan hasil masih perlu diselesaikan
-C. hasil harus dianggap siap jika namanya banyak
-D. semua tujuan tercapai karena daftar tugas lengkap
+## 89. Sulit — ID 70816
 
-**Kunci: B.** Dua tujuan dinilai terpisah. Daftar peran memberi bukti pembagian, bukan otomatis penyelesaian hasil yang masih kurang.
+Lima anggota membutuhkan giliran tiga menit untuk memakai alat gambar yang sama. Di antara dua pemakai berturut-turut diperlukan satu menit untuk memeriksa dan merapikan alat. Tidak diperlukan jeda sebelum pertama atau sesudah terakhir. Waktu yang tersedia 18 menit. Apa hasil pemeriksaan jadwal?
+
+- **A.** Cukup 15 menit karena jeda tidak berpengaruh pada waktu bersama.
+- **B.** Butuh 20 menit karena lima anggota selalu menimbulkan lima jeda.
+- **C.** Cukup 18 menit dengan menghapus giliran satu anggota.
+- **D.** Butuh 19 menit, sehingga perlu menambah satu menit atau membahas perubahan yang tetap memberi semua giliran.
+
+**Kunci: D.** Lima kali tiga menit = 15 menit. Ada empat pergantian, masing-masing satu menit, total 19. Kekurangan satu menit harus ditangani tanpa menghapus kesempatan.
+
+## 90. Sulit — ID 70818
+
+Untuk menyiapkan pojok budaya rekaan, memilih gambar membutuhkan dua giliran, menulis keterangan tiga giliran, dan menempelkan keduanya satu giliran setelah gambar serta keterangan selesai. Dua anggota dapat bekerja sejajar pada dua tugas pertama, satu anggota mengerjakan satu tugas per giliran. Berapa waktu paling sedikit?
+
+- **A.** tiga giliran
+- **B.** lima giliran
+- **C.** enam giliran
+- **D.** empat giliran
+
+**Kunci: D.** Gambar dan tulisan dapat dimulai bersamaan. Tulisan membutuhkan tiga giliran dan menjadi tahap awal terlama. Penempelan berlangsung satu giliran sesudahnya, total empat.
+
+## 91. Sulit — ID 70820
+
+Dalam permainan pameran, panitia hanya dapat menyediakan dua dari tiga bentuk pesan: teks, lisan, atau gambar. P hanya memahami teks, Q hanya lisan, R memahami teks atau gambar, S memahami gambar atau lisan. Ketiga bentuk memuat isi lengkap yang sama. Pilihan mana memenuhi kebutuhan keempat peserta?
+
+- **A.** teks dan gambar
+- **B.** teks dan lisan
+- **C.** lisan dan gambar
+- **D.** gambar saja
+
+**Kunci: B.** P memerlukan teks, Q memerlukan lisan. R dapat memahami teks dan S dapat memahami lisan. Dua bentuk itu mencakup semua peserta; pilihan lain kehilangan P atau Q.
+
+## 92. Sulit — ID 70822
+
+Rina membuat enam kartu budaya dan Nino membuat empat kartu lain. Sari memperbaiki tiga dari enam kartu Rina. Kemudian satu kartu Nino tidak dipakai, sedangkan kartu lainnya tetap. Bagaimana catatan sembilan kartu yang dipajang?
+
+- **A.** Sembilan semuanya berasal dari Sari karena ia melakukan perbaikan.
+- **B.** Enam berasal dari Rina, termasuk tiga yang diperbaiki Sari; tiga berasal dari Nino.
+- **C.** Dua belas dipajang karena perbaikan menambah tiga kartu.
+- **D.** Enam berasal dari Rina dan empat dari Nino; kartu yang tidak dipakai tetap dihitung pajangan.
+
+**Kunci: B.** Enam ditambah empat menjadi sepuluh benda awal. Satu kartu Nino tidak dipajang, tersisa sembilan. Perbaikan tiga kartu adalah kontribusi, bukan penambahan benda.
+
+## 93. Sulit — ID 70824
+
+Enam anggota harus mendapat satu giliran memilih peran sebelum seseorang memilih kedua kali. Lima pilihan yang sudah masuk catatan adalah: A, B, C, D, A. Dua anggota lainnya E dan F belum memilih. Berapa kesempatan giliran pertama yang masih perlu disediakan sebelum pilihan kedua A ditetapkan?
+
+- **A.** satu, karena lima pilihan sudah masuk daftar
+- **B.** dua, untuk E dan F
+- **C.** nol, karena pilihan A dihitung dua anggota
+- **D.** tiga, termasuk mengulang pilihan B
+
+**Kunci: B.** Lima pilihan tercatat berasal dari empat anggota berbeda (A,B,C,D). E dan F masih belum memilih. Kedua kesempatan pertama perlu diberikan sebelum penetapan pilihan kedua.
+
+## 94. Sulit — ID 70826
+
+Sepuluh peserta, masing-masing memerlukan satu kartu gambar siap pakai dan satu kartu kata siap pakai. Ada 12 kartu gambar dengan tiga belum siap, dan 11 kartu kata dengan dua belum siap. Satu petugas menyiapkan satu kartu tiap giliran, tanpa menambah kartu baru. Berapa giliran minimum agar semua peserta mendapat kedua kartu siap pakai?
+
+- **A.** dua giliran
+- **B.** satu giliran
+- **C.** tiga giliran
+- **D.** lima giliran
+
+**Kunci: A.** Gambar siap 12−3=9 dan kata siap 11−2=9. Setiap jenis membutuhkan sepuluh, sehingga perlu satu perbaikan pada masing-masing jenis. Dua giliran cukup.
+
+## 95. Sulit — ID 70828
+
+Empat wakil A, B, C, D masing-masing berbicara sekali. A harus sebelum B karena B akan menanggapi usulnya. C harus sesudah D karena D menjelaskan gambar yang dibutuhkan C. Berapa urutan sah yang mungkin?
+
+- **A.** empat urutan
+- **B.** delapan urutan
+- **C.** dua urutan
+- **D.** enam urutan
+
+**Kunci: D.** Dari 24 susunan empat orang, dua pasangan memiliki urutan tetap (A sebelum B, D sebelum C). Pilihan posisi A dan B ada enam, lalu posisi sisanya diisi D dan C secara tetap.
+
+## 96. Sulit — ID 70830
+
+Kelima anggota setuju poster harus mudah dibaca. A dan B memilih latar biru; C memilih kuning; D bersedia mencoba kedua warna; E belum menanggapi. Kelompok belum menyepakati cara keputusan warna. Pernyataan hasil paling tepat ialah ... .
+
+- **A.** tujuan keterbacaan telah disepakati lima orang, sedangkan warna belum menjadi keputusan bersama
+- **B.** tiga orang pasti memilih biru karena D bersedia mencoba kedua warna
+- **C.** semua setuju kuning karena E belum menolak
+- **D.** tidak ada kesepakatan apa pun karena warna belum selesai
+
+**Kunci: A.** Kesepakatan tentang tujuan berbeda dari pilihan warna. Kesediaan mencoba tidak sama dengan memilih, dan E belum menyatakan sikap.
+
+## 97. Sulit — ID 70832
+
+Satu acara memerlukan tiga orang sekaligus: pembaca, penggambar, dan pemegang poster. A bisa membaca atau menggambar; B bisa membaca atau memegang; C bisa menggambar atau memegang. Setiap orang hanya mengisi satu peran. Berapa pembagian lengkap yang memenuhi kemampuan mereka?
+
+- **A.** dua pembagian
+- **B.** satu pembagian
+- **C.** tiga pembagian
+- **D.** enam pembagian
+
+**Kunci: A.** Jika A membaca, B harus memegang dan C menggambar. Jika A menggambar, B membaca dan C memegang. Hanya dua penempatan yang mengisi seluruh peran berbeda sesuai kemampuan.
+
+## 98. Sulit — ID 70834
+
+Dalam diskusi budaya, Nala menulis dua usul berbeda dan mengizinkan Beni membacakan keduanya. Rina menyampaikan satu usul berbeda secara langsung. Tia menyalin usul pertama Nala tanpa menambah isi. Berapa isi usul berbeda yang tercatat dan berapa pengusul asalnya?
+
+- **A.** tiga usul berbeda dari dua pengusul asal
+- **B.** empat usul berbeda dari empat pengusul asal
+- **C.** dua usul karena hanya dua orang yang membacakan
+- **D.** tiga usul dari tiga pengusul karena Tia menyalin satu
+
+**Kunci: A.** Nala membuat dua isi berbeda, Rina satu. Beni membaca tulisan Nala dan Tia menyalin usulnya; pembacaan dan salinan bukan usul asal baru.
+
+## 99. Sulit — ID 70836
+
+Untuk pameran rekaan, lokasi P dapat dijangkau semua peserta tetapi hanya memuat empat dari enam karya. Lokasi Q memuat semua karya namun dua peserta tidak dapat menjangkaunya. Tersedia rak tambahan yang dapat ditempatkan di P tanpa menghalangi jalur dan cukup untuk dua karya lagi. Rencana mana memenuhi kedua tujuan?
+
+- **A.** gunakan P dengan rak tambahan yang telah dinilai sesuai, sehingga semua peserta dan enam karya dapat terakomodasi
+- **B.** gunakan Q karena enam karya lebih penting daripada akses dua peserta
+- **C.** gunakan P tanpa rak tambahan dan keluarkan dua karya tanpa membahasnya
+- **D.** gabungkan nama P dan Q di jadwal tanpa memperbaiki kekurangan lokasi mana pun
+
+**Kunci: A.** P sudah memenuhi akses, dan rak tambahan mencukupi dua karya tersisa tanpa mengganggu jalur. Kedua tujuan dapat dipenuhi bersama.
+
+## 100. Sulit — ID 70838
+
+Empat anggota mempunyai peran masing-masing dan semua telah menyelesaikannya. Pemeriksaan akhir menemukan satu label yang tertukar, sehingga poster belum siap dipakai. Apa catatan yang membedakan partisipasi dan kesiapan hasil?
+
+- **A.** Poster pasti siap karena semua nama telah memiliki peran.
+- **B.** Keempat anggota telah berperan; satu label masih perlu diperbaiki sebelum poster siap dipakai.
+- **C.** Tidak ada anggota yang berkontribusi karena satu label salah.
+- **D.** Semua pekerjaan yang telah selesai harus dihapus agar satu label dapat diperbaiki.
+
+**Kunci: B.** Partisipasi semua anggota merupakan capaian tersendiri; ketepatan akhir poster masih memerlukan koreksi satu label.

@@ -1,0 +1,858 @@
+{
+  "status": "passed",
+  "checks": 100,
+  "difficult_semantic_checks": 40,
+  "bounded_models": 48,
+  "plan_sha256": "50f5a0a947a64f53a293be814568e8b9a8abf41107ca778a9e2a562d74d40ce2",
+  "scope": "100 individually reasoned music-performance keys,34 revised/66 retained; bounded scheduling, cue timing, role assignment, coverage, comparison and sequence models.",
+  "records": [
+    {
+      "number": 1,
+      "id": 72620,
+      "answer": "Memberi acuan waktu agar pemain mulai bersama.",
+      "key": "B",
+      "reason": "Agreed cue gives common timing reference; does not replace pitch/dynamic instructions or program.",
+      "action": "revise"
+    },
+    {
+      "number": 2,
+      "id": 72622,
+      "answer": "Lagu mana yang tampil lebih dahulu dan lagu mana yang menyusul.",
+      "key": "D",
+      "reason": "Program order names which piece precedes/follows, not rhythmic or expressive detail.",
+      "action": "revise"
+    },
+    {
+      "number": 3,
+      "id": 72624,
+      "answer": "menata kuat iringan bersama penyanyi",
+      "key": "A",
+      "reason": "Accompaniment masks words; adjust relative intensity with singer to test audibility.",
+      "action": "retain"
+    },
+    {
+      "number": 4,
+      "id": 72626,
+      "answer": "mencoba rangkaian pentas beserta perpindahannya",
+      "key": "D",
+      "reason": "Full rehearsal tests transitions and complete sequence; cannot guarantee unchanged circumstances.",
+      "action": "retain"
+    },
+    {
+      "number": 5,
+      "id": 72628,
+      "answer": "Letak atau arah hadap pemain agar isyarat pemimpin dapat diterima.",
+      "key": "B",
+      "reason": "Obstacle is facing away from visual leader; adjust position/orientation, not music content.",
+      "action": "revise"
+    },
+    {
+      "number": 6,
+      "id": 72630,
+      "answer": "minta petugas dewasa menata jalur dan kabel",
+      "key": "C",
+      "reason": "Electrical cable hazard requires responsible adult to arrange safe route; children don't handle connections.",
+      "action": "retain"
+    },
+    {
+      "number": 7,
+      "id": 72632,
+      "answer": "Agar asal bahan belajar dapat ditelusuri dan dihargai.",
+      "key": "A",
+      "reason": "Crediting actual learning source supports traceability and respects attributions.",
+      "action": "revise"
+    },
+    {
+      "number": 8,
+      "id": 72634,
+      "answer": "menjaga keutuhan penutup",
+      "key": "A",
+      "reason": "Waiting until final sound has ended preserves intended collective closing.",
+      "action": "retain"
+    },
+    {
+      "number": 9,
+      "id": 72636,
+      "answer": "Uji bunyi.",
+      "key": "D",
+      "reason": "Sound check evaluates balance at audience location, distinct from program and visual rehearsal.",
+      "action": "revise"
+    },
+    {
+      "number": 10,
+      "id": 72638,
+      "answer": "bergiliran melalui jalur yang disepakati",
+      "key": "C",
+      "reason": "Taking turns along agreed passage supports safe movement and orderly instrument delivery.",
+      "action": "retain"
+    },
+    {
+      "number": 11,
+      "id": 72640,
+      "answer": "membantu kembali pada bagian berikut tanpa mengacaukan kelompok",
+      "key": "A",
+      "reason": "Previously rehearsed reentry supports continued common timing after missed words.",
+      "action": "retain"
+    },
+    {
+      "number": 12,
+      "id": 72642,
+      "answer": "memberi konteks tanpa mengambil waktu berlebihan",
+      "key": "B",
+      "reason": "Brief introduction gives context while keeping program time available.",
+      "action": "retain"
+    },
+    {
+      "number": 13,
+      "id": 72644,
+      "answer": "Membantu menemukan alat yang sesuai pada waktunya.",
+      "key": "D",
+      "reason": "Label connects instrument to needed piece and timely retrieval, not acoustical change.",
+      "action": "revise"
+    },
+    {
+      "number": 14,
+      "id": 72646,
+      "answer": "menjaga suara agar tidak mengganggu penampilan",
+      "key": "A",
+      "reason": "Quiet waiting allows another ensemble to be heard without disruption.",
+      "action": "retain"
+    },
+    {
+      "number": 15,
+      "id": 72648,
+      "answer": "Titik masuk masing-masing dalam rangkaian ketukan.",
+      "key": "C",
+      "reason": "Different entry offsets require clear individual timing references within same count.",
+      "action": "revise"
+    },
+    {
+      "number": 16,
+      "id": 72650,
+      "answer": "menjadi contoh hasil yang dapat dibandingkan",
+      "key": "C",
+      "reason": "Recorded ending is evidence one can compare, not guarantee every future performance.",
+      "action": "retain"
+    },
+    {
+      "number": 17,
+      "id": 72652,
+      "answer": "Menyesuaikan aransemen serta tata ruang dengan keadaan pertunjukan.",
+      "key": "D",
+      "reason": "Adapt number of tools and arrangement to smaller space while keeping musical purpose.",
+      "action": "revise"
+    },
+    {
+      "number": 18,
+      "id": 72654,
+      "answer": "Waktu masuk dan tanda yang berlaku untuk bagiannya.",
+      "key": "A",
+      "reason": "Knowing notes alone not entry location; need cue and proper timing.",
+      "action": "revise"
+    },
+    {
+      "number": 19,
+      "id": 72656,
+      "answer": "Pengantar.",
+      "key": "B",
+      "reason": "Spoken contextual opening before music is pengantar.",
+      "action": "revise"
+    },
+    {
+      "number": 20,
+      "id": 72658,
+      "answer": "mengingatkan rencana yang sudah dilatih dengan tenang",
+      "key": "D",
+      "reason": "Supportive calm reminder of familiar plan helps more than pressure or new task.",
+      "action": "retain"
+    },
+    {
+      "number": 21,
+      "id": 72660,
+      "answer": "Makna tanda dan tanggapan yang harus dilakukan setelah melihatnya.",
+      "key": "D",
+      "reason": "Shared meaning and response of cue are needed for it to coordinate performers.",
+      "action": "revise"
+    },
+    {
+      "number": 22,
+      "id": 72662,
+      "answer": "ikuti giliran serta arahan pendamping",
+      "key": "A",
+      "reason": "Move equipment in order under supervision, without blocking routes or unsafe handling.",
+      "action": "retain"
+    },
+    {
+      "number": 23,
+      "id": 72664,
+      "answer": "Masing-masing peran mendukung bagian berbeda dalam penyajian bersama.",
+      "key": "B",
+      "reason": "Melody, rhythm accompaniment and cue are complementary contributions.",
+      "action": "revise"
+    },
+    {
+      "number": 24,
+      "id": 72666,
+      "answer": "mengenali kedua jalur tersebut",
+      "key": "B",
+      "reason": "Different entrance and exit routes require prior recognition for organized movement.",
+      "action": "retain"
+    },
+    {
+      "number": 25,
+      "id": 72668,
+      "answer": "Menunggu pengantar berakhir sebelum membunyikan iringan.",
+      "key": "A",
+      "reason": "The word after imposes dependency: accompaniment waits for finish of intro.",
+      "action": "revise"
+    },
+    {
+      "number": 26,
+      "id": 72670,
+      "answer": "sebut karya dan kontribusi pembuat sesuai kenyataan",
+      "key": "D",
+      "reason": "Accurate creator/contributor attribution respects actual sources and avoids false claims.",
+      "action": "retain"
+    },
+    {
+      "number": 27,
+      "id": 72672,
+      "answer": "Rekaman yang memperlihatkan isyarat pemimpin sekaligus memperdengarkan awal permainan.",
+      "key": "D",
+      "reason": "Video/audio of cue and onset together permits timing comparison; other records lack event.",
+      "action": "revise"
+    },
+    {
+      "number": 28,
+      "id": 72674,
+      "answer": "Sebelum tampil untuk memeriksa persiapan yang diperlukan.",
+      "key": "A",
+      "reason": "Checklist applies before show and verifies preparations in addition to rehearsal.",
+      "action": "revise"
+    },
+    {
+      "number": 29,
+      "id": 72676,
+      "answer": "pengantar dapat didengar dengan jelas",
+      "key": "B",
+      "reason": "Quiet instruments during spoken intro preserve clarity of speech.",
+      "action": "retain"
+    },
+    {
+      "number": 30,
+      "id": 72678,
+      "answer": "Berterima kasih atas masukan dan mengakui kerja sama pemain yang membantu penutup itu.",
+      "key": "C",
+      "reason": "Thank and credit cooperation; a specific positive observation doesn't prove all criteria.",
+      "action": "revise"
+    },
+    {
+      "number": 31,
+      "id": 72680,
+      "answer": "6 menit",
+      "key": "C",
+      "reason": "3+1+2=6 min in serial program including intro.",
+      "action": "retain",
+      "bounded_model": "6"
+    },
+    {
+      "number": 32,
+      "id": 72682,
+      "answer": "Q.",
+      "key": "C",
+      "reason": "Only Q has line of sight and audible melody simultaneously with safety stipulated.",
+      "action": "revise",
+      "bounded_model": "['Q']"
+    },
+    {
+      "number": 33,
+      "id": 72684,
+      "answer": "Sambungan A ke C dan C ke B, termasuk tanda masuk yang diperlukan.",
+      "key": "D",
+      "reason": "New order creates new transitions A-C and C-B; compositions unchanged by order.",
+      "action": "revise"
+    },
+    {
+      "number": 34,
+      "id": 72686,
+      "answer": "belum muat; seluruhnya enam menit",
+      "key": "D",
+      "reason": "Intro1+music4+access1=6, exceeds available5.",
+      "action": "retain",
+      "bounded_model": "1"
+    },
+    {
+      "number": 35,
+      "id": 72688,
+      "answer": "Dita melodi, Rafi iringan, Lala pemberi tanda.",
+      "key": "B",
+      "reason": "Dita melody and Lala cue fixed by given readiness; Rafi accompaniment fills remaining role.",
+      "action": "revise",
+      "bounded_model": "[('M', 'I', 'T')]"
+    },
+    {
+      "number": 36,
+      "id": 72690,
+      "answer": "uji drum lebih lembut pada bagian yang sama",
+      "key": "B",
+      "reason": "Same passage masks words when drum enters; test reduced intensity rather than blame or change lyrics.",
+      "action": "retain"
+    },
+    {
+      "number": 37,
+      "id": 72692,
+      "answer": "Satu menit.",
+      "key": "B",
+      "reason": "Explicit P00–04 and Q03–06 overlap one minute from03 to04.",
+      "action": "revise",
+      "bounded_model": "1"
+    },
+    {
+      "number": 38,
+      "id": 72694,
+      "answer": "Gunakan tanda mulai yang berhasil pada video pertama, tata iringan seperti video kedua, lalu uji bersama.",
+      "key": "B",
+      "reason": "First evidence coordinated entry, second balanced melody; combine and retest joint outcome.",
+      "action": "revise"
+    },
+    {
+      "number": 39,
+      "id": 72696,
+      "answer": "melengkapi sumber yang benar",
+      "key": "A",
+      "reason": "Missing book/source reference to be recovered accurately, not invented or erased.",
+      "action": "retain"
+    },
+    {
+      "number": 40,
+      "id": 72698,
+      "answer": "menunggu bunyi selesai sesuai aba-aba akhir yang disepakati",
+      "key": "D",
+      "reason": "Rule conditions departure on all sounds ending; await final sound and agreed indication.",
+      "action": "retain"
+    },
+    {
+      "number": 41,
+      "id": 72700,
+      "answer": "masuk, menempatkan alat, dan keluar melalui jalur baru",
+      "key": "A",
+      "reason": "Door location changed, so paths and instrument positioning need rehearsal in new setting.",
+      "action": "retain"
+    },
+    {
+      "number": 42,
+      "id": 72702,
+      "answer": "kapan Bayu mengambil tugas dan Rina berhenti memberi tanda",
+      "key": "C",
+      "reason": "Explicit handoff between leaders prevents conflicting simultaneous cues.",
+      "action": "retain"
+    },
+    {
+      "number": 43,
+      "id": 72704,
+      "answer": "1 menit",
+      "key": "B",
+      "reason": "Six-minute budget minus music4 and transition1 =1 min maximum introduction.",
+      "action": "retain",
+      "bounded_model": "1"
+    },
+    {
+      "number": 44,
+      "id": 72706,
+      "answer": "buka jalur pandang dengan bantuan pendamping lalu cek isyarat",
+      "key": "B",
+      "reason": "Decoration blocks visual cues; adjust sightline with adult and check.",
+      "action": "retain"
+    },
+    {
+      "number": 45,
+      "id": 72708,
+      "answer": "ikuti hitungan, lalu masuk pada titik yang disepakati",
+      "key": "D",
+      "reason": "Known recovery point at phrase3 permits reentry in common timing.",
+      "action": "retain"
+    },
+    {
+      "number": 46,
+      "id": 72710,
+      "answer": "P dan Q.",
+      "key": "B",
+      "reason": "P-Q different themes and 3+2=5, Q-R7 too long, others fail theme.",
+      "action": "revise",
+      "bounded_model": "[('P', 'Q')]"
+    },
+    {
+      "number": 47,
+      "id": 72712,
+      "answer": "P saja.",
+      "key": "D",
+      "reason": "P has title/source and70≤90; Q100 too long, R missing source.",
+      "action": "revise",
+      "bounded_model": "['P']"
+    },
+    {
+      "number": 48,
+      "id": 72714,
+      "answer": "rekam ulang dengan posisi mikrofon sebanding",
+      "key": "A",
+      "reason": "Microphone distance affects recorded amplitude; comparable placement needed for comparison.",
+      "action": "retain"
+    },
+    {
+      "number": 49,
+      "id": 72716,
+      "answer": "atur penyiapan sebelum pengantar atau pada jeda yang disepakati",
+      "key": "C",
+      "reason": "Scheduling equipment movement before speech or separate gap avoids sound masking.",
+      "action": "retain"
+    },
+    {
+      "number": 50,
+      "id": 72718,
+      "answer": "waktu dan jalur pergantian pada kondisi nyata",
+      "key": "C",
+      "reason": "Unrehearsed instrument transition requires time/path check in actual setup.",
+      "action": "retain"
+    },
+    {
+      "number": 51,
+      "id": 72720,
+      "answer": "tata tempat dan dinamika sesuai ruang lalu uji bersama",
+      "key": "A",
+      "reason": "Smaller room requires position and dynamic balance adaptation followed by joint check.",
+      "action": "retain"
+    },
+    {
+      "number": 52,
+      "id": 72722,
+      "answer": "5",
+      "key": "D",
+      "reason": "First four beats end4; next entry starts5.",
+      "action": "retain",
+      "bounded_model": "5"
+    },
+    {
+      "number": 53,
+      "id": 72724,
+      "answer": "urutan penyajian dan sambungannya",
+      "key": "D",
+      "reason": "Learn order and transitions since note sequence already known.",
+      "action": "retain"
+    },
+    {
+      "number": 54,
+      "id": 72726,
+      "answer": "coba kurangi beberapa bunyi pengiring bait kedua dan bandingkan kejelasan melodi",
+      "key": "A",
+      "reason": "Specific second verse too dense; test fewer accompaniment sounds and compare clarity.",
+      "action": "retain"
+    },
+    {
+      "number": 55,
+      "id": 72728,
+      "answer": "Pastikan X juga tercantum sebagai kebutuhan C sehingga tersedia saat giliran C.",
+      "key": "D",
+      "reason": "X required again for C; missing checklist entry must reflect actual musical need.",
+      "action": "revise",
+      "bounded_model": "['C']"
+    },
+    {
+      "number": 56,
+      "id": 72730,
+      "answer": "pilih isyarat yang dapat diterima B dan latih responsnya bersama",
+      "key": "C",
+      "reason": "New cue must reach B and be rehearsed by all, not unilateral change.",
+      "action": "retain"
+    },
+    {
+      "number": 57,
+      "id": 72732,
+      "answer": "peralihan dari akhir A melalui jeda menuju awal B",
+      "key": "D",
+      "reason": "Separate repertoire rehearsals don't cover A-end through gap to B-start.",
+      "action": "retain"
+    },
+    {
+      "number": 58,
+      "id": 72734,
+      "answer": "awal sudah serempak; uji iringan lebih lembut agar kata penutup jelas",
+      "key": "D",
+      "reason": "Key identifies observed coordinated opening and targeted softer accompaniment test.",
+      "action": "retain"
+    },
+    {
+      "number": 59,
+      "id": 72736,
+      "answer": "Delapan menit.",
+      "key": "C",
+      "reason": "Two complete A renditions6 plus B2 total8; no ambiguous additional repetitions.",
+      "action": "revise",
+      "bounded_model": "8"
+    },
+    {
+      "number": 60,
+      "id": 72738,
+      "answer": "akhir dapat ditelaah, tetapi awal dan seluruh proses belum terwakili",
+      "key": "A",
+      "reason": "Ending video supports evaluating ending only, not entire event.",
+      "action": "retain"
+    },
+    {
+      "number": 61,
+      "id": 72740,
+      "answer": "persingkat dari 2 menjadi 1 menit setelah diuji kelayakannya",
+      "key": "D",
+      "reason": "Original total10 and fixed other parts8; reduce changeover2 to1 to fit9, subject to feasibility.",
+      "action": "retain",
+      "bounded_model": "1"
+    },
+    {
+      "number": 62,
+      "id": 72742,
+      "answer": "Danu aba-aba, Sari melodi, Bima iringan",
+      "key": "A",
+      "reason": "Danu cue only; Sari melody after cue assigned; Bima accompaniment, unique.",
+      "action": "retain",
+      "bounded_model": "[('M', 'I', 'T')]"
+    },
+    {
+      "number": 63,
+      "id": 72744,
+      "answer": "12",
+      "key": "D",
+      "reason": "Concurrent setup ends5, +2 check +1 intro +4 music=12.",
+      "action": "retain",
+      "bounded_model": "12"
+    },
+    {
+      "number": 64,
+      "id": 72746,
+      "answer": "2",
+      "key": "A",
+      "reason": "C last, A and consecutive BD block fill before it in two orders.",
+      "action": "retain",
+      "bounded_model": "[('A', 'B', 'D', 'C'), ('B', 'D', 'A', 'C')]"
+    },
+    {
+      "number": 65,
+      "id": 72748,
+      "answer": "2; alat pertama A lalu C, kedua B lalu D",
+      "key": "C",
+      "reason": "At beats3–4 A/B overlap, at least two tools; chains AC and BD disjoint in time.",
+      "action": "retain",
+      "bounded_model": "(2, True)"
+    },
+    {
+      "number": 66,
+      "id": 72750,
+      "answer": "Q atau R.",
+      "key": "C",
+      "reason": "After board is moved all see cue, but melody clarity only at Q and R, both valid.",
+      "action": "revise",
+      "bounded_model": "['Q', 'R']"
+    },
+    {
+      "number": 67,
+      "id": 72752,
+      "answer": "3",
+      "key": "B",
+      "reason": "Distance from current onsets4,5,7 to target5 sums 1+0+2=3 moves.",
+      "action": "retain",
+      "bounded_model": "3"
+    },
+    {
+      "number": 68,
+      "id": 72754,
+      "answer": "P dengan Q, lalu Q dengan R.",
+      "key": "D",
+      "reason": "P/Q same position different drum; Q/R same drum different position, all other specified factors constant per pair.",
+      "action": "revise",
+      "bounded_model": "([('P', 'Q')], [('Q', 'R')])"
+    },
+    {
+      "number": 69,
+      "id": 72756,
+      "answer": "mulai 15, berakhir 16",
+      "key": "D",
+      "reason": "Intro1–4, gap5–6, music7–14, ending15–16; no added gap before ending.",
+      "action": "retain",
+      "bounded_model": "(15, 16)"
+    },
+    {
+      "number": 70,
+      "id": 72758,
+      "answer": "B dan D",
+      "key": "A",
+      "reason": "Only B-D meets different theme and region within5 min; A-C6 too long.",
+      "action": "retain",
+      "bounded_model": "[('B', 'D')]"
+    },
+    {
+      "number": 71,
+      "id": 72760,
+      "answer": "ya; dipindah menit 3–4, tepat sebelum C mulai",
+      "key": "A",
+      "reason": "A ends3, transfer3–4 completed before C4; B uses second mic.",
+      "action": "retain",
+      "bounded_model": "True"
+    },
+    {
+      "number": 72,
+      "id": 72762,
+      "answer": "10 menit; B–A–C–gabungan",
+      "key": "D",
+      "reason": "Serial durations7 plus combined3=10, listed B-A-C respects constraints.",
+      "action": "retain",
+      "bounded_model": "(10, [('A', 'B', 'C'), ('B', 'A', 'C')])"
+    },
+    {
+      "number": 73,
+      "id": 72764,
+      "answer": "9 menit",
+      "key": "A",
+      "reason": "P2, then max(Q4,R3)=4, then song3, total9.",
+      "action": "retain",
+      "bounded_model": "9"
+    },
+    {
+      "number": 74,
+      "id": 72766,
+      "answer": "2 kartu, dengan 2 pasangan: A–D atau B–C",
+      "key": "B",
+      "reason": "Four needs and each card two; A/D and B/C cover all, none other pair does.",
+      "action": "retain",
+      "bounded_model": "[('A', 'D'), ('B', 'C')]"
+    },
+    {
+      "number": 75,
+      "id": 72768,
+      "answer": "4 tindakan",
+      "key": "A",
+      "reason": "P1+Q2+R1 missing aspects, total4 edits minimum by rule.",
+      "action": "retain",
+      "bounded_model": "4"
+    },
+    {
+      "number": 76,
+      "id": 72770,
+      "answer": "1; A–B–C–D",
+      "key": "B",
+      "reason": "Fixed start X and end Y necessitate switch≥1; A-B-C-D reaches1.",
+      "action": "retain",
+      "bounded_model": "[(('A', 'B', 'C', 'D'), 1), (('A', 'C', 'B', 'D'), 3)]"
+    },
+    {
+      "number": 77,
+      "id": 72772,
+      "answer": "Satu.",
+      "key": "D",
+      "reason": "B slots internal2–5 with index difference3; only2,5.",
+      "action": "revise",
+      "bounded_model": "[(2, 5)]"
+    },
+    {
+      "number": 78,
+      "id": 72774,
+      "answer": "Membahas perubahan program atau penambahan jatah, karena total sepuluh menit tidak muat.",
+      "key": "B",
+      "reason": "Fixed plan totals10>9; no validated reduction within constraints, negotiate change.",
+      "action": "revise",
+      "bounded_model": "10"
+    },
+    {
+      "number": 79,
+      "id": 72776,
+      "answer": "1, memakai P dan Q atau P dan R dengan perbaikan sesuai",
+      "key": "B",
+      "reason": "P already both; one repair Q or R enables second distinct place, minimum1.",
+      "action": "retain",
+      "bounded_model": "1"
+    },
+    {
+      "number": 80,
+      "id": 72778,
+      "answer": "menit 7",
+      "key": "A",
+      "reason": "Source ready3 but stage busy through4, B intro4–5 music5–7.",
+      "action": "retain",
+      "bounded_model": "7"
+    },
+    {
+      "number": 81,
+      "id": 72780,
+      "answer": "hasil membaik pada gabungan kondisi baru; pengaruh tiap perubahan belum terpisah",
+      "key": "A",
+      "reason": "Three factors changed together; better recording observed but individual cause unisolated.",
+      "action": "retain"
+    },
+    {
+      "number": 82,
+      "id": 72782,
+      "answer": "4 dan 8",
+      "key": "D",
+      "reason": "New entrances5,9; one beat before each at4,8.",
+      "action": "retain",
+      "bounded_model": "[4, 8]"
+    },
+    {
+      "number": 83,
+      "id": 72784,
+      "answer": "C1, B2, A3",
+      "key": "D",
+      "reason": "C requires1, A then only3, B left2 fits equipment restriction.",
+      "action": "retain",
+      "bounded_model": "[(3, 2, 1)]"
+    },
+    {
+      "number": 84,
+      "id": 72786,
+      "answer": "melebihi 1 menit; salah satu bagian lain perlu perubahan yang disepakati",
+      "key": "B",
+      "reason": "8 min music plus3 one-minute supporting parts =11; exceeds10 by1.",
+      "action": "retain",
+      "bounded_model": "1"
+    },
+    {
+      "number": 85,
+      "id": 72788,
+      "answer": "pemimpin memberi kedua tanda serentak dengan makna sama lalu memeriksa respons ketiganya",
+      "key": "B",
+      "reason": "Light reaches A,B and hand reaches B,C, giving both simultaneously covers all; test response.",
+      "action": "retain",
+      "bounded_model": "['A', 'B', 'C']"
+    },
+    {
+      "number": 86,
+      "id": 72790,
+      "answer": "C saja",
+      "key": "A",
+      "reason": "A total5, B5, C4; only C within4 inclusive.",
+      "action": "retain",
+      "bounded_model": "['C']"
+    },
+    {
+      "number": 87,
+      "id": 72792,
+      "answer": "2",
+      "key": "C",
+      "reason": "D last, preceding A-B adjacent and C singleton, two orders.",
+      "action": "retain",
+      "bounded_model": "[('A', 'B', 'C', 'D'), ('C', 'A', 'B', 'D')]"
+    },
+    {
+      "number": 88,
+      "id": 72794,
+      "answer": "diskusi paling lama 1 menit, bila cukup untuk sasaran yang disepakati",
+      "key": "B",
+      "reason": "Two complete trials6 leave only1 min discussion from7; feasibility must be checked.",
+      "action": "retain",
+      "bounded_model": "1"
+    },
+    {
+      "number": 89,
+      "id": 72796,
+      "answer": "A, satu koreksi pada akhir kata.",
+      "key": "D",
+      "reason": "Only A falls below4 on ending-word criterion; one existing failed trial corrected gives4/5.",
+      "action": "revise",
+      "bounded_model": "[('A', 1), ('B', 0), ('C', 0)]"
+    },
+    {
+      "number": 90,
+      "id": 72798,
+      "answer": "9 menit",
+      "key": "B",
+      "reason": "Fixed A-B-C forces two cross-instrument transitions; music7+2=9.",
+      "action": "retain",
+      "bounded_model": "9"
+    },
+    {
+      "number": 91,
+      "id": 72800,
+      "answer": "10 menit, dengan urutan A–C–B.",
+      "key": "A",
+      "reason": "A-C-B music7 plus switching1+2=10; A-B-C switching2+2=11.",
+      "action": "revise",
+      "bounded_model": "[(('A', 'B', 'C'), 11), (('A', 'C', 'B'), 10)]"
+    },
+    {
+      "number": 92,
+      "id": 72802,
+      "answer": "P dan R, 65 detik.",
+      "key": "B",
+      "reason": "All pairs cover needs, durations75,65,70; P/R cheapest; R alone missing source.",
+      "action": "revise",
+      "bounded_model": "[(('P', 'Q'), 75), (('P', 'R'), 65), (('Q', 'R'), 70)]"
+    },
+    {
+      "number": 93,
+      "id": 72804,
+      "answer": "4: kedua alat ke meja, lalu masing-masing diambil pemakai baru",
+      "key": "C",
+      "reason": "Each tool must move old player to table to other player, two steps each, total4 under model.",
+      "action": "retain",
+      "bounded_model": "4"
+    },
+    {
+      "number": 94,
+      "id": 72806,
+      "answer": "R saja.",
+      "key": "B",
+      "reason": "R uniquely has trained all, coordinated beginning, intact closing and eight-minute bound.",
+      "action": "revise",
+      "bounded_model": "['R']"
+    },
+    {
+      "number": 95,
+      "id": 72808,
+      "answer": "Dua.",
+      "key": "D",
+      "reason": "Shift both P entries earlier in one action; Q first later one; distinct players need at least two.",
+      "action": "revise",
+      "bounded_model": "(True, True)"
+    },
+    {
+      "number": 96,
+      "id": 72810,
+      "answer": "P uji iringan lebih lembut; Q pindahkan papan lalu periksa tanda",
+      "key": "D",
+      "reason": "P's issue masked words, Q's obstructed cue; targeted interventions correspond to observed distinct issues.",
+      "action": "retain"
+    },
+    {
+      "number": 97,
+      "id": 72812,
+      "answer": "menit 5",
+      "key": "B",
+      "reason": "Concurrent two-minute prep and one-minute intro finish2, song3 yields5.",
+      "action": "retain",
+      "bounded_model": "5"
+    },
+    {
+      "number": 98,
+      "id": 72814,
+      "answer": "dua kondisi berubah; perlu uji terarah sambil tetap memeriksa ketiga sasaran",
+      "key": "A",
+      "reason": "Both new cue and softer accompaniment changed; observed improvement not proof single cause.",
+      "action": "retain"
+    },
+    {
+      "number": 99,
+      "id": 72816,
+      "answer": "4",
+      "key": "D",
+      "reason": "Ordered relative A-B-C, insert D at any of four gaps (before, between, after).",
+      "action": "retain",
+      "bounded_model": "4"
+    },
+    {
+      "number": 100,
+      "id": 72818,
+      "answer": "menit 8",
+      "key": "C",
+      "reason": "X test2 to4, Y4 to5; both end by5, then combined3 ends8.",
+      "action": "retain",
+      "bounded_model": "8"
+    }
+  ]
+}

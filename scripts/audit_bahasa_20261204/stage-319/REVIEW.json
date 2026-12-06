@@ -1,0 +1,53 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "d554278f102a3dc59116ab1dd2ab37724db8e547a8c32b173d30bbed48dbb989",
+  "questions_read": 100,
+  "questions_reauthored": 69,
+  "questions_retained": 31,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "retained_proof_sha256": "21510f707f9521b65bcc8f817f87403e8fd1edb6c99f4f8c1b4dc66f31787147",
+  "findings": "Read all 100 original and final items; strengthen 19 difficult items with dependent time pairs on paper, minimal observations, joint counterexamples, partial source updates, absolute differences, constrained sums and choices, overlap bounds, verified/unknown outputs, robust kit availability and reporting selection changes. #1/40 fictional paper routes, not real-world route guidance. #16 fictional illustration and limits of emotion inference, not identifying sensitive traits. #67 Indonesian day names and explicit time, #77 groups only, #30 materials not ownership. No private information or real-system actions. Preserve shared SD4–SMP8 scopes.",
+  "images": {
+    "source_image_references": 2,
+    "kept_numbers": [
+      63,
+      75
+    ],
+    "detached_numbers": [],
+    "new_numbers": [
+      64,
+      65,
+      82
+    ],
+    "new_source_count": 3,
+    "retained_media_sha256": "c8cb27ec3428d7c160cac71b85d8fc1b42db8872a79a1e7f839a44c5d5eaccf9",
+    "detached_media_sha256": "eb6ccc0f18ab42e2c444b3d7069e8d446e0e92418b856be30612311349776dd7",
+    "media_source_sha256": "b5cb9841c404505f9ab4908d8913dbfc951f5d1eb5df67e36bbfc4bc49ac43f6",
+    "media_native_sha256": "3986a54d13ee642ac81d3c61b75cfc7de95ae59bf637e18062fe3509a22074ac",
+    "media_design_sha256": "70a802bc871c134c9c0bedd35db937b341d1994b2dece94db8038d623db92cc7",
+    "visual_review": "Three new diagrams and two original graphics visually read, source and native pixels match.",
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-03-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "source": "Original RESEARCH.md semester2 unit7, local enrichment below official Fase C",
+    "support_sources": [
+      "https://pair.withgoogle.com/explorables/uncertainty-calibration/",
+      "https://pair.withgoogle.com/chapter/explainability-trust/",
+      "https://kurikulum.kemendikdasmen.go.id/koding-ka"
+    ],
+    "guide_read": "Original research on uncertainty, source reliability, limits of prediction and evidence, concrete local paper models without probability calibration claims; local Fase B enrichment, not claimed mandatory national programming curriculum."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "draft_tiers": "30 basic prediction and evidence,30 context and comparison,40 bounded constraints, robust decisions and reasoning",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 unique IDs, 102 shared rows across five packets.",
+    "Editorial tier and reasoning checks; no empirical Olympiad calibration."
+  ]
+}

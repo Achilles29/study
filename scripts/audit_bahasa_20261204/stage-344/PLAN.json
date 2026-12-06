@@ -1,0 +1,4298 @@
+{
+  "stage": "344",
+  "folder": "docs/kurikulum/kelas-04-sd/bank-soal/pjok/05-senam-lantai-sederhana",
+  "headers": [
+    "mapel",
+    "kelas",
+    "tingkat",
+    "soal",
+    "a",
+    "b",
+    "c",
+    "d",
+    "kunci",
+    "bahasan",
+    "gambar",
+    "kesulitan"
+  ],
+  "source_csv_sha256": "708d65303726f68082697999a708f04e9ada0bf68dd78ede12d216890dc865c7",
+  "source_files": {
+    "ASAL-BUTIR.json": "99105bd3d1118bb399fc9731e56e0e1c786a62c4bd117651939bd39714c9422b",
+    "review.json": "6105976e0be53a11a2b65444986ab56914f58721ea092313afca467fe547bd44",
+    "impor.csv.sha256": "d2d47319fce2577221a168be100c7bbc428cffa2bd0a85ed93d011f43fe8fd83",
+    "README.md": "ff1d63d314cfbc0ec59266c6ab88bf6a17a149657c9ed9d598a8904463ff8f51",
+    "SOAL-DAN-PEMBAHASAN.md": "f03f7e38ab6977ffc86591d0c435b77c966999250b125628160d9e2b72821c2a",
+    "import-receipt.json": "2709e71b12f56feb7b0412467da8d0cc42cc17844327e9f01a5cf9afafbe30fd",
+    "impor.csv": "708d65303726f68082697999a708f04e9ada0bf68dd78ede12d216890dc865c7",
+    "SHARED-LANGUAGE-20261204-252.json": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7"
+  },
+  "baseline_sha256": "268685d1d6f70f4102da5359e71cc58158a5348d724043fd3128b74143f70e28",
+  "authored_sha256": "e4518a002abd31f344cebc2eb00e447d6121b5b68367f448e3c1b099e04b979e",
+  "questions": 30,
+  "source_row_count": 100,
+  "source_row_ids": [
+    33642,
+    33644,
+    33646,
+    33648,
+    33650,
+    33652,
+    33654,
+    33656,
+    33658,
+    33660,
+    33662,
+    33664,
+    33666,
+    33668,
+    33670,
+    33672,
+    33674,
+    33676,
+    33678,
+    33680,
+    33682,
+    72060,
+    72062,
+    72064,
+    72066,
+    72068,
+    72070,
+    72072,
+    72074,
+    72076,
+    33702,
+    33704,
+    33706,
+    33708,
+    33710,
+    33712,
+    33714,
+    33716,
+    33718,
+    33720,
+    33722,
+    33724,
+    33726,
+    33728,
+    33730,
+    33732,
+    33734,
+    33736,
+    33738,
+    33740,
+    33742,
+    72078,
+    72080,
+    72082,
+    72084,
+    72086,
+    72088,
+    72090,
+    72092,
+    72094,
+    33762,
+    33764,
+    33766,
+    33768,
+    33770,
+    33772,
+    33774,
+    33776,
+    33778,
+    33780,
+    33782,
+    33784,
+    33786,
+    33788,
+    33790,
+    33792,
+    33794,
+    33796,
+    33798,
+    33800,
+    33802,
+    33804,
+    33806,
+    33808,
+    33810,
+    33812,
+    33814,
+    33816,
+    72096,
+    72098,
+    72100,
+    72102,
+    72104,
+    72106,
+    72108,
+    72110,
+    72112,
+    72114,
+    72116,
+    72118
+  ],
+  "prior_reviewed": [
+    {
+      "number": 1,
+      "id": 33642,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "8dc3b304dd63f926c8181fced1bb30c263721f81cbeff19a6ef1cac255184e89"
+    },
+    {
+      "number": 2,
+      "id": 33644,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "f278eeed4f8a02b351ed91b72548b7c43411a1a79930d0c3f09bec06814757d5"
+    },
+    {
+      "number": 3,
+      "id": 33646,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "549fea5c8133a569178c3c3f4235860f880936023f742ea44bdd343f3de225bb"
+    },
+    {
+      "number": 4,
+      "id": 33648,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "29bdfc547bf7fd108d6a8d91a47d3eb6f521be19489ab0de0b68e2708a4efec0"
+    },
+    {
+      "number": 5,
+      "id": 33650,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "8db7742462e891bdd5118f2a5d262ee8fecda2544a4faf5b2c871db819daec8c"
+    },
+    {
+      "number": 6,
+      "id": 33652,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "62d4b64e3b7e7491539bfdd0c1f84c63a3f06cc6156b86e2ccc0fd318e11a6fe"
+    },
+    {
+      "number": 7,
+      "id": 33654,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "b057d4154fd77a0f850903e83d56c82cc9f3d5f5e64711819127b1f8f47c587f"
+    },
+    {
+      "number": 8,
+      "id": 33656,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "a6dec1777f488afd1e7449f5ac4bfa2508218f9cc302c23a3e13bbd4763e1b7b"
+    },
+    {
+      "number": 9,
+      "id": 33658,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "fbaf100a5ba985e3ed78ad9881a1ffa80dfee523662356f81b579e88ff29da16"
+    },
+    {
+      "number": 10,
+      "id": 33660,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "6471e6cac11def3c4e0b5382f11b15e1319a8f5b7ebbab6c90d12c9f432830df"
+    },
+    {
+      "number": 11,
+      "id": 33662,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "ed2eb6a7b87bbf54309bdf18f0d42bbe57e79a8da5989606f0f2d091ef85e301"
+    },
+    {
+      "number": 12,
+      "id": 33664,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "3d5ae0f7b8e02b1826ada0838b604eea0104464a9822df07458e50efcc5105f7"
+    },
+    {
+      "number": 13,
+      "id": 33666,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "7615bd885b09433dfab8d7cb0c2e6c691fbee57324c6ebebcbb2811a78919cf8"
+    },
+    {
+      "number": 14,
+      "id": 33668,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "75f908e224573ebea975754daf7141394fe1b07f62e4b396371c802ab51cd5cc"
+    },
+    {
+      "number": 15,
+      "id": 33670,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "8881ad1787c534524ddebb90b0e77741ea48ca3132085e057f2394cf5ca05b9e"
+    },
+    {
+      "number": 16,
+      "id": 33672,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "d70de86192d621652c64fe6cbcf48354a012422fd2f9121e7048c536a6a2e587"
+    },
+    {
+      "number": 17,
+      "id": 33674,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "51f34dd6bf4f67c23adaab742795c2883d5364e279f125258a34cda35bc37307"
+    },
+    {
+      "number": 18,
+      "id": 33676,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "71dcd760107f5d278716c6c7c10f98da50c30eee9be42dcda00746230e9766d1"
+    },
+    {
+      "number": 19,
+      "id": 33678,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "de37b1000aacd14eddaaf78e8eb25e18f6c3c63c3c9edd78e0811e5d864346a3"
+    },
+    {
+      "number": 20,
+      "id": 33680,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "bbff6e5ecc2a4cdffa3ec4e97818c67217b4234045a103c8b1f9addb87ea2298"
+    },
+    {
+      "number": 21,
+      "id": 33682,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "0dbbf563e21bc96a4e7e7179964ed6c7d0030a7c5de9fbb11ab650a28a5f9297"
+    },
+    {
+      "number": 31,
+      "id": 33702,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "d6e3eaaedd76e9581a954c1abe8543e8111f6eb3e26950baf18e15ea40e332e1"
+    },
+    {
+      "number": 32,
+      "id": 33704,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "dfaa67a25cd70c4b2093ce9d709d7502de90fa8aebb5350a3262edd91db6c60d"
+    },
+    {
+      "number": 33,
+      "id": 33706,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "9f68b3f1f66b879e237afddce1068cfa2441742a18dfa382c8b2da7affefe066"
+    },
+    {
+      "number": 34,
+      "id": 33708,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "eae9b5f7e30b981699627ac7d1464e55555b13ff76f830853a9797515701856f"
+    },
+    {
+      "number": 35,
+      "id": 33710,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "8ef398d2575de535226aa855c2b15ca72c7abd3bba0cc69cf2ab5887d309ec38"
+    },
+    {
+      "number": 36,
+      "id": 33712,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "a8af53fc810ecd5156a5836654dee479a0f0ce59aa8b6589481d9f025ea46b50"
+    },
+    {
+      "number": 37,
+      "id": 33714,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "8aeec7db24c7c66f9721e893fe2e79354a3426558c50ba9ebb6a6f652db6f7d9"
+    },
+    {
+      "number": 38,
+      "id": 33716,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "f789c70e6928f69480c7d18f76942a2092938e7a9f6c329d661d54dbd6e8d732"
+    },
+    {
+      "number": 39,
+      "id": 33718,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "04b658221994cec8380b9070b138878817335f4ab3e0d5f29c4a5cb433bdb829"
+    },
+    {
+      "number": 40,
+      "id": 33720,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "2e17e61001d316dee07af008604b2cfbec857d8cac36637ce357343a20c1bc86"
+    },
+    {
+      "number": 41,
+      "id": 33722,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "2297b8c35aea51778fa3c4a24a6621121b6db7e497398355778063fb1e7f6629"
+    },
+    {
+      "number": 42,
+      "id": 33724,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "5e69542192a4263f74f8413f663513e1559295ed7e299b451e55dea861e0a364"
+    },
+    {
+      "number": 43,
+      "id": 33726,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "d6291b68c5cfefb7f11b06cf4865934031eb2b84dac7f9d94f291a32cb026f6b"
+    },
+    {
+      "number": 44,
+      "id": 33728,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "7630b4883031c982ada9ad5ffb6642a89cd6a116594005b43fad2114d94ac8c6"
+    },
+    {
+      "number": 45,
+      "id": 33730,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "6acda7f833dbf447b7d232842a9a31224cddf2f153ba61de4672fec875855db9"
+    },
+    {
+      "number": 46,
+      "id": 33732,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "7c80d408941c5009db3faac91a4ba7263502275d41847dd9d3a5bbcdb2d11aa2"
+    },
+    {
+      "number": 47,
+      "id": 33734,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "ed24268c582f638f9896170020b69701a4ebd262617ffdbb096bb62d6bea0b70"
+    },
+    {
+      "number": 48,
+      "id": 33736,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "830826d8c53d15b9515c44652d3c9544502291803809883d20023d3c68254c42"
+    },
+    {
+      "number": 49,
+      "id": 33738,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "4d0e9bc66e7d14069f64a5a7a0b986a8eb9eb66b9a8d94446622560411cb8e10"
+    },
+    {
+      "number": 50,
+      "id": 33740,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "99aecb3bac1ccc5642460f52cc3415465d465776e4cdb0fac532f64687bd698f"
+    },
+    {
+      "number": 51,
+      "id": 33742,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "4c163b24db973b41cb009941b40d72044ea51d6c040d08dc89cc325741c1f215"
+    },
+    {
+      "number": 61,
+      "id": 33762,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "89378954ce174ff1cdeb1c123d8f9e869306d2127a55e0a8d03c7a86f9ed87ac"
+    },
+    {
+      "number": 62,
+      "id": 33764,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "3c746908e7b63e5e8d17155beea2554481d7941520f667dee6a5eef65e8a4354"
+    },
+    {
+      "number": 63,
+      "id": 33766,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "6ac1c042c656effc08d9cf6fa533056d13508b602cb497085da4678931a94d51"
+    },
+    {
+      "number": 64,
+      "id": 33768,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "69c5f5e82e75a7a9bfdef9c0ec16a196549e46f48bfc462cd560642522118b9a"
+    },
+    {
+      "number": 65,
+      "id": 33770,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "f5a70dca9db4a29d7bf3dca558f67d92db74fc064734906f2287abcb22370f2f"
+    },
+    {
+      "number": 66,
+      "id": 33772,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "a555966f4d6bc9fbbca22d86e40767bf955cd2c6a4912d4eb4abdcde127117fa"
+    },
+    {
+      "number": 67,
+      "id": 33774,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "7f2303a4b5989aa366c90f26cfd7bef2c1064ec65907395ba0249e8146dbbe2d"
+    },
+    {
+      "number": 68,
+      "id": 33776,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "f7709d3e596b1b5426b65d4ac1c35c07c8f155c1fc80e29dc9471c100d639102"
+    },
+    {
+      "number": 69,
+      "id": 33778,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "3cf3ea314f16f7f94c164e423f6630a812ce3a7765bc0d751c008e2cc4a5d55d"
+    },
+    {
+      "number": 70,
+      "id": 33780,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "3a7cfb3448e4a228744c4ffb4ea2e7e17d756a548a1c180b69ed54706b1604f7"
+    },
+    {
+      "number": 71,
+      "id": 33782,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "4c040e6577de6f4088c6b931f5ccaa8ac0503559dedc22cc7fab0a9b409dd4da"
+    },
+    {
+      "number": 72,
+      "id": 33784,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "da63e6f0eba403eacd7c1a03dc310144dd3bb800c0d9caa3c075a87ee5f32e91"
+    },
+    {
+      "number": 73,
+      "id": 33786,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "0f89a398bc45f8d8eb5230756e246a6d926544ea1fbb92bb4ed352e1f6115f3f"
+    },
+    {
+      "number": 74,
+      "id": 33788,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "e863ae13ecf156a3d738c06b504a5f719e50f0e9bcfa4e69c08bffb51678c551"
+    },
+    {
+      "number": 75,
+      "id": 33790,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "db4de309f3751c0932f9dd1442602f4802457138e79c01761c4e305bc9fc0169"
+    },
+    {
+      "number": 76,
+      "id": 33792,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "3cf0744ea7f94e52b921a85fcbeac89e2a5d52ed11e16ade71f8e2cd1c3e8e45"
+    },
+    {
+      "number": 77,
+      "id": 33794,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "0ef6437433c4b8c1a26a5f5d7776f796c0e72ca6b8d97755e42c4fd10dc75f0d"
+    },
+    {
+      "number": 78,
+      "id": 33796,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "23e689ca9934d360c930e6c284a03f5cd08774e2899955cb10872e3907e54481"
+    },
+    {
+      "number": 79,
+      "id": 33798,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "2a94102a76e49ad3bddbd03d0e3ea903850a2f7adcb197ce7d05660c0269fe1f"
+    },
+    {
+      "number": 80,
+      "id": 33800,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "6b7ae4d64e338f37757b97d7da93569e99a2262487e1acfd475abbcae01de95b"
+    },
+    {
+      "number": 81,
+      "id": 33802,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "60fb4744937e9eba631877013f74726c0ddccfedd6e62e7053f47b200c46a197"
+    },
+    {
+      "number": 82,
+      "id": 33804,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "cd041dad50338cfd0b9f7a9ecfd2a7ac0707dd8fcb5339610e423aa094fa8ffb"
+    },
+    {
+      "number": 83,
+      "id": 33806,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "59ad39e76329d6473e5da98b88a91b2f0ab0571a2f22acbcecef4bfe73ea997a"
+    },
+    {
+      "number": 84,
+      "id": 33808,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "adceeb059d113ff375d333e31d0ea00acf9388ab059a387d444d9d8398684299"
+    },
+    {
+      "number": 85,
+      "id": 33810,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "d9b820c5327c972c0113ab66eab856596abc1218ba0f06608efb41e52676cda4"
+    },
+    {
+      "number": 86,
+      "id": 33812,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "c8b16476ee3d409f4c15c271012757b1aa31807592d3fe454e853ec7128af0c8"
+    },
+    {
+      "number": 87,
+      "id": 33814,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "2",
+      "fingerprint": "b1313f2fa686802968b91c4b63bc1472ca074bab5ace700a3533f5b9658e653e"
+    },
+    {
+      "number": 88,
+      "id": 33816,
+      "stage": "252",
+      "plan_sha256": "ca18bb98607b5c2af99c93c1a13e8db501dd08c3af413b86b07602589e119464",
+      "shared_receipt_sha256": "6efc553e32e17688e1bc73756b21c434dda7178a3a5125546e7d174e62dc38b7",
+      "version": "1",
+      "fingerprint": "a3eed79423da6c2d67d79203048dfa1b10a06e672ed9122798357a02d1ae85f5"
+    }
+  ],
+  "prior_proof_sha256": "a432abd8c093f59494213780f599eb3ee6484853efd0a92560fd896519f7b519",
+  "retained_media_sha256": "c80635783aa57bf9c1028906c4d60cfd6888ab5232b7e308094aa80d6b3647d5",
+  "entries": [
+    {
+      "id": 72060,
+      "number": 22,
+      "action": "revise",
+      "competency": "fungsi sarana",
+      "old": {
+        "id": "72060",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pada latihan lantai, guru menyiapkan matras sebelum anak memakai area. Pemeriksaan matras terutama membantu memastikan ...",
+        "explanation": "Kesiapan sarana perlu dipastikan sebelum gerak. Matras bukan jaminan semua kemampuan atau pengganti pendampingan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "dd53b7feaf912a55aa2b4c58bac84c26a183a1a11b5e0e2c72f157f0a6524743",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "288234",
+            "question_id": "72060",
+            "option_text": "tempat latihan sesuai dan aman untuk kegiatan yang diarahkan",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "288236",
+            "question_id": "72060",
+            "option_text": "setiap anak pasti mampu semua gerak sulit",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288238",
+            "question_id": "72060",
+            "option_text": "semua permukaan boleh dipakai tanpa diperiksa",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288240",
+            "question_id": "72060",
+            "option_text": "latihan tidak memerlukan pendamping",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72060",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72060",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72060",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72060",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Dalam senam lantai, guru memilih matras yang sesuai dan memeriksa posisi matras. Apa fungsi matras dalam kegiatan itu?",
+      "new_options": [
+        "Menyediakan permukaan latihan yang sesuai untuk gerak lantai dengan pendampingan.",
+        "Menjamin semua gerak sulit boleh dilakukan tanpa pengawasan.",
+        "Menggantikan petunjuk guru tentang gerakan.",
+        "Menentukan nilai gerak dari warna matras."
+      ],
+      "new_explanation": "Matras merupakan sarana untuk mendukung gerak lantai. Kesesuaian, kondisi, dan penempatannya tetap perlu diperiksa; penggunaannya tidak menggantikan pendampingan.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72062,
+      "number": 23,
+      "action": "revise",
+      "competency": "batas ruang",
+      "old": {
+        "id": "72062",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "[GAMBAR:1]\nDua anak akan memakai satu matras secara bergiliran. Anak kedua sebaiknya mulai ...",
+        "explanation": "Pergantian memerlukan ruang kosong serta arahan, bukan sekadar kesiapan atau keberanian anak berikut.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "f86aa60d970a2825bb8c7a012bb3c7574c53447361d9041c9d3cad2737e91f2a",
+        "image_json": "{\"storage_key\":\"24e1c8be7abe4166211cbb9ca684fa6ff053ce7cdd96399700b731d9e9a8bd22.png\",\"mime_type\":\"image\\/png\",\"byte_size\":28819,\"width\":1100,\"height\":450,\"sha256\":\"7af86eb9bb02f301074576987703b30151ecece9224b768f1f7045a163e0c053\",\"original_name\":\"ruang-latihan-lantai.png\",\"text_markers_version\":1}",
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "288242",
+            "question_id": "72062",
+            "option_text": "saat ia merasa paling berani",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288244",
+            "question_id": "72062",
+            "option_text": "setelah matras kosong dan guru memberi arahan siap",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "288246",
+            "question_id": "72062",
+            "option_text": "tanpa mengetahui giliran sebelumnya",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288248",
+            "question_id": "72062",
+            "option_text": "ketika anak pertama masih bergerak di tengah",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72062",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72062",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72062",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72062",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Empat murid menunggu giliran senam. Dalam gambar, satu pengguna sudah berada di matras bersama guru. Di mana tiga murid lainnya seharusnya berada sebelum dipanggil? [GAMBAR:1]",
+      "new_options": [
+        "Bersama pengguna aktif di tengah matras.",
+        "Di tempat tunggu yang berada di luar jalur gerak.",
+        "Di atas batas tempat latihan agar lebih cepat masuk.",
+        "Di belakang pengguna aktif pada matras yang sama."
+      ],
+      "new_explanation": "Diagram menetapkan satu pemakai per matras dan tempat tunggu di luar jalur gerak. Tiga murid lainnya menunggu di ruang yang ditetapkan sampai mendapat arahan.",
+      "correct": 1,
+      "keep_image": true,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72064,
+      "number": 24,
+      "action": "revise",
+      "competency": "mengenali gerakan",
+      "old": {
+        "id": "72064",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dalam demonstrasi guru, seluruh tubuh menggelinding pada matras dengan pendampingan, bukan hanya lengan yang diayun. Jenis gerak yang dikenalkan ialah ...",
+        "explanation": "Menggelindingkan tubuh di atas matras memperkenalkan gerak berguling. Soal mengenali demonstrasi guru, bukan meminta percobaan sendiri.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "3c685de8c89118a86c81c9388277a082c000b5e467cb41508c74afc9d8340c76",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "288250",
+            "question_id": "72064",
+            "option_text": "berlari di lintasan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288252",
+            "question_id": "72064",
+            "option_text": "menggiring bola",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288254",
+            "question_id": "72064",
+            "option_text": "berguling",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "288256",
+            "question_id": "72064",
+            "option_text": "melempar sasaran",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72064",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72064",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72064",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72064",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Dalam video pengenalan senam, guru memperagakan gerak tubuh berputar dengan badan menggelinding pada matras. Gerak yang sedang dikenalkan disebut ...",
+      "new_options": [
+        "Berlari estafet.",
+        "Melempar sasaran.",
+        "Berguling.",
+        "Mengayun satu lengan saja."
+      ],
+      "new_explanation": "Gerak berguling merupakan gerak putaran tubuh yang diperagakan pada matras. Soal meminta pengenalan jenis geraknya, bukan petunjuk mencoba tanpa guru.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72066,
+      "number": 25,
+      "action": "revise",
+      "competency": "kesiapan belajar",
+      "old": {
+        "id": "72066",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Saat gerak terasa sakit, murid perlu ...",
+        "explanation": "Keluhan perlu disampaikan agar pendamping membantu. Tugas tidak meminta memaksa tubuh melalui rasa sakit.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "a886ca134e5a82059f126810cfb6ebe95b3955daf9dd7688c29861c15b9ad106",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "288258",
+            "question_id": "72066",
+            "option_text": "menyembunyikan agar tetap dinilai",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288260",
+            "question_id": "72066",
+            "option_text": "memaksa jangkauan lebih jauh",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288262",
+            "question_id": "72066",
+            "option_text": "meminta teman menarik tubuhnya kuat-kuat",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288264",
+            "question_id": "72066",
+            "option_text": "menghentikan dengan aman dan memberi tahu guru",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72066",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72066",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72066",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72066",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Pada giliran senam lantai, Tia merasa sakit ketika melakukan suatu gerak yang sedang dipelajari. Bagaimana tindakan yang tepat?",
+      "new_options": [
+        "Teruskan gerak karena penilaian belum selesai.",
+        "Minta teman mendorong tubuhnya untuk menyelesaikan tahap.",
+        "Sembunyikan keluhan dan ulangi bentuk yang lebih sulit.",
+        "Hentikan gerak dengan aman dan beri tahu guru mengenai keluhannya."
+      ],
+      "new_explanation": "Keselamatan lebih utama daripada penyelesaian tahap. Menyampaikan keluhan membantu guru menentukan tindak lanjut yang aman.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72068,
+      "number": 26,
+      "action": "revise",
+      "competency": "pengendalian gerak",
+      "old": {
+        "id": "72068",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Latihan yang melibatkan perpindahan berat tubuh perlu dilakukan ...",
+        "explanation": "Contoh serta penyesuaian kemampuan membantu pembelajaran gerak. Meniru gerak sulit sendiri bukan syarat latihan dasar.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "36d5c07bb2dfef78fe32845d181f800dc669e25b4c1a0998b90198e1d6d4dd3b",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "288266",
+            "question_id": "72068",
+            "option_text": "dengan meniru video sulit sendirian",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288268",
+            "question_id": "72068",
+            "option_text": "dengan saling mendorong tanpa arahan",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288270",
+            "question_id": "72068",
+            "option_text": "di permukaan yang belum diperiksa",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288272",
+            "question_id": "72068",
+            "option_text": "sesuai contoh, kemampuan dan pendampingan guru",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72068",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72068",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72068",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72068",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Guru memperagakan dua gerak: gerak pertama dilakukan tergesa-gesa, gerak kedua dengan peralihan yang terarah dan terkendali. Jika tujuan belajar adalah kendali tubuh, gerak manakah yang lebih sesuai untuk diamati?",
+      "new_options": [
+        "Gerak pertama karena yang tercepat selalu terbaik.",
+        "Keduanya sama hanya karena dilakukan guru.",
+        "Gerak pertama karena semua senam harus secepat mungkin.",
+        "Gerak kedua karena peralihannya dilakukan dengan kendali."
+      ],
+      "new_explanation": "Kendali berkaitan dengan gerak yang terarah sesuai tugas. Kecepatan sendiri bukan ukuran bahwa gerakan telah dilakukan dengan baik.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72070,
+      "number": 27,
+      "action": "revise",
+      "competency": "ruang kegiatan",
+      "old": {
+        "id": "72070",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Perbedaan antara menahan posisi di tempat dan bergerak melewati tanda terletak pada ...",
+        "explanation": "Dua tugas dapat sama-sama memerlukan kendali, tetapi satu mempertahankan tempat dan satu memuat perpindahan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "44eef6784f0d3b640a849297760e21b82dc25d7740086f4df52603f1770d3ce4",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "288274",
+            "question_id": "72070",
+            "option_text": "jumlah gambar di papan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288276",
+            "question_id": "72070",
+            "option_text": "ada atau tidaknya perpindahan tempat dalam tugas itu",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "288278",
+            "question_id": "72070",
+            "option_text": "panjang nama anak",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288280",
+            "question_id": "72070",
+            "option_text": "warna pakaian pengamat",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72070",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72070",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72070",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72070",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Di kelas PJOK, satu kelompok akan berlatih rangkaian senam lantai dan kelompok lain melempar bola busa. Mengapa kedua kegiatan memerlukan ruang yang ditetapkan terpisah?",
+      "new_options": [
+        "Agar kedua kelompok dapat bertukar alat setiap saat tanpa izin.",
+        "Agar jalur bola tidak mengganggu ruang gerak senam lantai.",
+        "Agar semua gerak senam berubah menjadi lemparan.",
+        "Agar peserta senam tidak perlu mengetahui batas ruang."
+      ],
+      "new_explanation": "Kedua kegiatan memiliki kebutuhan ruang berbeda. Pemisahan yang ditetapkan guru membantu menjaga satu kegiatan tidak mengganggu jalur kegiatan lain.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72072,
+      "number": 28,
+      "action": "revise",
+      "competency": "pergantian dan tanggung jawab",
+      "old": {
+        "id": "72072",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Ruang tunggu dibuat di luar jalur matras. Tujuannya ialah ...",
+        "explanation": "Ruang tunggu memisahkan peserta yang belum bergerak dari ruang kerja peserta aktif.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "882f15030cc5c3dc01157ecc20ca4a5b559476be642220c65fc8d8abe3a33d5f",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "288282",
+            "question_id": "72072",
+            "option_text": "menyembunyikan aba-aba guru",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288284",
+            "question_id": "72072",
+            "option_text": "meniadakan semua giliran berikutnya",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288286",
+            "question_id": "72072",
+            "option_text": "membuat semua anak berdesakan di matras",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288288",
+            "question_id": "72072",
+            "option_text": "memberi ruang bagi anak yang sedang berlatih",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72072",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72072",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72072",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72072",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Ruang tunggu terletak terpisah dari matras. Seorang murid telah selesai, tetapi guru masih mencatat hasil dan memeriksa matras. Kapan peserta berikut dapat masuk?",
+      "new_options": [
+        "Saat pencatat menunduk sehingga tidak melihatnya.",
+        "Sebelum peserta sebelumnya selesai meninggalkan ruang gerak.",
+        "Saat ia melihat matras kosong tanpa menunggu arahan.",
+        "Sesudah guru menyatakan matras siap untuk giliran berikut."
+      ],
+      "new_explanation": "Pergantian memerlukan ruang yang sudah siap serta persetujuan guru, bukan semata-mata tampilan matras kosong.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72074,
+      "number": 29,
+      "action": "revise",
+      "competency": "kesiapan alat",
+      "old": {
+        "id": "72074",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Matras bergeser setelah dipakai satu anak. Sebelum giliran berikutnya, tindakan yang sesuai ialah ...",
+        "explanation": "Informasi baru tentang posisi matras perlu ditanggapi. Pemeriksaan sebelumnya tidak menjamin letak tetap sama selamanya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "eccc67ee871ac529664297fa85f50785385cf3eb3ad03a0ee89d8617c2a9b9ef",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "288290",
+            "question_id": "72074",
+            "option_text": "memakai bagian lantai mana saja",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288292",
+            "question_id": "72074",
+            "option_text": "mengajak semua berdiri di atas matras yang bergeser",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288294",
+            "question_id": "72074",
+            "option_text": "menganggap matras tetap siap karena tadi diperiksa",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288296",
+            "question_id": "72074",
+            "option_text": "memberi tahu guru agar letaknya diperiksa dan disesuaikan",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72074",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72074",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72074",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72074",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Murid melihat permukaan matras tidak rata setelah sebuah giliran. Apa laporan yang paling membantu guru?",
+      "new_options": [
+        "Menyatakan semua matras di sekolah rusak.",
+        "Mengatakan teman sebelumnya pasti menjadi penyebabnya.",
+        "Mengumumkan matras tetap siap tanpa memeriksa perubahan.",
+        "Menjelaskan bagian matras yang berubah agar guru dapat memeriksanya."
+      ],
+      "new_explanation": "Laporan keadaan yang benar-benar diamati membantu pemeriksaan. Penyebab atau kondisi matras lain belum diketahui.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72076,
+      "number": 30,
+      "action": "revise",
+      "competency": "bantuan sesuai peran",
+      "old": {
+        "id": "72076",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Penilaian rangkaian sebaiknya memperhatikan ...",
+        "explanation": "Asesmen gerak melihat hal yang memang dipelajari. Banyak penonton, asal keluarga atau memaksakan kesulitan bukan ukuran ketepatan tugas.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "e13a8d83e8fb14b2f364fc937d974090fb9f54966b37826ff7ee3191ea995f2d",
+        "image_json": null,
+        "question_difficulty": "easy",
+        "options": [
+          {
+            "id": "288298",
+            "question_id": "72076",
+            "option_text": "asal keluarga peserta",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288300",
+            "question_id": "72076",
+            "option_text": "ketepatan urutan serta kendali sesuai tugas",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "288302",
+            "question_id": "72076",
+            "option_text": "hanya keberanian mencoba gerak paling sulit",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288304",
+            "question_id": "72076",
+            "option_text": "hanya siapa paling banyak penonton",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72076",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72076",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72076",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72076",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Sari mendapat tugas mengamati latihan senam lantai temannya. Apa tindakan yang sesuai dengan peran itu?",
+      "new_options": [
+        "Menarik lengan teman agar tahapnya selesai lebih cepat.",
+        "Mencatat tahap sesuai petunjuk guru dan menyampaikan pengamatan setelah giliran selesai.",
+        "Masuk ke matras untuk membetulkan gerak saat teman masih berlatih tanpa arahan.",
+        "Menentukan bahwa semua gerak teman gagal sebelum melihatnya."
+      ],
+      "new_explanation": "Sari dapat membantu melalui pengamatan dan catatan. Bantuan fisik pada gerakan bukan tugas pengamat tanpa arahan guru.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72078,
+      "number": 52,
+      "action": "revise",
+      "competency": "kendali dan tempo",
+      "old": {
+        "id": "72078",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Rangkaian latihan yang disepakati ialah duduk mantap, peralihan bertumpu sesuai contoh guru, lalu berdiri mantap. Anak mencapai posisi akhir tetapi melewati peralihan yang diminta. Laporan yang tepat ialah ...",
+        "explanation": "Hasil posisi dan proses urutan perlu dinilai terpisah. Akhir yang sama tidak membuktikan semua tahap sudah sesuai.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "200e72afd388e45858d4a90f29a6c68bc5b87d49bad6bb6d07735ac5722580dd",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "288306",
+            "question_id": "72078",
+            "option_text": "semua bagian pasti benar karena akhir sama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288308",
+            "question_id": "72078",
+            "option_text": "posisi akhir tidak pernah tercapai",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288310",
+            "question_id": "72078",
+            "option_text": "posisi akhir tercapai, ketepatan rangkaian belum lengkap",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "288312",
+            "question_id": "72078",
+            "option_text": "penilaian urutan tidak diperlukan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72078",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72078",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72078",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72078",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Dalam animasi senam, bentuk awal dan akhir dari dua tokoh sama. Tokoh P menempuh peralihan perlahan sesuai contoh; Q menghilangkan satu tahap peralihan. Jika tugas menilai seluruh peralihan yang dicontohkan, mengapa hasil keduanya belum dapat dianggap setara?",
+      "new_options": [
+        "Bentuk akhir sama selalu membuktikan rangkaian tepat.",
+        "Lebih banyak tahap pasti menandakan hasil salah.",
+        "Kesamaan dua bentuk tidak memastikan tahap peralihan yang dijalani sama.",
+        "Peralihan tidak pernah termasuk dalam unsur gerak."
+      ],
+      "new_explanation": "Penilaian rangkaian juga melihat proses antara awal dan akhir. Tahap yang dihilangkan membuat rangkaian Q berbeda dari contoh.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72080,
+      "number": 53,
+      "action": "revise",
+      "competency": "kondisi sarana",
+      "old": {
+        "id": "72080",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua matras cukup luas, tetapi sambungan salah satunya meninggalkan celah. Mengapa luas saja belum cukup menentukan kesiapan?",
+        "explanation": "Sarana mempunyai lebih dari satu ciri kesiapan. Luas bukan pengganti pemeriksaan celah atau sambungan.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "14e90964891a3a8d2c799f852b9b082365a056379aefd5f21cdf3d6b84c2135c",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "288314",
+            "question_id": "72080",
+            "option_text": "keutuhan serta letak sambungan juga perlu diperiksa guru",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "288316",
+            "question_id": "72080",
+            "option_text": "semua matras luas pasti tidak aman",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288318",
+            "question_id": "72080",
+            "option_text": "ukuran tidak pernah dapat diukur",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288320",
+            "question_id": "72080",
+            "option_text": "celah membuat semua anak lebih terampil",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72080",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72080",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72080",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72080",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Dua lokasi tersedia dalam rencana senam. Lokasi P memiliki matras yang sudah diperiksa, tetapi ruang di sekelilingnya terhalang barang. Q memiliki matras dan ruang yang telah dinyatakan siap oleh guru. Jika hanya satu lokasi segera dipilih, lokasi yang lebih sesuai adalah ...",
+      "new_options": [
+        "Q, karena sarana dan ruang geraknya sudah diperiksa serta dinyatakan siap.",
+        "P, karena pemeriksaan matras selalu cukup tanpa melihat ruang sekitar.",
+        "P dan Q selalu sama karena keduanya menggunakan matras.",
+        "Tidak ada lokasi boleh digunakan meskipun guru menyatakan siap."
+      ],
+      "new_explanation": "Kesiapan latihan mencakup kondisi matras dan ruang sekelilingnya. Q memenuhi kedua bagian menurut keterangan soal.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72082,
+      "number": 54,
+      "action": "revise",
+      "competency": "posisi dan orientasi",
+      "old": {
+        "id": "72082",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Rani menjaga tumpuan tetap, tetapi arah hadap berubah saat mengikuti contoh putaran ringan. Apa yang belum boleh disimpulkan hanya dari perubahan wajah?",
+        "explanation": "Perubahan orientasi tidak otomatis menunjukkan perpindahan lokasi tumpuan. Dua unsur gerak perlu diamati terpisah.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "2c8459f809e39599fa73ecec409e74127de0a0e8fbbb3f4a3c3381fde0d432b4",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "288322",
+            "question_id": "72082",
+            "option_text": "tumpuan pasti berpindah tempat",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "288324",
+            "question_id": "72082",
+            "option_text": "ada contoh yang diikuti",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288326",
+            "question_id": "72082",
+            "option_text": "arah hadap berubah",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288328",
+            "question_id": "72082",
+            "option_text": "arah dan tempat merupakan dua informasi",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72082",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72082",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72082",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72082",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Dua kartu animasi menunjukkan tokoh berada di petak yang sama. Pada kartu pertama tokoh membelakangi pembaca, pada kartu kedua tampak menghadap pembaca. Unsur gerak yang jelas berubah adalah ...",
+      "new_options": [
+        "Arah hadap.",
+        "Letak petaknya.",
+        "Jumlah petak yang dilewati.",
+        "Ukuran lantai."
+      ],
+      "new_explanation": "Petak yang ditempati tetap, sedangkan hadap berubah. Orientasi dan perpindahan lokasi perlu dibedakan.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72084,
+      "number": 55,
+      "action": "revise",
+      "competency": "pengamatan lengkap",
+      "old": {
+        "id": "72084",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pengamat mencatat lima percobaan, tiga rangkaian lengkap. Mengapa dua angka itu tidak sama maknanya?",
+        "explanation": "Banyak usaha dan banyak hasil yang memenuhi syarat adalah dua ukuran berbeda yang dapat dicatat bersama.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "ac642ac8cc7a42c83fca2653cc8a1af8e8843ded777ce845141151a13ff1b707",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "288330",
+            "question_id": "72084",
+            "option_text": "lima tidak boleh menjadi catatan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288332",
+            "question_id": "72084",
+            "option_text": "percobaan mencakup yang belum lengkap, bukan hanya hasil lengkap",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "288334",
+            "question_id": "72084",
+            "option_text": "tiga berarti jumlah seluruh peserta",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288336",
+            "question_id": "72084",
+            "option_text": "semua percobaan harus dianggap lengkap",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72084",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72084",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72084",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72084",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Dalam catatan enam rangkaian sederhana, empat sesuai urutan dan dua belum sesuai. Lima tokoh mencapai posisi akhir yang ditandai. Mengapa angka lima belum cukup untuk mengatakan lima rangkaian telah lengkap?",
+      "new_options": [
+        "Posisi akhir selalu lebih penting sehingga urutan tidak pernah dinilai.",
+        "Posisi akhir hanyalah satu kriteria; urutan juga harus terpenuhi.",
+        "Enam percobaan pasti memiliki lima hasil lengkap.",
+        "Empat yang sesuai urutan tidak dapat mencapai posisi akhir."
+      ],
+      "new_explanation": "Untuk menyatakan rangkaian lengkap, bukti semua kriteria perlu diperiksa bersama. Jumlah yang memenuhi satu unsur saja tidak menentukan jumlah yang memenuhi keduanya.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72086,
+      "number": 56,
+      "action": "revise",
+      "competency": "penyesuaian kemampuan",
+      "old": {
+        "id": "72086",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Guru memperbolehkan versi lebih sederhana yang tetap memenuhi tujuan kendali. Anak memilih versi itu karena lebih sesuai kemampuannya. Penilaian yang tepat ialah ...",
+        "explanation": "Tujuan belajar dapat dicapai melalui penyesuaian yang diarahkan guru. Kesamaan bentuk tersulit bukan syarat semua anak.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "60434c41da0fe5c39e9fc4d8e54ebab54baa167304fd31deb262cf2dce47a3ad",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "288338",
+            "question_id": "72086",
+            "option_text": "semua anak harus mempunyai jangkauan sama",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288340",
+            "question_id": "72086",
+            "option_text": "anak tidak boleh menyampaikan kebutuhan",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288342",
+            "question_id": "72086",
+            "option_text": "penyesuaian dapat membantu tujuan tanpa memaksa gerak sulit",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "288344",
+            "question_id": "72086",
+            "option_text": "versi sederhana selalu berarti tidak belajar",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72086",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72086",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72086",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72086",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Guru menetapkan tujuan menjaga kendali tubuh. Ia menawarkan versi gerak dasar dan variasi lain yang lebih rumit. Rafi berhasil menunjukkan kendali dalam versi dasar yang disetujui guru. Bagaimana menilai hasil itu?",
+      "new_options": [
+        "Mengabaikan hasilnya karena tidak memakai variasi tersulit.",
+        "Menyatakan ia pasti mampu seluruh variasi rumit tanpa mencoba.",
+        "Memeriksa pencapaian kendali sesuai versi dan tujuan yang disepakati.",
+        "Membandingkan hasil hanya berdasarkan siapa yang melakukan gerak paling cepat."
+      ],
+      "new_explanation": "Versi yang disetujui tetap dapat mencapai tujuan kendali. Penilaian berfokus pada kriteria tugas, bukan kewajiban semua murid memakai bentuk yang sama.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72088,
+      "number": 57,
+      "action": "revise",
+      "competency": "sumber pengamatan",
+      "old": {
+        "id": "72088",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pada pengamatan, kamera hanya melihat awal dan akhir, tidak bagian tengah. Catatan paling tepat mengenai urutan tengah ialah ...",
+        "explanation": "Keterbatasan pengamatan berarti belum ada bukti, berbeda dari bukti bahwa tahap pasti benar atau salah.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "1391a8f9ecb4662bfb5d9fafc27c91c3aa3d9505be3520e34aa17c5053bf8ce7",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "288346",
+            "question_id": "72088",
+            "option_text": "pasti semua tahap tengah salah",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288348",
+            "question_id": "72088",
+            "option_text": "belum dapat dipastikan dari dua potongan itu saja",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "288350",
+            "question_id": "72088",
+            "option_text": "tahap tengah tidak mungkin dilakukan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288352",
+            "question_id": "72088",
+            "option_text": "pasti semua tahap tengah benar",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72088",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72088",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72088",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72088",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Pada video senam, kamera merekam badan dan kedua lengan, tetapi bagian kaki berada di luar gambar. Guru hendak mengetahui apakah kaki tetap pada tanda lantai. Apa yang diperlukan?",
+      "new_options": [
+        "Jumlah warna pada pakaian tokoh.",
+        "Pengamatan tambahan yang memperlihatkan kaki dan tanda lantai.",
+        "Kesimpulan bahwa kaki pasti tepat karena lengan terlihat.",
+        "Perkiraan letak kaki dari panjang judul video."
+      ],
+      "new_explanation": "Informasi yang ingin dinilai tidak tampak pada rekaman. Perlu sudut pengamatan yang sesuai atau bukti lain.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72090,
+      "number": 58,
+      "action": "revise",
+      "competency": "makna hitungan",
+      "old": {
+        "id": "72090",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Guru meminta tahan tiga hitungan sesudah tubuh mantap. Anak masih menyesuaikan pada hitungan pertama, baru mantap pada awal kedua. Dua hitungan mantap yang sudah tampak sampai akhir ketiga ialah ...",
+        "explanation": "Ketentuan mulai tahan dihitung sesudah mantap. Hitungan pertama belum memenuhi keadaan itu, sehingga hanya kedua/ketiga yang tampak mantap.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "9bf3072123dcb1676cf22b79f2179fa9f3aece99f7045e955188458f0ae177b3",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "288354",
+            "question_id": "72090",
+            "option_text": "hitungan kedua dan ketiga",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "288356",
+            "question_id": "72090",
+            "option_text": "ketiga hitungan semuanya mantap",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288358",
+            "question_id": "72090",
+            "option_text": "belum ada satu hitungan mantap",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288360",
+            "question_id": "72090",
+            "option_text": "hitungan pertama dan kedua",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72090",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72090",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72090",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72090",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Pada animasi, tokoh harus menahan posisi tetap selama empat hitungan penuh. Ia mantap sejak awal hitungan 2 sampai akhir hitungan 4, lalu bergerak lagi pada hitungan 5. Apakah syarat tahan empat hitungan terpenuhi?",
+      "new_options": [
+        "Belum, hanya tiga hitungan penuh yang tercatat mantap.",
+        "Sudah, karena angka hitungan terakhir adalah 4.",
+        "Sudah, karena gerak berikut mulai pada hitungan 5.",
+        "Belum, karena tidak ada satu pun hitungan mantap."
+      ],
+      "new_explanation": "Hitungan penuh yang mantap adalah 2, 3, dan 4. Total tiga, bukan empat; nomor hitungan akhir tidak sama dengan lama tahan.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72092,
+      "number": 59,
+      "action": "revise",
+      "competency": "menilai sisi berbeda",
+      "old": {
+        "id": "72092",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Satu kelompok menilai urutan, kelompok lain kendali pada posisi akhir. Hasilnya dapat berbeda karena ...",
+        "explanation": "Satu rangkaian mempunyai beberapa unsur. Nilai satu unsur tidak otomatis sama dengan hasil unsur lain.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "82c6e40e2ef4bae312ed45fd6e60b74cf2b179d3813d47a84b5a039162b290e1",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "288362",
+            "question_id": "72092",
+            "option_text": "salah satunya pasti mengarang",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288364",
+            "question_id": "72092",
+            "option_text": "urutan benar menjamin semua keadaan tubuh",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288366",
+            "question_id": "72092",
+            "option_text": "kendali selalu menentukan seluruh urutan",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288368",
+            "question_id": "72092",
+            "option_text": "keduanya mengukur unsur yang berbeda dari rangkaian",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72092",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72092",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72092",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72092",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Catatan pengamat menyebut Nia mengikuti urutan gerak, sedangkan catatan kedua menyebut Nia memerlukan bantuan menjaga posisi akhir. Apakah catatan ini pasti bertentangan?",
+      "new_options": [
+        "Ya, karena urutan benar selalu berarti posisi akhir tanpa bantuan.",
+        "Ya, karena seorang peserta hanya boleh mempunyai satu catatan.",
+        "Tidak, karena semua catatan gerak tidak pernah dapat dibandingkan.",
+        "Tidak. Urutan dan kebutuhan bantuan pada posisi akhir adalah dua hal yang dapat dinilai terpisah."
+      ],
+      "new_explanation": "Seseorang dapat mengikuti urutan namun masih membutuhkan bantuan pada satu posisi. Kedua catatan menggambarkan aspek berbeda.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72094,
+      "number": 60,
+      "action": "revise",
+      "competency": "kejelasan demonstrasi",
+      "old": {
+        "id": "72094",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Arahan peralihan belum dipahami seorang murid. Sebelum mencoba, bantuan yang paling sesuai ialah ...",
+        "explanation": "Pemahaman petunjuk perlu mendahului percobaan. Bantuan guru mendukung pembelajaran tanpa menambah risiko dari tebakan gerak.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "3376524ef22de1efe508bae0e94a844428f6db1ffff3a76bafde1daaed031abb",
+        "image_json": null,
+        "question_difficulty": "medium",
+        "options": [
+          {
+            "id": "288370",
+            "question_id": "72094",
+            "option_text": "mengajak teman menarik tubuh tanpa arahan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288372",
+            "question_id": "72094",
+            "option_text": "meminta contoh serta penjelasan yang dapat diikuti",
+            "is_correct": "1",
+            "sort_order": "1"
+          },
+          {
+            "id": "288374",
+            "question_id": "72094",
+            "option_text": "menyembunyikan kebingungan lalu mempercepat",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288376",
+            "question_id": "72094",
+            "option_text": "memilih gerak sulit dari tebakan sendiri",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72094",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          },
+          {
+            "question_id": "72094",
+            "subject_id": "11",
+            "grade_id": "7",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_5"
+          },
+          {
+            "question_id": "72094",
+            "subject_id": "11",
+            "grade_id": "9",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_7"
+          },
+          {
+            "question_id": "72094",
+            "subject_id": "11",
+            "grade_id": "10",
+            "difficulty": "basic",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "smp_8"
+          }
+        ]
+      },
+      "new_prompt": "Tomi memperoleh kartu senam dengan penanda sisi kiri dan kanan, tetapi ia belum memahami apakah sisi itu merujuk tubuhnya atau tokoh pada gambar. Langkah sebelum praktik adalah ...",
+      "new_options": [
+        "Memilih gerak paling sulit untuk menebak jawabannya.",
+        "Memastikan arti penanda kepada guru dan mengamati contoh yang sesuai.",
+        "Mengubah semua tanda sisi tanpa bertanya.",
+        "Mengikuti gerak teman secara tergesa-gesa tanpa memahami petunjuk."
+      ],
+      "new_explanation": "Memastikan rujukan kiri dan kanan membantu mengikuti instruksi dengan benar. Guru dapat memberi contoh dan penyesuaian aman.",
+      "correct": 1,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72096,
+      "number": 89,
+      "action": "revise",
+      "competency": "pemilihan rangkaian",
+      "old": {
+        "id": "72096",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Guru menilai rangkaian latihan duduk mantap A, peralihan bertumpu B, dan berdiri mantap C secara berurutan. Catatan P A/B/C; Q A/C; R B/A/C; S A/B tanpa C. Mana yang lengkap dan sesuai urutan?",
+        "explanation": "P memenuhi tiga tahap serta urutannya. Q melewatkan B, R menukar awal/peralihan, S belum berakhir C.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "d050be300756d31a9663ea6588d1083639c94991c1607b6875963ad5a174606a",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288378",
+            "question_id": "72096",
+            "option_text": "P dan S",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288380",
+            "question_id": "72096",
+            "option_text": "P dan Q",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288382",
+            "question_id": "72096",
+            "option_text": "P saja",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "288384",
+            "question_id": "72096",
+            "option_text": "P dan R",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72096",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Kartu rangkaian model memiliki empat tahap A, B, C, D. A harus dilakukan pertama, D terakhir, B harus tepat setelah A atau tepat sebelum D. Tiap tahap satu kali. Berapa susunan yang memenuhi aturan?",
+      "new_options": [
+        "Satu.",
+        "Tiga.",
+        "Dua.",
+        "Empat."
+      ],
+      "new_explanation": "A pertama dan D terakhir menyisakan dua posisi. B boleh kedua (tepat setelah A) dengan C ketiga, atau ketiga (tepat sebelum D) dengan C kedua. Ada dua urutan: A–B–C–D dan A–C–B–D.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72098,
+      "number": 90,
+      "action": "revise",
+      "competency": "kapasitas sarana",
+      "old": {
+        "id": "72098",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Satu matras dipakai tiga anak bergiliran. Setiap anak satu putaran latihan dua menit. Pemeriksaan guru satu menit diperlukan di antara pemakai, tidak sebelum pertama atau sesudah terakhir. Total waktu minimum ialah ...",
+        "explanation": "Latihan 3×2=6 menit dan ada dua pergantian masing-masing satu. Jumlah 8; tiga anak tidak berarti tiga jeda di antara mereka.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "de4ebf489805119daa9d84579eb2365c8976aad42ba4eb0a02908d34a280813a",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288386",
+            "question_id": "72098",
+            "option_text": "tujuh menit",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288388",
+            "question_id": "72098",
+            "option_text": "sembilan menit",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288390",
+            "question_id": "72098",
+            "option_text": "enam menit",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288392",
+            "question_id": "72098",
+            "option_text": "delapan menit",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72098",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dalam simulasi jadwal, dua matras berada di ruang terpisah, masing-masing dengan satu guru pengawas. Empat regu harus bergiliran memakai satu matras selama dua putaran berturut-turut per regu. Setelah satu regu, matras perlu satu putaran pemeriksaan sebelum regu berikut. Tidak ada pemeriksaan tambahan sebelum pertama atau setelah terakhir. Paling sedikit berapa putaran untuk semua regu?",
+      "new_options": [
+        "Empat putaran.",
+        "Enam putaran.",
+        "Delapan putaran.",
+        "Lima putaran."
+      ],
+      "new_explanation": "Empat regu dibagi dua per matras. Setiap matras memerlukan dua putaran regu pertama, satu pemeriksaan, lalu dua putaran regu kedua, yaitu lima. Karena sedikitnya satu matras harus menampung dua regu, kurang dari lima mustahil.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72100,
+      "number": 91,
+      "action": "revise",
+      "competency": "interval pengamatan",
+      "old": {
+        "id": "72100",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Syarat tahan ialah tiga hitungan penuh sesudah mantap. Tubuh masih menyesuaikan pada 1/2 dan mantap sejak awal 3 sampai akhir 5. Penilaian yang tepat ialah ...",
+        "explanation": "Bagian sebelum mantap tidak memenuhi tahan. Rentang awal3 sampai akhir5 mencakup tiga hitungan penuh yang diminta.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "e8c334c860c5e67182a350595227c167d9ea27a63ef8504c827916c47409615b",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288394",
+            "question_id": "72100",
+            "option_text": "lima hitungan semuanya memenuhi tahan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288396",
+            "question_id": "72100",
+            "option_text": "hanya hitungan 5 boleh dihitung",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288398",
+            "question_id": "72100",
+            "option_text": "belum ada yang mantap karena awal 1 belum",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288400",
+            "question_id": "72100",
+            "option_text": "tiga hitungan tahan 3/4/5 terpenuhi, bukan lima hitungan mantap",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72100",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Suatu animasi memperlihatkan posisi K mantap sejak awal hitungan 1 hingga akhir hitungan 2. Hitungan 3 berupa peralihan. Posisi K kembali mantap pada hitungan 4, 5, dan 6. Guru mensyaratkan empat hitungan mantap berturut-turut. Bagaimana hasilnya?",
+      "new_options": [
+        "Memenuhi karena ada lima hitungan mantap secara total.",
+        "Memenuhi karena posisi K muncul pada awal dan akhir.",
+        "Belum memenuhi karena hanya hitungan ketiga yang mantap.",
+        "Belum memenuhi; hitungan mantap terpanjang berturut-turut hanya tiga."
+      ],
+      "new_explanation": "Rentang pertama panjang dua, rentang kedua tiga, dipisahkan peralihan. Syarat berturut-turut tidak dapat dipenuhi dengan menjumlahkan kedua rentang terpisah.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72102,
+      "number": 92,
+      "action": "revise",
+      "competency": "kendala urutan",
+      "old": {
+        "id": "72102",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Guru memperbolehkan urutan A lalu B, atau B lalu A, tetapi keduanya harus selesai sebelum penutup C. Tiap bagian sekali. Ada berapa urutan penuh yang sah?",
+        "explanation": "Dua bagian awal boleh bertukar, C tetap terakhir. Menaruh C sebelum satu bagian melanggar prasyarat selesai keduanya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "4ad5d2815d5ec66b733226da6b33116874e4ae386c45675e982e73c5f6bbedd4",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288402",
+            "question_id": "72102",
+            "option_text": "enam semua urutan",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288404",
+            "question_id": "72102",
+            "option_text": "tiga termasuk A–C–B",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288406",
+            "question_id": "72102",
+            "option_text": "satu: A–B–C saja",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288408",
+            "question_id": "72102",
+            "option_text": "dua: A–B–C dan B–A–C",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72102",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dalam rangkaian animasi, tahap A dan B boleh saling bertukar, tetapi C harus dilakukan setelah A dan D hanya setelah B serta C. Empat tahap masing-masing sekali. Berapa seluruh urutan yang memenuhi?",
+      "new_options": [
+        "Dua.",
+        "Empat.",
+        "Enam.",
+        "Tiga."
+      ],
+      "new_explanation": "D harus sesudah B dan C; C sesudah A, sehingga D berada terakhir. Dari tiga tahap pertama, A harus sebelum C. Tiga urutan yang sah: A–B–C–D, A–C–B–D, B–A–C–D.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72104,
+      "number": 93,
+      "action": "revise",
+      "competency": "batas dua kriteria",
+      "old": {
+        "id": "72104",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Pada enam percobaan, empat mengikuti urutan benar, lima mempunyai posisi akhir mantap. Data pasangan tiap percobaan belum tersedia. Berapa percobaan paling sedikit dan paling banyak mungkin memenuhi keduanya?",
+        "explanation": "Empat hasil urutan dan lima hasil mantap berjumlah9 di dalam6 percobaan, sehingga sedikitnya3 tumpang tindih. Paling banyak4 karena hanya4 urutan benar. Nilai pasangan belum diketahui, jadi belum pasti4.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "18ddd387d303e6145d6bbbb97399ed829d7e05c13969098988bdedcc4778aa46",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288410",
+            "question_id": "72104",
+            "option_text": "pasti 6",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288412",
+            "question_id": "72104",
+            "option_text": "pasti 4",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288414",
+            "question_id": "72104",
+            "option_text": "paling sedikit 3, paling banyak 4",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "288416",
+            "question_id": "72104",
+            "option_text": "paling sedikit 1, paling banyak 5",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72104",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dari delapan rekaman, enam menunjukkan tumpuan sesuai contoh dan lima menunjukkan arah hadap sesuai tugas. Tidak diketahui rekaman mana yang memenuhi keduanya. Berapa paling sedikit rekaman yang pasti memenuhi kedua ukuran?",
+      "new_options": [
+        "Satu rekaman.",
+        "Lima rekaman.",
+        "Tiga rekaman.",
+        "Enam rekaman."
+      ],
+      "new_explanation": "Jika semua hasil yang memenuhi tiap ukuran berbeda, diperlukan 6+5=11 rekaman. Hanya delapan tersedia, sehingga sedikitnya 11−8=3 rekaman memenuhi keduanya. Tiga mungkin jika gabungan kedua kelompok mencakup semua rekaman.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72106,
+      "number": 94,
+      "action": "revise",
+      "competency": "kelengkapan kriteria",
+      "old": {
+        "id": "72106",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dalam enam percobaan terdapat empat urutan benar dan lima akhir mantap. Guru memastikan percobaan keenam gagal pada kedua syarat. Berapa percobaan yang memenuhi keduanya?",
+        "explanation": "Lima hasil mantap harus berada pada seluruh lima percobaan selain keenam. Empat urutan benar juga berada di antara lima itu, sehingga keempatnya pasti juga mantap.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "fddbdf9750eafc7e460fc683c475ee9955a0eed4e9f19e9cd0c90d1e8908f8b8",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288418",
+            "question_id": "72106",
+            "option_text": "enam",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288420",
+            "question_id": "72106",
+            "option_text": "tiga",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288422",
+            "question_id": "72106",
+            "option_text": "lima",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288424",
+            "question_id": "72106",
+            "option_text": "empat",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72106",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pada data enam rekaman, empat memenuhi urutan, empat memenuhi posisi akhir, dan dua gagal pada kedua kriteria. Berapa rekaman yang memenuhi kedua kriteria?",
+      "new_options": [
+        "Dua.",
+        "Tiga.",
+        "Enam.",
+        "Empat."
+      ],
+      "new_explanation": "Karena dua gagal keduanya, empat lainnya memenuhi sedikitnya satu kriteria. Jumlah yang memenuhi urutan empat dan posisi akhir empat sama dengan ukuran gabungan empat. Berarti keempat rekaman tersebut memenuhi keduanya.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72108,
+      "number": 95,
+      "action": "revise",
+      "competency": "perbandingan observasi",
+      "old": {
+        "id": "72108",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Kelas mengamati dua ukuran: ketepatan tahap dan keberanian meminta bantuan saat belum paham. Satu anak belum menyelesaikan tahap, tetapi sudah meminta bantuan sesuai arahan. Laporan yang tepat ialah ...",
+        "explanation": "Dua bukti menjawab ukuran berbeda. Perlu mengakui perilaku meminta bantuan sambil tetap mencatat perkembangan tahap yang belum selesai.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "7cce9cacb5a7969db0ee71b3391e43b015576742a6b36aa870bad4bcfafc46c2",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288426",
+            "question_id": "72108",
+            "option_text": "meminta bantuan membuat hasil gerak tidak perlu diamati",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288428",
+            "question_id": "72108",
+            "option_text": "semua unsur gagal karena tahap belum selesai",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288430",
+            "question_id": "72108",
+            "option_text": "semua tahap pasti selesai karena berani bicara",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288432",
+            "question_id": "72108",
+            "option_text": "tahap belum selesai, komunikasi meminta bantuan sudah ditunjukkan",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72108",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Regu A memiliki enam rangkaian, lima mengikuti urutan dan empat juga mencapai penutup sesuai tugas. Dari empat ini semuanya termasuk lima yang mengikuti urutan. Regu B memiliki delapan rangkaian, enam mengikuti urutan dan lima memenuhi kedua kriteria. Jika penilaian memakai proporsi rangkaian yang memenuhi kedua kriteria, regu mana lebih tinggi?",
+      "new_options": [
+        "B, karena lima lebih banyak daripada empat.",
+        "Keduanya sama karena selisih jumlah percobaan dua.",
+        "B, karena enam lebih besar daripada lima.",
+        "A, karena 4/6 lebih besar daripada 5/8."
+      ],
+      "new_explanation": "A mempunyai 4/6=16/24, B mempunyai 5/8=15/24. Proporsi A lebih tinggi meskipun jumlah rangkaian lengkap B lebih banyak.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72110,
+      "number": 96,
+      "action": "revise",
+      "competency": "syarat tempat latihan",
+      "old": {
+        "id": "72110",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Sarana boleh dipakai jika matras utuh, letak siap, dan guru mendampingi. P utuh/siap/tanpa guru; Q utuh/guru ada/letak bergeser; R utuh/siap/guru ada. Seorang anak memilih P sebab paling luas. Apa evaluasi yang tepat?",
+        "explanation": "Kesiapan memerlukan tiga bagian bersamaan. P kekurangan guru dan Q kekurangan letak siap; satu kelebihan lain tidak menutupnya.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "da47c5c71dbea301d305cfae312940e931fcbe82bb3e80f89257acc36147b158",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288434",
+            "question_id": "72110",
+            "option_text": "Q pasti lengkap karena guru hadir",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288436",
+            "question_id": "72110",
+            "option_text": "semua lokasi memenuhi dua syarat sehingga boleh",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288438",
+            "question_id": "72110",
+            "option_text": "R memenuhi tiga syarat; luas P tidak mengganti pendampingan",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "288440",
+            "question_id": "72110",
+            "option_text": "P pasti lengkap karena luas",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72110",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Empat ruang model dinilai menurut tiga syarat: matras diperiksa, area bebas halangan, pendamping tersedia. P memenuhi dua syarat pertama; Q memenuhi matras dan pendamping; R memenuhi area dan pendamping; S memenuhi semua. Panitia perlu dua ruang. Hanya satu syarat boleh dilengkapi pada satu ruang yang belum siap. Apa kesimpulan yang tepat?",
+      "new_options": [
+        "P dan Q sudah dapat dipakai tanpa perbaikan.",
+        "R dan S sudah sama-sama memenuhi semua syarat.",
+        "S dapat dipakai, dan salah satu P/Q/R dapat dipakai setelah kekurangannya dilengkapi serta dinyatakan siap.",
+        "Tidak mungkin memperoleh dua ruang walaupun satu kekurangan dilengkapi."
+      ],
+      "new_explanation": "S lengkap. P, Q, dan R masing-masing kurang tepat satu syarat, sehingga memperbaiki satu dari ketiganya dapat menyediakan ruang kedua. Belum ada izin memakai ruang yang belum lengkap.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72112,
+      "number": 97,
+      "action": "revise",
+      "competency": "definisi durasi",
+      "old": {
+        "id": "72112",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Dua anak mempunyai durasi tahan sama lima hitungan. Pada P dimulai sesudah mantap, pada Q dimulai sejak awal peralihan yang belum mantap selama dua hitungan. Jika ukuran hanya tahan mantap, apa yang perlu diperbaiki sebelum membandingkan?",
+        "explanation": "Satuan hitungan sama belum menjamin bagian aktivitas yang dihitung sama. Q mencampur peralihan, sehingga perlu menyamakan definisi pengukuran.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "1f0fed2bb6c71c0f72a203ed4673708ece91cf33bf07abc8eb92346c88ff9732",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288442",
+            "question_id": "72112",
+            "option_text": "hapus data P yang sudah sesuai",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288444",
+            "question_id": "72112",
+            "option_text": "anggap semua angka lima selalu bermakna sama",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288446",
+            "question_id": "72112",
+            "option_text": "pisahkan dua hitungan peralihan Q dari tahan mantap, sehingga angka lima tidak langsung setara",
+            "is_correct": "1",
+            "sort_order": "2"
+          },
+          {
+            "id": "288448",
+            "question_id": "72112",
+            "option_text": "tambah durasi Q tanpa pengamatan",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72112",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Dua video model dicatat dengan lama sama. P menunjukkan peralihan selama dua hitungan lalu tahan mantap empat hitungan. Q menunjukkan peralihan empat hitungan dan tahan mantap dua hitungan. Jika laporan hanya mengukur lama tahan mantap, kesimpulan mana sesuai?",
+      "new_options": [
+        "Q lebih lama dua hitungan.",
+        "Keduanya sama karena total enam hitungan.",
+        "P lebih lama dua hitungan.",
+        "P lebih lama empat hitungan."
+      ],
+      "new_explanation": "Total masing-masing enam, tetapi lama tahan mantap berbeda: P empat dan Q dua. Selisih dua hitungan.",
+      "correct": 2,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72114,
+      "number": 98,
+      "action": "revise",
+      "competency": "kekurangan bertumpang tindih",
+      "old": {
+        "id": "72114",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Satu catatan menyebut dua kesalahan tahap dan satu kesalahan posisi. Kesalahan posisi terjadi pada salah satu dari dua tahap yang sama. Berapa bagian berbeda yang diketahui perlu perhatian?",
+        "explanation": "Menjumlah label kesalahan dapat menggandakan bagian yang sama. Dua tahap sudah mencakup bagian yang mempunyai kesalahan posisi, jadi dua bagian berbeda diketahui.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "1cbcb0d3a9ee6248e7deac966611182fc29bbd5b7fcb4e9a98e828806dfb00b7",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288450",
+            "question_id": "72114",
+            "option_text": "dua",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "288452",
+            "question_id": "72114",
+            "option_text": "tiga",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288454",
+            "question_id": "72114",
+            "option_text": "satu",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288456",
+            "question_id": "72114",
+            "option_text": "empat",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72114",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Pengamatan enam bagian rangkaian mencatat tiga bagian dengan kesalahan arah dan empat dengan kesalahan tumpuan. Setiap bagian dicatat paling banyak sekali per jenis kesalahan. Dua bagian mempunyai kedua kesalahan, dan tidak ada jenis kesalahan lain. Berapa bagian yang perlu ditinjau dan berapa bagian tidak memiliki kesalahan tercatat?",
+      "new_options": [
+        "Lima perlu ditinjau, satu tanpa kesalahan tercatat.",
+        "Tujuh perlu ditinjau, tidak ada yang benar.",
+        "Empat perlu ditinjau, dua tanpa kesalahan.",
+        "Tiga perlu ditinjau, tiga tanpa kesalahan."
+      ],
+      "new_explanation": "Jumlah unik bagian dengan kesalahan adalah 3+4−2=5 karena dua bagian tidak boleh dihitung dua kali. Dari enam bagian, satu tidak memiliki kesalahan yang dicatat.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72116,
+      "number": 99,
+      "action": "revise",
+      "competency": "revisi instruksi",
+      "old": {
+        "id": "72116",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Guru mengubah hanya posisi awal yang ditandai; urutan peralihan dan penutup tetap. Setelah perubahan, seorang anak memakai awal baru tetapi membalik dua tahap berikutnya. Penilaian yang tepat ialah ...",
+        "explanation": "Pemenuhan satu perubahan tidak membatalkan bagian lain yang tetap. Laporan menilai awal dan urutan berikutnya sesuai bukti masing-masing.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "d4a1e10caed35be68894b7524eb266f484538c4649febe15ad031c35ac877d05",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288458",
+            "question_id": "72116",
+            "option_text": "semua benar karena awal terbaru dipakai",
+            "is_correct": "0",
+            "sort_order": "0"
+          },
+          {
+            "id": "288460",
+            "question_id": "72116",
+            "option_text": "bagian tetap otomatis tidak berlaku setelah awal berubah",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288462",
+            "question_id": "72116",
+            "option_text": "semua salah termasuk awal",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288464",
+            "question_id": "72116",
+            "option_text": "awal sudah mengikuti perubahan, bagian tetap belum diikuti",
+            "is_correct": "1",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72116",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Rangkaian model semula A–B–C–D. Guru mengganti B menjadi E dan meminta C tetap sebelum D, sedangkan A tetap pertama. Kelompok menggambar A–E–D–C. Apa perbaikan terkecil agar sama dengan urutan baru A–E–C–D?",
+      "new_options": [
+        "Mengembalikan E menjadi B.",
+        "Memindahkan A ke akhir.",
+        "Menghapus C dari rangkaian.",
+        "Menukar posisi D dan C."
+      ],
+      "new_explanation": "A dan E sudah benar pada posisi pertama dan kedua. D serta C terbalik, sehingga cukup menukar keduanya tanpa mengubah bagian lain.",
+      "correct": 3,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    },
+    {
+      "id": 72118,
+      "number": 100,
+      "action": "revise",
+      "competency": "kesimpulan dari data terbatas",
+      "old": {
+        "id": "72118",
+        "course_id": null,
+        "created_by_user_id": "1",
+        "target_child_user_id": null,
+        "visibility": "shared",
+        "question_type": "single_choice",
+        "prompt": "Diagram pengamatan mengandung tiga waktu: sebelum gerak, saat peralihan, sesudah penutup. Peta posisi tumpuan hanya tersedia sebelum dan sesudah, dan keduanya sama. Apa yang belum dapat dipastikan?",
+        "explanation": "Kesamaan dua titik waktu tidak mengisi seluruh celah pengamatan di antaranya. Klaim tidak pernah memerlukan bukti selama proses, bukan hanya awal/akhir.",
+        "status": "published",
+        "content_version": "1",
+        "rights_status": "owned",
+        "source_note": "Karya asli Project Pintar; kelas-04-sd/pjok/05-senam-lantai-sederhana; CP 046/H/KR/2025; 2026-11-17.",
+        "reviewed_by_user_id": "1",
+        "created_at": "2026-11-17 13:27:43",
+        "updated_at": "2026-11-17 13:27:43",
+        "answer_key": null,
+        "fingerprint": "f5480a002fd005a60ac2cd60e14f5fefb0c67d50b2a9fef579a310568acb5dc9",
+        "image_json": null,
+        "question_difficulty": "hard",
+        "options": [
+          {
+            "id": "288466",
+            "question_id": "72118",
+            "option_text": "bahwa selama seluruh peralihan tumpuan tidak pernah bergeser",
+            "is_correct": "1",
+            "sort_order": "0"
+          },
+          {
+            "id": "288468",
+            "question_id": "72118",
+            "option_text": "bahwa ada dua peta posisi",
+            "is_correct": "0",
+            "sort_order": "1"
+          },
+          {
+            "id": "288470",
+            "question_id": "72118",
+            "option_text": "bahwa tahap tengah belum mempunyai peta",
+            "is_correct": "0",
+            "sort_order": "2"
+          },
+          {
+            "id": "288472",
+            "question_id": "72118",
+            "option_text": "bahwa posisi akhir sama dengan awal",
+            "is_correct": "0",
+            "sort_order": "3"
+          }
+        ],
+        "scopes": [
+          {
+            "question_id": "72118",
+            "subject_id": "11",
+            "grade_id": "6",
+            "difficulty": "advanced",
+            "subject": "penjaskes",
+            "subject_name": "PJOK",
+            "subject_status": "active",
+            "grade": "sd_4"
+          }
+        ]
+      },
+      "new_prompt": "Rekaman model menunjukkan tumpuan tokoh berada di petak P pada hitungan 1, 3, dan 5. Hitungan 2 serta 4 tidak direkam. Tugas mensyaratkan posisi tetap di petak P pada seluruh lima hitungan. Manakah kesimpulan yang paling kuat?",
+      "new_options": [
+        "Tiga hitungan tercatat sesuai; dua hitungan lain perlu bukti sebelum menyatakan seluruh tugas terpenuhi.",
+        "Seluruh lima hitungan pasti sesuai karena tiga gambar sama.",
+        "Tugas pasti gagal pada kedua hitungan yang tidak direkam.",
+        "Posisi awal dan akhir berbeda karena rekamannya tidak lengkap."
+      ],
+      "new_explanation": "Tiga pengamatan mendukung posisi P pada saat yang direkam. Dua waktu tanpa data dapat memenuhi atau tidak memenuhi syarat; keduanya belum dapat dipastikan.",
+      "correct": 0,
+      "keep_image": false,
+      "reason": "Natural floor exercise recognition, safe space and supervised readiness, sequence and observation, explicit fictional models; original ID, image and tier preserved."
+    }
+  ],
+  "alias_sources": [
+    {
+      "folder": "docs/kurikulum/kelas-08-smp/bank-soal/pjok/05-senam-dan-keseimbangan",
+      "source_csv_sha256": "fd84c7243d6b20f454c3fd79179a9dd2f932ece280855d6a5593f3315fd313d2",
+      "source_files": {
+        "KURASI.json": "c6dccf8de9cf6ccdd1d6821d735acc7f42130a23a401d53cb246024252dc8330",
+        "AUTHORING.json": "5bfb212b4601056e5b0192b6ae6022908fb635473442b4d48ec87105ab8ac16d",
+        "ASAL-BUTIR.json": "f3619d3193fa978167dbc10413cdb58718ea8cfd68565094f353a789462bd9c5",
+        "review.json": "4bd8294c718f3b4b1a7908bfb5ef2b97435f885d7419c3996b91923bb4548b35",
+        "impor.csv.sha256": "8c2f77b68fbd35e995e6ebca47c2c62c0ecf551dd83eb094fca2b0e4ae78a543",
+        "README.md": "abff27d17ced86f96ca3edca702fa96da8958937ef3f1967494cc1f78400375a",
+        "SOAL-DAN-PEMBAHASAN.md": "2e29c75248a94e9cc03825d46ea206c6b8d328bf5fe4f3396b362b4931bb4526",
+        "import-receipt.json": "32525702de857e8c370eb621f6cbd2e937e69cc4813c5dc9ce498823ce0728e5",
+        "impor.csv": "fd84c7243d6b20f454c3fd79179a9dd2f932ece280855d6a5593f3315fd313d2",
+        "SHARED-LANGUAGE-20261204-252.json": "9c41f4d073a0ec2225df8f5aa1ec1636a041602228bd4fbda5c59405d5e49dbd"
+      },
+      "staged_csv": "ALIASES/000/impor.csv",
+      "staged_csv_sha256": "dc7fee89ca837b64622ac64303c9fb0c6f42164db8854a96f69ca94caed2ccc8",
+      "rows": 100,
+      "row_ids": [
+        33672,
+        33674,
+        33676,
+        33678,
+        33680,
+        33682,
+        72060,
+        72062,
+        72064,
+        72066,
+        72068,
+        72070,
+        72072,
+        72074,
+        72076,
+        115260,
+        115261,
+        115262,
+        115263,
+        115264,
+        115265,
+        115266,
+        115267,
+        115268,
+        115269,
+        115270,
+        115271,
+        115272,
+        115273,
+        115274,
+        33732,
+        33734,
+        33736,
+        33738,
+        33740,
+        33742,
+        72078,
+        72080,
+        72082,
+        72084,
+        72086,
+        72088,
+        72090,
+        72092,
+        72094,
+        115275,
+        115276,
+        115277,
+        115278,
+        115279,
+        115280,
+        115281,
+        115282,
+        115283,
+        115284,
+        115285,
+        115286,
+        115287,
+        115288,
+        115289,
+        106570,
+        106571,
+        106572,
+        106573,
+        106574,
+        106575,
+        106576,
+        106577,
+        106578,
+        106579,
+        106580,
+        106581,
+        106582,
+        106583,
+        106584,
+        106585,
+        106586,
+        106587,
+        106588,
+        106589,
+        106590,
+        106591,
+        106592,
+        106593,
+        106594,
+        106595,
+        106596,
+        106597,
+        106598,
+        106599,
+        106600,
+        106601,
+        106602,
+        106603,
+        106604,
+        106605,
+        106606,
+        106607,
+        106608,
+        106609
+      ],
+      "hits": [
+        {
+          "number": 7,
+          "id": 72060
+        },
+        {
+          "number": 8,
+          "id": 72062
+        },
+        {
+          "number": 9,
+          "id": 72064
+        },
+        {
+          "number": 10,
+          "id": 72066
+        },
+        {
+          "number": 11,
+          "id": 72068
+        },
+        {
+          "number": 12,
+          "id": 72070
+        },
+        {
+          "number": 13,
+          "id": 72072
+        },
+        {
+          "number": 14,
+          "id": 72074
+        },
+        {
+          "number": 15,
+          "id": 72076
+        },
+        {
+          "number": 37,
+          "id": 72078
+        },
+        {
+          "number": 38,
+          "id": 72080
+        },
+        {
+          "number": 39,
+          "id": 72082
+        },
+        {
+          "number": 40,
+          "id": 72084
+        },
+        {
+          "number": 41,
+          "id": 72086
+        },
+        {
+          "number": 42,
+          "id": 72088
+        },
+        {
+          "number": 43,
+          "id": 72090
+        },
+        {
+          "number": 44,
+          "id": 72092
+        },
+        {
+          "number": 45,
+          "id": 72094
+        }
+      ]
+    },
+    {
+      "folder": "docs/kurikulum/kelas-05-sd/bank-soal/pjok/05-senam-dan-keselamatan-alat",
+      "source_csv_sha256": "28ad8d04944f2e5b79b22188b69bcb16c3cfc282fb63272d02baab2170dabe6d",
+      "source_files": {
+        "KURASI.json": "c4f2124bcf3b41433a6d22520c04c2e5effdc31097340df8423c903c7e133897",
+        "AUTHORING.json": "6896c831211c6764e5f0d775368a87a1e12c7e1558cf7ba3cd9de6507789be21",
+        "ASAL-BUTIR.json": "fbc0b49352ec514e637f432d6b5ff6585a8078dc94462da199323ac97812bbf3",
+        "review.json": "8c019f7de44fc58ac9ef7f30c54eac07bbc2546bdef24f7970dd0dc42b1e406a",
+        "impor.csv.sha256": "97eb33abe279243a2f08439ad900a12fa54779225bd91e574172a68d530c234a",
+        "README.md": "c7f8171230f842c8e5fa3c8639b5c6b3bba71d866ec732dd6a9f906c51e5cf4d",
+        "SOAL-DAN-PEMBAHASAN.md": "ee4b198cba3f1f694e3fa832c5ddb04bae01f10921a137f416a0a3f8fb1a6d7f",
+        "import-receipt.json": "05e403a6964beb39446afb21085bc951df74cb93bc99a1572d3e5395b6809f36",
+        "impor.csv": "28ad8d04944f2e5b79b22188b69bcb16c3cfc282fb63272d02baab2170dabe6d",
+        "SHARED-LANGUAGE-20261204-252.json": "02fa797370b4ad1b56e5f6b9ee94ef17fd21e717229ad59a09d7bffcca0e799f"
+      },
+      "staged_csv": "ALIASES/001/impor.csv",
+      "staged_csv_sha256": "2ed6261e7f0c755c688ed662106cbae66c8bac765b74b3bf9ba48845819bb484",
+      "rows": 100,
+      "row_ids": [
+        33642,
+        33644,
+        33646,
+        33648,
+        33650,
+        33652,
+        33654,
+        33656,
+        33658,
+        33660,
+        33662,
+        33664,
+        33666,
+        33668,
+        33670,
+        33672,
+        33674,
+        33676,
+        33678,
+        33680,
+        33682,
+        72060,
+        72062,
+        72064,
+        72066,
+        72068,
+        72070,
+        72072,
+        72074,
+        72076,
+        33702,
+        33704,
+        33706,
+        33708,
+        33710,
+        33712,
+        33714,
+        33716,
+        33718,
+        33720,
+        33722,
+        33724,
+        33726,
+        33728,
+        33730,
+        33732,
+        33734,
+        33736,
+        33738,
+        33740,
+        33742,
+        72078,
+        72080,
+        72082,
+        72084,
+        72086,
+        72088,
+        72090,
+        72092,
+        72094,
+        83714,
+        83716,
+        83718,
+        83720,
+        83722,
+        83724,
+        83726,
+        83728,
+        83730,
+        83732,
+        83734,
+        83736,
+        83738,
+        83740,
+        83742,
+        83744,
+        83746,
+        83748,
+        83750,
+        83752,
+        83754,
+        83756,
+        83758,
+        83760,
+        83762,
+        83764,
+        83766,
+        83768,
+        83770,
+        83772,
+        83774,
+        83776,
+        83778,
+        83780,
+        83782,
+        83784,
+        83786,
+        83788,
+        83790,
+        83792
+      ],
+      "hits": [
+        {
+          "number": 22,
+          "id": 72060
+        },
+        {
+          "number": 23,
+          "id": 72062
+        },
+        {
+          "number": 24,
+          "id": 72064
+        },
+        {
+          "number": 25,
+          "id": 72066
+        },
+        {
+          "number": 26,
+          "id": 72068
+        },
+        {
+          "number": 27,
+          "id": 72070
+        },
+        {
+          "number": 28,
+          "id": 72072
+        },
+        {
+          "number": 29,
+          "id": 72074
+        },
+        {
+          "number": 30,
+          "id": 72076
+        },
+        {
+          "number": 52,
+          "id": 72078
+        },
+        {
+          "number": 53,
+          "id": 72080
+        },
+        {
+          "number": 54,
+          "id": 72082
+        },
+        {
+          "number": 55,
+          "id": 72084
+        },
+        {
+          "number": 56,
+          "id": 72086
+        },
+        {
+          "number": 57,
+          "id": 72088
+        },
+        {
+          "number": 58,
+          "id": 72090
+        },
+        {
+          "number": 59,
+          "id": 72092
+        },
+        {
+          "number": 60,
+          "id": 72094
+        }
+      ]
+    },
+    {
+      "folder": "docs/kurikulum/kelas-07-smp/bank-soal/pjok/05-senam-lantai",
+      "source_csv_sha256": "81a00d8eb68a8b3e23a419e71a473a5bf7293b1fa7fad0dbe64dd7a0022380e3",
+      "source_files": {
+        "KURASI.json": "94bf33bf405f9479491253769200ded80456fb5a45433274c6cfc09fa5ac33bd",
+        "AUTHORING.json": "c6b2451c99b9485e9f4b08f8e622fd77a75c7d14af061d23be1fbca91aa606ba",
+        "ASAL-BUTIR.json": "73cc0b6996c5384b9091f988729b8d1d3b8fbfc2d3094b4bb6e715d435c9285f",
+        "review.json": "65e8e640b7a0402b7b22e2863772680188cbd7c92b59684811b529bd8e0efc43",
+        "impor.csv.sha256": "c32efd616391faf447848ad89cd9fa7c3aeb8e35c296f7192a1f526614f990b4",
+        "README.md": "67e0f72e245206998a8d8a72f57c691355f1f434b997e8320ea25440daf51564",
+        "SOAL-DAN-PEMBAHASAN.md": "70af91e6d9feaa9a18d6bbc5e369616761f7e7797a4c58ecb73d05927619b433",
+        "import-receipt.json": "f864ac6cdbdd93ec7234cb26b300d0dfd997295c6823b4231859e1f8126e7c15",
+        "impor.csv": "81a00d8eb68a8b3e23a419e71a473a5bf7293b1fa7fad0dbe64dd7a0022380e3",
+        "SHARED-LANGUAGE-20261204-252.json": "1e9229373b708119c707c7301897f28a69d30018064238d55d18008e0f48ef52"
+      },
+      "staged_csv": "ALIASES/002/impor.csv",
+      "staged_csv_sha256": "1b0a579641bce2ce104df7175dd4e658624a3764a41dfabdf8bb536b8c33d48e",
+      "rows": 100,
+      "row_ids": [
+        33642,
+        33644,
+        33646,
+        33648,
+        33650,
+        33652,
+        33654,
+        33656,
+        33658,
+        33660,
+        33662,
+        33664,
+        33666,
+        33668,
+        33670,
+        33672,
+        33674,
+        33676,
+        33678,
+        33680,
+        33682,
+        72060,
+        72062,
+        72064,
+        72066,
+        72068,
+        72070,
+        72072,
+        72074,
+        72076,
+        33702,
+        33704,
+        33706,
+        33708,
+        33710,
+        33712,
+        33714,
+        33716,
+        33718,
+        33720,
+        33722,
+        33724,
+        33726,
+        33728,
+        33730,
+        33732,
+        33734,
+        33736,
+        33738,
+        33740,
+        33742,
+        72078,
+        72080,
+        72082,
+        72084,
+        72086,
+        72088,
+        72090,
+        72092,
+        72094,
+        106570,
+        106571,
+        106572,
+        106573,
+        106574,
+        106575,
+        106576,
+        106577,
+        106578,
+        106579,
+        106580,
+        106581,
+        106582,
+        106583,
+        106584,
+        106585,
+        106586,
+        106587,
+        106588,
+        106589,
+        106590,
+        106591,
+        106592,
+        106593,
+        106594,
+        106595,
+        106596,
+        106597,
+        106598,
+        106599,
+        106600,
+        106601,
+        106602,
+        106603,
+        106604,
+        106605,
+        106606,
+        106607,
+        106608,
+        106609
+      ],
+      "hits": [
+        {
+          "number": 22,
+          "id": 72060
+        },
+        {
+          "number": 23,
+          "id": 72062
+        },
+        {
+          "number": 24,
+          "id": 72064
+        },
+        {
+          "number": 25,
+          "id": 72066
+        },
+        {
+          "number": 26,
+          "id": 72068
+        },
+        {
+          "number": 27,
+          "id": 72070
+        },
+        {
+          "number": 28,
+          "id": 72072
+        },
+        {
+          "number": 29,
+          "id": 72074
+        },
+        {
+          "number": 30,
+          "id": 72076
+        },
+        {
+          "number": 52,
+          "id": 72078
+        },
+        {
+          "number": 53,
+          "id": 72080
+        },
+        {
+          "number": 54,
+          "id": 72082
+        },
+        {
+          "number": 55,
+          "id": 72084
+        },
+        {
+          "number": 56,
+          "id": 72086
+        },
+        {
+          "number": 57,
+          "id": 72088
+        },
+        {
+          "number": 58,
+          "id": 72090
+        },
+        {
+          "number": 59,
+          "id": 72092
+        },
+        {
+          "number": 60,
+          "id": 72094
+        }
+      ]
+    }
+  ]
+}

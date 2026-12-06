@@ -1,0 +1,339 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "f6ed6d6ecab91dde8b3af6c8990915d411584cc73ddd3da311d7c87f83fd7c26",
+  "scope": "All forty semantic checks; 34 bounded original model aspects rerun excluding superseded #96. #61 and #96 independently verified for new models.",
+  "original_verifier_sha256": "bb5f83eead60b7a8161799f63fefd943823e0b661bbaba78710db4770a085227",
+  "records": [
+    {
+      "number": 61,
+      "id": 42162,
+      "key": "B",
+      "answer": "Akhir ronde 4.",
+      "reason": "Both authorized cards can enter H round1, cross common H–J at rounds2 and3, first reaches destination round3 and second round4. Shared edge prevents earlier.",
+      "updated_card_schedule_minimum_rounds": 4,
+      "old_model_not_applied": "New two-message scheduling model."
+    },
+    {
+      "number": 62,
+      "id": 42164,
+      "key": "C",
+      "answer": "3 dan 5.",
+      "reason": "Valid pieces1/2/4/6; piece3 missing, piece5 unusable, duplicate2 cannot replace either. Request exactly3 and5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 63,
+      "id": 42166,
+      "key": "B",
+      "answer": "B saja.",
+      "reason": "Intersection original P users ABC and Q BCD is BC. Removing C on Q leaves only B eligible for full combined content.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 64,
+      "id": 42168,
+      "key": "A",
+      "answer": "U masih versi lama menurut aturan; T tidak lagi memberi akses ke sumber, dan U tidak otomatis hilang.",
+      "reason": "U is separate older copy with no update, T points to source but B's source rights closed. No automatic deletion of U."
+    },
+    {
+      "number": 65,
+      "id": 42170,
+      "key": "D",
+      "answer": "Menit 5.",
+      "reason": "A→H by1, H→J by2, wait until4, last edge1 minute, earliest5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 66,
+      "id": 42172,
+      "key": "A",
+      "answer": "Jika B berhasil, garis H–J tersedia dan izin A perlu diperiksa; jika B gagal, garis H–J tidak tersedia menurut batas model.",
+      "reason": "B shares model's H–J and has approved access. B success rules out unavailable link; failure with its rights rules out A-only permission as sole cause.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 67,
+      "id": 42174,
+      "key": "A",
+      "answer": "J→C dan K→C, dua panah.",
+      "reason": "Both J/K branches to D and H→B are required; each undesired C incoming arrow must be crossed out separately. Two suffice, one cannot.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 68,
+      "id": 42176,
+      "key": "D",
+      "answer": "Tempatkan latihan pada folder yang dapat diubah B dan laporan akhir pada folder terpisah dengan hak baca untuk B.",
+      "reason": "Model folder edit inheritance cannot be lowered per file. Separate final report into read-only folder, keep practice editable; other actions fail one requirement."
+    },
+    {
+      "number": 69,
+      "id": 42178,
+      "key": "B",
+      "answer": "Tunda pengiriman dan minta pengelola meninjau jalur yang boleh digunakan; tidak ada jalur yang disetujui dan lengkap saat ini.",
+      "reason": "Approved A/P/R/B path incomplete. Other physical paper route lacks approval, so no valid current route; pause for administrator.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 70,
+      "id": 42180,
+      "key": "B",
+      "answer": "P dan Q; R tidak mempunyai jalur ke G.",
+      "reason": "A-H-B and C-J-S available within respective sides; C-to-G would need J-H absent, so only P/Q.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 71,
+      "id": 42182,
+      "key": "B",
+      "answer": "B dan C membuka; C adalah penerima ketiga.",
+      "reason": "D not received; three receivers A/B/C. A not opened; other two B/C must be both openers.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 72,
+      "id": 42184,
+      "key": "B",
+      "answer": "P1, Q1, P2, Q2, Q3.",
+      "reason": "Correct plan P1,Q1,P2,Q2,Q3 completes P by3 and Q by5, in order. Other options place P2 at5.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 73,
+      "id": 42186,
+      "key": "C",
+      "answer": "C saja; lima penerima unik.",
+      "reason": "X after removal ABC, Y CDE, intersection C, union ABCDE five. D remains in Y only.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 74,
+      "id": 42188,
+      "key": "D",
+      "answer": "Q boleh melihat dan mengunduh; R boleh melihat; hak melihat P belum dapat diketahui.",
+      "reason": "Forward permission entails download and view, so Q both. Download R entails view, additional forwarding unknown. P no forward doesn't establish no view.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 75,
+      "id": 42190,
+      "key": "D",
+      "answer": "Hilangkan syarat R harus menunggu S; jalankan R–M–C–T–S.",
+      "reason": "Cycle R waits S, M waits R, etc. Removing R's wait for S yields R-M-C-T-S preserving all four required relations.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 76,
+      "id": 42192,
+      "key": "A",
+      "answer": "A mempunyai hubungan yang berfungsi ke P; Q tersedia bagi B; izin A untuk Q perlu ditinjau pengelola bila memang dibutuhkan.",
+      "reason": "A authorized successful P and B successful Q contradict blanket connectivity/absence claims. A Q explicitly not authorized; administrator review only."
+    },
+    {
+      "number": 77,
+      "id": 42194,
+      "key": "D",
+      "answer": "Pertahankan teks dan foto Q; gunakan judul R yang telah disetujui.",
+      "reason": "Q inherits approved text and verified work-only image. R approved title only. Selecting title from R keeps both other approved sections unchanged.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 78,
+      "id": 42196,
+      "key": "B",
+      "answer": "Tidak ada pasangan asal yang terdapat pada semua daftar; hanya C sama, sehingga riwayat perlu diperiksa pengelola sebelum berbagi.",
+      "reason": "All two original codes must lie in three-list intersection; only C present all, less than two, so stated history inconsistent.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 79,
+      "id": 42198,
+      "key": "D",
+      "answer": "P mungkin masih menyimpan salinan; Q belum terbukti membaca; R tidak berizin membuka baru sesudah batas waktu.",
+      "reason": "P received separate copy before expiration; not automatically deleted. Q received link but not proof read. R new access after expiration not permitted."
+    },
+    {
+      "number": 80,
+      "id": 42200,
+      "key": "A",
+      "answer": "4 lintasan: A–H, H–J, J–C dan J–S.",
+      "reason": "One card goes A-H-J (two crossings), then copies J-C/J-S (two more). Both destinations required, minimum four.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 81,
+      "id": 42202,
+      "key": "B",
+      "answer": "P untuk A dan B saja.",
+      "reason": "Only recipient expansion approved; content still P, audience A/B. Q approval not implied.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 82,
+      "id": 42204,
+      "key": "B",
+      "answer": "Ronde 3: dua kartu C masuk H pada 1, keluar ke C pada 2/3; dua kartu B masuk H pada 2 lalu keluar ke B pada 3.",
+      "reason": "Round1 two C cards to H; rounds2/3 each one onward. B's two arrive H round2 and leave round3. C limited one per round means3 minimum.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 83,
+      "id": 42206,
+      "key": "D",
+      "answer": "R, karena tercatat dibuka sebelum diterima; Q masih wajar menurut aturan.",
+      "reason": "P opened after received, Q no opening allowed, R opened 09.04 before sole reception09.05 contradictory to model; inspect.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 84,
+      "id": 42208,
+      "key": "D",
+      "answer": "Menampilkan versi Q yang telah disetujui tanpa identitas pada galeri umum.",
+      "reason": "P authority ends Wednesday after update, Thursday cannot display. Q valid through Thursday subject to approved identity-free version.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 85,
+      "id": 42210,
+      "key": "B",
+      "answer": "Hapus hak ubah tim khusus pada F.",
+      "reason": "Remove edit grant on F only. A reads private grant; B/C read X; D practice draft still editable. Additional read grant cannot cancel edit.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 86,
+      "id": 42212,
+      "key": "D",
+      "answer": "Tanda K menguatkan penerimaan pesan lama; jalur balik bekerja, tetapi L belum terbukti tiba.",
+      "reason": "Approved reverse path still available; acknowledgement refers to old K, not new L on unavailable forward link.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 87,
+      "id": 42214,
+      "key": "C",
+      "answer": "Kedua klaim terbantah; masing-masing pasangan keberhasilan memiliki setidaknya satu catatan benar, tetapi sebab gagal A ke T belum diketahui.",
+      "reason": "Each repeated success pair contains at least one true since at most one false among five. Both universal failure claims false, single failure cause unknown.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 88,
+      "id": 42216,
+      "key": "D",
+      "answer": "P1, P2, Q1, Q2, P3.",
+      "reason": "Q allowed from slot3; P1,P2,Q1,Q2,P3 meets order and deadlines. Others premature Q or Q2 first.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 89,
+      "id": 42218,
+      "key": "A",
+      "answer": "A dapat membaca bahan S secara lokal; B tetap dapat memakai T sesuai izin, belum S.",
+      "reason": "Local links still work with no outside link. A authorized S/T, B authorized T only. Connectivity and permission differ.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 90,
+      "id": 42220,
+      "key": "C",
+      "answer": "B saja.",
+      "reason": "B active and checked after change; A no active membership, C request not accepted, neither meets both.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 91,
+      "id": 42222,
+      "key": "A",
+      "answer": "H–G dan J–G, dua garis.",
+      "reason": "Paper gateway G has two incident links, local requirement preserves H-J, J-S. Closing both gateway links meets constraints, one insufficient.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 92,
+      "id": 42224,
+      "key": "C",
+      "answer": "Q dibuat 09.01.",
+      "reason": "Q created only after P arrives 09.02 and read; 09.01 incompatible. Other times separately satisfy order.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 93,
+      "id": 42226,
+      "key": "A",
+      "answer": "C–J.",
+      "reason": "Successful A to S establishes A-H,H-J,J-S available. Failed C to S then leaves C-J as unique unavailable link.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 94,
+      "id": 42228,
+      "key": "B",
+      "answer": "Dua berkas terpisah, P bagi A/B dan Q bagi B/C.",
+      "reason": "P A/B and Q B/C. Combined file would expose disallowed content to A/C or fail their needs; two separate files satisfy constraints.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 95,
+      "id": 42230,
+      "key": "A",
+      "answer": "K2-2.",
+      "reason": "Only K version2 parts1/3 valid. Missing K2-2; other source/version cannot complete it. One additional item.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 96,
+      "id": 42232,
+      "key": "D",
+      "answer": "P+Q, R+S, atau T+U; ketiga pasangan memenuhi aturan.",
+      "reason": "Each permissible summary has3 or4 fictional groups; valid pairs P/Q, R/S, T/U are disjoint and cover A–G exactly once. No individual data needed.",
+      "updated_privacy_scope_pairs": [
+        [
+          "P",
+          "Q"
+        ],
+        [
+          "R",
+          "S"
+        ],
+        [
+          "T",
+          "U"
+        ]
+      ],
+      "old_model_not_applied": "Replaced old individual reconstruction with privacy-protective aggregate scope selection; superseded model not executed."
+    },
+    {
+      "number": 97,
+      "id": 42234,
+      "key": "D",
+      "answer": "4 penerima berbeda, 2 pengantaran di D untuk satu kode pesan.",
+      "reason": "B,C,D,E four unique recipients; D gets two deliveries from B and C with same code, one unique message.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 98,
+      "id": 42236,
+      "key": "C",
+      "answer": "P+R+T+U; delapan tempat, empat topik.",
+      "reason": "Mandatory P2 + R3 + T1 + U2 =8 and covers all four A/B/C/D. Other choices either over capacity or three topics.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 99,
+      "id": 42238,
+      "key": "C",
+      "answer": "D pada slot 1, C pada slot 2; bersama A menjadi tiga orang.",
+      "reason": "D slot1, C slot2 complete two new checks plus A=3. B needs both slots; C not ready first. Two slots cannot complete more than two one-slot tasks.",
+      "original_finite_aspect_rerun": true
+    },
+    {
+      "number": 100,
+      "id": 42240,
+      "key": "A",
+      "answer": "P perlu peninjauan izin, Q perlu peninjauan lampiran; R belum terbukti sampai, S diterima tetapi pembacaan belum diketahui.",
+      "reason": "P permission, Q privacy/content revision, R delivery pending, S arrived but not necessarily read. Distinct statuses must not be merged."
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "status": "passed",
+  "count": 74,
+  "plan_sha256": "21f08a73ca11d97dbfd14c78cd3b781455315f2f9fb78ecc7fc7beae2d04cee8",
+  "scope": "Selected tabletop-token trajectories, turn-in-place, sequences, quantities, position swaps and unique puzzle choices",
+  "checks": {
+    "3": {
+      "answer": "bintang",
+      "proof": "(1, 0)"
+    },
+    "6": {
+      "answer": "matahari",
+      "proof": "single flip"
+    },
+    "7": {
+      "answer": "segitiga",
+      "proof": "top card4"
+    },
+    "8": {
+      "answer": "BUKU",
+      "proof": "B U K U"
+    },
+    "11": {
+      "answer": "menambahkan gambar",
+      "proof": "step3"
+    },
+    "14": {
+      "answer": "dua titik",
+      "proof": "2"
+    },
+    "15": {
+      "answer": "Q",
+      "proof": "(1, 0)"
+    },
+    "19": {
+      "answer": "dua kartu",
+      "proof": "2"
+    },
+    "21": {
+      "answer": "S",
+      "proof": "(1, 2)"
+    },
+    "22": {
+      "answer": "empat gambar",
+      "proof": "4"
+    },
+    "23": {
+      "answer": "urutan angka terbalik",
+      "proof": "25 vs52"
+    },
+    "26": {
+      "answer": "R",
+      "proof": "star above circle"
+    },
+    "28": {
+      "answer": "tiga lingkaran",
+      "proof": "3"
+    },
+    "31": {
+      "answer": "ARI",
+      "proof": "A R I"
+    },
+    "32": {
+      "answer": "R",
+      "proof": "(1, 1)"
+    },
+    "33": {
+      "answer": "lima kartu",
+      "proof": "5"
+    },
+    "34": {
+      "answer": "matahari",
+      "proof": "two flips restore"
+    },
+    "35": {
+      "answer": "Q",
+      "proof": "triangle/circle/square"
+    },
+    "37": {
+      "answer": "lingkaran",
+      "proof": "star side down after flip"
+    },
+    "38": {
+      "answer": "bintang, kotak, lingkaran",
+      "proof": "P R Q"
+    },
+    "39": {
+      "answer": "5",
+      "proof": "5"
+    },
+    "41": {
+      "answer": "bawah halaman",
+      "proof": "((0, 0), '↓')"
+    },
+    "44": {
+      "answer": "Q",
+      "proof": "(1, 1)"
+    },
+    "45": {
+      "answer": "tiga",
+      "proof": "3"
+    },
+    "47": {
+      "answer": "S",
+      "proof": "bottom square middle circle top star"
+    },
+    "48": {
+      "answer": "4, 6, 2",
+      "proof": "462"
+    },
+    "50": {
+      "answer": "P",
+      "proof": "(2, 1)"
+    },
+    "52": {
+      "answer": "dua petak",
+      "proof": "2"
+    },
+    "53": {
+      "answer": "R",
+      "proof": "CS(T) remove S then star"
+    },
+    "55": {
+      "answer": "A tiga, B dua",
+      "proof": "(3, 2)"
+    },
+    "57": {
+      "answer": "1, 2, 3",
+      "proof": "first1 last3"
+    },
+    "58": {
+      "answer": "P-Q kosong, Q-P berisi bintang",
+      "proof": "insert then remove; remove empty then insert"
+    },
+    "59": {
+      "answer": "P",
+      "proof": "circle star square"
+    },
+    "62": {
+      "answer": "4, 3, 2, 1",
+      "proof": "4321"
+    },
+    "63": {
+      "answer": "kanan halaman",
+      "proof": "((1, 1), '→')"
+    },
+    "64": {
+      "answer": "S",
+      "proof": "(2, 2)"
+    },
+    "65": {
+      "answer": "masukkan dua kartu bulat",
+      "proof": "2+2-1=3"
+    },
+    "66": {
+      "answer": "kiri, kanan, kanan",
+      "proof": "net+1"
+    },
+    "67": {
+      "answer": "C; angka belum diberi lingkaran",
+      "proof": "C circle number"
+    },
+    "68": {
+      "answer": "ya, keduanya dua petak ke atas dan satu ke kanan dari awal",
+      "proof": "((1, 0), (1, 0))"
+    },
+    "69": {
+      "answer": "A, B, C, D",
+      "proof": "A first D last B<C"
+    },
+    "70": {
+      "answer": "Q",
+      "proof": "((0, 1), '←')"
+    },
+    "71": {
+      "answer": "tukar posisi pertama dan ketiga",
+      "proof": "6428"
+    },
+    "72": {
+      "answer": "keduanya berhenti di petak berbeda karena maju mengikuti arah hadap",
+      "proof": "up vs right"
+    },
+    "73": {
+      "answer": "P",
+      "proof": "prepare both, number both, store"
+    },
+    "74": {
+      "answer": "empat",
+      "proof": "4"
+    },
+    "75": {
+      "answer": "program P saja",
+      "proof": "A before B"
+    },
+    "77": {
+      "answer": "kedua dan ketiga",
+      "proof": "ABCDE"
+    },
+    "78": {
+      "answer": "tiga bintang",
+      "proof": "3"
+    },
+    "79": {
+      "answer": "R",
+      "proof": "((2, 1), '↓')"
+    },
+    "80": {
+      "answer": "P-Q kosong; Q-P ada satu lingkaran",
+      "proof": "add erase vs erase add"
+    },
+    "81": {
+      "answer": "Q",
+      "proof": "move circle right then triangle left"
+    },
+    "82": {
+      "answer": "2 bintang, 3 lingkaran",
+      "proof": "(2, 3)"
+    },
+    "83": {
+      "answer": "→",
+      "proof": "(2, 0)"
+    },
+    "84": {
+      "answer": "kartu nomor 2",
+      "proof": "missing required card"
+    },
+    "86": {
+      "answer": "tujuh",
+      "proof": "7"
+    },
+    "87": {
+      "answer": "tiga perintah ke kiri",
+      "proof": "5"
+    },
+    "88": {
+      "answer": "P dan S",
+      "proof": "(((1, 0), '→'), ((2, 1), '→'))"
+    },
+    "89": {
+      "answer": "Z, Y, X",
+      "proof": "Z first X immediately right of Y"
+    },
+    "90": {
+      "answer": "satu",
+      "proof": "1"
+    },
+    "91": {
+      "answer": "→",
+      "proof": "(2, 2)"
+    },
+    "92": {
+      "answer": "D, A, C, B",
+      "proof": "DACB"
+    },
+    "93": {
+      "answer": "P-Q-Q-P",
+      "proof": "2 P 2 Q no R"
+    },
+    "94": {
+      "answer": "5",
+      "proof": "5"
+    },
+    "95": {
+      "answer": "sebut kode Q pada perintah",
+      "proof": "Q unique label"
+    },
+    "96": {
+      "answer": "lima",
+      "proof": "5"
+    },
+    "97": {
+      "answer": "Q",
+      "proof": "(1, 1)"
+    },
+    "98": {
+      "answer": "jumlah tiap bentuk sama, tetapi urutan dua bentuk awal berbeda",
+      "proof": "PQR vs QPR"
+    },
+    "99": {
+      "answer": "A, B, C, D",
+      "proof": "A<B<C<D"
+    },
+    "100": {
+      "answer": "A empat, B dua",
+      "proof": "(4, 2)"
+    },
+    "56": {
+      "answer": "Q",
+      "proof": "goal(2,1)"
+    },
+    "61": {
+      "answer": "↑ ↑ → → ↓",
+      "proof": "toy tile start and constraints"
+    },
+    "76": {
+      "answer": "→ ↑ ↑ →",
+      "proof": "unique path via A"
+    },
+    "85": {
+      "answer": "R",
+      "proof": "only R reaches square triangle star"
+    }
+  }
+}

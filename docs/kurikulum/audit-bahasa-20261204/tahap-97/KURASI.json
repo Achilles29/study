@@ -1,0 +1,246 @@
+{
+  "status": "reviewed_with_limits",
+  "plan_sha256": "21f08a73ca11d97dbfd14c78cd3b781455315f2f9fb78ecc7fc7beae2d04cee8",
+  "questions_read": 100,
+  "questions_reauthored": 100,
+  "content_and_editorial_readings": true,
+  "original_questions_read": 100,
+  "editorial_passes": 2,
+  "findings": "All originals and revisions read. Corrected repeated everyday sequencing, implicit reference directions, ambiguous choices, unsupported inferences and constraints. Varied paper cards, quantities, state, ordering, swaps, shape sequences, discrete toy grids, page-relative moves and turn in place, backward trace, missing and precise instructions. No actual machine control, offensive access, real-world wayfinding or hazardous procedures. #61 old ref exact ID12128 replaced; #76 alternatives fixed to one path visiting A; #85 alternative S fixed to avoid second correct program; #3 wording, #25 competency, #41 visual-only initial direction.",
+  "images": {
+    "source_image_references": 1,
+    "kept_numbers": [],
+    "new_numbers": [
+      3,
+      7,
+      11,
+      15,
+      21,
+      26,
+      32,
+      35,
+      38,
+      41,
+      44,
+      47,
+      50,
+      53,
+      56,
+      59,
+      61,
+      64,
+      67,
+      70,
+      73,
+      76,
+      79,
+      81,
+      85,
+      88,
+      91,
+      95,
+      97
+    ],
+    "new_source_count": 29,
+    "media_design_sha256": "8f37936f7b4ca3ebfaaff13aad71b29ac9bed9c888a06353732c105e82131969",
+    "media_source_sha256": "d5ccbbed2b024384ec72f7cb1717cdc84320227f281371d3412406fd9e3be03a",
+    "media_native_sha256": "4dc57fc91628b4cf45cfa3fdb3bb28849513beca3f27ccc552fc55275ae2a727",
+    "visual_review": "All29 original illustrations viewed in eight contact sheets; #85 corrected and re-viewed. Checked tile positions, shape labels, direction, turn in place, instruction and program results. Original #61 viewed and replaced with explicit X and page direction. Native pixel/hash and marker verified.",
+    "cards": {
+      "3": {
+        "file": "revisi-koding-instruksi-003.png",
+        "answer": "bintang",
+        "description": "(0,0)+right=(1,0) star",
+        "authored_number": 3
+      },
+      "7": {
+        "file": "revisi-koding-instruksi-007.png",
+        "answer": "segitiga",
+        "description": "triangle top",
+        "authored_number": 7
+      },
+      "11": {
+        "file": "revisi-koding-instruksi-011.png",
+        "answer": "menambahkan gambar",
+        "description": "step3 after title",
+        "authored_number": 11
+      },
+      "15": {
+        "file": "revisi-koding-instruksi-015.png",
+        "answer": "Q",
+        "description": "above start",
+        "authored_number": 15
+      },
+      "21": {
+        "file": "revisi-koding-instruksi-021.png",
+        "answer": "S",
+        "description": "below star",
+        "authored_number": 21
+      },
+      "26": {
+        "file": "revisi-koding-instruksi-026.png",
+        "answer": "R",
+        "description": "P reversed Q side-by-side R vertical star above circle",
+        "authored_number": 26
+      },
+      "32": {
+        "file": "revisi-koding-instruksi-032.png",
+        "answer": "R",
+        "description": "right up",
+        "authored_number": 32
+      },
+      "35": {
+        "file": "revisi-koding-instruksi-035.png",
+        "answer": "Q",
+        "description": "triangle circle square",
+        "authored_number": 35
+      },
+      "38": {
+        "file": "revisi-koding-instruksi-038.png",
+        "answer": "bintang, kotak, lingkaran",
+        "description": "P R Q",
+        "authored_number": 38
+      },
+      "41": {
+        "file": "revisi-koding-instruksi-041.png",
+        "answer": "bawah halaman",
+        "description": "up plus two right quarter turns down",
+        "authored_number": 41
+      },
+      "44": {
+        "file": "revisi-koding-instruksi-044.png",
+        "answer": "Q",
+        "description": "start3,0 ->1,1",
+        "authored_number": 44
+      },
+      "47": {
+        "file": "revisi-koding-instruksi-047.png",
+        "answer": "S",
+        "description": "top star middle circle bottom square",
+        "authored_number": 47
+      },
+      "50": {
+        "file": "revisi-koding-instruksi-050.png",
+        "answer": "P",
+        "description": "down right up",
+        "authored_number": 50
+      },
+      "53": {
+        "file": "revisi-koding-instruksi-053.png",
+        "answer": "R",
+        "description": "remove square and append star",
+        "authored_number": 53
+      },
+      "56": {
+        "file": "revisi-koding-instruksi-056.png",
+        "answer": "Q",
+        "description": "start(0,2), Q->(2,1); P(1,0) R(2,3)",
+        "authored_number": 56
+      },
+      "59": {
+        "file": "revisi-koding-instruksi-059.png",
+        "answer": "P",
+        "description": "reverse endpoints",
+        "authored_number": 59
+      },
+      "61": {
+        "file": "revisi-koding-instruksi-061.png",
+        "answer": "↑ ↑ → → ↓",
+        "description": "visit blue circle, avoid X, finish star",
+        "authored_number": 61
+      },
+      "64": {
+        "file": "revisi-koding-instruksi-064.png",
+        "answer": "S",
+        "description": "net right2 down1",
+        "authored_number": 64
+      },
+      "67": {
+        "file": "revisi-koding-instruksi-067.png",
+        "answer": "C; angka belum diberi lingkaran",
+        "description": "C missing",
+        "authored_number": 67
+      },
+      "70": {
+        "file": "revisi-koding-instruksi-070.png",
+        "answer": "Q",
+        "description": "start/right, advance right then up then left2",
+        "authored_number": 70
+      },
+      "73": {
+        "file": "revisi-koding-instruksi-073.png",
+        "answer": "P",
+        "description": "prepare both number both store both",
+        "authored_number": 73
+      },
+      "76": {
+        "file": "revisi-koding-instruksi-076.png",
+        "answer": "→ ↑ ↑ →",
+        "description": "A one right then up2 then right",
+        "authored_number": 76
+      },
+      "79": {
+        "file": "revisi-koding-instruksi-079.png",
+        "answer": "R",
+        "description": "M K M K M net right1",
+        "authored_number": 79
+      },
+      "81": {
+        "file": "revisi-koding-instruksi-081.png",
+        "answer": "Q",
+        "description": "star center unchanged and target filled",
+        "authored_number": 81
+      },
+      "85": {
+        "file": "revisi-koding-instruksi-085.png",
+        "answer": "R",
+        "description": "R yields square triangle star",
+        "authored_number": 85
+      },
+      "88": {
+        "file": "revisi-koding-instruksi-088.png",
+        "answer": "P dan S",
+        "description": "A up+right; B right2",
+        "authored_number": 88
+      },
+      "91": {
+        "file": "revisi-koding-instruksi-091.png",
+        "answer": "→",
+        "description": "up right down right",
+        "authored_number": 91
+      },
+      "95": {
+        "file": "revisi-koding-instruksi-095.png",
+        "answer": "sebut kode Q pada perintah",
+        "description": "distinct card labels",
+        "authored_number": 95
+      },
+      "97": {
+        "file": "revisi-koding-instruksi-097.png",
+        "answer": "Q",
+        "description": "right up before STOP; ignore remaining",
+        "authored_number": 97
+      }
+    },
+    "files_deleted": 0
+  },
+  "research": {
+    "curriculum_path": "docs/kurikulum/pengayaan-sd/kelas-01-sd/koding-dan-kecerdasan-artifisial-pradasar.md",
+    "kemendikdasmen": "https://kodingka.kemendikdasmen.go.id/pembelajaran/",
+    "guide": "https://kurikulum.kemendikdasmen.go.id/file/panduan/dokumen/33.%20Final%20Panduan%20Mata%20Pelajaran%20Panduan%20Mata%20Pelajaran%20Koding%20dan%20Kecerdasan%20Artifisial_12_Sep_2025_revisi%203.pdf#page=16",
+    "guide_read": "Official learning lines29–53 Fase C+ elective, games and unplugged boards; guide lines250–257,357–362,374–425 pradasar, computational thinking and precise ordered instructions. Local Fase A enrichment only, discrete paper puzzles; no offensive technical content."
+  },
+  "difficulty_alignment": {
+    "status": "reviewed",
+    "ordering_sha256": "953034f9122af23ff070023848b7bbd571f758ceef684af4d60e0cb044484193",
+    "draft_tiers": "30 single instruction and basic sequencing;30 tracking states and two or three instructions;40 multi-step tracing, backward/state constraints, unique program comparison and missing instruction",
+    "source_tags_preserved": true,
+    "source_rows_shuffled": false
+  },
+  "limits": [
+    "100 existing questions only; remaining pending.",
+    "IDs, option IDs, key positions, scopes, status and difficulty preserved. 29 new illustrations; one old ref replaced.",
+    "No original or unrelated media removed.",
+    "Difficulty editorial, not empirical competition calibration."
+  ]
+}

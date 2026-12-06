@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "checks": 40,
+  "plan_sha256": "3f1334d3ae65c807aa17fe7f2c2b48da2e22f90b55d1fa93c801f5ffbc58d885",
+  "scope": "Independent reasoning for all 40 difficult claims and evidence items, formal enumeration where applicable.",
+  "records": [
+    {
+      "number": 61,
+      "id": 46362,
+      "key": "A",
+      "answer": "minimum 3 perpindahan; jumlah sebenarnya dapat lebih besar karena gerak di antaranya tidak direkam",
+      "reason": "C D E berubah kategori; satu gerak masing-masing cukup, gerak kembali tidak tercatat."
+    },
+    {
+      "number": 62,
+      "id": 46364,
+      "key": "B",
+      "answer": "Sepuluh kartu benar; dua lainnya belum dipastikan benar atau salah dari data ini.",
+      "reason": "8+7−5=10 identitas unik; dua tidak masuk gabungan bukti benar."
+    },
+    {
+      "number": 63,
+      "id": 46366,
+      "key": "D",
+      "answer": "P belum lolos penilaian karena setiap kartu yang lolos harus tercatat pada setidaknya satu daftar.",
+      "reason": "Lolos mengharuskan salah satu cap dan catatan lengkapnya; P tidak ada di gabungan."
+    },
+    {
+      "number": 64,
+      "id": 46368,
+      "key": "B",
+      "answer": "ketiganya biru",
+      "reason": "I negasi II; tepat satu salah memerlukan III benar, seluruh kartu biru."
+    },
+    {
+      "number": 65,
+      "id": 46370,
+      "key": "A",
+      "answer": "Dua; P dan Q, P dan R, atau Q dan R.",
+      "reason": "Masing-masing pasangan membatasi A≥7 dan B≤5; satu saja masih memungkinkan A≤B."
+    },
+    {
+      "number": 66,
+      "id": 46372,
+      "key": "D",
+      "answer": "Kembalikan pernyataan pada tiga meja pukul 08.00. Foto pukul 08.30 belum menyangkal keadaan ketiga meja pada 08.00.",
+      "reason": "B memperluas cakupan, C mengganti waktu; D menunjukkan keadaan pada waktu berbeda."
+    },
+    {
+      "number": 67,
+      "id": 46374,
+      "key": "A",
+      "answer": "lingkaran dan 7",
+      "reason": "Pelanggaran lingkaran dengan angka ganjil hanya bisa terdapat pada dua kartu tersebut."
+    },
+    {
+      "number": 68,
+      "id": 46376,
+      "key": "C",
+      "answer": "biru bulat menyangkal II saja; merah segitiga menyangkal I sekaligus II",
+      "reason": "Biru bulat melanggar bulat→merah; merah segitiga melanggar merah→bulat."
+    },
+    {
+      "number": 69,
+      "id": 46378,
+      "key": "B",
+      "answer": "Semua anggota P adalah anggota R.",
+      "reason": "Mira bukan Q, kartu mengharuskan P atau Q; P→R menutup celah."
+    },
+    {
+      "number": 70,
+      "id": 46380,
+      "key": "B",
+      "answer": "3 dan 4",
+      "reason": "P/Q satu, R/S lain, U bukan keduanya; T bisa salah satu yang diizinkan atau baru."
+    },
+    {
+      "number": 71,
+      "id": 46382,
+      "key": "D",
+      "answer": "A dan B.",
+      "reason": "Empat daftar menghasilkan semua empat kombinasi status pasangan AB; pasangan lain hanya dua."
+    },
+    {
+      "number": 72,
+      "id": 46384,
+      "key": "A",
+      "answer": "Q/R pasti tidak cocok aturan, P masih mungkin tetapi belum terbukti",
+      "reason": "Total yang mungkin 5,7,9,11,13,15, bukan 14 atau 17."
+    },
+    {
+      "number": 73,
+      "id": 46386,
+      "key": "D",
+      "answer": "A 11 dan B 10, atau A 12 dan B 9; A selalu lebih banyak.",
+      "reason": "Irisan batas integer 10–12 dan8–10 dengan total21 menyisakan dua pasangan."
+    },
+    {
+      "number": 74,
+      "id": 46388,
+      "key": "A",
+      "answer": "jika ada buku di R, buku itu milik sekolah; keberadaan buku di R belum dibuktikan",
+      "reason": "R→hewan→milik sekolah, tetapi tidak ada premis setidaknya satu buku dalam R."
+    },
+    {
+      "number": 75,
+      "id": 46390,
+      "key": "B",
+      "answer": "Empat balok.",
+      "reason": "A4 menyisakan16, tiga wadah max6; minimum tiap4, minimal satu6."
+    },
+    {
+      "number": 76,
+      "id": 46392,
+      "key": "B",
+      "answer": "Ketiganya tidak mungkin benar bersama, tetapi setiap pasangan masih mungkin benar.",
+      "reason": "A+C memaksa empat biru berbeda padahal B hanya tiga; tiap pasangan memiliki contoh."
+    },
+    {
+      "number": 77,
+      "id": 46394,
+      "key": "C",
+      "answer": "Satu: benar atau tidaknya label Q.",
+      "reason": "P sudah sah, R tidak; Q bertanda lingkaran tetapi label belum diketahui."
+    },
+    {
+      "number": 78,
+      "id": 46396,
+      "key": "C",
+      "answer": "Papan P",
+      "reason": "Merah kecil bulat dan biru besar bulat; semua tiga premis benar, kesimpulan salah."
+    },
+    {
+      "number": 79,
+      "id": 46398,
+      "key": "A",
+      "answer": "A 7/B 3 atau A 6/B 4; A selalu lebih banyak B",
+      "reason": "Total10 dan minimal satu catatan benar; dua kasus lengkap dan keduanya A>B."
+    },
+    {
+      "number": 80,
+      "id": 46400,
+      "key": "D",
+      "answer": "4 susunan; sedikitnya 2 rak rapi, tetapi tidak pasti semuanya",
+      "reason": "C/D masing-masing rapi atau tidak, sementara A/B selalu rapi."
+    },
+    {
+      "number": 81,
+      "id": 46402,
+      "key": "C",
+      "answer": "S saja.",
+      "reason": "P memiliki lubang, Q genap, R bukan merah, hanya S memenuhi syarat tetapi gagal akibat."
+    },
+    {
+      "number": 82,
+      "id": 46404,
+      "key": "C",
+      "answer": "Lima peserta berbeda tidak dapat seluruhnya dibagi menjadi pasangan berdua; pengulangan nama tidak menambah peserta.",
+      "reason": "Kelompok berukuran dua tanpa tumpang tindih selalu memiliki anggota genap; lima ganjil."
+    },
+    {
+      "number": 83,
+      "id": 46406,
+      "key": "C",
+      "answer": "Tidak. I salah, II dan III saling berlawanan; hanya satu pernyataan benar.",
+      "reason": "F menyangkal I, II adalah negasi III; tepat satu dari keduanya benar."
+    },
+    {
+      "number": 84,
+      "id": 46408,
+      "key": "C",
+      "answer": "P 7/Q 7 atau P 9/Q 5; P tidak lebih sedikit Q tetapi belum pasti lebih banyak",
+      "reason": "Kurangi5/3 atau3/5 dari12/10, menghasilkan7/7 atau9/5."
+    },
+    {
+      "number": 85,
+      "id": 46410,
+      "key": "A",
+      "answer": "9 orang.",
+      "reason": "Kasus terburuk B absen, perlu x−1>7; dua kelompok A tetap ada."
+    },
+    {
+      "number": 86,
+      "id": 46412,
+      "key": "A",
+      "answer": "paling sedikit 6, paling banyak 8",
+      "reason": "Dua himpunan salah masing-masing2; gabungan2–4, komplemen6–8."
+    },
+    {
+      "number": 87,
+      "id": 46414,
+      "key": "C",
+      "answer": "5",
+      "reason": "Empat sewarna masih dua kartu belum diketahui; lima sewarna memaksa warna kartu terakhir."
+    },
+    {
+      "number": 88,
+      "id": 46416,
+      "key": "C",
+      "answer": "B dan C.",
+      "reason": "B memberi merah P≥6, C memberi merah Q≤5; pasangan lain tidak memaksa."
+    },
+    {
+      "number": 89,
+      "id": 46418,
+      "key": "C",
+      "answer": "tepat yang A dan D tidak bertetangga; ada 12 urutan",
+      "reason": "AD satu-satunya pasangan tanpa B/C; 12 dari 24 urutan memiliki AD terpisah."
+    },
+    {
+      "number": 90,
+      "id": 46420,
+      "key": "A",
+      "answer": "2, 5, 5",
+      "reason": "Total12 dan masing-masing1–5 tanpa 4, jadi membantah dugaan berbasis rata-rata."
+    },
+    {
+      "number": 91,
+      "id": 46422,
+      "key": "B",
+      "answer": "AC; saat B keliru, AC tetap dapat mendukung.",
+      "reason": "AB/BC gagal bersama jika B salah; AC menutup kemungkinan tersisa dan cukup bila sah."
+    },
+    {
+      "number": 92,
+      "id": 46424,
+      "key": "B",
+      "answer": "tahap pertama menyingkirkan S; tahap kedua menyisakan P atau Q, sehingga Q belum pasti",
+      "reason": "P/Q/R masing-masing dua klaim benar, S nol; A menyisakan P/Q."
+    },
+    {
+      "number": 93,
+      "id": 46426,
+      "key": "A",
+      "answer": "Pada tahap kedua; sebelum itu klaim baru belum terbukti.",
+      "reason": "Sebelum ada contoh salah, semua masih mungkin benar; satu salah menyangkal universal."
+    },
+    {
+      "number": 94,
+      "id": 46428,
+      "key": "B",
+      "answer": "15 orang berbeda; 12 atau 14 orang setuju",
+      "reason": "21−6=15 individu, tiga entri tidak dari satu pengisi tiga atau tiga pengisi satu."
+    },
+    {
+      "number": 95,
+      "id": 46430,
+      "key": "A",
+      "answer": "Q, karena gabungan dua kumpulan yang semuanya berpasangan tetap berpasangan tanpa sisa.",
+      "reason": "Jumlah dua kelipatan dua masih kelipatan dua, contoh terbatas tidak membuktikan umum."
+    },
+    {
+      "number": 96,
+      "id": 46432,
+      "key": "C",
+      "answer": "Ubah sumber C dari A menjadi E.",
+      "reason": "C→E memutus lingkaran A/B/C dan D→B akhirnya mencapai E."
+    },
+    {
+      "number": 97,
+      "id": 46434,
+      "key": "C",
+      "answer": "P berair 6 liter, Q 8; bagian terisi P 6/8 lebih besar Q 8/12, sehingga dua arti “lebih penuh” memberi perbandingan berbeda",
+      "reason": "8−2=6,12−4=8; 6/8=18/24 > 8/12=16/24."
+    },
+    {
+      "number": 98,
+      "id": 46436,
+      "key": "C",
+      "answer": "4 dan 7",
+      "reason": "Genap dan lebih5 berbeda benar-salah hanya pada4 dan7; AND dan OR berbeda."
+    },
+    {
+      "number": 99,
+      "id": 46438,
+      "key": "D",
+      "answer": "Data P keliru tetapi perbandingannya sesuai angkanya; data Q tepat tetapi alasan abjad tidak relevan. Kedua kesimpulan benar.",
+      "reason": "6>2 benar tetapi data6/2 salah; data4/3 benar, abjad tidak relevan; 4>3."
+    },
+    {
+      "number": 100,
+      "id": 46440,
+      "key": "C",
+      "answer": "tepat 1 benda bersama, 8 berbeda tercakup, sehingga seluruh daftar 8 sudah terbukti sesuai",
+      "reason": "Gabungan ukuran9−irisan≤8, irisan≥1; batas≤1 memaksa gabungan8."
+    }
+  ]
+}
